@@ -16,7 +16,7 @@ title = "23 नियतं"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/23_niyataM.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 नियतं सङ्गरहितमरागद्वेषतः कृतम्।  
 अफलप्रेप्सुना कर्म यत्तत्सात्त्विकमुच्यते॥18.23॥
@@ -33,6 +33,7 @@ title = "23 नियतं"
 ॥18.23॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥18.23॥ **अधिकार्यंशेनेति** -- अविभक्तत्व-विभक्तत्वादि-विशेषित-कर्माधिकारि-स्वरूपानुसन्धानेनेत्य् अर्थः।  
@@ -44,6 +45,7 @@ title = "23 नियतं"
 **सङ्गरहितं** कर्तृत्वादि-सङ्ग-रहितम्;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Obligatory act' is that which is appropriate to one's own station and stage of life. Doing it 'without attachment' means devoid of attachment to agency etc.,
@@ -63,6 +65,7 @@ title = "23 नियतं"
 अदम्भेन कृतम् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 and 'without desire or aversion' means that it is not done through desire to win fame and aversion to win notoriety, i.e., is performed without ostentation -
@@ -83,6 +86,7 @@ and 'without desire or aversion' means that it is not done through desire to win
 **अफलप्रेप्सुना** अफलाभिसन्धिना कार्यम् इत्य् एव कृतं **यत् कर्म, तत् सात्त्विकम् उच्यते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 when obligatory works are performed in the above-mentioned way by one who is not after their fruits, they are said to be Sattvika.
@@ -98,6 +102,16 @@ when obligatory works are performed in the above-mentioned way by one who is not
 <details><summary>Govindacharya</summary>
 
 That Act is called Sātvika, which by a non-desirer for fruit, is done as duty, void of attachment and void of love and hate.'
+
+Duty (niyatam) = that which is prescribed as appropriate to ones varṇa[^gov_18_23_1] and āśrama[^gov_18_23_2].
+
+[^gov_18_23_1]: Vide notes 1 and 2, p: 65.
+
+[^gov_18_23_2]: Vide notes 1 and 2, p: 65.
+
+Void of attachment such as one's being the agent etc.
+
+Void of love for acquiring fame, and void of hate for infamy. Act not done with such loves and hates is act done without vanity. And done as duty without desiring for fruit. This kind of work (or act) is called Sātvika.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -284,6 +298,13 @@ And कार्यमित्येव कृतम् – indicates सात
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Only those obligatory acts are considered Saathvik, which are performed without any attachment (that I am doing), without any liking or dislike, and by a person who is not doing them expecting any results as rewards for doing those ordained Karma-s.
+
+(Obligatory acts are those actions to be done that are mandated by the Vedhic Scriptures, according to an individual’s VarNa-AaSrama-Dharma-s. Such Obligatory acts are to be done with Saathvika-thyaagam, involving KarthRuthva, Mamatha and Phala thyaagam-s. There is no room either for a liking or for dislike while doing the Ajnaa-Kaimkaryams, as they must be done. This leads a person to Saathvik nature).
+</details>
 </details>
 
 </div>
@@ -297,92 +318,61 @@ Sloka
 द्वेष-प्रयुक्तेन च कृतं रागद्वेषतः-कृतम्; तद् विपरीतम् अरागद्वेषतः-कृतम्; **अफल-प्रेप्सुना** फलं प्रेप्सतीति फल-प्रेप्सुः फल-तृष्णः  
 तद् विपरीतेन अफल-प्रेप्सुना कर्त्रा कृतं **कर्म  
 यत्; तत् सात्त्विकम् उच्यते**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.23॥ --,**नियतं** नित्यं **सङ्गरहितम्** आसक्तिवर्जितम् **अरागद्वेषतःकृतं** रागप्रयुक्तेन द्वेषप्रयुक्तेन च कृतं रागद्वेषतःकृतम्; तद्विपरीतम् अरागद्वेषतःकृतम्; **अफलप्रेप्सुना** फलं प्रेप्सतीति फलप्रेप्सुः फलतृष्णः तद्विपरीतेन अफलप्रेप्सुना कर्त्रा कृतं **कर्म यत्; तत् सात्त्विकम् उच्यते**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.23 Niyatam, the daily obligatory; karma, action; yat, which; is
-krtam, performed; sanga-rahitam, without attachment; araga-dvesatah,
-without likes or dislikes; aphala-prepsuna, by one who does not hanker
-for rewards, by an agent who is the opposite of one who is desirous of
-the fruits of action; tat, that (action); ucyate, is said to be;
-sattvikam, born of sattva.
+18.23 Niyatam, the daily obligatory; karma, action; yat, which; is krtam, performed; sanga-rahitam, without attachment; araga-dvesatah, without likes or dislikes; aphala-prepsuna, by one who does not hanker for rewards, by an agent who is the opposite of one who is desirous of the fruits of action; tat, that (action); ucyate, is said to be; sattvikam, born of sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.23॥ अब कर्मके तीन भेद कहे जाते हैं --, जो कर्म नियत -- नित्य है तथा
-सङ्ग -- आसक्तिसे रहित है और फल न चाहनेवाले पुरुषद्वारा बिना रागद्वेषके
-किया गया है; वह सात्त्विक कहा जाता है। जो कर्म रागसे या द्वेषसे प्रेरित
-होकर किया जाता है; वह रागद्वेषसे किया हुआ कहलाता है और जो उससे विपरीत है
-वह बिना रागद्वेषके किया हुआ है। जो कर्ता कर्मफलको चाहता है; वह
-कर्मफलप्रेप्सु अर्थात् कर्मफलकी तृष्णावाला होता है और जो उससे विपरीत है
-वह कर्मफलको न चाहनेवाला है।
+॥18.23॥ अब कर्मके तीन भेद कहे जाते हैं --, जो कर्म नियत -- नित्य है तथा सङ्ग -- आसक्तिसे रहित है और फल न चाहनेवाले पुरुषद्वारा बिना रागद्वेषके किया गया है; वह सात्त्विक कहा जाता है। जो कर्म रागसे या द्वेषसे प्रेरित होकर किया जाता है; वह रागद्वेषसे किया हुआ कहलाता है और जो उससे विपरीत है वह बिना रागद्वेषके किया हुआ है। जो कर्ता कर्मफलको चाहता है; वह कर्मफलप्रेप्सु अर्थात् कर्मफलकी तृष्णावाला होता है और जो उससे विपरीत है वह कर्मफलको न चाहनेवाला है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.23॥ त्रिविधं कर्म वक्तुमनन्तरश्लोकत्रयमित्याह -- **अथेति।** तत्र
-सात्त्विकं कर्म निरूपयति -- **नियतमिति।**
+॥18.23॥ त्रिविधं कर्म वक्तुमनन्तरश्लोकत्रयमित्याह -- **अथेति।** तत्र सात्त्विकं कर्म निरूपयति -- **नियतमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द नित्य कर्ममाऩदु पऱ्ऱु अऱ्ऱुम्, रागत्वेषमऱ्ऱुम् पलत्तिल् इच्चै अऱ्ऱुम् उळ्ळ कर्त्तावाल् सॆय्यप्पडुमो अन्द कर्मम् सात्वीग कर्मम् ऎऩप्पडुम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.23॥ अथ कर्म-त्रैविध्यम् आह -- **नियतम् इत्य्-आदिना।** नियतं नित्यम्
-सङ्ग-रहितम् अभिमान-वर्जितम्।  
-राग इष्टे प्रीतिर् द्वेषो ऽनिष्टे ऽप्रीतिस् ताभ्यां
-कृतम् इष्टानिष्ट-प्राप्ति-परिहारार्थं कृतं रागाद् वेषतः कृतं तद् अन्यद् अराग-द्वेषतः
-कृतं निष्काममित्यर्थः।  
-फल्गु च लीयते चेति फलं क्रियया प्राप्यमनात्मवस्तु
-तदन्यद-फलम् अनागन्तुकं परिपूर्णमविनाशि आत्म-तत्त्वं तत्-प्रेप्सुना
-कृतंविविदिषन्ति यज्ञेन इति श्रुत्या  
-आत्म-लाभार्थं यज्ञादेर् विनियोगात्।
-तत्-कर्म सात्त्विकमुच्यते।
+॥18.23॥ अथ कर्म-त्रैविध्यम् आह -- **नियतम् इत्य्-आदिना।** नियतं नित्यम् सङ्ग-रहितम् अभिमान-वर्जितम्।  
+राग इष्टे प्रीतिर् द्वेषो ऽनिष्टे ऽप्रीतिस् ताभ्यां कृतम् इष्टानिष्ट-प्राप्ति-परिहारार्थं कृतं रागाद् वेषतः कृतं तद् अन्यद् अराग-द्वेषतः कृतं निष्काममित्यर्थः।  
+फल्गु च लीयते चेति फलं क्रियया प्राप्यमनात्मवस्तु तदन्यद-फलम् अनागन्तुकं परिपूर्णमविनाशि आत्म-तत्त्वं तत्-प्रेप्सुना कृतंविविदिषन्ति यज्ञेन इति श्रुत्या  
+आत्म-लाभार्थं यज्ञादेर् विनियोगात्। तत्-कर्म सात्त्विकमुच्यते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.23॥ एवं ज्ञान-त्रैविध्यं विभज्य कर्म-त्रैविध्यं विभजन्नादौ सात्त्विक
-कर्मोदाहरति।  
-नियतं नित्यम् अवश्य-कर्तव्यतया विहितं
-सङ्ग-रहितम् आसक्ति-वर्जितम् अभिनिवेश-शून्यम् अराग-द्वेषतः कृतं रागो
-विषय-प्रेप्साकारण-भूता रञ्जनात्मिका चित्त-वृत्तिः तत्-प्रयुक्तेन
-द्वेष-प्रयुक्तेन च कृतं रागद्वेषतः कृतं तद् विपरीतम् अराग-द्वेषतः कृतं फलं
-प्रेपसतीति फल-प्रेप्सुः फल-तृष्णः तद् विपरीतेनाऽफल-प्रेप्सुना कर्त्रा
-यत् कर्म कृतं तत् सात्त्विकमुच्यते।  
-फल्गु च लीयते चेति फलं क्रियया
-प्राप्यं अनात्मवस्तु तंदन्यदफलमनागन्तुकं परिपूर्णमविनाशि आत्म-तत्त्वं
-तत्-प्रेप्सुना कृतंविविदिषन्ति यज्ञेन इति श्रुत्या आत्म-लाभार्थं
-यज्ञादेर्विनियोगादित्यन्ये।  
-आचार्यैस् तु
-कामेप्सुनेत्युत्तराननुरोध-क्लिष्ट-कल्पनाग्रस्तो ऽयं पक्ष
-इत्य् अभिप्रेत्योपेक्षितः।
+॥18.23॥ एवं ज्ञान-त्रैविध्यं विभज्य कर्म-त्रैविध्यं विभजन्नादौ सात्त्विक कर्मोदाहरति।  
+नियतं नित्यम् अवश्य-कर्तव्यतया विहितं सङ्ग-रहितम् आसक्ति-वर्जितम् अभिनिवेश-शून्यम् अराग-द्वेषतः कृतं रागो विषय-प्रेप्साकारण-भूता रञ्जनात्मिका चित्त-वृत्तिः तत्-प्रयुक्तेन द्वेष-प्रयुक्तेन च कृतं रागद्वेषतः कृतं तद् विपरीतम् अराग-द्वेषतः कृतं फलं प्रेपसतीति फल-प्रेप्सुः फल-तृष्णः तद् विपरीतेनाऽफल-प्रेप्सुना कर्त्रा यत् कर्म कृतं तत् सात्त्विकमुच्यते।  
+फल्गु च लीयते चेति फलं क्रियया प्राप्यं अनात्मवस्तु तंदन्यदफलमनागन्तुकं परिपूर्णमविनाशि आत्म-तत्त्वं तत्-प्रेप्सुना कृतंविविदिषन्ति यज्ञेन इति श्रुत्या आत्म-लाभार्थं यज्ञादेर्विनियोगादित्यन्ये।  
+आचार्यैस् तु कामेप्सुनेत्युत्तराननुरोध-क्लिष्ट-कल्पनाग्रस्तो ऽयं पक्ष इत्य् अभिप्रेत्योपेक्षितः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.23॥ तद् एवम् औपनिषदानाम् अद्वैतात्म-दर्शनं सात्त्विकमुपादेयं
-मुमुक्षुभिर् द्वैत-दर्शिनां तु नित्य-विभु  
-परस्पर-विभिन्नात्म-दर्शनं
-राज-समनित्य-परिच्छिन्नात्म-दर्शनं च तामसं हेयमुक्तं; संप्रति त्रि-विधं
-कर्मोच्यते -- नियतम् इति।  
-नियतं यावद्-अङ्गोपसंहारासमर्थानाम् अपि
-फलावश्यं-भाव-व्याप्तं नित्यम् इति यावत्।  
-सङ्गो ऽहमेव महा-याज्ञिक
-इत्याद्य्-अभिमान-रूपो ऽहंकारापर-पर्यायो राजसो गर्व-विशेषस् तेन शून्यं सङ्ग-रहितं
-यावद् अज्ञानं तु कर्तृत्व-भोक्तृत्व-प्रवर्तनो ऽहंकारोऽनुवर्तत एव
-सात्त्विकस्यापि तद् रहितस्य तत्त्व-विदो न कर्माधिकार इत्य् उक्तम् असकृत्।  
-रागो
-राज-सन्मानादिकम् अनेन लप्स्य इत्य् अभिप्रायः;  
-द्वेषः शत्रुम् अनेन पराजेष्य
-इत्य् अभिप्रायस्ताभ्यां न कृत-मराग-द्वेषतः कृतम् अफल-प्रेप्सुना फलाभिलाष-रहितेन
-कर्त्रा यत्-कृतं कर्म यागदानहोमादि तत् सात्त्विकमुच्यते।
+॥18.23॥ तद् एवम् औपनिषदानाम् अद्वैतात्म-दर्शनं सात्त्विकमुपादेयं मुमुक्षुभिर् द्वैत-दर्शिनां तु नित्य-विभु  
+परस्पर-विभिन्नात्म-दर्शनं राज-समनित्य-परिच्छिन्नात्म-दर्शनं च तामसं हेयमुक्तं; संप्रति त्रि-विधं कर्मोच्यते -- नियतम् इति।  
+नियतं यावद्-अङ्गोपसंहारासमर्थानाम् अपि फलावश्यं-भाव-व्याप्तं नित्यम् इति यावत्।  
+सङ्गो ऽहमेव महा-याज्ञिक इत्याद्य्-अभिमान-रूपो ऽहंकारापर-पर्यायो राजसो गर्व-विशेषस् तेन शून्यं सङ्ग-रहितं यावद् अज्ञानं तु कर्तृत्व-भोक्तृत्व-प्रवर्तनो ऽहंकारोऽनुवर्तत एव सात्त्विकस्यापि तद् रहितस्य तत्त्व-विदो न कर्माधिकार इत्य् उक्तम् असकृत्।  
+रागो राज-सन्मानादिकम् अनेन लप्स्य इत्य् अभिप्रायः;  
+द्वेषः शत्रुम् अनेन पराजेष्य इत्य् अभिप्रायस्ताभ्यां न कृत-मराग-द्वेषतः कृतम् अफल-प्रेप्सुना फलाभिलाष-रहितेन कर्त्रा यत्-कृतं कर्म यागदानहोमादि तत् सात्त्विकमुच्यते।
 </details>
 
 <details><summary>रामरायः - २३</summary>
@@ -414,6 +404,10 @@ sattvikam, born of sattva.
 <details><summary>Mahadeva Sastri</summary>
 
 An action which is ordained, which is free from attachment, which is done without love or hatred by one not desirous of the fruit, that action is declared to be Sâttvic.
+
+The threefold nature of action is next described:
+
+Ordained: Obligatory (nitya). It is not an action done by one impelled by love or hatred.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -434,6 +428,20 @@ An action which is ordained, which is free from attachment, which is done withou
 ऽरागद्वेषतो रागद्वेष-वैकल्येन यत्कर्म कृतं तत् सात्त्विकमुच्यते ।  
 राजसं कर्माह—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+नियतं नित्यतया विहितं संध्याग्निहोत्रादिकर्म सात्त्विकमुच्यत इति प्रथमं संबन्धः । सात्त्विकत्वमेवोपपादयितुं विशिनष्टि— सङ्गरहितमिति । सङ्गः संसारसंबन्धः, तद्रहितं संसारमोचकमिति यावत् । तत्र हेतुः— अफलप्रेप्सुना फलाभिलाषरहितेन कर्त्रा कृतम् । फलाभिसंधिनानुष्ठीयमानस्यैव कर्मणः फलभोगनानागुणशरीरारम्भकतया बन्धकत्वादित्यभिप्रायः । अफलप्रेप्सुत्वे हेतुः— अरागद्वेषत इति । राजसंमानादिकमनेन लप्स्यत इत्यभिप्रायो रागः, शत्रूननेन जेष्यामीत्यभिप्रायो द्वेषः, तदभावोऽरागद्वेषः, तेन कृतम्; अतो नेष्टावाप्त्यनिष्टपरिहाररूपफलप्रेप्सेति ।  
+राजसं कर्माह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+खादिरूपेण विलक्षणान् नानाभावान् अनेकसद्भावान् क्षेत्रज्ञरूपान् पृथक्त्वेन पृथग्भावः पृथक्त्वं तेन पृथक्त्वेन भिन्नत्वेन वेत्ति जानाति । हे पार्थ ! त्वं तत् प्रसिद्धं ज्ञानं राजसं रजसः रजोगुणस्य इदं राजसं विद्धि जानीहि ।  
+इदानीं कर्मत्रैविध्यं अनुवदन् सन् प्रथमं सात्त्विकं कर्म आह । नियतमिति । हे पार्थ ! अफलप्रेप्सुना फलं प्राप्तुं इच्छतीति फलप्रेप्सुः फलप्रेप्सुः न भवतीति अफलप्रेप्सुः तेन अफलप्रेप्सुना फलेच्छारहितेन यत् उक्तलक्षणं कर्म कृतं तत् प्रसिद्धं कर्म सात्त्विकं सत्त्वस्य सत्त्वगुणस्य इदं
+
+सात्त्विकं उच्यते कथ्यते । कथंभूतं कर्म । नियतं नित्यत्वेन युक्तम् । पुनः कथंभूतम् । संगरहितं संगेन कर्तृत्वाभिनिवेशनेन रहितं शून्यं संगरहितम् । पुनः कथंभूतम् । अरागद्वेषतः रागः पुत्रादिप्रीत्यनुबंधः च द्वेषः परकर्मोत्कर्षासहनं रागद्वेषौ रागद्वेषौ न भवतः तौ अरागद्वेषौ अरागद्वेषाभ्यां इति अरागद्वेषतः रागद्वेषशून्येन कृतम् ।  
+तामसं कर्म आह । अनुबंधमिति । पुरुषेण इति शेषः । यत् प्रसिद्धं कर्म मोहात् केवलं अविवेकेन आरभ्यते क्रियते किं कृत्वा अनुबंधं अनु अनुलक्ष्येण बद्ध्यत इति अनुबंधः तं अनुबंधं पश्चाद्भाविशुभाशुभं चेत्यपरं क्षयं शरीरवित्तव्ययं चेत्यपरं हिंसां परपीडां चेत्यपरं पौरुषं स्वसामर्थ्यं अनवेक्ष्य नावलोक्य तत् कर्म तामसं तमसः तमोगुणस्य इदं तामसं उदाहृतं कथितम् ।
 </details>
 </details>
 
@@ -455,6 +463,23 @@ An action which is ordained, which is free from attachment, which is done withou
 <details><summary>Subba Rau</summary>
 
 The enjoined duty which is performed without attachment, without love or hatred, by one who does not desire to gain the fruit thereof, is called Satvika.
+
+V. That duty is said to be enjoined which one according to Varna and Asrama has to perform with the knowledge that Hari is the supreme Lord and with devotion to Him and for the sake of His grace. This has been dwelt upon at length in the previous chapters. Such performance has been declared to be a step towards release, and its omission is attended with evil consequences. Without attachment without the notion of 'my' and 'mine' with regard to what is performed. Without love for glory, &c,; without hatred or aversion to evil reports, &c. (23.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** गुणभेदेन कर्मत्रैवैध्यमुच्यते– नियत-मित्यादिना ॥ विष्णोः सर्वोत्तमत्वादिज्ञानपूर्वकं तद्भक्त्या तदर्पणबुद्ध्या क्रियमाणं स्ववर्णा-श्रमोचितं कर्म नियतम् अत्र गृह्यते । सङ्गरहितं कर्तृत्वासक्तिवर्जितम् । अरागद्वेषतः कृतं पुत्रकीर्त्यादिरागेण शत्रुद्वेषेण वा यत्कृतं न भवति तत्तथा, फलं प्रातुमिच्छतीति फलप्रेप्सुः, न फलप्रेप्सुः, तेन फलाभिसन्धिहीनेन यत् कृतं कर्म तत् सात्त्विकमुच्यते ॥ २३ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+'मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा' इत्युक्त५त्वात्, 'ये मे मतम्', 'ये त्वेतत्' इति च तस्य मोक्षसाधनस्याकरणे६प्रत्यवायस्य चोक्तेर्भगवदर्पितत्वेन सर्वकर्मकरणं तस्य विष्णोः सर्वपरमत्वज्ञानं च नियतमेवेति ज्ञायते । 'अध्यात्मचेतसा' इत्युक्तत्वात् तत्स्वरूपयाथार्थ्यज्ञानादि । 'ये तु सर्वाणि कर्माणि' इत्येतस्मिन् श्लोकेऽध्यात्मचेतस्त्वस्य 'मत्पराः अनन्येनैव योगेन मां ध्यायन्तः' इति व्याख्यातत्वात् । एवं सर्वमपि भगवद्भक्तियुक्तमेव सात्त्विकम् ॥ २३-२५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+नियतं यावदङ्गोपसंहारासमर्थानामपि फलावश्यम्भावव्याप्तम्। नित्यमिति यावत्। असङ्गम, सङ्गः = 'मदीयमिदं कर्म तेनेदमाप्नुयाम्' इत्यभिमानः, तद्रहितम्। रागः = 'अनेन कर्मणा राजसम्मानादि प्राप्स्यामि' इतीच्छा। द्वेषः = 'शत्रुमनेन नाशयिष्यामि' इत्यभिप्रायः। ताभ्यां न कृतं तत् तथा। अफ्लेप्सुना फलेच्छारहितेन पुंसा यत् कृतं कर्म तत् सात्त्विकमुच्यते ।
 </details>
 </details>
 
@@ -481,18 +506,12 @@ The enjoined duty which is performed without attachment, without love or hatred,
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.23॥ इदानीमनुष्ठेयकर्मणो गुणतस्त्रैविध्यमाह -- नियतमिति। श्रुतौ
-स्ववर्णाश्रमोदितं कर्त्तृत्वादिसङ्गरहितं रागद्वेषौ कीर्त्यकीर्त्तिविषयौ
-तदभावतः कृतमिति ममत्वपरित्यागपूर्वकं अफलप्रेप्सुना यत्कृतं कर्म
-तत्सात्त्विकम्।
+॥18.23॥ इदानीमनुष्ठेयकर्मणो गुणतस्त्रैविध्यमाह -- नियतमिति। श्रुतौ स्ववर्णाश्रमोदितं कर्त्तृत्वादिसङ्गरहितं रागद्वेषौ कीर्त्यकीर्त्तिविषयौ तदभावतः कृतमिति ममत्वपरित्यागपूर्वकं अफलप्रेप्सुना यत्कृतं कर्म तत्सात्त्विकम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.23॥ एवं ज्ञानस्वरूपमुक्त्वा त्रिविधकर्मरूपमाह -- नियतमिति। नियतं
-नित्यं; सङ्गरहितम् अज्ञानासक्तिरहितम्; अरागद्वेषतः कृतं संसारानुरागेण
-शत्रुमारणाद्यर्थं द्वेषेण रहितम्; अफलप्रेप्सुना फलानभिलाषेण
-भगवत्तोषहेतुत्वेन कृतं कर्म (यत्) तत् सात्त्विकमुच्यते।
+॥18.23॥ एवं ज्ञानस्वरूपमुक्त्वा त्रिविधकर्मरूपमाह -- नियतमिति। नियतं नित्यं; सङ्गरहितम् अज्ञानासक्तिरहितम्; अरागद्वेषतः कृतं संसारानुरागेण शत्रुमारणाद्यर्थं द्वेषेण रहितम्; अफलप्रेप्सुना फलानभिलाषेण भगवत्तोषहेतुत्वेन कृतं कर्म (यत्) तत् सात्त्विकमुच्यते।
 </details>
 </details>
 
@@ -502,11 +521,43 @@ The enjoined duty which is performed without attachment, without love or hatred,
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.23॥ इदानीं त्रिविधं कर्माह **-- नियतमिति त्रिभिः।** नियतं नित्यतया
-विहितं; सङ्गरहितमभिनिवेशशून्यं; अरागद्वेषतः पुत्रादिप्रीत्या वा
-शत्रुद्वेषेण वा यत्कृतं न भवति फलं प्राप्तुमिच्छतीति
-फलप्रेप्सुस्तद्विलक्षणेन निष्कामेण कर्त्रा यत्कृतं
-कर्म,तत्सात्त्विकमुच्यते।
+॥18.23॥ इदानीं त्रिविधं कर्माह **-- नियतमिति त्रिभिः।** नियतं नित्यतया विहितं; सङ्गरहितमभिनिवेशशून्यं; अरागद्वेषतः पुत्रादिप्रीत्या वा शत्रुद्वेषेण वा यत्कृतं न भवति फलं प्राप्तुमिच्छतीति फलप्रेप्सुस्तद्विलक्षणेन निष्कामेण कर्त्रा यत्कृतं कर्म,तत्सात्त्विकमुच्यते।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/23_niyataM.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+त्रिविधं ज्ञानम् उक्त्वा त्रिविधं कर्माह - नियतं नित्यतया विहितं सङ्ग-रहितम् अभिनिवेश-शून्यम् अतएवाराग-द्वेषतो राग-द्वेषाभ्यां विनैव कृतम् अफलेप्सुना फलाकाङ्क्षा-रहितेनैव कर्त्रा कृतं कर्म यत् सात्त्विकम् ॥२३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ कर्म-त्रैविध्यम् आह - नियतम् इति त्रिभिः । नियतं स्व-वर्णाश्रम-विहितम् । सङ्ग-रहितम् कर्तृत्वाभिनिवेश-वर्जितम् । अराग-द्वेषतः कृतं कीर्तौ रागाद् अकीर्तौ द्वेषाच् च यन् न कृतम्, किन्त्व् ईश्वरार्चनतयिवाफल-प्रेप्सुना फलेच्छा-शून्येन यत् कर्म कृतं तत् सात्त्विकम् ॥२३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/23_niyataM.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं कर्मानुष्ठातुर्ज्ञानांशेन गुणतस्त्रैविध्यं प्रदर्श्येदानीं कर्मण एव गुणतस्त्रैविध्यमाहनियमिति । नियतं नित्यकर्तव्यतया विहितं, सङ्गरहितम्-सङ्गोऽहमस्य कर्ता फलभोक्तेत्यभिनिवेशस्तद्रहितम्, अरागद्वेषतः कृतं-रागोऽनेन लोकपूजास्तुत्यादि प्राप्स्यामीति प्रीतिविशेषः, द्वेषः शत्रुमरणायनिष्टचिन्तनं, ताभ्यां न कृतमिति । अफलप्रेप्सुना स्त्रीपुत्रधनादिफलाभिलापरहितेन कर्त्रा यत्कृतं कर्म तत्सात्त्विकमुच्यते ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अथ कर्मणः सात्त्विकादिभेदमाह । नियतं शास्त्रनियमप्राप्तं सङ्गअरागद्वेषतः रागद्वेषमन्तरा कृतं यत्कर्म तत् सात्विकमुच्यते ॥ २३ ॥
+</details>
 
 </details>
 
@@ -522,8 +573,7 @@ The enjoined duty which is performed without attachment, without love or hatred,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.23 The daily obligatory action which is performed without attachment and without likes or dislikes by one who does not hanker for rewards,
-that is said to be born of sattva.
+18.23 The daily obligatory action which is performed without attachment and without likes or dislikes by one who does not hanker for rewards, that is said to be born of sattva.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -533,8 +583,7 @@ that is said to be born of sattva.
 
 <details><summary>शङ्करनारायणः</summary>
 
-18.23. The object that has been acired with determination, without attachment and without desire or hatred, by one who does not crave to reap the fruit \[of his action\] - that is declared to be of the Sattva
-(Strand).
+18.23. The object that has been acired with determination, without attachment and without desire or hatred, by one who does not crave to reap the fruit \[of his action\] - that is declared to be of the Sattva (Strand).
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -544,19 +593,58 @@ that is said to be born of sattva.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.23 नियतम् ordained; सङ्गरहितम् free from attachment; अरागद्वेषतः
-without love or hatred; कृतम् done; अफलप्रेप्सुना by one not desirous of the fruit; कर्म action; यत् which; तत् that; सात्त्विकम् Sattvic (pure);
-ुच्यते is declared.Commentary Niyatam Ordained Obligatory. One is not excited to perform an obligatory action through love or hatred.This is a pure act. The performer of such pure action experiences great joy. He does his duty or any other work wholeheartedly not caring for the reward but offering it willingly at the feet of the Lord. He works in accordancw with the dictates of the scriptures. Now I will explain to thee; O Arjuna; the nature of action which is Rajasic or passionate. Do thou listen to Me with rapt attention.
+18.23 नियतम् ordained; सङ्गरहितम् free from attachment; अरागद्वेषतः without love or hatred; कृतम् done; अफलप्रेप्सुना by one not desirous of the fruit; कर्म action; यत् which; तत् that; सात्त्विकम् Sattvic (pure); ुच्यते is declared.Commentary Niyatam Ordained Obligatory. One is not excited to perform an obligatory action through love or hatred.This is a pure act. The performer of such pure action experiences great joy. He does his duty or any other work wholeheartedly not caring for the reward but offering it willingly at the feet of the Lord. He works in accordancw with the dictates of the scriptures. Now I will explain to thee; O Arjuna; the nature of action which is Rajasic or passionate. Do thou listen to Me with rapt attention.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 An action that is ordained, performed without attachment, free from attraction or repulsion, by one not coveting its fruit, is declared to be Sāttvika.
+
+Now the threefold action is being described in the three verses beginning with: An action etc. An action that is ordained, prescribed as a regular rite, performed without attachment, without hankering; free from attraction or repulsion, which is not done out of love for one's son etc., or hatred towards one's enemy; by one not coveting its fruit, i e., a disinterested agent, as opposed to one who desires its fruit, is declared to be Sāttvika.
 </details>
 
 <details><summary>Telang</summary>
 
 That action is called good, which is prescribed, which is devoid of attachment, which is not done from (motives of) affection or aversion, (and which is done) by one not wishing for the fruit. That is described as passionate, which (occasions) much trouble, is performed by one who wishes for objects of desire, or one who is full of egotism.
+</details>
+
+<details><summary>Ganguli</summary>
+
+The action which is prescribed (by the scriptures), (done) without attachment, performed without desires and aversion, by one who longeth not for (its) fruit, is said to be of the quality of goodness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+An ordained action done without love or hatred by one not desirous of the fruit and free from attachment, is declared to be Sâttvika.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.23–25)*
+
+There is "right" Action: that which- being enjoined-  
+Is wrought without attachment, passionlessly,  
+For duty, not for love, nor hate, nor gain.  
+There is "vain" Action: that which men pursue  
+Aching to satisfy desires, impelled  
+By sense of self, with all-absorbing stress:  
+This is of Rajas- passionate and vain.  
+There is "dark" Action: when one doth a thing  
+Heedless of issues, heedless of the hurt  
+Or wrong for others, heedless if he harm  
+His own soul- 'tis of Tamas, black and bad!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+An action which is ordained, done by one undesirous of fruit, devoid of attachment, without love or hate, that is called pure.(23)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+An action which is ordained, done by one undesirous of fruit, devoid of attachment, without love or hate, that is called pure.
+
+**नियतं** prescribed; **संगरहितं = संगेन रहितं** by (of) attachment, devoid; **अरागद्वेषतः = न रागात् वा** **द्वेषात् वा इति** not, from love, or, from hate, or, thus; **कृतं** done; **अफलप्रेप्सुना = न फलस्य प्रेप्सुना** not, of fruit, by desirer; **कर्म** action; **यत्** which; **तत्** that; **सात्विकम्** sâtvic; **उच्यते**isealled.
 </details>
 </details>
 
@@ -567,78 +655,40 @@ That action is called good, which is prescribed, which is devoid of attachment, 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.23।। जो कर्म शास्त्रविधिसे नियत किया हुआ और कर्तृत्वाभिमानसे रहित हो
-तथा फलेच्छारहित मनुष्यके द्वारा बिना राग-द्वेषके किया हुआ हो, वह
-सात्त्विक कहा जाता है।
+॥18.23॥ जो कर्म शास्त्रविधिसे नियत किया हुआ और कर्तृत्वाभिमानसे रहित हो तथा फलेच्छारहित मनुष्यके द्वारा बिना राग-द्वेषके किया हुआ हो, वह सात्त्विक कहा जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.23।।***व्याख्या --***  **नियतं सङ्गरहितम् ৷৷. सात्त्विकमुच्यते
---** जिस व्यक्तिके लिये वर्ण और आश्रमके अनुसार जिस परिस्थितिमें और जिस
-समय शास्त्रोंने जैसा करनेके लिये कहा है; उसके लिये वह कर्म नियत हो जाता
-है। यहाँ **नियतम्** पदसे एक तो कर्मोंका स्वरूप बताया है और दूसरे;
-शास्त्रनिषिद्ध कर्मका निषेध किया है।  
+॥18.23॥***व्याख्या --***  **नियतं सङ्गरहितम् … सात्त्विकमुच्यते --** जिस व्यक्तिके लिये वर्ण और आश्रमके अनुसार जिस परिस्थितिमें और जिस समय शास्त्रोंने जैसा करनेके लिये कहा है; उसके लिये वह कर्म नियत हो जाता है। यहाँ **नियतम्** पदसे एक तो कर्मोंका स्वरूप बताया है और दूसरे; शास्त्रनिषिद्ध कर्मका निषेध किया है।  
   
-**सङ्गरहितम्** पदका तात्पर्य है कि वह नियतकर्म कर्तृत्वाभिमानसे रहित
-होकर किया जाय। कर्तृत्वाभिमानसे रहित कहनेका भाव है कि जैसे वृक्ष आदिमें
-मूढ़ता होनेके कारण उनको कर्तृत्वका भान नहीं होता; पर उनकी भी ऋतु आनेपर
-पत्तोंका झड़ना; नये पत्तोंका निकलना; शाखा कटनेपर घावका मिल जाना;
-शाखाओंका बढ़ना; फलफूलका लगना आदि सभी क्रियाएँ समष्टि शक्तिके द्वारा
-अपनेआप ही होती हैं ऐसे ही इन सभी शरीरोंका बढ़नाघटना; खानापीना; चलनाफिरना
-आदि सभी क्रियाएँ भी समष्टि शक्तिके द्वारा अपनेआप हो रही हैं। इन
-क्रियाओँके साथ न अभी कोई सम्बन्ध है; न पहले कोई सम्बन्ध था और न आगे ही
-कोई सम्बन्ध होगा। इस प्रकार जब साधकको प्रत्यक्ष अनुभव हो जाता है; तो फिर
-उसमें कर्तृत्व नहीं रहता। कर्तृत्व न रहनेपर उसके द्वारा जो कर्म होता है;
-वह सङ्गरहित अर्थात् कर्तृत्वाभिमानरहित ही होता है। ,यहाँ साङ्ख्यप्रकरणमें
-कर्तृत्वका त्याग मुख्य होनेसे और आगे **अरागद्वेषतः कृतम्** पदोंमें भी
-आसक्तिके त्यागकी बात आनेसे यहाँ **सङ्गरहितम्** पदका अर्थ
-कर्तृत्वअभिमानरहित लिया गया है **(टिप्पणी प₀ 905)**।**अरागद्वेषतः
-कृतम्** पदोंका तात्पर्य है कि रागद्वेषसे रहित हो करके कर्म किया जाय
-अर्थात् कर्मका ग्रहण रागपूर्वक न हो और कर्मका त्याग द्वेषपूर्वक न हो तथा
-कर्म करनेके जितने साधन (शरीर; इन्द्रियाँ; अन्तःकरण आदि) हैं; उनमें भी
-रागद्वेष न हो।**अरागद्वेषतः** पदसे वर्तमानमें रागका अभाव बताया है और
-**अफलप्रेप्सुना** पदसे भविष्यमें रागका अभाव बताया है। तात्पर्य यह है कि
-भविष्यमें मिलनेवाले फलकी इच्छासे रहित मनुष्यके द्वारा कर्म किया जाय
-अर्थात् क्रिया और पदार्थोंसे निर्लिप्त रहते हुए असङ्गतापूर्वक कर्म किया
-जाय तो वह सात्त्विक कहा जाता है। इस सात्त्विक कर्ममें सात्त्विकता तभीतक
-है; जबतक अत्यन्त सूक्ष्मरूपसे भी प्रकृतिके साथ सम्बन्ध है। जब प्रकृतिसे
-सर्वथा सम्बन्धविच्छेद हो जाता है; तब यह कर्म अकर्म हो जाता है।  
+**सङ्गरहितम्** पदका तात्पर्य है कि वह नियतकर्म कर्तृत्वाभिमानसे रहित होकर किया जाय। कर्तृत्वाभिमानसे रहित कहनेका भाव है कि जैसे वृक्ष आदिमें मूढ़ता होनेके कारण उनको कर्तृत्वका भान नहीं होता; पर उनकी भी ऋतु आनेपर पत्तोंका झड़ना; नये पत्तोंका निकलना; शाखा कटनेपर घावका मिल जाना; शाखाओंका बढ़ना; फलफूलका लगना आदि सभी क्रियाएँ समष्टि शक्तिके द्वारा अपनेआप ही होती हैं ऐसे ही इन सभी शरीरोंका बढ़नाघटना; खानापीना; चलनाफिरना आदि सभी क्रियाएँ भी समष्टि शक्तिके द्वारा अपनेआप हो रही हैं। इन क्रियाओँके साथ न अभी कोई सम्बन्ध है; न पहले कोई सम्बन्ध था और न आगे ही कोई सम्बन्ध होगा। इस प्रकार जब साधकको प्रत्यक्ष अनुभव हो जाता है; तो फिर उसमें कर्तृत्व नहीं रहता। कर्तृत्व न रहनेपर उसके द्वारा जो कर्म होता है; वह सङ्गरहित अर्थात् कर्तृत्वाभिमानरहित ही होता है। ,यहाँ साङ्ख्यप्रकरणमें कर्तृत्वका त्याग मुख्य होनेसे और आगे **अरागद्वेषतः कृतम्** पदोंमें भी आसक्तिके त्यागकी बात आनेसे यहाँ **सङ्गरहितम्** पदका अर्थ कर्तृत्वअभिमानरहित लिया गया है **(टिप्पणी प॰ 905)**।**अरागद्वेषतः कृतम्** पदोंका तात्पर्य है कि रागद्वेषसे रहित हो करके कर्म किया जाय अर्थात् कर्मका ग्रहण रागपूर्वक न हो और कर्मका त्याग द्वेषपूर्वक न हो तथा कर्म करनेके जितने साधन (शरीर; इन्द्रियाँ; अन्तःकरण आदि) हैं; उनमें भी रागद्वेष न हो।**अरागद्वेषतः** पदसे वर्तमानमें रागका अभाव बताया है और **अफलप्रेप्सुना** पदसे भविष्यमें रागका अभाव बताया है। तात्पर्य यह है कि भविष्यमें मिलनेवाले फलकी इच्छासे रहित मनुष्यके द्वारा कर्म किया जाय अर्थात् क्रिया और पदार्थोंसे निर्लिप्त रहते हुए असङ्गतापूर्वक कर्म किया जाय तो वह सात्त्विक कहा जाता है। इस सात्त्विक कर्ममें सात्त्विकता तभीतक है; जबतक अत्यन्त सूक्ष्मरूपसे भी प्रकृतिके साथ सम्बन्ध है। जब प्रकृतिसे सर्वथा सम्बन्धविच्छेद हो जाता है; तब यह कर्म अकर्म हो जाता है।  
   
 ***सम्बन्ध --***  अब राजस कर्मका वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.23।। त्रिविध कर्मों में सात्त्विक कर्म सर्वश्रेष्ठ है; जो कर्ता के
-मन में शान्ति तथा उसके कर्मक्षेत्र में सामञ्जस्य उत्पन्न करता है। प्राय
-मनुष्य फल में आसक्त होकर अपने व्यक्तिगत राग और द्वेष से प्रेरित होकर
-कर्म करता है। परन्तु यहाँ कहा गया है कि नियत अर्थात् कर्तव्य कर्म को
-अनासक्त भाव से तथा राग द्वेष से रहित होकर करने पर ही वह सात्त्विक कर्म
-कहलाता है। सात्त्विक पुरुष कर्म को इसीलिए करता है; क्योंकि कर्म कर्तव्य
-है और वही ईश्वर की पूजा है। ऐसी भावना और प्रेरणा से युक्त होने पर मनुष्य
-अपनी ही सामान्य कार्यकुशलता एवं श्रेष्ठता से कहीं अधिक ऊँचा उठ जाता है।
-अर्पण की भावना से किये गये कर्मों में राग और द्वेष का प्रश्न ही नहीं
-उठता। समस्त साधु सन्तों का सेवाकार्य इस तथ्य का प्रमाण है। अनेक अवसरों पर
-हम भी इसी भावना से कर्म करते हैं। ऐसा विशिष्ट उदाहरण; उस अवसर का है जब
-हमारे पैर में कोई चोट लग जाती है। उस समय हम झुक कर पैर को देखने लग जाते
-हैं और शरीर के समस्त अंग उसकी सेवा में जुट जाते हैं। इस सेवा कार्य में
-हम यह नहीं कह सकते कि हमें अपने पैर से अन्य अंगों की अपेक्षा अधिक प्रेम
-है। मनुष्य अपने सम्पूर्ण शरीर में निवास करता है और उसके लिए शरीर के सभी
-अंग समान होते हैं। इसी प्रकार; जो सात्त्विक पुरुष एकमेव अद्वितीय;
-सच्चित्स्वरूप सर्वव्यापी परमात्मा को आत्मस्वरूप में पहचान लेता है; तो उस
-पुरुष के लिए कोढ़ी और राजकुमार; स्वस्थ और अस्वस्थ; दरिद्र और सम्पन्न ये
-सभी लोग अपने आध्यात्मिक शरीर के विभिन्न अंगों के समान ही प्रतीत होते
-हैं। ऐसा पुरुष अनुप्राणित आनन्द और कृतार्थता की भावना से जगत् की सेवा
-करता है। इस प्रकार; सात्त्विक कर्मों की पूर्णता उनके करने में ही होती है।
-फलप्राप्ति का विचार भी उसमें उत्पन्न नहीं होता है।
+॥18.23॥ त्रिविध कर्मों में सात्त्विक कर्म सर्वश्रेष्ठ है; जो कर्ता के मन में शान्ति तथा उसके कर्मक्षेत्र में सामञ्जस्य उत्पन्न करता है। प्राय मनुष्य फल में आसक्त होकर अपने व्यक्तिगत राग और द्वेष से प्रेरित होकर कर्म करता है। परन्तु यहाँ कहा गया है कि नियत अर्थात् कर्तव्य कर्म को अनासक्त भाव से तथा राग द्वेष से रहित होकर करने पर ही वह सात्त्विक कर्म कहलाता है। सात्त्विक पुरुष कर्म को इसीलिए करता है; क्योंकि कर्म कर्तव्य है और वही ईश्वर की पूजा है। ऐसी भावना और प्रेरणा से युक्त होने पर मनुष्य अपनी ही सामान्य कार्यकुशलता एवं श्रेष्ठता से कहीं अधिक ऊँचा उठ जाता है। अर्पण की भावना से किये गये कर्मों में राग और द्वेष का प्रश्न ही नहीं उठता। समस्त साधु सन्तों का सेवाकार्य इस तथ्य का प्रमाण है। अनेक अवसरों पर हम भी इसी भावना से कर्म करते हैं। ऐसा विशिष्ट उदाहरण; उस अवसर का है जब हमारे पैर में कोई चोट लग जाती है। उस समय हम झुक कर पैर को देखने लग जाते हैं और शरीर के समस्त अंग उसकी सेवा में जुट जाते हैं। इस सेवा कार्य में हम यह नहीं कह सकते कि हमें अपने पैर से अन्य अंगों की अपेक्षा अधिक प्रेम है। मनुष्य अपने सम्पूर्ण शरीर में निवास करता है और उसके लिए शरीर के सभी अंग समान होते हैं। इसी प्रकार; जो सात्त्विक पुरुष एकमेव अद्वितीय; सच्चित्स्वरूप सर्वव्यापी परमात्मा को आत्मस्वरूप में पहचान लेता है; तो उस पुरुष के लिए कोढ़ी और राजकुमार; स्वस्थ और अस्वस्थ; दरिद्र और सम्पन्न ये सभी लोग अपने आध्यात्मिक शरीर के विभिन्न अंगों के समान ही प्रतीत होते हैं। ऐसा पुरुष अनुप्राणित आनन्द और कृतार्थता की भावना से जगत् की सेवा करता है। इस प्रकार; सात्त्विक कर्मों की पूर्णता उनके करने में ही होती है। फलप्राप्ति का विचार भी उसमें उत्पन्न नहीं होता है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.23।। जो कर्म (शास्त्रविधि से) नियत और संगरहित है, तथा फल को न चाहने
-वाले पुरुष के द्वारा बिना किसी राग द्वेष के किया गया है, वह (कर्म)
-सात्त्विक कहा जाता है।।
+॥18.23॥ जो कर्म (शास्त्रविधि से) नियत और संगरहित है, तथा फल को न चाहने वाले पुरुष के द्वारा बिना किसी राग द्वेष के किया गया है, वह (कर्म) सात्त्विक कहा जाता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जो कर्म शास्त्रविधिसे नियत किया हुआ और कर्तापनके अभिमानसे रहित हो तथा फल न चाहनेवाले पुरुषद्वारा बिना राग-द्वेषके किया गया हो[६]—वह सात्त्विक कहा जाता है[७]॥२३॥
+
+[६]:कर्मोंके फलस्वरूप इस लोक और परलोकके जितने भी भोग हैं, उनमें ममता और आसक्तिका अभाव हो जानेके कारण जिसको किंचिन्मात्र भी उन भोगोंकी आकांक्षा नहीं रही है, जो किसी भी कर्मसे अपना कोई भी स्वार्थ सिद्ध करना नहीं चाहता, जो अपने लिये किसी भी वस्तुकी आवश्यकता नहीं समझता—ऐसे पुरुषद्वारा होनेवाले जो कर्म राग-द्वेषके बिना केवल लोकसंग्रहके लिये होते हैं—उन कर्मोंको ‘बिना राग-द्वेषके किया हुआ कर्म’ कहते हैं।
+
+[७]:इसी अध्यायके नवें श्लोकमें वर्णित सात्त्विक त्यागसे इस सात्त्विक कर्ममें यह विशेषता है कि इसमें कर्तापनके अभिमानका और राग-द्वेषका भी अभाव दिखलाया गया है; किंतु नवें श्लोकमें कर्मोंमें आसक्ति और फलेच्छाका त्याग ही बतलाया गया है, कर्तापनके अभावकी बात नहीं कही है, बल्कि कर्तव्यबुद्धिसे कर्मोंको करनेके लिये कहा है। दोनोंका ही फल तत्त्वज्ञानके द्वारा परमात्माकी प्राप्ति है; भेद केवल अनुष्ठानके प्रकारका है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.23॥ जो कर्म नियत है (कर्तव्य है), उसे संग रहित और बिना राग द्वेष के किया गया है, जिसे फल की इच्छा नहीं रख कर किया गया है, उस कर्म को सात्विक कहा जाता है ।
 </details>
 </details>
 

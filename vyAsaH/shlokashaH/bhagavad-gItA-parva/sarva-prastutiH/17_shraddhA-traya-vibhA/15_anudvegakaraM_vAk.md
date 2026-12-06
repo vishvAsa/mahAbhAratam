@@ -16,7 +16,7 @@ title = "15 अनुद्वेगकरं वाक्यम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/15_anudvegakaraM_vAk.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्।  
 स्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते॥17.15॥
@@ -33,6 +33,7 @@ title = "15 अनुद्वेगकरं वाक्यम्"
 ॥17.15॥ परेषाम् **अनुद्वेगकरं सत्यं प्रिय-हितं च यद् वाक्यं**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Verbal austerity consists in using words that do not hurt others, are true, are pleasing and are beneficial.
@@ -52,6 +53,7 @@ Verbal austerity consists in using words that do not hurt others, are true, are 
 **स्वाध्यायाभ्यसनं च** इत्य् एतद् **वाङ्मयं तप उच्यते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It also involves studying scriptural texts.
@@ -67,6 +69,8 @@ It also involves studying scriptural texts.
 <details><summary>Govindacharya</summary>
 
 'That is called Oral Austerity, which consists in inoffensive truthful speech sweet and soft, and the reading of the Sacred Writ.'
+
+That is called Oral Tapas, or Austerity of speech, which offends not others, and which consists in uttering truth, and pleasing (priya = sweet) and gentle (hitam = soft or comforting) language, and the recitations of Scriptures (svādhyāya).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -149,6 +153,13 @@ eligible. This is said to be जपयज्ञ्.
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Speaking without causing any hurt or fear and no emotional disturbance in others, always speaking the Truth, pleasant (agreeable), beneficial, practicing the recitation of the Vedhic Hymns etc…, is Austerity of Speech.
+
+(regarding speaking the Truth, the most appropriate teaching is in Manu-Smruthi: सत्यं ब्रूयात् प्रियं ब्रूयात् - न ब्रूयात् सत्यम् अप्रियम् - प्रियं च नानृतं ब्रूयात् - एष धर्मः सनातनः ॥ “ sathyam bruuyaath priyam bruuyaath – na bruuyaath sathyam-apriyam – priyam cha na-anRutham bruuyaath – esha Dharma: sanaathana: “ – Speak the truth, speak only that truth that is agreeable to others. Never speak that truth which is unpleasant to others. Never speak untruth even if it is pleasing to others - this is Good-Old Dharma).
+</details>
 </details>
 
 </div>
@@ -158,122 +169,163 @@ Sloka
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥17.15॥ --,**अनुद्वेगकरं** प्राणिनाम् अदुःखकरं **वाक्यं सत्यं प्रियहितं च यत्** प्रियहिते दृष्टाद् ऋष्टार्थे।  
-अनुद्वेगकरत्वादिभिः धर्मैः वाक्यं विशेष्यते।  
-विशेषण-धर्म-समुच्चयार्थः चशब्दः।  
-पर-प्रत्ययार्थं प्रयुक्तस्य वाक्यस्य सत्यप्रियहितानुद्वेगकरत्वानाम् अन्यतमेन द्वाभ्यां त्रिभिर् वा हीनता स्याद् यदि; न तद् वाङ्मयं तपः।  
-तथा सत्य-वाक्यस्य इतरेषाम् अन्यतमेन द्वाभ्यां त्रिभिर् वा विहीनतायां न वाङ्मय-तपस्त्वम्।  
-तथा प्रिय-वाक्यस्यापि इतरेषाम् अन्यतमेन द्वाभ्यां त्रिभिर् वा विहीनस्य न वाङ्मय-तपस्त्वम्।  
-तथा हित-वाक्यस्यापि इतरेषाम् अन्यतमेन द्वाभ्यां त्रिभिर् वा विहीनस्य न वाङ्मय-तपस्त्वम्।  
-किं पुनः तत् तपः यत् सत्यं वाक्यम् अनुद्वेगकरं प्रियं हितं च; तत् तपः वाङ्मयम् यथा शान्तो भव वत्स; स्वाध्यायं योगं च अनुतिष्ठ; तथा ते श्रेयो भविष्यति इति।  
-**स्वाध्यायाभ्यसनं चैव** यथाविधि **वाङ्मयं तपः उच्यते**॥
-</details>
+॥17.15॥ --,**अनुद्वेगकरं** प्राणिनाम् अदुःखकरं **वाक्यं सत्यं प्रियहितं च यत्** प्रियहिते दृष्टाद् ऋष्टार्थे।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.15॥ --,**अनुद्वेगकरं** प्राणिनाम् अदुःखकरं **वाक्यं सत्यं प्रियहितं च यत्** प्रियहिते दृष्टादृष्टार्थे। अनुद्वेगकरत्वादिभिः धर्मैः वाक्यं विशेष्यते। विशेषणधर्मसमुच्चयार्थः चशब्दः। परप्रत्ययार्थं प्रयुक्तस्य वाक्यस्य सत्यप्रियहितानुद्वेगकरत्वानाम् अन्यतमेन द्वाभ्यां त्रिभिर्वा हीनता स्याद्यदि; न तद्वाङ्मयं तपः। तथा सत्यवाक्यस्य इतरेषाम् अन्यतमेन द्वाभ्यां त्रिभिर्वा विहीनतायां न वाङ्मयतपस्त्वम्। तथा प्रियवाक्यस्यापि इतरेषाम् अन्यतमेन द्वाभ्यां त्रिभिर्वा विहीनस्य न वाङ्मयतपस्त्वम्। तथा हितवाक्यस्यापि इतरेषाम् अन्यतमेन द्वाभ्यां त्रिभिर्वा विहीनस्य न वाङ्मयतपस्त्वम्। किं पुनः तत् तपः यत् सत्यं वाक्यम् अनुद्वेगकरं प्रियं हितं च; तत् तपः वाङ्मयम् यथा शान्तो भव वत्स; स्वाध्यायं योगं च अनुतिष्ठ; तथा ते श्रेयो भविष्यति इति। **स्वाध्यायाभ्यसनं चैव** यथाविधि **वाङ्मयं तपः उच्यते**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-17.15 Yat, that; vakyam, speech; anudvegakaram, which causes no pain,
-which is not hurtful to creatures which is satyam, true; priya-hitam,
-agreeable and beneficial with regard to facts seen or unseen-. 'Speech'
-is alified by characteristics such as being not hurtful, etc. The ca
-(and) is used for grouping together the alifying characteristics. When a
-sentence is used in order to make another understand, if it happens to
-be avoid of one or two or three among the alities-truthfulness,
-agreeability, beneficialness, and non-hurtfulness-, then it is not
-austerity of speech. As in the case of a truthful utterance there would
-occur a want of austerity of speech if it be lacking in one or two or
-three of the others, so also in the case of an agreeable utterance there
-would be no austerity of speech were it ot be without one or two or
-three of the others; and similarly, there would be no austerity of
-speech even in a beneficial utterance which is without one or two or
-three of the others. What, again, is that austerity (of speech); That
-utterance which is true as also not hurtful, and is agreeable and
-beneficial, is the highest austerity of speech: As for example, the
-utterance, 'Be calm, my boy. Practise study and yoga. Thery you will
-gain the highest.' Svadhyaya-abhyasanam, the practice of the study of
-scriptures, as is enjoined; ca eva, as well; ucyate, in said to be;
-tapah, austerity; vanmayam, of speech.
+17.15 Yat, that; vakyam, speech; anudvegakaram, which causes no pain, which is not hurtful to creatures which is satyam, true; priya-hitam, agreeable and beneficial with regard to facts seen or unseen-. 'Speech' is alified by characteristics such as being not hurtful, etc.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.15॥ जो वचन किसी प्राणीके अन्तःकरणमें उद्वेगदुःख उत्पन्न करनेवाले
-नहीं हैं; तथा जो सत्य; प्रिय और हितकारक हैं अर्थात् इस लोक और परलोकमें
-सर्वत्र हित करनेवाले हैं; यहाँ उद्वेग न करनेवाले इत्यादि लक्षणोंसे
-वाक्यको विशेषित किया गया है और च शब्द सब लक्षणोंका समुच्चय बतलानेके लिये
-है ( अतः समझना चाहिये कि ) दूसरेको किसी बातका बोध करानेके लिये कहे हुए
-वाक्यमें यदि सत्यता; प्रियता; हितकारिता और अनुद्विग्नता -- इन सबका अथवा
-इनमेंसे किसी एक; दो या तीनका अभाव हो तो वह वाणीसम्बन्धी तप नहीं है। जैसे
-सत्य वाक्य यदि अन्य एक; दो या तीन गुणोंसे हीन हो तो वह वाणीका तप नहीं
-है; वैसे ही प्रिय वचन भी यदि अन्य एक; दो या तीन गुणोंसे हीन हो तो वह
-वाणीसम्बन्धी तप नहीं है; तथा हितकारक वचन भी यदि अन्य एक; दो या तीन
-गुणोंसे हीन हो तो वह वाणीका तप नहीं है। पू₀ -- तो फिर वह वाणीका तप कौनसा
-है उ₀ -- जो वचन सत्य हो और उद्वेग करनेवाला न हो तथा प्रिय और हितकर भी
-हो; वह वाणीसम्बन्धी परम तप है। जैसे; हे वत्स तू शान्त हो स्वाध्याय और
-योगमें स्थित हो; इससे तेरा कल्याण होगा इत्यादि वचन हैं तथा यथाविधि
-स्वाध्यायका अभ्यास करना भी वाणीसम्बन्धी तप कहा जाता है।
+॥17.15॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.15॥ संप्रति वाङ्मयं तपो व्यपदिशति -- **अनुद्वेगकरमिति।** सत्यं
-यथादृष्टार्थवचनं; प्रियं श्रुतिसुखं; हितं परिणामपथ्यम्।
-प्रियहितयोर्विधान्तरेण विभागमाह -- **प्रियेति।** कथमत्र
-विशेषणविशेष्यत्वं तदाह -- **अनुद्वेगेति।** विशेषणानां
-धर्माणामनुद्वेगकरत्वादीनां विशेषणवाक्येन समुदितानां परस्परमपि
-समुच्चयद्योती चकार इत्याह -- **विशेषणेति।** किमिति वाक्यमेतैर्विशेष्यते
-किमिति वा तेषां मिथः समुच्चयस्तत्राह -- **परेति।** यद्यपि (विधायक)
-वाक्यमात्रस्याविशेषितस्य वाङ्मयतपस्त्वानुपपत्तिस्तथापि सत्यवाक्यस्य
-विशेषणान्तराभावेऽपि वाङ्मयतपस्त्वमित्याशङ्क्याह -- **तथेति।** तथापि
-परिणामपथ्यं वाक्यमात्रं तथा भविष्यति नेत्याह -- **तथा हितेति।** कीदृक्
-तर्हि तपोवाङ्मयमिति प्रश्नपूर्वकं विशदयति -- **किं पुनरिति।** विशिष्टे
-वाङ्मये तपसि दृष्टान्तमाह -- **यथेति।** प्राङ्मुखत्वं
-पवित्रपाणित्वमित्यादिविधानमनतिक्रम्य स्वाध्यायस्यावर्तनमपि वाङ्मये
-तपस्यन्तर्भवतीत्याह -- **स्वाध्यायेति।** वाक्प्राचुर्येण
-प्रस्तुतास्मिन्निति वाङ्मयं वाक्प्रधानमित्यर्थः।
+॥17.15॥ संप्रति वाङ्मयं तपो व्यपदिशति -- **अनुद्वेगकरमिति।** सत्यं यथादृष्टार्थवचनं; प्रियं श्रुतिसुखं; हितं परिणामपथ्यम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वाक्काऩदु ऎन्द ऒरु पिराणियैयुम् (कलक्कम्) तुक्कम् सॆय् यक्कूडादु। (अऩुत्वेगम्) अव्वाऱेऎदिरिलुम् मऱैमुगमाग वुम् कूऱुम् वाक्कियङ्गळ् उण्मैयाऩदायुम्, पिरियमाऩदायुम्, ऒरुवरुक्कु हिदत्तै अळिप्पदायुम् इरुक्कवेण्डुम्। इङ्गु अऩुत्वेगम् मुदलिय तर्मङ्गळ् (लक्षणङ्गळ्) कूऱप्पट्टदु। सप्तमाऩदु ऎल्ला लक्षणङ्गळैयुम् ऒऩ्ऱुबडुत्तुवदऱ्काग ऎऩ्ऱु अऱियवेण्डुम्। मऱ्ऱवर्गळुक्कु अदिल् उऱुदि एऱ्पडुत्तु वदऱ्काग (अऱियप्पडुत्तुवदऱ्काग) उण्मैयाऩदायुम्, पिरिय माऩदायुम् हिदमाऩदायुम् ऒरुवरुक्कु कलक्कम् एऱ्पडाद वार्त्तैगळिल् ऒऩ्ऱु, इरण्डु अल्लदु मूऩ्ऱुम् विट्टालो अदु वाङ्मय तबसागादु।
+
+</details>
+
+</details>
+
+  
+अनुद्वेगकरत्वादिभिः धर्मैः वाक्यं विशेष्यते।   
+विशेषण-धर्म-समुच्चयार्थः चशब्दः।   
+पर-प्रत्ययार्थं प्रयुक्तस्य वाक्यस्य सत्यप्रियहितानुद्वेगकरत्वानाम् अन्यतमेन द्वाभ्यां त्रिभिर् वा हीनता स्याद् यदि; न तद् वाङ्मयं तपः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The ca (and) is used for grouping together the alifying characteristics. When a sentence is used in order to make another understand, if it happens to be avoid of one or two or three among the alities-truthfulness, agreeability, beneficialness, and non-hurtfulness-, then it is not austerity of speech.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो वचन किसी प्राणीके अन्तःकरणमें उद्वेगदुःख उत्पन्न करनेवाले नहीं हैं; तथा जो सत्य; प्रिय और हितकारक हैं अर्थात् इस लोक और परलोकमें सर्वत्र हित करनेवाले हैं; यहाँ उद्वेग न करनेवाले इत्यादि लक्षणोंसे वाक्यको विशेषित किया गया है और च शब्द सब लक्षणोंका समुच्चय बतलानेके लिये है ( अतः समझना चाहिये कि ) दूसरेको किसी बातका बोध करानेके लिये कहे हुए वाक्यमें यदि सत्यता; प्रियता; हितकारिता और अनुद्विग्नता -- इन सबका अथवा इनमेंसे किसी एक; दो या तीनका अभाव हो तो वह वाणीसम्बन्धी तप नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रियहितयोर्विधान्तरेण विभागमाह -- **प्रियेति।** कथमत्र विशेषणविशेष्यत्वं तदाह -- **अनुद्वेगेति।** विशेषणानां धर्माणामनुद्वेगकरत्वादीनां विशेषणवाक्येन समुदितानां परस्परमपि समुच्चयद्योती चकार इत्याह -- **विशेषणेति।** किमिति वाक्यमेतैर्विशेष्यते किमिति वा तेषां मिथः समुच्चयस्तत्राह -- **परेति।**
+
+</details>
+
+</details>
+
+  
+तथा सत्य-वाक्यस्य इतरेषाम् अन्यतमेन द्वाभ्यां त्रिभिर् वा विहीनतायां न वाङ्मय-तपस्त्वम्।   
+तथा प्रिय-वाक्यस्यापि इतरेषाम् अन्यतमेन द्वाभ्यां त्रिभिर् वा विहीनस्य न वाङ्मय-तपस्त्वम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As in the case of a truthful utterance there would occur a want of austerity of speech if it be lacking in one or two or three of the others, so also in the case of an agreeable utterance there would be no austerity of speech were it ot be without one or two or three of the others; and similarly, there would be no austerity of speech even in a beneficial utterance which is without one or two or three of the others.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे सत्य वाक्य यदि अन्य एक; दो या तीन गुणोंसे हीन हो तो वह वाणीका तप नहीं है; वैसे ही प्रिय वचन भी यदि अन्य एक; दो या तीन गुणोंसे हीन हो तो वह वाणीसम्बन्धी तप नहीं है; तथा हितकारक वचन भी यदि अन्य एक; दो या तीन गुणोंसे हीन हो तो वह वाणीका तप नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यद्यपि (विधायक) वाक्यमात्रस्याविशेषितस्य वाङ्मयतपस्त्वानुपपत्तिस्तथापि सत्यवाक्यस्य विशेषणान्तराभावेऽपि वाङ्मयतपस्त्वमित्याशङ्क्याह -- **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु उण्मैयाऩ वाक्काऩदु ऎव्वाऱु मऱ्ऱ ऒऩ्ऱो, इरण्डो अल्लदु मूऩ्ऱो इल्लामल् पोऩाल् वाङ्मय तबस् आगादो अव्वाऱेबिरिय वाक्किऩालुम्, मऱ्ऱ ऒऩ्ऱो, इरण्डो अल्लदु मूऩ्ऱो लक्षणङ्गळ् कुऱैन्दाल् अदु वाङ्मय तबस् आगादु।अव्वाऱे हिदम् ऎऩ्ऱ वार्त्तैयिलुम् मऱ्ऱऒऩ्ऱो, इरण्डो, अल्लदु मूऩ्ऱो इल्लाविडिल् वाङ्मय तबस् आगादु।
+
+</details>
+
+</details>
+
+  
+तथा हित-वाक्यस्यापि इतरेषाम् अन्यतमेन द्वाभ्यां त्रिभिर् वा विहीनस्य न वाङ्मय-तपस्त्वम्।   
+किं पुनः तत् तपः यत् सत्यं वाक्यम् अनुद्वेगकरं प्रियं हितं च; तत् तपः वाङ्मयम् यथा शान्तो भव वत्स; स्वाध्यायं योगं च अनुतिष्ठ; तथा ते श्रेयो भविष्यति इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- तो फिर वह वाणीका तप कौनसा है उ॰ -- जो वचन सत्य हो और उद्वेग करनेवाला न हो तथा प्रिय और हितकर भी हो; वह वाणीसम्बन्धी परम तप है। जैसे; हे वत्स तू शान्त हो स्वाध्याय और योगमें स्थित हो; इससे तेरा कल्याण होगा इत्यादि वचन हैं तथा यथाविधि स्वाध्यायका अभ्यास करना भी वाणीसम्बन्धी तप कहा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि परिणामपथ्यं वाक्यमात्रं तथा भविष्यति नेत्याह -- **तथा हितेति।** कीदृक् तर्हि तपोवाङ्मयमिति प्रश्नपूर्वकं विशदयति -- **किं पुनरिति।** विशिष्टे वाङ्मये तपसि दृष्टान्तमाह -- **यथेति।** प्राङ्मुखत्वं पवित्रपाणित्वमित्यादिविधानमनतिक्रम्य स्वाध्यायस्यावर्तनमपि वाङ्मये तपस्यन्तर्भवतीत्याह -- **स्वाध्यायेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु आऩाल् अन्द वाङ्मय तबस् ऎदु?
+
+ऎदु सत्यमाऩदायुम्, कलक्कत्तै उण्डुबण्णाददायुम्, ऒरुवरुक्कु हिदत्तैक् कॊडुप्पदायुम् उळ्ळदो अन्द वाक्के वाङ्मय तबस् आगुम्। हे वत्स! ऎव्वाऱु नी सान्द माय् इरु। ओदुदलैयुम्, योगत्तैयुम् उडैयवऩाय् इरु ऎऩ्बदु पोल् अवैगळ् नऩ्मैयै उण्डाक्कुम्। ऎव्वाऱु सास्ति रत्तिल् विदिक्कप्पट्टदो अव्वाऱु ओदुदलुम्, अप्यासम् सॆय्द लुम् वाङ्मय तबस् आगुम्।
+
+</details>
+
+</details>
+
+  
+**स्वाध्यायाभ्यसनं चैव** यथाविधि **वाङ्मयं तपः उच्यते**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What, again, is that austerity (of speech); That utterance which is true as also not hurtful, and is agreeable and beneficial, is the highest austerity of speech: As for example, the utterance, 'Be calm, my boy. Practise study and yoga. Thery you will gain the highest.' Svadhyaya-abhyasanam, the practice of the study of scriptures, as is enjoined; ca eva, as well; ucyate, in said to be; tapah, austerity; vanmayam, of speech.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वाक्प्राचुर्येण प्रस्तुतास्मिन्निति वाङ्मयं वाक्प्रधानमित्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥17.15॥ प्रियं च तत् हितं च प्रियहितम्।  
-श्रवण-काले परिणामे च
-सुखदम् इत्य् अर्थः।
+श्रवण-काले परिणामे च सुखदम् इत्य् अर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.15॥ शारीरं तप उक्त्वा वाक्-प्रधानैः कर्त्रादिभिः साध्यं तद् आह --
-अनुद्वेगकरम् इति।  
-कस्याप्युद्वेगकरं दुःख-जनकं न भवतीति तत् सत्यं
-यथादृष्टार्थ-प्रतिपादकं प्रियं दृष्टार्थं  
-उच्चारण-काले श्रोतुः श्रुति-सुखं;
-हितम् अदृष्टार्थं परिणाम-पथ्यं विशेषण-धर्माणाम् अनुद्वेगकरत्वादीनां विशेष्येण
-वाक्येन समुच्चितानां परस्पर-समुच्चयद्योतनार्थश्चकारः।
-सत्यप्रियहितानुद्वेगकरत्वानामन्यतमेन द्वाभ्यां त्रिभिर् वा हीनतारहितं
-सत्यत्वादि-विशेषण-चतुष्टयेन विशिष्टं वाक्यं यथा -- शान्तो भव वत्स
-स्वाध्यायं योगं चानुतिष्ठ तथा ते श्रेयोभविष्यतीति।  
-स्वाध्यायाभ्यसनं चैव
-प्राङ्युखत्वं पवित्र-पाणित्वमित्यादि-विधानम् अनतिक्रम्य स्वाध्यायस्यावर्तनं च
-वाङ्गयं वाक्-प्राचुर्येण प्रस्तुतास्मिन्निति वाङ्ग्यं
-वाक्-प्रधानमित्य् अर्थः।
+॥17.15॥ शारीरं तप उक्त्वा वाक्-प्रधानैः कर्त्रादिभिः साध्यं तद् आह -- अनुद्वेगकरम् इति।  
+कस्याप्युद्वेगकरं दुःख-जनकं न भवतीति तत् सत्यं यथादृष्टार्थ-प्रतिपादकं प्रियं दृष्टार्थं  
+उच्चारण-काले श्रोतुः श्रुति-सुखं; हितम् अदृष्टार्थं परिणाम-पथ्यं विशेषण-धर्माणाम् अनुद्वेगकरत्वादीनां विशेष्येण वाक्येन समुच्चितानां परस्पर-समुच्चयद्योतनार्थश्चकारः। सत्यप्रियहितानुद्वेगकरत्वानामन्यतमेन द्वाभ्यां त्रिभिर् वा हीनतारहितं सत्यत्वादि-विशेषण-चतुष्टयेन विशिष्टं वाक्यं यथा -- शान्तो भव वत्स स्वाध्यायं योगं चानुतिष्ठ तथा ते श्रेयोभविष्यतीति।  
+स्वाध्यायाभ्यसनं चैव प्राङ्युखत्वं पवित्र-पाणित्वमित्यादि-विधानम् अनतिक्रम्य स्वाध्यायस्यावर्तनं च वाङ्गयं वाक्-प्राचुर्येण प्रस्तुतास्मिन्निति वाङ्ग्यं वाक्-प्रधानमित्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥17.15॥ अनुद्वेगेति।  
-अनुद्वेग-करं न कस्यचिद् दुःखकरं; सत्यं
-प्रमाण-मूलम् अबाधितार्थं; प्रियं श्रोतुस् तत्-काल-श्रुति-सुखं; हितं परिणामे
-सुखकरं; चकारो विशेषणानां समुच्चयार्थः।  
-अनुद्वेगकरत्वादि-विशेषण-चतुष्टयेन
-विशिष्टं नत्वेकेनापि विशेषणेन न्यूनं यद् वाक्यं यथा शान्तो भव वत्स
-स्वाध्यायं योगं चानुतिष्ठ तथा ते श्रेयो भविष्यतीत्यादि तद् वाङ्मयं वाचिकं
-तपः शारीरवत् स्वाध्यायाभ्यसनं च यथा-विधि-वेदाभ्यासश् च वाङ्मयं तप उच्यते।
-एव कारः प्राक् विशेषण-समुच्चयावधारणे व्याख्यातः।
+अनुद्वेग-करं न कस्यचिद् दुःखकरं; सत्यं प्रमाण-मूलम् अबाधितार्थं; प्रियं श्रोतुस् तत्-काल-श्रुति-सुखं; हितं परिणामे सुखकरं; चकारो विशेषणानां समुच्चयार्थः।  
+अनुद्वेगकरत्वादि-विशेषण-चतुष्टयेन विशिष्टं नत्वेकेनापि विशेषणेन न्यूनं यद् वाक्यं यथा शान्तो भव वत्स स्वाध्यायं योगं चानुतिष्ठ तथा ते श्रेयो भविष्यतीत्यादि तद् वाङ्मयं वाचिकं तपः शारीरवत् स्वाध्यायाभ्यसनं च यथा-विधि-वेदाभ्यासश् च वाङ्मयं तप उच्यते। एव कारः प्राक् विशेषण-समुच्चयावधारणे व्याख्यातः।
 </details>
 
 <details><summary>रामरायः - १५</summary>
@@ -331,6 +383,10 @@ tapah, austerity; vanmayam, of speech.
 <details><summary>Mahadeva Sastri</summary>
 
 The speech which causes no excitement and is true, as also pleasant and beneficial, and also the practice of sacred recitation, are said to form the austerity of speech.
+
+Excitement: pain to living beings. Pleasant and beneficial: having respectively to do with the seen and the unseen. 'Speech' is specified by the attributes of 'causing no excitement' and so on. An invariable combination of all these attributes is here meant. That speech addressed to others which, though causing no pain, is devoid of one, two or three of the other atttributes—i.e., is not true, not pleasant and not beneficial—cannot form the austerity of speech; so, that speech which, though true, is wanting in one, two, or three of the other attributes cannot form the austerity of speech; so, an agreeable speech which is wanting in one, two or three of the other attributes cannot form the austerity of speech. So, the speech which, though beneficial, is wanting in one, two, or three of the other attributes cannot form the austerity of speech.—What forms the austerity then?—The speech that is true, that causes no excitement, that is agreeable and good, forms the austerity of speech; [^ms_17_15_1] as for example, "Be tranquil, my son, study (the Vedas) and practise yoga, and this will do thee good." Practice of sacred recitation: according to ordinances.
+
+[^ms_17_15_1]: i. e. the austerity practised specially in regard to speech, i. e., in which speech plays the leading part.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -364,6 +420,26 @@ The speech which causes no excitement and is true, as also pleasant and benefici
 वागिन्द्रिय-निर्वर्त्यत्वात् वाङ्मयं तप उच्यते ।  
 मानसं तपो विशिनष्टि--
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१५-२२ ॥ अवयवा इति । ओमिति तदिति सदिति च त्रयोऽवयवा इत्यर्थः । एकवचसेति । एकोक्तयेत्यर्थः । ब्रह्मरूपैकार्थाभिधानावच्छेदकविशिष्टानुपूर्वीरूपैकधर्मेणेति परमार्थः । एकं नामेत्यनेनान्वयः । सावयवमित्युक्त्याऽवयववृत्त्यापीदं नाम तस्यैवार्थस्य प्रतिपादकमिति सूचितम् । यन्नाम्नोऽवयवाः स्वातन्त्र्येण परस्परं मिलितावावृत्त्या विशिष्टाभिधेयार्थाभिधानासमर्थास्तन्नाम निरवयवं तादृशाभिधानसमर्था यदवयवास्तद्धि सावयवमिति तेनैकाक्षरकोषावधृतशक्तिकतत्तद्वर्णावयवकलेऽपि प्रायः सर्वपदानां न क्षतिः । प्रणववदिति । यथा प्रणवं ब्रह्मप्रतिपादकाकारोकारमकारात्मकत्र्यवयवकमपि समुदायशक्त्यापि ब्रह्मप्रतिपादकं तथेदमपीत्यर्थः । कल्प्यत इति । यद्यपि स्मृत इत्येतावन्मात्रं श्रूयते नतु विधिविभक्तिस्तथापि तावन्मात्रस्य प्रकृतासङ्गतत्वात्प्रमादजनिताङ्गवगुण्यशान्तिफलकतया विशिष्टस्मरणस्याप्राप्तत्वेनापूर्वतया विधातुं योग्यत्वाच्च प्रकृतसङ्गतय उक्तवैगुण्यशान्तिकामेनोक्तनिर्देशः कर्तव्य इति विधिः कल्प्यत इत्यर्थः । इवेति । यथा वषट्कर्तुरिलादौ विधिविभक्तेरश्रुतलेऽपि वषट्कर्तृसम्बन्धिप्राथम्यविशिष्टभक्षणस्यान्यतोऽप्राप्तत्वेन विधिः कल्प्यते तथेत्यर्थः । वचनानि त्वपूर्वत्वादिति । प्रतिपाद्यस्यापूर्वत्वाद्धेतोर्वचनानि विधिपराणि भवन्तीत्यर्थः । परस्पराकाङ्क्ष्येति । यज्ञादीनां सात्त्विकादितया प्रतिपादितानामङ्गवैगुण्ये तदुपशामकं मे किं स्यादित्यस्त्युपशामकाकाङ्क्षास्मरणस्य प्रतिपादितस्यास्ति साध्याकाङ्क्तेति परस्पराकाङ्क्ष्येत्यर्थः । स्तूयत इति । ब्राह्मणास्तेनेत्यादिना
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—सामान्येन शारीरं तप उक्त्वा वाङ्मयं तत् सामान्येनाह— अनुद्वेगेति । व्याख्या—अनुद्वेगकरम् प्राणिनाम् अदुःखकरम् सत्यं यथादृष्टार्थप्रतिपादकम्, प्रियं श्रुतिसुखं, हितं परिणामे सुखकरम् । प्रियं दृष्टार्थम्, हितम् अदृष्टार्थम् इति च तयोर्विभागः। अत्र भाष्यम्—ऽप्रियहिते दृष्टादृष्टार्थे । अनुद्वेगकरत्वादिभिर्धर्मैर्वाक्यं विशेष्यते । विशेषणधर्मसमुच्चयार्थश्चशब्दः । परप्रत्यायनार्थं प्रयुक्तस्य वाक्यस्य सत्यप्रियहिताऽनुद्वेगकरत्वानाम् अन्यतमेन द्वाभ्यां त्रिभिर्वा हीनता स्याद् यदि न तद्वाङ्मयं तपःऽ इति । यद् वाक्यं वचनं तत् । स्वाध्यायाऽभ्यसनं चैव यथाविधि (प्राङ्मुखत्व-पवित्रपाणित्व-यथो चितस्वरवर्णमात्रादिसाहित्यादिविधिम् अनतिक्रम्य) स्वाध्यायस्य स्वपाठवेदादेरभ्यसनम् आवर्तनञ्च वाङ्मयं वाक् प्रकृता प्राचुर्येण प्रस्तुताऽस्मिन् इति वाङ्मयंवाक्प्रधानं वाक्प्रधानैः कर्मादिभिः साध्यत्वाद् वाङ्मयं तप उच्यते । शुद्धिकरत्वात् तादृशवाक्यस्य तपस्त्वम् इति भावः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+उद्वेगो दुःखम् । प्राणिनामुद्वेगकरं सत्यमबाधितार्थं प्रियं श्रोतुस्तत्कालश्रुतिसुखं हितं परिणामे सुखकरम् । चकारो विशेषणानां समुच्चयार्थः । अनुद्वेगकरत्वादिविशेषणचतुष्टययुक्तं न त्वेकेनान्यूनं यद्वाक्यम्, तथा स्वाध्यायाभ्यसनं यथाविधि वेदाभ्यासश्च वाङ्मयं वाचिकं तप उच्यते ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ध्यायाभ्यसनं स्वाध्यायस्य स्वधीतब्रह्मयज्ञस्य अभ्यसनं प्रतिदिनमावृत्तिः स्वाध्यायाभ्यसनं यत् एतत् वाङ्मयं तपः उच्यते ।  
+एवं शारीरादिभेदेन त्रिविधं तपः उक्त्वा इदानीं गुणभेदेन त्रिविधं तपः दर्शयन् सन् प्रथमं सात्त्विकं तपः आह । श्रद्धयेति । हे पार्थ! शिष्यः इति शेषः । तत् उक्तप्रकारं त्रिविधं तिस्रः विधाः प्रकाराः यस्य तत् त्रिविधं शारीरादिभेदभिन्नं तपः अनुष्ठानं सात्त्विकं सत्त्वस्य सत्त्वगुणयुक्तस्य इदं सात्त्विकं परिचक्षते कथयंति । कथंभूतं तपः। नरैः पुरुषैः परया श्रेष्ठया श्रद्धया आत्यंतिक्या आस्तिक्यबुद्धया तप्तं अनुष्ठितम् । कथंभूतैः नरैः। अफलाकांक्षिभिः फलानां आकांक्षा इच्छा
 </details>
 </details>
 
@@ -382,9 +458,30 @@ The speech which causes no excitement and is true, as also pleasant and benefici
 ॥17.15॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+नरक एव भवति, न स्वर्गः । तेषां विष्णावश्रद्धासद्भावेन स्वर्गयोग्यानां तत्कामस्यायोग्यत्वादिति भावः । राजसानां सकामयज्ञाभावेऽपि नरकसद्भावात् कथमयोग्यकामादि तत्कारणमित्यत आह ॥ विनेति ॥ क्वचिन्नरकदर्शनस्य गतिमाह ॥ निषिद्धमिति ॥ अत्र नरकलोकप्रचुरत्वोक्त्या राजसोषु मध्यमा विवक्षिताः न तु नित्यत्रैविद्या इति ज्ञातव्यम् । यदि राजसकर्मणा नरकः स्यात्तर्हि सात्त्विकानामपि तत्करणसम्भवात् नरकप्राप्तिः स्तादित्यत आह ॥ कदाचिदिति ॥ यद्यपि सात्त्विका राजसतामसे, राजसाः सात्त्विकतामसे, तामसाश्च सात्त्विकराजसे कर्मणी यद्यपि कुर्वन्ति । तथापि तत्कादाचिदेव । स्वाभाविककर्मण्येव प्राधान्येन स्थितिः । महता चाल्पाभिभव इति न फलसङ्कर इति भावः । स्वाभाविकं महाफमस्वाभाविकम् अल्पफलमित्यतोऽपि स्वाभाविकेनान्याभिभवसम्भवान्न फलसंकर इत्याह ॥ स्वमिति ॥ यदि सात्त्विकादीनां स्वाभाविकास्वाभाविककर्मकरणं स्यात्तर्हि इदं स्वाभाविकं कर्म, इदं नेति कथं ज्ञायत इत्यत आह ॥ बाहुल्यमिति ॥ स्वाभाविकादिकर्मसु यद् बहुलं तत् स्वाभाविकम्, अल्पमस्वाभाविकमिति बाहुल्यादिज्ञापकमिति भावः ॥
+
+’मनःप्रसादः सौम्यत्वं मौनं’ इत्यत्र मौनशब्दस्यान्यर्थत्वप्रतीति निरासायाह ॥ मौनमिति ॥ कथंमन्यथा मानसं तपः स्यादिति भावः । ’अफलाकाङ्क्षिभिर्युक्तैः’ इत्यत्र युक्तत्वं नाम किमित्यत आह ॥ युक्तैरिति ॥ ननु सात्त्विकयज्ञदानयोर्भगवदर्पणमनुक्त्वा तपस्येव किमुच्यत इत्यत आह ॥ युक्तैरिति ॥ न केवलं तपस्येवैतदुच्यते किन्तु यज्ञदानतपस्स्वपि एतदनुषञ्जनीयमिति भावः ।
+
+’ओंतत्सदिति निर्देशः’ इत्येतद्वाक्यान्तरेण व्याख्यातम् । तद्वाक्यविवरणेनैतद्वाक्यं विवृणोति ॥ १६-२२ ॥ सदिति ॥ ततश्च किमित्यत आह ॥ ओमिति ॥ कर्मादीनां सत्सम्बन्धित्वादेव हि सत्त्वम् । तच्च पदं ब्रह्मैव । ओंतत्सदिति नाम्नां विष्णौ प्रसिद्धत्वात् । अतो विष्णुसम्बन्ध्येव कर्मादि सदिति भावः । अनेन ’ओं तत्सदिति यद्विष्णोः’ इति विवृतं भवति । अनोङ्कृतं ह्यासुरं स्यात् इत्यनोङ्कृतस्यासुरत्वप्रसिद्धिः तदुच्चारणे हेतुतयोक्ता । काऽसावित्यतो वैदिकीत्याह ॥ स्रवतीति ॥ ’ओङ्कृतं त्वपिऽइत्युक्तार्थे श्रुतिं चाऽह ॥ अनर्थज्ञेति ॥ निरर्थो निष्प्रयोजनः । कुतः? यस्मादर्थज्ञानत एव ज्ञातारं त्राति तेन हि मन्त्रः कथितः । नन्वस्मिन्नध्याये सदसत्कर्मविवेखः कार्यः । तं विहाय ॐ तत्सदित्यादिना किमुच्यत इत्यतोऽभिप्रायमाह ॥ तदर्थत्वेनेति ॥ अत्र ह्योङ्करार्थस्मरणपूर्वकं तमुच्चार्य भक्त्या भगवदर्थत्वेन निष्कामतया कृतमेव कर्म सात्त्विकमन्यद्राजसादीत्युच्यते । ततश्चैतादृशमेव सत्कर्म अन्यदसत्कर्मेति सदसत्कर्म विविच्योक्तमेवेति भावः । न च वाच्यमत्रैवंविधकर्मणः सत्त्वमन्यस्यासत्त्वं स्वयमेवोच्यत इति । अन्यथा प्रसङ्गाननुगुणत्वप्रसङ्गेन सदादिशब्दस्य सात्त्विकाद्यर्थत्वात् । एतेन ’अफलाकाङ्क्षिभिः’ इत्यादेरप्येवमेवाध्यायसङ्गतिः सूचिता भवति ।
+
+ननु ’कर्म चैव तदर्थोऽयं’ इति सात्त्विकं कर्मोक्त्वा राजसमनभिधाय ’अश्रद्धया हुतं’ इति तामसमेव किमुच्यत इत्यत आह ॥ राजसस्येति ॥ नात्र तामसमेवासच्छब्देनोच्यते अपि तु राजसमपीति भावः । तकुत इत्यतोऽश्रद्धयेत्युक्तासल्लक्षणस्य राजसेऽपि भावादित्याह ॥ विष्णिवति ॥ ’न च तत्प्रेत्य नो इह’ इति यद्राजसतामसकर्मणोः फलमुक्तं तद्विविच्य स्मृत्या दर्शयति ॥ सात्त्विकमिति ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 Words that give no cause for agitation to another, harmless, truthful, pleasant and beneficial, the constant study of the Vedas, constitute what is called the Tapas in speech.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** अनुद्वेगेति ॥ उद्वेगं भयं न कर्तुं शीलमस्येति अनुद्वेगकरम् । करोतेस् ताच्छील्ये टः । सत्यं यथा श्रोतुः प्रियं हितं च परिणामे सुखकरं च वाक्यं स्वाध्यायाभ्यसनं च वाङ्मयं वाचा निर्वर्त्यं तप उच्यते ॥ १५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अनुद्वेगकरं न कस्यचिद्दुःखकरम्। सत्यं प्रमाणमूलमवधारितार्थम्। प्रियं श्रोतुस्तत्कालश्रुतिसुखं हितं परिणामे सुखकरम्। चकारो विशेषाणानां समुच्चयार्थः। अनुद्वेगकरादिविशेषणचतुष्टयेन विशिष्टम्। नत्वेकेनापि विशेषणेन हीनं यत् वाक्यम्। स्वाध्यायाभ्यसनं वेदाद्यभ्यसनं वाङ्मयं तप उच्यते ।
 </details>
 </details>
 
@@ -416,12 +513,7 @@ Words that give no cause for agitation to another, harmless, truthful, pleasant 
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥17.15॥ वाचिकमाह -- अनुद्वेगेति। उद्वेगं भयं नोत्पादयति कस्यापि तादृशं
-वाक्यं; सत्यं लोभादिराहित्येन यथार्थभाषणरूपं; यत् प्रियं परलोकसाधकं;
-हितं लौकिकादिसाधकम्। चकारेण लौकिकस्यानावश्यकत्वेऽपि वक्तव्यता सूचिता।
-स्वाध्यायस्य वेदस्य अभ्यसनमभ्यासः। चकारेण स्मृतीनामपि। एवकारेण
-वेदाविरोधेन स्मृत्याद्यभ्यासः। एतत्सर्वं वाङ्मयं वाचः सम्बन्धि तप
-उच्यते।
+॥17.15॥ वाचिकमाह -- अनुद्वेगेति। उद्वेगं भयं नोत्पादयति कस्यापि तादृशं वाक्यं; सत्यं लोभादिराहित्येन यथार्थभाषणरूपं; यत् प्रियं परलोकसाधकं; हितं लौकिकादिसाधकम्। चकारेण लौकिकस्यानावश्यकत्वेऽपि वक्तव्यता सूचिता। स्वाध्यायस्य वेदस्य अभ्यसनमभ्यासः। चकारेण स्मृतीनामपि। एवकारेण वेदाविरोधेन स्मृत्याद्यभ्यासः। एतत्सर्वं वाङ्मयं वाचः सम्बन्धि तप उच्यते।
 </details>
 </details>
 
@@ -431,9 +523,47 @@ Words that give no cause for agitation to another, harmless, truthful, pleasant 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥17.15॥ वाचिकं तप आह **-- अनुद्वेगेति।** उद्वेगं भयं न
-करोतीत्यनुद्वेगकरं वाक्यं; सत्यं च श्रोतुःप्रियं च हितं च परिणामे
-सुखकरम्; स्वाध्यायाभ्यसनं वेदाभ्यासश्च वाङ्मयं वाचा निर्वर्त्यं तपः।
+॥17.15॥ वाचिकं तप आह **-- अनुद्वेगेति।** उद्वेगं भयं न करोतीत्यनुद्वेगकरं वाक्यं; सत्यं च श्रोतुःप्रियं च हितं च परिणामे सुखकरम्; स्वाध्यायाभ्यसनं वेदाभ्यासश्च वाङ्मयं वाचा निर्वर्त्यं तपः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/17_shraddhA-traya-vibhA/15_anudvegakaraM_vAk.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+अनुद्वेग-करं सम्बोध्य-भिन्नानाम् अप्य् उनुद्वेजकम् ॥१५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अनुद्वेगकरम् उद्वेगं भयं कस्यापि यन् न करोति । सत्यं प्रमाणिकम् । श्रोतुः प्रियम् । परिणामे हितं च । एतद्-विशेषण-चतुष्टयवद्-वाक्यं तथा स्वाध्यायस्य वेदाभ्यसनं च वाङ्-मयं वाचा निर्वर्त्यं तपः ॥१५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/17_shraddhA-traya-vibhA/15_anudvegakaraM_vAk.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+वाङ्मयं तप आह-अनुद्वेगेति । परेषासुद्वेगं क्षोभं न करोतीत्यनुद्वेगकरं, सत्यं यथानुभूतार्थकथनं, प्रियं श्रोतुः प्रीतिकरं, हितं च परिणामे सुखावहं, यद्वाक्यं स्वाध्यायाभ्यसनं चैव वेदवेदान्ताध्ययनाभ्यासश्च वाङ्मयं वाग्विकारं तप उच्यते विवेकिभिः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अनुद्वेगकरं इतरस्य दुःखानुत्पादकं यद्वाक्यं सत्यं यथार्थं प्रियहितं च यदस्ति तदेव वाङ्मयं तप उच्यते । तथैव स्वाध्यायो वेदामुक्ताफलसन्निभं स्यात् तथैव तत्स्यान्मणिदीप्तितुल्यम् । तथैव तत्स्यात्स्फटिकोपमं हि
+
+तदेव चिद्रूपमखण्डलिङ्गम् । हृदन्तरे सन्निहितं च लिङ्गं स्यात्स्यादितीमां प्रवदेद्धि वाचम् । उक्तानुरूपं यदि कर्म न स्यात् देवस्सदा नैति वशं नरस्य । अतस्तु वाक्कायकसामरस्यं निरीक्ष्यते सज्जनचातकैस्तु । इति ।  
+एवं त्रिकरणशुद्ध्या परहितार्थं यदुच्यते तदेव वाङ्मयं तप इत्यनुभविभिरुच्यते । तादृक्सर्वाभयप्रदानं भगवत्प्रियं सत् वाङ्मयं तप इति परिकीर्तितम् । एतदेव मानवस्य हृदयनैर्मल्यमावेदयति ॥  
+१५ ॥
+</details>
 
 </details>
 
@@ -459,8 +589,7 @@ Words that give no cause for agitation to another, harmless, truthful, pleasant 
 
 <details><summary>शङ्करनारायणः</summary>
 
-17.15. The unoffending speech which is true, and which is pleasant and beneficial; and also the practice of regular recitation of the Vedas -
-all this is said to be an austerity by the speech-sense.
+17.15. The unoffending speech which is true, and which is pleasant and beneficial; and also the practice of regular recitation of the Vedas - all this is said to be an austerity by the speech-sense.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -470,25 +599,48 @@ all this is said to be an austerity by the speech-sense.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-17.15 अनुद्वेगकरम् causing no excitement; वाक्यम् speech; सत्यम्
-truthful; प्रियहितम् pleasant and beneficial; च and; यत् which;
-स्वाध्यायाभ्यसनम् the practice of the study of the Vedas; च and; एव
-also; वाङ्मयम् of speech; तपः austerity; उच्यते is called.Commentary The words of the man who practises the austerity of speech cannot cause pain to others. His words will bring cheer and solace to others. His words prove beneficial to all. The organ of speech causes great distraction of mind. Control of speech is a difficult discipline but you will have to practise it if you want to attain supreme peace. Nothing is impossible for a man who has a firm determination; sincerity of purpose; iron will;
-patience and perseverance.It is said in Manu Smritiसत्यं ब्रूयात् प्रियं
-ब्रूयात् न ब्रूयात् सत्यमप्रियम्।  
+17.15 अनुद्वेगकरम् causing no excitement; वाक्यम् speech; सत्यम् truthful; प्रियहितम् pleasant and beneficial; च and; यत् which; स्वाध्यायाभ्यसनम् the practice of the study of the Vedas; च and; एव also; वाङ्मयम् of speech; तपः austerity; उच्यते is called.Commentary The words of the man who practises the austerity of speech cannot cause pain to others. His words will bring cheer and solace to others. His words prove beneficial to all. The organ of speech causes great distraction of mind. Control of speech is a difficult discipline but you will have to practise it if you want to attain supreme peace. Nothing is impossible for a man who has a firm determination; sincerity of purpose; iron will; patience and perseverance.It is said in Manu Smritiसत्यं ब्रूयात् प्रियं ब्रूयात् न ब्रूयात् सत्यमप्रियम्।  
   
-प्रियं च नानृतं ब्रूयात् एष धर्मः सनातनः।। One should speak what is true one should speak what is pleasant. One should not speak what is true if it is not pleasant nor what is pleasant if it is false. This is the ancient Dharma.Excitement Pain to living beings.Speech; to be an austerity; must form an invariable combination of all the four attributes mentioned in this verse; viz.; nonexciting or nonpainful;
-truthful; pleasant and beneficial if it is wanting in one or the other of these attributes; it cannot form the austerity of speech. Speech may be pleasant but it it is lacking in the other three attributes; it will no longer be an austerity of speech.
+प्रियं च नानृतं ब्रूयात् एष धर्मः सनातनः॥ One should speak what is true one should speak what is pleasant. One should not speak what is true if it is not pleasant nor what is pleasant if it is false. This is the ancient Dharma.Excitement Pain to living beings.Speech; to be an austerity; must form an invariable combination of all the four attributes mentioned in this verse; viz.; nonexciting or nonpainful; truthful; pleasant and beneficial if it is wanting in one or the other of these attributes; it cannot form the austerity of speech. Speech may be pleasant but it it is lacking in the other three attributes; it will no longer be an austerity of speech.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Speech that causes no worry and is also truthful, agreeable and beneficial, as also study of the Vedas, are said to be verbal austerity.
+
+Verbal austerity is being stated: Speech etc. Speech that causes no worry, fear, and is also truthful and agreeable to hear and beneficial, i.e., resulting in good, as also study of the Vedas, are said to be verbal austerity, i.e., austerity performed through speech.
 </details>
 
 <details><summary>Telang</summary>
 
 The speech which causes no sorrow, which is true, agreeable, and beneficial, and the study of the Vedas, (this) is called the penance vocal.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Speech which causes no vexation, and is true, as also agreeable and beneficial, and regular study of the Vedas,— these are said to form the austerity of speech.
+
+> *Note:* Speech, to be an austerity, must form an invariable combination of all the four attributes mentioned in the Sloka; if it lacks in one or other of them, it will no longer be an austerity of speech.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Words causing no man woe, words ever true,  
+Gentle and pleasing words, and those ye say  
+In murmured reading of a Sacred Writ,-  
+These make the true religiousness of Speech.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Speech causing no annoyance, truthful, pleasant and beneficial, the practice of the study of the Scriptures, are called the austerity of speech.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Speech causing no annoyance, truthful, and beneficial, the practice of the study of the Scriptures, are called the austerity of speech. (15)
+
+**अनुद्वेगकरं = न उद्वेगं करोति इति** not, excitement, causes, thus; **वाक्यं** speech; **सत्यं** truthful; **प्रियहितं = प्रियं च हितं च** pleasant, and, beneficial, and; **च** and; **यत्** which; **स्वाध्यायाभ्यसनं = स्वाध्यायस्य** **अभ्यसनं** of the study, practice; and; **एव** even **वाङ्मयं** of speech; **तपः** austerity; **उच्यते** is called.
 </details>
 </details>
 
@@ -499,97 +651,36 @@ The speech which causes no sorrow, which is true, agreeable, and beneficial, and
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।17.15।। उद्वेग न करनेवाला, सत्य, प्रिय, हितकारक भाषण तथा स्वाध्याय और
-अभ्यास करना -- यह वाणी-सम्बन्धी तप कहा जाता है।
+॥17.15॥ उद्वेग न करनेवाला, सत्य, प्रिय, हितकारक भाषण तथा स्वाध्याय और अभ्यास करना -- यह वाणी-सम्बन्धी तप कहा जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।17.15।।***व्याख्या --***  **अनुद्वेगकरं वाक्यम् --** जो वाक्य
-वर्तमानमें और भविष्यमें कभी किसीमें भी उद्वेग; विक्षेप और हलचल पैदा
-करनेवाला न हो; वह वाक्य अनुद्वेगकर कहा जाता है।  
+॥17.15॥***व्याख्या --***  **अनुद्वेगकरं वाक्यम् --** जो वाक्य वर्तमानमें और भविष्यमें कभी किसीमें भी उद्वेग; विक्षेप और हलचल पैदा करनेवाला न हो; वह वाक्य अनुद्वेगकर कहा जाता है।  
   
-**सत्यं प्रियहितं च यत् --** जैसा पढ़ा; सुना; देखा और निश्चय किया गया
-हो; उसको वैसाकावैसा ही अपने स्वार्थ और अभिमानका त्याग करके दूसरोंको
-समझानेके लिये कह देना सत्य है **(टिप्पणी प₀ 852.1)**।  
+**सत्यं प्रियहितं च यत् --** जैसा पढ़ा; सुना; देखा और निश्चय किया गया हो; उसको वैसाकावैसा ही अपने स्वार्थ और अभिमानका त्याग करके दूसरोंको समझानेके लिये कह देना सत्य है **(टिप्पणी प॰ 852.1)**।  
   
-जो क्रूरता; रूखेपन; तीखेपन; ताने; निन्दाचुगली और अपमानकारक शब्दोंसे रहित
-हो और जो प्रेमयुक्त; मीठे; सरल और शान्त वचनोंसे कहा जाय; वह वाक्य प्रिय
-कहलाता है **(टिप्पणी प₀ 852.2)**। जो हिंसा; डाह; द्वेष; वैर आदिसे सर्वथा
-रहित हो और प्रेम; दया; क्षमा; उदारता; मङ्गल आदिसे भरा हो तथा जो
-वर्तमानमें और भविष्यमें भी अपना और दूसरे किसीका अनिष्ट करनेवाला न हो; वह
-वाक्य हित (हितकर) कहलाता है। **स्वाध्यायाभ्यसनं चैव --** पारमार्थिक
-उन्नतिमें सहायक गीता; रामायण; भागवत आदि ग्रन्थोंको स्वयं पढ़ना और
-दूसरोंको पढ़ाना; भगवान् तथा भक्तोंके चरित्रोंको पढ़ना आदि **स्वाध्याय**
-है। गीता आदि पारमार्थिक ग्रन्थोंकी बारबार आवृत्ति करना; उन्हें कण्ठस्थ
-करना; भगवन्नामका जप करना; भगवान्की बारबार स्तुतिप्रार्थना करना आदि
-**अभ्यसन** है।**च एव --** इन दो अव्यय पदोंसे वाणीसम्बन्धी तपकी अन्य
-बातोंको भी ले लेना चाहिये जैसे -- दूसरोंकी निन्दा न करना; दूसरोंके
-दोषोंको न कहना; वृथा बकवाद न करना अर्थात् जिससे अपना तथा दूसरोंका कोई
-लौकिक या पारमार्थिक हित सिद्ध न हो -- ऐसे वचन न बोलना; पारमार्थिक
-साधनमें बाधा डालनेवाले तथा श्रृङ्गाररसके काव्य; नाटक; उपन्यास आदि न
-पढ़ना अर्थात् जिनसे काम; क्रोध; लोभ आदिको सहायता मिले -- ऐसी पुस्तकोंको
-न पढ़ना आदिआदि।**वाङ्मयं तप उच्यते --** उपर्युक्त सभी लक्षण जिसमें होते
-हैं; वह वाणीसे होनेवाला तप कहलाता है।
+जो क्रूरता; रूखेपन; तीखेपन; ताने; निन्दाचुगली और अपमानकारक शब्दोंसे रहित हो और जो प्रेमयुक्त; मीठे; सरल और शान्त वचनोंसे कहा जाय; वह वाक्य प्रिय कहलाता है **(टिप्पणी प॰ 852.2)**। जो हिंसा; डाह; द्वेष; वैर आदिसे सर्वथा रहित हो और प्रेम; दया; क्षमा; उदारता; मङ्गल आदिसे भरा हो तथा जो वर्तमानमें और भविष्यमें भी अपना और दूसरे किसीका अनिष्ट करनेवाला न हो; वह वाक्य हित (हितकर) कहलाता है। **स्वाध्यायाभ्यसनं चैव --** पारमार्थिक उन्नतिमें सहायक गीता; रामायण; भागवत आदि ग्रन्थोंको स्वयं पढ़ना और दूसरोंको पढ़ाना; भगवान् तथा भक्तोंके चरित्रोंको पढ़ना आदि **स्वाध्याय** है। गीता आदि पारमार्थिक ग्रन्थोंकी बारबार आवृत्ति करना; उन्हें कण्ठस्थ करना; भगवन्नामका जप करना; भगवान्की बारबार स्तुतिप्रार्थना करना आदि **अभ्यसन** है।**च एव --** इन दो अव्यय पदोंसे वाणीसम्बन्धी तपकी अन्य बातोंको भी ले लेना चाहिये जैसे -- दूसरोंकी निन्दा न करना; दूसरोंके दोषोंको न कहना; वृथा बकवाद न करना अर्थात् जिससे अपना तथा दूसरोंका कोई लौकिक या पारमार्थिक हित सिद्ध न हो -- ऐसे वचन न बोलना; पारमार्थिक साधनमें बाधा डालनेवाले तथा श्रृङ्गाररसके काव्य; नाटक; उपन्यास आदि न पढ़ना अर्थात् जिनसे काम; क्रोध; लोभ आदिको सहायता मिले -- ऐसी पुस्तकोंको न पढ़ना आदिआदि।**वाङ्मयं तप उच्यते --** उपर्युक्त सभी लक्षण जिसमें होते हैं; वह वाणीसे होनेवाला तप कहलाता है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।17.15।। मनुष्य के पास स्वयं को अभिव्यक्त करने का एक सशक्त माध्यम है
-वाणी। इस वाणी के द्वारा वक्ता की बौद्धिक पात्रता; मानसिक शिष्टता एवं
-शारीरिक संयम प्रकट होते हैं। यदि वक्ता अपने व्यक्तित्व के इन सभी स्तरों
-पर सुगठित न हो; तो उसकी वाणी में कोई शक्ति; कोई चमत्कृति नहीं होती। वाणी
-एक कर्मेन्द्रिय है; जिसके सतत क्रियाशील रहने से मनुष्य की शक्ति का
-सर्वाधिक व्यय होता है। अत वाणी के संयम के द्वारा बहुत बड़ी मात्रा में
-शक्ति का संचय किया जा सकता है; जिसका सदुपयोग हम अपनी साधना में कर सकते
-हैं। इसका अर्थ यह नहीं हुआ कि हम आत्मनाशक और परोत्तेजक मौन को धारण करें।
-वाक्शक्ति का उपयोग व्यक्तित्व के सुगठन के लिए करना चाहिए। इस शक्ति का
-सदुपयोग करने की एक कला है जो वक्ता के तथा अन्य लोगों के लिए भी हितकारी
-है। वाणी की इस हितकारी कला का वर्णन इस श्लोक में किया गया है। पूर्व
-श्लोक में इंगित किये गये विचार को यहाँ और अधिक स्पष्ट किया गया है कि तप
-कोई आत्मपीड़ा का साधन न होकर आत्मविकास एवं आत्मसाक्षात्कार की कल्याणकारी
-योजना है। अनुद्वेगकर वक्ता द्वारा प्रयुक्त शब्द ऐसे नहीं होने चाहिए; जो
-श्रोता के मन में उद्वेग या उत्तेजना उत्पन्न करें वे शब्द न तो उत्तेजक
-हों और न अश्लील। वक्ता द्वारा प्रयुक्त किये गये शब्दों की उपयुक्तता की
-परीक्षा श्रोताओं की प्रतिक्रिया से हो जाती है। परन्तु लोग प्राय अपनी
-आंखें बन्द करके ही बोलते हैं; और जब उनकी आंखें खुली रहती हैं तब भी वे
-अन्धवत् ही रहते हैं। अनेक दुर्भागी लोग अपने जीवन में विफल होते हैं और
-मित्र बन्धुओं को खो देते हैं; उसका कारण केवल उनकी वाणी की कटुता; शब्दों
-की कठोरता और उनके विवेकशून्य विचारों की दुर्गन्ध ही है सत्य; प्रिय और
-हित सत्य भाषण श्रेष्ठ है। परन्तु सत्य वचन प्रिय और हितकारी भी हो। इन
-तीनों के होने पर ही वह वक्तृत्व वाङ्मय तप कहलाता है; जो साधक के लिए
-कल्याणकारी सिद्ध होता है। असत्य बोलने से हमारी शक्ति का अत्यधिक ह्रास और
-अपव्यय होता है। यदि हम सत्य बोलने की नीति अपनायें; तो शक्ति का यह अपव्यय
-रोका जा सकता है। जो वाक्य हमारे विचारों को उनके यथार्थ रूप में प्रस्तुत
-करते हैं; उन्हें सत्य वचन कहते हैं; और जिन शब्दों के द्वारा अपने विचारों
-को जानबूझ कर विकृत रूप में प्रस्तुत किया जाता है वे असत्य हैं। समाज में
-अनेक लोग सत्यवादिता के नाम पर अत्यन्त कटुभाषी हो जाते हैं। परन्तु वह
-वाङ्मय तप न होने के कारण एक साधक के लिए अनुपयुक्त है। गीता के अनुसार
-हमारे वचन सत्य हों तथा प्रिय भी हों। इसका अभिप्राय यह प्रतीत होता है कि
-जब कथनीय सत्य श्रोता को प्रिय न हों; तो वक्ता को विवेकपूर्वक मौन ही रहना
-चाहिए केवल सत्य और प्रिय वचन ही पर्याप्त नहीं है; अपितु वे हितकारक भी
-होने चाहिए। शब्दों का अपव्यय नहीं करना चाहिए। निरर्थक भाषण से वक्ता को
-केवल थकान ही होगी। मनुष्य को केवल तभी बोलना चाहिए; जब वह किसी श्रेष्ठ
-सत्य को मधुर वाणी में समझाना चाहता हो; जो कि श्रोता के हित में है। सत्य
-प्रिय और हितकारी वचनों का अभ्यास ही वाङ्मय तप कहलाता है। स्वाध्यायअभ्यास
-वाक्संयम का अर्थ शवागर्त के चेतनाहीन और निष्प्राण मौन को धारण करना कदापि
-नहीं है। आत्मोन्नति के रचनात्मक कार्य में वाक्शक्ति का सदुपयोग करना ही
-भगवान् की दृष्टि में वाक्संयम अथवा वाङ्मय तप है। स्वाध्याय का अर्थ है;
-वेदों का पठन; उनके अध्ययन के द्वारा अर्थ ग्रहण और तत्पश्चात् उनका
-अनुशीलन करना। सत्य; प्रिय और हितकारक भाषण के द्वारा सुरक्षित रखी गयी
-शक्ति का सदुपयोग उपर्युक्त स्वाध्याय में करना चाहिए। साधना का विस्तृत
-विवेचन करने में यह श्लोक स्वयं में सम्पूर्ण है। प्रथम पंक्ति में हमारी
-शक्ति के दैनिक निष्प्रयोजक अपव्यय को रोकने का उपाय बताया गया है और दूसरी
-पंक्ति में इस सुरक्षित शक्ति का सदुपयोग वर्णित है। इस प्रकार; तप के
-द्वारा साधक को श्रेष्ठतर आनन्द की प्राप्ति हो सकती है। अब; मानसतप को
-बताते हैं
+॥17.15॥ मनुष्य के पास स्वयं को अभिव्यक्त करने का एक सशक्त माध्यम है वाणी। इस वाणी के द्वारा वक्ता की बौद्धिक पात्रता; मानसिक शिष्टता एवं शारीरिक संयम प्रकट होते हैं। यदि वक्ता अपने व्यक्तित्व के इन सभी स्तरों पर सुगठित न हो; तो उसकी वाणी में कोई शक्ति; कोई चमत्कृति नहीं होती। वाणी एक कर्मेन्द्रिय है; जिसके सतत क्रियाशील रहने से मनुष्य की शक्ति का सर्वाधिक व्यय होता है। अत वाणी के संयम के द्वारा बहुत बड़ी मात्रा में शक्ति का संचय किया जा सकता है; जिसका सदुपयोग हम अपनी साधना में कर सकते हैं। इसका अर्थ यह नहीं हुआ कि हम आत्मनाशक और परोत्तेजक मौन को धारण करें। वाक्शक्ति का उपयोग व्यक्तित्व के सुगठन के लिए करना चाहिए। इस शक्ति का सदुपयोग करने की एक कला है जो वक्ता के तथा अन्य लोगों के लिए भी हितकारी है। वाणी की इस हितकारी कला का वर्णन इस श्लोक में किया गया है। पूर्व श्लोक में इंगित किये गये विचार को यहाँ और अधिक स्पष्ट किया गया है कि तप कोई आत्मपीड़ा का साधन न होकर आत्मविकास एवं आत्मसाक्षात्कार की कल्याणकारी योजना है। अनुद्वेगकर वक्ता द्वारा प्रयुक्त शब्द ऐसे नहीं होने चाहिए; जो श्रोता के मन में उद्वेग या उत्तेजना उत्पन्न करें वे शब्द न तो उत्तेजक हों और न अश्लील। वक्ता द्वारा प्रयुक्त किये गये शब्दों की उपयुक्तता की परीक्षा श्रोताओं की प्रतिक्रिया से हो जाती है। परन्तु लोग प्राय अपनी आंखें बन्द करके ही बोलते हैं; और जब उनकी आंखें खुली रहती हैं तब भी वे अन्धवत् ही रहते हैं। अनेक दुर्भागी लोग अपने जीवन में विफल होते हैं और मित्र बन्धुओं को खो देते हैं; उसका कारण केवल उनकी वाणी की कटुता; शब्दों की कठोरता और उनके विवेकशून्य विचारों की दुर्गन्ध ही है सत्य; प्रिय और हित सत्य भाषण श्रेष्ठ है। परन्तु सत्य वचन प्रिय और हितकारी भी हो। इन तीनों के होने पर ही वह वक्तृत्व वाङ्मय तप कहलाता है; जो साधक के लिए कल्याणकारी सिद्ध होता है। असत्य बोलने से हमारी शक्ति का अत्यधिक ह्रास और अपव्यय होता है। यदि हम सत्य बोलने की नीति अपनायें; तो शक्ति का यह अपव्यय रोका जा सकता है। जो वाक्य हमारे विचारों को उनके यथार्थ रूप में प्रस्तुत करते हैं; उन्हें सत्य वचन कहते हैं; और जिन शब्दों के द्वारा अपने विचारों को जानबूझ कर विकृत रूप में प्रस्तुत किया जाता है वे असत्य हैं। समाज में अनेक लोग सत्यवादिता के नाम पर अत्यन्त कटुभाषी हो जाते हैं। परन्तु वह वाङ्मय तप न होने के कारण एक साधक के लिए अनुपयुक्त है। गीता के अनुसार हमारे वचन सत्य हों तथा प्रिय भी हों। इसका अभिप्राय यह प्रतीत होता है कि जब कथनीय सत्य श्रोता को प्रिय न हों; तो वक्ता को विवेकपूर्वक मौन ही रहना चाहिए केवल सत्य और प्रिय वचन ही पर्याप्त नहीं है; अपितु वे हितकारक भी होने चाहिए। शब्दों का अपव्यय नहीं करना चाहिए। निरर्थक भाषण से वक्ता को केवल थकान ही होगी। मनुष्य को केवल तभी बोलना चाहिए; जब वह किसी श्रेष्ठ सत्य को मधुर वाणी में समझाना चाहता हो; जो कि श्रोता के हित में है। सत्य प्रिय और हितकारी वचनों का अभ्यास ही वाङ्मय तप कहलाता है। स्वाध्यायअभ्यास वाक्संयम का अर्थ शवागर्त के चेतनाहीन और निष्प्राण मौन को धारण करना कदापि नहीं है। आत्मोन्नति के रचनात्मक कार्य में वाक्शक्ति का सदुपयोग करना ही भगवान् की दृष्टि में वाक्संयम अथवा वाङ्मय तप है। स्वाध्याय का अर्थ है; वेदों का पठन; उनके अध्ययन के द्वारा अर्थ ग्रहण और तत्पश्चात् उनका अनुशीलन करना। सत्य; प्रिय और हितकारक भाषण के द्वारा सुरक्षित रखी गयी शक्ति का सदुपयोग उपर्युक्त स्वाध्याय में करना चाहिए। साधना का विस्तृत विवेचन करने में यह श्लोक स्वयं में सम्पूर्ण है। प्रथम पंक्ति में हमारी शक्ति के दैनिक निष्प्रयोजक अपव्यय को रोकने का उपाय बताया गया है और दूसरी पंक्ति में इस सुरक्षित शक्ति का सदुपयोग वर्णित है। इस प्रकार; तप के द्वारा साधक को श्रेष्ठतर आनन्द की प्राप्ति हो सकती है। अब; मानसतप को बताते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।17.15।। जो वाक्य (भाषण) उद्वेग उत्पन्न करने वाला नहीं है, जो प्रिय,
-हितकारक और सत्य है तथा वेदों का स्वाध्याय अभ्यास वाङ्मय (वाणी का) तप
-कहलाता है।।
+॥17.15॥ जो वाक्य (भाषण) उद्वेग उत्पन्न करने वाला नहीं है, जो प्रिय, हितकारक और सत्य है तथा वेदों का स्वाध्याय अभ्यास वाङ्मय (वाणी का) तप कहलाता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जो उद्वेग न करनेवाला, प्रिय और हितकारक एवं यथार्थ भाषण है तथा जो वेद-शास्त्रोंके पठनका एवं परमेश्वरके नाम-जपका अभ्यास है, वही वाणीसम्बन्धी तप कहा जाता है॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥17.15॥ उद्वेग न पहुँचाने वाले सत्य वाक्य जो सुनने में प्रिय और हितकारी हों - ऐसे वाक्य बोलना, शास्त्रों का स्वध्याय तथा अभ्यास ये वाणी की तपस्या बताये जाते है ।
 </details>
 </details>
 

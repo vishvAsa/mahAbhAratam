@@ -16,7 +16,7 @@ title = "05 अहिंसा समता"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अहिंसा समता तुष्टिस्तपो दानं यशोऽयशः।  
 भवन्ति भावा भूतानां मत्त एव पृथग्विधाः॥10.5॥
@@ -33,6 +33,7 @@ title = "05 अहिंसा समता"
 ॥10.5॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥10.5॥ भक्त्युत्पत्ति-विवृद्ध्य्-अर्था [गी.सं.14] इत्य् अत्र विवक्षितं विवृण्वन्न् उक्तेन तत्-फलितेन च वक्ष्यमाण-प्रकरणस्य च सङ्गतिम् आह -- **एवम्** इति।
@@ -43,10 +44,10 @@ title = "05 अहिंसा समता"
 **ज्ञानं** चिद्-अचिद्-वस्तु-विशेष-विषयो निश्चयः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-'Intelligence' is the power of the mind to determine.
-'Knowledge' is the power of determining the difference between the two entities - non-sentient matter and the individual self.
+'Intelligence' is the power of the mind to determine. 'Knowledge' is the power of determining the difference between the two entities - non-sentient matter and the individual self.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -64,6 +65,7 @@ title = "05 अहिंसा समता"
 **असम्मोहः** पूर्व-गृहीताद् रजतादेर् विसजातीये शुक्तिकादि-वस्तुनि सजातीयता-बुद्धि-निवृत्तिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Non-delusion' is freedom from the delusion of perceiving as silver the mother-of-pearl etc., which are different from silver etc., previously observed.
@@ -80,6 +82,7 @@ title = "05 अहिंसा समता"
 **क्षमा** मनो-विकार-हेतौ सत्य् अप्य् अविकृत-मनस्त्वम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Forbearance', is a non-disturbed state of mind, even when there is a cause for getting disturbed.
@@ -105,6 +108,7 @@ title = "05 अहिंसा समता"
 तद्-अनुगुणा मनो-वृत्तिर् इहाभिप्रेता, मनो-वृत्ति-प्रकरणात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Truth' is speech about things as they are actually seen, and meant for the good of all beings. Here, the working of the mind in conformity with the ideal is intended, because the context is with reference to the working of the mind.
@@ -123,6 +127,7 @@ title = "05 अहिंसा समता"
 **शमः** अन्तःकरणस्य तथा नियमनम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Restraint' is the checking of the outgoing organs from their tendency to move towards their objects and generate evil. 'Self-control' is the restraint of the mind in the same manner.
@@ -141,6 +146,7 @@ title = "05 अहिंसा समता"
 **दुःखं** प्रतिकूलानुभवः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Pleasure' is the experience of what is agreeable to oneself. 'Pain' is th experience of what is adverse.
@@ -157,6 +163,7 @@ title = "05 अहिंसा समता"
 **अभावः** प्रतिकूलानुभव-हेतुको मनसो ऽवसादः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Exaltation' is that state of elation of the mind caused by experiences which are agreeable to oneself. 'Depression' is the state of mind caused by disagreeable experiences.
@@ -185,6 +192,7 @@ title = "05 अहिंसा समता"
 तन्-निवृत्तिर् **अभयम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Fear' is the misery which springs from the perception of the cause of future sufferings. 'Fearlessness' is the absence of such feelings.
@@ -201,6 +209,7 @@ title = "05 अहिंसा समता"
 **अहिंसा** पर-दुःखाहेतुत्वम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Non-violence' is avoidance of being the cause of sorrow to others.
@@ -217,6 +226,7 @@ title = "05 अहिंसा समता"
 **समता** आत्मनि सुहृत्सु विपक्षेषु चार्थानर्थयोः सम-मतित्वम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Eability' is to become eable in mind whether good or bad befalls and to look upon with the same eanimity on what happens to oneself, friends and enemies.
@@ -238,6 +248,7 @@ title = "05 अहिंसा समता"
 **तुष्टिः** सर्वेष्व् आत्मसु दृष्टेषु तोष-स्वभावत्वम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Cheerfulness' is the natural disposition to feel pleased with everything seen.
@@ -255,6 +266,7 @@ title = "05 अहिंसा समता"
 **तपः** शास्त्रीयो भोग-सङ्कोच-रूपः काय-क्लेशः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Austerity' is the chastising of the body by denying to oneself pleasures, as enjoined by the scriptures.
@@ -270,6 +282,7 @@ title = "05 अहिंसा समता"
 **दानं** स्वकीय-भोग्यानां परस्मै प्रतिपादनम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Beneficence' is giving to another what contributes to one's own enjoyment.
@@ -286,10 +299,10 @@ title = "05 अहिंसा समता"
 **अयशः** नैर्गुण्य-प्रथा;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-'Fame' is the renown of possessing good alities.
-'Infamy' is notoriety of possessing bad alities.
+'Fame' is the renown of possessing good alities. 'Infamy' is notoriety of possessing bad alities.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -304,6 +317,7 @@ title = "05 अहिंसा समता"
 तपो-दाने च तथा।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The workings of the mind which are in accordance with fame and infamy must be understood here, because it is the subject-matter of the context. Austerity and beneficence are to be understood in the same way.
@@ -319,6 +333,7 @@ The workings of the mind which are in accordance with fame and infamy must be un
 एवम्-आद्याः सर्वेषां **भूतानां भावाः** प्रवृत्ति-निवृत्ति-हेतवो मनो-वृत्तयो **मत्त एव** मत्-सङ्कल्पायत्ता भवन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 All these mental faculties - these functioning of the mind - resulting either in activity or inactivity, are from Me alone, i.e., are dependent on My volition.
@@ -339,6 +354,7 @@ All these mental faculties - these functioning of the mind - resulting either in
 सर्वस्य भूत-जातस्य सृष्टि-स्थित्योः प्रवर्तयितारश् च मत्-सङ्कल्पायत्त-प्रवृत्तय इत्याह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of all beings, have their activity dependent on My Will.'
@@ -349,6 +365,57 @@ Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of 
 <details><summary>Govindacharya</summary>
 
 'Harmlessness and Equanimity; Amiability, Austerity and Beneficence, Fame and Notoriety: all these diversities proceed from Myself.'
+
+The varied humours or temperaments or dispositions of mankind all emane from Myself, (i. e., I am the Giver of those according to merit), such as:—
+
+Buddhi = Decision, or the power of the mind to decide or judge.
+
+Jñānam = Correct or certain Knowledge relating to Intelligent and Non-intelligent substances.
+
+Asammoha = Disillusion or right conception, as for example, the right conception of a pearl-mussel, as a pearlmussel, which had before been mistaken for silver from its iridiscent nacrine shimmering.
+
+Kshamā = Forgiveness, or the preservation of an undisturbed state of mind against disturbing elements.
+
+Satyam = Veracity, or the quality of the mind to declare truth as truth for the good of creatures.
+
+Dama = Government or the governing or subjugating the external senses or diverting them from their wonted harmful objects.
+
+Ṣama = Restraint, or governing the Inner Organ or sense (the mind).
+
+Sukham = Happiness or delightful experiences.
+
+Duḥkham = Affliction or unpleasant experiences.
+
+Bhāva = bhāvanam = Uddharsha = Geniality or the blissful glow arising in the mind from a happy experience.
+
+Abhāva = Non-geniality or the melancholy or pensive mood into which an unpleasant experience throws the mind.
+
+Bhayam = Dread or the dire feeling of misery at the anticipation of an impending or approaching misfortune. Abhayam = Non-dread or the absence of the above.
+
+Ahimsā = Harmlessness, the being not an agent of, or instrument in, causing pain or injury to others.
+
+Samatā = Equanimity or equable state of the mind whether good or bad may befal, either to oneself, or friends or foes.
+
+Tushti = Amiability or sweetness of temper with all (at all times).
+
+Tapas = Austerity = the denying to oneself of even the Śāstra-permitted pleasures, and thus chastising the body.
+
+Dāna = Beneficence, or the transferring to another what contributes to one's own enjoyment.
+
+Yaṣas = Fame or renown that one becomes credited with good qualities.
+
+Ayaṣas = Notoreity for bad qualities.
+
+The subject-matter here being the description of mental states, fame, notoriety, austerity and beneficence, imply the states of mind arising from the acts designated by these expressions.
+
+These and such like mental dispositions are the causes, prompting creatures to engage in activities or keep passive. And they all go forth from Me, meaning that they all come from My willing them.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Non-violence, equanimity (looking at oneself, friends and foes equally), feeling happy at other’s greatness, austerity (renouncing all enjoyments forbidden by the scriptures), charity, fame and infamy – all these different dispositions of all these beings (gods, humans, animals and plants) arise from Me (Bhagavaan Sri-Krishna) only.
+
+(Nonviolence is not causing any pain to all other beings, and this is the greatest Dharma we all can follow – Ahimsaa paramo Dharma: is the Scriptural guideline for us. Paapaaya para piidanam – is another Scriptural guideline for us – causing any kind of pain to all other beings is Sin. All our accumulated Sins, from time immemorial, over the past Millions of births, are forcing us to take birth-after-birth, sometimes as animals and trees. So let us all practice Non-Violence. But, when we do SaraNaagathi, the Supreme Lord Sri-Krishna promised us that He will wipe out all our sins and that is how we will avoid any more re-births and we all can attain Salvation).
 </details>
 </details>
 
@@ -359,84 +426,128 @@ Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥10.5॥ --,**अहिंसा** अपीडा प्राणिनाम्।  
-**समता** समचित्तता।  
-**तुष्टिः** संतोषः पर्याप्त-बुद्धिर्लाभेषु।  
-**तपः** इन्द्रिय-संयम-पूर्वकं शरीर-पीडनम्।  
-**दानं** यथाशक्ति संविभागः।  
-**यशः** धर्म-निमित्ता कीर्तिः।  
-**अयश**स्तु अधर्म-निमित्ता अकीर्तिः।  
-**भवन्ति भावाः** यथोक्ताः बुद्ध्यादयः **भूतानां** प्राणिनां **मत्तः एव** ईश्वरात् **पृथग्-विधाः** नानाविधाः स्व-कर्मानुरूपेण॥  
-किञ्च --,
-</details>
+॥10.5॥ --,**अहिंसा** अपीडा प्राणिनाम्।   
+**समता** समचित्तता।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.5॥ --,**अहिंसा** अपीडा प्राणिनाम्। **समता** समचित्तता। **तुष्टिः** संतोषः पर्याप्तबुद्धिर्लाभेषु। **तपः** इन्द्रियसंयमपूर्वकं शरीरपीडनम्। **दानं** यथाशक्ति संविभागः। **यशः** धर्मनिमित्ता कीर्तिः। **अयश**स्तु अधर्मनिमित्ता अकीर्तिः। **भवन्ति भावाः** यथोक्ताः बुद्ध्यादयः **भूतानां** प्राणिनां **मत्तः एव** ईश्वरात् **पृथग्विधाः** नानाविधाः स्वकर्मानुरूपेण॥ किञ्च --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.5 Buddhih, intelligence-the power of the internal organ to know of
-things which are subtle etc. Indeed, people talk of a man possessed of
-this (power) as intelligent. Jnanam, wisdom-knowledge of entities such
-as the Self etc. Asammohah, non-delusion-proceeding with discrimination
-with regard to things that are to be known as they present them-selves.
-Ksama, forgiveness-unperturbability of the mind of one who is abused or
-assulted. Satyam, truth-an utterance regarding what one has seen, heard,
-and felt oneself, communicated as such to others for their
-understanding, is said to be truth. Damah, control of the external
-organs. Samah, control of the internal organs. Sukham, happiness.
-Duhkham, sorrow. Bhavah, birth; and its opposite abhavah, death. And
-bhayam, fear; as also its opposite abhayam, fearlessness. Ahimsa,
-non-injury-non-cruely towards creatures. Samata, eanimity. Tustih,
-satisfaction-the idea of sufficiency with regard to things acired.
-Tapah, austerity-disciplining the body through control of the organs.
-Danam, charity-distribution (of wealth) according to one's capacity.
-Yasah, fame-renown arising from righteousness. On the contrary, ayasah
-is infamy due to unrighteousness. (These) prthak-vidhah, different;
-bhavah, dispositions-intelligence etc. as described; bhuanam, of beings,
-of living bengs. bhavanti, spring; mattah, eva, from Me alone, \[This is
-said in the sesne that none of these dispositions can exist without the
-Self.\] from God, in accordanced with their actions. Moreover,
+10.5 Buddhih, intelligence-the power of the internal organ to know of things which are subtle etc. Indeed, people talk of a man possessed of this (power) as intelligent.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.5॥ अहिंसा -- प्राणियोंको किसी प्रकार पीड़ा न पहुँचाना; समता --
-चित्तका समभाव; संतोष -- जो कुछ मिले उसीको यथेष्ट समझना; तप --
-इन्द्रियसंयमपूर्वक शरीरको सुखाना; दान -- अपनी शक्तिके अनुसार धनका विभाग
-करना ( दूसरोंको बाँटना ); यश -- धर्मके निमित्तसे होनेवाली कीर्ति; अपयश
--- अधर्मके निमित्तसे होनेवाली अपकीर्ति। इस प्रकार जो प्राणियोंके अपने
-अपने कर्मोंके अनुसार होनेवाले बुद्धि आदि नाना प्रकारके भाव हैं; वे सब
-मुझ ईश्वरसे ही होते हैं।
+॥10.5॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.5॥**यथा-शक्तीति।** पात्रे श्रद्धया स्व-शक्तिम् अनतिक्रम्यार्थानां
-देश-कालानुगुण्येन प्रतिपादनमित्य् अर्थः।  
-उक्तानां बुद्ध्यादीनां
-साश्रयाणामीश्वरादुत्पत्तिं प्रतिजानीते -- **भवन्तीति।** नानाविधत्वे
-हेतुम् आह -- **स्वकर्मेति।** कथंचिद् अपि तेषामात्मातिरेकेणाभावान् मत्त
-एवेत्युक्तम्।
+॥10.5॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिराणिगळै तुऩ्बुऱुत्तामल् इरुप्पदु अहिंसै। मऩम् ऒरे निलैयिल् इरुप्पदु समत्तऩ्मै (समदा). तुष्टि,सन्दोषम्, तेडियबॊरुळ्गळिऩ् मेल्बोदुमॆऩ्ऩुम् ऎण्णम् इन्दिरि यङ्गळै अडक्कि सरीरत्तै वरुत्तिक्कॊळ्वदु तबस्। तऩ्ऩाल् मुडियुमळवु पगिर् न्दु अळित्तल्। तर्मत्तिऩ् मूलमाग किडैक्कुम् पुगऴ्। अदर्मत्तिऩाल् एऱ्पडुम् अवमाऩम् पुगऴ् अऱ्ऱदु (अयस्)
+
+</details>
+
+</details>
+
+  
+**तुष्टिः** संतोषः पर्याप्त-बुद्धिर्लाभेषु।   
+**तपः** इन्द्रिय-संयम-पूर्वकं शरीर-पीडनम्।   
+**दानं** यथाशक्ति संविभागः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Jnanam, wisdom-knowledge of entities such as the Self etc. Asammohah, non-delusion-proceeding with discrimination with regard to things that are to be known as they present them-selves. Ksama, forgiveness-unperturbability of the mind of one who is abused or assulted. Satyam, truth-an utterance regarding what one has seen, heard, and felt oneself, communicated as such to others for their understanding, is said to be truth. Damah, control of the external organs. Samah, control of the internal organs.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अहिंसा -- प्राणियोंको किसी प्रकार पीड़ा न पहुँचाना; समता -- चित्तका समभाव; संतोष -- जो कुछ मिले उसीको यथेष्ट समझना; तप -- इन्द्रियसंयमपूर्वक शरीरको सुखाना; दान -- अपनी शक्तिके अनुसार धनका विभाग करना ( दूसरोंको बाँटना ); यश -- धर्मके निमित्तसे होनेवाली कीर्ति; अपयश -- अधर्मके निमित्तसे होनेवाली अपकीर्ति।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**यथा-शक्तीति।** पात्रे श्रद्धया स्व-शक्तिम् अनतिक्रम्यार्थानां देश-कालानुगुण्येन प्रतिपादनमित्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+**यशः** धर्म-निमित्ता कीर्तिः।   
+**अयश**स्तु अधर्म-निमित्ता अकीर्तिः।   
+**भवन्ति भावाः** यथोक्ताः बुद्ध्यादयः **भूतानां** प्राणिनां **मत्तः एव** ईश्वरात् **पृथग्-विधाः** नानाविधाः स्व-कर्मानुरूपेण॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sukham, happiness. Duhkham, sorrow. Bhavah, birth; and its opposite abhavah, death. And bhayam, fear; as also its opposite abhayam, fearlessness. Ahimsa, non-injury-non-cruely towards creatures. Samata, eanimity. Tustih, satisfaction-the idea of sufficiency with regard to things acired. Tapah, austerity-disciplining the body through control of the organs. Danam, charity-distribution (of wealth) according to one's capacity. Yasah, fame-renown arising from righteousness. On the contrary, ayasah is infamy due to unrighteousness. (These) prthak-vidhah, different; bhavah, dispositions-intelligence etc. as described; bhuanam, of beings, of living bengs. bhavanti, spring; mattah, eva, from Me alone, \[This is said in the sesne that none of these dispositions can exist without the Self.\] from God, in accordanced with their actions.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार जो प्राणियोंके अपने अपने कर्मोंके अनुसार होनेवाले बुद्धि आदि नाना प्रकारके भाव हैं; वे सब मुझ ईश्वरसे ही होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तानां बुद्ध्यादीनां साश्रयाणामीश्वरादुत्पत्तिं प्रतिजानीते -- **भवन्तीति।** नानाविधत्वे हेतुम् आह -- **स्वकर्मेति।** कथंचिद् अपि तेषामात्मातिरेकेणाभावान् मत्त एवेत्युक्तम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु पिराणिगळुक्कु तङ्गळुडैय कर्माऩुसारमाग (कर्मत्तिऱ्कु एऱ्ऱवाऱु) एऱ्पडुम् पुत्ति मुदलिय पलविदमाऩ तऩ्मै कळ् यावुम् ईच्वरऩागिय ऎऩ्ऩिडमिरुन्दे एऱ्पडुगिऩ्ऱऩ।
+
+</details>
+
+</details>
+
+  
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥10.5॥ अहिंसा प्राणिनाम् अपीडा।  
 समता मित्रामित्रादौ समचित् तता।  
-तुष्टिः
-संतोषो लब्धे पर्याप्त-बुद्धिः।  
+तुष्टिः संतोषो लब्धे पर्याप्त-बुद्धिः।  
 तप इन्द्रिय-संयमपूर्वकं शरीर-पीडनम्।  
-दानं
-यथाशक्ति संविभागः।  
+दानं यथाशक्ति संविभागः।  
 यशो धर्म-निमित्ता कीर्तिः।  
-अयशोऽधर्म-निमित्ता अकीर्तिः।
-एते बुद्ध्यादयो विंशतिर् भावा मत्त एव प्राणिनां भवन्ति।  
-पृथग्-विधाः
-प्रत्येकं नानाप्रकाराः।  
+अयशोऽधर्म-निमित्ता अकीर्तिः। एते बुद्ध्यादयो विंशतिर् भावा मत्त एव प्राणिनां भवन्ति।  
+पृथग्-विधाः प्रत्येकं नानाप्रकाराः।  
 तत उत्तम-गुण-लाभायाहम् एव त्वया शरणी-करणीय इति भावः।
 </details>
 
@@ -444,36 +555,23 @@ Self.\] from God, in accordanced with their actions. Moreover,
 
 ॥10.5॥ अहिंसा प्राणिनाम् अपीडा।  
 समता समचित्तता।  
-तुष्टिः संतोषो ऽलं-बुद्धिः।
-इन्द्रिय-संयम-पुरःसरं शास्त्रीयं देह-पीडनं तपः।  
-देश-कालानुरोधेन
-शक्तिम् अतिक्रम्य श्रद्धया-पात्रे ऽर्थानाम् अर्पणं दानम्।  
-धर्म-निदाना कीर्तियेशः।
-अधर्म-निदाना ऽपकीर्तिर् अपयशः।  
-एते यथोक्ता भावाः पृथग्-विधा नानाप्रकारा
-भूतानां स्व-कर्मानुसारेण मत्तएवेश्वराद् भवन्ति।  
-अतो ऽहमेव सर्व-लोक-महेश्वरः
-सर्वैर् भोग-मोक्षार्थं शरणी-करणीय इति भावः।
+तुष्टिः संतोषो ऽलं-बुद्धिः। इन्द्रिय-संयम-पुरःसरं शास्त्रीयं देह-पीडनं तपः।  
+देश-कालानुरोधेन शक्तिम् अतिक्रम्य श्रद्धया-पात्रे ऽर्थानाम् अर्पणं दानम्।  
+धर्म-निदाना कीर्तियेशः। अधर्म-निदाना ऽपकीर्तिर् अपयशः।  
+एते यथोक्ता भावाः पृथग्-विधा नानाप्रकारा भूतानां स्व-कर्मानुसारेण मत्तएवेश्वराद् भवन्ति।  
+अतो ऽहमेव सर्व-लोक-महेश्वरः सर्वैर् भोग-मोक्षार्थं शरणी-करणीय इति भावः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥10.5॥ अहिंसा प्राणिनां पीडाया निवृत्तिः।  
-समता चित्तस्य
-राग-द्वेषादि-रहितावस्था।  
+समता चित्तस्य राग-द्वेषादि-रहितावस्था।  
 तुष्टिर् भोग्येष्व् एतावताऽलमिति बुद्धिः।  
-तपः
-शास्त्रीय-मार्गेण कायेन्द्रिय-शोषणम्।  
-दानं देशे काले
-श्रद्धया,यथा-शक्त्य्-अर्थानां सत्-पात्रे समर्पणम्।  
-यशो धर्म-निमित्ता
-लोकश्लाघा-रूपा प्रसिद्धिः।  
-अयशस्त्व-धर्म-निमित्ता लोक-निन्दा-रूपा प्रसिद्धिः।
-एते बुद्ध्यादयो भावाः कार्य-विशेषाः सकारणकाः पृथग्-विधा
-धर्माधर्मादि-साधन-वैचित्र्येण नानाविधा भूतानां सर्वेषां प्राणिनां मत्तः
-परमेश्वराद् एव भवन्ति नान्यस्मात्।  
-तस्मात् किं वाच्यं मम
-लोक-महेश्वरत्वमित्यर्थः।
+तपः शास्त्रीय-मार्गेण कायेन्द्रिय-शोषणम्।  
+दानं देशे काले श्रद्धया,यथा-शक्त्य्-अर्थानां सत्-पात्रे समर्पणम्।  
+यशो धर्म-निमित्ता लोकश्लाघा-रूपा प्रसिद्धिः।  
+अयशस्त्व-धर्म-निमित्ता लोक-निन्दा-रूपा प्रसिद्धिः। एते बुद्ध्यादयो भावाः कार्य-विशेषाः सकारणकाः पृथग्-विधा धर्माधर्मादि-साधन-वैचित्र्येण नानाविधा भूतानां सर्वेषां प्राणिनां मत्तः परमेश्वराद् एव भवन्ति नान्यस्मात्।  
+तस्मात् किं वाच्यं मम लोक-महेश्वरत्वमित्यर्थः।
 </details>
 
 <details><summary>रामरायः - ५</summary>
@@ -510,6 +608,26 @@ Self.\] from God, in accordanced with their actions. Moreover,
 मत्त एवेश्वरात् भवन्ति न स्वतः, कारणं विना कार्यानुत्पत्तेः ।  
 सामान्य-भावास्त्व् अत्तो भवन्तु महर्षयः स्वेनैवेति तत्राह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अहिंसा प्राणिनाम् अपीडा । समता समचित्तता । तुष्टिः संतोपः । पर्याप्तबुद्धिलंभेषु । तप इन्द्रियसंयमपूर्वकं स्वशरीरपीडनम् । दानं यथाशक्ति संविभागः, यशो धर्मनिमित्ता कीर्तिः । अयशोऽधर्मनिमित्ता अकीर्तिः । (एते) भूतानां प्राणिनां भावाः बुद्ध्यादयो यथोक्ता मत्त एव लोकमहेश्वरात् पृथग्विधा नानाविधाः । स्वस्वकर्मानुरूपेण भवन्ति जायन्ते ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अहिंसा परपीडानिवृत्तिः । ममता रागद्वेषराहित्यम् । तुष्टिर्यदृच्छालाभसंतोषः । तपः कायेन्द्रियशोषणम् । दानं स्वकीयधनादेः सत्पात्रे समर्पणम् । यशोयशसी कीर्त्यपकीर्ती । एते भूतानां प्राणिनां बुद्ध्यादयः पृथग्विधा नानाविधा भावाः कार्यविशेषा मत्त एव परमेश्वरादुत्पद्यन्ते । अतः किमिति वर्णनीयो मम प्रभाव इत्यर्थः ॥  
+किं च, सप्त महर्षयः, तेभ्योऽपि पूर्वे प्रथमाश्चत्वारः सनकसनन्दनसनातनसनत्कुमाराः, तथा स्वायंभुवाद्याश्चतुर्दश मनवश्च, मद्भावाः मम विष्णोर्भावः स्वभावो ज्ञानैश्वर्यशक्तिरूपो येषां ते मद्भावाः ; मद्विभू- तय इति यावत् । ते च मानसा जाताः हिरण्यगर्भात्मनो मम मन- सः संकल्पात्मकादुत्पन्नाः, न तु योनिजाः, अतः सर्वप्राणिश्रेष्ठाः । येषां सप्तर्षीणां सनकादीनां मनूनां च पुत्रपौत्रशिष्यप्रशिष्यादिमये- ऽस्मिꣳल्लोके इमाः सर्वाः प्रजा जायन्ते ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अहिंसेति । अहिंसा परपीड़ानिवृत्तिः च समता सर्वत्र रागद्वेषादिराहित्येन साम्यं तुष्टिः दैवलब्धेन संतोषः तपः शारीरादिवक्ष्यमाणं अथवा बाह्यांतःकरणानां एकाग्रता चेत्यपरं दानं स्ववृत्त्या संपादितस्य द्रव्यस्य सत्पात्रार्पणं यशः स्वधर्मानुष्ठानेन सत्कीर्तिः चेत्यपरं अयशः दुष्टाचारणेन अपकीर्तिः । एते सर्वे मत्त एव भवतीति भावः । यथा पृथिव्याः सकाशात् चतुर्विधानि भूतानि भवंति तद्वदित्यर्थः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+६ ) ऽविरोकिणः सूर्यस्येव रश्मयःऽ ( ऋक्सं. ४।
 </details>
 </details>
 
@@ -525,13 +643,24 @@ Self.\] from God, in accordanced with their actions. Moreover,
 
 <details><summary>जयतीर्थः</summary>
 
-॥10.5॥ सुखशब्दागतार्थतया तुष्टिशब्दं सप्रमाणकं व्याचष्टे --
-**तुष्टिरि**ति।
+॥10.5॥ सुखशब्दागतार्थतया तुष्टिशब्दं सप्रमाणकं व्याचष्टे -- **तुष्टिरि**ति।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Harmlessness, equanimity, contentment, piety (austerity), charity, fame, ill-repute; all these various attributes of beings proceed from Me alone.
+
+A. "Even the beings that possess these faculties proceed from Me," says the Lord.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ अहिंसेति ॥ अहिंसा परपीडाऽभावः । समता द्वन्द्वेषु निर्विकारत्वम्, तुष्टिर् विषयालम्बुद्धिः । ‘तपो ब्रह्मचर्यादि’ इति षोडशाध्याय**भाष्यम्** । दानं न्यायार्जितधनस्य पात्रे प्रतिपादनम्् । यशः कीर्तिः, अयशः दुष्कीर्तिः । एते नानाविधा भावा बुद्ध्यादयो विंशतिधर्मा भूतानां सशरीरजीवानां मत्त एव भवन्ति ॥ ५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अहिंसा कायवाङ्मनोभिः प्राणिपीडानिवृत्तिः। समता चित्तस्य रागद्वेषास्पदरहितावस्था। तुष्टिः भोग्येऽप्येतावताऽलमिति बुद्धिः। तपः शास्त्रीयमार्गेण कायेन्द्रियशोषणम्। दानं देशे काले श्रद्धया यथाशक्त्यर्थानां पात्रे समर्पणम्। यशः धर्मनिमित्ता लोकश्लाघारूपा प्रसिद्धिः। अयशः अधर्मनिमित्ता लोकनिन्दारूपा प्रसिद्धिः। एते बुद्ध्यादयो भावाः कार्यविशेषाः सकारणाकाः पृथग्विधाः नानाधर्माधर्मादिसाधनवैचित्र्येण नानाविधाः भूतानां सर्वेषां प्राणिनां मत्तः परमेश्वरादेव भवन्ति नान्यस्मात्। अतः किं वाच्यं मम लोकमहेश्वरत्वम् ! ।
 </details>
 </details>
 
@@ -564,29 +693,12 @@ Harmlessness, equanimity, contentment, piety (austerity), charity, fame, ill-rep
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.4 -- 10.5॥ किञ्च अचिन्त्यैश्वर्ययोगकल्याणगुणान्मत्त एव
-बुद्धिर्ज्ञानं च भवति। ज्ञानमित्युपलक्षणं सर्वस्य सदसद्गुणसर्गस्यमत्तः
-सर्वं प्रवर्त्तते \[10।8\] इति वाक्यात्। तथाहि बुद्धिरित्यादि। बुद्धिः
-तत्त्वतोऽध्यवसायरूपा; ज्ञानमुपदेशजन्यम्;असम्मूढः \[10।3\]
-इत्यत्रोक्तोऽसम्मोहोऽपि मत्त एव भवति। क्षमा सहिष्णुता सत्यं
-प्रमाणेनावबुद्धस्यार्थस्य तथैव भाषणम्; दमो बाह्येन्द्रियाणां
-स्वविषयेभ्यो निवृत्तिः; शमोऽन्तःकरणस्य; सुखमात्मानुकूलानुभवः; दुःखं
-तद्विपरीतं च मत्त एव भवति। मार्गत्रयाधिष्ठाताऽहं यथामार्गानुसरणं
-तत्तदधिकृताय तथैव दुःखं सुखं प्रयच्छामीति भावः। एवं भवः उद्भवः;
-अभावस्तद्विपरीतः; भयमभयं च दानं यशः अयशश्चेति
-विंशद्भावास्तत्तन्मार्गरतानां प्राणिनां यथासर्गं पृथग्विधा मत्त एव
-भवन्तिरूपनामविभेदेन जगत् क्रीडति यो यतः इति निबन्धोक्तेः। अनेन स्वस्य
-मुख्यं कर्तृत्वं सर्वकारणत्वं चोक्तम्। प्रकृत्यादेस्तु करणत्वमेव; न
-कारणत्वं साधकतमत्त्वादिति स्वयोगमहिमोक्तः।
+॥10.4 -- 10.5॥ किञ्च अचिन्त्यैश्वर्ययोगकल्याणगुणान्मत्त एव बुद्धिर्ज्ञानं च भवति। ज्ञानमित्युपलक्षणं सर्वस्य सदसद्गुणसर्गस्यमत्तः सर्वं प्रवर्त्तते \[10।8\] इति वाक्यात्। तथाहि बुद्धिरित्यादि। बुद्धिः तत्त्वतोऽध्यवसायरूपा; ज्ञानमुपदेशजन्यम्;असम्मूढः \[10।3\] इत्यत्रोक्तोऽसम्मोहोऽपि मत्त एव भवति। क्षमा सहिष्णुता सत्यं प्रमाणेनावबुद्धस्यार्थस्य तथैव भाषणम्; दमो बाह्येन्द्रियाणां स्वविषयेभ्यो निवृत्तिः; शमोऽन्तःकरणस्य; सुखमात्मानुकूलानुभवः; दुःखं तद्विपरीतं च मत्त एव भवति। मार्गत्रयाधिष्ठाताऽहं यथामार्गानुसरणं तत्तदधिकृताय तथैव दुःखं सुखं प्रयच्छामीति भावः। एवं भवः उद्भवः; अभावस्तद्विपरीतः; भयमभयं च दानं यशः अयशश्चेति विंशद्भावास्तत्तन्मार्गरतानां प्राणिनां यथासर्गं पृथग्विधा मत्त एव भवन्तिरूपनामविभेदेन जगत् क्रीडति यो यतः इति निबन्धोक्तेः। अनेन स्वस्य मुख्यं कर्तृत्वं सर्वकारणत्वं चोक्तम्। प्रकृत्यादेस्तु करणत्वमेव; न कारणत्वं साधकतमत्त्वादिति स्वयोगमहिमोक्तः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.5॥ अहिंसा दयात्मिका; समता सर्वत्र मद्भावः; तुष्टिः सदा
-मद्भावसन्तोषः; तपो मदर्थक्लेशसहनं; दानं मदुपदेशादीनां; यशो मत्सेवकत्वेन
-सत्कीर्तिः; अयशो दुष्टत्वादिलक्षणात्मिकाऽपकीर्तिः। भूतानां एते भावाः
-पृथग्विधाः भिन्नाः मत्कृपाविशिष्टमज्ज्ञानवतां बुद्ध्यादयः सर्वे भवन्ति।
-अन्येषाप्नयशस्सहितदुःखादिचतुष्टया भावा भवन्तीति भावः।
+॥10.5॥ अहिंसा दयात्मिका; समता सर्वत्र मद्भावः; तुष्टिः सदा मद्भावसन्तोषः; तपो मदर्थक्लेशसहनं; दानं मदुपदेशादीनां; यशो मत्सेवकत्वेन सत्कीर्तिः; अयशो दुष्टत्वादिलक्षणात्मिकाऽपकीर्तिः। भूतानां एते भावाः पृथग्विधाः भिन्नाः मत्कृपाविशिष्टमज्ज्ञानवतां बुद्ध्यादयः सर्वे भवन्ति। अन्येषाप्नयशस्सहितदुःखादिचतुष्टया भावा भवन्तीति भावः।
 </details>
 </details>
 
@@ -596,12 +708,44 @@ Harmlessness, equanimity, contentment, piety (austerity), charity, fame, ill-rep
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.5॥ किंच **-- अहिंसेति।** अहिंसा परपीडानिवृत्तिः; समता
-रागद्वेषादिराहित्यं; मित्रामित्रतुल्यता च; तुष्टिर्दैवलब्धेन संतोषः; तपः
-शारीरादि वक्ष्यमाणम्; दानं न्यायार्जितधनादेः सत्पात्रार्पणम्; यशः
-सत्कीर्तिः; अयशोऽपकीर्तिः; एते
-बुद्धिर्ज्ञानमित्यादयस्तद्विपरीताश्चाबुद्ध्यादयो नानाविधा भावाः
-प्राणिनां मत्तः सकाशादेव भवन्ति।
+॥10.5॥ किंच **-- अहिंसेति।** अहिंसा परपीडानिवृत्तिः; समता रागद्वेषादिराहित्यं; मित्रामित्रतुल्यता च; तुष्टिर्दैवलब्धेन संतोषः; तपः शारीरादि वक्ष्यमाणम्; दानं न्यायार्जितधनादेः सत्पात्रार्पणम्; यशः सत्कीर्तिः; अयशोऽपकीर्तिः; एते बुद्धिर्ज्ञानमित्यादयस्तद्विपरीताश्चाबुद्ध्यादयो नानाविधा भावाः प्राणिनां मत्तः सकाशादेव भवन्ति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+न च शास्त्र-ज्ञाः स्व-बुद्ध्य्-आदिभिर् मत्तत्वं ज्ञातुं शक्नुवन्ति, यतो बुद्ध्य्-आदीनां सत्त्वादिवन्-माया-गुण-जन्यत्वान् मत्त एव जातानाम् अपि गुणातीते मयि नास्ति स्वतः प्रवेशयोग्यतेत्य् आह बुद्धिः सूक्ष्मार्थ-निश्चय-सामर्थ्यम् । ज्ञानम् आत्मानात्म-विवेकः । असम्मोहो वैयग्र्याभावः । एते त्रयो भावा मत्-तत्त्व-ज्ञान-हेतुत्वेन सम्भाव्यमाना इव, न तु हेतवः । प्रसङ्गाद् अन्यान् अपि भावान् लोकेषु दृष्टान् न स्वत एवोद्भूतान् आह क्षमा सहिष्णुत्वम् । सत्यं यथार्थ-भाषणम् । दमो बाह्येन्द्रिय-निग्रहः । शमो ऽन्तरिन्द्रिय-निग्रहः । एते सात्त्विकाः । सुखं सात्त्विकम् । दुःखं तामसम् । भवाभावौ जन्म-मृत्यु-दुःख-विशेषौ, भयं तामसम् अभयं ज्ञानोत्थं सात्त्विकम् । राजसाद्य्-उत्थं राजसम् । समतात्मौपम्येन सर्वत्र सुख-दुःखादि-दर्शनम् अहिंसा समते सात्त्विक्यौ । तुष्टिः सन्तुष्टिः । सा निरुपाधिः सात्त्विकी । सोपाधिस् तु राजसी । तपो-दाने ऽपि सोपाधि-निरुपादित्वाभ्यां सात्त्विक-राजसे, यशो ऽयशस्य् अपि तथा । मत्त इति एते मन्-मायातो भवन्तो ऽपि शक्ति-शक्तिमतोर् ऐक्यात् मत्त एव ॥४-५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथात्मनः सर्वादित्वं सर्वेश्वरत्वं च प्रपञ्चयति बुद्धिर् इति द्वाभ्याम् । बुद्धिः सूक्ष्मार्थ-विवेचन-सामर्थ्यम् । ज्ञानम् चिद्-अचिद्-वस्तु-विवेचनम् । असम्मोहो व्यग्रत्वाभावः । क्षमा सहिष्णुता । सत्यं यथा-दृष्टार्थ-विषयं पर-हित-भाषणम् । दमो ऽनर्थ-विषयाच् छोकादेर् नियमनम् । शमस् तस्मान् मनसः । सुखं आनुकूल्येन वेद्यम् । दुःखं तु प्रातिकूल्येन वेद्यम् । भवो जन्म । अभावो मृत्युः । भयम् आगामि-दुःख-कारण-वीक्षणाद् वित्रासः सन् निवृत्तिः । अभयम् अहिंसा परपीडनाजनकता । समता राग-द्वेष-शून्यता । तुष्टिः अदृष्ट-लब्धेन सन्तोषः । तपः वेदोक्त-काय-क्लेशः । दानं स्वभोग्यस्य सत्-पात्रे ऽर्पणम् । यशः साद्गुण्य-ख्यातिः । तद्-विपरीतं अयशः एवम् आदयो भावा भूतानां देव-मानवादीनां मत्तो मत्-सङ्कल्पाद् एव भवन्तीत्य् अहम् एव तेषां हेतुर् इत्य् अर्थः । पृथग्-विधा भिन्न-लक्षणा ॥४-५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+उक्तं लोकमहेश्वरत्वमेव प्रतिपादयति-बुद्धिरित्यादिद्वाभ्याम् । बुद्धिः सारासारविवेचनरूपान्तःकरणावस्था, ज्ञानमात्मानात्मपदार्थावबोधनम्, असंमोहो बोद्धव्यवस्तुविषयकभ्रमनिरासेन तत्स्वरूपावधारणम्, क्षमा चित्तविकारहेतौ सत्यप्यविकृतचित्तता, सत्यं यथादृष्टश्रुतवस्तुविषयकभापणम्, दमो बाह्येन्द्रियाणां स्वस्वविषयेभ्यो नियमनं, शमोऽन्तःकरणस्यानर्थविषयेभ्यो नियमनम्। सुखमनुकूलवेदनीयं, दुःखं प्रतिकूलानुभवः, भव उद्भवः, अभावस्तद्विपर्ययः, भयमागामिदुःखस्य हेतुदर्शनजस्त्रासः, अभयं तन्निवृत्तिः, अहिंसा मनोवाक्कायैः प्राणिहिंसानिवृत्तिः, समता रागद्वेषराहित्यं, तुष्टिर्यथालाभेन संतोपः, तपः शारीरादि वक्ष्यमाणलक्षणं, दानं न्यायार्जितस्य धनादेर्देशे काले पात्रे प्रतिदानं, यश औदार्यादिगुणवत्तया श्लाघा, अयशः कार्पण्यादिदोषेण लोककुत्सनं, बुद्धिरित्यादयस्तद्विपरीताश्च भावाः पृथग्विधाः प्रतिव्यक्तिभिन्नाः प्राणिनां तत्तत्कर्मानुसारेण मत्त एव भवन्ति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+बुद्धिरंतःकरणसामर्थ्यम् । ज्ञानं तत्त्वज्ञानम् । असंमोहः समीचीनो विवेकः । क्षमा अविकृतचित्तता । सत्यं यथादृष्टार्थकथनम् । दमो बाह्येन्द्रियविजयः । शमः अंतःकरणविजयः । सुखमानन्दः । दुःखं संतापः । भवो वस्तूनां उद्भवः । अभावस्तेषां नाशः । भयं त्रासः ।  
+अभयं निर्भयता । अहिंसा प्राणिनामपीडनम् । समता समचित्तता । तुष्टिः संतोषः । तपः शरीरक्लेशादिः । दानं त्यागः । यशः कीर्तिः । अयशः अपकीर्तिः । एतादृशाः पृथग्विधा नानाविधाः भूतानां प्राणिनां भावामनोभावाः मत्त एव मत्कारणादेव भवन्ति उत्पद्यन्ते ॥ ४-५ ॥
+</details>
 
 </details>
 
@@ -617,8 +761,7 @@ Harmlessness, equanimity, contentment, piety (austerity), charity, fame, ill-rep
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.5 Non-injury, eanimity, satisfaction, austerity, charity, fame,
-infamy-(these) different dispositions of beings spring from Me alone.
+10.5 Non-injury, eanimity, satisfaction, austerity, charity, fame, infamy-(these) different dispositions of beings spring from Me alone.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -628,24 +771,29 @@ infamy-(these) different dispositions of beings spring from Me alone.
 
 <details><summary>शङ्करनारायणः</summary>
 
-10.5. \[Also\] non-injury, eanimity, contentment, austerity, charity,
-repute and ill-repute - all these diverse dispositions of beings emanate from none but Me.
+10.5. \[Also\] non-injury, eanimity, contentment, austerity, charity, repute and ill-repute - all these diverse dispositions of beings emanate from none but Me.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-10.5 Non-injury, eanimity, contentment, austerity, beneficence, fame,
-ill-fame (these) different kinds of alities of beings arise from Me alone.
+10.5 Non-injury, eanimity, contentment, austerity, beneficence, fame, ill-fame (these) different kinds of alities of beings arise from Me alone.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.5 अहिंसा noninjury; समता eanimity; तुष्टिः contentment; तपः
-austerity; दानम् beneficence; यशः fame; अयशः illfame; भवन्ति arise;
-भावाः alities; भूतानाम् of beings; मत्तः from Me; एव alone; पृथग्विधाः
-of different kinds. Commentary Ahimsa is noninjury to living beings in thought; word and deed. Samata is that state wherein there is neither Raga (like) nor Dvesha (dislike); when one gets pleasant or unpleasant objects. There is neither exhilaration when one gets pleasant or favourable objects nor depressions when one gets unpleasant or unfavourable objects. Tushtih is satisfaction or contentment. The man of contentment is satisfied with whatever object he gets through Prarabdha.
-He is satisfied with his present acisitions. He is free from greed and so he has peace of mind. Contentment makes a man very rich. It annihilates greed. Greed makes even a rich man a beggar of beggars. A greedy man is ever restless. Tapas is restraint of the senses; with bodily mortification through the practice of fasting and slow reduction of food. The strength of the body and the senses is reduced through fasting.Danam is beneficence. It is sharing of ones own things with others according to ones own means; or distribution of rice; gold;
-cloth; etc.; to a worthy person; in a fit place and time; especially to one who can do nothign in return.Yasas is fame due to Dharma or virtuous actions.Ayasah is illfame or disgrace due to Adharma or sinful actions.All these different kinds of alities of living beings arise from Me alone; the great Lord of the worlds; according to their respective Karmas.
+10.5 अहिंसा noninjury; समता eanimity; तुष्टिः contentment; तपः austerity; दानम् beneficence; यशः fame; अयशः illfame; भवन्ति arise; भावाः alities; भूतानाम् of beings; मत्तः from Me; एव alone; पृथग्विधाः of different kinds. Commentary Ahimsa is noninjury to living beings in thought; word and deed. Samata is that state wherein there is neither Raga (like) nor Dvesha (dislike); when one gets pleasant or unpleasant objects. There is neither exhilaration when one gets pleasant or favourable objects nor depressions when one gets unpleasant or unfavourable objects. Tushtih is satisfaction or contentment. The man of contentment is satisfied with whatever object he gets through Prarabdha. He is satisfied with his present acisitions. He is free from greed and so he has peace of mind. Contentment makes a man very rich. It annihilates greed. Greed makes even a rich man a beggar of beggars. A greedy man is ever restless. Tapas is restraint of the senses; with bodily mortification through the practice of fasting and slow reduction of food. The strength of the body and the senses is reduced through fasting.Danam is beneficence. It is sharing of ones own things with others according to ones own means; or distribution of rice; gold; cloth; etc.; to a worthy person; in a fit place and time; especially to one who can do nothign in return.Yasas is fame due to Dharma or virtuous actions.Ayasah is illfame or disgrace due to Adharma or sinful actions.All these different kinds of alities of living beings arise from Me alone; the great Lord of the worlds; according to their respective Karmas.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Harmlessness, equanimity, content, austerity, almsgiving, fame and obloquy are the various characteristics of beings issuing from Me.(5)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Harmlessness, equanimity, content, austerity, almsgiving, fame and obloquy, are the various characteristics of beings issuing from Me. (5)
+
+**अहिंसा** harmlessness; **समता** eqnanimity; **तुष्टिः** content; **तपः** ansterity; **दानं** gift; **यशः** fame; **अयशः** obloquy; **भवंति** are; **भावाः** natures: **भूतानाम्** of beings; **मत्तः** from me; **एव** even; **पृथग्विधाः = पृथक् विधाः येषां ते** separate, kinds, whose, they.
 </details>
 </details>
 
@@ -656,52 +804,22 @@ cloth; etc.; to a worthy person; in a fit place and time; especially to one who 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.4 -- 10.5।। बुद्धि, ज्ञान, असम्मोह, क्षमा, सत्य, दम, शम, सुख, दुःख,
-भव, अभाव, भय, अभय, अहिंसा, समता, तुष्टि, तप, दान, यश और अपयश --
-प्राणियोंके ये अनेक प्रकारके और अलग-अलग (बीस) भाव मेरेसे ही होते हैं।
+॥10.4 -- 10.5॥ बुद्धि, ज्ञान, असम्मोह, क्षमा, सत्य, दम, शम, सुख, दुःख, भव, अभाव, भय, अभय, अहिंसा, समता, तुष्टि, तप, दान, यश और अपयश -- प्राणियोंके ये अनेक प्रकारके और अलग-अलग (बीस) भाव मेरेसे ही होते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.5।।***व्याख्या--*'बुद्धिः'--**उद्देश्यको लेकर निश्चय करनेवाली
-वृत्तिका नाम बुद्धि है।**'ज्ञानम्'--**सार-असार, ग्राह्य-अग्राह्य,
-नित्य-अनित्य, सत्-असत्, उचित-अनुचित, कर्तव्यअकर्तव्य --ऐसा जो विवेक
-अर्थात् अलगअलग जानकारी है, उसका नाम 'ज्ञान' है। यह ज्ञान (विवेक)
-मानवमात्रको भगवान्से मिला है।
+॥10.5॥***व्याख्या--*'बुद्धिः'--**उद्देश्यको लेकर निश्चय करनेवाली वृत्तिका नाम बुद्धि है।**'ज्ञानम्'--**सार-असार, ग्राह्य-अग्राह्य, नित्य-अनित्य, सत्-असत्, उचित-अनुचित, कर्तव्यअकर्तव्य --ऐसा जो विवेक अर्थात् अलगअलग जानकारी है, उसका नाम 'ज्ञान' है। यह ज्ञान (विवेक) मानवमात्रको भगवान्से मिला है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.5।। प्रस्तुत प्रकरण के विचार को ही आगे बढ़ाते हुए कि परमात्मा ही
-सम्पूर्ण विश्व का उपादान और निमित्त कारण है; भगवान् श्रीकृष्ण इन दो
-श्लोकों में उन विविध गुणों को गिनाते हैं; जो मनुष्य के मन और बुद्धि में
-व्यक्त होते हैं। साधारणत; सृष्टि शब्द से केवल हम भौतिक जगत् ही समझते हैं।
-परन्तु उपर्युक्त समस्त गुण उसके व्यापक एवं सर्वग्राहक अर्थ को सूचित करते
-हैं। उनसे यह स्पष्ट ज्ञात होता है कि जगत् शब्द के अर्थ में हमारे मानसिक
-और बौद्धिक जीवन भी सम्मिलित हैं। पुन सभी मनुष्यों और प्राणियों का
-वर्गीकरण इन्हीं गुणों के आधार पर किया जाता है। प्रत्येक व्यक्ति अपने गुण
-या स्वभाव के वशीभूत है। यथा मन तथा मनुष्य। ध्यान देने योग्य बात यह है कि
-यहाँ केवल शुभ दैवी गुणों का ही गणना की गई है। संस्कृत व्याख्याकारों की
-पारम्परिक शैली का अनुकरण करते हुए; श्लोक में प्रयुक्त च शब्द की व्याख्या
-यह की जा सकती है कि उसके द्वारा विरोधी अशुभ गुणों को भी यहाँ सूचित किया
-गया है। तथापि भगवान् केवल शुभ गुणों को ही स्पष्टत बताते हैं; क्योंकि जिस
-व्यक्ति में इन गुणों का अधिकता होती है; उसमें आत्मा की शुद्धता एवं
-दिव्यता के दर्शन होते हैं। इन विभिन्न प्रकार की भावनाओं एवं विचारों से
-प्रेरित होकर प्रत्येक व्यक्ति अपनेअपने संस्कारों के अनुसार कर्म में
-प्रवृत्त होता है। इस प्रकार यहाँ विविध प्रकार के जीवन दृष्टिगोचर होते
-है। ये समस्त गुण; मुझसे ही प्रकट होते हैं। स्तम्भ में प्रतीत हुआ प्रेत
-चाहे प्रेम से मन्दस्मित करे या क्रोध से खिसियाये अथवा प्रतिशोध की भावना
-से धमकाये; उसका मन्द स्मित या धमकाना इत्यादि गुणों का केवल एक अधिष्ठान
-है स्तम्भ। आत्मचैतन्य के बिना बुद्धि; ज्ञान आदि गुणों का न अस्तित्व है
-और न भान। इन गुणों के द्वारा सम्पूर्ण प्राणियों का तथा उनके अनुभवों का
-प्राय पूर्ण वर्गीकरण किया गया है। इसलिए जैसा कि शंकराचार्य कहते हैं; ये
-दो श्लोक आत्मा का सर्वलोकमहेश्वर होना सिद्ध करते हैं।
+॥10.5॥ प्रस्तुत प्रकरण के विचार को ही आगे बढ़ाते हुए कि परमात्मा ही सम्पूर्ण विश्व का उपादान और निमित्त कारण है; भगवान् श्रीकृष्ण इन दो श्लोकों में उन विविध गुणों को गिनाते हैं; जो मनुष्य के मन और बुद्धि में व्यक्त होते हैं। साधारणत; सृष्टि शब्द से केवल हम भौतिक जगत् ही समझते हैं। परन्तु उपर्युक्त समस्त गुण उसके व्यापक एवं सर्वग्राहक अर्थ को सूचित करते हैं। उनसे यह स्पष्ट ज्ञात होता है कि जगत् शब्द के अर्थ में हमारे मानसिक और बौद्धिक जीवन भी सम्मिलित हैं। पुन सभी मनुष्यों और प्राणियों का वर्गीकरण इन्हीं गुणों के आधार पर किया जाता है। प्रत्येक व्यक्ति अपने गुण या स्वभाव के वशीभूत है। यथा मन तथा मनुष्य। ध्यान देने योग्य बात यह है कि यहाँ केवल शुभ दैवी गुणों का ही गणना की गई है। संस्कृत व्याख्याकारों की पारम्परिक शैली का अनुकरण करते हुए; श्लोक में प्रयुक्त च शब्द की व्याख्या यह की जा सकती है कि उसके द्वारा विरोधी अशुभ गुणों को भी यहाँ सूचित किया गया है। तथापि भगवान् केवल शुभ गुणों को ही स्पष्टत बताते हैं; क्योंकि जिस व्यक्ति में इन गुणों का अधिकता होती है; उसमें आत्मा की शुद्धता एवं दिव्यता के दर्शन होते हैं। इन विभिन्न प्रकार की भावनाओं एवं विचारों से प्रेरित होकर प्रत्येक व्यक्ति अपनेअपने संस्कारों के अनुसार कर्म में प्रवृत्त होता है। इस प्रकार यहाँ विविध प्रकार के जीवन दृष्टिगोचर होते है। ये समस्त गुण; मुझसे ही प्रकट होते हैं। स्तम्भ में प्रतीत हुआ प्रेत चाहे प्रेम से मन्दस्मित करे या क्रोध से खिसियाये अथवा प्रतिशोध की भावना से धमकाये; उसका मन्द स्मित या धमकाना इत्यादि गुणों का केवल एक अधिष्ठान है स्तम्भ। आत्मचैतन्य के बिना बुद्धि; ज्ञान आदि गुणों का न अस्तित्व है और न भान। इन गुणों के द्वारा सम्पूर्ण प्राणियों का तथा उनके अनुभवों का प्राय पूर्ण वर्गीकरण किया गया है। इसलिए जैसा कि शंकराचार्य कहते हैं; ये दो श्लोक आत्मा का सर्वलोकमहेश्वर होना सिद्ध करते हैं।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.5।। अहिंसा, समता, सन्तोष, तप, दान. यश और अपयश ऐसे ये प्राणियों के
-नानाविध भाव मुझ से ही प्रकट होते हैं।।
+॥10.5॥ अहिंसा, समता, सन्तोष, तप, दान. यश और अपयश ऐसे ये प्राणियों के नानाविध भाव मुझ से ही प्रकट होते हैं॥
 </details>
 </details>
 

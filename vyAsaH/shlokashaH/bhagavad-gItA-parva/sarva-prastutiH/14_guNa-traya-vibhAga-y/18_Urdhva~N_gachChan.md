@@ -16,10 +16,27 @@ title = "18 ऊर्ध्वङ् गच्छन्ति"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/18_Urdhva~N_gachChan.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः।  
 जघन्यगुणवृत्तिस्था अधो गच्छन्ति तामसाः॥14.18॥
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+ऊर्ध्वं गच्छन्ति सत्वस्था मध्ये तिष्ठन्ति राजसाः ।  
+जघन्यगुणवृत्तस्था अधो गच्छन्ति तामसाः ॥ १८ ॥
+</details>
+
+<details><summary>मूलम् - नीलकण्ठ-पाठः</summary>
+
+ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः।  
+जघन्यगुणवृत्तस्था अधो गच्छन्ति तामसाः ॥१८॥
+</details>
+
+<details><summary>कुम्भकोण-पाठ-टिप्पनी</summary>
+
+6-38-18 जघन्यगुणवृत्तिस्थाः इति माध्वपाठः ॥
 </details>
 </details>
 
@@ -34,6 +51,7 @@ title = "18 ऊर्ध्वङ् गच्छन्ति"
 क्रमेण संसार-बन्धान् मोक्षं गच्छन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, in the manner explained, those who 'rest in Sattva rise upwards,' namely, they attain liberation from the bonds of Samsara gradually.
@@ -46,10 +64,10 @@ Thus, in the manner explained, those who 'rest in Sattva rise upwards,' namely, 
 पुनर्-आवृत्ति-रूपतया दुःख-प्रायम् एव तत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Those who, 'abiding in Rajas' which produces greed for heaven etc., engage themselves in actions which constitute the means for obtaining such results. Experiencing those results, they are born again and engage in, and perform, the very same acts. So they remain in the
-'middle'. This is mostly suffering, as it is characterised by rirths.
+Those who, 'abiding in Rajas' which produces greed for heaven etc., engage themselves in actions which constitute the means for obtaining such results. Experiencing those results, they are born again and engage in, and perform, the very same acts. So they remain in the 'middle'. This is mostly suffering, as it is characterised by rirths.
 </details>
 </details>
 
@@ -60,6 +78,7 @@ Those who, 'abiding in Rajas' which produces greed for heaven etc., engage thems
 ततश् च शिला-काष्ठ-लोष्ट-तृणादित्वं गच्छन्तीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Those of Tamasic nature 'stoop down' into lower levels, as Tamas grows ever worse in them. They go 'downwards' i.e., to the lowest state among human beings, then to the condition of animals; then to that of worms; insects etc., then of immovable things, and even to the condition of shrubs and creepers, and ultimately to the condition of stones, wood, clod of earth, straw etc.
@@ -70,6 +89,7 @@ Those of Tamasic nature 'stoop down' into lower levels, as Tamas grows ever wors
 परम्परया प्रवर्धित-सत्त्वानां गुणात्यय-द्वारेणोर्ध्व-गमन-प्रकारम् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now teaches about the manner of those in whom the Sattva has gradually increased by adopting special holy food and performance of special disinterested deeds, and who thus rise upward by transcending the Gunas.
@@ -85,6 +105,16 @@ Sri Krsna now teaches about the manner of those in whom the Sattva has gradually
 <details><summary>Govindacharya</summary>
 
 'Upward rise those fixed in Satva; in the middle stay those of Rajas; downward go those fixed in the low impulses of Tamas-quality.'
+
+Thus in the manner explained, those who are established in Satva rise upward, i.e., gradually accomplish liberation from saṃsāra-bondage.
+
+Staying in the middle are those who from a greed for Svarga and such like fruits are of Rajas-disposition, who therefore engage in such activities as would fetch them reward; and then getting it and enjoying it, they are born again, and again engage in similar works. Hence, inasmuch as this quality is attended with recurrence of (material) births, it is full of misery.
+
+Those of Tamas are engaged in low occupations, and descend more and more into doing meaner acts. These go downward. i. e., retrograde into the lowest types of humanity, then back into animals, then worms, insects etc, then into plants, going even there into the condition of creepers and thickets; thence still more back into the condition of grass (the lowest type of plants), sticks, clod, stones etc.
+
+How the upward ascent takes place is now explained,—by those who, by adopting a strict course of food[^gov_14_18_1], and by the disinterested performance of meritorious works, gradually become more and more Satva-natured, and transcend the (combination of the) qualities.
+
+[^gov_14_18_1]: As detailed is Bh: Gī: XVII-7 and 8; VI-16-17, XVIII-52.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -366,6 +396,15 @@ karmas which are the means to such fruits and continue to be born in this world 
 
 than that of humans – which means as animals or birds or insects and so on. Page 35 of 53
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Saathvik People may become gods, Rajasik humans & Thamasik animals etc.., )
+
+“Those who are well-established (steadfast) in Saththva-GuNa will move upwards. Those who are abiding in Rajo-GuNa will be staying in the middle. Those who are clinging to the tendencies of Thamo-GuNa will simply degrade downwards.
+
+People with Saaththvic nature go upwards, to the worlds of gods, like Indhra-Loka, Brahma-Loka etc.., and finally move towards Liberation from the Samsara-Saagara in a phased manner. Those with Rajo-Guna remain in the middle – they keep taking birth-after-birth repeatedly and engage in kaamya-karma-s – will keep on doing desire-motivated works, that makes them eligible for heavenly pleasures and again rebirths, as mentioned in Bhagavad-Gita 9-21. Those who are in Thamo-GuNa go downwards – degrade to the lowest level among humans – with NO human values, then as animals, as worms, as insects etc…, and then as trees, plants etc…,).
+</details>
 </details>
 
 </div>
@@ -376,124 +415,132 @@ than that of humans – which means as animals or birds or insects and so on. Pa
 <details><summary>शङ्करः</summary>
 
 ॥14.18॥ --,**ऊर्ध्वं गच्छन्ति** देव-लोकादिषु उत्पद्यन्ते **  
-सत्त्वस्थाः** सत्त्व-गुण-वृत्तस्थाः।  
-**मध्ये तिष्ठन्ति** मनुष्येषु उत्पद्यन्ते **राजसाः।** **जघन्य-गुण-वृत्तस्थाः**  
+सत्त्वस्थाः** सत्त्व-गुण-वृत्तस्थाः।   
+**मध्ये तिष्ठन्ति** मनुष्येषु उत्पद्यन्ते **राजसाः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+14.18 Sattvasthah, people who conform to sattva, to the actions of sattva ality; gacchanti, go, are born; undhavam, higher up, in the worlds of gods and others. Rajasah, those who conform to rajas; \[Those who are endowed with sense-knowledge and actions conseent on the preponderance of rajas.\] tisthanti, stay, are born; madhye, in the middle, among human beings.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+॥14.18॥
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥14.18॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सत्वगुणम् विरुत्ति अडैन्दवर्गळ् तेवलोगम् मुदलि वैगळै अडैगिऱार्गळ्। रजोगुणम् विरुत्ति अडैन्दवर् कळ् मत्तियलोग मऩिदर्गळिडत्तिल् पिऱक्किऱार्गळ्।
+
+</details>
+
+</details>
+
+**जघन्य-गुण-वृत्तस्थाः**  
 जघन्यश् च असौ गुणश् च जघन्य-गुणः  
 तमः; तस्य वृत्तं निद्रा-लस्यादि; तस्मिन् स्थिताः  
-जघन्य-गुण-वृत्तस्थाः मूढाः **अधः गच्छन्ति** पश्वादिषु उत्पद्यन्ते **तामसाः**॥  
+जघन्य-गुण-वृत्तस्थाः मूढाः **अधः गच्छन्ति** पश्वादिषु उत्पद्यन्ते **तामसाः**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tamasah, those who conform to tamas, jaghanya-gunavrttasthah \[A variant reading is vrttisthah.-Tr.\], who conform to actions of the lowest ality of tamas, those who are attached to its actions-sleep, laziness, etc.-, the foolish; gacchanti, go; adhah, down, (i.e.) they are born among cattle etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, सत्त्वगुणमें यानी सात्त्विक भावोंमें स्थित पुरुष उच्च स्थानको जाते हैं अर्थात् देवलोक आदि उच्च लोकोंमें उत्पन्न होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सात्त्विकादि-ज्ञान-कर्म-फलान्युक्त्वानुक्त-संग्रहार्थं सामान्येनोपसंहरति -- **किञ्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+निन्दैक्कुरिय कुणमागिय तमसिल् विरुत्ति अडैन्दवर्गळ् तूक्कम्, सोम्बल् मुदलियवैगळिल् आसक्ति उडैयवर् कळायुम् उळ्ळ मूडर्गळागिय तामसर्गळ् पसु मुदलिय कीऴ् पिऱप्पै अडैगिऱार्गळ्।
+
+</details>
+
+</details>
+
+  
   
 पुरुषस्य प्रकृति-स्थत्व-रूपेण मिथ्याज्ञानेन युक्तस्य भोग्येषु गुणेषु  
 सुख-दुःख-मोहात्मकेषु सुखी दुःखी मूढः अहम् अस्मि इत्य्-एवं-रूपः यः सङ्गः तत्कारणं पुरुषस्य सदसद्-योनि-जन्मप्राप्ति-लक्षणस्य संसारस्य इति समासेन  
 पूर्वाध्याये यत् उक्तम्; तत् इह सत्त्वं रजस्तम इति गुणाः प्रकृति-संभवाः (गीता 14।5) इति आरभ्य गुण-स्वरूपम्; गुण-वृत्तम्; स्व-वृत्तेन च गुणानां बन्धकत्वम्; गुण-वृत्त-निबद्धस्य च पुरुषस्य या गतिः; इत्य् एतत् सर्वं मिथ्या-ज्ञान-मूलं बन्ध-कारणं विस्तरेण उक्त्वा; अधुना सम्यग्-दर्शनान्  
 मोक्षो वक्तव्यः इत्य् अत आह भगवान् --,
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.18॥ --,**ऊर्ध्वं गच्छन्ति** देवलोकादिषु उत्पद्यन्ते **सत्त्वस्थाः** सत्त्वगुणवृत्तस्थाः। **मध्ये तिष्ठन्ति** मनुष्येषु उत्पद्यन्ते **राजसाः।** **जघन्यगुणवृत्तस्थाः** जघन्यश्च असौ गुणश्च जघन्यगुणः तमः; तस्य वृत्तं निद्रालस्यादि; तस्मिन् स्थिताः जघन्यगुणवृत्तस्थाः मूढाः **अधः गच्छन्ति** पश्वादिषु उत्पद्यन्ते **तामसाः**॥  
-  
-पुरुषस्य प्रकृतिस्थत्वरूपेण मिथ्याज्ञानेन युक्तस्य भोग्येषु गुणेषु सुखदुःखमोहात्मकेषु सुखी दुःखी मूढः अहम् अस्मि इत्येवंरूपः यः सङ्गः तत्कारणं पुरुषस्य सदसद्योनिजन्मप्राप्तिलक्षणस्य संसारस्य इति समासेन पूर्वाध्याये यत् उक्तम्; तत् इह सत्त्वं रजस्तम इति गुणाः प्रकृतिसंभवाः (गीता 14।5) इति आरभ्य गुणस्वरूपम्; गुणवृत्तम्; स्ववृत्तेन च गुणानां बन्धकत्वम्; गुणवृत्तनिबद्धस्य च पुरुषस्य या गतिः; इत्येतत् सर्वं मिथ्याज्ञानमूलं बन्धकारणं विस्तरेण उक्त्वा; अधुना सम्यग्दर्शनान्मोक्षो वक्तव्यः इत्यत आह भगवान् --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.18 Sattvasthah, people who conform to sattva, to the actions of
-sattva ality; gacchanti, go, are born; undhavam, higher up, in the
-worlds of gods and others. Rajasah, those who conform to rajas; \[Those
-who are endowed with sense-knowledge and actions conseent on the
-preponderance of rajas.\] tisthanti, stay, are born; madhye, in the
-middle, among human beings. Tamasah, those who conform to tamas,
-jaghanya-gunavrttasthah \[A variant reading is vrttisthah.-Tr.\], who
-conform to actions of the lowest ality of tamas, those who are attached
-to its actions-sleep, laziness, etc.-, the foolish; gacchanti, go;
-adhah, down, (i.e.) they are born among cattle etc. The association,
-owing to the false ignorance in the form of 'being seated in Nature',
-that an individual soul has with the gunas-in the form of happiness,
-sorrow and delusion, and which are matters of experience in such ways
-as, 'I am happy,' 'I am sorrowful,' 'I am ignorant,'-that (association)
-is the cause of the individual soul's mundane existence characterized by
-coming to have births in good and bad species. This was stated briefly
-in the earlier chapter. Elaborating that here in the text beginning
-with, 'the alities, viz sattva, rajas and tamas, born of Nature' (5),
-the Lord has said that the nature of the alities, the conduct conforming
-to the alities, and the power to bind that the alities have through
-actions conforming to them, and also the course of a person under the
-bondage, of behaviour conforming to the alities,-all this is false
-knowledge; it has ignorance as its root and is the cause of bondage.
-Now, it is necessary to state that Liberation follows from right
-knowledge. Hence the Lord says:
+The association, owing to the false ignorance in the form of 'being seated in Nature', that an individual soul has with the gunas-in the form of happiness, sorrow and delusion, and which are matters of experience in such ways as, 'I am happy,' 'I am sorrowful,' 'I am ignorant,'-that (association) is the cause of the individual soul's mundane existence characterized by coming to have births in good and bad species. This was stated briefly in the earlier chapter. Elaborating that here in the text beginning with, 'the alities, viz sattva, rajas and tamas, born of Nature' (5), the Lord has said that the nature of the alities, the conduct conforming to the alities, and the power to bind that the alities have through actions conforming to them, and also the course of a person under the bondage, of behaviour conforming to the alities,-all this is false knowledge; it has ignorance as its root and is the cause of bondage. Now, it is necessary to state that Liberation follows from right knowledge. Hence the Lord says:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.18॥ तथा --, सत्त्वगुणमें यानी सात्त्विक भावोंमें स्थित पुरुष उच्च
-स्थानको जाते हैं अर्थात् देवलोक आदि उच्च लोकोंमें उत्पन्न होते हैं। और
-राजस पुरुष बीचमें रहते हैं अर्थात् मनुष्ययोनियोंमें उत्पन्न होते हैं।
-तथा जघन्य गुणके आचरणोंमें स्थित हुए अर्थात् जो जघन्य -- निन्दनीय गुण है;
-उस तमोगुणके कार्य -- निद्रा और आलस्य आदिमें स्थित हुए मूढ़ -- तामसी
-पुरुष नीचे गिरते हैं -- वे पशु; पक्षी आदि योनियोंमें उत्पन्न होते हैं।
+और राजस पुरुष बीचमें रहते हैं अर्थात् मनुष्ययोनियोंमें उत्पन्न होते हैं। तथा जघन्य गुणके आचरणोंमें स्थित हुए अर्थात् जो जघन्य -- निन्दनीय गुण है; उस तमोगुणके कार्य -- निद्रा और आलस्य आदिमें स्थित हुए मूढ़ -- तामसी पुरुष नीचे गिरते हैं -- वे पशु; पक्षी आदि योनियोंमें उत्पन्न होते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.18॥ सात्त्विकादि-ज्ञान-कर्म-फलान्युक्त्वानुक्त-संग्रहार्थं
-सामान्येनोपसंहरति -- **किञ्चेति।** वक्ष्यमाण-फल-द्वारापि
-सत्त्वादि-ज्ञानम् इत्यर्थः।  
-सत्त्व-गुणस्य वृत्तं शोभनं ज्ञानं कर्म वा तत्र
-तिष्ठन्तीति तथा।  
-राजसा रजो-गुण-निमित्ते ज्ञाने कर्मणि वा निरताः।
+वक्ष्यमाण-फल-द्वारापि सत्त्वादि-ज्ञानम् इत्यर्थः। सत्त्व-गुणस्य वृत्तं शोभनं ज्ञानं कर्म वा तत्र तिष्ठन्तीति तथा। राजसा रजो-गुण-निमित्ते ज्ञाने कर्मणि वा निरताः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+प्रक्रुदियिल् निलैबॆऱ्ऱदाऩ (प्रगिरुदियै आत्मावाग ऎण्णिय) मित्या ञाऩमुडैयवऩुक्कु सुग, तुक्क, मोहात्मग माऩ पोग रूप् कुणङ्गळिऩाल् नाऩ् सुगि, तुक्कि, मूडऩ् आग इरुक्किऱेऩ् ऎऩ्ऱु इव्वाऱु पऱ्ऱु ऎवऩुक्कु उळ्ळदो अन्दप् पऱ्ऱुदाऩ् पुरुषऩ् नल्लदायुम्, तीमैयायुम् उळ्ळ पिऱप्पुगळै ऎडुक्कुम् पुरुषऩुडैय संसारत्तिऱ्कुक् कारणमागिऱदु ऎऩ्ऱु सुरुक्कमाग मुऩ् अत्यायत्तिल् ऎदु कूऱप्पट्टदो अदु इङ्गु (सत्वम् रजस् तम इदि कुणा:प्रक्रुदि सम्बवा:) ऎऩ्ऱु आरम्बित्तु, कुणत्तिऩ् स्वरूबम्, कुणङ्गळिऩ् विरुत्तियुम्, (सॆय्गैयुम्) कुणङ्गळ् तमदु विरुत्तियिऩाल् पन्दप्पडुवदुम्, कुणविरुत्ति यिल् पन्दप्पट्ट पुरुषऩुडैय कदि ऎऩ्ऱु कूऱप्पट्ट इवै यॆल्लाम् मित्याञाऩम्, अक्ञाऩमूलम् पन्दगारणम् ऎऩ् पदै विरिवागक् कूऱि इप्पॊऴुदु सम्यक्तर्सऩत्तिऩाल् मोक्षम् कूऱवेण्डुम् ऎऩ्ऱु पगवाऩ् कूऱुगिऱार्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥14.18॥ यतः सत्त्वादिभ्यो ज्ञानादीनि जायन्ते ऽतः सत्त्वादि-वृद्धि-काले
-प्रलयं गच्छन्तः।  
-क्रमेणोत्तम-मध्यमाधमासु योनिषु जायन्त इत्य् आह --
-**ऊर्ध्वम् इति।** ऊर्ध्वं देवभावे।  
+॥14.18॥ यतः सत्त्वादिभ्यो ज्ञानादीनि जायन्ते ऽतः सत्त्वादि-वृद्धि-काले प्रलयं गच्छन्तः।  
+क्रमेणोत्तम-मध्यमाधमासु योनिषु जायन्त इत्य् आह -- **ऊर्ध्वम् इति।** ऊर्ध्वं देवभावे।  
 मध्ये मानुष-भावे।  
-अधः
-नरक-तिर्यक्-स्थावर-भावे।  
-जघन्यं निन्द्यं यद् गुण-वृत्तं निद्रा-लस्य प्रमादादि
-तत्-स्थास्तामसाः।
+अधः नरक-तिर्यक्-स्थावर-भावे।  
+जघन्यं निन्द्यं यद् गुण-वृत्तं निद्रा-लस्य प्रमादादि तत्-स्थास्तामसाः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥14.18॥ तस्मात् सत्त्व एव स्थेयं न तु रजसि समसि वेति बोधनाय
-सत्त्वादि-गुणवत् तत् शितानां फल-भेदं वदन्नुपसंहरति -- ऊर्ध्वम् इति।  
-अत्र तमसि
-वृत्त-शब्द-प्रयोगात् सत्त्व-रजसोर् अपि वृत्तम् एव विवक्षितं सत्त्वस्थाः।
-सत्त्व-वृते शास्त्रीयोपासनायां कर्मणइ च निरताः  
-ऊर्ध्वं उपासनादि-तारतम्येन
-ब्रह्म-लोक-पर्यन्तं गच्छन्ति देवेषु उत्पद्यन्ते।  
-तथा राजसाः रजो-गुण-वृत्ते
-लोबादि-पूर्वके काम्य-निषिद्धादिराजसे कर्मणि स्थिताः मध्ये
-दुःख-बहुले ऽल्पसुखे मनुष्य लोके तिष्ठन्ति मनुष्येषूत्पद्यन्ते।  
-जघन्यः
-गुण-द्वयापेक्षया निकृष्टः स चासौ गुणश् च तस्य जघन्य-गुणस्य तमसः वृत्ते
-निद्रा-लस्यादौ स्थिता जघन्य-गुण-वृत्तस्था  
-मूढाः सदैव तामसाः अधो गच्छन्ति
-पश्वादिषूत्पद्यन्ते।
+॥14.18॥ तस्मात् सत्त्व एव स्थेयं न तु रजसि समसि वेति बोधनाय सत्त्वादि-गुणवत् तत् शितानां फल-भेदं वदन्नुपसंहरति -- ऊर्ध्वम् इति।  
+अत्र तमसि वृत्त-शब्द-प्रयोगात् सत्त्व-रजसोर् अपि वृत्तम् एव विवक्षितं सत्त्वस्थाः। सत्त्व-वृते शास्त्रीयोपासनायां कर्मणइ च निरताः  
+ऊर्ध्वं उपासनादि-तारतम्येन ब्रह्म-लोक-पर्यन्तं गच्छन्ति देवेषु उत्पद्यन्ते।  
+तथा राजसाः रजो-गुण-वृत्ते लोबादि-पूर्वके काम्य-निषिद्धादिराजसे कर्मणि स्थिताः मध्ये दुःख-बहुले ऽल्पसुखे मनुष्य लोके तिष्ठन्ति मनुष्येषूत्पद्यन्ते।  
+जघन्यः गुण-द्वयापेक्षया निकृष्टः स चासौ गुणश् च तस्य जघन्य-गुणस्य तमसः वृत्ते निद्रा-लस्यादौ स्थिता जघन्य-गुण-वृत्तस्था  
+मूढाः सदैव तामसाः अधो गच्छन्ति पश्वादिषूत्पद्यन्ते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.18॥ इदानीं सत्त्वादि-वृत्त-स्थानां प्राग्-उक्तम् एव
-फलम् ऊर्ध्वमध्याधोभावेनाह -- अत्र तृतीये गुणे वृत्त-शब्द-प्रयोगाद् आद्ययोर् अपि
-वृत्तम् एव विवक्षितं; तेन सत्त्वस्थाः सत्त्व-वृत्ते शास्त्रीये ज्ञाने
-कर्मणि च निरता ऊर्ध्वं सत्य-लोक-पर्यन्तं देवलोकं गच्छन्ति ते
-देवेषूत्पद्यन्ते ज्ञान-कर्म-तारतम्येन।  
-तथा मध्ये मनुष्य-लोके पुण्य-पाप-मिश्रे
-तिष्ठन्ति नतूर्ध्वं गच्छन्त्य् अधो वा मनुष्येषूत्पद्यन्ते।  
-राजसा
-रजो-गुण-वृत्ते लोभादि-पूर्वके राजसे कर्मणि निरताः।  
-जघन्य-गुण-वृत्तस्था
-जघन्यस्य गुणद्वयापेक्षया पश्चाद् भाविनो निकृष्टस्य तमसो गुणस्य वृत्ते
-निद्रालस्यादौ स्थिता अधो गच्छन्ति पश्वादिषूत्पद्यन्ते।
-कदाचिज् जघन्य-गुण-वृत्तस्थाः सात्त्विका राजसाश् च भवन्त्य् अत आह -- तामसाः
-सर्वदा तमः-प्रधाना इतरेषां कदाचित् तद् वृत्त-स्थत्वेऽपि न तत्-प्रधानतेति
-भावः।
+॥14.18॥ इदानीं सत्त्वादि-वृत्त-स्थानां प्राग्-उक्तम् एव फलम् ऊर्ध्वमध्याधोभावेनाह -- अत्र तृतीये गुणे वृत्त-शब्द-प्रयोगाद् आद्ययोर् अपि वृत्तम् एव विवक्षितं; तेन सत्त्वस्थाः सत्त्व-वृत्ते शास्त्रीये ज्ञाने कर्मणि च निरता ऊर्ध्वं सत्य-लोक-पर्यन्तं देवलोकं गच्छन्ति ते देवेषूत्पद्यन्ते ज्ञान-कर्म-तारतम्येन।  
+तथा मध्ये मनुष्य-लोके पुण्य-पाप-मिश्रे तिष्ठन्ति नतूर्ध्वं गच्छन्त्य् अधो वा मनुष्येषूत्पद्यन्ते।  
+राजसा रजो-गुण-वृत्ते लोभादि-पूर्वके राजसे कर्मणि निरताः।  
+जघन्य-गुण-वृत्तस्था जघन्यस्य गुणद्वयापेक्षया पश्चाद् भाविनो निकृष्टस्य तमसो गुणस्य वृत्ते निद्रालस्यादौ स्थिता अधो गच्छन्ति पश्वादिषूत्पद्यन्ते। कदाचिज् जघन्य-गुण-वृत्तस्थाः सात्त्विका राजसाश् च भवन्त्य् अत आह -- तामसाः सर्वदा तमः-प्रधाना इतरेषां कदाचित् तद् वृत्त-स्थत्वेऽपि न तत्-प्रधानतेति भावः।
 </details>
 
 <details><summary>रामरायः - १८</summary>
@@ -528,6 +575,8 @@ knowledge. Hence the Lord says:
 <details><summary>Mahadeva Sastri</summary>
 
 Those who follow Sattva go upwards; the Râjasic remain in the middle; and the Tâmasic, who follow in the course of the lowest guṇa, go downwards.
+
+Those who follow the course of Sattva-guṇa will be born in the region of the Devas or the like. The Ràjasic will dwell among men; The Támasic—those who follow the course of Tamas, the lowest guṇa—will go down, i.e., they will be born in the wombs of cattle and the like creatures.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -568,6 +617,32 @@ Those who follow Sattva go upwards; the Râjasic remain in the middle; and the T
 यत एतत् सर्वं क्षेत्र-क्षेत्रज्ञयाथाऽऽत्म्याज्ञान-कल्पितम् अतः सर्वं मिथ्यैव ।  
 ततः परं यद् वक्तव्यम् अद्वैत-निर्गुण-ब्रह्मात्म-सम्यग्-ज्ञानं तदुच्यते—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१८–२१ ॥ इदं चेति । इदं च लक्षणं स्वात्मनः प्रत्यक्षविषयीभूतं स्वार्थमेव स्वस्यैवागुणातीतत्त्वावृत्तिबोधरूपप्रयोजनकम् न परस्य तादृशबोधफलकं तस्योक्तलक्षणज्ञानासम्भवात् । तत्र हेतुमाह—नहीति ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-किञ्च गुणानामिदं फलम्-ऊर्ध्वमिति । व्याख्या-सत्त्वस्थाः सत्त्वगुणवृत्तस्थाः, ऊर्ध्वं गच्छन्ति देवलोकादिषु उत्पद्यन्ते । राजसाः रजोगुणवृत्तस्थाः, मध्ये तिष्ठन्ति मनुष्येषु उत्पद्यन्ते। जघन्यगुणवृत्तस्थाः जघन्यश्चासौ गुणश्चेति जघन्यगुण स्तमः, तस्य वृत्तंनिद्रालस्यादि तस्मिन् स्थिता मूढा अधो गच्छन्ति पश्चादिषु उत्पद्यन्ते । तामसाः तमोगुणप्रधानाः। ऽनिद्रालस्यादितमोगुणवृत्तस्थाः कदाचिद् राजसाः सात्त्विका अपि भवन्ति तद्वारणार्यं तामसाःऽ इति प्रयुक्तमिति मधुसूदनसरस्वती ,१८॥ अवतरणम्-पुरुषस्य प्रकृतिस्थत्वरूपेण मिथ्याज्ञानेन युक्तस्य भोग्येषु सुखदुःखमोहात्मकेषु ऽसुखी दुःखी मूढोऽहमस्मिऽ इत्येवं रूपो यः सङ्गस्तत् कारणं पुरुषस्य सदसद्योनिप्राप्तिलक्षणस्य संसारस्य, इति समासेन पूर्वाध्याये यदुक्तं तदिह ऽसत्त्वं रजस्तम इति गुणाः प्रकृतिसंभवाःऽ इत्यत आरभ्य ऽऊर्ध्वं गच्छन्ति सत्त्वस्थाःऽ इत्यादि श्लोकं यावद् गुणस्वरूपं गुणवृत्तं स्ववृत्तेन च गुणानां बन्धकत्वं गुणवृत्तनिबद्धस्य च पुरुषस्य या गतिरित्येतत् सर्वं मिथ्याज्ञानम् अज्ञानमूलं बन्धकारणं विस्तरेण उक्त्वा अधुना सम्यग्दर्शनाद् मोक्षो वक्तव्य इत्याह भगवान् द्वाभ्याम्-नान्यमिति । व्याख्या-यदा यस्मिन् काले द्रष्टा विद्वान् सन् गुणेभ्यः कार्यकारणविषयाकारपरिणतेभ्योऽन्यं भिन्नं कर्तारं सर्वकर्मणां कायिकवाचिकमानसिकविहितप्रतिषिद्धाऽविहिताऽप्रतिषिद्धानां सर्वेषां कर्मणां कर्तारं निष्पादकं न अनुपश्यति, अनु विद्याप्राप्तेरनन्तरं न पश्यति, न साक्षात्करोति ऽगुणा एव सर्वावस्थास्तत्तत्कार्यकरणाकारपरिणताः सर्वकर्मणां कर्तारः सन्तिऽ इति साक्षात्करोति । गुणेभ्यश्च तथा गुणेभ्यः परं व्यतिरिक्तं गुणव्यापारसाक्षिभूतं निर्गुणं परमात्मानं वेत्ति साक्षात्करोति (तदनु) स द्रष्टा मद्भावं मम भावं मत्स्वरूपताम् मदैक्यम् अधिगच्छति प्राप्नोति । ब्रह्मभावोऽस्य रूपस्य अभिव्यज्यते इत्यर्थः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र तृतीये गुणे वृत्तशब्दप्रयोगादाद्ययोरपि वृत्तमेव विवक्षितं गम्यते। तथा च सत्त्वस्थाः सत्त्ववृत्ते शास्त्रीये ज्ञाने कर्मणि च निरता ऊर्ध्वं गच्छन्ति सत्त्वोत्कर्षतारतम्यादुत्तरोत्तरशतगुणानन्दा-न्मनुष्यगन्धर्वादिसत्यलोकान्तान्देवलोकान्गच्छन्ति। राजसास्तु रजो-गुणवृत्ते लोभादिपूर्वके कर्मणि निरताः पुण्यपापमिश्रतया तत्फलभूते मनुष्यलोके जायमाना मध्य एव तिष्ठन्ति, न तूर्ध्वमधो वा गच्छन्ति। जघन्यगुणस्य तमसो वृत्ते निद्रालस्यप्रमादादिरूपे स्थिता अधो निरयान्गच्छन्ति। सात्त्विका राजसा अपि कदाचिज्जघन्यगुणवृत्तस्था भवन्तीति तद्व्यावृत्त्यर्थं तामसा इति विशेषितम्। सर्वदा तमःप्रधाना इत्यर्थः।  
+यदा तु द्रष्टा शास्त्राचार्योपदेशजन्यतत्त्वदर्शनसंपन्नो भूत्वा बुद्वयाकारपरिणतेभ्यो गुणेभ्योऽन्यं कर्तारं नानुपश्यति, किं तु गुणा एव बुद्ध्यादिभावापन्नाः कर्तार इति पश्यति, गुणेभ्यश्च परं व्यतिरिक्तं तत्कार्यासंस्पृष्टं निर्विकारमात्मानमेकं वेत्ति, स द्रष्टा मद्भावं ब्रह्मत्वमधिगच्छति । तादृशात्मतत्त्वज्ञानेनैव गुणेभ्यो मोक्षणमित्यर्थः ॥  
+एतदेवोपादयति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इदानीं सत्त्वादिवृत्तिशीलानां फलभेदमाह । ऊर्ध्वमिति । सत्त्वस्थाः सत्त्वे सत्त्वगुणे तिष्ठंति ते सत्त्वस्थाः सत्त्ववृत्तिस्थाः ऊर्ध्वं अभ्युदयलक्षणं स्वर्गं गच्छंति प्राप्नुवंति सत्त्वोत्कर्षतारतम्यात् । उत्तरोत्तरशतगुणानंदान् मनुष्यगंधर्वपितृदेवलोकान् सत्यलोकपर्यंतान् प्राप्नुवंतीत्यर्थः । राजसाः तृष्णाद्याकुलाः रजोगुणयुक्ताः मध्ये मनुष्यलोके तिष्ठंति मनुष्यलोके उत्पद्यंते । रंजनात्मकेन रजोगुणेन युक्ताः विषयभोगासत्त्या मनुष्यलोकमेव प्राप्नुवंतीत्यर्थः । तामसा तमोगुणयुक्ताः पामराः अधः निकृष्टां स्थावरादियोनिं गच्छंति प्राप्नुवंति । तमोगुणतारतस्यात् । तामिस्रादिषु निरयेषु उत्पद्यंते । कथंभूताः तामसाः । जघन्यगुणवृत्तिस्थाः जघन्यः निकृष्टश्चासौ गुणः तमोगुणः जघन्यगुणः जघन्यगुणस्य वृत्तिं प्रमादादिवृत्तिं जघन्यगुणवृत्तिं जघन्यगुणवृत्तौ तिष्ठंतीति जघन्यगुणवृत्तिस्थाः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+सात्त्विका देहं त्यक्त्वा स्वकर्मफलभोगार्थमूर्ध्वं देवलोकादीन्गच्छन्ति । राजसाः स्वकर्मफलभोगार्थं मनुष्यलोके तिष्ठन्ति । जघन्यगुणस्तमोगुणः । जघन्यगुणप्रवृत्ता जघन्यगुणवृत्तिस्थास्तामसाः पुरुषा जघन्यगुणवृत्तिस्था मोहनिष्ठाः, अधो गच्छन्तीत्यर्थः ।
 </details>
 </details>
 
@@ -589,6 +664,20 @@ Those who follow Sattva go upwards; the Râjasic remain in the middle; and the T
 <details><summary>Subba Rau</summary>
 
 Upwards go those who are in Satva; those in Rajas remain in the middle; those in ignorance, the effect of the lowest quality, the Tamasas, go down.
+
+V. Upwards: to the regions called Janoloka and those above it. The Rajasas or those that perform Kamya Karma remain in the middle, i.e., Svarga, &c. go, down: go to hell. (18.)
+
+A. Having thus explained the force of the three Gunas Sri Krishna prevents the possible mistake that there is nothing higher than the Trigunas.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु**– ज्ञानलोभप्रमादादि न स्वरूपतः फलम्, सुखादिरूपत्वाभावाद् इत्यतस् तज्जन्यफलानि विविच्यन्ते– ऊर्ध्वमिति ॥ सत्त्वस्थाः सात्त्विकाः, अनेन सत्त्वगुणजन्यज्ञानवन्तो लक्ष्यन्ते । ऊर्ध्वं जनलोकादिकं गच्छन्ति । तेन महत्सुखमनुभवन्ति च । राजसाः काम्यकर्मिणः मध्ये स्वर्गादौ तिष्ठन्ति । किञ्च दुःखमिश्रं सुखमनुभवन्ति च । जघन्यश् चरमो गुणस् तमः, तद्वृत्तिस् तत्परिमाणरूपम् अज्ञानम्, तत्स्थास् तद्वन्तस् तमोगुणकार्यप्रमादमोहवन्तस् तामसा अधो ऽधोलोकं निरयं गच्छन्ति ॥ १८ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अत्र तृतीये गुणे वृत्तशब्दप्रयोगादाद्ययोरपि वृत्तमेव विवक्षितम्। तेन सत्त्वस्थाः सत्त्ववृत्ते शास्त्रीये ज्ञाने कर्मणि च निरताः ऊर्ध्वं सत्यलोकपर्यन्तं देवलोकं गच्छन्ति। देवलोकेषूत्पद्यन्ते ज्ञानकर्मतारतम्येन। तथा मध्ये मनुष्यलोके पुण्यपापमिश्रे तिष्ठन्ति। नतूर्ध्वं गच्छन्ति, अधो वा। मनुष्येषूत्पद्यन्ते। राजसाः रजोगुणवृत्ते लोभादिपूर्वके राजसे कर्मणि निरताः। अधो गच्छन्ति पश्चादिषूत्पद्यन्ते। कदाचिज्जघन्यगुणवृत्तस्थाः सात्त्विका राजसाश्च भवन्ति। तत्राह - तामसाः सर्वदा तमःप्रधानाः। इतरेषां कदाचिद्वृत्तस्थत्वेऽपि न तत्प्रधानतेति भावः। गुणैर्बन्धनप्रकारमुक्त्वा तेषां मोक्षणप्रकारमाह - नान्यमिति॥
 </details>
 </details>
 
@@ -621,20 +710,12 @@ Upwards go those who are in Satva; those in Rajas remain in the middle; those in
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥14.18॥ तैर्गतिभेदमाह -- ऊर्ध्वं गच्छन्तीति। ब्रह्मलोकपर्यन्तमपि मोक्षं
-च। राजसास्तु मध्ये ततोऽधरस्थाने लोभस्य च तत्र निरूपितत्वात्। जघन्योऽधमो
-गुणस्तमोरूपः; तस्य वृत्तिः प्रमादमोहादिः; तत्र तेन वा स्थिता अधो
-गच्छन्ति। ततोऽधोभागरूपं जघन्यत्वेन निरूपितं स्थानमतलादि -- यथाऽसुराणां
-वैरोचनादीनाम् -- तत्र स्थितिः। नीचयोन्यादिषु वा नरकादौ यान्तीति।
+॥14.18॥ तैर्गतिभेदमाह -- ऊर्ध्वं गच्छन्तीति। ब्रह्मलोकपर्यन्तमपि मोक्षं च। राजसास्तु मध्ये ततोऽधरस्थाने लोभस्य च तत्र निरूपितत्वात्। जघन्योऽधमो गुणस्तमोरूपः; तस्य वृत्तिः प्रमादमोहादिः; तत्र तेन वा स्थिता अधो गच्छन्ति। ततोऽधोभागरूपं जघन्यत्वेन निरूपितं स्थानमतलादि -- यथाऽसुराणां वैरोचनादीनाम् -- तत्र स्थितिः। नीचयोन्यादिषु वा नरकादौ यान्तीति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥14.18॥ अथ तेषां फलं तद्रूपं चाह -- ऊर्ध्वमिति। सत्त्वस्थाः
-सात्त्विककर्मनिरता ऊर्ध्वं सत्यादिलोकं गच्छन्ति। राजसा राजसकर्मनिरता
-मध्ये मनुष्यलोके दुःखावृते राज्यादिसुखफले तिष्ठन्ति।
-जघन्यगुणतामसतद्वृत्तिस्थास्तत्कर्मसु वर्तमानास्तामसा अधो नरकादिनीचयोनिषु
-गच्छन्ति।
+॥14.18॥ अथ तेषां फलं तद्रूपं चाह -- ऊर्ध्वमिति। सत्त्वस्थाः सात्त्विककर्मनिरता ऊर्ध्वं सत्यादिलोकं गच्छन्ति। राजसा राजसकर्मनिरता मध्ये मनुष्यलोके दुःखावृते राज्यादिसुखफले तिष्ठन्ति। जघन्यगुणतामसतद्वृत्तिस्थास्तत्कर्मसु वर्तमानास्तामसा अधो नरकादिनीचयोनिषु गच्छन्ति।
 </details>
 </details>
 
@@ -644,12 +725,43 @@ Upwards go those who are in Satva; those in Rajas remain in the middle; those in
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥14.18॥ इदानीं सत्त्वादिवृत्तिशीलानां फलभेदमाह **-- ऊर्ध्वमिति।**
-सत्त्वस्थाः सत्त्ववृत्तिप्रधाना ऊर्ध्वं गच्छन्ति।
-सत्त्वोत्कर्षतारतम्यादुत्तरोत्तरशतगुणानन्दान्मनुष्यगन्धर्वपितृदेवादिलोकान्सत्यलोकपर्यन्तान्प्राप्नुवन्तीत्यर्थः।
-राजसास्तु तृष्णाद्याकुला मध्ये तिष्ठन्ति मनुष्यलोक एवोत्पद्यन्ते।
-जघन्योऽतिनिकृष्टस्तमोगुणस्तस्य वृत्तिः प्रमादमोहादिस्तत्र स्थिता अधो
-गच्छन्ति। तमोवृत्तितारतम्यात्तामिस्रादिषु निरयेषूत्पद्यन्ते।
+॥14.18॥ इदानीं सत्त्वादिवृत्तिशीलानां फलभेदमाह **-- ऊर्ध्वमिति।** सत्त्वस्थाः सत्त्ववृत्तिप्रधाना ऊर्ध्वं गच्छन्ति। सत्त्वोत्कर्षतारतम्यादुत्तरोत्तरशतगुणानन्दान्मनुष्यगन्धर्वपितृदेवादिलोकान्सत्यलोकपर्यन्तान्प्राप्नुवन्तीत्यर्थः। राजसास्तु तृष्णाद्याकुला मध्ये तिष्ठन्ति मनुष्यलोक एवोत्पद्यन्ते। जघन्योऽतिनिकृष्टस्तमोगुणस्तस्य वृत्तिः प्रमादमोहादिस्तत्र स्थिता अधो गच्छन्ति। तमोवृत्तितारतम्यात्तामिस्रादिषु निरयेषूत्पद्यन्ते।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/14_guNa-traya-vibhAga-y/18_Urdhva~N_gachChan.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+सत्त्व-स्थाः सत्त्व्-तारतम्येनोर्ध्वं सत्य-लोक-पर्यन्तम् । मध्ये मनुस्य-लोक एव । जघन्यश् चासौ गुणश् चेति तस्य वृत्तिः प्रमादालस्यादिस् तत्र स्थिता अधो गच्छन्ति नरकं यान्ति ॥१८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ सत्त्वादि-वृत्ति-निष्ठानां तान्य् एव फलान्य् ऊर्ध्व-मध्याधो-भावेनाह ऊर्ध्वम् इति । तमसि वृत्ति-शब्दाद् इतरयोश् च वृत्तिर् विवक्षिता । सत्त्वस्थाः सत्त्व-वृत्ति-निष्ठाः सत्त्व-तारतम्येनोर्ध्वं सत्यलोक-पर्यन्तं गच्छन्ति । राजसा रजो-वृत्ति-निष्ठा मध्ये पुण्य-पाप-मिश्रिते मनुष्य-लोके तिष्ठन्ति । मनुष्या एव भवन्ति रजस्-तारतम्येन । जघन्यः सत्त्व-रजो ऽपेक्षया निकृष्टो यो गुणस् तमः-सञ्ज्ञस् तद्-वृत्तौ प्रमादादौ स्थितास् त्व् अधो गच्छन्ति तमस्-तारतम्येन पशु-पक्षि-स्थावरादि-योनिं लभन्ते । तामसा इत्य् उक्तिस् तेषां सर्वदा तमसि स्थितिं व्यनक्ति ॥१८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/14_guNa-traya-vibhAga-y/18_Urdhva~N_gachChan.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+इदानीं सत्त्वादिवृत्तिस्थानां प्रागुक्तान्युत्तमादिलोकफलान्येवोर्ध्वमध्याधोगतित्वेनाह— ऊर्ध्वमिति । सत्त्वस्थाः सत्त्ववृत्तिस्थाः सात्त्विकधर्मप्रधाना ऊर्ध्वं गच्छन्ति सत्त्वोत्कर्षतारतम्याद्देवलोकात्सत्यलोकपर्यन्तं गच्छन्ति प्राप्नुवन्तीत्यर्थः, क्रमेण मुच्यन्तेऽपि । रजोगुणस्य लोभादिहेतुत्वाद्राजसा रजोवृत्तिस्थाः स्वर्गादिफलभोगसाधनभूतकाम्यकर्मनिरतास्तथाभूतकर्म्माद्यनुष्ठाय तत्फलमनुभूय पुनर्घूममार्गेणावृत्य मध्ये मनुष्यलोके जनित्वा पुनस्तदर्थमेव कर्म्मानुतिष्ठन्ति जायन्ते म्रियन्ते च । जघन्यगुणवृत्तिस्थाः-जघन्यो द्वाभ्यां निकृष्टं तमस्तस्य वृत्तिर्मोहालस्यनिद्राप्रमादादिस्तत्र स्थितास्तामसा अधो गच्छन्ति, तमोवृत्तितारतम्यात्तामिस्रान्धतामिस्रादिनरकान् प्राप्य तत्तत्कर्मानुरूपं दुःखं भुक्त्वा श्वशूकरादियोनिषूत्पद्यन्ते ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+सत्वस्थाः सत्वगुणनिष्ठा ऊर्ध्वं ऊर्ध्वलोकं गच्छन्ति । राजसा रजोगुणनिष्ठा मध्ये लोके तिष्ठन्ति । तामसाः तमोनिष्ठास्तु जघन्यगुणवृत्तिस्था जघन्यो नीचः यो गुणः तमोगुणस्तद्वृत्तिस्थास्तत्कार्यपराः सन्तः अधः अधोलोकं गच्छन्ति प्राप्नुवन्ति ॥ १८ ॥
+</details>
 
 </details>
 
@@ -680,27 +792,41 @@ Upwards go those who are in Satva; those in Rajas remain in the middle; those in
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-14.18 Those who are seated in Sattva go upwards; the Rajasic dwell in the middle; and the Tamasic, abiding in the function of the lowest Guna,
-go downwards.
+14.18 Those who are seated in Sattva go upwards; the Rajasic dwell in the middle; and the Tamasic, abiding in the function of the lowest Guna, go downwards.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.18 ऊर्ध्वम् upwards; गच्छन्ति go; सत्त्वस्थाः in Sattva seated; मध्ये
-in the middle; तिष्ठन्ति dwell; राजसाः the Rajasic; जघन्यगुणवृत्तिस्थाः
-abiding in the function of the lowest Guna; अधः downwards; गच्छन्ति go;
-तामसाः the Tamasic.Commentary Those who abide in Sattva become the lords of heaven after giving up the physical body. The Rajasic are rorn on this earth as human beings. The Tamasic go downwards; i.e.; they will be born in the wormbs of cattle and beasts. They may take their birth amongst the lowest grades of human beings. The lowest grades of human beings are only brutes though they have assumed human form. Their actions are brutal. Therefore it is not necessary for them to enter into animal incarnation.Man identifies himself with Nature on account of the force of ignorance or illusory knowledge and gets attached to the alities of Nature. This is the cause of his birth in the wombs of high or low creatures. He feels; I am happy; miserable or deluded; on account of the attachment to the Gunas.The nature of the Gunas; their functions;
-how they bind a man to the Samsara; the effects of each Guna when it is predominant; and the plane reached by the man when he is under the influence of a particular Guna are described in the previous verses. Now the Lord describes in the following verse that liberation comes when one knows Him Who is above the three Gunas.
+14.18 ऊर्ध्वम् upwards; गच्छन्ति go; सत्त्वस्थाः in Sattva seated; मध्ये in the middle; तिष्ठन्ति dwell; राजसाः the Rajasic; जघन्यगुणवृत्तिस्थाः abiding in the function of the lowest Guna; अधः downwards; गच्छन्ति go; तामसाः the Tamasic.Commentary Those who abide in Sattva become the lords of heaven after giving up the physical body. The Rajasic are rorn on this earth as human beings. The Tamasic go downwards; i.e.; they will be born in the wormbs of cattle and beasts. They may take their birth amongst the lowest grades of human beings. The lowest grades of human beings are only brutes though they have assumed human form. Their actions are brutal. Therefore it is not necessary for them to enter into animal incarnation.Man identifies himself with Nature on account of the force of ignorance or illusory knowledge and gets attached to the alities of Nature. This is the cause of his birth in the wombs of high or low creatures. He feels; I am happy; miserable or deluded; on account of the attachment to the Gunas.The nature of the Gunas; their functions; how they bind a man to the Samsara; the effects of each Guna when it is predominant; and the plane reached by the man when he is under the influence of a particular Guna are described in the previous verses. Now the Lord describes in the following verse that liberation comes when one knows Him Who is above the three Gunas.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Those who abide in Sattva go upwards (to higher spheres), the Rājasika dwell in the middle (spheres), and the Tāmasika, dwelling in the functions of the lowest Guna, go downwards (to lower spheres.)
+
+Now the different results attained by those who follow the course of Sattva etc. are being stated: Those who etc. Those who abide in Sattva, in the function of the Sattva, i.e., who are predominantly Sāttvika by nature, go upwards, attain according to differences in the degree of Sattva, spheres like the world of men, of Gandharvas, of the manes, and of gods—up to the Satyaloka (the world of Brahmā), where the happiness in each succeeding sphere is a hundred times that of the preceding one. The Rājasika, on the other hand, being overwhelmed by desire etc., dwell in the middle, are born only in the world of men. Those dwelling in the functions of the lowest Guna, Tamas, viz., inadvertence, delusion, etc., go downwards, are born in hells like Tamisra according to the degree of their Tāmasika functions.
 </details>
 
 <details><summary>Telang</summary>
 
 Those who adhere to (the ways of) goodness go up; the passionate remain in the middle; while those of the qualities of darkness, adhering to the ways of the lowest quality, go down.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Sattva-abiding go upwards; the Râjasika dwell in the middle; and the Tâmasika, abiding in the function. of the lowest Guna, go downwards.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+They rise upwards who are settled in Harmony; the Active dwell in the mid-most place : the Inert go downwards, enveloped in the vilest(18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+They rise upwards who are settled in Harmony; the Active dwell in the midmost place; the Inert go downwards, enveloped in the vilest qualities. (18)
+
+**ऊर्ध्वं** upwards; **गच्छंति** go **सत्वस्था = सत्वे स्थिताः** in harmony, seated; **मध्ये** in the midst **तिष्ठंति** stand; **राजसाः** the active; **जघन्यगुणवृत्तिस्थाः = जघन्यस्य गुणस्य वृत्तौ स्थिताः** (of the) lowest, of the guṇa, in the mode, seated; **अधः** downwards; **गच्छंति** go; **तामसाः** the inert.
 </details>
 </details>
 
@@ -711,181 +837,43 @@ Those who adhere to (the ways of) goodness go up; the passionate remain in the m
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।14.18।। सत्त्वगुणमें स्थित मनुष्य ऊर्ध्वलोकोंमें जाते हैं, रजोगुणमें
-स्थित मनुष्य मृत्युलोकमें जन्म लेते हैं और निन्दनीय तमोगुणकी वृत्तिमें
-स्थित मनुष्य अधोगतिमें जाते हैं।
+॥14.18॥ सत्त्वगुणमें स्थित मनुष्य ऊर्ध्वलोकोंमें जाते हैं, रजोगुणमें स्थित मनुष्य मृत्युलोकमें जन्म लेते हैं और निन्दनीय तमोगुणकी वृत्तिमें स्थित मनुष्य अधोगतिमें जाते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।14.18।।***व्याख्या --***  **ऊर्ध्वं गच्छन्ति सत्त्वस्थाः --** जिनके
-जीवनमें सत्त्वगुणकी प्रधानता रही है और उसके कारण जिन्होंने भोगोंसे संयम
-किया है तीर्थ; व्रत; दान आदि शुभकर्म किये हैं दूसरोंके सुखआरामके लिये
-प्याऊ; अन्नक्षेत्र आदि चलाये हैं सड़कें बनवायी हैं पशुपक्षियोंकी
-सुखसुविधाके लिये पेड़पौधे लगाये हैं गौशालाएँ बनवायी हैं; उन मनुष्योंको
-यहाँ **सत्त्वस्थाः** कहा गया है। जब सत्त्वगुणकी प्रधानतामें ही ऐसे
-मनुष्योंका शरीर छूट जाता है; तब वे सत्त्वगुणका सङ्ग होनेसे; सत्त्वगुणमें
-आसक्ति होनेसे स्वर्गादि ऊँचे लोकोंमें चले जाते हैं। उन लोकोंका वर्णन इसी
-अध्यायके चौदहवें श्लोकमें **उत्तमविदां अमलान् लोकान्** पदोंसे किया गया
-है। ऊर्ध्वलोकोंमें जानेवाले मनुष्योंको तेजस्तत्त्वप्रधान शरीरकी प्राप्ति
-होती है।**मध्ये तिष्ठन्ति राजसाः --** जिन मनुष्योंके जीवनमें रजोगुणकी
-प्रधानता होती है और उसके कारण जो शास्त्रकी मर्यादामें रहते हुए भी संग्रह
-करना और भोग भोगना ऐशआराम करना पदार्थोंमें ममता; आसक्ति रखना आदिमें लगे
-रहते हैं; उनको यहाँ **राजसाः** कहा गया है। जब रजोगुणकी प्रधानतामें ही
-अर्थात् रजोगुणके कार्योंके चिन्तनमें ही ऐसे मनुष्योंका शरीर छूट जाता है;
-तब वे पुनः इस मृत्युलोकमें ही जन्म लेते हैं। यहाँ उनको
-पृथ्वीतत्त्वप्रधान मनुष्यशरीरकी प्राप्ति होती है। यहाँ **तिष्ठन्ति** पद
-देनेका तात्पर्य है कि वे राजस मनुष्य अभी जैसे इस मृत्युलोकमें हैं;
-मरनेके बाद वे पुनः मृत्युलोकमें आकर ऐसे ही बन जाते हैं अर्थात् जैसे पहले
-थे; वैसे ही बन जाते हैं। वे अशुद्ध आचरण नहीं करते; शास्त्रकी मर्यादा
-भङ्ग नहीं करते; प्रत्युत शास्त्रकी मर्यादामें ही रहते हैं और शुद्ध आचरण
-करते हैं,परन्तु पदार्थों; व्यक्तियों आदिमें राग; आसक्ति; ममता रहनेके
-कारण वे पुनः मृत्युलोकमें ही जन्म लेते हैं।**जघन्यगुणवृत्तिस्था अधो
-गच्छन्ति तामसाः --** जिन मनुष्योंके जीवनमें तमोगुणकी प्रधानता रहती है और
-उसके कारण जिन्होंने प्रमाद आदिके वशमें होकर निरर्थक पैसा और समय बरबाद
-किया है जो आलस्य तथा नींदमें ही पड़े रहे हैं आवश्यक कार्योंको भी
-जिन्होंने समयपर नहीं किया है जो दूसरोंका अहित ही सोचते आये हैं जिन्होंने
-दूसरोंका अहित किया है; दूसरोंको दुःख दिया है जिन्होंने झूठ; कपट; चोरी;
-डकैती आदि निन्दनीय कर्म किये हैं; ऐसे मनुष्योंको यहाँ
-**जघन्यगुणवृत्तिस्थाः** कहा गया है। जब तमोगुणकी प्रधानतामें ही अर्थात्
-तमोगुणके कार्योंके चिन्तनमें ही ऐसे मनुष्य मर जाते हैं; तब वे अधोगतिमें
-चले जाते हैं। अधोगतिके दो भेद हैं -- योनिविशेष और स्थानविशेष। पशु; पक्षी;
-कीट; पतङ्ग; साँप; बिच्छू; भूतप्रेत आदि योनिविशेष अधिगति हैं और वैतरिणी;
-असिपत्र; लालाभक्ष; कुम्भीपाक; रौरव; महारौरव आदि नरकके कुण्ड स्थानविशेष
-अधोगति है। जिनके जीवनमें सत्त्वगुण अथवा रजोगुण रहते हुए भी अन्तसमयमें
-तात्कालिक तमोगुण बढ़ जाता है; वे मनुष्य मरनेके बाद योनिविशेष अधोगतिमें
-अर्थात् मूढ़योनियोंमें चले जाते हैं (गीता 14। 15)। जिनके जीवनमें
-तमोगुणकी प्रधानता रही है और उसी तमोगुणकी प्रधानतामें जिनका शरीर छूट जाता
-है; वे मनुष्य मरनेके बाद स्थानविशेष अधोगतिमें अर्थात् नरकोंमें चले जाते
-हैं (गीता 16। 16)। तात्पर्य यह हुआ कि सात्त्विक; राजस अथवा तामस मनुष्यका
-अन्तिम चिन्तन और हो जानेसे उनकी गति तो अन्तिम चिन्तनके अनुसार ही होगी;
-पर सुखदुःखका भोग उनके कर्मोंके अनुसार ही होगा। जैसे -- कर्म तो अच्छे
-हैं; पर अन्तिम चिन्तन कुत्तेका हो गया; तो अन्तिम चिन्तनके अनुसार वह
-कुत्ता बन जायगा परन्तु उस योनिमें भी उसको कर्मोंके अनुसार बहुत सुखआराम
-मिलेगा। कर्म तो बुरे हैं; पर अन्तिम चिन्तन मनुष्य आदिका हो गया; तो
-अन्तिम चिन्तनके अनुसार वह मनुष्य बन जायगा परन्तु उसको कर्मोंके फलरूपमें
-भयंकर परिस्थिति मिलेगी। उसके शरीरमें रोगहीरोग रहेंगे। खानेके लिये अन्न;
-पीनेके लिये जल और पहननेके लिये कपड़ा भी कठिनाईसे मिलेगा। सात्त्विक गुणको
-बढ़ानेके लिये साधक सत्शास्त्रोंके पढ़नेमें लगा रहे। खानापीना भी
-सात्त्विक करे; राजसतामस खानपान न करे। सात्त्विक श्रेष्ठ मनुष्योंका ही
-सङ्ग करे; उन्हींके सान्निध्यमें रहे; उनके कहे अनुसार साधन करे। शुद्ध;
-पवित्र तीर्थ आदि स्थानोंका सेवन करे जहाँ कोलाहल होता हो; ऐसे राजस
-स्थानोंका और जहाँ अण्डा; माँस; मदिरा बिकती हो; ऐसे तामस स्थानोंका सेवन न
-करे। प्रातःकाल और सायंकालका समय सात्त्विक माना जाता है अतः इस सात्त्विक
-समयका विशेषतासे सदुपयोग करे अर्थात् इसे भजन; ध्यान आदिमें लगाये।
-शास्त्रविहित शुभकर्म ही करे; निषिद्ध कर्म कभी न करे राजसतामस कर्म कभी न
-करे। जो जिस वर्ण; आश्रममें स्थित है; उसीमें अपनेअपने कर्तव्यका ठीक तरहसे
-पालन करे। ध्यान भगवान्का ही करे। मन्त्र भी सात्त्विक ही जपे। इस प्रकार
-सब कुछ सात्त्विक करनेसे पुराने संस्कार मिट जाते हैं और सात्त्विक संसार
-(सत्त्वगुण) बढ़ जाते हैं। श्रीमद्भागवतमें गुणोंको बढ़ानेवाले दस हेतु
-बताये गये हैं -- **आगमोऽपः प्रजा देशः कालः कर्म च जन्म च।  
+॥14.18॥***व्याख्या --***  **ऊर्ध्वं गच्छन्ति सत्त्वस्थाः --** जिनके जीवनमें सत्त्वगुणकी प्रधानता रही है और उसके कारण जिन्होंने भोगोंसे संयम किया है तीर्थ; व्रत; दान आदि शुभकर्म किये हैं दूसरोंके सुखआरामके लिये प्याऊ; अन्नक्षेत्र आदि चलाये हैं सड़कें बनवायी हैं पशुपक्षियोंकी सुखसुविधाके लिये पेड़पौधे लगाये हैं गौशालाएँ बनवायी हैं; उन मनुष्योंको यहाँ **सत्त्वस्थाः** कहा गया है। जब सत्त्वगुणकी प्रधानतामें ही ऐसे मनुष्योंका शरीर छूट जाता है; तब वे सत्त्वगुणका सङ्ग होनेसे; सत्त्वगुणमें आसक्ति होनेसे स्वर्गादि ऊँचे लोकोंमें चले जाते हैं। उन लोकोंका वर्णन इसी अध्यायके चौदहवें श्लोकमें **उत्तमविदां अमलान् लोकान्** पदोंसे किया गया है। ऊर्ध्वलोकोंमें जानेवाले मनुष्योंको तेजस्तत्त्वप्रधान शरीरकी प्राप्ति होती है।**मध्ये तिष्ठन्ति राजसाः --** जिन मनुष्योंके जीवनमें रजोगुणकी प्रधानता होती है और उसके कारण जो शास्त्रकी मर्यादामें रहते हुए भी संग्रह करना और भोग भोगना ऐशआराम करना पदार्थोंमें ममता; आसक्ति रखना आदिमें लगे रहते हैं; उनको यहाँ **राजसाः** कहा गया है। जब रजोगुणकी प्रधानतामें ही अर्थात् रजोगुणके कार्योंके चिन्तनमें ही ऐसे मनुष्योंका शरीर छूट जाता है; तब वे पुनः इस मृत्युलोकमें ही जन्म लेते हैं। यहाँ उनको पृथ्वीतत्त्वप्रधान मनुष्यशरीरकी प्राप्ति होती है। यहाँ **तिष्ठन्ति** पद देनेका तात्पर्य है कि वे राजस मनुष्य अभी जैसे इस मृत्युलोकमें हैं; मरनेके बाद वे पुनः मृत्युलोकमें आकर ऐसे ही बन जाते हैं अर्थात् जैसे पहले थे; वैसे ही बन जाते हैं। वे अशुद्ध आचरण नहीं करते; शास्त्रकी मर्यादा भङ्ग नहीं करते; प्रत्युत शास्त्रकी मर्यादामें ही रहते हैं और शुद्ध आचरण करते हैं,परन्तु पदार्थों; व्यक्तियों आदिमें राग; आसक्ति; ममता रहनेके कारण वे पुनः मृत्युलोकमें ही जन्म लेते हैं।**जघन्यगुणवृत्तिस्था अधो गच्छन्ति तामसाः --** जिन मनुष्योंके जीवनमें तमोगुणकी प्रधानता रहती है और उसके कारण जिन्होंने प्रमाद आदिके वशमें होकर निरर्थक पैसा और समय बरबाद किया है जो आलस्य तथा नींदमें ही पड़े रहे हैं आवश्यक कार्योंको भी जिन्होंने समयपर नहीं किया है जो दूसरोंका अहित ही सोचते आये हैं जिन्होंने दूसरोंका अहित किया है; दूसरोंको दुःख दिया है जिन्होंने झूठ; कपट; चोरी; डकैती आदि निन्दनीय कर्म किये हैं; ऐसे मनुष्योंको यहाँ **जघन्यगुणवृत्तिस्थाः** कहा गया है। जब तमोगुणकी प्रधानतामें ही अर्थात् तमोगुणके कार्योंके चिन्तनमें ही ऐसे मनुष्य मर जाते हैं; तब वे अधोगतिमें चले जाते हैं। अधोगतिके दो भेद हैं -- योनिविशेष और स्थानविशेष। पशु; पक्षी; कीट; पतङ्ग; साँप; बिच्छू; भूतप्रेत आदि योनिविशेष अधिगति हैं और वैतरिणी; असिपत्र; लालाभक्ष; कुम्भीपाक; रौरव; महारौरव आदि नरकके कुण्ड स्थानविशेष अधोगति है। जिनके जीवनमें सत्त्वगुण अथवा रजोगुण रहते हुए भी अन्तसमयमें तात्कालिक तमोगुण बढ़ जाता है; वे मनुष्य मरनेके बाद योनिविशेष अधोगतिमें अर्थात् मूढ़योनियोंमें चले जाते हैं (गीता 14। 15)। जिनके जीवनमें तमोगुणकी प्रधानता रही है और उसी तमोगुणकी प्रधानतामें जिनका शरीर छूट जाता है; वे मनुष्य मरनेके बाद स्थानविशेष अधोगतिमें अर्थात् नरकोंमें चले जाते हैं (गीता 16। 16)। तात्पर्य यह हुआ कि सात्त्विक; राजस अथवा तामस मनुष्यका अन्तिम चिन्तन और हो जानेसे उनकी गति तो अन्तिम चिन्तनके अनुसार ही होगी; पर सुखदुःखका भोग उनके कर्मोंके अनुसार ही होगा। जैसे -- कर्म तो अच्छे हैं; पर अन्तिम चिन्तन कुत्तेका हो गया; तो अन्तिम चिन्तनके अनुसार वह कुत्ता बन जायगा परन्तु उस योनिमें भी उसको कर्मोंके अनुसार बहुत सुखआराम मिलेगा। कर्म तो बुरे हैं; पर अन्तिम चिन्तन मनुष्य आदिका हो गया; तो अन्तिम चिन्तनके अनुसार वह मनुष्य बन जायगा परन्तु उसको कर्मोंके फलरूपमें भयंकर परिस्थिति मिलेगी। उसके शरीरमें रोगहीरोग रहेंगे। खानेके लिये अन्न; पीनेके लिये जल और पहननेके लिये कपड़ा भी कठिनाईसे मिलेगा। सात्त्विक गुणको बढ़ानेके लिये साधक सत्शास्त्रोंके पढ़नेमें लगा रहे। खानापीना भी सात्त्विक करे; राजसतामस खानपान न करे। सात्त्विक श्रेष्ठ मनुष्योंका ही सङ्ग करे; उन्हींके सान्निध्यमें रहे; उनके कहे अनुसार साधन करे। शुद्ध; पवित्र तीर्थ आदि स्थानोंका सेवन करे जहाँ कोलाहल होता हो; ऐसे राजस स्थानोंका और जहाँ अण्डा; माँस; मदिरा बिकती हो; ऐसे तामस स्थानोंका सेवन न करे। प्रातःकाल और सायंकालका समय सात्त्विक माना जाता है अतः इस सात्त्विक समयका विशेषतासे सदुपयोग करे अर्थात् इसे भजन; ध्यान आदिमें लगाये। शास्त्रविहित शुभकर्म ही करे; निषिद्ध कर्म कभी न करे राजसतामस कर्म कभी न करे। जो जिस वर्ण; आश्रममें स्थित है; उसीमें अपनेअपने कर्तव्यका ठीक तरहसे पालन करे। ध्यान भगवान्का ही करे। मन्त्र भी सात्त्विक ही जपे। इस प्रकार सब कुछ सात्त्विक करनेसे पुराने संस्कार मिट जाते हैं और सात्त्विक संसार (सत्त्वगुण) बढ़ जाते हैं। श्रीमद्भागवतमें गुणोंको बढ़ानेवाले दस हेतु बताये गये हैं -- **आगमोऽपः प्रजा देशः कालः कर्म च जन्म च।  
   
-**ध्यानं मन्त्रोऽथ संस्कारो दशैते गुणहेतवः।। (11। 13। 4)  
+**ध्यानं मन्त्रोऽथ संस्कारो दशैते गुणहेतवः॥ (11। 13। 4)  
   
-शास्त्र; जल (खानपान); प्रजा (सङ्ग); स्थान; समय; कर्म; जन्म; ध्यान;
-मन्त्र और संस्कार -- ये दस वस्तुएँ यदि सात्त्विक हों तो सत्त्वगुणकी;
-राजसी हों तो रजोगुणकी और तामसी हों तो तमोगुणकी वृद्धि करती हैं।  
+शास्त्र; जल (खानपान); प्रजा (सङ्ग); स्थान; समय; कर्म; जन्म; ध्यान; मन्त्र और संस्कार -- ये दस वस्तुएँ यदि सात्त्विक हों तो सत्त्वगुणकी; राजसी हों तो रजोगुणकी और तामसी हों तो तमोगुणकी वृद्धि करती हैं।  
   
 **विशेष बात**  
   
-अन्तसमयमें रजोगुणकी तात्कालिक वृत्तिके बढ़नेपर मरनेवाला मनुष्य
-मनुष्यलोकमें जन्म लेता है (14। 15) और रजोगुणकी प्रधानतावाला मनुष्य मरकर
-फिर इस मनुष्यलोकमें ही आता है (14। 18) -- इन दोनों बातोंसे यही सिद्ध
-होता है कि इस मनुष्यलोकके सभी मनुष्य रजोगुणवाले ही होते हैं सत्त्वगुण और
-तमोगुण इनमें नहीं होता। अगर वास्तवमें ऐसी बात है; तो फिर सत्त्वगुणकी
-तात्कालिक वृत्तिके बढ़नेपर मरनेवाला (14। 14) और सत्त्वगुणमें स्थित
-रहनेवाला मनुष्य ऊँचे लोकोंमें जाता है (14। 18) तथा तमोगुणकी तात्कालिक
-वृत्तिके बढ़नेपर मरनेवाला (14। 15) और तमोगुणमें स्थित रहनेवाला मनुष्य
-अधोगतिमें जाता है (14। 18) सत्त्व; रज और तम -- ये तीनों गुण अविनाशी
-देहीको देहमें बाँध देते हैं (14। 5) यह सारा संसार तीनों गुणोंसे मोहित है
-(7। 13) सात्त्विक; राजस और तामस -- ये तीन प्रकारके कर्ता कहे जाते हैं
-(18। 26 -- 28) यह सम्पूर्ण त्रिलोकी त्रिगुणात्मक है (18। 40); आदि बातें
-भगवान्ने कैसी कही हैंइस शङ्का समाधान यह है कि ऊर्ध्वगतिमें सत्त्वगुणकी
-प्रधनाता तो है; पर साथमें रजोगुणतमोगुण भी रहते हैं। इसलिये देवताओंके भी
-सात्त्विक; राजस और तामस स्वभाव होते हैं। अतः सत्त्वगुणकी प्रधानता होनेपर
-भी उसमें अवान्तर भेद रहते हैं। ऐसे ही मध्यगतिमें रजोगुणकी प्रधानता
-होनेपर भी साथमें सत्त्वगुणतमोगुण रहते हैं। इसलिये मनुष्योंके भी
-सात्त्विक; राजस और तामस स्वभाव होते हैं। अधोगतिमें तमोगुणकी प्रधानता है;
-पर साथमें सत्त्वगुणरजोगुण भी रहते हैं। इसलिये पशु; पक्षी आदिमें तथा भूत;
-प्रेत; गुह्यक आदिमें और नरकोंके प्राणियोंमें भी भिन्नभिन्न स्वभाव होता
-है। कई सौम्य स्वभावके होते हैं; कई मध्यम स्वभावके होते हैं और कई क्रूर
-स्वभावके होते हैं। तात्पर्य है कि जहाँ किसी भी गुणके साथ सम्बन्ध है;
-वहाँ तीनों गुण रहेंगे ही। इसलिये भगवान्ने (18। 40 में) कहा है कि
-त्रिलोकीमें ऐसा कोई भी प्राणी नहीं है; जो तीनों गुणोंसे रहित
-हो। ऊर्ध्वगतिमें सत्त्वगुणकी प्रधानता; रजोगुणकी गौणता और तमोगुणकी अत्यन्त
-गौणता रहती है। मध्यगतिमें रजोगुणकी प्रधानता; सत्त्वगुणकी गौणता और
-तमोगुणकी अत्यन्त गौणता रहती है। अधोगतिमें तमोगुणकी प्रधानता; रजोगुणकी
-गौणता और सत्त्वगुणकी अत्यन्त गौणती रहती है। तात्पर्य है कि सत्त्व; रज और
-तम -- तीनों गुणोंकी प्रधानतावालोंमें भी अधिक; मध्यम और कनिष्ठमात्रामें
-प्रत्येक गुण रहता है। इस तरह गुणोंके सैकड़ोहजारों सूक्ष्म भेद हो जाते
-हैं। अतः गुणोंके तारतम्यसे प्रत्येक प्राणीका अलगअलग स्वभाव होता है। जैसे
-भगवान्के द्वारा सात्त्विक; राजस और तामस कार्य होते हुए भी वे गुणातीत ही
-रहते हैं (7। 13); ऐसे ही गुणातीत महापुरुषके अपने कहलानेवाले अन्तःकरणमें
-सात्त्विक; राजस और तामस वृत्तियोंके आनेपर भी वह गुणातीत ही रहता है (14।
-22)। अतः भगवान्की उपासना करना और गुणातीत महापुरुषका सङ्ग करना -- ये
-दोनों ही निर्गुण होनेसे साधकको गुणातीत करनेवाले हैं।***सम्बन्ध --*** 
-पाँचवेंसे अठारहवें श्लोकतक प्रकृतिके कार्य गुणोंका परिचय देकर अब आगेके
-दो श्लोकोंमें स्वयंको तीनों गुणोंसे अतीत अनुभव करनेका वर्णन करते हैं।
+अन्तसमयमें रजोगुणकी तात्कालिक वृत्तिके बढ़नेपर मरनेवाला मनुष्य मनुष्यलोकमें जन्म लेता है (14। 15) और रजोगुणकी प्रधानतावाला मनुष्य मरकर फिर इस मनुष्यलोकमें ही आता है (14। 18) -- इन दोनों बातोंसे यही सिद्ध होता है कि इस मनुष्यलोकके सभी मनुष्य रजोगुणवाले ही होते हैं सत्त्वगुण और तमोगुण इनमें नहीं होता। अगर वास्तवमें ऐसी बात है; तो फिर सत्त्वगुणकी तात्कालिक वृत्तिके बढ़नेपर मरनेवाला (14। 14) और सत्त्वगुणमें स्थित रहनेवाला मनुष्य ऊँचे लोकोंमें जाता है (14। 18) तथा तमोगुणकी तात्कालिक वृत्तिके बढ़नेपर मरनेवाला (14। 15) और तमोगुणमें स्थित रहनेवाला मनुष्य अधोगतिमें जाता है (14। 18) सत्त्व; रज और तम -- ये तीनों गुण अविनाशी देहीको देहमें बाँध देते हैं (14। 5) यह सारा संसार तीनों गुणोंसे मोहित है (7। 13) सात्त्विक; राजस और तामस -- ये तीन प्रकारके कर्ता कहे जाते हैं (18। 26 -- 28) यह सम्पूर्ण त्रिलोकी त्रिगुणात्मक है (18। 40); आदि बातें भगवान्ने कैसी कही हैंइस शङ्का समाधान यह है कि ऊर्ध्वगतिमें सत्त्वगुणकी प्रधनाता तो है; पर साथमें रजोगुणतमोगुण भी रहते हैं। इसलिये देवताओंके भी सात्त्विक; राजस और तामस स्वभाव होते हैं। अतः सत्त्वगुणकी प्रधानता होनेपर भी उसमें अवान्तर भेद रहते हैं। ऐसे ही मध्यगतिमें रजोगुणकी प्रधानता होनेपर भी साथमें सत्त्वगुणतमोगुण रहते हैं। इसलिये मनुष्योंके भी सात्त्विक; राजस और तामस स्वभाव होते हैं। अधोगतिमें तमोगुणकी प्रधानता है; पर साथमें सत्त्वगुणरजोगुण भी रहते हैं। इसलिये पशु; पक्षी आदिमें तथा भूत; प्रेत; गुह्यक आदिमें और नरकोंके प्राणियोंमें भी भिन्नभिन्न स्वभाव होता है। कई सौम्य स्वभावके होते हैं; कई मध्यम स्वभावके होते हैं और कई क्रूर स्वभावके होते हैं। तात्पर्य है कि जहाँ किसी भी गुणके साथ सम्बन्ध है; वहाँ तीनों गुण रहेंगे ही। इसलिये भगवान्ने (18। 40 में) कहा है कि त्रिलोकीमें ऐसा कोई भी प्राणी नहीं है; जो तीनों गुणोंसे रहित हो। ऊर्ध्वगतिमें सत्त्वगुणकी प्रधानता; रजोगुणकी गौणता और तमोगुणकी अत्यन्त गौणता रहती है। मध्यगतिमें रजोगुणकी प्रधानता; सत्त्वगुणकी गौणता और तमोगुणकी अत्यन्त गौणता रहती है। अधोगतिमें तमोगुणकी प्रधानता; रजोगुणकी गौणता और सत्त्वगुणकी अत्यन्त गौणती रहती है। तात्पर्य है कि सत्त्व; रज और तम -- तीनों गुणोंकी प्रधानतावालोंमें भी अधिक; मध्यम और कनिष्ठमात्रामें प्रत्येक गुण रहता है। इस तरह गुणोंके सैकड़ोहजारों सूक्ष्म भेद हो जाते हैं। अतः गुणोंके तारतम्यसे प्रत्येक प्राणीका अलगअलग स्वभाव होता है। जैसे भगवान्के द्वारा सात्त्विक; राजस और तामस कार्य होते हुए भी वे गुणातीत ही रहते हैं (7। 13); ऐसे ही गुणातीत महापुरुषके अपने कहलानेवाले अन्तःकरणमें सात्त्विक; राजस और तामस वृत्तियोंके आनेपर भी वह गुणातीत ही रहता है (14। 22)। अतः भगवान्की उपासना करना और गुणातीत महापुरुषका सङ्ग करना -- ये दोनों ही निर्गुण होनेसे साधकको गुणातीत करनेवाले हैं।***सम्बन्ध --*** पाँचवेंसे अठारहवें श्लोकतक प्रकृतिके कार्य गुणोंका परिचय देकर अब आगेके दो श्लोकोंमें स्वयंको तीनों गुणोंसे अतीत अनुभव करनेका वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।14.18।। विकास के सोपान के तीन पाद हैं। न्यूनतम विकास की अवस्था में
-वनस्पति और पशु जगत् हैं। बुद्धि और प्रतिभा से सम्पन्न मनुष्य मध्य में
-स्थित है और वेदों से ज्ञात होता है कि स्वर्ग के देवतागण मनुष्य से उच्चतर
-अवस्था में रहते हैं। यहाँ विकास का अर्थ है अनुभवों का विशाल क्षेत्र और
-ज्ञान; विक्षेपों की न्यूनता और बुद्धि की प्रखरता का होना। विकास को नापने
-का मापदण्ड प्राणियों के द्वारा अनुभव की गई सुख; शान्ति और आनन्द की
-मात्रा है। इस दृष्टि से पाषाण का विकास शून्य माना जायेगा। तत्पश्चात्
-विकास की श्रेष्ठतर अवस्थाओं का क्रम है वनस्पति; पशु; मनुष्य और देवता।
-निसन्देह प्रखर बुद्धि युक्त मनुष्य पशुओं से श्रेष्ठ प्राणी है किन्तु
-उसकी,भी देशकाल की सीमाएं होती हैं। इन सीमाओं के टूट जाने पर मनुष्य
-देवताओं की श्रेष्ठतर योनि प्राप्त करता है। उदाहरणार्थ; दो मंजिलों की एक
-इमारत है। दूसरी मंजिल पर स्थित कमरे में पहँचने के लिये जो सोपान बना है;
-वह दो भागों में विभाजित है। प्रथम भाग में कुछ पायदानों को चढ़ने के
-पश्चात् मध्य में एक स्थान है; जहाँ से घूमकर सोपान के दूसरे भाग पर चढ़ना
-पड़ता है। जो लोग सबसे नीचे खड़े हैं; उन्हें विकास के निम्नस्तर पर मानें
-और जो मध्यस्थान में खड़े है वे उच्चतर स्थिति में हैं; जबकि सोपान के
-दूसरे भाग को चढ़कर जो लोग वहाँ हैं; वे उच्चतम अवस्था में हैं। सबसे नीचे
-हैं वनस्पति और पशु मध्य में है मनुष्य और उससे उच्चतर स्थिति में हैं
-देवतागण। ध्यान रहे कि इन तीनों में से कोई भी उस आराम और सुखसुविधाओं से
-पूर्ण कमरे में नहीं पहुँचा है। मध्य में स्थित मनुष्य को उच्चतर या
-निम्नतर स्थिति में जाने की स्वतंत्रता है। इस चित्र को यदि हम भलीभांति
-समझ लेते हैं तो हिन्दू दर्शनशास्त्र में वर्णित विकास के सिद्धान्त को
-हमने किसी सीमा तक समझ लिया है यह माना जा सकता है। यहाँ विकास का माप दण्ड
-प्रत्येक विकसित प्राणी के द्वारा अभिव्यक्ति की गयी चैतन्य की मात्रा
-है। सत्त्वस्थ पुरुष उच्च लोकों को प्राप्त होते हैं जो लोग विवेक; विचार;
-यथार्थ निर्णय और आत्मसंयम का शुद्ध जीवन जीते हैं; उनमें सत्त्वगुण की
-उत्तरोत्तर वृद्धि होती जाती है। ऐसे शान्त; रचनात्मक और शक्तिशाली पुरुष
-की प्रगति उच्चतर लोक की ओर होती है। कामना और विक्षेप; महत्त्वाकांक्षा और
-उपलब्धि से पूर्ण रजोगुणी स्वभाव के लोग बारम्बार मनुष्य लोक को तब तक
-प्राप्त होते रहते हैं; जब तक वे आवश्यक चित्तशुद्धि नहीं प्रप्त कर लेते
-हैं। प्रमाद; मोह और अज्ञान जैसी हीन प्रवृत्तियों में रमने वाले जीव अपना
-अधपात करा लेते हैं। मरणोपरान्त भी जीव के अस्तित्व की अखण्डता का वर्णन
-करते समय भगवान् श्रीकृष्ण ने जीव की गति पर पड़ने वाले त्रिगुणों के
-प्रभाव को भी दर्शाया था। उपर्युक्त श्लोक उसी का सारांश है। परन्तु फिर
-संसार से मुक्ति कहाँ है रज्जुस्वरूप ये तीनों गुण हमें देह और उसके दुखों;
-मन और उसके विक्षेपों; बुद्धि और उसके स्पन्दनों और उसके परिच्छेदों से
-बांध देते हैं। इस संसार बन्धन से मुक्त होकर अपने सच्चिदानन्द स्वरूप का
-अनुभव हमें कब होगाअब तक त्रिगुणों के स्वरूप; लक्षण तथा मरणोपरान्त जीव की
-गति पर पड़ने वाले प्रभाव का वर्णन किया गया है। परन्तु यह सब हमारे
-बन्धनों के कारणों का ही वर्णन है। प्रकृति में स्थित पुरुष ही जीव कहलाता
-है। अनित्य जगत् का अनुभव; निराशाओं के दुख यही सब जीव का संसार है।
-त्रिगुणों से अतीत होने पर ही मोक्ष की प्राप्ति हो सकती है। अत्यधिक ज्वर
-से पीड़ित रोगी के मस्तक और पीठ में असहनीय पीड़ा होती है। यह पीड़ा रोग का
-लक्षण है। ज्वर के उतरने पर भी रोगी को कष्ट होता रहता है। उस रोग के
-लक्षणों से सर्वथा मुक्त होकर जब उस पुरुष को पूर्व की भाँति स्वास्थ्य और
-शक्ति प्राप्त हो जाती है; केवल तभी उसे हम पूर्ण स्वस्थ कह सकते हैं। उसी
-प्रकार; वास्तविक मोक्ष तीनों गुणों से अतीत होकर अपने आनन्दस्वरूप में
-स्थित हो जाना है। अब; सम्यक् दर्शन से मोक्ष किस प्रकार प्राप्त होता है
-उसका वर्णन करते है
+॥14.18॥ विकास के सोपान के तीन पाद हैं। न्यूनतम विकास की अवस्था में वनस्पति और पशु जगत् हैं। बुद्धि और प्रतिभा से सम्पन्न मनुष्य मध्य में स्थित है और वेदों से ज्ञात होता है कि स्वर्ग के देवतागण मनुष्य से उच्चतर अवस्था में रहते हैं। यहाँ विकास का अर्थ है अनुभवों का विशाल क्षेत्र और ज्ञान; विक्षेपों की न्यूनता और बुद्धि की प्रखरता का होना। विकास को नापने का मापदण्ड प्राणियों के द्वारा अनुभव की गई सुख; शान्ति और आनन्द की मात्रा है। इस दृष्टि से पाषाण का विकास शून्य माना जायेगा। तत्पश्चात् विकास की श्रेष्ठतर अवस्थाओं का क्रम है वनस्पति; पशु; मनुष्य और देवता। निसन्देह प्रखर बुद्धि युक्त मनुष्य पशुओं से श्रेष्ठ प्राणी है किन्तु उसकी,भी देशकाल की सीमाएं होती हैं। इन सीमाओं के टूट जाने पर मनुष्य देवताओं की श्रेष्ठतर योनि प्राप्त करता है। उदाहरणार्थ; दो मंजिलों की एक इमारत है। दूसरी मंजिल पर स्थित कमरे में पहँचने के लिये जो सोपान बना है; वह दो भागों में विभाजित है। प्रथम भाग में कुछ पायदानों को चढ़ने के पश्चात् मध्य में एक स्थान है; जहाँ से घूमकर सोपान के दूसरे भाग पर चढ़ना पड़ता है। जो लोग सबसे नीचे खड़े हैं; उन्हें विकास के निम्नस्तर पर मानें और जो मध्यस्थान में खड़े है वे उच्चतर स्थिति में हैं; जबकि सोपान के दूसरे भाग को चढ़कर जो लोग वहाँ हैं; वे उच्चतम अवस्था में हैं। सबसे नीचे हैं वनस्पति और पशु मध्य में है मनुष्य और उससे उच्चतर स्थिति में हैं देवतागण। ध्यान रहे कि इन तीनों में से कोई भी उस आराम और सुखसुविधाओं से पूर्ण कमरे में नहीं पहुँचा है। मध्य में स्थित मनुष्य को उच्चतर या निम्नतर स्थिति में जाने की स्वतंत्रता है। इस चित्र को यदि हम भलीभांति समझ लेते हैं तो हिन्दू दर्शनशास्त्र में वर्णित विकास के सिद्धान्त को हमने किसी सीमा तक समझ लिया है यह माना जा सकता है। यहाँ विकास का माप दण्ड प्रत्येक विकसित प्राणी के द्वारा अभिव्यक्ति की गयी चैतन्य की मात्रा है। सत्त्वस्थ पुरुष उच्च लोकों को प्राप्त होते हैं जो लोग विवेक; विचार; यथार्थ निर्णय और आत्मसंयम का शुद्ध जीवन जीते हैं; उनमें सत्त्वगुण की उत्तरोत्तर वृद्धि होती जाती है। ऐसे शान्त; रचनात्मक और शक्तिशाली पुरुष की प्रगति उच्चतर लोक की ओर होती है। कामना और विक्षेप; महत्त्वाकांक्षा और उपलब्धि से पूर्ण रजोगुणी स्वभाव के लोग बारम्बार मनुष्य लोक को तब तक प्राप्त होते रहते हैं; जब तक वे आवश्यक चित्तशुद्धि नहीं प्रप्त कर लेते हैं। प्रमाद; मोह और अज्ञान जैसी हीन प्रवृत्तियों में रमने वाले जीव अपना अधपात करा लेते हैं। मरणोपरान्त भी जीव के अस्तित्व की अखण्डता का वर्णन करते समय भगवान् श्रीकृष्ण ने जीव की गति पर पड़ने वाले त्रिगुणों के प्रभाव को भी दर्शाया था। उपर्युक्त श्लोक उसी का सारांश है। परन्तु फिर संसार से मुक्ति कहाँ है रज्जुस्वरूप ये तीनों गुण हमें देह और उसके दुखों; मन और उसके विक्षेपों; बुद्धि और उसके स्पन्दनों और उसके परिच्छेदों से बांध देते हैं। इस संसार बन्धन से मुक्त होकर अपने सच्चिदानन्द स्वरूप का अनुभव हमें कब होगाअब तक त्रिगुणों के स्वरूप; लक्षण तथा मरणोपरान्त जीव की गति पर पड़ने वाले प्रभाव का वर्णन किया गया है। परन्तु यह सब हमारे बन्धनों के कारणों का ही वर्णन है। प्रकृति में स्थित पुरुष ही जीव कहलाता है। अनित्य जगत् का अनुभव; निराशाओं के दुख यही सब जीव का संसार है। त्रिगुणों से अतीत होने पर ही मोक्ष की प्राप्ति हो सकती है। अत्यधिक ज्वर से पीड़ित रोगी के मस्तक और पीठ में असहनीय पीड़ा होती है। यह पीड़ा रोग का लक्षण है। ज्वर के उतरने पर भी रोगी को कष्ट होता रहता है। उस रोग के लक्षणों से सर्वथा मुक्त होकर जब उस पुरुष को पूर्व की भाँति स्वास्थ्य और शक्ति प्राप्त हो जाती है; केवल तभी उसे हम पूर्ण स्वस्थ कह सकते हैं। उसी प्रकार; वास्तविक मोक्ष तीनों गुणों से अतीत होकर अपने आनन्दस्वरूप में स्थित हो जाना है। अब; सम्यक् दर्शन से मोक्ष किस प्रकार प्राप्त होता है उसका वर्णन करते है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।14.18।। सत्त्वगुण में स्थित पुरुष उच्च (लोकों को) जाते हैं; राजस पुरुष
-मध्य (मनुष्य लोक) में रहते हैं और तमोगुण की अत्यन्त हीन प्रवृत्तियों में
-स्थित तामस लोग अधोगति को प्राप्त होते हैं।।
+॥14.18॥ सत्त्वगुण में स्थित पुरुष उच्च (लोकों को) जाते हैं; राजस पुरुष मध्य (मनुष्य लोक) में रहते हैं और तमोगुण की अत्यन्त हीन प्रवृत्तियों में स्थित तामस लोग अधोगति को प्राप्त होते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+सत्त्वगुणमें स्थित पुरुष स्वर्गादि उच्च लोकोंको जाते हैं, रजोगुणमें स्थित राजस पुरुष मध्यमें अर्थात् मनुष्यलोकमें ही रहते हैं और तमोगुणके कार्यरूप निद्रा, प्रमाद और आलस्यादिमें स्थित तामस पुरुष अधोगतिको अर्थात् कीट, पशु आदि नीच योनियोंको तथा नरकोंको प्राप्त होते हैं[४]॥१८॥  
+सम्बन्ध—गीताके तेरहवें अध्यायके इक्कीसवें श्लोकमें जो यह बात कही थी कि गुणोंका संग ही इस मनुष्यके अच्छी-बुरी योनियोंकी प्राप्तिरूप पुनर्जन्मका कारण है; उसीके अनुसार इस अध्यायमें पाँचवेंसे अठारहवें श्लोकतक गुणोंके स्वरूप तथा गुणोंके कार्यद्वारा बँधे हुए मनुष्योंकी गति आदिका विस्तारपूर्वक प्रतिपादन किया गया। इस वर्णनसे यह बात समझायी गयी कि मनुष्यको पहले तम और रजोगुणका त्याग करके सत्त्वगुणमें अपनी स्थिति करनी चाहिये और उसके बाद सत्त्वगुणका भी त्याग करके गुणातीत हो जाना चाहिये। अतएव गुणातीत होनेके उपाय और गुणातीत अवस्थाका फल अगले दो श्लोकोंद्वारा बतलाया जाता है—
+
+[४]:चौदहवें और पंद्रहवें श्लोकोंमें तो दूसरे गुणोंमें स्वाभाविक स्थितिके होते हुए भी मरणकालमें जिस गुणकी वृद्धिमें मृत्यु होती है, उसीके अनुसार गति होनेकी बात कही गयी है और यहाँ जिनकी स्वाभाविक स्थायी स्थिति सत्त्वादि गुणोंमें है, उनकी गतिके भेदका वर्णन किया गया है। इसलिये ही यहाँ सदा तमोगुणके कार्योंमें स्थित रहनेवाले तामस मनुष्यको नरकादिकी प्राप्ति होनेकी बात भी कही गयी है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥14.18॥ सत्त्व में स्थित प्राणि ऊपर उठते हैं, रजो गुण में स्थित लोग मध्य में ही रहते हैं (अर्थात न उनका पतन होता है न उन्नति), लेकिन तामसिक जघन्य गुण की वृत्ति में स्थित होने के कारण (निंदनीय तमो गुण में स्थित होने के कारण) नीचें को गिरते हैं (उनका पतन होता है) ।
 </details>
 </details>
 

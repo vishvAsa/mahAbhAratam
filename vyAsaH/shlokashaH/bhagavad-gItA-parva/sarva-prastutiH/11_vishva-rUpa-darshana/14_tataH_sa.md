@@ -16,7 +16,7 @@ title = "14 ततः स"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/14_tataH_sa.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 ततः स विस्मयाविष्टो हृष्टरोमा धनञ्जयः।  
 प्रणम्य शिरसा देवं कृताञ्जलिरभाषत॥11.14॥
@@ -34,6 +34,7 @@ title = "14 ततः स"
 कृत्स्नस्य प्रवर्तयितारं चाश्चर्यतमानन्त-ज्ञानादि-कल्याण-गुण-गणं **देवं** दृष्ट्वा **विस्मयाविष्टो**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Then Arjuna became overcome with amazement on seeing the Lord, at a point of whose being this wonderful universe in its entirely stands supported, who enables all things to act, and who is the possesor of a host of auspicious attributes like omniscience.
@@ -43,6 +44,7 @@ Then Arjuna became overcome with amazement on seeing the Lord, at a point of who
 **हृष्ट-रोमा शिरसा** दण्डवत् **प्रणम्य कृताञ्जलिर् अभाषत।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 With his hairs standing erect, he bowed down like a stick, and with folded hands, he spoke thus:
@@ -263,6 +265,13 @@ The Advaita bhashya by Sri Brahmanandagiri also known as Venkatanatha is like th
 भाषत  
 भाषत ।
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Then, Dhanamjaya (Arjuna, who conquered all the wealth), was overwhelmed with amazement, his hair standing erect (having horripilations), bowed down with his head to Bhagavaan Sri-Krishna and spoke with his hands folded in respectful Anjali mudhra.
+
+(bringing the two palms of our hands together in supplication is the Anjali mudhra, and that alone can appeal to the mercy of the Supreme Lord Sri-Krishna – “Anjali – am jalayathi - Anjali:“ - that which can melt the Heart of the Supreme Lord Sriman-Narayana and make His Mercy flow towards the Prapanna-s – those who Surrendered to Him, is Anjali. PraNamya Sirasaa – Arjuna prostrated before that Cosmic form – Saashtaanga-dhanda-PraNaama – falling down like a stick, with joined palms, and with all the eight parts of the body touching the ground).
+</details>
 </details>
 
 </div>
@@ -272,47 +281,86 @@ The Advaita bhashya by Sri Brahmanandagiri also known as Venkatanatha is like th
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥11.14॥ --,**ततः** तं दृष्ट्वा **सः** विस्मयेन आविष्टः **विस्मयाविष्टः** हृष्टानि रोमाणि यस्य **सः** अयं **हृष्टरोमा** च अभवत् **धनं-जयः।** **प्रणम्य** प्रकर्षेण नमनं कृत्वा  
-प्रह्वीभूतः सन् **शिरसा देवं** विश्वरूप-धरं **कृताञ्जलिः**  
-नमस्कारार्थं संपुटी-कृतहस्तः सन् **अभाषत** उक्तवान्॥  
-कथम् यत् त्वया दर्शितं विश्वरूपम्; तत् अहं पश्यामीति  
-स्वानुभवमाविष्कुर् वन् अर्जुन उवाच --,**अर्जुन उवाच --,**
-</details>
+॥11.14॥ --,**ततः** तं दृष्ट्वा **सः** विस्मयेन आविष्टः **विस्मयाविष्टः** हृष्टानि रोमाणि यस्य **सः** अयं **हृष्टरोमा** च अभवत् **धनं-जयः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.14॥ --,**ततः** तं दृष्ट्वा **सः** विस्मयेन आविष्टः **विस्मयाविष्टः** हृष्टानि रोमाणि यस्य **सः** अयं **हृष्टरोमा** च अभवत् **धनंजयः।** **प्रणम्य** प्रकर्षेण नमनं कृत्वा प्रह्वीभूतः सन् **शिरसा देवं** विश्वरूपधरं **कृताञ्जलिः** नमस्कारार्थं संपुटीकृतहस्तः सन् **अभाषत** उक्तवान्॥ कथम् यत् त्वया दर्शितं विश्वरूपम्; तत् अहं पश्यामीति स्वानुभवमाविष्कुर्वन् अर्जुन उवाच --,**अर्जुन उवाच --,**
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.14 Tatah, then, having seen Him; sah, he, Dhananjaya; became
-vismaya-avistah, filled with wonder; and hrsta-roma, had his hairs
-standing on end. Becoming filled with humility, pranamya, bowing down,
-bowing down fully; \[With abundant respect and devotion.\] sirasa, with
-his head; devam, to the Lord, who had assumed the Cosmic form; abhasata,
-he said; krta-anjalih, with folded hands, with palms joined in
-salutation: How; 'I am seeing the Cosmic form that has been revealed by
-You'-thus expressing his own experience,
+11.14 Tatah, then, having seen Him; sah, he, Dhananjaya; became vismaya-avistah, filled with wonder; and hrsta-roma, had his hairs standing on end.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.14॥ फिर; उसको देखकर वह धनंजय आश्चर्ययुक्त और प्रफुल्लित रोमवाला हो
-गया अर्थात् उसके रोंगटे खड़े हो गये; फिर वह विश्वरूपधारी परमात्मदेवको
-शिरसे प्रणाम करके अर्थात् नम्रतापूर्वक भली प्रकार नमस्कार करके पुनः
-नमस्कारके लिये हाथ जोड़कर बोला।  
-  
-,
+॥11.14॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.14॥ विश्वरूप-धरस्य भगवतस्तस्मिन्नेकी-भूत–जगतश्चोक्तविशेषणस्य
-दर्शनानन्तरं किमकरोदित्य् अपेक्षायाम् आह -- **तत इति।**
-आश्चर्य-बुद्धिर् विस्मयः; रोम्णां हृष्टत्वं पुलकितत्वं; प्रकर्षो
-भक्तिश्रद्धयोर् अतिशयः।
+॥11.14॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तऩञ्जयऩ् अन्द विच्वरूबत्तैप् पार्त्तु आच्चरियत्तैयुम्, मयिर्सिलिर्त्तलैयुम् अडैन्दाऩ्। विच्वरूबत्तुडऩ् इरुप्पवरै ताऴ्मैयुडऩ् नऩ्ऱाग तलैवणङ्गि पिऩ् वणङ्गुवदऱ्काग इरु कैगळैयुम् कूप्पिक्कॊण्डु इव्वाऱु कूऱिऩाऩ्।
+
+</details>
+
+</details>
+
+**प्रणम्य** प्रकर्षेण नमनं कृत्वा  
+प्रह्वीभूतः सन् **शिरसा देवं** विश्वरूप-धरं **कृताञ्जलिः**  
+नमस्कारार्थं संपुटी-कृतहस्तः सन् **अभाषत** उक्तवान्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Becoming filled with humility, pranamya, bowing down, bowing down fully; \[With abundant respect and devotion.\] sirasa, with his head; devam, to the Lord, who had assumed the Cosmic form; abhasata, he said; krta-anjalih, with folded hands, with palms joined in salutation: How; 'I am seeing the Cosmic form that has been revealed by You'-thus expressing his own experience,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर; उसको देखकर वह धनंजय आश्चर्ययुक्त और प्रफुल्लित रोमवाला हो गया अर्थात् उसके रोंगटे खड़े हो गये; फिर वह विश्वरूपधारी परमात्मदेवको शिरसे प्रणाम करके अर्थात् नम्रतापूर्वक भली प्रकार नमस्कार करके पुनः नमस्कारके लिये हाथ जोड़कर बोला।   
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विश्वरूप-धरस्य भगवतस्तस्मिन्नेकी-भूत–जगतश्चोक्तविशेषणस्य दर्शनानन्तरं किमकरोदित्य् अपेक्षायाम् आह -- **तत इति।**
+
+</details>
+
+</details>
+
+  
+कथम् यत् त्वया दर्शितं विश्वरूपम्; तत् अहं पश्यामीति  
+स्वानुभवमाविष्कुर् वन् अर्जुन उवाच --,**अर्जुन उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आश्चर्य-बुद्धिर् विस्मयः; रोम्णां हृष्टत्वं पुलकितत्वं; प्रकर्षो भक्तिश्रद्धयोर् अतिशयः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उङ्गळाल् काण्बिक्कप्पट्ट ऎन्द विच्वरूबमुळ्ळदो अदै नाऩ् ऎव्वाऱु काण्गिऱेऩ् ऎऩ्ऱु तऩ्ऩुडैय अऩुबवत्तै वॆळिप्पडुत्ति-
+
+अर्जुऩ उवास —
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -323,42 +371,18 @@ You'-thus expressing his own experience,
 <details><summary>धनपतिः</summary>
 
 ॥11.14॥ ततः किम् अकरोदित्य् अपेक्षायाम् आह।  
-तत एकस्थकृत्स्त्रजगद्-दर्शनानन्तरं
-सः प्रथित-प्रभावो धनं-जयो ऽर्जुनो विस्मयाविष्टः।  
-आश्य्-अर्य-बुद्धि-युक्तः।
-तल्-लिङ्गम् आह।  
+तत एकस्थकृत्स्त्रजगद्-दर्शनानन्तरं सः प्रथित-प्रभावो धनं-जयो ऽर्जुनो विस्मयाविष्टः।  
+आश्य्-अर्य-बुद्धि-युक्तः। तल्-लिङ्गम् आह।  
 हृष्टानि पुलकितानि रोमाणि यस्य।  
-पणभ्य प्रकर्षणोत्कट-भक्त्या
-नमनं कृत्वा शिरसा देवं विश्वरुपधरं नमस्करार्थं संपुटी-कृत-हस्तः सन्
-उक्तवान्।  
-विश्वरु-पदर्शनात् पूर्वम् अपि खाण्डव-दाहादिना प्रथित-प्रभावो राज-सूये
-गोग्रहे च राजभ्यो धनस्य भीष्मादिभ्यो गोधनस्य च हरणात् धनं-जयो ऽधुना
-पुनर् दृष्ट-विश्वरुप इति राज्याशां त्वं मा कुर्व् इति स धनं-जय इति पदाभ्यां
-धनस्य भीष्मादिभ्यो गोधनस्य च हरणात् धनं-जयो ऽधुना पुनर्-दृष्ट-विश्वरुप इति
-राज्याशां त्वं मा कुर्व् इति स धनं-जय इति पदाभ्यां ध्वनितम्।
+पणभ्य प्रकर्षणोत्कट-भक्त्या नमनं कृत्वा शिरसा देवं विश्वरुपधरं नमस्करार्थं संपुटी-कृत-हस्तः सन् उक्तवान्।  
+विश्वरु-पदर्शनात् पूर्वम् अपि खाण्डव-दाहादिना प्रथित-प्रभावो राज-सूये गोग्रहे च राजभ्यो धनस्य भीष्मादिभ्यो गोधनस्य च हरणात् धनं-जयो ऽधुना पुनर् दृष्ट-विश्वरुप इति राज्याशां त्वं मा कुर्व् इति स धनं-जय इति पदाभ्यां धनस्य भीष्मादिभ्यो गोधनस्य च हरणात् धनं-जयो ऽधुना पुनर्-दृष्ट-विश्वरुप इति राज्याशां त्वं मा कुर्व् इति स धनं-जय इति पदाभ्यां ध्वनितम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.14॥ एवम् अद्भुत-दर्शनेऽप्यर्जुनो न बिभयांचकार; नापि नेत्रे संचचार; नापि
-संभ्रमात् कर्तव्यं विसस्मार; नापि तस्माद् देशाद् अपससार;
-किंत्वतिधीरत्वात् तत्-कालोचितम् एव व्यवजहार महति चित्तक्षोभेपीत्याह -- तत
-इति।  
-ततस्तद्-दर्शनाद् अनन्तरं
-विस्मयेनाद्भुत-दर्शन-प्रभवेनालौकिक-चित्त-चमत्-कार-विशेषेणाविष्टो व्याप्तः अतएव
-हृष्ट-रोमा पुलकितः सन् स प्रख्यात-महाद् एव-संग्रामादि-प्रभावः धनं-जयः
-युधिष्ठिर-राजसूये उत्तर-गोग्रहे च सर्वान् वीरान् जित्वा धनमाहृतवान् इति
-प्रथित-महा-पराक्रमो ऽतिवीरः साक्षाद्-अग्निर् इति वा महातेजस्वित्वात् देवं तम् एव
-विश्व-रूप-धरं नारायणं शिरसा भूमिलग्नेन प्रणम्य प्रकर्षेण
-भक्ति-श्रद्धातिशयेन नत्वा नमस्-कृत्य कृताञ्जलिः
-संपुटी-कृत–हस्त-युगः,सन्न-भाषतोक्तवान्।  
-अत्र
-विस्मयाख्य-स्थायि-भावस्यार्जुन-गतस्यालम्बन-विभावेन भगवता
-विश्व-रूपेणोद्दीपन-विभावेनासकृत् तद् दर्शनेनानुभावेन सात्त्विकरो महर्षेण
-नमस्कारेणाञ्जलि-करणेन चाव्यभिचारिणा चानुभावाक्षिप्तेन वा
-धृतिमतिहर्ष-वितर्कादिना परिपोषात्सव-वासनानां श्रोतॄणां
-तादृशश्-चित्त-चमत्कारो ऽपि तद् भेदानध्यवसायात् परिपोषं गतः
-परमानन्दास्वाद-रूपेणाद्भुतरसो भवतीति सूचितम्।
+॥11.14॥ एवम् अद्भुत-दर्शनेऽप्यर्जुनो न बिभयांचकार; नापि नेत्रे संचचार; नापि संभ्रमात् कर्तव्यं विसस्मार; नापि तस्माद् देशाद् अपससार; किंत्वतिधीरत्वात् तत्-कालोचितम् एव व्यवजहार महति चित्तक्षोभेपीत्याह -- तत इति।  
+ततस्तद्-दर्शनाद् अनन्तरं विस्मयेनाद्भुत-दर्शन-प्रभवेनालौकिक-चित्त-चमत्-कार-विशेषेणाविष्टो व्याप्तः अतएव हृष्ट-रोमा पुलकितः सन् स प्रख्यात-महाद् एव-संग्रामादि-प्रभावः धनं-जयः युधिष्ठिर-राजसूये उत्तर-गोग्रहे च सर्वान् वीरान् जित्वा धनमाहृतवान् इति प्रथित-महा-पराक्रमो ऽतिवीरः साक्षाद्-अग्निर् इति वा महातेजस्वित्वात् देवं तम् एव विश्व-रूप-धरं नारायणं शिरसा भूमिलग्नेन प्रणम्य प्रकर्षेण भक्ति-श्रद्धातिशयेन नत्वा नमस्-कृत्य कृताञ्जलिः संपुटी-कृत–हस्त-युगः,सन्न-भाषतोक्तवान्।  
+अत्र विस्मयाख्य-स्थायि-भावस्यार्जुन-गतस्यालम्बन-विभावेन भगवता विश्व-रूपेणोद्दीपन-विभावेनासकृत् तद् दर्शनेनानुभावेन सात्त्विकरो महर्षेण नमस्कारेणाञ्जलि-करणेन चाव्यभिचारिणा चानुभावाक्षिप्तेन वा धृतिमतिहर्ष-वितर्कादिना परिपोषात्सव-वासनानां श्रोतॄणां तादृशश्-चित्त-चमत्कारो ऽपि तद् भेदानध्यवसायात् परिपोषं गतः परमानन्दास्वाद-रूपेणाद्भुतरसो भवतीति सूचितम्।
 </details>
 
 <details><summary>रामरायः - १४</summary>
@@ -372,6 +396,10 @@ You'-thus expressing his own experience,
 <details><summary>Mahadeva Sastri</summary>
 
 Then he, Dhanañjaya, filled with amazement, with his hair standing on end, bowed down with his head, and, with joined palms, thus addressed the God.
+
+Then: having seen Him. The God: putting on the Universal Form. With joined palms: in order to bow down.
+
+How?—Arjuna declares his own experience, viz., that he sees the Universal Form shewn by the Lord:
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -382,6 +410,21 @@ Then he, Dhanañjaya, filled with amazement, with his hair standing on end, bowe
 भक्ति-श्रद्धा ऽतिशयेन कृताञ्जलिः संपुटी-कृत-हस्तो भूत्वा ऽभाषत उक्तवान् ।  
 भगवद्-अनुग्रहात् तद् विश्व-रूपं यथा दृष्टं तथा स्वानुभवमाविष्कुर् वन् अर्जुन उवाच—पश्यामीति सप्तभिः ।
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१४-१६ ॥ सयकारपाठ इति । दुर्निरीक्ष्य इति पाठ इत्यर्थः
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ततो दर्शनानन्तरं विस्मयेनाविष्टो व्याप्तः हृष्टरोमा पुलकितः स धनंजयः ऽपाण्डवानां धनंजयःऽ इति भगवता स्वविभूतित्वेनोक्तः तं देवं नारायणं शिरसा प्रणम्य कृताञ्जलिः सन्नभाषत ।  
+ऽधनंजयोऽभाषतऽ इत्युक्त्वापि पुनरर्जुन उवाचेत्युक्त्या न केवलं भगवद्विभूतित्वमात्रेणैव तस्यैतादृशभाग्यलाभः; किं त्वतिशुद्धात्मतयापीति दर्शितम् । तदेवार्जुनवाक्यमाह समदर्शाभिः—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+एवं दृष्ट्वा किं कृतवान् इति आह । तत इति । ततः विश्वरूपदर्शनानन्तरं सः प्रसिद्धः धनंजयः राजसूयमिषेण दिग्विजय सर्वभ्यः राजभ्यः धनं जयतीति धनंजयः अर्जुनः देवं अंतर्बहिः सर्वं द्योतयति प्रकाशयतीति देवः तं देवं श्रीकृष्णं शिरसा मस्तकेन प्रणम्य श्रीकृष्णचरणकमलयोः शिरः संस्थाप्य उत्थाय कृतांजलिः सन् कृतः संजलिः अंजलिपुटो येन सः कृतांजलिः अभाषत उक्तवान् । कथंभूतः धनंजयः । विस्मयाविष्टः अदृष्टपूर्वत्वात् विस्मयेन आश्चर्यण आविष्टः व्याप्तः विस्मयाविष्टः अत एव हृष्टरोमा हृष्टानि पुलकितानि रोमाणि तनूरुहाः यस्य सः हृष्टरोमा । पुलकांकितगात्र इत्यर्थः ।
 </details>
 </details>
 
@@ -400,9 +443,24 @@ Then he, Dhanañjaya, filled with amazement, with his hair standing on end, bowe
 ॥11.14॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+वस्तुनि गुणक्रियादीनामयावद्द्रव्यभाविविशेषाणां स्वसद्भावदशायां भेदाभेदावेव युक्तौ । नीलं फलमिति तेषां सामानाधिकरण्येन भावव्यवहृतरभेदस्याङ्गीकार्यत्वात् । वस्तुनि विद्यमानेऽपि कदाचिन्न नीलं फलमित्यभावव्यवहृतेर्भेदस्याप्यङ्गीकार्यत्वात् । अत्यन्ताभेदे वस्तुनि सति तद्विनाशासम्भवादिति भावः विनाशानन्तरं तु भेद एवेति ज्ञातव्यं, स्वयमसतोऽभेदायोगात् । ननु यथा चेतने सुप्त्यादावविद्यमानानामपि बलज्ञानादीनामत्यन्ताभेदस्तथा अत्राप्यत्यन्ताभेद एव किं न स्यादित्यत आह ॥ चेतन इति ॥ सुप्तोऽयं बलवानित्यादिव्यवहारबलेन सुप्त्यादावपि बलादीनां शक्तिरूपेणावस्थानसिद्धेः । युक्तोऽत्यन्ताभेदो, न तु श्यामतादीनाम् । तेषामत्यन्तोच्छेदादित्यर्थः । श्यामतादीनामपि शक्तिरूपेणावस्थानं किं न स्यादित्यत आह ॥ न चेति ॥ मन्यामहे नीसत्वादीनां शक्तिरूपेणावस्थानं यदि बलादीनामिव शक्तिरूपाभिप्रायेण तेषां व्यवहारो भवेत् । न हि पीते चूतफले नीलमिति व्यवहारोऽस्तीति भावः । यदुक्तं विशेषबलादेकं पूपं हरेर्बहुव्यवहारविषयतां यातीति तद्भवेद्यदि रूपाभेदः प्रमाणावसितो भवेत् । " अभावो यत्र "इत्युक्तत्वात् । न च तत्प्रमाणमुपलभ्यत इत्यत आह ॥ एकमेवेति ॥ यदुक्तमचिन्त्यैश्वर्ययोगतो दुर्घडमप्येतद् घटत इति तदयुक्तम् । तथासति परमैश्वर्यबलेन जीवाभेदादेरपि घटनापातादित्यत आह ॥ परमेति ॥ यत्कल्याणगुणात्मकं तत्सर्वं प्रतीत्या दुर्घटमपि हरौ परमैश्वर्ययोगतो घटत इत्येवाङ्गीक्रियते न तु जीवैक्यादिकमपीति । तथा सति परमैश्वर्यस्यैवानुपपत्तेरिति भावः ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 Then he, Dhananjaya, overwhelmed with astonishment, his hair upstanding, bowed down his head to the Lord, and with joined hands spoke.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु-** दर्शनानन्तरं किमकरोत् ? इत्यत उच्यते– तत इति ॥ हृष्टानि पुकितानि रोमाणि यस्यासौ तथोक्त इति ॥ १४ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+ततः तद्दर्शनानन्तरं विस्मयेनाद्भुतदर्शनप्रभवेनालौकिकचित्तचमत्कारविशेषेणाविष्टो व्याप्तः। अत एव हृष्टरोमाः पुलकितः सन् अप्रख्यातमहादेवाविसङ्गामादिप्रभावो धनञ्जयो देवं तमेवाद्भुतानन्तैश्वर्यविशिष्टं नारायणं शिरसा भूलग्नेन प्रणम्य भक्तिश्रद्धातिशयेन नत्वा कृताञ्जलिरभाषत । यद्भगवता दर्शितमनन्तैश्वर्यं तद्भगवद्दत्तेनैव दिव्येन चक्षुषा सर्वजनादृश्यमपि पश्यामि। अहो मम भाग्यप्रकर्ष इति स्वानुभवमाविष्कुर्वन्नर्जुन आह - पश्यामीति॥
 </details>
 </details>
 
@@ -448,11 +506,7 @@ Then he, Dhananjaya, overwhelmed with astonishment, his hair upstanding, bowed d
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.14॥ दर्शनानन्तरं किं कृतवानित्यत आह -- तत इति। ततस्तदनन्तरं स
-पूर्वोक्तः प्राप्तदिव्यदृष्टिः विस्मयाविष्टः। आश्चर्यरसनिमग्नः हृष्टरोमा
-उत्पुलकिताङ्गः अन्तरानन्दयुक्तः धनञ्जयः प्रादुर्भूतविभूतिरूपः शिरसा
-मस्तकेन देवं पूज्यं नमस्करणीयं प्रणम्य नमस्कृत्य कृताञ्जलिः विनीतः सन्
-अभाषत विज्ञप्तिं कृतवान्।
+॥11.14॥ दर्शनानन्तरं किं कृतवानित्यत आह -- तत इति। ततस्तदनन्तरं स पूर्वोक्तः प्राप्तदिव्यदृष्टिः विस्मयाविष्टः। आश्चर्यरसनिमग्नः हृष्टरोमा उत्पुलकिताङ्गः अन्तरानन्दयुक्तः धनञ्जयः प्रादुर्भूतविभूतिरूपः शिरसा मस्तकेन देवं पूज्यं नमस्करणीयं प्रणम्य नमस्कृत्य कृताञ्जलिः विनीतः सन् अभाषत विज्ञप्तिं कृतवान्।
 </details>
 </details>
 
@@ -462,9 +516,39 @@ Then he, Dhananjaya, overwhelmed with astonishment, his hair upstanding, bowed d
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.14॥ एवं दृष्ट्वा किं कृतवानित्यत आह **-- तत इति।** ततो दर्शनानन्तरं
-विस्मयेनाविष्टो व्याप्तः सन्हृष्टान्युत्पुलकितानि रोमाणि यस्य स धनंजयो
-देवं तमेव शिरसा प्रणम्य कृताञ्जलिः संपुटीकृतहस्तो भूत्वाभाषत उक्तवान्।
+॥11.14॥ एवं दृष्ट्वा किं कृतवानित्यत आह **-- तत इति।** ततो दर्शनानन्तरं विस्मयेनाविष्टो व्याप्तः सन्हृष्टान्युत्पुलकितानि रोमाणि यस्य स धनंजयो देवं तमेव शिरसा प्रणम्य कृताञ्जलिः संपुटीकृतहस्तो भूत्वाभाषत उक्तवान्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/14_tataH_sa.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं कृष्ण-तत्त्वविद् अर्जुनस् तस्मिन् सत्त्वेन ज्ञातं सहस्र-शीर्षत्वम् अधुना वीक्ष्याद्भुतं रसम् अन्वभूद् इत्य् आह तत इति । तं व्यञ्जलित-तद्-रूपं कृष्णं विलोक्येत्य् अर्थः । धनञ्जयेति धीरो ऽपि विस्मयेनाविष्टो हृष्ट-रोमा पुलकितो देवं शिरसा भू-लग्नेन प्रणम्य कृताञ्जलिः सन्न् अभाषत । अत्र भय-नेत्र-संवरणादिकं तस्य नाभूत् किन्त्व् अद्भुतो रसो ऽभ्युदैद् इति व्यञ्जते । इह तादृशो हरिर् आलम्बनो मुहुर् मुहुस् तद्-वीक्षणम् उद्दीपनं प्रणति-पाणि-योगाव् अनुभावौ, रोमाञ्चः सात्त्विकस् तैर् आक्षिप्ता मतिर् धृति-हर्षादयः सञ्चारिणः । एतैर् आलम्बनाद्यैः पुष्टो विस्मय-स्थायि-भावो ऽद्भुत-रसः ॥१४॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/14_tataH_sa.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+ततः किं वृत्तमित्यपेक्षायामाह—तत इति । ततस्तदद्भुतरूपदर्शनाद्विस्मयो योऽलौकिकान्तश्चमत्कारस्तेनाविष्टो व्याप्तस्तत एव हृष्टरोमा उत्पुलकिततनूरुहः स धनंजयः देवं तमेव विश्वरूपं शिरसा प्रणम्य कृताञ्जलिः संपुटीकृतहस्तो भूत्वा अभाषत उक्तवान् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+ततस्तदनन्तरं विस्मयाविष्टः विस्मयेनाश्चर्येण आविष्टो हृष्टरोमा पुलकितरोमा सः धनञ्जयोऽर्जुनः देवं भगवन्तं श्रीकृष्णं शिरसा प्रणम्य वन्दित्वा कृताञ्जलिः संपुटीकृतहस्तः अभाषत उक्तवान् ।  
+परमात्मनो दिव्यवैभवं दृष्ट्वा सन्तुष्टान्तरङ्गोऽर्जुनस्तमेव महाप्रकाशं महादेवमेव भक्त्या प्रणम्य विज्ञापयामासेति सञ्जयो धृतराष्ट्रमब्रवीत् ॥ १४ ॥
+</details>
 
 </details>
 
@@ -480,20 +564,17 @@ Then he, Dhananjaya, overwhelmed with astonishment, his hair upstanding, bowed d
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.14 Then, filled with wonder, with hairs standing on end, he,
-Dhananjaya, (Arjuna), bowing down with his head to the Lord, said with folded hands:
+11.14 Then, filled with wonder, with hairs standing on end, he, Dhananjaya, (Arjuna), bowing down with his head to the Lord, said with folded hands:
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-11.14 Thereupon Arjuna, dumb with awe, his hair on end, his head bowed,
-his hands clasped in salutation, addressed the Lord thus:
+11.14 Thereupon Arjuna, dumb with awe, his hair on end, his head bowed, his hands clasped in salutation, addressed the Lord thus:
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-11.14. Then, possessed by amazement and with his bodily hair thrilled,
-Dhananjaya (Arjuna) with his head bowed to the God and with folded palms spoke \[to Him\].
+11.14. Then, possessed by amazement and with his bodily hair thrilled, Dhananjaya (Arjuna) with his head bowed to the God and with folded palms spoke \[to Him\].
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -503,14 +584,14 @@ Dhananjaya (Arjuna) with his head bowed to the God and with folded palms spoke \
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.14 ततः then; सः he; विस्मयाविष्टः filled with wonder; हृष्टरोमा with hair standing on end; धनञ्जयः Arjuna; प्रणम्य having prostrated; शिरसा
-with (his) head; देवम् the God; कृताञ्जलिः with joined palms; अभाषत
-spoke.Commentary Tatah Then; having seen the Cosmic Form.Arjuna joined his palms in order to do prostration to the Cosmic Form. The great hero had attained true humility which the bowed head and joined palms represented; and which is the essential ingredient of devotion.
+11.14 ततः then; सः he; विस्मयाविष्टः filled with wonder; हृष्टरोमा with hair standing on end; धनञ्जयः Arjuna; प्रणम्य having prostrated; शिरसा with (his) head; देवम् the God; कृताञ्जलिः with joined palms; अभाषत spoke.Commentary Tatah Then; having seen the Cosmic Form.Arjuna joined his palms in order to do prostration to the Cosmic Form. The great hero had attained true humility which the bowed head and joined palms represented; and which is the essential ingredient of devotion.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Then Dhananjaya, filled with wonder and his hairs standing on end, bowing his head before the Lord said with joined palms.
+
+Having seen thus what did Arjuna do? That is being stated: Then Dhananjaya, etc. Then, after seeing it, struck or filled with wonder, Dhananjaya, whose hairs were standing on end through joy, bowing his head before the same Lord said with joined palms.
 </details>
 
 <details><summary>Telang</summary>
@@ -521,6 +602,48 @@ Then Dhanañgaya filled with amazement, and with hair standing on end, bowed his
 
 [^telang_11_p3_n2]: Gods, manes, men, and so forth.
 </details>
+
+<details><summary>Ganguli</summary>
+
+*(11.14–16)*
+
+Then Dhananjaya, filled with amazement, (and) with hair standing on end, bowing with (his) head, with joined hands addressed the God. [^g6_6_35_3_n1] [^g6_6_35_3_n2]
+
+[^g6_6_35_3_n1]: Devam is explained by Sreedhara as Dyotanatmakam i.e., endued with splendour. Mr. Davies renders it resplendent; but Telang renders it "deity."
+
+[^g6_6_35_3_n2]: Pra-vibhaktam-anekadha (divided diversely) is an adjective of Jagat. See Sreedhara. Both Mr. Davies and Telang seem to take it as a predicate in contra-distinction to Ekastham. This is scarcely correct.
+
+"Arjuna said, 'I behold all the gods, O God, as also all the varied hosts of creatures, (and) Brahman seated on (his) lotus seat, and all the Rishis and the celestial snakes. I behold Thee with innumerable arms, stomachs, mouths, (and) eyes, on every side, O thou of infinite forms.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Then Dhananjaya, filled with wonder, with his hair standing on end, bending down his head to the Deva in adoration, spoke with joined palms.
+
+> *Note:* Deva: God, in His Universal Form.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Of Thy perfections! Space  
+Star-sprinkled, and void place  
+From pole to pole of the Blue, from bound to bound,  
+Hath Thee in every spot,  
+Thee, Thee!- Where Thou art not,  
+O Holy, Marvellous Form! is nowhere found!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Then he, Dhananjaya, overwhelmed with asto-nishment, his hair upstanding, bowed down his head to the Shining One, and with joined palms spake. (14)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Then he, Dhanaṅjaya, overwhelmed with astonishment, his hair upstanding, bowed down his head to the God, and with joined palms spake. (14)
+
+**ततः** then; **सः** he; **विस्मयाविष्टः= विस्मयेन आविष्टः** with astonishment, penetrated; **हृष्टरोमा= हृष्टानि रोमाणि यस्य सः** excited hairs, whose, he; **धनंजयः** Dhanaṅjaya; **प्रणम्य** having prostrated; **शिरसा** with head; **देवं** the God; **कृतांजलिः= कृत अंजलिः येन सः** made, hand-folding, by whom, he, (saluting); **अभाषत** said.
+</details>
 </details>
 
 </div>
@@ -530,40 +653,38 @@ Then Dhanañgaya filled with amazement, and with hair standing on end, bowed his
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.14।। भगवान् के विश्वरूपको देखकर अर्जुन बहुत चकित हुए और आश्चर्यके
-कारण उनका शरीर रोमाञ्चित हो गया। वे हाथ जोड़कर विश्वरूप देवको मस्तकसे
-प्रणाम करके बोले।
+॥11.14॥ भगवान् के विश्वरूपको देखकर अर्जुन बहुत चकित हुए और आश्चर्यके कारण उनका शरीर रोमाञ्चित हो गया। वे हाथ जोड़कर विश्वरूप देवको मस्तकसे प्रणाम करके बोले।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.14।।***व्याख्या--*ततः स विस्मयाविष्टो हृष्टरोमा
-धनञ्जयः--**अर्जुनने भगवान्के रूपके विषयमें जैसी कल्पना भी नहीं की थी,
-वैसा रूप देखकर उनको बड़ा आश्चर्य हुआ। भगवान्ने मेरेपर कृपा करके विलक्षण
-आध्यात्मिक बातें अपनी ओरसे बतायीं और अब कृपा करके मेरेको अपना विलक्षण
-रूप दिखा रहे हैं-- इस बातको लेकर अर्जुन प्रसन्नताके कारण रोमाञ्चित हो
-उठे।
+॥11.14॥***व्याख्या--*ततः स विस्मयाविष्टो हृष्टरोमा धनञ्जयः--**अर्जुनने भगवान्के रूपके विषयमें जैसी कल्पना भी नहीं की थी, वैसा रूप देखकर उनको बड़ा आश्चर्य हुआ। भगवान्ने मेरेपर कृपा करके विलक्षण आध्यात्मिक बातें अपनी ओरसे बतायीं और अब कृपा करके मेरेको अपना विलक्षण रूप दिखा रहे हैं-- इस बातको लेकर अर्जुन प्रसन्नताके कारण रोमाञ्चित हो उठे।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.14।। इस सर्वोत्कृष्ट भव्य दृश्य को देखकर अर्जुन के मन में विस्मय की
-भावना और शरीर पर हो रहे रोमांच स्पष्ट दिखाई दे रहे थे। यद्यपि संजय
-घटनास्थल से दूर है; फिर भी अपनी दिव्य दृष्टि से न केवल समस्त योद्धाओं के
-शरीर ही; वरन् उनकी मनस्थिति को भी जानने में सक्षम प्रतीत होता है। अर्जुन
-की विस्मय की भावना उसे उतनी ही स्पष्ट दृष्टिगोचर हो रही है; जितने कि
-उसके रोमांच। शिर से प्रणाम करते हुये दोनों हाथ जोड़कर अर्जुन कुछ कहने के
-लिए अपना मुख खोलता है। अब तक अर्जुन कुछ नहीं बोला था; जो उसके कण्ठावरोध
-का स्पष्ट सूचक है। प्रथम बार जब उसने उस दृश्य को देखा; जो मधुरतापूर्वक
-साहस तोड़ने वाला प्रतीत होता था; तब भावावेश के कारण अर्जुन का कण्ठ
-अवरुद्ध हो गया था।
+॥11.14॥ इस सर्वोत्कृष्ट भव्य दृश्य को देखकर अर्जुन के मन में विस्मय की भावना और शरीर पर हो रहे रोमांच स्पष्ट दिखाई दे रहे थे। यद्यपि संजय घटनास्थल से दूर है; फिर भी अपनी दिव्य दृष्टि से न केवल समस्त योद्धाओं के शरीर ही; वरन् उनकी मनस्थिति को भी जानने में सक्षम प्रतीत होता है। अर्जुन की विस्मय की भावना उसे उतनी ही स्पष्ट दृष्टिगोचर हो रही है; जितने कि उसके रोमांच। शिर से प्रणाम करते हुये दोनों हाथ जोड़कर अर्जुन कुछ कहने के लिए अपना मुख खोलता है। अब तक अर्जुन कुछ नहीं बोला था; जो उसके कण्ठावरोध का स्पष्ट सूचक है। प्रथम बार जब उसने उस दृश्य को देखा; जो मधुरतापूर्वक साहस तोड़ने वाला प्रतीत होता था; तब भावावेश के कारण अर्जुन का कण्ठ अवरुद्ध हो गया था।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.14।। उसके उपरान्त वह आश्चर्यचकित हुआ हर्षित रोमों वाला (जिसे रोमांच
-का अनुभव हो रहा हो) धनंजय अर्जुन विश्वरूप देव को (श्रद्धा भक्ति सहित)
-शिर से प्रणाम करके हाथ जोड़कर बोला।।
+॥11.14॥ उसके उपरान्त वह आश्चर्यचकित हुआ हर्षित रोमों वाला (जिसे रोमांच का अनुभव हो रहा हो) धनंजय अर्जुन विश्वरूप देव को (श्रद्धा भक्ति सहित) शिर से प्रणाम करके हाथ जोड़कर बोला॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+उसके अनन्तर वह आश्चर्यसे चकित और पुलकित-शरीर अर्जुन[३] प्रकाशमय विश्वरूप परमात्माको श्रद्धा-भक्तिसहित सिरसे प्रणाम करके हाथ जोड़कर बोला[४]॥
+
+[४]:इससे अर्जुनने यह दिखलाया है कि केवल धृतराष्ट्रपुत्रोंको ही मैं आपके अंदर प्रविष्ट करते नहीं देख रहा हूँ, उन्हींके साथ मैं उन सब राजाओंके समूहोंको भी आपके अंदर प्रवेश करते देख रहा हूँ, जो दुर्योधनकी सहायता करनेके लिये आये थे।
+
+[४]:‘तस्मात्’ के साथ ‘उत्तिष्ठ’ क्रियाका प्रयोग करके भगवान्ने यह भाव दिखलाया है कि जब तुम्हारे युद्ध न करनेपर भी ये सब नहीं बचेंगे, निःसंदेह मरेंगे ही, तब तुम्हारे लिये युद्ध करना ही सब प्रकारसे लाभप्रद है। अतएव तुम किसी प्रकारसे भी युद्धसे हटो मत, उत्साहके साथ खड़े हो जाओ।
+
+[४]:अर्जुनके मस्तकपर देवराज इन्द्रका दिया हुआ सूर्यके समान प्रकाशमय दिव्य मुकुट सदा रहता था, इसीसे उनका एक नाम ‘किरीटी’ पड़ गया था।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.14॥ तब विस्मय (आश्चर्य) पू्र्ण होकर जिसके रोंगटे खड़े हो गये थे, उस धनंजयः ने उन देव को सिर झुका कर प्रणाम किया और हाथ जोड़ कर बोले ।
 </details>
 </details>
 

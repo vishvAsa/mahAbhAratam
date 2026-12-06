@@ -18,10 +18,16 @@ title = "31 स्वधर्ममपि चावेक्ष्य"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/31_svadharmamapi_chA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 स्वधर्ममपि चावेक्ष्य न विकम्पितुमर्हसि।  
 धर्म्याद्धि युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य न विद्यते॥2.31॥
+</details>
+
+<details><summary>मूलम् - नीलकण्ठ-पाठः</summary>
+
+स्वधर्ममपि चावेक्ष्य न विकम्पितुमर्हसि।  
+धर्म्याद्धि युद्धाच्छ्रेयोऽन्यत्क्षत्त्रियस्य न विद्यते ॥३१॥
 </details>
 </details>
 
@@ -35,6 +41,7 @@ title = "31 स्वधर्ममपि चावेक्ष्य"
 ॥2.31॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥2.31॥ अथ "**स्वधर्मम्**" इत्यादिना "**मरणाद् अतिरिच्यते**" \[2।34\] इत्य् अन्तेन धर्माधर्म-धीर् अपोद्यते।
@@ -44,6 +51,7 @@ title = "31 स्वधर्ममपि चावेक्ष्य"
 अपि चेदं प्रारब्धं युद्धं प्राणि-मारणम् अप्य् अग्नीषोमीयादिवत् **स्वधर्मम् अवेक्ष्य न विकम्पितुम् अर्हसि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Further, even though there is killing of life in this war which has begun, it is not fit for you to waver, considering your own duty, as in the Agnisomiya and other sacrifices involving slaughter.
@@ -63,6 +71,7 @@ Further, even though there is killing of life in this war which has begun, it is
 **धर्म्यात्** न्यायतः प्रवृत्तात् **युद्धाद् अन्यन् न हि क्षत्रियस्य श्रेयो विद्यते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 To a Ksatriya, there is no greater good than a righteous war, begun for a just cause.
@@ -86,6 +95,7 @@ To a Ksatriya, there is no greater good than a righteous war, begun for a just c
 इति हि वक्ष्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It will be declared in the Gita: 'Valour, non-defeat (by the enemies), fortitude, adroitness and also not fleeing from battle, generosity, lordliness - these are the duties of the Ksatriya born of his very nature.' (18.43).
@@ -108,6 +118,7 @@ It will be declared in the Gita: 'Valour, non-defeat (by the enemies), fortitude
 इति हि श्रूयते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In Agnisomiya etc., no injury is caused to the animal to be immolated; for, according to the Vedic Text, the victim, a he-goat, after abandoning an inferior body, will attain heaven etc., with a beautiful body. The Text pertaining to immolation declares: 'O animal, by this (immolation) you will never die, you are not destroyed. You will pass through happy paths to the realm of the gods, where the virtuous only reach and not the sinful. May the god Savitr give you a proper place.' (Yaj. 4.6.9.46).
@@ -147,9 +158,10 @@ In Agnisomiya etc., no injury is caused to the animal to be immolated; for, acco
 इह च युद्धे मृतानां कल्याणतर-देहादि-प्राप्तिर् उक्ता "वासांसि जीर्णानि" (गीता 2।22) इत्यादिना।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Likewise the attainment of more beautiful bodies by those who die here in this war has been declared in the Gita, 'As a man casts off worn-out garments and takes others that are new ৷৷.' (2.22).
+Likewise the attainment of more beautiful bodies by those who die here in this war has been declared in the Gita, 'As a man casts off worn-out garments and takes others that are new …' (2.22).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -162,6 +174,7 @@ Likewise the attainment of more beautiful bodies by those who die here in this w
 अतश् चिकित्सक-कर्म आतुर-स्थ इवास्य रक्षणम् एव अग्नीषोमीयादिषु सञ्ज्ञपनम्+++(=मारणम्)+++।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Hence, just as lancing and such other operations of a surgeon are for curing a patient, the immolation of the sacrificial animal in the Agnisomiya etc., is only for its good.
@@ -199,6 +212,27 @@ Hence, just as lancing and such other operations of a surgeon are for curing a p
 <details><summary>Govindacharya</summary>
 
 ‘Also, the considerations of what is one’s own duty do not warrant thy grief, for nothing is more meritorious for a Kshatriya than a virtuous war.’
+
+This impending war, moreover, involving as it does much sacrifice of life, falls, like the Agnīshomīyam, within the sphere of one’s own legitimate duties. On merely such considerations even, thou canst have no cause for regret. Quite lawfully and righteously, has the war ensued, than which therefore no work more meritorious for a Kshatriya exists. This is what will be found stated further on viz:—
+
+In the Vedic sacrifices such as Agniṣhomīyaṃ[^gov_2_31_1], really no cruelty is inflicted on the animal that is enjoined to be sacrificed therein. For the immolation of the goat is, on the one hand, attended by the loss of its present inferior body, and on the other, the gain of an excellent body with Svarga in addition. So says the Śruti:—
+
+[^gov_2_31_1]: A Vedic Sacrifice performed in the name of Agni and Soma. The fruit to accrue to the performer is Svarga. Agniṣhomīya is the same as Jyotishṭhoma, and is described in the 4th to 8th Adhyāyās, Śukla Yajurveda and the seventh Ashtaka of Kṛiṣhṇa Yajurveda, and the Tāṇḍya-brāhmaṇa of the Sāma-veda.
+
+‘Therefore dost thou (addressing the goat) never die, nor art thou destroyed. By an excellent road shalt thou reach the Devas. Let the shining (or vivifying) Deva grant thee That, where neither the virtuous nor the wicked go.’
+
+That the killed in war obtain illustrious bodies and win other rewards, has in this work itself been declared:—
+
+‘As casting off worn out garments, man puts on other new ones’ &c’ (Bh: Gī:ii-22).
+
+The animal sacrifice is thus a beneficent measure, similar to that of a physician applying his healing art to his patient.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Also, considering your own duty as a Kshathriya (the warrior class), it does not go well to have this kind of hesitation to fight. For a Kshathriya, there is no greater Dharma (most appropriate thing to do) than to fight for a scripturally justified cause.
+
+(Dharma can be very subtle. One example is: ParaSu-Raama insisted that His student Bhiishma have to fight with Him if he is not willing to marry the helpless girl Amba, rejected by her man - Saalva. But Bhiishma felt that after taking a terrible oath that he will never marry, it is improper for him to marry Amba. He preferred to fight with his own teacher ParaSu-Raama, as ordered by his own teacher and as he had no other option. During that fight, Bhishma will hurt ParaSu-Raama with his sharp arrows during the day. But as a sishya, he will nurse the teacher’s wounds in the night, and the next morning, he will continue the fight with his teacher. Such is the nature of Dharma, as ordained in our scriptures, and very difficult for the ordinary people to comprehend and adopt, especially in the present Kali-Yuga, the most sinful age).
 </details>
 </details>
 
@@ -209,164 +243,147 @@ Hence, just as lancing and such other operations of a surgeon are for curing a p
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥2.31॥  
+॥2.31॥   
   
 स्व-धर्मम् अपि स्वो धर्मः क्षत्रियस्य युद्धं तम् अपि अवेक्ष्य  
-त्वं न विकम्पितुं प्रचलितुम् नार्हसि क्षत्रियस्य स्वाभाविकाद् धर्मात् आत्म-स्वाभाव्यादित्यभिप्रायः।  
-तच् च युद्धं पृथिवीजयद् वारेण धर्मार्थं प्रजार-क्षणार्थं चेति  
-धर्माद् अनपेतं परं धर्म्यम्।  
-तस्मात् धर्म्यात् युद्धात् श्रेयः अन्यत् क्षत्रियस्य न विद्यते हि यस्मात्॥  
-कुतश् च तत् युद्धं कर्तव्यम् इति उच्यते
-</details>
+त्वं न विकम्पितुं प्रचलितुम् नार्हसि क्षत्रियस्य स्वाभाविकाद् धर्मात् आत्म-स्वाभाव्यादित्यभिप्रायः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.31॥  
-  
-स्वधर्ममपि स्वो धर्मः क्षत्रियस्य युद्धं तमपि अवेक्ष्य त्वं न विकम्पितुं प्रचलितुम् नार्हसि क्षत्रियस्य स्वाभाविकाद्धर्मात् आत्मस्वाभाव्यादित्यभिप्रायः। तच्च युद्धं पृथिवीजयद्वारेण धर्मार्थं प्रजारक्षणार्थं चेति धर्मादनपेतं परं धर्म्यम्। तस्मात् धर्म्यात् युद्धात् श्रेयः अन्यत् क्षत्रियस्य न विद्यते हि यस्मात्॥  
-कुतश्च तत् युद्धं कर्तव्यमिति उच्यते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.31 Api, even; aveksya, considering; svadharmam, your own duty, the
-duty of a Ksatriya, viz battle considering even that ; na arhasi, you
-ought not; vikampitum, to waver, to deviate from the natural duty of the
-Ksatriya, i.e. from what is natural to yourself. And hi, since that
-battle is not devoid of righteousness, (but) is supremely righteous it
-being conducive to virtue and meant for protection of subjects through
-conest of the earth ; therefore, na vidyate, there is nothing; anyat,
-else; sreyah, better; ksatriyasya, for a ksatriya; than that dharmyat,
-righteous; yuddhat, battle.
+2.31 Api, even; aveksya, considering; svadharmam, your own duty, the duty of a Ksatriya, viz battle considering even that ; na arhasi, you ought not; vikampitum, to waver, to deviate from the natural duty of the Ksatriya, i.e. from what is natural to yourself.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.31॥ यहाँ यह कहा गया कि परमार्थतत्त्वकी अपेक्षासे शोक या मोह करना
-नहीं बन सकता। केवल इतना ही नहीं कि परमार्थतत्त्वकी अपेक्षासे शोक और मोह
-नहीं बन सकते किंतु  
+॥2.31॥ यहाँ यह कहा गया कि परमार्थतत्त्वकी अपेक्षासे शोक या मोह करना नहीं बन सकता। केवल इतना ही नहीं कि परमार्थतत्त्वकी अपेक्षासे शोक और मोह नहीं बन सकते किंतु  
   
-क्षत्रियके लिये जो युद्धरूप स्वधर्म है उसे देखकर भी तुझे कम्पित होना
-उचित नहीं है अभिप्राय यह कि अपने स्वाभाविक धर्मसे विचलित होना ( हटना )
-भी तुझे उचित नहीं है।  
-क्योंकि वह युद्ध पृथ्वीविजयद्वारा धर्मपालन और प्रजारक्षणके लिये किया
-जाता है इसलिये धर्मसे ओतप्रोत परम धर्म्य है अतः उस धर्ममय युद्धके सिवा
-दूसरा कुछ क्षत्रियके लिये कल्याणप्रद नहीं है।
+क्षत्रियके लिये जो युद्धरूप स्वधर्म है उसे देखकर भी तुझे कम्पित होना उचित नहीं है अभिप्राय यह कि अपने स्वाभाविक धर्मसे विचलित होना ( हटना ) भी तुझे उचित नहीं है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.31॥ श्लोकान्तरमवतारयन्वृत्तं कीर्तयति **इहेति।** पूर्वश्लोकः
-सप्तम्य्-अर्थः यत् पारमार्थिकं तत्त्वं तद् अपेक्षायाम् एव केवलं शोक-मोहयोर् असंभवो न
-भवति किंतु स्व-धर्मम् अपि चावेक्ष्येति संबन्धः।  
-स्वकीयं क्षात्र-धर्ममनुसंधाय
-ततश् चलनं परिहर्तव्यमित्यर्थः।  
-यद् धि क्षत्रियस्य धर्मादनपेतं श्रेयः-साधनं
-तद् एव मयानुवर्तितव्यमित्याशङ्क्याह **धर्माद् इति।** जाति-प्रयुक्तं
-स्वाभाविकं स्व-धर्मम् एव विशिनष्टि  **क्षत्रियस्येति।**
-पुनर् नकारोपादानमन्वयार्थम्।  
-प्रचलितुमयोग्यत्वे प्रतियोगिनं दर्शयति
-**स्वाभाविकाद् इति।** स्वाभाविकत्वमशास्त्रीयत्वम् इति शङ्कां वारयितुं
-तात्पर्यम् आह **आत्मेति।** आत्मनः स्वस्यार्जुनस्य स्वाभाव्यं
-क्षत्रिय-स्वभाव-प्रयुक्तं वर्णाश्रमोचितं कर्म तस्माद् इत्यर्थः।  
-धर्मार्थं
-प्रजापरिपालनार्थं च प्रयतमानस्य  
-युद्धाद् उपरिरंसा श्रद्धातव्येत्याशङ्क्याह
-**तच् चेति।** ततो ऽपि श्रेयस्करं किंचिद् अनुष्ठातुं
-युद्धाद् उपरतिरुचितेत्याशङ्क्याह **तस्माद् इति।**
+॥2.31॥ श्लोकान्तरमवतारयन्वृत्तं कीर्तयति **इहेति।** पूर्वश्लोकः सप्तम्य्-अर्थः यत् पारमार्थिकं तत्त्वं तद् अपेक्षायाम् एव केवलं शोक-मोहयोर् असंभवो न भवति किंतु स्व-धर्मम् अपि चावेक्ष्येति संबन्धः। स्वकीयं क्षात्र-धर्ममनुसंधाय ततश् चलनं परिहर्तव्यमित्यर्थः। यद् धि क्षत्रियस्य धर्मादनपेतं श्रेयः-साधनं तद् एव मयानुवर्तितव्यमित्याशङ्क्याह **धर्माद् इति।** जाति-प्रयुक्तं स्वाभाविकं स्व-धर्मम् एव विशिनष्टि  **क्षत्रियस्येति।** पुनर् नकारोपादानमन्वयार्थम्। प्रचलितुमयोग्यत्वे प्रतियोगिनं दर्शयति **स्वाभाविकाद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+क्षत्तिरियर्गळुक्कु युत्तमाऩदु स्वदर्ममागुम्। इदै अऱिन् दुम् नी सलऩप्पडुवदु(कलङ्गुवदु) उसिदम् अल्ल। इदऩ् अबिप्रायम् ऎऩ्ऩवॆऩिल् (क्षत्तिरियर्गळुडैय) उऩ्ऩुडैय स्वबावमाऩ तर्मत्तिलिरुन्दु नऴुवुदल् उऩक्कु उसिदमल्ल ऎऩ्बदु।
+
+</details>
+
+</details>
+
+  
+तच् च युद्धं पृथिवीजयद् वारेण धर्मार्थं प्रजार-क्षणार्थं चेति  
+धर्माद् अनपेतं परं धर्म्यम्।   
+तस्मात् धर्म्यात् युद्धात् श्रेयः अन्यत् क्षत्रियस्य न विद्यते हि यस्मात्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And hi, since that battle is not devoid of righteousness, (but) is supremely righteous it being conducive to virtue and meant for protection of subjects through conest of the earth ; therefore, na vidyate, there is nothing; anyat, else; sreyah, better; ksatriyasya, for a ksatriya; than that dharmyat, righteous; yuddhat, battle.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि वह युद्ध पृथ्वीविजयद्वारा धर्मपालन और प्रजारक्षणके लिये किया जाता है इसलिये धर्मसे ओतप्रोत परम धर्म्य है अतः उस धर्ममय युद्धके सिवा दूसरा कुछ क्षत्रियके लिये कल्याणप्रद नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्वाभाविकत्वमशास्त्रीयत्वम् इति शङ्कां वारयितुं तात्पर्यम् आह **आत्मेति।** आत्मनः स्वस्यार्जुनस्य स्वाभाव्यं क्षत्रिय-स्वभाव-प्रयुक्तं वर्णाश्रमोचितं कर्म तस्माद् इत्यर्थः। धर्मार्थं प्रजापरिपालनार्थं च प्रयतमानस्य  
+युद्धाद् उपरिरंसा श्रद्धातव्येत्याशङ्क्याह **तच् चेति।** ततो ऽपि श्रेयस्करं किंचिद् अनुष्ठातुं युद्धाद् उपरतिरुचितेत्याशङ्क्याह **तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द युत्तत्तिऩाल् पूमियै जॆयिप्पदिऩ् वायिलाग तर्ममुम्, पिरजैगळुम् रक्षिक्कप्पडुवार्गळ्। आगैयाल् इदु नियायत्तुडऩ् कूडिय मेलाऩ तर्ममागुम्। अदऩाल् इन्द तर्ममयमाऩ युत्तत् तैक् काट्टिलुम् वेऱु ऒऩ्ऱुम् क्षत्तिरियऩुक्कु च्रेयस्सै(नऩ् मैयै) कॊडुक्कमाट्टादु।
+
+</details>
+
+</details>
+
+  
+कुतश् च तत् युद्धं कर्तव्यम् इति उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
 तस्माद्युद्धात् प्रचलनम् अनुचितम् इति शेषः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् एऩ् इन्द युत्तत्तै सॆय्यवेण्डुम् ऎऩ्ऱु कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥2.31॥ अर्जुनस्य अनात्मनि देहे आत्मधीरूपो मोहो निवारितः।  
-इदानीं
-स्व-धर्मे युद्धे अधर्मधीरूपं मोहं निवारयति **स्व-धर्ममपीत्यादिना।**
-युद्धं क्षत्रियस्य स्वो धर्मः तमवेक्ष्यापि विकम्पितुं चलितुं नार्हसि।  
-हि
-यस्मात् धर्म्यात् धर्माद् अनपेताद् युद्धाद् अन्यत् क्षत्रियस्य श्रेयः
-प्रशस्ततरं नास्ति।
+इदानीं स्व-धर्मे युद्धे अधर्मधीरूपं मोहं निवारयति **स्व-धर्ममपीत्यादिना।** युद्धं क्षत्रियस्य स्वो धर्मः तमवेक्ष्यापि विकम्पितुं चलितुं नार्हसि।  
+हि यस्मात् धर्म्यात् धर्माद् अनपेताद् युद्धाद् अन्यत् क्षत्रियस्य श्रेयः प्रशस्ततरं नास्ति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥2.31॥ इत्थम् आत्म-तत्त्वापेक्षायां शोकमोहौ न संभवत् इत्य् उक्तम्।  
-न
-केवलम् आत्म-तत्त्वापेक्षायाम् एव किंतु स्व-धर्मम् अपि चावेक्ष्येत्याह
-**स्व-धर्मम् अपीति।** यत् तु कैश्चित्सर्व-प्राणि-साधारणं भ्रमं
-निराकृत्यार्जुनस्यैवासाधारणं भ्रमं निराकरोतीत्युक्तं
-तत्-पूर्वोक्त-युक्त्या निरसनीयम्।  
-स्व-धर्मं क्षत्रियस्य धर्म-युद्धं
-धर्मशास्त्राद् अवेक्ष्य विचार्य शोक-मोहाभिभूतः स्वधर्माच्चालितुं नार्हसि।
-यस्मात् पृथिवी-जयद् वारा युद्धस्य यज्ञादि-धर्मार्थत्वेन
-ब्राह्मणादि-प्रजार-क्षणार्थत्वेन च धर्माद् अनपेताद् युद्धाद् अन्यच्छ्रेयः-साधनं
-युद्ध-सदृशं क्षत्रियस्य न भवतीत्यर्थः।  
-अतो मोक्षरुपश्रेयोर्थिनो ते
-युद् धेन स्वधर्मेणं जयं लब्ध्वा
-यज्ञाद्य्-अनुष्ठान-प्रजापालनादिभ्यो ऽन्यत्तत्-साधनं न भवतीत्याशयः।
+न केवलम् आत्म-तत्त्वापेक्षायाम् एव किंतु स्व-धर्मम् अपि चावेक्ष्येत्याह **स्व-धर्मम् अपीति।** यत् तु कैश्चित्सर्व-प्राणि-साधारणं भ्रमं निराकृत्यार्जुनस्यैवासाधारणं भ्रमं निराकरोतीत्युक्तं तत्-पूर्वोक्त-युक्त्या निरसनीयम्।  
+स्व-धर्मं क्षत्रियस्य धर्म-युद्धं धर्मशास्त्राद् अवेक्ष्य विचार्य शोक-मोहाभिभूतः स्वधर्माच्चालितुं नार्हसि। यस्मात् पृथिवी-जयद् वारा युद्धस्य यज्ञादि-धर्मार्थत्वेन ब्राह्मणादि-प्रजार-क्षणार्थत्वेन च धर्माद् अनपेताद् युद्धाद् अन्यच्छ्रेयः-साधनं युद्ध-सदृशं क्षत्रियस्य न भवतीत्यर्थः।  
+अतो मोक्षरुपश्रेयोर्थिनो ते युद् धेन स्वधर्मेणं जयं लब्ध्वा यज्ञाद्य्-अनुष्ठान-प्रजापालनादिभ्यो ऽन्यत्तत्-साधनं न भवतीत्याशयः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥2.31॥ तद् एवं स्थूल-सूक्ष्म-शरीर-द्वय तत्-कारणाविद्याख्योपाधि-त्रया-विवेकेन
-मिथ्या-भूतस्यापि संसारस्य  
+॥2.31॥ तद् एवं स्थूल-सूक्ष्म-शरीर-द्वय तत्-कारणाविद्याख्योपाधि-त्रया-विवेकेन मिथ्या-भूतस्यापि संसारस्य  
   
 सत्यत्वात्म-धर्मत्वादि-प्रतिभास-रूपं  
-सर्व-प्राणि-साधारणम् अर्जुनस्य भ्रमं
-निराकर्तुम् उपाधि-त्रयविवेकेनात्म-स्वरूपम् अभिहितवान्।  
-संप्रति युद्धाख्ये
-स्व-धर्मे हिंसादि-बाहुल्येनाधर्मत्व-प्रतिभास-रूपम् अर्जुनस्यैव
-करुणादि-दोष-निबन्धनम् असाधारणं भ्रमं निराकर्तुं हिंसादिमत्त्वे ऽपि युद्धस्य
-स्व-धर्मत्वेनाधर्मत्वाभावं बोधयति  
-भगवान् न केवलं परमार्थ-तत्त्वम् एवावेक्ष्य
-किंतु स्व-धर्मम् अपि क्षत्रिय-धर्मम् अपि  
+सर्व-प्राणि-साधारणम् अर्जुनस्य भ्रमं निराकर्तुम् उपाधि-त्रयविवेकेनात्म-स्वरूपम् अभिहितवान्।  
+संप्रति युद्धाख्ये स्व-धर्मे हिंसादि-बाहुल्येनाधर्मत्व-प्रतिभास-रूपम् अर्जुनस्यैव करुणादि-दोष-निबन्धनम् असाधारणं भ्रमं निराकर्तुं हिंसादिमत्त्वे ऽपि युद्धस्य स्व-धर्मत्वेनाधर्मत्वाभावं बोधयति  
+भगवान् न केवलं परमार्थ-तत्त्वम् एवावेक्ष्य किंतु स्व-धर्मम् अपि क्षत्रिय-धर्मम् अपि  
   
 युद्धा-पराङगमुखत्व-रूपम् अवेक्ष्य  
-शास्त्रतः पर्यालोच्य विकम्पितुं विचलितुं
-धर्मादावधर्मत्व-भ्रान्त्या निवर्तितुं नार्हसि।  
-तत्रैवं सति यद्य् अप्येते न
-पश्यन्ति इत्यादि-नानरके नियतं वासो भवति  
-इत्य्-अन्तेन युद्धस्य पाप-हेतुत्वं
-त्वया यद् उक्तं-कथं भीष्मम् अहं संख्ये  
-इत्य्-आदिना गुरु-वध–ब्रह्म-वधाद्य्-अकरणं
-यद् अभिसंहितं तत् सर्वं धर्म-शास्त्रापर्यालोचनाद् एवोक्तम्।  
+शास्त्रतः पर्यालोच्य विकम्पितुं विचलितुं धर्मादावधर्मत्व-भ्रान्त्या निवर्तितुं नार्हसि।  
+तत्रैवं सति यद्य् अप्येते न पश्यन्ति इत्यादि-नानरके नियतं वासो भवति  
+इत्य्-अन्तेन युद्धस्य पाप-हेतुत्वं त्वया यद् उक्तं-कथं भीष्मम् अहं संख्ये  
+इत्य्-आदिना गुरु-वध–ब्रह्म-वधाद्य्-अकरणं यद् अभिसंहितं तत् सर्वं धर्म-शास्त्रापर्यालोचनाद् एवोक्तम्।  
 कस्मात्।  
-हि
-यस्मात्  
+हि यस्मात्  
   
-धर्म्याद् अपराङ्मुखत्वधर्मादनपेताद् युद्धाद् अन्यत् क्षत्रियस्य श्रेयः
-श्रेयः-साधनं न विद्यते।  
+धर्म्याद् अपराङ्मुखत्वधर्मादनपेताद् युद्धाद् अन्यत् क्षत्रियस्य श्रेयः श्रेयः-साधनं न विद्यते।  
 युद्धम् एव हि पृथिवीजयद् वारेण  
   
-प्रजार-क्षण-ब्राह्मण-शुश्रूषादि-क्षात्र-धर्म-निर्वाहकम् इति तद् एव क्षत्रियस्य
-प्रशस्ततरमित्य् अभिप्रायः।  
-तथा चोक्तं पराशरेण क्षत्रियो हि प्रजा
-रक्षञ्शस्त्र-पाणिः प्रदण्डवान्।  
-निर्जित्य पर-सैन्यानि क्षितिं धर्मेण
-पालयेत्॥  
+प्रजार-क्षण-ब्राह्मण-शुश्रूषादि-क्षात्र-धर्म-निर्वाहकम् इति तद् एव क्षत्रियस्य प्रशस्ततरमित्य् अभिप्रायः।  
+तथा चोक्तं पराशरेण क्षत्रियो हि प्रजा रक्षञ्शस्त्र-पाणिः प्रदण्डवान्।  
+निर्जित्य पर-सैन्यानि क्षितिं धर्मेण पालयेत्॥  
 मनुनापि समोत्तमाधमै राजा चाहूतः  
   
 पालयन्प्रजाः।  
-न निवर्तेत संग्रामात् क्षात्रं
-धर्ममनुस्मरन्॥  
+न निवर्तेत संग्रामात् क्षात्रं धर्ममनुस्मरन्॥  
 संग्रामेष्व् अनिवर्तित्वं प्रजानां चैव पालनम्।  
-शुश्रूषा
-ब्राह्मणानां च राज्ञः श्रेयस्करं परम्॥  
+शुश्रूषा ब्राह्मणानां च राज्ञः श्रेयस्करं परम्॥  
 इत्य्-आदिना।  
-राज-शब्दश् च
-क्षत्रिय-जातिमात्र-वाचीति स्थितमवेष्ट्य्-अधिकरणे।  
-तेन भूमिपालस्यैवायं धर्म
-इति न भ्रमितव्यम्।  
-उदाहृत-वचने ऽपि क्षत्रियो हीति क्षात्रं धर्मम् इति च
-स्पष्टं लिङ्गम्।  
-तस्मात् क्षत्रियस्य युद्धं प्रशस्तो धर्म इति साधु
-भगवताभिहितम्अपशवोऽन्ये गोअश्वेभ्यः  
-पशवो गोअश्वाः इतिवत् प्रशंसालक्षणया
-युद्धाद् अन्यच्छ्रेयः-साधनं न विद्यत इत्य् उक्तम् इति न दोषः।  
-एतेन
-युद्धात् प्रशस्ततरं किंचिद् अनुष्ठातुं ततो निवृत्तिर् उचितेति निरस्तम्न च
-श्रेयो ऽनु पश्यामि हत्वा स्व-जनम् आहवे  
+राज-शब्दश् च क्षत्रिय-जातिमात्र-वाचीति स्थितमवेष्ट्य्-अधिकरणे।  
+तेन भूमिपालस्यैवायं धर्म इति न भ्रमितव्यम्।  
+उदाहृत-वचने ऽपि क्षत्रियो हीति क्षात्रं धर्मम् इति च स्पष्टं लिङ्गम्।  
+तस्मात् क्षत्रियस्य युद्धं प्रशस्तो धर्म इति साधु भगवताभिहितम्अपशवोऽन्ये गोअश्वेभ्यः  
+पशवो गोअश्वाः इतिवत् प्रशंसालक्षणया युद्धाद् अन्यच्छ्रेयः-साधनं न विद्यत इत्य् उक्तम् इति न दोषः।  
+एतेन युद्धात् प्रशस्ततरं किंचिद् अनुष्ठातुं ततो निवृत्तिर् उचितेति निरस्तम्न च श्रेयो ऽनु पश्यामि हत्वा स्व-जनम् आहवे  
   
 इत्य् एतद् अपि।
 </details>
@@ -392,6 +409,12 @@ righteous; yuddhat, battle.
 <details><summary>Mahadeva Sastri</summary>
 
 Having regard to thine own duty also, thou oughtst not to waver. For, to a Kshatriya, there is nothing more wholesome than a lawful battle.
+
+Here (in ii. 30) it has been shown that from the standpoint of absolute truth there is no occasion for grief and attachment. Not only from the standpoint of absolute truth, but also,
+
+Having regard also to the fact that fighting is a Kshatriya's duty, you ought not to swerve from that duty, which is natural to a Kshatriya,—from that which is natural to you (i. e., becoming the caste and the order to which you belong). This fighting is a supreme duty, not opposed to Law, since it is conducive, through conquest of dominion, to the interests of Law and popular well-being ; and to a Kshatriya nothing else is more wholesome than such a lawful battle.
+
+And why also should the battle be fought? The Lord says :
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -452,7 +475,7 @@ Having regard to thine own duty also, thou oughtst not to waver. For, to a Kshat
 
 <details><summary>वासुदेवशास्त्री-अभ्यङ्करः (विशेष-विचारः)</summary>
 
-ततः ‘स्व-धर्मम् अपि चावेक्ष्य०’ (२।  
+ततः ‘स्व-धर्मम् अपि चावेक्ष्य॰’ (२।  
 ३१) इत्य् आरभ्य
 
 ‘ततो युद्धाय युज्यस्व नैवं पापम् अवाप्स्यसि' (२। ३८)
@@ -578,7 +601,7 @@ Having regard to thine own duty also, thou oughtst not to waver. For, to a Kshat
 तथा चेदृशाद्य्-उद्धात्तव श्रेयः स्याद् एवेति ‘यद् ऋच्छया' (२।  
 ३२) इति श्लोकेन सूचितम्।  
 अथास् तु युद्धाच् छ्रेयः।  
-किंतु युद्ध-त्यागेऽपि ‘यदि मा० क्षेमतरं भवेत्' (१।  
+किंतु युद्ध-त्यागेऽपि ‘यदि मा॰ क्षेमतरं भवेत्' (१।  
 ४६) इत्य् उक्त-रीत्या श्रेयो भवेत्।  
 उभयथाऽपि श्रेयश्चेदलं युद्धेन स्वकीय-जन-प्राण-हानि-करेणेति मन्वानमर्जुनं प्रति प्रत्युतोपस्थितस्याप्येतादृशस्य त्यागे  
 स्व-धर्म-त्यागात् पातकावाप्तिः कीर्तेरतोवत्-काल-पर्यन्तं संपादिताया हानिश् च प्रसज्येतेति ‘अथ चेत्' (२।  
@@ -600,6 +623,22 @@ Having regard to thine own duty also, thou oughtst not to waver. For, to a Kshat
 अयं हि न विधिः, किंतु पूर्व-सिद्धानुवादः।  
 प्रतिबन्ध-निवृत्ति-मात्रम् अत्र भगवता कृतम्।
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+३१ ॥ प्रतियोगित्वेन लभन्त इति । लभः प्रतियोगित्वमेवामेदे चेयं तृतीया । तथाच भीष्मादिप्रतियोगिकयुद्धप्रतियोगिनो भवन्तीत्यर्थः । तत्फलस्येति । अभिचारलक्षणस्य विध्युद्देशे कीर्तितस्येत्यर्थः । अभिचारः शत्रोमरणानुकूलो व्यापारः । वधहिंसादिपर्यायो मा हिंस्यादिति निषेधे विधिगोचरो भवतीत्यभिप्रेत्याह—शत्रुवधस्येत्यादि । नन्वस्ति विधिस्पृष्टे निषेधानवकाश इति न्यायोऽस्ति च श्येनेनाभिचरन् यजेतेति विधिबोधितप्रवर्तनात्मकविधेः स्वविषयार्थभावनाकर्मलक्षणः संसर्गोऽभिचारस्येति । तत्र निषेधप्रवृत्तिर्न स्यादिति फलोदोषेणापि श्येनो न दुष्टः स्यादित्यत आह—फले विध्यभावाद्वेति । यथा शृद्देश्यस्य न्यायनेयऽनुमितिविषयत्वेऽपि विधेयसैवानुमेयत्वं तथा प्रवर्तनात्मकविधेः स्वभाव्यार्थभावनाद्वारा फलस्योद्देश्यस्य कर्मत्वेन संबन्धित्वेऽपि तस्याननुष्ठेयतयाऽनुष्ठेयायाः श्येनादिनामकधात्वर्थभूतक्रियाया एवस्वभाव्यार्थभावनाकरणत्वलक्षणविधेयत्वात्मकः संबन्धो न फलस्येति । तेन संबन्धेन फले विधेरभावः फलस्य विधेयत्वाभाव इति यावत् । विधेयत्वमेव च निषेध्यत्वविरोधि निषेध्ये बलवदनिष्टाननुबन्धिनि मवित्रीष्टभवनानुकूलप्रवृत्तिलक्षणार्थभावनाविषयत्वविशेषस्य विधेयत्वस्यासंभवात् । निषेध्यस्यापि फलस्य रागौत्कठ्येनोद्देश्यत्वसंभवादुद्देश्यत्वलक्षणो विधेः संबन्धो न निषेध्यत्वविरोधीति विधिस्पृष्ट इत्यत्र स्पर्शपदार्थो विधेयत्वरूप एव संसर्गो विवक्षितः । तथा चाभिचारस्य फलस्य तदभावाच्चिषेध्यत्वाविरोधाच्चिषिद्धफलकः श्येनो भवत्येव दुष्ट इति भावः ।
+
+ननु युद्धं स्वफलद्वारा मा भूदुष्टं हिंसारूपत्वात् स्वत एव निषिद्धतया तथा भवत्परिहार्यं स्यादित्यत आह— युद्धंस्त्वग्नीषोमीयेत्यादि । यद्यपि युद्धं महीलाभादिसाध्यबहुतरसुखरागतः प्राप्तमेवेति न तत्र विध्यपेक्षा तथापि स्वर्गसाधनतावच्छेदकापराक्युक्तत्वायनेकगुणविशिष्टतया न प्राप्तमिति तस्य स्वर्गाद्देशेन विधितो विधानमुचितमेवेति विधिस्पृष्टत्वान्न तत्र निषेधावकाश इति भावः । नन्वेवं हिंसात्वेन सामान्यतो बलवदनिष्टाननुबन्धित्वबोधकस्य मा हिंस्यादित्याप्तश्रामाण्यप्रसङ्गो विशेषविधिना बलवदनिष्टाननुबन्धित्वलक्षणप्राशस्त्याबोधकार्थवादसहकृतेनाग्नीषोमीयहिंसादौ प्राशस्त्यस्य बोधनान्न चेष्टापत्तिः । वेदत्वेन तस्यापि प्रसिद्धप्रमाणभावत्वादित्यत आह—षोडशीत्यादि । अतिरात्रे षोडशिनं गृह्णाति नातिरात्रे षोडशिनं गृह्णातीति विधिनिषेधौ तुल्यबलौ विशेषाभावत्वादिरूपबलवत्त्वसामान्याद्भावत्वादिरूपदुर्बलत्वरहितौ स्तो नह्यतः कोऽपि कस्यापि बाधकः तयोर्नच बाध्यो नचाभ्युभयोर्विषयौ ग्रहणमग्रहणे युगपद्धातुं शक्येते इति तत्र विकल्पः । यस्य ग्रहणफल उत्कटरागात् तदनुष्ठानश्रमेण बलवद्वेषः । तस्य ग्रहणे प्रवृत्तिरिति विधिसास्त्रमर्थवत्स्वविधेयाभावेऽग्निनोर्निर्दिष्टफलाजनकत्वस्य यन्निसर्गतः प्रतिपादनं तद्भावात्संङ्कुचितं च एवं निषेधशास्त्रमपि ग्रहणफले यस्य नोत्कटो रागो ग्रहणश्रमे बलवांश्च द्वेषः तस्य ग्रहणेऽप्रवृत्तेरर्थवत् ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या—च किञ्च, क्षत्रियस्य क्षदति क्षतात् त्रायते वा क्षत्रम्, क्षत्रस्याऽपत्यं क्षत्रियः । तस्य । स्वधर्मम् स्वः स्वाभाविकोधर्मः स्वधर्मस्तम् अपि शब्दात् परमार्थतत्त्वं च पूर्वोक्तं संगृह्यते । अवेक्ष्य धर्मशास्त्रानुसारं विचार्य त्वं (क्षत्रियः) धर्म्याद्, धर्मः पृथिवीजयद्वारेण करिष्यमाणो यागादिः। प्रजारक्षणञ्च । तदर्थत्वाद् धर्माद् अनपेतम्, धर्मेण युक्तम्, धर्म्यम् तस्मात् । ऽधर्मपथ्यर्थन्यायादनपेतेऽ (पा. सू.) इति यत् । किञ्च धर्मस्य यागादेः प्रजारक्षणस्य च निमित्तं धर्म्यम् तस्मात् । ऽतस्य निमित्तम्ऽ इत्य धकारे ऽगोद्व्यचःऽ (पा. सू.) इत्यादिना यत् । अपि च धर्मो युद्धविषयकन्यायः । तस्माद् अनपेतं धर्म्यं तस्मात् । युद्धाद् विकम्पितुं प्रचलितुं नार्हसि । युद्धं हि क्षत्रियस्य स्वयं धर्मः सन् धर्मान्तरस्य यागप्रजारक्षणादेः कारणञ्चास्ति । तस्मात् क्षत्रियस्त्वम् क्षत्रियस्य स्वाभाविकधर्मभूताद्धर्मान्तरस्य कारणाच्च युद्धाद् विचलितुं नार्हसि स्वधर्माऽपेक्षयाऽपि । परमार्थतत्त्वाऽपेक्षया तु विचलितुं नार्हसीत्युक्तमेव प्रागित्याशयः । युद्धं हि क्षत्रियस्य स्वाभाविको धर्म इति अष्टादशेऽपि वक्ष्यते— शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाऽप्यपलायनम् इति । मनुनाऽप्युक्तम्— ऽसमोत्तमाधमै राजा त्वाहूतः पालयन् प्रजाः । न निवर्तेत संग्रामात् क्षितिं धर्मेण पालयन् ॥ऽ (७।८७) इति । युद्धविषयकन्यायोऽपि मनुना दर्शितः ऽन कूटैरायुधैर्हन्याद् युध्यमानो रणेरिपून् । न कर्णिभिर्नाऽपि दिग्धैर्नाग्निज्वलिततेजनैःऽ (७।९०) इत्यादी । ननु धर्म्ययुद्धादपि श्रेयोऽन्यत् क्षत्रियस्य स्यादिति तदेव मया कर्तव्यम् इति चेद्—मैवम्-इत्याह—धर्म्याद्धि युद्धादित्यादि । धर्म्याद् युद्धाद् अन्यत् श्रेयः प्रशस्यतरं (कर्म) क्षत्रियस्य क्षत्रियत्वाऽभिमानिनो न विद्यते । एतेन ऽन च श्रेयोऽनुपश्यामिऽ इति यदुक्तं तदपि समाहितम् । ननु युद्धस्य गुर्वाद्यनेकप्राणिहिंसात्मकस्य अहिंसा शास्त्रेण विरोधात् कथं क्षत्रियस्य प्रशस्यतरम् इति चेद् न अग्नीषोमीयादियागेषु पशोहिंसाया इव युद्धे क्षत्रियस्य हिंसाया विहितत्वात् सामान्यशास्त्रीयोद्देश्यतायां विशेषशास्त्रीयोद्देश्यातिरिक्तत्वेन सङ्कोचस्य स्वीकारात् । यथा च अग्नीषोमीयादियागेषु विहिता पशोर्हिंसा हीनतरच्छागादिदेहपरित्यागपूर्वककल्याणमयदेहस्वर्गादिप्रापकत्वान्न हानिकरी, तथैव युद्धे मृतानामपि कल्याणतरदेहादिप्राप्तेस्तेषां हिंसा न क्षतिकरीति भावः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+त्वं स्वधर्मं क्षत्रियधर्मं अवेक्ष्य शास्त्रेण अवलोक्य विकंपितुं ऽधर्माधर्मभ्रांत्या धर्मश्च अधर्मश्च धर्माधर्मौ धर्माधर्मयोः भ्रांतिः तयाऽ निवर्त्तितुं नार्हसि न योग्यो भवसि । क्षत्रियस्य धर्म्यात् धर्मरूपात् युद्धात् अन्यत् अन्यं श्रेयः कल्याणं न विद्यते । हि इति निश्चयेन ।
 </details>
 </details>
 
@@ -621,6 +660,20 @@ Having regard to thine own duty also, thou oughtst not to waver. For, to a Kshat
 <details><summary>Subba Rau</summary>
 
 Even having regard to thine own duty thou shouldst not tremble, for a Kshatriya has nothing to do more praiseworthy than (to wage) the dutiful war.
+
+V. That the soul is an eternal existence does not form all the reason for abandoning grief. What else then is the reason? Even, &c., that thou shouldst not tremble is not merely on the ground that Atman is indestructible but also looking to thine own duty, thou hast no reason what ever to tremble i.e., to show signs of fear or agitation and to-shrink from duty. With regard to Arjuna's remark that he could find no good or happiness after slaying his kinsmen the second half explains his mistake. Dutifulness is the way to happiness in the higher worlds. A dutiful war is the war that leads to such happiness. The word Dharma comes from the root Dhri to support. In fact, duty, when performed, becomes one's support. The term may also be taken as a personal noun meaning supporter, viz., the Supreme Lord. Whatever is done according to the Lord's commandments is really a dutiful act of worship. The war which a Kshatriya has to wage is a duty to God. So there is no better course for a Kshatriya to follow for the sake of future good than to perform his own duties as laid down in the Sacred Laws. (31.)
+
+A. Further it is pointed out that when a great good has presented itself, it is folly on the part of one to shudder at it and avoid it.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+तथा चाष्टश्लोक्या अयमक्षरार्थः, यदुक्तं ‘सीदन्ति मम गात्राणि’, ‘वेपथुश्च शरीरे मे’ इत्यादि तत्रोच्यते– स्वधर्ममिति ॥ अपि च हे भारत स्वधर्मं विष्णुद्विट्तदनुबन्धिनिग्रहरूप-मलौकिकश्रेयस्साधनम् अवेक्ष्य अवलम्ब्य विकम्पितुं प्रचलितुं नार्हसि । यच्च ‘न च श्रेयोऽ-नुपश्यामि’ इत्युक्तं तत्रोच्यते धर्म्याद्धीति । धर्मादनपेतान् न्याय्याद् युद्धाद् अन्यत् श्रेयः क्षत्रियस्य न विद्यते । हिशब्देन शास्त्रेषु कर्तव्यतया प्रसिद्धत्वमाह ॥ ३१ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+इदं युद्धं प्राणिहिंसारूपम् अपि अग्नीषोमीयपशुहिंसावद्विहितत्वेन स्वधर्मत्वादवश्यमनुष्ठेयमिति अवेक्ष्य विकम्पितुं चलितुं युद्धं त्यक्तुं नार्हसि ¹ यदुक्तं ‘नच श्रेयोऽनुपश्यामि’¹ इति तत्राह - धम्र्यादिति॥ धर्मादनपेतं धर्म्यं तस्मात् श्रेयस्साधनं क्षत्रियस्य न विद्यते । किञ्च महति श्रेयसि स्वयमेव लब्धे विलम्बो न कार्य इत्याह - यदृच्छयेति ॥
 </details>
 </details>
 
@@ -653,18 +706,12 @@ Even having regard to thine own duty thou shouldst not tremble, for a Kshatriya 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥2.31॥ किञ्च यदुक्तंवेपथुश्च शरीर मे 1।29 इत्यादिधर्मविरुद्धमात्मलक्षमं
-तदप्ययुक्तमित्याह स्वधर्ममिति। धर्मनिष्ठस्य नैतदुचितमित्याह
-धर्म्यादिति।
+॥2.31॥ किञ्च यदुक्तंवेपथुश्च शरीर मे 1।29 इत्यादिधर्मविरुद्धमात्मलक्षमं तदप्ययुक्तमित्याह स्वधर्ममिति। धर्मनिष्ठस्य नैतदुचितमित्याह धर्म्यादिति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥2.31॥ एवमात्मस्वरूपज्ञानेन शोको न कर्त्तव्य इत्युक्त्वा स्वधर्मादपि मा
-शुच इत्याह स्वधर्ममपीति। स्वधर्म क्षात्त्रमवेक्ष्य विकम्पितुं नार्हसि
-यतः क्षत्ति्रयाणामयमेवोत्तमो धर्म इत्याह धर्म्यादिति।
-धर्म्याद्युद्धादन्यत् क्षत्ति्रयस्य श्रेयो न विद्यते। क्षत्ति्रयाणां
-परलोकादिकं त्वनेनैव भवति।
+॥2.31॥ एवमात्मस्वरूपज्ञानेन शोको न कर्त्तव्य इत्युक्त्वा स्वधर्मादपि मा शुच इत्याह स्वधर्ममपीति। स्वधर्म क्षात्त्रमवेक्ष्य विकम्पितुं नार्हसि यतः क्षत्ति्रयाणामयमेवोत्तमो धर्म इत्याह धर्म्यादिति। धर्म्याद्युद्धादन्यत् क्षत्ति्रयस्य श्रेयो न विद्यते। क्षत्ति्रयाणां परलोकादिकं त्वनेनैव भवति।
 </details>
 </details>
 
@@ -674,11 +721,134 @@ Even having regard to thine own duty thou shouldst not tremble, for a Kshatriya 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥2.31॥ यच्चोक्तमर्जुनेनवेपथुश्च शरीरे मे रोमहर्षश्च जायते इति
-तदप्ययुक्तमित्याह **स्वधर्ममिति।** आत्मनो नाशाभावादेवैतेषां हननेऽपि
-विकम्पितुं नार्हसि। किंच स्वधर्ममप्यवेक्ष्य विकम्पितुं नार्हसीति
-संबन्धः। यच्चोक्तंन च श्रेयोऽनु पश्यामि हत्वा स्वजनमाहवे इत्यादि तत्राह
-**धर्म्यादिति।** धर्मादनपेतान्न्याय्याद्युद्धादन्यत्।  
+॥2.31॥ यच्चोक्तमर्जुनेनवेपथुश्च शरीरे मे रोमहर्षश्च जायते इति तदप्ययुक्तमित्याह **स्वधर्ममिति।** आत्मनो नाशाभावादेवैतेषां हननेऽपि विकम्पितुं नार्हसि। किंच स्वधर्ममप्यवेक्ष्य विकम्पितुं नार्हसीति संबन्धः। यच्चोक्तंन च श्रेयोऽनु पश्यामि हत्वा स्वजनमाहवे इत्यादि तत्राह **धर्म्यादिति।** धर्मादनपेतान्न्याय्याद्युद्धादन्यत्।  
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/02_sAnkhya-yogaH_sarva-/31_svadharmamapi_chA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+आत्मनो नाशाभावाद् एव वधाद् विकम्पितुं भेतुं नार्हसि । स्वधर्मम् अपि चावेक्ष्य न विकम्पितुम् अर्हसीति सम्बन्धः ॥३१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं परमात्म-ज्ञानोपयोगित्वाद् आदौ जीवात्म-ज्ञानं सर्वान् प्रति तौल्येनोपदिश्य स-निष्ठान् प्रति निष्कामतयानुष्ठितानि कर्माणि हृद्-विशुद्धि-सहकृताम् आत्म-ज्ञान-निष्ठां निष्पादयन्तीति वदिष्यन् तस्यां प्रतीतिम् उत्पादयितुं सकामतयानुष्ठितानां कर्मणां काम्य-फल-प्रदत्वम् आह द्वाभ्याम् स्वधर्मम् अपीति ।
+
+युद्धं खलु क्षत्रियस्य नित्यतम् अग्निहोत्रादिवद् विहितम् । तच् च शत्रु-प्राण-विहंसन-रूपम् अग्निष्टोमादि-पशु-हिंसनवन् न प्रत्यवाय-निमित्तम् । उभयत्र हिंसेयम् उपकृति-रूपैव । हीनयोर् देह-लोकयोस् त्यागेन दिव्ययोस् तयोर् लोभात् । आह चैवं स्मृतिः -
+
+आहवेषु मिथो ऽन्योन्यं जिघांसन्तो महीक्षितः । युध्यमानाः परं शक्त्या स्वर्गं यान्त्य् अपराङ्मुखाः ॥ [मनु ७।९०] यज्ञेषु पशवो ब्रह्मन् हन्यन्ते सततं द्विजैः । संस्कृताः किल मन्त्रैश् च ते ऽपि स्वर्गम् अवाप्नुवन् ॥ [?] इत्य् आद्या ।
+
+एवं निज-धर्मम् अवेक्ष्य विकम्पितुं धर्मात् प्रचलितुं नार्हसि । युक्तं न च श्रेयो ऽनुपश्यामीत्य् आदिना नरके नित्यतं वासो भवतीय्त् अन्त्येन युद्धस्य पाप-हेतुत्वं त्वयोक्तम् । तच् चाज्ञानाद् एवेत्य् आह धर्म्याद् इति । युद्धम् एव भूमि-जय-द्वारा प्रजा-पालन-गुरु-विप्र-संसेवनादि-क्षात्र-धर्म-निर्वाहीति । एवम् आह भगवान् पराशरः -
+
+क्षत्रियो हि प्रजा रक्षन् शस्त्र-पाणिः प्रदण्डयन् ।  
+निर्जित्य पर-सैन्यादि क्षितिं धर्मेण पालयेत् ॥ [पराशर-स्मृति १।५८] इति ॥३१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/02_sAnkhya-yogaH_sarva-/31_svadharmamapi_chA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एतावताऽऽत्मनोऽशोच्यत्वमुपपाद्य ऽ यच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मे ऽ इति यदर्जुनेनोक्तं तस्योत्तरमाह-स्वधर्ममिति । न केवलमात्मतत्त्वमेवावेक्ष्य किन्तु स्वधर्म क्षत्रियधर्ममपि चावेक्ष्य शास्त्रेण निश्चित्य त्वं विकम्पितुं विचलितुं धर्माधर्मभ्रान्त्या निवर्तितुं नार्हसि । कोऽसौ धर्म इत्यपेक्षायामाह-धर्म्म्यादिति । धर्मादनपेतं धर्म्यं तस्मात् युद्धादन्यत् क्षत्रियस्य श्रेयो न विद्यते । शास्त्रे इति शेषः । तथोक्तं याज्ञवल्क्येन ऽपदानि क्रतुतुल्यानि भग्नेष्वप्यनिवर्तिनाम्ऽ इति एतेन ऽ दृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ऽ इत्यारभ्य ऽ वेपथुश्च शरीरे मे रोमहर्षश्च जायते ऽ इति मध्ये ऽ नच शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ऽ इत्यन्तं स्वधर्मप्रतिकूलं ते वचनमनुचितमिति भावः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+स्वधर्मम् अपि चावेक्ष्य न विकम्पितुम् अर्हसि । धर्म्याद् धि युद्धाच् छ्रेयो ऽन्यत् क्षत्रियस्य न विद्यते ॥
+
+धर्माद् अनपेतं धर्म्यं युद्धम् । ततो ऽन्यन् न विद्यते श्रेयस्करम् । क्षत्रियग्रहणं प्रदर्शनार्थम् । अन्येषाम् अपि स्वधर्मानुष्ठानं श्रेयस्करम् । तद् अनेन प्रकारेण श्रेयस्करे ज्ञानं कर्म च समुच्चिनोति ॥ ३२ ॥
+
+इतश् च युद्धं कर्तव्यम् ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+Having regard to the __the law ofyour own life_ ( being a Kshatriya) ,you ought not to be perturbed. A Kshatriya can not have greater good than a righteous war.
+
+_ఆత్మజ్ఞానప్రబోధానన్తరముధర్మశాస్త్రాన్నిఉగ్గడిస్తున్నాడు.__
+
+స్వధర్మాన్ని(అర్జునవిషయంలోక్షాత్రధర్మాన్ని)బట్టిచూస్తే-నీకుచలించిపోవుటతగదు.ఎందుకంటే,ఆత్మఅవినాశి;యుద్ధమాక్షాత్రధర్మము.
+
+క్షత్రియునికిధర్మయుద్ధంకంటేమేలైనదిలేనేలేదు. (గీతాప్రారంభంలో"నాకుయుద్ధంవలనఏశ్రేయస్సూఒనగూడుటలేదు"__
+
+అన్నావుకదా!అనిజ్ఞాపకంచేసియుద్ధంవలనిశ్రేయస్సునువిశదీకరిస్తున్నాడు) __
+
+సాధారణార్థము...
+
+అపిచ-అంతేకాదు
+
+స్వధర్మమ్-క్షత్రియధర్మాన్నికూడా
+
+అవేక్ష్య-చూసి
+
+వికంపితుమ్-చలించుటకు
+
+అర్హసిన-తగవు.
+
+ధర్మ్యాత్యుద్ధాత్-ధర్మయుద్ధంకంటే
+
+అన్యత్శ్రేయః-మఱియొకమేలైనది
+
+నవిద్యతే-లేదు.
+
+_విశేషార్థములు__
+
+స్వధర్మమపి...
+
+పరమార్థతత్త్వాన్నిదృష్టిలోపెట్టుకొనిమాత్రమేకాదు;క్షత్రియధర్మమైనయుద్ధమునుండిమడమతిప్పకుండాముందుకువెళ్ళుటఅనేలక్షణాన్నికూడా,
+
+అవేక్ష్య...శాస్త్రతఃపర్యాలోచించి,అనుటఅధర్మముయొక్కఅభావాన్నిబోధిస్తున్నది.
+
+వికమ్పితుమ్...ధర్మాదులనుఅధర్మంగాభ్రాన్తినిచెందిఆధర్మమార్గమునుండి
+
+నివర్తించుటవికమ్పనము.वेपथुश्चशरीरेमेఅన్నచోటచెప్పినదిసాధారణ
+
+నఅర్హసి...నీకుతగదు.
+
+చ...నావాళ్ళు,నాచేచంపబడుతున్నారుఅనేభేదజ్ఞానసూచకముచస్త్వర్థము.
+
+ధర్మ్యమ్...ధర్మశాస్త్రమునుంచివచ్చినదిధర్మ్యము.
+
+ధర్మమ్అంటేపరలోకసుఖహేతువు.(శ్రుతిప్రమాణముतच्छ्रेयोरूपमसृजतधर्मं..).
+
+రక్షించవలసినక్షత్రియధర్మంగుఱించిస్మృతిఏంచెప్పింది?
+
+श्रुतीरिवार्थंस्मृतिरन्वगच्छत्కదా!
+
+"పదానిక్రతుతుల్యానిభగ్నేష్వప్యనివర్తినామ్"అనిభగ్నదేహిఅయికూడావెన్ను
+
+చూపనియోద్ధవేసినప్రతిఅడుగూఒక'క్రతువు'తోసమానమనియాజ్ఞవల్క్యస్మృతి
+
+చెప్పింది.
+
+కలౌపారాశరస్మృతిఃకదా,పరాశరుడు'నిర్జిత్యపరసైన్యానిక్షితింధర్మేణపాలయేత్'అన్నాడు;క్షాత్రధర్మరహితుణ్ణిअपशवोअन्येगोअश्वेभ्यःఅనిలక్షణావృత్తితోమనువు
+
+నిరసించినాడు!
+
+అన్యత్...ధర్మమునుంచిఅనపేతమైనట్టి,న్యాయ్యమైనయుద్ధం'కాక'మఱిఒకటి.
+
+హి...ప్రసిద్ధత్వసూచకము,ఇతిభావః....mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अपि च स्वधर्मं स्वस्य क्षत्रियस्य धर्मं तत्स्वरूपमवेक्ष्यालोच्यापि विकंपितुं युद्धात्पलायितुं नार्हसि । हि यस्मात् धर्मात् क्षत्रियस्य स्ववर्णयुद्धे चाप्यपलायनम् इति क्षत्रियधर्मः प्रसिद्धः । अतः धर्मप्राप्तात् युद्धादन्यत् श्रेयः पुण्यं क्षत्रियस्य न विद्यते । अतो युद्धाच्चलितुं नार्हसि त्वम् । प्रत्युत युद्धाकरणे स्वधर्मभ्रष्टत्वात् महत्पापमपि संभवेदि-
+
+यदि संगृह्येत तदा मानवजन्मापि न पुनर्लभ्येत अपि तु कस्यचित् चतुष्पात्प्राणिनो जन्म संभवेत् । अस्यां स्थितौ लोककल्याणस्य उत पुनरत्वयैवास्मिन्रणरङ्गे किन्तु सर्वैरपि मानवैः कार्यक्षेत्रभूतेऽस्मिन् जगति स्वीयं कर्मावश्यङ्करणीयमेव । न तत्र पुण्यपापविचारस्याववकातथा तदीया अपि मनुष्याः उभयमपि समानमिति भावयन्तः स्वकर्तव्यं यदि कुर्युस्तदा तदनुग्रहं लभेरन् । एवं च वर्धिष्णुभिस्सर्वैरपि कर्तव्यदृष्टिः सर्वथा आदरणीया । अनयापि दिशात्वयावश्यं युद्धमाचारणीयमेवेति भगवानर्जुनायोपदिशति ॥ ३१ ॥
+
+प्रत्युत सन्तोष्टव्ये विषये त्वं शोचसीतिविचित्रमेतदित्याह -
+</details>
 
 </details>
 
@@ -704,8 +874,7 @@ Even having regard to thine own duty thou shouldst not tremble, for a Kshatriya 
 
 <details><summary>शङ्करनारायणः</summary>
 
-2.31. Further, considering your own duty, you should not waver. Indeed,
-for a Ksatriya there exists no duty superior to fighting a righteous war.
+2.31. Further, considering your own duty, you should not waver. Indeed, for a Ksatriya there exists no duty superior to fighting a righteous war.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -715,20 +884,45 @@ for a Ksatriya there exists no duty superior to fighting a righteous war.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.31 स्वधर्मम् own duty; अपि also; च and; अवेक्ष्य looking at; न not;
-विकम्पितुम् to waver; अर्हसि (thou) oughtest; धर्म्यात् than righteous;
-हि indeed; युद्धात् than war; श्रेयः higher; अन्यत् other; क्षत्रियस्य
-of a Kshatriya; न not; विद्यते is.Commentary Lord Krishna now gives to Arjuna wordly reasons for fighting. Up to this time; He talked to Arjuna on the immortality of the Self and gave him philosophical reasons. Now He says to Arjuna; O Arjuna Fighting is a Kshatriyas own duty. You ought not to swerve from that duty. To a Kshatriyta (one born in the warrior or ruling class) nothing is more welcome than a righteous war. A warrior should fight.
+2.31 स्वधर्मम् own duty; अपि also; च and; अवेक्ष्य looking at; न not; विकम्पितुम् to waver; अर्हसि (thou) oughtest; धर्म्यात् than righteous; हि indeed; युद्धात् than war; श्रेयः higher; अन्यत् other; क्षत्रियस्य of a Kshatriya; न not; विद्यते is.Commentary Lord Krishna now gives to Arjuna wordly reasons for fighting. Up to this time; He talked to Arjuna on the immortality of the Self and gave him philosophical reasons. Now He says to Arjuna; O Arjuna Fighting is a Kshatriyas own duty. You ought not to swerve from that duty. To a Kshatriyta (one born in the warrior or ruling class) nothing is more welcome than a righteous war. A warrior should fight.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 And considering your duty also you ought not to falter, because there is no greater good-fortune for a Kshatriya than a righteous battle.
+
+And what Arjuna said, viz., "My body quivers and there is horripilation" (I. 29), that, too, is unbecoming. This is being stated: And considering etc. Just because there is no death for the self, you should not falter even at slaying these; and considering your duty also you ought not to falter—this is the connection. And what was said in, "I see no good trom killing kinsmen in battle" (I. 31), is being answered: Because etc. Than a righteous battle, than a battle that is not divorced from righteousness, i.e., a lawful battle.
 </details>
 
 <details><summary>Telang</summary>
 
 Having regard to your own duty also, you ought not to falter, for there is nothing better for a Kshatriya than a righteous battle.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Casting thy eyes on the (prescribed) duties of thy order, it behoveth thee not to waver, for there is nothing else that is better for a Kshatriya than a battle fought fairly.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Looking at thine own Dharma, also, thou oughtest not to waver, for there is nothing higher for a Kshatriya than a righteous war.
+
+> *Note:* That is to say, it is the duty of a Kshatriya to fight in the interest of his country, people and religion.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Further, looking to thine own duty[^23]thoushouldst not tremble; for there is nothing morewelcome to a Kshattriya[^35]than righteous war.(31)
+
+[^35]: "A person of the second, the warrior, caste."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Further, looking to thine own duty, thou shouldst not tremble; for there is nothing more welcome to a Kṣhattriya than righteous war. (31)
+
+**स्वधर्मम् = स्वस्य धर्मं**of own, duty; **अपि** also; **च** and; **अवेक्ष्य** having seen; **न** not ; **विकंपितुम्** to tremble; **अर्हसि**(thou) oughtest; **धर्म्यात्** (than) righteous; **हि** indeed; **युद्धात्** than war; **श्रेयः** better; **अन्यत्** other; **क्षत्रियस्य** of the Kṣhattriya; **न** not; **विद्यते** is.
 </details>
 </details>
 
@@ -739,38 +933,35 @@ Having regard to your own duty also, you ought not to falter, for there is nothi
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।2.31।। अपने स्वधर्म (क्षात्रधर्म) को देखकर भी तुम्हें विकम्पित अर्थात्
-कर्तव्य-कर्मसे विचलित नहीं होना चाहिये; क्योंकि धर्ममय युद्धसे बढ़कर
-क्षत्रियके लिये दूसरा कोई कल्याणकारक कर्म नहीं है।
+॥2.31॥ अपने स्वधर्म (क्षात्रधर्म) को देखकर भी तुम्हें विकम्पित अर्थात् कर्तव्य-कर्मसे विचलित नहीं होना चाहिये; क्योंकि धर्ममय युद्धसे बढ़कर क्षत्रियके लिये दूसरा कोई कल्याणकारक कर्म नहीं है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।2.31।।***व्याख्या --***\[पहले दो श्लोकोंमें युद्धसे होनेवाले लाभका
+॥2.31॥***व्याख्या --***\[पहले दो श्लोकोंमें युद्धसे होनेवाले लाभका
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।2.31।। क्षत्रिय का कार्य समाज का राष्ट्र का नेतृत्व करना है और
-क्षत्रिय होने के नाते अर्जुन का कर्तव्य हो जाता है कि समाज पर आये अधर्म
-के संकट से उसकी रक्षा करे। उसका कर्तव्य है कि समाज के आह्वान पर युद्ध
-भूमि में विचलित न होकर शत्रुओं से युद्ध करके राष्ट्र की संस्कृति का
-रक्षण करे।  
-क्षत्रियों के लिए इससे बढ़कर कोई और श्रेयष्कर कार्य नहीं हो सकता कि उनको
-धर्मयुक्त युद्ध में अपना शौर्य दिखाने का स्वर्ण अवसर मिले। यहाँ
-अधर्मियों ने ही पहले आक्रमण किया है। अत अर्जुन का युद्ध से विरत होना
-उचित नहीं। महाभारत के उद्योग पर्व में स्पष्ट कहा है निरपराध व्यक्ति की
-हत्या का पाप उतना ही बड़ा है जितना कि नाश करने योग्य व्यक्ति का नाश न
-करने का है।  
+॥2.31॥ क्षत्रिय का कार्य समाज का राष्ट्र का नेतृत्व करना है और क्षत्रिय होने के नाते अर्जुन का कर्तव्य हो जाता है कि समाज पर आये अधर्म के संकट से उसकी रक्षा करे। उसका कर्तव्य है कि समाज के आह्वान पर युद्ध भूमि में विचलित न होकर शत्रुओं से युद्ध करके राष्ट्र की संस्कृति का रक्षण करे।  
+क्षत्रियों के लिए इससे बढ़कर कोई और श्रेयष्कर कार्य नहीं हो सकता कि उनको धर्मयुक्त युद्ध में अपना शौर्य दिखाने का स्वर्ण अवसर मिले। यहाँ अधर्मियों ने ही पहले आक्रमण किया है। अत अर्जुन का युद्ध से विरत होना उचित नहीं। महाभारत के उद्योग पर्व में स्पष्ट कहा है निरपराध व्यक्ति की हत्या का पाप उतना ही बड़ा है जितना कि नाश करने योग्य व्यक्ति का नाश न करने का है।  
   
 युद्ध का औचित्य सिद्ध करते हुए भगवान् अन्य कारण बताते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।2.31।। और स्वधर्म को भी देखकर तुमको विचलित होना उचित नहीं है, क्योंकि
-धर्मयुक्त युद्ध से बढ़कर दूसरा कोई कल्याणकारक कर्त्तव्य क्षत्रिय के लिये
-नहीं है।।
+॥2.31॥ और स्वधर्म को भी देखकर तुमको विचलित होना उचित नहीं है, क्योंकि धर्मयुक्त युद्ध से बढ़कर दूसरा कोई कल्याणकारक कर्त्तव्य क्षत्रिय के लिये नहीं है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+तथा अपने धर्मको देखकर भी तू भय करनेयोग्य नहीं है यानी तुझे भय नहीं करना चाहिये; क्योंकि क्षत्रियके लिये धर्मयुक्त युद्धसे बढ़कर दूसरा कोई कल्याणकारी कर्तव्य नहीं है॥३१॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥2.31॥ अपने खुद के धर्म से तुम्हें हिलना नहीं चाहिये क्योंकि न्याय के लिये किये गये युद्ध से बढकर ऐक क्षत्रीय के लिये कुछ नहीं है ॥
 </details>
 </details>
 

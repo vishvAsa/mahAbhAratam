@@ -16,10 +16,15 @@ title = "24 य एवम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/24_ya_evam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 य एवं वेत्ति पुरुषं प्रकृतिं च गुणैःसह।  
 सर्वथा वर्तमानोऽपि न स भूयोऽभिजायते॥13.24॥
+</details>
+
+<details><summary>कुम्भकोण-पाठ-टिप्पनी</summary>
+
+6-37-24 य एनं वेत्ति इति माध्वपाठः ॥
 </details>
 </details>
 
@@ -33,6 +38,7 @@ title = "24 य एवम्"
 ॥13.23॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.24॥ अथ विवेकानुसन्धान-प्रकारं वक्तुं तत्रात्यादराय तत्-फलं प्रथमं प्रदर्श्यते -- **य एनम्** इति श्लोकेन।
@@ -42,6 +48,7 @@ title = "24 य एवम्"
 **एनम्** उक्त-स्वभावं **पुरुषम्**, उक्त-स्वभावां **च प्रकृतिं** वक्ष्यमाण-स्वभाव-युक्तैः सत्त्वादिभिर् **गुणैः सह यो वेत्ति** यथावद् विवेकेन जानाति,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He who 'understands', namely, knows truly with discrimination, the self to be thus, and also the Prakrti as having the aforesaid nature along with Sattva and other Gunas, whose nature will be later examined,
@@ -61,6 +68,7 @@ He who 'understands', namely, knows truly with discrimination, the self to be th
 **स सर्वथा** देव-मनुष्यादि-देहेष्व् अतिमात्र-क्लिष्ट-प्रकारेण **वर्तमानो ऽपि न भूयो ऽभिजायते** -- न भूयः प्रकृत्या संसर्गम् अर्हति;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 is never born again, i.e., is never rorn conjointly with Prakrti again in 'whatever state he may be placed,' i.e., in whatever painful condition he may be placed in the bodies of divinities, men etc.
@@ -81,6 +89,7 @@ is never born again, i.e., is never rorn conjointly with Prakrti again in 'whate
 अपरिच्छिन्न-ज्ञान-लक्षणम् अपहत-पाप्मानम् आत्मानं तद्-देहावसान-समये प्राप्नोतीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The meaning is that at the time when the body ceases to exist, the self will attain the purified state characterised by boundless knowledge devoid of evil.
@@ -97,7 +106,38 @@ The meaning is that at the time when the body ceases to exist, the self will att
 
 <details><summary>Govindacharya</summary>
 
-'By Dhyāna-yoga some do mentally perceive the soul in the body; by Sāṅkhya-yoga, others; and by Karma-yoga, others again.'footnote{All the Three Paths are here summarized. As to what Saṅkhya and Yoga mean, read, II-39; III-2; V-4-5 and XVIII-13 (Bh: Gī).}
+'In this body, this soul excellent, is spectator and permitter, supporter and enjoyer, the great lord, and is also called paramātma.'
+
+'The purusha dwelling in this body (=soul) is spectator or he who directs by means of the will, the several operations attaching to the body; and permits them; also is he the prop of the body, also the enjoyer of pains and pleasures, born of bodily activities. Thus by virtue of ruling, supporting, and enjoying the body, the purusha is the great lord[^gov_13_23_1] (maheṣvara) of the body, and the senses and the mind therein. That he is such a lord (īṣvara), is further declared thus :
+
+[^gov_13_23_1]: Cp: Bh: Gī: III-27; Tat: Tra: Chit 34: 'Guṇa-samsarga kṛitam;' Yoga Sū: II-17: 'Drashtṛi &c;' Vish: Pur: I-2-1 and VI-7-22. and Bhāg: VI-17-29. 'Dehimām &c.'
+
+'When the lord (īṣvara) goes into the body, and when he goes out of it, he seizes these and goes, like wind (seizing) the scents from their seats.' (Gī: XV-8).
+
+To the body, the senses and the mind, he is also said to be paramātma=supreme spirit,—within the limits of the body. The term 'ātma' is often applied to signify 'body', and 'mind,' as for example in :
+
+'By meditation do some perceive soul in ātma (body, by ātma(mind).' (Gī XIII-24). (Therefore param-ātmā would mean the soul that transcends both the body and the mind).
+
+The conjunctive particle 'api'=also, appears to refer to the epithet 'great lord,' meaning that so far as this body is concerned, the soul may be called the great lord, the paramātma and so on.
+
+Paraḥ purushaḥ=excellent soul: so called from the natural potentialities of infinite consciousness and power pertaining to this purusha (soul) as detailed in Stanza :—
+
+'Beginningless, having Me as Goal'; et seq (Gī: XIII-12)
+
+Thus=in the manner described,—whoso intelligently understands the nature of purusha (soul) and prakṛiti (matter) ; and also the guṇas=the humours or qualities of matter as will be described further on (vide the Succeeding Lecture XIV).
+
+Whatever condition=(material conditions) such as being deva, man etc., in bodies, though (much against the will (of the indwelling soul).
+
+Never born again=will never get into the company of matter ; meaning that at the time when the body ceases to exist, soul is realized, in its characteristic state of boundless consciousness and sinlessness.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person who can realize the Self and the PrakRuthi along with the GuNa-s (the Sathva, Rajas and Thamo GuNa-s, as explained earlier) will not be taking birth again, whatever be the state a person is (in the body of a god or human or animal or tree) .
+
+(For the Self, there is Neither birth Nor death. In this case, the Soul taking birth means, the Soul accepting a body to experience the Karma-Phalam. An enlightened Soul, even though going through the Karma-Phalam now, in this body, be it that of a god or a human, will Not get another birth due to enlightenment that Self is not the body. While in the bodies of animals and plants, the Soul cannot get that kind of enlightenment and so cannot attain Salvation while in the body of an animal or a plant).
+
+The Pancha-Bhuutha-s in PrakRuthi are: PRuthivi (earth), Aapa: (water), Theja: (fire), Vaayu: (air) and AakaaSa (ether) and their corresponding 5 Thanmaathra-s are: GanDha (smell), Rasa (taste), Ruupa (form), SparSa (touch), Sabdha (sound) and these Thanmaathra-s are experienced by the 5 Jnaana-indhriya-s - sense-organs: GhraaNa (nose), Jihva (tongue), Chakshu: (eyes), Thvak (skin) and Srothra (ears).
 </details>
 </details>
 
@@ -110,340 +150,454 @@ The meaning is that at the time when the body ceases to exist, the self will att
 
 ॥13.24॥ --,**यः एवं** यथोक्त-प्रकारेण **वेत्ति पुरुषं** साक्षात् अहम् इति **प्रकृतिं च** यथोक्ताम् अविद्यालक्षणां **गुणैः** स्व-विकारैः **सह** निवर्तिताम् अभावम् आपादितां विद्यया; **  
 सर्वथा** सर्व-प्रकारेण **वर्तमानो ऽपि सः भूयः** पुनः पतिते अस्मिन् विद्वच् छरीरे देहान्तराय **न अभिजायते** न उत्पद्यते;  
-देहान्तरं न गृह्णाति इत्य् अर्थः।  
-अपि शब्दात् किमु वक्तव्यं स्व-वृत्तस्थो न जायते इति अभिप्रायः॥  
-  
-ननु; यद्यपि ज्ञानोत्पत्त्य्-अनन्तरं पुनर् जन्माभाव उक्तः;  
-तथापि प्राक् ज्ञानोत्पत्तेः कृतानां कर्मणाम् उत्तर-काल-भाविनां च; यानि च अतिक्रान्तानेक-जन्म-कृतानि तेषां च; फलम् अदत्त्वा नाशो न युक्त  
-इति; स्युः त्रीणि जन्मानि; कृत-विप्रणाशो हि न युक्त इति; यथा फले प्रवृत्तानाम् आरब्ध-जन्मनां कर्मणाम्।  
-न च कर्मणां विशेषः अवगम्यते।  
-तस्मात् त्रि-प्रकाराण्य् अपि कर्माणि त्रीणि जन्मानि आरभेरन् संहतानि वा सर्वाणि एकं जन्म आरभेरन्।  
-अन्यथा कृत-विनाशे सति सर्वत्र अनाश्वास-प्रसङ्गः; शास्त्रानर्थक्यं च स्यात्।  
-इत्य् अतः इदम् अयुक्तम् उक्तम् न स भूयो ऽभिजायते इति।  
-न क्षीयन्ते चास्य कर्माणि (मु0 उ₀ 2।2।8) ब्रह्म वेद ब्रह्मैव भवति (मु0 उ₀ 3।2।9) तस्य तावद् एव चिरम् (छा0 उ₀ 6।14।2) इषीकातूलवत् सर्वाणि कर्माणि प्रदूयन्ते (छा0 उ₀ 5।24।3) इत्यादि-श्रुति-शतेभ्यः उक्तो विदुषः सर्व-कर्मदाहः।  
-इहापि च उक्तः यथैधांसि इत्य्-आदिना सर्व-कर्मदाहः; वक्ष्यति च।  
-उपपत्तेश् च -- अविद्या-कामक्लेश-बीज-निमित्तानि हि कर्माणि जन्मान्तराङ्कुरम् आरभन्ते इहापि च साहंकाराभिसंधीनि कर्माणि फलारम्भकाणि; न इतराणि इति तत्र तत्र भगवता उक्तम्।  
-बीजान्य् अग्न्य्-उपदग्धानि न रोहन्ति यथा पुनः।  
-ज्ञानदग्धैस्तथा क्लेशैर् नात्मा संपद्यते पुनः इति च।  
-अस्तु तावत् ज्ञानोत्पत्त्य्-उत्तर-काल-कृतानां कर्मणां ज्ञानेन दाहः ज्ञान-सह-भावित्वात्।  
-न तु इह जन्मनि ज्ञानोत्पत्तेः प्राक् कृतानां कर्मणां अतीत-जन्म-कृतानां च दाहः युक्तः।  
-न सर्व-कर्माणि इति विशेषणात्।  
-ज्ञानोत्तर-काल-भाविनाम् एव सर्व-कर्मणाम् इति चेत्; न संकोचे कारणानुपपत्तेः।  
-यत् तु उक्तम् यथा वर्तमान-जन्मारम्भकाणि कर्माणि न क्षीयन्ते फल-दानाय प्रवृत्तान्येव सत्य् अपि ज्ञाने; तथा अनारब्ध-फलानाम् अपि कर्मणां क्षयो न युक्तः इति; तत् असत्।  
-कथम् तेषां मुक्तेषुवत् प्रवृत्त-फलत्वात्।  
-यथा पूर्वं लक्ष्य-वेधाय मुक्तः इषुः धनुषः  
-लक्ष्य-वेधोत्तर-कालम् अपि आरब्ध-वेग-क्षयात् पतनेनैव निवर्तते;  
-एवं शरीरारम्भकं कर्म शरीर-स्थिति-प्रयोजने निवृत्ते ऽपि; आ संस्कार-वेग-क्षयात् पूर्ववत् वर्तते एव।  
-यथा स एव इषुः प्रवृत्ति-निमित्ताना-रब्ध-वेगस् तु अमुक्तो धनुषि  
-प्रयुक्तो ऽपि उपसंह्रियते; तथा अनारब्ध-फलानि कर्माणि स्वाश्रय-स्थान्येव ज्ञानेन निर्बीजीक्रियन्ते  
-इति; पतिते अस्मिन् विद्वच्छरीरे न स भूयो ऽभिजायते  
-इति युक्तम् एव उक्तम् इति सिद्धम्॥  
-अत्र आत्म-दर्शने उपाय-विकल्पाः इमे ध्यानादयः उच्यन्ते --,
-</details>
+देहान्तरं न गृह्णाति इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.24॥ --,**यः एवं** यथोक्तप्रकारेण **वेत्ति पुरुषं** साक्षात् अहमिति **प्रकृतिं च** यथोक्ताम् अविद्यालक्षणां **गुणैः** स्वविकारैः **सह** निवर्तिताम् अभावम् आपादितां विद्यया; **सर्वथा** सर्वप्रकारेण **वर्तमानोऽपि सः भूयः** पुनः पतिते अस्मिन् विद्वच्छरीरे देहान्तराय **न अभिजायते** न उत्पद्यते; देहान्तरं न गृह्णाति इत्यर्थः। अपिशब्दात् किमु वक्तव्यं स्ववृत्तस्थो न जायते इति अभिप्रायः॥  
-  
-ननु; यद्यपि ज्ञानोत्पत्त्यनन्तरं पुनर्जन्माभाव उक्तः; तथापि प्राक् ज्ञानोत्पत्तेः कृतानां कर्मणाम् उत्तरकालभाविनां च; यानि च अतिक्रान्तानेकजन्मकृतानि तेषां च; फलमदत्त्वा नाशो न युक्त इति; स्युः त्रीणि जन्मानि; कृतविप्रणाशो हि न युक्त इति; यथा फले प्रवृत्तानाम् आरब्धजन्मनां कर्मणाम्। न च कर्मणां विशेषः अवगम्यते। तस्मात् त्रिप्रकाराण्यपि कर्माणि त्रीणि जन्मानि आरभेरन् संहतानि वा सर्वाणि एकं जन्म आरभेरन्। अन्यथा कृतविनाशे सति सर्वत्र अनाश्वासप्रसङ्गः; शास्त्रानर्थक्यं च स्यात्। इत्यतः इदमयुक्तमुक्तम् न स भूयोऽभिजायते इति। न क्षीयन्ते चास्य कर्माणि (मु0 उ₀ 2।2।8) ब्रह्म वेद ब्रह्मैव भवति (मु0 उ₀ 3।2।9) तस्य तावदेव चिरम् (छा0 उ₀ 6।14।2) इषीकातूलवत् सर्वाणि कर्माणि प्रदूयन्ते (छा0 उ₀ 5।24।3) इत्यादिश्रुतिशतेभ्यः उक्तो विदुषः सर्वकर्मदाहः। इहापि च उक्तः यथैधांसि इत्यादिना सर्वकर्मदाहः; वक्ष्यति च। उपपत्तेश्च -- अविद्याकामक्लेशबीजनिमित्तानि हि कर्माणि जन्मान्तराङ्कुरम् आरभन्ते इहापि च साहंकाराभिसंधीनि कर्माणि फलारम्भकाणि; न इतराणि इति तत्र तत्र भगवता उक्तम्। बीजान्यग्न्युपदग्धानि न रोहन्ति यथा पुनः। ज्ञानदग्धैस्तथा क्लेशैर्नात्मा संपद्यते पुनः इति च। अस्तु तावत् ज्ञानोत्पत्त्युत्तरकालकृतानां कर्मणां ज्ञानेन दाहः ज्ञानसहभावित्वात्। न तु इह जन्मनि ज्ञानोत्पत्तेः प्राक् कृतानां कर्मणां अतीतजन्मकृतानां च दाहः युक्तः। न सर्वकर्माणि इति विशेषणात्। ज्ञानोत्तरकालभाविनामेव सर्वकर्मणाम् इति चेत्; न संकोचे कारणानुपपत्तेः। यत्तु उक्तम् यथा वर्तमानजन्मारम्भकाणि कर्माणि न क्षीयन्ते फलदानाय प्रवृत्तान्येव सत्यपि ज्ञाने; तथा अनारब्धफलानामपि कर्मणां क्षयो न युक्तः इति; तत् असत्। कथम् तेषां मुक्तेषुवत् प्रवृत्तफलत्वात्। यथा पूर्वं लक्ष्यवेधाय मुक्तः इषुः धनुषः लक्ष्यवेधोत्तरकालमपि आरब्धवेगक्षयात् पतनेनैव निवर्तते; एवं शरीरारम्भकं कर्म शरीरस्थितिप्रयोजने निवृत्तेऽपि; आ संस्कारवेगक्षयात् पूर्ववत् वर्तते एव। यथा स एव इषुः प्रवृत्तिनिमित्तानारब्धवेगस्तु अमुक्तो धनुषि प्रयुक्तोऽपि उपसंह्रियते; तथा अनारब्धफलानि कर्माणि स्वाश्रयस्थान्येव ज्ञानेन निर्बीजीक्रियन्ते इति; पतिते अस्मिन् विद्वच्छरीरे न स भूयोऽभिजायते इति युक्तमेव उक्तमिति सिद्धम्॥ अत्र आत्मदर्शने उपायविकल्पाः इमे ध्यानादयः उच्यन्ते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.24 Sah yah, he who; vetti, knows, in the manner described; the
-purusam, Person, that Self possessed of the characteristics stated
-above, as 'I myself (am That)'; and knows prakrtim, Nature as described
-above, which is characterized as ignorance; to have been eradicated by
-Knowledge, saha, along with; gunaih, the alities which are its
-modifications; na abhijayate, will not be born; bhuyah, again-after the
-fall of this body of the man of realization, he does not become born
-again for (taking) another body, i.e. he does not take up another body;
-sarvatha api, in whatever way; vartamanah, he may live. From the word
-api it is understood that, it goes without saying that one who is firm
-in his own duty is not rorn. Objection: Though it has been said that
-there is absence of rirth after the dawn of Knowledge, still is not
-illogical that actions done (in the present life) before the rise of
-Knowledge and those done subseently, as also those done in the many past
-lives, should be destroyed without yielding their results; Hence there
-should be three births! For destruction of acired merit is not logical,
-to the same extent as actions that have produced the present birth and
-are yielding their proper results (cannot be destroyed). Besides, it is
-not understood that actions have distinctions \[Since all actions arise
-from ignorance, they are on the same level so far so they are opposed to
-Knowledge; i.e., there can be no such distinction among actions as
-'those which have started yielding results' and 'those that have
-not'.\]. Therefore, the actions of the three kinds, without exception,
-will produce three births or they all collectively will produce one
-birth. Otherwise, if the acired merits become destroyed, it will lead to
-loss of faith everywhere as well as to the purposelessness of
-scriptures. Therefore it has been illogical to say, 'he will not be born
-again.' Reply: No, for the burning away of all the actions of the man of
-knowledge has been stated in hundreds of Upanisadic texts such as: 'And
-all one's actions become dissipated' (Mu. 2.2.8); 'Anyone who knows
-(that supreme) Brahman, becomes Brahman' (op. cit. 3.2.9); 'For him the
-delay is for so long only (as he does not become freed)' (Ch. 6.14.2);
-'As the fibres at the tip of a blade of reed (become completely
-burnt৷৷.,' so) all actions 'get completely burnt' (op. cit. 5.24.3).
-Here too the burning of all actions has been stated in, 'as a blazing
-fire reduces pieces of wood to ashes,৷৷.'etc. (4.37), and He will also
-say so (later) \[See 18.66: 'I shall free you from all sins,'
-etc.-Tr.\]. This accords with reason also. Verily, actions, which arise
-from the seed of evils \[Klesas, evils-see note under 8.19-Tr.\] like
-ignorance and desires, germinate the sprout of rirth. Here also it has
-been said by the Lord in various places that actions which are
-associated with egoism and desire for results bear fruits, not the
-others. And there is also the verse: 'As seeds burnt by fire do not
-germinate, so also the Self does not acire another body due to evils
-that have been burnt by Knowledge (cf. Mbh. Va. 199. 107). Objection: It
-may be granted for the present that actions performed after the rise of
-Knowledge are burnt by Knowledge, since they coexist with Knowledge. But
-the burning away of actions done in this life prior to the rise of
-Knowledge and those done in the many past lives is not reasonable.
-Reply: No, because of the alification, 'all actions' (4.37). Objection:
-May it not be that 'all actions' means those that are undertaken after
-Illumination; Reply: No, for there is no reason for the restriction (of
-the meaning). On the other hand, as for the statement, 'just as actions
-that have produced the present birth and are already active in producing
-their results do not get dissipated even after Illumination, similarly
-it is not reasonable that actions which have not commenced producing
-their results should get dissipated,'-that is wrong. Objection: Why;
-Reply: Since they have already begun producing results, like an arrow
-that has been shot: As an arrow, freed earlier from a bow for hitting a
-target, even after piercing through the target comes to a stop only
-after falling down as a result of the dissipation of its initial
-momentum, similarly, actions that produced the (present) body verily
-continue, even after fulfilling the purpose of maintaining the body, to
-exist as before until the dissipation of their inherent tendencies. But,
-as that very arrow, when it has not acired the momentum, needed for
-action, when it has not been shot even though fixed on the bow, can be
-withdrawn, similarly, actions which have not begun yielding their
-results may be rendered unproductive by Knowledge, even while existing
-in their receptacle. \[The internal organ bearing the reflection of
-Consciousness.\] Hence, it is established that , it has been reasonable
-to state that on the fall of the present body of an enlightened person,
-'He is not born again.' Here are being presented these meditation etc.
-which are the alternative means for the realization of the Self:
+13.24 Sah yah, he who; vetti, knows, in the manner described; the purusam, Person, that Self possessed of the characteristics stated above, as 'I myself (am That)'; and knows prakrtim, Nature as described above, which is characterized as ignorance; to have been eradicated by Knowledge, saha, along with; gunaih, the alities which are its modifications; na abhijayate, will not be born; bhuyah, again-after the fall of this body of the man of realization, he does not become born again for (taking) another body, i.e. he does not take up another body; sarvatha api, in whatever way; vartamanah, he may live.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.24॥ इस प्रकार उस उपर्युक्त लक्षणोंसे युक्त आत्माको --, उस पुरुषको
-जो मनुष्य उपर्युक्त प्रकारसे अर्थात् साक्षात् आत्मभावसे कि यही मैं हूँ
-इस प्रकार जानता है और उपर्युक्त अविद्यारूप प्रकृतिको भी; अपने विकाररूप
-गुणोंके सहित; विद्याद्वारा निवृत्त की हुई -- अभावको प्राप्त की हुई जानता
-है। वह सब प्रकारसे बर्तता हुआ भी; इस विद्वत्शरीरके नाश होनेपर फिर दूसरे
-शरीरमें जन्म नहीं लेता अर्थात् दूसरे शरीरको ग्रहण नहीं करता। अपि शब्दसे
-यह अभिप्राय है कि अपने वर्णाश्रमधर्मके अनुकूल बर्तनेवाला पुनः उत्पन्न
-नहीं होता; इसमें तो कहना ही क्या है पू₀ -- यद्यपि ज्ञान उत्पन्न होनेके
-पश्चात् पुनर्जन्मका अभाव बतलाया गया है; तथापि ज्ञान उत्पन्न होनेसे पहले
-किये हुए; ज्ञानोत्पत्तिके पश्चात् किये जानेवाले और अनेक भूतपूर्व
-जन्मोंमें किये हुए जो कर्म हैं; फल प्रदान किये बिना उनका नाश मानना
-युक्तियुक्त नहीं है; अतः ( ज्ञान प्राप्त होनेके बाद भी ) तीन जन्म और
-होने चाहिये। अभिप्राय यह है कि सभी कर्म समान हैं; उनमें कोई भेद प्रतीत
-नहीं होता; अतः फल देनेके लिये प्रवृत्त हुए जन्मारम्भ करनेवाले प्रारब्ध
-कर्मोंके समान ही किये हुए अन्य कर्मोंका भी ( बिना फल दिये ) नाश ( मानना
-) उचित नहीं; सुतरां तीनों प्रकारके कर्म तीन जन्मोंका आरम्भ करेंगे अथवा
-सब मिलकर एक जन्मका ही आरम्भ करेंगे ( ऐसा मानना चाहिये )। नहीं तो किये
-हुए कर्मोंका ( बिना फल दिये ) नाश माननेसे; सर्वत्र अविश्वासका प्रसंग आ
-जायगा और शास्त्रकी व्यर्थता सिद्ध हो जायगी। अतः यह कहना कि वह फिर जन्म
-नहीं लेता ठीक नहीं है। उ₀ -- यह बात नहीं क्योंकि इसके समस्त कर्म क्षय हो
-जाते हैं ब्रह्मको जाननेवाला ब्रह्म ही हो जाता है उसके ( मोक्षमें )
-तभीतककी देर है अग्निमें तृणके अग्रभागकी भाँति उसके समस्त कर्म भस्म हो
-जाते हैं इत्यादि सैकड़ों श्रुतियोंद्वारा विद्वान्के सब कर्मोंका दाह होना
-कहा गया है। यहाँ गीताशास्त्रमें भी यथैधांसि इत्यादि श्लोकमें समस्त
-कर्मोंका दाह कहा गया है और आगे भी कहेंगे। युक्तिसे भी यही बात सिद्ध होती
-है क्योंकि अविद्या; कामना आदि क्लेशरूप बीजोंसे युक्त हुए ही कारणरूप कर्म
-अन्य जन्मरूप अंकुरका आरम्भ किया करते हैं। यहाँ गीताशास्त्रमें भी
-भगवान्ने जगहजगह कहा है कि अहंकार और फलाकाङ्क्षायुक्त कर्म ही फलका आरम्भ
-करनेवाले होते हैं; अन्य नहीं। तथा जैसे अग्निमें दग्ध हुए बीज फिर नहीं
-उगते; वैसे ही ज्ञानसे दग्ध हुए क्लेशोंद्वारा आत्मा पुनः शरीर,ग्रहण नहीं
-करता ऐसा भी ( शास्त्रोंका वचन है )। पू₀ -- ज्ञान होनेके पश्चात् किये हुए
-कर्मोंका ज्ञानद्वारा दाह हो सकता है क्योंकि वे ज्ञानके साथ होते हैं।
-परंतु इस जन्ममें ज्ञान उत्पन्न होनेसे पहले किये हुए और भूतपूर्व अनेक
-जन्मोंमें किये हुए कर्मोंका; ज्ञानद्वारा नाश मानना उचित नहीं। उ₀ -- यह
-कहना ठीक नहीं क्योंकि सारे कर्म ( दग्ध हो जाते हैं ) ऐसा विशेषण दिया गया
-है। पू₀ -- यदि ऐसा मानें कि ज्ञानके पश्चात् होनेवाले सब कर्मोंका ही (
-ज्ञानद्वारा दाह होता है तो ) उ₀ -- यह बात नहीं है। क्योंकि ( इस प्रकारके
-) संकोचका ( कोई ) कारण नहीं सिद्ध होता। तुमने जो कहा कि जैसे ज्ञान हो
-जानेपर भी; वर्तमान जन्मका आरम्भ करनेवाले; फल देनेके लिये प्रवृत्त हुए
-प्रारब्धकर्म नष्ट नहीं होते; वैसे ही जिनका फल आरम्भ नहीं हुआ है; उन
-कर्मोंका भी नाश ( मानना ) युक्तियुक्त नहीं है; सो ऐसा कहना भी ठीक नहीं।
-क्योंकि वे प्रारब्ध कर्म छोड़े हुए बाणकी भाँति फल देनेके लिये प्रवृत्त
-हो चुके हैं; इसलिये ( उनका फल अवश्य होता है; पर अन्यका नहीं )। जैसे पहले
-लक्ष्यका वेध करनेके लिये धनुषसे छोड़ा हुआ बाण; लक्ष्यवेध हो जानेके
-पश्चात् ही आरम्भ हुए वेगका नाश होनेपर गिरकर ही शान्त होता है; वैसे ही
-शरीरका आरम्भ करनेवाले प्रारब्ध कर्म भी; शरीरस्थितिरूप प्रयोजनके निवृत्त
-हो जानेपर भी; जबतक संस्कारोंका वेग क्षय नहीं हो जाता; तबतक पहलेकी भाँति
-बर्तते ही रहते हैं। वही बाण; जिसका प्रवृत्तिके लिये वेग आरम्भ नहीं हुआ
-है -- जो छोड़ा नहीं गया है; यदि धनुषपर चढ़ा भी लिया गया हो तो भी उसको
-रोका जा सकता है; वैसे ही जिन कर्मोंके फलका आरम्भ नहीं हुआ है; वे अपने
-आश्रयमें स्थित हुए ही ज्ञानद्वारा निर्बीज किये जा सकते हैं। अतः इस
-विद्वत्शरीरके गिरनेके पीछे वह फिर उत्पन्न नहीं होता यह कहना उचित ही है;
-यह बात सिद्ध हुई।
+॥13.24॥ इस प्रकार उस उपर्युक्त लक्षणोंसे युक्त आत्माको --, उस पुरुषको जो मनुष्य उपर्युक्त प्रकारसे अर्थात् साक्षात् आत्मभावसे कि यही मैं हूँ इस प्रकार जानता है और उपर्युक्त अविद्यारूप प्रकृतिको भी; अपने विकाररूप गुणोंके सहित; विद्याद्वारा निवृत्त की हुई -- अभावको प्राप्त की हुई जानता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.23॥ यथोक्त-प्रकारेण जीवेश्वरादि-सर्व-कल्पनाधिष्ठानत्वेनेत्य् अर्थः।
-साक्षाद् अपरोक्षत्वेनेति यावत्।  
-यथोक्तामनाद्य्-अनिर्वाच्यां
-सर्वानर्थोपाधिभूतामित्यर्थः।  
-विद्यया प्राग्-उक्तैकत्व-गोचरया
-प्रकृतिम् अविद्या-रूपां सकार्यामभावमापादितां यो वेत्तीति संबन्धः।
-सर्व-प्रकारेण विहितेन निषिद्धेन चेत्य्-अर्थः।  
-पुनर् नकारो ऽन्वयार्थः।
-निपात-सूचितं न्यायम् आह -- **अपीति।** न स भूयो ऽभिजायत इत्य्-उक्तम् आक्षिपति --
-**नन्व् इति।** ज्ञानोत्पत्त्य्-अनन्तरं
-जन्माभावस्योक्तत्वात् पुनर्देहारम्भम् उपेत्य  
-नाक्षेपः स्याद् इत्याशङ्क्याह --
-**यद्य् अपीति।** तथापि स्युस् त्रीणि जन्मानीति संबन्धः।  
-वर्तमान-देहे
-ज्ञानात् पूर्वोत्तर-कालानां कर्मणां फलम् अदत्त्वा
-नाशा-योगाज् जन्म-द्वयम् आवश्यकम् अतीतानेक-देहेष्व् अपि,कृत-कर्मणांनाभुक्तं क्षीयते
-कर्म इत्य् एव स्मृतेर् अदत्त्वा फल-मनाशाद् अस्ति तृतीयम् अपि जन्मेत्याह --
-**प्राग् इति।** फल-दानं विनापि कर्म-नाशे दोषम् आह -- **कृतेति।** न युक्त इति
-कृत्वा फलम् अदत्त्वा कर्म-नाशो नेति शेषः।  
-विमतानि कर्माणि फलम् अदत्त्वा न
-क्षीयन्ते वैदिक-कर्मत्वाद् आरब्धकर्मवदिति मत्वाह -- **यथेति।** नाशो न
-ज्ञानाद् इति शेषः।  
-नन्व् अनारब्ध-कर्मणां ज्ञानान्नाशो
-युक्तो ऽप्रवृत्त-फलवत्त्वाद् आरब्ध-कर्मणां तु प्रवृत्त-फलवत्त्वेन बलवत्त्वान्न
-ज्ञानात् तन्-निवृत्तिर् इत्य् आह -- **न चेति।** अज्ञानोत्थत्वेन
-ज्ञान-विरोधित्वाविशेषात् प्रवृत्ता प्रवृत्तफलत्वमनुपयुक्तम् इति भावः।  
-कर्मणां
-फलम् अदत्त्वा नाशाभावे फलितम् आह -- **तस्माद् इति।** ननु कर्मणां
-बहुत्वात् तत्-फलेषु जन्मसु कुतस् त्रित्वम् आरम्भ-कर्मणां त्रि-प्रकारत्वाद् इति
-चेन्नाना-रब्धत्वेनैक-प्रकारकत्व-संभवात्तत्राह -- **संहतानीति।** नास्ति
-ज्ञानस्यैकान्तिक-फलत्वम् इति शेषः।  
-उक्त-कर्मणां जन्मानारम्भकत्वे प्राग्-उक्तं
-दोषम् अनुभाष्यं तस्याति-प्रसञ्जकत्वम् आह -- **अन्यथेति।**
-सर्वत्रेत्यारब्ध-कर्मस्वपीति यावत्।  
-फल-जनकत्वानिश्चयो ऽनाश्वासः।  
-कर्मणां
-जन्मानारम्भकत्वे कर्म-काण्डानर्थक्यं दोषान्तरम् आह -- **शास्त्रेति।**
-अनारब्ध-कर्मणां सत्य् अपि ज्ञाने जन्मान्तरारम्भकत्व-ध्रौव्ये फलितम् आह --
-**इत्य् अत इति।** श्रुत्य्-अवष्टम्भेन परिहरति -- **नेत्यादिना।**
-ज्ञानाद् अनारब्ध-कर्मदाहे भगवतो ऽपि संमतिम् आह -- **इहापीति।**
-ज्ञानाधीन–सर्व-कर्मदाहे सर्व-धर्मान् परित्यज्येति वाक्य-शेषो ऽपि
-प्रमाणीभवतीत्याह -- **वक्ष्यति चेति।** ज्ञानाद् अनारब्धाशेष-कर्म-क्षये
-युक्तिर् अपि वक्तुं शक्येत्याह -- **उपपत्तेश् चेति।** तामेव विवृणोति --
-**अविद्येति।** अज्ञस्याविद्यास्मितारागद्वेषाभिनिवेशाख्य-क्लेशात्मकानि
-सर्वानर्थ-बीजानि तानि निमित्तीकृत्य  
-यानि धर्माधर्म-कर्माणि तानि
-जन्मान्तरारम्भकाणि यानि तु विदुषो विद्यादग्धक्लेश-बीजस्य
-प्रतिभास-मात्र-शरीराणि कर्माणि न तानि शरीरारम्भकाणि
-दग्धपटवदर्थ-क्रिया-सामर्थ्याभावादित्यर्थः।  
-प्रतीति-मात्र-देहानां
-कर्माभासानां न फलारम्भकतेत्यस्मिन्नर्थे भगवतो ऽपि संमतिम् आह --
-**इहापीति।** तत्त्व-ज्ञानाद् ऊर्ध्वं प्रातीतिक-क्लेशानां कर्म-द्वारा
-देहानारम्भकत्वे वाक्यान्तरम् अपि प्रमाणयति -- **बीजानीति।**
-ज्ञानानन्तर-भाविकर्मणां ज्ञानेन दाहम् अङ्गीकरोति -- **अस्त्व् इति।**
-विरोधिग्रस्तानामेवोत्पत्तिर् इति हेतुम् आह -- **ज्ञानेति।** अस्मिञ्जन्मनि
-जन्मान्तरे वा ज्ञानात् पूर्व-भाविकर्मणां न ततो दाहो विरोधिनं विना
-प्रवृत्तेर् इत्य् आह -- **नत्विति।** श्रुति-स्मृति-विरोधान् नैवम् इति परिहरति --
-**नेत्यादिना।** सर्व-शब्द-श्रुतेः।  
-संकोचं शङ्कते -- **ज्ञानेति।**
-प्रकरणादि-संकोचकाभावान्नैवमित्याह -- **नेति।**
-आक्षेप-दशायाम् उक्तम् अनुमानम् अनुवदति -- **यत्त्विति।** आभासत्वाद् इदम् असाधकम् इति
-दूषयति -- **तद् असद् इति।** व्याप्त्य्-आदि-सत्त्वे कथम् आभासत्वम् इति पृच्छति --
-**कथम् इति।** प्रवृत्त-फलत्वोपाधिना हेतोर् व्याप्ति-भङ्गाद् आभासत्वधीर् इत्य् आह --
-**तेषामिति।** तद् एव प्रपञ्चयति -- **यथेत्यादिना।** धनुषः
-सकाशादिषुर्मुक्तो बलवत् प्रतिबन्धकाभावे मध्ये न पतति तथा प्रबल-प्रतिबन्धकं
-विना प्रवृत्त-फलानां कर्मणां भोगाद् ऋते न क्षयो न च तत्त्व-ज्ञानं
-तादृक् प्रतिबन्धकमुत्पत्तावेव पूर्व-प्रवृत्तेन कर्मणा
-प्रतिबद्ध-शक्तित्वादित्यर्थः।  
-यत्र ज्ञानेनादाह्यत्व तत्र
-प्रवृत्तफलत्वमित्य् अन्वये ऽपि यत्राप्रवृत्त-फलत्वं तत्र ज्ञान-दाह्यत्वम् इति न
-व्यतिरेक-सिद्धिर् इत्याशङ्क्याह -- **स एवेति।** प्रवृत्तौ
-निमित्त-भूतो ऽनारब्धो वेगो ऽनेनेति विग्रहः।  
-स्वाश्रय-स्थानि
-साभासान्तःकरण-निष्ठानीति यावत्।  
-विमतानि तत्त्वधीनिमित्त-निवृत्तीनि
-तत्-कृत-कारण-निवृत्तित्वाद् रज्जुसर्पादिवदिति व्यतिरेक-सिद्धिर् इति भावः।
-विदुषो वर्तमान-देहपाते देह-हेत्व्-अभावात्  
-तत्व–धीरैकान्तिक-फलेत्युपसंहरति --
-**पतित इति।**
+॥13.23॥ यथोक्त-प्रकारेण जीवेश्वरादि-सर्व-कल्पनाधिष्ठानत्वेनेत्य् अर्थः। साक्षाद् अपरोक्षत्वेनेति यावत्। यथोक्तामनाद्य्-अनिर्वाच्यां सर्वानर्थोपाधिभूतामित्यर्थः। विद्यया प्राग्-उक्तैकत्व-गोचरया प्रकृतिम् अविद्या-रूपां सकार्यामभावमापादितां यो वेत्तीति संबन्धः। सर्व-प्रकारेण विहितेन निषिद्धेन चेत्य्-अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् ऒरुवऩ् मुऩ्बु कूऱप्पट्टवाऱु अन्द आत्मावै (पुरुषऩै)साक्षात् नाऩ् ऎऩ्ऱु अऱिगिऱाऩो, अव्वाऱे मुऩ्बु कूऱप्पट्ट अवित्या रूबमाऩ प्रक्रुदियुम्, तऩ्ऩुडैय विगाररूबमाऩ कुणङ्गळुडऩ् वित्यैयिऩाल् (ञाऩत्तिऩाल्) निवर्त्ति सॆय्दु अदै इल्लाददाग अऱिगिऱाऩो।
+
+ऎव्वाऱु इरुन्दालुम् अन्द ञाऩि(वित्वाऩ्) मऱुबडियुम् पिऱप्पदिल्लै। ञाऩियिऩुडैय सरीरम् वीऴ्न्दबिऩ् वेऱु तेहत्तै अडैवदिल्लै। वेऱु तेहत्तै ऎडुप्पदिल्लै।
+
+</details>
+
+</details>
+
+  
+अपि शब्दात् किमु वक्तव्यं स्व-वृत्तस्थो न जायते इति अभिप्रायः॥   
+  
+ननु; यद्यपि ज्ञानोत्पत्त्य्-अनन्तरं पुनर् जन्माभाव उक्तः;  
+तथापि प्राक् ज्ञानोत्पत्तेः कृतानां कर्मणाम् उत्तर-काल-भाविनां च; यानि च अतिक्रान्तानेक-जन्म-कृतानि तेषां च; फलम् अदत्त्वा नाशो न युक्त  
+इति; स्युः त्रीणि जन्मानि; कृत-विप्रणाशो हि न युक्त इति; यथा फले प्रवृत्तानाम् आरब्ध-जन्मनां कर्मणाम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+From the word api it is understood that, it goes without saying that one who is firm in his own duty is not rorn. Objection: Though it has been said that there is absence of rirth after the dawn of Knowledge, still is not illogical that actions done (in the present life) before the rise of Knowledge and those done subseently, as also those done in the many past lives, should be destroyed without yielding their results; Hence there should be three births! For destruction of acired merit is not logical, to the same extent as actions that have produced the present birth and are yielding their proper results (cannot be destroyed).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह सब प्रकारसे बर्तता हुआ भी; इस विद्वत्शरीरके नाश होनेपर फिर दूसरे शरीरमें जन्म नहीं लेता अर्थात् दूसरे शरीरको ग्रहण नहीं करता। अपि शब्दसे यह अभिप्राय है कि अपने वर्णाश्रमधर्मके अनुकूल बर्तनेवाला पुनः उत्पन्न नहीं होता; इसमें तो कहना ही क्या है पू॰ -- यद्यपि ज्ञान उत्पन्न होनेके पश्चात् पुनर्जन्मका अभाव बतलाया गया है; तथापि ज्ञान उत्पन्न होनेसे पहले किये हुए; ज्ञानोत्पत्तिके पश्चात् किये जानेवाले और अनेक भूतपूर्व जन्मोंमें किये हुए जो कर्म हैं; फल प्रदान किये बिना उनका नाश मानना युक्तियुक्त नहीं है; अतः ( ज्ञान प्राप्त होनेके बाद भी ) तीन जन्म और होने चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पुनर् नकारो ऽन्वयार्थः। निपात-सूचितं न्यायम् आह -- **अपीति।** न स भूयो ऽभिजायत इत्य्-उक्तम् आक्षिपति -- **नन्व् इति।** ज्ञानोत्पत्त्य्-अनन्तरं जन्माभावस्योक्तत्वात् पुनर्देहारम्भम् उपेत्य  
+नाक्षेपः स्याद् इत्याशङ्क्याह -- **यद्य् अपीति।** तथापि स्युस् त्रीणि जन्मानीति संबन्धः। वर्तमान-देहे ज्ञानात् पूर्वोत्तर-कालानां कर्मणां फलम् अदत्त्वा नाशा-योगाज् जन्म-द्वयम् आवश्यकम् अतीतानेक-देहेष्व् अपि,कृत-कर्मणांनाभुक्तं क्षीयते कर्म इत्य् एव स्मृतेर् अदत्त्वा फल-मनाशाद् अस्ति तृतीयम् अपि जन्मेत्याह -- **प्राग् इति।** फल-दानं विनापि कर्म-नाशे दोषम् आह -- **कृतेति।** न युक्त इति कृत्वा फलम् अदत्त्वा कर्म-नाशो नेति शेषः। विमतानि कर्माणि फलम् अदत्त्वा न क्षीयन्ते वैदिक-कर्मत्वाद् आरब्धकर्मवदिति मत्वाह -- **यथेति।** नाशो न ज्ञानाद् इति शेषः। नन्व् अनारब्ध-कर्मणां ज्ञानान्नाशो युक्तो ऽप्रवृत्त-फलवत्त्वाद् आरब्ध-कर्मणां तु प्रवृत्त-फलवत्त्वेन बलवत्त्वान्न ज्ञानात् तन्-निवृत्तिर् इत्य् आह -- **न चेति।** अज्ञानोत्थत्वेन ज्ञान-विरोधित्वाविशेषात् प्रवृत्ता प्रवृत्तफलत्वमनुपयुक्तम् इति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उम् ऎऩ्ऱु सॊऩ्ऩदाल् नल्नडत्तै उळ्ळवऩ् पिऱप्पॆडुप्पदिल्लै ऎऩ्ऱु सॊल्लवुम् वेण्डुमो?
+
+ञाऩमुण्डाऩबिऩ् जऩ्मम् इल्लै ऎऩ्ऱु कूऱप्पट्टालुम् ञाऩम् उण्डावदऱ्कु सॆय्द कर्मङ्गळुम् इऩि वरुम् कालत् तिल् सॆय्यप्पोगिऩ्ऱ कर्मङ्गळुम् ऎवै इरुक्किऩ्ऱऩवो अव्वाऱे इदऱ्कुमुऩ् अनेग जऩ्मङ्गळिल् सॆय्द कर्मङ्गळुम् अदऩुडैय पलऩ्गळै अऩुबविक्कामल् नासमागुम् ऎऩ् पदु पॊरुन्दादागैयाल् मूऩ्ऱु विद कर्मङ्गळाल् मूऩ्ऱु जऩ् मङ्गळ् ऎडुक्कवेण्डियदु वरुम्।
+
+</details>
+
+</details>
+
+  
+न च कर्मणां विशेषः अवगम्यते।   
+तस्मात् त्रि-प्रकाराण्य् अपि कर्माणि त्रीणि जन्मानि आरभेरन् संहतानि वा सर्वाणि एकं जन्म आरभेरन्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, it is not understood that actions have distinctions \[Since all actions arise from ignorance, they are on the same level so far so they are opposed to Knowledge; i.e., there can be no such distinction among actions as 'those which have started yielding results' and 'those that have not'.\]. Therefore, the actions of the three kinds, without exception, will produce three births or they all collectively will produce one birth.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह है कि सभी कर्म समान हैं; उनमें कोई भेद प्रतीत नहीं होता; अतः फल देनेके लिये प्रवृत्त हुए जन्मारम्भ करनेवाले प्रारब्ध कर्मोंके समान ही किये हुए अन्य कर्मोंका भी ( बिना फल दिये ) नाश ( मानना ) उचित नहीं; सुतरां तीनों प्रकारके कर्म तीन जन्मोंका आरम्भ करेंगे अथवा सब मिलकर एक जन्मका ही आरम्भ करेंगे ( ऐसा मानना चाहिये )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मणां फलम् अदत्त्वा नाशाभावे फलितम् आह -- **तस्माद् इति।** ननु कर्मणां बहुत्वात् तत्-फलेषु जन्मसु कुतस् त्रित्वम् आरम्भ-कर्मणां त्रि-प्रकारत्वाद् इति चेन्नाना-रब्धत्वेनैक-प्रकारकत्व-संभवात्तत्राह -- **संहतानीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सॆय्यप्पट्ट कर्मत्तिऱ्कु (अऩुबवियामल्) नासम् इल्लै ऎऩ्बदाल् ऎल्ला कर्मङ्गळुम् सममे। अदिल् पेदम् इल्लै। आगैयाल् पलत्तैक् कॊडुप्पदऱ्काग पिऱप्पै उण्डु पण् णिय पिरारप्त कर्मत्तिऱ्कु सममाऩदे मऱ्ऱगर्मङ्गळुम् (सञ्जि तम्, आगामियम् मुदलियवैगळुम्) पलऩैक् कॊडुक्कामल् नास मडैयादु। आगैयाल् मूऩ्ऱु वगैयाऩ कर्मङ्गळ् मूऩ्ऱु जऩ्माक्कळैक् कॊडुक्किऩ्ऱऩ। अल्लदु मूऩ्ऱु कर्माक्कळुम् सेर्न्दु ऒरु जऩ्मावैक् कॊडुक्किऱदु।
+
+</details>
+
+</details>
+
+  
+अन्यथा कृत-विनाशे सति सर्वत्र अनाश्वास-प्रसङ्गः; शास्त्रानर्थक्यं च स्यात्।   
+इत्य् अतः इदम् अयुक्तम् उक्तम् न स भूयो ऽभिजायते इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Otherwise, if the acired merits become destroyed, it will lead to loss of faith everywhere as well as to the purposelessness of scriptures.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+नहीं तो किये हुए कर्मोंका ( बिना फल दिये ) नाश माननेसे; सर्वत्र अविश्वासका प्रसंग आ जायगा और शास्त्रकी व्यर्थता सिद्ध हो जायगी। अतः यह कहना कि वह फिर जन्म नहीं लेता ठीक नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नास्ति ज्ञानस्यैकान्तिक-फलत्वम् इति शेषः। उक्त-कर्मणां जन्मानारम्भकत्वे प्राग्-उक्तं दोषम् अनुभाष्यं तस्याति-प्रसञ्जकत्वम् आह -- **अन्यथेति।** सर्वत्रेत्यारब्ध-कर्मस्वपीति यावत्। फल-जनकत्वानिश्चयो ऽनाश्वासः। कर्मणां जन्मानारम्भकत्वे कर्म-काण्डानर्थक्यं दोषान्तरम् आह -- **शास्त्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(पलऩैक् कॊडुक्कामल्) सॆय्द कर्माविऱ्कु नासम् एऱ्पट्टाल् ऎङ्गुम् विसुवासम् इरुक्कादु।अव्वाऱे सास्त्तिर मुम् वीणागिविडुम्। आगैयाल् मऱुबिऱप्पु इल्लै ऎऩ्ऱु कूऱुवदु पॊरुन्दादु।
+
+</details>
+
+</details>
+
+  
+न क्षीयन्ते चास्य कर्माणि (मु॰ उ॰ 2।2।8) ब्रह्म वेद ब्रह्मैव भवति (मु॰ उ॰ 3।2।9) तस्य तावद् एव चिरम् (छा॰ उ॰ 6।14।2) इषीकातूलवत् सर्वाणि कर्माणि प्रदूयन्ते (छा॰ उ॰ 5।24।3) इत्यादि-श्रुति-शतेभ्यः उक्तो विदुषः सर्व-कर्मदाहः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore it has been illogical to say, 'he will not be born again.' Reply: No, for the burning away of all the actions of the man of knowledge has been stated in hundreds of Upanisadic texts such as: 'And all one's actions become dissipated' (Mu. 2.2.8); 'Anyone who knows (that supreme) Brahman, becomes Brahman' (op. cit. 3.2.9); 'For him the delay is for so long only (as he does not become freed)' (Ch. 6.14.2); 'As the fibres at the tip of a blade of reed (become completely burnt…,' so) all actions 'get completely burnt' (op. cit. 5.24.3).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- यह बात नहीं क्योंकि इसके समस्त कर्म क्षय हो जाते हैं ब्रह्मको जाननेवाला ब्रह्म ही हो जाता है उसके ( मोक्षमें ) तभीतककी देर है अग्निमें तृणके अग्रभागकी भाँति उसके समस्त कर्म भस्म हो जाते हैं इत्यादि सैकड़ों श्रुतियोंद्वारा विद्वान्के सब कर्मोंका दाह होना कहा गया है। यहाँ गीताशास्त्रमें भी यथैधांसि इत्यादि श्लोकमें समस्त कर्मोंका दाह कहा गया है और आगे भी कहेंगे।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(न, क्षयन्दे सास्य कर्माणि= इन्द कर्माक्कळ् नसित्तु विडुम्) (“पिरह्म वेद प्रह्मैव पवदि = पिरह्मत्तै अऱिन्द वऩ् पिरह्ममे आगिऱाऩ्।) ("तस्यदावदेव सिरम्" = अवऩुक्कु अव्वळवे इरुप्पु) ("ईषिगादूलवत् सर्वाणि कर्माणि प्रदूयन्दे”= कर्मङ्गळ् ऎल्लाम् नाणल् पूक्कळ् पोल् ऎरिक्कप् पडुगिऩ्ऱऩ) ऎऩ्बदु मुदलिय सुरुदि वाक्कियङ्गळाल् वित्वाऩ् कळुक्कु ऎल्ला कर्मङ्गळुम् ऎरिक्कप्पडुगिऩ्ऱऩ ऎऩ्बदै अऱिगिऱोम्।
+
+</details>
+
+</details>
+
+  
+इहापि च उक्तः यथैधांसि इत्य्-आदिना सर्व-कर्मदाहः; वक्ष्यति च।   
+उपपत्तेश् च -- अविद्या-कामक्लेश-बीज-निमित्तानि हि कर्माणि जन्मान्तराङ्कुरम् आरभन्ते इहापि च साहंकाराभिसंधीनि कर्माणि फलारम्भकाणि; न इतराणि इति तत्र तत्र भगवता उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Here too the burning of all actions has been stated in, 'as a blazing fire reduces pieces of wood to ashes,…'etc. (4.37), and He will also say so (later) \[See 18.66: 'I shall free you from all sins,' etc.-Tr.\]. This accords with reason also. Verily, actions, which arise from the seed of evils \[Klesas, evils-see note under 8.19-Tr.\] like ignorance and desires, germinate the sprout of rirth. Here also it has been said by the Lord in various places that actions which are associated with egoism and desire for results bear fruits, not the others.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+युक्तिसे भी यही बात सिद्ध होती है क्योंकि अविद्या; कामना आदि क्लेशरूप बीजोंसे युक्त हुए ही कारणरूप कर्म अन्य जन्मरूप अंकुरका आरम्भ किया करते हैं। यहाँ गीताशास्त्रमें भी भगवान्ने जगहजगह कहा है कि अहंकार और फलाकाङ्क्षायुक्त कर्म ही फलका आरम्भ करनेवाले होते हैं; अन्य नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनारब्ध-कर्मणां सत्य् अपि ज्ञाने जन्मान्तरारम्भकत्व-ध्रौव्ये फलितम् आह -- **इत्य् अत इति।** श्रुत्य्-अवष्टम्भेन परिहरति -- **नेत्यादिना।** ज्ञानाद् अनारब्ध-कर्मदाहे भगवतो ऽपि संमतिम् आह -- **इहापीति।** ज्ञानाधीन–सर्व-कर्मदाहे सर्व-धर्मान् परित्यज्येति वाक्य-शेषो ऽपि प्रमाणीभवतीत्याह -- **वक्ष्यति चेति।** ज्ञानाद् अनारब्धाशेष-कर्म-क्षये युक्तिर् अपि वक्तुं शक्येत्याह -- **उपपत्तेश् चेति।** तामेव विवृणोति -- **अविद्येति।** अज्ञस्याविद्यास्मितारागद्वेषाभिनिवेशाख्य-क्लेशात्मकानि सर्वानर्थ-बीजानि तानि निमित्तीकृत्य  
+यानि धर्माधर्म-कर्माणि तानि जन्मान्तरारम्भकाणि यानि तु विदुषो विद्यादग्धक्लेश-बीजस्य प्रतिभास-मात्र-शरीराणि कर्माणि न तानि शरीरारम्भकाणि दग्धपटवदर्थ-क्रिया-सामर्थ्याभावादित्यर्थः। प्रतीति-मात्र-देहानां कर्माभासानां न फलारम्भकतेत्यस्मिन्नर्थे भगवतो ऽपि संमतिम् आह -- **इहापीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गुम् अव्वाऱे कूऱप्पट्टुळ्ळदु।यदैदांसि मुदलिय वैगळाल् ऎल्ला कर्मङ्गळुम् ऎरिक्कप्पडुवदैक् कूऱप् पोगिऱार्।
+
+युक्तियिऩालुम् अवित्यै, काम क्लेसङ्गळुक्कु पीज कारणमागिय कर्मङ्गळिऩाल् ताऩ् मऱुबिऱप्पिऱ्काऩ मुळै किळम्बुगिऱदु ऎऩ्ऱु अऱिगिऱोम्।
+
+इङ्गुम् अहङ्गारत्तुडऩ् कूडिय कर्मङ्गळाल्दाऩ् पलऩ् कळ् एऱ्पडुगिऩ्ऱऩ। मऱ्ऱ कर्मङ्गळिऩाल् अऩ्ऱु ऎऩ्ऱु अङ्गु अङ्गु पगवाऩाल् कूऱप्पट्टुळ्ळदु।
+
+</details>
+
+</details>
+
+  
+बीजान्य् अग्न्य्-उपदग्धानि न रोहन्ति यथा पुनः।   
+ज्ञानदग्धैस्तथा क्लेशैर् नात्मा संपद्यते पुनः इति च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And there is also the verse: 'As seeds burnt by fire do not germinate, so also the Self does not acire another body due to evils that have been burnt by Knowledge (cf. Mbh. Va. 199. 107).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जैसे अग्निमें दग्ध हुए बीज फिर नहीं उगते; वैसे ही ज्ञानसे दग्ध हुए क्लेशोंद्वारा आत्मा पुनः शरीर,ग्रहण नहीं करता ऐसा भी ( शास्त्रोंका वचन है )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्त्व-ज्ञानाद् ऊर्ध्वं प्रातीतिक-क्लेशानां कर्म-द्वारा देहानारम्भकत्वे वाक्यान्तरम् अपि प्रमाणयति -- **बीजानीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+("पीजाऩ्यक्ऩ्युबदुक्ताऩि न रोहन्दि यदा पुन: ञाऩदक् तैस्तदा क्लेसैर् नात्मा सम्बत्यदे पुऩ?" = नॆरुप्पिऩाल् वऱुबट्ट विदै ऎव्वाऱु मऱुबडियुम् मुळैक्कादो अव्वाऱे ञाऩाक्ऩियिऩाल् सुडप्पट्ट क्लेसङ्गळाल् (कर्मङ्गळाल्) मऱुबडियुम् पिऱप्पॆडुप्पदिल्लै। ऎऩ्ऱु कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+अस्तु तावत् ज्ञानोत्पत्त्य्-उत्तर-काल-कृतानां कर्मणां ज्ञानेन दाहः ज्ञान-सह-भावित्वात्।   
+न तु इह जन्मनि ज्ञानोत्पत्तेः प्राक् कृतानां कर्मणां अतीत-जन्म-कृतानां च दाहः युक्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- ज्ञान होनेके पश्चात् किये हुए कर्मोंका ज्ञानद्वारा दाह हो सकता है क्योंकि वे ज्ञानके साथ होते हैं। परंतु इस जन्ममें ज्ञान उत्पन्न होनेसे पहले किये हुए और भूतपूर्व अनेक जन्मोंमें किये हुए कर्मोंका; ज्ञानद्वारा नाश मानना उचित नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानानन्तर-भाविकर्मणां ज्ञानेन दाहम् अङ्गीकरोति -- **अस्त्व् इति।** विरोधिग्रस्तानामेवोत्पत्तिर् इति हेतुम् आह -- **ज्ञानेति।** अस्मिञ्जन्मनि जन्मान्तरे वा ज्ञानात् पूर्व-भाविकर्मणां न ततो दाहो विरोधिनं विना प्रवृत्तेर् इत्य् आह -- **नत्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु इरुक्कट्टुम्। ञाऩम् एऱ्पट्टबिऩ् सॆय्द कर्मङ् गळ् वेण्डुमाऩाल् ञाऩत्तिऩाल् तहिक्कप्पडलाम्। एऩ् ऎऩिल् ञाऩत्तुडऩ् सेर्न्दु उण्डावदाल् एऱ्पडलाम्। आऩाल् इन्द जऩ्मत्तिल् ञाऩम् एऱ्पडुवदऱ्कु मुऩ्ऩाल् कडन्द अनेग जऩ्मङ्गळिल् सॆय्द कर्मङ्गळिऩ् नासम् एऱ्पडुम् ऎऩ्बदु पॊरुन्दादु ऎऩ्ऱाल्
+
+</details>
+
+</details>
+
+  
+न सर्व-कर्माणि इति विशेषणात्।   
+ज्ञानोत्तर-काल-भाविनाम् एव सर्व-कर्मणाम् इति चेत्; न संकोचे कारणानुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: It may be granted for the present that actions performed after the rise of Knowledge are burnt by Knowledge, since they coexist with Knowledge. But the burning away of actions done in this life prior to the rise of Knowledge and those done in the many past lives is not reasonable. Reply: No, because of the alification, 'all actions' (4.37). Objection: May it not be that 'all actions' means those that are undertaken after Illumination; Reply: No, for there is no reason for the restriction (of the meaning).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- यह कहना ठीक नहीं क्योंकि सारे कर्म ( दग्ध हो जाते हैं ) ऐसा विशेषण दिया गया है। पू॰ -- यदि ऐसा मानें कि ज्ञानके पश्चात् होनेवाले सब कर्मोंका ही ( ज्ञानद्वारा दाह होता है तो ) उ॰ -- यह बात नहीं है। क्योंकि ( इस प्रकारके ) संकोचका ( कोई ) कारण नहीं सिद्ध होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+श्रुति-स्मृति-विरोधान् नैवम् इति परिहरति -- **नेत्यादिना।** सर्व-शब्द-श्रुतेः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नी कूऱुवदु सरियल्ल। एऩ् ऎऩिल् ऎल्ला कर्मङ्गळुम् ऎऩ्ऱ विसेषणम् किडैप्पदाल्
+
+ञाऩम् एऱ्पट्टबिऩ् उण्डागुम् ऎल्ला कर्मङ्गळुम् ऎऩ्ऱाल्
+
+</details>
+
+</details>
+
+  
+यत् तु उक्तम् यथा वर्तमान-जन्मारम्भकाणि कर्माणि न क्षीयन्ते फल-दानाय प्रवृत्तान्येव सत्य् अपि ज्ञाने; तथा अनारब्ध-फलानाम् अपि कर्मणां क्षयो न युक्तः इति; तत् असत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+On the other hand, as for the statement, 'just as actions that have produced the present birth and are already active in producing their results do not get dissipated even after Illumination, similarly it is not reasonable that actions which have not commenced producing their results should get dissipated,'-that is wrong.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तुमने जो कहा कि जैसे ज्ञान हो जानेपर भी; वर्तमान जन्मका आरम्भ करनेवाले; फल देनेके लिये प्रवृत्त हुए प्रारब्धकर्म नष्ट नहीं होते; वैसे ही जिनका फल आरम्भ नहीं हुआ है; उन कर्मोंका भी नाश ( मानना ) युक्तियुक्त नहीं है; सो ऐसा कहना भी ठीक नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संकोचं शङ्कते -- **ज्ञानेति।** प्रकरणादि-संकोचकाभावान्नैवमित्याह -- **नेति।** आक्षेप-दशायाम् उक्तम् अनुमानम् अनुवदति -- **यत्त्विति।** आभासत्वाद् इदम् असाधकम् इति दूषयति -- **तद् असद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु अल्ल। एऩ् ऎऩिल् इव्वळवुदाऩ् ऎऩ्ऱु वरैयऱुप्पदऱ्काग कारणम् इल्लाददिऩाल्। मेलुम् ऎव्वाऱु इप्पॊऴुदु उळ्ळ पिऱप्पु आरम्बिप्पदऱ्कुक् कारणमाऩ कर्मङ्गळ् ञाऩम् एऱ्पट्ट पलऩैक् कॊडुक्कामल् नासमागदो अव्वाऱे आरम्बमागाद सञ्जिद कर्मङ्गळुम् नासम् आगादु ऎऩ्ऱु कूऱिऩाल् अदु सरियल्ल।
+
+</details>
+
+</details>
+
+  
+कथम् तेषां मुक्तेषुवत् प्रवृत्त-फलत्वात्।   
+यथा पूर्वं लक्ष्य-वेधाय मुक्तः इषुः धनुषः  
+लक्ष्य-वेधोत्तर-कालम् अपि आरब्ध-वेग-क्षयात् पतनेनैव निवर्तते;  
+एवं शरीरारम्भकं कर्म शरीर-स्थिति-प्रयोजने निवृत्ते ऽपि; आ संस्कार-वेग-क्षयात् पूर्ववत् वर्तते एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Why; Reply: Since they have already begun producing results, like an arrow that has been shot: As an arrow, freed earlier from a bow for hitting a target, even after piercing through the target comes to a stop only after falling down as a result of the dissipation of its initial momentum, similarly, actions that produced the (present) body verily continue, even after fulfilling the purpose of maintaining the body, to exist as before until the dissipation of their inherent tendencies.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि वे प्रारब्ध कर्म छोड़े हुए बाणकी भाँति फल देनेके लिये प्रवृत्त हो चुके हैं; इसलिये ( उनका फल अवश्य होता है; पर अन्यका नहीं )। जैसे पहले लक्ष्यका वेध करनेके लिये धनुषसे छोड़ा हुआ बाण; लक्ष्यवेध हो जानेके पश्चात् ही आरम्भ हुए वेगका नाश होनेपर गिरकर ही शान्त होता है; वैसे ही शरीरका आरम्भ करनेवाले प्रारब्ध कर्म भी; शरीरस्थितिरूप प्रयोजनके निवृत्त हो जानेपर भी; जबतक संस्कारोंका वेग क्षय नहीं हो जाता; तबतक पहलेकी भाँति बर्तते ही रहते हैं। वही बाण; जिसका प्रवृत्तिके लिये वेग आरम्भ नहीं हुआ है -- जो छोड़ा नहीं गया है; यदि धनुषपर चढ़ा भी लिया गया हो तो भी उसको रोका जा सकता है; वैसे ही जिन कर्मोंके फलका आरम्भ नहीं हुआ है; वे अपने आश्रयमें स्थित हुए ही ज्ञानद्वारा निर्बीज किये जा सकते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+व्याप्त्य्-आदि-सत्त्वे कथम् आभासत्वम् इति पृच्छति -- **कथम् इति।** प्रवृत्त-फलत्वोपाधिना हेतोर् व्याप्ति-भङ्गाद् आभासत्वधीर् इत्य् आह -- **तेषामिति।** तद् एव प्रपञ्चयति -- **यथेत्यादिना।** धनुषः सकाशादिषुर्मुक्तो बलवत् प्रतिबन्धकाभावे मध्ये न पतति तथा प्रबल-प्रतिबन्धकं विना प्रवृत्त-फलानां कर्मणां भोगाद् ऋते न क्षयो न च तत्त्व-ज्ञानं तादृक् प्रतिबन्धकमुत्पत्तावेव पूर्व-प्रवृत्तेन कर्मणा प्रतिबद्ध-शक्तित्वादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱॆऩिल्, एवप्पट्ट अम्बु पोल् पलऩैक् कॊडुप्प तिल् सॆयल्बट्टुळ्ळदाल्। ऎव्वाऱु मुदलिल् लक्षियत्तैक् कुऱित्तु तुळैक्क एवप्पट्ट अम्बाऩदु विल्लिल्-इरुन्दु विडु पट्टु लक्ष्यत्तै तुळैत्त पिऩ्बुम् आरम्बित्त वेगमाऩदु कीऴे विऴुन्दबिऩ् ओय्गिऱदु। अव्वाऱेसरीरत्तै आरम्बित्त कर्ममाऩदु सरीरत्तिऩ् इरुप्पिऩ् पयऩ् नीङ्गिऩालुम् संसार वेगत्तिऩ् नासम् वरैयिलुम् मुऩ्बुबोल् इरुक्कुम्।
+
+</details>
+
+</details>
+
+  
+यथा स एव इषुः प्रवृत्ति-निमित्ताना-रब्ध-वेगस् तु अमुक्तो धनुषि  
+प्रयुक्तो ऽपि उपसंह्रियते; तथा अनारब्ध-फलानि कर्माणि स्वाश्रय-स्थान्येव ज्ञानेन निर्बीजीक्रियन्ते  
+इति; पतिते अस्मिन् विद्वच्छरीरे न स भूयो ऽभिजायते  
+इति युक्तम् एव उक्तम् इति सिद्धम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But, as that very arrow, when it has not acired the momentum, needed for action, when it has not been shot even though fixed on the bow, can be withdrawn, similarly, actions which have not begun yielding their results may be rendered unproductive by Knowledge, even while existing in their receptacle.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः इस विद्वत्शरीरके गिरनेके पीछे वह फिर उत्पन्न नहीं होता यह कहना उचित ही है; यह बात सिद्ध हुई।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यत्र ज्ञानेनादाह्यत्व तत्र प्रवृत्तफलत्वमित्य् अन्वये ऽपि यत्राप्रवृत्त-फलत्वं तत्र ज्ञान-दाह्यत्वम् इति न व्यतिरेक-सिद्धिर् इत्याशङ्क्याह -- **स एवेति।** प्रवृत्तौ निमित्त-भूतो ऽनारब्धो वेगो ऽनेनेति विग्रहः। स्वाश्रय-स्थानि साभासान्तःकरण-निष्ठानीति यावत्। विमतानि तत्त्वधीनिमित्त-निवृत्तीनि तत्-कृत-कारण-निवृत्तित्वाद् रज्जुसर्पादिवदिति व्यतिरेक-सिद्धिर् इति भावः। विदुषो वर्तमान-देहपाते देह-हेत्व्-अभावात्  
+तत्व–धीरैकान्तिक-फलेत्युपसंहरति -- **पतित इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द अम्बे पिरविर्त्तियिऩ् पॊरुट्टु विल्लिल् तॊडुक् कप्पट्टालुम् सॆलुत्तुवदऱ्कु तेवैयाऩ वेगम् इल्लाविडिल् लक्षियत्तै नोक्किच् चॆल्लामल् तिरुम्बि विडुगिऩ्ऱदो अव्वाऱे आरम्बिक्कप्पडाद कर्मङ्गळ् तऩ् आच्रयत्तिल् इरुन्दु कॊण्डे ञाऩत्तिऩाल् मुळैक्कुम् सक्तियऱ्ऱविदै (पीजम्)पोल् आगिऩ्ऱऩ।
+
+ऎऩ्बदाल् इन्द ञाऩियिऩ् सरीरम् वीऴ्न्दबिऩ् "न स पूयो अबि जायदे "= अवऩ् मऱुबडियुम् पिऱप्पदिल्लै) ऎऩ्ऱु कूऱि यदु पॊरुत्तम् ऎऩ्बदु सित्तमागिऱदु।
+
+</details>
+
+</details>
+
+  
+अत्र आत्म-दर्शने उपाय-विकल्पाः इमे ध्यानादयः उच्यन्ते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+\[The internal organ bearing the reflection of Consciousness.\] Hence, it is established that , it has been reasonable to state that on the fall of the present body of an enlightened person, 'He is not born again.' Here are being presented these meditation etc. which are the alternative means for the realization of the Self:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु आत्मदर्सऩत्तिऩ् पॊरुट्टु अनेगविद तियाऩम् मुदलिय सादऩङ्गळैक् कूऱुगिऱार्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.24॥ एवं यथोक्त-लक्षणात्म-ज्ञाने फलम् आह -- **य एवम् इति।** गुणैः
-स्व-विकारैः सर्वथा विहितेन निषिद्धेन वा कर्मणा वर्तमानो ऽपि न स
-भूयो ऽभिजायते पुनर् जन्म न लभते मुक्तो भवतीत्यर्थः।
+॥13.24॥ एवं यथोक्त-लक्षणात्म-ज्ञाने फलम् आह -- **य एवम् इति।** गुणैः स्व-विकारैः सर्वथा विहितेन निषिद्धेन वा कर्मणा वर्तमानो ऽपि न स भूयो ऽभिजायते पुनर् जन्म न लभते मुक्तो भवतीत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥13.24॥ क्षेत्र-ज्ञं तापि मां विद्वीत्य् उपन्यस्तम् आत्म-तत्त्वं
-व्याख्यायोपसंहृतम् इदानीं शुद्धार्थयोर् ऐक्यरुपात्म-तत्त्वस्य प्राग्-उक्तस्य
-ज्ञानं फलोक्त्या स्तौति -- यइति।  
-एवं यथोक्तेन प्रकारेण पुरुषं
-जीवेश्वरादि-सर्व-कल्पनाधिष्ठानं यो वेत्ति उक्त-लक्षणः पुरुषोऽहमिति
-साक्षाज्-जानाति प्रकृतिं चानद्य-निर्वाच्यां सर्वान् अर्थोपाधि-भूतां गुणैः
-स्व-विकारैः सह प्राग्-उक्तैकत्व-गोचरया विद्यया।  
-ञभावमापादितां यो वेत्तीति
-संबन्धः।  
-स सर्वथा वर्णाश्रमधर्मानुल्लङ्घ्य प्रवर्तमानो ऽपि भूयः पुनः
-पतिते ऽस्मिञशरीरे देहान्तराय न जायते नोत्पद्यते।  
-आवर्तमानो जन्मालावनपि
-सर्वथा भूयो नाभिजायत इति कल्पना तु भाष्य-बहिर्-भूता नादर्तव्या।  
-आवर्तमान
-इत्याद्य्-उक्तेः फलाभावात्।  
-क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे
-परावरे ब्रह्म वेद ब्रह्मैव भवति तस्य तावद् एव चिरं यावन् न
-विमोक्ष्येइषीकातूलवच् च सर्व-कर्माणि प्रदह्यन्ते;यथैधांसि
-समिद्धो ऽग्निर्मस्मसात् कुरुते ऽर्जुने।  
-ज्ञानाग्निः सर्व-कर्माणि
-भस्मसात् कुरुते तथाबीजान्यग्नयुपदग्धानि न रोहन्ति यथा पुनः।
-ज्ञानदग्धैस्तथा क्लेशैर् नात्मा संपद्यते
-पुनः॥  
-अविद्या-कामक्लेश-बीज-निमित्तानां फलारम्भकाणां
-जन्मान्तराङ्कुरारम्भसामर्थ्य्-अवतां कर्मणां ज्ञानग्मिनोक्त-बीजदाहे सति
-जन्माङ्करारम्भ-सामर्थ्य न घटते  
+॥13.24॥ क्षेत्र-ज्ञं तापि मां विद्वीत्य् उपन्यस्तम् आत्म-तत्त्वं व्याख्यायोपसंहृतम् इदानीं शुद्धार्थयोर् ऐक्यरुपात्म-तत्त्वस्य प्राग्-उक्तस्य ज्ञानं फलोक्त्या स्तौति -- यइति।  
+एवं यथोक्तेन प्रकारेण पुरुषं जीवेश्वरादि-सर्व-कल्पनाधिष्ठानं यो वेत्ति उक्त-लक्षणः पुरुषोऽहमिति साक्षाज्-जानाति प्रकृतिं चानद्य-निर्वाच्यां सर्वान् अर्थोपाधि-भूतां गुणैः स्व-विकारैः सह प्राग्-उक्तैकत्व-गोचरया विद्यया।  
+ञभावमापादितां यो वेत्तीति संबन्धः।  
+स सर्वथा वर्णाश्रमधर्मानुल्लङ्घ्य प्रवर्तमानो ऽपि भूयः पुनः पतिते ऽस्मिञशरीरे देहान्तराय न जायते नोत्पद्यते।  
+आवर्तमानो जन्मालावनपि सर्वथा भूयो नाभिजायत इति कल्पना तु भाष्य-बहिर्-भूता नादर्तव्या।  
+आवर्तमान इत्याद्य्-उक्तेः फलाभावात्।  
+क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ब्रह्म वेद ब्रह्मैव भवति तस्य तावद् एव चिरं यावन् न विमोक्ष्येइषीकातूलवच् च सर्व-कर्माणि प्रदह्यन्ते;यथैधांसि समिद्धो ऽग्निर्मस्मसात् कुरुते ऽर्जुने।  
+ज्ञानाग्निः सर्व-कर्माणि भस्मसात् कुरुते तथाबीजान्यग्नयुपदग्धानि न रोहन्ति यथा पुनः। ज्ञानदग्धैस्तथा क्लेशैर् नात्मा संपद्यते पुनः॥  
+अविद्या-कामक्लेश-बीज-निमित्तानां फलारम्भकाणां जन्मान्तराङ्कुरारम्भसामर्थ्य्-अवतां कर्मणां ज्ञानग्मिनोक्त-बीजदाहे सति जन्माङ्करारम्भ-सामर्थ्य न घटते  
 इति श्रुतिस्मृतियुक्तभिर् उक्तम्।  
-विदुषो
-जन्माभावम् अभिप्रेत्य भगवतोक्तं न स भूयोभिजायत इति।  
-एतेन ज्ञानोत्पत्तेः
-प्राक्-कृतानां कर्मणाम् उत्तर-काल-भाविनामति क्रान्तोनेक-जन्म-कृतानां च
-फलम् अदत्त्वा प्रारब्ध-कर्मवन्नाशो न युक्तः।  
-नाभूक्तं क्षीयते कर्म
-कल्प-कोटि-शतैर् अपि इत्यादि-वचनात्।  
-तस्मान् त्रि-प्रकाराण्य् अपि कर्माणि त्रीणि
-जन्मामि संहतानि वा सर्वाण्य् एकं जन्मारभेरन्।  
-अन्यथा कृत-विप्रणाशे
-सर्वत्रानाश्वास-प्रशङ्गः शास्त्रानर्थक्यं च स्याद् ईति शङ्का प्रत्युक्ता।
-सर्व-कर्माणीति विशेषणात्।  
+विदुषो जन्माभावम् अभिप्रेत्य भगवतोक्तं न स भूयोभिजायत इति।  
+एतेन ज्ञानोत्पत्तेः प्राक्-कृतानां कर्मणाम् उत्तर-काल-भाविनामति क्रान्तोनेक-जन्म-कृतानां च फलम् अदत्त्वा प्रारब्ध-कर्मवन्नाशो न युक्तः।  
+नाभूक्तं क्षीयते कर्म कल्प-कोटि-शतैर् अपि इत्यादि-वचनात्।  
+तस्मान् त्रि-प्रकाराण्य् अपि कर्माणि त्रीणि जन्मामि संहतानि वा सर्वाण्य् एकं जन्मारभेरन्।  
+अन्यथा कृत-विप्रणाशे सर्वत्रानाश्वास-प्रशङ्गः शास्त्रानर्थक्यं च स्याद् ईति शङ्का प्रत्युक्ता। सर्व-कर्माणीति विशेषणात्।  
 सर्वेषां कर्मणां दाहस्य वक्तुं युक्तत्वात्।  
-ननु
-ज्ञानोत्पत्त्य्-उत्तर-काल-कृतानां सर्व-कर्मणां ज्ञान-सह-भावित्वात् तेन दाहो ऽस्तु
-न त्वन्येषाम्।  
+ननु ज्ञानोत्पत्त्य्-उत्तर-काल-कृतानां सर्व-कर्मणां ज्ञान-सह-भावित्वात् तेन दाहो ऽस्तु न त्वन्येषाम्।  
 तथाच न विशेषण-वैयर्थ्यम् इति चेन्न।  
-संकोचे मानाभावात्।
-प्रारब्ध-कर्मणां
-मुक्तेषुवत्प्रवृत्त-फलत्वात् तत्-साम्य-मनारब्ध-वेगेषु वद् अन्येषां कर्मणां न
-युज्यत इत्य्-अतः पतितेऽस्मिन्विद्वच्छरीरे न स भूयोभिजायत इति
-युक्तम् एवोक्तम् इति सिद्धम्।
+संकोचे मानाभावात्। प्रारब्ध-कर्मणां मुक्तेषुवत्प्रवृत्त-फलत्वात् तत्-साम्य-मनारब्ध-वेगेषु वद् अन्येषां कर्मणां न युज्यत इत्य्-अतः पतितेऽस्मिन्विद्वच्छरीरे न स भूयोभिजायत इति युक्तम् एवोक्तम् इति सिद्धम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.24॥ तद् एवं स च यो यत् प्रभावश् चेति व्याख्यातं; इदानीं
-यज् ज्ञात्वाऽमृतमश्नुत इत्युक्तमुपसंहरति -- य एवम् इति।  
-य एवम् उक्तेन
-प्रकारेण वेत्ति पुरुषम् अयम् अहम् अस्मीति  
-साक्षात्करोति प्रकृतिं चाविद्यां गुणैः
-स्व-विकारैः सह मिथ्या-भूताम् आत्म-विद्यया बाधितां वेत्ति निवृत्ते
-ममाज्ञान तत्-कार्ये इति स सर्वथा प्रारब्ध-कर्म-वशाद् इन्द्रवद् विधिम् अतिक्रम्य
-वर्तमानो ऽपि भूयो न जायते।  
-पतितेऽस्मिन्विद्वच्छरीरे पुनर् देह-ग्रहणं न
-करोति।  
-अविद्यायां विद्यया नाशितायां तत्-कार्यासंभवस्य
-बहुधोक्तत्वात्।  
-तद् अधिगम उत्तर-पूर्वाघयोरश्लेष-विनाशौ तद् व्यपदेशात् इति
-न्यायात्।  
-अपि शब्दाद् विधि–मनतिक्रम्य वर्तमानः स्व-वृत्तस्थो भूयो न जायत इति
-किमु वक्तव्यमित्य् अभिप्रायः।
+॥13.24॥ तद् एवं स च यो यत् प्रभावश् चेति व्याख्यातं; इदानीं यज् ज्ञात्वाऽमृतमश्नुत इत्युक्तमुपसंहरति -- य एवम् इति।  
+य एवम् उक्तेन प्रकारेण वेत्ति पुरुषम् अयम् अहम् अस्मीति  
+साक्षात्करोति प्रकृतिं चाविद्यां गुणैः स्व-विकारैः सह मिथ्या-भूताम् आत्म-विद्यया बाधितां वेत्ति निवृत्ते ममाज्ञान तत्-कार्ये इति स सर्वथा प्रारब्ध-कर्म-वशाद् इन्द्रवद् विधिम् अतिक्रम्य वर्तमानो ऽपि भूयो न जायते।  
+पतितेऽस्मिन्विद्वच्छरीरे पुनर् देह-ग्रहणं न करोति।  
+अविद्यायां विद्यया नाशितायां तत्-कार्यासंभवस्य बहुधोक्तत्वात्।  
+तद् अधिगम उत्तर-पूर्वाघयोरश्लेष-विनाशौ तद् व्यपदेशात् इति न्यायात्।  
+अपि शब्दाद् विधि–मनतिक्रम्य वर्तमानः स्व-वृत्तस्थो भूयो न जायत इति किमु वक्तव्यमित्य् अभिप्रायः।
 </details>
 
 <details><summary>रामरायः - २४</summary>
@@ -752,7 +906,46 @@ which are the alternative means for the realization of the Self:
 
 <details><summary>Mahadeva Sastri</summary>
 
-By meditation some behold the Self in the self by the self, others by Sânkhya-Yoga, and others by Karma-Yoga.
+He who thus knows Purusha and Prakṛiti together with qualities, whatever his conduct, he is not born again.
+
+He who knows Purusha in the manner mentioned above,[^ms_13_24_1] i.e., he who directly perceives Him as his very Self, 'This I am,' he who knows Prakriti or Avidyâ described above [^ms_13_24_2] with all its modifications, i. e., he who knows the Prakriti as resolved into nothing (abháva) by vidyá or knowledge,—whatever life he may lead, (i. e., whether he is engaged in the prescribed duties or forbidden acts), he is not born again; that is, he will not have to put on another body on the death of this, i. e., at the end of the birth in which he has attained wisdom. How much more so the wise man who stands firm in the path of duty.
+
+[^ms_13_24_1]: As the basic Reality underlying all manifestations such as Jîva, Isvara, and so on.—A.
+[^ms_13_24_2]: As beginningless, as indefinable (anirváchya), as the source of all evil.—A.
+
+(Objection) :—What acts are neutralised by knowledge?—Absence of rebirth subsequent to the attainment of knowledge has indeed been taught here. But, inasmuch as it is not right (to suppose) the annihilation, before producing their respective effects, of those acts which were done (in the present birth) before the attainment of knowledge or of those acts which may be done thereafter, or of those which had been done in the many past births, there should be at least three (more) births; for it is not right to suppose the ann hilation of these acts any more than to suppose the annihilation of the deeds whose fruits are being reaped in the present birth. And we see no distinction between (these two groups of) acts[^ms_13_24_3]. Accordingly, the three clasess of acts will give rise to three births; or all of them combining together will give rise to a single birth. Otherwise, the possibility of annihilation of what has been done would lead to uncertainty everywhere, and the sâstra (all scriptural injunctions) would become useless. Wherefore it is not right to say that ‘he is not born again.’
+
+[^ms_13_24_3]: As all acts alike result from ajnâna, they must all alike be neutralised by knowledge, so that there is no force in the possible argument that the acts which can be neutralised by knowledge are those which have not yet begun their effects, not those which have already begun their effects by way of generating the present body.—A.
+
+(Answer):—No, (it is right), as the following passages of the sruti show:
+
+‘His deeds perish.’—(Mund. Up. 2-2-8.)
+
+‘He who knows Brahman, becomes Brahman Itself.’—(Ibid., 3-2-9).
+
+‘For him there is only delay so long as he is not delivered (from the present body).’—(Chhând. Up. 6-14-2).
+
+‘As the soft fibres of the ishîkà reed are burnt in the fire, so all his actions are burnt.’—(Ibid., 5-24-3).
+
+Consumption of all acts has been taught here also in iv. 37 and will be taught also hereafter.[^ms_13_24_4] And this also stands to reason; for, only those acts which spring from avidyâ (nescience), from desire (kâma) and such other affections, which are the seeds[^ms_13_24_5] of all evil, can cause future births; and it has also been stated by the Lord here and there in the Gîtâ that those actions which are accompanied with egotism and desire—but not other actions—are productive of results. It is also said elsewhere,
+
+[^ms_13_24_4]: In xviii. 66. the Lord teaches Arjuna to abandon all Dharmas, thus showing that knowledge consumes all actions—A.
+[^ms_13_24_5]: These seeds of evil, termed klesas are avidyâ, asmitâ, râga, dvesha, and abhinivesa. Only those acts of dharma and adharma which are occasioned by these klesas can bring about incarnate existence. But as to the acts of a wise man, their seeds have been fried in knowledge; those acts are said to exist only in so far as they present themselves to his consciousness, pratitimàtradehâh. Being karmâbhâsas, mere semblances of karma,they are not effective causes and cannot bring about births; a burnt cloth, for instance, cannot serve the purposes of a cloth—A.
+
+"As the fire-burnt seeds do not sprout again, so the body cannot be formed again by wisdom-burnt affections."
+
+(Objection):—Granted that knowledge consumes acts done subsequently to the attainment of knowledge, inasmuch as they are accompanied with knowledge; but it is not possible to explain how it can consume acts done in this life before the attainment of knowledge, and those done in the several past births.
+
+(Answer):—Do not say so, because of the qualification 'all acts' (iv. 37).
+
+(Objection):—It may mean all those acts only which are done subsequently to the attainment of knowledge.
+
+(Answer):—No, for, there is no reason for the limitation.
+
+Now as regards the contention that just as the actions which have begun their effects by way of bringing about the present birth do not perish in spite of knowledge, so also even those acts which have not yet begun to produce their effects cannot perish, (we say) it is wrong.—How?—For, the former have, like an arrow discharged, begun their effects. Just as an arrow once discharged from a bow at an aim does not, even after piercing through the aim, cease to act till it drops down on the exhaustion of the whole force with which it was propelled,[^ms_13_24_6] so also, though the purpose of the bodily existence has been gained, the effects of actions which have produced the body continue as before till the exhaustion of their inherent energy. (On the other hand), just as the same arrow when not yet propelled with the energy which is the cause of its activity, i.e., when not discharged, can be withdrawn, though already fixed in the bow, so also, the acts which have not yet begun their effects, which only abide in their own seat,[^ms_13_24_7] can be neutralised by the knowledge of truth. Thus it is but right to say that when the body of a wise man perishes 'he is not born again.'
+
+[^ms_13_24_6]: i. e., provided its action is not checked by some overpowering obstacle in the way. And Self-knowledge is no such obstacle in the way of the karma which has brought about the present birth; for, even while that knowledge arises, it arises with its power checked by that karma, as the latter has already begun to operate. Accordingly, the effects of the prārabdha-karma should be worked out in full.—A.
+[^ms_13_24_7]: Svâsraya, sâbhàsa-antaḥ-karaṇa, i.e., the inner sense or Manas containing the reflection of Spiritual Intelligence.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -804,6 +997,26 @@ By meditation some behold the Self in the self by the self, others by Sânkhya-Y
 अपि शब्दतः सुवृत्तो न जायत इति किमु वक्तव्यम् इति द्योत्यते ।  
 क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यज्ञानसाधनविकल्पानाचष्टे-
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+विकारांश्च बुद्ध्यादिदेहेन्द्रियान्तान् ऽकार्यकरणकर्तृत्वे हेतुःऽ इत्यादि श्लोके कार्यत्वेन वक्ष्यमाणान्, गुणांश्चैव सुखदुःखमोहप्रत्ययाकारपरिणतान् सत्त्वरजस्तमोरूपान् तत्रैव श्लोके ऽकरणऽ शब्देन वक्ष्यमाणान्, प्रकृतिसंभवान् प्रकृतीरीश्वरस्य बुद्ध्यादिसकलविकारकारणीभूतशक्तिस्त्रिगुणात्मिका माया नाम, सा संभवो येषां विकाराणां गुणानां च तान् प्रकृतिसंभवान् प्रकृतिपरिणामान् विद्धि जानीहि प्रकृतेरनादित्वे बुद्ध्यादीनां विकाराणां सुखदुःखादीनां च तत्कार्यत्वे च पुरुषस्य निर्विकारत्वम् निर्गुणत्वञ्च सिद्धयति, पुरुषस्य कथं भूतयोनित्वम् इति तु उत्तरश्लोके वक्ष्यते । अत्र केचिद् ऽअनादीऽ इति पदे न आदी अनादी इति नञ्तत्पुरुषसमासं वर्णयित्वा प्रकृतिपुरुषौ जगतः आदिकारणे न किन्तु ईश्वरः साक्षादेव जगत्कारणम् प्रकृतिपुरुषयोरपि ईश्वर एव कारणमिति वदन्ति । यदि पुनः प्रकृतिपुरुषौ नित्यौ एव स्यातां तत्कृतमेव जगत्स्यान्नेश्वरकृतमिति तेषां भावः। तदसत्, प्राक् प्रकृतिपुरुषयोरुत्पत्तेरीश्वरस्य ईशितव्याऽभावाद् अनीश्वरत्वप्रसङ्गात् । महाप्रलयान्ते पुनः नवीनकल्पारम्भे संसारस्य निर्निमित्तत्वापत्तौ महाप्रलयं विना अनिर्मोक्षप्रसङ्गात्, शास्त्रानर्थक्यप्रसङ्गाद् बन्धमोक्षाऽभावप्रसङ्गाच्च । किञ्च प्रकृतेरनादित्वाऽभावे प्रकृतिपरिणामभूतान्तःकरणोपाधिकस्य जीवस्य अनादे जीवत्वमेव न स्यात्, तस्य अनादित्वाऽभावे तु आदिभूतस्य जीवस्य प्राक्तनधर्माऽधर्माऽभावात् तं सुखदुःखाभ्यां योजयितुरीश्वरस्य वैषम्यनैर्घृण्यदोषौ स्याताम् । कृतविप्रणाशाऽकृताभ्यागमदोषप्रसङ्गश्च तस्य सादित्वे सान्तत्वे च स्याताम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यः एवमुक्तप्रकारेण पुरुषं वेत्ति साक्षात्करोति, प्रकृतिं चाविद्यां गुणैः स्वविकारैः सह मिथ्याभूतां वेत्ति, स ज्ञानी सर्वथा प्रारब्धकर्मवशाद्विधिमतिक्रम्य वर्तमानोऽपि नन् भूयो न जायते तत्कारणाविद्यानाशात् । तदधिगम उत्तरपूर्वाघयोरश्लेषविनाशौ तद्व्यपदेशात् इति न्यायात् । अपिशब्देन विधिमनतिक्रम्य वर्तमानः पुनर्न जायत इति किमु वक्तव्यमिति दर्शितम् ।  
+एवंविधात्मज्ञानेऽधिकारितारतम्येन साधनभेदान्दर्शयति द्वाभ्याम्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+प्रकृतिपुरुषयोः विवेके सति ‘वाचारंभणं विकारो नामधेयं मृत्तिकेत्येव सत्यम्’ इति श्रुतेः । प्रकृतेः विकाररूपेण अनृतत्वात् पुरुष एव सत्यस्वरूपः तं विना किमपि नास्तीति ज्ञाने इयान् पुरुषार्थः भवति । तर्हि तदेव प्रकृतिपुरुषविवेकज्ञानं केन उपायेन भवति इत्यपेक्षायां यथाधिकारं साधनविकल्पान् आह द्वाभ्याम् । ध्यानेनेति । केचित् अंतर्मुखाः यतयः ध्यानेन विजातीयप्रत्ययतिरस्कारपूर्वकं सजातीयप्रत्ययप्रवाहीकरणेन आत्मनि प्रकृतिकार्यभूते देहे। आत्मना संस्कृतेन मनसा आत्मानं अंतर्यामिणं पुरुषं पश्यंति साक्षात् कुर्वंति । मनसैवेदं आप्तव्यं मनसैव अनुद्रष्टव्यम् । ‘दृश्यते त्वग्र्यया बुद्धया सूक्ष्मया सूक्ष्मदृष्टिभिःऽ इति । अन्ये सांख्ययोगिनः सांख्येन प्रकृतिपुरुषवैलक्षण्यदर्शनेन योगेन चित्तैकाग्रतापादकेन आत्मानं अंतर्यामिणं पश्यंति ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+गुणैर्विकारैः ।
 </details>
 </details>
 
@@ -824,7 +1037,20 @@ By meditation some behold the Self in the self by the self, others by Sânkhya-Y
 
 <details><summary>Subba Rau</summary>
 
-By means of contemplation some see Atman through Buddhi in their own body; some others by means of Sankhya; and still others by means of Karma or duties.
+Paramatman (the supreme intelligence), the omnipotent Lord, is the Providence that impels, the most exalted witness, the support, enjoying the good essence of all action; so He is called Purusha and He is even declared to be in this body and is far different (from it).
+
+V. Anumantâ: (1) he who constantly considers what has to be done; (2) he who impels with forethought and according to his pleasure. Upadrashta: Upa = exalted above all others; Drashta = one who sees, a witness. He is even......body, i.e., as stated inverse (3.) Briefly the answer is the Kshetra derives its impulse or activity from the Supreme Being who is the 'most exalted witness, &c. (23.)
+
+A. What does the knowledge of Prakriti and Purusha lead to?
+
+V. He who, &c. The eligible who knows by study and precept the Supreme Being and the soul on the one hand and the intelligent and the non-intelligent Prakritis on the other, together with their powers and peculiarities, and then directly realises them all,—he does not again suffer the pains of birth, i.e., he attains Moksha even if he should have strayed from the path of virtue (Vide Sutra). (24.)
+
+A. What is the important step towards seeing the Supreme Person, &c.?
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+"द्विविधं पुरुषं यैव प्रकृतिं द्विविधामपि । सह तत्तद्गुणैः सम्यग्ज्ञात्वा पश्यति यः पुमान् । सर्वथा सर्तमानोऽपि न स भूयोऽभिजायते ॥ २४ ॥
 </details>
 </details>
 
@@ -872,10 +1098,7 @@ By means of contemplation some see Atman through Buddhi in their own body; some 
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.24॥ एवमनूद्यैवंविदः संसाराभावमाह -- य एवमिति। एवं पूर्वोक्तप्रकारेण
-यः पुरुषं प्रकृतिं च गुणैः सह भगवद्रूपं वेत्ति जानाति; ज्ञात्वा तथा
-सर्वथा वर्तमानोऽपि तथाऽऽचरणशीलो यो भवति; स भूयो नाभिजायते संसारे
-नोत्पन्नो भवति। किन्तु मुक्त एव भवतीत्यर्थः।
+॥13.24॥ एवमनूद्यैवंविदः संसाराभावमाह -- य एवमिति। एवं पूर्वोक्तप्रकारेण यः पुरुषं प्रकृतिं च गुणैः सह भगवद्रूपं वेत्ति जानाति; ज्ञात्वा तथा सर्वथा वर्तमानोऽपि तथाऽऽचरणशीलो यो भवति; स भूयो नाभिजायते संसारे नोत्पन्नो भवति। किन्तु मुक्त एव भवतीत्यर्थः।
 </details>
 </details>
 
@@ -885,10 +1108,49 @@ By means of contemplation some see Atman through Buddhi in their own body; some 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.24॥ एवं प्रकृतिपुरुषविवेकज्ञानिनं स्तौति **-- य एवमिति।**
-एवमुपद्रष्टृत्वादिरुपेण पुरुषं यो वेत्ति; प्रकृतिं च गुणैः
-सुखदुःखादिपरिणामैः सहितां यो वेत्ति; स पुरुषः सर्वथा विधिमतिलङ्घ्य
-वर्तमानोऽपि पुनर्नाभिजायते। मुच्यत एवेत्यर्थः।
+॥13.24॥ एवं प्रकृतिपुरुषविवेकज्ञानिनं स्तौति **-- य एवमिति।** एवमुपद्रष्टृत्वादिरुपेण पुरुषं यो वेत्ति; प्रकृतिं च गुणैः सुखदुःखादिपरिणामैः सहितां यो वेत्ति; स पुरुषः सर्वथा विधिमतिलङ्घ्य वर्तमानोऽपि पुनर्नाभिजायते। मुच्यत एवेत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/24_ya_evam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+एतज्-ज्ञान-फलम् आह य इति । पुरुषं परमात्मानं प्रकृतिं माया-शक्तिं । च-काराज् जीव-शक्तिं च । सर्वथा वर्तमानो ऽपि लय-विक्षेपादि-पराभूतो ऽपि ॥२३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एतज्-ज्ञान-फलम् आह य इति । एवं मद्-उक्त-विधया मिथो विविक्ततया यः पुरुषं महेश्वर-प्रकृतिं च जीवं च वेत्ति ! सर्वथा व्यवहार-सम्पर्केण वर्तमानो ऽपि भूयो नाभिजायते देहान्ते विमुच्यत इत्य् अर्थः ॥२३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/24_ya_evam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+उक्तपुरुषप्रकृतिविवेकज्ञानिनं स्तौति-य एवमिति । एवमुपद्रष्टृत्वादिस्वभावं पुरुषं प्रकृतिं च गुणैः सुखदुःखादिपरिणामैः सह यो वेत्ति स सर्वथा देवमनुष्यादिदेहे कस्मिंश्चित्सुखितया क्लिशितया वा वर्तमानोऽपि स भूयो नाभिजायते प्रकृत्या न संबध्यते । प्रजापतिवाक्योदितापहतपाप्मत्वादिधर्मकमनवच्छिन्नज्ञानमात्मानं देहान्ते प्राप्नोतीत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवमुक्तायाः प्रकृतिपुरुषविवेचनायाः फलमाह । यः प्रकृतिं पुरुषं च तेषां प्रागुक्तैर्गुणैः सह वेत्ति सः सर्वथा सर्वप्रकारेण वर्तमानोऽपि भूयः नाभिजायते न जन्म प्राप्नोति । पुनर्जन्मनिवृत्त्या मुक्तो भवतीत्यर्थः । मन इन्द्रियाणि च प्रकृतिशब्देन निर्दिश्यन्ते । तानि सर्वदा गुणैर्व्यापृतान्येव वर्तन्ते । अनेन गुणसङ्गेन पुरुषे उत्पद्यमानानि रागद्वेषसुखदुःखादिद्वन्द्वानि आत्मनि संबध्यन्ते । अतः प्रकृतिपुरुषयोः गुणैर्यः संबन्धः संघटनात्मकोऽस्ति सः पुरुषेण यदि ज्ञायते तदैव तेन सर्वोऽपि व्यवहारः स्वाभाविकतया प्रवर्तत इति यथार्था परिस्थितिर्बुध्यते ।  
+अयमेव विवेकः पुरुषस्य बन्धविमोचनहेतुरिति परिगण्यते । एतादृग्विवेकी यत्र कुत्रापि येन केनापि संतुष्टः यया कयापि वृत्त्या जीवनं निर्वहन् निर्मलो निर्ममश्च निवसति । तस्य विवेकोऽप्येवं प्रसरति । स्वस्य प्रकृतेश्च संघटको यः परमात्मा सन्निहितः स एव तत्र तत्र अन्तर्नियामकस्सन् तच्चेतनांशभूतेन जीवेन तच्छक्त्यंशभूतायाः प्रकृत्यास्सकाशात् सर्वं कार्यं निर्वाहयति । एतादृगेव विवेकोऽत्र अभीप्स्यते । वस्तुतः परमात्मसान्निध्यादेव पुरुषाख्यो जीवः प्रकृत्या सह व्यवहर्तुं प्रभवति । प्रकृतिरपि तत्सान्निध्यादेव चेतनेव सर्वत्र प्रवर्तते । एवं सहजतया प्रवर्तमानं संसारचक्रं यो वेत्ति सः तत्संबन्धात्भोगः पुरुषमन्धयन् प्रकृतिविलीनं करोति । अत एव पुरुषस्य बन्धनिवृत्तये प्रकृतिगुणविज्ञानमावश्यकमित्यनुभविनो वदन्ति ।  
+पञ्चेन्द्रियेषु मनसि च सहजतया विराजमानाय परमेश्वराय तानि सर्वाण्यपींद्रियसुखानि यदि पुरुषः भक्त्या समर्पयति तदा तान्येव तत्प्रसादरूपतामापद्यन्ते । इदमेव षट्स्थलोपासनमुच्यते । पुरुषेण षडिन्द्रियस्थायेश्वराय षड्विध-भक्तिभिः षड्विधानामिन्द्रियसुखानां समर्पणमेव षट्स्थलोपासन-
+
+व्यवहारस्य परिचयं पुरुषायोत्पादयति । अनेन च परिचयेन पुरुषस्य प्रकृतिसंसर्गः परिहीयते । पुरुषो यदा परमात्मनः संबन्धमभिप्रकृतिपुरुषविवेचनेत्युच्यते । एतादृशो विवेकः षट्स्थलात्मकस्य परमेश्वरस्य साहजिकं षडिन्द्रियसंबन्धमवलंबते । षडिन्द्रियेषु वर्तमानः परमात्मैव शक्तिविकासेन ईश्वर इति शक्तिसङ्कोचेन जीव इति च व्यवह्रियते । अविवेकी जीवः सर्वाणीन्द्रियसुखानि स्वीयानि भावयति अत एव तत्प्राप्तये महद्दुःखमनुभवति च । विवेकी जीवस्तु तान्येव सुखदुःखानि ईश्वरप्रसादभावनया स्वीकृत्य नित्यसुखी संपद्यते ।  
+अहङ्कारविमूढात्मा कर्ताहमिति मन्यते इति भगवानेव निर्दिशत्य विवेकिनः कर्तृत्वभावनाम् । विवेकिनि तावदस्याः भावनायाः प्रवृत्तिरेव न जायते ।  
+अतो वर्धिष्णूनां सर्वेषां षडिंद्रियेषु निर्लिप्ततया स्थितस्येश्वरभूत्वा शक्तिविकासेन जगदिदमेव शिवदृष्ट्या पुरस्कुर्वन् ईश्वरः संपद्यते । तस्य तावत्पुनर्जन्म नास्त्येव ॥ २३ ॥
+</details>
 
 </details>
 
@@ -909,8 +1171,7 @@ By means of contemplation some see Atman through Buddhi in their own body; some 
 
 <details><summary>पुरोहितस्वामी</summary>
 
-13.24 He who understands God and Nature along with her qualities,
-whatever be his condition in life, he comes not again to earth.
+13.24 He who understands God and Nature along with her qualities, whatever be his condition in life, he comes not again to earth.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -920,33 +1181,98 @@ whatever be his condition in life, he comes not again to earth.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-13.24 He who thus knows the Spirit and Matter together with the alities,
-in whatever condition he may be, he is not born again.
+13.24 He who thus knows the Spirit and Matter together with the alities, in whatever condition he may be, he is not born again.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.24 यः who; एवम् thus; वेत्ति knows; पुरुषम् Purusha; प्रकृतिम्
-Prakriti; च and; गुणैः alities; सह with; सर्वथा in all ways; वर्तमानः
-living; अपि also; न not; सः he; भूयः again; अभिजायते is born.Commentary One who knows the Soul and Nature with its alities; whatever his conduct may be; frees himself from the cycle of births and deaths. Such is the advantage he gains from the discriminative knowledge of Spirit and Matter. He knows that he is eternal and changeless and that all changes are due to the modifications of Nature on account of its alities. The self through ignorance identifies itself with the body and suffers rirth.In whatsoever condition he may be; whether he is engaged in prescribed or forbidden acts (like Indra who killed the Purohita Visvarupa and many Sannyasins); he is not born again; because the,actions (which are the seeds of rirth); of one who knows the Spirit and Matter; who has gained the knowledge of the Self; are burnt by the fire of that knowledge. Just as the seeds that are fried in fire do not sprout again; so also the actions burnt in the fire of knowledge cannot produce new bodies or further births. In his case they are Karmabhasa
-(mere semblance of Karma). They are not effective causes and cannot produce further births. A burnt cloth cannot serve the purpose of the cloth.Those actions which are done with egoism and desire (expectation of fruits) will produce fruits or results. In the case of a wise man;
-the seeds of evil; viz.; ignorance; egoism; attachment; etc.; are burnt by the fire of knowledge. Therefore he cannot have rirths.The Karmas
-(Prarabdha) which have already started their operation by producing this present birth do not perish; notwithstanding the dawn of the knowledge of the Self. When an arrow is once sent out from a bow at a mark; it pierces the mark and continues to act till it falls to the ground when the full force with which it was dischared is exhausted. Even so the Prarabdha Karma which has given rise to the body continues to act till the inherent force is fully exhausted; although the sage has attained Selfrealisation through his body. But he is not in the least affected by this; because he has no identification with the body; and as he has identified himelf with Brahman or the Absolute. If a carbuncle or cancer arises in the body on account of Prarabdha Karma; he will not suffer a bit as he has risen above bodyconsciousness; and as he stands as a witness of his body. But a bystander or a spectator wrongly imagines that the liberated sage is also suffering like an ordinary worldly man.
-This is a serious and sad mistake. From the viewpoint of the liberated sage he has neither body nor Prarabdha Karma.An arrow that is placed ready on the bow but not discharged with force can be withdrawn.
-Similarly; the Karmas which have not begun to generate their fruits or effects can be neutralised or destroyed by the knowledge of the Self.
-Therefore it is proper to say that the liberated sage is not born again.
-He will not take another body when the body through which he attained knowledge perishes. As ignorance; the cause of this body; is destroyed by the knowledge of the Self; birth; the effect of ignorance; is also destroyed. As one takes birth through virtuous and vicious actions; a sage will not take birth as his virtuous and visiouc actions (the whole Sanchita or accumulated Karmas of his previous births) are destroyed by the knowledge of the Self. The Karmas done by him after he has attained Selfrealisation cannot touch him at all as he has neither egoism
-(agency) nor desires. (Cf.XIII.32)
+13.24 यः who; एवम् thus; वेत्ति knows; पुरुषम् Purusha; प्रकृतिम् Prakriti; च and; गुणैः alities; सह with; सर्वथा in all ways; वर्तमानः living; अपि also; न not; सः he; भूयः again; अभिजायते is born.Commentary One who knows the Soul and Nature with its alities; whatever his conduct may be; frees himself from the cycle of births and deaths. Such is the advantage he gains from the discriminative knowledge of Spirit and Matter. He knows that he is eternal and changeless and that all changes are due to the modifications of Nature on account of its alities. The self through ignorance identifies itself with the body and suffers rirth.In whatsoever condition he may be; whether he is engaged in prescribed or forbidden acts (like Indra who killed the Purohita Visvarupa and many Sannyasins); he is not born again; because the,actions (which are the seeds of rirth); of one who knows the Spirit and Matter; who has gained the knowledge of the Self; are burnt by the fire of that knowledge. Just as the seeds that are fried in fire do not sprout again; so also the actions burnt in the fire of knowledge cannot produce new bodies or further births. In his case they are Karmabhasa (mere semblance of Karma). They are not effective causes and cannot produce further births. A burnt cloth cannot serve the purpose of the cloth.Those actions which are done with egoism and desire (expectation of fruits) will produce fruits or results. In the case of a wise man; the seeds of evil; viz.; ignorance; egoism; attachment; etc.; are burnt by the fire of knowledge. Therefore he cannot have rirths.The Karmas (Prarabdha) which have already started their operation by producing this present birth do not perish; notwithstanding the dawn of the knowledge of the Self. When an arrow is once sent out from a bow at a mark; it pierces the mark and continues to act till it falls to the ground when the full force with which it was dischared is exhausted. Even so the Prarabdha Karma which has given rise to the body continues to act till the inherent force is fully exhausted; although the sage has attained Selfrealisation through his body. But he is not in the least affected by this; because he has no identification with the body; and as he has identified himelf with Brahman or the Absolute. If a carbuncle or cancer arises in the body on account of Prarabdha Karma; he will not suffer a bit as he has risen above bodyconsciousness; and as he stands as a witness of his body. But a bystander or a spectator wrongly imagines that the liberated sage is also suffering like an ordinary worldly man. This is a serious and sad mistake. From the viewpoint of the liberated sage he has neither body nor Prarabdha Karma.An arrow that is placed ready on the bow but not discharged with force can be withdrawn. Similarly; the Karmas which have not begun to generate their fruits or effects can be neutralised or destroyed by the knowledge of the Self. Therefore it is proper to say that the liberated sage is not born again. He will not take another body when the body through which he attained knowledge perishes. As ignorance; the cause of this body; is destroyed by the knowledge of the Self; birth; the effect of ignorance; is also destroyed. As one takes birth through virtuous and vicious actions; a sage will not take birth as his virtuous and visiouc actions (the whole Sanchita or accumulated Karmas of his previous births) are destroyed by the knowledge of the Self. The Karmas done by him after he has attained Selfrealisation cannot touch him at all as he has neither egoism (agency) nor desires. (Cf.XIII.32)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Some see the Self in the Self by the self through meditation, others by (the path of) knowledge, some others by Yoga and (still) others by the path of action.
+He who thus knows the Purusha and the Prakriti togeher with the Gunas is not born again, whatever his mode of life.
+
+He who is able to discriminate thus between the Prakriti and the Purusha is being praised: He who etc. He who thus knows the Purusha as an onlooker etc. and the Prakriti together with the Gunas, with the modifications like happiness and misery—such a person, whatever his mode of life, i.e., even though he may live disregarding all scriptural injunctions, is not born again, i.e., certainly gets liberated.
 </details>
 
 <details><summary>Telang</summary>
 
 He who thus knows nature and spirit, together with the qualities, is not born again, however living.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who thus knows the Purusha and Prakriti together with the Gunas, whatever his life, is not born again.
+
+> *Note:* Whatever his life &c.: Whether he be engaged in prescribed or forbidden acts, he is not born again. For, the acts, the seeds of rebirth, of a knower of Truth are burnt by the fire of knowledge, and thus cannot be effective causes to bring about births. In his case they are mere semblances of Karma; a burnt cloth, for instance, cannot serve the purposes of a cloth.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(13.24–35)*
+
+Whoso thus knows himself, and knows his soul  
+PURUSHA, working through the qualities  
+With Nature's modes, the light hath come for him!  
+Whatever flesh he bears, never again  
+Shall he take on its load. Some few there be  
+By meditation find the Soul in Self  
+Self-schooled; and some by long philosophy  
+And holy life reach thither; some by works:  
+Some, never so attaining, hear of light  
+From other lips, and seize, and cleave to it  
+Worshipping; yea! and those- to teaching true-  
+Overpass Death!  
+Wherever, Indian Prince!  
+Life is- of moving things, or things unmoved,  
+Plant or still seed- know, what is there hath grown  
+By bond of Matter and of Spirit: Know  
+He sees indeed who sees in all alike  
+The living, lordly Soul; the Soul Supreme,  
+Imperishable amid the Perishing:  
+For, whoso thus beholds, in every place,  
+In every form, the same, one, Living Life,  
+Doth no more wrongfulness unto himself,  
+But goes the highest road which brings to bliss.  
+Seeing, he sees, indeed, who sees that works  
+Are Nature's wont, for Soul to practise by  
+Acting, yet not the agent; sees the mass  
+Of separate living things- each of its kind-  
+Issue from One, and blend again to One:  
+Then hath he BRAHMA, he attains!  
+O Prince!  
+That Ultimate, High Spirit, Uncreate,  
+Unqualified, even when it entereth flesh  
+Taketh no stain of acts, worketh in nought!  
+Like to th' ethereal air, pervading all,  
+Which, for sheer subtlety, avoideth taint,  
+The subtle Soul sits everywhere, unstained:  
+Like to the light of the all-piercing sun  
+[Which is not changed by aught it shines upon,]  
+The Soul's light shineth pure in every place;  
+And they who, by such eye of wisdom, see  
+How Matter, and what deals with it, divide;  
+And how the Spirit and the flesh have strife,  
+Those wise ones go the way which leads to Life!
+
+*HERE ENDETH CHAPTER XIII OF THE BHAGAVAD-GITA, Entitled "Kshetrakshetrajnavibhagayog," Or "The Book of Religion by Separation of Matter and Spirit."*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who thus knoweth Spirit[^275]and Matter[^263] with its qualities,[^277] in whatsoever condition he may be, he shall not be born again.(24)
+
+[^275]: "Purusha,"
+
+[^277]: "Gunas."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who thus knoweth Spirit and Matter with its qualities, in whatsoever condition he may be, he shall not be born again.(23)
+
+**यः** who; **एवं** thus; **वेत्ति** knows; **पुरुष** spirit; **प्रकृत्तिं** matter; **च**and; **गुणैः** with qualities; **सह** with; **सर्वथा** in all ways; **वर्तमानः** existing; **अपि** also; **न** not; **सः** he; **भूयः** again; **अभिजायते** is born.
 </details>
 </details>
 
@@ -957,66 +1283,33 @@ He who thus knows nature and spirit, together with the qualities, is not born ag
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.24।। इस प्रकार पुरुषको और गुणोंके सहित प्रकृतिको जो मनुष्य अलग-अलग
-जानता है, वह सब तरहका बर्ताव करता हुआ भी फिर जन्म नहीं लेता।
+॥13.24॥ इस प्रकार पुरुषको और गुणोंके सहित प्रकृतिको जो मनुष्य अलग-अलग जानता है, वह सब तरहका बर्ताव करता हुआ भी फिर जन्म नहीं लेता।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.24।।***व्याख्या --***  **य एवं वेत्ति ৷৷. न स भूयोऽभिजायते --**
-पूर्वश्लोकमें **देहेऽस्मिन् पुरुषः परः** पदोंसे पुरुषको देहसे पर अर्थात्
-सम्बन्धरहित कहा है; उसीको यहाँ **एवम्** पदसे कहते हैं कि जो साधक इस तरह
-पुरुषको देहसे; प्रकृतिसे पर अर्थात् सम्बन्धरहित जान लेता है तथा विकार;
-कार्य; करण; विषय आदि रूपसे जो कुछ भी संसार दीखता है; वह सब प्रकृति और
-उसके गुणोंका कार्य है -- ऐसा यथार्थरूपसे जान लेता है; वह फिर वर्ण;
-आश्रम; परिस्थिति आदिके अनुसार प्राप्त कर्तव्यकर्मको करता हुआ भी
-पुनर्जन्मको प्राप्त नहीं होता। कारण कि जन्म होनेमें गुणोंका सङ्ग ही कारण
-है (गीता 13। 21)। यहाँ **सर्वथा वर्तमानोऽपि** पदोंमें निषिद्ध आचरण नहीं
-लेना चाहिये क्योंकि जो अपनेको देहके सम्बन्धसे रहित अनुभव करता है और
-गुणोंके सहित प्रकृतिको अपनेसे अलग अनुभव करता है; उसमें असत् वस्तुओंकी
-कामना पैदा हो ही नहीं सकती। कामना न होनेसे उसके द्वारा निषिद्ध आचरण होना
-असम्भव है क्योंकि निषिद्ध आचरणके होनेमें कामना ही हेतु है (गीता 3।
-37)। भगवान् यहाँ साधकको अपना वास्तविक स्वरूप जाननेके लिये सावधान करते
-हैं; जिससे वह अच्छी प्रकार,जान ले कि स्वरूपमें वस्तुतः कोई भी क्रिया
-नहीं है। अतः वह किसी भी क्रियाका कर्ता नहीं है और कर्ता न होनेके कारण वह
-भोक्ता भी नहीं होता। साधक जब अपनेआपको अकर्ता जान लेता है; तब उसका
-कर्तापनका अभिमान स्वतः नष्ट हो जाता है और उसमें क्रियाकी फलासक्ति भी
-नहीं रहती। फिर भी उसके द्वारा शास्त्रविहित क्रियाएँ स्वतः होती रहती हैं।
-गुणातीत होनेके कारण वह पुनर्जन्मको प्राप्त नहीं होता।***सम्बन्ध --*** 
-पूर्वश्लोकमें भगवान्ने जन्मरहित होनेमें प्रकृतिपुरुषको यथार्थ जानना कारण
-बताया। अब यह जिज्ञासा होती है कि क्या जन्ममरणसे रहित होनेका और भी कोई
-उपाय है इसपर भगवान् आगेके दो श्लोकोंमें चार साधन बताते हैं।
+॥13.24॥***व्याख्या --***  **य एवं वेत्ति … न स भूयोऽभिजायते --** पूर्वश्लोकमें **देहेऽस्मिन् पुरुषः परः** पदोंसे पुरुषको देहसे पर अर्थात् सम्बन्धरहित कहा है; उसीको यहाँ **एवम्** पदसे कहते हैं कि जो साधक इस तरह पुरुषको देहसे; प्रकृतिसे पर अर्थात् सम्बन्धरहित जान लेता है तथा विकार; कार्य; करण; विषय आदि रूपसे जो कुछ भी संसार दीखता है; वह सब प्रकृति और उसके गुणोंका कार्य है -- ऐसा यथार्थरूपसे जान लेता है; वह फिर वर्ण; आश्रम; परिस्थिति आदिके अनुसार प्राप्त कर्तव्यकर्मको करता हुआ भी पुनर्जन्मको प्राप्त नहीं होता। कारण कि जन्म होनेमें गुणोंका सङ्ग ही कारण है (गीता 13। 21)। यहाँ **सर्वथा वर्तमानोऽपि** पदोंमें निषिद्ध आचरण नहीं लेना चाहिये क्योंकि जो अपनेको देहके सम्बन्धसे रहित अनुभव करता है और गुणोंके सहित प्रकृतिको अपनेसे अलग अनुभव करता है; उसमें असत् वस्तुओंकी कामना पैदा हो ही नहीं सकती। कामना न होनेसे उसके द्वारा निषिद्ध आचरण होना असम्भव है क्योंकि निषिद्ध आचरणके होनेमें कामना ही हेतु है (गीता 3। 37)। भगवान् यहाँ साधकको अपना वास्तविक स्वरूप जाननेके लिये सावधान करते हैं; जिससे वह अच्छी प्रकार,जान ले कि स्वरूपमें वस्तुतः कोई भी क्रिया नहीं है। अतः वह किसी भी क्रियाका कर्ता नहीं है और कर्ता न होनेके कारण वह भोक्ता भी नहीं होता। साधक जब अपनेआपको अकर्ता जान लेता है; तब उसका कर्तापनका अभिमान स्वतः नष्ट हो जाता है और उसमें क्रियाकी फलासक्ति भी नहीं रहती। फिर भी उसके द्वारा शास्त्रविहित क्रियाएँ स्वतः होती रहती हैं। गुणातीत होनेके कारण वह पुनर्जन्मको प्राप्त नहीं होता।***सम्बन्ध --*** पूर्वश्लोकमें भगवान्ने जन्मरहित होनेमें प्रकृतिपुरुषको यथार्थ जानना कारण बताया। अब यह जिज्ञासा होती है कि क्या जन्ममरणसे रहित होनेका और भी कोई उपाय है इसपर भगवान् आगेके दो श्लोकोंमें चार साधन बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.24।। अब तक किये गये विवेचन का सारांश यह है कि पुरुष स्वस्वरूप से
-नित्यमुक्त होते हुए भी प्रकृति के साथ तादात्म्य के कारण जीव बनकर संसार
-के दुखों को भोगता है। इसी तादात्म्य के कारण उत्पन्न वासनाओं के अनुरूप
-विभिन्न योनियों में उसे जन्म लेना पड़ता है। परन्तु; जो साधक साधन सम्पन्न
-होकर गुरु के उपदेश से प्रकृति; पुरुष उनके परस्पर सम्बन्ध तथा प्रकृति के
-विविध प्रकार के प्रभाव रखने वाले गुणों को तत्त्वत जान लेता है; वही
-वास्तव में ज्ञानी पुरुष है; जो सदा के लिए संसार के बन्धनों से मुक्त हो
-जाता है। किसी वस्तु को पूर्णत जानने के लिए हमें उससे विलग रहना चाहिए। यदि
-हम स्वयं ही किसी परिस्थिति में उलझे हुए हों; तो हम उसका वस्तुनिष्ठ
-अध्ययन नहीं कर सकते। अत प्रकृति के विकारों (देहादि) और गुणों (सुखदुखादि)
-को जानने के लिए हमें उन सबका द्रष्टा बनकर स्थित होना चाहिए; तभी हम
-सर्वाधिष्ठान परमात्मा का साक्षात्कार कर सकते हैं। इस अनन्तस्वरूप ब्रह्म
-को अपने आत्मस्वरूप से जानने का अर्थ ही अविद्या को नष्ट करना है। ऐसे
-पूर्ण ज्ञानी पुरुष का पुन प्रकृति के साथ मिथ्या तादात्म्य होने के लिए
-कोई कारण ही नहीं रह जाता है। इसलिए यहाँ भगवान् कहते हैं कि; सब प्रकार से
-रहते हुए भी उसका पुन जन्म नहीं होता है। इसका अभिप्राय यह है कि ज्ञानी
-पुरुष जगत् में कर्म करता हुआ भी सामान्य मनुष्यों के समान नईनई वासनाओं को
-उत्पन्न करके उनके बन्धन में नहीं आता है क्योंकि उसका अहंकार सर्वथा नष्ट
-हो चुका होता है। ब्रह्मवित् ब्रह्म ही बन जाता है और उसके समस्त कर्म नष्ट
-हो जाते हैं यह सभी उपनिषदों के द्वारा प्रतिपादित सत्य है। अब; आत्मदर्शन
-के लिए अनेक उपाय बताते हैं
+॥13.24॥ अब तक किये गये विवेचन का सारांश यह है कि पुरुष स्वस्वरूप से नित्यमुक्त होते हुए भी प्रकृति के साथ तादात्म्य के कारण जीव बनकर संसार के दुखों को भोगता है। इसी तादात्म्य के कारण उत्पन्न वासनाओं के अनुरूप विभिन्न योनियों में उसे जन्म लेना पड़ता है। परन्तु; जो साधक साधन सम्पन्न होकर गुरु के उपदेश से प्रकृति; पुरुष उनके परस्पर सम्बन्ध तथा प्रकृति के विविध प्रकार के प्रभाव रखने वाले गुणों को तत्त्वत जान लेता है; वही वास्तव में ज्ञानी पुरुष है; जो सदा के लिए संसार के बन्धनों से मुक्त हो जाता है। किसी वस्तु को पूर्णत जानने के लिए हमें उससे विलग रहना चाहिए। यदि हम स्वयं ही किसी परिस्थिति में उलझे हुए हों; तो हम उसका वस्तुनिष्ठ अध्ययन नहीं कर सकते। अत प्रकृति के विकारों (देहादि) और गुणों (सुखदुखादि) को जानने के लिए हमें उन सबका द्रष्टा बनकर स्थित होना चाहिए; तभी हम सर्वाधिष्ठान परमात्मा का साक्षात्कार कर सकते हैं। इस अनन्तस्वरूप ब्रह्म को अपने आत्मस्वरूप से जानने का अर्थ ही अविद्या को नष्ट करना है। ऐसे पूर्ण ज्ञानी पुरुष का पुन प्रकृति के साथ मिथ्या तादात्म्य होने के लिए कोई कारण ही नहीं रह जाता है। इसलिए यहाँ भगवान् कहते हैं कि; सब प्रकार से रहते हुए भी उसका पुन जन्म नहीं होता है। इसका अभिप्राय यह है कि ज्ञानी पुरुष जगत् में कर्म करता हुआ भी सामान्य मनुष्यों के समान नईनई वासनाओं को उत्पन्न करके उनके बन्धन में नहीं आता है क्योंकि उसका अहंकार सर्वथा नष्ट हो चुका होता है। ब्रह्मवित् ब्रह्म ही बन जाता है और उसके समस्त कर्म नष्ट हो जाते हैं यह सभी उपनिषदों के द्वारा प्रतिपादित सत्य है। अब; आत्मदर्शन के लिए अनेक उपाय बताते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.24।। इस प्रकार पुरुष और गुणों के सहित प्रकृति को जो मनुष्य जानता
-है, वह सब प्रकार से रहता हुआ (व्यवहार करता हुआ) भी पुन: नहीं जन्मता है।।
+॥13.24॥ इस प्रकार पुरुष और गुणों के सहित प्रकृति को जो मनुष्य जानता है, वह सब प्रकार से रहता हुआ (व्यवहार करता हुआ) भी पुन: नहीं जन्मता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+इस प्रकार पुरुषको और गुणोंके सहित प्रकृतिको जो मनुष्य तत्त्वसे जानता है[५_२३], वह सब प्रकारसे कर्तव्य-कर्म करता हुआ भी[६_२३] फिर नहीं जन्मता[७_२३]॥२३॥  
+सम्बन्ध—इस प्रकार गुणोंके सहित प्रकृति और पुरुषके ज्ञानका महत्त्व सुनकर यह इच्छा हो सकती है कि ऐसा ज्ञान कैसे होता है। इसलिये अब दो श्लोकोंद्वारा भिन्न-भिन्न अधिकारियोंके लिये तत्त्वज्ञानके भिन्न-भिन्न साधनोंका प्रतिपादन करते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.24॥ जो इस प्रकार पुरुष और प्रकृति तथा प्रकृति में स्थित गुणों के भेद को जानता है, वह मनुष्य सदा वर्तता हुआ भी दोबारा फिर मोहित नहीं होता ।
 </details>
 </details>
 

@@ -16,7 +16,7 @@ title = "20 न जायते"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/20_na_jAyate.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 न जायते म्रियते वा कदाचि  
 न्नायं भूत्वा भविता वा न भूयः।  
@@ -35,6 +35,7 @@ title = "20 न जायते"
 ॥2.20॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 अथ **विपश्चित्** (कठो. 1।2।18) इत्य् अधीतस्य,  
@@ -48,6 +49,7 @@ title = "20 न जायते"
 उक्तैर् एव हेतुभिर् नित्यत्वाद् अपरिणामित्वाद् आत्मनो जन्म-मरणादयः सर्व एवाचेतन-देह-धर्मा न सन्तीत्य् उच्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 As the self is eternal for the reasons mentioned (above), and hence free from modifications, it is said that all the attributes of the insentient (body) like birth, death etc., never touch the self.
@@ -79,6 +81,7 @@ As the self is eternal for the reasons mentioned (above), and hence free from mo
 तत्र **न जायते म्रियत** इति वर्तमानतया सर्वेषु देहेषु सर्वैर् अनुभूयमाने जन्म-मरणे **कदाचिद्** अप्य् आत्मानं न स्पृशतः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In this connection, as the statement, 'It is never born, It never dies' is in the present tense, it should be understood that the birth and death which are experienced by all in all bodies, do not touch the self.
@@ -101,6 +104,7 @@ In this connection, as the statement, 'It is never born, It never dies' is in th
 केषुचित् प्रजापति-प्रभृति-देहेष्व् आगमेनोपलभ्यमानं कल्पादौ जननं कल्पान्ते च मरणम् आत्मानं न स्पृशतीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The statement 'Having come into being once, It never ceases to be' means that this self, having emerged at the beginning of a Kalpa (one aeon of manifestation) will not cease to be at the end of the Kalpa (i.e., will emerge again at the beginning of the next Kalpa unless It is liberated). This is the meaning - that birth at the beginning of a Kalpa in bodies such as those of Brahman and others, and death at the end of a Kalpa as stated in the scriptures, do not touch the self.
@@ -133,6 +137,7 @@ The statement 'Having come into being once, It never ceases to be' means that th
 अतः सर्व-देह-गत आत्मा **अजः**, अत एव **नित्यः**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Hence, the selves in all bodies, are unborn, and therefore eternal.
@@ -148,6 +153,7 @@ Hence, the selves in all bodies, are unborn, and therefore eternal.
 **शाश्वतः** -- प्रकृतिवद् अविशद-सतत-परिणामैर् अपि नान्वीयते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is abiding, not connected, like matter, with invisible modifications taking place.
@@ -162,6 +168,7 @@ It is abiding, not connected, like matter, with invisible modifications taking p
 अतः **पुराणः** -- पुरातनो ऽपि नवः, सर्वदा अपूर्ववद् अनुभाव्य इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is primeval; the meaning is that It existed from time immemorial; It is even new i.e., It is capable of being experienced always as fresh.
@@ -183,6 +190,7 @@ It is primeval; the meaning is that It existed from time immemorial; It is even 
 अतः **शरीरे हन्यमाने** ऽपि **न हन्यते ऽयम्** आत्मा।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, when the body is slain the self is not slain.
@@ -197,7 +205,28 @@ Therefore, when the body is slain the self is not slain.
 
 <details><summary>Govindacharya</summary>
 
-'At no time is it (ātmā) born, nor doth it die. Having been (in the past), it cannot be that it is not going to be (in the future). It is birthless (aja), eternal (nitya), constant (ṣāṣvata), and ancient (purāṇa), and is never destroyed though the body be destroyed.'footnote{Cf. 'Na jāyate mriyate vā vipaschin-nāyaṃ kutaschin na babhūva kaschit, ajo nityaṣ ṣāṣvato-yam purāṇo nahanyate hanyamāne ṣarīre.' (Kat. Up. II-18).}
+'At no time is it (ātmā) born, nor doth it die. Having been (in the past), it cannot be that it is not going to be (in the future). It is birthless (aja), eternal (nitya), constant (ṣāṣvata), and ancient (purāṇa), and is never destroyed though the body be destroyed.'[^gov_v_2_20_1]
+
+[^gov_v_2_20_1]: Cf. 'Na jāyate mriyate vā vipaschin-nāyaṃ kutaschin na babhūva kaschit, ajo nityaṣ ṣāṣvato-yam purāṇo nahanyate hanyamāne ṣarīre.' (Kat. Up. II-18).
+
+For reasons set forth, the characteristics, which are natural to insentient (inert) bodies such as birth, death &c, do not pertain to ātmā, for it has no changes on account of its ternality. The bodily experiences known as birth and death do not affect ātmā, and hence the expressions "it is not born, nor doth it die." It cannot be said that having been before a kalpa[^gov_2_20_1], ātmā is not going to be after a kalpa. Such births and deaths, at beginnings and ends of kalpās, the Āgamās (Scriptures) say, as happening to Prajāpati[^gov_2_20_2] and others, are with reference to their bodies, but do not affect ātmā.
+
+[^gov_2_20_1]: Brahmā's age.
+
+[^gov_2_20_2]: The Lord of creatures, lit; meaning the four-faced Brahmā who is charged with the minor creations falling within the limits of a single globular system in the infinite kosmos, called brahmāṇḍa (or Brahmā's egg).
+
+Ātmā which pervades all bodies is therefore unborn (aja); and therefore it is eternal and constant. These two terms denote that like matter (prakṛiti), even its incessant subtle (or insensible) changes (in the stage before manifestation as the visible kosmos) do not affect ātmā.
+
+Purāṇa (ancient): is etymologically purāpi navaḥ, meaning 'old, yet new'; meaning that ātmā is such that though ancient or old, it is experiencable (or enjoyable) ever as new.
+
+Hence, though bodies may perish, never can perish ātmā.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“At any time, the Soul is never born and never dies. Having come into existence, the Soul continues to exist, and it is unborn, eternal, permanent and primeval. The Soul never dies when the body is dead.
+
+(All these Souls come into existence – will acquire a body at the beginning of a Kalpa – at the start of the day of the creator - the 4-faced-Brahma and will not disappear at the end of the Kalpa, but will emerge again at the beginning of the next Kalpa. This process continues until the Soul attains Liberation – Salvation and reaches the Lotus-Feet of the Supreme Lord Sriman-Narayana in Sri-VaikunTam).
 </details>
 </details>
 
@@ -208,382 +237,512 @@ Therefore, when the body is slain the self is not slain.
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥2.20॥  
+॥2.20॥   
   
 **न जायते** न उत्पद्यते जनि-लक्षणा वस्तु-विक्रिया  
-न आत्मनो विद्यते इत्य् अर्थः।  
-तथा **न म्रियते वा**।  
-वाशब्दः चार्थे।  
-न म्रियते च इति अन्त्या विनाश-लक्षणा विक्रिया प्रतिषिध्यते।  
-**कदाचिच्छ**ब्दः सर्व-विक्रिया-प्रतिषेधैः संबध्यते न कदाचित् जायते न कदाचित् म्रियते इत्य् एवम्।  
-यस्मात् **अयम्** आत्मा **भूत्वा** भवन-क्रियाम् अनुभूय पश्चात् **अभविता** अभावं गन्ता **  
-न भूयः** पुनः तस्मात् न म्रियते।  
-यो हि भूत्वा न भविता स म्रियत इत्युच्यते लोके।  
-वाशब्दात् न शब्दाच् च अयम् आत्मा अभूत्वा वा भविता देहवत् न भूयः।  
-तस्मात् न जायते।  
-यो हि अभूत्वा भविता स जायत इत्युच्यते।  
-नैवमात्मा।  
-अतो न जायते।  
-यस्माद् एवं तस्मात् **अजः** यस्मात् न म्रियते तस्मात् **नित्य**श्च।  
-यद्यपि आद्यन्तयोर् विक्रिययोः प्रतिषेधे सर्वा विक्रियाः प्रतिषिद्धा भवन्ति  
-तथापि मध्य-भाविनीनां विक्रियाणां स्व-शब्दैर् एव प्रतिषेधः कर्तव्यः  
-अनुक्तानाम् अपि यौवनादि-समस्त-विक्रियाणां प्रतिषेधो यथा स्यात् इत्य् आह **शाश्वत** इत्य्-आदिना।  
-शाश्वत इति अपक्षय-लक्षणा विक्रिया प्रतिषिध्यते।  
-शश्वद्-भवः शाश्वतः।  
-न अपक्षीयते स्वरूपेण निरवयवत्वात्।  
-नापि गुण-क्षयेण अपक्षयः निर्गुणत्वात्।  
-अपक्षय-विपरीतापि वृद्धि-लक्षणा विक्रिया प्रतिषिध्यते पुराण इति।  
-यो हि अवयवागमेन उपचीयते स वर्धते अभिनव इति च उच्यते।  
-**अयं** तु आत्मा निरवयवत्वात् पुरापि नव एवेति **पुराणः** न वर्धते इत्य् अर्थः।  
-तथा **न हन्यते**।  
-हन्तिः अत्र विपरिणामार्थे द्रष्टव्यः अपुनरुक्ततायै।  
-न विपरिणम्यते इत्य् अर्थः।  
-  
-**हन्यमाने** विपरिणम्यमाने ऽपि **शरीरे**।  
-अस्मिन् मन्त्रे षड् भाव-विकारा लौकिकवस्तु-विक्रिया आत्मनि प्रतिषिध्यन्ते।  
-सर्व-प्रकार-विक्रिया-रहित आत्मा इति वाक्यार्थः।  
-यस्माद् एवं तस्मात् उभौ तौ न विजानीतः  
-इति पूर्वेण मन्त्रेण अस्य संबन्धः॥  
-य एनं वेत्ति हन्तारम् इत्य्-अनेन मन्त्रेण हनन-क्रियायाः कर्ता कर्म च न भवति इति प्रतिज्ञाय न जायते इत्य्-अनेन अविक्रियत्वं हेतुम् उक्त्वा  
-प्रतिज्ञातार्थमुपसंहरति
-</details>
+न आत्मनो विद्यते इत्य् अर्थः।   
+तथा **न म्रियते वा**।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.20॥  
-  
-**न जायते** न उत्पद्यते जनिलक्षणा वस्तुविक्रिया न आत्मनो विद्यते इत्यर्थः। तथा **न म्रियते वा**। वाशब्दः चार्थे। न म्रियते च इति अन्त्या विनाशलक्षणा विक्रिया प्रतिषिध्यते। **कदाचिच्छ**ब्दः सर्वविक्रियाप्रतिषेधैः संबध्यते न कदाचित् जायते न कदाचित् म्रियते इत्येवम्। यस्मात् **अयम्** आत्मा **भूत्वा** भवनक्रियामनुभूय पश्चात् **अभविता** अभावं गन्ता **न भूयः** पुनः तस्मात् न म्रियते। यो हि भूत्वा न भविता स म्रियत इत्युच्यते लोके। वाशब्दात् न शब्दाच्च अयमात्मा अभूत्वा वा भविता देहवत् न भूयः। तस्मात् न जायते। यो हि अभूत्वा भविता स जायत इत्युच्यते। नैवमात्मा। अतो न जायते। यस्मादेवं तस्मात् **अजः** यस्मात् न म्रियते तस्मात् **नित्य**श्च। यद्यपि आद्यन्तयोर्विक्रिययोः प्रतिषेधे सर्वा विक्रियाः प्रतिषिद्धा भवन्ति तथापि मध्यभाविनीनां विक्रियाणां स्वशब्दैरेव प्रतिषेधः कर्तव्यः अनुक्तानामपि यौवनादिसमस्तविक्रियाणां प्रतिषेधो यथा स्यात् इत्याह **शाश्वत** इत्यादिना। शाश्वत इति अपक्षयलक्षणा विक्रिया प्रतिषिध्यते। शश्वद्भवः शाश्वतः। न अपक्षीयते स्वरूपेण निरवयवत्वात्। नापि गुणक्षयेण अपक्षयः निर्गुणत्वात्। अपक्षयविपरीतापि वृद्धिलक्षणा विक्रिया प्रतिषिध्यते पुराण इति। यो हि अवयवागमेन उपचीयते स वर्धते अभिनव इति च उच्यते। **अयं** तु आत्मा निरवयवत्वात् पुरापि नव एवेति **पुराणः** न वर्धते इत्यर्थः। तथा **न हन्यते**। हन्तिः अत्र विपरिणामार्थे द्रष्टव्यः अपुनरुक्ततायै। न विपरिणम्यते इत्यर्थः।  
-  
-**हन्यमाने** विपरिणम्यमानेऽपि **शरीरे**। अस्मिन् मन्त्रे षड् भावविकारा लौकिकवस्तुविक्रिया आत्मनि प्रतिषिध्यन्ते। सर्वप्रकारविक्रियारहित आत्मा इति वाक्यार्थः। यस्मादेवं तस्मात् उभौ तौ न विजानीतः इति पूर्वेण मन्त्रेण अस्य संबन्धः॥  
-य एनं वेत्ति हन्तारम् इत्यनेन मन्त्रेण हननक्रियायाः कर्ता कर्म च न भवति इति प्रतिज्ञाय न जायते इत्यनेन अविक्रियत्वं हेतुमुक्त्वा प्रतिज्ञातार्थमुपसंहरति
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.20 Na kadacit, neverl; is ayam, this One; jayate, born i.e. the Self
-has no change in the form of being born to which matter is subject ; va,
-and ( va is used in the sense of and); na mriyate, It never dies. By
-this is denied the final change in the form of destruction. The word
-(na) kadacit), never, is connected with the denial of all kinds of
-changes thus never, is It born never does It die, and so on. Since ayam,
-this Self; bhutva, having come to exist, having experienced the process
-of origination; na, will not; bhuyah, again; abhavita, cease to be
-thereafter, therefore It does not die. For, in common parlance, that
-which ceases to exist after coming into being is said to die. From the
-use of the word va, nor, and na, it is understood that, unlike the body,
-this Self does not again come into existence after having been
-non-existent. Therefore It is not born. For, the words, 'It is born',
-are used with regard to something which comes into existence after
-having been non-existent. The Self is not like this. Therfore It is not
-born. Since this is so, therefore It is ajah, birthless; and since It
-does not die, therefore It is nityah, eternal. Although all changes
-become negated by the denial of the first and the last kinds of changes,
-still changes occuring in the middle \[For the six kinds of changes see
-note under verse 2.10.-Tr.\] should be denied with their own respective
-terms by which they are implied. Therefore the text says sasvatah,
-undecaying,. so that all the changes, viz youth etc., which have not
-been mentioned may become negated. The change in the form of decay is
-denied by the word sasvata, that which lasts for ever. In Its own nature
-It does not decay because It is free from parts. And again, since it is
-without alities, there is no degeneration owing to the decay of any
-ality. Change in the form of growth, which is opposed to decay, is also
-denied by the word puranah, ancient. A thing that grows by the addition
-of some parts is said to increase and is also said to be new. But this
-Self was fresh even in the past due to Its partlessness. Thus It is
-puranah, i.e. It does not grow. So also, na hanyate, It is puranah, i.e.
-It does not grow. So also, na hanyate, It is not killed, It does not get
-transformed; even when sarire, the body; hanyamane, is killed,
-transformed. The verb 'to kill' has to be understood here in the sense
-of transformation, so that a tautology \[This verse has already
-mentioned 'death' in the first line. If the verb han, to kill, is also
-taken in the sense of killing, then a tautology is unavoidable.-Tr.\]
-may be avoided. In this mantra the six kinds of transformations, the
-material changes seen in the world, are denied in the Self. The meaning
-of the sentence is that the Self is devoid of all kinds of changes.
-Since this is so, therefore 'both of them do not know' this is how the
-present mantra is connected to the earlier mantra.
+2.20 Na kadacit, neverl; is ayam, this One; jayate, born i.e. the Self has no change in the form of being born to which matter is subject ; va, and ( va is used in the sense of and); na mriyate, It never dies.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.20॥ आत्मा निर्विकार कैसे है इसपर दूसरा मन्त्र ( इस प्रकार है )  
   
-यह आत्मा उत्पन्न नहीं होता अर्थात् उत्पत्तिरूप वस्तुविकार आत्मामें नहीं
-होता और यह मरता भी नहीं। वा शब्द यहाँ च के अर्थमें है।  
-मरता भी नहीं इस कथनसे विनाशरूप अन्तिम विकारका प्रतिषेध किया जाता है।  
-कदाचित् शब्द सभी विकारोंके प्रतिषेधके साथ सम्बन्ध रखता है। जैसे यह आत्मा
-न कभी जन्मता है न कभी मरता है इत्यादि।  
-जिससे कि यह आत्मा उत्पन्न होकर अर्थात् उत्पत्तिरूप विकारका अनुभव करके
-फिर अभावको प्राप्त होनेवाला नहीं है इसलिये मरता नहीं क्योंकि जो उत्पन्न
-होकर फिर नहीं रहता वह मरता है इस प्रकार लोकमें कहा जाता है।  
-वा शब्दसे और न शब्दसे यह भी पाया जाता है कि यह आत्मा शरीरकी भाँति पहले न
-होकर फिर होनेवाला नहीं है इसलिये यह जन्मता नहीं क्योंकि जो न होकर फिर
-होता है वहीं जन्मता है यह कहा जाता है। आत्मा ऐसा नहीं है इसलिये नहीं
-जन्मता।  
-ऐसा होनेके कारण आत्मा अज है और मरता नहीं इसलिये नित्य है।  
-यद्यपि आदि और अन्तके दो विकारोंके प्रतिषेधसे ( बीचके ) सभी विकारोंका
-प्रतिषेध हो जाता है तो भी बीचमें होनेवाले विकारोंका भी उनउन विकारोंके
-प्रतिषेधार्थक खासखास शब्दोंद्वारा प्रतिषेध करना उचित  
-  
-है। इसलिये ऊपर न कहे हुए जो यौवनादि सब विकार हैं उनका भी जिस प्रकार
-प्रतिषेध हो ऐसे भावको शाश्वत इत्यादि शब्दोंसे कहते हैं  
-सदा रहनेवालेका नाम शाश्वत है शाश्वत शब्दसे अपक्षय ( क्षय होना ) रूप
-विकारका प्रतिषेध किया जाता है क्योंकि आत्मा अवयवरहित है इस कारण स्वरूपसे
-उसका क्षय नहीं होता और निर्गुण होनेके कारण गुणोंके क्षयसे भी उसका क्षय
-नहीं होता।  
-पुराण इस शब्दसे अपक्षयके विपरीत जो वृद्धिरूप विकार है उसका भी प्रतिषेध
-किया जाता है। जो पदार्थ किसी अवयवकी उत्पत्तिसे पुष्ट होता है। वह बढ़ता
-है नया हुआ है ऐसे कहा जाता है परंतु यह आत्मा तो अवयवरहित होनेके कारण
-पहले भी नया था अतः पुराण है अर्थात् बढ़ता नहीं।  
-तथा शरीरका नाश होनेपर यानी विपरीत परिणामको प्राप्त हो जानेपर भी आत्मा
-नष्ट नहीं होता अर्थात् दुर्बलतादि अवस्थाको प्राप्त नहीं होता।  
-यहाँ हन्ति क्रियाका अर्थ पुनरुक्तिदोषसे बचनेके लिये विपरीत परिणाम समझना
-चाहिये इसलिये यह अर्थ हुआ कि आत्मा अपने स्वरूपसे बदलता नहीं।  
-इस मन्त्रमें लौकिक वस्तुओंमें होनेवाले छः भावविकारोंका आत्मामें अभाव
-दिखलाया जाता है। आत्मा सब प्रकारके विकारोंसे रहित है यह इस मन्त्रका
-वाक्यार्थ है।  
-ऐसा होनेके कारण वे दोनों ही ( आत्मस्वरूपको ) नहीं जानते। इस प्रकार पूर्व
-मन्त्रसे इसका सम्बन्ध है।
+यह आत्मा उत्पन्न नहीं होता अर्थात् उत्पत्तिरूप वस्तुविकार आत्मामें नहीं होता और यह मरता भी नहीं। वा शब्द यहाँ च के अर्थमें है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.20॥ तद् एव साधयितुं न जायते म्रियते वा
-विपश्चिद् इत्यादि-मन्त्रान्तरम् अवतारयति **कथम् इति।**
-सर्व-विक्रिया-राहित्य-प्रदर्शनेन हेतुं विशदयन्मन्त्रम् एव पठति **न जायत
-इति।** जन्म-मरण-विक्रिया-द्वय-प्रतिषेधं साधयति **नायम् इति।** अयम् आत्मा
-भूत्वा नाभविता न वा भूत्वा भूयो भवितेति योजना।  
-न केवलं
-विक्रिया-द्वयम् एवात्र निषिध्यते किंतु सर्वम् एव विक्रिया-जातमित्याह **अज
-इति।** वाच्यम् अर्थम् उक्त्वा विवक्षितम् अर्थम् आह **जनि-लक्षणेति।**
-विकल्पार्थत्वं व्यावर्तयति **वेति।** निष्पन्नम् अर्थं निर्दिशति
-**नेत्यादिना।** संबन्धमेवाभिनयति **न** **कदाचिद् इति।**
+॥2.20॥ तद् एव साधयितुं न जायते म्रियते वा विपश्चिद् इत्यादि-मन्त्रान्तरम् अवतारयति **कथम् इति।** सर्व-विक्रिया-राहित्य-प्रदर्शनेन हेतुं विशदयन्मन्त्रम् एव पठति **न जायत इति।** जन्म-मरण-विक्रिया-द्वय-प्रतिषेधं साधयति **नायम् इति।** अयम् आत्मा भूत्वा नाभविता न वा भूत्वा भूयो भवितेति योजना। न केवलं विक्रिया-द्वयम् एवात्र निषिध्यते किंतु सर्वम् एव विक्रिया-जातमित्याह **अज इति।** वाच्यम् अर्थम् उक्त्वा विवक्षितम् अर्थम् आह **जनि-लक्षणेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द आत्माविऱ्कु उऱ्पत्ति किडैयादु ऎऩ्बदु ऎऩ्ऩवॆऩ् ऱाल् उऱ्पत्तिरूब (जऩ्मरूब) वस्तु विगारमाऩदु आत्माविऱ्कु किडैयादु। मेलुम् मरणमुम् किडैयादु। वा ऎऩ्ऱ सप्तमाऩदु इङ्गु उम् ऎऩ्ऱअर्त्तत्तिल् वरुगिऱदु।
+
+</details>
+
+</details>
+
+  
+वाशब्दः चार्थे।   
+न म्रियते च इति अन्त्या विनाश-लक्षणा विक्रिया प्रतिषिध्यते।   
+**कदाचिच्छ**ब्दः सर्व-विक्रिया-प्रतिषेधैः संबध्यते न कदाचित् जायते न कदाचित् म्रियते इत्य् एवम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By this is denied the final change in the form of destruction. The word (na) kadacit), never, is connected with the denial of all kinds of changes thus never, is It born never does It die, and so on.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मरता भी नहीं इस कथनसे विनाशरूप अन्तिम विकारका प्रतिषेध किया जाता है। कदाचित् शब्द सभी विकारोंके प्रतिषेधके साथ सम्बन्ध रखता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विकल्पार्थत्वं व्यावर्तयति **वेति।** निष्पन्नम् अर्थं निर्दिशति **नेत्यादिना।** संबन्धमेवाभिनयति **न** **कदाचिद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मरणम् किडैयादु ऎऩ्बदाल् कडैसियाऩ विनास लक्षण माऩ विगारमुम् निरागरिक्कप्पडुगिऱदु।
+
+कदासित् ऒरुबॊऴुम् ऎऩ्ऱसप्तमाऩदु ऎल्ला विगारङ्गळैयुम् निषेदम् सॆय्वदिल् सम्बन्दिक्किऱदु। ऎव्वाऱु ऎऩिल् ऒरुबोदुम् पिऱप्पदिल्लै, ऒरुबोदुम् मरणमडैवदिल्लै ऎऩ्ऱु इव्वाऱु
+
+</details>
+
+</details>
+
+  
+यस्मात् **अयम्** आत्मा **भूत्वा** भवन-क्रियाम् अनुभूय पश्चात् **अभविता** अभावं गन्ता **  
+न भूयः** पुनः तस्मात् न म्रियते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since ayam, this Self; bhutva, having come to exist, having experienced the process of origination; na, will not; bhuyah, again; abhavita, cease to be thereafter, therefore It does not die.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे यह आत्मा न कभी जन्मता है न कभी मरता है इत्यादि। जिससे कि यह आत्मा उत्पन्न होकर अर्थात् उत्पत्तिरूप विकारका अनुभव करके फिर अभावको प्राप्त होनेवाला नहीं है इसलिये मरता नहीं क्योंकि जो उत्पन्न होकर फिर नहीं रहता वह मरता है इस प्रकार लोकमें कहा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 अन्त्य-विक्रियाभावे हेतुत्वेन नायम् इत्यादि व्याचष्टे **यस्माद् इति।**
-उक्तम् एव व्यनक्ति **यो हीति।** आत्मनि तु भूत्वा पुनर्भवनाभावान् नास्ति
-मृत्युर् इत्यर्थः।  
-आत्मनो जन्माभावे ऽपि हेतुर् इहैव विवक्षित इत्य् आह
-**वा शब्दाद् इति।** अभूत्वेति च्छेदः।  
-देहवद् इति व्यतिरेकोदाहरणम्।
-उक्तम् एवार्थं साधयति **यो हीति।** जन्माभावे
-तत्-पूर्विकास्तित्व-विक्रियापि नात्मनोऽस्तीत्याह **यस्माद् इति।**
-प्राण-वियोगाद् आत्मनो मृतेर् अभावे सावशेषनाशाभाववन्निरवशेषनाशाभावो ऽपि
-सिध्यतीत्याह **यस्माद् इति।** ननु  
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इन्द आत्मावाऩदु उण्डागि ऎऩ्ऱाल् उऱ्पत्ति रूब विगारत्तै अऩुबवित्तु अदऩ्बिऩ् इल्लामल् पोवदाग इल्लैयो अदऩाल् अदऱ्कु मरणमाऩदु किडैयादु। एऩॆऩिल् उण्डागि इल्लामल् पोवदैत्ताऩ् मरणम् ऎऩ्ऱु उलगत्तिल् कूऱप्पडुगिऱदु।
+
+</details>
+
+</details>
+
   
-जन्म-नाशयोर् निषेधे तद् अन्तर्गतानां विक्रियान्तराणाम् अपि
-निषेध-सिद्धेस् तन्-निषेधार्थं न पृथक् प्रयतितव्यम् इति तत्राह **यद्य् अपीति।**
-स्व-शब्दैः मध्य-वर्ति-विक्रिया-निषेध-वाचकैर् इति यावत्।  
-आर्थिके ऽपि निषेधे
-निषेधस्य सिद्धतया शाब्दो निषेधो न पृथग्-अर्थवानित्याशङ्क्याह
-**अनुक्तानाम् इति।** नित्य-शब्देन शाश्वत-शब्दस्य पौनरुक्त्यं
-परिहरन्व्याकरोति **शाश्वत इत्य्-आदिना।** अपक्षयो हि स्वरूपेण वा
-स्याद् गुणापचयतो वेति विकल्प्य क्रमेण दूषयति **नेत्यादिना।**
-पुराण-पदस्यागतार्थत्वं कथयति **अपक्षयेति।** तद् एव स्फुटयति **यो
-हीति।** न म्रियते वेत्य्-अनेन चतुर्थ-पादस्य पौनरुक्त्यमाशङ्क्य व्याचष्टे
-**तथेत्यादिना।** ननु हिंसार्थो हन्तिः श्रूयते तत्कथं विपरिणामो
-निषिध्यते तत्राह **हन्तिर् इति।** हिंसार्थत्व-संभवे किम् इत्यर्थान्तरं
-हन्तेर् इष्यते तत्राह **अपुनरुक्तताया** **इति।** हिंसार्थत्वे
-मृति-निषेधेन पौनरुक्त्यं स्यात् तन्-निषेधार्थं
-विपरिणामार्थत्वम् एष्टव्यम् इत्यर्थः।  
+यो हि भूत्वा न भविता स म्रियत इत्युच्यते लोके।   
+वाशब्दात् न शब्दाच् च अयम् आत्मा अभूत्वा वा भविता देहवत् न भूयः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For, in common parlance, that which ceases to exist after coming into being is said to die. From the use of the word va, nor, and na, it is understood that, unlike the body, this Self does not again come into existence after having been non-existent.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वा शब्दसे और न शब्दसे यह भी पाया जाता है कि यह आत्मा शरीरकी भाँति पहले न होकर फिर होनेवाला नहीं है इसलिये यह जन्मता नहीं क्योंकि जो न होकर फिर होता है वहीं जन्मता है यह कहा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तम् एव व्यनक्ति **यो हीति।** आत्मनि तु भूत्वा पुनर्भवनाभावान् नास्ति मृत्युर् इत्यर्थः। आत्मनो जन्माभावे ऽपि हेतुर् इहैव विवक्षित इत्य् आह **वा शब्दाद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वा ऎऩ्ऱसप्तत्तिऩालुम् न ऎऩ्ऱसप्तत्तिऩालुम् इन्द आत्मा तेहत्तैप् पोल् मुदलिल् इल्लामल् इरुन्दु पिऩ्बु इरुत् तलै अडैयविल्लै। आगैयाल् अदऱ्कु जऩ्ममाऩदु इल्लै। उलगिल् ऎदु इल्लामल् इरुन्दु उण्डागिऱदो अदैप् पिऱप्पु ऎऩ्ऱु सॊल्लुवर्। अव्वाऱु आत्मा इल्ला तदिऩाल् अदऱ्कु पिऱप्पु किडैयादु।
+
+</details>
+
+</details>
+
   
-पूर्वावस्थात्यागेनावस्थान्तरापत्तिर् विपरिणामस्तद्-अर्थश् चेद् अत्र हन्तिर् इष्यते
-तदा निष्पन्नम् अर्थम् आह **नेति।** न जायत इत्यादि-मन्त्रार्थमुपसंहरति
-**अस्मिन्निति।** षण्णां विकाराणामात्मनि प्रतिषेधे फलितम् आह
-**सर्वेति।** आत्मनः  
+तस्मात् न जायते।   
+यो हि अभूत्वा भविता स जायत इत्युच्यते।   
+नैवमात्मा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore It is not born.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अभूत्वेति च्छेदः। देहवद् इति व्यतिरेकोदाहरणम्। उक्तम् एवार्थं साधयति **यो हीति।**
+
+</details>
+
+</details>
+
+  
+अतो न जायते।   
+यस्माद् एवं तस्मात् **अजः** यस्मात् न म्रियते तस्मात् **नित्य**श्च।   
+यद्यपि आद्यन्तयोर् विक्रिययोः प्रतिषेधे सर्वा विक्रियाः प्रतिषिद्धा भवन्ति  
+तथापि मध्य-भाविनीनां विक्रियाणां स्व-शब्दैर् एव प्रतिषेधः कर्तव्यः  
+अनुक्तानाम् अपि यौवनादि-समस्त-विक्रियाणां प्रतिषेधो यथा स्यात् इत्य् आह **शाश्वत** इत्य्-आदिना।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For, the words, 'It is born', are used with regard to something which comes into existence after having been non-existent. The Self is not like this. Therfore It is not born. Since this is so, therefore It is ajah, birthless; and since It does not die, therefore It is nityah, eternal. Although all changes become negated by the denial of the first and the last kinds of changes, still changes occuring in the middle \[For the six kinds of changes see note under verse 2.10.-Tr.\] should be denied with their own respective terms by which they are implied.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आत्मा ऐसा नहीं है इसलिये नहीं जन्मता। ऐसा होनेके कारण आत्मा अज है और मरता नहीं इसलिये नित्य है। यद्यपि आदि और अन्तके दो विकारोंके प्रतिषेधसे ( बीचके ) सभी विकारोंका प्रतिषेध हो जाता है तो भी बीचमें होनेवाले विकारोंका भी उनउन विकारोंके प्रतिषेधार्थक खासखास शब्दोंद्वारा प्रतिषेध करना उचित  
+  
+है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+जन्माभावे तत्-पूर्विकास्तित्व-विक्रियापि नात्मनोऽस्तीत्याह **यस्माद् इति।** प्राण-वियोगाद् आत्मनो मृतेर् अभावे सावशेषनाशाभाववन्निरवशेषनाशाभावो ऽपि सिध्यतीत्याह **यस्माद् इति।** ननु  
+  
+जन्म-नाशयोर् निषेधे तद् अन्तर्गतानां विक्रियान्तराणाम् अपि निषेध-सिद्धेस् तन्-निषेधार्थं न पृथक् प्रयतितव्यम् इति तत्राह **यद्य् अपीति।** स्व-शब्दैः मध्य-वर्ति-विक्रिया-निषेध-वाचकैर् इति यावत्। आर्थिके ऽपि निषेधे निषेधस्य सिद्धतया शाब्दो निषेधो न पृथग्-अर्थवानित्याशङ्क्याह **अनुक्तानाम् इति।** नित्य-शब्देन शाश्वत-शब्दस्य पौनरुक्त्यं परिहरन्व्याकरोति **शाश्वत इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इव्वाऱु (पिऱप्पऱ्ऱदाय्) इरुक्किऱदो अदऩाल् अज:, ऎदऩाल् मरणम् इल्लैयो अदऩाल् नित्तियम्
+
+आदियिलुम् मुडिविलुम् उळ्ळ विगारङ्गळै (जऩ्म, मरणङ्गळै) नीक्किविट्टाल् नडुविल् उळ्ळ मऱ्ऱविगारङ्गळुम् (कौमार मुदलियवै) नीक्किविट्टदाग आगुम्। आऩालुम् कूऱप्पडाद अन्द नडुविल् उळ्ळ विगारङ्गळैप् पोक्कुवदऱ्कु अदऩुडैय सप्तत्तिऩालुम्, अदऩ् अर्त्तदिऩालुम् यौवऩ मुदलिय ऎल्ला विगारङ्गळैयुम् ऎव्वाऱु पिरदिषेदम् (नीक्कम्) सॆय्य मुडियुमो अव्वाऱे(असैदल् मुदलिय) मऱ्ऱविगारङ् गळैयुम् (सास्वद) मुदलिय सप्तङ्गळाल् कूऱुगिऱार्।
+
+</details>
+
+</details>
+
+  
+शाश्वत इति अपक्षय-लक्षणा विक्रिया प्रतिषिध्यते।   
+शश्वद्-भवः शाश्वतः।   
+न अपक्षीयते स्वरूपेण निरवयवत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore the text says sasvatah, undecaying,. so that all the changes, viz youth etc., which have not been mentioned may become negated. The change in the form of decay is denied by the word sasvata, that which lasts for ever.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये ऊपर न कहे हुए जो यौवनादि सब विकार हैं उनका भी जिस प्रकार प्रतिषेध हो ऐसे भावको शाश्वत इत्यादि शब्दोंसे कहते हैं  
+सदा रहनेवालेका नाम शाश्वत है शाश्वत शब्दसे अपक्षय ( क्षय होना ) रूप विकारका प्रतिषेध किया जाता है क्योंकि आत्मा अवयवरहित है इस कारण स्वरूपसे उसका क्षय नहीं होता और निर्गुण होनेके कारण गुणोंके क्षयसे भी उसका क्षय नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अपक्षयो हि स्वरूपेण वा स्याद् गुणापचयतो वेति विकल्प्य क्रमेण दूषयति **नेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदुम् (ऒरे पडित्ताय्) इरुप्पदै साच्वदम् ऎऩ्गिऱोम्। (साच्वद) ऎऩ्ऱसप्तत्तिऩाल् क्षयमागक्कूडिय विगारमाऩदु मऱुक्कप्पडुगिऱदु। एऩ् ऎऩिल् आत्मावाऩदु अवयवम् अऱ्ऱदिऩ् कारणत्तिऩाले अदऩुडैय स्वरूबत्तिऱ्कु नासमाऩदु (क्षयमाऩदु) एऱ्पडादु। मेलुम् निर्गुणमाय् इरुप्पदिऩाल् कुणत्तिऩालुम् अदऱ्कु क्षयमाऩदु (कुऱैवाऩदु) एऱ्पडादु।
+
+</details>
+
+</details>
+
+  
+नापि गुण-क्षयेण अपक्षयः निर्गुणत्वात्।   
+अपक्षय-विपरीतापि वृद्धि-लक्षणा विक्रिया प्रतिषिध्यते पुराण इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In Its own nature It does not decay because It is free from parts.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पुराण इस शब्दसे अपक्षयके विपरीत जो वृद्धिरूप विकार है उसका भी प्रतिषेध किया जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पुराण-पदस्यागतार्थत्वं कथयति **अपक्षयेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेय्दलुक्कु विबरीदमाऩ विरुत्ति (वळर्दल्) ऎऩ्ऱ लक्षणत्तै उडैय विगारत्तै (पुराण) ऎऩ्ऱ सप्तमाऩदु विळक्कुगिऱदु। ऎन्दबदार्त्तत्तिऩदु अवयवमाऩदु उत्पत्तियागि, पॆरिदागि वळर्गिऱदो अदै (अबिनव) ऎऩ्ऱु कूऱप्पडुगिऱदु। इन्द आत्मावाऩदु निरवयमाय् इरुप्पदाल् मुऩ्ऩालुम् पुदिदागवे इरुन्ददु ऎऩ्बदाल् अदु (पुराण) ऎऩप्पडुगिऱदु। आगैयाल् अदऱ्कु वळर्च्चि ऎऩ्बदिल्लै।
+
+</details>
+
+</details>
+
+  
+यो हि अवयवागमेन उपचीयते स वर्धते अभिनव इति च उच्यते।   
+**अयं** तु आत्मा निरवयवत्वात् पुरापि नव एवेति **पुराणः** न वर्धते इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And again, since it is without alities, there is no degeneration owing to the decay of any ality. Change in the form of growth, which is opposed to decay, is also denied by the word puranah, ancient. A thing that grows by the addition of some parts is said to increase and is also said to be new. But this Self was fresh even in the past due to Its partlessness. Thus It is puranah, i.e.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो पदार्थ किसी अवयवकी उत्पत्तिसे पुष्ट होता है। वह बढ़ता है नया हुआ है ऐसे कहा जाता है परंतु यह आत्मा तो अवयवरहित होनेके कारण पहले भी नया था अतः पुराण है अर्थात् बढ़ता नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् एव स्फुटयति **यो हीति।**
+
+</details>
+
+</details>
+
+  
+तथा **न हन्यते**।   
+हन्तिः अत्र विपरिणामार्थे द्रष्टव्यः अपुनरुक्ततायै।   
+न विपरिणम्यते इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It does not grow. So also, na hanyate, It is puranah, i.e.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा शरीरका नाश होनेपर यानी विपरीत परिणामको प्राप्त हो जानेपर भी आत्मा नष्ट नहीं होता अर्थात् दुर्बलतादि अवस्थाको प्राप्त नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न म्रियते वेत्य्-अनेन चतुर्थ-पादस्य पौनरुक्त्यमाशङ्क्य व्याचष्टे **तथेत्यादिना।** ननु हिंसार्थो हन्तिः श्रूयते तत्कथं विपरिणामो निषिध्यते तत्राह **हन्तिर् इति।** हिंसार्थत्व-संभवे किम् इत्यर्थान्तरं हन्तेर् इष्यते तत्राह **अपुनरुक्तताया** **इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सरीरम् नासमुम् (विगारमुम्) माऱुबाडुम् अडैन्दालुम् आत्मा नासमुम्, विगारमुम् अडैयादु।
+
+इङ्गु (हऩ्दि) कॊल्लुदल् ऎऩ्ऱगिरियैयैक् कूऱुम् सॊल्लाऩदु पुऩरुक्ति (सॊल्लुदलै सॊल्लुदल्) तोषम् उण्डागवण् णम् परिणामत्तै कुऱिक्किऱदु ऎऩ्ऱु अऱिय वेण्डुम्। आत्मा ऒरुबोदुम् तऩ्निलैयिलिरुन्दु माऱुबडुवदिल्लै ऎऩ्ऱु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+  
+**हन्यमाने** विपरिणम्यमाने ऽपि **शरीरे**।   
+अस्मिन् मन्त्रे षड् भाव-विकारा लौकिकवस्तु-विक्रिया आत्मनि प्रतिषिध्यन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It does not grow. So also, na hanyate, It is not killed, It does not get transformed; even when sarire, the body; hanyamane, is killed, transformed. The verb 'to kill' has to be understood here in the sense of transformation, so that a tautology \[This verse has already mentioned 'death' in the first line. If the verb han, to kill, is also taken in the sense of killing, then a tautology is unavoidable.-Tr.\] may be avoided. In this mantra the six kinds of transformations, the material changes seen in the world, are denied in the Self.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+हिंसार्थत्वे मृति-निषेधेन पौनरुक्त्यं स्यात् तन्-निषेधार्थं विपरिणामार्थत्वम् एष्टव्यम् इत्यर्थः। पूर्वावस्थात्यागेनावस्थान्तरापत्तिर् विपरिणामस्तद्-अर्थश् चेद् अत्र हन्तिर् इष्यते तदा निष्पन्नम् अर्थम् आह **नेति।** न जायत इत्यादि-मन्त्रार्थमुपसंहरति **अस्मिन्निति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द मन्दिरत्तिल् लौगिग विषयङ्गळिल् तोऩ्ऱुम् षट्पाव विगारङ्गळुम् आत्माविडत्तिल् मऱुक्कप्पट्टुळ्ळऩ। ऎल्ला विदमागवुम् इन्द आत्मा विगारङ्गळ् अऱ्ऱदु ऎऩ्बदु इम् मन्दिरत्तिऩ् वाक्कियार्त्तमागुम्।
+
+</details>
+
+</details>
+
+  
+सर्व-प्रकार-विक्रिया-रहित आत्मा इति वाक्यार्थः।   
+यस्माद् एवं तस्मात् उभौ तौ न विजानीतः  
+इति पूर्वेण मन्त्रेण अस्य संबन्धः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The meaning of the sentence is that the Self is devoid of all kinds of changes.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ हन्ति क्रियाका अर्थ पुनरुक्तिदोषसे बचनेके लिये विपरीत परिणाम समझना चाहिये इसलिये यह अर्थ हुआ कि आत्मा अपने स्वरूपसे बदलता नहीं। इस मन्त्रमें लौकिक वस्तुओंमें होनेवाले छः भावविकारोंका आत्मामें अभाव दिखलाया जाता है। आत्मा सब प्रकारके विकारोंसे रहित है यह इस मन्त्रका वाक्यार्थ है। ऐसा होनेके कारण वे दोनों ही ( आत्मस्वरूपको ) नहीं जानते। इस प्रकार पूर्व मन्त्रसे इसका सम्बन्ध है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+षण्णां विकाराणामात्मनि प्रतिषेधे फलितम् आह **सर्वेति।** आत्मनः  
   
 सर्व-विक्रिया-राहित्ये ऽपि किमायातमित्याशङ्क्याह **यस्माद् इति।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इव्वाऱो अदऩाल् अन्द इरुवरुम् (आत्म स्वरूबत्तै) सरियाग अऱिन्दवर् आगार् ऎऩ्ऱु इदऱ्कु मुन्दिय मन्दिरत्तुडऩ् इन्द मन्दिरत्तै सम्बन्दम् सॆय्य वेण्डुम्।
+
+</details>
+
+</details>
+
+  
+य एनं वेत्ति हन्तारम् इत्य्-अनेन मन्त्रेण हनन-क्रियायाः कर्ता कर्म च न भवति इति प्रतिज्ञाय न जायते इत्य्-अनेन अविक्रियत्वं हेतुम् उक्त्वा  
+प्रतिज्ञातार्थमुपसंहरति
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since this is so, therefore 'both of them do not know' this is how the present mantra is connected to the earlier mantra.
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(अ।कै) (य एऩम् वेत्ति हन्दारम्) ऎऩ्ऱ मन्दिरत्तिऩाल् कॊल्लुदल् ऎऩ्ऱसॆयलुक्कु कर्त्तावुम्, कर्ममुम् (कर्त्तावुम्, सॆयप्पडुबॊरुळुम्) आगा ऎऩ्ऱबिरदिक्ञै सॆय्दु न जायदे ऎऩ्ऱ च्लोगत्तिऩाल् (आत्माविऱ्कु) निर्विगार तऩ्मैयिऩ् कारणत्तैक् कूऱियुम् पिरिदिक्ञै सॆय्द विषयत्तैक् कूऱियुम् मुडिवु सॆय्गिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.20॥ नायं हन्ति न हन्यत इत्य् उक्तं तत्र न हन्यत इत्य् एतद् उपपादयति
-तत्रस्थेनैव द्वितीयेन मन्त्रेण **न जायत इति।** अयं आत्मा कदाचित् न
-जायते अभिनवो नोत्पद्यते।  
-न वा म्रियते निरन्वयो न नश्यति।
-तार्किकाभिमतघटवत्।  
-तत्र क्रमेण हेतु-द्वयम् **अजो नित्य इति।** अजत्वान्न
-जायते।  
+॥2.20॥ नायं हन्ति न हन्यत इत्य् उक्तं तत्र न हन्यत इत्य् एतद् उपपादयति तत्रस्थेनैव द्वितीयेन मन्त्रेण **न जायत इति।** अयं आत्मा कदाचित् न जायते अभिनवो नोत्पद्यते।  
+न वा म्रियते निरन्वयो न नश्यति। तार्किकाभिमतघटवत्।  
+तत्र क्रमेण हेतु-द्वयम् **अजो नित्य इति।** अजत्वान्न जायते।  
 नित्यत्वाच् च न वा म्रियत इत्य् अर्थः।  
-अस्तु तर्हि
-क्षणिक-विज्ञान-धारारूपः।
-तस्याविज्ञान-वादिभिर् अजत्व–नित्यत्वाभ्युपगमादित्याशङ्क्याह **भूत्वा भविता
-वा न भूय इति।** अयम् इत्य् अनुवर्तते।  
+अस्तु तर्हि क्षणिक-विज्ञान-धारारूपः। तस्याविज्ञान-वादिभिर् अजत्व–नित्यत्वाभ्युपगमादित्याशङ्क्याह **भूत्वा भविता वा न भूय इति।** अयम् इत्य् अनुवर्तते।  
 अयं भूत्वा भूयो भविता न।  
-भूयो ऽसकृत्
-भूत्वा भवितेति भवन-क्रिया-द्वयस्य क्त्वाप्रत्ययोक्तं समान-कर्तृत्वं
-धारैक्याभिप्रायेण।  
-भूत्वैव भविता न तु भूत्वा स्थित्वा विनश्यति।
-तार्किकाणां हि
-विज्ञानमुत्पत्तिस्थितिनाशक्षणव्यापित्वात्ति्रक्षणावस्थायि।  
-विज्ञान-वादिना
-तु पूर्वस्य नाशक्षण एवोत्तरस्योत्पत्तिक्षणः  
-स एव तस्य स्थिति-क्षणश् चेति
-क्षणिकत्वाद् विज्ञानानां भवन-क्रिया-द्वयस्याव्यवधानाद् भूत्वा
-भवितेत्युक्तम्।  
+भूयो ऽसकृत् भूत्वा भवितेति भवन-क्रिया-द्वयस्य क्त्वाप्रत्ययोक्तं समान-कर्तृत्वं धारैक्याभिप्रायेण।  
+भूत्वैव भविता न तु भूत्वा स्थित्वा विनश्यति। तार्किकाणां हि विज्ञानमुत्पत्तिस्थितिनाशक्षणव्यापित्वात्ति्रक्षणावस्थायि।  
+विज्ञान-वादिना तु पूर्वस्य नाशक्षण एवोत्तरस्योत्पत्तिक्षणः  
+स एव तस्य स्थिति-क्षणश् चेति क्षणिकत्वाद् विज्ञानानां भवन-क्रिया-द्वयस्याव्यवधानाद् भूत्वा भवितेत्युक्तम्।  
 तादृशोऽप्ययं न यतः शाश्वतः शश्वद् एक-रूपः।  
-योऽहं बाल्ये
-पितरावन्वभूवं सो ऽहं स्थाविरे प्रणप्तॄननुभवामीति
-बाल्य-स्थाविरयोर् आत्मैक्य-प्रत्यभिज्ञानात्।  
-न च सादृश्यात् प्रत्यभिज्ञानम्।
-सादृश्यग्-रहीतुः स्थिरस्याभावात्।  
-यद् वा जन्म-मरण-हीनो ऽपि धर्मान्तर-विशिष्टः
-पूर्वं भूत्वा पुनर् धर्मान्तर-विशिष्टो भवति इत्य् अपि न।  
-भूत्वैव भविता
-नत्व-भूत्वेति योजना।  
-अर्हता हि शरीर-परिमाणमात्मानमभ्युपगच्छन्तो
-नित्यस्यैवात्मनः क्रमेण  
+योऽहं बाल्ये पितरावन्वभूवं सो ऽहं स्थाविरे प्रणप्तॄननुभवामीति बाल्य-स्थाविरयोर् आत्मैक्य-प्रत्यभिज्ञानात्।  
+न च सादृश्यात् प्रत्यभिज्ञानम्। सादृश्यग्-रहीतुः स्थिरस्याभावात्।  
+यद् वा जन्म-मरण-हीनो ऽपि धर्मान्तर-विशिष्टः पूर्वं भूत्वा पुनर् धर्मान्तर-विशिष्टो भवति इत्य् अपि न।  
+भूत्वैव भविता नत्व-भूत्वेति योजना।  
+अर्हता हि शरीर-परिमाणमात्मानमभ्युपगच्छन्तो नित्यस्यैवात्मनः क्रमेण  
   
-व्युत्क्रमेण वा मशकम् अनुज-मतं-गज-शरीर-प्राप्तौ परिमाण-भेदं मन्यमाना
-भूतस्यैवात्मनो विशेषणी-भूत-परिमाण-भवनाद् औपचारिकं भवनमभ्युपगच्छन्ति तद् अपि न।
-शाश्वतत्वाद् एव उपचयापचयवतो मध्यम-परिमाणस्य वस्तुनो नित्यत्वायोगात्।  
-अनेनैव
-सुख-दुःखादिधर्मान्तरोत्पत्त्य्-आत्मनो भाक्तं भूत्वा भवनं प्रत्याख्येयम्।
-नहि दुःखादिधर्मिणः स्व-नाशम् अन्तरेण  
+व्युत्क्रमेण वा मशकम् अनुज-मतं-गज-शरीर-प्राप्तौ परिमाण-भेदं मन्यमाना भूतस्यैवात्मनो विशेषणी-भूत-परिमाण-भवनाद् औपचारिकं भवनमभ्युपगच्छन्ति तद् अपि न। शाश्वतत्वाद् एव उपचयापचयवतो मध्यम-परिमाणस्य वस्तुनो नित्यत्वायोगात्।  
+अनेनैव सुख-दुःखादिधर्मान्तरोत्पत्त्य्-आत्मनो भाक्तं भूत्वा भवनं प्रत्याख्येयम्। नहि दुःखादिधर्मिणः स्व-नाशम् अन्तरेण  
 अत्यन्तिक-दुःखोच्छेदः संभवति।  
-घटादौ
-यावद्-रूप-नाशादर्शनात्।  
-नन्व् अजत्वं नित्यत्वं शाश्वत्वं चाकाशेऽप्यस्ति अत आह
-**पुराण इति।** पुरा वियदादिसृष्टेः प्राग् अपि नव एव।  
-एतेन
-अपक्षयादि-धर्मराहित्यान्मुख्यमजत्वादिकं आत्मन एव वियदादेस्त्व-मुख्यं तद् इति
-दर्शितम्।  
+घटादौ यावद्-रूप-नाशादर्शनात्।  
+नन्व् अजत्वं नित्यत्वं शाश्वत्वं चाकाशेऽप्यस्ति अत आह **पुराण इति।** पुरा वियदादिसृष्टेः प्राग् अपि नव एव।  
+एतेन अपक्षयादि-धर्मराहित्यान्मुख्यमजत्वादिकं आत्मन एव वियदादेस्त्व-मुख्यं तद् इति दर्शितम्।  
 अतएव शरीरे हन्यमाने न हन्यते।  
 भाष्ये तु वाशब्दश् चार्थे।  
-न
-जायते म्रियते चेत्य् अर्थः।  
-तत्रोपपत्तिः अयं न भूत्वा अनुत्पद्य न भविता
-घटादि-वदतो न जायते।  
+न जायते म्रियते चेत्य् अर्थः।  
+तत्रोपपत्तिः अयं न भूत्वा अनुत्पद्य न भविता घटादि-वदतो न जायते।  
 अथवा नञः पूर्वान्वयित्वं न जायते न वा म्रियत इति।  
-यतो
-भूत्वा अभविता घटवद् विनाशी न अतो न म्रियत इति।  
-शाश्वतः पुराण
-इत्य् एताभ्यामुपचयापचयौ निषिध्येते  
-इति न हन्यते न विपरिणम्यत इति च
-व्याख्यातम्।  
+यतो भूत्वा अभविता घटवद् विनाशी न अतो न म्रियत इति।  
+शाश्वतः पुराण इत्य् एताभ्यामुपचयापचयौ निषिध्येते  
+इति न हन्यते न विपरिणम्यत इति च व्याख्यातम्।  
 केचिद् एवम् आहुः।  
 न जायते म्रियत इति प्रतिज्ञा।  
-कदाचिद् इत्यादिना
-तस्या उपपादनम्।  
+कदाचिद् इत्यादिना तस्या उपपादनम्।  
 अज इत्य्-आदिर् उपसंहार इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.20॥ जायते ऽस्ति वर्धते विपरिणमते ऽपक्षीयते विनश्यति इति
-यास्कोक्तान्षड्भावविकारानात्मनि निराकुर्वंस्तस्याविक्रियत्वं साधयति
-**नेति।** कदाचित् पदं सर्व-विक्रिया-प्रतिषेधैः पदैः संबन्धनीयम्।  
-न
-कदाचिज्जायते यतो ऽयमात्मा न भूत्वा भूयः पुनर् भविता न यस्माच् च भूत्वा
-भवन-क्रियाम् अनुभूय भूयोऽभविता ऽभावं गन्ता वा न तस्मान्न कदाचिन्म्रियते च।
-वाशब्दश् चार्थे।  
-यद् वा अयं ना पुरुषो भूत्वा पुनर् भविता न अस्ति
-विक्रिय-योग्यो न च भवतीत्यर्थः।  
-अस्मिन् पक्षे द्वितीयो ऽपि वाशब्दश् चार्थे।
-उक्त-रीत्या ना अयम् इति च्छेते पूर्वन-कारस्य म्रियते इत्य् अनेन संबन्धः।  
-न
-अयम् इति च्छेदे त्वस्येति बोध्यम्।  
-भाष्यकृद्भिस्तु
-सुगमत्वाद् अयम् अर्थस् त्यक्तः।  
+॥2.20॥ जायते ऽस्ति वर्धते विपरिणमते ऽपक्षीयते विनश्यति इति यास्कोक्तान्षड्भावविकारानात्मनि निराकुर्वंस्तस्याविक्रियत्वं साधयति **नेति।** कदाचित् पदं सर्व-विक्रिया-प्रतिषेधैः पदैः संबन्धनीयम्।  
+न कदाचिज्जायते यतो ऽयमात्मा न भूत्वा भूयः पुनर् भविता न यस्माच् च भूत्वा भवन-क्रियाम् अनुभूय भूयोऽभविता ऽभावं गन्ता वा न तस्मान्न कदाचिन्म्रियते च। वाशब्दश् चार्थे।  
+यद् वा अयं ना पुरुषो भूत्वा पुनर् भविता न अस्ति विक्रिय-योग्यो न च भवतीत्यर्थः।  
+अस्मिन् पक्षे द्वितीयो ऽपि वाशब्दश् चार्थे। उक्त-रीत्या ना अयम् इति च्छेते पूर्वन-कारस्य म्रियते इत्य् अनेन संबन्धः।  
+न अयम् इति च्छेदे त्वस्येति बोध्यम्।  
+भाष्यकृद्भिस्तु सुगमत्वाद् अयम् अर्थस् त्यक्तः।  
 यतो न जायतेऽतोऽजः यतो न म्रियते ऽतो नित्यः।  
-ये
-त्वन्ये अस्तु तर्हि क्षणिक-विज्ञान-धारारुपः तस्य
-विज्ञान-वादिभिर् अजत्व-नित्यत्वाभ्युपगमाद् इत्याशङ्क्याह **भूत्वा भविता वा न
-भूय इति।** अयम् इत्य् अनुवर्तते।  
-अयं भूत्वा भूयो भविता न भूयो ऽसकृद् भूत्वा
-भवितेति भवन-क्रिया-द्वयस्य क्त्वाप्रत्ययोक्त-समान-कर्तृत्व-धारैव साभिप्रायेण
-भूत्वैव भविता न तु भूत्वा स्थित्वा विनश्यति तार्किकाणां हि विज्ञानं
-उत्पत्ति-स्थिति-नाशक्षण-व्यापित्वात् त्रिक्षणावस्थायि-विज्ञान-वादिनां तु
-पूर्वस्य नाशक्षण एवोत्तरस्योत्पत्तिक्षणः सएव तस्य स्थिति-क्षण श्चेति
-क्षणिकत्वाद् विज्ञानानां भवन-क्रिया-द्वयस्याव्यवधानाद् भूत्वा
-भवितेत्युक्तम्।  
-तादृशोऽप्ययं नेत्यादि-वर्णयन्ति
-तैर्विकार-निषेधोपक्रमादि-विरोधस्य परिहारः प्रदर्शनीयः।  
-एतेनाज्ञत्वान्न
-जायते नित्यत्वान्न म्रियते इत्य् अपि प्रत्युक्तम्।  
-नायं
-भूत्वेत्यादेर् हेतुत्वस्य भाष्य-कारैः प्रदर्शितत्वेन न जायत इत्य्-आदेर् एव
-हेतुत्वौचित्यात्।  
-एवं जन्मनाशास्तित्वर्-उपविकार-त्रयं
-निराकृत्यावशिष्टान्विकारान्निराकरोति **शाश्वत इत्य्-आदिना।** शश्वद्-भवः
-शाश्वत इत्य्-अनेनापक्षयस्य निरवयवत्वान्निर्गुणत्वात्।  
-पुराप्यभिनवः पुराण
-इत्य्-अनेन वृद्धिर् उपस्य हन्यमाने विपरिणम्यमाने शरीरे न हन्यते न विपरिणभ्यत
-इत्य्-अनेन विपरिणाभस्य विकारस्य प्रतिषेधः।  
-तथाच भाष्यम्हन्तिर् अत्र
-विपरिणामार्थो द्रष्टव्यो ऽपुनर्-उक्तातायै।  
-अस्मिन् श्लोके षट्भाव-विकारा
-लौकिकवस्तु-विक्रिया आत्मनि प्रतिषिध्यन्ते।  
-सर्व-प्रकार-विक्रिया-रहित आत्मेति
-वाक्यार्थः।  
-यस्माद् एवं तस्माद् उभौ तौ न विजानीत इति पूर्वेण संबन्ध इति।
-एतेनास्तित्व-परिणामौ जन्म-विनाशान्तर्भूतत्वात्पृथङ्न निषिद्धौ
-यस्माद् एतत् सर्व-विकार-शून्य आत्मा  
-तस्माच् छरीरे हन्यमाने तत्-संबद्धो ऽपि
-केनाप्य् उपायेन न हन्यते न हन्तुं शक्यते  
-इत्य् उपसंहार इति प्रत्युक्तम्।
-आद्यन्त-विकारयोर् निषेधे मध्यतनानां निषेधे सिद्धे ऽपि
-तेषामुपादानम् अवस्थान्तर-क्रियान्तरोपलक्षणार्थम्।
+ये त्वन्ये अस्तु तर्हि क्षणिक-विज्ञान-धारारुपः तस्य विज्ञान-वादिभिर् अजत्व-नित्यत्वाभ्युपगमाद् इत्याशङ्क्याह **भूत्वा भविता वा न भूय इति।** अयम् इत्य् अनुवर्तते।  
+अयं भूत्वा भूयो भविता न भूयो ऽसकृद् भूत्वा भवितेति भवन-क्रिया-द्वयस्य क्त्वाप्रत्ययोक्त-समान-कर्तृत्व-धारैव साभिप्रायेण भूत्वैव भविता न तु भूत्वा स्थित्वा विनश्यति तार्किकाणां हि विज्ञानं उत्पत्ति-स्थिति-नाशक्षण-व्यापित्वात् त्रिक्षणावस्थायि-विज्ञान-वादिनां तु पूर्वस्य नाशक्षण एवोत्तरस्योत्पत्तिक्षणः सएव तस्य स्थिति-क्षण श्चेति क्षणिकत्वाद् विज्ञानानां भवन-क्रिया-द्वयस्याव्यवधानाद् भूत्वा भवितेत्युक्तम्।  
+तादृशोऽप्ययं नेत्यादि-वर्णयन्ति तैर्विकार-निषेधोपक्रमादि-विरोधस्य परिहारः प्रदर्शनीयः।  
+एतेनाज्ञत्वान्न जायते नित्यत्वान्न म्रियते इत्य् अपि प्रत्युक्तम्।  
+नायं भूत्वेत्यादेर् हेतुत्वस्य भाष्य-कारैः प्रदर्शितत्वेन न जायत इत्य्-आदेर् एव हेतुत्वौचित्यात्।  
+एवं जन्मनाशास्तित्वर्-उपविकार-त्रयं निराकृत्यावशिष्टान्विकारान्निराकरोति **शाश्वत इत्य्-आदिना।** शश्वद्-भवः शाश्वत इत्य्-अनेनापक्षयस्य निरवयवत्वान्निर्गुणत्वात्।  
+पुराप्यभिनवः पुराण इत्य्-अनेन वृद्धिर् उपस्य हन्यमाने विपरिणम्यमाने शरीरे न हन्यते न विपरिणभ्यत इत्य्-अनेन विपरिणाभस्य विकारस्य प्रतिषेधः।  
+तथाच भाष्यम्हन्तिर् अत्र विपरिणामार्थो द्रष्टव्यो ऽपुनर्-उक्तातायै।  
+अस्मिन् श्लोके षट्भाव-विकारा लौकिकवस्तु-विक्रिया आत्मनि प्रतिषिध्यन्ते।  
+सर्व-प्रकार-विक्रिया-रहित आत्मेति वाक्यार्थः।  
+यस्माद् एवं तस्माद् उभौ तौ न विजानीत इति पूर्वेण संबन्ध इति। एतेनास्तित्व-परिणामौ जन्म-विनाशान्तर्भूतत्वात्पृथङ्न निषिद्धौ यस्माद् एतत् सर्व-विकार-शून्य आत्मा  
+तस्माच् छरीरे हन्यमाने तत्-संबद्धो ऽपि केनाप्य् उपायेन न हन्यते न हन्तुं शक्यते  
+इत्य् उपसंहार इति प्रत्युक्तम्। आद्यन्त-विकारयोर् निषेधे मध्यतनानां निषेधे सिद्धे ऽपि तेषामुपादानम् अवस्थान्तर-क्रियान्तरोपलक्षणार्थम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥2.20॥ कस्माद् अयम् आत्मा हनन-क्रियायाः कर्ता कर्म च न भवति
-अविक्रियत्वाद् इत्याह द्वितीयेन मन्त्रेण जायते ऽस्ति वर्धते
-विपरिणमते ऽपक्षीयते विनश्यति इति षड्भाव-विकारा इति वार्ष्यायणिर् इति
-नैरुक्ताः।  
+॥2.20॥ कस्माद् अयम् आत्मा हनन-क्रियायाः कर्ता कर्म च न भवति अविक्रियत्वाद् इत्याह द्वितीयेन मन्त्रेण जायते ऽस्ति वर्धते विपरिणमते ऽपक्षीयते विनश्यति इति षड्भाव-विकारा इति वार्ष्यायणिर् इति नैरुक्ताः।  
 तत्राद्य्-अन्तयोर् निषेधः।  
 क्रियते न जायते म्रियते वेति।  
-वाशब्दः
-समुच्चयार्थः।  
+वाशब्दः समुच्चयार्थः।  
 न जायते न म्रियते चेत्य् अर्थः।  
-कस्माद् अयम् आत्मा नोत्पद्यते
-यस्माद् अयम् आत्मा कदाचित्कस्मिन्नपि काले न भूत्वा अभूत्वा प्राक् भूयः पुनर् अपि
-भविता न।  
+कस्माद् अयम् आत्मा नोत्पद्यते यस्माद् अयम् आत्मा कदाचित्कस्मिन्नपि काले न भूत्वा अभूत्वा प्राक् भूयः पुनर् अपि भविता न।  
 यो ह्यभूत्वा भवति स उत्पत्ति-लक्षणां विक्रियाम् अनुभवति।  
-अयं तु
-प्राग् अपि सत्त्वाद्यतो नोत्पद्यतेऽतोऽजः।  
-तथायम् आत्मा भूत्वा प्राक् कदाचित्
-भूयः पुनः न भविता।  
+अयं तु प्राग् अपि सत्त्वाद्यतो नोत्पद्यतेऽतोऽजः।  
+तथायम् आत्मा भूत्वा प्राक् कदाचित् भूयः पुनः न भविता।  
 न वा शब्दाद् वाक्य-विपरिवृत्तिः।  
 यो हि  
   
-प्राग्-भूत्वोत्तर-काले न भवति स मृति-लक्षणां विक्रियाम् अनुभवति अयं
-तूत्तर-काले ऽपि सत्त्वाद्यतो न म्रियते ऽतो नित्यः।  
-विनाशायोग्य इत्य् अर्थः।
-अत्र न भूत्वेत्य् अत्र समासाभावे ऽपि नानुपपत्तिर् नानुयाजेष्व् इतिवत्।  
-भगवता
-पणिनिना महा-विभाषाधिकारे नञ्समासपाठात्।  
-यत् तु
-कात्यायनेनोक्तं-समास-नित्यताभिप्रायेण वा वचनानर्थक्यं तु स्वभाव-सिद्धत्वात्
-इति तत्  
+प्राग्-भूत्वोत्तर-काले न भवति स मृति-लक्षणां विक्रियाम् अनुभवति अयं तूत्तर-काले ऽपि सत्त्वाद्यतो न म्रियते ऽतो नित्यः।  
+विनाशायोग्य इत्य् अर्थः। अत्र न भूत्वेत्य् अत्र समासाभावे ऽपि नानुपपत्तिर् नानुयाजेष्व् इतिवत्।  
+भगवता पणिनिना महा-विभाषाधिकारे नञ्समासपाठात्।  
+यत् तु कात्यायनेनोक्तं-समास-नित्यताभिप्रायेण वा वचनानर्थक्यं तु स्वभाव-सिद्धत्वात् इति तत्  
   
 भगवत्-पाणि-निवचन-विरोधाद् अनादेयम्।  
-तद् उक्तम् आचार्य-शबर-स्वामिनाअसद्वादी हि
-कात्यायनः इति।  
-अत्र न जायते म्रियते वेति प्रतिज्ञा कदाचिन्नायं भूत्वा
-भविता वा न भूय इति तद् उपपादनं अजो नित्य इति तद् उपसंहार इति विभागः।  
+तद् उक्तम् आचार्य-शबर-स्वामिनाअसद्वादी हि कात्यायनः इति।  
+अत्र न जायते म्रियते वेति प्रतिज्ञा कदाचिन्नायं भूत्वा भविता वा न भूय इति तद् उपपादनं अजो नित्य इति तद् उपसंहार इति विभागः।  
   
-आद्यन्तयोर् विकारयोर् निषेधेन मध्य-वर्ति-विकाराणां तद् व्याप्यानां निषेधे
-जाते ऽपि गमनादि-विकाराणाम् अनुक्तानाम् अप्य् उपलक्षणया पक्षयश् च वृद्धिश् च
-स्व-शब्देनैव निराक्रियते।  
-तत्र कूटस्थ-नित्यत्वाद् आत्मनो निर्गुणत्वाच् च न
-स्वरूपतो गुणतो वापक्षयः संभवतीत्युक्तं शाश्वत इति।  
-शश्वत् सर्वदा भवति
-नापक्षीयते नापचीयत इत्य् अर्थः।  
-यदि नापक्षीयते तर्हि वर्धताम् इति नेत्याह
-पुराण इति।  
+आद्यन्तयोर् विकारयोर् निषेधेन मध्य-वर्ति-विकाराणां तद् व्याप्यानां निषेधे जाते ऽपि गमनादि-विकाराणाम् अनुक्तानाम् अप्य् उपलक्षणया पक्षयश् च वृद्धिश् च स्व-शब्देनैव निराक्रियते।  
+तत्र कूटस्थ-नित्यत्वाद् आत्मनो निर्गुणत्वाच् च न स्वरूपतो गुणतो वापक्षयः संभवतीत्युक्तं शाश्वत इति।  
+शश्वत् सर्वदा भवति नापक्षीयते नापचीयत इत्य् अर्थः।  
+यदि नापक्षीयते तर्हि वर्धताम् इति नेत्याह पुराण इति।  
 पुरापि नव एक-रूपो नत्व-धुना नूतनां कांचिदवस्थाम् अनुभवति।  
-यो हि
-नूतनां कांचिदुपचयावस्थाम् अनुभवति स वर्धत इत्युच्यते लोके।  
-अयं तु
-सर्वदैक-रूपत्वान्नापचीयते नोपचीयते चेत्य् अर्थः।  
-अस्तित्व-विपरिणामौ तु
-जन्म-विनाशान्तर्-भूतत्वात्पृथङ्निषिद्धौ।  
+यो हि नूतनां कांचिदुपचयावस्थाम् अनुभवति स वर्धत इत्युच्यते लोके।  
+अयं तु सर्वदैक-रूपत्वान्नापचीयते नोपचीयते चेत्य् अर्थः।  
+अस्तित्व-विपरिणामौ तु जन्म-विनाशान्तर्-भूतत्वात्पृथङ्निषिद्धौ।  
   
 यस्माद् एवं सर्व-विकार-शून्य आत्मा  
-तस्माच्छरीरे हन्यमाने तत्-संबद्धो ऽपि
-केनाप्य् उपायेन न हन्यते न हन्तुं शक्यत इत्य् उपसंहारः।
+तस्माच्छरीरे हन्यमाने तत्-संबद्धो ऽपि केनाप्य् उपायेन न हन्यते न हन्तुं शक्यत इत्य् उपसंहारः।
 </details>
 
 <details><summary>रामरायः - २०</summary>
@@ -705,6 +864,12 @@ present mantra is connected to the earlier mantra.
 <details><summary>Mahadeva Sastri</summary>
 
 He is not born, nor does He ever die; after having been, He again ceases not to be; nor the reverse. Unborn, eternal, unchangeable and primeval, He is not slain when the body is slain.
+
+How is the Self immutable?—This is answered by the next verse:
+
+He is not born; no such change of condition as birth takes place in the Self. Nor does He die: this denies the last change of condition called death.—‘Ever’ should be construed with the denial of every change, thus: He is never born, never dies, and so on.—For, the Self, having once existed, does not afterwards cease to be any more. In ordinary parlance he is said to die who, having once existed, afterwards ceases to be. Neither does the Self come into existence, like the body, having not existed before. Wherefore He is unborn. For, he is said to be born who, having not existed, comes into existence. Not so is the Self. Wherefore He is unborn. And because He does not die, He is eternal. [Though, by the denial of the first and the last changes, all changes have been denied, yet it is thought necessary to directly deny the intermediate changes, in the words ‘unchangeable,’ &c., so as to imply the absence of all such changes of condition as motion, though not specified here.] He is unchangeable: He is constant, not subject to the change of condition known as decline (apakshaya). Having no parts, He does not diminish in His own substance. As devoid of qualities, He does not diminish by loss of a quality. He is primeval, not subject to the change known as growth (vriddhi) as opposed to decline. For, that which increases in size by the accretion of parts is said to grow and to be renewed. As devoid of parts, the Self was as fresh in the past (as He is now or will be in future; i. e., He is ever the same); He never grows. And He is not slain when the body is slain: He is not transformed when the body is transformed.—To avoid tautology, slaying is interpreted to mean transformation: the Self is not subject to transformation.
+
+This verse teaches the absence in the Self of the six bhâva-vikâras,—of the six vikáras or changes of condition to which all bhàvas or beings in the world are subject. The passage, on the whole, means that the Self is devoid of all sorts of change. Hence the words in the previous verse, "both these know not aright."
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -799,6 +964,49 @@ He is not born, nor does He ever die; after having been, He again ceases not to 
 अत एषां विनाशः स्याद् इति कल्पना भ्रान्ति-मूलिकैव।  
 सा च त्वया त्याज्यैव॥२०॥२१॥
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२० ॥ अवयवापचयेन गुणापचयेन चेति । यद्यप्यवयवापचयस्य समवायिकारणनाशपर्यवसायित्वेन तेनावयविनाशो युक्तः गुणापचयेन तु तन्नाशो न युक्तः एकत्वसंख्यापरिमाणावीनामाश्रयनाशादेव नाशात् रूपादीनामप्यपार्थिवानामाश्रयनाशादेव नाशात् पाकेन पार्थिवरूपादिनाशेऽप्यवयविनो विनाशादर्शनात् संयोगादीनां नाशेऽप्यवयविनो विनाशाभावात् तथापि गुणापचयेनात्रावयवसमवेतासमवायिकारणभूतगुणापचयो विवक्षितः तस्य चावयविनाशकत्वं दृश्यत एव । यद्वा य एवावयवा मधुरादिगुणविशिष्टा दुग्धतया परिणतास्त एवाम्लादिगुणविशिष्टा दधिजाता इति मधुरादिगुणापचय एव दुग्धनाशक इत्यभिप्रायेण तदुक्तिः । अत्र परिणामपरिणामिनोरुत्पादात्म्यात् अवयवस्यैव गुणस्याप्यवयविसंबन्धित्वमस्त्येवेति । ननु जन्यत्वेनेति । भावत्वे सतीति पूरणीयम् । तेनाविनाशिनि विनाशेने व्यभिचारः । यद्वा भावत्वे सतीति न देयम् । ध्वंसस्याप्युपादानात्मकस्य नाशसंभवात्स्वोपादानाज्ञाननाशास्याप्यनधिष्ठानात्मकस्य दृश्यत्वेन ज्ञानतोऽज्ञानवदेव निवृत्तेरिति । अत्र पक्षेऽन्वयक्रमभङ्गात्पक्षान्तरमाह-अथवेति अभ्यनुज्ञानादिति । तथाच व्यावहारिककर्तृत्वप्रतिषेपो न वक्तुमर्ह इति भावः ।
+
+तत्र शरीरोत्पादकादृष्टस्यैवैश्वरात्मन्यसत्त्वे किं नियामकं पूर्वपूर्वतरशरीरेन्द्रियादिभिरपीश्वरस्य संबद्धत्वादित्यदृष्टपरम्पराश्रयणस्यावश्यकत्वात् । किंवाणुत्वेऽपि जीवस्य ज्ञानेच्छाप्रयत्नसुखदुःखादिनियामकः शरीरेन्द्रियादिसंबन्धोऽवश्यं वाच्यः । अन्यथा सर्वस्यासंबन्धाविशेषे ज्ञानादिकमपि सर्वं सर्वस्य स्यात् । सच संबन्धो यदि संयोगस्तदोत्पत्त्यनन्तरमेव स्यात् । क्रिययेति क्रियोत्पत्तेः प्राक् तच्छरीरं तदीयं न स्यात् । गुणान्तरविशिष्टोत्पादवत्संयोगविशिष्टोत्पादस्य द्रव्यसमवायिगुणोत्पादपक्षेऽपि वक्तुमशक्यत्वात् । अन्वयव्यतिरेकाभ्यां विवादाध्यासितसंयोगमात्रे क्रियायाः कारणत्वावधारणात् तद्विपरीतकल्पनाया अन्याय्यत्वात् । किंच तादृशसंयोगस्याश्रयनाशमन्तरेण नाशासंभवेनाणोर्जीवस्याशरीरमेकत्रैवावस्थाने नातिशीघ्रगत्यभ्युपगमेन हस्तपादादिदेशावच्छिन्नयुगपत्सुखदुःखादिप्रत्ययस्य यौगपद्यांशे भ्रमाभ्युपगमेनोपपादनस्यातिनिरस्तचैतन्यगुणव्यापित्वपक्षादितः समीचीनस्याप्यसंभवापत्तिः । क्रियाजन्यसंयोगाद्यभ्युपगमे च पूर्वसंयोगनाशक्षणेऽणोर्जीवस्य शरीरासंयुक्ततया तदीयंलं च न स्यादिति तत्कालपूर्वोत्पन्नतत्क्षणविनाशिधर्माद्युत्पादककर्मणा तत्र जीवे धर्मादिकं न स्यात् । एवमिन्द्रियादिकमपि कदाचित्तदीयं स्यात् कदाचिन्न स्याच्च । तच्चानुभवविरुद्धम् । अवच्छेदकत्वादिसंबन्धोऽप्युपपादकसापेक्ष. अदृष्टमन्तरेणान्येनोपपादयितुमशक्यः ।
+
+एवमदृष्टपरम्परानभ्युपगमे शरीरहेतुरेतोमूत्रान्नाद्यनुप्रवेशस्य नियतस्य तत्तज्जीवानां श्रुत्यादिसिद्धस्योपपादनमप्यशक्यमेव स्यात् । सति चैवं पितृशरीरे प्रविष्टस्याधानात्पूर्वं तत्रावस्थितस्य सत्याधाने मातृशरीरावस्थितस्य च पितृमातृश्च शरीरेन्द्रियादिभिः संयोगादिसंभवेन ज्ञानादिकं स्यादित्यतोऽप्यदृष्टपरम्परैव त्वयाप्याश्रयणीया संबन्धविशेषनियमाय शुक्रसंयोगविशेषादेः पितृशरीरेन्द्रियादिसंबन्धप्रतिबन्धकत्वाभ्युपगमे गौरवमिति व्यापकत्वपक्षेप्युक्तरीत्या गतिसंभवे तवोक्तविपक्षबाधकतर्को मूलशैथिल्यादाभासीभूतो विपक्षबाधनाय नालमित्युक्ता व्यापकत्वानुमानमात्मेतरत्वोपाधिकवलितमेव पक्षेतरत्वस्यानुपाधित्वम् । बाधानुन्नीतस्यैव बाधोन्नीतस्य तु वह्निरनुष्णः कृतकत्वादित्यादाविव भवत्येव तत्त्वं साध्यव्यापकत्वनिश्चयात् । प्रकृतेऽप्यात्मविभुत्वसाधकैरुक्तैर्बहुभिः सत्तर्कप्रमाणैर्बाधनिश्चयादिति । किंच दृष्टकारणसामग्र्ये समानेऽपि कार्यानुत्पत्तिकार्यवैलक्षण्येऽदृष्टं विनानुपपद्यमाने कार्यमात्रं प्रत्यदृष्टस्य कारणत्वं कल्पयतः सर्वकार्यजातीयस्य क्वचिदनुत्पादस्य वैलक्षण्यस्य च सत्त्वात् । तन्न तत्तत्कार्यजनक।दृष्टस्य तत्तत्कार्याश्रयेण क्वचित्समवायस्य क्वचित्स्वाश्रयसंयोगादेः संभवेऽपि तदात्मभोगोपपादकातिविप्रकृष्टदेशोत्पद्यमानकार्याश्रये तदसंभवादाकाशादिद्वारकसंबन्धाभ्युपगमे कालदिक्परमेश्वरादिभिर्विनिगमनाविरहेणानेकसंबन्धप्रसङ्गगौरवात्स्ववृत्तिप्रमेयत्वादेस्तथात्वे च सत्त्ववाच्यत्वगगनाद्यभावादीनामनन्तानां संबन्धघटकत्वापत्त्यानन्तसंबन्धकल्पनाप्रसङ्गेनातिगौरवाच्च । क्लृप्ते विनिगमनाविरहे कल्प्यमन्यत्सिद्ध्यतीति न्यायेन संदिग्धाणुत्वमहत्त्वकस्याकाशादिद्वारकसंबन्धेऽप्यावश्यकप्रवेशस्यात्मनो विभुतया संबन्धघटकतया सिद्धिः । नच ज्ञानविषययोरभावप्रतियोगिनोरतिरिक्तसंबन्धवत् कार्यादृष्टयोरप्यतिरिक्त एवास्तु संबन्ध इति वाच्यम् । क्लृप्तेष्वात्मसु विभुत्वमात्रकल्पनापेक्षया संबन्धत्वाश्रयानन्तातिरिक्तव्यक्तिकल्पनायामतिगौरवान्मानान्तरस्याभावात् । वेदान्तमते चोक्तसंबन्धानिरुक्त्यनवस्थादेर्मायिकत्वानुकूलत्वेन दोषत्वासंभवादिति । यत्तु योगशास्त्रप्रामाण्याभ्युपगमेन कायव्यूहस्य प्रामाणिकतया तत्रोभयशरीरावच्छेदेन युगपत् ज्ञानोपपत्तिर्नात्मविभुत्वमन्तरेण संभवतीति नात्मनोऽणुत्वसंभव इति तदेकशरीरे हस्तपादाद्यवच्छेदेन युगपत्सुखज्ञानानुपपत्तितो नातिविलक्षणमित्यणुत्वनिराकरणप्रस्तावे श्रीमद्भगवत्पादैर्भाष्ये मधुसूदनस्वामिभिश्चाद्वैतसिद्ध्य।दावुक्तम् । नचैकशरीरेऽतिद्रुतमात्मनो गतिसंभवेनाणुत्वेऽपि यौगपद्यावभासोपपत्तिः सहस्रयोजनादिव्यवहिते देहद्वये झटिति गत्यागत्यसंभवात् । यौगपद्यावभासस्याणुत्वपक्षे कथंचिदपि नोपपत्तिसंभव इत्यास्ति वैलक्षण्यसंभव इति वाच्यम् । योगजातिशयभाजां शीघ्रतमगतीनां गतिप्रतिबन्धकादृष्टादिरहितानामेकशरीरप्रदेशद्वय इव तावद्दूरस्थितशरीरद्वयेऽपि गतागतौ क्रमप्रतीतिरसंभाव्यैवान्येषाम् । चक्षुरुन्मीलने वितस्तिदेशावस्थितवस्तु लक्षयोजनाद्यवस्थितचन्द्रादग्रहणक्रमे सत्यपि तेजसोऽतिद्रुतगतित्वेन तत्प्रतीतिरिव योगिभ्योऽन्येषाम् । आत्मनो विभुत्वेऽपि मनसो गतागतेरावश्यकत्वादेकात्मन एकस्यैव मनसः सत्त्वात् । नच योगिनामुक्त।त्मनो मनसो ज्ञानाद्युत्पत्त्यर्थमेकत्र शरीरे स्वीकरणमिति वाच्यम् । तथा सत्यपूर्वकल्पनाया आवश्यकतयात्मनोतिद्रुतगतिकल्पने क्षतिविरहादित्यलमतिविस्तरेण ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+देहे स्थूले हते सति ऽहतोऽहम्ऽ इति ऽहतोऽयम् आत्माऽ इति वा यौ जानीतः, तौ द्वावपि देहात्मबुद्धिकत्वेन भ्रान्तौ सन्तौ ऽअहंप्रत्ययविषयस्य आत्मनः स्वरूपस्य अनभिज्ञौ एव स्तः, इत्यर्थः । (यस्मात्) अयम् आत्मा, न हन्ति, न हननक्रियायाः कर्ता भवति । न हन्यते न च हननक्रियायाः कर्म भवतीत्यर्थः अविक्रियत्वादिति शेषोऽत्र । एतेन आत्मनोऽव्ययत्वेन हननक्रियायाः कर्मत्वस्याऽसम्भवेऽपि देहकर्मकहननक्रियायाः कर्ता आत्मा स्यादित्यपास्तम् । अविक्रियत्वेन समाधानात् । अनेन वाक्येन आत्मनि सर्वविकाराऽभावस्योपलक्षणीयत्वात् । अतः कस्या अपि क्रियायाः कर्ता आत्मा न भवति, क्रियाकर्तृत्वस्य विकारत्वेन आत्मनि तदभावात् । यथा लौहपिण्डे वह्निसंबन्धादेव दग्धृत्वं, न स्वतः । तथैव अन्वयव्यतिरेकाभ्यां बुद्ध्यादिसमनियतं कर्तृत्वं बुद्ध्यादेरेव धर्मो नात्मनः । आत्मनि कर्तृत्वप्रतीतिस्तु बुद्ध्यादिसंबन्धादेव । आत्मनो बन्धोऽपि बुद्ध्यादिविशिष्टस्यैवात्मनो न केवलस्य । आत्मनो मोक्षश्च बुद्ध्यादिवियोग एवेति बन्धमोक्षयोर्न वैयधिकरण्यम् । जगद्रचनाकर्तृत्वमपि ब्रह्मणो मायासंबन्धादेव, न स्वतः । तस्मान्न कर्तृत्वम् आत्मधर्मः । स्पष्टञ्चेदं ऽकर्ता शास्त्रार्थवत्त्वात्ऽ ऽयथा च तक्षोभयथाऽ इति ब्रह्मसूत्राधिकरणे शाङ्करभाष्ये । आत्मन्येवं क्रियामात्रस्यैव कर्तृत्वाऽभावेऽपि नायं हन्तीति विशेषक्रियोपादानं हन्तेः प्रकृतत्वेन पुरः स्फूर्तिकतया काकेभ्यो दधि रक्ष्यटाम् इतिवदुपलक्षणार्थत्वात् । कठोपनिषदि अयं श्रौतः पाठः-“हन्ता चेन्मन्यते हन्तुम् । हतश्चेन्मन्यते हतम् । उभौ तौ न विजानीतो नायं हन्ति न हन्यते ॥” (१।
+
+अवतरणम् -ननु आत्मनो हननक्रियाया अभावे ऽअविक्रिय आत्मा इति कारणमुक्तं पूर्वम् । तत्र कथम् अविक्रिय आत्मा ? इति चेद् द्वितीयो मन्त्रः न इति । व्याख्या - अयं कदाचिद् न जायते म्रियते वा । (यस्मात्) न भूत्वा भूयो भविता न वा । (तन्त्रेण) भूत्वा भूयो न भविता न वा (इति) । (यस्माद् न जायते तस्माद्) अजः । (यस्मान्न म्रियते तस्माद्) नित्यः । (अपि च) अयं शाश्वतः पुराणः । शरीरे हन्यमाने (अपि) (अयं) न हन्यते । इत्यन्वयः । अयं प्रकृत आत्मा । कदाचिच्छब्दः सर्वविक्रियाप्रतिषेधैः संबध्यते कदाचिद् न जायते कदाचिन्न म्रियते इत्येवम् वाशब्दौ चार्थे । कदाचित् कस्मिन्नपि काले । न जायते नोत्पद्यते । जनिलक्षणा विक्रिया आत्मनो नास्तीत्यर्थः । कदाचिद्, म्रियतेवा, विनश्यति च । वाशब्दस्य चार्थत्वात् ऽन जायतेऽ इत्यतो नकारस्यानुकर्षणाद्, न कदाचिद् म्रियते चेत्यर्थः । अनेन आत्मनो विनाशलक्षणा अन्त्या विक्रिया प्रतिषिद्धा । ऽन जायतेऽ इत्यत्र हेतुमाह- नायंभूत्वेत्यादि (यस्यादयंकदाचिद) न भूत्वा अविद्यमानो भूत्वा भूयः पुनः पश्चात् कदाचित् भविता उत्पत्ति गन्ता न वा न चास्तीत्यर्थः । ऽभूत्वेत्यत्र महाविभाषया वैकल्पिकत्वात् समासाऽभावः । भवितेति तृजन्तं कृदन्तम् । यो हि प्राग् अविद्यमानो भूत्वा पश्चादुत्पत्तिं गच्छति ऽस जायतेऽ इत्युच्यते लोके । नैवम् आत्मा । तस्माद् आत्मा न जायते इत्याशयः । अपि चात्र तन्त्रेण न म्रियते इत्यत्रापि हेतुमाह-नायंभूत्वेत्यादि । इह वा शब्दबलान्नशब्दबलाच्च तन्त्रं गम्यते । एकेन अनेकार्थबोधनं तन्त्रम् इत्युक्तम् ।
+
+(यस्माद्) अयमात्मा (कदाचिद्) भूत्वा उत्पद्य भूयः पुनः पश्चात् (कदाचिद्) न भविता अभावं गन्ता न वा न चास्ति । अत्र न भवितेत्यत्र महाविभाषया वैकल्पिकत्वात् समासाऽभावः । योहि कदाचिद् भूत्वा कदाचिद् न भवति अभावं गच्छति स ऽम्रियतेऽ इत्युच्यते लोके । नैवम् आत्मा । तस्मादात्मा न म्रियते इत्याशयः । न जायते इत्यादिनांक्तमुपसंहरन्नाह-अजो नित्य इति । (यस्म दयं कदाचिन्नजायते तस्माद्) अजःआत्मा न जात इत्यर्थः । "अनेन जन्मपूर्विका अस्तित्वविक्रियापि न आत्मनोऽस्तीत्याह" इत्यानन्दगिरिः । (तथा यस्मादयं न म्रियते तस्माद् आत्मा) नित्यः कूटस्थः । ऽत्यप्नेध्रुव इति वक्तव्यम्ऽ (का.वा.) इति निशब्दात् त्यप् । शेषानपि विकारात् निराकर्तुमाह-शाश्वत इत्यादि । (तथा अयमात्मा) शाश्वतः शश्वत् सर्वदा भवः सत्तावान् । एतेन आत्मनि अपक्षयलक्षणविकारस्य निषेधः । यो हि अपक्षीयते नासौ देहादिः सर्वदा सत्तावान् । आत्मा तु सर्वदा सत्तावान् । तस्मान्न अपक्षीयते । अपक्षयो हि आकारक्षयेण वा स्याद् गुणक्षयेण वा । नाद्यः आत्मनो निरवयवत्वात् । न च द्वितीयः स्यात् तस्य निर्गुणत्वादित्याशयः । "अपक्षयविपरीताऽपि वृद्धिलक्षणा विक्रिया प्रतिषिध्यते-पुराणैति । योहि अवयवागमेन उपचीयते स ऽवर्धतेऽ ऽअभिनवःऽ इतिचोच्यते । अयन्तु आत्मा निरवयवत्वात् पुराऽपि
+
+न व एवेति पुराणो न वर्धते इत्यर्थः ।ऽ इति भाष्यम् । ऽपृषोदरादीनि यथोपदिष्टम्ऽ (पा. सू.) इति पुराणशब्दस्य साधुत्वम् । अत्र कठोपनिपदि शाङ्करभाष्यम्- “यो हि अशाश्वतः सोऽपक्षीयते अयन्तु शाश्वतः, अत एव पुराणः पुरापि नव एवेति । यो हि अवयवोपचयद्वारेण अभिनिर्वर्त्यते स इदानीं नवो यथा कुम्भादिः । तद्विपरीतस्तु आत्मा पुराणो वृद्धिवर्जित इत्यर्थः ॥” इति । त्रिपरिणामलक्षणविकारमपि प्रतिषेद्धुमाह-न हन्यते इत्यादि । (तथा) शरीरे स्थूलदेहे हन्यमाने विपरिणम्यमाने (अपि) अयमात्मा । न हन्यते न विपरिणम्यते ।" हन्तिरात्र विपरिणामार्थको द्रष्टव्योऽपुनरुक्ततायै । न विपरिणम्यते इत्यर्थः ।" इति भगवान् शङ्कराचार्यः । अन्यथा न म्रियते इत्यनेनैव गतार्थत्वाद् ऽन हन्यतेऽ इति पुनरुक्तं स्यात् । किञ्च पूर्वमपि नायं हन्ति, न हन्यते इत्युक्तम् इति भाष्याशयः । एवञ्चात्र--"जायतेऽस्तिवर्धते विपरिणमतेऽपक्षीयते विनश्यतीचेति षड्भावविकाराः” इति निरुक्तकारमहर्षियास्कोक्ता उपलक्षणतया तत्रैवान्तर्भूता इतरेऽपि यौवनादयः क्रियादयश्च सर्वे एव विकारा आत्मनि निराकृताः । एवञ्च यस्मात् सर्वविकारशून्य आत्मातस्माद् उभौ तौ न विजानीत इति पूर्वमन्त्रेणास्य मन्त्रथ संवन्धः । कठोपनिषदि तु अयं श्रौतः पाठः-“न जायते म्रियते वा विपश्चिन्नायं कुतश्चिन्न बभूव कश्चित् । अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥” (कठो० १।  
+व्याख्या-पार्थ हे पृथापुत्राऽर्जुन, यः पुरुषः, एनं प्रकृतम् आत्मानम् । अजम् जन्मतदनन्तरसत्तारूपप्रथमद्वितीयविकाररहितम् । (तथा) अव्ययम् अपक्षयरहितम् (तथा) अविनाशिनं विनाशरूपान्त्यविकाररहितम् (तथा) नित्यम् परिशिष्टवृद्धिविपरिणामकर्तृत्वभोक्तृत्वादिरूपसकलविकाररहितं वेद विजानति, स विद्वान्, पुरुषः, कथं केन प्रकारेण, कं घातयति कस्य हन्तारं प्रयोजयति ? (कथं वा) कं हन्ति कस्य हननक्रियां करोति ? न कथञ्चित् कंञ्चिद् घातयति न च कथञ्चित् कश्चिद् हन्तीत्यर्थः । किम् शब्द आक्षेपार्थकः सर्वत्र, न प्रश्नार्थकः । हननक्रियानिषेधे हेतुत्वेनोक्तस्य अविक्रियत्वस्य (अजत्वाव्ययत्वादिरूपस्य) हननप्रतिषेध इव सर्वकर्मप्रतिषेधे तुल्यरूपेण हेतुतया विदुषः सर्वकर्मप्रतिषेध एव प्रकरणाथोंऽभिप्रेतो भगवतः । हन्तिमात्रस्य तु आक्षेप उपलक्षणार्थतया कृतः प्रकृते हननस्यैव पूरःस्फूर्तिकत्वात् । विदुषः सर्वकर्माऽसंभवे ह्यात्मनोऽविक्रियत्वमेव कारणमिति द्रष्टव्यम् । विदुषः एवाऽऽत्मत्वात् । न हि देहादिसंघातस्य विद्वत्ता । विदुषः कर्माऽसंभववचनाद् ऽयानि कर्माणि शास्त्रेण विधीयन्ते तानि अविद्वद्विषयाणिऽ इति भगवतो निश्चयोऽवगम्यते । अत एव भगवान् नारायणः सांख्यान् विदुषोऽविदुषश्च कर्मिणः प्रविभज्य द्वे निष्ठे ग्राहयति-"ज्ञानयोगेन सांख्यानां कर्मयोगेन, योगिनाम्" (३।३) इति । ऽजन्मादिसर्वभावविक्रियारहितोऽहम्ऽ ऽअविक्रियोऽहम्ऽ ऽअकर्ताऽहम्ऽ ऽअभोक्ताऽहम्ऽ तथा ऽएकोऽहमात्माऽ इति विज्ञानं शास्त्राचार्योपदेशतद नुष्ठानजनितैः शमदमादिभिः संस्कृते मनसि उत्पद्यते एव । "मनसैवाऽनुद्रष्टव्यम्" (बृह. ४।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र कठवल्लीमन्त्रोपन्यासेन तत्रत्यो मृत्युनचिकेतःसंवादवृत्तान्तः स्मारितः । तेन देहात्मवादोक्तप्रत्यक्षप्रमाणनिरासः सूच्यते । तथा हि— कठवल्लीषु त्रीन्वरान्वृणीष्वेति मृत्युनोक्तो नचिकेताः प्रथमवरेण पितृप्रसादं द्वितीयवरेण अग्निविद्यां तृतीयवरेण च ऽयेयं प्रेते विचिकित्सा मनुष्ये अस्तीत्येके नायमस्तीति चैके । एतद्विद्यामनुशिष्टस्त्वयाहं वराणामेष वरस्तृतीयःऽ इति देहतदन्यात्मवादिचार्वाकवैदिकानादिकलहप्रयुक्तविप्रतिपत्तिनिरासफलकमात्मतत्त्वज्ञानोपदेशं च वत्रे । मृत्युश्च आद्यं वरद्वयं प्रदाय तृतीयवराविषये ऽदेवैरत्रापि विचिकित्सितं पुरा न हि सुविज्ञेयमणुरेष धर्मः । अन्यं वरं नचिकेतो वृणीष्वऽ इत्युक्त्वा ऽशतायुषः पुत्रपौत्रान्वृणीष्व बहून्पशून्हस्तिहिरण्यमश्वान्ऽ इत्यादिना बहुभिः कामैः प्रलोभनेऽप्यप्रचलितं नचिकेतसं दृष्ट्वा ऽविद्याभीप्सिनं नचिकेतसं मन्ये न त्वा कामा बहवोऽलोलुपन्तऽ इति ज्ञानाधिकारितया तं प्रशस्य ऽन जायते म्रियतेऽ इत्याद्युपदिदेश्य । तत्र यदि प्रत्यक्षमात्मतत्त्वे प्रमाणं स्यात्, तदा ऽयेयं प्रेते विचिकित्साऽ इति प्रश्न एवायुक्तः स्यात्; प्रत्यक्षनिर्णीतेऽयं विचिकित्सानुदयेन प्रश्नहेतुसंशयस्यैवासिद्धेः । ऽदेवैरत्रापि विचिकित्सितम्ऽ इत्यादिमृत्युप्रतिवचनमपि न युक्तं स्यात् । न हि गौरोऽहं गच्छामि तिष्ठामीत्यबालगोपमखिलप्रत्यक्षसिद्धमात्मतत्त्वं देवानामपि संदिग्धतया कैमुत्येनान्यदुर्ग्रहमिति वक्तुं युक्तम् ।
+
+एवम् ऽपराञ्चि खानि व्यतृणत्स्वयंभूस्तस्मात्पराङ् पश्यति नान्तरात्मन्ऽ इत्यात्मन इन्द्रियागोचरत्ववर्णनम् ऽनावेदविन्मनुते तं बृहन्तम्ऽ इति तस्य श्रुत्येकगम्यत्ववर्णनं चायुक्तमेव स्यात् । यद्यप्यहमिति प्रत्यक्षे अध्यासाधिष्ठानत्वेनात्मा भासत इति सिद्धान्तः, यद्यपि चात्मतत्त्वसाक्षात्कारे मनः करणमिति गीताभाष्य एव भगवत्पादैरुक्तम्; तथाप्यहमिति प्रत्यक्षस्य देहेन्द्रियान्तःकरणतादात्म्याध्यासापन्नात्मस्वरूपविषयकत्वेन रजततादात्म्याध्यासापन्नतदधिष्ठानशुक्तिविषयेकेदंप्रत्ययस्य शुक्तितत्त्वं प्रतीव शुद्धात्मतत्त्वं प्रत्यहंप्रतीतेरप्रमाणत्वात्, गीताभाष्येऽपि ऽशास्त्राचार्योपदेशशमदमादिसंस्कृतं मन आत्मदर्शने करणम्, इत्युक्त्या श्रुत्युपजीवनेनैव मनसः आत्मनि प्रवृत्तिवर्णनात्, नात्मतत्त्वस्य श्रुत्येकसमधिगम्यत्वविरोध इत्यतो गौरोऽहमित्यादिप्रत्यक्षस्य नात्मतत्त्वावधारणं प्रति प्रमाणत्वमिति । सोऽयं देहात्मवाद्यभिमतात्मप्रत्यक्षप्रमाणनिरासः कठवल्लीमन्त्रोदाहरणेन तत्रत्यमृत्युनचिकेतःसंवादवृत्तान्तं प्रत्यभिज्ञापयता भगवता दर्शितः । इदानीं देहात्मत्वसाधकपूर्वोक्तश्रुतिप्रमाणानरासो मन्त्रमुखेन क्रियते । तत्र मन्त्रस्यायमर्थः— यः एनं प्रकृतमात्मानं हन्तारं हननक्रियायाः कर्तारं वेत्ति, यश्च एनं हतं हननकर्मभूतं मन्यते, तौ उभौ न विजानीतः देहातिरिक्तात्मतत्त्वानभिज्ञौ; तत्र हेतुर्नायं हन्ति न हन्यत इति । एवमात्मनि हन्तृहन्तव्यभावाभिमानस्य देहविविक्तात्मस्वरूपाज्ञानमूलकत्ववर्णनेन यद्देहात्मवादे श्रुतिप्रमाणमुक्तं तन्निरस्तं भवति ।
+
+ऽब्राह्मणो न हन्तव्यःऽ इत्यादिहत्यानिषेधशास्त्रस्य अश्वमेधादितत्रायश्चित्तशास्त्रस्य च देहात्मैक्याध्यासनिबन्धनतयोपपन्नत्वेन ततो देहात्मवादासिद्धेः । न हि ऽन हन्तव्यःऽ इति शास्त्रमात्मनो हन्तव्यत्वं प्रतिपादयति, तथा सति हन्तव्यो न हन्तव्य इत्यावृत्तिलक्षणवाक्यभेदप्रसङ्गात्; किंतु देहैक्याध्यासप्रसञ्जितमात्मनो हन्तव्यत्वं निषेधति । प्रायश्चित्तशास्त्रमपि उभौ तौ न विजानीत इत्युक्तरीत्या देहाद्यतिरिक्ताकर्त्रात्मस्वरूपाज्ञानेनात्मानं हन्तारं मन्यमानस्य कर्तव्यविशेषमुपदिशति; न तु स्वोपदिष्टप्रायश्चित्तनिमित्तभूतस्य हननस्यात्मनि तात्त्विकत्वमपि बोधयति, अनुपलम्भात् उक्तरीत्या वाक्यभेदप्रसङ्गात् अनन्यथासिद्धश्रुतिशतविरोधाच्च । एवम् ऽयतो वा इमानिऽ इति श्रुतिरपि लोकप्रसिद्धं प्राणिनां जन्मस्थितिनाशं ब्रह्मलक्षणत्वेनोपदिशति । जातेष्टिवाक्यमपि पुत्रजननं मन्यमानस्य तन्निमित्तामिष्टिं विदधाति । सर्वेषामपि विधिनिषेधशास्त्राणामतत्त्वविद्विषयत्वात्। एतच्च ऽवेदाविनाशिनम्ऽ इत्यग्रिमश्लोके वक्ष्यते। न च अहंप्रतीत्यध्यासत्वकल्पनस्य देहाद्यतिरिक्तात्मसिद्ध्यधीनत्वादन्योन्याश्रय इति युक्तम्; ऽउभौ तौ न विजानीतःऽ ऽन हन्यते हन्यमाने शरीरेऽ इति श्रुत्यैव देहाद्यध्यासस्य तदतिरिक्तात्मनश्चोपदिश्यमानत्वेनास्माभिरध्यासस्याकल्पितत्वात्। श्रुत्येकसमधिगम्ये हि वस्तुनि यथाश्रुत्येव प्रतिवक्तव्यम्। न च श्रुतेः प्रत्यक्षविरोधः शङ्क्यः; श्रोत्रैकगम्यं शब्दं प्रत्यसाधकस्य चक्षुष इव श्रुत्येकगम्यमात्मानं प्रत्यसाधकस्य प्रत्यक्षस्य तद्बाधकताया अप्ययोगात्।
+
+तस्मान्न श्रुतिरात्मजन्मविनाशप्रतिपादिका काचिदस्तीति न तता देहात्मत्वसिद्धिरिति भावः। अत्र च श्लोके य एनं हन्तारं हतं च वेत्ति स न जानातीत्यनुक्त्वा य एनं यश्चैनम् उभौ तौ हत्युक्त्या वादिभेदः प्रदर्शितः। य एनं वेत्ति हन्तारं तार्किकादिः कर्तात्मवादी, तथा यश्चैनं मन्यते हतं चार्वाकादिरनित्यात्मवादी, तावुभावज्ञानिनाविति। एवं स्थिते, यदत्र स्वाभिमतकर्तात्मवादाविरोधाय माध्वेन व्याख्यातम्— ऽय एनं जीवं स्वातन्त्र्येण हन्तारं वेत्तिऽ इति, यच्च रामानुजेन— ऽय एनमात्मानं प्रति हन्तारं हन्नहेतुं वेत्तिऽ इति, तावुभौ प्रति उभौ तौ न विजानीत इति भगवद्वचनमेव प्रतिवचनम्; ऽअहंकारविमूढात्मा कर्ताहमिति मन्यतेऽ शरीरस्थोऽपि कौन्तेय न करोति न लिप्यतेऽ तत्रैवं सति कर्तारमात्मानं केवलं तु यः। पश्यत्यकृतबुद्धित्वान्न स पश्यति दुर्मतिःऽ इत्यादिषु अकर्तृतयैवात्मस्वरूपस्य भगवता सिद्धान्तितत्वेन तयोस्तदज्ञानित्वात्। स्वातन्त्र्येण इति प्रतीतिश्चाप्रामाणिकी, अध्याहाक्लेशदुष्टत्वात्, ऽनायं हन्ति न हन्यतेऽ इति वाक्यशेषे इदंशब्देन प्रकृतमात्मानं परामृश्य तस्यैव हन्तृत्वहन्तव्यत्वनिषेधाच्च, हन्तृताया इव हन्तव्यताया अपि जीवे परमेश्वराधीनत्वेन न हन्तीतिवन्न हन्यत इत्यपि स्वातन्त्र्येण हन्तव्यत्वनिषेधपरं वस्तुतस्तु हन्तव्य एवेत्यपि सुत्रचत्वाच्च इत्यलं बहुना । एवं देहात्मवादे प्रमाणं निरस्तम् । इदानीं देहातिरिक्तात्मनि श्रुत्येकसमधिगम्यस्वरूपे प्रमाणतया कठवल्लीपठितं मन्त्रमवतारयति— न जायत इति । अत्र देहात्मनोर्जन्मविनाशतद्भावरूपविरुद्धधर्मोपपत्तिप्रदर्शनमुखेन भेदः प्रतिपाद्यते ।
+
+तत्र च ऽयेयं प्रेते विचिकित्साऽ इति मरणविषय एव नचिकेतसा प्रश्नकरणात्तदुत्तरदानार्थम् ऽन हन्यते हन्यमाने शरीरेऽ इत्युक्तम् । तच्च ऽन जायतेऽ इति प्रतिज्ञानुसारात् ऽजायमाने शरीरेऽ इत्यस्याप्युपलक्षणम् । शरीरमेव जायते म्रियते । आत्मा त्वजो नित्य उक्तः । शरीरे जायमाने हन्यमाने वा न जायते न म्रियत इत्युक्त्या आत्मनि जातो मृत इति लोकव्यवहारप्रसक्तकः शरीरैक्याध्यासो दर्शितः । एवं स्थिते, मन्त्रस्येत्थं योजना—अयमात्मा शरीरे हन्यमाने न हन्यते यतः ततो म्रियते इति प्रथममन्वयः । न हन्यते न म्रियत इति पृथगुक्तेर्मरणहेतुरुच्छेददाहादिरत्र हननशब्दार्थो बोध्यः । म्रियते वेति वाशब्देन च शरीरे जायमाने न जायत इति वाक्यावृत्तिः सूच्यते । तत्र हेतुः अजो नित्य इति । यस्मादजो नित्यः तस्मात् शरीरे जायमाने हन्यमाने वा न जायते न म्रियत इति संबन्धः । अतो न हेतोः साध्याविशेषः । जन्मरहितस्यापि प्रागभावादेनांयदर्शनादजत्वं नाशाभावं प्रति न हेतुरिति नित्यत्वस्य तद्धेतुत्वोक्तिः । तार्किकैर्नित्य एव ध्वंसो जायत इत्युपगमान्नित्यत्वं जन्माभावं प्रति न हेतुरित्यजत्वस्य तद्धेतुत्वोक्तिः । ननु शरीरे जायमाने हन्यमानेऽप्यात्मा न जायतां न म्रियतां वा; तथापि सर्गाद्यकाल एवाकाशादिवत्पृथग्जायते सर्गावसाने च म्रियते; एवं च ऽयतो वा इमानि भूतानि जायन्तेऽ इत्यादिश्रुतिरनुगृहीता भविष्यति; अजत्वनित्यत्वश्रुतिरपि शरीरजन्मनाशप्रयुक्तजन्मनाशनिषेधपरत्युभयसमाधानसिद्धिरिति आभूतसंप्लवस्थाय्यात्मवादं निराकरोति— कदाचिन्नायं भूत्वा भविता वा न भूय इति ।
+
+अयमात्मा कदाचित् कल्पादौ भूत्वा उत्पद्य भूयः पुनः कल्पान्ते भविता नेति न, भवनं सत्तां गन्ता नेति न, विनश्वरो नेत्यर्थः । तत्र हेतुः शाश्वत इति । यश्वन्द्रवः सदा विद्यमानः । यस्माच्छाश्वतः तस्मात्सर्गादावुत्पद्य सर्गान्ते न विनश्यतीति । यद्येवम् ऽयतो वाऽ इत्यादिजन्मविनाशश्रुतेः का गतिरित्याशङ्क्य देहादेहान्तरप्राप्तिपरा सेति पूर्वोक्तं स्मारयति— पुराण इति । पुराणि शरीराणि अणति गच्छतीति पुराणः । अत्र च ऽनायं हन्ति न हन्यतेऽ इति पूर्वमन्त्रे ऽहन्ता चेन्मन्यते हन्तुं हतश्चेन्मन्यते हतम्ऽ इति श्रौतः पूर्वार्धपाठः । ऽन जायतेऽ इति द्वितीयमन्त्रे तु ऽन जायते म्रियते वा विपश्चिन्नायं कुतश्चिन्न बभूव कश्चित्ऽ इति श्रौतः पूर्वार्धपाठः । इह तु भगवता स्वनिःश्वसितरूपश्रुतितः स्वमुखवचनरूपगीताया एतावान्भेद इति दर्शयितुं श्रुत्यर्थविवरणरूपम् ऽय एनं वेत्ति हन्तारं यश्चैनं मन्यते हतम्ऽ ऽकदाचिन्नायं भूत्वा भविता वा न भूयःऽ इति किंचित्पाठभेदमाश्रित्य तावेव मन्त्रावाम्नाताविति ध्येयम् । यद्यप्यत्र भाष्यकारैरात्मनः षड्भावविकारराहित्यपरत्वेनामुं मन्त्रं व्याख्याय ऽनायं हन्ति न हन्यतेऽ इति पूर्वश्लोकोक्तमात्मनो हन्तृहन्तव्यभावाभावं प्रति निर्विकारत्वरूपत्वहेतुकस्पर्पकोऽयम् ऽन जायतेऽ इति श्लोक इत्युक्तम्;
+
+तथापि ऽविनाशमव्ययस्यास्य न कश्चित्कर्तुमर्हतिऽ इति पूर्वश्लोक एव आत्मनो हन्तृहन्तव्यत्वाभावोक्तः ऽकथं स पुरुषः पार्थ कं घातयति हन्ति कम्ऽ इत्युत्तरश्लोके च षड्भावविकारराहित्यहेतुकस्यात्मनो हन्तृहन्तव्यभावाभावस्य स्पष्टमुक्तत्वेनात्र तत्प्रतिपादने प्रयोजनाभावात् कठवल्लीषु च देहात्मवादनिरासार्थत्वेनैव ऽन जायतेऽ इति मन्त्रस्य प्रवृत्तत्वात् ऽत्रयाणामेव चैवमुपन्यासः प्रश्नश्चऽ इति ब्रह्ममीमांसासूत्रभाष्ये ऽन जायतेऽ इति मन्त्रस्य देहातिरिक्तात्मप्रतिपादकत्वेन भगवत्पादैर्निरूपणात् अत्रापि तथैवास्योक्तरीत्या सामजस्यात् ऽन जायते म्रियते वाऽ इत्याद्यन्तविकारनिषेधेनैव तया सर्वा विक्रियाः प्रतिषिद्धा भवन्तीति भाष्यवचनेनैव षड्भावविकारराहित्यपरत्वव्याख्यानस्य नातिप्रयोजनत्वावगतेश्च देहातिरिक्तात्मप्रतिपादनस्वरस एवायं मन्त्रोऽभ्युच्चयतया विकारराहित्यपरत्वेनापि व्याख्यातुं शक्यत इत्येव भगवतो भाष्यकारस्याभिप्राय इति स एवार्थोऽस्माभिर्व्याख्यात इति पण्डितैरयमविनयः क्षन्तव्यः । नन्वस्तु देहातिरिक्त आत्मा; तथापि देहनिमित्त आत्मनिमित्तो वा शोको न संभवतीत्युक्तमयुक्तम्, आत्मनिमित्तस्यैव शोकस्य संभवात्; न चात्मनो हन्तृहन्तव्यभावासंबन्धस्योक्तेः कथं तन्निमित्तः शोक इति वाच्यम्, वस्तुतस्तत्संबन्धस्यात्मन्यसत्त्वेऽपि आध्यासिकं तमादाय ऽन हन्तव्यःऽ इति शास्त्रेण प्रत्यवायदोषस्योक्ततया प्रकृतेऽपि तादृशसंबन्धपुरस्कारेणैव भीष्मादिगुर्वात्महन्तुर्मम प्रेरकतया तद्घातयितुस्तव च प्रत्यवायस्यापरिहार्यत्वेन तन्निमित्तशोकसंभवादित्याशङ्क्य, आत्मविदि निवृत्ताध्यासे नैतद्दोषशङ्कयाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+म्रियते पश्चात् अयं आत्मा कदाचित् कस्मिन्नपि काले न भूत्वा अभूत्वा भूयः पुनरपि न भविता । कस्मिन् सति क्षीयते । शरीरे शीर्यते तत् शरीरं तस्मिन् शरीरे देहे हन्यमाने सति हन्यते तत् हन्यमानं तस्मिन् हन्यमाने सति । कथंभूतः अयम् । अजः जायतेऽसौ जः न जः अजः जन्ममरणशून्यः । पुनः कथंभूतः अयम् । नित्यः सर्वदा एकरूपः । पुनः कथंभूतः अयम् । शाश्वतः निरंतरः । पुनः कथंभूतः अयम् । पुराणः पुराऽपि नव एव न तु परिणामतः रूपांतरं प्राप्तः ।  
+यथा नरः जनः जीर्णानि वासांसि वस्त्राणि विहाय
 </details>
 </details>
 
@@ -809,41 +1017,19 @@ He is not born, nor does He ever die; after having been, He again ceases not to 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥2.20॥ अत्र मन्त्रवर्णोऽप्यस्तीत्याह न जायत इति। नचेश्वरज्ञानवद्भूत्वा
-भविता। तद्धि तदैक्षत छां.उ.6।2।3देशतः कालतो योऽसाववस्थातः स्वतोऽन्यतः।
-अविलुप्तावबोधात्मा इत्यादिश्रुतिस्मृतिसिद्धम्। कुतः
-अजादिलक्षणेश्वरसरूपत्वात्। शाश्वतः सदेकरूपः। पुरं देहमणतीति पुराणः।
-तथापि न हन्यते हन्यमानेऽपि देहे।
+॥2.20॥ अत्र मन्त्रवर्णोऽप्यस्तीत्याह न जायत इति। नचेश्वरज्ञानवद्भूत्वा भविता। तद्धि तदैक्षत छां.उ.6।2।3देशतः कालतो योऽसाववस्थातः स्वतोऽन्यतः। अविलुप्तावबोधात्मा इत्यादिश्रुतिस्मृतिसिद्धम्। कुतः अजादिलक्षणेश्वरसरूपत्वात्। शाश्वतः सदेकरूपः। पुरं देहमणतीति पुराणः। तथापि न हन्यते हन्यमानेऽपि देहे।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥2.20॥ तथापिन जायते इति पुनरुक्तमित्याशङ्क्य नेदं भगवद्वाक्यं
-किन्तूक्तार्थे सम्मतित्वेन मन्त्रवर्णोऽयमुदाह्रियत इत्याह **अत्रे**ति।
-ननु जीवः स्वरूपेण भूत्वा देहसम्बन्धेन भवितैव तत्कथमुच्यतेभूत्वा भविता न
-इतीत्यतोऽन्यथा व्याचष्टे **न चे**ति। जीवो न जायते चेत्तर्हि
-यथेश्वरज्ञानं वृद्धिह्रासादिवर्जितं भूत्वैव  
+॥2.20॥ तथापिन जायते इति पुनरुक्तमित्याशङ्क्य नेदं भगवद्वाक्यं किन्तूक्तार्थे सम्मतित्वेन मन्त्रवर्णोऽयमुदाह्रियत इत्याह **अत्रे**ति। ननु जीवः स्वरूपेण भूत्वा देहसम्बन्धेन भवितैव तत्कथमुच्यतेभूत्वा भविता न इतीत्यतोऽन्यथा व्याचष्टे **न चे**ति। जीवो न जायते चेत्तर्हि यथेश्वरज्ञानं वृद्धिह्रासादिवर्जितं भूत्वैव  
   
-कयाचिदचिन्त्यया शक्त्या भूतमिति व्यवहारालम्बनं तथा जीवेऽपि किं
-जननव्यवहारस्तन्निमित्त इति पृच्छायां नेत्यनेनोच्यत इत्यर्थः।
-नन्वीश्वरज्ञानस्योक्तप्रकारं भूत्वा भवनं कुतः सिद्धम् येन जीवस्य
-तथाभावासम्भावनायोदाह्रियते इत्यत आह **तद्धी**ति।
-तदीश्वरज्ञानस्योक्तप्रकारेण भूत्वा भवनं श्रुतिस्मृतिसिद्धं हीति
-सम्बन्धः। तदैक्षत छां.उ.6।2।3 इति भवनमुच्यते देवदत्तोऽपश्यदितिवत्।
-**देशत** इति वृद्धिह्रासादिराहित्यम्। नन्वीश्वरवदित्येव कस्मान्नोक्तम्
-नैवं शङ्क्यं लोकदर्शनस्याधिकस्य तत्रोत्पादात्अजो नित्यः इति
-पुनरुक्तमित्याशङ्क्य तन्निवर्त्यामाशङ्कामुक्त्वाऽन्यथा व्याचष्टे
-**कुत** इति। न जायते म्रियते इत्येतत्कस्मात्कारणादित्यर्थः।
-अजादीत्यनेन्अजो नित्यः शाश्वतः इति व्याख्यातम्। शाश्वत इत्येतन्नित्य
-इत्यनेन गतार्थमित्यन्यथा व्याचष्टे **शाश्वत** इति। तथा चाजो नित्य
-इत्याभ्यां बिम्बोत्पत्तिनाशनिमित्तौ शाश्वत
-इत्यनेनोपाधिबिम्बसन्निधिजनननाशनिमित्तौ जन्मनाशौ न स्त इत्युक्तं भवति।
-तथाप्यज इत्युक्तत्वात्पुराणं इति पुनरुक्तिरिति चेत् न भूत्वा भविता वा
-नेत्युक्तम्। तत्कुतः किंनिमित्तश्च तर्हि जननव्यवहारः इत्याशङ्क्य
-देहान्तरप्राप्तिरस्यास्तीत्यनेनोच्यत इत्याह  **पुर**मिति। एवमपि न
-हन्यत इति पुनरुक्तिरिति चेत् न यदि पुराणस्तर्हि
-उपाधिभूतदेहनाशाद्दर्पणनाशात्प्रतिबिम्बनाशवदात्मनाशः स्यादित्याशङ्काऽत्र
-पूर्वाभिप्रायेण परिह्रियत इति भावेनाह **तथापी**ति पुराणत्वेऽपि।
+कयाचिदचिन्त्यया शक्त्या भूतमिति व्यवहारालम्बनं तथा जीवेऽपि किं जननव्यवहारस्तन्निमित्त इति पृच्छायां नेत्यनेनोच्यत इत्यर्थः। नन्वीश्वरज्ञानस्योक्तप्रकारं भूत्वा भवनं कुतः सिद्धम् येन जीवस्य तथाभावासम्भावनायोदाह्रियते इत्यत आह **तद्धी**ति। तदीश्वरज्ञानस्योक्तप्रकारेण भूत्वा भवनं श्रुतिस्मृतिसिद्धं हीति सम्बन्धः। तदैक्षत छां.उ.6।2।3 इति भवनमुच्यते देवदत्तोऽपश्यदितिवत्। **देशत** इति वृद्धिह्रासादिराहित्यम्। नन्वीश्वरवदित्येव कस्मान्नोक्तम् नैवं शङ्क्यं लोकदर्शनस्याधिकस्य तत्रोत्पादात्अजो नित्यः इति पुनरुक्तमित्याशङ्क्य तन्निवर्त्यामाशङ्कामुक्त्वाऽन्यथा व्याचष्टे **कुत** इति। न जायते म्रियते इत्येतत्कस्मात्कारणादित्यर्थः। अजादीत्यनेन्अजो नित्यः शाश्वतः इति व्याख्यातम्। शाश्वत इत्येतन्नित्य इत्यनेन गतार्थमित्यन्यथा व्याचष्टे **शाश्वत** इति। तथा चाजो नित्य इत्याभ्यां बिम्बोत्पत्तिनाशनिमित्तौ शाश्वत इत्यनेनोपाधिबिम्बसन्निधिजनननाशनिमित्तौ जन्मनाशौ न स्त इत्युक्तं भवति। तथाप्यज इत्युक्तत्वात्पुराणं इति पुनरुक्तिरिति चेत् न भूत्वा भविता वा नेत्युक्तम्। तत्कुतः किंनिमित्तश्च तर्हि जननव्यवहारः इत्याशङ्क्य देहान्तरप्राप्तिरस्यास्तीत्यनेनोच्यत इत्याह  **पुर**मिति। एवमपि न हन्यत इति पुनरुक्तिरिति चेत् न यदि पुराणस्तर्हि उपाधिभूतदेहनाशाद्दर्पणनाशात्प्रतिबिम्बनाशवदात्मनाशः स्यादित्याशङ्काऽत्र पूर्वाभिप्रायेण परिह्रियत इति भावेनाह **तथापी**ति पुराणत्वेऽपि।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+तस्यास्वातन्तर्याद्यहानमेवोच्यत इति भावः । जीवसायास्वातन्त्र्यादिकं स्वरूपं, तच्च न जहाति, तेन च शाश्वत इत्युच्यत इत्येतत्कुत इत्यत आह ॥ अल्पेति ॥ तथापि पुराण इति पुनरुक्तिरित्यत आह ॥ पुराणीति ॥ नानेन पुराणपदेनानादित्वमुच्यते । येन पौनरुक्त्यं स्यात् । किन्तु जीवस्येश्वरवदजत्वादिसद्भावेऽपि कुतो न स्वातन्त्र्यादीत्यतो देहोत्पत्त्यादिभावेन तद्वदजत्वाद्यभाव एवोच्यत इति भावः ॥
 </details>
 
 <details><summary>Subba Rau</summary>
@@ -851,6 +1037,62 @@ He is not born, nor does He ever die; after having been, He again ceases not to 
 Neither is he born nor doth he die; and having been once in existence, he is not to be produced again; he is unborn and indestructible, is eternally of the same character; he is a wanderer through bodies; he is not slain, when the body is slain.
 
 This highest Person is neither produced nor destroyed; having been (for ever in existence) He at times becomes manifest; but He is never born (with a corporeal body). This soul, too, is unborn and indestructible and is eternally of the same character, being the wanderer through bodies; but he is not destroyed even when the body is destroyed.
+
+V. He the Jiva is essentially unborn and incapable of destruction. If he is unborn, it might be asked whether the origination or birth of Jiva is to be understood in the same sense as is the Lord's wisdom which existing for ever without increase or decrease may from His inconceivable power of manifestation be spoken of as produced at times. Such is the idea conveyed by the Srutis 'He saw that,' &c. (Ch) This is denied of the Jiva who does not of his own accord manifest himself as he essentially is, like the wisdom of the Lord whenever he wishes.
+
+The reason why the Jiva is essentially neither born nor destroyed is furnished by the epithets, unborn, indestructible and eternally of the same character. These attributes are primarily true of the Lord, and Jiva being similar to the Lord they equally apply to him. The principle is when attributes admittedly belonging to one are predicated of an altogether different thing, similarity is necessarily conveyed. footnote{Pura-a body; Ana to go through}
+
+Thus we see the principle of Analogy recognised in the inductive sciences is also made use of in this case. By the first two epithets the origination or destruction of the Bimba is denied. By the third epithet it is pointed out that the relation between the Bimba and Upadhi is also without beginning or end, in which case alone immutability of the nature of the Jiva becomes conceivable.
+
+When it is said that Jiva cannot analogously with the Lord's wisdom be spoken of as manifesting himself as he essentially is, it may be enquired what circumstances constitute our notion of Jiva's birth or origination. In answer the fourth epithet is given, viz., he goes from body to body; and from this circumstance we speak of Jiva as being born. Now it might appear that this body is the Upadhi the destruction of which entails the destruction of the soul. This doubt is cleared by the last clause. As has been explained under verse 18 the Upadhi or condition which makes the Jiva an eternal image of the Lord is also eternal and different from the corporeal frame, which is also sometimes spoken of as an Upadhi. So the destruction of the corporeal system does not bring about the annihilation of the Jiva, the intelligent being.
+
+Another version. The first half describes the Lord, and the second half the soul. In this interpretation the combination Nâyam is to be separated thus: Nâ + Ayam: which means Ayam Nâ, this (highest) Person i.e., the Lord. To translate the verse:
+
+V. The Lord is not subject to the limitation of coming by and losing a perishable body; hence it need not be said that the Lord is essentially an absolute and eternal existence incapable of being annihilated; hence also it is plain that the Lord is the absolutely Independent Ruler of the universe. Then it might be asked how we should understand the birth of Rama, Krishna, &c., whom we believe to be the Lord Himself. The non-manifest Lord, it is said, is always in the forms of Rama, Krishna, &c, but only at times He shows Himself again and again to the eyes of the world and is never overwhelmed by a corporeal body like the finite soul.
+
+Though like the Lord the Jiva too is unborn and indestructible, like the Lord he does not however become absolute, for his finite character is ever immutable. This is the force of the epithet Sāśvata in the text, which means from eternity to eternity the Jiva cannot divest himself of the dependent or finite character, which is his very essence and nature. In consequence of this nature, it is intelligible, he is, in spite of his wishes, subject to the passage from one body to another; and there is not the slightest reason for supposing the soul to be an independent existence. The one other important characteristic to be borne in mind is pointed out in the last clause that the destruction of the body is no destruction of the soul. (20)
+
+A. In verse (19) it has been said that he is ignorant who thinks that the spiritual nature of the Jiva is destructible or has independent power to destroy it. There it has been also shown that Jiva is eternal, the Bimba, the Upadhi and their relation being eternal and unlimited, and he is absolutely dependent, being the image i.e., only a finite existence in respect of space and powers, not of time. For similar reasons, on the other hand, he who understands that while Jiva the spiritual existence is eternal, the Lord Hari alone is the absolute Agent and Ruler, he is really the wise man, since he casts off the false Abhimana or notion of being the independent agent or doer of anything. When he does not think that he himself is the slayer or one is the slayer of another, there is clearly the absence of Abhimana or false notion of his nature, which is a third reason to show that the grief of Arjuna is not justifiable. This argument is brought out by the following verse.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूय इत्यत्र न जायते म्रियते इत्यादिकं जीवचैतन्यापेक्षया । भूत्वा भूयः मरणानन्तरं वा भविता न । शस्त्रघातेन अस्त्रेण विषपानेन मन्त्रशापाभ्यां भावनया च लोके मरणादिदर्शनात् नानाप्रकारेऽपि मरणाभावसूचनार्थं पुनः पुनर्वचनम् ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+नन्वैक्षतेत्यत्र धातुना दर्शनमात्रमुच्यते । ईक्षदर्शन इत्युक्तेः । लङा तु अतीतत्वम् । अनद्यतने लङिति स्मृतेः । भवनं तु न केनापि । तत्कथं तदैक्षतेति भवनमुच्यत इत्युक्तमित्यत आह– देवदत्तोऽपश्यदितिवदिति ॥ सर्वत्र धातुभागेन साध्यत्वोपेता क्रियोच्यते । यथोक्तं धात्वर्थेन क्रिया तत्र धातुरूपनिबन्धनेति अतो भवनमुच्यत इत्युपपन्नमिति भावः । वृद्धि-ह्रासादिति ॥ आदिपदादुत्पत्त्यादिसङ्ग्रहः । देशत इति स्मृत्या यथा देशकालादिभि-रस्मदाद्यवबोधस्य लोपो न तथा भगवदवबोधस्येत्युक्तयाऽर्थाद्वृद्ध्याद्यभावावगमादिति भावः ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ स्वरूपेण भूत्वेति ॥ स्वरूपेण विद्यमान एवेत्यर्थः । वर्जितं भूत्वा वर्जितं सद् विद्यमानमेव । कयाचिद् लोकविलक्षणया । तन्निमित्तो ऽचिन्त्यशक्तिनिमित्तः । उक्तप्रकारं वृद्धिह्रासवर्जितसद्विद्यमानत्वस्यैवाचिन्त्यशक्तिनिमित्तकत्वरूपम् । कुतः प्रमाणात् ॥ तथा-भावेति ॥ भूत्वाभवनेत्यर्थः ॥ भवनमिति ॥ सर्वदा ज्ञानवत ईश्वरस्य ‘ऐक्षत’ इति यज्ज्ञानस्य भवनमुच्यते भूतं जातमित्युच्यते इति तत् सदा विद्यमानस्येदं कादाचित्कं भवनमचिन्त्यशक्तिं विना नोपपद्यत इत्यर्थः । ऐक्षतेति लङा ज्ञानस्य भूतत्वमेवोच्यते न त्विदानीं भवनम् । अत एतदर्थे ‘तदैक्षत’ इति श्रुत्युदाहरणमयुक्तमित्यतो लङन्तादपि वर्तमानार्थः प्रतीयते, इत्यत्रो-दाहरणमाह– देवदत्त इति ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+तथाऽपि पूर्वश्लोके प्राप्तायाः पुनरुक्तिशङ्काया नास्य नित्यत्वे तात्पर्यं किन्त्वात्महनन-प्रतीतेर्भ्रान्तित्ववर्णन एवेति परिहारेऽपि । उक्तेऽर्थे आत्मनित्यत्वे । अनेन ‘अत्र’ इति भाष्यार्थ उक्तः । मन्त्रवर्णो वेदः । स्वरूपेण भूत्वा स्वरूपेण सन्निति यावत् । तन्निमित्तो ऽचिन्त्यशक्तिनिमित्तः । अनेन भूत्वा भविता नेत्यनेन । उक्तप्रकारं वृद्धिह्रासोत्पत्त्यादि-वर्जितम् । उदाह्रियते भूत्वाभवनवत्तया । ईश्वरज्ञानं दृष्टान्तत्वेनोच्यते । ‘तद्धि’ इत्यत्र तदित्यस्यार्थं वदन् हिशब्दसम्बन्धं च दर्शयति– तद् ईश्वरज्ञानस्येत्यादिना ॥ भवनमुच्यत इत्ययुक्तम् । धातुना दर्शनक्रियामात्राभिधानात् । ईक्ष दर्शन इति वचनात् । लङा चातीतत्व-प्रतीतेः । ‘अनद्यतने लङ्’ इति स्मृतेः । भवनस्य च न बोधकः शब्द इति तत्राऽह– देवदत्तोऽपश्यदितिवदिति ॥ ‘साध्यत्वेन क्रिया तत्र धातुरूपनिबन्धने’ इति वचनात् सर्वत्र धातुभागेन साध्यत्वोपेता क्रियोच्यते । साध्यत्वावस्थैव भवनमिति ‘ऐक्षत’ इति दर्शनं भूतमित्यर्थो लभ्यत इत्युक्तं युक्तमिति भावः । ‘वृद्धिह्रासादि’ इत्यत्र आदिशब्देनोत्पत्त्यादि-ग्रहः । अनया च स्मृत्या यथा देशकालावस्थादिभिरस्मदाद्यवबोधस्य विलोपो न तथेश्वराव-बोधस्येति प्रतीत्या अर्थाद् वृद्धिह्रासादिराहित्यमवगन्तव्यमिति भावः ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+‘न त्वेवाहम्’ इत्यादिना यत्प्रतिज्ञातं जीवस्य नित्यत्वमीश्वरनित्यत्वदृष्टान्तेन, तदेव ‘अन्तवन्त’ इत्यादिना समर्थतिम्– प्रतिबिम्बत्वाज्जीवस्य, उपाधिनाशाद् बिम्बसन्निधिनाशाद्वा नाश इत्याशङ्क्य, नित्योपाधिकत्वान्नित्यसर्वगतेश्वरप्रतिबिम्बत्वादिति ॥ अधुनैतदेव दृढीकर्तु-मुदाहृतं मन्त्रवर्णमवतारयति– अत्रेति ॥ अयं भावः– ‘ना’ संसारी स्वरूपेण ‘न जायते’ । देहवियोगेऽपि साकल्येन प्राणवियोगाभावात् ‘न म्रियते’ इत्युच्यते । ‘प्राणा भागतस्त्वेनमनु-गच्छन्ति सर्वदा’ इति वचनात् । ज्ञानिजीवस्यातोऽपि विशेषः । तथा हि काठकोपनिषद्भाष्ये ‘विपश्चितस्तु देहसम्बन्धाभावान् न जायते न म्रियते वा’ इति ॥ न चोत्पत्तिनाशमात्रेणेश्वर-ज्ञानवदयं पूर्वं सम्पूर्ण एव सन् भविता देहसंयोगत एव । जन्यज्ञानादिबहुपरतन्त्रविशेष-लाभादिति भावेनावान्तरपदमवतारयति– न चेति ॥ ईशज्ञानं तु ‘देशतः’ इत्यादिनाऽ-विलुप्तत्वेन प्रतीयमानत्वात्, ‘तदैक्षत’ इति तस्य भवनोक्तावपि पूर्वं सम्पूर्णमेव सम्भूत इत्युच्यत इत्याह– तद्धीति ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+ईशप्रतिबिम्बत्वान्नित्यो जीव इत्येतद्दृढीकर्तुं मन्त्रवर्णोऽप्यस्तीत्युत्तरश्लोकमवतार्य व्याचष्टे– अत्रेति ॥ यद्ययं ‘ना’ जीवो न जायते न म्रियते, तर्हि उत्पत्तिव्यवहारः किमाविर्भावविषय इति? नेत्याह– न चेति ॥ ईश्वरज्ञानस्य भूत्वैव भवनमित्यत्र प्रमाणमाह– तद्धीति ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+जीवेश्वरयोर्नित्यत्वे मन्त्रवर्णोऽप्यस्तीत्याह ॥ न जायते म्रियते इति ॥ अयं ना परमपुरुषो भूत्वा विद्यमान एव देहसम्बन्धरूपेणापि भविता न । मरणं तु देहवियोग इति सिद्धमेव । न हि घटादीनां मरणव्यवहारः । स्वरूपानाशः कैमुत्येनैव सिद्धिः । अयं जीवोऽप्यजो नित्यश्च । अन्यथा पुनरुक्तेः । शाश्वतश्च । न कदाचिदस्वातन्त्र्यादिकं जीवस्वरूपं जहाति । "अल्पशक्तिरसार्वज्ञं पारतन्त्र्यमपूर्णता । उपजीवकत्वं जीवत्वमीशत्वं तद्विपर्ययः ॥ स्वाभाविकं तयोरेतन्नान्यथा स्यात्कथञ्चन । वदन्ति शाश्वतावेतावत एव महाजनाः ॥ " इति महाविष्णुपुराणे । पुराण्यणति गच्छतीति पुराणः ॥ २० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+‘जायते, अस्ति, वर्धते, विपरिणमते, अपक्षीयते, नश्यति’ इति षड्बिधविकाराः। तत्राद्यद्वयौ निषिध्येते - न जायते म्रियते वेति॥ वाः समुच्चयार्थः। न जायते म्रियते चेत्यर्थः। कुतो नोत्पद्यते? यतोऽयमात्मा कदाऽपि काले न भूत्वा अभूत्वा प्राक् भूयः पुनरपि भविता न। यो ह्यभूत्वा भवति, उत्पत्तिरूपां विक्रियामाप्नोति। अयं तु प्रागपि सत्त्वात्, यतो नोत्पद्यते, अतः अजः। तथाऽयमात्मा भूत्वा प्राक् कदाचित् भूयः पुनः न भविता। ‘नवाऽशब्दाद्वाक्यविपरीतवृत्तिः। यो हि प्राक् भूत्वा, उत्तरकाले च न भविष्यति, स मृतिरूपां विक्रियामनुभवति। अयं तूत्तरकालेऽपि सत्त्वात्, यतो न म्रियते नित्यः विनाशायोग्यः। शाश्वतः सदैकरूपः। अपचयाद्यभावान्न वृद्धिरित्याह - पुराण इति॥ पुरापि नव एकरूपः, नत्वधुना नूतनां काञ्चिदवस्थां प्राप्नोति। यो हि नूतनामवस्थां प्राप्नोति स वर्धत इत्युच्यते। अस्तित्वविपरिणामौ तु जन्मविनाशान्तर्भूतत्वान्न पृथक् निषिद्धौ। यस्मादेवं सर्वविकारशून्य आत्मा, तस्मात् शरीरे हन्यमाने तत्सम्बद्धोऽपि केनाऽप्युपायेन न हन्यते न हन्तुं शक्यत इत्यर्थः। जीवस्यानित्यत्वं मन्यमानो मिथ्याज्ञानीत्युक्तम्। ज्ञानी तु नैवं मन्यत इत्याह - वेदेति॥
 </details>
 </details>
 
@@ -918,27 +1160,14 @@ This highest Person is neither produced nor destroyed; having been (for ever in 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥2.20॥ उक्तेऽर्थे प्रमाणभूताः काटकश्रुतयो दर्शयन्ति। न जायते
-इत्यादिनोत्पत्त्यस्तित्वनाशरूपा विकारा अन्ये चात्मनिषिद्धाः। अज
-इत्यादिना निगमनम्।
+॥2.20॥ उक्तेऽर्थे प्रमाणभूताः काटकश्रुतयो दर्शयन्ति। न जायते इत्यादिनोत्पत्त्यस्तित्वनाशरूपा विकारा अन्ये चात्मनिषिद्धाः। अज इत्यादिना निगमनम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥2.20॥ मारणादिसम्भावना तु जन्मादिभावे सति भवति तदेव नास्तीत्याह न जायत
-इति। जन्माभावो निरूपितः। न वा कदाचिन्म्रियते अनेन मरणनिषेधो निरूपितः। अयं
-भूत्वा भूयः न भविता। अत्रायमर्थः मत्क्रीडनार्थं सृष्टौ येन भावेन पूर्वं
-यथा विभावितः तथा तेनैव भावेन पुनर्न भविष्यति। तस्माद्यदर्थं
-मयोत्पादितस्तदेव मत्प्रीत्यर्थं कुर्यादन्यथा जन्मवैयर्थ्यं स्यात्।
-भूत्वेत्युक्तत्वात् जन्मशङ्का स्यात्तदर्थमाह अजः न जायत इत्यर्थः
-मदंशत्वात्। एवम्भूत एवायमित्याह नित्य इति। किञ्च शाश्वतः। मयि स्थित एव
-निरन्तरमेकभावात्मकः। किञ्च पुराणः सर्वदैवमेव मत्सेवार्थं दासरूपः
-पुराणोऽपि नव एवेत्यर्थः। यदर्थमेतदुक्तं तदाह न हन्यत इति। हन्यमाने शरीरे
-गतोऽयं जीवस्तस्मिन्हते न हन्यते इत्यर्थः। अयमर्थः हन्यमाने  
+॥2.20॥ मारणादिसम्भावना तु जन्मादिभावे सति भवति तदेव नास्तीत्याह न जायत इति। जन्माभावो निरूपितः। न वा कदाचिन्म्रियते अनेन मरणनिषेधो निरूपितः। अयं भूत्वा भूयः न भविता। अत्रायमर्थः मत्क्रीडनार्थं सृष्टौ येन भावेन पूर्वं यथा विभावितः तथा तेनैव भावेन पुनर्न भविष्यति। तस्माद्यदर्थं मयोत्पादितस्तदेव मत्प्रीत्यर्थं कुर्यादन्यथा जन्मवैयर्थ्यं स्यात्। भूत्वेत्युक्तत्वात् जन्मशङ्का स्यात्तदर्थमाह अजः न जायत इत्यर्थः मदंशत्वात्। एवम्भूत एवायमित्याह नित्य इति। किञ्च शाश्वतः। मयि स्थित एव निरन्तरमेकभावात्मकः। किञ्च पुराणः सर्वदैवमेव मत्सेवार्थं दासरूपः पुराणोऽपि नव एवेत्यर्थः। यदर्थमेतदुक्तं तदाह न हन्यत इति। हन्यमाने शरीरे गतोऽयं जीवस्तस्मिन्हते न हन्यते इत्यर्थः। अयमर्थः हन्यमाने  
   
-अन्तयुक्ते लौकिके देहे प्रविष्ट इत्यर्थः। हन्यमाने इत्यनेन तदर्थसृष्टत्वं
-ज्ञापितम्। तस्माद्भगवदिच्छानुरूपकरणान्नातिभ्रमजन्योऽपि दोषः स्यादिति
-भावः।
+अन्तयुक्ते लौकिके देहे प्रविष्ट इत्यर्थः। हन्यमाने इत्यनेन तदर्थसृष्टत्वं ज्ञापितम्। तस्माद्भगवदिच्छानुरूपकरणान्नातिभ्रमजन्योऽपि दोषः स्यादिति भावः।
 </details>
 </details>
 
@@ -948,20 +1177,68 @@ This highest Person is neither produced nor destroyed; having been (for ever in 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥2.20॥ न हन्यत इत्येतदेव षड्भावविकारशून्यत्वेन द्रढयति **नेति।** न
-जायत इति जन्मप्रतिषेधः। न म्रियते चेति विनाशप्रतिषेधः। वाशब्दौ चार्थे।
-नचायं भूत्वा उत्पद्य भविता भवति अस्तित्वं भजते। किंतु प्रागेव स्वतः
-सद्रूप इति जन्मानन्तरास्तित्वलक्षणद्वितीयविकारप्रतिषेधः। तत्र हेतुः
-यस्मादजः। यो हि जायते स जन्मानन्तरमस्तित्वं भजते नतु यः स्वयमेवास्ति स
-भूयोऽप्यन्यदस्तित्वं भजत इत्यर्थः। नित्यः सर्वदैकरुप इति
-वृद्धिप्रतिषेधः। शाश्वतः शश्वद्भव इत्यपक्षयप्रतिषेधः। पुराण इति
-विपरिणामप्रतिषेधः। पुरापि नव एव नतु परिणामतो रुपान्तरं प्राप्य नवो
-भवतीत्यर्थः। यद्वा न भवितेत्यस्यानुषङ्गं कृत्वा भूयोऽधिकं यथा भवति तथा न
-भवतीति वृद्धिप्रतिषेधः। अजो नित्य इति चोभयवृद्ध्यभावे
-हेतुरित्यपौनरुक्त्यम्। तदेवंजायते अस्ति वर्धते विपरिणमते अपक्षीयते
-नश्यतीत्येवं यास्कादिभिर्वेदवादिभिरुक्ताः षड्भावविकारा निरस्ताः।
-यदर्थमेते विकारा निरस्तास्तं प्रस्तुतं विनाशाभावमुपसंहरति न हन्यते
-हन्यमाने शरीर इति।  
+॥2.20॥ न हन्यत इत्येतदेव षड्भावविकारशून्यत्वेन द्रढयति **नेति।** न जायत इति जन्मप्रतिषेधः। न म्रियते चेति विनाशप्रतिषेधः। वाशब्दौ चार्थे। नचायं भूत्वा उत्पद्य भविता भवति अस्तित्वं भजते। किंतु प्रागेव स्वतः सद्रूप इति जन्मानन्तरास्तित्वलक्षणद्वितीयविकारप्रतिषेधः। तत्र हेतुः यस्मादजः। यो हि जायते स जन्मानन्तरमस्तित्वं भजते नतु यः स्वयमेवास्ति स भूयोऽप्यन्यदस्तित्वं भजत इत्यर्थः। नित्यः सर्वदैकरुप इति वृद्धिप्रतिषेधः। शाश्वतः शश्वद्भव इत्यपक्षयप्रतिषेधः। पुराण इति विपरिणामप्रतिषेधः। पुरापि नव एव नतु परिणामतो रुपान्तरं प्राप्य नवो भवतीत्यर्थः। यद्वा न भवितेत्यस्यानुषङ्गं कृत्वा भूयोऽधिकं यथा भवति तथा न भवतीति वृद्धिप्रतिषेधः। अजो नित्य इति चोभयवृद्ध्यभावे हेतुरित्यपौनरुक्त्यम्। तदेवंजायते अस्ति वर्धते विपरिणमते अपक्षीयते नश्यतीत्येवं यास्कादिभिर्वेदवादिभिरुक्ताः षड्भावविकारा निरस्ताः। यदर्थमेते विकारा निरस्तास्तं प्रस्तुतं विनाशाभावमुपसंहरति न हन्यते हन्यमाने शरीर इति।  
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/02_sAnkhya-yogaH_sarva-/20_na_jAyate.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+जीवात्मनो नित्यत्वं स्पष्टतया साधयति न जायते मिर्यते इति जन्म-मरणयोर् वर्तमानत्व-निषेधः । नायं भूत्वा भविता इति तयोर् भूतत्व-भविष्यत्व-निषेधः । अतएव अज इति काल-त्रये ऽपि अजस्य जन्माभावान् नास्य प्राग्-अभावः । शाश्वतः शश्वत् सर्व-काल एव वर्तत इति नास्य काल-त्रये ऽपि ध्वंसः । अतएवायं नित्यः । तर्हि बहु-काल-स्थायित्वाज् जरा-ग्रस्तो ऽयम् इति चेन् न । पुराणः पुरापि नवः प्राचीनो ऽप्य् अयं नवीन इवेति षड्-भाव-विकाराभावाद् इति भावः । ननु शरीरस्य मरणाद् औपचारिकं तु मरणम् अस्यास्तु ? तत्राह नेति । शरीरेण सह सम्बद्धाभावात् न उपचारः ॥२०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ जायते अस्ति वर्धते विपरणमते अपक्षीयते विनश्यति इति यास्काद्य्-उक्त-षड्-भाव-विकार-राहित्येन प्राग्-उक्त-नित्यत्वं द्रढयति न जायते इति । चार्थे वा-शब्दौ । अयम् आत्मा जीवः कदाचिद् अपि काले न जायते न म्रियते चेति जन्म-विनाशयोः प्रतिषेधः । न चायम् आत्मा भूत्वोत्पद्य भविता भविष्यतीति जन्मान्तरस्यास्तित्वस्य प्रतिषेधः । न भूय इति अयम् आत्मा भूयो ऽधिकं यथा स्यात् तथा न भवतीति बुद्धेः प्रतिषेधः । कुतो भूयो न भवतीत्य् अत्र हेतुर् अजो नित्य इति । उत्पत्ति-विनाश-योगी खलु वृक्षादिर् उत्पद्य वृद्धिं गच्छन् नष्टः । आत्मनस् तु तद्-उभयाभावात् न वृद्धिर् इत्य् अर्थः । शाश्वत इत्य् अपक्षयस्य प्रतिषेधः । शश्वत् सर्वदा भवति नापक्षीयते नापक्षयं भजतीत्य् अर्थः । पुराण इति विपरिणामस्य प्रतिषेधः । पुराणं पुरापि नवो न तु किञ्चिन् नूतनं रूपान्तरम् अधुना न लब्ध इत्य् अर्थः । तद् एवं षड्-भाव-विकार-शून्यत्वाद् आत्मा नित्यः । यस्माद् ईदृशस् तस्माच् छरीरे हन्यमाने ऽपि स न हन्यते । तथा चार्जुनो ऽयं गुरु-हन्तेत्य् अविज्ञोक्त्या दुष्कीर्तेर् अबिभ्यता त्वया शास्त्रीयं धर्म-युद्धं विधेयम् ॥२०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/02_sAnkhya-yogaH_sarva-/20_na_jAyate.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+हननक्रियायाः कर्ता कर्म वाऽयं कुतो न भवतीत्यपेक्षायां जन्मादिषड्विक्रियारहितत्वादित्याह-नेति । अयं पुरुषो न जायते नोत्पद्यते । वाशब्दश्चार्थे । न चायं कदाचिन्म्रियते । तत्कुतो यस्मान्नायं भूत्वा भविता वा न भूयः । अयमात्मा पूर्वं भूत्वा पश्चान्न भवितेति । न यो हि अभूत्वा भविता स उत्पद्यते यश्च प्राग्भूत्वा भूयो न भविता स म्रियते इत्युच्यते अयं तु प्रागपि सत्त्वान्नोत्पद्यते उत्तरकालेऽपि सत्त्वान्न म्रियते। यतो न जायतेऽतोऽजो, न म्रियतेऽतो नित्यः, इति द्वाभ्यां पदाभ्यां जन्ममरणलक्षणे विक्रिये निरस्ते । अस्तित्वलक्षणविकारवारणायाह । शाश्वत इति । सनातनः प्राकृतवत्सदसत्परिणामशून्य इत्यर्थः । वृद्धिलक्षणविक्रियावारणाय पुराण इति । पुरापि नव एव। यो हि सावयवः सोऽवयवोपचयाद्वर्द्धते अयं तु निरवयवो ज्ञानैकस्वरूपत्वान्न वर्द्धते इत्यर्थः । परिशिष्टौ परिणामापक्षयौ जन्ममरणास्तित्ववृद्ध्यभावादेव निरस्तौ । एवं षड्विकारशून्य आत्मा शरीरे हन्यमाने सति न हन्यते । शरीरमेव हननक्रियायाः कर्मभूतमित्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+न जायते म्रियते वा कदाचिन् नायं भूत्वा भविता वा न भूयः । अजो नित्यः शाश्वतो ऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥
+
+१. साधुर्तत्पर्य २. प्रवर्तेते तीरथा द्वारीकायां स्थित्व गीताशास्त्रं मणयेत् ३. ज्ञातमात्राद्यदि मोक्षामीमेतोभविष्यत् ४. प्रणपतस्यैतव्यप्रयोजनम् ५. स्वधर्मातुष्टानान्नि^ ६. दावं ७. स्वयश्च ८. मन्यसे हन्ताहमेषामिति न क्षमन्यसें हन्ताहमेषामिति तत्त्च छ मृषा कथं १९ ९. वेति १०. कर्तु ११. सावयुवस्यावपव^ १२. तस्मादुभवप्येतावज्ञो १३. ... मात्रेणोत्त्क हेत्वपेक्षायां यस्मामपि भावविकाराणामात्मन्युभावा ... । माचष्टे २० १४. म्नियते १५. शश्वतो
+
+न जायत इति जन्मलक्षणो भावविकारः प्रतिषिध्यते । वाशब्दश् चार्थे । न चायं म्रियत इति विनाशलक्षणो भावविकारः प्रतिषिध्यते । कथम् एतत् । भूत्वा नायं न भविता । भूयः पुनः । किं तर्हि । भवितैव । भाविन्य् अपि काले सत्तां न हास्यतीत्य् अर्थः । वाशब्दाद् अभूत्वा भावः प्रतिषिद्ध्यते । नायम् अभूत्वा भवति । किं तर्हि । भूत्वैव भविता । भूतकाले ऽपि सत्तां न बभारेत्य् अर्थः । यस् त्व् अभूत्वा भवति भूत्वा च न भवति स जन्मविनाशाभ्यां युज्यते यथा घटादिर् इति । सत्तापि जन्मपूर्विका घटस्येवास्य नेष्यते । निरवधिकैवास्य सत्तेति घटादि(भ्यो ऽस्य) वैलक्षण्यम् । उपसंहरति --- अजो नित्य इति । जन्मविनाशप्रतिषेधेनैव मध्यवर्त्तिनो भावविकाराः प्रतिषिद्धा भवन्ति । तथापि मन्दबुद्ध्यनुग्रहार्थं स्वशब्देन प्रतिषेधति । शाश्वत इत्य् अपक्षयो निषिध्यते । स्वाङ्गापचयः साधनापचयो वास्य नास्तीति । यथा कृष्णो राजा हस्त्यश्वादिभिर् वा हीन इति । पुराण इति वृद्धिल(क्ष)णो भावविकारः प्रतिषिध्यते । नायं शशिवत् कलाभिर् उपविपचीयते । न हन्यते हन्यमाने शरीर इति विपरिणामो निषिध्यते । विपरिणामो ऽवस्थान्तरापत्तिः यथा शशस्य मांसावस्था ।
+
+अन्ये पुनर् अप्य् अन्यथा वर्णयन्ति --नायं भूतो भविता वा न भूय इति पाठान्तरं कृत्वा परब्रह्मोपासनम् अनया गीतया लक्ष्यते ।
+
+१. काशश्चार्थेन चायं स्तितये इति विना इति विनाश^ २. न न ३. कि तर्हि ४. नयमभूत्वा ५. न हास्यतीत्य् अर्थः ६. यो स्व भूत्वा ७. सत्तेति ८. प्रतिविष्ट्वा ९. मुन्दबुघनुग्रहार्थं १०. इत्यपक्षया निषिद्धाते स्वाङ्गायचपस्साधनापचयो वास्य ११. यथा कृशो राजाहस्सक्ष्वादिभिर्वाहीन इति १२. प्रतिषिद्यते १३. कालाभिरुप^
+
+नायं भूत इति च मृत्पिण्डवत् कारणत्वं निषिध्यते । भविता वा इति घटा(दि)वद् उत्पाद्यत्वं निषिद्ध्यते । कार्यकारणभावो ब्रह्मण्य् औपाधिको न पारमार्थिक इत्य् उक्तं भवतीति । तद् इदं श्रधामात्रेण ब्रह्मोपासनम् उत्प्रेक्षितं न श्रुतिलिङ्गप्रकरणगम्यम् । प्रकरणं हि यच् चोक्तम् उच्छोषणम् इन्द्रियाणाम् इति पठनात् तदपनोदपरम् । षड्भावविकारनिवृत्तिपराणि न जायत इत्यादीन्य् अक्षराणि । लिङ्गं सामर्थ्यम् उच्यते । तच् च शब्दानां तावन्मात्रे पर्यवस्यति । तन् नोपासनम् आक्षिपति ।
+
+अज्ञानम् एव तावद् इदानीं निरसनीयम् । किम् अतित्वरया ब्रह्मोपासनं कल्प्यते । पाठान्तरकरणं चाहोपुरुषिकामात्रम् । ब्रह्मणो हि जगत्कारणत्वं श्रुतिसिद्धम् सद् एव सोम्येदम् इति । कार्यत्वं पुनर् न जायत इत्य् अनेनैव निषिध्यते । तस्माद् यत्किञ्चिद् एतद् एवं तु पाठान्तरं कुर्वन्तो ऽर्थान्तरं स्वमतिपरिकल्पितं वर्णयन्तो बहवो व्याख्यातारो ऽभियुक्ताश् चोच्यते । उक्तं च --शीलदोषाद् अगृह्णन्तं लोकम् आकुलीकुर्वन्तीति वा ॥ २१ ॥
+
+प्रतिज्ञातम् अर्थम् अविक्रियात्वादिभिः प्रत्याख्यायोपसंहरति ---
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अयमात्मा देहाधिपो जीवः न जायते नोत्पद्यते । अत एव कदाचिदपि सः न म्रियते ।  
+जातस्य हि ध्रुवो मृत्युः इत्यभियुक्ता वदन्ति । यः उत्पद्यते स एव विनश्यति ।  
+उत्पत्त्यभावादेव जीवस्य विनाशो न संभवति । अत एव भूत्वा भवनक्रियावान् स्थित्वा भूयः कदाचित् न वाऽभविता भवनक्रियाशून्यो भवेत् यतः सदैव भवति सः । कदाचिन्न भवति
+
+कदाचिद्भवति इति व्यवहारे हि तस्य उत्पत्तिः सिद्ध्येत । यः सदा वर्तते तस्य उत्पत्तिः कथं संभवेत् ? यः सर्वदा भवति सः न कदापि अभविता भवेत् किन्तु सः सदा भवत्येव । एवं च किं तत्स्वरूपमित्यत आह- अजः न जायत इत्यजः उत्पत्तिरहितः अत एव नित्यः विनाशरहितः । एवमुत्पत्तिविनाशरहितअनादिः । अयमात्मा शरीरे हन्यमानेऽपि न हन्यत एव । अत्र प्रोक्तः शरीरजीवे एवं संघटनाभावात् विभजनमपि न संघटते । तथा च शरीरस्यैव हननकर्मत्वं न त्वात्मन इत्युक्तं भवति ॥ २० ॥
+
+एवं शरीरात्मनोः स्वभावस्य विविक्तत्वात् नायं हन्ति न हन्यते इत्येतत्समर्थितं भवतीत्याह -
+</details>
 
 </details>
 
@@ -977,8 +1254,7 @@ This highest Person is neither produced nor destroyed; having been (for ever in 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.20 Never is this One born, and never does It die; nor is it that having come to exist, It will again cease to be. This One is birthless,
-eternal, undecaying, ancient; It is not killed when the body is killed.
+2.20 Never is this One born, and never does It die; nor is it that having come to exist, It will again cease to be. This One is birthless, eternal, undecaying, ancient; It is not killed when the body is killed.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -988,9 +1264,7 @@ eternal, undecaying, ancient; It is not killed when the body is killed.
 
 <details><summary>शङ्करनारायणः</summary>
 
-2.20. This is neither born; nor ever dies; nor, having not been at one
-time, will This come to be again. This is unborn, destructionless,
-eternal and ancient and is not slain \[even\] when the body is slain.
+2.20. This is neither born; nor ever dies; nor, having not been at one time, will This come to be again. This is unborn, destructionless, eternal and ancient and is not slain \[even\] when the body is slain.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -1000,17 +1274,14 @@ eternal and ancient and is not slain \[even\] when the body is slain.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.20 न not; जायते is born; म्रियते dies; वा or; कदाचित् at any time; न
-not; अयम् this (Self); भूत्वा having been; भविता will be; वा or; न not;
-भूयः (any) more; अजः unborn; नित्यः eternal; शाश्वतः changeless; अयम्
-this; पुराणः ancient; न not; हन्यते is killed; हन्यमाने being killed;
-शरीरे in body.Commentary This Self (Atman) is destitute of the six types of transformation or BhavaVikaras such as birth; existence; growth;
-transformation; decline and death. As It is indivisible (Akhanda). It does not diminish in size. It neither grows nor does It decline. It is ever the same. Birth and death are for the physical body only. Birth and death cannot touch the immortal; allpervading Self.
+2.20 न not; जायते is born; म्रियते dies; वा or; कदाचित् at any time; न not; अयम् this (Self); भूत्वा having been; भविता will be; वा or; न not; भूयः (any) more; अजः unborn; नित्यः eternal; शाश्वतः changeless; अयम् this; पुराणः ancient; न not; हन्यते is killed; हन्यमाने being killed; शरीरे in body.Commentary This Self (Atman) is destitute of the six types of transformation or BhavaVikaras such as birth; existence; growth; transformation; decline and death. As It is indivisible (Akhanda). It does not diminish in size. It neither grows nor does It decline. It is ever the same. Birth and death are for the physical body only. Birth and death cannot touch the immortal; allpervading Self.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 *20. It (self) is not born and it does not die at any time. And it does not again come into existence by being born. It (self) is birthless, constant, eternal and ancient; it is not slain when the body is slain.
+
+The idea that the self is not slain is being confirmed by its freedom from all the six changes of being: It is not etc. By saying it is not born (its) origination is denied, and by saying it does not die (its) destruction is denied. The word vā occurring twice is used in the sense of ‘and’. And it does not again come into existence by being born, being originated. But already it is by nature ‘being’ itself. So the second change, viz., existence through origination, is denied (of it). The reason for this is that it is birthless. That which originates attains existence after birth; but that which already exists by its own nature (i.e., which is pure being itself) cannot again attain a fresh existence. This is the idea. Constant, always uniform. This denies growth in it. Eternal, everlasting, which denies any decay in it. Ancient denies all modifications in it. Even in the past it was new, i.e., it does not become new by attaining another form through modification. Another rendering: Repeating the words na bhavitā to supply an ellipsis, the meaning would be; it is not such that it will be in a magnified form, thus denying growth in it. ‘Unborn’ and ‘constant’ both give reasons for this denial of an increase in it, and so there is no repetition. Thus the six changes of condition viz., birth, existence, growth, modification, decay and destruction, mentioned by Yāska and other (expounders of the Vedas to be the nature of all things in this world), are denied (of the self). The imperishability of the self, to establish which these six changes were denied in it, and which is the topic under discussion, is being concluded: It is not slain when the body is slain.
 </details>
 
 <details><summary>Telang</summary>
@@ -1018,6 +1289,66 @@ transformation; decline and death. As It is indivisible (Akhanda). It does not d
 It is not born, nor does it ever die, nor, having existed, does it exist no more.
 
 Unborn, everlasting, unchangeable, and primeval, it is not killed when the body is killed.
+</details>
+
+<details><summary>Ganguli</summary>
+
+It is never born, nor doth it ever die; nor, having existed, will it exist no more.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+This in never born, nor does It die. It is not that not having been It again comes into being. (Or according to another view: It is not that having been It again ceases to be). This is unborn, eternal, changeless, ever-Itself. It is not killed when the body is killed.
+
+> *Note:* This sloka refers in the sense of denial to the six kinds of modification inherent in matter: birth, subsistence, growth, transformation, decay, and death.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He is not born, nor doth he die; nor havingbeen, ceaseth he any more to be; unborn, perpetual, eternal and ancient, he is not slain when thebody is slaughtered.(20)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He is not born, nor doth he die : nor having been, ceaseth he any more to be; unborn, perpetual, eternal and ancient, he is not slain when the body is slaughtered. (20)
+
+**न** not; **जायते** is born; **म्रियते** dies; **वा** or
+
+; **कदाचित्**
+
+at any time; **न**
+
+not; **अयं**
+
+this; **भूत्वा**
+
+having been; **भविता**
+
+will be; **वा**
+
+or; **न**
+
+not; **भूयः**
+
+(any) more; **अजः**
+
+unborn; **नित्यः**
+
+perpetual; **शाश्वतः**
+
+eternal;**अयं**
+
+this; **पुराणः**
+
+ancient; **न**
+
+not; **हन्यते**
+
+is killed; **हन्यमाने**
+
+(in) being killed; **शरीरे**
+
+in body.
 </details>
 </details>
 
@@ -1028,42 +1359,36 @@ Unborn, everlasting, unchangeable, and primeval, it is not killed when the body 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।2.20।। यह शरीरी न कभी जन्मता है और न मरता है तथा यह उत्पन्न होकर फिर
-होनेवाला नहीं है। यह जन्मरहित, नित्य-निरन्तर रहनेवाला, शाश्वत और पुराण
-(अनादि) है। शरीरके मारे जानेपर भी यह नहीं मारा जाता।
+॥2.20॥ यह शरीरी न कभी जन्मता है और न मरता है तथा यह उत्पन्न होकर फिर होनेवाला नहीं है। यह जन्मरहित, नित्य-निरन्तर रहनेवाला, शाश्वत और पुराण (अनादि) है। शरीरके मारे जानेपर भी यह नहीं मारा जाता।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-2.20।।***व्याख्या --***\[शरीरमें छः विकार होते हैं--उत्पन्न होना,
-सत्तावाला दीखना, बदलना, बढ़ना, घटना और नष्ट होना **(टिप्पणी प₀
-60.1)**। यह शरीरी इन छहों विकारोंसे रहित है--यही बात भगवान् इस श्लोकमें
-बता रहे हैं\]**(टिप्पणी प₀ 60.2)**।
+2.20॥***व्याख्या --***\[शरीरमें छः विकार होते हैं--उत्पन्न होना, सत्तावाला दीखना, बदलना, बढ़ना, घटना और नष्ट होना **(टिप्पणी प॰ 60.1)**। यह शरीरी इन छहों विकारोंसे रहित है--यही बात भगवान् इस श्लोकमें बता रहे हैं\]**(टिप्पणी प॰ 60.2)**।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।2.20।। इस श्लोक में बताया गया है कि शरीर में होने वाले समस्त विकारों
-से आत्मा परे है। जन्म अस्तित्व वृद्धि विकार क्षय और नाश ये छ प्रकार के
-परिर्वतन शरीर में होते हैं जिनके कारण जीव को कष्ट भोगना पड़ता है। एक
-र्मत्य शरीर के लिये इन समस्त दुख के कारणों का आत्मा के लिये निषेध किया
-गया है अर्थात् आत्मा इन विकारों से सर्वथा मुक्त है।  
-शरीर के समान आत्मा का जन्म नहीं होता क्योंकि वह तो सर्वदा ही विद्यमान
-है। तरंगों की उत्पत्ति होती है और उनका नाश होता है परन्तु उनके साथ न तो
-समुद्र की उत्पत्ति होती है और न ही नाश। जिसका आदि है उसी का अन्त भी होता
-है। उत्ताल तरंगे ही मृत्यु की अन्तिम श्वांस लेती हैं। सर्वदा विद्यमान
-आत्मा के जन्म और नाश का प्रश्न ही नहीं उठता। अत यहाँ कहा है कि आत्मा अज
-और नित्य है।  
-आत्मा में क्रिया के कर्तृत्व और विषयत्व का निषेध तथा उसके बाद तर्क के
-द्वारा उसके अविकारत्व को सिद्ध करने के बाद भगवान् इस विषय का उपसंहार
-करते हुये कहते हैं
+॥2.20॥ इस श्लोक में बताया गया है कि शरीर में होने वाले समस्त विकारों से आत्मा परे है। जन्म अस्तित्व वृद्धि विकार क्षय और नाश ये छ प्रकार के परिर्वतन शरीर में होते हैं जिनके कारण जीव को कष्ट भोगना पड़ता है। एक र्मत्य शरीर के लिये इन समस्त दुख के कारणों का आत्मा के लिये निषेध किया गया है अर्थात् आत्मा इन विकारों से सर्वथा मुक्त है।  
+शरीर के समान आत्मा का जन्म नहीं होता क्योंकि वह तो सर्वदा ही विद्यमान है। तरंगों की उत्पत्ति होती है और उनका नाश होता है परन्तु उनके साथ न तो समुद्र की उत्पत्ति होती है और न ही नाश। जिसका आदि है उसी का अन्त भी होता है। उत्ताल तरंगे ही मृत्यु की अन्तिम श्वांस लेती हैं। सर्वदा विद्यमान आत्मा के जन्म और नाश का प्रश्न ही नहीं उठता। अत यहाँ कहा है कि आत्मा अज और नित्य है।  
+आत्मा में क्रिया के कर्तृत्व और विषयत्व का निषेध तथा उसके बाद तर्क के द्वारा उसके अविकारत्व को सिद्ध करने के बाद भगवान् इस विषय का उपसंहार करते हुये कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।2.20।। यह आत्मा किसी काल में भी न जन्मता है और न मरता है और न यह एक
-बार होकर फिर अभावरूप होने वाला है। यह आत्मा अजन्मा, नित्य, शाश्वत और
-पुरातन है, शरीर के नाश होने पर भी इसका नाश नहीं होता।।
+॥2.20॥ यह आत्मा किसी काल में भी न जन्मता है और न मरता है और न यह एक बार होकर फिर अभावरूप होने वाला है। यह आत्मा अजन्मा, नित्य, शाश्वत और पुरातन है, शरीर के नाश होने पर भी इसका नाश नहीं होता॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+यह आत्मा किसी कालमें भी न तो जन्मता है और न मरता ही है तथा न यह उत्पन्न होकर फिर होनेवाला ही है; क्योंकि यह अजन्मा, नित्य, सनातन और पुरातन है, शरीरके मारे जानेपर भी यह नहीं मारा जाता[३]॥२०॥
+
+[३]:इस श्लोकमें छहों विकारोंका अभाव इस प्रकार दिखलाया गया है—आत्माको ‘अजः’ (अजन्मा) कहकर उसमें ‘उत्पत्ति’ रूप विकारका अभाव बतलाया है। ‘अयं भूत्वा भूयः न भविता’ अर्थात् यह जन्म लेकर फिर सत्तावाला नहीं होता, बल्कि स्वभावसे ही सत् है—यह कहकर ‘अस्तित्व’ रूप विकारका, ‘पुराणः’ (चिरकालीन और सदा एकरस रहनेवाला) कहकर ‘वृद्धि’ रूप विकारका, ‘शाश्वतः’ (सदा एकरूपमें स्थित) कहकर ‘विपरिणाम’ का, ‘नित्यः’ (अखण्ड सत्तावाला) कहकर ‘क्षय’ का और ‘शरीरे हन्यमाने न हन्यते’ (शरीरके नाशसे इसका नाश नहीं होता)—यह कहकर ‘विनाश’ का अभाव दिखलाया है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥2.20॥ यह न कभी पैदा होती है और न कभी मरती है । यह तो अजन्मी, अन्तहीन, शाश्वत और अमर है । सदा से है, कब से है । शरीर के मरने पर भी इसका अन्त नहीं होता ॥
 </details>
 </details>
 

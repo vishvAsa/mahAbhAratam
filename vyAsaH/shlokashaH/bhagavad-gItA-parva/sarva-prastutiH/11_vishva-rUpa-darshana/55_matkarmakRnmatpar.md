@@ -16,7 +16,7 @@ title = "55 मत्कर्मकृन्मत्परमो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/55_matkarmakRnmatpar.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 मत्कर्मकृन्मत्परमो मद्भक्तः सङ्गवर्जितः।  
 निर्वैरः सर्वभूतेषु यः स मामेति पाण्डव॥11.55॥
@@ -33,6 +33,7 @@ title = "55 मत्कर्मकृन्मत्परमो"
 ॥11.55॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥11.55॥ "**नाहं वेदैः**" इत्यादेर् "**वेदानुवचनेन**" \[बृ.उ. 4।4।22\] इत्यादि-श्रुति-विरोध-परिहाराय  
@@ -44,6 +45,7 @@ title = "55 मत्कर्मकृन्मत्परमो"
 वेदाध्ययनादीनि सर्वाणि कर्माणि मद्-आराधन-रूपाणीति यः करोति, स **मत्कर्मकृत्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Whosoever performs all acts like the study of the Vedas described above, considering them as several modes of worship, 'he works for Me.'
@@ -59,6 +61,7 @@ Whosoever performs all acts like the study of the Vedas described above, conside
 **मत्परमः** -- सर्वेषाम् आरम्भाणाम् अहम् एव परमोद्देश्यो यस्य, स मत्परमः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He who 'looks upon Me as the highest,' namely, one to whom I alone am the highest purpose in all his enterprises, has Me as 'the highest end.'
@@ -74,6 +77,7 @@ He who 'looks upon Me as the highest,' namely, one to whom I alone am the highes
 मद्-एक-प्रयोजनतया यः सततं तानि करोति, स मद्भक्तः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He who is 'devoted to me,' i.e., is greatly devoted to me and hence unable to sustain himself without reciting My names, praising Me, meditating upon Me, worshipping Me, saluting Me etc., he who performs these always considering Me as the supreme end - he is My devotee.
@@ -88,6 +92,7 @@ He who is 'devoted to me,' i.e., is greatly devoted to me and hence unable to su
 **सङ्ग-वर्जितः** -- मद्-एक-प्रियत्वेनेतर-सङ्गम् असहमानः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He is 'free from attachments,' as he is attached to me alone, and is therefore unable to have attachment to any other entity.
@@ -107,6 +112,7 @@ He is 'free from attachments,' as he is attached to me alone, and is therefore u
 सर्व-भूतेषु वैर-निमित्ताभावात् तेषु निर्वैरः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He who is without hatred towards any being, is one who fulfils all the following conditions: his nature is to feel pleasure or pain solely on account of his union or separation from Me; he considers his own sins to be the cause of his sufferings (and not the work of others); he is confirmed in his faith that all beings are dependent on the Parama-purusa. For all these reasons he has no hatred for any one.
@@ -127,6 +133,7 @@ He who is without hatred towards any being, is one who fulfils all the following
 निरस्ताविद्याद्य्-अशेष-दोष-गन्धो मद्-एकानुभवो भवतीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **एवम्भूतः** -- एवंविधः।  
@@ -155,6 +162,24 @@ He who is without hatred towards any being, is one who fulfils all the following
 <details><summary>Govindacharya</summary>
 
 ‘Doing work for Me, having Me as Aim, being My votary, weaned from attachments, and exempt, Pāṇḍava! from hating any one, he cometh unto Me’.
+
+Māt-karma-kṛit=He who does work for Me=He who studies the Vedas and does all similar (spiritual) work, considering that it is all but several modes of worship rendered to Me.
+
+Mat-paramaḥ=He who has Me as his Aim=He who looks on Me alone as his Supreme End, towards which every effort is to be directed.
+
+Mad-bhaktaḥ=My votary or lover=He to whom I am the Sole Object of aspiration or his only Hope; he who, out of his plenitude of love for Me, is unable to live unless he is ever engaged in hymning Me, praising Me, meditating Me, worshipping Me, prostrating to Me, etc.
+
+Saṅga-varjitaḥ = weaned from other attachments, on account of his love-attraction towards Me alone.
+
+Nirvairas-sarva-bhūteshu = Hateless towards any creature. This arises from a three-fold consideration, viz :,
+
+Firstly ; the bhakta's only happiness consists in being with Me, and misery in being without Me. (Hence his concern is not with other creatures).
+
+Secondly ; The bhakta attributes all his afflictions to his own guilt. (Hence he has no reason to hate others).
+
+Thirdly : the bhakta has implicit faith in all beings being subject to God's Sovereign Rule and Providence. Hence he has no cause to attribute motives of harm as independently arising from any of his creatures).
+
+Hence the bhakta is exempt from all enmity. He who possesses these qualifications comes unto Me. Coming unto Me means realizing Me as I am in reality ; i. e., resting in blessed enjoyment of the Divine that is devoid of the faintest traces of anything like the defects of nescience (avidyā) etc.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -540,6 +565,23 @@ Shri Brahmanandagiri bhashya says – मदर्थं कर्माणि �
 
 Page 89 of 89
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Paandava! (King Paandu’s son, Arjuna), only that particular Devotee, who works for Me, who considers Me as the Highest (the Supreme goal, means and purpose of all endeavors), and is ever devoted to Me (with unshakable faith, similar to that of Prahlaadha), free from all attachments and with no hatred towards any being, will certainly come to Me (Bhagavaan Sri-Krishna in Sri-VaikunTam – Parama-Padham).
+
+(Bhagavaan Sri-Krishna is the means, the end and the beneficiary of all activities of a pure devotee who practices Pathivratha-Bhakthi - Avyabhichaara-bhakthi, as given by Bhagavaan Sri-Krishna in Bhagavad-Gita - BG - 13-10, 14-26 and 18-33. Only such devotees, who are One-in-a-Million, will attain Sri-VaikunTam – the Supreme Abode, as given in BG-7-3. Free from all attachments to material things actually means - attachment only to Bhagavaan Sri-Krishna. No hatred for any being is important because that devotee could see Bhagavaan Sri-Krishna in all beings, as given in 18-61 and will try to realize the Paramaathma in every being).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे विश्व-रूप-दर्शन-योगो नामैकादशो ऽध्यायः ॥११॥
+
+ithi Sriimath Bhagavath Giithaasu Upanishathsu Bramha vidhyaayaam Yoga SaaSthre Sri  
+Krishna-Arjuna samvaadhe  
+ViSva-Ruupa-dharSana Yogo naama ekaadhaSa:-aDhyaaya: 11
+
+Thus ends the 11th Chapter named ViSva-Ruupa-dharSana Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a Science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
+</details>
 </details>
 
 </div>
@@ -549,166 +591,209 @@ Page 89 of 89
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥11.55॥ --,**मत्-कर्म-कृत्** मदर्थं कर्म मत्कर्म; तत् करोतीति मत्-कर्म-कृत्।  
+॥11.55॥ --,**मत्-कर्म-कृत्** मदर्थं कर्म मत्कर्म; तत् करोतीति मत्-कर्म-कृत्।   
 **मत् परमः --** करोति भृत्यः स्वामिकर्म; न तु आत्मनः परमा प्रेत्य  
 गन्तव्या गतिर् इति स्वामिनं प्रतिपद्यते अयं तु मत्-कर्म-कृत् मामेव परमां गतिं प्रतिपद्यते  
-इति मत्-परमः; अहं परमः परा गतिः यस्य सो ऽयं मत्-परमः।  
-तथा **मद्-भक्तः** मामेव सर्व-प्रकारैः सर्वात्मना सर्वोत्साहेन भजते इति मद्-भक्तः।  
-**सङ्ग-वर्जितः** धन-पुत्र-मित्र-कल-त्रबन्धुवर्गेषु सङ्ग-वर्जितः सङ्गः प्रीतिः स्नेहः तद् वर्जितः।  
-**निर्वैरः** निर्गत-वैरः **सर्व-भूतेषु** शत्रु-भाव-रहितः  
-आत्मनः अत्यन्तापकार-प्रवृत्तेष्व् अपि।  
-**यः** ईदृशः मद्-भक्तः **सः माम् एति;** अहम् एव तस्य परा गतिः; न अन्या गतिः काचित् भवति।  
-अयं तव उपदेशः इष्टः मया उपदिष्टः हे **पाण्डव** इति॥  
-इति श्रीमत्-परम-हंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
-  
-एकादशो ऽध्यायः॥
-</details>
+इति मत्-परमः; अहं परमः परा गतिः यस्य सो ऽयं मत्-परमः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.55॥ --,**मत्कर्मकृत्** मदर्थं कर्म मत्कर्म; तत् करोतीति मत्कर्मकृत्। **मत्परमः --** करोति भृत्यः स्वामिकर्म; न तु आत्मनः परमा प्रेत्य गन्तव्या गतिरिति स्वामिनं प्रतिपद्यते अयं तु मत्कर्मकृत् मामेव परमां गतिं प्रतिपद्यते इति मत्परमः; अहं परमः परा गतिः यस्य सोऽयं मत्परमः। तथा **मद्भक्तः** मामेव सर्वप्रकारैः सर्वात्मना सर्वोत्साहेन भजते इति मद्भक्तः। **सङ्गवर्जितः** धनपुत्रमित्रकलत्रबन्धुवर्गेषु सङ्गवर्जितः सङ्गः प्रीतिः स्नेहः तद्वर्जितः। **निर्वैरः** निर्गतवैरः **सर्वभूतेषु** शत्रुभावरहितः आत्मनः अत्यन्तापकारप्रवृत्तेष्वपि। **यः** ईदृशः मद्भक्तः **सः माम् एति;** अहमेव तस्य परा गतिः; न अन्या गतिः काचित् भवति। अयं तव उपदेशः इष्टः मया उपदिष्टः हे **पाण्डव** इति॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य,श्रीमच्छंकरभगवतः कृतौ श्रीमद्भगवद्गीताभाष्ये  
-  
-एकादशोऽध्यायः॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.55 Pandava, O son of Pandu; yah, he who; mat-karma-krt, works for Me:
-work for Me is mat-karma; one who does it is mat-karma-krt-.
-Mat-paramah, who accepts Me as the supreme Goal: A servant does work for
-his master, but does not accept the master as his own supreme Goal to be
-attained after death; his one, however, who does work for Me, accepts Me
-alone as the supreme Goal. Thus he is matparamah-one to whom I am the
-supreme Goal-. So also he who is madbhaktah, devoted to me: He adores Me
-alone in all ways, with his whole being and full enthusiasm. Thus he is
-madbhaktah-. Sanga-varjitah, who is devoid of attachment for wealth,
-sons, friends, wife and relatives, Sanga means fondness, love; devoid of
-them-. Nirvairah, who is free from enmity; sarva-bhutesu, towards all
-beings-berefit of the idea of enmity even towards those engaged in doing
-unmost harm to him-. Sah, he who is such a devotee of Mine; eti,
-attains; mam, Me. I alone am his supreme Goal; he does not attain any
-other goal. This is the advice for you, given by Me as desired by you.
+11.55 Pandava, O son of Pandu; yah, he who; mat-karma-krt, works for Me: work for Me is mat-karma; one who does it is mat-karma-krt-. Mat-paramah, who accepts Me as the supreme Goal: A servant does work for his master, but does not accept the master as his own supreme Goal to be attained after death; his one, however, who does work for Me, accepts Me alone as the supreme Goal. Thus he is matparamah-one to whom I am the supreme Goal-.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.55॥ अब समस्त गीताशास्त्रका सारभूत अर्थ संक्षेपमें कल्याणप्राप्तिके
-लिये कर्तव्यरूपसे बतलाया जाता है --, जो मुझ परमेश्वरके लिये कर्म
-करनेवाला है और मेरे ही परायण है -- सेवक स्वामीके लिये कर्म करता है परंतु
-मरनेके पश्चात् पानेयोग्य अपनी परमगति उसे नहीं मानता और यह तो मेरे लिये
-ही कर्म करनेवाला,और मुझे ही अपनी परमगति समझनेवाला होता है; इस प्रकार
-परमगति मैं ही हूँ ऐसा जो मत्परायण है। तथा मेरा ही भक्त है अर्थात् जो सब
-प्रकारसे सब इन्द्रियोंद्वारा सम्पूर्ण उत्साहसे मेरा ही भजन करता है; ऐसा
-मेरा भक्त है। तथा जो धन; पुत्र; मित्र; स्त्री और बन्धुवर्गमें सङ्ग --
-प्रीति -- स्नेहसे रहित है। तथा सब भूतोंमें वैरभावसे रहित है अर्थात् अपना
-अत्यन्त अनिष्ट करनेकी चेष्टा करनेवालोंमें भी जो शत्रुभावसे रहित है। ऐसा
-जो मेरा भक्त है; हे पाण्डव वह मुझे पाता है अर्थात् मैं ही उसकी परमगति
-हूँ; उसकी दूसरी कोई गति कभी नहीं होती। यह मैंने तुझे तेरे जाननेके लिये
-इष्ट उपदेश दिया है।
+॥11.55॥ अब समस्त गीताशास्त्रका सारभूत अर्थ संक्षेपमें कल्याणप्राप्तिके लिये कर्तव्यरूपसे बतलाया जाता है --, जो मुझ परमेश्वरके लिये कर्म करनेवाला है और मेरे ही परायण है -- सेवक स्वामीके लिये कर्म करता है परंतु मरनेके पश्चात् पानेयोग्य अपनी परमगति उसे नहीं मानता और यह तो मेरे लिये ही कर्म करनेवाला,और मुझे ही अपनी परमगति समझनेवाला होता है; इस प्रकार परमगति मैं ही हूँ ऐसा जो मत्परायण है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.55॥ भक्त्या त्विति विशेषणाद् अन्येषाम् अहेतुत्वमाशङ्क्याह -- **अधुनेति।**
-समुच्चित्य संक्षिप्य पुञ्जीकृत्येति यावत्।  
-मत्-कर्मकृद् इत्युक्ते
-मत्परमत्वमार्थिकम् इति पुनर्-उक्तिर् इत्याशङ्क्याह -- **करोतीति।** भगवानेव
-परमा गतिर् इति निश्चयवतस् तत्रैव निष्ठा सिध्यतीत्याह -- **तथेति।** न तत्रैव
-सर्व-प्रकारैर् भजनं धनादि-स्नेहा-कृष्टत्वाद् इत्याशङ्क्याह -- **सङ्गेति।**
-द्वेष-पूर्वकानिष्टाचरणं वैरमनपकारिषु तद् अभावे ऽपि भवत्येवापकारिष्विति
-शङ्कित्वाह -- **आत्मन इति।** एतच् च सर्वं
-संक्षिप्यानुष्ठानार्थम् उक्तम् एवम् अनुतिष्ठतो
-भगवत्-प्राप्तिर् अवश्यं-भाविनीत्युपसंहरति -- **अयम् इति।** तद् एवं भगवतो
-विश्वरूपस्य सर्वात्मनः सर्वज्ञस्य सर्वेश्वरस्य मत्-कर्मकृद् इत्यादि-न्यायेन
-क्रमम् उक्ति-फलम् अभिध्यानम् अभिवदता  
-तत्-पद-वाच्यो ऽर्थो व्यवस्थापितः।  
-इति
-श्रीमत्परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ
-एकादशो ऽध्यायः॥11॥
+॥11.55॥ भक्त्या त्विति विशेषणाद् अन्येषाम् अहेतुत्वमाशङ्क्याह -- **अधुनेति।** समुच्चित्य संक्षिप्य पुञ्जीकृत्येति यावत्। मत्-कर्मकृद् इत्युक्ते मत्परमत्वमार्थिकम् इति पुनर्-उक्तिर् इत्याशङ्क्याह -- **करोतीति।** भगवानेव परमा गतिर् इति निश्चयवतस् तत्रैव निष्ठा सिध्यतीत्याह -- **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ् पॊरुट्टु कर्मम् सॆय्बवर् मत्कर्मक्रुत्। वेलैक्कारऩ् तऩ् ऎजमाऩुक्कागवे वेलै सॆय्गिऱाऩ्। आऩाल् इऱन्दबिऩ् ऎजमाऩऩै अडैवदिल्लै। आऩाल् ऎऩ् पॊरुट्टु वेलै सॆय्बवऩ् मेलाऩ कदियागिय ऎऩ्ऩैये अडैगिऱाऩ् ऎऩ्बदाल् (मत्परम:) नाऩ् मेलाऩवऩ्, मेलाऩ कदि आगैयाल्।
+
+</details>
+
+</details>
+
+  
+तथा **मद्-भक्तः** मामेव सर्व-प्रकारैः सर्वात्मना सर्वोत्साहेन भजते इति मद्-भक्तः।   
+**सङ्ग-वर्जितः** धन-पुत्र-मित्र-कल-त्रबन्धुवर्गेषु सङ्ग-वर्जितः सङ्गः प्रीतिः स्नेहः तद् वर्जितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So also he who is madbhaktah, devoted to me: He adores Me alone in all ways, with his whole being and full enthusiasm. Thus he is madbhaktah-. Sanga-varjitah, who is devoid of attachment for wealth, sons, friends, wife and relatives, Sanga means fondness, love; devoid of them-.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा मेरा ही भक्त है अर्थात् जो सब प्रकारसे सब इन्द्रियोंद्वारा सम्पूर्ण उत्साहसे मेरा ही भजन करता है; ऐसा मेरा भक्त है। तथा जो धन; पुत्र; मित्र; स्त्री और बन्धुवर्गमें सङ्ग -- प्रीति -- स्नेहसे रहित है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न तत्रैव सर्व-प्रकारैर् भजनं धनादि-स्नेहा-कृष्टत्वाद् इत्याशङ्क्याह -- **सङ्गेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु ऎऩ्ऩैये ऎल्लाविदमागवुम्, ऎल्ला इन्दिरियमूल मागवुम् मिगवुम् उऱ्कासमाग तॊऴुगिऱाऩ् ऎऩ्बदाल् मत्पक्त: (ऎऩ् ऩुडैय पक्तऩ्)
+
+सॆल्वम् पुत्तिरऩ्, नण्बऩ्, मऩैवि, पन्दुक्कळ् इवर्गळिडत् तिल् आसै (पऱ्ऱु) अऱ्ऱु इरुत्तल् सङ्गवर्जिद: (पऱ्ऱिल्लादवऩ्)
+
+</details>
+
+</details>
+
+  
+**निर्वैरः** निर्गत-वैरः **सर्व-भूतेषु** शत्रु-भाव-रहितः  
+आत्मनः अत्यन्तापकार-प्रवृत्तेष्व् अपि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Nirvairah, who is free from enmity; sarva-bhutesu, towards all beings-berefit of the idea of enmity even towards those engaged in doing unmost harm to him-.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा सब भूतोंमें वैरभावसे रहित है अर्थात् अपना अत्यन्त अनिष्ट करनेकी चेष्टा करनेवालोंमें भी जो शत्रुभावसे रहित है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+द्वेष-पूर्वकानिष्टाचरणं वैरमनपकारिषु तद् अभावे ऽपि भवत्येवापकारिष्विति शङ्कित्वाह -- **आत्मन इति।** एतच् च सर्वं संक्षिप्यानुष्ठानार्थम् उक्तम् एवम् अनुतिष्ठतो भगवत्-प्राप्तिर् अवश्यं-भाविनीत्युपसंहरति -- **अयम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लाप् पिराणिगळिडत्तुम् अव्वाऱेदऩ्ऩै मिगवुम् कॊडुमै सॆय्बवऩाय् इरुप्पिऩुम् अवऩिडत्तुम् विरोदबावम् इल्लामल् इरुप्पवऩ्। निर्वैर: (विरोदत्तऩ्मै इल्लामल् इरुप्पवऩ्)
+
+</details>
+
+</details>
+
+  
+**यः** ईदृशः मद्-भक्तः **सः माम् एति;** अहम् एव तस्य परा गतिः; न अन्या गतिः काचित् भवति।   
+अयं तव उपदेशः इष्टः मया उपदिष्टः हे **पाण्डव** इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sah, he who is such a devotee of Mine; eti, attains; mam, Me. I alone am his supreme Goal; he does not attain any other goal. This is the advice for you, given by Me as desired by you.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा जो मेरा भक्त है; हे पाण्डव वह मुझे पाता है अर्थात् मैं ही उसकी परमगति हूँ; उसकी दूसरी कोई गति कभी नहीं होती। यह मैंने तुझे तेरे जाननेके लिये इष्ट उपदेश दिया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् एवं भगवतो विश्वरूपस्य सर्वात्मनः सर्वज्ञस्य सर्वेश्वरस्य मत्-कर्मकृद् इत्यादि-न्यायेन क्रमम् उक्ति-फलम् अभिध्यानम् अभिवदता  
+तत्-पद-वाच्यो ऽर्थो व्यवस्थापितः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् इव्विदमाऩ पक्तऩो अदऩाल् अवऩ् ऎऩ्ऩैये अडैगिऱाऩ्। नाऩे अवर्गळुडैय मेलाऩ कदि (अडैयुम् इडम्) वेऱु ऒरु कदि किडैयादु। हे पाण्डव! उऩ्बॊरुट्टु इन्द पिरियमाऩ उबदेसमाऩदु ऎऩ्ऩाल् उबदेसम् सॆय्यप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+इति श्रीमत्-परम-हंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
+  
+एकादशो ऽध्यायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इति श्रीमत्परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ एकादशो ऽध्यायः॥11॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ओम् तत्सदीदि श्रीमत्पगवत्कीदासू उबनिषत्सु प्रह्मवित् यायाम् योगसास्त्रे श्रीक्रुष्णार्जुऩ संवादे विच्वरूबदर् सऩम् नाम एगादसोत्याय:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.55॥ शास्त्र–सर्वस्वं संगृह्णाति -- **मत्-कर्मकृद् इति।** मद्-अर्थम् एव
-कर्माणि करोतीति मत्-कर्म-कृत्।  
-अहम् एव परमो निष्कलः प्राप्यो यस्येति स
-मत्-परमः।  
+॥11.55॥ शास्त्र–सर्वस्वं संगृह्णाति -- **मत्-कर्मकृद् इति।** मद्-अर्थम् एव कर्माणि करोतीति मत्-कर्म-कृत्।  
+अहम् एव परमो निष्कलः प्राप्यो यस्येति स मत्-परमः।  
 एतेन कृत्स्नः कर्मयोगो ध्यान-योगश् च त्वं-पदार्थ-शोधक उक्तः।  
-मम
-भक्त आराधनकृदित्य्-उपासना-काण्डार्थ-संग्रहः।  
-सङ्ग-वर्जित इत्य्-अनेन
-एकान्त-भगवद्-ध्यान-निष्ठ इत्य् उक्तम्।  
-निर्वैर इति विश्वं भगवद्-आत्मना
-पश्येद् इत्य् उक्तम्।  
+मम भक्त आराधनकृदित्य्-उपासना-काण्डार्थ-संग्रहः।  
+सङ्ग-वर्जित इत्य्-अनेन एकान्त-भगवद्-ध्यान-निष्ठ इत्य् उक्तम्।  
+निर्वैर इति विश्वं भगवद्-आत्मना पश्येद् इत्य् उक्तम्।  
 अन्यथा भेद-बुद्धिमतो निर्वैरत्वासंभवात्।  
-एवं-भूतो यः स
-मां तत्-पद-लक्ष्यार्थ-भूत-मखण्डानन्दैक-घनम् एति प्राप्नोति प्रत्यगभेदेन।  
-हे
-पाण्डव विशुद्ध-वंशज।  
+एवं-भूतो यः स मां तत्-पद-लक्ष्यार्थ-भूत-मखण्डानन्दैक-घनम् एति प्राप्नोति प्रत्यगभेदेन।  
+हे पाण्डव विशुद्ध-वंशज।  
 त्वमेवैतज्ज्ञातुं शक्नोषीति भावः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.55॥ इदानीं शास्त्र-सारभूतस्य गीताशास्त्रस्य सार-भूतम् अर्थं
-निःश्रेयस-प्रयोजनकं संगृह्यावश्यमुष्ठानायातिकारुणिको भगवानाह।  
-मदर्थं
-मत्पीत्यर्थं वेद-विहितं कर्म करोतीति मत्-कर्म-कृत्।  
-यतो ऽहमेव परमः प्रकृष्टः
-प्राप्यो यस्य न तु स्वर्गादिः स तथा मत्-प्राप्ति-साधनेन सर्वात्मना
-सर्व-प्रकारैः सर्वोत्साहेन मद्-भजनेन युक्तः  
-धनाद्यासक्त्या भगवद्-भजनं न
-सिध्यत्यत आह।  
-धन-पुत्र-मित्र-कलत्रादिषु सङ्ग-वर्जित आसक्ति-रहितः भूतेषु
-सवैर् अस्य मद्-अनन्या भक्तिर् अतिदूरतरेत्याह।  
-सर्व-भूतेषु निर्वैरः साधारणेषु
-स्वस्यात्यन्तापकारकेषु अपि शत्रु-भाव-वर्जितः  
-य ईदृशो दम्भ-रहितो मद्-भक्तः स
-मामेति।  
+॥11.55॥ इदानीं शास्त्र-सारभूतस्य गीताशास्त्रस्य सार-भूतम् अर्थं निःश्रेयस-प्रयोजनकं संगृह्यावश्यमुष्ठानायातिकारुणिको भगवानाह।  
+मदर्थं मत्पीत्यर्थं वेद-विहितं कर्म करोतीति मत्-कर्म-कृत्।  
+यतो ऽहमेव परमः प्रकृष्टः प्राप्यो यस्य न तु स्वर्गादिः स तथा मत्-प्राप्ति-साधनेन सर्वात्मना सर्व-प्रकारैः सर्वोत्साहेन मद्-भजनेन युक्तः  
+धनाद्यासक्त्या भगवद्-भजनं न सिध्यत्यत आह।  
+धन-पुत्र-मित्र-कलत्रादिषु सङ्ग-वर्जित आसक्ति-रहितः भूतेषु सवैर् अस्य मद्-अनन्या भक्तिर् अतिदूरतरेत्याह।  
+सर्व-भूतेषु निर्वैरः साधारणेषु स्वस्यात्यन्तापकारकेषु अपि शत्रु-भाव-वर्जितः  
+य ईदृशो दम्भ-रहितो मद्-भक्तः स मामेति।  
 अभेदेन साक्षात्करोति।  
 अहम् एव तस्य परा गतिर्नान्येत्यर्थः।  
-अयं
-सार-संग्रहो मया तवोपदिष्टः।  
-यतो भवान् मत्-पितृ-भामापत्यत्वाद् अतिप्रेमास्पद
-इत्य् आशयेनाह -- पाण्डवेति।  
-तदनेनैकादशाध्यायेन विश्वरुपप्रतिपादकेन
-सर्वेश्वरस्य सर्वात्मानः सर्वज्ञस्यानन्यता भक्त्या
-तत्-स्वरुपज्ञानादि-प्रदर्शकेन तत्-पद-वाच्यो ऽर्थो निरुपितः॥  
-चिद्-आनन्दे
-यत्रादितिजनर-यक्षासुर-युतं विभातं  
+अयं सार-संग्रहो मया तवोपदिष्टः।  
+यतो भवान् मत्-पितृ-भामापत्यत्वाद् अतिप्रेमास्पद इत्य् आशयेनाह -- पाण्डवेति।  
+तदनेनैकादशाध्यायेन विश्वरुपप्रतिपादकेन सर्वेश्वरस्य सर्वात्मानः सर्वज्ञस्यानन्यता भक्त्या तत्-स्वरुपज्ञानादि-प्रदर्शकेन तत्-पद-वाच्यो ऽर्थो निरुपितः॥  
+चिद्-आनन्दे यत्रादितिजनर-यक्षासुर-युतं विभातं  
 त्रैलोक्यं सति भवति नाश्चर्य-जनकम्।  
   
-अनन्ताण्डाधारे तम-जम् अजरात्मानम् अमृतं शिवं कृष्णं वन्दे निखिलहृदिगं
-द्रष्टुम् अभयम्॥1॥  
-इति
-श्री-परमहंस-परिव्राजकाचार्य-श्री-बाल–स्वामिश्री-पाद-शिष्यदत्तवंशावतंसरामकुमार-सूनुधन-पतिविदुषा
-विरचितायां श्रीगीता-भाष्योत्कर्षदीपिकायां एकादशो ऽध्यायः॥11॥
+अनन्ताण्डाधारे तम-जम् अजरात्मानम् अमृतं शिवं कृष्णं वन्दे निखिलहृदिगं द्रष्टुम् अभयम्॥1॥  
+इति श्री-परमहंस-परिव्राजकाचार्य-श्री-बाल–स्वामिश्री-पाद-शिष्यदत्तवंशावतंसरामकुमार-सूनुधन-पतिविदुषा विरचितायां श्रीगीता-भाष्योत्कर्षदीपिकायां एकादशो ऽध्यायः॥11॥
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.55॥ अधुना सर्वस्य गीताशास्त्रस्य सार-भूतो ऽर्थो
-निःश्रेयसार्थिनामनुष्ठानाय पुञ्जीकृत्योच्यते -- मत्कर्मकृद् इति।  
-मदर्थं
-कर्म वेद-विहितं करोतीति मत्कर्म-कृत्।  
-स्वर्गादि-कामनायां सत्यां कथम् एवम् इति
-नेत्याह।  
-मत्परमः अहम् एव परमः प्राप्तव्यत्वेन निश्चितो न तु स्वर्गादिर् यस्य
-सः।  
+॥11.55॥ अधुना सर्वस्य गीताशास्त्रस्य सार-भूतो ऽर्थो निःश्रेयसार्थिनामनुष्ठानाय पुञ्जीकृत्योच्यते -- मत्कर्मकृद् इति।  
+मदर्थं कर्म वेद-विहितं करोतीति मत्कर्म-कृत्।  
+स्वर्गादि-कामनायां सत्यां कथम् एवम् इति नेत्याह।  
+मत्परमः अहम् एव परमः प्राप्तव्यत्वेन निश्चितो न तु स्वर्गादिर् यस्य सः।  
 अतएव मत्-प्राप्त्याशया मद्-भक्तः सर्वै प्रकारैर् मम भजन-परः।  
-पुत्रादिषु
-स्नेहे सति कथम् एवं स्याद् इति नेत्य् आह -- सङ्गेति।  
-सङ्ग-वर्जितः
-बाह्यवस्तु-स्पृहा-शून्यः।  
-शत्रुषु द्वेषे सति कथम् एवं स्याद् इति नेत्य् आह --
-निर्वैर इति।  
-निर्वैरः सर्व-भूतेषु अपकारिष्वपि द्वेषशून्यो यः स
-मामेत्यभेदेन।  
-हे पाण्डव; अयम् अर्थस्त्वया ज्ञातुमिष्टो मयोपदिष्टो नातःपरं
-किंचित्कर्तव्यमस्तीत्यर्थः।  
-दृशः कर्मभूतं हि यत्तच्च विश्वं स्वयं रूप्यते
-नान्यतस्तच्च रूपम्।  
+पुत्रादिषु स्नेहे सति कथम् एवं स्याद् इति नेत्य् आह -- सङ्गेति।  
+सङ्ग-वर्जितः बाह्यवस्तु-स्पृहा-शून्यः।  
+शत्रुषु द्वेषे सति कथम् एवं स्याद् इति नेत्य् आह -- निर्वैर इति।  
+निर्वैरः सर्व-भूतेषु अपकारिष्वपि द्वेषशून्यो यः स मामेत्यभेदेन।  
+हे पाण्डव; अयम् अर्थस्त्वया ज्ञातुमिष्टो मयोपदिष्टो नातःपरं किंचित्कर्तव्यमस्तीत्यर्थः।  
+दृशः कर्मभूतं हि यत्तच्च विश्वं स्वयं रूप्यते नान्यतस्तच्च रूपम्।  
   
 जगद्यः स्वभासा निरस्यात्म-रूपं ददावादरात् काशिराजं भजे तम्॥1॥
 </details>
@@ -745,6 +830,10 @@ other goal. This is the advice for you, given by Me as desired by you.
 <details><summary>Mahadeva Sastri</summary>
 
 He who does works for Me, who looks on Me as the Supreme, who is devoted to Me, who is free from attachment, who is without hatred for any being, he comes to Me, O Pàndava.
+
+Now the essential teaching of the whole Gîtâ-sâstra which conduces to Highest Bliss will be summed up here, the teaching being such as every one should follow :
+
+A servant works for his master, but he does not look upon that master as the highest goal for him to reach after death; but My devotee works for Me and also looks on Me as the Supreme Goal; I am his Supreme Goal. He is devoted to me; he serves Me alone in all manner of ways, with his heart and soul. He is not attached to wealth, to progeny, to friends, to wife, to kinsmen, or to pleasures; for them he has no attachment or love. He cherishes no feeling of enmity for any of the creatures, even though these latter may have done great injury to him. Such a man comes to Me. I am his highest Goal, and he seeks nothing else. This is the teaching I have to offer to thee, O Pàndava.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -780,7 +869,7 @@ He who does works for Me, who looks on Me as the Supreme, who is devoted to Me, 
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-इति श्रीमद्-भगवद्गीतासु० विश्वरूप-दर्शन-योगो नामैकादशो ऽध्यायः ।  
+इति श्रीमद्-भगवद्गीतासु॰ विश्वरूप-दर्शन-योगो नामैकादशो ऽध्यायः ।  
 मद् इति ।  
 हे पाण्डव ! मद्-अर्थम् एव न स्व तत्-फल-भागार्थं कर्म करोतीति मत्-कर्म-कृत् ।  
 पराया गतेः त्वद्-भिन्नत्वात् त्वद्-अर्थे कर्म-कृतः तल्लाभः कथम् इति तत्राह—मत्परम इति ।  
@@ -814,6 +903,18 @@ He who does works for Me, who looks on Me as the Supreme, who is devoted to Me, 
 यद् भक्ति-निष्ठाऽऽरूढो योगी त्वामव्यवधानेनोपैतीति  
 तद् विशेषं बुभुत्सुरर्जुन उवाच—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+ॐ तत् सदिति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे विश्वरूपदर्शनयोगो नाम एकादशोऽध्यायः ।  
+व्याख्या हे पाण्डव, मत्कर्मकृत् मदर्थं कर्म मत्कर्म, तत्करोतीति मत्कर्मकृत् । मत्परमः अहं परमः परा गतिर्यस्य सः । करोति भृत्यः स्वामिकर्म, न त्वात्मनः परमा प्रेत्य गन्तव्या गतिरिति स्वामिनं प्रतिपद्यते । अयं तु मत्कर्मकृद् मामेव परमां गतिं प्रतिपद्यते । (तथा) मद्भक्तः मामेव सर्वप्रकारैः सर्वात्मना सर्वोत्साहेन भजते इति मद्भक्तः, सङ्गवर्जितः धनमित्रपुत्रकलत्रबन्धुवर्गेषु सङ्गवर्जितः सङ्गः प्रीतिस्तेन वर्जितः रहितः । निर्वैरः, निर्गतवैरः अतः सर्वभूतेषु शत्रुभावरहितः आत्मनोऽत्यन्तापकारप्रवृत्तेष्वपि इति शेषः । अनेन सर्वभूतेषु भगवद्भावं-पश्यन्निति ज्ञानयोग उक्तः । य ईदृशो मद्भक्तः स मामेति, अहमेव तस्य परा गति र्नाऽन्या कदाचिद् भवति ॥ तदेवम् अनेनाध्यायेन भगवतो विश्वरूपस्य सर्वेश्वरस्य सर्वात्मनः सर्वज्ञस्य मत्कर्मकृदित्यादि न्यायेन क्रममुक्तिफलमभिध्यानं वदता तत्पदवाच्योऽर्थ ईश्वरो निरूपितः ।  
+ॐ तत् सद् इति श्रीमद्भगवद्गीतासूपनिषत्सु शाङ्करभाष्यानुसारिण्यां वंशीव्याख्यायां वंशीधरमिश्रकृतायां विश्वरूपदर्शनयोगो नामैकादशोऽध्यायः इति श्रीकृष्णार्पणमस्तु ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+मदर्थे कर्माणि श्रौतस्मार्तानि करोतीति मत्कर्मकृत् । मदर्थकर्मानुष्ठानमपि मदेकोद्देण कर्तव्यं न तु फलोद्देशेनेत्याह— मत्परम इति। अहमेव परमः प्राप्यपुरुषार्थतया श्रेष्ठो यस्य स मत्परमः। इदं च मत्परमत्वं रागद्वेषवतो न संभवतीति तद्राहित्यस्य तद्धेतुत्वं दर्शयति— सङ्गवर्जितो निर्वैरः सर्वभूतेष्विति। एवंभूतो यः स मद्भक्तो मामेति। तथा च ऽनाहं वेदैःऽ इत्यादिनिषेधो मद्भजनात्मककर्मविषय इति भावः ।  
+इति श्रीमत्परमहंसपरिव्राजकसार्वभौमश्रीमद्द्वैतविद्याप्रतिष्ठापनाभिनवशंकराचार्यसर्वतन्त्रस्वतन्त्रश्रीमद्रामब्रह्मानन्दतीर्थभगवत्पूज्यपादानां शिष्येण श्रीवेंकटनायेन कृते ब्रह्मानन्दगिर्याख्याने भगवद्गीताव्याख्याने एकादशोऽध्यायः ॥ एकादशोऽध्याये भगवतो विश्वरूपं प्रदर्शितम्। द्वादशे तु तदेव सगुणब्रह्मरूपं मुमुक्षुभिः प्रथममुपास्यमिति प्रतिपाद्यते। तत्र मुक्त्यर्थमादौ किं सगुणब्रह्मनिष्ठा कर्तव्या किं वा निर्गुणब्रह्मनिष्ठैवेति संदिहानः
 </details>
 </details>
 
@@ -837,6 +938,13 @@ He who does works for Me, who looks on Me as the Supreme, who is devoted to Me, 
 <details><summary>Subba Rau</summary>
 
 He who doth duties to Me, to whom I am the Supreme Being, who is My devotee and destitute of attachment to fruits, who is no enemy to all beings, (to whom there is no enemy among all beings),—he cometh unto to Me, O Pandava.
+
+Thus ends the Eleventh Adhyaya of the Upanishads of Bhagavad Gitâ entitled the Yoga of Visvarupa Darsana.
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+मत्कर्मकृत् मत्प्रेरणया मत्प्रीत्यर्थं कर्मकारी। स्वर्गादिकामनायां सत्यां कथमेवमिति ? नेत्याह - मत्परमः अहमेव परमः = प्राप्यत्वेन निश्चितः, नतु स्वर्गादिर्यस्य सः। अत एव प्राप्तीच्छया मद्भक्तः सर्वोत्तमत्वधीपूर्वकमत्प्रेमयुक्तः। पुत्रादिषु स्नेहे सति कथं त्वय्येवं प्रेमः स्यात् ? नेत्याह - सङ्गवर्जितः बाह्यवस्तुस्पृहाशून्यः। शत्रुषु द्वेषे सति कथमेवं स्यात् ? नेत्याह - निर्वैरः सर्वभूतेषु अपकारिष्वपि द्वेषशून्यो यः स माम् आनन्दघनं सदनन्तगुणालयं वसुदेवेतनयम् एति २ निर्मुक्ताविद्यः सन् मत्साम्यं प्राप्नोतीत्यर्थः। 'निरञ्जनः परमं साम्यमुपैति' इति श्रुतेः। 'मम साधर्म्यमागताः' इति वक्ष्यमाणत्वाच्च। अयमर्थस्त्वया ज्ञातुमिष्टो मयोपदिष्टो नातः परं किञ्चित् कर्तव्यमस्तीत्यर्थः।
 </details>
 </details>
 
@@ -881,27 +989,12 @@ He who doth duties to Me, to whom I am the Supreme Being, who is My devotee and 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.55॥ यद्यप्येवं तथापि त्वादृशस्य
-मन्निगममर्यादायामनुगृहीतत्वान्मदाज्ञया मद्भक्तिपूर्वकमेव स्वधर्मकरणे
-मत्प्राप्तिरित्याह -- मत्कर्मकृदिति। भगवदीयस्य भगवत्सेवापूर्वककर्मकरणं
-विहितंमम कर्मकरणे प्रभोरिच्छाऽस्तीति यो निर्द्धारयति स करोति; य
-एतद्विपरीतं स न करोति; यथा शुकजडादिः। एतन्निर्द्धारश्च भगवदधीनोऽतो
-भक्तेष्वपि तन्निर्द्धारणानियम इत्यतः कर्म कर्त्तव्यमेव अतन्निर्द्धारणे
-त्वाधुनिकानाम् एवं सतीच्छाज्ञानवता तत्सन्देहवता च कर्त्तव्यं
-इति। तन्निर्द्धारणानियमः पृथग्यः प्रतिबन्धः फलं इत्यादि सूत्रभाष्ये
-निर्णीतमवगन्तव्यम्। मत्परम इति अहमेव परम उद्देश्यो यस्य परमो मद्भक्तः स
-मामेति पुरुषोत्तमाप्तिस्तस्य फलं भवतीत्यर्थः।
+॥11.55॥ यद्यप्येवं तथापि त्वादृशस्य मन्निगममर्यादायामनुगृहीतत्वान्मदाज्ञया मद्भक्तिपूर्वकमेव स्वधर्मकरणे मत्प्राप्तिरित्याह -- मत्कर्मकृदिति। भगवदीयस्य भगवत्सेवापूर्वककर्मकरणं विहितंमम कर्मकरणे प्रभोरिच्छाऽस्तीति यो निर्द्धारयति स करोति; य एतद्विपरीतं स न करोति; यथा शुकजडादिः। एतन्निर्द्धारश्च भगवदधीनोऽतो भक्तेष्वपि तन्निर्द्धारणानियम इत्यतः कर्म कर्त्तव्यमेव अतन्निर्द्धारणे त्वाधुनिकानाम् एवं सतीच्छाज्ञानवता तत्सन्देहवता च कर्त्तव्यं इति। तन्निर्द्धारणानियमः पृथग्यः प्रतिबन्धः फलं इत्यादि सूत्रभाष्ये निर्णीतमवगन्तव्यम्। मत्परम इति अहमेव परम उद्देश्यो यस्य परमो मद्भक्तः स मामेति पुरुषोत्तमाप्तिस्तस्य फलं भवतीत्यर्थः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.55॥ नन्वनन्यभक्तः कथं ज्ञेयः इत्याकाङ्क्षायामाह -- मत्कर्मकृदिति।
-मदर्थं स्वस्य सहजदासत्वेन; न तु कामनया; कर्म सेवादिरूपं करोति स तथा।
-मत्परमः अहमेव परमः सर्वस्वं यस्य। मद्भक्तः मद्भजनकृत् मदाश्रितो वा।
-सङ्गवर्जितः पुत्रादिलौकिकावैष्णवादिसङ्गवर्जितः। सर्वभूतेषु निर्वैरः
-द्वेषरहितः। हे पाण्डव,उत्पत्त्यैव भक्त एवंविधो यः स मामेति प्राप्नोति;
-सोऽनन्यो ज्ञातव्य इति भावः। प्रदर्श्य विश्वरूपं स्वं दृढीकृत्याऽर्जुनाय
-वै। श्रीकृष्णः साधनासाध्यं स्वस्वरूपमदर्शयत्॥1॥
+॥11.55॥ नन्वनन्यभक्तः कथं ज्ञेयः इत्याकाङ्क्षायामाह -- मत्कर्मकृदिति। मदर्थं स्वस्य सहजदासत्वेन; न तु कामनया; कर्म सेवादिरूपं करोति स तथा। मत्परमः अहमेव परमः सर्वस्वं यस्य। मद्भक्तः मद्भजनकृत् मदाश्रितो वा। सङ्गवर्जितः पुत्रादिलौकिकावैष्णवादिसङ्गवर्जितः। सर्वभूतेषु निर्वैरः द्वेषरहितः। हे पाण्डव,उत्पत्त्यैव भक्त एवंविधो यः स मामेति प्राप्नोति; सोऽनन्यो ज्ञातव्य इति भावः। प्रदर्श्य विश्वरूपं स्वं दृढीकृत्याऽर्जुनाय वै। श्रीकृष्णः साधनासाध्यं स्वस्वरूपमदर्शयत्॥1॥
 </details>
 </details>
 
@@ -911,10 +1004,66 @@ He who doth duties to Me, to whom I am the Supreme Being, who is My devotee and 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.55॥ अतः सर्वशास्त्रसारं परमं रहस्यं शृण्वित्याह **--
-मत्कर्मकृदिति।** मदर्थं कर्म करोतीति मत्कर्मकृत्; अहमेव परमः पुरुषार्थो
-यस्य सः; ममैव भक्तो मामेवाश्रितः; पुत्रादिषु सङ्गवर्जितो; निर्वैरश्च
-सर्वभूतेषु एवंभूतो यः स मां प्राप्नोति नान्य इति।
+॥11.55॥ अतः सर्वशास्त्रसारं परमं रहस्यं शृण्वित्याह **-- मत्कर्मकृदिति।** मदर्थं कर्म करोतीति मत्कर्मकृत्; अहमेव परमः पुरुषार्थो यस्य सः; ममैव भक्तो मामेवाश्रितः; पुत्रादिषु सङ्गवर्जितो; निर्वैरश्च सर्वभूतेषु एवंभूतो यः स मां प्राप्नोति नान्य इति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/55_matkarmakRnmatpar.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+अथ भक्ति-प्रकरणोपसंहारार्थं सप्तमाध्यायादिषु ये ये भक्ता उक्तास् तेषां सामान्य-लक्षणम् आह मत्-कर्म-कृद् इति । सङ्ग-वर्जितः सङ्ग-रहितः ॥५५॥
+
+कृष्णस्यैव महैश्वर्यं ममैवास्मिन् रणे जयः ।  
+इत्य् अर्जुनो निश्चिकायेत्य्-अध्यायार्थो निरूपितः ॥
+
+इति सारार्थ-वर्षिण्यां हर्षिण्यां भक्त-चेतसाम् ।  
+गीतास्व् एकादशो ऽध्यायः सङ्गतः सङ्गतः सताम् ॥११॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ स्व-प्राप्ति-करीम् अनन्यां भक्तिम् उपदिशन्न् उपसंहरति मद् इति । मत्-सम्बन्धिनी मन्-मन्दिर-निर्माण-तद्-विमार्जन-मत्-पुष्प-बाटी-तुलसी-कानन-संस्कार-तत्-सेवनादीनि कर्मादीनि करोतीति मत्-कर्म-कृत् । मत्-परमो माम् एव न तु स्वर्गादिकं स्व-पुमर्थं जानन् । मद्-भक्तो मच्-छ्रवणादि-नव-विध-भक्ति-रस-निरतः । सङ्ग-वर्जितो मद्-विमुख-संसर्गम् असहमानः । सर्व-भूतेषु निर्वैरः । तेष्व् अपि मद्-विमुखेषु प्रतिकूलेषु सत्सु वैर-शून्यः । स्व-क्लेशस्य स्व-पूर्वकर्म-निमित्तकत्व-विमर्शेन तेषु वैर-निमित्ताभावात् । एवम्भूतो यो मां नराकारं कृष्णम् एति लभते, नान्यः ॥५५॥
+
+पूर्णः कृष्णो ऽवतारित्वात् तद्-भक्तानां जयो रणे ।  
+भारते पाण्डु-पुत्राणाम् इत्य् एकादश-निर्णयः ॥
+
+इति श्रीमद्-भगवद्-गीतोपनिषद्-भाष्ये एकादशो ऽध्यायः ॥११॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/55_matkarmakRnmatpar.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवमनन्यया भक्त्या येन पुरुषेण स्वस्य ज्ञातुं द्रष्टुं प्रवेष्टुं च शक्यत्वमुक्तं तस्य वृत्तिं फलं च वदन्नध्यायमुपसंहरति-मत्कर्मकृदिति । यत्किंचिद्वेदाध्ययनादि सर्वं कर्म मदाराधनरूपं यः करोति स मत्कर्मकृत्, तथा मत्परमः अहमेव परमः प्राप्यभूतः पुरुषार्थो यस्य नतु स्वर्गस्त्रीपुत्रधनादिर्मत्कर्मफलं तथा सः अत एव मद्भक्तः मत्कीर्तनश्रवणध्यानादीनामद्भजनेनैव कालक्षेपं यः करोति स तथा । ननु पूर्वसिद्धस्त्रीपुत्रादिस्नेहे तद्भररणार्थमावश्यककर्मान्तरे च सति कथमुक्तप्रकारस्त्वद्भक्तः स्यादिति चेत्तत्राह-सङ्गवर्जित इति मद्भक्तेतरसर्वसङ्गशून्यः । एवमपि सर्वभूतेषु यो निर्वैरः अपकारिजनेष्वपि द्वेषाभिनिवेशवर्जितो यः स मामेति विश्वमायान्निवृत्तिपूर्वकमद्भावापत्तिमाप्नोति, न पुनरावर्तते इत्यर्थः ।  
+इति श्रीमद्भगवद्गीताटीकायां तत्त्वप्रकाशिकायां जगद्विजयिश्रीकेशवकाश्मीरिभट्टाचार्यविरचितायां विश्वरूपदर्शनयोगो नाम एकादशोऽध्यायः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अतश्च हे पाण्डव अर्जुन यो मत्कर्मकृत् मदर्थमेव कर्माणि करोति ।  
+मत्परमः मामेव परमं प्राप्यं जानाति मद्भक्तो मय्येव भक्तः अत एव सङ्गवर्जितः मद्व्यतिरिक्तेष्वासक्तिरहितः सर्वभूतेषु सर्वप्राणिष्वपि निर्वैरो द्वेषरहितश्च भवति सो मामेति प्राप्नोत्येव । न संशयोऽत्र । एवं सद्रूपस्य
+
+परशिवस्य सेवया मानवः अहंकारममकारादिमलदोषं परिहृत्य निर्मलस्थितौ स्वतो निर्मले परशिवे संयुज्य शिवानन्दमनुभवन् सर्वानपि शिवभावनया प्रीणयन् सर्वं व्यवहारं शिवराधनदृष्ट्यैव निर्वहति ।  
+एवमेव सर्वत्र शिवदर्शनं शिवयोगादिव सिद्ध्यति । अतस्तथा सर्वैरपि प्रयतितव्यम् ॥ ५५ ॥  
+द्वादशोऽध्यायः
+
+पूर्वाध्यायान्ते मत्कर्मकृत् इत्यादिना भक्तेः मोक्षहेतुत्वमुक्तम् । भक्तिश्च उपासनमेव । तथा च परमात्मोपासनमेव मुक्तिहेतुरित्युक्तं भवति ।  
+परमात्मोपासनं च सोपाधिकं निरुपाधिकं चेति द्विविधम् ।  
+तह्यद्देवतात्मना उपासनं सोपाधिकमुच्यते ।  
+निरस्तसमस्तोपाधिकपरशिव-ब्रह्मोपासनमेव निरुपाधिकमुच्यते ।  
+अनयोरुपासनयोः किं श्रेष्ठमिति जिज्ञासया अर्जुन उवाच -
+</details>
 
 </details>
 
@@ -940,32 +1089,56 @@ He who doth duties to Me, to whom I am the Supreme Being, who is My devotee and 
 
 <details><summary>शङ्करनारायणः</summary>
 
-11.55. He, who performs actions for \[attaining\] Me; who regards Me as his supreme goal; who is devoted to Me; who is free from attachment; and who is free from hatred towards all beings-he attains me, O son of Pandu
-!
+11.55. He, who performs actions for \[attaining\] Me; who regards Me as his supreme goal; who is devoted to Me; who is free from attachment; and who is free from hatred towards all beings-he attains me, O son of Pandu !
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.55 He who does all actions for Me, who looks upon Me as the Supreme,
-who is devoted to Me, who is free from attachment, who bears enmity towards no creature, he comes to Me, O Arjuna.
+11.55 He who does all actions for Me, who looks upon Me as the Supreme, who is devoted to Me, who is free from attachment, who bears enmity towards no creature, he comes to Me, O Arjuna.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.55 मत्कर्मकृत् does actions for Me; मत्परमः looks on Me as the Supreme; मद्भक्तः is devoted to Me; सङ्गवर्जितः is freed from attachment; निर्वैरः without enmity; सर्वभूतेषु towards all creatures;
-यः who; सः he; माम् to Me; एति goes; पाण्डव O Arjuna.Commentary This is the essence of the whole teaching of the Gita. He who practises this teaching will attain Supreme Bliss and Immortality. This verse contains the summary of the entire philosophy of the Gita.He who performs actions
-(duties) for the sake of the Lord; who consecrates all his actions to Him; who serves the Lord with his heart and soul; who regards the Lord as his supreme goal; who lives for Him alone; who works for Him alone;
-who sees the Lord in everything; who sees the whole world as the Cosmic Form of the Lord and therefore cherishes no feeling of hatred or enmity towards any creature even when great injury has been done by others to him; who has no attachment or love to wealth; children; wife; friends and relatives; and who seeks nothing else but the Lord; realises Him and enters into His Being. He becomes one with Him.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the eleventh discourse entitledThe Yoga of the Vision of the Cosmic Form.,
+11.55 मत्कर्मकृत् does actions for Me; मत्परमः looks on Me as the Supreme; मद्भक्तः is devoted to Me; सङ्गवर्जितः is freed from attachment; निर्वैरः without enmity; सर्वभूतेषु towards all creatures; यः who; सः he; माम् to Me; एति goes; पाण्डव O Arjuna.Commentary This is the essence of the whole teaching of the Gita. He who practises this teaching will attain Supreme Bliss and Immortality. This verse contains the summary of the entire philosophy of the Gita.He who performs actions (duties) for the sake of the Lord; who consecrates all his actions to Him; who serves the Lord with his heart and soul; who regards the Lord as his supreme goal; who lives for Him alone; who works for Him alone; who sees the Lord in everything; who sees the whole world as the Cosmic Form of the Lord and therefore cherishes no feeling of hatred or enmity towards any creature even when great injury has been done by others to him; who has no attachment or love to wealth; children; wife; friends and relatives; and who seeks nothing else but the Lord; realises Him and enters into His Being. He becomes one with Him.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the eleventh discourse entitledThe Yoga of the Vision of the Cosmic Form.,
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who works for Me, has Me for the supreme goal, is devoted to Me, and non-attached, and bears no hatred towards any creature, he attains to Me, O Pāṇḍava.
+
+Now hear the supreme secret, the essence of all Scriptures. That is stated: He who works etc. He who works for Me, he who has Me for the supreme goal, he who is devoted to Me and non-attached to sons etc., and who bears no hatred towards any creature—such a person as this attains to Me and not any one else.
+
+Thus the Lord showed to His devotee the universal form which is very difficult even for the gods to see or with millions of penances and sacrifices.
 </details>
 
 <details><summary>Telang</summary>
 
 He who performs acts for (propitiating) me, to whom I am the highest (object), who is my devotee, who is free from attachment, and who has no enmity towards any being, he, O son of Pându! comes to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who does work for Me alone and has Me for his goal, is devoted to Me, is freed from attachment, and bears enmity towards no creature—he entereth into Me, O Pândava.
+
+> *Note:* Does work for Me alone: Serves Me alone in all forms and manner of ways, with his whole heart and soul, and thus does not become attached to them.
+
+*The end of the eleventh chapter designated, The Vision of the Universal Form.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who doeth actions for Me, whose supreme good I am, My devotee, freed from attachment without hatred of any being, he cometh unto Me, O Pândava. (55)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who doeth actions for Me, whose supreme good I am, My devotee, freed from attachment, without hatred of any being, he cometh unto Me, O Pâṇḍava. (55)
+
+**मत्कर्मकृत् = मम कर्म करोति इति** my work, does, this; **मत्परमः= अहं परमः यस्य सः** I, the supreme, whose, he; **मद्भक्तः= मम भक्तः** my devotee; **संगवर्जितः = संगेन वर्जितः** by attachment, abandoned; **निर्वैरः** without enmity; **सर्वभूतेषु** among all creatures;
+
+**यः** who; **सः** he; **मां** to me; **एति** goes; **पांडव** O Pâṇḍava.
+
+**
 </details>
 </details>
 
@@ -976,76 +1149,36 @@ He who performs acts for (propitiating) me, to whom I am the highest (object), w
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.55।। हे पाण्डवन ! जो मेरे लिये ही कर्म करनेवाला, मेरे ही परायण और
-मेरा ही भक्त है तथा सर्वथा आसक्तिरहित और प्राणिमात्रके साथ निर्वैर है,
-वह भक्त मेरेको प्राप्त होता है।
+॥11.55॥ हे पाण्डवन ! जो मेरे लिये ही कर्म करनेवाला, मेरे ही परायण और मेरा ही भक्त है तथा सर्वथा आसक्तिरहित और प्राणिमात्रके साथ निर्वैर है, वह भक्त मेरेको प्राप्त होता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.55।।***व्याख्या--***\[इस श्लोकमें पाँच बातें आयी हैं। इन पाँचोंको
-'साधनपञ्चक' भी कहते हैं। इन पाँचों बातोंके दो विभाग हैं। (1) भगवान्के
-साथ घनिष्ठता और (2) संसारके साथ सम्बन्ध-विच्छेद। पहले विभागमें
-**'मत्कर्मकृत्',****'मत्परमः'** और **'मद्भक्तः'** -- ये तीन बातें हैं;
-और दूसरे विभागमें **'सङ्गवर्जितः'** और**'निर्वैरः सर्वभूतेषू'--**
+॥11.55॥***व्याख्या--***\[इस श्लोकमें पाँच बातें आयी हैं। इन पाँचोंको 'साधनपञ्चक' भी कहते हैं। इन पाँचों बातोंके दो विभाग हैं। (1) भगवान्के साथ घनिष्ठता और (2) संसारके साथ सम्बन्ध-विच्छेद। पहले विभागमें **'मत्कर्मकृत्',****'मत्परमः'** और **'मद्भक्तः'** -- ये तीन बातें हैं; और दूसरे विभागमें **'सङ्गवर्जितः'** और**'निर्वैरः सर्वभूतेषू'--**
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.55।। अर्जुन ने यह सुना कि अनन्यभक्ति के द्वारा कोई भी भक्त; भगवान्
-के समष्टि वैभव को न केवल पहचान ही सकता है; वरन् स्वयं में ही उसका
-साक्षात् अनुभव भी कर सकता है। तब पाण्डव राजपुत्र के मुख पर उस अनुभव या
-पद को प्राप्त करने की उत्सुकता दिखाई दी। यद्यपि उसने स्पष्ट प्रश्न नहीं
-किया तथापि उसके मुख के भाव से ही उसे समझकर भगवान् श्रीकृष्ण यहाँ वर्णन
-करते हैं कि कोई साधक जीवन में इस पूर्णत्व को कैसे प्राप्त कर सकता
-है। किसी जीव को ईश्वरत्व प्राप्त करने का श्रीकृष्ण द्वारा उपदिष्ट योजना
-के पांच अंग हैं। उन पांच अंगों या आवश्यक गुणों को इस श्लोक में बताया गया
-है। वे गुण हैं (1) जो ईश्वरार्पण बुद्धि से कर्म करता है; (2) जिसका परम
-लक्ष्य ईश्वर ही है; (3) जो ईश्वर का भक्त है; (4) जो आसक्तियों से रहित
-है; तथा (5) जो भूतमात्र के प्रति वैरभाव से रहित है। इन पांच आवश्यक गुणों
-में आत्मसंयम की सम्पूर्ण साधना का सारांश दिया गया है। ईश्वर के अखण्ड
-स्मरण से ही समस्त उपाधियों के कर्मों में अनासक्ति का भाव दृढ़ होता है।
-किसी व्यक्ति के प्रति वैरभाव तभी होता है; जब हम उसे पराया समझते हैं।
-मेरे ही दोनों हाथों के मध्य कोई वैरभाव नहीं हो सकता। आत्मैकत्व के बोध से
-जब सर्वत्र एकता का दर्शन और अनुभव होता है; केवल तभी समस्त भूतों के प्रति
-पूर्ण निर्वैरभाव प्राप्त हो सकता है। मन और बुद्धि के स्तर पर सर्वथा
-अनासक्ति होना असंभव है। मन और बुद्धि किसी वस्तु या व्यक्ति के प्रति
-आसक्ति के बिना नहीं रह सकते हैं। इसलिए एक साधक; सर्वप्रथम; ईश्वरार्पण की
-भावना के द्वारा विषयासक्ति को त्यागना सीखता है; और तत्पश्चात् अपने मन को
-भक्ति के साथ ईश्वर में स्थित कर देता है। इस अंग की पूर्णता के लिए पूर्व
-कथित गुण निश्चय ही सहायक होते हैं। इस प्रकार; सम्पूर्ण योजना का
-पुनरावलोकन करने पर ज्ञात होगा कि वह पूर्ण मनोवैज्ञानिक होने के कारण
-सर्वथा स्वीकार्य है। प्रत्येक उत्तर अंग अपने पूर्व अंग से पोषित होता है।
-इस श्लोक से यह भी स्पष्ट ज्ञात होता है कि अध्यात्म के साधक की महान्
-पवित्र तीर्थयात्रा ईश्वरार्पण बुद्धि से कर्म करने से प्रारम्भ होती है।
-तत्पश्चात् स्वयं ईश्वर ही उसके जीवन का परम लक्ष्य बन जाता है। इसका
-परिणाम होगा ईश्वर के प्रति परम प्रेम। स्वाभाविक है कि जगत् की अनित्य;
-परिच्छिन्न वस्तुओं के साथ उसकी आसक्ति समाप्त हो जायेगी और वह आत्मा का
-दर्शन कर सकेगा। जब स्वयं आत्मस्वरूप ही बनकर वह स्वयं को सर्वत्र; सब
-भूतों में पहचानेगा; तब उसका किसी भी प्राणी से किसी प्रकार का वैर नहीं
-होगा। गीता के अनुसार साधना के द्वारा प्राप्त आत्मसाक्षात्कार की पूर्णता
-की कसौटी है सबसे प्रेम और किसी से द्वेष नहीं होना। conclusion तत्सदिति
-श्रीमद्भगवद्गीतासूपनिषस्तु ब्रह्मविद्यायां योगशास्त्रे  
+॥11.55॥ अर्जुन ने यह सुना कि अनन्यभक्ति के द्वारा कोई भी भक्त; भगवान् के समष्टि वैभव को न केवल पहचान ही सकता है; वरन् स्वयं में ही उसका साक्षात् अनुभव भी कर सकता है। तब पाण्डव राजपुत्र के मुख पर उस अनुभव या पद को प्राप्त करने की उत्सुकता दिखाई दी। यद्यपि उसने स्पष्ट प्रश्न नहीं किया तथापि उसके मुख के भाव से ही उसे समझकर भगवान् श्रीकृष्ण यहाँ वर्णन करते हैं कि कोई साधक जीवन में इस पूर्णत्व को कैसे प्राप्त कर सकता है। किसी जीव को ईश्वरत्व प्राप्त करने का श्रीकृष्ण द्वारा उपदिष्ट योजना के पांच अंग हैं। उन पांच अंगों या आवश्यक गुणों को इस श्लोक में बताया गया है। वे गुण हैं (1) जो ईश्वरार्पण बुद्धि से कर्म करता है; (2) जिसका परम लक्ष्य ईश्वर ही है; (3) जो ईश्वर का भक्त है; (4) जो आसक्तियों से रहित है; तथा (5) जो भूतमात्र के प्रति वैरभाव से रहित है। इन पांच आवश्यक गुणों में आत्मसंयम की सम्पूर्ण साधना का सारांश दिया गया है। ईश्वर के अखण्ड स्मरण से ही समस्त उपाधियों के कर्मों में अनासक्ति का भाव दृढ़ होता है। किसी व्यक्ति के प्रति वैरभाव तभी होता है; जब हम उसे पराया समझते हैं। मेरे ही दोनों हाथों के मध्य कोई वैरभाव नहीं हो सकता। आत्मैकत्व के बोध से जब सर्वत्र एकता का दर्शन और अनुभव होता है; केवल तभी समस्त भूतों के प्रति पूर्ण निर्वैरभाव प्राप्त हो सकता है। मन और बुद्धि के स्तर पर सर्वथा अनासक्ति होना असंभव है। मन और बुद्धि किसी वस्तु या व्यक्ति के प्रति आसक्ति के बिना नहीं रह सकते हैं। इसलिए एक साधक; सर्वप्रथम; ईश्वरार्पण की भावना के द्वारा विषयासक्ति को त्यागना सीखता है; और तत्पश्चात् अपने मन को भक्ति के साथ ईश्वर में स्थित कर देता है। इस अंग की पूर्णता के लिए पूर्व कथित गुण निश्चय ही सहायक होते हैं। इस प्रकार; सम्पूर्ण योजना का पुनरावलोकन करने पर ज्ञात होगा कि वह पूर्ण मनोवैज्ञानिक होने के कारण सर्वथा स्वीकार्य है। प्रत्येक उत्तर अंग अपने पूर्व अंग से पोषित होता है। इस श्लोक से यह भी स्पष्ट ज्ञात होता है कि अध्यात्म के साधक की महान् पवित्र तीर्थयात्रा ईश्वरार्पण बुद्धि से कर्म करने से प्रारम्भ होती है। तत्पश्चात् स्वयं ईश्वर ही उसके जीवन का परम लक्ष्य बन जाता है। इसका परिणाम होगा ईश्वर के प्रति परम प्रेम। स्वाभाविक है कि जगत् की अनित्य; परिच्छिन्न वस्तुओं के साथ उसकी आसक्ति समाप्त हो जायेगी और वह आत्मा का दर्शन कर सकेगा। जब स्वयं आत्मस्वरूप ही बनकर वह स्वयं को सर्वत्र; सब भूतों में पहचानेगा; तब उसका किसी भी प्राणी से किसी प्रकार का वैर नहीं होगा। गीता के अनुसार साधना के द्वारा प्राप्त आत्मसाक्षात्कार की पूर्णता की कसौटी है सबसे प्रेम और किसी से द्वेष नहीं होना। conclusion तत्सदिति श्रीमद्भगवद्गीतासूपनिषस्तु ब्रह्मविद्यायां योगशास्त्रे  
   
-श्रीकृष्णार्जुनसंवादे विश्वरूपदर्शनयोगो नाम एकादशोऽध्याय।। इस प्रकार
-श्रीकृष्णार्जुनसंवाद के रूप में ब्रह्मविद्या और योगशास्त्रस्वरूप
-श्रीमद्भगवद्गीतोपनिषद् का विश्वरूप दर्शनयोग नामक ग्यारहवां अध्याय समाप्त
-होता है। इस अध्याय का विश्वरूपदर्शनयोग यह नाम सार्थक है। वेदान्तशास्त्र
-की परिभाषिक शब्दावली के अनुसार यहाँ प्रयुक्त विश्वरूप शब्द का वास्तविक
-अर्थ विराट्रूप है। आत्मा एक व्यष्टि स्थूल देह के साथ तादात्म्य को
-प्राप्त होकर जाग्रत् अवस्था की घटनाओं का अनुभव करता है। इस अवस्था में
-स्थित आत्मा को वेदान्त में विश्व कहा जाता है। वही आत्मा समष्टि स्थूल देह
-अर्थात् ब्रह्माण्ड के साथ तादात्म्य प्राप्त कर विराट् कहलाता है। यद्यपि
-यहाँ भगवान् ने अपना विराट्रूप दिखाया है; तथापि इस अध्याय का नाम
-विश्वरूपदर्शनयोग है। इससे विश्व और विराट् के पारमार्थिक एकत्व का बोध
-होता है।
+श्रीकृष्णार्जुनसंवादे विश्वरूपदर्शनयोगो नाम एकादशोऽध्याय॥ इस प्रकार श्रीकृष्णार्जुनसंवाद के रूप में ब्रह्मविद्या और योगशास्त्रस्वरूप श्रीमद्भगवद्गीतोपनिषद् का विश्वरूप दर्शनयोग नामक ग्यारहवां अध्याय समाप्त होता है। इस अध्याय का विश्वरूपदर्शनयोग यह नाम सार्थक है। वेदान्तशास्त्र की परिभाषिक शब्दावली के अनुसार यहाँ प्रयुक्त विश्वरूप शब्द का वास्तविक अर्थ विराट्रूप है। आत्मा एक व्यष्टि स्थूल देह के साथ तादात्म्य को प्राप्त होकर जाग्रत् अवस्था की घटनाओं का अनुभव करता है। इस अवस्था में स्थित आत्मा को वेदान्त में विश्व कहा जाता है। वही आत्मा समष्टि स्थूल देह अर्थात् ब्रह्माण्ड के साथ तादात्म्य प्राप्त कर विराट् कहलाता है। यद्यपि यहाँ भगवान् ने अपना विराट्रूप दिखाया है; तथापि इस अध्याय का नाम विश्वरूपदर्शनयोग है। इससे विश्व और विराट् के पारमार्थिक एकत्व का बोध होता है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.55।। हे पाण्डव! जो पुरुष मेरे लिए ही कर्म करने वाला है, और मुझे ही
-परम लक्ष्य मानता है, जो मेरा भक्त है तथा संगरहित है, जो भूतमात्र के
-प्रति निर्वैर है, वह मुझे प्राप्त होता है।।
+॥11.55॥ हे पाण्डव! जो पुरुष मेरे लिए ही कर्म करने वाला है, और मुझे ही परम लक्ष्य मानता है, जो मेरा भक्त है तथा संगरहित है, जो भूतमात्र के प्रति निर्वैर है, वह मुझे प्राप्त होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! जो पुरुष केवल मेरे ही लिये सम्पूर्ण कर्तव्य-कर्मोंको करनेवाला है, मेरे परायण है, मेरा भक्त है, आसक्ति-रहित है और सम्पूर्ण भूतप्राणियोंमें वैरभावसे रहित है—वह अनन्य भक्तियुक्त पुरुष मुझको ही प्राप्त होता है[६_५५]॥
+
+इस प्रकार महाभारत भीष्मपर्वके श्रीमद्भगवद्गीतापर्वके अन्तर्गत ब्रह्मविद्या एवं योगशास्त्ररूप श्रीमद्भगवद्गीतोपनिषद्, श्रीकृष्णार्जुनसंवादमें विश्वरूपदर्शनयोग नामक ग्यारहवाँ अध्याय पूरा हुआ॥११॥ भीष्मपर्वमें पैंतीसवाँ अध्याय पूरा हुआ॥३५॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.55॥ जो मनुष्य मेरे लिये ही कर्म करता है, मुझी की तरफ लगा हुआ है, मेरा भक्त है, और संग रहित है (दूसरी चीज़ों, विषयों के चिन्तन में डूबा हुआ नहीं है), सभी जीवों की तरफ वैर रहित है, वह भक्त मुझे प्राप्त करता है हे पाण्डव ।
 </details>
 </details>
 

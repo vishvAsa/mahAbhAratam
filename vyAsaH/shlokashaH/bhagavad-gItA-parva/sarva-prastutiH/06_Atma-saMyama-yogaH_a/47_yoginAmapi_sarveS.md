@@ -16,10 +16,15 @@ title = "47 योगिनामपि सर्वेषाम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/06_Atma-saMyama-yogaH_a/47_yoginAmapi_sarveS.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 योगिनामपि सर्वेषां मद्गतेनान्तरात्मना।  
 श्रद्धावान्भजते यो मां स मे युक्ततमो मतः॥6.47॥
+</details>
+
+<details><summary>कुम्भकोण-पाठ-टिप्पनी</summary>
+
+6-31-* आत्मसंयमयोगोनाम इति माध्वपाठः ॥
 </details>
 </details>
 
@@ -33,6 +38,7 @@ title = "47 योगिनामपि सर्वेषाम्"
 ॥6.47॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवं सर्वस्माद् आधिक्ये जीवात्म-योगिनः प्रतिपादिते  
@@ -62,6 +68,7 @@ title = "47 योगिनामपि सर्वेषाम्"
 तेष्व् अनन्तर्गतत्वाद् वक्ष्यमाणस्य योगिनः न निर्धारणे षष्ठी सम्भवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Yoginam', which is the genitive case, has to be taken in the sense of the ablative. In the verses beginning with, 'He sees the self as abiding in all beings' (6.29), Yogins at four degrees of attainment have been mentioned. Since the Yogin who is now mentioned in this passage cannot be included in the four types mentioned earlier, the genitive case specifying one out of many will be inappropriate here.
@@ -108,6 +115,7 @@ title = "47 योगिनामपि सर्वेषाम्"
 मेर्वपेक्षया सर्षपाणाम् इव।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In 'api sarvesam,' those who practise austerities etc., are referred to by the word 'sarva' (all). According to the principle set forth, here also the case ending has to be taken as ablative. The meaning therefore is that the Yogin who is now referred to, is the most integrated compared with those mentioned earlier and all other types. Compared to this Yogin, the differences in point of superiority and inferiority among the other Yogins such as the performers of austerities etc., are of no significance like mustard-seeds compared to Mount Meru.
@@ -145,6 +153,7 @@ In 'api sarvesam,' those who practise austerities etc., are referred to by the w
 तथापि मेर्वपेक्षयाऽवरत्व-निर्देशः समानः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Even though there exists smallness and bigness in relation to one another among mustard-seeds, still when compared to Meru, such distinctions among them have no significance, as they are all small compared to Meru.
@@ -169,6 +178,7 @@ Even though there exists smallness and bigness in relation to one another among 
 अत्यर्थ-मत्-प्रियत्वेन मया विना स्व-धारणालाभान् मद्-गतेन मनसा,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I consider him the most integrated who, with his innermost self, has his mind fixed on Me, on account of My being the only object of his overflowing love and also on account of his having a nature which cannot be supported by anything other than Myself;
@@ -187,6 +197,7 @@ I consider him the most integrated who, with his innermost self, has his mind fi
 मत्-प्राप्ति-प्रवृत्तौ त्वरावान् --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who has 'faith,' i.e., who strives rapidly to attain Me because of his being unable to bear a moment's separation from Me on account of My being very dear to him;
@@ -207,6 +218,7 @@ who has 'faith,' i.e., who strives rapidly to attain Me because of his being una
 वाङ्-मनसापरिच्छेद्य-स्वरूप-स्वभावम्,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 and who 'worships Me,' i.e., serves Me with devotion and meditates on Me - Me whose sportive delight brings about the origination, sustentation and dissolution of the entire cosmos filled with multifarious and innumerable objects of enjoyment, enjoyers, means and places of enjoyment; who is untouched by any evil without exception; whose divine figure is the treasue-house of innumerable multitudes of auspicious, unlimited and unsurpassed attributes such as knowledge, power, lordship, energy, potency and splendour; whose divine figure is the treasure-house of infinite, unsurpassed attributes agreeable and highly worthy, such as radiance, beauty, fragrance, tenderness, pervading sweetness and youthfulness which are uniform, inconceivable and divine, wondrous, eternal and flawless; whose essential nature and alities transcend all thought and words;
@@ -255,6 +267,7 @@ and who 'worships Me,' i.e., serves Me with devotion and meditates on Me - Me wh
 **भजते** -- सेवते, उपास्त इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who is the great ocean of compassion, condescension, paternal love and beauty; who is the impartial refuge of all beings without exception and without considerations of any difference; who is the reliever of the distress of supplicants; who is the great, unfathomable ocean of affection for supplicants; who has become visible to the eyes of all men without abandoning His essential nature; who has incarnated in the house of Vasudeva; who has made the entire would illumined with His limitless and excellent glory; and who has satisfied the entire universe with the impeccable glory of beauty.
@@ -305,6 +318,7 @@ who is the great ocean of compassion, condescension, paternal love and beauty; w
 सर्वं सर्वदा यथावस्थितं स्वत एव साक्षात्कुर्वन्न् अहं मन्ये।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The idea is that I, who by Myself alone see all things directly as they are, look upon him, the last mentioned type of Yogi here, as superior to all other types mentioned earlier.
@@ -323,7 +337,75 @@ The idea is that I, who by Myself alone see all things directly as they are, loo
 
 <details><summary>Govindacharya</summary>
 
-'Even more beyond the yogīs and of all, is he said to be the most superior who, in faith, and with his inmost manas immersed in Me, worshippeth Me.'footnote{See Proem to Lect. III; this verse is introductory to the 2nd Division of Bhagavad-gīta, the Bhakti-yoga, Lectures (VI to XII). See Proem to Lect: XII and XII-2.}
+'Even more beyond the yogīs and of all, is he said to be the most superior who, in faith, and with his inmost manas immersed in Me, worshippeth Me.'[^gov_v_6_47_1]
+
+[^gov_v_6_47_1]: See Proem to Lect. III; this verse is introductory to the 2nd Division of Bhagavad-gīta, the Bhakti-yoga, Lectures (VI to XII). See Proem to Lect: XII and XII-2.
+
+The genitive case of the word yoginām has the force of the ablative case yogibhyaḥ; yoginām thus meaning not of the yogīs, but beyond the yogīs. (The ablative case gives the sense that the yogī of this verse is not one amongst the four kinds of yogīs described (in the twenty-ninth verse, ff. ante), but is the fifth above and beyond, and superior to, the four kinds.
+
+The description of the four kinds of the yogīs is as contained in verse (sarva-bhūtastham etc.,) :—
+
+'Perceives Ātma abiding in all beings etc., (vi-29.) and following verses : (vi-30, 31 and 32).
+
+As the yogī referred to in this verse, does not fall as one of this four-fold classification, the genitive case has not the force of specifying a class among those already mentioned.
+
+Api sarveshām, = 'and of all': refers to those mentioned in verse forty-seven, viz the tapasvīs etc., Likewise here, as of the word yoginām, the genetive case of the word sarveshām, has the ablative force, for reasons the same as stated above; in this case meaning that this yogī (described in this verse and the following lectures, vii to xii, viz., the bhakta, the Lover of God) is greater than all the yogīs (verses 29 to 32) and the tapasvīs etc., (verse 46).
+
+In comparison with this yogī, they are all, by inferiority, to be grouped into one class. The comparison between him and them is as between the Mount of Meru,[^gov_6_47_1] and a handful of mustard seed. Between one seed and another, differences certainly do exist, but that difference is impalpable when compared with that which subsists between the seed and the huge Mount Meru.[^gov_6_47_2]
+
+[^gov_6_47_1]: This is the golden mountain, according to the Purāṇas, in the centre of Jambu-dvīpa. Its height is eighty-four thousand yojanas (yojana = 9 miles); its depth below the surface of the earth sixteen thousand; its diameter at the summit is thirty-two thousand and at its base sixteen-thousand.
+
+[^gov_6_47_2]: This is the golden mountain, according to the Purāṇas, in the centre of Jambu-dvīpa. Its height is eighty-four thousand yojanas (yojana = 9 miles); its depth below the surface of the earth sixteen thousand; its diameter at the summit is thirty-two thousand and at its base sixteen-thousand.
+
+'The inmost manas immersed in Me' means : that out of his overflowing love for Me, all his manas ('heart, life and soul') is merged in Me. His nature is thus unique, singling him out from all other kinds of yogīs.
+
+Aṇtar-ātma,='inmost manas' is so called from its being the receptacle of all internal and external experiences.
+
+So drunk in (God-) Love is this yogī, that he is unable, without Me, to support his very existence. In this way he is merged in Me as one.
+
+Śraddhāvān: is one full of earnestness or faith. The earnestness in worshipping Me, comes from the inordinate desire which impels him to find Me, for, the intensity of yearning Love that he has for Me is such that he is unable to tolerate a moment's separation from Me,—
+
+Me, to Whom, the emanations, sustentations, and immanations of the Kosmos, abounding in objects of enjoyment, enjoyers, and enjoying instruments—viz; body and senses—are but sport.
+
+Me, the Treasury of the countless groups of glorious attributes,—antidotal to evil,—such as wisdom or omniscience (jñāna),[^gov_6_47_3] power (bala),[^gov_6_47_4] dominion (aiśvarya),[^gov_6_47_5] energy (vīrya),[^gov_6_47_6] capacity (śakti),[^gov_6_47_7] lustre (tejas)[^gov_6_47_8] etc., etc.,
+
+[^gov_6_47_3]: Jñana=of Himself, He, all things, in every respect, and at every moment, cognizes directly.'
+
+[^gov_6_47_4]: Bal-aiśvarye='All things thus cognized, He ever supports and controls.'
+
+[^gov_6_47_5]: Bal-aiśvarye='All things thus cognized, He ever supports and controls.'
+
+[^gov_6_47_6]: Vīrya='Nevertheless, is never exhausted.'
+
+[^gov_6_47_7]: Śakti='Works miracles, or transcends our very conception.'
+
+[^gov_6_47_8]: Tejas=Overpowers all, Himself being unaided or undaunted by anything P. 64. S. Parthasārathi Aiyangār's English Trans: of Tatva-troya.
+
+Me, whose Divine Figure is a synthesis of every thing beautiful, becoming Me, inconceivable, transcendent, mirific, imperishable, invulnerable, super-excellent etc.,—such as radiance (aujjvalya), loveliness (soundarya), fragrance (sau-gandhya), softness (sau-kumārya), grace (lāvaṇya), and youth (yauvana); Me, in essence and in attributes, beyond mind to conceive, and speech to extol;
+
+Me, the unbounded majestic Ocean of compassion (kāruṇya), condescension (sauśīlya), love (vātsalya), bounty (audārya) etc.,
+
+Me, the Saviour or the Impartial Asylum of all the worlds;
+
+Me, the Reliever of the distresses of my supplicants;
+
+Me, the sole Object of passionate Love for My postulants;
+
+Me, Who become theophanous, or become ocularly demonstrable to all men;
+
+Me, incarnate in Vasudevā's house, without laying aside my true (Divine) nature (on that account);
+
+Me, illumining all the Universe by My infinitely sublime glory;
+
+Me, the Promoter of the well-being of, or the Filler with gladness, the whole Universe, by the resplendent glory of My Divine Self;
+
+Whoso meditates on Me in this-wise, I hold him to be the nearest to Me, the most estimable to Me above all others.
+
+Because, I am Omnipresent and Omniscient in Eternity, I know all this: (that what I say is the Truth).
+
+OM TAT SAT.
+
+Thus closes The Sixth Discourse, Named, Abhyāsa-Yoga, or the Practice of Meditation With Śrī Rāmānuja's Commentary thereon, Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Divine Knowledge of the Upanishads, Or the Chants of Śrī Bhagavān., The Bhagavad-Gītā.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -987,6 +1069,22 @@ HIS सर्वज्ञत्व is reminded.
 
 Page 78 of 78
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I, the Supreme Lord Sri-Krishna, consider him as the greatest among all Yogi-s, who worships Me (Bhagavaan Sri-Krishna) with absolute faith (Mahaa-ViSvaasam) and whose mind is completely focused on Me only (exclusively on Bhagavaan Sri-Krishna).
+
+(The Supreme Lord Sri-Krishna states almost at the end of this Bhagavad-Gita 18-66, that we all can attain salvation at the end of this life itself by completely Surrendering to Him by accepting SaraNaagathi, also known as Prapaththi, through an Aachaarya. We need not have to wait for so many births to become perfect in Yoga to attain Salvation. That SaraNaagathi as a guaranteed path to Salvation, is also affirmed by Lord Sri-Raama in Vaalmiki-Raamayana 6-18-33, and also by Siithaa-Dhevi in Valmiki-Raamayana 6-113-46 and also by Sri Varaaha-Swamy in Varaaha-Charama-Sloka).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे आत्म-संयम-(ध्यान)-योगो नाम षष्ठो ऽध्यायः ॥६॥
+
+ithi Srimath Bhagavadh-Giithaasu Upanishathsu Brahma Vidhyaayaam Yoga Saasthre  
+Sri Krishna-Arjuna samvaadhe aathma-Samyama (Dhyaana) Yogo naama shashta:-aDhyaaya: 6
+
+Thus ends the Sixth Chapter, named Aathma-Samyama (Dhyaana) Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
+</details>
 </details>
 
 </div>
@@ -1003,129 +1101,86 @@ Page 78 of 78
 **भजते** सेवते  
 **यो माम्, स मे** मम  
 **युक्ततमः** अतिशयेन युक्तः  
-**मतः** अभिप्रेतः इति॥  
-  
-इति श्रीमत्-परम-हंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्यपाद-शिष्यस्य श्रीमच्-छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीता-भाष्ये षष्ठोऽध्यायः॥
-</details>
+**मतः** अभिप्रेतः इति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.47॥ **योगिनामपि सर्वेषां** रुद्रादित्यादिध्यानपराणां मध्ये  
-**मद्-गतेन** मयि वासुदेवे समाहितेन  
-**अन्तरात्मना** अन्तःकरणेन  
-**श्रद्धावान्** श्रद्दधानः सन्  
-**भजते** सेवते  
-**यो माम्, स मे** मम  
-**युक्ततमः** अतिशयेन युक्तः  
-**मतः** अभिप्रेतः इति॥  
-  
-इति श्रीमत्-परम-हंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्यपाद-शिष्यस्य श्रीमच्-छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीता-भाष्ये षष्ठोऽध्यायः॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.47 Api, even; sarvesam yoginam, among all the yogis, among those who
-are immersed in meditation on Rudra, Aditya, and others; yah, he who;
-bhajate, adores; mam, Me; antaratmana,with his mind; madgatena, fixed on
-Me, concentrated on Me who am Vasudeva; and sraddhavan, with faith,
-becoming filled with faith; sah, he; is matah, considered; me, by Me; to
-be yukta-tamah, the best of the yogis, engaged in Yoga most intensely.
-\[It has been shown thus far that Karma-yoga has monasticism as its
-ultimate culmination. And in the course of expounding Dhyana-yoga
-together with its ausxiliaries, and instructing about the means to
-control the mind, the Lord rules out the possibility of absolute ruin
-for a person fallen from Yoga. He has also stated that steadfastness in
-Knowledge is for a man who knows the meaning of the word tvam (thou) (in
-'Thou are That'). All these instructions amount to declaring that
-Liberation comes from the knowledge of the great Upanisadic saying,
-'Thou art That.'\]
+6.47 Api, even; sarvesam yoginam, among all the yogis, among those who are immersed in meditation on Rudra, Aditya, and others; yah, he who; bhajate, adores; mam, Me; antaratmana,with his mind; madgatena, fixed on Me, concentrated on Me who am Vasudeva; and sraddhavan, with faith, becoming filled with faith; sah, he; is matah, considered; me, by Me; to be yukta-tamah, the best of the yogis, engaged in Yoga most intensely. \[It has been shown thus far that Karma-yoga has monasticism as its ultimate culmination. And in the course of expounding Dhyana-yoga together with its ausxiliaries, and instructing about the means to control the mind, the Lord rules out the possibility of absolute ruin for a person fallen from Yoga. He has also stated that steadfastness in Knowledge is for a man who knows the meaning of the word tvam (thou) (in 'Thou are That'). All these instructions amount to declaring that Liberation comes from the knowledge of the great Upanisadic saying, 'Thou art That.'\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.47॥ रुद्र आदित्य आदि देवोंके ध्यानमें लगे हुए समस्त योगियोंसे भी जो
-योगी श्रद्धायुक्त हुआ मुझ वासुदेवमें अच्छी प्रकार स्थित किये हुए
-अन्तःकरणसे मुझे ही भजता है उसे मैं युक्ततम अर्थात् अतिशय श्रेष्ठ योगी
-मानता हूँ।
+॥6.47॥ रुद्र आदित्य आदि देवोंके ध्यानमें लगे हुए समस्त योगियोंसे भी जो योगी श्रद्धायुक्त हुआ मुझ वासुदेवमें अच्छी प्रकार स्थित किये हुए अन्तःकरणसे मुझे ही भजता है उसे मैं युक्ततम अर्थात् अतिशय श्रेष्ठ योगी मानता हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.47॥ नन्व्-आदित्यो विराडात्मा सूत्रं कारणमक्षरमित्येतेषामुपासका भूयांसो
-योगिनो गम्यन्ते तेषां कतमः श्रेयानिष्यते तत्राह **योगिनाम् इति।** यो
-भगवन्तं सगुणं निर्गुणं वा यथोक्तेन चेतसा श्रद्-दधानः सन्ननवरतमनुसंधत्ते स
-युक्तानां मध्ये ऽतिशयेन युक्तः श्रेयानीश्वरस्याभिप्रेतो नहि
-तदीयो ऽभिप्रायो ऽन्यथा भवितुम् अर्हतीत्यर्थः।  
-तद् अनेनाध्यायेन कर्मयोगस्य
-संन्यास-हेतोर् मर्यादां दर्शयता साङ्गं च योगं विवृण्वता
-मनो-निग्रहोपायोपदेशेन योग-भ्रष्टस्य  
-अत्यन्तिक-नाश-शङ्कावकाशं शिथिलयता
-त्वं-पदार्थाभिज्ञस्य ज्ञान-निष्ठत्वोक्त्या  
-वाक्यार्थ-ज्ञानान् मुक्तिर् इति
-साधितम्।  
-इत्य् आनन्द-गिरि-कृत-गीताभाष्यटीकायां षष्ठो ऽध्यायः॥6॥
+॥6.47॥ नन्व्-आदित्यो विराडात्मा सूत्रं कारणमक्षरमित्येतेषामुपासका भूयांसो योगिनो गम्यन्ते तेषां कतमः श्रेयानिष्यते तत्राह **योगिनाम् इति।** यो भगवन्तं सगुणं निर्गुणं वा यथोक्तेन चेतसा श्रद्-दधानः सन्ननवरतमनुसंधत्ते स युक्तानां मध्ये ऽतिशयेन युक्तः श्रेयानीश्वरस्याभिप्रेतो नहि तदीयो ऽभिप्रायो ऽन्यथा भवितुम् अर्हतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+रुत्रऩ् आदित्यऩ् मुदलिय तेवर्गळिडत्तिल् तियाऩत्तोडु इरुक्कुम् योगिगळुळ् वासुदेवऩागिय ऎऩ्ऩिडत्तिलेये अदिग सिरत्तैयुडऩ् मऩदै सॆलुत्ति ऎऩ्ऩैये तॊऴुगिऩ्ऱवऩे उत् तममाऩवऩ् ऎऩ्बदु ऎऩ् अबिप्पिरायम्।
+
+</details>
+
+</details>
+
+  
+  
+इति श्रीमत्-परम-हंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्यपाद-शिष्यस्य श्रीमच्-छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीता-भाष्ये षष्ठोऽध्यायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् अनेनाध्यायेन कर्मयोगस्य संन्यास-हेतोर् मर्यादां दर्शयता साङ्गं च योगं विवृण्वता मनो-निग्रहोपायोपदेशेन योग-भ्रष्टस्य  
+आत्यन्तिक-नाश-शङ्कावकाशं शिथिलयता त्वं-पदार्थाभिज्ञस्य ज्ञान-निष्ठत्वोक्त्या  
+वाक्यार्थ-ज्ञानान् मुक्तिर् इति साधितम्। इत्य् आनन्द-गिरि-कृत-गीताभाष्यटीकायां षष्ठो ऽध्यायः॥6॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ओम् तत्सदिदि श्रीमत्पगवत्कीदासूबनिषत्सु प्रह्मवित्या याम् योगसास्त्रे श्रीक्रुष्णार्जुऩसंवादे त्याऩयोगो नाम षष्टोत्याय:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥6.47॥ समाप्तः कर्म-प्रधानस्त्वं-पदार्थ-विवेकः।  
-अतःपरम् उपासना-प्राधान्येन
-तत्-पदार्थं निरूपयितु-कामस् तद् उपासनां महाफलत्वेन स्तौति **योगिनाम् इति।**
-दैवम् एवापरे यज्ञमित्यादिना चतुर्थाध्याय-प्रोक्ता द्वादश–योगास् तद्वतां
-योगिनां सर्वेषां मध्ये यो मद्-गतेन मयि वासुदेवे समर्पितेनान्तरात्मना
-चित्तेन श्रद्धावान् सन् मां भजते स मे मम युक्ततमो ऽतिशयेन युक्तः श्लाघ्यो
-मतो ऽभिप्रेतः।  
+अतःपरम् उपासना-प्राधान्येन तत्-पदार्थं निरूपयितु-कामस् तद् उपासनां महाफलत्वेन स्तौति **योगिनाम् इति।** दैवम् एवापरे यज्ञमित्यादिना चतुर्थाध्याय-प्रोक्ता द्वादश–योगास् तद्वतां योगिनां सर्वेषां मध्ये यो मद्-गतेन मयि वासुदेवे समर्पितेनान्तरात्मना चित्तेन श्रद्धावान् सन् मां भजते स मे मम युक्ततमो ऽतिशयेन युक्तः श्लाघ्यो मतो ऽभिप्रेतः।  
 तस्मान्मद्-भक्तो भवेति भावः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥6.47॥ योगिनाम् अन्य-देवता-ध्यान-युक्तानाम् अपि सर्वेषां मध्ये मद्-गतेन मयि
-वासुदेवे समाहितेनान्तरात्मनान्तःकरणेन  
-श्रद्धावान् वासुदेवान्न परं
-किंचिद् इति श्रद्-दधानः सन् यो मां भजते सेवते  
-स मे ऽतिशयेन यक्तो युक्ततमः
-सर्वोत्तमो ध्यान-योगी मतो ऽभिप्रेतः।  
-अतस् त्वमेतादृशो ध्यानयोगी भवेत्याशयः।
-तद् अनेने षष्ठाध्यायेन कर्मयोगस्य संन्यास-हेतोर् मर्यादारुपं साङ्ग ध्यान-योगं
-मनो-निग्रहोपायं योग-भ्रष्टस्य दुर्गत्य्-अभावेन सुगत्या मोक्षाप्तिं
-वासुदेव-भजनस्य श्रैष्ठ्यं च दर्शयता ऽनेन साधनेन  
-शुद्धत्वं-पदार्थोभिज्ञस्य
-वाक्यार्थ-ज्ञानान् मोक्ष िति प्रसाधितम्॥  
-ईशाराधन तत्-परेण मनसा
-कर्मादि-संतन्वता कर्तृत्वादि-विवर्जितेन  
-निगमैर् लब्धा विशुद्धात्मता।
-येनाप्तं परमैकतां सुखधनां स्वं नौमि तं शाश्वतं प्रत्यञ्चं परमार्थतो
-भ्रम-वशाज् जीवं स्वरुपाच् च्युतम्।  
-इति
-श्री-परमहंस-परिव्राजकाचार्य-श्री-बाल–स्वामिश्री-पाद-शिष्यदत्तवंशावतंसरा-मकुमार-सुनुधन–पति-विदुषा
-विरचितायां श्री-गीता-भाष्योत्कर्षदीपिकायां षष्ठो ऽध्यायः समाप्तः॥6॥
+॥6.47॥ योगिनाम् अन्य-देवता-ध्यान-युक्तानाम् अपि सर्वेषां मध्ये मद्-गतेन मयि वासुदेवे समाहितेनान्तरात्मनान्तःकरणेन  
+श्रद्धावान् वासुदेवान्न परं किंचिद् इति श्रद्-दधानः सन् यो मां भजते सेवते  
+स मे ऽतिशयेन यक्तो युक्ततमः सर्वोत्तमो ध्यान-योगी मतो ऽभिप्रेतः।  
+अतस् त्वमेतादृशो ध्यानयोगी भवेत्याशयः। तद् अनेने षष्ठाध्यायेन कर्मयोगस्य संन्यास-हेतोर् मर्यादारुपं साङ्ग ध्यान-योगं मनो-निग्रहोपायं योग-भ्रष्टस्य दुर्गत्य्-अभावेन सुगत्या मोक्षाप्तिं वासुदेव-भजनस्य श्रैष्ठ्यं च दर्शयता ऽनेन साधनेन  
+शुद्धत्वं-पदार्थोभिज्ञस्य वाक्यार्थ-ज्ञानान् मोक्ष िति प्रसाधितम्॥  
+ईशाराधन तत्-परेण मनसा कर्मादि-संतन्वता कर्तृत्वादि-विवर्जितेन  
+निगमैर् लब्धा विशुद्धात्मता। येनाप्तं परमैकतां सुखधनां स्वं नौमि तं शाश्वतं प्रत्यञ्चं परमार्थतो भ्रम-वशाज् जीवं स्वरुपाच् च्युतम्।  
+इति श्री-परमहंस-परिव्राजकाचार्य-श्री-बाल–स्वामिश्री-पाद-शिष्यदत्तवंशावतंसरा-मकुमार-सुनुधन–पति-विदुषा विरचितायां श्री-गीता-भाष्योत्कर्षदीपिकायां षष्ठो ऽध्यायः समाप्तः॥6॥
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥6.47॥ इदानीं सर्व-योगि-श्रेष्ठं योगिनं वदन्नध्यायमुपसंहरति योगिनां
-वसु-रुद्राद् इत्यादि-क्षुद्र-देवता-भक्तानां सर्वेषाम् अपि मध्ये मयि भगवति
-वासुदेवे पुण्य-परिपाक-विशेषाद् गतेन प्रीति-वशान् निविष्टेन
-मद्गतेनान्तरात्मनान्तःकरणेन प्राग्भवीय-संस्कार-पाटवात् साधुसङ्गाच् च मद्-भजन
-एव श्रद्धावानतिशयेन श्रद्-दधानः सन् भजते सेवते सततं चिन्तयति यो मां
-नारायणमीश्वरेश्वरं सगुणं निर्गुणं वा
-मनुष्यो ऽयमीश्वरान्तर-साधारणोऽयमित्यादि-भ्रमं हित्वा स एव मद्-भक्तो योगी
-युक्ततमः सर्वेभ्यः समाहित-चित्तेभ्यो युक्तेभ्यः श्रेष्ठो मे मम
-परमेश्वरस्य सर्वज्ञस्य मतो निश्चितः।  
-समाने ऽपि योगाभ्यास-क्लेशे
-समाने ऽपिभजनायासे मद्-भक्ति-शून्येभ्यो  
-मद्-भक्तस्यैव श्रेष्ठत्वात्त्वं
-मद्-भक्तः परमो युक्त-तमो ऽनायासेन भवितुं शक्ष्यसीति भावः।  
-तद् अनेनाध्यायेन
-कर्मयोगस्य बुद्धि-शुद्धि-हेतोर् मर्यादां दर्शयता ततश् च
-कृत-सर्व-कर्म-संन्यासस्य साङ्गं योगं विवृण्वता मनो-निग्रहोपायं
-चाक्षेप-निरास-पूर्वकम् उपदिशता योग-भ्रष्टस्य पुरुषार्थ-शून्यताशङ्कां च
-शिथिलयता कर्म-काण्डं त्वं-पदार्थ-निरूपणं च समापितम्।  
-अतःपरं श्रद्धावान् भजते
-यो माम् इति सूत्रितं भक्ति-योगं भजनीयं च भगवन्तं वासुदेवं तत्-पदार्थं
-निरूपयितुमग्रिमम् अध्याय-षट्कमारभ्यत इति शिवम्।
+॥6.47॥ इदानीं सर्व-योगि-श्रेष्ठं योगिनं वदन्नध्यायमुपसंहरति योगिनां वसु-रुद्राद् इत्यादि-क्षुद्र-देवता-भक्तानां सर्वेषाम् अपि मध्ये मयि भगवति वासुदेवे पुण्य-परिपाक-विशेषाद् गतेन प्रीति-वशान् निविष्टेन मद्गतेनान्तरात्मनान्तःकरणेन प्राग्भवीय-संस्कार-पाटवात् साधुसङ्गाच् च मद्-भजन एव श्रद्धावानतिशयेन श्रद्-दधानः सन् भजते सेवते सततं चिन्तयति यो मां नारायणमीश्वरेश्वरं सगुणं निर्गुणं वा मनुष्यो ऽयमीश्वरान्तर-साधारणोऽयमित्यादि-भ्रमं हित्वा स एव मद्-भक्तो योगी युक्ततमः सर्वेभ्यः समाहित-चित्तेभ्यो युक्तेभ्यः श्रेष्ठो मे मम परमेश्वरस्य सर्वज्ञस्य मतो निश्चितः।  
+समाने ऽपि योगाभ्यास-क्लेशे समाने ऽपिभजनायासे मद्-भक्ति-शून्येभ्यो  
+मद्-भक्तस्यैव श्रेष्ठत्वात्त्वं मद्-भक्तः परमो युक्त-तमो ऽनायासेन भवितुं शक्ष्यसीति भावः।  
+तद् अनेनाध्यायेन कर्मयोगस्य बुद्धि-शुद्धि-हेतोर् मर्यादां दर्शयता ततश् च कृत-सर्व-कर्म-संन्यासस्य साङ्गं योगं विवृण्वता मनो-निग्रहोपायं चाक्षेप-निरास-पूर्वकम् उपदिशता योग-भ्रष्टस्य पुरुषार्थ-शून्यताशङ्कां च शिथिलयता कर्म-काण्डं त्वं-पदार्थ-निरूपणं च समापितम्।  
+अतःपरं श्रद्धावान् भजते यो माम् इति सूत्रितं भक्ति-योगं भजनीयं च भगवन्तं वासुदेवं तत्-पदार्थं निरूपयितुमग्रिमम् अध्याय-षट्कमारभ्यत इति शिवम्।
 </details>
 
 <details><summary>रामरायः - ४७</summary>
@@ -1190,6 +1245,8 @@ Liberation comes from the knowledge of the great Upanisadic saying,
 
 ॥इति बेल्लङ्कोण्डोपनामकरामक-विकृते श्रीमच्छाङ्कर-भगवद्-गीताभाष्यार्क-प्रकाशे षष्ठो ऽध्यायः॥
 
+
+
 \*\*\* समाप्तं प्रथम-षट्कम् श्रीहयग्री-वार्पणम् अस्तु       
 
 [[३५९]]
@@ -1198,6 +1255,8 @@ Liberation comes from the knowledge of the great Upanisadic saying,
 <details><summary>Mahadeva Sastri</summary>
 
 Of all Yogins, whoso, full of faith, worships Me with his inner self abiding in Me, he is deemed by Me as most devout.
+
+Yogins: those who meditate upon Rudra, Âditya, etc. The inner self abiding in Me: The antaḥ-karaṇa kept steadfast in Me, Vâsudeva.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1233,7 +1292,7 @@ Of all Yogins, whoso, full of faith, worships Me with his inner self abiding in 
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-इति श्रीमद्-भगवद्गीतासु० अध्यात्म-योगो नाम षष्ठो ऽध्यायः ॥  
+इति श्रीमद्-भगवद्गीतासु॰ अध्यात्म-योगो नाम षष्ठो ऽध्यायः ॥  
 योगिनाम् इति ।  
 यो ऽयं श्रुत्य्-आचार्य-वाक्य-श्रद्धावान् योगी  
 मद्-गतेन मद्-भावानारूढेनान्तरात्मना मनसा भक्ति-प्राह्य्-उपाय-सकलत्वेन  
@@ -1253,6 +1312,26 @@ Of all Yogins, whoso, full of faith, worships Me with his inner self abiding in 
 ऽश्रद्धावान् भजते यो माम्ऽ इति षष्ठाध्यायान्त-प्रदर्शित-प्रश्न-बीजं स्वयम् एवोपलभ्य  
 तत्-पदार्थं विवेचयितुं मध्यमषट्कम् उवाच —
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+मार्गे प्रवृत्तः संन्यासी योगभ्रष्टोऽपि, शब्दब्रह्म वेदोक्तकर्मकाण्डानुष्ठानफलम् अतिवर्तते अपाकरिष्यति । अपिशब्दात् किमुत बुद्ध्वा यो योगम् तन्निष्ठोऽभ्यासं कुर्यात् सोऽतिवर्तते कर्मकाण्डफलमिति वक्तव्यम् ? अतः प्राक्तनकर्मानुष्ठानफलेन पूर्वतरानेकजन्मकृतेनापि समनन्तरैकपूर्वजन्मकृतस्यापि योगाभ्याससंस्कारस्य नैव नाशः संभवतीत्याशयः ।
+
+ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे आत्मसंयमयोगो नाम षष्ठोऽध्यायः ।  
+अवतरणम्-अधुना ध्यानयोगमुपसंहरन्नाह-योगिनामिति ।  
+व्याख्या--योगिनामपि रुद्रादित्यादिध्यानपराणां मद्ध्यानपराणाञ्च सर्वेषां मध्ये श्रद्धावान् सन् यो योगी ध्यायी मद्गतेन मयि वासुदेवे गतेन समाहितेन अन्तरात्मना अन्तःकरणेन मां वासुदेवं परमात्मानं सगुणं निर्गुणं वा भजते सेवते चिन्तयति स्मरति, स योगी ध्यानयोगी मे मम ईश्वरस्य वासुदेवस्य युक्ततमोऽतिशयेन युक्तः श्रेष्ठयोगी मत इष्टः । नहीश्वरस्य अभिप्रायोऽन्यथा भवितुमर्हतीति भावः । तदेवम् अनेन अध्यायेन कर्मयोगस्य संन्यासहेतोः सीमां दर्शयता साङ्गं च योगं विवृण्वता योगभ्रष्टस्य नाशशङ्कावकाशं शिथिलयता ब्रह्मात्मैकत्वसाक्षात्कारस्य मोक्षसाधकत्वं कथयता ब्रह्मात्मैकत्वसाक्षात्कारं प्रति ध्यानयोगस्यान्तरङ्गसाधनत्वं प्रकाशयता ऽतत् त्वमसिऽ इति वाक्यघटकस्य त्वंपदार्थस्य निरूपणं समापितम् । अतः परं श्रद्धावान् भजते यो माम् इति सूत्रितां भक्तिं भजनीयं वासुदेवं च तत्पदार्थभूतं निरूपयितुम् द्वितीयषट्कं वक्ष्यते ।  
+ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु वंशीव्याख्यायां वंशीधरमिश्रकृतायां शाङ्करभाष्यानुसारिण्यां षष्ठोऽध्यायः ॥ इति प्रथमषट्कं संपूर्णम् ॥ श्रीकृष्णार्पणमस्तु
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र भक्तियोगस्य ज्ञानयोगादपि श्रैष्ठ्यं न विवक्षितम्, भक्तेर्ज्ञानरूपत्वे कर्मरूपत्वे वा ऽज्ञानिभ्योऽपि मतोऽधिकःऽ ऽकर्मिभ्यश्चाधिको योगीऽ इति योगस्य ज्ञानकर्माधिक्यप्रतिपादकपूर्ववाक्येन ऽउदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम्ऽ इत्याद्युत्तरवाक्यैश्च विरोधात्, ऽभक्त्या मामभिजानाति यावान्यश्चास्मि तत्त्वतः । ततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम्ऽ ऽयस्य देवे परा भक्तिःऽ इत्यादिना ज्ञानसाधनत्वेनोक्तायाः भक्तेः फलत्वेन प्रधानभूताज्ज्ञानादाधिक्यायोगाच्च । किं तु देवतान्तरभक्तियोगापेक्षया भगवद्भक्तियोगस्य श्रैष्ठ्यमुच्यते, ऽयोगिनामपि सर्वेषां वसुरुद्रादित्यपराणाम्ऽ इति भाष्योक्तेः । एतेन ऽयोगिनामिति पञ्चम्यर्थे षष्ठी, भगवद्भक्तियोगस्य पूर्वोक्तयोगेष्वनन्तर्गतत्वेन निर्धारणेषष्ठ्यसंभवात् । तथा च सर्वेभ्योऽपि योगिभ्यो वक्ष्यमाणो भक्तियोगी युक्ततमो मत इत्यर्थःऽ इति रामानुजव्याख्यानं प्रत्युक्तम्; योगशब्दस्य देवताभजनयोगपरत्वेन निर्धारण एव षष्ठ्युपपत्त्या विभक्तिविपरिणामस्यायुक्तत्वात् । एवं चायमर्थः:— यो मां भजते स सर्वेषां योगिनां देवताभक्तानां मध्ये युक्ततमः श्रेष्ठो योगीति मे मम परमेश्वरस्य मतो निश्चितः । राजानं भजते भृत्यः; तद्देव किं तव भजनम्! तत्राह— मद्भक्तेनान्तरात्मना मयि प्रेमासक्तेन मनसेत्यर्थः । भृत्यस्य हि स्वभार्यायां मनो राज्ञि भजनम्, न तु राजासक्तमनसा राज-भजनम् । कश्चिद्दानमानादिना राजसत्कृतो भृत्यस्तद्वतेनैवान्तरात्मना तं भजते; ततस्तत्साधारणं व्यावर्तयितुं श्रद्धावानिति । श्रुतिस्मृतीतिहासपुराणप्रसिद्धमदीयपरमेश्वरत्वपरमकारुणिकत्वप्रणतपालकत्वादिविषयकसत्यत्वविश्वासः श्रद्धा, तद्वानित्यर्थः । अतस्त्वमप्येवंविधो मद्भक्तो भवेत्यर्थः । अत्र श्रद्धावान्भजते यो मामित्यनेन तत्पदार्थभूतो भगवांस्तद्भक्तिश्च मध्यमषट्कप्रतिपाद्यार्थः प्रदर्शितः । तेन कर्मतत्संन्यासप्रतिपादनमुखेन सोपपत्तिकत्वंपदार्थनिरूपणपरस्य तस्य प्रथमषट्कस्य भगवद्भक्तिनिष्ठाप्रतिपादनद्वारा तत्पदार्थनिरूपणप्रवृत्तेन मध्यमषट्केन संगतिरिति दर्शितं भवति ।  
+तदेवं प्रथमे षट्के त्वंपदार्थो निरूपितः । ततोऽनु मध्यमषट्केऽस्मिंस्तत्पदार्थो निरूप्यते । तत्र तावत्पूर्वाध्यायान्ते ऽश्रद्धावान्भजते यो मां स मे युक्ततमो मतःऽ इत्युक्तम् । तदेव भगवद्भजनं व्याख्यातुं सप्तमाध्याय आरभ्यते । तत्र कीदृशं तव स्वरूपं यस्य भजनमुपदिश्यत इत्येवमर्जुनप्रश्नमाशङ्क्योत्तरं
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+योगिनामिति । सर्वेषां संपूर्णनां योगिनां वसुरुद्रादित्यादिक्षुद्रदेवताभक्तानां मध्ये यः पुरुषः मद्गतेन मयि भगवति वासुदेवे गतं पुण्यपरिपाकविशेषात् प्रीतिवशात् वा प्राप्तं मद्गतं तेन मद्गतेन मन्निष्ठेन अंतरात्मना अंतकःरणेन श्रद्धावान् सन् श्रद्धा भक्तिः विद्यते यस्य सः श्रद्धावान् अतिशयेन श्रद्धायुक्तः सन् मां नारायणं ईश्वरं सगुणं वा निर्गुणं भजते सेवते सततं चिंतयति । स एव मद्भक्तः योगी युक्ततमः सर्वेभ्यः समाहितचित्तेभ्यः युक्तेभ्यः श्रेष्ठः मे मम परमेश्वरस्य सर्वज्ञस्य मतः निश्चितः मान्यः अस्ति । समानेपि योगाभ्यासक्लेश समानेपि भजनायासे मद्भक्तिशून्येभ्यः मद्भक्तस्यैव श्रेष्ठत्वाद्धेतोः त्वं मद्भक्तः परमः युक्ततमः अनायासेन भवितुं अर्हसीति भावः ।
 </details>
 </details>
 
@@ -1271,9 +1350,126 @@ Of all Yogins, whoso, full of faith, worships Me with his inner self abiding in 
 ॥6.47॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+योगः स्तूयते "तपस्विभ्य "इति । तत्र योगस्य ज्ञानार्थत्वात् कथं ज्ञानादुत्तमत्वमुक्तमित्यतः तत्स्मृत्यैव व्याचष्टे ॥ तपस इति ॥ अज्ञानिध्यानन इति ॥ सम्यग् ध्यानप्रकाराज्ञस्य ध्यानतो ध्यानप्रकारज्ञानमेवोत्तमम् । ध्यानप्रकारज्ञानसहितं ध्यानं ध्यानप्रकारज्ञानमात्रतोऽधिकमित्यर्थः । ध्यानिष्वपि तारतम्यमाह ॥ तत्रापीति ॥ कीदृशोऽभक्त इत्यत आह ॥ अन्येति ॥ न भक्तिर्येषु तेऽभक्तयः । अन्यान् मदधीनान् जानन्नित्यनन परिवारतया अन्योपासनमुच्यते । मदुपासकेष्वपि विषुद्धधीः निष्कामो वर इत्यर्थः अनेन योगिनामिति श्लोको व्याख्यातो भवति । तथाहि-सर्वेषां योगिनां मध्ये यः श्रद्धाशब्दोदितमद्भक्तिमान् स एव युक्तो मतः । तत्रापि यो मां भजते स एव युक्ततरो मतः । तत्रापि फलकामनां विना यो मां भजते न युक्ततमो मत इति ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 Even of all the Yogis he is considered by Me to be the foremost Yogi, who worships Me with faith, with his mind and heart centred in Me.
+
+V. Sraddha or faith is Bhakti. He who has faith is considered Yukta i.e., a Yogi. He who worships Me with Bhakti is a greater Yogi. And he who without attachment to fruits with perfect resignation and faith worships Me is the foremost of Yogis. Such is the distinction intended by the superlative affix in Yuktatama.
+
+Thus ends the sixth Adhyaya of the Upanishads of the Bhagavad-Gita entitled the Yoga of Self-restraint.
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+यदि ‘ज्ञानतपसा पूता’ इत्येतदनुसारेण ‘तपस्विभ्य’ इत्यत्र तपो ज्ञानं तदा ज्ञानाधिक्यमनेनोक्तं स्यात् । तत्र किं ब्रह्मज्ञानादाधिक्यं विवक्षितं योगज्ञानाद्वेति विकल्प्याद्यं दूषयति– ब्रह्मज्ञानादिति ॥ द्वितीयं प्रत्याह– योगेति ॥ पृथगिति ॥ ‘ज्ञानिभ्योऽपि मतोऽधिकः’ इत्यनेनेत्यर्थः । अत एवेति ॥ तपःशब्दस्य योगज्ञानपरत्वासम्भवप्रदर्शनार्थमेवेत्यर्थः ।
+
+ननु नामीति दीर्घे ममुक्षूणामिति स्यादित्यत आह– मुमुक्षुणामिति ॥ एतेनेति ॥ तत्रापि शेषश्रीब्रह्मेत्याद्युक्तेनेत्यर्थः । सर्वेषामपीति ॥ शेषादिसाधारण्येन ध्यानमात्रवन्तो योगिनः । तत्र ये विष्णुध्यायिनस् ते युक्ततराः । तत्रापि मद्गतेनान्तरात्मना विशिष्टध्यानवन्तस् ते युक्ततमा इत्यर्थः । यस्मादधिकमिति ज्ञापकाद् अधिकशब्दयोगे पञ्चमी इत्यभिप्रेत्य साधनेऽभ्योऽधिकमिति कृते दर्शनाच्चैव भक्तेश्चेति पञ्चम्यनन्वय इत्यत आह– साधनेष्वधिकमिति ॥ तदस्मिन्नधिकमिति ज्ञापकाद् अधिकशब्दयोगे सप्तमी इति भावः ॥ ४६,४७ ॥
+
+॥ इति श्रीमत्तिरुमलाचार्यसुतकृष्णविरचितायां प्रमेयदीपिकाभावप्रकाशे षष्ठोऽध्यायः ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ तत्कथमिति ॥ न हि फलवतः सकाशात् साधनवानधिक इति भावः । ‘पूताः’ इत्यनन्तरम् ‘उक्तत्वेन’ इति शेषः । ननु ज्ञानरूपमेव तपः कुतो न गृह्यत इति चेत्, तत्र प्रष्टव्यम्– किं ज्ञानशब्देन ब्रह्मापरोक्षज्ञानं गृहीत्वा तपस्विभ्यः ब्रह्मपरोक्षज्ञानिभ्यो ध्यानयोगी अधिक इत्यर्थो गृह्यते उत ज्ञानशब्देन योगज्ञानमात्रं गृहीत्वा तपस्विभ्यः योगज्ञान-वद्भ्यो ध्यानयोगी अधिक इत्यर्थो गृह्यते । नाद्य इत्याह– ब्रह्मज्ञानादिति ॥ असम्भवादिति ॥ ध्यानस्य ब्रह्मज्ञानाद् आधिक्यस्यास्भवेन तद्वतः सकाशाद् ध्यानयोगिन आधिक्यं न सम्भव-तीत्यर्थः । न द्वितीय इत्याह– योगेति ॥ । योगज्ञानवतः सकाशाद् ध्यानयोगिन आधिक्यस्य ‘ज्ञानिभ्योऽपि मतोऽधिकः’ इत्यनेनोक्तत्वेन ‘तपस्विभ्योऽधिको योगी’ इत्यस्य पौनरुक्त्य-प्रसङ्गादिति भावः । अत्रोपष्टम्भकमाह– अत एवेति ॥ पौनरुक्त्यप्रसङ्गेन तपःशब्दस्य योग-ज्ञानपरत्वासम्भवप्रदर्शनार्थमेव पश्चादुक्तमपि ‘ज्ञानिभ्यः’ इति पदं ‘तपस्विभ्यः’ इत्यपेक्षया पूर्वं व्याख्यातमित्यर्थः । अन्यथा क्रमोल्लङ्घने निमित्ताभावादिति भावः । मुमुक्षुणामिति ॥ नामि दीर्घाभावश्छान्दस इति भावः ॥
+
+‘कृछ्रादेः’ इति प्रमाणस्यायमर्थः । कृछ्राद्यपेक्षया ध्यानयोगो विशिष्यते । तत्रापि ध्यानयोगेऽपि भगवद्भक्त एव कार्यार्थे शेषादिध्यानं करोति तद्ध्यानतः हरेर्ध्यानं मोक्षेतरफलकामनया क्रियमाणं कोटिगुणं प्रोक्तम् । मुमुक्षुणां मोक्षेतरफलकामनां विहाय केवलं मोक्षेच्छूनां यद् हरेर्ध्यानं तत् पूर्वोक्तकोटिगुणध्यानापेक्षया अधिकं वा अधिकमेवेति । यथोक्तं तात्पर्ये ‘मद्भक्तोऽपि हि कार्यार्थी यो ध्यायेदन्यदेवताः’ इत्यादि ॥
+
+एतेनेति ॥ मद्भक्त एव यः कार्यार्थमन्यदेवताध्यानं करोति स युक्तो ध्यानी मे मत इत्यादौ ग्राह्यम् । सर्वेषामपि योगिनां मध्ये इतरफलकामनया यो मां भजते स मे युक्ततरो मत एतद्व्यानस्यान्यदेवताध्यानात् कोटिगुणत्वात् । तत्रापि मद्भजकेष्वपि इतरकामनां त्यक्त्वा मोक्षेच्छया मद्गतेनान्तरात्मना यो मां भजते स मे युक्ततमो मतः । इतरकामनया क्रियमाण-हरिध्यानापेक्षयैतद्ध्यानस्याधिकत्वादित्यर्थः ।
+
+योगमितीति ॥ तथा च योगापरपर्यायध्यानस्वरूपमज्ञात्वा ध्यायिनः ध्यानं कुर्वतो ध्यानाज् ज्ञानं योगापरपर्यायध्यास्वरूपज्ञानमेव विशिष्यते । ज्ञानमात्राद् योगापरपर्यायध्यानस्वरूपज्ञान-मात्राज् ज्ञात्वा ध्यानं योगापरपर्यायध्यानस्वरूपं ज्ञात्वा तत्पूर्वकं क्रियमाणं ध्यानं विशिष्यत इत्यर्थो द्रष्टव्यः । ‘साधनेभ्योऽधिकम्’ इत्यर्थस्य प्रकृतानुपयोगात् तदनूद्य व्याचष्टे– साधनाधिकमिति
+
+॥ ४६–४७ ॥
+
+इति यदुवरगीताभाष्यटीकासु युक्ताऽऽशयमतिललिताभिर्गीर्भिरावेदयित्री ।
+
+सुललितविवृतिर्या वृष्णिराट्छात्रचीर्णा समगमदयमध्यायोऽन्तमस्यां तु षष्ठः ॥
+
+॥ इति श्रीमद्यदुपत्याचार्यपूज्यपादाराधकेन श्रीनिवासेन विरचितायां श्रीमद्भगवद्गीताभाष्यटीकाविवृतौ ***भावदीपिका***ख्यायां षष्ठोऽध्यायः ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ ‘तपस्विभ्यः’ इत्यत्र तपःशब्देन ज्ञानस्यापि ग्रहणे दोष इति चेत्, किं योगस्य ब्र्रह्मज्ञानाद् आधिक्यं वक्तव्यम्, योगज्ञानाद्वेति विकल्प्य आद्ये दोषमाह– ब्रह्मेति ॥ ‘न किञ्चिदन्तराधाय निर्वाणायापरोक्षदृक्’ इत्यादिशास्त्राद् ब्रह्मज्ञानाधिक्यस्य योगादौ क्वाप्यसम्भवादित्यर्थः । द्वितीय आह– योगेति ॥ ‘ज्ञानिभ्योऽपि मतोऽधिकः’ इत्यनेन योगज्ञानाद् आधिक्यस्य योगे पृथगुक्तत्वेनात्रावक्तव्यत्वात्, तपःशब्देन कृच्छ्राद्येव ग्राह्यमिति भाव इत्यर्थः । अत एवेति । तपस्विशब्दगततपःशब्दस्य योगज्ञानपरत्वासम्भवादेव, ‘तपस्विभ्यः’ इति पद-व्याख्यानात् पूर्वं ‘ज्ञानिभ्यः’ इति पदं ‘योगज्ञानिभ्यः’ इति व्याख्यातम् । अन्यथा पाठक्रमात् तदेवादौ व्याख्येयं स्यादिति भावः ।
+
+‘तपस्विभ्यः कर्मिभ्यश्चाधिको योगी’ इत्यस्य तात्पर्यवर्णनपरे ‘कृच्छ्रादेः’ इत्यर्धे तपःशब्देन कृच्छ्रादि, कर्मशब्देन यज्ञादि, योगशब्देन ध्यानयोगश्च ग्राह्य इति भावेनाह– उक्तार्थमिति । ‘छन्दस्युभयथा’ इति ‘मुमुक्षुणाम्’ इति पुराणे नामि दीर्घत्वं नाश्रितमिति भावेनाह– मुमुक्षुणामिति ।
+
+एतेन ‘तत्रापि शेषश्रीब्रह्मशिवादि’ इति पुराणोदाहरणेन । सर्वेषामिति । श्रीब्रह्म-शेषादिसाधारण्येन ध्यानमात्रवन्तो ये युक्तशब्दिता योगिनस्तेषां सर्वेषां मध्य इत्यर्थः । ‘माम्’ इत्यनन्तरं भावप्रदीपिकारीत्या ‘विषयार्थी’ इति, प्राचीनटीकारीत्या ‘अणिमादिफलकत्वे-नाप्यन्तरात्मना’ इति वा संयोज्यम् । तेन युक्ततमादप्यवरत्वं सिद्ध्यति । तत्रापि युक्ततरवर्ग-मध्येऽपि इत्येतदिति । इत्यत्र विद्यमानं ज्ञानिशब्दप्रकृतिभूतं ज्ञानप्रातिपदिकमित्यर्थः । योगमिति शेष इति । अनेन ‘योगं सम्यग्योगप्रकारमज्ञात्वा ध्यानवतः पुरुषस्य ध्यानाज् ज्ञानं सम्यग्योग-प्रकारकं ज्ञानं विशिष्यते । ज्ञानमात्रं तु विशिष्यते । दर्शनं तु ध्यानादपि विशिष्यते’ इति भाष्यं योजितं भवति ।
+
+भाष्ये ‘भज सेवायाम्’ इति धातोः सेवारूपभक्तेः ‘भजते’ इत्यनेनैव लाभ इति ‘भक्तेश्च’ इत्युक्तम् । ‘यस्मादधिकम्’ इत्यधिकशब्दयोगे पञ्चमीवत्, अत्रापि ‘साधनेभ्योऽधिकम्’ इति विग्रहाश्रयणे ‘दर्शनाच्चैव भक्तेश्च’ इति पञ्चम्यनन्वय इत्यतो व्याचष्टे– साधनेष्वधिकमिति ॥ ‘तदस्मिन्नधिकम्’ इति दर्शनादधिकशब्दयोगे सप्तमी चास्ति । सा च ‘सप्तमी’ योगविभागात् समस्यत इति भावः ॥
+
+योगिनामप्यस्ति तारतम्यमित्युच्यते– योगिनामिति । सर्वेषामपि योगिनां मध्ये यः श्रद्धाशब्दितमद्भक्तिमान् स एव युक्तो मतः । तत्रापि यो मां भजते स युक्ततरो मतः, तत्रापि मद्गतेनान्तरात्मना फलकामनां विना यो मां भजते स युक्ततमो ऽतिशयेनोत्तमो मे मम मतः ‘मतिबुद्धिपूजार्थेभ्यश्च’ इति षष्ठी ॥ ४७ ॥
+
+स्वतन्त्रः कर्ताऽयं मुररिपुरहं कर्मसु परं
+
+प्रतिच्छायारूपः किमपि च करोमि स्वविहितम् ।
+
+इति प्राज्ञैर्ज्ञात्वा सकलसुकृतानि प्रतिदिनं
+
+हरावेव न्यस्यन् प्रथित इह तु जड (न) इति सः ॥
+
+मादृशस्स्वलनं नैव दोषः श्रीभाष्यटीकयोः ।
+
+किन्तु तत्सेवनोद्युक्ता शोध्या मद्गीर्दयालुभिः ॥
+
+आर्यस्वान्ताम्भोजहंसायमानौ संसाराम्भोराशिनावौ समानौ ।
+
+भूयास्तां तौ भूतये भूरिमानौ वेदव्यासानन्दतीर्थाभिधानौ ॥
+
+श्रीमद्गीताभाष्यटीकाश्रीषष्ठाध्यायसेवया ।
+
+गुणिनः परितुष्यन्तु गुणग्रहणभूषणाः ॥
+
+॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमत्सूरीन्द्रतीर्थपूज्यपादशिष्यसुमतीन्द्रयतिविरचितायां भावरत्नकोशसमाख्यायां प्रमेयदीपिकाव्याख्यायां षष्ठोऽध्यायः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ अत एवेति ॥ ‘तपस्विपदेन ज्ञानग्रहः’ इति ज्ञापनार्थत्वादेव ‘ज्ञानिभ्यः’ इतिपदं पूर्वं व्याख्यातम् । अन्यथा पाठक्रमात् तपस्विपदमेव प्राग् व्याख्येयमिति भावः ॥ योगमिति शेष इति ॥ एतेन ज्ञानमेवेति ज्ञात्वेति च योगज्ञानविषयमेवेति दर्शितम् । कर्मधारयपक्षे अधिकसाधनमिति स्यादित्यत आह– साधनेष्वधिकमिति ॥ ४६,४७ ॥
+
+॥ इति श्रीमद्गीताभाष्यटीकाभावदीपे श्रीराघवेन्द्रयतिकृते षष्ठोऽध्यायः ॥
+
+वाक्यार्थप्रदीपः (पां.टि.)– ॥ मुमुक्षुणामिति ॥ ‘छन्दस्युभयथा’ इत्यतो नामि दीर्घत्वाभावो मूले युक्त इति भावः ॥
+
+॥ इति श्रीमत्पदवाक्यप्रमाणविदामग्रेसरणां श्रीमत्सकलविद्वच्चक्रचूडामणीनां श्रीमद्विद्याधीशतीर्थपूज्यचरणानां निजशिष्यकेशवेन विरचिते
+
+व्याकरणस्पृष्टप्रमेयदीपिकावाक्यार्थप्रदीपे षष्ठोऽध्यायः ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ अत एवेति ॥ तपश्शब्दस्य योगज्ञानपरत्वप्रदर्शनार्थत्वादेवेत्यर्थः
+
+॥ ४७ ॥
+
+॥ इति श्रीमद्भगवद्गीताभाष्यटीकाभावबोधे षष्ठेऽध्यायः ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+यत एवं योगज्ञानेच्छुरप्यन्ततः परमाप्नोति, अतः सर्व-साधनोत्तमत्वादवश्यानुष्ठेयो योग इति भावेनोत्तरं श्लोकं व्याचक्षाणस् तद्विषयज्ञानादेव ध्यान-योगोऽधिकः, न परमात्मज्ञानादपीत्याह – ज्ञानिभ्य इति । ज्ञानानुसन्धानस्यैव मुख्यत-पस्त्वाद्योगस्य च तदुत्तमत्वनियमासम्भवात् । अत्र कृच्छ्रादिचरणं तप इति भावेनाह– तपस्विभ्य इति ॥
+
+ध्यानस्य कृच्छ्राद्युत्तमत्वमुत्तरश्लोकव्याख्याने गारुडपुराण इत्याह– उक्तं चेति । एतदुक्तं भवति । सर्वेषां योगिनां मध्ये यः श्रद्धावान् योगेन हरिं भजते अणिमादिफलगतेनाप्यन्त-रात्मना स युक्ततरः । रमाविरिञ्चादिसर्वयोगिभ्यो हरिगतेनैवान्तरात्मना चेद् युक्ततम इति । ननु ध्यानयोगः परमात्मज्ञानादप्युत्तमः किं न स्यादित्यत आह– अज्ञात्वेति । तदेवं ज्ञान-ध्यानयोः परस्परोत्तमत्वात्, ध्यानयोगः स्वविषयज्ञानादेवाधिको न भगवज्ज्ञानात् परोक्षादपि । किं पुनरपरोक्षज्ञानाद् भक्तितश्चेत्यर्थः । ‘यो मां भजते स युक्ततमः’ इति भक्तिर्हि सर्वसाधनाधिकत्वेनोच्यते ॥ ४६, ४७ ॥
+
+॥ इति श्रीमदानन्दतीर्थभगवत्पादाचार्यविरचितश्रीगीताभाष्यटीकायां
+
+श्रीनरहरितीर्थभट्टारककृतौ ***भावप्रकाशिका***यां षष्ठोऽध्यायः ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+ज्ञानस्य योगसाध्यत्वात् कथं ततोऽधमत्वम् ? इत्यत आह– ज्ञानिभ्य इति । ननु ज्ञानस्यापि तपोरूपत्वात् कथं तपोधिकत्वं योगस्यैव ? इत्यत आह– तपस्विभ्य इति । उक्तार्थस्थापनपूर्वकमुत्तरश्लोकव्याख्यानाय पुराणवचनमुदाहरति– उक्तं चेति । अनेनायमर्थः सिद्ध्यति ‘सर्वेषां योगिनां मध्ये यो मां विषयार्थी भजते स युक्ततरः । यस्तु मद्गतेनान्तरात्मना भजते स युक्ततमः’ इति । ननु ज्ञानशब्देन भगवज्ज्ञानमेव किं न स्यात् ? कुतो योगज्ञानम् ? इत्यत आह– अज्ञात्वेति ॥ ४६–४७ ॥
+
+॥ इति श्रीमदानन्दतीर्थभगवत्पादाचार्यविरचितश्रीगीताभाष्यटीकायां श्रीपद्मनाभतीर्थभट्टारकविरचितयां श्रीमद्भगवद्गीताभाष्यभावप्रदीपिकायां षष्ठोध्यायः ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+पञ्चम्यर्थे षष्ठी। प्रागुक्तेभ्यः सर्वेभ्यो योगिभ्यः मयि = भगवति सदनन्तगुणालये व्युत्थाने तैलधारावदविच्छिन्नवृत्तिप्रवाहोऽन्तरात्मा = मनो यस्य तादृशः सन् मां भजते मय्येव तैलधारावदविच्छिन्नस्नेहसन्ततिं कुरुते स मे युक्ततमो मतः श्रद्धावान् गुरुवेदान्तवाक्ये विश्वासयुक्तः भगवान्नारायणः सर्वान्तर्यामी परमानन्दमूर्तिमम स्वामी प्राणादिसहस्रेभ्योऽपीष्टतम इति धी रागिणां विषयेष्विव स्वाभाविक्यनपायिनी यस्य व्युत्थानकालेऽस्य सम्प्रज्ञातसमाधौ स्वरूपज्ञानेनैव मामनुभवन्ति समाहितचितेभ्य उक्तविधमद्भक्तिशून्येभ्यः श्रेष्ठो मे मम सर्वज्ञस्य मतः निश्चयः। अतः मद्भक्तस्यैव सर्वापेक्षया श्रेष्ठत्वात् त्वमपि मद्भक्तो भवेति² भावः। कर्माधिकारमर्यादां साङ्गं योगं धियं स्वतः। स्वभक्तं योगिषु श्रेष्ठं षष्ठेऽवदद्रमापतिः॥
 </details>
 </details>
 
@@ -1318,28 +1514,14 @@ Even of all the Yogis he is considered by Me to be the foremost Yogi, who worshi
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥6.47॥ योगिनामपि सर्वेषां मध्ये मत्पुष्टिभक्तिपरायणः श्रेष्ठः।
-यन्निरुद्धं मय्येव चित्तं फलादौ च समं योगेऽपेक्षितं युक्तं
-तथाभूतेनान्तरात्मा श्रद्धावान्
-श्रीमदाचार्यवर्योपदेशवाक्येष्वास्तिक्यबुद्धिमान् सन् मां वासुदेवं भजते
-सेवते यः स मे युक्ततमो मतः। अतो योगफलितशरणभक्तिमान् भवेति गूढाभिसन्धिः।
-अतएवोक्तमाचार्यरत्नैः साङ्ख्ययोगौ निरूप्यादौ मोहमुत्सार्य फाल्गुने।
-भक्तिपीयूषपातारं कृतवानिति संग्रहः। उक्तमध्यायषट्केऽपि स्वधर्मकरणं मतम्।
-विवेकेन च धैर्येण साङ्ख्ये योगे च भक्तितः। सूत्रवदिदमुक्तम्।
+॥6.47॥ योगिनामपि सर्वेषां मध्ये मत्पुष्टिभक्तिपरायणः श्रेष्ठः। यन्निरुद्धं मय्येव चित्तं फलादौ च समं योगेऽपेक्षितं युक्तं तथाभूतेनान्तरात्मा श्रद्धावान् श्रीमदाचार्यवर्योपदेशवाक्येष्वास्तिक्यबुद्धिमान् सन् मां वासुदेवं भजते सेवते यः स मे युक्ततमो मतः। अतो योगफलितशरणभक्तिमान् भवेति गूढाभिसन्धिः। अतएवोक्तमाचार्यरत्नैः साङ्ख्ययोगौ निरूप्यादौ मोहमुत्सार्य फाल्गुने। भक्तिपीयूषपातारं कृतवानिति संग्रहः। उक्तमध्यायषट्केऽपि स्वधर्मकरणं मतम्। विवेकेन च धैर्येण साङ्ख्ये योगे च भक्तितः। सूत्रवदिदमुक्तम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥6.47॥ योगिनोऽपि बहुविधा इति तन्मध्ये दास्यधर्मेण भजनवानुत्तम इत्याह
-योगिनामपीति। सर्वेषामपि योगिनां मध्ये योगिनस्त्रिविधाः योगाभ्यासेन
-भगवद्ध्याननिष्ठाः भक्तियोगेन साधनसेवनपराः रसात्मकस्वसंयोगभावनिष्ठाः
-तन्मध्ये मद्गतेन अन्तरात्मना भावात्मकस्वरूपेण मम
-स्वशक्तिसंयोगेच्छारूपयोगेन मदर्थं श्रद्धावान् प्रेमयुक्तो यो मां भजते स
-मे मम युक्ततमः अत्यन्तं युक्तः प्रियो मतोऽभिमत इत्यर्थः। अतस्तथाभावेन
-त्वं योगी भवेति भावः।  
+॥6.47॥ योगिनोऽपि बहुविधा इति तन्मध्ये दास्यधर्मेण भजनवानुत्तम इत्याह योगिनामपीति। सर्वेषामपि योगिनां मध्ये योगिनस्त्रिविधाः योगाभ्यासेन भगवद्ध्याननिष्ठाः भक्तियोगेन साधनसेवनपराः रसात्मकस्वसंयोगभावनिष्ठाः तन्मध्ये मद्गतेन अन्तरात्मना भावात्मकस्वरूपेण मम स्वशक्तिसंयोगेच्छारूपयोगेन मदर्थं श्रद्धावान् प्रेमयुक्तो यो मां भजते स मे मम युक्ततमः अत्यन्तं युक्तः प्रियो मतोऽभिमत इत्यर्थः। अतस्तथाभावेन त्वं योगी भवेति भावः।  
   
-दास्यात्मकस्वयोगेन भक्तिमार्गभ्रमं हि यः। नाशयामास पार्थस्य स मे कृष्णः
-प्रसीदतु**॥1॥**
+दास्यात्मकस्वयोगेन भक्तिमार्गभ्रमं हि यः। नाशयामास पार्थस्य स मे कृष्णः प्रसीदतु**॥1॥**
 </details>
 </details>
 
@@ -1349,10 +1531,108 @@ Even of all the Yogis he is considered by Me to be the foremost Yogi, who worshi
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥6.47॥ योगिनामपि यमनियमादिपराणां मध्ये मद्भक्तः श्रेष्ठ इत्याह
-**योगिनामिति।** मद्गतेन मय्यासक्तेनान्तरात्मना मनसा यो मां परमेश्वरं
-वासुदेवं श्रद्धायुक्तः सन्भजते स योगयुक्तेषु श्रेष्ठो मम संमतः। अतो
-मद्भक्तो भवेति भावः।
+॥6.47॥ योगिनामपि यमनियमादिपराणां मध्ये मद्भक्तः श्रेष्ठ इत्याह **योगिनामिति।** मद्गतेन मय्यासक्तेनान्तरात्मना मनसा यो मां परमेश्वरं वासुदेवं श्रद्धायुक्तः सन्भजते स योगयुक्तेषु श्रेष्ठो मम संमतः। अतो मद्भक्तो भवेति भावः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/06_Atma-saMyama-yogaH_a/47_yoginAmapi_sarveS.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तर्हि योगिनः सकाशान् नास्त्य् अधिकः को ऽपीत्य् अवसीयते । तत्र मैवं वाच्यम् इत्य् आह योगिनाम् अपि । पञ्चम्य्-अर्थे षष्ठी निर्धारण-योगात् । तपस्विभ्यो ज्ञानिभ्यो ऽप्य् अधिक इति पञ्चम्य्-अर्थ-क्रमाच् च योगिभ्यः सकाशाद् अपीत्य् अर्थः । न केवलं योगिभ्य एक-विधेभ्यः सकाशात् । अपि तु योगिभ्यः सर्वेभ्यो नाना-विधेभ्यो योगारूढेभ्यः सम्प्रज्ञात-समाध्य्-असम्प्रज्ञात-समाधिमद्भ्यो ऽपीति । यद् वा योगा उपायाः कर्म-ज्ञान-तपो-योग-भक्त्य्-आदयस् तद्वतां मध्ये यो मां भजेत । मद्-भक्तो भवति स युक्ततम उपायवत्तमः । कर्मी तपस्वी ज्ञानी च योगी मतः । अष्टाङ्ग-योगी योगितरः । श्रवण-कीर्तनादि-भक्तिमांस् तु योगितम इत्य् अर्थः । यद् उक्तं श्री-भागवते-
+
+मुक्तानाम् अपि सिद्धानां नारायण-परायणः ।  
+सुदुर्लभः प्रशान्तात्मा कोटिष्व् अपि महामुने ॥ इति ।
+
+अग्रिमाध्याय-षट्कं यद् भक्ति-योग-निरूपकम् ।  
+तस्य सूत्रमयं श्लोका भक्त-कण्ठ-विभूषणम् ॥  
+प्रथमेन कथा-सूत्रं गीता-शास्त्र-शिरोमणिः ।  
+द्वितीयेन तृतीयेन तूर्येणाकाम-कर्म च ॥  
+ज्ञानं च पञ्चमेनोक्तं योगः षष्ठेन कीर्तितः ।  
+प्राधान्येन तद् अप्य् एतं षट्कं कर्म-निरूपकम् ॥  
+इति सारार्थ-दर्शिन्यां हर्षिण्यां भक्त-चेतसाम् ।  
+गीतासु षष्ठो ऽध्यायो ऽयं सङ्गतः सङ्गतः सताम् ॥  
+॥६॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+तद् इत्थम् आद्येन षट्केन सनिष्ठस्य साधनानि ज्ञान-गर्भानि निष्काम-कर्माणि योग-शिरस्कान्य् अभिधाय मध्येन परिनिष्ठितादेर् भगवच्-छरणादीनि साधनान्य् अभिधास्यन् तस्मात् तस्य श्रैष्ठ्यावेदकं तत्-सूत्रम् अभिधत्ते योगिनाम् इति । पञ्चम्य्-अर्थे षष्ठीयं तपस्विभ्य इति पूर्वोपक्रमात् । न च निर्धारणे षष्ठीयम् अस्तु वक्ष्यमाणस्य योगिनस् तपस्व्य्-आदि-विलक्षण-क्रियत्वेन तेष्व् अनन्तर्-भावात् । यद्यपि तपस्व्य्-आदीनां मिथो न्यूनाधिकताभावो ऽस्ति । तथाप्य् अवरत्वं तस्मात् समानम् । स्वर्ण-गिरेर् इव तद् अन्येषाम् उच्चावचानां गिरीणाम् इति । यः श्रद्धावान् मद्-भक्ति-निरूपकेषु श्रुत्य्-आदि-वाक्येषु दृढ-विश्वासः सन् मां नीलोत्पल-श्यामलम् आजानु-पीवर-बाहुं सवितृ-कर-विकसितारविन्देक्षणं विद्युद्-उज्ज्वल-वाससं किरीट-कुण्डल-कटक-केयूर-हार-कौस्तुभ-नूपुरैः वनमालया च विभ्राजमानं स्व-प्रभया दिशो वितमिस्राः कुर्वाणं नित्य-सिद्ध-नृसिंह-रघु-वर्यादि-रूपं सर्वेश्वरं स्वयं भगवन्तं मनुष्य-सन्निवेशि-विभु-विज्ञानन्द-मयं यशोदा-स्तनन्धयं कृष्णादि-शब्दैर् अभिधीयमानं सार्वज्ञ-सर्वैश्वर्य-सत्य-सङ्कल्पाश्रित-वात्सल्यादिभिः सौन्दर्य-माधुर्य-लावण्यादिभिश् च गुण-रत्नैः पूर्णं भजते श्रवणादिभिः सेवते । मद्-गतेन मद्-एकासक्तेनान्तरात्मना मनसा विशिष्टस् तिल-मात्रम् अपि मद्-वियोगासहः सन्न् इत्य् अर्थः । मद्-भक्तः सर्वेभ्यस् तपस्व्य्-आदिभ्यो योगिभ्यो मद्-एक-भक्तो युक्ततम इत्य् अर्थः ।
+
+अत्र व्याचष्टे - ननु योगिनः सकाशान् न को ऽप्य् अधिको ऽस्तीति चेत् तत्राह योगिनाम् इति । योगारोह-तारतम्यात् कर्म-योगिनो बहवस् तेभ्यः सर्वेभ्यो ऽपीति ध्यानारूढो युक्तः समाध्य्-आरूढो युक्ततरः श्रवणादि-भक्तिमांस् तु युक्ततम इति । भक्ति-शब्दः सेवाभिधायी ।  
+भज इत्य् एष वै धातुः सेवायां परिकीर्तितः ।  
+तस्मात् सेवा बुधैः प्रोक्ता भक्ति-शब्देन भूयसी ॥ इति स्मृतेः ।
+
+एतां भक्तिं श्रुतिर् आह श्रद्धा-भक्ति-ध्यान-योगाद् अवेहि इति ।
+
+यस्य देवे परा भक्तिर् यथा देवे तथा गुरौ ।  
+तस्यैते कथिता ह्य् अर्थाः प्रकाशन्ते महात्मनः ॥ [श्वेतु ६।२३] इति ।
+
+भक्तिर् अस्य भजनं तद्-इहामुत्रोपाधि-नैरास्येनामुष्मिन् मनः-कल्पनम् एतद् एव नैष्कर्म्यम् [ग्तु १।१४] इति ।
+
+आत्मानम् एव लोकम् उपासीत [बउ १।४।८] इति ।
+
+आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यो मैत्रेयि [बउ २।४।५, ४।५।६] इति चैवम् आद्याः ।
+
+सा च भक्तिर् भगवत्-स्वरूप-शक्ति-वृत्ति-भूता बोध्या-
+
+विज्ञान-घनानन्द-घना सच्-चिद्-आनन्दैक-रसे भक्ति-योगे तिष्ठति [ग्तु २।७९] इति श्रुतेः ।
+
+तस्याः श्रवणादि-क्रिया-रूपत्वं तु चित्-सुख-मूर्तेः सर्वेश्वरस्य कुन्तलादि-प्रतीकत्ववत् प्रत्येतव्यम् । श्रवणादि-रूपाया भक्तेश् चिद्-आनन्दत्वं त्व् अनुवृत्त्यानुभाव्यं सितानुसेवया पित्त-विनाशे तन्-माधुर्यम् इवेति ॥४७॥
+
+गीता-कथा-सूत्रम् अवोचद् आद्ये कर्म द्वितीयादिषु काम-शून्यम् । तत् पञ्चमे वेदन-गर्भम् आख्यन् षष्ठे तु योगोज्ज्वलितं मुकुन्दः ॥
+
+इति श्रीमद्-भगवद्-गीतोपनिषद्-भाष्ये षष्ठो ऽध्यायः ॥६॥
+
+षष्ठो ऽध्यायः - ध्यान-योगः
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/06_Atma-saMyama-yogaH_a/47_yoginAmapi_sarveS.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तपस्व्यादिभ्यो योगिनः श्रैष्ठ्यमुक्त्वेदानीं सर्वयोग्युकृष्टं योगिनं वदन्नध्यायमुपसंहरति-योगिनामिवित। तपस्विकर्म्यादिभ्यो योगी श्रेष्ठः, योगिनामपि आत्मसमाधिपराणां हिरण्यगर्भरुद्रेन्द्रादित्याद्याराधनलक्षणयोगवतां च सर्वेषामपि मध्ये जन्मान्तरसहस्रार्जितपुण्यसंचयलब्धसदाचार्योपदेशजनितसर्वज्ञसर्वशक्तिसर्वकारणसर्वकर्मफलप्रदात्रीश्वरपरमात्मपुरुषोत्तमादिशब्दाभिधेयमदितरदेवफलसाधनादिष्वतिफल्गुबुद्धिपूर्वक़ानन्यत्वभावनया मयि परमानन्दघने भगवति वासुदेवे निरतिशयप्रीतिवशाद्रुतेन निविष्टेनान्तरात्मना चित्तेन श्रद्धावान् गुरुशास्त्रोक्तः सर्वाभीष्टप्रदोऽयमेवेति सर्वात्मना मया भजनीय इति विश्वासवान् यो मामीश्वरेश्वरं ज्ञानबलशक्त्यादिवात्सल्यकारुण्यदयाद्यनन्तकल्याणगुणाब्धि सर्वशरण्यं प्रणतार्तिहरं स्वभक्तकामपूर्त्यर्थमेव यदुकुलेऽवतीर्णं वसुदेवसूनुं भजते अर्चनवन्दनध्यानादिना सततं सेवते स मे युक्ततमः सर्वेभ्यो युक्तेभ्यः समाहितचित्तेभ्यो युक्ततमोऽत्यर्थं समाहितचित्तः श्रेष्ठतमः मे मम परमेश्वरस्य सर्वज्ञस्य मतः निश्चितः अतस्त्वमपि मदनन्यभक्तो भवेति भावः । तदेवं भगवत्प्राप्त्यन्तरङ्गोपायभगवदनन्यभक्तिस्वरूपयुक्ततमत्वलाभाय त्वंपदार्थभूतप्रकृतिवियुक्तात्मस्वरूपज्ञानं तदङ्गभूतनिष्कामकर्मप्रकारभेदवैराग्येन्द्रियमनोनिग्रहपूर्वकध्यानयोगाभ्यासोपदेशेनाध्यायषट्कं समापितम् ।  
+कर्मोपशमवैराग्यपूर्वकं योगमुक्तवान् ॥ अध्याये भगवानस्मिन्परमागतिसाधनम् ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(योगिनाम् अपि सर्वेषां मद्गतेनान्तरात्मना । श्रद्धावान् भजते यो मां स मे युक्ततमो मतः ॥ )
+
+योगिनाम् इति । आदित्यं रुद्रम् अन्यां वा देवतां ये युञ्जते
+
+तेषां योगिनाम् अपि सर्वेषां मद्गतेनानन्तरात्मना मां गतेन मदासक्तचेतसा श्रद्धावान् आस्तिक्यबुद्धिर् भजते यो मां स मे युक्ततमो मत इति ॥ ४८ ॥ १०
+
+(इति श्री)भगवद्भास्करकृते गीताभाष्ये षष्ठो ऽध्यायः ॥ ६ ॥
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+सर्वेषां योगिनामपि आदित्यचतुर्मुखादीतरदेवताध्यानपराणां सकलअन्तःकरणेन मां तदीयहृदये विराजमानं प्राणलिङ्गं श्रद्धावान् तदेकप्रवणो भक्तिमान् यः भजते सेवते स एव युक्ततमः सर्वयोगिष्वकृष्णः शिवतादात्म्यभावनयोपदिशति । तथा च योगोऽत्र प्राधान्यतया निर्दिष्टः । योगो नाम सामरस्यम् । पूर्णभिन्नयोः वस्तुनोः सामरस्यं न संभवति । पुर्णाभिन्नयोस्तु सामरस्यप्रतिपादनावश्यकतैव नोदेति ।  
+वस्तुतोऽभिन्नयोरेकरूपयोः योग एव त घटते । अतो जीवपरमयोः वस्तुतः चिद्रुपेणैवकजातीययोः प्रकृतिसंपर्केण सहजतया
+
+भिन्नयोर्योगोऽत्र भगवता उपदिश्यते । तिलतण्डुलवत्पूर्णभिन्नौ चेत् जीवपरएकरूपयो-र्भिन्नप्रस्थाने निमग्नयोस्तु ज्ञानक्रियासमन्वयात्मिकया भक्त्या योगः सहजतया संघटते । एवं च योगः एकजातीययोरेव तत्रापि भिन्नशक्तिकयोः संभवति न तु भिनाजातीययोः । जीवपरमात्मानौ चिज्जातीयावपि शक्तिवैशिष्ट्येन भिन्नौ वर्तेते । अत एव तयोः बद्धावस्थायां शक्तिभेदात् सहजतया भेदः बुद्धावस्थायां चिदैक्यरूपोऽभेदश्च संभवतः । जीवः माययापहृतैश्वर्यः स्वीयशक्तेस्सङ्कोचेन क्षीणशक्तिकः अल्पः परिमितश्च वर्तते । परमात्मा तु पूर्णशक्तिकोऽपरिमितोऽखण्डश्च वर्तते । तन्निष्ठा इच्छाशक्तिः विशाला सर्वव्यापिका अपरिच्छिन्ना अनन्ता च वर्तते । जीवनिष्ठा तु सा शक्तिः स्वार्थमात्रपरा परिमिता च वर्तते । तथैव परमात्मनिष्ठा ज्ञानशक्तिरप्रतिहता निर्गला विश्वव्यापिका च विराजते । जीवनिष्ठा पुंसा शक्तिरत्यल्पा मितव्याप्तिका दुरभिमानपूर्विका च वर्तते । तथैव परमात्मनिष्ठा क्रियाशक्तिः वीर्यवत्तरा अप्रतिस्पर्धिनी अनवधिका अद्भुता अखण्डा च विराजते । जीवनिष्ठा तु सा शक्तिः स्वार्थसाधिका परिमिता देशकालाद्यवधिका च वर्तते । एवं चिद्रूपेणैकजातीययोरपि जीवपरमयोः शक्तिसङ्कोचविकासाभ्यं स्वाभाविकभेतो विलसति । अतस्तौ न संपूर्णमभिन्नौ । परंतु द्वावपि शक्तिविशिष्टावेव । एकस्य शक्तिरपरिमिता अपरस्य तु परिमिता । परमात्मा चिच्छक्तिविशिष्ठश्चेत् जीवात्मा चित्तशक्तिविशिष्टो वर्तते इति प्रागेवोक्तम् । एवं च चित्तशक्तिविशिष्टस्य जीवस्य चिच्छक्तिविशिष्टेन शिवेन सह अद्वैतं सामरस्यमत्र कृष्णपरमात्मनोपदिश्यते । एतादृशमद्वैतं अवश्यं संपादनीयमेव । मूलतः अभिन्नयोः शक्तिवैशिष्ट्येन भिन्नयोः तस्या एव शक्तेर्विकासेन अद्वैतं संघटते । एतादृशो योगः अभ्यासेन निरन्तरसाधनेन च अधिगन्तव्य इति भगवानुपदिशति ।
+
+नदीसमुद्रवत् मूलतोऽभिन्नावपि जीवेशौ सहजतया भिन्नावेव वर्तेते ।  
+तयोर्विवेचनमालोचनमारचनं च प्रत्येकं विभिन्नमेव वर्तते । जीवस्य
+
+विवेचनं स्वार्थमूलं परमात्मनस्तु लोककल्याणायत्तं सर्वव्यापकं श्रूयते । तथैव जीवस्यालोचनं स्वस्य स्वसंबन्धिनां च हितावहम् परमात्मनस्तु लोकहितासक्तमिति विश्रुतमेव । तथैव जीवस्य आरचनं तु स्वकुक्षिपूरकं स्वार्थैकप्रवणम् प्रमात्मनस्तु सार्वजनिकं अव्याजयादृच्छिकः । तथा च प्रकृत्या भिन्नयोः चिदात्मकयोस्तयोः परस्परज्ञानेन तत्प्रयुक्तक्रियया च सामरस्यं उदेति । तथा तयोर्योगे न कोऽपि विरोधः स्फुरति । नदी समुद्रादेवोत्पन्ना तथापि नद्याः नदीत्वेनैव व्यवहारः न समुद्रत्वेन । यदा नदी समुद्रं गच्छति तदा तस्या नामरूपविलयनात् समुद्र इत्येव व्यवहारः संभवति । एवं च जीवः परमात्मचेतनांशोऽपि चित्तशक्त्याख्यस्य मलस्य नित्यसंपर्केण प्राकृतिकतया भिन्न आस्ते । यदि सत्त्वरजस्तमोमयं मनः शिवचिन्तननैरन्तर्येण सत्यज्ञानानन्दरूपेण परिणमेत तदा जीवः परमात्मना सह युज्यैतैव । एवं च योगः मनः-परिणामद्वारा संपादनीय इति कृष्णस्य आशयः । यदा मानवी प्रकृतिः दैवीप्रकृतिकतया परिणमते तदानीमेव जीवपरमयोर्योगः संघटनीयः । एवं च शक्तिविशिष्ट्वाद्वैतप्रतिपादको योगः कृष्णपरमात्मनोपदिष्टः चिद्रूपेणाभिन्नयोः शक्तिवैशिष्ट्येन भिन्नयोः जीवपरमात्मनोः सम्यगन्वेति । एवं च तादृशयोग एव सर्वदुःख निवारणोपायः । एवं युक्तो जीवः यद्यदाचरति तत्तत्सर्वमपि लोककल्याणसाधकमेव भासते । साधुस्वभावः पुरुषस्तु लोके शिवप्रियो ह्येकदिनं वसेन्नु इत्यनुभविनामाअध्यात्मभावनामयः सामरस्योत्पादकोऽत्र जीवनाधारमिति गीतायामनेवर्तते । एवं च जीवं साक्षात्परब्रह्मेति भावयितुं न युज्यत इति सर्वविदितमेव । अनीशया शोचति मुह्यमानः इति श्वेताश्वतरश्रुतिः जीवस्य अशक्तताप्रयुक्तौ शोकमोहौ निर्दिशति । एवं भयग्रस्तं शोकमोहपीडितं मलावृतं जीवं साक्षात् ब्रह्मैवेति संसारदशायां बद्धावस्थायां न कोऽपि
+
+वदेत् । एवं भिन्नस्यैव जीवस्य प्रत्येकभावनां दूरिकर्तुं तन्मूलभूते शिवे सामरस्यमयं योगमुत्पादयितुं च श्रीक्षृणभगवान् योगशास्त्रप्रवर्तेत । सहजतया भिन्नयोरेव द्वयोर्योगः संभवेत् । एवं जीवपरमात्मनोः संसारदशायां भेदः स्वाभाविकतया वर्तते । तदानीं यः चिदैक्यरूपोऽभेदः अतीव सूक्ष्मोऽव्यक्तश्चासीत् स एव चिच्छक्तिपरिणामभूतायाः भक्त्याः प्रभावेण बुद्धावस्थायां व्यक्ततया बहिरन्तश्च विकसति । शक्त्या संसारे प्रवृत्तिमुपगतो जीवः भक्त्या निवृत्तिं संप्राप्य सर्वतोमुखेन आत्मकल्याणाख्येन शक्तिविकासेन परमशिवो भूत्वा लोककल्याणं साधयति । अतः सर्वेऽपि जीवाः मनस्संपर्केण भिन्ना अपि स्वेष्ववस्थितस्यैकविधस्य परमात्मनः परिचयेन परमां शांतिं लब्ध्वा परस्परं प्रेमभावनया वर्तेरन्निति भगवान् निरीक्षते । एवं सहजतया भिन्नयोः योगप्रतिपादनात् गीताशास्त्रं केवलाद्वैतमतपरमिति न भ्रमितव्यं विवेक्रिभिः । योगस्य शक्तिविकासपरत्वात् योगशास्त्रमिदं शक्तिविशिष्टाद्वैतमते यथाश्रुतया रीत्या अन्वेतीत्यनुभविनो भावयन्ति । इयं च भावना श्रुतियुक्त्यनुभवमूला च भासत इति सर्वमवदातम् ॥ ४७ ॥  
+सप्तमोऽध्यायः
+
+पूर्वाध्यायान्ते योगिषु सर्वेष्वपि शिवयोगनिष्ठ एव उत्तम इत्युक्तम् । तत्र कारणं विस्तरेणास्मिन्नध्याये सूचयति -
+</details>
 
 </details>
 
@@ -1373,8 +1653,7 @@ Even of all the Yogis he is considered by Me to be the foremost Yogi, who worshi
 
 <details><summary>पुरोहितस्वामी</summary>
 
-6.47 I look upon him as the best of mystics who, full of faith,
-worshippeth Me and abideth in Me."
+6.47 I look upon him as the best of mystics who, full of faith, worshippeth Me and abideth in Me."
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -1389,15 +1668,16 @@ worshippeth Me and abideth in Me."
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-6.47 योगिनाम् of Yogis; अपि even; सर्वेषाम् of all; मद्गतेन merged in Me; अन्तरात्मना with inner Self; श्रद्धावान् endowed with faith; भजते
-worships; यः who; माम् Me; सः he; मे to Me; युक्ततमः most devout; मतः is deemed.Commentary Among all Yogis He who worships Me; the Absolute; is superior to those who worship the lesser gods such as the Vasus; Rudra;
-Aditya; etc.The inner self merged in Me The mind absorbed in Me;
-(Cf.VI.32);(This chapter is known by the names Atmasamyama Yoga and Adhyatma Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the sixth discourse entitledThe Yoga of Meditation.
+6.47 योगिनाम् of Yogis; अपि even; सर्वेषाम् of all; मद्गतेन merged in Me; अन्तरात्मना with inner Self; श्रद्धावान् endowed with faith; भजते worships; यः who; माम् Me; सः he; मे to Me; युक्ततमः most devout; मतः is deemed.Commentary Among all Yogis He who worships Me; the Absolute; is superior to those who worship the lesser gods such as the Vasus; Rudra; Aditya; etc.The inner self merged in Me The mind absorbed in Me; (Cf.VI.32);(This chapter is known by the names Atmasamyama Yoga and Adhyatma Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the sixth discourse entitledThe Yoga of Meditation.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of all Yogis even, he who, possessed of faith, worships Me with his mind absorbed in Me, is in My opinion the greatest.
+
+Even among Yogis who are devoted to Yama, Niyama, etc. (i.e., self-control and other steps to Yoga), My devotee is superior. This is being stated: Of all Yogis, etc. He who, possessed of faith worships Me, the supreme Lord, Vāsudeva, with his inner self or mind absorbed in Me, is in My opinion, the greatest of those devoted to Yoga. Therefore be My devotee—is the purport.
+
+He who taught the Yoga of the Self to the greatest of the devotees (Arjuna), I worship that Mādhava, the embodiment of supreme Bliss—the treasure of the devotees.
 </details>
 
 <details><summary>Telang</summary>
@@ -1410,6 +1690,36 @@ And even among all devotees, he who, being full of faith, worships me, with his 
 
 [^telang_6_p5_n3]: 'As Arguna himself,' says Madhusûdana, 'receives instruction in knowledge, though he comes to the battle-field without any such object; hence it was said before, "nothing is here abortive."' See p. 47.
 </details>
+
+<details><summary>Ganguli</summary>
+
+Even amongst all the devotees, he who, full of faith and with inner self resting on me, worshippeth me, is regarded by me to be the most devout." [^g6_6_30_5_n1]
+
+[^g6_6_30_5_n1]: The Divine-Word i.e., the Vedas. So great is the efficacy of devotion that one merely enquiring of it transcends him who conforms to the rites of the Vedas.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And of all Yogis, he who with the inner self merged in Me, with Shraddhâ devotes himself to Me, is considered by Me the most steadfast.
+
+> *Note:* Of all Yogis &c.:—of all Yogis he who devotes himself to the All-pervading Infinite, is superior to those who devote themselves to the lesser ideals, or gods, such as Vasu, Rudra, Aditya, etc.
+
+*The end of the sixth chapter, designated The Way of Meditation.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And among all Yogîs, he who, full of faith, with the inner SELF abiding in Me, adoreth Me, he is considered by Me to be the most completely harmonised. (47)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And among all Yogîs, he who, full of faith, with the inner SELF abiding in Me, adoreth Me, he is considered by Me to be the most completely harmonised.(47)
+
+**योगिनाम्** of yogîs; **सर्वेषां** of all; **मद्गतेन=मां गतेन** in me, gone; **अंतरात्मना** with inner self; **श्रद्धावान्** faith-filled; **भजते** worships; **यः** who; **मां** me; **सः** he; **मे** by me; **युक्ततमः** most-harmonised; **मतः** is thought.
+
+**
+</details>
 </details>
 
 </div>
@@ -1419,68 +1729,38 @@ And even among all devotees, he who, being full of faith, worships me, with his 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।6.47।। सम्पूर्ण योगियोंमें भी जो श्रद्धावान् भक्त मुझमें तल्लीन हुए
-मनसे मेरा भजन करता है, वह मेरे मतमें सर्वश्रेष्ठ योगी है।
+॥6.47॥ सम्पूर्ण योगियोंमें भी जो श्रद्धावान् भक्त मुझमें तल्लीन हुए मनसे मेरा भजन करता है, वह मेरे मतमें सर्वश्रेष्ठ योगी है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।6.47।।***व्याख्या--*'योगिनामपि सर्वेषाम्'--**जिनमें जडतासे
-सम्बन्ध-विच्छेद करनेकी मुख्यता है, जो कर्मयोग, साङ्ख्ययोग, हठयोग,
-मन्त्रयोग, लययोग आदि साधनोंके द्वारा अपने स्वरूपकी प्राप्ति-(अनुभव-) में
-ही लगे हुए हैं, वे योगी सकाम तपस्वियों, ज्ञानियों और कर्मियोंसे श्रेष्ठ
-हैं। परन्तु उन सम्पूर्ण योगियोंमें भी केवल मेरे साथ सम्बन्ध जोड़नेवाला
-भक्तियोगी सर्वश्रेष्ठ है।
+॥6.47॥***व्याख्या--*'योगिनामपि सर्वेषाम्'--**जिनमें जडतासे सम्बन्ध-विच्छेद करनेकी मुख्यता है, जो कर्मयोग, साङ्ख्ययोग, हठयोग, मन्त्रयोग, लययोग आदि साधनोंके द्वारा अपने स्वरूपकी प्राप्ति-(अनुभव-) में ही लगे हुए हैं, वे योगी सकाम तपस्वियों, ज्ञानियों और कर्मियोंसे श्रेष्ठ हैं। परन्तु उन सम्पूर्ण योगियोंमें भी केवल मेरे साथ सम्बन्ध जोड़नेवाला भक्तियोगी सर्वश्रेष्ठ है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।6.47।। पूर्व श्लोक में आध्यात्मिक साधनाओं का तुलनात्मक मूल्यांकन करके
-ध्यानयोग को सर्वश्रेष्ठ सिद्ध किया गया है। अब इस श्लोक में समस्त योगियों
-में भी सर्वश्रेष्ठ योगी कौन है इसे स्पष्ट किया गया है। ध्यानाभ्यास की
-प्रारम्भिक अवस्था में साधक को प्रयत्नपूर्वक ध्येय विषयक वृत्ति बनाये
-रखनी पड़ती है और मन को बारम्बार विजातीय वृत्ति से परावृत्त करना पड़ता
-है। स्वाभाविक ही है कि प्रारम्भ में ध्यान प्रयत्नपूर्वक ही होगा सहज
-नहीं। ध्येय (ध्यान का विषय) के स्वरूप तथा मन को स्थिर करने की विधि के
-आधार पर ध्यान साधना का विभिन्न प्रकार से वर्गीकरण किया जा सकता है। इस
-दृष्टि से हमारी परम्परा में प्रतीकोपासना ईश्वर के सगुण साकार रूप का
-ध्यान गुरु की उपासना कुण्डलिनी पर ध्यान अथवा मन्त्र के जपरूप ध्यान आदि
-का उपदेश दिया गया है। इसी आधार पर कहा जाता है कि योगी भी अनेक प्रकार के
-होते हैं। यहाँ भगवान् स्पष्ट करते हैं कि उपर्युक्त योगियों में श्रेष्ठ
-और सफल योगी कौन है। जो श्रद्धावान् योगी मुझ से एकरूप हो गया है तथा मुझे
-भजता है वह युक्ततम है। यह श्लोक सम्पूर्ण योगशास्त्र का सार है और इस कारण
-इसके गूढ़ अभिप्राय को स्पष्ट करने के लिए अनेक ग्रंथों की रचना की जा सकती
-है। यही कारण है कि भगवान् आगामी सम्पूर्ण अध्याय में इस मन्त्र रूप श्लोक
-की व्याख्या करते हैं। इस अध्याय को समझने की दृष्टि से इस स्थान पर इतना ही
-जानना पर्याप्त होगा कि ध्यानाभ्यास का प्रयोजन मन को संगठित करने में उतना
-नहीं है जितना कि अन्तकरण को आत्मस्वरूप में लीन करके शुद्ध स्वरूप की
-अनुभूति करने में है। यह कार्य वही पुरुष सफलतापूर्वक कर सकता है जो
-श्रद्धायुक्त होकर मेरा अर्थात् आत्मस्वरूप का ही भजन करता है। भजन शब्द के
-साथ अनेक अनावश्यक अर्थ जुड़ गये हैं और आजकल इसका अर्थ होता है कर्मकाण्ड
-अथवा पौराणिक पूजा का विशाल आडम्बर। ऐसी पूजा का न पुजारी के लिए विशेष
-अर्थ होता है और न उन भक्तों को जो पूजा कर्म को देखते हुए खड़े रहते हैं।
-कभीकभी भजन का अर्थ होता है वाद्यों के साथ उच्च स्वर में कीर्तन करना
-जिसमें भावुक प्रवृति के लोगों को बड़ा रस आता है और वे भावावेश में
-उत्तेजित होकर अन्त में थक जाते हैं। यदा कदा ही उन्हें आत्मानन्द का
-अस्पष्टसा भान होता होगा। वेदान्त शास्त्र में भजन का अर्थ है जीव का
-समर्पण भाव से किया गया सेवा कर्म। भक्तिपूर्ण समर्पण से उस साधक को मन से
-परे आत्मतत्त्व का साक्षात् अनुभव होता है। इस प्रकार जो योगी आत्मानुसंधान
-रूप भजन करता है वह परमात्मस्वरूप में एक हो जाता है। ऐसे ही योगी को यहां
-सर्वश्रेष्ठ कहा गया है। वेदान्त की भाषा में कहा जायेगा कि जिस योगी ने
-अनात्म जड़उपाधियों से तादात्म्य दूर करके आत्मस्वरूप को पहचान लिया है वह
-श्रेष्ठतम योगी है। Conclusionँ़ तत्सदिति श्रीमद्भगवद्गीतासूपनिषस्तु
-ब्रह्मविद्यायां योगशास्त्रे  
+॥6.47॥ पूर्व श्लोक में आध्यात्मिक साधनाओं का तुलनात्मक मूल्यांकन करके ध्यानयोग को सर्वश्रेष्ठ सिद्ध किया गया है। अब इस श्लोक में समस्त योगियों में भी सर्वश्रेष्ठ योगी कौन है इसे स्पष्ट किया गया है। ध्यानाभ्यास की प्रारम्भिक अवस्था में साधक को प्रयत्नपूर्वक ध्येय विषयक वृत्ति बनाये रखनी पड़ती है और मन को बारम्बार विजातीय वृत्ति से परावृत्त करना पड़ता है। स्वाभाविक ही है कि प्रारम्भ में ध्यान प्रयत्नपूर्वक ही होगा सहज नहीं। ध्येय (ध्यान का विषय) के स्वरूप तथा मन को स्थिर करने की विधि के आधार पर ध्यान साधना का विभिन्न प्रकार से वर्गीकरण किया जा सकता है। इस दृष्टि से हमारी परम्परा में प्रतीकोपासना ईश्वर के सगुण साकार रूप का ध्यान गुरु की उपासना कुण्डलिनी पर ध्यान अथवा मन्त्र के जपरूप ध्यान आदि का उपदेश दिया गया है। इसी आधार पर कहा जाता है कि योगी भी अनेक प्रकार के होते हैं। यहाँ भगवान् स्पष्ट करते हैं कि उपर्युक्त योगियों में श्रेष्ठ और सफल योगी कौन है। जो श्रद्धावान् योगी मुझ से एकरूप हो गया है तथा मुझे भजता है वह युक्ततम है। यह श्लोक सम्पूर्ण योगशास्त्र का सार है और इस कारण इसके गूढ़ अभिप्राय को स्पष्ट करने के लिए अनेक ग्रंथों की रचना की जा सकती है। यही कारण है कि भगवान् आगामी सम्पूर्ण अध्याय में इस मन्त्र रूप श्लोक की व्याख्या करते हैं। इस अध्याय को समझने की दृष्टि से इस स्थान पर इतना ही जानना पर्याप्त होगा कि ध्यानाभ्यास का प्रयोजन मन को संगठित करने में उतना नहीं है जितना कि अन्तकरण को आत्मस्वरूप में लीन करके शुद्ध स्वरूप की अनुभूति करने में है। यह कार्य वही पुरुष सफलतापूर्वक कर सकता है जो श्रद्धायुक्त होकर मेरा अर्थात् आत्मस्वरूप का ही भजन करता है। भजन शब्द के साथ अनेक अनावश्यक अर्थ जुड़ गये हैं और आजकल इसका अर्थ होता है कर्मकाण्ड अथवा पौराणिक पूजा का विशाल आडम्बर। ऐसी पूजा का न पुजारी के लिए विशेष अर्थ होता है और न उन भक्तों को जो पूजा कर्म को देखते हुए खड़े रहते हैं। कभीकभी भजन का अर्थ होता है वाद्यों के साथ उच्च स्वर में कीर्तन करना जिसमें भावुक प्रवृति के लोगों को बड़ा रस आता है और वे भावावेश में उत्तेजित होकर अन्त में थक जाते हैं। यदा कदा ही उन्हें आत्मानन्द का अस्पष्टसा भान होता होगा। वेदान्त शास्त्र में भजन का अर्थ है जीव का समर्पण भाव से किया गया सेवा कर्म। भक्तिपूर्ण समर्पण से उस साधक को मन से परे आत्मतत्त्व का साक्षात् अनुभव होता है। इस प्रकार जो योगी आत्मानुसंधान रूप भजन करता है वह परमात्मस्वरूप में एक हो जाता है। ऐसे ही योगी को यहां सर्वश्रेष्ठ कहा गया है। वेदान्त की भाषा में कहा जायेगा कि जिस योगी ने अनात्म जड़उपाधियों से तादात्म्य दूर करके आत्मस्वरूप को पहचान लिया है वह श्रेष्ठतम योगी है। Conclusion ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषस्तु ब्रह्मविद्यायां योगशास्त्रे  
   
-श्रीकृष्णार्जुनसंवादे ध्यानयोगो नाम षष्ठोऽध्याय।। इस प्रकार
-श्रीकृष्णार्जुनसंवाद के रूप में ब्रह्मविद्या और योगशास्त्र स्वरूप
-श्रीमद्भगवद्गीतोपनिषद् का ध्यानयोग नामक छठवां अध्याय समाप्त होता है।
+श्रीकृष्णार्जुनसंवादे ध्यानयोगो नाम षष्ठोऽध्याय॥ इस प्रकार श्रीकृष्णार्जुनसंवाद के रूप में ब्रह्मविद्या और योगशास्त्र स्वरूप श्रीमद्भगवद्गीतोपनिषद् का ध्यानयोग नामक छठवां अध्याय समाप्त होता है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।6.47।। समस्त योगियों में जो भी श्रद्धावान् योगी मुझ में युक्त हुये
-अन्तरात्मा से (अर्थात् एकत्व भाव से मुझे भजता है, वह मुझे युक्ततम
-(सर्वश्रेष्ठ) मान्य है।।
+॥6.47॥ समस्त योगियों में जो भी श्रद्धावान् योगी मुझ में युक्त हुये अन्तरात्मा से (अर्थात् एकत्व भाव से मुझे भजता है, वह मुझे युक्ततम (सर्वश्रेष्ठ) मान्य है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+सम्पूर्ण योगियोंमें भी जो श्रद्धावान् योगी मुझमें लगे हुए अन्तरात्मासे मुझको निरन्तर भजता है, वह योगी मुझे परम श्रेष्ठ मान्य है[६]॥४७॥
+
+[६]:श्रीभगवान् यहाँपर अपने प्रेमी भक्तोंकी महिमाका वर्णन करते हुए मानो कहते हैं कि यद्यपि मुझे तपस्वी, ज्ञानी और कर्मी आदि सभी प्यारे हैं और इन सबसे भी वे योगी मुझे अधिक प्यारे हैं, जो मेरी ही प्राप्तिके लिये साधन करते हैं, परंतु जो मेरे समग्ररूपको जानकर मुझसे अनन्यप्रेम करता है, केवल मुझको ही अपना परम प्रेमास्पद मानकर, किसी बातकी अपेक्षा, आकांक्षा और परवा न रखकर अपने अन्तरात्माको दिन-रात मुझमें ही लगाये रखता है, वह मेरा अपना है, मेरा ही है, उससे बढ़कर मेरा प्रियतम और कौन है? जो मेरा प्रियतम है, वही तो श्रेष्ठ है; इसलिये मेरे मनमें वही सर्वोत्तम भक्त है और वही सर्वोत्तम योगी है।
+
+इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्भगवद्गीतापर्वके अन्तर्गत ब्रह्मविद्या एवं योगशास्त्ररूप श्रीमद्भगवद्गीतोपनिषद्, श्रीकृष्णार्जुनसंवादमें आत्मसंयमयोग नामक छठा अध्याय पूरा हुआ॥६॥ भीष्मपर्वमें तीसवाँ अध्याय पूरा हुआ॥३०॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥6.47॥ और सभी योगीयों में जो अन्तर आत्मा को मुझ में ही बसा कर श्रद्धा से मुझे याद करता है, वही सबसे उत्तम है ।
 </details>
 </details>
 

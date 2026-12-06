@@ -16,7 +16,7 @@ title = "22 वेदानां सामवेदोऽस्मि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 वेदानां सामवेदोऽस्मि देवानामस्मि वासवः।  
 इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना॥10.22॥
@@ -39,6 +39,7 @@ title = "22 वेदानां सामवेदोऽस्मि"
 ॥10.22॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-शेषः</summary>
 
 \[10.21-शेषः\] "सर्गाणाम् आदिर् अन्तश् च मध्यं चैवाहमर्जुन" \[10।32\], "वादः प्रवदताम् अहम्" \[10।32\], "अहम् एवाक्षयः कालः" \[10।33\], "उद्भवश् च भविष्यताम्" \[10।34\], "द्यूतं छलयताम् अस्मि" \[10।36\], "तेजस् तेजस्विनाम् अहम्" \[7।10\], "जयो ऽस्मि व्यवसायो ऽस्मि" \[10।36\] इत्यादिषु निर्धारणाभावात्;  
@@ -49,6 +50,7 @@ title = "22 वेदानां सामवेदोऽस्मि"
 **वेदानाम्** ऋग्-यजुः-सामाथर्वणां य उत्कृष्टः **सामवेदः**, सो ऽहम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 10.22 Of the Vedas, namely, Of Rk, Yajus, Saman, Atharva, I am that Samaveda which is the paramount one.
@@ -72,6 +74,7 @@ title = "22 वेदानां सामवेदोऽस्मि"
 **देवानाम्** इन्द्रो ऽहम् **अस्मि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of the gods, I am Indra.
@@ -87,6 +90,7 @@ Of the gods, I am Indra.
 एकादशानाम् **इन्द्रियाणां** यद् उत्कृष्टं **मन** इन्द्रियं, तद् अहम् अस्मि।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of eleven sense-organs, I am the sense-organ called Manas which is most paramount.
@@ -105,6 +109,7 @@ Of eleven sense-organs, I am the sense-organ called Manas which is most paramoun
 इयम् अपि न निर्धारणे -- **भूतानां** चेतनावतां या चेतना **साहम्** अस्मि॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of living beings, namely, of those with consciousness, I am that consciousness. Here too the genitive is not used for specifying.
@@ -134,6 +139,10 @@ Of living beings, namely, of those with consciousness, I am that consciousness. 
 <details><summary>Govindacharya</summary>
 
 'Of the Vedas, I am Sāma-veda, of the Devas, I am Vāsava (Indra); of the senses, I am manas; of the beings, I am intelligence.'
+
+I am the Sāma-veda, the chief among the four Vedas, Ṛik, Yajus, Sāma and Atharvaṇa; of the devas (celestials), I am Indra. Of the eleven senses[^gov_10_22_1], the chief manas, I am. Of the beings (or living things) I am intelligence (cetanā), i.e., what is intelligence in them, I am that.
+
+[^gov_10_22_1]: The five organs of perception, the five organs of action, and the manas = 11. Vide Table, p: 257-258.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -311,6 +320,13 @@ just like तेजस्तेजस्विनामहम् (10-36), सत
 
 qualified object is intended.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Of the Four Vedas (Ruk, Yajur, Saama and ATharva Vedha-s), I am the Saama-Veda. Among the thirty-three crores (330 Millions) of gods, I am Indhra (the king of Heavens). Of the Eleven sense-organs, I am the mind (manas) and of the living (sentient) beings, I am the consciousness.
+
+(11 sense-organs are: 5 Jnaana-indhriyas - thvak, chakshu, Srothra, jihva and ghraana – skin, eyes, ears, tongue and nose; 5 Karma-indhriyas are vaak, paaNi, paadh, paayu and upasTha – mouth, hands, feet, excretory and genitals and the eleventh is Mind).
+</details>
 </details>
 
 </div>
@@ -323,53 +339,72 @@ qualified object is intended.
 ॥10.22॥ --,**वेदानां** मध्ये **साम-वेदः अस्मि।  
 देवानां** रुद्राद् इत्यादीनां **वासवः** इन्द्रः **अस्मि।  
 इन्द्रियाणाम्** एकादशानां चक्षुरादीनां **मनश् च** **अस्मि**  
-संकल्प-विकल्पात्मकं मनश्चास्मि।  
-**भूतानाम् अस्मि चेतना** कार्य-करण-संघाते  
-नित्याभिव्यक्ता बुद्धि-वृत्तिः चेतना॥
-</details>
+संकल्प-विकल्पात्मकं मनश्चास्मि।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.22॥ --,**वेदानां** मध्ये **सामवेदः अस्मि। देवानां** रुद्रादित्यादीनां **वासवः** इन्द्रः **अस्मि। इन्द्रियाणाम्** एकादशानां चक्षुरादीनां **मनश्च** **अस्मि** संकल्पविकल्पात्मकं मनश्चास्मि। **भूतानाम् अस्मि चेतना** कार्यकरणसंघाते नित्याभिव्यक्ता बुद्धिवृत्तिः चेतना॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.22 Vedanam, among the Vedas; I am the Sama-veda. Devanam, among the
-gods-such as Rudras, Adityas and others; I am vasavah, Indra.
-Indriyanam, among the eleven organs, viz eye etc.; I am the manah, mind.
-I am the mind which is of the nature of reflection and doubt. And I am
-the cetana, intelligence \[It is the medium for the manifestation of
-Consciousness.\], the function of the intellect ever manifest in the
-aggregate of body and organs; bhtanam, in creatures.
+10.22 Vedanam, among the Vedas; I am the Sama-veda. Devanam, among the gods-such as Rudras, Adityas and others; I am vasavah, Indra. Indriyanam, among the eleven organs, viz eye etc.; I am the manah, mind. I am the mind which is of the nature of reflection and doubt.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.22॥ मैं वेदोमें सामवेद हूँ; रुद्र; आदित्य आदि देवोंमें इन्द्र हूँ
-और चक्षु आदि एकादश इन्द्रियोंमें संकल्पविकल्पात्मक मन हूँ। सब
-प्राणियोंमें ( मैं ) चेतना हूँ। कार्यकरणके समुदायरूप शरीरमें सदा
-प्रकाशित रहनेवाली जो बुद्धिवृत्ति है; उसका नाम चेतना है।
+॥10.22॥ मैं वेदोमें सामवेद हूँ; रुद्र; आदित्य आदि देवोंमें इन्द्र हूँ और चक्षु आदि एकादश इन्द्रियोंमें संकल्पविकल्पात्मक मन हूँ। सब प्राणियोंमें ( मैं ) चेतना हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.22॥ मन्त्र-ब्राह्मण-समुदायानामृगादीनां मध्ये साम-वेदो ऽस्मीति।
-ध्यानान्तरमुदाहरति -- **वेदानाम् इति।** संघाते  
-जीवाधिष्ठिते यावत्-पञ्चत्वं
-सर्वत्र व्यापिनी चैतन्याभिव्यञ्जिकेति शेषः।
+॥10.22॥ मन्त्र-ब्राह्मण-समुदायानामृगादीनां मध्ये साम-वेदो ऽस्मीति। ध्यानान्तरमुदाहरति -- **वेदानाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वेदङ्गळुळ् नाऩ् सामवेदमाग इरुक्किऱेऩ्। रुत्र आदित्यर् मुदलिय तेवर्गळुळ् नाऩ् इन्दिरऩाग इरुक्किऱेऩ्। कण्गळ् मुदलिय पदिऩोरु इन्दिरियङ्गळुळ् नाऩ् सङ्गल्ब विगल्बङ्गळोडु कूडिय मऩमाग इरुक्किऱेऩ्। ऎल्लाबिराणिगळुक्कुम् नाऩ् सेदऩ माग इरुक्किऱेऩ्। कारिय करण सङ्गादमागिय सरीरत्तिऩाल् ऎप्पॊऴुदुम् पिरगासित्तुक् कॊण्डिरुप्पदु पुत्ति विरुत्तियागुम्। अदुवे सेदऩम्।
+
+</details>
+
+</details>
+
+  
+**भूतानाम् अस्मि चेतना** कार्य-करण-संघाते  
+नित्याभिव्यक्ता बुद्धि-वृत्तिः चेतना॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And I am the cetana, intelligence \[It is the medium for the manifestation of Consciousness.\], the function of the intellect ever manifest in the aggregate of body and organs; bhtanam, in creatures.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कार्यकरणके समुदायरूप शरीरमें सदा प्रकाशित रहनेवाली जो बुद्धिवृत्ति है; उसका नाम चेतना है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संघाते  
+जीवाधिष्ठिते यावत्-पञ्चत्वं सर्वत्र व्यापिनी चैतन्याभिव्यञ्जिकेति शेषः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥10.22॥ साम-वेदो गानेन रमणीयत्वात्।  
 वा सवो देव-राजत्वात्।  
-मन
-इन्द्रियान्तर-प्रवर्तकत्वात्।  
+मन इन्द्रियान्तर-प्रवर्तकत्वात्।  
 चेतना धीवृत्तिः।  
-चिद्-अभिव्यक्ति-हेतुत्वात्।
-एते वेदादीनां मध्ये श्रेष्ठाः।
+चिद्-अभिव्यक्ति-हेतुत्वात्। एते वेदादीनां मध्ये श्रेष्ठाः।
 </details>
 
 <details><summary>धनपतिः</summary>
@@ -380,11 +415,8 @@ aggregate of body and organs; bhtanam, in creatures.
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.22॥ चतुर्णां वेदानां मध्ये गानम् आधुर्येणातिरमणीयः साम-वेदो ऽहमस्मि।
-वासव इन्द्रः सर्व-देवाधिपतिः इन्द्रियाणाम् एकादशानां प्रवर्तकं मनः।  
-भूतानां
-सर्व-प्राणि-संबन्धिनां परिणामानां मध्ये चिद्-अभिव्यञ्जिका
-बुद्धेर् वृत्तिश् चेतनाहम् अस्मि।
+॥10.22॥ चतुर्णां वेदानां मध्ये गानम् आधुर्येणातिरमणीयः साम-वेदो ऽहमस्मि। वासव इन्द्रः सर्व-देवाधिपतिः इन्द्रियाणाम् एकादशानां प्रवर्तकं मनः।  
+भूतानां सर्व-प्राणि-संबन्धिनां परिणामानां मध्ये चिद्-अभिव्यञ्जिका बुद्धेर् वृत्तिश् चेतनाहम् अस्मि।
 </details>
 
 <details><summary>रामरायः - २२</summary>
@@ -418,6 +450,10 @@ aggregate of body and organs; bhtanam, in creatures.
 <details><summary>Mahadeva Sastri</summary>
 
 Of the Vedas I am the Sâma-Veda, I am Vâsava of the Gods, and of the senses I am the mind, I am the intelligence in living beings.
+
+Gods: such as the Rudras and the Âdityas. Vâsava: i.e., Indra. Of the eleven senses I am the mind. Chetana, sentiency or intelligence, is that state of[^ms_10_22_1] the intellect (buddhi) which manifests itself in the aggregate of the body and the senses.
+
+[^ms_10_22_1]: It exhibits itself in the aggregate body, pervading it throughout till death, and forming the medium for the manifestation of the Spirit or Consciousness (Chaitanya.), — (A.)
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -447,6 +483,10 @@ Of the Vedas I am the Sâma-Veda, I am Vâsava of the Gods, and of the senses I 
 भूतानां चेतनेत्यादिषु संबन्धषष्ठी ।  
 शंकर-वित्तेशपावकमेर् अवो मद्-विभूतित्वेनोपास्या इत्याह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अपि च अहम् -वेदानाम् ऋग्यजुःसामाऽऽथर्वणानां मन्त्रब्राह्मणसमुदायानां मध्ये अहं सामवेदोऽस्मि । तत्र ऽअग्निमीले पुरोहितम्ऽ इत्यादि ऋग्वेदः । ऽइषेत्वोर्जेत्वाऽ इत्यादिर्यजुर्वेदः । ऽअग्न आयाहि वीतयेऽ इत्यादिः सामवेदः । ऽशं नो देवीरभीष्टयेऽ इत्यादिश्थर्ववेदः । तत्र भगवान् सामवेदत्वेन ध्यातव्यः । ऽगानेन रमणीयत्वात्सामवेदस्यऽ इति नीलकण्ठः । ऽगानमाधुर्येण अतिरमणीयः सामवेदो भगवान् इति मधुसूदनसरस्वती । देवानां रुद्रादित्यादीनां मध्ये वासव इन्द्रोऽस्मि । इन्द्रियाणां एकादशानां मनश्चक्षुःश्रोत्रनासिकात्वग्रसनापायूपस्थहस्तपादवानां मध्ये अहं मनः संकल्पविकल्पात्मकम् अन्तःकरणम् अस्मि । (तथा) भूतानां प्राणिनां संबन्धिनी, चेतना कार्यकारणसंघाते जीवा-
 </details>
 </details>
 
@@ -468,6 +508,21 @@ Of the Vedas I am the Sâma-Veda, I am Vâsava of the Gods, and of the senses I 
 <details><summary>Subba Rau</summary>
 
 Of the Vedas I am the Sama Veda; of the gods I am Vâsava (Indra); and of the senses I am the Mind (Manas); of living beings I am the Consciousness.;
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+भूतानामस्मि चेतना इत्यत्र चेतना ज्ञानम् ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+वेदानामिति ॥ वेदानाम् ऋगादीनां मध्ये सामवेदोऽस्मि इत्यत्र सजातीयैकदेशश्रैष्ठ्यदोऽस्मीति चिन्तनीयः । वेदेषु ऋग्वेदस्याधिकत्वात् । एवमप्यत्र सामवेदस्य यद् ऋग्वेदाद् आधिक्यवचनं तत्तु सामवेदाभिमानिनः प्राणस्य ऋग्वेदाभिमानि-सरस्वत्या आधिक्यपरम्् इत्युत्तरप्रस्थाने स्फुटम् । देवानां वासव इन्द्रो ऽस्मि इत्यत्र देवादिषु ब्रह्मादीनामेव श्रेष्ठत्वात् सजातीयैकदेशश्रैष्ठ्यदोऽस्मीत्यर्थः । ‘ऋते रुद्रादिकान् इन्द्रः सर्वदेवाधिकः स्मृतः ।’ इति भागवततात्पर्यनिर्णयवचनात् । सर्वेन्द्रियेषु मनस एव प्रधानत्वाद् इन्द्रियाणाम् एकादशानां मनोऽस्मीति सजातीयश्रैष्ठ्यदः, तत्र मनसि वर्तत इति चिन्तनीयः । भूतानां चेतनावतां सम्बन्धिनी चेतना ज्ञानशक्तिस् तद्रूपसारवत्त्वेनोक्तः ॥ २२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+वेदानां मध्ये गानमाधुर्येण रमणीयः सामवेदः अहम्। इन्द्रियाणाम् एकादशानां मनः अहम्। भूतानां प्राणिनां सम्बन्धिनी चेतना बुद्धेर्वृत्तिरहम्।
 </details>
 </details>
 
@@ -519,19 +574,12 @@ Of the Vedas I am the Sama Veda; of the gods I am Vâsava (Indra); and of the se
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.22॥ वेदानामिति। सामवेदोऽहं वेदानां मध्ये सामवेदोऽस्मि।
-देवानामहमिन्द्र इति यज्ञे गानमाधुर्येण भगवद्विभूतिराराध्या। इन्द्रियाणां
-एकादशानां मध्ये मनोऽहम्। नात्र निर्द्धारणे षष्ठी।
-प्रायःपदान्मनस्यपीद्रियत्वं निर्बाधम्।
+॥10.22॥ वेदानामिति। सामवेदोऽहं वेदानां मध्ये सामवेदोऽस्मि। देवानामहमिन्द्र इति यज्ञे गानमाधुर्येण भगवद्विभूतिराराध्या। इन्द्रियाणां एकादशानां मध्ये मनोऽहम्। नात्र निर्द्धारणे षष्ठी। प्रायःपदान्मनस्यपीद्रियत्वं निर्बाधम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.22॥ वेदानां चतुर्णामपि मध्ये सामवेदोऽस्मि।
-गानात्मकमाधुर्यरसवत्त्वेनाऽधिक्यं तत्रेति भावः। देवानां मध्ये वासव
-इन्द्रोऽस्मि; शतमखत्वेन सर्वक्रियांशभोक्तृत्वेन राज्यभोक्तृत्वेन च।
-इन्द्रियाणां आधिदैविकेन्द्रियरूपोऽस्मि। च पुनः सर्वप्रेरकत्वान्मनोऽस्मि।
-भूतानां चेतनानां चेतना ज्ञानशक्तिरस्मि।
+॥10.22॥ वेदानां चतुर्णामपि मध्ये सामवेदोऽस्मि। गानात्मकमाधुर्यरसवत्त्वेनाऽधिक्यं तत्रेति भावः। देवानां मध्ये वासव इन्द्रोऽस्मि; शतमखत्वेन सर्वक्रियांशभोक्तृत्वेन राज्यभोक्तृत्वेन च। इन्द्रियाणां आधिदैविकेन्द्रियरूपोऽस्मि। च पुनः सर्वप्रेरकत्वान्मनोऽस्मि। भूतानां चेतनानां चेतना ज्ञानशक्तिरस्मि।
 </details>
 </details>
 
@@ -541,8 +589,43 @@ Of the Vedas I am the Sama Veda; of the gods I am Vâsava (Indra); and of the se
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.22॥**वेदानामिति।** वासव इन्द्रः। भूतानां संबन्धिनी चेतना
-ज्ञानशक्तिरहमस्मि।
+॥10.22॥**वेदानामिति।** वासव इन्द्रः। भूतानां संबन्धिनी चेतना ज्ञानशक्तिरहमस्मि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+वासव इन्द्रः । भूतानां सम्बन्धिनी चेतना ज्ञान-शक्तिः ॥२२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+वेदानां मध्ये गीत-माधुर्येणोत्कर्षात् सामवेदो ऽहम् । देवानां मध्ये वासवस् तेषां राजा इन्द्रो ऽहम् । इन्द्रियाणां मध्ये दुर्जयं तेषां प्रवर्तकं च मनो ऽहम् । भूतानां सम्बन्धिनी चेतना ज्ञान-शक्तिर् अहम् ॥२२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+वेदानामिति । चतुर्णां वेदानां मध्ये गानमाधुर्येणोत्कृष्टः सामवेदोऽहमस्मि । देवानां वासव इन्द्र उत्कृष्टः सोऽहमस्मि । इन्द्रियाणामेकादशानां मध्ये प्रधानं मनोऽहमस्मि । भूतानां चेतनावतां या चेतना साऽहमेव ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+वेदानां चतुर्णा मध्ये सामवेदः अहमस्मि । देवानां मध्ये वासवः इन्द्रोऽस्मि । इन्द्रियाणां प्रेरकं यन्मनस्तदहमेव । भूतानां चैतन्यवतां प्राणिनां चेतना चैतन्यं अहमेव ॥
+</details>
 
 </details>
 
@@ -568,33 +651,53 @@ Of the Vedas I am the Sama Veda; of the gods I am Vâsava (Indra); and of the se
 
 <details><summary>शङ्करनारायणः</summary>
 
-10.22. Of the Vedas, I am the Samaveda; of the gods, I am Vasava
-(Indra); of the sense-organs, I am the mind; of the beings, I am the sentience.
+10.22. Of the Vedas, I am the Samaveda; of the gods, I am Vasava (Indra); of the sense-organs, I am the mind; of the beings, I am the sentience.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-10.22 Among the Vedas I am the Sama-Veda; I am Vasava among the gods;
-among the senses I am the mind; and I am intelligence among living beings.
+10.22 Among the Vedas I am the Sama-Veda; I am Vasava among the gods; among the senses I am the mind; and I am intelligence among living beings.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.22 वेदानाम् among the Vedas; सामवेदः the Sama Veda; अस्मि (I) am;
-देवानाम् among the gods; अस्मि (I) am; वासवः Indra; इन्द्रियाणाम् among the senses; मनः mind; च and; अस्मि (I) am; भूतानाम् among living beings;
-अस्मि (I) am; चेतना intelligence.Commentary Vasava is Indra.Gods Such as Rudras; Adityas.Indriyas The five JnanaIndriyas or organs of knowledge;
-viz.; ear; skin; eye; tongue and nose and the five KarmaIndriyas or organs of action; viz.; speech; hands; feet; genitals and anus. The mind is regarded as the eleventh sense. As the senses cannot function without the help of the mind; the mind is regarded as the chief among the senses.Chetana Intelligence is that state of intellect which is manifest in the aggregate of the body and the senses.That which illumines all;
-from the intellect down to the grossest object; is called Chetana.
+10.22 वेदानाम् among the Vedas; सामवेदः the Sama Veda; अस्मि (I) am; देवानाम् among the gods; अस्मि (I) am; वासवः Indra; इन्द्रियाणाम् among the senses; मनः mind; च and; अस्मि (I) am; भूतानाम् among living beings; अस्मि (I) am; चेतना intelligence.Commentary Vasava is Indra.Gods Such as Rudras; Adityas.Indriyas The five JnanaIndriyas or organs of knowledge; viz.; ear; skin; eye; tongue and nose and the five KarmaIndriyas or organs of action; viz.; speech; hands; feet; genitals and anus. The mind is regarded as the eleventh sense. As the senses cannot function without the help of the mind; the mind is regarded as the chief among the senses.Chetana Intelligence is that state of intellect which is manifest in the aggregate of the body and the senses.That which illumines all; from the intellect down to the grossest object; is called Chetana.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of the Vedas I am the Sāma Veda, of the gods I am Indra, of the senses I am the mind, and in beings I am consciousness.
+
+Of the Vedas etc. Vāsava, Indra. With reference to beings I am consciousness, the faculty of knowledge.
 </details>
 
 <details><summary>Telang</summary>
 
 Among the Vedas, I am the Sâma-veda. I am Indra among the gods. And I am mind among the senses. I am consciousness in (living) beings.
+</details>
+
+<details><summary>Ganguli</summary>
+
+I am the Sama Veda among the Vedas; I am Vasava among the gods; I am the mind among the senses; I am the intellect in (living) beings.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I am the Sâma-Veda of the Vedas, and Vâsava (Indra) of the gods; of the senses I am Manas, and intelligence in living beings am I.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of the Vedas I am theSâma-Veda; I amVâsava of the Shining Ones; and of the senses I am the mind[^82] I am of living beings the intelligence[^225].(22)
+
+[^225]: "+ Chetana."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of the Vedas I am the Sâma-Veda; I am Vâsava of the Shining Ones; and of the senses I am the mind; I am of living beings the intelligence. (22)
+
+**वेदानाम्** of the Vedas; **सामवेदः** the Sâmaveda; **अस्मि** (I) am; **देवानाम्** of the gods; **अस्मि** (I) am; **वासवः** Vâsava; **इंद्रियाणाम्** of the senses; **मनः** mind; **च** and; **अस्मि** (I) am; **भूतानाम्** of beings; **अस्मि** (I) am; **चेतना** intelligence.
 </details>
 </details>
 
@@ -605,50 +708,34 @@ Among the Vedas, I am the Sâma-veda. I am Indra among the gods. And I am mind a
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.22।। मैं वेदोंमें सामवेद हूँ, देवताओंमें इन्द्र हूँ, इन्द्रियोंमें
-मन हूँ और प्राणियोंकी चेतना हूँ।
+॥10.22॥ मैं वेदोंमें सामवेद हूँ, देवताओंमें इन्द्र हूँ, इन्द्रियोंमें मन हूँ और प्राणियोंकी चेतना हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.22।।***व्याख्या--*'वेदानां सामवेदोऽस्मि'--**वेदोंकी जो ऋचाएँ
-स्वरसहित गायी जाती हैं, उनका नाम सामवेद है। सामवेदमें इन्द्ररूपसे
-भगवान्की स्तुतिका वर्णन है। इसलिये सामवेद भगवान्की विभूति है।
+॥10.22॥***व्याख्या--*'वेदानां सामवेदोऽस्मि'--**वेदोंकी जो ऋचाएँ स्वरसहित गायी जाती हैं, उनका नाम सामवेद है। सामवेदमें इन्द्ररूपसे भगवान्की स्तुतिका वर्णन है। इसलिये सामवेद भगवान्की विभूति है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.22।। मैं वेदों में सामवेद हूँ ऋग्वेद का सार ही सामवेद है। चारों
-वेदों में ऋग्वेद का स्थान सबसे प्रमुख है। सामवेद को छान्दोग्योपनिषद् में
-सुन्दरता से गौरवान्वित किया गया है। सामवेद में संगीत का विशेष आनन्द भी
-जुड़ा हुआ है; क्योंकि साम मन्त्रों को सुन्दर राग; सुर और लय में गाया
-जाता है; जो इस बात के प्रमाण हैं कि संगीत की इस सुन्दर और शक्तिशाली कला
-को हमारे पूर्वजों ने इतना अधिक विकसित किया था। इस उपमा के सौन्दर्य के
-द्वारा हम कह सकते हैं कि श्रीकृष्ण संगीत की आत्मा हैं; जैसे ऋग्वेद का
-सार सामवेद है। मैं देवों में इन्द्र हूँ स्वर्ग के निवासी देवों का राजा
-वासव इन्द्र है। यह ध्यान देने योग्य बात है कि वैदिक सिद्धान्त के अनुसार
-यद्यपि रहनसहन का सर्वोच्च स्तर स्वर्ग में है; परन्तु वहाँ भी देवताओं के
-पदों में श्रेष्ठता और हीनता का तारतम्य होता है। स्वर्ग की प्राप्ति इह
-लोक में किये गये पुण्य कर्मों के फलस्वरूप होती है और इस कारण जिस पुरुष
-ने यहाँ अधिक पुण्य अर्जित किया होगा; उसे वहाँ श्रेष्ठतर भोगों की
-प्राप्ति होगी। इस नियम के अनुसार; उन सब देवों के जीवन की अपेक्षा इन्द्र
-का जीवन अधिक वैभव; एवं विलासपूर्ण तथा शक्तिशाली और समर्थ होना स्वाभाविक
-है। देवताओं में इन्द्र मैं हूँ जो अन्य देवों का शासक और नियन्ता है;
-जिससे कि उनका जीवन सुखी एवं समृद्धशाली होता है। मैं इन्द्रियों में मन हूँ
-आधिदैविक दृष्टि से जिसे इन्द्र कहते हैं; आध्यात्मिक दृष्टि से वही मन
-कहलाता है; क्योंकि देव शब्द का अर्थ इन्द्रिय होता है। जैसे इन्द्र
-देवताओं का राजा है; वैसे ही मन इन्द्रियों का राजा है। मन के बिना
-इन्द्रियाँ स्वतन्त्र रूप से अपना व्यापार नहीं कर सकती हैं। इसलिये यहाँ
-कहा गया है कि मैं इन्द्रियों में मन हूँ। जगत् की समस्त सृष्ट वस्तुओं में
-सर्वाधिक श्रेष्ठ और अद्भुत वस्तु है बुद्धिमत्ता। यह एक ऐसी रहस्यमयी
-शक्ति है; जिसके विषय में आधुनिक वैज्ञानिक एक अस्पष्ट और काल्पनिक धारणा
-बनाने के अतिरिक्त कुछ विशेष ज्ञान प्राप्त नहीं कर सके हैं।
+॥10.22॥ मैं वेदों में सामवेद हूँ ऋग्वेद का सार ही सामवेद है। चारों वेदों में ऋग्वेद का स्थान सबसे प्रमुख है। सामवेद को छान्दोग्योपनिषद् में सुन्दरता से गौरवान्वित किया गया है। सामवेद में संगीत का विशेष आनन्द भी जुड़ा हुआ है; क्योंकि साम मन्त्रों को सुन्दर राग; सुर और लय में गाया जाता है; जो इस बात के प्रमाण हैं कि संगीत की इस सुन्दर और शक्तिशाली कला को हमारे पूर्वजों ने इतना अधिक विकसित किया था। इस उपमा के सौन्दर्य के द्वारा हम कह सकते हैं कि श्रीकृष्ण संगीत की आत्मा हैं; जैसे ऋग्वेद का सार सामवेद है। मैं देवों में इन्द्र हूँ स्वर्ग के निवासी देवों का राजा वासव इन्द्र है। यह ध्यान देने योग्य बात है कि वैदिक सिद्धान्त के अनुसार यद्यपि रहनसहन का सर्वोच्च स्तर स्वर्ग में है; परन्तु वहाँ भी देवताओं के पदों में श्रेष्ठता और हीनता का तारतम्य होता है। स्वर्ग की प्राप्ति इह लोक में किये गये पुण्य कर्मों के फलस्वरूप होती है और इस कारण जिस पुरुष ने यहाँ अधिक पुण्य अर्जित किया होगा; उसे वहाँ श्रेष्ठतर भोगों की प्राप्ति होगी। इस नियम के अनुसार; उन सब देवों के जीवन की अपेक्षा इन्द्र का जीवन अधिक वैभव; एवं विलासपूर्ण तथा शक्तिशाली और समर्थ होना स्वाभाविक है। देवताओं में इन्द्र मैं हूँ जो अन्य देवों का शासक और नियन्ता है; जिससे कि उनका जीवन सुखी एवं समृद्धशाली होता है। मैं इन्द्रियों में मन हूँ आधिदैविक दृष्टि से जिसे इन्द्र कहते हैं; आध्यात्मिक दृष्टि से वही मन कहलाता है; क्योंकि देव शब्द का अर्थ इन्द्रिय होता है। जैसे इन्द्र देवताओं का राजा है; वैसे ही मन इन्द्रियों का राजा है। मन के बिना इन्द्रियाँ स्वतन्त्र रूप से अपना व्यापार नहीं कर सकती हैं। इसलिये यहाँ कहा गया है कि मैं इन्द्रियों में मन हूँ। जगत् की समस्त सृष्ट वस्तुओं में सर्वाधिक श्रेष्ठ और अद्भुत वस्तु है बुद्धिमत्ता। यह एक ऐसी रहस्यमयी शक्ति है; जिसके विषय में आधुनिक वैज्ञानिक एक अस्पष्ट और काल्पनिक धारणा बनाने के अतिरिक्त कुछ विशेष ज्ञान प्राप्त नहीं कर सके हैं।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.22।। मैं वेदों में सामवेद हूँ, देवों में वासव (इन्द्र) हूँ; मैं
-इन्द्रियों में मन और भूतप्राणियों में चेतना (ज्ञानशक्ति) हूँ।।
+॥10.22॥ मैं वेदों में सामवेद हूँ, देवों में वासव (इन्द्र) हूँ; मैं इन्द्रियों में मन और भूतप्राणियों में चेतना (ज्ञानशक्ति) हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+मैं वेदोंमें सामवेद हूँ,[७] देवोंमें इन्द्र हूँ, इन्द्रियोंमें मन हूँ और भूतप्राणियोंकी चेतना अर्थात् जीवनी शक्ति हूँ[८_२२]॥२२॥
+
+[७]:ऋक्, यजुः, साम और अथर्व—इन चारों वेदोंमें सामवेद अत्यन्त मधुर संगीतमय तथा परमेश्वरकी अत्यन्त रमणीय स्तुतियोंसे युक्त है; अतः वेदोंमें उसकी प्रधानता है। इसलिये भगवान्ने उसको अपना स्वरूप बतलाया है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.22॥ वेदों में मैं साम वेद हूँ । देवताओं में इन्द्र । इन्द्रियों में मैं मन हूँ । और जीवों में चेतना ।
 </details>
 </details>
 

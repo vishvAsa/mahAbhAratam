@@ -16,7 +16,7 @@ title = "11 यदक्षरं वेदविदो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/11_yadaxaraM_vedavid.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यदक्षरं वेदविदो वदन्ति  
 विशन्ति यद्यतयो वीतरागाः।  
@@ -43,6 +43,7 @@ title = "11 यदक्षरं वेदविदो"
 ॥8.11॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥8.11॥ अथ मन्द-प्रयोजनोक्त-पर-व्याख्याति-क्षेपाय **यद् अक्षरम्** इत्यादि-श्लोक-त्रयस्यार्थम् आह -- **अथेति**।  
@@ -56,6 +57,7 @@ title = "11 यदक्षरं वेदविदो"
 **तत् ते पदं सङ्ग्रहेण प्रवक्ष्ये**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I shall show you briefly that goal which the knowers of the Veda call 'the imperishable,' i.e., as endowed with attributes like non-grossness etc., - that imperishable which 'the ascetics freed from passion enter'; that imperishable 'desiring to attain which men practise continence'.
@@ -68,9 +70,9 @@ I shall show you briefly that goal which the knowers of the Veda call 'the imper
 
 **ब्रह्मचर्यम्** ऊर्ध्व-रेतस्त्वादिकम्। यद् वा --
 
-> अथ यद् यज्ञ इत्याचक्षते ब्रह्मचर्यम् एव तत् ৷৷.  
-> अथ यत् सत्रायणम् इत्याचक्षते ৷৷.  
-> अथ यन् मौनम् इत्याचक्षते ৷৷.  
+> अथ यद् यज्ञ इत्याचक्षते ब्रह्मचर्यम् एव तत् …  
+> अथ यत् सत्रायणम् इत्याचक्षते …  
+> अथ यन् मौनम् इत्याचक्षते …  
 > अथ यद् अरण्यायनम् इत्याचक्षते ब्रह्मचर्यम् एव तत् \[छां.उ.8।5।123\]
 
 इति श्रुतेर् ब्रह्म-प्राप्त्य्-अर्था या काचिद् अपि चर्या ब्रह्मचर्यम्।  
@@ -82,6 +84,7 @@ I shall show you briefly that goal which the knowers of the Veda call 'the imper
 **पद्यते** गम्यते ऽनेनेति **पदं**;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 What is attained by the mind as its goal is called 'pada'.
@@ -97,6 +100,7 @@ What is attained by the mind as its goal is called 'pada'.
 तन् निखिल-वेदान्त-वेद्यं मत्-स्वरूपम् अक्षरं यथोपास्यं तथा सङ्क्षेपेण प्रवक्ष्यामीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I shall tell you briefly My essential nature which is beyond all description and which is explained in the whole of Vedanta and which is to be meditated upon. Such is the meaning.
@@ -114,7 +118,29 @@ I shall tell you briefly My essential nature which is beyond all description and
 
 <details><summary>Govindacharya</summary>
 
-That Way will I now briefly declare to thee, which the Veda-wise declare as that of Aksharafootnote{‘Sāhovācha-itad vai tad Aksharam Gārgi! brāhmaṇā abhivadanty-asthūlam anaṇv-ahrasvam &c.,} (imperishable); which, the desire-weaned Yatis enter; which to tread, aspirants lead the life of Brahma-charya.footnote{Chastity or continence. See Note 2, p. 256. Those who would find their soul, should strictly lead an ascetic life. Unless vital energies are conserved and re-absorbed into the system, Self-illumination is not easily accomplished. Even the atomic philosopher Democritus did not approve of a man’s marrying and getting children. He used to say also, that the pleasure of love was a slight}
+That Way will I now briefly declare to thee, which the Veda-wise declare as that of Akshara[^gov_v_8_11_1] (imperishable); which, the desire-weaned Yatis enter; which to tread, aspirants lead the life of Brahma-charya.[^gov_v_8_11_2]
+
+[^gov_v_8_11_1]: ‘Sāhovācha-itad vai tad Aksharam Gārgi! brāhmaṇā abhivadanty-asthūlam anaṇv-ahrasvam &c.,
+
+[^gov_v_8_11_2]: Chastity or continence. See Note 2, p. 256. Those who would find their soul, should strictly lead an ascetic life. Unless vital energies are conserved and re-absorbed into the system, Self-illumination is not easily accomplished. Even the atomic philosopher Democritus did not approve of a man’s marrying and getting children. He used to say also, that the pleasure of love was a slight
+
+That other Path, the Path which is for those who would find their soul, and secure isolation (Kaivalya-moksha), I will briefly explain.
+
+That Path is the Path of Akshara, or the imperishable, described as:—
+
+‘Not gross etc.’ (Bṛ: Up. V-8-8)[^gov_8_11_1], by the versed in the Vedas.
+
+[^gov_8_11_1]: ‘Sāhovācha-itad vai tad Aksharam Gārgi! brāhmaṇā abhivadanty-asthūlam anaṇv-ahrasvam &c.,
+
+It is that, which the Yatis (or renouncers of the world, attempt to enter.
+
+It is that, hungering for which, men keep the vow of Brahma-charya.[^gov_8_11_2]
+
+[^gov_8_11_2]: Chastity or continence. See Note 2, p. 256. Those who would find their soul, should strictly lead an ascetic life. Unless vital energies are conserved and re-absorbed into the system, Self-illumination is not easily accomplished. Even the atomic philosopher Democritus did not approve of a man’s marrying and getting children. He used to say also, that the pleasure of love was a slight
+
+Padam=Path or Way, or that by which one mentally proceeds and gains his object. Padyate=gamyate, or that which is followed, or the method adopted by the mind.
+
+The import is this: 'I give thee a short description of the method by which, the soul-seeker (kaivaly-ārthī) has to meditate on Me to achieve the end he has in view, viz., the meditating on Me in the aspect of the Akshara (the Imperishable etc., as described in the Bṛihad-āraṇyak-Upanishad, V-8-8 to 11).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -362,6 +388,13 @@ And the meditation of Paramatman as अक्षरस्वरूपि is told
 
 Slokas Slokas 8.12
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I (Bhagavaan Sri-Krishna) will tell you (Arjuna), very briefly, about that Supreme goal called Parama-Padham. That Parama-Padham is also called the Imperishable by those who know the Vedha-s (Akshara-Vidhya). Also, all the ascetics desire to reach only that Parama-Padham, by practicing strict vows of sense-control (Brahmacharya).
+
+(That which is attained by the mind as the goal is known as Padha, and since Sri-VaikunTam is the Highest Goal that can be attained, it is called Parama-Padham. All the Vedhaanthic Texts in the Upanishaths talk about that Supreme goal to be attained. SaraNaagathi guarantees that Parama-Padham at the end of this life itself, to one and all, irrespective of in which family a person is born, for all men and women and no questions asked about our past actions – both positive and negative – puNya-paapa-s).
+</details>
 </details>
 
 </div>
@@ -371,225 +404,167 @@ Slokas Slokas 8.12
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥8.11॥ -- **यत् अक्षरं** न क्षरतीति अक्षरम् अविनाशि **वेद-विदः** वेदार्थज्ञाः वदन्ति तद् वा एतद् अक्षरं गार्गि ब्राह्मणा अभिवदन्ति (बृ0 उ₀ 3।8।8) इति श्रुतेः  
-सर्व-विशेष-निवर्तकत्वेन अभिवदन्ति अस्थूलम् अनणु (बृ0 उ₀ 3।8।8) इत्यादि।  
-किञ्च -- **विशन्ति** प्रविशन्ति सम्यग्-दर्शन-प्राप्तौ सत्यां यत् **यतयः** यतनशीलाः संन्यासिनः **वीतरागाः** वीतः विगतः रागः येभ्यः ते वीतरागाः।  
-**यच् च** अक्षर**मिच्छन्तः** -- ज्ञातुम् इति वाक्य-शेषः -- **ब्रह्मचर्यं** गुरौ **चरन्ति** आचरन्ति **तत् ते पदं**  
-तत् अक्षराख्यं पदं पदनीयं ते तव **संग्रहेण** संग्रहः संक्षेपः  
-तेन संक्षेपेण **प्रवक्ष्ये** कथयिष्यामि॥  
-  
-स यो ह वै तद्भगवन्-मनुष्येषु प्रायणान्तम् ओंकारमभिध्यायीत  
-कतमं वाव स तेन लोकं जयतीति।  
-तस्मै स होवाच एतद् वै सत्य-काम परं चापरं च ब्रह्म  
-यदोंकारः इत्य् उपक्रम्य यः पुनर् एतं त्रिमात्रेणोमित्येतेनैवाक्षरेण परं पुरुषम् अभिध्यायीत (प्र0 उ₀ 5।1।2।5॥  
--- स सामभिर् उन्नीयते ब्रह्म-लोकम् इत्य्-आदिना वचनेन  
-अन्यत्र धर्माद् अन्यत्राधर्मात् इति च उपक्रम्य  
-सर्वे वेदा यत् पदम् आमनन्ति।  
-तपांसि सर्वाणि च यद्व्-अदन्ति।  
-यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत् ते पदं संग्रहेण ब्रवीम्योमित्येतत् (क0 उ₀ 1।2।14.15) इत्य्-आदिभिश् च वचनैः परस्य ब्रह्मणो वाचक-रूपेण प्रतिमावत् प्रतीक-रूपेण वा पर-ब्रह्म-प्रतिपत्ति-साधनत्वेन  
-मन्द-मध्यम् अबुद्धीनां विवक्षितस्य ओंकारस्य उपासनं कालान्तरे मुक्ति-फलम् उक्तं  
-यत् तद् एव इहापि कविं पुराणम् अनुशासितारम् (गीता 8।9) यद् अक्षरं वेद-विदो वदन्ति (गीता 8।11) इति च उपन्यस्तस्य परस्य ब्रह्मणः पूर्वोक्त-रूपेण प्रतिपत्त्य्-उपाय-भूतस्य ओंकारस्य कालान्तरम् उक्ति-फलम् उपासनं  
-योग-धारणासहितं वक्तव्यम् प्रसक्तानुप्रसक्तं च यत् किञ्चित् इत्य्-एवम्-अर्थः उत्तरो ग्रन्थ आरभ्यते --
-</details>
+॥8.11॥ -- **यत् अक्षरं** न क्षरतीति अक्षरम् अविनाशि **वेद-विदः** वेदार्थज्ञाः वदन्ति तद् वा एतद् अक्षरं गार्गि ब्राह्मणा अभिवदन्ति (बृ॰ उ॰ 3।8।8) इति श्रुतेः  
+सर्व-विशेष-निवर्तकत्वेन अभिवदन्ति अस्थूलम् अनणु (बृ॰ उ॰ 3।8।8) इत्यादि।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.11॥ -- **यत् अक्षरं** न क्षरतीति अक्षरम् अविनाशि **वेदविदः** वेदार्थज्ञाः वदन्ति तद्वा एतदक्षरं गार्गि ब्राह्मणा अभिवदन्ति (बृ0 उ₀ 3।8।8) इति श्रुतेः सर्वविशेषनिवर्तकत्वेन अभिवदन्ति अस्थूलमनणु (बृ0 उ₀ 3।8।8) इत्यादि। किञ्च -- **विशन्ति** प्रविशन्ति सम्यग्दर्शनप्राप्तौ सत्यां यत् **यतयः** यतनशीलाः संन्यासिनः **वीतरागाः** वीतः विगतः रागः येभ्यः ते वीतरागाः। **यच्च** अक्षर**मिच्छन्तः** -- ज्ञातुम् इति वाक्यशेषः -- **ब्रह्मचर्यं** गुरौ **चरन्ति** आचरन्ति **तत् ते पदं** तत् अक्षराख्यं पदं पदनीयं ते तव **संग्रहेण** संग्रहः संक्षेपः तेन संक्षेपेण **प्रवक्ष्ये** कथयिष्यामि॥  
-  
-स यो ह वै तद्भगवन्मनुष्येषु प्रायणान्तमोंकारमभिध्यायीत कतमं वाव स तेन लोकं जयतीति। तस्मै स होवाच एतद्वै सत्यकाम परं चापरं च ब्रह्म यदोंकारः इत्युपक्रम्य यः पुनरेतं त्रिमात्रेणोमित्येतेनैवाक्षरेण परं पुरुषमभिध्यायीत (प्र0 उ₀ 5।1।2।5॥ -- स सामभिरुन्नीयते ब्रह्मलोकम् इत्यादिना वचनेन अन्यत्र धर्मादन्यत्राधर्मात् इति च उपक्रम्य सर्वे वेदा यत्पदमामनन्ति। तपांसि सर्वाणि च यद्वदन्ति। यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण ब्रवीम्योमित्येतत् (क0 उ₀ 1।2।14.15) इत्यादिभिश्च वचनैः परस्य ब्रह्मणो वाचकरूपेण प्रतिमावत् प्रतीकरूपेण वा परब्रह्मप्रतिपत्तिसाधनत्वेन मन्दमध्यमबुद्धीनां विवक्षितस्य ओंकारस्य उपासनं कालान्तरे मुक्तिफलम् उक्तं यत् तदेव इहापि कविं पुराणमनुशासितारम् (गीता 8।9) यदक्षरं वेदविदो वदन्ति (गीता 8।11) इति च उपन्यस्तस्य परस्य ब्रह्मणः पूर्वोक्तरूपेण प्रतिपत्त्युपायभूतस्य ओंकारस्य कालान्तरमुक्तिफलम् उपासनं योगधारणासहितं वक्तव्यम् प्रसक्तानुप्रसक्तं च यत्किञ्चित् इत्येवमर्थः उत्तरो ग्रन्थ आरभ्यते --
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-8.11 Pravaksye, I shall speak; te, to you; samgrahena, briefly; tat, of
-that; which is called the aksaram, immutable-that whch does not get
-exhausted, which is indestructible; padam, Goal to be reached; yat,
-which; veda-vidah, the knowers of the Vedas, the knowers of the purport
-of the Vedas; vedanti, declare, speak of It as opposed to all
-alifications-'It is neither gross nor minute' (Br. 3.8.8) etc.-, in
-accordance with the Upanisadic text, 'O Gargi, the knowers of Brahman
-say this Immutable (Brahman) is that' (ibid); and further, yat, into
-which, after the attainment of complete realization; visanti, enter;
-yatayah, the diligent ones, the monks; who have become vita-ragah, free
-from attachment; and icchantah, aspiring to know (-to know being
-supplied to complete the sense-); yat, which Immutable; people caranti,
-practise; brahmacaryam, celibacy-at the teacher's house. Commencing
-with, '"O venerable sir, which world does he really win thery who, among
-men, intently meditates on Om in that wonerful way till death;" To him
-he said, "O Satyakama, this very Brahman that is (known as) the inferior
-and superior is but this Om"' (pr.5.1-2), it has been stated, 'Again,
-anyone who meditates on the supreme Purusa with the help of this very
-syllable Om, as possessed of three letters,৷৷.he is lifted up to the
-world of Brahma (Hiranyagarbha) by the Sama-mantras,' (op.cit.5) etc.
-Again, beginning with '(Tell me of that thing which you see as)
-different from virtue, different from vice,' it has been stated, 'I tell
-you briefly of that goal which all the Vedas with one voice propound,
-which all the austerities speak of, and wishing for which people
-practise Brahmacarya: it is this, viz Om' (Ka.1.2.14-15), etc. In the
-above otations, Om which is going to be spoken of is presented as a name
-of this supreme Brahman, and also as Its symbol like an image. This has
-been done as a means to meditation on it (Om) for the attainment of the
-supreme Brahman by poeple of low and mediocre intellect, in as much as
-this leads to Liberation in course of time. Here also that very
-meditation on Om in the manner stated above-which is the means of
-attaining the supreme Brahman introduced in, '(He who meditates on) the
-Omniscient, the Ancient,' and in, '(I shall speak to you birefly of that
-immutable Goal) which the knowers of the Vedas declare,' and which
-(meditation) leads to Liberation in due course \[Realization of Brahman
-leads to immediate Liberation (sadyomukti, whereas meditation
-(contemplation, upasana) leads to gradual Liberation
-(krama-mukti).-Tr.\]-has to be spoken of along with 'adherence to yoga'
-as also whatever is connected directly or indirectly with it. For this
-purpose the following text is begun:
+8.11 Pravaksye, I shall speak; te, to you; samgrahena, briefly; tat, of that; which is called the aksaram, immutable-that whch does not get exhausted, which is indestructible; padam, Goal to be reached; yat, which; veda-vidah, the knowers of the Vedas, the knowers of the purport of the Vedas; vedanti, declare, speak of It as opposed to all alifications-'It is neither gross nor minute' (Br. 3.8.8) etc.-, in accordance with the Upanisadic text, 'O Gargi, the knowers of Brahman say this Immutable (Brahman) is that' (ibid); and further, yat, into which, after the attainment of complete realization; visanti, enter; yatayah, the diligent ones, the monks; who have become vita-ragah, free from attachment; and icchantah, aspiring to know (-to know being supplied to complete the sense-); yat, which Immutable; people caranti, practise; brahmacaryam, celibacy-at the teacher's house.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.11॥ फिर भी भगवान् आगे बतलाये जानेवाले उपायोंसे प्राप्त होनेयोग्य और
-वेदविदो वदन्ति इत्यादि विशेषणोंद्वारा वर्णन किये जानेयोग्य ब्रह्मका
-प्रतिपादन करते हैं --, हे गार्गि ब्राह्मणलोग उसी इस अक्षरका वर्णन किया
-करते हैं इस श्रुतिके अनुसार वेदके परम अर्थको,जाननेवाले विद्वान् जिस
-अक्षरका अर्थात् जिसका कभी नाश न हो ऐसे परमात्माका वह न स्थूल है न
-सूक्ष्म है इस प्रकार सब विशेषोंका निराकरण करके वर्णन किया करते हैं तथा
-जिनकी आसक्ति नष्ट हो चुकी है ऐसे वीतराग यत्नशील संन्यासी यथार्थ ज्ञानकी
-प्राप्ति हो जानेपर जिसमें प्रविष्ट होते हैं। एवं जिस अक्षरको जानना
-चाहनेवाले ( साधक ) गुरुकुलमें ब्रह्मचर्यव्रतका पालन किया करते हैं वह
-अक्षरनामक पद अर्थात् प्राप्त करनेयोग्य स्थान मैं तुझे संग्रहसे --
-संक्षेपसे बतलाता हूँ। संग्रह संक्षेपको कहते हैं। सत्यकामके यह पूछनेपर कि
-हे भगवन् मनुष्योंमेंसे वह जो कि मरणपर्यन्त ओंकारका भली प्रकार ध्यान करता
-रहता है वह उस साधनसे किस लोकको जीत लेता है पिप्पलाद ऋषिने कहा कि हे
-सत्यकाम यह ओंकार ही निःसन्देह परब्रह्म है और यही अपर ब्रह्म भी है। इस
-प्रकार प्रसङ्ग आरम्भ करके फिर जो कोई इस तीन मात्रावाले ओम् इस
-अक्षरद्वारा परम पुरुषकी उपासना करता रहता है। इत्यादि वचनोंसे (
-प्रश्नोपनिषद्में ) तथा जो धर्मसे विलक्षण है और अधर्मसे भी विलक्षण है इस
-प्रकार प्रसङ्ग आरम्भ करके फिर समस्त वेद जिस परमपदका वर्णन कर रहे हैं
-समस्त तप जिसको बतला रहे हैं तथा जिस परमपदको चाहनेवाले ब्रह्मचर्यका पालन
-किया करते हैं वह परमपद संक्षेपसे तुझे बतलाऊँगा वह है ओम् ऐसा यह ( एक
-अक्षर )। इत्यादि वचनोंसे ( कठोपनिषद्में )। परब्रह्मका वाचक होनेसे एवं
-प्रतिमाकी भाँति उसका प्रतीक ( चिह्न ) होनेसे मन्द और मध्यम बुद्धिवाले
-साधकोंके लिये जो परब्रह्मपरमात्माकी प्राप्तिका साधनरूप माना गया है उस
-ओंकारकी कालान्तरमें मुक्तिरूप फल देनेवाली जो उपासना बतलायी गयी है  
-  
-,
+॥8.11॥ फिर भी भगवान् आगे बतलाये जानेवाले उपायोंसे प्राप्त होनेयोग्य और वेदविदो वदन्ति इत्यादि विशेषणोंद्वारा वर्णन किये जानेयोग्य ब्रह्मका प्रतिपादन करते हैं --, हे गार्गि ब्राह्मणलोग उसी इस अक्षरका वर्णन किया करते हैं इस श्रुतिके अनुसार वेदके परम अर्थको,जाननेवाले विद्वान् जिस अक्षरका अर्थात् जिसका कभी नाश न हो ऐसे परमात्माका वह न स्थूल है न सूक्ष्म है इस प्रकार सब विशेषोंका निराकरण करके वर्णन किया करते हैं तथा जिनकी आसक्ति नष्ट हो चुकी है ऐसे वीतराग यत्नशील संन्यासी यथार्थ ज्ञानकी प्राप्ति हो जानेपर जिसमें प्रविष्ट होते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.11॥ येन केनचिन्मन्त्रादिना ध्यान-काले भगवद्-अनुस्मरणे प्राप्ते
-सत्य् अभिधानत्वे नियन्तुं स्मर्तव्यत्वेन प्रकृत-परम-पुरुषस्य
-त्रैविद्य-वृद्ध-प्रसिद्ध्या प्रामाणिकत्वम् आह -- **पुनर् अपीति।** उपायो
-वक्ष्यमाण ओङ्कारः।  
-अविषये प्रतीचि ब्रह्मणि वेदार्थ-विदाम् अपि कथं
-वचनमित्याशङ्क्या-विषयत्वमत्यक्त्वैवेति मत्वा श्रुतिमुदाहरति --
-**तद् वेति।** तथापि तस्मिन्न-विषये सर्व-विशेष-शून्ये वचनमनुचितमित्याशङ्क्याह
--- **सर्वेति।** न केवलं विद्वद् अनुभव-सिद्धं यथोक्तं ब्रह्म किंतु
-मुक्तोपसृप्यतया मुक्तानाम् अपि प्रसिद्धमित्याह -- **किञ्चेति।** केषां पुनः
-संन्यासित्वं तद् आह -- **वीतरागा इति।** ज्ञानार्थं ब्रह्मचर्य-विधानाद् अपि
-ब्रह्म ज्ञेयत्वेन प्रसिद्धमित्याह -- **यच् चेति।** कथं तर्हि यथोक्तं
-ब्रह्म मम ज्ञातुं शक्यमित्य् आकुलित-चेत-समर्जुनं प्रत्याह -- **तत्ते
-पदम् इति।**
+॥8.11॥ येन केनचिन्मन्त्रादिना ध्यान-काले भगवद्-अनुस्मरणे प्राप्ते सत्य् अभिधानत्वे नियन्तुं स्मर्तव्यत्वेन प्रकृत-परम-पुरुषस्य त्रैविद्य-वृद्ध-प्रसिद्ध्या प्रामाणिकत्वम् आह -- **पुनर् अपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे कार्क्की! अन्द अक्षरम् इदुदाऩ् ऎऩ्ऱु पिरामणर्गळ्वर् णित्तिरुक्किऱार्गळ् ऎऩ्ऱ सुरुदिवाक्कियत्तिऩ् पडि, वेदत्तै नऩ्गु उणर्न्दवर्गळ् नासमऱ्ऱ परमात्मावै अदु स्तूलमल्ल, सूक्ष्मम् अल्ल ऎऩ्बदु मुदलिय विसेषणङ्गळाल् निरागरित्तुक् कूऱुगिऱार्।
+
+</details>
+
+</details>
+
+  
+किञ्च -- **विशन्ति** प्रविशन्ति सम्यग्-दर्शन-प्राप्तौ सत्यां यत् **यतयः** यतनशीलाः संन्यासिनः **वीतरागाः** वीतः विगतः रागः येभ्यः ते वीतरागाः।
+
+  
+**यच् च** अक्षर**मिच्छन्तः** -- ज्ञातुम् इति वाक्य-शेषः -- **ब्रह्मचर्यं** गुरौ **चरन्ति** आचरन्ति **तत् ते पदं**  
+तत् अक्षराख्यं पदं पदनीयं ते तव **संग्रहेण** संग्रहः संक्षेपः  
+तेन संक्षेपेण **प्रवक्ष्ये** कथयिष्यामि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+एवं जिस अक्षरको जानना चाहनेवाले ( साधक ) गुरुकुलमें ब्रह्मचर्यव्रतका पालन किया करते हैं वह अक्षरनामक पद अर्थात् प्राप्त करनेयोग्य स्थान मैं तुझे संग्रहसे -- संक्षेपसे बतलाता हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उपायो वक्ष्यमाण ओङ्कारः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎवरुक्कु आसै नीङ्गियदो अन्द मुयऱ्सि उडैय सन्नियासि यदार्त्त ञाऩत्तै अडैन्दवुडऩ् ऎदिल् पिरवेसिक् किऱार्गळो?
+
+मेलुम् अक्षरत्तै अऱिय विरुम्बुगिऱवर्गळ् कुरुगुलत्तिल् पिरह्म्मच्चरियत्तै अऩुष्ट्टिक्किऩ्ऱार्गळ्। अऱिय ऎऩ्ऱ पदम् वाक्कियत्तिल् तॊक्कि निऱ्किऩ्ऱदु।
+
+अन्द अक्षरम् ऎऩप्पडुम् अडैयवेण्डिय पदत्तै उऩक्कु सुरुक्कमागच् चॊल्लुगिऱेऩ्।
+
+</details>
+
+</details>
+
+  
+  
+स यो ह वै तद्भगवन्-मनुष्येषु प्रायणान्तम् ओंकारमभिध्यायीत  
+कतमं वाव स तेन लोकं जयतीति।   
+तस्मै स होवाच एतद् वै सत्य-काम परं चापरं च ब्रह्म  
+यदोंकारः इत्य् उपक्रम्य यः पुनर् एतं त्रिमात्रेणोमित्येतेनैवाक्षरेण परं पुरुषम् अभिध्यायीत (प्र॰ उ॰ 5।1।2।5॥  
+-- स सामभिर् उन्नीयते ब्रह्म-लोकम् इत्य्-आदिना वचनेन  
+अन्यत्र धर्माद् अन्यत्राधर्मात् इति च उपक्रम्य  
+सर्वे वेदा यत् पदम् आमनन्ति।  
+तपांसि सर्वाणि च यद्व्-अदन्ति।  
+यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत् ते पदं संग्रहेण ब्रवीम्योमित्येतत् (क॰ उ॰ 1।2।14.15) इत्य्-आदिभिश् च वचनैः परस्य ब्रह्मणो वाचक-रूपेण प्रतिमावत् प्रतीक-रूपेण वा पर-ब्रह्म-प्रतिपत्ति-साधनत्वेन  
+मन्द-मध्यम् अबुद्धीनां विवक्षितस्य ओंकारस्य उपासनं कालान्तरे मुक्ति-फलम् उक्तं  
+यत् तद् एव इहापि कविं पुराणम् अनुशासितारम् (गीता 8।9) यद् अक्षरं वेद-विदो वदन्ति (गीता 8।11) इति च उपन्यस्तस्य परस्य ब्रह्मणः पूर्वोक्त-रूपेण प्रतिपत्त्य्-उपाय-भूतस्य ओंकारस्य कालान्तरम् उक्ति-फलम् उपासनं  
+योग-धारणासहितं वक्तव्यम् प्रसक्तानुप्रसक्तं च यत् किञ्चित् इत्य्-एवम्-अर्थः उत्तरो ग्रन्थ आरभ्यते --
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Commencing with, '"O venerable sir, which world does he really win thery who, among men, intently meditates on Om in that wonerful way till death;" To him he said, "O Satyakama, this very Brahman that is (known as) the inferior and superior is but this Om"' (pr.5.1-2), it has been stated, 'Again, anyone who meditates on the supreme Purusa with the help of this very syllable Om, as possessed of three letters,…he is lifted up to the world of Brahma (Hiranyagarbha) by the Sama-mantras,' (op.cit.5) etc. Again, beginning with '(Tell me of that thing which you see as) different from virtue, different from vice,' it has been stated, 'I tell you briefly of that goal which all the Vedas with one voice propound, which all the austerities speak of, and wishing for which people practise Brahmacarya: it is this, viz Om' (Ka.1.2.14-15), etc. In the above otations, Om which is going to be spoken of is presented as a name of this supreme Brahman, and also as Its symbol like an image. This has been done as a means to meditation on it (Om) for the attainment of the supreme Brahman by poeple of low and mediocre intellect, in as much as this leads to Liberation in course of time. Here also that very meditation on Om in the manner stated above-which is the means of attaining the supreme Brahman introduced in, '(He who meditates on) the Omniscient, the Ancient,' and in, '(I shall speak to you birefly of that immutable Goal) which the knowers of the Vedas declare,' and which (meditation) leads to Liberation in due course \[Realization of Brahman leads to immediate Liberation (sadyomukti, whereas meditation (contemplation, upasana) leads to gradual Liberation (krama-mukti).-Tr.\]-has to be spoken of along with 'adherence to yoga' as also whatever is connected directly or indirectly with it. For this purpose the following text is begun:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+संग्रह संक्षेपको कहते हैं। सत्यकामके यह पूछनेपर कि हे भगवन् मनुष्योंमेंसे वह जो कि मरणपर्यन्त ओंकारका भली प्रकार ध्यान करता रहता है वह उस साधनसे किस लोकको जीत लेता है पिप्पलाद ऋषिने कहा कि हे सत्यकाम यह ओंकार ही निःसन्देह परब्रह्म है और यही अपर ब्रह्म भी है। इस प्रकार प्रसङ्ग आरम्भ करके फिर जो कोई इस तीन मात्रावाले ओम् इस अक्षरद्वारा परम पुरुषकी उपासना करता रहता है। इत्यादि वचनोंसे ( प्रश्नोपनिषद्में ) तथा जो धर्मसे विलक्षण है और अधर्मसे भी विलक्षण है इस प्रकार प्रसङ्ग आरम्भ करके फिर समस्त वेद जिस परमपदका वर्णन कर रहे हैं समस्त तप जिसको बतला रहे हैं तथा जिस परमपदको चाहनेवाले ब्रह्मचर्यका पालन किया करते हैं वह परमपद संक्षेपसे तुझे बतलाऊँगा वह है ओम् ऐसा यह ( एक अक्षर )। इत्यादि वचनोंसे ( कठोपनिषद्में )। परब्रह्मका वाचक होनेसे एवं प्रतिमाकी भाँति उसका प्रतीक ( चिह्न ) होनेसे मन्द और मध्यम बुद्धिवाले साधकोंके लिये जो परब्रह्मपरमात्माकी प्राप्तिका साधनरूप माना गया है उस ओंकारकी कालान्तरमें मुक्तिरूप फल देनेवाली जो उपासना बतलायी गयी है  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अविषये प्रतीचि ब्रह्मणि वेदार्थ-विदाम् अपि कथं वचनमित्याशङ्क्या-विषयत्वमत्यक्त्वैवेति मत्वा श्रुतिमुदाहरति -- **तद् वेति।** तथापि तस्मिन्न-विषये सर्व-विशेष-शून्ये वचनमनुचितमित्याशङ्क्याह -- **सर्वेति।** न केवलं विद्वद् अनुभव-सिद्धं यथोक्तं ब्रह्म किंतु मुक्तोपसृप्यतया मुक्तानाम् अपि प्रसिद्धमित्याह -- **किञ्चेति।** केषां पुनः संन्यासित्वं तद् आह -- **वीतरागा इति।** ज्ञानार्थं ब्रह्मचर्य-विधानाद् अपि ब्रह्म ज्ञेयत्वेन प्रसिद्धमित्याह -- **यच् चेति।** कथं तर्हि यथोक्तं ब्रह्म मम ज्ञातुं शक्यमित्य् आकुलित-चेत-समर्जुनं प्रत्याह -- **तत्ते पदम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पगवाऩे! मऩिदर्गळुळ् ऎवऩ् अदिगारियो अवऩ् मरणगालम् वरैयिलुम् ओम्गारत्तै तियाऩम् सॆय्गिऱाऩो अदऩाल् अन्द सादगऩ् ऎन्द उलगत्तै अडैगिऱाऩ् ऎऩ्ऱु केट् पवऩिडम् इव्वाऱु पिप्पलादर् कूऱुगिऱार्। हे सत्तियगाम! परप् पिरह्ममायुम् अबरप्रह्ममायुम् उळ्ळदु ओम्गारमे ऎऩ्ऱु आरम्बित्तु ऎवऩ् मऱुबडियुम् अन्द मूऩ्ऱु मात्तिरैगळै उडैय ओम्गारमागिय अक्षरत्ताल् मेलाऩ पुरुषऩैत् तियाऩम् सॆय्गिऱाऩो ऎऩ्बदु मुदलिय (प्रच्ऩोबनिषत्) वसऩङ्गळिऩाल्
+
+तर्मत्तैक् काट्टिलुम् वेऱु, अदर्मत्तैक् काट्टिलुम् वेऱु ऎऩ्ऱु आरम्बित्तु ऎल्ला वेदङ्गळुम् ऎन्द परमबदत्तैक् कुऱित्तु वर्णऩै सॆय्गिऱदो ऎल्ला तवङ्गळुम् ऎदैच् चॊल्लुगिऱदो ऎदै इच्चित्तु पिरह्म्मच्चरियत्तैक् कडैबिडिक्किऱार्गळो अन्द पदम् सुरुक्कमाग ओम् ऎऩ्बदागुम् ऎऩ्बदु मुदलिय (कडोबनिषत्) वसऩङ्गळाल्
+
+परप्रह्मत्तैक् कुऱिक्कुम् सॊल्लाऩदु पिरिदिमाबोल (विक्किरहम् पोल) पिरदीग (सिऩ्ऩमाग) इरुप्पदाल् परप्रह्मत्तै अऱिव तऱ्कु मन्द, मत्यम पुत्ति उडैयवर्गळुक्कु सादऩमागक् कूऱप्पट्ट ओम्गार उबासऩैयिऩाल् कालान्दरत्तिल् (पिऱ्कालत्तिल्) मुक्ति यैक् कॊडुप्पदाग ऎदु कूऱप्पट्टदो
+
+अदुवे इङ्गुम् (कविम् पुराणमऩुसासिदारम्, यदक्षरम् वेद विदो वदन्दि) ऎऩ्ऱु ऎडुत्तुक् कूऱप्पट्टबडि अऱिवदऱ्कु उबाय माऩ कालान्दरत्तिल् पलत्तैक् कॊडुक्कक्कूडिय ओम्गार उबा सऩै योगदारणैयुडऩ् (उऱुदियाग निऱ्ऱलुडऩ्) कूडिय तियाऩ माऩदु उबदेसिक्कवेण्डियदु ऎऩ्ऱु करुदि मुक्कियमाऩदु, मऱ्ऱुम् अदऩैच् चार्न्द विषयङ्गळै ऎडुत्तुक् कूऱुवदऱ्काग मेल्वरुम् किरन्दमाऩदु आरम्बिक्कप्पडुगिऱदु।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥8.11॥ भ्रुवोर् मध्ये प्राणम् आवेश्येत्युक्तं तत्किं कृत्वा कर्तव्यं
-तत्-कृत्वा च किं कर्तव्यमित्य् एतद्वयं वदिष्यंस्तत्र प्रतीकत्वेन चिन्त्यं
-प्रणवं तावद् वाच्य-वाचकयोरभेद-विवक्षया स्तौति -- यद् अक्षरं प्रणवाख्यं वाचकं
-वेद-विदो वेदादौ वदन्ति।  
-यद् वा यद् अक्षरं ब्रह्म तद् वाच्यंएतद् वै तद् अक्षरं
-गार्गि ब्राह्मणा अभिवद् अन्त्य-स्थूलमनण्वह्रस्वमदीर्घम् इत्य्-एवं-लक्षणं वा
-वेद-विद उपनिषद्-विदो वदन्ति यच् च यतयो विशन्ति ब्रह्म-प्रतीकत्वेन
-शरणी-कुर्वन्ति पक्षे सम्यग्-दर्शने सति  
-सरित्-सागर-न्यायेन यत्-प्रविशन्ति
-यतयः।  
+॥8.11॥ भ्रुवोर् मध्ये प्राणम् आवेश्येत्युक्तं तत्किं कृत्वा कर्तव्यं तत्-कृत्वा च किं कर्तव्यमित्य् एतद्वयं वदिष्यंस्तत्र प्रतीकत्वेन चिन्त्यं प्रणवं तावद् वाच्य-वाचकयोरभेद-विवक्षया स्तौति -- यद् अक्षरं प्रणवाख्यं वाचकं वेद-विदो वेदादौ वदन्ति।  
+यद् वा यद् अक्षरं ब्रह्म तद् वाच्यंएतद् वै तद् अक्षरं गार्गि ब्राह्मणा अभिवद् अन्त्य-स्थूलमनण्वह्रस्वमदीर्घम् इत्य्-एवं-लक्षणं वा वेद-विद उपनिषद्-विदो वदन्ति यच् च यतयो विशन्ति ब्रह्म-प्रतीकत्वेन शरणी-कुर्वन्ति पक्षे सम्यग्-दर्शने सति  
+सरित्-सागर-न्यायेन यत्-प्रविशन्ति यतयः।  
 यत् अक्षरमिच्छन्तो ब्रह्मचर्यं चरन्तीति पक्ष-द्वये ऽपि समानम्।  
-तत्ते
-पदं वर्ण-त्रयात्मकं पदनीयं वा स्थानं विष्णोः परमं पदं संग्रहेण
-प्रवक्ष्ये।  
+तत्ते पदं वर्ण-त्रयात्मकं पदनीयं वा स्थानं विष्णोः परमं पदं संग्रहेण प्रवक्ष्ये।  
 अयं च वाच्य-वाचकयोरभेदः श्रुतिच्छायया गम्यते।  
-अन्यत्र
-धर्माद् अन्यत्रा धर्मात् इति सर्व-धर्मातीतं ब्रह्म प्रकृत्य-सर्वे वेदा
-यत्-पदम् आमनन्ति तपांसि सर्वाणि च यद्व्-अदन्ति।  
-यदिच्छन्तो ब्रह्मचर्यं चरन्ति
-तत्ते पदं संग्रहेण ब्रवीम्योमित्य् एतत्।  
+अन्यत्र धर्माद् अन्यत्रा धर्मात् इति सर्व-धर्मातीतं ब्रह्म प्रकृत्य-सर्वे वेदा यत्-पदम् आमनन्ति तपांसि सर्वाणि च यद्व्-अदन्ति।  
+यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण ब्रवीम्योमित्य् एतत्।  
 इत्योंकारेणोपसंहारात्।  
-तत्-फलं च
-प्रतीक-भावात्।  
-ओंकारं प्रतीकत्वेन प्रकल्प्य तद् वारा शुद्धं शबलं वा ब्रह्म
-प्रतिपत्तव्यम्।  
-तथा च श्रुत्य्-अन्तरेए तद् वै सत्य-काम परं चापरं च ब्रह्म
-यदोंकारः इत्य् उपक्रम्यतस्माद् एवं-विद्वानेतेनैवायतनेनैकतरमन्वेति इति
-दृष्टम्।  
+तत्-फलं च प्रतीक-भावात्।  
+ओंकारं प्रतीकत्वेन प्रकल्प्य तद् वारा शुद्धं शबलं वा ब्रह्म प्रतिपत्तव्यम्।  
+तथा च श्रुत्य्-अन्तरेए तद् वै सत्य-काम परं चापरं च ब्रह्म यदोंकारः इत्य् उपक्रम्यतस्माद् एवं-विद्वानेतेनैवायतनेनैकतरमन्वेति इति दृष्टम्।  
 आयतनं शाल-ग्रामवत् प्रतीकं तेन।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥8.11॥ इदानीं येन केचचिन्मन्त्रादिना ध्यान-काले भगवद्-अनुस्मरणे प्राप्ते स
-यो ह वैतद्भगवन्मुष्येष्वाप्रायणं  
-तमोंकारमभिध्यायीत कतमं वा स तेन लोकं
-जयति तस्मै सहोवाच एतद् वै सत्य-काम परं चापरं च ब्रह्म यदोंकारः
-इत्य् उपक्रम्ययः पुनर् एतं त्रिमात्रेणोमित्येतेनैवाक्षरेण परं
-पुरुषम् अभिध्यायीत-प्रणवो धनुः शरो ह्यात्मा  
-ब्रह्म तल्-लक्ष्यमुच्यते।
-अप्रमत्तेन वेद्धव्यं शरवत्तन्मयो भवेत्।  
-अन्यत्र
-धर्मादन्यत्राधर्मात्इतचोपक्रम्यसर्वे वेदा  
-यत्-पद-भामन्ति तपांसि सर्वाणि च
-यद्व्-अदन्ति।  
-यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण
-ब्रवीम्योमित्य् एतत् इत्यादि-वचनैः परस्य ब्रह्मणो वाचरुपेण
-प्रतिभावत् प्रतीक-रुपेण च पर-ब्रह्म-प्राप्ति-साधनत्वेन मन्द-मध्यम् अबुद्धीनां
-विवक्षितस्योंकारोपासनस्य परस्य ब्रह्मणो वाचक-रुपेण प्रतिभावत् प्रतीक-रुपेण
-च पर-ब्रह्म-प्राप्ति-साधनत्वेन मन्द-मध्यम् अबुद्धीनां विवक्षितस्योकारोपासनस्य
-कालान्तरम् उक्त-फलं यद् उक्तं तदे वेहापीत्योंकारेण भगवान् स्मर्तव्य इत्य्-आशयेनाह
--- यद् इत्य्-आदिना।  
-यद् अक्षरं न क्षरतीत्यक्षरं अविनाशि वेद-विदो वेदार्थ-ज्ञा
-वदन्ति।  
-तद् वा एतद् अक्षरं गार्गि ब्राह्मणा अभिवदन्ति इति
-श्रुतेः।  
-अस्थूलमनण्वह्नस्वमदीर्घम्अशब्दमस्पर्शमरुपमव्ययम् इत्य्-आदिना
-सर्व-विशेष-निवृत्तत्वेनाभिवदनतीत्यर्थः।  
-न केवलमाभिवदन्त्य् एवापि तु
-सभ्यग्-दर्शन-प्राप्तौ यतयो यत्न-शीलाः संन्यासिनो वीतः अपगतो राग इत उपलक्षणं
-रागादिर् येभ्यस् ते वीत-रागाः।  
-रागस्यैवोपादानं तु द्वेषादीनां मूल-भूतो रागग
-एवेत्यभिप्रायेण।  
-यद् विशन्ति प्रविशन्ति सभ्यग्-ज्ञान-प्राप्तौ सत्यां
-यदिच्छन्तो ज्ञातुम् इति शेषः।  
-ब्रह्मचर्यं गुरौ चरन्ति तद् एतद् वेदानुवचनेन
-ब्राह्मणा विविदिषन्ति इति श्रुतेः तत्-पदं ते संक्षेपेण प्रवक्ष्ये
-कथयिष्यामि।
+॥8.11॥ इदानीं येन केचचिन्मन्त्रादिना ध्यान-काले भगवद्-अनुस्मरणे प्राप्ते स यो ह वैतद्भगवन्मुष्येष्वाप्रायणं  
+तमोंकारमभिध्यायीत कतमं वा स तेन लोकं जयति तस्मै सहोवाच एतद् वै सत्य-काम परं चापरं च ब्रह्म यदोंकारः इत्य् उपक्रम्ययः पुनर् एतं त्रिमात्रेणोमित्येतेनैवाक्षरेण परं पुरुषम् अभिध्यायीत-प्रणवो धनुः शरो ह्यात्मा  
+ब्रह्म तल्-लक्ष्यमुच्यते। अप्रमत्तेन वेद्धव्यं शरवत्तन्मयो भवेत्।  
+अन्यत्र धर्मादन्यत्राधर्मात्इतचोपक्रम्यसर्वे वेदा  
+यत्-पद-भामन्ति तपांसि सर्वाणि च यद्व्-अदन्ति।  
+यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण ब्रवीम्योमित्य् एतत् इत्यादि-वचनैः परस्य ब्रह्मणो वाचरुपेण प्रतिभावत् प्रतीक-रुपेण च पर-ब्रह्म-प्राप्ति-साधनत्वेन मन्द-मध्यम् अबुद्धीनां विवक्षितस्योंकारोपासनस्य परस्य ब्रह्मणो वाचक-रुपेण प्रतिभावत् प्रतीक-रुपेण च पर-ब्रह्म-प्राप्ति-साधनत्वेन मन्द-मध्यम् अबुद्धीनां विवक्षितस्योकारोपासनस्य कालान्तरम् उक्त-फलं यद् उक्तं तदे वेहापीत्योंकारेण भगवान् स्मर्तव्य इत्य्-आशयेनाह -- यद् इत्य्-आदिना।  
+यद् अक्षरं न क्षरतीत्यक्षरं अविनाशि वेद-विदो वेदार्थ-ज्ञा वदन्ति।  
+तद् वा एतद् अक्षरं गार्गि ब्राह्मणा अभिवदन्ति इति श्रुतेः।  
+अस्थूलमनण्वह्नस्वमदीर्घम्अशब्दमस्पर्शमरुपमव्ययम् इत्य्-आदिना सर्व-विशेष-निवृत्तत्वेनाभिवदनतीत्यर्थः।  
+न केवलमाभिवदन्त्य् एवापि तु सभ्यग्-दर्शन-प्राप्तौ यतयो यत्न-शीलाः संन्यासिनो वीतः अपगतो राग इत उपलक्षणं रागादिर् येभ्यस् ते वीत-रागाः।  
+रागस्यैवोपादानं तु द्वेषादीनां मूल-भूतो रागग एवेत्यभिप्रायेण।  
+यद् विशन्ति प्रविशन्ति सभ्यग्-ज्ञान-प्राप्तौ सत्यां यदिच्छन्तो ज्ञातुम् इति शेषः।  
+ब्रह्मचर्यं गुरौ चरन्ति तद् एतद् वेदानुवचनेन ब्राह्मणा विविदिषन्ति इति श्रुतेः तत्-पदं ते संक्षेपेण प्रवक्ष्ये कथयिष्यामि।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥8.11॥ इदानीं येन केन चिद् अभिधानेन ध्यान-काले भगवद्-अनुस्मरणे प्राप्ते सर्वे
-वेदा यत् पदम् आमनन्ति तपांसि सर्वाणि च यद्व्-अदन्ति।  
-यदिच्छन्तो ब्रह्मचर्यं
-चरन्ति तत्ते पदं सग्रहेण ब्रवीम्योमित्य् एतत् इत्यादि-श्रुति-प्रतिपादितत्वेन
-प्रणवेनैवाभिधानेन तद् अनुस्मरणं कर्तव्यं नान्येन मन्त्रादिनेति
-नियन्तुम् उपक्रमते -- यद् अक्षरमविनाशि ओंकाराख्यं ब्रह्म वेद-विदो वदन्तिएतद् वै
-तद् अक्षरं गार्गि ब्राह्मणा अभिवद्-अन्त्य-स्थूलमनण्व-ह्रस्वम् अदीर्घम् इत्यादि-वचनैः
-सर्व-विशेष-निवर्तनेन प्रतिपादयन्ति।  
-न केवलं प्रमाण-कुशलैर् एव प्रतिपन्नं
-किंतु मुक्तोपसृप्यतया तैरप्य् अनुभूतमित्याह -- विशन्ति स्वरूपतया
-सम्यग्-दर्शनेन यद् अक्षरं यतयो यत्न-शीलाः संन्यासिनो वीतरागा निस्पृहाः।  
-न
-केवलं सिद्धैर् अनुभूतं साधकानाम् अपि  
-सर्वो ऽपि प्रयासस् तद् अर्थ इत्य् आह --
-यदिच्छन्तो ज्ञातुं नैष्ठिका ब्रह्मचारिणो ब्रह्मचर्यं गुरु-कुल-वासादि
-तपश्-चरन्ति यावज्-जीवं तद् अक्षराख्यं पदं पदनीयं ते तुभ्यं संग्रहेण
-संक्षेपेणाहं प्रवक्ष्ये प्रकर्षेण कथयिष्यामि यथा तव बोधो भवति तथा।
-अतस् तद् अक्षरं कथं मया ज्ञेयमित्याकुलो माभूरित्यभिप्रायः।  
-अत्र च परस्य
-ब्रह्मणो वाचक-रूपेण प्रतिमावत्-प्रतीक-रूपेण चयः पुनर् एतं
-त्रिमात्रेणोमित्यनेनैवाक्षरेण परं पुरुषम् अभिध्यायीत स तमधिगच्छति
-इत्यादि-वचनैर् मन्द-मध्यम् अबुद्धीनां क्रमम् उक्ति-फलकम् उपासनमुक्तं तदेवेहापि
-विवक्षितं भगवता।  
-अतो योग-धारणा-सहितमोंकारोपासनं तत्फलं स्व-स्वरूपं
-ततो ऽपुनर्-आवृत्तिस् तन्-मार्गश्चेत्य् अर्थ-जातमुच्यते यावद्-अध्याय-समाप्ति।
+॥8.11॥ इदानीं येन केन चिद् अभिधानेन ध्यान-काले भगवद्-अनुस्मरणे प्राप्ते सर्वे वेदा यत् पदम् आमनन्ति तपांसि सर्वाणि च यद्व्-अदन्ति।  
+यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सग्रहेण ब्रवीम्योमित्य् एतत् इत्यादि-श्रुति-प्रतिपादितत्वेन प्रणवेनैवाभिधानेन तद् अनुस्मरणं कर्तव्यं नान्येन मन्त्रादिनेति नियन्तुम् उपक्रमते -- यद् अक्षरमविनाशि ओंकाराख्यं ब्रह्म वेद-विदो वदन्तिएतद् वै तद् अक्षरं गार्गि ब्राह्मणा अभिवद्-अन्त्य-स्थूलमनण्व-ह्रस्वम् अदीर्घम् इत्यादि-वचनैः सर्व-विशेष-निवर्तनेन प्रतिपादयन्ति।  
+न केवलं प्रमाण-कुशलैर् एव प्रतिपन्नं किंतु मुक्तोपसृप्यतया तैरप्य् अनुभूतमित्याह -- विशन्ति स्वरूपतया सम्यग्-दर्शनेन यद् अक्षरं यतयो यत्न-शीलाः संन्यासिनो वीतरागा निस्पृहाः।  
+न केवलं सिद्धैर् अनुभूतं साधकानाम् अपि  
+सर्वो ऽपि प्रयासस् तद् अर्थ इत्य् आह -- यदिच्छन्तो ज्ञातुं नैष्ठिका ब्रह्मचारिणो ब्रह्मचर्यं गुरु-कुल-वासादि तपश्-चरन्ति यावज्-जीवं तद् अक्षराख्यं पदं पदनीयं ते तुभ्यं संग्रहेण संक्षेपेणाहं प्रवक्ष्ये प्रकर्षेण कथयिष्यामि यथा तव बोधो भवति तथा। अतस् तद् अक्षरं कथं मया ज्ञेयमित्याकुलो माभूरित्यभिप्रायः।  
+अत्र च परस्य ब्रह्मणो वाचक-रूपेण प्रतिमावत्-प्रतीक-रूपेण चयः पुनर् एतं त्रिमात्रेणोमित्यनेनैवाक्षरेण परं पुरुषम् अभिध्यायीत स तमधिगच्छति इत्यादि-वचनैर् मन्द-मध्यम् अबुद्धीनां क्रमम् उक्ति-फलकम् उपासनमुक्तं तदेवेहापि विवक्षितं भगवता।  
+अतो योग-धारणा-सहितमोंकारोपासनं तत्फलं स्व-स्वरूपं ततो ऽपुनर्-आवृत्तिस् तन्-मार्गश्चेत्य् अर्थ-जातमुच्यते यावद्-अध्याय-समाप्ति।
 </details>
 
 <details><summary>रामरायः - ११</summary>
@@ -634,6 +609,16 @@ purpose the following text is begun:
 <details><summary>Mahadeva Sastri</summary>
 
 That Imperishable Goal which the knowers of the Veda declare, which the self-controlled and the passion-free enter, which desiring they lead the godly life, — That Goal will I declare to thee with brevity.
+
+The Lord now assigns a name to that Brahman whom the Yogin wishes to reach by means to be pointed out again in the sequel, and who will be now described in such terms as 'being declared by the knowers of the Veda,' &c. :
+
+Those who understand the teaching of the Veda declare the Imperishable as devoid of any attribute whatsoever. The sruti says : "This verily is that (which you wished to know of), the Imperishable, O Gàrgî, as the brâhmanas (the knowers of the Brahman) declare, 'not gross, not subtle'" &c. (Bri-Upa. 3-8-8.) The samnyâsins, ever controlling themselves, free from passion, enter the Imperishable, on attaining to right knowledge. And desiring to know the Imperishable they enter on godly life (Brahmacharya) with a Guru. Of That Goal which is called Akshara, the Imperishable, I shall tell thee with brevity.
+
+Having started with the words “He who verily among men meditates on the syllable ‘Om’ till death, what region will he thereby attain to?” he (Pippalâda) said to him (Satyakâma): “O Satyakâma, this, the Brahman, the Higher and the Lower, is the syllable ‘Om’.” (Prasna-Upanishad, 5—1, 2); and it was subsequently said: “He who will meditate on the Supreme Purusha by the three-lettered syllable ‘Om’—he is borne up by the Sâma-hymns to the Brahma-loka, to the region of Brahman.” (Ibid, 5-5).
+
+Again, having started with the words “Elsewhere than in dharma and elsewhere than in a-dharma, tell me what thou seest;” (Katha-Upanishad, 2-13), the sruti says, “that goal which all the Vedas speak of (i.e., are intended for), which all the austerities speak of, desiring which they lead the life of Brahmacharya (celibacy), that goal I tell thee in brevity: It is this, the syllable ‘Om.’” (Ibid 2-14).
+
+In such passages as these, the syllable ‘Om’, regarded either as an expression of the Para-Brahman or as a symbol of Him like an idol, is intended for persons of dull and middling intellects as a means of knowing the Para-Brahman; and the contemplation of the ‘Om’ is said to produce moksha at a subsequent period. Now, the same contemplation (conjoined with firmness in Yoga) of the syllable ‘Om’, productive of mukti at a subsequent period—the ‘Om’ forming, as shown above, a means of knowing the Para-Brahman described here (viii. 9, 11)—has to be taught here as well as some minor matters connected with the main subject. With this view, the Lord proceeds with the sequel:
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -672,6 +657,22 @@ That Imperishable Goal which the knowers of the Veda declare, which the self-con
 यथा ते तद् विषयको बोधो भवेत् तथा संक्षेपतः कथयिष्यामीत्यर्थः ।  
 तत्ते पदं संग्रहेण प्रवक्ष्य इति प्रतिज्ञातोपायं व्यनक्ति-सर्वद्वाराणीति द्वाभ्याम् ।
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—श्रुतौ ऽयः पुनरेतं त्रिमात्रेणोमित्येनेनैवाक्षरेण परं पुरुषमभिध्यायीत स तमधिगच्छतिऽ (प्रश्नो०५।५) इत्यादिना वचनेन ऽसर्वे वेदा यत्पदमामनन्ति, तपांसि सर्वाणि च यद् वदन्ति, यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण ब्रवीम्योमित्येतत्ऽ (कठो० १।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+वेदविदो यदक्षरं वदन्ति ऽएतद्वै तदक्षरं गार्गिऽ ऽअथ परा यया तदक्षरमधिगम्यतेऽ इत्यादिभिः । न केवलं वाचा वदन्ति, किं तु मुक्ताः स्वप्राप्यतयानुभवन्ति चेत्याह — विशन्तीति । वीतरागा निःस्पृहा यतयः यदक्षरं विशन्ति स्वरूपतया प्रविशन्ति । न केवलं ज्ञानिभिरनुभूतम्, किं तु जिज्ञासूनामपि सर्वः प्रयाश्चस्तदर्थ एवेत्याह — यदिच्छन्त इति । ज्ञातुमिति शेषः । यज्ज्ञातुमिच्छन्तः साधकाः गुरुकुलवासादिरूपं ब्रह्मचर्यमाचरन्ति । ब्रह्मचर्यमिति गृहस्थवानप्रस्थधर्माणां यागदानतपसामप्युपलक्षणम्, ऽतमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेनऽ इति श्रुत्या ब्रह्मचारिधर्माणामिव गृहस्थादिधर्माणामपि विविदिषामाधनत्वेन विधानात् । एवं वेदानुवचनयज्ञदानतपोभिर्जिज्ञासितव्यं वीतरागैर्यतिभिः प्रवेष्टव्यमक्षिवेदग्रह्यं कथमहं विजानीयामित्याकुलो मा भूः, अहं खलु ज्ञापयामीत्यभिप्रायेणाह — तत्ते पदमिति । तदक्षराख्यं पदयते गम्यत इति पदं ब्रह्म ते तुभ्यं संग्रहेण संक्षेपेण प्रवक्ष्ये यथा तच्च बोधो भवति तथा प्रकर्षेण वक्ष्ये ॥  
+तदेवाह द्वाभ्याम्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+संग्रहेण संक्षेपेण प्रवक्ष्ये वक्ष्यामि तत्प्राप्त्युपायं कथयिष्यामि । कथं मया ज्ञेयं इति व्याकुलो मा भूत् ।  
+ओमिति । किंच एकाक्षरं अकारोकारमकारसंज्ञं उत्पत्तिस्थितिसंहाराधिष्ठानं पंचाशन्मातृकात्मकं वेदादिरूपेण ब्रह्मादिभ्यः स्वयं राति संरक्षतीति एकाक्षरं अरूपेण सर्वेषु अक्षरेषु प्रविश्य सर्वं सेश्वरं व्याप्नोति अथवा अक्षेषु इंद्रियेषु रमति तत् अक्षरं अथवा न क्षरति तत् अक्षरं सर्ववेदोपसंहारेपि अविनाशि एकं च तत् अक्षरं च एकाक्षरं ओंकारवाच्यं ब्रह्म बृहत्त्वात् बृंहणत्वाद्वा ब्रह्म व्याहरन् उच्चारयन् प्रणवजपं कुर्वन् सन् यः भिक्षुः मां प्रणवरूपिणं परमात्मानं अनुस्मरन् अनुलक्षेण स्मरन् अहमेव परमात्मा इति भावयन् देहं त्यजन् सन् मरणकाले त्यक्तुं इच्छन् सन् प्रयाति पुनरावृत्तिराहित्येन गच्छति सः
 </details>
 </details>
 
@@ -682,24 +683,37 @@ That Imperishable Goal which the knowers of the Veda declare, which the self-con
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥8.11॥ तदेव ध्येयं प्रपञ्चयति -- यदक्षरमित्यादिना। प्राप्यते
-मुमुक्षुभिरिति पदम्। पद गतौ \[4।63\] इति धातोः। तद्विष्णोः परमं पदम्
-\[ऋक्सं.1।2।6।5कठो.3।9\] इति श्रुतेश्च। गीयसे पदमित्येव मुनिभिः पद्यसे
-यतः इति वचनान्नारदीये।
+॥8.11॥ तदेव ध्येयं प्रपञ्चयति -- यदक्षरमित्यादिना। प्राप्यते मुमुक्षुभिरिति पदम्। पद गतौ \[4।63\] इति धातोः। तद्विष्णोः परमं पदम् \[ऋक्सं.1।2।6।5कठो.3।9\] इति श्रुतेश्च। गीयसे पदमित्येव मुनिभिः पद्यसे यतः इति वचनान्नारदीये।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥8.11॥ क्रममुक्त्यर्थं ओङकारोपासनमुच्यत इत्यन्यथाव्याख्यानमपाकर्तुमाह
--- **तदेवे**ति। वायुजययुतानां मरणकाले कर्तव्यमेवमामनुस्मरन् \[8।13\]
-इत्यादिविरोधादिति भावः। ननु पदत्वं शब्दस्यैवोंकारस्य सम्भवति न
-विष्णोरित्यत आह -- **प्राप्यत** इति। कर्मण्यकारप्रत्ययः। पदं स्वरूपमिति
-प्रयोगप्रदर्शनम्।
+॥8.11॥ क्रममुक्त्यर्थं ओङकारोपासनमुच्यत इत्यन्यथाव्याख्यानमपाकर्तुमाह -- **तदेवे**ति। वायुजययुतानां मरणकाले कर्तव्यमेवमामनुस्मरन् \[8।13\] इत्यादिविरोधादिति भावः। ननु पदत्वं शब्दस्यैवोंकारस्य सम्भवति न विष्णोरित्यत आह -- **प्राप्यत** इति। कर्मण्यकारप्रत्ययः। पदं स्वरूपमिति प्रयोगप्रदर्शनम्।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+केन प्रकारेण स्मर्तव्योऽसीत्यस्य परिहार उच्यते "यदक्षरम् "इति । तत्र पूर्वमन्तकालस्मरणस्य सदा तद्भावभावितत्वं साधनमुक्त्वा ब्रह्मचर्ये तथा कथमुच्यत इत्यतो ब्रह्मचर्यपदं तत्परतया व्याचष्टे ॥ मन आदीनामिति ॥ "तत्ते पदं सङ्ग्रहेण प्रवक्ष्ये "इत्यत्र तत्स्मरणप्रकारं प्रवक्ष्य इत्यर्थः ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 The goal which is absolutely indestructible, those versed in the Vedas declare, which the ascetics free from passions enter, desiring which they practise Bramacharya, that goal I shall briefly describe to thee.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+तत्ते पदं सङ्ग्रहेण प्रवक्ष्य इत्यत्र पद्यते इति पदम्, गम्यं वस्तु ।
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+मनआदीनां ब्रह्मणि चरणं ब्रह्मचर्यम् ॥ ११-१२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यदक्षरम् उत्पत्त्यादिषड्विकारशून्यं सदैकाकारं ब्रह्म वेदविदो वदन्ति ‘एतद्वै तदक्षरं गार्गि ब्राह्मणा अभिवदन्त्यस्थूलमनण्वह्रस्वमदीर्घम्’ इत्यादिवचनैरितरजीवजडस्थूलत्वादिधर्मनिषेधतया¹ ‘एतस्मिन् खल्वक्षरे गार्ग्याकाश ओतश्च प्रोतश्च’² इत्याकाशादिसर्वजगदाधारतया ‘एतस्य् वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः’³ इति सूर्यादिनियामकतया च वदन्ति। न केवलं प्रमाणकुशलैस्तैरेवं ज्ञातैः, किन्तु मुक्तैः प्राप्यतयाऽनुभूतमपीत्याह - विशन्ति⁴ यद्यतयः यत्नशीलाः सन्न्यासिनः वीतरागाः इहामुत्र भोगनिस्पृहा अशेषाविद्यानिवृत्तिपूर्वकं प्राप्नुवन्ति। प्रवेशः खगादीनां वृक्षादिष्विव संश्लेषविशेषः। स एव सायुज्यपदवाच्यो मोक्षः। सह युनक्तीति सयुक्, सयुजो भावः सायुज्यमिति व्युत्पत्तेः। ‘अथ पुनर्मृत्युं जयन्ति ब्रह्मणः सायुज्यं गच्छन्ति’ इत्यादिश्रुत्या साम्यरूपमेव सायुज्यमुक्तम्। नतु स्वरूपैक्यम्। ‘यद्देवानामेव महिमानं गत्वाऽऽदित्यस्य सायुज्यं गच्छन्ति। पितृणामेव महिमानं चन्द्रमसः सायुज्यं गच्छन्ति। अग्नेर्वायोरादित्यस्य सायुज्यं गच्छन्ति’ इत्यादिश्रुतिषु सायुज्यशब्दस्य साधर्म्यवाचकत्वदर्शनात्। मुक्तेः प्राक् परेणापि जीवानाआमभेदानङ्गीकारात्। एकत्रैक्यं प्राप्तानामन्यत्र गमनासम्भवाच्च। सायुज्यं साधर्म्यम्, सारूप्यं समानरूपत्वं चतुर्भुजादिना, सामीप्यं विग्रहविशेषेण निकटस्थत्वम्, सालोक्यं समानलोकस्थितत्वमिति चतुर्धा मुक्तिः। तत्र केषाञ्चित् चतस्रोऽपि, केषाञ्चित् तिस्रः, केषाञ्चिद्द्वे, केषाञ्चिदेकैव। उदकपूर्णस्वल्पमहाघटानामिव सर्वेषां पूर्णत्वान्निश्शेषाविद्यानिवृत्तेश्च तासूपाधिः पूर्णानन्दा⁵ तेषामैच्छिको विग्रहः। ‘सङ्कल्पादेव तच्छ्रुतेः’⁶ इति सूत्रात्। ‘यदि पितृलोककामो भवति सङ्कल्पादेवास्य पितरः समुत्तिष्ठन्ति' इत्यादिश्रुतेश्च। 'अथ य इहात्मानमनुविद्य व्रजन्त्येतांश्च सत्यान् कामांस्तेषां सर्वेषु लोकेषु कामचारो भवति' इति श्रुत्या मुक्तानामिच्छोक्तेः। 'कार्यात्यये तदध्यक्षेण सहातः परमभिधानात्' इति सूत्रेण सर्वकार्याणां प्रलये स्वाध्यक्षेण स्वामिना चतुर्मुखेन सह, अतश्चतुर्मुखात् परं गच्छन्तीत्यर्थः। तेन 'सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता' इति श्रुत्या च मुक्तौ भोगोक्तेः। 'स एनान् ब्रह्म गमयति' इति श्रुत्या चतुर्मुखस्य मोक्षप्रापकत्वोक्तेः। 'ये च मुक्ता भवन्तीह नरा भरतसत्तम। तेषां लक्षणमेतद्यच्छ्वेतद्वीपनिवासिनाम्॥' 'तत्र नारायणपरा मानवाश्चन्द्रवर्चसः। अनिन्द्रिया अनाहारा अनिष्पन्दा सुगन्धिनः॥' एकान्तिनस्ते पुरुषाः श्वेतद्वीपनिवासिनः। तत्र च पुरुषाः सर्वे पञ्चेन्द्रियविवर्जिताः॥ प्रतिबुद्धाश्च ते सर्वे भक्ताश्च पुरुषोत्तमम्। अर्चयन्ति सदा देवं तैः सार्धं रमते च सः॥ न तत्राभ्यधिकः कश्चित् सर्वे ते समतेजसः। कृताञ्जलिपुटा हृष्टा नम इत्येव वादिनः॥' इति मोक्षधर्मे मुक्तानां प्राकृतेन्द्रियाद्यभावः, दिव्याप्राकृतदेहेन्द्रियादिकं चोक्तम्। न केवलं मुक्तैरनुभूतम्। साधकानामपि सर्वप्रयासस्तदर्थ इत्याह - यदिच्छन्तः यज्ज्ञानं नैष्ठिकब्रह्मचर्यं गुरुकुलवासादि तपः चरन्ति यावज्जीवं तत् अक्षराख्यं पदं पदनीयं प्राप्यं ते तुभ्यं सङ्ग्रहेण प्रवक्ष्ये। वदन्ति इत्यादिना ब्रह्मणः सर्वशब्दावाच्यत्वं ब्रुवन्तो निरस्ताः। नच 'यतो वाचो निवर्तन्ते' इत्यादिश्रुत्या वाच्यत्वं निषिद्धम्। तस्याः साकल्येनावा- च्यत्वपरत्वात्। ‘यतः’ इत्यनेनैव वाच्यत्वाच्च। नच लक्ष्यमेव शुद्धं ब्रह्म, अन्यत्तूपासनाविषयीभूतं मन्दाधिकारिणामशुद्धं स्वरूपमुक्तमिति वाच्यम्। अत्रोपासनबोधकपदाभावात्। मुक्तप्राप्यत्वबोधकपदसत्वाच्च। सर्वशब्दावाच्ये लक्षणाया अदृष्टत्वादसम्भवाच्च। ‘वेदैश्च सर्वैरहमेव वेद्यः’ इत्याद्येवकारेण सर्वेश्वरसदनन्तगुणालयवासुदेवभिन्नस्य सर्ववेदवेद्यताया निराकरिष्यमाणत्वाच्च। ‘प्रवक्ष्ये’ इति प्रतिज्ञातार्थमाह - सर्वैति द्वाभ्याम्॥
 </details>
 </details>
 
@@ -748,27 +762,12 @@ The goal which is absolutely indestructible, those versed in the Vedas declare, 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥8.11॥ इयं त्वधियज्ञप्राप्तिरुक्तयोगिनस्त्रिधोक्ता
-अक्षरब्रह्मात्मचिन्तकानां ज्ञानिनां तु स एव च लभ्यो भवतीति
-प्रतिजानंस्तदुपासकानाह -- यदक्षरमिति। वेदविदो ब्राह्मणाः एतद्वै तदक्षरं
-गार्गि इत्यभिवदन्ति \[बृ.उ.3।8।8\]। प्रायो वेदविदां वादोऽक्षरपर्यवसायीति
-गम्यते। यतयो वीतरागाः परमहंसाः यत् विशन्ति एकत्वमाप्नुवन्तीति
-सन्न्यासिनां प्राप्यतयोक्तम्। यदिच्छन्तो ब्रह्मचर्यं चरन्ति इति
-ब्रह्मचारिणां तदक्षरस्वरूपं मत्पदस्वरूपत्वात्पदञ्चैद्ये च
-सात्त्वतपतेश्चरणं प्रविष्टे इति वाक्यात्अन्तर्याम्यवतारादिरूपे
-पादत्वमस्य हि इति निबन्धाच्चरणरूपमेतत् ते सङ्ग्रहेण प्रवक्ष्ये तेषां
-गम्यमिति वक्ष्यामीत्यर्थः।
+॥8.11॥ इयं त्वधियज्ञप्राप्तिरुक्तयोगिनस्त्रिधोक्ता अक्षरब्रह्मात्मचिन्तकानां ज्ञानिनां तु स एव च लभ्यो भवतीति प्रतिजानंस्तदुपासकानाह -- यदक्षरमिति। वेदविदो ब्राह्मणाः एतद्वै तदक्षरं गार्गि इत्यभिवदन्ति \[बृ.उ.3।8।8\]। प्रायो वेदविदां वादोऽक्षरपर्यवसायीति गम्यते। यतयो वीतरागाः परमहंसाः यत् विशन्ति एकत्वमाप्नुवन्तीति सन्न्यासिनां प्राप्यतयोक्तम्। यदिच्छन्तो ब्रह्मचर्यं चरन्ति इति ब्रह्मचारिणां तदक्षरस्वरूपं मत्पदस्वरूपत्वात्पदञ्चैद्ये च सात्त्वतपतेश्चरणं प्रविष्टे इति वाक्यात्अन्तर्याम्यवतारादिरूपे पादत्वमस्य हि इति निबन्धाच्चरणरूपमेतत् ते सङ्ग्रहेण प्रवक्ष्ये तेषां गम्यमिति वक्ष्यामीत्यर्थः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥8.11॥ ननु भक्तियुक्ता अपि तदेव प्राप्नुवन्ति योगयुक्ता अपि च तदा तयोः
-को विशेषः इत्याकाङ्क्षायां तयोः प्राप्यरूपमाह -- यदक्षरमिति। वेदविदो
-वेदान्तज्ञा यदक्षरं वदन्ति यत् वीतरागो विरागिणो यतयः
-सर्वत्यागादिप्रयत्नवन्तो विशन्ति यत्रैक्यं प्राप्नुवन्ति यदिच्छन्तो
-यत्स्वरूपज्ञानेन प्राप्तीच्छवः ब्रह्मचर्यमिन्द्रियनिग्रहं गुरुकुले
-चरन्ति तत्पदं तेषां प्राप्यं ते तुभ्यं सङ्ग्रहेण सङ्क्षेपेण ज्ञानार्थं
-प्रवक्ष्ये कथयिष्यामीत्यर्थः।
+॥8.11॥ ननु भक्तियुक्ता अपि तदेव प्राप्नुवन्ति योगयुक्ता अपि च तदा तयोः को विशेषः इत्याकाङ्क्षायां तयोः प्राप्यरूपमाह -- यदक्षरमिति। वेदविदो वेदान्तज्ञा यदक्षरं वदन्ति यत् वीतरागो विरागिणो यतयः सर्वत्यागादिप्रयत्नवन्तो विशन्ति यत्रैक्यं प्राप्नुवन्ति यदिच्छन्तो यत्स्वरूपज्ञानेन प्राप्तीच्छवः ब्रह्मचर्यमिन्द्रियनिग्रहं गुरुकुले चरन्ति तत्पदं तेषां प्राप्यं ते तुभ्यं सङ्ग्रहेण सङ्क्षेपेण ज्ञानार्थं प्रवक्ष्ये कथयिष्यामीत्यर्थः।
 </details>
 </details>
 
@@ -778,13 +777,52 @@ The goal which is absolutely indestructible, those versed in the Vedas declare, 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥8.11॥ केवलादभ्यासयोगादपि प्रणवाधारमभ्यासमन्तरङ्गं विधित्सुः
-प्रतिजानीते **-- यदक्षरमिति।** यदक्षरं वेदान्तज्ञा वदन्तिएतस्य वाक्षरस्य
-प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः इति श्रुतेः। वीतो रागो
-येभ्यस्ते वीतरागा यतयः प्रयत्नवन्तो यद्विशन्ति। यच्च ज्ञातुमिच्छन्तो
-गुरुकुले ब्रह्मचर्यं चरन्ति। तत्ते तुभ्यं पदं पद्यते गम्यत इति पदं
-प्राप्यं संग्रहरेण संक्षेपेण प्रवक्ष्ये। तत्प्राप्त्युपायं
-कथयिष्यामीत्यर्थः।
+॥8.11॥ केवलादभ्यासयोगादपि प्रणवाधारमभ्यासमन्तरङ्गं विधित्सुः प्रतिजानीते **-- यदक्षरमिति।** यदक्षरं वेदान्तज्ञा वदन्तिएतस्य वाक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः इति श्रुतेः। वीतो रागो येभ्यस्ते वीतरागा यतयः प्रयत्नवन्तो यद्विशन्ति। यच्च ज्ञातुमिच्छन्तो गुरुकुले ब्रह्मचर्यं चरन्ति। तत्ते तुभ्यं पदं पद्यते गम्यत इति पदं प्राप्यं संग्रहरेण संक्षेपेण प्रवक्ष्ये। तत्प्राप्त्युपायं कथयिष्यामीत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/08_axara-para-brahma-yo/11_yadaxaraM_vedavid.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+ननु भ्रुवोर् मध्ये प्राणम् आवेश्य इत्य् एतावन् मात्रोक्त्या योगो न ज्ञायते, तस्मात् तत्र योगे प्रकारः कः, किं जप्यम्, किं वा ध्येयम्, किं वा प्राप्यम् इत्य् अपि सङ्क्षेपेण ब्रूहीत्य् अपेक्षायाम् आह यद् इति त्रिभिः । यद् एवाक्षरम् ॐ इत्य् एकाक्षर-वाच्यं ब्रह्म यतयो विशन्ति तत् पदं पद्यते गम्यत इति पदं प्राप्यम् । सम्यक्तया गृहय्ते ऽनेनेति सङ्ग्रहस् तद्-उपायस् तेन सह प्रवक्ष्ये शृणु ॥११॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ननु भ्रुवोर् मध्ये प्राणम् आवेश्यैतावता योगो नावगम्यते, तस्मात् तस्य प्रकारं तत्र जप्यं प्राप्यं ब्रूहीत्य् अपेक्षायाम् आह यद् अक्षरम् इति त्रिभिः । एकम् एव ब्रह्म अक्षरम् ॐ इति वाचकं वदन्ति । वीत-रागा विनष्टाविद्या यतयो यद् ब्रह्म तद्-वाच्य-भूतं विज्ञानैक-रसं विशन्ति प्राप्नुवन्ति । तद्-उभय-र्”पं ब्रह्म ज्ञातुम् इच्छन्तो नैष्ठिका गुरुकुल-वसादि-लक्षणं ब्रह्मचर्यं चरन्ति । तत् पदं प्राप्यं सङ्ग्रहेणोपायेन सह प्रवक्ष्ये वक्ष्यामि यथानायसेन त्वं तद्-विद्यां प्राप्नुयाः । सम्यग् गृह्यते तत्त्वम् अनेन इति निरुक्तेः सङ्ग्रह उपायः ॥११॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/08_axara-para-brahma-yo/11_yadaxaraM_vedavid.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+सामान्यं योगमुक्त्वेदानीं योगशिरोयोगं वक्तु प्रंतिजानीते-यदक्षरमिति । यदक्षरं वेदविदो ब्राह्मणा वदन्ति । “एतद्वै तदक्षरं गार्गि ब्राह्मणा अभिवदन्त्यस्थूलमनण्वह्रस्वमदीर्घम्” इत्यादिवचनैः प्रतिपादयन्ति। यत् वीतरागा निवृत्तसर्वविषयस्पृहा यतयो यत्नशीला विशन्ति, स्वस्यात्मानं नियामकं व्यापकं परमाधाररूपं साक्षादनुभूय प्रकृतिसंबन्धविनिर्मुक्ताः सन्तस्तदात्मीयतन्नियम्यतद्व्याप्यतदाधेयतया पृथक्स्थितिप्रवृत्त्यनर्हास्तिष्ठन्ति। यदिच्छन्तो यज्ज्ञातुमिच्छन्तो ब्रह्मचर्यं चरन्ति, तत् पद्यते गम्यते इति पदं प्राप्यं ते तुभ्यं संग्रहेण संक्षेपेण प्रवक्ष्ये, तत्प्राप्त्युपायं कथयिष्यामीत्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(यद् अक्षरं वेदविदो वदन्ति विशन्ति यद् यतयो वीतरागाः । यद् इच्छन्तो ब्रह्मचर्यं चरन्ति तत् ते पदं सङ्ग्रहेणाभिधास्ये ॥ )
+
+यद् इति । एदद् वै तदक्षरं गर्गि --- अथ परा यया तदक्षऋअम् अधिगम्यते --- इति । विशन्ति प्रतिपद्यन्ते । यतयो यत्नवन्तो यद् इच्छन्तो ब्रह्मचर्यं मैथुननिवृत्तिम् (चरन्ति) । गृहस्थस्यापि सर्वत्र वा प्रतिषिद्धवर्जम् इत्य् अनुज्ञातगमनानिवृत्तस्यावश्यकऋतुकालगामिनो ब्रह्मचर्यम् अस्त्य् एव । तत् ते पदं तत् पदप्राप्त्युपायं सङ्ग्रहेण सङ्क्षेपेण कथयिष्यामि ॥ ११ ॥
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+पुनरपि योगिनः स्थित्यन्तरमाह । यत् अक्षरं अव्ययं सर्वाश्रयं
+
+अखण्डलिङ्गरूपं परशिवब्रह्म वेदविदो ब्रह्मविदो वदन्ति ज्ञात्वा तत्स्वरूपं कथयन्ति । वीतरागा वैराग्यशीला यतयः संन्यासिनो यत् सर्वप्राप्तुमभिलसण्तस्साधकाः ब्रह्मचर्यं गुरुकुलवासादिरूपं चरन्ति कुर्वन्ति तत्पदं दिव्यममूर्तं स्थानं ते संग्रहेण संक्षेपतः प्रवक्ष्ये तत्स्वरूपं वदिष्यामि ॥ ११ ॥
+</details>
 
 </details>
 
@@ -793,6 +831,11 @@ The goal which is absolutely indestructible, those versed in the Vedas declare, 
 <div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/11_yadaxaraM_vedavid.md">
 
 <details open><summary><h2>English …{Loading}…</h2></summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+8.11 I shall tell you briefly that goal, which the knowers of the Veda call the imperishable, which ascetics, free from passion, enter, and desiring which they practise the vow of continence (Brahmacarya).
+</details>
+
 <details><summary>गम्भीरानन्दः</summary>
 
 8.11 I shall speak to you briefly of that immutable Goal which the knowers of the Vedas declare, into which enter the deligent ones free from attachment, and aspiring for which people practise celibacy.
@@ -805,26 +848,17 @@ The goal which is absolutely indestructible, those versed in the Vedas declare, 
 
 <details><summary>शङ्करनारायणः</summary>
 
-8.11. That Unchanging One which the Veda-knowers speak of; Which the passion-free ascetics enter into; seeking Which they practise celibacy
-(or spiritual life); that Goal together with means \[to reach It\] I shall tell you.
+8.11. That Unchanging One which the Veda-knowers speak of; Which the passion-free ascetics enter into; seeking Which they practise celibacy (or spiritual life); that Goal together with means \[to reach It\] I shall tell you.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-8.11 That which is declared Imperishable by those who know the Vedas,
-that which the self-controlled (ascetics or Sannyasins) and passion-free enter, that desiring which celibacy is practised that goal I will declare to thee in brief.
+8.11 That which is declared Imperishable by those who know the Vedas, that which the self-controlled (ascetics or Sannyasins) and passion-free enter, that desiring which celibacy is practised that goal I will declare to thee in brief.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-8.11 यत् which; अक्षरम् imperishable; वेदविदः knowers of the Vedas;
-वदन्ति declare; विशन्ति enter; यत् which; यतयः the selfcontrolled
-(ascetics or Sannyasins); वीतरागाः freed from attachment; यत् which;
-इच्छन्तः desiring; ब्रह्मचर्यम् celibacy; चरन्ति practise; तत् that; ते
-to thee; पदम् goal; संग्रहेण in brief; प्रवक्ष्ये (I) will declare.Commentary The Supreme Being which is symbolised by the sacred monosyllable Om or the Pranava is the highest step or the supreme goal of man.The same ideas are expressed in the Kathopanishad. Yama (the God of Death) said to Nachiketas; The goal which all the Vedas speak of;
-which all penances proclaim and wishing for which they lead the life of celibacy; that goal (world) I will briefly tell thee. It is Om.
-Satyakama the son of Sibi estioned Pippalada; O Bhagavan; if some one among men meditates here until death on the syllable Om; what world does he obtain by that Pippalada replied; O Satyakama; the syllable Om is indeed the higher and the lower Brahman. He who meditates on the higher Purusha with this syllable Om of three Matras (units) is led up by the Samaverses to the Brahmaloka or the world of Brahma.
-(Prasnopanishad)Pranava or Om is considered either as an expression of the Supreme Self or Its symbol like an  
+8.11 यत् which; अक्षरम् imperishable; वेदविदः knowers of the Vedas; वदन्ति declare; विशन्ति enter; यत् which; यतयः the selfcontrolled (ascetics or Sannyasins); वीतरागाः freed from attachment; यत् which; इच्छन्तः desiring; ब्रह्मचर्यम् celibacy; चरन्ति practise; तत् that; ते to thee; पदम् goal; संग्रहेण in brief; प्रवक्ष्ये (I) will declare.Commentary The Supreme Being which is symbolised by the sacred monosyllable Om or the Pranava is the highest step or the supreme goal of man.The same ideas are expressed in the Kathopanishad. Yama (the God of Death) said to Nachiketas; The goal which all the Vedas speak of; which all penances proclaim and wishing for which they lead the life of celibacy; that goal (world) I will briefly tell thee. It is Om. Satyakama the son of Sibi estioned Pippalada; O Bhagavan; if some one among men meditates here until death on the syllable Om; what world does he obtain by that Pippalada replied; O Satyakama; the syllable Om is indeed the higher and the lower Brahman. He who meditates on the higher Purusha with this syllable Om of three Matras (units) is led up by the Samaverses to the Brahmaloka or the world of Brahma. (Prasnopanishad)Pranava or Om is considered either as an expression of the Supreme Self or Its symbol like an  
   
 idol (Pratika). It serves persons of dull and middling intellects as a means for realising the Supreme Self.Chant Om three times at the commencement of your meditation you will find concentration of mind easier.
 </details>
@@ -832,11 +866,42 @@ idol (Pratika). It serves persons of dull and middling intellects as a means for
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That imperishable Principle which the knowers of the Vedas describe, into which aspirants bereft of all desires enter, desiring which one lives the abstinent life of a student—that goal I shall tell you in brief.
+
+The Lord, with a view to instructing that practice based on the syllable ‘Om’ which is a more direct means than simple practice, proposes: That etc. That imperishable Principle which adepts in Vedānta describe; for the Scripture says: “Under the mighty rule of this Imperishable, O Gārgi, the sun and the moon are held in their positions” (Brih. 3·8·9). Into which aspirants, those who are striving, bereft of all desires, from whom all desires have been eradicated, enter; and desiring to know which one lives the abstinent life of a student with one’s preceptor—that goal (lit. that which is attained) I shall tell you in brief, in sum. That is to say, I shall tell you how to attain it.
 </details>
 
 <details><summary>Telang</summary>
 
 I will tell you briefly about the seat, which those who know the Vedas declare to be indestructible; which entered by ascetics from whom all desires have departed; and wishing for which, people pursue the mode of life of Brahmakârins.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+What the knowers of the Veda speak of as Imperishable, what the self-controlled (Sannyâsins), freed from attachment enter, and to gain which goal they live the life of a Brahmachârin, that I shall declare unto thee in brief.
+
+> *Note:* Brahmachârin—a religious student who takes the vow of continence etc.; every moment of this stage is one of hard discipline and asceticism.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+In glad peace passeth to Purusha's heaven.  
+The place which they who read the Vedas name  
+AKSHARAM, "Ultimate;" whereto have striven  
+Saints and ascetics- their road is the same.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That which is declared indestructible by the Veda-knowers, that which the controlled and passio n-free enter, that desiring which Brahma-charya[^187] is performed, that path Iwill declare to thee with brevity.(11)
+
+[^187]: "The vow of continence."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That which is declared indestructible by the Veda-knowers, that which the controlled and passion-free enter, that desiring which Brahmachârya is performed, that path I will declare to thee with brevity.(11)
+
+**यत्** whom; **अक्षरं** indestructible; **वेदविदः** the Veda-knowers; **वदंति** declare;**विशंति** enter; **यत्** (into) whom; **यतयः** the controlled; **वीतरागाः=वीतः रागः येषाम् ते** gone, passion, whose, they; **यत्** whom, **इच्छंतः** desiring; **ब्रह्मचर्यं** Brahmacharya; **चरंति** (they) perform; **तत्** that; **ते** of (to) thee; **पदं** path; **संग्रहेण** with (as) summary; **प्रवक्ष्ये** (I) will declare.
 </details>
 </details>
 
@@ -847,75 +912,38 @@ I will tell you briefly about the seat, which those who know the Vedas declare t
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।8.11।। वेदवेत्ता लोग जिसको अक्षर कहते हैं, वीतराग यति जिसको प्राप्त
-करते हैं और साधक जिसकी प्राप्तिकी इच्छा करते हुए ब्रह्मचर्यका पालन करते
-हैं, वह पद मैं तेरे लिये संक्षेपसे कहूँगा।
+॥8.11॥ वेदवेत्ता लोग जिसको अक्षर कहते हैं, वीतराग यति जिसको प्राप्त करते हैं और साधक जिसकी प्राप्तिकी इच्छा करते हुए ब्रह्मचर्यका पालन करते हैं, वह पद मैं तेरे लिये संक्षेपसे कहूँगा।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।8.11।।***व्याख्या--***\[सातवें अध्यायके उनतीसवें श्लोकमें जो
-निर्गुण-निराकार परमात्माका वर्णन हुआ था, उसीको यहाँ ग्यारहवें, बारहवें
-और तेरहवें श्लोकमें विस्तारसे कहा गया है। \]
+॥8.11॥***व्याख्या--***\[सातवें अध्यायके उनतीसवें श्लोकमें जो निर्गुण-निराकार परमात्माका वर्णन हुआ था, उसीको यहाँ ग्यारहवें, बारहवें और तेरहवें श्लोकमें विस्तारसे कहा गया है। \]
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।8.11।। इस श्लोक में जो कि एक प्रसिद्ध उपनिषद् के मन्त्र का स्मरण कराता
-है भगवान् श्रीकृष्ण लक्ष्य की स्तुति करते हुए वचन देते हैं कि वे अगले
-श्लोकों में पूर्णत्व के परम लक्ष्य तथा तत्प्राप्ति के उपायों का वर्णन
-करेंगे। ध्यानसाधना में पूर्ण सफलता प्राप्त करने के लिए मन की योग्यता
-अत्यावश्यक होती है। इस योग्यता के सम्पादन के लिए प्रायः सभी उपनिषदों में
-प्रणवोपासना (ओंकारोपासना) का अनेक स्थानों पर उपदेश दिया गया है। पौराणिक
-युग से इस उपासना का स्थान श्रद्धाभक्तिपूर्वक किये जाने वाले ईश्वर के
-साकार रूप या अवतारों के ध्यान पूजा आदि ने ले लिया है। इस प्रकार के ध्यान
-का प्रयोजन और उपयोगिता वही है जो वैदिक उपासनाओं की है। यहाँ साधक को अनेक
-प्रकार के प्रतिबन्धों की सूचनाओं और आवश्यक सावधानियों का निर्देश दिया
-गया है जिससे उसकी आध्यात्मिक तीर्थयात्रा अधिक सरल और आनन्दप्रद हो सके।
-साधारणतः जिन विघ्नों की शिकायत साधक करते हैं वे सब विघ्न अनात्म उपाधियों
-से हुए तादात्म्य के कारण ही आते हैं। इन उपाधियों के तादात्म्य से मन को
-परावृत्त करने में वह स्वयं को असमर्थ पाता है। आत्मोन्नति के शास्त्र के
-रूप में वेदान्त के लिए आवश्यक है कि यह साधक को ध्यान की विधि बताने के
-साथसाथ सम्भावित विघ्नों का भी संकेत देकर उनसे सुरक्षित रहने के उपायों का
-भी वर्णन करे। यदि साधक को इनका सम्पूर्ण ज्ञान हो तो शीघ्र ही वह अपनी
-सुरक्षा कर सकता है। यह श्लोक यह इंगित करता है कि आत्मसंयम और वैराग्य के
-द्वारा किस प्रकार इस मार्ग पर सुखपूर्वक अग्रसर हुआ जा सकता है। इसी अध्याय
-में ब्रह्म की लाक्षणिक परिभाषा देते हुए उसे अक्षर कहा गया था। भगवान्
-श्रीकृष्ण विशेष बल देकर कहते हैं कि जो वीतराग यति हैं वे ब्रह्मचर्य का
-पालन करते हुए इसी अक्षर ब्रह्म में प्रवेश करते हैं। वीतरागा सम्पूर्ण गीता
-संन्यास का गीत हैं परन्तु यह मन्दबुद्धि पुरुष का अरचनात्मक संन्यास नहीं
-वरन् विवेक जनित वैराग्य है जो सर्वत्र एवं समस्त प्रगति और विकास का
-अग्रदूत है कामनाओं का संन्यास बुद्धि की स्वाभाविक परिपक्वता का फल है मन
-की प्रवृत्तियों का दमन नहीं। नईनई खिली हुई कलियाँ कुछ समय पश्चात् अपनी
-कोमलसुन्दर पंखुड़ियों के परिधान को त्यागकर शोभनीयता का संन्यास व्यक्त
-करके नग्नावस्था में खड़ी रहती हैं। परन्तु प्रकृति में यह तभी होता है जब
-फूलों पर सेचन क्रिया सम्पन्न होकर फल सृजन की क्रिया प्रारम्भ हो गई हो।
-इन फूलों पर दृष्टिपात करने वाले एक सामान्य पुरुष की दृष्टि से पंखुड़ियों
-का इस प्रकार बिखर जाना फूल का महान त्याग अथवा संन्यास हो सकता है किन्तु
-एक कृषक जानता है कि फूलों का यह त्याग उन्हें सद्यः प्राप्त परिपक्वता का
-परिणाम है जिसके कारण ये सुन्दर पंखुड़ियाँ स्वतः ही बिखर गई हैं। इसी
-प्रकार भारत के आध्यात्मिक ज्ञान के अन्तर्गत निःसन्देह ही संन्यास अथवा
-वैराग्य की आवश्यकता पर बल दिया गया है परन्तु उसका अर्थ उदास और
-विषादपूर्ण आत्मत्याग अथवा स्वयं को दण्डित करना नहीं है। किन्हींकिन्हीं
-धर्मों में अवश्य ही इस प्रकार के त्याग का प्रचार एवं अभ्यास किया जाता
-है। उपनिषदों के ऋषियों ने सदा सम्यक् विवेक जनित वैराग्य का ही उपदेश दिया
-है तथा उसका आग्रह किया है। इसलिए वीतरागाः शब्द से उन साधकों को समझना
-चाहिए जो विषयों की तुच्छता एवं जीवन के परम लक्ष्य की श्रेष्ठता समझकर
-विषयासक्ति से सर्वथा मुक्त हो गये हैं। यह भी सर्वविदित तथ्य है कि इच्छाओं
-की संख्या जितनी अधिक होगी मन में विक्षेप भी उतना ही अधिक होगा। विक्षेपों
-की अधिकता का अर्थ मानसिक क्षमता की न्यूनता है। साधक की ध्यान में सफलता
-मन की शक्ति पर निर्भर करती है और मनः शान्ति ही वह धन है जिसके द्वारा इस
-यात्रा की कठिनाइयाँ और कष्ट कम हो सकते हैं। अतः एक नियम के रूप में कहा
-जा सकता है कि ज्ञान मार्ग में उन पुरुषों को सफलता का अधिक अवसर है जिनमें
-कामनाओं की संख्या न्यूनतम है। उपासना का क्रम तथा फल बताने के लिए भगवान्
-कहते हैं --
+॥8.11॥ इस श्लोक में जो कि एक प्रसिद्ध उपनिषद् के मन्त्र का स्मरण कराता है भगवान् श्रीकृष्ण लक्ष्य की स्तुति करते हुए वचन देते हैं कि वे अगले श्लोकों में पूर्णत्व के परम लक्ष्य तथा तत्प्राप्ति के उपायों का वर्णन करेंगे। ध्यानसाधना में पूर्ण सफलता प्राप्त करने के लिए मन की योग्यता अत्यावश्यक होती है। इस योग्यता के सम्पादन के लिए प्रायः सभी उपनिषदों में प्रणवोपासना (ओंकारोपासना) का अनेक स्थानों पर उपदेश दिया गया है। पौराणिक युग से इस उपासना का स्थान श्रद्धाभक्तिपूर्वक किये जाने वाले ईश्वर के साकार रूप या अवतारों के ध्यान पूजा आदि ने ले लिया है। इस प्रकार के ध्यान का प्रयोजन और उपयोगिता वही है जो वैदिक उपासनाओं की है। यहाँ साधक को अनेक प्रकार के प्रतिबन्धों की सूचनाओं और आवश्यक सावधानियों का निर्देश दिया गया है जिससे उसकी आध्यात्मिक तीर्थयात्रा अधिक सरल और आनन्दप्रद हो सके। साधारणतः जिन विघ्नों की शिकायत साधक करते हैं वे सब विघ्न अनात्म उपाधियों से हुए तादात्म्य के कारण ही आते हैं। इन उपाधियों के तादात्म्य से मन को परावृत्त करने में वह स्वयं को असमर्थ पाता है। आत्मोन्नति के शास्त्र के रूप में वेदान्त के लिए आवश्यक है कि यह साधक को ध्यान की विधि बताने के साथसाथ सम्भावित विघ्नों का भी संकेत देकर उनसे सुरक्षित रहने के उपायों का भी वर्णन करे। यदि साधक को इनका सम्पूर्ण ज्ञान हो तो शीघ्र ही वह अपनी सुरक्षा कर सकता है। यह श्लोक यह इंगित करता है कि आत्मसंयम और वैराग्य के द्वारा किस प्रकार इस मार्ग पर सुखपूर्वक अग्रसर हुआ जा सकता है। इसी अध्याय में ब्रह्म की लाक्षणिक परिभाषा देते हुए उसे अक्षर कहा गया था। भगवान् श्रीकृष्ण विशेष बल देकर कहते हैं कि जो वीतराग यति हैं वे ब्रह्मचर्य का पालन करते हुए इसी अक्षर ब्रह्म में प्रवेश करते हैं। वीतरागा सम्पूर्ण गीता संन्यास का गीत हैं परन्तु यह मन्दबुद्धि पुरुष का अरचनात्मक संन्यास नहीं वरन् विवेक जनित वैराग्य है जो सर्वत्र एवं समस्त प्रगति और विकास का अग्रदूत है कामनाओं का संन्यास बुद्धि की स्वाभाविक परिपक्वता का फल है मन की प्रवृत्तियों का दमन नहीं। नईनई खिली हुई कलियाँ कुछ समय पश्चात् अपनी कोमलसुन्दर पंखुड़ियों के परिधान को त्यागकर शोभनीयता का संन्यास व्यक्त करके नग्नावस्था में खड़ी रहती हैं। परन्तु प्रकृति में यह तभी होता है जब फूलों पर सेचन क्रिया सम्पन्न होकर फल सृजन की क्रिया प्रारम्भ हो गई हो। इन फूलों पर दृष्टिपात करने वाले एक सामान्य पुरुष की दृष्टि से पंखुड़ियों का इस प्रकार बिखर जाना फूल का महान त्याग अथवा संन्यास हो सकता है किन्तु एक कृषक जानता है कि फूलों का यह त्याग उन्हें सद्यः प्राप्त परिपक्वता का परिणाम है जिसके कारण ये सुन्दर पंखुड़ियाँ स्वतः ही बिखर गई हैं। इसी प्रकार भारत के आध्यात्मिक ज्ञान के अन्तर्गत निःसन्देह ही संन्यास अथवा वैराग्य की आवश्यकता पर बल दिया गया है परन्तु उसका अर्थ उदास और विषादपूर्ण आत्मत्याग अथवा स्वयं को दण्डित करना नहीं है। किन्हींकिन्हीं धर्मों में अवश्य ही इस प्रकार के त्याग का प्रचार एवं अभ्यास किया जाता है। उपनिषदों के ऋषियों ने सदा सम्यक् विवेक जनित वैराग्य का ही उपदेश दिया है तथा उसका आग्रह किया है। इसलिए वीतरागाः शब्द से उन साधकों को समझना चाहिए जो विषयों की तुच्छता एवं जीवन के परम लक्ष्य की श्रेष्ठता समझकर विषयासक्ति से सर्वथा मुक्त हो गये हैं। यह भी सर्वविदित तथ्य है कि इच्छाओं की संख्या जितनी अधिक होगी मन में विक्षेप भी उतना ही अधिक होगा। विक्षेपों की अधिकता का अर्थ मानसिक क्षमता की न्यूनता है। साधक की ध्यान में सफलता मन की शक्ति पर निर्भर करती है और मनः शान्ति ही वह धन है जिसके द्वारा इस यात्रा की कठिनाइयाँ और कष्ट कम हो सकते हैं। अतः एक नियम के रूप में कहा जा सकता है कि ज्ञान मार्ग में उन पुरुषों को सफलता का अधिक अवसर है जिनमें कामनाओं की संख्या न्यूनतम है। उपासना का क्रम तथा फल बताने के लिए भगवान् कहते हैं --
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।8.11।। वेद के जानने वाले विद्वान जिसे अक्षर कहते हैं; रागरहित यत्नशील
-पुरुष जिसमें प्रवेश करते हैं; जिसकी इच्छा से (साधक गण) ब्रह्मचर्य का
-पालन करते हैं - उस पद (लक्ष्य) को मैं तुम्हें संक्षेप में कहूँगा।।
+॥8.11॥ वेद के जानने वाले विद्वान जिसे अक्षर कहते हैं; रागरहित यत्नशील पुरुष जिसमें प्रवेश करते हैं; जिसकी इच्छा से (साधक गण) ब्रह्मचर्य का पालन करते हैं - उस पद (लक्ष्य) को मैं तुम्हें संक्षेप में कहूँगा॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+वेदके जाननेवाले विद्वान् जिस सच्चिदानन्दघनरूप परमपदको अविनाशी कहते हैं,[१] आसक्तिरहित यत्नशील संन्यासी महात्माजन जिसमें प्रवेश करते हैं और जिस परमपदको चाहनेवाले ब्रह्मचारीलोग ब्रह्मचर्यका आचरण करते हैं, उस परमपदको मैं तेरे लिये संक्षेपसे कहूँगा[२]॥
+
+[१]:वेदके जाननेवाले ज्ञानी महात्मा पुरुष कहते हैं कि यह ‘अक्षर’ है अर्थात् यह एक ऐसा महान् तत्त्व है, जिसका किसी भी अवस्थामें कभी भी किसी भी रूपमें क्षय नहीं होता; यह सदा अविनश्वर, एकरस और एकरूप रहता है। गीताके बारहवें अध्यायके तीसरे श्लोकमें जिस अव्यक्त अक्षरकी उपासनाका वर्णन है, यहाँ भी यह उसीका प्रसंग है।
+
+[२]:‘ब्रह्मचर्य’ का वास्तविक अर्थ है, ब्रह्ममें अथवा ब्रह्मके मार्गमें संचरण करना—जिन साधनोंसे ब्रह्मप्राप्तिके मार्गमें अग्रसर हुआ जा सकता है, उनका आचरण करना। ऐसे साधन ही ब्रह्मचारीके व्रत कहलाते हैं, सब प्रकारसे वीर्यकी रक्षा करना भी इन्हींके अन्तर्गत है। ये ब्रह्मचर्य-आश्रममें आश्रमधर्मके रूपमें अवश्य पालनीय हैं और साधारणतया तो अवस्थाभेदके अनुसार सभी साधकोंको यथाशक्ति उनका अवश्य पालन करना चाहिये।
+
+यहाँ भगवान्ने यह प्रतिज्ञा की है कि उपर्युक्त वाक्योंमें जिस परब्रह्म परमात्माका निर्देश किया गया है, वह ब्रह्म कौन है और अन्तकालमें किस प्रकार साधन करनेवाला मनुष्य उसको प्राप्त होता है—यह बात मैं तुम्हें संक्षेपसे कहूँगा।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥8.11॥ जिसे वेद को जानने वाले अक्षर कहते हैं, और जिसमें साधक राग मुक्त हो जाने पर प्रवेश करते हैं, जिसकी प्राप्ती की इच्छा से ब्रह्मचारी ब्रह्मचर्या का पालन करते हैं, तुम्हें मैं उस पद के बारे में बताता हूँ ।
 </details>
 </details>
 

@@ -16,12 +16,18 @@ title = "23 रूपम् महत्ते"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/23_rUpam_mahatte.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 रूपं महत्ते बहुवक्त्रनेत्रं  
 महाबाहो बहुबाहूरुपादम्।  
 बहूदरं बहुदंष्ट्राकरालं  
 दृष्ट्वा लोकाः प्रव्यथितास्तथाऽहम्॥11.23॥
+</details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+रूपं महत् ते बहुवक्त्रनेत्रं महाबाहो बहुबाहूरुपादम् ।  
+बहूदरं बहुदंष्ट्राकराळं दृष्ट्वा लोकाः प्रव्यथितास्तथाऽहम् ॥२३॥
 </details>
 </details>
 
@@ -35,6 +41,7 @@ title = "23 रूपम् महत्ते"
 ॥11.23॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥11.23॥ "रुद्रादित्याः" \[11।22\] इत्यादिना विस्मय उक्तः;  
@@ -42,11 +49,13 @@ title = "23 रूपम् महत्ते"
 </details>
 </details>
 
+
 बह्वीभिर् दंष्ट्राभिर् अति-भीषणाकारं  
 **लोकाः** पूर्वोक्ताः प्रतिकूलानुकूल-मध्यस्थास् त्रि-विधाः सर्व एवाहं च  
 तवेदम् ईदृशं **रूपं दृष्ट्वा** अतीव **व्यथिता** भवामः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Beholding Your mighty form, as described earlier, which is an exceedingly terrifying figure because of the large teeth - all the worlds, described earlier and containing three kinds of beings, friendly, antagonistic and neutral, and I myself too have become panic-stricken.
@@ -66,6 +75,10 @@ Beholding Your mighty form, as described earlier, which is an exceedingly terrif
 <details><summary>Govindacharya</summary>
 
 ‘The worlds are put into a tremor, and Myself too, at seeing, O Strong-armed! Thy Magnificent Image, of many faces and many eyes, of many arms and feet, many breasts, and terror-striking tushes.’
+
+‘Tushes etc’ = with teeth numerous, a most awe-inspiring appearance. The worlds, are the Three Worlds above-mentioned, containing the three classifications of beings, the[^gov_11_23_1] friendly, the antagonistic and the indifferent. They and all and Myself are put into trembling at sight of this Thy Vision.
+
+[^gov_11_23_1]: Tait: Brah: i-10. ‘Ushma-bhāgāhi pitaraḥ.’
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -151,6 +164,11 @@ indicates the प्रकर्ष of व्य
 
 Page 36 of 89
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O mighty-armed Supreme Lord Sri-Krishna! Looking at Your Magnificent form, with so many mouths, eyes, arms, thighs and feet, with so many stomachs and with so many terrible fangs like teeth, all the worlds are trembling and so am I.
+</details>
 </details>
 
 </div>
@@ -165,85 +183,84 @@ Page 36 of 89
 तत् बहु-बाहूरुपादम्; किञ्च; **बहूदरं** बहूनि उदराणि  
 यस्मिन्निति बहूदरम्; **बहुदंष्ट्राकरालं** बह्वीभिः  
 दंष्ट्राभिः करालं विकृतं तत् बहुदंष्ट्राकरालम्; **दृष्ट्वा** रूपम् ईदृशं **लोकाः**  
-लौकिकाः प्राणिनः **प्रव्यथिताः** प्रचलिताः भयेन **तथा अहम**पि॥  
-तत्रेदं कारणम् --,
-</details>
+लौकिकाः प्राणिनः **प्रव्यथिताः** प्रचलिताः भयेन **तथा अहम**पि॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.23॥ --,**रूपं महत्** अतिप्रमाणं ते तव **बहुवक्त्रनेत्रं** बहूनि वक्त्राणि मुखानि नेत्राणि चक्षूंषि च यस्मिन् तत् रूपं बहुवक्त्रनेत्रम्; हे **महाबाहो;** **बहुबाहूरुपादं** बहवो बाहवः ऊरवः पादाश्च यस्मिन् रूपे तत् बहुबाहूरुपादम्; किञ्च; **बहूदरं** बहूनि उदराणि यस्मिन्निति बहूदरम्; **बहुदंष्ट्राकरालं** बह्वीभिः दंष्ट्राभिः करालं विकृतं तत् बहुदंष्ट्राकरालम्; **दृष्ट्वा** रूपम् ईदृशं **लोकाः** लौकिकाः प्राणिनः **प्रव्यथिताः** प्रचलिताः भयेन **तथा अहम**पि॥ तत्रेदं कारणम् --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.23 Mahabaho, O mighty-armed One; drstva, seeing; te, Your; mahat,
-immence, very vast; upam, form of this kind; bahu-vaktra-netram, with
-many mouths and eyes; bahu-bahu-uru-padam, having many arms, thighs and
-feet; and further, bahu-udaram, with many bellies; and
-bahu-damstra-karalam, fearful with many teeth; lokah, the creatures in
-the world; are pravya-thitah, struck with terror; tatha, and so also; am
-even aham, I. The reason of that is this:
+11.23 Mahabaho, O mighty-armed One; drstva, seeing; te, Your; mahat, immence, very vast; upam, form of this kind; bahu-vaktra-netram, with many mouths and eyes; bahu-bahu-uru-padam, having many arms, thighs and feet; and further, bahu-udaram, with many bellies; and bahu-damstra-karalam, fearful with many teeth; lokah, the creatures in the world; are pravya-thitah, struck with terror; tatha, and so also; am even aham, I.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.23॥ क्योंकि --, हे महाबाहो आपका यह रूप अति महान् -- बहुत लंबाचौड़ा;
-अनेकों मुख और नेत्रोंवाला -- जिसके अनेकों मुख और नेत्र हैं ऐसा; बहुतसी
-भुजाओं; जंघाओं और चरणोंवाला -- जिसके बहुतसी भुजाएँ; जंघाएँ और चरण हैं
-ऐसा; तथा बहुतसे पेटोंवाला -- जिसके बहुतसे पेट हैं ऐसा और बहुतसी दाढ़ोंसे
-अति विकराल आकृतिवाला है अर्थात् बहुतसी दाढ़ोंके कारण जिसकी आकृति अति
-भयंकर हो गयी है; ऐसा है। आपके ऐसे ( विकट ) रूपको देखकर संसारके समस्त
-प्राणी भयसे व्याकुल हो रहे हैं -- काँप रहे हैं; और मैं भी उन्हींकी भाँति
-भयभीत हो रहा हूँ।  
+॥11.23॥ क्योंकि --, हे महाबाहो आपका यह रूप अति महान् -- बहुत लंबाचौड़ा; अनेकों मुख और नेत्रोंवाला -- जिसके अनेकों मुख और नेत्र हैं ऐसा; बहुतसी भुजाओं; जंघाओं और चरणोंवाला -- जिसके बहुतसी भुजाएँ; जंघाएँ और चरण हैं ऐसा; तथा बहुतसे पेटोंवाला -- जिसके बहुतसे पेट हैं ऐसा और बहुतसी दाढ़ोंसे अति विकराल आकृतिवाला है अर्थात् बहुतसी दाढ़ोंके कारण जिसकी आकृति अति भयंकर हो गयी है; ऐसा है। आपके ऐसे ( विकट ) रूपको देखकर संसारके समस्त प्राणी भयसे व्याकुल हो रहे हैं -- काँप रहे हैं; और मैं भी उन्हींकी भाँति भयभीत हो रहा हूँ।   
   
 ,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.23॥ लोक-त्रयं प्रव्यथितमित्युक्तमुपसंहरति -- **यस्माद् इति।** ईदृशं
-यस्मात् ते रूपं तस्मात् तं दृष्ट्वेति योजना।  
-भयेन लौकिकवद् अहम् अपि व्यथितो
-व्यथां पीडां देहेन्द्रिय-प्रचलनं प्राप्तोऽस्मीत्याह -- **तथेति।**
+॥11.23॥ लोक-त्रयं प्रव्यथितमित्युक्तमुपसंहरति -- **यस्माद् इति।** ईदृशं यस्मात् ते रूपं तस्मात् तं दृष्ट्वेति योजना। भयेन लौकिकवद् अहम् अपि व्यथितो व्यथां पीडां देहेन्द्रिय-प्रचलनं प्राप्तोऽस्मीत्याह -- **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे महाबाहो! उङ्गळुडैय उरुवम् मिगप्पॆरियदु। अनेग मुगङ्गळैयुम् अनेग कण्गळैयुम् अनेग कैगळैयुम् तुडैगळैयुम् अनेग पादङ्गळैयुम् मेलुम् पलवयिऱुगळैयुम्, पल विगारमाऩ पऱ्कळै उडैयवराय् इव्वाऱु पयङ्गरमाग उळ्ळ उङ्गळदु तोऱ्ऱत्तैप् पार्त्तु उलगिल् उळ्ळवर्गळुम्, नाऩुम् पयत्तिऩाल् नडुङ्गुगिऱोम्।
+
+</details>
+
+</details>
+
+  
+तत्रेदं कारणम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The reason of that is this:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदिल् इदुवे कारणमाय् इरुक्किऱदु-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.23॥ पुनर्-लोकानाम् आत्मनश् च व्यथाम् आह -- **रूपम् इति।** महत्
-आदि-मध्यान्त-हीनम्।  
-हे महा-बाहो; ते तव करालं महारूपं दृष्ट्वा लोका
-व्यथितास्तथाहं च व्यथित इति योजना।
+॥11.23॥ पुनर्-लोकानाम् आत्मनश् च व्यथाम् आह -- **रूपम् इति।** महत् आदि-मध्यान्त-हीनम्।  
+हे महा-बाहो; ते तव करालं महारूपं दृष्ट्वा लोका व्यथितास्तथाहं च व्यथित इति योजना।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.23॥ रूद्रादयः किमर्थ विस्मयापन्ना इति चेत् यस्मात् सर्वे लोकाः करालं
-तव रुपं दृष्ट्वा पीडिता इत्य् आह -- रुपम् इति।  
-तव रुपं महद्-अतिप्रमाणम्।
-तद् एवाह।  
-बहूनि मुखानि चक्षूंषि च यस्मिन् तत्; बहूनि बाह्वदीनि प्रव्यथिता
-भयेन प्रचलिताः।  
-ननु प्रव्यथितैर्लोकैः किं तव त्वं तु न व्यथि इत्य् अत आह।
-तथाहम् अपि व्यथितः।
+॥11.23॥ रूद्रादयः किमर्थ विस्मयापन्ना इति चेत् यस्मात् सर्वे लोकाः करालं तव रुपं दृष्ट्वा पीडिता इत्य् आह -- रुपम् इति।  
+तव रुपं महद्-अतिप्रमाणम्। तद् एवाह।  
+बहूनि मुखानि चक्षूंषि च यस्मिन् तत्; बहूनि बाह्वदीनि प्रव्यथिता भयेन प्रचलिताः।  
+ननु प्रव्यथितैर्लोकैः किं तव त्वं तु न व्यथि इत्य् अत आह। तथाहम् अपि व्यथितः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥11.23॥ लोक-त्रयं प्रव्यथितमित्युक्तमुपसंहरति -- रूपम् इति।  
-हे महाबाहो; ते
-तव रूपं दृष्ट्वा लोकाः सर्वे ऽपि प्राणिनः प्रव्यथितास् तथा ऽहं प्रव्यथितो
-भयेन।  
+हे महाबाहो; ते तव रूपं दृष्ट्वा लोकाः सर्वे ऽपि प्राणिनः प्रव्यथितास् तथा ऽहं प्रव्यथितो भयेन।  
 कीदृशं ते रूपम्।  
 महत् अतिप्रमाणम्।  
-बहूनि वक्त्राणि नेत्राणि च
-यस्मिंस्तत्।  
+बहूनि वक्त्राणि नेत्राणि च यस्मिंस्तत्।  
 बहवो बाहवः ऊरवः पादाश्च यस्मिंस्तत्।  
-बहून्युदराणि
-यस्मिंस्तत्।  
+बहून्युदराणि यस्मिंस्तत्।  
 बहुभिर् दंष्ट्राभिः करालम् अतिभयानकम्।  
-दृष्ट्वैव मत्-सहिताः
-सर्वे लोका भयेन पीडिता इत्य् अर्थः।
+दृष्ट्वैव मत्-सहिताः सर्वे लोका भयेन पीडिता इत्य् अर्थः।
 </details>
 
 <details><summary>रामरायः - २३</summary>
@@ -271,6 +288,12 @@ even aham, I. The reason of that is this:
 <details><summary>Mahadeva Sastri</summary>
 
 Having seen Thy immeasurable Form, possessed, O Mighty-armed, of many mouths and eyes, of many arms and thighs and feet, and of many stomachs, and fearful with many tusks, the worlds are terrified, and I also.
+
+For,
+
+The worlds: all living creatures in the world.
+
+Here follows the cause (of my terror):
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -304,6 +327,23 @@ Having seen Thy immeasurable Form, possessed, O Mighty-armed, of many mouths and
 यथा लोकाः प्रव्यथिताः तथा ऽहमपीत्य्-अर्थः ।  
 स्वभीतौ हेत्वन्तरमाह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या-हे महाबाहो यस्मात् ते तव रूपं स्वरूपं मूर्तिंः बहुवक्त्रनेत्रम् बहूनि वक्त्रांणि च नेत्राणि च यस्मिन् तत्, बहुबाहूरुपादम् बहवो बाहव ऊरवः पादाश्च यस्मिंस्तद्, बहूदरं बहूनि उदराणि यस्मि स्तद्, बहुदंष्ट्राकरालं, बह्वीभिर्दंष्ट्राभिः करालं विकृतम् महत् अति प्रमाणम् अस्ति तस्मात् तव रूपं स्वरूपं मूर्तिं तद् दृष्ट्वा लोका लौकिकाः प्राणिनः प्रव्यथिता भयेन प्रचलिताः तथा अहमपि प्रव्यथितोऽस्मि ॥ अत्र यस्मादित्यवतरणं भाष्ये दत्तम्, ततः ऽयस्मादेवं तव रूपं तस्मात् तद् दृष्ट्वेति योजनाऽ इत्यानन्दगिरिः ।  
+अवतरणम्-दृश्यमानेऽपि भगवद्देहे परितोषाद्यभावे कारणान्तरमाह-दंष्ट्रेति ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे महाबाहो, महदतिपरिमाणं बहुवक्त्रनेत्रं बहुबाहूरुपादं बहूदरं बहुदंष्ट्राभिः करालं भीषणं तव रूपं दृष्ट्वा लोकाः पूर्वोक्ता युद्धदर्शनार्थागता देवासुरसंघाः तथा अहं च प्रव्यथिताः अतिभीता भवामः ।  
+नन्वतिधीरस्य तव कुतो भयम् ? तत्राह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+बहूदरं बहूनि उदराणि यस्मिन् तत् बहूदरम् । पुनः कथंभूतं रूपम् । बहुदंष्ट्राकरालं बहवः अपरिमिताश्च ताः दंष्ट्राश्च बहुदंष्ट्राः बहुदंष्ट्राभिः करालं भयानकं बहुदंष्ट्राकरालम् ।  
+दंष्ट्राकरालानीति । किं च हे देवेश! देवानां ईशः देवेशः तत्संबुद्धौ हे देवेश! अहं ते
 </details>
 </details>
 
@@ -325,6 +365,16 @@ Having seen Thy immeasurable Form, possessed, O Mighty-armed, of many mouths and
 <details><summary>Subba Rau</summary>
 
 Seeing Thy great form of many mouths and eyes, O Mighty-armed, of many arms, thighs and feet, of many breasts, terrific with fearful teeth, the worlds are terror-struck, as also am I.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु विस्मये निमित्तमुच्यते– रूपं महत्ते इति ॥ बह्वीभिर् दंष्ट्राभिः करालं भीषणं ‘वीक्षन्ते’ इत्युक्तवीक्षणं ‘दृष्ट्वा’ इत्यनूद्य तत्कार्यमुच्यते– ‘लोकाः प्रव्यथितास्तथाऽहमिति ॥ अत्र लोकशब्दः लोकत्रयशब्द इव व्याख्यातव्यः । अहमपि तथा प्रव्यथितः ॥ २३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+हे महाबाहो ते तव रूपं दृष्ट्वा लोकाः सर्वे प्राणिनः प्रव्यथिताः, तथाऽहं प्रव्यथितो भयेन। कीदृशं रूपम् ? महत् अतिप्रमाणम्। बहूनि वक्त्राणि नेत्राणि च यस्मिन् तत्। बहवो बाहव उरवः पादाश्च यस्मिन् तत्। बहून्य उदरणि यस्मिन् तत्। बहुदंष्ट्राभिः करालम् = अतिभयानकम्। दृष्ट्वैव मत्सहिताः सर्वे लोका भयपीडिता इत्यर्थः। भयानकत्वं विवृणोति - नभ इति॥
 </details>
 </details>
 
@@ -371,17 +421,7 @@ Seeing Thy great form of many mouths and eyes, O Mighty-armed, of many arms, thi
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.23॥ किञ्चरूपमिति। हे महाबाहो महत्कृपाशक्तियुक्त ते रूपं दृष्ट्वा
-लोकास्त्वत्स्वरूप एव स्थिताः प्रव्यथिताः; भीता इत्यर्थः। तथाऽहं च
-प्रव्यथितः। भयजनकत्वेन रूपं वर्णयति -- बह्वित्यादिविशेषणैः। बहूनि
-वक्त्राणि नेत्राणि च यस्मिन्। बहवः बाहव ऊरवः पादाश्च यस्मिन्। बहूनि
-उदराणि यस्मिन्। बह्वीभिर्द्रंष्ट्राभिः करालं भयानकम्। वक्त्रबाहुल्येन
-गिलनसामर्थ्यं; नेत्रबाहुल्येन सर्वतो दर्शनसामर्थ्यं; तेन
-निलायनाद्यशक्यत्वम्; क्रियाबाहुल्येन ग्रहणसामर्थ्यम्; ऊरुपादबाहुल्येन
-धावनसामर्थ्यं; तेन पलायनाद्यशक्तत्वम् उदरबाहुल्येन जारणसामर्थ्यम्;
-दंष्ट्राबाहुल्येन चर्वणसामर्थ्यं द्योतितम्। अत एवंविधं दृष्ट्वा
-त्वद्रूपस्थाश्चेल्लोकाः प्रव्यथितास्तदा मम कः सन्देह इति तथेति पदेन
-द्योतितम्।
+॥11.23॥ किञ्चरूपमिति। हे महाबाहो महत्कृपाशक्तियुक्त ते रूपं दृष्ट्वा लोकास्त्वत्स्वरूप एव स्थिताः प्रव्यथिताः; भीता इत्यर्थः। तथाऽहं च प्रव्यथितः। भयजनकत्वेन रूपं वर्णयति -- बह्वित्यादिविशेषणैः। बहूनि वक्त्राणि नेत्राणि च यस्मिन्। बहवः बाहव ऊरवः पादाश्च यस्मिन्। बहूनि उदराणि यस्मिन्। बह्वीभिर्द्रंष्ट्राभिः करालं भयानकम्। वक्त्रबाहुल्येन गिलनसामर्थ्यं; नेत्रबाहुल्येन सर्वतो दर्शनसामर्थ्यं; तेन निलायनाद्यशक्यत्वम्; क्रियाबाहुल्येन ग्रहणसामर्थ्यम्; ऊरुपादबाहुल्येन धावनसामर्थ्यं; तेन पलायनाद्यशक्तत्वम् उदरबाहुल्येन जारणसामर्थ्यम्; दंष्ट्राबाहुल्येन चर्वणसामर्थ्यं द्योतितम्। अत एवंविधं दृष्ट्वा त्वद्रूपस्थाश्चेल्लोकाः प्रव्यथितास्तदा मम कः सन्देह इति तथेति पदेन द्योतितम्।
 </details>
 </details>
 
@@ -391,11 +431,38 @@ Seeing Thy great form of many mouths and eyes, O Mighty-armed, of many arms, thi
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.23॥ किंच **-- रूपमिति।** हे महाबाहो; महदत्यूर्जितं तव रूपं दृष्ट्वा
-लोकाः सर्वे प्रव्यथिता अतिभीताः; तथाहं प्रव्यथितोऽस्मि। कीदृशं रूपं
-दृष्ट्वा। बहूनि वक्त्राणि नेत्राणि च यस्मिंस्तत्; बहवो बाहव ऊरवः पादाश्च
-यस्मिंस्तत्; बहूनि उदराणि यस्मिंस्तत्; बहुभिर्दंष्ट्राभिः करालं विकृतं।
-रौद्रमित्यर्थः।
+॥11.23॥ किंच **-- रूपमिति।** हे महाबाहो; महदत्यूर्जितं तव रूपं दृष्ट्वा लोकाः सर्वे प्रव्यथिता अतिभीताः; तथाहं प्रव्यथितोऽस्मि। कीदृशं रूपं दृष्ट्वा। बहूनि वक्त्राणि नेत्राणि च यस्मिंस्तत्; बहवो बाहव ऊरवः पादाश्च यस्मिंस्तत्; बहूनि उदराणि यस्मिंस्तत्; बहुभिर्दंष्ट्राभिः करालं विकृतं। रौद्रमित्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/23_rUpam_mahatte.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+लोक-त्रयं प्रव्यथितम् इत्य् उक्तम् उपसंहरति रूपं महद् इति । बहुभिर् दंष्ट्राभिः करालम् रौद्रम् । स्फुटम् अन्यत् । तथाहम् इत्य् अस्योत्तरेण सम्बन्धः ॥२३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/23_rUpam_mahatte.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किंच-रूपमिति । हे महाबाहो ते तव रूपं दृष्ट्वा सर्वे लोका जनाः प्रव्यथिता भयाकुलचित्ता भवन्ति । तथाऽहं प्रव्यथितोऽस्मि । कीदृशं ते रूपं महदतिप्रमाणं, बहूनि वक्त्राणि नेत्राणि च यस्मिंस्तत् , । बहवो बाहव ऊरवः पादाश्च यस्मिन् तत् । बह्न्युदराणि यस्मिन् तत्, बह्वीभिर्दंष्ट्राभिः करालमतिभयानकम् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे महाबाहो बाहुबलशालिन् महादेव बहुवक्त्रनेत्रं बहूनि वक्त्राणि च यस्य तादृशम् । बहुबाहूरुपादं बहवो बाहवः ऊरवः पादाश्च यस्य तादृशम् । बहूदरं बहूनि उदराणि यस्य तादृशम् । बहुदंष्ट्राकरालं बह्वीभिर्दंष्ट्राभिः करालं भयङ्करं महत्ते इदं रूपं दृष्ट्वा सर्वे लोकाः प्रव्यथिताः भीता वर्तन्ते । तथा अहमपि प्रव्यथितो ह्यतीव भीतोऽस्मि ॥ २३ ॥
+</details>
 
 </details>
 
@@ -416,8 +483,7 @@ Seeing Thy great form of many mouths and eyes, O Mighty-armed, of many arms, thi
 
 <details><summary>पुरोहितस्वामी</summary>
 
-11.23 Seeing Thy stupendous Form, O Most Mighty, with its myriad faces,
-its innumerable eyes and limbs and terrible jaws, I myself and all the worlds are overwhelmed with awe.
+11.23 Seeing Thy stupendous Form, O Most Mighty, with its myriad faces, its innumerable eyes and limbs and terrible jaws, I myself and all the worlds are overwhelmed with awe.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -432,18 +498,38 @@ its innumerable eyes and limbs and terrible jaws, I myself and all the worlds ar
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.23 रूपम् form; महत् immeasurable; ते Thy; बहुवक्त्रनेत्रम् with many mouths and eyes; महाबाहो O,mightyarmed; बहुबाहूरुपादम् with many arms;
-thighs and feet; बहूदरम् with many stomachs. बहुदंष्ट्राकरालम् fearful with many teeth; दृष्ट्वा having seen; लोकाः the worlds; प्रव्यथिताः are terrified; तथा also; अहम् I.Commentary Lokah The worlds -- all living beings in the world. Here is the cause of my fear. Arjuna describes below the nature of the Cosmic Form which has caused terror in his heart.
+11.23 रूपम् form; महत् immeasurable; ते Thy; बहुवक्त्रनेत्रम् with many mouths and eyes; महाबाहो O,mightyarmed; बहुबाहूरुपादम् with many arms; thighs and feet; बहूदरम् with many stomachs. बहुदंष्ट्राकरालम् fearful with many teeth; दृष्ट्वा having seen; लोकाः the worlds; प्रव्यथिताः are terrified; तथा also; अहम् I.Commentary Lokah The worlds -- all living beings in the world. Here is the cause of my fear. Arjuna describes below the nature of the Cosmic Form which has caused terror in his heart.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O mighty-armed one, seeing Your great form consisting of many mouths and eyes, many arms, thighs and feet, and many bellies, and fearful with many tusks, the worlds are awe-struck, and so am I.
+
+Further: O mighty-armed one, etc. Seeing Your great, mighty, form all the worlds are awe-struck, extremely frightened; so also am I awe-struck. Seeing what kind of form? That form in which there are many mouths and eyes, many arms, thighs and feet, and many bellies, and fearful, distorted, that is to say, fierce, with many tusks.
 </details>
 
 <details><summary>Telang</summary>
 
 Seeing your mighty form, with many mouths and eyes, with many arms, thighs, and feet, with many stomachs, and fearful with many jaws, all people, and I likewise, are much alarmed, O you of mighty arms!
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Having seen Thy immeasurable Form—with many mouths and eyes, O mighty-armed, with many arms, thighs and feet, with many stomachs, and fearful with many tusks,—the worlds are terrified, and so am I.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Thy mighty Form, with many mouths and eyes, Long armed, with thighs and feet innumerate, Vast-bosomed, set with nany fearful teeth, The worlds see terror-struck, as also I. (23)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Thy mighty Form, with many mouths and eyes, Long-armed, with thighs and feet innumerate, Vast-bosomed, set with many fearful teeth, The worlds see terror-struck, as also I. (23)
+
+**रूपं** form; **महत्** great; **ते** Thy; **बहुवक्त्रनेत्रं = बहूनि वक्त्राणि च नेत्राणि च यस्मिन् तत्** many, mouths, and eyes, and, in which, that; **महाबाहो** O mighty-armed; **बहुबाहूरुपादम् = बहवः बाहवः च ऊरवः च पादाः च यस्मिन् तत्** many, arms, and, thighs, and, feet,
+
+and, in which, that; **बहूदरं = बहूनि उदराणि यस्मिन् तत्** many stomachs, in which, that; **बहुंदष्ट्राकरालं= बह्वीभिः दंष्ट्राभिः करालं** (with) many, with teeth, terrible; **दृष्ट्वा** having seen; **लोकाः** the worlds **प्रव्यथिताः** (are) distressed; **तथा** also; **अहं** I.
 </details>
 </details>
 
@@ -454,29 +540,32 @@ Seeing your mighty form, with many mouths and eyes, with many arms, thighs, and 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.23।। हे महाबाहो! आपके बहुत मुखों और नेत्रोंवाले, बहुत भुजाओं,
-जंघाओं और चरणोंवाले, बहुत उदरोंवाले, बहुत विकराल दाढ़ोंवाले महान् रूपको
-देखकर सब प्राणी व्यथित हो रहे हैं तथा मैं भी व्यथित हो रहा हूँ।
+॥11.23॥ हे महाबाहो! आपके बहुत मुखों और नेत्रोंवाले, बहुत भुजाओं, जंघाओं और चरणोंवाले, बहुत उदरोंवाले, बहुत विकराल दाढ़ोंवाले महान् रूपको देखकर सब प्राणी व्यथित हो रहे हैं तथा मैं भी व्यथित हो रहा हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.23।।***व्याख्या--***\[पन्द्रहवेंसे अठारहवें श्लोकतक विश्वरूपमें
-'देव'-रूपका, उन्नीसवेंसे बाईसवें श्लोकतक 'उग्र'-रूपका और तेईसवेंसे
-तीसवें श्लोकतक 'अत्यन्त उग्र'-रूपका वर्णन हुआ है। \]
+॥11.23॥***व्याख्या--***\[पन्द्रहवेंसे अठारहवें श्लोकतक विश्वरूपमें 'देव'-रूपका, उन्नीसवेंसे बाईसवें श्लोकतक 'उग्र'-रूपका और तेईसवेंसे तीसवें श्लोकतक 'अत्यन्त उग्र'-रूपका वर्णन हुआ है। \]
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.23।। See commentary under 11.24
+॥11.23॥ See commentary under 11.24
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.23।। हे महाबाहो! आपके बहुत मुख तथा नेत्र वाले, बहुत बाहु, उरु
-(जंघा) तथा पैरों वाले, बहुत-ंंसी उदरों वाले तथा बहुतसी विकराल दाढ़ों
-वाले महान् रूप को देखकर सब लोग व्यथित हो रहे हैं और उसी प्रकार मैं भी
-(व्याकुल हो रहा हूँ)।।
+॥11.23॥ हे महाबाहो! आपके बहुत मुख तथा नेत्र वाले, बहुत बाहु, उरु (जंघा) तथा पैरों वाले, बहुत-ंंसी उदरों वाले तथा बहुतसी विकराल दाढ़ों वाले महान् रूप को देखकर सब लोग व्यथित हो रहे हैं और उसी प्रकार मैं भी (व्याकुल हो रहा हूँ)॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे महाबाहो! आपके बहुत मुख और नेत्रोंवाले, बहुत हाथ, जंघा और पैरोंवाले, बहुत उदरोंवाले और बहुत-सी दाढ़ोंके कारण अत्यन्त विकराल महान् रूपको देखकर सब लोग व्याकुल हो रहे हैं तथा मैं भी व्याकुल हो रहा हूँ॥२३॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.23॥ हे महाबाहो, बहुत से मुख, बहुत से नेत्र, बहुत सी बाहुयें, बहुत सी जँगाऐं (उरु), पैर, बहुत से उदर (पेट), बहुत से विकराल दांतो वाले इस महान् रूप को देख कर यह संसार प्रव्यथित (भयभीत) हो रहा है और मैं भी ।
 </details>
 </details>
 

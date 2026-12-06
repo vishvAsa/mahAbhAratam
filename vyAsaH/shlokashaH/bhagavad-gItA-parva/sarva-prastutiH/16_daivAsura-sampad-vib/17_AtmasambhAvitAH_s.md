@@ -16,7 +16,7 @@ title = "17 आत्मसम्भाविताः स्तब्धा"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 आत्मसम्भाविताः स्तब्धा धनमानमदान्विताः।  
 यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम्॥16.17॥
@@ -33,6 +33,7 @@ title = "17 आत्मसम्भाविताः स्तब्धा"
 ॥16.17॥ **आत्मसम्भाविताः** आत्मनैव सम्भाविताः -- आत्मनैवात्मानं सम्भावयन्तीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They are held in 'high esteem by themselves'; the meaning is they are full of the sense of self-esteem.
@@ -49,6 +50,7 @@ They are held in 'high esteem by themselves'; the meaning is they are full of th
 **स्तब्धाः** परिपूर्णं मन्यमाना न किञ्चित् कुर्वाणाः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They feel self-sufficient, viz., regarding themselves as perfect, they do nothing.
@@ -65,6 +67,7 @@ They feel self-sufficient, viz., regarding themselves as perfect, they do nothin
 कथम्? **धन-मान-मदान्विताः** -- धनेन विद्याभिजनाभिमानेन च जनित-मदान्विताः
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 How; They are 'possessed of the intoxication of wealth and pride,' viz., they are intoxicated by wealth and pride of wealth, learning and descent.
@@ -84,6 +87,7 @@ How; They are 'possessed of the intoxication of wealth and pride,' viz., they ar
 **नाम-यज्ञैर्** नाम-प्रयोजनैर् "यष्टा" इति नाम-मात्र-प्रयोजनैर् यज्ञैर् **यजन्ते;**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They perform sacrifices in name only,' viz., they perform sacrifices for the fame of it, the purpose being gaining fame as the performers of sacrifice.
@@ -103,6 +107,7 @@ They perform sacrifices in name only,' viz., they perform sacrifices for the fam
 तद् अपि **दम्भेन** हेतुना यष्टृत्व-ख्यापनाय,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 These are performed for ostentation acutated with the motive of becoming famous as the performers of sacrifices
@@ -118,6 +123,7 @@ These are performed for ostentation acutated with the motive of becoming famous 
 **अविधि-पूर्वकम्** अयथा-चोदनं यजन्ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 and not in accordance with the proper rulesof the Sastras, viz., without regard to any ;ndment.
@@ -133,6 +139,7 @@ and not in accordance with the proper rulesof the Sastras, viz., without regard 
 ते चेदृग्-भूता यजन्त इत्याह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna says that they perform sacrifices in the following manner:
@@ -143,6 +150,10 @@ Sri Krsna says that they perform sacrifices in the following manner:
 <details><summary>Govindacharya</summary>
 
 'Self-adulated, self-sufficient, and inflated with wealth and pride, are they. They perform name-sacrifices for show, with no rule conforming.'
+
+Self-adulated = Flattering oneself by oneself. Self-sufficent (stabdhāḥ): thinking oneself perfect in all respects and doing nothing. Why?, because puffed up with pride born of wealth, and of learning, birth etc.
+
+Name-Sacrifices = Sacrifices (yajña) performed for the mere sake of acquiring a name: 'I performed such a sacrifice';—actuated by motives of showing forth to the world an empty fame that so and so is a 'Sacrificer'! ; and performed without regard to any rule or law.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -366,6 +377,15 @@ ways such as ब्रह्मार्पणं ब्रह्महवि: �
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All such demoniac people, who do self-glorification and self-conceit, are completely intoxicated with wealth, self-esteem and arrogance. They also perform some religious rites, for name-sake only, to earn some name and fame (in their friends’ circle), which are certainly not according to the injunctions of the Scriptures.
+
+(kill the animals here and our throats are cut in Yama-Loka as punishment)
+
+(the demoniac people either glorify themselves or pay their henchmen to glorify them. Wealth is usually accompanied by arrogance even for normal people and why to speak of the demoniac people. The so-called religious rites they perform are only for getting some name and fame and these demoniac people will not hesitate to perform a few scripturally forbidden acts. Our Scriptures say that we all have to suffer in Hell, as punishment for some of our sinful actions, and will also have to go through rebirths).
+</details>
 </details>
 
 </div>
@@ -375,92 +395,78 @@ Sloka
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥16.17॥ --,**आत्म-संभाविताः** सर्व-गुण-विशिष्टतया आत्मनैव संभाविताः आत्म-संभाविताः; न साधुभिः।  
-**स्तब्धाः** अप्रणतात्मानः।  
-**धन-मानमदान्विताः** धन-निमित्तः मानः मदश् च; ताभ्यां धन-मानमदाभ्याम् अन्विताः।  
-**यजन्ते नाम-यज्ञैः** नाम-मात्रैः यज्ञैः **ते दम्भेन** धर्म-ध्वजितया **अविधि-पूर्वकं** विधिविहिताङ्गेति-कर्तव्यता-रहितम्॥
-</details>
+॥16.17॥ --,**आत्म-संभाविताः** सर्व-गुण-विशिष्टतया आत्मनैव संभाविताः आत्म-संभाविताः; न साधुभिः।   
+**स्तब्धाः** अप्रणतात्मानः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.17॥ --,**आत्मसंभाविताः** सर्वगुणविशिष्टतया आत्मनैव संभाविताः आत्मसंभाविताः; न साधुभिः। **स्तब्धाः** अप्रणतात्मानः। **धनमानमदान्विताः** धननिमित्तः मानः मदश्च; ताभ्यां धनमानमदाभ्याम् अन्विताः। **यजन्ते नामयज्ञैः** नाममात्रैः यज्ञैः **ते दम्भेन** धर्मध्वजितया **अविधिपूर्वकं** विधिविहिताङ्गेतिकर्तव्यतारहितम्॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-16.17 Atma-sambhavitah, self-conceited, considering themselves by
-themselves to be possessed of good alities-not considered to be so by
-holy men; stabdhah, haughty, having minds that are not humble;
-dhana-mana-mada-anvitah, filled with (anvita) the pride (mana) and
-intoxication (mada) of wealth (dhana); te, they; yajnate, perform
-sacrifices; namayajnaih, which are so in name only; dambhena, with
-ostentation, with religious hypocricy; avidhi-purvakam, regardless of
-the injunctions-without subsidiary rites and proper methods of
-performance as enjoined.
+16.17 Atma-sambhavitah, self-conceited, considering themselves by themselves to be possessed of good alities-not considered to be so by holy men; stabdhah, haughty, having minds that are not humble; dhana-mana-mada-anvitah, filled with (anvita) the pride (mana) and intoxication (mada) of wealth (dhana); te, they; yajnate, perform sacrifices; namayajnaih, which are so in name only; dambhena, with ostentation, with religious hypocricy; avidhi-purvakam, regardless of the injunctions-without subsidiary rites and proper methods of performance as enjoined.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.17॥ और वे अपने आपको सर्वगुणसम्पन्न मानकर; आप ही अपनेको बड़ा
-माननेवाले; साधु पुरुषोंद्वारा श्रेष्ठ न माने हुए; स्तब्ध -- विनयरहित;
-धनमानमदान्वित -- धनहेतुक मान और मदसे युक्त पुरुष; पाखण्डसे; अर्थात्
-धर्मध्वजीपनसे; अविधिपूर्वक -- विहित अंगकी कर्तव्यताके ज्ञानसे रहित केवल
-नाममात्रके यज्ञोंद्वारा पूजन किया करते हैं।
+॥16.17॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.17॥ ननु तेषामपि केषांचिद्वैदिके कर्मणि यागदानादौ
-प्रवृत्ति-प्रतिपत्तेर् अयुक्तं वैतरण्यादौ पतनम् इति चेत्तत्राह -- **आत्मेति।**
+॥16.17॥ ननु तेषामपि केषांचिद्वैदिके कर्मणि यागदानादौ प्रवृत्ति-प्रतिपत्तेर् अयुक्तं वैतरण्यादौ पतनम् इति चेत्तत्राह -- **आत्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् तऩक्कुत्ताऩे ऎल्ला नऱ्कुणङ्गळुम् पॊरुन्दि यदाग निऩैत्तुक्कॊण्डु तऩ्ऩैप् पॆरुमैयाग निऩैत्तुक् कॊळ्गिऱार्गळो सादु पुरुषर्गळ् अवर्गळै मेऩ्मैयाऩ वर्गळाग (सिरेष्टर्गळाग) करुदुवदिल्लै, विनयम् अऱ्ऱवर् कळ्, तऩत्तिऩालुम् अदऩाल् एऱ्पडुम् मदत्तिऩालुम् कूडियवर्गळागि अदर्म मार्क्कत्तिल्, अविदि पूर्वगमाग विगिद अङ्गत्तिऩ् सॆय्यप्पडवेण्डिय ञाऩम् अऱ्ऱु पॆयरुक्काग मात्तिरमे यक्ञम् सॆय्गिऱार्गळ्।
+
+</details>
+
+</details>
+
+  
+**धन-मानमदान्विताः** धन-निमित्तः मानः मदश् च; ताभ्यां धन-मानमदाभ्याम् अन्विताः।   
+**यजन्ते नाम-यज्ञैः** नाम-मात्रैः यज्ञैः **ते दम्भेन** धर्म-ध्वजितया **अविधि-पूर्वकं** विधिविहिताङ्गेति-कर्तव्यता-रहितम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+और वे अपने आपको सर्वगुणसम्पन्न मानकर; आप ही अपनेको बड़ा माननेवाले; साधु पुरुषोंद्वारा श्रेष्ठ न माने हुए; स्तब्ध -- विनयरहित; धनमानमदान्वित -- धनहेतुक मान और मदसे युक्त पुरुष; पाखण्डसे; अर्थात् धर्मध्वजीपनसे; अविधिपूर्वक -- विहित अंगकी कर्तव्यताके ज्ञानसे रहित केवल नाममात्रके यज्ञोंद्वारा पूजन किया करते हैं।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥16.17॥ आत्मनैवात्मानं महान्तं मन्यन्ते ते आत्म-संभाविताः।  
-स्तब्धाः
-अप्रणताः।  
-धन-निमित्तो मानो गर्वो मद उन्मत्तता ताभ्याम् अन्विताः
-धनमानमदान्विताः।  
+स्तब्धाः अप्रणताः।  
+धन-निमित्तो मानो गर्वो मद उन्मत्तता ताभ्याम् अन्विताः धनमानमदान्विताः।  
 नाम-यज्ञैर् नाम-मात्रैर् यज्ञैः।  
-दम्भेन धर्म-ध्वजितया
-अविधि-पूर्वकं यथोक्त-धन-ज्ञानस्वयमृत्विक्पत्न्यादि-शुद्धि-रहितं यजन्ते।
+दम्भेन धर्म-ध्वजितया अविधि-पूर्वकं यथोक्त-धन-ज्ञानस्वयमृत्विक्पत्न्यादि-शुद्धि-रहितं यजन्ते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥16.17॥ ननु तेषामपि केषांचिद्-वैदिक-कर्मणि यागादौ प्रवृत्ति-दर्शनात् कथं
-सर्वेषां वैतरण्यादौ पतनम् इति चेतत्राह।  
-आत्म-संभाविताः सर्व-गुण-विशिष्ट
-वयम् इत्य् आत्मनैवात्मनि संभाविताः पूज्यतां गताः न तु साधुभिः।  
-स्तब्धाः
-अप्रणतात्मानो ऽनम्राः।  
-धनम् आनम् अदान्विताः धन-निमित्तो मानो मदश् च ताभ्यां
-धनम् आनम् अदाभ्यां अन्विताः इदं भाष्यम् उपलक्षणं धनमानो ऽनम्राः।  
-धनम् आनम् अदान्विताः
-धन-निमित्तो मानो मदश् च ताभ्यां धनम् आमदाभ्यां अन्विताः इदं भाष्यम् उपलक्षणं
-धनम् आन-निमित्तो यो मदः तेनान्विता इत्यस्यापि।
-नामयज्ञैर् नाम-मात्रैर् यज्ञैस् ते यजन्ते।  
-यतो दम्भेन
-धर्म-ध्वजितया ऽविधिपूर्वकं विहितोङ्गेति कर्तव्यता-पूर्वकं यथा न भवति
-तथेत्यर्थः।
+॥16.17॥ ननु तेषामपि केषांचिद्-वैदिक-कर्मणि यागादौ प्रवृत्ति-दर्शनात् कथं सर्वेषां वैतरण्यादौ पतनम् इति चेतत्राह।  
+आत्म-संभाविताः सर्व-गुण-विशिष्ट वयम् इत्य् आत्मनैवात्मनि संभाविताः पूज्यतां गताः न तु साधुभिः।  
+स्तब्धाः अप्रणतात्मानो ऽनम्राः।  
+धनम् आनम् अदान्विताः धन-निमित्तो मानो मदश् च ताभ्यां धनम् आनम् अदाभ्यां अन्विताः इदं भाष्यम् उपलक्षणं धनमानो ऽनम्राः।  
+धनम् आनम् अदान्विताः धन-निमित्तो मानो मदश् च ताभ्यां धनम् आमदाभ्यां अन्विताः इदं भाष्यम् उपलक्षणं धनम् आन-निमित्तो यो मदः तेनान्विता इत्यस्यापि। नामयज्ञैर् नाम-मात्रैर् यज्ञैस् ते यजन्ते।  
+यतो दम्भेन धर्म-ध्वजितया ऽविधिपूर्वकं विहितोङ्गेति कर्तव्यता-पूर्वकं यथा न भवति तथेत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥16.17॥ ननु तेषामपि केषांचिद्-वैदिके कर्मणि यागदानादौ
-प्रवृत्ति-दर्शनादयुक्तं नरके पतनम् इति नेत्याह -- आत्मेति।  
-सर्व-गुण-विशिष्टा
-वयम् इत्य् आत्मनैव संभाविताः पूज्यतां प्रापिताः न तु साधुभिः कैश्चित्।
-स्तब्धा अनम्राः।  
-यतो धनमानमदान्विताः धन-निमित्तो यो मान आत्मनि
-पूज्यत्वातिशयाध्यासस् तन्-निमित्तश् च यो मदः
-परस्मिन् गुर्वादावप्य् अपूज्यत्वाभिमानस्ताभ्यामन्वितास् ते
-नाम-यज्ञैर् नाम-मात्रैर् यज्ञैर् न तात्त्विकैर् दीक्षिताः
-सोमया-जीत्यादिनाममात्र-संपादकैर् वा यज्ञैरविधि-पूर्वकं
-विहिताङ्गेति-कर्तव्यता-रहितैर् दम्भेन  
-धर्म-ध्वजितया न तु श्रद्धया,यजन्ते
-अतस् तत्-फल-भाजो न भवन्तीत्यर्थः।
+॥16.17॥ ननु तेषामपि केषांचिद्-वैदिके कर्मणि यागदानादौ प्रवृत्ति-दर्शनादयुक्तं नरके पतनम् इति नेत्याह -- आत्मेति।  
+सर्व-गुण-विशिष्टा वयम् इत्य् आत्मनैव संभाविताः पूज्यतां प्रापिताः न तु साधुभिः कैश्चित्। स्तब्धा अनम्राः।  
+यतो धनमानमदान्विताः धन-निमित्तो यो मान आत्मनि पूज्यत्वातिशयाध्यासस् तन्-निमित्तश् च यो मदः परस्मिन् गुर्वादावप्य् अपूज्यत्वाभिमानस्ताभ्यामन्वितास् ते नाम-यज्ञैर् नाम-मात्रैर् यज्ञैर् न तात्त्विकैर् दीक्षिताः सोमया-जीत्यादिनाममात्र-संपादकैर् वा यज्ञैरविधि-पूर्वकं विहिताङ्गेति-कर्तव्यता-रहितैर् दम्भेन  
+धर्म-ध्वजितया न तु श्रद्धया,यजन्ते अतस् तत्-फल-भाजो न भवन्तीत्यर्थः।
 </details>
 
 <details><summary>रामरायः - १७</summary>
@@ -485,6 +491,8 @@ performance as enjoined.
 <details><summary>Mahadeva Sastri</summary>
 
 Self-honored, stubborn, filled with the pride and intoxication of wealth, they perform sacrifices in name with hypocrisy, without regard to ordinance.
+
+Self-honored: Esteeming themselves as possessed of all good qualities; they are not esteemed as such by the righteous. They perform sacrifices without regard to the several parts and obligations enjoined in the scriptural ordinances.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -505,6 +513,25 @@ Self-honored, stubborn, filled with the pride and intoxication of wealth, they p
 तादृश-यज्ञ-फलं रौरवादावनुभवन्तीत्यर्थः ।  
 आसुरवैदिकानामविधि-पूर्वकत्वम् एव प्रपञ्चयति—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-ननु असुराणामपि कथञ्चिद् वैदिके कर्मणि प्रवृत्तेर्दर्शनाद् अयुक्तं सर्वेषां तेषां नरके पतनम् ? इति चेत् तत्राह - आत्मोति । व्याख्या-आत्मसंभाविताः आत्मनैव सर्वगुणविशिष्टतया संभाविताः पूजिताः । न साधुभिरित्यात्मसंभाविताः स्तब्धाः अप्रणतस्वभावाः, धनमानश्रीकृष्णार्पणमस्तु ।
+
+मदान्विताः धननिमित्तकौ मानमदौ, ताभ्याम् अन्विता युक्तास्ते आसुरसम्पद्युक्ताः पुरुषाः नामयज्ञैः-नाममात्रैर्यज्ञैर्दम्भेन धर्मध्वजितया अविधिपूर्वकं विहिताङ्गेति-कर्तव्यतारहितैर्यजन्ते यज्ञं कुर्वन्ति । दम्भेन अविधिपूर्वकयजनाद् यागस्य फलं पुण्यं ते न लभन्ते । तस्माद् आसुरा अशुचौ नरके पतन्तीति यदुक्तं तत् स्थितम् इत्यभिप्रायः ।  
+अवतरणम्-ज्ञानवैराग्यभगवद्भवजनादिकं तु अन्तरङ्गसाधनं तेषाम् अतिदूरम् अपास्तम् इत्याह भगवान् अहङ्कारमिति । व्याख्या- "अहङ्कारम्-अहङ्करण-महङ्कारः विद्यमानैरविद्यमानैश्च गुणैरात्मनि अध्यारोपितैः ऽविशिष्टोऽहम्ऽ इति बुद्धिः । स हि अध्यारोपितवैशिष्ट्यविषयत्वेन अविद्याया विवर्त्तः ऽसर्वदोषाणां कष्टतमः सर्वानर्थप्रवृत्तीनां मूलञ्च" इति भाष्यम् । तम् आश्रिताः इति संवन्धः । बलं शारीरम् धनाभिजनादि-प्रयुक्तञ्च । पराभिभवनिइमत्तं कामरागान्वितम् । दर्पम्दर्पो नाम यस्योद्भवे धर्मम् अतिक्रामति सोऽयम् अन्तःकरणाश्रयो दोषविशेषः । अहङ्कार एव महदवधीरणापर्यन्तत्वेन परिणतो दर्प इति भाष्याशयमाहानन्दगिरिः । तं संश्रिताः इति संवन्धः । कामं स्त्र्यादिविषयम्, क्रोधम् अनिष्टविषयम्, चकाराद् अन्यानपि महादोषान् संश्रिताः संदधानाः । (किञ्च) माम् ईश्वरम्, आत्मपरदेहेषु स्वदेहे परदेहेषु च । तद्बुद्धिकर्मसाक्षिभूतम् प्रद्विषन्तः प्रद्वेषो मच्छासनाऽतिवर्तित्वम् । मच्छासनं श्रुतिस्मृती । तदुक्तार्थज्ञानानुष्ठानपराङ्मुखत्वं तदतिवर्तित्वम् । तं कुर्वन्तः अभ्यसूयकाः सन्मार्गस्थानां गुणेषु असहमानाः । एवंभूता आसुरा भवन्तीति शेषः ।  
+अवतरणम्-आसुरसम्पत्समन्वितानां यः परिणामो भवति तमाहतानिति । व्याख्या-तान् सर्वान् सन्मार्गप्रतिपक्षभूतान् द्विषतः साधूनां मम च विद्वेषं कुर्वतः क्रूरान् दुर्जनान् नराधमान् नरेषु मनुष्येषु अधमान् नीचान् अशुभान् आसुरान् अहं सर्वाध्यक्षः संसारेषु नरकसंसरणमार्गेषु आसुरीषु
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सर्वगुणविशिष्टा वयमित्यात्मनैव संभाविताः पूजिताः, न तु साधुभिः कैश्चित्; तथा स्तब्धा अविनीताः। तत्रोभयत्रापि हेतुः— धनमानमदान्विताः धननिमित्तौ यौ मानमदौ, ताभ्यामन्विताः। आत्मनि पूज्यत्वातिशयाध्यासो मानः। गुर्वादिष्वप्यपूज्यत्वाभिमानो मदः। यद्वा धनेन विद्याभिजनाभिमानेन च जनितो यो मोहो गर्वः, तदन्विताः, ते आसुरप्रकृतयः नाममात्रेण यज्ञैर्नार्यतः। यद्वा दीक्षितः सोमयाजीति नाममात्रसंपादकैर्यज्ञैः अविधिपूर्वकं दम्भेन यजन्ते न तु श्रद्धया। ततस्ते तत्फलभाजो न भवन्तीत्यर्थः ॥  
+यदैवमेतेषामासुरप्रकृतीनां बहिरङ्गभूतं यागदानादिकमपि न सिध्यति, तदा दूरापास्तमेव विवेकवैराग्यादिकमन्तरङ्गसाधनमित्यभिप्रायेणाह—
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+आत्मेति । आत्मना सम्भाविताः पूजिताः । स्तब्धा गुरुदेवते अप्यप्रणताः । धननिमित्तो मानो धनमानः, धनमानश्च मदश्च धनमानमदौ ताभ्यामन्विता यजन्ते पूजयन्ति नामयज्ञैर्नामप्रधानयज्ञैः । दम्भेन धार्मिकत्वख्यापनेनाविधिपूर्वकम् ।
 </details>
 </details>
 
@@ -526,6 +553,20 @@ Self-honored, stubborn, filled with the pride and intoxication of wealth, they p
 <details><summary>Subba Rau</summary>
 
 Erect in self-esteem, possessed with wealth, conceit and intoxicating pride, they nominally perform sacrifices for ostentation, but not in accordance with Vidhi or Sastra.
+
+V. Hence it is fit that these souls go to hell in spite of their seeming good works. (17.)
+
+A. "Why do they not sacrifice to Thee that causest every body to act, and sittest as the inner guide within all? In reply Sri Krishna says:
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु यक्ष्य इति यस्तेषां मनोरथ उक्तस्तत्र यागदानादि कुर्वतां कथं नरकप्राप्तिरुच्यते इति शङ्कापराकरणाय स तेषां मनोरथः केवलं दम्भाहङ्कारादिदोषप्रधान एव, न तात्त्विक इति भावेनोच्यते– आत्मसम्भाविता इति ॥ आत्ससम्भाविताः ‘स्वयं श्रोत्रियत्वादिसकलगुणसम्पन्नाः’ इति आत्मनैव पूज्यतां नीताः, न तु साधुभिः, स्तब्धा अप्रणतात्मानः धनमानमदान्विता धननिमित्तो मानश् चित्तसमुन्नतिः, तन्निमित्तो मदश्च ताभ्यामन्विता दम्भेन धर्मध्वजितया, न तु श्रद्धया अविधिपूर्वकं विहिताङ्गेतिकर्तव्यतारहितं यथा तथा नामयज्ञैर् नाममात्रैर् देवताप्रीत्यनुद्देश्यकैर् यज्ञैर् यजन्ते ‘दीक्षितोऽयम्’ ‘सोमयाजी अयम् ’ इत्यादिनाममात्रनिर्वाहप्रयोजनका ये यज्ञास् ते नामयज्ञास् तैर् यजन्त इत्यर्थ इति अन्ये । ‘नाम’ इति पृथक् पदमिति अपरे ॥ १७ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+‘सर्वगुणविशिष्टा वयम्’ इत्यात्मनैव सम्भाविताः पूज्यताप्रापिताः, नतु साधुभिः। स्तब्धाः अनम्राः। यतो धनमानमदान्विताः धननिमित्तो यो मान आत्मन्यतिशयपूज्यत्वधीरूपः, तन्निमित्तश्च यो मदः परस्मिन् गुर्वादावप्यपूज्यत्वाभिमानः, ताभ्यामन्वितास्ते। नामयज्ञैः नाममात्रयज्ञैः, न तात्त्विकैः। ‘दीक्षितः’ ‘सोमयाजी’ इत्यादिनामसम्पादकैर्वा यज्ञैः। अविधिपूर्वकं विहितकर्तव्यतारहितैः² दम्भेन धर्मध्वजितया नतु श्रद्धया यजन्ते। अतस्तत्फलभाजो न भवन्तीत्यर्थः। यक्ष्ये दास्यामीत्यादिसङ्कल्पेन दम्भाहङ्कारादिप्राधान्येन प्रवृत्तानामसुराणां बहिरङ्गसाधनमपि यागदानादिकं कर्म न सिद्ध्यति। अन्तरङ्गसाधनं तु ज्ञानवैराग्यभगवद्भजनादिकं तेषां दूरापास्तमित्याह -
 </details>
 </details>
 
@@ -552,19 +593,12 @@ Erect in self-esteem, possessed with wealth, conceit and intoxicating pride, the
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥16.17॥ आत्मसम्भाविता इति। नामयज्ञैर्नाममात्रयज्ञैर्यजन्ति ते दम्भेन
-तत्राप्यविधिपूर्वकम्।
+॥16.17॥ आत्मसम्भाविता इति। नामयज्ञैर्नाममात्रयज्ञैर्यजन्ति ते दम्भेन तत्राप्यविधिपूर्वकम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥16.17॥ तत्र संसारविषयात्मके सुखे पतित्वा यत्कुर्वन्ति तेन च
-यत्फलमनुभवन्ति तदाह -- आत्मेत्यादिचतुर्भिः। आत्मना स्वेनैव सम्भाविताः
-स्वधर्माविष्कारेण लोकेषु उत्तमतां पूज्यतां नीताः; न तु भगवदीयैः अतएव
-स्तब्धाः अनम्राः स्थाणुप्रायाः। किञ्च धनेन यो मानो मदश्च ताभ्यामन्विताः
-युक्ताः। यद्वा धनमानमदैरन्विताः तादृशाः सन्तः नामयज्ञैः शब्दात्मकैः
-प्रतिष्ठार्थमविधिपूर्वकं मदंशादिज्ञानाभावेन मद्भजनराहित्येन ते
-पूर्वोक्ता आसुरा यज्ञादिकं कुर्वन्ति।
+॥16.17॥ तत्र संसारविषयात्मके सुखे पतित्वा यत्कुर्वन्ति तेन च यत्फलमनुभवन्ति तदाह -- आत्मेत्यादिचतुर्भिः। आत्मना स्वेनैव सम्भाविताः स्वधर्माविष्कारेण लोकेषु उत्तमतां पूज्यतां नीताः; न तु भगवदीयैः अतएव स्तब्धाः अनम्राः स्थाणुप्रायाः। किञ्च धनेन यो मानो मदश्च ताभ्यामन्विताः युक्ताः। यद्वा धनमानमदैरन्विताः तादृशाः सन्तः नामयज्ञैः शब्दात्मकैः प्रतिष्ठार्थमविधिपूर्वकं मदंशादिज्ञानाभावेन मद्भजनराहित्येन ते पूर्वोक्ता आसुरा यज्ञादिकं कुर्वन्ति।
 </details>
 </details>
 
@@ -574,13 +608,43 @@ Erect in self-esteem, possessed with wealth, conceit and intoxicating pride, the
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥16.17॥ यक्ष्य इति च यस्तेषां मनोरथ उक्तः स केवलं दम्भाहंकारादिप्रधान
-एव नतु सात्त्विक इत्यभिप्रायेणाह **--** **आत्मसंभाविता इति** द्वाभ्याम्।
-आत्मनैव संभाविताः पूज्यतां नीताः नतु साधुभिः कैश्चित्। अतएव स्तब्धा
-अनम्राः; धनेन यो मानो मदश्च ताभ्यामन्विताः सन्तो नाममात्रेण ये यज्ञास्ते
-नामयज्ञाः। यद्वादीक्षितः सोमयाजी इत्येवमादिना नाममात्रप्रसिद्धये ये
-यज्ञास्तैर्यजन्ते। कथम्। दम्भेन नतु श्रद्धया। अविधिपूर्वकं च यथा भवति
-तथा।
+॥16.17॥ यक्ष्य इति च यस्तेषां मनोरथ उक्तः स केवलं दम्भाहंकारादिप्रधान एव नतु सात्त्विक इत्यभिप्रायेणाह **--** **आत्मसंभाविता इति** द्वाभ्याम्। आत्मनैव संभाविताः पूज्यतां नीताः नतु साधुभिः कैश्चित्। अतएव स्तब्धा अनम्राः; धनेन यो मानो मदश्च ताभ्यामन्विताः सन्तो नाममात्रेण ये यज्ञास्ते नामयज्ञाः। यद्वादीक्षितः सोमयाजी इत्येवमादिना नाममात्रप्रसिद्धये ये यज्ञास्तैर्यजन्ते। कथम्। दम्भेन नतु श्रद्धया। अविधिपूर्वकं च यथा भवति तथा।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+आत्मनैव सम्भाविताः पूज्यतां नीता न तु साधुभिः कैश्चिद् इत्य् अर्थः । अतएव स्तब्धा अनम्राः । नाम-मात्रेणैव ये यज्ञास् ते नाम-यज्ञास् तैः ॥१७॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+आत्मनैव सम्भाविताः श्रैष्ठ्यं नीताः । न तु शास्त्रज्ञैः सद्भिः । स्तब्धाः अनम्राः । धनेन सम्पदा मानेन च परमहंसो महा-श्रमणः श्री-पूज्य-पादो महा-पूजाविद् इत्य् एवं लक्षणेन स्सत्-कारेण यो मदो गर्वस् तेनान्विताः । नाम-यज्ञैर् नाम-मात्रेण यज्ञैः पूजा-विधिभिः स्व-कल्पिता देवता यजन्ते स्व-स्वकानां गृहिणाम् अभ्युदयाय दम्भेन धर्म-ध्वजित्वेन विशिष्टा विरक्त-वेशाः सन्त इत्य् अर्थः । अविधि-पूर्वकम् अवेद-विहितं यथा भवति तथा ॥१७॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+यक्ष्य इत्यादिना यस्तेषां यज्ञदानाद्यभिमान उक्तः सोऽपि केवलं धर्मध्वजित्वीय न तु शास्त्रविधिविषय इत्याह—आत्मसंभाविता इति । आत्मनैव संभाविताः आत्मनैवात्मानं श्रेष्ठं मन्यमाना अत एव स्तब्धा अनम्राः । तत्र हेतुः—धनमानमदान्विताः । धनेन मानो गर्वः मदश्चोद्धर्षस्ताभ्यामन्विताः सन्तस्ते नामयज्ञैर्यज्ञिका दीक्षिता इति यष्टृत्वख्यापनाय ये यज्ञास्ते नामयज्ञाः, अथवा नामयज्ञैर्नाममात्रयज्ञैर्यज्ञाभासैऐर्यजन्ते । कथं? दम्भेन, न तु सात्त्विकश्रद्धया । अविधिपूर्वकं विधिहीनं यथा भवति तथेत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+आत्मसंभाविता आत्मानं सर्वगुणविशिष्टतया आत्मनैव संभावयंतस्स्तब्धा अविधेयाः धनमानदान्विता धनेन मानेन अहङ्कारेण मदेन च अन्विता दम्भेन स्वस्य योग्यत्वादिख्यापनोद्देशेन नामयज्ञैराडम्बरप्रयुक्तनामोच्चारणरूपैर्यज्ञैराराधनैरविधि-
+</details>
 
 </details>
 
@@ -596,8 +660,7 @@ Erect in self-esteem, possessed with wealth, conceit and intoxicating pride, the
 
 <details><summary>गम्भीरानन्दः</summary>
 
-16.17 Self-conceited, haughty, filled with pride and intoxication of wealth, they perform sacrifices which are so in name only, with
-ostentation and regardless of the injunctions.
+16.17 Self-conceited, haughty, filled with pride and intoxication of wealth, they perform sacrifices which are so in name only, with ostentation and regardless of the injunctions.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -617,23 +680,41 @@ ostentation and regardless of the injunctions.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-16.17 आत्मसम्भाविताः selfconceited; स्तब्धाः stubborn; धनमानमदान्विताः
-filled with the pride and intoxication of wealth; यजन्ते (they) perform;
-नामयज्ञैः sacrifices in name; ते they; दम्भेन out of ostentation;
-अविधिपूर्वकम् contrary to scriptural ordinances.Commentary They are puffed up with unbounded pride. They esteem themselves very highly. They are not esteemed or honoured as such by the righteous or pious persons.
-They have a very high opinion of their own greatness. They esteem themselves as possessed of all the virtuous attributes. They are not humble. They have no humility or meekness. Their minds are entirely filled with a sense of their own importance. They treat others with contempt. They think that others are inferior to them. They never bend their heads and make prostrations to elders or superiors or spiritual teachers and monks. They stand erect like a pillar or iron post;
-intoxicated as they are with the wine of wealth. They pretend to perform Yajnas.They do not care for an altar; a sacrifical bower or a receptacle for the fire; or any of the proper materials to be used in the sacrifices. They do not pay any attention to the prescribed rules. They do sacrifices in order to increase their own fame. They will not hear even the mentioning of the name of God or Brahmana. How can God or a Brahmana attend their sacrifices They perform sacrifices without paying attention to the several parts of them and the obligations enjoined in the scriptural ordinances such as the recitation of the Mantras; worship of the gods; giving of the fees; etc. They will not do the sacrifices with reverence and faith. They want that all the people should say that they are Somayajis (performers of the Soma sacrifice). They will not attain the fruits of the sacrifice. There is no idea of service in them.
-They perform sacrifice to deceive the world; but not out of sincerity and faith.Mana Pride consists in supposing oneself worthy of a high honour (on account of ones wealth or learning; etc.).Mada On account of intoxication of wealth the wealthy man treats the Guru and other persons who are worthy of being honoured; with contempt. Wealth and learning turn their heads. This is Mada.
+16.17 आत्मसम्भाविताः selfconceited; स्तब्धाः stubborn; धनमानमदान्विताः filled with the pride and intoxication of wealth; यजन्ते (they) perform; नामयज्ञैः sacrifices in name; ते they; दम्भेन out of ostentation; अविधिपूर्वकम् contrary to scriptural ordinances.Commentary They are puffed up with unbounded pride. They esteem themselves very highly. They are not esteemed or honoured as such by the righteous or pious persons. They have a very high opinion of their own greatness. They esteem themselves as possessed of all the virtuous attributes. They are not humble. They have no humility or meekness. Their minds are entirely filled with a sense of their own importance. They treat others with contempt. They think that others are inferior to them. They never bend their heads and make prostrations to elders or superiors or spiritual teachers and monks. They stand erect like a pillar or iron post; intoxicated as they are with the wine of wealth. They pretend to perform Yajnas.They do not care for an altar; a sacrifical bower or a receptacle for the fire; or any of the proper materials to be used in the sacrifices. They do not pay any attention to the prescribed rules. They do sacrifices in order to increase their own fame. They will not hear even the mentioning of the name of God or Brahmana. How can God or a Brahmana attend their sacrifices They perform sacrifices without paying attention to the several parts of them and the obligations enjoined in the scriptural ordinances such as the recitation of the Mantras; worship of the gods; giving of the fees; etc. They will not do the sacrifices with reverence and faith. They want that all the people should say that they are Somayajis (performers of the Soma sacrifice). They will not attain the fruits of the sacrifice. There is no idea of service in them. They perform sacrifice to deceive the world; but not out of sincerity and faith.Mana Pride consists in supposing oneself worthy of a high honour (on account of ones wealth or learning; etc.).Mada On account of intoxication of wealth the wealthy man treats the Guru and other persons who are worthy of being honoured; with contempt. Wealth and learning turn their heads. This is Mada.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Self-esteemed, arrogant, filled with vanity and haughtiness due to wealth, they ostentatiously perform sacrifices in name, disregarding prescribed methods.
+
+Their fancy, 'I shall sacrifice,' that has already been referred to, is only dominated by ostentation and conceit, and not at all inspired by pure motives. This idea is being elaborated in the two verses beginning with: Self-esteemed, etc. Self-esteemed, glorified by themselves and not by good people; therefore who are arrogant, not humble; filled with vanity and haughtiness due to wealth, they perform sacrifices which are so only in name; or it may mean: they perform sacrifices which are meant only to gain a name such as, "He is a sacrificer", "He is a Soma sacrificer." In what way do they perform these sacrifices? They perform them ostentatiously and not with devotion, and disregarding prescribed methods.
 </details>
 
 <details><summary>Telang</summary>
 
 Honoured (only) by themselves, void of humility, and full of the pride and frenzy of wealth, these calumniators (of the virtuous) perform sacrifices, which are sacrifices only in name, with ostentatiousness and against prescribed rules; indulging (their) vanity, brute force, arrogance, lust, and anger; and hating me in their own bodies and in those of others.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Self-conceited, stubborn, filled with the pride and intoxication of wealth, they perform sacrifices that are nominally so, with hypocrisy and against the (prescribed) ordinance.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Self-conceited, haughty, filled with the pride and intoxication of wealth, they perform sacrifices in name, out of ostentation, disregarding ordinance;
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Self-glorifying, stubborn, filled with the pride and intoxication of wealth, they perform lip-sacrifices for ostentation, contrary to scriptural ordinance.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Self-sufficing, obstinate, filled with the pride and intoxication of wealth, they perform lip-sacrifices for ostentation, contrary to scriptural ordinance. (17)
+
+**आत्मसंभाविताः = आत्मना संभाविताः** by self, glorified; **स्तब्धाः** stubborn; **धनमानमदान्विताः = धनस्य** **मानेन च मदेन च अन्विताः** of wealth, by the pride, and, by the intoxication, and, filled; **यजंते** worship; **नामयज्ञैः** by nominal sacrifices; **ते** they; **दंभेन** by hypocrisy; **अविधिपूर्वकम्** contrary to rule.
 </details>
 </details>
 
@@ -644,110 +725,34 @@ Honoured (only) by themselves, void of humility, and full of the pride and frenz
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।16.17।। अपनेको सबसे अधिक पूज्य माननेवाले, अकड़ रखनेवाले तथा धन और मानके
-मदमें चूर रहनेवाले वे मनुष्य दम्भसे अविधिपूर्वक नाममात्रके यज्ञोंसे यजन
-करते हैं।
+॥16.17॥ अपनेको सबसे अधिक पूज्य माननेवाले, अकड़ रखनेवाले तथा धन और मानके मदमें चूर रहनेवाले वे मनुष्य दम्भसे अविधिपूर्वक नाममात्रके यज्ञोंसे यजन करते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।16.17।।***व्याख्या --***  **आत्मसम्भाविताः --** वे धन; मान; बड़ाई;
-आदर आदिकी दृष्टिसे अपने मनसे ही अपनेआपको बड़ा मानते हैं; पूज्य समझते हैं
-कि हमारे समान कोई नहीं है अतः हमारा पूजन होना चाहिये; हमारा आदर होना
-चाहिये; हमारी प्रशंसा होनी चाहिये। वर्ण; आश्रम; विद्या; बुद्धि; पद;
-अधिकार; योग्यता आदिमें हम सब तरहसे श्रेष्ठ हैं अतः सब लोगोंको हमारे
-अनुकूल चलना चाहिये।**स्तब्धाः --** वे किसीके सामने नम्र नहीं होते; नमते
-नहीं। कोई सन्तमहात्मा या अवतारी भगवान् ही सामने क्यों न आ जायँ; तो भी वे
-उनको नमस्कार नहीं करेंगे। वे तो अपनेआपको ही ऊँचा समझते हैं; फिर किसके
-सामने नम्रता करें और किसको नमस्कार करें कहीं किसी कारणसे परवश होकर
-लोगोंके सामने झुकना भी पड़े; तो अभिमानसहित ही झुकेंगे। इस प्रकार उनमें
-बहुत ज्यादा ऐंठअकड़ रहती है।**धनमानमदान्विताः --** वे धन और मानके मदसे
-सदा चूर रहते हैं। उनमें धनका; अपने जनोंका; जमीनजायदाद और मकान आदिका मद
-(नशा) होता है। इधरउधर पहचान हो जाती है; तो उसका भी उनके मनमें मद होता है
-कि हमारी तो बड़ेबड़े मिनिस्टरोंतक पहचान है। हमारे पास ऐसी शक्ति है;
-जिससे चाहे जो प्राप्त कर सकते हैं और चाहे जिसका नाश कर सकते हैं। इस
-प्रकार धन और मान ही उनका सहारा होता है। इनका ही उन्हें नशा होता है; गरमी
-होती है। अतः वे इनको ही श्रेष्ठ मानते हैं।**यजन्ते नामयज्ञैस्ते दम्भेन
---** वे लोग (पन्द्रहवें श्लोकमें आये **यक्ष्ये दास्यामि** पदोंके अनुसार)
-दम्भपूर्वक नाममात्रके यज्ञ करते हैं। वे केवल लोगोंको दिखानेके लिये और
-अपनी महिमाके लिये ही यज्ञ करते हैं; तथा इस भावसे करते हैं कि दूसरोंपर
-असर पड़ जाय और वे हमारे प्रभावसे प्रभावित हो जायँ उनकी आँख खुल जाय कि हम
-क्या हैं; उन्हें चेत हो जाय आदि। लोगोंमें हमारा नाम हो जाय; प्रसिद्धि हो
-जाय; आदर हो जाय -- इसके लिये वे यज्ञके नामपर अपने नामका खूब प्रचार
-करेंगे; अपने नामका छापा (पैम्फलेट) छपवायेंगे। ब्राह्मणोंके लिये भोजन
-करेंगे; तो खीरमें कपूर डाल देंगे; जिससे वे अधिक न खा सकें क्योंकि उससे
-खर्चा भी अधिक नहीं होगा और नाम भी हो जायगा। ऐसे ही पंक्तिमें भोजनके लिये
-दोदो; चारचार; पाँचपाँच सकोरे और पत्तलें एक साथ परोस देंगे; जिससे उन
-सकोरे और पत्तलेंको बाहर फेंकनेपर उनका ढेर लग जाय और लोगोंको यह पता चल
-जाय कि ये कितने अच्छे व्यक्ति हैं; जिन्होंने इतने ब्राह्मणोंको भोजन
-कराया है। इस प्रकार ये आसुरीसम्पदावालोंके भीतर भाव होते हैं और भावोंके
-अनुसार ही उनके आचरण होते हैं। आसुरीसम्पत्तिवाले व्यक्ति शास्त्रोक्त यज्ञ;
-दान; पूजन आदि कर्म तो करते हैं और उनके लिये पैसे भी खर्च करते हैं; पर
-करते हैं शास्त्रविधिकी परवाह न करके और दम्भपूर्वक ही। मन्दिरोंमें जब कोई
-मेलामहोत्सव हो और ज्यादा लोगोंके आनेकी उम्मीद हो तथा बड़ेबड़े धनी लोग
-आनेवाले हों; तब मन्दिरको अच्छी तरह सजायेंगे; ठाकुरजीको खूब बढ़ियाबढ़िया
-गहनेकपड़े पहनायेंगे; जिससे ज्यादा लोग आ जायँ और खूब भेंटचढ़ावा इकट्ठा हो
-जाय। इस प्रकार ठाकुरजीका तो नाममात्रका पूजन होता है; पर वास्तवमें पूजन
-होता है लोगोंका। ऐसे ही कोई मिनिस्टर या अफसर आनेवाला हो; तो उनको राजी
-करनेके लिये ठाकुरजीको खूब सजायेंगे और जब वे मन्दिरमें आयेंगे; तब उनका
-खूब आदरसत्कार करेंगे; उनको ठाकुरजीकी माला देंगे; प्रसाद (जो उनके लिये
-विशेषरूपसे तैयार रखा रहता है) देंगे; इसलिये कि वे राजी हो जायँगे; तो
-हमारे व्यापारमें; घरेलू कामोंमें हमारी सहायता करेंगे; मुकदमे आदिमें
-हमारा पक्ष लेंगे; आदि। इन भावोंसे वे ठाकुरजीका जो पूजन करते हैं; वह तो
-नाममात्रका पूजन है। वास्तवमें पूजन होता है -- अपने व्यापारका; घरेलू
-कामोंका; लड़ाईझगड़ोंका क्योंकि उनका उद्देश्य ही वही
-है। गौसेवीसंस्थासंचालक भी गोशालाओंमें प्रायः दूध देनेवाली स्वस्थ गायोंको
-ही रखेंगे और उनको अधिक चारा देंगे पर लूलीलँगड़ी; अपाहिज; अन्धी और दूध न
-देनेवाली गायोंको नहीं रखेंगे; तथा किसीको रखेंगे भी तो उसको दूध देनेवाली
-गायोंकी अपेक्षा बहुत कम चारा देंगे। परन्तु हमारी गोशालामें कितना गोपालन
-हो रहा है; इसकी असलियतकी तरफ खयाल न करके केवल लोगोंको दिखानेके लिये उसका
-झूठा प्रचार करेंगे। छापा; लेख; विज्ञापन; पुस्तिका आदि छपवाकर बाँटेंगे;
-जिससे पैसा तो अधिकसेअधिक आये; पर खर्चा कमसेकम हो। धार्मिक संस्थाओँमें भी
-जो संचालक कहलाते हैं; वे प्रायः उन धार्मिक संस्थाओंके पैसोंसे अपने घरका
-काम चलायेंगे। अपनेको नफा किस प्रकार हो; हमारी दूकान किस तरह चले; पैसे
-कैसे मिलें -- इस प्रकार अपने स्वार्थको लेकर केवल दिखावटीपनसे सारा काम
-करेंगे। प्रायः साधनभजन करनेवाले भी दूसरेको आता देखकर आसन लगाकर बैठ
-जायँगे; भजनध्यान करने लग जायँगे; माला घुमाने लग जायँगे। परन्तु कोई
-देखनेवाला न हो तो बातचीतमें लग जायँगे; ताशचौपड़ खेलेंगे अथवा सो जायँगे।
-ऐसा जो साधनभजन होता है; वह केवल इसलिये कि दूसरे मुझे अच्छा मानें; भक्त
-मानें और मेरी प्रशंसा करें; मेरा आदरसम्मान करें; मुझे पैसे मिलें;
-लोगोंमें मेरा नाम हो जाय; आदि। इस प्रकार यह साधनभजन भगवान्का तो
-नाममात्रके लिये होता है; पर वास्तवमें साधनभजन होता है अपने नामका; अपने
-शरीरका; पैसोंका। इस प्रकार आसुरी प्रकृतिवालोंके विषयमें कहाँतक कहा जाय  
+॥16.17॥***व्याख्या --***  **आत्मसम्भाविताः --** वे धन; मान; बड़ाई; आदर आदिकी दृष्टिसे अपने मनसे ही अपनेआपको बड़ा मानते हैं; पूज्य समझते हैं कि हमारे समान कोई नहीं है अतः हमारा पूजन होना चाहिये; हमारा आदर होना चाहिये; हमारी प्रशंसा होनी चाहिये। वर्ण; आश्रम; विद्या; बुद्धि; पद; अधिकार; योग्यता आदिमें हम सब तरहसे श्रेष्ठ हैं अतः सब लोगोंको हमारे अनुकूल चलना चाहिये।**स्तब्धाः --** वे किसीके सामने नम्र नहीं होते; नमते नहीं। कोई सन्तमहात्मा या अवतारी भगवान् ही सामने क्यों न आ जायँ; तो भी वे उनको नमस्कार नहीं करेंगे। वे तो अपनेआपको ही ऊँचा समझते हैं; फिर किसके सामने नम्रता करें और किसको नमस्कार करें कहीं किसी कारणसे परवश होकर लोगोंके सामने झुकना भी पड़े; तो अभिमानसहित ही झुकेंगे। इस प्रकार उनमें बहुत ज्यादा ऐंठअकड़ रहती है।**धनमानमदान्विताः --** वे धन और मानके मदसे सदा चूर रहते हैं। उनमें धनका; अपने जनोंका; जमीनजायदाद और मकान आदिका मद (नशा) होता है। इधरउधर पहचान हो जाती है; तो उसका भी उनके मनमें मद होता है कि हमारी तो बड़ेबड़े मिनिस्टरोंतक पहचान है। हमारे पास ऐसी शक्ति है; जिससे चाहे जो प्राप्त कर सकते हैं और चाहे जिसका नाश कर सकते हैं। इस प्रकार धन और मान ही उनका सहारा होता है। इनका ही उन्हें नशा होता है; गरमी होती है। अतः वे इनको ही श्रेष्ठ मानते हैं।**यजन्ते नामयज्ञैस्ते दम्भेन --** वे लोग (पन्द्रहवें श्लोकमें आये **यक्ष्ये दास्यामि** पदोंके अनुसार) दम्भपूर्वक नाममात्रके यज्ञ करते हैं। वे केवल लोगोंको दिखानेके लिये और अपनी महिमाके लिये ही यज्ञ करते हैं; तथा इस भावसे करते हैं कि दूसरोंपर असर पड़ जाय और वे हमारे प्रभावसे प्रभावित हो जायँ उनकी आँख खुल जाय कि हम क्या हैं; उन्हें चेत हो जाय आदि। लोगोंमें हमारा नाम हो जाय; प्रसिद्धि हो जाय; आदर हो जाय -- इसके लिये वे यज्ञके नामपर अपने नामका खूब प्रचार करेंगे; अपने नामका छापा (पैम्फलेट) छपवायेंगे। ब्राह्मणोंके लिये भोजन करेंगे; तो खीरमें कपूर डाल देंगे; जिससे वे अधिक न खा सकें क्योंकि उससे खर्चा भी अधिक नहीं होगा और नाम भी हो जायगा। ऐसे ही पंक्तिमें भोजनके लिये दोदो; चारचार; पाँचपाँच सकोरे और पत्तलें एक साथ परोस देंगे; जिससे उन सकोरे और पत्तलेंको बाहर फेंकनेपर उनका ढेर लग जाय और लोगोंको यह पता चल जाय कि ये कितने अच्छे व्यक्ति हैं; जिन्होंने इतने ब्राह्मणोंको भोजन कराया है। इस प्रकार ये आसुरीसम्पदावालोंके भीतर भाव होते हैं और भावोंके अनुसार ही उनके आचरण होते हैं। आसुरीसम्पत्तिवाले व्यक्ति शास्त्रोक्त यज्ञ; दान; पूजन आदि कर्म तो करते हैं और उनके लिये पैसे भी खर्च करते हैं; पर करते हैं शास्त्रविधिकी परवाह न करके और दम्भपूर्वक ही। मन्दिरोंमें जब कोई मेलामहोत्सव हो और ज्यादा लोगोंके आनेकी उम्मीद हो तथा बड़ेबड़े धनी लोग आनेवाले हों; तब मन्दिरको अच्छी तरह सजायेंगे; ठाकुरजीको खूब बढ़ियाबढ़िया गहनेकपड़े पहनायेंगे; जिससे ज्यादा लोग आ जायँ और खूब भेंटचढ़ावा इकट्ठा हो जाय। इस प्रकार ठाकुरजीका तो नाममात्रका पूजन होता है; पर वास्तवमें पूजन होता है लोगोंका। ऐसे ही कोई मिनिस्टर या अफसर आनेवाला हो; तो उनको राजी करनेके लिये ठाकुरजीको खूब सजायेंगे और जब वे मन्दिरमें आयेंगे; तब उनका खूब आदरसत्कार करेंगे; उनको ठाकुरजीकी माला देंगे; प्रसाद (जो उनके लिये विशेषरूपसे तैयार रखा रहता है) देंगे; इसलिये कि वे राजी हो जायँगे; तो हमारे व्यापारमें; घरेलू कामोंमें हमारी सहायता करेंगे; मुकदमे आदिमें हमारा पक्ष लेंगे; आदि। इन भावोंसे वे ठाकुरजीका जो पूजन करते हैं; वह तो नाममात्रका पूजन है। वास्तवमें पूजन होता है -- अपने व्यापारका; घरेलू कामोंका; लड़ाईझगड़ोंका क्योंकि उनका उद्देश्य ही वही है। गौसेवीसंस्थासंचालक भी गोशालाओंमें प्रायः दूध देनेवाली स्वस्थ गायोंको ही रखेंगे और उनको अधिक चारा देंगे पर लूलीलँगड़ी; अपाहिज; अन्धी और दूध न देनेवाली गायोंको नहीं रखेंगे; तथा किसीको रखेंगे भी तो उसको दूध देनेवाली गायोंकी अपेक्षा बहुत कम चारा देंगे। परन्तु हमारी गोशालामें कितना गोपालन हो रहा है; इसकी असलियतकी तरफ खयाल न करके केवल लोगोंको दिखानेके लिये उसका झूठा प्रचार करेंगे। छापा; लेख; विज्ञापन; पुस्तिका आदि छपवाकर बाँटेंगे; जिससे पैसा तो अधिकसेअधिक आये; पर खर्चा कमसेकम हो। धार्मिक संस्थाओँमें भी जो संचालक कहलाते हैं; वे प्रायः उन धार्मिक संस्थाओंके पैसोंसे अपने घरका काम चलायेंगे। अपनेको नफा किस प्रकार हो; हमारी दूकान किस तरह चले; पैसे कैसे मिलें -- इस प्रकार अपने स्वार्थको लेकर केवल दिखावटीपनसे सारा काम करेंगे। प्रायः साधनभजन करनेवाले भी दूसरेको आता देखकर आसन लगाकर बैठ जायँगे; भजनध्यान करने लग जायँगे; माला घुमाने लग जायँगे। परन्तु कोई देखनेवाला न हो तो बातचीतमें लग जायँगे; ताशचौपड़ खेलेंगे अथवा सो जायँगे। ऐसा जो साधनभजन होता है; वह केवल इसलिये कि दूसरे मुझे अच्छा मानें; भक्त मानें और मेरी प्रशंसा करें; मेरा आदरसम्मान करें; मुझे पैसे मिलें; लोगोंमें मेरा नाम हो जाय; आदि। इस प्रकार यह साधनभजन भगवान्का तो नाममात्रके लिये होता है; पर वास्तवमें साधनभजन होता है अपने नामका; अपने शरीरका; पैसोंका। इस प्रकार आसुरी प्रकृतिवालोंके विषयमें कहाँतक कहा जाय  
   
-**अविधिपूर्वकम् --** वे आसुर मनुष्य शास्त्रविधिको तो मानते ही नहीं; सदा
-शास्त्रनिषिद्ध काम करते हैं। वे यज्ञ; दान आदि तो करेंगे; पर उनको
-विधिपूर्वक नहीं करेंगे। दान करेंगे तो सुपात्रको न देकर कुपात्रको देंगे।
-कुपात्रोंके साथ ही एकता रखेंगे। इस प्रकार उलटेउलटे काम करेंगे। बुद्धि
-सर्वथा विपरीत होनेके कारण उनको उलटी बात भी सुलटी ही दीखती है --
-**सर्वार्थान् विपरीतांश्च** (गीता 18। 32)।
+**अविधिपूर्वकम् --** वे आसुर मनुष्य शास्त्रविधिको तो मानते ही नहीं; सदा शास्त्रनिषिद्ध काम करते हैं। वे यज्ञ; दान आदि तो करेंगे; पर उनको विधिपूर्वक नहीं करेंगे। दान करेंगे तो सुपात्रको न देकर कुपात्रको देंगे। कुपात्रोंके साथ ही एकता रखेंगे। इस प्रकार उलटेउलटे काम करेंगे। बुद्धि सर्वथा विपरीत होनेके कारण उनको उलटी बात भी सुलटी ही दीखती है -- **सर्वार्थान् विपरीतांश्च** (गीता 18। 32)।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।16.17।। यज्ञ शब्द से वेदोक्त कर्मकाण्ड ही समझने की आवश्यकता नहीं है।
-परन्तु जैसा कि गीता के ही तीसरे अध्याय में कहा गया था निस्वार्थभाव से
-ईश्वर को अर्पण कर किये गये सभी सेवा कर्म यज्ञ ही कहलाते हैं। संक्षेप में
-कहा जा सकता है कि कर्म ही पूजा है। जब कभी कोई व्यक्ति समाज सेवा या
-राष्ट्र के कार्यक्षेत्र में प्रवेश करता है; तब यह आवश्यक नहीं कि वह सदैव
-शुद्ध यज्ञ भावना से ही कर्म करता हो। यद्यपि अनेक राजनीतिक नेता और समाज
-सेवक राष्ट्रोद्धार के लिए प्रयत्नशील दिखाई देते हैं; तथापि वस्तुस्थिति
-यह है कि राष्ट्र में शान्ति; समृद्धि और सम्पन्नता का अभाव ही है। इसका
-क्या कारण हो सकता है इसका कारण स्पष्ट है। जब आसुरी प्रकृति का व्यक्ति
-अपने कार्यक्षेत्र में प्रवेश करता है; तब वह अपने सेवाभाव की घोषणा और
-प्रदर्शन भी करता है। परन्तु; वास्तव में; निस्वार्थ सेवा कर पाना उसके मूल
-स्वभाव के सर्वथा विपरीत होता है। समाज के ऐसे मित्र या सेवक नाममात्र के
-लिए सेवादरूप यज्ञ करते हैं। अनजाने ही; उनके कर्म अभिमान से विषाक्त;
-कामुकता से रंजित; गर्व से विकृत और इनके मिथ्या दर्शनशास्त्र से प्राय
-दूषित होते हैं। इस प्रकार उनके सभी कर्मों का एकमात्र परिणाम दुख ही होता
-है। ऐसे नीच लोग प्रतिदिन निम्नतर स्तर को प्राप्त होते जाते हैं
+॥16.17॥ यज्ञ शब्द से वेदोक्त कर्मकाण्ड ही समझने की आवश्यकता नहीं है। परन्तु जैसा कि गीता के ही तीसरे अध्याय में कहा गया था निस्वार्थभाव से ईश्वर को अर्पण कर किये गये सभी सेवा कर्म यज्ञ ही कहलाते हैं। संक्षेप में कहा जा सकता है कि कर्म ही पूजा है। जब कभी कोई व्यक्ति समाज सेवा या राष्ट्र के कार्यक्षेत्र में प्रवेश करता है; तब यह आवश्यक नहीं कि वह सदैव शुद्ध यज्ञ भावना से ही कर्म करता हो। यद्यपि अनेक राजनीतिक नेता और समाज सेवक राष्ट्रोद्धार के लिए प्रयत्नशील दिखाई देते हैं; तथापि वस्तुस्थिति यह है कि राष्ट्र में शान्ति; समृद्धि और सम्पन्नता का अभाव ही है। इसका क्या कारण हो सकता है इसका कारण स्पष्ट है। जब आसुरी प्रकृति का व्यक्ति अपने कार्यक्षेत्र में प्रवेश करता है; तब वह अपने सेवाभाव की घोषणा और प्रदर्शन भी करता है। परन्तु; वास्तव में; निस्वार्थ सेवा कर पाना उसके मूल स्वभाव के सर्वथा विपरीत होता है। समाज के ऐसे मित्र या सेवक नाममात्र के लिए सेवादरूप यज्ञ करते हैं। अनजाने ही; उनके कर्म अभिमान से विषाक्त; कामुकता से रंजित; गर्व से विकृत और इनके मिथ्या दर्शनशास्त्र से प्राय दूषित होते हैं। इस प्रकार उनके सभी कर्मों का एकमात्र परिणाम दुख ही होता है। ऐसे नीच लोग प्रतिदिन निम्नतर स्तर को प्राप्त होते जाते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।16.17।। अपने आप को ही श्रेष्ठ मानने वाले, स्तब्ध (गर्वयुक्त), धन और
-मान के मद से युक्त लोग शास्त्रविधि से रहित केवल नाममात्र के यज्ञों
-द्वारा दम्भपूर्वक यजन करते हैं।।
+॥16.17॥ अपने आप को ही श्रेष्ठ मानने वाले, स्तब्ध (गर्वयुक्त), धन और मान के मद से युक्त लोग शास्त्रविधि से रहित केवल नाममात्र के यज्ञों द्वारा दम्भपूर्वक यजन करते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+वे अपने-आपको ही श्रेष्ठ माननेवाले घमण्डी पुरुष धन और मानके मदसे युक्त होकर केवल नाममात्रके यज्ञोंद्वारा पाखण्डसे शास्त्रविधिरहित यजन करते हैं॥१७॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥16.17॥ अपने ही घमन्ड में डूबे, सवयं से सुध बुध खोये, धन और मान से चिपके, वे केवन ऊपर ऊपर से ही (नाम के लिये ही) दम्भ और घमन्ड में डूबे अविधि पूर्ण ढंग से यज्ञ करते हैं ।
 </details>
 </details>
 

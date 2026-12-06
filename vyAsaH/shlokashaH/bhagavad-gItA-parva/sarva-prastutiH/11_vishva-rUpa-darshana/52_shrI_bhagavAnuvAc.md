@@ -18,7 +18,7 @@ title = "52 श्री भगवानुवाच"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/52_shrI_bhagavAnuvAc.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 श्री भगवानुवाच  
 सुदुर्दर्शमिदं रूपं दृष्टवानसि यन्मम।  
@@ -36,6 +36,7 @@ title = "52 श्री भगवानुवाच"
 ॥11.52॥ श्री-भगवान् उवाच -- **ममेदं** सर्वस्य प्रशासने ऽवस्थितं सर्वाश्रयं सर्व-कारण-भूतं **रूपं यद् दृष्टवान् असि,** तत् सु-दुर्दर्शं न केनापि द्रष्टुं शक्यम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Lord said This form of Mine which you have seen, and which has the whole universe under control, which is the foundation of all and which forms the origin of all - this cannot be beheld by any one.
@@ -50,6 +51,7 @@ The Lord said This form of Mine which you have seen, and which has the whole uni
 **अस्य रूपस्य देवा अपि नित्यं दर्शन-काङ्क्षिणः;** न तु दृष्टवन्तः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Even the gods ever long to see this form; but they have not seen it.
@@ -64,6 +66,7 @@ Even the gods ever long to see this form; but they have not seen it.
 कुत इत्य् अत्र आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Why; Sri Krsna says:
@@ -74,6 +77,12 @@ Why; Sri Krsna says:
 <details><summary>Govindacharya</summary>
 
 'That, My Form, that thou hast seen, is most hard to see. Even Devas do ever long to see this Form.'
+
+Śrī Kṛishṇa answered:
+
+That Form of Mine, displaying Me as the Universal Director, as the Universal Asylum, as the Cause of all etc.,—which thou hast seen,—is most inaccessible for any one to see. Even the Devas—gods—ever longing to see it, have not seen it.
+
+Why?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -223,6 +232,13 @@ nature is told as आदेश, शासन, प्रशासन, controllers
 नित्यम् – The desire is always there and so it is nitya while the absence of such vision is also  
 indicated. SO bhashya is न तु दृष्टवन्त:.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “It is very hard to see this form of Mine, which you have seen now. Even the gods are always craving to see this form of Mine (but have not seen yet, as no one can see this Cosmic form of Bhagavaan Sri-Krishna unless He Wills to show, and blesses them with Divine-Eyes, even if they are gods like Brahma).
+
+(This Cosmic form of Lord Sri-Krishna is the source of all the Millions of Universes, their creation, sustenance and dissolution. That is why no other god can ever be on par with Bhagavaan Sri-Krishna - Sriman-Narayana Himself, the Parama-Purusha).
+</details>
 </details>
 
 </div>
@@ -233,69 +249,75 @@ indicated. SO bhashya is न तु दृष्टवन्त:.
 <details><summary>शङ्करः</summary>
 
 ॥11.52॥ --,**सुदुर्दर्शं** सुष्ठु दुःखेन दर्शनम् अस्य  
-इति सुदुर्दर्शम्; **इदं रूपं दृष्टवान् असि यत् मम; देवाः अपि अस्य** मम **रूपस्य नित्यं** सर्वदा **दर्शन-काङ्क्षिणः** दर्शनेप्सवो ऽपि न त्वम् इव दृष्टवन्तः; न द्रक्ष्यन्ति च इति अभिप्रायः॥  
-कस्मात् --,
-</details>
+इति सुदुर्दर्शम्; **इदं रूपं दृष्टवान् असि यत् मम; देवाः अपि अस्य** मम **रूपस्य नित्यं** सर्वदा **दर्शन-काङ्क्षिणः** दर्शनेप्सवो ऽपि न त्वम् इव दृष्टवन्तः; न द्रक्ष्यन्ति च इति अभिप्रायः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.52॥ --,**सुदुर्दर्शं** सुष्ठु दुःखेन दर्शनम् अस्य इति सुदुर्दर्शम्; **इदं रूपं दृष्टवान् असि यत् मम; देवाः अपि अस्य** मम **रूपस्य नित्यं** सर्वदा **दर्शनकाङ्क्षिणः** दर्शनेप्सवोऽपि न त्वमिव दृष्टवन्तः; न द्रक्ष्यन्ति च इति अभिप्रायः॥ कस्मात् --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.52 Idam, this; rupam, form; mama, of Mine; yat, which; drstavan, asi,
-you have seen is; sudur-darsam, very difficult to see. Api, even; the
-devah, gods; are nityam, ever; darsana-kanksinah, desirous of a vision;
-asya, of this; rupasya, form of Mine. The idea is that though they want
-to see, they have not seen in the way you have, nor will they see! Why
-so;
+11.52 Idam, this; rupam, form; mama, of Mine; yat, which; drstavan, asi, you have seen is; sudur-darsam, very difficult to see. Api, even; the devah, gods; are nityam, ever; darsana-kanksinah, desirous of a vision; asya, of this; rupasya, form of Mine. The idea is that though they want to see, they have not seen in the way you have, nor will they see!
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.52॥ श्रीभगवान् बोले -- मेरे जिस रूपको तूने देखा है; वह बड़ा
-दुर्दर्श है अर्थात् जिसका दर्शन बड़ी कठिनतासे हो; ऐसा है। देवता लोग भी
-मेरे इस रूपका दर्शन करनेकी सदा इच्छा करते हैं। अभिप्राय यह है कि दर्शनकी
-इच्छा करते हुए भी उन्होंने तेरी भाँति ( मेरा रूप ) देखा नहीं है और
-देखेंगे भी नहीं।  
+॥11.52॥ श्रीभगवान् बोले -- मेरे जिस रूपको तूने देखा है; वह बड़ा दुर्दर्श है अर्थात् जिसका दर्शन बड़ी कठिनतासे हो; ऐसा है। देवता लोग भी मेरे इस रूपका दर्शन करनेकी सदा इच्छा करते हैं। अभिप्राय यह है कि दर्शनकी इच्छा करते हुए भी उन्होंने तेरी भाँति ( मेरा रूप ) देखा नहीं है और देखेंगे भी नहीं।   
   
 ,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.52॥ उपास्यत्वाय विश्वरूपं स्तोतुं भगवदुक्तिमुत्थापयति --
-**भगवानिति।** त्वद्व्यतिरिक्तानामिदं रूपं द्रष्टुमशक्यमित्येतद्विशदयति
--- **देवादय इति।**
+॥11.52॥ उपास्यत्वाय विश्वरूपं स्तोतुं भगवदुक्तिमुत्थापयति -- **भगवानिति।** त्वद्व्यतिरिक्तानामिदं रूपं द्रष्टुमशक्यमित्येतद्विशदयति -- **देवादय इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द ऎऩ् रूबत्तै पार्प्पदऱ्कु मिगक्कडिऩमो अदै नी पार्त् तिरुक्किऱाय्। तेवर्गळुम् कूड अदै ऎऩ्ऩुडैय इन्द रूबत्तै ऎप्पॊऴुदुम् पार्प्पदऱ्कु इच्चिक्किऱार्गळ्। अवर्गळ् पार्प्पदऱ्कु इच्चिप्पवर्गळाय् इरुन्दालुम् उऩ्ऩैप् पोल् अवर्गळ् पार्त्त तिल्लै। इऩि पार्क्कप् पोवदुम् इल्लै ऎऩ्बदु अबिप्पिरायम्।
+
+</details>
+
+</details>
+
+  
+कस्मात् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Why so;
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल्?
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.52॥ अस्य विश्वरूप-दर्शनस्य दौर्लभ्यं दर्शयन् श्रीभगवानुवाच
-**सुदुर्दर्शम् इति।** दर्शन-काङ्क्षिणः दर्शनं काङ्क्षन्ते एव न तु लभन्ते।
+॥11.52॥ अस्य विश्वरूप-दर्शनस्य दौर्लभ्यं दर्शयन् श्रीभगवानुवाच **सुदुर्दर्शम् इति।** दर्शन-काङ्क्षिणः दर्शनं काङ्क्षन्ते एव न तु लभन्ते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.52॥ एवं श्रुत्वा स्व-कृतस्यातिदर्लभस्यानुग्रहस्य वैयर्थ्य-परिहाराय
-श्री-भगवानुवाच।  
-यन् मम रुपं मद्-अनुग्रहेण त्वं दृष्टवानसि तद् इदम् अन्येषां सुष्ठु
-दुःखेनात्यन्तकष्टेन दर्शनम् अस्येति सुदुर्द्सं यतोत्युत्तमाः
-सात्विकास्तिद्-दर्शनार्थिनश् च देवा इन्द्रादयो ऽपि न तत्त्वम् इव दृष्टवन्तो न
-च द्रक्ष्यन्तीत्याशयेनाह -- देवा इति।
+॥11.52॥ एवं श्रुत्वा स्व-कृतस्यातिदर्लभस्यानुग्रहस्य वैयर्थ्य-परिहाराय श्री-भगवानुवाच।  
+यन् मम रुपं मद्-अनुग्रहेण त्वं दृष्टवानसि तद् इदम् अन्येषां सुष्ठु दुःखेनात्यन्तकष्टेन दर्शनम् अस्येति सुदुर्द्सं यतोत्युत्तमाः सात्विकास्तिद्-दर्शनार्थिनश् च देवा इन्द्रादयो ऽपि न तत्त्वम् इव दृष्टवन्तो न च द्रक्ष्यन्तीत्याशयेनाह -- देवा इति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.52॥ स्व-कृतस्यानुग्रहस्यातिर् दुल-भत्वं दर्शयन् चतुर्भिः श्री-भगवानुवाच
--- सुदुर्दर्शम् इति।  
-मम यद् रूपम् इदानीं त्वं दृष्टवानसि इदं विश्वरूपं
-सुदुर्दर्शं अत्यन्तं द्रष्टुम् अशक्यं।  
-यतो देवा अप्य् अस्य रूपस्य नित्यं
-सर्वदा दर्शन-काङ्क्षिणो न तु त्वम् इव पूर्वं दृष्टवन्तो न वाऽग्रे
-द्रक्ष्यन्तीत्यभिप्रायः।  
+॥11.52॥ स्व-कृतस्यानुग्रहस्यातिर् दुल-भत्वं दर्शयन् चतुर्भिः श्री-भगवानुवाच -- सुदुर्दर्शम् इति।  
+मम यद् रूपम् इदानीं त्वं दृष्टवानसि इदं विश्वरूपं सुदुर्दर्शं अत्यन्तं द्रष्टुम् अशक्यं।  
+यतो देवा अप्य् अस्य रूपस्य नित्यं सर्वदा दर्शन-काङ्क्षिणो न तु त्वम् इव पूर्वं दृष्टवन्तो न वाऽग्रे द्रक्ष्यन्तीत्यभिप्रायः।  
 दर्शनाकाङ्क्षया नित्यत्वोक्तिः।
 </details>
 
@@ -311,6 +333,10 @@ so;
 <details><summary>Mahadeva Sastri</summary>
 
 The Blessed Lord said: Very hard to see is this Form of Mine which thou hast seen; even the Devas ever long to behold this form.
+
+Long to behold: though they long to see the Form, yet they have not seen It as you have done, nor shall they ever see It.
+
+Why?
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -340,6 +366,29 @@ The Blessed Lord said: Very hard to see is this Form of Mine which thou hast see
 यथा येन प्रकारेणैवं-विधं विश्व-रूप-धरं मां दृष्टवानसि, तथा केवल-वेद-पारायणैः सर्वस्वदानेनेज्यया यज्ञेन वा ऽपि द्रष्टुं न शक्यः ।  
 तर्हि केनोपायेन द्रष्टुं शक्यो ऽसीति तत्राह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अदृष्टपूर्वं (भयानकं) विश्वरूपं दृष्ट्वा भयेन मे मम मनः प्रव्यथितं प्रकम्पितं च अस्ति । (अतो) हे देवेश ! हे जगन्निवास, प्रसीद मयि प्रसादं कुरु (यतश्च) मे मह्यं तदेव मत्प्रियं रूपं दर्शय स्वप्रसादफलम् आविष्कुरु । प्रार्थनायां लोट् ।  
+व्याख्या—हे सहस्रबाहो, ऽवार्तमानिकेन विश्वरूपेण इति भाष्यम् । सहस्रसंख्यकभुज, हे विश्वमूर्ते विश्वरूपधर, अहं त्वां तथैव पूर्ववदेव किरीटिनं किरीटवन्तं गदिनं गदावन्तं, (तथा) चक्रहस्तम् चक्रं हस्ते यस्य तम्, द्रष्टुम् इच्छामि (यतएवम् अतस्त्वम् इदं विश्वरूपम् उपसंहृत्य) तेनैव पूर्वेणैव चतुर्भुजेन चत्वारो भुजा यस्मिन् रूपे तेन, रूपेण वासुदेवरूपेण भव ऽइत्थं भूतलक्षणेऽ तृतीया । तद्रूपोपलक्षितो भवेति प्रार्थयेऽहम् । प्रार्थनायां लोट् । ऽएतेन सर्वदा चतुर्भुजादिरूपम् अर्जुनेन भगवतो दृश्यते इत्युक्तम्ऽ इति मधुसूदनसरस्वती ।  
+अवतरणम् —अर्जुनं भीतमुपलभ्य उपसंहृत्य विश्वरूपं प्रियवचनेन आश्वासयन् मयेति त्रिभिः श्लोकैः—श्रीभगवान् उवाच ।  
+व्याख्या—हे अर्जुन, प्रसन्नेन प्रसादो नाम त्वयि अनुग्रहबुद्धिस्तद्वता मया तेजोमयं तेजःप्रायं, विश्वं समस्तम्, आद्यम् आदौ जगदादौ भवम् अनन्तम् अन्तरहितम् इदं यदधुनैवोपसंहृतम् तत् परं प्रकृष्टं रूपं विश्वरूपम्
+
+व्याख्या—मम यद्रूपं त्वं दृष्टवान् असि, तदिदं विश्वरूपं सुदुर्दर्शम् सुष्ठु दुःखेन द्रष्टुं योग्यम् । अस्ति । सुशब्दो विश्वरूपदर्शनस्य अतीवदौर्लभ्यं द्योतयति । (यतश्च) देवा अपि ब्रह्मेन्द्रादयोऽस्य मम विश्वरूपस्य रूपस्यनित्यं सर्वदा दर्शनकाङ्क्षिणः सन्ति । न तु त्वमिव दृष्टवन्तस्ते दर्शनेप्सवोऽपि न च द्रक्ष्यन्ति इत्यभिप्रायः ।  
+अवतरणम्—कस्मात्कारणाद् देवा न द्रष्टुं शक्ताः ? इत्यत आह— नाहमिति ः व्याख्या—अहं वेदै ऋग्‌यजुःसामाथर्ववेदैश्चतुर्भिरपि न एवंविधो यथादर्शितप्रकारो द्रष्टुं साक्षात्कर्तुं शक्यः, न तपसा उग्रेण चान्द्रायणादिना, न दानेन गोभूहिरण्यादिना दत्तेन, न च इज्यया यज्ञेन पूजया वा एवंविधो द्रष्टुं शक्यः । यथा यद्वत् त्वं मां दृष्टवानसि साक्षात्कृतवानसि ।  
+अवतरणम्—तर्हि केन उपायेन भवान् द्रष्टुं शक्यः ? इत्यत आह – भक्त्येति ।  
+व्याख्या—हे परन्तप, भक्त्या प्रीत्या तु "अनन्यया अपृथग्भूतया, भगवतोऽन्यत्र पृथङ् न कदाचिदपि या भवति सात्वनन्या भक्तिः, सर्वैरपि करणैर्वासुदेवादन्यन्नोपलभ्यते यया साऽनन्या भक्तिस्तया भक्त्या" इति भाष्यम् । अहं वासुदेवः परमात्मा एवंविधो विश्वरूपप्रकारकः सोपाधिकः तत्त्वेन च याथात्म्येन परमार्थप्रकारेण निरुपाधिकश्च यथाभक्ति ज्ञातुं शास्त्रतो ज्ञातुं शास्त्रजन्यशाब्दवोधविषयीकर्तुं प्राक् ततो द्रष्टुं शास्त्रजन्यापरोक्षज्ञानविषयीकर्तुम् ततस्तत्त्वसाक्षात्कारेण प्रारब्धावसाने प्रवेष्टुं च विदेहकैवल्यमोक्षलाभेन ऐक्यं गतुं च शक्योऽस्मि शक्य अह्मिति पूर्ववद् आर्षम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सुदुर्दर्शमत्यन्तं द्रष्टुमशक्यं ममेदं विश्वरूपं दृष्टवानसि । कुतो दुर्दर्शम्? यस्मात्कारणादेवा अपि ऽन ह वै देवान्पापं गच्छति पुण्यमेव गच्छतिऽ इत्यादिश्रुतिप्रसिद्धनित्यपुण्यमूर्तय इत्यपिशब्दार्थः । तेऽप्यस्य रूपस्य नित्यं दर्शनकाङ्क्षिणः, न तु त्वमिव दृष्टवन्तो न वाग्रे द्रक्ष्यन्तीत्यभिप्रायः, दर्शनकाङ्क्षाया नित्यत्वोक्तेः । यदा देवानामपीयं गतिस्तदा मनुष्यवराकाणां का कथेति भावः ॥  
+कस्मात्पुनर्देवा अपि न दृष्टवन्त इत्याशङ्क्य भक्त्यभावादिति वक्तुं भक्तिव्यतिरिक्तं साधनान्तरं निषेधति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+भीतं अर्जुनं आश्वासनेन स्वस्थं कृत्वा पुनरपि विश्वरूपदर्शनं अतिदुर्लभमित्यनुवदति । सुदुर्दर्शमिति । हे अर्जुन ! त्वं मम यत् प्रसिद्धं इदं रूपं इदं विश्वरूपं दृष्टवानसि अवलोकितवानसि । अहो ते महद्भाग्यमित्यर्थः । कथंभूतं रूपम् । सुदुर्दर्श सुतरां दुःखेन कष्टेन दर्शितुमशक्यं सुदुर्दर्शं ब्रह्मादिभिरपि दर्शनायोग्यं देवा अपि अस्य प्रसिद्धस्य रूपस्य विश्वरूपस्य नित्यं दर्शनकांक्षिणः दर्शनं कांक्षंति इच्छंति ते दर्शनकांक्षिणः संति । अद्यापि दर्शनेच्छावंतः न तु दृष्टवंतः ।
 </details>
 </details>
 
@@ -358,9 +407,33 @@ The Blessed Lord said: Very hard to see is this Form of Mine which thou hast see
 ॥11.52॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+ननु "सुदुर्दर्शमिदं रूपं "इत्यत्र अप्यस्य रूपस्य नित्यं दर्शनकाङ्क्षिण एव वर्तन्ते, न तु पश्यन्तीत्युक्तत्वात् कथमर्जुनादुत्तमैरधमैश्च विश्वरूपस्य दृष्टत्वमुच्यत इत्यतस्तद्वाक्यं यथावद्योजयति ॥ य इति ॥ अनेन यन्मम रूपं दृष्टवानसि, अस्य रूपस्य नित्यं दर्शनकाङ्क्षिणो ये देवास्तेऽपि यद्दृष्टन्तस्तदिदं सुदुर्दर्शमिति योजनासूचिता भवति । अन्यथोक्तविरोध इति भावः ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 The blessed Lord said: This form which thou hast beheld, which even the gods are always eager to see (and have also seen), is very hard to see.
+
+V. Sudurdarsa: should be really taken as two words, viz., Sudarsa and Durdarsa meaning delightful to see and fearful and difficult to see. The idea is that for the devotees the sight is not only easily obtained, but also a delightful one. To others it is not only inaccessible, but the source of terror.
+
+Since the sight of this form is sought after even by the gods and it has been necessary to make thee understand that thou art a nominal cause of the coming destruction, I conferred on thee such a vision. (52.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु भयङ्कररूपं किमिति भवता प्रदर्शितम् इत्यतो विश्वरूपदृष्टेर्महिमोच्यते– भगवानुवाच– सुदुर्दर्शमिति ॥ यन् मम रूपं त्वं दृष्टवानसि अस्य रूपस्य नित्यं दर्शनकाङ्क्षिणो ये देवास्तेऽपि यद् अदृष्टवन्तस्तद् इदं सुदुर्दशम् ‘ईषद्दुस्सुषु कृच्छ्राकृच्छ्रार्थेषु खल्’ इति दृशेः खल्प्रत्यये सुष्ठु दुःखेन दर्शनमस्येति सुदुर्दर्शम् । केषाञ्चित्सुखेन केषाञ्चिद्दुखेन दर्शनीयमित्यर्थः । देवैरपि यद्दर्शनं चिराभिलषितं तदिदं विश्वरूपं तव शत्रुवधे निमित्तत्वज्ञापनाय त्वां प्रति दर्शितमिति भावः । एवं योजने च ‘देवा अप्यस्य रूपस्य नित्यं दर्शनकाङ्क्षिण एव वर्तन्ते, न तु पश्यन्ति, इत्युक्तत्वात् कथमर्जुनादुत्तमैरधमैश्च विश्वरूपस्य दृष्टत्वमुच्यते’ इति शङ्का निरस्ता भवति ॥ ५२ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+ये दर्शनकाङ्क्षिणस्तैरपीदानीं १दृष्टप्रायः ॥ ५२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+मम यद्रूपम् इदानीं दृष्टवानसि, इदं विश्वरूपं सुदुर्दर्शम् अत्यन्तं द्रष्टुमशक्यम्। यतः देवा अप्यस्य रूपस्य नित्यं सर्वदा दर्शनकाङ्क्षिणः नतु त्वमिव पूर्वं दृष्टवन्तः। न वाऽग्रे द्रक्ष्यन्तीत्यभिप्रायः। दर्शनकाङ्क्षाया सत्वोक्तेः। कस्माद्देवा एतद्रूपं न दृष्टवन्तः? न वा द्रक्ष्यन्ति? मदीयतादृशानुग्रहशून्यत्वादित्याह -
 </details>
 </details>
 
@@ -395,26 +468,12 @@ The blessed Lord said: This form which thou hast beheld, which even the gods are
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.52॥ ततः एवं स्थितौ स्वरूपस्य सुदुर्दर्शत्वं
-निरूपयन्प्रसङ्गादनुग्रहभक्त्यैकगम्यत्वं स्वस्य निगमयति त्रिभिः --
-सुदुर्दर्शमिति। इदं मत्सम्बन्धि रूपमक्षरं विश्वरूपं यत्त्वं दृष्टवानसि;
-यतोऽहं सुदुर्दर्शस्तदा किं वाच्यं मत्सम्बन्धिरूपमिदमिति तदेवाह -- देवा
-अपीति। सात्विका अपि ते नित्यं दर्शनकाङ्क्षिणः; न तु दृष्टवन्तोऽपि
-अनुग्रहबीजभावाभावात्।
+॥11.52॥ ततः एवं स्थितौ स्वरूपस्य सुदुर्दर्शत्वं निरूपयन्प्रसङ्गादनुग्रहभक्त्यैकगम्यत्वं स्वस्य निगमयति त्रिभिः -- सुदुर्दर्शमिति। इदं मत्सम्बन्धि रूपमक्षरं विश्वरूपं यत्त्वं दृष्टवानसि; यतोऽहं सुदुर्दर्शस्तदा किं वाच्यं मत्सम्बन्धिरूपमिदमिति तदेवाह -- देवा अपीति। सात्विका अपि ते नित्यं दर्शनकाङ्क्षिणः; न तु दृष्टवन्तोऽपि अनुग्रहबीजभावाभावात्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.52॥ स्वस्य रूपस्य स्वानुग्रहैकसाध्यत्वेन परमदुर्लभत्वमाह --
-श्रीभगवानुवाच सुदुर्दर्शमिति। इदं परिदृश्यमानं मम रूपं सुदुर्दर्शं
-सुष्ठु दुःखेनाऽपि द्रष्टुमशक्यं यत् त्वं दृष्टवानसि। देवा अपि
-मत्क्रीडायोग्या मदंशा अपि अस्य नित्यं प्रत्यहं दर्शनकाङ्क्षिणः
-दर्शनेच्छवस्तिष्ठन्तीत्यर्थः। अत्रायं भावः -- ब्रह्मादयो देवाः
-श्रीदेवकीगृहे स्तुत्वा गतास्तदा गर्भ एव प्राकट्यं; न बहिः बहिः
-प्राकट्यानन्तरं तु मातृप्रार्थनया तिरोहितं कृत्वा ध्यानास्पदत्वेन
-स्थापितं देवादीनां तु तद्वृत्तान्ताज्ञानाद्वेदोक्तरीत्या
-भजनात्तादृक्स्वरूपदर्शनमेव भवति इदं च स्वरूपं भावात्मकं वेदाद्यगम्यं
-भक्तमुखात् श्रुतत्वाच्चाकाङ्क्षिणस्तिष्ठन्तीति तथा।
+॥11.52॥ स्वस्य रूपस्य स्वानुग्रहैकसाध्यत्वेन परमदुर्लभत्वमाह -- श्रीभगवानुवाच सुदुर्दर्शमिति। इदं परिदृश्यमानं मम रूपं सुदुर्दर्शं सुष्ठु दुःखेनाऽपि द्रष्टुमशक्यं यत् त्वं दृष्टवानसि। देवा अपि मत्क्रीडायोग्या मदंशा अपि अस्य नित्यं प्रत्यहं दर्शनकाङ्क्षिणः दर्शनेच्छवस्तिष्ठन्तीत्यर्थः। अत्रायं भावः -- ब्रह्मादयो देवाः श्रीदेवकीगृहे स्तुत्वा गतास्तदा गर्भ एव प्राकट्यं; न बहिः बहिः प्राकट्यानन्तरं तु मातृप्रार्थनया तिरोहितं कृत्वा ध्यानास्पदत्वेन स्थापितं देवादीनां तु तद्वृत्तान्ताज्ञानाद्वेदोक्तरीत्या भजनात्तादृक्स्वरूपदर्शनमेव भवति इदं च स्वरूपं भावात्मकं वेदाद्यगम्यं भक्तमुखात् श्रुतत्वाच्चाकाङ्क्षिणस्तिष्ठन्तीति तथा।
 </details>
 </details>
 
@@ -424,10 +483,43 @@ The blessed Lord said: This form which thou hast beheld, which even the gods are
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.52॥ स्वकृतस्यानुग्रहस्यातिदुर्लभत्वं दर्शयन् श्रीभगवानुवाच **--
-सुदुर्दर्शमिति।** यन्मम विश्वरूपं त्वं दृष्टवानसि इदं सुदुर्दर्शमत्यन्तं
-द्रष्टुमशक्यम्। अतो देवा अप्यस्य रूपस्य सर्वदा दर्शनमिच्छन्ति न केवलं
-पुनरिदं पश्यन्ति।
+॥11.52॥ स्वकृतस्यानुग्रहस्यातिदुर्लभत्वं दर्शयन् श्रीभगवानुवाच **-- सुदुर्दर्शमिति।** यन्मम विश्वरूपं त्वं दृष्टवानसि इदं सुदुर्दर्शमत्यन्तं द्रष्टुमशक्यम्। अतो देवा अप्यस्य रूपस्य सर्वदा दर्शनमिच्छन्ति न केवलं पुनरिदं पश्यन्ति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/52_shrI_bhagavAnuvAc.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+दर्शितस्य स्वरूपस्य माहात्म्यम् आह सुदुर्दर्शम् इति त्रिभिः । देवता अपि अस्य दर्शनाकाङ्क्षिण एव न तु दर्शनं लभन्ते । त्वं तु नैवेदम् अपि स्पृहयसि । मन्-मूल-स्वरूप-नराकार-महा-माधुर्य-नित्यास्वादिने त्वच्-चक्षुसे कथम् एतद् चोरताम् ? अतएव मया दिव्यं ददामि ते चक्षुः इति दिव्यं चक्षुर् दत्तम् । किन्तु दिव्य-चक्षुर् इव दिव्यं मनो न दत्तम् अतएव दिव्य-चक्षुषापि त्वया न सम्यक्तया रोचितं मन्-मानुष-रूप-महा-माधुर्यैक-ग्राहि-मनस्कत्वात् । यदि दिव्यं मनो ऽपि तुभ्यम् अदास्यं तदा देव-लोक इव भवान् अप्य् एतद् विश्वरूप पूरुष-स्वरूपम् अरोचयिष्यद् एवेति भावः ॥५२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+मया प्रदर्शितं न वेद-यज्ञाध्ययनिः इत्य् आदिना श्लाघितं च सहस्र-शिरस्कं मद्-रूपं श्रद्दधानो मत्-प्रिय-सखो ऽर्जुनो मनुष्य-भाव-भाविते श्री-कृष्णे मयि कदाचिद् विश्लथ-भावो माभूद् इति भावेन स्वक-रूपस्य परम-पुरुषार्थताम् उपदिशति सुदुर्दर्शम् इति । सहस्र-शिरस्कं मद्-रूपं दुर्दर्शम् एव । इदं च मम कृष्ण-रूपं सुदुर्दर्शम् । नाहं प्रकाशः सर्वस्य इत्य् उक्तेः । यत् त्वं सुचिराद् दृष्टवान् असि कथम् एवं प्रत्य् एमीति चेत् तत्राह देवा अप्य् अस्येति । एतच् च दशमादौ गर्भ-स्तुत्य्-आदिना प्रसिद्धम् एव ॥५२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/52_shrI_bhagavAnuvAc.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+दर्शितस्य विश्वरूपस्य स्वानुग्रहं विना दुर्दर्शत्वं श्रीभगवानुवाच-सुदुर्दर्शमिति । सर्वाश्रयं सर्वकारणभूतं मम विश्वरूपं यत्त्वं दृष्टवानसि, तदिदं सुदुर्दर्श सुतरां द्रष्टुमशक्यं, यतो देवा अपि अस्य रूपस्य नित्यं दर्शनकाङ्क्षिणः नतु दृष्टवन्तो न वा द्रक्ष्यन्ति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+मानवभावमापन्नः पुनः श्रीभगवानुवाच । यत् सुदुर्दर्शं सुतरां द्रष्टुमशक्यं इदं मम रूपं दृष्टवानसि । तदस्य रूपस्य देवा इन्द्रादयोऽपि नित्यं दर्शनकांक्षिणो दर्शनं कांक्षन्त एव सन्ति । त्वया एतावत्पर्यन्तं दृष्टं विश्वरूपं देवा अपि न दृष्टवन्तः न पुनर्द्गक्ष्यन्ति वा ॥ ५२ ॥
+</details>
 
 </details>
 
@@ -463,20 +555,42 @@ The blessed Lord said: This form which thou hast beheld, which even the gods are
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.52 सुदुर्दर्शम् very hard to see; इदम् this; रूपम् form; दृष्टवानसि
-thou hast seen; यत् which; मम My; देवाः gods; अपि also; अस्य (of) this;
-रूपस्य of form; नित्यम् ever; दर्शनकाङ्क्षिणः (are) desrious to behold.Commentary Lord Krishna says to Arjuna Though the gods long to behold the Cosmic Form yet they have not seen it as you have done. THey can never behold it.Just as the Chataka (a bird) longs for a drop of rain; eagerly turning its eyes towards the clouds; so also do gods yearn to behold the Cosmic Form but their wishes have not been gratified even in their dreams. Such is that marvellous vision which thou hast easily seen.
+11.52 सुदुर्दर्शम् very hard to see; इदम् this; रूपम् form; दृष्टवानसि thou hast seen; यत् which; मम My; देवाः gods; अपि also; अस्य (of) this; रूपस्य of form; नित्यम् ever; दर्शनकाङ्क्षिणः (are) desrious to behold.Commentary Lord Krishna says to Arjuna Though the gods long to behold the Cosmic Form yet they have not seen it as you have done. THey can never behold it.Just as the Chataka (a bird) longs for a drop of rain; eagerly turning its eyes towards the clouds; so also do gods yearn to behold the Cosmic Form but their wishes have not been gratified even in their dreams. Such is that marvellous vision which thou hast easily seen.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Exceedingly difficult is it to see this form of Mine that you have seen; even the gods are ever eager to see this form.
+
+The Blessed Lord said :
+
+Showing the rarity of the grace that He had bestowed on Arjuna, the Blessed Lord said : Exceedingly etc. This universal form of Mine that you have seen is exceedingly difficult, impossible, to see; for even the gods are only ever eager to see this form, but they do not see it.
 </details>
 
 <details><summary>Telang</summary>
 
-The Deity said:
-Even the gods are always desiring to see this form of mine, which it is difficult to get a sight of, and which you have seen.
+The Deity said: Even the gods are always desiring to see this form of mine, which it is difficult to get a sight of, and which you have seen.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Very hard indeed it is to see this Form of Mine which thou hast seen. Even the Devas ever long to behold this Form.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+This Form of Mine beholden by thee is very hard to see. Verily the Shining Ones ever long to behold this form.(52)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+This Form of Mine beholden by thee is very hard to see. Verily the Gods ever long to behold this Form. (52)
+
+**सुदुर्दर्शम्** very hard to see; **इदं** this; **रूपं** form; **दृष्टवान्** (one who) has seen; **असि** (thon ) art; **यत्** which; **मम** my; **देवाः** Gods; **अपि** also; **अस्य** (of) this; **रूपस्य** of form; **नित्यं** always; **दर्शनकांक्षिणः= दर्शन कांक्षंते इति**, vision, (they) desire, thus.
 </details>
 </details>
 
@@ -487,32 +601,32 @@ Even the gods are always desiring to see this form of mine, which it is difficul
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.52।। श्रीभगवान् बोले -- मेरा यह जो रूप तुमने देखा है, इसके दर्शन
-अत्यन्त ही दुर्लभ हैं। इस रूपको देखनेके लिये देवता भी नित्य लालायित रहते
-हैं।
+॥11.52॥ श्रीभगवान् बोले -- मेरा यह जो रूप तुमने देखा है, इसके दर्शन अत्यन्त ही दुर्लभ हैं। इस रूपको देखनेके लिये देवता भी नित्य लालायित रहते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.52।।***व्याख्या--*'सुदुर्दर्शमिदं रूपं दृष्टवानसि यन्मम'--**यहाँ
-**'सुदुर्दर्शम्'** पद चतुर्भुजरूपके लिये ही आया है, विराट्रूप या
-द्विभुजरूपके लिये नहीं। कारण कि विराट्रूपकी तो देवता भी कल्पना क्यों
-करने लगे ! और मनुष्यरूप जब मनुष्योंके लिये सुलभ था, तब देवताओंके ल,ये वह
-दुर्लभ कैसे होता ! इसलिये **'सुदुर्दर्शम्'** पदसे भगवान् विष्णुका
-चतुर्भुजरूप ही लेना चाहिये, जिसके लिये **'देवरूपम्'** (11। 45) और
-**स्वकं रूपम्** (11। 50) पद आये हैं।
+॥11.52॥***व्याख्या--*'सुदुर्दर्शमिदं रूपं दृष्टवानसि यन्मम'--**यहाँ **'सुदुर्दर्शम्'** पद चतुर्भुजरूपके लिये ही आया है, विराट्रूप या द्विभुजरूपके लिये नहीं। कारण कि विराट्रूपकी तो देवता भी कल्पना क्यों करने लगे ! और मनुष्यरूप जब मनुष्योंके लिये सुलभ था, तब देवताओंके ल,ये वह दुर्लभ कैसे होता ! इसलिये **'सुदुर्दर्शम्'** पदसे भगवान् विष्णुका चतुर्भुजरूप ही लेना चाहिये, जिसके लिये **'देवरूपम्'** (11। 45) और **स्वकं रूपम्** (11। 50) पद आये हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.52।। See Commentary under 11.53.
+॥11.52॥ See Commentary under 11.53.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.52।। श्रीभगवान् ने कहा -- मेरा यह रूप देखने को मिलना अति दुर्लभ है,
-जिसको कि तुमने देखा है। देवतागण भी सदा इस रूप के दर्शन के इच्छुक रहते
-हैं।।
+॥11.52॥ श्रीभगवान् ने कहा -- मेरा यह रूप देखने को मिलना अति दुर्लभ है, जिसको कि तुमने देखा है। देवतागण भी सदा इस रूप के दर्शन के इच्छुक रहते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+_श्रीभगवान् बोले—_ मेरा जो चतुर्भुजरूप तुमने देखा है, वह सुदुर्दर्श है अर्थात् इसके दर्शन बड़े ही दुर्लभ हैं। देवता भी सदा इस रूपके दर्शनकी आकांक्षा करते रहते हैं॥५२॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.52॥ मेरा यह रूप जो तुमने देखा है, इसे देख पाना अत्यन्त कठिन (अति दुर्लभ) है । इसे देखने की देवता भी सदा कामना करते हैं ।
 </details>
 </details>
 

@@ -16,7 +16,7 @@ title = "31 यदा"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/31_yadA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यदा भूतपृथग्भावमेकस्थमनुपश्यति।  
 तत एव च विस्तारं ब्रह्म सम्पद्यते तदा॥13.31॥
@@ -33,6 +33,7 @@ title = "31 यदा"
 ॥13.30॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.31॥ अथ परिणामित्वापरिणामित्व-लक्षणं वैषम्यम् उच्यते -- **यदेति** श्लोकेन।
@@ -43,6 +44,7 @@ title = "31 यदा"
 तेषां देवत्व-मनुष्यत्व-ह्रस्वत्व-दीर्घत्वादि-**पृथग्भावम् एकस्थम्** एक-तत्त्वस्थं प्रकृतिस्थं **यदा पश्यति,** नात्मस्थम्;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 When he perceives that the diversified 'modes of existence' of all beings as men, divinities etc., are founded on the two principles of Prakrti and Purusa; when he perceives that their existence as divine, human, short, tall etc., is rooted in 'one' common foundation, namely, in the Prakrti, and not in the self;
@@ -66,6 +68,7 @@ When he perceives that the diversified 'modes of existence' of all beings as men
 **तत एव** प्रकृतित एवोत्तरोत्तर-पुत्र-पौत्रादि-भेद-**विस्तारं च** यदा पश्यति;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 when he sees that 'their expansion', i.e., the successive proliferaton into sons, grandsons and such varieties of beings, is from Prakrti alone -
@@ -86,6 +89,7 @@ when he sees that 'their expansion', i.e., the successive proliferaton into sons
 **तदा** एव ब्रह्म **सम्पद्यते**; अनवच्छिन्न-ज्ञानैकाकारम् आत्मानं प्राप्नोतीत्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 then he reaches the brahman. The meaning is that he attains the self devoid of limitations, in Its pure form of knowledge.
@@ -106,7 +110,26 @@ then he reaches the brahman. The meaning is that he attains the self devoid of l
 
 <details><summary>Govindacharya</summary>
 
-'Beginningless and quality-less, this exhaustless exalted ātma, Kaunteya! acts not; is tainted not, though seated in the body.'
+'He seeth, who so seeth that by matter alone are all acts enacted[^gov_v_13_30_1]; seeth that likewise ātma is not actor.'
+
+[^gov_v_13_30_1]: Cp. Bh: Gī. III-27-28; Cp: with Tyndall's Fragments of Science, p: 495 (Longmans, 1896). "The principle of every change resides in matter........, in nature the agent works within, being the most active and mobile part of the material itself."
+
+Whoso sees—that all actions proceed from the agency of matter in the manner previously averred in:
+
+‘For creating effect and instruments, matter is said to be the cause’ (Gī: XIII-20); and sees that the soul being one of intelligence is not the actor; and therefore sees, that it is ignorance in the shape of karma, that brings about (1) the associating with matter, (2) the condition of informing it, and (3) the experiencing of joys and griefs occasioned thereby,—such a man—sees ātma in its true light.
+
+Diversity (pṛithag-bhāva) is the diversity such as being deva, being man, being short, being tall etc., seen in the variety of existences such as deva and the rest,—existences constituted of the dual principles of prakṛiti (matter-stuff) and purusha (spirit-stuff)
+
+Eka-stham = centred in the unity = the unic principle (=eka-tatva) = the matter-stuff not the soul-stuff.
+
+Expansion (vistāra) is the multiplication of differentiated existences to run on in successive form-manifestations such as children, grand-children etc., all emanating from that unic matter-principle. Whoso thus perceives that all differences have their origin in matter, (not ātma), attains to brahma, i. e., realizes ātma in its state of infinitely expanded consciousness.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“When a person is able to realize the changes in the bodily way of living of all beings, (like childhood, youth, old-age etc…, ) are applicable only to PrakRuthi - body, and also their expansions coming from that one (PrakRuthi, body) alone, that person attains that Brahman (the Self attains its original state, of being an eternal Servant – Sesha, of the Supreme Lord Sriman-Narayana – Seshi, in Parama-padham - Sri-VaikunTam).
+
+(of all beings means, among the gods, humans, animals, trees etc…, based on the two basic principles as PrakRuthi and Self - Purusha, and the expansions like the children and the grand-children etc…, are also from PrakRuthi alone. That person only attains Brahman - realizes the Brahman – realizes that the Self is Pure Knowledge only).
 </details>
 </details>
 
@@ -118,123 +141,93 @@ then he reaches the brahman. The meaning is that he attains the self devoid of l
 <details><summary>शङ्करः</summary>
 
 ॥13.31॥ -- **यदा** यस्मिन् काले **भूत-पृथग्-भावं** भूतानां पृथग्-भावं पृथक्त्वम् एकस्मिन् आत्मनि स्थितं **एकस्थम् अनुपश्यति**  
-शास्त्राचार्योपदेशम्; अनु आत्मानं प्रत्यक्षत्वेन पश्यति आत्मैव इदं सर्वम् (छा0 उ₀ 7।25।2) इति; **तत एव च** तस्माद् एव च **विस्तारं** उत्पत्तिं विकासम् आत्मतः प्राण आत्मत आशा आत्मतः स्मर आत्मत आकाश आत्मतस् तेज आत्मत आप आत्मत आविर्भावतिरो भावावात् मतो ऽन्नम् (छा0 उ₀ 7।26।1) इत्य्-एवमादि-प्रकारैः विस्तारं यदा पश्यति; **ब्रह्म संपद्यते** भवति तदा तस्मिन् काले इत्य् अर्थः॥  
-एकस्य आत्मानः सर्वदेहात्मत्वे तद् दोष-संबन्धे प्राप्ते; इदम् उच्यते --,
-</details>
+शास्त्राचार्योपदेशम्; अनु आत्मानं प्रत्यक्षत्वेन पश्यति आत्मैव इदं सर्वम् (छा॰ उ॰ 7।25।2) इति; **तत एव च** तस्माद् एव च **विस्तारं** उत्पत्तिं विकासम् आत्मतः प्राण आत्मत आशा आत्मतः स्मर आत्मत आकाश आत्मतस् तेज आत्मत आप आत्मत आविर्भावतिरो भावावात् मतो ऽन्नम् (छा॰ उ॰ 7।26।1) इत्य्-एवमादि-प्रकारैः विस्तारं यदा पश्यति; **ब्रह्म संपद्यते** भवति तदा तस्मिन् काले इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.31॥ -- **यदा** यस्मिन् काले **भूतपृथग्भावं** भूतानां पृथग्भावं पृथक्त्वम् एकस्मिन् आत्मनि स्थितं **एकस्थम् अनुपश्यति** शास्त्राचार्योपदेशम्; अनु आत्मानं प्रत्यक्षत्वेन पश्यति आत्मैव इदं सर्वम् (छा0 उ₀ 7।25।2) इति; **तत एव च** तस्मादेव च **विस्तारं** उत्पत्तिं विकासम् आत्मतः प्राण आत्मत आशा आत्मतः स्मर आत्मत आकाश आत्मतस्तेज आत्मत आप आत्मत आविर्भावतिरोभावावात्मतोऽन्नम् (छा0 उ₀ 7।26।1) इत्येवमादिप्रकारैः विस्तारं यदा पश्यति; **ब्रह्म संपद्यते** भवति तदा तस्मिन् काले इत्यर्थः॥ एकस्य आत्मानः सर्वदेहात्मत्वे तद्दोषसंबन्धे प्राप्ते; इदम् उच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.31 Yada, when, at the time when; anupasyati, one realizes-having
-reflected in accordance with the instructions of the scriptures and the
-teachers, one realizes as a matter of one's own direct experience that
-'All this is but the Self' (Ch. 7.25.2); that bhuta-prthak-bhavam, the
-state of diversity of living things; is ekastham, rooted in the One,
-existing in the one Self; and their vistaram, manifestation,
-origination; tatah, eva, is also from That-when he realizes that
-origination in such diverse ways as, 'the vital force is from the Self,
-hope is from the Self, memory \[Smara, memory; see Sankaracarya's Comm.
-on Ch. 7.13.1.-Tr.\] is from the Self, space is from the Self, fire is
-from the Self, water is from the Self, coming into being and withdrawal
-are owing to the Self, food is from the Self' (op. cit. 7.26.1); tada,
-then, at that time; brahma sampadyate, one becomes identified with
-Brahman Itself. This is the import. If the same Self be the Self in all
-the bodies, then there arises the possiblity of Its association with
-their defects. Hence this is said:
+13.31 Yada, when, at the time when; anupasyati, one realizes-having reflected in accordance with the instructions of the scriptures and the teachers, one realizes as a matter of one's own direct experience that 'All this is but the Self' (Ch. 7.25.2); that bhuta-prthak-bhavam, the state of diversity of living things; is ekastham, rooted in the One, existing in the one Self; and their vistaram, manifestation, origination; tatah, eva, is also from That-when he realizes that origination in such diverse ways as, 'the vital force is from the Self, hope is from the Self, memory \[Smara, memory; see Sankaracarya's Comm. on Ch. 7.13.1.-Tr.\] is from the Self, space is from the Self, fire is from the Self, water is from the Self, coming into being and withdrawal are owing to the Self, food is from the Self' (op. cit. 7.26.1); tada, then, at that time; brahma sampadyate, one becomes identified with Brahman Itself. This is the import.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.31॥ फिर भी; उसी यथार्थ ज्ञानकी दूसरे शब्दोंसे व्याख्या करते हैं --,
-जिस समय ( यह विद्वान् ) भूतोंके अलगअलग भावोंको -- भूतोंकी पृथक्ताको; एक
-आत्मामें ही स्थित देखता है अर्थात् शास्त्र और आचार्यके उपदेशसे मनन करके
-आत्माको इस प्रकार प्रत्यक्षभावसे देखता है कि यह सब कुछ आत्मा ही है। तथा
-उस आत्मासे ही सारा विस्तार -- सबकी उत्पत्ति -- विकास देखता है अर्थात्
-जिस समय आत्मासे ही प्राण; आत्मासे ही आशा; आत्मासे ही संकल्प; आत्मासे ही
-आकाश; आत्मासे ही तेज; आत्मासे ही जल; आत्मासे ही अन्न; आत्मासे ही सबका
-प्रकट और लीन होना इत्यादि प्रकारसे सारा विस्तार आत्मासे ही हुआ देखने
-लगता है उस समय वह ब्रह्मको प्राप्त हो जाता है -- ब्रह्मरूप ही हो जाता
-है।
+॥13.31॥ फिर भी; उसी यथार्थ ज्ञानकी दूसरे शब्दोंसे व्याख्या करते हैं --, जिस समय ( यह विद्वान् ) भूतोंके अलगअलग भावोंको -- भूतोंकी पृथक्ताको; एक आत्मामें ही स्थित देखता है अर्थात् शास्त्र और आचार्यके उपदेशसे मनन करके आत्माको इस प्रकार प्रत्यक्षभावसे देखता है कि यह सब कुछ आत्मा ही है। तथा उस आत्मासे ही सारा विस्तार -- सबकी उत्पत्ति -- विकास देखता है अर्थात् जिस समय आत्मासे ही प्राण; आत्मासे ही आशा; आत्मासे ही संकल्प; आत्मासे ही आकाश; आत्मासे ही तेज; आत्मासे ही जल; आत्मासे ही अन्न; आत्मासे ही सबका प्रकट और लीन होना इत्यादि प्रकारसे सारा विस्तार आत्मासे ही हुआ देखने लगता है उस समय वह ब्रह्मको प्राप्त हो जाता है -- ब्रह्मरूप ही हो जाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.30॥ प्रकृतेर् विकाराणां च साङ्ख्यवत् पुरुषाद् अन्यत्व-प्रसक्तौ प्रत्याह --
-**पुनर् अपीति।** उपदेश-जनितं प्रत्यक्ष-दर्शनम् अनुवदति -- **आत्मैवेति।** भूतानां
-विकाराणां नानात्वं प्रकृत्या सहात्म-मात्रतया प्रलीनं पश्यति नहि
-भूत-पृथक्त्वं सत्यां प्रकृतौ केवले परस्मिन् विलापयितुं शक्यत इत्य् अर्थः।
-परिपूर्णादात्मन एव प्रकृत्यादेर् विशेषान्तस्य स्वरूप-लाभम् उपलभ्य
-तन्-मात्रतां पश्यतीत्याह -- **तत एवेति।** उक्तम् एव विस्तारं
-श्रुत्य्-अवष्टम्भेन स्पष्टयति -- **आत्मत** **इति।** ब्रह्म-संपत्तिर् नाम
-पूर्णत्वेनाभिव्यक्तिरपूर्णत्व-हेतोः सर्वस्यात्मसात् कृतत्वाद् इत्याह --
-**ब्रह्मैवेति।** ज्ञान-समान-कालैव मुक्तिर् इति सूचयति -- **तद् एति।**
+॥13.30॥ प्रकृतेर् विकाराणां च साङ्ख्यवत् पुरुषाद् अन्यत्व-प्रसक्तौ प्रत्याह -- **पुनर् अपीति।** उपदेश-जनितं प्रत्यक्ष-दर्शनम् अनुवदति -- **आत्मैवेति।** भूतानां विकाराणां नानात्वं प्रकृत्या सहात्म-मात्रतया प्रलीनं पश्यति नहि भूत-पृथक्त्वं सत्यां प्रकृतौ केवले परस्मिन् विलापयितुं शक्यत इत्य् अर्थः। परिपूर्णादात्मन एव प्रकृत्यादेर् विशेषान्तस्य स्वरूप-लाभम् उपलभ्य तन्-मात्रतां पश्यतीत्याह -- **तत एवेति।** उक्तम् एव विस्तारं श्रुत्य्-अवष्टम्भेन स्पष्टयति -- **आत्मत** **इति।** ब्रह्म-संपत्तिर् नाम पूर्णत्वेनाभिव्यक्तिरपूर्णत्व-हेतोः सर्वस्यात्मसात् कृतत्वाद् इत्याह -- **ब्रह्मैवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदु वॆव्वेऱाग इरुक्कुम्, तऩित्तऩ्मैयुडऩ् इरुक्कुम् पिराणिगळै ऒरे आत्माविडत्तिल् इरुप्पदाग सास् तिरत्तिऩालुम्, आच्चारियारदु उबदेसत्तिऩालुम् अऱिगिऱाऩो अप्पॊऴुदु आत्मावैप् पिरत्यक्षमागप् पार्क्किऱाऩ्। "आत्मै वेदम् सर्वम्” आत्मावे ऎल्लाम् ऎऩ्ऱु पार्क्किऱाऩ्।
+
+अव्वाऱे इन्द आत्माविल् इरुन्दुदाऩ् ऎल्लाम् विरिवडैगिऱदु ऎऩ्ऱाल् उत्पत्ति आगिऱदु। ऎप्पॊऴुदु (“आत्मद: पिराण आत्मद आसात्मद: स्मर आत्मद आगास आत्मदस् तेज आत्मद आब आत्मद आविर्बावदिरोबावात्मदो अऩ्ऩम्" आत्माविलिरुन्दु पिराणऩ्, आत्माविलिरुन्दु आसै, आत्माविलिरुन्दु सङ्गल्प्पम्, आत्माविलिरुन्दु आगासम्, आत्माविलिरुन्दु तेजस्, आत्माविलिरुन्दु तण्णीर्, आत्माविलिरुन्दु अऩ्ऩम्, आत्माविलिरुन्दु ताऩ् ऎल्लाम् तोऩ्ऱि मऱैगिऱदु।) ऎऩ्बदु मुदलिय पिरगारमाग ऎल्ला जगत् तुम् आत्माविलिरुन्दु विगासमडैवदु (तोऩ्ऱुवदु) ऎऩ्बदाग ऎप्पॊऴुदु काण्बाऩो अन्द समयत्तिल् पिरह्मत्तै अडै किऱाऩ्। अदावदु पिरह्ममागवे आगिऱाऩ् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+एकस्य आत्मानः सर्वदेहात्मत्वे तद् दोष-संबन्धे प्राप्ते; इदम् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+If the same Self be the Self in all the bodies, then there arises the possiblity of Its association with their defects. Hence this is said:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञान-समान-कालैव मुक्तिर् इति सूचयति -- **तद् एति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऒरे आत्मा ऎल्ला सरीरङ्गळुक्कुम् आत्मावाऩाल्, अन्द आत्माविऱ्कु ऎल्ला सरीरङ्गळुडैय तोषङ्गळुम् एऱ्पडुम् ऎऩ्गिऩ्ऱ सङ्गै उण्डागुमिडत्तु इव्वाऱु कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.31॥ ननु कथं प्रकृतेर् एव कर्तृत्वं नत्वात्मन इत्य् आशङ्क्याह --
-**यद् एति।** भूतानां वियदादीनां जरा-युजादीनां च पृथग्-भावं नानाभावेनावस्थानं
-परिदृश्यमानम् इदं यदा एकस्थं एकस्मिन्नात्मनि स्थितं रज्ज्वां सर्पादिवत्;
-कनके वा कुण्डलादिवत् विलीनं शास्त्राचार्योपदेशमनुपश्यति।  
-तत् एवैकस्मात्
-विस्तारं च भूतपृथग्-भावस्य व्युत्थानावस्थाम् अनु स्वप्नादिवत् पश्यति तदा
-ब्रह्म संपद्यते ब्रह्मैव भवति।  
+॥13.31॥ ननु कथं प्रकृतेर् एव कर्तृत्वं नत्वात्मन इत्य् आशङ्क्याह -- **यद् एति।** भूतानां वियदादीनां जरा-युजादीनां च पृथग्-भावं नानाभावेनावस्थानं परिदृश्यमानम् इदं यदा एकस्थं एकस्मिन्नात्मनि स्थितं रज्ज्वां सर्पादिवत्; कनके वा कुण्डलादिवत् विलीनं शास्त्राचार्योपदेशमनुपश्यति।  
+तत् एवैकस्मात् विस्तारं च भूतपृथग्-भावस्य व्युत्थानावस्थाम् अनु स्वप्नादिवत् पश्यति तदा ब्रह्म संपद्यते ब्रह्मैव भवति।  
 अयं भावः।  
-कर्तृत्वं हि क्रियावत्त्वं
-क्रिया च परिस्पन्दः स च परिच्छन्नस्य पृथग्-भूतस्य प्राकृतस्य
-बुद्ध्यादेर् एव संभवति न तु व्यापकस्य सर्व-भूत-पृथग्-भावग्रसिष्णोरात्मन इति।
+कर्तृत्वं हि क्रियावत्त्वं क्रिया च परिस्पन्दः स च परिच्छन्नस्य पृथग्-भूतस्य प्राकृतस्य बुद्ध्यादेर् एव संभवति न तु व्यापकस्य सर्व-भूत-पृथग्-भावग्रसिष्णोरात्मन इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥13.31॥ प्रकृतेर् विकाराणां च साङ्ख्यवत् पुरुषादन्यत्वप्रसक्तिं
-निराकुर्वन्पुनर् अपि तद् एव सम्यग्-दर्शनं शब्दान्तरेण प्रपञ्चयति -- यद् एति।  
-यदा
-यस्मिन् काले भूतानां पृथग्-भावः पृथक्त्वम् एक-स्थमेकस्मिन्नात्मनि
-प्रकृत्यादि-समस्त-प्रपञ्चाधिष्ठाने प्रत्यगभिन्ने ब्रह्माणि सद्रूपे स्तितं
-कल्पितस्याधिष्ठानान् अतिरेकाद् आत्मानतिरिक्तम् अनु
-शास्त्राचार्योपदेशात् पश्चात् पश्यतिआत्मैवैदं सर्वं; सर्वं खल्व् इदं ब्रह्म
-नेहनानास्ति किंचन; अहं ब्रह्मास्मि इति साक्षात्करोति ततएव परमात्मन एव
-विस्तारंयतो वा इमानि भूतानि जायन्ते; आनन्दाद्य्-धवे खल्व् इमानि भूतानि
-जायन्ते; तस्माद् वा एतस्मादात्मन आकाशः संभूतः;  
-तद् ऐक्षत; तत्-तेजो ऽसृजत इति
-सर्व-प्रपञ्च-विस्तारमनुपश्यति  
+॥13.31॥ प्रकृतेर् विकाराणां च साङ्ख्यवत् पुरुषादन्यत्वप्रसक्तिं निराकुर्वन्पुनर् अपि तद् एव सम्यग्-दर्शनं शब्दान्तरेण प्रपञ्चयति -- यद् एति।  
+यदा यस्मिन् काले भूतानां पृथग्-भावः पृथक्त्वम् एक-स्थमेकस्मिन्नात्मनि प्रकृत्यादि-समस्त-प्रपञ्चाधिष्ठाने प्रत्यगभिन्ने ब्रह्माणि सद्रूपे स्तितं कल्पितस्याधिष्ठानान् अतिरेकाद् आत्मानतिरिक्तम् अनु शास्त्राचार्योपदेशात् पश्चात् पश्यतिआत्मैवैदं सर्वं; सर्वं खल्व् इदं ब्रह्म नेहनानास्ति किंचन; अहं ब्रह्मास्मि इति साक्षात्करोति ततएव परमात्मन एव विस्तारंयतो वा इमानि भूतानि जायन्ते; आनन्दाद्य्-धवे खल्व् इमानि भूतानि जायन्ते; तस्माद् वा एतस्मादात्मन आकाशः संभूतः;  
+तद् ऐक्षत; तत्-तेजो ऽसृजत इति सर्व-प्रपञ्च-विस्तारमनुपश्यति  
 तदा तस्मिन् काले ब्रह्म संपद्यते।  
-ब्रह्मैव
-भवतीत्यर्थः।  
-ब्रह्म वेद ब्रह्मैव भवति इति श्रुतेः।
-एकस्यामेवेश्वर-शक्तिर् उपायां प्रकृतौ स्थितं प्रलये ऽनुपश्यति।  
-तत एव च तस्या
-एव प्रकृतेः सकाशाद् भूतानां विस्तारं सृष्टि-समये ऽनुपश्यतीति
-तूक्तप्रसक्त्य्-अनिरासं ब्रह्म संपद्यते इति कथनानुपपत्तिं
-चाभिप्रेत्य् आचार्यैर् न व्याख्यातम्।
+ब्रह्मैव भवतीत्यर्थः।  
+ब्रह्म वेद ब्रह्मैव भवति इति श्रुतेः। एकस्यामेवेश्वर-शक्तिर् उपायां प्रकृतौ स्थितं प्रलये ऽनुपश्यति।  
+तत एव च तस्या एव प्रकृतेः सकाशाद् भूतानां विस्तारं सृष्टि-समये ऽनुपश्यतीति तूक्तप्रसक्त्य्-अनिरासं ब्रह्म संपद्यते इति कथनानुपपत्तिं चाभिप्रेत्य् आचार्यैर् न व्याख्यातम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.31॥ तद् एवम् आपाततः क्षेत्र-भेद-दर्शनम् अभ्यनुज्ञाय
-क्षेत्रज्ञ-भेद-दर्शनम् अपाकृतम्।  
-इदानीं तु क्षेत्र-भेद-दर्शनम् अपि
-मायिकत्वेनापाकरोति -- यद् एति।  
-यदा यस्मिन् काले भूतानां स्थावर-जङ्गमानां
-सर्वेषाम् अपि जड-वर्गाणां पृथग्-भावं पृथक्त्वं परस्पर-भिन्नत्वं एकस्थं
-एकस्मिन्नेवात्मनि सद्रूपे स्थितं कल्पितं कल्पितस्याधिष्ठानाद् अनतिरेकात्
-सद्-रूपात्मस्वरूपाद् अनतिरिक्तं अनु पश्यति शास्त्राचार्योपदेशम् अनु
-स्वयम् आलोचयति आत्मैवेदं सर्वम् इति।  
-एवम् अपि माया-वशात् तत एकस्मादात्मन एव
-विस्तारं भूतानां पृथग्-भावं च स्वप्नमायावद् अनुपश्यति।  
-ब्रह्म संपद्यते तदा
-सजातीय-विजातीय-भेद-दर्शनाभावात् ब्रह्मैव सर्वानर्थ-शून्यं भवति।
-तस्मिन् कालेयस्मिन् सर्वाणि भूतान्यात्मैवाभूद्विजानतः।  
-तत्र को मोहः कः शोक
-एकत्वमनुपश्यतः इति श्रुतेः।  
-प्रकृत्यैव चेत्यत्रात्म-भेदो निराकृतः; यदा
-भूतपृथग्-भावमित्यत्र त्वनात्मभेदोपीति-विशेषः।
+॥13.31॥ तद् एवम् आपाततः क्षेत्र-भेद-दर्शनम् अभ्यनुज्ञाय क्षेत्रज्ञ-भेद-दर्शनम् अपाकृतम्।  
+इदानीं तु क्षेत्र-भेद-दर्शनम् अपि मायिकत्वेनापाकरोति -- यद् एति।  
+यदा यस्मिन् काले भूतानां स्थावर-जङ्गमानां सर्वेषाम् अपि जड-वर्गाणां पृथग्-भावं पृथक्त्वं परस्पर-भिन्नत्वं एकस्थं एकस्मिन्नेवात्मनि सद्रूपे स्थितं कल्पितं कल्पितस्याधिष्ठानाद् अनतिरेकात् सद्-रूपात्मस्वरूपाद् अनतिरिक्तं अनु पश्यति शास्त्राचार्योपदेशम् अनु स्वयम् आलोचयति आत्मैवेदं सर्वम् इति।  
+एवम् अपि माया-वशात् तत एकस्मादात्मन एव विस्तारं भूतानां पृथग्-भावं च स्वप्नमायावद् अनुपश्यति।  
+ब्रह्म संपद्यते तदा सजातीय-विजातीय-भेद-दर्शनाभावात् ब्रह्मैव सर्वानर्थ-शून्यं भवति। तस्मिन् कालेयस्मिन् सर्वाणि भूतान्यात्मैवाभूद्विजानतः।  
+तत्र को मोहः कः शोक एकत्वमनुपश्यतः इति श्रुतेः।  
+प्रकृत्यैव चेत्यत्रात्म-भेदो निराकृतः; यदा भूतपृथग्-भावमित्यत्र त्वनात्मभेदोपीति-विशेषः।
 </details>
 
 <details><summary>रामरायः - ३१</summary>
@@ -307,7 +300,16 @@ their defects. Hence this is said:
 
 <details><summary>Mahadeva Sastri</summary>
 
-Having no beginning, having no qualities, this Supreme Self, imperishable, though dwelling in the body, O son of Kuntî, neither acts nor is tainted.
+When a man realises the whole variety of beings as resting in the One, and as an evolution from that (One) alone, then he becomes Brahman.
+
+The same Right Knowledge is again expounded in other words: [^ms_13_31_1]
+
+[^ms_13_31_1]: With a view to prevent the supposition that Prakṛiti and its modifications are quite distinct from Purusha, quite external to him, as the Sâṅkhyas say—A.
+
+When, in accordance with the teachings of the śâstra and of the teacher, he sees that all the various classes of beings abide in the One, in the Self, i. e., when he intuitively realises that all that we perceive is only the Self[^ms_13_31_2], and when he further sees that the origin, the evolution, (of all) is from that One, the Self,—as stated in the passage "From the Self is life, from the Self is desire, from the Self is love, from the Self is àkâsa, from the Self is light, from the Self are waters, from the Self is manifestation and disappearance, from the Self is food." (Chhâ. Up. 7-26-1)—then he becomes Brahman indeed.[^ms_13_31_3]
+
+[^ms_13_31_2]: To explain: on seeing that the whole universe of being in all its variety, from Prakṛiti down to the ultimate particulars (visesha), is evolved from the Self, has derived its being from the Self, he realises the essential unity of the universe with the Self. To realise this unity, one must merge the Prakṛiti also in unity with the Self; for it is not possible to merge the universe of forms in unity with the pure Self except by merging also the Prakṛiti, the root of the whole universe, in the Self.—A.
+[^ms_13_31_3]: That is to say, he realises the all-pervading nature of the Self, inasmuch as the cause of all limitation has been absorbed into unity with Self.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -354,6 +356,34 @@ Having no beginning, having no qualities, this Supreme Self, imperishable, thoug
 यथा क्षीरस्य पवित्रत्वे ऽपि सुरा-भाण्ड-संस्पर्शाद् अपवित्रता  
 तथा ऽऽत्मनो ऽपि देहेन्द्रियादि-संस्पर्शाद् अपवित्रतेति तत्राह-
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+मन्दाधिकारिणश्चित्तस्याऽशुद्धया वैराग्याऽभावे वेदान्तश्रवणमनननिदिध्यासनाऽसमर्थाः कर्मयोगेव कर्मैव योगा ईश्वरार्पणबुद्धयाऽनुष्ठीयमानं घटनरूपं योगार्थत्वाद्योगशब्दितम् ते न उपायेत सत्त्वशुद्धिवेदान्तश्रवण-मनन-निदिध्यासनजन्यज्ञानक्रमेण आत्मनि आत्मानम् आत्मना पश्यन्ति साक्षात्कुर्वन्तीत्यर्थः । या ऽअहमस्मि परं ब्रह्मऽ इत्याकारा वेदान्तमहावाक्यजन्या क्रमेण साक्षात्काररूपा बुद्धिवृत्तिस्तत्त प्रत्यगात्मानं परमात्मतयाविषयी कुर्वन्तीत्यर्थः इति यावत् ।  
+अवतरणम्-अथ मन्दतरान् अधिकारिणो मोक्षमार्गे प्रवृत्तिं प्रतिलम्भयति--अन्ये तु इति ।  
+व्याख्या-अन्ये तु मन्दतरा अधिकारिणः, एषु यथोक्तेषु विकल्पेषु अन्यतमेनाऽपि एवम् यथोक्तम् आत्मानम् अजानन्तः शास्त्राध्ययनसामर्थ्यहीनत्वाद् आत्माज्ञानयुक्ता अन्येभ्य आचार्येभ्यः श्रुत्वा ऽइदमेवं चिन्तयतऽ इत्युक्ता - उपासते श्रद्दधानाः सन्तश्चिन्तयन्ति ध्यायन्ति आत्मानमिति शेषः । जन्मान्तरानुष्ठितकर्मयोगशुद्धचित्ता वैराग्यवन्त इति शेषः सामर्थ्यात् । मन्दतरत्वं तु एषां शास्त्राऽध्ययनहीनत्वात् । तेऽपि उपासमानाः श्रुति परायणाः श्रुतिः श्रवणं परम् अयनं गमनं मोक्षमार्गे प्रवृत्तौ परं साधनं येषां ते श्रुतिपरायणाः केवलपरोपदेशप्रमाणाः स्वयं विवेकरहिता इत्यभिप्रायः । मृत्युं मृत्युयुक्तं संसारम् अतितरन्त्येव अतिक्रामन्ति एव । नात्र संशयः । ऽकिन्तु ते शनैरतितरन्तिऽ इति श्रीधरस्वामी । एषु यथोक्तेषु चतुर्षु अपि विकल्पेषु कर्मनिष्ठा ज्ञाननिष्ठेति पूर्वोक्तं द्वयमेव अन्तर्भवतीति न पूर्वग्रन्थविरोध इति बोध्यम् ।  
+अवतरणम् --ऽक्षेत्रज्ञं चापि मां विद्धिऽ (१३।२) इत्युक्त्वा ऽज्ञेयं यत् तत् प्रवक्ष्यामि यज्ज्ञात्वाऽमृतमश्नुतेऽ (१३।१२) इत्युक्तम् । तेन क्षेत्रज्ञेश्वरैक्यज्ञानं मोक्षसाधनमिति लभ्यते । तत्र युक्तिप्रदर्शनार्थं श्लोकमाह--यावदिति ।
+
+व्याख्या-यदा यस्मिन्काले भूतानां देहेन्द्रियादीनां पृथग्भावं पृथक्त्वम् एकस्थम् एकस्मिन् आत्मनि स्थितम् ब्रह्मरूपे एकत्राऽधिष्ठाने आरोपितम् अनुपश्यति शास्त्राचार्योपदेशतो मत्वा आत्मप्रत्यक्षतया पश्यति—ऽआत्मैवेदंसर्वम्ऽ (छा. ७।  
+अवतरणम्-ननु एकस्यैवात्मनः सर्वदेहात्मत्वे सर्वदेहस्थतया तत्तद्देहगतैर्दोषैस्तस्य संबन्धः स्यात् ? इत्याशङ्क्य निराकरोति -अनादित्वादिति ।  
+व्याख्या-हे कौन्तेय, अयम् साक्षादपरोक्षः परमात्मा क्षेत्रज्ञः प्रत्यगात्मा, अनादित्वात् आदिः कारणम्, तद् यस्य नास्ति सोऽनादिस्तस्य भावोऽनादित्वम् तस्मात् अव्ययोऽस्ति नास्य व्ययो विद्यते । यद् हि आदिमत् तत् स्वेन आत्मना व्येति अयं तु अनादित्वाद् निरवयवः इति कृत्वा न व्येति । (तथा) निर्गुणत्वात् अव्ययः, सगुणो हि गुणव्ययाद् व्येति । अयं तु निर्गुणत्वाद् न व्येति इति परमात्माऽयम् अव्ययोऽस्ति । ऽयत एवम् अतःऽ इति ऽन करोतिऽ इत्यत्र कारणप्रदर्शनभाष्येण प्रकृत श्लोके अव्ययपदघटको व्ययशब्दः सकलविकाराणाम् उपलक्षणार्थ इति सूच्यते । यत एवम् ( अर्थात् सकल विकारशून्यः) अतः, शरीरस्थोऽपि, शरीरेषु आत्मन उपलब्धि र्भवति इति शरीरस्थ उच्यते । तथापि, न करोति । तदकरणादेव तत्फलेन न लिप्यते । यो हि कर्ता स कर्मफलेन लिप्यते, अयं तु अकर्ता अतो न फलेन लिप्यते इत्यर्थः। कःपुनर्देहेषु करोति लिप्यते च ? यदि तावदन्यः परमात्मनो देही करोति लिप्यते च तत इदम् अनुपपन्नम् उक्तम्-क्षेत्रज्ञेश्वरैकत्वम् ऽक्षेत्रज्ञं चापि मां विद्धिऽ (१३।२) इत्यादि । अथ नास्ति ईश्वरादन्यो देही, कः करोति लिप्यते च इति वाच्यम्, परो वा नास्तीति (वाच्यम्) । सर्वथा दुर्विज्ञेयं दुर्वाच्यंचेति भगवत्प्रोक्तम् औपनिषदं दर्शनं परित्यक्तं वैशेषिकैः सांख्यार्हतवौद्धैश्च । तत्रायंअवतरणम्-किमित्र ऽन करोति न लिप्यतेऽ इति ? अत्र दृष्टान्तमाह-यथेति । व्याख्या-हे भारत सर्वगतं सर्वव्यापकम् (अपि) आकाशं गगनं सौक्ष्म्यात् सूक्ष्मभावाद् न उपलिप्यते न संसृज्यते तत्तत्पदार्थैः सर्वैः । तथा सर्वत्र देहे अवस्थितोऽपि आत्मा न उपलिप्यते । यथा अप्रतिहतस्वभावत्वात्, आकाशं पङ्कादिमति देशे गतमपि पङ्कादिना न उपलिप्यते तथा आत्माऽपि सुखदुःखादिमति अन्तःकरणे स्थितोऽपि सुखदुःखादिभिर्न उपलिप्यते ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यदा भूतानां स्थावरजङ्गमात्मकानां पृथग्भावं भेदम् एकस्थम् एकस्मिन्नात्मनि सद्रूपेऽधिष्ठाने स्थितं कल्पितस्याधिष्ठानातिरेकादात्मैवेदं सर्वमित्यनुपश्यति । तत्र हेतुः— तत एव चेति । चो हेतौ । यस्मात्तत एवात्मनः सकाशादेव रज्जुतः सर्पदण्डधारादीनामिव भूतानां विस्तारं विकासमुत्पत्तिमनुपश्यति तस्मात्सर्पादीनां रज्ज्वात्मकत्ववद्भूतानामप्यात्ममात्ररूपत्वमिति तदा सर्वाद्वैतदर्शी परिपूर्णे ब्रह्म सम्पद्यते ब्रह्मैव भवति ।  
+एवं च सर्पादीनां रज्ज्वात्मकत्वेऽपि रज्ज्वाः सर्पादिविकारैरिव सर्वभूतानामात्मरूपत्वेऽप्यात्मनो भूतविकारैर्न लिप्तत्वमित्याह— अयमपरोक्षतयानुभूयमानः प्रत्यगात्मरूपः परमात्मा शरीरस्थोऽपि अव्ययः न व्येतीत्यव्ययः सर्वविकारशून्य इति प्रथममन्वयः । तत्र अव्ययो द्विविधः— धर्मिस्वरूपस्योत्पत्त्या वा तदनुत्पत्तावपि धर्माणामुत्पत्त्या वा । प्रथमं निराकरोति—अनादित्वादिति । अनादेर्जन्मैव नेति जन्मोत्तरभाविनो भावविकारा न संभवन्येव; अतो न स्वरूपेण विकारित्वमित्यर्थः । द्वितीयं निराकरोति— निर्गुणत्वादिति । निर्धर्मकत्वाद्धर्मद्वारापि विकारो नेत्यर्थः । न चेच्छाद्वेषादीनामात्मधर्मत्वप्रसिद्धेः कथं निर्धर्मकत्वमिति वाच्यम्; ऽइच्छा द्वेषः सुखं दुःखम्ऽ इत्यादिना तेषां क्षेत्रधर्मत्वकथनादिति भावः । एवं निर्धर्मकत्वादेव शरीरस्थोऽपि न करोति; अत एव च कर्मफलैर्न लिप्यते, तदकर्तुस्तत्फलल्लेपासंभवात् ।  
+अत्र दृष्टान्तमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तदेव मुखतः प्रतिपादयति । यदेति । पुमान् यदा यस्यां अवस्थायां भूतपृथग्भावं भूतानां चराचराणां पृथग्भावः देवमनुष्यतिर्यगादिवैचित्र्यं भूतपृथग्भावः तं एकस्थं एकस्यां ईश्वरशक्तिरूपायां प्रकृतौ तिष्ठतीति एकस्थःतं एकस्थं प्रलये अनुपश्यति अवलोकयति व्योमस्थं वाय्वादिभूतचतुष्टयवैषम्यमिव तदा तस्यां अवस्थायां ततः तस्मात् भूतपृथग्भावैकस्थत्वदर्शनात् विस्तारं भूतविस्तारं सृष्टिसमये अनुपश्यति अवलोकयति तदा प्रकृतितावन्मात्रत्वेन भूतानां अभेदं पश्यन् सन् ब्रह्म परिपूर्णं ब्रह्म संपद्यते ब्रह्मैव भवति । आत्मातिरेकेण किमपि नास्तीत्यनुभवो भवतीत्यर्थः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+पुनरपि सम्यग्दर्शनं शब्दान्तरेण प्रपञ्च्यते - यदेति । एकस्थमेकस्मिन्नात्मनि स्थितम् । विस्तारं विकासम् ।
 </details>
 </details>
 
@@ -369,14 +399,58 @@ Having no beginning, having no qualities, this Supreme Self, imperishable, thoug
 
 <details><summary>जयतीर्थः</summary>
 
-॥13.31॥ एकस्थं इत्यस्यैकस्यात्मकमिति व्याख्यानं सर्वप्रमाणविरुद्धमिति
-भावेनाह -- **एकस्थमि**ति। तत एव च विस्तारं इत्यस्य स्वस्मादेव विश्वस्य
-विस्तारमिति व्याख्यानमसदिति भावेनाह -- **तत एवे**ति। ,विस्तारमुत्पत्तिम्।
+॥13.31॥ एकस्थं इत्यस्यैकस्यात्मकमिति व्याख्यानं सर्वप्रमाणविरुद्धमिति भावेनाह -- **एकस्थमि**ति। तत एव च विस्तारं इत्यस्य स्वस्मादेव विश्वस्य विस्तारमिति व्याख्यानमसदिति भावेनाह -- **तत एवे**ति। ,विस्तारमुत्पत्तिम्।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+न केवलं भगवतः सर्वप्रेरकत्वादिज्ञानमात्रेणालम् । किन्तु तस्य सर्वाधारत्वाद्यपि ज्ञातव्यमित्युच्यते- "यदा "इति । तत् तिरोहितार्थत्वात् प्रमाणवाक्येनैव व्याचष्टे ॥ एकेति ॥ भूतपृथग्भावस्य परमात्मस्थत्वोक्त्या पृथग्भूतानां तत्स्थत्वमभिप्रेतम् । तदेवात्रोक्तम् ॥
+
+सर्वचेतनाचेतनात्मकत्वात् परमात्मनः कथं भूतानां ततः पऋथग्भाव इत्यत उच्यते- "अनादित्वात् "इति । तत्र परमात्मनोऽकर्तृत्वप्रतीतिं च निराकर्तुं शरीरस्थपदं व्याख्याति ॥ शरीरस्थ इति ॥ शरीरस्थशब्दस्य कुतो जीववाचित्वमित्यतः तत्परयोगं दर्शयति ॥ स्वप्नेनेति ॥ ननु जीववदीश्वरस्यापि शरीरस्थितेः जीवस्यैव तत्पदवाच्यत्वं कुतैत्यत आह ॥ शरीरस्थ इति ॥ विष्णोरपि मयेदं सृष्टं, मदधीनमित्यभिमानोऽस्त्येव । अतः कथं तदनभिमान इत्यत
 </details>
 
 <details><summary>Subba Rau</summary>
 
-Being beginningless and free from the three Guṇás, Satva, &c., this Paramatma is changeless; though present in the body, O Kaunteya, He neither does, nor becomes attached to the consequences.
+And he sees who sees that all actions performed are begun and done by the Lord Himself and also that Paramâtma (the Lord) is without a maker.
+
+V. Prakritya : is an indeclinable past participle from Pra + Kri (to begin). The idea is : the Lord has under His control both Jiva and his Karma. At particular times He brings into play some past Karma of the soul and makes him act according to its force. Thus all actions are under the direction of the Lord who has no maker, superior to Himself. He who sees the Lord to be such is the man of true understanding.
+
+Another interpretation. Now the result of knowing the Lord to be the absolute cause as stated in verse 23 is given. Now Prakritya is the instrumental singular of Prakriti. As before 'and '.(Cha) implies the expression ' by the Lord.’ To translate again: He who sees all actions are brought about by the Lord through the instrumentality of Prakriti and sees that he is no independent agent,—he is the man of true perception and he will ere long see the Lord Hari (Vide Sutras——).
+
+Hari is absolute; there is no maker above Him; there is no partiality or cruelty attaching to Hari since He does and causes everything to be done according to the previous Karma of each soul, the existence of which lies in His power (Vide Sutra——). (30.)
+
+A. It is necessary to know the Lord not only as the impeller of everything but, according to Sutra, also as the support of all, &c. This is said in the following verse.
+
+V. From Him……Expansion: the origination of all beings from the Lord only. Properly perceives: properly: according to the gradation and peculiarity of origination in each case. (31.)
+
+A. It has been said that, though present in every being, the Lord is unperishing. But it seems the connection with body might bring about change, decrease, &c. But Sri Krishna shows the reason for the absence of any such change or attachment to consequences.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+यदा भूतपृथग्भावमेकस्थमनुपश्यति । तत एव च विस्तारं ब्रह्म सम्पद्यते तदा इत्यत्र एकस्थम् एकस्मिन् परमात्मनि स्थितम् । भूतपृथग्भावं, भूतानां जीवानां पृथग्भावं भेदम् । ततः परमात्मन एव । विस्तारं जीव- जडात्मकप्रपञ्चविस्तारम् ।
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ एकस्थेति ॥ ‘एकमेव तिष्ठति प्रलये’ इत्येकस्थं ब्रह्म तदात्मकमित्यर्थः ॥ ३१ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+एकस्थात्मकमिति ॥ प्रलये एकमेव तिष्ठतीत्येकस्थम्, तदात्मकमिति व्याख्यानमित्यर्थः । असदिति ॥ तच्छब्दस्य पूर्वमप्रकृतपरामर्शित्वस्य व्युत्पत्ति- विरोधित्वादिति भावः । तत एव विष्णोरेव । एकशब्देन विष्णोः प्रकृतत्वादिति भष्यार्थस्य स्फुटत्वाद्विस्तारशब्दार्थमाह– विस्तारमुत्पत्तिमिति ॥ ‘भूतानामनुपश्यति इति योज्यम् ॥
+
+गीताक्षरार्थस्तु न केवलं भगवतः सर्वप्रेरकत्वसर्वसमत्वादिज्ञानमात्रेणालम् । किन्तु तस्य सर्वाधारत्वाद्यपि ज्ञातव्यमित्युच्यते– यदेति ॥ अत्र भूतपृथग्भावस्य परमात्मस्थत्वोक्त्या पृथग्भूतानां तत्स्थत्वमभिप्रेतम् । तदयमर्थः । भूतानां जीवानां पृथग्भावं विष्णोर् अन्योन्यतश्च भेदं तथा भूतग्राममेकस्थमेकस्मिन्नेव विष्णौ स्थितं यदा अनु तारतम्येन पश्यति तत एव एकशब्दार्थविष्णोरेव स्थावरजङ्गमात्मकजगतो विस्तारमुत्पत्तिं च अनुपश्यति तदा स ब्रह्म परब्रह्म सम्पद्यते प्राप्नोेति ॥ ३१ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+‘यदा भूत..’ इति श्लोकं व्याचष्टे– एकस्थमिति ॥३१॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+"एकविष्ण्वाश्रितानां तु जीवानां भेदमेव यः । ततः परस्परं चैव तारतम्येन पश्यति । विष्णोरेव च विस्तारं जगतः स विमुच्यते ॥ " इति च ॥ ३१ ॥
 </details>
 </details>
 
@@ -432,29 +506,12 @@ Being beginningless and free from the three Guṇás, Satva, &c., this Paramatma
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.31॥ तृतीयेऽपि फलं दर्शयति -- यदेति। प्रकृतिपुरुषतत्त्वात्मकेषु
-देवादिभूतेषु सत्सु तेषां देवत्वमनुष्यत्वादिदीर्घह्रस्वस्थूलकृशत्वादिकं
-पृथग्भावं पृथक्त्वेन वा ज्ञायमानं उभयस्वरूपमेकस्थं प्रकृतिस्थं
-समष्टिपुरुषस्यं च पश्यति; तत एव च निर्गमनविस्तारं यथाऽग्नेः क्षुद्रा
-विस्फुलिंङगा ৷৷. एवमेवास्मादात्मनः ৷৷. भूतानि व्युच्चरन्ति
-\[बृ.उ.2।1।20\] इत्यादि श्रूयमाणं साक्षात्करोति तदा ब्रह्माक्षरं
-सम्पद्यते अनवच्छिन्नाक्षरात्मैक्यं प्राप्नोति। अयमर्थः --
-क्षुद्रप्रवाहवद्व्यष्टिः समष्टिर्गाङ्गनीरवत्। अक्षरं तच्छक्तिवद्धि
-देवतावत्परो हरिः॥ अक्षरेण सहैक्यं हि पुरुषस्याह तच्छ्रुतिः।
-पुरुषोत्तमतस्त्वैक्यं प्रवेशः स्वेच्छया मतः॥ \[व.सि.मु.\] एतद्विषये
-मिथ्यावादिभिराविद्यको भेदः कल्पयित्वोपदिश्यते
-दृग्दृश्यव्यवहारमभ्युपगम्येति तदुपेक्ष्यं श्रौतानां श्रौत एव व्यवहारः; न
-यौक्तिकः; इत्यभियुक्तोक्तेः; विशेषस्तु निबन्धादवगन्तव्यः।
+॥13.31॥ तृतीयेऽपि फलं दर्शयति -- यदेति। प्रकृतिपुरुषतत्त्वात्मकेषु देवादिभूतेषु सत्सु तेषां देवत्वमनुष्यत्वादिदीर्घह्रस्वस्थूलकृशत्वादिकं पृथग्भावं पृथक्त्वेन वा ज्ञायमानं उभयस्वरूपमेकस्थं प्रकृतिस्थं समष्टिपुरुषस्यं च पश्यति; तत एव च निर्गमनविस्तारं यथाऽग्नेः क्षुद्रा विस्फुलिंङगा … एवमेवास्मादात्मनः … भूतानि व्युच्चरन्ति \[बृ.उ.2।1।20\] इत्यादि श्रूयमाणं साक्षात्करोति तदा ब्रह्माक्षरं सम्पद्यते अनवच्छिन्नाक्षरात्मैक्यं प्राप्नोति। अयमर्थः -- क्षुद्रप्रवाहवद्व्यष्टिः समष्टिर्गाङ्गनीरवत्। अक्षरं तच्छक्तिवद्धि देवतावत्परो हरिः॥ अक्षरेण सहैक्यं हि पुरुषस्याह तच्छ्रुतिः। पुरुषोत्तमतस्त्वैक्यं प्रवेशः स्वेच्छया मतः॥ \[व.सि.मु.\] एतद्विषये मिथ्यावादिभिराविद्यको भेदः कल्पयित्वोपदिश्यते दृग्दृश्यव्यवहारमभ्युपगम्येति तदुपेक्ष्यं श्रौतानां श्रौत एव व्यवहारः; न यौक्तिकः; इत्यभियुक्तोक्तेः; विशेषस्तु निबन्धादवगन्तव्यः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.31॥ एवमेव सर्वेषां लये सूक्ष्मत्वमुत्पत्तौ विस्तरं च यदा ब्रह्मणः
-सकाशादेव तद्रूपं पश्यति तदा ब्रह्मत्वमाप्नोतीत्याह -- यदेति। यदा भूतानां
-स्थावरजङ्गमानां पृथग्भावं ब्रह्मणो भेदं विचित्रानेकरूपात्मकं एकस्थं
-संहारेच्छात्मकरमणात्मकब्रह्मस्वरूपस्थं प्रलये अनुपश्यति; च पुनः तत एव
-प्रपञ्चरमणेच्छुब्रह्मण एव सृष्टिसमये विस्तारमनुपश्यति; तदा ब्रह्म
-सम्पद्यते ब्रह्मत्वमाप्नोतीत्यर्थः।
+॥13.31॥ एवमेव सर्वेषां लये सूक्ष्मत्वमुत्पत्तौ विस्तरं च यदा ब्रह्मणः सकाशादेव तद्रूपं पश्यति तदा ब्रह्मत्वमाप्नोतीत्याह -- यदेति। यदा भूतानां स्थावरजङ्गमानां पृथग्भावं ब्रह्मणो भेदं विचित्रानेकरूपात्मकं एकस्थं संहारेच्छात्मकरमणात्मकब्रह्मस्वरूपस्थं प्रलये अनुपश्यति; च पुनः तत एव प्रपञ्चरमणेच्छुब्रह्मण एव सृष्टिसमये विस्तारमनुपश्यति; तदा ब्रह्म सम्पद्यते ब्रह्मत्वमाप्नोतीत्यर्थः।
 </details>
 </details>
 
@@ -464,13 +521,48 @@ Being beginningless and free from the three Guṇás, Satva, &c., this Paramatma
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.31॥ इदानी तु भूतानां
-प्रकृतितावन्मात्रत्वेनाभेदाद्भूतभेदकृतमप्यात्मनो
-भेदमपश्यन्ब्रह्मत्वमुपैतीत्याह **-- यदेति।** यदा भूतानां स्थावरजङ्गमानां
-पृथग्भावं भेदं पृथक्त्वं एकस्थं एकस्यामेवेश्वरशक्तिरूपायां प्रकृतौ
-स्थितं प्रलयेऽनुपश्यत्यालोचयति; तत एव च तस्या एव प्रकृतेः सकाशाद्भूतानां
-विस्तारं सृष्टिसमयेऽनुपश्यति; तदा प्रकृतितावन्मात्रत्वेन भूतानामप्यभेदं
-पश्यन्परिपूर्णं ब्रह्म संपद्यते। ब्रह्मैव भवतीत्यर्थः।
+॥13.31॥ इदानी तु भूतानां प्रकृतितावन्मात्रत्वेनाभेदाद्भूतभेदकृतमप्यात्मनो भेदमपश्यन्ब्रह्मत्वमुपैतीत्याह **-- यदेति।** यदा भूतानां स्थावरजङ्गमानां पृथग्भावं भेदं पृथक्त्वं एकस्थं एकस्यामेवेश्वरशक्तिरूपायां प्रकृतौ स्थितं प्रलयेऽनुपश्यत्यालोचयति; तत एव च तस्या एव प्रकृतेः सकाशाद्भूतानां विस्तारं सृष्टिसमयेऽनुपश्यति; तदा प्रकृतितावन्मात्रत्वेन भूतानामप्यभेदं पश्यन्परिपूर्णं ब्रह्म संपद्यते। ब्रह्मैव भवतीत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/31_yadA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+यदा भूतानां स्थावर-जङ्गमानां पृथग्-भावं तत्-तद्-आकार-गतं पार्थक्यम् एकस्थम् एकस्यां प्रकृताव् एव स्थितं प्रलय-काले अनुपश्यत्य् आलोचयति । ततः प्रकृतेः सकाशाद् एव भूतानां विस्तारं सृष्टि-समये ऽनुपश्यति तदा ब्रह्म सम्पद्यते ब्रह्मैव भवतीत्य् अर्थः ॥३०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+यदेति । अयं जीवो यदा भूतानां देव-मानवादीनां पृथग्-भावं तत्-तद्-आकार-गतं देवत्व-मानवत्व-दीर्घत्व-ह्रस्वत्वादि-रूप-पार्थक्यम् एकस्थं प्रकृति-गतम् एव प्रलये ऽनुपश्यति ततः प्रकृतित एव सर्गे तेषां देवत्वादीनां विस्तारं च पश्यति, न त्व् आत्मस्थं तत् पृथग्-भावं न चाट्मनस् तद्-विस्तारं च पश्यति । स्व-प्रकृति-विविक्तात्म-दर्शी । तदा तद् ब्रह्म सम्पद्यते तद्-विविक्तम् अभिव्यक्तापहत-पाप्मत्वादि-बृहद्-गुणाष्टकम् स्वम् अनुभवतीत्य् अर्थः ॥३०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/31_yadA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवमात्मनः सर्वत्र समत्वं प्रतिपाद्य पुनस्तस्य क्रियया प्राप्तं वैषम्यं शरीररूपप्रकृतिनिमित्तत्वेन परिहृतम् । इदानीं देहभेदमपि कारणैकत्वदर्शनेन निराकुर्वंस्तथाद्रष्टुर्ब्रह्मसदृशात्मप्राप्तिमाहयदेति । यदा यस्मिन्काले भूतपृथग्भावं देवतिर्यङ्मनुष्यादिभेदभिन्नं भावं देहरूपं कार्यमेकस्थमेकस्यामेवेश्वरशक्तिरूपायां प्रकृतौ स्थितं स्थितिकाले अनुपश्यति सर्वदा अनुसन्धत्ते । तत एव च विस्तारं प्रकृतेः सकाशादेव भूतानां विस्तारं सृष्टिसमयेऽनुपश्यति । तदा भूतानां कारणद्रव्यात्मनैकत्वमनुपश्यन् ब्रह्म संपद्यते, ब्रह्मवदविच्छिन्नज्ञानं सममात्मानं प्राप्नोति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+यदा यस्मिन्काले भूतपृथग्भावं भूतानां प्राणिनां पृथग्भावं पृथक्त्वं एकस्थं एकस्मिन्नेवात्मनि वर्तमानं अनुपश्यत्यनुभवति अविभक्तं च भूतेषु विभक्तमिव च स्थितम् इत्यत्रोक्तं तत्त्वं यदा अनुभवति साधकस्तदा तस्मिन् काले तत एव कारणात् विस्तारं सर्वव्यापकं ब्रह्म अखण्डलिङ्गात्मकः परशिवः संपद्यते भवतीत्यर्थः । यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति इति प्रागेव सर्वस्य चराचरात्मकप्रपञ्चस्य लिङ्गरूपिणि परमात्मन्येव वर्तमानत्वं भगवतैवोपदिष्टम् ।  
+तादृशमनुभवं योऽधिगच्छति सः सर्वव्यापकेऽखण्डलिङ्गे समरसतया विलीयते । यस्य चर्मवदाकाश एव वेष्टनं भवेत् तस्य व्याप्तिरनंताऽपरिमिता च भवति । एतादृगखण्डप्रकाशविलयनेन मानवो ह्यखण्डशक्तिमानात्म-श्रीसंपन्नश्च भवति ।  
+इदमेवात्मैश्वर्यमवश्यमधिगंतव्यं मानवैर्ज्ञानक्रियासमन्वयेन मार्गेण । यस्य परमात्मैव प्रसन्नो भवेत् तस्य न कुत्रापि दारिद्र्यदौर्बल्ययोः परिचयः संभवेत् । अयमाशय एवमुपवर्ण्यते शरणगीतायाम् । त्वयि प्रसन्ने सति काष्ठमेतदुज्जृंभते पल्लवितस्वरूपम् ।
+
+वशापि वाहाऽचिरमेव सूते किशोरमित्येव तु सिद्धमेतत् ।  
+तवाप्रसादाद्भवितामृतं विषं विषं प्रसादाभविताऽमृतं नु । त्वयिं प्रसन्ने सकलाः पुमर्थाः समापतेयुर्गुरुसङ्गमार्य । इति । एवमनेन परमात्मदर्शनेन मानवजीवनमेव न केवलममृतमयमेव परन्तु नित्यसुन्दरमपि भूत्वा सफलीभवेत् ॥ ३० ॥
+</details>
 
 </details>
 
@@ -501,20 +593,16 @@ Being beginningless and free from the three Guṇás, Satva, &c., this Paramatma
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-13.31 When a man sees the whole variety of beings as resting in the One,
-and spreading forth from That alone, he then becomes Brahman.
+13.31 When a man sees the whole variety of beings as resting in the One, and spreading forth from That alone, he then becomes Brahman.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.31 यदा when; भूतपृथग्भावम् the whole variety of beings; एकस्थम्
-resting in the One; अनुपश्यति sees; ततः from that; एव alone; च and;
-विस्तारम् the spreading; ब्रह्म Brahman; सम्पद्यते (he) becomes; तदा
-then.Commentary A man attains to unity with the Supreme when he knows or realises through intuition that all these manifold forms are rooted in the One. As waves in water; atoms in the earth; rays in the sun; organs in the body; emotions in the mind; sparks in the fire; so verily are all forms rooted in the One. Wherever he turns his gaze he beholds only the one Self and enjoys the bliss of the Self.When he beholds the diversity of beings rooted in the One in accordance with the teachings of the scriptures and the preceptor; he realises through intuitive experience that all that he beholds is nothing but the Self and that the origin and the evolution of all is from That One alone. Compare with the Chhandogya Upanishad; 7.26.1.आत्मतः प्राण आत्मत आशा आत्मतः स्मर  
+13.31 यदा when; भूतपृथग्भावम् the whole variety of beings; एकस्थम् resting in the One; अनुपश्यति sees; ततः from that; एव alone; च and; विस्तारम् the spreading; ब्रह्म Brahman; सम्पद्यते (he) becomes; तदा then.Commentary A man attains to unity with the Supreme when he knows or realises through intuition that all these manifold forms are rooted in the One. As waves in water; atoms in the earth; rays in the sun; organs in the body; emotions in the mind; sparks in the fire; so verily are all forms rooted in the One. Wherever he turns his gaze he beholds only the one Self and enjoys the bliss of the Self.When he beholds the diversity of beings rooted in the One in accordance with the teachings of the scriptures and the preceptor; he realises through intuitive experience that all that he beholds is nothing but the Self and that the origin and the evolution of all is from That One alone. Compare with the Chhandogya Upanishad; 7.26.1.आत्मतः प्राण आत्मत आशा आत्मतः स्मर  
   
 आत्मत आकाश आत्मतस्तेज आत्मत आपः  
   
-आत्मत आविर्भावतिरोभावावात्मतोऽन्नम्।। Atmatah prana atmata asa atmatah smara  
+आत्मत आविर्भावतिरोभावावात्मतोऽन्नम्॥ Atmatah prana atmata asa atmatah smara  
   
 Atmata akasa atmatasteja atmata apah  
   
@@ -523,12 +611,31 @@ Atmata avirbhavatirobhavavatmatonnam.From the Self is life from the Self is desi
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-This supreme Self, being without a beginning and devoid of attributes, is immutable. Though residing in the body, O son of Kunti, It neither acts nor is It attached.
+When one sees the diversity of beings as abiding in the one (Prakriti) and their emanation from that one alone, then one becomes Brahman.
+
+Since all beings are nothing but Prakriti (Nature), they are not different from one another; therefore he who sees no difference in the Self because of the differentiation due to beings, attains Brahmanhood. This is being said: When etc. When one sees, preceives, the diversity, separateness, of beings, animate and inanimate, as abiding in the one only, the Prakriti, which is but the power of the Lord, at the time of dissolution (Pralaya), and who sees their emanation from that one Prakriti alone, at the time of creation, then, seeing the oneness of beings also on account of their being nothing but Prakriti, he turns out to be, becomes, the all-pervading Brahman indeed.
 </details>
 
 <details><summary>Telang</summary>
 
 When a man sees all the variety of entities as existing in one, and (all as) emanating from that, then he becomes (one with) the Brahman.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+When he sees the separate existence of all beings inherent in the One, and their expansion from That (One) alone, he then becomes Brahman.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+When be perceiveth the diversified existence of beings as rooted in One, and spreading forth from it, then he reacheth the KPERNAL.(31)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+When he perceiveth the diversified existence of beings as rooted in One, and spreading forth from it, then he reacheth the ETERNAL.(30)
+
+**यदा** when; **भूतपृथग्भावं=भूतानां पृथक् भावम्** of beings, several, existence; **एकस्थं=एके स्थितं** in one, seated; **अनुपश्यति** discerns; **ततः** thence; **एव** even; **च** and; **विस्तारं** the spreading; **ब्रह्म** Brahman; **संपद्यते** becomes; तदा then.
 </details>
 </details>
 
@@ -539,88 +646,33 @@ When a man sees all the variety of entities as existing in one, and (all as) ema
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.31।। जिस कालमें साधक प्राणियोंके अलग-अलग भावोंको एक प्रकृतिमें ही
-स्थित देखता है और उस प्रकृतिसे ही उन सबका विस्तार देखता है, उस कालमें वह
-ब्रह्मको प्राप्त हो जाता है।
+॥13.31॥ जिस कालमें साधक प्राणियोंके अलग-अलग भावोंको एक प्रकृतिमें ही स्थित देखता है और उस प्रकृतिसे ही उन सबका विस्तार देखता है, उस कालमें वह ब्रह्मको प्राप्त हो जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.31।।***व्याख्या --***  \[प्रकृतिके दो रूप हैं -- क्रिया और
-पदार्थ। क्रियासे सम्बन्धविच्छेद करनेके लिये उनतीसवाँ श्लोक कहा; अब
-पदार्थसे सम्बन्धविच्छेद करनेके लिये यह तीसवाँ श्लोक कहते हैं। \]**यदा
-भूतपृथग्भावं ৷৷. ब्रह्म सम्पद्यते तदा --** जिस कालमें साधक सम्पूर्ण
-प्राणियोंके अलगअलग भावोंको अर्थात् त्रिलोकीमें जितने जरायुज; अण्डज;
-उद्भिज्ज और स्वेदज प्राणी पैदा होते हैं; उन प्राणियोंके स्थूल; सूक्ष्म
-और कारणशरीरोंको एक प्रकृतिमें ही स्थित देखता है; उस कालमें वह ब्रह्मको
-प्राप्त हो जाता है। त्रिलोकीके स्थावरजङ्गम प्राणियोंके शरीर; नाम; रूप;
-आकृति; मनोवृत्ति; गुण; विकार; उत्पत्ति; स्थिति; प्रलय आदि सब एक
-प्रकृतिसे ही उत्पन्न हैं। सम्पूर्ण प्राणियोंके शरीर प्रकृतिसे ही उत्पन्न
-होते हैं; प्रकृतिमें ही स्थित रहते हैं और प्रकृतिमें ही लीन होते हैं। इस
-प्रकार देखनेवाला ब्रह्मको प्राप्त हो जाता है अर्थात् प्रकृतिसे अतीत
-स्वतःसिद्ध अपने स्वरूप परमात्मतत्त्वको प्राप्त हो जाता है। वास्तवमें वह
-पहलेसे ही प्राप्त था; केवल प्रकृतिजन्य पदार्थोंके साथ अपना सम्बन्ध
-माननेसे ही उसको अपने स्वरूपका अनुभव नहीं होता था। परन्तु जब वह सबको
-प्रकृतिमें ही स्थित और प्रकृतिसे ही उत्पन्न देखता है; तब उसको अपने
-स्वतःसिद्ध स्वरूपका अनुभव हो जाता है। जैसे पृथ्वीसे उत्पन्न होनेवाले
-स्थावरजङ्गम जितने भी शरीर हैं तथा उन शरीरोंमें जो कुछ भी परिवर्तन होता
-है; रूपान्तर होता है **(टिप्पणी प₀ 705.1)** क्रियाएँ होती हैं **(टिप्पणी
-प₀ 705.2)** वे सब पृथ्वीपर ही होती हैं। ऐसे ही प्रकृतिसे उत्पन्न
-होनेवाले जितने गुण; विकार हैं तथा उनमें जो कुछ परिवर्तन होता है; घटबढ़
-होती है; वह सबकीसब प्रकृतिमें ही होती है। तात्पर्य है कि जैसे पृथ्वीसे
-पैदा होनेवाले पदार्थ पृथ्वीमें ही स्थित रहनेसे और पृथ्वीमें लीन होनेसे
-पृथ्वीरूप ही हैं; ऐसे ही प्रकृतिसे पैदा होनेवाला सब संसार प्रकृतिमें ही
-स्थित रहनेसे और प्रकृतिमें ही लीन होनेसे प्रकृतिरूप ही है। इसी प्रकार
-स्थावरजङ्गम प्राणियोंके रूपमें जो चेतनतत्त्व है; वह निरन्तर परमात्मामें
-ही स्थित रहता है। प्रकृतिके सङ्गसे उसमें कितने ही विकार क्यों न दीखें;
-पर वह सदा असङ्ग ही रहता है। ऐसा स्पष्ट अनुभव हो जानेपर साधक ब्रह्मको
-प्राप्त हो जाता है। यह नियम है कि प्रकृतिके साथ अपना सम्बन्ध माननेके कारण
-स्वार्थबुद्धि; भोगबुद्धि; सुखबुद्धि आदिसे प्राणियोंको अलगअलग भावसे
-देखनेपर रागद्वेष पैदा हो जाते हैं। राग होनेपर उनमें गुण दिखायी देते हैं
-और द्वेष होनेपर दोष दिखायी देते हैं। इस प्रकार दृष्टिके आगे रागद्वेषरूप
-परदा आ जानेसे वास्तविकताका अनुभव नहीं होता। परन्तु जब साधक अपने
-कहलानेवाले स्थूल; सूक्ष्म और कारणशरीरसहित सम्पूर्ण प्राणियोंके शरीरोंकी
-उत्पत्ति; स्थिति और विनाशको प्रकृतिमें ही देखता है तथा अपनेमें उनका अभाव
-देखता है; तब उसकी दृष्टिके आगेसे रागद्वेषरूप परदा हट जाता है और उसको
-स्वतःसिद्ध परमात्मतत्त्वका अनुभव हो जाता है।***सम्बन्ध --***  बाईसवें
-श्लोकमें जिसको देहसे पर बताया है और पीछेके (तीसवें) श्लोकमें जिसका
-ब्रह्मको प्राप्त होना बताया है; उस पुरुष(चेतन) के वास्तविक स्वरूपका
-वर्णन आगेके श्लोकमें करते हैं।
+॥13.31॥***व्याख्या --***  \[प्रकृतिके दो रूप हैं -- क्रिया और पदार्थ। क्रियासे सम्बन्धविच्छेद करनेके लिये उनतीसवाँ श्लोक कहा; अब पदार्थसे सम्बन्धविच्छेद करनेके लिये यह तीसवाँ श्लोक कहते हैं। \]**यदा भूतपृथग्भावं … ब्रह्म सम्पद्यते तदा --** जिस कालमें साधक सम्पूर्ण प्राणियोंके अलगअलग भावोंको अर्थात् त्रिलोकीमें जितने जरायुज; अण्डज; उद्भिज्ज और स्वेदज प्राणी पैदा होते हैं; उन प्राणियोंके स्थूल; सूक्ष्म और कारणशरीरोंको एक प्रकृतिमें ही स्थित देखता है; उस कालमें वह ब्रह्मको प्राप्त हो जाता है। त्रिलोकीके स्थावरजङ्गम प्राणियोंके शरीर; नाम; रूप; आकृति; मनोवृत्ति; गुण; विकार; उत्पत्ति; स्थिति; प्रलय आदि सब एक प्रकृतिसे ही उत्पन्न हैं। सम्पूर्ण प्राणियोंके शरीर प्रकृतिसे ही उत्पन्न होते हैं; प्रकृतिमें ही स्थित रहते हैं और प्रकृतिमें ही लीन होते हैं। इस प्रकार देखनेवाला ब्रह्मको प्राप्त हो जाता है अर्थात् प्रकृतिसे अतीत स्वतःसिद्ध अपने स्वरूप परमात्मतत्त्वको प्राप्त हो जाता है। वास्तवमें वह पहलेसे ही प्राप्त था; केवल प्रकृतिजन्य पदार्थोंके साथ अपना सम्बन्ध माननेसे ही उसको अपने स्वरूपका अनुभव नहीं होता था। परन्तु जब वह सबको प्रकृतिमें ही स्थित और प्रकृतिसे ही उत्पन्न देखता है; तब उसको अपने स्वतःसिद्ध स्वरूपका अनुभव हो जाता है। जैसे पृथ्वीसे उत्पन्न होनेवाले स्थावरजङ्गम जितने भी शरीर हैं तथा उन शरीरोंमें जो कुछ भी परिवर्तन होता है; रूपान्तर होता है **(टिप्पणी प॰ 705.1)** क्रियाएँ होती हैं **(टिप्पणी प॰ 705.2)** वे सब पृथ्वीपर ही होती हैं। ऐसे ही प्रकृतिसे उत्पन्न होनेवाले जितने गुण; विकार हैं तथा उनमें जो कुछ परिवर्तन होता है; घटबढ़ होती है; वह सबकीसब प्रकृतिमें ही होती है। तात्पर्य है कि जैसे पृथ्वीसे पैदा होनेवाले पदार्थ पृथ्वीमें ही स्थित रहनेसे और पृथ्वीमें लीन होनेसे पृथ्वीरूप ही हैं; ऐसे ही प्रकृतिसे पैदा होनेवाला सब संसार प्रकृतिमें ही स्थित रहनेसे और प्रकृतिमें ही लीन होनेसे प्रकृतिरूप ही है। इसी प्रकार स्थावरजङ्गम प्राणियोंके रूपमें जो चेतनतत्त्व है; वह निरन्तर परमात्मामें ही स्थित रहता है। प्रकृतिके सङ्गसे उसमें कितने ही विकार क्यों न दीखें; पर वह सदा असङ्ग ही रहता है। ऐसा स्पष्ट अनुभव हो जानेपर साधक ब्रह्मको प्राप्त हो जाता है। यह नियम है कि प्रकृतिके साथ अपना सम्बन्ध माननेके कारण स्वार्थबुद्धि; भोगबुद्धि; सुखबुद्धि आदिसे प्राणियोंको अलगअलग भावसे देखनेपर रागद्वेष पैदा हो जाते हैं। राग होनेपर उनमें गुण दिखायी देते हैं और द्वेष होनेपर दोष दिखायी देते हैं। इस प्रकार दृष्टिके आगे रागद्वेषरूप परदा आ जानेसे वास्तविकताका अनुभव नहीं होता। परन्तु जब साधक अपने कहलानेवाले स्थूल; सूक्ष्म और कारणशरीरसहित सम्पूर्ण प्राणियोंके शरीरोंकी उत्पत्ति; स्थिति और विनाशको प्रकृतिमें ही देखता है तथा अपनेमें उनका अभाव देखता है; तब उसकी दृष्टिके आगेसे रागद्वेषरूप परदा हट जाता है और उसको स्वतःसिद्ध परमात्मतत्त्वका अनुभव हो जाता है।***सम्बन्ध --***  बाईसवें श्लोकमें जिसको देहसे पर बताया है और पीछेके (तीसवें) श्लोकमें जिसका ब्रह्मको प्राप्त होना बताया है; उस पुरुष(चेतन) के वास्तविक स्वरूपका वर्णन आगेके श्लोकमें करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.31।। किसी वस्तु या घटना के वैज्ञानिक अध्ययन की पूर्णता उसके बौद्धिक
-विश्लेषण तथा प्रायोगिक प्रत्यक्षीकरण से ही होती है। जब भौतिक विज्ञान में
-यह ज्ञात होता है कि परमाणु पदार्थ की इकाई है; तब इस ज्ञान के साथ यह भी
-समझना चाहिए कि ये परमाणु ही विभिन्न संख्या एवं प्रकारों में संयोजित होकर
-असंख्य रूप और गुणों वाली वस्तुओं के इस जगत् की रचना करते हैं। इसी प्रकार
-समस्त नाम और रूपों के पीछे एक आत्मतत्त्व ही सत्य है; यह जानना मात्र
-आंशिक ज्ञान है। ज्ञान की पूर्णता तो इसमें होगी कि जब हम यह भी जानेंगे कि
-इस एक आत्मा से विविधता की यह सृष्टि किस प्रकार प्रकट हुई है। जिस प्रकार;
-समुद्र को जानने वाला पुरुष असंख्य और विविध तरंगों का अस्तित्व एक समुद्र
-में ही देखता है; इसी प्रकार आत्मज्ञानी पुरुष भी भूतों के पृथक्पृथक् भाव
-को एक परमात्मा में ही स्थित देखता है। समस्त तरंगें समुद्र का ही विस्तार
-होती हैं। ज्ञानी पुरुष का भी यही अनुभव होता है कि एक आत्मा से ही इस
-सृष्टि का विस्तार हुआ है। स्वस्वरूपानुभूति के इन पवित्र क्षणों में
-ज्ञानी पुरुष स्वयं ब्रह्म बनकर यह अनुभव करता है कि एक ही आत्मतत्त्व
-अन्तर्बाह्य सबको व्याप्त और आलिंगन किए है; सबका पोषण करते हुए स्थित है न
-केवल गहनगम्भीर और असीमअनन्त में वह स्थित है; वरन् सभी सतही नाम और रूपों
-में भी वह व्याप्त है। स्वयं आत्मस्वरूप बनकर ही आत्मा का अनुभव होता है।
-जिसने यह पूर्णत जान लिया है कि स्वहृदय में स्थित आत्मा ही सर्वत्र
-भूतमात्र में स्थित आत्मा (ब्रह्म) है तथा किस प्रकार अविद्या के आवरण के
-कारण विविध नामरूपों में सत्य का दीप्तिमान स्वरूप आवृत हो जाता है; वही
-पुरुष तत्त्वज्ञ और सम्यक्दर्शी कहा जाता है। उस अनुभव में वह स्वयं
-उपाधियों से परे ब्रह्म से तादात्म्य को प्राप्त होता है। एक ही आत्मा के
-समस्त देहों में स्थित होने से उसे भी उपाधियों के दोष प्राप्त होते होंगे।
-ऐसी शंका के निवारण के लिए भगवान् कहते हैं
+॥13.31॥ किसी वस्तु या घटना के वैज्ञानिक अध्ययन की पूर्णता उसके बौद्धिक विश्लेषण तथा प्रायोगिक प्रत्यक्षीकरण से ही होती है। जब भौतिक विज्ञान में यह ज्ञात होता है कि परमाणु पदार्थ की इकाई है; तब इस ज्ञान के साथ यह भी समझना चाहिए कि ये परमाणु ही विभिन्न संख्या एवं प्रकारों में संयोजित होकर असंख्य रूप और गुणों वाली वस्तुओं के इस जगत् की रचना करते हैं। इसी प्रकार समस्त नाम और रूपों के पीछे एक आत्मतत्त्व ही सत्य है; यह जानना मात्र आंशिक ज्ञान है। ज्ञान की पूर्णता तो इसमें होगी कि जब हम यह भी जानेंगे कि इस एक आत्मा से विविधता की यह सृष्टि किस प्रकार प्रकट हुई है। जिस प्रकार; समुद्र को जानने वाला पुरुष असंख्य और विविध तरंगों का अस्तित्व एक समुद्र में ही देखता है; इसी प्रकार आत्मज्ञानी पुरुष भी भूतों के पृथक्पृथक् भाव को एक परमात्मा में ही स्थित देखता है। समस्त तरंगें समुद्र का ही विस्तार होती हैं। ज्ञानी पुरुष का भी यही अनुभव होता है कि एक आत्मा से ही इस सृष्टि का विस्तार हुआ है। स्वस्वरूपानुभूति के इन पवित्र क्षणों में ज्ञानी पुरुष स्वयं ब्रह्म बनकर यह अनुभव करता है कि एक ही आत्मतत्त्व अन्तर्बाह्य सबको व्याप्त और आलिंगन किए है; सबका पोषण करते हुए स्थित है न केवल गहनगम्भीर और असीमअनन्त में वह स्थित है; वरन् सभी सतही नाम और रूपों में भी वह व्याप्त है। स्वयं आत्मस्वरूप बनकर ही आत्मा का अनुभव होता है। जिसने यह पूर्णत जान लिया है कि स्वहृदय में स्थित आत्मा ही सर्वत्र भूतमात्र में स्थित आत्मा (ब्रह्म) है तथा किस प्रकार अविद्या के आवरण के कारण विविध नामरूपों में सत्य का दीप्तिमान स्वरूप आवृत हो जाता है; वही पुरुष तत्त्वज्ञ और सम्यक्दर्शी कहा जाता है। उस अनुभव में वह स्वयं उपाधियों से परे ब्रह्म से तादात्म्य को प्राप्त होता है। एक ही आत्मा के समस्त देहों में स्थित होने से उसे भी उपाधियों के दोष प्राप्त होते होंगे। ऐसी शंका के निवारण के लिए भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.31।। यह पुरुष जब भूतों के पृथक् भावों को एक (परमात्मा) में स्थित
-देखता है तथा उस (परमात्मा) से ही यह विस्तार हुआ जानता है, तब वह ब्रह्म
-को प्राप्त होता है।।
+॥13.31॥ यह पुरुष जब भूतों के पृथक् भावों को एक (परमात्मा) में स्थित देखता है तथा उस (परमात्मा) से ही यह विस्तार हुआ जानता है, तब वह ब्रह्म को प्राप्त होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जिस क्षण यह पुरुष भूतोंके पृथक्-पृथक् भावको एक परमात्मामें ही स्थित तथा उस परमात्मासे ही सम्पूर्ण भूतोंका विस्तार देखता है,[१_३०] उसी क्षण वह सच्चिदानन्दघन ब्रह्मको प्राप्त हो जाता है॥३०॥  
+सम्बन्ध—इस प्रकार आत्माको सब प्राणियोंमें समभावसे स्थित, निर्विकार और अकर्ता बतलाया जानेपर यह शंका होती है कि समस्त शरीरोंमें रहता हुआ भी आत्मा उनके दोषोंसे निर्लिप्त और अकर्ता कैसे रह सकता है; इस शंकाका निवारण करनेके लिये अब भगवान्—इस अध्यायके तीसरे श्लोकमें जो ‘यत्प्रभावश्च’ पदसे क्षेत्रज्ञका प्रभाव सुननेका संकेत किया गया था, उसके अनुसार—तीन श्लोकोंद्वारा आत्माके प्रभावका वर्णन करते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.31॥ जब वह इन सभी जीवों के विविध भावों को एक ही जगह स्थित देखता है (प्रकृति में) और उसी एक कारण से यह सारा विस्तार देखता है, तब वह ब्रह्म को प्राप्त हो जाता है ।
 </details>
 </details>
 

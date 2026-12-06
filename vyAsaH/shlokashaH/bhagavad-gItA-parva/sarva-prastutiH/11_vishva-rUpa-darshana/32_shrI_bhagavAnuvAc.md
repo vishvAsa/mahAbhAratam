@@ -18,7 +18,7 @@ title = "32 श्री भगवानुवाच"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/32_shrI_bhagavAnuvAc.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 श्री भगवानुवाच  
 कालोऽस्मि लोकक्षयकृत्प्रवृद्धो  
@@ -37,6 +37,20 @@ title = "32 श्री भगवानुवाच"
 
 (अभिनवगुप्तपाठे ३३)
 </details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+श्रीभगवानुवाच  
+कालोऽस्मि लोकक्षयकृत्प्रवृद्धो लोकान्समाहर्तुमिह प्रवृत्तः ।  
+ऋतेऽपि त्वा न भविष्यन्ति सर्वे येऽवस्थिताः प्रत्यनीकेषु योधाः ॥ ३२ ॥
+</details>
+
+<details><summary>मूलम् - नीलकण्ठ-पाठः</summary>
+
+श्रीभगवानुवाच —  
+कालोऽस्मि लोकक्षयकृत्प्रवृद्धो लोकान्समाहर्तुमिह प्रवृत्तः।  
+ऋतेऽपि त्वा न भविष्यन्ति सर्वे येऽवस्थिताः प्रत्यनीकेषु योधाः ॥३२॥
+</details>
 </details>
 
 </div>
@@ -49,6 +63,7 @@ title = "32 श्री भगवानुवाच"
 ॥11.32॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥11.32॥ **कालो ऽस्मि** इत्यादि-श्लोक-त्रयस्यार्थं सङ्कलय्यादौ सङ्गमयति -- **आश्रिते**त्यादिना।  
@@ -60,6 +75,7 @@ title = "32 श्री भगवानुवाच"
 श्री-भगवान् उवाच -- कलयति गणयतीति **कालः;** सर्वेषां धार्तराष्ट्र-प्रमुखानां राज-लोकानाम् आयुरवसानं गणयन्न् अहं तत्-क्षय-कृद् घोर-रूपेण **प्रवृद्धो** राज-**लोकान् समाहर्तुम्** आभिमुख्येन संहर्तुम् **इह प्रवृत्तो ऽस्मि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Lord said Kala (Time) is the calculator which calculates (Kalayati). Calculating the end of the lives of all those under the leadership of Dhrtarastra's sons, I am causing their destruction. Fully manifesting Myself with this fierce form, I have begun to destroy the hosts of kings.
@@ -87,6 +103,7 @@ The Lord said Kala (Time) is the calculator which calculates (Kalayati). Calcula
 अतो मत्-सङ्कल्पाद् एव **त्वाम् ऋते ऽपि** त्वद्-उद्योगम् ऋते ऽप्य् एते धार्तराष्ट्र-प्रमुखास् तव **प्रत्यनीकेषु ये ऽवस्थिता योधाः,** ते **सर्वे न भविष्यन्ति** विनङ्क्ष्यन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, by My will, even without you, namely, even without your effort, all these hostile warriors under the leadership of Dhrtarastra's sons, shall cease to be, i.e., will be destroyed.
@@ -107,6 +124,10 @@ Therefore, by My will, even without you, namely, even without your effort, all t
 <details><summary>Govindacharya</summary>
 
 ‘I am Time, the world-Effacer, come to do the work of destroying the worlds. Even without thee, none of the warriors in the hostile ranks shall be.’
+
+‘It is to put thee in mind that no effort on thy part is expected to put an end to this world of kings,—those, to commence with, that are ranged in Dhṛitarāshtra’s faction—, but I, am prepared to do this even before thee; and to remind thee of this is the assumption by Me of this terrific Form.’ The Blessed Lord continued:
+
+Kāla is derived from the root Kalayati=gaṇayati=to count or calculate. I am the Time which reckons when the life-time of Dhṛitarāshtra is going to expire, and similarly of other royal dignitaries. I am now manifest in this Awful Form in order to complete the work of their destruction, and (know) I am engaged in that work directly. By My mere fiat—no waiting for thy help—the Dhārtarāshtras, and other warriors ranged in opposition to thee shall meet ruin.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -503,6 +524,11 @@ also means mere presence of Krishna in front of them is enough to destroy them.
 
 willing, how much effort is needed to destroy the enemies after all? It is very very meager is the bhaava. So the basic thing is that Arjuna has to do his duty which is engaging in dharma yuddha. He has been given the ‘individual freedom’ for acting thus. But he alone, even if he acts, cannot achieve it without Bhagavan’s grace. So individual freedom and divine grace are both there. Bhagavan gives freedom to beings to act as per shastra. Every being knows that they are doing something right or wrong and have to decide themselves what to do. Bhagavan helps that to be taken to completion. Here Bhagavan is telling Arjuna that HE sankalpa is already there and Arjuna has to do his duty of engaging in war. Even if Arjuna is not there, the time of all those warriors has come to an end and they cannot live one second beyond what is Page 50 of 89 [[P51]] granted as Bhagavan’s calculcations never go wrong. This will also be explained more in further slokas.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(here, Kaala: - Time, means the Supreme Lord Sri-Krishna, who calculates the end of life of all created beings. This most famous verse was quoted by Robert Oppenheimer, often called as the father of the Atomic Weapon. He was the wartime Head of the Los-Alamos Laboratory, and also one of the Principal Scientists of the Manhattan project, to develop a Nuclear-weapon, to put an end to World-War II. It was on July 16, 1945, the first Nuclear weapon was detonated at Trinity test-site in New-Mexico, USA, and Dr.Oppenheimer quoted this most famous verse from Bhagavad-Gita, after the successful first Test-Explosion of a Nuclear Weapon).
+</details>
 </details>
 
 </div>
@@ -513,104 +539,114 @@ willing, how much effort is needed to destroy the enemies after all? It is very 
 <details><summary>शङ्करः</summary>
 
 ॥11.32॥ --,**कालः अस्मि लोक-क्षय-कृत्** लोकानां क्षयं करोतीति  
-लोक-क्षय-कृत् **प्रवृद्धः** वृद्धिं गतः।  
-यदर्थं प्रवृद्धः तत् श्रृणु -- **लोकान् समाहर्तुं** संहर्तुम् **इह** अस्मिन् काले **प्रवृत्तः।  
-ऋते ऽपि** विनापि **त्वा** त्वां **न भविष्यन्ति** भीष्म-द्रोण-कर्ण-प्रभृतयः **सर्वे;** येभ्यः  
-तव आशङ्का; **ये अवस्थिताः प्रत्यनीकेषु** अनीक-मनीकं प्रति प्रत्यनीकेषु प्रतिपक्ष-भूतेषु अनीकेषु **योधाः** योद्धारः॥  
-यस्मात् एवम्
---,
-</details>
+लोक-क्षय-कृत् **प्रवृद्धः** वृद्धिं गतः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.32॥ --,**कालः अस्मि लोकक्षयकृत्** लोकानां क्षयं करोतीति लोकक्षयकृत् **प्रवृद्धः** वृद्धिं गतः। यदर्थं प्रवृद्धः तत् श्रृणु -- **लोकान् समाहर्तुं** संहर्तुम् **इह** अस्मिन् काले **प्रवृत्तः। ऋतेऽपि** विनापि **त्वा** त्वां **न भविष्यन्ति** भीष्मद्रोणकर्णप्रभृतयः **सर्वे;** येभ्यः तव आशङ्का; **ये अवस्थिताः प्रत्यनीकेषु** अनीकमनीकं प्रति प्रत्यनीकेषु प्रतिपक्षभूतेषु अनीकेषु **योधाः** योद्धारः॥ यस्मात् एवम्
---,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.32 Asmi, I am; the loka-ksaya-krt, world-destroying; kalah, Time;
-pravrddhah, grown in stature. Hear the purpose for which I have grown in
-stature: I am iha, now; pravrttah, engaged; samahartum, in annihilating;
-lokan, the creatures. Api, even; rte tva, without you; sarve, all-from
-whom your apprehension had arisen; the yodhah, warriors-Bhisma, Drona,
-Karna and others; ye, who are; avasthitah, arrayed; pratyanikesu, in the
-connfronting armies-in every unit of the army confronting the other; na
-bhavisyanti, will cease to exist. Since this is so-
+11.32 Asmi, I am; the loka-ksaya-krt, world-destroying; kalah, Time; pravrddhah, grown in stature.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥11.32॥ श्रीभगवान् बोले -- मैं लोकोंका नाश करनेवाला बढ़ा हुआ काल हूँ।
-मैं जिसलिये बढ़ा हूँ वह सुन; इस समय मैं लोकोंका संहार करनेके लिये
-प्रवृत्त हुआ हूँ; इससे तेरे बिना भी ( अर्थात् तेरे युद्ध न करनेपर भी )
-ये सब भीष्म; द्रोण और कर्ण प्रभृति शूरवीर -- योद्धालोग जिनसे तुझे आशङ्का
-हो रही है एवं जो प्रतिपक्षियोंकी प्रत्येक सेनामें अलगअलग डटे हुए हैं --
-नहीं रहेंगे।  
-  
-,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.32॥ स्वयं यद् अर्था च स्व-प्रवृत्तिः तत् सर्वं भगवानुक्तवान् इत्याह --
-**श्री-भगवान् इति।** कालः क्रिया-शक्त्य्-उपहितः परमेश्वरः; अस्मिन्निति
-वर्तमान-युद्धोपलक्षितत्वं कालस्य विवक्षितम्।  
-लोक-संहारार्थं
-त्वत्-प्रवृत्ताव् अपि नासावर्थवती प्रतिपक्षाणां भीष्मादीनां मत्प्रवृत्तिं
-विना संहर्तुमशक्यत्वाद् इत्याशङ्क्याह -- **ऋते ऽपीति।**
+॥11.32॥ स्वयं यद् अर्था च स्व-प्रवृत्तिः तत् सर्वं भगवानुक्तवान् इत्याह -- **श्री-भगवान् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उलगङ्गळै अऴिप्पदऱ्काग पॆरिदाग विरुत्ति अडैन्द कालऩाग इरुक्किऱेऩ्। ऎदऩ् पॊरुट्टु नाऩ् पॆरुगि विरुत्ति अडैन्दु उळ्ळेऩ् ऎऩ्बदैक् केळ्। नाऩ् इन्द समयत्तिल् उलगङ्गळै सम्हारम् सॆय्वदऱ्काग ईडुबट्टुळ्ळेऩ्। आगैयाल् ऎन्द पीष् मर्, त्रोणर्, कर्णऩ् मुदलिय सूर वीरर्गळाय् ऎवर्गळिडत्तिल् उऩक्कु सन्देहमुळ्ळदो अन्द ऎदिरि सेऩैयिल् उळ्ळोर् अऩैवरैयुम् उऩ् सगायम् इल्लामले नासम् सॆय्दु विडुवेऩ्।
+
+</details>
+
+</details>
+
+  
+यदर्थं प्रवृद्धः तत् श्रृणु -- **लोकान् समाहर्तुं** संहर्तुम् **इह** अस्मिन् काले **प्रवृत्तः।  
+ऋते ऽपि** विनापि **त्वा** त्वां **न भविष्यन्ति** भीष्म-द्रोण-कर्ण-प्रभृतयः **सर्वे;** येभ्यः  
+तव आशङ्का; **ये अवस्थिताः प्रत्यनीकेषु** अनीक-मनीकं प्रति प्रत्यनीकेषु प्रतिपक्ष-भूतेषु अनीकेषु **योधाः** योद्धारः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hear the purpose for which I have grown in stature: I am iha, now; pravrttah, engaged; samahartum, in annihilating; lokan, the creatures. Api, even; rte tva, without you; sarve, all-from whom your apprehension had arisen; the yodhah, warriors-Bhisma, Drona, Karna and others; ye, who are; avasthitah, arrayed; pratyanikesu, in the connfronting armies-in every unit of the army confronting the other; na bhavisyanti, will cease to exist.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मैं जिसलिये बढ़ा हूँ वह सुन; इस समय मैं लोकोंका संहार करनेके लिये प्रवृत्त हुआ हूँ; इससे तेरे बिना भी ( अर्थात् तेरे युद्ध न करनेपर भी ) ये सब भीष्म; द्रोण और कर्ण प्रभृति शूरवीर -- योद्धालोग जिनसे तुझे आशङ्का हो रही है एवं जो प्रतिपक्षियोंकी प्रत्येक सेनामें अलगअलग डटे हुए हैं -- नहीं रहेंगे।   
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कालः क्रिया-शक्त्य्-उपहितः परमेश्वरः; अस्मिन्निति वर्तमान-युद्धोपलक्षितत्वं कालस्य विवक्षितम्। लोक-संहारार्थं त्वत्-प्रवृत्ताव् अपि नासावर्थवती प्रतिपक्षाणां भीष्मादीनां मत्प्रवृत्तिं विना संहर्तुमशक्यत्वाद् इत्याशङ्क्याह -- **ऋते ऽपीति।**
+
+</details>
+
+</details>
+
+  
+यस्मात् एवम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since this is so-
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इव्वाऱु
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.32॥ एवम् अर्जुनेन प्रार्थितो भगवान् उवाच -- **काल इति।**
-इहास्मिन् संग्रामे लोकान् समाहर्तुं भक्षितुं प्रवृत्तः प्रवृद्धो महान्
-लोक-क्षय-कृत् कालो नाम परमेश्वरो ऽस्मि।  
-यस्माद् एवं तस्मात् ऋते ऽपि त्वा त्वां
-विनापि सर्वे न भविष्यन्ति मरिष्यन्ति।  
+॥11.32॥ एवम् अर्जुनेन प्रार्थितो भगवान् उवाच -- **काल इति।** इहास्मिन् संग्रामे लोकान् समाहर्तुं भक्षितुं प्रवृत्तः प्रवृद्धो महान् लोक-क्षय-कृत् कालो नाम परमेश्वरो ऽस्मि।  
+यस्माद् एवं तस्मात् ऋते ऽपि त्वा त्वां विनापि सर्वे न भविष्यन्ति मरिष्यन्ति।  
 के ते सर्वे।  
-ये प्रत्यनीकेषु
-शत्रु सैन्येषु योधाः शूरा भीष्मादयो ऽवस्थितास् ते।
+ये प्रत्यनीकेषु शत्रु सैन्येषु योधाः शूरा भीष्मादयो ऽवस्थितास् ते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥11.32॥ एवं पृष्टः श्री-भगवानुवाच।  
-लोक-क्षयं करोतीति
-लोक-क्षयकृत्कालो ऽस्मि।  
+लोक-क्षयं करोतीति लोक-क्षयकृत्कालो ऽस्मि।  
 प्रवृद्धिं प्राप्तः।  
-इहास्मिन्काले।
-नन्विहास्मिंल्लोके संग्रामे वेत्याचार्यैः कुतो न व्याख्यातम् इति चेत्
-कालस्यैव प्रकृतत्वात् प्रधानत्वाच् च सर्वनाम्रश् च
-प्रधान-परामर्शित्व-नियमात् लोकान्सहर्तुं प्रवृत्तः।  
-किं सर्वे लोका न
-भविष्यन्तीत्यत आह।  
-ये सैन्यं प्रत्यवस्थिता भीष्मद्रोणादयस्ते सर्वे न
-भविष्यन्ति।  
-ननु मां युद्ध-कर्तारं विना कथं सर्वेषां नाश इति चेत्तत्राह।
-ऋते ऽपि त्वां त्वां त्वयि त्यक्त-युद्ध-व्यापारे सत्य् अपि मया कालरुपेणावश्यं
-विनाशनीया इति भावः।
+इहास्मिन्काले। नन्विहास्मिंल्लोके संग्रामे वेत्याचार्यैः कुतो न व्याख्यातम् इति चेत् कालस्यैव प्रकृतत्वात् प्रधानत्वाच् च सर्वनाम्रश् च प्रधान-परामर्शित्व-नियमात् लोकान्सहर्तुं प्रवृत्तः।  
+किं सर्वे लोका न भविष्यन्तीत्यत आह।  
+ये सैन्यं प्रत्यवस्थिता भीष्मद्रोणादयस्ते सर्वे न भविष्यन्ति।  
+ननु मां युद्ध-कर्तारं विना कथं सर्वेषां नाश इति चेत्तत्राह। ऋते ऽपि त्वां त्वां त्वयि त्यक्त-युद्ध-व्यापारे सत्य् अपि मया कालरुपेणावश्यं विनाशनीया इति भावः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.32॥ एवम् अर्जुनेन प्रार्थितो य स्वयं यद् अर्था च स्व-प्रवृत्तिस् तत् सर्वं
-त्रिभिः श्लोकैः श्री-भगवानुवाच -- कालो ऽस्मीत्यादिना।  
-कालः
-क्रिया-शक्त्य्-उपहितः सर्वस्य संहर्ता परमेश्वरो ऽस्मि भवामीदानीं प्रवृद्धो
-वृद्धिं गतः।  
+॥11.32॥ एवम् अर्जुनेन प्रार्थितो य स्वयं यद् अर्था च स्व-प्रवृत्तिस् तत् सर्वं त्रिभिः श्लोकैः श्री-भगवानुवाच -- कालो ऽस्मीत्यादिना।  
+कालः क्रिया-शक्त्य्-उपहितः सर्वस्य संहर्ता परमेश्वरो ऽस्मि भवामीदानीं प्रवृद्धो वृद्धिं गतः।  
 यदर्थं प्रवृत्तस्तच्छृणु।  
-लोकान् दुर्योधनादीन् समाहर्तुं
-सम्यगाहर्तुं भक्षयितुं प्रवृत्तो ऽहमिहास्मिन् काले।  
-मत्प्रवृत्तिं विना
-कथम् एवं स्याद् इति चेन्नेत्याह -- ऋते ऽपीति।  
-ऋते ऽपि त्वा त्वामर्जुनं
-योद्धारं विनापि त्वद्-व्यापारं विनापि मद्-व्यापारेणैव नभविष्यन्ति
-विनंक्ष्यन्ति।  
-सर्वे भीष्म-द्रोण-कर्ण-प्रभृतयो योद्धुमनर्हत्वेन संभाविता
-अन्ये ऽपि ये ऽवस्थिताः प्रत्यनीकेषु प्रतिपक्ष-सैन्येषु योधा योद्धारः
-सर्वे ऽपि मया हतत्वाद् एव नभविष्यन्ति।  
+लोकान् दुर्योधनादीन् समाहर्तुं सम्यगाहर्तुं भक्षयितुं प्रवृत्तो ऽहमिहास्मिन् काले।  
+मत्प्रवृत्तिं विना कथम् एवं स्याद् इति चेन्नेत्याह -- ऋते ऽपीति।  
+ऋते ऽपि त्वा त्वामर्जुनं योद्धारं विनापि त्वद्-व्यापारं विनापि मद्-व्यापारेणैव नभविष्यन्ति विनंक्ष्यन्ति।  
+सर्वे भीष्म-द्रोण-कर्ण-प्रभृतयो योद्धुमनर्हत्वेन संभाविता अन्ये ऽपि ये ऽवस्थिताः प्रत्यनीकेषु प्रतिपक्ष-सैन्येषु योधा योद्धारः सर्वे ऽपि मया हतत्वाद् एव नभविष्यन्ति।  
 तत्र तव व्यापारो ऽकिंचित्कर इत्य् अर्थः।
 </details>
 
@@ -657,6 +693,12 @@ bhavisyanti, will cease to exist. Since this is so-
 <details><summary>Mahadeva Sastri</summary>
 
 I am the mighty world-destroying Time, now engaged in destroying the worlds. Even without thee, none of the warriors arrayed in hostile armies shall live.
+
+The Blessed Lord said:
+
+Warriors; Bhîshma, Drona, Karṇa and others.
+
+Such being the case,
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -671,6 +713,16 @@ I am the mighty world-destroying Time, now engaged in destroying the worlds. Eve
 भीष्मद्रोणादयः, ते सर्वे त्वामृते विना ऽपि न भविष्यन्ति न जीविष्यन्ति, मत्-प्रातिकूल्यात् तवौदासीन्यमकिंचित्करमित्यर्थः ।  
 भीष्मादयो मयैव हता अपि निमित्त-मात्रं त्वं भवेत्याह—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+लोकानां चतुर्दशभुवनानां तज्जनानां च सर्वेषां क्षयं संहारं करोतीति तथोक्तः सोऽयं कालः ऽकालाय नमः कलविकरणायऽ इत्यादिश्रुतिप्रसिद्धः संकर्षणाख्यकालाग्निरुद्ररूपः परमेश्वरोऽहमस्मि । अनेन को भवानित्यस्योत्तरमुक्तम् । अथ किं कर्तुं प्रवृत्त इत्यस्योत्तरमाह— लोकानिति । लोकान्दुर्योधनादीन् इहास्मिन्काले समाहर्तुं नाशयितुं प्रवृद्धः प्रकर्षेण वृद्धिं गतः सन् प्रवृत्तोऽस्मि । तथा च त्वत्प्रवृत्त्यैवैषां नाश इति नेत्याह— ऋतेऽपि त्वामिति । प्रत्यनीकेषु प्रतिपक्षसैन्येषु अवस्थिता ये योधा भीष्मद्रोणादयः, ते सर्वे त्वामृते त्वां विनापि, त्वद्व्यापारमन्तरापीति यावत्; न भविष्यन्ति विनङ्क्ष्यन्ति ।  
+एवं च ऽदर्शयात्मानमव्ययम्ऽ इति प्रार्थितेन मया यदेतत्संहारप्रघानमत्युग्रं विश्वरूपं दर्शितम्, तत्तु निखिलघार्तराष्ट्रविनाशप्रदर्शनेन तव जयनिश्चयमुत्पाद्य त्वां युद्धे प्रवर्तयितुमित्येतदर्शयन्नाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+श्रीभगवान् आत्मानं स्वप्रवृत्तिं च प्रश्नोत्तरत्वेनाह-संजयो धृतराष्ट्रं प्रति । कालोऽस्मीति । हे पार्थ ! अहं कालः संहारकः प्रवृद्धः प्रकर्षेण वृद्धः वृद्धिं गतः अस्मि । कथंभूतः अहम् । लोकक्षयकृत् लोकानां ब्रह्मादिस्तंबपर्यंतानां क्षयः नाशः लोकक्षयं करोतीति तथोक्तः । ननु-इह किमर्थं प्रवृत्तोसीत्यत आह । अहं लोकान् समाहर्तुं नाशयितुं इह समये प्रवृत्तः प्राप्तः अस्मि । ननु-सर्वान् संहर्तुं प्रवृत्तोस्मि इति उक्तं किं ब्रह्मांडं संहर्तुं प्रवृत्तोसि मामपि किं संहरिष्यसि ? नेत्याह । त्वां ऋते त्वां विना सर्वेपि न भविष्यंति मरिष्यंति । तर्हि मां विना ब्रह्मांडवर्तिनः मरिष्यंति ? नेत्याह । इह युद्धे ये प्रसिद्धाः युद्धद्यंत इति योधाः योद्धारः प्रत्यनीकेषु सैन्यसमुदायेषु अवस्थिताः विद्यमानाः संति ते सर्वे मरिष्यंति ।
 </details>
 </details>
 
@@ -681,66 +733,36 @@ I am the mighty world-destroying Time, now engaged in destroying the worlds. Eve
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥11.32॥ कालशब्दो जगद्बन्धनच्छेदनज्ञानादिसर्वभगवद्धर्मवाची। कल बन्धने;
-कल च्छेदने; कल ज्ञाने;,कल कामधेनुरिति पठन्ति। प्रसिद्धश्च स शब्दो
-भगवति। नियतं कालपाशेन बद्धं शक्र विकत्थसे। अयं स पुरुषः श्यामो लोकस्य
-हरति प्रजाः। बद्ध्वा तिष्ठति मां रौद्रः पशुं रशनया यथा इति मोक्षधर्मे।
-विष्णुना बद्धो बलिर्वक्तिविष्णौ चाधीश्वरे (त्र्यधीश्वरे) चित्तं धारयन्
-(येत्) कालविग्रहे \[11।15।15\] इति भागवते। प्रवृद्धः परिपूर्णोऽनादिर्वा।
-ऋतं च सत्यं चाभीद्धात् \[ऋक्सं.8।8।49।1म.ना.6।1\] इति हि श्रुतिः। एतत्
-(इदं) महद्भूतम् \[बृ.उ.2।4।12\] इति च। प्र विष्णुरस्तु तवसः
-स्तवीयांस्त्वेषं ह्यस्य स्थविरस्य नाम \[ऋक्सं.5।6।25।3\] इति च; न तु
-वर्धनम्। नासौ जजान न मरिष्यति नैधतेऽसौ इति हि भागवते। यस्य दिव्यं हि
-तद्रूपं हीयते वर्धते न च इति मोक्षधर्मे। न कर्मणा \[बृ.उ.4।4।23\] इति तु
-कर्मणाऽपि न; किमु स्वयं इति। लोकान्समाहर्तुमिह विशेषेण प्रवृत्तः।
-भ्रात्रादींश्च ऋते इत्यपिशब्दः। प्रत्यनीकत्वं तु परस्परतया। सर्वेऽपि न
-भविष्यन्ति; अक्षौहिण्यादिभेदेन बहुवचनं युक्तम्।
+॥11.32॥ कालशब्दो जगद्बन्धनच्छेदनज्ञानादिसर्वभगवद्धर्मवाची। कल बन्धने; कल च्छेदने; कल ज्ञाने;,कल कामधेनुरिति पठन्ति। प्रसिद्धश्च स शब्दो भगवति। नियतं कालपाशेन बद्धं शक्र विकत्थसे। अयं स पुरुषः श्यामो लोकस्य हरति प्रजाः। बद्ध्वा तिष्ठति मां रौद्रः पशुं रशनया यथा इति मोक्षधर्मे। विष्णुना बद्धो बलिर्वक्तिविष्णौ चाधीश्वरे (त्र्यधीश्वरे) चित्तं धारयन् (येत्) कालविग्रहे \[11।15।15\] इति भागवते। प्रवृद्धः परिपूर्णोऽनादिर्वा। ऋतं च सत्यं चाभीद्धात् \[ऋक्सं.8।8।49।1म.ना.6।1\] इति हि श्रुतिः। एतत् (इदं) महद्भूतम् \[बृ.उ.2।4।12\] इति च। प्र विष्णुरस्तु तवसः स्तवीयांस्त्वेषं ह्यस्य स्थविरस्य नाम \[ऋक्सं.5।6।25।3\] इति च; न तु वर्धनम्। नासौ जजान न मरिष्यति नैधतेऽसौ इति हि भागवते। यस्य दिव्यं हि तद्रूपं हीयते वर्धते न च इति मोक्षधर्मे। न कर्मणा \[बृ.उ.4।4।23\] इति तु कर्मणाऽपि न; किमु स्वयं इति। लोकान्समाहर्तुमिह विशेषेण प्रवृत्तः। भ्रात्रादींश्च ऋते इत्यपिशब्दः। प्रत्यनीकत्वं तु परस्परतया। सर्वेऽपि न भविष्यन्ति; अक्षौहिण्यादिभेदेन बहुवचनं युक्तम्।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥11.32॥ एवं तर्हिकालोऽस्मि इत्युत्तरमयुक्तं धर्मानुक्तेरित्यत आह --
-**कालेति**। धर्मविशिष्टभगवद्वाचीत्यर्थः। कुत एतत् इत्यत आह -- **कलेति**।
-यथा कामधेनुः सर्वार्थान् ददाति तथाऽयमपि धातुः सर्वार्थवाचीत्यर्थः। तथा
-चास्मादण् कर्तरि घञ् वा। जगदिति योग्यतया सम्बध्यते। भवत्वयं
-बन्धनादिधर्मवद्वाची; भगवद्वाची तु कुतः अन्यत्र रूढत्वादित्यत आह --
-**प्रसिद्धश्चेति**। बद्धं मां प्रति विकत्थसे आत्मानं तु श्लाघसे। कः
-कालः। अयं कथम् श्यामः प्रजा हरति। बद्ध्वा तिष्ठति रौद्रश्चेति। अत्र कथं
-विष्णुवाचित्वनिश्चयः इत्यत आह -- **विष्णुनेति**। कालनामाविग्रहो यस्यासौ
-तथोक्तः। प्रवृद्ध इति कादाचित्की वृद्धिः प्रतीयतेऽत आह -- **प्रवृद्ध
-इति**। वृद्धिर्धात्वर्थः। सा च प्रशब्देन देशतः कालतश्च सदातनी
-विवक्षितेति भावः। अनादिरिति नित्यत्वस्याप्युपलक्षणम्। भूताधिकारे
-विहितस्य क्तस्य कुतः सार्वकालिकत्वं प्रयोगदर्शनादिति भावेनाह -- **ऋतं
-चेति**। इद्धाद्भूतमितिवदित्यर्थः। अत्रापि सार्वकालिकत्वानिश्चय इत्यतो
-भगवतो दीप्तेः सत्तायाश्च सदातनत्वे श्रुतिसद्भावादित्याह --
-**प्रविष्णुरिति**। विष्णुः -- तवसो देशकालपरिच्छिन्नात् सूर्यादेस्तेजसः
-स्तवीयान् अतिशयिततेजोरूपो भवति; अत एव ह्यस्य स्थविरस्यानादिकालीनस्य
-त्वेषमिति नाम असाधारण्येन हि व्यपदेशा भवन्तीत्यर्थः। अस्त्वेवं तथापि
-प्रागल्पः सन्निदानीं वृद्धिङ्गत इत्यत्रार्थः किं न स्यात् इत्यत आह --
-**नत्विति**। तुशब्दो विशेषणार्थः। विक्रियारूपं वर्धन
-प्रवृद्धशब्दप्रवृत्तिनिमित्तं न भवति। भगवति भावविकाराणां
-प्रतिषिद्धत्वात्। भगवतो विक्रियारूपवृद्ध्यभावेऽपि तद्रूपस्य भवत्विति
-तत्राह -- **यस्येति**। ननु न कर्मणा वर्धते नो कनीयान् इति श्रुतौ
-कर्मनिमित्तवृद्धिप्रतिषेधनात् वृद्धिमात्रमस्तीति ज्ञायते; अन्यथा
-विशेषणवैयर्थ्यात्। तथा च सत्प्रतिपक्षमुक्तवाक्यमित्यत आह -- **नेति**। न
-कर्मणा इति विशेषनिषेधस्तु वृद्धिलक्षणविक्रियाकारणत्वेन सम्भावितेन
-कर्मणाऽपि यदा न वर्धते; तदा स्वयं कर्मण विना न वर्धत इति किमु वक्तव्यम्
-इति वृद्धिलक्षणविक्रियाकारणत्वमात्रनिषेधाय
-कैमुत्यप्रदर्शनार्थमित्यन्यथोपपन्नमित्यर्थः। ननु सर्वत्र भगवानेव लोकानां
-संहर्ता तस्मात्इह इति व्यर्थमित्यत आह -- **लोका**निति।
-युगपद्बहून्प्रत्यक्षत एवेति विशेषेण युधिष्ठिरादीनामवशिष्टत्वात्
-कथंत्वामृते इत्येवोक्तं इत्यत आह -- **भ्रात्रादींश्चेति**। अपिशब्दो
-द्योतयतीति शेषः। अस्मत्प्रतिकूलेष्वनीकेषु अवस्थिता योधा न
-भविष्यन्तीत्युक्ते का पाण्डवादीनां प्राप्तिर्येनऋतेऽपि त्वा इत्युच्यत
-इत्यत आह -- **प्रत्यनीकत्वमिति**। सेनाद्वयस्यापीति शेषः। कुत एवं
-व्याख्यानं इत्यत आह -- **सर्वेऽपीति**। सेनाद्वयगता अपीत्यर्थः।
-प्रत्यनीकेष्विति बहुवचनं कथं इत्यत आह -- **अक्षौहिणीति**। भेदेन
-बहुत्वेन।
+॥11.32॥ एवं तर्हिकालोऽस्मि इत्युत्तरमयुक्तं धर्मानुक्तेरित्यत आह -- **कालेति**। धर्मविशिष्टभगवद्वाचीत्यर्थः। कुत एतत् इत्यत आह -- **कलेति**। यथा कामधेनुः सर्वार्थान् ददाति तथाऽयमपि धातुः सर्वार्थवाचीत्यर्थः। तथा चास्मादण् कर्तरि घञ् वा। जगदिति योग्यतया सम्बध्यते। भवत्वयं बन्धनादिधर्मवद्वाची; भगवद्वाची तु कुतः अन्यत्र रूढत्वादित्यत आह -- **प्रसिद्धश्चेति**। बद्धं मां प्रति विकत्थसे आत्मानं तु श्लाघसे। कः कालः। अयं कथम् श्यामः प्रजा हरति। बद्ध्वा तिष्ठति रौद्रश्चेति। अत्र कथं विष्णुवाचित्वनिश्चयः इत्यत आह -- **विष्णुनेति**। कालनामाविग्रहो यस्यासौ तथोक्तः। प्रवृद्ध इति कादाचित्की वृद्धिः प्रतीयतेऽत आह -- **प्रवृद्ध इति**। वृद्धिर्धात्वर्थः। सा च प्रशब्देन देशतः कालतश्च सदातनी विवक्षितेति भावः। अनादिरिति नित्यत्वस्याप्युपलक्षणम्। भूताधिकारे विहितस्य क्तस्य कुतः सार्वकालिकत्वं प्रयोगदर्शनादिति भावेनाह -- **ऋतं चेति**। इद्धाद्भूतमितिवदित्यर्थः। अत्रापि सार्वकालिकत्वानिश्चय इत्यतो भगवतो दीप्तेः सत्तायाश्च सदातनत्वे श्रुतिसद्भावादित्याह -- **प्रविष्णुरिति**। विष्णुः -- तवसो देशकालपरिच्छिन्नात् सूर्यादेस्तेजसः स्तवीयान् अतिशयिततेजोरूपो भवति; अत एव ह्यस्य स्थविरस्यानादिकालीनस्य त्वेषमिति नाम असाधारण्येन हि व्यपदेशा भवन्तीत्यर्थः। अस्त्वेवं तथापि प्रागल्पः सन्निदानीं वृद्धिङ्गत इत्यत्रार्थः किं न स्यात् इत्यत आह -- **नत्विति**। तुशब्दो विशेषणार्थः। विक्रियारूपं वर्धन प्रवृद्धशब्दप्रवृत्तिनिमित्तं न भवति। भगवति भावविकाराणां प्रतिषिद्धत्वात्। भगवतो विक्रियारूपवृद्ध्यभावेऽपि तद्रूपस्य भवत्विति तत्राह -- **यस्येति**। ननु न कर्मणा वर्धते नो कनीयान् इति श्रुतौ कर्मनिमित्तवृद्धिप्रतिषेधनात् वृद्धिमात्रमस्तीति ज्ञायते; अन्यथा विशेषणवैयर्थ्यात्। तथा च सत्प्रतिपक्षमुक्तवाक्यमित्यत आह -- **नेति**। न कर्मणा इति विशेषनिषेधस्तु वृद्धिलक्षणविक्रियाकारणत्वेन सम्भावितेन कर्मणाऽपि यदा न वर्धते; तदा स्वयं कर्मण विना न वर्धत इति किमु वक्तव्यम् इति वृद्धिलक्षणविक्रियाकारणत्वमात्रनिषेधाय कैमुत्यप्रदर्शनार्थमित्यन्यथोपपन्नमित्यर्थः। ननु सर्वत्र भगवानेव लोकानां संहर्ता तस्मात्इह इति व्यर्थमित्यत आह -- **लोका**निति। युगपद्बहून्प्रत्यक्षत एवेति विशेषेण युधिष्ठिरादीनामवशिष्टत्वात् कथंत्वामृते इत्येवोक्तं इत्यत आह -- **भ्रात्रादींश्चेति**। अपिशब्दो द्योतयतीति शेषः। अस्मत्प्रतिकूलेष्वनीकेषु अवस्थिता योधा न भविष्यन्तीत्युक्ते का पाण्डवादीनां प्राप्तिर्येनऋतेऽपि त्वा इत्युच्यत इत्यत आह -- **प्रत्यनीकत्वमिति**। सेनाद्वयस्यापीति शेषः। कुत एवं व्याख्यानं इत्यत आह -- **सर्वेऽपीति**। सेनाद्वयगता अपीत्यर्थः। प्रत्यनीकेष्विति बहुवचनं कथं इत्यत आह -- **अक्षौहिणीति**। भेदेन बहुत्वेन।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 The blessed Lord said: I am Kâla, the destroyer of the world, perfect and all-pervading; to destroy these people I have come here; except thee all these will cease to be, viz., the warriors who are arrayed in the opposing armies.
+
+V. Kāla : (from a root Kala having several meanings) (1) full of or perfect in every kind of excellence; (2) one that binds down the world, destroys it, enlightens it and so on. Pravriddha: (1) One without beginning or end, (2) pervading all time and space; hence perfect. Except thee: includes some others also, all the Pandavas, Asvatthama, Kritavarma, and Kripa. Opposing armies: the plural is with reference to the many Akshowhinis or myriads on both sides. (32.)
+
+A. In the second Adhyaya when Arjuna expressed his doubt as to the victory he has been told that in spite of the doubt it was worth fighting, since victorious or vanquished he is sure to gain fame on earth or Svarga after death. Now he is urged to go to fight, since the result or victory cannot be doubted.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘कालोऽस्मि’ इत्यादिश्लोकत्रयाक्षरार्थस्तु एवमर्थितस्य भगवत उत्तरमिदम्– भगवानुवाच– कालोऽस्मीत्यादि ॥ कालशब्दो जगद्बन्धनच्छेदनज्ञानादिनाना-धर्मविशिष्टभगवद्वाची । ‘उग्ररूपः किमर्थः’ इति प्रश्नस्य परिहारः– लोकक्षयकृदिति ॥ प्रवृद्धः वृद्धेर्धात्वर्थत्वेऽपि साऽत्र देशतः कालतश्च सदातनी विवक्षितेति परिपूर्णो ऽनादिनित्य इति वा । लोकस्य क्षयकृद्भवान् इह युद्धमण्डले विद्यमानान् जनान् युगपद्बहून् प्रत्यक्षत एव संहर्तुं प्रवृत्तोऽस्मीत्यत ‘इह’ इति विशेषोक्तिः । पार्थानामपि संहरणे किं प्रवृत्तः ? नेत्युच्यते– ऋतेऽपीति ॥ त्वां धर्मादिपाण्डवान्, अश्वत्थामानम्, कृतवर्माणं च ऋते इति समुच्चयार्थोऽपि-शब्दः । त्वा त्वाम्् ऋते इत्यत्र, ‘ऋते द्वितीया च’ इति चान्द्रसूत्राद् द्वितीया । ‘प्रत्यनीकेषु’ इत्यत्र सेनाद्वयस्यापि प्रत्यनीकत्वं परस्परतयाऽवगन्तव्यम् । अक्षोहिण्यादीनां बहुत्वाद् बहुवचनम् । सर्वे योद्धारः सेनाद्वयगता अपि ॥ ३२ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" कालः कलितसम्पूर्णसद्गुणत्वाज्जनार्दनः । संहारात् सर्ववित्त्वाद्वा सर्वविद्रावणेन वा ॥ " इति महावाराहे । अपिशब्देन भ्रात्रादीनप्यृते ॥ ३२-३३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+कालयतीति कालः। जगत्वकलयनस्य संस्थानस्योत्पत्तिलयादेश्च कर्ता प्रकर्षेण वृद्धः = परिपूर्णः, अनादिनित्यो वा। लोकानां क्षयकृत् सदा क्षयकर्ताऽपीदानीं युगपद्वहून् दुर्योधनादीन् प्रत्यक्षेण संहर्तुमिह प्रवृत्तः। उग्ररूपं किमर्थम् ? इति प्रश्नपरिहारायोक्तम् - लोकक्षयकृदिति॥ उक्तमुपपादयति - ऋतेऽपीति॥ अपिपदात् ते भ्रात्रादीनपि विनेत्यर्थः¹ अष्टादशाक्षोहिणीरूपेषु प्रत्यनीकेषु प्रतिपक्षभूतेष्वनीकेषु सैन्येषु येऽवस्थिताः ते सर्वे अपि न भविष्यन्ति न स्थास्यन्ति, किन्तु मरिष्यन्तीत्यर्थः। भीष्मद्रोणादयो ये योद्धुमनर्हत्वेन त्वयोक्ताः, ते मयैव निहताः। तत्र विषादं मा कार्षीरित्याह - तस्मादिति॥
 </details>
 </details>
 
@@ -785,33 +807,12 @@ The blessed Lord said: I am Kâla, the destroyer of the world, perfect and all-p
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.32॥ एवं प्रार्थितः श्रीभगवानुवाच -- कालोऽस्मीति त्रिभिः।
-योऽधुनाऽऽविर्भूतः स कालोऽहम्। चतुर्धा ह्यहं
-अक्षरकालकर्मस्वभावभेदादित्यक्षरमपि लेलिहानत्वादिधर्मवत्त्वेन लिङ्गेन मां
-कालरूपमवेहि। यथोक्तं श्रीभागवते -- अन्तः पुरुषरूपेण कालरूपेण यो बहिः।
-समन्वेत्येष सत्त्वेन (सत्त्वानां) भगवानात्ममायया। तथावीर्याणि
-तस्याखिलदेहभाजामन्तर्बहिः पूरुषकालरूपैः। प्रयच्छतो मृत्युमुतामृतं च
-मायामनुष्यस्य वदस्व विद्वन् \[भाग.10।1।7\] कालरूपतयाऽसुरावेशिनां
-मृत्युहेतुरित्याह -- लोकानसुरावेशिन इह समाहर्त्तुं प्रवृत्त इति। अयमेव
-सङ्कर्षणभावः प्रदर्श्यते भगवता। संहारको हि सङ्कर्षणव्यूहः तत्केशस्य
-भगवत्स्वरूपेऽवतरणं भूमौ भारहरणार्थमिति भारते निरूप्यते। तथा च
-भूभारभूतानामेव संहारकः कालः प्रवृत्तोऽस्मि। ऋतेऽपि त्वां इत्युपलक्षणं
-मदनुगृहीतान्विना सर्वान्समाहर्तुं प्रवृत्तोऽस्मीत्यर्थः। त्वा
-हनननिमित्तभूतं विना न जीविष्यन्तीति वा सम्बन्धः। हे पार्थ त्वया न
-हन्तव्याश्चेन्मया कालरूपेण तु ग्रस्ताः तिरोभावं यास्यन्तीत्यभिप्रायेणन
-भविष्यन्ति इति प्रत्युक्तम्।
+॥11.32॥ एवं प्रार्थितः श्रीभगवानुवाच -- कालोऽस्मीति त्रिभिः। योऽधुनाऽऽविर्भूतः स कालोऽहम्। चतुर्धा ह्यहं अक्षरकालकर्मस्वभावभेदादित्यक्षरमपि लेलिहानत्वादिधर्मवत्त्वेन लिङ्गेन मां कालरूपमवेहि। यथोक्तं श्रीभागवते -- अन्तः पुरुषरूपेण कालरूपेण यो बहिः। समन्वेत्येष सत्त्वेन (सत्त्वानां) भगवानात्ममायया। तथावीर्याणि तस्याखिलदेहभाजामन्तर्बहिः पूरुषकालरूपैः। प्रयच्छतो मृत्युमुतामृतं च मायामनुष्यस्य वदस्व विद्वन् \[भाग.10।1।7\] कालरूपतयाऽसुरावेशिनां मृत्युहेतुरित्याह -- लोकानसुरावेशिन इह समाहर्त्तुं प्रवृत्त इति। अयमेव सङ्कर्षणभावः प्रदर्श्यते भगवता। संहारको हि सङ्कर्षणव्यूहः तत्केशस्य भगवत्स्वरूपेऽवतरणं भूमौ भारहरणार्थमिति भारते निरूप्यते। तथा च भूभारभूतानामेव संहारकः कालः प्रवृत्तोऽस्मि। ऋतेऽपि त्वां इत्युपलक्षणं मदनुगृहीतान्विना सर्वान्समाहर्तुं प्रवृत्तोऽस्मीत्यर्थः। त्वा हनननिमित्तभूतं विना न जीविष्यन्तीति वा सम्बन्धः। हे पार्थ त्वया न हन्तव्याश्चेन्मया कालरूपेण तु ग्रस्ताः तिरोभावं यास्यन्तीत्यभिप्रायेणन भविष्यन्ति इति प्रत्युक्तम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.32॥ एवं विज्ञप्तः सन् श्रीभगवान् उवाच -- कालोऽस्मीति त्रयेण।
-लोकक्षयकृत् लोकानां विनाशकः प्रवृद्धः ऊर्जितः; लोकान् प्राणिनः; इह
-बाह्यतः समाहर्तुं संहर्तुं स्वलीनान् कर्तुं प्रवृत्तः कालोऽस्मि।
-यद्दशनान्तरेषु योधास्त्वया दृष्टास्तत्कालात्मकं मत्स्वरूपमिति भावः।
-त्वां द्रष्टारं मत्कृपापात्रं ऋते विना प्रत्यनीकेषु अनीकानि
-प्रत्यवस्थिताः ये योधास्ते सर्वेऽपि न भविष्यन्ति न स्थास्यन्तीति। यतोऽहं
-कालरूपः सर्वसंहारार्थं प्रवृत्तोऽस्मि। त्वां ऋते सर्वे न
-भविष्यन्तीत्युक्त्या त्वदर्थमेवैते मारिता इति ज्ञापितम्।
+॥11.32॥ एवं विज्ञप्तः सन् श्रीभगवान् उवाच -- कालोऽस्मीति त्रयेण। लोकक्षयकृत् लोकानां विनाशकः प्रवृद्धः ऊर्जितः; लोकान् प्राणिनः; इह बाह्यतः समाहर्तुं संहर्तुं स्वलीनान् कर्तुं प्रवृत्तः कालोऽस्मि। यद्दशनान्तरेषु योधास्त्वया दृष्टास्तत्कालात्मकं मत्स्वरूपमिति भावः। त्वां द्रष्टारं मत्कृपापात्रं ऋते विना प्रत्यनीकेषु अनीकानि प्रत्यवस्थिताः ये योधास्ते सर्वेऽपि न भविष्यन्ति न स्थास्यन्तीति। यतोऽहं कालरूपः सर्वसंहारार्थं प्रवृत्तोऽस्मि। त्वां ऋते सर्वे न भविष्यन्तीत्युक्त्या त्वदर्थमेवैते मारिता इति ज्ञापितम्।
 </details>
 </details>
 
@@ -821,13 +822,45 @@ The blessed Lord said: I am Kâla, the destroyer of the world, perfect and all-p
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.32॥ एवं प्रार्थितः सन् श्रीभगवानुवाच **-- कालोऽस्मीति त्रिभिः।**
-लोकानां क्षयकर्ता प्रवृद्धोऽत्युग्रः कालोऽस्मि। लोकान्प्राणिनः
-संहर्तुमिह लोके प्रवृत्तोऽस्मि। अतः। ऋतेऽपि त्वामिति। त्वां हन्तारं
-विनापि न भविष्यन्ति न जीविष्यन्ति। यद्यपि त्वया न हन्तव्या एते तथापि मया
-कालात्मना ग्रस्ताः सन्तो मरिष्यन्त्येव। के ते। प्रत्यनीकेषु
-अनीकान्यनीकानि प्रति भीष्मद्रोणादीनां सर्वासु सेनासु ये
-योद्धारोऽवस्थितास्ते सर्वेऽपि।
+॥11.32॥ एवं प्रार्थितः सन् श्रीभगवानुवाच **-- कालोऽस्मीति त्रिभिः।** लोकानां क्षयकर्ता प्रवृद्धोऽत्युग्रः कालोऽस्मि। लोकान्प्राणिनः संहर्तुमिह लोके प्रवृत्तोऽस्मि। अतः। ऋतेऽपि त्वामिति। त्वां हन्तारं विनापि न भविष्यन्ति न जीविष्यन्ति। यद्यपि त्वया न हन्तव्या एते तथापि मया कालात्मना ग्रस्ताः सन्तो मरिष्यन्त्येव। के ते। प्रत्यनीकेषु अनीकान्यनीकानि प्रति भीष्मद्रोणादीनां सर्वासु सेनासु ये योद्धारोऽवस्थितास्ते सर्वेऽपि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/32_shrI_bhagavAnuvAc.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवम् अर्थितो भगवान् उवाच कालो ऽस्मीति । प्रवृद्धो व्यापी ।
+
+यस्य ब्रह्म च क्षत्रं च उभे भवत ओदनः ।  
+मृत्युर् यस्योपसेचनं क इत्था वेद यत्र सः ॥ [कठु १।२।२५]
+
+इति श्रुत्या यः कीर्त्यते स कालो ऽहम् इत्य् अर्थः । इह समये लोकान् दुर्योधनादीन् समाहर्तुं ग्रसितुं प्रवृत्तं मां मत्-प्रवृत्ति-फलं च जानीहि । त्वाम् अपि युधिष्ठिरादींश् च ऋते सर्वे न भविष्यन्ति न जीविष्यन्ति । यद् वा, ननु रणान् निवृत्ते मयि तेषां कथं क्षयः स्याद् इति चेत् तत्राह ऋते ऽपीति । त्वां योधारम् ऋते त्वद्-युद्ध-व्यापारं विनापि सर्वे न भविष्यन्ति मरिष्यन्त्य् एव कालात्मना मया तेषां आयुर्-हरणात् । के ते सर्वे इत्य् आह प्रत्यनीकेषु परम्परयोर् ये भीष्मादयो ऽवस्थिताः । युद्धान् निवृत्तस्य तव तु स्वधर्म-च्युतिर् एव भवेद् इति ॥३२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/32_shrI_bhagavAnuvAc.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं प्रार्थितः स्वस्य घोररूपस्य प्रवृत्तिनिमित्तं ज्ञापयन् श्रीभगवानुवाच-कालोऽस्मीति । कलयति गणयति लोकानामवसानमिति कालः सोऽहमस्मि । अत एव लोकक्षयकृत् प्रवृद्धः स्वशक्तिसामर्थ्येन वृद्धिं गतः । किं कर्तुं तव प्रवृत्तिरित्यस्योत्तरमाह-लोकान्दुर्योधनादीन् जनान्समाहर्तुं भक्षयितुमिहास्मिन्समये प्रवृत्तोऽस्मि । अत ऋतेऽपि त्वामर्जुनं योद्धारमृतेऽपि त्वदुद्योगं विनाऽपि मत्संकल्पादेव प्रत्यनीकेषु प्रतिपक्षसैन्येषु ये योधा योद्धारो भीष्मद्रोणकर्णप्रभृतयोऽवस्थितास्ते सर्वेऽपि न भविष्यन्ति विनङ्क्ष्यन्तीत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवं पृष्टो भगवानुवाच । अहं लोकक्षयकृत् लोकप्रलयकारी प्रवृद्धः प्रकर्षेण वृद्धिं गतः कालोऽस्मि । अहमेव प्रलयाधिकारी कालरुद्रोऽस्मि । इह इदानीं लोकान् समस्तान् समाहर्तुं संहर्तुः प्रवृत्तः भूभारावअधुना महायुद्धे समागताः सर्व एते योधा कालवशङ्गता एव वर्तन्ते । एते सर्वे विष्णुरूपे मय्येवैतावता कालेन निवसन्तो व्यवहरन्तश्च अन्ते भीकरे कालरुद्रे मयि प्रविशन्ति । अतः प्रत्यनीकेषु आसु प्रतिपक्षसेनासु ये योधा वीरा अवस्थितास्ते सर्वे त्वां ऋतेऽपि विनापि न भविष्यन्ति न जिवीष्यन्ति । तेषां विनाशकालः सन्निहितः । तदर्थमेव तेऽत्र समागताः । अहमप्येमयैवैतेऽधुना निहन्यन्ते । एतेषां हननरूपं घोरं कार्यं मदीयमेव ।  
+इदं सर्वं त्वयैव क्रियत इति भ्रान्त्या त्वं विषण्णोऽसि । एतादृशेऽपरिहार्ये विषये तव विषादो न युज्यते । जगद्व्यापारे तावत् अवान्तरोऽपि प्रलयः महत्तरः कार्यः । स तु संपूर्णं मदधीन एव । तत्र विचारणा न कार्यैव त्वादृशैर्जीवैः । हृदये तिष्ठन्नीश्वरः यथा यादृशे कर्मणि त्वां प्रेरयति तथा तादृश एव कर्मणि त्वया कर्तव्य दृष्ट्या निमित्तमात्रं प्रवर्तितव्यम् । मरणशीला एव जनाः अस्मिन् युद्धे मत्प्रेरणया समुपस्थिताः ।  
+तेषां योगक्षेमनिर्वहणं नैकव्यक्ति-संबद्धं अपि तु सर्वझेश्वरसंबद्धमित्यंशं भगवानत्र स्पष्टयति ॥ ३२ ॥
+</details>
 
 </details>
 
@@ -853,32 +886,87 @@ The blessed Lord said: I am Kâla, the destroyer of the world, perfect and all-p
 
 <details><summary>शङ्करनारायणः</summary>
 
-11.32. The Bhagavat said I am the Time, the world-destroyer, engaged here in withdrawing the worlds that are overgrown; even without you
-(your fighting) all the warriors, standing in the rival armies, would cease to be.
+11.32. The Bhagavat said I am the Time, the world-destroyer, engaged here in withdrawing the worlds that are overgrown; even without you (your fighting) all the warriors, standing in the rival armies, would cease to be.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.32 The Blessed Lord said I am the full-grown world-destroying Time,
-now engaged in destroying the worlds. Even without thee, none of the warriors arrayed in the hostile armies shall live.
+11.32 The Blessed Lord said I am the full-grown world-destroying Time, now engaged in destroying the worlds. Even without thee, none of the warriors arrayed in the hostile armies shall live.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.32 कालः time; अस्मि (I) am; लोकक्षयकृत् worlddestroying; प्रवृद्धः
-fullgrown; लोकान् the worlds; समाहर्तुम् to destroy; इह here; प्रवृत्तः
-engaged; ऋते without; अपि also; त्वाम् thee; न not; भविष्यन्ति shall live; सर्वे all; ये these; अवस्थिताः arrayed; प्रत्यनीकेषु in hostile armies; योधाः warriors.Commentary Even without thee Even if thou; O Arjuna; wouldst not fight; these warriors are doomed to die under My dispensation. I am the alldestroying Time. I have already slain them.
-You have seen them dying. Therefore thy instrumentality is not of much importance.Such being the case; therefore; stand up and obtain fame.
+11.32 कालः time; अस्मि (I) am; लोकक्षयकृत् worlddestroying; प्रवृद्धः fullgrown; लोकान् the worlds; समाहर्तुम् to destroy; इह here; प्रवृत्तः engaged; ऋते without; अपि also; त्वाम् thee; न not; भविष्यन्ति shall live; सर्वे all; ये these; अवस्थिताः arrayed; प्रत्यनीकेषु in hostile armies; योधाः warriors.Commentary Even without thee Even if thou; O Arjuna; wouldst not fight; these warriors are doomed to die under My dispensation. I am the alldestroying Time. I have already slain them. You have seen them dying. Therefore thy instrumentality is not of much importance.Such being the case; therefore; stand up and obtain fame.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said : I am the terrible Time, the destroyer of people, and am here proceeding to destroy them; even without you, all these warriors in every division shall cease to be.
+
+Being thus prayed to, the Blessed Lord said in three verses beginning with: I am etc. I am the terrible, fierce, Time, the destroyer of people; and am here, in this world, proceeding to destroy them, the people. Even without you, as their slayer, they shall cease to be, to live. Even though they are not to be slain by you, yet, being devoured by Me, as Time, they will surely die. Who are they? All these warriors in every division, in the entire army under Bhishma, Drona and others.
 </details>
 
 <details><summary>Telang</summary>
 
 Even without you, the warriors standing in the adverse hosts, shall all cease to be.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: I am the mighty world-destroying Time, here made manifest for the purpose of infolding the world. Even without thee, none of the warriors arrayed in the hostile armies shall live.
+
+> *Note:* Even without thee &c.—Even without thy instrumentality, i.e., even if thou, O Arjuna, wouldst not fight, the end of all these warriors is inevitable, because I as the all-destroying Time have already killed them; so thy instrumentality in that work is insignificant.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(11.32–34)*
+
+Who? awful Deity!  
+I bow myself to Thee,  
+Namostu Te, Devavara! Prasid!  
+O Mightiest Lord! rehearse  
+Why hast Thou face so fierce?  
+Whence doth this aspect horrible proceed?  
+Krishna. Thou seest Me as Time who kills,  
+Time who brings all to doom,  
+The Slayer Time, Ancient of Days, come hither to consume;  
+Excepting thee, of all these hosts of hostile chiefs arrayed,  
+There stands not one shall leave alive the battlefield! Dismayed  
+No longer be! Arise! obtain renown! destroy thy foes!  
+Fight for the kingdom waiting thee when thou hast vanquished those.  
+By Me they fall- not thee! the stroke of death is dealt them now,  
+Even as they show thus gallantly; My instrument art thou!  
+Strike, strong-armed Prince, at Drona! at Bhishma strike! deal death  
+On Karna, Jyadratha; stay all their warlike breath!  
+'Tis I who bid them perish! Thou wilt but slay the slain;  
+Fight! they must fall, and thou must live, victor upon this plain!  
+Sanjaya. Hearing mighty Keshav's word,  
+Trembling that helmed Lord  
+Clasped his lifted palms, and- praying  
+Grace of Krishna- stood there, saying,  
+With bowed brow and accents broken,  
+These words, timorously spoken:  
+Arjuna. Worthily, Lord of Might!  
+The whole world hath delight  
+In Thy surpassing power, obeying Thee;  
+The Rakshasas, in dread  
+At sight of Thee, are sped  
+To all four quarters; and the company
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Time am I, laying desolate the world, Made manifest on earth to slay mankind ! Not one of all these warriors ranged for strife Escapeth death; thou shalt alone survive.(32)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+Time am I, laying desolate the world, Made manifest on earth to slay mankind! Not one of all these warriors ranged for strife Escapeth death; thou shalt alone survive. (32)
+
+**कालः** time; **अस्मि** (I) am; **लोकक्षयकृत् = लोकानाम् क्षयं करोति इति** of the worlds, destruction, makes, thus; **प्रवृद्धः** vast; **लोकान्** the worlds; **समाहर्तुम्** to annihilate; **इह** here; **प्रवृत्तः** come forth; **ऋते** without; **अपि** also; **त्वां** thee; **न** not; **भविष्यंति** shall be; **सर्वे** all; **ये** these; **अवस्थिताः** arranged; **प्रत्यनीकेषु** in the rival-armies; **योधाः** warriors.
 </details>
 </details>
 
@@ -889,59 +977,33 @@ Even without you, the warriors standing in the adverse hosts, shall all cease to
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.32।। श्रीभगवान् बोले -- मैं सम्पूर्ण लोकोंका क्षय करनेवाला बढ़ा हुआ
-काल हूँ और इस समय मैं इन सब लोगोंका संहार करनेके लिये यहाँ आया हूँ।
-तुम्हारे प्रतिपक्षमें जो योद्धालोग खड़े हैं, वे सब तुम्हारे युद्ध किये
-बिना भी नहीं रहेंगे।
+॥11.32॥ श्रीभगवान् बोले -- मैं सम्पूर्ण लोकोंका क्षय करनेवाला बढ़ा हुआ काल हूँ और इस समय मैं इन सब लोगोंका संहार करनेके लिये यहाँ आया हूँ। तुम्हारे प्रतिपक्षमें जो योद्धालोग खड़े हैं, वे सब तुम्हारे युद्ध किये बिना भी नहीं रहेंगे।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.32।।***व्याख्या --***\[भगवान्का विश्वरूप विचार करनेपर बहुत विलक्षण
-मालूम देता है; क्योंकि उसको देखनेमें अर्जुनकी दिव्यदृष्टि भी पूरी तरहसे
-काम नहीं कर रही है और वे विश्वरूपको कठिनतासे देखे जानेयोग्य बताते हैं --
+॥11.32॥***व्याख्या --***\[भगवान्का विश्वरूप विचार करनेपर बहुत विलक्षण मालूम देता है; क्योंकि उसको देखनेमें अर्जुनकी दिव्यदृष्टि भी पूरी तरहसे काम नहीं कर रही है और वे विश्वरूपको कठिनतासे देखे जानेयोग्य बताते हैं --
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.32।। किसी वस्तु की एक अवस्था का नाश किये बिना उसका नवनिर्मांण नहीं
-हो सकता। निरन्तर नाश की प्रक्रिया से ही जगत् का निर्माण होता है। बीते
-हुये काल के शवागर्त से ही वर्तमान आज की उत्पत्ति हुई है। इस रचनात्मक
-विनाश के पीछे जो शक्ति दृश्य रूप में कार्य कर रही है वही मूलभूत शक्ति है
-जो प्राणियों के जीवन के ऊपर शासन कर रही है। भगवान् श्रीकृष्ण यहाँ स्वयं
-का परिचय लोक संहारक महाकाल के रूप में कराते हैं। इस रूप को धारण करने का
-उनका प्रयोजन उस पीढ़ी को नष्ट करना है; जो अपने जीवन लक्ष्य के सम्बन्ध
-में विपरीत धारणाएं तथा दोषपूर्ण जीवन मूल्यों को रखने के कारण जीर्णशीर्ण
-हो गई है। भगवान् का लोकसंहारकारी भाव उनके लोककल्याणकारी भाव का विरोधी
-नहीं है। कभीकभी विनाश करने में दया ही होती है। एक टूटे हुए पुल को या
-जीर्ण बांध को अथवा प्राचीन इमारत को तोड़ना उक्त बात के उदाहरण हैं।
-उन्हें तोड़कर गिराना दया का ही एक कार्य है; जो कोई भी विचारशील शासन समाज
-के लिए कर सकता है। यही सिद्धांत यहाँ पर लागू होता है। इस उग्र रूप को धारण
-करने में भगवान् का उद्देश्य उन समस्त नकारात्मक शक्तियों का नाश करना है
-जो राष्ट्र के सांस्कृतिक जीवन को नष्ट करने पर तुली हुई हैं। भगवान् के इस
-कथन से अर्जुन के विजय की आशा विश्वास में परिवर्तित हो जाती है। परन्तु
-भगवान् इस बात को भी स्पष्ट कर देते हैं कि पुनर्निर्माण के इस कार्य को
-करने के लिए वे किसी एक व्यक्ति या समुदाय पर आश्रित नहीं है। इस कार्य को
-करने में एक अकेला काल ही समर्थ है। वही समाज में इस पुनरुत्थान और
-पुनर्जीवन को लायेगा। सार्वभौमिक पुनर्वास के इस अतिविशाल कार्य में
-व्यष्टि जीवमात्र भाग्य के प्राणी हैं। उनके होने या नहीं होने पर भी काल
-की योजना निश्चित ही काय्ार्ान्वित होकर रहेगी। राष्ट्र के लिए यह
-पुनर्जीवन आवश्यक है मानव के पुनर्वास की मांग जगत् की है। भगवान् स्पष्ट
-कहते हैं कि; तुम्हारे बिना भी इन भौतिकवादी योद्धाओं में से कोई भी इस
-निश्चित विनाश में जीवित नहीं रह पायेगा। महाभारत की कथा के सन्दर्भ में;
-भगवान् के कथन का यह तात्पर्य स्पष्ट होता है कि कौरव सेना तो काल के
-द्वारा पहले ही मारी जा चुकी है; और पुनरुत्थान की सेना के साथ सहयोग करके
-अर्जुन; निश्चित सफलता का केवल साथ ही दे रहा है। इसलिए सर्वकालीन मनुष्य के
-प्रतिनिधि अर्जुन को यह उपदेश दिया जाता है कि वह निर्भय होकर अपने जीवन
-में कर्तव्य का पालन करे।
+॥11.32॥ किसी वस्तु की एक अवस्था का नाश किये बिना उसका नवनिर्मांण नहीं हो सकता। निरन्तर नाश की प्रक्रिया से ही जगत् का निर्माण होता है। बीते हुये काल के शवागर्त से ही वर्तमान आज की उत्पत्ति हुई है। इस रचनात्मक विनाश के पीछे जो शक्ति दृश्य रूप में कार्य कर रही है वही मूलभूत शक्ति है जो प्राणियों के जीवन के ऊपर शासन कर रही है। भगवान् श्रीकृष्ण यहाँ स्वयं का परिचय लोक संहारक महाकाल के रूप में कराते हैं। इस रूप को धारण करने का उनका प्रयोजन उस पीढ़ी को नष्ट करना है; जो अपने जीवन लक्ष्य के सम्बन्ध में विपरीत धारणाएं तथा दोषपूर्ण जीवन मूल्यों को रखने के कारण जीर्णशीर्ण हो गई है। भगवान् का लोकसंहारकारी भाव उनके लोककल्याणकारी भाव का विरोधी नहीं है। कभीकभी विनाश करने में दया ही होती है। एक टूटे हुए पुल को या जीर्ण बांध को अथवा प्राचीन इमारत को तोड़ना उक्त बात के उदाहरण हैं। उन्हें तोड़कर गिराना दया का ही एक कार्य है; जो कोई भी विचारशील शासन समाज के लिए कर सकता है। यही सिद्धांत यहाँ पर लागू होता है। इस उग्र रूप को धारण करने में भगवान् का उद्देश्य उन समस्त नकारात्मक शक्तियों का नाश करना है जो राष्ट्र के सांस्कृतिक जीवन को नष्ट करने पर तुली हुई हैं। भगवान् के इस कथन से अर्जुन के विजय की आशा विश्वास में परिवर्तित हो जाती है। परन्तु भगवान् इस बात को भी स्पष्ट कर देते हैं कि पुनर्निर्माण के इस कार्य को करने के लिए वे किसी एक व्यक्ति या समुदाय पर आश्रित नहीं है। इस कार्य को करने में एक अकेला काल ही समर्थ है। वही समाज में इस पुनरुत्थान और पुनर्जीवन को लायेगा। सार्वभौमिक पुनर्वास के इस अतिविशाल कार्य में व्यष्टि जीवमात्र भाग्य के प्राणी हैं। उनके होने या नहीं होने पर भी काल की योजना निश्चित ही काय्ार्ान्वित होकर रहेगी। राष्ट्र के लिए यह पुनर्जीवन आवश्यक है मानव के पुनर्वास की मांग जगत् की है। भगवान् स्पष्ट कहते हैं कि; तुम्हारे बिना भी इन भौतिकवादी योद्धाओं में से कोई भी इस निश्चित विनाश में जीवित नहीं रह पायेगा। महाभारत की कथा के सन्दर्भ में; भगवान् के कथन का यह तात्पर्य स्पष्ट होता है कि कौरव सेना तो काल के द्वारा पहले ही मारी जा चुकी है; और पुनरुत्थान की सेना के साथ सहयोग करके अर्जुन; निश्चित सफलता का केवल साथ ही दे रहा है। इसलिए सर्वकालीन मनुष्य के प्रतिनिधि अर्जुन को यह उपदेश दिया जाता है कि वह निर्भय होकर अपने जीवन में कर्तव्य का पालन करे।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.32।। श्रीभगवान् ने कहा -- मैं लोकों का नाश करने वाला प्रवृद्ध काल
-हूँ। इस समय, मैं इन लोकों का संहार करने में प्रवृत्त हूँ। जो
-प्रतिपक्षियों की सेना में स्थित योद्धा हैं, वे सब तुम्हारे बिना भी नहीं
-रहेंगे।।
+॥11.32॥ श्रीभगवान् ने कहा -- मैं लोकों का नाश करने वाला प्रवृद्ध काल हूँ। इस समय, मैं इन लोकों का संहार करने में प्रवृत्त हूँ। जो प्रतिपक्षियों की सेना में स्थित योद्धा हैं, वे सब तुम्हारे बिना भी नहीं रहेंगे॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+_श्रीभगवान् बोले—_ मैं लोकोंका नाश करनेवाला बढ़ा हुआ महाकाल हूँ।[१_३२] इस समय इन लोकोंको नष्ट करनेके लिये प्रवृत्त हुआ हूँ।[२_३२] इसलिये जो प्रतिपक्षियोंकी सेनामें स्थित योद्धालोग हैं, वे सब तेरे बिना भी नहीं रहेंगे अर्थात् तेरे युद्ध न करनेपर भी इन सबका नाश हो जायगा[३_३२]॥३२॥  
+सम्बन्ध—इस प्रकार अर्जुनके प्रश्नका उत्तर देकर अब भगवान् दो श्लोकोंद्वारा युद्ध करनेमें सब प्रकारसे लाभ दिखलाकर अर्जुनको युद्धके लिये उत्साहित करते हुए आज्ञा देते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.32॥ मैं संसार का क्षय करने के लिये प्रवृद्ध (बढा) हुआ काल हूँ । और इस समय इन लोकों का संहार करने में प्रवृत्त हूँ । तुम्हारे बिना भी, यहाँ तुम्हारे विपक्ष में जो योद्धा गण स्थित हैं, वे भविष्य में नहीं रहेंगे ।
 </details>
 </details>
 

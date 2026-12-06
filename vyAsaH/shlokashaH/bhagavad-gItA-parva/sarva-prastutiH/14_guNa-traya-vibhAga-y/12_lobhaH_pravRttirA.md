@@ -16,7 +16,7 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/12_lobhaH_pravRttirA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 लोभः प्रवृत्तिरारम्भः कर्मणामशमः स्पृहा।  
 रजस्येतानि जायन्ते विवृद्धे भरतर्षभ॥14.12॥
@@ -39,6 +39,7 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 ॥14.12॥ **लोभः** स्वकीय-द्रव्यस्यात्याग-शीलता।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 14.12 'Greed' is the tendency not to spend one's own property.
@@ -53,6 +54,7 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 **प्रवृत्तिः** प्रयोजनम् अनुद्दिश्यापि चलन-स्वभावता।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Activity' is the disposition to be active devoid of any purpose.
@@ -62,6 +64,7 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 **आरम्भः कर्मणां** फल-साधन-भूतानां कर्मणाम् आरम्भे उद्योगः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Undertaking of works' is engagement in works which yield fruits.
@@ -81,6 +84,7 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 **यदा लोभादयो वर्तन्ते; तदा रजः प्रवृद्धम् इति विद्याद् इत्य् अर्थः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Unrest' is absence of rest of sense-activities. 'Longing' is the desire for sense objects. These predominate when Rajas has increased. The meaning is that whenever greed etc., prevail, then one should know that Rajas has very much increased.
@@ -98,6 +102,18 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 <details><summary>Govindacharya</summary>
 
 'When Rajas, Bharata-chief! is uppermost, then are bred parsimony, unrest, engaging in works, disquiet and craving.'
+
+Lobha = parsimony or acquisitiveness = close-fistedness in the expenditure of one's own money etc.,
+
+Pravṛittiḥ = Unrest = a disposition to be active with no definite purpose in view.
+
+Ārambhaḥ = Engagement in frugiferous works.
+
+Aṣamaḥ = The disquiet of sense-activities.
+
+Spṛihā = craving for (sense-) objects (or sensual indulgences)
+
+These spring up when Rajas is in the ascendancy; i.e., to say, when parsimony etc., are discovered to exist, the inference therefrom is that Rajas is predominating.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -312,6 +328,13 @@ Spruhaa can be controlled by taking away the objects of senses out of contact of
 
 The purpose of this sloka is to teach how to know when the quality of rajas is prominent. First one should be able to know when which quality is pronounced so that one can take suitable steps to control it. And the state of these qualities can be known ony by observing the effects.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bharatharshabha! (Arjuna, the Best in Bharatha-VamSa) When greed, enhanced activity, constant undertaking of new endeavors, unrest and craving for sense-objects are manifested, we should know that Rajas is prevailing by dominating over the other two GuNa-s – Sathva and Thamas.
+
+(Greediness is that trait of not spending one’s own wealth and resources. Enhanced activity is that activity which is not associated with a proper purpose. Undertaking of new-works is the engaging in works with expectations of results. Unrest is when the senses are not at rest and over-active. Craving is for insatiable sense-gratification).
+</details>
 </details>
 
 </div>
@@ -324,89 +347,68 @@ The purpose of this sloka is to teach how to know when the quality of rajas is p
 ॥14.12॥ --,**लोभः** पर-द्रव्यादित्सा; **प्रवृत्तिः** प्रवर्तनं सामान्य-चेष्टा; **आरम्भः** कस्य **कर्मणाम्।  
 अशमः** अनुपशमः; हर्षरागादि-प्रवृत्तिः **  
 स्पृहा** सर्व-सामान्यवस्तु-विषया तृष्णा -- **रजसि** गुणे **विवृद्धे एतानि** लिङ्गानि **जायन्ते** हे **भरतर्षभ**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.12॥ --,**लोभः** परद्रव्यादित्सा; **प्रवृत्तिः** प्रवर्तनं सामान्यचेष्टा; **आरम्भः** कस्य **कर्मणाम्। अशमः** अनुपशमः; हर्षरागादिप्रवृत्तिः **स्पृहा** सर्वसामान्यवस्तुविषया तृष्णा -- **रजसि** गुणे **विवृद्धे एतानि** लिङ्गानि **जायन्ते** हे **भरतर्षभ**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.12 O best of the Bharata dynasty, when the ality of rajas vivrddhe,
-becomes predominant; etani, these indications; jayante, come into being;
-lobhah, avarice, the desire to appropriate other's possessions;
-pravrtih, movement in general; arambhah, undertaking;-of what;-karmanam,
-of actions; asamah, unrest, lack of tranillity-(i.e.) manifestation of
-joy, attachment, etc.; and sprha, hankering, desire in general for all
-things.
+14.12 O best of the Bharata dynasty, when the ality of rajas vivrddhe, becomes predominant; etani, these indications; jayante, come into being; lobhah, avarice, the desire to appropriate other's possessions; pravrtih, movement in general; arambhah, undertaking;-of what;-karmanam, of actions; asamah, unrest, lack of tranillity-(i.e.) manifestation of joy, attachment, etc.; and sprha, hankering, desire in general for all things.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.12॥ उत्पन्न हुए रजोगुणके चिह्न ये होते हैं --, हे भरतवंशियोंमें
-श्रेष्ठ लोभ -- परद्रव्यको प्राप्त करनेकी इच्छा; प्रवृत्ति --
-सामान्यभावसे सांसारिक चेष्टा और कर्मोंका आरम्भ तथा अशान्ति -- उपरामताका
-अभाव; हर्ष और रागादिका प्रवृत्त होना तथा लालसा अर्थात् सामान्यभावसे
-समस्त वस्तुओंमें तृष्णा -- ये सब चिह्न रजोगुणके बढ़नेपर उत्पन्न होते
-हैं।
+॥14.12॥ उत्पन्न हुए रजोगुणके चिह्न ये होते हैं --, हे भरतवंशियोंमें श्रेष्ठ लोभ -- परद्रव्यको प्राप्त करनेकी इच्छा; प्रवृत्ति -- सामान्यभावसे सांसारिक चेष्टा और कर्मोंका आरम्भ तथा अशान्ति -- उपरामताका अभाव; हर्ष और रागादिका प्रवृत्त होना तथा लालसा अर्थात् सामान्यभावसे समस्त वस्तुओंमें तृष्णा -- ये सब चिह्न रजोगुणके बढ़नेपर उत्पन्न होते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.12॥ अतिशयेनोद्भूतस्य रजसो लिङ्गमाह -- **रजस इति।**
-उपक्रमपर्यायस्यारम्भस्य विषयं पृच्छति -- **कस्येति।** काम्यानि
-निषिद्धानि च लौकिकानि कर्माणि विषयत्वेन निर्दिशति -- **कर्मणामिति।**
-अनुपशमो बाह्यान्तःकरणानामिति शेषः।
-लोभाद्युपलम्भाद्रजोवृद्धिर्बोद्धव्येति भावः।
+॥14.12॥ अतिशयेनोद्भूतस्य रजसो लिङ्गमाह -- **रजस इति।** उपक्रमपर्यायस्यारम्भस्य विषयं पृच्छति -- **कस्येति।** काम्यानि निषिद्धानि च लौकिकानि कर्माणि विषयत्वेन निर्दिशति -- **कर्मणामिति।** अनुपशमो बाह्यान्तःकरणानामिति शेषः। लोभाद्युपलम्भाद्रजोवृद्धिर्बोद्धव्येति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे परदर्षब! लोबम् ऎऩ्ऱाल् पिऱर् पॊरुळ्गळैक् कवर् वदिल् इच्चै। पिरवर्त्तऩम् ऎऩ्ऱाल् सादारण संसारत्तिऱ्कुळ्ळ सॆयल्गळुम्, कर्मङ्गळिल् पिरविरुत्तियुम्, ओय्विल्लामल् इरुत् तलुम्, मगिऴ्च्चि, आसै मुदलियवैगळिल् पिरविरुत्तियुम् सामाऩ्यमाग उळ्ळ ऎल्ला विषयङ्गळिलुम् आसै इवैगळ् ऎल्लाम् रजोगुणत्तिऩ् ओङ्गि उण्डागि इरुप्पदिऩ् लिङ्गङ्गळागुम्। (सिऩ्ऩङ्गळागुम्)
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥14.12॥ लोभः प्राप्ताधिके गर्धः।  
 प्रवृत्तिः अग्निहोत्रादौ।  
-आरम्भो
-गृहादेः।  
+आरम्भो गृहादेः।  
 कर्मणां अशमः सतामसतां वा कार्याणाम् अनुपरमः।  
-स्पृहा दृष्टे
-परधनादावुपादित्सा।  
+स्पृहा दृष्टे परधनादावुपादित्सा।  
 रजसि विवृद्धे सति एतानि लिङ्गानि जायन्ते हे भरतर्षभ।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥14.12॥ सत्त्वस्योद्भूतस्य चिह्नम् उक्त्वा तथाभृतस्य रजसस् तद् आह।  
-लोभः
-स्वकीय-धनादि-बाहुल्ये ऽपि पर-द्रव्यादिषु लुब्धता,प्रवृत्तिः प्रवर्तनं
-सामान्य-चेष्टा।  
+लोभः स्वकीय-धनादि-बाहुल्ये ऽपि पर-द्रव्यादिषु लुब्धता,प्रवृत्तिः प्रवर्तनं सामान्य-चेष्टा।  
 आरम्भः काम्य-निषिद्धलौकिकि-विषयाणां व्यापाराणाम् उद्यमः।  
-अशमः
-हर्ष-रागादि-प्रवृत्तेर् अनुपरमः।  
+अशमः हर्ष-रागादि-प्रवृत्तेर् अनुपरमः।  
 सर्व-सामान्यवस्तु-विषया तृष्णा स्पृहा।  
-रजसि
-गुणे विवृद्धे एतते लिङ्गानि जायन्ते।  
-लोभाद्य्-उपलम्भाद्रजोविवृद्धिं
-विद्याद् इति भावः।  
-भरतेभ्यः ऋषभः श्रेष्ठस्त्वं
-रजसश्चिह्नान्याश्रजितुमयोग्यो ऽसीति  
+रजसि गुणे विवृद्धे एतते लिङ्गानि जायन्ते।  
+लोभाद्य्-उपलम्भाद्रजोविवृद्धिं विद्याद् इति भावः।  
+भरतेभ्यः ऋषभः श्रेष्ठस्त्वं रजसश्चिह्नान्याश्रजितुमयोग्यो ऽसीति  
 सूचयन्नाह हे भर-तर्षभेति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.12॥ महति धनागमे जायमानेऽप्यनुक्षणं वर्धमानस् तद् अभिलाषो लोभः।
-स्व-विषय-प्राप्त्य-निवर्त्य इच्छाविशेष इति यावत्।  
-प्रवृत्तिर् निरन्तरं
-प्रयतमानता।  
-आरम्भः कर्मणां बहु-वित्त-व्ययायासकराणां
-काम्य-निषिद्ध-लौकिक-महा-गृहादि-विषयाणां व्यापाराणाम् उद्यमः।  
-अशम इदं कृत्वेदं
-करिष्यामीति संकल्प-प्रवाहानुपरमः।  
-स्पृहा उच्चावचेषु पर-धनेषु दृष्ट-मात्रेषु
-येनकेनाप्युपायेनोपादित्सा।  
-रजसि रागात्मके विवृद्धे एतानि रागात्मकानि
-लिङ्गानि जायन्ते।  
+॥14.12॥ महति धनागमे जायमानेऽप्यनुक्षणं वर्धमानस् तद् अभिलाषो लोभः। स्व-विषय-प्राप्त्य-निवर्त्य इच्छाविशेष इति यावत्।  
+प्रवृत्तिर् निरन्तरं प्रयतमानता।  
+आरम्भः कर्मणां बहु-वित्त-व्ययायासकराणां काम्य-निषिद्ध-लौकिक-महा-गृहादि-विषयाणां व्यापाराणाम् उद्यमः।  
+अशम इदं कृत्वेदं करिष्यामीति संकल्प-प्रवाहानुपरमः।  
+स्पृहा उच्चावचेषु पर-धनेषु दृष्ट-मात्रेषु येनकेनाप्युपायेनोपादित्सा।  
+रजसि रागात्मके विवृद्धे एतानि रागात्मकानि लिङ्गानि जायन्ते।  
 हे भरतर्षभ; एतैर् लिङ्गैर् विवृद्धं रजो जानीयादित्यर्थः।
 </details>
 
@@ -435,6 +437,8 @@ things.
 <details><summary>Mahadeva Sastri</summary>
 
 Greed, activity, the undertaking of works, unrest, desire,—these arise when Rajas is predominant, O lord of the Bharatas.
+
+Greed: a desire to appropriate the property of another. Activity: action in general. Unrest: giving vent to joy, attachment &c. Desire: thirst after all things in general. These are the characteristic marks seen when Rajas is predominant.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -454,6 +458,33 @@ Greed, activity, the undertaking of works, unrest, desire,—these arise when Ra
 आरम्भः, अनिगृहीतेन्द्रियत्वम् अशमः, सर्व-सामान्यवस्तु-विषय-तृष्णा स्पृहा, एतानि लिङ्गानि जायन्ते प्रादुर्भवन्ति ।  
 उद्रिक्त-तमो-लिङ्गं स्फुटयति—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१२–१७ ॥ तेषां मध्य इति । ऊर्ध्वाधोलोकानां मध्य इत्यर्थः
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अथ उद्भूतस्य रजसो लिङ्गमाह - लोभ इति । हे भरतर्षभ “लोभः परद्रव्यादित्सा, प्रवृत्तिः प्रवर्तनं सामान्यचेष्टा ।” (इति भाष्यम्) कर्मणाम् आरम्भ उद्यमः । “काम्यानि निषिद्धानि च लौकिकानि कर्माणि आरम्भस्य विषयत्वेन निर्दिशति भगवान् भाष्यकारः कर्मणाम् इति” इत्यानन्दगिरिः । तत्र भाष्यम् - “आरम्भ उद्यमः कस्य कर्मणाम् ।” इति । “अशमः अनुपशमः, हर्षरागादिप्रवृत्तिः ।” इति भाष्यम् । “स्पृहा सर्वसामान्यवस्तुविषया तृष्णा ।” एतानि लिङ्गानि रजसि विवृद्धे सति जायन्ते । लोभाद्युपलम्भाद् रजोवृद्धिर्बोद्धव्या इति भावः ।  
+अथ उद्भूतस्य तमोगुणस्य लिङ्गमाह-अप्रकाश इति । हे कुरुनन्दन, अप्रकाशः अविवेकोऽत्यन्तः अप्रवृत्तिश्च प्रवृत्त्यभावश्च । सर्वथैव ज्ञानकर्मणोरभावो विशेपणाभ्यामुक्तः । प्रमादः प्राप्तकर्तव्याऽकरणमिति पूर्वं व्याख्यातः सं च अविवेकस्य कार्यम् । मोह एव च मोहो वेदितव्यस्य अन्यथावेदनम्, अविवेको मूढतेत्यर्थः । अप्रकाशस्तु अत्यन्ताऽविवेकः, मोहस्तु अन्यथावेदनरूपोऽविवेक इति विशेषः । तमसि गुणे विवृद्धे एतानि लिङ्गानि जायन्ते । चकार आलस्यादिसमुच्चयार्थः । एव शब्दो मोह एव न तु मोहाऽभाव इत्यर्थकः । अप्रकाशादिना विवृद्धं तमो ज्ञेयमित्यभिप्रायः ।  
+अवतरणम्- मरणद्वारेणापि यत्फलं प्राप्यते तदपि सङ्गरागहेतुकं सर्वं सत्त्वाद्यन्यतमगुणकृतमेवेति दर्शयन्नाह - यदेति ।  
+व्याख्या-यदा यस्मिन् काले देहभृद् देही आत्मा (जीवः) सत्त्वे गुणे तु प्रवृद्धे सति प्रलयं मरणं याति प्राप्नोति तदा तस्मिन् काले उत्तमविदाम् लोकान् अमलान् प्रतिपद्यते । अत्र भाष्यम्- उत्तमविदां महदादितत्त्वविदाम् इत्येतत् । लोकान् अमलान् मलरहितान् प्रतिपद्यते प्राप्नोति इत्येतत् ॥ऽ
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+लोभः स्वकीयद्रव्यस्यात्यागशीलता । प्रवृत्तिर्नित्यं कुर्वद्रूपता । कर्मणामारम्भो महागृहादिनिर्माणोद्यमः । अशमः इदमिदं कृत्वेदमिदं करिष्यामीति संकल्पप्रवाहानुपरमः । स्पृहा विषयाभिलापः । एतानि रजसि विवृद्धे जायन्ते । एतैर्लिङ्गै रजोगुणोद्भूतिं जानीया दित्यर्थः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+रजोगुणवृद्धिलिंगान्याह । लोभ इति । हे भरतर्षभ ! रजसि रजोगुणे विवृद्धे सति वृद्धिंगते सति एतानि लोभादीनि स्पृहांतानि चिह्नानि जायंते उत्पन्नानि भवंति । एतानि कानि । लोभः बहुधनागमेपि वृद्धयभिलाषेण आगते सत्पात्रे दानाभावः चेत्यपरं प्रवृत्तिः नित्यं कुर्वद्रूपता आरंभः गृहादिनिर्माणोद्यमः कर्मणां अशमः इदं लौकिकं वा वैदिकं प्राप्तं कर्म कृत्वा इदं करिष्यामि इति संकल्प्य सततमनुपरमः स्पृहा दृष्टादृष्टार्थेषु उच्चावचेषु वस्तुषु मम इदं स्यात् इति जिघृक्षा ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+लोभ इति । लोभः शास्त्रेण प्राप्तत्यागानामत्यागः । तथा शास्त्रेण निषिद्धपरिग्रहणपरिग्रहश्च । प्रवृत्तिः प्रकर्षेण वर्तनं चेष्टा स्वभावतः । आरम्भः कर्मणां लौकिकवैदिकानाम् । अशमः क्रोधहर्षादिसाम्यम्, तदभावः । स्पृहेच्छा ।
 </details>
 </details>
 
@@ -475,6 +506,21 @@ Greed, activity, the undertaking of works, unrest, desire,—these arise when Ra
 <details><summary>Subba Rau</summary>
 
 Greed or the desire not to spend, useless activity, performance of Kamya Karma, absence of peacefulness, eagerness to gain more, these grow when Rajas is increased, O the best of Bharatas.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+लोभः प्रवृत्तिरारम्भः कर्मणामशमः स्पृहा इत्यत्र कर्मणां काम्यकर्मणामारम्भ इति सम्बन्धः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** लोभः देयस्यापि धनादेरत्यागबुद्धिः प्रवृत्तिर् विषयव्यापारः, व्यर्थोद्योगो वा कर्मणां प्रवृत्तानाम् आरम्भः ‘इदं कृतवान्, ‘इदं कर्ताऽस्मि’ इति सङ्कल्पो ऽशमः भगवन्निष्ठाभावः, चित्तस्यानुपरमो वा स्पृहा अप्राप्ताभिलाष इति एतानि कार्याणि रजसि विवृद्धे जायन्ते । एतैर्लिङ्गैः रजोगुणवृद्धिरनुमेयेति भावः ॥ १२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+महति धनागमे जायमानेऽप्यनुक्षणं वर्धमानस्तदभिमानो लोभः , स्वविषयकप्राप्त्यनिवर्येच्छाविशेष इति यावत्। प्रवृत्तिः निरन्तरं यतमानता। आरम्भः कर्मणां बहुचित्तव्ययायासकराणां काम्यनिषिद्धलौकिकमहागृहादिविषयाणामुद्यमः। अशमः इदं कृत्वेदं करिष्यामीति सङ्कल्पप्रवाहानुपरमः। स्पृहा उच्चावचेषु परधनेषु दृष्टमात्रेषु येन केनाप्युपायैनोपादित्सा। रजसि रागात्मके विवृद्धे, एतानि रागात्मकानि लिङ्गानि जायन्ते। एतैर्विवृद्धं रजो जानीयादित्यर्थः।
 </details>
 </details>
 
@@ -507,20 +553,12 @@ Greed or the desire not to spend, useless activity, performance of Kamya Karma, 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥14.12॥ लोभ इति। लोभस्तु कार्पण्यम्। प्रयोजनमनुद्दिश्यापि चलस्वभावता
-प्रवृत्तिः। आरम्भ उद्योगः कर्मणाम्।
+॥14.12॥ लोभ इति। लोभस्तु कार्पण्यम्। प्रयोजनमनुद्दिश्यापि चलस्वभावता प्रवृत्तिः। आरम्भ उद्योगः कर्मणाम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥14.12॥ एवं सत्त्वज्ञानमुक्त्वा रजोज्ञानरूपमाह -- लोभ इति। लोभो
-भगवत्सेवार्थं स्वेच्छया दत्ताप्तव्यवहारयोगद्रव्ये सत्यपि लौकिकासक्त्या
-पुनर्द्रव्येच्छयेतस्ततो मनोधावनेन तद्यत्नादिकरणे प्रवृत्तिः क्रियाकरणम्।
-आरम्भः कर्मणां लौकिकस्वोपभोग्यवस्तुकरणम्; अशमः अशान्तिःप्रातरिदं
-कर्त्तव्यमद्येदं कृतं इत्यादिविचारेण चित्तोद्वेगः; स्पृहा
-स्वायोग्यवस्तुन्यपीच्छा; रजसि विवृद्धे एतानि जायन्ते। एतदुत्पत्तौ
-रजोविवृद्धिं विद्यादित्यर्थः। भरतर्षभ इति सम्बोधनं
-राज्याद्यर्थस्पृहाभावेनैतद्दोषराहित्याय।
+॥14.12॥ एवं सत्त्वज्ञानमुक्त्वा रजोज्ञानरूपमाह -- लोभ इति। लोभो भगवत्सेवार्थं स्वेच्छया दत्ताप्तव्यवहारयोगद्रव्ये सत्यपि लौकिकासक्त्या पुनर्द्रव्येच्छयेतस्ततो मनोधावनेन तद्यत्नादिकरणे प्रवृत्तिः क्रियाकरणम्। आरम्भः कर्मणां लौकिकस्वोपभोग्यवस्तुकरणम्; अशमः अशान्तिःप्रातरिदं कर्त्तव्यमद्येदं कृतं इत्यादिविचारेण चित्तोद्वेगः; स्पृहा स्वायोग्यवस्तुन्यपीच्छा; रजसि विवृद्धे एतानि जायन्ते। एतदुत्पत्तौ रजोविवृद्धिं विद्यादित्यर्थः। भरतर्षभ इति सम्बोधनं राज्याद्यर्थस्पृहाभावेनैतद्दोषराहित्याय।
 </details>
 </details>
 
@@ -530,12 +568,43 @@ Greed or the desire not to spend, useless activity, performance of Kamya Karma, 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥14.12॥ किंच **-- लोभ इति।** लोभो धनाद्यागमे बहुधा जायमानेऽपि पुनः
-पुनर्वर्धमानोऽभिलाषः; प्रवृत्तिर्नित्यं कुर्वद्रूपता; कर्मणामारम्भो
-गृहादिनिर्माणोद्यमः; अशमः इदं कृत्वा इदं
-करिष्यामीत्यादिसंकल्पविकल्पानुपरमः; स्पृहा उच्चावचेषु दृष्टमात्रेषु
-वस्तुष्वितस्ततो जिघृक्षा; रजसि प्रवृद्धे सति एतानि लिङ्गानि जायन्ते।
-एतैर्लिङ्गै रजोगुणस्य वृद्धिं विद्यादित्यर्थः।
+॥14.12॥ किंच **-- लोभ इति।** लोभो धनाद्यागमे बहुधा जायमानेऽपि पुनः पुनर्वर्धमानोऽभिलाषः; प्रवृत्तिर्नित्यं कुर्वद्रूपता; कर्मणामारम्भो गृहादिनिर्माणोद्यमः; अशमः इदं कृत्वा इदं करिष्यामीत्यादिसंकल्पविकल्पानुपरमः; स्पृहा उच्चावचेषु दृष्टमात्रेषु वस्तुष्वितस्ततो जिघृक्षा; रजसि प्रवृद्धे सति एतानि लिङ्गानि जायन्ते। एतैर्लिङ्गै रजोगुणस्य वृद्धिं विद्यादित्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/14_guNa-traya-vibhAga-y/12_lobhaH_pravRttirA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+प्रवृत्तिर् नाना प्रयत्न-परता कर्मणाम् आरम्भो गृहादि-निर्माणोद्यमः । अशमो विषय-भोगानुपरतिः ॥१२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+लोभः स्व-द्रव्यात्याग-परता । प्रवृत्तिस् तद्-वृद्धि-यत्नअ-परता । कर्मणां गृह-निर्माणादीनाम् आरम्भः । अशमो विषय-भोगाद् इन्द्रियाणाम् अनुपरतिः । स्पृहा विषय-लिप्सा । एतैर् लिङ्गै रजो विवृद्धं विद्यात् ॥१२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/14_guNa-traya-vibhAga-y/12_lobhaH_pravRttirA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+रजोगुणवृद्धेर्लिङ्गमाह-लोभ इति । लोभः धनागमे सत्यपि तदत्यागपूर्वकमधिकागमेऽभिलाषः, प्रवृत्तिः क्रियासामान्यचेष्टा, आरम्भः देहगेहादिकर्मणामुद्योगः, कर्मणामशमः इदं कृत्वा पुनरेतत् करिष्यामीति सदा कर्मानुपरतिः, स्पृहा सर्वसामान्यवस्तुविषया तृष्णा, रजसि विवृद्धे एतानि लिङ्गानि जायन्ते । हे भरतर्षभ लोभादिभी रजः प्रवृद्धं विद्यादित्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे भरतर्षभ अर्जुन रजसि रजोगुणे विवृद्धे सति लोभः द्रव्यप्राप्तीच्छायां तृप्त्यभावः । अत एव तदर्थं प्रवृत्तिः कर्मणामारंभः उपक्रमः अशम इन्द्रियादीनां शान्त्यभाअवः स्पृहा उत्तरोत्तरेच्छा एतानि जायन्ते । इद सर्वं रजोगुणकृत्यमित्यर्थः । अर्थसंपादनेऽतीवाशा तदर्थं सततप्रवृतिरारंभस्तत्र अशान्तिश्च यदा यस्मिन् विशेषत उत्पद्यन्ते तदा तस्मिन् रजोगुणो विकसित इति ज्ञेयम् ॥ १२ ॥
+</details>
 
 </details>
 
@@ -551,8 +620,7 @@ Greed or the desire not to spend, useless activity, performance of Kamya Karma, 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.12 O best of the Bharata dynasty, when rajas becomes predominant,
-these come into being: avarice, movement, undertaking of actions, unrest and hankering.
+14.12 O best of the Bharata dynasty, when rajas becomes predominant, these come into being: avarice, movement, undertaking of actions, unrest and hankering.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -572,21 +640,40 @@ these come into being: avarice, movement, undertaking of actions, unrest and han
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.12 लोभः greed; प्रवृत्तिः activity; आरम्भः the undertaking; कर्मणाम्
-of actions; अशमः restlessness; स्पृहा longing; रजसि in Rajas; एतानि
-these; जायन्ते arise; विवृद्धे having become predominant; भरतर्षभ O best of the Bharatas (or O Lord of the Bharatas).Commentary Greed Covetousness Desire to appropriate the property of others a desire to possess more wealth though one has sufficient already.Pravritti Action in general.Asamah Restlessness being agitated by joy; attachment; etc. I will do this and then I wil take up that action. After finishing the second; I will take up the third; and so on. There is no end to the continuity of desire; will and action. This is called Asama or restlessness.Spriha Thirsting or longing for all sensual objects in general.These are the characteristic marks that indicate that Rajas is predominant.Do not mistake Rajasic restlessness or Rajasic movements for Karma Yoga or divine activity. People may say that they are doing selfless service to the world; but if you analyse their motives,there will be the taint of personal desire in some form or other. Many persons cannot sit iet even for a moment. They think that moving about here and there or doing some action or other is to full of life. The Yogi or sage who sits still by calming the mind; who does nothing at all physically;
-is the most active man in the whole world whereas the man who runs here and there and who is always very busy does nothing at all. This may be paradoxical to you. Very few can comprehend the truth of this statement.
-Sattva is intense activity. A wheel that revolves very rapidly appears to be at rest. So is Sattva. So is a Sattvic man.
+14.12 लोभः greed; प्रवृत्तिः activity; आरम्भः the undertaking; कर्मणाम् of actions; अशमः restlessness; स्पृहा longing; रजसि in Rajas; एतानि these; जायन्ते arise; विवृद्धे having become predominant; भरतर्षभ O best of the Bharatas (or O Lord of the Bharatas).Commentary Greed Covetousness Desire to appropriate the property of others a desire to possess more wealth though one has sufficient already.Pravritti Action in general.Asamah Restlessness being agitated by joy; attachment; etc. I will do this and then I wil take up that action. After finishing the second; I will take up the third; and so on. There is no end to the continuity of desire; will and action. This is called Asama or restlessness.Spriha Thirsting or longing for all sensual objects in general.These are the characteristic marks that indicate that Rajas is predominant.Do not mistake Rajasic restlessness or Rajasic movements for Karma Yoga or divine activity. People may say that they are doing selfless service to the world; but if you analyse their motives,there will be the taint of personal desire in some form or other. Many persons cannot sit iet even for a moment. They think that moving about here and there or doing some action or other is to full of life. The Yogi or sage who sits still by calming the mind; who does nothing at all physically; is the most active man in the whole world whereas the man who runs here and there and who is always very busy does nothing at all. This may be paradoxical to you. Very few can comprehend the truth of this statement. Sattva is intense activity. A wheel that revolves very rapidly appears to be at rest. So is Sattva. So is a Sattvic man.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Greed, activity, undertaking of works, restlessness, desire—these prevail, O best of the Bharatas, when Rajas predominates.
+
+Further : Greed, etc. Greed, the ever-increasing desire for wealth etc., already acquired in various ways; activity is engaging oneself always in work; undertaking of works, the effort to construct houses etc.; restlessness, constant cogitation of the kind, ‘After doing this I will do that’; desire, longing to possess good or bad things from all sides the moment they are seen. When Rajas predominates these characteristics prevail. That is to say, by these characteristics one should know the predominance of Rajas.
 </details>
 
 <details><summary>Telang</summary>
 
 Avarice, activity, performance of actions, want of tranquillity, desire, these are produced, O chief of the descendants of Bharata! when passion is developed.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Greed, activity, the undertaking of actions, unrest, longing—these arise when Rajas is predominant, O bull of the: Bhâratas.
+
+> *Note:* Unrest—being agitated with joy, attachment &c.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+** **Greed, outgoing energy, undertaking of actions,
+
+restlessness, desire—these are born of the increase of Motion, O best of the Bhâratas.(12)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Greed, outgoing energy, undertaking of actions, restlessness, desire—these are born of the increase of these are Mobility, O best of the Bharatas.(12)
+
+** लोभः** greed; **प्रवृत्तिः**forthgoing; **आरंभः**beginning; **कर्मणाम्** of actions; **अशमः**unpeacefulness; **स्पृहा** desire; **रजसि** in (the state of) mobility; **एतानि** these; **जायंते** are born; **विवृद्धे** (in having become) increased; **भरतर्षभ** O best of the Bharatas.
 </details>
 </details>
 
@@ -597,97 +684,50 @@ Avarice, activity, performance of actions, want of tranquillity, desire, these a
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।14.12।। हे भरतवंशमें श्रेष्ठ अर्जुन ! रजोगुणके बढ़नेपर लोभ, प्रवृत्ति,
-कर्मोंका आरम्भ, अशान्ति और स्पृहा -- ये वृत्तियाँ पैदा होती हैं।
+॥14.12॥ हे भरतवंशमें श्रेष्ठ अर्जुन ! रजोगुणके बढ़नेपर लोभ, प्रवृत्ति, कर्मोंका आरम्भ, अशान्ति और स्पृहा -- ये वृत्तियाँ पैदा होती हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।14.12।।***व्याख्या--*'लोभः'--**निर्वाहकी चीजें पासमें होनेपर भी उनको
-अधिक बढ़ानेकी इच्छाका नाम 'लोभ' है। परन्तु उन चीजोंके स्वाभाविक बढ़नेका
-नाम लोभ नहीं है। जैसे, कोई खेती करता है और अनाज ज्यादा पैदा हो गया,
-व्यापार करता है और मुनाफा ज्यादा हो गया, तो इस तरह पदार्थ, धन आदिके
-स्वाभाविक बढ़नेका नाम लोभ नहीं है और यह बढ़ना दोषी भी नहीं है।  
+॥14.12॥***व्याख्या--*'लोभः'--**निर्वाहकी चीजें पासमें होनेपर भी उनको अधिक बढ़ानेकी इच्छाका नाम 'लोभ' है। परन्तु उन चीजोंके स्वाभाविक बढ़नेका नाम लोभ नहीं है। जैसे, कोई खेती करता है और अनाज ज्यादा पैदा हो गया, व्यापार करता है और मुनाफा ज्यादा हो गया, तो इस तरह पदार्थ, धन आदिके स्वाभाविक बढ़नेका नाम लोभ नहीं है और यह बढ़ना दोषी भी नहीं है।  
   
-**'प्रवृत्तिः'--**कार्यमात्रमें लग जानेका नाम 'प्रवृत्ति' है। परन्तु
-राग-द्वेषरहित होकर कार्यमें लग जाना दोषी नहीं है; क्योंकि ऐसी प्रवृत्ति
-तो गुणातीत महापुरुषमें भी होती है (गीता 14। 22)। रागपूर्वक अर्थात् सुख,
-आराम, धन आदिकी इच्छाको लेकर क्रियामें प्रवृत्त हो जाना ही दोषी है।  
+**'प्रवृत्तिः'--**कार्यमात्रमें लग जानेका नाम 'प्रवृत्ति' है। परन्तु राग-द्वेषरहित होकर कार्यमें लग जाना दोषी नहीं है; क्योंकि ऐसी प्रवृत्ति तो गुणातीत महापुरुषमें भी होती है (गीता 14। 22)। रागपूर्वक अर्थात् सुख, आराम, धन आदिकी इच्छाको लेकर क्रियामें प्रवृत्त हो जाना ही दोषी है।  
   
-**'आरम्भः कर्मणाम्'--**संसारमें धनी और बड़ा कहलानेके लिये; मान, आदर,
-प्रशंसा आदि पानेके लिये नये-नये कर्म करना, नये-नये व्यापार शुरू करना,
-नयी-नयी फैक्टरियाँ खोलना, नयी-नयी दूकानें खोलना आदि 'कर्मोंका आरम्भ'
-है।  
+**'आरम्भः कर्मणाम्'--**संसारमें धनी और बड़ा कहलानेके लिये; मान, आदर, प्रशंसा आदि पानेके लिये नये-नये कर्म करना, नये-नये व्यापार शुरू करना, नयी-नयी फैक्टरियाँ खोलना, नयी-नयी दूकानें खोलना आदि 'कर्मोंका आरम्भ' है।  
   
-प्रवृत्ति और आरम्भ -- इन दोनोंमें अन्तर है। परिस्थितिके आनेपर किसी
-कार्यमें प्रवृत्ति होती है और किसी कार्यसे निवृत्ति होती है। परन्तु भोग
-और संग्रहके उद्देश्यसे नये-नये कर्मोंको शुरू करना 'आरम्भ' है।  
+प्रवृत्ति और आरम्भ -- इन दोनोंमें अन्तर है। परिस्थितिके आनेपर किसी कार्यमें प्रवृत्ति होती है और किसी कार्यसे निवृत्ति होती है। परन्तु भोग और संग्रहके उद्देश्यसे नये-नये कर्मोंको शुरू करना 'आरम्भ' है।  
   
-मनुष्यजन्म प्राप्त होनेपर केवल परमात्मतत्त्वकी प्राप्तिका ही उद्देश्य
-रहे, भोग और संग्रहका उद्देश्य बिलकुल न रहे -- इसी दृष्टिसे भक्तियोग और
-ज्ञानयोगमें **'सर्वारम्भपरित्यागी'** (12। 16 14। 25) पदसे सम्पूर्ण
-आरम्भोंका त्याग करनेके लिये कहा गया है। कर्मयोगमें कर्मोंके आरम्भ तो
-होते हैं, पर वे सभी आरम्भ कामना और संकल्पसे रहित होते हैं (गीता 4। 19)।
-कर्मयोगमें ऐसे आरम्भ दोषी भी नहीं हैं क्योंकि कर्मयोगमें कर्म करनेका
-विधान है और बिना कर्म किये कर्मयोगी योग(समता) पर आरूढ़ नहीं हो सकता (6।
-3)। अतः आसक्तिरहित होकर प्राप्त परिस्थितिके अनुसार कर्मोंके आरम्भ किये
-जायँ, तो वे आरम्भ आरम्भ नहीं हैं, प्रत्युत प्रवृत्तिमात्र ही हैं क्योंकि
-उनसे कर्म करनेका राग मिटता है। वे आरम्भ निवृत्ति देनेवाले होनेसे दोषी
-नहीं हैं।  
+मनुष्यजन्म प्राप्त होनेपर केवल परमात्मतत्त्वकी प्राप्तिका ही उद्देश्य रहे, भोग और संग्रहका उद्देश्य बिलकुल न रहे -- इसी दृष्टिसे भक्तियोग और ज्ञानयोगमें **'सर्वारम्भपरित्यागी'** (12। 16 14। 25) पदसे सम्पूर्ण आरम्भोंका त्याग करनेके लिये कहा गया है। कर्मयोगमें कर्मोंके आरम्भ तो होते हैं, पर वे सभी आरम्भ कामना और संकल्पसे रहित होते हैं (गीता 4। 19)। कर्मयोगमें ऐसे आरम्भ दोषी भी नहीं हैं क्योंकि कर्मयोगमें कर्म करनेका विधान है और बिना कर्म किये कर्मयोगी योग(समता) पर आरूढ़ नहीं हो सकता (6। 3)। अतः आसक्तिरहित होकर प्राप्त परिस्थितिके अनुसार कर्मोंके आरम्भ किये जायँ, तो वे आरम्भ आरम्भ नहीं हैं, प्रत्युत प्रवृत्तिमात्र ही हैं क्योंकि उनसे कर्म करनेका राग मिटता है। वे आरम्भ निवृत्ति देनेवाले होनेसे दोषी नहीं हैं।  
   
-**'अशमः'--**अन्तःकरणमें अशान्ति; हलचल रहनेका नाम अशम है। जैसी इच्छा करते
-हैं; वैसी चीजें (धन; सम्पत्ति; यश; प्रतिष्ठा आदि) जब नहीं मिलतीं; तब
-अन्तःकरणमें अशान्ति; हलचल होती है। कामनाका त्याग करनेपर यह अशान्ति नहीं
-रहती।  
+**'अशमः'--**अन्तःकरणमें अशान्ति; हलचल रहनेका नाम अशम है। जैसी इच्छा करते हैं; वैसी चीजें (धन; सम्पत्ति; यश; प्रतिष्ठा आदि) जब नहीं मिलतीं; तब अन्तःकरणमें अशान्ति; हलचल होती है। कामनाका त्याग करनेपर यह अशान्ति नहीं रहती।  
   
-**'स्पृहा'--** स्पृहा नाम परवाहका है जैसे -- भूख लगनेपर अन्नकी; प्यास
-करनेपर जलकी; जाड़ा लगनेपर कपड़ेकी परवाह; आवश्यकता होती है। वास्तवमें
-भूख; प्यास और जाड़ा -- इनका ज्ञान होना दोषी नहीं है; प्रत्युत अन्न; जल
-आदि मिल जाय -- ऐसी इच्छा करना ही दोषी है। साधकको इस इच्छाका त्याग करना
-चाहिये क्योंकि कोई भी वस्तु इच्छाके अधीन नहीं है।  
+**'स्पृहा'--** स्पृहा नाम परवाहका है जैसे -- भूख लगनेपर अन्नकी; प्यास करनेपर जलकी; जाड़ा लगनेपर कपड़ेकी परवाह; आवश्यकता होती है। वास्तवमें भूख; प्यास और जाड़ा -- इनका ज्ञान होना दोषी नहीं है; प्रत्युत अन्न; जल आदि मिल जाय -- ऐसी इच्छा करना ही दोषी है। साधकको इस इच्छाका त्याग करना चाहिये क्योंकि कोई भी वस्तु इच्छाके अधीन नहीं है।  
   
-**'रजस्येतानि जायन्ते विवृद्धे भरतर्षभ'--** जब भीतरमें रजोगुण बढ़ता है;
-तब उपर्युक्त लोभ; प्रवृत्ति आदि वृत्तियाँ बढ़ती हैं। ऐसे समयमें साधकको
-यह विचार करना चाहिये कि अपना जीवननिर्वाह तो हो ही रहा है; फिर अपने लिये
-और क्या चाहिये ऐसा विचार करके रजोगुणकी वृत्तियोंको मिटा दे; उनसे उदासीन
-हो जाय।  
+**'रजस्येतानि जायन्ते विवृद्धे भरतर्षभ'--** जब भीतरमें रजोगुण बढ़ता है; तब उपर्युक्त लोभ; प्रवृत्ति आदि वृत्तियाँ बढ़ती हैं। ऐसे समयमें साधकको यह विचार करना चाहिये कि अपना जीवननिर्वाह तो हो ही रहा है; फिर अपने लिये और क्या चाहिये ऐसा विचार करके रजोगुणकी वृत्तियोंको मिटा दे; उनसे उदासीन हो जाय।  
   
-***सम्बन्ध--***बढ़े हुए तमोगुणके क्या लक्षण होते हैं-- इसको आगेके
-श्लोकमें बताते हैं।
+***सम्बन्ध--***बढ़े हुए तमोगुणके क्या लक्षण होते हैं-- इसको आगेके श्लोकमें बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।14.12।। भगवान् श्रीकृष्ण यहाँ रजोगुण के मुख्य लक्षणों की गणना करते
-हैं। जिस क्रम में उनका उल्लेख किया गया है; उसमें हम यह देखते हैं कि
-उत्तरोत्तर लक्षण पूर्व के लक्षण से उत्पन्न होता है। परद्रव्य की इच्छा का
-नाम है लोभ जो कभी सन्तुष्ट नहीं होता। लोभी पुरुष में आ जाती है प्रवृत्ति
-अर्थात् फिर वह क्रियाशील हो जाता है; शान्त नहीं बैठ सकता। लोभाधिक्य होने
-पर उसके किये गये कर्म स्वार्थपूर्वक ही होते हैं; जिनका निर्देश यहाँ
-कर्मों का आरम्भ इस शब्द से किया गया है। स्वार्थ और लोभ के वशीभूत पुरुष
-को शम अर्थात् शान्ति प्राप्त नहीं हो सकती। श्री शंकराचार्य अशम शब्द का
-अर्थ बताते हैं; हर्ष रागादि प्रवृत्ति। इसका अर्थ यह हुआ; कि ऐसा पुरुष
-सदैव इष्टानिष्ट की प्राप्ति होने पर हर्ष विषाद को प्राप्त होता रहता है;
-ऐसी स्थिति में उसे शान्ति कैसे मिल सकती है वह अपने ही कर्मों के फलस्वरूप
-स्वयं को ऐसी स्थिति में पाता है; जो उसे अधिकाधिक कटुतर क्रूरता; नीच
-अनैतिकता और हत्या जैसे अपराध करने में प्रवृत्त करती है उसकी आन्तरिक
-शान्ति को छिन्नभिन्न कर देती है। रजोगुण से अभिभूत यह पुरुष स्पृहा
-अर्थात् विषयोपभोग की लालसा के वश में भी आ जाता है। अप्राप्त वस्तुओं तथा
-लाभ को पाने की कभी न समाप्त होने वाली यह कामना ही स्पृहा कहलाती
-है। संक्षेप में; रजोगुण के स्पर्शजन्य रोग के प्रभाव से हमारा मानसिक
-व्यक्तित्व अपनी ही चंचल प्रवृत्तियों से उत्पीड़ित होता रहता है; जो
-अन्तहीन योजनाओं; थका देने वाले कर्मों; व्यथित करने वाली इच्छाओं
-पीड़ादायक लालसाओं; उन्मत्त करने वाले लोभ और व्यथापूर्ण व्याकुलताओं के
-रूप में व्यक्त होती हैं। जब ऐसा व्यक्ति समाज मे कार्य करता है तब उसके
-दुख उस तक ही सीमित नहीं रहते; वरन् स्पर्शजन्य रोग के समान; उसके आसपास के
-सहस्रों लोगों को भी व्यथित करते हैं।
+॥14.12॥ भगवान् श्रीकृष्ण यहाँ रजोगुण के मुख्य लक्षणों की गणना करते हैं। जिस क्रम में उनका उल्लेख किया गया है; उसमें हम यह देखते हैं कि उत्तरोत्तर लक्षण पूर्व के लक्षण से उत्पन्न होता है। परद्रव्य की इच्छा का नाम है लोभ जो कभी सन्तुष्ट नहीं होता। लोभी पुरुष में आ जाती है प्रवृत्ति अर्थात् फिर वह क्रियाशील हो जाता है; शान्त नहीं बैठ सकता। लोभाधिक्य होने पर उसके किये गये कर्म स्वार्थपूर्वक ही होते हैं; जिनका निर्देश यहाँ कर्मों का आरम्भ इस शब्द से किया गया है। स्वार्थ और लोभ के वशीभूत पुरुष को शम अर्थात् शान्ति प्राप्त नहीं हो सकती। श्री शंकराचार्य अशम शब्द का अर्थ बताते हैं; हर्ष रागादि प्रवृत्ति। इसका अर्थ यह हुआ; कि ऐसा पुरुष सदैव इष्टानिष्ट की प्राप्ति होने पर हर्ष विषाद को प्राप्त होता रहता है; ऐसी स्थिति में उसे शान्ति कैसे मिल सकती है वह अपने ही कर्मों के फलस्वरूप स्वयं को ऐसी स्थिति में पाता है; जो उसे अधिकाधिक कटुतर क्रूरता; नीच अनैतिकता और हत्या जैसे अपराध करने में प्रवृत्त करती है उसकी आन्तरिक शान्ति को छिन्नभिन्न कर देती है। रजोगुण से अभिभूत यह पुरुष स्पृहा अर्थात् विषयोपभोग की लालसा के वश में भी आ जाता है। अप्राप्त वस्तुओं तथा लाभ को पाने की कभी न समाप्त होने वाली यह कामना ही स्पृहा कहलाती है। संक्षेप में; रजोगुण के स्पर्शजन्य रोग के प्रभाव से हमारा मानसिक व्यक्तित्व अपनी ही चंचल प्रवृत्तियों से उत्पीड़ित होता रहता है; जो अन्तहीन योजनाओं; थका देने वाले कर्मों; व्यथित करने वाली इच्छाओं पीड़ादायक लालसाओं; उन्मत्त करने वाले लोभ और व्यथापूर्ण व्याकुलताओं के रूप में व्यक्त होती हैं। जब ऐसा व्यक्ति समाज मे कार्य करता है तब उसके दुख उस तक ही सीमित नहीं रहते; वरन् स्पर्शजन्य रोग के समान; उसके आसपास के सहस्रों लोगों को भी व्यथित करते हैं।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।14.12।। हे भरत-श्रेष्ठ ! रजोगुण के प्रवृद्ध होने पर लोभ, प्रवृत्ति
-(सामान्य चेष्टा) कर्मों का आरम्भ, शम का अभाव तथा स्पृहा, ये सब उत्पन्न
-होते हैं।।
+॥14.12॥ हे भरत-श्रेष्ठ ! रजोगुण के प्रवृद्ध होने पर लोभ, प्रवृत्ति (सामान्य चेष्टा) कर्मों का आरम्भ, शम का अभाव तथा स्पृहा, ये सब उत्पन्न होते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! रजोगुणके बढ़नेपर लोभ प्रवृत्ति, स्वार्थबुद्धिसे कर्मोंका सकामभावसे आरम्भ, अशान्ति और विषयभोगोंकी लालसा—ये सब उत्पन्न होते हैं[४]॥१२॥
+
+[४]:जिसके कारण मनुष्य प्रतिक्षण धनकी वृद्धिके उपाय सोचता रहता है, धनके व्यय करनेका समुचित अवसर प्राप्त होनेपर भी उसका त्याग नहीं करता एवं धनोपार्जनके समय कर्तव्य-अकर्तव्यका विवेचन छोड़कर दूसरेके स्वत्वपर भी अधिकार जमानेकी इच्छा या चेष्टा करने लगता है, उस धनकी लालसाका नाम ‘लोभ’ है। नाना प्रकारके कर्म करनेके लिये मानसिक भावोंका जाग्रत् होना ‘प्रवृत्ति’ है। उन कर्मोंको सकामभावसे करने लगना उनका ‘आरम्भ’ है। मनकी चंचलताका नाम ‘अशान्ति’ है और किसी भी प्रकारके सांसारिक पदार्थोंको अपने लिये आवश्यक मानना ‘स्पृहा’ है। रजोगुणकी वृद्धिके समय इन लोभ आदि भावोंका प्रादुर्भाव होना ही उनका उत्पन्न हो जाना है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥14.12॥ हे भरतर्षभ, जब रजो गुण की वृद्धि होती है तो लोभ प्रवृत्ति और उद्वेग से कर्मों का आरम्भ, स्पृहा (अशान्ति) होते हैं ।
 </details>
 </details>
 

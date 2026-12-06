@@ -16,7 +16,7 @@ title = "41 व्यवसायात्मिका"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/41_vyavasAyAtmikA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन।  
 बहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम्॥2.41॥
@@ -41,6 +41,7 @@ title = "41 व्यवसायात्मिका"
 ॥2.41॥  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥2.41॥ एवं माहात्म्याभिधान-व्याजेनास्य कर्मणः सर्व-कर्मभ्यो वैषम्यम् उक्तम्।  
@@ -52,6 +53,7 @@ title = "41 व्यवसायात्मिका"
 **इह** शास्त्रीये सर्वस्मिन् कर्मणि **व्यवसायात्मिका बुद्धिर् एका।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Here, i.e., in every ritual sanctioned by the scriptures, the Buddhi or disposition of mind marked by resolution, is single.
@@ -73,6 +75,7 @@ Here, i.e., in every ritual sanctioned by the scriptures, the Buddhi or disposit
 सा हि **बुद्धिर्** आत्म-याथात्म्य-निश्चय-पूर्विका।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Buddhi marked by resolution is the Buddhi concerned with acts which must be performed by one desirous of release (and not any kind of work). The term 'Vyavasaya' menas unshakable conviction: this Buddhi (disposition of mind) comes out of prior determination about the true nature of the self.
@@ -91,6 +94,7 @@ The Buddhi marked by resolution is the Buddhi concerned with acts which must be 
 काम्य-कर्म-विषया तु बुद्धिर् अव्यवसायात्मिका।+++(5)+++  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 But the Buddhi concerning the performance of rituals of fulfill certain desires, is marked by irresolution;
@@ -106,6 +110,7 @@ But the Buddhi concerning the performance of rituals of fulfill certain desires,
 नात्म-स्वरूप-याथात्म्य-निश्चयः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 because here only this much knowledge of the self is sufficient - 'the self (as an entity) exists differently from the body.' Such a general understanding is sufficient to alify for performing acts giving fulfilment of certain desires. It does not reire any definite knowledge about the true nature of the self.
@@ -135,6 +140,7 @@ because here only this much knowledge of the self is sufficient - 'the self (as 
 स्वरूप-याथात्म्यानिश्चये ऽपि स्वर्गादि-फलार्थित्व--तत्-साधनानुष्ठान--तत्-फलानुभवानां सम्भवाद् अविरोधाच् च।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 For, even if there is no such knowledge, desires for heaven etc., can arise, the means for their attainment can be adopted, and the experience of those fruits can take place. For this reason there is no contradiction in the teaching of the scriptures. \[The contradiction negated here is how can the same scriptural acts produce different results - fulfilment of desires and liberation. The difference in the disposition of the mind accouts of it.\]
@@ -200,6 +206,7 @@ For, even if there is no such knowledge, desires for heaven etc., can arise, the
 सेयं व्यवसायात्मिका बुद्धिर् एक-फल-साधन-विषयतयैका।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Buddhi (mental disposition) marked by resolution has a single aim, because it relates to the attainment of a single fruit.
@@ -218,6 +225,7 @@ The Buddhi (mental disposition) marked by resolution has a single aim, because i
 एकस्मै मोक्ष-फलाय हि मुमुक्षोः सर्वाणि कर्माणि विधीयन्ते।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 For, as far as one desiring release is concerned, all acts are enjoined only for the accomplishment of that single fruit.
@@ -235,6 +243,7 @@ For, as far as one desiring release is concerned, all acts are enjoined only for
 अतः शास्त्रार्थस्यैकत्वात् सर्व-कर्म-विषया बुद्धिर् एकैव।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, since the purpose of the scriptures here is one only (i.e., liberation), the Buddhi regarding all rituals taught in the scriptures too is only one, as far as liberation-seekers are concerned.
@@ -252,6 +261,7 @@ Therefore, since the purpose of the scriptures here is one only (i.e., liberatio
 यथैक-फल-साधनतया आग्नेयादीनां षण्णां सेतिकर्तव्यताकानाम् एक-शास्त्रार्थतया तद्-विषया बुद्धिर् एका, तद्वद् इत्य् अर्थः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 For example, the set of six sacrifices, beginning with Agneya with all their subsidiary processes (though enjoined in different passages) forms the subject of a single injunction, as they are all for the attainment of a single fruit. Conseently the Buddhi concerning these is one only. The meaning of the verse under discussion must be construed in the same manner.
@@ -271,6 +281,7 @@ For example, the set of six sacrifices, beginning with Agneya with all their sub
 **अव्यवसायिनां** तु स्वर्ग-पुत्र-पश्व्-अन्नादि-फल-साधन-कर्माधिकृतानां **बुद्धयः** फलानन्त्याद् **अनन्ताः**,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 But the Buddhi of the irresolute ones who are engaged in rituals for winning such fruits as heaven, sons, cattle, food etc., are endless, frutis being endless.
@@ -289,6 +300,7 @@ But the Buddhi of the irresolute ones who are engaged in rituals for winning suc
 एकस्मै फलाय चोदिते ऽपि दर्श-पूर्णमासादौ कर्मणि "आयुर् आशास्ते, सुप्रजस्त्वम् आशास्ते" इत्याद्य्-अवगतावान्तर-फल-भेदेन बहुशाखात्वं च विद्यते।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In rituals like Darsapurnamasa (new moon and full moon sacrifice), even though attainment of a single fruit (heaven) is enjoined, there accrues to these the character of having many branches on account of the mention of many secondary fruits as evidenced by such passages as, 'He desires a long life.'
@@ -310,6 +322,7 @@ In rituals like Darsapurnamasa (new moon and full moon sacrifice), even though a
 अतो ऽव्यवसायिनां बुद्धयो ऽनन्ता बहुशाखाश् च।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore the Buddhi of irresolute ones has many branches and are endless.
@@ -328,6 +341,7 @@ Therefore the Buddhi of irresolute ones has many branches and are endless.
 काम्यानि च स्व-वर्णाश्रमोचितानि, तत्तत्-फलानि परित्यज्य मोक्ष-फल-साधनतया नित्य-नैमित्तिकैर् एकीकृत्य यथाबलम् अनुष्ठेयानीति।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The purport is: In performing obligatory and occasional rituals, all fruits, primary and secondary, promised in the scriptures, should be abandoned, with the idea that release or salvation is the only purpose of all scripture-ordained rituals. These rituals should be performed without any thought of selfish gains. In addition, acts motivated by desires (Kamya-karmas) also should be performed according to one's own capacity, after abandoning all desire for fruits and with the conviction that they also, when performed in that way, form the means for attainment of release. They should be looked upon as eal to obligatory and occasional rites suited to one's own station and stage in life. Sri Krsna condemns those who perform acts for the attainment of objects of desire:
@@ -384,7 +398,41 @@ The purport is: In performing obligatory and occasional rituals, all fruits, pri
 
 <details><summary>Govindacharya</summary>
 
-'O Kuru-nandana!,footnote{Arjuna, = Scion of the Kuru dynasty.} there is but one certain conviction of mind in this (to the cultured). But to the unsettled (or uncultured) the minds are many-branched and endless.'
+'O Kuru-nandana!,[^gov_v_2_41_1] there is but one certain conviction of mind in this (to the cultured). But to the unsettled (or uncultured) the minds are many-branched and endless.'
+
+[^gov_v_2_41_1]: Arjuna, = Scion of the Kuru dynasty.
+
+In this[^gov_2_41_1], i. e., the various methods of work prescribed in Ṣāstras, there is but one path of certainty.
+
+[^gov_2_41_1]: Arjuna, = Scion of the Kuru dynasty.
+
+Vyavasāya = niṣchaya = certainty or decision. The conviction or mind of such decisive nature is that which the moksha-aspirer has, in the works he performs. This decision indeed follows from a certain conviction as regards nature of ātmā.
+
+'Unsettled. or uncultured' is that mind which entertains ideas of fruit-breeding action. People of this latter kind need only have a simple general belief that ātmā, a something distinct from body, exists; and no more precise knowledge concerning ātmā is required in their case. Without such accurate knowledge of ātmā, they can wish for, try for, and obtain Svarga and similar fruit, so that such acquisitions do not conflict with the necessity for a definitely true knowledge of ātmā.
+
+On the other hand, the understanding of certainty is unique from its singleness of purpose and singleness of aim. All works enjoined for such a person have for their aim moksha (freedom). This is the gist: All Ṣāstras pointing in that definite direction, and such being the case, there can arise but one settled form of conviction. For the fulfilment of the one single aim, moksha, are all works enjoined for the moksha-aspirer. Hence as the main object of Ṣāstras is one, the certain understanding as regards the object of all works (karmas) can be but one, as in the case for example of all the six different rites (karmas) viz., Āgneya etc.,[^gov_2_41_2] with all their modus operandi though different, which may yet constitute into a conjoint means; for when all of them are directed towards the securing of one single fruit, the understanding thereof as regards these several acts is but one.
+
+[^gov_2_41_2]: The six Yāgas or religious Sacrifices, known as Āgneya, Aṣnī-shomīya, Upāṁṣu-yājis, Āgneyam, Aindra-sān-nāyya, aindrāgnam, constituting what is known as Darṣa-pūrṇamāsa. See note 2. below.
+
+Whereas in the case of those of unsettled minds, who engage in various acts (karmas) each intended to secure some one or the other fruit such as Svarga, sons, cattle, food etc., the understandings are endless inasmuch as the fruits are endless. Even there it is many-branched, for though such acts (or rites) as for example, Darṣa-pūrṇamāsa's[^gov_2_41_3] etc., are directed to be performed for the attainment of a definite end, yet they confer intermediate minor benefits such as a lengthened lease of life as said in:—
+
+[^gov_2_41_3]: See Yajus Saṁhitā. II-22, and other places. Darṣa is the new moon day, and Pūrṇamāsa is the full moon day. The 6 Yāgas, Āgneya &c. (vide note 1. supra) are three of them to be performed in Darṣa, and the othe[r] in Pūrṇamāsa.
+
+Hence it is stated that the understanding of the uncultured people is ‘endless and ramifying.’
+
+The purport of the whole is this: that all daily (nitya) and incidental (naimittika) rites prescribed in Ṣāstras shall be performed with the sole aim, moksha, being kept in view, though each rite, if so desired, is per se capable of giving its own specific, terminable, and intermedial reward; but all such reward, the moksha-aspirer shall reject.[^gov_2_41_4]
+
+[^gov_2_41_4]: Vide Kṛishṇa Yajus, Brāhmaṇa, 3, 5, 10, 23.
+
+As for fructiferous rites (kāmya,) even those shall be performed, in the manner prescibed for the several castes (varṇa)[^gov_2_41_5] and orders of life (āśrama),[^gov_2_41_6] and according to one's own ability;[^gov_2_41_7] but resigning their specific fruits in favour of moksha.
+
+[^gov_2_41_5]: The four varṇas are Brāhmaṇa, Kshatriya, Vaiśya and Śūdra.
+
+[^gov_2_41_6]: The four āśramas are Brahmacharya (bachelor and student), Gārhastya (married life), Vānaprastha (retired forest life) and Sanyāsa (monachic or ascetic life).
+
+[^gov_2_41_7]: Cp. Īṣa. Up°. 2:—‘Kurvanneve-ha karmāṇi &c.’
+
+The engagers in fruit-breeding rites (i. e., hungering for fruits thereof) are now condemned :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -980,6 +1028,13 @@ observation is that when a मुमुक्षु does काम्यकर�
 and आश्रम as मोक्षसाधन only, then even if there are some defects in what  
 he does, there is no दोष.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (Kuru-Nandhana, a descendent of the Kuru-vamSa) In the practice of Karma-Yoga, the resolute (properly cultivated) mind is one-pointed in attaining Liberation and the irresolute mind (the uncultivated mind that strays away for other results as Karma-Phalam) is many branched and endless (will not get Liberation).
+
+(Doing the Nithya and Naimiththika karma-s, obligatory duties that are ordained and the occasional karma-s, are to be done without any expectations of Karma-Phalam, with a firm mind-set that the performance of these karma-s is a means to attain Liberation. But, the desire motivated yajna-s like – Agneya, DharSa-puurNamaasa, PuthreshTi, etc.., expecting heaven, wealth, children etc…, will only lead to repeated rebirths).
+</details>
 </details>
 
 </div>
@@ -989,172 +1044,147 @@ he does, there is no दोष.
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥2.41॥  
+॥2.41॥   
   
-**व्यवसायात्मिका** निश्चयस्वभावा **एका** एव **बुद्धिः** इतर-विपरीत-बुद्धि-शाखा-भेदस्य बाधिका सम्यक्-प्रमाण-जनितत्वात् इह श्रेयो-मार्गे हे **कुरु-नन्दन**।  
-याः पुनः इतरा विपरीत-बुद्धयः यासां शाखा-भेद-प्रचार-वशात् अनन्तः अपारः अनुपरतः संसारो नित्य-प्रततो विस्तीर्णो भवति  
-प्रमाण-जनित–विवेक-बुद्धि-निमित्त-वशाच् च उपरतास्व् अनन्त-भेदबुद्धिषु संसारोऽप्युपर-मते ता बुद्धयः **बहु-शाखाः** बह्व्यः शाखाः यासां ताः बहु-शाखाः बहु-भेदा इत्य् एतत्।  
-प्रतिशाखाभेदेन **हि अनन्ताश् च बुद्धयः**।  
-केषाम् **अव्यवसायिनां** प्रमाण-जनित–विवेक-बुद्धि-रहितानाम् इत्यर्थः॥  
-येषां व्यवसायात्मिका बुद्धिर् नास्ति ते
-</details>
+**व्यवसायात्मिका** निश्चयस्वभावा **एका** एव **बुद्धिः** इतर-विपरीत-बुद्धि-शाखा-भेदस्य बाधिका सम्यक्-प्रमाण-जनितत्वात् इह श्रेयो-मार्गे हे **कुरु-नन्दन**।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.41॥  
-  
-**व्यवसायात्मिका** निश्चयस्वभावा **एका** एव **बुद्धिः** इतरविपरीतबुद्धिशाखाभेदस्य बाधिका सम्यक्प्रमाणजनितत्वात् इह श्रेयोमार्गे हे **कुरुनन्दन**। याः पुनः इतरा विपरीतबुद्धयः यासां शाखाभेदप्रचारवशात् अनन्तः अपारः अनुपरतः संसारो नित्यप्रततो विस्तीर्णो भवति प्रमाणजनितविवेकबुद्धिनिमित्तवशाच्च उपरतास्वनन्तभेदबुद्धिषु संसारोऽप्युपरमते ता बुद्धयः **बहुशाखाः** बह्व्यः शाखाः यासां ताः बहुशाखाः बहुभेदा इत्येतत्। प्रतिशाखाभेदेन **हि अनन्ताश्च बुद्धयः**। केषाम् **अव्यवसायिनां** प्रमाणजनितविवेकबुद्धिरहितानामित्यर्थः॥  
-येषां व्यवसायात्मिका बुद्धिर्नास्ति ते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.41 Kuru-nandana, O scion of the Kuru dynasty; iha, is this path to
-Liberation; there is only eka, a single; vyavasayatmika, one-pointed;
-buddhih, conviction, which has been spoken of in the Yoga of Knowledge
-and which has the characteristics going to be spoken of in (Karma-)
-yoga. It is resolute by nature and annuls the numerous branches of the
-other opposite thoughts, since it originates from the right source of
-knowledge. \[The right source of knowledge, viz the Vedic texts, which
-are above criticism.\] Those again, which are the other buddhayah,
-thoughts; they are bahu-sakhah, possessed of numerous branches, i.e.
-possessed of numerous variations. Owing to the influence of their many
-branches the worldly state becomes endless, limitless, unceasing,
-ever-growing and extensive. \[Endless, because it does not cease till
-the rixe of full enlightenment; limitless, because the worldly state,
-which is an effect, springs from an unreal source.\] But even the
-worldly state ceases with the cessation of the infinite branches of
-thoughts, under the influence of discriminating wisdom arising from the
-valid source of knowledge. (And those thoughts are) hi, indeed; anantah,
-innumerable under every branch. Whose thoughts; Avyavasayinam, of the
-irresolute ones, i.e. of those who are devoid of discriminating wisdom
-arising from the right source of knowledg.
+2.41 Kuru-nandana, O scion of the Kuru dynasty; iha, is this path to Liberation; there is only eka, a single; vyavasayatmika, one-pointed; buddhih, conviction, which has been spoken of in the Yoga of Knowledge and which has the characteristics going to be spoken of in (Karma-) yoga.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.41॥ जो यह बुद्धि साङ्ख्यके विषयमें कही गयी है और जो योगके विषयमें अब
-कही जानेवाली है वह  
+॥2.41॥ जो यह बुद्धि साङ्ख्यके विषयमें कही गयी है और जो योगके विषयमें अब कही जानेवाली है वह  
   
-हे कुरुनन्दन इस कल्याणमार्गमें व्यवसायात्मिका निश्चय स्वभाववाली बुद्धि
-एक ही है यानि यथार्थ प्रमाणजनित होनेके कारण अन्य विपरीत बुद्धियोंके
-शाखाभेदोंकी बाधक है।  
-जो इतर ( दूसरी ) बुद्धियाँ हैं जिनके शाखाभेदके विस्तारसे संसार अनन्त
-अपार और अनुपरत होता है अर्थात् निरन्तर अत्यन्त विस्तृत होता है उन अनन्त
-भेदोंवाली बुद्धियोंका प्रमाणजनित विवेकबुद्धिके बलसे अन्त हो जानेपर
-संसारका भी अन्त हो जाता है।  
-परंतु जो अव्यवसायी हैं जो प्रमाणजनित विवेकबुद्धिसे रहित हैं उनकी वे
-बुद्धियाँ बहुत शाखा अर्थात् बहुत भेदोंवाली और प्रतिशाखाभेदसे अनन्त होती
-हैं।
+हे कुरुनन्दन इस कल्याणमार्गमें व्यवसायात्मिका निश्चय स्वभाववाली बुद्धि एक ही है यानि यथार्थ प्रमाणजनित होनेके कारण अन्य विपरीत बुद्धियोंके शाखाभेदोंकी बाधक है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.41॥ ननु बुद्धि-द्वयातिरिक्तानि बुद्ध्य्-अन्तराण्य् अपि
-काणादादि-शास्त्र-प्रसिद्धानि विद्यन्ते।  
-तथाच कथं बुद्धि-द्वयम् एव
-भगवतोपदिष्टम् इति तत्राह **येयमिति।** सैवैका प्रमाण-भूता बुद्धिर् इत्य् आह
-**व्यवसायात्मिकेति।** बुद्ध्य्-अन्तराण्य-विवेक-मूलान्य-प्रमाणानीत्याह
-**बहु-शाखा हीति।** व्यवसायात्मिकाया बुद्धेः श्रेयो-मार्गे प्रवृत्ताया
-विवक्षितं फलम् आह **इतरेति।** प्रकृत-बुद्धि-द्वयापेक्षयेतरा
-विपरीताश् चाप्रमाण-जनिताः स्व-कपोल-कल्पिता या बुद्धयस् तासां शाखा-भेदो यः
-संसार-हेतुस् तस्य बाधिकेति यावत्।  
-तत्र हेतुः **सम्यग् इति।**
-निर्दोष-वेद-वाक्य-समुत्थत्वाद् उक्तम् उपायोपेय-भूतं बुद्धि-द्वयं
-साक्षात् पारम्पर्याभ्यां संसार-हेतु-बाधकमित्य् अर्थः।  
-उत्तरार्धं व्याचष्टे
-**याः पुनर् इति।** प्रकृत-बुद्धि-द्वयापेक्षयार्थान्तरत्वमितरत्वम्।
-तासाम् अनर्थ-हेतुत्वं दर्शयति **यासाम् इति।** अप्रामाणिक-बुद्धीनां
-प्रसक्तानुप्रसक्त्या जायमानानाम् अतीव  
-बुद्धि-परिणाम-विशेषाः शाखा-भेदास् तेषां
-प्रचारः प्रवृत्तिस् तद् वशाद् इत्य् एतत् अनन्तत्वं सम्यग्-ज्ञानम् अन्तरेण
-निवृत्ति-विरहितत्वम् अपरत्वं कार्यस्यैव सतो वस्तु-भूत-कारण-विरहितत्वम्।
-अनुपरतत्वं स्फोरयति **नित्येति।** कथं तर्हि तन्-निवृत्त्या
-पुरुषार्थ-परिसमाप्तिस् तत्राह **प्रमाणेति।**
-अन्वय-व्यतिरेकाख्येनानुमानेनागमेन च पदार्थ-परिशोधन–परिनिष्पन्ना
-विवेकात्मिका या बुद्धिस्तां निमित्तीकृत्य
-समुत्पन्न-सम्यग्-बोधानुरोधात् प्रकृता विपरीत-बुद्धयो व्यावर्तन्ते
-तास्वसंख्यातासु व्यावृत्तासु सतीषु निरालम्बनतया संसारो ऽपि
-स्थातुमशक्नुवन्नुपरतो भवतीत्यर्थः।  
-याः
-पुनर् इत्य् उपक्रान्तास् तत्त्व-ज्ञानापनोद्याः संसारास्पदी-भूता
-विपरीत-बुद्धीर् अनुक्रामति  **ता बुद्धय इति।** बुद्धीनां वृक्षस्येव कुतो
-बहु-शाखित्वं तत्राह **बहु-भेदा इत्य् एतद् इति।** एकैकां बुद्धिं प्रति
-शाखा-भेदो ऽवान्तर-विशेषस् तेन बुद्धीनामसंख्यत्वं प्रख्यातमित्याह
-**प्रतिशाखेति।** बुद्धीनाम् आनन्त्यप्रसिद्धि-प्रद्योतनार्थो हि शब्दः।
-सम्यग्-ज्ञानवतां यथोक्त-बुद्धि-भेद-भाक्त्वमप्रसिद्धमित्याशङ्क्य प्रत्याह
-**केषामित्यादिना।  
+॥2.41॥ ननु बुद्धि-द्वयातिरिक्तानि बुद्ध्य्-अन्तराण्य् अपि काणादादि-शास्त्र-प्रसिद्धानि विद्यन्ते। तथाच कथं बुद्धि-द्वयम् एव भगवतोपदिष्टम् इति तत्राह **येयमिति।** सैवैका प्रमाण-भूता बुद्धिर् इत्य् आह **व्यवसायात्मिकेति।** बुद्ध्य्-अन्तराण्य-विवेक-मूलान्य-प्रमाणानीत्याह **बहु-शाखा हीति।** व्यवसायात्मिकाया बुद्धेः श्रेयो-मार्गे प्रवृत्ताया विवक्षितं फलम् आह **इतरेति।** प्रकृत-बुद्धि-द्वयापेक्षयेतरा विपरीताश् चाप्रमाण-जनिताः स्व-कपोल-कल्पिता या बुद्धयस् तासां शाखा-भेदो यः संसार-हेतुस् तस्य बाधिकेति यावत्। तत्र हेतुः **सम्यग् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे! कुरु नन्दऩ! इन्द च्रेयोमार्क्कमाऩ व्यवसात्मिगा, ऎऩ्ऱाल् निच्चय स्वबावमुडैय पुत्ति अदु ऒऩ्ऱे। ऎन्द इन्द पुत्तियाऩदु पिरमाणत्तिऩाल् उण्डाऩदाल् मऱ्ऱविबरीद पुत्तियिल् उळ्ळ सागा पेदङ्गळै (पल किळैगळाग पिरिन्दु निऱ्कुम् संसा रत्तिल् उळ्ळ पेदङ्गळै) पादिक्किऱदु। (नीक्कुगिऱदु)
+
+</details>
+
+</details>
+
+  
+याः पुनः इतरा विपरीत-बुद्धयः यासां शाखा-भेद-प्रचार-वशात् अनन्तः अपारः अनुपरतः संसारो नित्य-प्रततो विस्तीर्णो भवति  
+प्रमाण-जनित–विवेक-बुद्धि-निमित्त-वशाच् च उपरतास्व् अनन्त-भेदबुद्धिषु संसारोऽप्युपर-मते ता बुद्धयः **बहु-शाखाः** बह्व्यः शाखाः यासां ताः बहु-शाखाः बहु-भेदा इत्य् एतत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is resolute by nature and annuls the numerous branches of the other opposite thoughts, since it originates from the right source of knowledge. \[The right source of knowledge, viz the Vedic texts, which are above criticism.\] Those again, which are the other buddhayah, thoughts; they are bahu-sakhah, possessed of numerous branches, i.e. possessed of numerous variations. Owing to the influence of their many branches the worldly state becomes endless, limitless, unceasing, ever-growing and extensive. \[Endless, because it does not cease till the rixe of full enlightenment; limitless, because the worldly state, which is an effect, springs from an unreal source.\] But even the worldly state ceases with the cessation of the infinite branches of thoughts, under the influence of discriminating wisdom arising from the valid source of knowledge. (And those thoughts are) hi, indeed; anantah, innumerable under every branch.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो इतर ( दूसरी ) बुद्धियाँ हैं जिनके शाखाभेदके विस्तारसे संसार अनन्त अपार और अनुपरत होता है अर्थात् निरन्तर अत्यन्त विस्तृत होता है उन अनन्त भेदोंवाली बुद्धियोंका प्रमाणजनित विवेकबुद्धिके बलसे अन्त हो जानेपर संसारका भी अन्त हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+निर्दोष-वेद-वाक्य-समुत्थत्वाद् उक्तम् उपायोपेय-भूतं बुद्धि-द्वयं साक्षात् पारम्पर्याभ्यां संसार-हेतु-बाधकमित्य् अर्थः। उत्तरार्धं व्याचष्टे **याः पुनर् इति।** प्रकृत-बुद्धि-द्वयापेक्षयार्थान्तरत्वमितरत्वम्। तासाम् अनर्थ-हेतुत्वं दर्शयति **यासाम् इति।** अप्रामाणिक-बुद्धीनां प्रसक्तानुप्रसक्त्या जायमानानाम् अतीव  
+बुद्धि-परिणाम-विशेषाः शाखा-भेदास् तेषां प्रचारः प्रवृत्तिस् तद् वशाद् इत्य् एतत् अनन्तत्वं सम्यग्-ज्ञानम् अन्तरेण निवृत्ति-विरहितत्वम् अपरत्वं कार्यस्यैव सतो वस्तु-भूत-कारण-विरहितत्वम्। अनुपरतत्वं स्फोरयति **नित्येति।** कथं तर्हि तन्-निवृत्त्या पुरुषार्थ-परिसमाप्तिस् तत्राह **प्रमाणेति।** अन्वय-व्यतिरेकाख्येनानुमानेनागमेन च पदार्थ-परिशोधन–परिनिष्पन्ना विवेकात्मिका या बुद्धिस्तां निमित्तीकृत्य समुत्पन्न-सम्यग्-बोधानुरोधात् प्रकृता विपरीत-बुद्धयो व्यावर्तन्ते तास्वसंख्यातासु व्यावृत्तासु सतीषु निरालम्बनतया संसारो ऽपि स्थातुमशक्नुवन्नुपरतो भवतीत्यर्थः। याः पुनर् इत्य् उपक्रान्तास् तत्त्व-ज्ञानापनोद्याः संसारास्पदी-भूता विपरीत-बुद्धीर् अनुक्रामति  **ता बुद्धय इति।** बुद्धीनां वृक्षस्येव कुतो बहु-शाखित्वं तत्राह **बहु-भेदा इत्य् एतद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎन्द मऱ्ऱबुत्तिगळुण्डो अदऩुडैय सागा (किळै) पेदङ्गळिऩ् पिरच्चारत्तिऩाल् संसारमाऩदु अनन्दमायुम् कडक्क मुडियाददायुम्, अऩुबरदमायुम् (तळ्ळत्तगाददायुम्) निरन्दरमाग मिगवुम् विरिन्ददायुम् इरुक्किऩ्ऱऩ। इन्द अऩन्द पुत्ति पेदङ् गळ् पिरमाणत्तिऩाल् उण्डाऩ विवेग पुत्तियिऩाल् मुडिवु अडै युम् पॊऴुदु संसारमुम् मुडिवडैगिऱदु।
+
+आऩाल् ऎवर्गळ् अव्वियवसायिगळाय् (निच्चयबुत्ति अऱ्ऱवर् कळाय् इरुक्किऱार्गळो अवर्गळ् पिरमाणत्तिऩाल् उण्डाऩ विवेग पुत्ति अऱ्ऱवर्गळाय् इरुक्किऱार्गळ्। अवर्गळुडैय पुत्तियिल् पेदङ्गळ् (सागा) उळ्ळऩ। ऒव्वॊरु सागैयिलुम् मुडिवऱ्ऱ पेदङ्गळ् उळ्ळऩ।
+
+</details>
+
+</details>
+
+  
+प्रतिशाखाभेदेन **हि अनन्ताश् च बुद्धयः**।   
+केषाम् **अव्यवसायिनां** प्रमाण-जनित–विवेक-बुद्धि-रहितानाम् इत्यर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Whose thoughts; Avyavasayinam, of the irresolute ones, i.e. of those who are devoid of discriminating wisdom arising from the right source of knowledg.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जो अव्यवसायी हैं जो प्रमाणजनित विवेकबुद्धिसे रहित हैं उनकी वे बुद्धियाँ बहुत शाखा अर्थात् बहुत भेदोंवाली और प्रतिशाखाभेदसे अनन्त होती हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एकैकां बुद्धिं प्रति शाखा-भेदो ऽवान्तर-विशेषस् तेन बुद्धीनामसंख्यत्वं प्रख्यातमित्याह **प्रतिशाखेति।** बुद्धीनाम् आनन्त्यप्रसिद्धि-प्रद्योतनार्थो हि शब्दः। सम्यग्-ज्ञानवतां यथोक्त-बुद्धि-भेद-भाक्त्वमप्रसिद्धमित्याशङ्क्य प्रत्याह **केषामित्यादिना।  
 **
+
+</details>
+
+</details>
+
+  
+येषां व्यवसायात्मिका बुद्धिर् नास्ति ते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळुक्कु वियवसायात्मिगा (तीर्माऩम् एऱ्पडुत्तप्पट्ट) पुत्ति इल्लैयो अवर्गळ्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.41॥ नन्व् एवं साङ्ख्य-योगयोर् महाभयात् त्राण-हेतुत्वं तुल्यं
-चेत्कोऽनयोर् विशेष इत्य् आशङ्क्य साङ्ख्यानां पात-शङ्का नास्ति योगिनां तु
-यावद्-विदेह-कैवल्यं पात-शङ्कास्तीत्याह **व्यवसायात्मिकेति।**
-व्यवसायस् तत्त्वनिश्चयस्तदात्मिका तद् आकारा बुद्धिर् अन्तःकरण-वृत्तिःअहं
-ब्रह्मास्मि इति वाक्य-जन्या ब्रह्माकारान्तःकरण-वृत्तिर् ब्रह्म-विद्याभिधाना
-समस्त-वृत्त्य्-अन्तर-बाधेन सम्यग् अभ्युदिता एका एकैव।  
-सकृद्-विभातो ह्येष
-ब्रह्म-लोकः इति श्रुतेः।  
+॥2.41॥ नन्व् एवं साङ्ख्य-योगयोर् महाभयात् त्राण-हेतुत्वं तुल्यं चेत्कोऽनयोर् विशेष इत्य् आशङ्क्य साङ्ख्यानां पात-शङ्का नास्ति योगिनां तु यावद्-विदेह-कैवल्यं पात-शङ्कास्तीत्याह **व्यवसायात्मिकेति।** व्यवसायस् तत्त्वनिश्चयस्तदात्मिका तद् आकारा बुद्धिर् अन्तःकरण-वृत्तिःअहं ब्रह्मास्मि इति वाक्य-जन्या ब्रह्माकारान्तःकरण-वृत्तिर् ब्रह्म-विद्याभिधाना समस्त-वृत्त्य्-अन्तर-बाधेन सम्यग् अभ्युदिता एका एकैव।  
+सकृद्-विभातो ह्येष ब्रह्म-लोकः इति श्रुतेः।  
 ब्रह्मैव लोको ब्रह्म-लोक इह ब्रह्मैव।  
-नहि
-सकृज् ज्ञाते  ब्रह्मणि ज्ञातव्यं कर्तव्यं वा किञ्चिद् अवशिष्यते
-कृत-कृत्यत्वाद् ब्रह्म-विदोऽतोऽस्य पातशङ्का नास्ति।  
-अव्यवसायिनाम् अज्ञानिनां
-तु बुद्धयो ऽनन्ताः ताश्च प्रत्येकं बहु-शाखा इति इदम् एव मम श्रेय इति
-निश्चयस्य दुर्लभत्वात् कदाचिद् अश्रेयस्यपि श्रेयो बुद्धौ सत्यां
-पात-शङ्कास्तीति महांस्तयोर् विशेषे इति भावः।
+नहि सकृज् ज्ञाते  ब्रह्मणि ज्ञातव्यं कर्तव्यं वा किञ्चिद् अवशिष्यते कृत-कृत्यत्वाद् ब्रह्म-विदोऽतोऽस्य पातशङ्का नास्ति।  
+अव्यवसायिनाम् अज्ञानिनां तु बुद्धयो ऽनन्ताः ताश्च प्रत्येकं बहु-शाखा इति इदम् एव मम श्रेय इति निश्चयस्य दुर्लभत्वात् कदाचिद् अश्रेयस्यपि श्रेयो बुद्धौ सत्यां पात-शङ्कास्तीति महांस्तयोर् विशेषे इति भावः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.41॥ इह मोक्ष-मार्गे व्यवसायात्मिका निश्चयात्मिकोपायोपेय-बुद्धिर् एक
-सभ्यक्-प्रमाण-जनितत्वादित-विपरीत-बुद्धि-शाखा-भेदस्य बाधिका।  
-येतु
-व्यवसायात्मिका परमेश्वरभक्त्यैव तरिष्याम् इति निश्चयात्मिकेति वर्णयन्ति
-तद् बुद्धेः स्वरुपं निरुपितं प्रमाण-जनितत्वाद् इतिवद् अद्भिर् भाष्यकृद्भिः सा
-दृढेत्युक्तम् इति न विरोधः।  
-अव्यवसायिनां प्रमाण-जनित-विवेक-बुद्धि-रहितानां
-कामिनां बुद्धयो बहु-शाखाः बह्व्यो ऽनुपरत-संसार-प्रदाः शाखा यासां ताः
-प्रतिशाखाभेदेन ह्यनन्ताश् च कामनानामानन्त्यात्।  
-यत् तु नन्व् एवं
-साङ्ख्य-योगयोर् महा-भयात्राण-हेतुत्वं तुल्यं चेत्कोऽनयोर् विशेष इत्य् आशङ्क्य
-साङ्ख्यानां पात-शङ्का नास्ति योगिनां तु यावद्-विदेह–कैवल्यं
-पात-शङ्कास्तीत्याह व्यवसायात्मिकेति तच्-चिन्त्यम्।  
-योगस्तवन-परस्य ग्रन्थस्य
-तन्-निन्दापरत्वेनोत्यापनस्यानुचितत्वात् कामात्मान इत्य्-आदिना सकामस्य।
-निन्दाप्रतीतेः स्पष्टत्वाच् च।  
-तव तूत्तमवंशोद्भवस्य व्यवसायात्मिकैव
-बुद्धिर् युक्तेति सूचयन्नाह कुरु-नन्दनेति।
+॥2.41॥ इह मोक्ष-मार्गे व्यवसायात्मिका निश्चयात्मिकोपायोपेय-बुद्धिर् एक सभ्यक्-प्रमाण-जनितत्वादित-विपरीत-बुद्धि-शाखा-भेदस्य बाधिका।  
+येतु व्यवसायात्मिका परमेश्वरभक्त्यैव तरिष्याम् इति निश्चयात्मिकेति वर्णयन्ति तद् बुद्धेः स्वरुपं निरुपितं प्रमाण-जनितत्वाद् इतिवद् अद्भिर् भाष्यकृद्भिः सा दृढेत्युक्तम् इति न विरोधः।  
+अव्यवसायिनां प्रमाण-जनित-विवेक-बुद्धि-रहितानां कामिनां बुद्धयो बहु-शाखाः बह्व्यो ऽनुपरत-संसार-प्रदाः शाखा यासां ताः प्रतिशाखाभेदेन ह्यनन्ताश् च कामनानामानन्त्यात्।  
+यत् तु नन्व् एवं साङ्ख्य-योगयोर् महा-भयात्राण-हेतुत्वं तुल्यं चेत्कोऽनयोर् विशेष इत्य् आशङ्क्य साङ्ख्यानां पात-शङ्का नास्ति योगिनां तु यावद्-विदेह–कैवल्यं पात-शङ्कास्तीत्याह व्यवसायात्मिकेति तच्-चिन्त्यम्।  
+योगस्तवन-परस्य ग्रन्थस्य तन्-निन्दापरत्वेनोत्यापनस्यानुचितत्वात् कामात्मान इत्य्-आदिना सकामस्य। निन्दाप्रतीतेः स्पष्टत्वाच् च।  
+तव तूत्तमवंशोद्भवस्य व्यवसायात्मिकैव बुद्धिर् युक्तेति सूचयन्नाह कुरु-नन्दनेति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥2.41॥ एतद् उपपादनाय तम् एतम् इति वाक्य-विहितानाम् एकार्थत्वम् आह हे कुरु-नन्दन इह
-श्रेयोमार्गेतम् एतम् इति वाक्ये वा  
+॥2.41॥ एतद् उपपादनाय तम् एतम् इति वाक्य-विहितानाम् एकार्थत्वम् आह हे कुरु-नन्दन इह श्रेयोमार्गेतम् एतम् इति वाक्ये वा  
   
-व्यवसायात्मिका आत्म-तत्त्व-निश्चयात्मिका बुद्धिर् एकैव चतुर्णाम् आश्रमाणां
-साध्या विवक्षितावेदानुवचनेन इत्यादौ तृतीया विभक्त्या प्रत्येकं
-निरपेक्ष-साधनत्व-बोधनात्।  
+व्यवसायात्मिका आत्म-तत्त्व-निश्चयात्मिका बुद्धिर् एकैव चतुर्णाम् आश्रमाणां साध्या विवक्षितावेदानुवचनेन इत्यादौ तृतीया विभक्त्या प्रत्येकं निरपेक्ष-साधनत्व-बोधनात्।  
 भिन्नार्थत्वे हि समुच्चयः स्यात्।  
-एकार्थत्वे ऽपि
-दर्श-पूर्णमासाभ्यामितिवद् वन्द्वसमासेन यद् अग्नये च प्रजापतये च इतिवच् चशब्देन
-वा न तथात्र किंचित्प्रमाणमस्तीत्यर्थः।  
-साङ्ख्य-विषया योग-विषया च
-बुद्धिर् एक-फलत्वाद् एका व्यवसायात्मिका सर्व-विपरीत-बुद्धीनां बाधिका
-निर्दोष-वेद-वाक्य-समुत्थत्वाद् इतरास्त्व-व्यवसायिनां बुद्धयो बाध्या इत्य् अर्थ
-इति भाष्य-कृतः।  
-अन्ये तु परमेश्वराराधनेनैव संसारं तरिष्यामीति
-निश्चयात्मिका एकनिष्ठैव बुद्धिर् इह कर्मयोगे भवतीत्यर्थम् आहुः।  
-सर्वथापि तु
-ज्ञान-काण्डानुसारेणस्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् इत्य् उपपन्नम्
-कर्म-काण्डे पुनर् बहु-शाखा अनेक-भेदाः कामानाम् अनेक-भेदत्वात् अनन्ताश् च
-कर्म-फल-गुण-फलादि-प्रकारोपशाखा-भेदात् बुद्धयो भवन्त्य् अव्यवसायिनाम्।
-तत्-फल-कामानां बुद्धीनामानन्त्य् अप्रसिद्धिद्योतनार्थो हि शब्दः।  
-अतः
-काम्य-कर्मापेक्षया महद्-वैलक्षण्यं  
+एकार्थत्वे ऽपि दर्श-पूर्णमासाभ्यामितिवद् वन्द्वसमासेन यद् अग्नये च प्रजापतये च इतिवच् चशब्देन वा न तथात्र किंचित्प्रमाणमस्तीत्यर्थः।  
+साङ्ख्य-विषया योग-विषया च बुद्धिर् एक-फलत्वाद् एका व्यवसायात्मिका सर्व-विपरीत-बुद्धीनां बाधिका निर्दोष-वेद-वाक्य-समुत्थत्वाद् इतरास्त्व-व्यवसायिनां बुद्धयो बाध्या इत्य् अर्थ इति भाष्य-कृतः।  
+अन्ये तु परमेश्वराराधनेनैव संसारं तरिष्यामीति निश्चयात्मिका एकनिष्ठैव बुद्धिर् इह कर्मयोगे भवतीत्यर्थम् आहुः।  
+सर्वथापि तु ज्ञान-काण्डानुसारेणस्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् इत्य् उपपन्नम् कर्म-काण्डे पुनर् बहु-शाखा अनेक-भेदाः कामानाम् अनेक-भेदत्वात् अनन्ताश् च कर्म-फल-गुण-फलादि-प्रकारोपशाखा-भेदात् बुद्धयो भवन्त्य् अव्यवसायिनाम्। तत्-फल-कामानां बुद्धीनामानन्त्य् अप्रसिद्धिद्योतनार्थो हि शब्दः।  
+अतः काम्य-कर्मापेक्षया महद्-वैलक्षण्यं  
 शुद्ध्य्-अर्थ-कर्मणामित्य् अभिप्रायः।
 </details>
 
@@ -1210,6 +1240,10 @@ arising from the right source of knowledg.
 <details><summary>Mahadeva Sastri</summary>
 
 Here, O son of Kuru, there is one thought of a resolute nature. Many-branched and endless are the thoughts of the irresolute.
+
+The wisdom concerning Sâṅkhya and Yoga thus far described is of the following nature:
+
+Here, O son of Kuru, in this path to Bliss, there is only one thought of a resolute nature, and it is subversive of all other many-branched thoughts opposed to it,—that thought having sprung from the right source of knowledge. Those other thoughts which are opposed to it are various. By acting up to these many-branched thoughts, saṃsâra becomes endless and ever-spreading. But when, owing to discrimination produced by the right source of knowledge, these thoughts of endless variety cease, saṃsâra also ceases. Owing to variety in each of their branches, the thoughts of the irresolute—of those who are not possessed of the discrimination produced by the right source of knowledge—are endless.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1318,6 +1352,28 @@ Here, O son of Kuru, there is one thought of a resolute nature. Many-branched an
 तत्र बुद्धि-स्थैर्य-रूपो महान् गुण इत्याह—' व्यवसायात्मिका बुद्धिर् एका' (२।४१) इति।  
 एवं कर्मयोगे गुणं प्रदर्श्य व्यतिरेके दोष प्रदर्शयति–बहु-शाखा ह्यनन्ताश् च बुद्धयोऽव्यवसायिनाम्’ (२।४१) इति।
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+अस्य न पूर्वग्रन्थेन संबन्धः । तथा सति व्यवसायविषयत्वखण्डनस्यासङ्गत्यापत्तिः ।
+
+प्राभाकरैर्व्यवसायस्य स्वविषयत्वाङ्गीकारात् किंतु नन्वित्यादिशङ्कोत्तरेणैवेति बोध्यम् । कर्तृकर्मविरोधेन तद्भानानुपपत्तेरिति । कर्तृकर्मणोस्तादात्म्येन यो विरोधः एकक्रियां प्रति कर्तृत्वकर्मत्वयोर्यो विरोध इति यावत्तेन तदापत्तिभयेन प्राभाकरमतसिद्धस्यात्मभानस्यानुपपत्तेरित्यर्थः । तथाच प्राभाकरैर्यथास्वप्रकाशज्ञानस्याश्रयत्वं विषयत्वं चात्मनोऽभ्युपेयते तथाभ्युपगम्येत चेत् एकज्ञानक्रियानिरूपितयोर्विरुद्धयोः कर्तृत्वकर्मत्वयोरेकत्रात्मन्यापत्तिः स्यान्नत्वेवमभ्युपेयत इति भावः । स्वप्रकाशज्ञानमात्रेति । मात्रपदेन साक्षित्वप्रमात्वादैर्वस्तुभूतस्य व्यवच्छेदः । अविद्योपहित इति । इदं चैकसाक्षिवादे यन्मतेऽन्तःकरणस्य विशेषणत्वे प्रमातृत्वरूपं जीवत्वं तस्योपलक्षणत्वे तु साक्षित्वं तन्मते नानैवसाक्षी एको देव इत्यत्र ।
+
+कर्मयोगबुद्धौ तत्त्वविषयकत्वरूपस्य व्यवसायपदार्थघटकविशेषणस्यासंभवाद्विपरीतबुद्धिबाधकत्वरूपं तमाह-सर्वेत्यादि । कर्मयोगबुद्धेरपि कर्मानुष्ठानचेतोविशुद्धिश्रवणादिपरंपरयात्मतत्त्वनिर्विकल्पद्वारास्त्येव कथंचिद्वाधकत्वमिति नानुषपत्तिः । अव्यवसायिनामिति । निरुक्तव्यवसायात्मकबुद्धिमतो भिन्नानाम् । बुद्धय ऐहिकामुष्मिकफलमात्रानुबन्धिन्यः साध्यसाधनेतिकर्तव्यतादिगोचरा बाह्या एवेत्यर्थः । एकेत्यस्यार्थमाह- एकनिष्ठेति । एकस्मिन्प्रधानतया ग्राह्ये परमेश्वराराधनमात्रनिष्ठसंसारसंतरणोपायत्वरूपे निष्ठा परिसमाप्तिर्यस्याः सा । अर्थात्तदितरगोचरा । नह्येवमव्यवसायिना बुद्धिरस्त्याख्यातफलतत्साधनाद्यनेकविषयकत्वादित्यर्थ इति ।
+
+४१ ॥ प्रमाणस्येति । वेदान्तवाक्यादेरित्यर्थः । अध्ययनविध्युपात्तेति । ऽस्वाध्यायोऽध्येतव्यऽ इति विध्युपात्तेत्यर्थः । साध्यसाधनसंबन्धप्रतिभानादिति । कर्मकाण्डवाजजन्यबोध इत्यादिः । तथाचोक्तवाचा यत्फलसाधनत्वेन कर्मावबोध्यते स्वजन्यसाध्यसाधनेतिकर्तव्यताबोधप्रयुक्तकर्मानुष्ठानद्वारा तदेव फलं तादृशवाचस्तयैव साध्यत्वेन बोधितमित्यन्वत्तात्तापानुबन्धित्वेन विवेकवतामनभिलषितेन तादृशफलेन विशिष्टं कर्माङ्गाडफलानुबन्धि किंशुककुसुममुल्यमविवेकिनामेव कामितमिति तैः किंशुकपुष्पसदृशैः कर्मभिर्बोध्यबोधकभावसंबन्धेन पुष्यैर्जन्यजनकभावसंबन्धेन किंशुकलतार्मिव संबद्धाभित्यापातरमणीयामिति पर्यवसितार्थः । निरतिशयफलाभावाच्चेति । -कर्मफलं स्वर्गादि सातिशयमेव मोक्षस्य स्वप्रकाशपरमानन्दात्मकस्वरूपस्याभिव्यक्तमात्रेण ज्ञानफलतामुपगतस्य नित्यस्य सर्वातिशायिनः सत्त्वादितिऽ सातिशयफलत्वादप्यापातरमणीयामित्यर्थः । ददातीति । तथेति । स्वार्थज्ञानद्वारा पारम्पर्येण जन्मादिनिष्पादकत्वमेव तद्दातृत्वं बोध्यम् । विचारजन्यतात्पर्यज्ञानशून्या इति । साक्षात्परम्परया वा सर्वेषां वेदवाक्यानामद्वितीये ब्रह्मव्येव भवति विचारेण तात्पर्यग्रहः । तादृशग्रहवतां च न स्वर्गादिफले परमार्थत्वग्रहो नापि च तादृशफलसाधनकर्मविधायकत्वेन प्रकृष्टत्वेन कर्मकाण्डश्रुतीनामभ्युपगमः ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—पूर्वेण श्लोकेन काम्यकर्माऽपेक्षया नियमेन मोक्षसाधकतया कर्मयोगस्य वैशिष्ट्यमुक्तम् । अथ परेण काम्यकर्मबुद्ध्यपेक्षया प्रोक्तायाः सांख्यबुद्धेर्वक्ष्यमाणायाः कर्मयोगबुद्धेश्च वैशिष्ट्यमुच्यते—व्यवसायेति ।  
+व्याख्या—कुरुनन्दन, हे कुरुवंशभूषण, इह श्रेयोमार्गे-कर्मयोगे तदुपकृतसांख्ययोगे चेत्यर्थः । व्यवसायात्मिका व्यवसायः निश्चयः प्रत्यासत्त्या आत्मतत्त्वनिश्चयः । स आत्मा स्वरूपं यस्याः सा आत्मतत्त्वनिश्चयस्वरूपा । बुद्धिः ऽआत्मा जन्मादिसर्वविकारशून्यः ।ऽ ऽनिःसङ्गम् ईश्वराय कृतं कर्म ईश्वरप्रसादेन चित्तशुद्धिद्वारा तादृशात्मप्रत्यक्षजनकम् सत् सर्वदुःखनिवारकम्ऽ इत्येवं ज्ञानरूपा । एका-बुद्धिद्वयत्वेऽपि अङ्गाङ्गिभावेन मोक्षरूपैकफलजनकत्वात् एकत्वसंख्यावती । अस्तीतिःशेषः । योगबुद्धिर्हि सांख्यबुद्धेरङ्गम् । संख्यायाः स्वेतरसंख्याव्यवच्छेदकत्वस्वभावाद् एकेत्यस्य एकैवेत्यर्थः । मुमुक्षोरिति च शेषः । कुरुनन्दनेति संबोधनेन उत्तमकुले जातस्य तव व्यवसायात्मकैकबुद्धिरेव युक्तेति सूचितम् । ननु इह श्रेयोमार्गे मुमुक्षोः कर्मयोगोपकृतसांख्ययोगबुद्धौ जातायाम् तद्विपरीता इतराः काम्यकर्मविषयकबुद्धयस्तदीयशाखाभेदाश्च कुतो न जायन्ते ? कामानां हृदि उत्थाने सति तत्पूर्तयेऽधीतवेदतया तत्पूरककर्मविषयकबुद्धेरपि प्राप्तत्वादितिचेद्-मैवम् । यतः सांख्ययोगबुद्धिरितरविपरीतबुद्धिशाखाभेदानां कामोत्थानबाधनद्वारा बाधिका भवति, वेदान्तरूपसम्यक्प्रमाणजनितत्वात् । अतः श्रेयोमार्गे व्यवसायात्मिका एकैव बुद्धिरस्तीति भावः । (तद्विपरीतम्) अव्यवसायिनाम् वेदान्तजनिततत्त्वनिश्चयात्मकतत्त्वविवेकबुद्धिरहितानाम् । हि तु । बुद्धयः अव्यवसायात्मिकाः काम्यकर्मविषयकबुद्धयः, बहुशाखाः, बहुभेदाः, कामानां स्वर्गपुत्रधनकलत्रादिभेदैर्बहुभेदत्वादिति भावः । अनन्ताश्च एकैकस्याऽपि कामभेदस्य बह्ववान्तरभेदवत्त्वेन अनन्तसंख्याश्च भवन्तीति शेषः । मुमुक्षूणाम् व्यवसायत्मकैकबुद्धेः फलं संसारान्मोक्षे अनन्तसुखम्, कामिनाम् अव्यवसायात्मकानन्तबुद्धीनां फलं तु अनन्तसंसारदुःखमितिभाष्ये स्पष्टम् ।  
+अवतरणम्—विषयासक्तानां तु व्यवसायात्मिका बुद्धि र्न भवतीति निरूपयति भगवान्—यामिमामिति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+हे कुरुनंदन ! इह ईश्वराराधनलक्षणे कर्मयोगे व्यवसायात्मिका ऽपरमेश्वरभक्त्यैव ध्रुवं तरिष्यामिऽ इति निश्चयात्मिका एका एकनिष्ठा बुद्धिः भवति । अव्यवसायिनां बहिर्मुखानां कामिनां बुद्धयः कामानां आनंत्यात् अनंताः न विद्यते अंतो यासां ताः अनंताः चेत्यपरं कर्मफलगुणफलादिभेदात् बहुशाखाः बह्वः शाखाः यासां ताः । भवंति इति शेषः ।
 </details>
 </details>
 
@@ -1328,34 +1384,45 @@ Here, O son of Kuru, there is one thought of a resolute nature. Many-branched an
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥2.41॥ योग इमां बुद्धिं शृण्वित्युक्तम् बह्वयो हि बुद्धयो मतभेदात्
-तत्कथमेकत्र निष्ठां करोमि इत्यत आह व्यवसायात्मिकेति।
-सम्यग्युक्तिनिर्णीतानां मतानामैक्यमेवेत्यर्थः।
+॥2.41॥ योग इमां बुद्धिं शृण्वित्युक्तम् बह्वयो हि बुद्धयो मतभेदात् तत्कथमेकत्र निष्ठां करोमि इत्यत आह व्यवसायात्मिकेति। सम्यग्युक्तिनिर्णीतानां मतानामैक्यमेवेत्यर्थः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥2.41॥ ननुव्यवसायात्मिका इति श्लोकेन प्रतिज्ञातो योग उच्यते
-नापिबुद्ध्या युक्तः 2।39 इत्यादिवत्प्रशंसा तत्किमर्थोऽयं इत्यत आह
-**योग** इति। ज्ञानोपायविषयामिमां वक्ष्यमाणां वाचं शृणु श्रुत्वा तत्र
-निष्ठां कुर्वित्युक्तमित्यर्थः। श्रवणमात्रस्य विधिना विनाऽसम्भवात्।
-बह्व्यो हि बुद्धयो ज्ञानोपायविषया वाचः परस्परविरुद्धाः सन्ति। कथं
-मतभेदात् एकमतमवलम्बमानाः किञ्चिज्ज्ञानसाधनमाचक्षते अपरं
-मतमाश्रितास्तत्प्रतिषेधेनान्यदाहुः। तत्र चेदमेव तत्त्वं नेदमिति विनिगमकं
-नास्ति। तत्तस्मात्कथमेकत्र त्वदीयायामेव वाचि निष्ठां विश्वासं करोमि। ननु
-सर्वाण्यपि मतानि व्यवसायात्मकान्येव स्वे स्वेऽर्थे सर्वेषां
-सन्देहाभावात्। अतः कथमुच्यते व्यवसायात्मिका अव्यवसायिनां बुद्धय इति
-तत्राह **सम्य**गिति। युक्तिरिति  
+॥2.41॥ ननुव्यवसायात्मिका इति श्लोकेन प्रतिज्ञातो योग उच्यते नापिबुद्ध्या युक्तः 2।39 इत्यादिवत्प्रशंसा तत्किमर्थोऽयं इत्यत आह **योग** इति। ज्ञानोपायविषयामिमां वक्ष्यमाणां वाचं शृणु श्रुत्वा तत्र निष्ठां कुर्वित्युक्तमित्यर्थः। श्रवणमात्रस्य विधिना विनाऽसम्भवात्। बह्व्यो हि बुद्धयो ज्ञानोपायविषया वाचः परस्परविरुद्धाः सन्ति। कथं मतभेदात् एकमतमवलम्बमानाः किञ्चिज्ज्ञानसाधनमाचक्षते अपरं मतमाश्रितास्तत्प्रतिषेधेनान्यदाहुः। तत्र चेदमेव तत्त्वं नेदमिति विनिगमकं नास्ति। तत्तस्मात्कथमेकत्र त्वदीयायामेव वाचि निष्ठां विश्वासं करोमि। ननु सर्वाण्यपि मतानि व्यवसायात्मकान्येव स्वे स्वेऽर्थे सर्वेषां सन्देहाभावात्। अतः कथमुच्यते व्यवसायात्मिका अव्यवसायिनां बुद्धय इति तत्राह **सम्य**गिति। युक्तिरिति  
   
-प्रमाणसामान्यमुच्यते। प्रमाणत्वेन निर्णीतत्वमेवात्र व्यवसायशब्दार्थः न
-निश्चयमात्रमित्यर्थः। प्रामाणिकमेव मतं ग्राह्यं तत्र न
-कदाचिद्विप्रतिपत्तिः यतस्तवैकत्र निष्ठाभावः अप्रामाणिकेषु विद्यमानाऽपि
-विप्रतिपत्तिः किं करिष्यति इति भावः।
+प्रमाणसामान्यमुच्यते। प्रमाणत्वेन निर्णीतत्वमेवात्र व्यवसायशब्दार्थः न निश्चयमात्रमित्यर्थः। प्रामाणिकमेव मतं ग्राह्यं तत्र न कदाचिद्विप्रतिपत्तिः यतस्तवैकत्र निष्ठाभावः अप्रामाणिकेषु विद्यमानाऽपि विप्रतिपत्तिः किं करिष्यति इति भावः।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+एवंविधश्चेदयं वैष्णवो धर्मः तर्हि किमिति कैश्चिदेवैकमत्येनानुष्ठीयते, परस्परविरुद्धतया बहुभिर्नानुष्ठीयत इत्यत आह ॥ बुद्धिरिति ॥ केषाञ्चिदेव बुद्धेर्निर्णीतत्वात्तावन्त एवैकमत्येन विष्णुपरायणाः । बहूनामनिर्णीतबुद्धित्वात्परस्परविरोधेन न विष्णुपरत्वमिति भावः । अनेन व्यवसायेति श्लोकोपि व्याख्यातो भवति ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 The teaching which forms the true conclusion is here but one, O delight of the Kurus; (whereas) the teachings of those who have not come to the true conclusion are many-branched and endless.
+
+V. The teaching......true conclusion : i.e., the teaching which inculcates certain knowledge of things conclusively known to be real by means of accurate authorities. This teaching points to but one course here, whether it is of the world or of the Vedas; and no conflict of opinions exists with regard to it. Such a course alone enables one to practise the duties delighting the Lord.
+
+Of those........conclusion : Of those who are destitute of certainty with regard to things proved real by authorities. Their teachings with regard to the means of knowledge are necessarily many-branched, i.e., many-faced dealing with things and ways mutually inconsistent and straying from the direction of Truth; and they are innumerable. The lord means to say, "Who would not shun the opinions opposed to Truth and place confidence in what is shown to be perfect Truth and to be conducive to its pursuit?" He also means that the course to be sketched out by Him would at different steps be clearly perceived to be one sanctioned by all sound authorities and perfect good sense. (41.)
+
+A. True, theories not sanctioned by the Vedas may be neglected. But even among the theories based on the Vedas themselves, some make it appear that the duties, when performed, lead only to Svarga; whereas thou tellest me that Svarga and other fruits are limited and they are the results of duties performed with desires, and that only the duties performed without any desire and with pure devotion to the Lord, become the source of wisdom. Now then how is it possible to steady my faith in Thy words? In clearing this doubt at Arjuna's heart the Lord condemns the varying opinions and theories by showing that they are but seemingly Vedic.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन । बहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम् इत्यत्र व्यवसायात्मिका पुण्यं करोम्येवेति निश्चता- त्मिका । व्यवसायिनाम् एतादृशव्यवसायवतां भिन्नभिन्नस्वभावानां पुंसां बुद्धयः पुनर्बहुशाखा अनन्ताश्च, यज्ञं करोमि दानं करोमि तपः करोमी- त्याद्याकारेण बहुशाखाः अन्ततोऽनन्ताश्च भवन्ति । अथवा अव्यवसायिनाम् एकत्र निश्चयरहितानाम् । अन्यत् स्पष्टम् ।
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+बुद्धिर्निर्णीततत्त्वानामेका विष्णुपरायणा । बहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम् ॥ " इति ब्रह्मवैवर्ते ॥ ४१ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+हे कुरुनन्दन इह श्रेयोमार्गे व्यवसायात्मिका आत्मतत्त्वनिश्चयात्मिका साङ्ख्यविषया योगविषया च बुद्धिरेका एव। फलस्य मोक्षरूपस्यैकत्वात्। अव्यवसायिनां सकामानां तु बुद्धयोऽनन्ताः तत्रापि बहुशाखाः पशुपुत्रस्वर्गादिफलानां भेदात्¹। अव्यवसायिनामपि व्यवसायात्मिका बुद्धिः कुतो न भवति? प्रमाणस्य सर्वासाधारणत्वादित्याशङ्क्य प्रतिबन्धकसद्भावान्न भवतीत्याह - यामिति त्रिभिः॥
 </details>
 </details>
 
@@ -1401,25 +1468,12 @@ The teaching which forms the true conclusion is here but one, O delight of the K
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥2.41॥ कुत इत्यपेक्षायामाह व्यवसायेति। इह योगे बुद्धिरेका
-व्यवसायात्मिका। अफलार्थं भगवदर्थं वा कर्म किञ्चित्कर्त्तव्यमिति
-निश्चयरूपा बुद्धिरेकविषयत्वादेका। साङ्ख्ये तु त्रिपुटिशून्या वृत्तिः।
-काम्यकर्मतोऽपि भेदमाह अव्यवसायिनां काम्यकर्माभिनिविष्टानां तु बुद्धयो
-बहुशाखा अनन्ताश्चेति हि प्रसिद्धम्। वक्ष्यति चासुरसम्पत्प्रसङ्गे यक्ष्ये
-दास्यामि मोदिष्ये 16।15 इत्यादि।
+॥2.41॥ कुत इत्यपेक्षायामाह व्यवसायेति। इह योगे बुद्धिरेका व्यवसायात्मिका। अफलार्थं भगवदर्थं वा कर्म किञ्चित्कर्त्तव्यमिति निश्चयरूपा बुद्धिरेकविषयत्वादेका। साङ्ख्ये तु त्रिपुटिशून्या वृत्तिः। काम्यकर्मतोऽपि भेदमाह अव्यवसायिनां काम्यकर्माभिनिविष्टानां तु बुद्धयो बहुशाखा अनन्ताश्चेति हि प्रसिद्धम्। वक्ष्यति चासुरसम्पत्प्रसङ्गे यक्ष्ये दास्यामि मोदिष्ये 16।15 इत्यादि।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥2.41॥ किञ्च। फलार्थं कर्मकर्तॄणामनेकत्र बुद्धिर्भवति मदाज्ञात्वेन
-कर्तॄणां मन्निष्ठत्वेनैकैव बुद्धिरिति भ्रमान्न वैपरीत्यशङ्केत्याह
-व्यवसायात्मिकेति। हे कुरुनन्दन सत्कुलोत्पन्न इह भक्तिमार्गे
-व्यवसायात्मिका भगवदाज्ञयैव करिष्यामीति रूपैकैव भवति। अव्यवसायिनां
-बहिर्मुखानामनिश्चितहृदयानां बुद्धयोऽनन्ताश्च भवन्ति फलार्थं बहुशाखाश्च
-भवन्ति। तत्र साङ्गत्वाभावात् प्रत्यवायादिसम्भावना स्यादेव भक्तानां तु
-साङ्गत्वान्नैव वैफल्यप्रत्यवायादिसम्भावना। अत एव भगवद्वाक्यम् मत्कर्म
-कुर्वतां पुंसां काललोपो भवेद्यदि। तत्कर्म तस्य कुर्वन्ति तिस्रः कोट्यो
-महर्षयः इति।
+॥2.41॥ किञ्च। फलार्थं कर्मकर्तॄणामनेकत्र बुद्धिर्भवति मदाज्ञात्वेन कर्तॄणां मन्निष्ठत्वेनैकैव बुद्धिरिति भ्रमान्न वैपरीत्यशङ्केत्याह व्यवसायात्मिकेति। हे कुरुनन्दन सत्कुलोत्पन्न इह भक्तिमार्गे व्यवसायात्मिका भगवदाज्ञयैव करिष्यामीति रूपैकैव भवति। अव्यवसायिनां बहिर्मुखानामनिश्चितहृदयानां बुद्धयोऽनन्ताश्च भवन्ति फलार्थं बहुशाखाश्च भवन्ति। तत्र साङ्गत्वाभावात् प्रत्यवायादिसम्भावना स्यादेव भक्तानां तु साङ्गत्वान्नैव वैफल्यप्रत्यवायादिसम्भावना। अत एव भगवद्वाक्यम् मत्कर्म कुर्वतां पुंसां काललोपो भवेद्यदि। तत्कर्म तस्य कुर्वन्ति तिस्रः कोट्यो महर्षयः इति।
 </details>
 </details>
 
@@ -1429,15 +1483,153 @@ The teaching which forms the true conclusion is here but one, O delight of the K
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥2.41॥ कुत इत्यपेक्षायामुभयोर्वैषम्यमाह **व्यवसायेति।**
-इहेश्वराराधनलक्षणे कर्मयोगे व्यवसायात्मिका परमेश्वरभक्त्यैव ध्रुवं
-तरिष्यामीति निश्चयात्मिका एकैवैकनिष्ठैव बुद्धिर्भवति। अव्यवसायिनां तु
-बहुर्मुखानां कामिनां कामानामानन्त्यादनन्ताः तत्रापि
-कर्मगुणफलादिभेदाद्बहुशाखाश्च बुद्धयो भवन्ति। ईश्वराराधनार्थं हि
-नित्यनैमित्तिकं कर्म किंचिदङ्गवैगुण्येनापि न नश्यति। यथा शक्नुयात्तथा
-कुर्यादिति हि तद्विधीयते। नच वैगुण्यम्। ईश्वरोद्देशेनैव वैगुण्योपरमात्।
-नतु तथा काम्यं कर्मअग्निहोत्रं जुहुयात्स्वर्गकामःदध्नेन्द्रियकामो
-जुहुयात् इति अतो महद्वैषम्यमिति भावः।  
+॥2.41॥ कुत इत्यपेक्षायामुभयोर्वैषम्यमाह **व्यवसायेति।** इहेश्वराराधनलक्षणे कर्मयोगे व्यवसायात्मिका परमेश्वरभक्त्यैव ध्रुवं तरिष्यामीति निश्चयात्मिका एकैवैकनिष्ठैव बुद्धिर्भवति। अव्यवसायिनां तु बहुर्मुखानां कामिनां कामानामानन्त्यादनन्ताः तत्रापि कर्मगुणफलादिभेदाद्बहुशाखाश्च बुद्धयो भवन्ति। ईश्वराराधनार्थं हि नित्यनैमित्तिकं कर्म किंचिदङ्गवैगुण्येनापि न नश्यति। यथा शक्नुयात्तथा कुर्यादिति हि तद्विधीयते। नच वैगुण्यम्। ईश्वरोद्देशेनैव वैगुण्योपरमात्। नतु तथा काम्यं कर्मअग्निहोत्रं जुहुयात्स्वर्गकामःदध्नेन्द्रियकामो जुहुयात् इति अतो महद्वैषम्यमिति भावः।  
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/02_sAnkhya-yogaH_sarva-/41_vyavasAyAtmikA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+किं च सर्वाभ्यो ऽपि बुद्धिभ्यो भक्ति-योग-विषयिण्य् एव बुद्धिर् उक्तृष्टेत्य् आह व्यवसायेति । इह भक्ति-योगे व्यवसायात्मिका बुद्धिर् एकैव । मम श्रीमद्-गुरूपदिष्टं भगवत्-कीर्तन-स्मरण-चरण-परिचर्णादिकम् एतद् एव मम साधनम् एतद् एव मम साध्यम् एतद् एव मम जीवातुः साधन-साध्य-दशयोस् त्यक्तुम् अशक्यम् एतद् एव मे काम्यम् एतद् एव मे कार्यम् एतद् अन्यन् न मे कार्यं नाप्य् अभिलषणीयं स्वप्ने ऽपीत्य् अत्र सुखम् अस्तु दुःखं वास्तु संसारो नश्यतु वा न नश्यतु । तत्र मम कापि न क्षतिर् इत्य् एवं निश्चयात्मिका बुद्धिर् अकैतव-भक्ताव् एव सम्भवेत् । तद् उक्तं - ततो भजेत मां भक्त्या श्रद्धालुर् दृढ-निश्चयः [भ्प् ११।२०।२८] इति ।
+
+ततो ऽन्यत्र नैव बुद्धिर् एकेत्य् आह बह्व् इति । बहवः शाखा यासां ताः । तथा हि कर्म-योगे कामानाम् आनन्त्याद् बुद्धयो ऽनन्ताः । तथैव ज्ञान-योगे प्रथमम् अन्तःकरण-शुद्ध्य्-अर्थं निष्काम-कर्मणि बुद्धिस् ततस् तस्मिन् शुद्धे सति कर्म-सन्न्यासे बुद्धिः । तदा ज्ञाने बुद्धिः । ज्ञान-वैफल्याभावार्थं भक्तौ बुद्धिः ज्ञानं च मयि सन्न्यसेत् इति भगवद्-उक्तेर् ज्ञान-सन्न्यासे च भक्तौ बुद्धिर् इति बुद्धयो ऽनन्ताः । कर्म-ज्ञान-भक्तीनाम् अवश्यानुष्ठेयत्वात् तत्-तच्-छाखा अप्य् अनन्ताः ॥४१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+काम्य-कर्म-विषयक-बुद्धितो निष्काम-कर्म-विषयक-बुद्धेर् वैशिष्ट्यम् आह व्यवसायेति । हे कुरुनन्दन इह वैदिकेषु सर्वेषु कर्मसु व्यवसायात्मिका भगवद्-अर्चन-रूपैर् निष्काम-कर्मभिर् विशुद्ध-चित्तो विषोर्णादिवत् तद्-अन्तर्गतेन ज्ञानेनात्म-याथात्म्यम् अहम् अनुभविष्यामीति निश्चय-रूपा बुद्धिर् एका एकव्-विषयत्वात् । एकस्मै तद्-अनुभवाय तेषां विहितत्वाद् इति यावत् । अव्यवसायिनाम् काम्य-कर्मानुष्ठातॄणां तु बुद्धयो ह्य् अनन्ताः । पश्व्-अन्न-पुत्र-स्वर्गाद्य्-अनन्त-काम-विषयत्वात् । तत्रापि बहु-शाखाः । एक-फलके ऽपि दर्श-पौर्णमासादाव् आयुः सुप्रजस्ताद्य्-अवान्तरानेक-फलाशंसा-श्रवणात् । अत्र हि देहातिरिक्तात्म-ज्ञान-मात्रम् अपेक्षते न तूक्तात्म-याथात्म्यं तन् निश्चये काम्य-कर्मसु प्रवृत्तेर् असम्भवात् ॥४१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/02_sAnkhya-yogaH_sarva-/41_vyavasAyAtmikA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+सकाम कर्मविषयाया बुद्धेर्निष्कामभगवदाराधनात्मककर्मयोगविषयबुद्धेः सुखहेतुत्वेन महान्विशेष इत्याह-व्यवसायेति । इह कर्मानुष्ठातरि जीवलोके व्यवसायात्मिका बुद्धिरेका भगवत्तोषणामकमेव कर्म कर्तव्यं नान्यत् । तत्प्रसादेन सुखेनैव तरिष्यामो नान्याराधनेनेति निश्चयो व्यवसायस्तदात्मिका बुद्धिः सर्वनियन्तृसर्वकर्मफलप्रदातृसर्वमुमुक्षुध्येयसर्वेश्वराराधनैकविषयत्वादेकफलकत्वाच्चैका, अतः सुखदा, सा च परमनिःश्रेयसकामानां मुमुक्षूणामेवेति निश्चीयते । अव्यवसायिनामनिश्चिततत्त्वानां स्वर्गधनस्त्रीपुत्रपश्वादिबहुकामानां तत्तत्कर्मफलसाधनकर्मनिष्ठानां बुद्धयः कर्मकाण्डे कामानां बहुभेदेन बहुशाखाः, तत्राप्यवान्तरानन्तप्रकारभेदादनन्ताश्च दुःखदाश्चेत्यनुभवगम्यम् ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+व्यवसायात्मिका बुद्धिर् एकैव कुरुनन्दन । बहुशाखा ह्य् अनन्ताश् च बुद्धयो ऽव्यवसायिनाम् ॥
+
+समुच्चिताभ्यां ज्ञानकर्मभ्याम् अपवर्गो ऽवाप्यते यथाग्नेयादिभिर् इतरेतरं युक्तैर् यागैः स्वर्गः । सा चेयं व्यवसायात्मिका बुद्धिर् एका । अव्यवसायिनां तु केवलकर्मिणां केवलज्ञानवादिनां च कर्माकरणे प्रयतमानानां बहुशाखा बहुप्रभेदा असङ्ख्येयाश् च बुद्धयो भवन्ति ॥ ४२ ॥
+
+तत्र केवलकर्मिणो ऽधिकृत्याह ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+Regarding the path to the _supreme good_ , know that there is only one conviction marked by a firm resolution.
+
+The convictions of the irresolute are many branched and endless.
+
+భయాత్త్రాయతే..అన్నావేఎలారక్షిస్తుంది?అన్నప్రశ్నకుసమాధానంగాసకామ/
+
+నిష్కామకర్మలభేదంఇలాఉంటుందిఅనిచెపుతున్నాడు-
+
+నిష్కామకర్మయోగంలోనిశ్చయరూపమైనబుద్ధి_ఏకనిష్ఠము._
+
+చంచలమైనచిత్తంకలవారి,కామ్యకర్మలొనరించేవారి,బుద్ధులు-అనన్తాలూ/
+
+బహువిధాలూ.
+
+ఇహ-ఈకర్మయోగంలో(కర్మయోగంఅంటేనిష్కామంగా,ఈశ్వరారాధనకోసంచేసే కర్మానుష్ఠానము.)లేదాయీ_శ్రేయోమార్గముసాధారణమేఐన_సాంఖ్య,
+
+యోగవిషయములు రెండింటిలో
+
+వ్యవసాయాత్మికా-నిశ్చయాత్మకమైన
+
+బుద్ధిః-జ్ఞానము,
+
+ఏకాఇహ-ఏకనిష్ఠమవుతుంది.
+
+హి-ఇదిప్రసిద్ధమే,
+
+అవ్యవసాయినామ్-చంచలమైనచిత్తంకలసకాములకైతే
+
+బుద్ధయః-బుద్ధులు
+
+బహుశాఖాః-ఎన్నియోశాఖలుగావిభక్తములూ
+
+అనన్తాఃచ-లెక్కలేనన్నివిధాలుగానూ(ఉండును).
+
+సాంఖ్యవిషయక/యోగవిషయకబుద్ధిమాత్రమే_వ్యవసాయాత్మికాబుద్ధి_.
+
+అనగాసాంఖ్య,యోగములకుఏకత్వముచెప్పలేదు;సాంఖ్యములోఅనేకబుద్ధులులేవు,అట్లేయోగములోనూఅనేకబుద్ధులులేవు!నిశ్చయాత్మకబుద్ధిసాంఖ్యములోఒకటే,యోగములోనూఒక్కటే!!
+
+ఏకా...వ్యవసాయాత్మికులైనముముక్షువులకు-ఈశ్వరాశ్రయమైనబుద్ధి_ఒక్కటే_.
+
+ప్రయోజనముమోక్షము_ఒక్కటే_.దీన్నేశ్రుతివ్యతిరేకముఖంగాयोवागार्ग्येतदक्षरं
+
+अविदित्वाअस्मिन्लोकेजुहोतियजतेतपस्तप्यतेअन्तवदेवास्यतद्भवतिఅనిచెప్పింది.
+
+అవ్యవసాయబుద్ధికలవారికియీఏకరూపతఉండదు.ఎందుకుఉండదుఅంటే
+
+आशास्तेयंयजमानोसौआयुराशास्ते..(ఆయుష్షుకావలె,ఉత్తరదిశలోయజ్ఞాలుచేయవలె,
+
+నివాసానికిసౌధాలుకావలెననీ...),जायामेस्यादथप्रजायेयाथवित्तंमेस्यात्(భార్యకావలెనని,సంతానంకావలెనని,డబ్బుకావలె)అనిచెప్పినట్లుగాసంసారకారకములైనబుద్ధులనేశాఖలు బహుసంఖ్యాకము;కామనలుఅనన్తములు.బహ్వర్థవిషయములు,
+
+వివేకశూన్యములునుకనుక.
+
+కోరితేతప్పుఏమున్నదిఅంటేయోగులకుపాతశఙ్కఉంటుంది;సాంఖ్యులకు
+
+పాతశఙ్కలేదు.
+
+పాతముఅంటేభాగవతంసప్తమస్కంధంలోసుయజ్ఞోపాఖ్యానం(7.2.28)చెప్పినట్లుగాఆజాయా,పుత్ర,ధనాదులునశించుట,ఆవిషాదసందర్భములోయమునిఉపదేశము.
+
+బంధాలన్నీసంయోగంఆదిలోనూ,వియోగంఅన్తంలోనూसंयोगाद्यावियोगान्ताःఅని
+
+అధ్యాత్మరామాయణంలోశ్రీరామునిఉపదేశముస్మర్తవ్యము-
+
+ఇతిభావః....mvr
+
+_జనులువాంఛాయుక్తులు,స్వర్గకాములు,జన్మనుకలుగజేసేవీ,భోగైశ్వర్యకరాలూఐనబహుసంఖ్యాకక్రియాకలాపాలనువాళ్ళుప్రశంసిస్తారు. __
+
+కామాత్మానః-కామాకులచిత్తులూ,
+
+స్వర్గపరాః-స్వర్గలాభమేప్రధానోద్దేశ్యంగాకలవారూ,
+
+జన్మకర్మఫలప్రదామ్-జన్మనూ,జన్మవల్లకర్మనూ,కర్మవలనకర్మఫలాలనూఇచ్చేదీ
+
+భోగైశ్వర్యగతింప్రతి-భోగానికీఐశ్వర్యానికీఉపాయమూఐన
+
+క్రియావిశేషబహులామ్-చాలాకలాపాలతోకూడిన
+
+(కర్మలనుప్రశంసిస్తారు).
+
+ఎందుకనిజనంఇంతగామోక్షద్వేషులుగాఉంటారు?అంటే,కామాత్మానఃఅని
+
+సమాధానం.కోరికలతోమనసునిండిపోయిఉండుటద్వేషకారణము.
+
+కామాలకుకారణమేమిటి?స్వర్గపరత్వము-సుఖాన్నిమించినది(మోక్షము)యేదీ
+
+లేదని భావించుట.స్వర్గమూస్వర్గసుఖమూఉత్కృష్టమనుకొనుట.
+
+సుఖసాధనకుఏంచేస్తాడు?క్రియావిశేషబహుళమైనకర్మకాణ్డనుఆశ్రయిస్తాడు.జ్ఞానకాణ్డ(ఉపనిషత్తులు)తోపోల్చిచూస్తేకర్మకాణ్డ(సంహితా,బ్రాహ్మణమూ)చాలాపెద్దది.
+
+ఈకర్మనుగూర్చియేజనంమాట్లాడుతూఉంటారు.జ్ఞానకాణ్డనూ,వేదాన్తులనూగుఱించిచాలాకష్టపడి,ప్రయత్నపూర్వకంగా,విరుద్ధార్థాలనుమాట్లాడుతుంటారు.
+
+ఆకర్మలఫలితంఏమిటి?మళ్ళీజన్మ,మళ్ళీకర్మ!,అదియేభోగైశ్వర్యగతి,
+
+ఇతిభావః....mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे कुरुनन्दन व्यवसायात्मिका बुद्धिः व्यवसायो निश्चयः । निश्चयरूपा बुद्धिर्हि व्यवस्थिता एकैव इह लोके विराजते । नहि निर्णयेद्वैविध्यं भवितुव्यवस्थितो मार्गः निश्चयात्मकः एक एव । या पुनस्तद्व्यातिरिक्ता अव्यवबहुविध-प्रभेदविशिष्टाः अनन्ताश्च वर्तन्ते । तासामनन्तप्रकारत्वात् तादृश-प्रभेदेषु अन्त एव नास्ति । येषां तु परमार्थतत्त्वज्ञानं नास्ति नाधिगत बुद्धयो अव्यवस्थिता अनन्ताश्च भवन्ति । एकस्य पशुपुत्रादिः परमः पुरुषार्थः । सः तदर्थमेव जीवति । अन्यस्य तु अर्थ एव परमः पुरुषार्थः । अपरस्य तु लोकविख्यातिरेव परमपुरुषार्थः । अतः अविवेकिनां मूढानां बुद्धयो बहुशाखाः बहुविधा इत्युच्यन्ते । ये तु व्यवसायिनः निश्चितज्ञान-वन्तः मनुष्यजन्मपरमोद्देशादिकं सम्यक् जानन्ति तेषामुद्देशस्यैकत्वात् तदीया बुद्धिरेकैवेत्युक्तम् । एवं व्यवस्थितचित्तानां व्यवहारं प्रशंसन्तः शरणाः अव्यवस्थितानां दुरभिमानपूर्वकं कर्म सत्यदूरमिति निर्दिशन्ति । तत्सर्वदा सर्वैः स्मरणीयम् । कृत्वा कृत्वा व्याहता दौर्मनस्यात् दत्वा दत्वा व्याहताः सत्यहानात् । कुर्युर्दद्युर्यद्धि सत्यस्य योगात्संसृज्येयुस्सङ्गमेश त्वयैव । इति । एवं व्यवस्थित्ताः निर्मलेन मनसा लोकेश्वरप्रीत्यर्थं लोककल्याणदृष्ट्या सर्वदा कर्मव्यापुता अपि तेन कर्मणा न बध्यन्त इति भावः ॥ ४१ ॥
+
+व्यवसायात्मिका बुद्धिर्येषां नास्ति तान् निन्दति श्लोकत्रयेन -
+</details>
 
 </details>
 
@@ -1448,8 +1640,7 @@ The teaching which forms the true conclusion is here but one, O delight of the K
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-2.41 In this (Karma Yoga), O Arjuna, the resolute mind is one-pointed;
-the minds of the irresolute are many-branched and endless.
+2.41 In this (Karma Yoga), O Arjuna, the resolute mind is one-pointed; the minds of the irresolute are many-branched and endless.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -1474,19 +1665,51 @@ the minds of the irresolute are many-branched and endless.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.41 व्यवसायात्मिका onepointed; बुद्धिः determination; एका single; इह
-here; कुरुनन्दन O joy of the Kurus; बहुशाखाः manybranched; हि indeed;
-अनन्ताः endless; च and; बुद्धयः thoughts; अव्यवसायिनाम् of the irresoulte.Commentary Here; in this path to Bliss there is only one thought of a resolute nature there is singleminded determination. This single thought arises from the right source of knowledge. The student of Yoga collects all the dissipated rays of the mind. He gathers all of them through discrimination; dispassion and concentration. He is free from wavering or vacillation of the mind.The worldlyminded man who is suck in the mire of Samsara has no singleminded determination. He entertains countless thoughts. His mind is always unsteady and vacillating.If thoughts cease; Samsara also ceases. Mind generates endless thoughts and this world comes into being. Thoughts; and names and forms are inseparable. If the thoughts are controlled; the mind is controlled and the Yogi is liberated.
+2.41 व्यवसायात्मिका onepointed; बुद्धिः determination; एका single; इह here; कुरुनन्दन O joy of the Kurus; बहुशाखाः manybranched; हि indeed; अनन्ताः endless; च and; बुद्धयः thoughts; अव्यवसायिनाम् of the irresoulte.Commentary Here; in this path to Bliss there is only one thought of a resolute nature there is singleminded determination. This single thought arises from the right source of knowledge. The student of Yoga collects all the dissipated rays of the mind. He gathers all of them through discrimination; dispassion and concentration. He is free from wavering or vacillation of the mind.The worldlyminded man who is suck in the mire of Samsara has no singleminded determination. He entertains countless thoughts. His mind is always unsteady and vacillating.If thoughts cease; Samsara also ceases. Mind generates endless thoughts and this world comes into being. Thoughts; and names and forms are inseparable. If the thoughts are controlled; the mind is controlled and the Yogi is liberated.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 In this, O descendant of Kuru, there is a single one-pointed determination. The thoughts of the irresolute are many-branched and infinite.
+
+It may be asked, why? Hence the difference between the two (viz., work done with and without desires) is being shown: In this etc. In this Karma-Yoga which is done in adoration of the Lord, there is a single one-pointed determination, a single settled conviction of the kind: I shall certainly be saved just through devotion to the Lord. But in the case of the irresolute, i.e., of persons with desire having outgoing tendencies, their thoughts or infinite owing to the infinite number of their desires, and even at that, they are many-branched owing to their varieties like the results of main actions and subsidiary actions. Regular rites (Nitya Karma)[^sr1] and occasional rites (Naimittika Karma)[^sr2] done in adoration of the Lord are not wasted even if there should be any defect in their accessories; for regarding them it is ordained, "One should perform according to one's capacity"; and there can be no defect, for it ceases to exist by the very fact that it is done for the sake of the Lord. But work done for the sake of deires is not like that. Hence there is great difference between the two.
+
+[^sr1]: Nitya Karma or regular rites prescribed by the Vedas, the non-performance of which causes sin or harm, or, according to another view, the performance of which removes sin.
+
+[^sr2]: Naimittika Karma or occasional rites observed on special occasions, as on the birth of a son. They are also enjoined by the Vedas, and their performance is obligatory for a householder.
 </details>
 
 <details><summary>Telang</summary>
 
 There is here, O descendant of Kuru! but one state of mind consisting in firm understanding. But the states of mind of those who have no firm understanding are many-branched and endless.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Possessed of that knowledge, thou, O Partha, wilt cast off the bonds of action.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+In this, O scion of Kuru, there is but a single one-pointed determination. The purposes of the undecided are innumerable and many-branching.
+
+> *Note:* In Karma Yoga, the one goal is Self-realisation. The undecided (that is, about the highest), naturally devote themselves to lower ideals, no one of which can satisfy. Thus they pass from plan to plan.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The determinate Reason[^41]is but one-pointed,
+
+[^41]: " Buddhi."
+
+O joy of the Kurus; many-branched and endlessare the thoughts of the irresolute.(41)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The determinate reason is but one-pointed, O joy of the Kurus; many-branched and endless are the thoughts of the irresolute. (41)
+
+**व्यवसायात्मिका = व्यवसायः आत्मा यस्याः सा** determination, soul, whose, she; **बुद्धिः** thought; **एका** one; **इह** here; **कुरुनंदन = कुरूणां नंदन** of the Kurus, O rejoicer; **बहुशाखाः = बह्व्यः शाखाः यासां ताः** many, branches, whose, those; **हि** indeed; **अनंताः** endless; **च** and; **बुद्धयः** thoughts; **अव्यवसायिनाम्** of the irresolute.
 </details>
 </details>
 
@@ -1497,47 +1720,34 @@ There is here, O descendant of Kuru! but one state of mind consisting in firm un
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।2.41।। हे कुरुनन्दन! इस समबुद्धिकी प्राप्तिके विषयमें व्यवसायात्मिका
-बुद्धि एक ही होती है। अव्यवसायी मनुष्योंकी बुद्धियाँ अनन्त और
-बहुशाखाओंवाली ही होती हैं।
+॥2.41॥ हे कुरुनन्दन! इस समबुद्धिकी प्राप्तिके विषयमें व्यवसायात्मिका बुद्धि एक ही होती है। अव्यवसायी मनुष्योंकी बुद्धियाँ अनन्त और बहुशाखाओंवाली ही होती हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-2.41।।***व्याख्या--*****'व्यवसायात्मिका बुद्धिरेकेह
-कुरुनन्दन'--**कर्मयोगी साधकका ध्येय (लक्ष्य) जिस समताको प्राप्त करना
-रहता है, वह समता परमात्माका स्वरूप है। उस परमात्मस्वरूप समताकी
-प्राप्तिके लिये अन्तःकरणकी समता साधन है, अन्तःकरणकी समतामें संसारका राग
-बाधक है। उस रागको हटानेका अथवा परमात्मतत्त्वको प्राप्त करनेका जो एक
-निश्चय है, उसका नाम है--व्यवसायात्मिका बुद्धि। व्यवसायात्मिका बुद्धि एक
-क्यों होती है; कारण कि इसमें सांसारिक वस्तु, पदार्थ आदिकी कामनाका त्याग
-होता है। यह त्याग एक हीहोता है, चाहे धनकी कामनाका त्याग करें चाहे
-मान-बड़ाईकी कामनाका त्याग करें। परन्तु ग्रहण करनेमें अनेक चीजें होती है
-क्योंकि एकएक चीज अनेक तरहकी होती है; जैसे--एक ही मिठाई अनेक तरहकी होती
-है।
+2.41॥***व्याख्या--*****'व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन'--**कर्मयोगी साधकका ध्येय (लक्ष्य) जिस समताको प्राप्त करना रहता है, वह समता परमात्माका स्वरूप है। उस परमात्मस्वरूप समताकी प्राप्तिके लिये अन्तःकरणकी समता साधन है, अन्तःकरणकी समतामें संसारका राग बाधक है। उस रागको हटानेका अथवा परमात्मतत्त्वको प्राप्त करनेका जो एक निश्चय है, उसका नाम है--व्यवसायात्मिका बुद्धि। व्यवसायात्मिका बुद्धि एक क्यों होती है; कारण कि इसमें सांसारिक वस्तु, पदार्थ आदिकी कामनाका त्याग होता है। यह त्याग एक हीहोता है, चाहे धनकी कामनाका त्याग करें चाहे मान-बड़ाईकी कामनाका त्याग करें। परन्तु ग्रहण करनेमें अनेक चीजें होती है क्योंकि एकएक चीज अनेक तरहकी होती है; जैसे--एक ही मिठाई अनेक तरहकी होती है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।2.41।। कर्मयोग के साधन से आत्मसाक्षात्कार की सर्वोच्च उपलब्धि केवल
-इसलिये सम्भव है कि साधक दृढ़ निश्चय और एकाग्र चित्त से इसका अभ्यास करता
-है। जो लोग फल प्राप्ति की असंख्य इच्छाओं से प्रेरित हुये कर्म करते हैं
-उनका व्यक्तित्व विखरा हुआ रहता है और इस कारण एकाग्र चित्त होकर वे किसी
-भी क्षेत्र में सतत् कार्य नहीं कर सकते जिसका एक मात्र परिणाम उन्हें
-मिलता है विनाशकारी असफलता।  
-इस श्लोक में संक्षेप में सफलता का रहस्य बताया गया है। निश्चयात्मक बुद्धि
-से कार्य करने पर किसी भी क्षेत्र में निश्चय ही सफलता मिलती है। परन्तु
-सामान्यत लोग असंख्य इच्छायें करते हैं जो अनेक बार परस्पर विरोधी होती हैं
-और स्वाभाविक ही उन्हें पूर्ण करने में मन की शक्ति को खोकर थक जाते हैं।
-इसे ही संकल्प विकल्प का खेल कहते हैं जो मनुष्य की सफलता के समस्त अवसरों
-को लूट ले जाता है।
+॥2.41॥ कर्मयोग के साधन से आत्मसाक्षात्कार की सर्वोच्च उपलब्धि केवल इसलिये सम्भव है कि साधक दृढ़ निश्चय और एकाग्र चित्त से इसका अभ्यास करता है। जो लोग फल प्राप्ति की असंख्य इच्छाओं से प्रेरित हुये कर्म करते हैं उनका व्यक्तित्व विखरा हुआ रहता है और इस कारण एकाग्र चित्त होकर वे किसी भी क्षेत्र में सतत् कार्य नहीं कर सकते जिसका एक मात्र परिणाम उन्हें मिलता है विनाशकारी असफलता।  
+इस श्लोक में संक्षेप में सफलता का रहस्य बताया गया है। निश्चयात्मक बुद्धि से कार्य करने पर किसी भी क्षेत्र में निश्चय ही सफलता मिलती है। परन्तु सामान्यत लोग असंख्य इच्छायें करते हैं जो अनेक बार परस्पर विरोधी होती हैं और स्वाभाविक ही उन्हें पूर्ण करने में मन की शक्ति को खोकर थक जाते हैं। इसे ही संकल्प विकल्प का खेल कहते हैं जो मनुष्य की सफलता के समस्त अवसरों को लूट ले जाता है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।2.41।। हे कुरुनन्दन ! इस (विषय) में निश्चयात्मक बुद्धि एक ही है,
-अज्ञानी पुरुषों की बुद्धियां (संकल्प) बहुत भेदों वाली और अनन्त होती
-हैं।।
+॥2.41॥ हे कुरुनन्दन ! इस (विषय) में निश्चयात्मक बुद्धि एक ही है, अज्ञानी पुरुषों की बुद्धियां (संकल्प) बहुत भेदों वाली और अनन्त होती हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! इस कर्मयोगमें निश्चयात्मिका बुद्धि एक ही होती है; किंतु अस्थिर विचारवाले विवेकहीन सकाम मनुष्योंकी बुद्धियाँ निश्चय ही बहुत भेदोंवाली और अनन्त होती हैं॥४१॥  
+सम्बन्ध—अब तीन श्लोकोंमें सकामभावको त्याज्य बतलानेके लिये सकाम मनुष्योंके स्वभाव, सिद्धान्त और आचार-व्यवहारका वर्णन करते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥2.41॥ इस धर्म का पालन करती बुद्धी ऐक ही जगह स्थिर रहती है । लेकिन जिनकी बुद्धी इस धर्म में नहीं है वह अन्तहीन दिशाओं में बिखरी रहती है ॥
 </details>
 </details>
 

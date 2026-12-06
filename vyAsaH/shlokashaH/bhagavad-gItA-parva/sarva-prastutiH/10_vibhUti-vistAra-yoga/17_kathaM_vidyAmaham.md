@@ -16,7 +16,7 @@ title = "17 कथं विद्यामहम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 कथं विद्यामहं योगिंस्त्वां सदा परिचिन्तयन्।  
 केषु केषु च भावेषु चिन्त्योऽसि भगवन्मया॥10.17॥
@@ -41,10 +41,10 @@ title = "17 कथं विद्यामहम्"
 चिन्तनीयं त्वां परिपूर्णैश्वर्यादि-कल्याण-गुण-गणं **कथं विद्याम्**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-I, 'Your devotee' (Yogin), namely, one engaged in Bhakti Yoga, and
-'constantly meditating on You' with devotion, namely, embarked on meditation on You, - how am I to know You, the object of meditation, as possessing a multitude of auspicious attributes like sovereignty etc.;
+I, 'Your devotee' (Yogin), namely, one engaged in Bhakti Yoga, and 'constantly meditating on You' with devotion, namely, embarked on meditation on You, - how am I to know You, the object of meditation, as possessing a multitude of auspicious attributes like sovereignty etc.;
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -60,10 +60,12 @@ I, 'Your devotee' (Yogin), namely, one engaged in Bhakti Yoga, and
 </details>
 </details>
 
+
 पूर्वोक्त-बुद्धि-ज्ञानादि-भाव-व्यतिरिक्तेष्व् अनुक्तेषु  
 **केषु केषु च भावेषु मया** नियन्तृत्वेन **चिन्त्यो ऽसि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 And in what varied modes of mental dispositions, which are as yet untold and which are different from the intelligence, knowledge etc., described earlier, are You the Controller of all, to be meditated upon by me.
@@ -80,6 +82,10 @@ And in what varied modes of mental dispositions, which are as yet untold and whi
 <details><summary>Govindacharya</summary>
 
 'How can I, Thy votary, know Thee, by constantly meditating on Thee? In what ways, O Lord! art Thou, by me, to be meditated?'
+
+I, Thy votary (yogī)=the follower of bhakti-yoga. How can I, embarked on constant meditation of Thee, in love, know Thee as the endowed of Perfection, Sovereignty and other Illustrious Attributes.
+
+In what other ways yet untold,—ways other than those already described by Thee as in: 'Decision, Knowledge etc.' (Gītā X-4 etc)., art Thou—as the Ruler &c.,—to be reflected on by Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -259,6 +265,11 @@ explains it as अनुक्तेषु केषु केषु च भा�
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhagavaan - Sri-Krishna! how can I (Arjuna), Your devotee (about to start practicing the Bhakthi-Yoga), understand You through constant meditation on You? In what different forms (other than what can be known by our human intelligence) can I meditate on You and know You (Bhagavaan Sri-Krishna, the Inner Controller of all beings, who can never be understood by anyone, either with our minds or speech)?
+</details>
 </details>
 
 </div>
@@ -270,69 +281,54 @@ Sloka
 
 ॥10.17॥ --,**कथं विद्यां** विजानीयाम् **अहं** हे **योगिन् त्वां सदा परिचिन्तयन्।  
 केषु केषु च भावेषु** वस्तुषु **चिन्त्यः असि** ध्येयः असि **भगवन् मया**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.17॥ --,**कथं विद्यां** विजानीयाम् **अहं** हे **योगिन् त्वां सदा परिचिन्तयन्। केषु केषु च भावेषु** वस्तुषु **चिन्त्यः असि** ध्येयः असि **भगवन् मया**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.17 O Yogi, katham, how; aham vidyam, shall I know tvam, You; sada
-pari-cintayan, by remaining ever-engaged in meditation; Ca, and; kesu
-kesu bhavesu, through what objects; bhagvan, O Lord; cintah asi, are You
-to be meditated on; maya, by me;
+10.17 O Yogi, katham, how; aham vidyam, shall I know tvam, You; sada pari-cintayan, by remaining ever-engaged in meditation; Ca, and; kesu kesu bhavesu, through what objects; bhagvan, O Lord; cintah asi, are You to be meditated on; maya, by me;
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.17॥ हे योगिन् आपका सदा चिन्तन करता हुआ मैं आपको किस प्रकार जानूँ हे
-भगवन् आप किनकिन भावोंमें अर्थात् वस्तुओंमें मेरे द्वारा चिन्तन किये
-जानेयोग्य हैं।
+॥10.17॥ हे योगिन् आपका सदा चिन्तन करता हुआ मैं आपको किस प्रकार जानूँ हे भगवन् आप किनकिन भावोंमें अर्थात् वस्तुओंमें मेरे द्वारा चिन्तन किये जानेयोग्य हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.17॥ किमर्थं विभूतीः श्रोतुमिच्छसीत्याशङ्क्य
-ध्यान-सौकर्य-प्रकार-प्रश्नेन फलं कथयति -- **कथम् इति।** योगो नामैश्वर्यं
-तदस्यास्तीति योगी हे योगिन्; अहं स्थविष्ठमतिस्त्वां केन प्रकारेण
-सततम् अनुसंदधानो विशुद्ध-बुद्धिर् भूत्वा निरुपाधिकं त्वां विजानीयाम् इति
-प्रश्नः।  
-प्रश्नान्तरं प्रस्तौति -- **केषु केष्विति।**
-चेतनाचेतन-भेदाद् उपाधि-बहुत्वाच् च बहुवचनम्।
+॥10.17॥ किमर्थं विभूतीः श्रोतुमिच्छसीत्याशङ्क्य ध्यान-सौकर्य-प्रकार-प्रश्नेन फलं कथयति -- **कथम् इति।** योगो नामैश्वर्यं तदस्यास्तीति योगी हे योगिन्; अहं स्थविष्ठमतिस्त्वां केन प्रकारेण सततम् अनुसंदधानो विशुद्ध-बुद्धिर् भूत्वा निरुपाधिकं त्वां विजानीयाम् इति प्रश्नः। प्रश्नान्तरं प्रस्तौति -- **केषु केष्विति।** चेतनाचेतन-भेदाद् उपाधि-बहुत्वाच् च बहुवचनम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे योगिये ! तङ्गळै ऎप्पॊऴुदुम् सिन्दित्तुक्कॊण्डु (त्याऩम् सॆय्दु) ऎव्विदमाग तङ्गळै अऱिवेऩ्? हे पगवाऩे! ऎन्द ऎन्द वस्तुक्कळिल् ऎऩ्ऩाल् त्याऩिक्कत्तक्कवरागिऱीर्?
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.17॥ योग ऐश्वर्यं तद्वन् हे योगिन्; त्वां कथं चर्म-चक्षुषा विद्यां न
-कथम् अपीति विश्व-रूप-दर्शनस्य दौर्लभ्यं मन्वानः कतिपयेष्व् एव स्थानेषु भगवन्तं
-चिन्तयिष्यामि विश्व-रूप-दर्शने ऽधिकार-सिद्ध्यर्थमित्याशयेनाह --
-**केष्विति।**
+॥10.17॥ योग ऐश्वर्यं तद्वन् हे योगिन्; त्वां कथं चर्म-चक्षुषा विद्यां न कथम् अपीति विश्व-रूप-दर्शनस्य दौर्लभ्यं मन्वानः कतिपयेष्व् एव स्थानेषु भगवन्तं चिन्तयिष्यामि विश्व-रूप-दर्शने ऽधिकार-सिद्ध्यर्थमित्याशयेनाह -- **केष्विति।**
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥10.17॥ हे योगन्; अहं स्थूल-बुद्धिस्त्वां केन प्रकारेण परि
-समन्ताच्चिन्तयन् सूक्ष्म-बुद्धिर् भूत्वा जानीयाम्।  
-अघटित-घटनं योगस् तद्वान्
-त्वम्।  
-माम् अपि त्वां ज्ञातुमयोग्यं योग्यं कर्तुम् अर्हसीति संबोध-नाशयः।
-केषुकेषु च भावेषु पदार्थेषु मया ध्येयो ऽसि तत् तत्-पदार्थेषु
-स्वैश्वर्यादिमत्-पदार्थ वदेति द्योतयन्नाह -- हे भगवन्निति।
+॥10.17॥ हे योगन्; अहं स्थूल-बुद्धिस्त्वां केन प्रकारेण परि समन्ताच्चिन्तयन् सूक्ष्म-बुद्धिर् भूत्वा जानीयाम्।  
+अघटित-घटनं योगस् तद्वान् त्वम्।  
+माम् अपि त्वां ज्ञातुमयोग्यं योग्यं कर्तुम् अर्हसीति संबोध-नाशयः। केषुकेषु च भावेषु पदार्थेषु मया ध्येयो ऽसि तत् तत्-पदार्थेषु स्वैश्वर्यादिमत्-पदार्थ वदेति द्योतयन्नाह -- हे भगवन्निति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.17॥ किं प्रयोजनं तत्-कथनस्य तद् आह द्वाभ्याम् -- योगो
-निरतिशयैश्वर्यादि-शक्तिः सोऽस्यास्तीति हे
-योगिन्निरतिशयैश्वर्यादि-शक्ति-शालिन्; अहमतिस्थूलमतिस्त्वां देवादिभिर् अपि
-ज्ञातुम् अशक्यं कथं विद्यां जानीयाम्।  
+॥10.17॥ किं प्रयोजनं तत्-कथनस्य तद् आह द्वाभ्याम् -- योगो निरतिशयैश्वर्यादि-शक्तिः सोऽस्यास्तीति हे योगिन्निरतिशयैश्वर्यादि-शक्ति-शालिन्; अहमतिस्थूलमतिस्त्वां देवादिभिर् अपि ज्ञातुम् अशक्यं कथं विद्यां जानीयाम्।  
 सदा परिचिन्तयन्सर्वदा ध्यायन्।  
-ननु
-मद्-विभूतिषु मां ध्यायन्; ज्ञास्यसि तत्राह -- केषु केषु च भावेषु
-चेतनाचेतनात्मकेषु वस्तुषु त्वद्-विभूति-भूतेषु मया चिन्त्यो ऽसि हे भगवन्।
+ननु मद्-विभूतिषु मां ध्यायन्; ज्ञास्यसि तत्राह -- केषु केषु च भावेषु चेतनाचेतनात्मकेषु वस्तुषु त्वद्-विभूति-भूतेषु मया चिन्त्यो ऽसि हे भगवन्।
 </details>
 
 <details><summary>रामरायः - १७</summary>
@@ -372,6 +368,15 @@ Howfootnote{In what manner should I, who am of dull understanding, meditate cons
 हे भगवन्! केषु केषु च भावेषु पदार्थेषु चिन्त्यो ऽसि ? चेतनाचेतनभेदेनोपाधीनां बहुत्वाद् बहु-वचनम् ।  
 स्वकृतप्रश्नार्थमुपसंहरति-
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—ऽकथं विद्यामहं योगिंस्त्वां सदा परिचिन्तयन्ऽ ऽकेषु केषु च भावेषु चिन्त्योऽसि भगवन्मया ?ऽ इत्यस्य प्रश्नद्वयस्य (विस्तरेणात्मनो योगं विभूतिं च जनार्दन । भूयः कथयऽ इत्यनेन वाक्येन समाधानाय प्रार्थनायां कृतायाम् प्रतिवचनं करिष्यन् अध्यायान्तं यावत्—श्रीभगवान् उवाच । व्याख्या—हे कुरुश्रेष्ठ, हन्त, इदानीम् कथयिष्यामीत्यनेनास्य संवन्धः । दिव्याः दिवि भवाः अप्राकृता अन्तर्भूतयोगाः इत्यर्थः, हि प्रसिद्धाः आत्मविभूतयः आत्मनो मम विभूतयः विविधा भावा विस्ताराः सन्ति तासां मध्ये प्राधान्यतः यत्र यत्र या या प्रधानभूता विभूतिः, तां तां ते तुभ्यम् कथयिष्यामि वक्ष्यामि । अवशेषेण वक्तुमर्हसीति यदुक्तं तत्राह-मे मम विस्तरस्य विभूतीनां विस्तारस्य अन्तः समाप्तिर्नास्ति । अतोऽनन्तत्वाद् अशेषतस्तु वर्षशतेनापि विभूतयो वक्तुं न शक्याः यस्मात् तस्मात् प्राधान्यतः प्राधान्येनैव कथयिष्यामीत्यर्थः । अत्र नीलकण्ठः--ऽप्राधान्यत इति-योगोपकारित्वेन विभूतय इह प्राधान्येनोच्यन्ते योगस्तु संक्षेपेणैव उच्यते तस्य अग्रे (एकादशे) वक्ष्यमाणत्वादिति भावः । अन्यथा ऽयोगं विभूतिं च कथय इति पृष्टे विभूतिमात्रकथनेन अनवहितचित्तत्वं भगवतः स्याद्ऽ इत्याह । अत्र ऽहन्त इदानीम्ऽ इति भाष्यम् । ऽहन्तेति अनुमतिं व्यावर्त्य जिज्ञासावच्छिन्नं कालं दर्शयति इत्याह-इदानीम्ऽ इति । इत्यानन्दगिरिर्भाष्यव्याख्यायाम् आह ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ननु-त्वं यथोक्तं निर्गुणं चिंतय किमिति सगुणचिंतां करोषि इत्याशंक्य अहं यथोक्तं निर्गुणं चिंतयन्नपि विभूतिभेदेषु मया कथं चिंत्योसि इति कृपया कथय इति प्रार्थयामीत्याह । कथमिति । हे भगवन् ! हे अणिमाद्यैश्वर्योपेत ! हे योगिन् ! हे अचिंत्यरूप ! अहं त्वां सर्वकारणं सदा सर्वासु अवस्थासु परिचिंतयन् सन् परिचिंतयतीति परिचिंतयन् कथं विद्यां कथं जानीयाम् ? त्वं केषु केषु भावेषु केषु केषु विभूतिभेदेषु मया चिंत्यः चिंतितुं योग्यः चिंत्यः चिंतनीयः असि?। तस्मात् विभूतियोगं मां कथयेतिभावः।
 </details>
 </details>
 
@@ -393,6 +398,13 @@ Howfootnote{In what manner should I, who am of dull understanding, meditate cons
 <details><summary>Subba Rau</summary>
 
 How could I understand Thee, O Yogin, though I may contemplate all the time; in what things and in what aspects art Thou to be contemplated by me, O Lord?
+
+V. Yogin: One of boundless powers. (17.)
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+योगः = निरतिशयैश्वर्यादिशक्तिः, सोऽस्यास्तीति हे योगिन् निरतिशयैश्वर्यादिशक्तिशालिन्। ननु मदिभूतिषु मां ध्यायन् ज्ञास्यसि। तत्राह - केषु केषु भावेषु चेतनाचेतनात्मकषु वस्तुषु त्वद्विभूतिभूतेषु मया चिन्त्योऽसि हे भगवन्।
 </details>
 </details>
 
@@ -425,26 +437,12 @@ How could I understand Thee, O Yogin, though I may contemplate all the time; in 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.17 -- 10.18॥ किमर्थं तत्प्रकाशनं इत्यपेक्षायामाह -- कथं विद्यामिति।
-अहं त्वया योगी विधीये तस्य च चिन्तनं युक्तमेवेति। केषुकेषूभयविधेषु
-भावेषु मया चिन्त्योऽसि। योगिन् इति पाठे तद्वत्त्वात्तव योगमपि कथमहं
-विद्यामिति प्रश्न उपलभ्यते। ततो विस्तरेणेति समस्तप्रश्नस्फोरणं विभूतिं
-योगं चेति। यद्यपि पूर्वं त्वयोक्ता विभूतिस्तथ पि सङ्क्षेपेणेत्यधुना
-विस्तरेण वदेति पृच्छति।
+॥10.17 -- 10.18॥ किमर्थं तत्प्रकाशनं इत्यपेक्षायामाह -- कथं विद्यामिति। अहं त्वया योगी विधीये तस्य च चिन्तनं युक्तमेवेति। केषुकेषूभयविधेषु भावेषु मया चिन्त्योऽसि। योगिन् इति पाठे तद्वत्त्वात्तव योगमपि कथमहं विद्यामिति प्रश्न उपलभ्यते। ततो विस्तरेणेति समस्तप्रश्नस्फोरणं विभूतिं योगं चेति। यद्यपि पूर्वं त्वयोक्ता विभूतिस्तथ पि सङ्क्षेपेणेत्यधुना विस्तरेण वदेति पृच्छति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.17॥ कथनप्रयोजनमाह -- कथमिति। हे योगिन् सर्वव्यापक सर्वकरणसमर्थ अहं
-प्रकटरूपमानन्दमयं त्वां सदा परिचिन्तयन् परितो बाह्याभ्यन्तरभेदेन
-चिन्तयन् विभूतीः कथ विद्यां जानामीत्यर्थः। अत्रायं भावः --
-साक्षाद्भगवच्चिन्तने विभूतिज्ञाने तत्र मनोनिवेशने चिन्तनविच्छेदो
-भविष्यतीति कथं जानामि ननु तर्हि प्रश्नः किमर्थं इत्याशङ्क्य
-यत्पूर्वमुक्तम्एतां विभूतिं \[10।7\] इत्यारभ्ययेन मामुपयान्ति ते
-\[10।7\] इत्यन्तं तेन त्वत्प्राप्त्यर्थं पृच्छामि; तत्रापि
-स्वाधिकारानुसारेण यत्स्वस्यावश्यकं तत्कथयेति विज्ञापयति -- केष्विति।
-केषु लोकेषु; च पुनः केषु भावेषु पदार्थेषु भगवन् षड्गुणैश्वर्य पूर्णगुणैः
-सर्वव्यापक मया चिन्तनीयोऽसि।
+॥10.17॥ कथनप्रयोजनमाह -- कथमिति। हे योगिन् सर्वव्यापक सर्वकरणसमर्थ अहं प्रकटरूपमानन्दमयं त्वां सदा परिचिन्तयन् परितो बाह्याभ्यन्तरभेदेन चिन्तयन् विभूतीः कथ विद्यां जानामीत्यर्थः। अत्रायं भावः -- साक्षाद्भगवच्चिन्तने विभूतिज्ञाने तत्र मनोनिवेशने चिन्तनविच्छेदो भविष्यतीति कथं जानामि ननु तर्हि प्रश्नः किमर्थं इत्याशङ्क्य यत्पूर्वमुक्तम्एतां विभूतिं \[10।7\] इत्यारभ्ययेन मामुपयान्ति ते \[10।7\] इत्यन्तं तेन त्वत्प्राप्त्यर्थं पृच्छामि; तत्रापि स्वाधिकारानुसारेण यत्स्वस्यावश्यकं तत्कथयेति विज्ञापयति -- केष्विति। केषु लोकेषु; च पुनः केषु भावेषु पदार्थेषु भगवन् षड्गुणैश्वर्य पूर्णगुणैः सर्वव्यापक मया चिन्तनीयोऽसि।
 </details>
 </details>
 
@@ -454,9 +452,43 @@ How could I understand Thee, O Yogin, though I may contemplate all the time; in 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.17॥ कथनप्रयोजनं दर्शयन्प्रार्थयते **-- कथमिति** द्वाभ्याम्। हे
-योगिन्; कथं कैर्विभूतिभेदैः सदा परिचिन्तयन्नहं त्वां विद्यां जानीयाम्।
-विभूतिभेदेन चिन्त्योऽपि त्वं केषु केषु पदार्थेषु मया चिन्तनीयोऽसि।
+॥10.17॥ कथनप्रयोजनं दर्शयन्प्रार्थयते **-- कथमिति** द्वाभ्याम्। हे योगिन्; कथं कैर्विभूतिभेदैः सदा परिचिन्तयन्नहं त्वां विद्यां जानीयाम्। विभूतिभेदेन चिन्त्योऽपि त्वं केषु केषु पदार्थेषु मया चिन्तनीयोऽसि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+योगो योग-माया-शक्तिर् वर्तते यस्य हे योगिन् वनमालीतिवत् । त्वाम् अहं कथं परिचिन्तयन् सन् त्वां सदा विद्यां जानीयाम् ? भक्त्या माम् अभिजानाति यावान् यश् चास्मि तत्त्वतः [भ्प् ११।१४।११] इति त्वद्-उक्तेः । तथा केषु भावेषु पदार्थेषु त्वं चिन्त्यः त्वच्-चिन्तन-भक्तिर् मया कर्तव्येत्य् अर्थः ॥१७॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ननु किमर्थं तत्-कथन्ं तत्राह कथम् इति । योगो योग-माया-शक्तिर् अस्त्य् अस्येति हे योगिन् ! त्वां सदा परिचिन्तयन् संस्मरन्न् अहं कल्याणानन्त-गुण-योगिनं कथं विद्यां जानीयाम् ? केषु केषु च भावेषु पदार्थेषु प्रकाशमानस् त्वं मया चिन्त्यो ध्येयो ऽसि ? तद् एतद् उभयं वद । तच् च विभूत्य्-उद्देशेनैव सेत्स्यतीति ताम् उपदिशेत्य् अर्थः ॥१७॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किमिह प्रयोजनं विभूतिकथनस्येत्यपेक्षायामाह-कथमिति । योगोऽचिन्त्यगुणशक्त्यैश्वर्यं तदस्यास्तीति योगी तत्संबुद्धौ हे योगिन् निरतिशयैश्वर्यगुणशालिन् अहमत्यल्पज्ञानशक्तिः भक्त्या त्वां सदा परिचिन्तयन् चिन्तयितुं प्रवृत्तः चिन्तनीयं त्वामचिन्त्यैश्वर्यज्ञानशक्तिकं कथं विद्याम्, साकल्येन त्वां कोऽपि चिन्तयितुं न शक्नोति अतः केषु केषु च भावेषु च पदार्थेषु मया चिन्त्योऽसि हे भगवन् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे योगिन् सर्वयोगानामपि स्वामिन् त्वां सदा सर्वदा परिचिन्तयन् ध्यायन् कथं त्वां विद्यां जानीयाम् । हे भगवन् । मया त्वं केषु केषु भावेषु वस्तुषु च चिन्त्यः ध्येयोऽसि ? तव सर्वत्र अव्यक्ततया अवस्थानात् कुत्र तव अभिव्यक्तिमहं जानीयाम् ? सर्वत्र गोप्यतया निवसन्तं त्वां सामान्यपञ्चभूतविस्तार-रूपेऽस्मिन् प्रपञ्चे विद्यमानोऽपि सर्वैर्बाह्यदृष्ट्या न ज्ञायसे । अतः कथं त्वामहं जानीयाम् ? कस्मिन् भावे केन रूपेण त्वामर्चयेयम् ? इत्याद्याः प्रश्नाः पृच्छ्यन्तेऽर्जुनेन ॥ १७ ॥
+</details>
 
 </details>
 
@@ -467,8 +499,7 @@ How could I understand Thee, O Yogin, though I may contemplate all the time; in 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.17 How can I, Your devotee, know You by constantly meditating on You;
-And in what modes, O Lord, are you to be meditated upon by Me.
+10.17 How can I, Your devotee, know You by constantly meditating on You; And in what modes, O Lord, are you to be meditated upon by Me.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -478,14 +509,12 @@ And in what modes, O Lord, are you to be meditated upon by Me.
 
 <details><summary>पुरोहितस्वामी</summary>
 
-10.17 O Master! How shall I, by constant meditation, know Thee; My Lord!
-What are Thy various manifestations through which I am to mediate on Thee;
+10.17 O Master! How shall I, by constant meditation, know Thee; My Lord! What are Thy various manifestations through which I am to mediate on Thee;
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-10.17. O Mighty Yogin ! How should I know You, meditating on You ; In what several entities, O Bhagavat, are You to be contemplated upon by me
-;
+10.17. O Mighty Yogin ! How should I know You, meditating on You ; In what several entities, O Bhagavat, are You to be contemplated upon by me ;
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -495,19 +524,47 @@ What are Thy various manifestations through which I am to mediate on Thee;
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.17 कथम् how; विद्याम् shall know; अहम् I; योगिन् O Yogin; त्वाम्
-Thee; सदा always; परिचिन्तयन् meditating; केषु केषु in what and what; च
-and; भावेषु aspects; चिन्त्यः to be thought of; असि (Thou) art; भगवन् O blessed Lord; मया by me.Commentary Arjuna says O Lord; how may I know Thee by constant meditation In what aspects art Thou to be thought of by me Even when I think of external objects I can meditate on Thee in Thy particular manifestations in them if I have a detailed knowledge of Thy glories. Therefore deign to tell me; without reserve; of Thy own glories. Then only can I behold oneness everywhere.
+10.17 कथम् how; विद्याम् shall know; अहम् I; योगिन् O Yogin; त्वाम् Thee; सदा always; परिचिन्तयन् meditating; केषु केषु in what and what; च and; भावेषु aspects; चिन्त्यः to be thought of; असि (Thou) art; भगवन् O blessed Lord; मया by me.Commentary Arjuna says O Lord; how may I know Thee by constant meditation In what aspects art Thou to be thought of by me Even when I think of external objects I can meditate on Thee in Thy particular manifestations in them if I have a detailed knowledge of Thy glories. Therefore deign to tell me; without reserve; of Thy own glories. Then only can I behold oneness everywhere.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 In what ways always thinking of You, O Yogin, can I know You? In which particular objects are You to be meditated upon by me?
+
+Showing the need for telling, he prays in the two verses beginning with: In what ways etc. O Yogin, in what ways, through which particular glories of Yours, always thinking of You, can I know You? Though You are to be meditated upon through Your different glories, in which particular objects, are You to be meditated upon by me?
 </details>
 
 <details><summary>Telang</summary>
 
 How shall I know you, O you of mystic power! always meditating on you? And in what various entities, O lord! should I meditate on you?
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(10.17–18)*
+
+O Creator of all things; O Lord of all things, O God of gods, O Lord of the Universe, it behoveth thee to declare without any reservation, those divine perfections of thine by which perfections pervading these worlds thou abidest. How shall I, ever meditating, know thee, O thou of mystic powers, in what particular states mayst thou, O Holy One, be meditated upon by me? Do thou again, O Janardana, copiously declare thy mystic powers and (thy) perfections, for I am never satiated with hearing thy nectar-like words." [^g6_6_34_2_n1]
+
+[^g6_6_34_2_n1]: To know thee fully is impossible. In what particular forms or manifestations, therefore, shall I think of thee? The word Bhava in the second line is rendered "entities" by K. T. Telang, and "form of being" by Mr. Davies.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+How shall I, O Yogin, meditate ever to know Thee? In what things, Bhagavân, art Thou to be thought of by me?
+
+> *Note:* In what things &c.: In order that the mind even thinking of external objects, may be enabled to contemplate Thee in Thy particular manifestations in them.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+How may I know thee, O Yogi, by constant meditation? In what, in what aspects art Thou to be thought of by me, O blessed Lord ?(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+How may I know Thee, O Yogî, by constant meditation? In what, in what aspects art Thou to be thought of by me, O blessed Lord? (17)
+
+**कथं** how; **विद्याम्** may know; **अहं** I; **योगिन्**O yogî; **त्वाम्** thee; **सदा** always; **परिचिंतयन्** meditating; **केषु** (in) what; **केषु** (in) what; **च** and; **भावेषु** in moods, **चिंत्यः** to be thought; **असि** art; **भगवन्** O blessed Lord; **मया** by me.
 </details>
 </details>
 
@@ -518,50 +575,32 @@ How shall I know you, O you of mystic power! always meditating on you? And in wh
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.17।। हे योगिन् ! हरदम साङ्गोपाङ्ग चिन्तन करता हुआ मैं आपको कैसे
-जानूँ ; और हे भगवन् ! किन-किन भावोंमें आप मेरे द्वारा चिन्तन किये जा
-सकते हैं अर्थात् किन-किन भावोंमें मैं आपका चिन्तन करूँ ;
+॥10.17॥ हे योगिन् ! हरदम साङ्गोपाङ्ग चिन्तन करता हुआ मैं आपको कैसे जानूँ ; और हे भगवन् ! किन-किन भावोंमें आप मेरे द्वारा चिन्तन किये जा सकते हैं अर्थात् किन-किन भावोंमें मैं आपका चिन्तन करूँ ;
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.17।।***व्याख्या--'*कथं विद्यामहं योगिंस्त्वां सदा
-परिचिन्तयन्'--**सातवें श्लोकमें भगवान्ने कहा कि जो मेरी विभूति और योगको
-तत्त्वसे जानता है, वह अविचल भक्तियोगसे युक्त हो जाता है। इसलिये अर्जुन
-भगवान्से पूछते हैं कि हरदम चिन्तन करता हुआ मैं आपको कैसे जानूँ;
+॥10.17॥***व्याख्या--'*कथं विद्यामहं योगिंस्त्वां सदा परिचिन्तयन्'--**सातवें श्लोकमें भगवान्ने कहा कि जो मेरी विभूति और योगको तत्त्वसे जानता है, वह अविचल भक्तियोगसे युक्त हो जाता है। इसलिये अर्जुन भगवान्से पूछते हैं कि हरदम चिन्तन करता हुआ मैं आपको कैसे जानूँ;
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.17।। किस प्रकार मैं आपका चिन्तन या ध्यान करूँ जिससे कि मैं आपको
-साक्षात् जान सकूँ साधक का लक्ष्य है एकत्व भाव से आत्मा को साक्षात्
-जानना। अब तक के अध्यायों में कहीं भी गीता ने ध्यानाभ्यास के लिए किसी नदी
-के तट पर या एकान्त गुफा में जाकर संन्यास का जीवन व्यतीत करने का समर्थन
-नहीं किया है। श्रीकृष्ण का मनुष्य को आह्वान कर्त्तव्य कर्म करने के लिए
-है और अपने इसी व्यावहारिक जीवन में ईश्वरानुभूति में जीने के लिए है। हमें
-यह नहीं भूलना चाहिए कि गीताशास्त्र का उद्घोष महाभारत के समरांगण में उस
-क्षण हुआ था; जब तत्कालीन समस्त राष्ट्र अपने समय की सबसे बड़ी ऐतिहासिक
-क्रांति वेला का सामना करने के लिए उद्यत थे। यह क्रांति वेला लौकिक और
-आध्यात्मिक दोनों ही मूल्यों की निर्णायक थी। अर्जुन कर्त्तव्य पालन के
-गीताधर्म में पूर्णतया परिवर्तित हो गया था। उसका यह परिवर्तन श्रीकृष्ण को
-सम्बोधित किये योगिन शब्द से विशेष रूप से दर्शाया गया है। श्रीकृष्ण ऐसे
-सर्वश्रेष्ठ कर्मयोगी थे; जिन्होंने विविध घटनाओं से परिपूर्ण जीवन में
-अत्यन्त व्यस्त रहते हुए भी कभी अपने शुद्ध दिव्यस्वरूप का विस्मरण नहीं
-होने दिया। इस श्लोक में अर्जुन अपने अनुरोध का कारण भी बताते हुए कहता है;
-आप किनकिन भावों में मेरे द्वारा चिन्तन करने योग्य हैं व्यावहारिक जीवन
-जीते हुए और उसकी चुनौतियों का सामना करते हुए; यदि सर्वत्र व्याप्त आत्मा
-का अखण्ड स्मरण बनाये रखना हो; तो साधक को निश्चित रूप से यह जानना आवश्यक
-होगा कि वह उस तत्त्व को प्रत्येक वस्तु; वस्तुओं के समूह और मनुष्यों के
-समाज में कहाँ और कैसे देखे। अर्जुन अपनी इच्छा को और अधिक स्पष्ट करते हुए
-कहता है कि यदि भगवान् का उत्तर विस्तृत भी हो; तब भी उन्हें सुनने और
-समझने में वह थकान नहीं अनुभव करेगा
+॥10.17॥ किस प्रकार मैं आपका चिन्तन या ध्यान करूँ जिससे कि मैं आपको साक्षात् जान सकूँ साधक का लक्ष्य है एकत्व भाव से आत्मा को साक्षात् जानना। अब तक के अध्यायों में कहीं भी गीता ने ध्यानाभ्यास के लिए किसी नदी के तट पर या एकान्त गुफा में जाकर संन्यास का जीवन व्यतीत करने का समर्थन नहीं किया है। श्रीकृष्ण का मनुष्य को आह्वान कर्त्तव्य कर्म करने के लिए है और अपने इसी व्यावहारिक जीवन में ईश्वरानुभूति में जीने के लिए है। हमें यह नहीं भूलना चाहिए कि गीताशास्त्र का उद्घोष महाभारत के समरांगण में उस क्षण हुआ था; जब तत्कालीन समस्त राष्ट्र अपने समय की सबसे बड़ी ऐतिहासिक क्रांति वेला का सामना करने के लिए उद्यत थे। यह क्रांति वेला लौकिक और आध्यात्मिक दोनों ही मूल्यों की निर्णायक थी। अर्जुन कर्त्तव्य पालन के गीताधर्म में पूर्णतया परिवर्तित हो गया था। उसका यह परिवर्तन श्रीकृष्ण को सम्बोधित किये योगिन शब्द से विशेष रूप से दर्शाया गया है। श्रीकृष्ण ऐसे सर्वश्रेष्ठ कर्मयोगी थे; जिन्होंने विविध घटनाओं से परिपूर्ण जीवन में अत्यन्त व्यस्त रहते हुए भी कभी अपने शुद्ध दिव्यस्वरूप का विस्मरण नहीं होने दिया। इस श्लोक में अर्जुन अपने अनुरोध का कारण भी बताते हुए कहता है; आप किनकिन भावों में मेरे द्वारा चिन्तन करने योग्य हैं व्यावहारिक जीवन जीते हुए और उसकी चुनौतियों का सामना करते हुए; यदि सर्वत्र व्याप्त आत्मा का अखण्ड स्मरण बनाये रखना हो; तो साधक को निश्चित रूप से यह जानना आवश्यक होगा कि वह उस तत्त्व को प्रत्येक वस्तु; वस्तुओं के समूह और मनुष्यों के समाज में कहाँ और कैसे देखे। अर्जुन अपनी इच्छा को और अधिक स्पष्ट करते हुए कहता है कि यदि भगवान् का उत्तर विस्तृत भी हो; तब भी उन्हें सुनने और समझने में वह थकान नहीं अनुभव करेगा
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.17।। हे योगेश्वर ! मैं किस प्रकार निरन्तर चिन्तन करता हुआ आपको
-जानूँ, और हे भगवन् ! आप किनकिन भावों में मेरे द्वारा चिन्तन करने योग्य
-हैं।।
+॥10.17॥ हे योगेश्वर ! मैं किस प्रकार निरन्तर चिन्तन करता हुआ आपको जानूँ, और हे भगवन् ! आप किनकिन भावों में मेरे द्वारा चिन्तन करने योग्य हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे योगेश्वर! मैं किस प्रकार निरन्तर चिन्तन करता हुआ आपको जानूँ और हे भगवन्! आप किन-किन भावोंमें मेरे द्वारा चिन्तन करनेयोग्य हैं[१_१७]॥१७॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.17॥ हे योगी, मैं सदा आप का परिचिन्तन करता (आप के बारे में सोचता) हुआ किस प्रकार आप को जानूं (अर्थात किस प्रकार मैं आप का चिन्तन करूँ) । हे भगवन, मैं आपके किन किन भावों में आपका चिन्तन करूँ ।
 </details>
 </details>
 

@@ -18,110 +18,117 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.1" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/01_jyAyasI_chetkarma.md">
 
-अर्जुन उवाच  
-ज्यायसी चेत्कर्मणस् ते मता बुद्धिर् जनार्दन ।  
-तत्किं कर्मणि घोरे मां नियोजयसि केशव ॥ १ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.1 …{Loading}…</h2></summary>
+
++++(अर्जुन उवाच)+++
+
+**ज्यायसी** चेत् कर्मणस् ते  
+**मता बुद्धिर्** जनार्दन।  
+तत् **किं** कर्मणि घोरे **मां  
+नियोजयसि** केशव॥3.1॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/01_jyAyasI_chetkarma/)
 
-अर्जुन उवाच  
-ज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन ।  
-तत्किं कर्मणि घोरे मां नियोजयसि केशव ॥ १ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/01_jyAyasI_chetkarma.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/01_jyAyasI_chetkarma.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.2" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/02_vyAmishreNeva_vAk.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.2 …{Loading}…</h2></summary>
 
-ज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन इत्यत्र कर्मणः युद्ध- कर्मणः सकाशात् बुद्धिः ब्रह्मविषयिणी बुद्धिः ज्यायसी मता चेदिति सम्बन्धः ।
-</details>
-</details>
+व्यामिश्रेणेव वाक्येन  
+**बुद्धिं मोहयसीव** मे।  
+तद् +++(अव्यामिश्रं वाक्यम्)+++ **एकं वद**, निश्चित्य  
+येन श्रेयोऽहम् **आप्नुयाम्**॥3.2॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-व्यामिश्रेणेव वाक्येन बुद्धिं मोहयसीव मे ।  
-तद् एकं वद निश्चित्य येन श्रेयो ऽहमाप्नुयाम् ॥ २ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/02_vyAmishreNeva_vAk/)
 
-व्यामिश्रेणेव वाक्येन बुद्धिं मोहयसीव मे ।  
-तदेकं वद निश्चित्य येन श्रेयोऽहमाप्नुयाम् ॥ २ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/02_vyAmishreNeva_vAk.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.3" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/03_shrI_bhagavAnuvAc.md">
 
-श्री-भगवान् उवाच  
-लोके ऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मया ऽनघ ।  
-ज्ञान-योगेन साङ्ख्यानां कर्मयोगेन योगिनाम् ॥ ३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.3 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+लोकेऽस्मिन् **द्विविधा निष्ठा**  
+पुरा **प्रोक्ता** मयानघ।  
+ज्ञान-योगेन साङ्ख्यानां  
+कर्म-योगेन योगिनाम् ॥3.3॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/03_shrI_bhagavAnuvAc/)
 
-श्रीभगवानुवाच  
-लोकेऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मयाऽनघ ।  
-ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम् ॥ ३ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/03_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.4" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/04_na.md">
 
-न कर्मणामनारम्भान् नैष्कर्म्यं पुरुषो ऽश्नुते ।  
-न च सन्न्यसनाद् एव सिद्धिं समधिगच्छति ॥ ४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.4 …{Loading}…</h2></summary>
+
+**न** +++(कर्म-योगाङ्गित्वेन)+++ कर्मणाम् **अनारम्भान्**  
+**नैष्कर्म्यं** +++(=अव्याकुलेन्द्रियतां ज्ञान-योग-निष्ठां साधारणः)+++ पुरुषो ऽश्नुते।  
+**न** च **संन्यसनाद्** एव  
+**सिद्धिं** समधिगच्छति॥3.4॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/04_na/)
 
-न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते ।  
-न च सन्न्यसनादेव सिद्धिं समधिगच्छति ॥ ४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/04_na.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/04_na.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.5" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/05_na_hi.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.5 …{Loading}…</h2></summary>
 
-न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुत इत्यत्र नैष्कर्म्यं निष्कर्मणां योग्यं ज्ञानम् । अनारम्भात् विष्णुप्रीत्यर्थमारम्भाभावात् ।
-</details>
-</details>
+**न** हि कश्चित् क्षणम् अपि  
+जातु **तिष्ठत्य् अकर्मकृत्**।  
+**कार्यते** ह्य् अवशः **कर्म**  
+सर्वः प्रकृतिजैर् **गुणैः**॥3.5॥+++(5)+++
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न हि कश्चित् क्षणम् अपि जातु तिष्ठत्य-कर्म-कृत् ।  
-कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः ॥ ५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/05_na_hi/)
 
-न हि कश्चित्क्षणमपि जातु तिष्ठत्यकर्मकृत् ।  
-कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः ॥ ५ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/05_na_hi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/05_na_hi.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-नहि कश्चित् क्षणमपि जातु तिष्ठत्यकर्मकृत् । कार्यते ह्यवशः कर्म इत्यत्र अकर्मकृत् चक्षुरुन्मेषणनिमेषणभोजनादीनां सर्वैः क्रियमाणत्वात् अकर्मकृन्न तिष्ठतीत्युक्तम् । अवशः विष्णुवशः ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 3.6</summary>
 
 कर्मेन्द्रियाणि संयम्य य आस्ते मनसा स्मरन् ।  
 इन्द्रियार्थान् विमूढात्मा मिथ्याचाराः स उच्यते ॥ ६ ॥
@@ -129,28 +136,14 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/06_karmendriyANi_saM/)
 
-कर्मेन्द्रियाणि संयम्य य आस्ते मनसा स्मरन् ।  
-इन्द्रियार्थान्विमूढात्मा मिथ्याचाराः स उच्यते ॥ ६ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/06_karmendriyANi_saM.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/06_karmendriyANi_saM.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
-
-कर्मेन्द्रियाणि संयम्य य आस्ते मनसा स्मरन् ।  
-इन्द्रियार्थान् विमूढात्मा मिथ्याचारः स उच्यते॥६॥
-</details>
-
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-कर्मेन्द्रियाणि संयम्य य आस्ते मनसा स्मरन् । इन्द्रियार्थान् विमूढात्मा इत्यत्र इन्द्रियार्थान् मनसा स्मरन्निति सम्बन्धः ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 3.7</summary>
 
 यस्त्व्-इन्द्रियाणि पनसा नियम्यारमभतेऽर्जुन ।  
 कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते ॥ ७ ॥
@@ -158,28 +151,14 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/07_yastvindriyANi_ma/)
 
-यस्त्विन्द्रियाणि पनसा नियम्यारमभतेऽर्जुन ।  
-कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते ॥ ७ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/07_yastvindriyANi_ma.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/07_yastvindriyANi_ma.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
-
-यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन ।  
-कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते॥७॥
-</details>
-
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-असक्तः स विशिष्यत इत्यत्र असक्तः फलापेक्षारहितः ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 3.8</summary>
 
 नियतं कुरु कर्म त्वं ज्यायो ह्यकर्मणः ।  
 शरीरयात्रापि च ते न प्रसिद्ध्येद-कर्मणः ॥ ८ ॥
@@ -187,644 +166,644 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/08_niyata~N_kuru/)
 
-नियतं कुरु कर्म त्वं ज्यायो ह्यकर्मणः ।  
-शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ॥ ८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/08_niyata~N_kuru.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/08_niyata~N_kuru.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.9" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/09_yajnArthAtkarmaNo.md">
 
-नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।  
-शरीरयात्राऽपि च ते न प्रसिद्ध्येदकर्मणः॥८॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.9 …{Loading}…</h2></summary>
+
+**यज्ञार्थात्** कर्मणो **ऽन्यत्र**  
+लोकोऽयं **कर्म-बन्धनः**।  
+तद्-अर्थं **कर्म** कौन्तेय  
+मुक्त-संगः **समाचर**॥3.9॥
+
 </details>
 
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-कर्म ज्यायो ह्यकर्मण इत्यत्र अकर्मणः सर्वथा कर्मनिरसनात् कर्म ज्यायः ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यज्ञार्थात्कर्मणो ऽन्यत्र लोको ऽयं कर्म-बन्धनः ।  
-तदर्थं कर्म कौन्तेय मुक्त-सङ्गः समाचर ॥ ९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/09_yajnArthAtkarmaNo/)
 
-यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः ।  
-तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर ॥ ९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/09_yajnArthAtkarmaNo.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/09_yajnArthAtkarmaNo.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.10" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/10_sahayajnAH_prajAH.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.10 …{Loading}…</h2></summary>
 
-तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर इत्यत्र मुक्तसङ्गः त्यक्त- फलस्नेहः ।
-</details>
-</details>
-</details>
+**सह-यज्ञाः प्रजाः सृष्ट्वा**  
+पुरोवाच प्रजापतिः।  
+अनेन **प्रसविष्यध्वम्**  
+एष वोऽस्त्व् +++(मोक्षोऽपि→)+++इष्ट-काम-धुक्॥3.10॥
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः ।  
-अनेन प्रस-विष्यध्वम् एष वोऽस्त्विष्टकामधुक् ॥ १० ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः ।  
-अनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक् ॥ १० ॥
-</details>
-
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
-
-सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः ।  
-अनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक्॥१०॥
-</details>
-
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-अनेन प्रसविष्यध्वम् इत्यत्र अनेन यज्ञेन ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-देवान्भावयताऽनेन ते देवा भावयन्तु वः ।  
-परस्परं भावयन्तः श्रेयः परमवाप्स्यथ ॥ ११ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/10_sahayajnAH_prajAH/)
 
-देवान्भावयताऽनेन ते देवा भावयन्तु वः ।  
-परस्परं भावयन्तः श्रेयः परमवाप्स्यथ ॥ ११ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/10_sahayajnAH_prajAH.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/10_sahayajnAH_prajAH.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.11" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/11_devAnbhAvayatAnen.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.11 …{Loading}…</h2></summary>
 
-देवान् भावयतानेन ते देवा भावयन्तु व इत्यत्र देवान् भावयत पूजयत, अनेन यज्ञेन । भावयन्तु फलदानेन सम्भावयन्तु ।
-</details>
-</details>
-</details>
+**देवान् भावयतानेन**  
+ते **देवा भावयन्तु वः**।  
+परस्परं भावयन्तः  
+**श्रेयः** परम् **अवाप्स्यथ**॥3.11॥+++(5)+++
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इष्टान् भोगान् हि वो देवा दास्यन्ते यज्ञ-भाविताः ।  
-तैर्दत्तान-प्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः ॥ १२ ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-इष्टान्भोगान्हि वो देवा दास्यन्ते यज्ञभाविताः ।  
-तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः ॥ १२ ॥
-</details>
-
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव स इत्यत्र एभ्यः देवेभ्यः अप्रदाय अदत्त्वा ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यज्ञ-शिष्टाशिनः सन्तो मुच्यन्ते सर्व-किल्बिषैः ।  
-भुञ्जते ते त्वघं पापा ये पचन्त्य्-आत्म-कारणात् ॥ १३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/11_devAnbhAvayatAnen/)
 
-यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः ।  
-भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात् ॥ १३ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/11_devAnbhAvayatAnen.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/11_devAnbhAvayatAnen.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.12" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/12_iShTAnbhogAnhi_vo.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.12 …{Loading}…</h2></summary>
 
-भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात् इत्यत्र आत्मनः स्वस्य कारणात् उदरभरणाख्यकारणात् ।
-</details>
-</details>
-</details>
+इष्टान् **भोगान्** हि वो देवा  
+**दास्यन्ते** यज्ञ-भाविताः।  
+तैर् दत्तान् अप्रदायैभ्यो  
+यो भुङ्क्ते स्तेन एव सः॥3.12॥+++(4)+++
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अन्नाद् भवन्ति भूतानि पर्जन्याद् अन्न-सम्भवः ।  
-यज्ञाद् भवति पर्जन्यो यज्ञः कर्म-समुद्भवः ॥ १४ ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-अन्नाद्भवन्ति भूतानि पर्जन्यादन्नसम्भवः ।  
-यज्ञाद्भवति पर्जन्यो यज्ञः कर्मसमुद्भवः ॥ १४ ॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-कर्म ब्रह्मोद्भवं विद्धि ब्रह्मा ऽक्षर-समुद्भवम् ।  
-तस्मात् सर्व-गतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम् ॥ १५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/12_iShTAnbhogAnhi_vo/)
 
-कर्म ब्रह्मोद्भवं विद्धि ब्रह्माऽक्षरसमुद्भवम् ।  
-तस्मात्सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम् ॥ १५ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/12_iShTAnbhogAnhi_vo.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/12_iShTAnbhogAnhi_vo.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.13" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/13_yajnashiShTAshina.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.13 …{Loading}…</h2></summary>
 
-ब्रह्माक्षरसमुद्भवम् । तस्मात् सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम् इत्यत्र अक्षरो वेदः, तस्मात् समुद्भवः सम्यक्प्रतिपादनेन व्यक्तीकरणं यस्य तत्तथोक्तम् । तस्मात् स्वप्रतिपादकवेदविहितत्वात् ।
-</details>
-</details>
-</details>
+**यज्ञ-शिष्टाशिनः** सन्तो  
+**मुच्यन्ते सर्व-किल्बिषैः**।  
+भुञ्जते ते त्व् अघं **पापा**  
+ये **पचन्त्य् आत्मकारणात्**॥3.13॥
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः ।  
-अघायुर् इन्द्रियारामो मोघं पार्थ स जीवति ॥ १६ ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः ।  
-अघायुरिन्द्रियारामो मोघं पार्थ स जीवति ॥ १६ ॥
-</details>
-
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-एवं प्रवर्तितं चक्रम् इत्यत्र चक्रम् अनादिकालमारभ्य परिवर्तमानं पुण्यचक्रम् ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यस्त्वात्मरतिरेव स्याद् आत्म-तृप्तश् च मानवः ।  
-आत्मन्येव च सन्तुष्टस् तस्य कार्यं न विद्यते ॥ १७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/13_yajnashiShTAshina/)
 
-यस्त्वात्मरतिरेव स्यादात्मतृप्तश्च मानवः ।  
-आत्मन्येव च सन्तुष्टस्तस्य कार्यं न विद्यते ॥ १७ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/13_yajnashiShTAshina.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/13_yajnashiShTAshina.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.14" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/14_annAdbhavanti_bhU.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.14 …{Loading}…</h2></summary>
 
-यस्त्वात्मरतिरेव स्यादात्मतृप्तश्च मानवः । आत्मन्येव च सन्तुष्टस्तस्य कार्यं न विद्यत इत्यत्र आत्मनि परमात्मनि रतिः रागो यस्य । आत्मतृप्तः परमात्मध्यानेन अन्यत्रालम्बुद्धिं प्राप्तः । आत्मन्येव सन्तुष्टः परमात्मदर्शनादेव सन्तोषं पाप्तः असम्प्रज्ञातसमाधियोगस्थ इत्यर्थः । कार्यं बहिःकार्यम् ।
-</details>
-</details>
-</details>
+अन्नाद् भवन्ति भूतानि  
+पर्जन्याद् अन्न-सम्भवः।  
+**यज्ञाद्** भवति **पर्जन्यो**  
+**यज्ञः कर्म-समुद्भवः**॥3.14॥
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन ।  
-न चास्य सर्व-भूतेषु कश्चिद् अर्थ-व्यपाश्रयः ॥ १८ ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन ।  
-न चास्य सर्वभूतेषु कश्चिदर्थव्यपाश्रयः ॥ १८ ॥
-</details>
-
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन इत्यत्र इह असम्प्रज्ञात- समाधियोगदशायां अकृतेन कर्माकरणेन अनर्थो न । अन्यदा कर्माकरणे अनर्थो भवत्येवेति भावः ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तस्मादसक्तः सततं कार्यं कर्म समाचर ।  
-असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ॥ १९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/14_annAdbhavanti_bhU/)
 
-तस्मादसक्तः सततं कार्यं कर्म समाचर ।  
-असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ॥ १९ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/14_annAdbhavanti_bhU.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.15" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/15_karma_brahmodbhav.md">
 
-कर्मणैव हि संसिद्धिमास्थिता जनकादयः ।  
-लोक-सङ्ग्रहमेवापि सम्पश्यन् कर्तुम् अर्हसि ॥ २० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.15 …{Loading}…</h2></summary>
+
+**कर्म +++(प्रकृति-रूप-)+++ब्रह्मोद्भवं** विद्धि  
+**ब्रह्माक्षर-समुद्भवम्**।  
+तस्मात् सर्व-गतं +++(शरीर-वर्ति)+++ **ब्रह्म**  
+नित्यं **यज्ञे प्रतिष्ठितम्**॥3.15॥
+
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-कर्मणैव हि संसिद्धिमास्थिता जनकादयः ।  
-लोकसङ्ग्रहमेवापि सम्पश्यन्कर्तुमर्हसि ॥ २० ॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यद् यदाचरति श्रेष्ठस् तत्-तदेवेतरो जनः ।  
-स यत्-प्रमाणं कुरुते लोकस् तद् अनुवर्तते ॥ २१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/15_karma_brahmodbhav/)
 
-यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः ।  
-स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥ २१ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/15_karma_brahmodbhav.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/15_karma_brahmodbhav.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.16" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/16_evam_pravartitam.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.16 …{Loading}…</h2></summary>
 
-स यत्प्रमाणं कुरुत इत्यत्र स श्रेष्टः यत् कर्म प्रमाणं प्रमीयते इति प्रामाणिकमिति कुरुते ।
-</details>
-</details>
-</details>
+एवं प्रवर्तितं चक्रं  
+नानुवर्तयतीह यः।  
+**अघायुर् इन्द्रियारामो**  
+मोघं पार्थ स जीवति॥3.16॥
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन ।  
-नानवाप्तम् अवाप्तव्यं वर्त एव च कर्मणि ॥ २२ ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन ।  
-नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि ॥ २२ ॥
-</details>
-
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-नानवाप्तमवाप्तव्यम् इत्यत्र अनवाप्तं प्रागवाप्तं प्राप्तं न भवति अन- वाप्तम्, अवाप्तव्यम् उपरि प्राप्तव्यञ्च फलं न । अत एव कर्तव्यं कर्मापि न ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यदि ह्यहं न वर्तेयं जातु कर्मण्य-तन्द्रितः ।  
-मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः ॥ २३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/16_evam_pravartitam/)
 
-यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः ।  
-मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः ॥ २३ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/16_evam_pravartitam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/16_evam_pravartitam.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.17" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/17_yastvAtmaratireva.md">
 
-उत्सीदेयुर् इमे लोका न कुर्यां कर्म चेद् अहम् ।  
-सङ्करस्य च कर्ता स्याम् उपहन्यामिमाः प्रजाः ॥ २४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.17 …{Loading}…</h2></summary>
+
+यस् त्व् आत्म-रतिर् एव स्याद्  
+**आत्म-तृप्तश्** च मानवः।  
+आत्मन्य् एव च सन्तुष्टस्  
+तस्य **कार्यं न विद्यते**॥3.17॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/17_yastvAtmaratireva/)
 
-उत्सीदेयुरिमे लोका न कुर्यां कर्म चेदहम् ।  
-सङ्करस्य च कर्ता स्यामुपहन्यामिमाः प्रजाः ॥ २४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/17_yastvAtmaratireva.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/17_yastvAtmaratireva.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.18" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/18_naiva_tasya.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.18 …{Loading}…</h2></summary>
 
-सङ्करस्य च कर्ता स्याम् इत्यत्र सङ्करस्य जातिसङ्करस्य ।
-</details>
-</details>
+**नैव** तस्य **कृतेनार्थो**  
+**नाकृतेनेह** कश्चन।  
+न चास्य सर्व-भूतेषु  
+कश्चिद् अर्थ-व्यपाश्रयः॥3.18॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सक्ताः कर्मण्य-विद्वांसो यथा कुर्वन्ति भारत ।  
-कुर्याद् विद्वांस् तथाऽसक्तश् चिकीर्षुर् लोक-सङ्ग्रहम् ॥ २५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/18_naiva_tasya/)
 
-सक्ताः कर्मण्यविद्वांसो यथा कुर्वन्ति भारत ।  
-कुर्याद्विद्वांस्तथाऽसक्तश्चिकीर्षुर्लोकसङ्ग्रहम् ॥ २५ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/18_naiva_tasya.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/18_naiva_tasya.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.19" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/19_tasmAdasaktaH_sat.md">
 
-न बुद्धि-भेदं जनयेदज्ञानां कर्म-सङ्गिनाम् ।  
-जोषयेत् सर्व-कर्माणि विद्वान् युक्तः समाचरन् ॥ २६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.19 …{Loading}…</h2></summary>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+प्रायेणोपायापेक्षा, कर्मानिवार्यता,  
+ज्ञान-योगे प्रमाद-सम्भवः, तत्र काठिन्यम्,  
+यज्ञ-कर्मोपायता, अघवार्यता 
+
+इति पूर्वश्लोकोक्तानि कर्मानुष्ठान-कारणानि। 
 </details>
+
+
++++(पूर्व-श्लोकैर् उक्तैः कारणैः→)+++  
+तस्माद् **असक्तः** सततं  
+कार्यं **कर्म समाचर**।  
+असक्तो ह्य् आचरन् कर्म  
+**परम् आप्नोति** पूरुषः॥3.19॥
+
+</details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/19_tasmAdasaktaH_sat/)
 
-न बुद्धिभेदं जनयेदज्ञानां कर्मसङ्गिनाम् ।  
-जोषयेत्सर्वकर्माणि विद्वान्युक्तः समाचरन् ॥ २६ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/19_tasmAdasaktaH_sat.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.20" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/20_karmaNaiva_hi.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.20 …{Loading}…</h2></summary>
 
-जोषयेत् सर्वकर्माणि इत्यत्र जोषयेत् कर्मसु प्रीतिं जनयेत् । ‘जुषी प्रीतिसेवनयोः’ इति धातुः ।
-</details>
-</details>
+कर्मणैव हि +++(ज्ञान-योग-लभ्य आत्म-प्राप्तौ)+++ **संसिद्धिम्**  
+**आस्थिता जनकादयः**।  
+**लोक-संग्रहम्** एवापि  
+**संपश्यन्** कर्तुम् अर्हसि॥3.20॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः ।  
-अहङ्कार-विमूढात्मा कर्ताहम् इति मन्यते ॥ २७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/20_karmaNaiva_hi/)
 
-प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः ।  
-अहङ्कारविमूढात्मा कर्ताहमिति मन्यते ॥ २७ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/20_karmaNaiva_hi.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.21" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/21_yadyadAcharati.md">
 
-तत्त्ववित्तु महा-बाहो गुण-कर्म-विभागयोः ।  
-गुणाऽगुणेषु वर्तन्त इति मत्वा न सज्जते ॥ २८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.21 …{Loading}…</h2></summary>
+
+यद् **यद् आचरति श्रेष्ठस्**  
+तत् **तद् एवेतरो जनः**।  
+स यत् प्रमाणं कुरुते  
+लोकस् तद् अनुवर्तते॥3.21॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/21_yadyadAcharati/)
 
-तत्त्ववित्तु महाबाहो गुणकर्मविभागयोः ।  
-गुणाऽगुणेषु वर्तन्त इति मत्वा न सज्जते ॥ २८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/21_yadyadAcharati.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/21_yadyadAcharati.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.22" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/22_na_me.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.22 …{Loading}…</h2></summary>
 
-तत्ववित्तु महाबाहो गुणकर्मविभागयोः । गुणा गुणेषु वर्तन्तइति मत्वा न सज्जत इत्यत्र गुणकर्मविभागयोः तत्वविदिति सम्बन्धः । गुणाः सत्वादिगुणाः । गुणेषु स्वकार्यभूतेषु सात्विकराजसतामसकार्येषु ।
-</details>
-</details>
+**न मे** पार्थास्ति **कर्तव्यं**  
+त्रिषु लोकेषु किञ्चन।  
+नानवाप्तम् अवाप्तव्यं  
+**वर्त एव** च **कर्मणि**॥3.22॥+++(5)+++
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-प्रकृतेर् गुण-सम्मूढाः सज्जन्ते गुणकर्मसु ।  
-तान-कृत्स्न-विदो मन्दान्कृत्स्नविन् न विचालयेत् ॥ २९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/22_na_me/)
 
-प्रकृतेर्गुणसम्मूढाः सज्जन्ते गुणकर्मसु ।  
-तानकृत्स्नविदो मन्दान्कृत्स्नविन्न विचालयेत् ॥ २९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/22_na_me.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/22_na_me.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.23" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/23_yadi_hyaham.md">
 
-प्रकृतेर्गुणसम्मूढाः सज्जन्ते गुणकर्मसु ।  
-तानकृत्स्नविदो मन्दान् कुत्स्नविन्न विचालयेत्॥२९॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.23 …{Loading}…</h2></summary>
+
+**यदि** ह्य् अहं **न वर्तेयं**  
+जातु कर्मण्य् अतन्द्रितः।  
+**मम वर्त्मानुवर्तन्ते**  
+मनुष्याः पार्थ सर्वशः॥3.23॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-मयि सर्वाणि कर्माणि सन्न्यस्याध्यात्म-चेतसा ।  
-निराशीर् निर्ममो भूत्वा युध्यस्व विगत-ज्वरः ॥ ३० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/23_yadi_hyaham/)
 
-मयि सर्वाणि कर्माणि सन्न्यस्याध्यात्मचेतसा ।  
-निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः ॥ ३० ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/23_yadi_hyaham.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.24" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/24_utsIdeyurime_lokA.md">
 
-ये मे मतम् इदं नित्यम् अनुतिष्ठन्ति मानवाः ।  
-श्रद्धावन्तो ऽनसूयन्तो मुच्यन्ते ते ऽपि कर्मभिः ॥ ३१ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.24 …{Loading}…</h2></summary>
+
+**उत्सीदेयुर्** इमे **लोका**  
+न कुर्यां कर्म+++(-योगं)+++ चेद् अहम्।  
++++(त्वया प्रथमाध्याये यथोक्तम्, कर्म-मिश्रणेन -)+++  
+सङ्करस्य च कर्ता स्याम्  
+**उपहन्याम्** इमाः **प्रजाः**॥3.24॥+++(5)+++  
++++(अतः कर्मयोगो ग्राह्यतरो व्यपदेश्येन।)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/24_utsIdeyurime_lokA/)
 
-ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः ।  
-श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः ॥ ३१ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/24_utsIdeyurime_lokA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/24_utsIdeyurime_lokA.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.25" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/25_saktAH_karmaNyavi.md">
 
-ये त्वेतद् अभ्यसूयन्तो नानुतिष्ठन्ति मे मतम् ।  
-सर्व-ज्ञानविमूढांस्तान्विद्धि नष्टान-चेतसः ॥ ३२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.25 …{Loading}…</h2></summary>
+
+**सक्ताः** कर्मण्य् अ-विद्वांसो  
+****यथा कुर्वन्ति** भारत।  
+**कुर्याद्** +++(ज्ञान-योग-निष्ठो)+++ विद्वांस् तथा **ऽसक्तश्**  
+चिकीर्षुर् **लोक-संग्रहम्**॥3.25॥+++(4)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/25_saktAH_karmaNyavi/)
 
-ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम् ।  
-सर्वज्ञानविमूढांस्तान्विद्धि नष्टानचेतसः ॥ ३२ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/25_saktAH_karmaNyavi.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.26" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/26_na_buddhibhedam.md">
 
-सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवान् अपि ।  
-प्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति ॥ ३३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.26 …{Loading}…</h2></summary>
+
+**न बुद्धि-भेदं जनयेद्**  
+अज्ञानां कर्म-सङ्गिनाम्।  
+**जोषयेत् सर्व-कर्माणि**  
+विद्वान् युक्तः समाचरन्॥3.26॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/26_na_buddhibhedam/)
 
-सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि ।  
-प्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति ॥ ३३ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/26_na_buddhibhedam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/26_na_buddhibhedam.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.27" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/27_prakRteH_kriyamAN.md">
 
-सदृशं चेष्टते यस्याः प्रकृतेर्ज्ञानवानपि ।  
-प्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति॥३३॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.27 …{Loading}…</h2></summary>
+
+प्रकृतेः **क्रियमाणानि**  
+**गुणैः** कर्माणि सर्वशः।  
+अहङ्कार-विमूढात्मा  
+**"कर्ता ऽहम्" इति मन्यते**॥3.27॥
+
 </details>
 
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-सदृशं चेष्टते यस्याः प्रकृतेर्ज्ञानवानपि । प्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति इत्यत्र ज्ञानवानपि यस्याः प्रकृतेः सदृशं प्रकृतिगुणा- नुसारेणेत्यर्थः । चेष्टते कर्माणि कुरुते । जातावेकवचनम् । तानि भूतानि तामेव प्रकृतिं यान्ति । सात्विकाः सत्कर्मकरणात् पुनः पुनः सात्विका एव भवन्ति । एवमन्यत्रापि । निग्रहः जनापवादः किं करिष्यति ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इन्द्रियस्येन्द्रियस्यार्थे राग-द्वेषौ व्यवस्थितौ ।  
-तयोर् न वशमागच्छेत्तौ ह्यस्य परिपन्थिनौ ॥ ३४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/27_prakRteH_kriyamAN/)
 
-इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ ।  
-तयोर्न वशमागच्छेत्तौ ह्यस्य परिपन्थिनौ ॥ ३४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/27_prakRteH_kriyamAN.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.28" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/28_tattvavittu_mahAb.md">
 
-इन्द्रियस्येन्द्रियार्थेषु रागद्वेषौ व्यवस्थितौ ।  
-तयोर्न वशमागच्छेत् तौ ह्यस्य परिपन्थिनौ॥३४॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.28 …{Loading}…</h2></summary>
+
+**तत्त्व-वित्** तु महाबाहो  
+गुण+++(-विभाग)+++-कर्म-विभागयोः।  
++++(कारण-)+++**गुणा +++(कर्म-स्थेषु)+++ गुणेषु वर्तन्त**  
+इति मत्वा न सज्जते ॥3.28॥+++(4)+++
+
 </details>
 
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-इन्द्रियस्येन्द्रियार्थेषु रागद्वेषौ व्यवस्थितौ । तयोर्न वशमागच्छेत् इत्यत्र इन्द्रियार्थेषु अगम्यागमनादिदुर्विषयेषु सन्ध्यावन्दनादिसद्विषयेषु च रागद्वेषौ दुर्विषये रागः सद्विषये द्वेषश्च व्यवस्थितौ अविद्यकामकर्मवशात् नियतौ । हरिविषयकविद्यया मूलीभूताविद्यां निरस्य तयोर्न वशमागच्छेदिति योजना ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-श्रेयान्स्व-धर्मो विगुणः पर-धर्मात् स्वनुष्ठितात् ।  
-स्व-धर्मे निधनं श्रेयः पर-धर्मो भयावहः ॥ ३५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/28_tattvavittu_mahAb/)
 
-श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् ।  
-स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥ ३५ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/28_tattvavittu_mahAb.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/28_tattvavittu_mahAb.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.29" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/29_prakRterguNasammU.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.29 …{Loading}…</h2></summary>
 
-श्रेयान् स्वधर्मो विगुणः परधर्मात् स्वनुष्टितात् इत्यत्र स्वनुष्ठितात् परधर्मात् शान्त्यादिब्राह्मणधर्मात् विगुणः किञ्चिदङ्गविकलः स्वधर्मः युद्धादि- क्षत्रियधर्मः । एवमन्यत्रापि योज्यम् ।
-</details>
-</details>
+प्रकृतेर् गुण-सम्मूढाः  
+सज्जन्ते गुण-कर्मसु।  
+तान् **अकृत्स्न-विदो** मन्दान्  
+**कृत्स्न-विन् न विचालयेत्**॥3.29॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अर्जुन उवाच  
-अथ केन प्रयुक्तो ऽयं पापं चरति पूरुषः ।  
-अनिच्छन्नपि वार्ष्णेय बलाद् इव नियोजितः ॥ ३६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/29_prakRterguNasammU/)
 
-अर्जुन उवाच  
-अथ केन प्रयुक्तोऽयं पापं चरति पूरुषः ।  
-अनिच्छन्नपि वार्ष्णेय बलादिव नियोजितः ॥ ३६ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/29_prakRterguNasammU.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.30" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/30_mayi_sarvANi.md">
 
-श्री-भगवान् उवाच  
-काम एष क्रोध एष रजो-गुण-समुद्भवः ।  
-महाशनो महापाप्मा विद्ध्येनम् इह वैरिणम् ॥ ३७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.30 …{Loading}…</h2></summary>
+
+**मयि** सर्वाणि **कर्माणि**  
+**संन्यस्य** +अध्यात्म-चेतसा।  
+निराशीर् निर्ममो भूत्वा  
+**युध्यस्व** विगत-ज्वरः॥3.30॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/30_mayi_sarvANi/)
 
-श्रीभगवानुवाच  
-काम एष क्रोध एष रजोगुणसमुद्भवः ।  
-महाशनो महापाप्मा विद्ध्येनमिह वैरिणम् ॥ ३७ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/30_mayi_sarvANi.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.31" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/31_ye_me.md">
 
-श्रीभगवान्  
-काम एष क्रोध एष रजोगुणसमुद्भवः ।  
-महाशनो महापाप्मा विद्ध्येनमिह वैरिणम्॥३७॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.31 …{Loading}…</h2></summary>
 
-अर्जुनः  
-भवत्येष कथं कृष्ण कथं चैव विवर्धते ।  
-कामक्रोधमयो घोरः स्तम्भहर्षसमुद्भवः ।  
-किमात्मकः किमाचारः तन्ममाचक्ष्व पृच्छतः ॥३९॥
+**ये मे मतम्** इदं नित्यम्  
+**अनुतिष्ठन्ति** मानवाः।  
+श्रद्धावन्तो ऽनसूयन्तो  
+**मुच्यन्ते** तेऽपि **कर्मभिः**॥3.31॥
+
 </details>
 
-<details><summary>माध्वम्</summary>
+</div>
 
-<details><summary>लक्षालङ्कारः</summary>
+<details><summary>सर्वाष् टीकाः</summary>
 
-महाशनो महापाप्मा इत्यत्र अतिशयेन पुण्यश्रेणीमश्नातीति महा- शनः ।
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/31_ye_me/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/31_ye_me.md"></div>
 </details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.32" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/32_ye_tvetadabhyasUy.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.32 …{Loading}…</h2></summary>
+
+**ये** त्व् एतद् अभ्यसूयन्तो  
+**नानुतिष्ठन्ति** मे मतम्।  
+सर्व-ज्ञान-विमूढांस् तान्  
+**विद्धि नष्टान्** अचेतसः॥3.32॥
+
 </details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/32_ye_tvetadabhyasUy/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/32_ye_tvetadabhyasUy.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.33" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/33_sadRsha~n_cheShTa.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.33 …{Loading}…</h2></summary>
+
+**सदृशं चेष्टते** स्वस्याः  
+**प्रकृतेर्** ज्ञानवानपि।  
+प्रकृतिं यान्ति भूतानि,  
+निग्रहः किं करिष्यति॥3.33॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/33_sadRsha~n_cheShTa/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/33_sadRsha~n_cheShTa.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/33_sadRsha~n_cheShTa.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.34" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/34_indriyasyendriyas.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.34 …{Loading}…</h2></summary>
+
+इन्द्रियस्येन्द्रियस्यार्थे  
+**राग-द्वेषौ व्यवस्थितौ**।  
+**तयोर् न वशम् आगच्छेत्** -  
+तौ ह्य् अस्य +++(श्रेयोमार्गे)+++ परिपन्थिनौ॥3.34॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/34_indriyasyendriyas/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/34_indriyasyendriyas.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/34_indriyasyendriyas.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.35" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/35_shreyAnsvadharmo_.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.35 …{Loading}…</h2></summary>
+
+**श्रेयान् स्वधर्मो** विगुणः  
+**परधर्मात्** स्व्-अनुष्ठितात्।  
+स्वधर्मे निधनं श्रेयः  
+पर-धर्मो भयावहः॥3.35॥+++(5)+++
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/35_shreyAnsvadharmo_/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/35_shreyAnsvadharmo_.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/35_shreyAnsvadharmo_.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.36" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/36_atha_kena.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.36 …{Loading}…</h2></summary>
+
++++(अर्जुन उवाच)+++
+
+अथ **केन** प्रयुक्तो ऽयं  
+**पापं चरति** पूरुषः।  
+अनिच्छन्न् अपि वार्ष्णेय  
+बलाद् इव नियोजितः॥3.36॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/36_atha_kena/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/36_atha_kena.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.37" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/37_shrI_bhagavAnuvAc.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.37 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+**काम** एष **क्रोध** एष  
+रजो-गुण-समुद्भवः।  
+महाशनो **महापाप्मा**  
+विद्ध्य् एनम् इह वैरिणम्॥3.37॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/37_shrI_bhagavAnuvAc/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/37_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/37_shrI_bhagavAnuvAc.md"></div>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
@@ -876,46 +855,49 @@ unicode_script = "devanagari"
 </details>
 </details>
 
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.38" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/38_dhUmenAvriyate.md">
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.38 …{Loading}…</h2></summary>
 
-धूमेनाव्रियते वह्निर् यथाऽऽदर्शो मलेन च ।  
-यथोल्बेनावृतो गर्भस् तथा तेनेदम् आवृतम् ॥ ३८ ॥
+धूमेनाव्रियते वह्निर्  
+यथा ऽऽदर्शो मलेन च।  
+यथोल्बेनावृतो गर्भस्  
+तथा **तेनेदम् आवृतम्**॥3.38॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/38_dhUmenAvriyate/)
 
-धूमेनाव्रियते वह्निर्यथाऽऽदर्शो मलेन च ।  
-यथोल्बेनावृतो गर्भस्तथा तेनेदमावृतम् ॥ ३८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/38_dhUmenAvriyate.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/38_dhUmenAvriyate.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.39" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/39_AvRta~n_jnAnamete.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.39 …{Loading}…</h2></summary>
 
-यथोल्बेनावृतो गर्भस्तथा तेनेदमावृतम् इत्यत्र उल्बेन जरायुणा । तेन कामेन । इदं जगत् ।
-</details>
-</details>
+**आवृतं ज्ञानम्** एतेन  
+ज्ञानिनो नित्य-वैरिणा।  
+काम-रूपेण कौन्तेय  
+दुष्पूरेणानलेन च॥3.39॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आवृतं ज्ञानम् एतेन ज्ञानिनो नित्य-वैरिणा ।  
-काम-रूपेण कौन्तेय दुष्पूरेणानलेन च ॥ ३९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/39_AvRta~n_jnAnamete/)
 
-आवृतं ज्ञानमेतेन ज्ञानिनो नित्यवैरिणा ।  
-कामरूपेण कौन्तेय दुष्पूरेणानलेन च ॥ ३९ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/39_AvRta~n_jnAnamete.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 3.40</summary>
 
 इन्द्रियाणि मनो बुद्धिर् अस्याधिष्ठानम् उच्यते ।  
 एतैर् विमोहयत्य् एष ज्ञानमावृत्त्य देहिनम् ॥ ४० ॥
@@ -923,35 +905,32 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/40_indriyANi_mano/)
 
-इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते ।  
-एतैर्विमोहयत्येष ज्ञानमावृत्त्य देहिनम् ॥ ४० ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/40_indriyANi_mano.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.41" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/41_tasmAttvamindriyA.md">
 
-इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते ।  
-एतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम्॥४४॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.41 …{Loading}…</h2></summary>
+
+तस्मात् त्वम् **इन्द्रियाण्य्** आदौ  
+**नियम्य** भरतर्षभ।  
+पाप्मानं **प्रजहि** ह्य् **एनं**  
+ज्ञान-विज्ञान-नाशनम्॥3.41॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तस्मात्त्वम् इन्द्रियाण्यादौ नियम्य भरतर्षभ ।  
-पाप्मानं प्रजहि ह्येनं ज्ञान-विज्ञान-नाशनम् ॥ ४१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/41_tasmAttvamindriyA/)
 
-तस्मात्त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ ।  
-पाप्मानं प्रजहि ह्येनं ज्ञानविज्ञाननाशनम् ॥ ४१ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/41_tasmAttvamindriyA.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 3.42</summary>
 
 इन्द्रियामि पराण्य् आहुरिन्द्रियेभ्यः परं मनः ।  
 मनसस् तु परा बुद्धिर्यो बुद्धेः परतस् तु सः ॥ ४२ ॥
@@ -959,49 +938,32 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/42_indriyANi/)
 
-इन्द्रियामि पराण्याहुरिन्द्रियेभ्यः परं मनः ।  
-मनसस्तु परा बुद्धिर्यो बुद्धेः परतस्तु सः ॥ ४२ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/42_indriyANi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/42_indriyANi.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.43" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/43_evam_buddheH.md">
 
-इन्द्रियाणि पराण्याहुरिन्द्रियेभ्यः परं मनः ।  
-मनसस्तु परा बुद्धिर्यो बुद्धेः परतस्तु सः ॥४६॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.43 …{Loading}…</h2></summary>
 
-इन्द्रियाणि इन्द्रियाभिमानिबृहस्पतिसूर्यादिदैवतानि पराणि इतरदेवेभ्यः उत्तमानि । मनः चित्ताहङ्करादिरूपमनोऽभिमानिनो ब्रह्माद्याः । बुद्धिः विद्या- स्फूर्तिसंविद्रूपबुद्ध्यभिमानिनी लक्ष्मीः । बुद्धेः परतः यो वर्तते स परमात्मा । बुद्धेः परतः परस्य बुद्धिपरत्वं सुतरामस्तीति वा तदुक्तिः(?) ।  
-एवं बुद्धेः परं बुद्ध्वा संस्तभ्यात्मानमात्मना ।  
-जहि शत्रुं महाबाहो कामरूपं दुरासदम्॥४७॥
+एवं बुद्धेः परं बुद्ध्वा  
+**संस्तभ्यात्मानम् आत्मना**।  
+**जहि** शत्रुं महाबाहो  
+**काम-रूपं** दुरासदम्॥3.43॥
+
 </details>
 
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-इन्द्रियाभिमानिदेवानां यथयोग्यमुत्तमज्ञाने, सर्वनियामकतया सर्वोत्तम- हरिज्ञाने च सन्तुष्टास्ते ज्ञाता देवाः पुनरिन्द्रियाणि इतस्ततो न प्रचारयन्तीति भावेन देवतातारतम्यमाह – इन्द्रियाणि पराण्याहुरित्यादिना ।
-
-संस्तभ्यात्मानमात्मना इत्यत्र आत्मना निरवधिकसर्वोत्तमेन परमात्मना । आत्मानम् अन्तःकरणम् ।
-</details>
-</details>
-</details>
-
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-एवं बुद्धेः परं बुद्ध्वा संस्तभ्यात्मानम् आत्मना ।  
-जहि शत्रुं महा-बाहो काम-रूपं दुरासदम् ॥ ४३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/43_evam_buddheH/)
 
-एवं बुद्धेः परं बुद्ध्वा संस्तभ्यात्मानमात्मना ।  
-जहि शत्रुं महाबाहो कामरूपं दुरासदम् ॥ ४३ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/43_evam_buddheH.md"></div>
 </details>
-</details>
-
 
 <details><summary>सर्वाष् टीकाः</summary>
 

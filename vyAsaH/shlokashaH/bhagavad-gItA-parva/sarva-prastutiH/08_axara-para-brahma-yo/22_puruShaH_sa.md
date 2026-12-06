@@ -16,7 +16,7 @@ title = "22 पुरुषः स"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/22_puruShaH_sa.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया।  
 यस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम्॥8.22॥
@@ -28,6 +28,12 @@ title = "22 पुरुषः स"
 यस्यान्तःस्थानि भूतानि यत्र सर्वं प्रतिष्ठितम्॥8.22॥
 
 यं प्राप्य न पुनर्जन्म लभन्ते योगिनोऽर्जुन।  
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया ।  
+यस्यान्तस्थानि भूतानि येन सर्वमिदं ततम् ॥ २२ ॥
 </details>
 </details>
 
@@ -41,6 +47,7 @@ title = "22 पुरुषः स"
 ॥8.22॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥8.22॥ **पुरुषः स** इति श्लोके तु-शब्देनार्थान्तर-द्योतनात्, "**अनन्यया भक्त्या**" इत्य् अस्य सामर्थ्यात्, पुरुष-शब्दस्य परमात्मनि पुरि-शयत्व-पूर्णत्व-पूर्व-सद्भाव-पुरु-दानादिभिर् निमित्तैः --
@@ -64,6 +71,7 @@ title = "22 पुरुषः स"
 इत्य् **अनन्यया भक्त्या लभ्यः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 8.22 That Supreme Person has been declared in such texts as 'There is nothing higher than Myself, O Arjuna. All this is strung on Me, as rows of gems are on a thread' (7.7), and 'Who am beyond them and immutable' (7.13) - He is the Supreme Person in whom all beings abide and by whom all this is pervaded. He is to be attained by undivided devotion as described in 'Whose mind is not in anything else' (8.14).
@@ -90,6 +98,7 @@ title = "22 पुरुषः स"
 सा चापुनर्-आवृत्ति-लक्षणा।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, Sri Krsna teaches the 'path of light,' described in the Srutis which is common to the knowers of the true nature of the self and to the persons who are devoted to the Supreme Person. The nature of this path is alified as one of 'non-return to Samsara.'
@@ -107,9 +116,10 @@ Now, Sri Krsna teaches the 'path of light,' described in the Srutis which is com
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-In the case of a person journeying through the 'path of light,' as described in the text of the worship of Five Fires is as follows: 'So those who know It (i.e., the eternal nature of the individual self) thus, as taught in the Vidya of the Five Fires, and those too who worhip in the forest with faith and Tapas go to the deity ruling over the rays of light, and from there to the deity of the day' (Cha. U., 5.10.1). The attainment of the Supreme Brahman and the non-return to birth are declared with reference to those who go by the path of light, etc., by the teaching that 'He the Supreme Being leads them to Brahman ৷৷. Those who reach by this path do not return to the (wordly) life of man' (Cha. U., 4.15.5).
+In the case of a person journeying through the 'path of light,' as described in the text of the worship of Five Fires is as follows: 'So those who know It (i.e., the eternal nature of the individual self) thus, as taught in the Vidya of the Five Fires, and those too who worhip in the forest with faith and Tapas go to the deity ruling over the rays of light, and from there to the deity of the day' (Cha. U., 5.10.1). The attainment of the Supreme Brahman and the non-return to birth are declared with reference to those who go by the path of light, etc., by the teaching that 'He the Supreme Being leads them to Brahman … Those who reach by this path do not return to the (wordly) life of man' (Cha. U., 4.15.5).
 </details>
 </details>
 
@@ -117,6 +127,7 @@ In the case of a person journeying through the 'path of light,' as described in 
 "**ये चेमे ऽरण्ये श्रद्धां तप इत्य् उपासते**" (छा॰ उ॰ 5।10।1) इति पर-विद्यायाः पृथक्-श्रुति-वैयर्थ्यात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This declaration of the goal in the text, 'Those who know it thus etc.,' is not with reference to the attainment of the Atman which constitutes ony the limb of the science of Brahman as taught in the beginning of Prajapati's teaching. For there will then arise purposelessness for the separate teaching of the same in regard to the principal science of the Supreme in the text. 'Those who are in the forest worship by means of faith and austerity etc.,' (Cha. U., 5.10.1).
@@ -130,9 +141,10 @@ This declaration of the goal in the text, 'Those who know it thus etc.,' is not 
 "**तद् य इत्थं विदुस् ते ऽर्चिर्-आदिना गच्छन्ति न च पुनर् आवर्तन्ते**" इत्य् उक्तम् इति गम्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-It is taught in the Vidya (meditation) of Five Fires: 'Thus, indeed, in the fifth oblation the waters become Purusa' (Cha. U., 5.9.1) and 'Those with a balance of good Karmas ৷৷. and those with a balance of bad Karmas' (Ibid., 5.10.7). What is to be understood here is that the state of existence as men and other beings, which has its origin in good and evil Karmas, refer to the 'waters' which alone are mixed with other elements (i.e., to the body-mind); as for the self, there is only contact with them and not identification. Thus, is declared the difference between intelligent self and inanimate matter. Then, by the texts, 'Those who know this' (Ibid., 5.10.1), 'Those who go to the rays of light' (Ibid.), and 'They who proceed by it return not to the human condition here,' it is instructed that those who know this concerning the sentient and inanimate entities - the one to be attained and the other to be rejected , they jourey along the path described by the terms 'beginning with light and do not return to Samsara'.
+It is taught in the Vidya (meditation) of Five Fires: 'Thus, indeed, in the fifth oblation the waters become Purusa' (Cha. U., 5.9.1) and 'Those with a balance of good Karmas … and those with a balance of bad Karmas' (Ibid., 5.10.7). What is to be understood here is that the state of existence as men and other beings, which has its origin in good and evil Karmas, refer to the 'waters' which alone are mixed with other elements (i.e., to the body-mind); as for the self, there is only contact with them and not identification. Thus, is declared the difference between intelligent self and inanimate matter. Then, by the texts, 'Those who know this' (Ibid., 5.10.1), 'Those who go to the rays of light' (Ibid.), and 'They who proceed by it return not to the human condition here,' it is instructed that those who know this concerning the sentient and inanimate entities - the one to be attained and the other to be rejected , they jourey along the path described by the terms 'beginning with light and do not return to Samsara'.
 </details>
 </details>
 
@@ -144,16 +156,89 @@ It is taught in the Vidya (meditation) of Five Fires: 'Thus, indeed, in the fift
 इत्यादि-श्रुति-सिद्धम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-On account of the passage, 'He leads them to the Brahman' (Ibid., 4.15.5), which holds that the Brahman is attained by both the knower of real nature of the self and the devotees of the Supreme Person and also because of the axiom of 'results according to efforts' (Tat-kratu-nyaya), the entity self, separated from the inanimate matter, should be constantly meditated upon as having its sole joy in absolute subservience to the Supreme Brahman who is Its self. The self's nature of finding only joy consists in absolute subservience to the Surpeme Person. This is proved from the Srutis like 'He who dwells within the self ৷৷. whose body is the self' (Sa. Bra., 14.6.5.5.30).
+On account of the passage, 'He leads them to the Brahman' (Ibid., 4.15.5), which holds that the Brahman is attained by both the knower of real nature of the self and the devotees of the Supreme Person and also because of the axiom of 'results according to efforts' (Tat-kratu-nyaya), the entity self, separated from the inanimate matter, should be constantly meditated upon as having its sole joy in absolute subservience to the Supreme Brahman who is Its self. The self's nature of finding only joy consists in absolute subservience to the Surpeme Person. This is proved from the Srutis like 'He who dwells within the self … whose body is the self' (Sa. Bra., 14.6.5.5.30).
 </details>
 </details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
-'Supreme is that Spirit (purusha), Pārtha! Who is attainable but by unswerving love; in Whom are all beings, by Whom is all this pervaded.'footnote{This is Īṣvara or the Third Postulate, vide Bh: Gī: VII-6.}
+'Supreme is that Spirit (purusha), Pārtha! Who is attainable but by unswerving love; in Whom are all beings, by Whom is all this pervaded.'[^gov_v_8_22_1]
+
+[^gov_v_8_22_1]: This is Īṣvara or the Third Postulate, vide Bh: Gī: VII-6.
+
+The Purusha, Supreme, is He in Whom all things reside, Who enters into all things; He who was declared in:—
+
+'Naught whatsoever, higher than I, Dhanañjaya! exists. Like unto a row of gems strung on a string, all this is threaded by Me.' (VII-7).
+
+'I am the Exhaustless, Superior to these' (VII-13).
+
+This is the Supreme Purusha, Who is accessible to unswerving love (bhakti) as declared already in:—
+
+'Whoso, with undivided mind, ever etc' (VIII-14).
+
+Next, the journey that is called Archir-ādi (or the spiritual road (beginning with light) which is common to both the knower of the true ātma (or soul-lover) and him who is devoted to Parama-Purusha (God-lover), is discoursed on :—
+
+That archir-ādi is the road by which both these kinds of devotees travel is declared in the Śruti. It is the road, travelled by which, there is no returning (or retracing). Says the Śruti, when treating on the Science of the Five Fires (Pañch-āgni-vidyā) thus :
+
+‘Those who know (ātma) to be thus ; and those again who meditate on Tapas[^gov_8_22_1] (Brahm = God) with Śraddhā[^gov_8_22_2] (Lakshmī = Mediatrix, in Me), in a retired place, reach (the deity of) Archiḥ = light ; from (the deity of) light, to (the deity of) day, etc.’[^gov_8_22_3]
+
+[^gov_8_22_1]: Tapas = Fatherhood of God.
+
+[^gov_8_22_2]: Śraddhā = Motherhood of God. Śraddhā-Tapas means the approaching of the Father through the Mother. Father is symbolical of Wisdom, Mother of Love. Vide note, 1, p: 6, and Lakshmī-Tantra for other esoteric interpretations.
+
+[^gov_8_22_3]: Chh: Up°: V-2-15.) (Tad ya itthm vidur, ye ch-eme2 raṇye Śraddhā Tapa-ity-upāsate ff.).
+
+That he who travels by the archir-ādi road, reaches Para-brahma, and that he returns not, is thus announced in the Śruti :
+
+‘He (the spirit or angel or cherub, named Amānava) conducts them (the redeemed souls) to Brahm………… Travelled by this road, they return not to this mortal round of existence.’[^gov_8_22_4]
+
+[^gov_8_22_4]: Chh: Up°: IV-15-6 (Sa enān Brahma gamayati………etena pratīpadyamānā imam mānavam āvartam n-āvartante).
+
+The Śruti : referring to :—
+
+‘Those who know it (ātma) to be thus,’[^gov_8_22_5] is not to be understood as having reference to those aspirants who follow the Prajāpati-declared Para-vidyā (or God-science or Wisdom), auxiliary to which they have to know ātma (or their own soul, first); for if it did refer to the God-seekers, then the mention of God-seekers or God-wisdom (Para-vidyā) again (immediately after the above-cited passage, viz:—
+
+[^gov_8_22_5]: Chh: Up°: V-10-1. (Tad ya ittham viduḥ).
+
+‘And those who meditate on Śraddhā-united Tapas or Mother-Father God)’[^gov_8_22_6] would be superfluous and meaningless.
+
+[^gov_8_22_6]: Chh: Up°: V-10-1 (ye ch-emez raṇye Śraddhā-Tapa ity upāsate).
+
+In the texts of Pañch-āgni-vidyā, viz:—
+
+‘Thus do the waters come to be designated as the Purusha, in the fifth oblation’ etc.,[^gov_8_22_7] and,
+
+[^gov_8_22_7]: Chh: Up°: V-9-1 (Iti tu pañchamyām āhutāv āpaḥ purusha-vachaso bhavanti).
+
+‘Those of righteous deeds, those of iniquitous deeds’ etc.,[^gov_8_22_8] have reference to the (physical) forms alone like man etc., fashioned according to virtuous or wicked deeds, out of waters in conjunction with other elements, and that ātma is but in association with those forms. After thus declaring the distinction between Intelligent and Non-intelligent Principles, then next, the Śruti:—
+
+[^gov_8_22_8]: Chh: Up°: V-10-7 (Ramaṇīya-charaṇāḥ kapūya-charaṇāḥ).
+
+‘Those who know it (ātma) thus......join (the road of) Archiḥ; and return not to this whirl of mortal existence etc’,[^gov_8_22_9]
+
+[^gov_8_22_9]: ‘Ye ittham viduḥ,’ Chh: Up°: V-2-15.
+
+Teaches that the non-intelligent nature (matter) is a thing fit to be discarded, and the intelligent nature (ātma) is the thing fit to be espoused; so that it is learnt that,
+
+‘Those who understand it (ātma) thus’[^gov_8_22_10] are those (the soul-seekers) who go by the road of Archiḥ, and return not.
+
+[^gov_8_22_10]: ‘Ye ittham viduḥ,’ Chh: Up°: V-2-15.
+
+The passage,—‘He conducts these to Brahm,’[^gov_8_22_11] as meaning ‘Brahm is attained,’ is applicable to both the aspirant for the realization of pure ātma-essence (or soul-seeker), and the aspirant devoted to Parama-purusha (or God-seeker), in the light that the mode of meditation for the former also consists in the contemplating of matter-exempt ātma-principle, as Brahm-ensouled, and in the relation that ātma is essentially leige to Brahm.[^gov_8_22_12] This holds conformably to the Vedānta-axiom called the tat-kratu-nyāya [or the truth 'that the like effort begets like result; and therefore when Brahm is to be the fruit of a devotee, he should have devoted himself to contemplation of Brahm. In the present case, when the fruit Brahm,—as declared in; 'He conducts those to Brahm,'—is mentioned, it is inferred that the soul-seeker's contemplative mode involves contemplation of Brahm. How he contemplates on Brahm was mentioned, viz., he contemplates on Brahm as ancillary to ātma,—ātma (Soul) being his chief aim,—whereas the God-seeker's contemplation is Brahm Itself, with his soul as ancillary to Brahm,—Brahm (God) being his sole Aim, not ātma (soul)].
+
+[^gov_8_22_11]: Chh: Up°: V-10-7 (Ramaṇīya-charaṇāḥ kapūya-charaṇāḥ).
+
+[^gov_8_22_12]: This is a very difficult passage to understand. It is enough here to state that the soul-seeker contemplates on soul in its relation to God; whereas the God-seeker contemplates on God in His relation to soul.
+
+As regards meditation being of the nature that ātma shall therein be regarded as by essence standing in the relation of fealty to the Sovereign God, authority is found in the Śruti:
+
+‘Who (Brahm) abides in ātma (as Soul……), of Whom ātma is body etc.’[^gov_8_22_13]
+
+[^gov_8_22_13]: Bṛi: Up°: V-7-22, Kāṇva-pāṭha (Ya ātmani tishṭhan……yasy-ātma śarīram &c.)
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -298,6 +383,13 @@ slokas is the bhava.
 येन च परेण पुरुषेण सर्वमिदं ततम् – This is as per Shruti pramanas – यस्मात् परं नापरमस्ति किञ्चित् (श्वे. 3-9,  
 महा) and तेनेदं पूर्णं पुरुषेण सर्वम् (श्वे. 3-9).
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The goal is to attain that Supreme Person (Purusha, Bhagavaan, the Supreme Lord Sri-Krishna, exactly the same as Lord Sriman-Narayana) through unalloyed devotion (single-minded Bhakthi-Yoga– pure loving devotion, with no expectations of any kind). That Supreme Person, Bhagavaan Sri-Krishna, pervades this whole universe, in whom all beings (animate and inanimate), abide.
+
+(Chandhogya Upanishat 5-9-1 says that - in the fifth oblation, the waters will become Purusha - “इति तु पञ्चम्याम् आहुताव् आपः पुरुष-वचसो भवन्तीति…“ ॥)
+</details>
 </details>
 
 </div>
@@ -308,147 +400,133 @@ slokas is the bhava.
 <details><summary>शङ्करः</summary>
 
 ॥8.22॥ --,**पुरुषः** पुरि शयनात् पूर्णत्वाद् वा **स परः पार्थ** परः निरतिशयः  
-यस्मात् पुरुषात् न परं किञ्चित्।  
-सः **भक्त्या लभ्यस्तु** ज्ञान-लक्षणया **अनन्यया** आत्म-विषयया।  
-**यस्य** पुरुषस्य **अन्तः-स्थानि** मध्यस्थानि **भूतानि** कार्य-भूतानि कार्यं हि कारणस्य अन्तर्-वर्ति भवति।  
-**येन** पुरुषेण **सर्वं इदं** जगत् **ततं** व्याप्तम् आकाशेनेव घटादि॥  
-प्रकृतानां योगिनां प्रणवावेशित-ब्रह्म-बुद्धीनां कालान्तरम् उक्ति-भाजां ब्रह्म-प्रतिपत्तये उत्तरो मार्गो वक्तव्य इति यत्र काले इत्यादि विवक्षितार्थ-समर्पणार्थम् उच्यते आवृत्तिमार्गोपन्यासः इतरमार्ग-स्तुत्य्-अर्थः
---,
-</details>
+यस्मात् पुरुषात् न परं किञ्चित्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.22॥ --,**पुरुषः** पुरि शयनात् पूर्णत्वाद्वा **स परः पार्थ** परः निरतिशयः यस्मात् पुरुषात् न परं किञ्चित्। सः **भक्त्या लभ्यस्तु** ज्ञानलक्षणया **अनन्यया** आत्मविषयया। **यस्य** पुरुषस्य **अन्तःस्थानि** मध्यस्थानि **भूतानि** कार्यभूतानि कार्यं हि कारणस्य अन्तर्वर्ति भवति। **येन** पुरुषेण **सर्वं इदं** जगत् **ततं** व्याप्तम् आकाशेनेव घटादि॥ प्रकृतानां योगिनां प्रणवावेशितब्रह्मबुद्धीनां कालान्तरमुक्तिभाजां ब्रह्मप्रतिपत्तये उत्तरो मार्गो वक्तव्य इति यत्र काले इत्यादि विवक्षितार्थसमर्पणार्थम् उच्यते आवृत्तिमार्गोपन्यासः इतरमार्गस्तुत्यर्थः
---,
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-8.22 O son of Prtha, sah, that; parah purusah, supreme, unsurpassable
-Person-(the word purusa) derived in the sense of 'residing in the heart'
-or 'all-pervasiveness'; that Person, compared to whom there is nothing
-superior-; yasya, in whom, in which Person; antahsthani, are included;
-bhutani, (all) the beings which are Its products-for a product remains
-inherent in its cause; and yena, by whom, by which Person; tatam, is
-pervaded; sarvam, all; idam, this, the Universe, as pot etc. are by
-space; is tu, indeed; labhyah, reached; through ananyaya, one-pointed;
-bhaktya, through devotion, characterized as Knowledge; ananyaya, which
-is one pointed, which relates to the Self. The Northern Path meant for
-the attainment of Braman by the yogis under discussion, who have
-superimposed the idea of Brahman on the syllable Om and who are destined
-to get Liberation in due course, has to be stated. Hence, in order to
-present the intended idea the verse, '(O best of the Bharata dynasty) of
-that time৷৷.at which,' etc. is being recited. The description of the
-Path of Return (in verse 25) is by way of praising the other Path (of
-Departure, in verse 24):
-</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.22॥ उस परमधामकी प्राप्तिका उपाय बतलाया जाता है --, शरीररूप पुरमें
-शयन करनेसे या सर्वत्र परिपूर्ण होनेसे परमात्माका नाम पुरुष है। हे पार्थ
-वह निरतिशय परमपुरुष जिससे पर ( सूक्ष्मश्रेष्ठ ) अन्य कुछ भी नहीं है जिस
-पुरुषके अन्तर्गत समस्त कार्यरूप भूत स्थित हैं -- क्योंकि कार्य कारणके
-अन्तर्वर्ती हुआ करता है -- और जिस पुरुषसे यह सारा संसार आकाशसे घट आदिकी
-भाँति व्याप्त है। ऐसा परमात्मा अनन्य भक्तिसे अर्थात् आत्मविषयक ज्ञानरूप
-भक्तिसे प्राप्त होने योग्य है। ,
+॥8.22॥ उस परमधामकी प्राप्तिका उपाय बतलाया जाता है --, शरीररूप पुरमें शयन करनेसे या सर्वत्र परिपूर्ण होनेसे परमात्माका नाम पुरुष है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.22॥ नन्वव्यक्तादतिरिक्तस्य तद्विलक्षणस्य परमपुरुषस्य प्राप्तौ
-कश्चिदसाधारणो हेतुरेषितव्यो यस्मिन्प्रेक्षापूर्वकारी तत्प्रेक्षया
-प्रवृत्तो निर्वृणोति तत्राह -- **तल्लब्धेरिति।** परस्य पुरुषस्य
-सर्वकारणत्वं सर्वव्यापकत्वं च विशेषणद्वयमुदाहरति -- **यस्येति।**
-निरतिशयत्वं विशदयति -- **यस्मादिति।** तुशब्दोऽवधारणार्थः। भक्तिर्भजनम्
-सेवा प्रदक्षिणप्रणामादिलक्षणा तां व्यावर्तयति -- **ज्ञानेति।** उक्ताया
-भक्तेर्विषयतो वैशिष्ट्यमाह -- **अनन्ययेति।** कोऽसौ पुरुषो यद्विषया
-भक्तिस्तत्प्राप्तौ पर्याप्तेत्याशङ्क्योत्तरार्धं व्याचष्टे --
-**यस्येति।** कथंभूतानां तदन्तःस्थत्वं तत्राह -- **कार्यं हीति।**स
-पर्यगात् इति श्रुतिमाश्रित्याह -- **येनेति।**
+॥8.22॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पार्त्ता! सरीर रूबमाय् उळ्ळ पुरत्तिल् तङ्गि इरुप्पदाल् अल्लदु ऎङ्गुम् परिबूरणमाय् इरुप्पदालुम् परमात्मा पुरुषऩ् ऎऩप्पडुगिऱार्। ऎदऩाल् अन्द पुरुषऩैक् काट्टिलुम् मेलाऩदु सिऱिदुम् इल्लैयो अन्द पुरुषऩ् ञाऩलक्षणत्तुडऩ् कूडिय आत्म विषयमाऩ अनऩ्ऩिय पक्तियाल् अडैयक्कूडियवर्। अन्द पुरुषऩिडत्तिल् उळ्ळे ऎल्लाक् कारियबूदङ्गळुम् इरुक्किऩ्ऱऩ। एऩॆऩिल् कारियमाऩदु कारणत्तुळ् इरुक्किऱदु। कडम् मुदलियवैगळुळ् आगासम् वियाबित्तु इरुप्पदुबोल् इन्द पुरुषऩाल् जगत् मुऴुवदुम् व्याबिक्कप्पट्टु इरुक्किऱदु।
+
+</details>
+
+</details>
+
+  
+सः **भक्त्या लभ्यस्तु** ज्ञान-लक्षणया **अनन्यया** आत्म-विषयया।   
+**यस्य** पुरुषस्य **अन्तः-स्थानि** मध्यस्थानि **भूतानि** कार्य-भूतानि कार्यं हि कारणस्य अन्तर्-वर्ति भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+8.22 O son of Prtha, sah, that; parah purusah, supreme, unsurpassable Person-(the word purusa) derived in the sense of 'residing in the heart' or 'all-pervasiveness'; that Person, compared to whom there is nothing superior-; yasya, in whom, in which Person; antahsthani, are included; bhutani, (all) the beings which are Its products-for a product remains inherent in its cause; and yena, by whom, by which Person; tatam, is pervaded; sarvam, all; idam, this, the Universe, as pot etc. are by space; is tu, indeed; labhyah, reached; through ananyaya, one-pointed; bhaktya, through devotion, characterized as Knowledge; ananyaya, which is one pointed, which relates to the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे पार्थ वह निरतिशय परमपुरुष जिससे पर ( सूक्ष्मश्रेष्ठ ) अन्य कुछ भी नहीं है जिस पुरुषके अन्तर्गत समस्त कार्यरूप भूत स्थित हैं -- क्योंकि कार्य कारणके अन्तर्वर्ती हुआ करता है -- और जिस पुरुषसे यह सारा संसार आकाशसे घट आदिकी भाँति व्याप्त है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नन्वव्यक्तादतिरिक्तस्य तद्विलक्षणस्य परमपुरुषस्य प्राप्तौ कश्चिदसाधारणो हेतुरेषितव्यो यस्मिन्प्रेक्षापूर्वकारी तत्प्रेक्षया प्रवृत्तो निर्वृणोति तत्राह -- **तल्लब्धेरिति।** परस्य पुरुषस्य सर्वकारणत्वं सर्वव्यापकत्वं च विशेषणद्वयमुदाहरति -- **यस्येति।** निरतिशयत्वं विशदयति -- **यस्मादिति।** तुशब्दोऽवधारणार्थः। भक्तिर्भजनम् सेवा प्रदक्षिणप्रणामादिलक्षणा तां व्यावर्तयति -- **ज्ञानेति।** उक्ताया भक्तेर्विषयतो वैशिष्ट्यमाह -- **अनन्ययेति।**
+
+</details>
+
+</details>
+
+  
+**येन** पुरुषेण **सर्वं इदं** जगत् **ततं** व्याप्तम् आकाशेनेव घटादि॥   
+प्रकृतानां योगिनां प्रणवावेशित-ब्रह्म-बुद्धीनां कालान्तरम् उक्ति-भाजां ब्रह्म-प्रतिपत्तये उत्तरो मार्गो वक्तव्य इति यत्र काले इत्यादि विवक्षितार्थ-समर्पणार्थम् उच्यते आवृत्तिमार्गोपन्यासः इतरमार्ग-स्तुत्य्-अर्थः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The Northern Path meant for the attainment of Braman by the yogis under discussion, who have superimposed the idea of Brahman on the syllable Om and who are destined to get Liberation in due course, has to be stated. Hence, in order to present the intended idea the verse, '(O best of the Bharata dynasty) of that time…at which,' etc. is being recited. The description of the Path of Return (in verse 25) is by way of praising the other Path (of Departure, in verse 24):
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा परमात्मा अनन्य भक्तिसे अर्थात् आत्मविषयक ज्ञानरूप भक्तिसे प्राप्त होने योग्य है।   ,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कोऽसौ पुरुषो यद्विषया भक्तिस्तत्प्राप्तौ पर्याप्तेत्याशङ्क्योत्तरार्धं व्याचष्टे -- **यस्येति।** कथंभूतानां तदन्तःस्थत्वं तत्राह -- **कार्यं हीति।**स पर्यगात् इति श्रुतिमाश्रित्याह -- **येनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् पिरणवत्तिल् पिरह्म पुत्तियै वैत्तवर्गळो अवर्गळ् कालान्दरत्तिल् मुक्ति अडैबवर्गळ्। पिरह्मत्तै अडैवदऱ्कु उत्तरमार्क्कत्तै अवसियम् कूऱवेण्डुम् ऎऩ्बदाल् (यत्र काले) मुदलियवैगळ् सॊल्लक् करुदिय विषयत्तै तॆळिवाक्कुवदऱ् पॊरुट्टु कूऱप्पट्टदु। इङ्गु पुऩराविर्त्ति मार्क्कत्तै पऱ्ऱि वर्णिप्पदु मऱ्ऱ मार्क्कत्तै स्तुदि सॆय्वदऱ्काग-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥8.22॥ एवं ज्ञेयं प्रत्यग्-अभिन्नं ब्रह्मोक्त्वा
-जगत्-कारणम् उपासनीयमितोऽन्यदित्याह -- **पुरुष इति।** तुशब्दः
-पूर्व-वैलक्षण्य-द्योतनार्थः।  
-हे पार्थ योयं भक्त्या आराधनेन।
-उपासनेनेतियावत्।  
+॥8.22॥ एवं ज्ञेयं प्रत्यग्-अभिन्नं ब्रह्मोक्त्वा जगत्-कारणम् उपासनीयमितोऽन्यदित्याह -- **पुरुष इति।** तुशब्दः पूर्व-वैलक्षण्य-द्योतनार्थः।  
+हे पार्थ योयं भक्त्या आराधनेन। उपासनेनेतियावत्।  
 कीदृश्या।  
-अनन्यया नास्त्य्-अन्यो यस्यां सा तया
-उपास्योपासक-भेदम् अन्तरेणाहं-ग्रह-रूपयेत्यर्थः।  
-तया भक्त्या यो लभ्यः स परः
-पूर्वोक्ताद् अव्यावृत्तान् अनुगताद् अक्षराद् अन्यः कारणात्मेति यावत्।
-लभ्यत्वादेवास्यान्यत्वम् अपि।  
+अनन्यया नास्त्य्-अन्यो यस्यां सा तया उपास्योपासक-भेदम् अन्तरेणाहं-ग्रह-रूपयेत्यर्थः।  
+तया भक्त्या यो लभ्यः स परः पूर्वोक्ताद् अव्यावृत्तान् अनुगताद् अक्षराद् अन्यः कारणात्मेति यावत्। लभ्यत्वादेवास्यान्यत्वम् अपि।  
 नह्य्-आत्मा च लभ्यश् चेति युज्यते।  
-अस्य
-कारणत्वमेवाह -- **यस्येति।** यस्य पुरुषस्यान्तःस्थानि बीजे द्रुम इव
-सर्वाणि वियदादीनि स्थावर-जं-गमानि च येन च इदं सर्वं ततं
-व्याप्तम् उपादानत्वात् स भक्त्या लभ्यत इति योजना।
+अस्य कारणत्वमेवाह -- **यस्येति।** यस्य पुरुषस्यान्तःस्थानि बीजे द्रुम इव सर्वाणि वियदादीनि स्थावर-जं-गमानि च येन च इदं सर्वं ततं व्याप्तम् उपादानत्वात् स भक्त्या लभ्यत इति योजना।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥8.22॥ तत्-प्राप्ते व्याभिचारि साधनम् आह।  
-स परः पुरुषः सर्वोत्तमः
-पुरिशयनात् पूर्णत्वाद् वा पुरुषः।  
-अनन्यया न विद्यते ऽन्यो विषयो यस्यां तया।
-आत्म-विषययेति यावत्।  
+स परः पुरुषः सर्वोत्तमः पुरिशयनात् पूर्णत्वाद् वा पुरुषः।  
+अनन्यया न विद्यते ऽन्यो विषयो यस्यां तया। आत्म-विषययेति यावत्।  
 भक्त्या ज्ञान-लक्षणयोत्तम-भक्त्या।  
-तद् उक्तं सर्व-भूतेषु
-यः पश्येद् भगवद्-भावम् आत्मनः।  
+तद् उक्तं सर्व-भूतेषु यः पश्येद् भगवद्-भावम् आत्मनः।  
 भूतानि भगवत्यामन्येष भागवत्तोत्तमः॥  
-ईश्वरे
-तद् अधीनेषु बालिशेषु द्विषत्सु च।  
-प्रेम मैत्री दयोपेक्षाः यः करोति स
-मध्यमः॥  
+ईश्वरे तद् अधीनेषु बालिशेषु द्विषत्सु च।  
+प्रेम मैत्री दयोपेक्षाः यः करोति स मध्यमः॥  
 अर्चायाम् एव हरये पूजा यः श्रद्ध-येहते।  
-न तद् भक्तेषु चान्येषु स
-भक्तः प्राकृतः स्मृतः इति।  
+न तद् भक्तेषु चान्येषु स भक्तः प्राकृतः स्मृतः इति।  
 वासुदेवः सर्वम् इति स महात्मा सुदुर्लभः।  
-यो वै
-अन्यां देवताम् उपास्ते अहमन्यो ऽसावन्य इति न स वेदेति तस्मात् सः परः पुरुष
-अहम् एव न तद् अभिन्नात्मनः किंचित्पृथग् अस्ति इत्य्-अनन्यया भक्तया लभ्यः लब्धुं
-शक्यः।  
-ननु सतु सदैव प्राप्त इत्य् आशङ्क्य द्वि-विधो हि लाभो ऽलब्ध-लाभो
-लब्ध-लाभस्चेति।  
+यो वै अन्यां देवताम् उपास्ते अहमन्यो ऽसावन्य इति न स वेदेति तस्मात् सः परः पुरुष अहम् एव न तद् अभिन्नात्मनः किंचित्पृथग् अस्ति इत्य्-अनन्यया भक्तया लभ्यः लब्धुं शक्यः।  
+ननु सतु सदैव प्राप्त इत्य् आशङ्क्य द्वि-विधो हि लाभो ऽलब्ध-लाभो लब्ध-लाभस्चेति।  
 तत्रालब्धस्य ग्रामदे राज-सेवादिना लाभ आद्यः।  
-लब्धस्यैव
-ग्रैवेयकादेर् आप्त-वाक्याल्लाभो द्वितीयः।  
-तत्रान्त्यलाभो ऽत्राभिप्रेत
-इत्य् आशयेन शङ्कामङ्गीकरोति।  
-यस्य परस्य पुरुषस्यान्तर्-मध्ये स्थानि
-स्थितानि भूतानि सर्वाणि कार्य-जातानि भूतानि यस्मिन्नधिष्ठाने
-कल्पितानीत्यर्थः।  
-कल्पितं ह्यधिष्ठास्यान्तर्भवति न व्यतिरिक्तं येन
-पुरुषेणेदं सर्व जगत् ततं सत्तास्फूर्तिभ्यां व्याप्तं त्वम् अपि
-मत्-प्राप्त्य्-अव्यभिचारि-साधिनभूतां भक्तिं यत्नेन संपादय न तु पृथानतयो ऽहं मम
-तु भक्तिं विनैवेश्वर-लाभो भविष्यतीति विश्रम्भाश्रयणं कुर्व् इति ध्वनयन्
-संबोधयति -- हे पार्थेति।  
-मद्-विषयानन्या भक्तिस् तवानायास-लभ्येति सूचनार्थ
-वा संबोधनम्।
+लब्धस्यैव ग्रैवेयकादेर् आप्त-वाक्याल्लाभो द्वितीयः।  
+तत्रान्त्यलाभो ऽत्राभिप्रेत इत्य् आशयेन शङ्कामङ्गीकरोति।  
+यस्य परस्य पुरुषस्यान्तर्-मध्ये स्थानि स्थितानि भूतानि सर्वाणि कार्य-जातानि भूतानि यस्मिन्नधिष्ठाने कल्पितानीत्यर्थः।  
+कल्पितं ह्यधिष्ठास्यान्तर्भवति न व्यतिरिक्तं येन पुरुषेणेदं सर्व जगत् ततं सत्तास्फूर्तिभ्यां व्याप्तं त्वम् अपि मत्-प्राप्त्य्-अव्यभिचारि-साधिनभूतां भक्तिं यत्नेन संपादय न तु पृथानतयो ऽहं मम तु भक्तिं विनैवेश्वर-लाभो भविष्यतीति विश्रम्भाश्रयणं कुर्व् इति ध्वनयन् संबोधयति -- हे पार्थेति।  
+मद्-विषयानन्या भक्तिस् तवानायास-लभ्येति सूचनार्थ वा संबोधनम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥8.22॥ इदानीम्अनन्यचेताः सततं यो मां स्मरति नित्यशः।  
-तस्याहं सुलभः इति
-प्राग्-उक्तं भक्ति-योगम् एव तत्-प्राप्त्य्-उपायम् आह -- स परो निरतिशयः पुरुषः
-परमात्माहम् एव।  
-अनन्यया न विद्यते ऽन्यो विषयो यस्यां तया प्रेम-लक्षणया
-भक्त्यैव लभ्यो नान्यथा।  
-स क इत्य् अपेक्षायाम् आह -- यस्य
-पुरुषस्यान्तः-स्थान्य्-अन्तर्वतीनि भूतानि सर्वाणि कार्याणि।
-कारणान्तर्-वर्तित्वात् कार्यस्य।  
-अतएव येन पुरुषेण सर्वम् इदं कार्य-जातं ततं
-व्याप्तम्यस्मात् परं नापरम् अस्ति किंचिद्यस्मान्नाणीयो न ज्यायो ऽस्ति
-कश्चित्।  
-वृक्ष इव स्तब्धो दिवि तिष्ठत्येकस्तेनेदं पूर्णं पुरुषेण सर्वयच् च
-किंचिज्जगत् सर्वं दृश्यते श्रूयते ऽपि वा।  
-अन्तर्बहिश् च तत्सर्वं व्याप्य
-नारायणः स्थितःसपर्यगाच्छुक्रम् इत्यादिश्रुतिभ्यश्च।
+तस्याहं सुलभः इति प्राग्-उक्तं भक्ति-योगम् एव तत्-प्राप्त्य्-उपायम् आह -- स परो निरतिशयः पुरुषः परमात्माहम् एव।  
+अनन्यया न विद्यते ऽन्यो विषयो यस्यां तया प्रेम-लक्षणया भक्त्यैव लभ्यो नान्यथा।  
+स क इत्य् अपेक्षायाम् आह -- यस्य पुरुषस्यान्तः-स्थान्य्-अन्तर्वतीनि भूतानि सर्वाणि कार्याणि। कारणान्तर्-वर्तित्वात् कार्यस्य।  
+अतएव येन पुरुषेण सर्वम् इदं कार्य-जातं ततं व्याप्तम्यस्मात् परं नापरम् अस्ति किंचिद्यस्मान्नाणीयो न ज्यायो ऽस्ति कश्चित्।  
+वृक्ष इव स्तब्धो दिवि तिष्ठत्येकस्तेनेदं पूर्णं पुरुषेण सर्वयच् च किंचिज्जगत् सर्वं दृश्यते श्रूयते ऽपि वा।  
+अन्तर्बहिश् च तत्सर्वं व्याप्य नारायणः स्थितःसपर्यगाच्छुक्रम् इत्यादिश्रुतिभ्यश्च।
 </details>
 
 <details><summary>रामरायः - २२</summary>
@@ -550,6 +628,8 @@ Departure, in verse 24):
 <details><summary>Mahadeva Sastri</summary>
 
 Now, that Highest Purusha, O son of Pṛithâ, within Whom all beings dwell, by Whom all this is pervaded, is attainable by exclusive devotion.
+
+Purusha is so called because He rests in the body, or because He is full. Than Him none is higher. He is attained by exclusive devotion, i. e., by jñâna or knowledge of the Self. All the created beings abide within the Purusha; for, every effect rests within its cause; and by that Purusha the whole world is pervaded.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -621,6 +701,26 @@ Now, that Highest Purusha, O son of Pṛithâ, within Whom all beings dwell, by 
 प्रत्यगभिन्नब्रह्मज्ञानात्परमपुरुषप्राप्तिरुक्ता । न च तादृशं ज्ञानमर्चिरादि द्वारमपेक्षते, तस्य स्वफलप्राप्तौ साधनान्तरासहत्वात् ‘ब्रह्म वेद ब्रह्मैव भवति’ इत्यादिश्रुत्या वेदनान्तरसाधनाभावश्रवणात्तथा ऽपि विद्वानुत्क्रम्य ब्रह्मभावमुपैतीति चेन्न ; विदुषो गत्युत्क्रान्तिनिषेधश्रवणात्, ‘न तस्य प्राणा उत्क्रामन्त्यत्रैव समवलीयन्ते, ब्रह्मैव सन् ब्रह्माप्येति’ इत्यादिश्रुतेः । तथा सति ‘तद्य इत्थं विदुर्ये चेमे ऽरण्ये श्रद्धा तप इत्युपासते ते ऽर्चिषमभि संभवन्त्यर्चिषो ऽहरह आपूर्यमाणपक्षमापूर्यमाणपक्षाद्यान् षडुदङ्ङेति मासांस्तान्मासेभ्यः संवत्सरं संवत्सरादादित्यमादित्याच्चन्द्रमसं चन्द्रमसो विद्युत्तं तत्पुरुषो ऽमानवः स एनान् ब्रह्म गमयत्येष देवयानः पन्था इत्यथ इमे ग्राम इष्टापूर्ते दत्तमित्युपासते ते धूममभि संभवन्ति धूमाद्रात्रिं रात्रेरपरपक्षमपरपक्षाद्यान् षड् दक्षिणेति मासांस्तान्नैते संवत्सरमभि प्राप्नुवन्ति मासेभ्यः  
 पितृलोकं पितृलोकादाकाशमाकाशाच्चन्द्रमसमेष सोमो राजा तं देवानामन्नं तं देवा भक्षयन्ति तस्मिन् यावत्संपातमुषित्वा ऽथैतमेवाध्वानं पुनर्निवर्तन्तेऽ इति देवपितृमार्गसद्भावप्रमाणभूतश्रुतेः का गतिरित्याकाङ्क्षायां निष्कलप्रत्यगभिन्नब्रह्मचरमसाक्षात्कारहेतुसम्यग्ज्ञानिषु मार्गद्वयप्रमाणभूतश्रुतिगतिकुण्ठने ऽपि सकलब्रह्मप्राप्त्युपायशरणेष्विष्टापूर्तादिकर्मानुष्ठायिषु च मार्गद्वयप्रमाणभूता श्रुतिः गतिमर्हतीति व्याचष्टे—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्यावर्त्तयति भाष्यकारो भगवान् ज्ञानलक्षणयेतिऽ इति चानन्दगिरिः । परत्वमेव स्फुटयति यस्येति । यस्य परस्य पुरुषस्य परमात्मनोऽन्तःस्थानि मध्यस्थानि कार्यभूतानि भूतानि चराचराणि सन्ति । कार्यं हि उपादानस्य कारणस्य अन्तर्वर्त्ति भवति । येन परेण पुरुषेण सर्वमिदं जगत्, ततं व्याप्तम् आकाशेनेव घटादिकम् वर्तते ।  
+अवतरणम्- ननु पुरुषः स परः पार्थ भक्त्याऽ इत्यत्र ज्ञानलक्षणयेति ज्ञानाधीना परमपुरुषप्राप्तिरुक्ता । न च ज्ञानं गमनमार्गमपेक्ष्य फलाय कल्पते विदुषो गत्युत्क्रान्तिनिषेधश्रुतेः-ऽन तस्य प्राणा उत्क्रामन्ति ब्रह्मै व सन् ब्रह्माप्येतिऽ इति । एवं सति यत्रकाले इत्यादिगमनमार्गोक्तिरयुक्ता ? इति चेत् सत्यम् । ऽसगुणशरणानां प्रकृतानां योगिनां प्रणवावेशितब्रह्मबुद्धीनां कालान्तरभाविक्रमिकमुक्तिभाजां ब्रह्मप्रतिपत्तये उत्तरो मार्गोवक्तव्यःऽ इति विवक्षितस्य अर्थस्य समर्पगाय यत्र काले इत्याद्युच्यते । तत्र आवृत्तिमार्गोपन्यासस्तु उत्तरमार्गस्तुत्यर्थः- यत्रेति ।  
+व्याख्या-इह योगिन इति तन्त्रेण पदद्वयस्य निर्देशः । योगिनो ब्रह्मोपासकाः ब्रह्माध्यायिनः । योगिन इष्टादिकर्मिणश्चेति । हे भरतर्षभ भरतवंशश्रेष्ठ, यत्र काले कालाभिमानिद्यद्येवतानेत्रीके मार्गे प्रयाता मृत्वा गता योगिनो ब्रह्मोपासकाः, अनावृत्तिम् अपुनर्जन्म यान्ति प्राप्नुवन्ति । यत्र काले च कालाभिमानियद्यद्देवतानेत्रीके मार्गे च प्रयाता मृत्वा गता योगिनः कर्मिणस्तु आवृत्तिम् एव पुनर्जन्म एव यान्ति । तं कालं कालाभिमानितत्तद्देवतानेत्रीकं मार्गम् जात्येकवचनाद् कालाभिमानितत्तद्देवतानेत्रीकौ मार्गौ वक्ष्यामि कथयिष्यामि । ऽआतिवाहिकास्तल्लिङ्गात्ऽ (ब्र० सू० ४।  
+अवतरणम्-तत्र ब्रह्मोपासकानाम्, अनावृत्तिकारिणं देवयानं पन्थानमाह-अग्निरिति ।  
+व्याख्या -अग्निः अग्निकालस्याभिमानिनी देवता । ज्योति ज्योतिःकालस्य अभिमानिनी देवता । अथवा अग्निरुप्योतिषी यथाश्रुते एव देवते ।  
+अवतरणम्-अथ कर्मिणाम् आवृत्तिकारिणं पितृयाणमार्गमाह— धूम इति । व्याख्या-धूमो धूमाभिमानिनी देवता । रात्रिः रात्र्यभिमानिनी देवता । तथा कृष्णः कृष्णपक्षाभिमानिनी देवता । षण्मासा दक्षिणायनम् षण्मासदक्षिणायनदेवता । तत्र तत्तद्देवतानेत्रीके मार्गे प्रयातो मृत्वा गतो योगी कर्मी इष्टादिकारी चान्द्रमसं चन्द्रमसि भवं ज्योतिः फलं प्राप्य भुक्त्वा
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यस्य पुरुषस्य अन्तःस्थानि भूतानि, कार्याणां कारणान्तर्वर्तित्वात्; अत एव येन सर्वमिदं जगत् ततं व्याप्तम्, अतः स परो निरातिशयः पुरुषोऽहम् अनन्यया विषयान्तरवर्जनेन स्वैकतानया प्रेमलक्षणया भक्त्या लभ्यो नान्यथेत्यर्थः । यद्वा न विद्यतेऽन्यद्वस्तु यस्यां सा अनन्या ब्रह्माद्वैतगोचरा, तया भक्त्या ज्ञानलक्षणया लभ्य इति भाष्योक्त एवार्थोऽत्र द्रष्टव्यः ।  
+एवं परमेश्वरोपासकास्तं प्राप्य न निवर्तन्त इत्युक्तम् । तत्र केन मार्गेण तत्प्राप्तिरित्याकाङ्क्षायां देवयानमार्गे वक्तुं प्रतिजानीते—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+पुरुषः स पर इति । हे पार्थ! सः प्रसिद्धः परः अक्षरात् परः पुरुषः सर्वस्मात् पुरा आस इति पुरुषः परमात्मा अहमेव अनन्यया न विद्यते अन्यो यस्यां सा अनन्या तया अनन्यया अव्यभिचारिण्या प्रेमलक्षणया भक्त्या भजनेन लभ्यः लब्धुं योग्यः लभ्यः भवामि । तत्त्वमस्यादिवाक्यश्रवणानंतरं भजनविरोधभयेऽत्र वाच्यार्थद्वयत्यागपुरःसरं एकाकीभावभजनेन अहं लभ्यः इति तात्पर्यम् । यस्य परमात्मनः मम अंतस्थानि अंतः अभ्यंतरे तिष्ठंति तानि यत्सत्तायां वर्त्तमानानि भूतानि आकाशादीनि स्थावरांतानि संति येन सच्चिद्रूपेण मया सर्व अव्यक्तादिस्थावरा̍ते इदं परोक्षापरोक्षविषयं ततं व्याप्तम् रज्ज्वादिना सर्पादिवत् ।
 </details>
 </details>
 
@@ -636,15 +736,37 @@ Now, that Highest Purusha, O son of Pṛithâ, within Whom all beings dwell, by 
 
 <details><summary>जयतीर्थः</summary>
 
-॥8.22॥ भक्त्या युक्तः \[8।10\] इति
-भक्तेर्भगवत्प्राप्तिसाधनत्वस्योक्तत्वात् पुनरुक्तमुत्तरं वाक्यमित्यत आह
--- **परमे**ति। अन्यैः साधनैः सहोक्तत्वेन तत्साम्यशङ्कायां साधनेषु भक्तेः
-परमत्वमनेनाह। तच्च पुनर्वचनेनैव द्योत्यमिति भावः।
+॥8.22॥ भक्त्या युक्तः \[8।10\] इति भक्तेर्भगवत्प्राप्तिसाधनत्वस्योक्तत्वात् पुनरुक्तमुत्तरं वाक्यमित्यत आह -- **परमे**ति। अन्यैः साधनैः सहोक्तत्वेन तत्साम्यशङ्कायां साधनेषु भक्तेः परमत्वमनेनाह। तच्च पुनर्वचनेनैव द्योत्यमिति भावः।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+ब्रह्मणो दिनमुच्यते "इत्यादौ युगसहस्रमत्रस्य विरिञ्चदिनादित्वेनोक्तत्वात् कथं सहस्रपदं ततोऽपि बह्वर्थमित्यत आह ॥ ब्रह्मण इति ॥ नात्र चतुर्मुखस्याहोरात्रमुच्यते, येन सहस्रपदं ततोऽपि बह्वर्थं न स्यात् । किन्तु परब्रह्मणो द्विररार्धात्मकमहोरात्रमिति भावः । कुतो ब्रह्मपदेन परब्रह्मेत्यङ्गीकृत्य तदहोरात्रपरत्वमुच्यते, विरिञ्चाहोरात्रपरत्वं किं न स्यादित्यत आह ॥ अव्यक्तादिति ॥ एवं वाक्यशेषसद्बावेऽपि कुतो नास्य विरिञ्चाहोरात्रपरत्वमित्यत आह ॥ न हीति ॥ आहनीति ॥ तदवसान इत्यर्थः । एवं न अहरागमे सर्वव्यक्तिप्रभव इत्यपि द्रष्टव्यम् । ननु कथं भगवतोऽहोरात्रसद्भावः । कालकृतविकाराभावात् । "परनामनिमेषकान्ते "इत्यादौ द्विपरर्धकालस्य निमेषत्वेनोक्तत्वाच्चेत्याशंकां स्मृत्यैव परिहरति ॥ नित्यस्येति ॥ निर्विकारस्येत्यर्थः । उपचारे बीजमप्रवृत्त्येति । रात्राविव प्रलयकाले प्रवृत्त्याभावादन्हीवान्यदा प्रवृत्तिसद्भावात् प्रलयादिकालो रात्र्यादित्वेनोपचर्यत इत्यर्थः ॥
+
+भगवन्तं प्राप्तानामपुनरावृत्तिः, अन्येषां पुनरावृत्तिरित्युक्तम् । तत्र पुनरावृत्तिमतामन्येषां च केन पथाऽऽगमनमित्यत उच्यते "यत्र "इति । यत्र यन्मिन् काले मृता अनावृत्तिं गच्छन्ति, यस्मिंश्च पुनरावृत्तिं गच्छन्ति, यस्मंश्च पुनरावृत्तिं गच्छन्ति तं कालं वक्ष्यामीत्यन्यथाप्रतीतिनिरासाय व्याचष्टे ॥ यत्रेति ॥ नन्वग्निज्योतिर्धूमानाम् अकालाभिमानिनामपि मार्गे मम्यत्वेन वक्ष्यमाणत्वात् कथं प्रतिज्ञावाक्ये यत्र काले तं कालमित्युच्यत इत्यत आह ॥ अग्नीति ॥ अग्निज्योतिर्धूमानां गम्यतया वक्ष्यमाणानामिति शेषः । गम्यतया वक्ष्यमाणेषु कालाभिमानिनां बाहुल्यात् अल्पसलिलयुतपयसी पयःपदस्य सलिलोपलक्षकत्ववत् कालपदस्येतरोपलक्षकत्वादिति भावः ।
+
+ननु "तेऽर्चिषमभिसम्भवन्ति ", "अर्चिरादिना तत्प्रथितेः "इत्यादौ ज्योतिषः प्रथमप्राप्यतयोक्तत्वात् कथमत्र जोयतिषः प्रथममग्नेः प्राप्तिरुच्यते । कुतश्चाहरादिपदस्य देवताविषयत्वमित्याशंकां स्मृत्यैव परिहरति ॥ अग्निरिति ॥ एवं स्मृतिसमाख्यानादुक्त एवार्थो नाहरादिकाले मृतानामपुनरावृत्त्यादिरिति समर्थितम् । विपक्षे बाधकं चाह ॥ तत्कालेति ॥
+
+यद्यत्राहरादिकालमरणे अपुनरावृत्त्यादि स्यादिति विवक्षा भवेत्तर्हि अग्निज्योतिर्धूमकथनस्याहङ्गतिः स्यात् । न ह्यहरादाविव अग्निच्योतिर्धूमोषु मरणं नामास्तीति भावः । इतश्च न प्रतीतोऽर्थ इत्याह ॥ अथेति ॥ "य एवं विद्वानुदगयने प्रमीयते
 </details>
 
 <details><summary>Subba Rau</summary>
 
 The Supreme Person, O Partha, in whom all beings abide, by whom all this is pervaded, is to be reached only by devotion of exceptional intensity.
+
+V. All this, world. Devotion......intensity: devotion unlike that which may be felt for any other thing, and in fact the devotion that does not pass to other things. Here the devotion should be taken as equivalent to supreme devotion. The very repitition implies it. (Vide Brahma Sutra). (22.)
+
+A. It has been said that those going to Brahman do not return, whereas others do return. In reply to the enquiry about the route and the presiding deities which secure non-return, and about what brings back the souls to birth and death: Sri Krishna says:
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया इत्यत्र न विद्यते अन्यो विषयो यस्याः सा अनन्या तया ।
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सः परः निरतिशयपूर्णगुणः पुरुषः अहमेव अनन्यया न विद्यतेऽन्यो विषयो यस्यास्तस्त्याऽविच्छिन्नप्रेमप्रवाहरूपया भक्त्या एव लभ्यः, नान्यथा। स कः? इत्यपेक्षायामाह - यस्यान्तःस्थानि अन्तर्वर्तीनि सर्वाण्याकाशादीनि भूतानि, द्युभ्वाद्यायतन इत्यर्थः। येन पुरुषेण इदं सर्वं जीवजडात्मकं जगत् ततं व्याप्तम्। 'यच्च किञ्चित् जगत्यस्मिन् दृश्यते श्रूयतेऽपि वा। अन्तर्बहिश्च तत् सर्वं व्याप्य नारायणः स्थितः॥'² इत्यादिश्रुतेः। सर्वसद्गुणपूर्णो जगदादिकर्ता सर्वेश्वरोऽनन्यभक्तिं विना दुष्प्राप्य इति भावः। भगवन्तं प्राप्तस्य न पुनरावृत्तिः, इतरेषां पुनरावृत्तिरित्युकम्। तदुभयेषां मार्गं वक्तुं प्रतिजानीते -
 </details>
 </details>
 
@@ -697,41 +819,12 @@ The Supreme Person, O Partha, in whom all beings abide, by whom all this is perv
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥8.22॥ पुरुषः स पर इति। अनेनाक्षरात्परस्य स्वस्य पूर्णानन्दस्य
-निर्हेतुकभक्तिलभ्यत्वमुक्तम्। तेन न ज्ञानमार्गीयाणां
-पुरुषोत्तमप्राप्तिरिति सिद्धम्। परस्य लक्षणमाह -- यस्यान्तस्स्थानि
-भूतानि इति साक्षराणि। एतच्च स्पष्टं मृद्भक्षणप्रसङ्गेश्रीगोकुलेश्वरेयेन
-सर्वमिदं ततं \[18।46\] इति माहात्म्यं परिच्छिन्नमेव व्यापकमिति
-दामोदरलीलायां इदं सर्वंअक्षरधियां त्ववरोधः
-सामान्यतद्भावाभ्यामौपसदवत्तदुक्तं इत्यादिसूत्रभाष्ये \[ब्र.सू.3।3।33\]
-प्रपञ्चितम्। यत्तु (रामानुजाचार्यैः)
-कैश्चिदुक्तंभूम्यादिप्रकृतिर्जीवभूता च भगवतो धाम इति तद्युक्तमुक्तम्।
-तस्माज्जीवभूतस्य च तद्धामत्वं श्रूयतेऽपि यस्य पृथिवी शरीरं
-\[बृ.उ.3।7।3\] यस्यात्मा शरीरं \[श.ब्रा.14।6।5।5\] इति। न त्वक्षरत्वं
-तदा(सदा)जीवभूतस्य सम्भवति ज्ञानोत्तरं तत्त्वसिद्धेः। तस्माज्जीवातीतः
-सर्वकारणकारणभूतोऽक्षरोऽपि पृथगित्यवोचाम। यत उक्तं भागवते तृतीये
-\[3941\]आण्डकोशो बहिरयं पञ्चाशत्कोटिविस्तृतः। दशोत्तराधिकैर्यत्र
-प्रविष्टः परमाणुवत्। लक्ष्यतेऽन्तर्गताश्चान्ये कोटिशो ह्यण्डराशयः।
-तदाहुरक्षरं ब्रह्म सर्वकारणकारणम्। विष्णोर्धाम परं साक्षात् पुरुषस्य
-महात्मनः॥ इति तस्याक्षरस्यांशः पुरुषस्तु समष्टिव्यष्ट्यभिमानी वैराजः स
-जीवलोके जीवभूत इति व्यपदिश्यते। पुरुषोत्तमस्तु एतत्ति्रयान्य इति स्वयमेव
-वक्ष्यति। स च सर्वसाधनफलात्मजीवलोकोत्तरसानन्दस्वरूपो नायमात्मा प्रवचनेन
-लभ्यो न मेधया न बहुना श्रुतेन \[कठो.2।22\] किन्तु यमेवैष वृणुते तेन
-लभ्यः \[कठो.2।22\] इति श्रुतेः स्वानुगृहीतभक्तिलभ्य इति प्रतिभाति।
-तथैवाग्रे प्रदर्शयिष्यामः।
+॥8.22॥ पुरुषः स पर इति। अनेनाक्षरात्परस्य स्वस्य पूर्णानन्दस्य निर्हेतुकभक्तिलभ्यत्वमुक्तम्। तेन न ज्ञानमार्गीयाणां पुरुषोत्तमप्राप्तिरिति सिद्धम्। परस्य लक्षणमाह -- यस्यान्तस्स्थानि भूतानि इति साक्षराणि। एतच्च स्पष्टं मृद्भक्षणप्रसङ्गेश्रीगोकुलेश्वरेयेन सर्वमिदं ततं \[18।46\] इति माहात्म्यं परिच्छिन्नमेव व्यापकमिति दामोदरलीलायां इदं सर्वंअक्षरधियां त्ववरोधः सामान्यतद्भावाभ्यामौपसदवत्तदुक्तं इत्यादिसूत्रभाष्ये \[ब्र.सू.3।3।33\] प्रपञ्चितम्। यत्तु (रामानुजाचार्यैः) कैश्चिदुक्तंभूम्यादिप्रकृतिर्जीवभूता च भगवतो धाम इति तद्युक्तमुक्तम्। तस्माज्जीवभूतस्य च तद्धामत्वं श्रूयतेऽपि यस्य पृथिवी शरीरं \[बृ.उ.3।7।3\] यस्यात्मा शरीरं \[श.ब्रा.14।6।5।5\] इति। न त्वक्षरत्वं तदा(सदा)जीवभूतस्य सम्भवति ज्ञानोत्तरं तत्त्वसिद्धेः। तस्माज्जीवातीतः सर्वकारणकारणभूतोऽक्षरोऽपि पृथगित्यवोचाम। यत उक्तं भागवते तृतीये \[3941\]आण्डकोशो बहिरयं पञ्चाशत्कोटिविस्तृतः। दशोत्तराधिकैर्यत्र प्रविष्टः परमाणुवत्। लक्ष्यतेऽन्तर्गताश्चान्ये कोटिशो ह्यण्डराशयः। तदाहुरक्षरं ब्रह्म सर्वकारणकारणम्। विष्णोर्धाम परं साक्षात् पुरुषस्य महात्मनः॥ इति तस्याक्षरस्यांशः पुरुषस्तु समष्टिव्यष्ट्यभिमानी वैराजः स जीवलोके जीवभूत इति व्यपदिश्यते। पुरुषोत्तमस्तु एतत्ति्रयान्य इति स्वयमेव वक्ष्यति। स च सर्वसाधनफलात्मजीवलोकोत्तरसानन्दस्वरूपो नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन \[कठो.2।22\] किन्तु यमेवैष वृणुते तेन लभ्यः \[कठो.2।22\] इति श्रुतेः स्वानुगृहीतभक्तिलभ्य इति प्रतिभाति। तथैवाग्रे प्रदर्शयिष्यामः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥8.22॥ ननु यद्धामगता न निवर्तन्ते स त्वं कथं प्राप्यः
-इत्याकाङ्क्षायामाह -- पुरुष इति। हे पार्थ मद्भक्त सोऽहं परः पुरुषोत्तमः
-अनन्यया ऐहिकपारलौकिकयोर्मच्छरणैकरूपया मदितरज्ञानरहितया भक्त्या स्नेहेन
-लभ्यः प्राप्यः। स कीदृशः इत्यत आह -- यस्येति। यस्य अन्तस्स्थानि भूतानि
-चराचराणि रमणकारणात्मकानि यस्य मध्ये स्वरूपे तिष्ठन्ति येन इदं
-परिदृश्यमानं सर्वं जगत् ततं व्याप्तम्। अत्रायं भावः -- लौकिकाः सर्वे
-क्रीडोपयुक्ता न भवन्ति आचरणस्थितत्वात् अतस्ते ज्ञानादिना मद्धाम प्राप्यं
-लीनास्तत्रैव,मुक्ता भवन्तीत्यर्थः। येन क्रीडार्थमाविर्भूतेन
-तदधिष्ठानत्वादिदं मयि जगत् व्याप्तं सत् ततं विस्तृतं विभातीति भावः।
+॥8.22॥ ननु यद्धामगता न निवर्तन्ते स त्वं कथं प्राप्यः इत्याकाङ्क्षायामाह -- पुरुष इति। हे पार्थ मद्भक्त सोऽहं परः पुरुषोत्तमः अनन्यया ऐहिकपारलौकिकयोर्मच्छरणैकरूपया मदितरज्ञानरहितया भक्त्या स्नेहेन लभ्यः प्राप्यः। स कीदृशः इत्यत आह -- यस्येति। यस्य अन्तस्स्थानि भूतानि चराचराणि रमणकारणात्मकानि यस्य मध्ये स्वरूपे तिष्ठन्ति येन इदं परिदृश्यमानं सर्वं जगत् ततं व्याप्तम्। अत्रायं भावः -- लौकिकाः सर्वे क्रीडोपयुक्ता न भवन्ति आचरणस्थितत्वात् अतस्ते ज्ञानादिना मद्धाम प्राप्यं लीनास्तत्रैव,मुक्ता भवन्तीत्यर्थः। येन क्रीडार्थमाविर्भूतेन तदधिष्ठानत्वादिदं मयि जगत् व्याप्तं सत् ततं विस्तृतं विभातीति भावः।
 </details>
 </details>
 
@@ -741,10 +834,59 @@ The Supreme Person, O Partha, in whom all beings abide, by whom all this is perv
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥8.22॥ तत्प्राप्तौ च भक्तिरन्तरङ्गोपाय इत्युक्तमेवाह **-- पुरुष इति।**
-स चाहं परः पुरुषोऽनन्यया न विद्यते अन्यः शरणत्वेन यस्यास्तया
-एकान्तभक्त्यैव लभ्यो नान्यथा। परत्वमेवाह। यस्य कारणभूतस्यान्तर्मध्ये
-भूतानि स्थितानि। येन च कारणभूतेन सर्वमिदं जगत्ततं व्याप्तम्।
+॥8.22॥ तत्प्राप्तौ च भक्तिरन्तरङ्गोपाय इत्युक्तमेवाह **-- पुरुष इति।** स चाहं परः पुरुषोऽनन्यया न विद्यते अन्यः शरणत्वेन यस्यास्तया एकान्तभक्त्यैव लभ्यो नान्यथा। परत्वमेवाह। यस्य कारणभूतस्यान्तर्मध्ये भूतानि स्थितानि। येन च कारणभूतेन सर्वमिदं जगत्ततं व्याप्तम्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/08_axara-para-brahma-yo/22_puruShaH_sa.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+स च मद्-अंशः परमः पुरुषः । न विद्यते ऽन्यत् कर्म-योग-कामनादिकं यस्यां तयैव । अतएव पूर्वं मयोक्तं अनन्य-चेताः सततम् इति भावः ॥२२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अत्-प्राप्तौ भक्तेः सूपायत्वम् आह पुरुषः स इति । स मल्-लक्षणः पुरुषो ऽनन्यया तद्-एकान्तया अनन्य-चेताः सततम् इति पूर्वोदितया भक्त्यैव लभ्यो लब्धुं शक्यो योग-भक्त्या तु दुःशक्या तत्-प्राप्तिर् इत्य् अर्थः । तल्-लक्षणम् आह यस्येति । सर्वम् इदं जगत् येन ततं व्याप्तम् । श्रुतिश् चैवम् आह-
+
+एको वशी सर्वगः कृष्ण ईड्य एको ऽपि सन् बहुधा यो ऽवभाति । वृक्ष इव स्तब्धो दिवि तिष्ठत्य् एकस् तेनेदं पूर्णं पुरुषेण सर्वम् ॥ इत्य् आद्या ॥२२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/08_axara-para-brahma-yo/22_puruShaH_sa.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवमक्षरशब्दाभिहितस्य क्षेत्रज्ञस्य परमगतित्वाभिधानात्परमात्मनैक्यशङ्का मा भूदित्येतदर्थम् “प्रधानक्षेत्रज्ञपतिर्गुणेशः । अक्षरात्परतः परः । तमीश्वराणां परमं महेश्वरं तं देवतानां परमं च दैवतम । न तत्समश्चाभ्यधिकश्च दृश्यते । नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान् । यमेवैष वृणुते तेन लभ्यः । भेदव्यपदेशाच्चान्यः । अधिकं तु भेदनिर्देशात् । पारं परं विष्णुरपारपारः परः परेभ्यः परमार्थरूपी । स ब्रह्मपारः परपारभूतः परः पराणामपि पारपारः” इत्यादिश्रुतिस्मृतिसूत्रैः सिद्धं प्रत्यगात्मनः परमेश्वरस्य स्वाभाविकं भेदं स्पष्टयति-पुरुष इति । हे पार्थ अनन्यया देवान्तरफलान्तराभिसन्धिशून्यया भक्त्या लभ्यस्तु स पुरुषः परः पूर्वोक्ताद्विलक्षणः । स कः यस्यान्तःस्थानि अन्तर्वर्तीनि पृथक्स्थितिप्रवृत्त्यनर्हाणि तिष्ठन्तीत्यर्थः । येन सर्वात्मना इदं विश्वं ततं व्याप्तं तं मां प्राप्तानामपुनरावृत्तिः मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् । नाप्नुवन्ति महात्मानः इत्यादिनाक्तैव ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(पुरुषः स परः पार्थ भक्त्या लभ्यस् त्व् अनन्यया । यस्यान्तःस्थानि भूतानि येन सर्वम् इदं ततम् ॥ )
+
+पुरुष इति । भक्त्या अनन्यया तत्परया स्तुतिनमस्कारध्यानधारणादिभिस् तम् एव भजते । न देवतान्तरम् । तस्य लक्षणम् उचयते प्रतिपत्तिसौकर्यार्थम् । यस्यान्तःस्थानि हि भूतानि । कारणे हि कार्यम् अन्तर्भवति मृदीव शरा(वम्) । ... योगेन चेदं सर्वं ततं व्याप्तम् ॥ २२ ॥
+
+ईश्वरसतत्त्वं निर्धारितम् । तत्प्राप्त्युपायश् च --- प्रयाणकाले मनसा --- इत्य् आरभ्योक्तः । (पुरुषं) प्राप्तानां चानावृत्तिर् उक्ता ।
+
+१. वलितं २. तत्कृष्ठा ३. निवारितम्
+
+अथेदानीं येन मार्गेण गतानाम् अनागमो ऽनावृतिर् येन चावृत्तिर् इति विभागेन दर्शयन्न् आह ---
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+परशिवब्रह्मप्राप्त्युपायमाह । हे पार्थ सः परः पुरुषः परमपुरुषः परमात्माऽहम् । अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः इति परमात्मनः पुरुषोत्तमत्वं वक्ष्यते । अनन्यया अन्याऽविषयया मदेकमात्रविषयया भक्त्यैव लभ्यः प्राप्यः । यस्य परमात्मनः भूतानि सर्वाण्यपि अंतर्विद्यमानानि तदधीनान्येवेत्यर्थः । येन च परमात्मना इदं सर्वं जगत् ततं व्याप्तं सः परः पुरुषः मूर्तामूर्तस्वरूपः परमात्मेत्यर्थः ॥  
+२२ ॥
+</details>
 
 </details>
 
@@ -753,6 +895,11 @@ The Supreme Person, O Partha, in whom all beings abide, by whom all this is perv
 <div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/22_puruShaH_sa.md">
 
 <details open><summary><h2>English …{Loading}…</h2></summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+8.22 But the Supreme Person in whom all beings abide and by whom all this is pervaded is to be attained by undivided devotion, O Arjuna.
+</details>
+
 <details><summary>गम्भीरानन्दः</summary>
 
 8.22 O son of Prtha, that supreme Person-in whom are included (all) the beings and by whom all this is pervaded-is, indeed, reached through one-pointed devotion.
@@ -760,8 +907,7 @@ The Supreme Person, O Partha, in whom all beings abide, by whom all this is perv
 
 <details><summary>पुरोहितस्वामी</summary>
 
-8.22 O Arjuna! That Highest God, in Whom all beings abide, and Who pervades the entire universe, is reached only by wholehearted devotion.
-\[The following material (between the asterisks) is an example of what may be a "doctored' inclusion. It does not jibe with the rest of the material because it is not presented as metaphor and clearly implies that worldly phenomena are spiritually determining. Maybe it was added by an individual or individuals who were less cognizant than the originating author. Or maybe was 'craftily' inserted to function as a sort of litmus test - those who get"taken in' by it may be recognized as not having "spiritual discernment'.\]
+8.22 O Arjuna! That Highest God, in Whom all beings abide, and Who pervades the entire universe, is reached only by wholehearted devotion. \[The following material (between the asterisks) is an example of what may be a "doctored' inclusion. It does not jibe with the rest of the material because it is not presented as metaphor and clearly implies that worldly phenomena are spiritually determining. Maybe it was added by an individual or individuals who were less cognizant than the originating author. Or maybe was 'craftily' inserted to function as a sort of litmus test - those who get"taken in' by it may be recognized as not having "spiritual discernment'.\]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -776,21 +922,42 @@ The Supreme Person, O Partha, in whom all beings abide, by whom all this is perv
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-8.22 पुरुषः Purusha; सः that; परः highest; पार्थ O Partha; भक्त्या by devotion; लभ्यः is attainable; तु verily; अनन्यया without another object
-(unswerving); यस्य of whom; अन्तःस्थानि dwelling within; भूतानि beings;
-येन by whom; सर्वम् all; इदम् this; ततम् pervaded.Commentary All the beings (effects) dwell within the Purusha (the Supreme Person; the cause) because every effect rests within its cause. Just as the effect;
-pot; rests within its cause; the clay; so also all beings and the worlds rest within their cause; the Purusha. Therefore the whole world is pervaded by the Purusha.Sri Sankara explains exclusive devotion as Jnana or knowledge of the Self.Purusha is so called because everything is filled by It (derived from the Sanskrit root pur which means to fill) or because It rests in the body of all (derived from the Sanskrit root pur). None is higher than It and so It is the Supreme Person.
-(Cf.IX.4XI.38XV.6and7)
+8.22 पुरुषः Purusha; सः that; परः highest; पार्थ O Partha; भक्त्या by devotion; लभ्यः is attainable; तु verily; अनन्यया without another object (unswerving); यस्य of whom; अन्तःस्थानि dwelling within; भूतानि beings; येन by whom; सर्वम् all; इदम् this; ततम् pervaded.Commentary All the beings (effects) dwell within the Purusha (the Supreme Person; the cause) because every effect rests within its cause. Just as the effect; pot; rests within its cause; the clay; so also all beings and the worlds rest within their cause; the Purusha. Therefore the whole world is pervaded by the Purusha.Sri Sankara explains exclusive devotion as Jnana or knowledge of the Self.Purusha is so called because everything is filled by It (derived from the Sanskrit root pur which means to fill) or because It rests in the body of all (derived from the Sanskrit root pur). None is higher than It and so It is the Supreme Person. (Cf.IX.4XI.38XV.6and7)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That supreme Being, O Pārtha, in whom are all beings and by whom all this is pervaded, is attainable by one-pointed devotion.
+
+It has already been declared that the direct means to attain Him is devotion. That very thing is reiterated: That etc. And I, that supreme Being, am attainable by one-pointed devotion, by devotion which knows no other refuge than Myself, and not by any other means. His supremeness is being stated: In whom as the cause are all beings, and by whom as the cause all this is pervaded or permeated.
 </details>
 
 <details><summary>Telang</summary>
 
 That supreme Being, O son of Prithâ! he in whom all these entities dwell, and by whom all this is permeated, is to be attained to by reverence not (directed) to another.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And that Supreme Purusha is attainable, O son of Prithâ, by whole-souled devotion to Him alone, in Whom all beings dwell, and by Whom all this is pervaded.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He, the highest Spirit,\*[^190] O Pârtha, may be reached by unswerving devotion to Him alone, in whom all beings abide, by whom all This[^191] is pervaded. (22)
+
+[^190]: "*Purusha. "
+
+[^191]: " This, the universe, in opposition to THAT, the source of all."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He, the highest Spirit, O Pârtha, may be reached by unswerving devotion to Him alone, in whom all beings abide, by whom all This[^21]is pervaded.(22)
+
+[^21]: "This, the universe, in opposition to THAT, the source of all."
+
+**पुरुषः** spirit; **सः** He; **परः** highest; **पार्थ**O Pârtha; **भक्त्या** by devotion; **लभ्यः** obtainable; **तु** indeed; **अनन्यया** without another (object); **यस्य** of whom; **अंतःस्थानि=अंतः तिष्ठंति इति तानि** inside. stand, thus, they; **भूतानि** beings; **येन** by whom; **सर्वम्** all; **इदम्** this; **ततम्** spread out.
 </details>
 </details>
 
@@ -801,78 +968,37 @@ That supreme Being, O son of Prithâ! he in whom all these entities dwell, and b
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।8.22।। हे पृथानन्दन अर्जुन ! सम्पूर्ण प्राणी जिसके अन्तर्गत हैं और
-जिससे यह सम्पूर्ण संसार व्याप्त है, वह परम पुरुष परमात्मा तो
-अनन्यभक्तिसे प्राप्त होनेयोग्य है।
+॥8.22॥ हे पृथानन्दन अर्जुन ! सम्पूर्ण प्राणी जिसके अन्तर्गत हैं और जिससे यह सम्पूर्ण संसार व्याप्त है, वह परम पुरुष परमात्मा तो अनन्यभक्तिसे प्राप्त होनेयोग्य है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।8.22।।***व्याख्या--*'यस्यान्तःस्थानि भूतानि येन सर्वमिदं
-ततम्'--**सातवें अध्यायके बारहवें श्लोकमें भगवान्ने निषेधरूपसे कहा कि
-सात्त्विक, राजस और तामस भाव मेरेसे ही होते हैं, पर मैं उनमें और वे
-मेरेमें नहीं हैं। यहाँ भगवान् विधिरूपसे कहते हैं कि परमात्माके अन्तर्गत
-सम्पूर्ण प्राणी हैं और परमात्मा सम्पूर्ण संसारमें परिपूर्ण हैं। इसीको
-भगवान्ने नवें अध्यायके चौथे, पाँचवें और छठे श्लोकमें विधि और
-निषेध--दोनों रूपोंसे कहा है। तात्पर्य यह हुआ कि मेरे सिवाय किसीकी भी
-स्वतन्त्र सत्ता नहीं है। सब मेरेसे ही उत्पन्न होते हैं; मेरेमें ही स्थित
-रहते हैं और मेरेमें ही लीन होते हैं, अतः सब कुछ मैं ही हुआ। वे परमात्मा
-सर्वोपरि होनेपर भी सबमें व्याप्त हैं अर्थात् वे परमात्मा सब जगह हैं; सब
-समयमें हैं; सम्पूर्ण वस्तुओंमें हैं, सम्पूर्ण क्रियाओंमें हैं और
-सम्पूर्ण प्राणियोंमें हैं। जैसे सोनेसे बने हुए गहनोंमें पहले भी सोना ही
-था, गहनारूप बननेपर भी सोना ही रहा और गहनोंके नष्ट होनेपर भी सोना ही
-रहेगा। परन्तु सोनेसे बने गहनोंके नाम, रूप, आकृति, उपयोग, तौल मूल्य आदिपर
-दृष्टि रहनेसे सोनेकी तरफ दृष्टि नहीं जाती। ऐसे ही संसारके पहले भी
-परमात्मा थे, संसाररूपसे भी परमात्मा ही हैं और संसारका अन्त होनेपर भी
-परमात्मा ही रहेंगे। परन्तु संसारको पाञ्चभौतिक, ऊँच-नीच, बड़ा-छोटा,
-अनुकूल-प्रतिकूल आदि मान लेनेसे परमात्माकी तरफ दृष्टि नहीं जाती।
+॥8.22॥***व्याख्या--*'यस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम्'--**सातवें अध्यायके बारहवें श्लोकमें भगवान्ने निषेधरूपसे कहा कि सात्त्विक, राजस और तामस भाव मेरेसे ही होते हैं, पर मैं उनमें और वे मेरेमें नहीं हैं। यहाँ भगवान् विधिरूपसे कहते हैं कि परमात्माके अन्तर्गत सम्पूर्ण प्राणी हैं और परमात्मा सम्पूर्ण संसारमें परिपूर्ण हैं। इसीको भगवान्ने नवें अध्यायके चौथे, पाँचवें और छठे श्लोकमें विधि और निषेध--दोनों रूपोंसे कहा है। तात्पर्य यह हुआ कि मेरे सिवाय किसीकी भी स्वतन्त्र सत्ता नहीं है। सब मेरेसे ही उत्पन्न होते हैं; मेरेमें ही स्थित रहते हैं और मेरेमें ही लीन होते हैं, अतः सब कुछ मैं ही हुआ। वे परमात्मा सर्वोपरि होनेपर भी सबमें व्याप्त हैं अर्थात् वे परमात्मा सब जगह हैं; सब समयमें हैं; सम्पूर्ण वस्तुओंमें हैं, सम्पूर्ण क्रियाओंमें हैं और सम्पूर्ण प्राणियोंमें हैं। जैसे सोनेसे बने हुए गहनोंमें पहले भी सोना ही था, गहनारूप बननेपर भी सोना ही रहा और गहनोंके नष्ट होनेपर भी सोना ही रहेगा। परन्तु सोनेसे बने गहनोंके नाम, रूप, आकृति, उपयोग, तौल मूल्य आदिपर दृष्टि रहनेसे सोनेकी तरफ दृष्टि नहीं जाती। ऐसे ही संसारके पहले भी परमात्मा थे, संसाररूपसे भी परमात्मा ही हैं और संसारका अन्त होनेपर भी परमात्मा ही रहेंगे। परन्तु संसारको पाञ्चभौतिक, ऊँच-नीच, बड़ा-छोटा, अनुकूल-प्रतिकूल आदि मान लेनेसे परमात्माकी तरफ दृष्टि नहीं जाती।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।8.22।। हिन्दुओं के उपदेष्टा भगवान् श्रीकृष्ण यहाँ उस साधन मार्ग को
-बताते हैं जिसके द्वारा उस परम पुरुष को प्राप्त किया जा सकता है जिसे
-अव्यक्त अक्षर कहा गया था। वह साधन मार्ग है अनन्य भक्ति। परम पुरुष से
-भक्ति (निष्काम परम प्रेम) तभी वास्तविक और पूर्ण हो सकती है जब साधक भक्त
-स्वयं को शरीर मन और बुद्धि द्वारा अनुभूयमान जगत् से विरत और वियुक्त करना
-सीख लेता है। नित्य पारमार्थिक सत्य से प्रेम ही वह साधन है जिसके द्वारा
-मिथ्या वस्तु से वैराग्य होता है। प्रखर जिज्ञासा से अनुप्राणित हुई
-आत्मतत्त्व की खोज और फिर उसके साथ एकत्त्व की यह अनुभूति कि यह आत्मा मैं
-हूँ अनन्य भक्ति है जिसके विषय में यहाँ बताया गया है। ध्यानावस्थित मन के
-द्वारा जिस आत्मा की अनुभूति स्वस्वरूप के रूप में होती है उसे कोई
-परिच्छिन्न चेतन तत्त्व नहीं समझना चाहिए जो केवल एक व्यष्टि उपाधि में ही
-स्थित उसे चेतनता प्रदान कर रहा हो। यद्यपि आत्मा की खोज और अनुभव साधक
-अपने हृदय में करता है तथापि उसका ज्ञान यह होता है कि यह चैतन्य आत्मा
-सम्पूर्ण विश्व का अधिष्ठान है। इस हृदयस्थ आत्मा का जगदधिष्ठान सत्य
-ब्रह्म के साथ एकता का निर्देश भगवान् श्रीकृष्ण इस वाक्य में देते हैं कि
-जिसमें भूतमात्र स्थित है और जिससे यह सम्पूर्ण जगत् व्याप्त है वह पुरुष
-है। मिट्टी के बने सभी घट मिट्टी में ही स्थित होते हैं और उनके नाम रूपरंग
-और आकार विविध होते हुए भी एक ही मिट्टी उन सबमें व्याप्त होती है। सभी
-लहरें तरंगें फेन आदि समुद्र में ही स्थित होते हैं और समुद्र उन्हें
-व्याप्त किये रहता है। घटों के अन्तर्बाह्य उनका उपादान कारण (मूल स्वरूप)
-मिट्टी और लहरों में समुद्र होता है। शुद्ध चैतन्य स्वरूप ही वह सनातन सत्य
-है जिसमें अव्यक्त सृष्टि व्यक्त होती है। किसी वस्त्र पर धागे से बनाये
-गये चित्र का अधिष्ठान कपास है जिसके बिना वह चित्र नहीं बन सकता था। शुद्ध
-चैतन्य तत्त्व वासनाओं के विविध सांचों में ढलकर अविद्या से स्थूल रूप को
-प्राप्त होकर असंख्य नामरूपमय जगत् के रूप में प्रतीत होता है। तत्पश्चात्
-सर्वत्र सब लोग विषयों को देखकर आकर्षित होते हैं उनकी कामना करते हैं
-उन्हें प्राप्त करने के लिए संघर्ष करते हैं। जो पुरुष आत्मस्वरूप का
-साक्षात् अनुभव कर लेता है वह यह समझ लेता है कि इस नानाविध सृष्टि का एक
-ही अधिष्ठान है जिसके अज्ञान से ही इस जगत् का प्रत्यक्ष हो रहा है। जीव
-अज्ञान के वश इसे ही सत्य समझ कर संसार के मिथ्या दुःखों से पीड़ित रहता है
-व्यक्त से अव्यक्त को लौटने के दो विभिन्न मार्गों को बताने के पश्चात् अब
-भगवान् अगले प्रकरण में साधकों द्वारा प्राप्त किये जा सकने वाले दो
-विभिन्न लक्ष्यों के भिन्नभिन्न मार्गों का वर्णन करते हैं। कोई साधक उस
-लक्ष्य को प्राप्त होते हैं जहाँ से संसार का पुनरावर्तन होता है तथा अन्य
-लक्ष्य वह है जिसे प्राप्त कर पुनः संसार को नहीं लौटना पड़ता। वे दो मार्ग
-कौन से हैं भगवान् कहते हैं --
+॥8.22॥ हिन्दुओं के उपदेष्टा भगवान् श्रीकृष्ण यहाँ उस साधन मार्ग को बताते हैं जिसके द्वारा उस परम पुरुष को प्राप्त किया जा सकता है जिसे अव्यक्त अक्षर कहा गया था। वह साधन मार्ग है अनन्य भक्ति। परम पुरुष से भक्ति (निष्काम परम प्रेम) तभी वास्तविक और पूर्ण हो सकती है जब साधक भक्त स्वयं को शरीर मन और बुद्धि द्वारा अनुभूयमान जगत् से विरत और वियुक्त करना सीख लेता है। नित्य पारमार्थिक सत्य से प्रेम ही वह साधन है जिसके द्वारा मिथ्या वस्तु से वैराग्य होता है। प्रखर जिज्ञासा से अनुप्राणित हुई आत्मतत्त्व की खोज और फिर उसके साथ एकत्त्व की यह अनुभूति कि यह आत्मा मैं हूँ अनन्य भक्ति है जिसके विषय में यहाँ बताया गया है। ध्यानावस्थित मन के द्वारा जिस आत्मा की अनुभूति स्वस्वरूप के रूप में होती है उसे कोई परिच्छिन्न चेतन तत्त्व नहीं समझना चाहिए जो केवल एक व्यष्टि उपाधि में ही स्थित उसे चेतनता प्रदान कर रहा हो। यद्यपि आत्मा की खोज और अनुभव साधक अपने हृदय में करता है तथापि उसका ज्ञान यह होता है कि यह चैतन्य आत्मा सम्पूर्ण विश्व का अधिष्ठान है। इस हृदयस्थ आत्मा का जगदधिष्ठान सत्य ब्रह्म के साथ एकता का निर्देश भगवान् श्रीकृष्ण इस वाक्य में देते हैं कि जिसमें भूतमात्र स्थित है और जिससे यह सम्पूर्ण जगत् व्याप्त है वह पुरुष है। मिट्टी के बने सभी घट मिट्टी में ही स्थित होते हैं और उनके नाम रूपरंग और आकार विविध होते हुए भी एक ही मिट्टी उन सबमें व्याप्त होती है। सभी लहरें तरंगें फेन आदि समुद्र में ही स्थित होते हैं और समुद्र उन्हें व्याप्त किये रहता है। घटों के अन्तर्बाह्य उनका उपादान कारण (मूल स्वरूप) मिट्टी और लहरों में समुद्र होता है। शुद्ध चैतन्य स्वरूप ही वह सनातन सत्य है जिसमें अव्यक्त सृष्टि व्यक्त होती है। किसी वस्त्र पर धागे से बनाये गये चित्र का अधिष्ठान कपास है जिसके बिना वह चित्र नहीं बन सकता था। शुद्ध चैतन्य तत्त्व वासनाओं के विविध सांचों में ढलकर अविद्या से स्थूल रूप को प्राप्त होकर असंख्य नामरूपमय जगत् के रूप में प्रतीत होता है। तत्पश्चात् सर्वत्र सब लोग विषयों को देखकर आकर्षित होते हैं उनकी कामना करते हैं उन्हें प्राप्त करने के लिए संघर्ष करते हैं। जो पुरुष आत्मस्वरूप का साक्षात् अनुभव कर लेता है वह यह समझ लेता है कि इस नानाविध सृष्टि का एक ही अधिष्ठान है जिसके अज्ञान से ही इस जगत् का प्रत्यक्ष हो रहा है। जीव अज्ञान के वश इसे ही सत्य समझ कर संसार के मिथ्या दुःखों से पीड़ित रहता है व्यक्त से अव्यक्त को लौटने के दो विभिन्न मार्गों को बताने के पश्चात् अब भगवान् अगले प्रकरण में साधकों द्वारा प्राप्त किये जा सकने वाले दो विभिन्न लक्ष्यों के भिन्नभिन्न मार्गों का वर्णन करते हैं। कोई साधक उस लक्ष्य को प्राप्त होते हैं जहाँ से संसार का पुनरावर्तन होता है तथा अन्य लक्ष्य वह है जिसे प्राप्त कर पुनः संसार को नहीं लौटना पड़ता। वे दो मार्ग कौन से हैं भगवान् कहते हैं --
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।8.22।। हे पार्थ ! जिस (परमात्मा) के अन्तर्गत समस्त भूत हैं और जिससे यह
-सम्पूर्ण (जगत्) व्याप्त है, वह परम पुरुष अनन्य भक्ति से ही प्राप्त करने
-योग्य है।।
+॥8.22॥ हे पार्थ ! जिस (परमात्मा) के अन्तर्गत समस्त भूत हैं और जिससे यह सम्पूर्ण (जगत्) व्याप्त है, वह परम पुरुष अनन्य भक्ति से ही प्राप्त करने योग्य है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे पार्थ! जिस परमात्माके अन्तर्गत सर्वभूत हैं और जिस सच्चिदानन्दघन परमात्मासे यह सब जगत् परिपूर्ण है,[५] वह सनातन अव्यक्त परम पुरुष तो अनन्यभक्तिसे ही प्राप्त होनेयोग्य है[६]॥२२॥  
+सम्बन्ध—अर्जुनके सातवें प्रश्नका उत्तर देते हुए भगवान्ने अन्तकालमें किस प्रकार मनुष्य परमात्माको प्राप्त होता है, यह बात भलीभाँति समझायी। प्रसंगवश यह बात भी कही कि भगवत्प्राप्ति न होनेपर ब्रह्मलोकतक पहुँचकर भी जीव आवागमनके चक्करसे नहीं छूटता; परंतु वहाँ यह बात नहीं कही गयी कि जो वापस न लौटनेवाले स्थानको प्राप्त होते हैं, वे किस रास्तेसे और कैसे जाते हैं तथा इसी प्रकार जो वापस लौटनेवाले स्थानोंको प्राप्त होते हैं, वे किस रास्तेसे जाते हैं। अतः उन दोनों मार्गोंका वर्णन करनेके लिये भगवान् प्रस्तावना करते हैं—
+
+[५]:जैसे वायु, तेज, जल और पृथ्वी—चारों भूत आकाशके अन्तर्गत हैं, आकाश ही उनका एकमात्र कारण और आधार है, उसी प्रकार समस्त चराचर प्राणी अर्थात् सारा जगत् परमेश्वरके ही अन्तर्गत है, परमेश्वरसे ही उत्पन्न है और परमेश्वरके ही आधारपर स्थित है तथा जिस प्रकार वायु, तेज, जल, पृथ्वी—इन सबमें आकाश व्याप्त है, उसी प्रकार यह सारा जगत् अव्यक्त परमेश्वरसे व्याप्त है, यही बात गीताके नवम अध्यायके चौथे, पाँचवें और छठे श्लोकोंमें विस्तारपूर्वक दिखलायी गयी है।
+
+[६]:सर्वाधार, सर्वान्तर्यामी, सर्वशक्तिमान्, परम पुरुष परमेश्वरमें ही सब कुछ समर्पण करके उनके विधानमें सदा परम संतुष्ट रहना और सब प्रकारसे अनन्य प्रेमपूर्वक नित्य-निरन्तर उनका स्मरण करना ही अनन्यभक्ति है। इस अनन्य-भक्तिके द्वारा साधक अपने उपास्यदेव परमेश्वरके गुण, स्वभाव और तत्त्वको भलीभाँति जानकर उनमें तन्मय हो जाता है और शीघ्र ही उनका साक्षात्कार करके कृतकृत्य हो जाता है। यही साधकका उन परमेश्वरको प्राप्त कर लेना है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥8.22॥ हे पार्थ, उस परम पुरुष को, जिसमें यह सभी जीव स्थित हैं और जीसमें यह सब कुछ ही बसा हुआ है, तुम अनन्य भक्ति से पा सकते हो ।
 </details>
 </details>
 

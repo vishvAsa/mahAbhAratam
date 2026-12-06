@@ -16,7 +16,7 @@ title = "08 अहं सर्वस्य"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते।  
 इति मत्वा भजन्ते मां बुधा भावसमन्विताः॥10.8॥
@@ -39,6 +39,7 @@ title = "08 अहं सर्वस्य"
 ॥10.8॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥10.8॥ उक्तार्थस्यानन्तरम् उदाहरण-प्रदर्शन-मुखेन प्रपञ्चनं क्रियत इत्य् अभिप्रायेणाह -- **विभूति-ज्ञानेति**।  
@@ -49,6 +50,7 @@ title = "08 अहं सर्वस्य"
 **अहं सर्वस्य** विचित्र-चिदचित्-प्रपञ्चस्य **प्रभवः** उत्पत्ति-कारणम्;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I am the 'origin', namely, the cause of originating everything in this universe consisting of wonderful sentient and non-sentient beings.
@@ -66,6 +68,7 @@ I am the 'origin', namely, the cause of originating everything in this universe 
 **सर्वं मत्त** एव **प्रवर्तते**;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 From Me proceed everything.
@@ -82,6 +85,7 @@ From Me proceed everything.
 **बुधा** ज्ञानिनो **भाव-समन्विता मां** सर्व-कल्याण-गुणान्वितं **भजन्ते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thinking thus of My sovereignty, natural and unhindered, and knowing Me as endowed with a multitude of auspicious attributes like condescension, beauty, parental affection etc., the wise or the men of knowledge worship Me with devotion endowed as I am with all auspicious attributes.
@@ -105,6 +109,7 @@ Thinking thus of My sovereignty, natural and unhindered, and knowing Me as endow
 भावो मनोवृत्ति-विशेषः; मयि स्पृहयालवो मां भजन्त इत्य् अर्थः। कथम् --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Bhava' is a particular disposition, here a loving disposition, of the mind. The meaning is that they worship Me with intense yearning of the heart. How;
@@ -121,6 +126,14 @@ Thinking thus of My sovereignty, natural and unhindered, and knowing Me as endow
 <details><summary>Govindacharya</summary>
 
 'I am the Origin of all; from Me operates everything. So do the wise comprehend Me, and with thoughts imbued with devotion, worship Me.'
+
+I am the Origin, i. e., the Cause originating all the wonderful works displayed in creation, comprised of the Intelligent and Non-intelligent objects. And everything too derives its impulses, or energies required for action, from Me.
+
+The wise are the illuminated sages (jñānis). And they comprehend Me in My native character as the Independent Lord of Creation, and as Him Who is possessed of the illustrious attributes such as Condescending Simplicity (Sau-śīlya), Beauty (Saundarya), Affection (Vātsalya) etc;
+
+The wise worship Me in such aspects. They are bhāva-samanvitāḥ. Bhāva is a certain function or attitude of the mind, when it is directed to Me in loving devotion. The wise work their minds in order that it may enter into such a mood.
+
+How?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -391,6 +404,13 @@ of that knowledge is मयि स्पॄहयालव: - desiring ME intens
 
 Page 20 of 77
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Sri Annamayya & Sri Raama-dhaas of recent past are great Prapanna-s)
+
+“I am (Bhagavaan Sri-Krishna) the origin of all beings and because of Me, everything is functioning. The wise devotees, realizing as above, worship Me (will totally Surrender to Me with absolute dedication) with all their Heart-and-Soul (Bhakthi-Bhaava, filled with devotion).
+</details>
 </details>
 
 </div>
@@ -400,98 +420,81 @@ Page 20 of 77
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥10.8॥ --,**अहं** परं ब्रह्म वासुदेवाख्यं **सर्वस्य** जगतः **प्रभवः** उत्पत्तिः।  
+॥10.8॥ --,**अहं** परं ब्रह्म वासुदेवाख्यं **सर्वस्य** जगतः **प्रभवः** उत्पत्तिः।   
 **मत्तः** एव स्थिति-नाश-क्रिया-फलोपभोग-लक्षणं विक्रियारूपं **सर्वं** जगत् **प्रवर्तते।  
 इति** एवं **मत्वा भजन्ते** सेवन्ते **मां बुधाः** अवगत-परमार्थ-तत्त्वाः; **भाव-समन्विताः** भावः भावना परमार्थ-तत्त्वाभिनिवेशः  
-तेन समन्विताः संयुक्ताः इत्य् अर्थः॥  
-किञ्च --,
-</details>
+तेन समन्विताः संयुक्ताः इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.8॥ --,**अहं** परं ब्रह्म वासुदेवाख्यं **सर्वस्य** जगतः **प्रभवः** उत्पत्तिः। **मत्तः** एव स्थितिनाशक्रियाफलोपभोगलक्षणं विक्रियारूपं **सर्वं** जगत् **प्रवर्तते। इति** एवं **मत्वा भजन्ते** सेवन्ते **मां बुधाः** अवगतपरमार्थतत्त्वाः; **भावसमन्विताः** भावः भावना परमार्थतत्त्वाभिनिवेशः तेन समन्विताः संयुक्ताः इत्यर्थः॥ किञ्च --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.8 Aham, I, the supreme Brahman called Vasudeva; am the prabhavah,
-origin; sarvasya, of all, of the whole world; sarvam, everything, the
-whole world of changes, consisting of continuance, destruction, action
-and enjoyment of the fruits of action; pravartate, moves on; mattah,
-owing to Me alone. Matva, realizing; iti, thus; the budhah, wise ones,
-the knowers of the supreme Reality; bhava-samanvitah, filled with
-fervour-bhava is the same as bhavana, meaning ardent longing for the
-supreme Reality; filled (samanvitah) with that, i.e. imbued with that;
-bhajante, adore; mam, Me. Besides,
+10.8 Aham, I, the supreme Brahman called Vasudeva; am the prabhavah, origin; sarvasya, of all, of the whole world; sarvam, everything, the whole world of changes, consisting of continuance, destruction, action and enjoyment of the fruits of action; pravartate, moves on; mattah, owing to Me alone. Matva, realizing; iti, thus; the budhah, wise ones, the knowers of the supreme Reality; bhava-samanvitah, filled with fervour-bhava is the same as bhavana, meaning ardent longing for the supreme Reality; filled (samanvitah) with that, i.e. imbued with that; bhajante, adore; mam, Me.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.8॥ किस प्रकारके अविचल योगसे युक्त हो जाता है सो कहा जाता है --, मैं
-वासुदेव नामक परब्रह्म समस्त जगत्की उत्पत्तिका कारण हूँ; और मुझसे ही यह
-स्थिति; नाश; क्रिया और कर्मफलोपभोगरूप विकारमय सारा जगत् घुमाया जा रहा
-है। इस अभिप्रायको ( अच्छी प्रकार ) समझकर भावसमन्वित -- परमार्थतत्त्वकी
-धारणासे युक्त हुए; बुद्धिमान् -- तत्त्वज्ञानी पुरुष; मुझे भजते हैं
-अर्थात् मेरा चिन्तन किया करते हैं।
+॥10.8॥ किस प्रकारके अविचल योगसे युक्त हो जाता है सो कहा जाता है --, मैं वासुदेव नामक परब्रह्म समस्त जगत्की उत्पत्तिका कारण हूँ; और मुझसे ही यह स्थिति; नाश; क्रिया और कर्मफलोपभोगरूप विकारमय सारा जगत् घुमाया जा रहा है। इस अभिप्रायको ( अच्छी प्रकार ) समझकर भावसमन्वित -- परमार्थतत्त्वकी धारणासे युक्त हुए; बुद्धिमान् -- तत्त्वज्ञानी पुरुष; मुझे भजते हैं अर्थात् मेरा चिन्तन किया करते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.8॥ कथं तावक-विभूत्य् ऐश्वर्य-ज्ञानम् उक्त-योगस्य हेतुर् इति मत्वा पृच्छति --
-**कीदृशेनेति।** उक्त-ज्ञानमाहात्म्यात् प्रतिष्ठिता भगवन्-निष्ठा
-सिद्ध्यतीत्याह -- **उच्यत इति।** प्रभवत्य् अस्माद् इति प्रभवः सर्व-प्रकृतिः
-सर्वात्मेत्याह -- **उत्पत्तिर् इति।** सर्व-ज्ञात्सर्वेश्वरान् मत्तो
-निमित्तात्स-स्थिति-नाशादि भवति मया चान्तर्यामिणा प्रेर्यमाणं सर्वं यथास्वं
-मर्यादाम् अनतिक्रम्य चेष्टते तद् आह -- **मत्त इति।** इत्थं मम सर्वात्मत्वं
-सर्व-प्रकृतित्वं सर्वेश्वरत्वं सर्वज्ञत्वं च महिमानं ज्ञात्वा मय्येव
-निष्ठावन्तो भवन्तीत्याह -- **इत्य्-एवम् इति।** संसारासारताज्ञानवतां
-भगवद्-भजने ऽधिकारं द्योतयति -- **अवगतेति।** परमार्थ-तत्त्वे पूर्वोक्त-रीत्या
-ज्ञाते प्रेमादरावभिनिवेशाख्यौ भवतस् तेन संयुक्तत्वं च भगवद्-भजने भवति
-हेतुर् इत्याह -- **भावेति।**
+॥10.8॥ कथं तावक-विभूत्य् ऐश्वर्य-ज्ञानम् उक्त-योगस्य हेतुर् इति मत्वा पृच्छति -- **कीदृशेनेति।** उक्त-ज्ञानमाहात्म्यात् प्रतिष्ठिता भगवन्-निष्ठा सिद्ध्यतीत्याह -- **उच्यत इति।** प्रभवत्य् अस्माद् इति प्रभवः सर्व-प्रकृतिः सर्वात्मेत्याह -- **उत्पत्तिर् इति।** सर्व-ज्ञात्सर्वेश्वरान् मत्तो निमित्तात्स-स्थिति-नाशादि भवति मया चान्तर्यामिणा प्रेर्यमाणं सर्वं यथास्वं मर्यादाम् अनतिक्रम्य चेष्टते तद् आह -- **मत्त इति।** इत्थं मम सर्वात्मत्वं सर्व-प्रकृतित्वं सर्वेश्वरत्वं सर्वज्ञत्वं च महिमानं ज्ञात्वा मय्येव निष्ठावन्तो भवन्तीत्याह -- **इत्य्-एवम् इति।** संसारासारताज्ञानवतां भगवद्-भजने ऽधिकारं द्योतयति -- **अवगतेति।** परमार्थ-तत्त्वे पूर्वोक्त-रीत्या ज्ञाते प्रेमादरावभिनिवेशाख्यौ भवतस् तेन संयुक्तत्वं च भगवद्-भजने भवति हेतुर् इत्याह -- **भावेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वासुदेवऩ् ऎऩप्पडुम् परप्रह्म्मागिय नाऩ् इन्द जगत्तिऱ् कॆल्लाम् कारणम्। ऎऩ्ऩिडत्तिल् ताऩ् इरुप्पु, नासम् मुदलिय कर् मत्तिऩ् पलऩ्गळागिय पोगङ्गळुडऩ् कूडिय ऎल्ला सॆयल्गळुडऩ् विगारङ्गळुडऩ् कूडिय उलगमाऩदु इरुक्किऱदु ऎऩ्ऱु इव्वाऱु अऱिन्दु परमार्त्त तत्तुवत्तै अऱिन्ददिऩाल् अदिलेये सिन्दऩैयुडऩ् अदुवागवे आगिविट्ट तत्तुवञाऩि ऎऩ्ऩैत् तॊऴु किऱाऩ् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.8॥ उपासनास्वरूपम् आह द्वाभ्याम् -- **अहम् इति।** बुधा मां
-प्रत्यग्-आत्मानम् इति मत्वा भजन्ते।  
+॥10.8॥ उपासनास्वरूपम् आह द्वाभ्याम् -- **अहम् इति।** बुधा मां प्रत्यग्-आत्मानम् इति मत्वा भजन्ते।  
 इति कथम्।  
-अहम् एव सर्वस्य जगतः प्रभव
-उत्पत्तिः।  
-मत्तो मद्-अनुग्रहं प्राप्यैव सर्वं बुद्ध्यादिकं स्व-स्वकार्याय
-प्रवर्तते।  
+अहम् एव सर्वस्य जगतः प्रभव उत्पत्तिः।  
+मत्तो मद्-अनुग्रहं प्राप्यैव सर्वं बुद्ध्यादिकं स्व-स्वकार्याय प्रवर्तते।  
 अहम् एव,जगतः कर्तान्तर्यामी चेत्य्  
-अहं-ग्रहेणात्मानमुपासीतेति भावः।
-भाव-समन्विताः भावनायुक्ताः एतच्चोत्तरार्थम्।
+अहं-ग्रहेणात्मानमुपासीतेति भावः। भाव-समन्विताः भावनायुक्ताः एतच्चोत्तरार्थम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥10.8॥ ननु कथं
-तावकविभूतियोगज्ञानेनाविकम्पयोगप्राप्तिस्तवोपासनायास्तत्प्राप्तिसाधनत्वादित्याशङ्क्य
-विभूतियोगज्ञानमहिम्ना प्राप्त्या मदुपादनया मद्गतेनाविकम्पयोगेन युज्यते
-इत्याह -- अहमिति चतुर्भिः। अहं परमात्मा वासुदेवाभिधः सर्वस्य
-ब्रह्मादिस्थावरान्तस्य प्रभवः प्रभवत्यस्मादिति प्रभवः
-प्रकृतिरभिन्ननिमित्तोपादानं मत्त एव सर्वज्ञानत्सर्वेश्वरात्सर्वं
-स्थितिनाशक्रियाफलोपभोगलक्षणं जगत्प्रवर्तते इति मत्वा वासुदेवएव सर्वात्मा
-सर्वेश्वरः सर्वज्ञः सर्वोपादानं सर्वनियन्ता भजनीय इत श्रुत्वा मननेन
-निशित्य भजन्ते सेवन्ते। के ते इत्यत आह -- बुधा अवगतसंसारतत्त्वाः।
-संसारासारज्ञानवतामेव भगवद्भजनेऽधिकार इति भावः। भावो भावना अयमेव
-भगवान्वासुदेवः परमार्थतत्त्वं इत्यभिनिवेशस्तेन सम्यक् युक्ताः।
+॥10.8॥ ननु कथं तावकविभूतियोगज्ञानेनाविकम्पयोगप्राप्तिस्तवोपासनायास्तत्प्राप्तिसाधनत्वादित्याशङ्क्य विभूतियोगज्ञानमहिम्ना प्राप्त्या मदुपादनया मद्गतेनाविकम्पयोगेन युज्यते इत्याह -- अहमिति चतुर्भिः। अहं परमात्मा वासुदेवाभिधः सर्वस्य ब्रह्मादिस्थावरान्तस्य प्रभवः प्रभवत्यस्मादिति प्रभवः प्रकृतिरभिन्ननिमित्तोपादानं मत्त एव सर्वज्ञानत्सर्वेश्वरात्सर्वं स्थितिनाशक्रियाफलोपभोगलक्षणं जगत्प्रवर्तते इति मत्वा वासुदेवएव सर्वात्मा सर्वेश्वरः सर्वज्ञः सर्वोपादानं सर्वनियन्ता भजनीय इत श्रुत्वा मननेन निशित्य भजन्ते सेवन्ते। के ते इत्यत आह -- बुधा अवगतसंसारतत्त्वाः। संसारासारज्ञानवतामेव भगवद्भजनेऽधिकार इति भावः। भावो भावना अयमेव भगवान्वासुदेवः परमार्थतत्त्वं इत्यभिनिवेशस्तेन सम्यक् युक्ताः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.8॥ यादृशेन विभूति-योगयोर् ज्ञानेनाविकम्प-योग-प्राप्तिस् तद् दर्शयति
-चतुर्भिः -- अहं परं ब्रह्म वासुदेवाख्यं सर्वस्य जगतः प्रभव
-उत्पत्ति-कारणम् उपादानां निमित्तं च।  
-स्थिति-नाशादि च सर्वं मत्त एव प्रवर्तते
-भवति।  
-मयैवान्तर्यामिणा सर्वज्ञेन सर्व-शक्तिना प्रेर्यमाणं
-स्वस्व-मर्यादाम् अनतिक्रम्य सर्वं जगत् प्रवर्तते चेष्टत इति वा।  
-इत्य्-एवं मत्वा
-बुधा विवेकेनावगत-तत्त्वाभावेन परमार्थ-तत्त्व-ग्रहण-रूपेण प्रेम्णा समन्विताः
-सन्तो मां भजन्ते।
+॥10.8॥ यादृशेन विभूति-योगयोर् ज्ञानेनाविकम्प-योग-प्राप्तिस् तद् दर्शयति चतुर्भिः -- अहं परं ब्रह्म वासुदेवाख्यं सर्वस्य जगतः प्रभव उत्पत्ति-कारणम् उपादानां निमित्तं च।  
+स्थिति-नाशादि च सर्वं मत्त एव प्रवर्तते भवति।  
+मयैवान्तर्यामिणा सर्वज्ञेन सर्व-शक्तिना प्रेर्यमाणं स्वस्व-मर्यादाम् अनतिक्रम्य सर्वं जगत् प्रवर्तते चेष्टत इति वा।  
+इत्य्-एवं मत्वा बुधा विवेकेनावगत-तत्त्वाभावेन परमार्थ-तत्त्व-ग्रहण-रूपेण प्रेम्णा समन्विताः सन्तो मां भजन्ते।
 </details>
 
 <details><summary>रामरायः - ८</summary>
@@ -529,6 +532,13 @@ bhajante, adore; mam, Me. Besides,
 <details><summary>Mahadeva Sastri</summary>
 
 I am the source of all; from Me everything evolves; thus thinking the wise worship Me, endowed with contemplation.
+
+I, the Supreme Brahman, termed Vâsudeva, am the source of the whole world. From Me [^ms_10_8_1] alone evolves the whole universe in all its changes, including existence and disappearance, action, effect and enjoyment. Thus thinking, the wise who know the Supreme Reality [^ms_10_8_2] worship Me, ardently engaged in the contemplation of the Supreme Reality.
+
+[^ms_10_8_1]: Controlled and impelled by Me as the Inner Regulator, every thing moves on in accordance with the Law.—(A.)
+[^ms_10_8_2]: It is only those who see the emptiness of the worldly life that are fit for a life of devotion to the Lord. When men know the Lord as the Self of all, the Cause of all, the Omniscient Lord of all, they become devoted to Me. The knowledge of the Supreme Reality leads to love, regard and earnestness, and these lead to devotion to the Lord.—(A.)
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -562,6 +572,32 @@ I am the source of all; from Me everything evolves; thus thinking the wise worsh
 त्वन्-निष्ठायाम् उपायः क इत्य् अपेक्षायां प्रत्यग्-अभिन्न-ब्रह्मणो ऽन्यत्र चित्त-प्रचार-विकलत्वं  
 मद्भजनपरमसाधनमित्यादिशति—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+८ ॥ मयि चित्तमिति । वृत्त्यात्मना परिणतं चित्तमित्यर्थो मदेकाकारचित्तवृत्तिरूपयोगवत्त इति यावत् । मद्भजननिमित्तेति । मम भजनं सेवा प्रीत्युत्पत्त्यनुकूलो व्यापारः मन्मूर्त्यालोकनार्चनवन्दनस्तुतिकीर्तिश्रवणादिलक्षणस्तस्य निमित्तानि चक्षुरादयो येषां त इत्यर्थः । मय्युपसंहृतसर्वकरणा इति । उपसंहारः समर्पणम् । नैतानि मदर्थानि नाहमेषामधिष्ठाता अपितु परमेश्वरभजनार्थानि स एवाधिष्ठातेति बुद्धिरिति ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+काशादेव, सर्वं स्थितिनिआशक्रियाफलोपभोगलक्षणं विक्रियारूपं जगत् प्रवर्तते मयाऽन्तर्यामिणा प्रेर्यमाणं यथास्वं मर्यादामनतिक्रम्य चेष्टते । इति इत्येवं मम सर्वात्मत्वं सर्वनिइमत्तोपादानत्वं सर्वेश्वरत्वं सर्वज्ञत्वं च मत्वा बुधा अवगतसंसाराऽसारत्वार्था जनाः, भावसमन्विताः भावो भावना परमार्थतत्त्वाऽभिनिवेशस्तेन समन्विताः संयुक्ताः, मां भजन्ते सेवन्ते । भगवद्विभूतियोगज्ञानमाहात्म्यात् प्रतिष्ठिता भगवन्निष्ठा सिद्ध्यतीति भावः ।  
+अवतरणम् — यथोक्तां भगवतो विभूतिं योगं च श्रुत्वा — अर्जुनौवाच । व्याख्या—निरस्ताशेषविशेषं निरुपाधिकं सोपाधिकञ्च सर्वात्मत्वादि भगवतो रूपं तद्धीफलं कैवल्यञ्च श्रुत्वा निरुपाधिकरूपस्य प्राकृतबुद्ध्यनवगाह्यत्वोक्तिपूर्वकं मन्दानुग्रहार्थं सर्वं बुद्धिग्राह्यं सोपाधिकं रूपं विस्तरेण श्रोतुमिच्छन् अर्जुनः सप्तभिः श्लोकैरूवाच — परं सर्वोत्कृष्टं धाम तेजोरूपं चैतन्यम् (तथा) परमं निरतिशयं पवित्रं पावनं (यत्) परं सर्वजगदुपादानं
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अहमेव सर्वस्य जगतः प्रभवः मन्वादिविभूतिरूपेणोत्पत्तिहेतुः ; मत्त एव च बुद्धिर्ज्ञानमित्यादि सर्वं प्रवर्तते; इत्येवं मद्विभूतियोगौ मत्वा सम्यगवधार्य तत एव बुधा विवेकिनः भावसमन्विताः प्रेमविशेषसहिताः सन्तो मां भजन्ते ।  
+प्रेमभजनमेव दर्शयति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अहमिति । अहं सच्चिदानंदविग्रहः सर्वस्य कार्यकारणस्य भूतजातस्य प्रभवः प्रभवति अस्मादिति प्रभवः निमित्तोपादानभूतः अस्मि । अत एव मत्तः सकाशात् सर्वं निखिलं दृष्टश्रुतं प्रवर्त्तते उत्पन्नं भवति । बुधाः सर्वत्र मत्प्राप्तिविदः इति एवं प्रकारेण मत्वा ज्ञात्वा भावसमन्विताः संतः भावेन अविद्यमानमपि विश्वं मत्सत्तया सत्यवत् भाति इति विश्वासेन समन्विताः युक्ताः भावसमन्विताः मां जगति सच्चिदानंदविग्रहं भजंते सर्वात्मत्वेन सेवंते ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+१५ ) इत्यादिना तस्यापि प्रसिद्धत्वात् ॥
 </details>
 </details>
 
@@ -577,14 +613,36 @@ I am the source of all; from Me everything evolves; thus thinking the wise worsh
 
 <details><summary>जयतीर्थः</summary>
 
-॥10.8 -- 10.10॥ ननुएतां विभूतिम् \[10।7\] इति परिज्ञातुः फलमुक्तं
-तत्किमर्थं पुनरुच्यते इत्यतस्तात्पर्यान्तरमाह -- **सन्ति** **चे**ति।
-उक्तफले विश्वासजननार्थमिति शेषः।
+॥10.8 -- 10.10॥ ननुएतां विभूतिम् \[10।7\] इति परिज्ञातुः फलमुक्तं तत्किमर्थं पुनरुच्यते इत्यतस्तात्पर्यान्तरमाह -- **सन्ति** **चे**ति। उक्तफले विश्वासजननार्थमिति शेषः।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+उक्तार्थे विश्वासोत्पादनार्थं सन्ति च तथा भजन्त इत्युच्यते "अहम् "इति । तत्र "अहं सर्वस्य प्रभवः "इत्यादिनैव मामित्यस्य सिद्धत्वात् किं पुनः "भजन्ते माम् "इत्युच्यत इत्यत आह ॥ भजन्ते मामिति ॥ मामित्यनुक्ते जीवैश्वरैक्याभिप्रायेण स्वात्मानमुद्दिश्याहमेव सर्वस्य प्रभव इत्यादि मत्वा भजन्त इति प्रतीतिः स्यात् । तन्निवृत्त्यर्थं मामित्युक्तमित्यर्थः ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 I am the source of everything; from Me everything derives its activity (from Me everything proceeds); having understood this the wise full of devotion worship Me.
+
+V. Everything……activity from Me: for accomplishing what is desired and for avoiding what is undesirable. From Me everything proceeds: dissolution and other states of the world are in My power. Bhâva: the mind; devotion. Worship, with leaves, flowers and other offerings and by contemplation. Worship Me, Me, the object of worship could be easily supplied from the first half, but the use of the objective case 'Me' specially in the latter half is intended to prevent the mistake that Iswara and Jiva are one. For in the absence of 'Me' in the latter half now referring to Krishna the Lord the worshipper may be taken to be referred to by the first person pronouns in the first half, i.e., the sense would be: the wise full of devotion worship with this understanding (every one saying),? 'I am the source of all, everything proceeds from me.' Now the use of Me in the latter half prevents the mistake and shows the first person in the earlier half refers to Sri Krishna. (8.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ फलमुक्तमिति ॥ ‘योगेन युज्यते’ इत्यविकम्प-योगावाप्तिरूपं फलमुक्तमित्यर्थः । पुनरिति ॥ ‘बुद्धियोगं ददामि’, ‘तमो नाशयामि’ इति च फलं परिज्ञातुः पुनरुच्यत इत्यर्थः । तात्पर्यान्तरं न फलोक्तौ तात्पर्यम्, येन पुनरुक्तिः स्यात् । किन्तूक्तफले विश्वासजननार्थं ‘सन्ति भजन्तः केचित्’ इत्यर्थप्रतिपादने तात्पर्यमिति तात्पर्यान्तरमित्यर्थः ॥
+
+उक्तफले विश्वासजननार्थं ‘सन्ति च तथा भजन्तः केचित्’ इत्युच्यते– अहमित्यादिना ॥ ‘प्रभवसत्ताप्रतीत्यादिकारणत्वात् प्रभवभोक्तृत्वाच्च प्रभवः’ इति सप्तम**भाष्यम्** । ‘प्रभवत्यस्मात्’ इति प्रभव उत्पादक इति वा, प्रवर्तते स्वस्वव्यापारेषु । ‘प्रलयादिरपि मत्त एव’ इत्यप्युप-लक्ष्यते । ‘माम्’ इत्यनुक्तेर् जीवेश्वरैक्याभिप्रायेण स्वात्मानमुद्दिश्य ‘अहमेव सर्वस्य प्रभवः’ इत्यादि मत्वा भजन्त इति प्रतीतिः स्यात्, तन्निवृत्त्यर्थम् ‘अहं सर्वस्य प्रभवः’ इत्यादिनैव ‘माम्’ इति सिद्धावपि, पुनः ‘माम्’ इत्युक्तम् । बुधा अवगतभगवत्तत्त्वाः । भावसमन्विता भक्त्या समुपेताः ॥ ८ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" भजन्ते माम् " इत्यनेन जीवेश्वरैक्यशंकां निवर्तयति ॥ ८ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अहं वासुदेवः परं ब्रह्म सर्वस्य जगतः प्रभवः उत्पत्तिकारणम्, स्थितिनशादिकं च सर्वं मत्त एव प्रवर्तते मयैवान्तर्यामिणा सर्वज्ञेन सर्वशक्तिना प्रेर्यमाणं स्वस्य मर्यादामनतिक्रम्य सर्वं प्रवर्तते चेष्टत इति च' इति एवं मत्वा, बुधाः विवेकिनोऽवगततत्त्वाः, भावेन = अविच्छिन्नप्रेमप्रवाहेण समन्विताः मां भजन्ते। प्रेमप्रवाहपूर्वकोक्तैश्वर्यज्ञानमेवोत्कृष्टं भजनमिति भावः। प्रेमपूर्वकं भजनमेव विवृणोति - मदिति॥
 </details>
 </details>
 
@@ -635,36 +693,12 @@ I am the source of everything; from Me everything derives its activity (from Me 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.8 -- 10.10॥ विभूतियोगज्ञानविपाकरूपभक्तिविवृद्धिं दर्शयति चतुर्भिः
-पुमर्थरूपैः अहमित्यादिभिः -- अहं सर्वस्य प्रभव इत्यादि।
-विश्वोत्पादकत्वप्रवर्त्तकत्वरूपस्वयोगविभूतिस्वरूपाविष्करणं इत्येवं मम
-योगं विभूतिं च भगवन्मार्गीयाचार्योपदेशद्वारा मयि भावो भक्तिस्तया
-समन्विता मां सेवन्ते बुधाः। एते च माहात्म्यज्ञानपूर्वकभक्तिमन्तो
-भगवत्सेवकाः स्वरूपतो निर्दिश्यन्ते भगवन्मार्गीया उद्धवादय इव। मच्चित्ता
-इति मदर्पितान्तःकरणाः। मद्गतप्राणा इति -- प्राणशब्द इन्द्रियप्राणवाचक
-इति मदर्पितेन्द्रियप्राणाः मयि सततं युक्ता देहेनेति; समर्पितदेहाः आत्मना
-वा भगवति सततं युक्ताः अयमेव ब्रह्मसम्बन्धः भगवते कृष्णाय
-दारागारपुत्राप्त -- इतिवाक्यात्आत्मना सह तत्तदीहापराणि
-देहेन्द्रियप्राणान्तःकरणानि तद्धर्मांश्च समर्पयित्वा स्वयं दासभूता
-नित्यं भगवन्तं भजन्ते सेवामार्गप्रकारेण सेवन्ते; न पूजाडम्बरेणेति;
-सेवायां स्थितिस्तेषामुक्तासेवायां वा कथायां वा इति भक्तिवर्द्धिन्यां
-कथायां च स्थितिमाह -- परस्परं बोधयन्तः कथयन्तश्च मां इति। तदपि नित्यं; न
-तु नैमित्तिकम्। तथैव च तुष्यन्ति मनउत्सवादिषु च रमन्ति अनुकरणेन वा
-क्रीडन्ति तथाभूतानां तेषां प्रीतिपूर्वकं
-पुष्टिमर्यादानुकूलापरानुरक्तिरीश्वरे सर्वात्मना प्रीतिस्तत्पूर्वकं भजतां
-सेवतां -- अनेनचेतस्तत्प्रवणं सेवा इति मानसीस्वरूपमुक्तं -- तेषामेव
-बुद्धियोगं विपाकदशामापन्नं ददामि येन ते मां पुरुषोत्तमं उप समीप एव
-प्राप्ता भवन्ति। इत्थं तेषां निर्गुणमुक्तिर्भावितया सूचिता।
+॥10.8 -- 10.10॥ विभूतियोगज्ञानविपाकरूपभक्तिविवृद्धिं दर्शयति चतुर्भिः पुमर्थरूपैः अहमित्यादिभिः -- अहं सर्वस्य प्रभव इत्यादि। विश्वोत्पादकत्वप्रवर्त्तकत्वरूपस्वयोगविभूतिस्वरूपाविष्करणं इत्येवं मम योगं विभूतिं च भगवन्मार्गीयाचार्योपदेशद्वारा मयि भावो भक्तिस्तया समन्विता मां सेवन्ते बुधाः। एते च माहात्म्यज्ञानपूर्वकभक्तिमन्तो भगवत्सेवकाः स्वरूपतो निर्दिश्यन्ते भगवन्मार्गीया उद्धवादय इव। मच्चित्ता इति मदर्पितान्तःकरणाः। मद्गतप्राणा इति -- प्राणशब्द इन्द्रियप्राणवाचक इति मदर्पितेन्द्रियप्राणाः मयि सततं युक्ता देहेनेति; समर्पितदेहाः आत्मना वा भगवति सततं युक्ताः अयमेव ब्रह्मसम्बन्धः भगवते कृष्णाय दारागारपुत्राप्त -- इतिवाक्यात्आत्मना सह तत्तदीहापराणि देहेन्द्रियप्राणान्तःकरणानि तद्धर्मांश्च समर्पयित्वा स्वयं दासभूता नित्यं भगवन्तं भजन्ते सेवामार्गप्रकारेण सेवन्ते; न पूजाडम्बरेणेति; सेवायां स्थितिस्तेषामुक्तासेवायां वा कथायां वा इति भक्तिवर्द्धिन्यां कथायां च स्थितिमाह -- परस्परं बोधयन्तः कथयन्तश्च मां इति। तदपि नित्यं; न तु नैमित्तिकम्। तथैव च तुष्यन्ति मनउत्सवादिषु च रमन्ति अनुकरणेन वा क्रीडन्ति तथाभूतानां तेषां प्रीतिपूर्वकं पुष्टिमर्यादानुकूलापरानुरक्तिरीश्वरे सर्वात्मना प्रीतिस्तत्पूर्वकं भजतां सेवतां -- अनेनचेतस्तत्प्रवणं सेवा इति मानसीस्वरूपमुक्तं -- तेषामेव बुद्धियोगं विपाकदशामापन्नं ददामि येन ते मां पुरुषोत्तमं उप समीप एव प्राप्ता भवन्ति। इत्थं तेषां निर्गुणमुक्तिर्भावितया सूचिता।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.8॥ एवं ज्ञानिनो भक्तियुक्तत्वं विशदयति -- अहमिति चतुर्भिः। अहं
-सर्वस्य जगतः प्रभव उत्पत्तिस्थानं; सर्वं जगत् मत्तःबुद्धिर्ज्ञानं
-\[10।4\] इत्यादिरीत्या भृग्वाद्युक्तधर्मादिरीत्या च प्रवर्तते;
-मत्क्रीडार्थकभावयुक्तं भवतीत्यर्थः। भावंसमन्विताः मत्सेवनैकप्रयत्नवन्तः
-सन्तो बुधाः पण्डिता विवेकिनः; इति अमुना प्रकारेण क्रीडात्मकतया
-प्रकटीभूतरूपं मां भजन्ते सेवन्ते।
+॥10.8॥ एवं ज्ञानिनो भक्तियुक्तत्वं विशदयति -- अहमिति चतुर्भिः। अहं सर्वस्य जगतः प्रभव उत्पत्तिस्थानं; सर्वं जगत् मत्तःबुद्धिर्ज्ञानं \[10।4\] इत्यादिरीत्या भृग्वाद्युक्तधर्मादिरीत्या च प्रवर्तते; मत्क्रीडार्थकभावयुक्तं भवतीत्यर्थः। भावंसमन्विताः मत्सेवनैकप्रयत्नवन्तः सन्तो बुधाः पण्डिता विवेकिनः; इति अमुना प्रकारेण क्रीडात्मकतया प्रकटीभूतरूपं मां भजन्ते सेवन्ते।
 </details>
 </details>
 
@@ -674,11 +708,58 @@ I am the source of everything; from Me everything derives its activity (from Me 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.8॥ यथा च विभूतियोगयोर्ज्ञानेन सम्यग्ज्ञानावाप्तिस्तद्दर्शयति **--
-अहमित्यादिचतुर्भिः।** अहं सर्वस्य जगतः प्रभवो
-भृग्वादिरूपविभूतिद्वारेणोत्पत्तिहेतुः। मत्त एव चास्य
-सर्वस्यबुद्धिर्ज्ञानमसंमोहः इत्यादि सर्वं प्रवर्तत इति; एवं मत्वाऽवबुध्य
-बुधा विवेकिनो भावसमन्विताः प्रीतियुक्ता मां भजन्ते।
+॥10.8॥ यथा च विभूतियोगयोर्ज्ञानेन सम्यग्ज्ञानावाप्तिस्तद्दर्शयति **-- अहमित्यादिचतुर्भिः।** अहं सर्वस्य जगतः प्रभवो भृग्वादिरूपविभूतिद्वारेणोत्पत्तिहेतुः। मत्त एव चास्य सर्वस्यबुद्धिर्ज्ञानमसंमोहः इत्यादि सर्वं प्रवर्तत इति; एवं मत्वाऽवबुध्य बुधा विवेकिनो भावसमन्विताः प्रीतियुक्ता मां भजन्ते।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तत्र महैश्वर्य-लक्षणां विभूतिम् आह अहं सर्वस्य प्राकृताप्राकृत-वस्तु-मात्रस्य प्रभवः उत्पत्ति-प्रादुर्भावयोर् हेतुः । मत्त एवान्तर्यामि-स्वरूपात् सर्वं जगत् प्रवर्तते चेस्टते । तथा मत्त एव नारदाद्य्-अवतरात्मकात् सर्वं भक्ति-ज्ञान-तपः-कर्मादिकं साधनं तत् तत् साध्यं च प्रवृत्तं भवति । ऐकान्तिक-भक्ति-लक्षणं योगम् आह इति मत्वा आस्तिक्यतो ज्ञानेन निश्चित्य इत्य् अर्थः । भावो दास्य-सख्यादिस् तद्-युक्ताः ॥८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ चतुःश्लोक्या परमैकान्तिनां भक्तिं ब्रुवन् तस्या जनकं पोषकं चात्म-याथात्म्यं तावद् आह अहम् इति । स्वयं भगवान् कृष्णो ऽहं सर्वस्यास्य विधि-रुद्र-प्रमुखस्य प्रपञ्चस्य प्रभवो हेतुः । एवम् एवाथर्वसु पठ्यते - यो ब्रह्माणं विदधाति पूर्वं यो वै वेदांश् च गापयति स्म कृष्णः [ग्तु १।२२] इति । अथ पुरुषो ह वै नारायणो ऽकामयत प्रजाः सृजये इत्य् उपक्रम्य नारायणाद् ब्रह्मा जायते नारायणात् प्रजापतिः प्रजायते नारायणाद् इन्द्रो जायते नारायणाद् अष्टौ वसवो जायन्ते नारायणाद् एकादश रुद्रा जायन्ते नारायणाद् द्वादशादित्याः इत्य् आदि । एष नारायणः कृष्णो बोध्यः ब्रह्मण्यो देवकी-पुत्रः इत्य् आद्य्-उत्तर-पाठात् । तद् आहुः - एको वै नारायण आसीन् न ब्रह्मा न ईशानो नापो नागी समौ नेमे द्याव्-आपृथिवी न नक्षत्राणि न सूर्यः स एकाकी न रमते तस्य ध्यानान्तःस्थस्य यत्र छान्दोगैः क्रियमाणाष्टकादि-सञ्ज्ञका स्तुति-स्तोमः स्तोमम् उच्यते इत्य् आद्य् उपक्रम्य प्रधानादि-सृष्टिम् अभिधायाथ पुनर् एव नारायणः सो ऽन्यत् कामो मनसा ध्यायत तस्य ध्यानातःस्थस्य तल्-ललाटात्त्रक्ष्यः शूलपाणिः पुरुषो ऽजायत बिभ्रच् छ्रियं सत्यं ब्रह्मचर्यं तपो-वैराग्यम् इति । तत्र चतुर्-मुखो जायते इत्य् आदि च । ऋक्षु च यं कामये तं तम् उग्रं कृष्णोमि तं ब्रह्माणं तम् ऋषिं तं सुमेधसम् इत्य् आदि । मोक्ष-धर्मे च -
+
+प्रजापतिं च रुद्रं चाप्य् अहम् एव सृजामि वै ।  
+तौ हि मां विजानीतो मम माया-विमोहितौ ॥ इति ।
+
+वाराहे च - नारायणः परो देवस् तस्माज् जातश् चतुर्मुखः । तस्माद् रुद्रो ऽभवद् देवः स च सर्वज्ञतां गतः ॥ इति ।
+
+मद्-अन्य-निखिल-नियन्ता चाहम् इत्य् उक्तम् । इति मत्वा ममेदृशत्वं सद्-गुरु-मुखान् निश्चित्य भावेन प्रेम्णा समन्विताः सन्तो बुधा मां भजन्ते ॥८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+उक्तविभूतियाथात्म्यज्ञानिनां भक्त्युद्रेकं दर्शयति-अहमिति । अहं जिज्ञास्यभूतजगज्जन्मादिलक्षणलक्षितपरब्रह्मस्वरूपः सर्वस्य ब्रह्मादिस्थावरान्तस्य जगतः प्रभव उत्पत्तिकारणम् । मत्त एवास्य सर्वं देवमनुष्यादिलोकगमनागमनं वृद्धिह्रासादिकं प्रवर्तते, इत्येवं मत्वा बुधा यथावदवबोधयुक्ता भावसमन्विताः प्रवृद्धप्रेमप्रवाहा मां निरतिशयप्रीतिविषयं भजन्ते ।  
+म० टी०-यादृशेन विभूतियोगयोर्ज्ञानेनाविकम्पयोगप्राप्तिस्तद्दर्शयति चतुर्भिः-अहमिति । अहं परं ब्रह्म वासुदेवाख्यं सर्वस्य जगतः प्रभव उत्पत्तिकारणमुपादानं निमित्तं च स्थितिशानादि च सर्वं मत्त एव प्रवर्तते भवति, मयैवान्तर्यामिणा सर्वज्ञेन सर्वशक्तिना प्रेर्यमाणं स्वस्वमर्यादामनतिक्रम्य सर्वं जगत्प्रवर्तते चेष्टत इति वा । इत्येवं मत्वा बुधा विवेकेनावगततत्त्वाः भावेन परमार्थतत्त्वग्रहरूपेण प्रेम्णा समन्विताः सन्तो मां भजन्ते ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+स्वभजनप्रकारमत्र निर्दिशति । सर्वस्यापि जगतः प्रभवः उत्पत्तिकारणं अहमेव । अत एव मत्त एव सर्वमपि सृष्टिस्थितिप्रलयादिकं प्रवर्तते । इति भाव-समन्विताः सद्भावनायुक्ता बुधा ज्ञानिनः मत्वा ज्ञात्वा
+
+मां भजंते सेवंते । ज्ञानिनां परमात्मभजनप्राकरमेवं निर्दिशति शरणगीता आपूर्य नामामृतमेव सूक्तौ नेत्रे समापूर्य तदीयमूर्तिम् । चित्ते समापूर्य तदीयसंस्मृतिं श्रोत्रे समापूर्य तदीयकीर्तिम् । तथा द्विरेफोऽस्मि भवत्पदाब्जनिष्यन्दमग्नो गुरुसङ्गमार्य । इति । एवं सर्वेन्द्रियेष्वपि परमात्मसंपर्कमेव परिकल्प्य तदारामास्तन्निष्ठा एव निवसंति ज्ञानिनः ॥ ८ ॥
+
+मच्चित्ता मद्गतप्राणा बोधयंतः परस्परम् ।  
+कथयंतश्च मां नित्यं तुष्यंति च रमंति च ॥ ९ ॥
+
+मच्चित्तः मय्येव चित्तं येषां ते मद्ध्यानासक्ताः मद्गतप्राणाः मां गताः प्राणा येषां ते । तादृशः परस्परं बोधयंतः मदीयं वैभवं ज्ञापयंतः तदनुगुणं मां कथयंतश्च मद्विषयिकां कथामेव कुर्वंतश्च तुष्यंति संतुष्टा निवसंति देहेऽस्मिन् तस्मिन्नेव परमात्मनि रमंति च । शरणगीता सद्भक्तानामानंन्दमेवं वर्णयति । संतुष्य वार्ताश्रवणेन शंभोस्तथैव कृत्वा शिवकीर्तनं च । तथा विचिन्त्यैव विना श्रमेण तथैव कुर्वंश्च तदीयसेवाम् । विस्तीर्य पूजां च यथोक्तरीत्या स्वतन्त्रमूर्वे गुरुसिद्धलिङ्ग । शिवं शरण्यं ह्यनुचिंत्य नित्यं तदीयवस्तूनि तदीयवर्गे । समर्प्य भक्त्या भवदेकनिष्ठः शिवः स्वयंभूत इहैव भक्तः । इति । एवं शिवस्य वार्ताश्रवणेन शिवकीर्तनेन शिवचिंतनेन शिवार्चनेन शिवसंबन्धीनि वस्तूनि शिवभक्तेभ्यः समर्प्य शिवैकनिष्ठया व्यवहरन् मानवः शिव एव भवेन्नान्यथेति दृढं विश्वासमभिव्यञ्जंति शरणाः ॥ ९ ॥
+</details>
 
 </details>
 
@@ -714,24 +795,38 @@ I am the source of everything; from Me everything derives its activity (from Me 
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.8 अहम् I; सर्वस्य of all; प्रभवः the source; मत्तः from Me; सर्वम्
-everything; प्रवर्तते evolves; इति thus; मत्वा understanding; भजन्ते
-worship; माम् Me; बुधाः the wise; भावसमन्विताः endowed with meditation.
-Commentary Waves originate in water; depend on water and dissolve in water. The only support for the waves is water. Even so the only support for the whole world is the Lord. Realising this; feeling the omnipresence of the Lord; the wise worship Him with devotion and affection in all places. The Supreme is the same in all countries and at all times. He is the material and the efficient cause.As Mulaprakriti or Avyaktam the Lord is the source of all forms. The Lord is the primum mobile. He gazes at His Sakti (creative power) and the whole world evolves and the forms move. The worldly man who has neither sharp nor subtle intellect beholds the changing forms only through the fleshly eyes. He has no idea of the Indwelling Presence; the substratum; the allpervading intelligence or the blissful consciousness. He is allured by the passing forms. He fixes his hopes and joy on these transitory forms. He lives and exerts for them. He rejoices when he gets a wife and children. If these forms pass away he is drowned in sorrow. But the wise ones constantly dwell in the Supreme; the source and the life of all;
-and enjoy the eternal bliss of the immortal; inner Self; their own nondual Atman; albeit all these forms around them change and pass away.
-They are steadfast in Yoga. They are endowed with unshakable Yoga. They are enthroned in Yoga. They worship the Supreme in contemplation and enjoy the indescribable bliss of Nirvikalpa Samadhi.Para Brahman; known as Vaasudeva; is the source of the whole world. From Him alone evolves the whole world with all its changes; viz.; existence (Sthiti);
-destruction (Nasa); action (Kriya); fruit (Phala) and enjoyment (Bhoga).
-Understanding thus; the wise adore the Supreme Being and engage themselves in profound meditation on the Absolute. (Cf.IX.10)
+10.8 अहम् I; सर्वस्य of all; प्रभवः the source; मत्तः from Me; सर्वम् everything; प्रवर्तते evolves; इति thus; मत्वा understanding; भजन्ते worship; माम् Me; बुधाः the wise; भावसमन्विताः endowed with meditation. Commentary Waves originate in water; depend on water and dissolve in water. The only support for the waves is water. Even so the only support for the whole world is the Lord. Realising this; feeling the omnipresence of the Lord; the wise worship Him with devotion and affection in all places. The Supreme is the same in all countries and at all times. He is the material and the efficient cause.As Mulaprakriti or Avyaktam the Lord is the source of all forms. The Lord is the primum mobile. He gazes at His Sakti (creative power) and the whole world evolves and the forms move. The worldly man who has neither sharp nor subtle intellect beholds the changing forms only through the fleshly eyes. He has no idea of the Indwelling Presence; the substratum; the allpervading intelligence or the blissful consciousness. He is allured by the passing forms. He fixes his hopes and joy on these transitory forms. He lives and exerts for them. He rejoices when he gets a wife and children. If these forms pass away he is drowned in sorrow. But the wise ones constantly dwell in the Supreme; the source and the life of all; and enjoy the eternal bliss of the immortal; inner Self; their own nondual Atman; albeit all these forms around them change and pass away. They are steadfast in Yoga. They are endowed with unshakable Yoga. They are enthroned in Yoga. They worship the Supreme in contemplation and enjoy the indescribable bliss of Nirvikalpa Samadhi.Para Brahman; known as Vaasudeva; is the source of the whole world. From Him alone evolves the whole world with all its changes; viz.; existence (Sthiti); destruction (Nasa); action (Kriya); fruit (Phala) and enjoyment (Bhoga). Understanding thus; the wise adore the Supreme Being and engage themselves in profound meditation on the Absolute. (Cf.IX.10)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am the source of all, everything is produced out of Me, knowing thus the wise worship Me with devotion.
+
+How through the knowledge of (this) glory and power (of the Lord) complete realization is attained, is being shown in four verses beginning with: I am etc. I am the source of all the world through My glories, Brighu and others; everything, viz., discrimination, knowledge, non-delusion, etc., of the world is produced out of Me—knowing, realizing, thus the wise, the discriminative, worship Me with devotion, with love.
 </details>
 
 <details><summary>Telang</summary>
 
 The wise, full of love, worship me, believing that I am the origin of all, and that all moves on through me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+l am the origin of all, from Me everything evolves;—thus thinking the wise worship Me with loving consciousness.
+
+> *Note:* Loving consciousness—of the One Self in all.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I am the Generator of all; all evolves from Me; understanding thus, the wise adore Me in rapt emotion.(8)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I am the Generator of all; all evolves from Me; understanding thus, the wise adore Me in rapt emotion. (8)
+
+**अहं** I; **सर्वस्य** of all; **प्रभवः** the generator; **मत्तः** from me; **सर्वे**all; **प्रवर्तते** evolves; **इति** thus; **मत्वा** having thought; **भजंते** worship; **मां** me; **बुधाः** the wise; **भावसमन्विताः = भावेन समन्विताः** with emotion, endowed.
 </details>
 </details>
 
@@ -742,64 +837,34 @@ The wise, full of love, worship me, believing that I am the origin of all, and t
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.8।। मैं संसारमात्रका प्रभव (मूलकारण) हूँ, और मुझसे ही सारा संसार
-प्रवृत्त हो रहा है अर्थात् चेष्टा कर रहा है -- ऐसा मेरेको मानकर मेरेमें
-ही श्रद्धा-प्रेम रखते हुए बुद्धिमान् भक्त मेरा ही भजन करते हैं -- सब
-प्रकारसे मेरे ही शरण होते हैं।
+॥10.8॥ मैं संसारमात्रका प्रभव (मूलकारण) हूँ, और मुझसे ही सारा संसार प्रवृत्त हो रहा है अर्थात् चेष्टा कर रहा है -- ऐसा मेरेको मानकर मेरेमें ही श्रद्धा-प्रेम रखते हुए बुद्धिमान् भक्त मेरा ही भजन करते हैं -- सब प्रकारसे मेरे ही शरण होते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.8।।***व्याख्या --***\[पूर्व श्लोककी बात ही इस श्लोकमें कही गयी है।
-**'अहं सर्वस्य प्रभवः'** में **'सर्वस्य'** भगवान्की विभूति है अर्थात्
-देखने, सुनने, समझनेमें जो कुछ आ रहा है, वह सब-की-सब भगवान्की विभूति ही
-है। **'मत्तः सर्वं प्रवर्तते'** में **'मत्तः'** भगवान्का योग (प्रभाव)
-है, जिससे सभी विभूतियाँ प्रकट होती हैं। सातवें, आठवें और नवें अध्यायमें
-जो कुछ कहा गया है, वह सबकासब इस श्लोकके पूर्वार्धमें आ गया है। \]  
+॥10.8॥***व्याख्या --***\[पूर्व श्लोककी बात ही इस श्लोकमें कही गयी है। **'अहं सर्वस्य प्रभवः'** में **'सर्वस्य'** भगवान्की विभूति है अर्थात् देखने, सुनने, समझनेमें जो कुछ आ रहा है, वह सब-की-सब भगवान्की विभूति ही है। **'मत्तः सर्वं प्रवर्तते'** में **'मत्तः'** भगवान्का योग (प्रभाव) है, जिससे सभी विभूतियाँ प्रकट होती हैं। सातवें, आठवें और नवें अध्यायमें जो कुछ कहा गया है, वह सबकासब इस श्लोकके पूर्वार्धमें आ गया है। \]  
   
-**'अहं सर्वस्य प्रभवः' --** मानस, नादज, बिन्दुज, उद्भिज्ज, जरायुज,
-अण्डज, स्वेदज अर्थात् जड-चेतन, स्थावर-जङ्गम यावन्मात्र जितने प्राणी होते
-हैं, उन सबकी उत्पत्तिके मूलमें परमपिता परमेश्वरके रूपमें मैं ही हूँ
-**(टिप्पणी प₀ 543)**।
+**'अहं सर्वस्य प्रभवः' --** मानस, नादज, बिन्दुज, उद्भिज्ज, जरायुज, अण्डज, स्वेदज अर्थात् जड-चेतन, स्थावर-जङ्गम यावन्मात्र जितने प्राणी होते हैं, उन सबकी उत्पत्तिके मूलमें परमपिता परमेश्वरके रूपमें मैं ही हूँ **(टिप्पणी प॰ 543)**।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.8।। व्यष्टि और समष्टि में जो भेद है वह उन उपाधियों के कारण है;
-जिनके माध्यम से एक ही सनातन; परिपूर्ण सत्य प्रकट होता है। इन दो उपाधियों
-के कारण ब्रह्म को ही क्रमश जीव और ईश्वर भाव प्राप्त होते हैं जैसे एक ही
-विद्युत् शक्ति बल्ब और हीटर में क्रमश प्रकाश और ताप के रूप में व्यक्त
-होती है। स्वयं विद्युत् में न प्रकाश है और न उष्णता। इसी प्रकार स्वयं
-परमात्मा में न ईश्वर भाव है और न जीव भाव। जो पुरुष इसे तत्त्वत जानता है
-वह अविकम्प योग के द्वारा ब्रह्मनिष्ठता को प्राप्त होता है। एक कुम्भकार
-कुम्भ बनाने के लिए सर्वप्रथम घट के निर्माण के उपयुक्त लचीली मिट्टी तैयार
-करता है। तत्पश्चात् उस मिट्टी के गोले को चक्र पर रखकर घटाकृति में
-परिवर्तित करता है। तीसरी अवस्था में घट को सुखाकर उसे चमकीला किया जाता है
-और चौथी अवस्था में उस तैयार घट को पकाकर उस पर रंग लगाया जाता है। घट
-निर्माण की इस क्रिया में मिट्टी निश्चय ही कह सकती है कि वह घट का प्रभव
-स्थान है। चार अवस्थाओं में घट का जो विकास होता है; उसका भी अधिष्ठान
-मिट्टी ही थी; न कि अन्य कोई वस्तु। यह बात सर्वकालीन घटों के सम्बन्ध में
-सत्य है। किसी भी घट की उत्पत्ति; वृद्धि और विकास उसके उपादान कारणभूत
-मिट्टी के बिना नहीं हो सकता। इसी प्रकार एक ही चैतन्यस्वरूप परमात्मा;
-ईश्वर और जीव के रूप में प्रतीत होता है। जिस पुरुष ने विवेक के द्वारा
-व्यष्टि और समष्टि के इस सूक्ष्म भेद को समझ लिया है; वही पुरुष अपने मन को
-बाह्य जगत् से निवृत्त करके इन दोनों के अधिष्ठान स्वरूप आत्मा में स्थिर
-कर सकता है। मन के इस भाव को ही यहाँ इस अर्थपूर्ण शब्द भावसमन्विता के
-द्वारा दर्शाया गया है। प्रेम या भक्ति का मापदण्ड है पुरुष की अपनी प्रिय
-वस्तु के साथ तादात्म्य करने की क्षमता। संक्षेपत; प्रेम की परिपूर्णता इस
-तादात्म्य की पूर्णता में है। जब एक भक्त स्वयं यह अनुभव कर लेता है कि एक
-परमात्मा ही समष्टि और व्यष्टि की अन्तकरण की उपाधियों के माध्यम से मानो
-ईश्वर और जीव बन गया है; तब वह पराभक्ति को प्राप्त भक्त कहा जाता है। जिस
-भक्ति के विषय में पूर्व श्लोक में केवल एक संकेत ही किया गया था; उसी को
-यहाँ क्रमबद्ध करके एक साधना का रूप दिया गया है; जिसके अभ्यास से
-उपर्युक्त ज्ञान प्रत्येक साधक का अपना निजी और घनिष्ट अनुभव बन सकता है।
+॥10.8॥ व्यष्टि और समष्टि में जो भेद है वह उन उपाधियों के कारण है; जिनके माध्यम से एक ही सनातन; परिपूर्ण सत्य प्रकट होता है। इन दो उपाधियों के कारण ब्रह्म को ही क्रमश जीव और ईश्वर भाव प्राप्त होते हैं जैसे एक ही विद्युत् शक्ति बल्ब और हीटर में क्रमश प्रकाश और ताप के रूप में व्यक्त होती है। स्वयं विद्युत् में न प्रकाश है और न उष्णता। इसी प्रकार स्वयं परमात्मा में न ईश्वर भाव है और न जीव भाव। जो पुरुष इसे तत्त्वत जानता है वह अविकम्प योग के द्वारा ब्रह्मनिष्ठता को प्राप्त होता है। एक कुम्भकार कुम्भ बनाने के लिए सर्वप्रथम घट के निर्माण के उपयुक्त लचीली मिट्टी तैयार करता है। तत्पश्चात् उस मिट्टी के गोले को चक्र पर रखकर घटाकृति में परिवर्तित करता है। तीसरी अवस्था में घट को सुखाकर उसे चमकीला किया जाता है और चौथी अवस्था में उस तैयार घट को पकाकर उस पर रंग लगाया जाता है। घट निर्माण की इस क्रिया में मिट्टी निश्चय ही कह सकती है कि वह घट का प्रभव स्थान है। चार अवस्थाओं में घट का जो विकास होता है; उसका भी अधिष्ठान मिट्टी ही थी; न कि अन्य कोई वस्तु। यह बात सर्वकालीन घटों के सम्बन्ध में सत्य है। किसी भी घट की उत्पत्ति; वृद्धि और विकास उसके उपादान कारणभूत मिट्टी के बिना नहीं हो सकता। इसी प्रकार एक ही चैतन्यस्वरूप परमात्मा; ईश्वर और जीव के रूप में प्रतीत होता है। जिस पुरुष ने विवेक के द्वारा व्यष्टि और समष्टि के इस सूक्ष्म भेद को समझ लिया है; वही पुरुष अपने मन को बाह्य जगत् से निवृत्त करके इन दोनों के अधिष्ठान स्वरूप आत्मा में स्थिर कर सकता है। मन के इस भाव को ही यहाँ इस अर्थपूर्ण शब्द भावसमन्विता के द्वारा दर्शाया गया है। प्रेम या भक्ति का मापदण्ड है पुरुष की अपनी प्रिय वस्तु के साथ तादात्म्य करने की क्षमता। संक्षेपत; प्रेम की परिपूर्णता इस तादात्म्य की पूर्णता में है। जब एक भक्त स्वयं यह अनुभव कर लेता है कि एक परमात्मा ही समष्टि और व्यष्टि की अन्तकरण की उपाधियों के माध्यम से मानो ईश्वर और जीव बन गया है; तब वह पराभक्ति को प्राप्त भक्त कहा जाता है। जिस भक्ति के विषय में पूर्व श्लोक में केवल एक संकेत ही किया गया था; उसी को यहाँ क्रमबद्ध करके एक साधना का रूप दिया गया है; जिसके अभ्यास से उपर्युक्त ज्ञान प्रत्येक साधक का अपना निजी और घनिष्ट अनुभव बन सकता है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.8।। मैं ही सबका प्रभव स्थान हूँ; मुझसे ही सब (जगत्) विकास को
-प्राप्त होता है, इस प्रकार जानकर बुधजन भक्ति भाव से युक्त होकर मुझे ही
-भजते हैं।।
+॥10.8॥ मैं ही सबका प्रभव स्थान हूँ; मुझसे ही सब (जगत्) विकास को प्राप्त होता है, इस प्रकार जानकर बुधजन भक्ति भाव से युक्त होकर मुझे ही भजते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+मैं वासुदेव ही सम्पूर्ण जगत्की उत्पत्तिका कारण हूँ और मुझसे ही सब जगत् चेष्टा करता है—इस प्रकार समझकर[१_८] श्रद्धा और भक्तिसे युक्त बुद्धिमान् भक्तजन मुझ परमेश्वरको ही निरन्तर भजते हैं[२_८]॥८॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.8॥ मैं ही सब कुछ का आरम्भ हूँ, मुझ से ही सबकुछ चलता है । यह मान कर बुद्धिमान लोग पूर्ण भाव से मुझे भजते हैं ।
 </details>
 </details>
 

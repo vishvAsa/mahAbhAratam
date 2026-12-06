@@ -16,7 +16,7 @@ title = "23 उपद्रष्टाऽनुमन्ता च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/23_upadraShTA-numant.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 उपद्रष्टाऽनुमन्ता च भर्ता भोक्ता महेश्वरः।  
 परमात्मेति चाप्युक्तो देहेऽस्मिन्पुरुषः परः॥13.23॥
@@ -33,6 +33,7 @@ title = "23 उपद्रष्टाऽनुमन्ता च"
 ॥13.22॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.23॥ सद्-असद्-योनि-जन्म-समनन्तर-भाविनः पुरुष-स्वभावान् आह -- **उपद्रष्टेति** श्लोकेन।
@@ -44,6 +45,7 @@ title = "23 उपद्रष्टाऽनुमन्ता च"
 तथा देह-प्रवृत्ति-जनित-सुख-दुःखयोर् **भोक्ता** च भवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The self existing in the body becomes the 'spectator and approver' of this body by means of the will in consonance with the functioning of the body. Likewise, It is the 'supporter' of the body, Similarly, It becomes 'experiencer' of the pleasure and pain resulting from the activities of the body.
@@ -72,6 +74,7 @@ The self existing in the body becomes the 'spectator and approver' of this body 
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, by virtue of ruling and supporting the body and by making the body completely subservient, It becomes 'the great lord' (Mahesvara) in relation to the body, the senses and the mind. Sri Krsna will further declare: 'When the lord acires the body, and when he leaves it and goes on his way, he takes these as the wind carries scents from their places' (15.8).
@@ -94,6 +97,7 @@ Thus, by virtue of ruling and supporting the body and by making the body complet
 अपिशब्दान् महेश्वर इत्य् अप्य् उक्त इति गम्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In the body, It is said to be the 'supreme self' in relation to the body, the senses and the mind. The word 'self' (Atman) is applied to the body and the mind subseently. It is said afterwards: 'Some perceive the self by means of the self through meditation' (13.24). The particle 'also' (api) indicates that the self is the 'supreme lord'; in relation to the body just as It is the supreme self.
@@ -117,10 +121,10 @@ In the body, It is said to be the 'supreme self' in relation to the body, the se
 **पुरुषः परः** -- "अनादि-मत्परम्" (गीता 13।12) इत्यादिनोक्तो ऽपरिच्छिन्न-ज्ञान-शक्तिर् अयं पुरुषो ऽनादि-प्रकृति-सम्बन्ध-कृत-गुण-सङ्गाद् एतद्-देह-मात्र-महेश्वरो देह-मात्र-परमात्मा च भवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-The supremacy of the self has been described in the text beginning with 'It is the beginningless brahman having Me for the Highest'
-(13.12). It is true that the self (in Its emancipated state) has limitless power knowledge. But It becomes the great lord and the supreme self only in relation to the body. Such lordship and supremacy is the result of attachment to the Gunas arising from the beginningless conjunction with Prakrti.
+The supremacy of the self has been described in the text beginning with 'It is the beginningless brahman having Me for the Highest' (13.12). It is true that the self (in Its emancipated state) has limitless power knowledge. But It becomes the great lord and the supreme self only in relation to the body. Such lordship and supremacy is the result of attachment to the Gunas arising from the beginningless conjunction with Prakrti.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -136,7 +140,48 @@ The supremacy of the self has been described in the text beginning with 'It is t
 
 <details><summary>Govindacharya</summary>
 
-'Who thus kens soul (purusha) and matter (prakṛiti) together with the guṇas ; in whatever condition he exist at present, he is never born again.'
+20½. 'Verily being in matter planted, the soul eats of the matter-bred products.'
+
+'Attachment to qualities (guṇas) is the cause of births in good and evil wombs.'
+
+The term guṇā = lit: quality, is figuratively used here to represent the products of matter.
+
+Prakṛiti-sthaḥ purusha is the soul which by its own intrinsic (soul-) nature, is made for self-bliss; but it is now seated in (i. e., consorts with) matter.
+
+Matter-bred products = The products or manifest effects of the guṇas, satva etc., arising adventitiously from the circumstance of the (matter-soul-) association.
+
+Bhuṅkte = eats of or experiences, joys and griefs.[^gov_13_22_1]
+
+[^gov_13_22_1]: Vide: Br: Su: III-2-4, 5.
+
+How this consorting (or conjunction) with matter has come about, is now explained:
+
+This soul, born in a series of retrospective births among devas, man etc.,—all variations of matter-forms,—delights in (or evinces attachment for) guṇa-sated pleasures etc., varying in their sātvika and other characteristics according to the incidents of such births; and in so doing launches into activities, good or evil, in order to procure for itself such pleasures. In order then to reap the fruits of such good or evil acts, it is inevitably born again in good or evil wombs (respectively). Born, he acts again; acting, he is born again. This circumvolution never stops till he will take to the culture of the virtues: 'Reverence etc.,' (vide, Gī: XIII-7 to 11) leading to soul-acquisition.
+
+Hence, it is declared:
+
+'Attachment to guṇas is the cause of births in good and evil wombs.'
+
+'The purusha dwelling in this body (=soul) is spectator or he who directs by means of the will, the several operations attaching to the body; and permits them; also is he the prop of the body, also the enjoyer of pains and pleasures, born of bodily activities. Thus by virtue of ruling, supporting, and enjoying the body, the purusha is the great lord[^gov_13_23_1] (maheṣvara) of the body, and the senses and the mind therein. That he is such a lord (īṣvara), is further declared thus :
+
+[^gov_13_23_1]: Cp: Bh: Gī: III-27; Tat: Tra: Chit 34: 'Guṇa-samsarga kṛitam;' Yoga Sū: II-17: 'Drashtṛi &c;' Vish: Pur: I-2-1 and VI-7-22. and Bhāg: VI-17-29. 'Dehimām &c.'
+
+'When the lord (īṣvara) goes into the body, and when he goes out of it, he seizes these and goes, like wind (seizing) the scents from their seats.' (Gī: XV-8).
+
+To the body, the senses and the mind, he is also said to be paramātma=supreme spirit,—within the limits of the body. The term 'ātma' is often applied to signify 'body', and 'mind,' as for example in :
+
+'By meditation do some perceive soul in ātma (body, by ātma(mind).' (Gī XIII-24). (Therefore param-ātmā would mean the soul that transcends both the body and the mind).
+
+The conjunctive particle 'api'=also, appears to refer to the epithet 'great lord,' meaning that so far as this body is concerned, the soul may be called the great lord, the paramātma and so on.
+
+Paraḥ purushaḥ=excellent soul: so called from the natural potentialities of infinite consciousness and power pertaining to this purusha (soul) as detailed in Stanza :—
+
+'Beginningless, having Me as Goal'; et seq (Gī: XIII-12)
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Self in the body is designated by different denominations, as the one who wills (that a particular action be done), approver, supporter (sustainer), experiencer, the great Lord and also the Supreme Self (with respect to the body only) in the body.
 </details>
 </details>
 
@@ -147,285 +192,361 @@ The supremacy of the self has been described in the text beginning with 'It is t
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥13.23॥ --,**उपद्रष्टा** समीपस्थः सन् द्रष्टा स्वयम् अव्यापृतः।  
+॥13.23॥ --,**उपद्रष्टा** समीपस्थः सन् द्रष्टा स्वयम् अव्यापृतः।   
 यथा ऋत्विग्-यजमानेषु यज्ञ-कर्म-व्यापृतेषु  
 तटस्थः अन्यः अव्यापृतः यज्ञ-विद्याकुशलः ऋत्विग्यजमान-व्यापार-गुण-दोषाणाम् ईक्षिता; तद्वच् च कार्य-करण-व्यापारेषु अव्यापृतः अन्यः  
-तद् विलक्षणः तेषां कार्य-करणानां सर्व-व्यापाराणां सामीप्येन द्रष्टा उपद्रष्टा।  
-अथवा; देह-चक्षुर् मनो-बुद्ध्य्-आत्मानः द्रष्टारः;  
-तेषां बाह्यः द्रष्टा देहः; ततः आरभ्य अन्तरतमश् च प्रत्यक् समीपे आत्मा द्रष्टा; यतः परः अन्तरतमः नास्ति द्रष्टा सः अतिशय-सामीप्येन द्रष्ट्टत्वात् उपद्रष्टा स्यात्।  
-यज्ञोपद्रष्ट्टवद् वा सर्व-विषयी-करणात् उपद्रष्टा।  
-**अनुमन्ता च;** अनुमोदनम् अनुमननं कुर्वत्सु तत्-क्रियासु परितोषः; तत्-कर्ता अनुमन्ता च।  
-अथवा; अनुमन्ता; कार्यकरणप्रवृत्तिषु  
-स्वयम् अप्रवृत्तो ऽपि प्रवृत्त इव तद् अनुकूलः विभाव्यते; तेन अनुमन्ता।  
-अथवा; प्रवृत्तान् स्व-व्यापारेषु तत्-साक्षि-भूतः  
-कदाचिद् अपि न निवारयति इति अनुमन्ता।  
-**भर्ता;** भरणं नाम देहेन्द्रिय-मनो-बुद्धीनां संहतानां चैतन्यात्म-पारार्थ्येन निमित्त-भूतेन चैतन्याभासानां  
-यत् स्वरूप-धारणम्; तत् चैतन्यात्म-कृतम् एव इति भर्ता आत्मा इति उच्यते।  
-**भोक्ता;** अग्न्युष्णवत्; नित्य-चैतन्य-स्वरूपेण बुद्धेः सुख-दुःख-मोहात्मकाः प्रत्ययाः सर्व-विषय-विषयाः चैतन्यात्म-ग्रस्ता इव जायमानाः विभक्ताः विभाव्यन्ते इति भोक्ता आत्मा उच्यते।  
-**महेश्वरः;** सर्वात्मत्वात् स्व-तन्त्रत्वाच् च महान् ईश्वरश् च इति महेश्वरः।  
-**परमात्मा;** देहादीनां बुद्ध्य्-अन्तानां प्रत्यगात्मत्वेन कल्पितानाम् अविद्यया परमः उपद्रष्टृत्वादि-लक्षणः आत्मा इति परमात्मा।  
-सो ऽन्तः परमात्मा इत्य् अनेन शब्देन **च अपि उक्तः** कथितः श्रुतौ।  
-क्व असौ **अस्मिन् देहे पुरुषः** **परः** अव्यक्तात्; उत्तमः पुरुषस्त्व् अन्यः परमात्मेत्युदाहृतः (गीता 15।17) इति यः वक्ष्यमाणः॥  
-  
-क्षेत्रज्ञं चापि मां विद्धि (गीता 13।2) इति उपन्यस्तः  
-व्याख्याय उपसंहृतश् च; तम् एतं यथोक्त-लक्षणम् आत्मानम् --,
-</details>
+तद् विलक्षणः तेषां कार्य-करणानां सर्व-व्यापाराणां सामीप्येन द्रष्टा उपद्रष्टा।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.23॥ --,**उपद्रष्टा** समीपस्थः सन् द्रष्टा स्वयम् अव्यापृतः। यथा ऋत्विग्यजमानेषु यज्ञकर्मव्यापृतेषु तटस्थः अन्यः अव्यापृतः यज्ञविद्याकुशलः ऋत्विग्यजमानव्यापारगुणदोषाणाम् ईक्षिता; तद्वच्च कार्यकरणव्यापारेषु अव्यापृतः अन्यः तद्विलक्षणः तेषां कार्यकरणानां सर्वव्यापाराणां सामीप्येन द्रष्टा उपद्रष्टा। अथवा; देहचक्षुर्मनोबुद्ध्यात्मानः द्रष्टारः; तेषां बाह्यः द्रष्टा देहः; ततः आरभ्य अन्तरतमश्च प्रत्यक् समीपे आत्मा द्रष्टा; यतः परः अन्तरतमः नास्ति द्रष्टा सः अतिशयसामीप्येन द्रष्ट्टत्वात् उपद्रष्टा स्यात्। यज्ञोपद्रष्ट्टवद्वा सर्वविषयीकरणात् उपद्रष्टा। **अनुमन्ता च;** अनुमोदनम् अनुमननं कुर्वत्सु तत्क्रियासु परितोषः; तत्कर्ता अनुमन्ता च। अथवा; अनुमन्ता; कार्यकरणप्रवृत्तिषु स्वयम् अप्रवृत्तोऽपि प्रवृत्त इव तदनुकूलः विभाव्यते; तेन अनुमन्ता। अथवा; प्रवृत्तान् स्वव्यापारेषु तत्साक्षिभूतः कदाचिदपि न निवारयति इति अनुमन्ता। **भर्ता;** भरणं नाम देहेन्द्रियमनोबुद्धीनां संहतानां चैतन्यात्मपारार्थ्येन निमित्तभूतेन चैतन्याभासानां यत् स्वरूपधारणम्; तत् चैतन्यात्मकृतमेव इति भर्ता आत्मा इति उच्यते। **भोक्ता;** अग्न्युष्णवत्; नित्यचैतन्यस्वरूपेण बुद्धेः सुखदुःखमोहात्मकाः प्रत्ययाः सर्वविषयविषयाः चैतन्यात्मग्रस्ता इव जायमानाः विभक्ताः विभाव्यन्ते इति भोक्ता आत्मा उच्यते। **महेश्वरः;** सर्वात्मत्वात् स्वतन्त्रत्वाच्च महान् ईश्वरश्च इति महेश्वरः। **परमात्मा;** देहादीनां बुद्ध्यन्तानां प्रत्यगात्मत्वेन कल्पितानाम् अविद्यया परमः उपद्रष्टृत्वादिलक्षणः आत्मा इति परमात्मा। सोऽन्तः परमात्मा इत्यनेन शब्देन **च अपि उक्तः** कथितः श्रुतौ। क्व असौ **अस्मिन् देहे पुरुषः** **परः** अव्यक्तात्; उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः (गीता 15।17) इति यः वक्ष्यमाणः॥  
-  
-क्षेत्रज्ञं चापि मां विद्धि (गीता 13।2) इति उपन्यस्तः व्याख्याय उपसंहृतश्च; तमेतं यथोक्तलक्षणम् आत्मानम् --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.23 He who is the upadrasta, Witness, who while staying nearby does
-not Himself become involved: As when the priests and the performer of a
-sacrifice remain engaged in duties connected with the sacrifice, there
-is another (called Brahma) remaining nearby who is unengaged, is versed
-in the science of sacrifices and witnesses the merit or demerit of the
-activities of the priest and the performer of the sacrifice, similarly,
-He who is not engaged in the activities of and is different from the
-body and organs, who has characteristics other than theirs, and is the
-proximate (upa) observer (drasta) of the body and organs engaged in
-their duties, is the upa-drasta. Or: The observers are the body, eyes,
-mind, intellect and the soul. Of them the body is the external observer.
-Proceeding inwards from that (body), the Self is the inmost as also the
-proximate observer, compared with which there is no other higher and
-inner observer. The Self, because of being the most proximate observer,
-is the upadrasta. Or, It is the upadrasta since, like the non-looker of
-a sarifice, It witness everything. And He is the anu-manta, Permitter:
-Anumananam, approval, means satisfaction with those performers (viz body
-and organs) as also their perfomances. The agent of that (approval) is
-the anumanta. Or, He is the anumanta since, even though Himself not
-engaged in the activities of the body and organs, He appears to be
-favourably disposed towards and engaged in them. Or, He is the anumanta
-because, when the body and organs are engaged in their own functions, He
-remains as a witness and never dissuades them. It is the bharta,
-Sustainer: Bharanam means the continuance in their own state of the
-body, organs, mind and intellect, which reflect consciousness and have
-become aggregated owing to the need of serving the purpose \[Viz
-enjoyment, or Liberation.-Tr.\] of some other entity, viz the conscious
-Self. And that (continuance) is verily due to the consciousness that is
-the Self. In this sense the Self is said to be the Sustainer. It is the
-bhokta, Experiencer: As heat is by fire, similarly, the experiences of
-the intellect-in the form of happiness, sorrow and delusion in relation
-to all objects-, when born as though permeated by the consciousness that
-is the Self, are manifested differently by the Self which is of the
-nature of eternal Consciousness. In this sense the Self is said to be
-the Experiencer. He is maheswarah, the great God, because, as the Self
-of all and independent, He is the great Ruler. He is paramatma, the
-transcendental Self, because He is the Self which has the
-characteristics of being the supreme Witness etc. of (all)
-those-beginning from the body and ending with the intellect-which are
-imagined through ignorance to be the indwelling Self. He is api ca,
-also; uktah, spoken of, referred to, in the Upanisads; iti, as, with the
-words; 'He is the indwelling One, the paramatma, the transcendental
-Self.' \[Ast reads atah in place of antah. So the translation of the
-sentence will be: Therefore He is also referred to as the transcendental
-Self in the Upanisads.-Tr.\] Where is He; The parah, suprem; purusah,
-Person, who is higher than the Unmanifest and who will be spoken of in,
-'But different is the supreme Person who is spoken of as the
-transcendental Self' (15.17); is asmin, in this; dehe, body. What has
-been presented in, '৷৷.also understand Me to be the Knower of the field'
-(2), has been explained and conclude.
+13.23 He who is the upadrasta, Witness, who while staying nearby does not Himself become involved: As when the priests and the performer of a sacrifice remain engaged in duties connected with the sacrifice, there is another (called Brahma) remaining nearby who is unengaged, is versed in the science of sacrifices and witnesses the merit or demerit of the activities of the priest and the performer of the sacrifice, similarly, He who is not engaged in the activities of and is different from the body and organs, who has characteristics other than theirs, and is the proximate (upa) observer (drasta) of the body and organs engaged in their duties, is the upa-drasta.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.23॥ उसीका फिर साक्षात् निर्देश किया जाता है --, ( यह आत्मा )
-उपद्रष्टा है अर्थात् स्वयं क्रिया न करता हुआ पासमें स्थित होकर देखनेवाला
-है। जैसे कोई यज्ञविद्यामें कुशल अन्य पुरुष स्वयं यज्ञ न करता हुआ;
-यज्ञकर्ममें लगे हुए पुरोहित और यजमानोंद्वारा किये हुए कर्मसम्बन्धी
-गुणदोषोंको तटस्थभावसे देखता है; उसी प्रकार कार्य और करणोंके व्यापारमें
-स्वयं न लगा हुआ उनसे अन्यविलक्षण आत्मा उन व्यापारयुक्त कार्य और करणोंको
-समीपस्थ भावसे देखनेवाला है। अथवा देह; चक्षु; मन; बुद्धि और आत्मा -- ये
-सभी द्रष्टा हैं; उनमें बाह्य द्रष्टा शरीर है और उससे लेकर उन सबकी
-अपेक्षा अन्तरतम -- समीपस्थ द्रष्टा अन्तरात्मा है। जिसकी अपेक्षा और कोई
-आन्तरिक द्रष्टा न हो; वह अतिशय सामीप्य भावसे देखनेवाला होनेके कारण
-उपद्रष्टा होता है ( अतः आत्मा उपद्रष्टा है )। अथवा ( यों समझो कि )
-यज्ञके उपद्रष्टाकी भाँति सबका अनुभव करनेवाला होनेसे आत्मा उपद्रष्टा है।
-तथा यह अनुमन्ता है -- क्रिया करनेमें लगे हुए अन्तःकरण और इन्द्रियादिकी
-क्रियाओंमें सन्तोषरूप अनुमोदनका नाम अनुमनन है; उसका करनेवाला है। अथवा यह
-इसीलिये अनुमन्ता है कि कार्यकरणकी प्रवृत्तिमें स्वयं प्रवृत्त न होता हुआ
-भी उनके अनुकूल प्रवृत्त हुआ सा दीखता है। अथवा अपने व्यापारमें लगे हुए
-अन्तःकरण और इन्द्रियादिको उनका साक्षी होकर भी कभी निवारण नहीं करता;
-इसलिये अनुमन्ता है। तथा यह भर्ता है; चैतन्यस्वरूप आत्माके भोग और
-अपवर्गकी सिद्धिके निमित्तसे संहत हुए चेतन्यके आभासरूप शरीर; इन्द्रिय; मन
-और बुद्धि आदिका स्वरूप धारण करना भी भरण है और वह चैतन्यरूप आत्माका ही
-किया हुआ है; इसलिये आत्माको भर्ता कहते हैं। आत्मा भोक्ता है। अग्निके
-उष्णत्वकी भाँति नित्यचैतन्य आत्मसत्तासे समस्त विषयोंमें पृथक्पृथक्
-होनेवाली जो बुद्धिकी सुखदुःख और मोहरूप प्रतीतियाँ हैं; वे सब चैतन्य
-आत्माद्वारा ग्रस्त की हुईसी दीखती हैं; अतः आत्माको भोक्ता कहा जाता है।
-आत्मा महेश्वर है। वह सबका आत्मा होनेके कारण और स्वतन्त्र होनेके कारण
-महान् ईश्वर है; इसलिये महेश्वर है। वह परमात्मा है। अविद्याद्वारा
-प्रत्यक् आत्मारूप माने हुए जो शरीरसे लेकर बुद्धिपर्यन्त ( आत्मशब्दवाच्य
-पदार्थ ) हैं। उन सबसे उपद्रष्टा आदि लक्षणोंवाला आत्मा परम ( श्रेष्ठ ) है
--- इसलिये वह परमात्मा है। श्रुतिमें भी वह भीतर व्यापक परमात्मा है इन
-शब्दोंसे उसका वर्णन किया गया है। ऐसा आत्मा कहाँ है वह अव्यक्तसे पर पुरुष
-इसी शरीरमें है जो कि उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः इस प्रकार
-आगे कहा जायगा और जो क्षेत्रज्ञं चापि मां विद्धि इस प्रकार पहले कहा जा
-चुका है तथा जिसकी व्याख्या करके उपसंहार किया गया है।
+॥13.23॥ उसीका फिर साक्षात् निर्देश किया जाता है --, ( यह आत्मा ) उपद्रष्टा है अर्थात् स्वयं क्रिया न करता हुआ पासमें स्थित होकर देखनेवाला है। जैसे कोई यज्ञविद्यामें कुशल अन्य पुरुष स्वयं यज्ञ न करता हुआ; यज्ञकर्ममें लगे हुए पुरोहित और यजमानोंद्वारा किये हुए कर्मसम्बन्धी गुणदोषोंको तटस्थभावसे देखता है; उसी प्रकार कार्य और करणोंके व्यापारमें स्वयं न लगा हुआ उनसे अन्यविलक्षण आत्मा उन व्यापारयुक्त कार्य और करणोंको समीपस्थ भावसे देखनेवाला है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.22॥ प्रकृतस्यैव मोक्षहेतोर्ज्ञानस्य
-साक्षान्निर्देशायोत्तरश्लोकमुत्थापयति -- **तस्येति।** कार्यकारणानां
-व्यापारवतां समीपे स्थितः संनिधिमात्रेण तेषां
-साक्षीत्येवमर्थत्वेनोपद्रष्टेति पदं व्याचष्टे -- **समीपस्थ इति।**
-लौकिकस्येव द्रष्टुरस्यापि स्वव्यापारविशिष्टतया
-निष्क्रियत्वविरोधमाशङ्क्याह -- **स्वयमिति।** स्वव्यापारादृते संनिधिरेव
-द्रष्टृत्वं। दृष्टान्तेन स्पष्टयति -- **यथेति।**
-उपद्रष्टेत्यस्यार्थान्तरमाह -- **अथवेति।** बहूनां द्रष्टृत्वेऽपि
-कस्योपद्रष्टृत्वं तत्राह -- **तेषामिति।** उपोपसर्गस्य सामीप्यार्थत्वेन
-प्रत्यगर्थत्वात्तत्रैव सामीप्यावसानात्प्रत्यगात्मा च द्रष्टा
-चेत्युपद्रष्टा सर्वसाक्षी प्रत्यगात्मेत्यर्थः। उक्तमेव व्यनक्ति -- **यत
-इति।** यथा यजमानस्य ऋत्विजां च यज्ञकर्मणि गुणं दोषं वा सर्वयज्ञाभिज्ञः
-सन्नुपद्रष्टा विषयीकरोति तथायमात्मा चिन्मात्रस्वभावः सर्वं
-गोचरयतीत्युपद्रष्टेति पक्षान्तरमाह -- **यज्ञेति।** अनुमन्ता
-चेत्येतद्व्याकरोति -- **अनुमन्तेति।** ये स्वयं कुर्वन्तो व्यापारयन्तो
-भवन्ति तेषु कुर्वत्सु सत्सु यास्तेषां क्रियास्तासु पार्श्वस्थस्य
-परितोषोऽनुमननं तच्चानुमोदनं तस्य संनिधिमात्रेण कर्ता यः
-सोऽनुमन्तेत्यर्थः। व्याख्यान्तरमाह -- **अथवेति।** तदेव स्फुटयति --
-**कार्येति।** अर्थान्तरमाह -- **अथवेत्यादिना।** भर्तेति पदमादाय किं भरणं
-नामेति पृच्छति -- **भर्तेति।** तद्रूपं निरूपयन्नात्मनो भर्तृत्वं साधयति
--- **देहेति।** भोक्तेत्युक्ते क्रियावत्त्वे प्राप्ते भोगश्चिदवसानतेति
-न्यायेन विभजते -- **अग्नीति।** विशेषणान्तरमादाय व्याचष्टे -- **महेश्वर
-इति।** परमात्मत्वमुपपादयति -- **देहादीनामिति।** अविद्यया कल्पितानामिति
-संबन्धः। परमत्वं प्रकृष्टत्वम्। स पूर्वोक्तविशेषणवानिति यावत्।
-परमात्मशब्दस्य प्रकृतात्मविषयत्वे श्रुतिमनुकूलयति -- **अन्त इति।** तस्य
-ताटस्थ्यं प्रश्नद्वारा प्रत्याचष्टे -- **क्वेति।** कस्मात्परत्वं तदाह --
-**अव्यक्तादिति।** तत्रैव वाक्यशेषानुकूल्यमाह -- **उत्तम इति।**
-सोऽस्मिन्देहे परः पुरुष इति संबन्धः। शोधितार्थयोरैक्यज्ञानं प्रागुक्तं
-फलोक्त्या स्तौति -- **क्षेत्रज्ञं चेति।**
+॥13.22॥ प्रकृतस्यैव मोक्षहेतोर्ज्ञानस्य साक्षान्निर्देशायोत्तरश्लोकमुत्थापयति -- **तस्येति।** कार्यकारणानां व्यापारवतां समीपे स्थितः संनिधिमात्रेण तेषां साक्षीत्येवमर्थत्वेनोपद्रष्टेति पदं व्याचष्टे -- **समीपस्थ इति।** लौकिकस्येव द्रष्टुरस्यापि स्वव्यापारविशिष्टतया निष्क्रियत्वविरोधमाशङ्क्याह -- **स्वयमिति।** स्वव्यापारादृते संनिधिरेव द्रष्टृत्वं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उबदिरुष्ट्टा ऎऩ्ऱाल् समीबत्तिल् इरुन्दुगॊण्डु ताऩ् ऒरु सॆयलिलुम् ईडुबडादवऩाय् पार्त्तुक्कॊण्डिरुप्पवऩ्। यक्ञम् मुदलिय कर्मङ्गळिल् रित्विक्, यजमाऩऩ् इवर्गळ् सॆय्युम् कर्मङ्गळै, इवर्गळैक् काट्टिलुम् वेऱाग इरुन्दु कॊण्डु यक्ञ वित्यैगळै नऩ्गु कऱ्ऱऱिन्दवऩ् साट्चियाग इरुन्दुगॊण्डु अवऱ्ऱिल् उळ्ळ नल्लवैगळैयुम् कुऱ्ऱङ्गळैयुम् पार्त्तुक्कॊण्डिरुप्पदु पोल् कारिय करण वियाबारङ् गळिल् ताऩ् अदिल् ईडुबडामल् अवैगळैक् काट्टिलुम् आत्मा वेऱाग इरुन्दु कॊण्डु अन्द वियाबगत्तुडऩ् कूडिय कारिय, करणङ्गळिऩ् समीबत्तिल् इरुप्पदु पोऩ्ऱबावऩैयिऩाल् पार्क्किऱीर्।
+
+</details>
+
+</details>
+
+  
+अथवा; देह-चक्षुर् मनो-बुद्ध्य्-आत्मानः द्रष्टारः;  
+तेषां बाह्यः द्रष्टा देहः; ततः आरभ्य अन्तरतमश् च प्रत्यक् समीपे आत्मा द्रष्टा; यतः परः अन्तरतमः नास्ति द्रष्टा सः अतिशय-सामीप्येन द्रष्ट्टत्वात् उपद्रष्टा स्यात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or: The observers are the body, eyes, mind, intellect and the soul. Of them the body is the external observer. Proceeding inwards from that (body), the Self is the inmost as also the proximate observer, compared with which there is no other higher and inner observer. The Self, because of being the most proximate observer, is the upadrasta.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा देह; चक्षु; मन; बुद्धि और आत्मा -- ये सभी द्रष्टा हैं; उनमें बाह्य द्रष्टा शरीर है और उससे लेकर उन सबकी अपेक्षा अन्तरतम -- समीपस्थ द्रष्टा अन्तरात्मा है। जिसकी अपेक्षा और कोई आन्तरिक द्रष्टा न हो; वह अतिशय सामीप्य भावसे देखनेवाला होनेके कारण उपद्रष्टा होता है ( अतः आत्मा उपद्रष्टा है )। अथवा ( यों समझो कि ) यज्ञके उपद्रष्टाकी भाँति सबका अनुभव करनेवाला होनेसे आत्मा उपद्रष्टा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्टान्तेन स्पष्टयति -- **यथेति।** उपद्रष्टेत्यस्यार्थान्तरमाह -- **अथवेति।** बहूनां द्रष्टृत्वेऽपि कस्योपद्रष्टृत्वं तत्राह -- **तेषामिति।** उपोपसर्गस्य सामीप्यार्थत्वेन प्रत्यगर्थत्वात्तत्रैव सामीप्यावसानात्प्रत्यगात्मा च द्रष्टा चेत्युपद्रष्टा सर्वसाक्षी प्रत्यगात्मेत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेहम्, कण्, मऩम्, पुत्ति, पार्प्पवैगळ् (त्रुष्ट्टार:) अवैगळिऩ् वॆळियिल् इरुन्दु पार्प्पदु सरीरम्। अदिलिरुन्दु आरम्बित्तु मिगवुम् उळ्ळे उळ्ळदुम्, मिग समीबत्तिलिरुन्दु पार्क्कुम् पॊरुळ् इल्लाददिऩाल् अदु मिगवुम् समीबत्तिलिरुन्दु पार्प्पदाल् उबदिरुष्ट्टा (समीबत्तिलिरुन्दु पार्क्कुम् पॊरुळ्) ऎऩप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+यज्ञोपद्रष्ट्टवद् वा सर्व-विषयी-करणात् उपद्रष्टा।   
+**अनुमन्ता च;** अनुमोदनम् अनुमननं कुर्वत्सु तत्-क्रियासु परितोषः; तत्-कर्ता अनुमन्ता च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or, It is the upadrasta since, like the non-looker of a sarifice, It witness everything. And He is the anu-manta, Permitter: Anumananam, approval, means satisfaction with those performers (viz body and organs) as also their perfomances. The agent of that (approval) is the anumanta.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा यह अनुमन्ता है -- क्रिया करनेमें लगे हुए अन्तःकरण और इन्द्रियादिकी क्रियाओंमें सन्तोषरूप अनुमोदनका नाम अनुमनन है; उसका करनेवाला है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तमेव व्यनक्ति -- **यत इति।** यथा यजमानस्य ऋत्विजां च यज्ञकर्मणि गुणं दोषं वा सर्वयज्ञाभिज्ञः सन्नुपद्रष्टा विषयीकरोति तथायमात्मा चिन्मात्रस्वभावः सर्वं गोचरयतीत्युपद्रष्टेति पक्षान्तरमाह -- **यज्ञेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु यक्ञत्तै समीबत्तिलिरुन्दु ऎल्लावऱ्ऱैयुम् मेल् पार्वै इडुवदु पोल् ऎल्लावऱ्ऱैयुम् मेल् पार्वै इडुव ताल् उबदिरुष्ट्टा।
+
+अऩुमदित्तल्। (तेहेन्दिरियङ्गळ्) सॆयल्गळिल् सॆयल्बडुम्बॊऴुदु अदै सन्दोषमाग अऩुमदिप्पवऩ्।
+
+</details>
+
+</details>
+
+  
+अथवा; अनुमन्ता; कार्यकरणप्रवृत्तिषु  
+स्वयम् अप्रवृत्तो ऽपि प्रवृत्त इव तद् अनुकूलः विभाव्यते; तेन अनुमन्ता।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or, He is the anumanta since, even though Himself not engaged in the activities of the body and organs, He appears to be favourably disposed towards and engaged in them. Or, He is the anumanta because, when the body and organs are engaged in their own functions, He remains as a witness and never dissuades them.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा यह इसीलिये अनुमन्ता है कि कार्यकरणकी प्रवृत्तिमें स्वयं प्रवृत्त न होता हुआ भी उनके अनुकूल प्रवृत्त हुआ सा दीखता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनुमन्ता चेत्येतद्व्याकरोति -- **अनुमन्तेति।** ये स्वयं कुर्वन्तो व्यापारयन्तो भवन्ति तेषु कुर्वत्सु सत्सु यास्तेषां क्रियास्तासु पार्श्वस्थस्य परितोषोऽनुमननं तच्चानुमोदनं तस्य संनिधिमात्रेण कर्ता यः सोऽनुमन्तेत्यर्थः। व्याख्यान्तरमाह -- **अथवेति।** तदेव स्फुटयति -- **कार्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु तेहम्, इन्दिरियङ्गळ् सॆयल्बट्टालुम् ताऩ् सॆयल्बडामल् इरुन्दुगॊण्डु सॆयल्बडुबवऩ् पोल् अदऱ्कु अऩुगूलमाग इरुप्पदाल् अऩुमन्दा।
+
+</details>
+
+</details>
+
+  
+अथवा; प्रवृत्तान् स्व-व्यापारेषु तत्-साक्षि-भूतः  
+कदाचिद् अपि न निवारयति इति अनुमन्ता।   
+**भर्ता;** भरणं नाम देहेन्द्रिय-मनो-बुद्धीनां संहतानां चैतन्यात्म-पारार्थ्येन निमित्त-भूतेन चैतन्याभासानां  
+यत् स्वरूप-धारणम्; तत् चैतन्यात्म-कृतम् एव इति भर्ता आत्मा इति उच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is the bharta, Sustainer: Bharanam means the continuance in their own state of the body, organs, mind and intellect, which reflect consciousness and have become aggregated owing to the need of serving the purpose \[Viz enjoyment, or Liberation.-Tr.\] of some other entity, viz the conscious Self. And that (continuance) is verily due to the consciousness that is the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा अपने व्यापारमें लगे हुए अन्तःकरण और इन्द्रियादिको उनका साक्षी होकर भी कभी निवारण नहीं करता; इसलिये अनुमन्ता है। तथा यह भर्ता है; चैतन्यस्वरूप आत्माके भोग और अपवर्गकी सिद्धिके निमित्तसे संहत हुए चेतन्यके आभासरूप शरीर; इन्द्रिय; मन और बुद्धि आदिका स्वरूप धारण करना भी भरण है और वह चैतन्यरूप आत्माका ही किया हुआ है; इसलिये आत्माको भर्ता कहते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अर्थान्तरमाह -- **अथवेत्यादिना।** भर्तेति पदमादाय किं भरणं नामेति पृच्छति -- **भर्तेति।** तद्रूपं निरूपयन्नात्मनो भर्तृत्वं साधयति -- **देहेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु तऩ्ऩुडैय वियाबारङ्गळिल् सॆयल्बडुम् पॊऴुदु साक्षियाय् इरुन्दुगॊण्डु ऒरुबॊऴुदुम् अदै तडुप्पदिल्लै। आगैयाल् अऩुमन्दा।
+
+पर्त्ता ताङ्गुगिऩ्ऱवऩ्, ऎऩ्ऱाल् सैदऩ्यत्तिऩ् आबासङ् गळाय् ऒऩ्ऱु सेर्न्दुळ्ळ तेह इन्दिरियमऩो पुत्ति मुदलिय स्वरूबङ्गळै ऎदु परमार्त्तमाऩ सैदऩ्यात्म निमित्तत्ताल् ताङ्गप्पडुगिऱदो अदु आत्मसैदऩ्यत्ताल् ताऩ्। आगैयाल् आत्मा पर्त्ता (ताङ्गुबवऩ्) ऎऩ्ऱु कूऱप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+**भोक्ता;** अग्न्युष्णवत्; नित्य-चैतन्य-स्वरूपेण बुद्धेः सुख-दुःख-मोहात्मकाः प्रत्ययाः सर्व-विषय-विषयाः चैतन्यात्म-ग्रस्ता इव जायमानाः विभक्ताः विभाव्यन्ते इति भोक्ता आत्मा उच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In this sense the Self is said to be the Sustainer. It is the bhokta, Experiencer: As heat is by fire, similarly, the experiences of the intellect-in the form of happiness, sorrow and delusion in relation to all objects-, when born as though permeated by the consciousness that is the Self, are manifested differently by the Self which is of the nature of eternal Consciousness.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आत्मा भोक्ता है। अग्निके उष्णत्वकी भाँति नित्यचैतन्य आत्मसत्तासे समस्त विषयोंमें पृथक्पृथक् होनेवाली जो बुद्धिकी सुखदुःख और मोहरूप प्रतीतियाँ हैं; वे सब चैतन्य आत्माद्वारा ग्रस्त की हुईसी दीखती हैं; अतः आत्माको भोक्ता कहा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भोक्तेत्युक्ते क्रियावत्त्वे प्राप्ते भोगश्चिदवसानतेति न्यायेन विभजते -- **अग्नीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सुग, तुक्क, मोह वडिवङ्गळाय् उळ्ळ ऎल्ला विषयङ्गळैक् कुऱित्तुमुळ्ळ पुत्तियिऩ् उणर्च्चिगळ् एऱ्पडुम्बॊऴुदु आत्म सैदऩ्यत्ताल् विऴुङ्गप्पट्टदु पोल् तोऩ्ऱुगिऱदु। अक्ऩियिल् सूडु पोल ऎप्पॊऴुदुम् अऱिवु सॊरूबमाय् उळ्ळ आत्म सैदऩ्यत्ताल् वॆव्वेऱाग नऩ्ऱागप् पार्क्कप्पडुगिऩ्ऱऩ। आगैयाल् आत्मा पोक्ता ऎऩप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+**महेश्वरः;** सर्वात्मत्वात् स्व-तन्त्रत्वाच् च महान् ईश्वरश् च इति महेश्वरः।   
+**परमात्मा;** देहादीनां बुद्ध्य्-अन्तानां प्रत्यगात्मत्वेन कल्पितानाम् अविद्यया परमः उपद्रष्टृत्वादि-लक्षणः आत्मा इति परमात्मा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In this sense the Self is said to be the Experiencer. He is maheswarah, the great God, because, as the Self of all and independent, He is the great Ruler. He is paramatma, the transcendental Self, because He is the Self which has the characteristics of being the supreme Witness etc. of (all) those-beginning from the body and ending with the intellect-which are imagined through ignorance to be the indwelling Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आत्मा महेश्वर है। वह सबका आत्मा होनेके कारण और स्वतन्त्र होनेके कारण महान् ईश्वर है; इसलिये महेश्वर है। वह परमात्मा है। अविद्याद्वारा प्रत्यक् आत्मारूप माने हुए जो शरीरसे लेकर बुद्धिपर्यन्त ( आत्मशब्दवाच्य पदार्थ ) हैं। उन सबसे उपद्रष्टा आदि लक्षणोंवाला आत्मा परम ( श्रेष्ठ ) है -- इसलिये वह परमात्मा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विशेषणान्तरमादाय व्याचष्टे -- **महेश्वर इति।** परमात्मत्वमुपपादयति -- **देहादीनामिति।** अविद्यया कल्पितानामिति संबन्धः। परमत्वं प्रकृष्टत्वम्। स पूर्वोक्तविशेषणवानिति यावत्। परमात्मशब्दस्य प्रकृतात्मविषयत्वे श्रुतिमनुकूलयति -- **अन्त इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मगेच्वरऩ्। सर्वाऩ्मावाग इरुप्पदालुम्, स्वदन्दिरमाय् इरुप्पदालुम् महा ईस्वरऩ्। आगैयाल् मगेच्वरऩ्।
+
+परमात्मा। तेहम् मुदल् पुत्ति वरैयिलुम् पिरत्यक् आत्मा वाग अवित्यैयिऩाल् कल्बिक्कप्पट्टवैगळुक्कॆल्लाम् मेलाऩवऩ्। आगैयाल् उबत्रुष्टा मुदलिय लक्षणमाऩ आत्मा परमात्मा ऎऩप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+सो ऽन्तः परमात्मा इत्य् अनेन शब्देन **च अपि उक्तः** कथितः श्रुतौ।   
+क्व असौ **अस्मिन् देहे पुरुषः** **परः** अव्यक्तात्; उत्तमः पुरुषस्त्व् अन्यः परमात्मेत्युदाहृतः (गीता 15।17) इति यः वक्ष्यमाणः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+He is api ca, also; uktah, spoken of, referred to, in the Upanisads; iti, as, with the words; 'He is the indwelling One, the paramatma, the transcendental Self.' \[Ast reads atah in place of antah. So the translation of the sentence will be: Therefore He is also referred to as the transcendental Self in the Upanisads.-Tr.\] Where is He; The parah, suprem; purusah, Person, who is higher than the Unmanifest and who will be spoken of in, 'But different is the supreme Person who is spoken of as the transcendental Self' (15.17); is asmin, in this; dehe, body.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+श्रुतिमें भी वह भीतर व्यापक परमात्मा है इन शब्दोंसे उसका वर्णन किया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्य ताटस्थ्यं प्रश्नद्वारा प्रत्याचष्टे -- **क्वेति।** कस्मात्परत्वं तदाह -- **अव्यक्तादिति।** तत्रैव वाक्यशेषानुकूल्यमाह -- **उत्तम इति।** सोऽस्मिन्देहे परः पुरुष इति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+("सो अन्द: परमात्मा ” = अदु उळ् इरुक्कुम् परमात्मा) ऎऩ्ऱ वसऩत्तिऩाल् स्रुदियिलुम् कूऱप्पट्टुळ्ळदु।
+
+अन्द आत्मा ऎङ्गुळ्ळदु? अव्यक्तत्तैक् काट्टिलुम् मेलाऩ पुरुषऩ् इन्द सरीरत्तिल् इरुक्किऱाऩ्। "उत्तम: पुरु षस्त्वदऩ्य; परमात्मेत्युदाह्रुद?") ऎऩ्ऱु कूऱप्पोगिऱदुम्, "क्षेत्तिरक्ञम् साबि माम् वित्ति”) ऎऩ्ऱुम् वियाक्याऩम् सॆय्दु मुडिक्किऱार्।
+
+</details>
+
+</details>
+
+  
+  
+क्षेत्रज्ञं चापि मां विद्धि (गीता 13।2) इति उपन्यस्तः  
+व्याख्याय उपसंहृतश् च; तम् एतं यथोक्त-लक्षणम् आत्मानम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What has been presented in, '…also understand Me to be the Knower of the field' (2), has been explained and conclude.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा आत्मा कहाँ है वह अव्यक्तसे पर पुरुष इसी शरीरमें है जो कि उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः इस प्रकार आगे कहा जायगा और जो क्षेत्रज्ञं चापि मां विद्धि इस प्रकार पहले कहा जा चुका है तथा जिसकी व्याख्या करके उपसंहार किया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+शोधितार्थयोरैक्यज्ञानं प्रागुक्तं फलोक्त्या स्तौति -- **क्षेत्रज्ञं चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द इव्वाऱु कूऱप्पट्ट लक्षणत्तोडु कूडिय आत्मावै।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.23॥ स च यो यत् प्रभावश् चेति क्षेत्रज्ञ तत्-प्रभावौ व्याख्येयत्वेन
-प्रतिज्ञातौ तत्र क्षेत्र-ज्ञः प्राग् एव वर्णितः तस्येदानीं प्रभावम् आह --
-**उपद्रष्टेति।** तत्र पूर्वं गुण-सङ्गो जन्म-कारणमित्य् उक्तम्।  
-तत्र
-सङ्गश् चतुर्-विधः पुरुषापलापेन गुण-मात्र-प्राधान्येन वा तम् अन्तर्भाव्य
-गुण-प्राधान्येन वा; गुणानां सम-प्राधान्येन वा; अप्राधान्येन वेति।
-तत्राद्ये देहेन्द्रियमन आदि-रूपं गुण-संघातम् एव आत्मत्वेन पश्यन् भोक्ता भवति
-यथा चार्वाकादिः।  
-द्वितीये गुणानां प्राधान्यादात्मनि
-वास्तव-कर्तृत्वाद्य्-अभिमानेन कर्म-फलानां भर्ता संचेता भवति यथा तार्किकादिः।
-तृतीये गुणानां सम-प्राधान्येन गुण-गतम् अपि भोक्तृत्वम् असंगेऽप्यात्मनि वस्त्रे
-भल्लातकाङ्क-वद् अनुमन्यते यथा साङ्ख्यः।  
-चतुर्थे सर्वथापि गुणधर्माणामात्मनि
-संक्रममपश्यन्नुदासीन-बोध-रूपत्वेन गुण-प्रचारदर्शी उपद्रष्टा भवति यथास्माकं
-साक्षी।  
+॥13.23॥ स च यो यत् प्रभावश् चेति क्षेत्रज्ञ तत्-प्रभावौ व्याख्येयत्वेन प्रतिज्ञातौ तत्र क्षेत्र-ज्ञः प्राग् एव वर्णितः तस्येदानीं प्रभावम् आह -- **उपद्रष्टेति।** तत्र पूर्वं गुण-सङ्गो जन्म-कारणमित्य् उक्तम्।  
+तत्र सङ्गश् चतुर्-विधः पुरुषापलापेन गुण-मात्र-प्राधान्येन वा तम् अन्तर्भाव्य गुण-प्राधान्येन वा; गुणानां सम-प्राधान्येन वा; अप्राधान्येन वेति। तत्राद्ये देहेन्द्रियमन आदि-रूपं गुण-संघातम् एव आत्मत्वेन पश्यन् भोक्ता भवति यथा चार्वाकादिः।  
+द्वितीये गुणानां प्राधान्यादात्मनि वास्तव-कर्तृत्वाद्य्-अभिमानेन कर्म-फलानां भर्ता संचेता भवति यथा तार्किकादिः। तृतीये गुणानां सम-प्राधान्येन गुण-गतम् अपि भोक्तृत्वम् असंगेऽप्यात्मनि वस्त्रे भल्लातकाङ्क-वद् अनुमन्यते यथा साङ्ख्यः।  
+चतुर्थे सर्वथापि गुणधर्माणामात्मनि संक्रममपश्यन्नुदासीन-बोध-रूपत्वेन गुण-प्रचारदर्शी उपद्रष्टा भवति यथास्माकं साक्षी।  
 एतेषु चतुर्ष्वपि गुण-संगिषूपद्रष्टोत्तमः।  
 अनुमन्ता मध्यमः।  
-भर्ता
-अधमः।  
+भर्ता अधमः।  
 भोक्ता अधमाधमः।  
-स एव गुणान्वशी-कृत्य यदा क्रीडति तदा महेश्वर
-इत्युच्यते।  
-यः सर्ग-स्थित्य्-अन्तकर्ता प्रभुर् जगद्-अन्तर्यामी स एव गुणानपहाय
-स्थितः परमात्मेति चाप्युक्तो भवति।  
-यद्यप्य् उपद्रष्टापि गुणानपहाय
-तत्-साक्षित्वेन स्थितो भवति तथापि तस्यैव संघातोपहितस्य
-संघातान्तर-प्रचार-दर्शित्वाभावाद् अयं सकल-संघात-प्रचारदर्शीति
-सर्वोत्कृष्टत्वात् परमो ऽयमात्मा।  
-तमेनं वक्ष्यतिउत्तमः पुरुषस्त्व् अन्यः
-परमात्मेत्युदाहृतः।  
+स एव गुणान्वशी-कृत्य यदा क्रीडति तदा महेश्वर इत्युच्यते।  
+यः सर्ग-स्थित्य्-अन्तकर्ता प्रभुर् जगद्-अन्तर्यामी स एव गुणानपहाय स्थितः परमात्मेति चाप्युक्तो भवति।  
+यद्यप्य् उपद्रष्टापि गुणानपहाय तत्-साक्षित्वेन स्थितो भवति तथापि तस्यैव संघातोपहितस्य संघातान्तर-प्रचार-दर्शित्वाभावाद् अयं सकल-संघात-प्रचारदर्शीति सर्वोत्कृष्टत्वात् परमो ऽयमात्मा।  
+तमेनं वक्ष्यतिउत्तमः पुरुषस्त्व् अन्यः परमात्मेत्युदाहृतः।  
 यो लोक-त्रयमाविश्य बिभर्त्य् अव्यय ईश्वरः इति।  
-एतावपि
-गुण-सङ्गिनौ।  
-एवम् एक एव देहे ऽस्मिन्विद्यमानः परो गुणातीतः स्वात्मनि
-गुणान् प्रविलाप्य स्थितो ऽखण्डैकरस आत्मा गुण-सङ्गेन षड्विधो भवति।  
-अयम् एवास्य
-प्रभावः।  
-तत्र अनुमन्तृ-भर्तृ-भोक्तृभिस्त्रिभिः रूपैर् अयं बध्यते।
-उपद्रष्टृ-महेश्वर-परमात्म-रूपैस् तु नित्यम् उक्त एकएवेति ज्ञेयम्।  
-अत्र
-भाष्यार्थोऽप्यनुसंधेयो विस्तर-भयात् तु न प्रदर्शितः।
+एतावपि गुण-सङ्गिनौ।  
+एवम् एक एव देहे ऽस्मिन्विद्यमानः परो गुणातीतः स्वात्मनि गुणान् प्रविलाप्य स्थितो ऽखण्डैकरस आत्मा गुण-सङ्गेन षड्विधो भवति।  
+अयम् एवास्य प्रभावः।  
+तत्र अनुमन्तृ-भर्तृ-भोक्तृभिस्त्रिभिः रूपैर् अयं बध्यते। उपद्रष्टृ-महेश्वर-परमात्म-रूपैस् तु नित्यम् उक्त एकएवेति ज्ञेयम्।  
+अत्र भाष्यार्थोऽप्यनुसंधेयो विस्तर-भयात् तु न प्रदर्शितः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥13.23॥ पुरुषम् एव साक्षान्निर्दिशति -- उपद्रष्टेति।  
-यथा ऋत्विग्-यजमानेषु
-यज्ञ-कर्म-व्यापृतेषु तटस्थो ऽन्यो व्यापृतो
-यज्ञ-विद्या-कुशलस्तद्य्वापार-गुण-दोषणाम् ईक्षिता तथा कार्य-करणानां व्यापारवतां
-समीपे स्थितः सन् स्वय-व्यापृतो द्रष्टा सन्निधि-मात्रेण तेषां साक्षी।  
-यद् वा
-देह-चक्षुर् मनो-बुद्य्धात्मानो द्रष्टारः तेषां बाह्यो द्रष्टा देहस् तत
-आरभ्यान्तरतमश् च प्रत्यक्-समीप आत्मा द्रष्टा यतः परतरो नास्ति द्रष्टा
-सो ऽतिशयमामीप्येन द्रष्टृत्वाद् उपद्रष्टा स्यात्।  
-यज्ञोपद्रषश्टृवद्वा
-सर्व-विषयी-करणाद् उपद्रष्टा।  
-ये स्वयं कुर्वन्तो व्यापारवन्तो भवन्ति तेषु
-कुर्वत्सु यास्तेषां क्रियास्तासु पार्श्वस्थस्य परितोषो ऽनुमननम् अनुमोदनं
-तस्य संनिधि-मात्रेण कर्ता अमुमन्ता;  
-कार्यकरणप्रवृत्तिषु स्वयमप्रवृत्तो ऽपि
-प्रवृत्त इव तद् अनुकूलो विभाव्यते  
-तेन वानुमन्ता; स्व-व्यापारेषु प्रवृत्तान्
-तत्-साक्षि-भूतः कदाचिद् अपि न निवारयतीति वा ऽनुमन्ता;
-देहेन्द्रियम् अनो-बुद्धीनां,संहतानां चैतन्यात्म-पारार्थ्येन निमित्त-भूतेन
-चैतन्याभासानां स्वरुपावधारणस्य चैतन्यात्म-कृत्वात् भर्तात्मोच्यते।  
-भोक्ता
-नित्य-चैतन्य-स्वरुपेण बुद्धेः सुख-दुःख-मोहात्मिकान्
-प्रत्ययान् सर्व-विषय-विषयान् विभक्ततयोपलब्धातो भोक्ता आत्मोच्यते
-सर्वात्मत्वात् स्वन्त्रत्वाच् च।  
-महांश्चासावीश्वरश् चेति महेश्वरः
-देहादि-बुद्य्धन्तानां प्रत्गात्मत्वेनाविद्यया प्रकल्पितानां परम
-उपद्रष्टृत्वादि-लक्षण आत्मेति परमात्मा  
-इत्य् अनेन शब्देन चाप्युक्तः श्रुतौ
-कथितः।  
-यः परमात्मा श्रुताव् उक्तः स एव देहेस्मिन् पुरुषः परः
-अव्यक्ताद् उत्तमः पुरुषस्त्व् अन्यः  
-परमात्मेत्युदाहृत इति वक्ष्यमाणः।
-श्रुतिः साक्षी चेता केवलो निर्गुणश्चएष भूताधिपतिरेष लोकेश्वर एष
-लोक-पालःईशानं भूतभव्यस्य तस्सृष्ट्वा तदेवानुप्राविशत;अनेन
-जीवेनात्मनानुप्रविश्य नामरुपे व्याकर-वाणि–अव्यक्तात् पुरुषः परः इत्य्-आद्या।
+यथा ऋत्विग्-यजमानेषु यज्ञ-कर्म-व्यापृतेषु तटस्थो ऽन्यो व्यापृतो यज्ञ-विद्या-कुशलस्तद्य्वापार-गुण-दोषणाम् ईक्षिता तथा कार्य-करणानां व्यापारवतां समीपे स्थितः सन् स्वय-व्यापृतो द्रष्टा सन्निधि-मात्रेण तेषां साक्षी।  
+यद् वा देह-चक्षुर् मनो-बुद्य्धात्मानो द्रष्टारः तेषां बाह्यो द्रष्टा देहस् तत आरभ्यान्तरतमश् च प्रत्यक्-समीप आत्मा द्रष्टा यतः परतरो नास्ति द्रष्टा सो ऽतिशयमामीप्येन द्रष्टृत्वाद् उपद्रष्टा स्यात्।  
+यज्ञोपद्रषश्टृवद्वा सर्व-विषयी-करणाद् उपद्रष्टा।  
+ये स्वयं कुर्वन्तो व्यापारवन्तो भवन्ति तेषु कुर्वत्सु यास्तेषां क्रियास्तासु पार्श्वस्थस्य परितोषो ऽनुमननम् अनुमोदनं तस्य संनिधि-मात्रेण कर्ता अमुमन्ता;  
+कार्यकरणप्रवृत्तिषु स्वयमप्रवृत्तो ऽपि प्रवृत्त इव तद् अनुकूलो विभाव्यते  
+तेन वानुमन्ता; स्व-व्यापारेषु प्रवृत्तान् तत्-साक्षि-भूतः कदाचिद् अपि न निवारयतीति वा ऽनुमन्ता; देहेन्द्रियम् अनो-बुद्धीनां,संहतानां चैतन्यात्म-पारार्थ्येन निमित्त-भूतेन चैतन्याभासानां स्वरुपावधारणस्य चैतन्यात्म-कृत्वात् भर्तात्मोच्यते।  
+भोक्ता नित्य-चैतन्य-स्वरुपेण बुद्धेः सुख-दुःख-मोहात्मिकान् प्रत्ययान् सर्व-विषय-विषयान् विभक्ततयोपलब्धातो भोक्ता आत्मोच्यते सर्वात्मत्वात् स्वन्त्रत्वाच् च।  
+महांश्चासावीश्वरश् चेति महेश्वरः देहादि-बुद्य्धन्तानां प्रत्गात्मत्वेनाविद्यया प्रकल्पितानां परम उपद्रष्टृत्वादि-लक्षण आत्मेति परमात्मा  
+इत्य् अनेन शब्देन चाप्युक्तः श्रुतौ कथितः।  
+यः परमात्मा श्रुताव् उक्तः स एव देहेस्मिन् पुरुषः परः अव्यक्ताद् उत्तमः पुरुषस्त्व् अन्यः  
+परमात्मेत्युदाहृत इति वक्ष्यमाणः। श्रुतिः साक्षी चेता केवलो निर्गुणश्चएष भूताधिपतिरेष लोकेश्वर एष लोक-पालःईशानं भूतभव्यस्य तस्सृष्ट्वा तदेवानुप्राविशत;अनेन जीवेनात्मनानुप्रविश्य नामरुपे व्याकर-वाणि–अव्यक्तात् पुरुषः परः इत्य्-आद्या।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.23॥ तद् एवं प्रकृति-मिथ्या-तादात्म्यात् पुरुषस्य संसारो न
-स्वरूपेणेत्युक्तं; कीदृशं पुनस् तस्य स्वरूपं यत्र न संभवति संसार
-इत्य् आकाङ्क्षायां तस्य स्वरूपं साक्षान्निर्दिशन्नाह -- उपद्रष्टेति।
-अस्मिन् प्रकृति-परिणामे देहे जीव-रूपेण वर्तमानो ऽपि पुरुषः परः
-प्रकृति-गुणासंसृष्टः परमार्थतोऽसंसारी स्वेन रूपेणेत्यर्थः।  
-यत उपद्रष्टा
-यथा।  
+॥13.23॥ तद् एवं प्रकृति-मिथ्या-तादात्म्यात् पुरुषस्य संसारो न स्वरूपेणेत्युक्तं; कीदृशं पुनस् तस्य स्वरूपं यत्र न संभवति संसार इत्य् आकाङ्क्षायां तस्य स्वरूपं साक्षान्निर्दिशन्नाह -- उपद्रष्टेति। अस्मिन् प्रकृति-परिणामे देहे जीव-रूपेण वर्तमानो ऽपि पुरुषः परः प्रकृति-गुणासंसृष्टः परमार्थतोऽसंसारी स्वेन रूपेणेत्यर्थः।  
+यत उपद्रष्टा यथा।  
 ऋत्विग्-यजमानेषु यज्ञ-कर्म-व्यापृतेषु  
-तत्-समीपस्थो ऽन्यः स्वयमव्यापृतो
-यज्ञ-विद्या-कुशलत्वादृत्विग्-यजमान-व्यापार-गुण-दोषाणाम् ईक्षिता
-तद्वत् कार्य-करण-व्यापारेषु स्वयमव्यापृतो विलक्षणस्तेषां कार्य-करणानां
-सव्यापाराणां समीपस्थो द्रष्टा न तु कर्ता पुरुषः।  
-स यत्-तत्र
-किंचित्पश्यत्य् अनन्वागतस् तेन भवत्यसङ्गो ह्ययं पुरुषः इति श्रुतेः।  
-अथवा
-देह-चक्षुर् मनो-बुद्ध्यात्मसु दृश्येषु मध्ये
-बाह्यान् देहादीन् अपेक्ष्यात्य-व्यवहितो द्रष्टात्मा पुरुष उपद्रष्टा।
-उपशब्दस्य सामीप्यार्थत्वात् तस्य चाव्यवधान-रूपस्य प्रत्यग्-आत्मन्येव
-पर्यवसानात्।  
+तत्-समीपस्थो ऽन्यः स्वयमव्यापृतो यज्ञ-विद्या-कुशलत्वादृत्विग्-यजमान-व्यापार-गुण-दोषाणाम् ईक्षिता तद्वत् कार्य-करण-व्यापारेषु स्वयमव्यापृतो विलक्षणस्तेषां कार्य-करणानां सव्यापाराणां समीपस्थो द्रष्टा न तु कर्ता पुरुषः।  
+स यत्-तत्र किंचित्पश्यत्य् अनन्वागतस् तेन भवत्यसङ्गो ह्ययं पुरुषः इति श्रुतेः।  
+अथवा देह-चक्षुर् मनो-बुद्ध्यात्मसु दृश्येषु मध्ये बाह्यान् देहादीन् अपेक्ष्यात्य-व्यवहितो द्रष्टात्मा पुरुष उपद्रष्टा। उपशब्दस्य सामीप्यार्थत्वात् तस्य चाव्यवधान-रूपस्य प्रत्यग्-आत्मन्येव पर्यवसानात्।  
 अनुमन्ता च कार्यकरणप्रवृत्तिषु  
-स्वयम् अप्रवृत्तो ऽपि प्रवृत्त
-इव संनिधि-मात्रेण तद् अनुकूलत्वाद् अनुमन्ता।  
-अथवा स्व-व्यापारेषु
-प्रवृत्तान्देहेन्द्रियादीन् न निवारयति  
-कदाचिद् अपि तत्-साक्षि-भूतः पुरुष
-इति अनुमन्ता साक्षी च इति श्रुतेः।  
-भर्ता देहेन्द्रियम् अनो-बुद्धीनां संहतानां
-चैतन्याध्यास-विशिष्टानां स्व-सत्तया स्फुरणेन च धारयिता पोषयिता च।  
-भोक्ता
-बुद्धेः सुख-दुःख-मोहात्मकान् प्रत्ययान्स्व-रूप-चैतन्येन प्रकाशयतीति निर्विकार
-एवोपलब्ध्वा।  
-महेश्वरः सर्वात्मत्वात्स्व-तन्त्रत्वाच् च महान् ईश्वरश् चेति
-महेश्वरः परमात्मा देहादि-बुद्ध्य्-अन्तानाम् अचेतनानामविद्ययात्मत्वेन कल्पितानां
-परमः प्रकृष्ट उपद्रष्टृत्वादि-पूर्वोक्त-विशेषण-विशिष्ट आत्मा परमात्मा
-इत्य् अनेन शब्देनाप्य् उक्तः कथितः श्रुतौ।  
-चकाराद् उपद्रष्टेत्यादि-शब्दैर् अपि स एव
-पुरुषः पर उत्तमः,पुरुषस्त्व् अन्यः  
+स्वयम् अप्रवृत्तो ऽपि प्रवृत्त इव संनिधि-मात्रेण तद् अनुकूलत्वाद् अनुमन्ता।  
+अथवा स्व-व्यापारेषु प्रवृत्तान्देहेन्द्रियादीन् न निवारयति  
+कदाचिद् अपि तत्-साक्षि-भूतः पुरुष इति अनुमन्ता साक्षी च इति श्रुतेः।  
+भर्ता देहेन्द्रियम् अनो-बुद्धीनां संहतानां चैतन्याध्यास-विशिष्टानां स्व-सत्तया स्फुरणेन च धारयिता पोषयिता च।  
+भोक्ता बुद्धेः सुख-दुःख-मोहात्मकान् प्रत्ययान्स्व-रूप-चैतन्येन प्रकाशयतीति निर्विकार एवोपलब्ध्वा।  
+महेश्वरः सर्वात्मत्वात्स्व-तन्त्रत्वाच् च महान् ईश्वरश् चेति महेश्वरः परमात्मा देहादि-बुद्ध्य्-अन्तानाम् अचेतनानामविद्ययात्मत्वेन कल्पितानां परमः प्रकृष्ट उपद्रष्टृत्वादि-पूर्वोक्त-विशेषण-विशिष्ट आत्मा परमात्मा इत्य् अनेन शब्देनाप्य् उक्तः कथितः श्रुतौ।  
+चकाराद् उपद्रष्टेत्यादि-शब्दैर् अपि स एव पुरुषः पर उत्तमः,पुरुषस्त्व् अन्यः  
 परमात्मेत्युदाहृत इत्यग्रेपि वक्ष्यते।
 </details>
 
@@ -817,7 +938,19 @@ been presented in, '৷৷.also understand Me to be the Knower of the field'
 
 <details><summary>Mahadeva Sastri</summary>
 
-He who thus knows Purusha and Prakṛiti together with qualities, whatever his conduct, he is not born again.
+Spectator and Permitter, Supporter, Enjoyer, the Great Lord, and also spoken of as the Supreme Self, (is) the Purusha Supreme in this body.
+
+This twofold cause has been taught here for avoidance, (i. e., in order that we may try to remove it). The means of bringing about the removal of the (twofold) cause are Jñâna and Vairâgya, i. e., knowledge and indifference conjoined with saṁnyàsa or renunciation [^ms_13_23_1] as has been clearly taught in the Gîtâ-sàstra. This knowledge, the knowledge of Kshetra and Kshetrajña, has been imparted in the beginning of this discourse. And it has also been imparted in xiii. 12, et. seq., both by eliminating foreign elements (xiii. 12) and by attributing alien properties (xiii. 13, et. seq.)
+
+[^ms_13_23_1]: Vairàgya leads to saṁnyâsa; and knowledge coupled with saṁnyása brings about the cessation of avidyá and kâma.—A.
+
+Now again the Lord proceeds to teach directly what that knowledge is:
+
+Spectator (Upadrashtri): a bystander and a witness, Himself not acting. When priests and the sacrificer are engaged in a sacrificial act, there is another, an expert in sacrificial matters, sitting by their side, not taking part in the act, and discerning what is good and what is bad in the acts of the sacrificer and of the priests; just so, not taking part in the activities of the body and the senses, the Self is distinct from them, a near witness of the body and the senses and all their acts.—Or, it may be also explained thus: The body, the sense of sight, Manas, Buddhi, and the Self are the seers. Of these, the body is the most external seer; and viewed from the body inwards, the Self is the innermost and nearest seer, and beyond Him there is no seer in the interior. Thus, being the nearest seer, He is spoken of as ‘Upadrashtri.’ Or, the Self is Upadrashtri because, like the Upadrashtri in the sacrificial rite, He watches all. He is also the Permitter (Anumantri), expressing approbation or satisfaction concerning the acts of those who are engaged in action.—Or, though Himself not engaged in action while the body and senses are active, He seems to be active in co-operation with them.—Or, being their mere witness, He never stands in the way of those that are engaged in their respective activities. Supporter (Bhartṛi): The Self is called the Supporter, because the body, the senses, Manas and Buddhi—which aggregate together to serve the purposes of some one else, viz., the Intelligent Self, and which are, or which convey, mere reflections of the Intelligence—are what they are, only as made by that Intelligent Self. Enjoyer (Bhoktṛi): The Self is the enjoyer because by the Self who is ‘nitya-chaitanya-svarûpa’, i. e., whose inherent nature is eternal intelligence, just as heat is the inherent nature of fire, are clearly perceived, in their mutual relations, all states of mind (buddheh-pratyayàh), constituted of pleasure, pain and delusion, which, as they come into being, are permeated as it were by the intelligent Self. The Great Lord: As one with the whole universe and independent of all, He is the Great One as well as the Lord.
+
+The Supreme Self (Paramàtman): the Self who has been defined as the Spectator, etc., is Supreme, because He is superior to all those things—from the physical body up to the Avyakta—which are through ignorance mistaken for the Inner Self. Whence He is spoken of as ‘Paramátman’ in the sruti also.—Where is He?—Purusha, who transcends the Avyakta, as will be described hereafter in xv. 17, is here in this body.
+
+The Self treated of in xiii. 2 has been described at length, and the subject has been concluded. As to him who knows the Self thus described:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -913,6 +1046,23 @@ He who thus knows Purusha and Prakṛiti together with qualities, whatever his c
 कासावस्मिन् देह एवोपलभ्यते, विदुषां प्रत्यगभेदेनेत्य् अर्थः ।  
 स्वोक्त-रीत्या क्षेत्र-क्षेत्र-ज्ञयाथाऽऽत्म्यं यो वेत्ति तम् एवं स्तौति-
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अत्र भाष्यम्-ऽउपद्रष्टा समीपस्थः सन् द्रष्टा स्वयम् अव्यापृतो यथा ऋत्विग्यजमानेषु यज्ञकर्म व्यापृतेषु तटस्थोऽन्योऽव्यापृत्तो यज्ञविद्याकुशल ऋत्विग्यजमानव्यापारगुणदोषाणाम् ईक्षिता तद्वत् कार्यकारणव्यापारेषु अव्यापृत्तोऽन्यो विलक्षणस्तेषां कार्यकरणानां सव्यापाराणां सामीप्येन द्रष्टा उपद्रष्टा । अथवा देहचक्षुर्मनोबुद्ध्यात्मानो द्रष्टारः, तेषां बाह्यो द्रष्टा देहस्तत आरभ्य अन्तरतमश्च प्रत्यक् समीप आत्मा द्रष्टा यतः परोऽन्तरो नास्ति द्रष्टा स अतिशयसामीप्येन द्रष्टृत्वाद् उपद्रष्टा स्यात् । यज्ञोपद्रष्टृवद् वा सर्वविषयी करणादुपद्रष्टा ।ऽ इति । अत्रानन्दगिरिः-ऽकार्यकरणानां व्यापारवतां समीपे स्थितः संनिधि मात्रेण तेषां साक्षीत्येवमर्थत्वेन उपद्रष्टेति पदं व्याचष्टे समीपस्थ इति । लौकिकस्येव द्रष्टुरस्यापि स्वव्यापारविशिष्टतया निष्क्रियत्वविरोधमाशङ्क्याह स्वयमिति । स्वव्यापारादृते संनिधिरेव द्रष्टृत्वम् । दृष्टान्तेन स्पष्टयति-यथेति । उपद्रष्टेत्यस्यार्थान्तरमाह-अथवेति । बहूनां द्रष्टृत्वेऽपि कस्य उपद्रष्टृत्वं तत्राह-तेषामिति । उपोपसर्गस्य सामीप्यार्थत्वेन प्रत्यगर्थत्वात् तत्रैव सामीप्याऽवसानात् प्रत्यगात्मा च द्रष्टा चेत्युपद्रष्टा सर्वसाक्षी प्रत्यगात्मेत्यर्थः । उक्तमेव व्यनक्ति यत इति । यथा यजमानस्य ऋत्विजां च यज्ञकर्मणि गुणं दोषं वा सर्वयज्ञाऽभिज्ञः सन् उपद्रष्टाविषयी करोति तथाऽयमात्मा चिन्मात्रस्वभावः सर्वं गोचरयतीति उपद्रष्टेति पक्षान्तरमाहयज्ञेति ।ऽ इत्याह ।
+
+तदेवम् अर्थत्रयम्- उपद्रष्टा ऽसमीपस्थः सन् द्रष्टाऽ इति उप प्रत्यगात्मा च द्रष्टा चेति उपद्रष्टा ऽसर्वसाक्षी प्रत्यगात्माऽ इति, उपद्रष्टा इव उपद्रष्टा इति चेति । आद्ययोरर्थयोरुपद्रष्टृशब्दो । यौगिकः अन्त्ये तु गौणलाक्षणिक इति भेदः ॥ पूर्वत्रार्थे दृष्टान्तमात्रेण यजमानऋत्विकृततस्थवृत्तान्तोपन्यासः । अन्त्ये तु रूढयज्ञोपद्रष्टृशब्दस्यात्र लक्षणया तत्सदृशे प्रयोग इति भावः । अन्तरतमः सर्वाऽभ्यन्तरवर्तीत्यर्थः । प्रत्यग् अभ्यन्तवर्तीत्यर्थः ॥ (तथा) ऽअनुमन्ताऽ इत्युक्तः श्रुत्या । अनुभननम् । अनुमोदनम् जायमानासु इन्द्रियादीनां क्रियासु पार्श्वस्थस्य पुरुषस्य परितोषः, तत्कर्ता संनिधानमात्रेणैव । अथवा कार्यकारणप्रवृत्तिषु स्वयम् अप्रवृत्तोऽपि प्रवृत्त इव अनुकूलो विभाव्यते तेन अनुमन्ता च । अथवा प्रवृत्तान् स्वव्यापारेषु तत्साक्षिभूतः कदाचिदपि न निवारयतीत्यनुमन्ता इत्युक्तः श्रुत्या । (तथा) भर्ता इत्युक्तः श्रुत्या । भरणं नाम देहेन्द्रियमनोबुद्धीनां संहतानां धारणं तत्कर्ता, तत्कर्ताऽपि स्वसंनिधानमात्रेणैव । (तथा) भोक्ता इत्युक्तः-श्रुत्या । बुद्धेः सुखदुःखमोहात्मकप्रत्ययरूपभोगानामपि स्वसंनिधानमात्रेणैव कर्ता साक्षीत्यर्थः । भोक्ता अग्न्युष्णवद् नित्यचैतन्यस्वरूपेण बुद्धेः सुखदुःखमोहात्मकाः प्रत्ययाः सर्वविषयविषयाश्चैतन्यात्मग्रस्ताइव जायमाना विभक्ता विभाव्यन्ते इति भोक्ता आत्मोच्यते न तु भोगक्रियावत्त्वेन । (तथा) महेश्वर इत्युक्तः श्रुत्या । सर्वात्मकत्वाद् महानिति, स्वतन्त्रत्वाद् ईश्वरश्चेति महेश्वरः । पर-
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अस्मिन्प्रकृतिपरिणामे देहे स्थितोऽपि पुरुषः परो भिन्न एव तद्गुणेन लिप्यते; वस्तुतः स्वरूपेणासंसारीत्यर्थः । अत्र हेतवः— उपद्रष्टा, यथा हि ऋत्विग्यजमानेषु यज्ञकर्मव्यापृतेषु तत्समीपस्थोऽन्यः स्वयमव्यापृत एव यज्ञविद्याकुशलत्वादृत्विग्यजमानव्यापारगुणदोषाणामीक्षिता, तथा कार्यकरणव्यापारेषु स्वयमव्यापृतो विलक्षणस्तेषां कार्यकरणानां व्यापाराणां समीपस्थो द्रष्टा । अनुमन्ता, कार्यकरणप्रवृत्तिषु स्वयमप्रवृत्तोऽपि प्रवृत्त इव संनिधिमात्रेण तदनुकूलत्वादनुमन्ता । भर्ता, देहेन्द्रियादीनां सत्तास्फुरणदानेन धारयिता पोषयिता च । भोक्ता, मुखदुःखादिरूपाणां बुद्धिवृत्तीनामुपलम्भा । महेश्वरः, महाश्चामादित्यरश्च महेश्वरः । ऽएष सर्वेश्वर एष भूताधिपतिःऽ इति श्रुतेः । परमात्मेति चायुक्तः ऽस वा एष महानज आत्माऽ इत्यादिश्रुतिभिः । अत्रापि ऽउत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतःऽ इत्यत्र वक्ष्यते ।  
+तदेवम् ऽस च यो यत्प्रभावश्च इत्येतत्प्रपञ्चितम् । इदानीम् ऽयज्ज्ञात्वामृतमश्नुतेऽ इत्येतद्व्याचष्टे—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+वस्तुतस्तु सत्यत्वेन अयं संसारी न भवतीत्याह । उपद्रष्टेति । अस्मिन् अविद्याध्यस्ते प्रकृतिकार्ये देहे कारणरूपेण विद्यमानोपि पुरुषः परः भिन्न एव । तद्गुणैः न युज्यते इत्यर्थः । तमेव हेतुत्वेन विशिनष्टि । देहादिभ्यः भिन्नत्वादेव रज्जुसर्पवत् उप समीपे वर्त्तमानत्वात् द्रष्टा साक्षी तथा अनुमंता अनुमोदनकर्त्ता । स्वसंनिधिमात्रेण अंतर्बहिः अनुग्राहक इत्यर्थः । ऽसाक्षी चेता केवलो निर्गुणश्चऽ इति श्रुतेः । तथा ऐश्वरेण रूपेण भर्त्ता बिभर्त्ति इति अविद्यमानमपि स्वसत्तया पुष्णाति वा धारयतीति भर्त्ता तथा भोक्ता भुनक्तीति चेतनत्वात् अस्मिन्नेव सर्वस्यापि भोगस्य पर्यवसानात् भोक्ता । तथा महेश्वरः महांश्चासौ ईश्वरश्च महेश्वरः ब्रह्मादीनामपि अंतर्यामी । नियामक इत्यर्थः । तथा परमात्मा परा उत्कृष्टा चासौ मा ज्ञानशक्तिः परमा तया लक्ष्यते आत्मा स्वरूपं यस्य सः परमात्मा अथवा परमाणां उत्कृष्टब्रह्माद्युपाधीनां आत्मा तत्तद्रूपेण सर्वं प्रकाशयन् व्याप्नोतीति परमात्मा यद्वा परा चासौ सृष्टिस्थितिसंहारकत्वेन अतिशयवती मा माया च परमया सातत्येन व्याप्नोतीति परमात्मा यद्वा परस्य समष्टिजीवभूतस्य हिरण्यगर्भस्य
 </details>
 </details>
 
@@ -923,162 +1073,231 @@ He who thus knows Purusha and Prakṛiti together with qualities, whatever his c
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥13.23॥ यतश्च यत् \[13।4\] इत्याह -- उपद्रष्टेति। अनुमन्ता अन्वनु
-विशेषतो निरूपकः। पुरुषः सुखदुःखानामिति जीव उक्तः। पुरुषं प्रकृतिमिति
-जीवेश्वरौ सहैवोच्येते। अन्यत्र महातात्पर्यविरोधः। उत्कर्षे हि
-महातात्पर्यम्। तथा हि सौकरायणश्रुतिः -- अवाच्योत्कर्षे महत्त्वासर्ववाचां
-सर्वन्यायानां च महत्तत्परत्वम्। विष्णोरनन्तस्य परात्परस्य तच्चापि
-(तथापि) ह्यस्त्येव न चात्र शङ्का। अतो विरुद्धं तु यदत्र मानं तदक्षजादावथ
-वाऽपि युक्तिः। न तत्प्रमाणं कवयो वदन्ति न चापि युक्तिर्ह्यूनमतिर्हि
-दृष्टेः इति। अतो युक्तिभिरप्येतदपलापो न युक्तः। अतो यया
-युक्त्याऽविद्यमानत्वादि कल्पयति साऽप्याभासरूपेति सदैव माहात्म्यं
-वेदैरुच्यत इति सिद्ध्यति। अवान्तंर च तात्पर्यं तत्रास्ति। उक्तं च तत्रैव
--- अवान्तरं तत्परत्वं च सत्त्वे महद्वाऽप्येकत्वात्तु तयोरनन्ते इति;
-श्यामत्वाद्यभिधानाच्च। युक्तं च पुरुषमतिकल्पितयुक्त्यादेराभासत्वम्;
-अज्ञानसम्भवात्। न तु स्वतः प्रमाणस्य वेदस्याभासत्वम्। अदर्शनं च
-सम्भवत्येव पुंसां बहूनामप्यज्ञानात्। तर्ह्यस्मदनधीतश्रुत्यादौ
-विपर्ययोऽपि स्यादिति न वाच्यम्। यतस्तत्रैवाह -- नै(व)तद्विरुद्धा वाचो
-नै(व)तद्विरुद्धा युक्तय इति ह प्रजापतिरुवाच प्रजापतिरुवाच इति।
-तद्विरुद्धं च जीवसात्म्यमाभास एव चेति चोक्तम्। जनमेजय उवाच -- बहवः
-पुरुषा ब्रह्मन्नुताहो एक एव तु। को ह्यत्र (पुरुषः श्रेष्ठः का वा
-योनिरिहोच्यते) पुरुषश्रेष्ठस्तं भवान्वक्तुमर्हति। श्रीवैशम्पायन उवाच --
-नैतदिच्छन्ति पुरुषमेकं कुरुकुलोद्वह॥ बहूनां पुरुषाणां हि यथैका
-योनिरुच्यते॥ तथा तं पुरुषं विश्व(श्वं व्या)माख्यास्यामि गुणाधिकम् इति
-मोक्षधर्मे \[म.भा.12।350।13\]। न च तत्सर्वं स्वप्नेन्द्रजालवत्
-वैधर्म्याच्च न स्वप्नादिवदिति भगवद्वचनम्। न च स्वप्नवदेकजीवकल्पितत्वे
-मानं पश्यामः। विपर्यये मानानि चोक्तानि द्वितीये। उक्तं चायास्यशास्वायाम्
--- स्वप्नो ह वा अयं चञ्चलत्वान्न च स्वप्नो न हि विच्छेद एतदिति इति। नायं
-दोषः। नहीश्वरस्य जीवैक्यमुच्यते जीवस्य हीश्वरैक्यं ध्येयम्। तदपि न
-निरुपाधिकम्; अतो न प्रतिबिम्बत्वस्य विरोध्यैक्यम्। तथा च
-माधुच्छन्दसश्रुतिः -- ऐक्यं चापि प्रतिबिम्बेन विष्णोर्जीवस्यैवैतदृषयो
-वदन्ति इति। अहङ्गहोपासने च फलाधिक्यमाग्निवेश्यश्रुतिसिद्धम्।
-अहंग्रहोपासकस्तस्य साभ्यमभ्याशो ह वाऽश्नुते नात्र शङ्का इति। तदीयोऽहमिति
-ज्ञानमहंग्रह इतीरितः इति वामने। तद्वशत्वात्तु सोऽस्मीति भृत्यैरेव; न तु
-स्वत इति च। प्रातिबिम्ब्येन सोऽस्मि भृत्यश्चेति भावना। तथा
-ह्ययास्यशाखायाम् -- भृत्यश्चाहं प्रातिबिम्ब्येन सोऽस्मीत्येवं ह्युपास्यः
-परमः पुमान् सः इति। प्रातिबिम्ब्यं च तत्साम्यमेव।
+॥13.23॥ यतश्च यत् \[13।4\] इत्याह -- उपद्रष्टेति। अनुमन्ता अन्वनु विशेषतो निरूपकः। पुरुषः सुखदुःखानामिति जीव उक्तः। पुरुषं प्रकृतिमिति जीवेश्वरौ सहैवोच्येते। अन्यत्र महातात्पर्यविरोधः। उत्कर्षे हि महातात्पर्यम्। तथा हि सौकरायणश्रुतिः -- अवाच्योत्कर्षे महत्त्वासर्ववाचां सर्वन्यायानां च महत्तत्परत्वम्। विष्णोरनन्तस्य परात्परस्य तच्चापि (तथापि) ह्यस्त्येव न चात्र शङ्का। अतो विरुद्धं तु यदत्र मानं तदक्षजादावथ वाऽपि युक्तिः। न तत्प्रमाणं कवयो वदन्ति न चापि युक्तिर्ह्यूनमतिर्हि दृष्टेः इति। अतो युक्तिभिरप्येतदपलापो न युक्तः। अतो यया युक्त्याऽविद्यमानत्वादि कल्पयति साऽप्याभासरूपेति सदैव माहात्म्यं वेदैरुच्यत इति सिद्ध्यति। अवान्तंर च तात्पर्यं तत्रास्ति। उक्तं च तत्रैव -- अवान्तरं तत्परत्वं च सत्त्वे महद्वाऽप्येकत्वात्तु तयोरनन्ते इति; श्यामत्वाद्यभिधानाच्च। युक्तं च पुरुषमतिकल्पितयुक्त्यादेराभासत्वम्; अज्ञानसम्भवात्। न तु स्वतः प्रमाणस्य वेदस्याभासत्वम्। अदर्शनं च सम्भवत्येव पुंसां बहूनामप्यज्ञानात्। तर्ह्यस्मदनधीतश्रुत्यादौ विपर्ययोऽपि स्यादिति न वाच्यम्। यतस्तत्रैवाह -- नै(व)तद्विरुद्धा वाचो नै(व)तद्विरुद्धा युक्तय इति ह प्रजापतिरुवाच प्रजापतिरुवाच इति। तद्विरुद्धं च जीवसात्म्यमाभास एव चेति चोक्तम्। जनमेजय उवाच -- बहवः पुरुषा ब्रह्मन्नुताहो एक एव तु। को ह्यत्र (पुरुषः श्रेष्ठः का वा योनिरिहोच्यते) पुरुषश्रेष्ठस्तं भवान्वक्तुमर्हति। श्रीवैशम्पायन उवाच -- नैतदिच्छन्ति पुरुषमेकं कुरुकुलोद्वह॥ बहूनां पुरुषाणां हि यथैका योनिरुच्यते॥ तथा तं पुरुषं विश्व(श्वं व्या)माख्यास्यामि गुणाधिकम् इति मोक्षधर्मे \[म.भा.12।350।13\]। न च तत्सर्वं स्वप्नेन्द्रजालवत् वैधर्म्याच्च न स्वप्नादिवदिति भगवद्वचनम्। न च स्वप्नवदेकजीवकल्पितत्वे मानं पश्यामः। विपर्यये मानानि चोक्तानि द्वितीये। उक्तं चायास्यशास्वायाम् -- स्वप्नो ह वा अयं चञ्चलत्वान्न च स्वप्नो न हि विच्छेद एतदिति इति। नायं दोषः। नहीश्वरस्य जीवैक्यमुच्यते जीवस्य हीश्वरैक्यं ध्येयम्। तदपि न निरुपाधिकम्; अतो न प्रतिबिम्बत्वस्य विरोध्यैक्यम्। तथा च माधुच्छन्दसश्रुतिः -- ऐक्यं चापि प्रतिबिम्बेन विष्णोर्जीवस्यैवैतदृषयो वदन्ति इति। अहङ्गहोपासने च फलाधिक्यमाग्निवेश्यश्रुतिसिद्धम्। अहंग्रहोपासकस्तस्य साभ्यमभ्याशो ह वाऽश्नुते नात्र शङ्का इति। तदीयोऽहमिति ज्ञानमहंग्रह इतीरितः इति वामने। तद्वशत्वात्तु सोऽस्मीति भृत्यैरेव; न तु स्वत इति च। प्रातिबिम्ब्येन सोऽस्मि भृत्यश्चेति भावना। तथा ह्ययास्यशाखायाम् -- भृत्यश्चाहं प्रातिबिम्ब्येन सोऽस्मीत्येवं ह्युपास्यः परमः पुमान् सः इति। प्रातिबिम्ब्यं च तत्साम्यमेव।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥13.23॥ यतश्च यत् \[13।4\] इति वक्तुमित्युक्तं तत्केनोच्यते इत्यत आह --
-**यतश्चे**ति। इति प्रतिज्ञातमिति शेषः। अनुमन्ता अनुज्ञातेति कश्चित्।
-तदसत्; औदासीन्यप्राप्तौ भर्ता भोक्तेत्यादिविरोधादिति भावेन व्याचष्टे --
-**अनुमन्ते**ति। अनुशब्दः पुनरर्थे क्रियावृत्तिश्च तदर्थ इति ज्ञापनाय
-द्विरुक्तिः। विशेषत इति तृनोऽर्थः। निरूपकः कर्तव्यस्यालोचकः। य एनं वेत्ति
-पुरुषं इत्यत्र पुरुषशब्दं व्याख्यातुमुपोद्धातमाह -- **पुरुष** इति।
-सुखदुःखभोक्तृलिङ्गादिति भावः। सुखदुःखानां भोक्तृत्वे भोगे हेतुः कर्तेति
-व्याख्यानमामित्येदमुक्तम् व्याख्यानान्तरे तु भगवानेवात्र पुरुषःपुरुषः
-प्रकृतिस्थो हि \[13।22\] इति जीवः। उपलक्ष्यमेतत्; उपद्रष्टेतीश्वर उक्त
-इत्यपि द्रष्टव्यम्। ततः किं इत्यत आह -- **पुरुषमि**ति। यत एवमुभावपि
-प्रकृतौ अतोय एनं वेत्ति पुरुषं \[13।24\] इत्यत्र पुरुषशब्देन जीवेश्वरौ
-द्वावपि गृह्येते; द्वयोरपि परामर्शसम्भवात्। तर्हि द्वयोर्द्विवचनेन
-भाव्यमित्यत उक्तं **सहैवेति**; तन्त्रेण इत्यर्थः। अत्र कश्चित् \[शं\]य
-एनं वेत्ति पुरुषं साक्षात् अयमहमस्मि इत्येवमध्याहारेण जीवेश्वरैक्यं
-व्याख्यातवान्; तद्दूषयति -- **अन्यत्रे**ति। जीवेश्वरैक्ये सर्ववेदानां
-प्राधान्येन यत्प्रतिपादकत्वं तद्विरोधः। कथमित्यत आह -- **उत्कर्षे
-ही**ति। सर्वागमानामीश्वरस्य सर्वोत्कर्षे हि महातात्पर्यमित्यर्थः।
-तत्कुतः प्रागुक्तयुक्तेः श्रुतेश्चेत्याह -- **तथा ही**ति।
-विष्णोर्महत्त्वादेवावाच्यत्वेनोक्ते सर्वोत्कर्षे सर्वासां वेदवाचां
-सर्वन्यायानां न्यायव्युत्पादकस्य मीमांसाशास्त्रस्येति यावत्।
-महत्तत्परत्वं महातात्पर्यम्। अस्तूत्कर्षे महातात्पर्यम्;
-तथाप्युत्कर्षस्य सत्त्वं कुतः न हि जैनवाक्यस्य क्वचिन्महातात्पर्येऽपि
-तत्सत्त्वमस्तीत्यत आह -- **तच्चापी**ति। न केवलं तत्र तात्पर्यं; किन्तु
-तन्महत्त्वमपि चास्त्येव। धियां स्वतः प्रामाण्यादिति हेरर्थः।
-स्वतःप्रामाण्येऽपि बाधकाद्विषयासत्त्वं भवति। तदप्यत्र नास्तीत्याह -- **न
-चात्रे**ति। **शङ्के**ति। शङ्काहेतुर्बाधकमिति यावत्। कथं बाधकाभावः इत्यत
-आह -- **अत** इति। अत इत्यस्योत्तरत्रान्वयः। तत्रेश्वरस्य सर्वोत्कर्षे तु
-यद्विरुद्धं मानं शङ्क्यते तदपि किमक्षजादौ। अक्षजागमयोरन्यतरत्। अथवा
-युक्तिः। आद्यं निराकरोति -- **न तदि**ति। कवयो न्यायविदः। कुतः अत
-उपजीव्यवेदविरोधात्। एतेन द्वितीयोऽपि निरस्तः। तथापि विशेषं वक्तुमाह --
-**न चे**ति। युक्तिरपि नैव मानं; यतो दृष्टेः श्रुतेरूनमतिर्जात्यैव
-दुर्बलज्ञानोत्पादिका भगवदुत्कर्षे सर्वागमानां महातात्पर्यमित्यत्र
-पठितायाः श्रुतेः शेषेण योऽर्थो लब्धः सोऽपि प्रकृतोपयुक्त एव। उत्कर्षस्य
-सत्त्वाभावे जीवेश्वरैक्यस्य तद्विरोधाभावात् अतस्तं स्ववाक्येनाप्याह --
-**अत** इति। युक्तिभिरित्युपलक्षणम्। एतदपलापो
-भगवदुत्कर्षस्याविद्यमानत्वादिकल्पनम्। अत इत्युक्तमेवार्थं विशदयति --
-**अत** इति; वेदविरोधादित्यर्थः। आदिपदेनानिर्वाच्यत्वं गृह्यते
-भगवदुत्कर्षस्येति शेषः। साऽपीत्यपिशब्देन प्रत्यक्षादेः समुच्चयः।
-इतिशब्दो हेतौ बाधकाभावादित्यर्थः। उत्कर्षस्य प्रकृतत्वेऽपि तच्चापीति
-श्रौततच्छब्दव्याख्यानाय माहात्म्यमित्युक्तम्। ननु प्रतिपन्नस्य
-विद्यमानत्वादिकं बाधकाभावेन कल्प्यम् स्वतः प्रामाण्यात्। न चोत्कर्षस्य
-सत्त्वं वेदात्प्रतिपन्नम्। उत्कर्षे तत्सत्त्वे च तात्पर्याङ्गीकारे
-वाक्यभेदप्रसङ्गादित्यत आह -- **अवान्तरं चे**ति। चशब्दस्य तत्र सत्त्वे
-चेत्यन्वयः। उभयत्र महातात्पर्याभावान्न दोषः। एतत्कुतः इत्यत आह --
-**उक्तं चे**ति। तत्रैव तस्यामेव श्रुतावङ्गीकृत्य चेदमुक्तं;
-वस्तुतस्तूत्कर्षसत्त्वे महदपि तत्परत्वम्। कुतः
-अनन्तसम्बन्धिनोस्तयोरुत्कर्षस्य तत्सत्त्वस्य चैकत्वात्। अनन्त इति
-प्रकृतत्वादेवोक्तम्। **एतदुक्तं भव**ति -- प्रमाणं हि प्रवर्तमानं
-विधिरूपं निषेधरूपं वा; न तूदासीनं; तस्य च बाधाभावे स्वत एव
-सत्त्वासत्त्वलक्षणौ विधिनिषेधौ सिध्यतः; किं तत्र तात्पर्यान्तरकल्पनया
-इति। ननु निराकारमेव ब्रह्म श्रूयते तत्कथं तद्गुणोत्कर्षे सर्वश्रुतीनां
-महातात्पर्यं स्यादित्यत आह -- **श्यामत्वे**ति। एतच्चानन्तरातीताध्याये
-प्रपञ्चितम्। वेदविरोधाद्युक्त्यादेराभासत्वसम्भवात्। अज्ञानं
-चोपाधिव्यभिचारादिविषयम्। स्वतः प्रमाणस्यापौरुषतया
-पुरुषगुणानपेक्षप्रमाणत्वमित्युक्तम् तदयुक्तम्; नियामकाभावात्।
-विपर्ययस्यापि सुवचनादित्यत आह -- **युक्तं चे**ति। युक्तं सम्भावितम्।
-अज्ञानसम्भवात् अज्ञानमूलत्वसम्भवात्। अज्ञानं चोपाधिव्यभिचारादिविषयम्।
-स्वतः प्रमाणस्यापौरुषेयतया पुरुषगुणानपेक्षप्रमाणभावस्य
-युक्तेरज्ञानमूलत्वसम्भावना निर्बीजेत्यत आह -- **अदर्शनं चे**ति। सम्भवति
-शङ्कार्हमित्यर्थः। **एतदुक्तं भव**ति -- वेदस्य युक्त्यादेश्च
-परस्परविरोधे द्वयोः प्रामाण्यानुपपत्तावन्यतरस्याभासत्वे कल्पनीये
-युक्त्यादेरेव तत्कल्प्यं; सम्भवात्। न तु वेदस्य; असम्भवात्। निरवकाशेन
-सावकाशस्य बाधदर्शनादिति। पुरुषेष्वदर्शनमाशङ्कमानानामतिप्रसङ्गमाशङ्क्य
-निषेधति -- **तर्ही**ति। विपर्ययो भगवद्गुणोत्कर्षस्य सर्ववाचाम् इति
-श्रुत्यैवोक्तत्वादिति। परिहारे स्थितेऽन्यमप्याह -- **यत** इति। तस्यामेव
-श्रुतावाह वेदपुरुषः एतद्विरुद्धाः भगवद्गुणोत्कर्षविरुद्धाः। उत्कर्षे
-हीत्यादिनोक्तमुपसंहरति -- **तदि**ति। सर्ववेदानां यद्भगवद्गुणोत्कर्षे
-महातात्पर्यमुक्तं तद्विरुद्धं जीवसात्म्यमीश्वरेण जीवस्यैकात्म्यं
-सूत्रेतिहासविरुद्धं चेत्याह -- **आभास** इति। बहव इति पक्षेऽपि किं सर्वे
-समाः उतैकः श्रेष्ठः द्वितीये कोऽसावत्र पुरुषेषु श्रेष्ठः कथं च श्रेष्ठः
-तं तथा वक्तुमर्हतीति। एतदेतस्मिन् जगति किन्तु बहवः तेषां बहूनां
-पुरुषाणां मध्ये यो योनिः यः कारणभूतः श्रेष्ठः। तथा च तं पुरुषं तथा
-व्याख्यास्यामि। विश्वं व्याप्तम्। स्यादेतत्; सर्वं
-जगत्स्वप्नवदेकाज्ञानपरिकल्पितमित्येके;
-इन्द्रजालवदनेकाज्ञानकल्पितमित्यपरे। अपकृष्टापेक्षश्चोत्कर्षेः; तथा
-चापकृष्टस्य विश्वस्य मिथ्यात्वादुत्कर्षस्य सत्त्वं कथं स्यात् कथं च तत्र
-सर्ववेदानां महातात्पर्यं इत्यत आह -- **न चे**ति। भगवद्वचनं यत इति शेषः।
-इतोऽप्येवमित्याह -- **न चे**ति। कल्पितत्वे विश्वस्य एवं
-बहुजीवकल्पितत्वेऽपीति वाच्यम्। विपर्यये सत्यत्वे। तर्हि कथं विश्वस्य
-पुराणेषु स्वप्नादिसाम्यमुच्यते इत्यत आह -- **उक्तं चे**ति। अयं प्रपञ्चः
-स्वप्न इवोच्यते; चञ्चलत्वादनित्यत्वात् विकारित्वाच्च न तु स्वप्नः;
-साक्षान्मिथ्येति यावत्। कुतः एतत एतस्य विच्छेदो बाधो न हीत्यर्थः। यद्यपि
-स्वप्नः सत्यः तथाप्यङ्गीकारवादोऽयं मिथ्यार्थप्राचुर्याद्वा। ननु जीवस्य
-ब्रह्मणि अहं ब्रह्मास्मि \[बृ.उ.1।4।1\]
-इत्यहङ्ग्रहोपास्तिस्तावत्कर्तव्या; जीवश्च न सर्वोत्कृष्टः ततश्च
-तेनैकीभूतस्येश्वरस्य कथं सर्वोत्कर्ष इत्यत आह -- **नायमि**ति।
-बुद्धिस्थस्यायमिति परामर्शः कुतः इत्यत आह -- **न ही**ति। किं तर्ह्युच्यत
-इत्यत आह -- **जीवस्य ही**ति। स्यादयं दोषः; यदि अहं ब्रह्मास्मि
-इत्यादिनेश्वरमुद्दिश्य तस्यानुत्कृष्टजीवैक्यमुच्येत। नचैवं; किन्तु
-जीवमुद्दिश्य तस्येश्वरैक्यं अन्यथा ब्रह्म मदात्मकं भवति
-निर्देशप्रसङ्गादिति। सत्यमेतत्; जीवस्येश्वरैक्यमुच्यत इति। तथापि
-नोक्तदोषपरिहारः। यदीश्वरो वस्तुतः सर्वोत्कृष्टः स्यात्तदा कथं जीवस्य
-तदैक्यं स्यात् श्रुतस्यानुत्कृष्टत्वेनानुभवात्। अतो जीवस्य ब्रह्मणि
-तस्याहङ्ग्रहोपासनस्यान्यथाऽनुपपत्त्येश्वरस्य सर्वोत्कृष्टत्वं
-मिथ्येत्यङ्गीकार्यमित्यत आह -- **तदि**ति। यज्जीवस्येश्वरेणैक्यमुच्यते
-तदपि न निरुपाधिकं निरुपचरितम्; किन्तूपचारेणैवोच्यते। उपचारबीजं सहेतुकमाह
--- **अत** इति। यतः साक्षादैक्यं नार्थः अतोअहं ब्रह्मास्मि
-इत्यादावुच्यमानमैक्यं प्रतिबिम्बत्वविरोधि,प्रतिबिम्बत्वादन्यत् न भवति
-किन्तु प्रतिबिम्बत्वमेवेत्यर्थः। ननु साक्षादैक्यं कुतो नार्थः
-कुतश्चोपचारोऽपि प्रतिबिम्बत्वनिमित्तः इत्यत आह -- **तथा चे**ति।
-जीवस्यापि विष्णोरैक्यं यदृषयो वदन्ति तत्प्रतिबिम्बेनैव निमित्तेन
-हीत्यर्थः। इतश्चोपचारेणैवाहङ्ग्रहोपासनमित्याह -- **अहमि**ति। फलाधिक्यं
-मुख्यं फलमहङ्ग्रहोपासनस्य हि परमं प्रयोजनमीश्वरसारूप्यापत्तिरेव
-श्रुत्योच्यते। यदि च निरुपचरितमैक्यमुपास्यं स्यात् तथा तन्नोपपद्येत। तं
-यथा यथोपासते तदेव भवति इति श्रुतेरिति भावः। अभ्याशः समीपम्। अल्पेनैव
-कालेनेत्यर्थः। इतोऽप्युपचारेणैवाहङ्ग्रह इत्याह -- **तदीय** इति।
-भृत्यैरेवोपास्यत इति शेषः। स्वतः साक्षादैक्यात्। नन्वग्निर्माणवक
-इत्याद्युपचारो भेदज्ञानसहचरितो दृष्टः; न च प्रकृते तदस्ति;
-तत्कथमुपचारेणाहङ्ग्रहोपासनं इत्यतोऽत्रापि भेदज्ञानसाहित्यमस्तीति
-सप्रमाणकमाह -- **प्रातिबिम्ब्येने**ति। ननु बिम्बत्वमङ्गीकृतं
-चेदैक्यमेवोपपन्नमित्यत आह -- **प्रातिबिम्ब्यं** **चे**ति। तदधीनत्वं च
-ग्राह्यम्;तदीयोऽहं इत्युक्तत्वात्। एवशब्दस्त्वैक्यस्य व्यवच्छेदार्थः।
-एतेनक्षेत्रज्ञं चापि मां विद्धि \[13।3\] इत्यादेरपव्याख्यानमपास्तं भवति।
+॥13.23॥ यतश्च यत् \[13।4\] इति वक्तुमित्युक्तं तत्केनोच्यते इत्यत आह -- **यतश्चे**ति। इति प्रतिज्ञातमिति शेषः। अनुमन्ता अनुज्ञातेति कश्चित्। तदसत्; औदासीन्यप्राप्तौ भर्ता भोक्तेत्यादिविरोधादिति भावेन व्याचष्टे -- **अनुमन्ते**ति। अनुशब्दः पुनरर्थे क्रियावृत्तिश्च तदर्थ इति ज्ञापनाय द्विरुक्तिः। विशेषत इति तृनोऽर्थः। निरूपकः कर्तव्यस्यालोचकः। य एनं वेत्ति पुरुषं इत्यत्र पुरुषशब्दं व्याख्यातुमुपोद्धातमाह -- **पुरुष** इति। सुखदुःखभोक्तृलिङ्गादिति भावः। सुखदुःखानां भोक्तृत्वे भोगे हेतुः कर्तेति व्याख्यानमामित्येदमुक्तम् व्याख्यानान्तरे तु भगवानेवात्र पुरुषःपुरुषः प्रकृतिस्थो हि \[13।22\] इति जीवः। उपलक्ष्यमेतत्; उपद्रष्टेतीश्वर उक्त इत्यपि द्रष्टव्यम्। ततः किं इत्यत आह -- **पुरुषमि**ति। यत एवमुभावपि प्रकृतौ अतोय एनं वेत्ति पुरुषं \[13।24\] इत्यत्र पुरुषशब्देन जीवेश्वरौ द्वावपि गृह्येते; द्वयोरपि परामर्शसम्भवात्। तर्हि द्वयोर्द्विवचनेन भाव्यमित्यत उक्तं **सहैवेति**; तन्त्रेण इत्यर्थः। अत्र कश्चित् \[शं\]य एनं वेत्ति पुरुषं साक्षात् अयमहमस्मि इत्येवमध्याहारेण जीवेश्वरैक्यं व्याख्यातवान्; तद्दूषयति -- **अन्यत्रे**ति। जीवेश्वरैक्ये सर्ववेदानां प्राधान्येन यत्प्रतिपादकत्वं तद्विरोधः। कथमित्यत आह -- **उत्कर्षे ही**ति। सर्वागमानामीश्वरस्य सर्वोत्कर्षे हि महातात्पर्यमित्यर्थः। तत्कुतः प्रागुक्तयुक्तेः श्रुतेश्चेत्याह -- **तथा ही**ति। विष्णोर्महत्त्वादेवावाच्यत्वेनोक्ते सर्वोत्कर्षे सर्वासां वेदवाचां सर्वन्यायानां न्यायव्युत्पादकस्य मीमांसाशास्त्रस्येति यावत्। महत्तत्परत्वं महातात्पर्यम्। अस्तूत्कर्षे महातात्पर्यम्; तथाप्युत्कर्षस्य सत्त्वं कुतः न हि जैनवाक्यस्य क्वचिन्महातात्पर्येऽपि तत्सत्त्वमस्तीत्यत आह -- **तच्चापी**ति। न केवलं तत्र तात्पर्यं; किन्तु तन्महत्त्वमपि चास्त्येव। धियां स्वतः प्रामाण्यादिति हेरर्थः। स्वतःप्रामाण्येऽपि बाधकाद्विषयासत्त्वं भवति। तदप्यत्र नास्तीत्याह -- **न चात्रे**ति। **शङ्के**ति। शङ्काहेतुर्बाधकमिति यावत्। कथं बाधकाभावः इत्यत आह -- **अत** इति। अत इत्यस्योत्तरत्रान्वयः। तत्रेश्वरस्य सर्वोत्कर्षे तु यद्विरुद्धं मानं शङ्क्यते तदपि किमक्षजादौ। अक्षजागमयोरन्यतरत्। अथवा युक्तिः। आद्यं निराकरोति -- **न तदि**ति। कवयो न्यायविदः। कुतः अत उपजीव्यवेदविरोधात्। एतेन द्वितीयोऽपि निरस्तः। तथापि विशेषं वक्तुमाह -- **न चे**ति। युक्तिरपि नैव मानं; यतो दृष्टेः श्रुतेरूनमतिर्जात्यैव दुर्बलज्ञानोत्पादिका भगवदुत्कर्षे सर्वागमानां महातात्पर्यमित्यत्र पठितायाः श्रुतेः शेषेण योऽर्थो लब्धः सोऽपि प्रकृतोपयुक्त एव। उत्कर्षस्य सत्त्वाभावे जीवेश्वरैक्यस्य तद्विरोधाभावात् अतस्तं स्ववाक्येनाप्याह -- **अत** इति। युक्तिभिरित्युपलक्षणम्। एतदपलापो भगवदुत्कर्षस्याविद्यमानत्वादिकल्पनम्। अत इत्युक्तमेवार्थं विशदयति -- **अत** इति; वेदविरोधादित्यर्थः। आदिपदेनानिर्वाच्यत्वं गृह्यते भगवदुत्कर्षस्येति शेषः। साऽपीत्यपिशब्देन प्रत्यक्षादेः समुच्चयः। इतिशब्दो हेतौ बाधकाभावादित्यर्थः। उत्कर्षस्य प्रकृतत्वेऽपि तच्चापीति श्रौततच्छब्दव्याख्यानाय माहात्म्यमित्युक्तम्। ननु प्रतिपन्नस्य विद्यमानत्वादिकं बाधकाभावेन कल्प्यम् स्वतः प्रामाण्यात्। न चोत्कर्षस्य सत्त्वं वेदात्प्रतिपन्नम्। उत्कर्षे तत्सत्त्वे च तात्पर्याङ्गीकारे वाक्यभेदप्रसङ्गादित्यत आह -- **अवान्तरं चे**ति। चशब्दस्य तत्र सत्त्वे चेत्यन्वयः। उभयत्र महातात्पर्याभावान्न दोषः। एतत्कुतः इत्यत आह -- **उक्तं चे**ति। तत्रैव तस्यामेव श्रुतावङ्गीकृत्य चेदमुक्तं; वस्तुतस्तूत्कर्षसत्त्वे महदपि तत्परत्वम्। कुतः अनन्तसम्बन्धिनोस्तयोरुत्कर्षस्य तत्सत्त्वस्य चैकत्वात्। अनन्त इति प्रकृतत्वादेवोक्तम्। **एतदुक्तं भव**ति -- प्रमाणं हि प्रवर्तमानं विधिरूपं निषेधरूपं वा; न तूदासीनं; तस्य च बाधाभावे स्वत एव सत्त्वासत्त्वलक्षणौ विधिनिषेधौ सिध्यतः; किं तत्र तात्पर्यान्तरकल्पनया इति। ननु निराकारमेव ब्रह्म श्रूयते तत्कथं तद्गुणोत्कर्षे सर्वश्रुतीनां महातात्पर्यं स्यादित्यत आह -- **श्यामत्वे**ति। एतच्चानन्तरातीताध्याये प्रपञ्चितम्। वेदविरोधाद्युक्त्यादेराभासत्वसम्भवात्। अज्ञानं चोपाधिव्यभिचारादिविषयम्। स्वतः प्रमाणस्यापौरुषतया पुरुषगुणानपेक्षप्रमाणत्वमित्युक्तम् तदयुक्तम्; नियामकाभावात्। विपर्ययस्यापि सुवचनादित्यत आह -- **युक्तं चे**ति। युक्तं सम्भावितम्। अज्ञानसम्भवात् अज्ञानमूलत्वसम्भवात्। अज्ञानं चोपाधिव्यभिचारादिविषयम्। स्वतः प्रमाणस्यापौरुषेयतया पुरुषगुणानपेक्षप्रमाणभावस्य युक्तेरज्ञानमूलत्वसम्भावना निर्बीजेत्यत आह -- **अदर्शनं चे**ति। सम्भवति शङ्कार्हमित्यर्थः। **एतदुक्तं भव**ति -- वेदस्य युक्त्यादेश्च परस्परविरोधे द्वयोः प्रामाण्यानुपपत्तावन्यतरस्याभासत्वे कल्पनीये युक्त्यादेरेव तत्कल्प्यं; सम्भवात्। न तु वेदस्य; असम्भवात्। निरवकाशेन सावकाशस्य बाधदर्शनादिति। पुरुषेष्वदर्शनमाशङ्कमानानामतिप्रसङ्गमाशङ्क्य निषेधति -- **तर्ही**ति। विपर्ययो भगवद्गुणोत्कर्षस्य सर्ववाचाम् इति श्रुत्यैवोक्तत्वादिति। परिहारे स्थितेऽन्यमप्याह -- **यत** इति। तस्यामेव श्रुतावाह वेदपुरुषः एतद्विरुद्धाः भगवद्गुणोत्कर्षविरुद्धाः। उत्कर्षे हीत्यादिनोक्तमुपसंहरति -- **तदि**ति। सर्ववेदानां यद्भगवद्गुणोत्कर्षे महातात्पर्यमुक्तं तद्विरुद्धं जीवसात्म्यमीश्वरेण जीवस्यैकात्म्यं सूत्रेतिहासविरुद्धं चेत्याह -- **आभास** इति। बहव इति पक्षेऽपि किं सर्वे समाः उतैकः श्रेष्ठः द्वितीये कोऽसावत्र पुरुषेषु श्रेष्ठः कथं च श्रेष्ठः तं तथा वक्तुमर्हतीति। एतदेतस्मिन् जगति किन्तु बहवः तेषां बहूनां पुरुषाणां मध्ये यो योनिः यः कारणभूतः श्रेष्ठः। तथा च तं पुरुषं तथा व्याख्यास्यामि। विश्वं व्याप्तम्। स्यादेतत्; सर्वं जगत्स्वप्नवदेकाज्ञानपरिकल्पितमित्येके; इन्द्रजालवदनेकाज्ञानकल्पितमित्यपरे। अपकृष्टापेक्षश्चोत्कर्षेः; तथा चापकृष्टस्य विश्वस्य मिथ्यात्वादुत्कर्षस्य सत्त्वं कथं स्यात् कथं च तत्र सर्ववेदानां महातात्पर्यं इत्यत आह -- **न चे**ति। भगवद्वचनं यत इति शेषः। इतोऽप्येवमित्याह -- **न चे**ति। कल्पितत्वे विश्वस्य एवं बहुजीवकल्पितत्वेऽपीति वाच्यम्। विपर्यये सत्यत्वे। तर्हि कथं विश्वस्य पुराणेषु स्वप्नादिसाम्यमुच्यते इत्यत आह -- **उक्तं चे**ति। अयं प्रपञ्चः स्वप्न इवोच्यते; चञ्चलत्वादनित्यत्वात् विकारित्वाच्च न तु स्वप्नः; साक्षान्मिथ्येति यावत्। कुतः एतत एतस्य विच्छेदो बाधो न हीत्यर्थः। यद्यपि स्वप्नः सत्यः तथाप्यङ्गीकारवादोऽयं मिथ्यार्थप्राचुर्याद्वा। ननु जीवस्य ब्रह्मणि अहं ब्रह्मास्मि \[बृ.उ.1।4।1\] इत्यहङ्ग्रहोपास्तिस्तावत्कर्तव्या; जीवश्च न सर्वोत्कृष्टः ततश्च तेनैकीभूतस्येश्वरस्य कथं सर्वोत्कर्ष इत्यत आह -- **नायमि**ति। बुद्धिस्थस्यायमिति परामर्शः कुतः इत्यत आह -- **न ही**ति। किं तर्ह्युच्यत इत्यत आह -- **जीवस्य ही**ति। स्यादयं दोषः; यदि अहं ब्रह्मास्मि इत्यादिनेश्वरमुद्दिश्य तस्यानुत्कृष्टजीवैक्यमुच्येत। नचैवं; किन्तु जीवमुद्दिश्य तस्येश्वरैक्यं अन्यथा ब्रह्म मदात्मकं भवति निर्देशप्रसङ्गादिति। सत्यमेतत्; जीवस्येश्वरैक्यमुच्यत इति। तथापि नोक्तदोषपरिहारः। यदीश्वरो वस्तुतः सर्वोत्कृष्टः स्यात्तदा कथं जीवस्य तदैक्यं स्यात् श्रुतस्यानुत्कृष्टत्वेनानुभवात्। अतो जीवस्य ब्रह्मणि तस्याहङ्ग्रहोपासनस्यान्यथाऽनुपपत्त्येश्वरस्य सर्वोत्कृष्टत्वं मिथ्येत्यङ्गीकार्यमित्यत आह -- **तदि**ति। यज्जीवस्येश्वरेणैक्यमुच्यते तदपि न निरुपाधिकं निरुपचरितम्; किन्तूपचारेणैवोच्यते। उपचारबीजं सहेतुकमाह -- **अत** इति। यतः साक्षादैक्यं नार्थः अतोअहं ब्रह्मास्मि इत्यादावुच्यमानमैक्यं प्रतिबिम्बत्वविरोधि,प्रतिबिम्बत्वादन्यत् न भवति किन्तु प्रतिबिम्बत्वमेवेत्यर्थः। ननु साक्षादैक्यं कुतो नार्थः कुतश्चोपचारोऽपि प्रतिबिम्बत्वनिमित्तः इत्यत आह -- **तथा चे**ति। जीवस्यापि विष्णोरैक्यं यदृषयो वदन्ति तत्प्रतिबिम्बेनैव निमित्तेन हीत्यर्थः। इतश्चोपचारेणैवाहङ्ग्रहोपासनमित्याह -- **अहमि**ति। फलाधिक्यं मुख्यं फलमहङ्ग्रहोपासनस्य हि परमं प्रयोजनमीश्वरसारूप्यापत्तिरेव श्रुत्योच्यते। यदि च निरुपचरितमैक्यमुपास्यं स्यात् तथा तन्नोपपद्येत। तं यथा यथोपासते तदेव भवति इति श्रुतेरिति भावः। अभ्याशः समीपम्। अल्पेनैव कालेनेत्यर्थः। इतोऽप्युपचारेणैवाहङ्ग्रह इत्याह -- **तदीय** इति। भृत्यैरेवोपास्यत इति शेषः। स्वतः साक्षादैक्यात्। नन्वग्निर्माणवक इत्याद्युपचारो भेदज्ञानसहचरितो दृष्टः; न च प्रकृते तदस्ति; तत्कथमुपचारेणाहङ्ग्रहोपासनं इत्यतोऽत्रापि भेदज्ञानसाहित्यमस्तीति सप्रमाणकमाह -- **प्रातिबिम्ब्येने**ति। ननु बिम्बत्वमङ्गीकृतं चेदैक्यमेवोपपन्नमित्यत आह -- **प्रातिबिम्ब्यं** **चे**ति। तदधीनत्वं च ग्राह्यम्;तदीयोऽहं इत्युक्तत्वात्। एवशब्दस्त्वैक्यस्य व्यवच्छेदार्थः। एतेनक्षेत्रज्ञं चापि मां विद्धि \[13।3\] इत्यादेरपव्याख्यानमपास्तं भवति।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+अत्र जीवस्य शरीरसम्बन्धे सत्त्वादिगुणसङ्गः कारणमुच्यते, न तु परमात्मनस्तत्र सगुणत्वम् । परमार्थतस्तदनुपपत्तेः । तन्मिथ्यात्वस्य दूषितत्वादिति भावः । किं जीवस्य सत्त्वादिगुणसङ्गः सदसद्योनिजन्मसु स्वतन्त्रकारणमुत निमित्तमात्रम्? नाद्यः । जडत्वेन तदनुपपत्तेः । द्वितीये स्वतन्त्रकारणं वाच्यमिति शंकापरिहारत्वेन श्लोकमवतारयति ॥ स्वतन्त्रेति ॥ कथमनेन हरेः स्वतन्त्रकारणत्वमुच्यत इत्यतः प्रमाणवाक्येन श्लोकं व्याचष्टे ॥ सर्वेभ्य इति ॥ उपरि उपरि वर्तमानः, उत्तम इति यावत् । स्वानुकूल्येन स्वात्मनोऽविक्षेपकतया । मत्या बुद्धिपूर्वकम् । स्वातन्त्र्यं तत्र हेतुत्वेनैवोक्तम् । परमत्वादित्यनेन परमात्मेत्युक्तार्थं भवति । उपद्रष्टेत्यादौ सर्वत्रेतिशब्दान्वयोनानुमन्तृत्वे हेत्वभिधायकत्वं द्रष्टव्यम् । देहिनोन्य इत्यनेन परशब्दो व्याख्यातो भवति । नन्वनुमन्तुः प्राग्देहस्थितत्वेनानुक्तत्वादप्युक्तो देहेऽस्मिन्निति कथमुच्यत इत्यत आह ॥ मामिति ॥ ’ क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत ’ इति प्रागनुमन्तुर्देहगतत्वेनोक्तत्वादप्युक्तो देहेस्मिन्नित्युक्तिर्युक्तेति भावः । ननूपद्रष्टृत्वादिकमनुमन्तृत्वे हेतुत्वेनोच्यताम् । अनुमन्तुर्देहस्थतयोक्तत्वं किमर्थमुच्यत इत्यत आह ॥ तेनेति ॥ कोऽयमनुमन्तेत्यतो देहेऽप्युक्त इत्यनेनाहमेवानुमन्तेति दर्शयति ॥ देहस्थत्वेनात्मनः कथितत्वादिति भावः ॥
+
+’प्रकृतिं पुरुषं चैव’ इत्याद्युक्तार्थं बुभुत्सातिशयोत्पादनाय तज्ज्ञानफलमुच्यते-ऽय एनं’ इति । तत्प्रमाणवचनेनैव व्याचष्टे ॥ द्विविधमिति ॥ ज्ञात्वा परोक्षतः । ’सर्वथा वर्तमानः’ इत्यस्य प्रमादादन्यायेन वर्तमानोऽपि नियतमोक्ष इत्यर्थः । परमपुरषादिदर्शने किं साधनमित्यत आह ॥ अनादीति ॥ कथं नानात्वमित्यत आह ॥तत्रेति ॥ स्वयमिति ॥ स्वप्रतिभया ॥ तथेति ॥ उक्तप्रकारद्वयेन । अनेन ’ध्यानेन’ इत्युक्ताक्तें भवति । ’किञ्चित्’ इत्युक्त्यातेषां ध्यानातिरिक्तसाधनसद्भावेऽपि तस्याल्पत्वादनुक्तिरित्युक्तं भवति । ऋषयोऽन्तःप्रकाशा इत्यादौ ऋषीणामन्तर्दर्शननियमोक्तेः केचनेत्युक्तिः किमर्थेत्यत आह ॥ केचिदिति ॥ ऋष्यन्तरविषया श्रुतिरिति भावः । ’देवाः’ इत्यनेन ’अन्ये साङ्ख्येन’ इत्युक्तार्थं भवति । क्रमेण कालक्रमेण ।
+
+देवानां ध्यानाभावे दर्शनं भवति चेत्तर्हि दर्शनविरोधिध्यानं किमर्थं ते कुर्वन्तीत्यत आह ॥ येषामिति ॥ साङ्ख्यं प्रतिभा योगो दर्शनोपायो येषां ते साङ्ख्ययोगाः । ’प्रतिभा स्पष्टताक्रमात्’ इत्युक्तम् । तत्र सर्वोत्तमप्रतिभा देवेषु कस्य मुख्येत्यत आह ॥ ब्रह्मेति ॥ केचिदित्यनेन ’कर्म’ इति व्याख्यातं भवति । अत्रापि श्रवणप्रतिभयोल्पत्वं द्रष्टव्यम् । अन्य इत्यनेन ’अन्ये तु’ इत्युक्तार्थं भवति ।
+
+ऋषिदेवराज्ञां प्रतिभोक्ता । तत्र किमेतेषामेकविद्यैव प्रतिभाऽस्ति, अथ तारतम्येनेत्यपेक्षायामाह ॥ ऋषीनिति ॥ ब्रह्मणः प्रतिभाप्रमाणमाह ॥ ब्रह्मण इति ॥ तर्हि तस्य हरेः सकाशात् श्रवणं किमर्थमित्यत आह ॥ विष्णोरिति ॥ प्रीत्यर्थमेव, न तु ज्ञानार्थम् । केषां तर्हि ज्ञानार्थं श्रवणमित्यत आह अन्येषामिति ॥ मानुषेत्तरमिति ॥ मानुषाणां प्रायः श्रवणादेव ज्ञानमित्यर्थः । नन्वेवं ध्यानादियोगिनामपि श्रवणादिसद्भावे कथं मानुषाणां श्रुतवेदित्वं क्वचिदुच्यत इत्यत आह ॥ अत्यल्पेति ॥ एवं दर्शनसाधनं नानाविधमुक्त्वा प्रकृतमनुसन्धत्ते ॥ सर्व इति ॥
+
+यदुक्तं ध्यानादियोगिनामपि श्रवणाद्यस्तीति तदयुक्तम् । तथासति केषाञ्चित् ’श्रुत्वाऽन्येभ्यः’ इति विशिष्योक्त्यसम्भवादित्यत आह ॥ अन्येषामिति ॥ ध्यानादियोगिनां श्रवणादिसद्भावेऽपि मनुष्याणां ’श्रुत्वाऽन्येभ्यः’ उपासते इति विशेषोक्तिर्युक्ता । तेषामत्यल्पप्रतिभानत्वेन श्रवणबाहुल्य.सद्भावादिति भावः । अनेनात्यल्पप्रतिभानत्वादिति विवृतं भवति । कथं मनुष्याणामत्यल्पाऽपि प्रतिभा युज्यते । श्रुतिपरायणा इति श्रवणैकाश्रयत्वोक्तेरित्यत आह ॥ मनुष्याणामिति ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
-He who knows this Purusha and Prakriti together with their characteristics, in whatever state he may be,—he is not born again.
+Purusha (Jiva) standing in Prakriti indeed experiences the qualities or the results proceeding from Prakriti; the attachment to the qualities (Satva, Rajas and Tamas) is the cause for his going through births in good and evil wombs.
+
+V. Standing in Prakriti : imprisoned in the body and the Organs, the product of Prakriti. The qualites......from Prakriti : pleasures and pains resulting from the bondage of Prakriti. By the particle Hi (indeed) is indicated the relation of the body and the soul and the consequent experience are matters of unmistaken observation. Hence they cannot be mere illusion. The latter half shows how the pure Jiva has come to be in Prakriti. (22.)
+
+A. The attachment to Satva, &c., is after all a mediate cause of Jiva's passing through good and evil wombs. Even there the absolute cause is the Lord Himself. This is stated in the following:
+
+V. Anumantâ: (1) he who constantly considers what has to be done; (2) he who impels with forethought and according to his pleasure. Upadrashta: Upa = exalted above all others; Drashta = one who sees, a witness. He is even......body, i.e., as stated inverse (3.) Briefly the answer is the Kshetra derives its impulse or activity from the Supreme Being who is the 'most exalted witness, &c. (23.)
+
+A. What does the knowledge of Prakriti and Purusha lead to?
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+उपद्रष्टानुमन्ता च भर्ता भोक्ता महेश्वरः इत्यत्र उपद्रष्टा, उप समीपे द्रष्टा साक्षी ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ पुनरर्थ इति ॥ अव्ययानामनेकार्थत्वादिति भावः । तृनोऽर्थ इति ॥ तच्छीलादौ तृनो विधानादिति भावः । ननु प्रेरकत्वोपयोगिनः प्रेर्यद्रष्टृत्वादयो धर्मा इह वक्तव्यत्वेनाभिप्रेताः । अत एवोक्तं प्राक् ‘एवं धर्मविशिष्टात्प्रवर्तते क्षेत्रम् ’ इति । तन्निरूपकत्वं यदि ज्ञापकत्वं तदेन्द्रियादेस्तथात्वेऽपि प्रेरकत्वाभावात् तद्व्यभिचारः । यदि चोपदेष्टृत्वं तदाऽसिद्धिः । ईश्वरस्य ब्रह्माद्युपदेष्टृत्वेऽपि क्षेत्रान्तर्भूतसर्वोपदेष्टृत्वाभावादित्यत आह– कर्तव्यस्यालोचक इति ॥ इदमनेन कर्तंु शक्यमिति विमर्शवानित्यर्थः । व्याख्यानान्तरे ‘य एवं वेति पुरुषम्’ इत्यत्र पुरुषपदेन जीवग्रहणसिद्ध्यर्थमाह– पुरुषः प्रकृतिस्थो हीति ॥
+
+भाष्यमते पूर्वमीश्वरानुक्तेरुत्तरत्र कथं तद्ग्रहणमित्यत आह– उपलक्षणमिति ॥ तन्त्रेणेति ॥ सकृत्कृतमनेकोपकारकं तन्त्रं, तेनेत्यर्थः ।
+
+------------------------------------------------------------------------
+
+भाष्यम्
+
+॥ प्रागुक्तयुक्तेरिति ॥ ‘मोक्षो हि महापुरुषार्थः’ इत्यादिनेति शेषः । तात्पर्यस्य शब्दथर्मत्वादाह– न्यायव्युपादकस्येति ॥ क्वचिदिति ॥ जगतः सप्त-भङ्गित्वादावित्यर्थः ॥ अप्रामाण्योपपादनोपयोगितया व्याचष्टे– न्यायविद इति ॥ उपजीव्यविरोध्यप्रमाणमिति न्यायविद इत्यर्थः । अत इत्यस्योत्तरत्रान्वय इत्येतद्दर्शयति– अत उपजीव्यवेदविरोधादिति ॥ ननु युक्तिरपि नैवोत्कर्षश्रुतिबाधिका इत्यत्रार्थे दृष्टिशब्दोक्त-प्रत्यक्षापेक्षया दुर्बलज्ञानोत्पादकत्वं कथं हेतुः । व्यधिकरणत्वादित्यत आह– श्रुतेरिति ॥ ‘यतस्ता हरिणा दृष्टाः’ इत्युक्त्वा ‘श्रुतयो दृष्टयश्चेति तेनोच्यन्ते’ इत्युक्तेरिति भावः । श्रुतियुक्त्योर्मतिविषयत्वे साम्यात् कथं युक्तेरूनमतित्वमित्यतस् तृतीयार्थे बहुव्रीहिरिति भावेनाह– दुर्बलज्ञानेति ॥ दुर्बलत्वे हेतुः– जात्येति ॥ उत्सर्गेणेत्यर्थः ॥
+
+------------------------------------------------------------------------
+
+भाष्यम्
+
+॥ युक्तिभिरित्युपलक्षणमिति ॥ अनेन मूले युक्ति-भिरपीत्यपिशब्दः प्रामादिक इति सूचितम् । अन्यथा ‘सापि’ इत्यपिशब्देन प्रत्यक्षादेः सङ्ग्रह इतिवदत्राप्यपिपदेन प्रत्यक्षादेः सङ्ग्रह इत्येव ब्रूयात् । यद्वैतदपलापोऽपिशब्दो भिन्नक्रमः पूर्वोक्तसमुच्चायक इत्याहुः– श्रौततच्छब्देति ॥ श्रुतावुत्कर्षे महत्त्वादित्युभयोः प्रकृतत्वेऽपि तदिति नपुंसकेन महत्त्वस्यैव परामर्श इति भावः । तत्रेत्यस्यार्थः– सत्त्व इति ॥
+
+ननु वस्तुतत्सत्वयोः सर्वत्राप्येकत्वात् किम् ‘अनन्त’ इति विशेषोक्तेत्यत आह– प्रकृत-त्वादेवेति ॥ ननु उत्कर्षे तत्सत्वे च महातात्पर्योक्तौ वाक्यभेदतादवस्थ्यम् । न च तयोरैक्याददोषः । तर्ह्युत्कर्षे तत्सत्वे च महातात्पर्यम् इति समुच्चयोक्त्ययोगादित्यत आह– एतदुक्तं भवतीति ॥ ननु यदि ब्रह्मणः श्यामत्वादिकं तर्हि ‘अशब्दमस्पर्शमरूपम्’ इत्यादेः का गतिरित्यत आह– एतच्चेति ॥ ‘अरूपत्वादेस्तु’इत्यादिनेति शेषः । लौकिक-रूपाद्यभावपरत्वं श्रुतेरिति भावः ।
+
+------------------------------------------------------------------------
+
+भाष्यम्
+
+ननु युक्त्यादेराभासत्वं युक्तिसिद्धमिति कथम् । अज्ञान-सम्भवादिति सम्भावकस्योक्तेरित्यत आह– सम्भावितमिति ॥ अचेतने युक्त्यादौ कथमज्ञान-सम्भव इत्यत आह– अज्ञानमूलत्वेति ॥ ननु करणप्रामाण्यस्योत्पत्तौ स्वतस्त्वं नाम प्रमा-जननशक्तेर् ज्ञानजननशक्त्यभिन्नत्वम् । तच्च युक्त्यादिसाधारणमिति । ‘स्वतःप्रमाणस्य’ इति विशिष्योक्तिरयुक्तेत्यत आह– अपौरुषेयतयेति ॥ ननु सम्भवतीत्यनेनोत्कटैककोटिकसंशय उक्तः । स चानेकाकोटिकसंशयस्थलेऽव्यापक इत्यत आह– शङ्कार्हमित्यर्थ इति ॥ ननु युक्त्यादेर् वेदस्य च वैषम्यमात्रमुक्तं नत्वन्यतरस्याभासत्वे नियामकमित्यत आह– एतदुक्तमिति ॥
+
+------------------------------------------------------------------------
+
+भाष्यम्
+
+‘को ह्यत्र पुरुषश्रेष्ठः’ इति प्रश्नघटनायामाह– बहव इति ॥ पक्षेऽपीति ॥ तं तथेति प्रतिवचनगततथाशब्दस्याप्रसादादाह– कथं च श्रेष्ठ इति ॥ दृष्टान्तद्वयोक्तिकृत्यं दर्शयन्नेव असङ्गतिपरिहाराय आक्षेपिकां सङ्गतिमाह– स्यादेतदित्यादिना ॥
+
+------------------------------------------------------------------------
+
+भाष्यम्
+
+॥ पुराणेष्विति ॥ ‘स्वप्नमनोरथो यथा’ इत्यादिष्वित्यर्थः । भूधरादेश्चञ्चलत्वाभावादाह– अनित्यत्वादित्यादि ॥ स्वप्नः सत्य इति ॥ तथा च तत्साम्योक्तिर् नानिष्टेत्यनित्यत्वादिना तदुपपादनं व्यर्थमिति भावः । अङ्गीकारवाद इति ॥ परोक्तस्वप्नमिथ्यात्वमङ्गीकृत्य पुराणेषु तत्साम्योक्त्या प्रसक्तं विश्वमिथ्यात्वं निरसितुमयं प्रवाद इत्यर्थः । न च मिथ्यार्थस्यानित्यत्वाद्यभावः परमते । मिथ्यात्वस्याविद्योपादानकत्वात् । ज्ञाननाश्यत्वाच्चानित्यत्वादेः सत्त्वादिति भावः । स्वमतेनाह– मिथ्यार्थेति ॥ तथा च मल्लग्रामादिवत् प्राचुर्यापेक्षया व्यपदेशात् पुराणेषु स्वप्नसाम्योक्तौ प्रपञ्चस्य मिथ्यात्वं प्रसज्ज्येत । अतस् तदुपपादनं कृतमिति भावः । ननु स्वमते मिथ्यार्थस्यात्यन्तासत्वात् कथमनित्यत्वादिकम् इति वाच्यम् । अनित्यत्वं नित्यत्वाभावः विकारित्वम् एकप्रकारेणा-नवस्थानमित्यभ्युपगमात् ।
+
+------------------------------------------------------------------------
+
+भाष्यम्
+
+॥ अहंग्रहोपास्तिरिति ॥ ‘अहंग्रहोपासक’ इत्यादि-वक्ष्यमाणानुसारेणैवमुक्तम् ।
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ औदासीन्येति ॥ अनुज्ञामात्रदातुर्लोके औदासीन्य-दर्शनादिति भावः । विरोधादिति ॥ तत्र भर्तृत्वादौ स्वातन्त्र्यप्रतीतेरिति भावः । क्रिया-वृत्तिश्चेति ॥ मन्तृशब्दोक्तकर्तव्यालोचनरूपक्रियाया आवृत्तिः पुनरर्थकानुशब्दार्थ इत्यर्थः । तृनोऽर्थ इति ॥ तृनस्ताच्छील्यादौ विहितत्वात् । तत्रादिपदेन विशेषरूपार्थस्यापि ग्रहणादिति भावः । ननु निरूपकः’ इत्युक्तेऽपि, आज्ञामात्रदातृत्वम् । अत्र प्राप्तौदासीन्यमनिवार्यमेव इत्यत आह– कर्तव्यस्येति ॥ अनेन मनुधात्वर्थ उक्तोे भवति । ततश्च प्रेरक इति भावः ॥ व्याख्यानान्तर इति ॥
+
+‘जीवस्य सुखदुःखानां भोगशक्तिप्रदः सदा । परमः पुरुषो विष्णुः.......... ॥’
+
+इति प्रमाणानुसारेण जीवानां भोक्तृत्वे भोगशक्तिप्रदाने परमात्मा हेतुरिति तात्पर्यगत-व्याख्यानान्तर इत्यर्थः । तथा च तदपि व्याख्यानान्तरमित्याशयः ।
+
+ननु य एवं वेत्ति पुरुषं प्रकृतिं च’ इत्यत्र पुरुषशब्देन जीवेश्वरयोः परामर्श इति भाष्ये व्याख्यानान्तरे च समम् । तत्र व्याख्यानान्तरे च पुरुषशब्देन जीवः कुत्र प्रकृतः? ‘पुरुषः सुखदुःखानाम्’ इत्यत्र पुरुषपदस्येश्वरपरत्वात् । तथा च ‘य एवं वेत्ति पुरुषम्’ इत्यत्र पुरुषपदेन तत्परामर्शो न सम्भवति इत्यत आह– पुरुष इति ॥ एवं च व्याख्यानान्तरे ‘य एव वेत्ति पुरुषम्’ इत्यत्र पुरुषपदेनोभयपरामर्शो युक्त इति भावः ।
+
+नन्वत्र भाष्ये ‘य एनं वेत्ति पुरुषं प्रकृतिं च’ इति जीवेश्वरौ सहैवोच्येते’ इत्युच्यते । तत्र पुरुषपदेन कथमुभयोः परामर्शः, अप्रकृतत्वाद् इति शङ्कायां ‘पुरुषः सुखदुःखानाम् इति जीव उक्तः’ इत्यनेन जीवस्य प्रकृतत्वमुक्तम् । ईश्वरस्य तु कथं प्रकृतत्वम् इत्यतः ‘पुरुषः सुखदुःखानाम्’ इति जीव उक्त इति भाष्यमुपलक्षणपरमित्याह– उपलक्षणमेतदिति ॥ ‘पुरुषशब्देन’ इति शेषोक्तिः – द्बिवचनेनेति ॥ ‘य एतौ वेत्ति पुरुषौ प्रकृतिं च’ इति द्विवचनं गीतायां स्यादित्यर्थः । तन्त्रेणेति ॥ सकृदुक्तम् अनेकोपकारकं तन्त्रम्, तन्न्याया-श्रयेणेत्यर्थः ॥ २३ ॥
+
+॥ प्रागुक्तेति ॥ ‘मोक्षो हि महापुरुषार्थः’ इति द्वितीया-ध्यायोक्तेत्यर्थः । तात्पर्यस्य शब्दधर्मत्वादाह– न्यायव्युत्पादकस्येति ॥ क्वचिदिति ॥ ‘सप्तभङ्गित्वादावित्यर्थः । तत्सत्वमिति ॥ तस्यार्थस्य सत्त्वमित्यर्थः । महत्त्वमिति ॥ महत्त्वरूपोऽर्थ इत्यर्थः । प्रामाण्यादिति ॥ प्रामाण्यस्यार्थसत्ताघटितत्वादिति भावः । शङ्काहेतुरिति ॥ विषयासत्त्वशङ्काहेतुरित्यर्थः ।
+
+उत्तरत्रेति ॥ ‘न तत्प्रमाणं कवयो वदन्ति’ इत्यत्र हेतुत्वेनान्वय इत्यर्थः । ‘उत्तर-त्रान्वयः’ इत्युक्तमेव दर्शयति– अत उपजीव्यवेदविरोधादिति ॥ अयमभिसन्धिः । साक्षाद् ‘विष्णुर्दोषी’ इत्यत्र प्रत्यक्षाप्रवृत्तेः, ‘विष्ण्ववतारो रामादिर्दोषी इति तदभिन्नो विष्णुरपि दोषी’ इत्येवं सर्वोत्कर्षविरुद्धदोषग्राहिणा प्रत्यक्षेणोत्पत्तव्यम् । तत्र सर्वथा रामादेर्विष्णुत्वं तावज्ज्ञातव्यम् । न चैतत् प्रत्यक्षवेद्यम् । नाप्यनुमानवेद्यम् । केवलस्य तस्याप्रामाण्यात् । तस्माद् वेदादिना एतज्ज्ञातव्यम् । वेदश्च सर्वोऽप्येकवाक्यम् । स च सर्वरूपोपेतस्य विष्णोर्निर्दोषत्वमेव प्रतिपादयति, इति उपजीव्यवेदविरोधादप्रमाणमेव सर्वोत्कर्षविरुद्धदोषग्राहि प्रत्यक्षम् ।
+
+तथा भगवद्रूपेषु सर्वोत्कर्षविरुद्धदोषं प्रतिपादयत् पुराणाद्यागमवाक्यं स्वमूलभूतत्वेन स्वोपजीव्यवेदविरुद्धत्वाद् अप्रमाणमेवेति । यथोक्तमनुव्याख्याने ‘आगमेन हि विष्णुत्वं ज्ञात्वा दोषोऽत्र कल्प्यते’ इत्यादि । पुराणस्योपजीव्यश्च वेद एव न चापरः’ इति च । यद्वा सर्वोत्कर्षाभावग्राहकप्रत्यक्षागमौ प्रति प्रतियोगिभूतसर्वोत्कर्षप्रतिपादकवेदस्योपजीव्यत्वात् तद्विरोध इत्यर्थो द्रष्टव्यः । एतेनेति ॥ ‘विष्णुर्दोषी चेतनत्वाद् इति युक्तेर् धर्मिभूतविष्णोरज्ञाने आश्रयासिद्धत्वप्रसङ्गेन, तज्ज्ञाने वाच्ये, तस्य च वेदेतरप्रमाणेनासम्भवाद् वेदेनैव वाच्ये, तेन निर्दोषतयैव सिद्धत्वाद् उपजीव्यवेदविरोधेन सर्वोत्कर्षविरुद्धदोषादौ युक्तिरपि न शङ्कार्हेत्यर्थः ॥
+
+‘यतस्ता हरिणा दृष्टाः श्रुता एवापरैर्जनैः ।
+
+श्रुतयो दृष्टयश्चेति तेनोच्यन्ते पुरातनैः ॥’
+
+इति वचनं हृदि निधायाह– दृष्टेः श्रुतेरिति ॥ शेषेणेति ॥ ‘तच्चापि ह्यस्त्येव’ इत्यादि-नेत्यर्थः । प्रकृतोपयुक्तमेव दर्शयति– उत्कर्षस्येति ॥ बाधकाभावेन सत्त्वोपपादकत्वात् प्रकृतोपयोग इत्यर्थः । उपलक्षणमिति ॥ विरुद्धप्रत्यक्षागमयोरित्यर्थः । अत इत्युक्तमिति ॥ ‘न तत्प्रमाणाम् ’ इत्यत्र हेतुकथनपरेण ‘अतः’ इत्यनेनोक्तमित्यर्थः । समुच्चय इति ॥ सर्वोत्कर्षविरोधित्वेन आशङ्क्यमानप्रत्यक्षागमयोः समुच्चय इत्यर्थः । ननु ‘उत्कर्षे हि’ इत्युत्कर्षस्य प्रकृतत्वात् ‘सन्नेवोत्कर्षः’ इति वक्तव्ये ‘सदेव माहात्म्यम्’ इति कस्मादुक्तम् इत्यत आह– उत्कर्षस्येति ॥
+
+‘तत्र’ इत्यनूद्य ‘सत्त्वे’ इति व्याख्याय तत्र चशब्दः संयोजितः । तथा च ‘उत्कर्षे महातात्पर्यम्, सत्त्वे चावान्तरम्’ इत्यर्थः । अङ्गीकृत्येति ॥ उत्कर्षतत्सत्त्वयोर् धर्मधर्मिभावेन भेदमङ्गीकृत्य उभयत्र महातात्पर्याभावेन वाक्यभेदो नेत्येतदङ्गीकृत्योक्तमित्यर्थः । ‘तयोः’ इत्यन्तेनैव पूर्णत्वात् श्रुतौ ‘अनन्ते’ इति पदमधिकम् इत्यत आह– प्रकृतत्वादेवोक्तमिति ॥ ‘विष्णोरनन्तस्य परात्परस्य’ इति पूर्ववाक्य इत्यर्थः ।
+
+प्रमाणम् उत्कर्षादिप्रतिपादकम् । तस्य प्रमाणप्रतिपादितोत्कर्षरूपार्थस्य । नत्विति ॥ विधिनिषेधाववधूय प्रत्ययायोगादिति भावः । तत्र सत्त्वे । तात्पर्यान्तरेति ॥ उत्कर्षे तत्सत्त्वे च पृथक् तात्पर्यं न कल्प्यम् । उत्कर्षे महातात्पर्यसिद्ध्या तत्सत्त्वेऽपि तत्सिद्धेरिति भावः । अनन्तरातीताध्याय इति ॥ ‘श्यामोऽथ वा हृदये सोऽष्टबाहुर् ध्येयः स वै लोहितादित्यवर्णः’ इत्यादिश्रुतेरुदाहरणेन प्रपञ्चितमित्यर्थः ॥
+
+॥ इत्युक्तम् अतः’ इत्यनेनेत्यर्थः । विपर्ययस्यापीति ॥ युक्त्यादिविरोधेन वेदस्याप्याभासत्वस्येत्यर्थः । उपाधीति ॥ तथा च ‘उपाधिप्रतिपक्षौ तु क्व नामातीव दुर्वचौ’ इति वचनादुपाधिव्यभिचारसत्प्रतिपक्षादिभिर् युक्त्यादेराभासत्वं वक्तुं शक्यमिति भावः । ननु युक्त्यादेरपि स्वतः प्रामाण्यात् किं विशिष्याभिधीयते ‘स्वतः प्रमाणस्य वेदस्य?’ इत्यतस्तद्व्याचष्टे– अपौरुषेयेत्यादिना ॥ गुणेति ॥ आप्तोक्तत्वेत्यर्थः । अदर्शनमितीति ॥ उपाधिव्यभिचारयोरदर्शनमिति भावः ।
+
+सम्भवादिति ॥ अज्ञानमूलकत्वसम्भवादित्यर्थः । ततश्च सावकाशत्वमिति भावः । असम्भवादिति ॥ अज्ञानमूलकत्वासम्भवादित्यर्थः । ततश्च निरवकाशत्वमिति भावः । आशङ्कमानानामिति ॥ कर्मणि षष्ठी । तथाच बहुष्वपि पुरुषेष्वज्ञानम् आशङ्कमानान् सिद्धान्तिनः प्रति पूर्वपक्षिणा दत्तो योऽतिप्रसङ्गस् तमाशङ्क्य इत्यर्थः । तर्हीतीति ॥ बहूनामप्यज्ञान इत्यर्थः । ‘सर्ववाचाम्’ इत्यतः पूर्वं ‘कुतो न वाच्यमिति चेत्’ इति वाक्य-मध्याहार्यम् । समानश्चासावात्मा च सात्मा, तस्य भावः सात्म्यं समानशब्दश्चैकत्वार्थक इत्याशयेनाह– सात्म्यमिति ॥
+
+॥ आभास इतीति ॥ ‘रूपं रूपं प्रतिरूपो बभूव’ इति प्रतिबिम्बत्वाच्च न मत्स्यादिसाम्यमिति सूत्रार्थः । कथं केन धर्मेण । तम् पुरुषम् । तथा तद्धर्मविशिष्टत्वेन । ‘नैतदिच्छन्ति’ इत्याद्यनन्तरम् अध्याहार्यमाह– किन्त्विति ॥ अभेदस्य बाधितत्वात् । पूर्णार्थकत्वे च ‘गुणाधिकम्’ इत्यनेन पुनरुक्तिप्रसङ्गादाह– व्याप्तमिति ॥ एकेति ॥ एकजीवेत्यर्थः । अनेकेति ॥ अनेकजीवेत्यर्थः । ‘वैधर्म्याच्च’ इति सूत्रस्य ‘न च दृष्टस्यापि स्वप्नादिवदभावः । तस्योत्तरकाले ‘स्वप्नोऽयम्, ‘नायं सर्पः’ इत्याद्यनुभवात् । न चात्र ‘तादृशं प्रमाणमस्ति’ इत्यर्थो द्रष्टव्यः ।
+
+॥ पुराणेष्विति ॥ ‘अविद्यमानोऽप्यवभाति हि द्वयो ध्यातुर्धिया स्वप्नमनोरथो यथा’ इति भागवतादिष्वित्यर्थः । साक्षात्् अनुपचारेण । सत्य इति ॥ तथा च ‘न च स्वप्नः’ इत्युक्तमयुक्तम् इति भावः । मिथ्यार्थे जाग्रत्त्वे । जाग्रद्दृष्ट-पदार्थाभेदस्यैव प्राचुर्येण प्रतीयमानत्वात्, तस्य च मिथ्यात्वात्, तदपेक्षया ‘न च स्वप्नः’ इत्युक्तमित्यर्थः ।
+
+॥ अहंग्रहोपास्तिरिति ॥ अहन्त्वेन ज्ञात्वोपास्तिरित्यर्थः । निर्देशेति ॥ न तु ‘अस्मि’ इति प्रयोगासङ्गतेरिति भावः । ब्रह्मणि विषये जीवस्य श्रुतं यदहङ्ग्रहोपासनं तस्येत्यर्थः ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ यतश्च यदिति वक्तुमिति ॥ ‘यतश्च यत्’ इति प्रेरकस्य स्वरूपं वक्तुमिति पूर्वभाष्ये उक्तमित्यर्थः । केचिदिति ॥ यदाहुः कार्यकारणेषु व्याप्रियमाणेष्विपि स्वयमव्यापृतः, तत्साक्षी आत्मा अनुमन्तोच्यते । अथवा स्वव्यापारेषु प्रवृत्तान् देहादीन् अनिवारयन् साक्ष्यात्मा अनुमन्तोच्यते इति । इत्यादिविरोधात् कर्ता, भोक्ता इति तृचा स्वतन्त्रकर्तृत्वावगमेन गीताक्षरविरोधात् । अव्ययानामनेकार्थत्वाशयेनोक्तम्– अनुशब्दः पुनरर्थ इति ॥ पुनःशब्दार्थ इत्यर्थः । तदर्थः पुनःशब्दार्थः । द्विरुक्तिः ‘अन्वनु’ इति भाष्ये । तृनोऽर्थ इति ॥ तत्प्रत्ययस्य तच्छीलतद्धर्मतत्साधुकारिषु विधानाद् विशेषार्थ इत्यर्थः ।
+
+ननु प्रेरकत्वोपयोगिनः प्रेर्यद्रष्टृत्वादयो धर्मा अत्र वक्तव्यतयाऽभिमताः । यथोक्तं प्राक् ‘एवं धर्मविशिष्टाद् उपद्रष्टृत्वादिधर्मविशिष्टाद् अस्मात् क्षेत्रं प्रवर्तते’ इति । ‘अनुमन्ता इत्यस्य च ‘निरूपकः’ इत्यर्थ उक्तो भाष्ये । तत्र निरूपकत्वं यदि ज्ञापकत्वं तदेन्द्रियादेर्ज्ञापकत्वेऽपि प्रेरकत्वाभावाद् ‘अनुमन्ता’ इत्यस्य न प्रेरकत्वोपयोगिधर्मप्रतिपादकत्वम् । यदि चोपदेष्टृत्वम्, तदेश्वरस्य ब्रह्मादीन् प्रत्युपदेष्टृत्वेऽपि, क्षेत्रान्तर्भूतसर्वोपदेष्टृत्वाभावान् न ‘अनुमन्ता इत्यस्य प्रकृतोपयोगः । इत्याशङ्कानिरासाय व्याचष्टे– कर्तव्यस्यालोचक इति ॥ ‘इदमनेन कर्तुं शक्यम्, इदं न’ इति पर्यालोचनशालीत्यर्थः । ‘मनु अवबोधने’ इति धातोः, पौनःपुन्यार्थका-नूपसर्गयोगात् ताच्छील्यविशिष्टकर्त्रर्थकतृन्प्रत्यययोगाच्च सिध्यतीति, ‘अनुमन्ता’ इति पदमपि प्रेरकत्वोपयोगिधर्मसमर्पकं भवतीति भावः ॥
+
+व्याख्यातुं ‘पुरुषं प्रकृतिं च’ इत्युत्तरवाक्ये । भाष्याभिमतव्याख्यानं दर्शयति– सुख-दुःखानां भोक्तृत्वे भोगे हेतुः कर्तेति ॥ व्याख्यानान्तरे तु–
+
+‘जीवस्य सुखदुःखानां भोगशक्तिप्रदः सदा । परमः पुरुषो विष्णुः’
+
+इति सर्वहेतुत्वेऽपि विष्णोः, प्रकृतेर्जीवं प्रति भोक्तृत्वदाने अल्पप्रवृत्तिरिति ‘पुरुषो भोक्तृत्वे हेतुरुच्यते’ इति च तात्पर्यनिर्णयोक्तव्याख्याने तु, पुरुषः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते इति श्लोके पुरुषशब्दार्थो भगवानेव, न तु जीवः । भोक्तृत्वे भोगशक्तिदाने’ इति तत्राभिमतत्वादिति भावः । ननु तात्पर्यमते ‘पुरुषः सुखदुःखानाम्’ इत्यत्र पुरुषपदेन जीवस्य ग्रहणात् प्रकृति-विकारपुरुषान् सङ्क्षिप्याह’ इत्यत्र प्रेर्यकोटिनिविष्टत्वेन भाष्योक्तः पुरुषो न क्वाप्युक्तः स्यात् । तथा च ‘प्रकृतिं पुरुषं चैव’ इत्यत्र पुरुषशब्देन जीवस्य ग्रहणमिति सिद्धान्तो न सिध्यति इत्यतः ‘पुरुषः प्रकृतिस्थः’ इत्यत्र पुरुषशब्दो जीवे’ इति तात्पर्यनिर्णयोक्तमाह– पुरुषः प्रकृतिस्थो हीति तु जीव इति ॥ तथा च पुरुषशब्देन जीव इति पदसिद्धिः, तस्य प्रेर्यत्वसिद्धिश्चेति भावः ।
+
+ननु भाष्यमते ‘पुरुषः सुखदुःखानाम्’ इत्यत्र मतद्वयेऽपि ‘पुरुषः प्रकृतिस्थः’ इत्यत्र जीव एव पुरुषशब्देनोक्तः, नेश्वर इति कथं ‘य एवं वेत्ति पुरुषम्’ इत्युत्तरवाक्ये पुरुषशब्देनोभयोः परामर्शेन व्याख्यानम् इत्यत आह– उपलक्षणमेतदिति ॥ ‘उपद्रष्टाऽनुमन्ता च’ इति श्लोके उपद्रष्टृत्वादिगुणविशिष्ट ईश्वर उक्त इति, ‘य एवं वेत्ति पुरुषम्’ इत्यत्र पुरुषशब्देन जीवेश्वरयोर् ग्रहणमुपपन्नमिति भावः । ‘उपद्रष्टा इति श्लोके पुरुषः परः’ इति पुरुषशब्देनेश्वर उक्त इत्यर्थ इत्यपि आहुः । ‘पुरुषं प्रकृतिं च’ इति भाष्यं ‘य एवं वेत्ति पुरुषं प्रकृतिं च’ इत्यस्यानुवाद इति तत् सपरिकरं योजयति– यत एवमित्यादि ॥ द्विवचनेनेति ॥ द्व्येकयोर्द्विवचनैकवचने इति द्वित्वे द्विवचनानुशासनादिति भावः । तन्त्रेण सकृत्प्रयुक्तस्यानेकोपकारकत्वं तन्त्रम्, तेनेत्यर्थः ॥
+
+॥ जीवेश्वरैक्यं व्याख्यातवानिति ॥ यदाह ‘जीवेश्वरादि सकलकल्पनाविधुरतयोक्तप्रकारं पुरुषं साक्षाद् अपरोक्षत्वेन ‘अहमस्मि’ इत्यात्मभावेन वेत्ति विजानाति’ इति । ईश्वरैक्ये ‘व्याख्यायमाने सति’ इति शेषः । महातात्पर्यशब्दार्थमाह– प्राधान्येन यत्प्रतिपादकत्वमिति ॥ ‘वेदानाम्’ इति योग्यतया प्राप्तम् । उत्कर्षस्य ससम्बन्धिकत्वादुक्तम्– ईश्वरस्येति ॥ प्रागुक्तयुक्तेरिति ॥ ‘महातात्पर्याच्च’ इत्युपक्रम्य ‘मोक्षो हि महापुरुषार्थ इति द्वितीयाध्याये मोक्षरूपमहापुरुषार्थहेतुभूतभगवत्प्रसादकारण-गुणोत्कर्षज्ञानजननाय प्रवृत्तत्वात् सर्वागमानाम् इति भाषितयुक्तेरित्यर्थः ।
+
+श्रुतिवाक्यं व्यवहितपदत्वादसुबोधकत्वाच्च योजयति– विष्णोर्महत्त्वादेवेति ॥ देशकाल-गुणैरपरिच्छेदत्वेन वेदसिद्धमाहात्म्यवत्त्वादेव, न तु सदसद्विलक्षणत्वादित्यर्थः । ‘अवाच्योत्कर्षे इत्यस्यार्थः– ‘अवाच्यत्वेनोक्ते’ इति ॥ ‘यतो वाचो निवर्तन्ते’ इति श्रुतौ वाच्यत्वेना-गोचरत्वेनोक्त इत्यर्थः । चशब्दार्थः– तथेति ॥ न्यायानां युक्तीनां न तात्पर्यत्वम् । तात्पर्यस्य शब्दधर्मत्वाद्, इत्यतो व्याचष्टे– न्यायव्युत्पादकमीमांसेति ॥ क्वचित् सन्ततोर्ध्वगमनं मोक्षः’ इत्याद्यर्थे । तत्सत्त्वं तात्पर्यविषयीभूतार्थस्य सत्त्वम् ।
+
+‘तत्’ इति नपुंसकलिङ्गघटनायाह– तन्महत्त्वमपि चेति ॥ ‘महत्त्वाद् इत्यनेनोप-स्थापितं महत्त्वम् उत्कृष्टत्वम् अस्त्येव सदेवेत्यर्थः । तत्र हेतुः– धियामिति ॥ ज्ञानानामित्यर्थः । हेरर्थ इति ॥ श्रौतहिशब्दार्थ इत्यर्थः । विषयासत्त्वमिति ॥ ‘आदित्यो यूपः’, ‘मृदब्रवीत्’ इत्यादिवाक्यस्य श्रुतित्वेन स्वतः प्रामाण्येऽपि, प्रत्यक्षादिप्रमाणविरोधाद् बाधकाद् यूपादित्यभेदस्य, मृद्वक्तृत्वादेश्च विषयस्यासत्त्वम् इत्यर्थः । लक्षणाबीजं सम्बन्धं दर्शयितुमुक्तम्– शङ्काहेतुरिति ॥ ननु ‘शङ्काहेतुः ’ इति संशयकारणमुच्यते । तेन च विषयासत्त्वसिद्धिर् इत्यत उच्यते– बाधकमिति यावदिति ॥ उत्तरत्रान्वय इति ॥ ‘न तत्प्रमाणम् इति वक्ष्यमाणसाध्येऽन्वय इत्यर्थः । ‘अत्र’ इत्यनुवादः ‘ईश्वरस्य सर्वोत्कर्षे’ इति व्याख्या । ‘मानम्’ इत्यनन्तरं शेषः ‘शङ्क्यते’ इति ॥ तच्छब्दस्य अपिशब्देनान्वय इत्यभिप्रेत्योक्तम्– तदपीति ॥ ‘अक्षजागमयोः’ इति व्याख्याय शेषमाह– अन्यतरदिति ॥ अप्रामाण्योपपादनोपयोगितयाऽर्थमाह– कवयो न्यायविद इति ॥ ‘यदुपजीव्यप्रमाणविरोधि न तत् प्रमाणम्’ इति न्यायवेदिन इत्यर्थः ।
+
+यस्य ‘अतः’ इत्यस्योत्तरत्र अन्वय इत्युक्तम्, तमनूद्यार्थमाह– अत उपजीव्यविरोधा-दिति ॥ ‘विश्वतः परमां नित्यं विश्वं नारायणं हरिम्’ इत्यादिश्रुतिसिद्धम् ईश्वरं गृहीत्वा प्रत्यक्षेण आगमेन वा तत्र सर्वोत्कर्षाभावो बोद्धव्यः । न चैवं युक्तम् । श्रुत्यैव सर्वोत्कृष्टतयाऽ-वरत्वेन धर्मिग्राहकोपजीव्यप्रमाणविरोधितया स्वयमुत्थानायोगादिति भावः । केचित्तु सर्वोत्कर्षा-भाववेदकप्रत्यक्षागमौ प्रति प्रतियोगिभूतसर्वोत्कर्षप्रतिपादकवेदस्योपजीव्यत्वात् तद्विरोधाद् इत्यर्थ इत्याहुः । द्वितीयः ‘युक्तिः’ इति पक्षः । ‘विष्णुर् दोषी चेतनत्वात्’ इति युक्तेर् धर्मिभूतविष्णु-ज्ञानाभावे आश्रयासिद्धिप्रसङ्गेन तज्ज्ञाने वाच्ये, तस्य वेदेतरप्रमाणेन असम्भवाद् वेदेनैव तस्मिन् वक्तव्ये, तेन ‘निरनिष्टो निरवद्यः’ इत्यादिना निर्दोषत्वेनैव सिद्धत्वादुपजीव्यवेदविरोधेन सर्वोत्कर्षविरुद्धदोषे युक्तेरनवकाशात् स पक्षो निरस्त इत्यर्थः । चशब्दोऽवधारण इत्यभि-सन्धायोक्तम्– नैवेति ॥ हिशब्दार्थः – यत इति ॥
+
+ननु ‘युक्तिरपि नोत्कर्षाभावावेदने मानम्’ इत्यत्रार्थे दृष्टिशब्दोदितप्रत्यक्षापेक्षया दुर्बल-ज्ञानोत्पादकत्वं कथं हेतुर् व्यधिकरणत्वात्, इत्यत आह– दृष्टेः श्रुतेरिति ॥ ‘सकाशाद् इति शेषः ।
+
+‘यतस्ता हरिणा दृष्टाः श्रुता एवाखिलैर्जनैः ।
+
+श्रुतयो दृष्टयश्चेति तेनोच्यन्ते पुरातनैः ॥’
+
+इति वचनेन दृष्टिशब्दस्य श्रुतिपर्यायत्वावगतेरिति भावः । तथा च **भावप्रदीपिका**
+
+‘दृष्टेः श्रुतेः सकाशात्’ इति । ‘दृष्टेः’ इत्युपलक्षणं मत्वोक्तम् ‘श्रुतेः’ इति, इत्यपि आहुः । ‘ऊना मतिर् यया सा तथोक्ता’ इति विग्रहं हृदि निधाय तदभिप्रेतमर्थमाह– जात्यैव दुर्बलज्ञानो-त्पादिकेति ॥
+
+‘प्रकृतोपयुक्त एव’ इत्यत्र युक्तिः– उत्कर्षस्येति ॥ तं श्रुतिशेषलब्धमर्थम् । विरोधिप्रत्यक्षागमाभ्यामप्युत्कर्षाभावस्य शङ्कितत्वात्कथं भाष्ये युक्तिमात्र-ग्रहणम् इत्यत आह– युक्तिभिरित्युपलक्षणमिति ॥ विरुद्धप्रत्यक्षागमावपि युक्तिपदेन लक्षणया ग्राह्यौ इत्यर्थः । न केवलम् आजानसिद्धप्रद्वेषेणोत्कर्षापलाप इति भाष्यस्थापिपदार्थ इति आहुः । केचित्तु ‘उपलक्षणम् इत्युक्त्या भाष्ये अपिशब्दपाठो लेखकदोषमूल इति सूचितमित्यप्याहुः । अन्ये तु एतदपलापोऽपि इत्यपिशब्दो भिन्नक्रमः । न केवलमुत्कर्षस्य द्वेषो न युक्तः, अपि त्वपलापोऽपीति समुच्चयार्थ इति वदन्ति । ‘अविद्यमानत्वादि कल्पयति’ इति भाष्यमनुसृत्य अपलापपदार्थमाह– अविद्यमानत्वादिकल्पनमिति ॥ आदिपदेन अनिर्वाच्यत्वं गह्यते । अत इत्युक्तमेवेति ॥ ‘न तत् प्रमाणम्’ इत्यत्र हेतुसमर्पकेण अतःशब्देनोक्तमित्यर्थः । ‘प्रत्यक्षादेः’ इत्यत्र आदिशब्देन विरोध्यागमग्रहः । हेतुमेवाह– बाधकाभावादिति ॥ वेद-विरोधाद्युक्तिप्रत्यक्षागमानामसत्त्वम्, तथा चोत्कर्षे बाधकाभावः, ततश्च बाधकाभावात् सदैव माहात्म्यं वेदैरुच्यत इति समग्रभाष्यार्थो द्रष्टव्य इति भावः ।
+
+ननूत्कर्षस्य सत्त्वोपसंहाराय प्रवृत्ते भाष्ये ‘सन्नेवोत्कर्षो वेदैरुच्यते’ इत्येव वक्तव्यम् । तत्किमर्थं ‘सदैव’ इति नपुंसकलिङ्गग्रयोग इत्यत आह– उत्कर्षस्य सत्त्व इति ॥ उत्कर्षस्य सत्त्वे या श्रुतिरुपन्यस्ता ‘तच्चापि ह्यस्त्येव, न चात्र शङ्का’ इति, तत्र ‘तत्’ इति नपुंसकलिङ्गतच्छब्दव्याख्यानाय ‘माहात्म्यम्’ इत्यभाषतेत्यर्थः । ‘उत्कर्षस्य प्रकृतत्वेऽपि’ इति क्वचित्पाठः । भावप्रदीपिकायां तु ‘न विष्णुः सर्वोत्कृष्टः पुरुषत्वात् सम्मतवत्’ इति युक्तिविरोधो भगवतः सर्वोत्कर्षे इत्यत आह– अत इति ॥ उक्तश्रुतेरेवेत्यर्थः । ननु युक्तेरपि स्वतन्त्रप्रमाणत्वात् तद्विरुद्धश्रुतिबोधितभगवन्माहात्म्यप्रसक्तिर्न स्याद् इत्यत आह– अत इति ॥ उपजीव्यवेदविरोधादित्यर्थ इति व्याख्यातम् । प्रतिपन्नस्य प्रतीतस्य ‘विद्यमान-त्वादिकम्’ इत्यत्रादिशब्देनानिर्वाच्यत्वं गृह्यते । स्वतः प्रामाण्यात् प्रामाण्यस्य स्वतस्त्वात् । ‘तत्र’ इत्यनुवादः ‘सत्त्वे’ इति व्याख्या । उभयत्र उत्कर्षे तत्सत्त्वे च । दोषः वाक्यभेद-प्रसङ्गदोषः । एतद् उभयत्र महातात्पर्याभावेन वाक्यभेदो नास्तीत्येतत् । तस्यां सौकराय-णाख्यायाम् इदमुक्तमिति ॥ उत्कर्षसत्त्वयोर् धर्मधर्मिभावेन भेदमङ्गीकृत्य उभयत्र महातात्पर्या-भावेन वाक्यभेदो नास्तीत्येतदुक्तमित्यर्थः । ‘तयोः’ इत्यनुवादः ‘उत्कर्षस्य तत्सत्त्वस्य च’ इति व्याख्यानम् । ननु भगवदितरत्रापि वस्तुस्वरूपतत्सत्त्वयोर् अभेदात् किं विशिष्याभिधीयते अनन्त’ इति इत्यत आह– प्रकृतत्वादेवति ॥ ‘विष्णोरनन्तस्य’ इत्युदाहृतश्रुतौ प्रकृतत्वादित्यर्थः; नत्वितरत्र धर्मधर्मिणोरभेदाभावादित्येवशब्दः ।
+
+‘उत्कर्षसत्त्वे महदपि वा तत्परत्वम्’ इत्यङ्गीकारे वाक्यभेददोषो दुष्परिहर इत्यतो वाशब्दद्योतितानास्थातात्पर्यं दर्शयति– एतदुक्तं भवतीति ॥ उदासीनं वस्तुसत्त्वासत्त्वा-नवगाहि । प्रकृतमनुसन्धापयन्नाह– सत्त्वासत्त्वलक्षणाविति ॥ तात्पर्यान्तरकल्पनयेति ॥ उत्कर्ष इव तत्सत्त्वे पृथक्महातात्पर्यं न कल्पनीयम् । वस्तुस्वरूपमहातात्पर्यस्यैव तत्सत्त्वे महातात्पर्यरूपत्वादिति भावः । ‘श्यामोऽथवा हृदये सोऽष्टबाहुर्ध्येयः स वै लोहितादित्यवर्णः’ इत्यादिना श्यामरूपत्वअष्टबाहुत्वाद्याकारसमभिधानादिति भाष्यार्थः । तर्हि ‘अरूपम् इत्यादेः का गतिर् इत्याशङ्क्याह– एतच्चेति ॥ अरूपित्वादिकं लौकिकरूपाद्यभावपरत्वम् अरूपत्वा-देस्तु इत्यादिना द्वादशाध्याये सप्रपञ्चं निरूपितमित्यर्थः ।
+
+उभयोः प्रमाणत्वे एकविरोधेनापरस्याभासत्वे नियामकाभाव इत्येतदुपपादयति– विपर्ययस्यापीति ॥ युक्तिविरोधेन वेदाभासत्वस्यापि सुखेन वक्तुं शक्यत्वादित्यर्थः । ननु ‘युक्तम्’ इति युक्तिनिश्चितमित्यर्थः । ‘अज्ञानसम्भवात् ’इति च सम्भावकं भाषितम् । सम्भावकेन च सम्भव एवोत्पत्तुमर्हति, न निश्चय इत्याशङ्क्यात्र विवक्षितं युक्तशब्दार्थमाह– युक्तं सम्भावितमिति ॥ अचेतनयुक्त्यादेर् अज्ञानसम्बन्धः कथम् इत्यत आह– अज्ञानमूलत्वसम्भवादिति ॥ घटादिविषयकाज्ञानस्य युक्त्याद्याभासे मूलत्वं कथं स्याद् इत्यत अज्ञानविषयं दर्शयति– अज्ञानं चेति ॥ आदिशब्देन प्रबलप्रमाणविरोध शब्दितकालात्ययापदिष्टत्वपरिग्रहः ।
+
+करणानां प्रामाण्यस्योत्पत्तौ स्वतस्त्वं नाम प्रमाणजननशक्तेर्ज्ञानजननशक्त्यभिन्नत्वम् । तच्च करणत्रयसाधारणमिति किं विशिष्याभिधीयते ‘स्वतः प्रमाणस्य वेदस्य’ इति वेदमात्रविषयं स्वतः प्रामाण्यं दर्शयति– अपौरुषेयतयेति ॥ गुण आप्तोक्तत्वं प्रमाणभावस्य प्रमाणत्वस्य । इदमेव वेदप्रामाण्यस्य स्वतस्त्वमिति भावः । निर्बीजेति ॥ सम्भावना हि सम्भावकसद्भावे स्यात् । न चात्र तथाविधं सम्भावकमुपलभामह इति शङ्कितुर्हृदयम् । ‘अदर्शनम्’ इति भाष्यपदस्य ‘उपाधिव्यभिचारादिविषयकमज्ञानम्’ इत्यर्थः । सम्भवति सम्यग्भवत्येवेति कथं निर्धारणम् पुरुषेष्वज्ञानाभावस्यापि प्रेक्षावत्सु सम्भवात्, इत्यतः प्रकृतानुगुणविवक्षितमर्थमाह– शङ्कार्ह-मिति ॥ प्रायेण पुंसाम् अज्ञानदर्शनाद् अत्रानुमानकल्पकस्य पुंस्त्वादिति भावः ।
+
+ननु करणेषु स्वतः प्रामाण्यं विविधं व्यवस्थापितमिति वैषम्यमात्रमायातं न पुनर्वेदविरोधेन युक्त्यादेराभासत्वे नियामकमुक्तम् इत्यतो भाष्यभावमाह– एतदुक्तं भवतीति ॥ सम्भवाद् अज्ञानमूलकत्वस्य शङ्कार्हत्वात् । तथा च तस्य सावकाशत्वम् । असम्भवात्तत्र पुरुषाभावेन तदज्ञानमूलत्वासम्भवान् निरवकाशमिति भावः । अदर्शनम् अज्ञानम् आशङ्कमानानां सिद्धान्तिनाम् । सर्ववाचामिति श्रुत्यैवेति ॥ ‘अवाच्योत्कर्षे महत्त्वात् सर्ववाचाम्’ इति पूर्वोदाहृतश्रुत्यैव सर्वशब्दोपादानेन अस्मदधीतानाम् अनधीतानां च श्रुतिवाचां ग्रहणादनधीत-श्रुतावपि गुणोत्कर्षविपर्ययो नास्तीत्यर्थस्योक्तत्वादित्यर्थः । अन्यमप्याहेति ॥ उक्तसर्वार्थाव-धारणार्थाय द्विरुक्तेरत्र श्रवणेन पूर्वोदाहृतश्रुतौ सर्वशब्दः सङ्कुचितपरोऽस्तु इति शङ्कानर्हपरिहार-माहेत्यर्थः । ‘तत्रैव’ इत्यस्यार्थः – तस्यामवेति ॥ ‘आह’ इत्याख्यातोपात्तं कर्तारं निदर्शयति– वेदपुरुष इति ॥ समानश्चासावात्मा च सात्मा, तस्य भावः सात्म्यम् । समानशब्दश्च समानग्रामोऽयमित्यादाविव एकार्थः । ‘समानस्य’ इति योगविभागात् साधर्म्यम् इत्यादाविव समानशब्दस्य सभाव इति भावेन तदनूद्य व्याचष्टे– सात्म्यमीश्वरेण जीव-स्यैकात्म्यमिति ॥
+
+॥ सूत्रेति ॥ यद्यपि ‘रूपं रूपं प्रतिरूपो बभूव’ इति श्रुतौ जीव ईश्वरस्याभासः प्रतिबिम्ब एव प्रतिपन्न इति, न मत्स्यादिसाम्यमित्यर्थ्यप्रतिपादनाय प्रवृत्तमिदं सूत्रम्, न पुनरीश्वरस्य जीवैक्यनिषेधाय । तथापि ‘आभासत्वेन यदा साम्यमपि न, तदा किमुवक्तव्यं सात्म्यं नास्ति’ इत्याशयेन तत्सूत्रोदाहरणमिति भावः । इतिहासः भारतम् । न केवलं महातात्पर्ययुक्तिविरुद्धमिति चशब्दः । ‘अत्र’ इत्यनुवादः, ‘पुरुषेषु’ इति व्याख्या । श्रेष्ठः पुरुषः कोऽसौ । तं श्रेष्ठं तथा तेन प्रकारेण । अध्याहारेण योजयति – किन्तु बहव इति ॥ ‘एष्टव्याः’ इति शेषः । श्रेष्ठो यथा च येन प्रकारेण श्रेष्ठस् तं श्रेष्ठं तथा तेन प्रकारेण । विश्वाभेदस्य बहुमानविरुद्धत्वात्, पूर्णत्वस्य गुणाधिकमित्यनेन प्राप्तत्वात्, विवक्षितमर्थमाह– विश्वं व्याप्तमिति ॥ प्रकृतार्थेन सङ्गतिं वदन्, दृष्टान्तद्वयोक्तिकृत्यं च सूचयन्नाह– स्यादे-तदित्यादिना ॥ एकाज्ञानकल्पितम् एकजीवाज्ञानकल्पितम् । कथमिति ॥ ‘शशविषाणा-दुत्कर्षो गोविषाणस्य’ इत्यत्र प्रतियोगिभूतशशविषाणस्य मिथ्यात्वे तत्प्रतियोगिकगोविषाणोत्कर्षो यथा सन्न भवति, तथा प्रकृतेऽपि जगन्मिथ्यात्वे तत्प्रतियोगिकोत्कर्षः कथं सन् स्यादिति भावः । तत्र असत्यर्थे । भगवद्वचनं ब्रह्मसूत्ररूपम् ।
+
+॥ इतोऽपीति ॥ न केवलं ब्रह्मसूत्रविरुद्धत्वात् स्वप्नेन्द्रिय-जालवज् जगन्मिथ्यात्वमयुक्तम् । किन्तु हेत्वन्तराद् मानाभावरूपादपीत्यर्थः । ‘एकजीव-कल्पितत्वे’ इत्यत्र प्रकृतापयोगाय शेषमाह– कल्पितत्वे विश्वस्येति ॥ ‘विपर्यये कल्पित-त्वस्य विपर्यये इत्यस्य निर्गलितमाह– सत्यत्व इति ॥ भावप्रदीपिकायां तु– ननु भगवतो बहुपुरुषयोनित्वादिकमुक्तम्, तत् सर्वं माययैवेति किं न स्याद् इत्यत आह– न चेति ॥ न स्वप्नादिवदीश्वरमाहात्म्यं मायिकमित्याह– नच स्वप्नवदिति ॥ यदि स्वप्नादिवदिष्यते तर्ह्येककल्पितं स्यात् । नच तत्र प्रमाणं पश्याम इत्यर्थः । न केवलं मायिकत्वे प्रमाणाभावः, किन्त्वमायिकत्वे च सन्ति प्रमाणानीत्याह– विपर्यय इति ॥
+
+तर्हि भगवन्माहात्म्यस्यामायिकत्वे पुराणेषु स्वप्नमनोरथो यथा’ इत्यादि भागवतादिषु । श्रौतवाश्ब्दार्थः ‘इव’ इति । भूधरादेर् विद्युदादेरिव चञ्चलत्वाभावादाह– अनित्यत्वाद्विकारि-त्वादेकप्रकारेणानवस्थानाच्चेति ॥ इदं च हेतुद्वयं श्रौतचशब्दसमुच्चितमिति ज्ञातव्यम् । चशब्दस् तुशब्दार्थोऽपीत्याशयेनोक्तम्– न तु स्वप्नः साक्षादिति ॥ अनुपचारेण । ‘स्वप्न इव’ इति स्वप्नसादृश्योक्त्यैव स्वप्नभेदस्य प्राप्तत्वाद् वियदादिप्रपञ्चस्य परेणापि स्वप्नार्थभेदाङ्गीकारान् न च स्वप्न इति किमुच्यते इत्यत आह– साक्षान्मिथ्येति यावदिति ॥ स्वप्न इव स्वरूपतो धर्मतश्च मिथ्याभूत इत्यर्थः । साक्षान्मिथ्या मुख्यतो मिथ्या इत्यपि आहुः । अनुपचारेण स्वप्नो न भवतीत्यस्य तात्पर्यम् मिथ्येतीत्यपि आहुः । स्वप्नः सत्य इति ॥ तथा च तत्साम्योक्तिर्नानिष्टेति अनित्यत्वादिना तदुपपादनं व्यर्थमिति भावः । अङ्गीकारवाद इति ॥ परोक्तं स्वप्नमिथ्यात्वमङ्गीकृत्य पुराणेषु तत्साम्योक्त्या प्रसक्तं विश्वमिथ्यात्वं निरसितु-मियमुक्तिरित्यर्थः । न च मिथ्यार्थस्यानित्यत्वाद्यभावः । परमते मिथ्यार्थस्याविद्योपादानकत्वात्, ज्ञाननाश्यत्वाच्च अनित्यत्वादेरभ्युपगमादिति भावः । स्वमतेनाह– मिथ्यार्थेति ॥ तथा च मल्लग्रामादिवत् प्राचुर्यापेक्षया व्यपदेशात् पुराणेषु स्वप्नसाम्योक्त्या प्रपञ्चस्य मिथ्यात्वं प्रसज्यते । अतस्तदुपपादनं कृतमिति भावः । नच स्वमते मिथ्यार्थस्यात्यन्तासत्त्वात् कथम-नित्यत्वादिकमिति वाच्यम् । अनित्यत्वं नित्यत्वाभावः विकारित्वम् एकप्रकारेणानवस्थान-मित्यभ्युपगमादिति केचिद् व्याख्यातवन्तः ।
+
+॥ न सर्वोत्कृष्ट इति ॥ तत्त्वेनाननुभूयमानत्वादिति भावः । तेन असर्वोत्कृष्टतयाऽनुभूयमानेन जीवेन । कुत इति ॥ असर्वोत्कृष्टजीवाभिन्नेश्वरस्य कथं सर्वोत्कर्ष इत्याक्षेपलक्षणो दोषो नेति कुत इत्यर्थः । वाक्यद्वयलब्धं तात्पर्यं दर्शयति– स्यादयमिति ॥ अन्यथा जीवमुद्दिश्य तस्येश्वरैक्यं नोच्यते, किन्तु ईश्वरमुद्दिश्य तस्यानुत्कृष्ट-जीवैक्यमुच्यत इति अङ्गीकारे ‘अहं ब्रह्मास्मि’ इति निर्देशो न स्यात् । तत्राहंपदार्थ-प्रत्यक्चैतन्यरूपं जीवमुद्दिश्य तस्य ‘ब्रह्मास्मि’ इति पराक्चैतन्यरूपेश्वराभेदो हि बोध्यते । स्याच्च ब्रह्म मदात्मकं भवति’ इति निर्देश इत्यपि प्रसङ्गादित्यर्थः । इतिशब्दो वाक्यद्वय-भेदोक्तिसमाप्तौ ।
+
+‘न निरुपाधिकम्’ इत्युक्ते ‘सोपाधिकं जीवेश्वरैक्यमित्यङ्गीकृतं स्यात् । तच्च सर्वेश्वरौ सर्वथा भिन्नौ’ इति स्वसिद्धान्तविरोधि इत्यत आह– निरुपचरितमिति ॥ उपचारबीजं गौणार्थत्वे निमित्तं प्रतिबिम्बत्वरूपहेतुसहितमाहेत्यर्थः । व्यवहितत्वादन्वयं वदन्नपिशब्दं ‘जीवस्य’ इत्यनेन संयोज्यति– जीवस्यापीति ॥ अनुत्कृष्टत्वेन दुःखित्वेन चानुभूयमान-स्यापीत्यर्थः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ कर्तव्यस्यालोचक इति ॥ ‘मनु अवबोधने’ इति धातोः पौनःपुन्यार्थकानूपसर्गयोगे आलोचनमेव सिद्ध्यतीति भावः ॥ व्याख्यानान्तरे त्विति ॥ ‘भोक्तृत्वे भोक्तृशक्तिदाने पुरुषो हेतुः’ इति तात्पर्योक्तव्याख्यानान्तर इत्यर्थः । उपलक्षण-मेतदिति ॥ ‘पुरुषः’ इत्यादि भाष्यमित्यर्थः । एतच्च परामर्शसौकर्यायोक्तम् । अत एवाह– उभावपि प्रकृताविति ॥ तन्त्रेणेति ॥ सकृदुच्चरितमनेकोपकारकं तन्त्रम् । तेनेत्यर्थः ॥
+
+‘तत्कुतः’ इति प्रश्नस्योत्तरं– प्रागुक्तयुक्तेरिति ॥ ‘महातात्पर्याच्च’ इत्याद्युपक्रम्य ‘मोक्षो हि’ इत्यादिना मोक्षरूपपरमपुमर्थहेतुभगवत्प्रसादकारणतदीयगुणोत्कर्षज्ञान-जननाय प्रवृत्तत्वात् सर्ववेदानाम्’ इति द्वितीयाध्यायोक्तयुक्तेरित्यर्थः ॥ युक्तरिति ॥ ‘यतो वाचो निवर्तन्ते’ इत्यादिश्रुतौ’ इति योज्यम् । उत्तरत्रेति ॥ ‘अतो न प्रमाणम्’ इत्यन्वय इत्यर्थः ॥ तदनुवादेनार्थमाह– तदुपजीव्येत्यादि ॥ ‘दृष्टेः’ इत्यनुवादः, श्रुतेः’ इति व्याख्या ॥
+
+॥ शेषेणेति ॥ तच्चापि इत्यपि नेत्यर्थः । सकृदुच्चरितत्वादि-नेत्यर्थः ॥ इत्युपलक्षणमिति । ‘प्रमाणमात्रस्य’ इति योज्यम् । प्रतिपन्नस्यापीति । प्रमितस्यापीत्यर्थः । इदमुक्तमिति । उत्कर्षसत्वेऽवान्तरतात्पर्यं तयोर्भेदमङ्गीकृत्योक्तमित्यर्थः ॥ ननु घटादिपदार्थेष्वपि प्रमाणतस् तत्स्वरूपसिद्ध्यैव सत्वं सिद्ध्यति । तत् किम् ‘अनन्तम्’ इति विशिष्योच्यते इत्यत आह– प्रकृतत्वादिति ॥ अस्यां श्रुतौ पूर्वभागे ‘विष्णोरनन्तस्य’ इति प्रकृतत्वादित्यर्थः । प्रपञ्चितमिति ॥ ‘रूपं चेदं साधितं पुरस्तात्’ इत्यादिना ‘श्यामोऽथवा हृदयेऽष्टबाहुः’ इत्यन्तग्रन्थेनेति भावः ॥
+
+॥ अदर्शनमाशङ्कमानानामिति ॥ उपाध्यायादियुक्तिदोषाणा-मदर्शनमित्यर्थः ॥ सर्ववाचामिति श्रुत्यैवेति ॥ प्राग्भाष्योक्तश्रुत्यैव सर्वश्रुत्यादौ विपर्यया-भावस्योक्तत्वाद् इत्यर्थः ॥
+
+उपचारबीजं सहेतुकमाह– अत इतीति ॥ ‘अतः’इत्यनेन साक्षादैक्यार्थत्वाभावरूपबीजं प्रतिबिम्बत्वरूपहेतुसहितमाहेत्यर्थः ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ कर्तव्यस्यालोचक इति ॥ अनेन मनुधात्वर्थ उक्तो भवति । ततश्च प्रेरक इति भावः । व्याख्यानान्तर इति ॥ ‘जीवस्य सुखदुःखानां भोगशक्तिप्रदः सदा । परमः पुरुषो विष्णुः’ इति प्रमाणानुसारेण जीवानां भोक्तृत्वे भोगशक्तिप्रदाने पुरुषः परमात्मा हेतुरिति तात्पर्यगतव्याख्यानान्तरे इत्यर्थः ।
+
+॥ प्रागुक्तयुक्तेरिति ॥ मोक्षो हि महापुरुषार्थ इत्यादिनेत्यर्थः ।
+
+॥ तच्छब्दव्याख्यानायेति ॥ श्रुतौ ‘उत्कर्षे महत्त्वात्’ इति द्वयोः प्रकृतत्वेऽपि तदिति नपुंसकेन महत्त्वस्यैव परामर्शादिति भावः । ‘तयोः’ इत्यन्तेनैव पूर्णत्वात् श्रुतौ ‘अनन्त’ इति किमर्थमित्यत आह– प्रकृतत्वादेवेति ॥
+
+‘सर्वे वेदा हरेर्भेदं सर्वस्माज्ज्ञापयन्ति हि ।
+
+भेदस्वातन्त्र्यसार्वज्ञसर्वैश्वर्यादिकश्च सः ।
+
+स्वरूपमेव भेदोऽयं व्यावृत्तिश्च स्वरूपतः’
+
+इत्युक्तव्यावर्तकधर्मव्यावृत्त्योर्यथा वेदमहातात्पर्यविषयत्वं तथोत्कर्षतत्सत्त्वयोर्महद्वाऽप्ये-कत्वात् तयोरनन्त’ इत्युक्तमहातात्पर्यं नेत्याह – एतदुक्तं भवतीति ॥ तथात्वे यस्य शब्दस्य यत्रार्थे तात्पर्यं तस्य तत्सत्वेऽपि तात्पर्यान्तरकल्पनापत्तिरिति भावः । अतीताध्याय इति ॥ ‘रूपं चेदृशं साधितम्’ इत्यादिनेत्यर्थः ॥
+
+ननु युक्त्यादेरपि स्वतः प्रामाण्यात् किं विशिष्योच्यते,‘नतु स्वतः प्रमाणस्य वेदस्य’ इत्यतस् तद्व्याचष्टे – अपौरुषेयेत्यादिना ॥ २३ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+उत्तरश्लोकमवतारयति– यतश्चेति । यतश्च यद् इति प्रतिज्ञातं प्रवर्तकमाहेत्यर्थः । अनुमन्तृपदं व्याचष्टे– अन्वति ।
+
+‘य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह’ इत्यत्र पुरुषशब्दार्थं वक्तुमाह– पुरुष इति । ‘य एवं वेत्ति पुरुषम्’ इत्यत्र सहैवैकेन शब्देन जीवेश्वरावुच्येते । द्वयोरपि ग्रहणे बाधकाभावात् । ‘पुरुषः सुखदुःखानाम्’ इत्यत्रापि तौ स्यातामिति न वाच्यम् । ईशस्य दुःखानुभवविरोधादित्यर्थः । ईश्वरस्यापि जीवा-भेदाद्दुःखानुभवोऽस्त्येवेत्यत आह– अन्यत्रेति । अन्यत्र औतपक्षे । कथं महातात्पर्य-विरोध इत्यत आह– उत्कर्ष इति । महत्त्वादवाच्योत्कर्षे यत् तदक्षादौ विरुद्धं मानम्, अल्पज्ञानोत्पादिका । दृष्टेः श्रुतेः सकाशादित्यर्थः । नतु विष्णुः सर्वोत्कृष्टः पुरुष-त्वादित्यत आह– अत इति । अत उक्तश्रुतेरेव ।
+
+ननु युक्तेरपि स्वतन्त्रप्रमाणत्वात् तद्विरुद्धत्वेनासदेव भगवन्माहात्म्यं किं न स्यात् ? इत्यत आह– अत इति । अतः वेदविरोधादेव । ननु वेदानां भगवदुत्कर्ष एव महातात्पर्यम्, न तत्सत्वे । न तर्हि लोकविरुद्धश्यामत्व-सूकरत्वाद्यमभिदध्याद् वेदः । अस्ति चाभिधानम् अतो नासन्नित्याह– श्यामत्वेति । विरुद्धयुक्तिराभासैवेत्यर्थः ।
+
+ननु प्रमाणत्वाविशेषाद्युक्तिविरोधाच्छ्रुतिरेवाभासा किं न स्यात् ? इत्यत आह– युक्तं चेति ॥ तर्हि शैवादिवाक्यविरुद्धत्वात् श्रुतिराभासेत्यत आह– अदर्शनं चेति । तर्ह्यदर्शनसम्भवादेव शास्त्रान्तरे भगवदुत्कर्षविरोधसम्भवात् तद्विरोधेनैतच्छ्रुतेराभासत्वमित्याशङ्क्याह– तर्हीति । अस्तु वेदानां भगवदुत्कर्षे तत्सत्वे च तात्पर्यम् । ततश्च किं प्रकृते समायातमित्यत आह– तदिति । तच्छब्दान् महातात्पर्यम् ।
+
+न केवलं महातात्पर्ययुक्तिविरुद्धमैक्यम्, किन्तु सूत्रस्मृतिविरुद्धं चेत्याह –आभास एवेति ।
+
+ननु भगवतो बहुपुरुषयोनित्वादित्युक्तम् । तदपि माययैव किं न स्यात् ? इत्यत आह– न चेति । न स्वप्नादिवदीश्वरमाहात्म्यं मायिकमित्याह– न चेति । यदि स्वप्नादिवत् तर्ह्यैककल्पितं स्यात् । नच तत्र प्रमाण-मित्यर्थः । न केवलं मायिकत्वे प्रमाणाभावः, किन्त्वमायिकत्वे च सन्ति प्रमाणा-नीत्याह– विपर्यय इति । ननु जगतः पुराणादौ स्वप्नसमत्वोक्तेर् जगत्कर्तृत्वाद्यपि मायिकमेवेत्यत आह– उक्तं चेति । चञ्चलत्वात् स्वप्नः । न साक्षात् स्वप्नः । यस्मान्नैतस्य विच्छेदो बाध इत्यर्थः ।
+
+ननु कथं जीवस्येशप्रतिबिम्बता । अस्मीत्यहङ्ग्रहो-पासनायाः श्रुतत्वादित्यत आह– नायमिति । जीवेश्वरैक्ये कथितेऽपि को गुणः ? इत्यत आह– तदपीति । न साक्षदद्वैतमुच्यते । साक्षादद्वैताभिप्राये जीवैक्य-मीश्वरस्याप्युच्येत । अतो न प्रतिबिम्बत्वविरुद्धमित्यर्थः । केनोपाधिनैक्यमुच्यते ? इत्यत आह– तथा चेति ।
 </details>
 </details>
 
@@ -1089,9 +1308,7 @@ He who knows this Purusha and Prakriti together with their characteristics, in w
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥13.20 -- 13.23॥ एतल्लक्षणं कृत्वा परीक्षा क्रियते -- प्रकृतिमित्यादि पर इत्यन्तम्। प्रकृतिरप्यनादिः +++(;N कार्यकारणप्रकृतिरप्यनादिः)+++ कारणान्तराभावात्। ,विकाराः पटादयः। प्रकृतिरिति कार्यकारणभावे हेतुः। पुरुषस्तु प्रधान्यात् भोक्ता। प्रकृतिपुरुषयोः पङ्ग्वन्धवत् किलान्योन्यापेक्षा वृत्तिः। अत एवास्य \[पुरुषस्य\] शास्त्रकृद्भिः नानाकारैर्नामभिरभिधीयते रूपम् उपद्रष्टा इत्यादिभिः। अयमत्र तात्पर्यार्थः
--- प्रकृतिः तद्विकारः; चतुर्दशविधः सर्गः; तथा पुरुषः; एतत्सर्वम् अनादि
-नित्यं च ब्रह्मतत्वाच्छुरितत्वे सति तदनन्यत्वात्।
+॥13.20 -- 13.23॥ एतल्लक्षणं कृत्वा परीक्षा क्रियते -- प्रकृतिमित्यादि पर इत्यन्तम्। प्रकृतिरप्यनादिः +++(;N कार्यकारणप्रकृतिरप्यनादिः)+++ कारणान्तराभावात्। ,विकाराः पटादयः। प्रकृतिरिति कार्यकारणभावे हेतुः। पुरुषस्तु प्रधान्यात् भोक्ता। प्रकृतिपुरुषयोः पङ्ग्वन्धवत् किलान्योन्यापेक्षा वृत्तिः। अत एवास्य \[पुरुषस्य\] शास्त्रकृद्भिः नानाकारैर्नामभिरभिधीयते रूपम् उपद्रष्टा इत्यादिभिः। अयमत्र तात्पर्यार्थः -- प्रकृतिः तद्विकारः; चतुर्दशविधः सर्गः; तथा पुरुषः; एतत्सर्वम् अनादि नित्यं च ब्रह्मतत्वाच्छुरितत्वे सति तदनन्यत्वात्।
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -1131,36 +1348,12 @@ He who knows this Purusha and Prakriti together with their characteristics, in w
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.23॥ किञ्च -- उपद्रष्टेति। अस्मिन्वृक्षरूपके देहे द्वा सुपर्णा सयुजा
-सखाया समानं वृक्षं परिषस्वजाते। तयोरेकः पिप्पलं स्वाद्वत्ति;
-अनश्नन्नन्यो अभिचाकशीति \[ऋक्सं.2।3।17।5मुं.उ.3।1।1श्वे.उ.4।6\] इति
-मन्त्रैकवाक्यार्थतया भगवताऽन्योऽपि परमात्माऽन्तर्यामिपुरुष उच्यतेऽसङ्गः
-प्रसङ्गादिति गम्यते। अतएवपरमात्मा इति चेति पदं दीयतेपरः पुरुषः इति च।
-सोऽप्युक्त उपद्रष्टा साक्षी वस्तुतः कार्यकारणभोगसङ्गानपेक्षः स्वत एव
-मुख्यभोक्ता कर्ताषाड्वर्गिकं जिघ्रति षड्गुणेशः इति वाक्यात्।
-अविज्ञातोऽनुमन्ता च महेश्वरो नियन्ता प्रेरकश्च यद्यपि देहेऽस्मिन्
-वर्त्तते; तथापि स निर्लेपः अनशनात्। अयं प्राणभृत्तु
-लिप्तोऽशनादित्येवम्भूतं पुरुषं देहेऽस्मिन्वर्त्तमानं उभयविधं
-वस्तुतोऽक्षरप्रभावं क्षेत्रज्ञं ब्रह्मांशभूतं चेतनं पुरुषं हंसस्वरूपभूतं
-स्वरूपतो विविक्तं निर्गुणं च यो वेत्ति प्रकृतिं च गुणैः सह वर्त्तमानां
-यो वेत्ति; स गुणैर्वर्त्तमानो वा भूयः सर्वथा नाभिजायते न गुणप्रवाहसंसारं
-भजते किन्तु मुच्यत इत्यर्थः।
+॥13.23॥ किञ्च -- उपद्रष्टेति। अस्मिन्वृक्षरूपके देहे द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते। तयोरेकः पिप्पलं स्वाद्वत्ति; अनश्नन्नन्यो अभिचाकशीति \[ऋक्सं.2।3।17।5मुं.उ.3।1।1श्वे.उ.4।6\] इति मन्त्रैकवाक्यार्थतया भगवताऽन्योऽपि परमात्माऽन्तर्यामिपुरुष उच्यतेऽसङ्गः प्रसङ्गादिति गम्यते। अतएवपरमात्मा इति चेति पदं दीयतेपरः पुरुषः इति च। सोऽप्युक्त उपद्रष्टा साक्षी वस्तुतः कार्यकारणभोगसङ्गानपेक्षः स्वत एव मुख्यभोक्ता कर्ताषाड्वर्गिकं जिघ्रति षड्गुणेशः इति वाक्यात्। अविज्ञातोऽनुमन्ता च महेश्वरो नियन्ता प्रेरकश्च यद्यपि देहेऽस्मिन् वर्त्तते; तथापि स निर्लेपः अनशनात्। अयं प्राणभृत्तु लिप्तोऽशनादित्येवम्भूतं पुरुषं देहेऽस्मिन्वर्त्तमानं उभयविधं वस्तुतोऽक्षरप्रभावं क्षेत्रज्ञं ब्रह्मांशभूतं चेतनं पुरुषं हंसस्वरूपभूतं स्वरूपतो विविक्तं निर्गुणं च यो वेत्ति प्रकृतिं च गुणैः सह वर्त्तमानां यो वेत्ति; स गुणैर्वर्त्तमानो वा भूयः सर्वथा नाभिजायते न गुणप्रवाहसंसारं भजते किन्तु मुच्यत इत्यर्थः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.23॥ एवं रसभोगेच्छां कारणत्वेनोक्त्वा तत्र देहादिषु प्रविष्टस्य
-स्वल्पांशस्याविद्यात्मकजीवस्य भोगादिदर्शने पुरुषस्य कथं भोगः कथं तेन
-जीवस्य संसारः इत्याशङ्कायां समाधत्ते -- उपद्रष्टेति। परः पुरुषः
-पुरुषोत्तमः अस्मिन्देहे उपद्रष्टा; उपसमीपे द्रष्टा साक्षी; तथा अनुमन्ता
-अनुमोदिता; भर्त्ता धारकः; भोक्ता रक्षकः; महेश्वरः महांश्चासावीश्वरश्च
-सः। तथैव परमात्मा। चकारेण प्राणजीवादिरप्युक्त इत्यर्थः। अयं भावः --
-देहादिकं सर्वं भगवति निवेद्य तद्दत्तप्रसादत्वेन सेवार्थोपयोगिभोगकर्तुः
-साक्षी -- मुख्यसेवायां तदुपयोगकारयिता। एवमेव कृतसमर्पणमोदे अनु
-पश्चान्मोदिता। एवमेव भर्त्ता; पतित्वेन धारकपोषक इत्यर्थः। तथैव
-भोक्तृत्वेन स्वीयत्वज्ञानेन रक्षकः। तथैव महेश्वरः कर्तॄणां
-ब्रह्मादीनामपि प्रभुः; तेन तादृग्वस्तुकर्त्तेत्यर्थः। तथैव परमात्मा
-तादृग्धर्मवतो मित्ररूप इत्यर्थः।
+॥13.23॥ एवं रसभोगेच्छां कारणत्वेनोक्त्वा तत्र देहादिषु प्रविष्टस्य स्वल्पांशस्याविद्यात्मकजीवस्य भोगादिदर्शने पुरुषस्य कथं भोगः कथं तेन जीवस्य संसारः इत्याशङ्कायां समाधत्ते -- उपद्रष्टेति। परः पुरुषः पुरुषोत्तमः अस्मिन्देहे उपद्रष्टा; उपसमीपे द्रष्टा साक्षी; तथा अनुमन्ता अनुमोदिता; भर्त्ता धारकः; भोक्ता रक्षकः; महेश्वरः महांश्चासावीश्वरश्च सः। तथैव परमात्मा। चकारेण प्राणजीवादिरप्युक्त इत्यर्थः। अयं भावः -- देहादिकं सर्वं भगवति निवेद्य तद्दत्तप्रसादत्वेन सेवार्थोपयोगिभोगकर्तुः साक्षी -- मुख्यसेवायां तदुपयोगकारयिता। एवमेव कृतसमर्पणमोदे अनु पश्चान्मोदिता। एवमेव भर्त्ता; पतित्वेन धारकपोषक इत्यर्थः। तथैव भोक्तृत्वेन स्वीयत्वज्ञानेन रक्षकः। तथैव महेश्वरः कर्तॄणां ब्रह्मादीनामपि प्रभुः; तेन तादृग्वस्तुकर्त्तेत्यर्थः। तथैव परमात्मा तादृग्धर्मवतो मित्ररूप इत्यर्थः।
 </details>
 </details>
 
@@ -1170,15 +1363,44 @@ He who knows this Purusha and Prakriti together with their characteristics, in w
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.23॥ तदनेन प्रकारेण प्रकृत्यविवेकात्पुरुषस्य संसारो न तु स्वरूपत
-इत्याशयेन तस्य स्वरूपमाह **-- उपद्रष्टेति।** अस्मिन्प्रकृतिकार्ये देहे च
-वर्तमानोऽपि पुरुषः परो भिन्न एव न तद्गुणैर्युज्यत इत्यर्थः। तत्र हेतवः
--- यस्मादुपद्रष्टा पृथग्भूत एवं समीपे स्थित्वा द्रष्टा; तथाऽनुमन्ता
-अनुमोदितैव संनिधिमात्रेणानुग्राहकःसाक्षी चेता केवलो निर्गुणश्च
-इत्यादिश्रुतेः। तथा ऐश्वरेण रूपेण भर्ता विधारक इति चोक्तः; भोक्ता पालक
-इति च; महांश्चासावीश्वरश्चेति; स ब्रह्मादीनामधिपतिरिति च;
-परमात्मान्तर्यामीति चोक्तः श्रुत्या। तथाच श्रुतिःएष भूताधिपतिरेष
-लोकेश्वर एष लोकपालः इत्यादिः।
+॥13.23॥ तदनेन प्रकारेण प्रकृत्यविवेकात्पुरुषस्य संसारो न तु स्वरूपत इत्याशयेन तस्य स्वरूपमाह **-- उपद्रष्टेति।** अस्मिन्प्रकृतिकार्ये देहे च वर्तमानोऽपि पुरुषः परो भिन्न एव न तद्गुणैर्युज्यत इत्यर्थः। तत्र हेतवः -- यस्मादुपद्रष्टा पृथग्भूत एवं समीपे स्थित्वा द्रष्टा; तथाऽनुमन्ता अनुमोदितैव संनिधिमात्रेणानुग्राहकःसाक्षी चेता केवलो निर्गुणश्च इत्यादिश्रुतेः। तथा ऐश्वरेण रूपेण भर्ता विधारक इति चोक्तः; भोक्ता पालक इति च; महांश्चासावीश्वरश्चेति; स ब्रह्मादीनामधिपतिरिति च; परमात्मान्तर्यामीति चोक्तः श्रुत्या। तथाच श्रुतिःएष भूताधिपतिरेष लोकेश्वर एष लोकपालः इत्यादिः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/23_upadraShTA-numant.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+जीवात्मानम् उक्त्वा परमात्मानम् आह उपद्रष्टेति । यद्यपि अनादि मत्-परं ब्रह्म इत्य् आदिना हृदि सर्वस्य विष्ठितम् इत्य् अनेन च सामान्यतः पशेषतश् च परमात्मा प्रोक्त एव, तद् अपि तस्य जीवात्म-साहित्येनापि पृथग् एव स्पष्टतया देहस्थत्व-ज्ञापनार्थम् इयम् उक्तिर् ज्ञेया । अस्मिन् देहे परो ऽन्यः पुरुषो यो महेश्वर्ः स परमात्मेति चाप्य् उक्तः । परमात्मेति च नाम्नाप्य् उक्तो भवतीत्य् अर्थः । तत्र परम-शब्द एकात्मवाद-पक्षे स्वाम्श इति द्योतनार्थो जीवस्य उप समीपे पृथक्-स्थित एव द्रष्टा साक्षी । अनुमन्तानुमोदन-कर्ता सन्निधि-मात्रेणानुग्राहकः । साक्षी चेताः केवलो निर्गुणश् च [ग्तु २।९६, पुरुष-बोधिनी] इति श्रुतेः । तथा भर्ता धारको भोक्ता पालकः ।
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+देहे सुखादिभोक्ट्रयावस्थितं जीवम् उक्त्वा नियन्तृतया तत्रावस्थितम् ईश्वरम् आह उपद्रष्टेति । अस्मिन् देहे परो जीवाद् अन्यः पुरुषो ऽस्ति यो महेश्वरः परमात्मेति प्रोक्तः । उपद्रष्टा सन्निधौ पृथक्-स्थित एव साक्षी । अनुमन्तानुमति-दाता तद्-अनुमतिं विना जीवः किञ्चिद् अपि कर्तुं न क्षम इत्य् अर्थः । भर्ता धारकः । भोक्ता पालकः । सर्वतः पाणि इत्य् आदिभिर् उक्तस्यापीशस्य जीवेन सह स्थितिं वक्तुं पुनर् उक्तिः ॥२२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/23_upadraShTA-numant.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं गुणसङ्गकृतप्रकृतिसंसर्गात्पुरुषस्य संसारः नतु स्वतः स्वरूपेणेत्युक्तम् । तत्र कीदृशं तत्स्वरूपमित्यपेक्षायां तत्स्वरूपं विवेचयति-उपद्रष्टेति । अस्मिन् देहे प्रकृतिकार्यभूते वर्तमानोऽपि पुरुषः परो भिन्नः न तु स्वरूपेण संसारीत्यर्थः । तत्र हेतूनाह-उपद्रष्टेति । उप समीपे देहस्यावस्थापरिणामादेः साक्षिवद्द्रष्टा, तथाऽनुमन्ता च देहस्वभावप्रवृत्त्याद्यनुमोदिता च भवति । तथा भर्ता धारकः । तथा महेश्वरः देहयात्रानिर्वाहक तयेश्वराणामिवेन्द्रियाणामपि देहस्य धारकपालकतया महानीश्वरो महेश्वरः । अत एव परमात्मेति चाप्युक्तः, आत्मशब्देन विवक्षितानां देहेन्द्रियमनसां परमः श्रेष्ठः, आन्तरत्वाद्विज्ञानमयत्वाच्च क्षेत्रज्ञः परमात्मेत्युक्तः “तस्माद्वा एतस्मादन्योऽन्तरात्मा विज्ञानमयः” इति श्रुत्येत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अस्मिन्देहे विद्यमानः परः पुरुषः परमात्मैव उपद्रष्टा सर्ववस्तूनां समीपे विद्यमानस्सन् द्रष्टा प्रेक्षकः साक्षी भवति । एवमेव क्रियमाणानां कर्मणामनुमन्ता च भवति । तथैव भर्ता सर्वरक्षणकर्ता च भवति ।  
+एवमेव भोक्ता सर्वफलानुभविता च संपद्यते । एवमद्भुतसामर्थ्यवान् स एव महेश्वरः परमात्मेति चाप्युक्तः सर्वत्र सर्वदा वर्तमानः परमात्मैव सर्वं करोति सर्वमनुभवति चेत्यर्थः ॥ २२ ॥
+</details>
 
 </details>
 
@@ -1189,8 +1411,7 @@ He who knows this Purusha and Prakriti together with their characteristics, in w
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-13.23 The self in the body is called spectator, approver, supporter,
-experiencer, the great lord and also the supreme self in the body.
+13.23 The self in the body is called spectator, approver, supporter, experiencer, the great lord and also the supreme self in the body.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -1215,19 +1436,49 @@ experiencer, the great lord and also the supreme self in the body.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.23 उपद्रष्टा the spectator; अनुमन्ता the permitter; च and; भर्ता the supporter; भोक्ता the enjoyer; महेश्वरः the great Lord; परमात्मा the Supreme Self; इति thus; च and; अपि also; उक्तः is called; देहे in the body; अस्मिन् (in) this; पुरुषः Purusha; परः Supreme.Commentary Upadrashta A spectator; a witness; a lookeron; a bystander; one who sits near. When the priests and the sacrificer perform the sacrificial rites;
-an expert who has good experience in sacrifical matters sits by their side. He does not take any part at all in the sacrifice. He sits as a silent witness. He guides them. He points out their defects and corrects them. Even so the Supreme Self does not act. It does not take any part in the activities of the body; the mind and the senses. It is entirely distinct from them. It is a silent witness of their activities. It sits near Nature and silently watches Her actions.It may be explained in another way. The body; the eyes; the mind; the intellect and the Self are the,seers. Of these the body is the most external seer the Self is the most internal and nearest seer. Beyond the Self there is no other internal seer.Anumanta Permitter. The Supreme Self gives consent. It expresses Its approval or satisfaction regarding the actions done by the senses; the mind and the intellect. The King consents and says Yes. The Prime Minister and the other officers carry out his orders. Even so the Supreme Self consents or gives permission the body; the mind; the intellect; and the senses perform their respective functions. Or; though It Itself does not work while the senses; the mind and the intellect work; It appears to be engaged in action; it seems to cooperate with them. As It is an onlooker or mere witness; It never stands in the way of the activities of the body; the mind; the intellect and the senses.Bharta Supporter. Just as the hu**and is the supporter of his wife; so also the Self is the supporter of this body; mind; intellect;
-lifeforce and the senses. It is different from them; just as the father who supports the children is different from them.Bhokta Enjoyer the Self; of the nature of eternal intelligence. Just as heat is the inherent nature of fire; so also eternal intelligence is the inherent nature of the Self. All the states of the mind such as pleasure; pain and delusion are permeated and illumined by the intelligent Self. Just as Govindan who takes the food is different from the foo; so also the Self is different from the intellect; the mind and the senses.Mahesvarah The great Lord. As He is the soul or essence of everything and as He is independent of all; He is Mahesvara. The sky is very big. Mahesva is bigger than even the sky; and so He is called Mahesvara. Just as the king is different from his subjects; so also the Self is different from Nature and the effects or modifications of Nature.Paramatma The Supreme Self. It is supreme because It is superior to all those things; from the Unmanifested to the physical body; which are mistaken for the Self on account of ignorance. Just as an iron piece moves in the presence of a magnet so also the mind and the intellect which are insentient move and function in the presence of the Supreme Self. Just as the moon borrows its light from the sun; so also the mind and the intellect borrow their light from the Supreme Self. The Supreme Self is selfluminous. Mind and intellect have no selfluminosity. In the Vedas also He is called the Supreme Self. Lord Krishna says in verse 17 of the fifteenth chapter But distinct is the Highest Purusha spoken of as the Supreme Self.Do thou also know Me as the knower of the field in all the fields; has been described in detial and the subject is concluded in this verse.**
+13.23 उपद्रष्टा the spectator; अनुमन्ता the permitter; च and; भर्ता the supporter; भोक्ता the enjoyer; महेश्वरः the great Lord; परमात्मा the Supreme Self; इति thus; च and; अपि also; उक्तः is called; देहे in the body; अस्मिन् (in) this; पुरुषः Purusha; परः Supreme.Commentary Upadrashta A spectator; a witness; a lookeron; a bystander; one who sits near. When the priests and the sacrificer perform the sacrificial rites; an expert who has good experience in sacrifical matters sits by their side. He does not take any part at all in the sacrifice. He sits as a silent witness. He guides them. He points out their defects and corrects them. Even so the Supreme Self does not act. It does not take any part in the activities of the body; the mind and the senses. It is entirely distinct from them. It is a silent witness of their activities. It sits near Nature and silently watches Her actions.It may be explained in another way. The body; the eyes; the mind; the intellect and the Self are the,seers. Of these the body is the most external seer the Self is the most internal and nearest seer. Beyond the Self there is no other internal seer.Anumanta Permitter. The Supreme Self gives consent. It expresses Its approval or satisfaction regarding the actions done by the senses; the mind and the intellect. The King consents and says Yes. The Prime Minister and the other officers carry out his orders. Even so the Supreme Self consents or gives permission the body; the mind; the intellect; and the senses perform their respective functions. Or; though It Itself does not work while the senses; the mind and the intellect work; It appears to be engaged in action; it seems to cooperate with them. As It is an onlooker or mere witness; It never stands in the way of the activities of the body; the mind; the intellect and the senses.Bharta Supporter. Just as the hu**and is the supporter of his wife; so also the Self is the supporter of this body; mind; intellect; lifeforce and the senses. It is different from them; just as the father who supports the children is different from them.Bhokta Enjoyer the Self; of the nature of eternal intelligence. Just as heat is the inherent nature of fire; so also eternal intelligence is the inherent nature of the Self. All the states of the mind such as pleasure; pain and delusion are permeated and illumined by the intelligent Self. Just as Govindan who takes the food is different from the foo; so also the Self is different from the intellect; the mind and the senses.Mahesvarah The great Lord. As He is the soul or essence of everything and as He is independent of all; He is Mahesvara. The sky is very big. Mahesva is bigger than even the sky; and so He is called Mahesvara. Just as the king is different from his subjects; so also the Self is different from Nature and the effects or modifications of Nature.Paramatma The Supreme Self. It is supreme because It is superior to all those things; from the Unmanifested to the physical body; which are mistaken for the Self on account of ignorance. Just as an iron piece moves in the presence of a magnet so also the mind and the intellect which are insentient move and function in the presence of the Supreme Self. Just as the moon borrows its light from the sun; so also the mind and the intellect borrow their light from the Supreme Self. The Supreme Self is selfluminous. Mind and intellect have no selfluminosity. In the Vedas also He is called the Supreme Self. Lord Krishna says in verse 17 of the fifteenth chapter But distinct is the Highest Purusha spoken of as the Supreme Self.Do thou also know Me as the knower of the field in all the fields; has been described in detial and the subject is concluded in this verse.**
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-He who thus knows the Purusha and the Prakriti togeher with the Gunas is not born again, whatever his mode of life.
+The supreme Purusha in this body is called the Onlooker, the Permitter, the Nourisher, the Protector, the great Lord, and also the supreme Self.
+
+Thus the transmigratory existence of the Purusha is due to want of discrimination with respect to Prakriti, and not by itself. To bring this out the essential nature of the Purusha is being set forth: The supreme Purusha etc. Though the Purusha resides in this body, which is a product of Prakirti, yet it is supreme, quite different from it, that is to say, it is not associated with its qualities. The reasons are: Because it is called the Onlooker, being a distinct entity, it only watches as a bystander, i.e., a Witness; similarly the Permitter, it helps by the mere presence like one who approves. The Sruti also describes it as, "The witness, the pure consciousness, absolute and devoid of attributes" (Svet. 6.11). So also, as God it is called the Nourisher, sustainer, and the Protector, preserver, the great Lord, the ruler even of Brahmā and others, and is also called by the Sruti the supreme Self, the Inner Ruler. As the Sruti says, "It is the ruler of all beings, It is the lord of all beings, It is the protector of all beings" (Brih. 4. 4. 22).
 </details>
 
 <details><summary>Telang</summary>
 
 The supreme spirit in this body is called supervisor, adviser, supporter, enjoyer, the great lord, and the supreme self also.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(13.23–24)*
+
+The Supreme Purusha in this body is said to be surveyor, approver, supporter, enjoyer, the mighty lord, and also the Supreme Soul.
+
+He who thus knows Spirit, and Nature, with the qualities, in whatever state he may be, is never born again.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And the Supreme Purusha in this body is also called the Looker-on, the Permitter, the Supporter, the Experiencer, the Great Lord, and the Highest Self.
+
+> *Note:* Looker-on, the Permitter—He himself does not participate in the activities of the bodily organs, the mind and the Buddhi, being quite apart from them, yet appears to be so engaged. And being a looker-on, He never stands in the way of the activities of Prakriti as manifested in the body. Indeed, all the consciousness or intelligence that manifests itself in the activities of life is but the reflection of the All-pervading, Absolute and Perfect Intelligence—the Supreme Spirit.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Supervisor and permitter, supporter, enjoyer, the great Lord, and also the supreme SELF; thus is styled in this body the supreme Spirit,[^274] (23)
+
+[^274]: "prakriti"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Supervisor and permitter, supporter, enjoyer, great Lord and also the supreme SELF: thus is styled in this body the supreme Spirit.(22)
+
+**उपद्रष्टा** supervisor; **अनुमंता** permitter; **च** and; **भर्ता** supporter; **भोक्ता** enjoyer; **महेश्वरः** the great Lord; **परमात्मा** the Supreme Self; **इति** thus; **च** and; **अपि** also; **उक्तः** called; **देहे** in the body; **अस्मिन्** (in) this; **पुरुषः** the spirit; **परः** highest.
 </details>
 </details>
 
@@ -1238,80 +1489,34 @@ The supreme spirit in this body is called supervisor, adviser, supporter, enjoye
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.23।। यह पुरुष प्रकृति-(शरीर-) के साथ सम्बन्ध रखनेसे 'उपद्रष्टा',
-उसके साथ मिलकर सम्मति, अनुमति देनेसे 'अनुमन्ता', अपनेको उसका भरणपोषण
-करनेवाला माननेसे 'भर्ता', उसके सङ्गसे सुखदुःख भोगनेसे 'भोक्ता', और
-अपनेको उसका स्वामी माननेसे 'महेश्वर' बन जाता है। परन्तु स्वरूपसे यह
-पुरुष 'परमात्मा' कहा जाता है। यह देहमें रहता हुआ भी देहसे पर
-(सम्बन्ध-रहित) ही है।
+॥13.23॥ यह पुरुष प्रकृति-(शरीर-) के साथ सम्बन्ध रखनेसे 'उपद्रष्टा', उसके साथ मिलकर सम्मति, अनुमति देनेसे 'अनुमन्ता', अपनेको उसका भरणपोषण करनेवाला माननेसे 'भर्ता', उसके सङ्गसे सुखदुःख भोगनेसे 'भोक्ता', और अपनेको उसका स्वामी माननेसे 'महेश्वर' बन जाता है। परन्तु स्वरूपसे यह पुरुष 'परमात्मा' कहा जाता है। यह देहमें रहता हुआ भी देहसे पर (सम्बन्ध-रहित) ही है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.23।।***व्याख्या --***  **उपद्रष्टानुमन्ता च भर्ता भोक्ता महेश्वरः
---** यह पुरुष स्वरूपसे नित्य है; सब जगह परिपूर्ण है; स्थिर है; अचल है;
-सदा रहनेवाला है (गीता 2। 24)। ऐसा होता हुआ भी जब यह प्रकृति और उसके
-कार्य शरीरकी तरफ दृष्टि डालता है अर्थात् उनके साथ अपना सम्बन्ध मानता है;
-तब इसकी **उपद्रष्टा** संज्ञा हो जाती है। यह हरेक कार्यके करनेमें सम्मति;
-अनुमति देता है। अतः इसका नाम **अनुमन्ता** है। यह एक व्यष्टि शरीरके साथ
-मिलकर; उसके साथ तादात्म्य करके अन्नजल आदिसे शरीरका पालनपोषण करता है
-शीतउष्ण आदिसे उसका संरक्षण करता है। अतः इसका नाम **भर्ता** हो जाता है। यह
-शरीरके साथ मिलकर अनुकूल परिस्थितिके आनेसे अपनेको सुखी मानता है और
-प्रतिकूल परिस्थितिके आनेसे अपनेको दुःखी मानता है। अतः इसकी **भोक्ता**
-संज्ञा हो जाती है। यह अपनेको शरीर; इन्द्रियाँ; मन; बुद्धि तथा धन;
-सम्पत्ति आदिका मालिक मानता है। अतः यह **महेश्वर** नामसे कहा जाता
-है।**परमात्मेति चाप्युक्तो देहेऽस्मिन् पुरुषः परः --** पुरुष
-सर्वोत्कृष्ट है; परम आत्मा है; इसलिये शास्त्रोंमें इसको परमात्मा नामसे
-कहा गया है। यह देहमें रहता हुआ भी देहके सम्बन्धसे स्वतः रहित है। आगे इसी
-अध्यायके इकतीसवें श्लोकमें इसके विषयमें कहा गया है कि यह शरीरमें रहता
-हुआ भी न करता है और न लिप्त होता है। इस श्लोकमें एक ही तत्त्वको
-भिन्नभिन्न उपाधियोंके सम्बन्धसे **उपद्रष्टा** आदि पदोंसे सम्बोधित किया
-गया है; इसलिये इन पृथक्पृथक् नामोंसे पुरुषके ही स्वरूपका वर्णन समझना
-चाहिये। वास्तवमें उसमें किसी प्रकारका भेद नहीं है। जैसे एक ही व्यक्ति
-देश; काल; वेश; सम्बन्ध आदिके अनुसार भिन्नभिन्न (पिता; चाचा; नाना; भाई
-आदि) नामोंसे पुकारा जाता है; ऐसे ही पुरुष भिन्नभिन्न नामोंसे पुकारा
-जानेपर भी वास्तवमें एक ही है।***सम्बन्ध --***  उन्नीसवें श्लोकसे
-बाईसवें श्लोकतक प्रकृति और पुरुषका विवेचन करके अब आगेके श्लोकमें उन
-दोनोंको तत्त्वसे जाननेका फल बताते हैं।
+॥13.23॥***व्याख्या --***  **उपद्रष्टानुमन्ता च भर्ता भोक्ता महेश्वरः --** यह पुरुष स्वरूपसे नित्य है; सब जगह परिपूर्ण है; स्थिर है; अचल है; सदा रहनेवाला है (गीता 2। 24)। ऐसा होता हुआ भी जब यह प्रकृति और उसके कार्य शरीरकी तरफ दृष्टि डालता है अर्थात् उनके साथ अपना सम्बन्ध मानता है; तब इसकी **उपद्रष्टा** संज्ञा हो जाती है। यह हरेक कार्यके करनेमें सम्मति; अनुमति देता है। अतः इसका नाम **अनुमन्ता** है। यह एक व्यष्टि शरीरके साथ मिलकर; उसके साथ तादात्म्य करके अन्नजल आदिसे शरीरका पालनपोषण करता है शीतउष्ण आदिसे उसका संरक्षण करता है। अतः इसका नाम **भर्ता** हो जाता है। यह शरीरके साथ मिलकर अनुकूल परिस्थितिके आनेसे अपनेको सुखी मानता है और प्रतिकूल परिस्थितिके आनेसे अपनेको दुःखी मानता है। अतः इसकी **भोक्ता** संज्ञा हो जाती है। यह अपनेको शरीर; इन्द्रियाँ; मन; बुद्धि तथा धन; सम्पत्ति आदिका मालिक मानता है। अतः यह **महेश्वर** नामसे कहा जाता है।**परमात्मेति चाप्युक्तो देहेऽस्मिन् पुरुषः परः --** पुरुष सर्वोत्कृष्ट है; परम आत्मा है; इसलिये शास्त्रोंमें इसको परमात्मा नामसे कहा गया है। यह देहमें रहता हुआ भी देहके सम्बन्धसे स्वतः रहित है। आगे इसी अध्यायके इकतीसवें श्लोकमें इसके विषयमें कहा गया है कि यह शरीरमें रहता हुआ भी न करता है और न लिप्त होता है। इस श्लोकमें एक ही तत्त्वको भिन्नभिन्न उपाधियोंके सम्बन्धसे **उपद्रष्टा** आदि पदोंसे सम्बोधित किया गया है; इसलिये इन पृथक्पृथक् नामोंसे पुरुषके ही स्वरूपका वर्णन समझना चाहिये। वास्तवमें उसमें किसी प्रकारका भेद नहीं है। जैसे एक ही व्यक्ति देश; काल; वेश; सम्बन्ध आदिके अनुसार भिन्नभिन्न (पिता; चाचा; नाना; भाई आदि) नामोंसे पुकारा जाता है; ऐसे ही पुरुष भिन्नभिन्न नामोंसे पुकारा जानेपर भी वास्तवमें एक ही है।***सम्बन्ध --***  उन्नीसवें श्लोकसे बाईसवें श्लोकतक प्रकृति और पुरुषका विवेचन करके अब आगेके श्लोकमें उन दोनोंको तत्त्वसे जाननेका फल बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.23।। इस भ्रमित दुखी क्षेत्रज्ञ पुरुष से भिन्न; क्षेत्रोपाधि से
-असंस्पृष्ट शुद्ध परम पुरुष है। प्रत्येक प्रतिबिम्ब के अस्तित्व के लिये
-एक बिम्बभूत सत्य वस्तु की आवश्यकता होती है। प्रतिबिम्ब की स्थिति दर्पण
-या जल आदि की सतह पर निर्भर करती है; किन्तु बिम्बभूत सत्यवस्तु को उस सतह
-का स्पर्श तक नहीं होता। जैसे; चन्द्रमा का प्रतिबिम्ब पात्र के जल पर
-निर्भर करता है; किन्तु चन्द्रमा अपने प्रकाशस्वरूप में ही स्थित रहता
-है। चित्स्वरूप आत्मा क्षेत्र की उपाधि से क्षेत्रज्ञ बनता है। इससे सिद्ध
-होता है कि आत्मा अपने स्वरूप से निरुपाधिक अर्थात् सर्व उपाधिरहित है। ,इस
-श्लोक में; वैज्ञानिक पद्धति से अध्ययन और विश्लेषण करने की दृष्टि से;
-भगवान् श्रीकृष्ण उक्त दो प्रकार के पुरुषों सोपाधिक और निरुपाधिक का
-निर्देश करते हैं। यहाँ इस बात का स्मरण रहे कि वस्तुत पुरुष एक ही है। यहाँ
-विभिन्न नामों के द्वारा एक ही परमात्मा को इंगित किया गया है। ये विभिन्न
-नाम जीव की मनस्थिति अर्थात् अज्ञान आवरण की सघनता और विरलता की दृष्टि से
-दिये गये हैं। आत्मस्वरूप के विषय में पूर्ण अज्ञानी तथा रागद्वेषादि
-वृत्तियों से पूर्ण मन वाले व्यक्ति में आत्मा मानो केवल उपद्रष्टा बनकर
-रहता है अर्थात इस पुरुष के अपराधपूर्ण कार्यों को भी साक्षीभाव से
-प्रकाशित मात्र करता है वैसे भी आत्मा सममस्त प्राणियों की वृत्तियों का
-उपद्रष्टा मात्र है। परन्तु जब उस व्यक्ति का चित्त कुछ मात्रा में शुद्ध
-होता है और वह सत्कर्म में प्रवृत्त हौता है; तब परमात्मा मानो अनुमन्ता
-बनता है; अर्थात् उसके सत्कर्मों को अपनी अनुमति प्रदान करता है। अन्तकरण के
-और अधिक शुद्ध होने पर वह व्यक्ति जब अपने दिव्य स्वरूप के प्रति जागरूक हो
-जाता है तब ईश्वर उसके कर्मों को पूर्ण करने वाला भर्ता बन जाता है। अर्पण
-की भावना से किये गये कर्मों में ईश्वर की कृपा से सफलता ही प्राप्त होती
-है। ऐसा प्रतीत होता है; मानो; ईश्वर उस साधक के अल्प प्रयत्नों को भी
-पूर्णता प्रदान करता है। जब वह साधक अपने अहंकार को भुलाकर पूर्णतया
-योगयुक्त हो जाता है; तब ऐसे व्यक्ति के हृदय में आत्मा ही भोक्ता बनी
-प्रतीत होती है। इस श्लोक की समाप्ति इस कथन के साथ होती है कि आत्मा ही
-महेश्वर है। वही इस देह में परम पुरुष है। प्रकृति और पुरुष के तत्त्व को
-जानने वाले साधक के विषय में कहते हैं कि
+॥13.23॥ इस भ्रमित दुखी क्षेत्रज्ञ पुरुष से भिन्न; क्षेत्रोपाधि से असंस्पृष्ट शुद्ध परम पुरुष है। प्रत्येक प्रतिबिम्ब के अस्तित्व के लिये एक बिम्बभूत सत्य वस्तु की आवश्यकता होती है। प्रतिबिम्ब की स्थिति दर्पण या जल आदि की सतह पर निर्भर करती है; किन्तु बिम्बभूत सत्यवस्तु को उस सतह का स्पर्श तक नहीं होता। जैसे; चन्द्रमा का प्रतिबिम्ब पात्र के जल पर निर्भर करता है; किन्तु चन्द्रमा अपने प्रकाशस्वरूप में ही स्थित रहता है। चित्स्वरूप आत्मा क्षेत्र की उपाधि से क्षेत्रज्ञ बनता है। इससे सिद्ध होता है कि आत्मा अपने स्वरूप से निरुपाधिक अर्थात् सर्व उपाधिरहित है। ,इस श्लोक में; वैज्ञानिक पद्धति से अध्ययन और विश्लेषण करने की दृष्टि से; भगवान् श्रीकृष्ण उक्त दो प्रकार के पुरुषों सोपाधिक और निरुपाधिक का निर्देश करते हैं। यहाँ इस बात का स्मरण रहे कि वस्तुत पुरुष एक ही है। यहाँ विभिन्न नामों के द्वारा एक ही परमात्मा को इंगित किया गया है। ये विभिन्न नाम जीव की मनस्थिति अर्थात् अज्ञान आवरण की सघनता और विरलता की दृष्टि से दिये गये हैं। आत्मस्वरूप के विषय में पूर्ण अज्ञानी तथा रागद्वेषादि वृत्तियों से पूर्ण मन वाले व्यक्ति में आत्मा मानो केवल उपद्रष्टा बनकर रहता है अर्थात इस पुरुष के अपराधपूर्ण कार्यों को भी साक्षीभाव से प्रकाशित मात्र करता है वैसे भी आत्मा सममस्त प्राणियों की वृत्तियों का उपद्रष्टा मात्र है। परन्तु जब उस व्यक्ति का चित्त कुछ मात्रा में शुद्ध होता है और वह सत्कर्म में प्रवृत्त हौता है; तब परमात्मा मानो अनुमन्ता बनता है; अर्थात् उसके सत्कर्मों को अपनी अनुमति प्रदान करता है। अन्तकरण के और अधिक शुद्ध होने पर वह व्यक्ति जब अपने दिव्य स्वरूप के प्रति जागरूक हो जाता है तब ईश्वर उसके कर्मों को पूर्ण करने वाला भर्ता बन जाता है। अर्पण की भावना से किये गये कर्मों में ईश्वर की कृपा से सफलता ही प्राप्त होती है। ऐसा प्रतीत होता है; मानो; ईश्वर उस साधक के अल्प प्रयत्नों को भी पूर्णता प्रदान करता है। जब वह साधक अपने अहंकार को भुलाकर पूर्णतया योगयुक्त हो जाता है; तब ऐसे व्यक्ति के हृदय में आत्मा ही भोक्ता बनी प्रतीत होती है। इस श्लोक की समाप्ति इस कथन के साथ होती है कि आत्मा ही महेश्वर है। वही इस देह में परम पुरुष है। प्रकृति और पुरुष के तत्त्व को जानने वाले साधक के विषय में कहते हैं कि
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.23।। परम पुरुष ही इस देह में उपद्रष्टा, अनुमन्ता ,भर्ता, भोक्ता,
-महेश्वर और परमात्मा कहा जाता है।।
+॥13.23॥ परम पुरुष ही इस देह में उपद्रष्टा, अनुमन्ता ,भर्ता, भोक्ता, महेश्वर और परमात्मा कहा जाता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+इस देहमें स्थित यह आत्मा वास्तवमें परमात्मा ही है[३]। वही साक्षी होनेसे उपद्रष्टा और यथार्थ सम्मति देनेवाला होनेसे अनुमन्ता, सबका धारण-पोषण करनेवाला होनेसे भर्ता, जीवरूपसे भोक्ता, ब्रह्मा आदिका भी स्वामी होनेसे महेश्वर और शुद्ध सच्चिदा-नन्दघन होनेसे परमात्मा—ऐसा कहा गया है[४]॥२२॥
+
+[४]:उसे पुनः ‘ज्ञेय’ कहकर यह भाव दिखलाया गया है कि जिस ज्ञेयका बारहवें श्लोकमें प्रकरण आरम्भ किया गया है, उस परमात्माका ज्ञान प्राप्त कर लेना ही इस संसारमें मनुष्य-शरीरका परम कर्तव्य है; इस संसारमें जाननेके योग्य एकमात्र परमात्मा ही है। अतएव उसका तत्त्व जाननेके लिये सभीको पूर्णरूपसे उद्योग करना चाहिये, अपने अमूल्य जीवनको सांसारिक भोगोंमें लगाकर नष्ट नहीं कर डालना चाहिये।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.23॥ यह पुरुष (जीव आत्मा) इस देह में स्थित होकर देह के साथ संग करता है इसलिये इसे उपद्रष्टा कहा जाता है, अनुमति देता है इसलिये इसे अनुमन्ता कहा जा सकता है, स्वयं को देह का पालन पोषण करने वाला समझने के कारण इसे भर्ता कहा जा सकता है, और देह को भोगने के कारण भोक्ता कहा जा सकता है, स्वयं को देह का स्वामि समझने के कारण महेष्वर कहा जा सकता है । लेकिन स्वरूप से यह परमात्मा तत्व ही है अर्थात इस का देह से कोई संबंध नहीं ।
 </details>
 </details>
 

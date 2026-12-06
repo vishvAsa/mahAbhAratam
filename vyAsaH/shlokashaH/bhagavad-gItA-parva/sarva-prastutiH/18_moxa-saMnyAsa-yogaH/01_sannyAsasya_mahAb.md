@@ -18,11 +18,18 @@ title = "01 सन्न्यासस्य महाबाहो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/01_sannyAsasya_mahAb.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अर्जुन उवाच  
 संन्यासस्य महाबाहो तत्त्वमिच्छामि वेदितुम्।  
 त्यागस्य च हृषीकेश पृथक्केशिनिषूदन॥18.1॥
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+अर्जुन उवाच  
+सन्न्यासत्य महाबाहो तत्त्वमिच्छामि वेदितुम् ।  
+त्यागस्य च हृषीकेश पृथक्केशिनिषूदन ॥ १ ॥
 </details>
 </details>
 
@@ -43,6 +50,7 @@ title = "01 सन्न्यासस्य महाबाहो"
 सत्त्वोद्रेकश् च सात्त्विकाहार-सेवनयेत्य् उक्तम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 कर्तव्य-विशोधन-प्रधाने अन्तिमेऽध्याय-त्रिके ऽस्याध्यायस्य पश्चाद्-भावित्व-ज्ञापनाय  
@@ -64,6 +72,7 @@ title = "01 सन्न्यासस्य महाबाहो"
 कृत्स्नस्य च गीता-शास्त्रस्य सारार्थो भक्ति-योग इत्य् एते प्रतिपाद्यन्ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवम् उक्तेष्व् अप्य् अर्थेषु मोक्ष-साधन-भूतांश-स्वरूप-शोधनम् उत्तराध्यायेन क्रियत  
@@ -84,6 +93,7 @@ title = "01 सन्न्यासस्य महाबाहो"
 तत्र तावत् त्याग-सन्न्यासयोः पृथक्त्वैकत्व-निर्णयाय स्वरूप-निर्णयाय चार्जुनः पृच्छति --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 स्वर्गादि-साधनानां यज्ञ-दानादीनां स्वरूपाविशेषे ऽपि यद्-योगान् मोक्ष-साधनत्वं,  
@@ -108,9 +118,10 @@ title = "01 सन्न्यासस्य महाबाहो"
 इत्यादिषु।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-18.1 Arjuna said Both Sannyasa and Tyaga as a means for release are enjoined in such Srutis: 'Not by rituals, nor by progeny, nor by rituals, nor by progeny, nor by wealth but by Tyaga alone do some attain immortality ৷৷.' (Ma. Na., 5.14). Ascertaining the truth about the Supreme Reality from a knowledge of Vedanta, and becoming purified in mind by the means of Sannyasa Yoga, these Yatis (ascetics), at the dissolution of their bodies, attain the Lord who is higher than the freed selves and become liberated from bondage' (Man. U., 3.2.6).
+18.1 Arjuna said Both Sannyasa and Tyaga as a means for release are enjoined in such Srutis: 'Not by rituals, nor by progeny, nor by rituals, nor by progeny, nor by wealth but by Tyaga alone do some attain immortality …' (Ma. Na., 5.14). Ascertaining the truth about the Supreme Reality from a knowledge of Vedanta, and becoming purified in mind by the means of Sannyasa Yoga, these Yatis (ascetics), at the dissolution of their bodies, attain the Lord who is higher than the freed selves and become liberated from bondage' (Man. U., 3.2.6).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -124,6 +135,7 @@ title = "01 सन्न्यासस्य महाबाहो"
 अस्य **सन्न्यासस्य त्यागस्य च तत्त्वं** याथात्म्यं **पृथग् वेदितुम् इच्छामि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I want to know separately the truth, viz., whether Tyaga and Sannyasa are synonymous or not.
@@ -149,6 +161,7 @@ I want to know separately the truth, viz., whether Tyaga and Sannyasa are synony
 एकत्वे ऽपि तस्य स्वरूपं वक्तव्यम् इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The import is this. Do these two terms Sannyasa and Tyaga have different meanings or do they signify the same thing; If they signify different things, I want to know their different natures. If they are synonymous, their identical nature should be elucidated.
@@ -158,6 +171,7 @@ The import is this. Do these two terms Sannyasa and Tyaga have different meaning
 अथानयोर् एकम् एव स्वरूपं, तच् चेदृशम् इति निर्णेतुं वादि-विप्रतिपत्तिं दर्शयन् श्रीभगवान् उवाच --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Then, in order to prove that the nature of both is identical and that it is such and such, the Lord explains, showing the disagreements among some disputants:
@@ -167,7 +181,74 @@ Then, in order to prove that the nature of both is identical and that it is such
 
 <details><summary>Govindacharya</summary>
 
-'Of Sannyāsa,footnote{Surrendering oneself to actionless contemplation (= Jñāna-yoga or Sannyāsa in the sense employed in St: 1, 2 and 3., Lec: V) = Positive side of Renunciation.} Strong-armed! and of Tyāga,footnote{Abandonment of action = Negative side of Renunciation.} Hṛishīkeṣa!, I would fain distinctly know the truth, O Keṣi-Slayer.'
+'Of Sannyāsa,[^gov_v_18_1_1] Strong-armed! and of Tyāga,[^gov_v_18_1_2] Hṛishīkeṣa!, I would fain distinctly know the truth, O Keṣi-Slayer.'
+
+[^gov_v_18_1_1]: Surrendering oneself to actionless contemplation (= Jñāna-yoga or Sannyāsa in the sense employed in St: 1, 2 and 3., Lec: V) = Positive side of Renunciation.
+
+[^gov_v_18_1_2]: Abandonment of action = Negative side of Renunciation.
+
+Thus closes Discourse Seventeen Named Śraddhā-Traya-Vibhāga-Yoga, or The Book of the Threefold Division of Faith, With Śrī Rāmānuja's Commentary thereon, Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Theosophy of the Upanishads Or the Chants of Śrī Bhagavān. The Bhagavad-Gītā.
+
+Gītārtha-Saṅgraha by Ṣrī Yāmunāchārya,
+
+(1) Trust that God’s Actor, (2) that Satva’s worthy to grow  
+(3) What the end of efforts,—in Eighteenth Git does show.
+
+BY the two preceding Lectures (XVI and XVII), the following matters were discussed:
+
+1. That the only Means for achieving either material prosperity (abhyudaya) or spiritual freedom (niṣ-ṣreyas), is the observance of Yajña,[^gov_18_1_1] Tapas[^gov_18_1_2] and Dāna,[^gov_18_1_3] along the lines laid down by the Veda; and no other.
+
+[^gov_18_1_1]: Ritualistic Sacrifices.
+
+[^gov_18_1_2]: Austerities, such as mortification of the flesh by fasting &c.,
+
+[^gov_18_1_3]: Gifts; Charitable works.
+
+2. That all Vaidika observances are commonly characterized by the use of Praṇava (OM) in relation therewith.
+
+3. That the difference between the Means leading to Moksha and that leading to material goods, is symbolized by the term TAT, for the former, and SAT for the latter. 4. That Yajña etc., when performed for the sake of acquiring Moksha, must be performed without aiming at fruit.
+
+5. That so performing them is the result of the Satva-Guṇa gaining prominence; and that Satva-growth is caused by taking Sātvika-food.
+
+Next (in this Lecture), the following points are expounded:
+
+1. Tyāga[^gov_18_1_4] and Sannyāsa[^gov_18_1_5], indicated as Means to Moksha, are identical.
+
+[^gov_18_1_4]: Tyāga is literally 'giving up'
+
+[^gov_18_1_5]: Sannyāsa is literally 'putting away.' Both terms mean renunciation, resignation, or surrender; their technical application may be learnt in the following pages, and also their ultimate significance.
+
+2. The nature of Tyāga.
+
+3. The contemplation that in the Sovereign Lord Bhagavān rests the agency of all acts.
+
+4. A description of the effects produced by the Guṇas Satva, Rajas and Tamas, in order to show that Satva alone is worthy of acceptance (or culture).
+
+5. How the acts appropriate to Castes,—which are but acts of worship to Paramapurusha—effect or accomplish the gaining of Paramapurusha. And that,
+
+6. The Quintessence of the Holy Writ of Bhagavad-gītā, is the Teaching or Exposition of Bhakti-Yoga.
+
+And here to begin with, Arjuna asks that he may be enlightened as to whether Tyāga[^gov_18_1_6] and Sannyāsa[^gov_18_1_7] are identical or distinct, and what is their nature:
+
+[^gov_18_1_6]: Tyāga is literally 'giving up'
+
+[^gov_18_1_7]: Sannyāsa is literally 'putting away.' Both terms mean renunciation, resignation, or surrender; their technical application may be learnt in the following pages, and also their ultimate significance.
+
+Notably, Tyāga (renunciation)[^gov_18_1_8] and Sannyāsa (resignation)[^gov_18_1_9] were dictated as the Means to Moksha, according to the Śrutis, for example:
+
+[^gov_18_1_8]: See footnote 4, p. 520.
+
+[^gov_18_1_9]: See footnote 3, p. 520.
+
+‘Some by Tyāga (renunciation) achieve Immortality, not by action, not by (means of) progeny, nor money, (=property).’[^gov_18_1_10]
+
+[^gov_18_1_10]: Tait: Up: Nārā: X-21. ‘Na karmaṇā &c.’ Ranga Rāmānuja quotes the authority ‘Sannyāsas tyāga ity uktaṣ śaraṇāgatir ity api’ according to which Sannyāsa and Tyāga mean one and mean seeking the Lord as the One Refuge. Tyāga here is the negative side of Renunciation.
+
+‘Those Yatis (or Sannyāsins)-all, who ascertaining to themselves of what is good, from the knowledge acquired from the Vedāntas; and made pure of heart by means of Sannyāsa-yoga (=resignation), are delivered (from bondage) by reaching the Immortal (=God) in the Brahma-loka at the close of mortal life (=parānta-kāle=at the dissolution of the last karma-body, vide., Ranga Rāmānuja's Commentary on Taittirīya-Upanishat, Nārāyaṇam).’[^gov_18_1_11]
+
+[^gov_18_1_11]: Tait: Up: Nārā: X-22; also Muṇḍ: Up: III-2-6. ‘Vedānta vijñāna &c.’ Ranga Rāmānuja explains Sannyāsa in this passage to mean Prapadana or unconditional surrender (to the Deity) = the positive side of Renunciation.
+
+Distinctly do I desire to know the truth regarding Sannyāsa and Tyāga. The import is this: Do these two terms mean different things, or do they mean the same thing? If they mean different, I wish to learn in what does the difference consist; if not, what is the unic sense conveyed by both?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -491,6 +572,17 @@ So it is not that Arjuna wanted to know their difference as it is not decided th
 
 Page 5 of 83 [[P6]] Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna asked: “O mighty-armed HRushiikeSa! (the Lord of all senses, Bhagavaan Sri-Krishna) I wish to know the true meaning of renunciation (Samnyaasa). Also, O KeSava! (Lord Sri-Krishna, who killed the demon KeSi) Tell me about relinquishment (abnegation - Thyaaga), in detail.
+
+(whether these two words – renunciation and relinquishment are different, or they mean the same).
+
+(True Samnyaasa of Raamaanuja & real thyaaga of all comforts of DheSika)
+
+(Thyaaga is glorified in Mahaa-NaaraayaNa-Upanishat 5-14 as: “ … न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वम् आनशुः ।“. The same Mahaa-NaaraayaNa- Upanishat also glorifies Samnyaasa in 5-15 (and exactly the same verse is also found in Mundaka-Upanishat 3-2-6):…. वेदान्त-विज्ञान-विनिश्चितार्थाः संन्यास-योगाद् यतयः शुद्ध-सत्त्वाः । ते ब्रह्म-लोके तु परान्त-काले परामृताः परिमुच्यन्ति सर्वे ॥ ….”).
+</details>
 </details>
 
 </div>
@@ -501,165 +593,163 @@ Page 5 of 83 [[P6]] Sloka
 <details><summary>शङ्करः</summary>
 
 सर्वस्यैव गीताशास्त्रस्य अर्थः अस्मिन् अध्याये उपसंहृत्य  
-सर्वश् च वेदार्थो वक्तव्यः इत्य्-एवम्-अर्थः अयम् अध्यायः आरभ्यते ।  
-सर्वेषु हि अतीतेषु अध्यायेषु उक्तः अर्थः अस्मिन् अध्याये अवगम्यते ।  
-अर्जुनस् तु संन्यास-त्याग-शब्दार्थयोर् एव विशेष-बुभुत्सुः उवाच —
-
-॥18.1॥ --,**संन्यासस्य** संन्यास-शब्दार्थस्य इत्य् एतत्; हे **महा-बाहो; तत्त्वं** तस्य भावः तत्त्वम्; याथात्म्यमित्य् एतत्; **इच्छामि वेदितुं** ज्ञातुम्; **त्यागस्य च** त्याग-शब्दार्थस्येत्येतत्; **हृषीकेश; पृथक्** इतरेतर-विभागतः **केशि-निषूदन** केशिनामा हयच्छद्मा कश्चित् असुरः तं निषूदितवान् भगवान् वासुदेवः;  
-तेन तन्-नाम्ना संबोध्यते अर्जुनेन॥  
-संन्यास-त्याग-शब्दौ तत्र तत्र निर्दिष्टौ; न निर्लुठितार्थौ पूर्वेषु अध्यायेषु।  
-अतः अर्जुनाय पृष्टवते तन्-निर्णयाय भगवान् उवाच
---,**श्री-भगवानुवाच --,**
-</details>
+सर्वश् च वेदार्थो वक्तव्यः इत्य्-एवम्-अर्थः अयम् अध्यायः आरभ्यते ।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
 
-सर्वस्यैव गीताशास्त्रस्य अर्थः अस्मिन् अध्याये उपसंहृत्य सर्वश्च वेदार्थो वक्तव्यः इत्येवमर्थः अयम् अध्यायः आरभ्यते । सर्वेषु हि अतीतेषु अध्यायेषु उक्तः अर्थः अस्मिन् अध्याये अवगम्यते । अर्जुनस्तु संन्यासत्यागशब्दार्थयोरेव विशेषबुभुत्सुः उवाच —
+<details><summary>आनन्दगिरिः</summary>
 
-॥18.1॥ --,**संन्यासस्य** संन्यासशब्दार्थस्य इत्येतत्; हे **महाबाहो; तत्त्वं** तस्य भावः तत्त्वम्; याथात्म्यमित्येतत्; **इच्छामि वेदितुं** ज्ञातुम्; **त्यागस्य च** त्यागशब्दार्थस्येत्येतत्; **हृषीकेश; पृथक्** इतरेतरविभागतः **केशिनिषूदन** केशिनामा हयच्छद्मा कश्चित् असुरः तं निषूदितवान् भगवान् वासुदेवः; तेन तन्नाम्ना संबोध्यते अर्जुनेन॥ संन्यासत्यागशब्दौ तत्र तत्र निर्दिष्टौ; न निर्लुठितार्थौ पूर्वेषु अध्यायेषु। अतः अर्जुनाय पृष्टवते तन्निर्णयाय भगवान् उवाच
---,**श्रीभगवानुवाच --,**
+॥18.1॥ पूर्वैर् अध्यायैर् विस्तरेण यतस्ततो विक्षिप्ततयोक्तमर्थं सुख-प्रतिपत्त्य्-अर्थं संक्षेपेणोपसंहृत्याभिधातुमध्यायान्तरम् अवतारयति -- **सर्वस्यैवेति।** उपसंहृत्य वक्तव्य इति संबन्धः। किं चोपनिषत्सु इतस्ततो विस्तृतस्यार्थस्य बुद्धिसौकर्यार्थमस्मिन्नध्याये संक्षिप्ताभिधानं कर्तव्यम् उपनिषदां गीतानां चैकार्थत्वाद् इत्य् आह -- **सर्वश् चेति।**
+
 </details>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-18.1 O mighty-armed Hrsikesa, kesi-nisudana, O slayer of (the demon)
-Kesi; icchami, I want; veditum, to know; prthak, severally, through
-their mutual distinctions; tattvam, the truth, the intrinsic nature,
-i.e. the real meaning; sannyasasya, of sannyasa, i.e. the meaning of the
-word sannyasa, ca, as also; tyagasya, of tyaga, i.e. the meaning of the
-word tyaga. Kesi was a demon who had assumed the form of a horse, and
-Lord Vasudeva had killed him. Hence He is addressed by that name
-(Kesi-nisudana) by Arjuna. The word sannyasa and tyaga, used in various
-places in the preceding chapters, are not explicit in their
-implications. Therefore, in order to determine them for Arjuna who had
-put the estion,-
+इन्द अत्यायत्तिल् कीदा सास्तिरम् मुऴुवदिऩ् अर्त्तत् तैयुम्, ऎल्ला वेदङ्गळिऩ् अर्त्तत्तैयुम् सुरुक्कमागक् कूऱवेण्डुम् ऎऩ्ऱु इन्द अत्तियायम् आरम्बिक्कप्पडुगिऱदु।
+
 </details>
+
+</details>
+
+  
+सर्वेषु हि अतीतेषु अध्यायेषु उक्तः अर्थः अस्मिन् अध्याये अवगम्यते ।   
+अर्जुनस् तु संन्यास-त्याग-शब्दार्थयोर् एव विशेष-बुभुत्सुः उवाच —
+
+॥18.1॥
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥18.1॥ इस अध्यायमें पहलेके सभी अध्यायोंमें कहा हुआ अभिप्राय मिलता है।
-तथापि अर्जुन केवल संन्यास और त्याग -- इन दो शब्दोंके अर्थोंका भेद
-जाननेकी इच्छासे ही प्रश्न करता है --,अर्जुन बोला -- हे महाबाहो हे
-हृषीकेश हे केशिनिषूदन मैं संन्यासका अर्थात् संन्यासशब्दके अर्थका और
-त्यागका अर्थात् त्यागशब्दके अर्थका तत्त्व -- यथार्थ स्वरूप अलगअलग
-विभागपूर्वक जानना चाहता हूँ। भगवान् वासुदेवने छलसे घोड़ेका रूप धारण
-करनेवाले केशि नामक असुरको मारा था; इसलिये वे उस,( केशिनिषूदन ) नामसे
-अर्जुनद्वारा सम्बोधित किये गये हैं।  
-  
-,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.1॥ पूर्वैर् अध्यायैर् विस्तरेण यतस्ततो विक्षिप्ततयोक्तमर्थं
-सुख-प्रतिपत्त्य्-अर्थं संक्षेपेणोपसंहृत्याभिधातुमध्यायान्तरम् अवतारयति --
-**सर्वस्यैवेति।** उपसंहृत्य वक्तव्य इति संबन्धः।  
-किं चोपनिषत्सु इतस्ततो
-विस्तृतस्यार्थस्य बुद्धिसौकर्यार्थमस्मिन्नध्याये संक्षिप्ताभिधानं
-कर्तव्यम् उपनिषदां गीतानां चैकार्थत्वाद् इत्य् आह -- **सर्वश् चेति।** कथं
-सर्वो ऽपि शास्त्रार्थो ऽस्मिन्नध्याये संक्षिप्योपसंह्रियते तत्राह --
-**सर्वेषु हीति।** ननु वेदार्थश्चेद-शेषतोऽत्रोपसंजिहीर्षितस् तर्हि किम् इति
-त्यागेनैके संन्यास-योगाद् इति च वेदार्थैक-देश-विषयं प्रश्न-प्रतिवचनं तत्राह --
-**अर्जुनस्त्व् इति।** पृथग् अनयोस् तत्त्वं वेदितुम् इच्छामीति
-विशेषणादपृथग्-अर्थस्तयोर् अस्तीति गम्यते।  
-बुभुत्सितस्य प्रष्टव्यत्वाद् एकदेशे
-तद् अभावाद् उक्त-प्रश्नोपपत्तिर् इति भावः।
+कथं सर्वो ऽपि शास्त्रार्थो ऽस्मिन्नध्याये संक्षिप्योपसंह्रियते तत्राह -- **सर्वेषु हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदऱ्कु मुऩ्ऩुळ्ळ अत्तियायङ्गळिल् कूऱप्पट्ट अर्त्तमाऩदु इन्द अत्तियायत्तिल् अऱियप्पडुगिऱदु। अर्जुऩऩ् सन्निया सम्, तियागम् इवैगळिऩ् अर्त्तत्तिऩ् वेऱुबाट्टै अऱिव तऱ्कु इच्चैयुडऩ् कूऱिऩाऩ्।
+
+</details>
+
+</details>
+
+--,**संन्यासस्य** संन्यास-शब्दार्थस्य इत्य् एतत्; हे **महा-बाहो; तत्त्वं** तस्य भावः तत्त्वम्; याथात्म्यमित्य् एतत्; **इच्छामि वेदितुं** ज्ञातुम्; **त्यागस्य च** त्याग-शब्दार्थस्येत्येतत्; **हृषीकेश; पृथक्** इतरेतर-विभागतः **केशि-निषूदन** केशिनामा हयच्छद्मा कश्चित् असुरः तं निषूदितवान् भगवान् वासुदेवः;  
+तेन तन्-नाम्ना संबोध्यते अर्जुनेन॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+18.1 O mighty-armed Hrsikesa, kesi-nisudana, O slayer of (the demon) Kesi; icchami, I want; veditum, to know; prthak, severally, through their mutual distinctions; tattvam, the truth, the intrinsic nature, i.e. the real meaning; sannyasasya, of sannyasa, i.e. the meaning of the word sannyasa, ca, as also; tyagasya, of tyaga, i.e. the meaning of the word tyaga. Kesi was a demon who had assumed the form of a horse, and Lord Vasudeva had killed him. Hence He is addressed by that name (Kesi-nisudana) by Arjuna.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथापि अर्जुन केवल संन्यास और त्याग -- इन दो शब्दोंके अर्थोंका भेद जाननेकी इच्छासे ही प्रश्न करता है --,अर्जुन बोला -- हे महाबाहो हे हृषीकेश हे केशिनिषूदन मैं संन्यासका अर्थात् संन्यासशब्दके अर्थका और त्यागका अर्थात् त्यागशब्दके अर्थका तत्त्व -- यथार्थ स्वरूप अलगअलग विभागपूर्वक जानना चाहता हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु वेदार्थश्चेद-शेषतोऽत्रोपसंजिहीर्षितस् तर्हि किम् इति त्यागेनैके संन्यास-योगाद् इति च वेदार्थैक-देश-विषयं प्रश्न-प्रतिवचनं तत्राह -- **अर्जुनस्त्व् इति।** पृथग् अनयोस् तत्त्वं वेदितुम् इच्छामीति विशेषणादपृथग्-अर्थस्तयोर् अस्तीति गम्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे महाबाहो! हे ह्रुषिगेस! हे केसिऩिषू तऩ! सन्नियास अर्त्तत्तैयुम् अदऩुडैय स्वरूबत्तिऩ् उण् मैयाऩ तत्तुवत्तैयुम्, अव्वाऱेदियाग सप्तत्तिऩ् अर्त्तत् तैयुम् अदऩुडैय उण्मैयाऩ तत्तुवत्तैयुम् वॆव्वेऱाग पिरित्तु अऱिय विरुम्बुगिऱेऩ्।
+
+पगवाऩ् वासुदेवऩाऩवर् कुदिरै वडिवॆडुत्त केष ऎऩ्ऱ पॆयरुडैय असुरऩै सम्हारम् सॆय्दार्। अदऩाल् अवर् केसिऩिषूदऩ ऎऩ्ऱु अर्जुऩऩाल् विळिक्कप्पडुगिऱार्।
+
+</details>
+
+</details>
+
+  
+संन्यास-त्याग-शब्दौ तत्र तत्र निर्दिष्टौ; न निर्लुठितार्थौ पूर्वेषु अध्यायेषु।   
+अतः अर्जुनाय पृष्टवते तन्-निर्णयाय भगवान् उवाच --,**श्री-भगवानुवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The word sannyasa and tyaga, used in various places in the preceding chapters, are not explicit in their implications. Therefore, in order to determine them for Arjuna who had put the estion,-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+भगवान् वासुदेवने छलसे घोड़ेका रूप धारण करनेवाले केशि नामक असुरको मारा था; इसलिये वे उस,( केशिनिषूदन ) नामसे अर्जुनद्वारा सम्बोधित किये गये हैं।   
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+बुभुत्सितस्य प्रष्टव्यत्वाद् एकदेशे तद् अभावाद् उक्त-प्रश्नोपपत्तिर् इति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गु मुऩ् अत्यायङ्गळिल् सन्नियासम्, तियागत्तैप् पऱ्ऱि कूऱि इरुन्दालुम् तॆळिवाग इल्लाददिऩाल् (अदऩैक् कुऱित् तुक्) केट्ट अर्जुऩऩुक्कु तॆळिवुबडुत्तुवदऱ्काग:-
+
+श्रीबगवाऩ् कूऱिऩार्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.1॥ अस्याम् अष्टादशाध्याय्यां प्रथमे उपोद्धातितानां द्वितीये
-सूत्रितानां शेषैर्व्युत्पादितानामर्थानां
-कात्स्न्र्येनोपसंहारार्थो ऽयमन्तिमो ऽध्याय आरभ्यते।  
-तत्र
-पूर्वाध्यायान्ते ऽश्रद्धया कृतं सर्वं व्यर्थमित्य् उक्तम्।  
-तत्र
-फलावश्यं-भाव-निश्चयः श्रद्धा सा च फलवतां कर्मणामेवाङ्गं न तु
-कर्म-विरह-रूपस्य संन्यासस्य भाव-रूप-फल-वर्जितस्य।  
-अभावाद्भावोत्पत्तेर् अयोगात्।
-तस्माच् छ्रद्धा-सापेक्ष-कर्मापेक्षया  
-श्रद्धानपेक्षः संन्यासः श्रेयान्।
-नचास्यैवं-रूपस्य श्रद्धा-त्रैविध्य-प्रयुक्तं सात्त्विकादि-भेदेन त्रैविध्यं
-संभवति।  
+॥18.1॥ अस्याम् अष्टादशाध्याय्यां प्रथमे उपोद्धातितानां द्वितीये सूत्रितानां शेषैर्व्युत्पादितानामर्थानां कात्स्न्र्येनोपसंहारार्थो ऽयमन्तिमो ऽध्याय आरभ्यते।  
+तत्र पूर्वाध्यायान्ते ऽश्रद्धया कृतं सर्वं व्यर्थमित्य् उक्तम्।  
+तत्र फलावश्यं-भाव-निश्चयः श्रद्धा सा च फलवतां कर्मणामेवाङ्गं न तु कर्म-विरह-रूपस्य संन्यासस्य भाव-रूप-फल-वर्जितस्य।  
+अभावाद्भावोत्पत्तेर् अयोगात्। तस्माच् छ्रद्धा-सापेक्ष-कर्मापेक्षया  
+श्रद्धानपेक्षः संन्यासः श्रेयान्। नचास्यैवं-रूपस्य श्रद्धा-त्रैविध्य-प्रयुक्तं सात्त्विकादि-भेदेन त्रैविध्यं संभवति।  
 येन फले तारतम्यं स्यात्।  
-तत्-फलस्य दृष्ट-विक्षेप-निवृत्ति-रूपस्य
-सर्वत्र तुल्यत्वात्।  
-स च संन्यासो यदि कर्म-त्याग एव तर्हि सिद्धं नः
-समीहितम्।  
-यदि तु तौ भिन्नौ तर्हि तयोर् वैलक्षण्यं विचार्यमित्याशयेनार्जुन
-उवाच -- **संन्यासस्येति।** हे महा-बाहो हे हृषीकेश हे केशि-निषूदनेति
-बहु-कृत्वः संबोधयन् जिज्ञासिते ऽर्थेत्यादरं दर्शयति।  
-संन्यासस्य तत्त्वं
-याथात्म्यं त्यागात् पृथग्-भूतं वेदितुम् इच्छामि।  
-त्यागस्य याथात्म्यं
-संन्यासात् पृथग्-भूतं वेदितुम् इच्छामीति चकारेणानुवर्त्यते।
+तत्-फलस्य दृष्ट-विक्षेप-निवृत्ति-रूपस्य सर्वत्र तुल्यत्वात्।  
+स च संन्यासो यदि कर्म-त्याग एव तर्हि सिद्धं नः समीहितम्।  
+यदि तु तौ भिन्नौ तर्हि तयोर् वैलक्षण्यं विचार्यमित्याशयेनार्जुन उवाच -- **संन्यासस्येति।** हे महा-बाहो हे हृषीकेश हे केशि-निषूदनेति बहु-कृत्वः संबोधयन् जिज्ञासिते ऽर्थेत्यादरं दर्शयति।  
+संन्यासस्य तत्त्वं याथात्म्यं त्यागात् पृथग्-भूतं वेदितुम् इच्छामि।  
+त्यागस्य याथात्म्यं संन्यासात् पृथग्-भूतं वेदितुम् इच्छामीति चकारेणानुवर्त्यते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ।18.1॥ नमः समाय सोमाय मखार्च्याय मखारये।  
-कृष्णायाकृष्णरुपाय विष्णवे
-शंभवे नमः॥1॥  
-पूर्वाध्यायैर् विस्तरेणेतस्ततो
-विक्षिप्ततयोक्तमर्थमुपनिषत्सु चेतस्ततो विस्तृतम् अर्थं सुख-प्रतिपत्तये
-उपसंहृत्य वक्तुम् अयम् अध्याय आरभ्यते।  
-अतोताध्याये पूक्तस्य
-सर्व-वेदार्थस्यास्मिन्नध्याये ऽवगम्यमानत्वात्।  
-अर्जुनस् तु
-संन्यास-त्याग-शब्दार्थयोर् एव विशेणं बुभुत्सुरु-वाच।  
-संन्यासस्य
-संन्यासभ्दार्थस्य त्यागस्य च त्याग-शब्दार्थस्य च
-पृथग् अन्योन्य-विभागतस्तत्त्वं याथात्म्यं वेदितुं ज्ञातुम् इच्छामि।  
-हे महा-बारो
-इति संबोधयन् तब बाहुतो जातैः क्षत्रियैः महा-बाहुभिर् इतरैर् बाह्व्-आदि-साध्ये
-कर्मण्य् अधिकृतैर् अज्ञैश् च कृतस्य संन्यासस्य त्यागस्य च तत्त्वं
-पृथग्वेदितुमिच्छामीति ध्वनयति।  
-सर्वेन्द्रिय-नियन्तुर् अन्तर्यामिणः
-सर्वज्ञस्य मद्-अभिप्रायनुसारेणैतत्कथनं सुकरम्  
-इतिद्योतयन्नाह -- हृषीकेशेति।
-स्व-जन-सुखार्थं केश्यादि-दुष्ट-निषूदनस्य  
-तव स्व-भक्तस्य ममाप्यज्ञान-निषूदनं
-युक्तम् एवेति सूचयन्संबोधयति केशि-निषूदनेति।
+कृष्णायाकृष्णरुपाय विष्णवे शंभवे नमः॥1॥  
+पूर्वाध्यायैर् विस्तरेणेतस्ततो विक्षिप्ततयोक्तमर्थमुपनिषत्सु चेतस्ततो विस्तृतम् अर्थं सुख-प्रतिपत्तये उपसंहृत्य वक्तुम् अयम् अध्याय आरभ्यते।  
+अतोताध्याये पूक्तस्य सर्व-वेदार्थस्यास्मिन्नध्याये ऽवगम्यमानत्वात्।  
+अर्जुनस् तु संन्यास-त्याग-शब्दार्थयोर् एव विशेणं बुभुत्सुरु-वाच।  
+संन्यासस्य संन्यासभ्दार्थस्य त्यागस्य च त्याग-शब्दार्थस्य च पृथग् अन्योन्य-विभागतस्तत्त्वं याथात्म्यं वेदितुं ज्ञातुम् इच्छामि।  
+हे महा-बारो इति संबोधयन् तब बाहुतो जातैः क्षत्रियैः महा-बाहुभिर् इतरैर् बाह्व्-आदि-साध्ये कर्मण्य् अधिकृतैर् अज्ञैश् च कृतस्य संन्यासस्य त्यागस्य च तत्त्वं पृथग्वेदितुमिच्छामीति ध्वनयति।  
+सर्वेन्द्रिय-नियन्तुर् अन्तर्यामिणः सर्वज्ञस्य मद्-अभिप्रायनुसारेणैतत्कथनं सुकरम्  
+इतिद्योतयन्नाह -- हृषीकेशेति। स्व-जन-सुखार्थं केश्यादि-दुष्ट-निषूदनस्य  
+तव स्व-भक्तस्य ममाप्यज्ञान-निषूदनं युक्तम् एवेति सूचयन्संबोधयति केशि-निषूदनेति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.1॥ पूर्वाध्याये श्रद्धा-त्रैविध्येनाहार–यज्ञतपोदानत्रैविध्येन च
-कर्मिणां त्रैविध्यमुक्तं सात्त्विका-नामादानाय राजस-तामसानां च हानाय।
-इदानीं तु संन्यास-त्रैविध्य-कथनेन संन्यासिनाम् अपि त्रैविध्यं वक्तव्यम्।  
-तत्र
-तत्त्व-बोधनानन्तरं यः फल-भूतः सर्व-कर्म-संन्यासः स चतुर्-दशे ऽध्याये
-गुणातीतत्वेन व्याख्यातत्वान्न सात्त्विक-राजस-तामस-भेदम् अर्हति।  
-योऽपि
-तत्त्व-बोधात् प्राक् तदर्थं सर्व-कर्म-संन्यासस् तत्त्व-बुभुत्सया
-वेदान्त-वाक्य-विचाराय भवति सो ऽपित्रैगुण्य-विषया वेदा निस्त्रैगुण्यो
-भवार्जुन इत्य्-आदिना निर्गुणत्वेन व्याख्यातः;
-यस्त्वनुत्पन्न–तत्त्व-बोधानाम् अनुत्पन्न–तत्त्व-बुभुत्सूनां च कर्म-संन्यासःस
-संन्यासी च योगी च इत्य्-आदिना गौणो व्याख्यातस् तस्य
-त्रैविध्य-संभवात् तद् विशेषं बुभुत्सुरर्जुन उवाच -- संन्यासस्येति।
-अविदुषामनुपजात-विविदिषाणां च कर्माधिकृतानाम् एव किंचित्कर्म-ग्रहेण
-किंचित्कर्म-परित्यागो यः स त्यागांश-गुण-योगात् संन्यास-शब्देनोच्यते
-एतादृशस्यान्तःकरण-शुद्ध्यर्थमविद्वत् कर्माधिकारि-कर्तृकस्य संन्यासस्य
-केनचिद्रूपेण कर्म-त्यागस्य तत्त्वं स्व-रूपं पृथक् सात्त्विक-राजस-तामस-भेदेन
-वेदितुम् इच्छामि त्यागस्य च तत्त्वं वेदितुम् इच्छामि।  
-किं संन्यास-त्याग-शब्दौ
-घट-पट-शब्दाव् इव भिन्न-जातीयार्थौ किंवा
-ब्राह्मण-परिव्राजक-शब्दाविवैक-जातीयार्थौ।  
-यद् याद्यस् तर्हि त्यागस्य तत्त्वं
-संन्यासात् पृथक् वेदितुम् इच्छामि; यदि द्वितीयस्तर्ह्य् अवान्तरोपाधि-भेद-मात्रं
-वक्तव्यम् एक-व्याख्यानेनैवोभयं व्याख्यातं भविष्यति।  
-महा-बाहो केशि-निषूदनेति
-संबोध-नाभ्यां बाह्योपद्रव-निवारण–स्वरूप–योग्यता-फलोपधाने प्रदर्शिते।
-हृषीकेशेत्यन्तरुपद्रव-निवारण-सामर्थ्यम् इति भेदः।  
-अत्य्-अनुरागात् संबोधन-त्रयम्।
-अत्रार्जुनस्य प्रश्नौ कर्माधिकारि-कर्तृत्वेन पूर्वोक्त-यज्ञादि-साधर्म्येण
-संन्यास-शब्द-प्रतिपाद्यत्वेन च गुणातीत-संन्यास-द्वय-साधर्म्येण
-त्रैगुण्य-संभवासंभ-वाभ्यां संशयः प्रथमस्य प्रश्नस्य बीजं।  
-द्वितीयस्य तु
-संन्यास-त्याग-शब्दयोः पर्यायत्वात्  
-कर्म-फल-त्याग-रूपेण च वैलक्षण्योक्तेः
-संशयः।
+॥18.1॥ पूर्वाध्याये श्रद्धा-त्रैविध्येनाहार–यज्ञतपोदानत्रैविध्येन च कर्मिणां त्रैविध्यमुक्तं सात्त्विका-नामादानाय राजस-तामसानां च हानाय। इदानीं तु संन्यास-त्रैविध्य-कथनेन संन्यासिनाम् अपि त्रैविध्यं वक्तव्यम्।  
+तत्र तत्त्व-बोधनानन्तरं यः फल-भूतः सर्व-कर्म-संन्यासः स चतुर्-दशे ऽध्याये गुणातीतत्वेन व्याख्यातत्वान्न सात्त्विक-राजस-तामस-भेदम् अर्हति।  
+योऽपि तत्त्व-बोधात् प्राक् तदर्थं सर्व-कर्म-संन्यासस् तत्त्व-बुभुत्सया वेदान्त-वाक्य-विचाराय भवति सो ऽपित्रैगुण्य-विषया वेदा निस्त्रैगुण्यो भवार्जुन इत्य्-आदिना निर्गुणत्वेन व्याख्यातः; यस्त्वनुत्पन्न–तत्त्व-बोधानाम् अनुत्पन्न–तत्त्व-बुभुत्सूनां च कर्म-संन्यासःस संन्यासी च योगी च इत्य्-आदिना गौणो व्याख्यातस् तस्य त्रैविध्य-संभवात् तद् विशेषं बुभुत्सुरर्जुन उवाच -- संन्यासस्येति। अविदुषामनुपजात-विविदिषाणां च कर्माधिकृतानाम् एव किंचित्कर्म-ग्रहेण किंचित्कर्म-परित्यागो यः स त्यागांश-गुण-योगात् संन्यास-शब्देनोच्यते एतादृशस्यान्तःकरण-शुद्ध्यर्थमविद्वत् कर्माधिकारि-कर्तृकस्य संन्यासस्य केनचिद्रूपेण कर्म-त्यागस्य तत्त्वं स्व-रूपं पृथक् सात्त्विक-राजस-तामस-भेदेन वेदितुम् इच्छामि त्यागस्य च तत्त्वं वेदितुम् इच्छामि।  
+किं संन्यास-त्याग-शब्दौ घट-पट-शब्दाव् इव भिन्न-जातीयार्थौ किंवा ब्राह्मण-परिव्राजक-शब्दाविवैक-जातीयार्थौ।  
+यद् याद्यस् तर्हि त्यागस्य तत्त्वं संन्यासात् पृथक् वेदितुम् इच्छामि; यदि द्वितीयस्तर्ह्य् अवान्तरोपाधि-भेद-मात्रं वक्तव्यम् एक-व्याख्यानेनैवोभयं व्याख्यातं भविष्यति।  
+महा-बाहो केशि-निषूदनेति संबोध-नाभ्यां बाह्योपद्रव-निवारण–स्वरूप–योग्यता-फलोपधाने प्रदर्शिते। हृषीकेशेत्यन्तरुपद्रव-निवारण-सामर्थ्यम् इति भेदः।  
+अत्य्-अनुरागात् संबोधन-त्रयम्। अत्रार्जुनस्य प्रश्नौ कर्माधिकारि-कर्तृत्वेन पूर्वोक्त-यज्ञादि-साधर्म्येण संन्यास-शब्द-प्रतिपाद्यत्वेन च गुणातीत-संन्यास-द्वय-साधर्म्येण त्रैगुण्य-संभवासंभ-वाभ्यां संशयः प्रथमस्य प्रश्नस्य बीजं।  
+द्वितीयस्य तु संन्यास-त्याग-शब्दयोः पर्यायत्वात्  
+कर्म-फल-त्याग-रूपेण च वैलक्षण्योक्तेः संशयः।
 </details>
 
 <details><summary>रामरायः - १</summary>
@@ -765,6 +855,18 @@ put the estion,-
 <details><summary>Mahadeva Sastri</summary>
 
 Of ‘samnyâsa’ O Mighty-armed, I desire to know the truth, O Hrishîkesa, as also of ‘tyâga’, severally, O Slayer of Kesin.
+
+[The teaching of this discourse may be thus summed up:—There are devotees, who, though ignorant of the scriptures, are yet endued with faith, and who, according to the nature of their faith, may be classed as Sâttvic, Râjasic, or Tâmasic. These should cultivate pure Sattva by avoiding Râjasic and Tâmasic kinds of food, worship, gift and austerity, and resorting exclusively to Sâttvic ones. When their acts of worship, gift, and austerity are found defective, they may be perfected by uttering the three designations of Brahman, 'Om,' 'Tat,' and 'Sat.' With their reason (buddhi) thus purified, they should engage in the study of scriptures and in the subsequent stages of investigation into the nature of Brahman. Thereby they attain a direct perception of Truth and are finally liberated. —A.]
+
+In the present discourse the Lord proceeds to teach, by way of summing up, the doctrine of the whole of the Gîtâ-Sâstra, as also the whole of the Vedic Doctrine. Verily, the whole of the doctrine taught in the preceding discourses is to be found in this discourse. Arjuna, however, asks to know only the distinction in meaning between ‘samnyasa’ and ‘tyâga’.
+
+Arjuna said:
+
+Samnyâsa: the connotation of the term ‘samnyâsa.’ Tyâga: the connotation of the term ‘tyâga’. Severally: as distinguished from each other. Kesin was an Asura whom the Lord, the son of Vasudeva, slew, and the Lord is therefore addressed as ‘Kesi-nishûdana,’ the Slayer of Kesin.
+
+The words ‘samnyâsa’ and ‘tyâga’ have been used here and there in the preceding discourses, their connotations, however, not being clearly distinguished. Wherefore, with a view to determining them, the Lord addresses Arjuna, who desired to know of them, as follows:
+
+The Blessed Lord said :
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -790,6 +892,24 @@ Of ‘samnyâsa’ O Mighty-armed, I desire to know the truth, O Hrishîkesa, as
 कृपया वदेत्यर्थः ।  
 केशी नाम हय-वेष-धारी कश्चनासुरः, तं निष्पादितवान् भगवान् इति ।
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+धर्माः सन्तु न सन्तु वा किंतैरन्यसापेक्षैर्भगवदनुग्रहादेव तु अन्यनिरपेक्षाद् अहं कृतार्थो भविष्यामिऽ इति निश्चयेन परमानन्दघनमूर्तिम् अनन्तम्ऽ श्रीवासुदेवमेव भगवन्तम् अनुक्षणं भावनया भजस्व । इदमेव परमं तत्त्वम् नातोऽधिकमस्तीति विचारपूर्वकेण प्रेमप्रकर्षेण सर्वाऽनात्मचिन्ताशून्यया मनोवृत्त्या तैलधारावद् अविच्छिन्नया सततं चिन्तयेत्यर्थः । अत्र मामेकं शरणं व्रज इत्यनेनैव सर्वधर्मशरणतापरित्यागे लब्धे सर्वधर्मान् परित्यज्येति निषेधानुवादस्तु कार्यकारितालाभाय । ऽयज्ञायज्ञीये साम्नि ऐरंकृत्वोद्गेयमित्यत्र न गिरा गिरेतिब्रूयाद्ऽ इतिवत् । तथा च ममैव सर्वधर्मकार्यकारित्वान्मदेकशरणस्य नास्ति धर्माऽपेक्षेत्यर्थः ।ऽ इति मधुसूदनः । तत्र श्रीवच्चाझामहाशयः-“परित्यज्येति अन्तःकरणशुद्ध्यधीनंविविदिषासंन्यासात्पूर्वं मुमुक्षुणाऽपि फलकामनापरित्यागेन वर्णाश्रमोचित कर्मकरणस्य भूयसा प्रबन्धेन साधितत्वात् इदानीं तत्परित्यागोपदेशे पूर्वाऽपरविरोधःप्रसङ्गाद् व्याचष्टे-विद्यमानेति । शरणत्वेन संसारसमुद्रे मुहुर्निपततो रक्षकत्वेन अनादृत्य ‘फलकामनारहितनित्यनैमित्तिकानुष्ठानमात्रादेवाहं मुक्तःऽ इति बुद्धिस्तदादरः । तं परित्यज्येत्यर्थः । तादृशा नुष्ठानस्य केवलान्तःकरणशुद्धिहेतुत्वेन ज्ञानोपायतैव । मोक्षोपायता तु श्रवणादिसाक्षात्कारान्तस्य मदेकशरणीकरणाऽपरपर्यायस्यैव इति तत्रैवादरो नितरां विधेयो न तु कर्मणि । शुद्धे अन्तःकरणे विक्षेपहेतुस्तत् संन्यसनीयमेवेति भावः । मदेकशरणस्येति ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+संन्यासत्यागशब्दौ किं भिन्नार्थकौ किं वैकार्थकौ ? उभयथापि तयोस्तत्त्वं स्वरूपं पृथग्विवेकेन सात्त्विकराजसतामसभेदेन वेदितुमिच्छामि । अत्र वेदितुमिच्छामीत्यनेन विनयः प्रदर्शितो भवति । ब्रूहीत्युक्ते हि नियोज्यत्वाविष्करणादविनयोक्तिरुक्ता स्यात् । न हि तन्महापुरुषे भगवति युक्तम् । तदेतद्दर्शयितुमेव महाबाहो इति संबोधनम् । तेन हि ऽअनादिमध्यान्तमनन्तवीर्यमनन्तबाहुं शशिसूर्यनेत्रम्ऽ इत्यादिनोक्तमनन्तबाहुत्वादिरूपं पारम्यं द्योत्यते । ननु युद्धमोहशान्तये तव ज्ञानमुपदिष्टम्, त्वमपि शान्तमोहोऽसि, ऽमोहोऽयं विगतो ममऽ इति तवैवोक्तेः; अत इदानीमप्रतः संनद्धैरेतैः शत्रुभिः सह युद्धमेव तवोचितं न तु संन्यासत्यागादियत्किंचित्प्रश्नव्यापारपारतन्त्र्यम्, तथा सति ह्यसावधानं त्वां प्रसह्य शत्रवोऽभिभवेयुः; न हि तथाविधप्रसक्तौ त्वत्साध्यव्यापृतेन मया किंचित्कर्तुं शक्यमित्याशङ्क्य संबोधयति— केशिनिषूदनेति। केशिनाम्नो ह्याकृतेर्दैत्यस्य मुखं व्यादाय भक्षयितुमागच्छतस्तस्मिन्मुखे वामबाहुं दत्त्वा तत्क्षणविवर्धितेन तेनैव बाहुना कर्कटिकाफलवद्विदार्य न्यपूदयस्त्वम्। अतस्तादृशे त्वयि मम नियन्तरि यन्तरि च सति न प्रामादिकपराभवशङ्कावकाशः। सारथ्यव्यापृतैकबाहुनापि त्वया बाह्यन्तरेण शत्रूत्रिषूद्य मद्रक्षणस्य कर्तुं शक्त्यत्वादिति भावः। ननु सत्यमेवम्, तथापि सारथ्यमात्रमेव कर्तव्यतया प्रतिज्ञातवता मया न योद्धुमुचितमित्यत आह— हृषीकेशेति। ज्ञानकर्मेन्द्रियाख्यनिखिलहृषीकप्रवर्तके त्वयि मम रक्षके सति मद्विषये न कोऽपि धनुरादातुमिषुं वा संधातुं केवलमुदीक्षितुमपि वा शक्नोति, त्वदायत्तचेष्टत्वादिन्द्रियाणामिति संबोधनत्रयस्यापि स्वारस्यान्न वैयर्थ्यमिति ध्येयम्। स्यादेतत्। संन्यासत्यागविषयोऽयं प्रश्नः किं विद्वत्संन्यासविषयः, किं वा विविदिषासंन्यासविषयः? नाद्यः ऽयस्त्वात्मरतिरेव स्यादात्मतृप्तश्च मानवः। आत्मन्येव च संतुष्टस्तस्य कार्यं न विद्यतेऽ ऽसर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी। नवद्वारे पुरे देही नैव कुर्वन्न कारयन्ऽ इत्यादिना विद्वत्संन्यासस्य सर्वकर्मत्यागरूपत्वेन बहुधा व्याख्याततया तत्रैतादृशप्रश्नानवकाशात्, सर्वकर्मस्वरूपतत्फलत्यागरूपे तस्मिन् ऽकाम्यानां कर्मणां न्यासं संन्यासं कवयो विदुः। सर्वकर्मफलत्यागं प्राहुस्त्यागं विचक्षणाः ऽ इति प्रतिवचनायोगाच्च, विद्वत्संन्यासस्य तत्त्वज्ञानफलभूतस्य गुणातीतत्वेन प्राग्बहुधोक्त्या ऽत्रिविधः संप्रकीर्तितः ऽ इति वक्ष्यमाणसात्त्विकराजसतामसविभागस्यापि तत्रासंगतेश्च । न द्वितीयः; परमेश्वरार्पणबुद्ध्यनुष्ठितकर्मसंपादितचित्तशुद्धिसंपन्नब्रह्मविविदिषस्य तद्वेदनसाधनवेदान्तश्रवणौपयिकचित्तशुद्धिसिद्ध्या यस्तत्साधनकर्मकलापस्य वैतुष्ये जातेऽवहननस्येव परित्यागस्तस्यैव विविदिषासंन्यासशब्दार्थत्वेन ऽप्रत्यक्प्रवणतां बुद्धेः कर्माण्युत्पाद्य शुद्धितः । कृतार्थान्यस्तमायान्ति प्राबृडन्ते घना इव ऽ इत्यादिशास्त्रसिदत्वेन तत्राप्युक्तरीत्या प्रश्नप्रतिवचनत्रिविधविभागानामसामञ्जस्यात् । तस्मादत्र वक्तव्यं किंविषयकोऽयं प्रश्न इति । अत्रोच्यते— द्विविधः संन्यासो मुख्यो गौणश्चेति । तत्र मुख्यो विद्वद्विविदिषासंन्यासभेदेन द्विविधः ऽतस्य कार्यं न विद्यतेऽ नैष्कर्म्यसिद्धिं परमां संन्यासेनाधिगच्छतिऽ इत्यादिनोक्तवक्ष्यमाणस्वरूपः कर्मानधिकारिकर्तृको नैर्गुण्यलक्षणः । गौणस्त्वनुत्पन्नतत्त्वबोधानामजातविविदिषाणां च कर्माधिकारिणामेव सतां केवलकर्मानुष्ठानेन तत्फलत्यागात्मकः ऽस संन्यासी च योगी चऽ इत्यादिनोक्तस्त्रैगुण्यलक्षणः । तद्विषयकोऽयमर्जुनप्रश्नः । ताद्दशस्य हि त्यागस्य कर्माधिकारिकर्तृकत्वात्संन्यासशब्दवाच्यत्वाच्च भवति संन्यासाद्वेदाभेदसंशयः । भेदे हि ऽस संन्यासी चऽ इत्युक्तिर्घटते, अभेदे तु ताद्दशत्यागस्य त्रैगुण्यरूपत्वात्तदर्थिनः संन्यासोऽपि त्रिगुणो जात इति । तद्वेदो वक्तव्य इति प्रभार्थः ।  
+अत्रोत्तरं
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+श्रीः । न्यासत्यागविभागेन सर्वगीतार्थसंग्रहम् । स्पष्टमष्टादशे प्राह परमार्थाविनिर्णये ।  
+कर्मसंन्यासस्य तदनुष्ठानस्य च अविरोधप्रकारं बुभुत्सुः अर्जुनः उवाच । संन्यासस्येति । हे हृषीकेश! हृषीकाणां इंद्रियाणां ईशः स्वामी तत्संबुद्धौ हे हृषीकेश ! हे सर्वेद्रियनियामक ! हे केशिनिषूदन! केशिं केशिनामानं ह्याकृतिदैत्यं निषूदयति नाशयतीति केशिनिषूदनः तत्संबुद्धौ हे केशिनिषूदन! हे महाबाहो ! महांन्तः श्रेष्ठाः बाहवो हस्ताः यस्य सः तत्संबुद्धौ हे महाबाहो ! अहं संन्यासस्य चेत्यपरं त्यागस्य तत्त्वं स्वरूपं पृथक् विवेकेन वेदितुं ज्ञातुं इच्छामि । त्वं मां कृपया कथय इति शेषः । सर्वशास्त्रार्थे उक्ते सति त्यागसंन्यासत्तत्त्वजिज्ञासया प्रश्नकरणे त्वमेव हेतुः इति मनसि निधाय हृषीकेशेति संबोधनाभिप्रायः । विभागेन इदं उत्तरं त्वमेव वक्तुं समर्थः असि कर्कटिकाफलवत् । यथा केशिनाम्नः महतः ह्याकृतेः दैत्यस्य युद्धे मुखं व्यादाय भक्षयितुं आगच्छतः अत्यंतव्यात्ते मुखे बाहुं प्रवेश्य तल्लक्षणमेव विवृद्धेन तेनैव बाहुना कर्कटिकाफलवत् तं विदार्य निष्पूदितवान् भागशः द्विधा कृतवान् । तथा त्यागसंन्यासौ विभागेन दर्शनीयौ इत्यभिप्रायेण केशिनिषूदनेति संबोधनाभिप्रायः । महाबाहो इति शत्रुन्निवारणेन भक्तस्वीकरणसामर्थ्यं दर्शितम् । इति संबोधनाभिप्रायः । इत्यनेन अलम् ।  
+एवं अर्जुनाभिप्रायं ज्ञात्वा उत्तरं पुरस्कृत्यार्जुनं येन त्रैलोक्यमपि मोचितम् । तस्यानृण्यविधानाय द्वितीयः को विवशिष्यते ।  
+कौशिकान्वयजातेन राधारमणसूनुना । गंगारमणपादाब्जे गीताव्याख्या समर्पिता ।
 </details>
 </details>
 
@@ -800,20 +920,78 @@ Of ‘samnyâsa’ O Mighty-armed, I desire to know the truth, O Hrishîkesa, as
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥18.1॥ अनन्तगुणपूर्णाय नमः। पूर्वोक्तं साधनं सर्वं
-सङ्क्षिप्योपसंहरत्यनेनाध्यायेन।
+॥18.1॥ अनन्तगुणपूर्णाय नमः। पूर्वोक्तं साधनं सर्वं सङ्क्षिप्योपसंहरत्यनेनाध्यायेन।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥18.1॥ अध्यायप्रतिपाद्यमाह -- **पूर्वोक्तमि**ति। साधनं ज्ञानसाधनम्।
-उक्तस्योक्तिर्व्यर्थेत्याशङ्कानिरासाय सङ्क्षिप्योपसंहरतीत्युक्तम्।
-अनुक्तं त्रैगुण्यं च वक्तीत्यपि ग्राह्यम्।
+॥18.1॥ अध्यायप्रतिपाद्यमाह -- **पूर्वोक्तमि**ति। साधनं ज्ञानसाधनम्। उक्तस्योक्तिर्व्यर्थेत्याशङ्कानिरासाय सङ्क्षिप्योपसंहरतीत्युक्तम्। अनुक्तं त्रैगुण्यं च वक्तीत्यपि ग्राह्यम्।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Arjuna said : I wish, O Mighty-armed, to know distinctly the true nature of Sanyasa and that of Tyâga, O Hrishikesa, the slayer of Kesin.
+
+In all the foregoing chapters lie scattered the teachings about the means of gaining that knowledge which leads to Moksha, the highest good for man. They are all collected here to place them within the easy grasp of the dull-witted. Here is a description also of the effect of the three Gunas dealt with in Chapter XIV. Sanyasa and Yoga in the fifth, and the relinquishing of fruit (Tyâga) in the twelfth, have been stated to be the way leading to the highest purpose. To gain a conclusive notion of their nature Arjuna inquires :
+
+V. Hrishika + Esa : the sole master and ruler of the organs. Sanyasa and Tyaga seem to convey the same idea. Hence the inquiry to know one distinct from the other. (1.)
+
+A. However the terms have different ideas to convey according to the intention of the speaker—says Sri Krishna in His reply.
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+ननु ‘त्यागो हि पुरुषव्याघ्र त्रिविधः’ इत्यादिना त्यागादीनां गुणनिमित्तकभेदोऽप्युच्यते । तत्कथं साधनमित्येवोक्तमित्यत आह– अनुक्तं त्रैगुण्यमिति ॥ गुणनिमित्तकभेदमित्यर्थः । ननु चतुर्दशादौ त्रैगुण्यस्योक्तत्वात् पुनरुक्तिरित्यत उक्तम्– अनुक्त-मिति ॥ चतुर्दशाद्यनुक्तमित्यर्थः ॥ १ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+प्रणम्य यादवाचार्यगुरूणां पदपङ्कजे
+
+क्रियतेऽष्टादशाध्यायटीका **भावप्रदीपिका**
+
+॥ १ ॥
+
+॥ व्यर्थेति ॥ तथा च पुनरुक्तिरिति भावः । सङ्क्षिप्योपसंहरतीति ॥ तथा चोप-संहारार्थत्वान् न पुनरुक्तिरिति भावः । ननु ‘ज्ञानं कर्म च कर्ता च’ इत्यादिना त्रैगुण्यस्यापि वचनात् कथमन्याप्रतिपाद्यत्वेन साधनमेवोक्तम् इत्यतः ‘अनुक्तत्रैगुण्यवादी चायम्’ इति तात्पर्यं मनसि निधायाह– अनुक्तमिति ॥ चतुर्दशाध्यायादावनुक्तमित्यर्थः ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ अध्यायप्रतिपाद्यम् एतदध्यायप्रतिपाद्यम् । पूर्वोक्तं पूर्वेषु अध्यायेषु विप्रकीर्णतयोक्तम् । ‘सङ्क्षिप्य’ इति भाष्ये ‘मन्दानां बुद्ध्यारोहाय’ इति योज्यम् । ‘उपसंहरति’ इत्यनुवदन् उपसंहाररूपत्वान् न पुनरुक्तिशङ्का इत्यभिप्रैति । ननु ‘त्यागो हि पुरुषव्याघ्र त्रिविधः’ इति ‘ज्ञानं कर्म च कर्ता च त्रिविधो गुणभेदतः’ इत्यादिना च गुणनिमित्तकत्यागादिभेदस्यापि अत्राध्याये वचनात् कथं ‘साधनम् ’इत्येवोक्तम् इत्यतो ‘अनुक्तत्रैगुण्यवादी चायम्’ इति तात्पर्यनिर्णयरीत्या गुणभेदवचनमपि ग्राह्यमित्याह– अनुक्त-मिति ॥ ‘सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः’ इति चतुर्दशाध्याये, ‘कारणं गुणसङ्गोऽस्य’ इति त्रयोदशाध्याये चोक्तात् त्रैगुण्यादन्यदेव त्रैगुण्यमित्यर्थः ॥ १ ॥
+
+**गीताक्षरार्थस्तु**– पूर्वाध्यायेषु तत्र तत्र यद् विप्रकीर्णतयोक्तं पुरुषार्थसाधनज्ञानसाधनं तन्मन्दानां बुद्ध्यारोहार्थं सङ्क्षेपेणास्मिन्नष्टादशाध्याये निरूप्यते । चतुर्दशाद्यनुक्तं त्रैगुण्यं चोच्यते । पूर्वं ‘सन्न्यासः कर्मयोगश्च निःश्रेयसकरावुभौ’, ‘सर्वकर्माणि मनसा सन्न्यस्यास्ते सुखं वशी’ इत्यादौ सन्न्यास उपदिष्टः । ‘त्यागाच्छान्तिरनन्तरम्,’ ‘त्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयः’, ‘सर्वकर्मफलत्यागं ततः कुरु यतात्मवान्’ इत्यादौ त्यागश्च । तयोः स्वरूप-निर्धारणाय अर्जुनोऽपृच्छदित्युच्यते– अर्जुन उवाच सन्न्यासस्येति ॥
+
+सन्न्यासस्य च त्यागस्य च पृथग् इतरेतरविभागस् तत्त्वम् अनारोपितं रूपं वेदितुं ज्ञातुम् इच्छामि । हे महाबाहो हृषीकेश इन्द्रियप्रेरक केशिनिषूदन हयासुरनिबर्हण इति श्रीकृष्णस्य सम्बुद्धिः ॥ १ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ पूर्वोक्तमिति ॥ पूर्वतनेष्वध्यायेषु विप्रकीर्णतयोक्तमित्यर्थः ॥ अनुक्तं त्रैगुण्यं चेति ॥ ‘कारणं गुणसङ्गोऽस्य’ (१३.२१) इत्यादिना त्रयोदशे, ‘सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः’ (१४.५) इत्यादिना चतुर्दशादावुक्तादन्यदेव त्रैगुण्यमित्यर्थः ॥ वक्तीति ॥ ‘ज्ञानं कर्म च कर्ता च त्रिधैव गुणभेदतः’ इत्यादिना वक्तीत्यर्थः ॥ १ ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+ननु ‘ज्ञानं कर्म च कर्ता च त्रिधैव गुणभेदतः’ इत्यादिना त्रैगुण्यस्यापि वचनात्कथमध्यायप्रतिपाद्यत्वेन साधनमेवोक्तमित्यतो ऽनुक्तत्रैगुण्यवादी चायमिति तात्पर्यं हृदि कृत्वाऽह– अनुक्तमिति ॥ चतुर्दशाध्यायानुक्तमित्यर्थः ।
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+एतदध्यायप्रतिपाद्यमाह– पूर्वोक्तेति ।
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+॥ अथ अष्टादशोऽध्यायः ॥ हरिः ॐ ॥ सर्वाध्यायोक्तधर्मस्य समासतो निर्णयात्मकोऽनुक्तत्रैगुण्यवादी चायम् ॥ १-२ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
+
+॥ अथ अष्टादशोऽध्यायः ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अविदुषामनुपजातविविदिषाणां च कर्माधिकृतानामेव किञ्चित्कर्मपरिग्रहेण किञ्चित्कर्मपरित्यागो यः स त्यागांशगुणयोगात् सन्न्यासशब्देनोच्यते। एतादृशस्यान्तःकरणशुद्ध्यर्थमविद्वत्कर्माधिकारिकर्तृकस्य सन्न्यासस्य केनचिद्रूपेण कर्मत्यागस्य तत्त्वं स्वरूपं पृथक् सात्त्विकराजसतामसभेदेन वेदितुमिच्छामि। त्यागस्य च तत्त्वं वेदितुमिच्छामि। किं त्यागसन्न्यासशब्दौ घटपटशब्दाविव भिन्नजातीयार्थौ ? किं वा ब्राह्मणपरिव्राजकशब्दाविवैकजातीयार्थौ ? यद्याद्यः, तर्हि त्यागस्य तत्त्वं सन्न्यासात् पृथग्वेदिंतुमिच्छामि। यदि द्वितीयः, तर्ह्यवान्तरोपाधिभेदमात्रं वक्तव्यम्। एकव्याख्यानेनैवोभयं व्याख्यातं भविष्यति। हे महाबाहो केशिनिषूदन इति सम्बोधनाभ्यां बाह्योपद्रवनिवारणस्वरूपयोग्यताफलोपधाने प्रदर्शिते हृषीकेश इत्यन्तरुपद्रवनिवारणसामर्थ्यमिति भेदः। अत्यनुरागात् सम्बोधनत्रयम्। अत्रार्जुनस्य द्वौ प्रश्नौ। धर्माधिकारिकर्तृत्वेन पूर्वोक्तयज्ञादिसाधर्म्येण सन्न्यासशब्दप्रतिपाद्यत्वेन च गुणातीतसन्न्यासद्वयसाधर्म्येण त्रैगुण्यसम्भवासम्भवाभ्यां संशयः प्रश्नस्य बीजम्। द्वितीयस्य तु सन्न्यासत्यागशब्दयोः पर्यायत्वात् कर्मतत्फलत्यागरूपेण च वैलक्षकण्योक्तेः संशयः। तत्रान्तिमस्य सूचीकटाहन्यायेन निराकरणायोत्तरमाह - काम्यानामिति॥ यद्वा, आत्मनोऽकर्तृत्वमनुसन्दधानः स्वोचितं कर्म कुर्वन्नपि तत्फलेन न लिप्यते। क्षत्रियधर्माभिप्रायेण हत्वाऽपि इत्युक्तम्। आत्मनोऽकर्तृत्वं जानन् क्षत्रियः धर्मयुद्धे सर्वलोकान् हत्वाऽपि न तत्फलेन पुण्यादिजन्यस्वर्गादिना न लिप्यत इत्यर्थः। न वा निबध्यते तत्फलभोगपरम्परार्थं संसारी न भवतीत्यर्थः
 </details>
 </details>
 
@@ -840,35 +1018,14 @@ Arjuna said : I wish, O Mighty-armed, to know distinctly the true nature of Sany
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.1॥ अष्टादशे स्वगीतार्थस्त्यागन्यासविनिर्णयात्। सर्वधर्मान्परित्यज्य
-शरणे मोक्ष उच्यते॥1॥ इह खलुसर्वकर्माणि मनसा सन्न्यस्यास्ते सुखं वशी
-\[5।13\]सन्न्यासयोगयुक्तात्मा \[9।28\] इत्यादिषु
-सन्न्यासशब्दोऽभिहितःत्यक्त्वा कर्मफलासङ्गं \[4।20\] इत्यादिषु
-त्यागशब्दश्च तत्र सन्न्यासत्यागशब्दयोरेकविषय एवार्थो विशेषो वा
-कश्चनेत्यवशेषिततत्त्वबुभुत्सयाऽर्जुन उवाच -- सन्न्यासस्येति। सन्न्यासस्य
-त्यागस्य च तत्त्वं पृथक् विवेकतो ज्ञातुमिच्छामि;
-संशयासुरनिरासार्थंमहाबाहो केशिनिषूदन इति सम्बोधयति।
+॥18.1॥ अष्टादशे स्वगीतार्थस्त्यागन्यासविनिर्णयात्। सर्वधर्मान्परित्यज्य शरणे मोक्ष उच्यते॥1॥ इह खलुसर्वकर्माणि मनसा सन्न्यस्यास्ते सुखं वशी \[5।13\]सन्न्यासयोगयुक्तात्मा \[9।28\] इत्यादिषु सन्न्यासशब्दोऽभिहितःत्यक्त्वा कर्मफलासङ्गं \[4।20\] इत्यादिषु त्यागशब्दश्च तत्र सन्न्यासत्यागशब्दयोरेकविषय एवार्थो विशेषो वा कश्चनेत्यवशेषिततत्त्वबुभुत्सयाऽर्जुन उवाच -- सन्न्यासस्येति। सन्न्यासस्य त्यागस्य च तत्त्वं पृथक् विवेकतो ज्ञातुमिच्छामि; संशयासुरनिरासार्थंमहाबाहो केशिनिषूदन इति सम्बोधयति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.1॥ अष्टादशानां विद्यानां फलमेतद्यतो मतम्। सर्वत्यागेन कर्त्तव्यो
-ह्याश्रयः सर्वभावतः॥1॥ अतः पार्थाय सुप्रीतः प्राहाष्टादशसंज्ञके।
-अध्याये स्वाश्रयं श्रीमत्कृष्णो देवकिनन्दनः॥2॥  
+॥18.1॥ अष्टादशानां विद्यानां फलमेतद्यतो मतम्। सर्वत्यागेन कर्त्तव्यो ह्याश्रयः सर्वभावतः॥1॥ अतः पार्थाय सुप्रीतः प्राहाष्टादशसंज्ञके। अध्याये स्वाश्रयं श्रीमत्कृष्णो देवकिनन्दनः॥2॥  
   
-अत्र सप्तदशाध्यायैर्भगवद्वाक्यतरणिकिरणविपाटितहृदयमोहान्धकारोऽर्जुनः
-सन्न्यासकर्मफलत्यागयोरेव भगवत्प्राप्तिहेतुत्वनिश्चयप्रकाशितहृत्सरोरुहः
-स्वबुद्धिनिश्चयेन सन्न्यासोत्तमज्ञानोऽपि भगवदुक्तस्वमुख्यज्ञानेन
-तत्सिसाधयिषुस्तयोस्तत्त्वं पृच्छति -- सन्न्यासस्येति। हे हृषीकेश
-एतत्तत्त्वज्ञानार्थं मदिन्द्रियप्रेरक सर्वकर्माणि मनसा सन्न्यस्याऽऽस्ते
-सुखं वशी। सन्न्यासयोगयुक्तात्मा विमुक्तो मामुपैष्यसि \[5।13\] इत्यादिना
-सन्न्यासस्य स्वप्राप्तिरुक्ता; तत्र तस्य तत्त्वं यादृशेन
-त्वत्प्राप्तिर्भवति तादृक् तत्त्वं; हे महाबाहो अहं वेदितुं
-ज्ञातुमिच्छामि; तज्ज्ञापयेत्यर्थः। महत् क्रियाशक्तिमत्; स्वोद्धारणसमर्थ
-त्वत्सम्बन्धेनैतत्तत्त्वोपदेशेन मामुद्धरेत्युक्तं भवति। च पुनः हे
-केशिनिषूदन दैत्यनिवारक दैत्यावेशेन कायक्लेशादिककृतत्यागात् पृथक्
-त्यागस्य त्वत्सेवार्थकृतत्यागस्य तत्त्वं मुख्यरूपं वेदितुं
-ज्ञातुमिच्छामि।
+अत्र सप्तदशाध्यायैर्भगवद्वाक्यतरणिकिरणविपाटितहृदयमोहान्धकारोऽर्जुनः सन्न्यासकर्मफलत्यागयोरेव भगवत्प्राप्तिहेतुत्वनिश्चयप्रकाशितहृत्सरोरुहः स्वबुद्धिनिश्चयेन सन्न्यासोत्तमज्ञानोऽपि भगवदुक्तस्वमुख्यज्ञानेन तत्सिसाधयिषुस्तयोस्तत्त्वं पृच्छति -- सन्न्यासस्येति। हे हृषीकेश एतत्तत्त्वज्ञानार्थं मदिन्द्रियप्रेरक सर्वकर्माणि मनसा सन्न्यस्याऽऽस्ते सुखं वशी। सन्न्यासयोगयुक्तात्मा विमुक्तो मामुपैष्यसि \[5।13\] इत्यादिना सन्न्यासस्य स्वप्राप्तिरुक्ता; तत्र तस्य तत्त्वं यादृशेन त्वत्प्राप्तिर्भवति तादृक् तत्त्वं; हे महाबाहो अहं वेदितुं ज्ञातुमिच्छामि; तज्ज्ञापयेत्यर्थः। महत् क्रियाशक्तिमत्; स्वोद्धारणसमर्थ त्वत्सम्बन्धेनैतत्तत्त्वोपदेशेन मामुद्धरेत्युक्तं भवति। च पुनः हे केशिनिषूदन दैत्यनिवारक दैत्यावेशेन कायक्लेशादिककृतत्यागात् पृथक् त्यागस्य त्वत्सेवार्थकृतत्यागस्य तत्त्वं मुख्यरूपं वेदितुं ज्ञातुमिच्छामि।
 </details>
 </details>
 
@@ -878,20 +1035,58 @@ Arjuna said : I wish, O Mighty-armed, to know distinctly the true nature of Sany
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.1॥ न्यासत्यागविभागेन सर्वगीतार्थसंग्रहम्। स्पष्टमष्टादशे प्राह
-परमार्थविनिर्णये॥1॥  
+॥18.1॥ न्यासत्यागविभागेन सर्वगीतार्थसंग्रहम्। स्पष्टमष्टादशे प्राह परमार्थविनिर्णये॥1॥  
   
-अत्र चसर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी। संन्यासयोगयुक्तात्मा
-इत्यादिषु कर्मसंन्यास उपदिष्टः। तथात्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो
-निराश्रयः। सर्वकर्मफलत्यागं ततः कुरु यतात्मवान् इत्यादिषु च
-फलमात्रत्यागेन कर्मानुष्ठानमुपदिष्टम्। न च परस्परं विरुद्धं सर्वज्ञः
-परमकारुणिको भगवानुपदिशेत्। अतः कर्मसंन्यासस्य तदनुष्ठानस्य
-चाविरोधप्रकारं बुभुत्सुरर्जुन उवाच **-- संन्यासस्येति।** भो हृषीकेश
-सर्वेन्द्रियनियामक; हे केशिनिषूदन केशिनाम्नो हि महतो हयाकृतेर्दैत्यस्य
-युद्धे मुखं व्यादाय भक्षयितुमागच्छतोऽत्यन्तं व्यात्ते मुखे वामबाहुं
-प्रवेश्य तत्क्षणमेव विवृद्धेन तेनैव बाहुना कर्कटिकाफलवत्तं विदार्य
-निषूदितवान्। अतएव हे महाबाहो इतिसंबोधनम्। संन्यासस्य त्यागस्य च तत्त्वं
-पृथग्विवेकेन वेदितुमिच्छामि।
+अत्र चसर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी। संन्यासयोगयुक्तात्मा इत्यादिषु कर्मसंन्यास उपदिष्टः। तथात्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयः। सर्वकर्मफलत्यागं ततः कुरु यतात्मवान् इत्यादिषु च फलमात्रत्यागेन कर्मानुष्ठानमुपदिष्टम्। न च परस्परं विरुद्धं सर्वज्ञः परमकारुणिको भगवानुपदिशेत्। अतः कर्मसंन्यासस्य तदनुष्ठानस्य चाविरोधप्रकारं बुभुत्सुरर्जुन उवाच **-- संन्यासस्येति।** भो हृषीकेश सर्वेन्द्रियनियामक; हे केशिनिषूदन केशिनाम्नो हि महतो हयाकृतेर्दैत्यस्य युद्धे मुखं व्यादाय भक्षयितुमागच्छतोऽत्यन्तं व्यात्ते मुखे वामबाहुं प्रवेश्य तत्क्षणमेव विवृद्धेन तेनैव बाहुना कर्कटिकाफलवत्तं विदार्य निषूदितवान्। अतएव हे महाबाहो इतिसंबोधनम्। संन्यासस्य त्यागस्य च तत्त्वं पृथग्विवेकेन वेदितुमिच्छामि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/01_sannyAsasya_mahAb.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+सन्न्यास-ज्ञान-कर्मादेस् त्रैविध्यं मुक्ति-निर्णयः ।  
+गुह्य-सारतमा भक्तिर् इत्य् अष्टादश उच्यते ॥
+
+अनन्तराध्याये -
+
+तद् इत्य् अनभिसन्धाय फलं यज्ञ-तपः-क्रियाः ।  
+दान-क्रियाश् च विविधाः क्रियन्ते मोक्ष-काङ्क्षिभिः ॥ (गीता १७.२५)
+
+इत्य् अत्र भगवद्-वाक्ये मोक्ष-काङ्क्षि-शब्देन सन्न्यासिन एव उच्यन्ते । अन्ये वा यद्य् अन्य एव ते, तर्हि - सर्व-कर्म-फल-त्यागं ततः कुरु यतात्मवान् इति (गीता १२.११) त्वद्-उक्तानां सर्व-कर्म-फल-त्यागिनां तेषां स त्यागः कः । सन्न्यासिनां च को स सन्न्यास इति विवेकतो जिज्ञासुर् आह सन्न्यासस्येति । पृथग् इति यदि सन्न्यास-त्याग-शब्दौ भिन्नार्थौ तदा सन्न्यासस्य त्यागस्य च तत्त्वं पृथग् वेदितुम् इच्छामि । यदि त्व् एकार्थौ ताव् अपि त्वन्-मते अन्य-मते वा तयोर् ऐक्यार्थम् अर्थाद् एकार्थत्वम् इति पृथग् वेदितुम् इच्छामि । हे हृषीकेशेति मद्-बुद्धेः प्रवर्तकत्वात् त्वम् एव इमं सन्देह-मुखापयसि । केशि-निसूदन इति तं च सन्देहं त्वम् एव केशिनम् इव विदारयसीति भावः । महाबाहो इति त्वं महा-बाहु-बलान्वितो ऽहं किञ्चिद् बाहुबलान्वित इत्य् एतद् अंशेनैव मया सह सख्यं तव । न तु सार्वज्ञ्यादिभिर् अंशैर् अतस् त्वद्-दत्त-किञ्चित्-सख्य-भावाद् एव प्रश्ने मम निःशङ्कतेति भावः ॥१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+गीतार्थान् इह सङ्गृह्णन् हरिर् अष्टादशे ऽखिलान् ।  
+भक्तेस् तत्र प्रपत्तेश् च सो ऽब्रवीद् अतिगोप्यताम् ॥
+
+सर्व-कर्माणि मनसा सन्न्यस्यास्ते सुखं वशी । (गीता ५.१३) इत्य् आदौ सन्न्यास-शब्देन किम् उक्तम् -- त्यक्त्वा कर्म-फलासङ्गं (गीता ४.२०) इत्यादौ त्याग-शब्देन च किम् उक्तं भगवता तत्र सन्दिहानो ऽर्जुनः पृच्छति सन्न्यासस्येति । सन्न्यास-त्याग-शब्दौ शैल-तरु-शब्दाव् इव विजातीयार्थौ किं वा कुरु-पाण्डव-शब्दाव् इव सजातीयार्थौ । यद्य् आद्यस् तर्हि सन्न्यासस्य त्यागस्य च तत्त्वं पृथग्-वेदितुम् इच्छामि । यद्यन्तस् तर्हि तत्रावान्तरोपाधि-मात्रं भेदकं भावि, तच् च वेदितुम् इच्छामि । हे महाबाहो कृष्ण हृषीकेशेति धी-वृत्ति-प्रेरकत्वात् त्वम् एव मत्-सन्देहम् उत्पादयसि । केशि-निसूदनेति त्वं मत्-सन्देहं केशिनम् इव विनाशयेति ॥१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/01_sannyAsasya_mahAb.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+अथेदानीमलसानाल्पबुद्धीनां मुमुक्षूणामेकेनैवाध्यायेन सम्यग्ज्ञातेन सर्वगीताध्यायार्थावगतये सर्वगीतार्थं संक्षिप्य वक्तुमयमध्याय आरभ्यते । तत्र पूर्वाध्यायान्ते “कर्म चैव तदर्थीयं सदित्येवाभिधीयते” इत्यनेन परब्रह्मार्थस्यैव कर्मणः सत्त्वमुक्तं; तेन कर्मफलस्यैव त्यागो न तु कर्मण इति सूचितम्, ‘सर्वकर्मफलत्यागं ततः कुरु यतात्मवान्’ इत्यनेन द्वादशेऽध्यायेऽपि कर्मफलस्यैव त्याग उक्तः । पञ्चमे तु ‘सर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी’ इत्यने कर्मसंन्यास उक्तः । एवं सर्वकर्मसंन्यासं फलमात्रत्यागेन कर्मानुष्ठानं च परस्परविरुद्धं मुमुक्षवे सर्वज्ञो भक्तवत्सलो भगवान्कथमुपदिशेत् । तस्मात्संन्यासत्यागयोः स्वरूपैक्यं भेदो वेति संदेहेन तयोस्तत्त्वबुभुत्सयाऽर्जुन उवाच-संन्यासस्येति । महाबाहो केशिनिषूदनेति संबोधनाभ्यां शत्रुसंहारार्थं महान्तौ बाहू यस्य स तथा । दुर्जयमहासुरस्य केशिनः संहारकस्त्वं भक्तस्य ममापि शत्रून्नाशयिष्यसीति सूचितम् । हे हृषीकेशेत्यनेन सर्वेन्द्रियेश ममान्तःसर्वसंशयनिवारणक्षमेदानीमिमं (मे) संशयं छिन्धीत्याह-संन्यासस्य । संन्यासशब्दार्थस्य तत्त्वं स्वरूपयाथात्म्यं वेदितुमिच्छामि । त्यागस्य च तत्त्वं स्वरूपयाथात्म्यं पृथग्वेदिंतुमिच्छामि । अत्र ‘वेदान्तविज्ञानसुनिश्चितार्थाः संन्यासयोगाद्यतयः शुद्धसत्त्वाः । ते ब्रह्मलोके तु परान्तकाले परामृतात् परिमुच्यन्ति सर्वे ।’ ‘न कर्मणा न प्रजया न धनेन त्यागेनैकेनामृतत्वमानशुः’ इत्यादिश्रुतिषु संन्यासस्त्यागश्च मोक्षसाधनतया विहितः । तथा “सर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी”। “सर्वकर्मफलत्यागं ततः कुरु यतात्मवान्” इति पूर्वं भवताऽपि द्वौ विहितौ । किमेतौ संन्यासत्यागशब्दौ भिन्नार्थौ ? उतैकार्थौ ? यदि भिन्नार्थौ तर्हि पृथक्त्वेन वक्तव्यौ । यद्येकार्थौ तर्हि तदवान्तरभेदनिमित्तं वक्तव्यम् । यथाऽहमसंदिग्धं तत्स्वरूपं जानीयां तथा विविच्य ब्रूहीत्यभिप्रायः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवमुपदेष्टव्यं सर्वमुपदिष्टं भगवता अर्जुनाय । परन्तु मुख्यविषयाणां यत्र तत्र विक्षिप्तत्वात् सुलभतया मनस अवधानं न कर्तुं शक्यमिति सर्वशास्त्रसारोऽस्मिन्नध्याये उपदिश्यते । तदनुगुणतया च प्रश्नोपक्षेपार्थमर्जुन उवाच -
+
+हे महाबाहो केशिनिषूदन हृषीकेश इति भक्त्यतिशयेन कृष्णं प्रति संबोधनत्रयम् । केशिनामकं कञ्चन असुरं कृष्णो निषूदितवानिति भागवते कथा श्रूयते । अतस्सः केशिनीषूदन इत्युच्यते । अहं संन्यासस्य त्यागस्य च पृथक् असङ्कीर्णतया तत्त्वं निष्कृष्टस्वरूपं वेदितुं ज्ञातु-मिच्छामि । किं संन्यासस्त्यागश्च एक एव ? उत भिन्नौ ? किं तर्हि तयोः स्वरूपमित्यादिकं ज्ञातुमिछामि । तदुपदिशेत्यर्थः ॥ १ ॥
+</details>
 
 </details>
 
@@ -902,14 +1097,12 @@ Arjuna said : I wish, O Mighty-armed, to know distinctly the true nature of Sany
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.1 Arjuna said I desire to know the truth about renunciation
-(Sannyasa) and abnegation (Tyaga) severally, O Krsna.
+18.1 Arjuna said I desire to know the truth about renunciation (Sannyasa) and abnegation (Tyaga) severally, O Krsna.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.1 Arjuna said O mighty-armed Hrsikesa, O slayer of (the demon) Kesi,
-I want to know serverally the truth about sannyasa as also about tyaga.
+18.1 Arjuna said O mighty-armed Hrsikesa, O slayer of (the demon) Kesi, I want to know serverally the truth about sannyasa as also about tyaga.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -929,19 +1122,71 @@ I want to know serverally the truth about sannyasa as also about tyaga.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.1 संन्यासस्य of renunciation; महाबाहो O mightyarmed; तत्त्वम् the essence of truth; इच्छामि (I) wish; वेदितुम् to know; त्यागस्य of Tyaga or abandonment; च and; हृषीकेशः O Krishna; पृथक् severally; केशिनिषूदन्
-slayer of Kesi.Commentary The teaching of the whole of the GitaSastra is summed up beautifully in this discourse. This last discourse is a brief masterly summary of all that is told in the previous chapters. Arjuna wishes to know the distinction between Sannyasa and Tyaga.Kesi was an Asura whom Lord Krishna slew. So Lord Krishna is addressed as Kesinishudana by Arjuna.The words Sannyasa and Tyaga have been used here and there in the preceding discourses but their connotations are not lucidly distinguished. Therefore Lord Krishna clearly explains to Arjuna the right significance of the two terms in the following verse.
+18.1 संन्यासस्य of renunciation; महाबाहो O mightyarmed; तत्त्वम् the essence of truth; इच्छामि (I) wish; वेदितुम् to know; त्यागस्य of Tyaga or abandonment; च and; हृषीकेशः O Krishna; पृथक् severally; केशिनिषूदन् slayer of Kesi.Commentary The teaching of the whole of the GitaSastra is summed up beautifully in this discourse. This last discourse is a brief masterly summary of all that is told in the previous chapters. Arjuna wishes to know the distinction between Sannyasa and Tyaga.Kesi was an Asura whom Lord Krishna slew. So Lord Krishna is addressed as Kesinishudana by Arjuna.The words Sannyasa and Tyaga have been used here and there in the preceding discourses but their connotations are not lucidly distinguished. Therefore Lord Krishna clearly explains to Arjuna the right significance of the two terms in the following verse.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Arjuna said : I desire to know distinctly the true nature of renunciation (Sannyāsa), O Hrishikesa, as also of relinquishment (Tyāga), O mighty-armed One, O slayer of Keshin.
+
+In order to decide the final goal, the essence of the whole Gītā is taught clearly in the eighteenth chapter by distinguishing between renunciation and relinquishment.
+
+In the foregoing pages, complete renunciation of action has been taught in texts like, “Renouncing all actions through his mind, he rests at ease” etc. (V. 13), and “With your mind endowed with the Yoga of renunciation” etc. (IX. 28). Likewise, the performance of action, renouncing merely its fruit, has been taught in texts like, “Renouncing the attachment for action and its fruit, ever contented, and without any refuge” etc. (IV. 20), and "Being self-controlled, renounce the fruit of all actions" (XII. 11). And the infinitely merciful and omniscient Lord cannot teach self-contradictory things. Therefore Arjuna, who was eager to know the way to reconcile these two, viz., the renunciation of work and its performance, said: I desire etc. O Hrishikesha, controller of all the senses, O slayer of Keshin. A great demon called Keshin, with the form of a horse, came with a gaping mouth to devour Sri Krishna in a fight. Sri Krishna thrust His left hand into that terribly gaping mouth, and then enlarging it, He killed the demon through that alone then and there, splitting him like a cucumber; hence the term of address, O mighty-armed One. I desire to know distinctly, as distinguished from each other, the true nature of renunciation (Sannyāsa) and relinquishment.
 </details>
 
 <details><summary>Telang</summary>
 
-Arguna said:
-O you of mighty arms! O Hrishîkesa! O destroyer of Kesin! I wish to know the truth about renunciation and abandonment distinctly.
+Arguna said: O you of mighty arms! O Hrishîkesa! O destroyer of Kesin! I wish to know the truth about renunciation and abandonment distinctly.
+</details>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'Of renunciation, O thou of mighty arms, I desire to know the true nature, and also of abandonment, O lord of the senses distinctly, O slayer of Kesi.' [^g6_6_42_1_n1]
+
+[^g6_6_42_1_n1]: Sanyasa I render Renunciation. K. T. Telang does the same. Mr. Davies renders it "abstention." So 'Tyaga' I render "abandonment." Mr. Davies renders it "renunciation." What the two words, however, mean is explained fully in the verses that follow.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Arjuna said: I desire to know severally, O mighty-armed, the truth of Sannyâsa, O Hrishikesha, as also of Tyâga, O slayer of Keshi.
+
+> *Note:* Sannyâsa and Tyâga both mean renunciation. Keshi—was an Asura.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.1–2)*
+
+Arjuna. Fain would I better know, Thou Glorious One!  
+The very truth- Heart's Lord!- of Sannyas,  
+Abstention; and Renunciation, Lord!  
+Tyaga; and what separates these twain!  
+Krishna. The poets rightly teach that Sannyas  
+Is the foregoing of all acts which spring  
+Out of desire; and their wisest say  
+Tyaga is renouncing fruit of acts.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said:**
+
+I desire, O mighty-armed, to know severally the essence of renunciation,[^322]O Hrishîkesha, and of relinquishment,[^323] O Keshinishûdana[^324].(1)
+
+[^322]: "Sannyâsa,"
+
+[^323]: "Tyâga,"
+
+[^324]: "Slayer of Keshi, a demon."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said:**
+
+I desire, O mighty-armed, to know severally the essense of renunciation, O Hriṣhîkesha, and of relinquishment, O Keshiniṣhûdana. (1)
+
+**सन्यासस्य** of renunciation; **महाबाहो** O mighty-armed;**तत्त्वम्** the essence; **इच्छामि** (1) wish; **वेदितुम्** to know; **त्यागस्य** of abandonment; **च** and **हृषीकेश** 0 Hriṣhîkesha; **पृथक्** severally; **केशिनिषूदन = केशिनः निषूदन** of Keshî, O slayer.
 </details>
 </details>
 
@@ -952,82 +1197,49 @@ O you of mighty arms! O Hrishîkesa! O destroyer of Kesin! I wish to know the tr
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.1।।****अर्जुन बोले -- हे महाबाहो ! हे हृषीकेश ! हे केशिनिषूदन !
-मैं संन्यास और त्यागका तत्त्व अलग-अलग जानना चाहता हूँ।
+॥18.1॥****अर्जुन बोले -- हे महाबाहो ! हे हृषीकेश ! हे केशिनिषूदन ! मैं संन्यास और त्यागका तत्त्व अलग-अलग जानना चाहता हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.1।।***व्याख्या --***  **संन्यासस्य महाबाहो ৷৷. पृथक्केशिनिषूदन
---** यहाँ **महाबाहो** सम्बोधन सामर्थ्यका सूचक है। अर्जुनद्वारा इस
-सम्बोधनका प्रयोग करनेका भाव यह है कि आप सम्पूर्ण विषयोंको कहनेमें समर्थ
-हैं अतः मेरी जिज्ञासाका समाधान आप इस प्रकार करें; जिससे मैं विषयको
-सरलतासे समझ सकूँ।  
+॥18.1॥***व्याख्या --***  **संन्यासस्य महाबाहो … पृथक्केशिनिषूदन --** यहाँ **महाबाहो** सम्बोधन सामर्थ्यका सूचक है। अर्जुनद्वारा इस सम्बोधनका प्रयोग करनेका भाव यह है कि आप सम्पूर्ण विषयोंको कहनेमें समर्थ हैं अतः मेरी जिज्ञासाका समाधान आप इस प्रकार करें; जिससे मैं विषयको सरलतासे समझ सकूँ।  
   
-**हृषीकेश** सम्बोधन अन्तर्यामीका वाचक है। इसके प्रयोगमें अर्जुनका भाव
-यह है कि मैं संन्यास और त्यागका तत्त्व जानना चाहता हूँ अतः इस विषयमें
-जोजो आवश्यक बातें हों; उनको आप (मेरे पूछे बिना भी) कह दें।**केशिनिषूदन**
-सम्बोधन विघ्नोंको दूर करनेवालेका सूचक है। इसके प्रयोगमें अर्जुनका भाव यह
-है कि जिस प्रकार आप अपने भक्तोंके सम्पूर्ण विघ्नोंको दूर कर देते हैं;
-उसी प्रकार मेरे भी सम्पूर्ण विघ्नोंको अर्थात् शङ्काओँ और संशयोंको दूर कर
-दें। जिज्ञासा प्रायः दो प्रकारसे प्रकट की जाती है --,(1) अपने आचरणमें
-लानेके लिये और (2) सिद्धान्तको समझनेके लिये। जो केवल पढ़ाई करनेके लिये
-(सीखनेके लिये) सिद्धान्तको समझते हैं; वे केवल पुस्तकोंके विद्वान् बन
-सकते हैं और नयी पुस्तक भी बना सकते हैं; पर अपना कल्याण नहीं कर सकते
-**(टिप्पणी प₀ 869)**। अपना कल्याण तो वे ही कर सकते हैं; जो सिद्धान्तको
-समझकर उसके अनुसार अपना जीवन बनानेके लिये तत्पर हो जाते हैं। यहाँ अर्जुनकी
-जिज्ञासा भी केवल सिद्धान्तको जाननेके लिये ही नहीं है; प्रत्युत
-सिद्धान्तको जानकर उसके अनुसार अपना जीवन बनानेके लिये है।  
+**हृषीकेश** सम्बोधन अन्तर्यामीका वाचक है। इसके प्रयोगमें अर्जुनका भाव यह है कि मैं संन्यास और त्यागका तत्त्व जानना चाहता हूँ अतः इस विषयमें जोजो आवश्यक बातें हों; उनको आप (मेरे पूछे बिना भी) कह दें।**केशिनिषूदन** सम्बोधन विघ्नोंको दूर करनेवालेका सूचक है। इसके प्रयोगमें अर्जुनका भाव यह है कि जिस प्रकार आप अपने भक्तोंके सम्पूर्ण विघ्नोंको दूर कर देते हैं; उसी प्रकार मेरे भी सम्पूर्ण विघ्नोंको अर्थात् शङ्काओँ और संशयोंको दूर कर दें। जिज्ञासा प्रायः दो प्रकारसे प्रकट की जाती है --,(1) अपने आचरणमें लानेके लिये और (2) सिद्धान्तको समझनेके लिये। जो केवल पढ़ाई करनेके लिये (सीखनेके लिये) सिद्धान्तको समझते हैं; वे केवल पुस्तकोंके विद्वान् बन सकते हैं और नयी पुस्तक भी बना सकते हैं; पर अपना कल्याण नहीं कर सकते **(टिप्पणी प॰ 869)**। अपना कल्याण तो वे ही कर सकते हैं; जो सिद्धान्तको समझकर उसके अनुसार अपना जीवन बनानेके लिये तत्पर हो जाते हैं। यहाँ अर्जुनकी जिज्ञासा भी केवल सिद्धान्तको जाननेके लिये ही नहीं है; प्रत्युत सिद्धान्तको जानकर उसके अनुसार अपना जीवन बनानेके लिये है।  
   
-**एषा तेऽभिहिता साङ्ख्ये** (गीता 2। 39) में आये साङ्ख्य पदको ही यहाँ
-संन्यास पदसे कहा गया है। भगवान्ने भी साङ्ख्य और संन्यासको पर्यायवाची माना
-है जैसे -- पाँचवें अध्यायके दूसरे श्लोकमें **संन्यासः**; चौथे श्लोकमें
-**साङ्ख्ययोगौ**; पाँचवें श्लोकमें **यत्साङ्ख्यैः** और छठे श्लोकमें
-**संन्यासस्तु** पदोंका एक ही अर्थमें प्रयोग हुआ है। इसलिये यहाँ अर्जुनने
-साङ्ख्यको ही संन्यास कहा है।  
+**एषा तेऽभिहिता साङ्ख्ये** (गीता 2। 39) में आये साङ्ख्य पदको ही यहाँ संन्यास पदसे कहा गया है। भगवान्ने भी साङ्ख्य और संन्यासको पर्यायवाची माना है जैसे -- पाँचवें अध्यायके दूसरे श्लोकमें **संन्यासः**; चौथे श्लोकमें **साङ्ख्ययोगौ**; पाँचवें श्लोकमें **यत्साङ्ख्यैः** और छठे श्लोकमें **संन्यासस्तु** पदोंका एक ही अर्थमें प्रयोग हुआ है। इसलिये यहाँ अर्जुनने साङ्ख्यको ही संन्यास कहा है।  
   
-इसी प्रकार **बुद्धिर्योगे त्विमां श्रृणु** (गीता 2। 39) में आये योग पदको
-ही यहाँ त्याग पदसे कहा गया है। भगवान्ने भी योग (कर्मयोग) और त्यागको
-पर्यायवाची माना है जैसे -- दूसरे अध्यायके अड़तालीसवें श्लोकमें **सङ्गं
-त्यक्त्वा** तथा इक्यावनवें श्लोकमें **फलं त्यक्त्वा;** तीसरे अध्यायके
-तीसरे श्लोकमें **कर्मयोगेन योगिनाम्;** चौथे अध्यायके बीसवें श्लोकमें
-**त्यक्त्वा कर्मफलासङ्गम्;** पाँचवें श्लोकमें **तद्योगैरपि गम्यते**;
-ग्यारहवें श्लोकमें **सङ्गं त्यक्त्वा** तथा बारहवें श्लोकमें **त्यागात्**
-पदोंका एक ही अर्थमें प्रयोग हुआ है। इसलिये यहाँ अर्जुनने कर्मयोगको ही
-त्याग कहा है। अच्छी तरहसे रखनेका नाम संन्यास है -- **सम्यक् न्यासः
-संन्यासः।** तात्पर्य है कि प्रकृतिकी चीज सर्वथा प्रकृतिमें देने (छोड़
-देने) और विवेकद्वारा प्रकृतिसे अपना सर्वथा सम्बन्धविच्छेद कर लेनेका नाम
-संन्यास है। कर्म और फलकी आसक्तिको छोड़नेका नाम त्याग है। छठे अध्यायके
-चौथे श्लोकमें आया है कि जो कर्म और फलमें आसक्त नहीं होता; वह योगारूढ़ हो
-जाता है।  
+इसी प्रकार **बुद्धिर्योगे त्विमां श्रृणु** (गीता 2। 39) में आये योग पदको ही यहाँ त्याग पदसे कहा गया है। भगवान्ने भी योग (कर्मयोग) और त्यागको पर्यायवाची माना है जैसे -- दूसरे अध्यायके अड़तालीसवें श्लोकमें **सङ्गं त्यक्त्वा** तथा इक्यावनवें श्लोकमें **फलं त्यक्त्वा;** तीसरे अध्यायके तीसरे श्लोकमें **कर्मयोगेन योगिनाम्;** चौथे अध्यायके बीसवें श्लोकमें **त्यक्त्वा कर्मफलासङ्गम्;** पाँचवें श्लोकमें **तद्योगैरपि गम्यते**; ग्यारहवें श्लोकमें **सङ्गं त्यक्त्वा** तथा बारहवें श्लोकमें **त्यागात्** पदोंका एक ही अर्थमें प्रयोग हुआ है। इसलिये यहाँ अर्जुनने कर्मयोगको ही त्याग कहा है। अच्छी तरहसे रखनेका नाम संन्यास है -- **सम्यक् न्यासः संन्यासः।** तात्पर्य है कि प्रकृतिकी चीज सर्वथा प्रकृतिमें देने (छोड़ देने) और विवेकद्वारा प्रकृतिसे अपना सर्वथा सम्बन्धविच्छेद कर लेनेका नाम संन्यास है। कर्म और फलकी आसक्तिको छोड़नेका नाम त्याग है। छठे अध्यायके चौथे श्लोकमें आया है कि जो कर्म और फलमें आसक्त नहीं होता; वह योगारूढ़ हो जाता है।  
   
-***सम्बन्ध --***  अर्जुनकी जिज्ञासाके उत्तरमें पहले भगवान् आगेके दो
-श्लोकोंमें अन्य दार्शनिक विद्वानोंके चार मत बताते हैं।
+***सम्बन्ध --***  अर्जुनकी जिज्ञासाके उत्तरमें पहले भगवान् आगेके दो श्लोकोंमें अन्य दार्शनिक विद्वानोंके चार मत बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.1।। यद्यपि अर्जुन की जिज्ञासा शैक्षणिक रुचि की है; तथापि भगवान्
-श्रीकृष्ण पूर्ण गम्भीरता के साथ उसका उत्तर देते हैं। जब शिष्य अपना
-सन्देह या जिज्ञासा प्रकट करता है; तब निश्चय ही वह स्वयं अपनी कठिनाई नहीं
-जान पाता है। अत गुरु का यह कर्तव्य हो जाता है कि शिष्य की कठिनाई को
-समझकर उसका समाधान करे। यहाँ भगवान् श्रीकृष्ण का यही प्रयत्न है। यह
-सम्पूर्ण अध्याय त्याग और संन्यास के अर्थ के चारों ओर घूमता रहता है।
-त्याग के बिना संन्यास अनाकलनीय है; असम्भव है; और यदि कोई ऐसा प्रयत्न
-करता है; तो उसका संन्यास केवल पाखण्ड ही कहा जायेगा। यह अध्याय हमारी उन
-वासनाओं; प्रवृत्तियों; उद्देश्यों आदि का वर्णन करता है; जो सर्वथा
-त्याज्य है। इनके ज्ञान से अवांछनीय गुणों का वास्तविक त्याग संभव हो सकता
-है। इस तथ्य को ध्यान में रखकर इस अध्याय का अध्ययन करना चाहिए; अन्यथा;
-निश्चय ही; यह हमें प्रभावित नहीं कर पायेगा। केशनिषूदन केशि नामक एक असुर
-अश्व का रूप धारण करके बालकृष्ण की हत्या करने आया था; परन्तु भगवान् ने
-उसे ही दो भागों में विदीर्ण कर दिया था। अत वे केशिनिषूदन के नाम से
-प्रसिद्ध हुए। इन शब्दों के तत्त्वनिर्णय हेतु
+॥18.1॥ यद्यपि अर्जुन की जिज्ञासा शैक्षणिक रुचि की है; तथापि भगवान् श्रीकृष्ण पूर्ण गम्भीरता के साथ उसका उत्तर देते हैं। जब शिष्य अपना सन्देह या जिज्ञासा प्रकट करता है; तब निश्चय ही वह स्वयं अपनी कठिनाई नहीं जान पाता है। अत गुरु का यह कर्तव्य हो जाता है कि शिष्य की कठिनाई को समझकर उसका समाधान करे। यहाँ भगवान् श्रीकृष्ण का यही प्रयत्न है। यह सम्पूर्ण अध्याय त्याग और संन्यास के अर्थ के चारों ओर घूमता रहता है। त्याग के बिना संन्यास अनाकलनीय है; असम्भव है; और यदि कोई ऐसा प्रयत्न करता है; तो उसका संन्यास केवल पाखण्ड ही कहा जायेगा। यह अध्याय हमारी उन वासनाओं; प्रवृत्तियों; उद्देश्यों आदि का वर्णन करता है; जो सर्वथा त्याज्य है। इनके ज्ञान से अवांछनीय गुणों का वास्तविक त्याग संभव हो सकता है। इस तथ्य को ध्यान में रखकर इस अध्याय का अध्ययन करना चाहिए; अन्यथा; निश्चय ही; यह हमें प्रभावित नहीं कर पायेगा। केशनिषूदन केशि नामक एक असुर अश्व का रूप धारण करके बालकृष्ण की हत्या करने आया था; परन्तु भगवान् ने उसे ही दो भागों में विदीर्ण कर दिया था। अत वे केशिनिषूदन के नाम से प्रसिद्ध हुए। इन शब्दों के तत्त्वनिर्णय हेतु
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.1।। अर्जुन ने कहा -- हे महाबाहो ! हे हृषीकेश ! हे केशनिषूदन ! मैं
-संन्यास और त्याग के तत्त्व को पृथक्-पृथक् जानना चाहता हूँ।।
+॥18.1॥ अर्जुन ने कहा -- हे महाबाहो ! हे हृषीकेश ! हे केशनिषूदन ! मैं संन्यास और त्याग के तत्त्व को पृथक्-पृथक् जानना चाहता हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+सम्बन्ध—गीताके दूसरे अध्यायके ग्यारहवें श्लोकसे गीताके उपदेशका आरम्भ हुआ। वहाँसे आरम्भ करके तीसवें श्लोकतक भगवान्ने ज्ञानयोगका उपदेश दिया और प्रसंगवश क्षात्रधर्मकी दृष्टिसे युद्ध करनेकी कर्तव्यताका प्रतिपादन करके उनतालीसवें श्लोकसे लेकर अध्यायकी समाप्ति-पर्यन्त कर्मयोगका उपदेश दिया, उसके बाद तीसरे अध्यायसे सत्रहवें अध्यायतक कहीं ज्ञानयोगकी दृष्टिसे और कहीं कर्मयोगकी दृष्टिसे परमात्माकी प्राप्तिके बहुत-से साधन बतलाये। उन सबको सुननेके अनन्तर अब अर्जुन इस अठारहवें अध्यायमें समस्त अध्यायोंके उपदेशका सार जाननेके उद्देश्यसे भगवान्के सामने संन्यास यानी ज्ञानयोगका और त्याग यानी फलासक्तिके त्यागरूप कर्मयोगका तत्त्व भलीभाँति अलग-अलग जाननेकी इच्छा प्रकट करते हैं—
+
+_अर्जुन बोले—_ हे महाबाहो! हे अन्तर्यामिन्! हे वासुदेव! मैं संन्यास और त्यागके तत्त्वको पृथक्-पृथक् जानना चाहता हूँ[३]॥१॥
+
+[३]:अर्जुनके प्रश्नका यह भाव है कि संन्यास (ज्ञानयोग)-का क्या स्वरूप है, उसमें कौन-कौनसे भाव और कर्म सहायक एवं कौन-कौनसे बाधक हैं, उपासनासहित सांख्ययोगका और केवल सांख्ययोगका साधन किस प्रकार किया जाता है; इसी प्रकार त्याग (फलासक्तिके त्यागरूप कर्मयोग)-का क्या स्वरूप है; केवल कर्मयोगका साधन किस प्रकार होता है, क्या करना इसके लिये उपयोगी है और क्या करना इसमें बाधक है; भक्तिमिश्रित कर्मयोग कौन-सा है; भक्तिप्रधान कर्मयोग कौन-सा है तथा लौकिक और शास्त्रीय कर्म करते हुए भक्तिमिश्रित एवं भक्तिप्रधान कर्मयोगका साधन किस प्रकार किया जाता है—इन सब बातोंको भी मैं भलीभाँति जानना चाहता हूँ।
+
+उत्तरमें भगवान्ने इस अध्यायके तेरहवेंसे सत्रहवें श्लोकतक संन्यास (ज्ञानयोग)-का स्वरूप बतलाया है। उन्नीसवेंसे चालीसवें श्लोकतक जो सात्त्विक भाव और कर्म बतलाये हैं, वे इसके साधनमें उपयोगी हैं और राजस, तामस इसके विरोधी हैं। पचासवेंसे पचपनवेंतक उपासनासहित सांख्ययोगकी विधि और फल बतलाया है तथा सत्रहवें श्लोकमें केवल सांख्ययोगका साधन करनेका प्रकार बतलाया है।
+
+इसी प्रकार छठे श्लोकमें (फलासक्तिके त्यागरूप) कर्मयोगका स्वरूप बतलाया है। नवें श्लोकमें सात्त्विक त्यागके नामसे केवल कर्मयोगके साधनकी प्रणाली बतलायी है। सैंतालीसवें और अड़तालीसवें श्लोकोंमें स्वधर्मके पालनको इस साधनमें उपयोगी बतलाया है और सातवें तथा आठवें श्लोकोंमें वर्णित तामस, राजस त्यागको इसमें बाधक बतलाया है। पैंतालीसवें और छियालीसवें श्लोकोंमें भक्तिमिश्रित कर्मयोगका और छप्पनवेंसे छाछठवें श्लोकतक भक्तिप्रधान कर्मयोगका वर्णन है। छियालीसवें श्लोकमें लौकिक और शास्त्रीय समस्त कर्म करते हुए भक्तिमिश्रित कर्मयोगके साधन करनेकी रीति बतलायी है और सत्तावनवें श्लोकमें भगवान्ने भक्तिप्रधान कर्मयोगके साधन करनेकी रीति बतलायी है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.1॥ हे महाबाहो, हे हृषीकेश, हे केशिनिषूदन, मैं संन्यास और त्याग (कर्म योग) के सार को अलग अलग जानना चाहता हूँ ।  
+श्री भगवान बोलेः
 </details>
 </details>
 

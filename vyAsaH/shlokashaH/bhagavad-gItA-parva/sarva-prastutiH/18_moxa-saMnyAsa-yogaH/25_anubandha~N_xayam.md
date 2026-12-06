@@ -16,7 +16,7 @@ title = "25 अनुबन्धङ् क्षयम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/25_anubandha~N_xayam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अनुबन्धं क्षयं हिंसामनपेक्ष्य च पौरुषम्।  
 मोहादारभ्यते कर्म यत्तत्तामसमुच्यते॥18.25॥
@@ -26,6 +26,18 @@ title = "25 अनुबन्धङ् क्षयम्"
 
 अनुबन्धं क्षयं हिंसामनवेक्ष्य च पौरुषम्।  
 मोहादारभ्यते कर्म यत्तत्तामसमुच्यते॥18.25॥
+</details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+अनुबन्धं क्षयं हिंसामनवेक्ष्य च पौरुषम् ।  
+मोहादारभ्यते कर्म यत् तत् तामसमुच्यते॥२५॥
+</details>
+
+<details><summary>मूलम् - गोरक्षपुर-पाठः</summary>
+
+अनुबन्धं क्षयं हिंसामनवेक्ष्य च पौरुषम्।  
+मोहादारभ्यते कर्म यत्तत्तामसमुच्यते ॥ २५ ॥
 </details>
 </details>
 
@@ -40,6 +52,7 @@ title = "25 अनुबन्धङ् क्षयम्"
 **क्षयः** कर्मणि क्रियमाणेऽर्थ-विनाशः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Anubandha' or conseence is here the pain which follows when a work is performed. 'Loss' means loss of wealth involved in doing that act.
@@ -54,6 +67,7 @@ title = "25 अनुबन्धङ् क्षयम्"
 **हिंसा** तत्र प्राणि-पीडा;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Injury' is the pain caused to living beings when the work is carried out.
@@ -69,6 +83,7 @@ title = "25 अनुबन्धङ् क्षयम्"
 **पौरुषम्** आत्मनः कर्म-समापन-सामर्थ्यम्;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Capacity' is the ability of completing the act.
@@ -84,6 +99,7 @@ title = "25 अनुबन्धङ् क्षयम्"
 **मोहात्** परम-पुरुष-कर्तृत्वाज्ञानाद् **यत् कर्मारभ्यते** क्रियते; **तत् तामसम् उच्यते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Whenever an act is begun without consideration of these and from delusion, viz., due to ignoring the agency of the Supreme Person - that act is said to be Tamasika.
@@ -100,6 +116,16 @@ Whenever an act is begun without consideration of these and from delusion, viz.,
 <details><summary>Govindacharya</summary>
 
 'That Act is called Tāmasa which, in daring, is undertaken from delusion, heedless of issues, loss and hurt.
+
+Issues (anubandha)=the pain etc., which is a necessary concomitant of work.
+
+Loss (kshaya) is the expenditure of money (etc.,) accruing from performing a work.
+
+Hurt (himsā)=injury (trouble, annoyance, pain etc.,) that a work subjects creatures to.
+
+Daring (paurusha)=the boast of the person to be able to carry a work on to completion.
+
+A work done in such a heedless manner, from delusion (moha) or ignorance of the real Actor-ship of Parama-purusha, is called Tāmasa.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -265,6 +291,13 @@ means ignorance of अकर्तृत्वज्ञान explained in Bhash
 
 Slo Sloka ka ka 18.26
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those acts are said to be Thaamasik, which are undertaken only under delusion, without any consideration for the consequences, resulting in a huge loss, or injury (to oneself and / or to others) and beyond a person’s capacity to do that job.
+
+(Injury is pain caused to other living entities – humans and / or animals, while doing that kind of work. Capacity is individual limitations to do and complete that job as it was expected to be done. Delusion is to forget the Agency of the Supreme Lord Sriman-Narayana while doing that act, and also thinking that the body is the Soul).
+</details>
 </details>
 
 </div>
@@ -277,71 +310,59 @@ Slo Sloka ka ka 18.26
 ॥18.25॥ --,**अनुबन्धं** पश्चाद्भावि यत् वस्तु सः अनुबन्धः उच्यते  
 तं च अनुबन्धम्; **क्षयं** यस्मिन् कर्मणि क्रियमाणे शक्ति-क्षयः अर्थ-क्षयो वा स्यात् तं क्षयम्; **हिंसां** प्राणिबाधां च **अनपेक्ष्य च पौरुषं** पुरुषकारम् शक्नोमि  
 इदं कर्म समापयितुम् इत्य्-एवम् आत्म-सामर्थ्यम्; इत्य् एतानि अनुबन्धादीनि  
-अनपेक्ष्य पौरुषान्तानि **मोहात्** अविवेकतः **आरभ्यते कर्म यत्; तत् तामसं** तमो निर्वृत्तम् **उच्यते**॥  
-इदानीं कर्तृ-भेदः उच्यते --,
-</details>
+अनपेक्ष्य पौरुषान्तानि **मोहात्** अविवेकतः **आरभ्यते कर्म यत्; तत् तामसं** तमो निर्वृत्तम् **उच्यते**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.25॥ --,**अनुबन्धं** पश्चाद्भावि यत् वस्तु सः अनुबन्धः उच्यते तं च अनुबन्धम्; **क्षयं** यस्मिन् कर्मणि क्रियमाणे शक्तिक्षयः अर्थक्षयो वा स्यात् तं क्षयम्; **हिंसां** प्राणिबाधां च **अनपेक्ष्य च पौरुषं** पुरुषकारम् शक्नोमि इदं कर्म समापयितुम् इत्येवम् आत्मसामर्थ्यम्; इत्येतानि अनुबन्धादीनि अनपेक्ष्य पौरुषान्तानि **मोहात्** अविवेकतः **आरभ्यते कर्म यत्; तत् तामसं** तमोनिर्वृत्तम् **उच्यते**॥ इदानीं कर्तृभेदः उच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.25 Tat, that; karma, action; yat, which; is arabhyate, undertaken;
-mohat, out of delusion, non-discrimination; anapeksya, without
-consideration of; its anubandham, conseence, the result which accrues
-later; ksayam, loss-that losss which is incurred in the form of loss of
-energy or loss of wealth in the course of any action; himsam, harm,
-suffering to creatures; and paurusam, ability, prowess-one's own ability
-fest as, 'I shall be able to complete this task';-without consideration
-of these, from 'conseence' to 'ability', ucyate, is said to be; tamasam,
-born of tamas.
+18.25 Tat, that; karma, action; yat, which; is arabhyate, undertaken; mohat, out of delusion, non-discrimination; anapeksya, without consideration of; its anubandham, conseence, the result which accrues later; ksayam, loss-that losss which is incurred in the form of loss of energy or loss of wealth in the course of any action; himsam, harm, suffering to creatures; and paurusam, ability, prowess-one's own ability fest as, 'I shall be able to complete this task';-without consideration of these, from 'conseence' to 'ability', ucyate, is said to be; tamasam, born of tamas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.25॥ अनुबन्धको -- अन्तमें होनेवाला जो परिणाम है उसे अनुबन्ध कहते
-हैं; उसको; क्षयकोकर्मके करनेमें जो शक्तिका या धनका क्षय होता है उसको;
-हिंसाकोप्राणियोंकी पीड़ाको और पौरुषको -- अमुक कर्मको मैं समाप्त कर सकता
-हूँ ऐसी अपनी सामर्थ्यको; इस प्रकार अनुबन्धसे लेकर पौरुषतकके इन समस्त
-भावोंकी अपेक्षा न करके -- इनकी परवा न करके; जो धर्म मोहसे -- अज्ञानसे
-आरम्भ किया जाता है; वह तामस -- तमोगुणपूर्वक किया हुआ कहा जाता है।
+॥18.25॥ अनुबन्धको -- अन्तमें होनेवाला जो परिणाम है उसे अनुबन्ध कहते हैं; उसको; क्षयकोकर्मके करनेमें जो शक्तिका या धनका क्षय होता है उसको; हिंसाकोप्राणियोंकी पीड़ाको और पौरुषको -- अमुक कर्मको मैं समाप्त कर सकता हूँ ऐसी अपनी सामर्थ्यको; इस प्रकार अनुबन्धसे लेकर पौरुषतकके इन समस्त भावोंकी अपेक्षा न करके -- इनकी परवा न करके; जो धर्म मोहसे -- अज्ञानसे आरम्भ किया जाता है; वह तामस -- तमोगुणपूर्वक किया हुआ कहा जाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥18.25॥ संप्रति तामसं कर्मोदाहरति -- **अनुबन्धमित्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अऩुबन्दम् ऎऩ्बदु पिऩ्ऩाल् उण्डागुम् वस्तु ऎदुवो अदु अऩुबन्दम् ऎऩप्पडुगिऱदु। क्षयम् ऎऩ्बदु कर्मम् सॆय्युम् पॊऴुदु एऱ्पडुम् सक्तियिऩ् नष्ट्टमुम्, सॆल्वत्तिऩ् कुऱैवुम् आगुम्। पिराणिगळै हिंसित्तल्, ऒऩ्ऱैयुम् अबेक्षिक्कामल् ऎऩ्ऩुडैय पुरुष सामर्त्तियत्तिऩालेये इन्द कर्मत्तैच् चॆय्यमुडियुम् ऎऩ्ऱ तऩ्ऩुडैय सामर्त्तियम् आगिय अऩुबन् दम् मुदल् ऒऩ्ऱैयुम् अबेक्षिक्काद पुरुष सामर्त्तियम् वरै यिलुम् उळ्ळ इवैगळ् ऎल्लाम् अविवेगत्तिऩाल् उण्डाऩदु। अन्द अविवेगत्ताल् सॆय्युम् कर्मम् तमोगुणत्ताल् आऩदु ऎऩ्ऱु कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+इदानीं कर्तृ-भेदः उच्यते --,
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥18.25॥ अनुबध्यते ऽनेनेत्य् अनुबन्धः फलम्।  
-क्षयं शक्तेर् अर्थानां च नाशम्।
-हिंसां पर-पीडाम्।  
+क्षयं शक्तेर् अर्थानां च नाशम्। हिंसां पर-पीडाम्।  
 पौरुषं स्व-सामर्थ्यम्।  
-अनवेक्ष्यान् आलोच्य
-केवल-मोहाद् अविवेकतो यद् आरभ्यते कर्म तत्तामसमुदाहृतम्।
+अनवेक्ष्यान् आलोच्य केवल-मोहाद् अविवेकतो यद् आरभ्यते कर्म तत्तामसमुदाहृतम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.25॥ राजसं कर्मोदाहृत्य कर्मोदाहृत्य तामसं तद् आह -- अनुबन्धम् इति।
-अनुबध्यत इत्य् अनुबन्धः पश्चाद्भाविस्तु तं क्षयं शक्त्यर्थादेर् नाशं हिंसां
-प्राणिपीडां च पौरुषं
-पुरुषकारम् आरब्ध-समाप्ति-सामर्थ्यमित्य्  
-एतान्यनुबन्धादीन्यनवेक्ष्यापर्यालोच्य
-मोहाद् अविवेकाद्यत्कर्म प्रारभ्यते तत्तामसमुदाहृतम्।
+॥18.25॥ राजसं कर्मोदाहृत्य कर्मोदाहृत्य तामसं तद् आह -- अनुबन्धम् इति। अनुबध्यत इत्य् अनुबन्धः पश्चाद्भाविस्तु तं क्षयं शक्त्यर्थादेर् नाशं हिंसां प्राणिपीडां च पौरुषं पुरुषकारम् आरब्ध-समाप्ति-सामर्थ्यमित्य्  
+एतान्यनुबन्धादीन्यनवेक्ष्यापर्यालोच्य मोहाद् अविवेकाद्यत्कर्म प्रारभ्यते तत्तामसमुदाहृतम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.25॥ अनुबन्धेनेति।  
-अनुबन्धं पश्चाद् भाव्य-शुभं; क्षयं शरीर-सामर्थ्यस्य
-धनस्य सेनायाश् च नाशम्; हिंसां प्राणिपीडाम्; पौरुषम् आत्म-सामर्थ्यं
-चानवेक्ष्यापर्यालोच्य मोहात् केवलाविवेकाद् एवारभ्यते यत् कर्म यथा दुर्योधनेन
-युद्धं तत्-ताम-समुच्यते।
+अनुबन्धं पश्चाद् भाव्य-शुभं; क्षयं शरीर-सामर्थ्यस्य धनस्य सेनायाश् च नाशम्; हिंसां प्राणिपीडाम्; पौरुषम् आत्म-सामर्थ्यं चानवेक्ष्यापर्यालोच्य मोहात् केवलाविवेकाद् एवारभ्यते यत् कर्म यथा दुर्योधनेन युद्धं तत्-ताम-समुच्यते।
 </details>
 
 <details><summary>रामरायः - २५</summary>
@@ -397,6 +418,8 @@ born of tamas.
 <details><summary>Mahadeva Sastri</summary>
 
 The action which is undertaken from delusion, without regarding the consequence, loss, injury, and ability, that is declared to be Tâmasic.
+
+Loss: Loss of power and of wealth accruing from the action done. Injury: to living beings. Ability: one's own ability to complete the work.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -419,6 +442,16 @@ The action which is undertaken from delusion, without regarding the consequence,
 मोहाद् अविवेकात् यत्कर्मारभते तत्तामसं तमोगुणप्रधानैः निर्वृत्तमुच्यते ।  
 कर्मत्रैविध्यम् उक्त्वा कर्तृत्रैविध्यमाह—मुक्त इति त्रिभिः ।
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अनुबध्यत इत्यनुबन्धस्तं पश्चाद्भाविदुःखं क्षयं द्रव्यनाशं हिंसां परपीडां पौरुषं पुरुषकारमात्मनः कर्मसमापनसामर्थ्यं चानपेक्ष्याविचार्य यत्कर्म मोहादज्ञानविवेकादेवारभ्यते यथा दुर्योधनेन युद्धम्, तत्तामसमुच्यते ।  
+क्रमप्राप्तं कर्तृत्रैविध्यमाह त्रिभिः:— मुक्तसङ्गः फलाभिसंधिशून्यः; अनहंवादी कर्ताहमितिवदनशीलो न भवतीति, गर्वोक्तिहीन इति वा; धृतिरारब्धे कर्मणि यावत्समाप्त्यवर्जनीयदुःखधारणम्, यद्वा विघ्नायुपस्थितावपि प्रारब्धपरित्यागहेतुर्मनोवृत्तिविशेषो धैर्यं धृतिः, उद्युक्तचेतस्वमुत्साहः, ताभ्यां युक्तः; फलस्य सिद्ध्यसिद्ध्योर्हर्षविषादरूपविकारशून्यः, केवलशास्त्रप्रमाणप्रयुक्तो न फलरागेणेत्यर्थः । अत्र हेतुर्मुक्तसङ्ग इति । एतादृशः कर्ता सात्त्विकः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+अनुबन्धमिति । अनुबध्यत इत्यनुबन्धः । कर्मणि क्रियमाणे येन सम्बध्यते सोऽनुबन्धस्तमनवेक्ष्य कर्मनिमित्तां हिंसां पुरुषकारं वाऽनवेक्ष्य मोहादज्ञानादारभ्यते तत्तामसम् ।
 </details>
 </details>
 
@@ -437,9 +470,33 @@ The action which is undertaken from delusion, without regarding the consequence,
 ॥18.25॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+गुणभेदेन कर्मत्रैविध्यमुच्यते-ऽनियतं’ इति । तत्र नियतपदेन स्ववर्णाश्रमोचितमात्रमुच्यत इत्यन्यथाप्रतीतिनिरासायाह ॥ मयीति ॥ विष्णोः सर्वोत्तमत्वज्ञानपूर्वकं तद्भक्त्या तदर्पणबुद्ध्या क्रियमाणमेव कर्म नियतमित्यत्रोच्यते । न तु स्ववर्णाश्रमोचितत्वमात्रम् । कुतः? ’मयि सर्वाणि कर्माणि’ इति भगवत्सर्वोत्तमत्वज्ञानपुर्वकं तदर्पणबुद्ध्या कर्मकरणं विधाय ’ये मे मतमिदम्’ इति तस्य मोक्षाधनत्वोक्तेः । ’ये त्वेतत्’ इति तदकरणे प्रत्यवायस्य चोक्तेः । यत्करणे फलप्राप्तिः, यदकरणे प्रत्यवायः तस्यैव नियतत्वादिति भावः । भवतु भगवदर्पणबुद्ध्य क्रियमाणं कर्म नियतम् । तस्य भगवत्सर्वोत्तमत्वज्ञानादिपूर्वकत्वं कुतः मयि सर्वाणि कर्माणि इत्यत्र तदनुक्तेरित्यत आह ॥ अध्यात्मेति ॥ सर्वाधिके परमात्मनि चेतः अध्यात्मचेतः । अपेक्षिततया ज्ञायत इति सम्बद्ध्यते । भवेदेतत्, यद्यध्यात्मचेतसेति पदं भगवत्सर्वोत्तमत्वज्ञानार्थं स्यात् । तदेव कुत इत्यत आह ॥ ये त्विति ॥ मयि सर्वाणि इति श्लोकार्थानुवादरूपे ये तु सर्वाणि इत्यन्मिन् श्लोकेऽध्यात्मचेतसेति पदस्य ’मत्पराः’ इत्यादिना भगवत्सर्वोत्तमत्वज्ञानतत्स्मरणाद्यर्थतया व्यख्यातत्वात् भवेदेवैतत्पदं तदर्थमिति भावः । अहं परः सर्वोत्तमो येषां ते मत्पराः । न च वाच्यमेतच्छ्लोकस्य तच्छ्लोकानुवादरूपत्वं कुत इति । ’एवं सततयुक्ता ये ’ इत्यर्जुनेन प्रागुक्तप्रकारानुवादेन पृष्टस्य भगवतस्तथैव परिहारोक्तेर्युक्तत्वात् । समाख्यावशाच्च एतच्छ्लोकार्थानुवादित्वं विज्ञायते । किमेतन्नियतत्वं कर्मण एव सात्त्विकत्वे प्रयोजकमुत ज्ञानादीनामपीत्यत आह ॥ एवमिति ॥ भगवदर्पणादिकं चात्र द्रष्टव्यम् ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 That is called Tâmasa action which is begun through delusion without considering the consequence, the consequent loss, trouble to others, and ability on the part of self.
+
+V. Through delusion: through the presumption that he is the master of his own action and activity. (25.)
+
+A. The variety of actors according to Gunas is described as follows.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+अनुबन्धं क्षयं हिंसामनपेक्ष्य च पौरुषम् इत्यत्र अनुबन्धं सुन्दोप- सुन्दवत् अन्योन्यस्नेहं भस्मासुरवत् वरदातर्येव स्नेहं वा, क्षयं हिरण्या- क्षवत् लोकक्षयं, हिंसां जरासन्धवत् प्राणिहिंसां, पौरुषं दुर्योधनवत् स्वप्रतापम् अनपेक्ष्य ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** अनुबन्धमिति ॥ अनुबध्यत इति अनुबन्धः । तत् पश्चाद्भावि शुभाशुभं क्षयं वित्तस्य, हिंसां परपीडां पौरुषं पुरुषसामर्थ्यं च अनवेक्ष्य अपर्यालोच्य मोहाद् ‘अहमेव कर्ता’ इति मिथ्याज्ञानाद् यत् कर्मारभ्यते तत्ताम-समुच्यते ॥ २५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अनुबन्धं पश्चाद्भावि शुभम्। क्षयं देहसामर्थ्यस्य धनादेश्च नाशम्। हिंसां प्राणिपीडाम्। पौरुषम् आत्मसामर्थ्यम्। अनपेक्ष्य अनालोच्य। मोहात् केवलाविवेकादेव आरभ्यते यत् कर्म तत् तामसमुच्यते । कर्तृत्रैविध्यमाह - मुक्तेति त्रिभिः॥
 </details>
 </details>
 
@@ -466,17 +523,12 @@ That is called Tâmasa action which is begun through delusion without considerin
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.25॥ अनुबन्धो दुःखं तदविचार्य मोहाद्यत्कर्म प्रारभ्यते
-तत्तामसमुदाहृतम्।
+॥18.25॥ अनुबन्धो दुःखं तदविचार्य मोहाद्यत्कर्म प्रारभ्यते तत्तामसमुदाहृतम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.25॥ तामसं कर्माऽऽह -- अनुबन्धमिति। अनुबन्धम्; अनु कर्मकरणानन्तरं
-बन्धस्तज्जनितशुभाशुभफलरूपत्वं; क्षयं व्यर्थदेहात्मकमोक्षसाधनव्ययं;
-हिंसामात्मनः संसारपातनरूपां; पौरुषं पुरुषार्थमोक्षं चकारेण धर्ममपि
-अनवेक्ष्य अपर्यालोच्य मोहात् स्वसुखभोगभ्रमात् कर्म तामसं
-विपरीतफलात्मकमुदाहृतम्।
+॥18.25॥ तामसं कर्माऽऽह -- अनुबन्धमिति। अनुबन्धम्; अनु कर्मकरणानन्तरं बन्धस्तज्जनितशुभाशुभफलरूपत्वं; क्षयं व्यर्थदेहात्मकमोक्षसाधनव्ययं; हिंसामात्मनः संसारपातनरूपां; पौरुषं पुरुषार्थमोक्षं चकारेण धर्ममपि अनवेक्ष्य अपर्यालोच्य मोहात् स्वसुखभोगभ्रमात् कर्म तामसं विपरीतफलात्मकमुदाहृतम्।
 </details>
 </details>
 
@@ -486,10 +538,43 @@ That is called Tâmasa action which is begun through delusion without considerin
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.25॥ तामसं कर्माह **-- अनुबन्धमिति।** अनुबध्यत इत्यनुबन्धः
-पश्चाद्भाविशुभाशुभम्; क्षयं वित्तव्ययं; हिंसां परपीडां च; पौरुषं
-स्वसामर्थ्यं वा; अनवेक्ष्य अपर्यालोच्य केवलं मोहादेव यत्कर्मारभ्यते
-तत्तामसमुच्यते।
+॥18.25॥ तामसं कर्माह **-- अनुबन्धमिति।** अनुबध्यत इत्यनुबन्धः पश्चाद्भाविशुभाशुभम्; क्षयं वित्तव्ययं; हिंसां परपीडां च; पौरुषं स्वसामर्थ्यं वा; अनवेक्ष्य अपर्यालोच्य केवलं मोहादेव यत्कर्मारभ्यते तत्तामसमुच्यते।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/25_anubandha~N_xayam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+अनु कर्मानुष्ठानानन्तरम् आयत्यां भाविनं बन्धं राज-दस्यु-यम-दूतादिभिर् बन्धनं । क्षयं धर्म-ज्ञानाद्य्-अपचयम् । हिंसां स्वस्य नाशं च अनपेक्ष्यापर्यालोच्य पौरुषं व्यवहारिक-पुरुष-मात्र-कर्तव्यं कर्म मोहाद् अज्ञानाद् एव यद् आरभ्यते तत् तामसम् ॥२५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अनु कर्मानुष्ठानानन्तरम् बन्धं राज-दूत-यम-दूत-कृतम् । क्षयं धर्मादि-विनाशम् । हिंसां प्राणि-पीडाम् । पौरुषं सबलं चानवेक्ष्य यत् कर्म मोहाद् आरभ्यते तत् तामसम् ॥२५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/25_anubandha~N_xayam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तामसकर्माह-अनुबन्धमिति । कृते कर्मण्यनु पश्चाद्वध्यतेऽनिच्छयाऽपि कर्मफलभोगायापद्यते इत्यनुबन्धः दुःखविपाकादिस्तं, क्षयं द्रव्यबलादिनाशः(?शं), हिंसां प्राणिपीडां, पौरुषं स्वस्य कर्मनिर्वर्तनसामर्थ्यं च अनवेक्ष्य अपर्यालोच्य मोहात्सर्वकर्मसिद्धिहेतुपरमेश्वरायत्तत्वज्ञानाभावात् यत्कर्म आरभते तत्तामसमुदाहृतम् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अनुबन्धं पश्चाद्भावि अनर्थफलं क्षयं आत्मन एव नाशं हिंसां वा तेन जायमानां स्वपरपीडां पौरुषं आत्मनः शक्तिं वा अनपेक्ष्य अचिन्तयित्वा मोहात् अज्ञानात् यत्कर्म आरभ्यते तत्कर्म तामसमुच्यते ॥ २५ ॥
+</details>
 
 </details>
 
@@ -525,20 +610,41 @@ That is called Tâmasa action which is begun through delusion without considerin
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.25 अनुबन्धम् conseence; क्षयम् loss; हिंसाम् injury; अनपेक्ष्य
-without regard; च and; पौरुषम् (ones own) ability; मोहात् from delusion;
-आरभ्यते is undertaken; कर्म action; यत् which; तत् that; तामसम् Tamasic
-(dark); उच्यते is said.Commentary Tamasic acts cause harm to others. A Tamasic man reflects not at all whether he has the capacity to perform these useless actions; but continues to act blindly. With utter thoughtlessness he sets aside any reflection as to the difficulty of performing the action and what the result of it would be. He carries it on in his own egoistical manner. He does not discriminate between the good and the bad; or what is ones own and what belongs to another.Kshayam Loss of power and of wealth; resulting from the performance of an action.Himsa Injury to living beings.Paurusham Ones own ability or capacity to complete the work.Now listen to the characteristics that pertain to the pure agent. The Lord proceeds to deal with the distinction among the agents.
+18.25 अनुबन्धम् conseence; क्षयम् loss; हिंसाम् injury; अनपेक्ष्य without regard; च and; पौरुषम् (ones own) ability; मोहात् from delusion; आरभ्यते is undertaken; कर्म action; यत् which; तत् that; तामसम् Tamasic (dark); उच्यते is said.Commentary Tamasic acts cause harm to others. A Tamasic man reflects not at all whether he has the capacity to perform these useless actions; but continues to act blindly. With utter thoughtlessness he sets aside any reflection as to the difficulty of performing the action and what the result of it would be. He carries it on in his own egoistical manner. He does not discriminate between the good and the bad; or what is ones own and what belongs to another.Kshayam Loss of power and of wealth; resulting from the performance of an action.Himsa Injury to living beings.Paurusham Ones own ability or capacity to complete the work.Now listen to the characteristics that pertain to the pure agent. The Lord proceeds to deal with the distinction among the agents.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That action which is undertaken through delusion, without regard to consequence, loss, hurtfulness and capacity, is declared to be Tāmasika.
+
+Tāmasika action is being described: That action etc. That action which is undertaken through mere delusion, without regard to, without considering, consequence, lit., that which follows, i.e., the good or evil that would come in its wake; loss, expenditure of wealth; hurtfulness, injury to others; and capacity, one's own strength, is declared to be Tāmasika.
 </details>
 
 <details><summary>Telang</summary>
 
 The action is called dark, which is commenced through delusion, without regard to consequences, loss, injury, or strength.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That action which is undertaken from delusion, without regard to consequences, loss, injury (to others), and (one's own) power also, is said to be of the quality of passion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That action is declared to be Tâmasika which is undertaken through delusion, without heed to the consequence, loss (of power and wealth), injury (to others) and (one's own) ability.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The action undertaken from delusion, with-out regard to capacity and consequencesloss and injury to others--that is declared to be dark,(25)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The action undertaken from delusion, without regard to capacity and to consequences—loss and injury to others—that is declared to be dark. (25)
+
+** अनुबंधं** consequence; **क्षयं** loss; **हिंसाम्** injury ,**अनपेक्ष्य** without regarding; **च** and; **पौरुषं** exertion; **मोहात्** from delusion; **भारभ्यते** is begun; **कर्म** action; **यत्** which; **तत्** that; **तामसं** tâmasic; **उच्यते** is called.
 </details>
 </details>
 
@@ -549,57 +655,36 @@ The action is called dark, which is commenced through delusion, without regard t
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.25।। जो कर्म परिणाम, हानि, हिंसा और सामर्थ्यको न देखकर मोहपूर्वक
-आरम्भ किया जाता है, वह तामस कहा जाता है।
+॥18.25॥ जो कर्म परिणाम, हानि, हिंसा और सामर्थ्यको न देखकर मोहपूर्वक आरम्भ किया जाता है, वह तामस कहा जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.25।।***व्याख्या --***  **अनुबन्धम् --** जिसको फलकी कामना होती है;
-वह मनुष्य तो फलप्राप्तिके लिये विचारपूर्वक कर्म करता है; परन्तु तामस
-मनुष्यमें मूढ़ताकी प्रधानता होनेसे वह कर्म करनेमें विचार करता ही नहीं।
-इस कार्यको करनेसे मेरा तथा दूसरे प्राणियोंका अभी और परिणाममें कितना
-नुकसान होगा; कितना अहित होगा -- इस अनुबन्ध अर्थात् परिणामको न देखकर वह
-कार्य आरम्भ कर देता है।**क्षयम् --** इस कार्यको करनेसे अपने और दूसरोंके
-शरीरोंकी कितनी हानि होगी धन और समयका कितना खर्चा होगा इससे दुनियामें
-मेरा कितना अपमान; निन्दा; तिरस्कार आदि होगा; मेरा लोकपरलोक बिगड़ जायगा
-आदि नुकसानको न देखकर ही वह कार्य आरम्भ कर देता है।**हिंसाम् --** इस
-कर्मसे कितने जीवोंकी हत्या होगी कितने श्रेष्ठ व्यक्तियोंके सिद्धान्तों
-और मान्यताओंकी हत्या हो जायगी दूसरे मनुष्योंकी मनुष्यताकी कितनी भारी
-हिंसा हो जायगी अभीके और भावी जीवोंके शुद्ध भाव; आचरण; वेशभूषा; खानपान
-आदिकी कितनी भारी हिंसा हो जायगी इससे मेरा और दुनियाका कितना अधःपतन होगा
-आदि हिंसाको न देखकर ही वह कार्य आरम्भ कर देता है।**अनवेक्ष्य च पौरुषम्
---** इस कामको करनेकी मेरेमें कितनी योग्यता है; कितना बल; सामर्थ्य है
-मेरे पास कितना समय है; कितनी बुद्धि है; कितनी कला है; कितना ज्ञान है आदि
-अपने पौरुष(पुरुषार्थ) को न,देखकर ही वह कार्य आरम्भ कर देता
-है।**मोहादारभ्यते कर्म यत्तत्तामसमुच्यते --** तामस मनुष्य कर्म करते समय
-उसके परिणाम; उससे होनेवाले नुकसान; हिंसा और अपनी सामर्थ्यका कुछ भी विचार
-न करके; जब जैसा मनमें भाव आया; उसी समय बिना विवेकविचारके वैसा ही कर
-बैठता है। इस प्रकार किया गया कर्म तामस कहलाता है।  
+॥18.25॥***व्याख्या --***  **अनुबन्धम् --** जिसको फलकी कामना होती है; वह मनुष्य तो फलप्राप्तिके लिये विचारपूर्वक कर्म करता है; परन्तु तामस मनुष्यमें मूढ़ताकी प्रधानता होनेसे वह कर्म करनेमें विचार करता ही नहीं। इस कार्यको करनेसे मेरा तथा दूसरे प्राणियोंका अभी और परिणाममें कितना नुकसान होगा; कितना अहित होगा -- इस अनुबन्ध अर्थात् परिणामको न देखकर वह कार्य आरम्भ कर देता है।**क्षयम् --** इस कार्यको करनेसे अपने और दूसरोंके शरीरोंकी कितनी हानि होगी धन और समयका कितना खर्चा होगा इससे दुनियामें मेरा कितना अपमान; निन्दा; तिरस्कार आदि होगा; मेरा लोकपरलोक बिगड़ जायगा आदि नुकसानको न देखकर ही वह कार्य आरम्भ कर देता है।**हिंसाम् --** इस कर्मसे कितने जीवोंकी हत्या होगी कितने श्रेष्ठ व्यक्तियोंके सिद्धान्तों और मान्यताओंकी हत्या हो जायगी दूसरे मनुष्योंकी मनुष्यताकी कितनी भारी हिंसा हो जायगी अभीके और भावी जीवोंके शुद्ध भाव; आचरण; वेशभूषा; खानपान आदिकी कितनी भारी हिंसा हो जायगी इससे मेरा और दुनियाका कितना अधःपतन होगा आदि हिंसाको न देखकर ही वह कार्य आरम्भ कर देता है।**अनवेक्ष्य च पौरुषम् --** इस कामको करनेकी मेरेमें कितनी योग्यता है; कितना बल; सामर्थ्य है मेरे पास कितना समय है; कितनी बुद्धि है; कितनी कला है; कितना ज्ञान है आदि अपने पौरुष(पुरुषार्थ) को न,देखकर ही वह कार्य आरम्भ कर देता है।**मोहादारभ्यते कर्म यत्तत्तामसमुच्यते --** तामस मनुष्य कर्म करते समय उसके परिणाम; उससे होनेवाले नुकसान; हिंसा और अपनी सामर्थ्यका कुछ भी विचार न करके; जब जैसा मनमें भाव आया; उसी समय बिना विवेकविचारके वैसा ही कर बैठता है। इस प्रकार किया गया कर्म तामस कहलाता है।  
   
 ***सम्बन्ध --***  अब भगवान् सात्त्विक कर्ताके लक्षण बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.25।। तमोगुणी पुरुष कर्म प्रारम्भ करने के पूर्व इस बात का विचार ही
-नहीं करता कि उस कर्म का परिणाम (अनुबन्ध) क्या होगा तथा उसके करने में
-कितनी शारीरिक; आर्थिक आदि शक्तियों का क्षय अर्थात् ह्रास होगा। उसे इस
-बात की भी कोई चिन्ता नहीं होती कि उसके कर्म के कारण कितनी हिंसा हो रही
-है अथवा लोगों को कष्ट हो रहा है। ऐसे प्रमादी और उत्तरदायित्वहीन लोगों के
-कर्म मोहवश अर्थात् किसी भ्रान्त धारणा और हीन उद्देश्य से प्रेरित होते
-हैं। उदाहरणार्थ; मद्यपान; दुसाहसपूर्ण द्यूत; भ्रष्टाचार आदि ये सब तामस
-कर्म हैं। ऐसे कर्मों के कर्ता केवल क्षणभर के वैषयिक सुख की संवेदना ही
-चाहते हैं। राजस कर्म के निराशा और दुखरूप फल को प्राप्त होने में कुछ काल
-की आवश्यकता होती है; परन्तु तामस कर्म का दुखरूप फल तत्काल ही प्राप्त
-होता है। जबकि सात्त्विक कर्म का फल सदैव आनन्द ही होता है। आगामी श्लोकों
-में; भगवान् श्रीकृष्ण तीन प्रकार के कर्ताओं का वर्णन करते हैं
+॥18.25॥ तमोगुणी पुरुष कर्म प्रारम्भ करने के पूर्व इस बात का विचार ही नहीं करता कि उस कर्म का परिणाम (अनुबन्ध) क्या होगा तथा उसके करने में कितनी शारीरिक; आर्थिक आदि शक्तियों का क्षय अर्थात् ह्रास होगा। उसे इस बात की भी कोई चिन्ता नहीं होती कि उसके कर्म के कारण कितनी हिंसा हो रही है अथवा लोगों को कष्ट हो रहा है। ऐसे प्रमादी और उत्तरदायित्वहीन लोगों के कर्म मोहवश अर्थात् किसी भ्रान्त धारणा और हीन उद्देश्य से प्रेरित होते हैं। उदाहरणार्थ; मद्यपान; दुसाहसपूर्ण द्यूत; भ्रष्टाचार आदि ये सब तामस कर्म हैं। ऐसे कर्मों के कर्ता केवल क्षणभर के वैषयिक सुख की संवेदना ही चाहते हैं। राजस कर्म के निराशा और दुखरूप फल को प्राप्त होने में कुछ काल की आवश्यकता होती है; परन्तु तामस कर्म का दुखरूप फल तत्काल ही प्राप्त होता है। जबकि सात्त्विक कर्म का फल सदैव आनन्द ही होता है। आगामी श्लोकों में; भगवान् श्रीकृष्ण तीन प्रकार के कर्ताओं का वर्णन करते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.25।। जो कर्म परिणाम, हानि, हिंसा और सार्मथ्य (पौरुषम्) का विचार न
-करके केवल मोहवश आरम्भ किया जाता है, वह कर्म तामस कहलाता है।।
+॥18.25॥ जो कर्म परिणाम, हानि, हिंसा और सार्मथ्य (पौरुषम्) का विचार न करके केवल मोहवश आरम्भ किया जाता है, वह कर्म तामस कहलाता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जो कर्म परिणाम, हानि, हिंसा और सामर्थ्यको न विचारकर केवल अज्ञानसे आरम्भ किया जाता है, वह तामस कहा जाता हे[३]॥२५॥
+
+[३]:किसी भी कर्मका आरम्भ करनेसे पहले अपनी बुद्धिसे विचार करके जो यह सोच लेना है कि अमुक कर्म करनेसे उसका भावी परिणाम अमुक प्रकारसे सुखकी प्राप्ति या अमुक प्रकारसे दुःखकी प्राप्ति होगा, यह उसके अनुबन्धका यानी परिणामका विचार करना है तथा जो यह सोचना है कि अमुक कर्ममें इतना धन व्यय करना पड़ेगा, इतने बलका प्रयोग करना पड़ेगा, इतना समय लगेगा, अमुक अंशमें धर्मकी हानि होगी और अमुक-अमुक प्रकारकी दूसरी हानियाँ होंगी—यह क्षयका यानी हानिका विचार करना है और जो यह सोचना है कि अमुक कर्मके करनेसे अमुक मनुष्योंको या अन्य प्राणियोंको अमुक प्रकारसे इतना कष्ट पहुँचेगा, अमुक मनुष्योंका या अन्य प्राणियोंका जीवन नष्ट होगा—यह हिंसाका विचार करना है। इसी तरह जो यह सोचना है कि अमुक कर्म करनेके लिये इतने सामर्थ्यकी आवश्यकता है, अतः इसे पूरा करनेकी सामर्थ्य हममें है या नहीं—यह पौरुषका यानी सामर्थ्यका विचार करना है। इस तरह परिणाम, हानि, हिंसा और पौरुष—इन चारोंका या चारोंमेंसे किसी एकका विचार न करके केवल मोहसे कर्मका आरम्भ करना ही तामस कर्म है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.25॥ जो कर्म सामर्थय का, परिणाम का, हानि और हिंसा का ध्यान न करते हुये मोह द्वारा आरम्भ किया गया है, जो कर्म तामसिक कहलाता है ।
 </details>
 </details>
 

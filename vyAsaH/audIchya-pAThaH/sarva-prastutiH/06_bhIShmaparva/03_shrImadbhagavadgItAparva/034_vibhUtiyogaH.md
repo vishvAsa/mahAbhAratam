@@ -27,353 +27,292 @@ title_full = "034 (श्रीमद्भगवद्\u200cगीताया�
 श्रीभगवानुवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.1" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/01_shrI_bhagavAnuvAc.md">
 
-भूय एव महाबाहो शृणु मे परमं वचः।  
-_यत्तेऽहं प्रीयमाणाय_ ६_ वक्ष्यामि हितकाम्यया ॥ १ ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.1 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+भूय एव महाबाहो  
+**श्रृणु** मे परमं वचः।  
+यत्तेऽहं प्रीयमाणाय  
+**वक्ष्यामि** हित-काम्यया॥10.1॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/01_shrI_bhagavAnuvAc/)
 
-"The Holy One said, 'Once more still, O mighty-armed one, listen to my supernal words which, from desire of (thy) good, I say unto thee that wouldst be pleased (therewith).
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/01_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/01_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/01_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/01_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.2" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/02_na_me.md">
 
-भूय एव महाबाहो शृणु मे परमं वचः।  
-_यत्तेऽहं प्रीयमाणाय_ ६_ वक्ष्यामि हितकाम्यया ॥ १ ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.2 …{Loading}…</h2></summary>
+
+**न** मे **विदुः** सुरगणाः  
+**प्रभवं** न महर्षयः।  
+अहम् आदिर् हि देवानां  
+महर्षीणां च सर्वशः॥10.2॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_श्रीभगवान् बोले—_ हे महाबाहो! फिर भी मेरे परम रहस्य और प्रभावयुक्त वचनको सुन,[१] जिसे मैं तुझ अतिशय प्रेम रखनेवालेके लिये हितकी इच्छासे कहूँगा॥१॥  
-सम्बन्ध—पहले श्लोकमें भगवान्‌ने जिस विषयपर कहनेकी प्रतिज्ञा की है, उसका वर्णन आरम्भ करते हुए वे पहले पाँच श्लोकोंमें योगशब्दवाच्य प्रभावका और अपनी विभूतिका संक्षिप्त वर्णन करते हैं—
-
-[१]:इस कथनसे अर्जुनने यह भाव दिखलाया है कि जिस निर्गुण परमात्माको ‘परम ब्रह्म’ कहते हैं, वे आपके ही स्वरूप हैं तथा आपका जो नित्यधाम है, वह भी सच्चिदानन्दमय दिव्य और आपसे अभिन्न होनेके कारण आपका ही स्वरूप है तथा आपके नाम, गुण, प्रभाव, लीला और स्वरूपोंके श्रवण, मनन और कीर्तन आदि सबको सर्वथा परम पवित्र करनेवाले हैं; इसलिये आप ‘परम पवित्र’ हैं।
-</details>
-
-[१]:इस अध्यायमें भगवान्‌ने अपने गुण, प्रभाव और तत्त्वका रहस्य समझानेके लिये जो उपदेश दिया है, वही ‘परम वचन’ है और उसे फिरसे सुननेके लिये कहकर भगवान्‌ने यह भाव दिखलाया है कि मेरी भक्तिका तत्त्व अत्यन्त ही गहन है; अतः उसे बार-बार सुनना परम आवश्यक समझकर बड़ी सावधानीके साथ श्रद्धा और प्रेमपूर्वक सुनना चाहिये।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सप्तमे त्वम्पदवाच्योऽर्थो निरूपितः? तदुपासनाच्च क्रममुक्तिरित्यष्टमे प्रोक्तम् । नवमे तत्पदलक्ष्यार्थ उक्तस्तत्प्राप्तये च विश्वतोमुखं सर्वत्र भगवद्भावभावनात्मकं भगवद्भजनमुक्तम्? तद्रागद्वेषकलुषितमनसामशक्यमिति मन्वानो भगवांस्तत्सिद्धये स्वविभूतीः केषुचिदेव पदार्थेषु भगवद्बुद्धिविधानार्थास्तावद्दर्शयति दशमे। तत्फलभूतं विश्वतोमुखस्योपासनं तेन च विश्वरूपदर्शनमेकादशे। द्वादशे पुनस्तत्पदलक्ष्यस्याव्यक्तस्योपासनं तदुपासकलक्षणानि चोक्त्वा उपासनाकाण्डं तत्पदार्थशोधनार्थं समापयिष्यति तत्र वात्सल्यात्स्वयमेव श्रीभगवानुवाच -- भूय एवेति। हे महाबाहो ! भूयः प्रागुक्तमपि पुनर्मे परमं निरतिशयवस्तुनः प्रकाशकं वचः शृणु। प्रीयमाणाय अमृतपानादिवन्मद्वचनात्प्रीतिमनुभवते वक्ष्यामि। हितकाम्यया तव हितेच्छया ॥१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_न मे विदुः सुरगणाः_ २_ प्रभवं न महर्षयः_ ३_।_  
-अहमादिर्हि देवानां महर्षीणां च सर्वशः ॥ २ ॥
-
-[४]:भगवान्‌का अपने अतुलनीय प्रभावसे जगत्‌का सृजन, पालन और संहार करनेके लिये ब्रह्मा, विष्णु और रुद्रके रूपमें; दुष्टोंके विनाश, धर्मके संस्थापन तथा नाना प्रकारकी लीलाओंके द्वारा जगत्‌के प्राणियोंके उद्धारके लिये श्रीराम, श्रीकृष्ण आदि दिव्य अवतारोंके रूपमें; भक्तोंको दर्शन देकर उन्हें कृतार्थ करनेके लिये उनके इच्छानुरूप नाना रूपोंमें तथा लीलावैचित्र्यकी अनन्त धारा प्रवाहित करनेके लिये समस्त विश्वके रूपमें जो प्रकट होना है—उसीका वाचक यहाँ ‘प्रभव’ शब्द है। उसे देवसमुदाय और महर्षिलोग नहीं जानते, इस कथनसे भगवान्‌ने यह भाव दिखलाया है कि मैं किस-किस समय किन-किन रूपोंमें किन-किन हेतुओंसे किस प्रकार प्रकट होता हूँ—इसके रहस्यको साधारण मनुष्योंकी तो बात ही क्या है, अतीन्द्रिय विषयोंको समझनेमें समर्थ देवता और महर्षिलोग भी यथार्थरूपसे नहीं जानते।
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/02_na_me/)
 
-_न मे विदुः सुरगणाः_ २_ प्रभवं न महर्षयः_ ३_।_  
-अहमादिर्हि देवानां महर्षीणां च सर्वशः ॥ २ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/02_na_me.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/02_na_me.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/02_na_me.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/02_na_me.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.3" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim.md">
 
-मेरी उत्पत्तिको अर्थात् लीलासे प्रकट होनेको न देवतालोग जानते हैं और न महर्षिजन ही जानते हैं,[४] क्योंकि मैं सब प्रकारसे देवताओंका और महर्षियोंका भी आदिकारण हूँ[५]॥२॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.3 …{Loading}…</h2></summary>
+
+यो माम् **अजम्** अनादिं च  
+**वेत्ति** लोक-महेश्वरम्।  
+असम्मूढः स मर्त्येषु  
+**सर्वपापैः प्रमुच्यते**॥10.3॥
+
 </details>
 
-[५]:इस कथनसे भगवान्‌ने यह भाव दिखलाया है कि जिन देवता और महर्षियोंसे इस सारे जगत्‌की उत्पत्ति हुई है, वे सब मुझसे ही उत्पन्न हुए हैं; उनका निमित्त और उपादान कारण मैं ही हूँ और उनमें जो विद्या, बुद्धि, शक्ति, तेज आदि प्रभाव हैं—वे सब भी उन्हें मुझसे ही मिलते हैं।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-दुर्ज्ञेयत्वाच्च मत्स्वरूपस्याहं त्वां ब्रवीमीत्याह -- न मे इति। प्रभवं प्रकृष्टं भवमैश्वर्यं वियदादिसृष्टिसामर्थ्यं न विदुः। तत्र हेतुः -- अहमिति। अयं भावः -- देहोत्पत्त्यनन्तरं हि देवादीनां बुद्ध्यादिलाभो न चार्वाचीनैर्बुद्ध्यादिभिः स्वोत्पत्तिप्राक्कालीनोऽर्थः परिच्छेत्तुं शक्यत इति। पदार्थः स्पष्टः ॥२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यो मामजमनादिं च वेत्ति लोकमहेश्वरम्।  
-असम्मूढः स मर्त्येषु सर्वपापैः प्रमुच्यते ॥ ३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim/)
 
-The hosts of gods know not my origin, nor the great Rishis, since I am, in every way, the source of the gods and the great Rishis.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.4" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/04_buddhirjnAnamasam.md">
 
-यो मामजमनादिं च वेत्ति लोकमहेश्वरम्।  
-असम्मूढः स मर्त्येषु सर्वपापैः प्रमुच्यते ॥ ३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.4 …{Loading}…</h2></summary>
+
+बुद्धिर् ज्ञानम् असंमोहः  
+क्षमा सत्यं दमः शमः।  
+सुखं दुःखं भवोऽभावो  
+भयं चाभयम् एव च +++(भवन्ति मत्तः)+++॥10.4॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो मुझको अजन्मा अर्थात् वास्तवमें जन्मरहित, अनादि और लोकोंका महान् ईश्वर तत्त्वसे जानता है,[६] वह मनुष्योंमें ज्ञानवान् पुरुष सम्पूर्ण पापोंसे मुक्त हो जाता है॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-कस्तर्हि त्वां वेत्तीत्यत आह -- य इति। योऽसम्मूढः स मां वेत्ति। स एव च सर्वपापैः प्रमुच्यत इति सम्बन्धः। जडाजडयोर्बुद्ध्यात्मनोरेकीभावेनान्योन्याध्यासलक्षणेन मूढः सम्मूढस्तद्विपरीतोऽसम्मूढस्तत्त्वज्ञानेन बाधिताध्यासः स एवात्मवित्त्वादितरस्य जनिमनुभवन् मां प्रत्यगात्मानं लोकमहेश्वरमनादिम् आदिः कारणं तच्छून्यमत एवाजमजातं वेत्ति स सर्वैः कृतैः क्रियमाणैर्वा पापैः प्रमुच्यते मर्त्येषु मध्ये ॥३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_बुद्धिर् ज्ञानम् असम्मोहः_ ७ ८ ९_ क्षमा सत्यं दमः शमः।_  
-सुखं दुःखं भवोऽभावो भयं चाभयमेव च ॥ ४ ॥  
-_अहिंसा_ १_ समता_ २_ तुष्टिस्तपो_ ३_ दानं यशोऽयशः।_  
-भवन्ति भावा भूतानां मत्त एव पृथग्विधाः ॥ ५ ॥
-
-[४_४]:बुरा चाहना, बुरा करना, धनादि हर लेना, अपमान करना, आघात पहुँचाना, कड़ी जबान कहना या गाली देना, निन्दा या चुगली करना, आग लगाना, विष देना, मार डालना और प्रत्यक्ष या अप्रत्यक्षमें क्षति पहुँचाना आदि जितने भी अपराध हैं, इनमेंसे एक या अधिक किसी प्रकारका भी अपराध करनेवाला कोई भी प्राणी क्यों न हो, अपनेमें बदला लेनेका पूरा सामर्थ्य रहनेपर भी उससे उस अपराधका किसी प्रकार भी बदला लेनेकी इच्छाका सर्वथा त्याग कर देना और उस अपराधके कारण उसे इस लोक या परलोकमें कोई भी दण्ड न मिले—ऐसा भाव होना ‘क्षमा’ है।
-
-[७]:कर्तव्य-अकर्तव्य, ग्राह्य-अग्राह्य और भले-बुरे आदिका निर्णय करके निश्चय करनेवाली जो वृत्ति है, उसे ‘बुद्धि’ कहते हैं।
-
-[८]:किसी भी पदार्थको यथार्थ जान लेना ‘ज्ञान’ है; यहाँ ‘ज्ञान’ शब्द साधारण ज्ञानसे लेकर भगवान्‌के स्वरूपज्ञानतक सभी प्रकारके ज्ञानका वाचक है।
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/04_buddhirjnAnamasam/)
 
-He that knoweth me as the Supreme Lord of the worlds, without birth and beginning, (he), undeluded among mortals, is free from all sins.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/04_buddhirjnAnamasam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/04_buddhirjnAnamasam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/04_buddhirjnAnamasam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/04_buddhirjnAnamasam.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.5" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA.md">
 
-_बुद्धिर्ज्ञानमसम्मोहः_ ७ ८ ९_ क्षमा सत्यं दमः शमः।_  
-सुखं दुःखं भवोऽभावो भयं चाभयमेव च ॥ ४ ॥  
-_अहिंसा_ १_ समता_ २_ तुष्टिस्तपो_ ३_ दानं यशोऽयशः।_  
-भवन्ति भावा भूतानां मत्त एव पृथग्विधाः ॥ ५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.5 …{Loading}…</h2></summary>
+
+अहिंसा समता तुष्टिस्  
+तपो दानं यशोऽयशः।  
+**भवन्ति भावा** भूतानां  
+**मत्त एव** पृथग्विधाः॥10.5॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-निश्चय करनेकी शक्ति यथार्थ ज्ञान, असम्मूढता, क्षमा,[४_४] सत्य,[५_४] इन्द्रियोंका वशमें करना, मनका निग्रह तथा सुख-दुःख,[६] उत्पत्ति-प्रलय और भय-अभय[७] तथा अहिंसा, समता, संतोष तप,[८] दान,[९] कीर्ति और अपकीर्ति—ऐसे ये प्राणियोंके नाना प्रकारके भाव मुझसे ही होते हैं[१०]॥४-५॥
-
-[८]:स्वधर्म-पालनके लिये कष्ट सहन करना ‘तप’ है।
-</details>
-
-[१०]:इस कथनसे भगवान्‌ने यह भाव दिखलाया है कि विभिन्न प्राणियोंके उनकी प्रकृतिके अनुसार उपर्युक्त प्रकारके जितने भी विभिन्न भाव होते हैं, वे सब मुझसे ही होते हैं, अर्थात् वे सब मेरी ही सहायता, शक्ति और सत्तासे होते हैं।
-
-[५_४]:इन्द्रिय और अन्तःकरणद्वारा जो बात जिस रूपमें देखी, सुनी और अनुभव की गयी हो, ठीक उसी रूपमें दूसरेको समझानेके उद्देश्यसे हितकर प्रिय शब्दोंमें उसको प्रकट करना ‘सत्य’ है।
-
-[९]:अपने स्वत्वको दूसरोंके हितके लिये वितरण करना ‘दान’ है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-मम महेश्वरत्वादेव मत्तो बुद्ध्यादयो भवन्तीत्याह -- बुद्धिरिति। बुद्धिरन्तःकरणस्य सूक्ष्मार्थावबोधने सामर्थ्यम्? ज्ञानमात्मानात्मादिपदार्थावबोधः। असम्मोहः प्रत्युत्पन्नेषु बोद्धव्येष्वव्याकुलतया विवेकपूर्विका प्रतिपत्तिः। क्षमा आकृष्टस्य ताडितस्य वाऽविकृतचित्तता। सत्यं प्रमाणेनावगतस्यार्थस्य यथार्थत्वेन भाषणम्। दमो बाह्येन्द्रियनियमः। शमो मनोनिग्रहः। सुखमाह्लादः। दुःखं तापः। भव उत्पत्तिः। भावः सत्ता अभावस्तद्विपर्ययः। भयं त्रासः। अभयमेव च तद्विपरीतम् ॥४॥
-
-अहिंसा प्राणिनामपीडा। समता मित्रामित्रादौ समचित्तता। तुष्टिः सन्तोषो लब्धे पर्याप्तबुद्धिः। तप इन्द्रियसंयमपूर्वकं शरीरपीडनम्। दानं यथाशक्ति संविभागः। यशो धर्मनिमित्ता कीर्तिः। अयशोऽधर्मनिमित्ता अकीर्तिः। एते बुद्ध्यादयो विंशतिर्भावा मत्त एव प्राणिनां भवन्ति। पृथग्विधाः प्रत्येकं नानाप्रकाराः। तत उत्तमगुणलाभायाहमेव त्वया शरणीकरणीय इति भावः ॥५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_महर्षयः सप्त पूर्वे चत्वारो_ ११_ मनवस्तथा।_  
-मद्भावा मानसा जाता येषां लोक इमाः प्रजाः ॥ ६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA/)
 
-_महर्षयः सप्त पूर्वे चत्वारो_ ११_ मनवस्तथा।_  
-मद्भावा मानसा जाता येषां लोक इमाः प्रजाः ॥ ६ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.6" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/06_maharShayaH_sapta.md">
 
-सात महर्षिजन,[१] चार उनसे भी पूर्वमें होनेवाले सनकादि तथा स्वायम्भुव आदि चौदह मनु[२]—ये मुझमें भाववाले सब-के-सब मेरे संकल्पसे उत्पन्न हुए हैं[१], जिनकी संसारमें यह सम्पूर्ण प्रजा है॥६॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.6 …{Loading}…</h2></summary>
 
-[१]:देवर्षि नारद, असित, देवल और व्यास—ये चारों ही भगवान्‌के यथार्थ तत्त्वको जाननेवाले, उनके महान् प्रेमी भक्त और परम ज्ञानी महर्षि हैं। ये अपने कालके बहुत ही सम्मान्य तथा महान् सत्यवादी महापुरुष माने जाते हैं, इसीसे इनके नाम खास तौरपर गिनाये गये हैं और भगवान्‌की महिमा तो ये नित्य ही गाया करते हैं। इनके जीवनका प्रधान कार्य है भगवान्‌की महिमाका ही विस्तार करना। महाभारतमें भी इनके तथा अन्यान्य ऋषि-महर्षियोंके भगवान्‌की महिमा गानेके कई प्रसंग आये हैं।
+महर्षयः सप्त पूर्वे  
+चत्वारो मनवस् तथा।  
+मद्भावा, **मानसा जाता**  
+येषां लोक इमाः प्रजाः॥10.6॥
+
 </details>
 
-[२]:‘सुरगणाः’ पद एकादश रुद्र, आठ वसु, बारह आदित्य, प्रजापति, उनचास मरुद्‌गण, अश्विनीकुमार और इन्द्र आदि जितने भी शास्त्रीय देवताओंके समुदाय हैं—उन सबका वाचक है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एतदेव शिष्टाचारप्रदर्शनेन द्रढयति -- महर्षय इति। सप्त भृग्वाद्याश्चत्वारः सनकादयश्च पूर्वे प्रसिद्धा महर्षय इति सम्बन्धः। तथा मनवश्चतुदर्श प्रसिद्धाः। ते सर्वे मानसा हिरण्यगर्भरूपस्य मम मनस एवोद्भूता अयोनिजा जाता उत्पन्नाः। इमाः प्रजाश्चतुर्विधा अयं लोकश्च तदाधारभूतः तदुभयं येषां यत्सम्बन्धि सन्ततिर्येषां सन्ततिरित्यर्थः। यद्वा येषामिति षष्ठी पञ्चम्यर्थे। येभ्य इमाः प्रजा अयं लोकश्च जाता इत्यर्थः। तेऽपि मद्भावा मय्येव भावो मनो येषां ते। प्रसिद्धमहिमानोऽप्येते यतो मामेवोपासतेऽतस्त्वमपि मामुपास्वेति भावः ॥६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः।  
-_सोऽविकम्पेन योगेन_ २_ युज्यते नात्र संशयः ॥ ७ ॥_
-
-[५_७]:इस प्रकार समस्त जगत् भगवान्‌की ही रचना है और सब उन्हींके एक अंशमें स्थित हैं। इसलिये जगत्‌में जो भी वस्तु शक्तिसम्पन्न प्रतीत हो, जहाँ भी कुछ विशेषता दिखलायी दे, उसे—अथवा समस्त जगत्‌को ही भगवान्‌की विभूति अर्थात् उन्हींका स्वरूप समझना एवं उपर्युक्त प्रकारसे भगवान्‌को समस्त जगत्‌के कर्ता-हर्ता, सर्वशक्तिमान्, सर्वेश्वर, सर्वाधार, परम दयालु, सबके सुहृद् और सर्वान्तर्यामी मानना—यही ‘भगवान्‌की विभूति और योगको तत्त्वसे जानना’ है।
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/06_maharShayaH_sapta/)
 
-Intelligence, knowledge, the absence of delusion, forgiveness, truth, self-restraint, and tranquillity, pleasure, pain, birth, death, fear, and also security, abstention from harm, evenness of mind, contentment, ascetic austerities, gift, fame, infamy, these several attributes of creatures arise from me.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/06_maharShayaH_sapta.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/06_maharShayaH_sapta.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/06_maharShayaH_sapta.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/06_maharShayaH_sapta.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.7" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md">
 
-एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः।  
-_सोऽविकम्पेन योगेन_ २_ युज्यते नात्र संशयः ॥ ७ ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.7 …{Loading}…</h2></summary>
+
+एतां **विभूतिं** योगं च  
+मम यो **वेत्ति** तत्त्वतः।  
+सो ऽविकम्पेन **योगेन**  
+**युज्यते** नात्र संशयः॥10.7॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो पुरुष मेरी इस परमैश्वर्यरूप विभूतिको[३] और योगशक्तिको[४_७] तत्त्वसे जानता है,[५_७] वह निश्चल भक्तियोगसे युक्त हो जाता है—इसमें कुछ भी संशय नहीं है॥७॥  
-सम्बन्ध—भगवान्‌के प्रभाव और विभूतियोंके ज्ञानका फल अविचल भक्तियोगकी प्राप्ति बतलायी गयी, अब दो श्लोकोंमें उस भक्तियोगकी प्राप्तिका क्रम बतलाते हैं—
-
-[३]:पूर्वश्लोकमें जिसे बुद्धियोग कहा गया है; जिसके द्वारा प्रभाव और महिमा आदिके सहित निर्गुण-निराकारतत्त्वका तथा लीला, रहस्य, महत्त्व और प्रभाव आदिके सहित सगुण-निराकार और साकारतत्त्वका स्वरूप भलीभाँति जाना जाता है, ऐसे संशय, विपर्यय आदि दोषोंसे रहित ‘दिव्य बोध’ का वाचक यहाँ ‘भास्वता’ विशेषणके सहित ‘ज्ञानदीपेन’ पद है।
-
-[३]:इससे अर्जुन यह भाव दिखलाते हैं कि आपके वचनोंमें ऐसी माधुरी भरी है, उनसे आनन्दकी वह सुधाधारा बह रही है, जिसका पान करते-करते मन कभी अघाता ही नहीं। इस दिव्य अमृतका जितना ही पान किया जाता है, उतनी ही उसकी प्यास बढ़ती जा रही है। मन करता है कि यह अमृतमय रस निरन्तर ही पीता रहूँ।
-</details>
-
-[४_७]:भगवान्‌की जो अलौकिक शक्ति है, जिसे देवता और महर्षिगण भी पूर्णरूपसे नहीं जानते (गीता १०।२, ३); जिसके कारण स्वयं सात्त्विक, राजस और तामस भावोंके अभिन्न-निमित्तोपादान कारण होनेपर भी भगवान् सदा उनसे न्यारे बने रहते हैं और यह कहा जाता है कि ‘न तो वे भाव भगवान्‌में हैं और न भगवान् ही उनमें हैं’ (गीता ७।१२); जिस शक्तिसे सम्पूर्ण जगत्‌की उत्पत्ति, स्थिति और संहार आदि समस्त कर्म करते हुए भगवान् सम्पूर्ण जगत्‌को नियममें चलाते हैं; जिसके कारण वे समस्त लोकोंके महान् ईश्वर, समस्त भूतोंके सुहृद्, समस्त यज्ञादिके भोक्ता, सर्वाधार और सर्वशक्तिमान् हैं; जिस शक्तिसे भगवान् इस समस्त जगत्‌को अपने एक अंशमें धारण किये हुए हैं (गीता १०।४२) और युग-युगमें अपने इच्छानुसार विभिन्न कार्योंके लिये अनेक रूप धारण करते हैं तथा सब कुछ करते हुए भी समस्त कर्मोंसे, सम्पूर्ण जगत्‌से एवं जन्मादि समस्त विकारोंसे सर्वथा निर्लेप रहते हैं और गीताके नवम अध्यायके पाँचवें श्लोकमें जिसको ‘ऐश्वर्य योग’ कहा गया है—उस अद्भुत शक्ति (प्रभाव)-का वाचक यहाँ ‘योग’ शब्द है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-उपास्तावधिकारिणमाह -- एतामिति। एतां वक्ष्यमाणां विभूतिं योगं च विश्वतोमुखे भगवति मनःसमाधानं यस्तत्त्वतो वेत्ति सम्यगनुष्ठातुं ज्ञातुं च समर्थो भवति सोऽविकम्पेनाचलेन निर्विकल्पकेन षष्ठाध्यायोक्तेन योगेन मद्विषयेण समाधिना युज्यते, ततश्च कृतकृत्यो भवति। नात्र संशय इति प्रवृत्त्यतिशयार्थमुच्यते। भगवद्वचसि संशयासम्भवात् ॥७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते।  
-इति मत्वा भजन्ते मां बुधा भावसमन्विताः ॥ ८ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim/)
 
-The Seven great Rishis, the four Maharishis before (them), and the Manus, partaking of my nature, were born from my mind, of whom in this world are these offsprings. He that knoweth truly this pre-eminence and mystic power of mine, becometh possessed of unswerving devotion. Of this (there is) no doubt. I am the origin of all things, from me all things proceed. Thinking thus, the wise, endued with my nature, worship me. Their hearts on me, their lives devoted to me, instructing one another, and gloryfying me they are ever contented and happy.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.8" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya.md">
 
-अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते।  
-इति मत्वा भजन्ते मां बुधा भावसमन्विताः ॥ ८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.8 …{Loading}…</h2></summary>
+
+अहं सर्वस्य प्रभवो  
+**मत्तः सर्वं प्रवर्तते**।  
+इति मत्वा भजन्ते मां  
+बुधा भाव-समन्विताः॥10.8॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं वासुदेव ही सम्पूर्ण जगत्‌की उत्पत्तिका कारण हूँ और मुझसे ही सब जगत् चेष्टा करता है—इस प्रकार समझकर[१_८] श्रद्धा और भक्तिसे युक्त बुद्धिमान् भक्तजन मुझ परमेश्वरको ही निरन्तर भजते हैं[२_८]॥८॥
-</details>
-
-[१_८]:किसी भी प्राणीको किसी भी समय किसी भी प्रकारसे मन, वाणी या शरीरके द्वारा जरा भी कष्ट न पहुँचानेके भावको ‘अहिंसा’ कहते हैं।
-
-[२_८]:सुख-दुःख, लाभ-हानि, जय-पराजय, निन्दा-स्तुति, मान-अपमान, मित्र-शत्रु आदि जितने भी क्रिया, पदार्थ और घटना आदि विषमताके हेतु माने जाते हैं, उन सबमें निरन्तर राग-द्वेषरहित समबुद्धि रहनेके भावको ‘समता’ कहते हैं।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-उपासनास्वरूपमाह द्वाभ्याम् -- अहमिति। बुधा मां प्रत्यगात्मानमिति मत्वा भजन्ते। इति कथम्। अहमेव सर्वस्य जगतः प्रभव उत्पत्तिः। मत्तो मदनुग्रहं प्राप्यैव सर्वं बुद्ध्यादिकं स्वस्वकार्याय प्रवर्तते। अहमेव,जगतः कर्तान्तर्यामी चेत्यहङ्ग्रहेणात्मानमुपासीतेति भावः। भावसमन्विताः भावनायुक्ताः एतच्चोत्तरार्थम् ॥८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_मच्चित्ता_ [३] _मद्‌गतप्राणा_ [४_९] _बोधयन्तः परस्परम्_ [५_९]_।_  
-कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च ॥ ९ ॥
-
-[४_९]:जिनका जीवन और इन्द्रियोंकी समस्त चेष्टाएँ केवल भगवान्‌के ही लिये हैं; जिनको क्षणमात्रका भी भगवान्‌का वियोग असह्य है; जो भगवान्‌के लिये ही प्राण धारण करते हैं; खाना-पीना, चलना-फिरना, सोना-जागना आदि जितनी भी चेष्टाएँ हैं, उन सबमें जिनका अपना कुछ भी प्रयोजन नहीं रह गया है—जो सब कुछ भगवान्‌के लिये ही करते हैं, उनके लिये भगवान्‌ने ‘मद्‌गतप्राणाः’ का प्रयोग किया है।
-
-[५_९]:भगवान्‌में श्रद्धा-भक्ति रखनेवाले प्रेमी भक्तोंका जो अपने-अपने अनुभवके अनुसार भगवान्‌के गुण, प्रभाव, तत्त्व, लीला, माहात्म्य और रहस्यको परस्पर नाना प्रकारकी युक्तियोंसे समझानेकी चेष्टा करना है—यही परस्पर भगवान्‌का बोध कराना है।
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya/)
 
-_मच्चित्ता_ [३] _मद्‌गतप्राणा_ [४_९] _बोधयन्तः परस्परम्_ [५_९]_।_  
-कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च ॥ ९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.9" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/09_machchittA_madgat.md">
 
-निरन्तर मुझमें मन लगानेवाले और मुझमें ही प्राणोंको अर्पण करनेवाले भक्तजन मेरी भक्तिकी चर्चाके द्वारा आपसमें मेरे प्रभावको जनाते हुए तथा गुण और प्रभावसहित मेरा कथन करते हुए ही[६] निरन्तर सतुष्ट होते हैं[७] और मुझ वासुदेवमें ही निरन्तर रमण करते हैं[८_९]॥९॥  
-सम्बन्ध—उपर्युक्त प्रकारसे भजन करनेवाले भक्तोंके प्रति भगवान् क्या करते हैं, अगले दो श्लोकोंमें यह बतलाते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.9 …{Loading}…</h2></summary>
 
-[७]:यहाँ अर्जुनने इन पाँच सम्बोधनोंका प्रयोग करके यह भाव दिखलाया है कि आप समस्त जगत्‌को उत्पन्न करनेवाले, सबके नियन्ता, सबके पूजनीय, सबका पालन-पोषण करनेवाले तथा ‘अपरा’ और ‘परा’ प्रकृति नामक जो क्षर और अक्षर पुरुष हैं, उनसे उत्तम साक्षात् पुरुषोत्तम भगवान् हैं।
+मच्-चित्ता मद्-गत-प्राणा  
+**बोधयन्तः** परस्परम्।  
+**कथयन्तश्** च मां नित्यं  
+**तुष्यन्ति च रमन्ति च**॥10.9॥+++(5)+++
+
 </details>
 
-[६]:‘प्रीयमाणाय’ विशेषणका प्रयोग करके भगवान्‌ने यह दिखलाया है कि हे अर्जुन! तुम्हारा मुझमें अतिशय प्रेम है, मेरे वचनोंको तुम अमृततुल्य समझकर अत्यन्त श्रद्धा और प्रेमके साथ सुनते हो; इसीलिये मैं किसी प्रकारका संकोच न करके बिना पूछे भी तुम्हारे सामने अपने परम गोपनीय गुण, प्रभाव और तत्त्वका रहस्य बार-बार खोल रहा हूँ। इसमें तुम्हारा प्रेम ही कारण है।
-
-[८_९]:भगवान्‌के नाम, गुण, प्रभाव, लीला, स्वरूप, तत्त्व और रहस्यका यथायोग्य श्रवण, मनन और कीर्तन करते हुए एवं उनकी रुचि, आज्ञा और संकेतके अनुसार केवल उनमें प्रेम होनेके लिये ही प्रत्येक क्रिया करते हुए, मनके द्वारा उनको सदा-सर्वदा प्रत्यक्षवत् अपने पास समझकर निरन्तर प्रेमपूर्वक उनके दर्शन, स्पर्श और उनके साथ वार्तालाप आदि क्रीड़ा करते रहना—यही भगवान्‌में निरन्तर रमण करना है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवं ध्याने भावनाप्रकारमुक्त्वा व्युत्थाने तमाह -- मच्चित्ता इति। अहमेव चित्ते येषां ते मच्चित्ताः। तथाहमेव गतो विद्यमानो येषु ते मद्गतास्तथाविधाः प्राणा इन्द्रियाणि येषां ते मद्गतप्राणाः। चित्तेनेन्द्रियैर्वा यद्गृह्यते तत्सर्वं प्रत्यगात्मा वासुदेव इति भावयन्त इत्यर्थः। इममेवार्थं परस्परं बोधयन्तः श्रुतियुक्तिप्रदर्शनेन समानानां समुदायं ज्ञापयन्तः। कथयन्तश्च शिष्यान्प्रति। तुष्यन्ति तेनैव ज्ञानेन न तु मिष्टान्नादिना। रमन्ति च तत्रैव नतु स्त्र्यादावित्यर्थः ॥९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम्।  
-ददामि बुद्धियोगं तं येन मामुपयान्ति ते ॥ १० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/09_machchittA_madgat/)
 
-Unto them always devoted, and worshipping (me) with love, I give that devotion in the form of knowledge by which they come to me.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/09_machchittA_madgat.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/09_machchittA_madgat.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/09_machchittA_madgat.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/09_machchittA_madgat.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.10" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/10_teShAM_satatayukt.md">
 
-तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम्।  
-ददामि बुद्धियोगं तं येन मामुपयान्ति ते ॥ १० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.10 …{Loading}…</h2></summary>
+
+तेषां सतत-युक्तानां  
+भजतां प्रीति-पूर्वकम्।  
+**ददामि बुद्धि-योगं** तं  
+येन **माम् उपयान्ति** ते॥10.10॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-उन निरन्तर मेरे ध्यान आदिमें लगे हुए और प्रेमपूर्वक भजनेवाले[१_१०] भक्तोंको मैं वह तत्त्वज्ञानरूप योग देता हूँ[२_१०] जिससे वे मुझको ही प्राप्त होते हैं॥१०॥
-</details>
-
-[१_१०]:ये सभी भगवान्‌में श्रद्धा और प्रेम रखनेवाले हैं, यही भाव दिखलानेके लिये इनको मुझमें भाववाले बतलाया गया है तथा इनकी जो ब्रह्माजीसे उत्पत्ति होती है, वह वस्तुतः भगवान्‌से ही होती है; क्योंकि स्वयं भगवान् ही जगत्‌की रचनाके लिये ब्रह्माका रूप धारण करते हैं। अतएव ब्रह्माके मनसे उत्पन्न होनेवालोंको भगवान् ‘अपने मनसे उत्पन्न होनेवाले’ कहें तो इसमें कोई विरोधकी बात नहीं है।
-
-[२_१०]:ब्रह्माके एक दिनमें चौदह मनु होते हैं, प्रत्येक मनुके अधिकारकालको ‘मन्वन्तर’ कहते हैं। इकहत्तर चतुर्युगीसे कुछ अधिक कालका एक मन्वन्तर होता है। मानवी वर्षगणनाके हिसाबसे एक मन्वन्तर तीस करोड़ सड़सठ लाख बीस हजार वर्षसे और दिव्य-वर्षगणनाके हिसाबसे आठ लाख बावन हजार वर्षसे कुछ अधिक कालका होता है (विष्णुपुराण १।३)।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-उपासनायाः फलमाह -- तेषामिति। सततयुक्तानां नित्योत्साहवताम्। प्रीतिः प्रेमा तत्पूर्वकं भजतां सेवमानानां तेभ्यो ददामि तं बुद्धियोगं ज्ञानरूपं योगं समाधिम्। ज्ञाननिष्ठामित्यर्थः। तां ददामि येन यया निष्ठया ते मामुपयान्ति समुद्रमिव नद्योऽभेदेन प्रविशन्ति ॥१०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तेषामेवानुकम्पार्थम् अहम् अज्ञान-जं तमः ।  
-_नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता_ ३_ ॥ ११ ॥_
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/10_teShAM_satatayukt/)
 
-Of them, for compassion's sake.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/10_teShAM_satatayukt.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/10_teShAM_satatayukt.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/10_teShAM_satatayukt.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/10_teShAM_satatayukt.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.11" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md">
 
-तेषामेवानुकम्पार्थमहमज्ञानजं तमः ।  
-_नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता_ ३_ ॥ ११ ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.11 …{Loading}…</h2></summary>
+
+तेषाम् एवानुकम्पार्थम्  
+अहम् अज्ञान-जं **तमः**।  
+**नाशयाम्य्** आत्म-भाव-स्थो  
+ज्ञान-दीपेन भास्वता॥10.11॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+</div>
 
-हे अर्जुन! उनके ऊपर अनुग्रह करनेके लिये उनके अन्तःकरणमें स्थित हुआ मैं स्वयं ही उनके अज्ञानजनित अन्धकारको प्रकाशमय तत्त्वज्ञानरूप दीपकके द्वारा नष्ट कर देता हूँ[४_११]॥११॥  
-सम्बन्ध—गीताके सातवें अध्यायके पहले श्लोकमें अपने समग्ररूपका ज्ञान करानेवाले जिस विषयको सुननेके लिये भगवान्‌ने अर्जुनको आज्ञा दी थी तथा दूसरे श्लोकमें जिस विज्ञानसहित ज्ञानको पूर्णतया कहनेकी प्रतिज्ञा की थी, उसका वर्णन भगवान्‌ने सातवें अध्यायमें किया। उसके बाद आठवें अध्यायमें अर्जुनके सात प्रश्नोंका उत्तर देते हुए भी भगवान्‌ने उसी विषयका स्पष्टीकरण किया; किंतु वहाँ कहनेकी शैली दूसरी रही, इसलिये नवम अध्यायके आरम्भमें पुनः विज्ञानसहित ज्ञानका वर्णन करनेकी प्रतिज्ञा करके उसी विषयको अंग-प्रत्यंगोंसहित भलीभाँति समझाया। तदनन्तर दूसरे शब्दोंमें पुनः उसका स्पष्टीकरण करनेके लिये दसवें अध्यायके पहले श्लोकमें उसी विषयको पुनः कहनेकी प्रतिज्ञा की और पाँच श्लोकोंद्वारा अपनी योगशक्ति और विभूतियोंका वर्णन करके सातवें श्लोकमें उनके जाननेका फल अविचल भक्तियोगकी प्राप्ति बतलायी। फिर आठवें और नवें श्लोकोंमें भक्तियोगके द्वारा भगवान्‌के भजनमें लगे हुए भक्तोंके भाव और आचरणका वर्णन किया और दसवें तथा ग्यारहवेंमें उसका फल अज्ञानजनित अन्धकारका नाश और भगवान्‌की प्राप्ति करा देनेवाले बुद्धियोगकी प्राप्ति बतलाकर उस विषयका उपसंहार कर दिया। इसपर भगवान्‌की विभूति और योगको तत्त्वसे जानना भगवत्प्राप्तिमें परम सहायक है, यह बात समझकर अब सात श्लोकोंमें अर्जुन पहले भगवान्‌की स्तुति करके भगवान्‌से उनकी योगशक्ति और विभूतियोंका विस्तारसहित वर्णन करनेके लिये प्रार्थना करते हैं—
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
-[४_११]:अनादिसिद्ध अज्ञानसे उत्पन्न जो आवरणशक्ति है—जिसके कारण मनुष्य भगवान्‌के गुण, प्रभाव और स्वरूपको यथार्थ नहीं जानता—उसको यहाँ ‘अज्ञानजनित अन्धकार’ कहा है। ‘उसे मैं भक्तोंके अन्तःकरणमें स्थित हुआ नष्ट कर देता हूँ’ भगवान्‌के इस कथनका अभिप्राय यह है कि मैं सबके हृदयदेशमें अन्तर्यामीरूपसे सदा-सर्वदा स्थित रहता हूँ, तो भी लोग मुझे अपनेमें स्थित नहीं मानते; इसी कारण मैं उनका अज्ञानजनित अन्धकार नाश नहीं कर सकता। परंतु मेरे प्रेमी भक्त मुझे अपना अन्तर्यामी समझते हुए पूर्वश्लोकोंमें कहे हुए प्रकारसे निरन्तर मेरा भजन करते हैं, इस कारण उनके अज्ञानजनित अन्धकारका मैं सहज ही नाश कर देता हूँ।
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr/)
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md"></div>
 
-किं च तेषां भक्तानामुपर्यनुकम्पार्थं न स्वप्रयोजनसिद्ध्यर्थं राजवत्। बुद्धियोगप्रदानेनाज्ञानजमविवेकादुत्थितं मिथ्याप्रत्ययलक्षणं मोहान्धकारं तमोनामकं सर्वानर्थनिदानमूलाज्ञाननाशेन नाशयामि। आत्मभावस्थ आत्मनो भावोऽन्तःकरणगृहं तत्स्थः। ज्ञानरूपेण दीपेन। भास्वता प्रबलेन। अयं भावः -- तत्त्वमसीति वाक्यजा ब्रह्माकारान्तःकरणवृत्तिः स्वोत्पत्तये श्रवणमननध्यानानि शमादीनि कर्माणि चापेक्षते। यथा दीपः स्वोत्पत्तये तैलवर्त्यग्न्यादीन्। उत्पन्ना तु तमोनाशेन स्वविषयप्रकाशनार्थं प्रत्ययावृत्तिलक्षणं प्रसङ्ख्यानं च कर्मभिरुपकारं वा नापेक्षते। नहि ज्ञाते घटे तदाकारप्रत्ययावृत्तिर्वा कर्मापेक्षा वा तज्ज्ञानदार्ढ्यायापेक्षते। प्रमाणव्याप्तिमात्रसापेक्षत्वात् ज्ञानस्य। तस्माद्ये उत्पन्नज्ञानानामपि प्रसङ्ख्यानापेक्षां कर्मभिरुपकारापेक्षां च वदन्ति ते बलादेव मोक्षस्य कृतकतामनित्यतां च प्रार्थयन्त इति दिक् ॥११॥
-</details>
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md"></div>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -381,228 +320,188 @@ _नाशयाम्यात्मभावस्थो ज्ञानदी
 अर्जुन उवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.12" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/12_param_brahma.md">
 
-परं ब्रह्म परं धाम पवित्रं परमं भवान्।  
-पुरुषं शाश्वतं दिव्यमादिदेवमजं विभुम् ॥ १२ ॥  
-_आहुस्त्वामृषयः_ ५_ सर्वे देवर्षिर्नारदस्तथा ।_  
-असितो देवलो व्यासः स्वयं चैव ब्रवीषि मे ॥ १३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.12 …{Loading}…</h2></summary>
+
++++(अर्जुन उवाच)+++
+
+परं ब्रह्म, परं धाम,  
+पवित्रं परमं भवान्।  
+पुरुषं शाश्वतं दिव्यम्  
+आदिदेवम् अजं विभुम् +++(आहुस्)+++॥10.12॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/12_param_brahma/)
 
-I destroy the darkness born of ignorance, by the brilliant lamp of knowledge, (myself) dwelling in their souls.' [^g6_6_34_1_n1] [^g6_6_34_1_n2] [^g6_6_34_1_n3] [^g6_6_34_1_n4] [^g6_6_34_1_n5] [^g6_6_34_1_n6]
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/12_param_brahma.md"></div>
 
-[^g6_6_34_1_n1]: Telang renders Paramam 'excellent'; Mr. John Davies, 'all important'. The meaning is referring to the 'Supreme Soul'.
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/12_param_brahma.md"></div>
 
-[^g6_6_34_1_n2]: Both Sankara and Sreedhara explain Sarvassas as "in every way". i.e., as creator, as guide, &c.
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/12_param_brahma.md"></div>
 
-[^g6_6_34_1_n3]: Prajas offspring, including, as Sankara says, both mobile, and immobile, therefore, not mankind alone.
-
-[^g6_6_34_1_n4]: Bhava-samanwitas is explained by Sreedhara as "full of love", which K. T. Telang accepts. Sankara explains it as "endued with penetration into the knowledge of the Supreme object."
-
-[^g6_6_34_1_n5]: Tityam, ever, is connected with what follows and not what precedes. Thus Sreedhara. Mr. Davies connects it with Kathayantas.
-
-[^g6_6_34_1_n6]: K. T. Telang renders buddhi-yogam as knowledge; Mr. Davies, as mental devotion and Sankara, "devotion by special insight."
-
-"Arjuna said, 'Thou art the Supreme Brahma, the Supreme Abode, the Holiest of the Holy, the eternal Male Being Divine, the First of gods Unborn, the Lord. All the Rishis proclaim thee thus, and also the celestial Rishi Narada; and Asita, Devala, (and) Vyasa; thyself also tellest me (so).
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/12_param_brahma.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.13" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/13_AhustvAmRShayaH_s.md">
 
-परं ब्रह्म परं धाम पवित्रं परमं भवान्।  
-पुरुषं शाश्वतं दिव्यमादिदेवमजं विभुम् ॥ १२ ॥  
-_आहुस्त्वामृषयः_ ५_ सर्वे देवर्षिर्नारदस्तथा ।_  
-असितो देवलो व्यासः स्वयं चैव ब्रवीषि मे ॥ १३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.13 …{Loading}…</h2></summary>
+
+**आहुस्** त्वाम् ऋषयः सर्वे  
+देवर्षिर् नारदस् तथा।  
+असितो देवलो व्यासः  
+स्वयं चैव **ब्रवीषि** मे॥10.13॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_अर्जुन बोले—_ आप परम ब्रह्म, परम धाम और परम पवित्र हैं;[१] क्योंकि आपको सब ऋषिगण[२_१२] सनातन, दिव्य पुरुष एवं देवोंका भी आदिदेव, अजन्मा और सर्वव्यापी कहते हैं। वैसे ही देवर्षि[३] नारद तथा असित और देवल ऋषि तथा महर्षि व्यास भी कहते हैं[१] और स्वयं आप भी मेरे प्रति कहते हैं[२_१२]॥१२-१३॥
-
-[१]:किन-किन पदार्थोंमें किस प्रकारसे निरन्तर चिन्तन करके सहज ही भगवान्‌के गुण, प्रभाव, तत्त्व और रहस्यको समझा जा सकता है—इसके सम्बन्धमें अर्जुन पूछ रहे हैं।
-
-[३]:देवर्षिके लक्षण ये हैं—
-
-[३]:अदितिके धाता, मित्र, अर्यमा, शक्र, वरुण, अंश, भग, विवस्वान्, पूषा, सविता, त्वष्टा और विष्णु नामक बारह पुत्रोंको द्वादश आदित्य कहते हैं—
-</details>
-
-[२_१२]:भगवान्‌की जो अनन्यभक्ति है (गीता ११।५५), जिसे ‘अव्यभिचारिणी भक्ति’ (गीता १३।१०) और ‘अव्यभिचारी भक्तियोग’ (गीता १४।२६) भी कहते हैं; उस ‘अविचल भक्तियोग’ का वाचक यहाँ ‘अविकम्पेन’ विशेषणके सहित ‘योगेन’ पद है और उसमें संलग्न रहना ही उससे युक्त हो जाना है।
-
-[३]:‘महर्षयः’ पदसे यहाँ सप्त महर्षियोंको समझना चाहिये।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवम् एतां विभूतिं योगं चेत्यादिना विभूतिज्ञानस्य फलोदर्कं श्रुत्वा तत्प्राप्त्युत्सुकः प्रथमं स्तुत्या भगवन्तमावर्जयन्नर्जुन उवाच -- परमिति। परं ब्रह्म नत्वपरमुपास्यम्। “तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते” इति श्रुतेः। परं धाम ज्योतिः नत्वपरं वृत्तिरूपं ज्ञानम्। एतस्य “ह्रीर्धीर्भीरित्येतत्सर्वं मन एव” इति श्रुतेर्वृत्तिरूपत्वात्। परमं पवित्रं न तु तीर्थादिवदपरमं भवान्। तत्र मानमाह -- पुरुषमिति सार्धेन। पुरुषं देहान्तरस्थम्। शाश्वतं नित्यम्। दिव्यं दिवि हार्दाकाशे आविर्भूतम्। आदिदेवं सूत्रात्मनोऽप्याद्यम्। अतएव अजं विभुं व्यापकम्। त्वाम् ऋषय आहुरिति सम्बन्धः॥10.12 -- 10.13॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्वमेतदृतं मन्ये यन्मां वदसि केशव।  
-न हि ते भगवन् व्यक्तिं विदुर्देवा न दानवाः॥१४॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/13_AhustvAmRShayaH_s/)
 
-All this that thou tellest me, O Kesava, I regard as true since, O Holy One, neither the gods nor the Danavas understand thy manifestation.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/13_AhustvAmRShayaH_s.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/13_AhustvAmRShayaH_s.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/13_AhustvAmRShayaH_s.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/13_AhustvAmRShayaH_s.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.14" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma.md">
 
-सर्वमेतदृतं मन्ये यन्मां वदसि केशव।  
-न हि ते भगवन् व्यक्तिं विदुर्देवा न दानवाः॥१४॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.14 …{Loading}…</h2></summary>
+
+सर्वम् एतद् **ऋतं मन्ये**  
+यन् मां वदसि केशव।  
+**न** हि ते भगवन् **व्यक्तिं**  
+**विदुर्** देवा न दानवाः॥10.14॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे केशव![३_१४] जो कुछ भी मेरे प्रति आप कहते हैं, इस सबको मैं सत्य मानता हूँ[४_१४]। हे भगवन्![५] आपके लीलामय स्वरूपको न तो दानव जानते हैं न देवता ही[६_१४]॥१४॥
-
-[५]:उनचास मरुतोंके नाम ये हैं—‘सत्त्वज्योति, आदित्य, सत्यज्योति, तिर्यग्ज्योति, सज्योति, ज्योतिष्मान्, हरित, ऋतजित्, सत्यजित्, सुषेण, सेनजित्, सत्यमित्र, अभिमित्र, हरिमित्र, कृत, सत्य, ध्रुव, धर्ता, विधर्ता, विधारय, ध्वान्त, धुनि, उग्र, भीम, अभियु, साक्षिप, ईदृक्, अन्यादृक्, यादृक्, प्रतिकृत्, ऋक्, समिति, संरम्भ, ईदृक्ष, पुरुष, अन्यादृक्ष, चेतस, समिता, समिदृक्ष, प्रतिदृक्ष, मरुति, सरत, देव, दिश, यजुः, अनुदृक्, साम, मानुष और विश् (वायुपुराण ६७।१२३ से १३०)। गरुडपुराण तथा अन्यान्य पुराणोंमें कुछ नामभेद पाये जाते हैं; परंतु ‘मरीचि’ नाम कहीं भी नहीं मिला है। इसीलिये ‘मरीचि’ को मरुत् न मानकर समस्त मरुद्‌गणोंका तेज या किरणें माना गया है।’
-</details>
-
-[३_१४]:जो कुछ भी प्राप्त हो जाय, उसे प्रारब्धका भोग या भगवान्‌का विधान समझकर सदा संतुष्ट रहनेके भावको ‘तुष्टि’ कहते हैं।
-
-[४_१४]:गीताके चौथे अध्यायके आरम्भसे लेकर इस अध्यायके ग्यारहवें श्लोकतक भगवान्‌ने जो अपने गुण, प्रभाव, स्वरूप, महिमा, रहस्य और ऐश्वर्य आदिकी बातें कही हैं, जिनसे श्रीकृष्णका अपनेको साक्षात् परमेश्वर स्वीकार करना सिद्ध होता है—उन समस्त वचनोंका संकेत करनेवाले ‘एतत्’ और ‘यत्र’ पद हैं तथा भगवान् श्रीकृष्णको समस्त जगत्‌के हर्ता, कर्ता, सर्वाधार, सर्वव्यापी, सर्वशक्तिमान्, सबके आदि, सबके नियन्ता, सर्वान्तर्यामी, देवोंके भी देव, सच्चिदानन्दघन, साक्षात् पूर्णब्रह्म परमात्मा समझना और उनके उपदेशको सत्य मानना तथा उसमें किंचिन्मात्र भी संदेह न करना ‘उन सब वचनोंको सत्य मानना’ है।
-
-[६_१४]:भगवान् अपनी योगमायासे नाना रूपोंमें प्रकट होते हुए भी अजन्मा हैं (गीता ४।६), अन्य जीवोंकी भाँति उनका जन्म नहीं होता, वे अपने भक्तोंको सुख देने और धर्मकी स्थापना करनेके लिये केवल जन्मधारणकी लीला किया करते हैं—इस बातको श्रद्धा और विश्वासके साथ ठीक-ठीक समझ लेना तथा इसमें जरा भी संदेह न करना—यही ‘भगवान्‌को अजन्मा जानना’ है तथा भगवान् ही सबके आदि अर्थात् महाकारण हैं, उनका आदि कोई नहीं है; वे नित्य हैं तथा सदासे हैं, अन्य पदार्थोंकी भाँति उनका किसी कालविशेषसे आरम्भ नहीं हुआ है—इस बातको श्रद्धा और विश्वासके साथ ठीक-ठीक समझ लेना—‘भगवान्‌को अनादि जानना’ है। एवं जितने भी ईश्वरकोटिमें गिने जानेवाले इन्द्र, वरुण, यम, प्रजापति आदि लोकपाल हैं—भगवान् उन सबके महान् ईश्वर हैं; वे ही सबके नियन्ता, प्रेरक, कर्ता, हर्ता, सब प्रकारसे सबका भरण-पोषण और संरक्षण करनेवाले सर्वशक्तिमान् परमेश्वर हैं—इस बातको श्रद्धापूर्वक संशयरहित ठीक-ठीक समझ लेना, ‘भगवान्‌को लोकोंका महान् ईश्वर जानना’ है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-व्यक्तिं प्रभवम् ॥१४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-स्वयम् एवात्मनाऽऽत्मानं वेत्थ त्वं पुरुषोत्तम।  
-भूतभावन भूतेश देवदेव जगत्पते ॥ १५ ॥
-
-[८_१५]:इस कथनसे अर्जुनने यह भाव दिखलाया है कि आप समस्त जगत्‌के आदि हैं, आपके गुण, प्रभाव, लीला, माहात्म्य और रूप आदि अपरिमित हैं—इस कारण आपके गुण, प्रभाव, लीला, माहात्म्य, रहस्य और स्वरूप आदिको कोई भी दूसरा पुरुष पूर्णतया नहीं जान सकता, स्वयं आप ही अपने प्रभाव आदिको जानते हैं।
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma/)
 
-स्वयमेवात्मनाऽऽत्मानं वेत्थ त्वं पुरुषोत्तम।  
-भूतभावन भूतेश देवदेव जगत्पते ॥ १५ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.15" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/15_svayamevAtmanA-tm.md">
 
-हे भूतोंको उत्पन्न करनेवाले! हे भूतोंके ईश्वर! हे देवोंके देव! हे जगत्‌के स्वामी! हे पुरुषोत्तम![७_१५] आप स्वयं ही अपनेसे अपनेको जानते हैं[८_१५]॥१५॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.15 …{Loading}…</h2></summary>
+
+स्वयम् **एवात्मना ऽत्मानं**  
+**वेत्थ** त्वं पुरुषोत्तम।  
+भूत-भावन भूतेश  
+देवदेव जगत्-पते॥10.15॥
+
 </details>
 
-[७_१५]:सर्गकालमें समस्त चराचर जगत्‌का उत्पन्न होना ‘भव’ है, प्रलयकालमें उसका लीन हो जाना ‘अभाव’ है। किसी प्रकारकी हानि या मृत्युके कारणको देखकर अन्तःकरणमें उत्पन्न होनेवाले भावका नाम ‘भय’ है और सर्वत्र एक परमेश्वरको व्याप्त समझ लेनेसे अथवा अन्य किसी कारणसे भयका जो सर्वथा अभाव हो जाना है वह ‘अभय’ है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-हे भूतभावन भूतानां भावक ॥१५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-वक्तुमर्हस्यशेषेण दिव्या ह्यात्मविभूतयः ।  
-याभिर् विभूतिभिर् लोकानिमांस्त्वं व्याप्य तिष्ठसि ॥ १६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/15_svayamevAtmanA-tm/)
 
-Thou only knowest thyself by thyself.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/15_svayamevAtmanA-tm.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/15_svayamevAtmanA-tm.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/15_svayamevAtmanA-tm.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/15_svayamevAtmanA-tm.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.16" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md">
 
-वक्तुमर्हस्यशेषेण दिव्या ह्यात्मविभूतयः ।  
-याभिर्विभूतिभिर्लोकानिमांस्त्वं व्याप्य तिष्ठसि ॥ १६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.16 …{Loading}…</h2></summary>
+
+**वक्तुम्** अर्हस्य् अशेषेण  
+दिव्या ह्य् **आत्म-विभूतयः**।  
+याभिर् विभूतिभिर् लोकान्  
+इमांस् त्वं व्याप्य तिष्ठसि॥10.16॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इसलिये आप ही उन अपनी दिव्य विभूतियोंको सम्पूर्णतासे कहनेमें समर्थ हैं, जिन विभूतियोंके द्वारा आप इन सब लोकोंको व्याप्त करके स्थित हैं॥१६॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवं स्तुत्वात्मनो बुभुत्सितमाह -- वक्तुमिति ॥१६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-कथं विद्यामहं योगिंस्त्वां सदा परिचिन्तयन्।  
-केषु केषु च भावेषु चिन्त्योऽसि भगवन् मया ॥ १७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS/)
 
-O Best of Male Beings.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.17" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md">
 
-कथं विद्यामहं योगिंस्त्वां सदा परिचिन्तयन्।  
-केषु केषु च भावेषु चिन्त्योऽसि भगवन् मया ॥ १७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.17 …{Loading}…</h2></summary>
+
+**कथं विद्याम्** अहं योगिंस्  
+त्वां सदा परि-चिन्तयन्।  
+**केषु** केषु च भावेषु  
+**चिन्त्यो ऽसि** भगवन् मया॥10.17॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे योगेश्वर! मैं किस प्रकार निरन्तर चिन्तन करता हुआ आपको जानूँ और हे भगवन्! आप किन-किन भावोंमें मेरे द्वारा चिन्तन करनेयोग्य हैं[१_१७]॥१७॥
-</details>
-
-[१_१७]:भगवान्‌के ही योगबलसे यह सृष्टिचक्र चल रहा है; उन्हींकी शासन-शक्तिसे सूर्य, चन्द्रमा, तारागण और पृथ्वी आदि नियम-पूर्वक घूम रहे हैं; उन्हींके शासनसे समस्त प्राणी अपने-अपने कर्मानुसार अच्छी-बुरी योनियोंमें जन्म धारण करके अपने-अपने कर्मोंका फल भोग रहे हैं—इस प्रकारसे भगवान्‌को सबका नियन्ता और प्रवर्तक समझना ही ‘सम्पूर्ण जगत् भगवान्‌से चेष्टा करता है’ यह समझना है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-योग ऐश्वर्यं तद्वन् ! हे योगिन् ! त्वां कथं चर्मचक्षुषा विद्यां, न कथमपीति विश्वरूपदर्शनस्य दौर्लभ्यं मन्वानः कतिपयेष्वेव स्थानेषु भगवन्तं चिन्तयिष्यामि विश्वरूपदर्शनेऽधिकारसिद्ध्यर्थमित्याशयेनाह -- केष्विति ॥१७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-विस्तरेणात्मनो योगं विभूतिं च जनार्दन।  
-भूयः कथय तृप्तिर्हि शृण्वतो नास्ति मेऽमृतम् ॥ १८ ॥
-
-[३_१८]:इसी अध्यायके चौथे, पाँचवें और छठे श्लोकोंमें भगवान्‌ने जिन बुद्धि आदि भावोंको और महर्षि आदिको अपनेसे उत्पन्न बतलाया है तथा गीताके सातवें अध्यायमें ‘जलमें मैं रस हूँ’ (७।८) एवं नवें अध्यायमें ‘क्रतु मैं हूँ’, यज्ञ मैं हूँ’ (९।१६) इत्यादि वाक्योंसे जिन-जिन पदार्थोंका, भावोंका और देवता आदिका वर्णन किया है—उन सबका वाचक ‘विभूति’ शब्द है।
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham/)
 
-O Creator of all things; O Lord of all things, O God of gods, O Lord of the Universe, it behoveth thee to declare without any reservation, those divine perfections of thine by which perfections pervading these worlds thou abidest. How shall I, ever meditating, know thee, O thou of mystic powers, in what particular states mayst thou, O Holy One, be meditated upon by me? Do thou again, O Janardana, copiously declare thy mystic powers and (thy) perfections, for I am never satiated with hearing thy nectar-like words." [^g6_6_34_2_n1]
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md"></div>
 
-[^g6_6_34_2_n1]: To know thee fully is impossible. In what particular forms or manifestations, therefore, shall I think of thee? The word Bhava in the second line is rendered "entities" by K. T. Telang, and "form of being" by Mr. Davies.
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.18" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/18_vistareNAtmano_yo.md">
 
-विस्तरेणात्मनो योगं विभूतिं च जनार्दन।  
-भूयः कथय तृप्तिर्हि शृण्वतो नास्ति मेऽमृतम् ॥ १८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.18 …{Loading}…</h2></summary>
+
+विस्तरेणात्मनो योगं  
+**विभूतिं** च जनार्दन।  
+**भूयः कथय** तृप्तिर् हि  
+श्रृण्वतो नास्ति मेऽमृतम्॥10.18॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+</div>
 
-हे जनार्दन![२_१८] अपनी योगशक्तिको और विभूतिको फिर भी विस्तारपूर्वक कहिये; क्योंकि आपके अमृतमय वचनोंको सुनते हुए मेरी तृप्ति नहीं होती[३_१८] अर्थात् सुननेकी उत्कण्ठा बनी ही रहती है॥१८॥  
-सम्बन्ध—अर्जुनके द्वारा योग और विभूतियोंका विस्तार-पूर्वक पूर्णरूपसे वर्णन करनेके लिये प्रार्थना की जानेपर भगवान् पहले अपने विस्तारकी अनन्तता बतलाकर प्रधानतासे अपनी विभूतियोंका वर्णन करनेकी प्रतिज्ञा करते हैं—
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
-[२_१८]:उपर्युक्त प्रकारसे भगवान्‌को सम्पूर्ण जगत्‌का कर्ता, हर्ता और प्रवर्तक समझकर अगले श्लोकमें कहे हुए प्रकारसे अतिशय श्रद्धा और प्रेमपूर्वक मन, बुद्धि और समस्त इन्द्रियोंद्वारा निरन्तर भगवान्‌का स्मरण और सेवन करना ही भगवान्‌को निरन्तर भजना है।
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/18_vistareNAtmano_yo/)
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/18_vistareNAtmano_yo.md"></div>
 
-योगं वैश्वरूप्यम्। विभूतिं ध्यानालम्बनम्। अमृतम् अमृतस्य मोक्षस्य साधनम् ॥१८॥
-</details>
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/18_vistareNAtmano_yo.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/18_vistareNAtmano_yo.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/18_vistareNAtmano_yo.md"></div>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -610,758 +509,633 @@ O Creator of all things; O Lord of all things, O God of gods, O Lord of the Univ
 श्रीभगवानुवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.19" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc.md">
 
-हन्त ते कथयिष्यामि दिव्या ह्यात्मविभूतयः।  
-प्राधान्यतः कुरुश्रेष्ठ नास्त्यन्तो विस्तरस्य मे ॥ १९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.19 …{Loading}…</h2></summary>
 
-[४_१९]:जब सारा जगत् भगवान्‌का स्वरूप है, तब साधारणतया तो सभी वस्तुएँ उन्हींकी विभूति हैं; परंतु वे सब-के-सब दिव्य विभूति नहीं हैं। दिव्य विभूति उन्हीं वस्तुओं या प्राणियोंको समझना चाहिये, जिनमें भगवान्‌के तेज, बल, विद्या, ऐश्वर्य, कान्ति और शक्ति आदिका विशेष विकास हो। भगवान् यहाँ ऐसी ही विभूतियोंके लिये कहते हैं कि मेरी ऐसी विभूतियाँ अनन्त हैं, अतएव सबका तो पूरा वर्णन हो ही नहीं सकता; उनमेंसे जो प्रधान-प्रधान हैं, यहाँ मैं उन्हींका वर्णन करूँगा।
++++(श्री भगवानुवाच)+++
+
+हन्त ते **कथयिष्यामि**  
+दिव्या ह्य् आत्म-विभूतयः।  
+प्राधान्यतः कुरु-श्रेष्ठ  
+**नास्त्य् अन्तो विस्तरस्य** मे॥10.19॥
+
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"The Holy One said,--'Well, unto thee I will declare my divine perfections, by means of the principal ones (among them), O chief of the Kurus, for there is no end to the extent of my (perfections).
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-हन्त ते कथयिष्यामि दिव्या ह्यात्मविभूतयः।  
-प्राधान्यतः कुरुश्रेष्ठ नास्त्यन्तो विस्तरस्य मे ॥ १९ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_श्रीभगवान् बोले—_ हे कुरुश्रेष्ठ! अब मैं जो मेरी दिव्य विभूतियाँ हैं, उनको तेरे लिये प्रधानतासे कहूँगा; क्योंकि मेरे विस्तारका अन्त नहीं है[४_१९]॥१९॥  
-सम्बन्ध—अब अपनी प्रतिज्ञाके अनुसार भगवान् बीसवेंसे उनतालीसवें श्लोकतक पहले अपनी विभूतियों-का वर्णन करते हैं—
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अत्रोत्तरं श्रीभगवानुवाच -- हन्तेति। हन्त इदानीम्। हन्तेत्यनुमतौ वा। दिव्याः पुराणान्तरेष्वपि श्रेष्ठत्वेन प्रसिद्धाः या आत्मविभूतयस्ताः कथयामीति योजना। प्राधान्यत इति। योगोपकारित्वेन विभूतय इह प्राधान्येन । योगस्तु सङ्क्षेपेणैवोच्यते। तस्याग्रे वक्ष्यमाणत्वादिति भावः। अन्यथा योगं विभूतिं च कथयेति पृष्टे विभूतिमात्रकथनेनानवहितचित्तत्वं भगवतः स्यात्। नास्त्यन्तो विस्तरस्य मे विभूतिनामिति विपरिणामेनानुषञ्जनीयम् ॥१९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_अहमात्मा गुडाकेश_ ५_ सर्वभूताशयस्थितः ।_  
-अहमादिश्च मध्यं च भूतानामन्त एव च ॥ २० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc/)
 
-I am the soul, O thou of curly hair, seated in the heart of every being, I am the beginning, and the middle, and the end also of all beings.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.20" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh.md">
 
-_अहमात्मा गुडाकेश_ ५_ सर्वभूताशयस्थितः ।_  
-अहमादिश्च मध्यं च भूतानामन्त एव च ॥ २० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.20 …{Loading}…</h2></summary>
+
+**अहम् आत्मा** गुडाकेश+++(=गुडाका [निद्रा]+ईश)+++  
+सर्व-भूताशय-स्थितः।  
+अहम् आदिश् च मध्यं च  
+भूतानाम् अन्त एव च॥10.20॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! मैं सब भूतोंके हृदयमें स्थित सबका आत्मा हूँ[१] तथा सम्पूर्ण भूतोंका आदि, मध्य और अन्त भी मैं ही हूँ[२]॥२०॥
-
-[१]:समस्त प्राणियोंके हृदयमें स्थित जो ‘चेतन’ है, जिसको परा ‘प्रकृति’ और ‘क्षेत्रज्ञ’ भी कहते हैं (गीता ७।५; १३।१), उसीको यहाँ ‘सब भूतोंके हृदयमें स्थित सबका आत्मा’ बतलाया है। वह भगवान्‌का ही अंश होनेके कारण (गीता १५।७) वस्तुतः भगवत्स्वरूप ही है (गीता १३।२)। इसीलिये भगवान्‌ने कहा है कि ‘वह आत्मा मैं हूँ।’
-
-[२]:इस कथनसे अर्जुन यह भाव दिखलाते हैं कि केवल उपर्युक्त ऋषिलोग ही कहते हैं, यह बात नहीं है; स्वयं आप भी मुझसे अपने अतुलनीय प्रभावकी बातें इस समय भी कह रहे हैं (गीता ४।६ से ९ तक; ५।२९; ७।७ से १२ तक; ९।४ से ११ और १६ से १९ तक; तथा १०।२, ३, ८)। अतः मैं जो आपको साक्षात् परमेश्वर समझता हूँ, यह ठीक ही है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सङ्क्षेपेण योगमाह -- अहमिति। हे गुडाकेश ! हे जितनिद्र ! घनकेशेति वा। अहं वासुदेव आत्मा अततीत्यात्मा व्यापकः। अतएव सर्वेषां भूतानामाशयः एकीभावस्थानं जलानामिव कासारो जलाशयस्तद्वदहं सर्वभूताशयः। स्थितः अचलः। “खर्परे शरि वा विसर्गलोपो वक्तव्यः” इति वार्तिकेन पक्षे विसर्गलोपः। भाष्ये तु - सर्वेषां भूतानामाशयेऽन्तर्हृदि स्थित इति व्याख्यातम्। सर्वभूताशयत्वादेवाहम् आदिर्जन्मकारणम्। मध्यं स्थितिकारणम्। भूतानामन्तः लयस्थानम्। सर्वमिदं ब्रह्माण्डं मय्येवास्तीति भावः ॥२०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आदित्यानामहं विष्णुर्ज्योतिषां रविरंशुमान् ।  
-मरीचिर्मरुतामस्मि नक्षत्राणामहं शशी ॥ २१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh/)
 
-I am Vishnu among the Adityas, the resplendent Sun among all luminous bodies; I am Marichi among the Maruts, and the Moon among constellations.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.21" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/21_AdityAnAmahaM.md">
 
-आदित्यानामहं विष्णुर्ज्योतिषां रविरंशुमान् ।  
-मरीचिर्मरुतामस्मि नक्षत्राणामहं शशी ॥ २१ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.21 …{Loading}…</h2></summary>
+
+आदित्यानाम् अहं **विष्णुर्**  
+ज्योतिषां **रविर्** अंशुमान्।  
+**मरीचिर्** मरुताम् अस्मि  
+नक्षत्राणाम् अहं **शशी**॥10.21॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं अदितिके बारह पुत्रोंमें विष्णु[३] और ज्योतियोंमें किरणोंवाला सूर्य हूँ[४_२१] तथा मैं उनचास वायु-देवताओंका तेज[५_२१] और नक्षत्रोंका अधिपति चन्द्रमा हूँ[६]॥२१॥
-
-[३]:ब्रह्मा, विष्णु और महेश—इन तीनों शक्तियोंको क्रमशः ‘क’, ‘अ’ और ‘ईश’ (केश) कहते हैं और ये तीनों जिसके वपु यानी स्वरूप हों, उसे ‘केशव’ कहते हैं।
-</details>
-
-[४_२१]:सूर्य, चन्द्रमा, तारे, बिजली और अग्नि आदि जितने भी प्रकाशमान पदार्थ हैं, उन सबमें सूर्य प्रधान हैं; इसलिये भगवान्‌ने समस्त ज्योतियोंमें सूर्यको अपना स्वरूप बतलाया है।
-
-[५_२१]:विष्णुपुराणमें कहा है—
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-योगमुक्त्वा विभूतीराह -- आदित्यानामित्यादिना यावदध्यायसमाप्ति। आदित्यानां द्वादशानां मध्ये विष्णुनामादित्योऽहम् , वामनावतारो वा। ज्योतिषामग्न्यादीनां मध्ये रविः अंशुमान् अत्यन्तं प्रतपनशीलो निदाघमध्याह्ने तीव्रातपवान्रविरहमेवेत्यर्थः। मरुतां सप्तसप्तकानां मध्ये मरीचिरहम्। नक्षत्राणां ताराणाम्। अत्र प्रायेण निर्धारणे षष्ठी। भूतानामस्मि चेतनेत्यादौ सम्बन्धेऽपि। शशी चन्द्रमाः ॥२१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-वेदानां सामवेदोऽस्मि देवानामस्मि वासवः।  
-इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना ॥ २२ ॥
-
-[८_२२]:समस्त प्राणियोंकी जो ज्ञानशक्ति है, जिसके द्वारा उनको दुःख-सुखका और समस्त पदार्थोंका अनुभव होता है, जो अन्तःकरणकी वृत्तिविशेष है, गीताके तेरहवें अध्यायके छठे श्लोकमें जिसकी गणना क्षेत्रके विकारोंमें की गयी है, उस ज्ञान-शक्तिका नाम ‘चेतना’ है। यह प्राणियोंके समस्त अनुभवोंकी हेतुभूता प्रधान शक्ति है, इसलिये इसको भगवान्‌ने अपना स्वरूप बतलाया है।
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/21_AdityAnAmahaM/)
 
-I am the Sama Veda among the Vedas; I am Vasava among the gods; I am the mind among the senses; I am the intellect in (living) beings.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/21_AdityAnAmahaM.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/21_AdityAnAmahaM.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/21_AdityAnAmahaM.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/21_AdityAnAmahaM.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.22" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md">
 
-वेदानां सामवेदोऽस्मि देवानामस्मि वासवः।  
-इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना ॥ २२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.22 …{Loading}…</h2></summary>
+
+वेदानां **साम-वेदो** ऽस्मि  
+देवानाम् अस्मि **वासवः**।  
+इन्द्रियाणां **मनश्** चास्मि  
+भूतानाम् अस्मि **चेतना**॥10.22॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं वेदोंमें सामवेद हूँ,[७] देवोंमें इन्द्र हूँ, इन्द्रियोंमें मन हूँ और भूतप्राणियोंकी चेतना अर्थात् जीवनी शक्ति हूँ[८_२२]॥२२॥
-
-[७]:ऋक्, यजुः, साम और अथर्व—इन चारों वेदोंमें सामवेद अत्यन्त मधुर संगीतमय तथा परमेश्वरकी अत्यन्त रमणीय स्तुतियोंसे युक्त है; अतः वेदोंमें उसकी प्रधानता है। इसलिये भगवान्‌ने उसको अपना स्वरूप बतलाया है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सामवेदो गानेन रमणीयत्वात्। वासवो देवराजत्वात्। मन इन्द्रियान्तरप्रवर्तकत्वात्। चेतना धीवृत्तिः, चिदभिव्यक्तिहेतुत्वात्। एते वेदादीनां मध्ये श्रेष्ठाः ॥२२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-रुद्राणां शंकरश्चास्मि वित्तेशो यक्षरक्षसाम्।  
-वसूनां पावकश्चास्मि मेरुः शिखरिणामहम् ॥ २३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-/)
 
-I am Sankara among the Rudras, the Lord of treasures among the Yakshas and the Rakshasas; I am Pavaka among the Vasus, and Meru among the peaked (mountains).
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.23" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md">
 
-रुद्राणां शंकरश्चास्मि वित्तेशो यक्षरक्षसाम्।  
-वसूनां पावकश्चास्मि मेरुः शिखरिणामहम् ॥ २३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.23 …{Loading}…</h2></summary>
+
+रुद्राणां **शङ्करश्** चास्मि  
+**वित्तेशो** यक्ष-रक्षसाम्।  
+वसूनां **पावकश्** चास्मि  
+**मेरुः** शिखरिणाम् अहम्॥10.23॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं एकादश रुद्रोंमें शंकर हूँ[१] और यक्ष तथा राक्षसोंमें धनका स्वामी कुबेर हूँ। मैं आठ वसुओंमें अग्नि हूँ[२] और शिखरवाले पर्वतोंमें सुमेरु पर्वत हूँ[३]॥
-
-[१]:हर, बहुरूप, त्र्यम्बक, अपराजित, वृषाकपि, शम्भु, कपर्दी, रैवत, मृगव्याध, शर्व और कपाली—ये ग्यारह रुद्र कहलाते हैं—
-
-[३]:समस्त नक्षत्र सुमेरु पर्वतकी परिक्रमा करते हैं और सुमेरु पर्वत नक्षत्र और द्वीपोंका केन्द्र तथा सुवर्ण और रत्नोंका भण्डार माना जाता है तथा उसके शिखर अन्य पर्वतोंकी अपेक्षा ऊँचे हैं। इस प्रकार शिखरवाले पर्वतोंमें प्रधान होनेसे सुमेरुको भगवान्‌ने अपना स्वरूप बतलाया है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-रुद्राणामेकादशानाम्, वसूनामष्टानाम् , शिखराणि रत्नविशेषास्तद्वतां मध्ये मेरुरहम् ॥२३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम्।  
-सेनानीनामहं स्कन्दः सरसामस्मि सागरः ॥ २४ ॥
-
-[४_२४]:बृहस्पति देवराज इन्द्रके गुरु, देवताओंके कुलपुरोहित और विद्या-बुद्धिमें सर्वश्रेष्ठ हैं तथा संसारके समस्त पुरोहितोंमें मुख्य और अंगिरसोंके राजा माने गये हैं। इसलिये भगवान्‌ने उनको अपना स्वरूप कहा है।
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara/)
 
-Know me, O son of Pritha, to be Vrihaspati, the chief of household priests. I am Skanda among commanders of forces. I am Ocean among receptacles of water. I am Bhrigu among the great Rishis, I am the One, undestructible (syllable Om) among words.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.24" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md">
 
-पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम्।  
-सेनानीनामहं स्कन्दः सरसामस्मि सागरः ॥ २४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.24 …{Loading}…</h2></summary>
+
+पुरोधसां च मुख्यं मां  
+विद्धि पार्थ **बृहस्पतिम्**।  
+सेनानीनाम् अहं **स्कन्दः**  
+सरसाम् अस्मि **सागरः**॥10.24॥+++(4)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-पुरोहितोंमें मुखिया बृहस्पति मुझको जान[४_२४]। हे पार्थ! मैं सेनापतियोंमें स्कन्द[५] और जलाशयोंमें समुद्र हूँ॥
-
-[५]:स्कन्दका दूसरा नाम कार्तिकेय है। इनके छः मुख और बारह हाथ हैं। ये महादेवजीके पुत्र और देवताओंके सेनापति हैं। कहीं-कहीं इन्हें अग्निके तेजसे तथा दक्षकन्या स्वाहाके द्वारा उत्पन्न माना गया है (महाभारत, वनपर्व २२३)। इनके सम्बन्धमें महाभारत और पुराणोंमें बड़ी ही विचित्र-विचित्र कथाएँ मिलती हैं। संसारके समस्त सेनापतियोंमें ये प्रधान हैं, इसीलिये भगवान्‌ने इनको अपना स्वरूप बतलाया है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-पुरोधसां पुरोहितानां बृहस्पतिं देवराजपुरोहितत्वात्। सेनानीनां सेनापतीनां स्कन्दः कार्तिकेयः। सरसां जलाशयानाम् ॥२४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-महर्षीणां भृगुरहं गिराम् अस्म्य् एकम् अक्षरम् ।  
-यज्ञानां जपयज्ञोऽस्मि स्थावराणां हिमालयः ॥ २५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha/)
 
-Of sacrifices I am the Japa-sacrifice. Of immobiles I am the Himavat.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.25" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md">
 
-महर्षीणां भृगुरहं गिरामस्म्येकमक्षरम् ।  
-यज्ञानां जपयज्ञोऽस्मि स्थावराणां हिमालयः ॥ २५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.25 …{Loading}…</h2></summary>
+
+महर्षीणां **भृगुर्** अहं  
+गिराम् अस्म्य् **एकम् अक्षरम्**।  
+यज्ञानां **जप-यज्ञो** ऽस्मि  
+स्थावराणां **हिमालयः**॥10.25॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं महर्षियोंमें भृगु[६_२५] और शब्दोंमें एक अक्षर अर्थात् ओंकार हूँ[१]। सब प्रकारके यज्ञोंमें जपयज्ञ[२] और स्थिर रहनेवालोंमें हिमालय पहाड़ हूँ[३]॥२५॥
-</details>
-
-[६_२५]:‘सुख’ शब्द यहाँ प्रिय (अनुकूल) वस्तुके संयोगसे और अप्रिय (प्रतिकूल)-के वियोगसे होनेवाले सब प्रकारके सुखोंका वाचक है। इसी प्रकार प्रियके वियोगसे और अप्रियके संयोगसे होनेवाले आधिभौतिक, आधिदैविक और आध्यात्मिक—सब प्रकारके दुःखोंका वाचक यहाँ ‘दुःख’ शब्द है।
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अश्वत्थः सर्ववृक्षाणां देवर्षीणां च नारदः।  
-गन्धर्वाणां चित्ररथः सिद्धानां कपिलो मुनिः ॥ २६ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-I am the figtree among all trees, I am Narada among the celestial Rishis. I am Chitraratha among the Gandharvas and the ascetic Kapila among ascetics crowned with Yoga success.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-अश्वत्थः सर्ववृक्षाणां देवर्षीणां च नारदः।  
-गन्धर्वाणां चित्ररथः सिद्धानां कपिलो मुनिः ॥ २६ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं सब वृक्षोंमें पीपलका वृक्ष,[४] देवर्षियोंमें नारद मुनि[५], गन्धर्वोंमें चित्ररथ[६_२६] और सिद्धोंमें कपिल मुनि हूँ[७]॥
-</details>
-
-[६_२६]:श्रद्धा-भक्तिपूर्वक भगवान्‌के नाम, गुण, प्रभाव, लीला और स्वरूपका कीर्तन और गायन करना तथा कथा-व्याख्यानादिद्वारा लोगोंमें प्रचार करना और उनकी स्तुति करना आदि सब भगवान्‌का कथन करना है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एकमक्षरमोङ्काराख्यम्। जपयज्ञो हिंसाशून्यत्वात्। स्थावराणां स्थितिमताम्॥10.25 -- 10.26॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-उच्चैः-श्रव-समश्वानां विद्धि माममृतोद्भवम् ।  
-ऐरावतं गजेन्द्राणां नराणां च नराधिपम् ॥ २७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu/)
 
-Know me to be Uchchaisravas among horses, brought forth by (the churning for) nectar, Airavata among princely elephants, and the king among men.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.26" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md">
 
-उच्चैःश्रवसमश्वानां विद्धि माममृतोद्भवम् ।  
-ऐरावतं गजेन्द्राणां नराणां च नराधिपम् ॥ २७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.26 …{Loading}…</h2></summary>
+
+**अश्वत्थः** सर्व-वृक्षाणां  
+देवर्षीणां च **नारदः**।  
+गन्धर्वाणां **चित्ररथः**  
+सिद्धानां **कपिलो** मुनिः॥10.26॥+++(4)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-घोड़ोंमें अमृतके साथ उत्पन्न होनेवाला उच्चैःश्रवा नामक घोड़ा, श्रेष्ठ हाथियोंमें ऐरावत नामक हाथी[८] और _मनुष्योंमें राजा_ १_ मुझको जान॥२७॥_
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अमृतोद्भवममृतमथनावसरे उद्भवो यस्य तम् ॥२७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आयुधानामहं वज्रं धेनूनामस्मि कामधुक्।  
-प्रजनश्चास्मि कन्दर्पः सर्पाणामस्मि वासुकिः ॥ २८ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav/)
 
-Among weapons I am the thunderbolt, among cows I am (she called) Kamadhuk. I am Kandarpa the cause of reproduction, I am Vasuki among serpents.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.27" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam.md">
 
-आयुधानामहं वज्रं धेनूनामस्मि कामधुक्।  
-प्रजनश्चास्मि कन्दर्पः सर्पाणामस्मि वासुकिः ॥ २८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.27 …{Loading}…</h2></summary>
+
+**उच्चैःश्रवसम्** अश्वानां  
+विद्धि माम् अमृतोद्भवम्।  
+**ऐरावतं** गजेन्द्राणां  
+नराणां च **नराधिपम्**॥10.27॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं शास्त्रोंमें वज्र[२] और गौओंमें कामधेनु[३] हूँ। शास्त्रोक्त रीतिसे संतानकी उत्पत्तिका हेतु कामदेव[४] हूँ और सर्पोंमें सर्पराज वासुकि[५] हूँ॥२८॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-प्रजनोऽपत्यजनयिता कन्दर्पः कामो न तु वृथामैथुनरूपः ॥२८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अनन्तश्चास्मि नागानां वरुणो यादसामहम्।  
-पितॄणामर्यमा चास्मि यमः संयमतामहम् ॥ २९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam/)
 
-I am Ananta among Nagas, I am Varuna among acquatic beings, I am Aryaman among the Pitris, and Yama among those that judge and punish.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.28" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md">
 
-अनन्तश्चास्मि नागानां वरुणो यादसामहम्।  
-पितॄणामर्यमा चास्मि यमः संयमतामहम् ॥ २९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.28 …{Loading}…</h2></summary>
+
+आयुधानाम् अहं **वज्रं**  
+धेनूनाम् अस्मि **कामधुक्**।  
+प्रजनश्+++(=प्रजनयिता)+++ चास्मि **कन्दर्पः**  
+सर्पाणाम् अस्मि **वासुकिः**॥10.28॥+++(4)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं नागोंमें शेषनाग[६_२९] और जलचरोंका अधिपति वरुणदेवता[७] हूँ और पितरोंमें अर्यमा[८] नामक पितर तथा शासन करनेवालोंमें यमराज[९] मैं हूँ॥२९॥
-</details>
-
-[६_२९]:जगत्‌की उत्पत्ति, स्थिति और संहार करनेके लिये, धर्मकी स्थापना और भक्तोंको दर्शन देकर उनका उद्धार करनेके लिये, देवताओंका संरक्षण और राक्षसोंका संहार करनेके लिये एवं अन्यान्य कारणोंसे भगवान् भिन्न-भिन्न लीलामय स्वरूप धारण किया करते हैं। उन सबको देवता और दानव नहीं जानते—यह कहकर अर्जुनने यह भाव दिखलाया है कि मायासे नाना रूप धारण करनेकी शक्ति रखनेवाले दानवलोग तथा इन्द्रियातीत विषयोंका प्रत्यक्ष करनेवाले देवतालोग भी आपके उन लीलामय रूपोंको, उनके धारण करनेकी दिव्य शक्ति और युक्तिको, उनके निमित्तको और उनकी लीलाओंके रहस्यको नहीं जान सकते; फिर साधारण मनुष्योंकी तो बात ही क्या है?
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-नागानां सर्पावान्तरभेदानाम्। यादसां जलचराणाम्। संयमतां नियमनकर्तॄणाम् ॥२९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_प्रह्लादश्चास्मि दैत्यानां कालः_ १०_ कलयतामहम्।_  
-मृगाणां च मृगेन्द्रोऽहं वैनतेयश्च पक्षिणाम् ॥ ३० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj/)
 
-I am Prahlada among the Daityas, and Time among things that count. I am the lion among the beasts, and Vinata's son among winged creatures. Of purifiers I am the wind. I am Rama among wielders of weapons.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.29" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md">
 
-_प्रह्लादश्चास्मि दैत्यानां कालः_ १०_ कलयतामहम्।_  
-मृगाणां च मृगेन्द्रोऽहं वैनतेयश्च पक्षिणाम् ॥ ३० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.29 …{Loading}…</h2></summary>
+
+**अनन्तश्** चास्मि नागानां  
+**वरुणो** यादसाम् अहम्।  
+पितॄणाम् **अर्यमा** चास्मि  
+**यमः** संयमताम् अहम्॥10.29॥+++(4)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं दैत्योंमें प्रह्लाद[११] और गणना करनेवालोंका समय हूँ तथा पशुओंमें मृगराज[१२] सिंह और पक्षियोंमें मैं गरुड़[१३] हूँ॥३०॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-कलयतां गणनं कुर्वताम् ॥३०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-पवनः पवतामस्मि रामः शस्त्रभृतामहम्।  
-झषाणां मकरश्चास्मि स्रोतसामस्मि जाह्नवी ॥ ३१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA/)
 
-I am the Makara among fishes, and I am Jahnavi (Ganga) among streams.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.30" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md">
 
-पवनः पवतामस्मि रामः शस्त्रभृतामहम्।  
-झषाणां मकरश्चास्मि स्रोतसामस्मि जाह्नवी ॥ ३१ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.30 …{Loading}…</h2></summary>
+
+**प्रह्लादश्** चास्मि दैत्यानां  
+**कालः** कलयताम् अहम्।  
+मृगाणां च **मृगेन्द्रो** ऽहं  
+**वैनतेयश्** च पक्षिणाम्॥10.30॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं पवित्र करनेवालोंमें वायु और शस्त्रधारियोंमें श्रीराम[१] हूँ तथा मछलियोंमें मगर[२] हूँ और नदियोंमें श्रीभागीरथी गंगाजी हूँ[३]॥३१॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-पवतां पावयितॄणां वेगवतां वा। रामो दाशरथिः। रामादीनां परमेश्वराणामपि विभूतिमध्ये गणनं ध्यानार्थम्। झषाणां मत्स्यादीनां मकरो जातिभेदः। स्रोतसां नदीनाम् ॥३१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्गाणामादिरन्तश्च मध्यं चैवाहमर्जुन ।  
-अध्यात्मविद्या विद्यानां वादः प्रवदतामहम् ॥ ३२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi/)
 
-Of created things I am the beginning and the end and also the middle, O Arjuna. I am the knowledge of Supreme Spirit among all kinds of knowledge, and the disputation among disputants.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.31" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/31_pavanaH_pavatAmas.md">
 
-सर्गाणामादिरन्तश्च मध्यं चैवाहमर्जुन ।  
-अध्यात्मविद्या विद्यानां वादः प्रवदतामहम् ॥ ३२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.31 …{Loading}…</h2></summary>
+
+**पवनः** पवताम् अस्मि  
+**रामः** शस्त्रभृतामहम्।  
+झषाणां **मकरश्** चास्मि  
+स्रोतसाम् अस्मि **जाह्नवी**॥10.31॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! सृष्टियोंका आदि और अन्त तथा मध्य भी मैं ही हूँ। मैं विद्याओंमें अध्यात्मविद्या[४] अर्थात् ब्रह्मविद्या और परस्पर विवाद करने-वालोंका तत्त्व-निर्णयके लिये किया जानेवाला वाद[५_३२] हूँ॥३२॥
-</details>
-
-[५_३२]:‘गुडाका’ निद्राको कहते हैं। उसके स्वामीको ‘गुडाकेश’ कहते हैं। भगवान् अर्जुनको ‘गुडाकेश’ नामसे सम्बोधित करके यह भाव दिखलाते हैं कि तुम निद्रापर विजय प्राप्त कर चुके हो; अतएव मेरे उपदेशको धारण करके अज्ञाननिद्राको भी जीत सकते हो।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सर्गाणां भौतिकानां भूतानामादिरन्त इति प्रागेवोक्तत्वात्। विद्यानां चतुर्दशसङ्ख्यानां मध्ये अध्यात्मविद्या बन्धच्छेदहेतुत्वात्। प्रवदतां प्रवक्तृद्वारेण वदनभेदा एव वादजल्पवितण्डा इह गृह्यन्ते। तेषां मध्ये वादस्तत्त्वनिर्णयार्थत्वादहम् ॥३२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अक्षराणामकारोऽस्मि द्वन्द्वः सामासिकस्य च।  
-अहमेवाक्षयः कालो धाताहं विश्वतोमुखः ॥ ३३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/31_pavanaH_pavatAmas/)
 
-Among all letters I am the letter A, and (the compound called) Dwanda among all compounds.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/31_pavanaH_pavatAmas.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/31_pavanaH_pavatAmas.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/31_pavanaH_pavatAmas.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/31_pavanaH_pavatAmas.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.32" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas.md">
 
-अक्षराणामकारोऽस्मि द्वन्द्वः सामासिकस्य च।  
-अहमेवाक्षयः कालो धाताहं विश्वतोमुखः ॥ ३३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.32 …{Loading}…</h2></summary>
+
+**सर्गाणाम्** आदिर् अन्तश् च  
+मध्यं चैवाहम् अर्जुन।  
+**अध्यात्म-विद्या** विद्यानां  
+**वादः** प्रवदतामहम्॥10.32॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं अक्षरोंमें अकार[६_३३] हूँ और समासोंमें द्वन्द्व[७_३३] नामक समास हूँ। अक्षय काल[८] अर्थात् कालका भी महाकाल तथा सब ओर मुखवाला विराट्स्वरूप, सबका धारण-पोषण करनेवाला भी मैं ही हूँ॥३३॥
-</details>
-
-[६_३३]:अश्विनी, भरणी और कृतिका आदि जो सत्ताईस नक्षत्र हैं, उन सबके स्वामी और सम्पूर्ण तारा-मण्डलके राजा होनेसे चन्द्रमा भगवान्‌की प्रधान विभूति हैं। इसलिये यहाँ उनको भगवान्‌ने अपना स्वरूप बतलाया है।
-
-[७_३३]:प्रत्येक क्रिया करते हुए निरन्तर परम आनन्दका अनुभव करना ही ‘नित्य संतुष्ट रहना’ है। इस प्रकार संतुष्ट रहनेवाले भक्तकी शान्ति, आनन्द और संतोषका कारण केवल भगवान्‌के नाम, गुण, प्रभाव, लीला और स्वरूप आदिका श्रवण, मनन और कीर्तन तथा पठन-पाठन आदि ही होता है। सांसारिक वस्तुओंसे उसके आनन्द और संतोषका कुछ भी सम्बन्ध नहीं रहता।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अक्षराणां मध्ये अकारः। “अकारो वै सर्वा वाक्” इति श्रुतेः। सामासिकस्य समाससमुदायस्य मध्येऽहं द्वन्द्वोऽस्मि। उभयपदार्थप्रधानत्वादिति प्राञ्चः। सममेकत्रासनं समासो विदुषां वा गुरुशिष्याणां वा मन्त्रार्थकथनार्थं वा एकत्रावस्थानं तत्र विदितमर्थजातं सामासिकम्। चातुरर्थिकष्ठक् “ठस्येकः” इतीकादेशः। “यस्येति च” इत्यलोपः। तस्य मध्ये द्वन्द्वो रहस्योऽर्थोऽहम्। “द्वन्द्वं रहस्य -” इति सूत्रे द्वन्द्वशब्दस्य रहस्यवाचित्वं शाब्दिकप्रसिद्धम्। अक्षयः क्षयहीनः कालः क्षणादिः परो वा ईश्वरः कालस्यापि कालोऽस्मि। धाता कर्मफलप्रदः। विश्वतोमुखः। सर्वप्राणितृप्त्या तृप्यामीत्यर्थः ॥३३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-मृत्युः सर्व-हरश्चाहमुद्भवश् च भविष्यताम् ।  
-कीर्तिः श्रीर्वाक् च नारीणां स्मृतिर्मेधा धृतिः क्षमा ॥ ३४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas/)
 
-मृत्युः सर्वहरश्चाहमुद्भवश्च भविष्यताम् ।  
-कीर्तिः श्रीर्वाक् च नारीणां स्मृतिर्मेधा धृतिः क्षमा ॥ ३४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.33" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/33_axarANAmakAro-smi.md">
 
-मैं सबका नाश करनेवाला मृत्यु और उत्पन्न होनेवालोंका उत्पत्तिहेतु[१] हूँ तथा स्त्रियोंमें कीर्ति, श्री, वाक्, स्मृति, मेधा, धृति और क्षमा[२] हूँ॥३४॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.33 …{Loading}…</h2></summary>
 
-[२]:यहाँ ‘भूत’ शब्दसे चराचर समस्त देहधारी प्राणी समझने चाहिये। ये सब प्राणी भगवान्‌से ही उत्पन्न होते हैं, उन्हींमें स्थित हैं और प्रलयकालमें भी उन्हींमें लीन होते हैं; भगवान् ही सबके मूल कारण और आधार हैं—यही भाव दिखलानेके लिये भगवान्‌ने अपनेको उन सबका आदि, मध्य और अन्त बतलाया है।
+अक्षराणाम् **अकारो** ऽस्मि  
++++(उभयपदार्थप्रधानत्वान्मुख्यः)+++ **द्वन्द्वः** सामासिकस्य च।  
+अहम् एवाक्षयः **कालो**  
+**धाता** ऽहं विश्वतोमुखः॥10.33॥+++(5)+++
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सर्वहरः प्रलयकालिको मृत्युरस्मि। भविष्यतां भाविकल्याणानामुद्भव ऐश्वर्योत्कर्षोऽहम्। कीर्त्यादिसप्तकमप्यहं यासां संश्रयमात्रेण मनुष्येषु कृतार्थताबुद्धिर्भवति ॥३४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-बृहत्साम तथा साम्नां गायत्री छन्दसामहम्।  
-मासानां मार्गशीर्षो ऽहमृतूनां कुसुमाकरः ॥ ३५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/33_axarANAmakAro-smi/)
 
-I am also Time Eternal, and I am the Ordainer with face turned on every side. I am Death that seizeth all, and the source of all, that is to be. Among females, I am Fame, Fortune, Speech, Memory, Intelligence, Constancy, Forgiveness. Of the Sama hymns, I am the Vrihat-sama and Gayatri among metres. Of the months, I am Margasirsha, of the seasons (I am) that which is productive of flowers.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/33_axarANAmakAro-smi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/33_axarANAmakAro-smi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/33_axarANAmakAro-smi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/33_axarANAmakAro-smi.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.34" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/34_mRtyuH.md">
 
-बृहत्साम तथा साम्नां गायत्री छन्दसामहम्।  
-मासानां मार्गशीर्षोऽहमृतूनां कुसुमाकरः ॥ ३५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.34 …{Loading}…</h2></summary>
+
+**मृत्युः** सर्व-हरश् चाहम्  
+**उद्भवश्** च भविष्यताम्।  
+**कीर्तिः श्रीर् वाक्** च नारीणां  
+**स्मृतिर् मेधा धृतिः क्षमा**॥10.34॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-तथा गायन करनेयोग्य श्रुतियोंमें मैं बृहत्साम[३] और छन्दोंमें गायत्री[४] छन्द हूँ तथा महीनोंमें मार्गशीर्ष[५] और ऋतुओंमें वसन्त[६] मैं हूँ॥३५॥
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-बृहत्साम तथा साम्नां गायत्री च्छन्दसामहम्।  
-मासानां मार्गशीर्षोऽहमृतूनां कुसुमाकरः ॥३५॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-बृहत्साम “त्वामिद्धि हवामहे” इत्यस्यामृचि गीयमानं साम पृष्ठ्यस्तोत्रे विनियुक्तमिन्द्रदेवत्यं तत् साम्नां मध्येऽहमस्मि। छन्दसां मध्ये गायत्री, द्विजत्वसम्पादनात्सोमाहरणाच्च श्रेष्ठाहमस्मि। कुसुमाकरो वसन्तः ॥३५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम् ।  
-जयोऽस्मि व्यवसायोऽस्मि सत्त्वं सत्त्ववतामहम् ॥ ३६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/34_mRtyuH/)
 
-I am the game of dice of them that cheat, and the splendour of those that are splendid. I am Victory, I am Exertion, I am the goodness of the good.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/34_mRtyuH.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/34_mRtyuH.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/34_mRtyuH.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/34_mRtyuH.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.35" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/35_bRhatsAma_tathA.md">
 
-द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम् ।  
-जयोऽस्मि व्यवसायोऽस्मि सत्त्वं सत्त्ववतामहम् ॥ ३६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.35 …{Loading}…</h2></summary>
+
+**बृहत्-साम** तथा साम्नां  
+**गायत्री** छन्दसाम् अहम्।  
++++(-1400तो -600 BCE वसन्तादिम् इवासूचयद् इति)+++ मासानां **मार्गशीर्षो** ऽहम्  
+**ऋतूनां** कुसुमाकरः॥10.35॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं छल करनेवालोंमें जूआ[१] और प्रभावशाली पुरुषोंका प्रभाव हूँ। मैं जीतनेवालोंका विजय हूँ। निश्चय करनेवालोंका निश्चय और सात्त्विक पुरुषोंका सात्त्विकभाव[२_३६] हूँ॥३६॥
-</details>
-
-[२_३६]:भगवान्‌का जो भक्तोंके अन्तःकरणमें अपने प्रभाव और महत्त्वादिके रहस्यसहित निर्गुण-निराकार तत्त्वको तथा लीला, रहस्य, महत्त्व और प्रभाव आदिके सहित सगुण-निराकार और साकार तत्त्वको यथार्थरूपसे समझनेकी शक्ति प्रदान करना है—वही ‘बुद्धि (तत्त्वज्ञानरूप) योगका प्रदान करना’ है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-व्यवसायो निश्चय उद्यमो वा ॥३६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनंजयः।  
-मुनीनामप्यहं व्यासः कवीनामुशना कविः ॥ ३७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/35_bRhatsAma_tathA/)
 
-I am Vasudeva among the Vrishnis, I am Dhananjaya among the sons of Pandu. I am even Vyasa among the ascetics, and Usanas among seers.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/35_bRhatsAma_tathA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/35_bRhatsAma_tathA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/35_bRhatsAma_tathA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/35_bRhatsAma_tathA.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.36" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md">
 
-वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनंजयः।  
-मुनीनामप्यहं व्यासः कवीनामुशना कविः ॥ ३७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.36 …{Loading}…</h2></summary>
+
+**द्यूतं** छलयताम् अस्मि  
+**तेजस्** तेजस्विनाम् अहम्।  
+**जयो** ऽस्मि **व्यवसायो** ऽस्मि  
+**सत्त्वं** सत्त्ववताम् अहम्॥10.36॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वृष्णिवंशियोंमें वासुदेव[३] अर्थात् मैं स्वयं तेरा सखा, पाण्डवोंमें धनंजय[४] अर्थात् तू, मुनियोंमें वेदव्यास[५] और कवियोंमें शुक्राचार्य कवि[६] भी मैं ही हूँ॥३७॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-वृष्णीनां यादवानाम्। उशना शुक्रः ॥३७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-दण्डो दमयतामस्मि नीतिरस्मि जिगीषताम्।  
-_मौनं चैवास्मि गुह्यानां ज्ञानं ज्ञानवतामहम्_ ७_ ॥ ३८ ॥_
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA/)
 
-दण्डो दमयतामस्मि नीतिरस्मि जिगीषताम्।  
-_मौनं चैवास्मि गुह्यानां ज्ञानं ज्ञानवतामहम्_ ७_ ॥ ३८ ॥_
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.37" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev.md">
 
-मैं दमन करनेवालोंका दण्ड[८] अर्थात् दमन करनेकी शक्ति हूँ, जीतनेकी इच्छावालोंकी नीति[१] हूँ, गुप्त रखनेयोग्य भावोंका रक्षक मौन[२] हूँ और ज्ञानवानोंका तत्त्वज्ञान मैं ही हूँ॥३८॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.37 …{Loading}…</h2></summary>
+
+वृष्णीनां **वासुदेवो** ऽस्मि  
+पाण्डवानां **धनंजयः**।  
+मुनीनाम् अप्यहं **व्यासः**  
+कवीनाम् उशना कविः॥10.37॥+++(5)+++
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-दमयतां राजादीनां दमनसाधनं दण्डोऽहमस्मि। जिगीषतां जेतुमिच्छतां जयसाधनं नीतिरस्मि। मौनं वाचो निग्रहः ॥३८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यच्चापि सर्वभूतानां बीजं तदहमर्जुन।  
-न तदस्ति विना यत् स्यान्मया भूतं चराचरम् ॥ ३९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev/)
 
-I am the Rod of those that chastise, I am the Policy of those that seek victory. I am silence among those that are secret. I am the Knowledge of those that are possessed of Knowledge. That which is the Seed of all things, I am that, O Arjuna. There is nothing mobile or immobile, which can exist without me. There is no end, O chastiser of foes, of my divine perfections.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.38" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas.md">
 
-यच्चापि सर्वभूतानां बीजं तदहमर्जुन।  
-न तदस्ति विना यत् स्यान्मया भूतं चराचरम् ॥ ३९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.38 …{Loading}…</h2></summary>
+
+**दण्डो** दमयताम् अस्मि  
+**नीतिर्** अस्मि जिगीषताम्।  
+**मौनं** चैवास्मि गुह्यानां  
+**ज्ञानं** ज्ञानवताम् अहम्॥10.38॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-और हे अर्जुन! जो सब भूतोंकी उत्पत्तिका कारण है, वह भी मैं ही हूँ;[३_३९] क्योंकि ऐसा चर और अचर कोई भी भूत नहीं है, जो मुझसे रहित हो[४]॥३९॥
-</details>
-
-[३_३९]:भगवान्‌को ही अपना परम प्रेमी, परम सुहृद्, परम आत्मीय, परम गति और परम प्रिय समझनेके कारण जिनका चित्त अनन्यभावसे भगवान्‌में लगा हुआ है (गीता ८।१४; ९।२२)। भगवान्‌के सिवा किसी भी वस्तुमें जिनकी प्रीति, आसक्ति या रमणीय बुद्धि नहीं है; जो सदा-सर्वदा ही भगवान्‌के नाम, गुण, प्रभाव, लीला और स्वरूपका चिन्तन करते रहते हैं और जो शास्त्रविधिके अनुसार कर्म करते हुए उठते-बैठते, सोते-जागते, चलते-फिरते, खाते-पीते, व्यवहारकालमें और ध्यानकालमें कभी क्षणमात्र भी भगवान्‌को नहीं भूलते, ऐसे नित्य-निरन्तर चिन्तन करनेवाले भक्तोंके लिये ही यहाँ भगवान्‌ने ‘मच्चित्ताः’ विशेषणका प्रयोग किया है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सर्वभूतानां बीजमित्यनेन सर्वभूतानि मद्विभूतिरिति दर्शितम् । तदेवोपपादयति -- न तदस्तीति। मया विना भूतं किमपि नास्ति, उपादेयस्योपादानमन्तरेण स्थित्यसम्भवात् ॥३९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नान्तोऽस्ति मम दिव्यानां विभूतीनां परंतप।  
-एष तूद्देशतः प्रोक्तो विभूतेर्विस्तरो मया ॥ ४० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas/)
 
-This recital of the extent of (those) perfections hath been uttered by me by way (only) of instancing them.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.39" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md">
 
-नान्तोऽस्ति मम दिव्यानां विभूतीनां परंतप।  
-एष तूद्देशतः प्रोक्तो विभूतेर्विस्तरो मया ॥ ४० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.39 …{Loading}…</h2></summary>
+
+यच् चापि सर्वभूतानां  
+**बीजं** तद् अहम् अर्जुन।  
+न तद् अस्ति विना यत् स्यान्  
+मया भूतं चराचरम्॥10.39॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे परंतप! मेरी दिव्य विभूतियोंका अन्त नहीं है, मैंने अपनी विभूतियोंका यह विस्तार तो तेरे लिये एकदेशसे अर्थात् संक्षेपसे कहा है॥४०॥  
-सम्बन्ध—अठारहवें श्लोकमें अर्जुनने भगवान्‌से उनकी विभूति और योगशक्तिका वर्णन करनेकी प्रार्थना की थी, उसके अनुसार भगवान् अपनी दिव्य विभूतियोंका वर्णन समाप्त करके अब संक्षेपमें अपनी योगशक्तिका वर्णन करते हैं—
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-नान्तोऽस्तीति। उद्देशत एकदेशेन विभूतेर्विस्तरो विस्तारो मया प्रोक्तः ॥४०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यद् यद् विभूतिमत् सत्त्वं श्रीमदूर्जितमेव वा॥  
-तत् तदेवावगच्छ त्वं मम तेजोंऽशसम्भवम् ॥ ४१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh/)
 
-Whatever of exalted things (there is) or glorious, or strong, understand thou that everything is born of a portion of my energy.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.40" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/40_nAnto-sti_mama.md">
 
-यद् यद् विभूतिमत् सत्त्वं श्रीमदूर्जितमेव वा॥  
-तत् तदेवावगच्छ त्वं मम तेजोंऽशसम्भवम् ॥ ४१ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.40 …{Loading}…</h2></summary>
+
+नान्तो ऽस्ति मम दिव्यानां  
+विभूतीनां परंतप।  
+एष **तूद्देशतः प्रोक्तो**  
+विभूतेर् विस्तरो मया॥10.40॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो-जो भी विभूतियुक्त अर्थात् ऐश्वर्ययुक्त, कान्तियुक्त और शक्तियुक्त वस्तु है, उस-उसको तू मेरे तेजके अंशकी ही अभिव्यक्ति[५] जान॥४१॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सर्वभूतानां बीजमहमित्युक्त्या स्वस्य सार्वात्म्योक्तेः सर्वं स्वविभूतिरित्युक्तमेव तथापि तद्ग्रहणाशक्तं प्रति प्राह -- यद्यदिति। यद्यत्सत्त्वं प्राणि विभूतिमदैश्वर्ययुक्तम्। श्रीर्लक्ष्मीः शोभा वा तद्युक्तम्। ऊर्जितं बलाद्यतिशययुक्तम्। तत्तत्सर्वं मम तेजसश्चिच्छक्तेरंशसम्भवमंशात्सम्भूतं त्वमवगच्छ जानीहि। लोके यदतिरमणीयं तद्भगवतो रूपमिति ध्यायेदित्यर्थः ॥४१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अथवा बहुनैतेन किं ज्ञानेत तवार्जुन।  
-विष्टभ्याहमिदं कृत्स्नकांशेन स्थितो जगत् ॥ ४२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/40_nAnto-sti_mama/)
 
-Or rather, what hast thou to do, by knowing all this in detail, O Arjuna?
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/40_nAnto-sti_mama.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/40_nAnto-sti_mama.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/40_nAnto-sti_mama.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/40_nAnto-sti_mama.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.41" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/41_yadyadvibhUtimats.md">
 
-अथवा बहुनैतेन किं ज्ञानेत तवार्जुन।  
-विष्टभ्याहमिदं कृत्स्नकांशेन स्थितो जगत् ॥ ४२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.41 …{Loading}…</h2></summary>
+
+यद् यद् विभूतिमत् सत्त्वं  
+**श्रीमद् ऊर्जितम्** एव वा।  
+तत् तद् एवावगच्छ त्वं  
+मम तेजोंऽश-संभवम्॥10.41॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+</div>
 
-अथवा हे अर्जुन! इस बहुत जाननेसे तेरा क्या प्रयोजन है?[१_४२] मैं इस सम्पूर्ण जगत्‌को अपनी योगशक्तिके[२_४२] एक अंशमात्रसे धारण करके स्थित हूँ॥४२॥
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/41_yadyadvibhUtimats/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/41_yadyadvibhUtimats.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/41_yadyadvibhUtimats.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/41_yadyadvibhUtimats.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/41_yadyadvibhUtimats.md"></div>
 </details>
 
-[१_४२]:इससे यह भाव दिखलाया है कि पूर्वश्लोकमें भगवान्‌के जिन भक्तोंका वर्णन हुआ है, वे भोगोंकी कामनाके लिये भगवान्‌को भजनेवाले नहीं हैं, किंतु किसी प्रकारका भी फल न चाहकर केवल निष्काम अनन्य प्रेमभावपूर्वक ही भगवान्‌का, उस श्लोकमें कहे हुए प्रकारसे, निरन्तर भजन करनेवाले हैं।
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.42" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten.md">
 
-[२_४२]:यहाँ ‘ऋषिगण’ शब्दसे मार्कण्डेय, अंगिरा आदि समस्त ऋषियोंको समझना चाहिये। अपनी मान्यताके समर्थनमें अर्जुन उनके कथनका प्रमाण दे रहे हैं। अभिप्राय यह है कि वे लोग आपको सनातन—नित्य एकरस रहनेवाले, क्षय-विनाशरहित, दिव्य—स्वतःप्रकाश और ज्ञानस्वरूप, सबके आदिदेव तथा अजन्मा—उत्पत्तिरूप विकारसे रहित और सर्वव्यापी बतलाते हैं। अतः आप ‘परम ब्रह्म’, ‘परम धाम’ और ‘परम पवित्र’ हैं—इसमें कुछ भी संदेह नहीं है।
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.42 …{Loading}…</h2></summary>
+
+अथवा बहुनैतेन  
+किं ज्ञातेन तवार्जुन।  
+विष्टभ्याहम् इदं कृत्स्नम्  
+**एकांशेन स्थितो जगत्**॥10.42॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten.md"></div>
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 
@@ -1372,18 +1146,9 @@ Or rather, what hast thou to do, by knowing all this in detail, O Arjuna?
 
 इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्भगवद्‌गीतापर्वके अन्तर्गत ब्रह्मविद्या एवं योगशास्त्ररूप श्रीमद्भगवद्‌गीतोपनिषद्, श्रीकृष्णार्जुनसंवादमें विभूतियोग नामक दसवाँ अध्याय पूरा हुआ॥१०॥ भीष्मपर्वमें चौंतीसवाँ अध्याय पूरा हुआ॥३४॥
 </details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अथवा बहुनैतेन किं ज्ञातेन तवार्जुन।  
-विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत् ॥४२॥
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-उत्तमाधिकारिणमुद्दिश्याह -- अथवेति। मूढान्प्रत्येतदुक्तम् । त्वं तु एतावदेव विद्धि। एकांशेन एकदेशेनाहमिदं विष्टभ्य व्याप्य स्थितोऽस्मि। “पादोऽस्य विश्वा भूतानि” इति श्रुतेः। तस्मात्परिच्छिन्नं दर्शनं त्यक्त्वा सर्वत्र ब्रह्मबुद्धिमेव कुर्वित्याशयः ॥४२॥
-</details>
-</details>
+<details><summary>गोरक्षपुर-टिप्पनी (परिशिष्टम्)</summary>
 
 [९]:भोगासक्त मनुष्योंको नित्य और सुखप्रद प्रतीत होनेवाले समस्त सांसारिक भोगोंको अनित्य, क्षणिक और दुःखमूलक समझकर उनमें मोहित न होना—यही ‘असम्मोह’ है।
 
@@ -1391,13 +1156,11 @@ Or rather, what hast thou to do, by knowing all this in detail, O Arjuna?
 
 [११]:‘चत्वारः पूर्वे’ से सबसे पहले होनेवाले सनक, सनन्दन, सनातन और सनत्कुमार—इन चारोंको लेना चाहिये। ये भी भगवान्‌के ही स्वरूप हैं और ब्रह्माजीके तप करनेपर स्वेच्छासे प्रकट हुए हैं। ब्रह्माजीने स्वयं कहा है—
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>उद्धृतं मूलम् (गोरक्षपुर-टिप्पनी)</summary>
 
 तप्तं तपो विविधलोकसिसृक्षया मे आदौ सनात् स्वतपसः स चतुःसनोऽभूत्।  
 प्राक्-कल्प-सम्प्लव-विनष्टमिहात्म-तत्त्वं सम्यग् जगाद मुनयो यदचक्षतात्मन्॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1409,45 +1172,15 @@ Or rather, what hast thou to do, by knowing all this in detail, O Arjuna?
 
 (श्रीमद्भागवत २।७।५)
 </details>
-</details>
 
 ‘मैंने विविध प्रकारके लोकोंको उत्पन्न करनेकी इच्छासे जो सबसे पहले तप किया, उस मेरी अखण्डित तपस्यासे ही भगवान् स्वयं सनक, सनन्दन, सनातन और सनत्कुमार—इन चार ‘सन’ नामवाले रूपोंमें प्रकट हुए और पूर्वकल्पमें प्रलयकालके समय जो आत्मतत्त्वके ज्ञानका प्रचार इस संसारमें नष्ट हो गया था, उसका इन्होंने भलीभाँति उपदेश किया, जिससे उन मुनियोंने अपने हृदयमें आत्मतत्त्वका साक्षात्कार किया।’
 
 [१]:सप्तर्षियोंके लक्षण बतलाते हुए कहा गया है—
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>उद्धृतं मूलम् (गोरक्षपुर-टिप्पनी)</summary>
 
 एतान् भावानधीयाना ये चैत ऋषयो मताः। सप्तैते सप्तभिश्चैव गुणैः सप्तर्षयः स्मृताः॥  
 दीर्घायुषो मन्त्रकृत ईश्वरा दिव्यचक्षुषः। वृद्धाः प्रत्यक्षधर्माणो गोत्रप्रवर्तकाश्च ये॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Supporting this entire universe with only a portion (of myself), I stand. " [^g6_6_34_3_n1] [^g6_6_34_3_n2] [^g6_6_34_3_n3] [^g6_6_34_3_n4] [^g6_6_34_3_n5] [^g6_6_34_3_n6] [^g6_6_34_3_n7] [^g6_6_34_3_n8] [^g6_6_34_3_n9] [^g6_6_34_3_n10] [^g6_6_34_3_n11]
-
-[^g6_6_34_3_n1]: Vistarasya evidently refers (as explained by all the commentators) to Vibhutinam. it is a question of grammar and not of doctrine that there can be any difference of opinion. Mr. Davies, however, renders it "of (my) greatness." This is inaccurate.
-
-[^g6_6_34_3_n2]: The Adityas are the solar deities, twelve in number, corresponding to the twelve months of the year. The Maruts are the wind-gods, whose chief is Marichi.
-
-[^g6_6_34_3_n3]: The Rudras are a class of destructive gods, eleven in number. The Vasus are an inferior class of deities, eight in number. The lord of treasures is Kuvera.
-
-[^g6_6_34_3_n4]: The Japa-sacrifice is the sacrifice by meditation which is superior to all sacrifices.
-
-[^g6_6_34_3_n5]: Kamadhuk, the wish-giving cow called Surabhi. The cause of re-production, i.e., I am not the mere carnal passion, but that passion which procreates or is crowned with fruit.
-
-[^g6_6_34_3_n6]: In 28, Vasuki is called the chief of the Sarpas (serpents); in 29 Ananta is spoken of as the chief of the Nagas. The latter are Sarpas as well, Sreedhara says that the distinction lies in the fact of the Nagas being without poison. This is hardly correct.
-
-[^g6_6_34_3_n7]: Pavatam may also mean "of those that have motion." Rama is Dasaratha's son, the hero of Valmiki's poem. Ganga is called Jahnavi because she was, after having been drunk up, let out by the ascetic Jahnu through his knee.
-
-[^g6_6_34_3_n8]: Mr. Davies renders Vedas 'Pravadatam' as "the speech of those that speak." K. T. Telang renders it "the argument of controversialists."
-
-[^g6_6_34_3_n9]: A, or rather the sound of A as in full, is the initial letter of the Sanskrit alphabet. Of compounds, the Dwanda, or the copulative compound, is enumerated first. In other respects again, the Dwanda is the best kind of compound for the words forming it are co-ordinate, without one being dependent on the other or others.
-
-[^g6_6_34_3_n10]: The Vrihat-saman is said to be the best, because it leads to emancipation at once. Thus Sankara. The Margasirsha is the month from the middle of February to the middle of March. Productive of flowers, i.e., the Spring.
-
-[^g6_6_34_3_n11]: Mr. Davies renders the last line of this verse as "I have established in continuance all this universe by one part myself." This is both obscure and inaccurate.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1460,19 +1193,16 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 (वायुपुराण ६१।९३-९४)
 </details>
-</details>
 
 ‘तथा देवर्षियोंके इन (उपर्युक्त) भावोंका जो अध्ययन (स्मरण) करनेवाले हैं, वे ऋषि माने गये हैं; इन ऋषियोंमें जो दीर्घायु, मन्त्रकर्ता, ऐश्वर्यवान्, दिव्य-दृष्टियुक्त, गुण, विद्या और आयुमें वृद्ध, धर्मका प्रत्यक्ष (साक्षात्कार) करनेवाले और गोत्र चलानेवाले हैं—ऐसे सातों गुणोंसे युक्त सात ऋषियोंको ही सप्तर्षि कहते हैं।’ इन्हींसे प्रजाका विस्तार होता है और धर्मकी व्यवस्था चलती है।
 
 यहाँ जिन सप्तर्षियोंका वर्णन है, उनको भगवान्‌ने ‘महर्षि’ कहा है और उन्हें संकल्पसे उत्पन्न बतलाया है। इसलिये यहाँ उन्हींका लक्ष्य है, जो ऋषियोंसे भी उच्चस्तरके हैं। ऐसे सप्तर्षियोंका उल्लेख महाभारत-शान्तिपर्वमें मिलता है; इनके लिये साक्षात् परम पुरुष परमेश्वरने देवताओंसहित ब्रह्माजीसे कहा है—
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>उद्धृतं मूलम् (गोरक्षपुर-टिप्पनी)</summary>
 
 मरीचिर् अङ्गिराश् चात्रिः पुलस्त्यः पुलहः क्रतुः। वसिष्ठ इति सप्तैते मानसा निर्मिता हि ते॥  
 एते वेदविदो मुख्या वेदाचार्याश्च कल्पिताः। प्रवृत्ति-धर्मिणश् चैव प्राजापत्ये च कल्पिताः॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1483,7 +1213,6 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 
 (महा०, शान्ति० ३४०।६९-७०)
-</details>
 </details>
 
 ‘मरीचि, अंगिरा, अत्रि, पुलस्त्य, पुलह, क्रतु और वसिष्ठ—ये सातों महर्षि तुम्हारे (ब्रह्माजीके) द्वारा ही अपने मनसे रचे हुए हैं। ये सातों वेदके ज्ञाता हैं, इनको मैंने मुख्य वेदाचार्य बनाया है। ये प्रवृतिमार्गका संचालन करनेवाले हैं और (मेरे ही द्वारा) प्रजापतिके कर्ममें नियुक्त किये गये हैं।’
@@ -1506,13 +1235,11 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 चौदह मनुओंका एक कल्प बीत जानेपर सब मनु भी बदल जाते हैं।
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>उद्धृतं मूलम् (गोरक्षपुर-टिप्पनी)</summary>
 
 [५]:. ऋषीत्येष गतौ धातुः श्रुतौ सत्ये तपस्यथ। एतत् संनियतं यस्मिन् ब्रह्मणा स ऋषिः स्मृतः॥  
 गर्त्य्-अर्थादृषतेर् धातोर् नाम-निर्वृत्तिर् आदितः । यस्मादेष स्वयम्भूतस्तस्माच्च ऋषिता स्मृता ॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1524,29 +1251,23 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 (वायुपुराण ५९।७९, ८१)
 </details>
-</details>
 
 ‘ऋष्’ धातु गमन (ज्ञान), श्रवण, सत्य और तप—इन अर्थोंमें प्रयुक्त होता है। ये सब बातें जिसके अंदर एक साथ निश्चित-रूपसे हों, उसीका नाम ब्रह्माने ‘ऋषि’ रखा है। गत्यर्थक ‘ऋष’ धातुसे ही ‘ऋषि’ शब्दकी निष्पत्ति हुई है और आदिकालमें चूँकि यह ऋषिवर्ग स्वयं उत्पन्न होता है, इसीलिये इसकी ‘ऋषि’ संज्ञा है।’
 
 परम सत्यवादी धर्ममूर्ति पितामह भीष्मजीने भी दुर्योधनको भगवान् श्रीकृष्णका प्रभाव बतलाते हुए कहा है—‘भगवान् वासुदेव सब देवताओंके देवता और सबसे श्रेष्ठ हैं; ये ही धर्म हैं, धर्मज्ञ हैं, वरद हैं, सब कामनाओंको पूर्ण करनेवाले हैं और ये ही कर्ता, कर्म और स्वयंप्रभु हैं। भूत, भविष्यत्, वर्तमान, संध्या, दिशाएँ, आकाश और सब नियमोंको इन्हीं जनार्दनने रचा है। इन महात्मा अविनाशी प्रभुने ऋषि, तप और जगत्‌की सृष्टि करनेवाले प्रजापतिको रचा। सब प्राणियोंके अग्रज संकर्षणको भी इन्होंने ही रचा। लोक जिनको ‘अनन्त’ कहते हैं और जिन्होंने पहाड़ोसमेत सारी पृथ्वीको धारण कर रखा है, वे शेषनाग भी इन्हींसे उत्पन्न हैं; ये ही वाराह, नृसिंह और वामनका अवतार धारण करनेवाले हैं; ये ही सबके माता-पिता हैं, इनसे श्रेष्ठ और कोई भी नहीं है; ये ही केशव परम तेजरूप हैं और सब लोगोंके पितामह हैं, मुनिगण इन्हें हृषीकेश कहते हैं, ये ही आचार्य, पितर और गुरु हैं। ये श्रीकृष्ण जिसपर प्रसन्न होते हैं, उसे अक्षय लोककी प्राप्ति होती है। भय प्राप्त होनेपर जो इन भगवान् केशवके शरण जाता है और इनकी स्तुति करता है, वह मनुष्य परम सुखको प्राप्त होता है। जो लोग भगवान् श्रीकृष्णकी शरणमें चले जाते हैं, वे कभी मोहको नहीं प्राप्त होते। महान् भय (संकट)-में डूबे हुए लोगोंकी भी भगवान् जनार्दन नित्य रक्षा करते हैं।’
 
-<details><summary>सर्वाष् टीकाः</summary>
-
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 
 (महा०, भीष्म० अ० ६७)।
 </details>
-</details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>उद्धृतं मूलम् (गोरक्षपुर-टिप्पनी)</summary>
 
 ....................................................... । देवलोकप्रतिष्ठाश्च ज्ञेया देवर्षयः शुभाः ॥  
 देवर्षयस्तथान्ये च तेषां वक्ष्यामि लक्षणम्। भूत-भव्य-भवज्ज्ञानं सत्याभिव्याहृतं तथा॥  
 सम्बुद्धास्तु स्वयं ये तु सम्बद्धा ये च वै स्वयम्। तपसेह प्रसिद्धा ये गर्भे यैश्च प्रणोदितम्॥  
 मन्त्रव्याहारिणो ये च ऐश्वर्यात् सर्वगाश्च ये। इत्येते ऋषिभिर्युक्ता देवद्विजनृपास्तु ये॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1560,7 +1281,6 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 (वायुपुराण ६१।८८, ९०, ९१, ९२)
 </details>
-</details>
 
 ‘जिनका देवलोकमें निवास है, उन्हें शुभ देवर्षि समझना चाहिये। इनके सिवा वैसे ही जो दूसरे और भी देवर्षि हैं, उनके लक्षण कहता हूँ। भूत, भविष्यत् और वर्तमानका ज्ञान होना तथा सब प्रकारसे सत्य बोलना—देवर्षिका लक्षण है।
 
@@ -1568,13 +1288,11 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 देवर्षि अनेकों हैं, जिनमेंसे कुछके नाम ये हैं—
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>उद्धृतं मूलम् (गोरक्षपुर-टिप्पनी)</summary>
 
 देवर्षी धर्मपुत्रौ तु नरनारायणाचुभौ। बालखिल्याः क्रतोः पुत्राः कर्दमः पुलहस्य तु॥  
 पर्वतो नारदश्चैव कश्यपस्यात्मजावुभौ। ऋषन्ति देवान् यस्मात्ते तस्माद् देवर्षयः स्मृताः॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1586,11 +1304,8 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 (वायुपुराण ६१।८३, ८४, ८५)
 </details>
-</details>
 
 ‘धर्मके दोनों पुत्र नर और नारायण, क्रतुके पुत्र बालखिल्य ऋषि, पुलहके कर्दम, पर्वत और नारद तथा कश्यपके दोनों ब्रह्मवादी पुत्र असित और वत्सल—ये चूँकि देवताओंको अधीन रख सकते हैं, इसलिये इन्हें ‘देवर्षि’ कहते हैं।’
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Misc Detail</summary>
 
@@ -1601,11 +1316,8 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 (६।५।७४)
 </details>
-</details>
 
 ‘सम्पूर्ण ऐश्वर्य, सम्पूर्ण धर्म, सम्पूर्ण यश, सम्पूर्ण श्री, सम्पूर्ण ज्ञान और सम्पूर्ण वैरण्य—इन छहोंका नाम ‘भग’ है। ये सब जिसमें हों, उसे भगवान् कहते हैं।’ वहीं यह भी कहा है—
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Misc Detail</summary>
 
@@ -1616,7 +1328,6 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 (६।५।७८)
 </details>
-</details>
 
 ‘उत्पत्ति और प्रलयको, भूतोंके आने और जानेको तथा विद्या और अविद्याको जो जानता है, उसे ‘भगवान्’ कहना चाहिये।’ अतएव यहाँ अर्जुन श्रीकृष्णको ‘भगवन्’ सम्बोधन देकर यह भाव दिखलाते हैं कि आप सर्वैश्वर्यसम्पन्न और सर्वज्ञ, साक्षात् परमेश्वर हैं—इसमें कुछ भी संदेह नहीं है।
 
@@ -1624,13 +1335,11 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 विश्वमें अनन्त पदार्थों, भावों और विभिन्नजातीय प्राणियोंका विस्तार है। इन सबका यथाविधि नियन्त्रण और संचालन करनेके लिये जगत्स्रष्टा भगवान्‌के अटल नियमके द्वारा विभिन्नजातीय पदार्थों, भावों और जीवोंके विभिन्न समष्टि-विभाग कर दिये गये हैं और उन सबका ठीक नियमानुसार सृजन, पालन तथा संहारका कार्य चलता रहे—इसके लिये प्रत्येक समष्टि-विभागके अधिकारी नियुक्त हैं। रुद्र, वसु आदित्य, इन्द्र, साध्य, विश्वेदेव, मरुत्, पितृदेव, मनु और सप्तर्षि आदि इन्हीं अधिकारियोंकी विभिन्न संज्ञाएँ हैं। इनके मूर्त और अमूर्त दोनों ही रूप माने गये हैं। ये सभी भगवान्‌की विभूतियाँ हैं।
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>उद्धृतं मूलम् (गोरक्षपुर-टिप्पनी)</summary>
 
 सर्वे च देवा मनवः समस्ताः सप्तर्षयो ये मनुसूनवश्च।  
 इन्द्रश्च योऽयं त्रिदशेशभूतो विष्णोरशेषास्तु विभूतयस्ताः॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1642,11 +1351,8 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 (श्रीविष्णुपुराण ३।१।४६)
 </details>
-</details>
 
 ‘सभी देवता, समस्त मनु, सप्तर्षि तथा जो मनुके पुत्र हैं और जो ये देवताओंके अधिपति इन्द्र हैं—ये सभी भगवान् विष्णुकी ही विभूतियाँ हैं।’
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Misc Detail</summary>
 
@@ -1658,15 +1364,12 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 (महा०, आदि० ६५।१५-१६)
 </details>
-</details>
 
 इनमें जो विष्णु हैं, वे इन सबके राजा हैं और अन्य सबसे श्रेष्ठ हैं। इसीलिये भगवान्‌ने विष्णुको अपना स्वरूप बतलाया है।
 
 दक्षकन्या मरुत्वतीसे उत्पन्न पुत्रोंको भी मरुद्‌गण कहते हैं (हरिवंश)। भिन्न-भिन्न मन्वन्तरोंमें भिन्न-भिन्न नामोंसे तथा विभिन्न प्रकारसे इनकी उत्पत्तिके वर्णन पुराणोंमें मिलते हैं।
 
 दितिपुत्र उनचास मरुद्‌गण दिति देवीके भगवद्‌ध्यानरूप व्रतके तेजसे उत्पन्न हैं। उस तेजके ही कारण इनका गर्भमें विनाश नहीं हो सका था। इसलिये उनके इस तेजको भगवान्‌ने अपना स्वरूप बतलाया है।
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Misc Detail</summary>
 
@@ -1678,13 +1381,10 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 (हरिवंश० १।३।५१, ५२)
 </details>
-</details>
 
 इनमें शम्भु अर्थात् शंकर सबके अधीश्वर (राजा) हैं तथा कल्याणप्रदाता और कल्याणस्वरूप हैं। इसलिये उन्हें भगवान्‌ने अपना स्वरूप कहा है।
 
 [२]:धर, ध्रुव, सोम, अहः, अनिल, अनल, प्रत्यूष और प्रभास—इन आठोंको वसु कहते हैं—
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Misc Detail</summary>
 
@@ -1695,13 +1395,10 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 
 (महा०, आदि० ६६।१८)
 </details>
-</details>
 
 इनमें अनल (अग्नि) वसुओंके राजा हैं और देवताओंको हवि पहुँचानेवाले हैं। इसके अतिरिक्त वे भगवान्‌के मुख भी माने जाते हैं। इसीलिये अग्नि (पावक)-को भगवान्‌ने अपना स्वरूप बतलाया है।
 
 [६]:महर्षि बहुत-से हैं, उनके लक्षण और उनमेंसे प्रधान दसके नाम ये हैं—
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Misc Detail</summary>
 
@@ -1714,7 +1411,6 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 
 (वायुपुराण ५९।८२-८३, ८९-९०)
-</details>
 </details>
 
 ‘ब्रह्माके ये मानस पुत्र ऐश्वर्यवान् (सिद्धियोंसे सम्पन्न) एवं स्वयं उत्पन्न हैं। परिमाणसे जिसका हनन न हो (अर्थात् जो अपरिमेय हो) और जो सर्वत्र व्याप्त होते हुए भी सामने (प्रत्यक्ष) हो, वही महान् है। जो बुद्धिके पार पहुँचे हुए (भगवत्प्राप्त) विज्ञजन गुणोंके द्वारा उस महान् (परमेश्वर)-का सब ओरसे अवलम्बन करते हैं, वे इसी कारण (‘महान्तम् ऋषन्ति इति महर्षयः’ इस व्युत्पत्तिके अनुसार) महर्षि कहलाते हैं। भृगु, मरीचि, अत्रि, अंगिरा, पुलह, क्रतु, मनु, दक्ष, वसिष्ठ और पुलस्त्य—ये दस महर्षि हैं। ये सब ब्रह्माके मनसे स्वयं उत्पन्न हुए हैं और ऐश्वर्यवान् हैं। चूँकि ऋषि (ब्रह्माजी)-से इन ऋषियोंके रूपमें स्वयं महान् (परमेश्वर) ही प्रकट हुए, इसलिये ये महर्षि कहलाये।’
@@ -1820,3 +1516,4 @@ Supporting this entire universe with only a portion (of myself), I stand. " [^g6
 [१]:इस कथनसे भगवान्‌ने यह भाव दिखलाया है कि तुम्हारे पूछनेपर मैंने प्रधान-प्रधान विभूतियोंका वर्णन तो कर दिया, किंतु इतना ही जानना यथेष्ट नहीं है। सार बात यह है जो मैं अब तुम्हें बतला रहा हूँ, इसको तुम अच्छी प्रकार समझ लो; फिर सब कुछ अपने-आप ही समझमें आ जायगा, उसके बाद तुम्हारे लिये कुछ भी जानना शेष नहीं रहेगा।
 
 [२]:मन, इन्द्रिय और शरीरसहित समस्त चराचर प्राणी तथा भोगसामग्री, भोगस्थान और समस्त लोकोंके सहित यह ब्रह्माण्ड भगवान्‌के किसी एक अंशमें उन्हींकी योगशक्तिसे धारण किया हुआ है, यही भाव दिखलानेके लिये भगवान्‌ने इस जगत्‌के सम्पूर्ण विस्तारको अपनी योगशक्तिके एक अंशसे धारण किया हुआ बतलाया है।
+</details>

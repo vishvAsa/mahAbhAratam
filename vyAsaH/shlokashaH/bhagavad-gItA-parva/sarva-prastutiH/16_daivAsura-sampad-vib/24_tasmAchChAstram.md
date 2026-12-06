@@ -16,7 +16,7 @@ title = "24 तस्माच्छास्त्रम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/24_tasmAchChAstram.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ।  
 ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि॥16.24॥
@@ -33,6 +33,7 @@ title = "24 तस्माच्छास्त्रम्"
 ॥16.24॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥16.24॥ अध्यायोक्तं सर्वम् एतद्-अर्थम् इत्य् अभिप्रायेणानुशिष्यते -- **तस्माच् छास्त्रम्** इति।
@@ -42,6 +43,7 @@ title = "24 तस्माच्छास्त्रम्"
 तस्मात् **कार्याकार्य-व्यवस्थितौ** उपादेयानुपादेय-व्यवस्थायां **शास्त्रम्** एव तव **प्रमाणम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Hence, the Sastra is to be the only authority for you in determining what should be done and what should not be done, viz., in deciding what ought to be accepted and what ought not to be accepted.
@@ -58,6 +60,7 @@ Hence, the Sastra is to be the only authority for you in determining what should
 धर्म-शास्त्रेतिहास-पुराणाद्य्-उपबृंहिता वेदा यद् एव पुरुषोत्तमाख्यं परं तत्त्वं तत्-प्रीणन-रूपं तत्-प्राप्त्य्-उपाय-भूतं च कर्मावबोधयन्ति तत् **शास्त्र-विधानोक्तं** तत्त्वं **कर्म** च **ज्ञात्वा** यथावद् अन्यूनातिरिक्तं विज्ञाय
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 You should know, i.e., understand, neither more nor less than what constitutes the truth and the work enjoined in the injunctions of the Sastras which the Highest Reality called the Supreme Person revealed in the Vedas. The Vedic injunctions are supplemented by the Dharma-sastras, the Itihasas and the Puranas. The acts enjoined by them are the means for reaching Him and for pleasing Him.
@@ -77,6 +80,7 @@ You should know, i.e., understand, neither more nor less than what constitutes t
 **कर्तुं** त्वम् **अर्हसि** -- तद् एवोपादातुम् अर्हसि।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 You should perform them; you should accept them alone.
@@ -99,6 +103,14 @@ You should perform them; you should accept them alone.
 <details><summary>Govindacharya</summary>
 
 'Hence thy Authority is Ṣāstra, to judge what is duty and not. Knowing what Ṣāstra's canons teach and do enjoin, it is now for thee to act.'
+
+Ṣāstra alone is thy Supreme Authority deciding for thee what is worthy for thee to adopt and what is worthy to reject.
+
+What Ṣāstra-canons teach and enjoin are what the Vedas and their exegetic Codes, viz., Dharma-Ṣāstra (= Moral social Institutes) Itihāsas and Purāṇas (=legendary lore of men and Gods) etc, teach as regards (1) the Highest Truth of Purushottama, and enjoin (2) works or services which are pleasing to Him, and constituting Means to reaching Him. Knowing both these, (1) Truth and (2) Works,—neither more nor less,—it is meet for thee now to act in accordance therewith.
+
+OM TAT SAT
+
+Thus closes the Sixteenth Discourse, Named, Daiv-Āsura-Sampat-Vibhāga-Yoga, Or the Book of the Division of the Divine and the Undivine, With Ṣrī Rāmānujā's Commentary thereon, Between Ṣrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Theosophy of the Upanishads, Of the Chants of Ṣrī, Bhagavān, The Bhagavad-Gītā.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -386,6 +398,24 @@ Summary of this chapter: Page 51 of 52 [[P52]] 1. Daivee, aasuree sampath – da
 
 Page 52 of 52
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore, let the Scriptures – Vedha-s (if not Bhagavad-Gita), be your Authority, while determining what actions should be done and what actions should not be done. After knowing what is permitted to be done by the injunctions – commandments of the Scriptures, you should perform only such activities, here (in this material world).
+
+(ViDhi means injunctions. Vedhic knowledge alone can reveal the Supreme Lord Sriman-Narayana, as mentioned in Bhagavad-Gita 15-15. Lord Sriman-Narayana is the one who grants the fruits of all actions prescribed in the Vedha-s, including the Kaamya-Karma-s – desire-motivated actions, as given in Bhagavad-Gita 7-21 and 7-22. The rest of the Scriptures – Dharma-Saasthra-s like the Manu-Smruthi etc.., and the Ithihaasa-s like RaamaayaNa and Maha-Bhaaratha, and the PuraaNa-s like Vishnu-PuraaNa, Srimath-Bhaagavatham etc… are only supplementing the Vedhic Injunctions. If we find any of the teachings in the present day available PuraaNa-s contradictory to the teachings in the Vedhic Injunctions, those writings in those PuraaNa-s are to be considered as interpolations and / or extrapolations to the original PuraaNa-s, as decided by our learned Puurva-Aachaarya-s).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे  
+दैवासुर-सम्पद्-विभाग-योगो नाम षोडशो ऽध्यायः ॥१६॥
+
+Ithi Sriimath Bhagavath Giithaasu Upanishathsu Brahma vidhyaayaam  
+Yoga Saasthre Sri Krishna-Arjuna samvaadhe dhaiva-asura sampath  
+vibhaaga Yogo naama shodaSa:-aDhyaaya: 16
+
+Thus ends the Sixteenth Chapter named dhaiva-asura sampath-vibhaaga Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Lord Sri- Krishna and Arjuna.
+
+***
+</details>
 </details>
 
 </div>
@@ -395,121 +425,111 @@ Page 52 of 52
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥16.24॥ --,**तस्मात् शास्त्रं प्रमाणं** ज्ञान-साधनं **ते** तव **कार्याकार्य-व्यवस्थितौ** कर्तव्याकर्तव्य-व्यवस्थायाम्।  
-अतः **ज्ञात्वा** बुद्ध्वा **शास्त्र-विधानोक्तं** विधिः विधानं शास्त्रेण विधानं  
-शास्त्र-विधानम् कुर्यात्; न कुर्यात् इत्य्-एवं-लक्षणम्; तेन उक्तं स्व**कर्म** यत् तत् **कर्तुम् इह** **अर्हसि;** इह इति कर्माधिकार-भूमि-प्रदर्शनार्थम् इति॥  
-इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
-  
-षोडशो ऽध्यायः॥
-</details>
+॥16.24॥ --,**तस्मात् शास्त्रं प्रमाणं** ज्ञान-साधनं **ते** तव **कार्याकार्य-व्यवस्थितौ** कर्तव्याकर्तव्य-व्यवस्थायाम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.24॥ --,**तस्मात् शास्त्रं प्रमाणं** ज्ञानसाधनं **ते** तव **कार्याकार्यव्यवस्थितौ** कर्तव्याकर्तव्यव्यवस्थायाम्। अतः **ज्ञात्वा** बुद्ध्वा **शास्त्रविधानोक्तं** विधिः विधानं शास्त्रेण विधानं शास्त्रविधानम् कुर्यात्; न कुर्यात् इत्येवंलक्षणम्; तेन उक्तं स्व**कर्म** यत् तत् **कर्तुम् इह** **अर्हसि;** इह इति कर्माधिकारभूमिप्रदर्शनार्थम् इति॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य,श्रीमच्छंकरभगवतः कृतौ श्रीमद्भगवद्गीताभाष्ये  
-  
-षोडशोऽध्यायः॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-16.24 Tasmat, therefore; sastram, the scripure; is te, your; pramanam,
-authority, the means of knowledge; karya-akarya-vyavasthitau, as regards
-the determination of what is to be done and what is not to be done.
-Therefore, jnatva, after understanding; that which is your own karma,
-duty; sastra-vidhana-uktam, as presented by scriptural
-injunction-vidhana is the same as vidhi, precept, in the form, 'you
-should do', 'you should not do'; as presented by that; arhasi, you
-ought; kartum, to perform; it iha, here. 'Here' is used for pointing out
-the sphere in which one is intitled to perform his duties.
-F:gitadataR.K.GitaCHAPTER16.doc Page 1 of 1
+16.24 Tasmat, therefore; sastram, the scripure; is te, your; pramanam, authority, the means of knowledge; karya-akarya-vyavasthitau, as regards the determination of what is to be done and what is not to be done.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.24॥ सुतरां कर्तव्य और अकर्तव्यकी व्यवस्थामें तेरे लिये शास्त्र ही
-प्रमाण है; अर्थात् ज्ञान प्राप्त करनेका साधन है। अतः शास्त्रविधानसे कही
-हुई बातको समझकर यानी आज्ञाका नाम विधान है। शास्त्रद्वारा जो ऐसी आज्ञा दी
-जाय कि यह कार्य कर; यह मत कर वह शास्त्रविधान है; उससे बताये,हुए
-स्वकर्मको जानकर तुझे इस कर्मक्षेत्रमें कार्य करना उचित है। इह शब्द जिस
-भूमिमें कर्मोंका अधिकार है उसका लक्ष्य करवानेवाला है।
+॥16.24॥ सुतरां कर्तव्य और अकर्तव्यकी व्यवस्थामें तेरे लिये शास्त्र ही प्रमाण है; अर्थात् ज्ञान प्राप्त करनेका साधन है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥16.24॥ शास्त्राद् ऋते कर्मणो निष्फलत्वे फलितम् आह -- **तस्माद् इति।**
-कर्तव्याकर्तव्यौ धर्माधर्मौ तस्य शास्त्रस्य प्रमाणत्वे ऽपि मम किं
-कर्तव्यम् इत्याशङ्क्याह -- **अत इति।** स्व-कर्म क्षत्रियस्य युद्धादि;
-इति-शब्दो ऽध्याय-समाप्त्यर्थः।  
-तद् अनेनाध्यायेन
-प्राग्भवीयकर्म-वासनानुसारेणाभिव्यज्यमान-सात्त्विकादि-प्रकृति-त्रय-विभागेन
-दैव्यासुरीति-संपद्-द्वयम् आदान-हानाभ्याम् उपदिश्य काम-क्रोधलोभानपहाय
-पुरुषार्थिना शास्त्र-प्रवणेन तद् उक्तकारिणा भवितव्यम् इति निर्धारितम्।  
-इति
-श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्दगिरि-कृतौ
-षोडशो ऽध्यायः॥16॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वगैयाऩालुम् सॆय्यवेण्डियदु, सॆय्यक्कूडाददु ऎऩ्बदिल् सास्तिरमे पिरमाणम्। अदुवे ञाऩत्तै अडैव तऱ्काऩ सादऩमागुम्। आगैयाल् सास्तिर विदाऩत्तिल् कूऱियबडि ऎदु सॆय्यलाम्, ऎदु सॆय्यक्कूडादु ऎऩ्ऱ लक्षणत्तै अऱिन्दु सॆय्यवेण्डुम्। अन्द लक्षणत्तिल् कूऱियबडि उऩ्ऩुडैय सुयगर्मा ऎदुवो अदैच् चॆय्वदऱ्कु इङ्गु अरु कदै उळ्ळवऩाय् इरुक्किऱाय्। इह- इङ्गु ऎऩ्ऱदु पूमियिल् ताऩ् कर्मत्तिल् अदिगारम् उळ्ळदु ऎऩ्बदैक् काट्टुवदऱ्कागक् कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+अतः **ज्ञात्वा** बुद्ध्वा **शास्त्र-विधानोक्तं** विधिः विधानं शास्त्रेण विधानं  
+शास्त्र-विधानम् कुर्यात्; न कुर्यात् इत्य्-एवं-लक्षणम्; तेन उक्तं स्व**कर्म** यत् तत् **कर्तुम् इह** **अर्हसि;** इह इति कर्माधिकार-भूमि-प्रदर्शनार्थम् इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, jnatva, after understanding; that which is your own karma, duty; sastra-vidhana-uktam, as presented by scriptural injunction-vidhana is the same as vidhi, precept, in the form, 'you should do', 'you should not do'; as presented by that; arhasi, you ought; kartum, to perform; it iha, here. 'Here' is used for pointing out the sphere in which one is intitled to perform his duties. F:gitadataR. K. GitaCHAPTER16.doc Page 1 of 1
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः शास्त्रविधानसे कही हुई बातको समझकर यानी आज्ञाका नाम विधान है। शास्त्रद्वारा जो ऐसी आज्ञा दी जाय कि यह कार्य कर; यह मत कर वह शास्त्रविधान है; उससे बताये,हुए स्वकर्मको जानकर तुझे इस कर्मक्षेत्रमें कार्य करना उचित है। इह शब्द जिस भूमिमें कर्मोंका अधिकार है उसका लक्ष्य करवानेवाला है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्तव्याकर्तव्यौ धर्माधर्मौ तस्य शास्त्रस्य प्रमाणत्वे ऽपि मम किं कर्तव्यम् इत्याशङ्क्याह -- **अत इति।** स्व-कर्म क्षत्रियस्य युद्धादि; इति-शब्दो ऽध्याय-समाप्त्यर्थः। तद् अनेनाध्यायेन प्राग्भवीयकर्म-वासनानुसारेणाभिव्यज्यमान-सात्त्विकादि-प्रकृति-त्रय-विभागेन दैव्यासुरीति-संपद्-द्वयम् आदान-हानाभ्याम् उपदिश्य काम-क्रोधलोभानपहाय पुरुषार्थिना शास्त्र-प्रवणेन तद् उक्तकारिणा भवितव्यम् इति निर्धारितम्।
+
+</details>
+
+</details>
+
+  
+इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
+  
+षोडशो ऽध्यायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इति श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्दगिरि-कृतौ षोडशो ऽध्यायः॥16॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ओम् तत्सदिदि श्रीमत्पगवत्कीदासूबनिषत्सु प्रह्मवित् यायाम् योगसास्त्रे श्रीक्रुष्णार्जुऩ संवादे तैवासुरसम्बत्विबागयोगो नाम् षोडसोत्याय:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥16.24॥ यस्माच्छास्त्रातिगः शुद्ध्यादिकं त्रयं नाप्नोति तस्मात् ते तव
-शुद्ध्यादिकाम् अस्य शास्त्रम् एव प्रमाणं किं कार्यं किं न कार्यम् इत्यस्यां
-व्यवस्थायाम्।  
-एवं ज्ञात्वा शास्त्रं इदं कर्तव्यम् इदं न कर्तव्यम् इति शासनं
-वेदाज्ञा-रूपं; विधानं च तद् उल्लङ्घने प्रतिसमाधानम्।  
-अग्निहोत्राद्य्-अकरणे ऽयं
-दोषस्तत्-परिहारार्थम् इदं कृच्छ्रादिकं प्रायश्चित्तम्।  
-ब्रह्म-हत्यादि-करणे ऽयं
-दोषस्तत्-परिहारार्थम् इदम् अश्वमेधादि अन्यद् वा प्रायश्चित्तम्।  
-शास्त्रं च
-विधानं च ताभ्यामुक्तं कर्म इह मनुष्य-लोके कर्तुम् अर्हसि।  
-लोकान्तरे
-कर्मस्व् अनधिकारं दर्शयितुम् इहेत्य्-उक्तम् तद् एवं शास्त्रानुवर्तिन एव
-चित्त-शुद्ध्य्-आदिकं नान्यस्येति सिद्धम्।
+॥16.24॥ यस्माच्छास्त्रातिगः शुद्ध्यादिकं त्रयं नाप्नोति तस्मात् ते तव शुद्ध्यादिकाम् अस्य शास्त्रम् एव प्रमाणं किं कार्यं किं न कार्यम् इत्यस्यां व्यवस्थायाम्।  
+एवं ज्ञात्वा शास्त्रं इदं कर्तव्यम् इदं न कर्तव्यम् इति शासनं वेदाज्ञा-रूपं; विधानं च तद् उल्लङ्घने प्रतिसमाधानम्।  
+अग्निहोत्राद्य्-अकरणे ऽयं दोषस्तत्-परिहारार्थम् इदं कृच्छ्रादिकं प्रायश्चित्तम्।  
+ब्रह्म-हत्यादि-करणे ऽयं दोषस्तत्-परिहारार्थम् इदम् अश्वमेधादि अन्यद् वा प्रायश्चित्तम्।  
+शास्त्रं च विधानं च ताभ्यामुक्तं कर्म इह मनुष्य-लोके कर्तुम् अर्हसि।  
+लोकान्तरे कर्मस्व् अनधिकारं दर्शयितुम् इहेत्य्-उक्तम् तद् एवं शास्त्रानुवर्तिन एव चित्त-शुद्ध्य्-आदिकं नान्यस्येति सिद्धम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥16.24॥ यस्माच्छास्त्रविधिमुत्सृज्य कामकारतः प्रवृत्तानां
-पुरुषार्थ-हानिर्-अनर्थावाप्तिश् च तस्मात् ते दैवीं संपदमभिजातस्य तव
-कार्याकार्य-व्यवस्थितौ कर्तव्याकर्तव्य-व्यवस्थायां शास्त्रं प्रमाणं
-ज्ञान-साधनम् अतः शास्त्रेण विधानं कुर्याद् इत्य्-एवं-लक्षणं शास्त्र-विधानं
-तेनोक्तं स्वस्य क्षत्रियस्य यत् कर्म  
-तद् इह कर्माधिकार-भूमौ कर्तुम् अर्हसि
-योग्यो ऽसि।  
-इदं कर्तव्यम् इदं नेति शासनं वेदाज्ञारुपं शास्त्रं तद् अतिक्रमे
-प्रायश्चित्तं विधानं शास्त्रं च विधानं च ताभ्याम् उक्तम् इति
-तूक्तविधान-पदार्थस्य शास्तेनेनेति व्युत्पत्त्या
-शास्त्र-पदार्थऽन्तर्भावमभिप्रेत्य् आचार्यैर् नोक्तं तद् अनेन षोडशाध्यायेन
-संपद्वयं निरुपयता सर्वस्या आसुर्याः संपदो मूल-भूतान् सर्वानर्थ-प्रापकान्
-सर्वार्थ-प्रतिबन्धकान् महादोषान् कामादीन् त्रीन्परित्यज्य तत्-परिवर्जनं
-श्रेयआचरण-कारणं शास्त्र-विध्य्-उल्लङ्घनं च विहाय  
-श्रेयो ऽर्थिना श्रद्-दधानतया
-शास्त्रोपदिष्टार्थानुष्ठान-परेण भवितव्यम् इति दर्शयता आसुर्याः परिवर्जनेन
-दैव्या उपादानेन च लभ्यम् अखण्डं मोक्षाख्यं ब्रह्म प्रकाशितम्।  
-इति
-श्रीमत् परमहंस-परिव्राजकाचार्य-बाल-स्वामिश्री-पादशिष्यदत्तवं-शावतंसरामकुमार-सूनुधन–पतिविदुषा
-विरचितायां गीता-भाष्योत्कर्षदीपिकायं षोडशो ऽध्यायः॥16॥
+॥16.24॥ यस्माच्छास्त्रविधिमुत्सृज्य कामकारतः प्रवृत्तानां पुरुषार्थ-हानिर्-अनर्थावाप्तिश् च तस्मात् ते दैवीं संपदमभिजातस्य तव कार्याकार्य-व्यवस्थितौ कर्तव्याकर्तव्य-व्यवस्थायां शास्त्रं प्रमाणं ज्ञान-साधनम् अतः शास्त्रेण विधानं कुर्याद् इत्य्-एवं-लक्षणं शास्त्र-विधानं तेनोक्तं स्वस्य क्षत्रियस्य यत् कर्म  
+तद् इह कर्माधिकार-भूमौ कर्तुम् अर्हसि योग्यो ऽसि।  
+इदं कर्तव्यम् इदं नेति शासनं वेदाज्ञारुपं शास्त्रं तद् अतिक्रमे प्रायश्चित्तं विधानं शास्त्रं च विधानं च ताभ्याम् उक्तम् इति तूक्तविधान-पदार्थस्य शास्तेनेनेति व्युत्पत्त्या शास्त्र-पदार्थऽन्तर्भावमभिप्रेत्य् आचार्यैर् नोक्तं तद् अनेन षोडशाध्यायेन संपद्वयं निरुपयता सर्वस्या आसुर्याः संपदो मूल-भूतान् सर्वानर्थ-प्रापकान् सर्वार्थ-प्रतिबन्धकान् महादोषान् कामादीन् त्रीन्परित्यज्य तत्-परिवर्जनं श्रेयआचरण-कारणं शास्त्र-विध्य्-उल्लङ्घनं च विहाय  
+श्रेयो ऽर्थिना श्रद्-दधानतया शास्त्रोपदिष्टार्थानुष्ठान-परेण भवितव्यम् इति दर्शयता आसुर्याः परिवर्जनेन दैव्या उपादानेन च लभ्यम् अखण्डं मोक्षाख्यं ब्रह्म प्रकाशितम्।  
+इति श्रीमत् परमहंस-परिव्राजकाचार्य-बाल-स्वामिश्री-पादशिष्यदत्तवं-शावतंसरामकुमार-सूनुधन–पतिविदुषा विरचितायां गीता-भाष्योत्कर्षदीपिकायं षोडशो ऽध्यायः॥16॥
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥16.24॥ यस्माद् एवं -- तस्माद् इति।  
-यस्माच् छास्त्र-विमुखतया
-कामाधीन-प्रवृत्तिर् ऐहिक-पारत्रिक–सर्व-पुरुषार्थायोग्या तस्मात् ते तव
-श्रेयो ऽर्थिनः कार्याकार्य-व्यवस्थितौ किं कार्यं किम् अकार्यम् इति विषये
-शास्त्रं वेद तद् उपजीविस्मृति-पुराणादिकम् एव बोधकं प्रमाणं नान्यत्
-स्वोत्प्रेक्षा-बुद्ध-वाक्याद् ईत्य् अभिप्रायः।  
-एवंचेह कर्माधिकार-भूमौ
-शास्त्र-विधानेन कुर्यान्न कुर्याद् इत्य्-एवं-प्रवर्तना-निवर्तना-रूपेण
-वैदिकलिङादि-पदेनोक्तं कर्म विहितं प्रतिषिद्धं च ज्ञात्वा निषिद्धं वर्जयन्
-विहितं क्षत्रियस्य युद्धादि-कर्म त्वं कर्तुम् अर्हसि
-सत्त्व-शुद्धिपर्यन्तमित्यर्थः।  
-तद् एवम् अस्मिन्नध्याये सर्वस्या आसुर्याः संपदो
-मूल-भूतान्त् सर्व-श्रेयः-प्रापकान्त् सर्व-श्रेयः-प्रतिबन्धकान् महा-दोषान् कामक्रोधलोभानपहाय
-श्रेयो ऽर्थिना श्रद्दधानतया शास्त्र-प्रवणेन  
-तद् उपदिष्टार्थानुष्ठान-परेण
-भवितव्यम् इति संपद्वय-विभाग-प्रदर्शनमुखेन निर्धारितम्।
+यस्माच् छास्त्र-विमुखतया कामाधीन-प्रवृत्तिर् ऐहिक-पारत्रिक–सर्व-पुरुषार्थायोग्या तस्मात् ते तव श्रेयो ऽर्थिनः कार्याकार्य-व्यवस्थितौ किं कार्यं किम् अकार्यम् इति विषये शास्त्रं वेद तद् उपजीविस्मृति-पुराणादिकम् एव बोधकं प्रमाणं नान्यत् स्वोत्प्रेक्षा-बुद्ध-वाक्याद् ईत्य् अभिप्रायः।  
+एवंचेह कर्माधिकार-भूमौ शास्त्र-विधानेन कुर्यान्न कुर्याद् इत्य्-एवं-प्रवर्तना-निवर्तना-रूपेण वैदिकलिङादि-पदेनोक्तं कर्म विहितं प्रतिषिद्धं च ज्ञात्वा निषिद्धं वर्जयन् विहितं क्षत्रियस्य युद्धादि-कर्म त्वं कर्तुम् अर्हसि सत्त्व-शुद्धिपर्यन्तमित्यर्थः।  
+तद् एवम् अस्मिन्नध्याये सर्वस्या आसुर्याः संपदो मूल-भूतान्त् सर्व-श्रेयः-प्रापकान्त् सर्व-श्रेयः-प्रतिबन्धकान् महा-दोषान् कामक्रोधलोभानपहाय श्रेयो ऽर्थिना श्रद्दधानतया शास्त्र-प्रवणेन  
+तद् उपदिष्टार्थानुष्ठान-परेण भवितव्यम् इति संपद्वय-विभाग-प्रदर्शनमुखेन निर्धारितम्।
 </details>
 
 <details><summary>रामरायः - २४</summary>
@@ -541,6 +561,8 @@ F:gitadataR.K.GitaCHAPTER16.doc Page 1 of 1
 <details><summary>Mahadeva Sastri</summary>
 
 Therefore, the scripture is thy authority in deciding as to what ought to be done and what ought not to be done. Now, thou oughtest to know and perform thy duty laid down in the scripture-law.
+
+Authority: source of knowledge. Scripture-Law: The scripture itself is the Law, which says "thou shalt act so and so, thou shalt not act so and so." Now: referring to the stage where the disciple is fit for Karma-Yoga.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -552,7 +574,7 @@ Therefore, the scripture is thy authority in deciding as to what ought to be don
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-इति श्रीमद्-भगवद्गीतासु० दैवासुर-संपद्-विभाग-योगो नाम षोडशो ऽध्यायः ॥  
+इति श्रीमद्-भगवद्गीतासु॰ दैवासुर-संपद्-विभाग-योगो नाम षोडशो ऽध्यायः ॥  
 तस्माद् इति ।  
 यस्माद् एवं तस्मात् ते तव कार्याकार्य-व्यवस्थितौ कर्तव्याकर्तव्य-व्यवस्थायां शास्त्रं प्रमाणं ज्ञान-साधन-प्रमाणं भवतु ।  
 इदं कुर्याद् इदं न कुर्याद् इति शास्त्र-विधानोक्तं ज्ञात्वा  
@@ -571,6 +593,31 @@ Therefore, the scripture is thy authority in deciding as to what ought to be don
 श्रद्धायां वर्तमानानां किं ज्ञानाधिकारो ऽस्ति न वेति  
 जिज्ञासया भगवन्तं प्रत्यर्जुन उवाच—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+शास्त्राद् ऋते कर्मानुष्ठानस्य निष्फलत्वे सति यत्फलितं तदाह- तस्मादिति । तस्मात् शास्त्रविध्यतिक्रमेण सिद्धि-सुख-परगतीनाम् अभावस्य प्रसक्तेः श्रेयोऽर्थिनस्तेतव शास्त्रं शास्त्रमेव वेदात्मकं तदनुसारिमन्वादिस्मृत्यात्मकञ्च कार्याकार्यव्यवस्थितौ . कार्यञ्च. अकार्यञ्च तयोर्व्यवस्थितौ कर्त्तव्याऽकर्त्तव्यनिर्णये प्रमाणं यथार्थज्ञानसाधनम् अस्ति । अतः शास्त्रविधानोक्तं विधानं विधिः । शास्त्रेणविधानं शास्त्रविधानम्- ऽइदं कुर्याद् इदं न कुर्यात्ऽ इत्येवंरूपम् । तेन उक्तं तेन बोधितं ज्ञात्वा बुद्ध्वा, कर्म स्वकर्म यत् तव कर्म क्षत्रियस्य तत्, इह कर्माधिकारभूमौ, कर्तुम् अनुष्ठातुं त्वम् अर्हसि योग्यो भवसीति । तदेवम् अनेन अध्यायेन आसुरसंपत्संक्षेपरूपान् कामक्रोधलोभान् परित्यज्य शास्त्रानुसारम् आचरन् दैवसंपत्समन्वितो भूत्वा सत्त्वशुद्धिज्ञानप्राप्तिज्ञाननिष्ठाक्रमेण मोक्षं लभते इत्यवधारितम् । गीतातद्भाष्यशास्त्राभ्यां सच्चिदानन्दवोधकौ । वन्दे परस्परात्मानौ सोऽहं श्रीकृष्णशङ्करौ ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यस्माच्छास्त्रं विहाय कामकारप्रवृत्तस्यैहिकामुष्मिकपुरुषार्थयोग्यत्वं तस्मात् ते तव श्रेयोर्थिनः कार्याकार्यव्यवस्थितौ कर्तव्याकर्तव्यविषये शास्त्रमेव प्रमाणं बोधकं नान्यत् । अतः शास्त्रविधानेन शास्त्रीयविधिना लिङादिरूपेणोक्तं कर्म विहितं निषिद्धं च ज्ञात्वा निषिद्धमासुरसंपद्रूपं वर्जयन्विहितं दैवसंपद्रूपं कर्तुमर्हसि, ऽमा शुचः संपदं दैवीमभिजातोऽसिऽ इति प्रागुक्त्वादैवसंपदमभिवर्धयितुमर्हसीत्यर्थः । इहेति कर्माधिकारभूमिप्रदर्शनम् ।  
+इति श्रीमत्परमहंसपरिव्राजकसार्वभौमश्रीमदद्वैतविद्याप्रतिष्ठापनाभिनवशंकराचार्यस्वतन्त्रश्रीमद्रामब्रह्मानन्दतीर्यभगवत्पूज्यपादानां शिष्येण श्रीवेङ्कटनाथेन कृते ब्रह्मानन्दगिर्याख्याने भगवद्गीताव्याख्याने षोडशोऽध्यायः ॥ षोडशेऽध्याये तत्त्वज्ञानाधिकारी निरूपितः । सप्तदशो तु सात्त्विकी श्रद्धैव मुख्यं तदधिकारिविशेषणमिति निरूप्यते । तत्र तावत्पूर्वाध्याये ऽयः शास्त्रविधिमुत्सृज्य वर्तते कामकारतःऽ इति शास्त्रं त्यक्त्वा स्वेच्छया वर्तमानस्य ज्ञानाधिकारो नेत्युक्तमाकर्ण्य ये पुनः शास्त्रं विहाय केवलमाचरणपरम्परामात्रेण श्रद्धयैव देवताराधनादि कुर्वन्ति, तेषां किं ज्ञानाधिकारोऽस्ति न वेति शास्त्रत्यागश्रद्धाभ्यां संदिहानः, हे कृष्ण ये शास्त्रविधिमुत्सृज्य आलस्यादिवशादनादृत्य वृद्धाचारेणैव केवलं श्रद्धया आस्तिक्यबुद्धया अन्विताः सन्तो यजन्ते देवताराधनादिकं कुर्वन्ति, तेषां निष्ठा का कीदृशवस्थितिः । एतदेव विवृणोति— सत्त्वमिति । सात्त्विकीत्यर्थः । आहो इति पक्षान्तरे । रजस्तम इति राजसी तामसीत्यर्थः । अत्र सत्त्वमित्येका कोटिः रजस्तम इत्यपरा कोटिरिति विभागज्ञापनायाहोशब्दः । यदि सात्विकी तेषामवस्था तदा ज्ञानाधिकारोऽस्ति, अन्यथा तु नेत्यभिप्रायः ।  
+तत्र ये सात्त्विक्या श्रद्धयोपेतास्तेऽधिकियन्ते, ये तु राजस्या तामस्या च श्रद्धयान्वितास्ते नाधिकियन्ते इति विवेकेनार्जुनस्य संदेहमपनिनीषुः श्रद्धाभेदं
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+श्रेयआचरणात् परां श्रेष्ठां गतिं मोक्षाख्यां याति गच्छति प्राप्नोतीति यावत् ।  
+आस्तां तावत् इतरेषां कथा अस्मिन् समये मया किं कर्त्तव्यं इति साकांक्षं प्रति आह । तस्मादिति । यस्मात् शास्त्रविध्युल्लंघने ऐहिकामुष्मिकविघातः अस्ति तस्मात् कारणात् हे अर्जुन ! ते तत्र कार्याकार्यव्यवस्थितौ कार्य इदं कार्य च अकार्य इदं अकार्य कार्याकार्ये कार्याकार्ययोः व्यवस्थितिः व्यवस्था कार्याकार्यव्यवस्थितिः तस्यां कार्याकार्यव्यवस्थितौ शास्त्रं श्रुतिस्मृतिपुराणादिकं प्रमाणं प्रकर्षेण मानं नियामकं प्रमाणं अस्ति । किंच त्वं शास्त्रविधानोक्तं शास्त्रस्य श्रुतिस्मृतिपुराणादिकस्य विधानं यथावर्णाश्रमनिय-
+
+ताचारः शास्त्रविधानं शास्त्रविधानेन उक्तं कथितं शास्त्रविधानोक्तं कर्म इदानीं प्राप्तं । युद्धाख्यं स्वधर्मरूपं कर्म कर्तुं संपादयितुं अर्हसि योग्यो भवसि । अन्यथा शास्त्रोलंघनेन असुरभावं प्राप्तस्य तव अनिष्टं स्यात् इत्यर्थः ।  
+॥ दैवासुराभिधानेन ह्यत्यागत्यागपक्षतः । प्रोक्तमेकं फलं येन तस्मै श्रीपतये नमः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+तस्मादिति । तस्माच्छास्त्रं प्रमाणं ते तव कार्याकार्यव्यवस्थितौ कार्याकार्यव्यवस्थायाम् । शास्त्रविधानोक्तं, विधानं विधिः शास्त्रमेव विधानं तेनोक्तं कर्म क्रियाम् । इह संसारे । अर्हसि योग्योऽसि ।
 </details>
 </details>
 
@@ -589,9 +636,38 @@ Therefore, the scripture is thy authority in deciding as to what ought to be don
 ॥16.24॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+प्रह्लादादीनां देवत्वस्वभावनिवर्तकः । औपाधिकत्वात् । स्फटिकशौक्ल्यानिवर्तकलौहित्यवदिति भावः । तर्हि शापादिवैयर्थ्यमित्याशंक्य परिहरति ॥ किन्त्विति ॥ ततो देवानामसुरत्वाभावात् । देवत्वस्यानपगमेऽपि कुतोऽशोच्यत्वमित्यत आह ॥ मोक्षेति ॥ तदुपपादयति ॥ हरेरिति ॥ अनेनैव मा शुच इत्यस्य तात्पर्यं चोक्तं भवति ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 Therefore Sastra is thy authority (guide) in deciding what ought to be done and what ought not to be done; having understood what is laid down by the rules of Sastra, it is fit, thou dost perform thy duty here.
+
+V. Sastra is law. Violation of law always brings evil consequences. Therefore there is every necessity to guide oneself in the path sketched out by the Sastra. (24.)
+
+Thus ends the Sixteenth Adhyaya of the Upanishads of the Bhagavad-Gita entitled "the Devâsura sampad Vibhaga Yoga."
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु तस्मादिति ॥ यस्माच्छास्त्रविहितधर्मानुष्ठाने ज्ञानादिश्रेयःप्राप्तिस् तदतिक्रमे नैहिकपारत्रिकसुखप्राप्तिः, तस्माद् ‘इदं कार्यम्’ ‘इदमकार्यम्’ इत्यस्यां व्यवस्थितौ व्यवस्थायां शास्त्रं श्रुतिस्मृतिइतिहासपुराणादिरूपं ते तव प्रमाणं प्रमितिजनकम् । अतः शास्त्रविधानोक्तं शास्त्रस्य विधानं ‘कुर्यात्’ ‘न कुर्यात्’ इत्येवं रूपं नियोजनं तेनोक्तं प्रमापितं ज्ञात्वा इह कर्माधिकारवर्गे स्थितस् त्वं कर्म भगवत्प्राप्त्युद्देश्यकं स्वयं कर्तृत्वाध्यवसायहीनं कर्तुमर्हसि । तन्मूलत्वात् सत्त्वशुद्धितत्त्वज्ञानभक्तिमुक्तीनामिति ॥ २४ ॥
+
+आर्यस्वान्ताम्भोजहंसायमानौ संसाराम्भोराशिनावौ समानौ ।
+
+भूयास्तां तौ भूतये भूरिमानौ वेदव्यासानन्दतीर्थाभिधानौ ॥
+
+नमस्ते नमस्ते नमस्ते दयालो नमस्ते नमस्ते नमः श्रीनृसिंह ।
+
+नमस्ते नमस्ते नमस्ते मुरारे नमस्ते नमस्ते नमो व्यास राम ॥
+
+॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमत्सुरेन्द्रतीर्थपूज्यपादशिष्यसुमतीन्द्रतीर्थविरचितायां प्रमेयदीपिकाव्याख्यायां भावरत्नकोशसमाख्यायां षोडशोऽध्यायः ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यस्माच्छास्त्रविमुखतया केवलकामाधीनप्रवृत्त ऐहिकपारत्रिकसर्वपुरुषार्थायोग्यः, तस्मात् ते तव श्रेयोऽर्थिनः कार्याकार्यव्यवस्थितौ किं कार्यं किमकार्यमिति विषये शास्त्रं वेदः, तदुपजीविस्मृतिपुराणादिकमेव बोधकं प्रमाणं नान्यत् स्वोत्प्रेक्षितबुद्धजग्रन्थिन्द्यजैनचार्वाकवाक्यादिकमिति भावः। एवं च इह कर्माधिकारभूमौ शास्त्रविधानेन कुर्यान्न कुर्यादित्येवं प्रवर्तनानिवर्तनारूपेण वैदिकलिङादिपदेनोक्तं कर्म विहितं प्रतिषिद्धं च ज्ञात्वा निषिद्धं वर्जयन् विहितं क्षत्रियस्य युद्धादिकं कर्म कर्तुमर्हसि सत्त्वशुद्धिपर्यन्तमित्यर्थः। तदेवमस्मिन्नध्याये सर्वस्या आसुर्याः सम्पदो मूलभूतान् सर्वाश्रेयःप्रापकान् श्रेयःप्रतिबन्धकान् महादोषान् कामक्रोधलोभान् श्रेयोऽर्थिना श्रद्धधानतया शास्त्रप्रमाणेण तदुपदिष्टार्थानुष्ठानपरेण भवितव्यमिति सम्पद्द्वयविभागप्रदर्शनमुखेन निर्धारितम्।
 </details>
 </details>
 
@@ -618,21 +694,14 @@ Therefore Sastra is thy authority (guide) in deciding what ought to be done and 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥16.24॥ फलितमाह -- तस्माच्छास्त्रमिति। तस्मान्मयि दत्तचित्तः कर्म
-युद्धाख्यं शास्त्रविधानोक्तं स्वधर्मं
-कर्त्तुमर्हसि। स्वकर्मवृत्तिर्दैवस्य निवृत्तिर्नासुरोदयात्। इति
-दैवासुरविभागोऽयं षोडश ईरितः॥॥
+॥16.24॥ फलितमाह -- तस्माच्छास्त्रमिति। तस्मान्मयि दत्तचित्तः कर्म युद्धाख्यं शास्त्रविधानोक्तं स्वधर्मं कर्त्तुमर्हसि। स्वकर्मवृत्तिर्दैवस्य निवृत्तिर्नासुरोदयात्। इति दैवासुरविभागोऽयं षोडश ईरितः॥॥
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥16.24॥ तस्मादिति। तस्मात् कारणात्ते तव दैव्यां सम्पदि जातस्य
-कार्याकार्यव्यवस्थितौइदं कार्यम्; इदमकार्यम् एतयोर्व्यवस्थितौ
-व्यवस्थायां शास्त्रं प्रमाणं; अतः शास्त्रं विधानोक्तं ज्ञात्वैतत्सङ्गेन
-त्वं कर्म,कर्तुमिह प्रपञ्चे अर्हसि।  
+॥16.24॥ तस्मादिति। तस्मात् कारणात्ते तव दैव्यां सम्पदि जातस्य कार्याकार्यव्यवस्थितौइदं कार्यम्; इदमकार्यम् एतयोर्व्यवस्थितौ व्यवस्थायां शास्त्रं प्रमाणं; अतः शास्त्रं विधानोक्तं ज्ञात्वैतत्सङ्गेन त्वं कर्म,कर्तुमिह प्रपञ्चे अर्हसि।  
   
-दैवासुरीयसम्पत्तिविवेकेन तु षोडशे। सङ्गत्यागविभागेन बन्धमोक्षौ
-विवेचितौ॥1॥
+दैवासुरीयसम्पत्तिविवेकेन तु षोडशे। सङ्गत्यागविभागेन बन्धमोक्षौ विवेचितौ॥1॥
 </details>
 </details>
 
@@ -642,10 +711,57 @@ Therefore Sastra is thy authority (guide) in deciding what ought to be done and 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥16.24॥ फलितमाह **-- तस्मादिति।** इदं कार्यमिदमकार्यमित्यस्यां
-व्यवस्थायां ते तव शास्त्रं श्रुतिस्मृतिपुराणादिकमेव प्रमाणम्। अतः
-शास्त्रविधानोक्तं कर्म ज्ञात्वा इह कर्माधिकारे वर्तमानो यथाऽधिकारं कर्म
-कर्तुमर्हसि। ,तन्मूलत्वात्सत्त्वशुद्धिसम्यग्ज्ञानमुक्तीनामित्यर्थः।
+॥16.24॥ फलितमाह **-- तस्मादिति।** इदं कार्यमिदमकार्यमित्यस्यां व्यवस्थायां ते तव शास्त्रं श्रुतिस्मृतिपुराणादिकमेव प्रमाणम्। अतः शास्त्रविधानोक्तं कर्म ज्ञात्वा इह कर्माधिकारे वर्तमानो यथाऽधिकारं कर्म कर्तुमर्हसि। ,तन्मूलत्वात्सत्त्वशुद्धिसम्यग्ज्ञानमुक्तीनामित्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/16_daivAsura-sampad-vib/24_tasmAchChAstram.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+नोथिन्ग्।
+
+आस्तिका एव विन्दन्ति सद्-गतिं सन्त एव ते ।  
+नास्तिका नरकं यान्तीत्य् अध्यायार्थो निरूपितः ॥  
+इति सारार्थ-वर्षिण्यां हर्षिण्यां भक्त-चेतसाम् ।  
+गीतासु षोडशो ऽध्यायः सङ्गतः सङ्गतः सताम् ।  
+॥१६॥।
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+यस्माच् छास्त्र-विमुखतया कामाद्य्-अधीना प्रवृत्तिः पुमर्थाद् विभ्रंशयति । तस्मात् तव कार्याकार्य-व्यवस्थितौ किं कर्तव्यं किम् अकर्तव्यम् इत्य् अस्मिन् विषये निर्दोषम् अपौरुषेयं वेद-रूपं शास्त्रम् एव प्रमाणम् । न तु भ्रमादि-दोषवता पुरुषेणोत्प्रेक्षितं वाक्यम् । अतः शास्त्र-विधानेन कुर्यान् न कुर्याद् इति प्रवर्तना-निवर्तनात्मकेन लिङ्-तव्यादि-पदेनोक्तम् । कर्म विहितं निषिद्धं च ज्ञात्वा निषिद्धं तत् परित्यजन् इह कर्म-भूमौ विहित-कर्माग्नि-होत्रादि युद्धादि च कर्तुम् अर्हसि लोक-सङ्ग्रहाय ॥२४॥
+
+वेदार्थ-नैष्ठिका यान्ति स्वर्गं मोक्षं च शाश्वतम् ।  
+वेद-बाह्यास् तु नरकान् इति षोडश-निर्णयः ॥
+
+इति श्रीमद्-भगवद्-गीतोपनिषद्-भाष्ये षोडशो ऽध्यायः ॥१६॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/16_daivAsura-sampad-vib/24_tasmAchChAstram.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+फलितार्थमाह-तस्मादिति । यस्माच्छास्त्रानङ्गीकारिणां न किमपि फलं भवति, तस्मात् कार्याकार्यव्यवस्थितौ इदमित्थं वा कार्यमिदमित्थं वा न कार्यमित्यस्यां व्यवस्थायां ते तव दैवीप्रकृतिकस्य शास्त्रं वेदस्तदुपबृंहणस्मृतिपुराणेतिहासादिकं प्रमाणं निश्चायकम् । अतः शास्त्रविधानोक्तं विहितं प्रतिषिद्धं च धर्ममधर्मं च ज्ञात्वा इह कर्माधिकारे नरलोके स्ववर्णाश्रमोचितमेव युद्धादिकं कर्म कर्तुं त्वमर्हसि ।  
+आसुरीं संपदं हित्वा कामाद्यैः कारणैः सह । शास्त्रोक्तमेव कर्तव्यमित्यादिष्टं हि षोडशे ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+आत्मनो हितं कथं ज्ञातुमनुभवितुं शक्यमस्माकमित्यत्राह । यो नरः शास्त्रविधिक्रममुत्सृज्य कामकारतस्स्वेच्छाचारतः प्रवर्तते व्यवहरति सः सिद्धिं पुरुषार्थसिद्धिं नावाप्नोति । अत एव सुखमपि नाप्नोति परां गतिं सद्गतिं च नाप्नोति । तस्मात् ते तव कार्याकार्यव्यवस्थितौ इदं कार्यं इदमकार्यं इति
+
+निर्णये शास्त्रमेव प्रमाणं नान्यत् । अतश्च शास्त्रविधानोक्तं क्षत्रियस्य युद्धादिकं यत्कर्म तदेव कर्तुमर्हसि त्वं न तु स्वेच्छाचारतः स्वधर्मसप्तदशाध्यायः
+</details>
 
 </details>
 
@@ -681,11 +797,7 @@ Therefore Sastra is thy authority (guide) in deciding what ought to be done and 
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-16.24 तस्मात् therefore; शास्त्रम् scripture; प्रमाणम् (be) authority;
-ते they; कार्याकार्यव्यवस्थितौ in determining what ought to be done and what ought not to be done; ज्ञात्वा having known; शास्त्रविधानोक्तम्
-what is said in the ordinance of the scriptures; कर्म action; कर्तुम् to do; इह here (in this world); अर्हसि shouldst.Commentary He who desires the welfare of the Self should not disregard the ;nds of the scriptures.
-A man who is anxious to obtain eternal bliss should respect the Vedas and the Smritis which lay down the code of right conduct. He should readily renounce whatever the scriptures teach him to abandon and accept whatever he is directed to accept.He who is thus entirely devoted to the Vedas cannot meet with misfortune; grief or delusion. No mother is more kind than the scriptures for they restrain us from doing evil and bestow on us the greatest good (liberation or Moksha). Therefore treat the scriptures with great respect. Renounce all that the scriptures prohibit. Whatever is worthy of being done; that thou shouldst do thoroughly with all thy heart and all thy strength.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal;
-the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the sixteenth discourse entitledThe Yoga of the Division Between  
+16.24 तस्मात् therefore; शास्त्रम् scripture; प्रमाणम् (be) authority; ते they; कार्याकार्यव्यवस्थितौ in determining what ought to be done and what ought not to be done; ज्ञात्वा having known; शास्त्रविधानोक्तम् what is said in the ordinance of the scriptures; कर्म action; कर्तुम् to do; इह here (in this world); अर्हसि shouldst.Commentary He who desires the welfare of the Self should not disregard the ;nds of the scriptures. A man who is anxious to obtain eternal bliss should respect the Vedas and the Smritis which lay down the code of right conduct. He should readily renounce whatever the scriptures teach him to abandon and accept whatever he is directed to accept.He who is thus entirely devoted to the Vedas cannot meet with misfortune; grief or delusion. No mother is more kind than the scriptures for they restrain us from doing evil and bestow on us the greatest good (liberation or Moksha). Therefore treat the scriptures with great respect. Renounce all that the scriptures prohibit. Whatever is worthy of being done; that thou shouldst do thoroughly with all thy heart and all thy strength.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the sixteenth discourse entitledThe Yoga of the Division Between  
   
 The Divine and the Demoniacal. ,
 </details>
@@ -693,6 +805,10 @@ The Divine and the Demoniacal. ,
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 So let the Scriptures be your authority in ascertaining what ought to be done and what ought not to be done. Having known what has been prescribed by the Scriptures, you should act in this matter.
+
+The conclusion reached is being stated: So let etc. "This ought to be done, and this ought not to be done"—in ascertaining this, the Scriptures, viz., Śruti, Smṛiti and the Purāṇas, are your sole authority. Therefore, having known the work prescribed by the Scriptures, you should do work according to your fitness, in this matter, in this sphere of work, to which you belong; for purification of the mind, perfect knowledge and Liberation spring from that.
+
+By differentiating between the divine and the demoniac wealth, it is shown in the sixteenth chapter that the pure-souled alone are fit for the knowledge of Truth.
 </details>
 
 <details><summary>Telang</summary>
@@ -741,6 +857,44 @@ Therefore in discriminating between w hat should be done and what should not be 
 
 [^telang_16_p1_n21]: The commentators render the original here by 'the paths of life and death,' or 'path to hell.'
 </details>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to do work here, having ascertained what hath been declared by the ordinances of the scriptures.'" [^g6_6_40_1_n1] [^g6_6_40_1_n2] [^g6_6_40_1_n3]
+
+[^g6_6_40_1_n1]: I adopt Sankara's explanation of the last compound of the first line of this sloka, Sreedhara explains it differently.
+
+[^g6_6_40_1_n2]: Prabritti I render "inclination" and Nivritti as "disinclination." The inclination is, as all the commentators explain, towards righteous actions, and the disinclination,--consequently, is about all unrighteous actions. K. T. Telang renders these words as "action" and "inaction". Mr. Davies, following the French version of Burnouf, takes them to mean "the creation and its end."
+
+[^g6_6_40_1_n3]: Sankara seems to connect the genitive Jagatas with achitas Sreedhara connects it (which is natural) with Kshayaya, which I accept.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+So let the Shâstra be thy authority in ascertaining what ought to be done and what ought not to be done. Having known what is said in the ordinance of the Shâstra, thou shouldst act here.
+
+> *Note:* Here: in this world.
+
+*The end of the Sixteenth Chapter designated: The Classification of the Divine and the Non-Divine Attributes.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Therefore let the Scriptures be thy authority, In determining what ought to be done, or what ought not to be done. Knowing what hath been
+
+declared by the ordinances of the Scriptures, thou oughtest to work in this world.(24)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Therefore let the Scriptures be thy authority, in determining what ought to be done, or what ought not to be
+
+done. Knowing what hath been declared by the ordinances of the Scriptures, thou oughtest to work in this world. (24)
+
+**तस्मात्** therefore; **शास्त्रं** Shâstra **प्रमाणं** authority; **ते** of thee; **कार्याकार्यव्यवस्थितौ = कार्यस्य च अकार्यस्य** **च व्यवस्थितौ** of duty, and, of non-duty, and, in the determination; **ज्ञात्वा** having known; **शास्त्रविधानोक्तं = शास्त्रस्य विधानेन उक्तं** of Shâstra, by the rule, spoken **कर्म** action **कर्तुम्** to do **इह** here; **अर्हसि** oughtest.
+
+**
+</details>
 </details>
 
 </div>
@@ -750,88 +904,56 @@ Therefore in discriminating between w hat should be done and what should not be 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।16.24।। अतः तेरे लिये कर्तव्य-अकर्तव्यकी व्यवस्थामें शास्त्र ही प्रमाण
-है -- ऐसा जानकर तू इस लोकमें शास्त्र-विधिसे नियत कर्तव्य कर्म करनेयोग्य
-है।
+॥16.24॥ अतः तेरे लिये कर्तव्य-अकर्तव्यकी व्यवस्थामें शास्त्र ही प्रमाण है -- ऐसा जानकर तू इस लोकमें शास्त्र-विधिसे नियत कर्तव्य कर्म करनेयोग्य है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।16.24।।***व्याख्या --***  **तस्मात् शास्त्रं प्रमाणं ते
-कार्याकार्यव्यवस्थितौ --** जिन मनुष्योंको अपने प्राणोंसे मोह होता है; वे
-प्रवृत्ति और निवृत्ति अर्थात् कर्तव्य और अकर्तव्यको न जाननेसे विशेषरूपसे
-आसुरीसम्पत्तिमें प्रवृत्त होते हैं। इसलिये तू कर्तव्य और अकर्तव्यका
-निर्णय करनेके लिये शास्त्रको सामने रख। जिनकी महिमा शास्त्रोंने गायी है और
-जिनका बर्ताव शास्त्रीय सिद्धान्तके अनुसार होता है; ऐसे संतमहापुरुषोंके
-आचरणों और वचनोंके अनुसार चलना भी शास्त्रोंके अनुसार ही चलना है। कारण कि
-उन महापुरुषोंने शास्त्रोको आदर दिया है; और शास्त्रोंके अनुसार चलनेसे ही
-वे श्रेष्ठ पुरुष बने हैं। वास्तवमें देखा जाय तो जो महापुरुष
-परमात्मतत्त्वको प्राप्त हुए हैं; उनके आचरणों; आदर्शों; भावों आदिसे ही
-शास्त्र बनते हैं।**शास्त्रं प्रमाणम्** का तात्पर्य यह है कि लोकपरलोकका
-आश्रय लेकर चलनेवाले मनुष्योंके लिये कर्तव्यअकर्तव्यकी व्यवस्थामें
-शास्त्र ही प्रमाण है।  
+॥16.24॥***व्याख्या --***  **तस्मात् शास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ --** जिन मनुष्योंको अपने प्राणोंसे मोह होता है; वे प्रवृत्ति और निवृत्ति अर्थात् कर्तव्य और अकर्तव्यको न जाननेसे विशेषरूपसे आसुरीसम्पत्तिमें प्रवृत्त होते हैं। इसलिये तू कर्तव्य और अकर्तव्यका निर्णय करनेके लिये शास्त्रको सामने रख। जिनकी महिमा शास्त्रोंने गायी है और जिनका बर्ताव शास्त्रीय सिद्धान्तके अनुसार होता है; ऐसे संतमहापुरुषोंके आचरणों और वचनोंके अनुसार चलना भी शास्त्रोंके अनुसार ही चलना है। कारण कि उन महापुरुषोंने शास्त्रोको आदर दिया है; और शास्त्रोंके अनुसार चलनेसे ही वे श्रेष्ठ पुरुष बने हैं। वास्तवमें देखा जाय तो जो महापुरुष परमात्मतत्त्वको प्राप्त हुए हैं; उनके आचरणों; आदर्शों; भावों आदिसे ही शास्त्र बनते हैं।**शास्त्रं प्रमाणम्** का तात्पर्य यह है कि लोकपरलोकका आश्रय लेकर चलनेवाले मनुष्योंके लिये कर्तव्यअकर्तव्यकी व्यवस्थामें शास्त्र ही प्रमाण है।  
   
-**ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि (टिप्पणी प₀ 831) --**
-प्राणपोषणपरायण मनुष्य शास्त्रविधिको (कि किसमें प्रवृत्त होना है और किससे
-निवृत होना है) नहीं जानते (गीता 16। 7) इसलिये उनको सिद्धि आदीकि प्राप्ति
-नहीं होती। भगवान् अर्जुनसे कहते हैं कि तू तो दैवीसम्पत्तिको प्राप्त है
-अतः तू शास्त्रविधिको जानकर कर्तव्यका पालन करनेयोग्य है।  
+**ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि (टिप्पणी प॰ 831) --** प्राणपोषणपरायण मनुष्य शास्त्रविधिको (कि किसमें प्रवृत्त होना है और किससे निवृत होना है) नहीं जानते (गीता 16। 7) इसलिये उनको सिद्धि आदीकि प्राप्ति नहीं होती। भगवान् अर्जुनसे कहते हैं कि तू तो दैवीसम्पत्तिको प्राप्त है अतः तू शास्त्रविधिको जानकर कर्तव्यका पालन करनेयोग्य है।  
   
-अर्जुन पहले अपनी धारणासे कहते थे कि युद्ध करनेसे मुझे पाप लगेगा; जबकि
-भाग्यशाली श्रेष्ठ क्षत्रियोंके लिये अपनेआप प्राप्त हुआ युद्ध स्वर्गको
-देनेवाला है (गीता 2। 32)। भगवान् कहते हैं कि भैया तू पापपुण्यका निर्णय
-अपने मनमाने ढंगसे कर रहा है तुझे तो इस विषयमें शास्त्रको प्रमाण रखना
-चाहिये। शास्त्रकी आज्ञा समझकर ही तुझे कर्तव्यकर्म करना चाहिये। इसका
-तात्पर्य यह है कि युद्धरूप क्रिया बाँधनेवाली नहीं है; प्रत्युत स्वार्थ
-और अभिमान रखकर की हुई शास्त्रीय क्रिया (यज्ञ; दान आदि) ही बाँधनेवाली
-होती है और मनमाने ढंगसे (शास्त्रविपरीत) की हुई क्रिया तो पतन करनेवाली
-होती है।  
+अर्जुन पहले अपनी धारणासे कहते थे कि युद्ध करनेसे मुझे पाप लगेगा; जबकि भाग्यशाली श्रेष्ठ क्षत्रियोंके लिये अपनेआप प्राप्त हुआ युद्ध स्वर्गको देनेवाला है (गीता 2। 32)। भगवान् कहते हैं कि भैया तू पापपुण्यका निर्णय अपने मनमाने ढंगसे कर रहा है तुझे तो इस विषयमें शास्त्रको प्रमाण रखना चाहिये। शास्त्रकी आज्ञा समझकर ही तुझे कर्तव्यकर्म करना चाहिये। इसका तात्पर्य यह है कि युद्धरूप क्रिया बाँधनेवाली नहीं है; प्रत्युत स्वार्थ और अभिमान रखकर की हुई शास्त्रीय क्रिया (यज्ञ; दान आदि) ही बाँधनेवाली होती है और मनमाने ढंगसे (शास्त्रविपरीत) की हुई क्रिया तो पतन करनेवाली होती है।  
   
-स्वतः प्राप्त युद्धरूप क्रिया क्रूर और हिंसारूप दीखती हुई भी पापजनक नहीं
-होती (गीता 18। 47)। तात्पर्य है कि स्वभावनियत कर्म करता हुआ सर्वथा
-स्वार्थरहित मनुष्य पापको प्राप्त नहीं होता अर्थात् ब्राह्मण; क्षत्रिय;
-वैश्य और शूद्र -- इनके स्वभावके अनुसार शास्त्रोंने जो आज्ञा दी है; उसके
-अनुसार कर्म करनेसे मनुष्यको पाप नहीं लगता। पाप लगता है -- स्वार्थसे;
-अभिमानसे और दूसरोंका अनिष्ट सोचनेसे। मनुष्यजन्मकी सार्थकता यही है कि वह
-शरीरप्राणोंके मोहमें न फँसकर केवल परमात्मप्राप्तिके उद्देश्यसे
-शास्त्रविहित कर्मोंको करे।  
+स्वतः प्राप्त युद्धरूप क्रिया क्रूर और हिंसारूप दीखती हुई भी पापजनक नहीं होती (गीता 18। 47)। तात्पर्य है कि स्वभावनियत कर्म करता हुआ सर्वथा स्वार्थरहित मनुष्य पापको प्राप्त नहीं होता अर्थात् ब्राह्मण; क्षत्रिय; वैश्य और शूद्र -- इनके स्वभावके अनुसार शास्त्रोंने जो आज्ञा दी है; उसके अनुसार कर्म करनेसे मनुष्यको पाप नहीं लगता। पाप लगता है -- स्वार्थसे; अभिमानसे और दूसरोंका अनिष्ट सोचनेसे। मनुष्यजन्मकी सार्थकता यही है कि वह शरीरप्राणोंके मोहमें न फँसकर केवल परमात्मप्राप्तिके उद्देश्यसे शास्त्रविहित कर्मोंको करे।  
   
-**इस प्रकार ; तत्; सत् -- इन भगवन्नामोंके उच्चारणपूर्वक ब्रह्मविद्या और
-योगशास्त्रमय श्रीमद्भगवद्गीतोपनिषद्रूप श्रीकृष्णार्जुनसंवादमें
-दैवासुरसम्पद्विभागयोग नामक सोलहवाँ अध्याय पूर्ण हुआ।।16।।  
+**इस प्रकार ; तत्; सत् -- इन भगवन्नामोंके उच्चारणपूर्वक ब्रह्मविद्या और योगशास्त्रमय श्रीमद्भगवद्गीतोपनिषद्रूप श्रीकृष्णार्जुनसंवादमें दैवासुरसम्पद्विभागयोग नामक सोलहवाँ अध्याय पूर्ण हुआ॥16॥  
   
 **
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।16.24।। पूर्व के तीन श्लोकों में दी गई युक्तियों का यह निष्कर्ष निकलता
-है कि साधक को शास्त्र प्रमाण के अनुसार अपनी जीवन पद्धति अपनानी चाहिए।
-कर्तव्य और अकर्तव्य का निश्चय शास्त्राध्ययन के द्वारा ही हो सकता है।
-सत्य की प्राप्ति के मार्ग को निश्चित करने में प्रत्येक साधक अपनी ही
-कल्पनाओं का आश्रय नहीं ले सकता । शास्त्रों की घोषणा उन ऋषियों ने की है;
-जिन्होंने इस मार्ग के द्वारा पूर्णत्व का साक्षात्कार किया था। अत जब उन
-ऋषियों ने हमें उस मार्ग का मानचित्र दिया है; तो हमारे लिए यही उचित है कि
-विनयभाव से उसका अनुसरण कर स्वयं को कृतार्थ करें। ज्ञात्वा इसलिए आत्मदेव
-की तीर्थयात्रा प्रारम्भ करने के पूर्व हमें इन शास्त्रों का
-बुद्धिमत्तापूर्वक अध्ययन करना चाहिए। लक्ष्य; मार्ग; विघ्न और विघ्न के
-निराकरण के उपायों का जानना किसी भी यात्रा के लिए अत्यावश्यक और लाभदायक
-होता है। तुम्हें कर्म करना चाहिए अनेक लोग शास्त्र को जानते हैं;परन्तु ऐसे
-अत्यन्त विरले लोग ही होते हैं; जिनमें शास्त्रोपदिष्ट जीवन जीने का साहस;
-दृढ़ संकल्प और आत्मानुभूति के लक्ष्य की प्राप्ति होने तक धैर्य बना रहता
-है। इसलिए; भगवान् श्रीकृष्ण का यह उपदेश है कि काम; क्रोध और लोभ का त्याग
-कर मनुष्य को शास्त्रानुसार जीवन यापन करना चाहिए। यही कर्मयोग का जीवन
-है। conclusion तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां
-योगशास्त्रे  
+॥16.24॥ पूर्व के तीन श्लोकों में दी गई युक्तियों का यह निष्कर्ष निकलता है कि साधक को शास्त्र प्रमाण के अनुसार अपनी जीवन पद्धति अपनानी चाहिए। कर्तव्य और अकर्तव्य का निश्चय शास्त्राध्ययन के द्वारा ही हो सकता है। सत्य की प्राप्ति के मार्ग को निश्चित करने में प्रत्येक साधक अपनी ही कल्पनाओं का आश्रय नहीं ले सकता । शास्त्रों की घोषणा उन ऋषियों ने की है; जिन्होंने इस मार्ग के द्वारा पूर्णत्व का साक्षात्कार किया था। अत जब उन ऋषियों ने हमें उस मार्ग का मानचित्र दिया है; तो हमारे लिए यही उचित है कि विनयभाव से उसका अनुसरण कर स्वयं को कृतार्थ करें। ज्ञात्वा इसलिए आत्मदेव की तीर्थयात्रा प्रारम्भ करने के पूर्व हमें इन शास्त्रों का बुद्धिमत्तापूर्वक अध्ययन करना चाहिए। लक्ष्य; मार्ग; विघ्न और विघ्न के निराकरण के उपायों का जानना किसी भी यात्रा के लिए अत्यावश्यक और लाभदायक होता है। तुम्हें कर्म करना चाहिए अनेक लोग शास्त्र को जानते हैं;परन्तु ऐसे अत्यन्त विरले लोग ही होते हैं; जिनमें शास्त्रोपदिष्ट जीवन जीने का साहस; दृढ़ संकल्प और आत्मानुभूति के लक्ष्य की प्राप्ति होने तक धैर्य बना रहता है। इसलिए; भगवान् श्रीकृष्ण का यह उपदेश है कि काम; क्रोध और लोभ का त्याग कर मनुष्य को शास्त्रानुसार जीवन यापन करना चाहिए। यही कर्मयोग का जीवन है। conclusion तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे  
   
-श्रीकृष्णार्जुनसंवादे दैवासुरसंपद्विभागयोगो नाम षोढशोऽध्याय।।
+श्रीकृष्णार्जुनसंवादे दैवासुरसंपद्विभागयोगो नाम षोढशोऽध्याय॥
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।16.24।। इसलिए तुम्हारे लिए कर्तव्य और अकर्तव्य की व्यवस्था (निर्णय)
-में शास्त्र ही प्रमाण है शास्त्रोक्त विधान को जानकर तुम्हें अपने कर्म
-करने चाहिए।।
+॥16.24॥ इसलिए तुम्हारे लिए कर्तव्य और अकर्तव्य की व्यवस्था (निर्णय) में शास्त्र ही प्रमाण है शास्त्रोक्त विधान को जानकर तुम्हें अपने कर्म करने चाहिए॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+इससे तेरे लिये इस कर्तव्य और अकर्तव्यकी व्यवस्थामें शास्त्र ही प्रमाण है। ऐसा जानकर तू शास्त्रविधिसे नियत कर्म ही करनेयोग्य है[१]॥२४॥
+
+[१]:इससे यह भाव दिखलाया गया है कि क्या करना चाहिये और क्या नहीं करना चाहिये—इसकी व्यवस्था श्रुति, वेदमूलक स्मृति और पुराण-इतिहासादि शास्त्रोंसे प्राप्त होती है। अतएव इस विषयमें मनुष्यको मनमाना आचरण न करके शास्त्रोंको ही प्रमाण मानना चाहिये अर्थात् इन शास्त्रोंमें जिन कर्मोंके करनेका विधान है, उनको करना चाहिये और जिनका निषेध है, उन्हें नहीं करना चाहिये। तथा उन शास्त्रविहित शुभ कर्मोंका आचरण भी निष्कामभावसे ही करना चाहिये, क्योंकि शास्त्रोंमें निष्कामभावसे किये हुए शुभ कर्मोंको ही भगवत्प्राप्तिमें हेतु बतलाया है।
+
+इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्भगवद्गीतापर्वके अन्तर्गत ब्रह्मविद्या एवं योगशास्त्ररूप श्रीमद्भगवद्गीतोपनिषद, श्रीकृष्णार्जुनसंवादमें दैवासुरसम्पद्विभागयोग नामक सोलहवाँ अध्याय पूरा हुआ॥१६॥ भीष्मपर्वमें चालीसवाँ अध्याय पूरा हुआ॥४०॥
+
+[१०]:मान, बड़ाई, पूजा और प्रतिष्ठाके लिये, धनादिके लोभसे या किसीको ठगनेके अभिप्रायसे अपनेको धर्मात्मा, भगवद्भक्त, ज्ञानी या महात्मा प्रसिद्ध करना अथवा दिखाऊ धर्मपालनका, दानीपनका, भक्तिका, व्रत-उपवासादिका, योग-साधनका और जिस किसी भी रूपमें रहनेसे अपना काम सधता हो, उसीका ढोंग रचना ‘दम्भ’ है।
+
+[८]:‘सर्ग’ सृष्टिको कहते हैं, भूतोंकी सृष्टिको भूतसर्ग कहते हैं। यहाँ ‘अस्मिन् लोके’ से मनुष्यलोकका संकेत किया गया है तथा इस अध्यायमें मनुष्योंके लक्षण बतलाये गये हैं, इसी कारण यहाँ ‘भूतसर्गौ’ पदका अर्थ ‘मनुष्यसमुदाय’ किया गया है।
+
+[३]:जो अपने ही मनसे अपने-आपको सब बातोंमें सर्वश्रेष्ठ, सम्मान्य, उच्च और पूज्य मानते हैं, वे ‘आत्मसम्भावित’ हैं।
+
+[४]:जो घमण्डके कारण किसीके साथ—यहाँतक कि पूजनीयोंके प्रति भी विनयका व्यवहार नहीं करते, वे ‘स्तब्ध’ हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥16.24॥ इसलिये तुम्हारे लिये शास्त्र प्रमाण रूप है (शास्त्र को प्रमाण मानकर) जिससे तुम जान सकते हो की क्या करने योग्य है और क्या नहीं करने योग्य है । शास्त्र द्वारा मार्ग को जान कर हि तुम्हें उसके अनुसार कर्म करना चाहिये ।
 </details>
 </details>
 

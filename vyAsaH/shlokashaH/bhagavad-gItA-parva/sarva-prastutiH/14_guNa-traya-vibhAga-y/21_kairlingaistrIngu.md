@@ -7,6 +7,7 @@ title = "21 कैर्लिङ्गैस्त्रीन्गुणा�
 
 +++(अर्जुन उवाच)+++
 
+
 **कैर् लिंगैस्** त्रीन् गुणान्  
 **एतान् अतीतो भवति** प्रभो।  
 किम् आचारः, कथं चैतांस्  
@@ -18,7 +19,7 @@ title = "21 कैर्लिङ्गैस्त्रीन्गुणा�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/21_kairlingaistrIngu.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अर्जुन उवाच  
 कैर्लिंगैस्त्रीन्गुणानेतानतीतो भवति प्रभो।  
@@ -36,6 +37,7 @@ title = "21 कैर्लिङ्गैस्त्रीन्गुणा�
 ॥14.21॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥14.21॥ अत्र स्वावस्था-निरूपणाद्य्-अर्थम् अर्जुन-प्रश्नम् अवतारयति -- **अथे**ति।  
@@ -49,6 +51,7 @@ title = "21 कैर्लिङ्गैस्त्रीन्गुणा�
 सत्त्वादीन् **त्रीन् गुणान् एतान् अतीतः कैर् लिङ्गैः** कैर् लक्षणैर् उपलक्षितो **भवति**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Arjuna said By what signs, namely, distinguishing features, is a man who has crossed beyond these three Gunas, Sattva and the rest, characterised;
@@ -65,6 +68,7 @@ Arjuna said By what signs, namely, distinguishing features, is a man who has cro
 अस्य स्वरूपावगतेर् लिङ्ग-भूताचारः कीदृश इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 What is his behaviour; With what kind of behaviour is he associated and how does it serve as a sign for knowing his state; Such is the meaning.
@@ -82,6 +86,7 @@ What is his behaviour; With what kind of behaviour is he associated and how does
 **कथं चैतान्** केनोपायेन सत्त्वादीन् **त्रीन् गुणान् अतिवर्तते?**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 How does he, i.e., by what means does he cross beyond the three Gunas, the Sattva and the rest;
@@ -99,6 +104,10 @@ How does he, i.e., by what means does he cross beyond the three Gunas, the Sattv
 <details><summary>Govindacharya</summary>
 
 'By what signs is he to be (recognized), O Lord! who has surmounted these three qualities? What is his conduct, and how doth he step beyond these qualities?'
+
+Liṅga = signs = Characteristics which distinguish the person who has surmounted the three qualities. Āchāra = conduct or his behaviour in life, connoting his nature.
+
+How = by what means he transcends the qualities, Satvam etc?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -304,6 +313,13 @@ The word कथम् here is about the way it becomes a means and not raised as
 
 question is ‘by which means does he cross over the three gunas’. Page 41 of 53
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna asked: “O Prabhu! (Bhagavaan Sri-Krishna) What are the characteristics of a person who crossed beyond the three GuNa-s? How does that person behave and how did that person cross beyond the three GuNa-s (and became GuNa-athiitha)?
+
+(What are the distinguishing features of a person who went beyond the three GuNa-s and how did that person attain that state? How to identify such persons? What will they speak, eat, sleep, pray, do, don’t do and how did they cross the three GuNas?).
+</details>
 </details>
 
 </div>
@@ -314,89 +330,89 @@ question is ‘by which means does he cross over the three gunas’. Page 41 of 
 <details><summary>शङ्करः</summary>
 
 ॥14.21॥ --,**कैः लिङ्गैः** चिह्नैः **त्रीन् एतान्** व्याख्यातान् **गुणान् अतीतः** अतिक्रान्तः **भवति प्रभो; किम् आचारः** कः अस्य आचारः  
-इति किम् आचारः **कथं** केन च प्रकारेण **एतान् त्रीन् गुणान् अतिवर्तते** अतीत्य वर्तते॥  
-गुणातीतस्य लक्षणं गुणातीतत्वोपायं च अर्जुनेन पृष्टः अस्मिन् श्लोके प्रश्नद्वयार्थं प्रतिवचनं श्री-भगवान् उवाच।  
-यत् तावत् कैः लिङ्गैः युक्तो गुणातीतो भवति इति; तत् शृणु --,**श्री-भगवानुवाच --,**
-</details>
+इति किम् आचारः **कथं** केन च प्रकारेण **एतान् त्रीन् गुणान् अतिवर्तते** अतीत्य वर्तते॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.21॥ --,**कैः लिङ्गैः** चिह्नैः **त्रीन् एतान्** व्याख्यातान् **गुणान् अतीतः** अतिक्रान्तः **भवति प्रभो; किमाचारः** कः अस्य आचारः इति किमाचारः **कथं** केन च प्रकारेण **एतान् त्रीन् गुणान् अतिवर्तते** अतीत्य वर्तते॥ गुणातीतस्य लक्षणं गुणातीतत्वोपायं च अर्जुनेन पृष्टः अस्मिन् श्लोके प्रश्नद्वयार्थं प्रतिवचनं श्रीभगवान् उवाच। यत् तावत् कैः लिङ्गैः युक्तो गुणातीतो भवति इति; तत् शृणु --,**श्रीभगवानुवाच --,**
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.21 Prabho, O Lord; kaih, by what; lingaih, signs; bhavati, is one
-(known); atitah, who has gone beyond; etan, these; trin, three; gunan,
-alities that have been explained; Kim, what; is his acarah, behaviour;
-ca, and; katham, how, in what way; ativartate, does he transcend; \[Ast.
-adds here, 'atitya vartate, (in what way) does he exist after
-transcending (the three alities);'-Tr.\] etan, these; trin, three;
-gunan, alities; In this verse the signs of one who has gone beyond the
-alities, and the means of transcending them have been asked by Arjuna.
-By way of replying to the two estions, the Lord said: 'As for the
-estion, 'With what sings does one who has gone beyond the alities become
-endowed with;", listen to them:'
+14.21 Prabho, O Lord; kaih, by what; lingaih, signs; bhavati, is one (known); atitah, who has gone beyond; etan, these; trin, three; gunan, alities that have been explained; Kim, what; is his acarah, behaviour; ca, and; katham, how, in what way; ativartate, does he transcend; \[Ast. adds here, 'atitya vartate, (in what way) does he exist after transcending (the three alities);'-Tr.\] etan, these; trin, three; gunan, alities; In this verse the signs of one who has gone beyond the alities, and the means of transcending them have been asked by Arjuna.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.21॥ ( शरीरधारी जीव ) जीता हुआ ही गुणोंको अतिक्रम करके अमृतका अनुभव
-करता है इस प्रश्नबीजको पाकर अर्जुन बोला --, हे प्रभो इन पूर्ववर्णित
-तीनों गुणोंसे अतीत -- पार हुआ पुरुष किनकिन लक्षणोंसे युक्त होता है और वह
-कैसे आचरणवाला होता है अर्थात् उसके आचरण कैसे होते हैं तथा किस प्रकारसे (
-किस उपायसे ) मनुष्य इन तीनों गुणोंसे अतीत हो सकता है।
+॥14.21॥ ( शरीरधारी जीव ) जीता हुआ ही गुणोंको अतिक्रम करके अमृतका अनुभव करता है इस प्रश्नबीजको पाकर अर्जुन बोला --, हे प्रभो इन पूर्ववर्णित तीनों गुणोंसे अतीत -- पार हुआ पुरुष किनकिन लक्षणोंसे युक्त होता है और वह कैसे आचरणवाला होता है अर्थात् उसके आचरण कैसे होते हैं तथा किस प्रकारसे ( किस उपायसे ) मनुष्य इन तीनों गुणोंसे अतीत हो सकता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.21॥ सम्यग्धीफलं गुणातिक्रम-पूर्वकम् अमृतत्वम् उक्तं श्रुत्वा मुक्तस्य
-लक्षणं वक्तव्यम् इति प्रकृतं विवक्षित्वा प्रश्नमुत्थापयति --
-**जीवन्नेवेति।** ये व्याख्याताः सत्त्वादयो
-गुणास् तत्-परिणाम् अभूतानध्यासान् अतिक्रान्तः सन्कैर्लिङ्गैर् ज्ञातो भवतीति तानि
-वक्तव्यानि सिद्ध्य्-अर्थं पूर्वम् अनुष्ठेयानि पश्चाद् अयत्नलभ्यानि लिङ्गानि; कानि
-तानीति पृच्छति -- **कैरिति।** यथेष्ट-चेष्टा-व्यावृत्त्य्-अर्थं प्रश्नान्तरं
--- **किम् आचार इति।** ज्ञानस्य गुणात्ययोपायस्योक्तत्वाद् उपाय-प्रकार-जिज्ञासया
-प्रश्नान्तरं -- **कथम् इति।**
+॥14.21॥ सम्यग्धीफलं गुणातिक्रम-पूर्वकम् अमृतत्वम् उक्तं श्रुत्वा मुक्तस्य लक्षणं वक्तव्यम् इति प्रकृतं विवक्षित्वा प्रश्नमुत्थापयति -- **जीवन्नेवेति।** ये व्याख्याताः सत्त्वादयो गुणास् तत्-परिणाम् अभूतानध्यासान् अतिक्रान्तः सन्कैर्लिङ्गैर् ज्ञातो भवतीति तानि वक्तव्यानि सिद्ध्य्-अर्थं पूर्वम् अनुष्ठेयानि पश्चाद् अयत्नलभ्यानि लिङ्गानि; कानि तानीति पृच्छति -- **कैरिति।** यथेष्ट-चेष्टा-व्यावृत्त्य्-अर्थं प्रश्नान्तरं -- **किम् आचार इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पिरबो! मुऩ्बु वियाक्याऩम् सॆय्यप्पट्ट कुणङ्गळैक् कडन्दवऩ् ऎन्द लक्षणङ्गळुडऩ् (अडैयाळङ्गळु टऩ्) इरुप्पाऩ्? अवऩ् ऎव्वगै नडत्तै उळ्ळवऩाय् इरुप्पाऩ्? ऎव्वाऱु इन्द कुणङ्गळैक् कडन्दु निऱ्किऱाऩ्।
+
+</details>
+
+</details>
+
+  
+गुणातीतस्य लक्षणं गुणातीतत्वोपायं च अर्जुनेन पृष्टः अस्मिन् श्लोके प्रश्नद्वयार्थं प्रतिवचनं श्री-भगवान् उवाच।
+
+  
+यत् तावत् कैः लिङ्गैः युक्तो गुणातीतो भवति इति; तत् शृणु --,**श्री-भगवानुवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By way of replying to the two estions, the Lord said: 'As for the estion, 'With what sings does one who has gone beyond the alities become endowed with;", listen to them:'
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानस्य गुणात्ययोपायस्योक्तत्वाद् उपाय-प्रकार-जिज्ञासया प्रश्नान्तरं -- **कथम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द स्लोगत्तिल् अर्जुऩऩाल् कुणादीदत्तै कुऱित्तुम् कुणादीदत्तै अडैयुम् उबायत्तैप् पऱ्ऱियुम् केट्कप्पट्ट इन्द इरण्डु केळ्विगळुक्कुम् पदिल् कूऱुवदऱ्काग पगवाऩ् कूऱुगिऱार्-
+
+कुणादीदऩ् अदावदु कुणङ्गळै कडन्दवऩ् ऎन्द लक्षणङ्गळोडु (अडैयाळङ्गळोडु) इरुप्पाऩ् ऎऩ्बदैक् केट् पायाग
+
+श्रीबगवाऩुवास
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥14.21॥ प्रकृतितो मुक्ति-प्रकारे उक्ते ऽथ मुक्त-लक्षणानि पृच्छन्नर्जुन
-उवाच -- **कैरिति।** कैर्लिङ्गैश्चिह्नैस्त्रीन्गुणान् एतान् व्याख्यातान् अतीतो
-भवति पुमान् हे प्रभो; स च किम् आचारः को ऽस्याचारः कथं केन च
-प्रकारेणैतांस्त्रीन्गुणान् अतिक्रम्य वर्तते।
+॥14.21॥ प्रकृतितो मुक्ति-प्रकारे उक्ते ऽथ मुक्त-लक्षणानि पृच्छन्नर्जुन उवाच -- **कैरिति।** कैर्लिङ्गैश्चिह्नैस्त्रीन्गुणान् एतान् व्याख्यातान् अतीतो भवति पुमान् हे प्रभो; स च किम् आचारः को ऽस्याचारः कथं केन च प्रकारेणैतांस्त्रीन्गुणान् अतिक्रम्य वर्तते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥14.21॥ गुणातिक्रमेण सर्वानार्थ-निवृत्ति-पूर्व-कामृत-प्राप्ति-लक्षणं
-सम्यग्-ज्ञान-फलं भगवतोक्तं श्रुत्वा  
-प्रश्न-बीजं प्रतिलभ्य गुणातीतस्य
-लक्षणम् आचारं गुणातिक्रमेणोपायं च सम्यक् बुभूत्सुरर्जुन उवाच -- कैरिति।
-एतानुक्तान् त्रीन् गुणान् कैर्लिङ्गैश् चिह्नैर् अतीतो ऽतिक्रान्तो भवति
-कैश्चिह्नैर् गुणातिक्रमणे प्रभुः समर्थो भवतीति  
-सूचयन्संबोधयति प्रभो इति।
-अस्माद् आदि-प्रश्न-समाधाने ऽतिसमर्थो ऽसीति वा संबोध-नाशयः।  
-को ऽस्याचार इति
-किम् आचारः खतं च केन प्रकारेणैतान् त्रीन् गुणान् अतिवर्तते लिङ्गैर् आचारेण च
-गुणातीतस्य लक्षणं गुणातिक्रमोपायं च वदेत्यर्थः।
+॥14.21॥ गुणातिक्रमेण सर्वानार्थ-निवृत्ति-पूर्व-कामृत-प्राप्ति-लक्षणं सम्यग्-ज्ञान-फलं भगवतोक्तं श्रुत्वा  
+प्रश्न-बीजं प्रतिलभ्य गुणातीतस्य लक्षणम् आचारं गुणातिक्रमेणोपायं च सम्यक् बुभूत्सुरर्जुन उवाच -- कैरिति। एतानुक्तान् त्रीन् गुणान् कैर्लिङ्गैश् चिह्नैर् अतीतो ऽतिक्रान्तो भवति कैश्चिह्नैर् गुणातिक्रमणे प्रभुः समर्थो भवतीति  
+सूचयन्संबोधयति प्रभो इति। अस्माद् आदि-प्रश्न-समाधाने ऽतिसमर्थो ऽसीति वा संबोध-नाशयः।  
+को ऽस्याचार इति किम् आचारः खतं च केन प्रकारेणैतान् त्रीन् गुणान् अतिवर्तते लिङ्गैर् आचारेण च गुणातीतस्य लक्षणं गुणातिक्रमोपायं च वदेत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.21॥ गुणान् एतानतीत्य जीवन्नैवामृतमश्नुत इत्य्-एतच्छ्रुत्वा गुणातीतस्य
-लक्षणं चाचारं गुणातीतत्वोपायं च सम्यग्-बुभुत्समानः अर्जुन उवाच --
-एतान् गुणान् अतीतो यः स कैर्लिङ्गैर् विशिष्टो भवति यैर्लिङ्गैः स ज्ञातुं
-शक्यस्तानि मे ब्रूहीत्येकः प्रश्नः।  
-प्रभुत्वाद् भृत्य्-अदुःखं भगवतैव
-निवारणीयम् इति सूचयन्संबोधयति प्रभो इति।  
-क आचारो ऽस्येति किम् आचारः किं
-यथेष्ट-चेष्टः किंवा नियन्त्रित इति द्वितीयः प्रश्नः।  
-कथंच केन च प्रकारेण
-एतांस्त्रीन्गुणान् अतिवर्तते ऽतिक्रमतीति गुणातीतत्वोपायः क इति तृतीयः
-प्रश्नः।
+॥14.21॥ गुणान् एतानतीत्य जीवन्नैवामृतमश्नुत इत्य्-एतच्छ्रुत्वा गुणातीतस्य लक्षणं चाचारं गुणातीतत्वोपायं च सम्यग्-बुभुत्समानः अर्जुन उवाच -- एतान् गुणान् अतीतो यः स कैर्लिङ्गैर् विशिष्टो भवति यैर्लिङ्गैः स ज्ञातुं शक्यस्तानि मे ब्रूहीत्येकः प्रश्नः।  
+प्रभुत्वाद् भृत्य्-अदुःखं भगवतैव निवारणीयम् इति सूचयन्संबोधयति प्रभो इति।  
+क आचारो ऽस्येति किम् आचारः किं यथेष्ट-चेष्टः किंवा नियन्त्रित इति द्वितीयः प्रश्नः।  
+कथंच केन च प्रकारेण एतांस्त्रीन्गुणान् अतिवर्तते ऽतिक्रमतीति गुणातीतत्वोपायः क इति तृतीयः प्रश्नः।
 </details>
 
 <details><summary>रामरायः - २१</summary>
@@ -417,6 +433,10 @@ endowed with;", listen to them:'
 <details><summary>Mahadeva Sastri</summary>
 
 By what marks, O Lord, is he known who has crossed beyond those three guṇas? What is his conduct, and how does he pass beyond those three guṇas?
+
+When it was said that (the wise man) crosses beyond the guṇas and attains to immortality while still alive, Arjuna found an occasion for a question and asked:
+
+Having been thus asked by Arjuna as to what are the characteristic marks of one who has crossed beyond the guṇas and as to the means of crossing the guṇas, the Lord proceeds to answer the two questions. First as to the question 'by what marks is he known who has crossed beyond the guṇas?' listen to what follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -447,6 +467,21 @@ By what marks, O Lord, is he known who has crossed beyond those three guṇas? W
 तल्-लक्षणादिकं श्रीभगवानुवाच—प्रकाशं चेति सप्तभिः ।  
 तत्रैकेन लक्षणमाह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम् — ऽजीवन् एव देही गुणानेतानतीत्य अमृतम् अश्नुतेऽ इति प्रश्नबीजं प्रतिलभ्य—अर्जुन उवाच । व्याख्या—हे प्रभो, देही एतांस्त्रीन् गुणान् यथाव्याख्यातान् अतीतोऽतिक्रान्तः सत्त्वादि यथाव्याख्यातगुणपरिणामभूतान् अध्यासान् अतिक्रान्त इत्यर्थः । कैर्लिङ्गैः कैश्चिह्न स्तथोपलक्षितो भवति ? गुणातीतस्य कानि चिह्नानि सन्तीत्येकः प्रश्नः । प्रश्नान्तरमाह-किमाचारः क आचारो यस्य सः । गुणातीतस्य आचारः कोऽस्ति ? इति द्वितीयः प्रश्नः । तृतीयं प्रश्नमाह—कथं च केन च प्रकारेण एतांस्त्रीन् गुणान् सत्त्वरजस्तमांसि अतिवर्तते अतिक्रामति ? अत्र त्रयः प्रश्ना उक्ताः । आचारस्य लिङ्गत्वेऽपि ब्राह्मणपरिव्राजकन्यायेन कंचिद् विशेषम् आश्रित्य पृथगुक्तिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे प्रभो स्वामिन्, एतान् त्रीन्गुणानतीतो भवति यः स कैर्लिङ्गैर्ज्ञेयः, तल्लक्षणं किमित्यर्थः । ननु गुणातीतलक्षणं तदीयाचारस्तदीयगुणात्ययोपायसंपत्तिश्चेति स्पष्टमेव, किमत्र पृच्छसीत्याशङ्क्य तदेव पृच्छयत इत्याह— किमाचार इति । क आचारोऽस्येति किमाचारः, कथं च केनोपायेन त्रिगुणानेतानतीत्य वर्तते ॥ तत्र द्वितीयाध्याये ऽस्थितप्रज्ञस्य का भाषाऽ इत्यादिना पूर्वमेव पृष्टमपि ऽप्रजहाति यदा कामान्ऽ इत्यादिना दत्तोत्तरमपि पुनर्विशेषबुभुत्सयायं पृच्छतीत्यवधार्य प्रकारान्तरेण तल्लक्षणं पञ्चभिः॥
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इति उक्तं श्रुत्वा अर्जुनः तल्लक्षणाचारोपायं जिज्ञासुः सन् पृच्छति । कैरिति । हे प्रभो हे सर्वसमर्थ! देही कैः कतरद्भिः लिंगैः लीनं अज्ञातं गमयंति ज्ञापयंति तानि लिंगानि तैः लिंगैः लक्षणैः एतान् प्रस्तुतान् त्रीन् गुणान् सत्त्वादीन् अतीत अतिक्रम्य वर्तत इति अतीत: वर्त्तमानः भवति ।, इति ज्ञायते इति शेषः । किंच किमाचारः सन् कः आचारो यस्य सः किमाचारः कथं केनोपायेन, एतान् सत्त्वादीन् त्रीन् गुणान् अतिवर्तते अतिक्रम्य वर्त्तनं करोति एतत् मह्यं कथय । त्वदन्यः कः कथयिष्यति अपितु न कोपीत्यर्थः ।  
+गुणातीत लक्षणं सुगोप्यमपि प्रेमभक्तप्रार्थनासहिष्णु तया प्रश्नोत्तराननुक्रामति । हे पार्थ ! उपायपूर्वकं उपेयं वक्तव्यं इति न्यायेपि त्वत्प्रभानुरोधेन प्रथमं गुणातीत लक्षणं शृणु । प्रकाशमित्यादिना । हे पांडव हे पांडुपुत्र ! यः यतिः प्रकाशं स्वच्छत्वात् ज्ञानकार्यं सत्त्वगुणं चेत्यपरं प्रवृत्तिं प्रवृत्तिस्वभावत्वात् रजोगुणं चेत्यपरं मोहं अविवेक मूलत्वात् तमोगुणं इमानि प्रकाशादीनि गुणकार्याणि मम असंस्पृष्टानि इति ज्ञात्वा किंच रजस्तमः कार्याणि प्रवृत्तिमहादीनि मनोधर्मकाणि प्रवृत्तानि मनसि आविर्भूतानि मम अनिष्टकराणि अकल्याणकराणि किमर्थं प्रवृत्तानि इति विविक्तज्ञानेन न द्वेष्टि तथा सत्त्वकार्याणि प्रकाशा-
 </details>
 </details>
 
@@ -465,9 +500,24 @@ By what marks, O Lord, is he known who has crossed beyond those three guṇas? W
 ॥14.21॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+इति ॥ अज्ञानजमित्यनेन अज्ञानमिति व्याख्यातं भवति । तेन केवलदुःखस्य तमःफलत्वोक्तिश्चार्थान्तरे बाधिकेति सूचितं भवति ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 Arjuna said : With what characteristics is he endowed who has overcome the three qualities. O Lord. By what course of conduct and by what means does he overcome the three Gunas.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** गुणानतीत्य’ इत्युक्तेऽर्जुनस्य ‘ज्ञीप्सा जातेत्युच्यते– अर्जुन उवाच कैरिति ॥ हे प्रभो एतान् बन्धकत्वेनोक्तान् त्रीन् गुणान् सत्त्वादीन् अतीतो ऽतिक्रान्तवान् ज्ञानी कैर्लिङ्गैर् लक्षणैर् युक्तो भवति क आचारोऽस्य किमाचारः कीदृशाचारवान् कथं केनोपायेन एतांस्त्रीन् गुणानतिवर्तते अतिक्रामति ॥ २१ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+एतान् गुणानतीतः कैर्लिङ्गैः विशिष्टो भवति, यैर्ज्ञातुं शक्यः। किमाचारोऽस्य स किमाचारः। किं यथेष्टः? किं वा नियन्त्रितः? इति। कथं च केन चोपायेन एतांस्त्रीन् गुणानतिवर्तते अतिक्रामति। ‘स्थितप्रज्ञस्य’¹ इत्यादिना पृष्टमपि ‘प्रजहाति’² इत्यादिनाएत्तरितमपि पुनः प्रकारान्तरेण बुभुत्समानः पृच्छतीत्यवधार्य तस्य लक्षणादिकमाह - प्रकाशमिति पञ्चभिः॥ श्रीभगवानुवाच
 </details>
 </details>
 
@@ -483,8 +533,7 @@ Arjuna said : With what characteristics is he endowed who has overcome the three
 
 <details><summary>शङ्करनारायणः</summary>
 
-14.21 Kaih etc. But, if he has a body then how could he have transcended the Strands ; He lives certainly in one way or other with some mental modification, which is necessarily one a among the three Strands, With this intention Arjuna raises the estion. Now \[by way of giving\] answer
--
+14.21 Kaih etc. But, if he has a body then how could he have transcended the Strands ; He lives certainly in one way or other with some mental modification, which is necessarily one a among the three Strands, With this intention Arjuna raises the estion. Now \[by way of giving\] answer -
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -508,19 +557,12 @@ Arjuna said : With what characteristics is he endowed who has overcome the three
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥14.21॥ अथ गुणातीतस्य लक्षणमाचारं गुणात्ययहेतुं च जिज्ञासुरर्जुन उवाच
--- कैर्लिङ्गैरिति। कैर्लक्षणैस्त्रीन् गुणानतीत उपलक्षितो भवति स किमाचारः
-कथं केनोपायेन हेतुरूपेण वा त्रीन् गुणानतिवर्त्तते इति।
+॥14.21॥ अथ गुणातीतस्य लक्षणमाचारं गुणात्ययहेतुं च जिज्ञासुरर्जुन उवाच -- कैर्लिङ्गैरिति। कैर्लक्षणैस्त्रीन् गुणानतीत उपलक्षितो भवति स किमाचारः कथं केनोपायेन हेतुरूपेण वा त्रीन् गुणानतिवर्त्तते इति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥14.21॥ एवमेतांस्त्रीन् गुणानिति भगवतोक्तं; तेनान्येऽपि गुणाः सन्ति;
-यैरेतदतिक्रमो भवतीति विचार्याऽर्जुनस्तथैव विज्ञापयति -- कैर्लिङ्गैरिति।
-हे प्रभो सर्वकरणसमर्थ कैर्लिङ्गैश्चिह्नैरेतान् बन्धनात्मकांस्त्रीन्
-गुणान् अतीतो भवति; अतिक्रमं कृत्वा अलौकिकदेहवान् भवतीत्यर्थः। ततो
-देहाप्त्यनन्तरं किमाचारः कीदृगाचारवान् च पुनः एतांस्त्रीन् गुणानतीत्य
-कथं केनोपायेन वर्त्तते तं कथयेत्यर्थः।
+॥14.21॥ एवमेतांस्त्रीन् गुणानिति भगवतोक्तं; तेनान्येऽपि गुणाः सन्ति; यैरेतदतिक्रमो भवतीति विचार्याऽर्जुनस्तथैव विज्ञापयति -- कैर्लिङ्गैरिति। हे प्रभो सर्वकरणसमर्थ कैर्लिङ्गैश्चिह्नैरेतान् बन्धनात्मकांस्त्रीन् गुणान् अतीतो भवति; अतिक्रमं कृत्वा अलौकिकदेहवान् भवतीत्यर्थः। ततो देहाप्त्यनन्तरं किमाचारः कीदृगाचारवान् च पुनः एतांस्त्रीन् गुणानतीत्य कथं केनोपायेन वर्त्तते तं कथयेत्यर्थः।
 </details>
 </details>
 
@@ -530,11 +572,43 @@ Arjuna said : With what characteristics is he endowed who has overcome the three
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥14.21॥ गुणानेतानतीत्यामृतमश्नुत इत्येतच्छ्रुत्वा; गुणातीतस्य
-लक्षणमाचारं गुणात्ययोपायं च सम्यग्बुभुत्सुरर्जुन उवाच -- कैर्लिङगैरिति।
-हे प्रभो; कैर्लिङ्गैः कीदृशैरात्मन्युत्पन्नैश्चिह्नैर्गुणातीतो देही
-भवतीति लक्षणप्रश्नः। क आचारो यस्येति,किमाचारः। कथं वर्तत इत्यर्थः। कथं च
-केनोपायेनैतांस्त्रीनपि गुणानतीत्य वर्तते तत्कथयेति।
+॥14.21॥ गुणानेतानतीत्यामृतमश्नुत इत्येतच्छ्रुत्वा; गुणातीतस्य लक्षणमाचारं गुणात्ययोपायं च सम्यग्बुभुत्सुरर्जुन उवाच -- कैर्लिङगैरिति। हे प्रभो; कैर्लिङ्गैः कीदृशैरात्मन्युत्पन्नैश्चिह्नैर्गुणातीतो देही भवतीति लक्षणप्रश्नः। क आचारो यस्येति,किमाचारः। कथं वर्तत इत्यर्थः। कथं च केनोपायेनैतांस्त्रीनपि गुणानतीत्य वर्तते तत्कथयेति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/14_guNa-traya-vibhAga-y/21_kairlingaistrIngu.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+स्थित-प्रज्ञस्य का भाषा इत्य् आदिना द्वितीयाध्याये पृष्टम् अप्य् अर्थं पुनस् ततो ऽपि विशेष-बुभूत्सया पृच्छति कैर् लिङ्गैः इत्य् एकः प्रश्नः । कैश् चिह्नैस् त्रिगुणातीतः स ज्ञेय इत्य् अर्थः । किम् आचार इति द्वितीयः । कथं चैतान् इति तृतीयः । गुणातीतत्व-प्राप्तेः किं साधनम् इत्य् अर्थः । स्थित-प्रज्ञस्य का भाषा इत्य् आदौ स्थित-प्रज्ञो गुणातीतः कथं स्याद् इति तदानीं न पृष्टम् इदानीं तु पृष्टम् इति विशेषः ॥२१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+गुणातीतस्य लक्षणम् आचारं च गुणात्यय-साधनं चार्जुनः पृच्छति कैर् इत्य् अर्धकेन । प्रथमः प्रश्नः कैश् चिह्नैर् गुणातीतो ज्ञातुं शक्य इत्य् अर्थः । किम् आचार इति द्वितीयः स किं यथेष्टाचारो नियताचारो वेत्य् अर्थः । कथं चैतान् इति तृतीयः केन साधनेन गुणान् अत्येतीत्य् अर्थः ॥२१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/14_guNa-traya-vibhAga-y/21_kairlingaistrIngu.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+गुणानेतानतीत्य देही अमृतमश्नुते इति श्रुत्वा गुणातीतस्य लक्षणमाचारं गुणात्ययोपायं च जिज्ञासुरर्जुन उवाच—कैर्लिङ्गैरिति । एतांस्त्रीन्गुणान्योऽतीतः स कैर्लिङ्गैरैलक्षणैर्विशिष्टो भवति, यैर्गुणातीत इति ज्ञायते तानि लिङ्गानि वदेत्यर्थः । हे प्रभो ! मत्संदेहनिवारणसमर्थ आचारः क आचारो यस्य स कीदृशाचार इत्यर्थः । कथं च केन प्रकारेण एतांस्त्रीन् गुणानति । गुणातिक्रमोपायः क इति मे ब्रूहीत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवमुक्ता गुणातीतावस्था प्राप्तेति करिलिङ्गैर्ज्ञातुं शक्यत इति ज्ञातुमर्जुन उवाच । हे प्रभो सर्वेश्वर श्रीकृष्ण जीवः कैर्लिङ्गैः चिह्नैरेतान् सत्वादीन् त्रीन् गुणान् अतिवर्तते अतिक्रम्य वर्तते ? तादृशश्च किमाचारः कीदृशाचारयुक्तो भवेत् ? कथं च केनोपायेन च एतात् त्रीन् गुणान् अतिक्रम्य वर्तेत सः ? त्रिगुणातीतस्य चिह्नं किम् ? तस्य व्यापारः कीदृशः ? तदतिक्रमणो पायश्च कः ? एतान् प्रश्नान् पृच्छत्यर्जुनः ॥ २१ ॥
+</details>
 
 </details>
 
@@ -560,9 +634,7 @@ Arjuna said : With what characteristics is he endowed who has overcome the three
 
 <details><summary>शङ्करनारायणः</summary>
 
-14.21. Arjuna said O Master ! with what characteristic marks does he,
-who has transcended these three Strands, exist ; Of what behaviour is he
-; And, how does he pass beyond these three Strands ;
+14.21. Arjuna said O Master ! with what characteristic marks does he, who has transcended these three Strands, exist ; Of what behaviour is he ; And, how does he pass beyond these three Strands ;
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -572,21 +644,44 @@ who has transcended these three Strands, exist ; Of what behaviour is he
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.21 कैः by what; लिंगैः by marks; त्रीन् three; गुणान् Gunas; एतान्
-these; अतीतः crossed; भवति becomes; प्रभो O Lord; किमाचारः what (is his)
-conduct; कथम् how; च and; एतान् these; त्रीन् three; गुणान् Gunas;
-अतिवर्तते goes beyond.Commentary Arjuna said O Lord; by what characteristics may a man be recognised as having gone beyond the three alities What is the behaviour of that Trigunatita sage (one who has gone beyond the three alities) and how does he go beyond the world and is above the Gunas Tell me that.These are the characteristics of the sage who has gone beyond the Gunas others should cultivate them.Just as a king is able to remove the grievances and sorrows of his servants; so also the Lord is able to remove the sorrows of His devotees. That is the reason why Arjuna addresses Sri Krishna as Lord and uses the term Prabhu. By using this word; Arjuna hinted to the Lord that He alone was capable of relieving his sorrows and pains. (Cf.II.54)
+14.21 कैः by what; लिंगैः by marks; त्रीन् three; गुणान् Gunas; एतान् these; अतीतः crossed; भवति becomes; प्रभो O Lord; किमाचारः what (is his) conduct; कथम् how; च and; एतान् these; त्रीन् three; गुणान् Gunas; अतिवर्तते goes beyond.Commentary Arjuna said O Lord; by what characteristics may a man be recognised as having gone beyond the three alities What is the behaviour of that Trigunatita sage (one who has gone beyond the three alities) and how does he go beyond the world and is above the Gunas Tell me that.These are the characteristics of the sage who has gone beyond the Gunas others should cultivate them.Just as a king is able to remove the grievances and sorrows of his servants; so also the Lord is able to remove the sorrows of His devotees. That is the reason why Arjuna addresses Sri Krishna as Lord and uses the term Prabhu. By using this word; Arjuna hinted to the Lord that He alone was capable of relieving his sorrows and pains. (Cf.II.54)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 By what characteristics, O Lord, is one who has transcended these three Gunas known? What is his conduct, and how does he transcend these three Gunas?
+
+Arjuna said:
+
+Hearing that one who transcends these Gunas attains immortality, Arjuna, with a view to fully knowing the characteristics and conduct of such a person, as also the means to go beyond these Gunas, said: By what etc. O Lord, by what characteristics, by what marks manifest in him, is the embodied self who has transcended these Gunas known? This is the question with regard to characteristics. What is his conduct, that is to say, how does he live? And how, by what means, does he transcend, happen to go beyond, these three Gunas? Please tell me these.
 </details>
 
 <details><summary>Telang</summary>
 
-Arguna said:
-What are the characteristics, O lord! of one who has transcended these three qualities? What is his conduct, and how does he transcend these three qualities?
+Arguna said: What are the characteristics, O lord! of one who has transcended these three qualities? What is his conduct, and how does he transcend these three qualities?
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Arjuna said: By what marks, O Lord, is he (known) who has gone beyond these three Gunas? What is his conduct, and how does he pass beyond these three Gunas?
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said:**
+
+What are the marks of him who hath crossed over the three qualities[^289], O Lord? How acteth he, and how doth he go beyond these three qualities[^289]? (21)
+
+[^289]: " Gunas."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said:**
+
+What are the marks of him who hath crossed over the three qualities, O Lord? How acteth he, and how doth he go beyond these three qualities? ( 21)
+
+**कैः** (by) what; **लिंगैः** by marks; **त्रीन्** three; **गुणान्** qualities; **एतान्** these; **अतीतः** erossed; **भवति** becomes; **प्रभो**O lord; **क्रिमाचारः** what-conduct; **कथं** how; **च** and; **एतान्** these; **त्रीन्** three; **गुणान्** qualities; **अतिवर्तते** goes beyond.
 </details>
 </details>
 
@@ -597,65 +692,36 @@ What are the characteristics, O lord! of one who has transcended these three qua
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।14.21।। अर्जुन बोले -- हे प्रभो ! इन तीनों गुणोंसे अतीत हुआ मनुष्य किन
-लक्षणोंसे युक्त होता है; उसके आचरण कैसे होते हैं; और इन तीनों गुणोंका
-अतिक्रमण कैसे किया जा सकता है;
+॥14.21॥ अर्जुन बोले -- हे प्रभो ! इन तीनों गुणोंसे अतीत हुआ मनुष्य किन लक्षणोंसे युक्त होता है; उसके आचरण कैसे होते हैं; और इन तीनों गुणोंका अतिक्रमण कैसे किया जा सकता है;
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।14.21।।***व्याख्या --***  **कैर्लिङ्गैस्त्रीन्गुणानेतानतीतो भवति
-प्रभो --** हे प्रभो मैं यह जानना चाहता हूँ कि जो गुणोंका अतिक्रमण कर
-चुका है; ऐसे मनुष्यके क्या लक्षण होते हैं तात्पर्य है कि संसारी मनुष्यकी
-अपेक्षा गुणातीत मनुष्यमें ऐसी कौनसी विलक्षणता आ जाती है; जिससे साधारण
-व्यक्ति समझ ले कि यह गुणातीत पुरुष है**किमाचारः --** उस गुणातीत मनुष्यके
-आचरण कैसे होते हैं अर्थात् साधारण आदमीकी जैसी दिनचर्या और रात्रिचर्या
-होती है; गुणातीत मनुष्यकी वैसी ही दिनचर्यारात्रिचर्या होती है या उससे
-विलक्षण होती है साधारण आदमीके जैसे आचरण होते हैं जैसा खानपान; रहनसहन;
-सोनाजागना होता है; गुणातीत मनुष्यके आचरण; खानपान आदि भी वैसे ही होते हैं
-या कुछ विलक्षण होते हैं**कथं चैतांस्त्रीन्गुणानतिवर्तते --** इन तीनों
-गुणोंका अतिक्रमण करनेका क्या उपाय है अर्थात् कौनसा साधन करनेसे मनुष्य
-गुणातीत हो सकता है  
+॥14.21॥***व्याख्या --***  **कैर्लिङ्गैस्त्रीन्गुणानेतानतीतो भवति प्रभो --** हे प्रभो मैं यह जानना चाहता हूँ कि जो गुणोंका अतिक्रमण कर चुका है; ऐसे मनुष्यके क्या लक्षण होते हैं तात्पर्य है कि संसारी मनुष्यकी अपेक्षा गुणातीत मनुष्यमें ऐसी कौनसी विलक्षणता आ जाती है; जिससे साधारण व्यक्ति समझ ले कि यह गुणातीत पुरुष है**किमाचारः --** उस गुणातीत मनुष्यके आचरण कैसे होते हैं अर्थात् साधारण आदमीकी जैसी दिनचर्या और रात्रिचर्या होती है; गुणातीत मनुष्यकी वैसी ही दिनचर्यारात्रिचर्या होती है या उससे विलक्षण होती है साधारण आदमीके जैसे आचरण होते हैं जैसा खानपान; रहनसहन; सोनाजागना होता है; गुणातीत मनुष्यके आचरण; खानपान आदि भी वैसे ही होते हैं या कुछ विलक्षण होते हैं**कथं चैतांस्त्रीन्गुणानतिवर्तते --** इन तीनों गुणोंका अतिक्रमण करनेका क्या उपाय है अर्थात् कौनसा साधन करनेसे मनुष्य गुणातीत हो सकता है  
   
-***सम्बन्ध --***  अर्जुनके प्रश्नोंसे पहले प्रश्नके उत्तरमें भगवान्
-आगेके दो श्लोकोंमें गुणातीत मनुष्यके लक्षणोंका वर्णन करते हैं।
+***सम्बन्ध --***  अर्जुनके प्रश्नोंसे पहले प्रश्नके उत्तरमें भगवान् आगेके दो श्लोकोंमें गुणातीत मनुष्यके लक्षणोंका वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।14.21।। दर्शनशास्त्र के प्रारम्भिक अध्ययन के समय की अपरिहार्य कठिनाई
-और थकान दूर करने तथा अध्ययन को और अधिक मनोरंजन बनाने के लिये गीता की
-रचना संवाद शैली में की गई है। यह स्पष्ट है कि पूर्ण ज्ञानी भगवान्
-श्रीकृष्ण और मोहित पुरुष अर्जुन के इस संवाद में; कवि व्यास जी को
-तात्त्विक विवेचन के समय भी मानव स्वभाव का विस्मरण नहीं हुआ है। ज्ञानियों
-की किसी भी सभा में अर्जुन के प्रश्न बालसुलभ कौतूहल अथवा केवल
-बुद्धिचातुर्य के समान प्रतीत होंगे। तथापि जिस धैर्य के साथ भगवान्
-श्रीकृष्ण मध्यम बुद्धि के शिष्य के प्रश्नों का उत्तर देते हैं उससे ज्ञात
-होता है कि एक ब्रह्मनिष्ठ ज्ञानी पुरुष का यह कर्तव्य है कि उसको संयमी
-अथवा नास्तिक लोगों के द्वारा पूछे गये प्रश्नों के उत्तर भी विस्तारपूर्वक
-देने चाहिये। यदि ज्ञानदान की ऐसी स्वस्थ परंपरा को प्राप्त करने का सौभाग्य
-हमें मिला है; तथापि किसी कारण से; इसे रहस्य बनाये रखने की एक दुष्टभावना
-हमारी गौरवमयी संस्कृति की एक स्वस्थ परम्परा को लूटे लिये जा रही है।
-तत्त्वज्ञान के सिद्धान्तों को विचार मन्थन के द्वारा जब प्रकाश में नहीं
-लाया जाता; तब वे नष्टप्राय होने लगते हैं। प्रत्येक जिज्ञासु शिष्य को यह
-स्वतंत्रता है कि सर्वप्रथम तत्त्वज्ञान के सिद्धान्तों को भलीभाँति समझने
-के लिये प्रश्न पूछ सके। उन्हें समझने पर ही उनके महत्त्व को पहचाना जा
-सकता है। जब तक इस प्रकार की समझ और पहचान नहीं होती तब तक हम उन
-सिद्धान्तों को अपने दैनिक जीवन में नहीं जी सकते। हिन्दू दर्शन एक
-जीवनपद्धति है; न कि जीवन की ओर देखने का केवल एक दृष्टिकोण। इसलिए आवश्यक
-है कि इस ज्ञान को हम अपने जीवन में जियें। यहाँ अर्जुन ने तीन प्रश्न पूछे
-हैं (1) तीनों गुणों से अतीत हुये पुरुष के लक्षण क्या हैं जिनसे उसकी
-पहचान हो सकती है (2) उसका आचरण किस प्रकार का होगा और (3) किस प्रकार वह
-ज्ञानी पुरुष त्रिगुणों से अतीत होकर अपने आत्मवैभव को प्राप्त होता है
-इनके उत्तर में भगवान् श्रीकृष्ण सर्वप्रथम त्रिगुणातीत पुरुष के लक्षण
-बताते है
+॥14.21॥ दर्शनशास्त्र के प्रारम्भिक अध्ययन के समय की अपरिहार्य कठिनाई और थकान दूर करने तथा अध्ययन को और अधिक मनोरंजन बनाने के लिये गीता की रचना संवाद शैली में की गई है। यह स्पष्ट है कि पूर्ण ज्ञानी भगवान् श्रीकृष्ण और मोहित पुरुष अर्जुन के इस संवाद में; कवि व्यास जी को तात्त्विक विवेचन के समय भी मानव स्वभाव का विस्मरण नहीं हुआ है। ज्ञानियों की किसी भी सभा में अर्जुन के प्रश्न बालसुलभ कौतूहल अथवा केवल बुद्धिचातुर्य के समान प्रतीत होंगे। तथापि जिस धैर्य के साथ भगवान् श्रीकृष्ण मध्यम बुद्धि के शिष्य के प्रश्नों का उत्तर देते हैं उससे ज्ञात होता है कि एक ब्रह्मनिष्ठ ज्ञानी पुरुष का यह कर्तव्य है कि उसको संयमी अथवा नास्तिक लोगों के द्वारा पूछे गये प्रश्नों के उत्तर भी विस्तारपूर्वक देने चाहिये। यदि ज्ञानदान की ऐसी स्वस्थ परंपरा को प्राप्त करने का सौभाग्य हमें मिला है; तथापि किसी कारण से; इसे रहस्य बनाये रखने की एक दुष्टभावना हमारी गौरवमयी संस्कृति की एक स्वस्थ परम्परा को लूटे लिये जा रही है। तत्त्वज्ञान के सिद्धान्तों को विचार मन्थन के द्वारा जब प्रकाश में नहीं लाया जाता; तब वे नष्टप्राय होने लगते हैं। प्रत्येक जिज्ञासु शिष्य को यह स्वतंत्रता है कि सर्वप्रथम तत्त्वज्ञान के सिद्धान्तों को भलीभाँति समझने के लिये प्रश्न पूछ सके। उन्हें समझने पर ही उनके महत्त्व को पहचाना जा सकता है। जब तक इस प्रकार की समझ और पहचान नहीं होती तब तक हम उन सिद्धान्तों को अपने दैनिक जीवन में नहीं जी सकते। हिन्दू दर्शन एक जीवनपद्धति है; न कि जीवन की ओर देखने का केवल एक दृष्टिकोण। इसलिए आवश्यक है कि इस ज्ञान को हम अपने जीवन में जियें। यहाँ अर्जुन ने तीन प्रश्न पूछे हैं (1) तीनों गुणों से अतीत हुये पुरुष के लक्षण क्या हैं जिनसे उसकी पहचान हो सकती है (2) उसका आचरण किस प्रकार का होगा और (3) किस प्रकार वह ज्ञानी पुरुष त्रिगुणों से अतीत होकर अपने आत्मवैभव को प्राप्त होता है इनके उत्तर में भगवान् श्रीकृष्ण सर्वप्रथम त्रिगुणातीत पुरुष के लक्षण बताते है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।14.21।। अर्जुन ने कहा -- हे प्रभो ! इन तीनो गुणों से अतीत हुआ पुरुष
-किन लक्षणों से युक्त होता है ; वह किस प्रकार के आचरण वाला होता है ; और,
-वह किस उपाय से इन तीनों गुणों से अतीत होता है।।
+॥14.21॥ अर्जुन ने कहा -- हे प्रभो ! इन तीनो गुणों से अतीत हुआ पुरुष किन लक्षणों से युक्त होता है ; वह किस प्रकार के आचरण वाला होता है ; और, वह किस उपाय से इन तीनों गुणों से अतीत होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+_अर्जुन बोले—_ इन तीनों गुणोंसे अतीत पुरुष किन-किन लक्षणोंसे युक्त होता है और किस प्रकारके आचरणोंवाला होता है तथा हे प्रभो! मनुष्य किस उपायसे इन तीनों गुणोंसे अतीत होता है॥२१॥  
+सम्बन्ध—इस प्रकार अर्जुनके पूछनेपर भगवान् उनके प्रश्नोंमेंसे ‘लक्षण’ और ‘आचरण’ विषयक दो प्रश्नोंका उत्तर चार श्लोकोंद्वारा देते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥14.21॥ हे प्रभो, इन तीनो गुणों से अतीत हुये मनुष्य के क्या लक्षण होते हैं । उस का क्या आचरण होता है । वह तीनों गुणो से कैसे पार होता है ।  
+श्रीभगवान बोलेः
 </details>
 </details>
 

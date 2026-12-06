@@ -16,7 +16,7 @@ title = "12 आशापाशशतैर्बद्धाः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/12_AshApAshashatairb.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 आशापाशशतैर्बद्धाः कामक्रोधपरायणाः।  
 ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान्॥16.12॥
@@ -39,6 +39,7 @@ title = "12 आशापाशशतैर्बद्धाः"
 ॥16.12॥ **आशा-पाश-शतैर्** आशाख्य-पाश-शतैर् **बद्धाः**,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They are 'bound by hundreds of fetters of hope,' viz., bound by hundreds of fetters in the form of hope.
@@ -54,6 +55,7 @@ They are 'bound by hundreds of fetters of hope,' viz., bound by hundreds of fett
 **काम-क्रोध-परायणाः** काम-क्रोधैक-निष्ठाः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They are given over to 'desire and anger,' viz., they are intent solely on desire and anger.
@@ -69,6 +71,7 @@ They are given over to 'desire and anger,' viz., they are intent solely on desir
 **काम-भोगार्थम् अन्यायेनार्थ-सञ्चयान्** प्रति **ईहन्ते**।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 To satisfy their sensual desires, they endeavour for wealth through immortal means.
@@ -89,6 +92,8 @@ To satisfy their sensual desires, they endeavour for wealth through immortal mea
 <details><summary>Govindacharya</summary>
 
 'Bound by the bonds of a hundred hopes, and given up to lust and wrath, (they) un-justly yearn for hoarding up wealth to minister to gratify (their) lust.'
+
+The bounds or bonds are those of hopes, by which they are fettered. They are wholly devoted to passions, the cultivation and gratification thereof constituting the highest calls of life (niṣṭhā). In order to gratify (their) passions, they long, by illegitimat methods, to amass riches.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -182,6 +187,13 @@ Subhashita says – how much can one enjoy even if one earns lot of money – �
 
 wealth and are cought in the web of hundreds of desires.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such demoniac people are bound by shackles in the form of millions of desires (like prisoners who are chained). They are completely possessed by desires and anger and sense-gratification is their primary goal. They struggle hard to earn wealth, even by unfair means, only for sense-gratification (to fulfill their scripturally prohibited desires, living their lives, worse than those of animals – eating, sleeping, mating & defending).
+
+(we suffer in hell for the sins we commit - Kumbhii-paaka-narakam etc..,)
+</details>
 </details>
 
 </div>
@@ -194,47 +206,57 @@ wealth and are cought in the web of hundreds of desires.
 ॥16.12॥ --,**आशापाश-शतैः** आशा एव पाशाः तच्छतैः **बद्धाः** नियन्त्रिताः सन्तः सर्वतः आकृष्यमाणाः; **  
 काम-क्रोध-परायणाः** कामक्रोधौ परम्,अयनम् आश्रयः येषां ते कामक्रोध-परायणाः; **ईहन्ते** चेष्टन्ते **काम-भोगार्थं**  
 काम-भोग-प्रयोजनाय न धर्मार्थम्; **अन्यायेन**  
-परस्वाप-हरणादिना इत्य् अर्थः किम् **अर्थ-संचयान्** अर्थ-प्रचयान्॥  
-ईदृशश् च तेषाम् अभिप्रायः --,
-</details>
+परस्वाप-हरणादिना इत्य् अर्थः किम् **अर्थ-संचयान्** अर्थ-प्रचयान्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.12॥ --,**आशापाशशतैः** आशा एव पाशाः तच्छतैः **बद्धाः** नियन्त्रिताः सन्तः सर्वतः आकृष्यमाणाः; **कामक्रोधपरायणाः** कामक्रोधौ परम्,अयनम् आश्रयः येषां ते कामक्रोधपरायणाः; **ईहन्ते** चेष्टन्ते **कामभोगार्थं** कामभोगप्रयोजनाय न धर्मार्थम्; **अन्यायेन** परस्वापहरणादिना इत्यर्थः किम् **अर्थसंचयान्** अर्थप्रचयान्॥ ईदृशश्च तेषाम् अभिप्रायः --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-16.12 Baddhah, bound, being impelled, being lured from all sides;
-asa-pasa-sataih, by hundreds of shackles in the from of hope-the hopes
-themselves are the shackles; by hundreds of these;
-kama-krodha-parayanah, giving themselves wholly to passion and anger,
-having passion and anger as their highest resort; ihante, they
-endeavour; artha-sancayan, to amass wealth; anyayena, through foul
-means, i.e. by stealing others' wealth, etc.; kama-bhoga-artham, for the
-enjoyment of desirable objects-in order to enjoy desirable objects, not
-for righteous acts. Their intentions, too, are of this kind:
+16.12 Baddhah, bound, being impelled, being lured from all sides; asa-pasa-sataih, by hundreds of shackles in the from of hope-the hopes themselves are the shackles; by hundreds of these; kama-krodha-parayanah, giving themselves wholly to passion and anger, having passion and anger as their highest resort; ihante, they endeavour; artha-sancayan, to amass wealth; anyayena, through foul means, i.e. by stealing others' wealth, etc.; kama-bhoga-artham, for the enjoyment of desirable objects-in order to enjoy desirable objects, not for righteous acts.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.12॥ तथा सैकड़ों आशारूप पाशोंसे बँधे हुएजकड़े हुए; सब ओरसे खींचे
-जाते हुए; काम क्रोधके परायण हुए अर्थात् कामक्रोध ही जिनका परम अयन --
-आश्रय है; ऐसे काम क्रोधपरायण पुरुष; धर्मके लिये नहीं; बल्कि भोग्य
-वस्तुओंका भोग करनेके लिये; अन्यायपूर्वक अर्थात् दूसरेका सत्त्व हरण करना
-आदि अनेक पापमय युक्तियोंद्वारा धनसमुदायको इकट्ठा करनेकी चेष्टा किया करते
-हैं।  
+॥16.12॥ तथा सैकड़ों आशारूप पाशोंसे बँधे हुएजकड़े हुए; सब ओरसे खींचे जाते हुए; काम क्रोधके परायण हुए अर्थात् कामक्रोध ही जिनका परम अयन -- आश्रय है; ऐसे काम क्रोधपरायण पुरुष; धर्मके लिये नहीं; बल्कि भोग्य वस्तुओंका भोग करनेके लिये; अन्यायपूर्वक अर्थात् दूसरेका सत्त्व हरण करना आदि अनेक पापमय युक्तियोंद्वारा धनसमुदायको इकट्ठा करनेकी चेष्टा किया करते हैं।  
   
 ,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.12॥ आसुरानेव पुनर्विशिनष्टि -- **आशेति।**
-अशक्योपायार्थविषयाऽनवगतोपायार्थविषया वा प्रार्थना आशास्ताः पाशा इव
-पाशास्तेषां शतैर्बद्धा इव श्रेयसः प्रच्याव्येत ततो नीयमाना इत्याह --
-**आशा एवेति।**
+॥16.12॥ आसुरानेव पुनर्विशिनष्टि -- **आशेति।** अशक्योपायार्थविषयाऽनवगतोपायार्थविषया वा प्रार्थना आशास्ताः पाशा इव पाशास्तेषां शतैर्बद्धा इव श्रेयसः प्रच्याव्येत ततो नीयमाना इत्याह -- **आशा एवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नूऱ्ऱुक्कणक्काऩ आसै ऎऩप्पडुम् पासक्कयिऱ्ऱिऩाल् कट् टप्पट्टवर्गळागि नालाबक्कमुम् इऴुक्कप्पट्टवर्गळागि काम, क्रोदमे मेलाऩ मार्क्कम् ऎऩ्ऱु निऩैक्किऱार्गळो अवर् कळ् कामक्रोदम् उडैय पुरुषर्गळ्। अवर्गळ् तर्मत्तिऩ् पॊरुट्टल्लामल् कामऩै वस्तुक्कळै अऩुबविप्पदिल् निया यमऱ्ऱु पिऱरुडैय पॊरुळ्गळै अबहरित्तल् मुदलिय पाब सॆयल्गळाल् सॆल्वत्तैप् पॆरुक्कुगिऩ्ऱार्गळ् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+ईदृशश् च तेषाम् अभिप्रायः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Their intentions, too, are of this kind:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवर्गळुडैय अबिप्पिरायम् इव्वाऱाऩदु-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -245,25 +267,14 @@ for righteous acts. Their intentions, too, are of this kind:
 <details><summary>धनपतिः</summary>
 
 ॥16.12॥ आसुरानेव पुनर्विशिष्टि।  
-आशा अशक्योपायार्थ-विषया
-अनवगतोपायार्थ-विषया वा पार्थनास्ता एव बन्धन-हेतु-तत्वात् पाशाः।  
-आशापाशानां
-शतैर् बद्धा एव सन्तः श्रेयसः प्रच्योव्येस्तत आकृष्यमाणाः काम-क्रोध-परायणाः
-काम-क्रोधौ परमयनं आश्रयो येषां ते।  
-काम-भोगार्थ काम-भोग-प्रयोजनाय न तु
-धर्मार्थम् अन्यायेन परस्वाप-हरणादिनार्थ-संचयानर्थ-प्रचयान् ईहन्ते,चेष्टन्ते।
+आशा अशक्योपायार्थ-विषया अनवगतोपायार्थ-विषया वा पार्थनास्ता एव बन्धन-हेतु-तत्वात् पाशाः।  
+आशापाशानां शतैर् बद्धा एव सन्तः श्रेयसः प्रच्योव्येस्तत आकृष्यमाणाः काम-क्रोध-परायणाः काम-क्रोधौ परमयनं आश्रयो येषां ते।  
+काम-भोगार्थ काम-भोग-प्रयोजनाय न तु धर्मार्थम् अन्यायेन परस्वाप-हरणादिनार्थ-संचयानर्थ-प्रचयान् ईहन्ते,चेष्टन्ते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥16.12॥ त ईदृशा असुराः -- आशेति। अशक्योपायार्थविषया अनवगतोपायार्थविषया
-वा प्रार्थना आशास्ता एव पाशा इव बन्धनहेतुत्वात्पाशास्तेषां शतैः
-समूहैर्बद्धा इव श्रेयसः प्रच्याव्येतस्तत आकृष्य नीयमानाः कामक्रोधौ
-परमयनमाश्रयो येषां ते कामक्रोधपरायणाः।
-स्त्रीव्यतिकराभिलाषपरानिष्टाभिलाषाभ्यां सदा परिगृहीता इति यावत्। ईहन्ते
-कर्तुं चेष्टन्ते कामभोगार्थं नतु धर्मार्थमन्यायेन
-परस्वहरणादिनार्तसंचयान्धनराशीन्। संचयानिति बहुवचनेन धनप्राप्तावपि
-तत्तृष्णानुवृत्तेर्विषयप्राप्तिवर्धमानतृष्णत्वरूपो लोभो दर्शितः।
+॥16.12॥ त ईदृशा असुराः -- आशेति। अशक्योपायार्थविषया अनवगतोपायार्थविषया वा प्रार्थना आशास्ता एव पाशा इव बन्धनहेतुत्वात्पाशास्तेषां शतैः समूहैर्बद्धा इव श्रेयसः प्रच्याव्येतस्तत आकृष्य नीयमानाः कामक्रोधौ परमयनमाश्रयो येषां ते कामक्रोधपरायणाः। स्त्रीव्यतिकराभिलाषपरानिष्टाभिलाषाभ्यां सदा परिगृहीता इति यावत्। ईहन्ते कर्तुं चेष्टन्ते कामभोगार्थं नतु धर्मार्थमन्यायेन परस्वहरणादिनार्तसंचयान्धनराशीन्। संचयानिति बहुवचनेन धनप्राप्तावपि तत्तृष्णानुवृत्तेर्विषयप्राप्तिवर्धमानतृष्णत्वरूपो लोभो दर्शितः।
 </details>
 
 <details><summary>रामरायः - १२</summary>
@@ -295,6 +306,8 @@ for righteous acts. Their intentions, too, are of this kind:
 <details><summary>Mahadeva Sastri</summary>
 
 Bound by hundreds of bands of hope, given over to lust and wrath, they strive to secure by unjust means hoards of wealth for sensual enjoyment.
+
+They are attracted here and there, bound by a hundred bands of false hopes. They secure wealth for sensual enjoyment, not for (performing acts of) dharma. By unjust means: by robbing other men's wealth.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -316,6 +329,16 @@ Bound by hundreds of bands of hope, given over to lust and wrath, they strive to
 काम-भोग-प्रयोजनाय न धर्मार्थम्, अन्यायेन चौर्यादिना ऽर्थानां संचयान्नाशीनीहन्ते इच्छन्ति ।  
 तेषां मनोर् अज्य-प्रभावतो नरकप्राप्तिं प्रकटयति—इदमिति चतुर्भिः ।
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+स्वेष्टपरानिष्टाभिलाषरूपौ कामक्रोधौ, तावेव परमयनं येषां ते कामक्रोधपरायणास्तद्दशाः, अत एव आशापाशानां शतैः समूहैर्बद्धा इतस्तत आकृष्यमाणाः कामभोगार्थम् अन्यायेन चौर्यवञ्चनादिना अर्थसंचयान्धनराशीनीहन्ते ।  
+ऽकामक्रोधपरायणाःऽ इत्यनेन कामक्रोधपारवश्यमुक्तम्। तत्र कामपारवश्यं विवृणोति—
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+आश्रोति । पाश इव पाशः । बद्धा आकृष्यमाणाः । कामक्रोधौ परमयनं येषां ते कामक्रोधपरायणाः, कामक्रोधवशा इत्यर्थः । ईहन्त आर्जयन्ति कामभोगप्रयोजनार्थमन्यायेनशास्त्रविहितोपायैरर्थसञ्चयान्द्रव्यसञ्चयान् ।
 </details>
 </details>
 
@@ -337,6 +360,21 @@ Bound by hundreds of bands of hope, given over to lust and wrath, they strive to
 <details><summary>Subba Rau</summary>
 
 Bound down by a hundred ties of hope, abiding solely in (addicted to) lust and revenge, they seek to hoard wealth by unjust means for the purpose of sensual enjoyment (for the gratification of their lust.) ;
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+आशापाशशतैर्बद्धाः कामक्रोधपरायणाः इत्यादौ आशापाशादयस्तु परापरतत्त्वद्रोहमूलाः । सांसारिकदोषाश्च तेष्वेवाभ्यधिका इति भावः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु आशापाशशतरैरिति ॥ आशा अभिलाषाः, पाशा इव तेषां शतैः, बहुविषयावगाहिभिर् अभिलाषैरिति यावत्, बद्धा इतस्तत आकृष्य-माणाः । कामक्रोधौ परमयनं येषां ते कामक्रोधपरायणाः कामभोगार्थं विषयानुभवप्रयोजनाय अन्यायेन परस्वापहारादिरूपेण अर्थसञ्चयान् द्रविणराशीन् ईहन्ते इच्छन्ति । अर्थसंचयान् ईहन्ते चेष्टन्ते व्याप्रियन्त इति अन्ये ॥ १२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+नानाविषयका आशा एव पाशास्तेषां शतैः बद्धाः। इतस्तत आकृष्यमाणाः। कामक्रोधावेव परमयनं येषां ते कामभोगार्थं स्त्रीव्यवायादिभोगार्थम् अन्यायेन वेदविरुद्धदुष्प्रतिग्रहचौर्यादिवृत्त्या द्रव्याद्यर्थसञ्चयान् ईहन्ते वाञ्छन्ति, उत्पादयन्ति च। अदृष्टपरलोकादेरभावात् सर्वस्य स्वप्नवन्मिथ्यात्वाच्च ‘भस्मीभूतस्य देहस्य पुनरागमनं कुतः’ इति निश्चयवतोऽधर्मेणैवार्थानुत्पाद्य व्यवायादिविषयान् भुक्त्वा ‘पतन्ति नरकेऽशुचौ’ इत्यग्रिमेणान्वयः। तेषामीदृशी धनतृष्णयाऽनुवृत्तिरिति मनोराज्यकथनेन विवृणोति -
 </details>
 </details>
 
@@ -368,10 +406,7 @@ Bound down by a hundred ties of hope, abiding solely in (addicted to) lust and r
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥16.12॥ तदर्थमेव आशा एव पाशास्तेषां शतानि
-तैर्बद्धास्तद्वशेनाऽनेकतुच्छदैवाद्याश्रयणशीलाः; कामक्रोधावेव परमयनं मूलं
-आश्रयणं येषां तादृशाः। कामोपभोगस्य कृतपुरुषार्थनिश्चयत्वेन
-कामभोगार्थमन्यायेन चौर्यापहारहिंसादिना अर्थसञ्चयान् ईहन्ते इच्छन्ति।
+॥16.12॥ तदर्थमेव आशा एव पाशास्तेषां शतानि तैर्बद्धास्तद्वशेनाऽनेकतुच्छदैवाद्याश्रयणशीलाः; कामक्रोधावेव परमयनं मूलं आश्रयणं येषां तादृशाः। कामोपभोगस्य कृतपुरुषार्थनिश्चयत्वेन कामभोगार्थमन्यायेन चौर्यापहारहिंसादिना अर्थसञ्चयान् ईहन्ते इच्छन्ति।
 </details>
 </details>
 
@@ -381,9 +416,38 @@ Bound down by a hundred ties of hope, abiding solely in (addicted to) lust and r
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥16.12॥ अतएव **-- आशेति।** आशा एव पाशास्तेषां शतानि तैर्बद्धा इतस्तत
-आकृष्यमाणाः; कामक्रोधौ परमयनमाश्रयो येषां ते; कामभोगार्थमन्यायेन
-चौर्यादिनाऽर्थानां संचयाव्राशीनीहन्ते इच्छन्ति।
+॥16.12॥ अतएव **-- आशेति।** आशा एव पाशास्तेषां शतानि तैर्बद्धा इतस्तत आकृष्यमाणाः; कामक्रोधौ परमयनमाश्रयो येषां ते; कामभोगार्थमन्यायेन चौर्यादिनाऽर्थानां संचयाव्राशीनीहन्ते इच्छन्ति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/16_daivAsura-sampad-vib/12_AshApAshashatairb.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+तेषां धनाशानुवृत्तिं मनोराज्योक्त्या विवृण्वन् नरक-निपातम् आह इदम् इति चतुर्भिः । इदं क्षेत्रं पशु-पुत्रादि मयैवाद्य स्व-धी-बलेन लब्धम् । इमं मनोरथं मनः-प्रियम् अर्थम् अहम् एव स्व-बलेन प्राप्स्यामि, स्वबलेनैव लब्धम् इदं धनं मम सम्प्रत्य् अस्ति । इदम् इष्यमाणं धनम् आगामि-वर्षे मद्-बलेनैव मे भविष्यति । न त्व् अदृष्ट-बलेन ईश्वर-प्रसादेन वेत्य् अर्थः । एवं धन-तृष्णां प्रपञ्च्य दुष्टं भावं प्रपञ्चयति असाव् इति । यज्ञ-दत्ताख्यो ऽसौ शत्रुर् मयातिबलिना हतः । अपरान् अपि शत्रून् अहम् एव हनिष्यामि । तेषां दार-धनादि च नेष्यामीति च-शब्दात् मत्तो न को ऽपि जीवेद् इति भावः । नन्व् ईश्वरेच्छाम् अदृष्टं च केचिज् जय-हेतुम् आहुस् तत्राहअहम् एवेश्वरः स्वतन्त्रो यद् अहं भोगी स्वतो निखिल-भोग-सम्पन्नः सिद्धो ऽस्मीति । यदि कश्चिद् ईश्वरं कल्पयति । तर्हि स माम् एवेश्वरं कल्पयतु न तु मत्तो ऽन्यम् अनुपलब्धेर् इति भावः ॥१३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/16_daivAsura-sampad-vib/12_AshApAshashatairb.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+अत एव-आशेति । आशा एव पाशास्तेषां शतैर्बद्धाः इतस्तत आकृष्यमाणाः कामक्रोधपरायणाः कामक्रोधमात्रपरमाश्रया आसुरा भवन्तीत्यर्थः । एतावता असुराणां लक्षणमुक्तमिदानीं तत्प्रवृत्तिमाह-ईहन्त इति । कामभोगार्थमन्यायेन चौर्यप्राणिवधादिनाऽर्थसंचयान् प्रति ईहन्ते चेष्टन्ते ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अपरिमेयां अवधिरहितां प्रलयान्तां सर्वनाशे पर्यवसायिनीं चिन्तामुपाश्रिताश्च कामोपभोगपरमा विषयोपभोग एव परमपुरुषार्थ इति मन्वानाः एतावदिति निश्चिता एतदपेक्षया नान्यत् किञ्चिदस्तीति निश्चयवन्तो ह्याशापाशशतैः आशा एव पाशास्तेषां शतैर्बद्धा नियमिताः कामक्रोधपरायणाः कामक्रोधपरवशा ह्यन्यायेन अपामार्गेण अर्थसञ्चयान् द्रव्यसंपादनानि कृत्वा कामभोगार्थं केवलविषय-
+</details>
 
 </details>
 
@@ -409,31 +473,93 @@ Bound down by a hundred ties of hope, abiding solely in (addicted to) lust and r
 
 <details><summary>शङ्करनारायणः</summary>
 
-16.12. Being bound by hundreds of ropes of longing; and being devoted to their desire and anger, they seek, by unjust means, hoards with wealth,
-for the purpose of the gratification of their desires.
+16.12. Being bound by hundreds of ropes of longing; and being devoted to their desire and anger, they seek, by unjust means, hoards with wealth, for the purpose of the gratification of their desires.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-16.12 Bound by a hundred ties of hope, given over to lust and anger,
-they strive to obtain by unlawful means hoards to wealth for sensual enjoyments.
+16.12 Bound by a hundred ties of hope, given over to lust and anger, they strive to obtain by unlawful means hoards to wealth for sensual enjoyments.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-16.12 आशापाशशतैः by a hundred ties of hope; बद्धाः bound;
-कामक्रोधपरायणाः given over to lust and anger; ईहन्ते (they) strive (to attain); कामभोगार्थम् for sensual enjoyment; अन्यायेन by unlawful means;
-अर्थसञ्चयान् hoards of wealth.Commentary They murder people and rob them of their wealth in order to have sensual enjoyments. They amass wealth for sensepleasure only; but not for doing righteous actions. They have no mercy. They are very cruel. They are held in bondage by a hundred ties of expectation. They harbour in their hearts a craving for all kinds of sensual objects. Various sorts of desires crop up in their mind. When their desires are not gratified they become furious. They acire wealth by unjust means. Hope or expectation binds a man to the wheel of Samsara.,Therefore hope is likened to a cord or a rope. There is no end to their cravings. Though they possess enormous wealth their cravings are not appeased. They multiply daily. These people become hopeless victims of greed.
+16.12 आशापाशशतैः by a hundred ties of hope; बद्धाः bound; कामक्रोधपरायणाः given over to lust and anger; ईहन्ते (they) strive (to attain); कामभोगार्थम् for sensual enjoyment; अन्यायेन by unlawful means; अर्थसञ्चयान् hoards of wealth.Commentary They murder people and rob them of their wealth in order to have sensual enjoyments. They amass wealth for sensepleasure only; but not for doing righteous actions. They have no mercy. They are very cruel. They are held in bondage by a hundred ties of expectation. They harbour in their hearts a craving for all kinds of sensual objects. Various sorts of desires crop up in their mind. When their desires are not gratified they become furious. They acire wealth by unjust means. Hope or expectation binds a man to the wheel of Samsara.,Therefore hope is likened to a cord or a rope. There is no end to their cravings. Though they possess enormous wealth their cravings are not appeased. They multiply daily. These people become hopeless victims of greed.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Bound by a hundred ties of expectation and given to lust and anger, they strive to collect by foul means hoards of wealth for sense gratification.
+
+And therefore (they are) bound etc. Expectation itself is the tie; bound, drawn hither and thither, by a hundred such ties; whose supreme resort is lust and anger—they strive, desire, to collect by foul means, by theft etc., hoards, heaps, of wealth for sense gratification.
 </details>
 
 <details><summary>Telang</summary>
 
 Indulging in boundless thoughts ending with death, given up to the enjoyment of objects of desire, being resolved that that is all, bound down by nets of hopes in hundreds, given up to anger and desire, they wish to obtain heaps of wealth unfairly for enjoying objects of desire.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(16.12–16)*
+
+Fettered by the hundred nooses of hope, addicted to lust and wrath, they covet to obtain this wealth to-day,--This I will obtain later,--This wealth I have,--This (wealth) will be mine in addition,--This foe hath been slain by me,--I will slay even others,--I am lord,--I am the enjoyer,--I am successful, powerful, happy,--I am rich and of noble birth,--Who else is there that is like me?--I will sacrifice,--I will make gifts,--I will be merry,--thus deluded by ignorance,--tossed about by numerous thoughts, enveloped in the meshes of delusion, attached to the enjoyment of objects of desire, they sink into foul hell.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Bound by a hundred ties of hope, given over to lust and wrath, they strive to secure by unjust means hoards of wealth for sensual enjoyment.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(16.12–20)*
+
+Ensnared  
+In nooses of a hundred idle hopes,  
+Slaves to their passion and their wrath, they buy  
+Wealth with base deeds, to glut hot appetites;  
+"Thus much, to-day," they say, "we gained! thereby  
+Such and such wish of heart shall have its fill;  
+And this is ours! and th' other shall be ours!  
+To-day we slew a foe, and we will slay  
+Our other enemy to-morrow! Look!  
+Are we not lords? Make we not goodly cheer?  
+Is not our fortune famous, brave, and great?  
+Rich are we, proudly born! What other men  
+Live like to us? Kill, then, for sacrifice!  
+Cast largesse, and be merry!" So they speak  
+Darkened by ignorance; and so they fall-  
+Tossed to and fro with projects, tricked, and bound  
+In net of black delusion, lost in lusts-  
+Down to foul Naraka. Conceited, fond,  
+Stubborn and proud, dead-drunken with the wine  
+Of wealth, and reckless, all their offerings  
+Have but a show of reverence, being not made  
+In piety of ancient faith. Thus vowed  
+To self-hood, force, insolence, feasting, wrath,  
+These My blasphemers, in the forms they wear  
+And in the forms they breed, my foemen are,  
+Hateful and hating; cruel, evil, vile,  
+Lowest and least of men, whom I cast down  
+Again, and yet again, at end of lives,  
+Into some devilish womb, whence- birth by birth-  
+The devilish wombs re-spawn them, all beguiled;  
+And, till they find and worship Me, sweet Prince!  
+Tread they that Nether Road.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Held in bondage by a hundred ties of expectation, given over to lust and anger, they strive to obtain by unlawful means hoards of wealth for sensual enjoyments (12)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Held in bondage by a hundred ties of expectation, given over to lust and anger, they strive to obtain by
+
+unlawful means hoards of wealth for sensual enjoyments.(12)
+
+**आशापाशशतैः = आशायाः पाशानां शतैः** of hope, of cords, (by) hundreds; **बद्धाः** bound; **कामक्रोधपरायणाः = कामः च क्रोधः च परम्अयनं येषाम् ते** desire, and, wrath, and, highest, refuge, whose, they; **ईहंते** (they) strive (to secure); **कामभोगार्थें = कामस्य भोगस्थ अर्थे** of desire, of enjoyment, for the sake of **अन्यायेन** = by injustice; **अर्थसंचयान्** **= अर्थस्य संचयान्** of wealth, collections.
 </details>
 </details>
 
@@ -444,104 +570,44 @@ Indulging in boundless thoughts ending with death, given up to the enjoyment of 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।16.12।। वे आशाकी सैकड़ों फाँसियोंसे बँधे हुए मनुष्य काम-क्रोधके परायण
-होकर पदार्थोंका भोग करनेके लिये अन्यायपूर्वक धन-संचय करनेकी चेष्टा करते
-रहते हैं।
+॥16.12॥ वे आशाकी सैकड़ों फाँसियोंसे बँधे हुए मनुष्य काम-क्रोधके परायण होकर पदार्थोंका भोग करनेके लिये अन्यायपूर्वक धन-संचय करनेकी चेष्टा करते रहते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।16.12।।***व्याख्या --***  **आशापाशशतैर्बद्धाः --** आसुरी
-सम्पत्तिवाले मनुष्य आशारूपी सैकड़ों पाशोंसे बँधे रहते हैं अर्थात् उनको
-इतना धन हो जायगा; इतना मान हो जायगा; शरीरमें नीरोगता आ जायगी आदि सैकड़ों
-आशाओंकी फाँसियाँ लगी रहती हैं। आशाकी फाँसीसे बँधे हुए मनुष्योंके पास
-लाखोंकरोड़ों रुपये हो जायँ; तो भी उनका मँगतापन नहीं मिटता उनकी तो यही
-आशा रहती है कि सन्तोंसे कुछ मिल जाय; भगवान्से कुछ मिल जाय; मनुष्योंसे
-कुछ मिल जाय। इतना ही नहीं पशुपक्षी; वृक्षलता; पहाड़समुद्र आदिसे भी हमें
-कुछ मिल जाय। इस प्रकार उनमें सदा खाऊँखाऊँ बनी रहती है। ऐसे व्यक्तियोंकी
-सांसारिक आशाएँ कभी पूरी नहीं होतीं (गीता 9। 12)। यदि पूरी हो भी जायँ; तो
-भी कुछ फायदा नहीं है क्योंकि यदि वे जीते रहेंगे; तो आशावाली वस्तु नष्ट
-हो जायगी और आशावाली वस्तु रहेगी; तो वे मर जायँगे अथवा दोनों ही नष्ट हो
-जायँगे। जो आशारूपी फाँसीसे बँधे हुए हैं; वे कभी एक जगह स्थिर नहीं रह सकते
-और जो इस आशारूपी फाँसीसे छूट गये हैं; वे मौजसे एक जगह रहते हैं -- **आशा
-नाम मनुष्याणां काचिदाश्चर्यश्रृङ्खला।  
+॥16.12॥***व्याख्या --***  **आशापाशशतैर्बद्धाः --** आसुरी सम्पत्तिवाले मनुष्य आशारूपी सैकड़ों पाशोंसे बँधे रहते हैं अर्थात् उनको इतना धन हो जायगा; इतना मान हो जायगा; शरीरमें नीरोगता आ जायगी आदि सैकड़ों आशाओंकी फाँसियाँ लगी रहती हैं। आशाकी फाँसीसे बँधे हुए मनुष्योंके पास लाखोंकरोड़ों रुपये हो जायँ; तो भी उनका मँगतापन नहीं मिटता उनकी तो यही आशा रहती है कि सन्तोंसे कुछ मिल जाय; भगवान्से कुछ मिल जाय; मनुष्योंसे कुछ मिल जाय। इतना ही नहीं पशुपक्षी; वृक्षलता; पहाड़समुद्र आदिसे भी हमें कुछ मिल जाय। इस प्रकार उनमें सदा खाऊँखाऊँ बनी रहती है। ऐसे व्यक्तियोंकी सांसारिक आशाएँ कभी पूरी नहीं होतीं (गीता 9। 12)। यदि पूरी हो भी जायँ; तो भी कुछ फायदा नहीं है क्योंकि यदि वे जीते रहेंगे; तो आशावाली वस्तु नष्ट हो जायगी और आशावाली वस्तु रहेगी; तो वे मर जायँगे अथवा दोनों ही नष्ट हो जायँगे। जो आशारूपी फाँसीसे बँधे हुए हैं; वे कभी एक जगह स्थिर नहीं रह सकते और जो इस आशारूपी फाँसीसे छूट गये हैं; वे मौजसे एक जगह रहते हैं -- **आशा नाम मनुष्याणां काचिदाश्चर्यश्रृङ्खला।  
   
-** यया बद्धाः प्रधावन्ति मुक्तास्तिष्ठन्ति पङ्गुवत्।।  
+** यया बद्धाः प्रधावन्ति मुक्तास्तिष्ठन्ति पङ्गुवत्॥  
   
-**कामक्रोधपरायणाः --** उनका परम अयन; स्थान काम और क्रोध ही होते हैं
-**(टिप्पणी प₀ 819.3)** अर्थात् अपनी कामनापूर्तिके करनेके लिये और
-क्रोधपूर्वक दूसरोंको कष्ट देनेके लिये ही उनका जीवन होता है। कामक्रोधके
-परायण मनुष्योंका यह निश्चय रहता है कि कामनाके बिना मनुष्य जड हो जाता है।
-क्रोधके बिना उसका तेज भी नहीं रहता। कामनासे ही सब काम होता है; नहीं तो
-आदमी काम करे ही क्यों कामनाके बिना तो आदमीका जीवन ही भार हो जायगा।
-संसारमें काम और क्रोध ही तो सार चीज है। इसके बिना लोग हमें संसारमें रहने
-ही नहीं देंगे। क्रोधसे ही शासन चलता है; नहीं तो शासनको मानेगा ही कौन
-क्रोधसे दबाकर दूसरोंको ठीक करना चाहिये; नहीं तो लोग हमारा सर्वस्व छीन
-लेंगे। फिर तो हमारा अपना कुछ अस्तित्व ही नहीं रहेगा; आदि।**ईहन्ते
-कामभोगार्थमन्यायेनार्थसंचयान् --** आसुरी प्रकृतिवाले मनुष्योंका उद्देश्य
-धनका संग्रह करना और विषयोंका भोग करना होता है। इस उद्देश्यकी पूर्तिके
-लिये वे बेईमानी; धोखेबाजी; विश्वासघात; टैक्सकी चोरी आदि करके दूसरोंका हक
-मारकर मन्दिर; बालक; विधवा आदिका धन दबाकर और इस तरह अनेक अन्यान्य पाप
-करके धनका संचय करना चाहते हैं। कारण कि उनके मनमें यह बात गहराईसे बैठी
-रहती है कि आजकलके जमानेमें ईमानदारीसे; न्यायसे कोई धनी थोड़े ही हो सकता
-है ये जितने धनी हुए हैं; सब अन्याय; चोरी; धोखेबाजी करके ही हुए हैं।
-ईमानदारीसे; न्यायसे काम करनेकी जो बात है; वह तो कहनेमात्रकी है काममें
-नहीं आ सकती। यदि हम न्यायके अनुसार काम करेंगे; तो हमें दुःख पाना पड़ेगा
-और जीवनधारण करना मुश्किल हो जायगा। ऐसा उन आसुर स्वभाववाले व्यक्तियोंका
-निश्चय होता है।  
+**कामक्रोधपरायणाः --** उनका परम अयन; स्थान काम और क्रोध ही होते हैं **(टिप्पणी प॰ 819.3)** अर्थात् अपनी कामनापूर्तिके करनेके लिये और क्रोधपूर्वक दूसरोंको कष्ट देनेके लिये ही उनका जीवन होता है। कामक्रोधके परायण मनुष्योंका यह निश्चय रहता है कि कामनाके बिना मनुष्य जड हो जाता है। क्रोधके बिना उसका तेज भी नहीं रहता। कामनासे ही सब काम होता है; नहीं तो आदमी काम करे ही क्यों कामनाके बिना तो आदमीका जीवन ही भार हो जायगा। संसारमें काम और क्रोध ही तो सार चीज है। इसके बिना लोग हमें संसारमें रहने ही नहीं देंगे। क्रोधसे ही शासन चलता है; नहीं तो शासनको मानेगा ही कौन क्रोधसे दबाकर दूसरोंको ठीक करना चाहिये; नहीं तो लोग हमारा सर्वस्व छीन लेंगे। फिर तो हमारा अपना कुछ अस्तित्व ही नहीं रहेगा; आदि।**ईहन्ते कामभोगार्थमन्यायेनार्थसंचयान् --** आसुरी प्रकृतिवाले मनुष्योंका उद्देश्य धनका संग्रह करना और विषयोंका भोग करना होता है। इस उद्देश्यकी पूर्तिके लिये वे बेईमानी; धोखेबाजी; विश्वासघात; टैक्सकी चोरी आदि करके दूसरोंका हक मारकर मन्दिर; बालक; विधवा आदिका धन दबाकर और इस तरह अनेक अन्यान्य पाप करके धनका संचय करना चाहते हैं। कारण कि उनके मनमें यह बात गहराईसे बैठी रहती है कि आजकलके जमानेमें ईमानदारीसे; न्यायसे कोई धनी थोड़े ही हो सकता है ये जितने धनी हुए हैं; सब अन्याय; चोरी; धोखेबाजी करके ही हुए हैं। ईमानदारीसे; न्यायसे काम करनेकी जो बात है; वह तो कहनेमात्रकी है काममें नहीं आ सकती। यदि हम न्यायके अनुसार काम करेंगे; तो हमें दुःख पाना पड़ेगा और जीवनधारण करना मुश्किल हो जायगा। ऐसा उन आसुर स्वभाववाले व्यक्तियोंका निश्चय होता है।  
   
-जो व्यक्ति न्यायपूर्वक स्वर्गके भोगोंकी प्राप्तिके लिये लगे हुए हैं उनके
-लिये भी भगवान्ने कहा है कि उन लोगोंकी बुद्धिमें हमें परमात्माकी प्राप्ति
-करना है यह निश्चय हो ही नहीं सकता (गीता 2। 44)। फिर जो अन्यायपूर्वक धन
-कमाकर प्राणोंके पोषणमें लगे हुए हैं; उनकी बुद्धिमें परमात्मप्राप्तिका
-निश्चय कैसे हो सकता है परन्तु वे भी यदि चाहें तो परमात्मप्राप्तिका
-निश्चय करके साधनपरायण हो सकते हैं। ऐसा निश्चय करनेके लिये किसीको भी मना
-नहीं है क्योंकि मनुष्यजन्म परमात्मप्राप्तिके लिये ही मिला है।  
+जो व्यक्ति न्यायपूर्वक स्वर्गके भोगोंकी प्राप्तिके लिये लगे हुए हैं उनके लिये भी भगवान्ने कहा है कि उन लोगोंकी बुद्धिमें हमें परमात्माकी प्राप्ति करना है यह निश्चय हो ही नहीं सकता (गीता 2। 44)। फिर जो अन्यायपूर्वक धन कमाकर प्राणोंके पोषणमें लगे हुए हैं; उनकी बुद्धिमें परमात्मप्राप्तिका निश्चय कैसे हो सकता है परन्तु वे भी यदि चाहें तो परमात्मप्राप्तिका निश्चय करके साधनपरायण हो सकते हैं। ऐसा निश्चय करनेके लिये किसीको भी मना नहीं है क्योंकि मनुष्यजन्म परमात्मप्राप्तिके लिये ही मिला है।  
   
-***सम्बन्ध --***  आसुर स्वभाववाले व्यक्ति लोभ; क्रोध और अभिमानको लेकर
-किस प्रकारके मनोरथ किया करते हैं; उसे क्रमशः आगेके तीन श्लोकोंमें बताते
-हैं।
+***सम्बन्ध --***  आसुर स्वभाववाले व्यक्ति लोभ; क्रोध और अभिमानको लेकर किस प्रकारके मनोरथ किया करते हैं; उसे क्रमशः आगेके तीन श्लोकोंमें बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।16.12।। आसुरी लोगों के स्वभाव को अधिक स्पष्ट करते हुए भगवान् श्रीकृष्ण
-इस श्लोक में उनके कार्य कलापों का वर्णन करते हैं। सैकड़ों आशापाशों से
-बन्धे हुए पुरुष की मानसिक और बौद्धिक क्षमताओं का ह्रास होता रहता है। फिर
-वह अशान्त पुरुष प्रत्येक वस्तु; व्यक्ति और घटना के साथ अपने धैर्य को
-खोकर अपने विवेक और मानसिक सन्तुलन को भी खो देता है। उत्तेजना और सतत
-असन्तोष से ग्रस्त यह पुरुष काम और क्रोध के वशीभूत हो जाता है। कामना के
-अतृप्त या अवरुद्ध होने पर क्रोध उत्पन्न होना निश्चित है। कामना की पूर्ति
-के लिए वह संघर्ष करता है; परन्तु प्रतिस्पर्धा से पूर्ण इस जगत् में सदैव
-इष्ट प्राप्ति होना असंभव है और ऐसी परिस्थति में उसकी कामना उन्मत्त और
-उद्वेगपूर्ण क्रोध में परिवर्तित हो जाती है। ईहन्ते अथक परिश्रम के द्वारा
-वे अपनी नित्य वर्धमान कामना को सन्तुष्ट करने में प्रयत्नशील होते हैं।
-भोग के लिए विषयों का परिग्रह आवश्यक होता है। वे शान्ति और सुख को खोजने
-के स्थान पर उस एक संज्ञाविहीन तृष्णा को तृप्त करने का प्रयत्न करते रहते
-हैं; जो कि एक दीर्घकालीन असाध्य रोग के समान होती है। अपनी मनप्रवृत्तियों
-का निरीक्षण; अध्ययन एवं यथार्थ निर्णय पर पहुँचने के लिए आवश्यक मनसन्तुलन
-का उनमें सर्वथा अभाव होता है। इच्छापूर्ति की विक्षिप्त भागदौड़ में वे
-जीवन के दिव्यतत्त्व से पराङ्मुख हो जाते हैं और सत्यासत्य के विवेक की भी
-उपेक्षा करते हैं। कामना से प्रेरित होने पर वे अन्यायपूर्वक अर्थ का संचय
-करने में व्यस्त हो जाते हैं। यद्यपि आसुरी लोगों के इन लक्षणों को पाँच
-हजार वर्षों पूर्व लिखा गया था; परन्तु आश्चर्य है कि इस खण्ड को पढ़ने पर
-ऐसा प्रतीत होता है; मानो यह आज के युग की कटु किन्तु सत्य आलोचना है इस
-प्रकार; यदि गीता के विद्यार्थी आज के गौरवशाली विज्ञान; भौतिक समृद्धि;
-लौकिक उपलब्धि और राजनीतिक मुक्ति के युग का परीक्षण करें; तो इस युग को
-आसुरी श्रेणी में ही मान्यता प्राप्त होगी। औद्योगिक संस्थानों के व्यापक
-प्रसार के चीखते हुए भोपुओं की कर्णकटु ध्वनि और आधुनिक वैज्ञानिक अस्त्रों
-के भयानक धमाके के मध्य तथा हमारे द्वारा आविष्कृत स्वविनाश की प्राकृतिक
-शक्तियों के कोलाहल में; हम भले ही सुदूर काल के ज्ञानी पुरुषों के द्वारा
-उद्घोषित सत्य की ओर ध्यान न दें; किन्तु गीता के निष्ठावान विद्यार्थी उन
-घोषणाओं की अकाट्य सत्यता को प्रत्यक्ष देखते हैं; और स्वभावत अपने युग के
-प्रति उनका मन उदास हो जाता है। उन पुरुषों के विचार इस प्रकार होते हैं
+॥16.12॥ आसुरी लोगों के स्वभाव को अधिक स्पष्ट करते हुए भगवान् श्रीकृष्ण इस श्लोक में उनके कार्य कलापों का वर्णन करते हैं। सैकड़ों आशापाशों से बन्धे हुए पुरुष की मानसिक और बौद्धिक क्षमताओं का ह्रास होता रहता है। फिर वह अशान्त पुरुष प्रत्येक वस्तु; व्यक्ति और घटना के साथ अपने धैर्य को खोकर अपने विवेक और मानसिक सन्तुलन को भी खो देता है। उत्तेजना और सतत असन्तोष से ग्रस्त यह पुरुष काम और क्रोध के वशीभूत हो जाता है। कामना के अतृप्त या अवरुद्ध होने पर क्रोध उत्पन्न होना निश्चित है। कामना की पूर्ति के लिए वह संघर्ष करता है; परन्तु प्रतिस्पर्धा से पूर्ण इस जगत् में सदैव इष्ट प्राप्ति होना असंभव है और ऐसी परिस्थति में उसकी कामना उन्मत्त और उद्वेगपूर्ण क्रोध में परिवर्तित हो जाती है। ईहन्ते अथक परिश्रम के द्वारा वे अपनी नित्य वर्धमान कामना को सन्तुष्ट करने में प्रयत्नशील होते हैं। भोग के लिए विषयों का परिग्रह आवश्यक होता है। वे शान्ति और सुख को खोजने के स्थान पर उस एक संज्ञाविहीन तृष्णा को तृप्त करने का प्रयत्न करते रहते हैं; जो कि एक दीर्घकालीन असाध्य रोग के समान होती है। अपनी मनप्रवृत्तियों का निरीक्षण; अध्ययन एवं यथार्थ निर्णय पर पहुँचने के लिए आवश्यक मनसन्तुलन का उनमें सर्वथा अभाव होता है। इच्छापूर्ति की विक्षिप्त भागदौड़ में वे जीवन के दिव्यतत्त्व से पराङ्मुख हो जाते हैं और सत्यासत्य के विवेक की भी उपेक्षा करते हैं। कामना से प्रेरित होने पर वे अन्यायपूर्वक अर्थ का संचय करने में व्यस्त हो जाते हैं। यद्यपि आसुरी लोगों के इन लक्षणों को पाँच हजार वर्षों पूर्व लिखा गया था; परन्तु आश्चर्य है कि इस खण्ड को पढ़ने पर ऐसा प्रतीत होता है; मानो यह आज के युग की कटु किन्तु सत्य आलोचना है इस प्रकार; यदि गीता के विद्यार्थी आज के गौरवशाली विज्ञान; भौतिक समृद्धि; लौकिक उपलब्धि और राजनीतिक मुक्ति के युग का परीक्षण करें; तो इस युग को आसुरी श्रेणी में ही मान्यता प्राप्त होगी। औद्योगिक संस्थानों के व्यापक प्रसार के चीखते हुए भोपुओं की कर्णकटु ध्वनि और आधुनिक वैज्ञानिक अस्त्रों के भयानक धमाके के मध्य तथा हमारे द्वारा आविष्कृत स्वविनाश की प्राकृतिक शक्तियों के कोलाहल में; हम भले ही सुदूर काल के ज्ञानी पुरुषों के द्वारा उद्घोषित सत्य की ओर ध्यान न दें; किन्तु गीता के निष्ठावान विद्यार्थी उन घोषणाओं की अकाट्य सत्यता को प्रत्यक्ष देखते हैं; और स्वभावत अपने युग के प्रति उनका मन उदास हो जाता है। उन पुरुषों के विचार इस प्रकार होते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।16.12।। सैकड़ों आशापाशों से बन्धे हुये, काम और क्रोध के वश में ये लोग
-विषयभोगों की पूर्ति के लिये अन्यायपूर्वक धन का संग्रह करने के लिये
-चेष्टा करते हैं।।
+॥16.12॥ सैकड़ों आशापाशों से बन्धे हुये, काम और क्रोध के वश में ये लोग विषयभोगों की पूर्ति के लिये अन्यायपूर्वक धन का संग्रह करने के लिये चेष्टा करते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+वे आशाकी सैकड़ों फाँसियोंसे बँधे हुए[४] मनुष्य काम-क्रोधके परायण होकर विषय-भोगोंके लिये अन्यायपूर्वक धनादि पदार्थोंको संग्रह करनेकी चेष्टा करते रहते हैं[५]॥१२॥
+
+[४]:आसुरस्वभाववाले मनुष्य मनमें उठनेवाली कल्पनाओंकी पूर्तिके लिये भाँति-भाँतिकी सैकड़ों आशाएँ लगाये रहते हैं। उनका मन कभी किसी विषयकी आशामें लटकता है, कभी किसीमें खिंचता है और कभी किसीमें अटकता है; इस प्रकार आशाओंके बन्धनसे वे कभी छूटते ही नहीं। इसीसे उनको सैकड़ों आशाओंकी फाँसियोंसे बँधे हुए कहा गया है।
+
+[५]:विषय-भोगोंके उद्देश्यसे जो काम-क्रोधका अवलम्बन करके अन्यायपूर्वक अर्थात् चोरी, ठगी, डाका, झूठ, कपट, छल, दम्भ, मार-पीट, कूटनीति, जूआ, धोखेबाजी, विष-प्रयोग, झूठे मुकद्दमे और भय-प्रदान आदि शास्त्रविरुद्ध उपायोंके द्वारा दूसरोंके धनादिको हरण करनेकी चेष्टा करना है—यही विषय-भोगोंके लिये अन्यायसे अर्थसंचय करनेका प्रयत्न करना है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥16.12॥ सैंकडों आशाओं के जाल में बंधे, इच्छाओं और क्रोध में डूबे, वे अपनी इच्छाओं और भोगों के लिये अन्याय से कमाये धन के संचय में लगते हैं ।
 </details>
 </details>
 

@@ -16,7 +16,7 @@ title = "11 अथैतदप्यशक्तोऽसि कर्तुम�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/12_bhakti-yogaH/11_athaitadapyashakt.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अथैतदप्यशक्तोऽसि कर्तुं मद्योगमाश्रितः।  
 सर्वकर्मफलत्यागं ततः कुरु यतात्मवान्॥12.11॥
@@ -29,7 +29,9 @@ title = "11 अथैतदप्यशक्तोऽसि कर्तुम�
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
+
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 > ॥12.11॥ स्वार्थेष्व् एव कर्मसु निबद्ध-चित्तस्य  
@@ -45,6 +47,7 @@ title = "11 अथैतदप्यशक्तोऽसि कर्तुम�
 **एतद् अपि कर्तुं** न शक्नोषि;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 If you are unable to do even this 'taking refuge in My Yoga,'
@@ -61,6 +64,7 @@ If you are unable to do even this 'taking refuge in My Yoga,'
 भक्ति-योगाङ्कुर-रूपम् एतद्, मत्-कर्मापि कर्तुं न शक्नोषि;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 i.e., if you are unable even to do actions for My sake, which forms the sprout of Bhakti Yoga,  
@@ -80,6 +84,7 @@ wherein through meditation I am made the exclusive and sole object of love -
 तद्-उपायतया **सर्व-कर्म-फल-त्यागं कुरु।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 then you should resort to Aksara Yoga described in the first six chapters. 
@@ -110,6 +115,7 @@ As a means for practice of this (Aksara Yoga), renounce the fruit of every actio
 प्रक्षीणाशेष-पापस्यैव जायते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The state of mind that holds Me as the only worthy object of attainment and love arises only when all the sins of an aspirant are destroyed without exception.
@@ -125,6 +131,7 @@ The state of mind that holds Me as the only worthy object of attainment and love
 **यतात्मवान्** यतमनस्कः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'One with a controlled mind' means one with the mind subdued.
@@ -148,6 +155,7 @@ The state of mind that holds Me as the only worthy object of attainment and love
 मयि परा भक्तिः स्वयम् एवोत्पद्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 When the individual self is visualised to be of the nature of a Sesa (subsidiary) to the Lord,  
@@ -254,6 +262,7 @@ Or if the Jiva gets immersed in Its own bliss, It will attain Kaivalya.\]
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In the same manner, Sri Krsna will further show in the text beginning with 'By worshipping Him with his work will a man reach perfection' (18.46)  
@@ -328,6 +337,24 @@ and ending with
 <details><summary>Govindacharya</summary>
 
 'If, even to do this—with a view to My union—thou art unable, then, mind-controlling, resign all action's fruit.'
+
+With a view to My union (mad-yoga): means adopting the Bhakti-Yoga, which demands all love being centered in Me alone. Whoso then,—the follower of this Path,—always musing on My attributes, finds himself unable to perform all works for My sake,—from which procedure God-love would be born—then let him launch on akshara-yoga, or the contemplation on soul-nature,—described in the first six Lectures,—which would (gradually) engender Para-bhakti (or God-love).
+
+The resignation or renouncal of the fruits of action, is preliminary, or the preparatory stage, to insure soul-vision.
+
+Yat-ātmavān = yata-manaskaḥ = mind-controlling in this case, the mind made willing to do works without craving for fruition).
+
+It is only to one, who is entirely cleansed of all his sins, that I become the Object of Love. It is only such a person who would converge all the strength of his intellect (buddhi) to Me (the Fullness of Love as his sole Aim.
+
+Thus, by performing actions—which in truth are forms of My Worship,—and not craving for their reward, (1) Soul-contemplation ensues ; (2) From Soul-contemplation results the obliteration of all beclouding impediments, such as ignorance (avidyā). (3) From this follows Soul-vision (Pratyag-ātma-) (sāshātkāra), or the experiencing of soul-nature as essentially relate to Me. (4) When this experience is had, Parā-bhakti (God-love+God-vision) for Me becomes a natural product.[^gov_12_11_1]
+
+[^gov_12_11_1]: Supreme Love is intense Love, resulting in God-vision (=parami bhaktim). Love has three stages; Parabhakti, Parajñāna, Parama-bhakti.
+
+It will be shown further on that 'By worshipping Him by his acts, man wins the Goal' (Gī: XVIII-46).
+
+'Relinquishing, and freed from 'my-ness', and in repose, he is made fit to become like unto Brahm' '(Gī: XVII-53).
+
+'Become Brahm-like and clear-souled, he laments not and longs not; same to all beings, he doth attain to My love supreme' (Gī: XVIII-54).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -786,6 +813,13 @@ This is told clearly in 18th chapter as मद्भक्ति लभते �
 Dharma also तत्र चित्तं समावेष्टुं न शक्नोति भवान् यदि । तदभ्यासपरस्तस्मिन् कुरु योगं दिवानिशम् ।  
 तत्राप्यसामर्थ्यवत: क्रियायोगो महात्मन: and so on.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”If you are unable to do My service also, take refuge in My Yoga, with complete sense-control and renouncing the fruits of all actions, and You will certainly reach Me (will come to Sri-VaikunTam).
+
+(Karma-Yoga, actions done for the pleasure of Bhagavaan Sri-Krishna, will form the sprouts of Self-realization and God-realization through Bhakthi, as will be seen in the next few verses and also from the 32 Vidhya-s of Bhakti-Yoga, gleaned from various SRuthi texts – Upanishath-s, as explained a little later in this Chapter on Bhakthi-Yoga).
+</details>
 </details>
 
 </div>
@@ -801,83 +835,56 @@ Dharma also तत्र चित्तं समावेष्टुं न �
 **सर्व-कर्म-फल-त्यागं** सर्वेषां कर्मणां फल-संन्यासं सर्व-कर्म-फल-त्यागं  
 **ततः** अनन्तरं  
 **कुरु यतात्मवान्** संयतचित्तः सन् इत्यर्थः॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.11॥ अथ पुनः **एतदपि** यत् उक्तं मत्कर्मपरमत्वम्; तत् **कर्तुम् अशक्तः असि; मद्योगम् आश्रितः** मयि क्रियमाणानि कर्माणि संन्यस्य  
-यत् करणं तेषाम् अनुष्ठानं  
-सः मद्योगः; तम् आश्रितः सन्;  
-**सर्व-कर्म-फल-त्यागं** सर्वेषां कर्मणां फल-संन्यासं सर्व-कर्म-फल-त्यागं  
-**ततः** अनन्तरं  
-**कुरु यतात्मवान्** संयतचित्तः सन् इत्यर्थः॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-12.11 Atha, if, again; asaktah asi, you are unable; kartum, to do; etat
-api, even this-what was stated as being 'intent on doing works for Me';
-in that case, mad-yogam-asritah, having resorted to the Yoga for Me-the
-performance of those works that are being done by dedicating them to Me
-is madyogah; by resorting to that Yoga for Me; tatah, thereafter;
-sarva-karma-phala-tyagam kuru, renounce, give up, the results of all
-works; by becoming yata-atmavan, controlled in mind. \[In the earlier
-verse it was enjoined that all works, be they Vedic or secular, are to
-be considered as belonging to God and should be done for Him-not for
-oneself-, as a soldier would do for his king. In the present verse it is
-stated that the attitude should be, 'May this work of mine please God.'
-This very attitude involves dedicating of results to God. See S.
-According to M.S., mat-karma in the earlier verse means
-bhagavata-dharma, i.e. hearing, singing, etc. about God. In the present
-verse, sarva-karma means all works in general.-Tr.\] Now the Lord
-praises the renunciation of the results of all works:
+12.11 Atha, if, again; asaktah asi, you are unable; kartum, to do; etat api, even this-what was stated as being 'intent on doing works for Me'; in that case, mad-yogam-asritah, having resorted to the Yoga for Me-the performance of those works that are being done by dedicating them to Me is madyogah; by resorting to that Yoga for Me; tatah, thereafter; sarva-karma-phala-tyagam kuru, renounce, give up, the results of all works; by becoming yata-atmavan, controlled in mind. \[In the earlier verse it was enjoined that all works, be they Vedic or secular, are to be considered as belonging to God and should be done for Him-not for oneself-, as a soldier would do for his king. In the present verse it is stated that the attitude should be, 'May this work of mine please God.' This very attitude involves dedicating of results to God. See S. According to M.S., mat-karma in the earlier verse means bhagavata-dharma, i.e. hearing, singing, etc. about God. In the present verse, sarva-karma means all works in general.-Tr.\] Now the Lord praises the renunciation of the results of all works:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.11॥ परंतु यदि तू ऐसा करनेमें भी अर्थात् जैसा ऊपर कहा है; उस प्रकार
-मेरे लिये कर्म करनेके परायण होनेमें भी असमर्थ है तो फिर मद्योगके आश्रित
-होकर -- किये जानेवाले समस्त कर्मोंको मुझमें समर्पण करके उनका अनुष्ठान
-करना मद्योग है। उसके आश्रित होकरऔर संयतात्मा होकर अर्थात् वशीभूत मनवाला
-होकर समस्त कर्मोंके फलका त्याग कर।  
+॥12.11॥ परंतु यदि तू ऐसा करनेमें भी अर्थात् जैसा ऊपर कहा है; उस प्रकार मेरे लिये कर्म करनेके परायण होनेमें भी असमर्थ है तो फिर मद्योगके आश्रित होकर -- किये जानेवाले समस्त कर्मोंको मुझमें समर्पण करके उनका अनुष्ठान करना मद्योग है। उसके आश्रित होकरऔर संयतात्मा होकर अर्थात् वशीभूत मनवाला होकर समस्त कर्मोंके फलका त्याग कर।  
   
 ,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.11॥ भगवत्कर्मपरत्वमप्यशक्यमिति शङ्कते -- **अथेति।**
-बहिर्विषयाकृष्टचेतस्त्वादित्यर्थः। तर्हि भगवत्प्राप्त्युपायत्वेन
-संयतचित्तो भूत्वा कर्मफलसंन्यासं कुर्वित्याह -- **मद्योगमिति।**
+॥12.11॥ भगवत्कर्मपरत्वमप्यशक्यमिति शङ्कते -- **अथेति।** बहिर्विषयाकृष्टचेतस्त्वादित्यर्थः। तर्हि भगवत्प्राप्त्युपायत्वेन संयतचित्तो भूत्वा कर्मफलसंन्यासं कुर्वित्याह -- **मद्योगमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् इप्पॊऴुदु कूऱप्पट्ट ऎऩ् पॊरुट्टु कर्मम् सॆय्वदऱ् कुम् उऩ्ऩाल् मुडियविल्लैयॆऩिल्, सॆय्यप्पट्ट कर्मङ्गळै यॆल्लाम् ऎऩ्ऩिडत्तिल् अर्प्पणित्तु अदै अऩुष्ट्टाऩम् सॆय्यवेण्डुम्। अदुवे मत्योगम्। अदै आच्रयित्तवऩागवुम्, मऩदै वसंसॆय्दवऩागवुम् इरुन्दु ऎल्ला कर्मङ्गळिऩ् पलऩ्गळैयुम् तियागम् सॆय्वाय् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥12.11॥ मद्-योगं श्रवणादौ निष्ठाम्।  
-तर्हि पूर्वोक्तं
-श्रौत-स्मार्त-सर्व-कर्म-फल-त्यागं कुर्वित्यर्थः।  
-यतात्मवान् यतश् च
-नियमादिमांश्च आत्मवान् जित-चित्तश् चेति यतात्मवान्।
+तर्हि पूर्वोक्तं श्रौत-स्मार्त-सर्व-कर्म-फल-त्यागं कुर्वित्यर्थः।  
+यतात्मवान् यतश् च नियमादिमांश्च आत्मवान् जित-चित्तश् चेति यतात्मवान्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥12.11॥ तर्हि विषयाकृष्ट-चित्तत्वाद् भगवत्-कर्म-परतायामशक्तं
-प्रत्युपायान्तरम् आह -- अथैतद् अपि कर्तुम् अशक्तो ऽसि चेत् तर्हि मद्-योगम् आश्रितः
-मयि सर्वाणि कर्माणि संन्य् अस्य तेषामुनुष्ठानं मद्-योगस् तम् आश्रितः
-मद्-एक-शरणत्वम् आश्रितः सन् तद् अनन्तरं सर्वेषां कर्मणां फल-संन्यासं कुरु
-विवेक-संयत-चित्तः सन्नित्यर्थः।
+॥12.11॥ तर्हि विषयाकृष्ट-चित्तत्वाद् भगवत्-कर्म-परतायामशक्तं प्रत्युपायान्तरम् आह -- अथैतद् अपि कर्तुम् अशक्तो ऽसि चेत् तर्हि मद्-योगम् आश्रितः मयि सर्वाणि कर्माणि संन्य् अस्य तेषामुनुष्ठानं मद्-योगस् तम् आश्रितः मद्-एक-शरणत्वम् आश्रितः सन् तद् अनन्तरं सर्वेषां कर्मणां फल-संन्यासं कुरु विवेक-संयत-चित्तः सन्नित्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥12.11॥ अथेति।  
-अथ बहिर्-विषयाकृष्ट-चेतस्त्वादेतन्मत्-कर्म-परत्वम् अपि कर्तुं न
-शक्नोषि ततो मद्-योगं मद्-एक-शरणत्वम् आश्रितः  
-मयि सर्व-कर्म-समर्पणं मद्-योगस् तं
-वाश्रितः सन् यतात्मवान् यतः संयत-सर्वेन्द्रियः आत्मवान् विवेकी च सन्
-सर्व-कर्म-फल-त्यागं कुरु फलाभिसन्धिं त्यजेत्यर्थः।
+अथ बहिर्-विषयाकृष्ट-चेतस्त्वादेतन्मत्-कर्म-परत्वम् अपि कर्तुं न शक्नोषि ततो मद्-योगं मद्-एक-शरणत्वम् आश्रितः  
+मयि सर्व-कर्म-समर्पणं मद्-योगस् तं वाश्रितः सन् यतात्मवान् यतः संयत-सर्वेन्द्रियः आत्मवान् विवेकी च सन् सर्व-कर्म-फल-त्यागं कुरु फलाभिसन्धिं त्यजेत्यर्थः।
 </details>
 
 <details><summary>रामरायः - ११</summary>
@@ -972,6 +979,10 @@ praises the renunciation of the results of all works:
 <details><summary>Mahadeva Sastri</summary>
 
 If thou art unable to do even this, then refuged in devotion to Me, do thou abandon the fruits of all actions, self-controlled.
+
+If thou canst not even be intent on doing actions for My sake as thou hast just been taught, then do thou perform actions renouncing them all in Me, and abandon the fruit of those actions.
+
+Now He extols the abandoning of the fruits of all actions.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1003,6 +1014,18 @@ If thou art unable to do even this, then refuged in devotion to Me, do thou aban
 ततस् तद् अनन्तरं सर्वेषां कर्मणां फल-त्यागं कुरु ।  
 इदानीम् अर्जुन-प्ररोचनाय तस्य कर्म-फल-त्यागं स्तौति -
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+श्रुतत्वात्, केन साधर्म्येण स्तुतित्वम् ? ऽयदा सर्वे प्रमुच्यन्ते (कठो० ६।१४) इति सर्वकामप्रहाणाद् अमृतत्वम् उक्तं तत्प्रसिद्धम् । कामाश्च सर्वे श्रौतस्मार्तसर्वकर्मणां फलानि । तत्त्यागे च विदुषो ज्ञाननिष्ठस्य अनन्तरैव शान्तिरिति । सर्वकामत्यगसामान्यम् अज्ञकर्मफलत्यागस्य अस्ति इति तत्सामान्यात् सर्वकर्मफलत्यागस्तुतिरियं प्ररोचनार्था । यथा अगस्त्येन ब्राह्मणेन समुद्रः पीत इति इदानींतना अपि ब्राह्मणा ब्राह्मणत्वसामान्यात् स्तूयन्ते । एवं कर्मफलत्यागात् कर्मयोगस्य श्रेयः साधनत्वमभिहितम् ॥ऽ इति प्राहुः । एवञ्च कर्मफलत्यागादनन्तरं शान्तिरिति वाक्यस्य भाष्योक्तरीत्या प्ररोचनफलकत्वेन स्तुतिमात्रपरत्वादर्थवादत्वेन न दर्शितश्रुत्यादिविरोधः स्वार्थे तात्पर्याऽभावाद् ऽविरोधे गुणवादः स्यादनुवादोऽवधारिते । भूतार्थवादस्तद्धानादर्थवादस्त्रिधा मतः ॥ऽ इत्युक्तेः । तथाहि ऽयेत्वक्षरमनिर्देश्यम् अव्यक्तं पर्युपासतेऽ इत्यादिना अक्षरोपासनादीनां सर्वकर्मफलत्यागान्तानां पूर्वपूर्वोद्दिष्टसाधनानाम् अनुष्ठाने अशक्तस्यैव उत्तरोत्तरसाधनमुपदिष्टम्, फलत्यागे चोपदेशपर्यवसानं कृतम् । न तु पूर्वपूर्वसाधनानुष्ठानशक्तस्योत्तरोत्तरसाधनमुपदिष्टम् । तस्माच्छक्तस्य अधिकारिणः पूर्वपूर्वसाधनानुष्ठानमेव समीचनम् इति स्पष्टमेव ध्वनितम् । तथा च अक्षरब्रह्मोपासनायां सर्वोत्कृष्टसाधनत्वेन प्रोक्तायां सम्यग्दर्शनस्य प्राधान्येन सम्यग्दर्शनादनन्तरमेव मोक्षसिद्धिरिति भवत्येकवाक्यता पूर्वोदाहृतश्रुतिस्मृतिवचनानाम् इत्यलम् ।  
+अवतरणम्-अत्र च आत्मेश्वरभेदं व्यावहारिकमाश्रित्य विश्वरूपे ईश्वरे चेतःसमाधानलक्षणो योग उक्तः । कर्मानुष्ठानादि चेश्वरार्थमुक्तम् । पारमार्थिकम् आत्मेश्वराऽभेदमाश्रित्य तु अक्षरब्रह्मोपासनमुक्तम् । ऽअथैतदप्यशक्तोऽसिऽ इति अज्ञानकार्यसूचनाद् न अभेददर्शिनोऽक्षरब्रह्मोपासकस्य कर्मयोग उपपद्यते इति दर्शितम् । अभेददर्शिनः पण्डितस्य अज्ञानाऽभावात् । तथा कर्मयोगिनोऽक्षरब्रह्मोपासनाऽनुपपत्तिरपि दर्शिता तेनैव वाक्येन तस्य तत्राऽसामर्थ्यात् । अपि च अक्षरोपासकानां स्वातन्त्र्यमुक्तं कैवल्यलाभे ऽते प्राप्नुवन्ति मामेवऽ इति । इतरेषां तु ईश्वराधीनत्वरूपं पारतन्त्र्यमुक्तं
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अथ एतत्कर्मापि कर्तुं न शक्नोषि । कर्माणीति बहुवचनेनोक्ता नामेतदित्येकवचनं भगवत्कीर्तनश्रवणस्तुतिनमस्कारादिष्वेकमपि कर्मालमिति सूचयति । ततो मद्योगं मदेकशरणत्वमाश्रितः यतात्मवान्, यतः संयतेन्द्रियः म चासावात्मवान्विवेकी च सन् सर्वकर्मफलत्यागं कुरु, फलाभिसंधिं त्यज ।  
+भगवद्ध्यानं मुख्यपक्षस्तदशक्तावभ्यासस्तदशक्तौ भगवदर्थकर्मानुष्ठानं तदशक्तौ सर्वकर्मफलत्यागः; ततः सर्वजघन्योऽयं पक्ष इति बुद्धिं वारयितुं कर्मफलत्यागपक्षं प्रशंसति— अभ्यासाज्ञानार्थश्रवणाभ्यासात् ज्ञानं शब्दयुक्तिभ्यामात्मनिश्यरूपं श्रेयः प्रशस्तम्। तस्माच्च ज्ञानात् ध्यानं निदिध्यासनं विशिष्यते साक्षात्कारं प्रत्यग्यवहितहेतुत्वात्। ततोऽप्यतिशयितत्वेनाज्ञकृतः कर्मफलत्यागः स्तूयते— ध्यानात्कर्मफलत्याग इति। विशिष्यत इत्यनुषङ्गः। तत्र हेतुः— त्यागादिति। त्यागादनन्तरमव्यवधानेनैव संसारशान्तिरूपा मुक्तिर्भवति। ऽयदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि श्रिताः। अथ मर्त्योऽमृतो भवतिऽ इति श्रुतौ विदुषःकर्तृकस्य सर्वकर्मफलरूपसर्वकामत्यागस्याव्यवधानेनैव मोक्षहेतुत्वं प्रतिपादितमित्यविवेककर्तृकः कर्मफलत्यागोऽपि कामत्यागत्वसामान्यात्सर्वकामत्यागफलेन स्तूयते, यथागस्त्येन ब्राह्मणेन समुद्रः पीत इति ब्राह्मणत्वसामान्यादिदानींतना अपि ब्राह्मणास्तथा स्तूयन्ते तद्वदिति ।  
+तदेवं मुमुक्षोः प्रथमतः सगुणनिष्ठामुक्त्वा तस्यैव निर्गुणनिष्ठामीश्वरानुग्रहादनन्तरभाविनीं दर्शयन्निर्गुणब्रह्मनिष्ठस्य कृतकृत्यस्य लक्षणभूतान्धर्मानाह समभिः:—
 </details>
 </details>
 
@@ -1021,9 +1044,44 @@ If thou art unable to do even this, then refuged in devotion to Me, do thou aban
 ॥12.11॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+॥ अथ द्वादशोऽध्यायः ॥
+
+ॐ॥ एतदध्यायप्रतिपाद्यमर्थं दर्शयति ॥ साधनेति ॥ मोक्षसाधनयोरव्यक्तभगवदुपासनयोर्मध्ये प्रागुक्तभगवदुपासनस्याधिक्यनिर्णयोऽस्मिन् अध्याये क्रियत इत्यर्थः । ननु भगदुपासनस्येवाव्यक्तोपासनस्यापि यदि मोक्षसाधनत्वं क्वचिदुक्तं स्यात्तदा "एवं सततयुक्ताः"इति सन्दिह्य प्रश्नो युज्यते । न च तदस्तीत्यतः कथं प्रश्न इत्यत आह ॥ श्रिय इति ॥ यः पुरुषः श्रीसमाराधनार्थं जातोऽसौ तदर्थमेव गृहान्निर्गतो भवति स श्रियं उपदेष्ट्रभ्यो गुरुभ्य एव स्वस्य वयो धत्ते । एवं श्रियमुपासीनाः पुरुषा अमृतत्वं यान्ति । तस्मिन् गुरुशिष्याख्ये मिथुने समीहितानि सत्यानि भवन्तीत्यर्थः । किं श्रिय उपासनं स्वातन्त्र्येणैव मोक्षसाधनमित्यतः श्रीप्रसादमुत्पाद्य ततो भगवत्प्रसादद्वारेणैवेति भावेन स्मृतिमाह ॥ श्रीरिति ॥ श्रीप्रसादस्य भगवत्प्रसादोत्पादकत्वं कुत इत्यतः श्रियोऽतिमानमाह ॥ अव्यक्तमिति ॥ एवम्भूता चेत् श्रीस्तर्हि तत्प्रसादः स्वयमेव पुरुषार्थहेतुः किं न स्यात्? ईश्वरप्रसादसाधनत्वं तस्य किमर्थमुच्यत इत्यत आह ॥ तस्या इति ॥ श्रियोऽपि विष्णोः परमत्वान्न तत्प्रसादस्य स्वातन्त्र्येण पुरुषार्थसाधनत्वं, किन्तु विष्णुप्रसादत्वेनैवेत्यर्थः । विष्णोः महद्ब्रह्मभूतश्रिय उत्तमत्वे हेतुमाह ॥ य इति ॥ एवं श्रुतिपुराणवाक्येभ्यो विष्णूपासनस्येवाव्यक्तोपासनस्यापि मोक्षसाधनमिति शंकयोत्तमसाधनं पृच्छतीत्यर्थः ।
+
+यदि भगवदुपासनस्येव श्रिय उपासनस्यापि मोक्षसाधनत्वं प्रतीयेत तर्हि तद्विषय एव प्रश्नः कर्तव्यः । अव्यक्तोपासनविषये किमर्थं क्रियत इत्यत आह ॥ कूटस्थ इति ॥ "कूटस्थोऽक्षर उच्यते"इत्युपरितनवाक्ये चित्प्रकृतावेव प्रयुक्तकूटस्थाक्षरशब्दयोरत्राप्यव्यक्ते प्रयुक्तत्वेनाव्यक्तं चित्प्रकृतिरेव । अतः चित्प्रकृत्युपासनस्य मोक्षसाधनत्वप्रतीत्याऽव्यक्तोपासनविषये प्रश्नो युक्त एवेति भावः । एतेन "इत्यादिश्रुतिभ्यः", "अव्यक्तोपासनात्"इत्यस्याप्यनवद्यत्वं सिध्यति । नन्वव्यक्तादिशब्दानां परब्रह्मणि मुख्यत्वादत्र तत्किं विवक्षितं न स्यादित्यत आह ॥ अन्यथेति ॥ यद्यत्राव्यक्तशब्देन परब्रह्मोच्येत तर्हि त्वदुपासकाव्यक्तोपासकानां मध्ये क उत्तम इति भगवतोऽव्यक्तस्य च भेदेनार्जुनप्रश्नोऽनुपपन्नः स्यादित्यर्थः । कुतोऽनुपपन्न इत्यतोऽर्जुनेनैव भगवतः परब्रह्मत्वस्योक्तत्वादित्याह ॥ परमिति ।
+
+अन्ये त्वत्राव्यक्तपदेन यत्किञ्चिच्छून्यापरनामकं निर्गुणं ब्रह्मोच्यत इति मन्वानाः तदुपानकेश्वरोपासकयोः कोऽधिक इति प्रश्नार्थं कल्पयित्वाऽव्योक्तोपासकानामेवाधिक्यं परिहारे कथ्यत इति वदन्ति । तान् प्रत्याह ॥ ये त्विति ॥ "ते मे युक्तातमा मताः"इति भगवता स्वोपासकनामुत्तमत्वमुक्त्वा "मय्येव"इति मदुपासकानामेवोत्तमत्वात् मदुपासक एव भवेति स्फुटमुक्तत्वादव्यक्तोपासकानामाधिक्यं वदतामपलापकत्वमेव । ततश्च साहसिकत्वात् "अहो नष्टा एते"इति शोकविषयत्वमेव न तु परिहारं वक्तं प्रतिवादित्वमित्यर्थः ।
+
+ननु चेष्टावत्याः श्रियोऽचलत्वम् "अचलं ध्रुवम्"इति कथमुच्यत इत्यतः स्मृत्यैव तद्घटयति ॥ नेति ॥ "अनिर्देश्यमव्यक्तमचिन्त्यं पर्युपासते"इति व्याहतम् । अनिर्देश्याव्यक्ताचिन्तयस्योपासनायोगादित्यतः अनिर्देश्यत्वादिकमुपास्यत्वाविरोधेन स्मृत्यैव घटयति ॥ सूक्ष्मत्वादिति ॥
+
+मदुपासका एवोत्तमा इत्युच्यते "मयिऽ’ इति । त्वदुपासकानामिवाव्यक्तोपासकानामपि मोक्षसद्भावात् कथं तेषामुत्तमत्वमित्यतोऽव्यक्तोपासकानां मोक्षमङ्गीकृत्य सहेतुकं स्वोपासकानामुत्तमत्वमुच्यते "ये त्वक्षरम्’ इति । तत्रोच्यमानभगवत्प्राप्तिः न केवलशाक्तेयानामिति भावेन मयीत्यादिकं श्रुत्यैव व्याचष्टै ॥ अविष्णुज्ञैरिति ॥ अत्र "ध्यायीत नित्यदा"इत्यन्तेन परीत्युपसर्गाभिप्राय उक्तो भवति । "तेन तुष्टा"इत्यनेन "ते प्राप्नुवन्ति मामेव"इत्यस्याभिप्राय उक्तो भवति । एवमव्यक्तोपासनस्य मोक्षसाधनत्वेऽपि न तदेवोत्तमं मन्तव्यमिति भावेनाह ॥ तथापीति ॥ उपासते श्रिया सहेति शेषः । अनेन "मय्यावेश्य"इत्युक्तार्थं भवति । अव्यक्तोपासकानामपि मोक्षसद्भावे कथं भगवदुपासकानामुत्तमत्वमित्यत आह ॥ यत इति ॥ अनेन "क्लेशः"इति व्याख्यातं भवति । अनेन उक्तप्रकारेण पर्युपासनम् इन्द्रियग्रामातिनियमनं, सर्वत्र समबुद्धित्वं,
+
+सर्वभूतहितेरत्वादिसुष्ट्वाचारमन्तरेण अव्यक्तप्रसादाभावात् परमश्रद्धामात्रयुक्तानां सुष्ट्वाचारादेरौन्येऽपि भगवत्प्रसादसम्भवात् क्लेशाधिकयं ज्ञातव्यम् । इतश्च भगवदुपासनमेवोत्तममित्याह ॥ विष्णुनेति ॥ श्रिया सह भगवदुपासने द्वयोरपि परमप्रसादसम्भवेनाचिरात् मोक्षो भवति । पृथगव्यक्तोपासनपक्षे तु किञ्चिद्भगवदुपासनं कृत्वा बहुकालं पृथक् श्रियमुपास्य पुनः श्रिया सह निरन्तरं भगवदुपासनं कर्तव्यम् । ततो मुक्तिरिति चिरेणैव भवतीत्यतोऽपि भगवदुपासनमेवाधिकमिति भावः । अनेन "ये तु सर्वाणि"इत्येतदुक्तार्थं भवति । हेतुद्वयेनोक्तं विष्णूपासनस्याधिक्यमुपसंहरति ॥ तस्मादिति ॥ तेषामाधिक्यं चेति शेषः ॥
+
+ये नित्ययुक्तास्ते युक्ततमा इत्ययुक्तम् । एकार्थत्वादित्यत आह ॥ युक्तेति ॥ नित्युयुक्तपदं नित्योद्युक्तार्थमिति च द्रष्टव्यम् । ननु ’ये तु सर्वाणिऽइत्यत्रानन्ययोगेन भगवदुपसनस्योत्तमत्वमुच्यते । अतः कथं श्रिया सहितभगवदुपासनस्य आधिक्यकथनपरतयैतद्व्याख्यायत इत्याशंकां प्रमाणवाक्येनैव परिहरति ॥ विष्णोरिति ॥ नात्रानन्ययोगपदेन अन्योपासनस्म्बन्धो निषिद्ध्यते । किन्त्वन्यस्य भगवदधीनत्वं तत्परिवारत्वं विनोपासनम् । अतो युक्तं प्राजीनव्याख्यानमिति भावः । ननु यदि भगवदुपासकानामिवाव्यक्तोपासकानामपि मोक्षश्रवणात् तदुपासनविषये किमुत्तममिति प्रश्नः क्रियते तर्हि ’ज्ञात्वा शिवं शान्तिमत्यन्तमेति’, ’हरिं हरं विरञ्चं च ज्ञात्वा मुच्येत संसृतेः’ इत्यन्यदेवतोपासनस्यापि मोक्षहेतुत्वश्रवणात् तद्विषये किमिति प्रश्नो न क्रियत इत्याशंकां सिंहावलोकनन्यायेन परिहरति ॥ अन्तवदिति ॥ अन्यदेवतोपासनाया मोक्षसाधनत्वस्य पूर्वमेव निषिद्धत्वेन श्रुत्यादौ तदुक्तावपि तस्यान्यार्थत्वं कल्पयित्वाऽव्यक्तोपासनविषय एव प्रश्नः कृतो नान्यदेवतोपासनविषय इति भावः । तर्हि नामान्यतो भगवदन्योपासनस्य मोक्षसाधनत्वस्य पूर्वमेव निषिद्धत्वेनाव्यक्तोपासनस्यापि तदभावप्राप्तेस्तद्वचनानामप्यर्थान्तरम् अकल्पयित्या किमिति तद्विषये प्रश्नऋ क्यित इत्यत उक्तम् ॥ लक्ष्म्या इति ॥ सामान्यतो भगवदन्योपासनस्य मोक्षसाधनत्वमिषेधेऽपि लक्ष्म्याः भगवदतिप्रियत्वेनान्येभ्यो विशेषसद्भावात् तदुपासनस्य मोक्षसाधनत्वसम्भवेन निष्धस्य तदतिरिक्तोपासनविषयत्वं कल्पयित्वाऽर्जुनेनान्योपासनविषयप्रश्नमकृत्वाप्यव्यक्तोपासनविषय एव प्रश्नः कृत इति भावः ।
+
+मदुपासनस्याधिकत्वात्तदेव कुरु । तदलाभे मां जानीही । तदभावे चाभ्यासयोगेन मां जानिही । तदभावे च मत्कर्मपरो भव । तदशक्तौ च मद्योगमाश्रितः कर्मफलत्यागं कुर्वित्युच्यते- ’मयि’ इति । तत्र मत्कर्मकृत्त्वमेव मद्योगः । अतः कथमेतदित्यतः स्मृत्यैव व्याचष्टे ॥ वाष्णवानीति ॥ सर्वकर्माणि वैष्णवानि करोतीति योजना । विष्णुविषयतया करोतीत्यर्थः । अर्चामार्जनं प्रतिमास्नापनम् । आदिपदेन ध्यानं च ग्राह्यम् । तद्योगमात्रवान् तत्कर्मत्वोपायमात्रवान् । अनेन मद्योगमिति मत्कर्मत्वयोगमिति व्याख्यातम् । यदि भगवत्कर्मत्वं कामयते तर्ह्येव तद्योगो भवति । न तु काम्येनान्योपासनादिनेत्यर्थः । अनेन ’सर्वकर्म’ इत्युक्तार्थं भवति । भगवदुपासनेऽपि तारतम्यमाह ॥ असम्यगिति ॥ ध्यानालाभे ज्ञानं, तदलाभेऽभ्यास इत्येतत्समर्थ्यते-ऽश्रेयो हि’ इति । तदनेन व्याख्यातं भवति । ज्ञानपूर्वध्यानेऽपि सकामान्निष्काममेवाधिकमित्याह ॥ तस्मात् ॥ इति । तत्र हेतुमाह ॥ तस्मादिति ॥ अनेन ’ध्यानात्’ इत्येतद् व्याख्यातं भवति । नन्वत्र त्यागाच्छान्तिः फलमुच्यते । अतः कथमुच्यते तस्मान्मुक्तिरित्यत आह ॥ शान्तिरिति ॥ नन्वत्र कर्मफलत्यागमात्रस्यैव ध्यानाधिक्यमुच्यत इति किं नेष्यते? ज्ञानपूर्वं ध्यानसाहित्यं किमुच्यते? इत्यतो वाऽऽह ॥ शान्तिरिति ॥ अत्र त्यागस्य शान्तिपदोदितमुक्तिहेतुत्वमिच्यते । न च तत्केवलत्यागग्रहणे युक्तम् । ’संन्यासस्तु महावाहो दुःखमाप्तुमयोगतः’ इत्युक्तत्वात् । ज्ञानपूर्वकध्यानसहितत्यागस्य
+</details>
+
 <details><summary>Subba Rau</summary>
 
 And if thou art unable to do this even, follow My yoga; then with the mind under control, do thou give up attachment to the fruits of all actions.
+
+A. In the absence of Dhyana (contemplation) Gnana or wisdom is to be sought after. Even if that is not to be got, the means of constant practice is proved to be the best course.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+सर्वकर्मफलत्यागं ततः कुरु यतात्मवान् इत्यत्र सर्वकर्मणां यत् फलं स्वर्गधनकनकादिकं, तत्राशां न कुरु । वैराग्यमेव कुर्वित्यर्थः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु–** एतन् मत्प्रीत्युद्देश्यकं कर्म मद्योगं योऽन्यदेवादिपूजनं कृत्वा हरावर्पयति । ‘स तु तद्योगमात्रवान््’ इति शास्त्रोक्तम् । अन्ते मयि समर्पणलक्षणं मत्कर्मत्वोपायम् । ततस् तर्हि यतात्मवान् शुद्धचित्तः सन् सर्वकर्मफलत्यागं कुरु
+
+॥ ११ ॥
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
@@ -1117,11 +1175,7 @@ And if thou art unable to do this even, follow My yoga; then with the mind under
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥12.11॥ अथैतदपि न कर्त्तुं त्वं शक्तोसि चेत्तर्हि मद्योगं
-मत्सम्बन्धसेव्यसेवकत्वरूपमाश्रितः सन् सर्वकर्मफलत्यागं कुरु। एतदुक्तं
-भवति -- ईश्वराज्ञया परमाचार्योपदिष्टशरणमार्गतः यथाशक्ति स्वधर्माचरणं
-फलादित्यागपूर्वकं सुखावहमिति मयि भारमारोप्य अन्यज्ञानयोगधर्मपरित्यागेन
-मदाश्रये कृतार्थतेति। विशेषस्त्वग्रे स्पष्टीकरिष्यते।
+॥12.11॥ अथैतदपि न कर्त्तुं त्वं शक्तोसि चेत्तर्हि मद्योगं मत्सम्बन्धसेव्यसेवकत्वरूपमाश्रितः सन् सर्वकर्मफलत्यागं कुरु। एतदुक्तं भवति -- ईश्वराज्ञया परमाचार्योपदिष्टशरणमार्गतः यथाशक्ति स्वधर्माचरणं फलादित्यागपूर्वकं सुखावहमिति मयि भारमारोप्य अन्यज्ञानयोगधर्मपरित्यागेन मदाश्रये कृतार्थतेति। विशेषस्त्वग्रे स्पष्टीकरिष्यते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -1142,13 +1196,43 @@ And if thou art unable to do this even, follow My yoga; then with the mind under
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥12.11॥ अत्यन्तं भगवद्धर्मपरिनिष्ठायामशक्तस्य पक्षान्तरमाह **--
-अथैतदपीति।** अथैतदपि कर्तुमशक्तोऽसि तर्हि मद्योगं मदेकशरणत्वमाश्रितः
-सर्वेषां दृष्टादृष्टार्थानामावश्यकानां चाग्निहोत्रादिकर्मणां फलानि
-नियतचित्तो भूत्वा परित्यज। एतदुक्तं भवति। मया तावदीश्वराज्ञया यथाशक्ति
-कर्माणि कर्तव्यानि; फलं पुनर्दृष्टमदृष्टं वा परमेश्वराधीनमित्येवं मयि
-भारमारोप्य फलासक्तिं परित्यज्य वर्तमानो मत्प्रसादेन कृतार्थो भविष्यसीति
-तात्पर्यम्।
+॥12.11॥ अत्यन्तं भगवद्धर्मपरिनिष्ठायामशक्तस्य पक्षान्तरमाह **-- अथैतदपीति।** अथैतदपि कर्तुमशक्तोऽसि तर्हि मद्योगं मदेकशरणत्वमाश्रितः सर्वेषां दृष्टादृष्टार्थानामावश्यकानां चाग्निहोत्रादिकर्मणां फलानि नियतचित्तो भूत्वा परित्यज। एतदुक्तं भवति। मया तावदीश्वराज्ञया यथाशक्ति कर्माणि कर्तव्यानि; फलं पुनर्दृष्टमदृष्टं वा परमेश्वराधीनमित्येवं मयि भारमारोप्य फलासक्तिं परित्यज्य वर्तमानो मत्प्रसादेन कृतार्थो भविष्यसीति तात्पर्यम्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/12_bhakti-yogaH/11_athaitadapyashakt.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+एतद् अपि कर्तुम् अशक्तश् चेत् तर्हि मद्-योगम् आश्रितो मयि सर्व-कर्म-समर्पणम् । मद्-योगस् तम् आश्रितः सन् सर्व-कर्म-फल-त्यागं प्रथम-षट्कोक्तं कुरु । अयम् अर्थः -- प्रथम-षट्के भगवद्-अर्पित-निष्काम-कर्म-योग एव मोक्षोपाय उक्तः । द्वितीय-षट्के ऽस्मिन् भक्ति-योग एव भगवत्-प्राप्त्य्-उपाय उक्तः । स च भक्ति-योगो द्विविधः - भगवन्-निष्ठो ऽन्तः-करण-व्यापारो, बहिष्करण-व्यापारश् च । तत्र प्रथमस् त्रिविधः - स्मरणात्मको, मननात्मकश् चाखण्ड-स्मरणासामर्थ्ये तद्-अनुरागिनां तद्-अभ्यास-रूपं चेति त्रिक एवायं मन्द-धियां दुर्गमः । सुधियां निरपराधानां तु सुगम एव । द्वितीयः श्रवण-कीर्तनात्मकं तु सर्वेषां सुगम एवोपायः । एवम् उभयोपाय-वन्तो ऽधिकारिणः सर्वतः प्रकृष्टा द्वितीय-षट्के ऽस्मिन्न् उक्ताः । एतत्-कृत्य-समर्था इन्द्रियाणां भगवन्-निष्ठीकृताव् अश्रद्धालवश् च भगवद्-अर्पित-निष्काम-कर्मिणः प्रथम-षट्कोताधिकारिणो ऽस्मान् निकृष्टा एवेति ॥११॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ महाकुलीनत्व-लोक-मुख्यत्वादिना प्रतिबन्धेन बाधितस् त्वम् अन्यो वै तन्-मन्-निकेत-विमार्जनादि-मत्-प्रीतिकर-मति-सुकरम् अपि कर्म चेत् कर्तुम् अशक्तो ऽसि ततो मद्-योगं मच्-छरणताम् आश्रितः सन् सर्वेषाम् अनुष्ठीयमानानां कर्मणां फल-त्यागं कुरु यतात्मवान् विजित-मना भूत्वा, तथा च फलाभिसन्धि-शून्यैर् अग्निहोत्र-दर्श-पौर्णमास्य्-आदिभिर् मद्-आराधन-रूपैः कर्मभिर् विष-तन्तुवद्-अन्तर्-अभ्युदितेन ज्ञानेन स्व-परात्मनोः शेष-शेषि-भावे ऽभ्युदिते स्व-शेषिणि सर्वोत्तमत्वेन विदिते शनैः शनैः परापि भक्तिः स्याद् इति । एवम् एव वक्ष्यति यतः प्रवृत्तिर् भूतानां इत्य् आदिना मद्-भक्तिं लभते पराम् इत्य् अनेन ॥११॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/12_bhakti-yogaH/11_athaitadapyashakt.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+उक्तकेवलभगवत्संबन्धिकर्मपरत्वेऽप्यशक्तस्योपायान्तरमाह-अथैतदपीति । यदि मद्भक्तियोगमाश्रितः सन्नेतदपि मत्प्रसादहेतूक्तप्रकारकं मत्कर्मापि कर्तुमशक्तोऽसि ततस्तस्मात्सर्वेषां नित्यनैमित्तिकानामावश्यकानामग्निहोत्रादिकर्मणां फलत्यागं कुरु । यतात्मवान् संयतचित्तः सन् फलाभिसंधिशून्यानि सर्वकर्माणि कुर्वन्नन्तःकरणशुद्धिपूर्वकमात्मज्ञानभक्तिद्वारा मद्भावं प्राप्नोषीति भावः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अथ पुनरेतदपि कर्तुं मत्कर्मपरमो भूत्वा कर्माणि कर्तुमप्यशक्तोऽसि तथा स्थातुं न शक्नोपि यदि तर्हि मद्योगं मयि भक्तिरूपं योगमाश्रितः सन् यतात्मवान् संयतचित्तः ततः कारणात् सर्वकर्मफलत्यागं सर्वेषामपि कर्मणां फलस्य त्यागं कुरु । प्रातरारभ्य सायंपर्यन्तं यद्यदाचर्यते त्वया तत्तत्कर्मणः सर्वस्वापि फलं तदानीमेव मूर्तामूर्तरूपिणे मह्यं समर्पय । तेनापि क्रमशः चित्तशुद्धयादिना मत्प्राप्तिर्भवत्येव ॥ ११ ॥
+</details>
 
 </details>
 
@@ -1159,8 +1243,7 @@ And if thou art unable to do this even, follow My yoga; then with the mind under
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-12.11 If you are unable to do even this, i.e., taking refuge in My Yoga,
-then, with your self controlled, renounce the fruits of every action.
+12.11 If you are unable to do even this, i.e., taking refuge in My Yoga, then, with your self controlled, renounce the fruits of every action.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -1175,8 +1258,7 @@ then, with your self controlled, renounce the fruits of every action.
 
 <details><summary>शङ्करनारायणः</summary>
 
-12.11. Now, if you are not capable of doing this too, then taking resort to My Yoga renounce the fruit of all action, with your self (mind)
-subdued.
+12.11. Now, if you are not capable of doing this too, then taking resort to My Yoga renounce the fruit of all action, with your self (mind) subdued.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -1186,21 +1268,38 @@ subdued.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-12.11 अथ if; एतत् this; अपि also; अशक्तः unable; असि (thou) art; कर्तुम्
-to do; मद्योगम् My Yoga; आश्रितः resorting to; सर्वकर्मफलत्यागम् the renunciation of the fruits of all actions; ततः then; कुरु do; यतात्मवान्
-selfcontrolled.Commentary This is the easiest path. If thou art unable to perform actions for My sake; if thou canst not even be intent on My service; if thou art unable to practise the Bhagavata Dharmas; if thous wishest to do actions impelled by personal desires; then do thou perform them (for your sake from a sense of duty) renouncing them all in Me and also abandon the fruits of all actions; at the same time practising selfcontrol.In verse 8 the Yoga of meditation is prescribed for advanced students in verse 9 the Yoga of constant practice if one finds that;
-too; to be difficult; the performance of actions for the sake of the Lord alone has been taught in verse 10 and those who cannot do even this are asked to abandon the fruits of all actions.Madyogam My Yoga.
-Surrendering all actions and their fruits to Me is My Yoga.Yatatmavan The man of discrimination who has controlled all the senses; who has withdrawn the senses from sound; touch; form; taste and smell.Now the Lord eulogises the renunciation of the fruits of all actions in order to encourage the aspirants to practise the Yoga of renunciation of the fruits of actions.
+12.11 अथ if; एतत् this; अपि also; अशक्तः unable; असि (thou) art; कर्तुम् to do; मद्योगम् My Yoga; आश्रितः resorting to; सर्वकर्मफलत्यागम् the renunciation of the fruits of all actions; ततः then; कुरु do; यतात्मवान् selfcontrolled.Commentary This is the easiest path. If thou art unable to perform actions for My sake; if thou canst not even be intent on My service; if thou art unable to practise the Bhagavata Dharmas; if thous wishest to do actions impelled by personal desires; then do thou perform them (for your sake from a sense of duty) renouncing them all in Me and also abandon the fruits of all actions; at the same time practising selfcontrol.In verse 8 the Yoga of meditation is prescribed for advanced students in verse 9 the Yoga of constant practice if one finds that; too; to be difficult; the performance of actions for the sake of the Lord alone has been taught in verse 10 and those who cannot do even this are asked to abandon the fruits of all actions.Madyogam My Yoga. Surrendering all actions and their fruits to Me is My Yoga.Yatatmavan The man of discrimination who has controlled all the senses; who has withdrawn the senses from sound; touch; form; taste and smell.Now the Lord eulogises the renunciation of the fruits of all actions in order to encourage the aspirants to practise the Yoga of renunciation of the fruits of actions.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 If, however, you are unable to do even this, then taking refuge in Me and being self-controlled, renounce the fruit of all actions.
+
+To one who is altogether unable to practise rites steadfastly for the Lord, an alternative means is suggested. If, however, etc. If, however, you are unable to do even this, then taking refuge in Me, surrendering yourself to Me alone, and being self-controlled, renounce the fruit of all actions which have visible results and obligatory rites like the Agnihotra. This is what is meant: "All I can do is to work under the Lord's command according to my ability, but the results, whether visible or invisible, are in the hands of the Lord"—if you live thus, leaving all responsibility to Me, and renouncing the hankering for results, than you will through My grace attain blessedness.
 </details>
 
 <details><summary>Telang</summary>
 
 If you are unable to do even this, then resort to devotion to me, and, with self-restraint, abandon all fruit of action.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+If thou art unable to do even this, then taking refuge in Me, abandon the fruit of all action, self-controlled.
+
+> *Note:* In the preceding Slokas,—first, the concentration of the mind on the Lord is enjoined; in case of inability to do that, Abhyâsa-Yoga is advised; if one finds that to be too hard, the performance of actions for the sake of the Lord alone, has been taught. Those who cannot do this even, who want to do things impelled by personal or other desires, are directed to give up the fruits of those actions to the Lord—i.e., not to anticipate, dwell or build on, or care for, the results, knowing them to be dependent upon the Lord. Those who cannot control their desire for work are taught to practise: indifference to the effects thereof.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+If even to do this thou hast not strength, then, taking refuge in union with Me, renounce all fruit of action with the self controlled. (11)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+If even to do this thou hast not strength, then taking refuge in union with Me, renounce all fruit of action, with the self controlled.(11)
+
+** अथ** now; **एतत्** this; **अपि** also; **अशक्तः** not able; **असि** (thou) art; **कर्तुं** to do; **मद्योगं=मम योगं** my yoga; **आश्रितः** refuged (in); **सर्वकर्मफलत्यागं=सर्वेषाम् कर्मणां फलस्य त्यागं** (of) all, of actions, of fruit, renunciation; **ततः** then; **कुरु** act; **यतात्मवान्=यतः आत्मा यस्य सः** controlled, self, whose, he.
 </details>
 </details>
 
@@ -1211,85 +1310,54 @@ If you are unable to do even this, then resort to devotion to me, and, with self
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।12.11।। अगर मेरे योग-(समता-) के आश्रित हुआ तू इस(पूर्वश्लोकमें कहे गये
-साधन-) को भी करनेमें असमर्थ है, तो मन-इन्द्रियोंको वशमें करके सम्पूर्ण
-कर्मोंके फलका त्याग कर।
+॥12.11॥ अगर मेरे योग-(समता-) के आश्रित हुआ तू इस(पूर्वश्लोकमें कहे गये साधन-) को भी करनेमें असमर्थ है, तो मन-इन्द्रियोंको वशमें करके सम्पूर्ण कर्मोंके फलका त्याग कर।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।12.11।।***व्याख्या--*'अथैतदप्यशक्तोऽसि कर्तुं
-मद्योगमाश्रितः'--**पूर्वश्लोकमें भगवान्ने अपने लिये ही सम्पूर्ण कर्म
-करनेसे अपनी प्राप्ति बतायी और अब इस श्लोकमें वे सम्पूर्ण कर्मोंके
-फलत्यागरूप साधनकी बात बता रहे हैं। वहाँ भगवान्के लिये समस्त कर्म करनेमें
-भक्तिकी प्रधानता होनेसे उसे 'भक्तियोग' कहेंगे और यहाँ सर्वकर्मफलत्यागमें
-केवल फलत्यागकी मुख्यता होनेसे इसे 'कर्मयोग' कहेंगे। इस प्रकार
-भगवत्प्राप्तिके ये दोनों ही स्वतन्त्र (पृथक्-पृथक्) साधन हैं।
+॥12.11॥***व्याख्या--*'अथैतदप्यशक्तोऽसि कर्तुं मद्योगमाश्रितः'--**पूर्वश्लोकमें भगवान्ने अपने लिये ही सम्पूर्ण कर्म करनेसे अपनी प्राप्ति बतायी और अब इस श्लोकमें वे सम्पूर्ण कर्मोंके फलत्यागरूप साधनकी बात बता रहे हैं। वहाँ भगवान्के लिये समस्त कर्म करनेमें भक्तिकी प्रधानता होनेसे उसे 'भक्तियोग' कहेंगे और यहाँ सर्वकर्मफलत्यागमें केवल फलत्यागकी मुख्यता होनेसे इसे 'कर्मयोग' कहेंगे। इस प्रकार भगवत्प्राप्तिके ये दोनों ही स्वतन्त्र (पृथक्-पृथक्) साधन हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।12.11।। पूर्व श्लोक में; हमें अहंकार का सर्वथा त्याग करके जगत् में
-कर्म करने का उपदेश दिया गया था। अत्यन्त अहंकारी और मानी पुरुष के लिए यह
-कार्य़ इतना सरल नहीं है। ऐसा पुरुष रजोगुण के कारण अत्यन्त क्षुब्ध रहता है
-तथा तमोगुण की निम्नस्तरीय प्रवृत्तियों के कारण उसका व्यक्तित्व विषाक्त
-रहता है। ऐसे निम्न स्तर के व्यक्ति के लिए भी गीता में साधन मार्ग बताया
-गया है। प्राय ऐसा पुरुष सभी धर्मों के लिए निराशा का ही विषय बन जाता है।
-परन्तु; गीता में ऐसे दीर्घस्थायी रोग से पीड़ित रोगियों के लिये भी
-विचारपूर्वक उपचार बताया गया है। वह उपचार सरल किन्तु ऐसा प्रभावी है कि
-उसके द्वारा उस रोगी को रोग से सर्वथा मुक्त कर उस्ो सर्वोच्च व्यक्तित्व
-की आभा तथा कार्यकुशलता प्रदान की जा सकती है। यदि समस्त कर्मों को
-ईश्वरार्पण बुद्धि से कर पाना असंभव है; तो उस साधक के लिए उतना ही प्रभावी
-अन्य उपाय यहाँ बताया गया है कि; आत्मसंयम से युक्त होकर; मेरी प्राप्ति
-रूप योग का आश्रय लेकर; तुम समस्त कर्मों के फलों का त्याग करो। ऐसा प्रतीत
-होता है कि भगवान् श्रीकृष्ण को वे लोग अप्रिय हैं; जो केवल वेतनार्थी होते
-हैं। परन्तु उनका यह द्वेष मध्यमवर्गीय अथवा उच्चवर्गीय लोगों के मन में
-पसीना बहाने वाले मजदूरों के प्रति तिरस्कार नहीं समझना चाहिए। समाजवाद की
-प्रणाली वाले राष्ट्र में प्रत्येक शिक्षित व्यक्ति के मन में श्रीकृष्ण की
-यह अधीरता उठती है। वे अपने राष्ट्र में ऐसे लोगों को सहन नहीं कर सकते; जो
-केवल वेतन या व्यक्तिगत लाभ के लिए ही कर्म करते हैं। ऐसे समादवादी राष्ट्र
-में ऐसा प्रत्येक कर्मचारी दण्ड के योग्य अपराधी माना जायेगा जो अधिकतम
-अकुशलता से किये गये; न्यूनतम समय के कार्य के लिए उच्चतम वेतन की मांग
-करता है। इस प्रकार के वेतनार्थियों के प्रति भगवान् श्रीकृष्ण की अप्रियता
-उनके उपदेशों में स्पष्ट दिखाई देती है। वर्तमान क्षण में किया गया कर्म ही
-परिपक्व होकर भविष्य के क्षण में फल बनकर प्रकट होता है। आज; यदि कोई कृषक
-भूमि को जोतकर बीज बोता है; तो उसे वह फसल दोतीन महीनों के पश्चात् ही
-प्राप्त होगी। और यदि वह कृषक वर्तमान में करने योग्य कार्य को त्यागकर
-भविष्य में आने वाले फल की ही चिन्ता करने में समय का अपव्यय करे; तो
-निश्चय ही उसे कभी लाभ प्राप्त नहीं हो सकता। यद्यपि यह एक सुविदित तथ्य
-है; तथापि बहुसंख्यक लोग वर्तमान में प्राप्त अवसरों को केवल भविष्य की
-चिन्ता करने में ही खो देते हैं। भविष्य की चिन्ता एवं भय के कारण हमारी
-समस्त क्षमताएं नष्ट हो जाती हैं; और वह मनकल्पित अन्धकारमय भविष्य तो अभी
-आया ही नहीं हैं; और सम्भवत कभी आये भी नहीं यहाँ भगवान् श्रीकृष्ण केवल
-हमें इस बात के लिए प्रेरित करते हैं कि हम भविष्य विषयक इन व्यर्थ
-कल्पनाओं को त्याग दें और वर्तमान काल में ही सजग परिपूर्ण और प्रभावी जीवन
-जियें। इस प्रकार का जीवन जीने से भी हमारा व्यक्तित्व सुगठित और मन एकाग्र
-और समर्थ बन सकता है। उपर्युक्त तीन श्लोकों में तीन प्रकार के साधकों के
-लिए तीन भिन्नभिन्न साधनाएं बतायी गयी हैं। सभी मनुष्य किसी सीमा तक
-बहिर्मुखी होते ही हैं। दो मनुष्यों के बीच जो अन्तर होता है; वह उन दोनों
-के अन्तकरण में स्थित वासनाओं की परतों की मोटाई के कारण होता है। यदि एक
-पीतल का पात्र हल्कासा मैला हुआ हो; तो उसे चमकाने के लिए केवल राख से
-मांजना ही पर्याप्त होता है यदि वह मैल अधिक घना हो तो उसकी स्वच्छता के
-लिए कुछ अम्ल की आवश्यकता होती है। इसी प्रकार; यदि मन में वासनाओं की पतली
-परत ही है तो उससे उत्पन्न होने वाले विक्षेपों को अभ्यासयोग के द्वारा
-नियन्त्रित किया जा सकता है। परन्तु वासनाधिक्य होने पर कर्मयोग की
-आवश्यकता होगी; जिसमें साधक को समस्त कर्म ईश्वर को अर्पण करने का उपदेश
-दिया गया है। यदि किसी पुरुष के अन्तकरण में वासनाओं की परतें और भी घनी
-हों; तो उसे कर्मफल का त्याग करने को कहा जाता है। यहाँ कर्मफल त्याग का
-अर्थ यह है कि भविष्य में आने वाले फलों की व्यर्थ की चिन्ताओं और कल्पनाओं
-का सर्वथा त्याग कर देना और वर्तमान में कर्म करते रहना। जैसा कि मैंने
-पहले भी कहा है; विश्व के किसी भी आध्यात्मिक ग्रन्थ में आत्मविकास के लिए
-इतने विविध और विस्तृत मार्गों का विवेचन नहीं किया गया है; जितना
-भगवद्गीता में हैं। उपर्य़ुक्त तीन साधनों का अभ्यास एक साथ नहीं हो सकता है।
-उन्हें क्रमवार करना है। इस बात को दर्शाते हुए; अगले श्लोक में; भगवान्
-सर्वकर्मफल त्याग की प्रशंसा करते हैं
+॥12.11॥ पूर्व श्लोक में; हमें अहंकार का सर्वथा त्याग करके जगत् में कर्म करने का उपदेश दिया गया था। अत्यन्त अहंकारी और मानी पुरुष के लिए यह कार्य़ इतना सरल नहीं है। ऐसा पुरुष रजोगुण के कारण अत्यन्त क्षुब्ध रहता है तथा तमोगुण की निम्नस्तरीय प्रवृत्तियों के कारण उसका व्यक्तित्व विषाक्त रहता है। ऐसे निम्न स्तर के व्यक्ति के लिए भी गीता में साधन मार्ग बताया गया है। प्राय ऐसा पुरुष सभी धर्मों के लिए निराशा का ही विषय बन जाता है। परन्तु; गीता में ऐसे दीर्घस्थायी रोग से पीड़ित रोगियों के लिये भी विचारपूर्वक उपचार बताया गया है। वह उपचार सरल किन्तु ऐसा प्रभावी है कि उसके द्वारा उस रोगी को रोग से सर्वथा मुक्त कर उस्ो सर्वोच्च व्यक्तित्व की आभा तथा कार्यकुशलता प्रदान की जा सकती है। यदि समस्त कर्मों को ईश्वरार्पण बुद्धि से कर पाना असंभव है; तो उस साधक के लिए उतना ही प्रभावी अन्य उपाय यहाँ बताया गया है कि; आत्मसंयम से युक्त होकर; मेरी प्राप्ति रूप योग का आश्रय लेकर; तुम समस्त कर्मों के फलों का त्याग करो। ऐसा प्रतीत होता है कि भगवान् श्रीकृष्ण को वे लोग अप्रिय हैं; जो केवल वेतनार्थी होते हैं। परन्तु उनका यह द्वेष मध्यमवर्गीय अथवा उच्चवर्गीय लोगों के मन में पसीना बहाने वाले मजदूरों के प्रति तिरस्कार नहीं समझना चाहिए। समाजवाद की प्रणाली वाले राष्ट्र में प्रत्येक शिक्षित व्यक्ति के मन में श्रीकृष्ण की यह अधीरता उठती है। वे अपने राष्ट्र में ऐसे लोगों को सहन नहीं कर सकते; जो केवल वेतन या व्यक्तिगत लाभ के लिए ही कर्म करते हैं। ऐसे समादवादी राष्ट्र में ऐसा प्रत्येक कर्मचारी दण्ड के योग्य अपराधी माना जायेगा जो अधिकतम अकुशलता से किये गये; न्यूनतम समय के कार्य के लिए उच्चतम वेतन की मांग करता है। इस प्रकार के वेतनार्थियों के प्रति भगवान् श्रीकृष्ण की अप्रियता उनके उपदेशों में स्पष्ट दिखाई देती है। वर्तमान क्षण में किया गया कर्म ही परिपक्व होकर भविष्य के क्षण में फल बनकर प्रकट होता है। आज; यदि कोई कृषक भूमि को जोतकर बीज बोता है; तो उसे वह फसल दोतीन महीनों के पश्चात् ही प्राप्त होगी। और यदि वह कृषक वर्तमान में करने योग्य कार्य को त्यागकर भविष्य में आने वाले फल की ही चिन्ता करने में समय का अपव्यय करे; तो निश्चय ही उसे कभी लाभ प्राप्त नहीं हो सकता। यद्यपि यह एक सुविदित तथ्य है; तथापि बहुसंख्यक लोग वर्तमान में प्राप्त अवसरों को केवल भविष्य की चिन्ता करने में ही खो देते हैं। भविष्य की चिन्ता एवं भय के कारण हमारी समस्त क्षमताएं नष्ट हो जाती हैं; और वह मनकल्पित अन्धकारमय भविष्य तो अभी आया ही नहीं हैं; और सम्भवत कभी आये भी नहीं यहाँ भगवान् श्रीकृष्ण केवल हमें इस बात के लिए प्रेरित करते हैं कि हम भविष्य विषयक इन व्यर्थ कल्पनाओं को त्याग दें और वर्तमान काल में ही सजग परिपूर्ण और प्रभावी जीवन जियें। इस प्रकार का जीवन जीने से भी हमारा व्यक्तित्व सुगठित और मन एकाग्र और समर्थ बन सकता है। उपर्युक्त तीन श्लोकों में तीन प्रकार के साधकों के लिए तीन भिन्नभिन्न साधनाएं बतायी गयी हैं। सभी मनुष्य किसी सीमा तक बहिर्मुखी होते ही हैं। दो मनुष्यों के बीच जो अन्तर होता है; वह उन दोनों के अन्तकरण में स्थित वासनाओं की परतों की मोटाई के कारण होता है। यदि एक पीतल का पात्र हल्कासा मैला हुआ हो; तो उसे चमकाने के लिए केवल राख से मांजना ही पर्याप्त होता है यदि वह मैल अधिक घना हो तो उसकी स्वच्छता के लिए कुछ अम्ल की आवश्यकता होती है। इसी प्रकार; यदि मन में वासनाओं की पतली परत ही है तो उससे उत्पन्न होने वाले विक्षेपों को अभ्यासयोग के द्वारा नियन्त्रित किया जा सकता है। परन्तु वासनाधिक्य होने पर कर्मयोग की आवश्यकता होगी; जिसमें साधक को समस्त कर्म ईश्वर को अर्पण करने का उपदेश दिया गया है। यदि किसी पुरुष के अन्तकरण में वासनाओं की परतें और भी घनी हों; तो उसे कर्मफल का त्याग करने को कहा जाता है। यहाँ कर्मफल त्याग का अर्थ यह है कि भविष्य में आने वाले फलों की व्यर्थ की चिन्ताओं और कल्पनाओं का सर्वथा त्याग कर देना और वर्तमान में कर्म करते रहना। जैसा कि मैंने पहले भी कहा है; विश्व के किसी भी आध्यात्मिक ग्रन्थ में आत्मविकास के लिए इतने विविध और विस्तृत मार्गों का विवेचन नहीं किया गया है; जितना भगवद्गीता में हैं। उपर्य़ुक्त तीन साधनों का अभ्यास एक साथ नहीं हो सकता है। उन्हें क्रमवार करना है। इस बात को दर्शाते हुए; अगले श्लोक में; भगवान् सर्वकर्मफल त्याग की प्रशंसा करते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।12.11।। और यदि इसको भी करने के लिए तुम असमर्थ हो, तो आत्मसंयम से युक्त
-होकर मेरी प्राप्ति रूप योग का आश्रय लेकर, तुम समस्त कर्मों के फल का
-त्याग करो।।
+॥12.11॥ और यदि इसको भी करने के लिए तुम असमर्थ हो, तो आत्मसंयम से युक्त होकर मेरी प्राप्ति रूप योग का आश्रय लेकर, तुम समस्त कर्मों के फल का त्याग करो॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+यदि मेरी प्राप्तिरूप योगके आश्रित होकर उपर्युक्त साधनको करनेमें भी तू असमर्थ है तो मन-बुद्धि आदिपर विजय प्राप्त करनेवाला होकर सब कर्मोंके फलका त्याग कर[२]॥११॥  
+सम्बन्ध—छठे श्लोकसे आठवेंतक अनन्यध्यानका फलसहित वर्णन करके नवेंसे ग्यारहवें श्लोकतक एक प्रकारके साधनमें असमर्थ होनेपर दूसरा साधन बतलाते हुए अन्तमें ‘सर्वकर्मफलत्याग’ रूप साधनका वर्णन किया गया। इससे यह शंका हो सकती है कि ‘कर्मफलत्याग’ रूप साधन पूर्वोक्त अन्य साधनोंकी अपेक्षा निम्न श्रेणीका होगा; अतः ऐसी शंकाको हटानेके लिये कर्मफलके त्यागका महत्त्व अगले श्लोकमें बतलाया जाता है—
+
+[२]:यज्ञ, दान, तप, सेवा और वर्णाश्रमानुसार जीविका तथा शरीरनिर्वाहके लिये किये जानेवाले शास्त्रसम्मत सभी कर्मोंको यथायोग्य करते हुए, इस लोक और परलोकके भोगोंकी प्राप्तिरूप जो उनका फल है, उसमें ममता, आसक्ति और कामनाका सर्वथा त्याग कर देना ही ‘सब कर्मोंका फलत्याग करना’ है।
+
+इस अध्यायके छठे श्लोकके कथनानुसार समस्त कर्मोंको भगवान्में अर्पण करना, दसवें श्लोकके कथनानुसार भगवान्के लिये भगवान्के कर्मोंको करना तथा इस श्लोकके कथनानुसार समस्त कर्मोंके फलका त्याग करना—ये तीनों ही ‘कर्मयोग’ हैं और तीनोंका ही फल परमेश्वरकी प्राप्ति है, अतएव फलमें किसी प्रकारका भेद नहीं है। केवल साधकोंकी प्रकृति, भावना और उनके साधनकी प्रणालीके भेदसे इनका भेद किया गया है। समस्त कर्मोंको भगवान्में अर्पण करना और भगवान्के लिये समस्त कर्म करना—इन दोनोंमें तो भक्तिकी प्रधानता है; ‘सर्वकर्मफलत्याग’ में केवल फलत्यागकी प्रधानता है। यही इनका मुख्य भेद है।
+
+सम्पूर्ण कर्मोंको भगवान्के अर्पण कर देनेवाला पुरुष समझता है कि मैं भगवान्के हाथकी कठपुतली हूँ, मुझमें कुछ भी करनेकी सामर्थ्य नहीं है, मेरे मन, बुद्धि और इन्द्रियादि जो कुछ हैं—सब भगवान्के हैं और भगवान् ही इनसे अपने इच्छानुसार समस्त कर्म करवाते हैं, उन कर्मोंसे और उनके फलसे मेरा कुछ भी सम्बन्ध नहीं है। इस प्रकारके भावसे उस साधकका कर्मोंमें और उनके फलमें किंचिन्मात्र भी राग-द्वेष नहीं रहता; उसे प्रारब्धानुसार जो कुछ भी सुख-दुःखोंके भोग प्राप्त होते हैं, उन सबको वह भगवान्का प्रसाद समझकर सदा ही प्रसन्न रहता है। अतएव उसका सबमें समभाव होकर उसे शीघ्र ही भगवान्की प्राप्ति हो जाती है।
+
+भगवदर्थ कर्म करनेवाला मनुष्य पूर्वोक्त साधककी भाँति यह नहीं समझता कि ‘मैं कुछ नहीं करता हूँ और भगवान् ही मुझसे सब कुछ करवा लेते हैं।’ वह यह समझता है कि भगवान् मेरे परम पूज्य, परम प्रेमी और परम सुहृद् हैं; उनकी सेवा करना और उनकी आज्ञाका पालन करना ही मेरा परम कर्तव्य है। अतएव वह भगवान्को समस्त जगत्में व्याप्त समझकर उनकी सेवाके उद्देश्यसे शास्त्रद्वारा प्राप्त उनकी आज्ञाके अनुसार यज्ञ, दान और तप, वर्णाश्रमके अनुकूल आजीविका और शरीरनिर्वाहके तथा भगवान्की पूजा-सेवादिके कर्मोंमें लगा रहता है। उसकी प्रत्येक क्रिया भगवान्के आज्ञानुसार और भगवान्की ही सेवाके उद्देश्यसे होती है (गीता ११।५५), अतः उन समस्त क्रियाओं और उनके फलोंमें उसकी आसक्ति और कामनाका अभाव होकर उसे शीघ्र ही भगवान्की प्राप्ति हो जाती है।
+
+केवल ‘सब कर्मोंके फलका त्याग’ करनेवाला पुरुष न तो यह समझता है कि मुझसे भगवान् कर्म करवाते हैं और न यही समझता है कि मैं भगवान्के लिये समस्त कर्म करता हूँ। वह यह समझता है कि कर्म करनेमें ही मनुष्यका अधिकार है, उसके फलमें नहीं (गीता २।४७ से ५१ तक), अतः किसी प्रकारका फल न चाहकर यज्ञ, दान, तप, सेवा तथा वर्णाश्रमके अनुसार जीविका और शरीरनिर्वाहके खान-पान आदि समस्त शास्त्रविहित कर्मोंको करना ही मेरा कर्तव्य है। अतएव वह समस्त कर्मोंके फलरूप इस लोक और परलोकके भोगोंमें ममता, आसक्ति और कामनाका सर्वथा त्याग कर देता है; इससे उसमें राग-द्वेषका सर्वथा अभाव होकर उसे शीघ्र ही परमात्माकी प्राप्ति हो जाती है।
+
+इस प्रकार तीनोंके ही साधनका भगवत्प्राप्तिरूप एक फल होनेपर भी साधकोंकी मान्यता, स्वभाव और साधनप्रणालीमें भेद होनेके कारण तीन तरहके साधन अलग-अलग बतलाये गये हैं।
+
+यहाँ यह स्मरण रखना चाहिये कि झूठ, कपट, व्यभिचार, हिंसा और चोरी आदि निषिद्ध कर्म ‘सर्वकर्म’ में सम्मिलित नहीं हैं। भोगोंमें आसक्ति और उनकी कामना होनेके कारण ही ऐसे पापकर्म होते हैं और उनके फलस्वरूप मनुष्यका सब तरहसे पतन हो जाता है। इसीलिये उनका स्वरूपसे ही सर्वथा त्याग कर देना बतलाया गया है और जब वैसे कर्मोंका ही सर्वथा निषेध है, तब उनके फलत्यागका तो प्रसंग ही कैसे आ सकता है!
+
+भगवान्ने पहले मन-बुद्धिको अपनेमें लगानेके लिये कहा, फिर अभ्यासयोग बतलाया, तदनन्तर मदर्थ कर्मके लिये कहा और अन्तमें सर्वकर्मफलत्यागके लिये आज्ञा दी और एकमें असमर्थ होनेपर दूसरेका आचरण करनेके लिये कहा; भगवान्का इस प्रकारका यह कथन न तो फलभेदकी दृष्टिसे है, क्योंकि सभीका एक ही फल भगवत्प्राप्ति है और न एक की अपेक्षा दूसरेको सुगम ही बतलानेके लिये है, क्योंकि उपर्युक्त साधन एक-दूसरेकी अपेक्षा उत्तरोत्तर सुगम नहीं हैं। जो साधन एकके लिये सुगम है, वही दूसरेके लिये कठिन हो सकता है। इस विचारसे यह समझमें आता है कि इन चारों साधनोंका वर्णन केवल अधिकारिभेदसे ही किया गया है।
+
+जिस पुरुषमें सगुण भगवान्के प्रेमकी प्रधानता है, जिसकी भगवान्में स्वाभाविक श्रद्धा है, उनके गुण, प्रभाव और रहस्यकी बातें तथा उनकी लीलाका वर्णन जिसको स्वभावसे ही प्रिय लगता है—ऐसे पुरुषके लिये इस अध्यायके आठवें श्लोकमें बतलाया हुआ साधन सुगम और उपयोगी है।
+
+जिस पुरुषका भगवान्में स्वाभाविक प्रेम तो नहीं है, किंतु श्रद्धा होनेके कारण जो हठपूर्वक साधन करके भगवान्में मन लगाना चाहता है—ऐसी प्रकृतिवाले पुरुषके लिये इस अध्यायके नवें श्लोकमें बतलाया हुआ साधन सुगम और उपयोगी है।
+
+जिस पुरुषकी सगुण परमेश्वरमें श्रद्धा है तथा यज्ञ, दान, तप आदि कर्मोंमें जिसका स्वाभाविक प्रेम है और भगवान्की प्रतिमादिकी सेवा-पूजा करनेमें जिसकी श्रद्धा है—ऐसे पुरुषके लिये इस अध्यायके दसवें श्लोकमें बतलाया हुआ साधन सुगम और उपयोगी है।
+
+जिस पुरुषका सगुण-साकार भगवान्में स्वाभाविक प्रेम और श्रद्धा नहीं है, जो ईश्वरके स्वरूपको केवल सर्वव्यापी निराकार मानता है, व्यावहारिक और लोकहितके कर्म करनेमें ही जिसका स्वाभाविक प्रेम है—ऐसे पुरुषके लिये इस श्लोकमें बतलाया हुआ साधन सुगम और उपयोगी है।
+
+[१]:इस अध्यायके नवें श्लोकमें ‘अभ्यासयोग’ बतलाया गया है और भगवान्में मन-बुद्धि लगानेके लिये जितने भी साधन हैं, सभी अभ्यासयोगके अन्तर्गत आ जाते हैं—इस कारण वहाँ ‘यतात्मवान्’ होनेके लिये अलग कहनेकी आवश्यकता नहीं है और दसवें श्लोकमें भक्तियुक्त कर्मयोगका वर्णन है, उसमें भगवान्का आश्रय है और साधकके समस्त कर्म भी भगवदर्थ ही होते हैं; अतएव उसमें भी ‘यतात्मवान्’ होनेके लिये अलग कहना प्रयोजनीय नहीं है, परंतु इस श्लोकमें जो ‘सर्वकर्मफलत्याग’ रूप कर्मयोगका साधन बतलाया गया है, इसमें मन-बुद्धिको वशमें रखे बिना काम नहीं चल सकता; क्योंकि वर्णाश्रमोचित समस्त व्यावहारिक कर्म करते हुए यदि मन, बुद्धि, इन्द्रियाँ और शरीर आदि वशमें न हों तो उनकी भोगोंमें ममता, आसक्ति और कामना हो जाना बहुत ही सहज है और ऐसा होनेपर ‘सर्वकर्मफलत्याग’ रूप साधन बन नहीं सकता। इसीलिये यहाँ ‘यतात्मवान्’ पदका प्रयोग करके मन-बुद्धि आदिको वशमें रखनेके लिये विशेष सावधान किया गया है।
 </details>
 </details>
 

@@ -16,7 +16,7 @@ title = "35 यज्ज्ञात्वा न"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/04_jnAna-yogaH_brahmArp/35_yajjnAtvA_na.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यज्ज्ञात्वा न पुनर्मोहमेवं यास्यसि पाण्डव।  
 येन भूतान्यशेषेण द्रक्ष्यस्यात्मन्यथो मयि॥4.35॥
@@ -33,15 +33,18 @@ title = "35 यज्ज्ञात्वा न"
 ॥4.35॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥4.35॥ कर्मान्तर्भूतस्यात्म-याथात्म्य-ज्ञानस्य विपाकानुगुणं कालेन वेदनीयस्य साक्षात्कारावस्थायाश् चिह्नं **यज् ज्ञात्वा** इत्य् अनेन श्लोकेनोच्यत इत्याह -- **आत्म-याथात्म्येति।**
 </details>
 </details>
 
+
 यज् ज्ञानं **ज्ञात्वा पुनर् एवं** देहाद्यात्माभिमान-रूपं तत्-कृतं ममताद्यास्पदं च **मोहं न यास्यसि;**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Having which knowledge, you will not again fall into this delusion of mistaking the body etc., for the self, which is the cause of possessiveness etc.
@@ -53,10 +56,12 @@ Having which knowledge, you will not again fall into this delusion of mistaking 
 </details>
 </details>
 
+
 **येन** देव-मनुष्याद्याकारेणानुसंहितानि सर्वाणि **भूतानि स्वात्मन्य्** एव **द्रक्ष्यसि**,  
 यतस् तवान्येषां च भूतानां प्रकृति-वियुक्तानां ज्ञानैकाकारतया साम्यम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 By this (knowledge) you will see in yourself all the beings which appear in diversity of forms such as gods, men etc.; for between you and other beings there is eality of nature when freed from the hold of Prakrti, as your self and all other selves have the form of knowledge as fas as their essence is concerned.
@@ -79,6 +84,7 @@ By this (knowledge) you will see in yourself all the beings which appear in dive
 </details>
 </details>
 
+
 प्रकृति-संसर्ग-दोष-विनिर्मुक्तम् आत्म-स्वरूपं सर्वं समम् इति च वक्ष्यते --  
 
 > निर्दोषं हि समं ब्रह्म (गीता 5।19)  
@@ -86,6 +92,7 @@ By this (knowledge) you will see in yourself all the beings which appear in dive
 इति।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna will later on instruct that the nature of the self, dissociated from the evil of contact with Prakrti, is eal in all beings. 'For faultless Brahman (individual self) is alike everywhere; therefore, abide in Brahman' (5.19).
@@ -97,9 +104,11 @@ Sri Krsna will later on instruct that the nature of the self, dissociated from t
 </details>
 </details>
 
+
 **अथो मयि** सर्वाणि भूतानि **अशेषेण** द्रक्ष्यसि, मत्-स्वरूप-साम्याच् च परिशुद्धस्य सर्वस्यात्म-वस्तुनः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 And then you will see all beings without any exception in Me, because of the similarity of nature of the pure selves with one another and with My nature.
@@ -112,11 +121,13 @@ And then you will see all beings without any exception in Me, because of the sim
 </details>
 </details>
 
+
 > इदं ज्ञानम् उपाश्रित्य मम साधर्म्यम् आगताः (गीता 14।2)  
 
 इति हि वक्ष्यते।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 For Sri Krsna will teach later on: 'Resorting to this knowledge and partaking of My nature' (14.5).
@@ -128,6 +139,7 @@ For Sri Krsna will teach later on: 'Resorting to this knowledge and partaking of
 </details>
 </details>
 
+
 तथा  
 
 > विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति (मु॰ उ॰ 3।1।3)  
@@ -135,6 +147,7 @@ For Sri Krsna will teach later on: 'Resorting to this knowledge and partaking of
 इत्य् एवमादिषु नाम-रूप-विनिर्मुक्तस्यात्म-वस्तुनः परं स्वरूप-साम्यम् अवगम्यते।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 So the euality of the selves, devoid of name and form, with the nature of the Supreme, is known from the texts like: 'Then the wise, shaking off good and evil, stainless, attain supreme eality' (Mun. U., 3.1.3).
@@ -148,9 +161,11 @@ So the euality of the selves, devoid of name and form, with the nature of the Su
 </details>
 </details>
 
+
 अतः प्रकृति-विनिर्मुक्तं सर्वम् आत्म-वस्तु परस्परं समं सर्वेश्वरेण च समम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore all selves dissociated from Prakrti are eal in nature to one another and eal in nature to the Lord of all. \[The idea is that blissfulness is the basic nature of all selves. Blissfulness (Ananda) is the nature of the Supreme Being also. Eality contemplated is in this respect only, but not in power of creation, which belongs only to Isvara\]
@@ -173,7 +188,37 @@ Therefore all selves dissociated from Prakrti are eal in nature to one another a
 
 <details><summary>Govindacharya</summary>
 
-'Knowing which(jñāna), Pāṇḍavafootnote{The son of Pāṇḍu = Arjuna.}! thou wilt not again be under delusion;—that jñāna, by which thou wilt see the sum of beings in thyself, then in Me.'footnote{See VI-30, and Īṣā Up°. 6 and 7.}
+'Knowing which(jñāna), Pāṇḍava[^gov_v_4_35_1]! thou wilt not again be under delusion;—that jñāna, by which thou wilt see the sum of beings in thyself, then in Me.'[^gov_v_4_35_2]
+
+[^gov_v_4_35_1]: The son of Pāṇḍu = Arjuna.
+
+[^gov_v_4_35_2]: See VI-30, and Īṣā Up°. 6 and 7.
+
+(Jñāna is the wisdom mentioned in the last verse. The term is conveniently translated as 'consciousness' in some places in the following lines).
+
+It is that wisdom, knowing which thou wilt not fall again under the delusion which makes one to mistake (the forms or bodies of) deva etc., for ātma, and the notion of egotism (my-ness or selfish personal interest) which it produces therein[^gov_4_35_1].
+
+[^gov_4_35_1]: 'I-ness' and 'Myness,' in other words.
+
+It is that wisdom or consciousness, by which thou shalt see the universe of creatures of all concievable forms, devas etc., as in thyself, because as between thyself and other beings, there exists equality, in that all ātmas, viewed when divested of their (temporary) material environments, are one in their nature, of being conscious entities.
+
+That all ātmas are of one uniform (intelligent) nature, when they are dissociated from matter-union, is averred in a future stanza viz:—
+
+‘Faultless indeed is brahma (ātma), and equal’ (v-19).
+
+Thou wilt see……, then in Me i. e., thou wilt see the universe of creatures in Me, for all ātma-principle is, by its nature and purity, one, i. e., the same as Mine. So says the verse:—
+
+‘Embracing this knowledge, they have attained to My equality’ (xiv-2).
+
+Śruti also chants thus:—
+
+‘Then the enlightened man, casting off merit and de-merit, becomes cleansed, and attains the highest equality.’[^gov_4_35_2]
+
+[^gov_4_35_2]: ‘Tadā Vidvān puṇya-pāpe vidhūya nirañjanaḥ paramam sām-yam upaiti.’ (Mund: Up°. III-1-3).
+
+Stripped of name and stripped of form, the ātma, essence is the same in all beings and equal with the nature of Para (Supreme = God).
+
+Hence, when viewed in its dissociated condition from matter, one ātma is like another, and like Īśvara.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -449,7 +494,7 @@ This will be told as ‘Resorting to such knowledge they attain similarity with 
 
 ' (' (
 
-' (मुमुमुमु0उ0 3  
+' (मु॰उ॰ 3  
 
 0 3 0 3-1-3)
 
@@ -531,7 +576,7 @@ the form of Jnana is told as ‘पुमान् न देवो न नर�
 यतः तव अन्येषां च भूतानां प्रकृतिवियुक्तानां ज्ञानैकाकारतया साम्यम् , प्रकृतिसंसर्गदोषविनिर्मुक्त-आत्मस्वरूपं सर्वं समम्  
 इति च वक्ष्यते - 'निर्दोषं हि समं ब्रह्म तस्मात् ब्रह्मणि ते स्थिता:' (गीता 5-19) इति । अथो मयि सर्वभूतानि अशेषेण द्रक्ष्  
 यसि, मत्स्वरूपसाम्यात् परिशुद्धस्य सर्वस्य आत्मवस्तुनः, 'इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः' (गीता 14-2) इति  
-हि वक्ष्यते; तथा 'तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति' (मु0उ0 3-1-3) इत्येवमादिषु  
+हि वक्ष्यते; तथा 'तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति' (मु॰उ॰ 3-1-3) इत्येवमादिषु  
 नामरूपविनिर्मुक्तस्य आत्मवस्तुनः परस्वरूपसाम्यम् अवगम्यते; अतः प्रकृतिविनिर्मुक्तं सर्वम् आत्मवस्तु परस्परं समं  
 सर्वेश्वरेण च समम् ।  
 When the karmas get destroyed completely and a bound Self becomes a liberated one – मुक्त –  
@@ -565,6 +610,13 @@ The other aspects of Paramatman’s nature are well established in shruti, smrut
 pramanas – HIS विभुत्व, सर्वजगत्कारणत्व, सर्वान्तर्यामित्व, लक्ष्मीपतित्व, मोक्षप्रदत्व, सर्वकर्म-आराध्यत्व,  
 सर्वशेषित्व and so on are unique to HIM.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Paandava! (King Paandu’s son, Arjuna) If you acquire this Jnaana (knowledge), you will not fall into this Maaya (delusion). By that Jnaana, you will be able to see all the Souls (not even a single Soul left out, realizing that the Soul is having Jnaana as its essence) in yourself and also in Me (Bhagavaan Sri-Krishna), after seeing in yourself.
+
+(Maaya – delusion, is mistaking the body as the Self and this leads to the concept of I and Mine. This forces us to enjoy the Karma-Phalam, which leads to repeated cycles of Births-&-Deaths. All Souls are the same, and they do not have any Name, Form, Caste or Gender, whether they are in the bodies of a god, or a human being or an animal or a tree. Similar teachings are found in Mundaka-Upanishat 3-1-3 that the wise attain the ultimate equality, by erasing good and bad and understanding the blemishless – “…… तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति …“).
+</details>
 </details>
 
 </div>
@@ -575,115 +627,112 @@ pramanas – HIS विभुत्व, सर्वजगत्कारणत�
 <details><summary>शङ्करः</summary>
 
 ॥4.35॥ **यत् ज्ञात्वा** यत् ज्ञानं तैः उपदिष्टं अधिगम्य  
-प्राप्य **पुनः** भूयः **मोहम् एवं** यथा इदानीं मोहं गतो ऽसि पुनः एवं **न यास्यसि** हे **पाण्डव।** किञ्च येन ज्ञानेन **भूतानि अशेषेण** ब्रह्मादीनि  
-स्तम्ब-पर्यन्तानि **द्रक्ष्यसि** साक्षात् **आत्मनि** प्रत्यग्-आत्म-निमत्संस्थानि  
-इमानि भूतानि इति **अथो** अपि **मयि** वासुदेवे परमेश्वरे च इमानि इति क्षेत्रज्ञेश्वरैकत्वं सर्वोपनिषत्-प्रसिद्धं द्रक्ष्यसि इत्य् अर्थः॥  
-किञ्च एतस्य ज्ञानस्य माहात्म्यम्
-</details>
+प्राप्य **पुनः** भूयः **मोहम् एवं** यथा इदानीं मोहं गतो ऽसि पुनः एवं **न यास्यसि** हे **पाण्डव।**
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.35॥ **यत् ज्ञात्वा** यत् ज्ञानं तैः उपदिष्टं अधिगम्य प्राप्य **पुनः** भूयः **मोहम् एवं** यथा इदानीं मोहं गतोऽसि पुनः एवं **न यास्यसि** हे **पाण्डव।** किञ्च येन ज्ञानेन **भूतानि अशेषेण** ब्रह्मादीनि स्तम्बपर्यन्तानि **द्रक्ष्यसि** साक्षात् **आत्मनि** प्रत्यगात्मनिमत्संस्थानि इमानि भूतानि इति **अथो** अपि **मयि** वासुदेवे परमेश्वरे च इमानि इति क्षेत्रज्ञेश्वरैकत्वं सर्वोपनिषत्प्रसिद्धं द्रक्ष्यसि इत्यर्थः॥ किञ्च एतस्य ज्ञानस्य माहात्म्यम्
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.35 Jnatva, knowing; yat, which-by aciring which Knowledge imparted by
-them; O Pandava, na vasyasi, you will not come under; moham, delusion;
-punah, again; evam, in this way, in the way you have come under delusion
-now. Besides, yena, through which Knowledge; draksyasi, you will see
-directly; bhutani, all beings; asesena, without exception, counting from
-Brahma down to a clump of grass; atmani, in the Self, in the innermost
-Self, thus-'These beings exist in me' ; and atha, also; see that these
-are mayi. in Me, in Vasudeva, the supreme Lord. The purport is, 'You
-will realize the identity of the individual Self and God, which is well
-known in the Upanisads.' Moreover, the greatness of this Knowledge is:
+4.35 Jnatva, knowing; yat, which-by aciring which Knowledge imparted by them; O Pandava, na vasyasi, you will not come under; moham, delusion; punah, again; evam, in this way, in the way you have come under delusion now.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.35॥ ऐसा होनेपर यह कहना भी ठीक है हे पांडव उनके द्वारा बतलाये हुए जिस
-ज्ञानको पाकर फिर तू इस प्रकार मोहको प्राप्त नहीं होगा जैसे कि अब हो रहा
-है। तथा जिस ज्ञानके द्वारा तू सम्पूर्णतासे सब भूतोंको अर्थात् ब्रह्मासे
-लेकर स्तम्बपर्यन्त समस्त प्राणियोंको यह सब भूत मुझमें स्थित हैं इस
-प्रकार साक्षात् अपने अन्तरात्मामें ही देखेगा और मुझ वासुदेव परमेश्वरमें
-भी इन सब भूतोंको देखेगा। अर्थात् सभी उपनिषदोंमें जो जीवात्मा और ईश्वरकी
-एकता प्रसिद्ध है उसको प्रत्यक्ष अनुभव करेगा।
+॥4.35॥ ऐसा होनेपर यह कहना भी ठीक है हे पांडव उनके द्वारा बतलाये हुए जिस ज्ञानको पाकर फिर तू इस प्रकार मोहको प्राप्त नहीं होगा जैसे कि अब हो रहा है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.35॥ विशिष्टैर् आचार्यैर् उपदिष्टे ज्ञाने कार्य-क्षमे प्राप्ते सति
-समनन्तर-वचनम् अपि योग्यविषयमर्थवद् भवतीत्याह **तथाचेति।** अतस् तस्मिन् विशिष्टे
-ज्ञाने कार्य-क्षमे त्वदीय-मोहापोहहेतौ निष्ठावता भवितव्यम् इति शेषः।  
-तत्र
-निष्ठाप्रतिष्ठायै तद् एव ज्ञानं पुनर् विशिनष्टि **येनेति।**
-यज्ज्ञात्वेत्ययुक्तं ज्ञाने ज्ञानायोगाद् इत्याशङ्क्य
-प्राप्त्य्-अर्थत्वमधिपूर्वस्य गमेरङ्गीकृत्य व्याकरोति **अधिगम्येति।**
-इतश्चाचार्योपदेश-लभ्ये ज्ञाने फलवति प्रतिष्ठावता भवितव्यम् इत्याह
-**किञ्चेति।** जीवे चेश्वरे चोभयत्र भूतानां प्रतिष्ठितत्व-प्रतिनिर्देशे
-भेदवादानुमतिःस्याद् इत्याशङ्क्याह **क्षेत्रज्ञेति।** मूल-प्रमाणाभावे कथं
-तद् एकत्व-दर्शनं स्याद् इत्याशङ्क्याह **सर्वेति।**
+॥4.35॥ विशिष्टैर् आचार्यैर् उपदिष्टे ज्ञाने कार्य-क्षमे प्राप्ते सति समनन्तर-वचनम् अपि योग्यविषयमर्थवद् भवतीत्याह **तथाचेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे! पाण्डव! ऎन्द ञाऩमाऩदु अवर्गळाल् उबदेसिक्कप् पट्टदो अदै अडैन्दु ऎव्वाऱु इप्पॊऴुदु नी मोहमडैन्दि रुक्किऱायो अव्वाऱु मऱुबडियुम् नी मोहत्तै अडैयमाट्टाय्
+
+</details>
+
+</details>
+
+किञ्च येन ज्ञानेन **भूतानि अशेषेण** ब्रह्मादीनि  
+स्तम्ब-पर्यन्तानि **द्रक्ष्यसि** साक्षात् **आत्मनि** प्रत्यग्-आत्म-निमत्संस्थानि  
+इमानि भूतानि इति **अथो** अपि **मयि** वासुदेवे परमेश्वरे च इमानि इति क्षेत्रज्ञेश्वरैकत्वं सर्वोपनिषत्-प्रसिद्धं द्रक्ष्यसि इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, yena, through which Knowledge; draksyasi, you will see directly; bhutani, all beings; asesena, without exception, counting from Brahma down to a clump of grass; atmani, in the Self, in the innermost Self, thus-'These beings exist in me' ; and atha, also; see that these are mayi. in Me, in Vasudeva, the supreme Lord. The purport is, 'You will realize the identity of the individual Self and God, which is well known in the Upanisads.' Moreover, the greatness of this Knowledge is:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जिस ज्ञानके द्वारा तू सम्पूर्णतासे सब भूतोंको अर्थात् ब्रह्मासे लेकर स्तम्बपर्यन्त समस्त प्राणियोंको यह सब भूत मुझमें स्थित हैं इस प्रकार साक्षात् अपने अन्तरात्मामें ही देखेगा और मुझ वासुदेव परमेश्वरमें भी इन सब भूतोंको देखेगा। अर्थात् सभी उपनिषदोंमें जो जीवात्मा और ईश्वरकी एकता प्रसिद्ध है उसको प्रत्यक्ष अनुभव करेगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अतस् तस्मिन् विशिष्टे ज्ञाने कार्य-क्षमे त्वदीय-मोहापोहहेतौ निष्ठावता भवितव्यम् इति शेषः। तत्र निष्ठाप्रतिष्ठायै तद् एव ज्ञानं पुनर् विशिनष्टि **येनेति।** यज्ज्ञात्वेत्ययुक्तं ज्ञाने ज्ञानायोगाद् इत्याशङ्क्य प्राप्त्य्-अर्थत्वमधिपूर्वस्य गमेरङ्गीकृत्य व्याकरोति **अधिगम्येति।** इतश्चाचार्योपदेश-लभ्ये ज्ञाने फलवति प्रतिष्ठावता भवितव्यम् इत्याह **किञ्चेति।** जीवे चेश्वरे चोभयत्र भूतानां प्रतिष्ठितत्व-प्रतिनिर्देशे भेदवादानुमतिःस्याद् इत्याशङ्क्याह **क्षेत्रज्ञेति।** मूल-प्रमाणाभावे कथं तद् एकत्व-दर्शनं स्याद् इत्याशङ्क्याह **सर्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎन्द ञाऩत्तिऩाल् ऎल्ला पूदङ्गळुम् ऎऩ्ऱाल् पिरह्मा मुदल् स्तम्बम् वरैक्कुम् उळ्ळ ऎल्ला पिराणिगळुम् ऎऩ्ऩिडत्तिल् निलैबॆऱ्ऱिरुक्किऩ्ऱऩ ऎऩ्ऱु इव्वाऱु साक्षात्ताग तऩ्ऩुडैय अन्दरात्माविऩालुम् अव्वाऱेबरमेच् वरऩागिय वासुदेवऩागिय ऎऩ्ऩिडत्तिलुम् इव्वॆल्ला वऱ्ऱैयुम् पार् ऎऩ्ऱु ऎल्ला उबनिषत्तुक्कळिलुम् पिरसित्तमाऩ क्षेत्रक्ञऩ् मऱ्ऱुम् ईस्वरऩ् इवर्गळिऩ् एगत्तुवत्तै पिरत्यक्षमाग अऩुबविप्पायाग।
+
+</details>
+
+</details>
+
+  
+किञ्च एतस्य ज्ञानस्य माहात्म्यम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द ञाऩत्तिऩ् माहात्मियत्तैक् कूऱुगिऱार्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥4.35॥**यज्ज्ञात्वेति।** यत् चिन्-मात्र-स्वरूपं ब्रह्म ज्ञात्वा
-एवम् इदानीम् इव पुनर्मोहं न यास्यसि।  
-अथो अपि च येन ज्ञानेन भूतानि
-ब्रह्मादि-स्तम्बपर्यन्तान्यात्मनि मयि  
-त्वं-पद-लक्ष्यार्थाद् अनन्य-भूते
-परमेश्वरे द्रक्ष्यसि।  
-नान्योऽतोऽस्ति द्रष्टा इति प्रतीचोऽन्यस्य
-द्रष्टुर् निषेधात्।  
-भाष्ये तु साक्षादात्मनि मत्-स्थानीमानीति द्रक्ष्यसि।
-अथो अपि मयि वासुदेवे परमेश्वरे च इमानीति क्षेत्रज्ञेश्वरैकत्वं
-सर्वोपनिषत्-प्रसिद्धं द्रक्ष्य-सीत्यर्थ इति।
+॥4.35॥**यज्ज्ञात्वेति।** यत् चिन्-मात्र-स्वरूपं ब्रह्म ज्ञात्वा एवम् इदानीम् इव पुनर्मोहं न यास्यसि।  
+अथो अपि च येन ज्ञानेन भूतानि ब्रह्मादि-स्तम्बपर्यन्तान्यात्मनि मयि  
+त्वं-पद-लक्ष्यार्थाद् अनन्य-भूते परमेश्वरे द्रक्ष्यसि।  
+नान्योऽतोऽस्ति द्रष्टा इति प्रतीचोऽन्यस्य द्रष्टुर् निषेधात्।  
+भाष्ये तु साक्षादात्मनि मत्-स्थानीमानीति द्रक्ष्यसि। अथो अपि मयि वासुदेवे परमेश्वरे च इमानीति क्षेत्रज्ञेश्वरैकत्वं सर्वोपनिषत्-प्रसिद्धं द्रक्ष्य-सीत्यर्थ इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥4.35॥ ज्ञान-फलम् आह **यद् इति।** यत्तैर् उपदिष्टं ज्ञानं ज्ञात्वा लब्ध वा।
-यत् तु यच्चिन्-मात्र-स्वरुपं ब्रह्म ज्ञात्वेति तन् न।
-पूर्व-प्रस्तुत-ज्ञान-परामर्शेनार्थ-संभवे
-यच्छब्देनाप्रस्तुत-परामर्शस्यान्याय्यत्वात्।  
-एवम् इदानीम् इव पुनर्मोहं न
-यास्यसि न प्राप्स्यसि।  
-किंच न केवलं स्वसंबन्धिनिबन्धम् एव मोहं यास्यस्यपि
-तु सर्व-भूतनिबन्धनमित्याह।  
-येन ज्ञानेनाशेषेण सर्वाणि भूतानि
-ब्रह्मादि-स्तम्ब-पर्यन्तानि मयि प्रत्यगात्मनि कल्पितानीति
-स्वस्मिन् साक्षाद्-द्रक्ष्यसि अथो अयि वासुदेवे परमेश्वरे चेमानीति
-प्रत्यग्-आत्मैकत्वं सर्व-वेदान्तेषु प्रसिद्धंद्रक्ष्य-सीत्यर्थः।  
-अथो
-अनन्तरम् आत्मानं मयि परमात्मन्यभेदेनेति वा।  
-अस्मि-पक्षे ऽध्याहार-दोषः
-परिहर्तव्यः।  
-यद्वाथो अपि च येन ज्ञानेन भूतान्यात्मनि मयि
-त्वं-पद-लक्ष्यार्थाद् अनन्य-भूते इति अस्मिन् पक्षे सति संभवे ऽथोशब्दस्य
-दूरान्वयो ऽयुक्त इति ध्येयम्।  
-पाण्डवेति संबोधयन् यथाधुना ऽहं पाण्डुपुत्र
-एते मदीया इत्य् अहंकारममकाराभ्यां मोहं गतो ऽसि तथा ज्ञानं तन्मूलोच्छेदकं
-लब्ध्वा न यास्यसीति द्योतयति।
+॥4.35॥ ज्ञान-फलम् आह **यद् इति।** यत्तैर् उपदिष्टं ज्ञानं ज्ञात्वा लब्ध वा। यत् तु यच्चिन्-मात्र-स्वरुपं ब्रह्म ज्ञात्वेति तन् न। पूर्व-प्रस्तुत-ज्ञान-परामर्शेनार्थ-संभवे यच्छब्देनाप्रस्तुत-परामर्शस्यान्याय्यत्वात्।  
+एवम् इदानीम् इव पुनर्मोहं न यास्यसि न प्राप्स्यसि।  
+किंच न केवलं स्वसंबन्धिनिबन्धम् एव मोहं यास्यस्यपि तु सर्व-भूतनिबन्धनमित्याह।  
+येन ज्ञानेनाशेषेण सर्वाणि भूतानि ब्रह्मादि-स्तम्ब-पर्यन्तानि मयि प्रत्यगात्मनि कल्पितानीति स्वस्मिन् साक्षाद्-द्रक्ष्यसि अथो अयि वासुदेवे परमेश्वरे चेमानीति प्रत्यग्-आत्मैकत्वं सर्व-वेदान्तेषु प्रसिद्धंद्रक्ष्य-सीत्यर्थः।  
+अथो अनन्तरम् आत्मानं मयि परमात्मन्यभेदेनेति वा।  
+अस्मि-पक्षे ऽध्याहार-दोषः परिहर्तव्यः।  
+यद्वाथो अपि च येन ज्ञानेन भूतान्यात्मनि मयि त्वं-पद-लक्ष्यार्थाद् अनन्य-भूते इति अस्मिन् पक्षे सति संभवे ऽथोशब्दस्य दूरान्वयो ऽयुक्त इति ध्येयम्।  
+पाण्डवेति संबोधयन् यथाधुना ऽहं पाण्डुपुत्र एते मदीया इत्य् अहंकारममकाराभ्यां मोहं गतो ऽसि तथा ज्ञानं तन्मूलोच्छेदकं लब्ध्वा न यास्यसीति द्योतयति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥4.35॥ एवमतिनिर्बन्धेन ज्ञानोत्पादने किं स्याद् अत आह यत् पूर्वोक्तं
-ज्ञानम् आचार्यैर् उपदिष्टं ज्ञात्वा प्राप्य।  
+॥4.35॥ एवमतिनिर्बन्धेन ज्ञानोत्पादने किं स्याद् अत आह यत् पूर्वोक्तं ज्ञानम् आचार्यैर् उपदिष्टं ज्ञात्वा प्राप्य।  
 ज्ञात्वा प्राप्य।  
-ओदन-पाकं
-पचतीतिवत्तस्यैव धातोः सामान्य-विवक्षया प्रयोगः।  
-न पुनर् मोहम् एवं
-बन्धुवधादि-निमित्तं भ्रमं यास्यसि।  
-हे पाण्डव कस्माद् एवं यस्माद् एव ज्ञानेन
-भूतानि पितृ-पुत्रादीनि अशेषेण ब्रह्मादि-स्तम्ब-पर्यन्तानि
-स्वाविद्या-विजृम्भितानि आत्मनि त्वयि त्वं-पदार्थे अथो अपि मयि भगवति
-वासुदेवे तत्-पदार्थे परमार्थतो भेद-रहिते ऽधिष्ठानभूते द्रक्षस्यभेदेनैव।
-अधिष्ठानातिरेकेण कल्पितस्याभावात्।  
-मां भगवन्तं वासुदेवमात्मत्वेन
-साक्षात्-कृत्य सर्वाज्ञान-नाशे तत्-कार्याणि भूतानि न स्थास्यन्तीति भावः।
+ओदन-पाकं पचतीतिवत्तस्यैव धातोः सामान्य-विवक्षया प्रयोगः।  
+न पुनर् मोहम् एवं बन्धुवधादि-निमित्तं भ्रमं यास्यसि।  
+हे पाण्डव कस्माद् एवं यस्माद् एव ज्ञानेन भूतानि पितृ-पुत्रादीनि अशेषेण ब्रह्मादि-स्तम्ब-पर्यन्तानि स्वाविद्या-विजृम्भितानि आत्मनि त्वयि त्वं-पदार्थे अथो अपि मयि भगवति वासुदेवे तत्-पदार्थे परमार्थतो भेद-रहिते ऽधिष्ठानभूते द्रक्षस्यभेदेनैव। अधिष्ठानातिरेकेण कल्पितस्याभावात्।  
+मां भगवन्तं वासुदेवमात्मत्वेन साक्षात्-कृत्य सर्वाज्ञान-नाशे तत्-कार्याणि भूतानि न स्थास्यन्तीति भावः।
 </details>
 
 <details><summary>रामरायः - ३५</summary>
@@ -759,6 +808,8 @@ known in the Upanisads.' Moreover, the greatness of this Knowledge is:
 <details><summary>Mahadeva Sastri</summary>
 
 Knowing which, thou shalt not again thus fall into error, O Pâṇḍava; and by which, thou wilt see all beings in thy Self and also in Me.
+
+Having obtained the wisdom imparted by them, you will not be again subject to confusion as you now are. By this wisdom you will also immediately perceive all beings, from Brahmá (the Creator) down to grass, in your own Self. You will then realise that "these beings exist in Me." You will also see them all in Me, Vâsudeva, thus: "And these beings exist in the Supreme Lord;" i.e., you will realise that unity of the individual Soul (Kshetrajña) and the Îśvara which is so clearly taught in all the Upanishads.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -798,6 +849,27 @@ Knowing which, thou shalt not again thus fall into error, O Pâṇḍava; and by
 निष्पापानामेवेहास्मिन्नेव जन्मनि गुरूपद्-इष्टज्ञान-मात्रेण ब्रह्मात्म-साक्षात्कारः स्याद् एव ।  
 तद् विपरीतस्य मम त्वद्-उपदिष्टज्ञान-मात्रतः कथं वृजिनतरणं येन ब्रह्मात्म-साक्षात्कारो भवेद् इति तत्राह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-ज्ञानिभिस्तत्त्वदर्शिभिरुपदिष्टे कार्यक्षमे ज्ञाने प्राप्ते सति इदमपि वचनं समर्थं भवति-यदति ।  
+व्याख्या-हे पाण्डव, यद् ज्ञात्वा तैरुपदिष्टं यद् ज्ञानम् अधिगम्य प्राप्य पुनर्भूयो मोहम् अविवेकम् एवं यथेदानी गतोऽसि तथा न यास्यसि न गमिष्यसि । (किञ्च) येन ज्ञानेन ब्रह्मसाक्षात्काररूपेण भूतानि चराचराणि अशेषेण ब्रह्मादिस्तम्बपर्यन्तानि आत्मनि प्रत्यगात्मनि द्रक्ष्यसि साक्षात्करिष्यसि ‘मत्स्थानि इमानि भूतानि’ इति । अथो अपि मयि वासुदेवे परमेश्वरेऽपि इमानि भूतानि साक्षात्करिष्यसि—‘मदभिन्नपरमेश्वरसंस्थानीमानि भूतानि सन्ति’ इति सर्वोपनिषत्प्रसिद्धं क्षेत्रज्ञेश्वरैकत्वं साक्षात्करिष्यसि इत्यर्थः ।  
+अवतरणम्-इदञ्च एतस्य ज्ञानस्य माहात्म्यम्-अपोति ।  
+व्याख्या-चेद् यदि सर्वेभ्यः पापेभ्यः, पापम् अस्ति अस्येति पापः, तेभ्यः । ‘अर्शआदिभ्योऽच्’ (पा. सू.) इत्यच् । कृत्स्नेभ्यः पापकृद्भ्यः पापकृत्तमः अतिशयेन पापकृत् पापकृत्तमः,असि भवेः। संभावनायां चेदितिशब्दः । अपि तथापि, सर्वम् अखिलम् वृजिनं पापं ज्ञानप्लवेन एव-ज्ञानं ब्रह्मात्मैक्यसाक्षात्कारः स एव प्लवः पोतस्तेनैव अर्णवमिव संतरिष्यसि सम्यक् तद् उत्तीर्णो भविष्यासि । ‘धर्मोऽपि इह मुमुक्षोः पापम् उच्यते’ इति भाष्यम्। ज्ञानमाहात्म्यात् धर्माधर्मो समुत्तीर्य मोक्षं गमिष्यसीतिभावः।  
+अवतरणम्-ज्ञानं कथं नाशयति पापमिति सदृष्टान्तमाह-यथेति ।  
+व्याख्या-हे अर्जुन, यथा समिद्धः सम्यग् इद्धः संदीप्तः, अग्निर्वह्निः, एधांसि काष्ठानि भस्मसात् कुरुते कृत्स्नानि भस्मी कुरुते ‘विभाषासातिः कात्स्न्यें’ (पा.सू.) इति सातिः । तथा तेन प्रकारेण ज्ञानाग्निः ज्ञानमेव अग्नि र्नाशकत्वाद्
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यत् ज्ञानं ज्ञात्वा । ऽपाकं पचतिऽ इतिवदेकस्यैव धातोः सामान्यविवक्षया पुनः प्रयोगः । प्राप्येति यावत् । एवम् इदानीमिव मोहं बन्धुवधादिनिमित्तं भ्रमं न पुनर्यास्यसि । तत्र हेतुः— येन ज्ञानेन भूतानि भीष्मद्रोणादीनि अर्थो अपि च अशेषेण कार्त्स्न्येन सर्वे जगदपि आत्मनि त्वयि द्रक्ष्यसि ऽमदविद्याकल्पितोऽयं भीष्मादिप्रपञ्चो मद्व्यतिरेकेण नास्तिऽ इत्युपलप्स्यसे । ननु परब्रह्मणि त्वयि खलु प्रपञ्चः कल्पितः; तत्राह— मयीति । मद्रूपे त्वदात्मनीत्यर्थः ।  
+ननु पापप्रतिबन्धे जाग्रति कथमेवं दर्शनं स्यात् ? तत्राह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ज्ञाने जानाति सर्वं प्रकाशयति तत् ज्ञानं तस्मिन् परिसमाप्यते सम्यक् समाप्तिं प्राप्नोति ।  
+यज्ज्ञात्वेति । हे पांडव! यत् ज्ञानं ज्ञात्वा तादात्म्यं प्राप्य एवं इदानीं मोहं स्वजनमरणनिमित्तं मोहं पुनः बंधुवधादिदुःखं न यास्यसि न प्राप्स्यसि ।
 </details>
 </details>
 
@@ -813,15 +885,58 @@ Knowing which, thou shalt not again thus fall into error, O Pâṇḍava; and by
 
 <details><summary>जयतीर्थः</summary>
 
-॥4.35॥ येन भूतानि इत्यस्य येन मोहेन सर्वाणि भूतान्यात्मनि स्वस्मिन्नथो
-मयि च द्रक्ष्यसीत्यन्यथाप्रतीतिनिरासार्थमाह **येने**ति। आत्मभूते
-सर्वान्तर्यामिणि। द्रक्ष्यसीत्येतत्पश्यसीति व्याख्यातं इदानीमपि
-ज्ञान्येवेति ज्ञापयितुम्।
+॥4.35॥ येन भूतानि इत्यस्य येन मोहेन सर्वाणि भूतान्यात्मनि स्वस्मिन्नथो मयि च द्रक्ष्यसीत्यन्यथाप्रतीतिनिरासार्थमाह **येने**ति। आत्मभूते सर्वान्तर्यामिणि। द्रक्ष्यसीत्येतत्पश्यसीति व्याख्यातं इदानीमपि ज्ञान्येवेति ज्ञापयितुम्।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Having gained the knowledge (to be imparted to thee) thou shalt not again fall into this confusion, O Pandava. Hence, by that knowledge thou shalt see all beings without exception in Me, the Atman.
+
+V. This confusion: the confusion into which Arjuna has fallen as described in the first Adhyaya. Hence: being free from the confusion or misapprehension. The Atman: one who sits within all beings and actuates them. Thou......in Me: Thou wilt understand that all beings are on My support. The Atman also means all-pervading, Omnipresent; hence, from this reason also, it may be seen that all beings stand supported by Me. In the previous sentence, 'Do thou learn that' may also mean 'Obtain the knowledge of that Atman knowing whom thou wilt not fall etc.' (35)
+
+Again the knowledge described as a means is extolled (as below):
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+येन भूतान्यशेषेण द्रक्ष्यस्यात्मन्यथो मयि इत्यत्र येन ज्ञानेन । अथो अनन्तरम् । आत्मनि परमात्मनि मयि भूतानि द्रक्ष्यसि ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+ननु व्यत्ययमाश्रित्य द्रक्ष्यसीति भविष्यदर्थलृटः पश्यसीति वर्तमानार्थलटा व्याख्यानं किमर्थमित्यत आह – इदानीमपीति ॥ ३५ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+ननु गीतायां ‘द्रक्ष्यसि’ इति भविष्यदर्थकलृट्प्रत्ययान्तस्य ‘पश्यसि’ इति वर्तमानार्थकलट्-प्रत्ययान्तपदेन व्याख्यानं कुतः कृतम्? इत्यत आह – द्रक्ष्यसीत्येतदिति ॥ ३५ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘यज्ज्ञात्वा न पुनर्मोहम्’ इति प्रकृतो मोहो यच्छब्देन विशेष्यत इति भावेन उक्तम्– येन मोहेनेति ॥ ‘अथो अपि’ इति सङ्करेण भाषणादाह– अथो मयि चेति ॥ ‘आत्मनि’ इत्युक्ते ‘त्वयि’ इति शङ्का स्यात् । तद्व्यावृत्त्यर्थम्– मयीति ॥ नच त्वदादिरिवाहं परिच्छिन्न इति ज्ञापयितुम् ‘आत्मनि’ इत्युक्तमित्यभिप्रेत्याह ‘मय्यात्मभूत इति’ इति भाष्यावतारस्य प्राचीनटीकात अवगमात् तदर्थमाह– आत्मभूते सर्वान्तर्यामिणीति ॥ ननु ‘द्रक्ष्यसि’ इत्यत्र व्यत्ययमाश्रित्य भविष्यदर्थकऌटः ‘पश्यसि’ इति वर्तमानार्थकलटा व्याख्यानं किमर्थमित्यत आह– द्रक्ष्यसीत्येतदिति ॥ इति ज्ञापयितुमिति ॥ व्याख्यानमिति सम्बन्धः ॥ ३५ ॥
+
+अयमक्षरार्थः– ज्ञानं स्तूयते– यदिति ॥ यन् मया वक्ष्यमाणं ज्ञात्वा पुन आद्याध्यायोक्तदिशा बन्धुविषयमोहं न यास्यसि । हे पाण्डव येन ज्ञानेन अथो मोहनाशाद्धेतोर् आत्मनि सर्वान्तर्यामिणि मयि सर्वभूतानि अविशेषेण कार्त्स्न्येन द्रक्ष्यसि मदाधारतया सर्वाणि भूतानि तिष्ठन्तीति दर्शनवान् भविष्यसि । ‘पश्यसि’ इति भाष्यस्य तात्पर्यमुक्तं टीकायाम् । तद्विद्धीत्यन्वय इति ॥ ३५ ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+‘यत्’ इत्यादिश्लोकोत्तरार्धं व्याचष्टे– येनेति ॥ आत्मनीत्युक्ते त्वयीति शङ्का स्यात् । तद्व्यावृत्त्यर्थं– ‘मयि’ इति ॥ न च त्वदादिवदहं परिच्छिन्न इत्येतदर्थम् ‘आत्मनि’ इति । एतदेवाह– मय्यात्मभूत इति ॥ ३५ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+येन मोहेन मयि त्वयि च भूतानि पश्यसीत्यथशब्दो मन्त्र-भ्रान्तिं पराकर्तुं ‘येन भूतानि’ इति श्लोकशेषं व्याचष्टे– येनेति ॥ ३५ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+आत्मनि व्याप्ते मयि । अथो तस्मात् व्याप्तत्वादेव ॥ ३५-४० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+तव ज्ञानित्वेऽपीदानीं प्रारब्धकर्मवशादीषत्तिरोभावाद्बन्धुस्नेहादिनिमित्तकमोहसद्भावेऽपि मदुपदेशानन्तरम् एवं प्रकारं मोहं न यास्यसि। किञ्च येन ज्ञानेन अथ मोहनाशानन्तरं आत्मनि सर्वव्यापके मयि भूतानि अशेषेण साकल्येन द्रक्ष्यसि भूतानामुत्पत्तिस्थितिनाशान् मदधीनं जानन् स्वस्य नाशाद्यकर्तृत्वमनुसन्दधन्, एवं मोहं न यास्यसि इति भावः। ज्ञानं स्तौति - अपि चेदिति॥
 </details>
 </details>
 
@@ -869,21 +984,12 @@ Having gained the knowledge (to be imparted to thee) thou shalt not again fall i
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥4.35॥ ज्ञाने फलमाह यज्ज्ञात्वेति सार्द्धैस्त्रिभिः।
-यत्साङ्ख्ययोगयोरेकार्थरूपं सर्वं ब्रह्मात्मज्ञानं प्राप्य येन च भूतानि
-चिदंशभूताः आत्मनि पुरुषे चेतने मयि च द्रक्ष्यसि। यदा भूतपृथग्भावमेकस्थं
-13।30 इति वक्ष्यति चाग्रे। अशेषेणेति पदेन प्रकृतिकार्यं देहादिकमपि
-तत्कारणे च द्रक्ष्यसि। तमात्मानं वा मयि परब्रह्मणि
-मदंशभूतत्वात्समष्टिपुरुषस्य।
+॥4.35॥ ज्ञाने फलमाह यज्ज्ञात्वेति सार्द्धैस्त्रिभिः। यत्साङ्ख्ययोगयोरेकार्थरूपं सर्वं ब्रह्मात्मज्ञानं प्राप्य येन च भूतानि चिदंशभूताः आत्मनि पुरुषे चेतने मयि च द्रक्ष्यसि। यदा भूतपृथग्भावमेकस्थं 13।30 इति वक्ष्यति चाग्रे। अशेषेणेति पदेन प्रकृतिकार्यं देहादिकमपि तत्कारणे च द्रक्ष्यसि। तमात्मानं वा मयि परब्रह्मणि मदंशभूतत्वात्समष्टिपुरुषस्य।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥4.35॥ एवमुपदिष्टज्ञानेन मोहो न भवत्येवेत्याह यदिति। हे पाण्डव यत्
-उपदिष्टज्ञानात्मकं मत्स्वरूपं ज्ञात्वा पुनरेवं भूयः प्रश्नादिरूपं (मोहं)
-न यास्यसि न प्राप्स्यसि। अथो एतदनन्तरं मोहाभावानन्तरं येन ज्ञानेन भूतानि
-कारणरूपाणि जीवात्मकानि च अशेषेण जगद्रूपेण आत्मनि मयि आत्मरूपे मयि
-द्रक्ष्यसि।
+॥4.35॥ एवमुपदिष्टज्ञानेन मोहो न भवत्येवेत्याह यदिति। हे पाण्डव यत् उपदिष्टज्ञानात्मकं मत्स्वरूपं ज्ञात्वा पुनरेवं भूयः प्रश्नादिरूपं (मोहं) न यास्यसि न प्राप्स्यसि। अथो एतदनन्तरं मोहाभावानन्तरं येन ज्ञानेन भूतानि कारणरूपाणि जीवात्मकानि च अशेषेण जगद्रूपेण आत्मनि मयि आत्मरूपे मयि द्रक्ष्यसि।
 </details>
 </details>
 
@@ -893,10 +999,189 @@ Having gained the knowledge (to be imparted to thee) thou shalt not again fall i
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥4.35॥ ज्ञानफलमाह **यज्ज्ञात्वेतिसार्धैस्त्रिभिः।** यज्ज्ञानं ज्ञात्वा
-प्राप्य पुनर्बन्धुवधादिनिमित्तं मोहं न प्राप्स्यसि। तत्र हेतुः। येन
-ज्ञानेन भूतानि पितृपुत्रादीनि स्वाविद्यारचितानि स्वात्मन्येवाभेदेन
-द्रक्ष्यसि। अथो अनन्तरमात्मानं मयि परमात्मन्येवाभेदेन द्रक्ष्यसीत्यर्थः।
+॥4.35॥ ज्ञानफलमाह **यज्ज्ञात्वेतिसार्धैस्त्रिभिः।** यज्ज्ञानं ज्ञात्वा प्राप्य पुनर्बन्धुवधादिनिमित्तं मोहं न प्राप्स्यसि। तत्र हेतुः। येन ज्ञानेन भूतानि पितृपुत्रादीनि स्वाविद्यारचितानि स्वात्मन्येवाभेदेन द्रक्ष्यसि। अथो अनन्तरमात्मानं मयि परमात्मन्येवाभेदेन द्रक्ष्यसीत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/04_jnAna-yogaH_brahmArp/35_yajjnAtvA_na.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+ज्ञानस्य फलम् आह यज् ज्ञात्वेति सार्धैस् त्रिभिः । यज् ज्ञानं देहाद् अतिइक्त एवात्मेति लक्षणं ज्ञात्वैवं मोहम् अन्तः-करण-धर्मं न प्राप्स्यसि । येन च मोह-विगमेन स्वाभाविक-नित्य-सिद्धात्म-ज्ञान-लाभाद् अशेषाणि भूतानि मनुष्य-तिर्यग्-आदीन्य् आत्मनि जीवात्मन्य् उपाधित्वेन स्थितानि पृथग् द्रक्ष्यसि । अथो मयि परम-कारणे च कार्यत्वेन स्थितानि द्रक्ष्यसि ॥३५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+उक्त-ज्ञान-फलम् आह यद् इति । यज्-जीव-ज्ञान-पूर्वकं परमात्म-सम्बन्धि-ज्ञानं ज्ञात्वोपलभ्य पुनर् एवं बन्धु-वधादि-हेतुकं मोहं न यास्यसि । कथं न यास्यामीतिय् अत्राह येनेति । येन ज्ञानेन भूतानि देव-मानवादि-शरीराणि अशेषेण सामस्त्येन सर्वाणीत्य् अर्थः । आत्मनि स्व-स्वरूपे उपाधित्वेन स्थितानि तानि पृथग् द्रक्ष्यसि । अथो मयि सर्वेश्वरे सर्व-हेतौ कार्यत्वेन स्थितानि तानि द्रक्ष्यसीति । एतद् उक्तं भवति - देह-द्वय-विविक्ता जीवात्मानस् तेषां हरि-विमुखानां हरि-माययैव देहेषु दैहिक्तेषु च ममत्वानि रचितानि । हन्तृ-हन्तव्य-भावावभासश् च तयैव । शुद्ध-स्वरूपाणां न तत्-तत्-सम्बद्धः । परमात्मा खलु सर्वेश्वरः स्वाश्रितानां जीवानां तत्-तत्-कर्मानुगुणतया तत्-तद्-देहेन्द्रियाणि तत्-तद्-देह-यात्रां लोकान्तरेषु तत्-तत्-सुख-भोगांश् च सम्पादयत्य् उपासितस् तु मुक्तिम् इत्य् एव ज्ञानिनो न मोहावकाश इति ॥३५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/04_jnAna-yogaH_brahmArp/35_yajjnAtvA_na.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवंभूतमाहात्म्यस्य ज्ञानस्येहापि यत्फलं तद्दर्शयति-यदिति । यत्तत्त्वदर्शिभिरुपदिष्टं ज्ञानं ज्ञात्वा सम्यगवधार्य पुनर्मोहमन्तःकरणविभ्रमम्, एवं यथा यानेव हत्वा न जिजीविषामः, इत्याद्युक्तप्रकारेण न यास्यसि प्राप्स्यसि । कुतस्तत्राह-येन ज्ञानेन भूतानि बन्धुसुहृदादीनि, अशेषेण देवमनुष्यतिर्यगन्तानि सर्वाणि आत्मनि त्वंपदार्थे द्रक्ष्यसि आत्मतुल्यतया ज्ञास्यसि । वैषम्यं तु प्रकृतिकार्यशरीरनिष्ठम्, आत्मा तु ज्ञानस्वरूपत्वेन सर्वत्र देहेषु सम एवातो न मत्तः कश्चिद्विलक्षणोऽस्तीति निश्चेष्यसीत्यर्थः। अथोऽनन्तरं मयि सर्वात्मनि तत्पदार्थे वासुदेवे भगवति सर्वाणि भूतान्यशेषेण द्रक्ष्यसि, आत्मनां सर्वेषां मदात्मकत्वमदधीनत्वमद्व्याप्यत्वमदाधेयत्वादिना बन्धे मोक्षे च मत्तोऽन्यत्रावस्थित्यभावादित्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(यज् ज्ञात्वा न पुनर् मोहम् एवं यास्यसि पाण्डव । येन भूतान्य् अशेषेण द्रक्ष्यस्य् आत्मन्य् अथो मयि ॥ )
+
+यद् इति । यज् ज्ञात्वाधिगम्य पूर्ववन् मोहं न यास्यसि ।
+
+येन ज्ञानेन भूता(न्य् अशेषेण) कार्त्स्येन द्रक्ष्यस्य् आत्मन्य् अथो मयि परमेश्वरे । यथा समुद्रे सर्वा आपः प्रविश्यैकीभवन्ति तथात्मनि सर्वा(दि)कारणे सर्वो ऽयं प्रपञ्चः प्रविश्यैकीभवतीत्य् अर्थः । कार्यकारणयोर्
+
+१. तथा एवा ये तदक्षरभविदित्वा गार्ग्यस्मल्लोकेतुहोति ---व २. वकूनि ---व ३. निमित्तं ---व तत्पुनरात्मज्ञानमित्तं विजाभीहित्युपदीशति ---व ४. तर्दिति ---व ५. त जानीहि ---व ६. परिप्रश्नः किमात्मतत्व वा विधा ---व ७. जानिनोपि ---व ८. केचिरादत्त्वदर्शितो ---व ९. विशेषयन्ति ---व १०. साक्षात्कृतात्मसत्त्वा --व साक्षात्कृतात्मसतत्त्वा ---ल ११. कीद्वशन्तेज्ञानमिति ---व १२. यज्ञ्ज्ञात्वाधिगम्य ---व १३. ज्ञायेठभूजाकार्त्स्येन द्रव्यस्यात्मन्यथो अपि परमेश्वरो ---व १४. ... अपि ... ---ल १५. सर्गेय प्रयञ्चः ---व
+
+अभेदात् सुवर्णरुचकादिवत् । ईदृशं ज्ञानम् अपरे उपदेक्ष्यन्तीति ॥ ३५ ॥
+
+ज्ञानम् आहात्म्यम् अधुना कथ्यते ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+यत्ज्ञात्वा-यत्तत्त्वदर्शिभिःउपदिष्टं/मयावक्ष्यमाणं
+
+ज्ञात्वा-प्राप्य
+
+मोहं-बन्धुवधादिनिमित्तंभ्रमम्
+
+नयास्यसि-नप्राप्स्यसि,त्वंअहंइतिमिथ्याज्ञानंत्यक्ष्यसि
+
+पाण्डव!-यथाअहंपाण्डुपुत्रः,एतेमदीयाइतिअहङ्कारममकाराभ्यांमुक्तःभविष्यसि
+
+येन-येनज्ञानेन
+
+सर्वाणि
+
+भूतानि-बन्धुसुहृदादीनि
+
+अशेषेण-सर्वात्मकत्वरूपेण
+
+आत्मनि-त्वंपदार्थे
+
+द्रक्ष्यसि-आत्मतुल्यतयाज्ञास्यसि।अभेदेनद्रक्ष्यसि
+
+अथो-अनन्तरम्
+
+मयि-सर्वात्मनि,तत्पदार्थे
+
+सर्वाणिभूतानि
+
+अशेषेणद्रक्ष्यसि-अधिष्ठानातिरेकेणज्ञास्यसि।मयिसमष्टिरूपेणपश्यसि।
+
+_నన్దిని_
+
+ఉపదిష్టజ్ఞానంఫలవంతంకావాలంటే-
+
+గురువులుసమ్యగ్దర్శులైఉండవలెను.అనగా,సమ్యగ్దర్శనంలేనివారిఉపదేశానికి
+
+కార్యక్షమత ఉండదు.
+
+యత్జ్ఞాత్వానపునర్మోహమేవంయాస్యసిపాణ్డవ! ,
+
+యేనభూతాన్యశేషేణద్రక్ష్యస్యాత్మన్యథోమయి.
+
+స్థూలార్థము-
+
+ఉపనిషత్తులుచెప్పినజీవబ్రహ్మైక్యాన్నిఅనుభవంలోకితీర్చుకునేందుకు-
+
+ఈవిధంగామళ్ళీమోహంలోపడకుండాఉండేందుకుఅటువంటిగురువులఉపదేశంతోపుట్టినజ్ఞానాన్నినీవుపొందుము.
+
+వారిఉపదేశంతో,
+
+ఈప్రాణులన్నీ-నీలోనూమరియు
+
+నాలోకూడానూఉన్నాయనిగ్రహించగలవు.
+
+You will be able to see all the beings in the Self and Me.
+
+You will no longer be deluded once again by grasping that knowledge -
+
+You will realise the identity of Self and God.
+
+యత్జ్ఞాత్వా-ఏజ్ఞానాన్నిపొంది
+
+పునః-మళ్ళీ
+
+మోహమ్-మోహమును(ఏకంలోఅనేకాన్ని)
+
+నయాస్యసి-పొందవో
+
+......
+
+యేన-దేనిచేత
+
+అశేషేణ-పూర్తిగా
+
+భూతాని-అన్నిభూతాలనూ
+
+......
+
+ఆత్మనిఅథోమయి-నీలోమరియునాలో(ఆత్మ,పరమాత్మలలో)
+
+ద్రక్ష్యసి-చూడగలవో
+
+यत्ज्ञात्वाయత్జ్ఞాత్వా-అనిసద్గురువుచేసినఉపదేశంవల్లకలిగేజ్ఞానంయొక్క
+
+ఫలాన్నిభగవంతుడుచెపుతున్నాడు..
+
+బ్రహ్మవేత్తలుప్రసన్నులైతే,వారిచేతఉపదిష్టమైనజ్ఞానాన్నిగనుకనీవుతదేక నిష్ఠతో
+
+ఉపాసిస్తే-మళ్ళీఇటువంటిమోహంలోపడవు.
+
+మోహంఅంటేరెండోదిలేని,అద్వితీయమైనఆత్మలో-అనేకత్వభ్రమ.
+
+నేను/నువ్వు,నేను/నావాళ్ళుమొదలైనమిథ్యాజ్ఞానాన్నివిడిచిపెట్టగలవు.
+
+ద్వైతజ్ఞానానికిహేతుభూతమైనభూతజాతమంతాకనబడుతూఉండగా-ఆత్మకు అద్వితీయత్వంఎలాసాధ్యంఅనేప్రశ్నకుयेनभूतान्यशेषेणయేనభూతాన్యశేషేణ..అనిజవాబు.
+
+आत्मैवेदंसर्वम्,'ఇదంతాఆత్మయే'అనియీవిధంగాఅన్నిభూతసమూహాలలోనూ
+
+ఆత్మనుమాత్రమేగ్రహించగలిగేసూక్ష్మబుద్ధియేజ్ఞానంతోకలుగుతుందో,
+
+బ్రహ్మాదిస్తంబపర్యంతమూ(పేద్దబ్రహ్మనుండి,చిన్నగడ్డిపరకవరకూ)అసంఖ్యాకంగాఉన్నభూతాలను"ఇదినేనే", "ఇదినేనే"అనిఈవిధంగానీనుండిఅభిన్నంగా
+
+చూడగలవు.
+
+మట్టికుండ,మట్టిచెంబుమొదలైనసర్వమూమృత్తిక(మట్టి)మాత్రమేననీ,
+
+గీసినచిత్రందానికిఅధిష్ఠానమైనగోడయేననీ,
+
+తరంగం/నురగ/బుడగలూసర్వమూయథార్థానికినీరేననీ,అదేవిధంగాభూతజాతంసర్వమూనీవేననిచూడగలవనిఅర్థము.
+
+ఐనప్పటికీ,బ్రహ్మ/ఆత్మఅనేభేదంఉండనేవున్నదికదా,అద్వైతసిద్ధిఎలా
+
+సంభవమూఅనే ప్రశ్నకు-अथोमयिఅథోమయిఅనిఉత్తరము.
+
+ఆభూతాలను-ప్రాణులనునీలోనూ,अथोమరియు,मयिనిర్విశేషపరబ్రహ్మనైన
+
+నాలోనూ చూడగలవు.
+
+లేదా
+
+నీకూ,నాకూకూడావున్నసర్వాత్మకత్వాన్నిగుర్తించి,రెండింటిలోనూఏకత్వమునుచూచెదవు అనిఅర్థము;దీనికిఆధారము-तत्त्वमासिతత్త్వమసిఅనేమహావాక్యశ్రుతి.
+
+అథవా
+
+సర్వభూతాత్మకమైనఆత్మనుచూసి,ఆనిర్విశేషఆత్మను-సర్వాధిష్ఠమైననాలోఅనగాపరబ్రహ్మలోచూడగలవు.
+
+బ్రహ్మకుభిన్నంకానిఆత్మనుచూడగలవు,ఇతిభావః...mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+तादृशतत्त्वज्ञानस्यैव प्रशंसा करोति । मोक्षसाधनभूतं यद्रहस्यं वर्तते तदेव ज्ञात्वा विज्ञाय पुनर्भूय एव मोहं कथमहमिमान् हन्याम् इत्यादिरूपं मोहं न यास्यसि न प्राप्स्यसि । तादृशतत्त्वज्ञाने जाते भवत एतादृशो मोह एव नोत्पद्येत । किञ्च हे पाण्डव अर्जुन येन तादृशेन ज्ञानेन भूतानि सर्वाण्यपि प्राणिजातान्यशेषेण कृत्स्नशः आत्मनि स्वस्मिन्नेव द्रक्ष्यसि साक्षात्करिष्यसि । अथोऽनन्तरं मय्यपि परमात्मनि तत्सर्वं साक्षात्करिष्यसि । यत्र यत्र च दृशं प्रहिणोति तत्र तत्र परिपश्यति स त्वाम् । यच्च यच्च नयनाभिमुखं सत् सर्वमेव भवतः खलु रूपम् । इति शरणगीता ज्ञानिनस्सर्वत्र शिवदर्शनं निरूपयति । शिवप्रसादे सति योगभाजः सर्वं शिवात्मकतया विभाति । इति श्रीरेणुकाचार्याः शिवयोगिनः सर्वशिवात्मकत्वमुपपादयन्ति ॥
+</details>
 
 </details>
 
@@ -932,20 +1217,45 @@ Having gained the knowledge (to be imparted to thee) thou shalt not again fall i
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.35 यत् which; ज्ञात्वा having known; न not; पुनः again; मोहम्
-delusion; एवम् thus; यास्यसि will get; पाण्डव O Pandava; येन by this;
-भूतानि beings; अशेषेण all; द्रक्ष्यसि (thou) shalt see; आत्मनि in (thy)
-Self; अथो also; मयि in Me.Commentary That; the knowledge of the Self mentioned in the previous verse; that is to be learnt from the Brahmanishtha Guru through prostration; estioning and service. When you acire this knowledge you will not be again subject to confusion or error. You will behold that underlying basic unity. You will behold or directly cognise through internal experience or intuition that all beings from the Creator down to a blade of grass exist in your own Self and also in Me. (Cf.IX.15XVIII.20)
+4.35 यत् which; ज्ञात्वा having known; न not; पुनः again; मोहम् delusion; एवम् thus; यास्यसि will get; पाण्डव O Pandava; येन by this; भूतानि beings; अशेषेण all; द्रक्ष्यसि (thou) shalt see; आत्मनि in (thy) Self; अथो also; मयि in Me.Commentary That; the knowledge of the Self mentioned in the previous verse; that is to be learnt from the Brahmanishtha Guru through prostration; estioning and service. When you acire this knowledge you will not be again subject to confusion or error. You will behold that underlying basic unity. You will behold or directly cognise through internal experience or intuition that all beings from the Creator down to a blade of grass exist in your own Self and also in Me. (Cf.IX.15XVIII.20)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Acquiring which, O son of Pāṇḍu, you will no more be thus deluded; by which you will see all creatures in yourself and then in Me.
+
+The fruit of knowledge is being stated: Acquiring which etc. Acquiring, attaining, which knowledge you will no more get deluded on account of the destruction etc. of relatives and so forth. The reason is being stated: By which knowledge you will see all creatures, fathers and sons, the creations of your own ignorance, in yourself, as identical with you. And then see yourself in Me, the supreme Self, as identical with Me.
 </details>
 
 <details><summary>Telang</summary>
 
 Having learnt that, O son of Pându! you will not again fall thus into delusion; and by means of it, you will see all beings, without exception, first in yourself, and then in me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(4.35–36)*
+
+They who are possessed of knowledge and can see the truth, will teach thee that knowledge, knowing which, O son of Pandu, thou wilt not again come by such delusion, and by which thou wilt see the endless creatures (of the universe) in thyself (first) and then in me. Even if thou be the greatest sinner among all that are sinful, thou shalt yet cross over all transgressions by the raft of knowledge.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Knowing which, thou shalt not, O Pândava, again get deluded like this, and by which thou shalt see the whole of creation in (thy) Self and in Me.
+
+> *Note:* Which: the knowledge referred to in the preceding sloka to be learnt from the Guru.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And having known this, thou shalt not again fall into this confusion, O Pândava; for by this thou wilt see all beings without exception in the SELF, and thus in Me.(35)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And having known this, thou shalt not again fall into this confusion, O Pâṇḍava; for by this thou wilt see all beings without exception in the SELF, and thus in Me. (35)
+
+**यत्** that; **ज्ञात्वा** having known; **न** not; **पुनः** again; **मोहम्** delusion; **एवं** thus; **यास्यसि** ( thou shalt go; **पांडव** O Pâṇḍava; **येन** by this; **भूतानि** creatures; **अ-शेषेण** (by) without-remainder; **द्रक्ष्यसि** (thou) shalt see; **आत्माने** in the self ; **अथो** that is; **मयि** in me.
 </details>
 </details>
 
@@ -956,68 +1266,36 @@ Having learnt that, O son of Pându! you will not again fall thus into delusion;
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।4.35।। जिस- (तत्त्वज्ञान-) का अनुभव करनेके बाद तू फिर इस प्रकार मोहको
-नहीं प्राप्त होगा, और हे अर्जुन ! जिस- (तत्त्वज्ञान-) से तू सम्पूर्ण
-प्राणियोंको निःशेषभावसे पहले अपनेमें और उसके बाद मुझ सच्चिदानन्दघन
-परमात्मामें देखेगा।
+॥4.35॥ जिस- (तत्त्वज्ञान-) का अनुभव करनेके बाद तू फिर इस प्रकार मोहको नहीं प्राप्त होगा, और हे अर्जुन ! जिस- (तत्त्वज्ञान-) से तू सम्पूर्ण प्राणियोंको निःशेषभावसे पहले अपनेमें और उसके बाद मुझ सच्चिदानन्दघन परमात्मामें देखेगा।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।4.35।।***व्याख्या--*'यज्ज्ञात्वा न पुनर्मोहमेवं यास्यसि
-पाण्डव'--**पूर्वश्लोकमें भगवान्ने कहा कि वे महापुरुष तेरेको
-तत्त्वज्ञानका उपदेश देंगे; परन्तु उपदेश सुननेमात्रसे वास्तविक बोध
-अर्थात् स्वरूपका यथार्थ अनुभव नहीं होता--**'श्रुत्वाप्येनं वेद न चैव
-कश्चित्'** (गीता 2। 29) और वास्तविक बोधका वर्णन भी कोई कर नहीं सकता।
-कारण कि वास्तविक बोध करण-निरपेक्ष है अर्थात् मन, वाणी आदिसे परे है। अतः
-वास्तविक बोध स्वयंके द्वारा ही स्वयंको होता है और यह तब होता है, जब
-मनुष्य अपने विवेक (जड-चेतनके भेदका ज्ञान) को महत्त्व देता है। विवेकको
-महत्त्व देनेसे जब अविवेक सर्वथा मिट जाता है, तब वह विवेक ही वास्तविक
-बोधमें परिणत हो जाता है और जडतासे सर्वथा सम्बन्ध-विच्छेद करा देता है।
-वास्तविक बोध होनेपर फिर कभी मोह नहीं होता। गीताके पहले अध्यायमें अर्जुनका
-मोह प्रकट होता है कि युद्धमें सभी कुटुम्बी, सगे-सम्बन्धी लोग मर जायँगे
-तो उन्हें पिण्ड और जल देनेवाला कौन होगा; पिण्ड और जल न देनेसे वे
-नरकोंमें गिर जायँगे। जो जीवित रह जायँगे, उन स्त्रियोंका और बच्चोंका
-निर्वाह और पालन कैसे होगा; आदि-आदि। तत्त्वज्ञान होनेके बाद ऐसा मोह नहीं
-रहता। बोध होनेपर जब संसारसे मैं-मेरेपनका सम्बन्ध नहीं रहता, तब पुनः मोह
-होनेका प्रश्न ही नहीं रहता।
+॥4.35॥***व्याख्या--*'यज्ज्ञात्वा न पुनर्मोहमेवं यास्यसि पाण्डव'--**पूर्वश्लोकमें भगवान्ने कहा कि वे महापुरुष तेरेको तत्त्वज्ञानका उपदेश देंगे; परन्तु उपदेश सुननेमात्रसे वास्तविक बोध अर्थात् स्वरूपका यथार्थ अनुभव नहीं होता--**'श्रुत्वाप्येनं वेद न चैव कश्चित्'** (गीता 2। 29) और वास्तविक बोधका वर्णन भी कोई कर नहीं सकता। कारण कि वास्तविक बोध करण-निरपेक्ष है अर्थात् मन, वाणी आदिसे परे है। अतः वास्तविक बोध स्वयंके द्वारा ही स्वयंको होता है और यह तब होता है, जब मनुष्य अपने विवेक (जड-चेतनके भेदका ज्ञान) को महत्त्व देता है। विवेकको महत्त्व देनेसे जब अविवेक सर्वथा मिट जाता है, तब वह विवेक ही वास्तविक बोधमें परिणत हो जाता है और जडतासे सर्वथा सम्बन्ध-विच्छेद करा देता है। वास्तविक बोध होनेपर फिर कभी मोह नहीं होता। गीताके पहले अध्यायमें अर्जुनका मोह प्रकट होता है कि युद्धमें सभी कुटुम्बी, सगे-सम्बन्धी लोग मर जायँगे तो उन्हें पिण्ड और जल देनेवाला कौन होगा; पिण्ड और जल न देनेसे वे नरकोंमें गिर जायँगे। जो जीवित रह जायँगे, उन स्त्रियोंका और बच्चोंका निर्वाह और पालन कैसे होगा; आदि-आदि। तत्त्वज्ञान होनेके बाद ऐसा मोह नहीं रहता। बोध होनेपर जब संसारसे मैं-मेरेपनका सम्बन्ध नहीं रहता, तब पुनः मोह होनेका प्रश्न ही नहीं रहता।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।4.35।। इस प्रकरण के संदर्भ किसी के मन में यह शंका उठ सकती है कि इतना
-अधिक परिश्रम करके ज्ञान प्राप्त किया जा सकता है परन्तु हो सकता है कि
-मृत्यु के पश्चात् फिर हम उसी अज्ञान अवस्था को पुन प्राप्त हो जायें। अपने
-एक ही जीवन में हम अनेक प्रकार के ज्ञान प्राप्त करते हैं लेकिन सब का ही
-हमें स्मरण नहीं रहता। इसी प्रकार आत्मज्ञान को भी प्राप्त करके यदि उसका
-विस्मरण हो जाता है तब तो वास्तव में बड़ी ही हानि होगी। इस प्रकार की शंका
-का निवारण करते हुए भगवान् श्रीकृष्ण निश्चयपूर्वक कहते हैं इसे जानकर पुन
-तुम मोह को प्राप्त नहीं होगे। किसी कट्टरवादी की अत्युत्साही शैली की
-भाँति प्रतीत होने वाला यह कथन है तथापि विचार की प्रारम्भिक अवस्था में
-इसे इसी रूप में स्वीकार किया जाना चाहिये। सभी आचार्य इस विषय पर एकमत हैं
-और चूँकि अपनी पीढ़ी की वंचना करने में उनका कोई स्वार्थ नहीं हो सकता
-इसलिये उनके मत को विश्वासपूर्वक स्वीकार करने में ही बुद्धिमानी है। इस
-श्रद्धा की आवश्यकता तब तक ही है जब तक हम स्वयं आत्मा का साक्षात् अनुभव
-नहीं कर लेते। वैवाहिक जीवन का आनन्द एक बालक नहीं समझ सकता। इसी प्रकार
-अज्ञान अव्ास्था में शोक मोह से ग्रस्त हम लोग भी देशकालातीत आत्मतत्त्व की
-अनुभूति के आनन्द को नहीं समझ सकते। गुरु चाहे जितना ही वर्णन क्यों न करें
-परन्तु आन्तरिक परिपक्वता प्राप्त किए बिना उनके वाक्यों के लक्ष्यार्थ को
-हम यथार्थरूप में ग्रहण नहीं कर सकेंगे। आत्मानुभूति का लक्षण बताते हुए
-श्रीकृष्ण कहते हैं आत्मा की पहचान होने पर बाह्य विषयों भावनाओं एवं
-विचारों की सम्पूर्ण सृष्टि आत्मा में ही प्रतीत होगी और वह आत्मा ही
-श्रीकृष्ण परमात्मा का स्वरूप है। एक बार समुद्र की पहचान हो जाने पर उस
-मनुष्य के लिए सम्पूर्ण लहरें समुद्ररूप ही हो जाती हैं। पूर्व श्लोकों में
-वर्णित ज्ञान के साक्षात्कार के लक्षण इस श्लोक में बताये गये हैं। यहाँ
-स्पष्ट हो जाता हैं कि शिष्य को गुरु के सानिध्य की आवश्यकता तभी तक रहती
-है जब तक वह समस्त सृष्टि को परमात्मा से अभिन्न आत्मस्वरूप में अनुभव नहीं
-कर लेता। इस ज्ञान का महात्म्य देखिये कि
+॥4.35॥ इस प्रकरण के संदर्भ किसी के मन में यह शंका उठ सकती है कि इतना अधिक परिश्रम करके ज्ञान प्राप्त किया जा सकता है परन्तु हो सकता है कि मृत्यु के पश्चात् फिर हम उसी अज्ञान अवस्था को पुन प्राप्त हो जायें। अपने एक ही जीवन में हम अनेक प्रकार के ज्ञान प्राप्त करते हैं लेकिन सब का ही हमें स्मरण नहीं रहता। इसी प्रकार आत्मज्ञान को भी प्राप्त करके यदि उसका विस्मरण हो जाता है तब तो वास्तव में बड़ी ही हानि होगी। इस प्रकार की शंका का निवारण करते हुए भगवान् श्रीकृष्ण निश्चयपूर्वक कहते हैं इसे जानकर पुन तुम मोह को प्राप्त नहीं होगे। किसी कट्टरवादी की अत्युत्साही शैली की भाँति प्रतीत होने वाला यह कथन है तथापि विचार की प्रारम्भिक अवस्था में इसे इसी रूप में स्वीकार किया जाना चाहिये। सभी आचार्य इस विषय पर एकमत हैं और चूँकि अपनी पीढ़ी की वंचना करने में उनका कोई स्वार्थ नहीं हो सकता इसलिये उनके मत को विश्वासपूर्वक स्वीकार करने में ही बुद्धिमानी है। इस श्रद्धा की आवश्यकता तब तक ही है जब तक हम स्वयं आत्मा का साक्षात् अनुभव नहीं कर लेते। वैवाहिक जीवन का आनन्द एक बालक नहीं समझ सकता। इसी प्रकार अज्ञान अव्ास्था में शोक मोह से ग्रस्त हम लोग भी देशकालातीत आत्मतत्त्व की अनुभूति के आनन्द को नहीं समझ सकते। गुरु चाहे जितना ही वर्णन क्यों न करें परन्तु आन्तरिक परिपक्वता प्राप्त किए बिना उनके वाक्यों के लक्ष्यार्थ को हम यथार्थरूप में ग्रहण नहीं कर सकेंगे। आत्मानुभूति का लक्षण बताते हुए श्रीकृष्ण कहते हैं आत्मा की पहचान होने पर बाह्य विषयों भावनाओं एवं विचारों की सम्पूर्ण सृष्टि आत्मा में ही प्रतीत होगी और वह आत्मा ही श्रीकृष्ण परमात्मा का स्वरूप है। एक बार समुद्र की पहचान हो जाने पर उस मनुष्य के लिए सम्पूर्ण लहरें समुद्ररूप ही हो जाती हैं। पूर्व श्लोकों में वर्णित ज्ञान के साक्षात्कार के लक्षण इस श्लोक में बताये गये हैं। यहाँ स्पष्ट हो जाता हैं कि शिष्य को गुरु के सानिध्य की आवश्यकता तभी तक रहती है जब तक वह समस्त सृष्टि को परमात्मा से अभिन्न आत्मस्वरूप में अनुभव नहीं कर लेता। इस ज्ञान का महात्म्य देखिये कि
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।4.35।। जिसको जानकर तुम पुन इस प्रकार मोह को नहीं प्राप्त होगे, और हे
-पाण्डव ! जिसके द्वारा तुम भूतमात्र को अपने आत्मस्वरूप में तथा मुझमें भी
-देखोगे।।
+॥4.35॥ जिसको जानकर तुम पुन इस प्रकार मोह को नहीं प्राप्त होगे, और हे पाण्डव ! जिसके द्वारा तुम भूतमात्र को अपने आत्मस्वरूप में तथा मुझमें भी देखोगे॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जिसको जानकर फिर तू इस प्रकार मोहको नहीं प्राप्त होगा तथा हे अर्जुन! जिस ज्ञानके द्वारा तू सम्पूर्ण भूतोंको निःशेषभावसे पहले अपनेमें[७] और पीछे मुझ सच्चिदानन्दघन परमात्मामें देखेगा[१]॥३५॥
+
+[१]:सम्पूर्ण भूतोंको सच्चिदानन्दघन परमात्मामें देखना पूर्वोक्त आत्मदर्शनरूप स्थितिका फल है; इसीको परमपदकी प्राप्ति, निर्वाण-ब्रह्मकी प्राप्ति और परमात्मामें प्रविष्ट हो जाना भी कहते हैं।
+
+[७]:महापुरुषोंसे परमात्माके तत्त्वज्ञानका उपदेश पाकर आत्माको सर्वव्यापी, अनन्तस्वरूप समझना तथा समस्त प्राणियोंमें भेदबुद्धिका अभाव होकर सर्वत्र आत्मभाव हो जाना—अर्थात् जैसे स्वप्नसे जागा हुआ मनुष्य स्वप्नके जगत्को अपने अन्तर्गत स्मृतिमात्र देखता है, वास्तवमें अपनेसे भिन्न अन्य किसीकी सत्ता नहीं देखता, उसी प्रकार समस्त जगत्को अपनेसे अभिन्न और अपने अन्तर्गत समझना सम्पूर्ण भूतोंको निःशेषतासे आत्माके अन्तर्गत देखना है (गीता ६।२९)।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥4.35॥ हे पाण्डव, उस ज्ञान में, जिसे जान लेने पर तुम फिर से मोहित नहीं होगे, और अशेष सभी जीवों को तुम अपने में अन्यथा मुझ मे देखोगे ॥
 </details>
 </details>
 

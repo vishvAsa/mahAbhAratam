@@ -16,7 +16,7 @@ title = "09 अथ चित्तम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/12_bhakti-yogaH/09_atha_chittam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अथ चित्तं समाधातुं न शक्नोषि मयि स्थिरम्।  
 अभ्यासयोगेन ततो मामिच्छाप्तुं धनञ्जय॥12.9॥
@@ -39,6 +39,7 @@ title = "09 अथ चित्तम्"
 ॥12.9॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥12.9॥ अथ शब्दादि-विषय-वासनाकृष्ट-चेतसो ऽत्यन्तादृष्ट-पूर्वे त्वयि  
@@ -51,10 +52,10 @@ title = "09 अथ चित्तम्"
 **ततो ऽभ्यास-योगेन माम् आप्तुम् इच्छ।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Now, if you are unable to focus your mind immediately on Me in deep meditation, then seek to reach Me by the 'practice of repetition
-(Abhyasa Yoga)'.
+Now, if you are unable to focus your mind immediately on Me in deep meditation, then seek to reach Me by the 'practice of repetition (Abhyasa Yoga)'.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -76,10 +77,10 @@ Now, if you are unable to focus your mind immediately on Me in deep meditation, 
 **स्थिरं** चित्त-समाधानं लब्ध्वा **मां प्राप्तुम् इच्छ**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-By the repeated practice of remembrance full of immense love, concentrate your mind on Me the ocean of manifold attributes innate to Me like, beauty, affability, friendliness, affection,
-compassion, sweetness, majesty, magnanimity, heroism, valour, might, omniscience, freedom from wants, unfailing resolves, sovereignty over all, being the cause of all etc., and being antagonistic to all that is evil. All these attributes are of unlimited excellence in the Supreme Person.
+By the repeated practice of remembrance full of immense love, concentrate your mind on Me the ocean of manifold attributes innate to Me like, beauty, affability, friendliness, affection, compassion, sweetness, majesty, magnanimity, heroism, valour, might, omniscience, freedom from wants, unfailing resolves, sovereignty over all, being the cause of all etc., and being antagonistic to all that is evil. All these attributes are of unlimited excellence in the Supreme Person.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -110,6 +111,14 @@ compassion, sweetness, majesty, magnanimity, heroism, valour, might, omniscience
 <details><summary>Govindacharya</summary>
 
 'If, to firmly plant in me the mind, thou art unable, then by means of practice, seek, Dhanañjaya! to reach Me.'
+
+If, at once, to steadily keep the mind in me, thou findest not possible, then ceaselessly endeavour by discipline to so fix it in Me,—Me, the natural boundless Ocean of all the exalted countless glorious Attributes, such as Beauty, Compassion and Condescension, Love and Clemency, Sweetness and Dignity and Bounty; Courage, Valour and Daring; Wisdom, Lorship of spiritual kingdom (satya-kāmatva),[^gov_12_9_1] Lordship of secular kingdom (satya-sankalpatva),[^gov_12_9_2] Godship and Cause-ship of all things;—Me, the Antithesis (or Antidote) of all vice.
+
+[^gov_12_9_1]: Līla-vibhūtimatvam (Vide Śrutaprakāśikāchārya's commentary on Śaraṇāgati-gadya).
+
+[^gov_12_9_2]: Supreme Love is Intense Love resulting in God-vision =pārām bhaktim.
+
+Practice or effort is that of constant loving remembrance of Me. By this means, steadiness of mind is attained, and then thou mayst seek to reach Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -398,6 +407,11 @@ is told as अभ्यास and वैराग्य.
 स्थिरं चित्तसमाधानं लब्ध्वा – It is not mere अभ्यास which leads to the goal but through equanimity of  
 mind or चित्तसमाधान only is confirmed by this.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+” O Dhananjaya! (Arjuna, who conquered all the wealth) If you cannot focus your mind firmly on Me in deep meditation, then try to reach Me by the practice of repetitive chanting (chanting My Holy Names and activities, with immense love, constantly thinking of all My KalyaaNa-GuNa-s – KaaruNya, Vaatsalya, SauSiilya, Sauhaardha, Saulabhya, MaaDhurya, Gaambhiirya, Audhaarya, Jnaana, Bala, AiSvarya, Viirya, Sakthi, etc..,).
+</details>
 </details>
 
 </div>
@@ -407,7 +421,7 @@ mind or चित्तसमाधान only is confirmed by this.
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥12.9॥ --,**अथ** एवं यथा अवोचं तथा **मयि चित्तं समाधातुं** स्थापयितुं **स्थिरम्** अचलं **न शक्नोषि** चेत्; 
+॥12.9॥ --,**अथ** एवं यथा अवोचं तथा **मयि चित्तं समाधातुं** स्थापयितुं **स्थिरम्** अचलं **न शक्नोषि** चेत्;
 
 **ततः** पश्चात् **अभ्यास-योगेन;** चित्तस्य  
 एकस्मिन् आलम्बने सर्वतः समाहृत्य पुनः पुनः स्थापनम् अभ्यासः;  
@@ -415,87 +429,57 @@ mind or चित्तसमाधान only is confirmed by this.
 तेन अभ्यास-योगेन **मां** विश्वरूपम् **इच्छ** प्रार्थयस्व  
 **आप्तुं** प्राप्तुं  
 हे **धनं-जय**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.9॥ --,**अथ** एवं यथा अवोचं तथा **मयि चित्तं समाधातुं** स्थापयितुं **स्थिरम्** अचलं **न शक्नोषि** चेत्; 
-
-**ततः** पश्चात् **अभ्यासयोगेन;** चित्तस्य एकस्मिन् आलम्बने सर्वतः समाहृत्य पुनः पुनः स्थापनम् अभ्यासः;  
-तत्पूर्वको योगः समाधान-लक्षणः,  
-तेन अभ्यासयोगेन **मां** विश्वरूपम् **इच्छ** प्रार्थयस्व  
-**आप्तुं** प्राप्तुं  
-हे **धनंजय**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-12.9 Atha, if, however; na saknosi, you are unable; samadhatum, to
-establish, in this way as I have described; cittam, the mind; sthiram,
-steadily, unwaveringly; mayi, on Me; tatah, then; O Dhananjaya, iccha,
-seek, pray; aptum, to attain; mam, Me, as the Cosmic person;
-abhyasa-yogena, through the Yoga of Practice. Practice consists in
-repeatedly fixing the mind on a single object by withdrawing it from
-everything else. The yoga following from this, and consisting in
-concentration of the mind, is abhyasa-yoga.
+12.9 Atha, if, however; na saknosi, you are unable; samadhatum, to establish, in this way as I have described; cittam, the mind; sthiram, steadily, unwaveringly; mayi, on Me; tatah, then; O Dhananjaya, iccha, seek, pray; aptum, to attain; mam, Me, as the Cosmic person; abhyasa-yogena, through the Yoga of Practice. Practice consists in repeatedly fixing the mind on a single object by withdrawing it from everything else. The yoga following from this, and consisting in concentration of the mind, is abhyasa-yoga.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.9॥ यदि इस प्रकार यानी जैसे मैंने बतलाया है उस प्रकार तू मुझमें
-चित्तको अचल स्थापित नहीं कर सकता; तो फिर हे धनंजय तू अभ्यासयोगके द्वारा
--- चित्तको सब ओरसे खींचकर बारंबार एक अवलम्बनमें लगानेका नाम अभ्यास है
-उससे युक्त जो समाधानरूप योग है; ऐसे अभ्यासयोगके द्वारा -- मुझ --
-विश्वरूप परमेश्वरको प्राप्त करनेकी इच्छा कर।
+॥12.9॥ यदि इस प्रकार यानी जैसे मैंने बतलाया है उस प्रकार तू मुझमें चित्तको अचल स्थापित नहीं कर सकता; तो फिर हे धनंजय तू अभ्यासयोगके द्वारा -- चित्तको सब ओरसे खींचकर बारंबार एक अवलम्बनमें लगानेका नाम अभ्यास है उससे युक्त जो समाधानरूप योग है; ऐसे अभ्यासयोगके द्वारा -- मुझ -- विश्वरूप परमेश्वरको प्राप्त करनेकी इच्छा कर।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.9॥ मत-प्रदर्शन-पूर्वकं भगवत्-प्राप्ताव् उपायान्तरम् आह -- **अथेत्यादिना।**
-एकम् आलम्बनं स्थूलं प्रतिमादि समाधानं ततो ऽभ्यन्तरे विश्वरूपे
-चित्तैकाग्र्यम्।
+॥12.9॥ मत-प्रदर्शन-पूर्वकं भगवत्-प्राप्ताव् उपायान्तरम् आह -- **अथेत्यादिना।** एकम् आलम्बनं स्थूलं प्रतिमादि समाधानं ततो ऽभ्यन्तरे विश्वरूपे चित्तैकाग्र्यम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नाऩ् ऎव्वाऱु कूऱिऩेऩो अव्वाऱु ऎऩ्ऩिडत्तिल् सित्तत्तै स्तिरमाग निलैक्कच् चॆय्य उऩ्ऩाल् मुडियविल्लै ऎऩिल् अदऩ् पिऱगु हे तऩञ्जय! अप्पियास योगत्ताल् अदावदु सित्तत्तै एदावदु ऒरु पऱ्ऱुक्कोट्टिल् निऱुत्ति मऱुबडियुम्, मऱुबडियुम् निऱुत्ति अप्यासत्तुडऩ् कूडिय समादाऩ लक्षणमाऩ योगमागिय अप्पियासत्ताल् विच्वरूबरागिय ऎऩ्ऩै अडैवदऱ्कुप् पिरार्त्तऩै सॆय्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥12.9॥ विश्व-रूप-धारणायामशक्तं प्रति प्राह -- **अथेति।** मयि विश्वेश्वरे
-अथ यदि चित्तं समाधातुं निवेशितुमचलं धारयितुं न शक्नोषि
-ततस् तर्ह्य् अभ्यास-योगेन चित्तस्यैकस्मिन्नाभ्यन्तरे बाह्ये वा
-प्रतिमादावालम्बने सर्वतः समाहृत्य  
-पुनः-पुनः-स्थापनम् अभ्यासस् तत्-पूर्वको योगः
-समाधान-लक्षणस् तेनाभ्यास-योगेन मां विश्वरूपमाप्तुं प्राप्तुम् इच्छ
-प्रार्थयस्व हे धनं-जय।
+॥12.9॥ विश्व-रूप-धारणायामशक्तं प्रति प्राह -- **अथेति।** मयि विश्वेश्वरे अथ यदि चित्तं समाधातुं निवेशितुमचलं धारयितुं न शक्नोषि ततस् तर्ह्य् अभ्यास-योगेन चित्तस्यैकस्मिन्नाभ्यन्तरे बाह्ये वा प्रतिमादावालम्बने सर्वतः समाहृत्य  
+पुनः-पुनः-स्थापनम् अभ्यासस् तत्-पूर्वको योगः समाधान-लक्षणस् तेनाभ्यास-योगेन मां विश्वरूपमाप्तुं प्राप्तुम् इच्छ प्रार्थयस्व हे धनं-जय।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥12.9॥ एतत्-कर्तुम् अशक्तस्य स्व-प्राप्ताव् उपायान्तरम् आह।  
-अथैवबुक्त-प्रकारेण
-मयि चित्तम् अचलं यथा स्यात् तथा समाधातुं स्थापयितुमसमर्थो ऽसि
-चेत्ततश्चित्तस्यैकस्मिन्नालम्बने आभ्यन्तरे बाह्ये वा प्रतिमादौ सर्वतः
-समाहृत्य पुनः पुनः स्थापनम् अभ्यासस्  
-तत्-पूर्वकोः योगः समाधान-लक्षणस् तेन मां
-विश्वरुपमाप्तुं प्राप्तुं इच्छ प्रार्थयस्व।  
-धनं-जयेति संबोधयन् यथा
-धनुर्-विद्याभ्यास-बलाद्राजभ्यो धनं भीष्मादिभ्यो गोधनं जाहृतवानसि
-तथाभ्यास-योगेन मामप्याहर्तुं योग्यो ऽसीति।
+अथैवबुक्त-प्रकारेण मयि चित्तम् अचलं यथा स्यात् तथा समाधातुं स्थापयितुमसमर्थो ऽसि चेत्ततश्चित्तस्यैकस्मिन्नालम्बने आभ्यन्तरे बाह्ये वा प्रतिमादौ सर्वतः समाहृत्य पुनः पुनः स्थापनम् अभ्यासस्  
+तत्-पूर्वकोः योगः समाधान-लक्षणस् तेन मां विश्वरुपमाप्तुं प्राप्तुं इच्छ प्रार्थयस्व।  
+धनं-जयेति संबोधयन् यथा धनुर्-विद्याभ्यास-बलाद्राजभ्यो धनं भीष्मादिभ्यो गोधनं जाहृतवानसि तथाभ्यास-योगेन मामप्याहर्तुं योग्यो ऽसीति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥12.9॥ इदानीं सगुण-ब्रह्म-ध्यानाशक्तानामशक्तितारतम्येन प्रथमं प्रतिमादौ
-बाह्ये भगवद्-ध्यानाभ्यासस् तद-शक्तौ भागवत-धर्मानुष्ठानं तदशक्तौ
-सर्व-कर्म-फल-त्याग इति त्रीणि साधनानि त्रिभिः श्लोकैर्विधत्ते --
-अथेत्यादिना।  
+॥12.9॥ इदानीं सगुण-ब्रह्म-ध्यानाशक्तानामशक्तितारतम्येन प्रथमं प्रतिमादौ बाह्ये भगवद्-ध्यानाभ्यासस् तद-शक्तौ भागवत-धर्मानुष्ठानं तदशक्तौ सर्व-कर्म-फल-त्याग इति त्रीणि साधनानि त्रिभिः श्लोकैर्विधत्ते -- अथेत्यादिना।  
 अथ पक्षान्तरे।  
-स्थिरं यथास्यात् तथा चित्तं समाधातुं
-स्थापयितुं मयि न शक्नोषि चेत् तत एकस्मिन् प्रतिमादावालम्बने सर्वतः
-समाहृत्य चेतसः पुनः पुनः स्थापनम् अभ्यासस् तत्-पूर्वको योगः
-समाधिस् तेनाभ्यास-योगेन मामाप्तुम् इच्छ यतस्व।  
-हे धनं-जय बहून् शत्रून् जित्वा
-धनम् आहृतवानसि राज-सूयाद्य्-अर्थम् एवं मनःशत्रुं जित्वा
-तत्त्व-ज्ञान-धनम् आहरिष्यसीति न तवाश्चर्यम् इति संबोधनार्थः।
+स्थिरं यथास्यात् तथा चित्तं समाधातुं स्थापयितुं मयि न शक्नोषि चेत् तत एकस्मिन् प्रतिमादावालम्बने सर्वतः समाहृत्य चेतसः पुनः पुनः स्थापनम् अभ्यासस् तत्-पूर्वको योगः समाधिस् तेनाभ्यास-योगेन मामाप्तुम् इच्छ यतस्व।  
+हे धनं-जय बहून् शत्रून् जित्वा धनम् आहृतवानसि राज-सूयाद्य्-अर्थम् एवं मनःशत्रुं जित्वा तत्त्व-ज्ञान-धनम् आहरिष्यसीति न तवाश्चर्यम् इति संबोधनार्थः।
 </details>
 
 <details><summary>रामरायः - ९</summary>
@@ -540,6 +524,8 @@ concentration of the mind, is abhyasa-yoga.
 <details><summary>Mahadeva Sastri</summary>
 
 If thou art unable to fix thy thought steadily on Me, then by yoga of constant practice do thou seek to reach Me, O Dhananjaya.
+
+If you cannot fix your thought on Me steadily in the manner I have mentioned, then seek thou to reach Me in the Universal Form, by yoga of constant practice (abhyâsa-yoga). Practice (abhyâsa) consists in withdrawing thought from all quarters and fixing it again and again on one particular object. ‘Abhyâsa-yoga’ means samâdhâna or steadfastness of mind acquired by such practice.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -571,6 +557,16 @@ If thou art unable to fix thy thought steadily on Me, then by yoga of constant p
 स एव योगः, तेनाभ्यास-योगेन विश्वरूप-धरं मामाप्तुम् इच्छ प्रार्थयेत्यर्थः ।  
 तत्राप्यशक्तश् चेत् मदर्थं कर्म कुर्वित्याह—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अथेति पक्षान्तरे । मयि स्थिरं निश्चलं यथा भवति तथा चित्तं स्थापयितुं न शक्नोषि चेत्, तदा अभ्याससयोगेन एकस्मिन्प्रतिमालम्बने चित्तस्य सर्वतः प्रत्याहृत्य पुनः पुनः स्थापनमभ्यासः, स एव योग उपायस्तेन स्थिरचित्तसमाधानं लब्ध्वा मां प्राप्तुमिच्छ अन्तर्ध्यातुं यतस्वेत्यर्थः ।  
+अभ्यासाशक्तौ भगवत्कथाश्रवणकीर्तनादिकं कार्यमित्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+मनोबुद्धिनिवेशने असमर्थश्चेत्तथाकरणे सुगमोपायं शृणु इति अभिप्रायेणाह । अथेति । हे धनंजय ! अथ यदि त्वं मयि सर्वात्मके स्थिरं निश्चलं चित्तं संकल्पाध्यवसायात्मकं अंतःकरणं समाधातुं सम्यक् आधातुं अवस्थापयितुं न शक्नोषि चेत् न समर्थो भवसि चेत् ततः तर्हि अभ्यासयोगेन अभ्यासस्य पुनः पुनः ममानुस्मरणलक्षणस्य योगः प्रत्ययावृत्तिः अभ्यासयोगः तेन मां सर्वात्मानं आप्तुं प्राप्तुं इच्छां कुरु । प्रयत्नं कुर्वित्यर्थः ।
 </details>
 </details>
 
@@ -592,6 +588,13 @@ If thou art unable to fix thy thought steadily on Me, then by yoga of constant p
 <details><summary>Subba Rau</summary>
 
 Or if thou canst not steadily fix thy mind on Me, seek then to reach Me by means of constant practice, O Dhananjaya.
+
+V. By means...........practice: of withdrawing the mind from other things and concentrating it on the Lord. (9.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु–** अथेति ॥ अथ मयि स्थिरम् अचञ्चलं यथा तथा समाधातुं स्थापयितुं न शक्नोषि चेत्, ततस् तर्हि, अभ्यासयोगेन विष्णुशास्त्र-श्रवणमननावृत्तिरूपोपायेन माम् आप्तुं ज्ञातुम् इच्छ निश्चेतुं प्रयतस्व ॥ ९ ॥
 </details>
 </details>
 
@@ -628,9 +631,7 @@ Or if thou canst not steadily fix thy mind on Me, seek then to reach Me by means
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥12.9॥ अथेति पक्षान्तरे। मुख्यकल्पासम्भवेऽनुकल्पमुपदिशति। चेन्मयि
-चित्तं स्थिरं समाधातुं न शक्तोऽसि अनिषिद्धो योगो न निष्पद्यते तर्हि
-अभ्यासयोगेन तत्स्थिरीकृत्य मामाप्तुमिच्छ।
+॥12.9॥ अथेति पक्षान्तरे। मुख्यकल्पासम्भवेऽनुकल्पमुपदिशति। चेन्मयि चित्तं स्थिरं समाधातुं न शक्तोऽसि अनिषिद्धो योगो न निष्पद्यते तर्हि अभ्यासयोगेन तत्स्थिरीकृत्य मामाप्तुमिच्छ।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -650,10 +651,44 @@ Or if thou canst not steadily fix thy mind on Me, seek then to reach Me by means
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥12.9॥ अत्राशक्तं प्रति सुगमोपायमाह **-- अथेति।** स्थिरं यथाभवत्येवं
-मयि चित्तं धारयितुं यदि शक्तो न भवसि तर्हि विक्षिप्तं चित्तं पुनः
-प्रत्याहृत्य ममानुस्मरणलक्षणो योगाभ्यासस्तेन मां प्राप्तुमिच्छ प्रयत्नं
-कुरु।
+॥12.9॥ अत्राशक्तं प्रति सुगमोपायमाह **-- अथेति।** स्थिरं यथाभवत्येवं मयि चित्तं धारयितुं यदि शक्तो न भवसि तर्हि विक्षिप्तं चित्तं पुनः प्रत्याहृत्य ममानुस्मरणलक्षणो योगाभ्यासस्तेन मां प्राप्तुमिच्छ प्रयत्नं कुरु।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/12_bhakti-yogaH/09_atha_chittam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+साक्षात् स्मरणासमर्थं प्रति तत्-प्राप्त्य्-उपायम् आह अथेति । अभ्यास-योगेनान्यत्रान्यत्र गतम् अपि मनः पुनः प्रत्याहृत्य मद्-रूप एव स्थापनम् अभ्यासः । स एव योगस् तेन । प्राकृतत्वाद् इति कुत्सित-रूप-रसादिषु चलन्त्या मनोनद्यास् तेषु चलनं निरुध्य अतिसुभद्रेषु मदीय-रूप-रसादिषु तच्-चलनं शनैः शनैः सम्पादयेत्य् अर्थः । हे धनञ्जयेति बहून् शत्रून् जित्वा धनम् आहृतवता त्वया मनो ऽपि जित्वा ध्यान-धनं ग्रहीतुं शक्यम् एवेति भावः ॥९॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ननु गङ्गेव येषां मनो-वृत्ति-रोधवती तेषां त्वत्-प्राप्तिस् त्वरया स्यान् मम तु तादृशी न तद्-वृत्तिस् ततः कथं सेति चेत् तत्राह अथेति । स्थिरं यथा स्यात् तथा मयि चित्तं सम्यग् अनायासेनाधातुम् अर्पयितुं न शक्नोषि चेत् ततो ऽभ्यास-योगेन माम् आप्तुम् इच्छ यतस्व । ततो ऽन्यत्र गतस्य मनसः प्रत्याहृत्य शनैः शनैर् मयि स्थापनम् अभ्यासस् तेन मनसि मत्-प्रवणे सति मत्-प्राप्तिः सुलभा स्याद् इति भावः ॥९॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/12_bhakti-yogaH/09_atha_chittam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+अत्राशक्तस्य सुकरोपायमाह--अथेति । अथ पक्षान्तरे । स्थिरं निश्चलं यथा स्यात्तथा मयि चित्तं समाधातुं यदि न शक्नोषि, ततोऽभ्यासयोगेन निरतिशयसौन्दर्यमाधुर्यलावण्यादिगुणनिधेर्मद्दिव्यमूर्तेः पुनः पुनश्चिन्तनेन मत्प्रियदिव्यनामस्तोत्रादिकीर्तनादिरूपेण वाऽभ्यासयोगेन मां प्राप्तुमिच्छ, हे धनंजय ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवं स्वभक्तियोगमुपदिश्य भगवान् तदशक्तौ पर्वभेदानपि कृपयोपशक्नोषि चेत् ततस्तर्हि अभ्यासयोगेन मयि चित्तनिवेशनाभ्यासरूपेण योगेन मामाप्तुं प्राप्तुमिच्छ प्रार्थय । भक्तो यदि तच्चित्तं परमात्मन्येव निधातुं न शक्नोति तदा तत्प्राप्तय एवाभ्यसेदिति भगवानत्रोपदिशति । भक्तः सर्वदा परमात्मसंयोगमेवापेक्षते यदि तदीया भक्तिः श्रद्धावती स्यात् । नो चेत्सः परमात्मने न रोचेत । निष्ठाविहीना भक्तिः इहपरसुखं न हि साधयति । शरणगीता निष्ठाविहीनस्य भक्तिं श्रद्धाविहीनस्य व्यवहारं च निर्दाक्षिण्यतया खण्डयति । यथैव चित्रप्रतिमाङ्कपाल्या संजायते नैव सुखं कदापि । यथैव चेक्षोः पटचित्रितस्य दंशाद्रसो न द्रवतीह तद्वत् ।  
+निष्ठाविहीनस्य तु भक्तिरेषा देवस्य तुष्ट्यै न भवेत्कदापि । तथैव लोकव्यवहार एषो रसाय न स्याद्भवमोचके भवे । इति । एवं भक्तिर्निष्ठावत्येव सती भवपाशं विमोचयितुं प्रभवति । एतत्प्रभावादेव भक्तः हृदये विराजमानेन परशिवेन संयोक्तुं अभ्यासदार्ढ्यात्संपद्यते ॥ ९ ॥
+</details>
 
 </details>
 
@@ -669,8 +704,7 @@ Or if thou canst not steadily fix thy mind on Me, seek then to reach Me by means
 
 <details><summary>गम्भीरानन्दः</summary>
 
-12.9 If, however, you are unable to establish the mind steadily on Me,
-then, O Dhananjaya, seek to attain Me through the Yoga of Practice.
+12.9 If, however, you are unable to establish the mind steadily on Me, then, O Dhananjaya, seek to attain Me through the Yoga of Practice.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -690,19 +724,47 @@ then, O Dhananjaya, seek to attain Me through the Yoga of Practice.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-12.9 अथ if; चित्तम् the mind; समाधातुम् to fix; न not; शक्नोषि (thou)
-art able; मयि in Me; स्थिरम् steadily; अभ्यासयोगेन by the Yoga of constant practice; ततः them; माम् Me; इच्छ wish; आप्तुम् to reach;
-धनञ्जय O Arjuna.Commentary Abhyasa Yoga Abhyasa is constant practice to steady the mind and fix it on one point the practice of repeatedly withdrawing the mind from all sorts of sensual objects and fixing it again and again on one particular object or the Self. The constant effort to separate or detach oneself from the illusory five sheaths and identify oneself with the Atman is also Abhyasa. If you are not able to fix your mind and intellect wholly on the Lord all the time; then do it for some time at least. If your mind wanders much; try to fix it on the Lord through the continous practice of remembrance. Resort to the worship of the images of God; feeling His Living Presence in them. This will also help you.Why did Lord Krishna address Arjuna by the name Dhananjaya here Surely there is some significance. Arjuna conered many people and brought immense wealth for the Rajasuya Yajna performed by Yudhishthira. For such a man of great powers and splendour; it is not difficult to coner this mind; and obtain the spiritual wealth of knowledge of the Self. This is what Lord Krishna meant when He addressed Arjuna by the name Dhananjaya.
+12.9 अथ if; चित्तम् the mind; समाधातुम् to fix; न not; शक्नोषि (thou) art able; मयि in Me; स्थिरम् steadily; अभ्यासयोगेन by the Yoga of constant practice; ततः them; माम् Me; इच्छ wish; आप्तुम् to reach; धनञ्जय O Arjuna.Commentary Abhyasa Yoga Abhyasa is constant practice to steady the mind and fix it on one point the practice of repeatedly withdrawing the mind from all sorts of sensual objects and fixing it again and again on one particular object or the Self. The constant effort to separate or detach oneself from the illusory five sheaths and identify oneself with the Atman is also Abhyasa. If you are not able to fix your mind and intellect wholly on the Lord all the time; then do it for some time at least. If your mind wanders much; try to fix it on the Lord through the continous practice of remembrance. Resort to the worship of the images of God; feeling His Living Presence in them. This will also help you.Why did Lord Krishna address Arjuna by the name Dhananjaya here Surely there is some significance. Arjuna conered many people and brought immense wealth for the Rajasuya Yajna performed by Yudhishthira. For such a man of great powers and splendour; it is not difficult to coner this mind; and obtain the spiritual wealth of knowledge of the Self. This is what Lord Krishna meant when He addressed Arjuna by the name Dhananjaya.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 If, however, you are not able to fix the mind steadily on Me, then through the Yoga of practice seek to attain Me, O Dhanañjaya.
+
+To one who is unable to worship like that an easier means is being taught: If, etc. If you are not able to fix the mind on Me in such a way that it becomes steady, then bring the distracted mind back again and again and seek to attain Me, strive to attain Me, through the Yoga of practice which consists in remembering Me.
 </details>
 
 <details><summary>Telang</summary>
 
 But if you are unable to fix your mind steadily on me, then, O Dhanañgaya! endeavour to obtain me by the abstraction of mind (resulting) from continuous meditation. If you are unequal even to continuous meditation, then let acts for (propitiating) me be your highest (aim).
+</details>
+
+<details><summary>Ganguli</summary>
+
+If however, thou art unable to fix thy heart steadily on me, then, O Dhananjaya, strive to obtain me by devotion (arising) from continuous application.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+If thou art unable to fix thy mind steadily on Me, then by Abhyâsa-Yoga do thou seek to reach Me, O Dhananjaya.
+
+> *Note:* Abhyâsa-Yoga: the practice of repeatedly withdrawing the mind from the objects to which it wanders, and trying to fix it on one thing.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And if thou art not able firmly to fix thy mind[^249]
+
+[^249]: "§ Chitta."
+
+on Me, then by the yoga of practice seek to reach Me, O Dhananjaya.(9)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But if thou art not able firmly to fix thy mind on Me, then by the yoga of practice seek to reach Me, O Dhanaṅjaya.(9)
+
+**अथ** now; **चित्तं** the mind; **समाधातुं** to fix; **न** not; **शक्नोषि** canst; **मयि**in me; **स्थिरम्** firmly; **अभ्यासयोगेन=अभ्यासस्य योगेन** of practice, by the yoga; **ततः** then; **मां** me; **इच्छ**wish; **आप्तुं** to obtain; **धनंजय** O Dhanaṅjaya.
 </details>
 </details>
 
@@ -713,63 +775,47 @@ But if you are unable to fix your mind steadily on me, then, O Dhanañgaya! ende
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।12.9।। अगर तू मनको मेरेमें अचलभावसे स्थिर (अर्पण) करनेमें समर्थ नहीं
-है, तो हे धनञ्जय ! अभ्यासयोगके द्वारा तू मेरी प्राप्तिकी इच्छा कर।
+॥12.9॥ अगर तू मनको मेरेमें अचलभावसे स्थिर (अर्पण) करनेमें समर्थ नहीं है, तो हे धनञ्जय ! अभ्यासयोगके द्वारा तू मेरी प्राप्तिकी इच्छा कर।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।12.9।।***व्याख्या**--***अथ चित्तं समाधातुं ৷৷. मामिच्छाप्तुं
-धनञ्जय--**यहाँ **'चित्तम्'** पदका अर्थ 'मन' है। परन्तु इस श्लोकका पीछेके
-श्लोकमें वर्णित साधनसे सम्बन्ध है, इसलिये **'चित्तम्'** पदसे यहाँ मन और
-बुद्धि दोनों ही लेना युक्तिसंगत है।
+॥12.9॥***व्याख्या**--***अथ चित्तं समाधातुं … मामिच्छाप्तुं धनञ्जय--**यहाँ **'चित्तम्'** पदका अर्थ 'मन' है। परन्तु इस श्लोकका पीछेके श्लोकमें वर्णित साधनसे सम्बन्ध है, इसलिये **'चित्तम्'** पदसे यहाँ मन और बुद्धि दोनों ही लेना युक्तिसंगत है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।12.9।। आत्म विकास की जो साधना भगवान् ने पूर्व श्लोक में बतायी है वह
-अपरिवर्तनीय है। साधक को अपना मन भगवान् के चरणों में स्थिर करके बुद्धि के
-द्वारा उस सगुण रूप के पारमार्थिक स्वरूप को पहचानना चाहिए। इन दोनों
-प्रक्रियाओं का सम्पादन करने के लिए अत्यन्त सूक्ष्म बुद्धि और मन की
-एकाग्रता की आवश्यकता होती है। सम्भवत एक सामान्य पुरुष के समान अर्जुन को
-यह अनुभव हुआ कि इस मार्ग का सफलतापूर्वक अनुकरण करना उसके लिए असंभव ही
-है। करुणासागर भगवान् श्रीकृष्ण अपने शिष्य के मुख के भावों को समझकर यहाँ
-एक अन्य उपाय का वर्णन करते हैं। यदि तुम स्थिरतापूर्वक अपने चित्त को
-मुझमें समाहित नहीं कर सकते हो; तब एक उपाय यह है कि तुम अभ्यासयोग का पालन
-करो। इस अभ्यासयोग को पूर्व में इस प्रकार बताया गया था कि; जहाँ कहीं यह
-चंचल और अस्थिर मन विचरण करता है; उसे वहीं संयमित करके आत्मा के ही वश में
-लाना चाहिए। संक्षेप में; जब कभी कोई साधक अपने मन को चुने हुए ध्येय विषय
-में समाहित करना चाहता है; तो उसका चंचल मन ध्येय से हटकर विजातीय
-प्रवृत्तियों के प्रवाह में विचरण करने लगता है। यहाँ उपदेश यह दिया गया है
-कि जब कभी मन इस प्रकार विचरण करना प्रारम्भ करे साधक उसी क्षण उसके ध्यान
-को एकत्र कर पुन भगवान् के दिव्य रूप में स्थिर करने का प्रयत्न
-करे। प्रत्येक साधक को यह स्वीकार करना पड़ेगा कि ध्यानाभ्यास के समय; किसी
-एक अवधि तक भी; मन सर्वथा ध्येय वस्तु का ही चिन्तन करने में सफल नहीं होता
-है। कुछ ही क्षणों में मन का अपने कल्पना जगत् में विहार करना प्रारम्भ हो
-जाता है। उसका यह विहार करना अपने आप में इतनी बड़ी समस्या नहीं हैं; जितनी
-बड़ी वह बन जाती है; जब यह साधक भी मन के द्वारा अपहृत हुआ उसी कल्पना लोक
-में ले जाया जाता है। योगेश्वर श्रीकृष्ण केवल यही उपदेश देते हैं कि हमको
-अपने दिव्य पथ को त्यागकर मन के लुभाने में नहीं आना चाहिए। यत्रतत्र विचरण
-करने वाले उपद्रवी मन का ध्यान ध्येय बिन्दु में ही समाहित करने के लिए
-साधक में मन से अलग रहकर उसे साक्षीभाव से देखते रहने की क्षमता होनी
-चाहिए। मन के साथ तादात्म्य हो जाने पर तो जहाँ मन वहाँ हम; ऐसी स्थिति हो
-ही जायेगी। इसलिए; मन को संयमित करने के लिए साधक को मन से अलग होकर अपने
-में ही निहित उस क्षमता के साथ तादात्म्य करना चाहिए; जो मन से भी श्रेष्ठ
-है और उस पर शासन करके उसे अनुशासित कर सकती है। मन से श्रेष्ठ उसका शासक
-है; विवेक अर्थात् बुद्धि। बुद्धि की विवेकसार्मथ्य के द्वारा ही हम उससे
-निम्नतर मन को अनुशासित कर सकते हैं। यह उपाय उन लोगों को लिए बताया गया है
-जो पूर्व श्लोक में वर्णित विहंगम मार्ग का अनुसरण नहीं कर सकते हैं।
-दीर्घकाल तक अभ्यासयोग की साधना करने पर हमारा मन इस प्रकार अनुशासित हो
-जायेगा कि हम आत्मविकास के साक्षात् साधन का अभ्यास करने में समर्थ हो
-जायेंगे; जिसका वर्णन पूर्व के श्लोक में किया गया है। यदि यह भी सम्भव न हो
-तो
+॥12.9॥ आत्म विकास की जो साधना भगवान् ने पूर्व श्लोक में बतायी है वह अपरिवर्तनीय है। साधक को अपना मन भगवान् के चरणों में स्थिर करके बुद्धि के द्वारा उस सगुण रूप के पारमार्थिक स्वरूप को पहचानना चाहिए। इन दोनों प्रक्रियाओं का सम्पादन करने के लिए अत्यन्त सूक्ष्म बुद्धि और मन की एकाग्रता की आवश्यकता होती है। सम्भवत एक सामान्य पुरुष के समान अर्जुन को यह अनुभव हुआ कि इस मार्ग का सफलतापूर्वक अनुकरण करना उसके लिए असंभव ही है। करुणासागर भगवान् श्रीकृष्ण अपने शिष्य के मुख के भावों को समझकर यहाँ एक अन्य उपाय का वर्णन करते हैं। यदि तुम स्थिरतापूर्वक अपने चित्त को मुझमें समाहित नहीं कर सकते हो; तब एक उपाय यह है कि तुम अभ्यासयोग का पालन करो। इस अभ्यासयोग को पूर्व में इस प्रकार बताया गया था कि; जहाँ कहीं यह चंचल और अस्थिर मन विचरण करता है; उसे वहीं संयमित करके आत्मा के ही वश में लाना चाहिए। संक्षेप में; जब कभी कोई साधक अपने मन को चुने हुए ध्येय विषय में समाहित करना चाहता है; तो उसका चंचल मन ध्येय से हटकर विजातीय प्रवृत्तियों के प्रवाह में विचरण करने लगता है। यहाँ उपदेश यह दिया गया है कि जब कभी मन इस प्रकार विचरण करना प्रारम्भ करे साधक उसी क्षण उसके ध्यान को एकत्र कर पुन भगवान् के दिव्य रूप में स्थिर करने का प्रयत्न करे। प्रत्येक साधक को यह स्वीकार करना पड़ेगा कि ध्यानाभ्यास के समय; किसी एक अवधि तक भी; मन सर्वथा ध्येय वस्तु का ही चिन्तन करने में सफल नहीं होता है। कुछ ही क्षणों में मन का अपने कल्पना जगत् में विहार करना प्रारम्भ हो जाता है। उसका यह विहार करना अपने आप में इतनी बड़ी समस्या नहीं हैं; जितनी बड़ी वह बन जाती है; जब यह साधक भी मन के द्वारा अपहृत हुआ उसी कल्पना लोक में ले जाया जाता है। योगेश्वर श्रीकृष्ण केवल यही उपदेश देते हैं कि हमको अपने दिव्य पथ को त्यागकर मन के लुभाने में नहीं आना चाहिए। यत्रतत्र विचरण करने वाले उपद्रवी मन का ध्यान ध्येय बिन्दु में ही समाहित करने के लिए साधक में मन से अलग रहकर उसे साक्षीभाव से देखते रहने की क्षमता होनी चाहिए। मन के साथ तादात्म्य हो जाने पर तो जहाँ मन वहाँ हम; ऐसी स्थिति हो ही जायेगी। इसलिए; मन को संयमित करने के लिए साधक को मन से अलग होकर अपने में ही निहित उस क्षमता के साथ तादात्म्य करना चाहिए; जो मन से भी श्रेष्ठ है और उस पर शासन करके उसे अनुशासित कर सकती है। मन से श्रेष्ठ उसका शासक है; विवेक अर्थात् बुद्धि। बुद्धि की विवेकसार्मथ्य के द्वारा ही हम उससे निम्नतर मन को अनुशासित कर सकते हैं। यह उपाय उन लोगों को लिए बताया गया है जो पूर्व श्लोक में वर्णित विहंगम मार्ग का अनुसरण नहीं कर सकते हैं। दीर्घकाल तक अभ्यासयोग की साधना करने पर हमारा मन इस प्रकार अनुशासित हो जायेगा कि हम आत्मविकास के साक्षात् साधन का अभ्यास करने में समर्थ हो जायेंगे; जिसका वर्णन पूर्व के श्लोक में किया गया है। यदि यह भी सम्भव न हो तो
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।12.9।। हे धनंजय ! यदि तुम अपने मन को मुझमें स्थिर करने में समर्थ नहीं
-हो, तो अभ्यासयोग के द्वारा तुम मुझे प्राप्त करने की इच्छा (अर्थात्
-प्रयत्न) करो।।
+॥12.9॥ हे धनंजय ! यदि तुम अपने मन को मुझमें स्थिर करने में समर्थ नहीं हो, तो अभ्यासयोग के द्वारा तुम मुझे प्राप्त करने की इच्छा (अर्थात् प्रयत्न) करो॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+यदि तू मनको मुझमें अचल स्थापन करनेके लिये समर्थ नहीं है तो हे अर्जुन! अभ्यासरूप योगके द्वारा मुझको प्राप्त होनेके लिये इच्छा कर[१]॥९॥
+
+[१]:भगवान्की प्राप्तिके लिये भगवान्में नाना प्रकारकी युक्तियोंसे चित्तको स्थापन करनेका जो बार-बार प्रयत्न किया जाता है, उसे ‘अभ्यासयोग’ कहते हैं। अतः भगवान्के जिस नाम, रूप, गुण और लीला आदिमें साधककी श्रद्धा और प्रेम हो, उसीमें केवल भगवत्प्राप्तिके उद्देश्यसे ही बार-बार मन लगानेके लिये प्रयत्न करना अभ्यासयोगके द्वारा भगवान्को प्राप्त करनेकी इच्छा करना है।
+
+भगवान्में मन लगानेके साधन शास्त्रोंमें अनेकों प्रकारके बतलाये गये हैं, उनमेंसे निम्नलिखित कतिपय साधन सर्वसाधारणके लिये विशेष उपयोगी प्रतीत होते हैं—
+
+(१) सूर्यके सामने आँखें मूँदनेपर मनके द्वारा सर्वत्र समभावसे जो एक प्रकाशका पुंज प्रतीत होता है, उससे भी हजारों गुना अधिक प्रकाशका पुंज भगवत्स्वरूपमें है—इस प्रकार मनसे निश्चय करके परमात्माके उस तेजोमय ज्योतिःस्वरूपमें चित्त लगानेके लिये बार-बार चेष्टा करना।
+
+(२) जैसे दियासलाईमें अग्नि व्यापक है, वैसे ही भगवान् सर्वत्र व्यापक हैं—यह समझकर जहाँ-जहाँ मन जाय वहाँ-वहाँ ही गुण और प्रभावसहित सर्वशक्तिमान् परम प्रेमास्पद परमेश्वरके स्वरूपका प्रेमपूर्वक पुनः-पुनः चिन्तन करते रहना।
+
+(३) जहाँ-जहाँ मन जाय, वहाँ-वहाँसे उसे हटाकर भगवान् विष्णु, शिव, राम और कृष्ण आदि जो भी अपने इष्टदेव हों, उनकी मानसिक या धातु आदिसे निर्मित मूर्तिमें अथवा चित्रपटमें या उनके नाम-जपमें श्रद्धा और प्रेमके साथ पुनः-पुनः मन लगानेका प्रयत्न करना।
+
+(४) भ्रमरके गुंजारकी तरह एकतार ओंकारकी ध्वनि करते हुए उस ध्वनिमें परमेश्वरके स्वरूपका पुनः-पुनः चिन्तन करना।
+
+(५) स्वाभाविक श्वास-प्रश्वासके साथ-साथ भगवान्के नामका जप नित्य-निरन्तर होता रहे—इसके लिये प्रयत्न करना।
+
+(६) परमात्माके नाम, रूप, गुण, चरित्र और प्रभावके रहस्यको जाननेके लिये तद्विषयक शास्त्रोंका पुनः-पुनः अभ्यास करना।
+
+(७) गीताके चौथे अध्यायके उनतीसवें श्लोकके अनुसार प्राणायामका अभ्यास करना।
+
+इनमेंसे कोई-सा भी अभ्यास यदि श्रद्धा और विश्वास तथा लगनके साथ किया जाय तो क्रमशः सम्पूर्ण पापों और विघ्नोंका नाश होकर अन्तमें भगवत्प्राप्ति हो जाती है। इसलिये बड़े उत्साह और तत्परताके साथ अभ्यास करना चाहिये। साधकोंकी स्थिति, अधिकार तथा साधनकी गतिके तारतम्यसे फलकी प्राप्तिमें देर-सबेर हो सकती है। अतएव शीघ्र फल न मिले तो कठिन समझकर, ऊबकर या आलस्यके वश होकर न तो अपने अभ्यासको छोड़ना ही चाहिये और न उसमें किसी प्रकार कमी ही आने देनी चाहिये; बल्कि उसे बढ़ाते रहना चाहिये।
 </details>
 </details>
 

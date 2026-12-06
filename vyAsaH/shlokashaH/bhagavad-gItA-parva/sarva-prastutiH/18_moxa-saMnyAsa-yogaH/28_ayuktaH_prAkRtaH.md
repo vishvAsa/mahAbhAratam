@@ -16,7 +16,7 @@ title = "28 अयुक्तः प्राकृतः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/28_ayuktaH_prAkRtaH.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अयुक्तः प्राकृतः स्तब्धः शठो नैष्कृतिकोऽलसः।  
 विषादी दीर्घसूत्री च कर्ता तामस उच्यते॥18.28॥
@@ -26,6 +26,18 @@ title = "28 अयुक्तः प्राकृतः"
 
 अयुक्तः प्राकृतः स्तब्धः शठो नैष्कृतिकोऽलसः।  
 विषादी दीर्घसूत्रश्च कर्ता तामस उच्यते॥18.28॥
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+अयुक्तः प्राकृतः स्तब्धः शठो नैकृतिकोऽलसः ।  
+विषादी दीर्घसूत्री च कर्ता तामस उच्यते ॥ २८ ॥
+</details>
+
+<details><summary>मूलम् - नीलकण्ठ-पाठः</summary>
+
+अयुक्तः प्राकृतः स्तब्धः शठो नैकृतिकोऽलसः।  
+विषादी दीर्घसूत्री च कर्ता तामस उच्यते ॥२८॥
 </details>
 </details>
 
@@ -39,6 +51,7 @@ title = "28 अयुक्तः प्राकृतः"
 ॥18.28॥ **अयुक्तः** शास्त्रीय-कर्मायोग्यः, विकर्मस्थः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Ayukta' is the doer who is unalified for acts enjoined by the Sastras; the meaning is that he is engaged in perverse acts;
@@ -60,6 +73,7 @@ title = "28 अयुक्तः प्राकृतः"
 **प्राकृतः** अनधिगत-विद्यः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who is 'unrefined', means one uninstructed;
@@ -74,6 +88,7 @@ who is 'unrefined', means one uninstructed;
 **स्तब्धः** अनारम्भ-शीलः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who is 'stubborn', means one who is not disposed to act;
@@ -88,6 +103,7 @@ who is 'stubborn', means one who is not disposed to act;
 **शठः** अभिचारादि-कर्म-रुचिः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who is 'depraved' means one who has the taste for black magic etc;
@@ -102,6 +118,7 @@ who is 'depraved' means one who has the taste for black magic etc;
 **नैकृतिकः** वञ्चन-परः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who is dishonest is one who is treacherous;
@@ -116,6 +133,7 @@ who is dishonest is one who is treacherous;
 **अलसः** आरब्धेष्व् अपि कर्मसु मन्द-प्रवृत्तिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who is 'indolent' is one who is not inclined to carry out actions undertaken;
@@ -133,6 +151,7 @@ who is 'indolent' is one who is not inclined to carry out actions undertaken;
 **विषादी** अतिमात्रावसाद-शीलः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who is 'despondent' is one given to excessive despondency;
@@ -154,6 +173,7 @@ who is 'despondent' is one given to excessive despondency;
 एवं-भूतो यः **कर्ता** स **तामसः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 and one who is 'dilatory', is a person who, while engaged in black magic, etc., pays malevolent attention to produce long-standing evil to others - such a doer is declared to be Tamasika.
@@ -172,6 +192,7 @@ and one who is 'dilatory', is a person who, while engaged in black magic, etc., 
 इदानीं सर्व-तत्त्व-सर्व-पुरुषार्थ-निश्चय-रूपाया बुद्धेर् धृतेश् च गुणतस् त्रैविध्यम् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, has been told the threefold division in terms of the Gunas of the knowledge about the work that ought to be performed, and about the agent of work. Now, Sri Krsna describe s the threefold division of Buddhi and Dhrti (fortitude) on the basis of Gunas. These faculties give the determinate knowledge of all realities in existence and of all ends of human life (Purusarthas).
@@ -182,6 +203,22 @@ Thus, has been told the threefold division in terms of the Gunas of the knowledg
 <details><summary>Govindacharya</summary>
 
 'That is called Tāmasa-Actor, who is unqualified, vulgar, inert, wicked, deceitful, remiss, doleful and rancorous.'
+
+Unqualified (ayuktaḥ)=The not having the requisite competency for performing a Śāstra-prescribed work.
+
+Vulgar (prākritaḥ)=The not having letters or wisdom.
+
+Inert (stabdho)=The being destitute of inclination to even begin a work.
+
+Wicked (śaṭhaḥ)=The having a predilection for black magic such as sorcery.
+
+Deceitful (naikṛitiko)=The character to impose on others.
+
+Remiss (alasaḥ)=The being dilatory or lazily slack in a work undertaken.
+
+Doleful (vishādī)=The being always most despondent or gloomy.
+
+Rancorous (dīrgha-sūtrī)=The harbouring of deep and long vengeance against others towards whom, even witchcraft has been practised. Such a person is tāmasa-Actor.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -368,6 +405,11 @@ happiness in life.
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Karthaa (the doer) is called Thaamasik (in ignorant mode), who is unfit to do that job (as prescribed by Scriptures), not knowledgeable (unrefined), stubborn (improper behavior), depraved (have a liking for forbidden acts like black-magic), indolent (very lazy), despondent (in a very dejected mood) and dilatory (planning to hurt others).
+</details>
 </details>
 
 </div>
@@ -381,96 +423,64 @@ Sloka
 अलसः** अप्रवृत्तिशीलः कर्तव्येष्व् अपि; **विषादी** विषादवान् सर्वदा अवसन्नस्वभावः; **  
 दीर्घ-सूत्री** च कर्तव्यानां दीर्घ-प्रसारणः; सर्वदा मन्दस्वभावः;  
 यत् अद्य श्वो वा कर्तव्यं तत् मासेनापि न करोति; यश् च एवं-भूतः; सः **कर्ता तामसः उच्यते**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.28॥ --,**अयुक्तः** न युक्तः असमाहितः; **प्राकृतः** अत्यन्तासंस्कृतबुद्धिः बालसमः; **स्तब्धः** दण्डवत् न नमति कस्मैचित्; **शठः** मायावी शक्तिगूहनकारी; **नैष्कृतिकः** परविभेदनपरः; **अलसः** अप्रवृत्तिशीलः कर्तव्येष्वपि; **विषादी** विषादवान् सर्वदा अवसन्नस्वभावः; **दीर्घसूत्री** च कर्तव्यानां दीर्घप्रसारणः; सर्वदा मन्दस्वभावः; यत् अद्य श्वो वा कर्तव्यं तत् मासेनापि न करोति; यश्च एवंभूतः; सः **कर्ता तामसः उच्यते**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.28 The agent who is ayuktah, unsteady; prakrtah, naive, of very
-unrefined intelligence, like a child; stabdhah, unbending like a
-staff-he does not bend down to anyone; sathah, deceitful, cunning,
-hiding his own powers; naiskrtikah, wicked, given to destroying the
-livelihood of others; alasah, lazy, not inclined even to his own duties;
-visadi, morose, ever in a mood of dejection; and dirghasutri,
-procrastinating, postponing duties for long, \[Ast. adds here, 'sarvada
-mandasvabhavah, always slow by nature'.-Tr.\] not accomplishing even in
-a month what is to be done today or tomorrow;-one who is such, he
-ucyate, is said to be; tamasah, possessed of tamas.
+18.28 The agent who is ayuktah, unsteady; prakrtah, naive, of very unrefined intelligence, like a child; stabdhah, unbending like a staff-he does not bend down to anyone; sathah, deceitful, cunning, hiding his own powers; naiskrtikah, wicked, given to destroying the livelihood of others; alasah, lazy, not inclined even to his own duties; visadi, morose, ever in a mood of dejection; and dirghasutri, procrastinating, postponing duties for long, \[Ast. adds here, 'sarvada mandasvabhavah, always slow by nature'.-Tr.\] not accomplishing even in a month what is to be done today or tomorrow;-one who is such, he ucyate, is said to be; tamasah, possessed of tamas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.28॥ जो कर्ता अयुक्त है -- जिसका चित्त समाहित नहीं है; जो बालकके
-समान प्राकृत -- अत्यन्त संस्कारहीन बुद्धिवाला है; जो स्तब्ध है -- दण्डकी
-भाँति किसीके सामने नहीं झुकता; जो शठ अर्थात् अपनी सामर्थ्यको गुप्त
-रखनेवाला कपटी है; जो नैष्कृतिक -- दूसरोंकी वृत्तिका छेदन करनेमें तत्पर
-और आलसी है -- जिसका कर्तव्यकार्यमें भी प्रवृत्त होनेका स्वभाव नहीं है;
-जो विषादी -- सदा शोकयुक्त स्वभाववाला और दीर्घसूत्री है -- कर्तव्यमें
-बहुत विलम्ब करनेवाला है अर्थात् आज या कल कर लेनेयोग्य कार्यको महीनेभरमें
-भी समाप्त नहीं कर पाता; जो ऐसा कर्ता है वह तामस कहा जाता है।
+॥18.28॥ जो कर्ता अयुक्त है -- जिसका चित्त समाहित नहीं है; जो बालकके समान प्राकृत -- अत्यन्त संस्कारहीन बुद्धिवाला है; जो स्तब्ध है -- दण्डकी भाँति किसीके सामने नहीं झुकता; जो शठ अर्थात् अपनी सामर्थ्यको गुप्त रखनेवाला कपटी है; जो नैष्कृतिक -- दूसरोंकी वृत्तिका छेदन करनेमें तत्पर और आलसी है -- जिसका कर्तव्यकार्यमें भी प्रवृत्त होनेका स्वभाव नहीं है; जो विषादी -- सदा शोकयुक्त स्वभाववाला और दीर्घसूत्री है -- कर्तव्यमें बहुत विलम्ब करनेवाला है अर्थात् आज या कल कर लेनेयोग्य कार्यको महीनेभरमें भी समाप्त नहीं कर पाता; जो ऐसा कर्ता है वह तामस कहा जाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.28॥ दीर्घं सूत्रयितुं शीलम् अस्येति व्युत्पत्तिं गृहीत्वा
-विवक्षितम् अर्थम् आह -- **कर्तव्यानाम् इति।** एवं क्रियमाणे सत्य् अनिष्टम् इदं
-कथंचिद् आपद्येत यदा पुनर् एवं क्रियते  
-तदा त्वनिष्टम् एव संभावनोपनीतम् इति
-चिन्तापरं-परायां मन्थर-प्रवृत्तिर् इत्यर्थः।  
-तद् एव स्पष्टयति -- **यद् अद्येति।**
+॥18.28॥ दीर्घं सूत्रयितुं शीलम् अस्येति व्युत्पत्तिं गृहीत्वा विवक्षितम् अर्थम् आह -- **कर्तव्यानाम् इति।** एवं क्रियमाणे सत्य् अनिष्टम् इदं कथंचिद् आपद्येत यदा पुनर् एवं क्रियते  
+तदा त्वनिष्टम् एव संभावनोपनीतम् इति चिन्तापरं-परायां मन्थर-प्रवृत्तिर् इत्यर्थः। तद् एव स्पष्टयति -- **यद् अद्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऩदै ऒरुनिलैप्पडुत्तादवऩ्, मिगुन्द पण्बडुत्तप् पडाद पुत्ति उडैयवऩ् मूडऩुक्कु ऒप्पाऩवऩ्। कम्बु पोल् ऒरुवरैयुम् वणङ्गादवऩ्, तऩ्ऩुडैय सामर्त्तियत्तै मऱैत्तु वैक्कुम् कबडमुळ्ळवऩ्। मऱ्ऱवर्गळुडैय पिरविरुत् तियै कॆडुप्पवऩ्। सॆय्यवेण्डियवैगळिलुम् सोम्बेऱि याय् इरुप्पवऩ्। ऎप्पॊऴुदुम् सोगमुडऩ् इरुप्पवऩ्। सॆय्य वेण्डियवैगळै इऩ्ऱु, नाळै ऎऩ्ऱु मादमाऩालुम् सॆय्या मल् नीण्डगालम् इऴुत्तडिप्पवऩ्। इव्वाऱु ऎवऩ् उळ्ळाऩो अन्द कर्त्ता तामसऩ् ऎऩ्ऱु कूऱप्पडुगिऱाऩ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥18.28॥ अयुक्तो ऽनवहितः।  
 प्राकृतोऽत्यन्तम् असंस्कृत-बुद्धिर् बाल-समः।  
-स्तब्धो
-दण्डवन्न नमति कस्मैचित्।  
+स्तब्धो दण्डवन्न नमति कस्मैचित्।  
 शठः शक्ति-गूहन-कारी।  
-नैष्कृतिको वञ्चकः परावमानी
-वा।  
+नैष्कृतिको वञ्चकः परावमानी वा।  
 अलसः अप्रवृत्तिशीलः कर्तव्येष्व् अपि।  
-विषादी सर्वदा अवसन्न-स्वभावः।
-दीर्घ-सूत्री चिर-कारी।  
+विषादी सर्वदा अवसन्न-स्वभावः। दीर्घ-सूत्री चिर-कारी।  
 एकाहसाध्यं कार्यं मासेनापि न करोतीत्यर्थः।  
-य
-एवं-भूतः स कर्ता तामस उच्यते।
+य एवं-भूतः स कर्ता तामस उच्यते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.28॥ एवं राजसं कर्तारम् उदाहृत्य तामसं तम् आह -- अयुक्तो विषयेषु
-विक्षिप्त-चित्तत्वाद् असमाहितः; प्राकृतो ऽत्यन्तासंस्कृत-बुद्धिर् बालिशः;
-स्तब्धः कस्मैचिद्दण्डवन्न नमति  
-सर्वदा ऽनम्रो मन्दस्वभावः; शठः
-शक्ति-गूहन-कारी मायावी; नैकृतिकः पर-वृत्तिच्छेदन-परः; अलसः
-कर्तव्येष्व् अप्रवृत्तिशीलः; विषादी सर्वदा खिन्न-स्वभावः; दीर्धं सूत्रायुतुं
-शीलम् अस्येति दीर्घ-सूत्री कर्तव्यानां दीर्घ-प्रसारण-स्वभावः एवं क्रियमाणे
-सत्य् अनिष्टम् इदं कथंचिद् आपद्येत;  
-यदा पुनर् एवं क्रियते तदात्व् अनिष्टम् एव
-संभावानोपनीतमित्य् एवं शङ्कास-हस्त्रव्याप्त-चित्तत्वेनातिमन्थर-प्रवृत्तिशीलः
-यद् अद्य श्वो वा कर्तव्यं तन्-मासेनापि न करोति एवं-विधो यः कर्ता स तामस
-उच्यते।
+॥18.28॥ एवं राजसं कर्तारम् उदाहृत्य तामसं तम् आह -- अयुक्तो विषयेषु विक्षिप्त-चित्तत्वाद् असमाहितः; प्राकृतो ऽत्यन्तासंस्कृत-बुद्धिर् बालिशः; स्तब्धः कस्मैचिद्दण्डवन्न नमति  
+सर्वदा ऽनम्रो मन्दस्वभावः; शठः शक्ति-गूहन-कारी मायावी; नैकृतिकः पर-वृत्तिच्छेदन-परः; अलसः कर्तव्येष्व् अप्रवृत्तिशीलः; विषादी सर्वदा खिन्न-स्वभावः; दीर्धं सूत्रायुतुं शीलम् अस्येति दीर्घ-सूत्री कर्तव्यानां दीर्घ-प्रसारण-स्वभावः एवं क्रियमाणे सत्य् अनिष्टम् इदं कथंचिद् आपद्येत;  
+यदा पुनर् एवं क्रियते तदात्व् अनिष्टम् एव संभावानोपनीतमित्य् एवं शङ्कास-हस्त्रव्याप्त-चित्तत्वेनातिमन्थर-प्रवृत्तिशीलः यद् अद्य श्वो वा कर्तव्यं तन्-मासेनापि न करोति एवं-विधो यः कर्ता स तामस उच्यते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.28॥ अयुक्त इति।  
-अयुक्तः सर्वदा विषयापहृत-चित्तत्वेन
-कर्तव्येष्व् अनवहितः; प्राकृतः शास्त्रा-संस्कृत-बुद्धिर् बाल-समः; स्तब्धो
-गुरु-देवतादिष्वप्य् अनम्रः; शठः पर-वञ्चनार्थम् अन्यथा-जानन्नप्यन्यथावादी;
-नैकृतिकः स्वस्मिन्नुपकारित्व-भ्रमम् उत्पाद्य  
-पर-वृत्तिच्छेदनेन स्वार्थ-परः;
-अलसो ऽवश्य-कर्तव्येष्व् अप्यप्रवृत्तिशीलः; विषादी
-सततम् असंतुष्ट-स्वभावत्वेनानुशोचन-शीलः; दीर्घ-सूत्री
-निरन्तर-शङ्का-सहस्रकवलितान्तः-करणत्वेन  
-अतिमन्थर-प्रवृत्तिर् यद् अद्य-कर्तव्यं
-तन्-मासेनापि करोति न वेत्य्-एवंशीलश् च; कर्ता तामस उच्यते।
+अयुक्तः सर्वदा विषयापहृत-चित्तत्वेन कर्तव्येष्व् अनवहितः; प्राकृतः शास्त्रा-संस्कृत-बुद्धिर् बाल-समः; स्तब्धो गुरु-देवतादिष्वप्य् अनम्रः; शठः पर-वञ्चनार्थम् अन्यथा-जानन्नप्यन्यथावादी; नैकृतिकः स्वस्मिन्नुपकारित्व-भ्रमम् उत्पाद्य  
+पर-वृत्तिच्छेदनेन स्वार्थ-परः; अलसो ऽवश्य-कर्तव्येष्व् अप्यप्रवृत्तिशीलः; विषादी सततम् असंतुष्ट-स्वभावत्वेनानुशोचन-शीलः; दीर्घ-सूत्री निरन्तर-शङ्का-सहस्रकवलितान्तः-करणत्वेन  
+अतिमन्थर-प्रवृत्तिर् यद् अद्य-कर्तव्यं तन्-मासेनापि करोति न वेत्य्-एवंशीलश् च; कर्ता तामस उच्यते।
 </details>
 
 <details><summary>रामरायः - २८</summary>
@@ -507,6 +517,8 @@ ucyate, is said to be; tamasah, possessed of tamas.
 <details><summary>Mahadeva Sastri</summary>
 
 Unsteady, vulgar, unbending, deceptive, wicked, indolent, desponding, and procrastinating, (such) an agent is said to be Tāmasic.
+
+Vulgar: quite uncultured in intellect (buddhi), who is like a child. Unbending: not bowing like a stick to anybody. Deceptive: concealing his real power. Wicked: setting others at variance with each other. Indolent: not doing even what ought to be done. Desponding: always depressed in spirit. Procrastinating: postponing duties too long, always sluggish, not doing even in a month what ought to be done to-day or to-morrow.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -540,6 +552,26 @@ Unsteady, vulgar, unbending, deceptive, wicked, indolent, desponding, and procra
 ज्ञान-कर्म-कर्तॄणां त्रैविध्यम् उक्त्वा  
 ऽथ बुद्धि-धृत्योस् त्रैविध्यं प्रतिपादयितुं भूमिकां करोति—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—अथ तामसं कर्तारमाह—अयुक्त इति । व्याख्या—अयुक्तः असमाहितः प्राकृतः अत्यन्ताऽसंस्कृतबुद्धिर्बालसमः, स्तब्धो दण्डवद् न नमति कस्मैचित्, शठो मायावी, शक्तिगूहनकारी, नैष्कृतिकः परवृत्तिच्छेदनपरः, अलसः अप्रवृत्तिशीलः कर्तव्येषु अपि विषादी सर्वदा अवसन्नस्वभावः, दीर्घसूत्री च कर्तव्यानां दीर्घप्रसारणो यद् अद्य श्वो वा कर्तव्यं तद् मासेन अपि न करोति, यश्च एवंभूतः कर्ता स तामस. उच्यते ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अयुक्तो विषयपारवश्येन कर्तव्येष्वनवहितः, प्राकृतः शास्त्रसंस्कारशून्यः, स्तब्धः पाषाणवदनम्रस्वभावः, शठः स्वयमन्यथा जानन्नपि परवञ्चनार्थमन्यथावादी, निकृत्या चरतीति नैकृतिकः स्वस्मिन्नुपकारित्वभ्रममुत्पाद्य परवृत्तिच्छेदनेन स्वार्थपरः, अलसः अवश्यकर्तव्येष्वप्रवृत्तिशीलः, विषादी सततमसंतुष्टस्वभावत्वेन शोकशीलः, दीर्घसूत्री निरन्तरशङ्काकलङ्कितस्वान्तत्वेनातिमन्दप्रवृत्तिर्यद्यत्कर्तव्यं तन्मासेनापि न करोतीत्येवंशिलश्च कर्ता तामसः ॥  
+तदेवम् ऽज्ञानं कर्म च कर्ता च त्रिधैव गुणभेदतःऽ इति व्याख्यातम् । इदानीं सर्वतत्त्वसर्वपुरुषार्थनिश्चयात्मिकायाः बुद्धेस्तृद्धृतेश्च त्रैविध्यं वक्तुं प्रतिजानीते—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तामसं कर्त्तारं आह । अयुक्त इति । हे पार्थ ! ज्ञानिभिः इति शेषः । तामसः तमोगुणात्मकः कर्त्ता कर्मकर्त्ता उच्यते कथ्यते । कथंभूतः कर्त्ता । अयुक्तः न युक्तः योग्यः अयुक्तः। अनवहितांतःकरणः । पुनः कथंभूतः । प्राकृतः विवेकशून्यः शास्त्रसंस्कारशून्यः । पुनः कथंभूतः । स्तब्धः वृक्ष इव अनम्रः किंच शठः स्वसामर्थ्यवंचकः । पुनः कथंभूतः । नैष्कृतिकः निष्ठुरस्वभावः । पुनः कथंभूतः । अलसः स्वजीवनहेतुभूतेपि उद्योगरहितः । पुनः कथंभूतः । विषादी विषादः खेदः यस्यास्तीति विषादी स्वस्थावस्थायामपि आक्रोशशोकस्वभावः । पुनः कथंभूतः । दीर्घसूत्री दीर्घ सूत्रं कर्तव्यं यस्यास्तीति दीर्घसूत्री अद्य वा श्वः शीघ्रं कर्तव्यं तत् कर्तव्यं मासे पक्षे अयने करोति इति दीर्घकालविधायी ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+अयुक्त इति । अयुक्तोऽसमाहितः, प्राकृतोऽसंस्कृतबुद्धिः, स्तब्धो ऽप्रमाणशीलः, शठो वञ्चकः, निष्कृत्या चरतीति नैष्कृतिकः क्रूरः, अलसोऽप्रवृत्तिशीलः, विषादी, दीर्घसूत्री चिरकारी यः प्राप्तं कर्म दीर्घेण कालेन निर्वर्तयति, स तामसः ।
 </details>
 </details>
 
@@ -550,21 +582,62 @@ Unsteady, vulgar, unbending, deceptive, wicked, indolent, desponding, and procra
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥18.28॥ परकृतं दोषं दीर्घकालकृतमप्यनुचितं यः सूचयति स दीर्घसूत्री। परेण
-यः कृतो दोषो दीर्घकालकृतोऽपि वा। यस्तस्य सूचको दोषाद्दीर्घसूत्री स
-उच्यते इत्यभिधानात्।
+॥18.28॥ परकृतं दोषं दीर्घकालकृतमप्यनुचितं यः सूचयति स दीर्घसूत्री। परेण यः कृतो दोषो दीर्घकालकृतोऽपि वा। यस्तस्य सूचको दोषाद्दीर्घसूत्री स उच्यते इत्यभिधानात्।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥18.28॥ दीर्घसूत्रित्वं कथं तामसत्वे हेतुः इत्यतः सप्रमाणकं व्याचष्टे
--- **परे**ति। दीर्घकालकृतं चिरातीतकालकृतम्। अनुचितं वचनायोग्यं;
-परोपद्रवहेतुत्वात्। दोषान्मात्सर्यादेः।
+॥18.28॥ दीर्घसूत्रित्वं कथं तामसत्वे हेतुः इत्यतः सप्रमाणकं व्याचष्टे -- **परे**ति। दीर्घकालकृतं चिरातीतकालकृतम्। अनुचितं वचनायोग्यं; परोपद्रवहेतुत्वात्। दोषान्मात्सर्यादेः।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 He who is not engaged (in divine duties), who is without any training (in pious duties), who is haughty, treacherous, capable of base deeds, and indolent, who is despondent and given to insinuating the long past faults in others,—he is called Tâmasa actor.
+
+A. Now the difference in Buddhi and Dhriti caused by the different Gunas is explained.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+अयुक्तः प्राकृतः स्तब्धः शठो नैकृतिकोऽलसः । उच्यत इत्यत्र अयुक्तः विवेकिभिरयुक्तः । प्राकृतः प्रकृत्या बद्धः । नैकृतिकः निकृतिसम्बन्धी, कपटीत्यर्थः ।
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+कालस्य दीर्घत्वं नाम कीदृशम् इत्यत आह– चिरातीतेति
+
+॥ २८ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ दीर्घसूत्रत्वम् ‘विषादी दीर्घसूत्री’ इति गीतोक्तम् । ननु यदा कदाचित्काले कृतोऽपि दोषो दीर्घकालकृत एव, सर्वदा कालस्य सत्त्वेन तद्दीर्घत्वस्य सदातनत्वात् । तत्किमुच्यते ‘दीर्घकालम्’ इत्यतोऽत्र विवक्षितं कालस्य दीर्घत्वं व्याचष्टे– चिरेति ॥ चिरातीतकालकृतमित्यर्थः । सूचनायोग्यत्वमुपपादयति– परेति ॥ ‘दोषात्’ इत्यभिधानस्य पदानुवादः ‘मात्सर्यात्’ इति व्याख्या । ‘न मद्वशोऽसौ’ इति चित्ततोदो मात्सर्यम् । आदिशब्देन असूयादिग्रहणम् ॥
+
+**गीताक्षरार्थस्तु** अयुक्त इति ॥ अयुक्तो भगवदर्पणादियोगरहितः, ‘भगवद्भक्तिसामर्थ्यात् प्रकृष्टो न कृतो हि यः । स प्राकृतः...’ उच्यते । स्तब्धो नाम असम्भावनया क्वाप्यनम्रः, शठो गूढद्वेषी, नैकृतिको नीचकर्मा, अलसः प्राप्तकाले कर्मण्युदासीनः , विषादी अवसादन-शीलः, सर्वव्यापारोपरमहेतुमनोदौर्बल्यशील इति स्वामिनः । उपद्रवहेतुत्वात् सूचनायोग्यं चिरातीतकृतं परकृतं दोषं यः सूचयति स दीर्घसूत्री एतादृशश्च कर्ता तामस उच्यते प्राज्ञैः
+
+॥ २८ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+ननु बहुकालकृतस्यात्याज्यतार्थवचनयोग्यत्वेन कथमनुचितत्व-मित्यत आह– चिरातीतकृतमिति ॥ दोषादिति प्रमाणस्यानुवादः, ‘मात्सर्यादेः’ इति व्याख्या
+
+॥ २८ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+दीर्घसूत्री यथा तामसो भवति तथा तत्पदं व्याचष्टे– परेति ॥ २८॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+'भगवद्भक्तिसामर्थ्यात् प्रकृष्टो न कृतो हि यः । स प्राकृतो दीर्घसूत्री कुर्यां पश्चादिति स्मरन् ॥ ' इति शब्दतत्त्वे । प्राप्तकालस्य कर्मणो दीर्घकालेनैव कृतिं सूचयन् दीर्घसूत्रीत्यर्थः । 'अलसो दीर्घसूत्री च सत्त्वयुक् तामसो मतः । अयुक्तो राजसः स्तब्धः प्राकृतो नैकृतिकः१ शठः ॥ एकैकेनेव दोषेण प्रोक्तस्तामसतामसः । दुर्नरत्वं च तिर्यक्त्वं तमश्चैतत् फलं क्रमात् ॥ ' इति च ॥ २८-३० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अयुक्तः कर्तव्येष्वनवहितः। प्राकृतः शास्त्रासंस्कृतचित्तः। स्तब्धः पूज्येष्वनम्रः। शठः परवञ्चनार्थम् अन्यथाजानन्नप्यन्यथावादी। नैष्कृतिकः स्वस्मिन्नुपकारित्वबुद्धिमुत्पाद्य प्रवृत्तिच्छेदनेन स्वार्थपरः। वञ्चक इति यावत्। अलसः अवश्यकर्तव्येष्वप्रवृत्तिशीलः। विषादी सततमसन्तुष्टस्वभावत्वेनानुशोचनशीलः। दीर्घसूत्री निरन्तरं शङ्कासहस्रकलितान्तःकरणत्वेनातिमन्थरप्रकृतिः१ ‘यदद्य कर्तव्यं तन्मासेनापि करोति न वा’ इत्येवंशीकः कर्ता तामस उच्यते । बुद्धिधृत्योस्त्रैविध्यं प्रतिजानीते - बुद्धेरिति ॥
 </details>
 </details>
 
@@ -591,17 +664,12 @@ He who is not engaged (in divine duties), who is without any training (in pious 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.28॥ अयुक्त इति। शास्त्रीयकर्माधिकारी सन् योऽयुक्तः विकर्मस्थः
-अनधिगतविद्यः स्तब्धः आरम्भशिथिलः शठः अभिचारादिकर्मरुचिः वञ्चकः
-कर्मस्वलसो दुःखी दीर्घं सूत्रं कर्त्तव्यता यस्य तथा तामस उच्यते।
+॥18.28॥ अयुक्त इति। शास्त्रीयकर्माधिकारी सन् योऽयुक्तः विकर्मस्थः अनधिगतविद्यः स्तब्धः आरम्भशिथिलः शठः अभिचारादिकर्मरुचिः वञ्चकः कर्मस्वलसो दुःखी दीर्घं सूत्रं कर्त्तव्यता यस्य तथा तामस उच्यते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.28॥ तामसमाहअयुक्त इति। अयुक्तः पूर्वापरानुसन्धानरहितः; प्राकृतः
-प्रकृतिजन्यसद्भावरहितः; स्तब्धः अनम्रः; शठो धूर्तः; नैकृतिकः सर्वावमानी
-कृतावमानी वा; अलसः अनुद्यमी; विषादी अकार्यशोचनस्वभावः; दीर्घसूत्री
-क्षणसाध्यकार्यस्य माससम्पादनशील एतादृशः कर्त्ता तामस उच्यते।
+॥18.28॥ तामसमाहअयुक्त इति। अयुक्तः पूर्वापरानुसन्धानरहितः; प्राकृतः प्रकृतिजन्यसद्भावरहितः; स्तब्धः अनम्रः; शठो धूर्तः; नैकृतिकः सर्वावमानी कृतावमानी वा; अलसः अनुद्यमी; विषादी अकार्यशोचनस्वभावः; दीर्घसूत्री क्षणसाध्यकार्यस्य माससम्पादनशील एतादृशः कर्त्ता तामस उच्यते।
 </details>
 </details>
 
@@ -611,13 +679,61 @@ He who is not engaged (in divine duties), who is without any training (in pious 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.28॥ तामसं कर्तारमाह **-- अयुक्त इति।** अयुक्तोऽनवहितः; प्राकृतो
-विवेकशून्यः; स्तब्धोऽनम्रः; शठः शक्तिगूहनकारी; नैष्कृतिकः परावमानी;
-अलसोऽनुद्यमशीलः; विषादी शोकशीलः; यदद्य वा श्वो या कार्यं तन्मासेनापि न
-संपादयति यः स दीर्घसूत्री; एवंभूतः कर्ता तामस उच्यते। कर्तृत्रैविध्येनैव
-ज्ञातुरपि त्रैविध्यमुक्तं भवति। कर्मत्रैविध्येन च ज्ञेयस्यापि
-त्रैविध्यमुक्तं वेदितव्यम्। बुद्धेस्त्रैविध्येन करणस्यापि
-त्रैविध्यमुक्तं भविष्यति।
+॥18.28॥ तामसं कर्तारमाह **-- अयुक्त इति।** अयुक्तोऽनवहितः; प्राकृतो विवेकशून्यः; स्तब्धोऽनम्रः; शठः शक्तिगूहनकारी; नैष्कृतिकः परावमानी; अलसोऽनुद्यमशीलः; विषादी शोकशीलः; यदद्य वा श्वो या कार्यं तन्मासेनापि न संपादयति यः स दीर्घसूत्री; एवंभूतः कर्ता तामस उच्यते। कर्तृत्रैविध्येनैव ज्ञातुरपि त्रैविध्यमुक्तं भवति। कर्मत्रैविध्येन च ज्ञेयस्यापि त्रैविध्यमुक्तं वेदितव्यम्। बुद्धेस्त्रैविध्येन करणस्यापि त्रैविध्यमुक्तं भविष्यति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/28_ayuktaH_prAkRtaH.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+अयुक्तो ऽनौचित्य-कारी प्राकृतः प्रकृतौ स्व-स्वभाव एव वर्तमानः, यद् एव स्व-मनसि आयाति तद् एवानुतिष्ठति, न तु गुरोर् अपि वचः प्रमाणयतीत्य् अर्थः । नैकृतिकः परापमान-कर्ता ।
+
+तद् एवं ज्ञानिभिर् उक्त-लक्षणः सात्त्विक एव त्यागः कर्तव्यः सात्त्विकम् एव कर्म-निष्ठं ज्ञानम् आश्रयणीयं सात्त्विकम् एव कर्म कर्तव्यं सात्त्विकेनैव कर्त्रा भवितव्यं । एष एव सन्न्यासो ज्ञानिनाम् इति मे ज्ञानं प्रकरणार्थ-निष्कर्षः । भक्तानां तु त्रिगुणातीतम् एव ज्ञानं त्रिगुणातीतं मे कर्म भक्ति-योगाख्यं त्रिगुणातीता एव कर्तारः । यद् उक्तं भगवतैव श्रीमद्-भागवते -
+
+कैवल्यं सात्त्विकं ज्ञानं रजो वैकल्पिकं तु यत् । प्राकृतं तामसं ज्ञानं मन्-निष्ठं निर्गुणं स्मृतम् ॥ (भ्प् ११।२५।२४) इति ।
+
+लक्षणं भक्ति-योगस्य निर्गुणस्य ह्य् उदाहृतम् ॥ (भ्प् ३।२९।११) इति ।
+
+सात्त्विकः कारको ऽसङ्गी रागान्धो राजसः स्मृतः । तामसः स्मृति-विभ्रष्टो निर्गुणो मद्-अपाश्रयः ॥ (भ्प् ११।२५।२६) इति ।
+
+किं च न केवलम् एतत् त्रिकम् एव भक्ति-मते गुणातीतम् अपि तु भक्ति-सम्बन्धि सर्वम् एव गुणातीतम् । यद् उक्तं तत्रैव -
+
+सात्त्विक्याध्यात्मिकी श्रद्धा कर्म-श्रद्धा तु राजसी । तामस्य् अधर्मे या श्रद्धा मत्-सेवायां तु निर्गुणा ॥ (भ्प् ११।२५।२७) इति ।
+
+वनं तु सात्त्विको वासो ग्रामो राजस उच्यते । तामसं द्युत-सदनं मन्-निकेतं तु निर्गुणम् ॥ (भ्प् ११।२५।२५) इति ।
+
+सात्त्विकं सुखम् आत्मोत्थं विषयोत्थं तु राजसम् । तामसं मोह-दैन्योत्थं निर्गुणं मद्-अपाश्रयम् ॥ (भ्प् ११।२५।२९) इति ।
+
+तद् एवं गुणातीतानां भक्तानां भक्ति-सम्बन्धीनि ज्ञान-कर्म-श्रद्धादौ स्व-सुखादीनि सर्वाण्य् एव गुणातीतानि । सात्त्विकानां ज्ञानिनां ज्ञान-सम्बन्धीनि तानि सर्वाणि सात्त्विकान्य् एव । राजसानां कर्मिणां तानि सर्वाणि राजसान्य् एव । तामसानाम् उच्छृङ्खलानां तानि सर्वाणि तामसान्य् एवेति श्री-गीता-भागवतार्थ-दृष्ट्या ज्ञेयम् । ज्ञानिनाम् अपि पुनर् अन्तिम-दशायां ज्ञान-सन्न्यासानन्तरम् उर्वरितया केवलया भक्त्यैव गुणातीतत्वं चतुर्दशाध्याय उक्तम् ॥२८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अयुक्तो ऽनौचित्य-कृत् । प्राकृतः प्रकृतौ स्वभावे वर्तमानः स्व-प्रकृत्य्-अनुसारेणैव, न तु शास्त्रानुसारेण कर्म-कृद् इत्य् अर्थः । स्तब्धो ऽनम्रः शठः स्व-शक्ति-गोपन-कृत् । नैकृतिकः परापमान-कृत् । अलसः प्रारब्धे कर्मणि शिथिलः । विषादी शोकाकुलः । दीर्घ-सूत्री दिवसैक-कर्तव्यं वर्षेणापि यो न करोति । ईदृशः कर्ता तामस ॥२८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/28_ayuktaH_prAkRtaH.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तामसं कर्तारमाह-अयुक्त इति । अयुक्तः अनवहिततया कर्मानुष्ठानायोग्यः, प्राकृतः कर्तव्यविवेकहीनः, स्तब्ध आरब्धेऽपि कार्ये शिथिलः, शठः वञ्चनपरः, नैष्कृतिकः परवृत्तिच्छेदनाभिप्रायेण धर्मादि प्रदर्श्य स्वार्थसाधकः, अलसः आवश्यकेऽपि कर्मण्यनुद्यमशीलः, दीर्घसूत्री च एकद्विदिवसेन साध्यं यत्तन्मासेनापि न साधयति । एवंभूतो यः कर्ता स तामस उच्यते ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अयुक्तः असमाहितः प्राकृतोऽसंस्कृतबुद्धिः स्तब्धोऽविनीतः शठो मूर्खः नैष्कृतिको मात्सर्यवान् अलसः प्रयत्नशून्यो विषादी सदा दुःखी दीर्घसूत्री विलम्बेन कर्मकरश्च कर्ता तामस उच्यते ॥ २८ ॥
+</details>
 
 </details>
 
@@ -628,20 +744,17 @@ He who is not engaged (in divine duties), who is without any training (in pious 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.28 That doer is said to be Tamasika who is unalified, unrefined,
-stubborn, depraved, dishonest, indolent, despondent and dilatory.
+18.28 That doer is said to be Tamasika who is unalified, unrefined, stubborn, depraved, dishonest, indolent, despondent and dilatory.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.28 The agent who is unsteady, naive, unbending, deceitful, wicked,
-\[A variant reading is naikrtikah.-Tr.\] lazy, morose and procrastinating is said to be possessed of tamas.
+18.28 The agent who is unsteady, naive, unbending, deceitful, wicked, \[A variant reading is naikrtikah.-Tr.\] lazy, morose and procrastinating is said to be possessed of tamas.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-18.28 While he whose purpose is infirm, who is low-minded, stubborn,
-dishonest, malicious, indolent, despondent, procrastinating - he may be assumed to be in Darkness.
+18.28 While he whose purpose is infirm, who is low-minded, stubborn, dishonest, malicious, indolent, despondent, procrastinating - he may be assumed to be in Darkness.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -656,21 +769,45 @@ dishonest, malicious, indolent, despondent, procrastinating - he may be assumed 
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.28 अयुक्तः unsteady; प्राकृतः vulgar; स्तब्धः unbending; शठः
-cheating; नैष्कृतिकः malicious; अलसः lazy; विषादी desponding;
-दीर्घसूत्री procrastinating; च and; कर्ता agent; तामसः Tamasic (dark);
-उच्यते is said.Commentary Owing to his vulgar nature he is not able to discriminate between proper and improper actions. His heart is filled with vanity. He will never prostrate himself before the deity or a sage.
-He is very stiff and unbending in his demeanour. He is the very embodiment of deceit; the abode of the passion for gambling and all such vices. He is ever ready to do evil actions. When an opportunity for his doing good occurs; he is utterly slothful and inactive; but he is very alert in doing evil.Prakritah Vulgar Quite uncultured in intellect one who is childish.Stabdhah Unbending (like a stick); not bowing down to anybody.Shathah Cheating concealing his real nature.Naishkritikah Creating arrels and disputes among the people.Alasah Lazy Not doing even that which ought to be done.Dirghasutri Postponing duties too long always slothful not performing even in a month what ought to be done today or tomorrow.
+18.28 अयुक्तः unsteady; प्राकृतः vulgar; स्तब्धः unbending; शठः cheating; नैष्कृतिकः malicious; अलसः lazy; विषादी desponding; दीर्घसूत्री procrastinating; च and; कर्ता agent; तामसः Tamasic (dark); उच्यते is said.Commentary Owing to his vulgar nature he is not able to discriminate between proper and improper actions. His heart is filled with vanity. He will never prostrate himself before the deity or a sage. He is very stiff and unbending in his demeanour. He is the very embodiment of deceit; the abode of the passion for gambling and all such vices. He is ever ready to do evil actions. When an opportunity for his doing good occurs; he is utterly slothful and inactive; but he is very alert in doing evil.Prakritah Vulgar Quite uncultured in intellect one who is childish.Stabdhah Unbending (like a stick); not bowing down to anybody.Shathah Cheating concealing his real nature.Naishkritikah Creating arrels and disputes among the people.Alasah Lazy Not doing even that which ought to be done.Dirghasutri Postponing duties too long always slothful not performing even in a month what ought to be done today or tomorrow.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 An agent who is unsteady, vulgar, arrogant, deceptive, overbearing, indolent, despondent and procrastinating is said to be Tāmasika.
+
+The Tāmasika agent is being described: An agent etc. Unsteady, careless; vulgar, wanting in discrimination; arrogant, not humble; deceptive, concealing one's strength; overbearing, insulting others; indolent, wanting in effort; despondent, sorrowing; procrastinating, not accomplishing even in a month what ought to be done that very day or the day after—such an agent is said to be Tāmasika.
+
+It should be noted that by the description of the threefold agent the threefold knower also is described, and by the description of the threefold action the threefold knowable also is described. By the description of the threefold understanding the threefold instrument will also be described.
 </details>
 
 <details><summary>Telang</summary>
 
 That agent is called dark, who is without application, void of discernment, headstrong, crafty, malicious, lazy, melancholy, and slow.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(18.28–29)*
+
+The agent who is void of application, without discernment, obstinate, deceitful, malicious, slothful, desponding, and procrastinating, is said to be of the quality of darkness. Hear now, O Dhananjaya, the three-fold division of intellect and constancy, according to their qualities, which I am about to declare exhaustively and distinctly.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Unsteady, vulgar, arrogant, dishonest, malicious, indolent, desponding and procrastinating, such an agent is called Tâmasika.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Discordant, vulgar, stubborn, cheating, malicious, indolent, despairful, procrastinating, that actor is called dark.(28)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Discordant, vulgar, stubborn, cheating, malicious, indolent, despairful, procrastinating, that actor is called dark. (28)
+
+** अयुक्तः** unbalanced; **प्राकृतः** vulgar; **स्तब्धः** stubborn; **शठः** cheating; **नैष्कृतिकः** malicious; **अलसः** lazy; **विषादी** despairing; **दीर्घसूत्री** procrastinating; **च** and; **कर्ता** actor; **तामसः** tâmasic.
 </details>
 </details>
 
@@ -681,137 +818,61 @@ That agent is called dark, who is without application, void of discernment, head
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.28।। जो कर्ता असावधान, अशिक्षित, ऐंठ-अकड़वाला, जिद्दी, उपकारीका
-अपकार करनेवाला, आलसी, विषादी और दीर्घसूत्री है, वह तामस कहा जाता है।
+॥18.28॥ जो कर्ता असावधान, अशिक्षित, ऐंठ-अकड़वाला, जिद्दी, उपकारीका अपकार करनेवाला, आलसी, विषादी और दीर्घसूत्री है, वह तामस कहा जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.28।।***व्याख्या --***  **अयुक्तः --** तमोगुण मनुष्यको मूढ़ बना
-देता है (गीता 14। 8)। इस कारण किस समयमें कौनसा काम करना चाहिये किस तरह
-करनेसे हमें लाभ है और किस तरह करनेसे हमें हानि है -- इस विषयमें तामस
-मनुष्य सावधान नहीं रहता अर्थात् वह कर्तव्य और अकर्तव्यके विषयमें सोचता
-ही,नहीं। इसलिये वह अयुक्त अर्थात् असावधान कहलाता है।**प्राकृतः --**
-जिसने शास्त्र; सत्सङ्ग; अच्छी शिक्षा; उपदेश आदिसे न तो अपने जीवनको ठीक
-बनाया है और न अपने जीवनपर कुछ विचार ही किया है; माँबापसे जैसा पैदा हुआ
-है; वैसाकावैसा ही कोरा अर्थात् कर्तव्यअकर्तव्यकी शिक्षासे रहित रहा है;
-ऐसा मनुष्य प्राकृत अर्थात् अशिक्षित कहलाता है।**स्तब्धः --** तमोगुणकी
-प्रधानताके कारण उसके मन; वाणी और शरीरमें अकड़ रहती है। इसलिये वह अपने
-वर्णआश्रममें बड़ेबूढ़े माता; पिता; गुरु; आचार्य आदिके सामने कभी झुकता
-नहीं। वह मन; वाणी और शरीरसे कभी सरलता और नम्रताका व्यवहार नहीं करता;
-प्रत्युत कठोर व्यवहार करता है। ऐसा मनुष्य स्तब्ध अर्थात् ऐंठअकड़वाला
-कहलाता है।  
+॥18.28॥***व्याख्या --***  **अयुक्तः --** तमोगुण मनुष्यको मूढ़ बना देता है (गीता 14। 8)। इस कारण किस समयमें कौनसा काम करना चाहिये किस तरह करनेसे हमें लाभ है और किस तरह करनेसे हमें हानि है -- इस विषयमें तामस मनुष्य सावधान नहीं रहता अर्थात् वह कर्तव्य और अकर्तव्यके विषयमें सोचता ही,नहीं। इसलिये वह अयुक्त अर्थात् असावधान कहलाता है।**प्राकृतः --** जिसने शास्त्र; सत्सङ्ग; अच्छी शिक्षा; उपदेश आदिसे न तो अपने जीवनको ठीक बनाया है और न अपने जीवनपर कुछ विचार ही किया है; माँबापसे जैसा पैदा हुआ है; वैसाकावैसा ही कोरा अर्थात् कर्तव्यअकर्तव्यकी शिक्षासे रहित रहा है; ऐसा मनुष्य प्राकृत अर्थात् अशिक्षित कहलाता है।**स्तब्धः --** तमोगुणकी प्रधानताके कारण उसके मन; वाणी और शरीरमें अकड़ रहती है। इसलिये वह अपने वर्णआश्रममें बड़ेबूढ़े माता; पिता; गुरु; आचार्य आदिके सामने कभी झुकता नहीं। वह मन; वाणी और शरीरसे कभी सरलता और नम्रताका व्यवहार नहीं करता; प्रत्युत कठोर व्यवहार करता है। ऐसा मनुष्य स्तब्ध अर्थात् ऐंठअकड़वाला कहलाता है।  
   
-**शठः --** तामस मनुष्य अपनी एक जिद होनेके कारण दूसरोंकी दी हुई अच्छी
-शिक्षाको; अच्छे विचारोंको नहीं मानता। उसको तो मूढ़ताके कारण अपने ही
-विचार अच्छे लगते हैं। इसलिये वह शठ अर्थात् जिद्दी कहलाता है **(टिप्पणी
-प₀ 909)**।**अनैष्कृतिकः --** जिनसे कुछ उपकार पाया है; उनका प्रत्युपकार
-करनेका जिसका स्वभाव होता है; वह नैष्कृतिक कहलाता है। परन्तु तामस मनुष्य
-दूसरोंसे उपकार पा करके भी उनका उपकार नहीं करता; प्रत्युत उनका अपकार करता
-है; इसलिये वह अनैष्कृतिक कहलाता है।**अलसः --** अपने वर्णआश्रमके अनुसार
-आवश्यक कर्तव्यकर्म प्राप्त हो जानेपर भी तामस मनुष्यको मूढ़ताके कारण वह
-कर्म करना अच्छा नहीं लगता; प्रत्युत सांसारिक निरर्थक बातोंको पड़ेपड़े
-सोचते रहना अथवा नींदमें पड़े रहना अच्छा लगता है। इसलिये उसे आलसी कहा गया
-है।**विषादी --** यद्यपि तामस मनुष्यमें यह विचार होता ही नहीं कि क्या
-कर्तव्य होता है और क्या अकर्तव्य होता है तथा निद्रा; आलस्य; प्रमाद
-आदिमें मेरी शक्तिका; मेरे जीवनके अमूल्य समयका कितना दुरुपयोग हो रहा है;
-तथापि अच्छे मार्गसे और कर्तव्यसे च्युत होनेसे उसके भीतर स्वाभाविक ही एक
-विषाद (दुःख; अशान्ति) होता रहता है। इसलिये उसे विषादी कहा गया
-है।**दीर्घसूत्री --** अमुक काम किस तरीकेसे बढ़िया और जल्दी हो सकता है --
-इस बातको वह सोचता ही नहीं। इसलिये वह किसी काममें अविवेकपूर्वक लग भी जाता
-है तो थोड़े समयमें होनेवाले काममें भी बहुत ज्यादा समय लगा देता है और
-उससे काम भी सुचारुरूपसे नहीं होता। ऐसा मनुष्य दीर्घसूत्री कहलाता
-है।**कर्ता तामस उच्यते --** उपर्युक्त आठ लक्षणोंवाला कर्ता तामस कहलाता
-है।  
+**शठः --** तामस मनुष्य अपनी एक जिद होनेके कारण दूसरोंकी दी हुई अच्छी शिक्षाको; अच्छे विचारोंको नहीं मानता। उसको तो मूढ़ताके कारण अपने ही विचार अच्छे लगते हैं। इसलिये वह शठ अर्थात् जिद्दी कहलाता है **(टिप्पणी प॰ 909)**।**अनैष्कृतिकः --** जिनसे कुछ उपकार पाया है; उनका प्रत्युपकार करनेका जिसका स्वभाव होता है; वह नैष्कृतिक कहलाता है। परन्तु तामस मनुष्य दूसरोंसे उपकार पा करके भी उनका उपकार नहीं करता; प्रत्युत उनका अपकार करता है; इसलिये वह अनैष्कृतिक कहलाता है।**अलसः --** अपने वर्णआश्रमके अनुसार आवश्यक कर्तव्यकर्म प्राप्त हो जानेपर भी तामस मनुष्यको मूढ़ताके कारण वह कर्म करना अच्छा नहीं लगता; प्रत्युत सांसारिक निरर्थक बातोंको पड़ेपड़े सोचते रहना अथवा नींदमें पड़े रहना अच्छा लगता है। इसलिये उसे आलसी कहा गया है।**विषादी --** यद्यपि तामस मनुष्यमें यह विचार होता ही नहीं कि क्या कर्तव्य होता है और क्या अकर्तव्य होता है तथा निद्रा; आलस्य; प्रमाद आदिमें मेरी शक्तिका; मेरे जीवनके अमूल्य समयका कितना दुरुपयोग हो रहा है; तथापि अच्छे मार्गसे और कर्तव्यसे च्युत होनेसे उसके भीतर स्वाभाविक ही एक विषाद (दुःख; अशान्ति) होता रहता है। इसलिये उसे विषादी कहा गया है।**दीर्घसूत्री --** अमुक काम किस तरीकेसे बढ़िया और जल्दी हो सकता है -- इस बातको वह सोचता ही नहीं। इसलिये वह किसी काममें अविवेकपूर्वक लग भी जाता है तो थोड़े समयमें होनेवाले काममें भी बहुत ज्यादा समय लगा देता है और उससे काम भी सुचारुरूपसे नहीं होता। ऐसा मनुष्य दीर्घसूत्री कहलाता है।**कर्ता तामस उच्यते --** उपर्युक्त आठ लक्षणोंवाला कर्ता तामस कहलाता है।  
   
 **विशेष बात**  
   
-छब्बीसवें; सत्ताईसवें और अट्ठाईसवें श्लोकमें जितनी बातें आयीं हैं; वे सब
-कर्ताको लेकर ही कही गयी हैं। कर्ताके जैसे लक्षण होते हैं; उन्हींके
-अनुसार कर्म होते हैं। कर्ता जिन गुणोंको स्वीकार करता है; उन गुणोंके
-अनुसार ही कर्मोंका रूप होता है। कर्ता जिस साधनको करता है; वह साधन
-कर्ताका रूप हो जाता है। कर्ताके आगे जो करण होते हैं; वे भी कर्ताके
-अनुरूप होते हैं। तात्पर्य यह है कि जैसा कर्ता होता है; वैसे ही कर्म; करण
-आदि होते हैं। कर्ता सात्त्विक; राजस अथवा तामस होगा तो कर्म आदि भी
-सात्त्विक; राजस अथवा तामस होंगे।  
+छब्बीसवें; सत्ताईसवें और अट्ठाईसवें श्लोकमें जितनी बातें आयीं हैं; वे सब कर्ताको लेकर ही कही गयी हैं। कर्ताके जैसे लक्षण होते हैं; उन्हींके अनुसार कर्म होते हैं। कर्ता जिन गुणोंको स्वीकार करता है; उन गुणोंके अनुसार ही कर्मोंका रूप होता है। कर्ता जिस साधनको करता है; वह साधन कर्ताका रूप हो जाता है। कर्ताके आगे जो करण होते हैं; वे भी कर्ताके अनुरूप होते हैं। तात्पर्य यह है कि जैसा कर्ता होता है; वैसे ही कर्म; करण आदि होते हैं। कर्ता सात्त्विक; राजस अथवा तामस होगा तो कर्म आदि भी सात्त्विक; राजस अथवा तामस होंगे।  
   
-सात्त्विक कर्ता अपने कर्म; बुद्धि आदिको सात्त्विक बनाकर सात्त्विक सुखका
-अनुभव करते हुए असङ्गतापूर्वक परमात्मतत्त्वसे अभिन्न हो जाता है --
-**दुःखान्तं च निगच्छति** (गीता 18। 36)। कारण कि सात्त्विक कर्ताका ध्येय
-परमात्मा होता है। इसलिये वह कर्तृत्वभोक्तृत्वसे रहित होकर चिन्मय
-तत्त्वसे अभिन्न हो जाता है क्योंकि वह तात्त्विक स्वरूपसे अभिन्न ही था।
-परन्तु राजसतामस कर्ता राजसतामस कर्म; बुद्धि आदिके साथ तन्मय होकर
-राजसतामस सुखमें लिप्त होता है। इसलिये वह परमात्मतत्त्वसे अभिन्न नहीं हो
-सकता। कारण कि राजसतामस कर्ताका उद्देश्य परमात्मा नहीं होता और उसमें
-जडताका बन्धन भी अधिक होता है।  
+सात्त्विक कर्ता अपने कर्म; बुद्धि आदिको सात्त्विक बनाकर सात्त्विक सुखका अनुभव करते हुए असङ्गतापूर्वक परमात्मतत्त्वसे अभिन्न हो जाता है -- **दुःखान्तं च निगच्छति** (गीता 18। 36)। कारण कि सात्त्विक कर्ताका ध्येय परमात्मा होता है। इसलिये वह कर्तृत्वभोक्तृत्वसे रहित होकर चिन्मय तत्त्वसे अभिन्न हो जाता है क्योंकि वह तात्त्विक स्वरूपसे अभिन्न ही था। परन्तु राजसतामस कर्ता राजसतामस कर्म; बुद्धि आदिके साथ तन्मय होकर राजसतामस सुखमें लिप्त होता है। इसलिये वह परमात्मतत्त्वसे अभिन्न नहीं हो सकता। कारण कि राजसतामस कर्ताका उद्देश्य परमात्मा नहीं होता और उसमें जडताका बन्धन भी अधिक होता है।  
   
-अब यहाँ शङ्का हो सकती है कि कर्ताका सात्त्विक होना तो ठीक है; पर कर्म
-सात्त्विक कैसे होते हैं इसका समाधान यह है कि जिस कर्मके साथ कर्ताका राग
-नहीं है; कर्तृत्वाभिमान नहीं है; लेप (फलेच्छा) नहीं है; वह कर्म
-सात्त्विक हो जाता है। ऐसे सात्त्विक कर्मसे अपना और दुनियाका बड़ा भला
-होता है। उस सात्त्विक कर्मका जिनजिन वस्तु; व्यक्ति; पदार्थ; वायुमण्डल
-आदिके साथ सम्बन्ध होता है; उन सबमें निर्मलता आ जाती है क्योंकि निर्मलता
-सत्त्वगुणका स्वभाव है -- **तत्र सत्त्वं निर्मलत्वात्** (गीता 14। 6)।  
+अब यहाँ शङ्का हो सकती है कि कर्ताका सात्त्विक होना तो ठीक है; पर कर्म सात्त्विक कैसे होते हैं इसका समाधान यह है कि जिस कर्मके साथ कर्ताका राग नहीं है; कर्तृत्वाभिमान नहीं है; लेप (फलेच्छा) नहीं है; वह कर्म सात्त्विक हो जाता है। ऐसे सात्त्विक कर्मसे अपना और दुनियाका बड़ा भला होता है। उस सात्त्विक कर्मका जिनजिन वस्तु; व्यक्ति; पदार्थ; वायुमण्डल आदिके साथ सम्बन्ध होता है; उन सबमें निर्मलता आ जाती है क्योंकि निर्मलता सत्त्वगुणका स्वभाव है -- **तत्र सत्त्वं निर्मलत्वात्** (गीता 14। 6)।  
   
-दूसरी बात; पतञ्जलि महाराजने रजोगुणको क्रियात्मक ही माना है --
-**प्रकाशक्रियास्थितिशीलं भूतेन्द्रियात्मकं भोगापवर्गार्थं दृश्यम्।**
-(योगदर्शन 2। 18)। परन्तु गीता रजोगुणको क्रियात्मक मानते हुए भी
-मुख्यरूपसे रागात्मक ही मानती है -- **रजो रागात्मकं विद्धि** (14। 7)।
-वास्तवमें देखा जाय तो राग ही बाँधनेवाला है; क्रिया नहीं।  
+दूसरी बात; पतञ्जलि महाराजने रजोगुणको क्रियात्मक ही माना है -- **प्रकाशक्रियास्थितिशीलं भूतेन्द्रियात्मकं भोगापवर्गार्थं दृश्यम्।** (योगदर्शन 2। 18)। परन्तु गीता रजोगुणको क्रियात्मक मानते हुए भी मुख्यरूपसे रागात्मक ही मानती है -- **रजो रागात्मकं विद्धि** (14। 7)। वास्तवमें देखा जाय तो राग ही बाँधनेवाला है; क्रिया नहीं।  
   
-गीतामें कर्म तीन प्रकारके बताये गये हैं -- सात्त्विक; राजस और तामस (18।
-23 -- 25)। कर्म करनेवालेका भाव सात्त्विक होगा तो वे कर्म सात्त्विक हो
-जायँगे; भाव राजस होगा तो वे कर्म राजस हो जायँगे और भाव तामस होगा तो वे
-कर्म तामस हो जायँगे। इसलिये भगवान्ने केवल क्रियाको रजोगुणी नहीं माना
-है।  
+गीतामें कर्म तीन प्रकारके बताये गये हैं -- सात्त्विक; राजस और तामस (18। 23 -- 25)। कर्म करनेवालेका भाव सात्त्विक होगा तो वे कर्म सात्त्विक हो जायँगे; भाव राजस होगा तो वे कर्म राजस हो जायँगे और भाव तामस होगा तो वे कर्म तामस हो जायँगे। इसलिये भगवान्ने केवल क्रियाको रजोगुणी नहीं माना है।  
   
-***सम्बन्ध --***  सभी कर्म विचारपूर्वक किये जाते हैं। उन कर्मोंके
-विचारमें बुद्धि और धृति -- इन कर्मसंग्राहक करणोंकी प्रधानता होनेसे अब
-आगे उनके भेद बताते हैं।
+***सम्बन्ध --***  सभी कर्म विचारपूर्वक किये जाते हैं। उन कर्मोंके विचारमें बुद्धि और धृति -- इन कर्मसंग्राहक करणोंकी प्रधानता होनेसे अब आगे उनके भेद बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.28।। यहाँ तामस ज्ञान से प्रेरित होकर तामस कर्म करने वाले तामस कर्ता
-का विस्तृत वर्णन किया गया है। अयुक्त जिसका मन; बुद्धि के साथ युक्त न हो
-वह व्यक्ति अयुक्त कहलाता है। बुद्धि के मार्गदर्शन की उपेक्षा करके तामसिक
-कर्ता अपनी मनमानी ही करता है; बुद्धिमानी नहीं प्राकृत अत्यन्त असभ्य और
-असंस्कृत बुद्धि का पुरुष प्राकृत कहा जाता है। सुसंस्कृत पुरुष वह है; जो
-अपने मन की निम्नस्तरीय प्रवृत्तियों को अपने वश में रखता है। किन्तु तामसी
-पुरुष अयुक्त होने के कारण प्राकृत स्वभाव का होता है। उसे अपने ऊपर किसी
-भी प्रकार का संयम नहीं होता। बुद्धि का दर्पण दर्शाने पर भी वह स्वीकार
-नहीं करता कि दर्पण में प्रतिबिम्बित असभ्यता आदि अवगुण उसके अपने ही
-हैं। स्तब्ध एक दण्ड के समान वह कभी किसी के आगे नम्रभाव से नतमस्तक नहीं
-होता। वह ऐसा हठी और दुराग्रही होता है कि किसी के सदुपदेश का वह श्रवण भी
-नहीं करना चाहता; पालन करना तो दूर की बात है। किसी का भी उपदेश उसे सहन
-नहीं होता है। शठ अर्थात् मायावी। तामस कर्ता पर कभी विश्वास नहीं किया जा
-सकता; क्यों कि वह अपने वास्तविक उद्देश्यों को गुप्त रखकर लोगों की वंचना
-करने के लिए अन्य प्रकार के कार्य करता है। प्रवंचना के ऐसे कार्यों से
-समाज के लोगों को दुख और कष्ट भोगने पड़ते हैं। नैष्कृतिक श्री शंकराचार्य
-इसका अर्थ बताते हुए कहते हैं; तामसिक कर्ता परवृत्तिच्छेदनपर अर्थात्
-दूसरे की आजीविका का नाश करने वाला होता है। अन्य लोगों के साथ लड़ाई झगड़ा
-करने पर सदैव उतारू रहता है और शत्रुता और बदले की भावना रखता है। अलस तामस
-कर्ता सहज ही किसी कार्य में प्रवृत्त नहीं होता; कर्तव्य कर्म में भी
-नहीं। बिना परिश्रम के फलोपभोग की उसकी कामना रहती है। ऐसा आलसी पुरुष
-विचार करने में भी असमर्थ होता है। लंका के तीन बन्धु विभीषण; रावण और
-कुम्भकर्ण क्रमश सात्त्विक; राजसिक और तामसिक कर्ताओं के प्रतीक हैं। विषादी
-सदा उदास रहता है। किसी भी वस्तु या व्यक्ति से वह सन्तुष्ट नहीं रहता।
-जीवन की चुनौतियों का सामना करने की न उसमें क्षमता होती हैं और न दृढ़ता।
-इसलिए; वह किसी ऐसे सुरक्षित स्थान पर निवास करना चाहता है; जहाँ जगत् की
-समस्याएं न हों और वह निर्विघ्न रूप से विषयोपभोग,कर सके। दीर्घसूत्री वह
-पुरुष जो तत्काल करने योग्य कर्म को कल करेंगे ऐसा कहतेकहते एक मास के
-पश्चात् भी नहीं करता है; दीर्घसूत्री कहलाता है। वह शीघ्र निर्णय नहीं ले
-सकता और यदि ले भी लेता है; तो उसे कार्यान्वित कर नहीं पाता। इस प्रकार;
-तीन श्लोकों में भगवान् श्रीकृष्ण ने त्रिविध कर्ताओं के आन्तरिक स्वभाव का
-अत्यन्त सुन्दर चित्रण किया है। यह सदैव ध्यान रहे कि उपर्युक्त चित्रण
-परपरीक्षण के लिए न होकर आत्मनिरीक्षण एवं आत्मसुधार के लिए है। भगवान् आगे
-कहते हैं
+॥18.28॥ यहाँ तामस ज्ञान से प्रेरित होकर तामस कर्म करने वाले तामस कर्ता का विस्तृत वर्णन किया गया है। अयुक्त जिसका मन; बुद्धि के साथ युक्त न हो वह व्यक्ति अयुक्त कहलाता है। बुद्धि के मार्गदर्शन की उपेक्षा करके तामसिक कर्ता अपनी मनमानी ही करता है; बुद्धिमानी नहीं प्राकृत अत्यन्त असभ्य और असंस्कृत बुद्धि का पुरुष प्राकृत कहा जाता है। सुसंस्कृत पुरुष वह है; जो अपने मन की निम्नस्तरीय प्रवृत्तियों को अपने वश में रखता है। किन्तु तामसी पुरुष अयुक्त होने के कारण प्राकृत स्वभाव का होता है। उसे अपने ऊपर किसी भी प्रकार का संयम नहीं होता। बुद्धि का दर्पण दर्शाने पर भी वह स्वीकार नहीं करता कि दर्पण में प्रतिबिम्बित असभ्यता आदि अवगुण उसके अपने ही हैं। स्तब्ध एक दण्ड के समान वह कभी किसी के आगे नम्रभाव से नतमस्तक नहीं होता। वह ऐसा हठी और दुराग्रही होता है कि किसी के सदुपदेश का वह श्रवण भी नहीं करना चाहता; पालन करना तो दूर की बात है। किसी का भी उपदेश उसे सहन नहीं होता है। शठ अर्थात् मायावी। तामस कर्ता पर कभी विश्वास नहीं किया जा सकता; क्यों कि वह अपने वास्तविक उद्देश्यों को गुप्त रखकर लोगों की वंचना करने के लिए अन्य प्रकार के कार्य करता है। प्रवंचना के ऐसे कार्यों से समाज के लोगों को दुख और कष्ट भोगने पड़ते हैं। नैष्कृतिक श्री शंकराचार्य इसका अर्थ बताते हुए कहते हैं; तामसिक कर्ता परवृत्तिच्छेदनपर अर्थात् दूसरे की आजीविका का नाश करने वाला होता है। अन्य लोगों के साथ लड़ाई झगड़ा करने पर सदैव उतारू रहता है और शत्रुता और बदले की भावना रखता है। अलस तामस कर्ता सहज ही किसी कार्य में प्रवृत्त नहीं होता; कर्तव्य कर्म में भी नहीं। बिना परिश्रम के फलोपभोग की उसकी कामना रहती है। ऐसा आलसी पुरुष विचार करने में भी असमर्थ होता है। लंका के तीन बन्धु विभीषण; रावण और कुम्भकर्ण क्रमश सात्त्विक; राजसिक और तामसिक कर्ताओं के प्रतीक हैं। विषादी सदा उदास रहता है। किसी भी वस्तु या व्यक्ति से वह सन्तुष्ट नहीं रहता। जीवन की चुनौतियों का सामना करने की न उसमें क्षमता होती हैं और न दृढ़ता। इसलिए; वह किसी ऐसे सुरक्षित स्थान पर निवास करना चाहता है; जहाँ जगत् की समस्याएं न हों और वह निर्विघ्न रूप से विषयोपभोग,कर सके। दीर्घसूत्री वह पुरुष जो तत्काल करने योग्य कर्म को कल करेंगे ऐसा कहतेकहते एक मास के पश्चात् भी नहीं करता है; दीर्घसूत्री कहलाता है। वह शीघ्र निर्णय नहीं ले सकता और यदि ले भी लेता है; तो उसे कार्यान्वित कर नहीं पाता। इस प्रकार; तीन श्लोकों में भगवान् श्रीकृष्ण ने त्रिविध कर्ताओं के आन्तरिक स्वभाव का अत्यन्त सुन्दर चित्रण किया है। यह सदैव ध्यान रहे कि उपर्युक्त चित्रण परपरीक्षण के लिए न होकर आत्मनिरीक्षण एवं आत्मसुधार के लिए है। भगवान् आगे कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.28।। अयुक्त, प्राकृत, स्तब्ध, शठ, नैष्कृतिक, आलसी, विषादी और
-दीर्घसूत्री कर्ता तामस कहा जाता है।।
+॥18.28॥ अयुक्त, प्राकृत, स्तब्ध, शठ, नैष्कृतिक, आलसी, विषादी और दीर्घसूत्री कर्ता तामस कहा जाता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जो कर्ता अयुक्त, शिक्षासे रहित, घमंडी[८], धूर्त[९] और दूसरोंकी जीविकाका नाश करनेवाला[१०] तथा शोक करनेवाला आलसी[११] और दीर्घसूत्री[१२] है—वह तामस कहा जाता है[१३]॥२८॥  
+सम्बन्ध—इस प्रकार तत्त्वज्ञानमें सहायक सात्त्विकभावको ग्रहण करानेके लिये और उसके विरोधी राजस-तामस भावोंका त्याग करानेके लिये कर्म-प्रेरणा और कर्म संग्रहमेंसे ज्ञान, कर्म और कर्ताके सात्त्विक आदि तीन-तीन भेद क्रमसे बतलाकर अब बुद्धि और धृतिके सात्त्विक, राजस और तामस—इस प्रकार त्रिविध भेद क्रमशः बतलानेकी प्रस्तावना करते हुए बतलाते हैं—
+
+[१०]:नाना प्रकारसे दूसरोंकी वृत्तिमें बाधा डालना ही जिसका स्वभाव है—ऐसे मनुष्यको दूसरोंकी जीविकाका नाश करनेवाला कहते हैं।
+
+[११]:जिसका रात-दिन पड़े रहनेका स्वभाव है, किसी भी शास्त्रीय या व्यावहारिक कर्तव्यकर्ममें जिसकी प्रवृत्ति और उत्साह नहीं होते, जिसके अन्तःकरण और इन्द्रियोंमें आलस्य भरा रहता है—वह मनुष्य ‘आलसी’ है।
+
+[१२]:जो किसी कार्यका आरम्भ करके बहुत कालतक उसे पूरा नहीं करता—आज कर लेंगे, कल कर लेंगे, इस प्रकार विचार करते-करते एक रोजमें हो जानेवाले कार्यके लिये बहुत समय निकाल देता है और फिर भी उसे पूरा नहीं कर पाता—ऐसे शिथिल प्रकृतिवाले मनुष्यको ‘दीर्घसूत्री’ कहते हैं।
+
+[१३]:जिस पुरुषमें उपर्युक्त समस्त लक्षण घटते हों या उनमेंसे कितने ही लक्षण घटते हों, उसे तामस कर्ता समझना चाहिये।
+
+[८]:जिसका स्वभाव अत्यन्त कठोर है, जिसमें विनयका अत्यन्त अभाव है, जो सदा ही घमंडमें चूर रहता है—अपने सामने दूसरोंको कुछ भी नहीं समझता—ऐसे मनुष्यको ‘घमंडी’ कहते हैं।
+
+[९]:जो दूसरोंको ठगनेवाला वंचक है, द्वेषको छिपाये रखकर गुप्तभावसे दूसरोंका अपकार करनेवाला है, मन-ही-मन दूसरोंका अनिष्ट करनेके लिये दाव-पेंच सोचता रहता है—ऐसे मनुष्यको ‘धूर्त’ कहते हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.28॥ जो कर्ता अयुक्त (कर्म भावना का न होना, सही चेतना न होना) हो, स्तब्ध हो, आलसी हो, विषादी तथा दीर्घ सूत्री हो (लम्बा खीचने वाला हो) (जिसकी कर्म न करने में ही रुची हो तथा आलस से भरा हो) - ऐसे कर्ता को तामसिक कहते हैं ।
 </details>
 </details>
 

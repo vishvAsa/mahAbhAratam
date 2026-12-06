@@ -16,7 +16,7 @@ title = "35 क्षेत्र-क्षेत्रज्ञयोर्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/35_xetra-xetraJNayor.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 क्षेत्रक्षेत्रज्ञयोरेवमन्तरं ज्ञानचक्षुषा।  
 भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम्॥13.35॥
@@ -33,6 +33,7 @@ title = "35 क्षेत्र-क्षेत्रज्ञयोर्"
 ॥13.34॥**एवम्** उक्तेन प्रकारेण  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.35॥अथैतद्-अध्याय-प्रधानार्थ-भूत-हेयोपादेय-- तद्-उपाय-विज्ञानस्य फलम् उच्यते - क्षेत्र--क्षेत्र-ज्ञयोर् इति।  
@@ -43,6 +44,7 @@ title = "35 क्षेत्र-क्षेत्रज्ञयोर्"
 **क्षेत्रक्षेत्रज्ञयोर् अन्तरं** विशेषं 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 अज्ञत्व-वेदितृत्व- धार्यत्व-धारकत्व- शेषत्व-शेषित्वादि-प्रकारेणेत्य् अर्थः। अन्तरम् अवकाशावधि- परिधानान्तर्धि-भेद-तादर्थ्ये [अमरः3।3।186] इत्य् अनेकार्थस्यान्तर-शब्दस्यात्र विवक्षितम् आह — विशेषम् इति।
@@ -52,6 +54,7 @@ title = "35 क्षेत्र-क्षेत्रज्ञयोर्"
 विवेक-विषय-**ज्ञाना**ख्येन **चक्षुषा ये विदुः**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Those who discern thus in the described manner the difference, namely, the difference between the body and the knower of the body with the eye of knowledge or discrimination,
@@ -68,9 +71,11 @@ Those who discern thus in the described manner the difference, namely, the diffe
 </details>
 </details>
 
+
 **भूत-प्रकृति-मोक्षं च;**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 and also the means of deliverance from manifested Prakrti -
@@ -90,9 +95,11 @@ and also the means of deliverance from manifested Prakrti -
 </details>
 </details>
 
+
 **ते परं यान्ति** निर्मुक्त-बन्धनम्; आत्मानं प्राप्नुवन्ति।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 they attain the highest, namely, the self. They are completely delivered from bondage.
@@ -105,10 +112,12 @@ they attain the highest, namely, the self. They are completely delivered from bo
 </details>
 </details>
 
+
 मोक्ष्यते अनेन इति **मोक्षः**;  
 अमानित्वादिकम् उक्तं मोक्ष-साधनम् इत्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Moksa is that by which deliverance is effected. The means of deliverance as already stated consists of alities beginning with modesty (13.7).
@@ -130,6 +139,7 @@ Moksa is that by which deliverance is effected. The means of deliverance as alre
 </details>
 </details>
 
+
 क्षेत्र-क्षेत्रज्ञयोर् विवेक-विषयेण +उक्तेन ज्ञानेन  
 तयोर् विवेकं विदित्वा  
 भूताकार-परिणत-प्रकृति-मोक्षोपायम्  
@@ -139,6 +149,7 @@ Moksa is that by which deliverance is effected. The means of deliverance as alre
 अनवच्छिन्न-ज्ञान-लक्षणम् आत्मानं प्राप्नुवन्तीत्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They, through the knowledge already imparted concerning the differences between the body and the self, know those differences existing between them. Then learning about modesty etc., which form the means of deliverance from Prakrti that has devleoped into material elements constituting the body, they have to practise these virtues, and they will thery be absolutely delivered from bondage and will reach the self marked by infinite knowledge abiding in Its own form.
@@ -156,6 +167,44 @@ They, through the knowledge already imparted concerning the differences between 
 </details>
 </details>
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'As being single, the Sun illumines all the world, so does the Kshetrī, (soul) Bhārata! illumine all the Kshetra, (body).'
+
+The Sun, singly by his light, illuminates all the world. Like this does the Kshetri (=Kshetrajña=ātma) shine by the light of his intelligence in the Kshetra or his tabernacle, the body—everywhere outside and inside it from top of head to toe of foot—by thinking: 'this is my Kshetra (or residence), its state is such and so on.
+
+Hence as the Sun in his capacity of illuminater differs from the world, the illuminated, so ātma, according to the description given or in its capacity of cognizer, differs from the Kshetra the cognized, and is therefore of a unique nature as distinguished from Kshetra.
+
+Difference=(antaram)=the distinctive characteristics of Kshetra (matter) and Kshetrajña (soul).
+
+Wisdom-eye=(jñāna-chakshush)=the eye of discrimination.
+
+Bhūta-prakṛiti-moksha=matter as manifested in its differentiated aspects of diverse existences. This is bhūta-prakṛiti, (as distinguished from primordial or root-matter).
+
+Moksha=deliverance=that which effects deliverance, viz; the means of such deliverance as stated in 'Reverence' (etc., Gi: XIII-7-ff).
+
+Hence, those who comprehend (1) the distinction subsisting between matter (kshetra) and soul (kshetrajña) and (2) the means of effecting escape from the trammels of manifested corporeal existence—those means being the practice of such virtues as amānitvam (reverence) etc., already enumerated, (XIII-7 ff)—reach the param=the Transcendent, viz., the enfranchised ātma, or find ātma in its essential state of unhampered or infinitely expanded consciousness[^gov_13_35_1] (intelligence).
+
+[^gov_13_35_1]: 'This is the process of unravelling and unfolding' recognized by Bruns and others down to Tyndall. Cp: Śaunaka's; 'Yathodapāna-karaṇāt etc.' = 'All that's done's this: What already is, is made manifest, etc.' P. 104. Foot: note: Tatva-traya by Yogi S. Pārthasārathi Aiyangar.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those who can see the difference, with an eye of Knowledge (Jnaana-nethra), between the Body (Kshethra – Field) and the Soul (Knower of the Field – Kshethrajna) and the means of liberation from PrakRuthi, will attain the Supreme (the highest state, Parama-Padham of the Supreme-Self - Sri-VaikunTam of Bhagavaan Sri-Krishna).
+
+(There are a lot of references to this Self and the Super-Self, in the Upanishaths – He is the inner controller and the Immortal Self, in BRuhadhaaraNyaka-Upanishat 3-7-3 & 3-8-3: यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद यस्य पृथिवी शरीरं यः पृथिवीम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥ and सा होवाच यद् ऊर्ध्वं याज्ञवल्क्य दिवो यद् अवाक् पृथिव्या यद् अन्तरा द्यावा-पृथिवी इमे यद् भूतं च भवच् च भविष्यच् चेत्य् आचक्षते कस्मिꣳस् तद् ओतं च प्रोतं चेति ॥. Similarly, SvethaaSvathaara-Upanishat 4-9 & 4-10 state that, the individual Self is confined by Maaya, and Maaya is PrakRuthi and the possessor of Maaya is the Supreme Lord Sriman-Narayana: छन्दांसि यज्ञाः क्रतवो व्रतानि भूतं भव्यं यच् च वेदा वदन्ति । अस्मान् मायी सृजते विश्वम् एतत् तस्मिंश् चान्यो मायया सन्निरुद्धः ॥ and मायां तु प्रकृतिं विद्यान् मायिनं च महेश्वरम् । तस्यावयव-भूतैस् तु व्याप्तं सर्वम् इदं जगत् ॥. Also, that the Lord alone rules both the perishable PrakRuthi and the imperishable Self in SvethaaSvathaara-Upanishat 1-10 as:- क्षरं प्रधानम् अमृताक्षरं हरः क्षरात्मानाव् ईशते देव एकः ।…. Also Subaala-Upanishat -7, states that the Divine Lord is Sriman-Narayana:… स एष सर्व-भूतान्तरात्मापहत-पाप्मा दिव्यो देव एको नारायणः ॥….
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे  
+क्षेत्र-क्षेत्रज्ञ-विभाग-योगो नाम त्रयो-दशो ऽध्यायः ॥१३॥
+
+ithi Srimath Bhagavath-Giithaasu Upanishathsu Bramha-vidyaayaam Yoga Saasthre Sri  
+Krishna-Arjuna samvaadhe kshethra-kshethrajna-vibhaaga Yogo naama thrayodhasa:-aDhyaaya: 13.
+
+Thus ends the Thirteenth Chapter named Kshethra-Kshethrajna-vibhaagaYoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
+</details>
 </details>
 
 </div>
@@ -168,48 +217,62 @@ They, through the knowledge already imparted concerning the differences between 
 ॥13.35॥ --,**क्षेत्र-क्षेत्र-ज्ञयोः** यथाव्याख्यातयोः **एवं** यथा-प्रदर्शित-प्रकारेण **अन्तरम्** इतरेतर-वैलक्षण्य-विशेषं **ज्ञान-चक्षुषा** शास्त्राचार्य-प्रसादोपदेश-जनितम् आत्म-प्रत्ययिकं ज्ञानं चक्षुः;  
 तेन ज्ञान-चक्षुषा; **भूत-प्रकृति-मोक्षं च**; भूतानां प्रकृतिः अविद्यालक्षणा अव्यक्ताख्या;  
 तस्याः भूत-प्रकृतेः मोक्षणम् अभाव-गमनं च **ये विदुः** विजानन्ति; यान्ति गच्छन्ति **  
-ते परं** परमात्म-तत्त्वं ब्रह्म; न पुनः देहं आददते इत्य् अर्थः॥इति श्रीमत्-परमहंसपरिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये
-
-त्रयोदशो ऽध्यायः॥
-
-श्रीमच्छंकर-भगवत्-पाद-विरचितम्
-
-श्रीमद्-भगवद्-गीता-भाष्यम्
-</details>
+ते परं** परमात्म-तत्त्वं ब्रह्म; न पुनः देहं आददते इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.35॥ --,**क्षेत्रक्षेत्रज्ञयोः** यथाव्याख्यातयोः **एवं** यथाप्रदर्शितप्रकारेण **अन्तरम्** इतरेतरवैलक्षण्यविशेषं **ज्ञानचक्षुषा** शास्त्राचार्यप्रसादोपदेशजनितम् आत्मप्रत्ययिकं ज्ञानं चक्षुः; तेन ज्ञानचक्षुषा; **भूतप्रकृतिमोक्षं च**; भूतानां प्रकृतिः अविद्यालक्षणा अव्यक्ताख्या; तस्याः भूतप्रकृतेः मोक्षणम् अभावगमनं च **ये विदुः** विजानन्ति; यान्ति गच्छन्ति **ते परं** परमात्मतत्त्वं ब्रह्म; न पुनः देहं आददते इत्यर्थः॥इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य,श्रीमच्छंकरभगवतः कृतौ श्रीमद्भगवद्गीताभाष्ये
-
-त्रयोदशोऽध्यायः॥
-
-श्रीमच्छंकरभगवत्पादविरचितम्
-
-श्रीमद्भगवद्गीताभाष्यम्
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-MISSING. Alternate translation - 
+MISSING. Alternate translation -
 
 13.35 Ye, those who; viduh, know; evam, thus, in the manner described above; jnana-caksusa, through the eye of wisdom-the eye is the realization in the form of the knowledge of the Self, which arises from following the instructions of the scriptures and teachers; through that eye of wisdom; antaram, the distinction, the particular mutual distinction; ksetra-ksetrajnayoh, beween the field and the Knower of the field as they have been explained; and bhuta-prakrti-moksam, the annihilation of the Matrix of beings-the Matrix of beings is that which is described as ignorance and is called the Unmanifest; (those who know) the annihilation (moksanam) of that Matrix of beings; te, they; yanti, reach, go to; param, the Supreme, to Brahman, the Reality which is the suprme Goal. The idea is that they do not take up a body again.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.35॥सारे अध्यायके अर्थका उपसंहार करनेके लिये यह श्लोक ( कहा जाता है ) --, जो पुरुष शास्त्र और आचार्यके उपदेशसे उत्पन्न आत्मसाक्षात्काररूप ज्ञाननेत्रोंद्वारा? पहले बतलाये हुए क्षेत्र और क्षेत्रज्ञके अन्तरको? -- उनकी पारस्परकि विलक्षणताको? इस पूर्वदर्शित प्रकारसे जान लेते हैं? और वैसे ही अव्यक्त नामक अविद्यारूप भूतोंकी प्रकृतिके मोक्षको? यानी उसका अभाव कर देनेको भी जानते हैं? वे परमार्थतत्त्वस्वरूप ब्रह्मको प्राप्त हो जाते हैं? पुनर्जन्म नहीं पाते।
+॥13.35॥ सारे अध्यायके अर्थका उपसंहार करनेके लिये यह श्लोक ( कहा जाता है ) --, जो पुरुष शास्त्र और आचार्यके उपदेशसे उत्पन्न आत्मसाक्षात्काररूप ज्ञाननेत्रोंद्वारा? पहले बतलाये हुए क्षेत्र और क्षेत्रज्ञके अन्तरको? -- उनकी पारस्परकि विलक्षणताको? इस पूर्वदर्शित प्रकारसे जान लेते हैं? और वैसे ही अव्यक्त नामक अविद्यारूप भूतोंकी प्रकृतिके मोक्षको? यानी उसका अभाव कर देनेको भी जानते हैं? वे परमार्थतत्त्वस्वरूप ब्रह्मको प्राप्त हो जाते हैं? पुनर्जन्म नहीं पाते।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.34॥ अध्यायार्थं सफलमुपसंहरति -- **समस्तेति।** विशेषं
-कौटस्थ्यपरिणामादि-लक्षणं तद् एवम् अमानित्वादि-निष्ठतया
-क्षेत्र-क्षेत्रज्ञ–याथात्म्य-विज्ञानवतः सर्वानर्थ-निवृत्त्या
-परिपूर्ण-परम् आनन्दाविर्भाव-लक्षण-पुरुषार्थ-सिद्धिर् इति सिद्धम्।  
-इति
-श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ
-त्रयोदशो ऽध्यायः॥13॥
+॥13.34॥ अध्यायार्थं सफलमुपसंहरति -- **समस्तेति।** विशेषं कौटस्थ्यपरिणामादि-लक्षणं तद् एवम् अमानित्वादि-निष्ठतया क्षेत्र-क्षेत्रज्ञ–याथात्म्य-विज्ञानवतः सर्वानर्थ-निवृत्त्या परिपूर्ण-परम् आनन्दाविर्भाव-लक्षण-पुरुषार्थ-सिद्धिर् इति सिद्धम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् सास्तिरत्तिऩालुम्, कुरु उबदेसत्ताल् उण्डाऩ आत्मसाक्षात्कार रूब ञाऩक् कण्गळिऩ् वऴियाग मुऩ्बु कूऱप् पट्ट क्षेत्तिर, क्षेत्तिरक्ञङ्गळुडैय वेऱ्ऱुमैयै अवैगळिऩ् परस्पर विलक्षणत्तऩ्मैयै मुऩ्बु काण्बिक् कप्पट्टवाऱु अऱिगिऱाऩो, मेलुम् अव्वाऱे अव्यक्तम् ऎऩप्पडुम् अवित्यारूब पिराणिगळदु प्रक्रुदियिऩ् इल्लामल् पोवदै अऱिगिऱार्गळो अवर्गळ् परमार्त्त तत्तुवमागिय पिरह्मत्तै अऱिगिऱार्गळ् (अडैगिऱार्गळ्). अवर्गळ् मऱुबडि युम् सरीरत्तै ऎडुप्पदिल्लै।
+
+</details>
+
+</details>
+
+इति श्रीमत्-परमहंसपरिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये
+
+त्रयोदशो ऽध्यायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इति श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ त्रयोदशो ऽध्यायः॥13॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ओम् तत्सदीदि श्रीमत्पगवत्कीदासू उबनिषत्सु प्रह्म वित्यायाम् योगसास्त्रे श्रीक्रुष्णार्जुऩ संवादे क्षेत्रक्षेत्रक्ञयोगो नाम त्रयोदसोत्याय:
+
+</details>
+
+</details>
+
+श्रीमच्छंकर-भगवत्-पाद-विरचितम्
+
+श्रीमद्-भगवद्-गीता-भाष्यम्
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -318,13 +381,21 @@ MISSING
 श्रुति-स्मृत्याद्य्-अनुगृहीतम् अद्वैत-दर्शनम्  
 एकम् एव ग्राह्यं मुमुक्षुभिर् इति सर्वं शिवम्॥३४॥
 
-इति श्रीबेल्लङ्कोण्डोपनामकरामक-विकृते
-श्रीमच्छङ्कर-भगवद्-गीता-भाष्यार्क-प्रकाशे  
+इति श्रीबेल्लङ्कोण्डोपनामकरामक-विकृते श्रीमच्छङ्कर-भगवद्-गीता-भाष्यार्क-प्रकाशे  
 प्रकृति-पुरुष-विवेक-योगो नाम त्रयोदशो ऽध्यायः॥१३॥
 
 [^१_७३४]: द्र. ब्र.सू. १-४-१। 
 
 [[७३४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They who by the eye of wisdom perceive the distinction between Kshetra and Kshetrajña, and the dissolution of the Cause of beings,—they go to the Supreme.
+
+The teaching of the whole discourse is concluded as follows:
+
+They who in this manner perceive the exact distinction, now pointed out, between Kshetra and Kshetrajña, by the eye of wisdom, by means of that knowledge of the Self which has been generated by the teachings of the sâstra and the master (âchârya), and who also perceive the non-existence of Prakriti, Avidyâ, Avyakta, the material cause of beings,—they reach Brahman, the Real, the Supreme Self, and assume no more bodies.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -360,7 +431,7 @@ MISSING
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-इति श्रीमद्-भगवद्गीतासु० क्षेत्र-क्षेत्रज्ञ-विभाग-योगो नाम त्रयो दशो ऽध्यायः ।  
+इति श्रीमद्-भगवद्गीतासु॰ क्षेत्र-क्षेत्रज्ञ-विभाग-योगो नाम त्रयो दशो ऽध्यायः ।  
 क्षेत्रेति ।  
 ये मुमुक्षवः पुरुषाः श्रत्याचार्य-प्रसाद-लब्ध-क्षेत्र-क्षेत्रज्ञ-याथात्म्य-दर्शनं ज्ञानं  
 तद् एव चक्षुस् तेन ज्ञान-चक्षुषा ऽनृतजड-दुःखात्मकं क्षेत्रम्, तद् विपरीतत्वेन  
@@ -387,6 +458,34 @@ MISSING
 तद् विपरीताद्वैतात्मावगतये गुण-मोक्षणं कथम् ? गुणातीतस्य लक्षणं कीदृशम् ? इत्य् आकाङ्क्षा-पूरणार्थं  
 चतुर्-दशाध्यायं श्री-भगवान् उवाच - परं भूय इति द्वाभ्याम्-
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-समस्ताऽध्यायार्थोपसंहारार्थोऽयं श्लोकः-क्षेत्रेति । व्याख्या—ये जनाःक्षेत्र क्षेत्रज्ञयोर्यथाव्याख्यातयोः, एवं यथाप्रदर्शितप्रकारेण अन्तरं परस्परवैलक्षण्यविरोधम्, भूतप्रकृतिमोक्षं च भूतानां प्रकृतिः अविद्यालक्षणा अव्यक्ताख्या तस्या भूतप्रकृतेर्मोक्षम् अभावगमनं च ज्ञानचक्षुषा शास्त्राचार्योपदेशजनितम् आत्मप्रत्ययिकज्ञानं चक्षुस्तेन ज्ञानचक्षुषा विदुर्विजानन्ति ते तत्त्वविदः परं परमार्थतत्त्वं ब्रह्म यान्ति गच्छन्ति । न पुनर्देहम् आददते इत्यर्थः ॥ तदेवम् अमानित्वादि ज्ञानसाधनजातनिष्ठतया क्षेत्रक्षेत्रज्ञयाथात्म्यविज्ञानवतः सर्वानर्थनिवृत्त्या परिपूर्णपरमानन्दाविर्भावलक्षणपरमपुरुषार्थसिद्धिरिति सिद्धम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+एवमुक्त्रीत्या क्षेत्रक्षेत्रज्ञयोरन्तरं भेदं जडत्वाजडत्वसविकारत्वतद्भावरूपम्, तथा भूतानां प्रकृतिमोक्षं च, प्रकृतिरविद्या मोक्ष्यतेऽनेनेति प्रकृतिमोक्षः अविद्याविवेचनोपायभूतम् ऽअमानित्वमदम्भित्वम्ऽ इत्यादिकम्, तच्च ये ज्ञानलक्षणेन चक्षुषा विदुर्जानन्ति, ते परं ब्रह्म यान्ति ।  
+त्रयोदशोऽध्याये क्षेत्रक्षेत्रज्ञस्वरूपं तत्प्रसङ्गागतमन्यदपि किंचिन्निरूपितम्। तदेव चतुर्दशे विस्तरेण निरूप्यते। पूर्वत्र हि ऽयावत्संजायते किंचित्सत्त्वं स्थावरजङ्गमम्। क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धिऽ इत्युक्तम्; तत्र निरीश्वरसांख्यानामिव किं स्वातन्त्र्येण क्षेत्रक्षेत्रज्ञसंयोगः, किं वेश्वरेच्छयैव भवति? तथा ऽकारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसुऽ इत्युक्तम्; तत्र कस्मिन्गुणे कथं सङ्गः, के गुणाः, कथं वा ते बध्नन्ति? तथा ऽभूतप्रकृतिमोक्षं च ये विदुःऽ इत्युक्तम्; तत्र भूतप्रकृतिशब्दोक्तेभ्यो गुणेभ्यः कथं मोक्षणम्, मुक्तस्य च किं लक्षणम्? इति तदेतत्सर्वमत्र निरूप्यते। तत्र निरुरूपयिषितमर्थे श्लोकद्वन्द्वाम्याम्,
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+भूतप्रकृतिर्माया तस्या मोक्षो भूतप्रकृतिमोक्षस्तम् ।  
+इति श्रीमद्धनुमत्प्रणीते पैशाचभाष्ये त्रयोदशोऽध्यायः ।
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+३१-३३ ॥ इति श्रीमद्धर्मदत्तशर्मणा विरचिते गीतागूढार्थदीपिकातत्त्वालोके त्रयोदशोऽध्यायः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिषत्सु० क्षेत्रक्षेत्रज्ञयोगो नाम त्रयोदशोऽध्यायः ॥  
+उक्तप्रकारेण क्षेत्रक्षेत्रज्ञयोः क्षेत्रं शरीरं च क्षेत्रज्ञः अंतर्यामी क्षेत्रक्षेत्रज्ञौ तयोः क्षेत्रक्षेत्रज्ञयोः प्रकृतिपुरुषयोः अंतरं अन्योन्यविलक्षणत्वेन भेदं ज्ञानचक्षुषा ज्ञानमेव चक्षुः चक्षुरिंद्रियं ज्ञानचक्षुः तेन ज्ञानचक्षुषा विवेकनेत्रेण विदुः जानंति पश्यंति । तथा ये विवेकिनः भूतप्रकृतिमोक्षं भूतप्रकृतेः सकाशात् मोक्षः मोक्षोपायः भूतप्रकृतिमोक्षः तं भूतप्रकृतिमोक्षं विदुः जानंति ते परमहंसाः परं ब्रह्म यांति प्राप्नुवंति । ऽब्रह्मविदाप्नोति परम्ऽ इति श्रुतेः ।  
+विविक्तौ येन तत्त्वेन मिश्रौ प्रकृतिपूरुषौ । तं वंदे परमानंदं नंदनंदनमीश्वरम् ।
 </details>
 </details>
 
@@ -403,6 +502,101 @@ MISSING
 <details><summary>जयतीर्थः</summary>
 
 MISSING
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+अध्यायार्थ उपसंह्रियते ॥ क्षेत्रेति ॥ तत्र भूतप्रकृतिमोक्षपदं तिरोहितार्थत्वात् व्याचष्टे ॥ जीवानामिति ॥ मोक्षं मोक्षसाधनममानित्वमित्याद्युक्तम् ॥
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Just as the one sun illuminates all this world, so also the one Paramatma dwelling in Kshetra illuminates all Kshetra, O Bharata.
+
+V. Kshetra: both the intelligent and the non-intelligent entities other than the Supreme Being. (34.)
+
+A. Sri Krishna concludes the topic of the chapter declaring also the fruit of the knowledge inculcated herein.
+
+V. Bhûta Prakriti Moksha: may also be taken to mean that by which release is granted to the Bhutas. (Jivas) from Prakriti (mundane bondage). That is, the knowledge of the presiding deities, &c., as detailed herein above is also a step towards release. Those who know that and practise attain to the Highest, viz, Brahman. (35.)
+
+Thus ends the Thirteenth Adhyaya of the Upanishads of the Bhagavad-Gîtâ entitled 'the Kshetra-Kshetragna Yoga.'
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+क्षेत्रक्षेत्रज्ञयोरेवमन्तरं ज्ञानचक्षुषा । भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम् इत्यत्र क्षेत्रक्षेत्रज्ञयोः क्षेत्रस्य जीवजडात्मकप्रपञ्चस्य, क्षेत्रज्ञस्य परमात्मनश्चेत्युभयोः । भूतप्रकृतिमोक्षं च भूतानां परमात्मनः कृपया प्रकृतेः सकाशात् मोक्षञ्च ये विदुः ते परं नारायणं यान्ति ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+ननु भूतप्रकृतिभ्यो मोक्ष इति कथं पञ्चमीसमासः । भूत-प्रकृतीनां विश्लेषावधित्वेनापादानत्वात् पञ्चम्युपपत्तावपि तत्समासविधायकाभावात् । ‘पञ्चमी भयेन’ इत्यादीनां नियतविषयत्वादित्यत उक्तम्– पञ्चमीति योगविभागादिति ॥ ‘पञ्चमी भयेन’ इति सूत्रे पञ्चमीति योगविभागादित्यर्थः । भूतशब्देन सदेहजीवग्रहणे तेभ्यो मोक्ष इत्यसङ्गतमित्यत आह– पृथिव्यादिभ्य इति ॥ करणे घञिति ॥ ‘मोक्ष आसने’ इति चौरादिकाद् धातोः’ इति शेषः । घञि सति णिलोप इति बोध्यम् । ननु समासे एकार्थी-भावरूपं सामर्थ्यं प्रयोजकम् । मोक्षशब्दस्य चेतरसापेक्षत्वान्न सामर्थ्यम् । सामर्थ्ये इतरान्वया-योगात् । नहि विशेषणस्यैकदेशान्वयः । तत्कथं मोक्षसाधनमिति समास इत्यत आह– मोक्षशब्दस्येति ॥ चैत्रस्य नप्तेत्यादौ नित्यसापेक्षस्थले एकदेशान्वयस्यापि दृष्टेरिति भावः । समासद्वयेति ॥ भूतप्रकृतीति द्वन्द्वः । ततः पञ्चमीतत्पुरुष इति समासद्वयेत्यर्थः ॥ ३५ ॥
+
+॥ इति श्रीमत्तिर्मलाचार्यसुतकृष्णविरचिते प्रमेयदीपिकाभावप्रकाशे त्रयोदशोऽध्यायः ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+ननु ‘भूतानां या प्रकृतिः’ इति भूतशब्दस्य प्रकृतिशब्देन-नान्वये खलु वैयर्थ्यम् । नचैवम् । किं नाम, अविद्याध्वंसार्थकप्रकृतिमोक्षपदेनैव । एवं च ‘भूतानामविद्याध्वंसलक्षणं मोक्षं ये विदुः’ इत्यर्थसम्भवाद् इत्यत आह–अविद्येति ॥ द्वन्द्व इति ॥ भूतानि . प्रकृतिश्च भूतप्रकृतयः’ इति द्वन्द्व इत्यर्थः ॥ ननु ‘पञ्चमी भयेन’ इति भयशब्दयोग एव पञ्चम्याः समासविधानाद् अत्र च तद्योगाभावात् कथं‘ भूतप्रकृतिभ्यो मोक्षः भूतप्रकृतिमोक्षः, तम्’ इति पञ्चमीसमास इत्यत आह– पञ्चमी इति ॥ योगः वाक्यम् । पञ्चमी येन केनापि समस्यते’ भयेन च समस्यते’ इति योगविभागो द्रष्टव्यः ॥
+
+॥ प्रागुक्त इति ॥ तथा च ‘एवम्’ इति परामर्शो न युक्त इति भावः । मोक्षशब्देन मोक्षसाधनलाभः कथम् इत्यत आह– करण इति ॥ ‘मुच मोक्षणे’ इत्यस्माद्धातोर् मुच्यतेऽनेन’ इति करणे घञि अकारमात्रं विहाय सर्वस्यापि लोपे सति व्युत्पन्नेन मोक्षशब्देन तत्साधनलाभो युक्त इति भावः । ननु ‘एतज्ज्ञानमिति प्रोक्तम्’ इत्यमानित्वादीनां ज्ञान-साधनत्वेनोक्तत्वात् कथं मोक्षसाधनत्ववचनम्? इत्यत आह– ज्ञानसाधनमपीति ॥ परम्परया ज्ञानद्वारेत्यर्थः । ननु भाष्ये मोक्षपदस्य भूतप्रकृतिपदसापेक्षत्वेन असमर्थत्वात् कथं साधनपदेन समासः । ‘सापेक्षम् असमर्थवद् भवति’ इति वचनाद् इत्यत आह– नित्येति ॥ ‘देवदत्तस्य गुरुकुलम्’ इत्यादाविवोत्तरपदेन समासेनापि पूर्वपदेनापेक्षा न विहन्यत इत्यर्थः । वचनं च नित्यसापेक्षविषयमिति भावः । एकवाक्यतापक्षेऽत एवास्वरसात् पृथग्वाक्यतामङ्गीकृत्याह– समासद्वयेति ॥ ‘भूतानि च प्रकृतिश्च इति द्वन्द्वः, ‘भूतप्रकृतिभ्यो मोक्षः’ इति पञ्चमीतत्पुरुष इति समासद्वयेत्यर्थः । तत इति ॥ एवं पूर्ववाक्येन विग्रहसूचनानन्तरं मोक्षपदव्याख्यानरूपं मोक्षसाधनम् अमानित्वादिकमिति पृथगेव वाक्यमित्यर्थः ॥ ३५ ॥
+
+यदुपतिवरगीताभाष्यटीकासुयुक्ता
+
+शयमतिललिताभिर्गीर्भिरावेदयित्री ।
+
+सुललितविवृतिर्या वृष्णिराट्छात्रचीर्णा
+
+दशम अगमदस्यां त्र्युत्तरोध्याय अन्तम् ॥
+
+॥ इति श्रीमद्यदुपत्याचार्यपूज्यपादाराधकेन श्रीनिवासेन विरचितायां श्रीमद्भगवद्गीताभाष्यटीकाविवृतौ भावप्रदीपिकाख्यायां त्रयोदशोऽध्यायः ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ वैयर्थ्यादिति ॥ अविद्यया भूतान्यानाश्रिततया तदुक्त्यैव तदनुबन्धितया भूतानां लाभेन वैयर्थ्यादित्यर्थः । द्वन्द्वः ‘भूतानि प्रकृतिश्च इति द्वन्द्वः । ननु भूतानां प्रकृतेश्च विश्लेषावधित्वेन अपादानेन अपादानत्वे ‘पञ्चमी’ इति पञ्चमीसत्वेऽपि, न तत्समासः सम्भवति । विधायकाभावात् । ‘पञ्चमी भयेन’ इत्यादेश्च नियतविषयत्वाद् इत्यत आह– पञ्चमीति योगविभागादिति ॥ ‘पञ्चमी भयेन’ इत्यत्र ‘पञ्चमी’ इति योगविभागा-दित्यर्थः । भूतशब्देन सदेहजीवग्रहणे तेभ्यो मोक्षमित्यसङ्गतम् इत्यतो भूतशब्दार्थमाह– पृथिव्यादि इति ॥ मोक्षशब्देन मोक्षसाधनं कथं लभ्यते इत्यत आह– करण इति ॥ ‘मोक्ष आसने’ इति चौरादिकाद् धातोः’ इति शेषः । घञि च णिलोपश्च ज्ञेयः ।
+
+ननु ‘अमानित्वादिकमेतज्ज्ञानमिति प्रोक्तम्’ इति ज्ञानसाधनमित्युक्तं न मोक्षसाधनमिति । तत्राह– ज्ञानसाधनमपीति ॥ ननु समासे एकार्थीभावरूपं सामर्थ्यमपेक्षितम् । ‘समर्थः पदविधिः’ इत्युक्तत्वात् । मोक्षशब्दस्य चेतरसापेक्षत्वान् न सामर्थ्यम् । अतः कथं ‘मोक्षसाधनम्’ इति भाष्ये समास इत्यत आह– मोक्षशब्दस्येति ॥ तथा च ‘देवदत्तस्य गुरुकुलम्’ इत्यादाविव समास उपपन्न इति भावः । समासद्वयेति ॥ भूतानि प्रकृतिश्च इति द्वन्द्वः, ततः पञ्चमीतत्पुरुष इति समासद्वयसूचनार्थमित्यर्थः । पृथगेवेति ॥ ततः ‘भूतेभ्यः प्रकृतेश्च इति वाक्यात् । मोक्षपदव्याख्यानं ‘मोक्षसाधनममानित्वादिकम्’ इति वाक्यं पृथगेवेत्यर्थः । तथा च नासामर्थ्यशङ्केति हृदयम् । इतिशब्दोऽध्यायभाष्यव्याख्यासमाप्तौ । इममेवार्थं दर्शयति– इति श्रीमदानन्दतीर्थेति ॥ ३८ ॥
+
+**गीताक्षरार्थस्तु–** अध्यायार्थम् उपसंहरति– क्षेत्रक्षेत्रज्ञयोरिति ॥ क्षेत्रक्षेत्रज्ञयोर् जगत्पर-मात्मनोर् एवं प्रेर्यत्वप्रेरकत्वसगुणत्वनिर्गुणत्वाद्युक्तप्रकारेण अन्तरं भेदं ज्ञानचक्षुषा शास्त्र-प्राप्तदिव्यदृष्ट्या ये विदुर् भूतप्रकृतिमोक्षं भूतानि पृथिव्यादीनि च प्रकृतिश्चेति द्वन्द्वः, ततः ‘पञ्चमी’ इति योगविभागात् पञ्चमीतत्पुरुषः । ‘मोक्ष्यते अनेन इति करणे घञि मोक्षो ऽमानित्वादिरूपं मोक्षसाधनजातम् । यद्यपि अमानित्वादिकं ज्ञानसाधनमेवोक्तम् । तथापि परम्परया मोक्षसाधनत्वाशयेन मोक्षम् इत्युक्तम् । तच्च ये विदुस्ते परं पूर्णं ब्रह्म यान्ति इति ॥
+
+॥ इति श्रमिदानन्दतीर्थभगवत्पादाचार्यविरचितश्रीमद्भगवद्गीताभाष्यटीकाटिप्पण्यां भावरत्नकोशसमाख्यायां सूरीन्द्रश्रीपादशिष्यसुमतीन्द्रतीर्थविरचितायां त्रयोदशोऽध्यायः समाप्तः ॥
+</details>
+
+<details><summary>पाण्डुरङ्गिकेशवाचार्यः - वाक्यार्थप्रदीपः</summary>
+
+॥ भूतप्रकृतीति द्वन्द्व इति । भूतानि च प्रकृतिश्चेति द्वन्द्व इत्यर्थः ॥ ननु मोक्षशब्दस्य भयादित्वाभावेन च पञ्चमी भयेन इत्यनेन पञ्चमीतत्पुरुषस्यायोगात् कथं भूतप्रकृतिमोक्ष इति पञ्चमीसमास इत्यत आह– पञ्चमीति योगविभागादिति ॥ तथाच मञ्चमी भयेन इत्यत्र पञ्चमी इति सूत्रविभागात् पञ्चम्यन्तस्य समर्थेन मोक्षशब्दे न समासोपपत्तिरिति भावः ॥ करणे घञिति ॥ मुच्लृ मोक्षण इत्यस्मा-द्धातोरित्यर्थः ॥ ननु मोक्षशब्दस्य कथं साधनशब्देन समासः । तस्य भूतेभ्यः प्रकृतेरित्येत्सापेक्षत्वेनासमर्थत्वात् समर्थः पदविधिरिति सामर्थ्य एव समासविधानादित्यत आह– मोक्षशब्दस्येति ॥ समासद्वयेति ॥ भूतानि च प्रकृतिश्चेति द्वन्द्वः । भूतप्रकृतिभ्यो मोक्ष इति पञ्चमीतत्पुरुष इत्यर्थः ॥
+
+॥ इति श्रीमत्पदवाक्यप्रमाणविदामग्रेसराणां श्रीमत्सकलविद्वच्चक्रचूडामणीनां श्रीविद्याधीशतीर्थतत्पूज्यचरणानां निजशिष्यकेशवेन विरचिते व्याकरणस्पृष्टप्रमेयदीपिकावाक्यार्थप्रदीपे त्रयोदशोध्यायः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+ननु ‘पञ्चमी भयेन’ इति सूत्रे ‘पञ्चम्यन्तं भयपदेन समस्यते । ‘चोराद्भयं चोरभयम्’ इत्युक्तेरिह कथं समासः? इत्यत आह –इति योगविभागादिति ॥ करणे घञ् इति ॥ ‘मुच्लृ मोक्षणे’ इति धातोरिति भावः । ननु तज्ज्ञानसाधनत्वेनोक्तमित्यत आह– ज्ञानसाधनमपीति ॥
+
+ननु मोक्षपदस्य ‘कस्मात्’ इत्याकाङ्क्षायां ‘भूतेभ्यः प्रकृतेश्च’ इत्युक्तपञ्चम्यन्तसापेक्षत्वेन ‘सापेक्षमसमर्थम्’ इत्युक्तेर्कथं साधनपदेन समासोक्तिर्भाष्य इत्यत आह– नित्येति ॥ देवदत्तस्य गुरुकुलमित्यत्र यथेति भावः ॥ भाष्यं न समासाभिप्रायम्, किन्तु पञ्चम्यन्तद्वयं ‘भूतप्रकृति’ इत्यत्र द्वन्द्वसमासेन मोक्षपदं प्रत्येकमन्वेतीति प्रदर्शनमात्रपरम् । मोक्षसाधनपदं मोक्षपदार्थोक्तिपरम् । अतो भिन्नवाक्यत्वान्न दोष इत्याह– यद्वेति ॥ समासद्वयेति ॥ द्वन्द्वः पूर्वं पश्चात् पञ्चमीतत्पुरुष इति सूचनार्थमित्यर्थः ॥
+
+॥ इति श्रीमत्सुुधीन्द्रतीर्थपूज्यपादशिष्यश्रीराघवेन्द्रयतिविरचिते
+
+श्रीमद्गीताभाष्यटीकाभावदीपे त्रयोदशोऽध्यायः ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+ननु भूतानां प्रकृतेश्च मोक्षं प्रत्यपादानत्वाभावात् कथं पञ्चमीत्यत आह पञ्चमीति योगविभागादिति ॥ करणे घञिति ॥ मुच्लृ मोक्षणे इति धातोरित्यर्थः । ननु मोक्षशब्दस्य भूतेभ्यः प्रकृतेरित्येतत्सापेक्षत्वेनासमर्थत्वात् कथं साधनशब्देन समास इत्यत आह – मोक्षशब्दस्येति ॥ समासद्वयेति ॥ भूतानि च प्रकृतिश्चेति द्वन्द्वः । भूतप्रकृतिभ्यो मोक्ष इति पञ्चमीतत्पुरुष इति समासद्वये इत्यर्थः ॥ ३५ ॥
+
+॥ इति श्रीगीताभाष्यटीकाभावबोधे श्रीरघूत्तमयतिकृते त्रयोदशोध्यायः समाप्तः ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+भूतप्रकृतिमोक्षपदार्थमाह– भूतेभ्य इति ॥ ३५ ॥
+
+॥ इति श्रीपद्मनाभतीर्थभट्टारकविरचितश्रीभगवद्गीताभाष्यभावप्रदीपिकायां त्रयोदशोऽध्यायः ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+जीवानामचेतनप्रकृतेर्मोक्षं भूतप्रकृतिमोक्षम् ॥ ३५ ॥
 </details>
 </details>
 
@@ -471,7 +665,67 @@ MISSING
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-MISSING
+**॥13.35॥** अध्यायार्थम् उपसंहरति क्षेत्र-क्षेत्रज्ञयोर् इति । एवम् उक्त-प्रकारेण क्षेत्र-क्सेत्रज्ञयोर् अन्तरं भेदं विवेक-ज्ञान-लक्षणेन चक्षुषा ये विदुः तथा xएxअम् उक्ता भूतानां प्रकृतिस् तस्याः सकाशान् मोक्षं मोक्षोपायं ध्यानादिकं च ये विदुः ते परं पदं यान्ति ॥३४॥
+
+विविक्तौ येन तत्त्वेन मिश्रौ प्रकृति-पुरुषौ ।
+तं वन्दे परमानन्दं नन्द-नन्दनम् ईश्वरम् ॥
+
+इति श्री-श्रीधर-स्वामि-कृतायां भगवद्-गीता-टीकायां सुबोधिन्यां
+प्रकृति-पुरुष-विवेक-योगो नाम त्रयोदशो ऽध्यायः ॥१३॥
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/35_xetra-xetraJNayor.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+अध्यायम् उपसंहरति क्षेत्रेण सह क्षेत्रज्ञयोर् जीवात्म-परमात्मनोर् अन्तरं भेदं तथा भूतानां प्राणिनां प्रकृतेः सकाशान् मोक्षं मोक्षोपायं ध्यानादिकं च ये विदुस् ते परं पदं यान्ति ॥३४॥
+
+द्वयोः क्षेत्रज्ञयोर् मध्ये जीवात्मा क्षेत्र-धर्म-भाक् ।  
+बध्यते मुच्यते ज्ञानाद् इत्य् अध्यायार्थ ईरितः ॥  
+इति सारार्थ-वर्षिण्यां हर्षिण्यां भक्त-चेतसाम् ।  
+त्रयोदशो ऽयं गीतासु सङ्गतः सङ्गतः सताम् ॥  
+॥१३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अध्यायार्थम् उपसंहरन् तज्-ज्ञान-फलम् आह क्षेत्रेति । क्षेत्रेण सहितयोः क्षेत्रज्ञयोर् जीवेशयोर् एवं मद्-उक्ति-विधयान्तरं भेदं ज्ञान-चक्षुषा वैधर्म्य-विषयक-प्रज्ञा-नेत्रेण ये विदुस् तथाभूतानां प्रकृतेः सकाशान् मोक्षं च तत्-साधनम् अमानित्वादिकं ये विदुस् ते प्रकृतेः परं सर्वोत्कृष्टं पर-व्योमाख्यं मत्-पदं यान्तीति ॥३४॥
+
+जीवेशौ देह-मध्यस्थौ तत्राद्यो देह-धर्म-युक् ।  
+बध्यते मुच्यते बोधाद् इति ज्ञानं त्रयोदशात् ॥
+
+इति श्रीमद्-भगवद्-गीतोपनिषद्-भाष्ये त्रयोदशो ऽध्यायः ॥१३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/35_xetra-xetraJNayor.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+उक्तमध्यायर्थं सफ़लमुपसंहरति-क्षेत्रक्षेत्रज्ञयोरिति । यथेह निरूपितयोः क्षेत्रक्षेत्रज्ञयोरेवमुक्तप्रकारेणान्तरं परस्परवैलक्षण्यं परिणामित्वापरिणामित्वरूपं ज्ञानचक्षुषा शास्त्राचार्योपदेशजनितक्षेत्रक्षेत्रज्ञस्वरूपयाथात्म्यज्ञानाख्येन चक्षुषा ये विदुः, तथा या चेयमुक्ता भूतानां प्राणिनां प्रकृतिस्तस्याः सकाशान्मोक्षं मोक्षोपायं च ये विदुर्विदित्वाऽनुतिष्ठन्ति, ते निवृत्ताशेषाविद्याः परं प्रकृतवियुक्तं शुद्धात्मस्वरूपं यान्ति प्राप्नुवन्तीत्यर्थः ।  
+क्षेत्रक्षेत्रज्ञयोर्यो वै विवेकं कृपयाऽऽदिशत् । सर्वज्ञस्तं हरिं नित्यं व्रजामि शरणं गुरुम् ॥ इति श्रीमद्भगवद्गीताटीकायां तत्त्वप्रकाशिकायां जगद्विजयिश्रीकेशवकाश्मीरिभट्टाचार्यविरचितायां त्रयोदशोऽध्यायः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवं क्षेत्रक्षेत्रज्ञस्वरूपनिरूपणमुपसंहरति । तयोस्तु क्षेत्रस्य शरीरस्य क्षेत्रज्ञस्य परमात्मनश्च यदन्तरं परस्परवैलक्षण्यं तत् ज्ञानचक्षुषा ज्ञानाख्येन चक्षुषा ये जीवा विदुर्दृष्टवन्तः एवमेव भूतप्रकृतिमोक्षं च भूतानां प्राणिनां प्रकृतेः त्रिगुणमयसंसार-बन्धात् विमोचनप्रकारं च ये विदुः । कारणं
+
+गुणसङ्गोऽस्य सदसद्योनिजन्मसु इत्यादावयमर्थ उपदिष्टः । ते परं महालिङ्गाख्यं परशिवब्रह्म यान्ति । तेन एकरूपा भवन्ति । देहे परमात्मा षडिन्द्रियैर्यं व्यवहारं लोककल्याणार्थमनासक्त एव अनायासेन निर्वहन्विराजते तं यदि मानवो जानाति तदा तस्य प्रकृतिर्व्यवस्थिता सती तं नित्यसुखिनं करोति । अतः सर्वेषामपि व्यावहारिकाणां क्षेत्रक्षेत्रज्ञज्ञानं तत्कल्याणदृष्ट्या अनिवार्यतयापेक्ष्यते । इदमेव क्षेत्रक्षेत्रज्ञज्ञानं वीरशैवसंप्रदाये षट्स्थलोपासनमार्ग इति व्यवह्रियते । अनेन मार्गेण जीवपरमौ एकैकस्मिन्निन्द्रिये वर्तमानौ तत्तदिन्द्रियव्यवहारान् निर्लिप्ततया निर्वहन्तौ वर्तेते । जीवः तत्तदिन्द्रियसुखदुःखानि तदानीमेव स्वप्रभवे परमेश्वराय भक्त्या समर्पयति । परमेश्वरोऽपि तानि प्रेम्णा स्वीकृत्य प्रसादरूपतया तस्मा एव अनुगृह्णाति । प्रभुर्न किञ्चिदपि करोति भुनक्ति चेति प्रागुक्तमेव । तथापि भक्त्युपहृतमश्नामीति तेनैवोपदिष्टत्वात् जीवः भक्त्या यद्ददाति तदवश्यं प्रभुः स्वीकृत्य तदेव तस्मै प्रसादरूपतया प्रत्यर्पयति ।  
+इयमेव षट्स्थललीला क्षेत्रक्षेत्रज्ञविज्ञानमित्यत्रोपदिश्यते ।  
+एतत्परिज्ञानादेव मानवः प्रसादभोगी संपद्यते । एवमेव सर्वैरपि साधकैः प्रसादजीविभिर्भाव्यमिति भगवानाशास्ते । अनेन प्रसादजीवनेन भूमिरेव स्वर्गायते विषमप्यमृतायते दुःखमपि सुखायते ।  
+इदमेवामृतजीवनं शक्तिविकास इत्यनुभविभिः कथ्यते ।  
+षट्स्थलज्ँआनमन्यत्र विस्तरशो निरूपितं श्रद्धालुचतुर्दशाध्यायः
+</details>
+
 </details>
 
 </div>
@@ -509,9 +763,46 @@ MISSING
 13.35 क्षेत्रक्षेत्रज्ञयोः between the Kshetra and the Kshetrajna? एवम् thus? अन्तरम् distinction? ज्ञानचक्षुषा by the eye of knowledge? भूतप्रकृतिमोक्षम् the liberation from the Prakriti of being? च and? ये who? विदुः know? यान्ति go? ते they? परम् the Supreme.Commentary They who know through the eye of intuition opened by meditation and the instructions of the spiritual preceptor and the scriptures? that the field is insentient? the doer? changing and finite? and that the knower of the field (the Self) is pure consciousness? the nondoer? unchanging and infinite? and who also perceive the nonexistence of Nature? ignorance? the Unmanifested? the material cause of being -- they attain the Supreme. Through the attainment of Selfrealisation or knowledge of the Self? they are entirely liberated from the clutches or the influence of Maya (delusion) and ignorance. They do not assume any more bodies. They are not born again. They attain Kaivalya Moksha.In accordance with the doctrine of the Sankhyas? bondage and freedom do not pertain to the Self because It is always unattached and it is the nondoer and nonenjoyer and also without limbs or parts. But on account of Its union with Nature? It assumes agency through superimposition. When ignorance is annihilated through the knowledge of the Self? Nature which is conjoined with the Self is liberated. Then She gives up Her play or dance in front of the Spirit. She has discharged all Her duties well for the sake of the enjoyment and the release (Bhoga and Apavarga) of the Purusha (Spirit). Therefore the Sankhyas declare that bondage and freedom are states of Nature only. Some interpret that the Self is emancipated from the shackles of Nature and Her modifications.(This chapter is known by the name PrakritiPurushaVibhagaYoga also.)Thus in the Upanishads of the glorious Bhagavad Gita? the science of the Eternal? the scripture of Yoga? the dialogue between Sri Krishna and Arjuna? ends the thirteenth discourse entitledThe Yoga of the Distinction BetweenThe Field and the Knower of the Field.
 </details>
 
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those who thus perceive with the eye of knowledge the difference between the Kshetra and the Kshetrajna, as also (the means of) freedom from the cause of beings (Nature)—attain the Supreme.
+
+The import of the chapter is being concluded: Those who etc. Those who thus, in the manner stated, perceive with the eye of discriminative knowledge the difference, distinction, between the Kshetra and the Kshetrajna, as also those who know freedom, i.e., the means of freedom, viz., meditation, etc., from the said Nature, the cause of all beings, attain the supreme State.
+
+I bow to the son of Nanda (Sri Krishna), the Lord, who is of the nature of supreme Bliss, and by whom the Prakriti and the Purusha, which are (generally) mixed up, have been accurately distinguished.
+</details>
+
 <details><summary>Telang</summary>
 
 Those who, with the eye of knowledge, thus understand the difference between Kshetra and Kshetragña, and the destruction of the nature of all entities, go to the supreme.
+</details>
+
+<details><summary>Ganguli</summary>
+
+They that, by the eye of knowledge, know the distinction between matter and spirit, and the deliverance from the nature of all entities, attain to the Supreme.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+They who thus with the eye of knowledge perceive the distinction between the Kshetra and the Kshetrajna, and also the emancipation from the Prakriti of beings, they go to the Supreme.
+
+> *Note:* Prakriti of beings: the material nature or delusion of beings due to Avidyâ.
+
+*The end of the thirteenth chapter designated, The Discrimination of the Kshetra and the Kshetrajna.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+They who by the eyes of Wisdom perceive this difference between the Field and the Knower of the Field, and the liberation of beings from Matter[^201]they go to the Supreme. (35)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+They who by the eve of Wisdom perceive this difference between the Field and the Knower of the Field, and the liberation of beings from Matter, they 12-(34) go to the Supreme.
+
+**क्षेत्रक्षेत्रज्ञयोः=क्षेत्रस्य च क्षेत्रज्ञस्य च** of the field, and, of the field knower, and; **एवं** thus; **अंतरं** distinction; **ज्ञानचक्षुषा=ज्ञानस्य चक्षुषा** of knowledge, by the eye; **भूतप्रकृतिमोक्षं=भूतानाम् प्रकृतेः मोक्षं** of beings, from matter, the liberation; **च** and; **ये** who; **विदुः** know ; **यांति** go; **ते** they; **परं** to the highest.
+
+**
 </details>
 </details>
 
@@ -522,12 +813,12 @@ Those who, with the eye of knowledge, thus understand the difference between Ksh
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.35।।इस प्रकार जो ज्ञानरूपी नेत्रसे क्षेत्र और क्षेत्रज्ञके अन्तर-(विभाग-) को तथा कार्य-कारणसहित प्रकृतिसे स्वयंको अलग जानते हैं, वे परमात्माको प्राप्त हो जाते हैं।
+॥13.35॥इस प्रकार जो ज्ञानरूपी नेत्रसे क्षेत्र और क्षेत्रज्ञके अन्तर-(विभाग-) को तथा कार्य-कारणसहित प्रकृतिसे स्वयंको अलग जानते हैं, वे परमात्माको प्राप्त हो जाते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.35।। व्याख्या --   [ज्ञानमार्ग विवेकसे ही आरम्भ होता है और वास्तविक विवेक(बोध) में ही समाप्त होता है। वास्तविक विवेक होनेपर प्रकृतिसे सर्वथा सम्बन्धविच्छेद होकर स्वतःसिद्ध परमात्माकी प्राप्ति हो जाती है -- इसी बातको यहाँ बताया गया है।]क्षेत्रक्षेत्रज्ञयोरेवमन्तरं ज्ञानचक्षुषा -- सत्असत्? नित्यअनित्य? क्षेत्रक्षेत्रज्ञको अलगअलग जाननेका नाम,ज्ञानचक्षु (विवेक) है। यह क्षेत्र विकारी है? कभी एकरूप नहीं रहता। यह प्रतिक्षण परिवर्तित होता रहता है। ऐसा कोई भी क्षण नहीं है? जिसमें यह स्थिर रहता हो। परन्तु इस क्षेत्रमें रहनेवाला? इसको जाननेवाला क्षेत्रज्ञ सदा एकरूप रहता है। क्षेत्रज्ञमें परिवर्तन न हुआ है? न होगा और न होना सम्भव ही है। इस तरह जानना? अनुभव करना ही ज्ञानचक्षुसे क्षेत्रक्षेत्रज्ञके विभागको जानना है।भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम् -- वास्तविक विवेक अर्थात् बोध होनेपर भूत और प्रकृतिसे अर्थात् प्रकृतिके कार्यमात्रसे तथा प्रकृतिसे सम्बन्धविच्छेद हो जाता है। प्रकृतिसे सर्वथा सम्बन्धविच्छेद होनेपर अर्थात् प्रकृतिसे अपने अलगावका ठीक अनुभव होनेपर साधक परमात्मतत्त्वको प्राप्त हो जाते हैं।भगवान्ने पहले अव्यक्तकी उपासना करनेवालोंको अपनी प्राप्ति बतायी थी -- ते प्राप्नुवन्ति मामेव (12। 4)? उसी बातको इस अध्यायके अठारहवें श्लोकमें मद्भावायोपपद्यते पदसे? तेईसवें श्लोकमें न स भूयोऽभिजायते पदोंसे और यहाँ यान्ति ते परम् पदोंसे कहा है।ज्ञानमार्गमें देहाभिमान ही प्रधान बाधा है। इस बाधाको दूर करनेके लिये भगवान्ने इसी अध्यायके आरम्भमें,इदं शरीरम् पदोंसे शरीर(क्षेत्र) से अपनी (क्षेत्रज्ञकी) पृथक्ताका अनुभव करनेके लिये कहा? और दूसरे श्लोकमें क्षेत्रक्षेत्रज्ञयोर्ज्ञानम् पदसे क्षेत्रक्षेत्रज्ञके ज्ञानको वास्तविक ज्ञान कहा? फिर क्षेत्रक्षेत्रज्ञकी पृथक्ताका कई तरहसे वर्णन किया। अब उसी विषयका उपसंहार करते हुए भगवान् अन्तमें कहते हैं कि क्षेत्रक्षेत्रज्ञकी पृथक्ताको ठीकठीक जान लेनेसे क्षेत्रके साथ सर्वथा सम्बन्धविच्छेद हो जाता है।क्षेत्रज्ञने ही परमात्मासे विमुख होकर परमात्मासे भिन्नता मानी है और क्षेत्रके सम्मुख होकर क्षेत्रसे एकता मानी है। इसलिये परमात्मासे एकता और क्षेत्रसे सर्वथा भिन्नता -- दोनों बातोंको कहना आवश्यक हो गया। अतः भगवान्ने इसी अध्यायके दूसरे श्लोकमें क्षेत्रज्ञं चापि मां विद्धि पदोंसे क्षेत्रज्ञकी परमात्मासे एकता बतायी और यहाँ क्षेत्रकी समष्टि संसारसे एकता बता रहे हैं। दोनोंका तात्पर्य क्षेत्रज्ञ और परमात्माकी अभिन्नता बतानेमें ही है।जैसे किसी मकानमें चारों ओर अँधेरा है। कोई कह देता है कि मकानमें प्रेत रहते हैं? तो उसमें प्रेत दीखने लग जाते हैं अर्थात् उसमें प्रेत होनेका वहम हो जाता है। परन्तु किसी साहसी पुरुषके द्वारा मकानके भीतर जाकर प्रवेश कर देनेसे अँधेरा और प्रेत -- दोनों ही मिट जाते हैं। अँधेरेमें चलते समय मनुष्य धीरेधीरे चलता है कि कहीं ठोकर न लग जाय? कहीं गड्ढा न आ जाय। उसको गिरनेका और साथ ही बिच्छू? साँप? चोर आदिका भय भी लगा रहता है। परन्तु प्रकाश होते ही ये सब भय मिट जाते हैं। ऐसे ही सर्वत्र परिपूर्ण प्रकाशस्वरूप परमात्मासे विमुख होनेपर अन्धकारस्वरूप संसारकी स्वतन्त्र सत्ता सर्वत्र दीखने लग जाती है और तरहतरहके भय सताने लग जाते हैं। परन्तु वास्तविक बोध होनेपर संसारकी स्वतन्त्र सत्ता नहीं रहती और सब भय मिट जाते हैं। एक प्रकाशस्वरूप परमात्मा ही शेष रह जाता है। अँधेरेको मिटानेके लिये तो प्रकाशको लाना पड़ता है? परमात्माको कहींसे लाना नहीं पड़ता। वह तो सब देश? काल? वस्तु? व्यक्ति? परिस्थिति आदिमें ज्योंकात्यों परिपूर्ण है। इसलिये संसारसे सर्वथा सम्बन्धविच्छेद होनेपर उसका अनुभव,अपनेआप हो जाता है।इस प्रकार ? तत्? सत् -- इन भगवान्नामोंके उच्चारणपूर्वक ब्रह्मविद्या और योगशास्त्रमय श्रीमद्भगवद्गीतोपनिषद्रूप श्रीकृष्णार्जुनसंवादमें क्षेत्रक्षेत्रज्ञविभागयोग नामक तेरहवाँ अध्याय पूर्ण हुआ।।13।।
+॥13.35॥ व्याख्या --   [ज्ञानमार्ग विवेकसे ही आरम्भ होता है और वास्तविक विवेक(बोध) में ही समाप्त होता है। वास्तविक विवेक होनेपर प्रकृतिसे सर्वथा सम्बन्धविच्छेद होकर स्वतःसिद्ध परमात्माकी प्राप्ति हो जाती है -- इसी बातको यहाँ बताया गया है।]क्षेत्रक्षेत्रज्ञयोरेवमन्तरं ज्ञानचक्षुषा -- सत्असत्? नित्यअनित्य? क्षेत्रक्षेत्रज्ञको अलगअलग जाननेका नाम,ज्ञानचक्षु (विवेक) है। यह क्षेत्र विकारी है? कभी एकरूप नहीं रहता। यह प्रतिक्षण परिवर्तित होता रहता है। ऐसा कोई भी क्षण नहीं है? जिसमें यह स्थिर रहता हो। परन्तु इस क्षेत्रमें रहनेवाला? इसको जाननेवाला क्षेत्रज्ञ सदा एकरूप रहता है। क्षेत्रज्ञमें परिवर्तन न हुआ है? न होगा और न होना सम्भव ही है। इस तरह जानना? अनुभव करना ही ज्ञानचक्षुसे क्षेत्रक्षेत्रज्ञके विभागको जानना है।भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम् -- वास्तविक विवेक अर्थात् बोध होनेपर भूत और प्रकृतिसे अर्थात् प्रकृतिके कार्यमात्रसे तथा प्रकृतिसे सम्बन्धविच्छेद हो जाता है। प्रकृतिसे सर्वथा सम्बन्धविच्छेद होनेपर अर्थात् प्रकृतिसे अपने अलगावका ठीक अनुभव होनेपर साधक परमात्मतत्त्वको प्राप्त हो जाते हैं।भगवान्ने पहले अव्यक्तकी उपासना करनेवालोंको अपनी प्राप्ति बतायी थी -- ते प्राप्नुवन्ति मामेव (12। 4)? उसी बातको इस अध्यायके अठारहवें श्लोकमें मद्भावायोपपद्यते पदसे? तेईसवें श्लोकमें न स भूयोऽभिजायते पदोंसे और यहाँ यान्ति ते परम् पदोंसे कहा है।ज्ञानमार्गमें देहाभिमान ही प्रधान बाधा है। इस बाधाको दूर करनेके लिये भगवान्ने इसी अध्यायके आरम्भमें,इदं शरीरम् पदोंसे शरीर(क्षेत्र) से अपनी (क्षेत्रज्ञकी) पृथक्ताका अनुभव करनेके लिये कहा? और दूसरे श्लोकमें क्षेत्रक्षेत्रज्ञयोर्ज्ञानम् पदसे क्षेत्रक्षेत्रज्ञके ज्ञानको वास्तविक ज्ञान कहा? फिर क्षेत्रक्षेत्रज्ञकी पृथक्ताका कई तरहसे वर्णन किया। अब उसी विषयका उपसंहार करते हुए भगवान् अन्तमें कहते हैं कि क्षेत्रक्षेत्रज्ञकी पृथक्ताको ठीकठीक जान लेनेसे क्षेत्रके साथ सर्वथा सम्बन्धविच्छेद हो जाता है।क्षेत्रज्ञने ही परमात्मासे विमुख होकर परमात्मासे भिन्नता मानी है और क्षेत्रके सम्मुख होकर क्षेत्रसे एकता मानी है। इसलिये परमात्मासे एकता और क्षेत्रसे सर्वथा भिन्नता -- दोनों बातोंको कहना आवश्यक हो गया। अतः भगवान्ने इसी अध्यायके दूसरे श्लोकमें क्षेत्रज्ञं चापि मां विद्धि पदोंसे क्षेत्रज्ञकी परमात्मासे एकता बतायी और यहाँ क्षेत्रकी समष्टि संसारसे एकता बता रहे हैं। दोनोंका तात्पर्य क्षेत्रज्ञ और परमात्माकी अभिन्नता बतानेमें ही है।जैसे किसी मकानमें चारों ओर अँधेरा है। कोई कह देता है कि मकानमें प्रेत रहते हैं? तो उसमें प्रेत दीखने लग जाते हैं अर्थात् उसमें प्रेत होनेका वहम हो जाता है। परन्तु किसी साहसी पुरुषके द्वारा मकानके भीतर जाकर प्रवेश कर देनेसे अँधेरा और प्रेत -- दोनों ही मिट जाते हैं। अँधेरेमें चलते समय मनुष्य धीरेधीरे चलता है कि कहीं ठोकर न लग जाय? कहीं गड्ढा न आ जाय। उसको गिरनेका और साथ ही बिच्छू? साँप? चोर आदिका भय भी लगा रहता है। परन्तु प्रकाश होते ही ये सब भय मिट जाते हैं। ऐसे ही सर्वत्र परिपूर्ण प्रकाशस्वरूप परमात्मासे विमुख होनेपर अन्धकारस्वरूप संसारकी स्वतन्त्र सत्ता सर्वत्र दीखने लग जाती है और तरहतरहके भय सताने लग जाते हैं। परन्तु वास्तविक बोध होनेपर संसारकी स्वतन्त्र सत्ता नहीं रहती और सब भय मिट जाते हैं। एक प्रकाशस्वरूप परमात्मा ही शेष रह जाता है। अँधेरेको मिटानेके लिये तो प्रकाशको लाना पड़ता है? परमात्माको कहींसे लाना नहीं पड़ता। वह तो सब देश? काल? वस्तु? व्यक्ति? परिस्थिति आदिमें ज्योंकात्यों परिपूर्ण है। इसलिये संसारसे सर्वथा सम्बन्धविच्छेद होनेपर उसका अनुभव,अपनेआप हो जाता है।इस प्रकार ? तत्? सत् -- इन भगवान्नामोंके उच्चारणपूर्वक ब्रह्मविद्या और योगशास्त्रमय श्रीमद्भगवद्गीतोपनिषद्रूप श्रीकृष्णार्जुनसंवादमें क्षेत्रक्षेत्रज्ञविभागयोग नामक तेरहवाँ अध्याय पूर्ण हुआ॥13॥
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
@@ -537,7 +828,19 @@ MISSING
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.35।। इस प्रकार, जो पुरुष ज्ञानचक्षु के द्वारा क्षेत्र और क्षेत्रज्ञ के भेद को तथा प्रकृति के विकारों से मोक्ष को जानते हैं, वे परम ब्रह्म को प्राप्त होते हैं।।
+॥13.35॥ इस प्रकार, जो पुरुष ज्ञानचक्षु के द्वारा क्षेत्र और क्षेत्रज्ञ के भेद को तथा प्रकृति के विकारों से मोक्ष को जानते हैं, वे परम ब्रह्म को प्राप्त होते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+इस प्रकार क्षेत्र और क्षेत्रज्ञके भेदको तथा कार्यसहित प्रकृतिसे मुक्त होनेको जो पुरुष ज्ञाननेत्रोंद्वारा तत्त्वसे जानते हैं,[१_३४] वे महात्माजन परम ब्रह्म परमात्माको प्राप्त होते हैं॥३४॥
+
+इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्भगवद्गीतापर्वके अन्तर्गत ब्रह्मविद्या एवं योगशास्त्ररूप श्रीमद्भगवद्गीतोपनिषद्, श्रीकृष्णार्जुनसंवादमें क्षेत्रक्षेत्रज्ञविभागयोग नामक तेरहवाँ अध्याय पूरा हुआ॥१३॥ भीष्मपर्वमें सैंतीसवाँ अध्याय पूरा हुआ॥३७॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.35॥ इस पर्कार जो क्षेत्र और क्षेत्रज्ञ के बीच में ज्ञान दृष्टि से भेद देखते हैं और उन को अलग अलग जानते हैं, वे इस प्रकृति से विमुक्त हो परम गति को प्राप्त करते हैं ।
 </details>
 </details>
 

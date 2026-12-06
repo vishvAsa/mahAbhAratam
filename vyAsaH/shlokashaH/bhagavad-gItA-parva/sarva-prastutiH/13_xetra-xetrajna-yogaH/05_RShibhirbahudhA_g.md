@@ -16,7 +16,7 @@ title = "05 ऋषिभिर्बहुधा गीतम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/05_RShibhirbahudhA_g.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः पृथक्।  
 ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः॥13.5॥
@@ -28,6 +28,11 @@ title = "05 ऋषिभिर्बहुधा गीतम्"
 ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितम्॥13.5॥
 
 (अभिनवगुप्तपाठे ४)
+</details>
+
+<details><summary>कुम्भकोण-पाठ-टिप्पनी</summary>
+
+6-37-5 विनिश्चितम् इति माध्वपाठः ॥
 </details>
 </details>
 
@@ -41,6 +46,7 @@ title = "05 ऋषिभिर्बहुधा गीतम्"
 ॥13.4॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.5॥ स्वेनोपदिश्यमानस्यार्थस्येतिहास-पुराण-मीमांसानुगृहीतानेक-श्रुति-सिद्धत्वम् आह -- **ऋषिभिः** इति श्लोकेन।  
@@ -72,6 +78,7 @@ title = "05 ऋषिभिर्बहुधा गीतम्"
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is this truth regarding the Kestra and Ksetrajna that has been sung in various ways by Parasara and others seers. For example, 'I and you and others are composed of the elements; and the elements, following the stream of alities, assume a shape; these alities, Sattva and the rest, are dependent on Karma; and Karma, accumulated by nescience, influences the condition of all beings. The self is pure, imperishable, tranil, void of alities and is pre-eminent over Prakrti' (V. P., 2.13.69-71). Similarly: 'The body, characterised by head, hands, feet and the like is different from Purusa.' Which of these can I designate by the name I;' (Ibid., 2.13.89). And also: 'Are you the head or the belly; Are you indeed the feet and other limbs, or do they belong to you, O King; You are distinct in your nature from all your members, O King. Know, O King, and understand "Who am I" '. (Ibid., 1.13.102-3).
@@ -127,6 +134,7 @@ It is this truth regarding the Kestra and Ksetrajna that has been sung in variou
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Moreover they state that Vasudeva constitutes the Self of the distinct entities (Ksetra and Ksetrajna): 'The senses, Manas, Buddhi, vigour, splendour, strength, courage, both Ksetra and Ksetrajna have Vasudeva for their self. (Ma. Bha. Sa., 149.136).
@@ -162,6 +170,7 @@ Moreover they state that Vasudeva constitutes the Self of the distinct entities 
 एवम् ऋक्-सामाथर्वसु च तत्र तत्र क्षेत्र-क्षेत्रज्ञयोः पृथग्-भावस् तयोर् ब्रह्मात्मकत्वं च सुस्पष्टं गीतम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In various distinctive hymns, namely, in the Vedas, Rg, Yajus, Saman and Atharvan, the distinction of body and the self has been sung. The nature of the body is described in the following text: 'From this Self, verily, ether arose; from the ether, air; from air, fire; from fire, water; from water, the earth; from the earth, herbs; from the herbs, food; from food, the person. The same person, verily, consists of the essence of food' (Tai. U., 2.1.2). Afterwards that which is inner than this (body) and which consists of Prana (or the vital breath), and that which is inner than this and which consists of mind are described. The nature of Ksetrjna is stated in the passage: 'Verily, other than, and within, that one that consists of mind, that (the individual Self) consists of understanding' (Ibid., 2.4.2). Later, the Supreme Brahman is stated in the text; 'Verily, other than, and within, that one consisting of understanding, is the Supreme Self that consists of bliss' (Ibid., 1.5.2). This is stated to be the Surpeme Self, consisting of bliss, as forming the inner Self of the individual self. Similarly in the three Vedas, Rg, Saman and Atharvan, here and there, the distinctive existence of the Ksetra and the Ksetrajna is affirmed with Brahman for their Self.
@@ -214,6 +223,7 @@ In various distinctive hymns, namely, in the Vedas, Rg, Yajus, Saman and Atharva
 इति च भगवत्-प्रवर्त्यत्वेन भगवदात्मकत्वम् उक्तम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Likewise, the same purpose is taught in the words of the Brahma-sutras, namely, the aphorisms about Brahman, known also as the Sariraka-sutras, which are characterised by reasoning, decision and conclusion. In the Sutras commencing with, 'Not ether, on account of the absence of the Sruti' (B. S., 2.3.1), the nature and the mode of the Ksetra is determined. In the Sutras commencing with 'Not the self, on account of the Sruti and on account of the eternity, (which is made out) from them' (Ibid., 2.3.18), the true nature of the Ksetrajna is determined. In the Sutras 'But from the Supreme, this being declared by Sruti' (Ibid., 2.3.40), that Ksetrajna has the Lord for Its Self on account of Its being under the control of the Lord, is declared.
@@ -251,6 +261,7 @@ Likewise, the same purpose is taught in the words of the Brahma-sutras, namely, 
 एवं बहुधा गीतं क्षेत्र-क्षेत्रज्ञ-याथात्म्यं मया सङ्क्षेपेण सुस्पष्टम् उच्यमानं शृण्व् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It has been sung in various ways; the meaning of this Sloka is this: Listen about the truths of the Ksetra and the Ksetrajna which have been expounded in numerous ways and declared by Me in a lucid and brief manner.
@@ -271,7 +282,94 @@ It has been sung in various ways; the meaning of this Sloka is this: Listen abou
 
 <details><summary>Govindacharya</summary>
 
-'The great elements, Ahaṇkāra, Buddhi and also the Avyakta (Unmanifest); the senses Ten and One, and the five Sensibles.'
+‘Listen from Me briefly, what that Kshetra is, its purpose, its mutations, its origin, its nature; and what he (Kshetrajña) is, and his powers.
+
+That Kshetra: ‘(yat)’=what it is, means what its substantial nature is. Yādṛik = what kind = what-use or purpose it serves = to what is it a support or how it lends itself for service ?
+
+Yad-vikāri = The mutations or modifications or changes it undergoes.
+
+Yataḥ = From whence, means whence it originates, or for whose use it is originated.
+
+Yat = its nature or properties. And
+
+What he is means what is Kshetrajña i.e., soul's nature. Yat prabhāvāḥ = his virtues or properties or powers.
+
+Hear from Me a summary of all this.
+
+The truths regarding the Kshetra and the Kshetrajña have been variously declared by the Rishis, Parāṣara etc. Thus for example :
+
+'O Earth-king! Myself, thyself and others likewise, are all of the elements. Entities (or egos) en masse, take the bodily shape by following the stream of the guṇas.'[^gov_13_5_1]
+
+[^gov_13_5_1]: Vish: Pur: II-13-69. 'Aham tvañcha etc.'
+
+'Verily, King! are the guṇās, satva etc., dependent upon deeds (=karma); and deeds are gathered together through (i. e., the consequence of) avidyā (ignorance); and this (avidyā) is in all creatures.'[^gov_13_5_2]
+
+[^gov_13_5_2]: Vish: Pur: II-13-70. 'Karma-vaṣyā guṇā etc.'
+
+'The soul is pure, imperishable, tranquil, void of qualities, being distinct from prakṛiti (=matter).'[^gov_13_5_3]
+
+[^gov_13_5_3]: Vish: Pur: II-13-71. 'Ātmā ṣuddho etc.'
+
+Similarly, 'Inasmuch as the body characterised by head, hands and the like, is different from the person, to which of these, O King! can I refer the symbol 'I'?[^gov_13_5_4]
+
+[^gov_13_5_4]: Vish: Pur: II-13-89. 'Piṇḍaḥ pṛithag etc.'
+
+Similarly again, 'Art thou this head, or thy breast or the belly? or art thou the foot etc., and the like, or are they, O King! thine?'[^gov_13_5_5]
+
+[^gov_13_5_5]: Vish: Pur ii-13-102. 'Kim-, tvam etat-chiraḥ etc.'
+
+'Distinct, art thou O King! from all the members. Now, like a clever man, King! think who in this is 'I'.'[^gov_13_5_6]
+
+[^gov_13_5_6]: Vish: Pur: ii-13-103. 'Samast-āvayavebhyaḥ etc.'
+
+That of both these postulates (matter and soul) distinct from each other, Vāsudeva is Soul, is sung in such verses as:
+
+'The senses, manas, buddhi and egoship, health, strength and spirit are all, they say, ensouled by Vāsudeva,—both the Kshetra and the Kshetragña.'[^gov_13_5_7]
+
+[^gov_13_5_7]: Vish: Sahasra-nāmādhyāya: Mahābhā: Anu: Parva CILIX-137. 'Indriyāṇi, mano etc.'
+
+Distinctly by various Chants (of Vedas), = by Ṛig, Yajus, Sāma and Atharva Vedas, the distinctions of body-nature and soul-nature are variously sung, as for example:—
+
+'From this Ātma, verily is ākāṣa (space) sprung; from space, air; from air, fire; from fire, water; from water, earth, from earth, the plants; from plants, food; from food, man (purusha = any embodied creature); and this man is truly full of food-essence.'[^gov_13_5_8]; by which, the nature of the body has been stated. And then the subtler principle of Prāṇa (=life), and then the still subtler principle of manas (=mind), have been stated, closing up with the statement:
+
+[^gov_13_5_8]: Tait: Up°: Anan: ii-1-2. 'Tasmād vā etasmāt etc.'
+
+'Other again than this mano-maya principle (mind-full sheath) is the still subtler princple, vijñāna-maya (=intelligence-full sheath = soul)',[^gov_13_5_9] by which the nature of soul has been stated. And lastly, the nature of Paramātma (= God) has been stated by the passage: 'Other again than this vijñāna-maya, the still subtler principle is Ānanda-maya (=God).[^gov_13_5_10]
+
+[^gov_13_5_9]: Tait ii: Up°: 4-1. Tasmād-va etasmāt etc.'
+
+[^gov_13_5_10]: Tait: Up: ii-5-2. 'Tasmādevā etasmāt etc.'
+
+Similarly also in many places in the other Vedas, Ṛig Sāma, and Atharva, the distinctive features in which Kshetra and Kshetrajña exist, and their ensoulment by Brahm, are all clearly enunciated.
+
+Also by Brahma-Sūtra passages i.e., Aphoristic sentences which treat of the knowledge of Brahm, also called Ṣārīraka-Sūtras,—authoritative judgments on the topic in question. For instance,—commencing with the Aphorism: 'Space (=viyat) (does) not (originate), on account of the absense of Ṣruti (to that effect)',[^gov_13_5_11]—the decisions regarding Kshetra-nature have been formulated.
+
+[^gov_13_5_11]: Br: Sū: ii-3-1. 'Na viyad aṣruteḥ.'
+
+And, commencing with Aphorisms:
+
+'The soul is not (born etc.,) says the Ṣruti; also it is eternal as the same (Ṣrutis) say'.[^gov_13_5_12]
+
+[^gov_13_5_12]: Br: Sū: ii-3-18. 'Nāsa tma sruter nityatvāccha tābhyaḥ.'
+
+'Ātma (soul) is intelligent'.[^gov_13_5_13] etc., the decisions regarding the truth of Kshetrajña have been formulated.
+
+[^gov_13_5_13]: Br: Sū: ii-3-20. jño'ta eva.'
+
+And by the Aphorism:
+
+'But from the Highest (Lord), because Ṣruti says,'[^gov_13_5_14] decision has been pronounced regarding everything being under His Guidance and Power (=pravartyatva) and therefore He is the Soul of all things.
+
+[^gov_13_5_14]: Br: Sū: ii-3-40. 'Parāt tu tach-chruteḥ.'
+
+In this manner the truths regarding Kshetra and Kshetrajña have been expounded in numerous places (and numerous ways). And now hear the same which in a lucid and compendious manner I am going to explain.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“It is well established (that Bhagavaan Sri-Krishna is the Kshethrajna) by the great Sages in various ways, and also in various distinctive hymns in the Vedha-s, and also in logically-reasoned and all-conclusive and inclusive Aphorisms known as the Brahma-Suuthra-s.
+
+(Great Sages like ParaaSara in Vishnu-PuraaNa and Vedha-Vyaasa in Maha-Bhaaratha, have established the glory of the Supreme Lord Sriman-Narayana as the Kshethrajna. Thaiththiriiya Upanishath 2-1-2 establishes that:- तस्माद् वा एतस्माद् आत्मन आकाशः सम्भूतः । आकाशाद् वायुः । वायोर् अग्निः । अग्नेर् आपः । अद्भ्यः पृथिवी । पृथिव्या ओषधयः । ओषधीभ्यो ऽन्नम् । अन्नात् पुरुषः । स वा एष पुरुषो ऽन्न-रस-मयः । Also, Thaiththiriiya Upanishat 2-4-2 states that: - तस्माद् वा एतस्मान् मनो-मयात् । अन्यो ऽन्तर आत्मा विज्ञान-मयः ।. Brahma-Suthras also say the same: न वियद् अश्रुतेः - 2.3.1 & ज्ञो ऽत एव - 2.3.18 & यथा च तक्षोभयथा - 2.3.40 ).
 </details>
 </details>
 
@@ -282,160 +380,154 @@ It has been sung in various ways; the meaning of this Sloka is this: Listen abou
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥13.5॥ --,**ऋषिभिः** वसिष्ठादिभिः **बहुधा** बहु-प्रकारं **गीतं** कथितम्।  
+॥13.5॥ --,**ऋषिभिः** वसिष्ठादिभिः **बहुधा** बहु-प्रकारं **गीतं** कथितम्।   
 **छन्दोभिः** छन्दांसि ऋगादीनि तैः छन्दोभिः **विविधैः**  
-नानाभावैः नानाप्रकारैः **पृथक्** विवेकतः गीतम्।  
-किञ्च; **ब्रह्म-सूत्र-पदैश् च एव** ब्रह्मणः सूचकानि वाक्यानि  
-ब्रह्म-सूत्राणि तैः पद्यते गम्यते ज्ञायते इति तानि पदानि उच्यन्ते तैरेव च क्षेत्र-क्षेत्रज्ञ-याथात्म्यम् गीतम् इति अनुवर्तते।  
-आत्मेत्येवोपासीत (बृह0 उ₀ 1।4।7) इत्य्-एवमादिभिः  
-ब्रह्म-सूत्र-पदैः आत्मा ज्ञायते; **हेतुम् अद्भिः** युक्ति-युक्तैः **  
-विनिश्चितैः** निःसंशय-रूपैः निश्चित-प्रत्ययोत्पादकैः इत्य् अर्थः॥  
-स्तुत्या अभिमुखी-भूताय अर्जुनाय आह भगवान् --,
-</details>
+नानाभावैः नानाप्रकारैः **पृथक्** विवेकतः गीतम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.5॥ --,**ऋषिभिः** वसिष्ठादिभिः **बहुधा** बहुप्रकारं **गीतं** कथितम्। **छन्दोभिः** छन्दांसि ऋगादीनि तैः छन्दोभिः **विविधैः** नानाभावैः नानाप्रकारैः **पृथक्** विवेकतः गीतम्। किञ्च; **ब्रह्मसूत्रपदैश्च एव** ब्रह्मणः सूचकानि वाक्यानि ब्रह्मसूत्राणि तैः पद्यते गम्यते ज्ञायते इति तानि पदानि उच्यन्ते तैरेव च क्षेत्रक्षेत्रज्ञयाथात्म्यम् गीतम् इति अनुवर्तते। आत्मेत्येवोपासीत (बृह0 उ₀ 1।4।7) इत्येवमादिभिः ब्रह्मसूत्रपदैः आत्मा ज्ञायते; **हेतुमद्भिः** युक्तियुक्तैः **विनिश्चितैः** निःसंशयरूपैः निश्चितप्रत्ययोत्पादकैः इत्यर्थः॥ स्तुत्या अभिमुखीभूताय अर्जुनाय आह भगवान् --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.5 Gitam, It has been sung of, spoken of; bahudha, in various ways;
-rsibhih, by the Rsis, by Vasistha and others; sung prthak, separately;
-vividhaih, by the different kinds of; chandobhih, Vedic texts-chandas
-mean the Rg-veda etc; by them; ca, and; besides, hetumadbhih, by the
-rational; and viniscitaih, by the convincing, i.e. by those which are
-productive of certain knowledge-not by those which are in an ambiguous
-form; brahma-sutra-padaih eva, sentences themselves which are indicative
-of and lead to Brahman. Brahma-sutras are the sentences indicative of
-Brahman. They are called padani since Brahman is reached, known, through
-them. By them indeed has been sung the true nature of the field and the
-Knower of the field (-this is understood). The Self is verily known
-through such sentences as, 'The Self alone is to be meditated upon' (Br.
-1.4.7), which are indicative of and lead to Brahman. To Arjuna who had
-become interested as a result of the eulogy, the Lord says:
+13.5 Gitam, It has been sung of, spoken of; bahudha, in various ways; rsibhih, by the Rsis, by Vasistha and others; sung prthak, separately; vividhaih, by the different kinds of; chandobhih, Vedic texts-chandas mean the Rg-veda etc; by them; ca, and; besides, hetumadbhih, by the rational; and viniscitaih, by the convincing, i.e. by those which are productive of certain knowledge-not by those which are in an ambiguous form; brahma-sutra-padaih eva, sentences themselves which are indicative of and lead to Brahman.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.5॥ श्रोताकी बुद्धिमें रुचि उत्पन्न करनेके लिये; उस कहे जानेवाले
-क्षेत्र और क्षेत्रज्ञके यथार्थ स्वरूपकी स्तुति करते हैं --, ( यह क्षेत्र
-और क्षेत्रज्ञका तत्त्व ) वसिष्ठादि ऋषियोंद्वारा बहुत प्रकारसे कहा गया है
-और ऋग्वेदादि नाना प्रकारके श्रुतिवाक्योंद्वारा भी पृथक्पृथक् --
-विवेचनपूर्वक कहा गया है। तथा संशयरहित निश्चित ज्ञान उत्पन्न करनेवाले
-विनिश्चित और युक्तियुक्त ब्रह्मसूत्रके पदोंसे भी कहा गया है। जो वाक्य
-ब्रह्मके सूचक हैं उसका नाम ब्रह्मसूत्र है; उनके द्वारा ब्रह्म पाया जाता
-है -- जाना जाता है; इसलिये उनको पद कहते हैं; उनसे भी क्षेत्र और
-क्षेत्रज्ञका तत्त्व कहा गया है क्योंकि केवल आत्मा ही सब कुछ है ऐसी
-उपासना करनी चाहिये इत्यादि ब्रह्मसूचक पदोंसे ही आत्मा जाना जाता है।
+॥13.5॥ श्रोताकी बुद्धिमें रुचि उत्पन्न करनेके लिये; उस कहे जानेवाले क्षेत्र और क्षेत्रज्ञके यथार्थ स्वरूपकी स्तुति करते हैं --, ( यह क्षेत्र और क्षेत्रज्ञका तत्त्व ) वसिष्ठादि ऋषियोंद्वारा बहुत प्रकारसे कहा गया है और ऋग्वेदादि नाना प्रकारके श्रुतिवाक्योंद्वारा भी पृथक्पृथक् -- विवेचनपूर्वक कहा गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.5॥ क्षेत्रादियाथात्म्यस्तुत्या प्रलोभिताय किं तदिति जिज्ञासवे
-यथोद्देशं क्षेत्रं निर्दिशति -- **स्तुत्येति।** महत्त्वे हेतुमाह --
-**सर्वेति।** भूतशब्देन स्थूलानामपि विशेषाभावाद्ग्रहे का
-हानिरित्याशङ्क्याह -- **स्थूलानीति।** अहंकारोऽहंप्रत्ययलक्षण इति
-संबन्धः। भूतानां प्रातीतिकत्वेनाभिमानमात्रात्मत्वं मत्वाहंकारं विशिनष्टि
--- **महाभूतेति।** महतः परमित्यादौ प्रसिद्धं महच्छब्दार्थमहंकारहेतुमाह --
-**अहंकारेति।** ईश्वरशक्तिरित्युक्ते चैतन्यमपि शङ्क्येत तदर्थमाह --
-**ममेति।** अवधारणरूपमर्थमेव स्फुटयति -- **एतावत्येवेति।**
-पञ्चतन्मात्राण्यहंकारो महदव्याकृतमित्यष्टधा भिन्नत्वम्। मूलप्रकृत्या सह
-तन्मात्रादिभेदानां समुच्चयश्चकारार्थः। दशेन्द्रियाण्येव विभज्य
-व्युत्पादयति -- **श्रोत्रेत्यादिना।** तदेव प्रश्नद्वारा स्फुटयति --
-**किं तदिति।** शब्दादिविषयशब्देन स्थूलानि भूतानि गृह्यन्ते। उक्तेषु
-तन्मात्रादिषु तन्त्रान्तरीयसंमतिमाह --
-**तानीति।**मूलप्रकृतिरविकृतिर्महदाद्याः प्रकृतिविकृतयः सप्त। षो़डशकश्च
-विकारः इति पठन्ति।
+॥13.5॥ क्षेत्रादियाथात्म्यस्तुत्या प्रलोभिताय किं तदिति जिज्ञासवे यथोद्देशं क्षेत्रं निर्दिशति -- **स्तुत्येति।** महत्त्वे हेतुमाह -- **सर्वेति।** भूतशब्देन स्थूलानामपि विशेषाभावाद्ग्रहे का हानिरित्याशङ्क्याह -- **स्थूलानीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वसिष्टर् मुदलिय रिषिगळिऩाल् रिक् मुदलिय वेदङ्गळिऩ् वाक्कियङ्गळाल् अनेगविमाग तऩित्तऩियाग पिरित्तुक् कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+किञ्च; **ब्रह्म-सूत्र-पदैश् च एव** ब्रह्मणः सूचकानि वाक्यानि  
+ब्रह्म-सूत्राणि तैः पद्यते गम्यते ज्ञायते इति तानि पदानि उच्यन्ते तैरेव च क्षेत्र-क्षेत्रज्ञ-याथात्म्यम् गीतम् इति अनुवर्तते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Brahma-sutras are the sentences indicative of Brahman. They are called padani since Brahman is reached, known, through them.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अहंकारोऽहंप्रत्ययलक्षण इति संबन्धः। भूतानां प्रातीतिकत्वेनाभिमानमात्रात्मत्वं मत्वाहंकारं विशिनष्टि -- **महाभूतेति।** महतः परमित्यादौ प्रसिद्धं महच्छब्दार्थमहंकारहेतुमाह -- **अहंकारेति।** ईश्वरशक्तिरित्युक्ते चैतन्यमपि शङ्क्येत तदर्थमाह -- **ममेति।** अवधारणरूपमर्थमेव स्फुटयति -- **एतावत्येवेति।** पञ्चतन्मात्राण्यहंकारो महदव्याकृतमित्यष्टधा भिन्नत्वम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् पिरह्मत्तैप् पऱ्ऱि कुऱिप्पिडुवदाऩ सूत्तिर वाक्कि यङ्गळागिय पिरह्म सूत्तिरङ्गळाल् पिरह्ममाऩदु अऱियप्पडु वदाल् अदैप् पदङ्गळ् ऎऩ्ऱु कूऱप्पडुगिऩ्ऱऩ। अवैगळाल् ताऩ् क्षेत्तिर, क्षेत्तिरक्ञऩुडैय यदार्त्त सॊरूबमाऩदु कूऱप्पडुगिऱदु ऎऩ्बदु पॆऱप्पडुगिऱदु। (आत्मेत्येवोबासी त) ऎऩ्बदु मुदलिय पिरह्मसूत्र पदङ्गळिऩाल् आत्मा अऱियप् पडुगिऱदु। ऎव्वाऱॆऩिल् युक्तिगळुडऩुम्, सन्देहमऱ्ऱनिच्चय माऩ ञाऩत्तिऩाल् एऱ्पडुगिऱदु ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+आत्मेत्येवोपासीत (बृह॰ उ॰ 1।4।7) इत्य्-एवमादिभिः  
+ब्रह्म-सूत्र-पदैः आत्मा ज्ञायते; **हेतुम् अद्भिः** युक्ति-युक्तैः **  
+विनिश्चितैः** निःसंशय-रूपैः निश्चित-प्रत्ययोत्पादकैः इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By them indeed has been sung the true nature of the field and the Knower of the field (-this is understood). The Self is verily known through such sentences as, 'The Self alone is to be meditated upon' (Br. 1.4.7), which are indicative of and lead to Brahman.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा संशयरहित निश्चित ज्ञान उत्पन्न करनेवाले विनिश्चित और युक्तियुक्त ब्रह्मसूत्रके पदोंसे भी कहा गया है। जो वाक्य ब्रह्मके सूचक हैं उसका नाम ब्रह्मसूत्र है; उनके द्वारा ब्रह्म पाया जाता है -- जाना जाता है; इसलिये उनको पद कहते हैं; उनसे भी क्षेत्र और क्षेत्रज्ञका तत्त्व कहा गया है क्योंकि केवल आत्मा ही सब कुछ है ऐसी उपासना करनी चाहिये इत्यादि ब्रह्मसूचक पदोंसे ही आत्मा जाना जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मूलप्रकृत्या सह तन्मात्रादिभेदानां समुच्चयश्चकारार्थः। दशेन्द्रियाण्येव विभज्य व्युत्पादयति -- **श्रोत्रेत्यादिना।** तदेव प्रश्नद्वारा स्फुटयति -- **किं तदिति।** शब्दादिविषयशब्देन स्थूलानि भूतानि गृह्यन्ते। उक्तेषु तन्मात्रादिषु तन्त्रान्तरीयसंमतिमाह -- **तानीति।**मूलप्रकृतिरविकृतिर्महदाद्याः प्रकृतिविकृतयः सप्त।
+
+</details>
+
+</details>
+
+  
+स्तुत्या अभिमुखी-भूताय अर्जुनाय आह भगवान् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+To Arjuna who had become interested as a result of the eulogy, the Lord says:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+षोडशकश्च विकारः इति पठन्ति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+स्तुदिगळैक् केट्टदिऩाल् ऒरुमुगप्पडुत्तप्पट्ट अर्जुऩऩुक्कु कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.5॥ वक्ष्यमाणे ऽर्थे प्रमाणम् आह -- **ऋषिभिर् इति।**
-ऋषिभिर् वसिष्ठाद्यैर् बहुधा गीतं योग-वासिष्ठादौ प्रतिपादितम्।
-छन्दोभिर्वेदैर् मन्त्रैर् वा पृथक् प्रतिशाखम् अनेक-प्रकारं गीतम्।
-ब्रह्म-सूत्र-पदैः ब्रह्मणः सूचकानि पदानि समुच्चित्य वाक्य-भावम् आपन्नानि
-तैर्ब्रह्म-सूचकैर् ब्राह्मण-वाक्यैः।  
-तत्त्वम् असीत्याद्यैर् इत्यर्थः।
-हेतुमद्धिःअन्नेन सोम्य शुङ्गेनापोमूलमन्विच्छ अद्भिः सोम्य शुङ्गेन
-तेजो-मूलमन्विच्छ तेजसा सोम्य शुङ्गेन सन्मूलमन्विच्छ सन्मूलाः,सोम्येमाः
-प्रजाः इत्य्-आदिना कार्य-लिङ्गान्य् अनुमानानि ब्रह्माधिगमाय प्रदर्शयन्तो
-हेतवस्तद्वद्भिः।  
-विनिश्चितैर् असकृद् अभ्यासेन सकल-शङ्कापङ्क-क्षालनेन
-निश्चितार्थैः क्षेत्र-क्षेत्र-ज्ञयोः स्वरूपम् एतैः सर्वैर् यद्गीतं
-तच्छृण्विति पूर्वेण संबन्धः।
+॥13.5॥ वक्ष्यमाणे ऽर्थे प्रमाणम् आह -- **ऋषिभिर् इति।** ऋषिभिर् वसिष्ठाद्यैर् बहुधा गीतं योग-वासिष्ठादौ प्रतिपादितम्। छन्दोभिर्वेदैर् मन्त्रैर् वा पृथक् प्रतिशाखम् अनेक-प्रकारं गीतम्। ब्रह्म-सूत्र-पदैः ब्रह्मणः सूचकानि पदानि समुच्चित्य वाक्य-भावम् आपन्नानि तैर्ब्रह्म-सूचकैर् ब्राह्मण-वाक्यैः।  
+तत्त्वम् असीत्याद्यैर् इत्यर्थः। हेतुमद्धिःअन्नेन सोम्य शुङ्गेनापोमूलमन्विच्छ अद्भिः सोम्य शुङ्गेन तेजो-मूलमन्विच्छ तेजसा सोम्य शुङ्गेन सन्मूलमन्विच्छ सन्मूलाः,सोम्येमाः प्रजाः इत्य्-आदिना कार्य-लिङ्गान्य् अनुमानानि ब्रह्माधिगमाय प्रदर्शयन्तो हेतवस्तद्वद्भिः।  
+विनिश्चितैर् असकृद् अभ्यासेन सकल-शङ्कापङ्क-क्षालनेन निश्चितार्थैः क्षेत्र-क्षेत्र-ज्ञयोः स्वरूपम् एतैः सर्वैर् यद्गीतं तच्छृण्विति पूर्वेण संबन्धः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥13.5॥ श्रोतृ-प्ररोचनाय क्षेत्र-क्षेत्रज्ञ-याथात्म्यं स्तौति -- ऋषिभिर् इति।
-ऋषिभिर् वसिष्ठादिभिर् वासिष्ठातौ बहुधा बहु-प्रकारं गीतं कथितम्।  
-न
-केवलम् आप्तोक्तम् एव क्षेत्रादि–याथात्म्ये प्रमाणम् अपि तु छन्दांसीत्याह।
-छन्दोभिऋःगादिभिर् विविधैः शाखामेदेन नानाप्रकारैः पृथग्-विवेकतो गीतम्।
-उक्तार्थे श्रुतिस्मृती प्रमाणम् अभिधाय युक्तम् आह -- ब्रह्मेति।  
-ब्रह्मणः
-सूचकानि वाक्यानि ब्रह्म-सूत्राणिः तैः पद्यते ज्ञायते ब्रह्मेति तानि
-पदान्य्-उचयन्ते तैरेवं क्षेत्र-क्षेत्रज्ञ-याथात्म्यं गीतं इत्य् अनुवर्तते।
-आत्मेत्येवोपासीतेत्येवमादिभिर् हि ब्रह्म-सूत्र-पदैः आत्मा ज्ञायते
-हेतुमद्भिर् युक्ति-युक्तैः विनिश्चितेः न संशय-रुपैः निश्चित-प्रत्ययोत्पादकैः
-इति भाष्ये।  
-आदि-पदात्यतो वा इमानि भूतानि जायन्ते येन जातानि जीवन्ति
-यत्प्रयन्त्य् अभिसंविशन्ति; सत्यं ज्ञानम् अनन्तं ब्रह्म; तत्त्वम् असि;
-ब्रह्मविद् आप्नोति परं; न स वेद यथा पशुः इत्यादीनि सूत्र-पदानि गृह्यन्ते।
-तथैच ब्रह्म-सूत्राणि च तानि पदानीति  
-भाष्योक्तलघुभूत-कर्मधारयं विहाय
-ब्रह्म-सूत्राणि च पदानि चेति समासो न प्रदर्शनीयः फलाभावात्।
-हेतुमद्भिर् युक्ति-युक्तैःसदेव सोभ्ये दम् अग्र आसीत्;कथम् असतः सज्जायेत इति।
-तथाको ह्येवानयात्कः प्राण्यात् यदेश आकाश आनन्दो न स्यात्; एष
-ह्येवानन्दयति;अन्नेन सोम्य शुङ्गेनापोमूलमन्विच्छ अद्भिः सोभ्य शुङ्गेन
-तेजो-मूलमन्विच्छ तेजसा सोम्य शुङ्गेन सन्मूलमन्विच्छ सन्मूलाः सोम्येमाः
-प्रजाः इत्य्-आदिभिः।  
-यद्वाअथातो ब्रह्म-जिज्ञासा इत्यादीन्यपि सूत्राण्य् अत्र
-गृहीतानि।  
-अन्यथा छन्दोभिरित्यादिना पौनरुक्त्यादिति मत्वा विशिनष्टि।
-हेतुमद्भिर् इति।  
+॥13.5॥ श्रोतृ-प्ररोचनाय क्षेत्र-क्षेत्रज्ञ-याथात्म्यं स्तौति -- ऋषिभिर् इति। ऋषिभिर् वसिष्ठादिभिर् वासिष्ठातौ बहुधा बहु-प्रकारं गीतं कथितम्।  
+न केवलम् आप्तोक्तम् एव क्षेत्रादि–याथात्म्ये प्रमाणम् अपि तु छन्दांसीत्याह। छन्दोभिऋःगादिभिर् विविधैः शाखामेदेन नानाप्रकारैः पृथग्-विवेकतो गीतम्। उक्तार्थे श्रुतिस्मृती प्रमाणम् अभिधाय युक्तम् आह -- ब्रह्मेति।  
+ब्रह्मणः सूचकानि वाक्यानि ब्रह्म-सूत्राणिः तैः पद्यते ज्ञायते ब्रह्मेति तानि पदान्य्-उचयन्ते तैरेवं क्षेत्र-क्षेत्रज्ञ-याथात्म्यं गीतं इत्य् अनुवर्तते। आत्मेत्येवोपासीतेत्येवमादिभिर् हि ब्रह्म-सूत्र-पदैः आत्मा ज्ञायते हेतुमद्भिर् युक्ति-युक्तैः विनिश्चितेः न संशय-रुपैः निश्चित-प्रत्ययोत्पादकैः इति भाष्ये।  
+आदि-पदात्यतो वा इमानि भूतानि जायन्ते येन जातानि जीवन्ति यत्प्रयन्त्य् अभिसंविशन्ति; सत्यं ज्ञानम् अनन्तं ब्रह्म; तत्त्वम् असि; ब्रह्मविद् आप्नोति परं; न स वेद यथा पशुः इत्यादीनि सूत्र-पदानि गृह्यन्ते। तथैच ब्रह्म-सूत्राणि च तानि पदानीति  
+भाष्योक्तलघुभूत-कर्मधारयं विहाय ब्रह्म-सूत्राणि च पदानि चेति समासो न प्रदर्शनीयः फलाभावात्। हेतुमद्भिर् युक्ति-युक्तैःसदेव सोभ्ये दम् अग्र आसीत्;कथम् असतः सज्जायेत इति। तथाको ह्येवानयात्कः प्राण्यात् यदेश आकाश आनन्दो न स्यात्; एष ह्येवानन्दयति;अन्नेन सोम्य शुङ्गेनापोमूलमन्विच्छ अद्भिः सोभ्य शुङ्गेन तेजो-मूलमन्विच्छ तेजसा सोम्य शुङ्गेन सन्मूलमन्विच्छ सन्मूलाः सोम्येमाः प्रजाः इत्य्-आदिभिः।  
+यद्वाअथातो ब्रह्म-जिज्ञासा इत्यादीन्यपि सूत्राण्य् अत्र गृहीतानि।  
+अन्यथा छन्दोभिरित्यादिना पौनरुक्त्यादिति मत्वा विशिनष्टि। हेतुमद्भिर् इति।  
 यत् ऋष्यादिभिर् गीतं तत्सामासेन श्रृण्वित्य् अन्वयः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.5॥ कैर्विस्तरेणोक्तस्यायं संक्षेप इत्य् अपेक्षायां
-श्रोतृ-बुद्धि-प्ररोचनार्थं स्तुवन्नाह -- ऋषिभिर् इति।
-ऋषिभिर् वसिष्ठादिभिर् योग-शास्त्रेषु  
-धारणाध्यान-विषयत्वेन बहुधा गीतं
-निरूपितम्।  
-एतेन धर्म-शास्त्र-प्रतिपाद्यत्वम् उक्तम्।
-विविधैर् नित्य-नैमित्तिक-काम्य-कर्मादि-विषयैः छन्दोभिः
-ऋगादिमन्त्रैर् ब्राह्मणैश्चः पृथग्-विवेकतो गीतम्।  
-एतेन
-कर्म-काण्ड-प्रतिपाद्यत्वम् उक्तम्।  
-ब्रह्म-सूत्र-पदैश्चैव ब्रह्म सूत्र्यते
-सूच्यते किंचिद् व्यवधानेन प्रतिपाद्यत एभिरिति ब्रह्म-सूत्राणि।  
-यतो वा इमानि
-भूतानि जायन्ते।  
+॥13.5॥ कैर्विस्तरेणोक्तस्यायं संक्षेप इत्य् अपेक्षायां श्रोतृ-बुद्धि-प्ररोचनार्थं स्तुवन्नाह -- ऋषिभिर् इति। ऋषिभिर् वसिष्ठादिभिर् योग-शास्त्रेषु  
+धारणाध्यान-विषयत्वेन बहुधा गीतं निरूपितम्।  
+एतेन धर्म-शास्त्र-प्रतिपाद्यत्वम् उक्तम्। विविधैर् नित्य-नैमित्तिक-काम्य-कर्मादि-विषयैः छन्दोभिः ऋगादिमन्त्रैर् ब्राह्मणैश्चः पृथग्-विवेकतो गीतम्।  
+एतेन कर्म-काण्ड-प्रतिपाद्यत्वम् उक्तम्।  
+ब्रह्म-सूत्र-पदैश्चैव ब्रह्म सूत्र्यते सूच्यते किंचिद् व्यवधानेन प्रतिपाद्यत एभिरिति ब्रह्म-सूत्राणि।  
+यतो वा इमानि भूतानि जायन्ते।  
 येन जातानि जीवन्ति।  
-यत्प्रयन्त्य् अभिसंविशन्ति इत्यादीनि
-तटस्थ-लक्षण–पराण्य् उपनिषद्-वाक्यानि।  
-तथा पद्यते ब्रह्म
-साक्षात्-प्रतिपाद्यत,एभिरिति पदानि  
-स्वरूप-लक्षण-पराणि सत्यं ज्ञानम् अनन्तं
-ब्रह्म इत्यादीनि तैर्ब्रह्म-सूत्रैः पदैश् च हेतुमद्भिःसदेव सोम्येदम् अग्र
-आसीद् एकम् एवाद्वितीयम् इत्य् उपक्रम्यतद्धैक आहुर् असद् एवेदम् अग्र आसीद् एकम् एवाद्वितीयं
-तस्माद् असतः सज्जायेत इति नास्तिक-मतम् उपन्यस्य कुतस् तु खलु सोम्यैवं स्याद् इति
-होवाच कथम् असतः सज्जायेत इत्यादि-युक्तीः प्रतिपादयद्भिः।  
-विनिश्चितैः
-उपक्रमोपसंहारैक-वाक्यतया संदेह-शून्यार्थ-प्रतिपादकैः बहुधा गीतं च।  
-एतेन
-ज्ञान-काण्ड-प्रतिपाद्यत्वम् उक्तम्।  
-एवम् एतैर् अतिविस्तरेणोक्तं
-क्षेत्र-क्षेत्रज्ञ-याथात्म्यं संक्षेपेण तुभ्यं कथयिष्यामि
-तच्छृण्वित्यर्थः।  
+यत्प्रयन्त्य् अभिसंविशन्ति इत्यादीनि तटस्थ-लक्षण–पराण्य् उपनिषद्-वाक्यानि।  
+तथा पद्यते ब्रह्म साक्षात्-प्रतिपाद्यत,एभिरिति पदानि  
+स्वरूप-लक्षण-पराणि सत्यं ज्ञानम् अनन्तं ब्रह्म इत्यादीनि तैर्ब्रह्म-सूत्रैः पदैश् च हेतुमद्भिःसदेव सोम्येदम् अग्र आसीद् एकम् एवाद्वितीयम् इत्य् उपक्रम्यतद्धैक आहुर् असद् एवेदम् अग्र आसीद् एकम् एवाद्वितीयं तस्माद् असतः सज्जायेत इति नास्तिक-मतम् उपन्यस्य कुतस् तु खलु सोम्यैवं स्याद् इति होवाच कथम् असतः सज्जायेत इत्यादि-युक्तीः प्रतिपादयद्भिः।  
+विनिश्चितैः उपक्रमोपसंहारैक-वाक्यतया संदेह-शून्यार्थ-प्रतिपादकैः बहुधा गीतं च।  
+एतेन ज्ञान-काण्ड-प्रतिपाद्यत्वम् उक्तम्।  
+एवम् एतैर् अतिविस्तरेणोक्तं क्षेत्र-क्षेत्रज्ञ-याथात्म्यं संक्षेपेण तुभ्यं कथयिष्यामि तच्छृण्वित्यर्थः।  
 अथवा ब्रह्म-सूत्राणि च तानि पदानि चेति कर्मधारयः।  
-तत्र
-विद्या-सूत्राणिआत्मेत्येवोपासीत इत्यादीनि; अविद्या-सूत्राणि न स वेद यथा
-पशुः इत्यादीनि तैर्गीतम् इति।
+तत्र विद्या-सूत्राणिआत्मेत्येवोपासीत इत्यादीनि; अविद्या-सूत्राणि न स वेद यथा पशुः इत्यादीनि तैर्गीतम् इति।
 </details>
 
 <details><summary>रामरायः - ५</summary>
@@ -475,7 +567,11 @@ become interested as a result of the eulogy, the Lord says:
 
 <details><summary>Mahadeva Sastri</summary>
 
-The Great Elements, Egoism, Reason, as also the Unmanifested, the ten senses and one, and the five objects of the senses;
+Sung by sages, in many ways and distinctly, in various hymns, as also in the suggestive words about Brahman, full of reasoning and decisive.
+
+The Lord now extols what He has proposed to teach,—namely, the doctrine of the true nature of Kshetra and Kshetrajña,—with a view to interest the mind of the hearer:
+
+Sages (Rishis): such as Vasishtha. Hymns: such as the Rik. The true nature of Kshetra and Kshetrajña has also been taught in the Brahma-sûtras, i.e., in the passages treating of Brahman,—such as "Only as the Self, let a man contemplate Him" (Bri. Up. 1-4-7),—in the words through which alone Brahman is known. They are full of reasoning. They admit of no doubt, i.e., they are productive of certain knowledge.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -522,6 +618,17 @@ The Great Elements, Egoism, Reason, as also the Unmanifested, the ten senses and
 ऽथ किं तत् क्षेत्रं को ऽयं क्षेत्रज्ञः किं तयोस्तादाऽऽत्म्यं किं तत्-साधनम् इति जिज्ञासवे ऽर्जुनायादौ  
 क्षेत्र-स्वरूपं स्फुटयति—महाभूतानीति द्वाभ्याम् ।
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ऋषिभिर्बहुधा विस्तरेण गीतमिदं क्षेत्रक्षेत्रज्ञयाथात्म्यम् । तत्र तावत्तत्त्वविन्मूर्धन्यतया जनकगुरुत्वेन च बृहदारण्यकादिप्रसिद्धो भगवान्याज्ञवल्क्यः स्वकीये धर्मशास्त्रे वर्णयामास । तत्र ह्यात्मस्वरूपनिरूपणं प्रस्तुत्य ऽआकाशमेकं हि यथा घटादिषु पृथग्भवेत् । तथा ह्येकोऽप्यनेकश्च जलाधारेष्विवांशुमान्ऽ इत्यात्मैक्यप्रतिपादनपूर्वकम् ऽतस्मादस्ति परो देहादात्मा सर्वग ईश्वरःऽ इति जीवेश्वरैक्यं प्रतिज्ञाय ऽबुद्धीन्द्रियाणि सार्थानि मनः कर्मेन्द्रियाणि च । अहंकारश्च बुद्धिश्च पृथिव्यादीनि चैव हि । अव्यक्तमात्मा क्षेत्रज्ञः क्षेत्रस्यास्य निगद्यते । ईश्वरः सर्वभूतस्यः सदसत्सदसच्च यःऽ इत्युपपादितम् । विज्ञानेश्वरेण च— ऽबुद्ध्यादीन्यव्यक्तान्तानि क्षेत्रम्; अस्य क्षेत्रस्य योऽसावीश्वरः सर्वगतः, स एवात्मा क्षेत्रज्ञःऽ इति स्पष्टमेव व्याख्यातम् । मनुनापि स्वकीये धर्मशास्त्रे ऽसर्वेषामपि चैतेषामात्मज्ञानं परं स्मृतम् । तत्राग्र्यं सर्वविद्यानां प्राप्यते ह्यमृतं ततःऽ इति मुक्तिहेतुमात्मज्ञानं प्रस्तुत्य ऽआत्मैव देवताः सर्वाः सर्वमात्मन्युपस्थितम्ऽ इत्यात्मनः सार्वात्म्यप्रतिज्ञापूर्वकम् ऽप्रज्ञासितारं सर्वेषामणीयांसमणोरपि । रुक्माभं बुद्धिगम्यं विद्यात्तं पुरुषं परम्ऽ इति महावाक्यार्थमुपदिश्य ऽएनमेके वदन्त्यग्निं मरुतोऽन्ये प्रजापतिम् । इन्द्रमेके परे प्राणमपरे ब्रह्म शाश्वतम् ॥ एवं यः सर्वभूतेषु पश्यत्यात्मानमात्मना । स सर्वसमतामेत्य प्राप्नोति ब्रह्म शाश्वतम्ऽ इत्यद्वितीयात्मतत्त्वं प्रतिपादितम् । वसिष्ठेनापि स्वकीये योगशास्त्रे— ऽदेहस्तावज्जडो मूढो नाहमित्येव निश्चयःऽ इति प्रस्तुत्य ऽएते हि तद्विलासान्ता मनोबुद्धोन्द्रियादयः । असन्तः सर्व एवाहो अवधानं विनोदिताः ॥ महाचिदेव सैवास्ति महासत्येति योच्यते । निष्कलङ्का समा शुद्धा निरहंकाररूपिणी ॥ शुद्धसंवेदनाकारं शिवं चिन्मात्रमक्षयम् । सद्ब्रह्म परमात्मादिनामभिर्यांभिधीयते ‘ इति जीवब्रह्माद्वैतमसकृदुद्घोषितम् । एवं छन्दोभिर्विविधैः पृथग्गीतम् ऋग्यजुःसामाथर्वरूपैर्वेदैर्विवेकेन वर्णितम् । यजुषि तावत् ‘तस्माद्वा एतस्मादात्मन आकाशः संभूतः ’ इत्युपक्रम्य ‘स वा एप पुरुषोऽन्नरसमयः ’ इत्यादिनान्नमयप्राणमयमनोमयविज्ञानमयानन्दमयाख्यपञ्चशरीरप्राणमनोबुद्ध्यहंकारुपकोशात्मकक्षेत्रविवेचनपूर्वकम् ‘ ब्रह्म पुच्छं प्रतिष्ठा ’ इत्यनेन ब्रह्मैव तदात्मरूपमुपदिष्टम् । एतच्चानन्दवल्लीभाष्येऽस्माभिर्विस्तरेणोपपादितं तत एवानुसंधेयम् । एवम् ‘आत्मा वा इदमेक एवाग्र आसीन्नान्यत्किंचन मिषत् ’ ‘स आत्मा तत्त्वमसि श्वेतकेतो ’ ‘स एप प्रविष्ट आ नखाग्रेभ्यः ’ ‘अनेन जीवेनात्मनानुप्रविश्य ’ इत्यादिकमृक्सामाथर्ववाक्यजातमप्युदाहर्तव्यम् । ब्रह्मसूत्रपदैश्चैव, ब्रह्मसूत्राणि ‘अथतो ब्रह्मजिज्ञासा ’ इत्यादीनि ‘अनावृत्तिः शब्दात् ’ इत्यन्तानि, तान्येव पद्यते गम्यते ब्रह्मैभिरिति पदानि, तैश्च गीतं क्षेत्रक्षेत्रज्ञयाथात्म्यम् । तत्र हि ‘ न वियदश्रुतेः ’ इत्यादिना क्षेत्रस्वरूपम् ‘नात्मश्रुतेः—’ ‘आत्मेति तूपगच्छन्ति ग्राह्यन्ति च ’ ‘शास्त्रदृष्ट्या तूपदेशो वामदेववत् ’ इत्यादिना च नित्याद्वितीयब्रह्मलक्षणं क्षेत्रज्ञस्वरूपं च वर्णितम् । हेतुमद्भिर्विनिश्चितैः, युक्तिमद्धिरसंदिग्धार्थकैश्चेत्यर्थः । एतच्च च्छन्दोभिर्ब्रह्मसूत्रपदैश्चेत्युभयोरपि विशेषणम् । तदेवमेतैर्निश्चितमेवार्थमहं तुभ्यं कथयिष्यामि, सावधानः श्रुण्वित्यर्थः ।  
+तत्र क्षेत्रस्वरूपमाह द्वाभ्याम्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+नाज्ञानकांडप्रकारैः नित्यनैमित्तिककाम्यविषयैः छंदोभिः वेदैः पृथक् इष्टानिष्टमिश्रकर्मफलाधिकारविभागेन गीतं कथितम् । किं च ब्रह्मसूत्रपदैः ब्रह्म सूत्र्यते सूच्यते एभिरिति सूत्राणि तत्रस्थलक्षणपराणि उपनिषद्वक्यानि ब्रह्म पद्यते ज्ञायते साक्षात्क्रियते एभिरिति पदानि ऽसत्यं ज्ञानं अनंतंऽ इत्यादीनि वाक्यानि सूत्रपदानि ब्रह्मणः सूत्रपदानि ब्रह्मसूत्रपदानि तैः बहुधा उत्पत्त्याद्यभिधानेन गीतम् । किं च हेतुमद्भिः शरीरोत्पत्तिस्थितिव्यवहारवाक्यकारणैः विनिश्चितैः एकवाक्यतया असंदिग्धार्थप्रतिपादकैः गीतं कथितम् ।  
+तदेवं प्रकारेण चतुर्विंशतितत्त्वानि उक्तानि । इच्छेति । इच्छा प्राप्तस्य उत्कंठा द्वेषः प्रतिकूले द्वेषः सुखं अनुकूलं दुःखं तद्विपरीतम् । इच्छादीन्यपि साक्षिदृश्यत्वात् क्षेत्रांतःपातीनि । संघातः उक्तेषु सर्वेषु तादात्म्याभिमानः चेतना ज्ञानात्मिका मनोवृत्तिः विषयस्फूर्त्तिः सापि साक्षिदृश्यत्वात् क्षेत्रांतःपातिनी धृतिः परस्पर-
 </details>
 </details>
 
@@ -537,14 +644,40 @@ The Great Elements, Egoism, Reason, as also the Unmanifested, the ten senses and
 
 <details><summary>जयतीर्थः</summary>
 
-॥13.5॥ ब्रह्मणः सूचकानि वाक्यानि ब्रह्मसूत्राणि (शं.) इति कश्चित्।
-ततश्च छन्दसामृषिवाक्यानां च तथात्वात् ऋषिभिरित्यादिकं वृथा स्यादित्यतो
-रूढिमाश्रित्याह -- **ब्रह्मे**ति।
+॥13.5॥ ब्रह्मणः सूचकानि वाक्यानि ब्रह्मसूत्राणि (शं.) इति कश्चित्। ततश्च छन्दसामृषिवाक्यानां च तथात्वात् ऋषिभिरित्यादिकं वृथा स्यादित्यतो रूढिमाश्रित्याह -- **ब्रह्मे**ति।
 </details>
 
 <details><summary>Subba Rau</summary>
 
-The great Bhutas (elements), Ahankâra, Buddhi and also Avyakta; the organs one and ten, and the five objects of sense.
+What is that Kshetra, what properties it has, what is it the modification of, and from whom it derives its activity (impulse), who He is, of what great power He is;—(all) this briefly hear from Me.
+
+V. That Kshetra : which has been so called on account of the Almighty dwelling therein ; which has been also called Sarira, on account of its being the source of trial and suffering through the corporeal body, its effect. Yat (going), at the end of the first half, is the present participle from the root, i.e., to go. Who He is : He, the impeller. (4.)
+
+A. To ensure belief it is pointed out that the information offered is supported by author,
+
+A. The first two questions are replied in the following.
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ सूचकानीति ॥ प्रतिपादकानीत्यर्थः । तथात्वाद् ब्रह्मप्रतिपादकत्वादित्यर्थः ॥ ५ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ छन्दसां वेदानाम् ऋषिवाक्यानां व्यासादिवचनानां तथात्वाद् ब्रह्मसूचकवाक्यत्वात् । रूढिमपीति ॥ न केवलम् उक्तयोगम्, रूढिमपि । तथा च योगरूढोऽयं ब्रह्मसूत्रशब्द इति ‘ऋषिभिः’ इत्यादिकमप्यर्थवदिति भावः ॥
+
+गीताक्षरार्थस्तु श्रोतुरत्यादरजननाय स्वेनोच्यमानं प्रामाणिकमित्युच्यते– ऋषिभि-रिति ॥ बहुधा बहुप्रकारेण विविधैश्छन्दोभिर् वेदैः पृथग् विवेकतो गतिम् ‘गै शब्दे’, निरूपितं हेतुमद्भिर् न्यायोपेतैः, अत एव विनिश्चितैर् विशिष्टं निश्चितं निश्चयो यैस्तानि तथा, तैर् निश्चयप्रत्ययोत्पादकैः । ब्रह्मसूत्रपदैः शारीरकसूत्राक्षरैश्च गीतम् । एवं तत्र तत्र विस्तरेणोक्तं सर्वं सङ्क्षिप्य वच्मि, तच्छृण्विति पूर्वेण सम्बन्धः ॥ ५ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+एवं ब्रह्मसूत्राणां ब्रह्ममीमांसात्वात् कथं क्षेत्राख्य-शरीरपरता ? इत्यत आह– ब्रह्मेति ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+चेतना चित्तव्याप्तिः । " सघ्घातो देह उद्दिष्टश्चित्तव्याप्तिस्तु चेतना । " इति च ॥ ५-७ ॥
 </details>
 </details>
 
@@ -592,29 +725,12 @@ The great Bhutas (elements), Ahankâra, Buddhi and also Avyakta; the organs one 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.5॥ ऋषिभिर्बहुधा गीतमिति। क्षेत्त्रज्ञस्वरूपं बहुधा गीतं बहुप्रकारेण
-निरूपितस्य विप्रकीर्णस्यार्थस्यैकेन क्रोडीकारासम्भवादिति
-छन्दोभिर्ध्यानधारणाविषयत्वेन वैराजादिरूपेण नानायजनीयदेवतादिरूपेण
-क्षेत्रज्ञस्वरूपमुक्तं; तत्र विविधैरनेकैः पृथक् ब्रह्मसूत्रपदैश्च
-व्यासकृतैः वेदार्थसारग्रथनरूपैरतएव विनिश्चितैः हेतुमद्भिः हेतुः
-साधकवाक्यंतत्तु समन्वयात् \[ब्र.सू.1।14\] इतिवदनेकयुक्तिमद्भिरपि च
-बहुप्रकारेण गीतं मया तत्सर्वतः सारभूतं फलितं संगृह्योच्यते इति भावः।
+॥13.5॥ ऋषिभिर्बहुधा गीतमिति। क्षेत्त्रज्ञस्वरूपं बहुधा गीतं बहुप्रकारेण निरूपितस्य विप्रकीर्णस्यार्थस्यैकेन क्रोडीकारासम्भवादिति छन्दोभिर्ध्यानधारणाविषयत्वेन वैराजादिरूपेण नानायजनीयदेवतादिरूपेण क्षेत्रज्ञस्वरूपमुक्तं; तत्र विविधैरनेकैः पृथक् ब्रह्मसूत्रपदैश्च व्यासकृतैः वेदार्थसारग्रथनरूपैरतएव विनिश्चितैः हेतुमद्भिः हेतुः साधकवाक्यंतत्तु समन्वयात् \[ब्र.सू.1।14\] इतिवदनेकयुक्तिमद्भिरपि च बहुप्रकारेण गीतं मया तत्सर्वतः सारभूतं फलितं संगृह्योच्यते इति भावः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.5॥ बहुधान्योक्तभ्रमाभावाय प्रपञ्चयति -- ऋषिभिरिति। ऋषिभिः
-स्वानुभवोत्पन्नफलनिरूपणेन बहुधा बहुप्रकारेण गीतम्। किञ्च;
-छन्दोभिर्वेदैर्विविधैः कर्मज्ञानोपासनकाम्यादिभिः पृथक् भिन्नतया
-अधिकारपरत्वेन गीतम्। तथैव ब्रह्मसूत्रपदैश्च ब्रह्म सूत्र्यते एभिरिति
-ब्रह्मसूत्राणिजन्माद्यस्य यतः \[ब्र.सू.1।1।2\] इत्यादीनि। तथाच ब्रह्म
-प्रपद्यते गम्यते एभिरिति पदानि एको देवो बहुधा निविष्टः \[तै.आ.3।14\]
-इत्यादीनि तैर्बहुधा श्रुत्यनुसारेणैव गीतम्। कीदृशैस्तैः हेतुमद्भिः
-सहेतुकैः को ह्येवान्यात् कः प्राण्यात्; यदेष आकाश आनन्दो न स्यात्
-\[तै.उ.2।7\] एष ह्येव तं साधु कर्म कारयति \[कौ.उ.3।9\] इत्यादिभिः।
-विनिश्चितैः निस्सन्दिग्धैः स्वानुभवप्रतिपादकैरित्यर्थः। एवं
-विस्तरेणैतैरुक्तं दुर्बोधं याथातथ्येन तत् समासेन मे मत्तः उक्तं शृणु।
-कथयामीत्यर्थः।
+॥13.5॥ बहुधान्योक्तभ्रमाभावाय प्रपञ्चयति -- ऋषिभिरिति। ऋषिभिः स्वानुभवोत्पन्नफलनिरूपणेन बहुधा बहुप्रकारेण गीतम्। किञ्च; छन्दोभिर्वेदैर्विविधैः कर्मज्ञानोपासनकाम्यादिभिः पृथक् भिन्नतया अधिकारपरत्वेन गीतम्। तथैव ब्रह्मसूत्रपदैश्च ब्रह्म सूत्र्यते एभिरिति ब्रह्मसूत्राणिजन्माद्यस्य यतः \[ब्र.सू.1।1।2\] इत्यादीनि। तथाच ब्रह्म प्रपद्यते गम्यते एभिरिति पदानि एको देवो बहुधा निविष्टः \[तै.आ.3।14\] इत्यादीनि तैर्बहुधा श्रुत्यनुसारेणैव गीतम्। कीदृशैस्तैः हेतुमद्भिः सहेतुकैः को ह्येवान्यात् कः प्राण्यात्; यदेष आकाश आनन्दो न स्यात् \[तै.उ.2।7\] एष ह्येव तं साधु कर्म कारयति \[कौ.उ.3।9\] इत्यादिभिः। विनिश्चितैः निस्सन्दिग्धैः स्वानुभवप्रतिपादकैरित्यर्थः। एवं विस्तरेणैतैरुक्तं दुर्बोधं याथातथ्येन तत् समासेन मे मत्तः उक्तं शृणु। कथयामीत्यर्थः।
 </details>
 </details>
 
@@ -624,24 +740,53 @@ The great Bhutas (elements), Ahankâra, Buddhi and also Avyakta; the organs one 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.5॥ कैर्विस्तरेणोक्तस्यायं संक्षेप इत्यपेक्षायामाह **-- ऋषिभिरिति।**
-ऋषिभिर्वसिष्ठादिभिर्योगशास्त्रेषु ध्यानधारणादिविषयत्वेन वैराजादिरूपेण
-बहुधा गीतं निरूपितम्; विविधैर्विचित्रैश्च
-नित्यनैमित्तिककाम्यविषयैश्छन्दोभिर्वेदैर्नानायजनीयदेवतादिरूपेण गीतं;
-ब्रह्मणः सूत्रैः पदैश्च। ब्रह्म सूत्र्यते सूच्यत एभिरिति
-ब्रह्मसूत्राणियतो वा इमानि भूतानि जायन्ते इत्यादीनि
-तटस्थलक्षणपराण्युपनिषद्वाक्यानि; तथाच ब्रह्म पद्यते गम्यते
-साक्षाज्ज्ञायत एभिरिति पदानि स्वरूपलक्षणपराणिसत्यं ज्ञानमनन्तं ब्रह्म
-इत्यादीनि तैश्च बहुधा गीतम्। किंच हेतुमद्भिःसदेव सोम्येदमग्र आसीत्कथमसतः
-सज्जायेत इति तथाको ह्येवान्यात्कः प्राण्यात्; यदेष आकाश आनन्दो न स्यात्;
-एष ह्येवानन्दयति इत्यादियुक्तिमद्भिः। अन्यादपानचेष्टां कः कुर्यात्;
-प्राण्यात्प्राणानां व्यापारं को वा कुर्यात् इति पदयोरर्थः।
-विनिश्चितैरुपक्रमोपसंहारैकवाक्यतया असंदिग्धार्थप्रतिपादकैरित्यर्थः।
-तदेवमेतैर्विस्तरेणोक्तं दुःसंग्रहं संक्षेपतस्तुभ्यं कथयिष्यामि
-तच्छृण्विवत्यर्थः। यद्वाअथातो ब्रह्मजिज्ञासा इत्यादीनि ब्रह्मसूत्राणि
-गृह्यन्ते; तान्येव ब्रह्म पद्यते निश्चीयत एभिरिति पदानि;
-तैर्हेतुमद्भिःईक्षतेर्नाशब्दम्आनन्दमयोऽभ्यासात्
-इत्यादिभिर्युक्तिमद्भिर्विनिश्चितार्थैः। शेषं समानम्।
+॥13.5॥ कैर्विस्तरेणोक्तस्यायं संक्षेप इत्यपेक्षायामाह **-- ऋषिभिरिति।** ऋषिभिर्वसिष्ठादिभिर्योगशास्त्रेषु ध्यानधारणादिविषयत्वेन वैराजादिरूपेण बहुधा गीतं निरूपितम्; विविधैर्विचित्रैश्च नित्यनैमित्तिककाम्यविषयैश्छन्दोभिर्वेदैर्नानायजनीयदेवतादिरूपेण गीतं; ब्रह्मणः सूत्रैः पदैश्च। ब्रह्म सूत्र्यते सूच्यत एभिरिति ब्रह्मसूत्राणियतो वा इमानि भूतानि जायन्ते इत्यादीनि तटस्थलक्षणपराण्युपनिषद्वाक्यानि; तथाच ब्रह्म पद्यते गम्यते साक्षाज्ज्ञायत एभिरिति पदानि स्वरूपलक्षणपराणिसत्यं ज्ञानमनन्तं ब्रह्म इत्यादीनि तैश्च बहुधा गीतम्। किंच हेतुमद्भिःसदेव सोम्येदमग्र आसीत्कथमसतः सज्जायेत इति तथाको ह्येवान्यात्कः प्राण्यात्; यदेष आकाश आनन्दो न स्यात्; एष ह्येवानन्दयति इत्यादियुक्तिमद्भिः। अन्यादपानचेष्टां कः कुर्यात्; प्राण्यात्प्राणानां व्यापारं को वा कुर्यात् इति पदयोरर्थः। विनिश्चितैरुपक्रमोपसंहारैकवाक्यतया असंदिग्धार्थप्रतिपादकैरित्यर्थः। तदेवमेतैर्विस्तरेणोक्तं दुःसंग्रहं संक्षेपतस्तुभ्यं कथयिष्यामि तच्छृण्विवत्यर्थः। यद्वाअथातो ब्रह्मजिज्ञासा इत्यादीनि ब्रह्मसूत्राणि गृह्यन्ते; तान्येव ब्रह्म पद्यते निश्चीयत एभिरिति पदानि; तैर्हेतुमद्भिःईक्षतेर्नाशब्दम्आनन्दमयोऽभ्यासात् इत्यादिभिर्युक्तिमद्भिर्विनिश्चितार्थैः। शेषं समानम्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/05_RShibhirbahudhA_g.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+कैर् विस्तरेणोक्तस्यायं सङ्क्षेप इत्य् अपेक्षायाम् आह ऋषिभिर् वशिष्ठादिभिर् योग-शास्त्रेषु । छन्दोभिर् वेदैः । ब्रह्म-सूत्राणि अथातो ब्रह्म-जिज्ञासा [व्स्। १।१।१] इत्य् आदीनि तान्य् एव सूत्राणि । ब्रह्म पद्यते ज्ञायते एभिर् इति तानि । तथा तैः कीदृशैर् हेतुमद्भिः । ईक्षतेर् नाशब्दम् [व्स्। १।१।५], आनन्दमयो ऽभ्यासात् [व्स्। १।१।१३] इति युक्तिमद्भिर् विनिश्चितैर् विशेषतो निश्चितार्थैः ।
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+इदं क्षेत्र-क्षेत्रज्ञ-याथात्म्यं कैर् विस्तरेणोक्तं यत् समासेन ब्रूष इत्य् अपेक्षायाम् आह ऋषिभिर् इति । ऋषिभिः पराशरादिभिर् एतत् क्षेत्रादि-स्वरूपं बहुधा गीतम् -
+
+अहं त्वं च तथान्ये भूतैर् उह्याम पार्थिव ।  
+गुण-प्रवाह-पतितो भूत-वर्गो ऽपि यात्य् अयम् ॥  
+कर्म-वश्या गुणा ह्य् एते सत्त्वाद्याः पृथिवी-पते ।  
+अविद्या-सञ्चितं कर्म तच् चाशेषेषु जन्तुषु ॥  
+आत्मा शुद्धो ऽक्षरः शान्तो निर्गुणः प्रकृतेः परः ।  
+प्रवृद्ध्य्-अपचयौ नास्य एकस्याखिल-जन्तुषु ॥ [विप् २।१३।६९]
+
+इत्य् आदिभिः । तथा छन्दोभिर् वेदैर् विविधैर् सर्वैर् बहुधा तद् गीतं यजुः-शाखायां तस्माद् वा एतस्माद् आत्मन आकाशः सम्भूतः [तैत्तु २।१।३] इत्य् आदिना ब्रह्म पुच्छं प्रतिष्ठा [तैत्तु २।५।१] इत्य् अन्तेनान्नमय-प्राण-मय-मनो-मय-विज्ञान-मयानन्द-मयाः पञ्च पुरुषाः पठितास् तेष्व् अन्न-मयादि-त्रयं जडं क्षेत्र-स्वरूपम्, ततो भिन्नो विज्ञान-मयो जीवस् तस्य भोक्तेति जीव-क्षेत्रज्ञ-स्वरूपं । तस्माच् च भिन्नः सर्वान्तर आनन्द-मय इतीश्वर-क्षेत्रज्ञ-स्वरूपम् उक्तम् । एवं वेदान्तरेषु मृग्यम् । ब्रह्म-सूत्र-रूपैः पदैर् वाक्यैश् च तद्-याथात्म्यं गीतम् । तेषु न वियद् अश्रुतेः [व्स्। २।३।१] इत्य् आदिना क्षेत्र-स्वरूपम्, नात्मा श्रुतेः [व्स्। २।३।१८] इत्य् आदिना जीव-स्वरूपम्, परात् तु तच् छ्रुतेः [व्स्। २।३।३९] इत्य् आदिनेश्वर-स्वरूपम् । स्फुटम् अन्यत् ॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/05_RShibhirbahudhA_g.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+कैर्विस्तरेणोक्तं यतः संक्षेपेणोच्यत इत्यपेक्षायामाह-ऋषिभिरिति । ऋषिभिः पराशव्यासादिभिर्बहुधा बहुप्रकारेण गीतं निरूपितं छन्दोभिर्विविधैः पृथक् विविधैः छन्दोभिः ऋग्यजुःसामाथर्वाभिः क्षेत्रक्षेत्रज्ञयोः स्वरूपं पृथग्गीतम् “तस्माद्वा एतस्मादात्मन आकाशः संभूतः आकाशाद्वायुः वायोरग्निरग्नेरापः अद्भ्यः पृथिवी पृथिव्या ओषधयः ओषधिभ्योऽन्नमन्नात्पुरुषः स वा एष पुरुषोऽन्नरसमयः ” इति क्षेत्रमन्नमयपुरुषं शरीरमभिधाय तदनन्तरं प्राणमयं मनोमयं च पुरुषमभिधाय “ तस्माद्वा एतस्मान्मनोमयादन्योऽन्तर आत्मा विज्ञानमयः” इति क्षेत्रज्ञस्वरूपं निरूपितम् । तथा ब्रह्मसूत्रपदैः ब्रह्म सूच्यते वेष्ट्यतेऽल्पाक्षरैर्यैस्तानि ब्रह्मसूत्राणि तानि च पदानि च तैर्ब्रह्मसूत्रपदैः वेदेषु विस्तृतं स्वरूपगुणविभूतिसहितं ब्रह्मतत्त्वं सारवद्भिरल्पाक्षरैः संक्षिप्योच्यते यैस्तानि ब्रह्मसूत्राणीत्यर्थः । तान्येव पदानि तैः हेतुमद्भिः अज्ञातार्थबोधको हेतुस्तद्वद्भिः, पुनर्विनिश्चितैः विदुषामसंदिग्धार्थैः, तथा चोक्तम् “अल्पाक्षरमसंदिग्धं सारवद्विश्वतो मुखम् । अस्तोभमनवद्यं च सूत्रं सूत्रविदो विदुः ” इति । तथा च ब्रह्मसूत्रैः शारीरकमीमांसासूत्रैः क्षेत्रक्षेत्रज्ञस्वरूपयाथात्म्यं प्रतिपादितमित्यर्थः । ननु यानि ब्रह्मप्रतिपादकानि न तैः क्षेत्रक्षेत्रज्ञप्रतिपादनं यैः क्षेत्रक्षेत्रज्ञप्रतिपादनं तेषां कथं ब्रह्मसूत्रत्वमिति चेच्छृणु ब्रह्मस्वरूपनिरूपणासाधारणहेतूनां जगज्जन्माद्युपादानत्वतन्नियन्तृत्वतत्प्रवर्तकत्वस्वतन्त्रत्वव्यापकत्वतदनुग्राहकत्वादिधर्माणां ब्रह्मोपादेयत्वतन्नियम्यत्वतत्प्रवर्त्त्यत्वतत्तन्त्रत्वतद्व्याप्यत्वतदनुग्राह्यत्वादिधर्मावच्छिन्नक्षेत्रक्षेत्रज्ञस्वरूपनिरूपणं विनाऽनुपपत्तेरतस्तत्प्रतिपादनस्यापि ब्रह्मप्रतिपादनोपयोगित्वाद्ब्रह्मप्रतिपादनमेवेति सर्वेषां ब्रह्मसूत्रत्वमेवेत्यविरोधः । तथा च “न वियदश्रुतेः” इत्यादिभिः कार्यकारणभावेन क्षेत्रनिर्णय उक्तः । “नात्मा श्रुतेर्नित्यत्वाच्च ताभ्यः ज्ञोऽत एव ” इत्यादिभिः क्षेत्रज्ञनिर्णय उक्तः । एवमृष्यादिभिः क्षेत्रक्षेत्रज्ञयाथात्म्यं बहुधा गीतं, मया संक्षेपेण स्पष्टमुच्यमानं शृण्वित्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+उक्तमर्थमवश्यज्ञेयत्वाय प्रशंसति । ऋषिभिर्वसिष्ठादिभिर्बहुधा बहु-प्रकारेण गीतं कथितम् । विविधैर्नानाविधैः छन्दोभिः ऋगादिवेदैः पृथग्विविच्य गीतं कथितम् । हेतुमद्भिः युक्तिमद्भिः विनिश्चितैर्निर्णी-तार्थकैः ब्रह्मसूत्रपदैश्चैव अथातो ब्रह्मजिज्ञासा इत्यादिप्रसिद्धैर्-ब्रह्मसूत्रगणैश्च गीतं प्रोक्तं त्विदमेव ज्ञानम् ।  
+सकलशास्त्रप्रतिपाद्यो विषयोऽप्ययमेवेत्यर्थः ॥ ४ ॥
+</details>
 
 </details>
 
@@ -667,8 +812,7 @@ The great Bhutas (elements), Ahankâra, Buddhi and also Avyakta; the organs one 
 
 <details><summary>शङ्करनारायणः</summary>
 
-13.5. This has been sung many times by sages, and also has been clearly decided in the various Vedas in different contexts by means of \[their\]
-words that are suggestive of the Brahman (i.e. in the Upanisads) and are full of reasoning.
+13.5. This has been sung many times by sages, and also has been clearly decided in the various Vedas in different contexts by means of \[their\] words that are suggestive of the Brahman (i.e. in the Upanisads) and are full of reasoning.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -678,14 +822,37 @@ words that are suggestive of the Brahman (i.e. in the Upanisads) and are full of
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.5 ऋषिभिः by Rishis; बहुधा in many ways; गीतम् sung; छन्दोभिः in chants; विविधैः various; पृथक् distinctive; ब्रह्मसूत्रपदैः in the suggestive words indicative of Brahman; च and; एव even; हेतुमद्भिः full of reasoning; विनिश्चितैः decisive.Commentary Many sages (such as Vasishtha) have talked about it (the true nature of the field and its knower) since ancient times. The ancient hymns; such as the Rig Veda;
-have explained this in various ways.The word Brahma Sutras refers to the Vedanta Sutras written by Vyasa or Badarayanacharya in order to reconcile the mutually contradictory passages in the Upanishads. A study of the Brahma Sutras is very necessary in order to comprehend the esoteric significance of the Upanishads. The Braham Sutras are also known by the name Sariraka Sutras because fifteen Sutras in the third Pada of the second chapter deal with the Sarira or Kshetra (body).The true nature of the field and its knower has also been taught in the Brahma Sutras which deal with Brahman such as Atmanyevopasita (only as the Self; let a man meditate on It.) (Brihadaranyaka Upanishad;
-I.4.7).They are full of reasoning; convincing and decisive. There is no doubt in the words or passages that treat of Brahman.
+13.5 ऋषिभिः by Rishis; बहुधा in many ways; गीतम् sung; छन्दोभिः in chants; विविधैः various; पृथक् distinctive; ब्रह्मसूत्रपदैः in the suggestive words indicative of Brahman; च and; एव even; हेतुमद्भिः full of reasoning; विनिश्चितैः decisive.Commentary Many sages (such as Vasishtha) have talked about it (the true nature of the field and its knower) since ancient times. The ancient hymns; such as the Rig Veda; have explained this in various ways.The word Brahma Sutras refers to the Vedanta Sutras written by Vyasa or Badarayanacharya in order to reconcile the mutually contradictory passages in the Upanishads. A study of the Brahma Sutras is very necessary in order to comprehend the esoteric significance of the Upanishads. The Braham Sutras are also known by the name Sariraka Sutras because fifteen Sutras in the third Pada of the second chapter deal with the Sarira or Kshetra (body).The true nature of the field and its knower has also been taught in the Brahma Sutras which deal with Brahman such as Atmanyevopasita (only as the Self; let a man meditate on It.) (Brihadaranyaka Upanishad; I.4.7).They are full of reasoning; convincing and decisive. There is no doubt in the words or passages that treat of Brahman.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-The (five) great elements, egoism (Ahankāra), the intellect, and the unmanifest, the ten sense-organs and the one (mind) and the five objects of the senses; desire, aversion, happiness, misery, the body, intelligence and patience—thus the Kshetra has been described in brief together with its modifications.
+It has been sung differently by the sages (Rishis) and variously in different Vedic hymns, as also in passages indicative and descriptive of Brahman, furnished with reasons and decisive.
+
+Of whose elaborate teachings is this a brief summary? That is being stated: It has been etc. It has been sung, taught, by sages like Vasishṭha in the Yoga Scripture, differently, in various ways as objects of meditation and concentration in the form of the Virāj (cosmic intellect) etc.; and which has been sung variously, in the form of various gods to whom sacrifices are to be offered, in different Vedic hymns prescribing daily and occasional rites and those for the attainment of specific desires; as also in passages indicative of Brahman, Upanishadic texts like, "That from which all these beings are born" etc. (Taitt. 3.1), which describe Brahman indirectly, and passages descriptive of Brahman which help one to attain Brahman directly, i.e., Upanishadic passages like, "Existence, Knowledge, Infinity is Brahman" (Taitt. 2.1), which define Brahman in Its true essence. Further, (they are) furnished with reasons like, "This universe, my child, was Existence alone in the beginning" (Chh. 6.2.1); "How can Existence come out of non-existence?" (Chh. 6.2.2); "Who would have breathed in and who would have lived had not Bliss existed in this ether (of the heart)? This verily it is that bestows bliss" (Taitt. 2.7). The words, 'Anyāt' and 'Prāṇyāt' of (the last quotation from) the Śruti[^sr1] mean: "Who would have performed the function of the Apāna and the vital force?" Decisive, establishing an indisputable meaning through an identity of the introductory and concluding statements. What has thus been taught elaborately by those texts, and is difficult to summarise, I shall tell you in brief; listen to it—this is the purport.
+
+[^sr1]: Translated above as 'breathed in' and 'lived', respectively.
+
+Or we may take 'Brahma-sutra' to mean the aphorisms beginning with: "Now therefore an inquiry into Brahman" (B.S. 1.1.1), which are also descriptive of Brahman ('Brahma-pada'), inasmuch as they ascertain the nature of Brahman. By such aphorisms furnished with reasons, as, for example, "On account of thinking, (Pradhāna) is not (the First Cause); it is not based on the Scriptures" (B.S. 1.1.5); and "(In the passage) 'The Self consisting of bliss', (Brahman is put forward as an independent entity) on account of the repetition of Brahman (as the main topic in that chapter)" (B. S. 1.1.12.)—which decide the thing to be known (Brahman). The rest as in the first interpretation.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+(This truth) has been sung by Rishis in many ways, in various distinctive chants, in passages indicative of Brahman, full of reasoning, and convincing.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Rishis have sung in manifold ways, in many various chants, and in decisive Brahma-sûtra verses[^255] full of reasonings.(5)
+
+[^255]: "† Short terse sayings, concerning the ETERNAL,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Ṛiṣhis have sung in manifold ways, in many various chants, and in decisive Brahma-sûtra words, full of reasonings.(4)
+
+**ऋषिभिः** by Ṛiṣhis; **बहुधा** in many ways; **गीतं**sung; **छंदोभिः** by metres; **विविधः** (by) various: **पृथक्** severally; **ब्रह्मसूत्रपदैः**by Brahma-sûtra-words; **च**and; **एव**even; **हेतुमद्भिः** (by) full of reason; **विनिश्चितैः** (by) ascertained.
 </details>
 </details>
 
@@ -696,57 +863,32 @@ The (five) great elements, egoism (Ahankāra), the intellect, and the unmanifest
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.5।। (यह क्षेत्रक्षेत्रज्ञका तत्त्व) ऋषियोंके द्वारा बहुत विस्तारसे
-कहा गया है तथा वेदोंकी ऋचाओं-द्वारा बहुत प्रकारसे कहा गया है और
-युक्तियुक्त एवं निश्चित किये हुए ब्रह्मसूत्रके पदोंद्वारा भी कहा गया है।
+॥13.5॥ (यह क्षेत्रक्षेत्रज्ञका तत्त्व) ऋषियोंके द्वारा बहुत विस्तारसे कहा गया है तथा वेदोंकी ऋचाओं-द्वारा बहुत प्रकारसे कहा गया है और युक्तियुक्त एवं निश्चित किये हुए ब्रह्मसूत्रके पदोंद्वारा भी कहा गया है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.5।।***व्याख्या --***  **ऋषिभिर्बहुधा गीतम् --** वैदिक मन्त्रोंके
-द्रष्टा तथा शास्त्रों; स्मृतियों और पुराणोंके रचयिता ऋषियोंने अपनेअपने
-(शास्त्र; स्मृति आदि) ग्रन्थोंमें जडचेतन; सत्असत्; शरीरशरीरी; देहदेही;
-नित्यअनित्य आदि शब्दोंसे क्षेत्रक्षेत्रज्ञका बहुत विस्तारसे वर्णन किया
-है।**छन्दोभिर्विविधैः पृथक् --** यहाँ **विविधैः** विशेषणसहित
-**छन्दोभिः** पद ऋक; यजुः; साम और अथर्व -- इन चारों वेदोंके संहिता और
-ब्राह्मण भागोंके मन्त्रोंका वाचक है। इन्हींके अन्तर्गत सम्पूर्ण उपनिषद्
-और भिन्नभिन्न शाखाओंको भी समझ लेना चाहिये। इनमें क्षेत्रक्षेत्रज्ञका
-अलगअलग वर्णन किया गया है।**ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः
---** अनेक युक्तियोंसे युक्त तथा अच्छी तरहसे निश्चित किये हुए
-ब्रह्मसूत्रके पदोंद्वारा भी क्षेत्रक्षेत्रज्ञके तत्त्वका वर्णन किया गया
-है। इस श्लोकमें भगवान्का आशय यह मालूम देता है कि क्षेत्रक्षेत्रज्ञका जो
-संक्षेपसे वर्णन मैं कर रहा हूँ; उसे अगर कोई विस्तारसे देखना चाहे तो वह
-उपर्युक्त ग्रन्थोंमें देख सकता है।***सम्बन्ध --***  तीसरे श्लोकमें
-क्षेत्रक्षेत्रज्ञके विषयमें जिन छः बातोंको संक्षेपसे सुननेकी आज्ञा दी
-थी; उनमेंसे क्षेत्रकी दो बातोंका अर्थात् उसके स्वरूप और विकारोंका वर्णन
-आगेके दो श्लोकोंमें करते हैं।
+॥13.5॥***व्याख्या --***  **ऋषिभिर्बहुधा गीतम् --** वैदिक मन्त्रोंके द्रष्टा तथा शास्त्रों; स्मृतियों और पुराणोंके रचयिता ऋषियोंने अपनेअपने (शास्त्र; स्मृति आदि) ग्रन्थोंमें जडचेतन; सत्असत्; शरीरशरीरी; देहदेही; नित्यअनित्य आदि शब्दोंसे क्षेत्रक्षेत्रज्ञका बहुत विस्तारसे वर्णन किया है।**छन्दोभिर्विविधैः पृथक् --** यहाँ **विविधैः** विशेषणसहित **छन्दोभिः** पद ऋक; यजुः; साम और अथर्व -- इन चारों वेदोंके संहिता और ब्राह्मण भागोंके मन्त्रोंका वाचक है। इन्हींके अन्तर्गत सम्पूर्ण उपनिषद् और भिन्नभिन्न शाखाओंको भी समझ लेना चाहिये। इनमें क्षेत्रक्षेत्रज्ञका अलगअलग वर्णन किया गया है।**ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः --** अनेक युक्तियोंसे युक्त तथा अच्छी तरहसे निश्चित किये हुए ब्रह्मसूत्रके पदोंद्वारा भी क्षेत्रक्षेत्रज्ञके तत्त्वका वर्णन किया गया है। इस श्लोकमें भगवान्का आशय यह मालूम देता है कि क्षेत्रक्षेत्रज्ञका जो संक्षेपसे वर्णन मैं कर रहा हूँ; उसे अगर कोई विस्तारसे देखना चाहे तो वह उपर्युक्त ग्रन्थोंमें देख सकता है।***सम्बन्ध --***  तीसरे श्लोकमें क्षेत्रक्षेत्रज्ञके विषयमें जिन छः बातोंको संक्षेपसे सुननेकी आज्ञा दी थी; उनमेंसे क्षेत्रकी दो बातोंका अर्थात् उसके स्वरूप और विकारोंका वर्णन आगेके दो श्लोकोंमें करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.5।। प्रस्तुत अध्याय में जो विवेचन किया जा रहा है वह कोई व्यर्थ का
-भाषण अथवा श्रीकृष्ण की बुद्धि की कल्पना मात्र नहीं है। यहाँ भगवान् स्वयं
-ही स्पष्ट कहते हैं कि ऋषियों द्वारा अनुभूत और प्रतिपादित सत्य की ही वे
-पुनर्घोषणा कर रहे हैं। संक्षेप में; उपनिषदों के प्रतिपाद्य ब्रह्मतत्त्व
-का ही निरूपण इस अध्याय का विषय है। कोई व्यक्ति प्रश्न कर सकता है कि क्यों
-हम उपनिषद् के ऋषियों के कथनों को तत्परता से स्वीकार करें ऐसा प्रश्न केवल
-वे ही लोग कर सकते हैं; जिन्हें ऋषियों के प्रति अश्रद्धा है। भगवान्
-श्रीकृष्ण कहते हैं कि यदि हमे ऋषियों के प्रति महान् आदर और सम्मान नहीं
-भी हो; तब भी हमें उनके द्वारा प्रतिपादित सत्य को स्वीकारना ही होगा;
-क्योंकि वे उपनिषद् के; निश्चित किये हुये युक्तियुक्त कथन हैं। उनके कथन
-कोई बौद्धिक आलेख अथवा दैवी आज्ञायें नहीं हैं; जो साधारण असहाय जनता पर
-विशेष दैवी अधिकार प्राप्त किसी देवदूत ने थोप दी हों। जब प्रमाण तर्क एवं
-अनुभव के द्वारा किसी सत्य को सिद्ध किया जाता है; तब किसी भी बुद्धिमान
-पुरुष को उसके युक्तियुक्त संगत होने के कारण स्वीकारना ही पड़ता है। अर्जुन
-के मन में रुचि उत्पन्न करने के पश्चात् भगवान् कहते हैं,
+॥13.5॥ प्रस्तुत अध्याय में जो विवेचन किया जा रहा है वह कोई व्यर्थ का भाषण अथवा श्रीकृष्ण की बुद्धि की कल्पना मात्र नहीं है। यहाँ भगवान् स्वयं ही स्पष्ट कहते हैं कि ऋषियों द्वारा अनुभूत और प्रतिपादित सत्य की ही वे पुनर्घोषणा कर रहे हैं। संक्षेप में; उपनिषदों के प्रतिपाद्य ब्रह्मतत्त्व का ही निरूपण इस अध्याय का विषय है। कोई व्यक्ति प्रश्न कर सकता है कि क्यों हम उपनिषद् के ऋषियों के कथनों को तत्परता से स्वीकार करें ऐसा प्रश्न केवल वे ही लोग कर सकते हैं; जिन्हें ऋषियों के प्रति अश्रद्धा है। भगवान् श्रीकृष्ण कहते हैं कि यदि हमे ऋषियों के प्रति महान् आदर और सम्मान नहीं भी हो; तब भी हमें उनके द्वारा प्रतिपादित सत्य को स्वीकारना ही होगा; क्योंकि वे उपनिषद् के; निश्चित किये हुये युक्तियुक्त कथन हैं। उनके कथन कोई बौद्धिक आलेख अथवा दैवी आज्ञायें नहीं हैं; जो साधारण असहाय जनता पर विशेष दैवी अधिकार प्राप्त किसी देवदूत ने थोप दी हों। जब प्रमाण तर्क एवं अनुभव के द्वारा किसी सत्य को सिद्ध किया जाता है; तब किसी भी बुद्धिमान पुरुष को उसके युक्तियुक्त संगत होने के कारण स्वीकारना ही पड़ता है। अर्जुन के मन में रुचि उत्पन्न करने के पश्चात् भगवान् कहते हैं,
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.5।। (क्षेत्र-क्षेत्रज्ञ के विषय में) ऋषियों द्वारा विभिन्न और विविध
-छन्दों में बहुत प्रकार से गाया गया है, तथा सम्यक् प्रकार से निश्चित किये
-हुये युक्तियुक्त ब्रह्मसूत्र के पदों द्वारा (अर्थात् ब्रह्म के सूचक
-शब्दों द्वारा) भी (वैसे ही कहा गया है)।।
+॥13.5॥ (क्षेत्र-क्षेत्रज्ञ के विषय में) ऋषियों द्वारा विभिन्न और विविध छन्दों में बहुत प्रकार से गाया गया है, तथा सम्यक् प्रकार से निश्चित किये हुये युक्तियुक्त ब्रह्मसूत्र के पदों द्वारा (अर्थात् ब्रह्म के सूचक शब्दों द्वारा) भी (वैसे ही कहा गया है)॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+यह क्षेत्र और क्षेत्रज्ञका तत्त्व ऋषियोंद्वारा[३] बहुत प्रकारसे कहा गया है और विविध वेदमन्त्रोंद्वारा भी विभागपूर्वक कहा गया है तथा भलीभाँति निश्चय किये हुए युक्तियुक्त ब्रह्मसूत्रके पदोंद्वारा भी कहा गया है॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.5॥ ऋषियों ने बहुत से गीतों में और विविध छन्दों में पृथक पृथक रुप से इन का वर्णन किया है । तथा सोच समझ कर संपूर्ण तरह निश्चित कर के ब्रह्म सूत्र के पदों में भी इसे बताया गया है ।
 </details>
 </details>
 

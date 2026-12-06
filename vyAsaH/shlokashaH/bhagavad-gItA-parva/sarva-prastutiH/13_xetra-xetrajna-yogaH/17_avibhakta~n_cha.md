@@ -16,7 +16,7 @@ title = "17 अविभक्तञ् च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/17_avibhakta~n_cha.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अविभक्तं च भूतेषु विभक्तमिव च स्थितम्।  
 भूतभर्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च॥13.17॥
@@ -44,6 +44,7 @@ title = "17 अविभक्तञ् च"
 **विभक्तम् इव च स्थितम्**।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Though the entity called the self is present everywhere in the bodies of divinities, men etc., It is 'undivided' because of Its form being that of the knower. However, to those who are ignorant, It appears divided, by such forms as those of divinities etc. - 'I am a divinity,' 'man' etc.
@@ -77,6 +78,7 @@ Though the entity called the self is present everywhere in the bodies of divinit
 **भूतभर्तृ च** इति।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Though the self can be contemplated by way of co-ordinate predication as one with the body in such significations as, 'I am a divinity, I am a man,' It can be known as being different from the body, because of Its being a knower. That is why it has already been pointed out at the beginning: 'He who knows It; (13.1). Now Sri Krsna says that It can be known as different also on other grounds - as the 'supporter of elements' etc.
@@ -97,6 +99,7 @@ Though the self can be contemplated by way of co-ordinate predication as one wit
 अर्थान्तरम् इति ज्ञातुं शक्यम् इत्य् अर्थः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Because It supports the earth and other elements combined in the shape of the body, the self can be known as being different from the elements supported. The sense is that It can be known as a separate entity.
@@ -121,6 +124,7 @@ Because It supports the earth and other elements combined in the shape of the bo
 इति ज्ञातुं शक्यम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Likewise, It is that which 'devours', namely, the consumer of physical food etc. Because, It 'devours' the food, It can be known as an entity different from the elements.
@@ -134,6 +138,7 @@ Likewise, It is that which 'devours', namely, the consumer of physical food etc.
 इत्य् अर्थः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It causes 'generation' - It is the cause of transformation of consumed food etc., into other forms like blood etc.
@@ -152,6 +157,7 @@ It causes 'generation' - It is the cause of transformation of consumed food etc.
 ग्रसन-प्रभव-भरण-हेतुर् इति निश्चीयते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 As eating, generating etc., are not seen in a corpse, it is settled that the body, an aggregate of elements, cannot be the cause of devouring food, generating of species and supporting them.
@@ -177,7 +183,40 @@ As eating, generating etc., are not seen in a corpse, it is settled that the bod
 
 <details><summary>Govindacharya</summary>
 
-'It is the light even of lights and is said to be beyond darkness (tamas); wisdom-knowable; wisdom-gainable; centred in every heart.'
+'Without and within the elements; unmoving and moving; being subtle, incomprehensible; it (soul) stands far and yet near.'[^gov_v_13_16_1]
+
+[^gov_v_13_16_1]: Laotze; ‘After calling it Distant, I say it comes back to me’ p: 249. Max Muller’s Intro: to Science of Religion.
+
+Without = the soul can exist disembodied abandoning the elements, earth etc., and it is within them also.
+
+It can roam about or not at will, as stated in the Śruti: ‘Eating and playing and enjoying with partners, équipages etc.’[^gov_13_16_1]
+
+[^gov_13_16_1]: Chh. Up°: VII-12 3: ‘Jakshan etc.’
+
+By nature, it is steady (unmoving), but moving in the embodied state.
+
+Being subtle, incomprehensible = The soul-principle is possessed of all powers, and all knowledge, and though it inhabits this bodily tenement, it is very subtle; and therefore difficult by worldly men to understand it in separation from the body.
+
+It stands far and yet near = It stands far to those men who are not possessed of the aforesaid virtues of ‘Reverence’ etc., but possessed of vices contrary thereto; and therefore far to them though it is present in their own bodies. But it is near to those who are possessed of the virtues ‘Reverence’ etc., (Gī: XIII-7 to 11).
+
+By its intrinsic property of ‘knower,’ it is void of divisions, abiding everywhere among creatures, deva, man etc. But to (spiritually) unwise people, it appears divided as: ‘This is deva’; ‘This is man’ etc.
+
+From what is said in the Stanza: ‘He who knows this etc.,’ (Gī: XIII-1), it is understood that the soul being ‘knower,’ it is possible to comprehend it as an entity separate from the body, though in expressions like: ‘I am deva,’ ‘I am man’ etc., it (soul = I) is always comprehended with reference to the body (its cloak). And now it will be shown how to comprehend it as a distinct entity, in other ways :
+
+Inasmuch as it supports or holds together the combination of the elements, earth etc., known as body, it is to be known or is capable of being known as the 'supporter,' as contradistinguished from the 'supported (body).'
+
+Similarly, it is grasiṣhṇu=devourer of material elements such as food. And therefore it is capable of being comprehended as the 'devourer,' as contradistinguished from the 'devoured articles.'
+
+And prabhavishṇu=causer or cause of transformations such as devoured food undergoes, and hence 'causer' of transformations may be inferred from the transformations of food effected.
+
+Inasmuch as no such properties are discovered in a dead body, it is concluded that mere matter-combined Kshetra is incapable of being the 'supporter,' the 'devourer or 'causer.' (Hence soul is to be inferred as such).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That pure Self, though undivided, yet looks as if divided among all beings (to the ignorant, the Soul appears to be different in the bodies of gods, humans, animals, plants etc…,). This Self is the supporter of all elements. It devours them all (consuming all the food items) and also causes their generation (like the blood and bones etc…, and also generating their off-springs – sons, daughters etc.., ).
+
+(there is no difference in the essential nature of individual Selves in different bodies of gods, humans, animals and plants. It is the Supreme Lord Sriman-Narayana who supports the different Elements – Earth, Water, Fire, Air and Ether, which evolve into physical bodies of gods, humans, animals, plants etc….,. Bhagavaan Sri-Krishna digests all the food that all the beings are eating and produces their off-springs also).
 </details>
 </details>
 
@@ -188,131 +227,148 @@ As eating, generating etc., are not seen in a corpse, it is settled that the bod
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥13.17॥ --,**अविभक्तं च** प्रतिदेहं व्योमवत् तद् एकम्।  
+॥13.17॥ --,**अविभक्तं च** प्रतिदेहं व्योमवत् तद् एकम्।   
 **भूतेषु** सर्वप्राणिषु **विभक्तम् इव च स्थितं**  
-देहेष्व् एव विभाव्यमानत्वात्।  
-**भूत-भर्तृ च** भूतानि बिभर्तीति **तत् ज्ञेयं** भूत-भर्तृ च स्थिति-काले।  
-प्रलय-काले **गृसिष्णु** ग्रसनशीलम्।  
-उत्पत्ति-काले **प्रभविष्णु च** प्रभवन-शीलं यथा रज्जवादिः सर्पादेः मिथ्याकल्पितस्य॥  
-किञ्च; सर्वत्र विद्यमानम् अपि सत् न उपलभ्यते चेत्; ज्ञेयं तमः तर्हि न।  
-किं तर्हि --,
-</details>
+देहेष्व् एव विभाव्यमानत्वात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.17॥ --,**अविभक्तं च** प्रतिदेहं व्योमवत् तदेकम्। **भूतेषु** सर्वप्राणिषु **विभक्तमिव च स्थितं** देहेष्वेव विभाव्यमानत्वात्। **भूतभर्तृ च** भूतानि बिभर्तीति **तत् ज्ञेयं** भूतभर्तृ च स्थितिकाले। प्रलयकाले **गृसिष्णु** ग्रसनशीलम्। उत्पत्तिकाले **प्रभविष्णु च** प्रभवनशीलं यथा रज्जवादिः सर्पादेः मिथ्याकल्पितस्य॥ किञ्च; सर्वत्र विद्यमानमपि सत् न उपलभ्यते चेत्; ज्ञेयं तमः तर्हि न। किं तर्हि --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.17 And further, tat, that; jneyam, Knowable; though avibhaktam,
-undivided, remaining the same in all beings like space; iva sthitam,
-appears to be existing; as vibhaktam, divided; bhutesu, in all beings,
-because It is perceived as existing in the bodies themselves. And just
-as a rope etc. are with regard to a snake etc. That are falsely
-imagined, similarly that Knowable is bhutabhartr, the sustainer of all
-beings, sinced It sustains all during the period of their existence;
-grasisnu, the devourer, at the time of dissolution; and prabhavisnu, the
-originator, at the time of creation. Further, it the Knowable is not
-perceived though existing everywhere, then It is darkness; Not! What
-then;
+13.17 And further, tat, that; jneyam, Knowable; though avibhaktam, undivided, remaining the same in all beings like space; iva sthitam, appears to be existing; as vibhaktam, divided; bhutesu, in all beings, because It is perceived as existing in the bodies themselves.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.17॥ तथा --, वह ज्ञेय प्रत्येक शरीरमें आकाशके समान अविभक्त और एक है।
-तो भी समस्त प्राणियोंमें विभक्त हुआसा स्थित है क्योंकि उसकी प्रतीति
-शरीरोंमें ही हो रही है। तथा वह ज्ञेय स्थितिकालमें भूतभर्तृ -- भूतोंका
-धारणपोषण करनेवाला; प्रलयकालमें ग्रसिष्णु -- सबका संहार करनेवाला और
-उत्पत्तिके समय प्रभविष्णु -- सबको उत्पन्न करनेवाला है; जैसे कि
-मिथ्याकल्पित सर्पादिके ( उत्पत्ति; स्थिति और नाशके कारण ) रज्जु आदि होते
-हैं।
+॥13.17॥ तथा --, वह ज्ञेय प्रत्येक शरीरमें आकाशके समान अविभक्त और एक है। तो भी समस्त प्राणियोंमें विभक्त हुआसा स्थित है क्योंकि उसकी प्रतीति शरीरोंमें ही हो रही है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.16॥ ज्ञेयस्यास्तित्वे हेत्वन्तरमाह -- **किञ्चेति।** तद्धि प्रतिदेहं
-नभोवदेकं तद्भेदे मानाभावाद्भिन्नत्वे च घटवदनात्मत्वापातादतोऽद्वितीयं
-सर्वत्र प्रत्यग्भूतं ज्ञेयं नास्तीत्यतिसाहसमित्याह -- **अविभक्तं चेति।**
-कथं तर्हि देहादेर्भेदधीरित्याशङ्क्य कल्पनयेत्याह -- **भूतेष्विति।** तत्र
-हेतुः -- **देहेष्विति।** कार्याणां स्थितिहेतुत्वाच्च ज्ञेयमस्तीत्याह --
-**भूतेति।** निमित्तोपादानतया तेषां प्रलये प्रभवे च कारणत्वाच्च
-तदस्तीत्याह -- **प्रलयेति।** तर्हि,कार्यकारणत्वस्य
-वस्तुत्वान्नाद्वैतमित्याशङ्क्याह -- **यथेति।**
+॥13.16॥ ज्ञेयस्यास्तित्वे हेत्वन्तरमाह -- **किञ्चेति।** तद्धि प्रतिदेहं नभोवदेकं तद्भेदे मानाभावाद्भिन्नत्वे च घटवदनात्मत्वापातादतोऽद्वितीयं सर्वत्र प्रत्यग्भूतं ज्ञेयं नास्तीत्यतिसाहसमित्याह -- **अविभक्तं चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगायम् पोल् ऒव्वॊरु तेहत्तिलुम् ञेयवस्तुवाऩदु पिरिक्कप्पडामल् ऒऩ्ऱागवे इरुक्किऱदु। आऩालुम् ऎल् लाप् पिराणिगळिडत्तुम् पिरिक्कप्पट्टदु पोल् इरुक्किऱदु। एऩ् ऎऩिल् अदऩुडैय इरुप्पाऩदु तेहङ्गळिल् वॆळिप्पडैया कक् काणप्पडुवदाल्।
+
+</details>
+
+</details>
+
+  
+**भूत-भर्तृ च** भूतानि बिभर्तीति **तत् ज्ञेयं** भूत-भर्तृ च स्थिति-काले।   
+प्रलय-काले **गृसिष्णु** ग्रसनशीलम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And just as a rope etc. are with regard to a snake etc.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं तर्हि देहादेर्भेदधीरित्याशङ्क्य कल्पनयेत्याह -- **भूतेष्विति।** तत्र हेतुः -- **देहेष्विति।** कार्याणां स्थितिहेतुत्वाच्च ज्ञेयमस्तीत्याह -- **भूतेति।** निमित्तोपादानतया तेषां प्रलये प्रभवे च कारणत्वाच्च तदस्तीत्याह -- **प्रलयेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पूदङ्गळै स्तिदिगालत्तिल् ताङ्गुवदाल् पूदप्रुत् पिरळय कालत्तिल् ऎल्लाप् पिराणिगळैयुम् विऴुङ्गुवदाल् क्रसिष्णु: उत्पत्ति कालत्तिल् उऱ्पत्ति सॆय्युम् इयल्बिऩदायुम् उळ्ळदु। ऎव्वाऱु कयिऱु मुदलियवैगळिल् पाम्बु मुदलियवैगळ् मित् तैयाग कल्बिक्कप्पडुगिऱदो अव्वाऱु कल्बिक्कप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+उत्पत्ति-काले **प्रभविष्णु च** प्रभवन-शीलं यथा रज्जवादिः सर्पादेः मिथ्याकल्पितस्य॥   
+किञ्च; सर्वत्र विद्यमानम् अपि सत् न उपलभ्यते चेत्; ज्ञेयं तमः तर्हि न।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That are falsely imagined, similarly that Knowable is bhutabhartr, the sustainer of all beings, sinced It sustains all during the period of their existence; grasisnu, the devourer, at the time of dissolution; and prabhavisnu, the originator, at the time of creation. Further, it the Knowable is not perceived though existing everywhere, then It is darkness; Not!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा वह ज्ञेय स्थितिकालमें भूतभर्तृ -- भूतोंका धारणपोषण करनेवाला; प्रलयकालमें ग्रसिष्णु -- सबका संहार करनेवाला और उत्पत्तिके समय प्रभविष्णु -- सबको उत्पन्न करनेवाला है; जैसे कि मिथ्याकल्पित सर्पादिके ( उत्पत्ति; स्थिति और नाशके कारण ) रज्जु आदि होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तर्हि,कार्यकारणत्वस्य वस्तुत्वान्नाद्वैतमित्याशङ्क्याह -- **यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎङ्गुम् सत्वस्तुवाऩदु इरुन्दालुम् नमक्कुप् पुलप् पडाददाल् (विळङ्गाददाल्) अन्द ञेयवस्तु इरुळ्(तमस्) ताऩ् ऎऩ्ऱाल् अव्वाऱु अल्ल।
+
+</details>
+
+</details>
+
+  
+किं तर्हि --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What then;
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.17॥ एतदेवोपपादयत्यर्धेन -- **अविभक्तं चेति।**एक एव तु भूतात्मा भूते
-भूते व्यवस्थितः।  
-एकधा बहुधा चैव दृश्यते जल-चन्द्रवत् इति श्रुतेर् भूतेषु
-कार्य-कारण-संघातापन्नेषु जल-पात्रेषु चन्द्रस्येव ब्रह्मणः प्रतिबिम्बा
-जीवास् ते चोक्तरीत्या बिम्बाद् अनन्या  
-इति तद् रूपेण भूतेष्व् अविभक्तं च
-विभागमप्राप्तम् अपि ज्ञेयवस्तु मूढ-दृष्ट्या विभक्तम् इव दूर-देशस्थमिव
-चाद्-विभिन्नम् इव च स्थितम्।  
-एवं तर्हि चन्द्राद् उदपात्राणाम् इव भूतानां
-पृथक् सत्त्वापत्तिर् इत्य् आशङ्क्याह -- **भूत-भर्तृचेति।** अधिष्ठानत्वेन
-सर्वाणि भूतानि धारयतीति न ततस् तेषां पृथक्-सत्तास्ति रज्जुत इव
-तद् अध्यस्तानां सर्प-दण्ड-धारादीनामित्यर्थः।  
-एतद् एवाह -- ग्रसिष्णु प्रभविष्णु
-च।  
-यथा रज्जुस् त्वज्ञान-दशायां सर्पादीन् ग्र-सति अज्ञान-दशायां च तानेव
-प्रसूते तद्वत् ज्ञातं ब्रह्म सर्व-भूतानि ग्रसिष्णु ग्रसनशीलमज्ञातं च
-सर्व-भूतानां प्रभविष्णु उत्पादन-शीलम्।
+॥13.17॥ एतदेवोपपादयत्यर्धेन -- **अविभक्तं चेति।**एक एव तु भूतात्मा भूते भूते व्यवस्थितः।  
+एकधा बहुधा चैव दृश्यते जल-चन्द्रवत् इति श्रुतेर् भूतेषु कार्य-कारण-संघातापन्नेषु जल-पात्रेषु चन्द्रस्येव ब्रह्मणः प्रतिबिम्बा जीवास् ते चोक्तरीत्या बिम्बाद् अनन्या  
+इति तद् रूपेण भूतेष्व् अविभक्तं च विभागमप्राप्तम् अपि ज्ञेयवस्तु मूढ-दृष्ट्या विभक्तम् इव दूर-देशस्थमिव चाद्-विभिन्नम् इव च स्थितम्।  
+एवं तर्हि चन्द्राद् उदपात्राणाम् इव भूतानां पृथक् सत्त्वापत्तिर् इत्य् आशङ्क्याह -- **भूत-भर्तृचेति।** अधिष्ठानत्वेन सर्वाणि भूतानि धारयतीति न ततस् तेषां पृथक्-सत्तास्ति रज्जुत इव तद् अध्यस्तानां सर्प-दण्ड-धारादीनामित्यर्थः।  
+एतद् एवाह -- ग्रसिष्णु प्रभविष्णु च।  
+यथा रज्जुस् त्वज्ञान-दशायां सर्पादीन् ग्र-सति अज्ञान-दशायां च तानेव प्रसूते तद्वत् ज्ञातं ब्रह्म सर्व-भूतानि ग्रसिष्णु ग्रसनशीलमज्ञातं च सर्व-भूतानां प्रभविष्णु उत्पादन-शीलम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥13.17॥ किंचेतो ऽपि ज्ञेयास्तित्वमित्याह।  
-अविभक्तं विभाग-शून्यं प्रतिदेहं
-व्योमवद् एकं तद् भेदे मानाभावाद् भिन्नत्वे च घट-वद् अनात्मत्वापातात्।  
-तथाच
-श्रुतिःएकमेवाद्वितीयं नेह नानास्ति किंचन।  
-मृत्योः स मृत्युम् आप्नोति य इह
-नानेव पश्यति इत्य्-आद्या।  
-तेन प्रतिदेहं भिन्न आत्मेति साङ्ख्यादि-मतं
-श्रुति-स्मृति-विरुद्धं नादर्तव्यम्।  
-कथं तर्हि भेद-बुद्धिर् इत्याशंक्य
-कल्पनयेत्याह।  
-भूतेषु सर्वप्राणिषु विभक्तम् इव च स्थितं
-मिथ्या-भूतभेदवत् प्रतीतं जल-मात्रेषु चन्द्रावद्-देहेष्व् एव
-विभाव्यमानत्वात्।  
+अविभक्तं विभाग-शून्यं प्रतिदेहं व्योमवद् एकं तद् भेदे मानाभावाद् भिन्नत्वे च घट-वद् अनात्मत्वापातात्।  
+तथाच श्रुतिःएकमेवाद्वितीयं नेह नानास्ति किंचन।  
+मृत्योः स मृत्युम् आप्नोति य इह नानेव पश्यति इत्य्-आद्या।  
+तेन प्रतिदेहं भिन्न आत्मेति साङ्ख्यादि-मतं श्रुति-स्मृति-विरुद्धं नादर्तव्यम्।  
+कथं तर्हि भेद-बुद्धिर् इत्याशंक्य कल्पनयेत्याह।  
+भूतेषु सर्वप्राणिषु विभक्तम् इव च स्थितं मिथ्या-भूतभेदवत् प्रतीतं जल-मात्रेषु चन्द्रावद्-देहेष्व् एव विभाव्यमानत्वात्।  
 एकएव तु भूतात्मा भूते भूते व्यवस्थितः।  
-एकधा बहुधा चैव
-दृश्यते जल-चन्द्रवत् इति श्रुतेः।  
-एव ज्ञेयस्य
-प्रत्यगात्मत्वेनास्तित्वम् अभिधाय  
+एकधा बहुधा चैव दृश्यते जल-चन्द्रवत् इति श्रुतेः।  
+एव ज्ञेयस्य प्रत्यगात्मत्वेनास्तित्वम् अभिधाय  
 परमेश्वरात्मनास्तित्वम् आह।  
-भूत-भर्तृ च
-स्थिति-काले तज्-ज्ञेयं।  
-भूतानि बिभार्ति धारयति पालयति चेति तत्-प्रलय-काले
-तद् एव ग्रसिष्णु ग्रसनशीलं उत्पत्ति-काले प्रभविष्णु प्रभवन-शीलं यथा
-कल्पित-सर्पादीनां स्थिति-काले रज्जवादिर् एव तान्बभर्ति।  
-बाध-काले च
-ग्रसिष्णुर् उत्पत्ति-काले च प्रभविष्णुर् इत्यर्थः।  
-तेन कार्य-कारणत्वस्य वस्तु
-त्वाद्द्वतम् इति न शङ्कनीयम्।
+भूत-भर्तृ च स्थिति-काले तज्-ज्ञेयं।  
+भूतानि बिभार्ति धारयति पालयति चेति तत्-प्रलय-काले तद् एव ग्रसिष्णु ग्रसनशीलं उत्पत्ति-काले प्रभविष्णु प्रभवन-शीलं यथा कल्पित-सर्पादीनां स्थिति-काले रज्जवादिर् एव तान्बभर्ति।  
+बाध-काले च ग्रसिष्णुर् उत्पत्ति-काले च प्रभविष्णुर् इत्यर्थः।  
+तेन कार्य-कारणत्वस्य वस्तु त्वाद्द्वतम् इति न शङ्कनीयम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.17॥ यद् उक्तम् एकम् एव सर्वम् आवृत्य तिष्ठतीति तद् विवृणोति
-प्रतिदेहम् आत्म-भेद-वादिनां निरासाय -- अविभक्तम् इति।  
-भूतेषु सर्वप्राणिषु
-अविभक्तमभिन्नम् एकम् एव तत् न तु प्रतिदेहं भिन्नं व्योमवत् सर्व-व्यापकत्वात्।
-तथापि देह-तादात्म्येन प्रतीयमानत्वात्  
-प्रतिदेहं विभक्तम् इव च स्थितं
-औपाधिकत्वेनापारमार्थिको व्योम्नीव तत्र भेदावभास इत्य् अर्थः।  
-ननु भवतु
-क्षेत्रज्ञः सर्व-व्यापक एको ब्रह्म तु जगत्कारणं ततो भिन्नम् एवेति नेत्याह
--- भूतेति।  
-भूत-भर्तृ च भूतानि सर्वाणि स्थिति-काले बिभर्तीति; तथा प्रलय-काले
-ग्रसिष्णु ग्रसनशीलं; उत्पत्ति-काले प्रभविष्णु च प्रभवनशीलं।  
-सर्वस्य यथा
-रज्ज्व्-आदिः सर्पादेर् माया-कल्पितस्य; तस्माद् यज् जगतः स्थिति-लयोत्पत्ति-कारणं
-ब्रह्म तद् एव क्षेत्रज्ञं प्रतिदेहमेकं ज्ञेयं न ततो ऽन्यदित्यर्थः।
+॥13.17॥ यद् उक्तम् एकम् एव सर्वम् आवृत्य तिष्ठतीति तद् विवृणोति प्रतिदेहम् आत्म-भेद-वादिनां निरासाय -- अविभक्तम् इति।  
+भूतेषु सर्वप्राणिषु अविभक्तमभिन्नम् एकम् एव तत् न तु प्रतिदेहं भिन्नं व्योमवत् सर्व-व्यापकत्वात्। तथापि देह-तादात्म्येन प्रतीयमानत्वात्  
+प्रतिदेहं विभक्तम् इव च स्थितं औपाधिकत्वेनापारमार्थिको व्योम्नीव तत्र भेदावभास इत्य् अर्थः।  
+ननु भवतु क्षेत्रज्ञः सर्व-व्यापक एको ब्रह्म तु जगत्कारणं ततो भिन्नम् एवेति नेत्याह -- भूतेति।  
+भूत-भर्तृ च भूतानि सर्वाणि स्थिति-काले बिभर्तीति; तथा प्रलय-काले ग्रसिष्णु ग्रसनशीलं; उत्पत्ति-काले प्रभविष्णु च प्रभवनशीलं।  
+सर्वस्य यथा रज्ज्व्-आदिः सर्पादेर् माया-कल्पितस्य; तस्माद् यज् जगतः स्थिति-लयोत्पत्ति-कारणं ब्रह्म तद् एव क्षेत्रज्ञं प्रतिदेहमेकं ज्ञेयं न ततो ऽन्यदित्यर्थः।
 </details>
 
 <details><summary>रामरायः - १७</summary>
@@ -377,7 +433,21 @@ then;
 
 <details><summary>Mahadeva Sastri</summary>
 
-The Light even of lights, That is said to be beyond darkness. Knowledge, the Knowable, the Goal of knowledge, (It) is implanted in the heart of every one.
+And undivided, yet remaining divided as it were in beings; supporter of beings, too, is That, the Knowable; devouring, yet generating.
+
+(Objection):—If all things we perceive, the moving and the unmoving, were the Knowable, then how is it that Brahman is not directly comprehended by everybody, as 'This It is'?
+
+(Answer):—True, It manifests Itself as everything; but It is subtle[^ms_13_17_1] like the âkâsa. Wherefore, on account of Its subtlety, It is incomprehensible to the unenlightened, though knowable in Itself. It is, however, always known to the enlightened, as revealed in the following texts:
+
+[^ms_13_17_1]: Beyond the reach of the senses.
+
+'All this is the Self and the Self alone' (Bri. Up. 2-4-6.)
+
+'All this is Brahman and Brahman alone.' (Ibid. 2-5-1.) It is far away when unknown; for, It is unattainable by the unenlightened even in millions of years. And to the enlightened It is very near, because It is their own Self.
+
+Moreover,
+
+It is undivided in the different bodies, It is one like the âkâsa. Still, it appears to be different in all the different bodies, inasmuch as It manifests Itself only in the bodies.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -433,6 +503,23 @@ The Light even of lights, That is said to be beyond darkness. Knowledge, the Kno
 कार्य-मात्रस्य कारण-विवर्त्तत्वात् यथा ऽनुवृत्तरज्जौ व्यावृत्तसर्पादिकमनुवृत्तरज्जु-व्यतिरेकेण निरूपयितुम् अशक्यम्, तथैवानुवृत्त-ब्रह्मातिरेकेण व्यावृत्त-कार्य-जातस्य निरूपयितुमशक्यत्वात् नाद्वैतत्त्व-व्याहृतिर् इत्यर्थः ।  
 इतश् च क्षेत्रज्ञस्य सर्वावभासकत्वेन तमसः परत्वेन ज्ञेयत्वं स्फुटयति—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+विभक्तमिव च स्थितम् देहेष्वेव विशेषेण भाव्यमानत्वात् (विभाव्यमानत्वात्) प्रतिप्राणि विभक्तेषु देहेषु, देहतादात्म्येन प्रतीयमानत्वात् प्रतिदेहं विभिन्नमिव अनेकमिव च स्थितं विद्यते । कार्याणां स्थितिहेतुत्वाच्च ज्ञेयं ब्रह्म अस्तीत्याह- "भूतभर्तृच भूतानि बिभर्ति इति तद् ज्ञेयं-भूतभर्तृ च स्थितिकाले । प्रलयकाले ग्रसिष्णु ग्रसनशीलम् । उत्पत्तिकाले प्रभविष्णु च प्रभवनशीलम् । यथा रज्ज्वादिः सर्पादे मिथ्याकल्पितस्य ।" इति भाष्यम् । निमित्तोपादानतया प्रलये प्रभवे स्थितौ च कारणत्वाज्ज्ञेयं ब्रह्मास्तीति मन्तव्यमित्यभिप्रायः ।  
+इतश्च ज्ञातव्यं ब्रह्मास्ति-ज्योतिषामिति । किञ्च सूर्यादीनां बुद्ध्यादीनां च प्रकाशकत्वादस्ति ज्ञेयं ब्रह्मेत्याह । तद् ज्ञेयं ब्रह्म ज्योतिषामपि आदित्यादीनामपि ज्योतिः प्रकाशकम् । आत्मचैतन्यज्योतिषा दीप्तानि हि आदित्यादीनि ज्योतींषि दीप्यन्ते ऽयेन सूर्यस्तपति तेजसेद्धःऽ ऽतस्य भासा सर्वमिदं विभातिऽ (श्वेता. उ. ६।१४) इत्यादिश्रुतिभ्यः । स्मृतेश्च ऽयदादित्यगतं तेजस्तत्तेजो विद्धि मामकम्ऽ (१५।१२) इत्यादेरिहैव । ननु ज्ञेयस्य ब्रह्मणोऽतमस्त्वेऽपि तमःस्पृष्टत्वं स्यादित्यत आह-तमसः परमुच्यते इति । तमसोऽज्ञानात् परम् अस्पृष्टमुच्यते । ऽआदित्यवर्णं तमसः परस्तात्ऽ ( ) इत्यादिभिः श्रुतिभिरितिशेषः । ऽअमानित्वम्ऽ इत्यारम्य ऽतमसः परमुच्यतेऽ इत्यन्तेन ग्रन्थेन ज्ञानसाधन-ज्ञातव्य-ज्ञानफलानि उक्त्वा सम्प्रति, ज्ञानादेर्दुःसम्पाद्यत्वबुद्धया प्राप्तावसादस्य साधकस्य उत्तम्भनार्थं, दयानिधिराह-ज्ञानम्, ऽअमानित्वादि ज्ञानसाधनजातम् यदुक्तं तद्, ज्ञेयम् ऽअनादिमत्परं ब्रह्मऽ इत्यारभ्य ऽतमसः परमुच्यतेऽ इत्यन्तेन यदुक्तं तत्, ज्ञानगम्यम् ज्ञानफलम् ज्ञेयमेव ज्ञातं सद् ज्ञानफलम् इति ज्ञानगम्यमुच्यते । ज्ञायमानं तु ज्ञेयमुच्यते इति विशेषः । तदेतत् त्रयमपि सर्वस्य प्राणिजातस्य हृदि बुद्धौ विष्ठितम् विशेषेण स्थितम्, अस्तीतिशेषः । यतस्तत्रैव (हृदि एव) एतत्नयं विभाव्यते अतः प्रयत्नवता सुसम्पादनमेतदित्यभिप्रायः । ऽसत्यं ज्ञानमनन्तं ब्रह्मऽ (तै.) इति हि स्वरूपलक्षणमुक्तं ब्रह्मणः श्रुत्या । अतः प्रमाणजन्यचेतोवृत्त्यभिव्यक्तसंविद्रूपं ब्रह्म, न भूतज्योतीरूपमितिवोध्यम् । ऽआदित्यवर्णंऽ ऽभारूपःऽ इत्यादि तु ब्रह्मणस्तमःस्वरूपत्वप्रतिषेधार्थमिति बोध्यम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+भूतेषु सर्वप्राणिषु अविभक्तमभिन्नं न तु प्रतिदेहं भिन्नम्, तथापि देहतादात्म्येन प्रतीयमानत्वात्प्रतिदेहं विभक्तमिव च स्थितम् । तथा च श्रुतिः—ऽयथा ह्ययं ज्योतिरात्मा विवस्वानपो भिन्ना बहुधैकोऽनुगच्छन् । उपाधिना क्रियते भिन्नरूपो देवः क्षेत्रेष्वेवमजोऽयमात्माऽ इति । नन्वस्तु सर्वदेहेष्वेक एवात्मा, तथापि तस्य ब्रह्मत्वं न युज्यते, ऽयतो वा इमानि भूतानिऽ इत्यादिश्रुत्या जन्मादिसूत्रेण च ब्रह्मलक्षणत्वेनोक्तस्य जगज्जन्मस्थितिलयकारणत्वस्य जीवात्मन्यसंभवादित्याशङ्क्याह— भूतभर्तृएति। भूतानि सर्वाणि स्थितिकाले बिभर्ति, तथा भूतानां प्रलयकाले ग्रसिष्णु ग्रसनशीलम्, उत्पत्तिकाले प्रभविष्णु उत्पादनशीलं च। तथा च जीवेश्वरानुगतशुद्धचिन्मात्ररूपनिर्विशेषब्रह्मण एव श्रुतिसूत्रोक्तं तल्लक्षणमिति नोक्तदोष इति भावः ।  
+एवं च ब्रह्मण एव क्षेत्रज्ञरूपत्वाद्ब्रह्मधर्मः स्वप्रकाशत्वादिरपि क्षेत्रज्ञस्यैव स्वरूपमित्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तरितमिव स्थितं अंतर्दृष्टीनां तत् ज्ञेयं अंतिके समीपे स्वरूपमेव स्थितं भवति ।  
+उक्तं क्षेत्रज्ञानज्ञेयस्वरूपं सफलमुप-
 </details>
 </details>
 
@@ -453,7 +540,26 @@ The Light even of lights, That is said to be beyond darkness. Knowledge, the Kno
 
 <details><summary>Subba Rau</summary>
 
-It is also called the light of lights; one that is beyond Tamas, wisdom, the known, the goal of knowledge, and it is seated in the heart of all.
+It is inside and outside all beings; it is unmoving as well as moving; being very subtle it is incomprehensible; it remains far and near.
+
+V. Unmoving: incapable of being changed, moving: everywhere, i.e., all-pervading. Being very subtle: being a substance which does not offer resistance to other things coming in contact with it; hence it is not comprehended or even perceived. Being everywhere it remains both far and near. (16.)
+
+V. As if it were, &c., : to the ignorant Brahman seems divisible matter, not really divisible. The swallower : of everything during Pralaya or destruction of the world. The producer : the creator; the period for creation returning.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+अविभक्तं तु भूतेषु विभक्तमिव च स्थितम् इत्यत्र भूतेषु अवि- भक्तम् पृथक्पृथग्भूतेषु स्थितावपि अविभक्तं स्वस्मिन् भेदरहितम् । भूतेषु प्राणिष्वित्याधारतया जीवानां कथनात् जीवभेदोऽस्त्येव । ‘यदा भूतपृथग्भाव- मेकस्थम्’ इति एकपदोक्तब्रह्मणि जीवभेदस्य स्पष्टं वक्ष्यमाणत्वाच्च । तथापि भेदप्रतिनिधिविशेषबलात् विभक्तमिव स्थितम् ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु भूतेषु सुरनरतिर्यगादिषु प्राणिषु अविभक्तं प्राज्ञबुद्ध्यपेक्षया स्वयम् अन्तर्भेदहीनमपि, विभक्तम् अज्ञप्रतीत्यपेक्षया भिन्नम् इव स्थितम् । भूतभर्तृभूतानां पोषकं स्थितिकाले, ग्रसिष्णु ग्रसनशीलं प्रलयसमये, प्रभविष्णु नानाविध-जगदुत्पादशीलम् इति तद् ब्रह्म ज्ञेयम् ॥ १७ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+अनादीत्युक्ते स्वयं कारणं न भवतीत्याशंका स्यादिति तन्निवृत्यर्थमनादिमदित्याह । " मुख्यतो गुणपूर्णत्वात्परंब्रह्म जनार्दनः । मूर्तामूर्तव्यतीतत्वान्न सन्नैवासदुच्तयते ॥ " इति च । " मूर्तं सदवगम्यत्वादज्ञेयत्वादसत्परम् । पुंसामर्थ्यादगम्यत्वात् सर्ववेदप्रसिद्धितः । विलक्षणः सदसतोर्भगवान् विष्णुरव्ययः ॥ " इति च ॥ १७ ॥
 </details>
 </details>
 
@@ -486,39 +592,12 @@ It is also called the light of lights; one that is beyond Tamas, wisdom, the kno
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.17॥ तर्हि खण्डशः स्यादित्याशङ्क्याऽऽह -- अविभक्तमिति।
-अनन्तमूर्तिष्वपि न परस्परं विभेदः; केवलमिच्छया तावन्मात्रप्रकटनार्थं
-विभक्तमिव च स्थितम्। पालकरूपेण भूतभर्तृ; संहारकरूपेण ग्रसिष्णु;
-प्रजापतिरूपेण प्रभविष्णु च। यथोक्तं निबन्धे -- अनन्तमूर्ति तद्ब्रह्म
-(स्व) ह्मविभक्तं विभक्तिमत्। बहु स्यां प्रजायेयेति वीक्षा तस्य
-ह्यभूत्सती। तदिच्छामात्रतः सृष्टा ब्रह्मभूतांशचेतनाः। सृष्ट्यादौ
-निर्गताः सर्वे निराकारास्तदिच्छया॥ विस्फुलिङ्गा इवाग्नेस्तु सदंशेन जडा
-अपि। आनन्दांशस्वरूपेण सर्वान्तर्यामिरूपिणः॥ इत्यादि। अस्यार्थः -- बहु
-स्यामिति अनेकत्वमुच्चनीचत्वं भावयामास। भावना तस्य विषयाव्यभिचारिणी।
-तदिच्छामात्रतः सृष्टा ब्रह्मभूताः; न तु योगबलेनाविर्भूताः अंशाः
-मन्दप्रकाशाः साकाराः सूक्ष्मपरिच्छेदाः; चेतनाश्चित्प्रधानाः।
-सर्वेऽसङ्ख्याताः प्रथमसृष्टौ। ततः साकारा भगवद्रूपा अपि उच्चनीचभावेच्छया
-निर्गता इति निराकारा जाताः; विस्फुलिङ्गा इव वह्नेः। प्रकृतिः तद्गुणाश्च
-सत्प्राधान्येन,अन्तर्यामिणस्तु आनन्दांशस्वरूपेण। यथा जीवानां नानात्वं
-तथाऽन्तर्यामिणामपि; एकस्मिन् हृदि हंसरूपेणोभयोः प्रवेशात्।
-अतएवात्रापिसर्वस्य हृदि धिष्ठितं इत्युक्तम्। भेदस्तु जीवेऽपि नास्तीति न
-काप्यनुपपत्ति; इत्येवं त्रैविध्यमंशेन; तत्रापि विचारः -- सति
-चिदानन्दधर्मयोस्तिरोभावः; चित्यानन्दस्य आनन्दांशतिरोभावस्यापि ज्ञापकं तु
-निराकारा इति। भगवदाकारश्चतुर्भुजाद्यानन्दमयाकार आकारशब्देनोच्यते
-आनन्दस्यैव भगवत्याकारसमर्पकत्वात्। एवं स्वरूपेऽवैजात्यं; नामतो वैजात्यं
-जडश्चिदन्तर्यामिण इति व्यवहार इति।
+॥13.17॥ तर्हि खण्डशः स्यादित्याशङ्क्याऽऽह -- अविभक्तमिति। अनन्तमूर्तिष्वपि न परस्परं विभेदः; केवलमिच्छया तावन्मात्रप्रकटनार्थं विभक्तमिव च स्थितम्। पालकरूपेण भूतभर्तृ; संहारकरूपेण ग्रसिष्णु; प्रजापतिरूपेण प्रभविष्णु च। यथोक्तं निबन्धे -- अनन्तमूर्ति तद्ब्रह्म (स्व) ह्मविभक्तं विभक्तिमत्। बहु स्यां प्रजायेयेति वीक्षा तस्य ह्यभूत्सती। तदिच्छामात्रतः सृष्टा ब्रह्मभूतांशचेतनाः। सृष्ट्यादौ निर्गताः सर्वे निराकारास्तदिच्छया॥ विस्फुलिङ्गा इवाग्नेस्तु सदंशेन जडा अपि। आनन्दांशस्वरूपेण सर्वान्तर्यामिरूपिणः॥ इत्यादि। अस्यार्थः -- बहु स्यामिति अनेकत्वमुच्चनीचत्वं भावयामास। भावना तस्य विषयाव्यभिचारिणी। तदिच्छामात्रतः सृष्टा ब्रह्मभूताः; न तु योगबलेनाविर्भूताः अंशाः मन्दप्रकाशाः साकाराः सूक्ष्मपरिच्छेदाः; चेतनाश्चित्प्रधानाः। सर्वेऽसङ्ख्याताः प्रथमसृष्टौ। ततः साकारा भगवद्रूपा अपि उच्चनीचभावेच्छया निर्गता इति निराकारा जाताः; विस्फुलिङ्गा इव वह्नेः। प्रकृतिः तद्गुणाश्च सत्प्राधान्येन,अन्तर्यामिणस्तु आनन्दांशस्वरूपेण। यथा जीवानां नानात्वं तथाऽन्तर्यामिणामपि; एकस्मिन् हृदि हंसरूपेणोभयोः प्रवेशात्। अतएवात्रापिसर्वस्य हृदि धिष्ठितं इत्युक्तम्। भेदस्तु जीवेऽपि नास्तीति न काप्यनुपपत्ति; इत्येवं त्रैविध्यमंशेन; तत्रापि विचारः -- सति चिदानन्दधर्मयोस्तिरोभावः; चित्यानन्दस्य आनन्दांशतिरोभावस्यापि ज्ञापकं तु निराकारा इति। भगवदाकारश्चतुर्भुजाद्यानन्दमयाकार आकारशब्देनोच्यते आनन्दस्यैव भगवत्याकारसमर्पकत्वात्। एवं स्वरूपेऽवैजात्यं; नामतो वैजात्यं जडश्चिदन्तर्यामिण इति व्यवहार इति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.17॥ किञ्च -- अविभक्तमिति। भूतेषु स्थावरजङ्गमेषु
-स्वलीलार्थस्वस्वरूपात्मकत्वेन सर्वस्य प्रकटितत्वात् अभिन्नं रसार्थं
-द्वितीयरूपेण कृतत्वात् विभक्तमिव भिन्नमिव स्थितम्। इवपदेन स्वेच्छया तथा
-प्रदर्शयतीति ज्ञापितम्। किञ्च तत् पूर्वोक्तं ज्ञेयं भूतानां भर्तृ रक्षकं
-पोषकम्। भर्तृपदेन रमणशीलत्वं ज्ञापितं; तेन रमणार्थमेव स्थितिकाले
-रक्षकमित्यर्थः। वियोगात्मकप्रलयकाले ग्रसिष्णु ग्रसनशीलं;
-स्वस्मिन्नवरोधकमित्यर्थः। च पुनः सृष्टिकाले लीलात्मकरसदानात्मके
-प्रभविष्णु नानास्वरूपैः प्रभवनशीलम्।
+॥13.17॥ किञ्च -- अविभक्तमिति। भूतेषु स्थावरजङ्गमेषु स्वलीलार्थस्वस्वरूपात्मकत्वेन सर्वस्य प्रकटितत्वात् अभिन्नं रसार्थं द्वितीयरूपेण कृतत्वात् विभक्तमिव भिन्नमिव स्थितम्। इवपदेन स्वेच्छया तथा प्रदर्शयतीति ज्ञापितम्। किञ्च तत् पूर्वोक्तं ज्ञेयं भूतानां भर्तृ रक्षकं पोषकम्। भर्तृपदेन रमणशीलत्वं ज्ञापितं; तेन रमणार्थमेव स्थितिकाले रक्षकमित्यर्थः। वियोगात्मकप्रलयकाले ग्रसिष्णु ग्रसनशीलं; स्वस्मिन्नवरोधकमित्यर्थः। च पुनः सृष्टिकाले लीलात्मकरसदानात्मके प्रभविष्णु नानास्वरूपैः प्रभवनशीलम्।
 </details>
 </details>
 
@@ -528,11 +607,51 @@ It is also called the light of lights; one that is beyond Tamas, wisdom, the kno
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.17॥ किंच **-- अविभक्तमिति।** भूतेषु स्थावरजङ्गमात्मकेषु अविभक्तं
-कारणात्मना अभिन्नं; कार्यात्मना विभक्तं च भिन्नमिवावस्थितं च।
-समुद्राज्जातं फेनादि समुद्रादन्यन्न भवति तत्पूर्वोक्तं स्वरूपं च
-ज्ञेयम्। भूतानां भर्तृ च पोषकं स्थितिकाले; प्रलयकाले च ग्रसिष्णु
-ग्रसनशीलम्; सृष्टिकाले च प्रभविष्णु नानाकार्यात्मना प्रभवनशीलम्।
+॥13.17॥ किंच **-- अविभक्तमिति।** भूतेषु स्थावरजङ्गमात्मकेषु अविभक्तं कारणात्मना अभिन्नं; कार्यात्मना विभक्तं च भिन्नमिवावस्थितं च। समुद्राज्जातं फेनादि समुद्रादन्यन्न भवति तत्पूर्वोक्तं स्वरूपं च ज्ञेयम्। भूतानां भर्तृ च पोषकं स्थितिकाले; प्रलयकाले च ग्रसिष्णु ग्रसनशीलम्; सृष्टिकाले च प्रभविष्णु नानाकार्यात्मना प्रभवनशीलम्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/17_avibhakta~n_cha.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+भूतेषु स्थावर-जङ्गमात्मकेषु अविभक्तं कारणात्मना अभिन्नं कार्यात्मना विभक्तं भिन्नम् इवा स्थितं । तद् एव श्री-नारायण-स्वरूपं सत् । भूतानां भर्तृ स्थिति-काले पालकं । प्रलय-काले ग्रसिष्णु संहारकम् । सृष्टिकाले प्रभविष्णु च नाना-कार्यात्मना प्रभवन-शीलम् ॥१६॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अविभक्तम् इति । विभक्तेषु मिथो भिन्नेषु जीवेष्व् अविभक्तम् एकं तद् ब्रह्म विभक्तम् इव प्रति-जीवं भिन्नम् इव स्थितम् । एकं सन्तं बहुधा दृश्यमानम् इति श्रुतेः ।
+
+एक एव परो विष्णुः सर्वत्रापि न संशयः । ऐश्वर्याद् रूपम् एकं च सूर्यवद् बहुधेयते ॥ इति स्मृतेश् च ।
+
+तच् च भूत-भर्तृ-स्थितौ भूतानां पालकं प्रलये तेषां ग्रसिष्णु काल-शक्त्या संहारकम्, सर्गे प्रभविष्णु प्रधान-जीव-शक्तिभ्यां नाना-कार्यात्मना प्रभवन-शीलं । श्रुतिश् च यतो वा इमानि भूतानि जायन्ते येन जातानि जीवन्ति यत् प्रयन्त्य् अभिसंविशन्ति तद् ब्रह्म तद् विजिज्ञासस्व [तैत्तु ३।१।१] इति ॥१६॥
+
+__________________________________________________________
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/17_avibhakta~n_cha.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किंच-अविभक्तमिति । देवमनुष्यादिभूतेषु ज्ञातृत्वैकरूपतया वर्तमानमात्मवस्तु अविभक्तं भेदेन निर्देष्टुमशक्यम् । आत्मस्वरूपयाथात्म्यमविदुषां देवमनुष्याद्याकारमेव विजानतां विभक्तमिव च स्थितम् । भूतभर्तृ च । भूतानां प्राणवद्देहानां धारणकर्तृ च तज्ज्ञेयं ततोऽर्थान्तरत्वेन ज्ञेयं, भूतभर्तृत्वाद्ग्रसिष्णु अन्नादिग्रसनशीलम्, एवंभूतमपि मुक्तिदशायां प्रभविष्णु च प्रकर्षेण बहुधा भवनशीलम् “स एकधा भवति त्रिधा भवति पञ्चधा भवति सप्तधा नवधा चैव पुनश्चैकादशधा स्मृतः शतं च दश चैकश्च सहस्राणि च विंशति” इति श्रुतेः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+भूतेषु विभक्ततया दृश्यमानेषु प्राणिषु अविभक्ततया सर्वत्र एकरूपतया वर्तमानम् । अथापि विभक्तमिव परस्परविलक्षणमिव च स्थितम् । तत् भूतभर्तृ सर्वभूतधारकं ज्ञेयम् । तथैव ग्रसिष्णु प्रलयकाले सर्वसंहर्तृ । एवमेव प्रभविष्णु सृष्टिकाले सर्वस्रष्टृ च ज्ञेयम् । तथा च परशिवब्रह्मणोऽति-
+
+विलक्षणत्वादेवं परस्परविरुद्धतया भासमानानां गुणानामपि तस्मिन्नेककाले संघटनायामपि न विरोध इति वैलक्षण्यकथनायैव तथोक्तम् ॥ १६ ॥
+</details>
 
 </details>
 
@@ -558,8 +677,7 @@ It is also called the light of lights; one that is beyond Tamas, wisdom, the kno
 
 <details><summary>शङ्करनारायणः</summary>
 
-13.17. It remains undistinguished (common) in the distinguished
-\[beings\], and appears as if distinguished. It is to be known as the supporter of beings, and also as \[their\] swallower and orginator.
+13.17. It remains undistinguished (common) in the distinguished \[beings\], and appears as if distinguished. It is to be known as the supporter of beings, and also as \[their\] swallower and orginator.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -569,22 +687,40 @@ It is also called the light of lights; one that is beyond Tamas, wisdom, the kno
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.17 अविभक्तम् undivided; च and; भूतेषु in beings; विभक्तम् divided; इव
-as if; च and; स्थितम् existing; भूतभर्तृ the supporter of beings; च and;
-तत् That ज्ञेयम् to be known; ग्रसिष्णु devouring; प्रभविष्णु
-generating; च and.Commentary Brahman must be regarded as That which supports; swallows up and also creates all beings; in the three forms of Brahma who creates the world of names anf forms; Vishnu who preserves or sustains; and Rudra who destroys. It is undivided in the various bodies.
-It is like ether. It is allpervding like space (Akasa). It is indivisible and the One; but It seems to divide Itself in forms and appears as all the separate existing things and beings. It is essentially unbroken. Yet; It is; as it were; divided among all beings.It devours this world during the cosmic dissolution. It generates it at the time of the origin of the next age. It supports all beings during the period of sustenance of this world.Just as fire is hidden in the wood; so also Brahman is hidden in all bodies. Just as the one space appears to be different through the limiting adjuncts (pot; house; etc.)
-so also the one indivisible Brahman appears to be different through the limiting adjuncts (the body; etc.). (Cf.XVIII.20)An objector says The knowable Brahman; the Knower of the field; is allpervading. It exists everywhere and yet It is not perceived. Therefore It must be of the nature of darkness or Tamas.The answer is No. It cannot be.What; then It is the Light of Lights.
+13.17 अविभक्तम् undivided; च and; भूतेषु in beings; विभक्तम् divided; इव as if; च and; स्थितम् existing; भूतभर्तृ the supporter of beings; च and; तत् That ज्ञेयम् to be known; ग्रसिष्णु devouring; प्रभविष्णु generating; च and.Commentary Brahman must be regarded as That which supports; swallows up and also creates all beings; in the three forms of Brahma who creates the world of names anf forms; Vishnu who preserves or sustains; and Rudra who destroys. It is undivided in the various bodies. It is like ether. It is allpervding like space (Akasa). It is indivisible and the One; but It seems to divide Itself in forms and appears as all the separate existing things and beings. It is essentially unbroken. Yet; It is; as it were; divided among all beings.It devours this world during the cosmic dissolution. It generates it at the time of the origin of the next age. It supports all beings during the period of sustenance of this world.Just as fire is hidden in the wood; so also Brahman is hidden in all bodies. Just as the one space appears to be different through the limiting adjuncts (pot; house; etc.) so also the one indivisible Brahman appears to be different through the limiting adjuncts (the body; etc.). (Cf.XVIII.20)An objector says The knowable Brahman; the Knower of the field; is allpervading. It exists everywhere and yet It is not perceived. Therefore It must be of the nature of darkness or Tamas.The answer is No. It cannot be.What; then It is the Light of Lights.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-It is the Light of lights and is said to be beyond all darkness, It is knowledge, the knowable and accessible through knowledge, and is implanted in the heart of all beings.
+It is undivided in beings and yet remains as if divided; that Knowable is the sustainer of beings as also the destroyer and creator.
+
+Further: It is undivided etc. In beings, animate and inanimate, It is undivided, not separate, as the cause, and yet as effect It remains as if divided or manifold. That Knowable mentioned above, is the sustainer, nourisher, of beings during the existence of the world. At the time of dissolution, It is the destroyer, i.e., It consumes everything, and at the time of creation, It is the creator, appearing as various effects.
 </details>
 
 <details><summary>Telang</summary>
 
 Not different in (different) things, but standing as though different, it should be known to be the supporter of (all) things, and that which absorbs and creates (them).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Impartible, yet It exists as if divided in beings: It is to be known as sustaining beings; and devouring, as well as generating (them).
+
+> *Note:* Devouring—at the time of Pralaya.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Not divided amid beings, and yet seated
+
+distributively; THAT is to be known as the supporter of beings; He devours and He generates.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Not divided amid beings, and yet seated distributively; THAT is to be known as the supporter of beings; He devours and He generates.(16)
+
+** अविभक्तं** undivided; **च** and; **भूतेषु** in beings; **विभक्तं** divided; **इव**like; **च** and; **स्थितम्** seated; **भूतभर्तृ=भूतानां भर्तृ** of beings, the supporter; **च** and; **तत्** that; **ज्ञेयं** to be known; **ग्रसिष्णू** absorbing; **प्रभविष्णु** prevailing; **च** and.
 </details>
 </details>
 
@@ -595,65 +731,36 @@ Not different in (different) things, but standing as though different, it should
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.17।। वे परमात्मा स्वयं विभागरहित होते हुए भी सम्पूर्ण प्राणियोंमें
-विभक्तकी तरह स्थित हैं। वे जाननेयोग्य परमात्मा ही सम्पूर्ण प्राणियोंको
-उत्पन्न करनेवाले, उनका भरण-पोषण करनेवाले और संहार करनेवाले हैं।
+॥13.17॥ वे परमात्मा स्वयं विभागरहित होते हुए भी सम्पूर्ण प्राणियोंमें विभक्तकी तरह स्थित हैं। वे जाननेयोग्य परमात्मा ही सम्पूर्ण प्राणियोंको उत्पन्न करनेवाले, उनका भरण-पोषण करनेवाले और संहार करनेवाले हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.17।।***व्याख्या --***  **अविभक्तं च भूतेषु विभक्तमिव च स्थितम्
---** इस त्रिलोकीमें देखने; सुनने और समझनेमें जितने भी स्थावरजङ्गम प्राणी
-आते हैं; उन सबमें परमात्मा स्वयं विभागरहित होते हुए भी विभक्तकी तरह
-प्रतीत होते हैं। विभाग केवल प्रतीति है। जिस प्रकार आकाश घट; मठ आदिकी
-उपाधिसे घटाकाश; मठाकाश आदिके रूपमें अलगअलग दीखते हुए भी तत्त्वसे एक ही
-है; उसी प्रकार परमात्मा भिन्नभिन्न प्राणियोंके शरीरोंकी उपाधिसे अलगअलग
-दीखते हुए भी तत्त्वसे एक ही हैं। इसी अध्यायके सत्ताईसवें श्लोकमें **समं
-सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम्** पदोंसे परमात्माको सम्पूर्ण
-प्राणियोंमें समभावसे स्थित देखनेके लिये कहा गया है। इसी तरह अठारहवें
-अध्यायके बीसवें श्लोकमें **अविभक्तं**  
+॥13.17॥***व्याख्या --***  **अविभक्तं च भूतेषु विभक्तमिव च स्थितम् --** इस त्रिलोकीमें देखने; सुनने और समझनेमें जितने भी स्थावरजङ्गम प्राणी आते हैं; उन सबमें परमात्मा स्वयं विभागरहित होते हुए भी विभक्तकी तरह प्रतीत होते हैं। विभाग केवल प्रतीति है। जिस प्रकार आकाश घट; मठ आदिकी उपाधिसे घटाकाश; मठाकाश आदिके रूपमें अलगअलग दीखते हुए भी तत्त्वसे एक ही है; उसी प्रकार परमात्मा भिन्नभिन्न प्राणियोंके शरीरोंकी उपाधिसे अलगअलग दीखते हुए भी तत्त्वसे एक ही हैं। इसी अध्यायके सत्ताईसवें श्लोकमें **समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम्** पदोंसे परमात्माको सम्पूर्ण प्राणियोंमें समभावसे स्थित देखनेके लिये कहा गया है। इसी तरह अठारहवें अध्यायके बीसवें श्लोकमें **अविभक्तं**  
   
-**विभक्तेषु** पदोंसे सात्त्विक ज्ञानका वर्णन करते हुए भी परमात्माको
-अविभक्तरूपसे देखनेको ही सात्त्विक ज्ञान कहा गया है।**भूतभर्तृ च
-तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च --** इसी अध्यायके दूसरे श्लोकमें
-**विद्धि** पदसे जिस परमात्माको जाननेकी बात कही गयी है और बारहवें
-श्लोकमें जिस ज्ञेय तत्त्वका वर्णन करनेकी प्रतिज्ञा की गयी है; उसीका यहाँ
-ब्रह्मा; विष्णु और शिवके रूपसे वर्णन हुआ है। वस्तुतः चेतन तत्त्व
-(परमात्मा) एक ही है। वे ही परमात्मा रजोगुणकी प्रधानता स्वीकार करनेसे
-ब्रह्मारूपसे सबको उत्पन्न करनेवाले सत्त्वगुणकी प्रधानता स्वीकार करनेसे
-विष्णुरूपसे सबका भरणपोषण करनेवाले और तमोगुणकी प्रधानता स्वीकार करनेसे
-रुद्ररूपसे सबका संहार करनेवाले हैं। तात्पर्य है कि एक ही परमात्मा
-सृष्टि; पालन और संहार करनेके कारण ब्रह्मा; विष्णु और शिव नाम धारण करते
-हैं **(टिप्पणी प₀ 691)**। यहाँ यह समझ लेना आवश्यक है कि परमात्मा
-सृष्टिरचनादि कार्योंके लिये भिन्नभिन्न गुणोंको स्वीकार करनेपर भी उन
-गुणोंके वशीभीत नहीं होते। गुणोंपर उनका पूर्ण आधिपत्य रहता है।  
+**विभक्तेषु** पदोंसे सात्त्विक ज्ञानका वर्णन करते हुए भी परमात्माको अविभक्तरूपसे देखनेको ही सात्त्विक ज्ञान कहा गया है।**भूतभर्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च --** इसी अध्यायके दूसरे श्लोकमें **विद्धि** पदसे जिस परमात्माको जाननेकी बात कही गयी है और बारहवें श्लोकमें जिस ज्ञेय तत्त्वका वर्णन करनेकी प्रतिज्ञा की गयी है; उसीका यहाँ ब्रह्मा; विष्णु और शिवके रूपसे वर्णन हुआ है। वस्तुतः चेतन तत्त्व (परमात्मा) एक ही है। वे ही परमात्मा रजोगुणकी प्रधानता स्वीकार करनेसे ब्रह्मारूपसे सबको उत्पन्न करनेवाले सत्त्वगुणकी प्रधानता स्वीकार करनेसे विष्णुरूपसे सबका भरणपोषण करनेवाले और तमोगुणकी प्रधानता स्वीकार करनेसे रुद्ररूपसे सबका संहार करनेवाले हैं। तात्पर्य है कि एक ही परमात्मा सृष्टि; पालन और संहार करनेके कारण ब्रह्मा; विष्णु और शिव नाम धारण करते हैं **(टिप्पणी प॰ 691)**। यहाँ यह समझ लेना आवश्यक है कि परमात्मा सृष्टिरचनादि कार्योंके लिये भिन्नभिन्न गुणोंको स्वीकार करनेपर भी उन गुणोंके वशीभीत नहीं होते। गुणोंपर उनका पूर्ण आधिपत्य रहता है।  
   
-***सम्बन्ध --***  पूर्वश्लोकमें भगवान्ने ज्ञेय तत्त्वका आधाररूपसे
-वर्णन किया; अब आगेके श्लोकमें उसका प्रकाशकरूपसे वर्णन करते हैं।
+***सम्बन्ध --***  पूर्वश्लोकमें भगवान्ने ज्ञेय तत्त्वका आधाररूपसे वर्णन किया; अब आगेके श्लोकमें उसका प्रकाशकरूपसे वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.17।। यद्यपि विद्युत् सर्वत्र विद्यमान है; तथापि प्रकाश के रूप में
-वह केवल बल्ब में ही प्रकट होती है। उसी प्रकार आत्मा सर्वगत होते हुए भी
-जहाँ उपाधियाँ हैं वहीं पर विशेष रूप से प्रकट होता है। एक ही व्यापक आकाश
-घट और मठ की उपाधियों से घटाकाश और मठाकाश के रूप में प्रतीत होता है। पूर्व
-के अध्यायों में भी अनेक स्थलों पर वर्णन किया जा चुका है कि किस प्रकार
-विश्वाधिष्ठान परमात्मा विश्व की उत्पत्ति; स्थिति और संहार का कर्ता है।
-यहाँ मिट्टी; स्वर्ण; समुद्र और जाग्रतअवस्था के मन के दृष्टान्त स्मरणीय
-हैं; जो क्रमश घट; आभूषण; तरंग और स्वप्न की उत्पत्ति; स्थिति और लय के
-कारण होते हैं। यह ज्ञेय वस्तु है। प्रस्तुत प्रकरण के श्लोकों में उस ज्ञेय
-वस्तु का निर्देशात्मक वर्णन किया गया है; जिसे आत्मरूप से जानने के लिए
-अमानित्वादि गुणों के पालन से अन्तकरण को सुपात्र बनाने का उपदेश दिया गया
-था। आत्मतत्त्व हमारे अन्तर्बाह्य सर्वत्र व्याप्त होते हुए भी यदि अनुभव का
-विषय नहीं बनता हो; तो वह अन्धकारस्वरूप होगा। ऐसी शंका प्राप्त होने पर
-कहते हैं कि ऐसा नहीं है; क्योंकि
+॥13.17॥ यद्यपि विद्युत् सर्वत्र विद्यमान है; तथापि प्रकाश के रूप में वह केवल बल्ब में ही प्रकट होती है। उसी प्रकार आत्मा सर्वगत होते हुए भी जहाँ उपाधियाँ हैं वहीं पर विशेष रूप से प्रकट होता है। एक ही व्यापक आकाश घट और मठ की उपाधियों से घटाकाश और मठाकाश के रूप में प्रतीत होता है। पूर्व के अध्यायों में भी अनेक स्थलों पर वर्णन किया जा चुका है कि किस प्रकार विश्वाधिष्ठान परमात्मा विश्व की उत्पत्ति; स्थिति और संहार का कर्ता है। यहाँ मिट्टी; स्वर्ण; समुद्र और जाग्रतअवस्था के मन के दृष्टान्त स्मरणीय हैं; जो क्रमश घट; आभूषण; तरंग और स्वप्न की उत्पत्ति; स्थिति और लय के कारण होते हैं। यह ज्ञेय वस्तु है। प्रस्तुत प्रकरण के श्लोकों में उस ज्ञेय वस्तु का निर्देशात्मक वर्णन किया गया है; जिसे आत्मरूप से जानने के लिए अमानित्वादि गुणों के पालन से अन्तकरण को सुपात्र बनाने का उपदेश दिया गया था। आत्मतत्त्व हमारे अन्तर्बाह्य सर्वत्र व्याप्त होते हुए भी यदि अनुभव का विषय नहीं बनता हो; तो वह अन्धकारस्वरूप होगा। ऐसी शंका प्राप्त होने पर कहते हैं कि ऐसा नहीं है; क्योंकि
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.17।। और वह अविभक्त है, तथापि वह भूतों में विभक्त के समान स्थित है।
-वह ज्ञेय ब्रह्म भूतमात्र का भर्ता, संहारकर्ता और उत्पत्ति कर्ता है।।
+॥13.17॥ और वह अविभक्त है, तथापि वह भूतों में विभक्त के समान स्थित है। वह ज्ञेय ब्रह्म भूतमात्र का भर्ता, संहारकर्ता और उत्पत्ति कर्ता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+वह परमात्मा विभागरहित एक रूपसे आकाशके सदृश परिपूर्ण होनेपर भी चराचर सम्पूर्ण भूतोंमें विभक्त-सा स्थित प्रतीत होता है[२] तथा वह जाननेयोग्य परमात्मा विष्णुरूपसे भूतोंको धारण-पोषण करनेवाला और रुद्ररूपसे संहार करनेवाला तथा ब्रह्मारूपसे सबको उत्पन्न करनेवाला है॥१६॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.17॥ सभी भूतों (प्राणियों) में एक ही होते हुये भी (अविभक्त होते हुये भी) विभक्त सा स्थित है । वहीं सभी प्राणियों का पालन पोषण करने वाला है, वहीं ज्ञेयं (जिसे जाना जाना चाहिये) है, ग्रसिष्णु है, प्रभविष्णु है ।
 </details>
 </details>
 

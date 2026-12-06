@@ -16,7 +16,7 @@ title = "10 उत्क्रामन्तं स्थितम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/10_utkrAmantaM_sthit.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 उत्क्रामन्तं स्थितं वापि भुञ्जानं वा गुणान्वितम्।  
 विमूढा नानुपश्यन्ति पश्यन्ति ज्ञानचक्षुषः॥15.10॥
@@ -39,6 +39,7 @@ title = "10 उत्क्रामन्तं स्थितम्"
 ॥15.10॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 कर्म-कलाप-निगलितस्य कलेवर-कारागृहे ऽवस्थानं;  
@@ -55,6 +56,7 @@ title = "10 उत्क्रामन्तं स्थितम्"
 प्रकृति-परिणाम-विशेष-मनुष्यत्वादि-पिण्डाद् विलक्षणं ज्ञानैकाकारं **विमूढा नानुपश्यन्ति।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The deluded do not perceive the Atman (self) as a form of knowledge separate from Its human and other configurations which are particular transformations of Prakrti, with which the self is conjoined when It is in embodied condition, experiencing the objects of the senses. The self also departs from the body when the body dies and assumes another body.
@@ -76,6 +78,7 @@ The deluded do not perceive the Atman (self) as a form of knowledge separate fro
 **विमूढा मनुष्यत्वादि-पिण्डात्माभिमानिनः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The deluded or those who misconceive the body as the self do not understand all this.
@@ -90,6 +93,7 @@ The deluded or those who misconceive the body as the self do not understand all 
 **ज्ञान-चक्षुषस् तु पिण्डात्म-विवेक-विषय-ज्ञानवन्तः सर्वावस्थम् अप्य् एनं विविक्ताकारम् एव** पश्यन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 However, those who possess the eye of knowledge, i.e., have the knowledge concerning the difference between the body and the self, perceive the self as having a form different from the body in all conditions.
@@ -105,6 +109,10 @@ However, those who possess the eye of knowledge, i.e., have the knowledge concer
 <details><summary>Govindacharya</summary>
 
 'The unenlightened perceive not (it, the soul), the Guṇa-conjoined quitter, dweller, enjoyer; but they perceive,—the wisdom-eyed.'
+
+Vimūḍhāḥ = the unenlightened = those who fancy the corporeal outward configuration, man etc., to be the soul; and these perceive not the soul itself—which is guṇa-conjoined i. e., is bound into the conditions of man and other guṇa-full matter-moulded forms,—or as it which is discover'd to quit such corporeal forms,—or as it which is seen to abide in such forms,—or as it which is seen to enjoy or taste of guṇa-sated sense-objects,—or as it which is distinct from all human and other matter-made fleshly forms, or as it which is essentially intelligent (jñānaik-ākāram).
+
+Jñāna-chakshushaḥ = The wisdom-eyed: are those who are enlightened as to how ātma-nature differs from body-forms. And these perceive ātma in its essential nature, wherever it may dwell or whatever it may be doing.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -351,6 +359,13 @@ see Atman as the vyavahara is I eat, I see etc addressing Atman as differently o
 
 विमूढा: - This applies to the wrong knowledge about the nature of body and nature of Atman.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The deluded person can NOT perceive the Self, when It is conjoined with the GuNa-s, either when departing from the body, or while staying in the body or while experiencing the Karma-Phalam. Only those who are blessed with the Jnaana-Nethra (the Eye-of-Knowledge) can see the Soul (and the Super-Soul Bhagavaan Sri-Krishna).
+
+(The deluded are those who are under the misconception that the body is the Self. The wise are those who are endowed with the Eye-of-Knowledge, who can differentiate between the body and the Soul and the Supreme Lord Sriman-Narayana. The Supreme Lord – Bhagavaan Sri-Krishna is within every Soul, as Antharyaami, in every being – be they a god, or a human or an animal or a tree - pipiilika-aadhi-Brahma-paryantham – from an insignificant worm, all the way upto the Creator – the four-faced Brahma, as given in Bhagavad-Gita 18-61).
+</details>
 </details>
 
 </div>
@@ -361,104 +376,91 @@ see Atman as the vyavahara is I eat, I see etc addressing Atman as differently o
 <details><summary>शङ्करः</summary>
 
 ॥15.10॥ --,**उत्क्रामन्तं** देहं पूर्वोपात्तं परित्यजन्तं **स्थितं वा**पि देहे तिष्ठन्तं **भुञ्जानं वा** शब्दादीँश्च उपलभमानं **  
-गुणान्वितं** सुख-दुःख-मोहाद्यैः गुणैः अन्वितम् अनुगतं संयुक्तमित्यर्थः।  
-एवंभूतम**पि** एनम् अत्यन्त-दर्शन-गोचर-प्राप्तं **विमूढाः**  
-दृष्टादृष्ट-विषय-भोग-बला-कृष्ट-चेतस्तया अनेकधा मूढाः **  
-न अनुपश्यन्ति** -- अहो कष्टं वर्तते इति अनुक्रोशति च भगवान् --,ये तु पुनः प्रमाण-जनित-ज्ञान-चक्षुषः  
-ते एनं **पश्यन्ति ज्ञान-चक्षुषः** विविक्त-दृष्टयः इत्य् अर्थः॥
-</details>
+गुणान्वितं** सुख-दुःख-मोहाद्यैः गुणैः अन्वितम् अनुगतं संयुक्तमित्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.10॥ --,**उत्क्रामन्तं** देहं पूर्वोपात्तं परित्यजन्तं **स्थितं वा**पि देहे तिष्ठन्तं **भुञ्जानं वा** शब्दादीँश्च उपलभमानं **गुणान्वितं** सुखदुःखमोहाद्यैः गुणैः अन्वितम् अनुगतं संयुक्तमित्यर्थः। एवंभूतम**पि** एनम् अत्यन्तदर्शनगोचरप्राप्तं **विमूढाः** दृष्टादृष्टविषयभोगबलाकृष्टचेतस्तया अनेकधा मूढाः **न अनुपश्यन्ति** -- अहो कष्टं वर्तते इति अनुक्रोशति च भगवान् --,ये तु पुनः प्रमाणजनितज्ञानचक्षुषः ते एनं **पश्यन्ति ज्ञानचक्षुषः** विविक्तदृष्टयः इत्यर्थः॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-15.10 Thus, the embodied soul, utkarmantam, when it is leaving the
-body-the body that was assumed earlier; or sthitam, while residing in
-the (present) body; or bhunjanam, experiencing sound etc.; or
-guna-anvitam, in association with, i.e. identified with, the alities
-called happiness, sorrow and delusion-even when, under such conditions,
-this one comes very much within the range of cognition; vimudhah, the
-persons who are diversely deluded as a result of their hearts being
-forcibly attracted by the enjoyments of seen and unseen objects; na, do
-not; anu-pasyanti, see. And the Lord regrets this saying, 'Alas! How
-sorrowful this is!' Those others, again, jnana-caksusah, who have the
-eye of knowledge, \[Jnana-caksuh means the scriptures supported by
-reasoning, which are the means of knowledge.\] who have the insight of
-under-standing which has arisen from the valid means of knowledge, i.e.,
-those having a clear vision; pasyanti, see this one.
+15.10 Thus, the embodied soul, utkarmantam, when it is leaving the body-the body that was assumed earlier; or sthitam, while residing in the (present) body; or bhunjanam, experiencing sound etc.; or guna-anvitam, in association with, i.e. identified with, the alities called happiness, sorrow and delusion-even when, under such conditions, this one comes very much within the range of cognition; vimudhah, the persons who are diversely deluded as a result of their hearts being forcibly attracted by the enjoyments of seen and unseen objects; na, do not; anu-pasyanti, see.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.10॥ इस प्रकार इस देहधारी ( जीवात्मा ) को शरीरसे --, उत्क्रमण करते
-हुएको अर्थात् पहले प्राप्त किये शरीरको छोड़कर जाते हुएको; अथवा शरीरमें
-स्थित रहते हुएको; या शब्दादि विषयोंका भोग करते हुएको; या सुखदुःखमोह आदि
-गुणोंसे युक्त हुएको भी; यानी इस प्रकार अत्यन्त दर्शनगोचर होते हुए भी इस
-आत्माको मूढ़ लोग; जो कि दृष्ट और अदृष्ट विषयभोगोंकी लालसाके बलसे चित्त
-आकृष्ट हो जानेके कारण अनेक प्रकारसे मोहित हो रहे हैं; नहीं देखते; अहो यह
-बड़े दुःखकी बात है; इस प्रकार भगवान् करुणा प्रकट करते हैं। परंतु जो
-प्रमाणजनित ज्ञाननेत्रोंसे युक्त हैं अर्थात् विवेकदृष्टिवाले हैं; वे इसे
-देखते हैं।
+॥15.10॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.10॥ शरीरमित्यादि-श्लोके देहादात्मनो ऽतिरेकम् उक्त्वा श्रोत्रं
-चक्षुर् इत्यादौ स्वाभिलषिते विषये यथायथं करणानां
-प्रवर्तकत्वात्तेभ्यो ऽतिरिक्तश्चात्मेत्युक्तं तर्हि तमुत्क्रान्त्यादि
-कुर्वन्तं स्वरूपत्वात्किमिति सर्वे न पश्यन्तीत्याशङ्क्याह -- **एवम् इति।**
-संनिहिततमत्वेन दर्शन-योग्यम् अपि विषय-परवशाद् आत्मानं सर्वे न
-पश्यन्तीति,भगवतो ऽनुक्रोशं दर्शयति -- **एवं-भूतम् इति।** तर्हि
-केषामात्म-दर्शनं तद् आह -- **ये तु पुनर् इति।**
+॥15.10॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मुऩ्बु ऎडुत्त सरीरत्तै विडुबवऩायुम्, इच्चरीरत्तिल् इरुप्प वऩायुम्, सप्त मुदलिय विषयङ्गळै अऱिबवऩायुम्, सुगम्, तुक्कम्, मोहम् ऎऩप्पडुगिऩ्ऱगुणङ्गळुडऩ् कूडियवऩायुम् इरुक्किऱाऩ् ऎऩ्बदु पॊरुळ्। इव्वाऱु नऩ्ऱाग अऱियप्पट्ट ताय् इरुन्दालुम्, तिरुष्टादिरुष्टविषय पोगङ्गळिऩ् पलत् तिऩाल् इऴुक्कप्पट्ट मऩत्तिऩऩाय् पलवाऱाग मयङ्गिय मूडर् कळ् अदै अऱिवदिल्लै। आगैयाल् पगवाऩ् ऎऩ्ऩ कष्ट्टम् ऎऩ्ऱु करुणै काट्टुगिऱार्।
+
+</details>
+
+</details>
+
+  
+एवंभूतम**पि** एनम् अत्यन्त-दर्शन-गोचर-प्राप्तं **विमूढाः**  
+दृष्टादृष्ट-विषय-भोग-बला-कृष्ट-चेतस्तया अनेकधा मूढाः **  
+न अनुपश्यन्ति** -- अहो कष्टं वर्तते इति अनुक्रोशति च भगवान् --,ये तु पुनः प्रमाण-जनित-ज्ञान-चक्षुषः  
+ते एनं **पश्यन्ति ज्ञान-चक्षुषः** विविक्त-दृष्टयः इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And the Lord regrets this saying, 'Alas! How sorrowful this is!' Those others, again, jnana-caksusah, who have the eye of knowledge, \[Jnana-caksuh means the scriptures supported by reasoning, which are the means of knowledge.\] who have the insight of under-standing which has arisen from the valid means of knowledge, i.e., those having a clear vision; pasyanti, see this one.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार इस देहधारी ( जीवात्मा ) को शरीरसे --, उत्क्रमण करते हुएको अर्थात् पहले प्राप्त किये शरीरको छोड़कर जाते हुएको; अथवा शरीरमें स्थित रहते हुएको; या शब्दादि विषयोंका भोग करते हुएको; या सुखदुःखमोह आदि गुणोंसे युक्त हुएको भी; यानी इस प्रकार अत्यन्त दर्शनगोचर होते हुए भी इस आत्माको मूढ़ लोग; जो कि दृष्ट और अदृष्ट विषयभोगोंकी लालसाके बलसे चित्त आकृष्ट हो जानेके कारण अनेक प्रकारसे मोहित हो रहे हैं; नहीं देखते; अहो यह बड़े दुःखकी बात है; इस प्रकार भगवान् करुणा प्रकट करते हैं। परंतु जो प्रमाणजनित ज्ञाननेत्रोंसे युक्त हैं अर्थात् विवेकदृष्टिवाले हैं; वे इसे देखते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+शरीरमित्यादि-श्लोके देहादात्मनो ऽतिरेकम् उक्त्वा श्रोत्रं चक्षुर् इत्यादौ स्वाभिलषिते विषये यथायथं करणानां प्रवर्तकत्वात्तेभ्यो ऽतिरिक्तश्चात्मेत्युक्तं तर्हि तमुत्क्रान्त्यादि कुर्वन्तं स्वरूपत्वात्किमिति सर्वे न पश्यन्तीत्याशङ्क्याह -- **एवम् इति।** संनिहिततमत्वेन दर्शन-योग्यम् अपि विषय-परवशाद् आत्मानं सर्वे न पश्यन्तीति,भगवतो ऽनुक्रोशं दर्शयति -- **एवं-भूतम् इति।** तर्हि केषामात्म-दर्शनं तद् आह -- **ये तु पुनर् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎवर् पिरमाणत्तिऩाल् उण्डाऩ ञाऩक्कण् उडैयवर्गळो अदै विवेगदिरुष्ट्टियिऩाल् अऱिवार्गळ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥15.10॥ तम् एवं-भूतं मनःषष्ठानीन्द्रियाणि प्राणं चाधिष्ठाय
-तेषामुत्क्रमणेनोत्क्रामन्तं तेषां स्थित्या स्थितं तेषां भोगेन भुञ्जानं
-तेषां सत्व-रजस्तमो-गुणयुक्तत्वेन गुणान्वितं  
-घट-सूर्यम् इव घटाकाशम् इव वा
-घट-गमनादिना गमनादिमन्तं स्वतस्तूत्क्रमणादि-शून्यम् अपि विमूढास् तात्त्विक-रूपं
-नानुपश्यन्ति ज्ञान-चक्षुषस् तु पश्यन्ति।  
-उपाधेरेवोत्क्रमणादिकं न
-तूपहितस्यात्मन इति जानन्त्य् एवेत्यर्थः।
+॥15.10॥ तम् एवं-भूतं मनःषष्ठानीन्द्रियाणि प्राणं चाधिष्ठाय तेषामुत्क्रमणेनोत्क्रामन्तं तेषां स्थित्या स्थितं तेषां भोगेन भुञ्जानं तेषां सत्व-रजस्तमो-गुणयुक्तत्वेन गुणान्वितं  
+घट-सूर्यम् इव घटाकाशम् इव वा घट-गमनादिना गमनादिमन्तं स्वतस्तूत्क्रमणादि-शून्यम् अपि विमूढास् तात्त्विक-रूपं नानुपश्यन्ति ज्ञान-चक्षुषस् तु पश्यन्ति।  
+उपाधेरेवोत्क्रमणादिकं न तूपहितस्यात्मन इति जानन्त्य् एवेत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥15.10॥ शरीरमित्यादि-श्लोकेन देहाद्य्वतिरेकमात्मनो ऽभिधाय श्रोत्रमित्यादौ
-श्रोत्रादि-प्रवर्तकस् तेभ्यो भिन्न इति तस्य भेद उक्तस् तर्हि
-तमुत्क्रन्त्यादिकुर्वन्तं देहादि-व्यतिरिक्तं स्व-स्वरुपं किम् इति सर्वे न
-पश्यन्ति इति चेत्तत्राह -- उत्क्रामन्तम् इति।  
-एवं देहाद् उत्क्रामन्तं
-पूर्वोपात्तं देहं परित्यज्-अन्तं स्थितं देहे तिष्ठन्तं वापि भुञ्जानं
-शब्दादींश्चोपलभमानं वा गुणान्वितं सुख-दुःख–मोह-संज्ञकैर् गुणैर् अनुगतं
-संयुक्तम् एवं-भूतम् अप्य् एवमत्यन्त-दर्शन-गोचरतां प्राप्तं विमूढा
-दृष्टाद् ऋष्ट-विषयो भोग-बलाकृष्ट-चेतस्तयानकधा मूढा मोहिता संज्ञकैर् गुणैर् अनुगतं
-संयुक्तम् एवं-भूतम् अप्य् एवम् अत्यन्त-दर्शन-गोचरतां प्राप्तं विमूढा
-दृष्टाद् ऋष्ट-विषय-भोग-बला-कृष्टस्तयान् एकधा मूढा मोहिता नानुपश्यन्त्य् अहो कष्टं
-वर्तत इति अनुक्रोशति भगवान्।  
-तर्ह्यत्मानं के कथं पश्यन्तीति तत्राह।
-ज्ञानं न्यायानुगृहीत-शास्त्र-जन्यम् आत्म-दर्शन-साधनं चक्षुर्येषां ते
-प्रमाण्यजनित-ज्ञान-चक्षुषो विवक्त-दृष्ट्या  
-एनं सर्व-विलक्षणं सर्वाधिष्ठानं
-सर्व-सत्तास्फूर्ति-प्रदं पश्यन्ति साक्षात्-कुर्वन्ति।
+॥15.10॥ शरीरमित्यादि-श्लोकेन देहाद्य्वतिरेकमात्मनो ऽभिधाय श्रोत्रमित्यादौ श्रोत्रादि-प्रवर्तकस् तेभ्यो भिन्न इति तस्य भेद उक्तस् तर्हि तमुत्क्रन्त्यादिकुर्वन्तं देहादि-व्यतिरिक्तं स्व-स्वरुपं किम् इति सर्वे न पश्यन्ति इति चेत्तत्राह -- उत्क्रामन्तम् इति।  
+एवं देहाद् उत्क्रामन्तं पूर्वोपात्तं देहं परित्यज्-अन्तं स्थितं देहे तिष्ठन्तं वापि भुञ्जानं शब्दादींश्चोपलभमानं वा गुणान्वितं सुख-दुःख–मोह-संज्ञकैर् गुणैर् अनुगतं संयुक्तम् एवं-भूतम् अप्य् एवमत्यन्त-दर्शन-गोचरतां प्राप्तं विमूढा दृष्टाद् ऋष्ट-विषयो भोग-बलाकृष्ट-चेतस्तयानकधा मूढा मोहिता संज्ञकैर् गुणैर् अनुगतं संयुक्तम् एवं-भूतम् अप्य् एवम् अत्यन्त-दर्शन-गोचरतां प्राप्तं विमूढा दृष्टाद् ऋष्ट-विषय-भोग-बला-कृष्टस्तयान् एकधा मूढा मोहिता नानुपश्यन्त्य् अहो कष्टं वर्तत इति अनुक्रोशति भगवान्।  
+तर्ह्यत्मानं के कथं पश्यन्तीति तत्राह। ज्ञानं न्यायानुगृहीत-शास्त्र-जन्यम् आत्म-दर्शन-साधनं चक्षुर्येषां ते प्रमाण्यजनित-ज्ञान-चक्षुषो विवक्त-दृष्ट्या  
+एनं सर्व-विलक्षणं सर्वाधिष्ठानं सर्व-सत्तास्फूर्ति-प्रदं पश्यन्ति साक्षात्-कुर्वन्ति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥15.10॥ एवं देह-गतं दर्शन-योग्यम् अपि देहाद् उत्क्रामन्तं देहान्तरं गच्छन्तं
-पूर्वस्मात् स्थितं वापि तस्मिन्नेव देहे भुञ्जानं वा विषयान् शब्दादीन्
-गुणान्वितं सुख-दुःख-मोहात्मकैर्गुणैरन्वितम् एवं सर्वास्व् अवस्थासु
-दर्शन-योग्यम् अप्य् एनं विमूढा
-दृष्टाद् ऋष्ट-विषय-भोग-वासना-कृष्ट-चेतस्तयात्मानात्म-विवेकायोग्या नानुपश्यन्ति
-अहो कष्टं वर्तत इत्य् अज्ञाननुक्रोशति भगवान्।  
-ये तु प्रमाण-जनित-ज्ञान-चक्षुषो
-विवेकिनस्त एव पश्यन्ति।
+॥15.10॥ एवं देह-गतं दर्शन-योग्यम् अपि देहाद् उत्क्रामन्तं देहान्तरं गच्छन्तं पूर्वस्मात् स्थितं वापि तस्मिन्नेव देहे भुञ्जानं वा विषयान् शब्दादीन् गुणान्वितं सुख-दुःख-मोहात्मकैर्गुणैरन्वितम् एवं सर्वास्व् अवस्थासु दर्शन-योग्यम् अप्य् एनं विमूढा दृष्टाद् ऋष्ट-विषय-भोग-वासना-कृष्ट-चेतस्तयात्मानात्म-विवेकायोग्या नानुपश्यन्ति अहो कष्टं वर्तत इत्य् अज्ञाननुक्रोशति भगवान्।  
+ये तु प्रमाण-जनित-ज्ञान-चक्षुषो विवेकिनस्त एव पश्यन्ति।
 </details>
 
 <details><summary>रामरायः - १०</summary>
@@ -531,6 +533,11 @@ those having a clear vision; pasyanti, see this one.
 <details><summary>Mahadeva Sastri</summary>
 
 Him who departs, stays and enjoys, who is conjoined with guṇas, the deluded perceive not; they see, who possess the eye of knowledge.
+
+Him who thus dwells in the body, who leaves the body once acquired, who stays in the body, who perceives sound and other objects, who is always in association with guṇas, *i. e.*, whom all dispositions of mind—such as pleasure, pain delusion—invariably accompany, the deluded do not recognise. They do not see Him, though in this way He comes quite within the range of their vision, because they are deluded in various ways, their minds being forcibly attracted by the enjoyment of objects seen and unseen.[^ms_15_10_1] Ah! such is human perversity.—Thus does the Lord regret.—But those whose wisdom-eye[^ms_15_10_2] has been opened by an authoritative source of knowledge, *i.e.*, who possess the power of discrimination, do recognise Him.
+
+[^ms_15_10_1]: Though Ātman is nearest and therefore most easily perceivable, still, all do not see Him, because of their complete subservience to sense-objects.—A.
+[^ms_15_10_2]: The wisdom-eye here spoken of refers to the scriptures (śāstra), aided by reflection and reason (nyāyānugṛihīta), which form a means to knowledge.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -564,6 +571,16 @@ Him who departs, stays and enjoys, who is conjoined with guṇas, the deluded pe
 ऽपश्यन्ति ज्ञानचक्षुषःऽ इत्य् उक्तम् ।  
 किं सर्वे शास्त्रार्थ-दृशः पश्यन्तीत्यपेक्षायाम् एवम् अनेकेषु सत्सु केचिद् एव पश्यन्तीत्याह-
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+उत्क्रामन्तं देहाद्देहान्तरं गच्छन्तं तस्मिन्नेव देहे स्थितं वा विषयान्भुञ्जानं वा गुणैः सुखदुःखमोहात्मकैः सत्त्वरजस्तमोभिरन्वितं सर्वावस्थासु दर्शनयोग्यमप्येनं मूढा देहात्ममोहप्रस्ता नानुपश्यन्ति। ये तु ज्ञानचक्षुषः शास्त्राचार्योपदेशलब्धदेहात्मविवेकाः, त एव पश्यन्ति ।  
+एतदेव विवृणोति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ननु-एवं सति सर्वेपि कार्यकारणविलक्षणं आत्मानं किं न पश्यंति इत्याशंक्याह । उत्क्रामंतमिति । हे अर्जुन ! विमूढाः विशेषेण मूढाः पामराः विमूढाः बहिर्दृष्टयः जीवभूतं ममांशं नानुपश्यंति नावलोकयंति । के पश्यंति इत्यपेक्षायामाह । ज्ञानचक्षुषः ज्ञानमेव चक्षुः चक्षुरिंद्रियं येषां ते ज्ञानचक्षुषः विवेकिनः मां सर्वांतरात्मानं पश्यंति अवलोकयंति । कथंभूतं ममांशम् । उत्क्रामंतं उत्क्रामतीति उत्क्रामन् तं उत्क्रामंतं प्रारब्धकर्मणि क्षीणे सति पूर्वं शरीरं विहाय शरीरांतरं गच्छंतं अथवा स्थितं तस्थौ इति स्थितः तं स्थितं तस्मिन्नेव शरीरे तिष्ठंतं अथवा भुंजानं भुनक्तीति भुंजानः तं भुंजानं विषयान् सेवमानं अथवा गुणान्वितं गुणैः सत्त्वादिभिः अन्वितः युक्तः गुणान्वितः तं गुणान्वितं बाह्यांतःकरणैः अवगुंठितम् ।
 </details>
 </details>
 
@@ -579,14 +596,45 @@ Him who departs, stays and enjoys, who is conjoined with guṇas, the deluded pe
 
 <details><summary>जयतीर्थः</summary>
 
-॥15.10॥ उक्तमेव किमित्युच्यते इति मन्दाशङ्कानिरासार्थमुत्तरश्लोकद्वयस्य
-सङ्गतिमाह -- **तर्ही**ति। यदि जीवातिरिक्तो देहे नियामकः स्यादिति शेषः।
-उक्तानुवादेन विमूढत्वमनुपलम्भे कारणम्। न तदभाव इत्युच्यत इति भावः।
+॥15.10॥ उक्तमेव किमित्युच्यते इति मन्दाशङ्कानिरासार्थमुत्तरश्लोकद्वयस्य सङ्गतिमाह -- **तर्ही**ति। यदि जीवातिरिक्तो देहे नियामकः स्यादिति शेषः। उक्तानुवादेन विमूढत्वमनुपलम्भे कारणम्। न तदभाव इत्युच्यत इति भावः।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Departing, or standing within, or enjoying only what is excellent—Him the deluded do not perceive; those endowed with the eye of wisdom do see.
+
+V. Gunanvita: united to excellence; that which is excellent. The deluded: furnishes the reason for their not perceiving Him. (10.)
+
+A. How is it that perception does not arise in spite of the efforts made ?
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+उत्क्रामन्तं स्थितं वाऽपि भुञ्जानं वा गुणान्वितम् । विमूढा नानुपश्यन्ति पश्यन्ति ज्ञानचक्षुषः इत्यत्र उत्क्रामन्तं स्वोत्क्रमणसमये स्वैः सह उत्क्रामन्तम्, स्थितं स्वस्थितौ स्थितम्, भुञ्जानं स्वैः सह सारभागं भुञ्जानं वा, गुणान्वितम् आनन्दादिगुणान्वितम् अणिमाद्यष्टैश्वर्यसम्पन्नं वा परमात्मानं विमूढा नानुपश्यन्ति ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ उक्तमेवेति ॥ ‘विषयानुपसेवते’ इत्युक्तविषयभोजनमेव । ‘गुणान्वितं भुञ्जानम्’ इति किमुच्यत इत्यर्थः । विषयोपसेवने दुष्टविषयस्यापि भोगः स्याद् इति शङ्कानिरासार्थं पूर्वोक्तविषयसेवानुवादेन ‘भुञ्जानश्च शुभविषयमेव भुङ्क्ते, नाशुभम् ’ इति वक्तुं पुनरुक्तिरर्थवती इति विमर्शवतः सुमतेर्न पुनरुक्तिशङ्केति भावेनोक्तम्– मन्दाशङ्केति ॥
+
+केचित्तु ‘यच्चाप्युत्क्रामतीश्वरः’ इत्युक्तम् उत्क्रामन्तम् इत्यनूद्य ‘विषयानुपसेवते’ इत्युक्तम्; ‘गुणान्वितं भुञ्जानम् इत्यनूद्य च ‘नानुपश्यन्ति’ इति दर्शनाभावोऽपि विधीयत इति स्पष्टम् अपुनरुक्तिप्रतिभासात् ‘मन्दाशङ्का इत्युक्तम्’ इत्याहुः । ‘तर्हि’ इत्यत्र प्रतियोग्याह– यदीति ॥ नियामकः ‘इन्द्रियाणाम् इति शेषः । उक्तानुवादेनेति ॥ अत्रानुवादप्रकारः प्राग् दर्शितोऽस्माभिः । न तदभावः देहे जीवातिरिक्तनियामकाभावः ‘कारणम् इत्यनुषङ्गः । वस्त्व-नुपलम्भो हि वस्तुनोऽभावे, वस्तुदर्शने प्रतिबन्धकभावे वा भवति । प्रकृते च न नियामकाभावस् तदनुपलम्भहेतुः, किन्तु दर्शनप्रतिबन्धकं विमूढत्वमेवेति अनेन श्लोकेनोच्यत इत्यर्थः ॥
+
+**गीताक्षरार्थस्तु** नन्वीश्वरस्य विषयभोगाङ्गीकारे दुष्टविषयभोगोऽपि स्यात् । किञ्च यदि देहे जीवातिरिक्त इन्द्रियनियामकः स्यात् तर्ह्यसौ तथा परिदृश्येत । न दृश्यते च । अतोऽनुप-लम्भान् नास्त्येव इति शङ्काद्वयं परिहर्तुमुच्यते– उत्क्रामन्तमित्यादिना ॥ उत्क्रामन्तं जीवेन सह पूर्वदेहान्निर्गच्छन्तं स्थितं देहे जीवेन सहावस्थितं वा गुणान्वितं शुभमेव विषयं भुञ्जानं वा भगवन्तं विमूढा विशेषेणाज्ञानिनः, मिथ्याज्ञानिनश्च नानुपश्यन्ति । अनुपलम्भादभाव एव किं नेष्यते । नैवमित्युच्यते ज्ञानचक्षुषः भगवत्प्रसादायत्तापरोक्षनिश्चयाख्यचक्षुष्मन्तस्तु पश्यन्ति इति । अत्र ‘सारत्वशुचित्वादिगुणान्वितं शुभमेव विषयं भुङ्क्ते’ इत्यनेन दुष्टभोगोऽपि स्याद् इति शङ्का, ‘विमूढा नानुपश्यन्ति’ इत्यनेन विमूढत्वम् अनुपलम्भे कारणं न तदभावोऽनुपलम्भे कारणमिति सिद्ध्या ‘तर्हि किमित्यसौ न दृश्यते’ इति शङ्का च परिहृता बोद्धव्या ॥ १० ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ उक्तमेवेति ॥ ‘विषयानुपसेवते’ इत्युक्तमेव ‘भुञ्जानं वा गुणान्वितम्’ इति किमुच्यत इत्यर्थः ॥ १० ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+नन्वेवं सर्वत्र भुङ्क्ते, तर्हि तस्यानुपलब्धिबाध इत्याशङ्क्य, उत्तरश्लोकद्वयमवतारयति– तर्हीति ॥ १० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+उत्क्रामन्तं देहान्तरं गच्छन्तं पूर्वस्मात् स्थितं वाऽपि तस्मिन्नेव देहे भुञ्जानं वा शब्दादीन् विषयान् गुणान्वितं सुखदुःखमोहात्मकैः सत्त्वादिगुणकार्यैरन्वितम्। एवं सर्वास्र्ववस्थासु दर्शनयोग्यं सच्चिदानन्दघनं विमूढाः दृष्टादृष्टभोगवासनात् कषृचेतसा आत्मतत्त्वविवेकायोग्या नानुपश्यन्ति, ये तु ज्ञानचक्षुषः विवेकिनस्ते पश्यन्ति एव। तदेव विवृणोति -
 </details>
 </details>
 
@@ -613,22 +661,14 @@ Departing, or standing within, or enjoying only what is excellent—Him the delu
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥15.10॥ ननु तर्हि सङ्घाताद्भेदत एवम्भूतात्मानं किं न पश्यन्ति तत्राह --
-उत्क्रामन्तमिति। विमूढा नानुपश्यन्ति तमेनं
-सत्त्वादिगुणमयप्रकृतिपरिणामविशेषमनुष्यत्वादिसंस्थानपिण्डसंसृष्टं
-पिण्डविशेषादुत्क्रामन्तं पिण्डविशेषेऽवस्थितं वा गुणमयान् विषयान्
-भुञ्जानं वा तद्गुणसारान्वितं वा प्रकृतिमयमनुष्यत्वादिपिण्डात्माभिमानिनो
-न पश्यन्ति। ज्ञानचक्षुषस्तु
-पिण्डात्मविवेकविषयज्ञानदृष्टयस्तु,सर्वावस्थमप्येनं विविक्ताकारमेव
-पश्यन्ति।
+॥15.10॥ ननु तर्हि सङ्घाताद्भेदत एवम्भूतात्मानं किं न पश्यन्ति तत्राह -- उत्क्रामन्तमिति। विमूढा नानुपश्यन्ति तमेनं सत्त्वादिगुणमयप्रकृतिपरिणामविशेषमनुष्यत्वादिसंस्थानपिण्डसंसृष्टं पिण्डविशेषादुत्क्रामन्तं पिण्डविशेषेऽवस्थितं वा गुणमयान् विषयान् भुञ्जानं वा तद्गुणसारान्वितं वा प्रकृतिमयमनुष्यत्वादिपिण्डात्माभिमानिनो न पश्यन्ति। ज्ञानचक्षुषस्तु पिण्डात्मविवेकविषयज्ञानदृष्टयस्तु,सर्वावस्थमप्येनं विविक्ताकारमेव पश्यन्ति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥15.10॥ एवम्भूतं कथं सर्वे न पश्यन्ति तत्राह -- उत्क्रामन्तमिति।
 
-**उत्क्रामन्तं** भजन-रसानुपयुक्त-देहात् उपयुक्ताय गच्छन्तं वा विकल्पेन
-तादृग्-ईक्षणेच्छया तत्रैव **स्थितम् अपि वा भुञ्जानं** तादृग्-विषय-रसानुभावकं गुणान्वितं तद्-भोग-पटुभिर् इन्द्रियैर् युक्तं मुख्यजीवं **विमूढाः** सत्सङ्गाभावेन स्वोपभोगैक-पराक्षिप्त-दृशो **नानुपश्यन्ति** - तद्दृष्ट्वाऽपि स्वयं न पश्यन्ति।
+**उत्क्रामन्तं** भजन-रसानुपयुक्त-देहात् उपयुक्ताय गच्छन्तं वा विकल्पेन तादृग्-ईक्षणेच्छया तत्रैव **स्थितम् अपि वा भुञ्जानं** तादृग्-विषय-रसानुभावकं गुणान्वितं तद्-भोग-पटुभिर् इन्द्रियैर् युक्तं मुख्यजीवं **विमूढाः** सत्सङ्गाभावेन स्वोपभोगैक-पराक्षिप्त-दृशो **नानुपश्यन्ति** - तद्दृष्ट्वाऽपि स्वयं न पश्यन्ति।
 
 **ज्ञानचक्षुषः** सत्सङ्ग-लब्ध-स्वरूपाः **पश्यन्ति**।
 </details>
@@ -640,11 +680,46 @@ Departing, or standing within, or enjoying only what is excellent—Him the delu
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥15.10॥ ननु च कार्यकारणसंघातव्यतिरेकेणैवंभूतमात्मानं सर्वेऽपि किं न
-पश्यन्ति तत्राह **-- उत्क्रामन्तमिति।** उत्क्रामन्तं देहाद्देहान्तरं
-गच्छन्तम्। तस्मिन्नेव देहे स्थितं वा विषयान्भुञ्जानं वा
-गुणान्वितमिन्द्रियादियुक्तं जीवं विमूढा नानुपश्यन्ति नालोकयन्ति।
-ज्ञानमेव चक्षुर्येषां ते विवेकिनः पश्यन्ति।
+॥15.10॥ ननु च कार्यकारणसंघातव्यतिरेकेणैवंभूतमात्मानं सर्वेऽपि किं न पश्यन्ति तत्राह **-- उत्क्रामन्तमिति।** उत्क्रामन्तं देहाद्देहान्तरं गच्छन्तम्। तस्मिन्नेव देहे स्थितं वा विषयान्भुञ्जानं वा गुणान्वितमिन्द्रियादियुक्तं जीवं विमूढा नानुपश्यन्ति नालोकयन्ति। ज्ञानमेव चक्षुर्येषां ते विवेकिनः पश्यन्ति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/15_puruShottama-yogaH/10_utkrAmantaM_sthit.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+ननु यमाद् देहान् निष्क्रामति यस्मिन् देहे वा तिष्ठति तत्र स्थित्वा वा यथा भोगान् भुङ्क्ते इत्य् एवं विशेषं नोपलभामहे । तत्राह उत्क्रामन्तं देहान्न् निष्क्रामन्तम्, स्थितं देहान्तरे वर्तमानं च विषयान् भुञ्जानं च गुणान्वितम् इन्दिर्यादि-सहितं विमूढा अविवेकिनः ज्ञान-चक्षुषो विवेकिनः ॥१०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं शरीरस्थत्वेनानुभवयोग्यम् अविवेकिनस् तम् आत्मानं नानुभवन्तीत्य् आह उद् इति । शरीराद् उत्क्रामन्तं तत्रैव स्थितं वा स्थित्वा विषयान् भुञ्जानं वा गुणान्वितं सुख-दुःख-मोहैर् इन्दिर्यादिभिर् वान्वितं युक्तम् अनुभव-योग्यम् अप्य् आत्मानं विमूढाश् चिरन्तन-ज्ञान-चक्षुषो विवेक-ज्ञान-नेत्रास् तु तं पश्यन्ति । शरीरादि-विविक्तम् अनुभवन्ति ॥१०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/15_puruShottama-yogaH/10_utkrAmantaM_sthit.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं देहे वर्तमानमपि सर्वविषयभोक्तारमपि जीवं केचिदेव पश्यन्ति, नतु सर्वे इत्याहौत्क्रामन्तमिति । उत्क्रामन्तं देहाद्देहान्तरं गच्छन्तं स्थितं वापि तस्मिन्नेव देहे शब्दादीन्विषयान्भुञ्जानं वा गुणान्वितं सत्त्वादिगुणपरिणामविशेषदेवमनुष्याद्याकारसंयुक्तं विमूढा आत्मानात्मविवेकानर्हा नानुपश्यन्ति देहादिविलक्षणं न विजानन्ति । देवमनुष्यादिदेहरूपमेवात्मानं जानन्ति । शास्त्राचार्योपलब्धं ज्ञानमेव चक्षुर्येषां ते ज्ञानचक्षुषस्ते तु देहेन्द्रियादिविविक्ताकारं पूर्वोक्तं ज्योतीरूपमेव पश्यन्ति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अयं जीवात्मा कथमिदं शरीरं परित्यज्यान्यत्र गच्छति ? शरीरे कथं वर्तते ? शब्दादिविषयान् कथमनुभवति ? कथं गुणबद्धो व्यवहरति ? एतानंशान् अज्ञानिनो न जानन्ति । तत्त्वज्ञानिन एव तत्सर्वं ज्ञातुं प्रभवंति । अयमेवाशयोऽत्र निर्दिश्यते । उत्क्रामन्तं शरीरं परित्यज्यान्यत्र गच्छन्तं शरीरे विद्यमान्ं भुञ्जानं शब्दादिविषयाननुभवन्तं वा गुणान्वितं वा गुणैः सत्त्वादिभिः समन्वितं वा एनमात्मानं विमूढा अज्ञानिनो नानुपश्यन्ति न जानन्त्येव ।  
+ये पुनर्ज्ञानचक्षुषो ज्ञानिनस्त एव पश्यन्ति जीवस्य व्यवहारं
+
+प्रस्थानं चास्मिन् संसारवृक्षे । तथा च जीवात्मा अतिसूक्ष्मो दुर्दर्श इत्यर्थः । सः कथमस्मिन् वृक्षे निवसति व्यवहरति भुनक्ति ? एते अंशाः विचित्रा एव वर्तन्ते । तस्य देहाद्देहान्तरगमनन्त्वतिविचित्रमेव । तदेव यो जानाति स एव विद्वान् नित्यसुखी निरामयश्च संपद्यते ॥ १० ॥
+</details>
 
 </details>
 
@@ -680,21 +755,42 @@ Departing, or standing within, or enjoying only what is excellent—Him the delu
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-15.10 उत्क्रामन्तम् departing; स्थितम् staying; वा or; अपि also;
-भुञ्जानम् enjoying; वा or; गुणान्वितम् united with the Gunas; विमूढाः
-the deluded; न not; अनुपश्यन्ति do see (Him); पश्यन्ति behold (Him);
-ज्ञानचक्षुषः those who possess the eye of knowledge.Commentary Though the Self is nearest and comes most easily within their field of vision or consciousness; the ignorant and the deluded are not able to behold Him; because they are swayed by the alities of Nature their minds constantly run towards the sensual objects and are saturated with passion they identify the Self with the body their vision is engrossed in external forms. But those who are endowed with the inner eye of intuition do behold Him.Yama said to Nachiketas The selfexistent Brahma created the senses with outgoing tendencies therefore man beholds the external universe and not the internal Self. He aded But some wise men with their senses turned away from the objects; desirous of immortality;
-turn their gaze inwards and behold the Self within (seated in their heart). (Katha Upanishad IV.1)Those who possess the inner eye of knowledge behold that the Self is entirely distinct from the body. They realise the Selfs separate existence from the body and know that the body moves and acts on account of Its presence therein; just as the iron moves and acts in the presence of the magnet.
+15.10 उत्क्रामन्तम् departing; स्थितम् staying; वा or; अपि also; भुञ्जानम् enjoying; वा or; गुणान्वितम् united with the Gunas; विमूढाः the deluded; न not; अनुपश्यन्ति do see (Him); पश्यन्ति behold (Him); ज्ञानचक्षुषः those who possess the eye of knowledge.Commentary Though the Self is nearest and comes most easily within their field of vision or consciousness; the ignorant and the deluded are not able to behold Him; because they are swayed by the alities of Nature their minds constantly run towards the sensual objects and are saturated with passion they identify the Self with the body their vision is engrossed in external forms. But those who are endowed with the inner eye of intuition do behold Him.Yama said to Nachiketas The selfexistent Brahma created the senses with outgoing tendencies therefore man beholds the external universe and not the internal Self. He aded But some wise men with their senses turned away from the objects; desirous of immortality; turn their gaze inwards and behold the Self within (seated in their heart). (Katha Upanishad IV.1)Those who possess the inner eye of knowledge behold that the Self is entirely distinct from the body. They realise the Selfs separate existence from the body and know that the body moves and acts on account of Its presence therein; just as the iron moves and acts in the presence of the magnet.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The deluded do not see him departing (from this body) or residing (in it) or experiencing (objects), being associated with the senses; but they who have the eye of knowledge see him.
+
+Do not all see such a self as different from the body and organs? It is being answered. The deluded etc. The deluded do not see, perceive the individual soul departing, going from one body to another, or residing in that body or experiencing (enjoying) the sense-objects, being associated with the Guṇas, being endowed with the senses. They whose knowledge is their eye, i.e., the discriminative, see him.
 </details>
 
 <details><summary>Telang</summary>
 
 Those who are deluded do not see (him) remaining in or quitting (a body), enjoying or joined to the qualities; they see, who have eyes of knowledge. Devotees making efforts perceive him abiding within their selfs. But those whose selfs have not been refined, and who have no discernment, do not perceive him even (after) making efforts.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Him while transmigrating from one body to another, or residing (in the same) or experiencing, or when united with the Gunas,—the deluded do not see; but those who have the eye of wisdom behold Him.
+
+> *Note:* Though Atman is nearest and comes most easily within the range of their consciousness in a variety of functions, still all do not see Him, because of their complete subservience to sense-objects.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The deluded do not perceive (Him) when He departeth or stayeth or enjoyeth, swayed by thequalities[^303]; the wisdom-eyed perceive.(10)
+
+[^303]: "*Gunas."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The deluded do not perceive Him when He
+
+departeth or stayeth, or enjoyeth, swayed by the qualities; the wisdom-eyed perceive.(10)
+
+** उत्क्रामंतं** departing; **स्थितं** staying; **वा** or; **अपि** also **भुंजानं** enjoying; **वा** or; **गुणान्वितम् = गुणैः अन्वितं** by the qualities, accompanied; **विमूढाः** the deluded; **न** not; **अनुपश्यंति** perceive; **पश्यंति** see; **ज्ञानचक्षुषः = ज्ञानं चक्षुः येषां ते** wisdom, eyes, whose, they.
 </details>
 </details>
 
@@ -705,170 +801,44 @@ Those who are deluded do not see (him) remaining in or quitting (a body), enjoyi
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।15.10।। शरीरको छोड़कर जाते हुए या दूसरे शरीरमें स्थित हुए अथवा विषयोंको
-भोगते हुए भी गुणोंसे युक्त जीवात्माके स्वरूपको मूढ़ मनुष्य नहीं जानते,
-ज्ञानरूपी नेत्रोंवाले ज्ञानी मनुष्य ही जानते हैं।
+॥15.10॥ शरीरको छोड़कर जाते हुए या दूसरे शरीरमें स्थित हुए अथवा विषयोंको भोगते हुए भी गुणोंसे युक्त जीवात्माके स्वरूपको मूढ़ मनुष्य नहीं जानते, ज्ञानरूपी नेत्रोंवाले ज्ञानी मनुष्य ही जानते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।15.10।।***व्याख्या --***  **उत्क्रामन्तम् --** स्थूलशरीरको छोड़ते
-समय जीव सूक्ष्म और कारणशरीरको साथ लेकर प्रस्थान करता है। इसी क्रियाको
-यहाँ **उत्क्रामन्तम्** पदसे कहा है। जबतक हृदयमें धड़कन रहती है; तबतक
-जीवका प्रस्थान नहीं माना जाता। हृदयकी धड़कन बंद हो जानेके बाद भी जीव कुछ
-समयतक रह सकता है। वास्तवमें अचल होनेसे शुद्ध चेतनतत्त्वका आवागमन नहीं
-होता। प्राणोंका ही आवागमन होता है। परन्तु सूक्ष्म और कारणशरीरसे सम्बन्ध
-रहनेके कारण जीवका आवागमन कहा जाता है। आठवें श्लोकमें ईश्वर बने जीवात्माके
-विषयमें आये **उत्क्रामति** पदको यहाँ **उत्क्रामन्तम्** पदसे कहा गया
-है।**स्थितं वा --** जिस प्रकार कैमरेपर वस्तुका जैसा प्रतिबिम्ब पड़ता है;
-उसका वैसा ही चित्र अङ्कित हो जाता है। इसी प्रकार मृत्युके समय
-अन्तःकरणमें जिस भावका चिन्तन होता है; उसी आकारका सूक्ष्मशरीर बन जाता है।
-जैसे कैमरेपर पड़े प्रतिबिम्बके अनुसार चित्रके तैयार होनेमें समय लगता है;
-ऐसे ही अन्तकालीन चिन्तनके अनुसार भावी स्थूलशरीरके बननेमें (शरीरके अनुसार
-कम या अधिक) समय लगता है। आठवें श्लोकमें जिसका **यदवाप्नोति** पदसे वर्णन
-हुआ है; उसीको यहाँ **स्थितम्** पदसे कहा गया है।**अपि भुञ्जानं वा --**
-मनुष्य जब विषयोंको भोगता है; तब अपनेको बड़ा सावधान मानता है और
-विषयसेवनमें सावधान रहता भी है। विषयी मनुष्य शब्द; स्पर्श; रूप; रस; और
-गन्ध -- इनमेंसे एकएक विषयको अच्छी तरह जानता है। अपनी जानकारीसे एकएक
-विषयको भी बड़ी स्पष्टतासे वर्णन करता है। इतनी सावधानी रखनेपर भी वह मूढ़
-(अज्ञानी) ही है क्योंकि विषयोंके प्रति यह सावधानी किसी कामकी नहीं है;
-प्रत्युत मरनेपर नरकों और नीच योनियोमें ले जानेवाली है। परमात्मा; जीवात्मा
-और संसार -- इन तीनोंके विषयमें शास्त्रों और दार्शनिकोंके अनेक मतभेद हैं
-परन्तु जीवात्मा संसारके सम्बन्धसे महान् दुःख पाता है और परमात्माके
-सम्बन्धसे महान् सुख पाता है -- इसमें सभी शास्त्र और दार्शनिक एकमत
-हैं। संसार एक क्षण भी स्थिर नहीं रहता -- यह अकाट्य नियम है। संसार
-क्षणभङ्गुर है -- यह बात कहते; सुनते और पढ़ते हुए भी मूढ़ मनुष्य संसारको
-स्थिर मानते हैं। भोगसामग्री; भोक्ता और भोगरूप क्रिया -- इन सबको स्थायी
-माने बिना भोग हो ही नहीं सकता। भोगी मनुष्यकी बुद्धि इतनी मूढ़ हो जाती है
-कि वह इन भोगोंसे बढ़कर कुछ है ही नहीं -- ऐसा दृढ़ निश्चय कर लेता है
-(गीता 16। 11)। इसलिये ऐसे मनुष्योंके ज्ञाननेत्र बंद ही रहते हैं। वे
-मौतको निश्चित जानते हुए भी भोग भोगनेके लिये (मरनेवालोंके लोकमें रहते हुए
-भी) सदा जीते रहनेकी इच्छा रखते हैं।**अपि** पदका भाव है कि जीवात्मा जिस
-समय स्थूलशरीरसे निकलकर (सूक्ष्म और कारणशरीरसहित) जाता है; दूसरे शरीरको
-प्राप्त होता है तथा विषयोंका उपभोग करता है -- इन तीनों ही अवस्थाओंमें
-गुणोंमेंसे लिप्त दीखनेपर भी वास्तवमें वह स्वयं निर्लिप्त ही रहता है।
-वास्तविक स्वरूपमें न उत्क्रमण है; न, स्थिति है और न भोक्तापन ही है। पिछले
-श्लोकके **विषयानुपसेवते** पदको ही यहाँ **भुञ्जानम्** पदसे कहा गया
-है।**गुणान्वितम् --** यहाँ **गुणान्वितम्** पदका तात्पर्य यह है कि
-गुणोंसे सम्बन्ध मानते रहनेके कारण ही जीवात्मामें उत्क्रमण; स्थिति और भोग
--- ये तीनों क्रियाएँ प्रतीत होती हैं। वास्तवमें आत्माका गुणोंसे सम्बन्ध
-है ही नहीं। भूलसे ही इसने अपना सम्बन्ध गुणोंसे मान रखा है; जिसके कारण
-इसे बारम्बार ऊँचनीच योनियोंमें जाना पड़ता है। गुणोंसे सम्बन्ध जोड़कर
-जीवात्मा संसारसे सुख चाहता है -- यह उसकी भूल है। सुख लेनेके लिये शरीर भी
-अपना नहीं है; फिर अन्यकी तो बात ही क्या हैमनुष्य मानो किसीनकिसी प्रकारसे
-संसारमें ही फँसना चाहता है व्याख्यान देनेवाला व्यक्ति श्रोताओंको अपना
-मानने लग जाता है। किसीका भाईबहन न हो; तो वह धर्मका भाईबहन बना लेता है।
-किसीका पुत्र न हो; तो वह दूसरेका बालक गोद ले लेता है। इस तरह नयेनये
-सम्बन्ध जोड़कर मनुष्य चाहता तो सुख है; पर पाता दुःख ही है। इसी बातको
-भगवान् कह रहे हैं कि जीव स्वरूपसे गुणातीत होते हुए भी गुणों(देश; काल;
-व्यक्ति; वस्तु) से सम्बन्ध जोड़कर उनसे बँध जाता है। इसी अध्यायके सातवें
-श्लोकमें आये **प्रकृतिस्थानि** पदको ही यहाँ **गुणान्वितम्** पदसे कहा गया
-है।  
+॥15.10॥***व्याख्या --***  **उत्क्रामन्तम् --** स्थूलशरीरको छोड़ते समय जीव सूक्ष्म और कारणशरीरको साथ लेकर प्रस्थान करता है। इसी क्रियाको यहाँ **उत्क्रामन्तम्** पदसे कहा है। जबतक हृदयमें धड़कन रहती है; तबतक जीवका प्रस्थान नहीं माना जाता। हृदयकी धड़कन बंद हो जानेके बाद भी जीव कुछ समयतक रह सकता है। वास्तवमें अचल होनेसे शुद्ध चेतनतत्त्वका आवागमन नहीं होता। प्राणोंका ही आवागमन होता है। परन्तु सूक्ष्म और कारणशरीरसे सम्बन्ध रहनेके कारण जीवका आवागमन कहा जाता है। आठवें श्लोकमें ईश्वर बने जीवात्माके विषयमें आये **उत्क्रामति** पदको यहाँ **उत्क्रामन्तम्** पदसे कहा गया है।**स्थितं वा --** जिस प्रकार कैमरेपर वस्तुका जैसा प्रतिबिम्ब पड़ता है; उसका वैसा ही चित्र अङ्कित हो जाता है। इसी प्रकार मृत्युके समय अन्तःकरणमें जिस भावका चिन्तन होता है; उसी आकारका सूक्ष्मशरीर बन जाता है। जैसे कैमरेपर पड़े प्रतिबिम्बके अनुसार चित्रके तैयार होनेमें समय लगता है; ऐसे ही अन्तकालीन चिन्तनके अनुसार भावी स्थूलशरीरके बननेमें (शरीरके अनुसार कम या अधिक) समय लगता है। आठवें श्लोकमें जिसका **यदवाप्नोति** पदसे वर्णन हुआ है; उसीको यहाँ **स्थितम्** पदसे कहा गया है।**अपि भुञ्जानं वा --** मनुष्य जब विषयोंको भोगता है; तब अपनेको बड़ा सावधान मानता है और विषयसेवनमें सावधान रहता भी है। विषयी मनुष्य शब्द; स्पर्श; रूप; रस; और गन्ध -- इनमेंसे एकएक विषयको अच्छी तरह जानता है। अपनी जानकारीसे एकएक विषयको भी बड़ी स्पष्टतासे वर्णन करता है। इतनी सावधानी रखनेपर भी वह मूढ़ (अज्ञानी) ही है क्योंकि विषयोंके प्रति यह सावधानी किसी कामकी नहीं है; प्रत्युत मरनेपर नरकों और नीच योनियोमें ले जानेवाली है। परमात्मा; जीवात्मा और संसार -- इन तीनोंके विषयमें शास्त्रों और दार्शनिकोंके अनेक मतभेद हैं परन्तु जीवात्मा संसारके सम्बन्धसे महान् दुःख पाता है और परमात्माके सम्बन्धसे महान् सुख पाता है -- इसमें सभी शास्त्र और दार्शनिक एकमत हैं। संसार एक क्षण भी स्थिर नहीं रहता -- यह अकाट्य नियम है। संसार क्षणभङ्गुर है -- यह बात कहते; सुनते और पढ़ते हुए भी मूढ़ मनुष्य संसारको स्थिर मानते हैं। भोगसामग्री; भोक्ता और भोगरूप क्रिया -- इन सबको स्थायी माने बिना भोग हो ही नहीं सकता। भोगी मनुष्यकी बुद्धि इतनी मूढ़ हो जाती है कि वह इन भोगोंसे बढ़कर कुछ है ही नहीं -- ऐसा दृढ़ निश्चय कर लेता है (गीता 16। 11)। इसलिये ऐसे मनुष्योंके ज्ञाननेत्र बंद ही रहते हैं। वे मौतको निश्चित जानते हुए भी भोग भोगनेके लिये (मरनेवालोंके लोकमें रहते हुए भी) सदा जीते रहनेकी इच्छा रखते हैं।**अपि** पदका भाव है कि जीवात्मा जिस समय स्थूलशरीरसे निकलकर (सूक्ष्म और कारणशरीरसहित) जाता है; दूसरे शरीरको प्राप्त होता है तथा विषयोंका उपभोग करता है -- इन तीनों ही अवस्थाओंमें गुणोंमेंसे लिप्त दीखनेपर भी वास्तवमें वह स्वयं निर्लिप्त ही रहता है। वास्तविक स्वरूपमें न उत्क्रमण है; न, स्थिति है और न भोक्तापन ही है। पिछले श्लोकके **विषयानुपसेवते** पदको ही यहाँ **भुञ्जानम्** पदसे कहा गया है।**गुणान्वितम् --** यहाँ **गुणान्वितम्** पदका तात्पर्य यह है कि गुणोंसे सम्बन्ध मानते रहनेके कारण ही जीवात्मामें उत्क्रमण; स्थिति और भोग -- ये तीनों क्रियाएँ प्रतीत होती हैं। वास्तवमें आत्माका गुणोंसे सम्बन्ध है ही नहीं। भूलसे ही इसने अपना सम्बन्ध गुणोंसे मान रखा है; जिसके कारण इसे बारम्बार ऊँचनीच योनियोंमें जाना पड़ता है। गुणोंसे सम्बन्ध जोड़कर जीवात्मा संसारसे सुख चाहता है -- यह उसकी भूल है। सुख लेनेके लिये शरीर भी अपना नहीं है; फिर अन्यकी तो बात ही क्या हैमनुष्य मानो किसीनकिसी प्रकारसे संसारमें ही फँसना चाहता है व्याख्यान देनेवाला व्यक्ति श्रोताओंको अपना मानने लग जाता है। किसीका भाईबहन न हो; तो वह धर्मका भाईबहन बना लेता है। किसीका पुत्र न हो; तो वह दूसरेका बालक गोद ले लेता है। इस तरह नयेनये सम्बन्ध जोड़कर मनुष्य चाहता तो सुख है; पर पाता दुःख ही है। इसी बातको भगवान् कह रहे हैं कि जीव स्वरूपसे गुणातीत होते हुए भी गुणों(देश; काल; व्यक्ति; वस्तु) से सम्बन्ध जोड़कर उनसे बँध जाता है। इसी अध्यायके सातवें श्लोकमें आये **प्रकृतिस्थानि** पदको ही यहाँ **गुणान्वितम्** पदसे कहा गया है।  
   
 **मार्मिक बात**  
   
-जबतक मनुष्यका प्रकृति अथवा उसके कार्य -- गुणोंसे किञ्चिन्मात्र भी
-सम्बन्ध रहता है; तबतक गुणोंके अधीन होकर उसे कर्म करनेके लिये बाध्य होना
-पड़ता है (गीता 3। 5)। चेतन होकर गुणोंके अधीन रहना अर्थात् जडकी
-परतन्त्रता स्वीकार करना व्यभिचारदोष है। प्रकृति अथवा गुणोंसे सर्वथ मुक्त
-होनेपर जो स्वाधीनताका अनुभव होता है; उसमें भी साधक जबतक (अहङ्की गन्ध
-रहनेके कारण) रस लेता है; तबतक व्यभिचारदोष रहता ही है। रस न लेनेसे जब वह
-व्यभिचारदोष मिट जाता है; तब अपने प्रेमास्पद भगवान्के प्रति स्वतः प्रियता
-जाग्रत् होती है। फिर प्रेमहीप्रेम रह जाता है; जो उत्तरोत्तर वृद्धिको
-प्राप्त होता रहता है। इस प्रेमको प्राप्त करना ही जीवका अन्तिम लक्ष्य है।
-इस प्रेमकी प्राप्तिमें ही पूर्णता है। भगवान् भी भक्तको अपना अलौकिक प्रेम
-देकर ही राजी होते हैं और ऐसे प्रेमी भक्तको योगियोंमें सर्वश्रेष्ठ योगी
-मानते हैं (गीता 6। 47)। गुणातीत होनेमें तो (स्वयंका विवेक सहायक होनेके
-कारण) अपने साधनका सम्बन्ध रहता है; पर गुणातीत होनेके बाद प्रेमकी
-प्राप्ति होनेमें भगवान्की कृपाका ही सम्बन्ध रहता है।  
+जबतक मनुष्यका प्रकृति अथवा उसके कार्य -- गुणोंसे किञ्चिन्मात्र भी सम्बन्ध रहता है; तबतक गुणोंके अधीन होकर उसे कर्म करनेके लिये बाध्य होना पड़ता है (गीता 3। 5)। चेतन होकर गुणोंके अधीन रहना अर्थात् जडकी परतन्त्रता स्वीकार करना व्यभिचारदोष है। प्रकृति अथवा गुणोंसे सर्वथ मुक्त होनेपर जो स्वाधीनताका अनुभव होता है; उसमें भी साधक जबतक (अहङ्की गन्ध रहनेके कारण) रस लेता है; तबतक व्यभिचारदोष रहता ही है। रस न लेनेसे जब वह व्यभिचारदोष मिट जाता है; तब अपने प्रेमास्पद भगवान्के प्रति स्वतः प्रियता जाग्रत् होती है। फिर प्रेमहीप्रेम रह जाता है; जो उत्तरोत्तर वृद्धिको प्राप्त होता रहता है। इस प्रेमको प्राप्त करना ही जीवका अन्तिम लक्ष्य है। इस प्रेमकी प्राप्तिमें ही पूर्णता है। भगवान् भी भक्तको अपना अलौकिक प्रेम देकर ही राजी होते हैं और ऐसे प्रेमी भक्तको योगियोंमें सर्वश्रेष्ठ योगी मानते हैं (गीता 6। 47)। गुणातीत होनेमें तो (स्वयंका विवेक सहायक होनेके कारण) अपने साधनका सम्बन्ध रहता है; पर गुणातीत होनेके बाद प्रेमकी प्राप्ति होनेमें भगवान्की कृपाका ही सम्बन्ध रहता है।  
   
-**विमूढा नानुपश्यन्ति --** जैसे भिन्नभिन्न प्रकारके कार्य करनेपर भी हम
-वही रहते हैं; ऐसे ही गुणोंसे युक्त होकर शरीरको छोड़ते; अन्य शरीरको
-प्राप्त होते तथा भोग भोगते समय भी स्वयं (आत्मा) वही रहता है। तात्पर्य यह
-है कि परिवर्तन क्रियाओंमें होता है; स्वयं में नहीं। परन्तु जो भिन्नभिन्न
-क्रियाओंके साथ मिलकर स्वयं को भी भिन्नभिन्न देखने लगता है (3। 27); ऐसे
-अज्ञानी (तत्त्वको न जाननेवाले) मनुष्यके लिये यहाँ **विमूढा
-नानुपश्यन्ति** पद दिये गये हैं।  
+**विमूढा नानुपश्यन्ति --** जैसे भिन्नभिन्न प्रकारके कार्य करनेपर भी हम वही रहते हैं; ऐसे ही गुणोंसे युक्त होकर शरीरको छोड़ते; अन्य शरीरको प्राप्त होते तथा भोग भोगते समय भी स्वयं (आत्मा) वही रहता है। तात्पर्य यह है कि परिवर्तन क्रियाओंमें होता है; स्वयं में नहीं। परन्तु जो भिन्नभिन्न क्रियाओंके साथ मिलकर स्वयं को भी भिन्नभिन्न देखने लगता है (3। 27); ऐसे अज्ञानी (तत्त्वको न जाननेवाले) मनुष्यके लिये यहाँ **विमूढा नानुपश्यन्ति** पद दिये गये हैं।  
   
-मूढ़लोग भोग और संग्रहमें इतने आसक्त रहते हैं कि शरीरादि पदार्थ नित्य
-रहनेवाले नहीं हैं -- यह बात सोचते ही नहीं। भोग भोगनेका क्या परिणाम होगा
-उस ओर वे देखते ही नहीं। भगवान्ने गीताके सत्रहवें अध्यायमें जहाँ
-सात्त्विक; राजस और तामस पुरुषोंको प्रिय लगनेवाले आहारोंका वर्णन किया है;
-वहाँ सात्त्विक आहारके परिणामका वर्णन पहले किया गया है राजस आहारके
-परिणामका वर्णन अन्तमें किया गया है और तामस आहारके परिणामका वर्णन ही नहीं
-किया गया है (गीता 17। 8 -- 10)। इसका कारण यह है कि सात्त्विक मनुष्य कर्म
-करनेसे पहले उसके परिणाम(फल) पर दृष्टि रखता है राजस मनुष्य पहले सहसा काम
-कर बैठता है; फिर परिणाम चाहे जैसा आये परन्तु तामस मनुष्य तो परिणामकी तरफ
-दृष्टि ही नहीं डालता। इसी प्रकार यहाँ भी **विमूढा नानुपश्यन्ति** पद देकर
-भगवान् मानो यह कहते हैं कि मोहग्रस्त मनुष्य तामस ही हैं क्योंकि मोह
-तमोगुणका कार्य है। वे विषयोंका सेवन करते समय परिणामपर विचार ही नहीं
-करते। केवल भोग भोगने और संग्रह करनेमें ही लगे रहते हैं। ऐसे मनुष्योंका
-ज्ञान तमोगुणसे ढका रहता है। इस कारण वे शरीर और आत्माके भेदको नहीं जान
-सकते।**पश्यन्ति ज्ञानचक्षुषः --** प्राणी; पदार्थ; घटना; परिस्थिति -- कोई
-भी स्थिर नहीं है अर्थात् दृश्यमात्र निरन्तर अदर्शनमें जा रहा है -- ऐसा
-प्रत्यक्ष अनुभव होना ही ज्ञानरूप चक्षुओंसे देखना है। परिवर्तनकी ओर
-दृष्टि होनेसे अपरिवर्तनशील तत्त्वमें स्थिति स्वतः होती है क्योंकि नित्य
-परिवर्तनशील पदार्थका अनुभव अपरिवर्तनशील तत्त्वको ही होता है। यहाँ ऐसा
-नहीं समझना चाहिये कि ज्ञानी मनुष्यका भी स्थूलशऱीरसे निकलकर दूसरे शरीरको
-प्राप्त होना तथा भोग भोगना होता है। ज्ञानी मनुष्यका स्थूलशरीर तो छूटेगा
-ही; पर दूसरे शरीरको प्राप्त करना तथा रागबुद्धिसे विषयोंका सेवन करना उसके
-द्वारा नहीं होते। दूसरे अध्यायके तेरहवें श्लोकमें भगवान्ने कहा है कि
-जैसे जीवात्माकी इस देहमें बालकपन; जवानी और वृद्धावस्था होती है; ऐसे ही
-अन्य शरीरकी प्राप्ति होती है; परन्तु उस विषयमें ज्ञानी मनुष्य मोहित अथवा
-विकारको प्राप्त नहीं होता। कारण यह है कि वह ज्ञानी मनुष्य ज्ञानरूप
-नेत्रोंके द्वारा यह देखता है कि जन्ममृत्यु आदि सब क्रियाएँ या विकार
-परिवर्तनशील शरीरमें ही हैं; अपरिवर्तनशील स्वरूपमें नहीं। स्वरूप इन
-विकारोंसे सब समय सर्वथा निर्लिप्त रहता है। शरीरको अपना मानने तथा उससे
-सुख लेनेकी आशा रखनेसे ही विमूढ़ मनुष्योंको तादात्म्यके कारण ये विकार
-स्वयंमें होते प्रतीत होते हैं। विमूढ़ मनुष्य आत्माको गुणोंसे युक्त देखते
-हैं और ज्ञाननेत्रोंवाले मनुष्य आत्माको गुणोंसे रहित -- वास्तविक रूपसे
-देखते हैं।  
+मूढ़लोग भोग और संग्रहमें इतने आसक्त रहते हैं कि शरीरादि पदार्थ नित्य रहनेवाले नहीं हैं -- यह बात सोचते ही नहीं। भोग भोगनेका क्या परिणाम होगा उस ओर वे देखते ही नहीं। भगवान्ने गीताके सत्रहवें अध्यायमें जहाँ सात्त्विक; राजस और तामस पुरुषोंको प्रिय लगनेवाले आहारोंका वर्णन किया है; वहाँ सात्त्विक आहारके परिणामका वर्णन पहले किया गया है राजस आहारके परिणामका वर्णन अन्तमें किया गया है और तामस आहारके परिणामका वर्णन ही नहीं किया गया है (गीता 17। 8 -- 10)। इसका कारण यह है कि सात्त्विक मनुष्य कर्म करनेसे पहले उसके परिणाम(फल) पर दृष्टि रखता है राजस मनुष्य पहले सहसा काम कर बैठता है; फिर परिणाम चाहे जैसा आये परन्तु तामस मनुष्य तो परिणामकी तरफ दृष्टि ही नहीं डालता। इसी प्रकार यहाँ भी **विमूढा नानुपश्यन्ति** पद देकर भगवान् मानो यह कहते हैं कि मोहग्रस्त मनुष्य तामस ही हैं क्योंकि मोह तमोगुणका कार्य है। वे विषयोंका सेवन करते समय परिणामपर विचार ही नहीं करते। केवल भोग भोगने और संग्रह करनेमें ही लगे रहते हैं। ऐसे मनुष्योंका ज्ञान तमोगुणसे ढका रहता है। इस कारण वे शरीर और आत्माके भेदको नहीं जान सकते।**पश्यन्ति ज्ञानचक्षुषः --** प्राणी; पदार्थ; घटना; परिस्थिति -- कोई भी स्थिर नहीं है अर्थात् दृश्यमात्र निरन्तर अदर्शनमें जा रहा है -- ऐसा प्रत्यक्ष अनुभव होना ही ज्ञानरूप चक्षुओंसे देखना है। परिवर्तनकी ओर दृष्टि होनेसे अपरिवर्तनशील तत्त्वमें स्थिति स्वतः होती है क्योंकि नित्य परिवर्तनशील पदार्थका अनुभव अपरिवर्तनशील तत्त्वको ही होता है। यहाँ ऐसा नहीं समझना चाहिये कि ज्ञानी मनुष्यका भी स्थूलशऱीरसे निकलकर दूसरे शरीरको प्राप्त होना तथा भोग भोगना होता है। ज्ञानी मनुष्यका स्थूलशरीर तो छूटेगा ही; पर दूसरे शरीरको प्राप्त करना तथा रागबुद्धिसे विषयोंका सेवन करना उसके द्वारा नहीं होते। दूसरे अध्यायके तेरहवें श्लोकमें भगवान्ने कहा है कि जैसे जीवात्माकी इस देहमें बालकपन; जवानी और वृद्धावस्था होती है; ऐसे ही अन्य शरीरकी प्राप्ति होती है; परन्तु उस विषयमें ज्ञानी मनुष्य मोहित अथवा विकारको प्राप्त नहीं होता। कारण यह है कि वह ज्ञानी मनुष्य ज्ञानरूप नेत्रोंके द्वारा यह देखता है कि जन्ममृत्यु आदि सब क्रियाएँ या विकार परिवर्तनशील शरीरमें ही हैं; अपरिवर्तनशील स्वरूपमें नहीं। स्वरूप इन विकारोंसे सब समय सर्वथा निर्लिप्त रहता है। शरीरको अपना मानने तथा उससे सुख लेनेकी आशा रखनेसे ही विमूढ़ मनुष्योंको तादात्म्यके कारण ये विकार स्वयंमें होते प्रतीत होते हैं। विमूढ़ मनुष्य आत्माको गुणोंसे युक्त देखते हैं और ज्ञाननेत्रोंवाले मनुष्य आत्माको गुणोंसे रहित -- वास्तविक रूपसे देखते हैं।  
   
-***सम्बन्ध --***  पूर्वश्लोकमें वर्णित तत्त्वको जो पुरुष यत्न करनेपर
-जानते हैं; उनमें क्या विशेषता है और जो यत्न करनेपर भी नहीं जानते; उनमें
-क्या कमी है -- इसको आगेके श्लोकमें बताते हैं।
+***सम्बन्ध --***  पूर्वश्लोकमें वर्णित तत्त्वको जो पुरुष यत्न करनेपर जानते हैं; उनमें क्या विशेषता है और जो यत्न करनेपर भी नहीं जानते; उनमें क्या कमी है -- इसको आगेके श्लोकमें बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।15.10।। यह एक सर्वत्र अनुभव सत्य है कि सामान्य बुद्धि का पुरुष यद्यपि
-वस्तु को देखता है; तथापि उसे पूर्ण तथा यथार्थ रूप से समझ नहीं पाता है।
-वस्तु का वास्तविक ज्ञान केवल उस विषय के ज्ञानियों को ही उपलब्ध होता
-है। प्रत्येक व्यक्ति किसी साहित्यिक रचना को पढ़ सकता है; परन्तु एक
-भाषाविद् पुरुष ही उस रचनाकार की दृष्टि को यथार्थत समझकर उसका पूर्ण आनन्द
-अनुभव कर सकता है। एक जौहरी ही मणियों के गुणस्तर और वास्तविक मूल्य को आंक
-सकता है। अन्य लोग केवल देख ही सकते हैं। सभी लोग संगीत सुन सकते हैं;
-किन्तु एक कुशल संगीतज्ञ ही किसी सर्वोत्कृष्ट गायन की शास्त्रीय सूक्ष्मता
-एवं सुन्दरता का आनन्द उठा सकता है। इसी प्रकार; इसी चैतन्य आत्मा की
-उपस्थिति से ही हम विषय; भावनाओं और विचारों का अनुभव करते हैं; परन्तु
-केवल आत्मज्ञानी पुरुष ही इसे पहचानते हैं और स्वयं आत्मस्वरूप बनकर जीते
-हैं। आत्मा तो नित्य विद्यमान है। इसका अभाव कभी नहीं होता। देहत्याग के समय
-सूक्ष्म शरीर को चेतनता प्रदान करने वाला आत्मा ही होता है। एक देहविशेष के
-जीवन काल में आत्मा ही समस्त अनुभवों को प्रकाशित करता है। सुखदुखात्मक
-मानसिक अनुभवों तथा बुद्धि के निर्णयों का प्रकाशक भी आत्मा ही है। इसी
-प्रकार क्षणक्षण परिवर्तनशील हमारे मन के सात्त्विक (शांति); राजसिक
-(विक्षेप) और तामसिक (मोहादि) भावों का ज्ञान भी चैतन्य के कारण ही संभव
-होता है फिर भी अविवेकी जन उसे पहचान नहीं पाते जिसकी उपस्थिति से ही कोई
-अनुभव संभव हो सकता है। सामान्य जन अपने अनुभवों तथा उनके विषयों के प्रति
-ही इतने अधिक आसक्त और व्यस्त हो जाते हैं कि उनका सम्पूर्ण ध्यान बाह्य
-विषयों और सुन्दर संरचनाओं की सुन्दरता में ही आकृष्ट रहता है। वे उस आत्मा
-की उपेक्षा करते हैं तथा उसे पहचान नहीं पाते; जिसकी उपस्थिति से ही कोई
-अनुभव संभव हो सकता है। इनके सर्वथा विपरीत वे ज्ञानीजन हैं; जो नाम और
-रूपों के विस्तार से विरक्त होकर इस विस्तार के सार तत्त्व उस ब्रह्म को
-देखते हैं; जो उनके हृदय में आत्मरूप से स्थित सभी को प्रकाशित करता है। इस
-आत्मतत्त्व का दर्शन वे ज्ञानचक्षु से करते हैं। ज्ञानचक्षु कोई
-अन्तरिन्द्रिय नहीं हैं। विवेक वैराग्य आदि गुणों से सम्पन्न साधक जब
-वेदान्त प्रमाण के द्वारा आत्मविचार करता है; तब उस विचार से प्राप्त
-आत्मबोध ही ज्ञानचक्षु है। श्री शंकराचार्य ने इस ज्ञानचक्षु का और कलात्मक
-वर्णन अपने आत्मबोध नामक ग्रन्थ में,किया है। आत्मदर्शन करने में अज्ञानी की
-विफलता और ज्ञानी की सफलता का कारण अगले श्लोक में वर्णन करते हैं
+॥15.10॥ यह एक सर्वत्र अनुभव सत्य है कि सामान्य बुद्धि का पुरुष यद्यपि वस्तु को देखता है; तथापि उसे पूर्ण तथा यथार्थ रूप से समझ नहीं पाता है। वस्तु का वास्तविक ज्ञान केवल उस विषय के ज्ञानियों को ही उपलब्ध होता है। प्रत्येक व्यक्ति किसी साहित्यिक रचना को पढ़ सकता है; परन्तु एक भाषाविद् पुरुष ही उस रचनाकार की दृष्टि को यथार्थत समझकर उसका पूर्ण आनन्द अनुभव कर सकता है। एक जौहरी ही मणियों के गुणस्तर और वास्तविक मूल्य को आंक सकता है। अन्य लोग केवल देख ही सकते हैं। सभी लोग संगीत सुन सकते हैं; किन्तु एक कुशल संगीतज्ञ ही किसी सर्वोत्कृष्ट गायन की शास्त्रीय सूक्ष्मता एवं सुन्दरता का आनन्द उठा सकता है। इसी प्रकार; इसी चैतन्य आत्मा की उपस्थिति से ही हम विषय; भावनाओं और विचारों का अनुभव करते हैं; परन्तु केवल आत्मज्ञानी पुरुष ही इसे पहचानते हैं और स्वयं आत्मस्वरूप बनकर जीते हैं। आत्मा तो नित्य विद्यमान है। इसका अभाव कभी नहीं होता। देहत्याग के समय सूक्ष्म शरीर को चेतनता प्रदान करने वाला आत्मा ही होता है। एक देहविशेष के जीवन काल में आत्मा ही समस्त अनुभवों को प्रकाशित करता है। सुखदुखात्मक मानसिक अनुभवों तथा बुद्धि के निर्णयों का प्रकाशक भी आत्मा ही है। इसी प्रकार क्षणक्षण परिवर्तनशील हमारे मन के सात्त्विक (शांति); राजसिक (विक्षेप) और तामसिक (मोहादि) भावों का ज्ञान भी चैतन्य के कारण ही संभव होता है फिर भी अविवेकी जन उसे पहचान नहीं पाते जिसकी उपस्थिति से ही कोई अनुभव संभव हो सकता है। सामान्य जन अपने अनुभवों तथा उनके विषयों के प्रति ही इतने अधिक आसक्त और व्यस्त हो जाते हैं कि उनका सम्पूर्ण ध्यान बाह्य विषयों और सुन्दर संरचनाओं की सुन्दरता में ही आकृष्ट रहता है। वे उस आत्मा की उपेक्षा करते हैं तथा उसे पहचान नहीं पाते; जिसकी उपस्थिति से ही कोई अनुभव संभव हो सकता है। इनके सर्वथा विपरीत वे ज्ञानीजन हैं; जो नाम और रूपों के विस्तार से विरक्त होकर इस विस्तार के सार तत्त्व उस ब्रह्म को देखते हैं; जो उनके हृदय में आत्मरूप से स्थित सभी को प्रकाशित करता है। इस आत्मतत्त्व का दर्शन वे ज्ञानचक्षु से करते हैं। ज्ञानचक्षु कोई अन्तरिन्द्रिय नहीं हैं। विवेक वैराग्य आदि गुणों से सम्पन्न साधक जब वेदान्त प्रमाण के द्वारा आत्मविचार करता है; तब उस विचार से प्राप्त आत्मबोध ही ज्ञानचक्षु है। श्री शंकराचार्य ने इस ज्ञानचक्षु का और कलात्मक वर्णन अपने आत्मबोध नामक ग्रन्थ में,किया है। आत्मदर्शन करने में अज्ञानी की विफलता और ज्ञानी की सफलता का कारण अगले श्लोक में वर्णन करते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।15.10।। शरीर को त्यागते हुये, उसमें स्थित हुये अथवा (विषयों को) भोगते
-हुये, गुणों से समन्वित आत्मा को विमूढ़ लोग नहीं देखते हैं; (परन्तु)
-ज्ञानचक्षु वाले पुरुष उसे देखते हैं।।
+॥15.10॥ शरीर को त्यागते हुये, उसमें स्थित हुये अथवा (विषयों को) भोगते हुये, गुणों से समन्वित आत्मा को विमूढ़ लोग नहीं देखते हैं; (परन्तु) ज्ञानचक्षु वाले पुरुष उसे देखते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+शरीरको छोड़कर जाते हुएको अथवा शरीरमें स्थित हुएको अथवा विषयोंको भोगते हुएको—इस प्रकार तीनों गुणोंसे युक्त हुएको भी अज्ञानीजन नहीं जानते, केवल ज्ञानरूप नेत्रोंवाले ज्ञानीजन ही तत्त्वसे जानते हैं[८]॥१०॥
+
+[८]:ज्ञानीजन शरीर छोड़कर जाते समय, शरीरमें रहते समय और विषयोंका उपभोग करते समय हरेक अवस्थामें ही वह आत्मा वास्तवमें प्रकृतिसे सर्वथा अतीत, शुद्ध, बोधस्वरूप और असंग ही है—ऐसा समझते हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥15.10॥ शरीर को त्यागते हुये, या उस में स्थित रहते हुये, गुणों को भोगते हुये, जो विमूढ (मूर्ख) हैं वे उसे (आत्मा) को नहीं देख पाते, परन्तु जिनके पास ज्ञान चक्षु (आँखें) हैं, अर्थात जो ज्ञान युक्त हैं, वे उसे देखते हैं ।
 </details>
 </details>
 

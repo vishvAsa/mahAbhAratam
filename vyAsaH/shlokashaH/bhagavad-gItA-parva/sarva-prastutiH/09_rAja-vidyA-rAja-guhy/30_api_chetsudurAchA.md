@@ -16,7 +16,7 @@ title = "30 अपि चेत्सुदुराचारो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/30_api_chetsudurAchA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अपि चेत्सुदुराचारो भजते मामनन्यभाक्।  
 साधुरेव स मन्तव्यः सम्यग्व्यवसितो हि सः॥9.30॥
@@ -33,6 +33,7 @@ title = "30 अपि चेत्सुदुराचारो"
 ॥9.30॥ तत्रापि तत्र तत्र जाति-विशेषे जातानां यः समाचार उपादेयः परिहरणीयश् च, तस्माद् अतिवृत्तो ऽप्य् उक्त-प्रकारेण **माम् अनन्य-भाक्** भजनैक-प्रयोजनो **भजते चेत् साधुर् एव सः** वैष्णवाग्रेसर एव **मन्तव्यः;** बहु-मन्तव्यः, पूर्वोक्तैः सम इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Even though he has transgressed rules that ought to be followed and has failed to avoid what a person belonging to a particular class should avoid, if he has begun to worship Me in the manner described above with undivided devotion, namely, with worship as the only purpose - such a person must be considered highly righteous. He is eminent among the worshippers of Visnu. He must be esteemed as fit for honour. The meaning is that he is eal to those Jnanins mentioned earlier.
@@ -89,6 +90,7 @@ Even though he has transgressed rules that ought to be followed and has failed t
 भगवान् निखिल-जगद्-एक-कारण-भूतः पर-ब्रह्म-नारायणश् चराचर-पतिर् अस्मत्-स्वामी मम गुरुर् मम सुहृद् मम परं भोग्यम् इति सर्वैर् दुष्प्रापो ऽयं व्यवसायस् तेन कृतः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 What can be the reason for this; The reason is that, he has rightly resolved, i.e., his resolve is in the proper direction. 'The Lord who forms the sole cause of the entire universe, who is the Supreme Brahman, Narayana, the Lord of all mobile and immobile beings, is our Master, our Teacher, and our Friend, highest object of enjoyment,' - such a resolve is difficult to be made by all.
@@ -148,6 +150,7 @@ What can be the reason for this; The reason is that, he has rightly resolved, i.
 तत्-कार्यं चानन्य-प्रयोजनं निरन्तर-भजनं तस्यास्ति; अतः साधुर् एव बहु-मन्तव्यः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Its effect, unremitting worship which has no other purpose, will be found in him who makes such a resolve. Hence he is holy and is to be highly honoured.
@@ -165,6 +168,7 @@ Its effect, unremitting worship which has no other purpose, will be found in him
 अस्मिन् व्यवसाये तत्-कार्ये चोक्त-प्रकार-भजने सम्पन्ने सति तस्य **आचार-व्यतिक्रमः** स्वल्प-वैकल्यम् इति न तावतानादरणीयः; अपि तु बहु-मन्तव्य एवेत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 When this resolve, and unremitting worship which is its effect, are found in a person, he is not to be belittled; for, his transgression of rules is a negligible mistake compared to this kind of excellence. On the other hand he is to be regarded with high honour. Such is the meaning.
@@ -190,6 +194,7 @@ When this resolve, and unremitting worship which is its effect, are found in a p
 इत्यादि-श्रुतेर् आचार-व्यतिक्रम उत्तरोत्तर-भजनोत्पत्ति-प्रवाहं निरुणद्धीत्य् अत्राह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 No, if it be said that transgression of rules will annul the flow of worship, as declared in the Sruti passages like, 'One who has not ceased from bad conduct, is not tranil, is not composed and also not calm in mind, cannot obtain Him through intelligence' (Ka. U., 1.2.24), Sri Krsna replies:
@@ -205,7 +210,19 @@ No, if it be said that transgression of rules will annul the flow of worship, as
 
 <details><summary>Govindacharya</summary>
 
-'Even if one were of flagitiously wicked ways, if he but pay Me exclusive worship, he is to be esteemed as virtuous; for he has verily steered aright'.footnote{Vide Bhāg: 'III-33-7: Aho bata śvapacho etc.' Cp: Bh: Gī: IV-36; and IX-32.}
+'Even if one were of flagitiously wicked ways, if he but pay Me exclusive worship, he is to be esteemed as virtuous; for he has verily steered aright'.[^gov_v_9_30_1]
+
+[^gov_v_9_30_1]: Vide Bhāg: 'III-33-7: Aho bata śvapacho etc.' Cp: Bh: Gī: IV-36; and IX-32.
+
+People are born of several castes, each caste having its own rules of conduct, whether of the mandatory or the prohibitory kind. Even if they should transgress those laws, they are deserving of being accounted as righteous men, if, in the manner aforesaid, they do but worship Me, with a worship exclusively devoted to Me. Such a person is to be esteemed or honored as a sādhu or the most staunchly eminent Vaishṇava; or to be classed as equal to those of My worshippers already mentioned.
+
+But how is this possible? Because His (present) conduct or resolution is definitely settled in the right direction (viz., of unswervingly worshipping Me). His firm attitude of mind consists in his implicit belief,—which all cannot get—that "the Lord alone is the Cause of the infinite Kosmos, the Para-brahma, Nārāyaṇa, the Ruler of movable and immovable things, 'My own' Sovereign Lord, 'My' Teacher, 'My' friend, and 'My' Object of supreme delight." Such a man is hence a good or righteous man.
+
+He is also to be honored, or, in other words, he is not an object to be lightly regarded, on account of any slight derelictions from the institutes of his caste, inasmuch as all his attention and effort are co-centred on the kind of worship aforesaid. He is thus to be more honored.
+
+But if it be objected, that transgression of customary laws (of caste), must impede the further and further development of the flow of God-devotion, as in the manner declared in the Śruti:—'He shall not attain Him, who has not ceased from wickedness, who is not free from passions, whose mind is distracted, and engrossed with manifold occupation, even though he may possess knowledge (of Brahm)'[^gov_9_30_1], the answer is:—
+
+[^gov_9_30_1]: _Kaṭh: Up_ II-24 'Nāvirato duścharitān nāśānto nāsamāhitaḥ, nāśānta-mānaso vāpi prajñānēnainam āpnuyāt.'
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -738,6 +755,13 @@ is only the prayojana for such devotees. In the sloka, भजते माम्
 एव इत्यर्थः – Such devotees though having some lacuna in conduct  
 should not be looked at with disrespect. That would be a great sin – महापराध is the bhaava.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Even if the most sinful person (of extremely bad conduct) worships Me with unalloyed loving devotion (without expecting any benefits in return – nishkaama-Karma-Yoga), that person must be regarded as a holy person (must be highly honoured). Because, that person has taken the correct resolution (to Surrender to Bhagavaan Sri-Krishna).
+
+(The highest resolve is to Surrender to Bhagavaan Sri-Krishna, who is none other than the Supreme Lord Sriman-Narayana. That firm resolve is that Lord Sri-Vaasudheva is everything. He is the sole cause of all the Universes. He is the Supreme Brahman. He is the Master of all Chethanas and Achethanas – the animate and inanimate beings. All devotees desiring to do eternal service to Bhagavaan Sri-Krishna will do SaraNaagathi at His Holy Feet, as He is our father, mother, grand-father, friend, Teacher, wealth and our everything. He will bless us with everything without our asking Him for anything, as He will provide us with what we need and protect what we have – Yoga-Kshema).
+</details>
 </details>
 
 </div>
@@ -748,68 +772,68 @@ should not be looked at with disrespect. That would be a great sin – महा
 <details><summary>शङ्करः</summary>
 
 ॥9.30॥ --,**अपि चेत्** यद्यपि **सुदुराचारः** सुष्ठु दुराचारः अतीव कुत्सिताचारो ऽपि **भजते  
-माम् अनन्यभाक्** अनन्य-भक्तिः सन्; **साधुर् एव** सम्यग्-वृत्त एव **सः मन्तव्यः** ज्ञातव्यः **सम्यक्** यथावत् **व्यवसितो** हि सः; यस्मात् साधुनिश् चयः सः॥  
-उत्सृज्य च बाह्यां दुराचारताम् अन्तः सम्यग्-व्यवसाय-सामर्थ्यात् --,
-</details>
+माम् अनन्यभाक्** अनन्य-भक्तिः सन्; **साधुर् एव** सम्यग्-वृत्त एव **सः मन्तव्यः** ज्ञातव्यः **सम्यक्** यथावत् **व्यवसितो** हि सः; यस्मात् साधुनिश् चयः सः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.30॥ --,**अपि चेत्** यद्यपि **सुदुराचारः** सुष्ठु दुराचारः अतीव कुत्सिताचारोऽपि **भजते माम् अनन्यभाक्** अनन्यभक्तिः सन्; **साधुरेव** सम्यग्वृत्त एव **सः मन्तव्यः** ज्ञातव्यः **सम्यक्** यथावत् **व्यवसितो** हि सः; यस्मात् साधुनिश्चयः सः॥ उत्सृज्य च बाह्यां दुराचारताम् अन्तः सम्यग्व्यवसायसामर्थ्यात् --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.30 Api cet, even if; su-duracarah, a man of very bad conduct, of
-extremely vile behaviour, of very condemnable character; bhajate,
-worships; mam, Me; ananyabhak, with one-pointed devotion, with his mind
-not given to anybody else; he; mantavyah, is to be considered, deemed;
-eva, verily; sadhuh, good, as well behaved; hi, for; sah, he;
-samyakvyavasitah, has resolved rightly, has virtuous intentions.
+9.30 Api cet, even if; su-duracarah, a man of very bad conduct, of extremely vile behaviour, of very condemnable character; bhajate, worships; mam, Me; ananyabhak, with one-pointed devotion, with his mind not given to anybody else; he; mantavyah, is to be considered, deemed; eva, verily; sadhuh, good, as well behaved; hi, for; sah, he; samyakvyavasitah, has resolved rightly, has virtuous intentions.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.30॥ मेरी भक्तिकी महिमा सुन --, यदि कोई सुदुराचारी अर्थात् अतिशय बुरे
-आचरणवाला मनुष्य भी अनन्य प्रेमसे युक्त हुआ मुझ ( परमेश्वर ) को भजता है
-तो उसे साधु ही मानना चाहिये अर्थात् उसे यथार्थ आचरण करनेवाला ही समझना
-चाहिये क्योंकि यह यथार्थ निश्चययुक्त हो चुका है -- उत्तम निश्चयवाला हो
-गया है।
+॥9.30॥ मेरी भक्तिकी महिमा सुन --, यदि कोई सुदुराचारी अर्थात् अतिशय बुरे आचरणवाला मनुष्य भी अनन्य प्रेमसे युक्त हुआ मुझ ( परमेश्वर ) को भजता है तो उसे साधु ही मानना चाहिये अर्थात् उसे यथार्थ आचरण करनेवाला ही समझना चाहिये क्योंकि यह यथार्थ निश्चययुक्त हो चुका है -- उत्तम निश्चयवाला हो गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.30॥ प्रकृतां भगवद्भक्तिं स्तुवन्पापीयसामपि तत्राधिकारोऽस्तीति सूचयति
--- **शृण्विति।** सम्यग्वृत्त एव भगवद्भक्तो ज्ञातव्य इत्यत्र हेतुमाह --
-**सम्यगिति।**
+॥9.30॥ प्रकृतां भगवद्भक्तिं स्तुवन्पापीयसामपि तत्राधिकारोऽस्तीति सूचयति -- **शृण्विति।** सम्यग्वृत्त एव भगवद्भक्तो ज्ञातव्य इत्यत्र हेतुमाह -- **सम्यगिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩॊरुवऩ् मिगुन्द कीऴाऩ आसारमुडैयवऩाय् इरुन्दालुम् ऎऩ्ऩिडत्तिल् अऩऩ्य पक्ति उडैयवऩाय् (वेऱु ऒऩ्ऱिल् पक्तियिल्लामल् ऎऩ्ऩिडत्तिलेये पक्ति उडैयवऩाय्) ऎऩ्ऩैये तॊऴुगिऩ्ऱाऩो अप्पडिप्पट्ट सादुवे नल्ल आसारम् उडैयवऩ् ऎऩ्ऱु अऱियवेण्डुम्। एऩॆऩिल् अवऩ् यदार्त्तत्तिल् तिड निच्चयमुळ्ळवऩ्।
+
+</details>
+
+</details>
+
+  
+उत्सृज्य च बाह्यां दुराचारताम् अन्तः सम्यग्-व्यवसाय-सामर्थ्यात् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्दक्करणत्तिल् नऩ्ऱाग पण्बडुत्तप्पट्ट यदार्त्त निच्चयत् तिऩ् पलत्तिऩाल् वॆळियिल् उळ्ळ कीऴाऩ आसारत्तै विट्टु-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.30॥ भक्तेर् माहात्म्यम् आह -- **अपि चेद् इति।** अत्यन्त-पापिष्ठो ऽपि मां
-यद्य् अनन्य-चेताः सन् भजते तथापि स साधुर् एव मन्तव्यः।  
-हि यतः स सम्यग्-व्यवसितः
-सम्यग्-वृत्तः।
+॥9.30॥ भक्तेर् माहात्म्यम् आह -- **अपि चेद् इति।** अत्यन्त-पापिष्ठो ऽपि मां यद्य् अनन्य-चेताः सन् भजते तथापि स साधुर् एव मन्तव्यः।  
+हि यतः स सम्यग्-व्यवसितः सम्यग्-वृत्तः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.30॥ शृणु मद्-भक्तेर् महिमानं दुराचारानपि यया युक्तान् अनुगृह्णामीत्याह।
-अपि चेत् यद्यपि सुदुराचारः सुष्ठु अत्यन्तं दुष्ट आचारः आचरणं यस्य स
-पूर्वं सुदुराचारो ऽपि यो मां परमे स्वरं अनन्यभाक् न
-विद्यतेऽन्यस्मिमन्भक्तिर् यस्य सः भजते सेवते स साधुर् एव मन्तव्यः।  
-हि
-यस्मात्सभ्यग्वयवसितः सम्यक् यथावत् व्यवसायं निश्चयं प्राप्तः।
+॥9.30॥ शृणु मद्-भक्तेर् महिमानं दुराचारानपि यया युक्तान् अनुगृह्णामीत्याह। अपि चेत् यद्यपि सुदुराचारः सुष्ठु अत्यन्तं दुष्ट आचारः आचरणं यस्य स पूर्वं सुदुराचारो ऽपि यो मां परमे स्वरं अनन्यभाक् न विद्यतेऽन्यस्मिमन्भक्तिर् यस्य सः भजते सेवते स साधुर् एव मन्तव्यः।  
+हि यस्मात्सभ्यग्वयवसितः सम्यक् यथावत् व्यवसायं निश्चयं प्राप्तः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.30॥ किंच मद्-भक्तेर् एवायं महिमा यत्-समे ऽपि वैषम्यम् आपादयति शृणु
-तन्-महिमानम्।  
-यःकश्चित् सुदुराचारो ऽपि चेदजामिलादिर् इव अनन्यभाक्सन्मां भजते
-कुतश्चिद्-भाग्योदयात् सेवते स प्राग्-असाधुर् अपि साधुर् एव मन्तव्यः।  
-हि
-यस्मात् सम्यग्-व्यवसितः साधु-निश् च यवान् सः।
+॥9.30॥ किंच मद्-भक्तेर् एवायं महिमा यत्-समे ऽपि वैषम्यम् आपादयति शृणु तन्-महिमानम्।  
+यःकश्चित् सुदुराचारो ऽपि चेदजामिलादिर् इव अनन्यभाक्सन्मां भजते कुतश्चिद्-भाग्योदयात् सेवते स प्राग्-असाधुर् अपि साधुर् एव मन्तव्यः।  
+हि यस्मात् सम्यग्-व्यवसितः साधु-निश् च यवान् सः।
 </details>
 
 <details><summary>रामरायः - ३०</summary>
@@ -827,6 +851,12 @@ samyakvyavasitah, has resolved rightly, has virtuous intentions.
 <details><summary>Mahadeva Sastri</summary>
 
 If one of even very evil life worships Me, resorting to none else, he must indeed be deemed righteous, for he is rightly resolved.
+
+Now I shall tell you how excellent a thing devotion to Me is :
+
+He is rightly resolved: he is a man of good resolution.
+
+By abandoning evil ways in his external life, and by the power of his internal right resolution,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -888,6 +918,10 @@ If one of even very evil life worships Me, resorting to none else, he must indee
 यत एवम् अतो ऽनन्य-भाक्त्वतः सुदुर्-आचार-निवृत्तेः कृत-कृत्यता-प्राप्तेश् च न तयोर् अन्योन्याश्रयादि-दोषावकाश इत्य् अर्थः ।  
 कथं पुनस् त्वद्-अनन्य-भाक्त्वतो दुराचार-निवृत्तिर् इति तत्राह-
 </details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+हे कौंतेय! शृणु । ये पुण्यकर्माणः अनन्यत्वेन भजंति ते मां प्राप्नुवंति इति न चित्रम् । किं तु पूर्वं दुराचारोपि अनन्यभाक् सन् मां भजते सोपि मुक्तो भवति इत्याशयेनाह । अपीति । सुदुराचारोपि सुतरां अत्यंतं दुष्टः महापापोपलक्षणः आचारः क्रिया यस्य सः दुराचारः अनन्यभाक् सन् दुराचारं विहाय मां विना अन्यं न भजतीति अनन्यभाक् मां परमात्मानं भजते चेत् तर्हि सः सुदुराचारः साधुरेव वेदांगत्वेन यज्ञाद्यनुष्ठानेनैव मंतव्यः ज्ञातव्यः । पंडितैरिति शेषः । हि यस्मात् फलसाम्यात् हेतोः सः सुदुराचारः सम्यग्व्यवसितः सम्यक् शोभनं व्यवसितं निश्चयः यस्य सः सम्यग्व्यवसितः अस्ति । अनेकासह्यदुःखदं दुराचारं विहाय परमानंदे मद्भजने प्रवृत्तत्वात् शोभनाध्यवसायवान् इत्यर्थः ।
 </details>
 </details>
 
@@ -898,19 +932,41 @@ If one of even very evil life worships Me, resorting to none else, he must indee
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥9.30॥ न भवत्येव प्रायस्तद्भक्तः सुदुराचारस्तथापि बहुपुण्येन यदि
-कथञ्चिद्भवति तर्हि साधुरेव स मन्तव्यः।
+॥9.30॥ न भवत्येव प्रायस्तद्भक्तः सुदुराचारस्तथापि बहुपुण्येन यदि कथञ्चिद्भवति तर्हि साधुरेव स मन्तव्यः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥9.30॥ अपि चेत् इत्यादिना भक्तेः प्रशंसा क्रियते। तत्र विष्णुभक्तेः
-सुदुराचारेणैकत्र समावेशप्रतीतौ यथावद्व्याचष्टे -- **न भवत्येवे**ति।
+॥9.30॥ अपि चेत् इत्यादिना भक्तेः प्रशंसा क्रियते। तत्र विष्णुभक्तेः सुदुराचारेणैकत्र समावेशप्रतीतौ यथावद्व्याचष्टे -- **न भवत्येवे**ति।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Even if he be highly unrighteous in conduct, but worships Me without turning to another, he should be considered righteous only; for he has conclusively known the truth.
+
+V. He: one that has divine nature in himself. Sometimes those that have acquired merit more than they are eligible for, come decreed by the will of the Lord to do wrong things. Without turning to another: without worshipping any other deity as the absolute Ruler; for such a one has obtained conclusive and accurate knowledge of the truth of Godhead. It should be noted that when a man of intense devotion and faith goes wrong in a certain particular, because of this alone he does not cease to be the real Bhakta; whereas the wrong course is, it should be understood, meant to reduce the measure of merit which he might have acquired in excess of what he is eligible for. So the course is run by the Lord's decree. (30.)
+
+A. Let him possess conclusive and accurate knowledge; still why should such a man in the wrong way be regarded righteous? Sri Krishna replies:
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+ननु बहुपुण्यस्य शुभफलत्वात् कथं दुराचारहेतुत्वमित्यत आह– स्वयोग्याधिकेनेति ॥ ‘स्वाधिकाराधिको यत्नः कथञ्चिन्नोपपद्यते । कथञ्चिदधिके यत्ने दोषः कश्चित् समापतेत्’ इत्युक्तेरिति भावः ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षराप्थस्तु भक्तेः प्रशंसा क्रियते– अपि चेदित्या-दिना ॥ सुदुराचारो ऽतीव कुत्सिताचारोऽपि अनन्यभाक् स्वातन्त्र्येणान्यदेवताभजनमकुर्वन् मां भजते चेत् तर्हि साधुरेव दुराचारकृतदोषहीन एव मन्तव्यः । हि यस्मात् सम्यग्व्यवसितः समीचीनव्यवसायवान् ॥ ३० ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+ननु यदि भगवद्भक्ता एव दुराचराः, तर्हि तेषां का गतिः ? इत्याशङ्कोत्तरम् अपि चेद् इति श्लोकद्वयं व्याचष्टे– नेति ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यः कश्चित् सुदुराचारोऽपि चेत् , अजामिऌआदिरिवान्यं देवं मत्तोऽन्यन्मनोभिलाषं च न भजते न याचते च यः सः अनन्यभाक्। मदेकशरणस्त्यक्तसस्तमत्प्राप्तिभिन्नकामः त्यक्तदेवान्तरभानश्च मां भजते कुतश्चित् भाग्योदयात् सेवते। सः प्रागसाधुरपि साधुरेव मन्तव्यः, हि यतः सम्यग्व्यवसितः साधुनिश्चयवान् सः।
 </details>
 </details>
 
@@ -952,29 +1008,12 @@ Even if he be highly unrighteous in conduct, but worships Me without turning to 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥9.30॥ तत्र भक्तिमत्त्वं नाधिकार(रि)विशेषणं; अन्यत्रापि दर्शनात्
-इत्यभिप्रायेणअप्रिचेत् इति भगवान् महापतितपावनत्वं च स्वस्य दर्शयति।
-सुदुराचारः अनाचार्यपि चेन्मां भजते स साधुरेव सर्वैर्मन्तव्यः।
-महापतितोऽपि चेन्मामनन्यभाक् नान्यदेवं भजते सेवते च। सेवा च
-तत्प्रवणचेतोरूपामानसी सा परा मता इत्युक्ता; तद्भाववान् सः
-साधुर्वैष्णवाग्रगण्य एव मन्तव्यः विप्रात्
-द्विषङ्गुणयुतादरविन्दनाभपादारविन्दविमुखात् श्वपचं वरिष्ठम् इति
-\[7।9।10\] भागवतवचनात्। कुत एवं तत्राह -- हि यतः सम्यग्व्यवसितः स
-माहात्म्यं ज्ञात्वाऽज्ञात्वा वा भगवति चित्तप्रावण्यकरणे निश्चितः
-(निरतः)।
+॥9.30॥ तत्र भक्तिमत्त्वं नाधिकार(रि)विशेषणं; अन्यत्रापि दर्शनात् इत्यभिप्रायेणअप्रिचेत् इति भगवान् महापतितपावनत्वं च स्वस्य दर्शयति। सुदुराचारः अनाचार्यपि चेन्मां भजते स साधुरेव सर्वैर्मन्तव्यः। महापतितोऽपि चेन्मामनन्यभाक् नान्यदेवं भजते सेवते च। सेवा च तत्प्रवणचेतोरूपामानसी सा परा मता इत्युक्ता; तद्भाववान् सः साधुर्वैष्णवाग्रगण्य एव मन्तव्यः विप्रात् द्विषङ्गुणयुतादरविन्दनाभपादारविन्दविमुखात् श्वपचं वरिष्ठम् इति \[7।9।10\] भागवतवचनात्। कुत एवं तत्राह -- हि यतः सम्यग्व्यवसितः स माहात्म्यं ज्ञात्वाऽज्ञात्वा वा भगवति चित्तप्रावण्यकरणे निश्चितः (निरतः)।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥9.30॥ ननु ये त्वां भजन्ति तेषु चेत्त्वं तिष्ठसि; कथं तदा ते
-विषयाद्यभिभूता भवन्ति इत्यत आह -- अपीति। चेत् सुदुराचारोऽपि; अनन्यभाक्
-मां भजते स साधुरेव मन्तव्यः। अत्रायं भावः --
-विषयादिमहापापौघाचरणशीलस्तन्निवृत्तिनिमित्तान्यदेवभजनप्रायश्चित्तादिधर्मानुपायज्ञानेन
-अन्यभजनरहितस्तत्त्यागाशक्तस्त्यक्तुकामः स्वदैन्याविर्भावेन यो मां भजते स
-साधुरेव मान्यः। त्वयेति शेषः। अपि चेत् इत्यनेन तादृशाचारस्यानन्यभजनत्वे
-दुर्लभत्वं ज्ञापितम्। कुतः इत्यत आह -- सम्यग्व्यवसितः स पूर्वोक्तः
-सम्यगध्यवसायं निश्चयं यतः कृतवान् यन्मम महापातकनिवारकः श्रीकृष्णं विना
-नान्य इति। हीति निश्चयार्थम्। अत्र सन्देहो नास्तीत्यर्थः।
+॥9.30॥ ननु ये त्वां भजन्ति तेषु चेत्त्वं तिष्ठसि; कथं तदा ते विषयाद्यभिभूता भवन्ति इत्यत आह -- अपीति। चेत् सुदुराचारोऽपि; अनन्यभाक् मां भजते स साधुरेव मन्तव्यः। अत्रायं भावः -- विषयादिमहापापौघाचरणशीलस्तन्निवृत्तिनिमित्तान्यदेवभजनप्रायश्चित्तादिधर्मानुपायज्ञानेन अन्यभजनरहितस्तत्त्यागाशक्तस्त्यक्तुकामः स्वदैन्याविर्भावेन यो मां भजते स साधुरेव मान्यः। त्वयेति शेषः। अपि चेत् इत्यनेन तादृशाचारस्यानन्यभजनत्वे दुर्लभत्वं ज्ञापितम्। कुतः इत्यत आह -- सम्यग्व्यवसितः स पूर्वोक्तः सम्यगध्यवसायं निश्चयं यतः कृतवान् यन्मम महापातकनिवारकः श्रीकृष्णं विना नान्य इति। हीति निश्चयार्थम्। अत्र सन्देहो नास्तीत्यर्थः।
 </details>
 </details>
 
@@ -984,11 +1023,62 @@ Even if he be highly unrighteous in conduct, but worships Me without turning to 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥9.30॥ अपिच मद्भक्तेरवितर्क्यः प्रभाव इति दर्शयन्नाह **-- अपिचेदिति।**
-अत्यन्तं दुराचारोऽपि यद्यप्यपृथक्त्वेन पृथग्देवता अपि वासुदेव एवेति
-बुद्ध्या नरो देवतान्तरभक्तिमकुर्वन्मामेव श्रीनारायणं भजते तर्हि साधुः
-श्रेष्ठ एव स मन्तव्यः। यतोऽसौ सम्यग्व्यवसितः परमेश्वरभजनेनैव कृतार्थो
-भविष्यामीति शोभनमध्यवसायं कृतवान्।
+॥9.30॥ अपिच मद्भक्तेरवितर्क्यः प्रभाव इति दर्शयन्नाह **-- अपिचेदिति।** अत्यन्तं दुराचारोऽपि यद्यप्यपृथक्त्वेन पृथग्देवता अपि वासुदेव एवेति बुद्ध्या नरो देवतान्तरभक्तिमकुर्वन्मामेव श्रीनारायणं भजते तर्हि साधुः श्रेष्ठ एव स मन्तव्यः। यतोऽसौ सम्यग्व्यवसितः परमेश्वरभजनेनैव कृतार्थो भविष्यामीति शोभनमध्यवसायं कृतवान्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/09_rAja-vidyA-rAja-guhy/30_api_chetsudurAchA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+स्व-भक्तेष्व् आसक्तिर् मम स्वाभाविक्य् एव भवति, सा दुराचारे ऽपि भक्ते नापयाति । तम् अप्य् उत्कृष्टम् एव करोमीत्य् आह अपि चेद् इति । सुदुराचारः पर-हिंसा पर-दार-पर-द्रव्यादि-ग्रहण-परायणे ऽपि मां भजते चेत्, कीदृग्-भजनवान् इत्य् अत आह, अनन्य-भाक् मत्तो ऽन्य-देवतान्तरम् । मद्-भक्तेर् अन्यत् कर्म-ज्ञानादिकम्, मत्-कामनातो ऽन्यां राज्यादि-कामनां न भजते, स साधुः ।
+
+नन्व् एतादृशे कदाचारे दृष्टे सति, कथं साधुत्वम् ? तत्राह, मन्तव्यो मननीयः । साधुत्वेनैव स ज्ञेय इति यावत् । मन्तव्यम् इति विधि-वाक्यम् अन्यथा प्रत्यवायः स्यात् । अत्र मद्-आज्ञैव प्रमाणम् इति भावः ।
+
+ननु त्वां भजते इत्य् एतद्-अंशेन साधुः पर-दारादि-ग्रहणांशेनासाधुश् च स मन्तव्यस् तत्राह एवेति । सर्वेणाप्य् अंशेन साधुर् एव मन्तव्यः । कदापि तस्यासाधुत्वं न द्रष्टव्यम् इति भावः । सम्यग् व्यवसितं निश्चयो यस्य सः । दुस्त्यजेन स्व-पापेन नरकं तिर्यग्-योनिर् वा यामि ऐकान्तिकं श्री-कृष्ण-भजनं तु नैव जिहासामीति स शोभनम् अध्यवसायं कृतवान् इत्य् अर्थः ॥३०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+मम शुद्ध-भक्ति-वश्यता-लक्षणः स्वभावो दुस्त्यज एव । यद् अहं जुगुप्सित-कर्मण्य् अपि भक्ते ऽनुरज्यंस् तम् उत्कर्षयामीति पूर्वार्थं पुष्णन्न् आह अपि चेद् इति । अनन्य-भाक् जनश् चेत् सुदुराचारो ऽतिविगर्हित-कर्मापि सन् मां भजते मत्-कीर्तनादिभिर् मां सेवते तद् अपि स साधुर् एव मन्तव्यः । मत्तो ऽन्यां देवतां न भज्त्य् आश्रयतीति मद्-एकान्ती माम् एव स्वामिनं परम-पुमर्थं च जानन्न् इत्य् अर्थः । उभयथा वर्तमानो ऽपि साधुत्वेन स पूज्य इति बोधयितुम् एव-कारः । तस्य तथात्वे मनने मन्तव्य इति स्व-निदेश-रूपो विधिश् च दर्शितः । इतरथा प्रत्यवायाद् इति भावः । उभयथापि वर्तमानस्य साधुत्वम् एवेत्य् अत्रोक्तं हेतुं पुष्णन्न् आह सम्यग् इति । यद् असौ सम्यग्-व्यवसितो मद्-एकान्त-निष्ठा-रूप-श्रेष्ठ-निश्चयवान् इत्य् अर्थः । एवम् उक्तं नारसिंहे-
+
+भगवति च हराव् अनन्य-चेता भृशम् अलिनो ऽपि विराजते मनुष्यः । न हि शश-कलुष-च्छविः कदाचित् तिमिर-पराभवताम् उपैति चन्द्रः ॥ इति ॥३०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/09_rAja-vidyA-rAja-guhy/30_api_chetsudurAchA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किंचालौकिकं मम भक्तेः प्रभावं शृणु-अपि चेदिति द्वाभ्याम् । न तावन्मदनन्यभक्तानां दुराचारः संभवति, यदि कथंचित्स्यात्तत्संभावनापरावपिचेच्छब्दौ "अपिः पदार्थसंभावनाऽन्ववसर्गगर्हासमुच्चयेषु" इति सूत्रात् । केनचिज्जन्मान्तरीयेण बलिष्ठेन कर्मणा वैदिकाचाराविरोधिनाऽन्त्यजादिसमुद्भवं शरीरं प्रापितः, उत्तमाधिकारार्हकुलजन्मापि केनचिद्वलीयसा भगवदीयापचारात्मकेन पापेन प्राप्तदुःसङ्गजन्मकर्मणा सत्संप्रदायोक्तशास्त्रीयसदाचारात्पतितो वा सुदुराचारशब्दवाच्यः । उभयथाऽपि संप्राप्तवैदिकाचारानर्ह इति यावत् । न तूत्तमाधिकारार्होऽपि यथेष्टाचारेण वर्तमानोऽत्र दुराचारो विवक्षितः, तस्यासुरकोटौ संनिविष्टत्वात् । एवं चोभयविधदुराचारादप्यधिकः पातकातिपातक महापातकसर्वाशित्वकृतघ्नतादिविशिष्टो दुराचारः, पूर्वं तथाभूतोऽपि यः केनचिद्भाग्योदयेनानन्यभाक् अन्यसाधनान्यप्रयोजनान्यसंवन्धशून्यः सन् मां भजते, सर्वसाधनरूपं सर्वयोगक्षेमकर्त्तारं मुक्तप्राप्यं तद्भोग्यं सर्वसंवन्धाश्रयं मुमुक्षुध्येयं मां निश्चित्य सर्वात्मना सेवते मद्भजनैकावलम्बनो भवतीत्यर्थः । स साधुरेव मन्तव्यः सदाचारवानेकान्ती भक्त एव ज्ञातव्यः ऽचतुर्विधा मम जना भक्ता एवेति ये श्रुताः । तेषामेकान्तिनः श्रेष्ठा ये चैवानन्यदेवताः ॥ अहमेव गतिस्तेषां निराशीः कर्मकारिणाम्ऽ इत्युक्तैकान्तिलक्षणसंपन्नत्वात् । तत्र हेतुमाह-सम्यग्व्यवसितो हि स इति । हि यतः सम्यग्व्यवसायसंपत्तियुक्तः सर्वमुमुक्षुध्येयो जगज्जन्मादिहेतुर्वेदैकप्रमाणगम्यो वेदान्तप्रतिपाद्यो मुक्तप्राप्यो भगवान् श्रीपुरुषोत्तमो रमानिवासो गोपीप्रियो मदुपायोपेयः सर्वसंवन्धरूपो नान्यः कश्चित्साध्यसाधनसंवन्धत्वेन मया समाश्रयणीयोऽस्ति । यद्यपि मम पापबाहुल्येन वैदिकाचारयोग्यता नाभूत्, प्रत्युताधःपातार्यो ह्यभवं तथापि तेन निरतिशयदयाकारुण्यतितिक्षावात्सल्यादिगुणमहोदधिना भगवता स्वासाधारणगुणपारवश्यान्निर्हेतुककारुण्येनैव स्वानन्यभजनार्हमानुपभावं प्रापयित्वा स्वनियम्यभूतैर्मदीयात्मशरीरेन्द्रियादिभिरात्मानं भाजायत्वा स्वदीनानुकम्पित्वस्वभावप्रसिद्धये मां स्वानन्यभक्ततया ख्यापयति । तस्मात्तदुपकृतिं शिरसि निधाय स एवापारकारुण्यसिन्धुः सर्वात्मना मया भजनीय इति व्यवसाययुक्त इत्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(अपि चेत् सुदुराचारो भजते माम् अनन्यभाक् । साधुर् एव स मन्तव्यः सम्यग् व्यवसितो हि सः ॥ )
+
+अपीति । सुष्ठु भृशं चेद् दुराचारः सो ऽपि साधुर् एव
+
+मन्तव्यः । कस्मात् । सम्यग् व्यवसितः सुनिश्चितबुद्धिः सन्मार्गम् आस्थितो यतः । हिशब्दो हेतौ ॥ ३० ॥
+
+१. दृशं
+
+अयं (पु)नः ---
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+सुदुराचारोऽपि चेत् अतीव कुत्सिताचारयुक्तोऽपि यः अनन्यभाक् अनन्यभक्तिस्सन् मां भजते सेवते सः साधुरेव सद्वर्तनशील एवेति मन्तव्यो ज्ञातव्यः । हि यस्मात् सः सम्यग्व्यवसितः समीचीनाध्यवसाययुक्तस्तस्मात् साधुरेव भवेदिति विज्ञायतेऽनुभविभिः । एवं परमात्मा सर्वेषामप्यतिसुलभ-साध्यस्सन् तेषां त्यागबुद्धिमेव निरीक्षते । महापातकी सन्नपि मानवः स्वीयपापकर्मणे पश्चात्तापमनुभवन् आत्मशुद्धिमधिगच्छति । ततश्च परमात्मप्रसादेन सः सद्वर्तनवान् संपद्यते । इदं सर्वमपि हृत्पूर्वकस्य पश्चात्तापस्य सत्परिणाम एवेति भाव्यते ॥ ३० ॥
+</details>
 
 </details>
 
@@ -1014,8 +1104,7 @@ Even if he be highly unrighteous in conduct, but worships Me without turning to 
 
 <details><summary>शङ्करनारायणः</summary>
 
-9.30. Even if an incorrigible evil-doer worships Me, not resorting to anything else \[as his goal\], he should be deemed to be righteous; for,
-he has undertaken his task properly.
+9.30. Even if an incorrigible evil-doer worships Me, not resorting to anything else \[as his goal\], he should be deemed to be righteous; for, he has undertaken his task properly.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -1025,21 +1114,65 @@ he has undertaken his task properly.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-9.30 अपि even; चेत् if; सुदुराचारः a very wicked person; भजते worships;
-माम् Me; अनन्यभाक् with devotion to none else; साधुः righteous; एव
-verily; सः he; मन्तव्यः should be regarded; सम्यक् rightly; व्यवसितः
-resolved; हि indeed; सः he.Commentary Even if the most sinful worships Him with undivided heart; he too must indeed be deemed righteous for he has made the holy resolution to give up the evil ways of his life. Rogue Ratnakar became Valmiki by his holy resolution. Jagai and Madhai also became righteous devotees. Mary Magdalene a woman of illfame; became a pious woman. Sin vanishes when thoughts of God arise in the mind.
-Chandrayana and Kricchra Vratas will remove only certain particular sins but the remembrance of the Lord; thoughts of the Supreme Being; Japa and meditation; and Abheda Brahma Chintana (contemplation of Brahman with a nondualistic or Aham Brahmasmi or I am the Absolute attitute) will destroy the sins committed by a person even in hundred crores of Kalpas or ages.By abandoning the evil ways in his external life and by the force of his internal right resolution; he becomes righteous and attains eternal peace. (Cf.IV.36)
+9.30 अपि even; चेत् if; सुदुराचारः a very wicked person; भजते worships; माम् Me; अनन्यभाक् with devotion to none else; साधुः righteous; एव verily; सः he; मन्तव्यः should be regarded; सम्यक् rightly; व्यवसितः resolved; हि indeed; सः he.Commentary Even if the most sinful worships Him with undivided heart; he too must indeed be deemed righteous for he has made the holy resolution to give up the evil ways of his life. Rogue Ratnakar became Valmiki by his holy resolution. Jagai and Madhai also became righteous devotees. Mary Magdalene a woman of illfame; became a pious woman. Sin vanishes when thoughts of God arise in the mind. Chandrayana and Kricchra Vratas will remove only certain particular sins but the remembrance of the Lord; thoughts of the Supreme Being; Japa and meditation; and Abheda Brahma Chintana (contemplation of Brahman with a nondualistic or Aham Brahmasmi or I am the Absolute attitute) will destroy the sins committed by a person even in hundred crores of Kalpas or ages.By abandoning the evil ways in his external life and by the force of his internal right resolution; he becomes righteous and attains eternal peace. (Cf.IV.36)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Even if a very wicked person worships Me to the exclusion of anybody else, he should be regarded as righteous, for he has rightly resolved.
+
+Moreover, the power of devotion to Me is indisputable. Describing it the Lord says: Even if etc. Even if a very wicked person worships Me, the blessed Nārāyaṇa, alone, and is not devoted to any other god as different from Me, then he should be regarded as righteous, as the best; for he has rightly resolved, he has made a worthy resolution like, "I shall be blessed by the worship of the Lord alone."
 </details>
 
 <details><summary>Telang</summary>
 
 Even if a very ill-conducted man worships me, not worshipping any one else, he must certainly be deemed to be good, for he has well resolved.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+If even a very wicked person worships Me, with devotion to none else, he should be regarded as good, for he has rightly resolved.
+
+> *Note:* He has rightly resolved—He is one who has formed a holy resolution, to abandon the evil ways of his life.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(9.30–34)*
+
+Nay, Prince!  
+If one of evil life turn in his thought  
+Straightly to Me, count him amidst the good;  
+He hath the high way chosen; he shall grow  
+Righteous ere long; he shall attain that peace  
+Which changes not. Thou Prince of India!  
+Be certain none can perish, trusting Me!  
+O Pritha's Son! whoso will turn to Me,  
+Though they be born from the very womb of Sin,  
+Woman or man; sprung of the Vaisya caste  
+Or lowly disregarded Sudra,- all  
+Plant foot upon the highest path; how then  
+The holy Brahmans and My Royal Saints?  
+Ah! ye who into this ill world are come-  
+Fleeting and false- set your faith fast on Me!  
+Fix heart and thought on Me! Adore Me! Bring  
+Offerings to Me! Make Me prostrations! Make  
+Me your supremest joy! and, undivided,  
+Unto My rest your spirits shall be guided.
+
+*HERE ENDETH CHAPTER IX OF THE BHAGAVAD-GITA, Entitled "Rajavidyarajaguhyayog," Or "The Book of Religion by the Kingly Knowledge and the Kingly Mystery."*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Even if the most sinful worship Me, with undivided heart, he too must be accounted right-eous, for he bath rightly resolved ;(30)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Even if the most sinful worship Me, with undivided heart, he too must be accounted righteous, for he hath rightly resolved; (30)
+
+**अपि** also; **चेत्** if; **सुदुराचारः** very-evil-acting; **भजते** worships; **मां** me; **अनन्यभाक् = न अन्यं भजति इति** not another worships, thus; **साधुः** righteous; **एव** even; **सः** he; **मंतव्यः** to be thought; **सम्यक्** well; **व्यवसितः** resolved; **हि** indeed; **सः** he.
 </details>
 </details>
 
@@ -1050,93 +1183,36 @@ Even if a very ill-conducted man worships me, not worshipping any one else, he m
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।9.30।। अगर कोई दुराचारी-से-दुराचारी भी अनन्यभावसे मेरा भजन करता है, तो
-उसको साधु ही मानना चाहिये। कारण कि उसने निश्चय बहुत अच्छी तरह कर लिया
-है।
+॥9.30॥ अगर कोई दुराचारी-से-दुराचारी भी अनन्यभावसे मेरा भजन करता है, तो उसको साधु ही मानना चाहिये। कारण कि उसने निश्चय बहुत अच्छी तरह कर लिया है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।9.30।।***व्याख्या --***\[कोई करोड़पति या अरबपति यह बात कह दे कि मेरे
-पास जो कोई आयेगा, उसको मैं एक लाख रुपये दूँगा, तो उसके इस वचनकी परीक्षा
-तब होगी, जब उससे सर्वथा ही विरुद्ध चलनेवाला, उसके साथ वैर रखनेवाला, उसका
-अनिष्ट करनेवाला भी आकर उससे एक लाख रुपये माँगे और वह उसको दे दे। इससे
-सबको यह विश्वास हो जायगा कि जो यह माँगे, उसको दे देता है। इसी भावको लेकर
-भगवान् सबसे पहले दुराचारीका नाम लेते हैं। \]  
+॥9.30॥***व्याख्या --***\[कोई करोड़पति या अरबपति यह बात कह दे कि मेरे पास जो कोई आयेगा, उसको मैं एक लाख रुपये दूँगा, तो उसके इस वचनकी परीक्षा तब होगी, जब उससे सर्वथा ही विरुद्ध चलनेवाला, उसके साथ वैर रखनेवाला, उसका अनिष्ट करनेवाला भी आकर उससे एक लाख रुपये माँगे और वह उसको दे दे। इससे सबको यह विश्वास हो जायगा कि जो यह माँगे, उसको दे देता है। इसी भावको लेकर भगवान् सबसे पहले दुराचारीका नाम लेते हैं। \]  
   
-**'अपि चेत्'--** सातवें अध्यायमें आया है कि जो पापी होते हैं, वे मेरे
-शरण नहीं होते (7। 15) और यहाँ कहा है कि दुराचारी-से-दुराचारी भी
-अनन्यभावसे मेरा भजन करता है-- इन दोनों बातोंमें आपसमें विरोध प्रतीत होता
-है। इस विरोधको दूर करनेके लिये ही यहाँ **'अपि'** और **'चेत्'** ये दो पद
-दिये गये हैं। तात्पर्य है कि सातवें अध्यायमें 'दुष्कृती मनुष्य मेरे शरण
-नहीं होते' ऐसा कहकर उनके स्वभावका वर्णन किया है। परन्तु वे भी किसी
-कारणसे मेरे भजनमें लगना चाहें तो लग सकते हैं। मेरी तरफसे किसीको कोई मना
-नहीं है **(टिप्पणी प₀ 521.1);** क्योंकि किसी भी प्राणीके प्रति मेरा
-द्वेष नहीं है। ये भाव प्रकट करनेके लिये ही यहाँ **'अपि'** और **'चेत्'**
-पदोंका प्रयोग किया है।
+**'अपि चेत्'--** सातवें अध्यायमें आया है कि जो पापी होते हैं, वे मेरे शरण नहीं होते (7। 15) और यहाँ कहा है कि दुराचारी-से-दुराचारी भी अनन्यभावसे मेरा भजन करता है-- इन दोनों बातोंमें आपसमें विरोध प्रतीत होता है। इस विरोधको दूर करनेके लिये ही यहाँ **'अपि'** और **'चेत्'** ये दो पद दिये गये हैं। तात्पर्य है कि सातवें अध्यायमें 'दुष्कृती मनुष्य मेरे शरण नहीं होते' ऐसा कहकर उनके स्वभावका वर्णन किया है। परन्तु वे भी किसी कारणसे मेरे भजनमें लगना चाहें तो लग सकते हैं। मेरी तरफसे किसीको कोई मना नहीं है **(टिप्पणी प॰ 521.1);** क्योंकि किसी भी प्राणीके प्रति मेरा द्वेष नहीं है। ये भाव प्रकट करनेके लिये ही यहाँ **'अपि'** और **'चेत्'** पदोंका प्रयोग किया है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।9.30।। जिस विशेष अर्थ में भक्ति शब्द गीता में प्रयुक्त है उसकी यहाँ
-गौरवमयी प्रशंसा की गई है। भक्ति में प्रत्येक साधक पर होने वाले प्रभाव को
-दर्शाकर भक्ति का माहात्म्य यहाँ बताया गया है। गीता में वर्णित भक्ति का
-अर्थ है एकाग्रचित्त से अद्वैत स्वरूप ब्रह्म का आत्मरूप से अर्थात्
-एकत्वभाव से ध्यान करना। इस भक्ति साधना का अभ्यास दीर्घ काल तक आवश्यक
-तीव्रता और लगन से करने पर साधक के होने वाले विकास का क्रम यहाँ दर्शाया
-गया है। साधारणत; लोगों के मन में कुछ ऐसी धारणा बन गई है कि एक दुष्ट पापी
-या हतोत्साहित अपराधी वह बहिष्कृत व्यक्ति है; जो कदापि स्वर्ग के आंगन में
-प्रवेश करने का साहस नहीं कर सकता है। भ्रष्ट या अनैतिक पुरुष की ऐसी
-निन्दा करना वैदिक साहित्य के तात्पर्य और मर्म को विपरीत समझना है। यह
-वास्तव में दुर्भाग्यपूर्ण है। वेद पाप की निन्दा करते हैं; पापी की नहीं।
-पापी के पापपूर्ण कर्म उसके मन में स्थित अशुभ विचारों की केवल अभिव्यक्ति
-हैं। अत; यदि उसके विचारों की रचना या दिशा को बदला जा सके; तो उसके
-व्यवहार में भी निश्चित रूप से परिवर्तन होगा। जो व्यक्ति; समृद्ध होती हुई
-भक्ति के वातावरण में; अपने मन में सतत्ा ईश्वर को बनाये रखने में सफल हो
-गया है; उसके मानसिक जीवन का पुनर्वास इस प्रकार सम्पन्न होता है कि
-तत्पश्चात् वह पुन पापाचरण में प्रवृत्त नहीं हो सकता। यदि अतिशय दुराचारी
-भी मुझे भजता है गीता न केवल पापियों के लिए अपने द्वार खुले रखती है; वरन्
-ऐसा प्रतीत होता है कि इस दिव्य गान के गायक भगवान् श्रीकृष्ण एक
-धर्मप्रचारक के उत्साह के साथ समस्त पापियों को मुक्त करके उन्हें सुखी
-बनाना चाहते हैं। केवल जीवन की अशुद्धता और हीन कर्मों के कारण पापकर्मियों
-का आध्यात्मिक क्षेत्र में प्रवेश निषेध नहीं किया गया है। आग्रह केवल इस
-बात का है कि उस भक्त को अनन्य भाव से आत्मा की पूजा और चिन्तन करना चाहिए।
-यहाँ अनन्य शब्द का अर्थ साधक के मन से तथा ध्येय के स्वरूप से भी
-सम्बन्धित है। इसका समग्र अर्थ यह होगा कि भक्ति का निर्दिष्ट फल तभी
-प्राप्त होगा जब भक्त एकाग्रचित्त से अद्वैत और नित्य स्वरूप परमात्मा का
-ध्यान आत्मरूप से करेगा। इस अद्वैत आत्मा को भक्त के मूल स्वरूप से भिन्न
-नहीं समझना चाहिए। यही अनन्यभाव है। वह साधु ही मानने योग्य है भक्ति साधना
-को ग्रहण करने के पूर्व तक कोई व्यक्ति कितना ही दुष्ट और क्रूर क्यों न
-रहा हो; या उसका जीवन कितना ही अनियन्त्रित कामुकतापूर्ण क्यों न हो; जिस
-क्षण वह भक्तिपूर्वक आत्मचिन्तन के मार्ग पर प्रथम चरण रखता है; उसी क्षण
-से वह साधु ही मानने योग्य है; यह भगवान् श्रीकृष्ण का कथन है। इस प्रकार
-का पूर्वानुमानित कथन का प्रयोग सभी भाषाओं में किया जाता है। जैसे रोटी
-बनाना या चाय बनाना। वास्तव में केवल आटा गूँथा जा रहा था; या पानी गरम हो
-रहा था परन्तु फिर भी निकट भविष्य में क्रियाओं की पूर्णता रोटी बनने या
-चाय बनने में होती है; इसलिए उक्त प्रकार के वाक्य कहे जाते हैं। इसी
-प्रकार यहाँ भी जिस क्षण वह पापी पुरुष भक्ति मार्ग का आश्रय लेता है; उसी
-क्षण से वह साधु कहलाने योग्य हो जाता है; क्योंकि शीघ्र ही वह अपने
-अवगुणों से मुक्त होकर आध्यात्मिक वैभव के क्षेत्र में विकास और उन्नति को
-प्राप्त करने वाला होता है। यह पूर्वानुमानित कथन है। ऐसे पुरुष को साधु
-मानने का कारण यह है कि उसने यथार्थ निश्चय किया है। इस दिव्य जीवन में
-केवल दिनचर्या की अपेक्षा यथार्थ शुभ निश्चय अधिक महत्त्वपूर्ण है।
-बहुसंख्यक साधक उदास भाव से चिन्तित हुए अपने मार्ग पर केवल श्रमपूर्वक ऐसे
-चलते हैं; जैसे भूखे मर रहे पशु कसाईखाने की ओर बढ़ रहे हों ऐसा खिन्न उदास
-जुलूस कसाई के कुन्दे के अतिरिक्त कहीं और नहीं पहुँच सकता; जहाँ काल
-उन्हें टुकड़ेटुकड़े कर देता है जो पुरुष स्थिर एवं दृढ़ निश्चयपूर्वक;
-सजगता और उत्साह; प्रसन्नता और वीरता के साथ इस मार्ग पर अग्रसर होता है;
-वही निश्चित सफलता के गौरव को प्राप्त करता है। इसलिए; मुरलीमनोहर भगवान्
-श्रीकृष्ण विशेष बल देकर कहते हैं कि सम्यक् निश्चय कर लेने पर उसी क्षण से
-अतिशय दुराचारी पुरुष भी साधु ही मानने योग्य है; क्योंकि शीघ्र ही वह सफल
-ज्ञानी पुरुष बनने वाला है। आपके कथन में हम कैसे विश्वास कर लें इस
-अनन्यभक्ति का निश्चित प्रभाव क्या होता है इसे स्पष्ट करते हुए कहते हैं
---
+॥9.30॥ जिस विशेष अर्थ में भक्ति शब्द गीता में प्रयुक्त है उसकी यहाँ गौरवमयी प्रशंसा की गई है। भक्ति में प्रत्येक साधक पर होने वाले प्रभाव को दर्शाकर भक्ति का माहात्म्य यहाँ बताया गया है। गीता में वर्णित भक्ति का अर्थ है एकाग्रचित्त से अद्वैत स्वरूप ब्रह्म का आत्मरूप से अर्थात् एकत्वभाव से ध्यान करना। इस भक्ति साधना का अभ्यास दीर्घ काल तक आवश्यक तीव्रता और लगन से करने पर साधक के होने वाले विकास का क्रम यहाँ दर्शाया गया है। साधारणत; लोगों के मन में कुछ ऐसी धारणा बन गई है कि एक दुष्ट पापी या हतोत्साहित अपराधी वह बहिष्कृत व्यक्ति है; जो कदापि स्वर्ग के आंगन में प्रवेश करने का साहस नहीं कर सकता है। भ्रष्ट या अनैतिक पुरुष की ऐसी निन्दा करना वैदिक साहित्य के तात्पर्य और मर्म को विपरीत समझना है। यह वास्तव में दुर्भाग्यपूर्ण है। वेद पाप की निन्दा करते हैं; पापी की नहीं। पापी के पापपूर्ण कर्म उसके मन में स्थित अशुभ विचारों की केवल अभिव्यक्ति हैं। अत; यदि उसके विचारों की रचना या दिशा को बदला जा सके; तो उसके व्यवहार में भी निश्चित रूप से परिवर्तन होगा। जो व्यक्ति; समृद्ध होती हुई भक्ति के वातावरण में; अपने मन में सतत्ा ईश्वर को बनाये रखने में सफल हो गया है; उसके मानसिक जीवन का पुनर्वास इस प्रकार सम्पन्न होता है कि तत्पश्चात् वह पुन पापाचरण में प्रवृत्त नहीं हो सकता। यदि अतिशय दुराचारी भी मुझे भजता है गीता न केवल पापियों के लिए अपने द्वार खुले रखती है; वरन् ऐसा प्रतीत होता है कि इस दिव्य गान के गायक भगवान् श्रीकृष्ण एक धर्मप्रचारक के उत्साह के साथ समस्त पापियों को मुक्त करके उन्हें सुखी बनाना चाहते हैं। केवल जीवन की अशुद्धता और हीन कर्मों के कारण पापकर्मियों का आध्यात्मिक क्षेत्र में प्रवेश निषेध नहीं किया गया है। आग्रह केवल इस बात का है कि उस भक्त को अनन्य भाव से आत्मा की पूजा और चिन्तन करना चाहिए। यहाँ अनन्य शब्द का अर्थ साधक के मन से तथा ध्येय के स्वरूप से भी सम्बन्धित है। इसका समग्र अर्थ यह होगा कि भक्ति का निर्दिष्ट फल तभी प्राप्त होगा जब भक्त एकाग्रचित्त से अद्वैत और नित्य स्वरूप परमात्मा का ध्यान आत्मरूप से करेगा। इस अद्वैत आत्मा को भक्त के मूल स्वरूप से भिन्न नहीं समझना चाहिए। यही अनन्यभाव है। वह साधु ही मानने योग्य है भक्ति साधना को ग्रहण करने के पूर्व तक कोई व्यक्ति कितना ही दुष्ट और क्रूर क्यों न रहा हो; या उसका जीवन कितना ही अनियन्त्रित कामुकतापूर्ण क्यों न हो; जिस क्षण वह भक्तिपूर्वक आत्मचिन्तन के मार्ग पर प्रथम चरण रखता है; उसी क्षण से वह साधु ही मानने योग्य है; यह भगवान् श्रीकृष्ण का कथन है। इस प्रकार का पूर्वानुमानित कथन का प्रयोग सभी भाषाओं में किया जाता है। जैसे रोटी बनाना या चाय बनाना। वास्तव में केवल आटा गूँथा जा रहा था; या पानी गरम हो रहा था परन्तु फिर भी निकट भविष्य में क्रियाओं की पूर्णता रोटी बनने या चाय बनने में होती है; इसलिए उक्त प्रकार के वाक्य कहे जाते हैं। इसी प्रकार यहाँ भी जिस क्षण वह पापी पुरुष भक्ति मार्ग का आश्रय लेता है; उसी क्षण से वह साधु कहलाने योग्य हो जाता है; क्योंकि शीघ्र ही वह अपने अवगुणों से मुक्त होकर आध्यात्मिक वैभव के क्षेत्र में विकास और उन्नति को प्राप्त करने वाला होता है। यह पूर्वानुमानित कथन है। ऐसे पुरुष को साधु मानने का कारण यह है कि उसने यथार्थ निश्चय किया है। इस दिव्य जीवन में केवल दिनचर्या की अपेक्षा यथार्थ शुभ निश्चय अधिक महत्त्वपूर्ण है। बहुसंख्यक साधक उदास भाव से चिन्तित हुए अपने मार्ग पर केवल श्रमपूर्वक ऐसे चलते हैं; जैसे भूखे मर रहे पशु कसाईखाने की ओर बढ़ रहे हों ऐसा खिन्न उदास जुलूस कसाई के कुन्दे के अतिरिक्त कहीं और नहीं पहुँच सकता; जहाँ काल उन्हें टुकड़ेटुकड़े कर देता है जो पुरुष स्थिर एवं दृढ़ निश्चयपूर्वक; सजगता और उत्साह; प्रसन्नता और वीरता के साथ इस मार्ग पर अग्रसर होता है; वही निश्चित सफलता के गौरव को प्राप्त करता है। इसलिए; मुरलीमनोहर भगवान् श्रीकृष्ण विशेष बल देकर कहते हैं कि सम्यक् निश्चय कर लेने पर उसी क्षण से अतिशय दुराचारी पुरुष भी साधु ही मानने योग्य है; क्योंकि शीघ्र ही वह सफल ज्ञानी पुरुष बनने वाला है। आपके कथन में हम कैसे विश्वास कर लें इस अनन्यभक्ति का निश्चित प्रभाव क्या होता है इसे स्पष्ट करते हुए कहते हैं --
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।9.30।। यदि कोई अतिशय दुराचारी भी अनन्यभाव से मेरा भक्त होकर मुझे भजता
-है, वह साधु ही मानने योग्य है, क्योंकि वह यथार्थ निश्चय वाला है।।
+॥9.30॥ यदि कोई अतिशय दुराचारी भी अनन्यभाव से मेरा भक्त होकर मुझे भजता है, वह साधु ही मानने योग्य है, क्योंकि वह यथार्थ निश्चय वाला है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+यदि कोई अतिशय दुराचारी भी अनन्यभावसे मेरा भक्त होकर मुझको भजता है[३_३०] तो वह साधु ही माननेयोग्य है; क्योंकि वह यथार्थ निश्चयवाला है। अर्थात् उसने भलीभाँति निश्चय कर लिया है कि परमेश्वरके भजनके समान अन्य कुछ भी नहीं है[४]॥
+
+[४]:जिसने यह दृढ़ निश्चय कर लिया है कि ‘भगवान् पतितपावन, सबके सुहृद्, सर्वशक्तिमान्, परम दयालु, सर्वज्ञ, सबके स्वामी और सर्वोतम हैं एवं उनका भजन करना ही मनुष्य-जीवनका परम कर्तव्य है; इससे समस्त पापों और पाप-वासनाओंका समूल नाश होकर भगवत्कृपासे मुझको अपने-आप ही भगवत्प्राप्ति हो जायगी।’—यह बहुत ही उत्तम और यथार्थ निश्चय है। भगवान् कहते हैं कि जिसका ऐसा निश्चय है, वह मेरा भक्त है और मेरी भक्तिके प्रतापसे वह शीघ्र ही पूर्ण धर्मात्मा हो जायगा। अतएव उसे पापी या दुष्ट न मानकर साधु ही मानना उचित है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥9.30॥ यदि बहुत दुराचारी व्यक्ति भी अनन्य भाव से मुझे भजता है तो उसे साधु पुरूष ही समझना चाहिये क्योंकि उसने उत्तम निर्णय कर लिया है ।
 </details>
 </details>
 

@@ -16,10 +16,16 @@ title = "20 प्रकृतिम् पुरुषम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/20_prakRtim_puruSham.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि।  
 विकारांश्च गुणांश्चैव विद्धि प्रकृतिसंभवान्॥13.20॥
+</details>
+
+<details><summary>मूलम् - गोरक्षपुर-पाठः</summary>
+
+प्रकृतिं पुरुषं चैव विद्धयनादी उभावपि।  
+विकारांश्च गुणांश्चैव विद्धि प्रकृतिसम्भवान् ॥ १९ ॥
 </details>
 </details>
 
@@ -33,6 +39,7 @@ title = "20 प्रकृतिम् पुरुषम्"
 ॥13.19॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.20॥ **अथ बन्ध-हेतुः** इत्य् अनेन सङ्गृहीतं **प्रकृतिं पुरुषम्** इत्यारभ्य विवेकानुसन्धानात् पूर्वस्यार्थं विविनक्ति -- **अथे**ति।  
@@ -43,6 +50,7 @@ title = "20 प्रकृतिम् पुरुषम्"
 प्रकृति-पुरुषाव् **उभा**व् अन्योन्य-संसृष्टा**व् अनादी** इति **विद्धि**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Know this Prakrti and Purusa (self) are uncreated and are beginningless.
@@ -61,6 +69,7 @@ Know this Prakrti and Purusa (self) are uncreated and are beginningless.
 अमानित्वादिकांश् **च गुणान्** मोक्ष-हेतु-भूतान् **प्रकृति-सम्भवान् विद्धि**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Know that the modifications, desire, hatred etc., which cause bondage, and the alities of modesty etc., which cause release, originate from Prakrti.
@@ -81,6 +90,7 @@ Know that the modifications, desire, hatred etc., which cause bondage, and the a
 सैवामानित्वादिभिः स्व-विकारैः पुरुषस्यापवर्ग-हेतुर् भवतीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Prakrti, having no beginning, develops into the form of the body, and conjoint with the self, causes bondage through its own transformations such as desire and hatred. The same Prakrti, through its transformations like modesty etc., causes release. Such is the meaning.
@@ -98,6 +108,7 @@ The Prakrti, having no beginning, develops into the form of the body, and conjoi
 संसृष्टयोः प्रकृति-पुरुषयोः कार्य-भेदम् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The difference in the functions of Prakrti and Purusa in combination is stated -
@@ -107,7 +118,28 @@ The difference in the functions of Prakrti and Purusa in combination is stated -
 
 <details><summary>Govindacharya</summary>
 
-'"For creating effect and instruments, matter is said to be the cause; for experiencing joys and griefs, the soul is said to be the cause.'
+'In brief has thus been told (thee what is) Kshetra, Knowledge and the Knowable. My Bhakta, well knowing this, is fitted for My state.'
+
+Thus, a concise description of what constitutes the principle of Kshetra has been given beginning with: 'The great Elements, Ahaṅkāra etc.,' (Gī: XII-5). and ending with: '.........the aggregate, the basis for the soul (Gī: XIII-6); of the Knowledge-means by which to know the Knowable soul-principle in; 'Reverence etc' (Gī: XIII-7) up to: 'Meditation of Knowledge regarding (spiritual) truths' (Gī: XIII-11) and of the truths regarding the Knowable or Kshetrajña-principle, in: 'Beginningless having Me as Goal etc' (Gī: XIII-12) up to: 'Centred in every heart' (Gī: XIII-17).
+
+My bhakta knowing this = knowing the truths regarding (1) Kshetra, (2) the means by which to reach the (or realize) soul-nature as distinct from Kshetra, and (3) Kshetrajña.
+
+Is fitted for My state: My state is My nature, different from saṁsāra (material mundane existence). To reach this state he becomes competent.
+
+Now (1) the beginninglessness of the conjoint state of the two distinct-natured verities, matter and soul, (2) the difference of function which (in union) each is supposed to perform and (3) how these two principles came to be conjoined, will be treated of:
+
+Know that from time out of beginning, exist matter (prakṛiti) and soul (purusha) enmeshed together.
+
+Vikāras=lit: or spirit modifications of properties= unspiritual tendencies or qualities=passions.
+
+Guṇas=lit: qualities=good qualities=virtues. Passions are desire, hatred etc., which forge bondage (bandha); and Virtues are 'Reverence etc,'—qualities which effectuate liberation (moksha).
+
+Matter in union with Soul, perpetuating from item immemorial,—evolved as body (kshetra)—conduces by its modifications of desire, aversion etc., to bind him (the soul); and the same prakṛiti (matter), by its modifications of 'Reverence' etc., constitutes the cause of soul's emancipation.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Know that both PrakRuthi (the Muula-PrakRuthi with 5 elements – Earth, Water, Fire, Wind and Ether) and the Purusha (the Self) have No beginning. Also know that all modifications (like desires, hatred, jealousy etc.., that lead to bondage and repeated births in samsaara) and all the different attributes (GuNa-s, like modesty, absence of ego, ahimsa etc…, lead a person to Salvation - liberation from the repeated cycles of births-&-deaths) are born of PrakRuthi.
 </details>
 </details>
 
@@ -119,239 +151,264 @@ The difference in the functions of Prakrti and Purusa in combination is stated -
 <details><summary>शङ्करः</summary>
 
 ॥13.20॥ --,**प्रकृतिं पुरुषं चैव** ईश्वरस्य प्रकृती तौ प्रकृति-पुरुषौ **उभावपि  
-अनादि विद्धि;** न विद्यते आदिः ययोः तौ अनादी।  
-नित्येश्वरत्वात् ईश्वरस्य तत्-प्रकृत्योर् अपि युक्तं नित्यत्वेन भवितुम्।  
-प्रकृति-द्वयवत्त्वम् एव हि ईश्वरस्य ईश्वरत्वम्।  
-याभ्यां प्रकृतिभ्याम् ईश्वरः जगद्-उत्पत्ति-स्थिति-प्रलय-हेतुः;  
-ते द्वे अनादी सत्यौ संसारस्य कारणम्॥  
-न आदी अनादी इति तत्-पुरुष-समासं केचित् वर्णयन्ति।  
-तेन हि किल ईश्वरस्य कारणत्वं सिध्यति।  
-यदि पुनः प्रकृति-पुरुषाव् एव नित्यौ स्यातां  
-तत्-कृतम् एव जगत् न ईश्वरस्य जगतः कर्तृत्वम्।  
-तत् असत् प्राक् प्रकृति-पुरुषयोः उत्पत्तेः ईशितव्याभावात् ईश्वरस्य अनीश्वरत्व-प्रसङ्गात्; संसारस्य निर्निमित्तत्वे  
-अनिर्मोक्ष-प्रसङ्गात् शास्त्रानर्थक्य-प्रसङ्गात् बन्ध-मोक्षाभाव-प्रसङ्गाच् च।  
-नित्यत्वे पुनः ईश्वरस्य प्रकृत्योः सर्वम् एतत् उपपन्नं भवेत्।  
-कथम् **विकारांश् च गुणांश्चैव** वक्ष्यमाणान् विकारान् बुद्ध्यादिदेहेन्द्रियान्तान् गुणांश् च सुख-दुःख-मोह-प्रत्ययाकार-परिणतान् **विद्धि** जानीहि **  
-प्रकृति-संभवान्;** प्रकृतिः ईश्वरस्य विकार-कारण-शक्तिः  
-त्रिगुणात्मिका माया; सा संभवो येषां विकाराणां गुणानां च तान् विकारान् गुणांश् च विद्धि  
-प्रकृति-संभवान् प्रकृति-परिणामान्॥  
-के पुनः ते विकाराः गुणाश् च प्रकृति-संभवाः --,
-</details>
+अनादि विद्धि;** न विद्यते आदिः ययोः तौ अनादी।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.20॥ --,**प्रकृतिं पुरुषं चैव** ईश्वरस्य प्रकृती तौ प्रकृतिपुरुषौ **उभावपि अनादि विद्धि;** न विद्यते आदिः ययोः तौ अनादी। नित्येश्वरत्वात् ईश्वरस्य तत्प्रकृत्योरपि युक्तं नित्यत्वेन भवितुम्। प्रकृतिद्वयवत्त्वमेव हि ईश्वरस्य ईश्वरत्वम्। याभ्यां प्रकृतिभ्याम् ईश्वरः जगदुत्पत्तिस्थितिप्रलयहेतुः; ते द्वे अनादी सत्यौ संसारस्य कारणम्॥ न आदी अनादी इति तत्पुरुषसमासं केचित् वर्णयन्ति। तेन हि किल ईश्वरस्य कारणत्वं सिध्यति। यदि पुनः प्रकृतिपुरुषावेव नित्यौ स्यातां तत्कृतमेव जगत् न ईश्वरस्य जगतः कर्तृत्वम्। तत् असत् प्राक् प्रकृतिपुरुषयोः उत्पत्तेः ईशितव्याभावात् ईश्वरस्य अनीश्वरत्वप्रसङ्गात्; संसारस्य निर्निमित्तत्वे अनिर्मोक्षप्रसङ्गात् शास्त्रानर्थक्यप्रसङ्गात् बन्धमोक्षाभावप्रसङ्गाच्च। नित्यत्वे पुनः ईश्वरस्य प्रकृत्योः सर्वमेतत् उपपन्नं भवेत्। कथम् **विकारांश्च गुणांश्चैव** वक्ष्यमाणान्विकारान् बुद्ध्यादिदेहेन्द्रियान्तान् गुणांश्च सुखदुःखमोहप्रत्ययाकारपरिणतान् **विद्धि** जानीहि **प्रकृतिसंभवान्;** प्रकृतिः ईश्वरस्य विकारकारणशक्तिः त्रिगुणात्मिका माया; सा संभवो येषां विकाराणां गुणानां च तान् विकारान् गुणांश्च विद्धि प्रकृतिसंभवान् प्रकृतिपरिणामान्॥ के पुनः ते विकाराः गुणाश्च प्रकृतिसंभवाः --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.20 Viddhi, know; ubhau, both; prakrtim Nature; and also the purusam,
-individual soul;-these two; Nature and the soul. the aspects of God-to
-be api, verily; anadi, without beginning. Those two that have no
-beginning (adi), are anadi. Since the godhood of God is eternal,
-therefore it is logical that even His aspects also should have
-eternality. For God's god-hood consists verily in having the two
-aspects. Those two aspects through which God becomes the cause of
-creation, continuance and dissolution of the Universe, and which are
-beginningless, are the sources of mundane existence. Some interpret the
-phrase anadi in the tatpurusa \[Tatpurusa: Name of a class of compounds
-in which the first member determines the sense of the other members, or
-in which the last member is defined or alified by the first, without
-losing its original independence.-V.S.A.\] sense of na adi, not primeval
-(not cause). (According to them) thery indeed is established the
-causality of God. Again, if Nature and soul themselves be eternal, the
-mundane existence would surely be their creation, and the causality of
-the mundane existence would not be God's. That is wrong because, there
-being nothing to rule over before the emergence of Nature and soul,
-there will arise the contingency of God ceasing to be God! And if the
-mundane state be uncaused \[Uncaused, i.e. not caused by Nature and
-soul, but by God independently of those two aspects.\] there arises the
-contingency of the absence of Liberation, \[If God were. Himself the
-sole cause of mundane existence, independently of His two aspects, then
-it would be endless because there would be nothing to prevent liberated
-souls from being put under bondage again.\] the scriptures becoming
-useless, and the absence of bondage and freedom. On the other hand, all
-these become justifiable if God and the two aspects be eternal. How;
-Viddhi, know; the vikaran, modifications that will be spoken of-the
-intellect etc., the body and the organs; ca eva, as also; gunan, the
-alities (sattva etc.)-manifest in the form of the mental states of
-happiness, sorrow and attachment; as prakriti-sambhavan, born of Nature.
-Nature, Maya, is the power of God, which is the cause of the
-modifications and which consists of the three alities. Those
-modifications and alities, which have that Nature as their source,-know
-those modifications and alities as 'born of Nature', as transformations
-of Nature. Which again, are those modifications and alities born of
-Nature;
+13.20 Viddhi, know; ubhau, both; prakrtim Nature; and also the purusam, individual soul;-these two; Nature and the soul. the aspects of God-to be api, verily; anadi, without beginning.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.20॥ सातवें अध्यायमें ईश्वरकी क्षेत्र और क्षेत्रज्ञरूप अपरा और परा
--- दो प्रकृतियाँ बतलायी गयी हैं तथा यह भी कहा गया है कि ये दोनों
-प्रकृतियाँ समस्त प्राणियोंकी योनि ( कारण ) हैं। अब यह बात बतलायी जाती है
-कि वे क्षेत्र और क्षेत्रज्ञरूप दोनों प्रकृतियाँ सब भूतोंकी योनि किस
-प्रकार हैं --, प्रकृति और पुरुष जो कि ईश्वरकी प्रकृतियाँ हैं; उन दोनोंको
-ही तू अनादि जान। जिनका आदि न हो उनका नाम अनादि है। ईश्वरका ईश्वरत्व
-नित्य होनेके कारण उसकी दोनों प्रकृतियोंका भी नित्य होना उचित ही है
-क्योंकि इन दोनों प्रकृतियोंसे युक्त होना ही ईश्वरकी ईश्वरता है। जिन
-दोनों प्रकृतियोंद्वारा ईश्वर जगत्की उत्पत्ति स्थिति और प्रलयका कारण है;
-वे दोनों अनादिसिद्ध ही संसारकी कारण हैं। कोईकोई टीकाकार जो आदि ( कारण )
-नहीं हैं वे अनादि कहे जाते हैं; इस प्रकार यहाँ तत्पुरुषसमासका वर्णन करते
-हैं ( और कहते हैं कि ) इससे केवल ईश्वर ही जगत्का कारण है; यह बात,सिद्ध
-होती है। यदि प्रकृति और पुरुषको नित्य माना जाय तो संसार उन्हींका रचा हुआ
-माना जायगा; ईश्वर जगत्का कर्ता सिद्ध न होगा। किंतु ऐसा मानना ठीक नहीं
-क्योंकि ( यदि प्रकृति और पुरुषको नित्य न माने तो ) प्रकृति और पुरुषकी
-उत्पत्तिसे पूर्व शासन करने योग्य वस्तुका अभाव होनेसे ईश्वरमें
-अनीश्वरताका प्रसङ्ग आ जाता है। तथा संसारको बिना निमित्तके उत्पन्न हुआ
-माननेसे उसके अन्तके अभावका प्रसङ्ग; शास्त्रकी व्यर्थताका प्रसङ्ग और
-बन्धमोक्षके अभावका प्रसङ्ग प्राप्त होता है; ( इसलिये भी उपर्युक्त अर्थ
-ठीक नहीं है। ) परंतु ईश्वरकी इन दोनों प्रकृतियोंको नित्य मान लेनेसे यह
-सब व्यवस्था ठीक हो जाती है। कैसे ( सो कहते हैं -- ) विकारोंको और गुणोंको
-तू प्रकृतिसे उत्पन्न जान अर्थात् बुद्धिसे लेकर शरीर और इन्द्रियोंतक अगले
-श्लोकमें बतलाये हुए विकारोंको तथा सुखदुःख और मोह आदि वृत्तियोंके रूपमें
-परिणत हुए तीनों गुणोंको तू प्रकृतिसे उत्पन्न हुए जान। अभिप्राय यह है कि
-विकारोंकी कारणरूपा जो ईश्वरकी त्रिगुणमयी माया शक्ति है; उसका नाम प्रकृति
-है। वह जिन विकारों और गुणोंको उत्पन्न करनेवाली है; उन विकारों और गुणोंको
-तू प्रकृतिजनित -- प्रकृतिके ही परिणाम समझ।
+॥13.20॥ सातवें अध्यायमें ईश्वरकी क्षेत्र और क्षेत्रज्ञरूप अपरा और परा -- दो प्रकृतियाँ बतलायी गयी हैं तथा यह भी कहा गया है कि ये दोनों प्रकृतियाँ समस्त प्राणियोंकी योनि ( कारण ) हैं। अब यह बात बतलायी जाती है कि वे क्षेत्र और क्षेत्रज्ञरूप दोनों प्रकृतियाँ सब भूतोंकी योनि किस प्रकार हैं --, प्रकृति और पुरुष जो कि ईश्वरकी प्रकृतियाँ हैं; उन दोनोंको ही तू अनादि जान।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.19॥ प्रकृतिमित्यादि वक्ष्यमाणम् अनन्तर-पूर्व-ग्रन्थ-संबन्धीत्याशङ्क्य
-व्यवहितेन संबन्धार्थं व्यवहितमनुवदति -- **तत्रेति।** तयोश् च
-प्रकृत्योर् उक्तं भूत-कारणत्वमित्याह -- **एतद् इति।** भूतानाम् इव प्रकृत्योर् अपि
-प्रकृत्य्-अन्तरापेक्षयानवस्थानान्न भूत-योनितेति शङ्कते -- **क्षेत्रेति।**
-तत्राकृताभ्यागमादि-वारणाय बन्धस्य निदान-ज्ञानार्थमात्मनो
-विक्रियावत्त्वादि-दोष-निरासार्थं च प्रकृति-पुरुषयोर् अनादित्वं
-क्षेत्रत्वेनोक्तानां प्रकृतिंप्रति विकार-भावं च दर्शयति -- **अयम् अर्थ
-इति।** स च यो यत् स्वभावश्चेत्युद्दिष्टं व्याचष्टे -- **प्रकृतिम् इति।**
-ईश्वस्यापरा प्रकृतिर् अत्र प्रकृति-शब्देनोक्ता परा तु प्रकृतिर् जीवाख्या
-पुरुष-शब्देन विवक्षितेति व्याकरोति -- **ईश्वरस्येति।** तयोर् अनादित्वं
-व्युत्पादयति -- **नेत्यादिना।** तत्र युक्तिम् आह --
-**नित्यत्वाद् ईश्वरस्येति।** ईश्वरस्योक्त-प्रकृति-द्वयवत्त्वं
-कथम् इत्य् आशङ्क्याह -- **प्रकृतीति।** तस्य जगज्-जन्मादौ
-स्वातन्त्र्यम् एवेश्वरत्वं न प्रकृतिद्वयवत्वमित्याशङ्क्याह --
-**याभ्याम् इति।** प्रकृत्योर् अनादित्वं कुत्रोपयुक्तमित्याशङ्क्याह -- **ते
-इति।** मतान्तरम् आह -- **नेत्यादिना।** तयोर् मूल-कारणत्वाभावे कस्य
-तद् एष्टव्यम् इत्याशङ्क्याह -- **तेन हीति।** प्रकृत्योर् एव मूल-कारणत्वे
-श्रुति-स्मृति-सिद्धम् ईश्वरस्य तथात्वं न स्याद् इत्याह -- **यदीति।**
-प्रकृति-द्वयस्य कार्यत्व-पक्षं प्रत्याह -- **तद् असद् इति।** किञ्च
-प्रकृति-द्वयम् अनपेक्ष्येश्वरस्य संसार-हेतुत्वे स्वातन्त्र्यान् मुक्तानाम् अपि
-ततः  
+॥13.19॥ प्रकृतिमित्यादि वक्ष्यमाणम् अनन्तर-पूर्व-ग्रन्थ-संबन्धीत्याशङ्क्य व्यवहितेन संबन्धार्थं व्यवहितमनुवदति -- **तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+प्रगिरुदियुम्, पुरुषऩुम् ईस्वरऩुडैय इरु प्रक्रुदिगळ्। अव्विरु प्रक्रुदि, पुरुषर्गळुम् अनादि ऎऩ्ऱु अऱि। अवैगळुक्कु आदि इल्लाददिऩाल् अव्विरण्डुम् अनादि।
+
+</details>
+
+</details>
+
   
-संसाराप् तेरनिषेधान् मोक्ष-शास्त्राप्रामाण्यान्न तस्यैव संसार-हेतुतेत्याह --
-**संसारस्येति।** निर्निमित्तत्वं प्रकृति-द्वयापेक्षाम् ऋते परस्यैव
-निमित्तत्वम् इति यावत्।  
-किञ्च कार्यत्वे प्रकृत्योस् तद् उदयात् पूर्वं
-बन्धाभावे तद् विश्लेषात्मनो मोक्षस्याभावात् कदाचिद् उभयाभावे
-पुनस् तदप्रसङ्गान्न प्रकृति-द्वयस्य कार्यतेत्याह -- **बन्धेति।**
-प्रकृत्योर् मूल-कारणत्वे नानुपपत्तिर् इत्याह -- **नित्यत्व इति।** स्व-पक्षे
-दोषाभावं प्रश्न-पूर्वकं प्रपञ्चयति -- **कथम् इत्य्-आदिना।** संभवः
-सत्ता-प्रापको हेतुः प्रकृतेरनादित्वे विकाराणां गुणानां च
-तत्-कार्यत्वाद् आत्मनो निर्विकारत्वं निर्गुणत्वं च सिध्यतीति भावः।
+नित्येश्वरत्वात् ईश्वरस्य तत्-प्रकृत्योर् अपि युक्तं नित्यत्वेन भवितुम्।   
+प्रकृति-द्वयवत्त्वम् एव हि ईश्वरस्य ईश्वरत्वम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Those two that have no beginning (adi), are anadi. Since the godhood of God is eternal, therefore it is logical that even His aspects also should have eternality. For God's god-hood consists verily in having the two aspects.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिनका आदि न हो उनका नाम अनादि है। ईश्वरका ईश्वरत्व नित्य होनेके कारण उसकी दोनों प्रकृतियोंका भी नित्य होना उचित ही है क्योंकि इन दोनों प्रकृतियोंसे युक्त होना ही ईश्वरकी ईश्वरता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तयोश् च प्रकृत्योर् उक्तं भूत-कारणत्वमित्याह -- **एतद् इति।** भूतानाम् इव प्रकृत्योर् अपि प्रकृत्य्-अन्तरापेक्षयानवस्थानान्न भूत-योनितेति शङ्कते -- **क्षेत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ईस्वरऩुडैय ईस्वरत्तुवम् नित्यमाऩदिऩाल् ईस्वरऩुडैय अव्विरु प्रक्रुदिगळुम् नित्यमाय् इरुत्तल् पॊरुत्तमुडैयदागुम्। इन्द इरण्डु प्रक्रुदिगळै उडैयवऩ् आदलाल् ताऩ् अऩ्ऱो ईस्वरऩुडैय ईस्वरत्तुवम्।
+
+</details>
+
+</details>
+
+  
+याभ्यां प्रकृतिभ्याम् ईश्वरः जगद्-उत्पत्ति-स्थिति-प्रलय-हेतुः;  
+ते द्वे अनादी सत्यौ संसारस्य कारणम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Those two aspects through which God becomes the cause of creation, continuance and dissolution of the Universe, and which are beginningless, are the sources of mundane existence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिन दोनों प्रकृतियोंद्वारा ईश्वर जगत्की उत्पत्ति स्थिति और प्रलयका कारण है; वे दोनों अनादिसिद्ध ही संसारकी कारण हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्विरु प्रक्रुदियिऩाल् ईस्वरऩ् जगत्तिऩ् उऱ्पत्ति, स्ति ति, लयत्तिऱ्कु कारणमागिऱाऩ्। अव्विरु अनादियिऩ् इरुप्पु सम् सारत्तिऱ्कु कारणमागिऱदु।
+
+</details>
+
+</details>
+
+  
+न आदी अनादी इति तत्-पुरुष-समासं केचित् वर्णयन्ति।   
+तेन हि किल ईश्वरस्य कारणत्वं सिध्यति।   
+यदि पुनः प्रकृति-पुरुषाव् एव नित्यौ स्यातां  
+तत्-कृतम् एव जगत् न ईश्वरस्य जगतः कर्तृत्वम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Some interpret the phrase anadi in the tatpurusa \[Tatpurusa: Name of a class of compounds in which the first member determines the sense of the other members, or in which the last member is defined or alified by the first, without losing its original independence.-V.S.A.\] sense of na adi, not primeval (not cause). (According to them) thery indeed is established the causality of God. Again, if Nature and soul themselves be eternal, the mundane existence would surely be their creation, and the causality of the mundane existence would not be God's.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कोईकोई टीकाकार जो आदि ( कारण ) नहीं हैं वे अनादि कहे जाते हैं; इस प्रकार यहाँ तत्पुरुषसमासका वर्णन करते हैं ( और कहते हैं कि ) इससे केवल ईश्वर ही जगत्का कारण है; यह बात,सिद्ध होती है। यदि प्रकृति और पुरुषको नित्य माना जाय तो संसार उन्हींका रचा हुआ माना जायगा; ईश्वर जगत्का कर्ता सिद्ध न होगा। किंतु ऐसा मानना ठीक नहीं क्योंकि ( यदि प्रकृति और पुरुषको नित्य न माने तो ) प्रकृति और पुरुषकी उत्पत्तिसे पूर्व शासन करने योग्य वस्तुका अभाव होनेसे ईश्वरमें अनीश्वरताका प्रसङ्ग आ जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्राकृताभ्यागमादि-वारणाय बन्धस्य निदान-ज्ञानार्थमात्मनो विक्रियावत्त्वादि-दोष-निरासार्थं च प्रकृति-पुरुषयोर् अनादित्वं क्षेत्रत्वेनोक्तानां प्रकृतिंप्रति विकार-भावं च दर्शयति -- **अयम् अर्थ इति।** स च यो यत् स्वभावश्चेत्युद्दिष्टं व्याचष्टे -- **प्रकृतिम् इति।** ईश्वस्यापरा प्रकृतिर् अत्र प्रकृति-शब्देनोक्ता परा तु प्रकृतिर् जीवाख्या पुरुष-शब्देन विवक्षितेति व्याकरोति -- **ईश्वरस्येति।** तयोर् अनादित्वं व्युत्पादयति -- **नेत्यादिना।** तत्र युक्तिम् आह -- **नित्यत्वाद् ईश्वरस्येति।** ईश्वरस्योक्त-प्रकृति-द्वयवत्त्वं कथम् इत्य् आशङ्क्याह -- **प्रकृतीति।** तस्य जगज्-जन्मादौ स्वातन्त्र्यम् एवेश्वरत्वं न प्रकृतिद्वयवत्वमित्याशङ्क्याह -- **याभ्याम् इति।** प्रकृत्योर् अनादित्वं कुत्रोपयुक्तमित्याशङ्क्याह -- **ते इति।** मतान्तरम् आह -- **नेत्यादिना।** तयोर् मूल-कारणत्वाभावे कस्य तद् एष्टव्यम् इत्याशङ्क्याह -- **तेन हीति।** प्रकृत्योर् एव मूल-कारणत्वे श्रुति-स्मृति-सिद्धम् ईश्वरस्य तथात्वं न स्याद् इत्याह -- **यदीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आदि इल्लै ऎऩ्बदु अनादि ऎऩ्ऱु तत्पुरुष समासत्ताल् सिलर् वर्णिक्किऱार्गळ्। अदऩाल् अल्लवा ईस्वरऩुक्कु कारणत्तुवम् सित्तिक्किऱदु। प्रक्रुदि, पुरुषऩ् इवर्गळै नित्यम् ऎऩक्कॊण्डाल् संसारमाऩदु अवैगळाल् एऱ्पट्टदु ऎऩ आगुम्। ईस्वरऩ् जगत्तिऱ्कु कर्त्ता ऎऩ्बदु सित्तिक्कादु।
+
+</details>
+
+</details>
+
+  
+तत् असत् प्राक् प्रकृति-पुरुषयोः उत्पत्तेः ईशितव्याभावात् ईश्वरस्य अनीश्वरत्व-प्रसङ्गात्; संसारस्य निर्निमित्तत्वे  
+अनिर्मोक्ष-प्रसङ्गात् शास्त्रानर्थक्य-प्रसङ्गात् बन्ध-मोक्षाभाव-प्रसङ्गाच् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That is wrong because, there being nothing to rule over before the emergence of Nature and soul, there will arise the contingency of God ceasing to be God! And if the mundane state be uncaused \[Uncaused, i.e. not caused by Nature and soul, but by God independently of those two aspects.\] there arises the contingency of the absence of Liberation, \[If God were. Himself the sole cause of mundane existence, independently of His two aspects, then it would be endless because there would be nothing to prevent liberated souls from being put under bondage again.\] the scriptures becoming useless, and the absence of bondage and freedom.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा संसारको बिना निमित्तके उत्पन्न हुआ माननेसे उसके अन्तके अभावका प्रसङ्ग; शास्त्रकी व्यर्थताका प्रसङ्ग और बन्धमोक्षके अभावका प्रसङ्ग प्राप्त होता है; ( इसलिये भी उपर्युक्त अर्थ ठीक नहीं है। ) परंतु ईश्वरकी इन दोनों प्रकृतियोंको नित्य मान लेनेसे यह सब व्यवस्था ठीक हो जाती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रकृति-द्वयस्य कार्यत्व-पक्षं प्रत्याह -- **तद् असद् इति।** किञ्च प्रकृति-द्वयम् अनपेक्ष्येश्वरस्य संसार-हेतुत्वे स्वातन्त्र्यान् मुक्तानाम् अपि ततः  
+  
+संसाराप् तेरनिषेधान् मोक्ष-शास्त्राप्रामाण्यान्न तस्यैव संसार-हेतुतेत्याह -- **संसारस्येति।** निर्निमित्तत्वं प्रकृति-द्वयापेक्षाम् ऋते परस्यैव निमित्तत्वम् इति यावत्। किञ्च कार्यत्वे प्रकृत्योस् तद् उदयात् पूर्वं बन्धाभावे तद् विश्लेषात्मनो मोक्षस्याभावात् कदाचिद् उभयाभावे पुनस् तदप्रसङ्गान्न प्रकृति-द्वयस्य कार्यतेत्याह -- **बन्धेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु कूऱुवदु सरियल्ल। एऩ् ऎऩिल् प्रक्रुदि, पुरुषऩ्, उत्पत्तिक्कु मुऩ् ईस्वरऩुक्कु ईस्वरत्तुवम् इल्लाददाल् ईस् वरत्तऩ्मै अऱ्ऱदागिविडुम् तोषम् एऱ्पडुम्।
+
+अव्वाऱाऩाल् संसारत्तिऱ्कु निमित्तम् इल्लाददिऩाल् मोक्षम् इल्लै ऎऩ्ऱागिविडुम्। आदलाल् पन्दमोक्षम् इल्लाददिऩाल् सास्तिरम् वीण् ऎऩ्ऱु आगिविडुम्।
+
+</details>
+
+</details>
+
+  
+नित्यत्वे पुनः ईश्वरस्य प्रकृत्योः सर्वम् एतत् उपपन्नं भवेत्।   
+कथम् **विकारांश् च गुणांश्चैव** वक्ष्यमाणान् विकारान् बुद्ध्यादिदेहेन्द्रियान्तान् गुणांश् च सुख-दुःख-मोह-प्रत्ययाकार-परिणतान् **विद्धि** जानीहि **  
+प्रकृति-संभवान्;** प्रकृतिः ईश्वरस्य विकार-कारण-शक्तिः  
+त्रिगुणात्मिका माया; सा संभवो येषां विकाराणां गुणानां च तान् विकारान् गुणांश् च विद्धि  
+प्रकृति-संभवान् प्रकृति-परिणामान्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+On the other hand, all these become justifiable if God and the two aspects be eternal. How; Viddhi, know; the vikaran, modifications that will be spoken of-the intellect etc., the body and the organs; ca eva, as also; gunan, the alities (sattva etc.)-manifest in the form of the mental states of happiness, sorrow and attachment; as prakriti-sambhavan, born of Nature. Nature, Maya, is the power of God, which is the cause of the modifications and which consists of the three alities. Those modifications and alities, which have that Nature as their source,-know those modifications and alities as 'born of Nature', as transformations of Nature.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कैसे ( सो कहते हैं -- ) विकारोंको और गुणोंको तू प्रकृतिसे उत्पन्न जान अर्थात् बुद्धिसे लेकर शरीर और इन्द्रियोंतक अगले श्लोकमें बतलाये हुए विकारोंको तथा सुखदुःख और मोह आदि वृत्तियोंके रूपमें परिणत हुए तीनों गुणोंको तू प्रकृतिसे उत्पन्न हुए जान। अभिप्राय यह है कि विकारोंकी कारणरूपा जो ईश्वरकी त्रिगुणमयी माया शक्ति है; उसका नाम प्रकृति है। वह जिन विकारों और गुणोंको उत्पन्न करनेवाली है; उन विकारों और गुणोंको तू प्रकृतिजनित -- प्रकृतिके ही परिणाम समझ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रकृत्योर् मूल-कारणत्वे नानुपपत्तिर् इत्याह -- **नित्यत्व इति।** स्व-पक्षे दोषाभावं प्रश्न-पूर्वकं प्रपञ्चयति -- **कथम् इत्य्-आदिना।** संभवः सत्ता-प्रापको हेतुः प्रकृतेरनादित्वे विकाराणां गुणानां च तत्-कार्यत्वाद् आत्मनो निर्विकारत्वं निर्गुणत्वं च सिध्यतीति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु
+
+इऩि कूऱप्पोगिऱबुत्ति मुदलिय तेहेन्दिरिय विगारङ्गळागिय अन्द कुणङ्गळै सुग, तुक्क, मोह, विरुत्तिगळाग परिणामम् अडैन्दवैगळ् प्रक्रुदियिऩाल् उण्डाऩवै ऎऩ्ऱु अऱि।
+
+विगारङ्गळिऩ् कारणरूबमाऩ ऎन्द त्रिगुणात्मग माया सक्ति इरुक्किऱदो अदऩुडैय पॆयर् प्रक्रुदि। ऎन्द विगारङ्गळुम्, कुणङ्गळुम् उण्डागिऩ्ऱऩवो अन्द विगारङ्गळुम्, कुणङ्गळुम् प्रक्रुदियिऩाल् उण्डाऩवै। प्रक्रुदियिऩ् परि णामम् ऎऩ्ऱु अऱि।
+
+</details>
+
+</details>
+
+  
+के पुनः ते विकाराः गुणाश् च प्रकृति-संभवाः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Which again, are those modifications and alities born of Nature;
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरक्रुदियिऩाल् उण्डाऩ अन्द विगारङ्गळुम्, कुणङ्गळुम् ऎवै?
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.20॥ एवं क्षेत्रं शरीराख्यमव्यक्तमुक्तं तत्-प्रकाराश् च
-महदाद्यास्त्रयोविंशतिस् तद् विकारा इच्छादयो ज्ञानाज्ञान-शब्दिता
-अमानित्वमानित्वादयः पुरुषश् च उक्तः।  
-इदानीं क्षेत्र-क्षेत्र-ज्ञयोर् मध्ये
-यस्माद् यज्-जायते तच् च क्षेत्रज्ञस्य प्रभावश् चेति द्वयं वक्तव्यं तत्राद्यं
-विवृणोति त्रिभिः -- **प्रकृतिम् इति।** सप्तमाध्याये ऽष्टधा या प्रकृतिर् अपरा
-उक्ता सात्र प्रकृतिः।  
-या तु जीव-भूता परा प्रकृतिर् उक्ता सात्र
-पुरुष-शब्देनोच्यते।  
+॥13.20॥ एवं क्षेत्रं शरीराख्यमव्यक्तमुक्तं तत्-प्रकाराश् च महदाद्यास्त्रयोविंशतिस् तद् विकारा इच्छादयो ज्ञानाज्ञान-शब्दिता अमानित्वमानित्वादयः पुरुषश् च उक्तः।  
+इदानीं क्षेत्र-क्षेत्र-ज्ञयोर् मध्ये यस्माद् यज्-जायते तच् च क्षेत्रज्ञस्य प्रभावश् चेति द्वयं वक्तव्यं तत्राद्यं विवृणोति त्रिभिः -- **प्रकृतिम् इति।** सप्तमाध्याये ऽष्टधा या प्रकृतिर् अपरा उक्ता सात्र प्रकृतिः।  
+या तु जीव-भूता परा प्रकृतिर् उक्ता सात्र पुरुष-शब्देनोच्यते।  
 एतौ हि संपृक्तौ संसारं जनयतः।  
-वियोगश् च तयोर् मोक्षः।
-तत्र तावुभावप्यनादी विद्धि।  
-तयोर् आदिमत्त्वे संसारस्याकस्मिकत्वापातात्
-कृतहानाकृताभ्यागमप्रसङ्गश् चेत्य् अन्यत्र विस्तरः।  
-विकारान् इच्छादीन् गुणान्
-बुद्धीन्द्रियादींश्च प्रकृति-संभवान् विद्धि।
+वियोगश् च तयोर् मोक्षः। तत्र तावुभावप्यनादी विद्धि।  
+तयोर् आदिमत्त्वे संसारस्याकस्मिकत्वापातात् कृतहानाकृताभ्यागमप्रसङ्गश् चेत्य् अन्यत्र विस्तरः।  
+विकारान् इच्छादीन् गुणान् बुद्धीन्द्रियादींश्च प्रकृति-संभवान् विद्धि।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥13.20॥ सप्तमे ईश्वरस्य द्वे प्रकृती परापरे क्षेत्र-क्षेत्रज्ञ-लक्षणे
-उपन्यस्य एतद्योनीनि भूतान् इत्युक्तं तत्र
-प्रकृति-द्वय-निरुपणार्थमारब्धे ऽस्मिन्नध्याये इदं शरीरम् इति द्वाभ्यां
-क्षेत्र-क्षेत्र-लक्षण-प्रकृतिद्वयस्वरुपं निर्दिश्य तत् क्षेत्रं यच् च
-यादृक् चेत्यादिना तत्-प्रतिपादितं; ततो महा-भूतानीत्यादिना यच् च यादृक् चेति
-प्रतिपाद्य सच यो यत् प्रभावश् चेति पुरुष इति द्वाभ्यां प्रतिपादयितुम् आदौ
-एतद्योनीनि भूतान् इति निरुपणाय प्रतिज्ञातं यद् विकारि यतश् च यद् इति
-प्रतिपादयति -- प्रकृतिम् इति द्वाभ्याम्।  
-प्रकृतिरीश्वरस्य हि
-विकार-कारण-शक्तिस् त्रिगुणात्मिका मायामायां तु प्रकृतिं विद्यान् मायिनं तु
-महेश्वरं।  
-देवी ह्येषा गुणमयी मम माया दुरत्यया िति श्रुति-स्मृतिभ्यां
-पुरुषः क्षेत्रज्ञ-लक्षणा परा प्रकृतिः तौ प्रकृति-पुरुषावुभावपि अनादी एव
-न तु सादी इति विद्धि।  
+॥13.20॥ सप्तमे ईश्वरस्य द्वे प्रकृती परापरे क्षेत्र-क्षेत्रज्ञ-लक्षणे उपन्यस्य एतद्योनीनि भूतान् इत्युक्तं तत्र प्रकृति-द्वय-निरुपणार्थमारब्धे ऽस्मिन्नध्याये इदं शरीरम् इति द्वाभ्यां क्षेत्र-क्षेत्र-लक्षण-प्रकृतिद्वयस्वरुपं निर्दिश्य तत् क्षेत्रं यच् च यादृक् चेत्यादिना तत्-प्रतिपादितं; ततो महा-भूतानीत्यादिना यच् च यादृक् चेति प्रतिपाद्य सच यो यत् प्रभावश् चेति पुरुष इति द्वाभ्यां प्रतिपादयितुम् आदौ एतद्योनीनि भूतान् इति निरुपणाय प्रतिज्ञातं यद् विकारि यतश् च यद् इति प्रतिपादयति -- प्रकृतिम् इति द्वाभ्याम्।  
+प्रकृतिरीश्वरस्य हि विकार-कारण-शक्तिस् त्रिगुणात्मिका मायामायां तु प्रकृतिं विद्यान् मायिनं तु महेश्वरं।  
+देवी ह्येषा गुणमयी मम माया दुरत्यया िति श्रुति-स्मृतिभ्यां पुरुषः क्षेत्रज्ञ-लक्षणा परा प्रकृतिः तौ प्रकृति-पुरुषावुभावपि अनादी एव न तु सादी इति विद्धि।  
 नैक्सायपि सादित्त्वम् इति द्रढयितुमुभावपीत्य्-उक्तं।  
-न
-विद्यते आदिः कारणं ययोस्तावनादी।  
-ईश्वरस्य नित्यत्वात् तत्-प्रकृत्योर् अपि
-तथात्वेन भवितुं युक्तम्।  
-संसारोत्पादनोपयुक्तमनादित्वं ययोस्ताभ्यां
-प्रकृतिभ्यामीश्वरस्य जगदुत्पत्तिस्थतिप्रलय-हेतुत्व–संपत्त्या
-तद्वयवत्त्वम् एव तस्येश्वरत्वम्।  
-ननु प्रकृति-पुरुषोर् अनादित्वे तयोर् एव
-जगत्-कर्तृत्वं नेश्वरस्य तयोरादिमत्त्वे त्वीश्वरस्य तत्-कर्तृत्वं
-सिध्यतीत्यतो न अनादीति तत्-पुरुष-समासो वक्तव्य इतिचेन्न।
-प्रकृति-पुरुषोर् उत्पत्तेः प्रागीशित-व्याभावाद् ईश्वरस्यानीश्वरत्व-प्रशङ्गात्।
-संसारस्य निर्निमित्तत्वे मुक्तानाम् अपि
-संसारापत्तेरनिषेधादनिर्मोक्ष-प्रसघङ्गेन शास्त्रानर्थक्य-प्रसङ्गात्।
-तदुतयात् पर्वं बन्धस्याभावेन तन्-निवृत्त्य्-आत्मनो मोक्षास्याभावात्
-बन्ध-मोक्षाभाव-प्रसङ्गाच् च।  
-प्रकृति-पुरुषयोर् अनादित्वे विकाराणआं गुणानां च
-प्रकृति-कार्यत्वाद् आत्म नो निर्विकारत्वं निर्गुणत्वं च सिध्यति।
+न विद्यते आदिः कारणं ययोस्तावनादी।  
+ईश्वरस्य नित्यत्वात् तत्-प्रकृत्योर् अपि तथात्वेन भवितुं युक्तम्।  
+संसारोत्पादनोपयुक्तमनादित्वं ययोस्ताभ्यां प्रकृतिभ्यामीश्वरस्य जगदुत्पत्तिस्थतिप्रलय-हेतुत्व–संपत्त्या तद्वयवत्त्वम् एव तस्येश्वरत्वम्।  
+ननु प्रकृति-पुरुषोर् अनादित्वे तयोर् एव जगत्-कर्तृत्वं नेश्वरस्य तयोरादिमत्त्वे त्वीश्वरस्य तत्-कर्तृत्वं सिध्यतीत्यतो न अनादीति तत्-पुरुष-समासो वक्तव्य इतिचेन्न। प्रकृति-पुरुषोर् उत्पत्तेः प्रागीशित-व्याभावाद् ईश्वरस्यानीश्वरत्व-प्रशङ्गात्। संसारस्य निर्निमित्तत्वे मुक्तानाम् अपि संसारापत्तेरनिषेधादनिर्मोक्ष-प्रसघङ्गेन शास्त्रानर्थक्य-प्रसङ्गात्। तदुतयात् पर्वं बन्धस्याभावेन तन्-निवृत्त्य्-आत्मनो मोक्षास्याभावात् बन्ध-मोक्षाभाव-प्रसङ्गाच् च।  
+प्रकृति-पुरुषयोर् अनादित्वे विकाराणआं गुणानां च प्रकृति-कार्यत्वाद् आत्म नो निर्विकारत्वं निर्गुणत्वं च सिध्यति। इदमेवाभिप्रेत्याह।  
 इदमेवाभिप्रेत्याह।  
-इदमेवाभिप्रेत्याह।  
-विकारन् वक्ष्यमाणान्
-बुद्य्धादिदेहेन्द्रियान्तान् गुणांस्चैव सुख-दुःख-मोह-प्रत्ययाकार-परिणतान्
-सत्त्व-रजस्तमः-संज्ञान् प्रकृति-संभवान् त्रिगुणात्मिकमायापरिणामान् विद्धि
-जानीहि।  
-पुरुषं च वित् हि विद्धीति पुरुषादि-शब्दावृत्त्या
-उत्तरार्धस्त-विद्धीत्यस्य संबन्धेन योज्यम्।  
-तेन नित्य-ज्ञान-स्वरुपस्य
-विवक्षितत्वात् पुरुष-शब्दस्य कार्य-करण-संघाते प्रसिद्धेस् तस्य च
-सादित्वात् कथम् अनादित्मिति शङ्का न प्रभवतीति  
-क्लिष्ट-कल्पना तु पूर्वं महता
-प्रयत्नेन संघातात् पुरुष-वैलक्षण्य-प्रतिपादनाद् अस्याः शङ्कयाया
-एवाभावात् सर्वज्ञैर् आचार्यैः कथं कर्तव्येति तद् अकरणातेषां न्यूनता न
-शङ्कनीया।
+विकारन् वक्ष्यमाणान् बुद्य्धादिदेहेन्द्रियान्तान् गुणांस्चैव सुख-दुःख-मोह-प्रत्ययाकार-परिणतान् सत्त्व-रजस्तमः-संज्ञान् प्रकृति-संभवान् त्रिगुणात्मिकमायापरिणामान् विद्धि जानीहि।  
+पुरुषं च वित् हि विद्धीति पुरुषादि-शब्दावृत्त्या उत्तरार्धस्त-विद्धीत्यस्य संबन्धेन योज्यम्।  
+तेन नित्य-ज्ञान-स्वरुपस्य विवक्षितत्वात् पुरुष-शब्दस्य कार्य-करण-संघाते प्रसिद्धेस् तस्य च सादित्वात् कथम् अनादित्मिति शङ्का न प्रभवतीति  
+क्लिष्ट-कल्पना तु पूर्वं महता प्रयत्नेन संघातात् पुरुष-वैलक्षण्य-प्रतिपादनाद् अस्याः शङ्कयाया एवाभावात् सर्वज्ञैर् आचार्यैः कथं कर्तव्येति तद् अकरणातेषां न्यूनता न शङ्कनीया।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.20॥ तद् अनेन ग्रन्थेन तत् क्षेत्रं यच् च यादृक् चेत्येतद् व्याख्यातम्।
-इदानीं यद् विकारि यतश् च यत् स च यो,यत् प्रभावश् चेत्येतद् व्याख्यातव्यम्।
-तत्र प्रकृति-पुरुषयोः संसार-हेतुत्व-कथनेन यद् विकारि यतश् च
-यद् इति,प्रकृतिमित्यादि द्वाभ्यां प्रपञ्च्यते।  
-स च यो यत् प्रभावश् चेति तु
-पुरुष इत्यादि-द्वाभ्याम् इति विवेकः।  
-तत्र सप्तमे ईश्वरस्य द्वे प्रकृती
-परापरे क्षेत्र-क्षेत्रज्ञ-लक्षणे उपन्यस्य एतद्योनीनि भूतानीत्य् उक्तं;
-तत्रापरा प्रकृतिः क्षेत्र-लक्षणा परा तु जीव-लक्षणेति तयोर् अनादित्वम् उक्त्वा
-तद् उभय-योनित्वं भूतानामुच्यते।  
-प्रकृतिम् इति प्रकृतिर् मायाख्या
-त्रिगुणात्मिका पारमेश्वरी शक्तिः क्षेत्र-लक्षणा या प्रागपरा
-प्रकृतिर् इत्युक्ता।  
-या तु परा प्रकृतिर्जीवाख्या प्रागुक्ता स इह पुरुष
-इत्युक्त इति न पूर्वापर-विरोधः।  
-प्रकृतिं पुरुषं च उभावपि अनादी एव विद्धि।
-न विद्यत आदिः कारणं ययोस्तौ।  
-तथा प्रकृतेरनादित्वं सर्व-जगत्-कारणत्वात्;
-तस्या अपि कारणतापेक्षत्वे ऽनवस्था-प्रसङ्गात्; पुरुषस्यानादित्वं
-तद् धर्माधर्म-प्रयुक्तत्वात्; कृत्स्नस्य जगतः जातस्य
-हर्ष-शोक-भय-संप्रतिपत्तेः अन्यथा कृतहान्यकृताभ्यागमप्रसङ्गात्।  
-यतः
-प्रकृतिर् अनादिः अतस् तस्या भूत-योनित्वमुक्तं प्राग्-उपपद्यत इत्याह --
-विकारान् इति।  
-विकारांश् च षोडश पञ्च-महा-भूतान्य् एकादशेन्द्रियाणि च; गुणांश् च
-सत्त्व-रजस्-तमो-रूपान् सुख-दुःख-मोहान् प्रकृति-संभवान् एव प्रकृति-कारणकान् एव
-विद्धि जानीहि।
+॥13.20॥ तद् अनेन ग्रन्थेन तत् क्षेत्रं यच् च यादृक् चेत्येतद् व्याख्यातम्। इदानीं यद् विकारि यतश् च यत् स च यो,यत् प्रभावश् चेत्येतद् व्याख्यातव्यम्। तत्र प्रकृति-पुरुषयोः संसार-हेतुत्व-कथनेन यद् विकारि यतश् च यद् इति,प्रकृतिमित्यादि द्वाभ्यां प्रपञ्च्यते।  
+स च यो यत् प्रभावश् चेति तु पुरुष इत्यादि-द्वाभ्याम् इति विवेकः।  
+तत्र सप्तमे ईश्वरस्य द्वे प्रकृती परापरे क्षेत्र-क्षेत्रज्ञ-लक्षणे उपन्यस्य एतद्योनीनि भूतानीत्य् उक्तं; तत्रापरा प्रकृतिः क्षेत्र-लक्षणा परा तु जीव-लक्षणेति तयोर् अनादित्वम् उक्त्वा तद् उभय-योनित्वं भूतानामुच्यते।  
+प्रकृतिम् इति प्रकृतिर् मायाख्या त्रिगुणात्मिका पारमेश्वरी शक्तिः क्षेत्र-लक्षणा या प्रागपरा प्रकृतिर् इत्युक्ता।  
+या तु परा प्रकृतिर्जीवाख्या प्रागुक्ता स इह पुरुष इत्युक्त इति न पूर्वापर-विरोधः।  
+प्रकृतिं पुरुषं च उभावपि अनादी एव विद्धि। न विद्यत आदिः कारणं ययोस्तौ।  
+तथा प्रकृतेरनादित्वं सर्व-जगत्-कारणत्वात्; तस्या अपि कारणतापेक्षत्वे ऽनवस्था-प्रसङ्गात्; पुरुषस्यानादित्वं तद् धर्माधर्म-प्रयुक्तत्वात्; कृत्स्नस्य जगतः जातस्य हर्ष-शोक-भय-संप्रतिपत्तेः अन्यथा कृतहान्यकृताभ्यागमप्रसङ्गात्।  
+यतः प्रकृतिर् अनादिः अतस् तस्या भूत-योनित्वमुक्तं प्राग्-उपपद्यत इत्याह -- विकारान् इति।  
+विकारांश् च षोडश पञ्च-महा-भूतान्य् एकादशेन्द्रियाणि च; गुणांश् च सत्त्व-रजस्-तमो-रूपान् सुख-दुःख-मोहान् प्रकृति-संभवान् एव प्रकृति-कारणकान् एव विद्धि जानीहि।
 </details>
 
 <details><summary>रामरायः - २०</summary>
@@ -407,7 +464,18 @@ Nature;
 
 <details><summary>Mahadeva Sastri</summary>
 
-As the producer of the effect and the instrumentsfootnote{Or, (according to another interpretation), the effect and the cause.}, Prakṛiti is said to be the cause ; as experiencing pleasure and pain, Purusha is said to be the cause.
+Know thou that Prakriti as well as Purusha are both beginningless; and know thou also that all forms and qualities are born of Prakriti.
+
+In the seventh discourse were described two Prakritis, the superior and the inferior, corresponding to Kshetra and Kshetrajña; and it was said that they are the womb of all creatures (vii. 6).—It may now be asked, how can it be said that the two Prakritis, Kshetra and Kshetrajña, are the womb of all beings?—This question will now be answered:
+
+Prakriti and Purusha, Matter and Spirit, are the two Prakritis of the Îsvara, the Lord. These two, Prakriti and Purusha—you should know—have no beginning. As the Îsvara is the eternal Lord, it is but right that His Prakritis also should be eternal. The Lordship of the Îsvara consists indeed in His possession of the two Prakṛitis by which He causes the origin, preservation and dissolution of the universe. The two Prakṛitis are beginningless, and they are therefore the cause of saṁsāra.
+
+Some construe the passage so as to mean that the two Prakṛitis are not primeval. It is by such an interpretation, they hold, that the causality of the Îśvara can be established. If, on the other hand, Prakṛiti and Purusha were eternal, it would follow that they are the cause of the universe, and that the Íśvara is not the creator of the universe.
+
+It is wrong to say so; for the Íśvara would then be no Íśvara, inasmuch as there would be nothing for Him to rule over prior to the birth of Prakṛiti and Purusha. Moreover, if saṁsāra had no cause (other than Íśvara), there could be no cessation [^ms_13_20_1] thereof; and thus the śāstra (the scripture) would have no purpose to serve. Likewise, there could be neither bondage nor salvation. [^ms_13_20_2]
+
+[^ms_13_20_1]: If the Iśvara were the sole cause of the universe, quite independently of the two Prakṛitis, the saṁsāra would be endless, inasmuch as there is nothing to prevent even the emancipated souls from being hurled into saṁsāra, so long as there is Iśvara, as the sole cause of saṁsāra.—(A)
+[^ms_13_20_2]: Before the birth of the two Prakṛitis, there could be no bondage and consequently no moksha. If at any time there were neither bondage nor moksha, there could be no cause which would ever bring them into existence,—(A).,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -442,6 +510,16 @@ As the producer of the effect and the instrumentsfootnote{Or, (according to anot
 बुद्ध्यादि-देह-पर्यन्त-विकाराणां सुख-दुःख-मोहात्मकत्वेन परिणत-गुणानां च तान्प्रकृति-संभवान् इति विकारांश् च गुणांश्चैव विद्धि जानीहि ।  
 ईश्वरस्य निर्विकारत्व-निर्गुणत्व-स्थापनाथम् अपर-प्रकृतेः कर्तृत्वम्, पर-प्रकृत्य्-आत्म-पुरुषस्य भोक्तृत्वं चाह--
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+प्रकृतिस्त्रिगुणात्मिका पारमेश्वरी मायाशक्तिः क्षेत्ररूपा या समे पूर्वमपरा प्रकृतिरित्युक्ता । पुरुषस्तु क्षेत्रज्ञो यः परा प्रकृतिरित्युक्तः । तावुभावपि अनादी एव विद्धि, न विद्यते आदिः कारणं ययोस्तावनादी । यस्मात्प्रकृतिरनादिस्तस्मात्तस्याः सकलजगत्कारणत्वं युक्तमित्याह— विकारानिति । पञ्चमहाभूतैकादशेन्द्रियरूपान्षोडश विकारान् गुणांश्च सत्त्वरजस्तमोरूपान् सुखदुःखमोहान् प्रकृतिकारणकान्विद्धि । एतदेवोपपादयति— कार्यैर्यति । कार्यं शरीरं करणानीन्द्रियाणि । तेषां कर्तृत्वं नाम तदुत्पादकत्वम्, शरीरेन्द्रियाकारपरिणाम इति यावत् । तत्र प्रकृतिर्हेतुरुच्यते । प्रकृतिपरिणामाः शरीरेन्द्रियाणीत्यर्थः ।  
+एवम् ऽयद्विकारि यतश्च यत्ऽ इत्येतद्व्याख्याय ऽस च यो यत्प्रभावश्चऽ इत्येतत्प्राग्व्याख्यातमेव पुनः प्रपञ्चयति मार्धद्वयेन—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ऽमद्भक्त एतत् विज्ञायऽ इति यदुक्तं तदेव द्विधा राशिविभागेन दर्शयति । प्रकृतिमिति । हे पार्थ ! त्वं उभौ द्वौ अनादी न विद्यते आदिर्ययोस्तौ अनादी उत्पत्तिरहितौ विद्धि जानीहि । एव अपि अवधारणे । उभौ कौ । प्रकृतिं परापरभेदेन द्विधा क्षेत्रसंज्ञां कार्यभूतां चेत्यपरं पुरुषं क्षेत्रज्ञोपलक्षितं परमात्मानं कारणभूतं मां किंच त्वं विकारान् कर्तृत्वभोक्तृत्वसुखदुःखादीन् चेत्यपरं गुणान् देहेंद्रियादिरूपगुणपरिणामान् प्रकृतिसंभवान् प्रकृतेः संभवो येषां ते प्रकृतिसंभवाः तान् प्रकृतिसंभवान् विद्धि जानीहि । प्रकृतेः विकाररूपेण परिणतत्वात् तुच्छमित्यर्थः १९ ॥ उक्तौ प्रकृतिपुरुषौ हानोपादानाभ्यां का-
 </details>
 </details>
 
@@ -452,51 +530,79 @@ As the producer of the effect and the instrumentsfootnote{Or, (according to anot
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥13.20॥ यतश्च यत् \[13।4\] इति वक्तुं प्रकृतिविकारपुरुषान्
-सङ्क्षिप्याऽऽह। गुणाः सत्त्वादयः। तेषामत्यल्पो विशेषो लयात्सर्ग इति
-विकाराः पृथगुक्ताः। कार्याकार्यगुणास्तिस्रो यतः स्वल्पोद्भवो जनौ इति
-माधुच्छन्दसशाखायाम्।
+॥13.20॥ यतश्च यत् \[13।4\] इति वक्तुं प्रकृतिविकारपुरुषान् सङ्क्षिप्याऽऽह। गुणाः सत्त्वादयः। तेषामत्यल्पो विशेषो लयात्सर्ग इति विकाराः पृथगुक्ताः। कार्याकार्यगुणास्तिस्रो यतः स्वल्पोद्भवो जनौ इति माधुच्छन्दसशाखायाम्।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥13.20॥ ननुप्रकृतिं पुरुषं चैव विद्धि इत्यादिकमप्रतिज्ञातं
-किमित्युच्यते मैवम्। यादृक्च \[13।4\] इति प्रतिज्ञातस्य सप्रकारस्य
-क्षेत्रस्य कथनात् तत्प्रतिज्ञाक्रमेण प्रागेव कुतो नोक्तं इत्यत आह --
-**यतश्चे**ति। यतश्च यत् \[13।4\] इति प्रतिज्ञातं प्रेरकस्वरूपं
-तावत्प्रभावानन्तरं वक्तव्यं प्राप्तम्। तत्र प्रेरकस्य स्वरूपनिरूपणं
-प्रेर्यज्ञानमपेक्षते। प्रेर्यं च सप्रकारं क्षेत्रम्; प्रेरकस्वरूपं
-वक्तुं अनेन प्रेरणीयं सप्रकारं क्षेत्रमुच्यते। तस्य प्रागपि वचने,गौरवं
-स्यादिति भावः। तर्हि प्रकृतीत्यादि कथमुच्यते ईश्वरातिरिक्तः सर्वोऽपि
-चेतनाचेतनवर्गः क्षेत्रमित्युच्यते। तत्र प्रकृतिशब्देनमहाभूतानि \[13।6\]
-इत्यादिनोक्तानि चतुर्विंशतितत्त्वानि गृह्यन्ते।
-विकारशब्देनेच्छाद्युपलक्षिताः क्षेत्रान्तर्भूता अपि गुणत्रयाद्याः सर्वे
-विकारा विवक्षाविशेषवशेन पृथगुपात्ताः। पुरुषशब्देन जीव इति। यावत्सञ्जायते
-\[13।27\] इत्यादिना पुनर्वक्ष्यमाणत्वात्पुनरुक्तिदोषं परिहर्तुं
-संङ्क्षिप्येत्युक्तम्। आह सप्रकारान्निरूपयति। गुणाः सुखदुःखमोहा इति
-\[शं.\] कश्चित्। कार्यकारणलक्षणा इत्यन्वयः; तदुभयं निराकर्तुं व्याचष्टे
--- **गुणा** इति। ननु सत्वरजस्तमसामपि प्रकृतिविकारत्वात्विकारांश्च
-गुणांश्च इति। पृथगुक्तिः किमर्था इत्यत आह -- **तेषामि**ति। इति
-ज्ञापयितुमिति शेषः। विकाराः पृथगुक्ता इति विकाराश्च गुणाश्च पृथगुक्ता
-इत्यर्थः। कार्याश्च तेऽकार्याश्च। तिखस्त्रयः। अनेन सुखाद्यङ्गीकारे
-विकारेभ्यः पृथग्ग्रहणमयुक्तमित्यपि सूचितम्।
+॥13.20॥ ननुप्रकृतिं पुरुषं चैव विद्धि इत्यादिकमप्रतिज्ञातं किमित्युच्यते मैवम्। यादृक्च \[13।4\] इति प्रतिज्ञातस्य सप्रकारस्य क्षेत्रस्य कथनात् तत्प्रतिज्ञाक्रमेण प्रागेव कुतो नोक्तं इत्यत आह -- **यतश्चे**ति। यतश्च यत् \[13।4\] इति प्रतिज्ञातं प्रेरकस्वरूपं तावत्प्रभावानन्तरं वक्तव्यं प्राप्तम्। तत्र प्रेरकस्य स्वरूपनिरूपणं प्रेर्यज्ञानमपेक्षते। प्रेर्यं च सप्रकारं क्षेत्रम्; प्रेरकस्वरूपं वक्तुं अनेन प्रेरणीयं सप्रकारं क्षेत्रमुच्यते। तस्य प्रागपि वचने,गौरवं स्यादिति भावः। तर्हि प्रकृतीत्यादि कथमुच्यते ईश्वरातिरिक्तः सर्वोऽपि चेतनाचेतनवर्गः क्षेत्रमित्युच्यते। तत्र प्रकृतिशब्देनमहाभूतानि \[13।6\] इत्यादिनोक्तानि चतुर्विंशतितत्त्वानि गृह्यन्ते। विकारशब्देनेच्छाद्युपलक्षिताः क्षेत्रान्तर्भूता अपि गुणत्रयाद्याः सर्वे विकारा विवक्षाविशेषवशेन पृथगुपात्ताः। पुरुषशब्देन जीव इति। यावत्सञ्जायते \[13।27\] इत्यादिना पुनर्वक्ष्यमाणत्वात्पुनरुक्तिदोषं परिहर्तुं संङ्क्षिप्येत्युक्तम्। आह सप्रकारान्निरूपयति। गुणाः सुखदुःखमोहा इति \[शं.\] कश्चित्। कार्यकारणलक्षणा इत्यन्वयः; तदुभयं निराकर्तुं व्याचष्टे -- **गुणा** इति। ननु सत्वरजस्तमसामपि प्रकृतिविकारत्वात्विकारांश्च गुणांश्च इति। पृथगुक्तिः किमर्था इत्यत आह -- **तेषामि**ति। इति ज्ञापयितुमिति शेषः। विकाराः पृथगुक्ता इति विकाराश्च गुणाश्च पृथगुक्ता इत्यर्थः। कार्याश्च तेऽकार्याश्च। तिखस्त्रयः। अनेन सुखाद्यङ्गीकारे विकारेभ्यः पृथग्ग्रहणमयुक्तमित्यपि सूचितम्।
 </details>
 
 <details><summary>Subba Rau</summary>
 
-Prakriti is declared to be the cause, the effect (the body), the instruments (the organs), the agentship (in the soul). And Purusha is declared the cause of the soul's experiencing pleasures and pains.
+Thus Kshetra as well as Knowledge and the Thing to be known have been briefly declared; My devotee having well understood this becomes fit to take his stand on Me.
+
+V. Kshetra: it has been explained as the great elements, &c. The changes caused by it have been given as desire, &c.
+
+The term Knowledge here means knowledge as well as the means to it. The means has been stated as the absence of self-praise, &c. The immediate step for direct realisation has been mentioned as the study of Sastras. Similarly the Gneya has been briefly explained. (19.)
+
+A. When the nature of the Impeller has to be explained after stating His glory and power, it is necessary first to know what the impelled is, so that the Impeller may be known. Purusha, &c., included under Kshetra being the impelled are now explained.
+
+V. This is the detail to be given with reference to the question "of what description the Kshetra is." The present details might have been given after the verse 6. But they have been reserved to this place to facilitate the understanding of the nature of the Impeller. By the term Prakriti are to be taken the twenty-five principles or Tattvas enumerated above. By modifications, desire, &c., all the modifications of Prakriti. By Purusha Jiva is meant here. Similarly whatever is born of Prakriti or effected out of it or its modification, viz., Satva, Rajas and Tamas are to be understood as such. The drift of the whole is: All intelligent and non-intelligent beings other than the Supreme are included under the impelled.
+
+Another interpretation. Prakriti denotes both the intelligent and non-intelligent Prakriti. Purusha denotes both the soul and the Supreme Being. All these are to be understood as eternal. The modifications and the qualities should be known as the effect of Prakriti. (20.)
+
+A. How the Vikaras or modifications are the effect of Prakriti is shown in the following.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि इत्यत्र पुरुषपदेन जीवोऽपि कथ्यते । परमात्मनः पृथगनुक्तेः सोऽपि कथ्यते, अनादित्वस्य तत्रैव मुख्यत्वात् । विकारांश्च गुणांश्चैव विद्धि प्रकृतिसम्भवान् इत्यत्र विकारान् महदादीन् । गुणान् सत्त्वादीन् ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ प्रेरकस्वरूपमिति ॥ प्रेरकस्य प्रेरणोपयोगिधर्मवैशिष्ट्य-मित्यर्थः । स्वरूपमात्रस्य परं ब्रह्मेति नामोक्त्याऽभिहितत्वात् । एवमग्रेऽपि बोध्यम् । प्रागपीति ॥ ‘यादृक् च’ इति प्रतिज्ञानुसारात् ‘पञ्च चेन्द्रियगोचराः ः ’ इत्यन्तेन । ‘यच्च’ इति प्रतिज्ञातक्षेत्रोक्त्यनन्तरमपीत्यर्थः । प्रकृतीत्यादि कथमिति ॥ ‘महाभूतानि’ इत्याद्युक्त्वा ‘एतत्क्षेत्रम्’ इत्युक्तत्वेन प्रकृत्यादीनां क्षेत्रत्वाभावावगमादिति भावः । ईश्वरातिरिक्त इति ॥ ‘चेतनाचेतनं चैतत् सर्वं क्षेत्रमितीरितम् । क्षितिरेतद्भगवतो यदतः क्षेत्रमीर्यते’ इति निर्णयोक्ते-रिति भावः । न चैवम् ‘एतत् क्षेत्रम्’ इति गीताविरोधः । तत्र ‘समासेन’ इत्युक्ततया सङ्क्षेपेणाभिधानात् । अत्र समग्रक्षेत्रोक्तेरिति ।
+
+प्रकृतिशब्देनेति ॥ ‘गोभिः श्रीणीतमत्सरम्’ इतिवत् कारणशब्दस्य कार्ये लक्षणेति भावः । ननु ‘इच्छाद्वेष’ इत्यनेनेच्छादीनामेव विकारत्वेनोक्तत्वात् तद्विरोध इत्यत उक्तम्– इच्छाद्युपलक्षिता इति ॥ ननु गुणत्रयादीनां पृथिव्यन्तानां ‘महाभूतानि’ इत्याद्युक्तक्षेत्रान्त-र्भूततया प्रकृतिशब्देन ग्रहणात् कथं विकारशब्देन ग्रहणमित्यत उक्तम्– क्षेत्रान्तर्भूता अपि पृथगुपात्ता इति ॥ तत्र हेतुर्विवक्षाविशेषवशेनेति ॥ गुणत्रयादीनामुत्तरोत्तरं महदादि-कारणत्वविवक्षया क्षेत्रत्वम् । प्रकृत्याद्युपादेयत्वविवक्षया विकारत्वमिति विवक्षावशेनेत्यर्थः । ‘यादृक् च’ इति प्रतिज्ञातप्रकारोक्तित्वघटनाय व्याचष्टे– सप्रकारानिति ॥ प्रकृति-पुरुषयोरनादिरूपस्य गुणत्रयादीनां प्रकृतिसम्भवत्वरूपस्य च प्रकारस्योक्तेरिति भावः ।
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ प्रागेवेति ॥ क्षेत्रनिरूपणानन्तरं विकारनिरूपणाच्च प्रागेवेत्यर्थः । वक्तव्यं प्राप्तमिति ॥ वक्तव्यतया प्राप्तमित्यर्थः । वक्तुम् ‘उपद्रष्टा इत्यनेन’ इति शेषः । प्रागपीति ॥ प्रेरकस्वरूपं वक्तुं सप्रकारं क्षेत्रमत्र प्रभावानन्तरं तावद्वक्तव्यमेव । तस्य ‘यादृक्च’ इति प्रतिज्ञातसप्रकारक्षेत्रस्य प्रतिज्ञाक्रमानुसारेण ‘पञ्च चेन्द्रियगोचराः’ इत्यन्तेन ‘यच्च’ इति प्रतिज्ञातक्षेत्रस्वरूपनिरूपणानन्तरमपि प्रवचने गौरवं स्यादित्यर्थः ।
+
+तर्हि प्रकृतीत्यादि कथमिति ॥ प्रकृतिशब्दवाच्यभूतादिक्षेत्रस्य ‘यच्च’ इति प्रतिज्ञात-विषयत्वात् ‘महाभूतानि’ इत्यनेनोक्तत्वाच्च, इच्छादिविकाराणां ‘यद्विकारि’ इति प्रतिज्ञा-विषयत्वाद् ‘इच्छाद्वेष’ इत्यादिनोक्तत्वाच्च पुरुषपदोक्तजीवस्य क्षेत्रभिन्नत्वेन ‘यच्च’ इत्यादि-प्रतिज्ञाविषयत्वाभावात् कथं तदुक्तेः ‘यादृक्च’ इति प्रतिज्ञातोक्तित्वमिति भावः । उत्तरमाह– ईश्वरातिरिक्त इति ॥ ‘चेतनाचेतनं चैतत् सर्वं क्षेत्रमितीर्यते’ इति वचनादिति भावः । विवक्षाविशेषेति ॥ तेषाम् ‘अत्यल्पः’ इति वक्ष्यमाणविवक्षाविशेष इत्यर्थः । नन्वेवमप्यत्र प्रकारनिरूपणात् ‘यादृक् च’ इति प्रतिज्ञातोक्तित्वं कथमस्य इत्यत आह– सप्रकारानिति ॥ प्रकृतिपुरुषयोरनादित्वस्य, सत्त्वादीनाम् अल्पविकारत्वरूपस्य, इच्छादीनां बहुविकारत्वरूपस्य च प्रकारस्य निरूपणादिति भावः ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ कथनात् ‘प्रकृतिं पुरुषं च’ इत्यादिना । प्रागेव क्षेत्र-निरूपणाद् अनन्तरं विकारनिरूपणाच्च प्रागेव । वक्तुम् ‘उपद्रष्टा इत्यादिना’ इति शेषः । अनेन प्रकृतिं पुरुषं च’ इत्यनेन । प्रागपि ‘यादृक्च’ इति प्रतिज्ञानुसारात् ‘पञ्च चेन्द्रिय-गोचराः’ इत्यन्तेन ‘यच्च’ इति प्रतिज्ञातक्षेत्रोक्त्यनन्तरमपीत्यर्थः ।
+
+तर्हि यद्यत्र सप्रकारं क्षेत्रं विवक्षितम्, तर्हि । प्रकृतिशब्दः पुरुषशब्दश्च कथं भाष्ये उपात्तः ? प्रकृतिपुरुषयोः पूर्वं केनापि पदेनाप्रतिज्ञातत्वात् । प्रत्युत ‘महाभूतानि’ इत्यादिना परिगणितानामेव क्षेत्रत्वावगमात् । पुरुषशब्दस्य भगवत्परत्वे प्रेर्यत्वायोगादिति हृदयम् । परिहरति– उच्यत इति ॥ ‘चेतनाचेतनं त्वेतत् सर्वं क्षेत्रमितीरितम् ’ इति तात्पर्यनिर्णयवचनं हृदि कृत्वाऽऽह– सर्वोऽपीति ॥ ननु ‘इच्छादयो विकाराः’ इति इच्छाद्वेषादीनामेव विकारत्वेन भाषितत्वात् तद्विरोधः स्याद् इति चोद्यपरिहारायाह– इच्छाद्युपलक्षिता इति ॥ ‘इच्छा द्वेषः सुखं दुःखम्’ इतीच्छादिपदोपलक्षिता इत्यर्थः । ननु गुणत्रयादीनां महदादिपृथिव्यन्तानां ‘महाभूतानि’ इत्युक्तक्षेत्रान्तर्भावेन प्रकृतिशब्देनैव गृहीतानां कथं विकारशब्देन ग्रहणम् इत्यत उक्तं क्षेत्रान्तर्भूता अपीति ॥
+
+यद्यप्युक्तरीत्या क्षेत्रान्तर्भूताः । तथापि पृथगुपात्ताः । केन निमित्तेन इत्यतो ‘गुणानां च विकारत्वेऽपि अधिकविकारत्वविवक्षया अन्येषाम्’ ‘विकारांश्च गुणांश्च’ इति पृथगुक्तिर् इति, ‘विशेषविकृतिस्थिताः’ इति च तात्पर्यनिर्णयोक्तिं हृदि कृत्वोक्तम्– विवक्षाविशेषवशेनेति ॥ गुणत्रयाणाम् उत्तरोत्तरं महदादिकारणविवक्षया क्षेत्रत्वम् प्रकृतिं प्रत्युपादेयत्वविवक्षया विकारत्वम् इति विवक्षाविशेषवशेनेत्यर्थः । ‘तेषामत्यल्पोऽपि विशेषो लयात् सर्ग इति विकाराः पृथगुक्ताः’ इति भाष्ये वक्ष्यमाणविवक्षाविशेषवशेनेत्यर्थ इत्यपि आहुः । ननु क्षेत्रादीनामुक्तत्वाद् ‘आह’ इति किमित्युच्यते? इति चोद्यपरिहाराय, ‘यादृक्च’ इति प्रतिज्ञातप्रकारोक्तिघटनाय च व्याचष्टे– सप्रकारान्निरूपयतीति ॥ प्रकृतिपुरुषयोरनादित्वरूपम्, सत्त्वादीनां सर्गकालीनाल्प-विशेषवत्त्वप्रकृतिसम्भवत्वरूपम्, इच्छादिविकाराणां बहुविशेषवत्त्वप्रकृतिसम्भवत्वरूपम्, जीवस्य भोक्तृत्वरूपं च प्रकारं निरूपयतीत्यर्थ इति भावः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ स्वरूपं चेति ॥ ‘परं ब्रह्म’ इति ब्रह्मस्वरूपं ‘स च यः’ इति प्रतिज्ञातमित्यर्थः ॥ प्रभावानन्तरमिति ॥ ‘अनादिमत्’ इत्यादि ‘उपपद्येत’ इत्यन्त-ग्रन्थान्तरमित्यर्थः ॥ अनेनेति ॥ ‘प्रकृतिं पुरुषं च’ इत्यादिनेत्यर्थः ॥ प्रकृत्यादीति कथ-मिति ॥ ‘महाभूतानि’ इत्यादिना प्रकृत्यादेरनेकस्येच्छादिविकाराणां चोेक्तत्वात् पुरुषपदे-नेश्वरश्चेत् सोऽपि ‘अनादिमत्परं ब्रह्म’ इति प्रागुक्त एवेति भावः ॥
+
+‘यादृक् च’ इति प्रतिज्ञातोक्तिपरत्वलाभायाऽह– सप्रकारान्निरूपयतीति ॥ प्रकृति-पुरुषयोरनादित्वरूपं सत्वादीनां सर्गकालीनाल्पीभवत्प्रकृतिसम्भवत्वरूपम् इच्छादिविकाराणां बहुत्वप्रकृतिसम्भवत्वरूपं प्रकारं निरूपयतीत्यर्थ इत्येके । अन्ये तु प्रकृतेः कार्यकारण-कर्तृत्वहेतुत्वरूपं, पुरुषस्य भोक्तृत्वरूपं, गुणानांं सदसद्योनिगमनजन्मकारणत्वरूपं प्रकारं निरूपयतीत्यर्थ इत्याहुः ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ प्रागपि वचन इति ॥ ‘यादृक्च’ इति प्रतिज्ञानुसारेण ‘यच्च’ इति प्रतिज्ञातक्षेत्रस्वरूपस्य ‘पञ्च चेन्द्रियगोचराः’ इत्यन्तेन निरूपणानन्तरमपीत्यर्थः । प्रकृतीत्यादि कथमिति ॥ प्रकृतिशब्दवाच्यभूतादिक्षेत्रस्य ‘यच्च’ इति प्रतिज्ञाविषयत्वात् ‘महाभूतानि’ इत्यनेनोक्तत्वाच्चेच्छादिविकाराणां ‘यद्विकारि’ इति प्रतिज्ञाविषयत्वात् ‘इच्छाद्वेष’ इत्यादिनोक्तत्वाच्च पुरुषपदोक्तजीवस्य क्षेत्रभिन्नत्वेन ‘यच्च’ इत्यादिप्रतिज्ञाविषयत्वाभावात् कथं तदुक्तेः ‘यादृक्च’ इति प्रतिज्ञातोक्तित्वमिति भावः । ईश्वरातिरिक्त इति ॥ ‘चेतनाचेतनं चैतत् सर्वं क्षेत्रमितीरितम्’ इति वचनादिति भावः । नन्वेवमपि ‘यादृक्च’ इति प्रतिज्ञातोक्तित्वं कथमस्येत्यत आह– सप्रकारानिति ॥ प्रकृतिपुरुषयोरनादित्वरूपस्य सत्त्वादीनाम् अल्प-विकारत्वरूपस्य, इच्छादीनां बहुविकारत्वरूपस्य प्रकारस्य निरूपणादिति भावः ॥ २० ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+उत्तरश्लोकानवतारयति– यतश्चेति । ‘यतश्च यत्’ इति प्रतिज्ञातप्रवर्तकं वक्तुं प्रवर्त्यं दर्शयतीत्यर्थः ।
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
 
-"प्रकृतिं पुरुषं चं" इत्यत्र पुरुषशब्देन जीवपरयोः प्रकृतिशब्देन चेतनाचेतनप्रकृत्योः स्वीकाराय "उभावपि "इति . विकाराणां सत्त्वादीनां चोपादानत्वविवक्षया प्रकृतिसम्भवत्वम् . स्वातन्त्र्यं तु परमेश्वरस्यैव . "उपद्रष्टाऽनुमन्ता च " इत्यादिवक्ष्यमाणत्वात् . गुणानां च विकारत्वेऽप्यधिकविकारत्वविवक्षयाऽन्येषां विकारांश्च गुणांश्चेति पृथगुक्तिः .  
-"स्वदेहेन्द्रिहेतुत्वं यज्जीवस्य स्वकर्मभिः .  
-आवृत्य विष्णुतत्त्वं तद्धेतुशिचित्प्रकृतिर्मता ..  
-जीवस्य सुखदुःखानां भोगशक्तिप्रदः सदा .  
-परमः पुरुषो विष्णुः सर्वकर्ताऽपि सन् सदा ..  
-विशेषकर्ता केषाञ्चिदुक्तो यद्वद्विकुण्ठपः .  
-उच्यते सर्वपालोऽपि विशेषेण स्वकर्मणा .. " इति च .  
-परमेश्वरस्यैव सर्वकर्तृत्वेऽपि भोक्तृत्वदाने देव्या अल्पप्रवृत्तिरिति दर्शयितुमुच्यत इति स्थानद्वयोऽप्युक्तम् . कर्तृत्वेऽपि स एव मुख्यहेतुः . तथापि भोक्तृत्वापेक्षया तस्या अधिकप्रवृत्तिरिति कर्तृत्वे "हेतुः प्रकृतिरुच्यते " इति सर्वहेतुत्वेऽपि विष्णोः प्रकृतेर्जीवं पिरति भोक्तृत्वदानेऽल्पप्रवृत्तिरिति पुरुषो "भोक्तृत्वे हेतुरुच्यते " इति विशेषहेतोरोवमुच्यते . मुख्यतस्तु सर्वहेतुत्वं विष्णोरेवेति भावः . "पुरुषः प्रकृतिस्थः " इत्यत्र पुरुषशब्दो जीवे . उभयोरपि पुरुषशब्देन पूर्वं प्रस्तुतत्वात् . यथायोग्यमुपपत्तेः .. २१ ..
+"प्रकृतिं पुरुषं चं" इत्यत्र पुरुषशब्देन जीवपरयोः प्रकृतिशब्देन चेतनाचेतनप्रकृत्योः स्वीकाराय "उभावपि "इति । विकाराणां सत्त्वादीनां चोपादानत्वविवक्षया प्रकृतिसम्भवत्वम् । स्वातन्त्र्यं तु परमेश्वरस्यैव । "उपद्रष्टाऽनुमन्ता च " इत्यादिवक्ष्यमाणत्वात् । गुणानां च विकारत्वेऽप्यधिकविकारत्वविवक्षयाऽन्येषां विकारांश्च गुणांश्चेति पृथगुक्तिः । "स्वदेहेन्द्रिहेतुत्वं यज्जीवस्य स्वकर्मभिः । आवृत्य विष्णुतत्त्वं तद्धेतुशिचित्प्रकृतिर्मता ॥ जीवस्य सुखदुःखानां भोगशक्तिप्रदः सदा । परमः पुरुषो विष्णुः सर्वकर्ताऽपि सन् सदा ॥ विशेषकर्ता केषाञ्चिदुक्तो यद्वद्विकुण्ठपः । उच्यते सर्वपालोऽपि विशेषेण स्वकर्मणा ॥ " इति च । परमेश्वरस्यैव सर्वकर्तृत्वेऽपि भोक्तृत्वदाने देव्या अल्पप्रवृत्तिरिति दर्शयितुमुच्यत इति स्थानद्वयोऽप्युक्तम् । कर्तृत्वेऽपि स एव मुख्यहेतुः । तथापि भोक्तृत्वापेक्षया तस्या अधिकप्रवृत्तिरिति कर्तृत्वे "हेतुः प्रकृतिरुच्यते " इति सर्वहेतुत्वेऽपि विष्णोः प्रकृतेर्जीवं पिरति भोक्तृत्वदानेऽल्पप्रवृत्तिरिति पुरुषो "भोक्तृत्वे हेतुरुच्यते " इति विशेषहेतोरोवमुच्यते । मुख्यतस्तु सर्वहेतुत्वं विष्णोरेवेति भावः । "पुरुषः प्रकृतिस्थः " इत्यत्र पुरुषशब्दो जीवे । उभयोरपि पुरुषशब्देन पूर्वं प्रस्तुतत्वात् । यथायोग्यमुपपत्तेः ॥ २१ ॥
 </details>
 </details>
 
@@ -544,51 +650,12 @@ Prakriti is declared to be the cause, the effect (the body), the instruments (th
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.20॥ अथस च यो यत्प्रभावश्च \[13।4\] इत्येतत्पूर्वप्रतिज्ञातं
-पुरुषतत्त्वं कथयिष्यन् अत्यन्तविभक्तस्वभावयोः प्रकृत्यात्मनोः
-कारणस्वरूपादनन्ययोः सफलं सर्वहेतुत्वमाह -- पञ्चभिः। तत्र
-प्रकृतिरात्मव्यतिरिक्ता साङ्ख्यैकदेशिनो मते पुरुषवन्नित्या।
-भगवदीयसाङ्ख्ये तु भागवतः शक्तिः। साङ्ख्यशास्त्रं तु न भगवन्तं विषयीकरोति
-तत्प्रवर्त्तकत्वात्तन्नियामकत्वाच्च। अक्षरादर्वागेव तच्छास्त्रप्रवृत्तेः
-पञ्चधा भावना अनादिः पुरुषोत्तमोऽक्षरं कालः प्रकृतिपुरुषाविति। इदं
-मतमाश्रित्यात्र साङ्ख्यसिद्धान्तप्रवृत्तिः; न तु प्राकृतमाश्रित्य। तथाहि
--- प्रकृतिमिति। पुरुषमिति। उभयत्र सर्वसमष्टिरूपविवक्षयैकवचनम्। एतच्चस एव
-(एषः) प्रकृतिं सूक्ष्मां दैवीं गुणमयीं विभुः। यदृच्छयैवोपगतामभ्यपपद्यत
-लीलया। गुणैर्विचित्राः सृजतीं सरूपाः प्रकृतिं प्रजाः। विलोक्य सद्यो
-मुमुहे स इह ज्ञानगृहया \[भाग.3।26।4;5\] इति भागवतवाक्येनैकार्थयति। तत्र
-कार्यकारणरूपेण प्रकृतिर्द्विविधा; कार्यरूपा जीवात्मोपाधिरविद्यायुक्ता
-कारणरूपा माया परमात्मनः। एवं पुरुषोऽपि द्विविधः कारणमंशी मूलपुरुषात्मा;
-तस्य कार्यं अंशा जीवपुरुषा इति। तत्र स एव पुरुषः प्रकृतिं लीलया क्रीडया
-हेतुनाऽभ्यपद्यत। कीदृशीं प्रकृतिं यदृच्छयैव भगवदिच्छयैवोपगतामिति। तां तं
-च उभावप्येतौ चिरादधिगम्यमानौ मदंशभूतौ सच्चित्स्वभावौ
-कारणस्वरूपानन्यत्वादनादी एव विद्धि।
-बन्धहेतुभूतान्विकारांश्चेच्छाद्वेषादीन् अमानित्वाद्विकारांश्च।
-गुणानमृतहेतुभूतान्सत्वादीन्वा प्रकृतिसम्भवाननादीन् विद्धि। सर्गकाले मे
-मायांशागुणात्मिकाऽचेतना प्रकृतिः पुरुषेण मूलभूताक्षरांशेन संसृष्टा
-महदहङ्कारभूम्यादिरूपिणी क्षेत्राकारेण विपरिणता अन्तरासृष्ट्या
-नीहाररूपयाऽविद्ययाऽध्यस्ता प्रकृतिः सविकारैरिच्छाद्वेषादिभिः पुरुषस्य
-बन्धहेतुः। सैव मायानिर्मितया विद्ययाऽवगताऽमानित्वादिभिः स्वविकारैः
-पुरुषस्यामृतहेतुर्भवतीत्यर्थः।
+॥13.20॥ अथस च यो यत्प्रभावश्च \[13।4\] इत्येतत्पूर्वप्रतिज्ञातं पुरुषतत्त्वं कथयिष्यन् अत्यन्तविभक्तस्वभावयोः प्रकृत्यात्मनोः कारणस्वरूपादनन्ययोः सफलं सर्वहेतुत्वमाह -- पञ्चभिः। तत्र प्रकृतिरात्मव्यतिरिक्ता साङ्ख्यैकदेशिनो मते पुरुषवन्नित्या। भगवदीयसाङ्ख्ये तु भागवतः शक्तिः। साङ्ख्यशास्त्रं तु न भगवन्तं विषयीकरोति तत्प्रवर्त्तकत्वात्तन्नियामकत्वाच्च। अक्षरादर्वागेव तच्छास्त्रप्रवृत्तेः पञ्चधा भावना अनादिः पुरुषोत्तमोऽक्षरं कालः प्रकृतिपुरुषाविति। इदं मतमाश्रित्यात्र साङ्ख्यसिद्धान्तप्रवृत्तिः; न तु प्राकृतमाश्रित्य। तथाहि -- प्रकृतिमिति। पुरुषमिति। उभयत्र सर्वसमष्टिरूपविवक्षयैकवचनम्। एतच्चस एव (एषः) प्रकृतिं सूक्ष्मां दैवीं गुणमयीं विभुः। यदृच्छयैवोपगतामभ्यपपद्यत लीलया। गुणैर्विचित्राः सृजतीं सरूपाः प्रकृतिं प्रजाः। विलोक्य सद्यो मुमुहे स इह ज्ञानगृहया \[भाग.3।26।4;5\] इति भागवतवाक्येनैकार्थयति। तत्र कार्यकारणरूपेण प्रकृतिर्द्विविधा; कार्यरूपा जीवात्मोपाधिरविद्यायुक्ता कारणरूपा माया परमात्मनः। एवं पुरुषोऽपि द्विविधः कारणमंशी मूलपुरुषात्मा; तस्य कार्यं अंशा जीवपुरुषा इति। तत्र स एव पुरुषः प्रकृतिं लीलया क्रीडया हेतुनाऽभ्यपद्यत। कीदृशीं प्रकृतिं यदृच्छयैव भगवदिच्छयैवोपगतामिति। तां तं च उभावप्येतौ चिरादधिगम्यमानौ मदंशभूतौ सच्चित्स्वभावौ कारणस्वरूपानन्यत्वादनादी एव विद्धि। बन्धहेतुभूतान्विकारांश्चेच्छाद्वेषादीन् अमानित्वाद्विकारांश्च। गुणानमृतहेतुभूतान्सत्वादीन्वा प्रकृतिसम्भवाननादीन् विद्धि। सर्गकाले मे मायांशागुणात्मिकाऽचेतना प्रकृतिः पुरुषेण मूलभूताक्षरांशेन संसृष्टा महदहङ्कारभूम्यादिरूपिणी क्षेत्राकारेण विपरिणता अन्तरासृष्ट्या नीहाररूपयाऽविद्ययाऽध्यस्ता प्रकृतिः सविकारैरिच्छाद्वेषादिभिः पुरुषस्य बन्धहेतुः। सैव मायानिर्मितया विद्ययाऽवगताऽमानित्वादिभिः स्वविकारैः पुरुषस्यामृतहेतुर्भवतीत्यर्थः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.20॥ एवं पूर्वप्रतिज्ञातंतत्क्षेत्रं यच्च यादृक्च \[13।4\] इति
-निरूपितम् स्वांशत्वेन तत्र क्षेत्रक्षेत्रज्ञसंज्ञा कथं
-इत्याशङ्क्ययद्विकारि \[13।4\] इत्यादिना पूर्वमेव प्रतिज्ञातं उभयोः
-स्वरूपं निरूपयति -- प्रकृतिमित्याद्यैः पञ्चभिः पद्यैः। प्रकृतिं
-सर्वजननसमर्था व्यापकत्वादिधर्मयुतां भगवच्छक्तित्वादनादिं; पुरुषं
-च,तद्रसभोक्तारं भोक्त्रंशरूपं भगवदंशत्वादनादिम्; एवमुभावपि अनादी विद्धि
-जानीहि। अत्रायं भावः -- पूर्वं ब्रह्मप्रकृतिपुरुषरूपेण
-त्रिचित्ररसभोगार्थमाविभूर्य ततः सर्वं कृतवान्; स्वांशानां जीवानां
-ज्ञापनार्थं तत्र मोहकस्वभावमायासम्बन्धादन्यथा ज्ञानेन सम्बन्धो भवति;
-तदभावायाऽनादिस्वभगवच्छक्तिभगवदंशादिज्ञानेन मोहो न भवेदित्यर्थः। एवं
-तावनादी ज्ञात्वा विकारान् देहेन्द्रियादीन् सेवौपयिकान् गुणान्
-सुखदुःखमोहात्मकान् प्रकृतिसम्भवानेव विद्धि। अत्रायं भावः
-कयाचिदवस्थयाऽवस्थितस्वस्वरूपेण स्वरसानुभवार्थं देहादीन् सत्तात्मकान्
-शक्तितः प्रकटीकरोति; तथैव
-सङ्गमसुखानुभवविरहदुःखानन्दानुभवासक्त्यात्मकानन्दमोहात्मकान् गुणानपि
-प्रकटयति; अतस्तथा विद्धि। एवं ज्ञानप्रयोजनं चाग्रे स्फुटीभविष्यति।
+॥13.20॥ एवं पूर्वप्रतिज्ञातंतत्क्षेत्रं यच्च यादृक्च \[13।4\] इति निरूपितम् स्वांशत्वेन तत्र क्षेत्रक्षेत्रज्ञसंज्ञा कथं इत्याशङ्क्ययद्विकारि \[13।4\] इत्यादिना पूर्वमेव प्रतिज्ञातं उभयोः स्वरूपं निरूपयति -- प्रकृतिमित्याद्यैः पञ्चभिः पद्यैः। प्रकृतिं सर्वजननसमर्था व्यापकत्वादिधर्मयुतां भगवच्छक्तित्वादनादिं; पुरुषं च,तद्रसभोक्तारं भोक्त्रंशरूपं भगवदंशत्वादनादिम्; एवमुभावपि अनादी विद्धि जानीहि। अत्रायं भावः -- पूर्वं ब्रह्मप्रकृतिपुरुषरूपेण त्रिचित्ररसभोगार्थमाविभूर्य ततः सर्वं कृतवान्; स्वांशानां जीवानां ज्ञापनार्थं तत्र मोहकस्वभावमायासम्बन्धादन्यथा ज्ञानेन सम्बन्धो भवति; तदभावायाऽनादिस्वभगवच्छक्तिभगवदंशादिज्ञानेन मोहो न भवेदित्यर्थः। एवं तावनादी ज्ञात्वा विकारान् देहेन्द्रियादीन् सेवौपयिकान् गुणान् सुखदुःखमोहात्मकान् प्रकृतिसम्भवानेव विद्धि। अत्रायं भावः कयाचिदवस्थयाऽवस्थितस्वस्वरूपेण स्वरसानुभवार्थं देहादीन् सत्तात्मकान् शक्तितः प्रकटीकरोति; तथैव सङ्गमसुखानुभवविरहदुःखानन्दानुभवासक्त्यात्मकानन्दमोहात्मकान् गुणानपि प्रकटयति; अतस्तथा विद्धि। एवं ज्ञानप्रयोजनं चाग्रे स्फुटीभविष्यति।
 </details>
 </details>
 
@@ -598,16 +665,49 @@ Prakriti is declared to be the cause, the effect (the body), the instruments (th
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.20॥ तदेवंतत्क्षेत्रं यच्च यादृक्च इत्येतावत्प्रपञ्चितम्। इदानीं
-तुयद्विकारि यतश्च यत्। स च यो यत्प्रभावश्च इत्येतत्पूर्वं प्रतिज्ञातमेव
-प्रकृतिपुरुषयोः संसारहेतुत्वकथनेन प्रपञ्चयति **-- प्रकृतिमिति पञ्चभिः।**
-तत्र प्रकृतिपुरुषयोरादिमत्त्वे तयोरपि प्रकृत्यन्तरेण
-भाव्यमित्यनवस्थापत्तिः स्यात्। अतस्तावुभावनादी विद्धि। अनादेरीश्वरस्य
-शक्तित्वात्प्रकृतिरनादिः; पुरुषोऽपि तदंशत्वादनादिरेव; अत्र च परमेश्वरस्य
-तच्छक्तीनां चानादित्वं नित्यत्वं च
-श्रीमच्छंकरभगवद्भाष्यकृद्भिरतिप्रबन्धेनोपपादितमिति
-ग्रन्थबाहुल्यान्नास्माभिः प्रतन्यते। विकारांश्च देहेन्द्रियादीन्;
-गुणांश्च गुणपरिणामान्सुखदुःखमोहादीन्प्रकृतेः संभवान्संभूतान्विद्धि।
+॥13.20॥ तदेवंतत्क्षेत्रं यच्च यादृक्च इत्येतावत्प्रपञ्चितम्। इदानीं तुयद्विकारि यतश्च यत्। स च यो यत्प्रभावश्च इत्येतत्पूर्वं प्रतिज्ञातमेव प्रकृतिपुरुषयोः संसारहेतुत्वकथनेन प्रपञ्चयति **-- प्रकृतिमिति पञ्चभिः।** तत्र प्रकृतिपुरुषयोरादिमत्त्वे तयोरपि प्रकृत्यन्तरेण भाव्यमित्यनवस्थापत्तिः स्यात्। अतस्तावुभावनादी विद्धि। अनादेरीश्वरस्य शक्तित्वात्प्रकृतिरनादिः; पुरुषोऽपि तदंशत्वादनादिरेव; अत्र च परमेश्वरस्य तच्छक्तीनां चानादित्वं नित्यत्वं च श्रीमच्छंकरभगवद्भाष्यकृद्भिरतिप्रबन्धेनोपपादितमिति ग्रन्थबाहुल्यान्नास्माभिः प्रतन्यते। विकारांश्च देहेन्द्रियादीन्; गुणांश्च गुणपरिणामान्सुखदुःखमोहादीन्प्रकृतेः संभवान्संभूतान्विद्धि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/20_prakRtim_puruSham.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+परमात्मानम् उक्त्वा क्षेत्र-ज्ञ-शब्द-वाच्यं जीवात्मानं वक्तुं कुतस् तस्य माया-संस्लेषः, कदा तद्-आरम्भो ऽभूद् इत्य् अपेक्षायाम् आह प्रकृतिं मायां पुरुषं जीवं चोभाव् अप्य् अनादी न विद्यते आदि कारणं ययोस् तथाभूतौ विद्धि अनादेर् ईश्वरस्य मम शक्तित्वात् ।  
+भूमिर् आपो ऽनलो वायुः खं मनो बुद्धिर् एव च ।  
+अहङ्कार इतीयं मे भिन्ना प्रकृतिर् अष्टधा ॥  
+अपरेयम् इतस् त्व् अन्यां प्रकृतिं विद्धि मे पराम् ।  
+जीव-भूतां महाबाहो ययेदं धार्यते जगत् ॥ [गीता ७।४-५]
+
+इति मद्-उक्तेर् माया-जीवयोर् अपि मच्-छक्तित्वेन अनादित्वात् तयोः संश्लेषो ऽपि अनादिर् इति भावः । तत्र मिथः संश्लिष्टयोर् अपि तयोर् वस्तुतः पार्थक्यम् अस्ति एव इत्य् आह विकारांश् च देहेन्द्रियादीन् गुणांश् च गुण-परिणामान् सुख-दुःख-शोक-मोहादीन् प्रकृति-सम्भूतान् प्रकृत्य्-उद्भूतान् विद्धीति क्षेत्राकार-परिणतायाः प्रकृतेः सकाशाद् भिन्नम् एव जीवं विद्धीति भावः ॥१९॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं मिथो विविक्त-स्वभावयोर् अनाद्योः प्रकृति-जीवयोः संसर्गस्यानादि-कालिकत्वं संसृष्टयोस् तयोः कार्य-भेदस् तत्-संसर्गस्यानादि-कालिकस्य हेतुश् च निरूप्यते प्रकृतिम् इत्य् आदिभिः । अपिर् अवधृतौ । मिथः सम्पृक्तौ प्रकृति-पुरुषाव् उभाव् अनाद्येव विद्धि मदीय-शक्तित्वान् नित्याव् एव जानीहि । तयोर् मच्-छक्तित्वं तु पुरैवोक्तं भूमिर् आपः इत्य् आदिना । अनादि-संसृष्टयोर् अपि तयोः स्वरूप-भेदो ऽस्तीत्य् आशयेनाह् विकारान् देहेन्द्रियादीन् । गुणांश् सुख-दुःखानि प्रकृति-सम्भवान् प्राकृतान् न तु जैवान् विद्धीति क्षेत्रात्मना परिणतायाः प्रकृतेर् अन्यो जीव इति दर्शितम् ॥१९॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/20_prakRtim_puruSham.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तदेवं सप्तमाध्यायोक्ते ये परापरप्रकृतिशब्दाभिहिते शक्ती द्वे तेऽत्र क्षेत्रक्षेत्रज्ञशब्दाभ्यां विवृते । इदानीं क्षेत्रक्षेत्रज्ञावेव प्रकृतिपुरुषौ तयोरनादित्वमनादिसंसर्गं प्रकृतेश्च सर्वविकारोपादानत्वं चाह-प्रकृतिमिति । त्रिगुणात्मिकाऽचेतना क्षेत्रलक्षणाऽपरा शक्तिर्या प्रागुक्ता सा प्रकृतिरुच्यते । या तु तद्विलक्षणा चेतनरूपा क्षेत्रज्ञलक्षणा परा प्रकृतिरित्युक्ता सेह पुरुष इत्युच्यते । प्रकृतिं पुरुषं च उभावपि अनादी एव विद्धि, न विद्यते आदिः कारणं ययोस्तौ तथा, प्रकृतेः सर्वविकारोपादानत्वात् तस्या अपि प्रकृत्यन्तराङ्गीकारेऽनवस्थापत्तेश्च । पुरुषस्यापि मदंशत्वात् ‘न जायते म्रियते वा विपश्चित्’ इत्यजत्वाभिधानाच्चानादित्वं निर्विवादम् । विकारान् जीवानां बन्धहेतुभूतानिच्छाद्वेषादीन्गुणांश्चामानित्वादिकान् ज्ञानद्वारा मोक्षहेतुभूतान् प्रकृतिसंभवान् विद्धि । अनादिकर्मात्मिकाऽविद्यानिमित्तेन जीवसंसृष्टेयं प्रकृतिः क्षेत्रात्मना परिणता सती स्वविकारभूतैरिच्छाद्वेषादिभिः पुरुषस्य संसृतिहेतुर्भवति । सैवामानित्वादिभिः सत्त्वकार्यरूपैः स्वगुणैः पुरुषस्य मोक्षहेतुर्भवतीति भावः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+क्षेत्रक्षेत्रज्ञस्वरूपमुक्त्वा सप्तमाध्याये उक्तयोः प्रकृतिपुरुषयोः स्वरूपमत्र विमृशति । प्रकृतिं पुरुषं च उभावपि अनादी विद्धि । उभावपि नित्ये । तत्र विकारान् महदादिविकारजातं गुणांश्च सत्त्वरजस्तमोसंबद्धमित्यर्थः ॥ १९ ॥
+</details>
 
 </details>
 
@@ -643,25 +743,72 @@ Prakriti is declared to be the cause, the effect (the body), the instruments (th
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.20 प्रकृतिम् matter; पुरुषम् spirit; च and; एव even; विद्धि know;
-अनादी beginningless; उभौ both; अपि also; विकारान् modifications; च and;
-गुणान् alities; च and; एव even; विद्धि know; प्रकृतिसंभवान् born of Prakriti.Commentary Steps are necessary to reach the top floor of a building. Even so; steps are necessary to reach the summit of the knowledge of the Self. That is the reason why Lord Krishna took Arjuna to the summit of knowledge step by step. He first taught Arjuna the nature of the field; then knowledge; ignorance or nonwisdom; and ultimately the knowable. When a child is to be fed,the intelligent mother divides the food into small portions and feeds the child little by little. Even so Lord Krishna fed His spiritual child Arjuna with the spiritual food little by little.Lord Krishna says O Arjuna I will give you the same teaching in another form by the description of the Spirit and Nature.Till now the Lord expounded the knowledge of the field and the Self in accordance with the philosophy of the Upanishads. Now He explains the same knowledge in accordance with the Sankhya philosophy;
-but without accepting its dual nature in the form of discrimination between the Spirit and Nature.Vikaras Modifications from the MahatTattva or intellect down to the physical body the twentyfour principles of the Sankhyas. The Self within is changeless. All changes take place in Nature. Mulaprakriti (the Primordial Nature; the Unmanifested) becomes modified into Mahat; egoism; mind; the great elements and other minor modifications.Just as coolness and ice; the day and the night; are inseparable; so also matter and Spirit are inseparable. The three alities Sattva; Rajas and Tamas are born of Nature (matter). All actions proceed from the mind; the lifeforce; the senses and the physical body.According to the Sankhya philosophy; Prakriti and Purusha are not only eternal and beginningless but also independent of each other and selfcreated. According to Vedanta philosophy; Prakriti or Maya originates from Brahman and is; therefore; neither selfcreated nor independent. Isvara has Maya under His perfect control. Maya is His causal body. Maya is His illusory power.Matter and Spirit are the Natures of Isvara. Know that these two are beginningless. That which has no beginning is Anadi. As Isvara is eternal; His two Natures also should be eternal. (This is according to the Sankhyas.)Isvara possesses these two Natures (superior and inferior) by which He causes the creation;
-preservation and destruction of the universe. Therefore He has the Lordship and rules over the universe. The two Natures have no beginning.
-Therefore they are the cause of Samsara.The inferior Nature (Apara Prakriti) which consists of the eightfold division of Nature referred to in chapter VII; verse 4; is the Prakriti of chapter XIII; verse 19. The superior Nature (Para Prakriti) referred to in chapter VII; verse 5; is the Purusha of chapter XIII; verse 19. Purusha here means Jiva (the individual soul).Even a child smiles and experiences exhilaration;
-grief; fear; anger; pleasure and pain. Who taught it The impressions of the virtuous and vicious actions of this birth cannot be the cause of these. The impressions of the previous birth alone are the cause of all these. They (the impressions) must have a support. From this we can clearly infer the existence of the individual soul in the previous birth and that the individual soul is beginningless. If you do not accept that the individual soul is beginningless; the two defects of Kritanasa
-(nonfruition of actions performed) and Akritabhyagama (causeless effect)
-will creep in. Pleasure and pain which are the fruits of virtuous and vicious actions done previously will pass away without being experienced. This is the defect of Kritanasa. So also; one will have to enjoy pleasure and pain; the fruits of good and bad actions which were not done by him previously. This is the defect of Akritabhyagama. In order to get rid of these two defects we will have to accept that the individual soul is beginningless. The scriptures,also emphatically declare that the soul is beginningless.
+13.20 प्रकृतिम् matter; पुरुषम् spirit; च and; एव even; विद्धि know; अनादी beginningless; उभौ both; अपि also; विकारान् modifications; च and; गुणान् alities; च and; एव even; विद्धि know; प्रकृतिसंभवान् born of Prakriti.Commentary Steps are necessary to reach the top floor of a building. Even so; steps are necessary to reach the summit of the knowledge of the Self. That is the reason why Lord Krishna took Arjuna to the summit of knowledge step by step. He first taught Arjuna the nature of the field; then knowledge; ignorance or nonwisdom; and ultimately the knowable. When a child is to be fed,the intelligent mother divides the food into small portions and feeds the child little by little. Even so Lord Krishna fed His spiritual child Arjuna with the spiritual food little by little.Lord Krishna says O Arjuna I will give you the same teaching in another form by the description of the Spirit and Nature.Till now the Lord expounded the knowledge of the field and the Self in accordance with the philosophy of the Upanishads. Now He explains the same knowledge in accordance with the Sankhya philosophy; but without accepting its dual nature in the form of discrimination between the Spirit and Nature.Vikaras Modifications from the MahatTattva or intellect down to the physical body the twentyfour principles of the Sankhyas. The Self within is changeless. All changes take place in Nature. Mulaprakriti (the Primordial Nature; the Unmanifested) becomes modified into Mahat; egoism; mind; the great elements and other minor modifications.Just as coolness and ice; the day and the night; are inseparable; so also matter and Spirit are inseparable. The three alities Sattva; Rajas and Tamas are born of Nature (matter). All actions proceed from the mind; the lifeforce; the senses and the physical body.According to the Sankhya philosophy; Prakriti and Purusha are not only eternal and beginningless but also independent of each other and selfcreated. According to Vedanta philosophy; Prakriti or Maya originates from Brahman and is; therefore; neither selfcreated nor independent. Isvara has Maya under His perfect control. Maya is His causal body. Maya is His illusory power.Matter and Spirit are the Natures of Isvara. Know that these two are beginningless. That which has no beginning is Anadi. As Isvara is eternal; His two Natures also should be eternal. (This is according to the Sankhyas.)Isvara possesses these two Natures (superior and inferior) by which He causes the creation; preservation and destruction of the universe. Therefore He has the Lordship and rules over the universe. The two Natures have no beginning. Therefore they are the cause of Samsara.The inferior Nature (Apara Prakriti) which consists of the eightfold division of Nature referred to in chapter VII; verse 4; is the Prakriti of chapter XIII; verse 19. The superior Nature (Para Prakriti) referred to in chapter VII; verse 5; is the Purusha of chapter XIII; verse 19. Purusha here means Jiva (the individual soul).Even a child smiles and experiences exhilaration; grief; fear; anger; pleasure and pain. Who taught it The impressions of the virtuous and vicious actions of this birth cannot be the cause of these. The impressions of the previous birth alone are the cause of all these. They (the impressions) must have a support. From this we can clearly infer the existence of the individual soul in the previous birth and that the individual soul is beginningless. If you do not accept that the individual soul is beginningless; the two defects of Kritanasa (nonfruition of actions performed) and Akritabhyagama (causeless effect) will creep in. Pleasure and pain which are the fruits of virtuous and vicious actions done previously will pass away without being experienced. This is the defect of Kritanasa. So also; one will have to enjoy pleasure and pain; the fruits of good and bad actions which were not done by him previously. This is the defect of Akritabhyagama. In order to get rid of these two defects we will have to accept that the individual soul is beginningless. The scriptures,also emphatically declare that the soul is beginningless.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-With respect to the production of the effect (body) and the causes (the senses), Prakriti is said to be the cause, while with respect to the experience of happiness and misery, the Purusha is said to be the cause.
+Know both Prakriti and Purusha to be beginningless and know the evolutes and the Gunas as born of Prakriti (Nature).
+
+Thus the Kshetra, what it is and what it is like, have been described up to this. Now, by stating Prakriti and Purusha to be the cause of transmigratory existence, what has already been introduced, viz., "What its modifications are, whence it arises, what its forms are, and also what the other entity (the Kshetrajna) is, and what its powers are," is being declared in the five verses beginning with: Know etc. If Prakriti and Purusha should have a beginning, then we have to accept another Prakriti as their cause, which will lead us to a regressus in infinitum. Therefore know both to be beginningless. Prakriti, being the power of the Lord (Ishvara) who is without a beginning, is beginningless. Purusha, too, being a part of the Lord, is of course beginningless.
+
+As the great commentator Sankarāchārya has established by his elaborate composition the beginninglessness and eternity of the Lord (Ishvara) and His powers, we refrain from dilating on them. Know the evolutes, viz., the body, senses, etc., and the Gunas, the modifications of the Gunas like happiness, misery and delusion, as born of Prakriti.
 </details>
 
 <details><summary>Telang</summary>
 
 Know nature and spirit both (to be) without beginning, and know all developments and qualities (to be) produced from nature. Nature is said to be the origin of the capacity of working (residing) in the body and the senses; and spirit is said (to be) the origin of the capacity of enjoying pleasures and pains. For spirit with nature joined, enjoys the qualities born of nature.
+</details>
+
+<details><summary>Ganguli</summary>
+
+My devotee, knowing (all) this, becomes one in spirit with me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Know thou that Prakriti and Purusha are both beginningless; and know thou also that all modifications and Gunas are born of Prakriti.
+
+> *Note:* Modifications—Vikâras: From Buddhi down to the physical body.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(13.20–23)*
+
+Know thou that Nature and the Spirit both  
+Have no beginning! Know that qualities  
+And changes of them are by Nature wrought;  
+That Nature puts to work the acting frame,  
+But Spirit doth inform it, and so cause  
+Feeling of pain and pleasure. Spirit, linked  
+To moulded matter, entereth into bond  
+With qualities by Nature framed, and, thus  
+Married to matter, breeds the birth again  
+In good or evil yonis.  
+Yet is this-  
+Yea! in its bodily prison!- Spirit pure,  
+Spirit supreme; surveying, governing,  
+Guarding, possessing; Lord and Master still  
+PURUSHA, Ultimate, One Soul with Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Know thou that Matter[^263]and Spirit[^264]are both without beginning; and know thou also that modifications and qualities[^265] are all Matter[^201] born.(20)
+
+[^263]: "Prakriti."
+
+[^264]: " Purusha,"
+
+[^265]: "Gunas,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Know thou that Matter and Spirit are both without beginning; and know thou also that modifications and qualities are all Matter-born.(19)
+
+**प्रकृति** matter; **पुरुषं** spirit; **च** and; **एव** even; **विद्धि** know; **अनादी** beginningless; **उभौ** both; **अपि** also; **विकारान्** modifications; **च** and; **गुणान्** qualities; **च** and; **एव** even; **विद्धि** know; **प्रकृतिसंभवान्=प्रकृतेः संभवो येषां तान्** from matter, origin, whose, them.
 </details>
 </details>
 
@@ -672,171 +819,36 @@ Know nature and spirit both (to be) without beginning, and know all developments
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.20।। प्रकृति और पुरुष -- दोनोंको ही तुम अनादि समझो और विकारों तथा
-गुणोंको भी प्रकृतिसे ही उत्पन्न समझो। कार्य और करणके द्वारा होनेवाली
-क्रियाओंको उत्पन्न करनेमें प्रकृति हेतु कही जाती है और सुख-दुःखोंके
-भोक्तापनमें पुरुष हेतु कहा जाता है।
+॥13.20॥ प्रकृति और पुरुष -- दोनोंको ही तुम अनादि समझो और विकारों तथा गुणोंको भी प्रकृतिसे ही उत्पन्न समझो। कार्य और करणके द्वारा होनेवाली क्रियाओंको उत्पन्न करनेमें प्रकृति हेतु कही जाती है और सुख-दुःखोंके भोक्तापनमें पुरुष हेतु कहा जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.20।।***व्याख्या --***  \[इसी अध्यायके तीसरे श्लोकमें भगवान्ने
-क्षेत्रके विषयमें **यच्च** (जो है); **यादृक् च** (जैसा है);
-**यद्विकारि** (जिन विकारोंवाला है) और **यतश्च यत्** (जिससे जो उत्पन्न
-हुआ है) -- ये चार बातें सुननेकी आज्ञा दी थी। उनमेंसे **यच्च** का वर्णन
-पाँचवें श्लोकमें और **यद्विकारि** का वर्णन छठे श्लोकमें कर दिया।
-**यादृक् च** का वर्णन आगे इसी अध्यायके छब्बीसवेंसत्ताईसवें श्लोकोंमें
-करेंगे। अब **यतश्च यत्** का वर्णन करते हुए प्रकृतिसे विकारों और गुणोंको
-उत्पन्न हुआ बताते हैं। इसमें भी देखा जाय तो विकारोंका वर्णन पहले छठे
-श्लोकमें **इच्छा द्वेषः** आदि पदोंसे किया जा चुका है। यहाँ गुण प्रकृतिसे
-उत्पन्न होते हैं -- यह बात नयी बतायी है। बारहवेंसे अठारहवें श्लोकतक ज्ञेय
-तत्त्व(परमात्मा) का वर्णन है और यहाँ उन्नीसवेंसे चौंतीसवें श्लोकतक
-पुरुष(क्षेत्रज्ञ) का वर्णन है। वहाँ तो ज्ञेय तत्त्वके अन्तर्गत ही सब कुछ
-है और यहाँ पुरुषके अन्तर्गत सब कुछ है अर्थात् वहाँ ज्ञेय तत्त्वके
-अन्तर्गत पुरुष है और यहाँ पुरुषके अन्तर्गत ज्ञेय तत्त्व है। तात्पर्य यह
-है कि ज्ञेय तत्त्व (परमात्मा) और पुरुष (क्षेत्रज्ञ) -- दोनों तत्त्वसे दो
-नहीं हैं; प्रत्युत एक ही हैं। \]**प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि
---** यहाँ **प्रकृतिम्**पद सम्पूर्ण क्षेत्र(जगत्)की कारणरूप मूल प्रकृतिका
-वाचक है। सात प्रकृतिविकृति (पञ्चमहाभूत; अहंकार और महत्तत्त्व) तथा सोलह
-विकृति (दस; इन्द्रियाँ; मन और पाँच विषय) -- ये सभी प्रकृतिके कार्य हैं
-और प्रकृति इन सबकी मूल कारण है।**पुरुषम्** पद यहाँ क्षेत्रज्ञका वाचक है;
-जिसको इसी अध्यायके पहले श्लोकमें क्षेत्रको जाननेवाला कहा गया है। प्रकृति
-और पुरुष -- दोनोंको अनादि कहनेका तात्पर्य है कि जैसे परमात्माका अंश यह
-पुरुष (जीवात्मा) अनादि है; ऐसे ही यह प्रकृति भी अनादि है। इन दोनोंके
-अनादिपनेमें फरक नहीं है किन्तु दोनोंके स्वरूपमें फरक है। जैसे -- प्रकृति
-गुणोंवाली है और पुरुष गुणोंसे सर्वथा रहित है प्रकृतिमें विकार होता है और
-पुरुषमें विकार नहीं होता प्रकृति जगत्की कारण बनती है और पुरुष किसीका भी
-कारण नहीं बनता प्रकृतिमें कार्य एवं कारणभाव है और पुरुष कार्य एवं
-कारणभावसे रहित है।**उभौ एव** कहनेका तात्पर्य है कि प्रकृति और पुरुष --
-दोनों अलगअलग हैं। अतः जैसे प्रकृति और पुरुष अनादि हैं; ऐसे ही उन दोनोंका
-यह भेद (विवेक) भी अनादि है। इसी अध्यायके पहले श्लोकमें आये **इदं शरीरं
-क्षेत्रम्** पदोंसे मनुष्यशरीरकी तरफ ही दृष्टि जाती है अर्थात् व्यष्टि
-मनुष्यशरीरका ही बोध होता है और **क्षेत्रज्ञः** पदसे मनुष्यशरीरको
-जाननेवाले व्यष्टि क्षेत्रज्ञका ही,बोध होता है। अतः प्रकृति और उसके
-कार्यमात्रका बोध करानेके लिये यहाँ **प्रकृतिम्** पदका और मात्र
-क्षेत्रज्ञोंका बोध करानेके लिये यहाँ **पुरुषम्** पदका प्रयोग किया गया
-है। इसी अध्यायके दूसरे श्लोकमें क्षेत्रज्ञकी परमात्माके साथ एकता जाननेके
-लिये **विद्धि** पदका प्रयोग किया था और यहाँ पुरुषकी प्रकृतिसे भिन्नता
-जाननेके लिये **विद्धि** पदका प्रयोग किया गया है। तात्पर्य है कि मनुष्य
-स्वयंको और शरीरको एक समझता है; इसलिये भगवान् यहाँ **विद्धि** पदसे
-अर्जुनको यह आज्ञा देते हैं कि ये दोनों सर्वथा अलगअलग हैं -- इस बातको तुम
-ठीक तरहसे समझ लो।**विकारांश्च गुणंश्चैव विद्धि प्रकृतिसम्भवान् --**
-इच्छा; द्वेष; सुख; दुःख; संघात; चेतना और धृति -- इन सात विकारोंको तथा
-सत्त्व; रज और तम -- इन तीन गुणोंको प्रकृतिसे उत्पन्न हुए समझो। इसका
-तात्पर्य यह है कि पुरुषमें विकार और गुण नहीं हैं। सातवें अध्यायमें तो
-भगवान्ने गुणोंको अपनेसे उत्पन्न बताया है (7। 12) और यहाँ गुणोंको
-प्रकृतिसे उत्पन्न बताते हैं। इसका तात्पर्य यह है कि वहाँ भक्तिका प्रकरण
-होनेसे भगवान्ने गुणोंको अपनेसे उत्पन्न बताया है और गुणमयी मायासे तरनेके
-लिये अपनी शरणागति बतायी है। परन्तु यहाँ ज्ञानका प्रकरण होनेसे गुणोंको
-प्रकृतिसे उत्पन्न बताया है। अतः साधक गुणोंसे अपना सम्बन्ध न मानकर ही
-गुणोंसे छूट सकता है।**कार्यकरणकर्तृत्वे हेतुः प्रकृतिरुच्यते --** आकाश;
-वायु; अग्नि; जल और पृथ्वी तथा शब्द; स्पर्श; रूप; रस और गन्ध -- इन
-दस(महाभूतों और विषयों)का नाम कार्य है। श्रोत्र; त्वचा; नेत्र; रसना;
-घ्राण; वाणी; हस्त; पाद; उपस्थ और गुदा तथा मन; बुद्धि और अहंकार -- इन
-तेरह(बहिःकरण और अन्तःकरण)का नाम करण है। इन सबके द्वारा जो कुछ क्रियाएँ
-होती हैं; उनको उत्पन्न करनेमें प्रकृति ही हेतु है।  
+॥13.20॥***व्याख्या --***  \[इसी अध्यायके तीसरे श्लोकमें भगवान्ने क्षेत्रके विषयमें **यच्च** (जो है); **यादृक् च** (जैसा है); **यद्विकारि** (जिन विकारोंवाला है) और **यतश्च यत्** (जिससे जो उत्पन्न हुआ है) -- ये चार बातें सुननेकी आज्ञा दी थी। उनमेंसे **यच्च** का वर्णन पाँचवें श्लोकमें और **यद्विकारि** का वर्णन छठे श्लोकमें कर दिया। **यादृक् च** का वर्णन आगे इसी अध्यायके छब्बीसवेंसत्ताईसवें श्लोकोंमें करेंगे। अब **यतश्च यत्** का वर्णन करते हुए प्रकृतिसे विकारों और गुणोंको उत्पन्न हुआ बताते हैं। इसमें भी देखा जाय तो विकारोंका वर्णन पहले छठे श्लोकमें **इच्छा द्वेषः** आदि पदोंसे किया जा चुका है। यहाँ गुण प्रकृतिसे उत्पन्न होते हैं -- यह बात नयी बतायी है। बारहवेंसे अठारहवें श्लोकतक ज्ञेय तत्त्व(परमात्मा) का वर्णन है और यहाँ उन्नीसवेंसे चौंतीसवें श्लोकतक पुरुष(क्षेत्रज्ञ) का वर्णन है। वहाँ तो ज्ञेय तत्त्वके अन्तर्गत ही सब कुछ है और यहाँ पुरुषके अन्तर्गत सब कुछ है अर्थात् वहाँ ज्ञेय तत्त्वके अन्तर्गत पुरुष है और यहाँ पुरुषके अन्तर्गत ज्ञेय तत्त्व है। तात्पर्य यह है कि ज्ञेय तत्त्व (परमात्मा) और पुरुष (क्षेत्रज्ञ) -- दोनों तत्त्वसे दो नहीं हैं; प्रत्युत एक ही हैं। \]**प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि --** यहाँ **प्रकृतिम्**पद सम्पूर्ण क्षेत्र(जगत्)की कारणरूप मूल प्रकृतिका वाचक है। सात प्रकृतिविकृति (पञ्चमहाभूत; अहंकार और महत्तत्त्व) तथा सोलह विकृति (दस; इन्द्रियाँ; मन और पाँच विषय) -- ये सभी प्रकृतिके कार्य हैं और प्रकृति इन सबकी मूल कारण है।**पुरुषम्** पद यहाँ क्षेत्रज्ञका वाचक है; जिसको इसी अध्यायके पहले श्लोकमें क्षेत्रको जाननेवाला कहा गया है। प्रकृति और पुरुष -- दोनोंको अनादि कहनेका तात्पर्य है कि जैसे परमात्माका अंश यह पुरुष (जीवात्मा) अनादि है; ऐसे ही यह प्रकृति भी अनादि है। इन दोनोंके अनादिपनेमें फरक नहीं है किन्तु दोनोंके स्वरूपमें फरक है। जैसे -- प्रकृति गुणोंवाली है और पुरुष गुणोंसे सर्वथा रहित है प्रकृतिमें विकार होता है और पुरुषमें विकार नहीं होता प्रकृति जगत्की कारण बनती है और पुरुष किसीका भी कारण नहीं बनता प्रकृतिमें कार्य एवं कारणभाव है और पुरुष कार्य एवं कारणभावसे रहित है।**उभौ एव** कहनेका तात्पर्य है कि प्रकृति और पुरुष -- दोनों अलगअलग हैं। अतः जैसे प्रकृति और पुरुष अनादि हैं; ऐसे ही उन दोनोंका यह भेद (विवेक) भी अनादि है। इसी अध्यायके पहले श्लोकमें आये **इदं शरीरं क्षेत्रम्** पदोंसे मनुष्यशरीरकी तरफ ही दृष्टि जाती है अर्थात् व्यष्टि मनुष्यशरीरका ही बोध होता है और **क्षेत्रज्ञः** पदसे मनुष्यशरीरको जाननेवाले व्यष्टि क्षेत्रज्ञका ही,बोध होता है। अतः प्रकृति और उसके कार्यमात्रका बोध करानेके लिये यहाँ **प्रकृतिम्** पदका और मात्र क्षेत्रज्ञोंका बोध करानेके लिये यहाँ **पुरुषम्** पदका प्रयोग किया गया है। इसी अध्यायके दूसरे श्लोकमें क्षेत्रज्ञकी परमात्माके साथ एकता जाननेके लिये **विद्धि** पदका प्रयोग किया था और यहाँ पुरुषकी प्रकृतिसे भिन्नता जाननेके लिये **विद्धि** पदका प्रयोग किया गया है। तात्पर्य है कि मनुष्य स्वयंको और शरीरको एक समझता है; इसलिये भगवान् यहाँ **विद्धि** पदसे अर्जुनको यह आज्ञा देते हैं कि ये दोनों सर्वथा अलगअलग हैं -- इस बातको तुम ठीक तरहसे समझ लो।**विकारांश्च गुणंश्चैव विद्धि प्रकृतिसम्भवान् --** इच्छा; द्वेष; सुख; दुःख; संघात; चेतना और धृति -- इन सात विकारोंको तथा सत्त्व; रज और तम -- इन तीन गुणोंको प्रकृतिसे उत्पन्न हुए समझो। इसका तात्पर्य यह है कि पुरुषमें विकार और गुण नहीं हैं। सातवें अध्यायमें तो भगवान्ने गुणोंको अपनेसे उत्पन्न बताया है (7। 12) और यहाँ गुणोंको प्रकृतिसे उत्पन्न बताते हैं। इसका तात्पर्य यह है कि वहाँ भक्तिका प्रकरण होनेसे भगवान्ने गुणोंको अपनेसे उत्पन्न बताया है और गुणमयी मायासे तरनेके लिये अपनी शरणागति बतायी है। परन्तु यहाँ ज्ञानका प्रकरण होनेसे गुणोंको प्रकृतिसे उत्पन्न बताया है। अतः साधक गुणोंसे अपना सम्बन्ध न मानकर ही गुणोंसे छूट सकता है।**कार्यकरणकर्तृत्वे हेतुः प्रकृतिरुच्यते --** आकाश; वायु; अग्नि; जल और पृथ्वी तथा शब्द; स्पर्श; रूप; रस और गन्ध -- इन दस(महाभूतों और विषयों)का नाम कार्य है। श्रोत्र; त्वचा; नेत्र; रसना; घ्राण; वाणी; हस्त; पाद; उपस्थ और गुदा तथा मन; बुद्धि और अहंकार -- इन तेरह(बहिःकरण और अन्तःकरण)का नाम करण है। इन सबके द्वारा जो कुछ क्रियाएँ होती हैं; उनको उत्पन्न करनेमें प्रकृति ही हेतु है।  
   
-जो उत्पन्न होता है; वह कार्य कहलाता है और जिसके द्वारा कार्यकी सिद्धि
-होती है; वह करण कहलाता है अर्थात् क्रिया करनेके जितने औजार (साधन) हैं;
-वे सब करण कहलाते हैं। करण तीन तरहके होते हैं -- (1) कर्मेन्द्रियाँ; (2)
-ज्ञानेन्द्रियाँ और (3) मन; बुद्धि एवं अहंकार। कर्मेन्द्रियाँ स्थूल हैं;
-ज्ञानेन्द्रियाँ सूक्ष्म हैं और मन; बुद्धि एवं अहंकार अत्यन्त सूक्ष्म
-हैं। कर्मेन्द्रियों और ज्ञानेन्द्रियोंको बहिःकरण कहते हैं तथा मन; बुद्धि
-और अहंकारको अन्तःकरण कहते हैं। जिनसे क्रियाएँ होती है; वे कर्मेन्द्रियाँ
-हैं और कर्मेन्द्रियों तथा ज्ञानेन्द्रियोंपर जो शासन करते हैं; वे मन;
-बुद्धि और अहंकार हैं। तात्पर्य है कि कर्मेन्द्रियोंपर ज्ञानेन्द्रियोंका
-शासन है; ज्ञानेन्द्रियोंपर मनका शासन है; मनपर बुद्धिका शासन है और
-बुद्धिपर अहंकारका शासन है। मन; बुद्धि और अहंकारके बिना कर्मेन्द्रियाँ और
-ज्ञानेन्द्रियाँ काम नहीं करतीं। ज्ञानेन्द्रियोंके साथ जब मनका सम्बन्ध हो
-जाता है; तब विषयोंका ज्ञान होता है। मनसे जिन विषयोंका ज्ञान होता है; उन
-विषयोंमेंसे कौनसा विषय ग्राह्य है और कौनसा त्याज्य है; कौनसा विषय ठीक है
-और कौनसा बेठीक है -- इसका निर्णय बुद्धि करती है। बुद्धिके द्वारा निर्णीत
-विषयोंपर अहंकार शासन करता है। अहंकार दो तरहका होता है -- (1) अहंवृत्ति और
-(2) अहंकर्ता। अहंवृत्ति किसीके लिये कभी दोषी नहीं होती; पर उस
-अहंवृत्तिके साथ जब स्वयं (पुरुष) अपना सम्बन्ध जोड़ लेता है; तादात्म्य कर
-लेता है; तब वह अहंकर्ता बन जाता है। तात्पर्य है कि अहंवृत्तिसे मोहित
-होकर; उसके परवश होकर स्वयं उस अहंवृत्तिसे मोहित होकर; उसके परवश होकर
-स्वयं उस अहंवृत्तिमें अपनी स्थिति मान लेता है तो वह कर्ता बन जाता है --
-**अहंकारविमूढात्मा कर्ताहमिति मन्यते** (गीता 3। 27)। प्रकृतिका कार्य
-बुद्धि (महत्तत्त्व) है और बुद्धिका कार्य अहंवृत्ति (अहंकार) है। यह
-अहंवृत्ति है तो बुद्धिका कार्य; पर इसके साथ तादात्म्य करके स्वयं
-बुद्धिका मालिक बन जाता है अर्थात् कर्ता और भोक्ता बन जाता है -- **पुरुषः
-प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान्गुणान्** (गीता 13। 21)। परन्तु जब
-तत्त्वका बोध हो जाता है; तब स्वयं न कर्ता बनता है और न भोक्ता ही बनता है
--- **शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते** (गीता 13। 31)। फिर
-कर्तृत्वभोक्तृत्वरहित पुरुषके शरीरद्वारा जो कुछ क्रियाएँ होती हैं; वे सब
-क्रियाएँ अहंवृत्तिसे ही होती हैं। इसी अहंवृत्तिके द्वारा होनेवाली
-क्रियाओंको गीतामें कई तरहसे बताया गया है जैसे -- प्रकृतिके द्वारा ही सब
-क्रियाएँ होती हैं। (13। 29) प्रकृतिके गुणोंद्वारा ही सब क्रियाएँ होती
-हैं (3। 27) गुण ही गुणोंमें बरत रहे हैं (3। 28) गुणोंके सिवाय दूसरा कोई
-कर्ता नहीं है (14। 19) इन्द्रियाँ ही अपनेअपने विषयोंमें बरत रही हैं (5।
-9) आदि। तात्पर्य है कि बहिःकरण और अन्तःकरणके द्वारा जो क्रियाएँ होती
-हैं; वे सब प्रकृतिसे ही होती हैं।**पुरुषः सुखदुःखानां भोक्तृत्वे
-हेतुरुच्यते --** अनुकूल परिस्थितिके आनेपर सुखी (राजी) होना -- यह सबका
-भोग है और प्रतिकूल परिस्थितिके आनेपर दुःखी (नाराज) होना -- यह दुःखका भोग
-है। यह सुखदुःखका भोग पुरुष(चेतन)में ही होता है -- प्रकृति(जड)में नहीं
-क्योकि जड प्रकृतिमें सुखीदुःखी होनेकी सामर्थ्य नहीं है। अतः सुखदुःखके
-भोक्तापनमें पुरुष हेतु कहा गया है। अगर पुरुष अनुकूलप्रतिकूल
-परिस्थितियोंसे मिलकर राजीनाराज न हो तो वह सुखदुःखका भोक्ता नहीं बन
-सकता। सातवें अध्यायके चौथेपाँचवें श्लोकोंमें भगवान्ने अपरा (जड) और परा
-(चेतन) नामसे अपनी दो प्रकृतियोंका वर्णन किया है। ये दोनों प्रकृतियाँ
-भगवान्के स्वभाव हैं; इसलिये ये दोनों स्वतः ही भगवान्की ओर जा रही हैं।
-परन्तु परा प्रकृति (चेतन); जो परमात्माका अंश है और जिसकी स्वाभाविक रुचि
-परमात्माकी ओर जानेकी ही है; तात्कालिक सुखभोगमें आकर्षित होकर अपरा
-प्रकृति(जड)के साथ तादात्म्य कर लेता है। इतना ही नहीं; प्रकृतिके साथ
-तादात्म्य करके वह प्रकृतिस्थ पुरुषके रूपमें अपनी एक स्वतन्त्र सत्ताका
-निर्माण कर लेता है (गीता 13। 21); जिसको अहम् कहते हैं। इस अहम् में जड और
-चेतन दोनों हैं। सुखदुःखरूप जो विकार होता है; वह जडअंशमें ही होता है; पर
-जडसे तादात्म्य होनेके कारण उसका परिणाम ज्ञाता चेतनपर होता है अर्थात्
-जडके सम्बन्धसे सुखदुःखरूप विकारको चेतन अपनेमें मान लेता है कि मैं सुखी
-हूँ; मैं दुःखी हूँ। जैसे; घाटा लगता है दूकानमें; पर दूकानदार कहता है कि
-मुझे घाटा लग गया। ज्वर शरीरमें आता है; पर मान लेता है कि मेरेमें ज्वर आ
-गया। स्वयंमें ज्वर नहीं आता **(टिप्पणी प₀ 696)**; यदि आता तो कभी मिटता
-नहीं। सुखदुःखका परिणाम चेतनपर होता है; तभी वह सुखदुःखसे मुक्ति चाहता है।
-अगर वह सुखीदुःखी न हो; तो उसमें मुक्तिकी इच्छा हो ही नहीं सकती। मुक्तिकी
-इच्छा जडके सम्बन्धसे ही होती है क्योंकि जडको स्वीकार करनेसे ही बन्धन हुआ
-है। जो अपनेको सुखीदुःखी मानता है; वही सुखदुःखरूप विकारसे अपनी मुक्ति
-चाहता है और उसीकी मुक्ति होती है। तात्पर्य है कि तादात्म्यमें
-मुक्ति(कल्याण) की इच्छामें चेतनकी मुख्यता और भोगोंकी इच्छामें जडकी
-मुख्यता होती है; इसलिये अन्तमें कल्याणका भागी चेतन ही होता है; जड
-नहीं। विकृतिमात्र जडमें ही होती है; चेतनमें नहीं। अतः वास्तवमें सुखीदुःखी
-होना चेतनका धर्म नहीं है; प्रत्युत जडके सङ्गसे अपनेको सुखीदुःखी मानना
-ज्ञाता चेतनका स्वभाव है। तात्पर्य है कि चेतन सुखीदुःखी होता नहीं;
-प्रत्युत (सुखाकारदुःखाकार वृत्तिसे मिलकर) अपनेको सुखीदुःखी मान लेता है।
-चेतनमें एकदूसरेसे विरुद्ध सुखदुःखरूप दो भाव हो ही कैसे सकते हैं दो रूप
-परिवर्तनशील प्रकृतिमें ही हो सकते हैं। जो परिवर्तनशील नहीं है; उसके दो
-रूप नहीं हो सकते। तात्पर्य यह है कि सब विकार परिवर्तनशीलमें ही हो सकते
-हैं। चेतन स्वयं ज्योंकात्यों रहते हुए भी परिवर्तनशील प्रकृतिके संगसे
-उसके विकारोंको अपनेमें आरोपित करता रहता है। यह सबका अनुभव भी है कि हम
-सुखमें दूसरे तथा दुःखमें दूसरे नहीं हो जाते। सुख और दुःख दोनों अलगअलग
-हैं; पर हम एक ही रहते हैं इसीलिये कभी सुखी होते हैं और कभी दुःखी होते
-हैं।***सम्बन्ध --***  पूर्वश्लोकमें भगवान्ने पुरुषको सुखदुःखके
-भोगनेमें हेतु बताया। इसपर प्रश्न होता है कि कौनसा पुरुष सुखदुःखका भोक्ता
-बनता है इसका उत्तर अब भगवान् आगेके श्लोकमें देते हैं।
+जो उत्पन्न होता है; वह कार्य कहलाता है और जिसके द्वारा कार्यकी सिद्धि होती है; वह करण कहलाता है अर्थात् क्रिया करनेके जितने औजार (साधन) हैं; वे सब करण कहलाते हैं। करण तीन तरहके होते हैं -- (1) कर्मेन्द्रियाँ; (2) ज्ञानेन्द्रियाँ और (3) मन; बुद्धि एवं अहंकार। कर्मेन्द्रियाँ स्थूल हैं; ज्ञानेन्द्रियाँ सूक्ष्म हैं और मन; बुद्धि एवं अहंकार अत्यन्त सूक्ष्म हैं। कर्मेन्द्रियों और ज्ञानेन्द्रियोंको बहिःकरण कहते हैं तथा मन; बुद्धि और अहंकारको अन्तःकरण कहते हैं। जिनसे क्रियाएँ होती है; वे कर्मेन्द्रियाँ हैं और कर्मेन्द्रियों तथा ज्ञानेन्द्रियोंपर जो शासन करते हैं; वे मन; बुद्धि और अहंकार हैं। तात्पर्य है कि कर्मेन्द्रियोंपर ज्ञानेन्द्रियोंका शासन है; ज्ञानेन्द्रियोंपर मनका शासन है; मनपर बुद्धिका शासन है और बुद्धिपर अहंकारका शासन है। मन; बुद्धि और अहंकारके बिना कर्मेन्द्रियाँ और ज्ञानेन्द्रियाँ काम नहीं करतीं। ज्ञानेन्द्रियोंके साथ जब मनका सम्बन्ध हो जाता है; तब विषयोंका ज्ञान होता है। मनसे जिन विषयोंका ज्ञान होता है; उन विषयोंमेंसे कौनसा विषय ग्राह्य है और कौनसा त्याज्य है; कौनसा विषय ठीक है और कौनसा बेठीक है -- इसका निर्णय बुद्धि करती है। बुद्धिके द्वारा निर्णीत विषयोंपर अहंकार शासन करता है। अहंकार दो तरहका होता है -- (1) अहंवृत्ति और (2) अहंकर्ता। अहंवृत्ति किसीके लिये कभी दोषी नहीं होती; पर उस अहंवृत्तिके साथ जब स्वयं (पुरुष) अपना सम्बन्ध जोड़ लेता है; तादात्म्य कर लेता है; तब वह अहंकर्ता बन जाता है। तात्पर्य है कि अहंवृत्तिसे मोहित होकर; उसके परवश होकर स्वयं उस अहंवृत्तिसे मोहित होकर; उसके परवश होकर स्वयं उस अहंवृत्तिमें अपनी स्थिति मान लेता है तो वह कर्ता बन जाता है -- **अहंकारविमूढात्मा कर्ताहमिति मन्यते** (गीता 3। 27)। प्रकृतिका कार्य बुद्धि (महत्तत्त्व) है और बुद्धिका कार्य अहंवृत्ति (अहंकार) है। यह अहंवृत्ति है तो बुद्धिका कार्य; पर इसके साथ तादात्म्य करके स्वयं बुद्धिका मालिक बन जाता है अर्थात् कर्ता और भोक्ता बन जाता है -- **पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान्गुणान्** (गीता 13। 21)। परन्तु जब तत्त्वका बोध हो जाता है; तब स्वयं न कर्ता बनता है और न भोक्ता ही बनता है -- **शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते** (गीता 13। 31)। फिर कर्तृत्वभोक्तृत्वरहित पुरुषके शरीरद्वारा जो कुछ क्रियाएँ होती हैं; वे सब क्रियाएँ अहंवृत्तिसे ही होती हैं। इसी अहंवृत्तिके द्वारा होनेवाली क्रियाओंको गीतामें कई तरहसे बताया गया है जैसे -- प्रकृतिके द्वारा ही सब क्रियाएँ होती हैं। (13। 29) प्रकृतिके गुणोंद्वारा ही सब क्रियाएँ होती हैं (3। 27) गुण ही गुणोंमें बरत रहे हैं (3। 28) गुणोंके सिवाय दूसरा कोई कर्ता नहीं है (14। 19) इन्द्रियाँ ही अपनेअपने विषयोंमें बरत रही हैं (5।
+9) आदि। तात्पर्य है कि बहिःकरण और अन्तःकरणके द्वारा जो क्रियाएँ होती हैं; वे सब प्रकृतिसे ही होती हैं।**पुरुषः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते --** अनुकूल परिस्थितिके आनेपर सुखी (राजी) होना -- यह सबका भोग है और प्रतिकूल परिस्थितिके आनेपर दुःखी (नाराज) होना -- यह दुःखका भोग है। यह सुखदुःखका भोग पुरुष(चेतन)में ही होता है -- प्रकृति(जड)में नहीं क्योकि जड प्रकृतिमें सुखीदुःखी होनेकी सामर्थ्य नहीं है। अतः सुखदुःखके भोक्तापनमें पुरुष हेतु कहा गया है। अगर पुरुष अनुकूलप्रतिकूल परिस्थितियोंसे मिलकर राजीनाराज न हो तो वह सुखदुःखका भोक्ता नहीं बन सकता। सातवें अध्यायके चौथेपाँचवें श्लोकोंमें भगवान्ने अपरा (जड) और परा (चेतन) नामसे अपनी दो प्रकृतियोंका वर्णन किया है। ये दोनों प्रकृतियाँ भगवान्के स्वभाव हैं; इसलिये ये दोनों स्वतः ही भगवान्की ओर जा रही हैं। परन्तु परा प्रकृति (चेतन); जो परमात्माका अंश है और जिसकी स्वाभाविक रुचि परमात्माकी ओर जानेकी ही है; तात्कालिक सुखभोगमें आकर्षित होकर अपरा प्रकृति(जड)के साथ तादात्म्य कर लेता है। इतना ही नहीं; प्रकृतिके साथ तादात्म्य करके वह प्रकृतिस्थ पुरुषके रूपमें अपनी एक स्वतन्त्र सत्ताका निर्माण कर लेता है (गीता 13। 21); जिसको अहम् कहते हैं। इस अहम् में जड और चेतन दोनों हैं। सुखदुःखरूप जो विकार होता है; वह जडअंशमें ही होता है; पर जडसे तादात्म्य होनेके कारण उसका परिणाम ज्ञाता चेतनपर होता है अर्थात् जडके सम्बन्धसे सुखदुःखरूप विकारको चेतन अपनेमें मान लेता है कि मैं सुखी हूँ; मैं दुःखी हूँ। जैसे; घाटा लगता है दूकानमें; पर दूकानदार कहता है कि मुझे घाटा लग गया। ज्वर शरीरमें आता है; पर मान लेता है कि मेरेमें ज्वर आ गया। स्वयंमें ज्वर नहीं आता **(टिप्पणी प॰ 696)**; यदि आता तो कभी मिटता नहीं। सुखदुःखका परिणाम चेतनपर होता है; तभी वह सुखदुःखसे मुक्ति चाहता है। अगर वह सुखीदुःखी न हो; तो उसमें मुक्तिकी इच्छा हो ही नहीं सकती। मुक्तिकी इच्छा जडके सम्बन्धसे ही होती है क्योंकि जडको स्वीकार करनेसे ही बन्धन हुआ है। जो अपनेको सुखीदुःखी मानता है; वही सुखदुःखरूप विकारसे अपनी मुक्ति चाहता है और उसीकी मुक्ति होती है। तात्पर्य है कि तादात्म्यमें मुक्ति(कल्याण) की इच्छामें चेतनकी मुख्यता और भोगोंकी इच्छामें जडकी मुख्यता होती है; इसलिये अन्तमें कल्याणका भागी चेतन ही होता है; जड नहीं। विकृतिमात्र जडमें ही होती है; चेतनमें नहीं। अतः वास्तवमें सुखीदुःखी होना चेतनका धर्म नहीं है; प्रत्युत जडके सङ्गसे अपनेको सुखीदुःखी मानना ज्ञाता चेतनका स्वभाव है। तात्पर्य है कि चेतन सुखीदुःखी होता नहीं; प्रत्युत (सुखाकारदुःखाकार वृत्तिसे मिलकर) अपनेको सुखीदुःखी मान लेता है। चेतनमें एकदूसरेसे विरुद्ध सुखदुःखरूप दो भाव हो ही कैसे सकते हैं दो रूप परिवर्तनशील प्रकृतिमें ही हो सकते हैं। जो परिवर्तनशील नहीं है; उसके दो रूप नहीं हो सकते। तात्पर्य यह है कि सब विकार परिवर्तनशीलमें ही हो सकते हैं। चेतन स्वयं ज्योंकात्यों रहते हुए भी परिवर्तनशील प्रकृतिके संगसे उसके विकारोंको अपनेमें आरोपित करता रहता है। यह सबका अनुभव भी है कि हम सुखमें दूसरे तथा दुःखमें दूसरे नहीं हो जाते। सुख और दुःख दोनों अलगअलग हैं; पर हम एक ही रहते हैं इसीलिये कभी सुखी होते हैं और कभी दुःखी होते हैं।***सम्बन्ध --***  पूर्वश्लोकमें भगवान्ने पुरुषको सुखदुःखके भोगनेमें हेतु बताया। इसपर प्रश्न होता है कि कौनसा पुरुष सुखदुःखका भोक्ता बनता है इसका उत्तर अब भगवान् आगेके श्लोकमें देते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.20।। इसके पूर्व सातवें अध्याय में भगवान् श्रीकृष्ण ने अपनी दो
-प्रकृतियों अपरा और परा का वर्णन करते हुए कहा था कि ये दोनों प्रकृतियाँ
-ही सृष्टि की योनि अर्थात् कारण हैं। इन दोनों का ही निर्देश यहाँ क्षेत्र
-और क्षेत्रज्ञ के रूप में किया गया है। उक्त विचार को ही दूसरी शब्दावली में
-बताते हुए भगवान् कहते हैं कि प्रकृति (क्षेत्र) और पुरुष (क्षेत्रज्ञ)
-दोनों ही अनादि हैं। ये दोनों ही परमात्मा के ही दो रूप हैं। परमेश्वर
-नित्य है; इसलिए उसके इन दो रूपों का भी अनादि होना; उचित ही है। प्रकृति
-और पुरुष ही परस्पर सम्बन्ध के द्वारा इस जगत् की उत्पत्ति; स्थिति और लय
-के कारण हैं। इस प्रकार; यद्यपि संसार के कारण ये दोनों हैं; तथापि इनका
-अधिष्ठान ज्योतियों की ज्योतिस्वरूप ब्रह्म ही है। भगवान् आगे कहते हैं कि
-समस्त देह; इन्द्रिय; मन और बुद्धि ये विकार और सुखदुख; मोहादिक ये गुण
-जिनका वर्णन गीता में ही आगे किया जाने वाला है प्रकृति से उत्पन्न होते
-हैं और आत्मा स्वयं अविकारी रहते हुए इन विकारों को प्रकाशित करता
-है। प्रकृति से उत्पन्न वे गुण और विकार क्या हैं सुनो
+॥13.20॥ इसके पूर्व सातवें अध्याय में भगवान् श्रीकृष्ण ने अपनी दो प्रकृतियों अपरा और परा का वर्णन करते हुए कहा था कि ये दोनों प्रकृतियाँ ही सृष्टि की योनि अर्थात् कारण हैं। इन दोनों का ही निर्देश यहाँ क्षेत्र और क्षेत्रज्ञ के रूप में किया गया है। उक्त विचार को ही दूसरी शब्दावली में बताते हुए भगवान् कहते हैं कि प्रकृति (क्षेत्र) और पुरुष (क्षेत्रज्ञ) दोनों ही अनादि हैं। ये दोनों ही परमात्मा के ही दो रूप हैं। परमेश्वर नित्य है; इसलिए उसके इन दो रूपों का भी अनादि होना; उचित ही है। प्रकृति और पुरुष ही परस्पर सम्बन्ध के द्वारा इस जगत् की उत्पत्ति; स्थिति और लय के कारण हैं। इस प्रकार; यद्यपि संसार के कारण ये दोनों हैं; तथापि इनका अधिष्ठान ज्योतियों की ज्योतिस्वरूप ब्रह्म ही है। भगवान् आगे कहते हैं कि समस्त देह; इन्द्रिय; मन और बुद्धि ये विकार और सुखदुख; मोहादिक ये गुण जिनका वर्णन गीता में ही आगे किया जाने वाला है प्रकृति से उत्पन्न होते हैं और आत्मा स्वयं अविकारी रहते हुए इन विकारों को प्रकाशित करता है। प्रकृति से उत्पन्न वे गुण और विकार क्या हैं सुनो
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.20।। प्रकृति और पुरुष इन दोनों को ही तुम अनादि जानो। और तुम यह भी
-जानो कि सभी विकार और गुण प्रकृति से ही उत्पन्न हुए हैं।।
+॥13.20॥ प्रकृति और पुरुष इन दोनों को ही तुम अनादि जानो। और तुम यह भी जानो कि सभी विकार और गुण प्रकृति से ही उत्पन्न हुए हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+प्रकृति[२_१९] और पुरुष, इन दोनोंको ही तू अनादि जान[३_१९] और राग-द्वेषादि विकारोंको तथा त्रिगुणात्मक सम्पूर्ण पदार्थोंको भी प्रकृतिसे ही उत्पन्न जान॥१९॥  
+सम्बन्ध—इस अध्यायके तीसरे श्लोकमें, जिससे जो उत्पन्न हुआ है, यह बात सुननेके लिये कहा गया था, उसका वर्णन पूर्वश्लोकके उत्तरार्द्धमें कुछ किया गया। अब उसीकी कुछ बात इस श्लोकके पूर्वार्द्धमें कहते हुए इसके उत्तरार्द्धमें और इक्कीसवें श्लोकमें प्रकृतिमें स्थित पुरुषके स्वरूपका वर्णन किया जाता है—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.20॥ तुम प्रकृति और पुरुष दोनो की ही अनादि (जन्म रहित) जानो । और विकारों और गुणों को तुम प्रकृति से उत्पन्न हुआ जानो ।
 </details>
 </details>
 

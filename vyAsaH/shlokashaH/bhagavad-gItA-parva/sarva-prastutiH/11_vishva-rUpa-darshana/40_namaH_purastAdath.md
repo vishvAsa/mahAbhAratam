@@ -16,7 +16,7 @@ title = "40 नमः पुरस्तादथ"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/40_namaH_purastAdath.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 नमः पुरस्तादथ पृष्ठतस्ते  
 नमोऽस्तु ते सर्वत एव सर्व।  
@@ -31,7 +31,7 @@ title = "40 नमः पुरस्तादथ"
 अनन्तवीर्योऽमितविक्रमस्त्वम्  
 सर्वं समाप्नोषि ततोऽसि सर्वः॥11.40॥
 
-अनादिमानप्रतिमप्रभावः सर्वेश्वरः सर्वमहा-
+अनादिमानप्रतिमप्रभावः सर्वेश्वरः सर्वमहा-  
 विभूतिः ।
 </details>
 </details>
@@ -46,6 +46,7 @@ title = "40 नमः पुरस्तादथ"
 ॥11.40॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-सङ्गतिः (11.39)</summary>
 
 ॥11.40॥
@@ -74,6 +75,7 @@ title = "40 नमः पुरस्तादथ"
 अतः सर्वस्य चिद्-अचिद्-वस्तु-जातस्य त्वच्-छरीरतया त्वत्-प्रकारत्वात् सर्व-प्रकारस् त्वम् एव सर्व-शब्द-वाच्यो ऽसीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 You, of infinite prowess and measureless heroic action, pervade all beings as their very Self and therefore, are, in reality all of them. Terms, naming all other entities, are truly naming You; for they, both sentient as well as non-sentient, constitute Your body, and as such are just Your modes. Therefore You alone, having them all as Your modes, are signified by all terms standing for them.
@@ -103,6 +105,7 @@ You, of infinite prowess and measureless heroic action, pervade all beings as th
 "त्वया ततं विश्वम् अनन्तरूप" (गीता 11।38), "सर्वं समाप्नोषि ततो ऽसि सर्वः" इति च।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In the texts, 'O by You of infinite form, is the cosmos pervaded' (11.38) and 'You pervade all, and hence are all' (11.40), it is clearly stated that the pervasion as the Self is the only rationale for speaking of them as one with You, in the sense of co-ordinate predication as in the text, 'You are the imperishable and also being and non-being' (11.37) and 'You are Vayu, Yama and Agni' (11.39).
@@ -117,9 +120,17 @@ In the texts, 'O by You of infinite form, is the cosmos pervaded' (11.38) and 'Y
 
 <details><summary>Govindacharya</summary>
 
-39-39½. 'Homage, homage to Thee! a thousand times again and again homage, homage to Thee; homage before, and homage behind to Thee; homage to Thee, O All,footnote{Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.} from every side'.
+39-39½. 'Homage, homage to Thee! a thousand times again and again homage, homage to Thee; homage before, and homage behind to Thee; homage to Thee, O All,[^gov_v_11_40_1] from every side'.
 
-'O Infinite Energy! of infinite prowess art Thou. Thou dost interpenetrate all things. So art Thou the All'.footnote{Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.}
+[^gov_v_11_40_1]: Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.
+
+'O Infinite Energy! of infinite prowess art Thou. Thou dost interpenetrate all things. So art Thou the All'.[^gov_v_11_40_2]
+
+[^gov_v_11_40_2]: Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.
+
+Beholding the most Majestic Pageant of the Lord, I prostrate to Him from every side, with joy-elated eyes and reverent with fear.
+
+O Infinite Energy! Thy valour is beyond measure. As Soul (or Spirit), Thou dost enter into all things. Hence Thou art the All, for Thou art the Soul of all the multitude of entities, the Intelligent and the Non-intelligent. All the Intelligent and the Non-intelligent Principles constitute Thy body, and are related to Thee as Thy modes. Hence Thou art the Substance or Kernel, of which all else is but mode; and every name is a name of Thee. It is clear the immanent or omnipresent character of God (in Spirit) is the rationale of all such descriptions as: 'Thou art Akshara, Sat, Asat' etc, (Gī: xi-37); 'Vāyu, Yama, Agni (etc., art Thou)' (Gī: xi-39); known as the method of 'Common reference of predicates' (sāmānādhikaraṇya). Of similar import are also the passages: 'O of Infinite Form! pervaded by Thee is all the Kosmos' (Gī: xi-38); 'Thou dost interpenetrate all' (Gī: xi-40); etc.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -426,6 +437,13 @@ denote Bhagavan only. This – सर्वशब्दवाच्यत्व 
 
 Bhashyakarar in Vedartha sangraha.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Salutations to You from the front and from behind and Salutations to You from all sides, O All-in-All! O You of Infinite Power and Unlimited Heroism! (having the power to enter any place, unobstructed), You pervade all beings (the inner-Self of all moving and non-moving beings) and therefore You are All-in-All, O Bhagavaan Sri-Krishna!
+
+(as the very name suggests, NaaraayaNa means that Supreme Purusha, for whom the Sentient and Non-sentient beings – Chith and Achith, constitute His Divine Body – Sariira. That Sriman-NaaraayaNa is Sri-Krishna Himself).
+</details>
 </details>
 
 </div>
@@ -436,114 +454,142 @@ Bhashyakarar in Vedartha sangraha.
 <details><summary>शङ्करः</summary>
 
 ॥11.40॥ --,**नमः पुरस्तात्** पूर्वस्यां दिशि तुभ्यम्; **अथ पृष्ठतः** ते पृष्ठतः अपि च ते **नमो ऽस्तु; ते सर्वत एव** सर्वासु दिक्षु सर्वत्र स्थिताय हे **सर्व।  
-अनन्तवीर्यामित-विक्रमः** अनन्तं वीर्यम् अस्य; अमितः विक्रमः अस्य।  
-वीर्यं सामर्थ्यं विक्रमः पराक्रमः।  
-वीर्यवानपि कश्चित् शत्रुवधादि-विषये न पराक्र-मते; मन्द-पराक्रमो वा।  
-**त्वं** तु अनन्तवीर्यः अमित-विक्रमश् च इति अनन्तवीर्यामित-विक्रमः।  
-**सर्वं** समस्तं जगत् **समाप्नोषि** सम्यक् एकेन आत्मना व्याप्नोषि यतः; ततः तस्मात् **असि** भवसि **सर्वः**  
-त्वम्; त्वया विनाभूतं न किञ्चित् अस्ति इति अभिप्रायः॥  
-यतः अहं त्वन्माहात्म्यापरिज्ञानात् अपराद्धः; अतः --,
-</details>
+अनन्तवीर्यामित-विक्रमः** अनन्तं वीर्यम् अस्य; अमितः विक्रमः अस्य।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.40॥ --,**नमः पुरस्तात्** पूर्वस्यां दिशि तुभ्यम्; **अथ पृष्ठतः** ते पृष्ठतः अपि च ते **नमोऽस्तु; ते सर्वत एव** सर्वासु दिक्षु सर्वत्र स्थिताय हे **सर्व। अनन्तवीर्यामितविक्रमः** अनन्तं वीर्यम् अस्य; अमितः विक्रमः अस्य। वीर्यं सामर्थ्यं विक्रमः पराक्रमः। वीर्यवानपि कश्चित् शत्रुवधादिविषये न पराक्रमते; मन्दपराक्रमो वा। **त्वं** तु अनन्तवीर्यः अमितविक्रमश्च इति अनन्तवीर्यामितविक्रमः। **सर्वं** समस्तं जगत् **समाप्नोषि** सम्यक् एकेन आत्मना व्याप्नोषि यतः; ततः तस्मात् **असि** भवसि **सर्वः** त्वम्; त्वया विनाभूतं न किञ्चित् अस्ति इति अभिप्रायः॥ यतः अहं त्वन्माहात्म्यापरिज्ञानात् अपराद्धः; अतः --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.40 Namah, salutation to You; purastat, in the East; atha, and; even
-prsthatah, behind. Salutation be sarvatah, on all sides; eva, indeed;
-te, to You who exist everywhere; sarva, O All! Tvam, You; are
-ananta-virya-amita-vikramah, possessed of infinite strength and infinite
-heroism. virya is strength, and vikramah is heroism. Someone though
-possessing strength for the use of weapons etc. \[Ast. reads
-'satru-vadha-visaye, in the matter of killing an enemy'.-Tr.\] may lack
-heroism or have little heroism. But You are possessed of infinite
-strength and infinite heroism. Samapnosi, You pervade, interpenetrate;
-sarvam, everything, the whole Universe, by Your single Self. Tatah,
-hence; asi, You are; sarvah, All, i.e., no entity exists without You.
-'Since I am guilty of not knowing Your greatness, therefore,'-
+11.40 Namah, salutation to You; purastat, in the East; atha, and; even prsthatah, behind. Salutation be sarvatah, on all sides; eva, indeed; te, to You who exist everywhere; sarva, O All!
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.40॥ तथा --, आपको आगसे अर्थात् पूर्वदिशामें और पीछेसे भी नमस्कार है।
-हे सर्वरूप आपको सब ओरसे नमस्कार है अर्थात् सर्वत्र स्थित हुए आपको सब
-दिशाओंमें नमस्कार है। आप अनन्तवीर्य और अपार पराक्रमवाले हैं। वीर्य
-सामर्थ्यको कहते हैं और विक्रम पराक्रमको। कोई व्यक्ति सामर्थ्यवान् होकर
-भी शस्त्रादि चलानेमें पराक्रम नहीं दिखा सकता; अथवा मन्दपराक्रमी होता है।
-परन्तु आप तो अनन्तवीर्य और अमित पराक्रमसे युक्त हैं। इसलिये आप
-अनन्तवीर्य और अमितपराक्रमी हैं। आप अपने एक स्वरूपसे सारे जगत्को व्याप्त
-किये हुए स्थित हैं; इसलिये आप सर्वरूप हैं; अर्थात् आपसे अतिरिक्त कुछ भी
-नहीं है।  
-  
-,
+॥11.40॥ तथा --, आपको आगसे अर्थात् पूर्वदिशामें और पीछेसे भी नमस्कार है। हे सर्वरूप आपको सब ओरसे नमस्कार है अर्थात् सर्वत्र स्थित हुए आपको सब दिशाओंमें नमस्कार है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.40॥ विधान्तरेण भगवन्तं स्तुत्या नमस्कुर्वन्नभिमुखीकरोति --
-**तथेति।** यस्यां दिशि सवितोदेति सा पूर्वा दिगुच्यते। तस्यां व्यवस्थितं
-सर्वं त्वमेव तस्मै ते तुभ्यं ननोऽस्त्वित्याह -- **नम इति।** अथशब्दः
-समुच्चये। पश्चादपि स्थितं सर्वं त्वमेव तस्मै ते तुभ्यं नमोऽस्त्वित्याह
--- **अथेति।** किं बहुना यावन्त्यो दिशस्तत्र सर्वत्र यद्वर्तते तदशेषं
-त्वमेव तस्मै तुभ्यं प्रह्वीभावः स्यादित्याह -- **नमोऽस्त्विति।** फलितं
-सर्वात्मत्वं सूचयति -- **हे सर्वेति।** वीर्यविक्रमयोर्न
-पौनरुक्त्यमित्याह -- **वीर्यमित्यादिना।** वीर्यवतो
-विक्रमाव्यभिचारादर्थपौनरुक्त्यमाशङ्क्याह -- **वीर्यवानिति।** भगवति लोकतो
-विशेषमाह -- **त्वं त्विति।** उक्तं सर्वात्मत्वं प्रपञ्चयति -- सर्वमिति।
-सप्रपञ्चत्वं वारयति -- **त्वयेति।**
+॥11.40॥ विधान्तरेण भगवन्तं स्तुत्या नमस्कुर्वन्नभिमुखीकरोति -- **तथेति।** यस्यां दिशि सवितोदेति सा पूर्वा दिगुच्यते। तस्यां व्यवस्थितं सर्वं त्वमेव तस्मै ते तुभ्यं ननोऽस्त्वित्याह -- **नम इति।** अथशब्दः समुच्चये। पश्चादपि स्थितं सर्वं त्वमेव तस्मै ते तुभ्यं नमोऽस्त्वित्याह -- **अथेति।** किं बहुना यावन्त्यो दिशस्तत्र सर्वत्र यद्वर्तते तदशेषं त्वमेव तस्मै तुभ्यं प्रह्वीभावः स्यादित्याह -- **नमोऽस्त्विति।** फलितं सर्वात्मत्वं सूचयति -- **हे सर्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तङ्गळुक्कु किऴक्कु तिसै नोक्कि नमस्कारम्। अव्वाऱे पिऩ् ऩालिरुन्दु नमस्कारम्। ऎल्ला तिक्कुगळिलुम् इरुक्किऩ्ऱदङ्गळुक्कु नमस्कारम्। अळविडमुडियाद वल्लमैयै उडैयवराग वुम्, मिगुन्द पराक्किरमसालियायुम् ताङ्गळ् इरुक्किऱीर्गळ्।
+
+</details>
+
+</details>
+
+  
+वीर्यं सामर्थ्यं विक्रमः पराक्रमः।   
+वीर्यवानपि कश्चित् शत्रुवधादि-विषये न पराक्र-मते; मन्द-पराक्रमो वा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tvam, You; are ananta-virya-amita-vikramah, possessed of infinite strength and infinite heroism. virya is strength, and vikramah is heroism. Someone though possessing strength for the use of weapons etc. \[Ast. reads 'satru-vadha-visaye, in the matter of killing an enemy'.-Tr.\] may lack heroism or have little heroism.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आप अनन्तवीर्य और अपार पराक्रमवाले हैं। वीर्य सामर्थ्यको कहते हैं और विक्रम पराक्रमको। कोई व्यक्ति सामर्थ्यवान् होकर भी शस्त्रादि चलानेमें पराक्रम नहीं दिखा सकता; अथवा मन्दपराक्रमी होता है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वीर्यम् ऎऩ्ऱाल् वल्लमै, पराक्किरमम् ऎऩ्ऱाल् तुणिवु, ऒरुवऩुक्कु वल्लमै इरुन्दालुम् सस्तिर मुदलियवैगळिल् मिगुन्द तुणिवु इरुक्कादु। तुणिवाऩदु मन्दमाग इरुक्कुम्। आऩाल् नीङ् गळ् अळवऱ्ऱवल्लमैयुडऩुम्, अळवऱ्ऱ तुणिवुडऩुम् इरुक्किऱीर्गळ्। आगैयाल् ताङ्गळ् अनन्दवीर्य, अमिदविक्रमर् ऎऩप्पडुगिऱीर्।
+
+</details>
+
+</details>
+
+  
+**त्वं** तु अनन्तवीर्यः अमित-विक्रमश् च इति अनन्तवीर्यामित-विक्रमः।   
+**सर्वं** समस्तं जगत् **समाप्नोषि** सम्यक् एकेन आत्मना व्याप्नोषि यतः; ततः तस्मात् **असि** भवसि **सर्वः**  
+त्वम्; त्वया विनाभूतं न किञ्चित् अस्ति इति अभिप्रायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But You are possessed of infinite strength and infinite heroism. Samapnosi, You pervade, interpenetrate; sarvam, everything, the whole Universe, by Your single Self. Tatah, hence; asi, You are; sarvah, All, i.e., no entity exists without You. 'Since I am guilty of not knowing Your greatness, therefore,'-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परन्तु आप तो अनन्तवीर्य और अमित पराक्रमसे युक्त हैं। इसलिये आप अनन्तवीर्य और अमितपराक्रमी हैं। आप अपने एक स्वरूपसे सारे जगत्को व्याप्त किये हुए स्थित हैं; इसलिये आप सर्वरूप हैं; अर्थात् आपसे अतिरिक्त कुछ भी नहीं है।   
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वीर्यविक्रमयोर्न पौनरुक्त्यमित्याह -- **वीर्यमित्यादिना।** वीर्यवतो विक्रमाव्यभिचारादर्थपौनरुक्त्यमाशङ्क्याह -- **वीर्यवानिति।** भगवति लोकतो विशेषमाह -- **त्वं त्विति।** उक्तं सर्वात्मत्वं प्रपञ्चयति -- सर्वमिति। सप्रपञ्चत्वं वारयति -- **त्वयेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु आत्मावागिय ऒऩ्ऱिऩाल् जगत्तु मुऴुवदैयुम् वियाबित्तुळ्ळदऩाल् नीङ्गळ् सगलमुमाग इरुक्किऱीर्गळ् नीङ्गळिल्लाद ऒऩ्ऱुम् इल्लै ऎऩ्बदु करुत्तु।
+
+</details>
+
+</details>
+
+  
+यतः अहं त्वन्माहात्म्यापरिज्ञानात् अपराद्धः; अतः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् तङ्गळुडैय महिमैयै अऱियाददिऩाल् कुऱ्ऱमुळ् ळवऩाग इरुक्किऱेऩो अदऩाल्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥11.40॥ हे अनन्तवीर्य; यतः सर्वं समाप्नोषि  
-एकीभावेनासमन्ताद्व्याप्नोषि
-ततो हेतोः सर्व इति तव नाम।  
+एकीभावेनासमन्ताद्व्याप्नोषि ततो हेतोः सर्व इति तव नाम।  
 पुरस्तात् कर्मणाम् आदौ।  
-पृष्ठतस्तेषां समाप्तौ।
-सर्वतो मध्ये ऽपि ते नमो ऽस्तु।
+पृष्ठतस्तेषां समाप्तौ। सर्वतो मध्ये ऽपि ते नमो ऽस्तु।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥11.40॥ पुरस्तात् पूर्वस्यां दिशि तत् तद् रूपेण स्थिताय ते तुभ्यम्।  
-अथ
-पृष्ठस् ते तुभ्यं नमोस् तु।  
+अथ पृष्ठस् ते तुभ्यं नमोस् तु।  
 सर्वत एव सर्वासु दिक्षु स्थिताय।  
-हे सर्व।
-यद् वा पुरस्तात् कर्मणम् आदौ पृष्ठस्  
-तेषां समाप्तौ सर्वतः मध्ये ऽपि ते
-नमोस्ति्वति।  
-अस्मिन् पक्षे कर्मणामित्य् अध्याहार-दोषः सर्वत इत्यादि संकोचे
-मानाभावश् च बोध्यः।  
+हे सर्व। यद् वा पुरस्तात् कर्मणम् आदौ पृष्ठस्  
+तेषां समाप्तौ सर्वतः मध्ये ऽपि ते नमोस्ति्वति।  
+अस्मिन् पक्षे कर्मणामित्य् अध्याहार-दोषः सर्वत इत्यादि संकोचे मानाभावश् च बोध्यः।  
 हे सर्वेत्य् उक्तं निरुपयति।  
-अनन्तं सामर्थ्य यस्य;
-अम् इतः पराक्रमः शस्त्रादि-विषये यस्य अनन्त-वीर्यश् चासौ अमित-विक्रमश् च सः
-त्वं हे ऽनन्तवीर्येति व्यस्तपक्षस्त्वाचार्यैः गौरवात् विशेषाभावाच् च न
-प्रदर्शितः।  
+अनन्तं सामर्थ्य यस्य; अम् इतः पराक्रमः शस्त्रादि-विषये यस्य अनन्त-वीर्यश् चासौ अमित-विक्रमश् च सः त्वं हे ऽनन्तवीर्येति व्यस्तपक्षस्त्वाचार्यैः गौरवात् विशेषाभावाच् च न प्रदर्शितः।  
 सर्वम् अखिलं विश्वं सम्यग् आप्नोषि व्याप्नोषि।  
-यतस् ततो ऽसि सर्वः।
-त्वया विना भूतं न किंचिद् अस्तीत्यर्थः।
+यतस् ततो ऽसि सर्वः। त्वया विना भूतं न किंचिद् अस्तीत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.40॥ तुभ्यं पुरस्तात् अग्र-भागे नमोस् तु; तुभ्यं पुरो नमःस्तादिति वा।
-अथ-शब्दः समुच्चये।  
+॥11.40॥ तुभ्यं पुरस्तात् अग्र-भागे नमोस् तु; तुभ्यं पुरो नमःस्तादिति वा। अथ-शब्दः समुच्चये।  
 पृष्ठतोऽपि तुभ्यं नमःस्तात् नमोस् तु।  
-ते तुभ्यं सर्वत
-एव सर्वासु दिक्षु स्थिताय।  
-हे सर्व; वीर्यं शारीर-बलं विक्रमः शिक्षा
-शस्त्र-प्रयोग-कौशलंएकं वीर्याधिकं मन्य उतैकं शिक्षयाधिकम्
-इत्य्-उक्तेर् भीमदुर्योधनयोर् अन्येषु च एकैकं व्यवस्थितं।  
-त्वं तु
-अनन्त-वीर्यश्चामित-विक्रमश् चेति समस्तमेकं पदं।  
-अनन्त-वीर्येति संबोधनं वा।
-सर्वं समस्तं जगत्-समाप्नोषि सम्यग् एकेन सद्-रूपेणाप्नोषि सर्वात्मना
-व्याप्नोषि ततस् तस्मात् सर्वो ऽसि।  
+ते तुभ्यं सर्वत एव सर्वासु दिक्षु स्थिताय।  
+हे सर्व; वीर्यं शारीर-बलं विक्रमः शिक्षा शस्त्र-प्रयोग-कौशलंएकं वीर्याधिकं मन्य उतैकं शिक्षयाधिकम् इत्य्-उक्तेर् भीमदुर्योधनयोर् अन्येषु च एकैकं व्यवस्थितं।  
+त्वं तु अनन्त-वीर्यश्चामित-विक्रमश् चेति समस्तमेकं पदं।  
+अनन्त-वीर्येति संबोधनं वा। सर्वं समस्तं जगत्-समाप्नोषि सम्यग् एकेन सद्-रूपेणाप्नोषि सर्वात्मना व्याप्नोषि ततस् तस्मात् सर्वो ऽसि।  
 त्वद्-अतिरिक्तं किम् अपि नास्तीत्यर्थः।
 </details>
 
@@ -577,6 +623,8 @@ hence; asi, You are; sarvah, All, i.e., no entity exists without You.
 <details><summary>Mahadeva Sastri</summary>
 
 Hail to Thee before and behind! Hail to Thee on every side! O All! Thou, infinite in power and infinite in daring, pervadest all; wherefore Thou art All.
+
+Before: in the East. On every side: as thou art present in all quarters. A man may be powerful, but he may not dare to slay the enemies, or he may be slow in daring; but Thou art infinite both in power and in daring. Pervadest: by Thy One Self. O All: without Thee nothing exists.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -615,6 +663,27 @@ Hail to Thee before and behind! Hail to Thee on every side! O All! Thou, infinit
 त्वद्-व्यतिरिक्तं भूतं भवद्-भविष्यद् वा वस्तु-जातं न किंचिदस्तीत्यभिप्रायः ।  
 भगवन्-माहाऽऽत्म्यापरिज्ञान-जनितं स्वापराधं क्षमापयति—सखेति द्वाभ्याम् ।
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+४०-४३ ॥ प्रियाया इव अर्हसीत्यवस्थायां यलयलोपे इवशब्द्रस्यापि लोपे सवर्णदीर्घे प्रियायार्हसीति सिध्यतीत्याह-प्रियायार्हसीत्यत्रेवेति
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—तथा—नम इति । व्याख्या—पुरस्तात् पूर्वस्यां दिशि ते तुभ्यं नमः नमस्कारोऽस्तु । अथ पृष्ठतः पश्चिमायां दिशि च तुभ्यं नमोऽस्तु । किञ्च हे सर्व हे सर्वात्मन् सर्वत एव सर्वास्वेव दिक्षु स्थिताय तुभ्यं नमोऽस्तु । सर्वत्वे हेतुं दर्शयति - अनन्तवीर्याऽमितविक्रमः अनन्तम् अपरिच्छिन्नं वीर्यं सामर्थ्यं यस्य सः, तथा अमितोऽपरिच्छिन्नो विक्रमः पराक्रमो यस्य सः, अनन्तवीर्यश्चासौ अमितविक्रमश्चेति कर्मधारयः । एवं भूतस्त्वं यतः सर्वं समस्तं जगत्, समाप्नोषि सम्यग् एकेन आत्मना आप्नोषि व्याप्नोषि ततस्तस्मात्कारणात् त्वं सर्वोऽसि सर्वो भवसि । त्वया विनाभूतं न किञ्चिद् अस्तीत्यर्थः । वीर्यवान् अपि कश्चिच्छस्त्रादिविषयये न पराक्रमते मन्दपराक्रमो वा भवति । भगवांस्तु नैवम् । किन्तु अनन्तवीर्यश्चाऽमितपराक्रमश्च अस्तीत्याशयः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे सर्व सर्वात्मक, ते तुभ्यं पुरस्तात्पूर्वभागे नमोऽस्तु; तथा पृष्ठतः पश्चाद्भागे नमोऽस्तु । किमत्र विशेषग्रहणेन? सर्वत एव ते नमोऽस्तु, सर्वस्यापि त्वयि कल्पितत्वेन त्वदतिरिक्तस्य कस्याप्यभावात्सर्वत्र कृतो नमस्कारः सर्वात्मकस्य तवैव भवतीत्यर्थः । एतदेव सर्वात्मकत्वमुपपादयति— अनन्तवीर्येति । वीर्यं शक्तिः, विक्रमः पराक्रमः । अनन्तवीर्यश्चासावमितविक्रमश्चेति तथोक्तः । स त्वं यतः सर्वं जगत्समाप्नोषि सम्यग्देशकालवस्तुपरिच्छेदराहित्येन व्याप्नोषि, ततः सर्वोऽसि । अत्रानन्तवीर्येति भगवन्मायाशक्तेरानन्त्योक्त्या द्वैतप्रतिभासस्य मायिकत्वप्रदर्शनाद्वस्तुपरिच्छेदशून्यत्वमुपपादितम् । अमितविक्रमपदेन च ऽत्रीणि पदा विचक्रमे विचक्रमाणस्त्रेधोरुगायः ऽ इत्यादिश्रुतिप्रसिद्धव्यापकत्वप्रदर्शनादेशकालपरिच्छेदशून्यत्वमुपपद्यते । ऽ सर्वव्यापित्वात्सर्वोऽसि ऽ इति द्वैतिव्याख्याने समित्युपसर्गवैयर्थ्यम्, आप्नोषीत्येतावतैव सिद्धेरग्निनार्थ्यात् ; ऽ वेत्तासि वेद्यं च परं च धाम ऽ ऽ वायुर्यमोऽग्निर्वरुणः शशाङ्कः ऽ इत्यादिपूर्वश्लोकोक्तसर्वात्मकत्वविरोधश्च ; सर्वव्यापिनोऽप्याकाशस्य ऽ सर्वः ऽ इत्यप्रदेशात् ऽ ततोऽसि सर्वः ऽ इति सर्वव्याप्तेः सर्वत्वव्यपदेशहेतुत्वानुपपत्तिश्चेत्यतो भगवत्पादीयो यथोक्त एवार्थः ।  
+इत्थं नमस्कृत्यापराधं क्षमापयति चतुर्भिः:—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तत्संबुद्धौ हे अनंतवीर्य ! त्वं अमितविक्रमः अमितः अपरिमितः विक्रमः पराक्रमः यस्य सः अमितविक्रमः असि । यतः हेतोः त्वं सर्वं श्रुतदृष्टं समाप्नोषि अंतर्बहिव्याप्य तिष्ठसि । ततः अंतर्बहिव्याप्त्यनंतरं त्वं सर्वः सर्वरूपः असि । सर्वरूपेण त्वमेवासीत्यर्थः ।  
+यच्चेति । किं च यच्च यस्मिन् काले अवहासार्थं अवहासाय परिहासाय इति अवहासार्थं परिहासार्थं वक्रोक्त्या कथं सत्यं वदसि इत्यादिना तिरस्कृतः असि तथा
 </details>
 </details>
 
@@ -625,31 +694,36 @@ Hail to Thee before and behind! Hail to Thee on every side! O All! Thou, infinit
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥11.37 -- 11.40॥ कथं स्थाने इति तदाह -- कस्मादित्यादिना।
-पूर्णश्चासावात्मा चेति महात्मा। आत्मशब्दश्चोक्तो भारते -- यच्चाप्नोति
-यदादत्ते यच्चात्ति विषयानिह। यच्चास्य सन्ततो भावस्तस्मादात्मेति भण्यते
-इति। तत्परं सदसतः परम्। असच्च सच्चैव च यद्विश्वं सदसतः परम्।
-\[म.भा.1।1।23\] इति भारते।
+॥11.37 -- 11.40॥ कथं स्थाने इति तदाह -- कस्मादित्यादिना। पूर्णश्चासावात्मा चेति महात्मा। आत्मशब्दश्चोक्तो भारते -- यच्चाप्नोति यदादत्ते यच्चात्ति विषयानिह। यच्चास्य सन्ततो भावस्तस्मादात्मेति भण्यते इति। तत्परं सदसतः परम्। असच्च सच्चैव च यद्विश्वं सदसतः परम्। \[म.भा.1।1।23\] इति भारते।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥11.37 -- 11.40॥ सर्वे नमस्यन्ति \[11।36\] इत्येतद्युक्तमिति
-स्वयमेवोक्त्वाकस्माच्च ते न नमेरन् इति विरुद्धं कथं पृच्छति इत्यत आक्षेप
-एवायमिति ज्ञापयन् तन्निवर्त्याशङ्काप्रदर्शनपूर्वकमवतारयति -- **कथ**मिति।
-इति शङ्कायामिति शेषः तत्तस्या उत्तरम्।
-महात्मन्नक्षुद्रचित्तेत्यल्पार्थप्रतीतिनिरासार्थमाह -- **पूर्णश्चे**ति।
-आत्मा जीव इति प्रतीतिं वारयितुमाह -- **आत्मे**ति। उक्तो निरुक्तः।
-यद्यस्मात्। आप्नोतेर्मन्। पकारस्य च तकारः। आङ्पूर्वाद्दाञः स एव प्रत्ययः
-आकारलोपस्तत्वम्। आङ्पूर्वाददो मन्। तत्वं च। इह देहे। सन्ततो भावो नित्या
-सत्ता। आङ्पूर्वात्तनोतेर्ङ्मन्। सदसद्भावात्मकं विश्वं त्वमेवेति
-सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति
-भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
+॥11.37 -- 11.40॥ सर्वे नमस्यन्ति \[11।36\] इत्येतद्युक्तमिति स्वयमेवोक्त्वाकस्माच्च ते न नमेरन् इति विरुद्धं कथं पृच्छति इत्यत आक्षेप एवायमिति ज्ञापयन् तन्निवर्त्याशङ्काप्रदर्शनपूर्वकमवतारयति -- **कथ**मिति। इति शङ्कायामिति शेषः तत्तस्या उत्तरम्। महात्मन्नक्षुद्रचित्तेत्यल्पार्थप्रतीतिनिरासार्थमाह -- **पूर्णश्चे**ति। आत्मा जीव इति प्रतीतिं वारयितुमाह -- **आत्मे**ति। उक्तो निरुक्तः। यद्यस्मात्। आप्नोतेर्मन्। पकारस्य च तकारः। आङ्पूर्वाद्दाञः स एव प्रत्ययः आकारलोपस्तत्वम्। आङ्पूर्वाददो मन्। तत्वं च। इह देहे। सन्ततो भावो नित्या सत्ता। आङ्पूर्वात्तनोतेर्ङ्मन्। सदसद्भावात्मकं विश्वं त्वमेवेति सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Bow to Thee before and behind; and bow to Thee on all sides, O Perfect One; Thou art infinite force and immeasurable prowess; because Thou prevadest everything, therefore Thou art All.
+
+V. The explanation of All in the latter half is necessary to make the preceding statements consistent with regard to the Lord's glories. If the Vedic texts such as "All this indeed is Brahman" be thought contradictory to what has been described, the present verse institutes the rule of interpretation in all such cases. The Supreme Being is All because He compasses all, not because He is identically All. (40.)
+
+A. Arjuna prays for pardon for his past faults towards the Lord of such glories.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+‘नमोऽस्तु ते सर्वत एव सर्व’ इति स्वोक्तसम्बुद्धेः स्वयमेवार्थमाह – सर्वं समाप्नोषि ततोऽसि सर्व इति ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु तथा नमः पुरस्तात् पूर्वस्यां दिशि ते तुभ्यं नमोऽस्तु । सर्वतः सर्वासु दिक्षु विद्यमानाय ते नमः । सर्व परिपूर्ण अनन्तं वीर्यं सामर्थ्यमस्य, तत्सम्बुद्धिः । अमितो विक्रमः पराक्रमो यस्य स तथा । वीर्यवानपि कश्चिच्छस्त्रादिविषये न पराक्रमते, मन्दपराक्रमो वा दृश्यते । त्वं तु अनन्तवीर्यश्च अमितविक्रमश्चेति स्तुतिः । ननु ‘सर्वं खल्विदं ब्रह्म’ इत्यादेः सर्वस्य जगतो ब्रह्मात्मकत्वात् ‘त्वमस्य विश्वस्य परं निधानम्’, ‘त्वया ततं विश्वम्’ इत्याद्ययुक्तम् ? इत्यतः श्रुतिगतसर्वशब्दो व्याक्रियते सर्वं समाप्नोषि ततोऽसि सर्व इति ॥ यतस्त्वं सर्वं विश्वं व्याप्नोषि, ततः सर्वोऽसि ‘सर्वं खल्विदं ब्रह्म’, ‘पुरुष एवेदं सर्वम्’, ‘सर्वं ह्येतद् ब्रह्म’ इत्यादिवाक्येषु श्रुतसर्वशब्दवाच्योऽसीत्यतः ‘इदं ब्रह्म सर्वजगद्व्यापि खलु’ इत्यादिरूपेण श्रुत्यर्थो ज्ञेयः, नतु जगदात्मकत्वेनेत्यभिप्रायः ॥ ४० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+तुभ्यं पुरोऽग्रतो नमः। अथशब्दः समुच्चये। पृष्ठतः तुभ्यं नमस्तात्। नमोऽस्तु ते तुभ्यं सर्वत एव सर्वासु दिक्षु स्थिताय। हे सर्व सर्वव्यापी। वीर्यं शारीरबलं विक्रमः शिक्षा शस्त्रप्रयोगकौशलम्। समस्तमेकपदम्। अनन्तवीर्य इति सम्बोधनं वा। यतः सर्वं जगदुत्पादकत्वाधारकत्वनियामकत्वसत्ताप्रदत्वादिना समाप्नोषि अतः सर्वः सर्वशब्दवाच्यस्त्वम्। एतेन ‘सर्वं खल्विदं ब्रह्मऽ२ इत्याद्याः श्रुतयो व्याख्याताः। यतोऽहं त्वन्माहात्म्यापरिज्ञानादपराधमजस्रमकार्षम्, अतः परमकारुणिकं त्वां प्रणम्यापराधक्षमां कारयामीत्याह - सखेति द्वाभ्याम्॥
 </details>
 </details>
 
@@ -686,24 +760,12 @@ Bow to Thee before and behind; and bow to Thee on all sides, O Perfect One; Thou
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.40॥ सर्वरूपत्वेन वीर्यं तस्योपपादयति -- परं ब्रह्म तु कृष्णो हि
-सच्चिदानन्दकं बृहत्। द्विरूपं तद्धि सर्वं स्यादेकं तस्माद्विलक्षणम् इति
-वाक्यैरेकमपि तत्सर्वमित्याशयेनानन्तवीर्य हे सर्वेति सम्बोधयति। विश्वं
-व्याप्नोषि सर्वप्रपञ्चरूपस्त्वमेवेत्यर्थः।
+॥11.40॥ सर्वरूपत्वेन वीर्यं तस्योपपादयति -- परं ब्रह्म तु कृष्णो हि सच्चिदानन्दकं बृहत्। द्विरूपं तद्धि सर्वं स्यादेकं तस्माद्विलक्षणम् इति वाक्यैरेकमपि तत्सर्वमित्याशयेनानन्तवीर्य हे सर्वेति सम्बोधयति। विश्वं व्याप्नोषि सर्वप्रपञ्चरूपस्त्वमेवेत्यर्थः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.40॥ किञ्च -- नम इति। हे सर्व सर्वात्मन् पुरस्तात् पूर्वदिशि पृष्ठतः
-पश्चिमायां सर्वतः दक्षिणोत्तरकोणादिषु सर्वासु दिक्षु ते नमो नम
-एवाऽस्तु। किमासनं ते गरुडासनाय इत्यादिवाक्यैर्नान्यत्किञ्चिदपि कर्तुं
-शक्यमिति भावः। इदमेवैवकारेण व्यञ्जितम्। यद्वा पृष्ठतः पश्चात् सर्वतः
-दक्षिणोत्तरादिभागेषु नमः कृतो नमस्कारः ते पुरस्तादेव पूर्वभाग एव सन्मुख
-एवाऽस्त्विति वाऽर्थः। ननु पश्चाद्भागकृतो नमस्कारः कथं पूर्वभागीयः
-स्यादत् आह -- अनन्तेति। अनन्तं वीर्यं सामर्थ्यम्; अभितो बहुतरः पराक्रमो
-यस्य तादृशस्त्वं सर्वं जगत् समाप्नोषि तत्तद्रूपनामभेदेन सर्वरूपो भूत्वा
-वर्तसे; ततः सर्वः सर्वरूपस्त्वमसि; अतः पृष्ठतोऽपि नमस्कृतौ पूर्वभागो न
-बाध्यत इत्यर्थः।
+॥11.40॥ किञ्च -- नम इति। हे सर्व सर्वात्मन् पुरस्तात् पूर्वदिशि पृष्ठतः पश्चिमायां सर्वतः दक्षिणोत्तरकोणादिषु सर्वासु दिक्षु ते नमो नम एवाऽस्तु। किमासनं ते गरुडासनाय इत्यादिवाक्यैर्नान्यत्किञ्चिदपि कर्तुं शक्यमिति भावः। इदमेवैवकारेण व्यञ्जितम्। यद्वा पृष्ठतः पश्चात् सर्वतः दक्षिणोत्तरादिभागेषु नमः कृतो नमस्कारः ते पुरस्तादेव पूर्वभाग एव सन्मुख एवाऽस्त्विति वाऽर्थः। ननु पश्चाद्भागकृतो नमस्कारः कथं पूर्वभागीयः स्यादत् आह -- अनन्तेति। अनन्तं वीर्यं सामर्थ्यम्; अभितो बहुतरः पराक्रमो यस्य तादृशस्त्वं सर्वं जगत् समाप्नोषि तत्तद्रूपनामभेदेन सर्वरूपो भूत्वा वर्तसे; ततः सर्वः सर्वरूपस्त्वमसि; अतः पृष्ठतोऽपि नमस्कृतौ पूर्वभागो न बाध्यत इत्यर्थः।
 </details>
 </details>
 
@@ -713,11 +775,46 @@ Bow to Thee before and behind; and bow to Thee on all sides, O Perfect One; Thou
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.40॥ किंच **-- नम इति।** हे सर्व सर्वात्मन्; सर्वास्वपि दिक्षु
-तुभ्यं नमोऽस्तु। सर्वात्मकत्वमुपपादयन्नाह। अनन्तं वीर्यं सामर्थ्यं यस्य;
-तथाप्यमितो विक्रमः पराक्रमो यस्य सः; एंवभूतस्त्वं सर्वं विश्वं
-सम्यगन्तर्बहिश्च सर्वात्मधापि समाप्नोषि व्याप्नोषि सुवर्णमिव
-कटककुण्डलादि स्वकार्यं व्याप्य वर्तसे सर्वरूपोऽसि।
+॥11.40॥ किंच **-- नम इति।** हे सर्व सर्वात्मन्; सर्वास्वपि दिक्षु तुभ्यं नमोऽस्तु। सर्वात्मकत्वमुपपादयन्नाह। अनन्तं वीर्यं सामर्थ्यं यस्य; तथाप्यमितो विक्रमः पराक्रमो यस्य सः; एंवभूतस्त्वं सर्वं विश्वं सम्यगन्तर्बहिश्च सर्वात्मधापि समाप्नोषि व्याप्नोषि सुवर्णमिव कटककुण्डलादि स्वकार्यं व्याप्य वर्तसे सर्वरूपोऽसि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/40_namaH_purastAdath.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+सर्वं स्व-कार्यं जगद् आप्नोषि व्याप्नोषि स्वर्णम् इव कटक-कुण्डलादिकम् अतस् त्वम् एव सर्वः ॥४०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+भक्त्य्-अतिशयेन नमस्कारेष्व् अलं भावम् अविदन् बहुकृत्वः प्रणमति नमः पुरस्ताद् इति । हे सर्व ! पुरस्तात् पृष्ठतः सर्वतश् च स्थिताय ते नमो नमो ऽस्तु । अनन्तेति कर्म-धारयः । वीर्यं देह-बलं विक्रमस् तु धी-बलं शस्त्र-प्रयोगादि-प्रावीण्य-रूपम् । एकं वीर्याधिकं मन्यतैकं शिक्षयाधिकम् इति भीम-दुर्योधनाव् उद्दिश्योक्तेः । सर्व-रूपत्वेहे तुम् आह सर्वं समाप्नोषीति । एवम् एवोक्तं श्री-वैष्णवे -
+
+यो ऽयं तवागतो देव समीपं देवता-गणः ।  
+स त्वम् एव जगत्-स्रष्टा यतः सर्व-गतो भवान् ॥ इति ॥४०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/40_namaH_purastAdath.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+अत्याश्चर्यरूपं भगवन्तं दृष्ट्वाऽत्यद्भुतभक्तिप्रवाहवेगेन सर्वतो नमस्करोति-नम इति । ते तुभ्यं पुरस्तादग्रभागेऽथ पृष्ठतोऽपि नमोऽस्तु । किं बहुना सर्वत एव ते नमोऽस्तु । सर्वतः कृतो नमस्कारो मे कथं स्यादित्यत आह-हे सर्वेति । कथमहं सर्व इति चेत्तत्राह-हे अनन्तवीर्यामितविक्रमोऽपरिमितपराक्रमस्त्वं यतः सर्वं जगत्सम्यगात्मतयाऽऽप्नोषि, व्याप्नोषि ततः सर्वोऽसि । एतेन पूर्वोक्तवाय्वादिसर्वचेतनाचेतनजगत्सामानाधिकरण्यनिर्देशस्तदात्मतया व्याप्त्यैव सूपपन्नः नतु मायावाद्यभिमतविवर्ताधिष्ठानत्वेनेति सिद्धम् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवं भक्तिपारवश्यादेवाह । ते पुरस्तात् पूर्वस्यां दिशि नमः । एवं पृष्ठतोऽपि नमः । किं बहुना हे सर्व सर्वस्वरूप । ते सर्वत एव सर्वास्वपि दिक्षु नमोऽस्तु । कथं भगवतः सर्वरूपत्वमित्यत्राह अनन्तेत्यादि । अनन्ततदुभयमपि ते अपारम् । तादृशः अद्भुतशक्तिमांस्त्वं यतः सर्वं समाप्नोषि व्याप्य तिष्ठसि ततस्त्वं सर्वोऽसि सर्वस्वरूपोऽसि । ततश्च सर्वव्यापकत्वमेव सर्वस्वरूपत्वे हेतुरित्युक्तं भवति ॥ ४० ॥
+</details>
 
 </details>
 
@@ -728,7 +825,7 @@ Bow to Thee before and behind; and bow to Thee on all sides, O Perfect One; Thou
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.40 (a) Salutation to You from before and behind! Salutation to You from all sides, O All!৷৷. (b) ৷৷. O You of infinite prowess and heroic action which are measureless! You pervade all beings and therefore are all.
+11.40 (a) Salutation to You from before and behind! Salutation to You from all sides, O All!… (b) … O You of infinite prowess and heroic action which are measureless! You pervade all beings and therefore are all.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -743,33 +840,65 @@ Bow to Thee before and behind; and bow to Thee on all sides, O Perfect One; Thou
 
 <details><summary>शङ्करनारायणः</summary>
 
-11.40. Salutation to You in the front and behind; salutation to You,
-just on all sides, O One Who are All ! You are of infinite might and of immeasurable powers; and You pervade all and hence You are all.
+11.40. Salutation to You in the front and behind; salutation to You, just on all sides, O One Who are All ! You are of infinite might and of immeasurable powers; and You pervade all and hence You are all.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.40 Salutations to Thee, in front and behind! Salutations to Thee on every side! O All!! Thou infinite in power and prowess, pervadest all;
-wherefore Thou art all.
+11.40 Salutations to Thee, in front and behind! Salutations to Thee on every side! O All!! Thou infinite in power and prowess, pervadest all; wherefore Thou art all.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.40 नमः salutation; पुरस्तात् (from) front; अथ also; पृष्ठतः (from)
-behind; ते to Thee; नमः salutation; अस्तु be; ते to Thee; सर्वतः on every side; एव even; सर्व O all; अनन्तवीर्य infinite power; अमितविक्रमः
-infinite in prowess; त्वम् Thou; सर्वम् all; समाप्नोषि pervadest; ततः
-wherefore; असि (Thou) art; सर्वः all.Commentary The words I prostrate myself before Thee; behind Thee and on every side indicate the allpervading nature of the Lord. How can the allpervading Self have front and back Finite objects only have front and back sides Arjuna imagined that there were front and back sides to the Lord and so prostrated himself in his extreme faith and devotion.O All Nothing exists without Thee. As the Self is allpervading; He is called the All.
-There is nothing except the Self.On every side; as Thou art present everywhere or in all arters.One may be powerful but may not possess the courage to kill the enemies or he may be endowed with a mild form of courge but the Lord is infinite in courage and infinite in power.Pervadest by Thy One Self.
+11.40 नमः salutation; पुरस्तात् (from) front; अथ also; पृष्ठतः (from) behind; ते to Thee; नमः salutation; अस्तु be; ते to Thee; सर्वतः on every side; एव even; सर्व O all; अनन्तवीर्य infinite power; अमितविक्रमः infinite in prowess; त्वम् Thou; सर्वम् all; समाप्नोषि pervadest; ततः wherefore; असि (Thou) art; सर्वः all.Commentary The words I prostrate myself before Thee; behind Thee and on every side indicate the allpervading nature of the Lord. How can the allpervading Self have front and back Finite objects only have front and back sides Arjuna imagined that there were front and back sides to the Lord and so prostrated himself in his extreme faith and devotion.O All Nothing exists without Thee. As the Self is allpervading; He is called the All. There is nothing except the Self.On every side; as Thou art present everywhere or in all arters.One may be powerful but may not possess the courage to kill the enemies or he may be endowed with a mild form of courge but the Lord is infinite in courage and infinite in power.Pervadest by Thy One Self.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O All, salutations to You in front and from behind, salutations to You all round; You are of infinite prowess, of immeasurable valour; You pervade everything, and so You are everything.
+
+Further: O All, etc. O All, embodiment of all, salutations to You in all directions. By way of establishing the Lord's being the embodiment of all, Arjuna states: He whose prowess, strength, is infinite and likewise whose valour, courage, is immeasurable—You who are like this pervade, exist pervading, everything, the entire universe, both inside and outside, even as gold pervades its effects, bracelets, ear-rings, etc.; therefore You are the embodiment of all.
 </details>
 
 <details><summary>Telang</summary>
 
 In front and from behind obeisance to thee! Obeisance be to thee from all sides, O you who are all! You are of infinite power, of unmeasured glory; you pervade all, and therefore you are all!
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(11.40–42)*
+
+Obeisance be to thee a thousand times, and again and yet again obeisance to thee. Obeisance to thee in front, and also from behind. Let obeisance be to thee from every side, O thou that art all. Thou art all, of energy that is infinite, and prowess that is immeasurable. Thou embracest the All. Regarding (thee) a friend whatever hath been said by me carelessly, such as--O Krishna, O Yadava, O friend,--not knowing this thy greatness from want of judgement or from love either, whatever disrespect hath been shown thee for purpose of mirth, on occasions of play, lying, sitting, (or) at meals, while alone or in the presence of others, O undeteriorating one, I beg thy pardon for it, that art immeasurable. Thou art the father of this universe of mobiles and immobiles. Thou art the great master deserving of worship.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Salutation to Thee before and behind, salutation to Thee on every side, O All! Thou, infinite in power and infinite in prowess, pervadest all; wherefore Thou art All.
+
+> *Note:* On every side: As Thou art present everywhere.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+For Thou art All! Yea, Thou!  
+Ah! if in anger now  
+Thou shouldst remember I did think Thee Friend,  
+Speaking with easy speech,  
+As men use each to each;  
+Did call Thee "Krishna," "Prince," nor comprehend
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Prostrate in front of Thee, prostrate behind; Prostrate on every side to Thee, O All. In power boundless, measureless in strength, Thou holdest all: then Thou Thyself art All. (40)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Prostrate in front of Thee, prostrate behind, Prostrate on every side to Thee, O All. In power boundless, measureless in strength, Thou holdest all then Thou Thyself art All. (40)
+
+**नमः** hail; **पुरस्तात्** from before; **अथ** also; **पृष्ठतः** from behind; **ते** to Thee; **नमः** hail; **अस्तु** be; **ते** to Thee; **सर्वतः** on every side; **एव** even; **सर्व** O all; **अनंतवीर्य = अनंतं वीर्यं यस्य सः** endless, strength, whose, he; **अमितविक्रमः= अमितः विक्रमः यस्य सः** boundless, strength, whose, he; **त्वं** thou; **सर्वं** all; **समाप्नोषि** concludest; **ततः** thence; **असि** (thou art; **सर्वः** all.
 </details>
 </details>
 
@@ -780,41 +909,33 @@ In front and from behind obeisance to thee! Obeisance be to thee from all sides,
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.40।। हे सर्व ! आपको आगेसे भी नमस्कार हो ! पीछेसे भी नमस्कार हो !
-सब ओरसे ही नमस्कार हो ! हे अनन्तवीर्य ! अमित विक्रमवाले आपने सबको समावृत
-कर रखा है; अतः सब कुछ आप ही हैं।
+॥11.40॥ हे सर्व ! आपको आगेसे भी नमस्कार हो ! पीछेसे भी नमस्कार हो ! सब ओरसे ही नमस्कार हो ! हे अनन्तवीर्य ! अमित विक्रमवाले आपने सबको समावृत कर रखा है; अतः सब कुछ आप ही हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.40।।***व्याख्या--*'नमः पुरस्तादथ पृष्ठतस्ते नमोऽस्तु ते सर्वत एव
-सर्व'--**अर्जुन भयभीत हैं। मैं क्या बोलूँ-- यह उनकी समझमें नहीं आ रहा
-है। इसलिये वे आगेसे, पीछेसे सब ओरसे अर्थात् दसों दिशाओंसे केवल
-नमस्कारहीनमस्कार कर रहे हैं।
+॥11.40॥***व्याख्या--*'नमः पुरस्तादथ पृष्ठतस्ते नमोऽस्तु ते सर्वत एव सर्व'--**अर्जुन भयभीत हैं। मैं क्या बोलूँ-- यह उनकी समझमें नहीं आ रहा है। इसलिये वे आगेसे, पीछेसे सब ओरसे अर्थात् दसों दिशाओंसे केवल नमस्कारहीनमस्कार कर रहे हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.40।। परमात्मा सर्वत्र व्याप्त है अन्तर्बाह्य; अधउर्ध्व; समस्त
-दिशाओं में व्याप्त है। उससे रिक्त कोई स्थान नहीं है। यह कोई अकेले अर्जुन
-का मौलिक विचार नहीं है। उपनिषद् के महान् ऋषिगण तो इस अनुभव में अखण्ड वास
-करते थे। जिस परमात्मा को अर्जुन अपने मन से सब दिशाओं में प्रणाम करता है;
-वह परमात्मा न केवल आकाश के समान सर्वव्यापक ही है; वरन् वह सम्पूर्ण
-सार्मथ्य एवं विक्रम का स्रोत भी है। जहाँ कहीं भी कार्य़ करने की प्रेरणा
-या सफलता पाने की क्षमता दृष्टिगोचर होती हैं; वह सब अनन्तवीर्य और
-अमितविक्रम परमात्मा की ही एक झलक है; किरण है। परमात्मा सत्स्वरूप से
-सर्वत्र समस्त वस्तुओं और प्राणियों में विद्यमान है क्योंकि सत् के बिना
-किसी भी वस्तु का अस्तित्व नहीं हो सकता; इसलिए; वस्तुत परमात्मा ही
-सर्वरूप है। जल ही सब तरंगें हैं और मिट्टी ही सब घट है। क्योंकि आपके
-महात्म्य के अज्ञान के कारण; पूर्व में मैंने आपके प्रति अपराध किया है;
-इसलिए
+॥11.40॥ परमात्मा सर्वत्र व्याप्त है अन्तर्बाह्य; अधउर्ध्व; समस्त दिशाओं में व्याप्त है। उससे रिक्त कोई स्थान नहीं है। यह कोई अकेले अर्जुन का मौलिक विचार नहीं है। उपनिषद् के महान् ऋषिगण तो इस अनुभव में अखण्ड वास करते थे। जिस परमात्मा को अर्जुन अपने मन से सब दिशाओं में प्रणाम करता है; वह परमात्मा न केवल आकाश के समान सर्वव्यापक ही है; वरन् वह सम्पूर्ण सार्मथ्य एवं विक्रम का स्रोत भी है। जहाँ कहीं भी कार्य़ करने की प्रेरणा या सफलता पाने की क्षमता दृष्टिगोचर होती हैं; वह सब अनन्तवीर्य और अमितविक्रम परमात्मा की ही एक झलक है; किरण है। परमात्मा सत्स्वरूप से सर्वत्र समस्त वस्तुओं और प्राणियों में विद्यमान है क्योंकि सत् के बिना किसी भी वस्तु का अस्तित्व नहीं हो सकता; इसलिए; वस्तुत परमात्मा ही सर्वरूप है। जल ही सब तरंगें हैं और मिट्टी ही सब घट है। क्योंकि आपके महात्म्य के अज्ञान के कारण; पूर्व में मैंने आपके प्रति अपराध किया है; इसलिए
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.40।। हे अनन्तसार्मथ्य वाले भगवन्! आपके लिए अग्रत: और पृष्ठत:
-नमस्कार है, हे सर्वात्मन्! आपको सब ओर से नमस्कार है। आप अमित विक्रमशाली
-हैं और आप सबको व्याप्त किये हुए हैं, इससे आप सर्वरूप हैं।।
+॥11.40॥ हे अनन्तसार्मथ्य वाले भगवन्! आपके लिए अग्रत: और पृष्ठत: नमस्कार है, हे सर्वात्मन्! आपको सब ओर से नमस्कार है। आप अमित विक्रमशाली हैं और आप सबको व्याप्त किये हुए हैं, इससे आप सर्वरूप हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अनन्त सामर्थ्यवाले! आपके लिये आगेसे और पीछेसे भी नमस्कार! हे सर्वात्मन्! आपके लिये सब ओरसे ही नमस्कार हो;[६_४०] क्योंकि अनन्त पराक्रमशाली आप सब संसारको व्याप्त किये हुए हैं, इससे आप ही सर्वरूप हैं[७_४०]॥४०॥  
+सम्बन्ध—इस प्रकार भगवान्की स्तुति और प्रणाम करके अब भगवान्के गुण, रहस्य और माहात्म्यको यथार्थ न जाननेके कारण वाणी और क्रियाद्वारा किये गये अपराधोंको क्षमा करनेके लिये भगवान्से अर्जुन प्रार्थना करते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.40॥ हे सर्व, आप को आगे से नमस्कार है, पीछे से भी नमस्कार है, हर प्रकार से नमस्कार है । हे अनन्त वीर्य, हे अमित विक्रमशाली, सबमें आप समाये हुये हैं (व्याप्त हैं), आप ही सब कुछ हैं ।
 </details>
 </details>
 

@@ -16,7 +16,7 @@ title = "09 सत्त्वं सुखे"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सत्त्वं सुखे सञ्जयति रजः कर्मणि भारत।  
 ज्ञानमावृत्य तु तमः प्रमादे सञ्जयत्युत॥14.9॥
@@ -35,6 +35,7 @@ title = "09 सत्त्वं सुखे"
 तमस् तु वस्तु-याथात्म्य-ज्ञानम् आवृत्य विपरीत-ज्ञान-हेतुतया कर्तव्य-विपरीत-प्रवृत्ति-सङ्ग-प्रधानम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 14.9 Sattva mainly attaches one to pleasure. Rajas mainly attaches one to actions. But Tamas, veiling knowledge of true things and being the cause of false knowledge, mainly attaches one to actions which are contrary to those which ought to be done.
@@ -54,6 +55,7 @@ title = "09 सत्त्वं सुखे"
 ते च स्वरूपानुसम्बन्धित्वेन सर्वदा सर्वे वर्तन्त इति परस्पर-विरुद्धं कार्यं कथं जनयन्तीत्य् अत्राह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Sattva and other alities evolve from the nature of Prakrti, developed into the form of the body. Owing to this fact that they have evolved out of the nature of Prakrti, they always co-exist in bodies at all time. How, then, can they cause effects which are mutually contrary; He replies:
@@ -64,6 +66,8 @@ The Sattva and other alities evolve from the nature of Prakrti, developed into t
 <details><summary>Govindacharya</summary>
 
 'Satvam, Bhārata! unites (one) to blessedness, Rajas to activity, and Tamas, forsooth! beclouds intelligence, and unites (one) to inattention.'
+
+Satvam is chief in creating a rest for blessedness; Rajas is chief for impelling one to work; and Tamas is chief in obscuring intelligence, and producing a perversity of the understanding, and thus create tendencies for unnatural work.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -177,6 +181,13 @@ One more thing explained by this is – even sushupti is an effect of tamas. Sin
 
 even though no action is performed, वस्तुयाथात्म्यज्ञान is not there. That is also explained by this.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, born in Bharatha-VamSa) Saththva produces attachment to pleasure, Rajas generates attachment to work, and Thamas, enveloping true knowledge, generates attachment to negligence (and procrastination).
+
+(All these three GuNa-s, Saththva, Rajas and Thamas are qualities evolving from PrakRuthi, and co-exist in the body and bind the embodied Soul. That is why the devotees seeking Salvation are advised to transcend all the three GuNa-s and be situated firmly in SuDhdha-Sathva GuNa to be eligible for Brahma-anubhavam).
+</details>
 </details>
 
 </div>
@@ -186,85 +197,82 @@ even though no action is performed, वस्तुयाथात्म्य�
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥14.9॥ --,**सत्त्वं सुखे सञ्जयति** संश्लेषयति; **रजः कर्मणि** हे **भारत** सञ्जयति इति अनुवर्तते।  
-**ज्ञानं** सत्त्व-कृतं विवेकम् **आवृत्य** आच्छाद्य **तु तमः** स्वेन आवरणात्मना **प्रमादे सञ्जयति** उत प्रमादः नाम प्राप्त-कर्तव्याकरणम्॥  
-उक्तं कार्यं कदा कुर्वन्ति गुणा इति उच्यते --,
-</details>
+॥14.9॥ --,**सत्त्वं सुखे सञ्जयति** संश्लेषयति; **रजः कर्मणि** हे **भारत** सञ्जयति इति अनुवर्तते।   
+**ज्ञानं** सत्त्व-कृतं विवेकम् **आवृत्य** आच्छाद्य **तु तमः** स्वेन आवरणात्मना **प्रमादे सञ्जयति** उत प्रमादः नाम प्राप्त-कर्तव्याकरणम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.9॥ --,**सत्त्वं सुखे सञ्जयति** संश्लेषयति; **रजः कर्मणि** हे **भारत** सञ्जयति इति अनुवर्तते। **ज्ञानं** सत्त्वकृतं विवेकम् **आवृत्य** आच्छाद्य **तु तमः** स्वेन आवरणात्मना **प्रमादे सञ्जयति** उत प्रमादः नाम प्राप्तकर्तव्याकरणम्॥ उक्तं कार्यं कदा कुर्वन्ति गुणा इति उच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.9 O scion of the Bharata dynasty, sattva, sanjayati, attaches one;
-sukhe, to happiness; rajas (-attaches is understood-) karmani, to
-action; tu, while; tamas, avrtya, covering up, veiling; jnanam,
-knowledge, the discrimination produced by sattva; sanjayati, leads
-pramade, to inadvertence; uta, also. Pramada means non-performance of a
-duty on hand. When do the alities produce the effects stated above; That
-is being answered:
+14.9 O scion of the Bharata dynasty, sattva, sanjayati, attaches one; sukhe, to happiness; rajas (-attaches is understood-) karmani, to action; tu, while; tamas, avrtya, covering up, veiling; jnanam, knowledge, the discrimination produced by sattva; sanjayati, leads pramade, to inadvertence; uta, also. Pramada means non-performance of a duty on hand.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.9॥ फिर भी उन गुणोंका व्यापार संक्षेपसे बतलाया जाता है --, हे भारत
-सत्त्वगुण सुखमें नियुक्त करता है और रजोगुण कर्मोंमें नियुक्त किया करता
-है तथा तमोगुण; सत्त्वगुणसे उत्पन्न हुए विवेकज्ञानको; अपने आवरणात्मक
-स्वभावसे आच्छादित करके फिर प्रमादमें नियुक्त किया करता है। प्राप्त
-कर्तव्यको न करनेका नाम प्रमाद है।
+॥14.9॥ फिर भी उन गुणोंका व्यापार संक्षेपसे बतलाया जाता है --, हे भारत सत्त्वगुण सुखमें नियुक्त करता है और रजोगुण कर्मोंमें नियुक्त किया करता है तथा तमोगुण; सत्त्वगुणसे उत्पन्न हुए विवेकज्ञानको; अपने आवरणात्मक स्वभावसे आच्छादित करके फिर प्रमादमें नियुक्त किया करता है। प्राप्त कर्तव्यको न करनेका नाम प्रमाद है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.9॥ उक्तानां मध्ये कस्मिन्कार्ये कस्य गुणस्योत्कर्षस्तत्राह --
-**पुनरिति।** सुखे साध्ये विषये समुत्कृष्यते सत्त्वमित्याह --
-**सत्त्वमिति।** संजयतीत्यस्यार्थमाह -- **संश्लेषयतीति।** कर्मणि साध्ये
-रजः समुत्कृष्यत इत्याह -- **रज इति।** प्रमादे प्राधान्यं तमसो दर्शयति --
-**ज्ञानमिति।**
+॥14.9॥ उक्तानां मध्ये कस्मिन्कार्ये कस्य गुणस्योत्कर्षस्तत्राह -- **पुनरिति।** सुखे साध्ये विषये समुत्कृष्यते सत्त्वमित्याह -- **सत्त्वमिति।** संजयतीत्यस्यार्थमाह -- **संश्लेषयतीति।** कर्मणि साध्ये रजः समुत्कृष्यत इत्याह -- **रज इति।** प्रमादे प्राधान्यं तमसो दर्शयति -- **ज्ञानमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पारद ! सत्वगुणमाऩदु सुगत्तैप् पऱ्ऱच्चॆय्गिऱदु। रजोगुणम् कर्मत्तैप् पऱ्ऱच् चॆय्गिऱदु। सत्व कुणत्तिऩाल् उण्डाऩ विवेग ञाऩत्तै तमोगुणमाऩदु तऩदु मऱैप्पु सुवबावत्तिऩाल् मऱैत्तु पिरमादत्तै उण्डु पण्णुगिऱदु। पिर मादम् ऎऩ्ऱाल् ताऩ् सॆय्य वेण्डियदै सॆय्यामल् इरुत्तल्।
+
+</details>
+
+</details>
+
+  
+उक्तं कार्यं कदा कुर्वन्ति गुणा इति उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+When do the alities produce the effects stated above; That is being answered:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मुक्कुणङ्गळुम् ऎप्पॊऴुदु कूऱप्पट्ट कारियङ्गळैच् चॆय्गिऩ्ऱऩ ऎऩ्ऱु कूऱुगिऱार्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥14.9॥ सत्त्वम् उत्कृष्टं सत् सुखे दुःख-कारणम् अभिभूय संजयति संश्लेषं जनयति।
-एवम् उत्तरत्रापि।  
+॥14.9॥ सत्त्वम् उत्कृष्टं सत् सुखे दुःख-कारणम् अभिभूय संजयति संश्लेषं जनयति। एवम् उत्तरत्रापि।  
 ज्ञानं प्रकाश आवृत्त्य प्रमादे अवश्य-कर्तव्यस्याकरणे।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥14.9॥ पुनः संक्षेपेण गुणानां व्यापारम् आह -- सत्त्वम् इति।  
-सत्त्वं सुखे
-संजयति संश्लेषयति।  
+सत्त्वं सुखे संजयति संश्लेषयति।  
 रजः कर्मणि संजयतीत्यनुवर्तते।  
-रजसा कर्मासक्तस्य
-भरतस्य वंशे समुद्भूतस्त्वं स्व-कर्मण्यासक्तो न भवसीत्य्-अतिचित्रम् इति
-ध्वनन्नाह -- हे भारतेति।  
-तमस्तु स्वेनावरणात्मना ज्ञानं सत्त्व-कृतं
-विवेकम् आच्छाद्य प्रमादे प्राप्त-कर्तव्यताऽकरणे संजयति।
-अप्य् अर्थाद् उतशब्दाद् आलस्यादिकं गृह्यते।  
-प्राप्त-ज्ञायमानताकस्याप्यज्ञानं
-प्रमाद इति तु ज्ञानम् आवृत्य् एत्य् अस्मिन्नन्ततर्भावमभिप्रतेयाचार्यैर् न
-व्याख्यातम्।  
-तथाच सुखे साध्ये सत्त्वस्य कर्मणि साध्ये रजसः प्रमादादौ तमस
-उत्कर्ष इति भावः।
+रजसा कर्मासक्तस्य भरतस्य वंशे समुद्भूतस्त्वं स्व-कर्मण्यासक्तो न भवसीत्य्-अतिचित्रम् इति ध्वनन्नाह -- हे भारतेति।  
+तमस्तु स्वेनावरणात्मना ज्ञानं सत्त्व-कृतं विवेकम् आच्छाद्य प्रमादे प्राप्त-कर्तव्यताऽकरणे संजयति। अप्य् अर्थाद् उतशब्दाद् आलस्यादिकं गृह्यते।  
+प्राप्त-ज्ञायमानताकस्याप्यज्ञानं प्रमाद इति तु ज्ञानम् आवृत्य् एत्य् अस्मिन्नन्ततर्भावमभिप्रतेयाचार्यैर् न व्याख्यातम्।  
+तथाच सुखे साध्ये सत्त्वस्य कर्मणि साध्ये रजसः प्रमादादौ तमस उत्कर्ष इति भावः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.9॥ उक्तानां मध्ये कस्मिन् कार्ये कस्य गुणस्योत्कर्ष इति तत्राह --
-सत्त्वम् उत्कृष्टं सत् सुखे संजयति  
-दुःख-कारणम् अभिभूय सुखे संश्लेषयति।
-सर्व-देहिनमित्य् अनुषज्यते।  
-एवं रज उत्कृष्टं सत्सुख-कारणम् अभिभूय कर्मणि;
-संजयतीत्यनुषज्यते।  
-तमस् तु प्रमाद-बलेनोत्पद्यमानम् अपि सत्त्व-कार्यं
-ज्ञानम् आवृत्य आच्छाद्य प्रमादे प्राप्त-ज्ञायमानताकस्याप्यज्ञाने संजयति।  
-उत
-अपि प्राप्त-कर्तव्यताकस्याप्यकरणे आलस्ये तामस्यां च निद्रायां
-संजयतीत्यर्थः।
+॥14.9॥ उक्तानां मध्ये कस्मिन् कार्ये कस्य गुणस्योत्कर्ष इति तत्राह -- सत्त्वम् उत्कृष्टं सत् सुखे संजयति  
+दुःख-कारणम् अभिभूय सुखे संश्लेषयति। सर्व-देहिनमित्य् अनुषज्यते।  
+एवं रज उत्कृष्टं सत्सुख-कारणम् अभिभूय कर्मणि; संजयतीत्यनुषज्यते।  
+तमस् तु प्रमाद-बलेनोत्पद्यमानम् अपि सत्त्व-कार्यं ज्ञानम् आवृत्य आच्छाद्य प्रमादे प्राप्त-ज्ञायमानताकस्याप्यज्ञाने संजयति।  
+उत अपि प्राप्त-कर्तव्यताकस्याप्यकरणे आलस्ये तामस्यां च निद्रायां संजयतीत्यर्थः।
 </details>
 
 <details><summary>रामरायः - ९</summary>
@@ -292,6 +300,8 @@ is being answered:
 <details><summary>Mahadeva Sastri</summary>
 
 Sattva attaches to happiness, Rajas to action, O Bhârata, while Tamas, enshrouding wisdom, attaches, on the contrary, to heedlessness.
+
+Tamas, by its very nature as a veil, covers the judgment caused by Sattva and attaches one to heedlessness, i. e., to the non-performance of necessary duties.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -322,6 +332,27 @@ Sattva attaches to happiness, Rajas to action, O Bhârata, while Tamas, enshroud
 सत्त्वादय इतरेतर-तिरोधान-क्रमेण वा युगपद्बोत्कृष्यन्त इत्य् आशङ्क्य  
 सत्त्वादीनामितरेतराभिभवार्थं क्रमपक्षावष्टम्भैनोत्तरमाह—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+९ ॥ अभिभूयेति । वर्धत इति । अभिभवः कार्याक्षमत्वम् । वृद्धिः कार्यक्षमत्वं तदुभयत्र प्रवाहानादितया वर्तमानानामदृष्टानां विपाकाभिमुख्यमेव निमित्तमालोचनीयमिति ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सत्त्वमुत्कृष्टं सत्सुखे सञ्जयति देहिनं संश्लेषयति ऽषञ्ज सङ्गेऽ इति धातुः । दुःखकारणे सत्यपि सुखाभिमुखमेव देहिनं करोतीत्यर्थः । एवं रज उत्कृष्टं सत्सुखादिकारणे सत्यपि कर्मणि सज्जयतीत्यनुषज्ञः । तमस्तूत्कृष्टं प्रमाणबलेनोत्पद्यमानमपि सत्त्वकार्ये ज्ञानमावृत्याच्छाद्य प्रमादे सञ्जयति प्रातज्ञायमानताकस्यार्थस्याज्ञानं जनयतीत्यर्थः, उतापि प्रातकर्तव्यताकस्याप्यकरणरूपे आलस्ये तामस्यां च निद्रायां सञ्जयति ।  
+अत्र हेतुमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+क्षेत्रज्ञे योजयति । कथंभूतं सत्त्वम् । अनामयं न विद्यते आमयो उपद्रवः यस्य तत् अनामयम् । निरुपद्रवं शांतमित्यर्थः ।  
+इदानीं तमोलक्षणं तद्वंधनप्रकारं च आह । तमस्त्विति । तुशब्देन तमसो निकृष्टत्वात् हेयत्वं नाम त्याज्यत्वं ध्वनितम्। हे भारत ! त्वं तमः आवारणात्मकं आवरणस्वरूपं अज्ञानजं अज्ञानात् जातं अज्ञानजं अज्ञानकार्यं विद्धि जानीहि । अज्ञानस्य अविद्यायाः द्वयं कार्यम् । द्वयं किम् । आवरणं विक्षेपः रजोमिश्रितेन तमसा विक्षेपः भवति केवलेन तमसा आवरणमेव उक्तम् । कथंभूतं तमः । सर्वदेहिनां सर्वे च ते देहिनश्च सर्वदेहिनः तेषां मोहनं स्वरूपाच्छादकम् । कदापि स्वरूपं
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+सत्त्वमिति । कर्मणि क्रियायाम् । ज्ञानमावृत्य ज्ञानमाच्छाद्य तमः प्रमादे प्राप्ताप्रतिपत्तौ ।
 </details>
 </details>
 
@@ -343,6 +374,20 @@ Sattva attaches to happiness, Rajas to action, O Bhârata, while Tamas, enshroud
 <details><summary>Subba Rau</summary>
 
 Satva puts one into bliss; Rajas into action, O Bharata; whereas, Tamas enveloping knowledge puts one into heedlessness also.
+
+V. As before Satva, &c., denote both the matter and the deity. Also : includes indolence, &c. Enveloping knowledge : obstructing the power of mind to know the truth. (9.)
+
+A. If all the three Gunas form the cause of bondage in all cases, how is it that the effect of one particular Guna alone is seen in each case? In answer it is pointed out that the observation is due to the preponderance of the one or the other quality.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** यदुक्तं सत्त्वस्य सुखसङ्गेन, रजसः कर्म-सङ्गेन, तमसः प्रमादादिसङ्गेन बन्धकत्वं तदेव ‘सत्त्वम्’ इत्यादित्रिश्लोक्या उक्तं दृढीक्रियते– सत्त्वं सुख इति ॥ सत्त्वं सत्त्वगुणः सुखे सुखविषये सञ्जयति ‘षञ्ज सङ्गे’ सङ्गवन्तं करोति । रजः रजोगुणः कर्मणि सञ्जयति स्वर्गादिसाधनकर्मसङ्गवन्तं करोति । तमस्तु ज्ञानमनसस्तत्त्व-ज्ञानजननशक्तिम् आवृत्य प्रतिबध्य प्रमादे अधर्मे धर्मबुद्ध्यादिरूपेण बध्यते । उतशब्दोऽपेरर्थे निपातः । आलस्यादावपि सञ्जयति ॥ ९ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सत्त्वम् उत्कृष्टं सत् सुखे सञ्जयति दुःखहेतुमभिभूय सुखे संश्लेषयति। सर्वत्र 'देहिनम्' इत्यनुषज्यते। एवं रजः उत्कृष्टं सत् सुखकारणमभिभूय कर्मणि 'सञ्जयति' इत्यनुषज्यते। तमः सत्त्वकार्यं ज्ञानमावृत्य आच्छाद्य तदुत्पत्तिं प्रतिबद्धय प्रमादे वस्त्वविवेके ज्ञातव्यवस्तुनोऽज्ञाने वा सञ्जयति। उत अवश्यअप्राप्तकर्तव्यताकस्याकरणे आलस्ये निद्रायां च सञ्जयतीत्यर्थः।
 </details>
 </details>
 
@@ -380,20 +425,12 @@ Satva puts one into bliss; Rajas into action, O Bharata; whereas, Tamas envelopi
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥14.9॥ सत्त्वादाना स्वभावमाह -- सत्त्वमिति। सुखादिसञ्जनस्वभावमित्यर्थः।
-एवमन्यदपि ज्ञेयं तत्र हेतुमाह -- ज्ञानमिति।
+॥14.9॥ सत्त्वादाना स्वभावमाह -- सत्त्वमिति। सुखादिसञ्जनस्वभावमित्यर्थः। एवमन्यदपि ज्ञेयं तत्र हेतुमाह -- ज्ञानमिति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥14.9॥ एवं सत्त्वादीनां स्वरूपमुक्त्वा तेषां स्वकार्यकरणातिशयत्वमाह --
-सत्त्वमिति। सत्त्वं सत्त्वगुणः सुखे भगवज्ज्ञानात्मके सञ्जयति संयोजयति।
-एवमेव रजः कर्मणि पूर्वोक्ते संयोजयति। तथा तमो भगवदीयसङ्गादिना जायमानं
-ज्ञानं निद्रालस्याद्यैरावृत्य प्रमादे अनवधानतायां संयोजयति। यद्वा सुख
-उत्पादिते सत्त्वं सञ्जयति सर्वोत्कर्षेण तिष्ठति; तथैव कर्मणि रजः;
-प्रमादे तमः। अत्रायं भावः -- भगवता त्रयोऽपि गुणा
-एतद्वैचित्र्यार्थमेवोत्पादितास्तेषां तत्कृतकार्यदर्शनेन सन्तुष्यति
-प्रभुस्तेनैव तदुत्कर्षः सिद्ध्यतीति।
+॥14.9॥ एवं सत्त्वादीनां स्वरूपमुक्त्वा तेषां स्वकार्यकरणातिशयत्वमाह -- सत्त्वमिति। सत्त्वं सत्त्वगुणः सुखे भगवज्ज्ञानात्मके सञ्जयति संयोजयति। एवमेव रजः कर्मणि पूर्वोक्ते संयोजयति। तथा तमो भगवदीयसङ्गादिना जायमानं ज्ञानं निद्रालस्याद्यैरावृत्य प्रमादे अनवधानतायां संयोजयति। यद्वा सुख उत्पादिते सत्त्वं सञ्जयति सर्वोत्कर्षेण तिष्ठति; तथैव कर्मणि रजः; प्रमादे तमः। अत्रायं भावः -- भगवता त्रयोऽपि गुणा एतद्वैचित्र्यार्थमेवोत्पादितास्तेषां तत्कृतकार्यदर्शनेन सन्तुष्यति प्रभुस्तेनैव तदुत्कर्षः सिद्ध्यतीति।
 </details>
 </details>
 
@@ -403,12 +440,43 @@ Satva puts one into bliss; Rajas into action, O Bharata; whereas, Tamas envelopi
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥14.9॥ सत्त्वादीनामेवं स्वकार्यकरणे सामर्थ्यातिशयमाह **-- सत्त्वमिति**।
-सत्त्वं सुखे संजयति संश्लेषयति। दुःखशोकादिकारणे सत्यपि सुखाभिमुखमेव
-देहिनं करोतीत्यर्थः। एवं सुखादिकारणे सत्यपि रजः कर्मण्येव संजयति। तमस्तु
-महत्सङ्गेनोत्पद्यमानमपि ज्ञानमावृत्याच्छाद्य प्रमादे संजयति
-महद्भिरुपदिश्यमानस्यार्थस्यानवधाने योजयति। उत अपि आलस्यादावपि
-संयोजयतीत्यर्थः।
+॥14.9॥ सत्त्वादीनामेवं स्वकार्यकरणे सामर्थ्यातिशयमाह **-- सत्त्वमिति**। सत्त्वं सुखे संजयति संश्लेषयति। दुःखशोकादिकारणे सत्यपि सुखाभिमुखमेव देहिनं करोतीत्यर्थः। एवं सुखादिकारणे सत्यपि रजः कर्मण्येव संजयति। तमस्तु महत्सङ्गेनोत्पद्यमानमपि ज्ञानमावृत्याच्छाद्य प्रमादे संजयति महद्भिरुपदिश्यमानस्यार्थस्यानवधाने योजयति। उत अपि आलस्यादावपि संयोजयतीत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+उक्तम् एवार्थं सङ्क्षेपेण पुनर् दर्शयति । सत्त्वं कर्तृ सुखे स्वीय-फले आसक्तं जीवं सञ्जयति वशीकरोति निबध्नातीत्य् अर्थः । रजः कर्तृ कर्माणि आसक्तं जीवं बध्नाति । तमः कर्तृ प्रमादे ऽभिरतं तं ज्ञानम् आवृत्य अज्ञानम् उत्पाद्येत्य् अर्थः ॥९॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+गुणाः स्वान्य् अद्वयोत्कृष्टाः सन्तः स्वकार्ये तन्वन्तीत्य् आह सत्त्वम् इति द्वाभ्याम् । सत्त्वम् उत्कृष्टं सत् स्व-कार्ये सुखे पुरुषं सञ्जयत्य् आसक्तं करोति । रजो उत्कृष्टं सत् कर्माणि तं सञ्जयति । तम उत्कृष्टं सत् प्रमादे तं सञ्जयति ज्ञानम् आवृत्याच्छाद्याज्ञानम् उत्पाद्येत्य् अर्थः ॥९॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+पुनर्गुणानां स्वस्वकार्यकरणे सामर्थ्यं संक्षेपत आह-सत्त्वमिति । सत्त्वं सुखे सञ्जयति दुःखादिहेतोर्विद्यमानत्वेऽपि अन्तःकरणस्य सुखाकारवृत्तौ देहिनं संयोजयति । एवं रजोगुणः सुखोपशान्त्यादिहेतौ सत्यपि कर्मण्येव सञ्जयति प्रवर्तयति । हे भारत तमस्तु गुरूपदेशेनोत्पद्यमानमपि ज्ञानमावृत्त्याच्छाद्य उपदिश्यमानस्य श्रेयसोऽनवधाने सङ्गं जनयति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+तथा च हे भारत अर्जुन सत्त्वं सत्त्वगुणः जीवस्य सुखेन सञ्जयति सङ्गज्ञानमावृत्य नाशयित्वा प्रमादे अनवधानतायां जीवस्य सञ्जयति सङ्गमुत्पादयति ॥ ९ ॥
+</details>
 
 </details>
 
@@ -419,14 +487,12 @@ Satva puts one into bliss; Rajas into action, O Bharata; whereas, Tamas envelopi
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-14.9 Sattva generates attachment to pleasure, Rajas to action, O Arjuna.
-But Tamas, veiling knowledge, generates attachment to negligence.
+14.9 Sattva generates attachment to pleasure, Rajas to action, O Arjuna. But Tamas, veiling knowledge, generates attachment to negligence.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.9 O scion of the Bharata dynasty, sattva attaches one to happiness,
-rajas to action, while tamas, covering up knowledge, leads to inadvertence also.
+14.9 O scion of the Bharata dynasty, sattva attaches one to happiness, rajas to action, while tamas, covering up knowledge, leads to inadvertence also.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -446,19 +512,43 @@ rajas to action, while tamas, covering up knowledge, leads to inadvertence also.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.9 सत्त्वम् purity; सुखे to happiness; सञ्जयति attaches; रजः active force; कर्मणि to action; भारत O Bharata; ज्ञानम् knowledge; आवृत्य
-shrouding; तु verily; तमः inertia; प्रमादे to heedlessness; सञ्जयति
-attaches; उत but.Commentary Just as a dark cloud enshrouds the sun; so also Tamas envelops knowledge or the light of the Self. Tamas creates an attachment for heedlessness; that is; ignorance or forgetfulness of duty or the nonperformance of necessary (obligatory) duties.
+14.9 सत्त्वम् purity; सुखे to happiness; सञ्जयति attaches; रजः active force; कर्मणि to action; भारत O Bharata; ज्ञानम् knowledge; आवृत्य shrouding; तु verily; तमः inertia; प्रमादे to heedlessness; सञ्जयति attaches; उत but.Commentary Just as a dark cloud enshrouds the sun; so also Tamas envelops knowledge or the light of the Self. Tamas creates an attachment for heedlessness; that is; ignorance or forgetfulness of duty or the nonperformance of necessary (obligatory) duties.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Sattva binds (one) to happiness, Rajas, O descendant of Bharata, (binds one) to work, while Tamas by covering knowledge binds (one) to inadvertence, etc.
+
+The preponderating power of Sattva, etc., to produce their respective effects is being shown: Sattva etc. Sattva binds, attaches, (one) to happiness, i.e., it inclines the embodied being to happiness even though the causes for misery and sorrow are there. Similarly, though there are reasons for happiness etc., Rajas (binds one) to work; while Tamas binds (one) to inadvertence, by covering knowledge, though it may have arisen from the company of the great, i.e., it binds one to the neglect of the teachings of the great ones. The word Uta means 'and so forth', indicating that Tamas binds one to laziness etc., also.
 </details>
 
 <details><summary>Telang</summary>
 
 Goodness unites (the self) with pleasure; passion, O descendant of Bharata! with action; and darkness with heedlessness, after shrouding up knowledge.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Goodness uniteth (the soul) with pleasure; Passion, O Bharata, uniteth with work; but darkness, veiling knowledge, uniteth with error.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Sattva attaches to happiness, and Rajas to action, O descendant of Bharata; while Tamas, verily, shrouding discrimination, attaches to miscomprehension.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Harmony attacheth to bliss, Motion to action
+
+O Bharata. Inertia, verily, having shrouded wisdom, attacheth on the contrary to heedlessness.(9)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Harmony attacheth to bliss, Mobility to action, O Bhârata. Inertia, verily having shrouded wisdom, attacheth on the contrary to heedlessness.(9)
+
+**सत्वं** harmony; **सुखे** in pleasure; **संजयति** attacheth; **रजः** mobility; **कर्माण** in action; भारत O Bhârata; **ज्ञानं** wisdom; **आवृत्य** having enveloped; **तु** indeed; **तमः** inertia; **प्रमादे** in heedlessness; **संजयति**attaches; **उत**but.
 </details>
 </details>
 
@@ -469,77 +559,49 @@ Goodness unites (the self) with pleasure; passion, O descendant of Bharata! with
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।14.9।। हे भरतवंशोद्भव अर्जुन ! सत्त्वगुण सुखमें और रजोगुण कर्ममें लगाकर
-मनुष्यपर विजय करता है तथा तमोगुण ज्ञानको ढककर एवं प्रमादमें भी लगाकर
-मनुष्यपर विजंय करता है।
+॥14.9॥ हे भरतवंशोद्भव अर्जुन ! सत्त्वगुण सुखमें और रजोगुण कर्ममें लगाकर मनुष्यपर विजय करता है तथा तमोगुण ज्ञानको ढककर एवं प्रमादमें भी लगाकर मनुष्यपर विजंय करता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।14.9।।***व्याख्या--*'सत्त्वं सुखे सञ्जयति'--**सत्त्वगुण साधकको सुखमें
-लगाकर अपनी विजय करता है, साधकको अपने वशमें करता है। तात्पर्य है कि जब
-सात्त्विक सुख आता है, तब साधककी उस सुखमें आसक्ति हो जाती है। सुखमें
-आसक्ति होनेसे वह सुख साधकको बाँध देता है अर्थात् उसके साधनको आगे नहीं
-बढ़ने देता, जिससे साधक सत्त्वगुणसे ऊँचा नहीं उठ सकता, गुणातीत नहीं हो
-सकता। यद्यपि भगवान्ने पहले छठे श्लोकमें सत्त्वगुणके द्वारा सुख और ज्ञानके
-सङ्गसे बाँधनेकी बात बतायी है, तथापि यहाँ सत्त्वगुणकी विजय केवल सुखमें ही
-बतायी है, ज्ञानमें नहीं। इसका तात्पर्य यह है कि वास्तवमें साधक सुखकी
-आसक्तिसे ही बँधता है। ज्ञान होनेपर साधकमें एक अभिमान आ जाता है कि 'मैं
-कितना जानकार हूँ !'इस अभिमानमें भी एक सुख मिलता है, जिससे साधक बँध जाता
-है। इसलिये यहाँ सत्त्वगुणकी केवल सुखमें ही विजय बतायी है।  
+॥14.9॥***व्याख्या--*'सत्त्वं सुखे सञ्जयति'--**सत्त्वगुण साधकको सुखमें लगाकर अपनी विजय करता है, साधकको अपने वशमें करता है। तात्पर्य है कि जब सात्त्विक सुख आता है, तब साधककी उस सुखमें आसक्ति हो जाती है। सुखमें आसक्ति होनेसे वह सुख साधकको बाँध देता है अर्थात् उसके साधनको आगे नहीं बढ़ने देता, जिससे साधक सत्त्वगुणसे ऊँचा नहीं उठ सकता, गुणातीत नहीं हो सकता। यद्यपि भगवान्ने पहले छठे श्लोकमें सत्त्वगुणके द्वारा सुख और ज्ञानके सङ्गसे बाँधनेकी बात बतायी है, तथापि यहाँ सत्त्वगुणकी विजय केवल सुखमें ही बतायी है, ज्ञानमें नहीं। इसका तात्पर्य यह है कि वास्तवमें साधक सुखकी आसक्तिसे ही बँधता है। ज्ञान होनेपर साधकमें एक अभिमान आ जाता है कि 'मैं कितना जानकार हूँ !'इस अभिमानमें भी एक सुख मिलता है, जिससे साधक बँध जाता है। इसलिये यहाँ सत्त्वगुणकी केवल सुखमें ही विजय बतायी है।  
   
-**'रजः कर्मणि भारत'--**रजोगुण मनुष्यको कर्ममें लगाकर अपनी विजय करता है।
-तात्पर्य है कि मनुष्यको क्रिया करना अच्छा लगता है, प्रिय लगता है। जैसे
-छोटा बालक पड़े-पड़े हाथ-पैर हिलाता है तो उसको अच्छा लगता है और उसका
-हाथ-पैर हिलाना बंद कर दिया जाय तो वह रोने लगता है। ऐसे ही मनुष्य कोई
-क्रिया करता है तो उसको अच्छा लगता है और उसकी उस क्रियाको बीचमें कोई
-छुड़ा दे तो उसको बुरा लगता है। यही क्रियाके प्रति आसक्ति है, प्रियता है,
-जिससे रजोगुण मनुष्यपर विजय करता है।  
+**'रजः कर्मणि भारत'--**रजोगुण मनुष्यको कर्ममें लगाकर अपनी विजय करता है। तात्पर्य है कि मनुष्यको क्रिया करना अच्छा लगता है, प्रिय लगता है। जैसे छोटा बालक पड़े-पड़े हाथ-पैर हिलाता है तो उसको अच्छा लगता है और उसका हाथ-पैर हिलाना बंद कर दिया जाय तो वह रोने लगता है। ऐसे ही मनुष्य कोई क्रिया करता है तो उसको अच्छा लगता है और उसकी उस क्रियाको बीचमें कोई छुड़ा दे तो उसको बुरा लगता है। यही क्रियाके प्रति आसक्ति है, प्रियता है, जिससे रजोगुण मनुष्यपर विजय करता है।  
   
-'कर्मोंके फलमें तेरा अधिकार नहीं है' (गीता 2। 47) आदि वचनोंसे फलमें
-आसक्ति न रखनेकी तरफ तो साधकका खयाल जाता है, पर कर्मोंमें आसक्ति न रखनेकी
-तरफ साधकका खयाल नहीं जाता। वह 'तेरा कर्म करनेमें ही अधिकार है; कर्म न
-करनेमें तेरी आसक्ति न हो' (गीता 2। 47), जो योगारूढ़ होना चाहता है, उसके
-लिये निष्कामभावसे कर्म करना कारण है (गीता 6। 3) आदि वचनोंसे यही समझ लेता
-है कि कर्म तो करने ही चाहिये। अतः वह कर्म करता है, तो कर्मोंको करतेकरते
-उसकी उन कर्मोंमें आसक्ति, प्रियता हो जाती है, उनका आग्रह हो जाता है।
-इसकी तरफ खयाल करानेके लिये, सजग करानेके लिये भगवान् यहाँ कहते हैं कि
-रजोगुण कर्ममें लगाकर विजय करता है अर्थात् कर्मोंमें आसक्ति पैदा करके
-बाँध देता है। अतः साधककी कर्तव्यकर्म करनेमें तत्परता तो होनी चाहिये, पर
-कर्मोंमें आसक्ति, प्रियता, आग्रह कभी नहीं होना चाहिये -- **'न
-कर्मस्वनुषज्जते'** (गीता 6। 4)।  
+'कर्मोंके फलमें तेरा अधिकार नहीं है' (गीता 2। 47) आदि वचनोंसे फलमें आसक्ति न रखनेकी तरफ तो साधकका खयाल जाता है, पर कर्मोंमें आसक्ति न रखनेकी तरफ साधकका खयाल नहीं जाता। वह 'तेरा कर्म करनेमें ही अधिकार है; कर्म न करनेमें तेरी आसक्ति न हो' (गीता 2। 47), जो योगारूढ़ होना चाहता है, उसके लिये निष्कामभावसे कर्म करना कारण है (गीता 6। 3) आदि वचनोंसे यही समझ लेता है कि कर्म तो करने ही चाहिये। अतः वह कर्म करता है, तो कर्मोंको करतेकरते उसकी उन कर्मोंमें आसक्ति, प्रियता हो जाती है, उनका आग्रह हो जाता है। इसकी तरफ खयाल करानेके लिये, सजग करानेके लिये भगवान् यहाँ कहते हैं कि रजोगुण कर्ममें लगाकर विजय करता है अर्थात् कर्मोंमें आसक्ति पैदा करके बाँध देता है। अतः साधककी कर्तव्यकर्म करनेमें तत्परता तो होनी चाहिये, पर कर्मोंमें आसक्ति, प्रियता, आग्रह कभी नहीं होना चाहिये -- **'न कर्मस्वनुषज्जते'** (गीता 6। 4)।  
   
-**'ज्ञानमावृत्य तु तमः प्रमादे सञ्जयत्युत'--** जब तमोगुण आता है, तब वह
-सत्-असत्, कर्तव्य-अकर्तव्य, हित-अहितके ज्ञान-(विवेक-) को ढक देता है,
-आच्छादित कर देता है अर्थात् उस ज्ञानको जाग्रत् नहीं होने देता। ज्ञानको
-ढककर वह मनुष्यको प्रमादमें लगा देता है अर्थात् कर्तव्य-कर्मोंको करने
-नहीं देता और न,करनेयोग्य कर्मोंमें लगा देता है। यही उसका विजयी होना
-है।  
+**'ज्ञानमावृत्य तु तमः प्रमादे सञ्जयत्युत'--** जब तमोगुण आता है, तब वह सत्-असत्, कर्तव्य-अकर्तव्य, हित-अहितके ज्ञान-(विवेक-) को ढक देता है, आच्छादित कर देता है अर्थात् उस ज्ञानको जाग्रत् नहीं होने देता। ज्ञानको ढककर वह मनुष्यको प्रमादमें लगा देता है अर्थात् कर्तव्य-कर्मोंको करने नहीं देता और न,करनेयोग्य कर्मोंमें लगा देता है। यही उसका विजयी होना है।  
   
-सत्त्वगुणसे ज्ञान (विवेक) और प्रकाश (स्वच्छता) -- ये दो वृत्तियाँ पैदा
-होती हैं। तमोगुण इन दोनों ही वृत्तियोंका विरोधी है, इसलिये वह
-ज्ञान-(विवेक-) को ढककर मनुष्यको प्रमादमें लगाता है और प्रकाश-(इन्द्रियों
-और अन्तःकरणकी निर्मलता-) को ढककर मनुष्यको आलस्य एवं निद्रामें लगाता है,
-जिससे ज्ञानकी बातें कहने-सुनने, पढ़नेपर भी समझमें नहीं आतीं।  
+सत्त्वगुणसे ज्ञान (विवेक) और प्रकाश (स्वच्छता) -- ये दो वृत्तियाँ पैदा होती हैं। तमोगुण इन दोनों ही वृत्तियोंका विरोधी है, इसलिये वह ज्ञान-(विवेक-) को ढककर मनुष्यको प्रमादमें लगाता है और प्रकाश-(इन्द्रियों और अन्तःकरणकी निर्मलता-) को ढककर मनुष्यको आलस्य एवं निद्रामें लगाता है, जिससे ज्ञानकी बातें कहने-सुनने, पढ़नेपर भी समझमें नहीं आतीं।  
   
-***सम्बन्ध--***एक-एक गुण मनुष्यपर कैसे विजय करता है--इसको आगेके
-श्लोकमें बताते हैं।
+***सम्बन्ध--***एक-एक गुण मनुष्यपर कैसे विजय करता है--इसको आगेके श्लोकमें बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।14.9।। प्रस्तुत श्लोक पूर्व के तीन श्लोकों का सारांश है। गीता गुरु
-शिष्य संवाद के रूप में होने से जगद्गुरु भगवान् श्रीकृष्ण सामान्य बुद्धि
-के अपने शिष्य अर्जुन के कल्याण के इच्छुक होने के कारण विवेचित विषय का ही
-संक्षेप में निर्दश करते हैं; जिन्हें पहले हम विस्तारपूर्वक देख चुके
-हैं। ये गुण उपर्युक्त कार्य कब करते हैं इस पर कहते हैं
+॥14.9॥ प्रस्तुत श्लोक पूर्व के तीन श्लोकों का सारांश है। गीता गुरु शिष्य संवाद के रूप में होने से जगद्गुरु भगवान् श्रीकृष्ण सामान्य बुद्धि के अपने शिष्य अर्जुन के कल्याण के इच्छुक होने के कारण विवेचित विषय का ही संक्षेप में निर्दश करते हैं; जिन्हें पहले हम विस्तारपूर्वक देख चुके हैं। ये गुण उपर्युक्त कार्य कब करते हैं इस पर कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।14.9।। हे भारत ! सत्त्वगुण सुख में आसक्त कर देता है और रजोगुण कर्म
-में, किन्तु तमोगुण ज्ञान को आवृत्त करके जीव को प्रमाद से युक्त कर देता
-है।।
+॥14.9॥ हे भारत ! सत्त्वगुण सुख में आसक्त कर देता है और रजोगुण कर्म में, किन्तु तमोगुण ज्ञान को आवृत्त करके जीव को प्रमाद से युक्त कर देता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! सत्त्वगुण सुखमें लगाता है[४] और रजोगुण कर्ममें[५] तथा तमोगुण तो ज्ञानको ढककर प्रमादमें भी लगाता है[६]॥९॥  
+सम्बन्ध—सत्त्व आदि तीनों गुण जिस समय अपने-अपने कार्यमें जीवको नियुक्त करते हैं, उस समय वे ऐसा करनेमें किस प्रकार समर्थ होते हैं—यह बात अगले श्लोकमें बतलाते हैं—
+
+[४]:‘सुख’ शब्द यहाँ सात्त्विक सुखका वाचक है (गीता १८।३६, ३७) और सत्त्वगुणका जो इस मनुष्यको सांसारिक भोगों और चेष्टाओंसे तथा प्रमाद, आलस्य और निद्रासे हटाकर आत्मचिन्तन आदिके द्वारा सात्त्विक सुखसे संयुक्त कर देना है—यही उसको सुखमें लगाना है।
+
+[५]:‘कर्म’ शब्द यहाँ (इस लोक और परलोकके भोगरूप फल देनेवाले) शास्त्रविहित सकामकर्मोंका वाचक है। नाना प्रकारके भोगोंकी इच्छा उत्पन्न करके उनकी प्राप्तिके लिये उन कर्मोंमें मनुष्यको प्रवृत्त कर देना ही रजोगुणका मनुष्यको उन कर्मोंमें लगाना है।
+
+[६]:जब तमोगुण बढ़ता है, तब वह कभी तो मनुष्यकी कर्तव्य-अकर्तव्यका निर्णय करनेवाली विवेकशक्तिको नष्ट कर देता है और कभी अन्तःकरण और इन्द्रियोंकी चेतनाको नष्ट करके निद्राकी वृत्ति उत्पन्न कर देता है—यही उसका मनुष्यके ज्ञानको आच्छादित करना है और कर्तव्यपालनमें अवहेलना कराके व्यर्थ चेष्टाओंमें नियुक्त कर देना ‘प्रमाद’ में लगाना है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥14.9॥ सत्त्व सुख को जन्म देता है, रजो गुण कर्मों (कार्यों) को, हे भारत । लेकिन तम गुण ज्ञान को ढक कर प्रमाद (अज्ञानता, मुर्खता) को जन्म देता है ।
 </details>
 </details>
 

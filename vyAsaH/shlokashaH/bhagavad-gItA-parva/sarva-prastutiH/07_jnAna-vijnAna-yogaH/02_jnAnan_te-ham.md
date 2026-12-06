@@ -16,7 +16,7 @@ title = "02 ज्ञानन् तेऽहम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/07_jnAna-vijnAna-yogaH/02_jnAnan_te-ham.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 ज्ञानं तेऽहं सविज्ञानमिदं वक्ष्याम्यशेषतः।  
 यज्ज्ञात्वा नेह भूयोऽन्यज्ज्ञातव्यमवशिष्यते॥7.2॥
@@ -25,7 +25,7 @@ title = "02 ज्ञानन् तेऽहम्"
 <details><summary>मूलम् - अभिनवगुप्तः</summary>
 
 ज्ञानं तेऽहं सविज्ञानमिदं वक्ष्याम्यशेषतः।  
-यज्ज्ञात्वा न पुनः
+यज्ज्ञात्वा न पुनः  
 किञ्चिज्ज्ञातव्यमवशिष्यते॥7.2॥
 </details>
 </details>
@@ -40,6 +40,7 @@ title = "02 ज्ञानन् तेऽहम्"
 ॥7.2॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "**तच् छृणु**" इत्य् उक्तम् अर्थं पुनः सावधानत्वातिशय-सम्पादनाय,  
@@ -51,6 +52,7 @@ title = "02 ज्ञानन् तेऽहम्"
 **अहं ते** मद्-विषयम् **इदं ज्ञानं** विज्ञानेन सह **अशेषतो वक्ष्यामि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I will declare to you in full this knowledge having Me for its object, along with Vijnana or distinguishing knowledge.
@@ -60,6 +62,7 @@ I will declare to you in full this knowledge having Me for its object, along wit
 **विज्ञानं** हि विविक्ताकार-विषयं ज्ञानं;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Vijnana is that knowledge of God in which His nature is distinguished form all things.
@@ -83,6 +86,7 @@ Vijnana is that knowledge of God in which His nature is distinguished form all t
 तेन विविक्त-विषय-ज्ञानेन सह मत्-स्वरूप-विषय-ज्ञानं वक्ष्यामि।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I am distinguished from all things, animate and inanimate, as the only Being opposed to all that is evil and endowed with infinitely great manifestation of countless multiples of attributes of all kinds which are auspicious, unsurpassed and without limit. I will declare to you that knowledge which has My essence as its object.
@@ -99,6 +103,7 @@ I am distinguished from all things, animate and inanimate, as the only Being opp
 किं बहुना यज् ज्ञानं ज्ञात्वा मयि पुनर् अन्यज् ज्ञातव्यं नावशिष्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Why say much; I shall declare to you that knowledge knowing which nothing else remains to be known again in relation to Myself.
@@ -115,6 +120,7 @@ Why say much; I shall declare to you that knowledge knowing which nothing else r
 वक्ष्यमाणस्य ज्ञानस्य दुष्प्रापताम् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna declares that this knowledge, which will now be taught, is difficult to attain:
@@ -125,6 +131,16 @@ Sri Krsna declares that this knowledge, which will now be taught, is difficult t
 <details><summary>Govindacharya</summary>
 
 ‘That wisdom, with greater wisdom, I shall, in entirety, disclose to thee,—knowing which there shall remain naught else here to be known.’
+
+I shall exhaustively reveal to thee wisdom in general as well as greater wisdom, in all detail, concerning Me.
+
+Vijñāna=greater wisdom: is special or discriminating wisdom consisting in knowing Me as contradistinguished from all that is animate and inanimate,—inasmuch as I am the Opposite of evil,—inasmuch as I am the Master of Universal Estate, possessed as I am of the countless multitudes of Infinite Blessed Attributes. This is the greater or discriminating wisdom.
+
+Along with this, I shall reveal to thee jñāna, or wisdom concerning My (manifested or expressed) nature.
+
+Briefly, it is wisdom, knowing which there shall be no more of Me to be known.
+
+How difficult it is to arrive at the wisdom—which is going to be explained—is now mentioned:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -353,6 +369,15 @@ due to उभयलिङ्गत्व and उभयविभूतिवि�
 
 with all the attributes’.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I (Bhagavaan Sri-Krishna) will teach you completely, this knowledge (Jnaana), along with that special knowledge that makes it very distinguished (Vijnaana). Knowing this Jnaana and Vijnaana about Me, there will be nothing that remains to be known by you.
+
+(JNAANA: knowledge about the essential and determining attributes that must be known to realize what determines Sri-Krishna as Bhagavaan – the Swaruupa-Niruupaka-Dharma-s – the five determining characteristics that makes Bhagavaan Sri-Krishna (Sriman-Narayana), the Parama-Purusha: Sathyathva: no change in His natural & essential svaruupa & svabhaava; Jnaanathva: Self-Effulgence with knowledge of everything in all Universes; Ananthathva: free from limitations of space, time & form (their extensions); Aanandhathva: abode of unlimited Bliss (beyond grasp of mind & words); and Amalathva: only one without any imperfections (and no one else).
+
+VIJNAANA: Knowledge of Bhagavaan Sri-Krishna, that distinguishes Him from all other animate and inanimate objects - Chith and Achith – Souls and PrakRuthi – be they gods, humans, animals or trees or the elements. After knowing the essential nature of the Supreme Lord Sriman-Narayana, based on Swaruupa-Niruupaka-Dharmas like Sathyathva, Jnanathva, Ananthathva, Aanandhathva and Amalathva, the Niruupitha-Swaruupa- ViSeshaNas – the post determination attributes - like Dhaya, Vaatsalya, KaaruNya, SauSiilya, Audhaarya, MaaDhurya, Gaambhiirya, chaathurya, Saurya, Dhairya, Paraakrama, etc…, )
+</details>
 </details>
 
 </div>
@@ -362,142 +387,143 @@ with all the attributes’.
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥7.2॥ **ज्ञानं ते** तुभ्यम् **अहं सविज्ञानं** विज्ञान-सहितं स्वानुभव-युक्तम् **इदं वक्ष्यामि** कथयिष्यामि **अशेषतः** कात्स्न्र्येन।  
-तत् ज्ञानं विवक्षितं स्तौति श्रोतुः अभिमुखी-करणाय **यत् ज्ञात्वा**  
-यत् ज्ञानं ज्ञात्वा न **इह भूयः** पुनः अन्यत् **ज्ञातव्यं** पुरुषार्थ-साधनम् **अवशिष्यते** नावशिष्टं भवति।  
-इति मत्-तत्त्वज्ञो यः सः सर्वज्ञो भवतीत्यर्थः।  
-अतो विशिष्ट-फलत्वात् दुर्लभं ज्ञानम्॥  
-कथमित्युच्यते
-</details>
+॥7.2॥ **ज्ञानं ते** तुभ्यम् **अहं सविज्ञानं** विज्ञान-सहितं स्वानुभव-युक्तम् **इदं वक्ष्यामि** कथयिष्यामि **अशेषतः** कात्स्न्र्येन।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.2॥ **ज्ञानं ते** तुभ्यम् **अहं सविज्ञानं** विज्ञानसहितं स्वानुभवयुक्तम् **इदं वक्ष्यामि** कथयिष्यामि **अशेषतः** कात्स्न्र्येन। तत् ज्ञानं विवक्षितं स्तौति श्रोतुः अभिमुखीकरणाय **यत् ज्ञात्वा** यत् ज्ञानं ज्ञात्वा न **इह भूयः** पुनः अन्यत् **ज्ञातव्यं** पुरुषार्थसाधनम् **अवशिष्यते** नावशिष्टं भवति। इति मत्तत्त्वज्ञो यः सः सर्वज्ञो भवतीत्यर्थः। अतो विशिष्टफलत्वात् दुर्लभं ज्ञानम्॥ कथमित्युच्यते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.2 Aham, I; vaksyami, shall tell; te, you; asesatah, in detail, fully;
-of that (Knowledge) about Myself, which is idam, this; jnanam, Knowlege;
-which is savijnanam, combined with realization, associated with personal
-enlightenment; yat jnatva, after experiencing which Knowledge;
-avasisyate, there remains; na anyat, nothing else, anything that can be
-a means to human ends; jnatavyam, to be known; bhuyah, again; iha, here.
-(In this way) the Lord praises that Knowledge which is intended to be
-spoken, in order ot draw the attention of the hearer. Thus, 'he who
-knows Me in reality becomes omniscient.' This is the idea. Therefore
-Knowledge is difficult to attain because of its superexcellent result.
-How so; This is being answered:
+7.2 Aham, I; vaksyami, shall tell; te, you; asesatah, in detail, fully; of that (Knowledge) about Myself, which is idam, this; jnanam, Knowlege; which is savijnanam, combined with realization, associated with personal enlightenment; yat jnatva, after experiencing which Knowledge; avasisyate, there remains; na anyat, nothing else, anything that can be a means to human ends; jnatavyam, to be known; bhuyah, again; iha, here.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.2॥ वहीं यह अपने स्वरूपका ज्ञान मैं तुझे विज्ञानके सहित अर्थात् अपने
-अनुभवके सहित निःशेषतःसम्पूर्णतासे कहूँगा। श्रोताको सम्मुख अर्थात् सावधान
-करनेके लिये जिसका वर्णन करना है उस ज्ञानकी स्तुति करते हैं। जिस ज्ञानको
-जान लेनेपर फिर इस जगत्में पुरुषार्थका कोई साधन जानना शेष नहीं रहता
-अर्थात् जो मेरे तत्त्वको जाननेवाला है वह सर्वज्ञ हो जाता है। अतः यह
-ज्ञान अति उत्तम फलवाला होनेके कारण दुर्लभ है।
+॥7.2॥ वहीं यह अपने स्वरूपका ज्ञान मैं तुझे विज्ञानके सहित अर्थात् अपने अनुभवके सहित निःशेषतःसम्पूर्णतासे कहूँगा।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.2॥ ज्ञास्यसीत्युक्त्या परोक्ष-ज्ञान-शङ्कायां तन्-निवृत्त्य्-अर्थं
-तद् उक्ति-प्रकारम् एव विवृणोति **तच् चेति।** इदम् अपरोक्षं ज्ञानं चैतन्यम्।  
-तस्य
-सविज्ञानस्य प्रतिलम्भे किं स्याद् इत्याशङ्क्याह **यज्ज्ञात्वेति।** इदमा
-चैतन्यस्य परोक्षत्वं व्यावर्त्यते।  
-तद् एव सविज्ञानम् इति विशेषणेन स्फुटयति।
-अनवशेषेण तद् वेदन-फलोपन्यासेन श्रोतारं तच्छवण-प्रवणं करोति
-**तज्-ज्ञानम् इति।** एक-विज्ञानेन
-सर्व-विज्ञान-श्रुतिमाश्रित्योत्तरार्ध-तात्पर्यम् आह **यज्ज्ञात्वेति।**
-भगवत्-तत्त्व-ज्ञानस्य विशिष्ट-फलत्वम् उक्त्वा फलितम् आह **अत इति।**
+॥7.2॥ ज्ञास्यसीत्युक्त्या परोक्ष-ज्ञान-शङ्कायां तन्-निवृत्त्य्-अर्थं तद् उक्ति-प्रकारम् एव विवृणोति **तच् चेति।** इदम् अपरोक्षं ज्ञानं चैतन्यम्। तस्य सविज्ञानस्य प्रतिलम्भे किं स्याद् इत्याशङ्क्याह **यज्ज्ञात्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विक्ञाऩत्तुडऩ् कूडिय अदावदु स्वानुबवत्तुडऩ् कूडिय ञाऩत्तै मिच्चमिल्लामल् मुऴुमैयाग उऩक्कु नाऩ् कूऱुगिऱेऩ्।
+
+</details>
+
+</details>
+
+  
+तत् ज्ञानं विवक्षितं स्तौति श्रोतुः अभिमुखी-करणाय **यत् ज्ञात्वा**  
+यत् ज्ञानं ज्ञात्वा न **इह भूयः** पुनः अन्यत् **ज्ञातव्यं** पुरुषार्थ-साधनम् **अवशिष्यते** नावशिष्टं भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(In this way) the Lord praises that Knowledge which is intended to be spoken, in order ot draw the attention of the hearer.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+श्रोताको सम्मुख अर्थात् सावधान करनेके लिये जिसका वर्णन करना है उस ज्ञानकी स्तुति करते हैं। जिस ज्ञानको जान लेनेपर फिर इस जगत्में पुरुषार्थका कोई साधन जानना शेष नहीं रहता अर्थात् जो मेरे तत्त्वको जाननेवाला है वह सर्वज्ञ हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इदमा चैतन्यस्य परोक्षत्वं व्यावर्त्यते। तद् एव सविज्ञानम् इति विशेषणेन स्फुटयति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+केट्पवऩ् (सिरवणम् सॆय्बवऩै) अदिल् ञाऩत्तिल् नऩ्ऱाग ईडुबडुत्तुवदऱ्काग विळक्कप्पट्ट (उबदेसिक्कप्पट्ट) ञाऩत्तैप् पुगऴ्गिऱार्।
+
+ऎन्द ञाऩत्तै अऱिन्ददाल् मऱुबडियुम् इङ्गु अऱिय वेण्डिय पुरुषार्त्त सादऩम् मिच्चमाय् इल्लैयो ऎऩ्ऱु पुगऴ्गिऱार्। ऎवऩ् ऎऩ्ऩुडैय तत्तुवत्तै मुऴुमैयाग अऱिन्द वऩो अवऩ् सर्वक्ञऩ् ऎऩ्ऱु पॊरुळ्। आगैयाल् ञाऩमाऩदु उत्तमबलऩै उडैयदाल् अडैवदु मिक्क कडिऩम्।
+
+</details>
+
+</details>
+
+  
+इति मत्-तत्त्वज्ञो यः सः सर्वज्ञो भवतीत्यर्थः।   
+अतो विशिष्ट-फलत्वात् दुर्लभं ज्ञानम्॥   
+कथमित्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, 'he who knows Me in reality becomes omniscient.' This is the idea. Therefore Knowledge is difficult to attain because of its superexcellent result. How so; This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः यह ज्ञान अति उत्तम फलवाला होनेके कारण दुर्लभ है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनवशेषेण तद् वेदन-फलोपन्यासेन श्रोतारं तच्छवण-प्रवणं करोति **तज्-ज्ञानम् इति।** एक-विज्ञानेन सर्व-विज्ञान-श्रुतिमाश्रित्योत्तरार्ध-तात्पर्यम् आह **यज्ज्ञात्वेति।** भगवत्-तत्त्व-ज्ञानस्य विशिष्ट-फलत्वम् उक्त्वा फलितम् आह **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पडि ऎऩ्बदैक् कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥7.2॥ एतद् एवाह **ज्ञानम् इति।** ज्ञानं शुद्ध-प्रज्ञान-घनं ब्रह्म-सत्यं
-ज्ञानम् अनन्तं ब्रह्म-विज्ञानम् आनन्दं ब्रह्म इति श्रुतेः।  
-ते तुभ्यम् अहं
-वक्ष्यामि।  
+॥7.2॥ एतद् एवाह **ज्ञानम् इति।** ज्ञानं शुद्ध-प्रज्ञान-घनं ब्रह्म-सत्यं ज्ञानम् अनन्तं ब्रह्म-विज्ञानम् आनन्दं ब्रह्म इति श्रुतेः।  
+ते तुभ्यम् अहं वक्ष्यामि।  
 अशेषतः साधन-कलापसहितम्।  
-किं वचन-मात्रजेन परोक्ष-ज्ञानेन शब्दस्य
-स्व-विषये परोक्ष-ज्ञान-जनकत्व-नियमादित्याशङ्क्याह सविज्ञानम् अनुभव-सहितम्।
-दशमस्त्वमसीत्यादौ शब्दाद् अप्य् अपरोक्ष-ज्ञानोत्पत्ति-दर्शनात्कस्मिन्नु भगवो
-विज्ञाते सर्वम् इदं विज्ञातम् इत्य् एक-विज्ञानात् सर्व-विज्ञान-प्रतिज्ञां
-श्रौतीम् एव वर्णयति **यज्ज्ञात्वेति।** जगत्-कारणाधिष्ठानस्य ज्ञान-रूपस्य
-ब्रह्मणो ज्ञाने संशयोच्छेदात् सर्वस्यात्म-मात्रत्वेन ज्ञात-व्यानवशेषो युक्त
-इत्य् अर्थः।
+किं वचन-मात्रजेन परोक्ष-ज्ञानेन शब्दस्य स्व-विषये परोक्ष-ज्ञान-जनकत्व-नियमादित्याशङ्क्याह सविज्ञानम् अनुभव-सहितम्। दशमस्त्वमसीत्यादौ शब्दाद् अप्य् अपरोक्ष-ज्ञानोत्पत्ति-दर्शनात्कस्मिन्नु भगवो विज्ञाते सर्वम् इदं विज्ञातम् इत्य् एक-विज्ञानात् सर्व-विज्ञान-प्रतिज्ञां श्रौतीम् एव वर्णयति **यज्ज्ञात्वेति।** जगत्-कारणाधिष्ठानस्य ज्ञान-रूपस्य ब्रह्मणो ज्ञाने संशयोच्छेदात् सर्वस्यात्म-मात्रत्वेन ज्ञात-व्यानवशेषो युक्त इत्य् अर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥7.2॥ ज्ञास्यसीत्युक्तं तत्र ज्ञां स्तौति ज्ञानम् इति।  
-अत्र भाष्ये तच् च
-मद्विषयं ज्ञानं ते तुभ्यम् अहं सविज्ञानं विज्ञान-सहितं स्वानुभवेन
-संयुक्तम् इदं वक्ष्यामि कथयिष्याम्य् अशेषतः कात्स्त्रर्येन।  
-तज्-ज्ञानं
-विवक्षितं स्तोति श्रोतुर् अभिमुखी-करणाय।  
-यज् ज्ञात्वा यज्ज्ञानं ज्ञात्वा नेह
-भूयः पुनर्ज्ञातव्यं पुरुषार्थ-साधनम् अवशिष्यते  
-नावशेषो भवतीति मत्तत्त्वशो यः
-स सर्वज्ञो भवतीत्यर्थ इति।  
-अस्मिन्भाष्ये ज्ञास्यसीत्युक्त्या
-परोक्ष-ज्ञान-शङ्क्यां तन्-निवृत्त्य्-अर्थं  
-तद् उक्ति-प्रकारम् एव विवृणोति तच् चेति।
-इदम् अपरोक्ष-ज्ञानं चैतन्यम्।  
-तस्य सविज्ञानस्य प्रतिलम्मे किं
-स्याद् इत्याशङ्क्याह यज्ज्ञातक्वेति।  
-इदमा चैतन्यस्य परोक्षत्वं
-व्यावर्त्यते तद् एव सविज्ञानम् इति विशेषणेन स्फुटयत इति तद्दीकाकृतः।  
-तद् एवाह
-ज्ञाममति।  
-ज्ञानं शुद्ध-प्रधानं-शुद्ध-प्रज्ञान-घनं ब्रह्म-सत्यं ज्ञानम् अनन्तं
-ब्रह्म-विज्ञानम् आनन्दं ब्रह्म इति श्रुतं ते तुभ्यम् अहं वक्ष्यामि।  
-अशेषतः
-साधन-कलाप-सहितं किं वचन-मात्रजेन  
-परोक्ष-ज्ञानेन शब्दस्य स्व-विषये
-परोक्ष-ज्ञान-जनकत्वानियमादित्याशङ्क्याह।  
-सविज्ञानम् अनुभव-सहितं
-दशमस्त्वमसीत्यादौ शब्दाद् अप्य् अपरोक्ष-ज्ञानोत्पत्ति-दर्शनादित्यन्ये।  
-वस्तुस् तु
-तच् च मद्-विषयं ज्ञानम् इति भाष्याद् भाष्य-कृताम् अयम् अर्थो नाभिप्रेतोः।
-सविज्ञानम् इति मूलान् मूलानुगुणो ऽपि न भवति।  
-त्मान्मूलतद्-भाष्यानुरोधेन
-ज्ञानं शास्त्र-जन्यं विज्ञानम् अनुभव इति व्याख्येयम्।  
-यज्ज्ञोत्वेत्य् अस्य
-तु यज्ज्ञात्वा न पुनर्मोहम् एवं यास्यसि पाण्डव इति श्लोक-स्थ-भाष्यानुसारेण
-मद्-विषयं ज्ञानं शास्त्र-जन्यं सविज्ञानं लब्ध्वेत्य् अर्थं इत्य् अविरोधः।
-मद्-विषयस्य ज्ञानस्य सकलाधिष्ठान-विषयत्वात्।  
-अन्यज् ज्ञातव्यं
-नावशिष्यतेयेनाश्रुतं श्रुतं भवति इत्यादि-श्रुतिर् इति भावः।  
-यत्त्विदं
-मद्-विषयं विज्ञानेन सहितमपरोक्षम् एव ज्ञानं शास्त्र-जन्यं ते तुम्यम् अहं
-वक्ष्यामि जज्-ज्ञानं नित्य-चैतन्य-रुपं ज्ञात्वा
-वेदान्त-जन्यम् अनो-वृत्ति-विषयी-कृत्येति।  
-तत्र यज-ज्ञानमित्याद्य्-उपेक्ष्यं
-यच् छब्दस्य प्रस्तुत-परामर्शकत्वेन सविज्ञानस्य ज्ञानस्य यदा परामृष्टस्य
-चैतन्यरुपार्थकत्वायोगात्।
+अत्र भाष्ये तच् च मद्विषयं ज्ञानं ते तुभ्यम् अहं सविज्ञानं विज्ञान-सहितं स्वानुभवेन संयुक्तम् इदं वक्ष्यामि कथयिष्याम्य् अशेषतः कात्स्त्रर्येन।  
+तज्-ज्ञानं विवक्षितं स्तोति श्रोतुर् अभिमुखी-करणाय।  
+यज् ज्ञात्वा यज्ज्ञानं ज्ञात्वा नेह भूयः पुनर्ज्ञातव्यं पुरुषार्थ-साधनम् अवशिष्यते  
+नावशेषो भवतीति मत्तत्त्वशो यः स सर्वज्ञो भवतीत्यर्थ इति।  
+अस्मिन्भाष्ये ज्ञास्यसीत्युक्त्या परोक्ष-ज्ञान-शङ्क्यां तन्-निवृत्त्य्-अर्थं  
+तद् उक्ति-प्रकारम् एव विवृणोति तच् चेति। इदम् अपरोक्ष-ज्ञानं चैतन्यम्।  
+तस्य सविज्ञानस्य प्रतिलम्मे किं स्याद् इत्याशङ्क्याह यज्ज्ञातक्वेति।  
+इदमा चैतन्यस्य परोक्षत्वं व्यावर्त्यते तद् एव सविज्ञानम् इति विशेषणेन स्फुटयत इति तद्दीकाकृतः।  
+तद् एवाह ज्ञाममति।  
+ज्ञानं शुद्ध-प्रधानं-शुद्ध-प्रज्ञान-घनं ब्रह्म-सत्यं ज्ञानम् अनन्तं ब्रह्म-विज्ञानम् आनन्दं ब्रह्म इति श्रुतं ते तुभ्यम् अहं वक्ष्यामि।  
+अशेषतः साधन-कलाप-सहितं किं वचन-मात्रजेन  
+परोक्ष-ज्ञानेन शब्दस्य स्व-विषये परोक्ष-ज्ञान-जनकत्वानियमादित्याशङ्क्याह।  
+सविज्ञानम् अनुभव-सहितं दशमस्त्वमसीत्यादौ शब्दाद् अप्य् अपरोक्ष-ज्ञानोत्पत्ति-दर्शनादित्यन्ये।  
+वस्तुस् तु तच् च मद्-विषयं ज्ञानम् इति भाष्याद् भाष्य-कृताम् अयम् अर्थो नाभिप्रेतोः। सविज्ञानम् इति मूलान् मूलानुगुणो ऽपि न भवति।  
+त्मान्मूलतद्-भाष्यानुरोधेन ज्ञानं शास्त्र-जन्यं विज्ञानम् अनुभव इति व्याख्येयम्।  
+यज्ज्ञोत्वेत्य् अस्य तु यज्ज्ञात्वा न पुनर्मोहम् एवं यास्यसि पाण्डव इति श्लोक-स्थ-भाष्यानुसारेण मद्-विषयं ज्ञानं शास्त्र-जन्यं सविज्ञानं लब्ध्वेत्य् अर्थं इत्य् अविरोधः। मद्-विषयस्य ज्ञानस्य सकलाधिष्ठान-विषयत्वात्।  
+अन्यज् ज्ञातव्यं नावशिष्यतेयेनाश्रुतं श्रुतं भवति इत्यादि-श्रुतिर् इति भावः।  
+यत्त्विदं मद्-विषयं विज्ञानेन सहितमपरोक्षम् एव ज्ञानं शास्त्र-जन्यं ते तुम्यम् अहं वक्ष्यामि जज्-ज्ञानं नित्य-चैतन्य-रुपं ज्ञात्वा वेदान्त-जन्यम् अनो-वृत्ति-विषयी-कृत्येति।  
+तत्र यज-ज्ञानमित्याद्य्-उपेक्ष्यं यच् छब्दस्य प्रस्तुत-परामर्शकत्वेन सविज्ञानस्य ज्ञानस्य यदा परामृष्टस्य चैतन्यरुपार्थकत्वायोगात्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥7.2॥ ज्ञास्यसीत्युक्ते परोक्षम् एव तज्-ज्ञानं स्याद् इति शङ्कां
-व्यावर्तयन् स्तौति श्रोतुर् आभिमुख्याय  
-इदं मद्-विषयं स्वतो ऽपरोक्षज्ञानम्
-असंभावनादि-प्रतिबन्धेन फलम् अजनयत् परोक्षमित्य् उपचर्यते।  
-असंभावानादि-निरासे तु
-विचार-परिपाकान्ते तेनैव प्रमाणेन जनितं ज्ञानं प्रतिबन्धाभावात् फलं
-जनयद् अपरोक्षमित्युच्यते।  
-विचार-परिपाक-निष्पन्नत्वाच् च तद् एव विज्ञानं तेन
-विज्ञानेन सहितम् इदम् अपरोक्षम् एव ज्ञानं शास्त्र-जन्यं ते तुभ्यम् अहं परमाप्तो
-वक्ष्याम्य् अशेषतः साधन-फलादि-सहितत्वेन निरवशेषं कथयिष्यामि।
-श्रौतीम् एक-विज्ञानेन सर्व-विज्ञान-प्रतिज्ञामनुसरन्नाह यज्-ज्ञानं
-नित्य-चैतन्य-रूपं ज्ञात्वा वेदान्त-जन्यम् अनो-वृत्ति-विषयी-कृत्येह व्यवहार-भूमौ
-भूयः पुनर् अपि अन्यत् किंचिद् अपि ज्ञातव्यं नाव शिष्यते।
-सर्वाधिष्ठान–सन्मात्र-ज्ञानेन कल्पितानां सर्वेषां बाधे
-सन्मात्र-परिशेषात् तन्-मात्र-ज्ञानेनैव त्वं कृतार्थो भविष्यसीत्यभिप्रायः।
+॥7.2॥ ज्ञास्यसीत्युक्ते परोक्षम् एव तज्-ज्ञानं स्याद् इति शङ्कां व्यावर्तयन् स्तौति श्रोतुर् आभिमुख्याय  
+इदं मद्-विषयं स्वतो ऽपरोक्षज्ञानम् असंभावनादि-प्रतिबन्धेन फलम् अजनयत् परोक्षमित्य् उपचर्यते।  
+असंभावानादि-निरासे तु विचार-परिपाकान्ते तेनैव प्रमाणेन जनितं ज्ञानं प्रतिबन्धाभावात् फलं जनयद् अपरोक्षमित्युच्यते।  
+विचार-परिपाक-निष्पन्नत्वाच् च तद् एव विज्ञानं तेन विज्ञानेन सहितम् इदम् अपरोक्षम् एव ज्ञानं शास्त्र-जन्यं ते तुभ्यम् अहं परमाप्तो वक्ष्याम्य् अशेषतः साधन-फलादि-सहितत्वेन निरवशेषं कथयिष्यामि। श्रौतीम् एक-विज्ञानेन सर्व-विज्ञान-प्रतिज्ञामनुसरन्नाह यज्-ज्ञानं नित्य-चैतन्य-रूपं ज्ञात्वा वेदान्त-जन्यम् अनो-वृत्ति-विषयी-कृत्येह व्यवहार-भूमौ भूयः पुनर् अपि अन्यत् किंचिद् अपि ज्ञातव्यं नाव शिष्यते। सर्वाधिष्ठान–सन्मात्र-ज्ञानेन कल्पितानां सर्वेषां बाधे सन्मात्र-परिशेषात् तन्-मात्र-ज्ञानेनैव त्वं कृतार्थो भविष्यसीत्यभिप्रायः।
 </details>
 
 <details><summary>रामरायः - २</summary>
@@ -617,6 +643,10 @@ How so; This is being answered:
 <details><summary>Mahadeva Sastri</summary>
 
 I shall fully teach thee this knowledge combined with experience, which being known, nothing more besides here remains to be known.
+
+And this knowledge concerning Me, as borne out by My own experience, I shall relate to thee in full.—In the latter portion of the verse the Lord extols the knowledge which is going to be taught, with a view to prepare the hearer to follow it.—Nothing more; no other means to a human end. He who knows Me in truth becomes omniscient. Thus the knowledge is productive of great results and is therefore very hard to obtain.
+
+How?—Listen:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -652,6 +682,21 @@ I shall fully teach thee this knowledge combined with experience, which being kn
 श्रुत्य्-आचार्य-मुखतो यथाविधि ज्ञातं ज्ञानम्, तद् एव पुनर् अनुभवारूढं विज्ञानम्, तत्-सहितम् इदं तत्-पद-लक्ष्य-गोचरं मत्-स्वरूप-ज्ञानं ते तुभ्यं वक्ष्यामि ।  
 त्वद्-विषयक-ज्ञानं किमतिदुर्लभम् इति तत्राह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम् श्रोतुरभिमुखीकरणाय विवक्षितं तज्ज्ञानं स्तौति— ज्ञानमिति । व्याख्या अहं वासुदेवः कृष्णः इदं पूर्वश्लोकनिर्दिष्टम्, स्वविषयकं ज्ञानम् शास्त्रजन्यम्, सविज्ञानम् स्वानुभवसहितम् । ते तुभ्यम् । अशेषतः
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ऽ सविज्ञानमपरोक्षानुभवसहितम् इदं ज्ञानं शास्त्रसिद्धं ते तुभ्यमशेषतः साकल्येन अहं वक्ष्यामि, यज्ज्ञानं ज्ञात्वा स्थितस्य इह भूयः पुनः अन्यज्ज्ञातव्यं किमपि नावशिष्यते, ऽसर्वमिदं विज्ञातं भवतिऽ इति ब्रह्मस्वरूपाभिज्ञस्य सर्वज्ञतया ज्ञातव्यार्थाभावात्तत एव कृतार्थो भविष्यतीति भावः ।  
+न केवलं विशिष्टफलकत्वादेव ज्ञानस्य माहात्म्यम्, किं त्वतिदुर्लभत्वादपीत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+श्रीः । यद्योगजन्यं विज्ञानं स्फोटयन् करुणानिधिः।कृतार्थं कृतवान् भक्तं स कृष्णः शरणं मम ।
 </details>
 </details>
 
@@ -667,16 +712,48 @@ I shall fully teach thee this knowledge combined with experience, which being kn
 
 <details><summary>जयतीर्थः</summary>
 
-॥7.2॥ ननु ज्ञानं वक्ष्यते न तूक्तं तत्कथमिदं इति परामर्श इत्यत आह
-**इदमि**ति। मामिति स्वस्य प्रकृतत्वात् तत्सम्बन्धित्वेन ज्ञानमपि
-प्रकृतमिति भावः। सविज्ञानं स्वानुभवसंयुक्तं (शां.भा.) इत्येतदपाकर्तुं
-विज्ञानपदार्थमाह **विज्ञानमि**ति। अस्यैव वक्ष्यमाणत्वादपरस्य तदभावादिति
-भावः।
+॥7.2॥ ननु ज्ञानं वक्ष्यते न तूक्तं तत्कथमिदं इति परामर्श इत्यत आह **इदमि**ति। मामिति स्वस्य प्रकृतत्वात् तत्सम्बन्धित्वेन ज्ञानमपि प्रकृतमिति भावः। सविज्ञानं स्वानुभवसंयुक्तं (शां.भा.) इत्येतदपाकर्तुं विज्ञानपदार्थमाह **विज्ञानमि**ति। अस्यैव वक्ष्यमाणत्वादपरस्य तदभावादिति भावः।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 This Gnana with Vignana I shall describe to thee leaving nothing to remain; having known which there remains nothing else here to be again known.
+
+V. Gnana, Vignana. These terms are used in the sense of that which is the object of Gnana or knowledge, that which is the object of Vignana or superior knowledge. This: which relates to Me. The first half means: I shall give you an outline as well as a detailed knowledge of My glory. Leaving....remain: Omitting nothing which Arjuna ought to know. The latter half extols the knowledge which is to be imparted. (2)
+
+A. It has been said that there is nothing else to be known. But the pursuit of the knowledge that has been promised cannot enlist supreme attention, if it were easy to gain. So the Lord says how difficult it is to acquire:
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ स्वानुभवेति ॥ ‘विज्ञानसहितं ज्ञानम्’ इत्यत्र विज्ञानशब्देन ज्ञानज्ञानरूपानुव्यवसायाख्यं स्वानुभवं गृहीत्वा ‘स्वानुभवसंयुक्तं स्वानुभवव्यवसायसंहितमिदं ज्ञानम्’ इति व्याख्यानमित्यर्थः । अन्ये तु ‘स्वानुभवसंयुक्तं कृष्णानुभवसिद्धम्’ इत्यर्थ इत्याहुः । अपरस्येति ॥ उत्तरत्र स्वानुभवस्याकथनादित्यर्थः ॥ २ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘मद्विषयम्’ इति भाष्यभावोद्घाटनेन कृतचोद्यं परिहरति– मामितीति ॥ ‘असंशयं समग्रं माम्’ इत्यस्मच्छब्देन भगवतः प्रकृतत्वात्, सम्बन्धित्वेन भगव-न्माहात्म्यमपि प्रकृतमिति इदंशब्दस्य तत्परामर्शित्वं युक्तमित्यर्थः । अनेन ‘मदीयमाहात्म्यविषयकं ज्ञानं तवोत्पादयिष्यामि’ इति भाष्यार्थ इत्युक्तं भवति । ‘सविज्ञानं विशेषमाहात्म्यविषयकज्ञानेन सहितमनुभवसंयुक्तम्’ इति सङ्करभाष्यं साभिप्रायमनुवदति– स्वानुभवसंयुक्तमित्येतदिति । अस्यैवेति ॥ विशेषज्ञानपदोक्तस्य स्वयोग्यस्य माहात्म्यविशेषस्य ‘रसोऽहमप्सु कौन्तेय’ इत्यादिना वक्ष्यमाणत्वात् ॥ अपरस्य स्वानुभवस्य तदभावाद् वक्ष्यमाणत्वाभावाद् भाष्यकारीयमेव व्याख्यानं युक्तमित्यर्थः ॥ २ ॥
+
+**गीताक्षरार्थस्तु-** ‘श्रवणनिष्ठे वचनाधीने’ इत्यत उक्तम्– ज्ञानं तेऽहमिति ॥ अत्र ज्ञान-विज्ञानशब्दौ ज्ञातव्यविज्ञातव्यभगवन्माहात्म्यपरौ । इदं ‘माम्’ इति प्रकृतत्वान् मद्विषयं मम सम्बन्धि ज्ञानं सामान्यतो ज्ञातव्यं माहात्म्यं सविज्ञानं विशेषतो ज्ञातव्यमाहात्म्येन सहितं वक्ष्यामि । ‘अशेषतः’ इत्यस्य यावदर्जुनयोग्यं तन्मध्ये शेषमकृत्वेत्यर्थः । तन्माहात्म्यं ज्ञात्वा अनुसन्दधतः भूयोऽन्यज् ज्ञातव्यम् अनुसन्धातव्यं नावशिष्यते । यज्ज्ञात्वा ज्ञातव्यमन्यन् नावशिष्यत इत्यत्र च ज्ञानक्रियापेक्षया क्त्वाप्रत्यय इति वा ॥ २ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ वक्ष्यमाणत्वादिति ॥ ‘स्वयमेवाऽत्मनाऽऽत्मानं वेत्थ त्वं पुरुषोत्तम’ (१०.१५) इति दशमे वक्ष्यमाणत्वादित्यर्थः ॥ २ ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+‘मां यथा ज्ञास्यसि’ इति प्रस्तुतत्वाद् भगवद्विषय-ज्ञानस्येदन्तया निर्देश इति भावेनाह– इदमिति । ‘रसोऽहम्’ इत्यादिवक्ष्यमाणानन्त-विशेषान् विज्ञानपदोद्दिष्टान् भगवत्यसहमानेन मायिनाऽऽच्छादितं ‘सविज्ञान’पदं ‘सविज्ञानं स्वानुभवसंयुक्तम्’ इति । तत् पुनः प्रकाशयति– विज्ञानमिति ॥ २ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+‘असंशयम्’ इतिवत् तव मोक्षार्थं समग्रं यथा भवति तथेत्यर्थः । ज्ञानस्यापुरोवर्तित्वात् कथम् ‘इदम्’ इति परामर्श इत्यत आह– इदमिति । ‘विज्ञान’पदेनात्र नापरोक्षज्ञानमिति भावेनाह– विज्ञानमिति ॥ २ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+इदम् अनन्तसद्गुणविशिष्टं मज्ज्ञानं स्वतः परोक्षस्यापि मम प्रसादादिनाऽपरोक्षं ज्ञानम् , विज्ञानेन = विविक्ततया विशेषज्ञानेन सहितं निखिलहेयशून्यतयाऽनवधिकासाङ्ख्येयकल्याणगुणानन्तमहाविभूतितया जीवाज्जडाच्च यथाऽहं विविक्तः, तेन विविक्तज्ञानेन सह मत्स्वरूपज्ञानं¹ साधनफलादिसाहित्येन निरवशेषं कथयिष्यामीत्यर्थः। यज्ज्ञात्वा प्राप्य मयि पुनरपि ज्ञातव्यं नावशिष्यते स्वयोग्याशेषगुणानामपरोक्षस्य जातत्वादिति भावः। परोक्षस्य सर्वेन्द्रियप्रवर्तकस्येन्द्रियैः स्प्रष्टुमयोग्यस्वरूपस्यापरोक्षरूपं ज्ञानं मत्प्रसादं विना केवलं पुरुषानुष्ठितश्रवणादिभिर्दुर्लभमित्यभिप्रायेणाह - मनुष्याणामिति॥
 </details>
 </details>
 
@@ -722,22 +799,12 @@ This Gnana with Vignana I shall describe to thee leaving nothing to remain; havi
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥7.2॥ वक्ष्यमाणं स्तौति ज्ञानमिति। माहात्म्यविषयकं ज्ञानं विज्ञानं
-विविधतया चिदचिद्रूपतया च तत्तद्विभूतिधर्मरूपतयाऽवान्तरविशेषैश्च
-यथार्थज्ञानं तेन सहितं अशेषतो वक्ष्यामि। यद्याथात्म्यं ज्ञात्वा
-भूयोऽन्यज्ज्ञातव्यमविशष्टं न भवति।
+॥7.2॥ वक्ष्यमाणं स्तौति ज्ञानमिति। माहात्म्यविषयकं ज्ञानं विज्ञानं विविधतया चिदचिद्रूपतया च तत्तद्विभूतिधर्मरूपतयाऽवान्तरविशेषैश्च यथार्थज्ञानं तेन सहितं अशेषतो वक्ष्यामि। यद्याथात्म्यं ज्ञात्वा भूयोऽन्यज्ज्ञातव्यमविशष्टं न भवति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥7.2॥ ननु योगस्वरूपनिरूपणे पूर्वमपि स्वरूपज्ञानमुक्तमेव पुनरेतज्ज्ञानं
-किंरूपं इत्याशङ्क्याह ज्ञानं तेऽहमिति। अहं पुरुषोत्तमः ते तव त्वदर्थं
-ज्ञानं शास्त्रोक्तप्रकारेण मत्स्वरूपविषयं अशेषतः सम्पूर्णं लीलादिसहितं
-वक्ष्यामि। कीदृशं तत् सविज्ञानं स्वरूपानुभवसहितम्। अनुभवस्वरूपमेवाह
-इदमिति अनुभूयमानस्वस्वस्पात्मकम्। एतज्ज्ञानान्तरं पुनरन्यज्ज्ञेयं
-नास्तीत्याह यदिति। यत् स्वस्वरूपानुभवसहितं स्वस्वरूपं ज्ञात्वा इह
-अस्मिन् मद्भक्तिमार्गे भरतखण्डे अस्मिन्मनुष्यजन्मनि वा ज्ञातव्यं न
-अवशिष्यते। एतज्ज्ञानेनैव दास्यानुभवो भवतीत्यर्थः।
+॥7.2॥ ननु योगस्वरूपनिरूपणे पूर्वमपि स्वरूपज्ञानमुक्तमेव पुनरेतज्ज्ञानं किंरूपं इत्याशङ्क्याह ज्ञानं तेऽहमिति। अहं पुरुषोत्तमः ते तव त्वदर्थं ज्ञानं शास्त्रोक्तप्रकारेण मत्स्वरूपविषयं अशेषतः सम्पूर्णं लीलादिसहितं वक्ष्यामि। कीदृशं तत् सविज्ञानं स्वरूपानुभवसहितम्। अनुभवस्वरूपमेवाह इदमिति अनुभूयमानस्वस्वस्पात्मकम्। एतज्ज्ञानान्तरं पुनरन्यज्ज्ञेयं नास्तीत्याह यदिति। यत् स्वस्वरूपानुभवसहितं स्वस्वरूपं ज्ञात्वा इह अस्मिन् मद्भक्तिमार्गे भरतखण्डे अस्मिन्मनुष्यजन्मनि वा ज्ञातव्यं न अवशिष्यते। एतज्ज्ञानेनैव दास्यानुभवो भवतीत्यर्थः।
 </details>
 </details>
 
@@ -747,10 +814,117 @@ This Gnana with Vignana I shall describe to thee leaving nothing to remain; havi
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥7.2॥ वक्ष्यमाणं स्तौति **ज्ञानमिति।** ज्ञानं शास्त्रीयं
-विज्ञानमनुभवस्तत्सहितम्। इदं मद्विषयम्। अशेषतः साकल्येन वक्ष्यामि।
-यज्ज्ञात्वेह श्रेयोमार्गे वर्तमानस्य पुनरन्यज्ज्ञातव्यमवशिष्टं न भवति।
-तेनैव कृतार्थो भवतीत्यर्थः।
+॥7.2॥ वक्ष्यमाणं स्तौति **ज्ञानमिति।** ज्ञानं शास्त्रीयं विज्ञानमनुभवस्तत्सहितम्। इदं मद्विषयम्। अशेषतः साकल्येन वक्ष्यामि। यज्ज्ञात्वेह श्रेयोमार्गे वर्तमानस्य पुनरन्यज्ज्ञातव्यमवशिष्टं न भवति। तेनैव कृतार्थो भवतीत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/07_jnAna-vijnAna-yogaH/02_jnAnan_te-ham.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तत्र मद्-भक्तेर् आसक्ति-भूमिकातः पूर्वम् अपि मे ज्ञानम् ऐश्वर्य-मयं भवेत् । तद्-उत्तरं विज्ञानं माधुर्यानुभव-मयं भवेत् । तद्-उभयम् अपि त्वं शृण्व् इत्य् आह ज्ञानम् इति । अन्यज् ज्ञातव्यं नाविशिष्यते इति मन्-निर्विशेष-ब्रह्म-ज्ञान-विज्ञाने ऽप्य् एतद्-अन्तर्भूत एवेत्य् अर्थः ॥२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+वक्ष्यमाणं ज्ञानं स्तौति ज्ञानम् इति । इदं चिद्-अचिच्-छक्तिमत्-स्वरूप-विषयकं ज्ञानं । तच् च स-विज्ञानम् वक्ष्यामि । तच्-छक्ति-द्वय-विविक्त-स्वरूप-विषयकं ज्ञानं विज्ञानं तेन सहितं ते तुभ्यं प्रपन्नायाशेषतः सामग्र्येणोपदेक्ष्यामीत्य् अर्थः । यत् स्वरूपं सर्व-कारणं यच् च ध्येयं तद् उभय-विषयकं ज्ञानम् अत्र वक्तुं प्रतिज्ञातं यज् ज्ञानं ज्ञात्वेह श्रेयो-वर्त्मनि निविष्टस्य जिज्ञासोस् तवान्यज् ज्ञातव्यं नावशिष्यते । सर्वस्य तद्-अन्तर्भावात् ॥२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/07_jnAna-vijnAna-yogaH/02_jnAnan_te-ham.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तदेव ज्ञानं श्रोतारमभिमुखीकरणाय स्तौति-ज्ञानमिति । इदं ज्ञानं शास्त्रीयं सविज्ञानं विज्ञानं स्वानुभवस्तत्सहितमशेषतस्ते तुभ्यमहं वक्ष्यामि । नहीदं साकाङ्क्षमित्याह-यज्ज्ञानं ज्ञात्वा इह श्रेयोमार्गे स्थितस्य मुमुक्षोर्ज्ञातव्यं नावशिष्यते, ज्ञातव्यान्तरनिरपेक्षमित्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(ज्ञानं ते ऽहं सविज्ञानम् इदं वक्ष्याम्य् अशेषतः । यज् ज्ञात्वा न पुनर् अन्यज् ज्ञातव्यम् अवशिष्यते ॥ )
+
+ज्ञानम् इति । ज्ञानम् ईश्वरस्वरूपबोधनम् । तद्विज्ञानसहितं वक्ष्यामि । विशेषज्ञानम् --- सो ऽहम् --- इत्यादि । इदम् इति पूर्वोक्तं परामृश्यते । वक्ष्यामि । कार्त्स्येन । यज् ज्ञानं ज्ञात्वा नेह लोके ज्ञातव्यं पुनर् अवशिष्यते ॥ २ ॥
+
+नोतेस्: १. श्रीजारयणाय नमः ---व/ लकोषे नायमंशः २. समाधीयतो ---व ३. नह्यज्ञानतस्वरूपस्योपसानं ---ल ४. ममवानुवाच ---व ५. प्रयिप्ररेमेश्वरे ---व ६. स्वभाविकास्नेहार्द्रचेता ---ल स्नेहान्द्रवेतायोगुंयुजानः ---व ७. वितानसहितं ---व ८. ... ज्ञाने ---व ९. कात्स्येन ---व १०. यज्ञानं ---व
+
+दुर्लभं च मत्स्वरूपज्ञानम् । कथम् ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+_నన్దిని_
+
+విశిష్టఫలత్వం చేత జ్ఞానం దుర్లభమైనదని,ప్రరోచనం చేసి శ్రోతను అభిముఖం చేసుకున్న భగవంతుడు-
+
+భూమిః - భూమి యొక్క సూక్ష్మభూతం
+
+ఆపః- నీటి సూక్ష్మభూతం
+
+అనలః- అగ్ని యొక్క సూక్ష్మభూతం
+
+వాయుః- గాలి యొక్క సూక్ష్మభూతం
+
+ఖం- ఆకాశం యొక్క సూక్ష్మభూతం,
+
+మనః- మనస్సుకు ప్రకృతి యైన అహఙ్కారం
+
+బుద్ధిః- అహఙ్కారానికి కారణమైన మహత్తత్వం,
+
+ఇతి- ఈరీతిగా
+
+ఇయం ప్రకృతిః- ఈ ప్రకృతి
+
+అష్టధా భిన్నా- ఎనిమిది రూపాలలో విభిన్నంగా ఉన్నది.
+
+భగవంతుడు తన స్వరూపాన్ని చెపుతున్నాడు-
+
+నా శక్తి రెండు విధాలు ...
+
+A. అపరా శక్తి ,
+
+B.పరా శక్తి.
+
+................   .............  ......
+
+అపరా శక్తి- నికృష్టము, జడము.
+
+ఆ అపరాశక్తిఅష్టవిధము, అపరాశక్తి లోని సూక్ష్మ భూతాలు ....
+
+1 . భూమి యొక్క తన్మాత్ర , వాసన
+
+2.నీటి తన్మాత్ర,రసము
+
+3. అగ్ని యొక్క తన్మాత్ర , వేడి
+
+4 . గాలి యొక్క తన్మాత్ర,స్పర్శ
+
+5 . అవకాశము యొక్క తన్మాత్ర,శబ్దము
+
+............
+
+6. మనస్సు అంటేఅహంకారం
+
+7.బుద్ధి అంటేసమష్టి బుద్ధి
+
+8. అహంకారం అంటే దాని కారణమైన మాయ .
+
+................  ...................  .
+
+(ఈవిధంగా ఐదు మహాభూతాలూ \+ ఐదు కర్మేంద్రియాలూ \+ ఐదు జ్ఞానేంద్రియాలూ \+ మనస్సూ వెరసి 16ప్రకృతి వికారాలూ నా శక్తి ప్రకటనకు ఉపాదాన కారణము), ఇతిభావః...mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अहं ते तुभ्यं इदं वक्ष्यमाणं ज्ञानं सविज्ञानं विज्ञानसहितं स्वानुभवयुक्तं अशेषतः संपूर्णतया वक्ष्यामि उपदिशामि । यत् मया वक्ष्यामाणं ज्ञात्वा इह लोके भूयः पुनरपि अन्यत् ज्ञातव्यं पुरुषार्थसाधनं नावशिष्यते तत् तादृशं शिवतत्त्वज्ञानं वक्ष्यामि ॥ २ ॥
+</details>
 
 </details>
 
@@ -766,8 +940,7 @@ This Gnana with Vignana I shall describe to thee leaving nothing to remain; havi
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.2 I shall tell you in detail of this Knowledge which is combined with realization, \[From the statement, 'jnasyasi, you will know', in the earlier verse, one may conclude that the Lord is speaking of indirect or theoretical knowledge. The word 'idam, this' rules out such a conclusion; and it has also been said that this Knowledge is
-'savijnanam, combined with direct experienece, realization'; it is Consciousness.\] after experience which there remains nothing else here to be known again.
+7.2 I shall tell you in detail of this Knowledge which is combined with realization, \[From the statement, 'jnasyasi, you will know', in the earlier verse, one may conclude that the Lord is speaking of indirect or theoretical knowledge. The word 'idam, this' rules out such a conclusion; and it has also been said that this Knowledge is 'savijnanam, combined with direct experienece, realization'; it is Consciousness.\] after experience which there remains nothing else here to be known again.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -787,22 +960,36 @@ This Gnana with Vignana I shall describe to thee leaving nothing to remain; havi
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-7.2 ज्ञानम् indirect knowledge of Sastras; ते to thee; अहम् I;
-सविज्ञानम् combined with realisation (direct knowledge of the Atman through experience); इदम् this; वक्ष्यामि will declare; अशेषतः in full;
-यत् which; ज्ञात्वा having known; न not; इह here; भूयः more; अन्यत्
-anything else; ज्ञातव्यम् what ought to be known; अवशिष्यते
-remains.Commentary Jnanam is Paroksha Jnanam or indirect knowledge of Brahman obtained through the study of the Upanishads. Vijnanam is Visesha Jnanam; i.e.; Aparoksha Jnanam obtained through direct Selfrealisation (intuitional wisdom).In this verse the Lord praises knowledge in order to make Arjuna follow His instruction closely with rapt attention; faith and interest. The Lord says I shall teach thee in full. You will attain to omniscience or perfect knowledge of the Self;
-after knowing which nothing more remains to be known here. If anyone attains the knowledge of the Self; he will know everything. That is the reason why Saunaka; the great householder; approacehd Angirasa respectfully and asked What is that; O Lord; which being known all this becomes known (Cf.XIII.11)
+7.2 ज्ञानम् indirect knowledge of Sastras; ते to thee; अहम् I; सविज्ञानम् combined with realisation (direct knowledge of the Atman through experience); इदम् this; वक्ष्यामि will declare; अशेषतः in full; यत् which; ज्ञात्वा having known; न not; इह here; भूयः more; अन्यत् anything else; ज्ञातव्यम् what ought to be known; अवशिष्यते remains.Commentary Jnanam is Paroksha Jnanam or indirect knowledge of Brahman obtained through the study of the Upanishads. Vijnanam is Visesha Jnanam; i.e.; Aparoksha Jnanam obtained through direct Selfrealisation (intuitional wisdom).In this verse the Lord praises knowledge in order to make Arjuna follow His instruction closely with rapt attention; faith and interest. The Lord says I shall teach thee in full. You will attain to omniscience or perfect knowledge of the Self; after knowing which nothing more remains to be known here. If anyone attains the knowledge of the Self; he will know everything. That is the reason why Saunaka; the great householder; approacehd Angirasa respectfully and asked What is that; O Lord; which being known all this becomes known (Cf.XIII.11)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I shall tell you without reserve about this knowledge (Jñāna) together with realization (Vijnāna), knowing which there remains nothing further to be known here.
+
+He praises the knowledge that is going to be taught: I shall, etc. I shall tell (you) without reserve, thoroughly, about this Jñāna, knowledge about Myself derivable from the Scriptures, together with Vijnāna, realization, knowing which there remains nothing further to be known here, to be known by one who is treading the path of well-being. That is to say, he becomes blessed by that alone.
 </details>
 
 <details><summary>Telang</summary>
 
 I will now tell you exhaustively about knowledge together with experience; that being known, there is nothing further left in this world to know.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I shall tell you in full, of knowledge, speculative and practical, knowing which, nothing more here remains to be known.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I will declare to thee this knowledge and wis-dom in its completeness, which, having known, there is nothing more here needeth to be known.(2)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+** I** will declare to thee this knowledge and wisdom in its completeness, which, having known, there isnothing more here needeth to be known.(2)
+
+**ज्ञानं** knowledge; **ते** of (to) thee; **अहं I**; **सविज्ञानम्=विज्ञानेन सह** with knowledge, together; **इदं** this; **वक्ष्यामि** will declare; **अशेषतः** without remainder; **यत्** which; **ज्ञात्वा** having known; **न** not; **इह** here; **भूयः** more; **अन्यत्** other; **ज्ञातव्यम्** (what ought) to be known; **अवशिष्यते** remains.
 </details>
 </details>
 
@@ -813,68 +1000,38 @@ I will now tell you exhaustively about knowledge together with experience; that 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।7.2।। तेरे लिये मैं विज्ञानसहित ज्ञान सम्पूर्णतासे कहूँगा, जिसको
-जाननेके बाद फिर यहाँ कुछ भी जानना बाकी नहीं रहेगा।
+॥7.2॥ तेरे लिये मैं विज्ञानसहित ज्ञान सम्पूर्णतासे कहूँगा, जिसको जाननेके बाद फिर यहाँ कुछ भी जानना बाकी नहीं रहेगा।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।7.2।।***व्याख्या--*'ज्ञानं तेऽहं सविज्ञानमिदं
-वक्ष्याम्यशेषतः'--**भगवान् कहते हैं कि भैया अर्जुन! अब मैं विज्ञानसहित
-ज्ञान कहूँगा **(टिप्पणी प₀ 392.1),** तुम्हें कहूँगा और मैं खुद कहूँगा
-तथा सम्पूर्णतासे कहूँगा। ऐसे तो हरेक आदमी हरेक गुरुसे मेरे स्वरूपके
-बारेमें सुनता है और उससे लाभ भी होता है; परन्तु तुम्हें मैं स्वयं कह रहा
-हूँ। स्वयं कौन; जो समग्र परमात्मा है, वह मैं स्वयं! मैं स्वयं मेरे
-स्वरूपका जैसा वर्णन कर सकता हूँ, वैसा दूसरे नहीं कर सकते; क्योंकि वे तो
-सुनकर और अपनी बुद्धिके अनुसार विचार करके ही कहते हैं **(टिप्पणी प₀
-392.2)**। उनकी बुद्धि समष्टि बुद्धिका एक छोटा-सा अंश है, वह कितना जान
-सकती है !वे तो पहले अनजान होकर फिर जानकार बनते हैं, पर मैं सदा
-अलुप्तज्ञान हूँ। मेरेमें अनजानपना न है, न कभी था, न होगा और न होना सम्भव
-ही है। इसलिये मैं तेरे लिये उस तत्त्वका वर्णन करूँगा, जिसको जाननेके बाद
-और कुछ जानना बाकी नहीं रहेगा।  
+॥7.2॥***व्याख्या--*'ज्ञानं तेऽहं सविज्ञानमिदं वक्ष्याम्यशेषतः'--**भगवान् कहते हैं कि भैया अर्जुन! अब मैं विज्ञानसहित ज्ञान कहूँगा **(टिप्पणी प॰ 392.1),** तुम्हें कहूँगा और मैं खुद कहूँगा तथा सम्पूर्णतासे कहूँगा। ऐसे तो हरेक आदमी हरेक गुरुसे मेरे स्वरूपके बारेमें सुनता है और उससे लाभ भी होता है; परन्तु तुम्हें मैं स्वयं कह रहा हूँ। स्वयं कौन; जो समग्र परमात्मा है, वह मैं स्वयं! मैं स्वयं मेरे स्वरूपका जैसा वर्णन कर सकता हूँ, वैसा दूसरे नहीं कर सकते; क्योंकि वे तो सुनकर और अपनी बुद्धिके अनुसार विचार करके ही कहते हैं **(टिप्पणी प॰ 392.2)**। उनकी बुद्धि समष्टि बुद्धिका एक छोटा-सा अंश है, वह कितना जान सकती है !वे तो पहले अनजान होकर फिर जानकार बनते हैं, पर मैं सदा अलुप्तज्ञान हूँ। मेरेमें अनजानपना न है, न कभी था, न होगा और न होना सम्भव ही है। इसलिये मैं तेरे लिये उस तत्त्वका वर्णन करूँगा, जिसको जाननेके बाद और कुछ जानना बाकी नहीं रहेगा।  
   
-दसवें अध्यायके सोलहवें श्लोकमें अर्जुन कहते हैं कि आप अपनी सब-की-सब
-विभूतियोंको कहनेमें समर्थ हैं--**'वक्तुमर्हस्यशेषेण दिव्या
-ह्यात्मविभूतयः'** तो उसके उत्तरमें भगवान् कहते हैं कि मेरे विस्तारका
-अन्त नहीं है इसलिये प्रधानतासे कहूँगा--**'प्राधान्यतः कुरुश्रेष्ठ
-नास्त्यन्तो विस्तरस्य मे'**(10। 19)। फिर अन्तमें कहते हैं कि मेरी
-विभूतियोंका अन्त नहीं है--**'नान्तोऽस्ति मम दिव्यानां विभूतीनां परंतप'**
-(10। 40)। यहाँ (7। 2 में) भगवान् कहते हैं कि मैं विज्ञानसहित ज्ञानको
-सम्पूर्णतासे कहूँगा, शेष नहीं रखूँगा--**'अशेषतः। '** इसका तात्पर्य यह
-समझना चाहिये कि मैं तत्त्वसे कहूँगा। तत्त्वसे कहनेके बाद कहना, जानना कुछ
-भी बाकी नहीं रहेगा। दसवें अध्यायमें विभूति और योगकी बात आयी कि भगवान्की
-विभूतियोंका और योगका अन्त नहीं है। अभिप्राय है कि विभूतियोंका अर्थात्
-भगवान्की जो अलग-अलग शक्तियाँ हैं, उनका और भगवान्के योगका अर्थात्
-सामर्थ्य, ऐश्वर्यका अन्त नहीं आता। रामचरितमानसमें कहा है--
+दसवें अध्यायके सोलहवें श्लोकमें अर्जुन कहते हैं कि आप अपनी सब-की-सब विभूतियोंको कहनेमें समर्थ हैं--**'वक्तुमर्हस्यशेषेण दिव्या ह्यात्मविभूतयः'** तो उसके उत्तरमें भगवान् कहते हैं कि मेरे विस्तारका अन्त नहीं है इसलिये प्रधानतासे कहूँगा--**'प्राधान्यतः कुरुश्रेष्ठ नास्त्यन्तो विस्तरस्य मे'**(10। 19)। फिर अन्तमें कहते हैं कि मेरी विभूतियोंका अन्त नहीं है--**'नान्तोऽस्ति मम दिव्यानां विभूतीनां परंतप'** (10। 40)। यहाँ (7। 2 में) भगवान् कहते हैं कि मैं विज्ञानसहित ज्ञानको सम्पूर्णतासे कहूँगा, शेष नहीं रखूँगा--**'अशेषतः। '** इसका तात्पर्य यह समझना चाहिये कि मैं तत्त्वसे कहूँगा। तत्त्वसे कहनेके बाद कहना, जानना कुछ भी बाकी नहीं रहेगा। दसवें अध्यायमें विभूति और योगकी बात आयी कि भगवान्की विभूतियोंका और योगका अन्त नहीं है। अभिप्राय है कि विभूतियोंका अर्थात् भगवान्की जो अलग-अलग शक्तियाँ हैं, उनका और भगवान्के योगका अर्थात् सामर्थ्य, ऐश्वर्यका अन्त नहीं आता। रामचरितमानसमें कहा है--
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।7.2।। श्री शंकराचार्य के अनुसार शास्योक्त पदार्थों का परिज्ञान ज्ञान
-है तथा शास्त्र से ज्ञात तत्त्व का यथार्थ रूप में स्वानुभव होना विज्ञान
-है। जहाँ भगवान् श्रीकृष्ण अर्जुन को वचन देते हैं कि वे न केवल शास्त्रीय
-सिद्धांतों का वर्णन करेंगे वरन् प्रवचनकाल में ही वे उसे आत्मानुभव के
-सर्वोच्च शिखर तक पहुँचा भी देंगे। उनका यह कथन कुछ अविश्वसनीय प्रतीत हो
-सकता है क्योंकि योग साधना तथा भारतीय दर्शन की अन्य शाखाओं में साधक को
-लक्ष्य का ज्ञान प्राप्त करने के पश्चात् उसकी प्राप्ति के लिये विशेष
-साधना करनी होती है। परन्तु वेदान्त शास्त्र इनसे भिन्न है क्योंकि इसमें
-साधक को उसके नित्यसिद्ध स्वरूप का ही बोध कराया गया है न कि स्व्ायं से
-भिन्न किसी वस्तु का। अत एक सुयोग्य विद्यार्थी को उपदेश ग्रहण के पश्चात्
-आत्मानुभव के लिये कहीं किसी वन प्रान्त में जाने की आवश्यकता नहीं होती
-है। यदि शिष्य ज्ञान के लिये आवश्यक गुणों से सम्पन्न है और गुरु के बताये
-हुए तर्कों को समझने में समर्थ है तो उसे अध्ययन काल में ही आत्मानुभव हो
-सकता है। यही कारण है कि वेदान्त केवल सुयोग्य विद्यार्थियों को ही पढ़ाया
-जाता है। उत्तम शिष्य के लिये आत्मानुभूति तत्काल प्राप्य है। उसे कालान्तर
-अथवा देशान्तर की अपेक्षा नहीं होती। यदि वेदान्त एक पूर्ण शास्त्र है और
-उपदेश काल में ही आत्मानुभव सिद्ध हो सकता है तो फिर क्या कारण है कि
-विश्वभर में ऐसे ज्ञानी पुरुष विरले ही होते हैं भगवान् कहते हैं
+॥7.2॥ श्री शंकराचार्य के अनुसार शास्योक्त पदार्थों का परिज्ञान ज्ञान है तथा शास्त्र से ज्ञात तत्त्व का यथार्थ रूप में स्वानुभव होना विज्ञान है। जहाँ भगवान् श्रीकृष्ण अर्जुन को वचन देते हैं कि वे न केवल शास्त्रीय सिद्धांतों का वर्णन करेंगे वरन् प्रवचनकाल में ही वे उसे आत्मानुभव के सर्वोच्च शिखर तक पहुँचा भी देंगे। उनका यह कथन कुछ अविश्वसनीय प्रतीत हो सकता है क्योंकि योग साधना तथा भारतीय दर्शन की अन्य शाखाओं में साधक को लक्ष्य का ज्ञान प्राप्त करने के पश्चात् उसकी प्राप्ति के लिये विशेष साधना करनी होती है। परन्तु वेदान्त शास्त्र इनसे भिन्न है क्योंकि इसमें साधक को उसके नित्यसिद्ध स्वरूप का ही बोध कराया गया है न कि स्व्ायं से भिन्न किसी वस्तु का। अत एक सुयोग्य विद्यार्थी को उपदेश ग्रहण के पश्चात् आत्मानुभव के लिये कहीं किसी वन प्रान्त में जाने की आवश्यकता नहीं होती है। यदि शिष्य ज्ञान के लिये आवश्यक गुणों से सम्पन्न है और गुरु के बताये हुए तर्कों को समझने में समर्थ है तो उसे अध्ययन काल में ही आत्मानुभव हो सकता है। यही कारण है कि वेदान्त केवल सुयोग्य विद्यार्थियों को ही पढ़ाया जाता है। उत्तम शिष्य के लिये आत्मानुभूति तत्काल प्राप्य है। उसे कालान्तर अथवा देशान्तर की अपेक्षा नहीं होती। यदि वेदान्त एक पूर्ण शास्त्र है और उपदेश काल में ही आत्मानुभव सिद्ध हो सकता है तो फिर क्या कारण है कि विश्वभर में ऐसे ज्ञानी पुरुष विरले ही होते हैं भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।7.2।। मैं तुम्हारे लिए विज्ञान सहित इस ज्ञान को अशेष रूप से कहूँगा
-जिसको जानकर यहाँ (जगत् में) फिर और कुछ जानने योग्य (ज्ञातव्य) शेष नहीं
-रह जाता है।।
+॥7.2॥ मैं तुम्हारे लिए विज्ञान सहित इस ज्ञान को अशेष रूप से कहूँगा जिसको जानकर यहाँ (जगत् में) फिर और कुछ जानने योग्य (ज्ञातव्य) शेष नहीं रह जाता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+मैं तेरे लिये इस विज्ञानसहित तत्त्वज्ञानको[५] सम्पूर्णतया कहूँगा, जिसको जानकर संसारमें फिर और कुछ भी जाननेयोग्य शेष नहीं रह जाता[६]॥२॥
+
+[५]:भगवान्के निर्गुण-निराकार तत्त्वका जो प्रभाव, माहात्म्य और रहस्यसहित यथार्थ ज्ञान है, उसे ‘ज्ञान’ कहते हैं; इसी प्रकार उनके सगुण निराकार और दिव्य साकार तत्त्वके लीला, रहस्य, गुण, महत्त्व और प्रभावसहित यथार्थ ज्ञानका नाम ‘विज्ञान’ है।
+
+[६]:ज्ञान और विज्ञानके द्वारा भगवान्के समग्र स्वरूपकी भलीभाँति उपलब्धि हो जाती है। यह विश्व-ब्रह्माण्ड तो समग्ररूपका एक क्षुद्र-सा अंशमात्र है। जब मनुष्य भगवान्के समग्ररूपको जान लेता है, तब स्वभावतः ही उसके लिये कुछ भी जानना बाकी नहीं रह जाता।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥7.2॥ मैं तुम्हे ज्ञान और अनुभव के बारे सब बताता हूँ, जिसे जान लेने के बाद और कुछ भी जानने वाला बाकि नहीं रहता ।
 </details>
 </details>
 

@@ -16,7 +16,7 @@ title = "27 जातस्य हि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/27_jAtasya_hi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च।  
 तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि॥2.27॥
@@ -25,6 +25,12 @@ title = "27 जातस्य हि"
 <details><summary>मूलम् - अभिनवगुप्तः</summary>
 
 (२५ तमे श्लोके व्यत्यासः स्थापितः)
+</details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+जातस्य हि ध्रुवो मृत्युर्धुवं जन्म मृतस्य च ।  
+तस्मादपरिहार्येर्ऽथे न त्वं शोचितुमर्हसि॥२७॥
 </details>
 </details>
 
@@ -38,6 +44,7 @@ title = "27 जातस्य हि"
 ॥2.27॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥2.27॥ ध्रुव-मृत्यु-मृतादि-शब्दानाम् अर्थान्तर-व्युदासाय प्रकृतोपपादकं  
@@ -45,10 +52,12 @@ title = "27 जातस्य हि"
 </details>
 </details>
 
+
 उत्पन्नस्य विनाशो **ध्रुवो** ऽवर्जनीय उपलभ्यते।  
 तथा विनष्टस्यापि **जन्म** अवर्जनीयम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 For what has originated, destruction is certain - it is seen to be inevitable. Similarly what has perished will inevitably originate.
@@ -61,9 +70,11 @@ For what has originated, destruction is certain - it is seen to be inevitable. S
 </details>
 </details>
 
+
 कथम् इदम् उपलभ्यते विनष्टस्योत्पत्तिर् इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 How should this be understood - that there is origination for that (entity)which has perished;
@@ -86,9 +97,11 @@ How should this be understood - that there is origination for that (entity)which
 </details>
 </details>
 
+
 सत एवोत्पत्त्युपलब्धेर् असतश् चानुपलब्धेः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is seen that an existing entity only can originate and not a non-existent one.
@@ -100,9 +113,11 @@ It is seen that an existing entity only can originate and not a non-existent one
 </details>
 </details>
 
+
 उत्पत्ति-विनाशादयः सतो द्रव्यस्यावस्था-विशेषाः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Origination, annihilation etc., are merely particular states of an existent entity.
@@ -118,9 +133,11 @@ Origination, annihilation etc., are merely particular states of an existent enti
 </details>
 </details>
 
+
 तन्तु-प्रभृतीनि द्रव्याणि सन्त्य् एव रचना-विशेष-युक्तानि पटादीन्य् उच्यन्ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Now thread etc., do really exist. When arranged in a particular way, they are called clothes etc.
@@ -139,9 +156,11 @@ Now thread etc., do really exist. When arranged in a particular way, they are ca
 </details>
 </details>
 
+
 असत्कार्य-वादिनाप्य् एतावद् एवोपलभ्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is seen that even those who uphold the doctrine that the effect is a new entity (Asatkarya-vadins) will admit this much
@@ -157,9 +176,11 @@ It is seen that even those who uphold the doctrine that the effect is a new enti
 </details>
 </details>
 
+
 न हि तत्र तन्तु-संस्थान-विशेषातिरेकेण द्रव्यान्तरं प्रतीयते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 that no new entity over and above the particular arrangement of threads is seen.
@@ -171,10 +192,12 @@ that no new entity over and above the particular arrangement of threads is seen.
 </details>
 </details>
 
+
 कारक-व्यापार-नामान्तर-भजन-व्यवहार-विशेषाणाम् एतावतैवोपपत्तेर्  
 न च द्रव्यान्तर-कल्पना युक्ता।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is not tenable to hold that this is the coming into being of a new entity, since, by the process of manufacture there is only attainment of a new name and special functions. No new entity emerges.
@@ -213,9 +236,11 @@ It is not tenable to hold that this is the coming into being of a new entity, si
 </details>
 </details>
 
+
 अत उत्पत्ति-विनाशादयः सतो द्रव्यस्यावस्था-विशेषाः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Origination, annihilation etc., are thus particular stages of an existent entity.
@@ -228,9 +253,11 @@ Origination, annihilation etc., are thus particular stages of an existent entity
 </details>
 </details>
 
+
 उत्पत्त्याख्याम् अवस्थाम् उपयातस्य द्रव्यस्य तद्-विरोध्य्-अवस्थान्तर-प्राप्तिर् विनाश इत्य् उच्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 With regard to an entity which has entered into a stage known as origination, its entry into the opposite condition is called annihilation.
@@ -268,9 +295,11 @@ With regard to an entity which has entered into a stage known as origination, it
 </details>
 </details>
 
+
 मृद्-द्रव्यस्य पिण्डत्व-घटत्व-कपालत्व-चूर्णत्वादिवत् परिणामि-द्रव्यस्य परिणाम-परम्परावर्जनीया।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of an evolving entity, a seqence of evolutionary stages is inevitable. For instance, clay becomes a lump, jug, a potsherd, and (finally) powder.
@@ -329,11 +358,13 @@ Of an evolving entity, a seqence of evolutionary stages is inevitable. For insta
 </details>
 </details>
 
+
 तत्र पूर्वावस्थस्य द्रव्यस्योत्तरावस्था-प्राप्तिर् विनाशः,  
 सैव तदवस्थस्योत्पत्तिः।  
 एवम् उत्पत्ति-विनाशाख्य-परिणाम-परम्परा परिणामिनो द्रव्यस्यापरिहार्येति **न** तत्र **शोचितुम् अर्हसि**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Here, what is called annihilation is the attainment of a succeeding stage by an entity which existed previously in a preceding stage. And this annihilation itself is called birth in that stage. Thus, the seence called birth and annihilation being inevitable for an evolving entity, it is not worthy of you to grieve.
@@ -376,9 +407,11 @@ Here, what is called annihilation is the attainment of a succeeding stage by an 
 </details>
 </details>
 
+
 सतो द्रव्यस्य पूर्वावस्था-विरोध्य्-अवस्थान्तर-प्राप्ति-दर्शनेन यो ऽल्पीयान् शोकः, सो ऽपि मनुष्यादि-भूतेषु न सम्भवतीत्याह।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Now Sri Krsna says that not even the slightest grief arising from seeing an entity passing from a previous existing stage to an opposite stage, is justifiable in regard to human beings etc.
@@ -389,6 +422,18 @@ Now Sri Krsna says that not even the slightest grief arising from seeing an enti
 <details><summary>Govindacharya</summary>
 
 'To what is born death is certain; and birth is as certain to what dies. Hence, a matter which cannot be averted, thou shouldst not deplore.'
+
+It is evident that death is inevitable to whatever is born; that is, that it is one that cannot be escaped from. Similarly re-birth is unavoidable to that which has met with death.[^gov_2_27_1] How can a thing which is lost become again? for it is conceivable that that thing which has been can become and it is inconceivable that that which has not been can become. (We say) therefore that nothing can become which has not been. What are called births and deaths are but different conditions of an ever-existent thing. ('Lost' or 'dead' does not mean annihilation, it is but a change of state). Yarn and other materials exist, but when woven into a texture which is a particular arrangement of the yarn itself, it receives the name of cloth, in the changed state. Even the asat-kārya-vādi[^gov_2_27_2] ought to admit the ever-existent 'thing,' for in what we know as cloth (which to him is a new existence) we see the same yarn, which had been before, disposed in a certain arrangement called cloth, but we do not find any new substance (dravya) come into being. There is no necessity for supposing a new substance, for what makes a cloth differ from the yarn is not substance but one self-same substance having undergone a manufacturing process, receiving a new name and becoming fit for several uses.
+
+[^gov_2_27_1]: Cf. 'Jāyate mṛitaye loko, mṛiyate jananāya cha,' Mahopanishat, 3. 'The destruction of one form is only the building of another' p. 23. Building of the Cosmos by Annie Besant.
+
+[^gov_2_27_2]: This is the doctrine that a thing can come into existence from non-existence. This assertion is a mere metaphysical quibble, for the controversialist says that the name cloth did not exist when there was only yarn; and therefore something new came into existence. Rāmānuja's contention is that names denote but different states, but the substance which passes through the states is ever-existent.
+
+Hence coming into being and vanishing out of being are but states into which an ever-existent substrate alone passes. There is the thing in a condition which is called birth, and what is called destruction is but the anti-polar condition to birth, which the same thing passes into.
+
+To a substance intrinsically metamorphic, a series or a concatenation of changes is indispensable, as in the case of a clod of earth transformed into a pot, transformed into potsherds, transformed to dust &c. The acquirement of a postcedent state by a substance is but the annulment of the antecedent state in which it was, and the subsequent state becoming in its turn antecedent to another state and so on. Reasoning thus, and becoming convinced that a succession of changes, each conjugate pair of which stands in the relation of production and destruction, is natural to an inherently changeful substance, and which cannot therefore be prevented, there is no reason to deplore on this account.
+
+Even that slight grief which may be excited by the new state into which, from a prior state, a thing may pass, need not arise in the case of beings such as man, for:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -713,6 +758,13 @@ And we have to remember that ‘Dhruvam janma mrutasya’ is for one who does no
 
 Another objection – an object which is very nice – say a nice vase or ornament etc. if it gets destroyed or broken, does it not lead to shoka ? The answer is that in case of praakrutika vastus, the destroyed state is seen, so we may have some grief. But in case of Page 8 of 57 [[P9]] atman, we do not see the new state when the present state is destroyed. So there is no scope for grief – is told in next sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Death is certain for everyone who is born and rebirth is equally certain for everyone who is dead. Therefore, you should not lament (feel sorry or misplace your compassion) for something which is inevitable.
+
+(Birth and Death are just two simple states of an entity, the body. The Eternal Soul accepting a body that is compatible with the Karma-Phalam that it has to go through with that body is called Birth. The Soul leaving a particular body after it has gone through all the Karma-Phalam that it has to go through with that body is called Death. The repeated cycles of Birth-&-Death and rebirth and death again, will go on and on – until the Soul attains Salvation – until it attains the Lotus Feet of the Supreme Lord Sriman-Narayana in Sri-VaikunTam. All the liberated Souls – Muktha-Jiivaathma-s, along with the Eternally-Liberated-Souls – Nithya-s, will be enjoying Brahmaanandham by doing eternal Kaimkaryam to the Dhivya-Dhampathi-s, Sri-Mahaa-Lakshmi and Lord Sriman-Narayana, in that Sri-VaikunTam, going where, a Soul will never return to this material world – PrakRuthi, which is very temporary and full of misery)
+</details>
 </details>
 
 </div>
@@ -722,193 +774,140 @@ Another objection – an object which is very nice – say a nice vase or orname
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥2.27॥  
+॥2.27॥   
   
-जातस्य हि लब्ध-जन्मनः ध्रुवः अव्यभिचारी मृत्युः मरणं ध्रुवं जन्म मृतस्य च।  
-तस्मादपरिहार्यो ऽयं जन्मम् अरण-लक्षणो ऽर्थः।  
-तस्मिन्नपरिहार्ये ऽर्थे न त्वं शोचितुम् अर्हसि॥  
-कार्य-करण-संघातात्मकान्यपि भूतान्य् उद्दिश्य शोको न युक्तः कर्तुम् यतः
-</details>
+जातस्य हि लब्ध-जन्मनः ध्रुवः अव्यभिचारी मृत्युः मरणं ध्रुवं जन्म मृतस्य च।   
+तस्मादपरिहार्यो ऽयं जन्मम् अरण-लक्षणो ऽर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.27॥  
-  
-जातस्य हि लब्धजन्मनः ध्रुवः अव्यभिचारी मृत्युः मरणं ध्रुवं जन्म मृतस्य च। तस्मादपरिहार्योऽयं जन्ममरणलक्षणोऽर्थः। तस्मिन्नपरिहार्येऽर्थे न त्वं शोचितुमर्हसि॥  
-कार्यकरणसंघातात्मकान्यपि भूतान्युद्दिश्य शोको न युक्तः कर्तुम् यतः
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.27 This being so, 'death of anyone born', etc. Hi, for; mrtyuh, death;
-jatasya, of anyone born; dhruvah, is certain; is without exception; ca,
-and mrtasya, of the dead; janmah, (re-) birth; is dhruvam, a certainly.
-Tasmat, therefore, this fact, viz birth and death, is inevitable. With
-regard to that (fact), apariharye, over an enevitable; arthe, fact;
-tvam, you; na arhasi, ought not; socitum, to grieve.
+2.27 This being so, 'death of anyone born', etc. Hi, for; mrtyuh, death; jatasya, of anyone born; dhruvah, is certain; is without exception; ca, and mrtasya, of the dead; janmah, (re-) birth; is dhruvam, a certainly. Tasmat, therefore, this fact, viz birth and death, is inevitable.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.27॥ ऐसा होनेसे  
   
-जिसने जन्म लिया है उसका मरण ध्रुव निश्चित है और जो मर गया है उसका जन्म
-ध्रुव निश्चित है इसलिये यह जन्ममरणरूप भाव अपरिहार्य है अर्थात् किसी
-प्रकार भी इसका प्रतिकार नहीं किया जा सकता इस अपरिहार्य विषयके निमित्त
-तुझे शोक करना उचित नहीं।
+जिसने जन्म लिया है उसका मरण ध्रुव निश्चित है और जो मर गया है उसका जन्म ध्रुव निश्चित है इसलिये यह जन्ममरणरूप भाव अपरिहार्य है अर्थात् किसी प्रकार भी इसका प्रतिकार नहीं किया जा सकता इस अपरिहार्य विषयके निमित्त तुझे शोक करना उचित नहीं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.27॥ तयोर् अवश्यं-भावित्वे सत्य् अनु शोकस्याकर्तव्यत्वे हेत्वन्तरम् आह
-**तथा चेति।  
+॥2.27॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् जऩ्मम् ऎडुक्किऱाऩो अवऩुक्कु मरणम् निच्चयम्। मेलुम् मरणमडैन्दवऩुक्कु जऩ्मम् निच्चयम्। आगैयाल् नीक्क मुडियाद इन्द, जऩ्म, मरण विषयत्तैक् कुऱित्तु नी सोगिप्पदु सरियल्ल।
+
+</details>
+
+</details>
+
+  
+तस्मिन्नपरिहार्ये ऽर्थे न त्वं शोचितुम् अर्हसि॥   
+कार्य-करण-संघातात्मकान्यपि भूतान्य् उद्दिश्य शोको न युक्तः कर्तुम् यतः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+With regard to that (fact), apariharye, over an enevitable; arthe, fact; tvam, you; na arhasi, ought not; socitum, to grieve.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तयोर् अवश्यं-भावित्वे सत्य् अनु शोकस्याकर्तव्यत्वे हेत्वन्तरम् आह **तथा चेति।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कारिय करण सङ्गादङ्गळुडऩ् कूडिय पिराणिगळैक् कुऱित्तुम् सोगत्तै अडैयक्कूडादु। एऩॆऩिल्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.27॥ शोचितुं नार्हसीत्युक्तं तत्र हेतुम् आह **जातस्येति।**
-ध्रुवो ऽपरिहार्यः मृत्युर् मरणम्।  
-अपरिहार्ये अर्थे मरणाख्ये त्वद्-उद्योगं
-विनापि अवश्यंभाविनि विषये न त्वं शोचितुम् अर्हसि।  
-वक्ष्यति च मयैवैते निहताः
-पूर्वम् एव इति।
+॥2.27॥ शोचितुं नार्हसीत्युक्तं तत्र हेतुम् आह **जातस्येति।** ध्रुवो ऽपरिहार्यः मृत्युर् मरणम्।  
+अपरिहार्ये अर्थे मरणाख्ये त्वद्-उद्योगं विनापि अवश्यंभाविनि विषये न त्वं शोचितुम् अर्हसि।  
+वक्ष्यति च मयैवैते निहताः पूर्वम् एव इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.27॥ अस्मिन् पक्षे शोकाभावं स्फुटयति **जातस्येति।** नन्वात्मन
-आभूतसंप्लवस्थायित्व-पक्षे नित्यत्व-पक्षे च दृष्टाद् ऋष्ट-दुःख-संभवात् तद् भयेन
-शोचामीत्यत आहेति तु यथाश्रुतत-मूलाननुगुणत्वाद् आचार्यैर् नावतरितं
-तस्मादपरिहार्ये ऽवश्यंभाविनि जन्म-मरण-लक्षणे ऽर्थे यत्त्वेवं
-अदृष्ट-निमित्ते ऽपि शोके तस्मादपरिहार्ये ऽर्थे इत्य् एवोत्तरम्।  
-युद्धाख्यं हि
-कर्म-क्षत्रियस्यापरिहार्यमित्यादि तद् उपेक्ष्यम् प्रकरण-विरोधात्
-जन्म-मरण-लक्षणस्यार्थस्य ध्रुवताया एव पूर्वार्धे प्रस्तुतत्वात्।  
-यत् तु
-अथवा आत्म-नित्यत्व-पक्ष एव श्लोक-द्वयम् अर्जुनस्य परमास्तिकस्य
-वेद-बाह्य-मताभ्युपगमासंभवात्।  
-अक्षर-योजना तु नित्यश्चासौ
-देहेन्द्रिय-संबन्ध-वशाज्जातश् चेति नित्य-जातस् तम् एनम् आत्मानं नित्यम् अपि सन्तं
-जातं चेन्मन्यसे तथा नित्यम् अपि सन्तं मृतं चेन्मन्यसे तथापि त्वं
-नामुशोचितुम् अर्हसि इति प्रतिज्ञाय हेतुम् आह जातस्य हीत्यादिना।  
-मृत्युः
-शरीरादि-विच्छेदः तत्-संयोगो जन्म।  
-भाष्यम् अप्य् अस्मिन् पक्षे योजनीयम् इति
-तद् विचार्यम्।  
-समासैक-देशस्य क्रियायामन्वयायोगात्
-प्रयोजन-शून्य–क्लिष्ट-कल्पनाया अन्याय्यत्वाच् च।  
-ननूक्तमेवार्जुनस्य
-परमास्तिकस्य वेद-बाह्यताभ्युपगमासंभव-रुपं प्रयोजनम् इतिचेन्न।
-भगवतैवाभ्युपगभ्य कैमुत्यन्यायः प्रदर्शित इत्य् उक्तत्वात्।  
-तथाच परमास्तिकं
-श्री-राम-चन्द्रं प्रति भगवतो वसिष्ठस्य वचनंत्वं चेदबभूविथ पुरा तथेदानीं
-भविष्यसि।  
-अद्य चेह स्थितो ऽसीति ज्ञातवानसि निश्चयम्
-तद् आनन्तर् अगानन्यान् प्राणादीन्निकट-स्थितान्।  
-बन्धूनतीतान्सुबहून् कस्मात्त्वं
-नानुशोचसि पूर्वम् अन्यस्तथेदानीं बभूविथ भविष्यसि।  
-यदि राम तथापि त्वं
-सद्-रूपः किं विमुह्यसि पुरा भूत्वाथ भूत्वा च भूयश्चेन्न भविष्यसि।  
-तथापि
-क्षीण-संसारः किम्-अर्थम् अनुशोचसि तस्मान्न दुःखिता युक्ता प्राकृते जागते भ्रमे।
-तथैव मुदिता युक्ता युक्तं कार्यानुवर्तनम् इति।  
-विवृतं चेदं टीकाकारैः।
-एवम् आत्मनो ऽसङ्गत्वाद् वितीयत्व-दर्शने शोक-संभव उक्तः।  
-इदानीमस्त्वासङगी तथापि
-स किं नित्य उत क्षणिक उत प्राग्-अभाव-वद्धटादिवद्वा कालान्तरेण नश्वरः।
-सर्वेष्व् अपि पक्षेषु बन्धु-शोको न युक्त  
-इति प्रौढ्या समाधित्सुराद्ये कल्पे
-तावद् आह त्वं चेद् इति।  
-इति यदि निश्चयं ज्ञातवानसि
-बन्धून् प्राणादीनिवेत्य्-अध्याहारः विनिगमना-विरहात् सर्व-शोकाशक्तेः क्वापि शोको
-न युक्त इति भावः द्वितीयेऽप्याह पूर्वम् इति।  
-इदानीम् अन्यः अग्रेऽप्यन्यः
-क्षणिकमात्मानं यदि जानासि तथापि किं सद्-रूपम् आलम्ब्य विमुह्यसि
-द्वितीय-क्षणे शोच्यस्य शोचितुश्चासत्त्वेन शोकावसराभावादित्यर्थः
-तृतीयेऽप्याह पुरेति।  
-तथाप्य् आत्म-नाशाद् एव क्षीण-संसारः यद् आत्मनो
-जन्मादि-सङ्गित्वेन शोको न युक्तस् तदा
-किंवाच्यमसङ्गोदासीन-कूटस्थस्व-प्रकाश-पूर्णानन्दैक-रसत्वे स न युक्त
-इत्याशयेनोपसंहरति तस्माद् इति।  
+॥2.27॥ अस्मिन् पक्षे शोकाभावं स्फुटयति **जातस्येति।** नन्वात्मन आभूतसंप्लवस्थायित्व-पक्षे नित्यत्व-पक्षे च दृष्टाद् ऋष्ट-दुःख-संभवात् तद् भयेन शोचामीत्यत आहेति तु यथाश्रुतत-मूलाननुगुणत्वाद् आचार्यैर् नावतरितं तस्मादपरिहार्ये ऽवश्यंभाविनि जन्म-मरण-लक्षणे ऽर्थे यत्त्वेवं अदृष्ट-निमित्ते ऽपि शोके तस्मादपरिहार्ये ऽर्थे इत्य् एवोत्तरम्।  
+युद्धाख्यं हि कर्म-क्षत्रियस्यापरिहार्यमित्यादि तद् उपेक्ष्यम् प्रकरण-विरोधात् जन्म-मरण-लक्षणस्यार्थस्य ध्रुवताया एव पूर्वार्धे प्रस्तुतत्वात्।  
+यत् तु अथवा आत्म-नित्यत्व-पक्ष एव श्लोक-द्वयम् अर्जुनस्य परमास्तिकस्य वेद-बाह्य-मताभ्युपगमासंभवात्।  
+अक्षर-योजना तु नित्यश्चासौ देहेन्द्रिय-संबन्ध-वशाज्जातश् चेति नित्य-जातस् तम् एनम् आत्मानं नित्यम् अपि सन्तं जातं चेन्मन्यसे तथा नित्यम् अपि सन्तं मृतं चेन्मन्यसे तथापि त्वं नामुशोचितुम् अर्हसि इति प्रतिज्ञाय हेतुम् आह जातस्य हीत्यादिना।  
+मृत्युः शरीरादि-विच्छेदः तत्-संयोगो जन्म।  
+भाष्यम् अप्य् अस्मिन् पक्षे योजनीयम् इति तद् विचार्यम्।  
+समासैक-देशस्य क्रियायामन्वयायोगात् प्रयोजन-शून्य–क्लिष्ट-कल्पनाया अन्याय्यत्वाच् च।  
+ननूक्तमेवार्जुनस्य परमास्तिकस्य वेद-बाह्यताभ्युपगमासंभव-रुपं प्रयोजनम् इतिचेन्न। भगवतैवाभ्युपगभ्य कैमुत्यन्यायः प्रदर्शित इत्य् उक्तत्वात्।  
+तथाच परमास्तिकं श्री-राम-चन्द्रं प्रति भगवतो वसिष्ठस्य वचनंत्वं चेदबभूविथ पुरा तथेदानीं भविष्यसि।  
+अद्य चेह स्थितो ऽसीति ज्ञातवानसि निश्चयम् तद् आनन्तर् अगानन्यान् प्राणादीन्निकट-स्थितान्।  
+बन्धूनतीतान्सुबहून् कस्मात्त्वं नानुशोचसि पूर्वम् अन्यस्तथेदानीं बभूविथ भविष्यसि।  
+यदि राम तथापि त्वं सद्-रूपः किं विमुह्यसि पुरा भूत्वाथ भूत्वा च भूयश्चेन्न भविष्यसि।  
+तथापि क्षीण-संसारः किम्-अर्थम् अनुशोचसि तस्मान्न दुःखिता युक्ता प्राकृते जागते भ्रमे। तथैव मुदिता युक्ता युक्तं कार्यानुवर्तनम् इति।  
+विवृतं चेदं टीकाकारैः। एवम् आत्मनो ऽसङ्गत्वाद् वितीयत्व-दर्शने शोक-संभव उक्तः।  
+इदानीमस्त्वासङगी तथापि स किं नित्य उत क्षणिक उत प्राग्-अभाव-वद्धटादिवद्वा कालान्तरेण नश्वरः। सर्वेष्व् अपि पक्षेषु बन्धु-शोको न युक्त  
+इति प्रौढ्या समाधित्सुराद्ये कल्पे तावद् आह त्वं चेद् इति।  
+इति यदि निश्चयं ज्ञातवानसि बन्धून् प्राणादीनिवेत्य्-अध्याहारः विनिगमना-विरहात् सर्व-शोकाशक्तेः क्वापि शोको न युक्त इति भावः द्वितीयेऽप्याह पूर्वम् इति।  
+इदानीम् अन्यः अग्रेऽप्यन्यः क्षणिकमात्मानं यदि जानासि तथापि किं सद्-रूपम् आलम्ब्य विमुह्यसि द्वितीय-क्षणे शोच्यस्य शोचितुश्चासत्त्वेन शोकावसराभावादित्यर्थः तृतीयेऽप्याह पुरेति।  
+तथाप्य् आत्म-नाशाद् एव क्षीण-संसारः यद् आत्मनो जन्मादि-सङ्गित्वेन शोको न युक्तस् तदा किंवाच्यमसङ्गोदासीन-कूटस्थस्व-प्रकाश-पूर्णानन्दैक-रसत्वे स न युक्त इत्याशयेनोपसंहरति तस्माद् इति।  
 मुदिता सहज-संतोष-वृत्तिः इति।  
-यत् तु
-भाष्यम् अपीत्यादि तद् अपि न।  
-आत्मनो नित्यत्वमभ्युपगम्येदमुच्यत इति
-भाष्यस्यास्मिन् पक्षे योजनाया अशक्यत्वात् नित्यत्वच्छेदे ऽभ्युपगम्येति न
-संगच्छते नित्यत्वस्य स्व-सिद्धान्तत्वात्।  
-देहादि-संबन्धेनानित्यत्वम् इति
-शेष-पूरणे तु जातत्वादिकमभ्युपगम्येति वक्तव्यं स्यात्।
-अथ चेत्य् अभ्युपगमार्थः।  
-एनं प्रकृतमात्मानं नित्य-जातं लोक-प्रसिद्य्धा
-प्रत्येनकशरीरोत्पत्तिं जातो जात इति वा मन्यसे तथा प्रतिताद् विनाशं नित्यं
-वा मन्यसे मृतो मृत इति भाष्यस्य जातादौ
-नित्य-शब्दान्वय-प्रतिपादन-परस्योक्त-पक्षे योजयितुमशक्यत्वाच् चेति दिक्।
+यत् तु भाष्यम् अपीत्यादि तद् अपि न।  
+आत्मनो नित्यत्वमभ्युपगम्येदमुच्यत इति भाष्यस्यास्मिन् पक्षे योजनाया अशक्यत्वात् नित्यत्वच्छेदे ऽभ्युपगम्येति न संगच्छते नित्यत्वस्य स्व-सिद्धान्तत्वात्।  
+देहादि-संबन्धेनानित्यत्वम् इति शेष-पूरणे तु जातत्वादिकमभ्युपगम्येति वक्तव्यं स्यात्। अथ चेत्य् अभ्युपगमार्थः।  
+एनं प्रकृतमात्मानं नित्य-जातं लोक-प्रसिद्य्धा प्रत्येनकशरीरोत्पत्तिं जातो जात इति वा मन्यसे तथा प्रतिताद् विनाशं नित्यं वा मन्यसे मृतो मृत इति भाष्यस्य जातादौ नित्य-शब्दान्वय-प्रतिपादन-परस्योक्त-पक्षे योजयितुमशक्यत्वाच् चेति दिक्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥2.27॥ युद्ध्य् अस्य नन्वात्मन आभूतसंप्लवस्थायित्व-पक्षे नित्यत्व-पक्षे
-दृष्टाद् ऋष्ट-दुःख-संभवात् तद् भयेन शोचामीत्यत आह द्वितीय-श्लोकेन हि यस्मात्
-जातस्य स्व-कृत-धर्माधर्मादि-वशाल् लब्ध-शरीरेन्द्रिय-संबन्धनस्य स्थिरस्यात्मनो
-ध्रुव आवश्यको  
+॥2.27॥ युद्ध्य् अस्य नन्वात्मन आभूतसंप्लवस्थायित्व-पक्षे नित्यत्व-पक्षे दृष्टाद् ऋष्ट-दुःख-संभवात् तद् भयेन शोचामीत्यत आह द्वितीय-श्लोकेन हि यस्मात् जातस्य स्व-कृत-धर्माधर्मादि-वशाल् लब्ध-शरीरेन्द्रिय-संबन्धनस्य स्थिरस्यात्मनो ध्रुव आवश्यको  
   
 मृत्युस्तच्छरीरादि-विच्छेदस् तद् आरम्भक-कर्म-क्षय-निमित्तः।  
-संयोगस्य
-वियोगावसानत्वात्।  
+संयोगस्य वियोगावसानत्वात्।  
 तथा ध्रुवं जन्म मृतस्य च  
   
-प्राग्-देह-कृत-कर्म-फलोपभोगार्थं सानुशयस्यैव प्रस्तुतत्वान्न
-जीवन्-मुक्तेर् व्यभिचारः।  
+प्राग्-देह-कृत-कर्म-फलोपभोगार्थं सानुशयस्यैव प्रस्तुतत्वान्न जीवन्-मुक्तेर् व्यभिचारः।  
 तस्माद् एवम् अपरिहार्ये  
   
-परिहर्तुमशक्येऽस्मिञ्जन्मम् अरण-लक्षणे ऽर्थे विषये त्वम् एवं विद्वान् न
-शोचितुम् अर्हसि।  
+परिहर्तुमशक्येऽस्मिञ्जन्मम् अरण-लक्षणे ऽर्थे विषये त्वम् एवं विद्वान् न शोचितुम् अर्हसि।  
 तथाच वक्ष्यतिऋतेऽपि त्वां नभविष्यन्ति सर्वे इति।  
-यदि हि
-त्वया युद्धेनाहन्यमाना एते जीवेयुर् एव तदा युद्धाय शोकस्तवोचितः स्यात् एते
-तु कर्म-क्षयात् स्वयम् एव म्रियन्त इति तत्-परिहारासमर्थस्य तव
-दृष्ट-दुःख-निमित्तः शोको नोचित इति भावः।  
-एवम् अदृष्ट-दुःख-निमित्तेपि
-शोकेतस्मादपरिहार्ये ऽर्थे  
+यदि हि त्वया युद्धेनाहन्यमाना एते जीवेयुर् एव तदा युद्धाय शोकस्तवोचितः स्यात् एते तु कर्म-क्षयात् स्वयम् एव म्रियन्त इति तत्-परिहारासमर्थस्य तव दृष्ट-दुःख-निमित्तः शोको नोचित इति भावः।  
+एवम् अदृष्ट-दुःख-निमित्तेपि शोकेतस्मादपरिहार्ये ऽर्थे  
   
 इत्य् एवोत्तरम्।  
-युद्धाख्यं हि कर्म क्षत्रियस्य नियतम् अग्निहोत्रादिवत्।
-तच् च युध संप्रहारे इत्य् अस्माद् धातोर् निष्पन्नं  
+युद्धाख्यं हि कर्म क्षत्रियस्य नियतम् अग्निहोत्रादिवत्। तच् च युध संप्रहारे इत्य् अस्माद् धातोर् निष्पन्नं  
   
-शत्रुप्राण-वियोगानुकूल-शस्त्र-प्रहार-रूपं विहितत्वाद् अग्नीषोमीयादि-हिंसावन्न
-प्रत्यवाय-जनकम्।  
+शत्रुप्राण-वियोगानुकूल-शस्त्र-प्रहार-रूपं विहितत्वाद् अग्नीषोमीयादि-हिंसावन्न प्रत्यवाय-जनकम्।  
 तथाच गौतमः स्मरति न दोषो  
   
-हिंसायाम् आहवे ऽन्यत्र
-व्यश्वासारथ्यनायुध-कृताञ्जलि-प्रकीर्ण-केश–पराङ्भुखोपविष्ट-स्थल-वृक्षा-रूढ-दूत-गोब्राह्मण-वादिभ्यः
-इति।  
+हिंसायाम् आहवे ऽन्यत्र व्यश्वासारथ्यनायुध-कृताञ्जलि-प्रकीर्ण-केश–पराङ्भुखोपविष्ट-स्थल-वृक्षा-रूढ-दूत-गोब्राह्मण-वादिभ्यः इति।  
   
 ब्राह्मण-ग्रहणं चात्रायोद्धृ-ब्राह्मण-विषयम्।  
-गवादि-प्राय-पाठाद् इति स्थितम्।
-एतच् च सर्वंस्व-धर्मम् अपि चावेक्ष्य इत्य्-अत्र स्पष्टी-करिष्यते।  
-तथाच
-युद्ध-लक्षणे ऽर्थेऽग्निहोत्रादिवद्विहितत्वाद् अपरिहार्ये परिहर्तुम् अशक्ये
-तदकरणे प्रत्यवाय-प्रसङ्गात् त्वम् अदृष्ट-दुःख-भयेन शोचितुं नार्हसीति पूर्ववत्।
-यदि तु युद्धाख्यं कर्म काम्यम् एव य आहवेषु  
-युध्यन्ते भूम्य्-अर्थम् अपराङ्मुखाः।
-अकूटैर् आयुधैर् यान्ति ते स्वर्गं योगिनो यथा॥  
-इति याज्ञवल्क्य-वचनात् हतो वा
-प्राप्स्यसि स्वर्गं जित्वा वा भोक्ष्यसे महीम् इति भगवद्-वचनाच् च तदापि
-प्रारब्धस्य काम्यस्याप्यवश्य-परिसमापनीयत्यवे नित्य-तुल्यत्वात् त्वया च
-युद्धस्य प्रारब्धत्वाद् अपरिहार्यत्वं तुल्यम् एव।  
-अथवा आत्म-नित्यत्व-पक्ष एव
-श्लोक-द्वयं अर्जुनस्य परमास्तिकस्य वेद-बाह्य-मताभ्युपगमासंभवात्।  
-अक्षर-योजना
-तु नित्यश्चासौ  
+गवादि-प्राय-पाठाद् इति स्थितम्। एतच् च सर्वंस्व-धर्मम् अपि चावेक्ष्य इत्य्-अत्र स्पष्टी-करिष्यते।  
+तथाच युद्ध-लक्षणे ऽर्थेऽग्निहोत्रादिवद्विहितत्वाद् अपरिहार्ये परिहर्तुम् अशक्ये तदकरणे प्रत्यवाय-प्रसङ्गात् त्वम् अदृष्ट-दुःख-भयेन शोचितुं नार्हसीति पूर्ववत्। यदि तु युद्धाख्यं कर्म काम्यम् एव य आहवेषु  
+युध्यन्ते भूम्य्-अर्थम् अपराङ्मुखाः। अकूटैर् आयुधैर् यान्ति ते स्वर्गं योगिनो यथा॥  
+इति याज्ञवल्क्य-वचनात् हतो वा प्राप्स्यसि स्वर्गं जित्वा वा भोक्ष्यसे महीम् इति भगवद्-वचनाच् च तदापि प्रारब्धस्य काम्यस्याप्यवश्य-परिसमापनीयत्यवे नित्य-तुल्यत्वात् त्वया च युद्धस्य प्रारब्धत्वाद् अपरिहार्यत्वं तुल्यम् एव।  
+अथवा आत्म-नित्यत्व-पक्ष एव श्लोक-द्वयं अर्जुनस्य परमास्तिकस्य वेद-बाह्य-मताभ्युपगमासंभवात्।  
+अक्षर-योजना तु नित्यश्चासौ  
   
 देहेन्द्रियादि-संबन्ध-वशाज्जातश् चेति।  
-नित्य-जातस् तम् एनम् आत्मानं नित्यम् अपि
-सन्तं जातं चेन्मन्यसे तथा नित्यम् अपि सन्तं मृतं चेन्मन्यसे तथापि त्वं
-नानुशोचितुमर्हसीति प्रतिज्ञाय हेतुम् आह जातस्य हीत्यादिना।  
-नित्यस्य
-जातत्वं मृतत्वं च प्राग्-व्याख्यातम्।  
+नित्य-जातस् तम् एनम् आत्मानं नित्यम् अपि सन्तं जातं चेन्मन्यसे तथा नित्यम् अपि सन्तं मृतं चेन्मन्यसे तथापि त्वं नानुशोचितुमर्हसीति प्रतिज्ञाय हेतुम् आह जातस्य हीत्यादिना।  
+नित्यस्य जातत्वं मृतत्वं च प्राग्-व्याख्यातम्।  
   
 स्पष्टम् अन्यम्।  
 भाष्यम् अप्य् अस्मिन् पक्षे योजनीयम्।
@@ -980,6 +979,10 @@ tvam, you; na arhasi, ought not; socitum, to grieve.
 <details><summary>Mahadeva Sastri</summary>
 
 To that which is born, death is indeed certain; and to that which is dead, birth is certain. Wherefore, about the unavoidable thing, thou oughtst not to grieve.
+
+To that which has had birth, death happens without failure, and birth is sure to happen to that which is dead. Since birth and death are unavoidable, therefore you ought not to grieve regarding such an unavoidable thing. If death is natural to that which has had birth, and if birth is natural to that which has had death, the thing is unavoidable. Regarding such an unavoidable thing you ought not to grieve.
+
+Neither is it proper to grieve regarding beings which are mere combinations of (material) causes and effects; for,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1253,7 +1256,7 @@ To that which is born, death is indeed certain; and to that which is dead, birth
 
 नन्व् एवं यदि क्षेमतरं स्यात् तर्हि शोकाभावे  
 नैवेदृशं क्षेमम् इति शोक-तदभावयोर् विशेष–सद्-भावेनाविशेषः कथम् उक्त इति चेन्न।  
-'यदि माम-प्रतीकार०' इत्यादि-चरण-त्रय-प्रतिपादितस्य तर्कस्य यथा संभवो न तथा ' तन्मे क्षेमतरं भवेत् ' इति चतुर्थ-चरण-प्रतिपादितस्य।  
+'यदि माम-प्रतीकार॰' इत्यादि-चरण-त्रय-प्रतिपादितस्य तर्कस्य यथा संभवो न तथा ' तन्मे क्षेमतरं भवेत् ' इति चतुर्थ-चरण-प्रतिपादितस्य।  
 क्षेमतर-प्राप्ति-कल्पनाया मोह-मूलकत्वात्।
 
 धर्म्याद् धि युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य न विद्यते '
@@ -1265,6 +1268,24 @@ To that which is born, death is indeed certain; and to that which is dead, birth
 यतो दयया न्यस्त-शस्त्रम् अप्य् अर्जुनं भीष्मद्रोणादयो न बहु मन्येरन्निति।  
 एवं द्वितीयादि-पञ्चमान्तैश्चतुर्भिः प्रकरणैर् यत् कारण-चतुष्टयं प्रतिपादितं तस्याऽऽवश्यकत्वं प्रदर्शितम्।
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+यत्तु अहमर्थस्थलेऽहमित्येतावन्मात्रस्याहन्त्वप्रकारतानिरूपितानवच्छिन्नाहमर्थनिष्ठविशेष्यताकस्यापि विरोधित्वं तस्याभावेऽहमर्थनिष्ठनिरवच्छिन्नविशेष्यताकाहन्त्वतदभावकोटिताकत्वेनाप्यभ्युपगम्यमानस्य संशयस्याहमर्थनिष्ठनिरवच्छिन्नविशेष्यताकाहन्त्वावच्छिन्नभेदप्रकारताकविपरीतज्ञानस्यापि वा भवेत् समुदय इति विरोध्युकज्ञानस्य सर्वदा सत्त्वकल्पनमिति । तच्च, बाध्यपदार्थे क्लृप्तेनेत्यादिग्रन्थविरोधात् । उक्तज्ञानस्य विरोधितार्या द्वितीयस्य संशयरूपतया अक्लृप्तत्वेन तत्कल्पनस्यानौचित्यात् । स्वयं तथाभ्युपगतवतस्तयोक्तेः विरोधस्य दुष्परिहरत्वादिति । अथोक्ताविरोधिक्तानस्य सर्वदैव सत्त्वे उक्तसंशयविपरीतज्ञानयोः सदैवोत्पत्त्यत्वेनालीकतया तदभावहेतुनोक्तविपरीतज्ञानसाधनासम्भव इति चेन्न । ज्ञानीयस्वनिष्ठेदन्त्वावच्छिन्नविशेष्यतात्वावच्छेदेनाहन्त्वावच्छिन्नभेदप्रकारता निरूपकत्वाथ भाव हेतुनोक्त विरोधिक्तानविशिष्टज्ञानीयलस्य साध्यत्वात् । वैशिष्ट्यं चैककालावलिच्छिन्नैकपुरुषवृत्तित्वमिति । इदंत्वावच्छिन्नधार्मिका ऽहन्त्वसंशयेऽहन्त्वावच्छिन्नस्य संशयादिधर्मित्वासंभवात्तस्य सर्वसंशयेत्यादिग्रन्थसंगतिः । आत्मनोऽभासमानत्व इति । नन्वात्मनोऽभान आत्मरूपस्य विशेषणस्य विशेष्यस्य वा ज्ञानाभावात्कारणविरहादेव मयि घटज्ञानं नवा अहं घटज्ञानवान्नवेति संशयो न स्यात् भाने च घटज्ञाननिश्चयस्यैव संभवादियमनुपपत्तिरितिचेन्न । भासमानत्वे चात्मनो घटज्ञानोत्पत्तिक्षण एव मयि घटज्ञानं अहं घटज्ञानवानिति निश्चयस्य सदा संभवात् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यद्यप्यत्र भीष्माद्यात्ममरणनिमित्तशोकनिरासाय तन्मरणस्यापरिहार्यत्वं वक्तुं जातस्य हि ध्रुवो मृत्युरित्येतावदेवालम्, ध्रुवं जन्म मृतस्य चेति व्यर्थे जन्मनिमित्तशोकस्याप्रस्तुतत्वात्, वेदबाह्योत्प्रेक्षितदेहात्मवादावलम्बनेनात्मनाशं मन्यमानं प्रति ऽपुण्यः पुण्येन पापः पापेनऽ इत्यादिवेदैकगम्यं मृतस्य पुनर्जन्मवर्णनमप्ययुक्तम् ; तथापि पूर्वश्लोके ऽनित्यजातं नित्यं वा मृतं मन्यसेऽ इति वदता भगवता मतद्वयं क्रोडीकृतम्। तत्र ऽदेहस्यैवात्मत्वादात्मनो जन्ममरणे स्तःऽ इत्येकं मतम्; ऽदेहातिरिक्तो नित्य एव चात्मा श्रुतिप्रामाण्यात्, तस्यैव तु देहसंयोगवियोगात्मके जन्ममरणे अपि स्तः जातेष्टेः श्राद्धस्य च श्रुत्यैव विधानात्ऽ इत्यपरं मतम्। आद्यमते नित्यजातं नित्यं मृतमित्यस्यावश्यजातमवश्यं मृतं चेत्यर्थः। द्वितीयमते, नित्यश्चासौ जातश्चेति तथा, स्वरूपेण नित्यमपि देहयोगरूपजन्मवन्तं तद्वियोगरूपमरणवन्तं चेत्यर्थः। तत्र च आद्यमते भीष्माद्यात्ममरणप्रयुक्त एवार्जुनस्य शोकः, द्वितीयमते तु मृतस्य श्रुतिबलात्पूर्वदेहकृतकर्मफलभोगार्थे देहान्तरसंबन्धरूपं गर्भवासादिरूपं शास्पदं च पुनर्जन्मावश्यंभावीति भीष्माद्यात्मनामपि तथाविधे मरणजन्मनी मन्यमानस्यार्जुनस्य तदुभयप्रयुक्तः शोकः। एवं पूर्वश्लोकोक्तशोकद्वयनिरासार्थं प्रवृत्तेऽस्मिन्श्लोके प्रथमपादेनाद्यशोकनिरासायात्ममरणस्यापरिहार्यत्वं वक्तुं जातस्य हि ध्रुवो मृत्युरित्युक्तम्। तत्र प्रत्यक्षप्रसिद्धप्रदर्शनाय हि-शब्दः। द्वितीयपादेन तु जन्ममरणोभयप्रयुक्तद्वितीयशोकनिरासायात्मनि तदुभयस्यापरिहार्यत्वं वक्तुं मृतस्य ध्रुवं जन्म, चकाराज्जातस्य ध्रुवं मरणं चेति जन्ममरणयोरवश्यंभावित्वमुक्तम्। अतो न वैयर्थ्ये न वा श्रुत्येकगम्यस्य मृतपुनर्जन्मनोऽनुपपत्तिः, द्वितीयमते श्रुतिप्रामाण्योपगमात् मृतस्येत्यनेन पूर्वकर्मफलभोगाय सानुशयस्यैव मृतस्य विवक्षितत्वात्; जीवन्मुक्ते विदेहमुक्ते च निरनुशयमृते न व्यभिचारः। तस्मादिति। यस्मादुक्तरीत्या जन्ममरणयोरात्मन्यवश्यंभावित्वं तस्मात् अपरिहार्ये परिहर्तुमशये जन्ममरणरूपेऽर्थे शोचितुं नार्हसि । नन्वपरिहार्य एव पित्रादिमरणे लोकः सर्वोऽपि शोचतीत्यत उक्तं त्वमिति । ऽदुःखान्यपरिहार्याणि प्राप्य मूढो विषीदति । दुरितक्षपणानीति मत्वा धीरस्तु हृष्यतिऽ इति वचनोक्तरीत्या मूढानामनुशोचनेऽपि धीराणां तदसंभवान्महाधीरत्वं न शोचितुमर्हसीत्यर्थः। ननु भीष्माद्यात्मनां मरणं भविष्यतीति न मे शोकः येनापरिहार्येऽर्थे स न युज्येत, किं तु मन्निमित्तमेषां मरणं भविष्यत्येव, तच्च मरणं युद्धं त्यजता मया परिहर्तुं शक्यमेवेति नायमपरिहार्यविषयः शोक इति शङ्कायामप्येतदेवोत्तरम् —तस्मादपरिहार्येऽर्थ इति। ऽयदहंकारमाश्रित्य न योत्स्य इति मन्यसे । मिथ्यैष व्यवसायस्ते प्रकृतिस्त्वां नियोक्ष्यतिऽ ऽकर्तुं नेच्छसि यन्मोहात्करिष्यस्यवशोऽपि तत्ऽ इति वक्ष्यमाणरीत्या त्वन्निमित्तमपि भीष्मादिमरणं त्वयात्र परिहर्तुमशक्यमेवेति भावः ।  
+एवं देह एवात्मेति मते देहातिरिक्त एवात्मा स्वरूपेण नित्योऽपि देहयोगवियोगाभ्यां जन्ममरणीति मतेऽपि जन्ममरणयोरपरिहार्यत्वान्न शोको युक्त इत्युक्तम् । अथास्मिन्नेव मतद्वये हेत्वन्तरेणापि न शोकावकाश इत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+हि यस्मात् कारणात् जातस्य उत्पन्नस्य ‘स्वारंभककर्मक्षये स्वारंभकं च तत् कर्म च स्वारंभककर्म स्वारंभककर्मणः क्षयः स्वारंभककर्मक्षयः तस्मिन्’ मृत्युः ध्रुवः निश्चितः अस्ति । चेत्यपरं मृतस्य देहकृतेन कर्मणा जन्म ध्रुवं निश्चितं अस्ति ।
+
+तस्मात् कारणात् त्वं विद्वान् अवश्यंभाविनि अर्थे जन्ममरणलक्षणार्थे शोचितुं नार्हसि न योग्यो भवसि । कथंभूते अर्थे । अपरिहार्ये परिहर्तुं दूरीकर्तुं योग्यो न भवतीति अपरिहार्यः तस्मिन् ।  
+कश्चित् पुरुषः एनं आत्मानं ‘ शास्त्राचार्योपदेशाभ्यां शास्त्रं च आचार्योपदेशश्च शास्त्राचार्योपदेशौ ताभ्यां’ आश्चर्यवत् पश्यति । तथैव अन्यः अन्यपुरुषः एनं आत्मानं आश्चर्यवत् वदति । चेत्यपरं अन्यः पुरुषः एनं आत्मानं आश्चर्यवत् शृणोति । कश्चित् विपरीतभावनाभिभूतः पुरुषः एनं आत्मानं श्रुत्वापि न वेद ।
 </details>
 </details>
 
@@ -1280,9 +1301,14 @@ To that which is born, death is indeed certain; and to that which is dead, birth
 
 <details><summary>जयतीर्थः</summary>
 
-॥2.27॥ अनेनैव अभिप्रायेण एतदेकवाक्यतयोत्तरं श्लोकद्वयं क्रमेणावतारयति
-**कुत** इति। शङ्कामनूद्य तथापि न शोचितुमर्हसीत्युक्तम् तत्र को
-हेतुरित्यर्थः।
+॥2.27॥ अनेनैव अभिप्रायेण एतदेकवाक्यतयोत्तरं श्लोकद्वयं क्रमेणावतारयति **कुत** इति। शङ्कामनूद्य तथापि न शोचितुमर्हसीत्युक्तम् तत्र को हेतुरित्यर्थः।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+जननमरणनियमोऽत्र शोकनिवारणे हेतुतयोक्तः स्फुटं प्रतीयते । प्रागभिप्रेते जीवस्यास्वातन्त्र्ये च हेतुतयाऽभिमत इति भावेनाऽह ॥ तन्मादिति ॥ तस्माज्जननादिनियमवत्त्वादेव । अत्र जीवे स्वातन्त्र्यबुद्धिश्च न कार्येत्यर्थः ॥
+
+यदि जीवे नाश्चर्यबुद्धिः कार्या तर्हि कुत्रासौ कार्या? ईस्वर इत्युक्तमिति चेत्सत्यम् । किं ततोऽन्यत्रापि क्वचिदित्याशंक्य तत्परिहारत्वेनोक्तोपसंहाररूपं श्लोकमवतारयति ॥ किं तर्हीति ॥ नन्वत्राश्चर्योऽन्य एव, ईश्वरस्तु तत्सदृश एव, न स्वयमाश्चर्य इति प्रतीतेः कथमाश्चर्यो भगवानेवेत्युच्यत इत्यत आह ॥ आश्चर्यमिति ॥ आश्चर्यवदित्यनेन नेश्वरस्यानाश्चर्यत्वमभिप्रेयते किन्त्वाश्चर्यस्यैव सत आश्चर्योपमत्वमुच्यत इति भावः । एवमपि भगवदितरस्य स्वातन्त्र्यमङ्गीकार्यम् । तस्यैव स्वतन्त्रतायामाश्चर्यवदित्युक्त्यसम्भवात् । स्वोपमायाः क्वाप्यदर्शनात् । तथाच
 </details>
 
 <details><summary>Subba Rau</summary>
@@ -1290,6 +1316,49 @@ To that which is born, death is indeed certain; and to that which is dead, birth
 For, certain is death for the born, and certain is birth for the dead, therefore in matters inevitable thou shouldst not grieve.
 
 Further, if thou knowest that he is invariably born and he is invariably dead, &c.
+
+A. This point is further elucidated with a description of the nature of birth and death in the following:
+
+V. Further means; Let all the explanation given before stand aside and an appeal be made to thine own observation and knowledge. When thou art perceiving that birth and death invariably befall creatures and they succeed each other, and when thou understandest this alternation of states cannot stop till final release, this piece of observation and knowledge should make thee see the impropriety of grieving. Grief for what is inevitable can be of no avail. Thus the reason for abandoning grief, is given in the same verse. Then it should be seen, the next two verses simply recapitulate this invariable law; and the explanation of birth and death is meant to bring out more clearly the fact that the soul is a dependent existence. So at the end of verse 28, the purport of the two verses should be understood thus: "Therefore, it is not fit to lament the birth and death for the soul, since they are inevitable, and likewise it is not fit to think him to be absolute. For if he were absolute it would be in consistent and impossible to suppose that he should be subject to such limitations. (28.)
+
+A. Then who should be thought Absolute? In verse 23 it has been said that the Lord should known as absolute; but it has not been said that the Lord alone should be so thought. Now this doubt, viz., that some body else might also be absolute is cleared by the use of the affix vat and the absolute and infinite nature of the Lord is conveyed in conclusion in the following verse.
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+अनेनैवाभिप्रायेणेति ॥ अङ्गीकृत्यात्मनित्यत्वं प्रकारान्तरेण शोकशङ्केयमित्यभि-प्रायेणेत्यर्थः । शङ्कामनूद्येति ॥ अथ चैनमित्यनेनेति शेषः ॥ २७ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ अनेनैवेति ॥ आत्मनित्यत्वाङ्गीकाराभिप्रायेणैवेत्यर्थः ॥ शङ्कामनूद्येति ॥ ‘अथ चैनम्’ इति श्लोके पूर्वार्धेनेत्यर्थः ॥ तथाऽपीति ॥ उत्तरार्धेनेत्यर्थः ॥ २७ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+अनेनैवेति ॥ ‘अस्त्वेवमात्मनो नित्यत्वम्’ इत्यात्मनित्यत्वमङ्गीकृत्यैव प्रकारान्तरेण शोकशङ्केत्युक्ताभिप्रायेणैवेत्यर्थः । एतदेकवाक्यतयेति । उक्तार्थे हेतुसमर्पकतया ‘नानुशोचितु-मर्हसि’ इत्यनेनैकवाक्यतयेत्यर्थः । अनूद्य ‘अथ चैनम्’ इत्यर्धेन । भाष्ये अशोकः कुतः प्राप्त इत्यत उक्तं तथाऽपि त्वमिति ॥
+
+गीताश्लोकाक्षरार्थः– कुतो हेतोरशोक इति चेन्नियतत्वादित्युच्यते जातस्येति । हि यस्माद् ध्रुवो नियतः मृत्युर्मृतिः, तस्माद् जन्ममृत्योर्नियतत्वाद् अपरिहार्येऽर्थे मया युद्धाकरणमात्रेण तन्निमित्तशोकाभाव इति परिहर्तुमनर्हेऽर्थे ॥ २७ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+शङ्कामनूद्येति ॥ ‘अथ चैनम्’ इति पूर्वार्धेनेति योज्यम् ॥ इत्युक्तमिति ॥ उत्तरार्धेनोक्त-मित्यर्थः ॥ २७ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+‘देहिनोऽस्मिन्’ इत्यत्र देहनाशाच्छोकः परिहृतः ॥ २७ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+तस्मान्नात्राश्चर्यबुद्धिः कर्तव्या ॥ २७ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+हि यतः जातस्य स्वकृतकर्मवशाल्लब्धदेहेन्द्रियादिसम्बन्धस्य स्थिरस्यात्मनो ध्रुवः आवश्यकः मृत्युः तच्छरीरादिविच्छेदः। तथा मृतस्य विगतदेहेन्द्रियसम्बन्धकस्य ध्रुवं जन्म प्राग्देहकृतकर्मफलभोगार्थम्। सानुशयस्यैव संसारिणः प्रस्तुतत्वान्न मुक्तेषु व्यभिचारः। तस्मात् एवम् अपरिहार्येऽर्थे परिहर्तुमशक्ये जन्ममरणादिरूपेऽर्थे त्वं विद्वान् शोचितुं नार्हसि । नन्वात्मानमुद्दिश्याशोच्यत्वेऽपि भूतसङ्घातशरीराण्युद्देश्य शोचामीत्यत आह - अव्यक्तादीनीति॥
 </details>
 </details>
 
@@ -1323,19 +1392,12 @@ Further, if thou knowest that he is invariably born and he is invariably dead, &
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥2.27॥ कुत इत्यत आह। हि यतः। जातस्येति। मृत्युर्ध्रुवो मृतस्य च
-ध्रुवमवर्जनीयं जन्म। एवमवर्जनीयेऽर्थे न शोचितुमर्हसि।
+॥2.27॥ कुत इत्यत आह। हि यतः। जातस्येति। मृत्युर्ध्रुवो मृतस्य च ध्रुवमवर्जनीयं जन्म। एवमवर्जनीयेऽर्थे न शोचितुमर्हसि।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥2.27॥ ननु स्वसमानाभावान्निर्बले तु शोकः कर्तव्य एवेति चेत्तत्राह
-जातस्येति। जातस्य देहस्य मृत्युर्ध्रुवः मृतस्य ध्रुवं जन्म
-भवतीत्यर्थः। अत्रायमर्थः जातस्य गृहीतजन्मनो येन मृत्युर्निर्मितस्तस्य
-तेनैव मृत्युर्ध्रुवो निश्चितस्तस्माद्येषां मृत्युस्त्वयैव निर्मितः स च
-तथैव भविष्यति। तस्माद्यद्यथा ईश्वरनिर्मितं तत्तथैव भविष्यतीत्यपरिहार्ये
-सर्वथा भाव्येऽर्थे त्वं न शोचितुं योग्योऽसीत्यर्थः। हीति युक्तोऽयमर्थः।
-ईश्वरकृतं कोऽन्यथा कर्तुं समर्थः।
+॥2.27॥ ननु स्वसमानाभावान्निर्बले तु शोकः कर्तव्य एवेति चेत्तत्राह जातस्येति। जातस्य देहस्य मृत्युर्ध्रुवः मृतस्य ध्रुवं जन्म भवतीत्यर्थः। अत्रायमर्थः जातस्य गृहीतजन्मनो येन मृत्युर्निर्मितस्तस्य तेनैव मृत्युर्ध्रुवो निश्चितस्तस्माद्येषां मृत्युस्त्वयैव निर्मितः स च तथैव भविष्यति। तस्माद्यद्यथा ईश्वरनिर्मितं तत्तथैव भविष्यतीत्यपरिहार्ये सर्वथा भाव्येऽर्थे त्वं न शोचितुं योग्योऽसीत्यर्थः। हीति युक्तोऽयमर्थः। ईश्वरकृतं कोऽन्यथा कर्तुं समर्थः।
 </details>
 </details>
 
@@ -1345,10 +1407,158 @@ Further, if thou knowest that he is invariably born and he is invariably dead, &
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥2.27॥ कुत इत्यत आह **जातस्येति।** हि यस्माज्जातस्य
-स्वारम्भककर्मक्षये मृत्युर्धुवो निश्चितः। मृतस्य तत्तद्देहकृतेन कर्मणा
-जन्मापि ध्रुवमेव। तत्तस्मादेवमपरिहार्येऽर्थेऽवश्यंभाविनि
-जन्ममरणलक्षणेऽर्थे त्वं विद्वाञ्शोचितुं नार्हसि। योग्यो न भवसीत्यर्थः।  
+॥2.27॥ कुत इत्यत आह **जातस्येति।** हि यस्माज्जातस्य स्वारम्भककर्मक्षये मृत्युर्धुवो निश्चितः। मृतस्य तत्तद्देहकृतेन कर्मणा जन्मापि ध्रुवमेव। तत्तस्मादेवमपरिहार्येऽर्थेऽवश्यंभाविनि जन्ममरणलक्षणेऽर्थे त्वं विद्वाञ्शोचितुं नार्हसि। योग्यो न भवसीत्यर्थः।  
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/02_sAnkhya-yogaH_sarva-/27_jAtasya_hi.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+हि यस्मात् तस्य स्वारम्भक-कर्म-क्षये मृत्युर् ध्रुवो निश्चितः । मृतस्य च तद्-देह-कृतेन कर्मणा जन्मापि ध्रुवम् एव । अपरिहार्ये ऽर्थे इति मृत्युर् जन्म च परिहर्तुम् अ]चक्यम् एव इत्य् अर्थः ॥२७॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ शरीरातिरिक्तो नित्य आत्मा । तस्यापूर्व-शरीरेन्द्रिय-योगो जन्म । पूर्व-शरीरेन्द्रिय-वियोगस् तु मरणं तद्-उभयं च धर्माधर्म-हेतुकत्वात् तद्-आश्रयस्य नित्यस्यात्मनो मुख्यम्, तद्-अतिरिक्तस्य शरीरस्य तु गौणम् । तस्यानित्यस्य कृत-हान्य-कृताभ्यागम-प्रसङ्गेन तद्-आश्रयत्वानुपपत्तेर् इति तार्किका मन्यन्ते । तत्-पक्षे ऽप्य् आत्मनः शोच्यत्वं परिहरति जातस्येति । हिर् हेतौ । जातस्य स्व-कर्म-वशात् प्राप्त-शरीरादि-योगस्य नित्यस्याप्य् आत्मनस् तद्-आरम्भक-कर्म-क्षय-हेतुको मृत्युर् ध्रुवो निश्चितः । मृतस्य तच्-छरीर-कृत-कर्म-हेतुकं जन्म च ध्रुवं स्यात् । तस्माद् एवम् अपरिहार्ये परिहर्तुम् अशक्ये जन्म-मरणात्मके ऽर्थे त्वं विद्वान् शोचितुं नार्हसि । त्वयि युद्धान् निवृत्ते ऽप्य् एते स्वारम्भके कर्मणि क्षीणे सति मरिष्यन्त्य् एव । तव तु स्वधर्माद् विच्युतिर् भाविनीति भावः ॥२७॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/02_sAnkhya-yogaH_sarva-/27_jAtasya_hi.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+०कुतस्तत्राह-जातस्येति । उत्पन्नस्य विनाशोऽवश्यंभावी तच्छरीरारम्भकर्मणां नियतकालस्थायित्वनियमात् । मृतस्य च पूर्वदेहकृतस्योत्तरदेहसम्बन्धहेतुकर्मणो विद्यमानत्वाज्जन्माप्यवर्जनीयं, हेतुसत्त्वे कार्योत्पत्तेः सम्भवात्। यस्मादेवं तस्मादपरिहार्येऽर्थे तत्तत्कर्माधीनावर्जनीयजन्ममरणपदार्थे त्वं शोचितुं नार्हसि ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+जातस्य हि ध्रुवो मृत्युर् ध्रुवं जन्म मृतस्य च । तस्माद् अपरिहार्ये ऽर्थे न त्वं शोचितुम् अर्हसि ॥
+
+येन कर्मणा जन्मारम्भस् तस्य कर्मणः क्षये ध्रुवो भावी मृत्युः । मृतस्य चावश्यम्भाविशरीरग्रहणम् । शरीरान्तरारम्भकारणानाम् अन्येषां विद्यमानत्वात् पुनः शरीरं पुनः कर्मेति
+
+१. निष्पन्नोभितव २. किञ्च२५ ३. नानुशोचिन्नतुमर्हसि ४. ... चिंस^ योन्द्रियगोचरोगवादिस्म ... चिन्ततीयश्च ५. तवोत्क्नम् ६. शरीरैद्रियोपाधि^ ७. नथापि ८. कर्तुमित्याह २६ ९. अथच्चैनं १०. मत्यसे ११. नानुशोचित्नुमर्हति १२. कस्मादौयाधिकयोर्जुन्मनाशयोरपरिहार्य्यत्वान्नदाह २७ १३. जन्मारव्रन्तस्य कर्मणः क्षेपे ध्रुव भावीमृत्युर्मृतस्य १४. भाविशरीरप्रहणं ततीरान्तरारम्भकारणामन्येषां
+
+संसारचक्रस्यानादित्वात् । एवं व्याख्यायमाने ध्रुवं जन्म मृतस्य (च) इति श्लोकार्थो ऽवकल्पते । नैरात्म्यवादिदर्शनाभ्युपगमेन व्याख्याने मृतस्य पुनर्जन्माभावाद् अनुपपत्तिः स्यात् ॥ २८ ॥
+
+इतश् च शोककरणम् अयुक्तम् ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+कःशृणोति?कश्चिदेवशृणोति।अद्भुततुल्यःएवशृणोति।
+
+तथैवकश्चित्अद्भुततुल्यःश्रुत्वाअपि_वेत्तिवानवेति_सन्देहः।
+
+अस्यद्रष्टा,वक्ता,श्रोतादुर्लभः!
+
+A rare, extremely great person beholds Atma.
+
+Similarly, only a marvelous person talks of It.
+
+Yet another person alone hears about It.
+
+No one knows it aright even after beholding It , and even after speaking about It and even after listening about It !
+
+_లోకంలోపణ్డితులుకూడాదుఃఖించుటనుచూస్తూఉంటాముకదా_అంటావా.
+
+దీనికికారణం ఆత్మజ్ఞానముబహుదుర్లభమైంది.
+
+ఒకఅద్భుతతుల్యుడైనవ్యక్తిమాత్రమేఈఆత్మనుదర్శిస్తాడు.
+
+మఱిఒకఅద్భుతతుల్యుడుమాత్రమేఈఆత్మనువిస్మయంగావర్ణిస్తాడు.
+
+ఇంకాఒకఅద్భుతతుల్యుడైనవాడుమాత్రమేఈఆత్మగుఱించిసవిస్మయంగా
+
+వింటాడు.
+
+మఱిఒకడైతేదాన్నిచూసి,చెప్పి,వినికూడాతెలుసుకోలేకుండాపోతున్నాడు.
+
+ఏనమ్-ఈఆత్మను
+
+ఆశ్చర్యవత్-ఆశ్చర్యతుల్యుడైన
+
+కశ్చిత్-ఒకడు
+
+పశ్యతి-చూచును(తెలుసుకొనును).పశ్యతిఅనేధాతువుప్రేక్షణార్థకముకాదు;
+
+జ్ఞానార్థకము.
+
+తథాఏవచ-అట్లాగే
+
+ఆశ్చర్యవత్-అద్భుతతుల్యుడైన
+
+అన్యః-మఱిఒకడు
+
+వదతి-వర్ణిస్తాడు.
+
+ఏనమ్-దీనిని
+
+ఆశ్చర్యవత్-అద్భుతతుల్యుడైన
+
+అన్యఃచ-ఇంకాఒకడు
+
+శృణోతి-వింటాడు.
+
+కశ్చిత్ఏవచ-మఱిఒకడెవడో
+
+శ్రుత్వాఅపి-వినికూడా
+
+ఏనంనవేద-దీన్నితెలుసుకోలేకపోతున్నాడు.
+
+ఆత్మదుర్విజ్ఞేయము.
+
+మొదటకనబడకుండుట,వర్తమానంలోకనుపించుట,తుదలోమళ్ళీకనబడక
+
+పోవుట-ఇదిఅంతాభ్రాన్తి.భ్రాన్తికికారణముఅజ్ఞానము/అవిద్య.అజ్ఞానంవల్ల
+
+ఆత్మబోధపడుటలేదు.
+
+ఆశ్చర్యంతోసమానంకనుకఆశ్చర్యవత్.तेनतुल्यंक्रियाचेद्वतिःఅనేవ్యాకరణసూత్రం
+
+వల్లఆశ్చర్య\+వతిప్రత్యయము=ఆశ్చర్యవత్అనేరూపంఏర్పడుతుంది.
+
+జన్మజన్మాన్తరాలలోచేసిన_నిష్కామకర్మలతో_చిత్తశుద్ధికలవాడుమాత్రమే
+
+ఆత్మను సాక్షాత్కరింపజేసుకుంటాడు.ఆత్మకుచూడబడుటఅనేదిసంభవించదు
+
+కనుక'పశ్యతి'ధాతువుకుచూచుటఅనేఅర్థానికిబదులుగాతెలియుటఅనిఅర్థము
+
+(दृशोनालोचने).
+
+ఇంకొకడుతానుతెలుసుకున్నनजायतेమొదలైనవేదవాక్కులతోఏర్పడిన
+
+ఆత్మజ్ఞానాన్ని/జ్ఞానస్వరూపాన్నిఇతరులకుచెపుతున్నాడు.
+
+మఱిఒకఆత్మజ్ఞానిమౌనాన్నిఆశ్రయిస్తున్నాడు!లేదాచిన్నపిల్లవానివలె
+
+అమాయికంగా ఉంటున్నాడు(पाण्डित्यंनिर्विद्यबालवत्तिष्ठेत्).
+
+यततामपिसिद्धानांकश्चित्मांवेत्तितत्त्वतः।జ్ఞానులైనమనుష్యులసహస్రంలోఎవడో
+
+ఒక్కడుమాత్రమేతత్త్వతఃతెలుసుకుంటున్నాడు-తెలిసి,మాట్లాడి,విని,అవగతంచేసుకోగలిగినవారుదుర్లభులు.కనుకఆత్మదుర్విజ్ఞేయము!
+
+आश्चर्योवक्ताकुशलोऽस्यलब्धाआश्चर्योज्ञाताकुशलानुशिष्टः
+
+అనేమంత్రంఇక్కడఅనుసంధానయోగ్యము,ఇతిభావః....mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+जननमरणयोः शरीरस्वभावत्वमेव प्रतिपादयति । जातस्य उत्पन्नस्य हि शरीरस्य मृत्युर्मरणं ध्रुवः स्थिरः । एवं मृतस्य पुनरपि जन्म उत्पत्तिश्च ध्रुवो निश्चितः । एवमुत्पत्तिविनाशावस्य स्वभावाविति हि मन्यसे त्वम् । तस्मात्कारणात् अपरिहार्ये केनापि परिहर्तुमशक्येऽर्थे विषयेऽस्मिन् त्वं शोचितुं शोकं कर्तुं नार्हस्येव । गन्तुमेवागतोऽयं देहः कथं वाऽत्र तिष्ठेत् ? जीविते को हि विश्रंभः मृत्यौ प्रत्यर्थिनि स्थिते इति ह्यश्वघोषो वदति बुद्धचरिते । अत एव कालिदासोक्तिरपि सङ्गच्छते । क्षणमप्यवतिष्ठते स्वसन् यदि जन्तुर्ननु लाभवानसौ इति सः शरीरस्य क्षणकालिकमवस्थान? तस्यैव किमर्थं प्राधान्यं देयम् ? इत्ययमंशः बसवार्यमर्त्यम् । आचार एव त्रिदशालयः स्यादाचारलोपः खलु दुर्गतिर्हि ॥ मद्वर्तने तं गुरुसङ्गमार्य प्रमाणमित्यात्मविनिश्चयोऽसौ । इति स्वानुभवप्रामाण्येन शीलशुद्धेर्महत्त्वं तदर्थमुपयुज्यमानस्य देहस्य पावित्र्यं च बसवार्यो निरूपयति । य एव देहस्य सदुपयोगेन लोककल्याणं साधयति सर्वदा सर्वेषां हितमेव चिंतयति च स एव शरीरी सत्कुलप्रसूतः इति भाव्यते । स्वार्थं विस्मृत्य परार्थमेव यो जीवति तस्यैव शरीरं सफलीभवति ।  
+स्वार्थसाधनपूर्वकं परार्थमपि यः संपादयति तस्यापि शरीरं न कदापि प्रमादमाचरेत किंतु स्वार्थसाधनार्थं परेभ्यो यः क्लेशं उत्पादयति तस्य तावत् शरीरं सदैव बन्धकं भवेत् । तादृशं शरीरिणमनुभविनो निन्दन्ति । य एव जीवान्विनिहन्ति नित्यं स एव भाव्योऽन्त्यज इत्यजस्रम् । तथैव योऽश्नाति परान्नमेव स एव भाव्योऽन्त्यज इत्यजस्रम् । यैरेव सर्वत्र हितं विचिंत्यते तेषां कुलं नैव विचारणीयम् । सर्वेषु जीवेषु हिताभिशांसकाः सङ्गार्यभक्ताः कुलजाः प्रकीर्तिताः इति देहिभिर्देहसहकारेण सार्वजनिकं हितं सम्यक् साधनीयम् । नो चेत् पवित्रं तदीयं
+
+जीवनं निरर्थकं संपद्येत । अतो नश्वरमपि शरीरमात्मकल्माणाय विवेकिभिः सम्यगुपयोज्यमित्याशयोऽत्र निवेद्यते ॥
+</details>
 
 </details>
 
@@ -1374,9 +1584,7 @@ Further, if thou knowest that he is invariably born and he is invariably dead, &
 
 <details><summary>शङ्करनारायणः</summary>
 
-2.27. Death is certain indeed for what is born; and birth is certain for
-what is dead. Therefore you should not lament over a thing that is
-unavoidable.
+2.27. Death is certain indeed for what is born; and birth is certain for what is dead. Therefore you should not lament over a thing that is unavoidable.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -1386,19 +1594,43 @@ unavoidable.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.27 जातस्य of the born; हि for; ध्रुवः certain; मृत्युः death; ध्रुवम्
-certain; जन्म birth; मृतस्य of the dead; च and; तस्मात् therefore;
-अपरिहार्ये inevritable; अर्थे in matter; न not; त्वम् thou; शोचितुम् to grieve; अर्हसि (thou) oughtest.Commentary Birth is sure to happen to that which is dead death is sure to happen to what which is born. Birth and death are certainly unavoidable. Therefore; you should not grieve over an inevitable matter.
+2.27 जातस्य of the born; हि for; ध्रुवः certain; मृत्युः death; ध्रुवम् certain; जन्म birth; मृतस्य of the dead; च and; तस्मात् therefore; अपरिहार्ये inevritable; अर्थे in matter; न not; त्वम् thou; शोचितुम् to grieve; अर्हसि (thou) oughtest.Commentary Birth is sure to happen to that which is dead death is sure to happen to what which is born. Birth and death are certainly unavoidable. Therefore; you should not grieve over an inevitable matter.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 For to one who is born, death is certain, and to one who dies, rebirth is certain. Therefore over this inevitable fact you ought not to grieve.
+
+Why? This is being answered: For to one etc. Because to one who is born, death is certain when the actions that originated it get exhausted. Similarly, to one who dies, (re) birth is indeed certain on account of the work done in that body. Therefore over this inevitable fact of birth and death, you, a wise man, ought not to grieve, i.e., you are not meant (for such a conduct).
 </details>
 
 <details><summary>Telang</summary>
 
 For to one that is born, death is certain; and to one that dies, birth is certain. Therefore about (this) unavoidable thing, you ought not to grieve.
+</details>
+
+<details><summary>Ganguli</summary>
+
+All beings (before birth) were unmanifest.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of that which is born, death is certain, of that which is dead, birth is certain. Over the unavoidable, therefore, thou oughtest not to grieve.
+
+> *Note:* This sloka concerns only those who are not yet free. So long as there is desire, birth and death are inevitable.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+For certain is death for the born, and certainis birth for the dead; therefore over the inevitable thou shouldst not grieve. (27)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+For certain is death for the born, and certain is birth for the dead; therefore over the inevitable thou shouldst not grieve.\] (27)
+
+**जातस्य** of the born; **हि** indeed;**ध्रुवः** certain; **मृत्युः** death; **ध्रुवं** certain; **जन्म** birth; **मृतस्य** of the dead; **च** and; **तस्मात्** therefore; **अपरिहार्ये** (in) inevitable; **अर्थे** in matter; **न** not; **त्वं** thou; **शोचितुम्**to grieve; **अर्हसि** (thon) onghtest.
 </details>
 </details>
 
@@ -1409,57 +1641,40 @@ For to one that is born, death is certain; and to one that dies, birth is certai
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।2.27।। क्योंकि पैदा हुएकी जरूर मृत्यु होगी और मरे हुएका जरूर जन्म
-होगा। इस (जन्म-मरण-रूप परिवर्तन के प्रवाह) का परिहार अर्थात् निवारण नहीं
-हो सकता। अतः इस विषयमें तुम्हें शोक नहीं करना चाहिये।
+॥2.27॥ क्योंकि पैदा हुएकी जरूर मृत्यु होगी और मरे हुएका जरूर जन्म होगा। इस (जन्म-मरण-रूप परिवर्तन के प्रवाह) का परिहार अर्थात् निवारण नहीं हो सकता। अतः इस विषयमें तुम्हें शोक नहीं करना चाहिये।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-2.27।।***व्याख्या--*** **'जातस्य हि ध्रुवो मृत्युध्रुवं जन्म मृतस्य
-च'--** पूर्वश्लोकके अनुसार अगर शरीरीको नित्य जन्मने और मरनेवाला भी मान
-लिया जाय, तो भी वह शोकका विषय नहीं हो सकता। कारण कि जिसका जन्म हो गया
-है, वह जरूर मरेगा और जो मर गया है, वह जरूर जन्मेगा।  
-**'तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि'--**इसलिये कोई भी इस
-जन्म-मृत्युरूप प्रवाहका परिहार (निवारण) नहीं कर सकता; क्योंकि इसमें
-किसीका किञ्चिन्मात्र भी वश नहीं चलता। यह जन्म-मृत्युरूप प्रवाह तो
-अनादिकालसे चला आ रहा है और अनन्तकालतक चलता रहेगा। इस दृष्टिसे तुम्हारे
-लिये शोक करना उचित नहीं है।  
-ये धृतराष्ट्रके पुत्र जन्में हैं, तो जरूर मरेंगे। तुम्हारे पास ऐसा कोई
-उपाय नहीं है, जिससे तुम उनको बचा सको। जो मर जायेंगे, वे जरूर जन्मेंगे।
-उनको भी तुम रोक नहीं सकते। फिर शोक किस बातका;
+2.27॥***व्याख्या--*** **'जातस्य हि ध्रुवो मृत्युध्रुवं जन्म मृतस्य च'--** पूर्वश्लोकके अनुसार अगर शरीरीको नित्य जन्मने और मरनेवाला भी मान लिया जाय, तो भी वह शोकका विषय नहीं हो सकता। कारण कि जिसका जन्म हो गया है, वह जरूर मरेगा और जो मर गया है, वह जरूर जन्मेगा।  
+**'तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि'--**इसलिये कोई भी इस जन्म-मृत्युरूप प्रवाहका परिहार (निवारण) नहीं कर सकता; क्योंकि इसमें किसीका किञ्चिन्मात्र भी वश नहीं चलता। यह जन्म-मृत्युरूप प्रवाह तो अनादिकालसे चला आ रहा है और अनन्तकालतक चलता रहेगा। इस दृष्टिसे तुम्हारे लिये शोक करना उचित नहीं है।  
+ये धृतराष्ट्रके पुत्र जन्में हैं, तो जरूर मरेंगे। तुम्हारे पास ऐसा कोई उपाय नहीं है, जिससे तुम उनको बचा सको। जो मर जायेंगे, वे जरूर जन्मेंगे। उनको भी तुम रोक नहीं सकते। फिर शोक किस बातका;
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।2.27।। भौतिकवादी नास्तिक लोगों का मत है कि बिना किसी पूर्वापर कारण के
-वस्तुएँ उत्पन्न नहीं होती हैं। आस्तिक लोग देह से भिन्न जीव का अस्तित्व
-स्वीकार करते हुए कहते हैं कि एक ही जीव विकास की दृष्टि से अनेक शरीर धारण
-करता है जिससे वह इस दृश्य जगत् के पीछे जो परम सत्य है उनको पहचान सकें।
-दोनों ही प्रकार के विचारों में एक सामान्य बात यह है कि दोनों ही यह मानते
-हैं कि जीवन जीवनमृत्यु की एक शृंखला है।  
-इस प्रकार जीवन के स्वरूप को समझ लेने पर निरन्तर होने वाले जन्म और मृत्यु
-पर किसी विवेकी पुरुष को शोक नहीं करना चाहिए। गर्मियों के दिनों में सूर्य
-के प्रखर ताप में बाहर खड़े होकर यदि कोई सूर्य के ताप और चमक की शिकायत
-करे तो वास्तव में यह मूढ़ता का लक्षण है। इसी प्रकार यदि जीवन को प्राप्त
-कर उसके परिवर्तनशील स्वभाव की कोई शिकायत करता है तो यह एक अक्षम्य मूढ़ता
-है।  
-उपर्युक्त कारण से शोक करना अपने अज्ञान का ही परिचायक है। श्रीकृष्ण का
-जीवन तो आनन्द और उत्साह का संदेश देता है। उनका जीवनसंदेश है रुदन अज्ञान
-का लक्षण है और हँसना बुद्धिमत्ता का। हँसते रहो इन दो शब्दों में
-श्रीकृष्ण के उपदेश को बताया जा सकता है। इसी कारण जब वे अपने मित्र को
-शोकाकुल देखते है तो उसकी शोक और मोह से रक्षा करने के लिए और इस प्रकार
-उसके जीवन के लक्ष्य को प्राप्त कराने के लिए वे तत्पर हो जाते हैं।  
-अब आगे के दस श्लोक सामान्य मनुष्य का दृष्टिकोण बताते हैं। भगवान्
-शंकराचार्य अपने भाष्य में कहते हैं कार्यकारण के सम्बन्ध से युक्त वस्तुओं
-के लिए शोक करना उचित नहीं क्योंकि
+॥2.27॥ भौतिकवादी नास्तिक लोगों का मत है कि बिना किसी पूर्वापर कारण के वस्तुएँ उत्पन्न नहीं होती हैं। आस्तिक लोग देह से भिन्न जीव का अस्तित्व स्वीकार करते हुए कहते हैं कि एक ही जीव विकास की दृष्टि से अनेक शरीर धारण करता है जिससे वह इस दृश्य जगत् के पीछे जो परम सत्य है उनको पहचान सकें। दोनों ही प्रकार के विचारों में एक सामान्य बात यह है कि दोनों ही यह मानते हैं कि जीवन जीवनमृत्यु की एक शृंखला है।  
+इस प्रकार जीवन के स्वरूप को समझ लेने पर निरन्तर होने वाले जन्म और मृत्यु पर किसी विवेकी पुरुष को शोक नहीं करना चाहिए। गर्मियों के दिनों में सूर्य के प्रखर ताप में बाहर खड़े होकर यदि कोई सूर्य के ताप और चमक की शिकायत करे तो वास्तव में यह मूढ़ता का लक्षण है। इसी प्रकार यदि जीवन को प्राप्त कर उसके परिवर्तनशील स्वभाव की कोई शिकायत करता है तो यह एक अक्षम्य मूढ़ता है।  
+उपर्युक्त कारण से शोक करना अपने अज्ञान का ही परिचायक है। श्रीकृष्ण का जीवन तो आनन्द और उत्साह का संदेश देता है। उनका जीवनसंदेश है रुदन अज्ञान का लक्षण है और हँसना बुद्धिमत्ता का। हँसते रहो इन दो शब्दों में श्रीकृष्ण के उपदेश को बताया जा सकता है। इसी कारण जब वे अपने मित्र को शोकाकुल देखते है तो उसकी शोक और मोह से रक्षा करने के लिए और इस प्रकार उसके जीवन के लक्ष्य को प्राप्त कराने के लिए वे तत्पर हो जाते हैं।  
+अब आगे के दस श्लोक सामान्य मनुष्य का दृष्टिकोण बताते हैं। भगवान् शंकराचार्य अपने भाष्य में कहते हैं कार्यकारण के सम्बन्ध से युक्त वस्तुओं के लिए शोक करना उचित नहीं क्योंकि
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।2.27।। जन्मने वाले की मृत्यु निश्चित है और मरने वाले का जन्म निश्चित
-है; इसलिए जो अटल है अपरिहार्य - है उसके विषय में तुमको शोक नहीं करना
-चाहिये।।
+॥2.27॥ जन्मने वाले की मृत्यु निश्चित है और मरने वाले का जन्म निश्चित है; इसलिए जो अटल है अपरिहार्य - है उसके विषय में तुमको शोक नहीं करना चाहिये॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+क्योंकि इस मान्यताके अनुसार जन्मे हुएकी मृत्यु निश्चित है और मरे हुएका जन्म निश्चित है।[३] इससे भी इस बिना उपायवाले विषयमें तू शोक करनेको योग्य नहीं है॥२७॥  
+सम्बन्ध—अब अगले श्लोकमें यह सिद्ध करते हैं कि प्राणियोंके शरीरोंको उद्देश्य करके भी शोक करना नहीं बनता—
+
+[३]:भगवान्का यह कथन उन अज्ञानियोंकी दृष्टिमें है, जो आत्माका जन्मना-मरना नित्य मानते हैं। उनके मतानुसार जो मरणधर्मा है, उसका जन्म होना निश्चित ही है; क्योंकि उस मान्यतामें किसीकी मुक्ति नहीं हो सकती। जिस वास्तविक सिद्धान्तमें मुक्ति मानी गयी है, उसमें आत्माको जन्मने-मरनेवाला भी नहीं माना गया है, जन्मना-मरना सब अज्ञानजनित है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥2.27॥ क्योंकि जिसने जन्म लिया है, उसका मरना निष्चित है । मरने वाले का जन्म भी तय है । जिसके बारे में कुछ किया नहीं जा सकता उसके बारे तुम्हें शोक नहीं करना चाहिऐ ॥
 </details>
 </details>
 

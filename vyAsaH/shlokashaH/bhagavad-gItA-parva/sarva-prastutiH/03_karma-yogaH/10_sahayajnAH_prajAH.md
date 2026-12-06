@@ -16,7 +16,7 @@ title = "10 सहयज्ञाः प्रजाः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/10_sahayajnAH_prajAH.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः।  
 अनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक्॥3.10॥
@@ -34,6 +34,7 @@ title = "10 सहयज्ञाः प्रजाः"
 अ-यज्ञ-शिष्टेन शरीर-धारणं कुर्वतां दोषं चाह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.10॥ उक्तम् अर्थ-द्वयं "सह यज्ञैः" इत्यारभ्य "मोघं पार्थ स जीवति" \[3।16\] इत्य् अन्तेन निन्दा-प्रशंसादिभिर् दृढयतीत्य् आह -- **यज्ञ-शिष्टेनैवेति**।  
@@ -46,6 +47,7 @@ title = "10 सहयज्ञाः प्रजाः"
 सर्वेश्वरं विश्व-स्रष्टारं विश्वात्मानं परायणं नारायणम् आह।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 As there is the scriptural text beginning with 'The Lord of Universe' (Tai. Na., 11.3), it is justifiable to take the term Prajapati in its wider connotation and interpret it to mean Narayana who is the Lord of all beings, the creator of the universe and the Self of the universe.
@@ -115,6 +117,7 @@ As there is the scriptural text beginning with 'The Lord of Universe' (Tai. Na.,
 स भगवान् **प्रजापतिः**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **पुरा**-शब्दस्य वचनान्वयं प्रतीति-व्युदासेन ब्रह्माद्य्-अगोचर-सृष्ट्य्-अन्वय-व्यक्त्यर्थम् आह -- **पुरा सर्ग-काले** इति।  
@@ -130,6 +133,7 @@ As there is the scriptural text beginning with 'The Lord of Universe' (Tai. Na.,
 स्वस्मिन् प्रलीनाः
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 सर्वत्र सृष्टेः संहार-पूर्वकत्व-दर्शनाद् अत्रापि तथा विवक्षन् संहारस्य प्रयोजनं सृष्टेर् हेतुं चाह -- **अनादीति**।  
@@ -151,6 +155,7 @@ As there is the scriptural text beginning with 'The Lord of Universe' (Tai. Na.,
 सकल-पुरुषार्थानर्हाश् चेतनेतर-कल्पाः
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They were incapable of attaining the major ends of human existence, being almost one with non-conscient matter.
@@ -168,6 +173,7 @@ They were incapable of attaining the major ends of human existence, being almost
 **प्रजाः** समीक्ष्य
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In the beginning, i.e., during the creation, He, the Lord of beings, saw all beings helpless by their conjunction with beginningless non-conscient matter, bereft of the distinctions of name and form, and submerged in Himself.
@@ -194,6 +200,7 @@ In the beginning, i.e., during the creation, He, the Lord of beings, saw all bei
 आत्मनो वृद्धिं कुरुध्वम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He, the supremely compassionate, with a desire to resuscitate them, created them together with sacrifice in order that they might perform sacrifices as His worship and said: 'By this sacrifice, shall you prosper,' i.e., multiply and prosper.
@@ -218,6 +225,7 @@ He, the supremely compassionate, with a desire to resuscitate them, created them
 प्रपूरयिता भवतु।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 May this sacrifice fulfil your supreme object of desire called release (Moksa) and also the other desires that are in conformity with it.
@@ -235,6 +243,7 @@ May this sacrifice fulfil your supreme object of desire called release (Moksa) a
 कथम्?
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 How, then, should this be done;
@@ -244,7 +253,33 @@ How, then, should this be done;
 
 <details><summary>Govindacharya</summary>
 
-‘Creating beings along with Yajñas,footnote{Cp. ‘Tasmād Yajñāt sarva hutaḥ’ Tait: Up°. Purusha-Sūkta, 9-10.} Prajāpatifootnote{A term generally applied to the four-faced Brahmā, the lord commissioned to create his own single} spoke (thus) in the past :—"With this, multiply; verily it is all-desire-giver (kāmadhuk)."
+‘Creating beings along with Yajñas,[^gov_v_3_10_1] Prajāpati[^gov_v_3_10_2] spoke (thus) in the past :—"With this, multiply; verily it is all-desire-giver (kāmadhuk)."
+
+[^gov_v_3_10_1]: Cp. ‘Tasmād Yajñāt sarva hutaḥ’ Tait: Up°. Purusha-Sūkta, 9-10.
+
+[^gov_v_3_10_2]: A term generally applied to the four-faced Brahmā, the lord commissioned to create his own single
+
+As declared in the Śruti :—
+
+‘The Lord of the Universe’ (Patim viṣvasya)[^gov_3_10_1] etc., the term Prajāpati is an unrestricted designation of Nārāyaṇa,[^gov_3_10_2] the Lord of all, the Creater of the Universe, the Soul of the Universe (viṣvātmā),[^gov_3_10_3] and the Supreme Resource (Parāyaṇa).[^gov_3_10_4]
+
+[^gov_3_10_1]: Tait: Up°. Nārāyaṇam. VI-11.
+
+[^gov_3_10_2]: The import of this most Holy Name has already been noted, vide note 5, p. 8. It is also the 246th name of Vishṇu. Read (1) Tait: Up° Nārāyaṇam VI. (2) Atharva-Śikha, Nārāyaṇam; (3) Mahopanishat-1; (4) Subāl-opanishat. 6, and many another Upanishat.
+
+[^gov_3_10_3]: The 227th name of God.
+
+[^gov_3_10_4]: The 592nd name of God. He from whom all yama, niyama &c., are obtained. He from whom all bhakti-qualifications referred to in Bh: Gī. XI-54, XVIII-53, 54, are derived.
+
+In the past, this Prajāpati,—the Bhagavān,[^gov_3_10_5]—intently reflected, at the time of creation, on the entities (chit), entangled in matter (a-chit), from an immemorial past. They were destitute of a name, of a form and of a distinction (one from the other), and embosomed in Him. They were fit for fulfilling great aims, but were lying latent like inert or unintelligent substances.
+
+[^gov_3_10_5]: See note 1, p: 28, note 8, p; 10.
+
+Prajāpati, out of infinite mercy, looked on them, and wishing to work out their deliverance, created them (or projected them into manifestation). With them he inaugurated the institution of Yajñas, so that they may worship Him thereby. And he spake thus :—
+
+‘By this (yajña), multiply yourselves (ātmas)’ (iii-10) And ‘let it grant you or fulfil for you, your highest ambition, viz, moksha, and all the rest of lower ambitions, helpful to moksha.’
+
+How (does this happen)? (It is explained):—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -310,13 +345,13 @@ gives all desires.
 
 ' (' (
 
-' (तैतैतैतै0  
+' (तै॰  
 
 0
 
 0 ना  
 ना  
-ना0 11  
+ना॰ 11  
 
 0 11
 
@@ -636,6 +671,13 @@ there are pramanas such as नान्य: पन्था: (पु) etc.
 भा.आश्व.43-26) etc. So, how can the karmas which help one to obtain desires which are  
 connected to विचित्रसंसार which is outside of liberation be helpful to liberation?
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Supreme Lord (Bhagavaan Sri-Krishna, in this context referred to as Prajaapathi, the Lord of all beings), created the humans along with Yajna-s (sacrifices) and said in the very beginning of creation, “do these Yajna-s and you will prosper, as the Yajna-s will be a wish-fulfilling cow (KaamaDhenu) who will grant all your desires”.
+
+(When sacrifices are performed as His worship, these sacrifices can fulfill all our desires, including Liberation and any and all other desires that are in conformity with Dharma. Mahaa-NaaraayaNa-Upanishat very clearly declares in 1-11-3 that the Supreme Lord Sriman-Narayana created everything “… विश्वतश् चक्षुर् उत विश्वतो-मुखो विश्वतो हस्त उत विश्वतस् पात् । सं बाहुभ्यां नमति सं पतत्रैर् द्यावा-पृथिवी जनयन् देव एकः ॥ ......“)
+</details>
 </details>
 
 </div>
@@ -647,97 +689,105 @@ connected to विचित्रसंसार which is outside of liberation
 
 ॥3.10॥ **सहयज्ञाः** यज्ञ-सहिताः **प्रजाः** त्रयो वर्णाः  
 ताः **सृष्ट्वा** उत्पाद्य पुरा पूर्वं सर्गादौ **उवाच** उक्तवान् **प्रजापतिः**  
-प्रजानां स्रष्टा **अनेन** यज्ञेन **प्रसविष्यध्वं** प्रसवः वृद्धिः उत्पत्तिः तं कुरुध्वम्।  
-**एष** यज्ञः वः युष्माकम् **अस्तु** भवतु **इष्टकामधुक्** इष्टान् अभिप्रेतान् कामान् फल-विशेषान् दोग्धीति इष्टकामधुक्॥  
-कथम्
-</details>
+प्रजानां स्रष्टा **अनेन** यज्ञेन **प्रसविष्यध्वं** प्रसवः वृद्धिः उत्पत्तिः तं कुरुध्वम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.10॥ **सहयज्ञाः** यज्ञसहिताः **प्रजाः** त्रयो वर्णाः ताः **सृष्ट्वा** उत्पाद्य पुरा पूर्वं सर्गादौ **उवाच** उक्तवान् **प्रजापतिः** प्रजानां स्रष्टा **अनेन** यज्ञेन **प्रसविष्यध्वं** प्रसवः वृद्धिः उत्पत्तिः तं कुरुध्वम्। **एष** यज्ञः वः युष्माकम् **अस्तु** भवतु **इष्टकामधुक्** इष्टान् अभिप्रेतान् कामान् फलविशेषान् दोग्धीति इष्टकामधुक्॥ कथम्
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.10 Pura, in the days of yore, in the beginning of creation; srstva,
-having created; prajah, the beings, the people of the three castes;
-saha-yajnah, together with the sacrifices; Prajapati, the creator of
-beings, uvaca, said; 'Anena, by this sacrifice; prasavisyadhvam, you
-multiply.' Prasava means origination, growth. 'You accomplish that. Esah
-astu, let this sacrifice be; vah, your; ista-kama-dhuk, yielder of
-coveted objects of desire.' That which yields (dhuk) coveted (ista)
-objects of desire (kama), particular results, is istakama-dhuk. How;
+3.10 Pura, in the days of yore, in the beginning of creation; srstva, having created; prajah, the beings, the people of the three castes; saha-yajnah, together with the sacrifices; Prajapati, the creator of beings, uvaca, said; 'Anena, by this sacrifice; prasavisyadhvam, you multiply.' Prasava means origination, growth. 'You accomplish that. Esah astu, let this sacrifice be; vah, your; ista-kama-dhuk, yielder of coveted objects of desire.' That which yields (dhuk) coveted (ista) objects of desire (kama), particular results, is istakama-dhuk.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.10॥ इस आगे बतलाये जानेवाले कारणसे भी अधिकारीको कर्म करना चाहिये
-सृष्टिके आदिकालमें यज्ञसहित प्रजाको अर्थात् ( ब्राह्मण क्षत्रिय और वैश्य
-इन ) तीनों वर्णोंको रचकर जगत्के रचयिता प्रजापतिने कहा कि इस यज्ञसे
-तुमलोग प्रसवउत्पत्ति यानी वृद्धिलाभ करो। यह यज्ञतुमलोगोंको इष्ट
-कामनाओंका देनेवाला अर्थात् इच्छित फलरूप नाना भोगोंको देनेवाला हो।
+॥3.10॥ इस आगे बतलाये जानेवाले कारणसे भी अधिकारीको कर्म करना चाहिये सृष्टिके आदिकालमें यज्ञसहित प्रजाको अर्थात् ( ब्राह्मण क्षत्रिय और वैश्य इन ) तीनों वर्णोंको रचकर जगत्के रचयिता प्रजापतिने कहा कि इस यज्ञसे तुमलोग प्रसवउत्पत्ति यानी वृद्धिलाभ करो।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.10॥ नित्यस्य कर्मणो नैमित्तिक-सहितस्याधिकृतेन कर्तव्यत्वे
-हेत्वन्तर-परत्वेनानन्तर-श्लोकम् अवतारयति **इतश् चेति।** कथं पुनर् अनेन यज्ञेन
-वृद्धिर् अस्माभिः शक्या कर्तुम् इत्य् आशङ्क्याह **एष इति।**
+॥3.10॥ नित्यस्य कर्मणो नैमित्तिक-सहितस्याधिकृतेन कर्तव्यत्वे हेत्वन्तर-परत्वेनानन्तर-श्लोकम् अवतारयति **इतश् चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+स्रुष्ट्टियिऩ् आदिगालत्तिल् यक्ञत्तुडऩ् पिरजैगळै ऎऩ्ऱाल् मूवर्णत्ताल् (पिराह्मण, क्षत्रिय, वैसियर्गळ्) स्रुष्ट्टि सॆय्दु जगत्तै उण्डाक्किय प्रजाबदियाऩवर् कूऱिऩार्, नीङ्गळ् यक्ञत्तिऩाल् अबिविरुत्ति सॆय्युङ्गळ्। इन्द यक्ञम् उङ्गळुक्कु विरुम्बिय कामऩैगळैच् चुरक्कुम् ऎऩ्ऱाल् नीङ्गळ् विरुम्बिय पल रूबमाऩ पोगङ्गळैत् तरक्कूडियदु।
+
+</details>
+
+</details>
+
+  
+**एष** यज्ञः वः युष्माकम् **अस्तु** भवतु **इष्टकामधुक्** इष्टान् अभिप्रेतान् कामान् फल-विशेषान् दोग्धीति इष्टकामधुक्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह यज्ञतुमलोगोंको इष्ट कामनाओंका देनेवाला अर्थात् इच्छित फलरूप नाना भोगोंको देनेवाला हो।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं पुनर् अनेन यज्ञेन वृद्धिर् अस्माभिः शक्या कर्तुम् इत्य् आशङ्क्याह **एष इति।**
+
+</details>
+
+</details>
+
+  
+कथम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How;
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.10॥ एतद् एवार्थ-वादेन द्रढयति **सहेति।** यज्ञैः सहेति
-सहयज्ञाः।  
+॥3.10॥ एतद् एवार्थ-वादेन द्रढयति **सहेति।** यज्ञैः सहेति सहयज्ञाः।  
 वोपसर्जनस्य इति पक्षे सादेशाभावः।  
-कर्माधिकृता इति यावत्।
-प्रजास् त्रै-वर्णिकाः।  
-अनेन यज्ञेन प्रसविष्यध्वं प्रसवो वृद्धिस्तां
-लभध्वम्।  
+कर्माधिकृता इति यावत्। प्रजास् त्रै-वर्णिकाः।  
+अनेन यज्ञेन प्रसविष्यध्वं प्रसवो वृद्धिस्तां लभध्वम्।  
 एष यज्ञो वो युष्माकम् इष्ट-कामधुगिष्टार्थ-पूरको ऽस्तु।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.10॥ इतश् च हेतोर् अधिकृतेन कर्म कर्तव्यं प्रजापतिर् ब्रह्मा सर्गादौ
-यज्ञ-सहिताः त्रैवर्णिकाः प्रजाः सृष्ट्वोवाच।  
-अनेन यज्ञेन कर्मणा
-प्रसविष्यध्वं वृद्धिं लभत्वं उत्पत्तिं कुरुध्वम्।
-वृद्य्धादि-हेतुत्वमस्यास्तीत्याह।  
-एष यज्ञो वो युष्माकम् अभिप्रेत-भोग-प्रदो
-भवतु।
+॥3.10॥ इतश् च हेतोर् अधिकृतेन कर्म कर्तव्यं प्रजापतिर् ब्रह्मा सर्गादौ यज्ञ-सहिताः त्रैवर्णिकाः प्रजाः सृष्ट्वोवाच।  
+अनेन यज्ञेन कर्मणा प्रसविष्यध्वं वृद्धिं लभत्वं उत्पत्तिं कुरुध्वम्। वृद्य्धादि-हेतुत्वमस्यास्तीत्याह।  
+एष यज्ञो वो युष्माकम् अभिप्रेत-भोग-प्रदो भवतु।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.10॥ प्रजापतिवचनाद् अप्य् अधिकृतेन कर्म कर्तव्यमित्याह सह यज्ञा
-इत्यादिचतुर्भिः।  
-सह यज्ञेन विहित-कर्म-कलापेन वर्तन्ते इति सह यज्ञाः।
-कर्माधिकृता इति यावत्।  
+॥3.10॥ प्रजापतिवचनाद् अप्य् अधिकृतेन कर्म कर्तव्यमित्याह सह यज्ञा इत्यादिचतुर्भिः।  
+सह यज्ञेन विहित-कर्म-कलापेन वर्तन्ते इति सह यज्ञाः। कर्माधिकृता इति यावत्।  
 वोपसर्जनस्य इति पक्षे सादेशाभावः।  
-प्रजाः
-त्रीन्वर्णान् पुरा कल्पादौ सृष्ट्वोवाच प्रजानां पतिः स्रष्टा।
-किमुवाचेत्याह अनेने यज्ञेन स्वाश्रमोचित-धर्मेण प्रसविष्यध्वं प्रसूयध्वम्।
-प्रसवो वृद्धिः।  
+प्रजाः त्रीन्वर्णान् पुरा कल्पादौ सृष्ट्वोवाच प्रजानां पतिः स्रष्टा। किमुवाचेत्याह अनेने यज्ञेन स्वाश्रमोचित-धर्मेण प्रसविष्यध्वं प्रसूयध्वम्। प्रसवो वृद्धिः।  
 उत्तरोत्तरामभिवृद्धिं लभध्वम् इत्यर्थः।  
-कथम् अनेन वृद्धिः
-स्याद् अत आह एष यज्ञाख्यो धर्मो वो युष्माकं
-इष्टकामधुक्इष्टानभिमतान्कामान्काम्यानि फलानि दोग्धि प्रापयतीति तथा।
-अभीष्ट-भोग-प्रदोऽस्त्वित्यर्थः।  
-अत्र यद्यपि
-यज्ञ-ग्रहणम् आवश्यक-कर्मोपलक्षणार्थं  
-अकरणे प्रत्यवायस्याग्रे कथनात्।
-काम्य-कर्मणां च प्रकृते प्रस्तावो नास्त्य्-एवमा कर्म-फल-हेतुर् भूः इत्य्-अनेन
-निराकृतत्वात् तथापि नित्यकर्मणामप्यानुषङ्गिकफलसद्भावात्एष
-वोऽस्त्विष्टकामधुक् इत्य् उपपद्यते।  
-तथा चापस्तम्बः स्मरति तद् यथाम्रे
-फलार्थे निमिते छाया-गन्धावनूत्पद्येते एवं धर्मं चर्यमाणमर्था
-अनूत्पद्यन्ते नोचेदनूत्पद्यन्ते न धर्महानिर्भवति इति।  
-फल-सद्-भावे ऽपि
-तद् अभिसंध्य्-अनभिसंधिभ्यां काम्य-नित्ययोर् विशेषः।  
-अनभिसंहितस्यापि
-वस्तु-स्वभावाद् उत्पत्तौ न विशेषः।  
+कथम् अनेन वृद्धिः स्याद् अत आह एष यज्ञाख्यो धर्मो वो युष्माकं इष्टकामधुक्इष्टानभिमतान्कामान्काम्यानि फलानि दोग्धि प्रापयतीति तथा। अभीष्ट-भोग-प्रदोऽस्त्वित्यर्थः।  
+अत्र यद्यपि यज्ञ-ग्रहणम् आवश्यक-कर्मोपलक्षणार्थं  
+अकरणे प्रत्यवायस्याग्रे कथनात्। काम्य-कर्मणां च प्रकृते प्रस्तावो नास्त्य्-एवमा कर्म-फल-हेतुर् भूः इत्य्-अनेन निराकृतत्वात् तथापि नित्यकर्मणामप्यानुषङ्गिकफलसद्भावात्एष वोऽस्त्विष्टकामधुक् इत्य् उपपद्यते।  
+तथा चापस्तम्बः स्मरति तद् यथाम्रे फलार्थे निमिते छाया-गन्धावनूत्पद्येते एवं धर्मं चर्यमाणमर्था अनूत्पद्यन्ते नोचेदनूत्पद्यन्ते न धर्महानिर्भवति इति।  
+फल-सद्-भावे ऽपि तद् अभिसंध्य्-अनभिसंधिभ्यां काम्य-नित्ययोर् विशेषः।  
+अनभिसंहितस्यापि वस्तु-स्वभावाद् उत्पत्तौ न विशेषः।  
 विस्तरेण चाग्रे प्रतिपादयिष्यते।
 </details>
 
@@ -764,6 +814,10 @@ objects of desire (kama), particular results, is istakama-dhuk. How;
 <details><summary>Mahadeva Sastri</summary>
 
 Having first created mankind together with sacrifices, the Prajâpati said, "By this shall ye propagate; let this be to you the cow of plenty.
+
+Mankind: composed of three castes. First: at the beginning of creation. The cow of plenty: the cow which yields all desires.
+
+How can this be achieved by sacrifice?
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -789,6 +843,30 @@ Having first created mankind together with sacrifices, the Prajâpati said, "By 
 कथं पुनः यज्ञस्याभीष्ट-फल-हेतुत्वं देवता-प्रसाद-सम्यग्-ज्ञानाभ्याम् ऋते  
 ऽभ्युदय-निःश्रेयसयोर् दुष्प्राप्तत्वाद् इति तत्राह--
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+निराकृतत्वादित्यनन्तरं तथाच सहयज्ञा इत्यत्र यज्ञपदस्य नित्यपरत्वे स्थिते तत्समानार्थकस्य प्रजापतिवचनस्थसर्वनाम्नोऽपि नित्यकर्मपरत्वस्यावश्यकत्वादिष्टकामधुगित्यस्यासङ्गतिरिति शेषो बोध्य इति । आनुषङ्गिकफलसद्भावादिति । नित्यविधेः पापनिवृत्त्युद्देशेनापि प्रवृत्त्योपपत्तिसंभवाद्विध्युद्देशे कामपदादेरकस्प्यत्वात्कामनायाः कर्तृविशेषणत्वालाभात्काम्यस्थलवत्फलहेतुत्वस्याब्रह्मात्कमानां विनापि फलोत्पत्तिसंभवात् । यथाश्रुतवाक्यार्थे प्रमाणान्तरविरोधरहितेन स्तुतिपरेणाप्यर्थवादवाक्येन स्तुतिद्वारभूतवाक्यार्थप्रमित्या प्रमितस्य फलसाधनत्वस्य दुर्वारत्वात् । परमेश्वराराधनदुरितक्षयाद्युद्देशेन प्रवृत्तितोऽपि स्वर्गादिफलसंभवेनेष्टकामधुगित्स्य नासङ्गतिः । आनुषङ्गः साध्यसाधनभावादिसंबन्धस्तन्मात्राद्भवति यच्च तदुद्देश्यकप्रवृत्त्यादिकमप्यपेक्षत इत्यानुषङ्गिकं हि तत् । धर्मे चर्यमाणमिति । धर्ममित्येव चर्यमाणं नतु किंचित्फलमुद्दिश्येत्यर्थः । अर्थाः फलानि उत्पद्यन्तेऽनुधर्ममित्यन्वयः । नोचेदनूतपद्यन्त इति । कुतश्चित्प्रतिबन्धकादिति शेषः । न धर्महानिः नित्यनैमित्तिकयोर्धर्मत्वेनाभिमतयोराचरणात् तथाच धर्माचरणादकरणजन्यप्रत्यवायानुत्पत्तेः कामनाविरहेणानुषङ्गिकफलावाप्तावपि कामनाविरहप्रयुक्तोजकादेव रागादिदोपस्यासंभवादन्तःकरणशुद्धेरप्रत्यूहं तत्त्वज्ञानस्येह जन्मान्तरे वा संभवाच्च कापि क्षतिरिति भावः । अनभिसंहितस्यापीति । फलस्येति शेषः । न विशेष इति । नित्यकाम्ययोरिति शेषः ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अभिनिवेशेन अभिलाषेण वर्जितः सन् समाचार सम्यक् कुरु । उदाहृतस्मृतौ सामान्यविशेषन्यायेन यज्ञार्थातिरिक्तत्वेन कर्म विशेषणीयमिति भावः ।  
+अवतरणम्-इतश्च अधिकृतेन कर्म कर्तव्यम् मुमुक्षुणा स्वर्गाद्यर्थिना चेति प्रसङ्गादाह-सहेति ।  
+व्याख्या-पुरा सर्गादौ प्रजापतिः प्रजानां स्रष्टा रक्षकश्च प्रजाः यज्ञाधिकृतास्त्रयो वर्णा ब्राह्मणक्षत्रियवैश्याः ताः । सहयज्ञाः यज्ञेन सहिताः सृष्ट्वा उत्पाद्य (प्रजा) उवाच- (यूयम्) अनेन यज्ञेन प्रसविष्यध्वम् प्रसवो वृद्धिस्तां कुरुध्वम् । एष यज्ञो वो युष्माकम् इष्टकामधुक् इष्टान् अभिप्रेतान् कामान् फलविशेषान् दोग्धीति सः । अस्तु भवतु । अत्र यज्ञपदम् विहितकर्मोपलक्षणार्थम् ।  
+अवतरणम्-यज्ञः कथम् इष्टकामधुक् स्यात् अतआह-देवानिति ।  
+व्याख्या-हे प्रजा, (यूयम्) अनेन सहोत्पन्नेन यज्ञेन देवान् इन्द्रादीन् भावयत वर्धयत । युष्माभि र्वर्धितास्ते देवा वो युष्मान् भावयन्तु वृष्ट्यादिना वर्धयन्तु । एवं परस्परं भावयन्तः वर्धयन्तः (यूयं देवाश्च) परं श्रेयो मोक्षलक्षणं चित्तशुद्धिद्वारा ज्ञानप्राप्तिक्रमेण स्वर्गं वा यथेष्टम् अवाप्स्यथ प्राप्स्यथ ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+पुरा सर्गादौ प्रजापतिर्ब्रह्मा सहयज्ञाः। अत्र यज्ञग्रहणमावश्यक- कर्मोपलक्षणार्थम्। यज्ञेन सह वर्तन्त इति सहयज्ञाः। यज्ञाधि- कृता इति यावत्। ऽवोपसर्जनस्यऽ इति सहस्य सादेश्याभावः। प्रजाः वर्णिकान् सृष्ट्वा उवाच। किमिति? अनेन यज्ञेन प्रसवि- ष्यध्वं प्रसवं वृद्धिं लभध्वम्। तत्र हेतुः— एष यज्ञः वो युष्मा- कम् इष्टान्कामान्दोग्धि पूरयतीति तयोक्तो भवतु। यद्यपि निष्कामकर्मप्रकरणेऽस्मिन्निष्कामधुगिति काम्यकर्मप्रस्तावो न युक्तः, तथापि नित्यकर्मणामप्यानुषङ्गिकफलसत्त्वादेवमुक्तम्; यदाहुरापस्तम्बाः—ऽतद्यथाम्रे फलार्थे सिक्ते च्छाया गन्ध इत्यनूत्पद्यते एवं धर्मे चर्यमाणमर्था अनूत्पद्यन्तेऽ इति । न हि फलसत्तामात्रेण काम्यता, किं तु फलकामनानिमित्तकानुष्ठानविषयत्वेनैवेति न कोऽपि दोषः ।  
+ऽइष्टकामधुक्ऽ इत्येतदुपपादयेति--
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+हे कौंतेय ! पुरा सर्गादौ प्रजापतिः प्रजानां पतिः प्रजापतिः ब्रह्मा सहयज्ञाः यज्ञेन सह वर्त्तत इति सहयज्ञाः प्रजाः ब्राह्मणाद्याः सृष्ट्वा निर्मयित्वा इदं वक्ष्यमाणं उवाच उक्तवान् । किं उवाच । हे प्रजाः! यूयं अनेन यज्ञेन स्वाश्रमोचितधर्मेण प्रसविष्यध्वं उत्तरोत्तरां अभिवृद्धिं लभध्वम् । एषः यज्ञः वः युष्माकं इष्टकामधुक् इष्टान् कामान् मनोरथान् दोग्धीति अभीष्टफलप्रदः अस्तु ।
 </details>
 </details>
 
@@ -804,14 +882,24 @@ Having first created mankind together with sacrifices, the Prajâpati said, "By 
 
 <details><summary>जयतीर्थः</summary>
 
-॥3.10 3.11॥ सहयज्ञाः इत्यादेर्न प्रकृते सङ्गतिर्दृश्यते अत आह
-**अत्रे**ति। वर्णाश्रमोचितस्य कर्मणः सर्वथा कर्तव्यत्वे स्तुतिर्निन्दा
-परकृतिः पुराकल्पोऽर्थवादः।
+॥3.10 3.11॥ सहयज्ञाः इत्यादेर्न प्रकृते सङ्गतिर्दृश्यते अत आह **अत्रे**ति। वर्णाश्रमोचितस्य कर्मणः सर्वथा कर्तव्यत्वे स्तुतिर्निन्दा परकृतिः पुराकल्पोऽर्थवादः।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 In the beginning Brahma created mankind together with sacrifices and spoke (to them): “By means of this, obtain (your wishes); be this to you the giver of the desired enjoyments.”
+
+A. How do the sacrifices yield their wishes? Brahma says:
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+अनेन प्रसविष्यध्वम् इत्यत्र अनेन यज्ञेन ।
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यज्ञेन वर्तमानाः सहयज्ञाः ‘वोपसर्जनस्य’ इति पक्षे सहादेशाभावः¹ प्रजाः चतुर्वर्णान् पुरा कल्पादौ सृष्ट्वोवाच प्रजानां पतिः। किमुवाच ? तत्राह - अनेन यज्ञेन स्ववर्णाश्रमोचितधर्मेण प्रसविष्यध्वम्। तदेवाह - एषः स्वधर्माख्यो यज्ञः वः युष्माकम् इष्टकामधुक् इष्टानभिलषितान् दोग्धि प्रापयतीति तथा। तदेवाह - देवानिति॥
 </details>
 </details>
 
@@ -854,27 +942,12 @@ In the beginning Brahma created mankind together with sacrifices and spoke (to t
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥3.10 3.11॥ किञ्च श्रुतं च सर्गप्रकरणे यज्ञोपलक्षणकर्मसहितप्रजोत्पादनं
-ब्रह्मणेति कर्मणोऽवश्यकर्त्तव्यतामाह सहेति चतुर्भिः। यज्ञाधिकृताः
-ब्राह्मणाद्याः प्रजाः सहयज्ञाः सृष्ट्वोवाच एष यज्ञो व इष्टकामधुनिति।
-ज्ञानमोक्षादिहेतुत्वं प्रकारान्तरेण वरप्रदानं तदाह अस्त्विति। न चेयं
-काम्यकर्मप्रशंसा कामधुक्त्वेनेष्टमात्रसाधकत्वाद्यज्ञादेर्विहितस्य
-नियतकर्मणः अन्यथाऽक्रामितोऽपि मोक्षः स्यात् तेन
-सर्वपुरुषार्थहेतुत्वमुक्तं भवति तदेवाह देवानिति। अनेन यज्ञेन
-विष्ण्वादीन् देवान् भावयत्। तदा परं श्रेय आत्यन्तिकमवाप्स्यथेति भावः।
+॥3.10 3.11॥ किञ्च श्रुतं च सर्गप्रकरणे यज्ञोपलक्षणकर्मसहितप्रजोत्पादनं ब्रह्मणेति कर्मणोऽवश्यकर्त्तव्यतामाह सहेति चतुर्भिः। यज्ञाधिकृताः ब्राह्मणाद्याः प्रजाः सहयज्ञाः सृष्ट्वोवाच एष यज्ञो व इष्टकामधुनिति। ज्ञानमोक्षादिहेतुत्वं प्रकारान्तरेण वरप्रदानं तदाह अस्त्विति। न चेयं काम्यकर्मप्रशंसा कामधुक्त्वेनेष्टमात्रसाधकत्वाद्यज्ञादेर्विहितस्य नियतकर्मणः अन्यथाऽक्रामितोऽपि मोक्षः स्यात् तेन सर्वपुरुषार्थहेतुत्वमुक्तं भवति तदेवाह देवानिति। अनेन यज्ञेन विष्ण्वादीन् देवान् भावयत्। तदा परं श्रेय आत्यन्तिकमवाप्स्यथेति भावः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥3.10॥ ननु तादृशं कर्म त्याज्यमेव चेत्त्वन्मतं तदा केनोक्तं कथमाचरति
-लोकः इत्याशङ्क्यैतत्कर्म प्रवृत्तिपरं मदाज्ञया
-प्रवृत्तिप्रवर्त्तकब्रह्मणोक्तं लोकः समाचरतीत्याह सहयज्ञा इति।
-प्रजापतिर्ब्रह्मा सहयज्ञाः प्रजाः सृष्ट्वा प्रवृत्तिधर्मसहिताः प्रजाः
-सृष्ट्वा पुरा मदवतारात् पूर्वमुवाच। मत्प्रादुर्भावानन्तरं तु मया
-भक्तिरेवोक्तेति ज्ञापनाय पुरेत्युक्तम्। तद्वाक्यमेवाह अनेनेति। अनेन
-यज्ञेन प्रसविष्वध्वं प्रकर्षेण वृद्धिं प्राप्स्यथ। किञ्च एष यज्ञः वो
-युष्माकं इष्टकामधुक् अभीष्टफलदोऽस्तु भगवदाज्ञया ब्रह्मवाक्यं न मृषा
-भवतीति वरमेव दत्तवान्।
+॥3.10॥ ननु तादृशं कर्म त्याज्यमेव चेत्त्वन्मतं तदा केनोक्तं कथमाचरति लोकः इत्याशङ्क्यैतत्कर्म प्रवृत्तिपरं मदाज्ञया प्रवृत्तिप्रवर्त्तकब्रह्मणोक्तं लोकः समाचरतीत्याह सहयज्ञा इति। प्रजापतिर्ब्रह्मा सहयज्ञाः प्रजाः सृष्ट्वा प्रवृत्तिधर्मसहिताः प्रजाः सृष्ट्वा पुरा मदवतारात् पूर्वमुवाच। मत्प्रादुर्भावानन्तरं तु मया भक्तिरेवोक्तेति ज्ञापनाय पुरेत्युक्तम्। तद्वाक्यमेवाह अनेनेति। अनेन यज्ञेन प्रसविष्वध्वं प्रकर्षेण वृद्धिं प्राप्स्यथ। किञ्च एष यज्ञः वो युष्माकं इष्टकामधुक् अभीष्टफलदोऽस्तु भगवदाज्ञया ब्रह्मवाक्यं न मृषा भवतीति वरमेव दत्तवान्।
 </details>
 </details>
 
@@ -884,14 +957,242 @@ In the beginning Brahma created mankind together with sacrifices and spoke (to t
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥3.10॥ प्रजापतिवचनादपि कर्मकर्तैव श्रेष्ठ इत्याह **सहयज्ञा इति**
-चतुर्भिः। यज्ञेन सह वर्तन्ते इति सहयज्ञाः यज्ञाधिकृता ब्राह्मणाद्याः
-प्रजाः पुरा सर्गादौ सृष्ट्वा ब्रह्मेदमुवाच। अनेन यज्ञेन प्रसविष्यध्वं
-प्रसूयध्वम्। प्रसवो वृद्धिः। उत्तरोत्तरामभिवृद्धिं लभध्वमित्यर्थः। तत्र
-हेतुः। एष यज्ञो वो युष्माकमिष्टकामधुगिष्टान्काभान्दोग्धीति तथा।
-अभीष्टभोगप्रदोऽस्त्वित्यर्थः। अन्न च यज्ञग्रहणमावश्यककर्मोपलक्षणार्थम्।
-काम्यकर्म प्रशंसा तु प्रकरणेऽसंगतापि सामान्यतोऽकर्मणः
-कर्मश्रेष्ठमित्येतदर्थेत्यदोषः।
+॥3.10॥ प्रजापतिवचनादपि कर्मकर्तैव श्रेष्ठ इत्याह **सहयज्ञा इति** चतुर्भिः। यज्ञेन सह वर्तन्ते इति सहयज्ञाः यज्ञाधिकृता ब्राह्मणाद्याः प्रजाः पुरा सर्गादौ सृष्ट्वा ब्रह्मेदमुवाच। अनेन यज्ञेन प्रसविष्यध्वं प्रसूयध्वम्। प्रसवो वृद्धिः। उत्तरोत्तरामभिवृद्धिं लभध्वमित्यर्थः। तत्र हेतुः। एष यज्ञो वो युष्माकमिष्टकामधुगिष्टान्काभान्दोग्धीति तथा। अभीष्टभोगप्रदोऽस्त्वित्यर्थः। अन्न च यज्ञग्रहणमावश्यककर्मोपलक्षणार्थम्। काम्यकर्म प्रशंसा तु प्रकरणेऽसंगतापि सामान्यतोऽकर्मणः कर्मश्रेष्ठमित्येतदर्थेत्यदोषः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/03_karma-yogaH/10_sahayajnAH_prajAH.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तद् एवाशुद्ध-चित्तौ निष्कामं कर्मैव कुर्यान् न तु सन्न्यासम् इत्य् उक्तम् । इदानीं यदि च निष्कामो ऽपि भवितुं न शक्नुयात् तदा सकामम् अपि धर्मं विष्ण्व्-अर्पितं कुर्यान् न तु कर्म-त्यागम् इत्य् आह सहेति सप्तभिः । यज्ञेन सहिताः सह-यज्ञाः वोपसर्जनस्य इति सहस्यादेशाभावः । पुरा विष्ण्व्-अर्पित-धर्म-कारिणीः प्रजाः सृष्ट्वा ब्रह्मोवाच अनेन धर्मेण प्रसविष्यध्वं प्रसवो वृद्धिर् उत्तरोत्तरम् अतिवृद्धिं लभध्वम् इत्य् अर्थः । तासां स-कामत्वम् अभिलक्ष्याह एष यज्ञो व इष्ट-काम-धुग्-अभीष्ट-भोग-प्रदो ऽस्त्व् इत्य् अर्थः ॥१०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अयज्ञेशेषेण देह-यात्रां कुर्वतो दोषम् आह सहेति । प्रजापतिः सर्वेश्वरो विष्णुः पतिं विश्वस्यात्मेश्वरम् इत्य् आदि-श्रुतेः । ब्रह्म प्रजानां पतिर् अच्युतो ऽसाव् इत्य् आदि-स्मरणाच् च । पुरा आदि-सर्गे सह-यज्ञा यज्ञैः सहिता देव-मानवादि-रूपाः प्रजाः सृष्ट्वा नाम-रूप-विभाग-शून्याः प्रकृति-शक्तिके स्वस्मिन् विलीनाः पुरुषार्थायोग्यास् तास् तत्-सम्पादक-नाम-रूप-भाजो विधाय यज्ञं तन्-निरूपकं वेदं च प्रकाश्येत्य् अर्थः । ताः प्रतीदम् उवाच कारुणिकः । अनेन वेदोक्तेन मद्-अर्पितेन यज्ञेन यूयं प्रसविष्यध्वम् । प्रसवो वृद्धिः स्व-वृद्धिं भजध्वम् इत्य् अर्थः । एष मद्-अर्पितो यज्ञो वो युष्माकम् इष्ट-काम-धुक् हृद्-विशुद्ध्य्-आत्म-ज्ञान-देह-यात्रा-सम्पादन-द्वारा वाञ्छित-मोक्ष-प्रदो ऽस्तु ॥१०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/03_karma-yogaH/10_sahayajnAH_prajAH.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं मुमुक्षुणा ज्ञानलाभाय विष्णुप्रीत्यर्थं तदाराधनात्मकं निष्कामकर्म कर्तव्यमित्युक्तमिदानीं विष्ण्वाराधनरूपं कर्म स्वभक्तायैवोपदिष्टामि, नतु सर्वजनेभ्यः । यतोमद्भक्तेतरे सर्वे जनाः सृष्टिवृद्धये प्रजापतिना विष्ण्वितरदेवताऽऽराधने काम्ये कर्मणि नियुक्ता इति ज्ञापनाय प्रजाः प्रति तन्नियोगमाहसहयज्ञा इति चतुर्भिः । सहयज्ञा यज्ञसाधनद्रव्यक्रियाकलापसहिताः प्रजाः ब्राह्मणादित्रिवर्णान् पुरा सर्गकाले कल्पादौ सृष्ट्वा प्रजापतिर्ब्रह्मोवाच । किं ? तदाह-अनेन यज्ञेन यथावर्णाश्रमोचितविधिश्रद्धायुक्तेन प्रसविष्यध्वं प्रसवो वृद्धिः उत्तरोत्तराभिवृद्धिं लभध्वमित्यर्थः । अनेन कथं वृद्धिः स्यादत आह-एष यज्ञो वो युष्माकमिष्टकामधुगस्तु । इष्टानभीष्टान्कामान्दोग्धीति तथा ऐहिकामुष्मिकाभीष्टभोगप्रदोऽस्त्वित्यर्थः । इहेत्थं काम्यकर्मणि नियोगः प्रलोभनं चोक्तसङ्गत्यैव संगच्छते । अन्यथा ‘ न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते, असक्तः स विशिष्यते, मुक्तसङ्गः समाचर ’ इति प्रकृतनिष्कामकर्मोपदेशविरोधात् । ‘ यस्त्वात्मरतिरेव स्यादात्मतृप्तश्च मानवः । आत्मन्येव च संतुष्टस्तस्य कार्यं न विद्यते ॥ असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ’ इत्यादिवक्ष्यमाणात्मरतस्य कर्मनिरपेक्षत्वोक्तेरनासक्त्या चरतो मोक्षफलोक्तेर्जनकादिनिदर्शनाच्चासङ्गतं स्यादित्यलं विस्तरेण ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः । अनेन प्रसविष्यध्वम् एष वो ऽस्त्व् इष्टकामधुक् ॥
+
+सह यज्ञेन वर्तन्त इति सहयज्ञा ब्राह्मणाद्याः प्रजाः सर्गादौ सृष्ट्वा ताः पुरोवाच --- अनेन प्रसविष्यध्वम् । प्रसवो वृद्धिः । तां प्राप्नुत । एष वो युष्माकम् इष्टकामधुग् अस्तु । कामान् दोग्धीति कामधुक् ॥ १० ॥
+
+कथं पुनः कामधुग् इत्य् आह ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+_कर्मकर्तैवश्रेष्ठःप्रजापतिवचनादपि_इत्याह
+
+सहयज्ञाःप्रजाः-यज्ञेनसहवर्तन्तेइतिसहयज्ञाः,कर्माधिकृताःताःप्रजाः
+
+पुरा-कल्पस्यआदौ
+
+प्रजापतिः-प्रजानांपतिः,स्रष्टाब्रह्मा
+
+सृष्ट्वा-निर्माय
+
+उवाच-किमुवाच?
+
+अनेन-यथाविधियज्ञेन
+
+प्रसविष्यध्वम्-प्रसूयध्वम्
+
+(प्रसवः-वृद्धिः,तत्लभध्वम्)
+
+वृद्धिःकथम्?
+
+एषः-यज्ञाख्यःधर्मः
+
+वः-युष्माकम्
+
+इष्टकामधुक्-
+
+इष्टान्-अभिमतान्
+
+कामान्-फलानि
+
+दोग्धि-प्रापयति
+
+अस्तु-भवतु।
+
+The creator brought forth creatures along with sacrifice and said : Develop by means of sacrifice , let it yield what ever you seek ( IHA / PARA)
+
+In the days of yore, having created the beings together with the sacrifices, Prajapathi said "You multiply by this.Let this be your yielder of coveted objects of desire."
+
+अयम्this
+
+लोकःthe man eligible for action
+
+कर्मबन्धनःbecomes bound by actions.
+
+अन्यत्रother than
+
+कर्मणःaction
+
+यज्ञार्थात्meant for the Lord.
+
+मुक्तसङ्गःwithout being attached
+
+सञ्चरyou perform
+
+कर्मactions
+
+तदर्थम्for Him
+
+कौन्तेयO son of Kunthi
+
+_నన్దిని_
+
+(అర్థవాదరూపప్రమాణం)
+
+ఇతఃపూర్వము-
+
+1.నైష్కర్మ్యసిద్ధికోసమూ,
+
+2.మిథ్యాచారనివృత్తికోసమూ, 3.శరీరయాత్రాసిద్ధికోసమూ-కర్మనుఅవశ్యముగాచేయవలెననిచెప్పిన
+
+భగవంతుడు- ఇప్పుడుधर्मज्ञसमयःप्रमाणम्, 4.ధర్మజ్ఞులసిద్ధాంతంప్రమాణము-అనేసూత్రప్రకారముప్రతిపాదించినరీతిలోధర్మజ్ఞులలోకెల్లాఉత్తముడైనబ్రహ్మచేచెప్పబడినది,ప్రమాణసిద్ధమైనది,
+
+పరమధర్మముఇంద్రాదిదేవతలుప్రసన్నులగుటకుముముక్షువుఅవశ్యముగాచేయవలెనని,ఈశ్లోకంలోరాబోయేశ్లోకంలోనూచెపుతున్నాడు.
+
+ఇదిఅర్థవాదము.स्तुतिर्निन्दापरकृतिःपुराकल्पोzर्थवादः-
+
+1)स्तुतिः=गुणिनिष्ठगुणोक्तिः(गुणकीर्तनम्)
+
+2)निन्दा=दोषोक्तिः(दोषकीर्तनम्)
+
+3)परकृतिः=एककर्तृकचरितानुवादः
+
+4)पुराकल्पः=बहुकर्तृकचरितानुवादः
+
+ఈశ్లోకద్వయంగుణకీర్తనంచేస్తున్నది.ఏకకర్తృకచరితానువాదము. (ఏకకర్తృకఉపాఖ్యానము).
+
+_తరువాతవచ్చే12,13శ్లోకాలేమోదోషకీర్తనము!_
+
+స్థూలార్థం-
+
+బ్రహ్మదేవుడుసృష్టిప్రారంభంలోశ్రుతిప్రతిపాదితమైనయజ్ఞాన్నీ,యజ్ఞంతోసహాప్రజలనూ ఉత్పత్తిచేసి,ప్రజలతో"మీరుయజ్ఞానుష్ఠానంతోదేవతలను
+
+ప్రసన్నంచేసుకొందురుగాక,దేవతలు ప్రసన్నులైతేమీఅభీష్టాలు
+
+సఫలమౌతాయి"అనిచెప్పాడు.
+
+చర్చ-
+
+దేవతలకుప్రీతినికలిగించుమన్నాడు.దేవతలకోసంశ్రద్ధగాఆచరించినయజ్ఞంకూడా ఇష్టకామధుక్-ఇష్టమైనకామ్యాలనుఇచ్చేది-అగును.అనగా-
+
+1)సకాములకుస్వర్గాదిసుఖాలనుఇచ్చేదీ,
+
+2)నిష్కాములకుజ్ఞానప్రతిబంధకాలనుక్షయింపజేసేదీఅగుననిఅభిప్రాయము. (నిత్యములైన సన్ధ్యావన్దనాదులుకూడాఫలరహితములుకావనిఒకమతము. )
+
+देवान्भावयतानेन...అనిఈయజ్ఞంఏవిధంగాఇష్టార్థాలనుయిచ్చేదీచెపుతున్నాడు.
+
+'యజ్ఞంతోమీరుదేవతలనుభావించెదరు(సంభావించెదరు)గాక.
+
+ఇష్టార్థప్రదానంతోదేవతలు కూడామిమ్ములనుసంభావిస్తారు.'
+
+'ఈవిధంగాపరస్పరంసంభావించుకున్నచో-మీరుదేవతాప్రసాదంతో
+
+ప్రతిబంధకాలుతొలగి,చిత్తశుద్ధితోశ్రేయస్సునుఅనగా-నిరతిశయ
+
+ఆనందలక్షణమైనవిదేహకైవల్యాన్నిపొందుడు.'
+
+బాగావిచారిస్తేధర్మానుష్ఠానంతోమనుష్యులకేపరమశ్రేయస్సుకలుగుతున్నది;అనుగ్రహిస్తున్నదేవతలకుకాదు!దేవతలకులభించేదిచరుపురోడాశాదులు
+
+మాత్రమే!! \{చరువుఅంటే,దేవతలకుగానీపితరులకుగానీనివేదించేఉడికించినయవలు\+బియ్యం\+పప్పు( 'చరు'నుపోలివున్నపదాన్నిద్రావిడభాషలోచోరు/సోరు
+
+అనుకుంటాఆహారానికివాడుటగమనార్హము);
+
+పురోడాశంఅంటేయజ్ఞంలోబియ్యపుపిండినికుండపెంకువంటిపాత్ర
+
+(కపాలం) లోనివే దించుట\}
+
+-అదిఉపదేశవిషయంకాజాలదు.ఎందుకంటే,దేవతలుస్వయంప్రతిభాత
+
+విజ్ఞానవంతులు.వారికిఆత్మతత్త్వజ్ఞానంస్వతఃప్రాప్తమైందే.వారుజీవన్
+
+ముక్తులే!కనుకవారికిశ్రేయోవిధి ఉపయుక్తంకాదు.
+
+పరస్పరపదంయొక్కసంబంధం-సంభావన(గౌరవించుట)వరకే.
+
+పరమశ్రేయస్సుయొక్కవిధితో సంబంధంలేదు.
+
+ప్రసవిష్యధ్వమ్-ఉత్తరోత్తరాభివృద్ధినిపొందుతారు,అనిబ్రహ్మగారుఅన్నారు
+
+కదా!అనగాయజ్ఞరూపమైనధర్మంకామ్యఫలాలనుప్రసాదించుగాకఅనిఅర్థము.ఇలాఎందుకనిచెప్పవలెనంటే"ఆవశ్యకకర్మలనుచేయకపోతేప్రత్యవాయ
+
+దోషము"అనిముందుచెప్పబోతున్నాడు.అటువంటిఆవశ్యకకర్మలకు
+
+ఉపలక్షణముగా'యజ్ఞ' పదోపయోగము.
+
+కామ్యకర్మలానిరాకరింపబడ్డాయి;నిత్యకర్మలకుకూడాఆనుషంగికఫలం
+
+ఉంటుందికాబట్టిइष्टकामधुक्అనుట.ఫలముకోసమనిమామిడిచెట్టును
+
+పెంచినా-సుగంధం/ఛాయాఅనూత్పత్తిఐనట్లే,ధర్మాన్నిఅనుష్ఠిస్తూఉంటే
+
+కోరకుండానేకొన్నిఫలాలువచ్చిచేరుతాయి.చేరలేదనేఅనుకున్నాధర్మానికైతేలోపంఉండదుनोचेदनूतूपद्यन्तेनधरूमहानिर्भवतिఅనిఆపస్తంబసూత్రము.
+
+పురాपुरा=పూర్వంలో
+
+ప్రజాపతిఃप्रजापतिः=బ్రహ్మదేవుడు
+
+సహయజ్ఞాఃसहयज्ञाःయజ్ఞాలతోకూడా
+
+ప్రజాఃप्रजाःజీవులను
+
+సృష్ట్వాसृष्ट्वा=ఉత్పత్తిచేసి
+
+అనేనअनेन=దీనిచేత
+
+ప్రసవిష్యధ్వంप्रसविष्यध्वम्=సృష్టినిఅభివృద్ధిచేయుదురుగాక.
+
+.............
+
+ఏషఃएषः=ఇది
+
+వఃवः=మీకు
+
+ఇష్టకామధుక్इष्टकामधुक्=ఇష్టమైనకామ్యములనుఇచ్చేది
+
+అస్తుअस्तु=అగుగాకఅని.
+
+ఉవాచउवाच=పలికెను.
+
+_యజ్ఞము_
+
+నిష్కాములకుజ్ఞానప్రతిబంధకమైనపాపాలనుపోగొట్టుతుంది;
+
+సకాములకుస్వర్గంమొదలైనసుఖాలనుఇస్తుంది,ఇతిభావః....mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+मनुष्यस्य पाशविमोचनप्रकारमेवोपपादयति । प्रजापतिः प्रजानां स्रष्टा ब्रह्मा पुरा पूर्वस्मिन्काले सहयज्ञाः यज्ञसहिता प्रजाः सृष्ट्वा एवमुवाच अनेन यज्ञेन यूयं प्रसविष्यध्वं वृद्धिं प्राप्नुत । एष यज्ञो वः युष्माकं इष्टकामधुक् इष्टानमितान्कामान् दोग्धि प्रददाति इति ।  
+एवं च कर्माणि प्रजानां सृष्टिकाले सहैव सृष्टानि तथैव कार्याभिमतसाधनानि च । अतः
+
+कर्मणां त्यागो न कदापि कर्तव्यः कर्तुमशक्यश्च । तत्रापि भारतभूमौ वर्तमानैरवश्यं कर्माचरणीयमेव । यतो हि कमूभूरेषा ह्यतोऽन्या भोगभूमयः इत्यभिज्ञा वदन्ति । कर्मभूमौ जातैस्सर्वेरपि कर्म कायकदृष्ट्या नियतमेवानुष्ठेयमित्यर्थः ॥ १० ॥
+</details>
 
 </details>
 
@@ -917,8 +1218,7 @@ In the beginning Brahma created mankind together with sacrifices and spoke (to t
 
 <details><summary>शङ्करनारायणः</summary>
 
-3.10. Having created creatures formerly \[at the time of creation\]
-together with necessary action, the Lord of creatures declared : 'By means of this, you shalll propagate yourselves; and let this be your wish-fulfilling-cow.'
+3.10. Having created creatures formerly \[at the time of creation\] together with necessary action, the Lord of creatures declared : 'By means of this, you shalll propagate yourselves; and let this be your wish-fulfilling-cow.'
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -928,18 +1228,44 @@ together with necessary action, the Lord of creatures declared : 'By means of th
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-3.10 सहयज्ञाः together with sacrifice; प्रजाः mankind; सृष्ट्वा having created; पुरा in the beginning; उवाच said; प्रजापतिः Prajapati; अनेन by this; प्रसविष्यध्वम् shall ye propagate; एषः this; वः your; अस्तु let be; इष्टकामधुक् milch cow of desires.Commentary Prajapati is the Creator or Brahma. Kamadhuk is another name for the cow Kamadhenu. Kamadhenu is the cow of Indra from which everyone can milk whatever one desires.
-(Cf.VIII.4IX.2427X.25).
+3.10 सहयज्ञाः together with sacrifice; प्रजाः mankind; सृष्ट्वा having created; पुरा in the beginning; उवाच said; प्रजापतिः Prajapati; अनेन by this; प्रसविष्यध्वम् shall ye propagate; एषः this; वः your; अस्तु let be; इष्टकामधुक् milch cow of desires.Commentary Prajapati is the Creator or Brahma. Kamadhuk is another name for the cow Kamadhenu. Kamadhenu is the cow of Indra from which everyone can milk whatever one desires. (Cf.VIII.4IX.2427X.25).
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Prajāpatifootnote{The Projenitor of all the worlds; one of the deities of the Hindu Trinity who is entrusted with the function of projecting the world.}, creating of yore, beings who co-exist with a sacrifice, said: "By this you multiply, let this yield you covetable objects of desire.
+Prajāpati[^sr1], creating of yore, beings who co-exist with a sacrifice, said: "By this you multiply, let this yield you covetable objects of desire.
+
+[^sr1]: The Projenitor of all the worlds; one of the deities of the Hindu Trinity who is entrusted with the function of projecting the world.
+
+Even according to the words of Prajāpati, one who performs action is greater. This is being stated in the four verses beginning with: Prajāpati, etc. Sahayajnāh means those who co-exist with a sacrifice, i.e., the Brāhmanas and others entitled to perform sacrifices,—creating these beings of yore, at the beginning of creation, Brahmā (Prajāpati) said this: “By this sacrifice you multiply, beget.” ‘Begetting’ means multiplying. May you attain more and more prosperity, is the purport. The source for this is being stated: Let this sacrifice yield you covetable objects of desire, i.e., yield you (like a cow) all the desired enjoyments. Here the word ‘sacrifice’ stands for all obligatory work. Though the praise of work done with desire is out of place in this context, yet as it is meant to show that in general, work with desire (even) is better than inertness, it is not objectionable.
 </details>
 
 <details><summary>Telang</summary>
 
 The Creator, having in olden times created men together with the sacrifice, said: 'Propagate with this. May it be the giver to you of the things you desire.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Prajâpati, having in the beginning created mankind together with Yajna, said,—"By this shall ye multiply: this shall be the milch cow of your desires.
+
+> *Note:* Prajâpati—the creator or Brahma.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Having in ancient times emanated mankind together with sacrifice, the Lord of emanation[^85]said: " By this shall ye propagate; be this to you the giver of desire[^86] (10)
+
+[^85]: "* Prajâpati."
+
+[^86]: "+ Kâmadhuk, the cow of Indra, from which each could milk what he wished for; hence the giver of desired objects."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Having in ancient times emanated mankind together with sacrifice, the Lord of emanation said: “By this shall ye propagate; be this to you the giver of desires¹; (10)
+
+** सहयज्ञाः = यज्ञेन सह** with sacrifice, together; **प्रजाः** the peoples; **सृष्ट्वा** having emanated; **पुरा** formerly; **उवाच** said; **प्रजापतिः** Prajâpati; **अनेन** by this; **प्रसविष्यध्वम्** shall propagate (ye); **एष** this; **वः** of you; **अस्तु** let be; **इष्टकामधुक् = इष्टान् कामान् दोग्धि** desired, objecte, milks.
 </details>
 </details>
 
@@ -950,67 +1276,38 @@ The Creator, having in olden times created men together with the sacrifice, said
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।3.10 -- 3.11।। प्रजापति ब्रह्माजीने सृष्टिके आदिकालमें
-कर्तव्य-कर्मोंके विधानसहित प्रजा-(मनुष्य आदि-) की रचना करके उनसे
-(प्रधानतया मनुष्योंसे) कहा कि तुमलोग इस कर्तव्यके द्वारा सबकी वृद्धि करो
-और वह कर्तव्य-कर्म-रूप यज्ञ तुमलोगोंको कर्तव्य-पालनकी आवश्यक सामग्री
-प्रदान करनेवाला हो। अपने कर्तव्य-कर्मके द्वारा तुमलोग देवताओंको उन्नत
-करो और वे देवतालोग अपने कर्तव्यके द्वारा तुमलोगोंको उन्नत करें। इस
-प्रकार एक-दूसरेको उन्नत करते हुए तुमलोग परम कल्याणको प्राप्त हो जाओगे।
+॥3.10 -- 3.11॥ प्रजापति ब्रह्माजीने सृष्टिके आदिकालमें कर्तव्य-कर्मोंके विधानसहित प्रजा-(मनुष्य आदि-) की रचना करके उनसे (प्रधानतया मनुष्योंसे) कहा कि तुमलोग इस कर्तव्यके द्वारा सबकी वृद्धि करो और वह कर्तव्य-कर्म-रूप यज्ञ तुमलोगोंको कर्तव्य-पालनकी आवश्यक सामग्री प्रदान करनेवाला हो। अपने कर्तव्य-कर्मके द्वारा तुमलोग देवताओंको उन्नत करो और वे देवतालोग अपने कर्तव्यके द्वारा तुमलोगोंको उन्नत करें। इस प्रकार एक-दूसरेको उन्नत करते हुए तुमलोग परम कल्याणको प्राप्त हो जाओगे।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।3.10।।***व्याख्या--*'सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच
-प्रजापतिः'--**ब्रह्माजी प्रजा (सृष्टि) के रचयिता एवं उसके स्वामी हैं;
-अतः अपने कर्तव्यका पालन करनेके साथ वे प्रजाकी रक्षा तथा उसके कल्याणका
-विचार करते रहते हैं। कारण कि जो जिसे उत्पन्न करता है, उसकी रक्षा करना
-उसका कर्तव्य हो जाता है। ब्रह्माजी प्रजाकी रचना करते, उसकी रक्षामें
-तत्पर रहते तथा सदा उसके हितकी बात सोचते हैं। इसलिये वे 'प्रजापति' कहलाते
-हैं।  
+॥3.10॥***व्याख्या--*'सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः'--**ब्रह्माजी प्रजा (सृष्टि) के रचयिता एवं उसके स्वामी हैं; अतः अपने कर्तव्यका पालन करनेके साथ वे प्रजाकी रक्षा तथा उसके कल्याणका विचार करते रहते हैं। कारण कि जो जिसे उत्पन्न करता है, उसकी रक्षा करना उसका कर्तव्य हो जाता है। ब्रह्माजी प्रजाकी रचना करते, उसकी रक्षामें तत्पर रहते तथा सदा उसके हितकी बात सोचते हैं। इसलिये वे 'प्रजापति' कहलाते हैं।  
   
-सृष्टि अर्थात् सर्गके आरम्भमें ब्रह्माजीने कर्तव्य-कर्मोंकी योग्यता और
-विवेक-सहित मनुष्योंकी रचना की है **(टिप्पणी प₀ 128)**। अनुकूल और
-प्रतिकूल परिस्थितिका सदुपयोग कल्याण करनेवाला है। इसलिये ब्रह्माजीने
-अनुकूल-प्रतिकूल परिस्थितिका सदुपयोग करनेका विवेक साथ देकर ही मनुष्योंकी
-रचना की है। सत्- असत् का विचार करनेमें पशु, पक्षी, वृक्ष आदिके द्वारा
-स्वाभाविक परोपकार (कर्तव्यपालन) होता है; किन्तु मनुष्यको तो भगवत्कृपासे
-विशेष विवेक-शक्ति मिली हुई है। अतः यदि वह अपने विवेकको महत्त्व देकर
-अकर्तव्य न करे तो उसके द्वारा भी स्वाभाविक लोक-हितार्थ कर्म हो सकते हैं।
+सृष्टि अर्थात् सर्गके आरम्भमें ब्रह्माजीने कर्तव्य-कर्मोंकी योग्यता और विवेक-सहित मनुष्योंकी रचना की है **(टिप्पणी प॰ 128)**। अनुकूल और प्रतिकूल परिस्थितिका सदुपयोग कल्याण करनेवाला है। इसलिये ब्रह्माजीने अनुकूल-प्रतिकूल परिस्थितिका सदुपयोग करनेका विवेक साथ देकर ही मनुष्योंकी रचना की है। सत्- असत् का विचार करनेमें पशु, पक्षी, वृक्ष आदिके द्वारा स्वाभाविक परोपकार (कर्तव्यपालन) होता है; किन्तु मनुष्यको तो भगवत्कृपासे विशेष विवेक-शक्ति मिली हुई है। अतः यदि वह अपने विवेकको महत्त्व देकर अकर्तव्य न करे तो उसके द्वारा भी स्वाभाविक लोक-हितार्थ कर्म हो सकते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।3.10।। स्वयं सृष्टिकर्त्ता प्रजापति पंचमहाभूतों की सृष्टि रचकर अन्य
-प्राणियों के साथ मनुष्य को भी कर्म करने और फल पाने के लिये उत्पन्न करते
-हैं। उस समय वे यज्ञ को भी बनाते हैं अर्थात् उसका उपदेश देते हैं। यज्ञ का
-अर्थ है समर्पण बुद्धि और सेवा भाव से किये हुये कर्म। प्रकृति में सर्वत्र
-यज्ञ की भावना स्पष्ट दिखाई देती है। सूर्य प्रकाशित होता है और चन्द्रमा
-प्रगट होता है समुद्र स्पन्दित होता है पृथ्वी प्राणियों को धारण करती है
-ये सब मातृभाव से तथा यज्ञ की भावना से कर्म करते हैं जिनमें रंचमात्र भी
-आसक्ति नहीं होती।  
+॥3.10॥ स्वयं सृष्टिकर्त्ता प्रजापति पंचमहाभूतों की सृष्टि रचकर अन्य प्राणियों के साथ मनुष्य को भी कर्म करने और फल पाने के लिये उत्पन्न करते हैं। उस समय वे यज्ञ को भी बनाते हैं अर्थात् उसका उपदेश देते हैं। यज्ञ का अर्थ है समर्पण बुद्धि और सेवा भाव से किये हुये कर्म। प्रकृति में सर्वत्र यज्ञ की भावना स्पष्ट दिखाई देती है। सूर्य प्रकाशित होता है और चन्द्रमा प्रगट होता है समुद्र स्पन्दित होता है पृथ्वी प्राणियों को धारण करती है ये सब मातृभाव से तथा यज्ञ की भावना से कर्म करते हैं जिनमें रंचमात्र भी आसक्ति नहीं होती।  
   
-ब्रह्माण्ड की शक्तियाँ और प्राकृतिक घटना चक्र अपने आप सब की सेवा में
-संलग्न रहता है। जगत् में जीवन के प्रादुर्भाव के पूर्व ही प्रकृति ने उसके
-लिये उचित क्षेत्र निर्माण कर रखा था। जब विभिन्न स्तरों पर जीवन का विकास
-होता है तब भी हम प्रकृति में सर्वत्र चल रहा यज्ञ कर्म देख सकते हैं जिसके
-कारण सबका अस्तित्व बना रहता है और विकास होता रहता है। उपर्युक्त सिद्धांत
-को काव्यात्मकभाषा में यह अर्थ गर्भित श्लोक प्रस्तुत करता है।
-सृष्टिकर्त्ता ब्रह्मा जी ने सेवा की भावना तथा यज्ञ करने की क्षमता के साथ
-जगत् की रचना की। मानो उन्होंने घोषणा की इस यज्ञ में तुम वृद्धि को
-प्राप्त हो यह तुम्हारे लिये कामधेनु सिद्ध हो। पौराणिक कथाओं के अनुसार
-कामधेनु नामक गाय वशिष्ट ऋषि के पास थी जो सभी इच्छाओं की पूर्ति करती थी।
-इसलिये इस शब्द का अर्थ इतना ही है कि यदि मनुष्य सहयोग और अनुशासन में रह
-कर अनासक्ति और त्याग की भावना से कर्म करने में तत्पर रहे तो उसके लिये
-कोई लक्ष्य अप्राप्य नहीं हो सकता। यज्ञ से इसका कैसे सम्पादन किया जा सकता
-है
+ब्रह्माण्ड की शक्तियाँ और प्राकृतिक घटना चक्र अपने आप सब की सेवा में संलग्न रहता है। जगत् में जीवन के प्रादुर्भाव के पूर्व ही प्रकृति ने उसके लिये उचित क्षेत्र निर्माण कर रखा था। जब विभिन्न स्तरों पर जीवन का विकास होता है तब भी हम प्रकृति में सर्वत्र चल रहा यज्ञ कर्म देख सकते हैं जिसके कारण सबका अस्तित्व बना रहता है और विकास होता रहता है। उपर्युक्त सिद्धांत को काव्यात्मकभाषा में यह अर्थ गर्भित श्लोक प्रस्तुत करता है। सृष्टिकर्त्ता ब्रह्मा जी ने सेवा की भावना तथा यज्ञ करने की क्षमता के साथ जगत् की रचना की। मानो उन्होंने घोषणा की इस यज्ञ में तुम वृद्धि को प्राप्त हो यह तुम्हारे लिये कामधेनु सिद्ध हो। पौराणिक कथाओं के अनुसार कामधेनु नामक गाय वशिष्ट ऋषि के पास थी जो सभी इच्छाओं की पूर्ति करती थी। इसलिये इस शब्द का अर्थ इतना ही है कि यदि मनुष्य सहयोग और अनुशासन में रह कर अनासक्ति और त्याग की भावना से कर्म करने में तत्पर रहे तो उसके लिये कोई लक्ष्य अप्राप्य नहीं हो सकता। यज्ञ से इसका कैसे सम्पादन किया जा सकता है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।3.10।। प्रजापति (सृष्टिकर्त्ता) ने (सृष्टि के) आदि में यज्ञ सहित प्रजा
-का निर्माण कर कहा इस यज्ञ द्वारा तुम वृद्धि को प्राप्त हो और यह यज्ञ
-तुम्हारे लिये इच्छित कामनाओं को पूर्ण करने वाला (इष्टकामधुक्) होवे।।
+॥3.10॥ प्रजापति (सृष्टिकर्त्ता) ने (सृष्टि के) आदि में यज्ञ सहित प्रजा का निर्माण कर कहा इस यज्ञ द्वारा तुम वृद्धि को प्राप्त हो और यह यज्ञ तुम्हारे लिये इच्छित कामनाओं को पूर्ण करने वाला (इष्टकामधुक्) होवे॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+प्रजापति ब्रह्माने कल्पके आदिमें यज्ञसहित प्रजाओंको रचकर उनसे कहा कि तुमलोग इस यज्ञके द्वारा वृद्धिको प्राप्त होओ और यह यज्ञ[१] तुमलोगोंको इच्छित भोग प्रदान करनेवाला हो॥१०॥
+
+[१]:समस्त मनुष्योंके लिये वर्ण, आश्रम, स्वभाव और परिस्थितिके भेदसे भिन्न-भिन्न यज्ञ, दान, तप, प्राणायाम, इन्द्रियसंयम, अध्ययन-अध्यापन, प्रजापालन, युद्ध, कृषि, वाणिज्य और सेवा आदि कर्तव्यकर्मोंसे सिद्ध होनेवाला जो स्वधर्म है—उसका नाम यज्ञ है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥3.10॥ यज्ञ के साथ ही बहुत पहले प्रजापति ने प्रजा की सृष्टि की और कहा की इसी प्रकार कर्म यज्ञ करने से तुम बढोगे और इसी से तुम्हारे मन की कामनाऐं पूरी होंगी ॥
 </details>
 </details>
 

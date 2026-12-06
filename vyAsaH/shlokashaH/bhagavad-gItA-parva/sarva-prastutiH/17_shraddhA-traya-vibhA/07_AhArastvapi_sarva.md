@@ -16,10 +16,16 @@ title = "07 आहारस्त्वपि सर्वस्य"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 आहारस्त्वपि सर्वस्य त्रिविधो भवति प्रियः।  
 यज्ञस्तपस्तथा दानं तेषां भेदमिमं श्रृणु॥17.7॥
+</details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+आहारस्त्वपि सर्वस्य त्रिविधो भवति प्रियः ।  
+यज्ञस्तपस्तथा दानं तेषां भेदमिमं श्रुणु॥७॥
 </details>
 </details>
 
@@ -33,6 +39,7 @@ title = "07 आहारस्त्वपि सर्वस्य"
 ॥17.7॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥17.7॥ एवम् उत्तरे प्रतिषेध-रूपे ऽर्थतः कण्ठोक्त्या च दत्ते  
@@ -59,6 +66,7 @@ title = "07 आहारस्त्वपि सर्वस्य"
 **आहारो ऽपि सर्वस्य** प्राणि-जातस्य सत्त्वादि-गुण-त्रयान्वयेन **त्रिविधः प्रियो भवति।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Even the food which is dear to the host of all beings is of three kinds because of the association of the three Gunas consisting of Sattva etc.
@@ -77,6 +85,7 @@ Even the food which is dear to the host of all beings is of three kinds because 
 तथैव यज्ञो ऽपि त्रिविधः; **तथा तपो दानं च।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Similarly, sacrifices also are of three kinds. So too austerity and charity.
@@ -86,6 +95,7 @@ Similarly, sacrifices also are of three kinds. So too austerity and charity.
 **तेषां भेदम् इमं श्रृणु** -- तेषाम् आहार-यज्ञ-तपो-दानानां सत्त्वादि-गुण-भेदेनेमम् उच्यमानं भेदं श्रृणु।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Listen about this distinction, which is being described, about foods, sacrifices, austerities and gifts according to differences of Sattva etc.
@@ -104,6 +114,12 @@ Listen about this distinction, which is being described, about foods, sacrifices
 <details><summary>Govindacharya</summary>
 
 ‘To all (beings) food also is three-fold and liked (by them). So are Sacrifice, Austerity, Charity. Listen to this their distinction.’
+
+Food also, by reason of its relation to the three qualities, Satvam etc., becomes of three kinds, and is liked by all living beings.
+
+Similarly Yajña—Sacrifices—are of three kinds; as also Tapas—Austerities—; and Dānam—Charities.
+
+Hear how food, Sacrifices, Austerities and Charities all vary as the qualities vary as will be shown further on.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -354,6 +370,13 @@ generated out of experiences when satva was high etc. When one has more of saatv
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Even the food we eat, which all people are very fond of, is of three types. So also, the sacrifices – Yajna-s, Austerities – ThapaSya and the Charity – dhaanam (giving gifts without any expectations for the returns). Listen about the distinctions among them.
+
+(These food items include the four types mentioned in Bhagavad-Gita 15-14 as those that are Chewed, Sucked, Licked and Drunk. Chandhogya-Upanishat-6-5-4 talks about the food we eat - that the mind is influenced by the food we eat:“ अन्न-मयꣳ हि सोम्य मनः आपो-मयः प्राणस् तेजो-मयी वाग् इति भूय एव मा भगवान् विज्ञापयत्व् इति तथा सोम्येति होवाच ॥ “ and also that only when the food we eat is pure, a person becomes pure in mind, as given in Chandhogya-Upanishat-7-26-2 as:“…… आहार-शुद्धौ सत्त्व-शुद्धौ ध्रुवा स्मृतिः ….” ).
+</details>
 </details>
 
 </div>
@@ -366,97 +389,63 @@ Sloka
 ॥17.7॥ --,**आहारस्त्व् अपि सर्वस्य** भोक्तुः प्राणिनः **त्रिविधो भवति  
 प्रियः** इष्टः; तथा **यज्ञः** तथा **तपः; तथा दानम्।  
 तेषाम्** आहारादीनां **भेदम् इमं** वक्ष्यमाणं श्रृणु॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.7॥ --,**आहारस्त्वपि सर्वस्य** भोक्तुः प्राणिनः **त्रिविधो भवति प्रियः** इष्टः; तथा **यज्ञः** तथा **तपः; तथा दानम्। तेषाम्** आहारादीनां **भेदम् इमं** वक्ष्यमाणं श्रृणु॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-17.7 Aharah, food; api tu, also; which is priyah, dear; sarvasya, to all
-\[Here Ast. adds praninah (creatures).-Tr.\] who eat it; bhavati, is;
-trividhah, of three kinds; so also yajnah, sacrifices; similarly, tapah,
-austerity; tatha, so also; danam, charity. Srnu, listen; to imam, this;
-bhedam, classification; tesam, of them, of food etc., which is going to
-be stated.
+17.7 Aharah, food; api tu, also; which is priyah, dear; sarvasya, to all \[Here Ast. adds praninah (creatures).-Tr.\] who eat it; bhavati, is; trividhah, of three kinds; so also yajnah, sacrifices; similarly, tapah, austerity; tatha, so also; danam, charity. Srnu, listen; to imam, this; bhedam, classification; tesam, of them, of food etc., which is going to be stated.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.7॥ रसयुक्त और स्निग्ध आदि भोजनोंमें; अपनी रुचिकी अधिकतारूप लक्षणसे
-अपना सात्त्विकत्व; राजसत्व और तामसत्व जानकर; राजस और तामस चिह्नोंवाले
-आहारका त्याग और सात्त्विक चिह्नयुक्त आहारका ग्रहण करनेके लिये; यहाँ
-रस्यस्निग्ध आदि ( वाक्योंद्वारा वर्णित ) तीन वर्गोंमें विभक्त हुए
-आहारमें; क्रमसे सात्त्विक; राजस और तामस पुरुषोंकी ( पृथक्पृथक् ) रुचि
-दिखलायी जाती है। वैसे ही सात्त्विक आदि गुणोंके भेदसे यज्ञादिके भेदोंका
-प्रतिपादन भी यहाँ इसीलिये किया जाता है कि राजस और तामस यज्ञादिको जानकर
-किसी प्रकार लोग उनका त्याग कर दें और सात्त्विक यज्ञादिका अनुष्ठान किया
-करें --, भोजन करनेवाले सभी मनुष्योंको तीन प्रकारके आहार प्रियरुचिकर होते
-हैं। वैसे ही यज्ञ; तप और दान भी ( तीनतीन प्रकारके होते हैं ) उन
-आहारादिका यह आगे कहा जानेवाला भेद सुन।
+॥17.7॥ रसयुक्त और स्निग्ध आदि भोजनोंमें; अपनी रुचिकी अधिकतारूप लक्षणसे अपना सात्त्विकत्व; राजसत्व और तामसत्व जानकर; राजस और तामस चिह्नोंवाले आहारका त्याग और सात्त्विक चिह्नयुक्त आहारका ग्रहण करनेके लिये; यहाँ रस्यस्निग्ध आदि ( वाक्योंद्वारा वर्णित ) तीन वर्गोंमें विभक्त हुए आहारमें; क्रमसे सात्त्विक; राजस और तामस पुरुषोंकी ( पृथक्पृथक् ) रुचि दिखलायी जाती है। वैसे ही सात्त्विक आदि गुणोंके भेदसे यज्ञादिके भेदोंका प्रतिपादन भी यहाँ इसीलिये किया जाता है कि राजस और तामस यज्ञादिको जानकर किसी प्रकार लोग उनका त्याग कर दें और सात्त्विक यज्ञादिका अनुष्ठान किया करें --, भोजन करनेवाले सभी मनुष्योंको तीन प्रकारके आहार प्रियरुचिकर होते हैं। वैसे ही यज्ञ; तप और दान भी ( तीनतीन प्रकारके होते हैं ) उन आहारादिका यह आगे कहा जानेवाला भेद सुन।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.7॥ उत्तरश्लोकपूर्वार्धतात्पर्यमाह -- **आहाराणामिति।**
-रस्यादिवर्गस्य सात्त्विकपुरुषप्रियत्वं; कट्वादिवर्गस्य,राजसप्रियत्वं;
-यातयामादिवर्गस्य तामसप्रियत्वमिति दर्शनं कुत्रोपयुज्यते तत्राह --
-**रस्येति।** श्लोकोत्तरार्धतात्पर्यमाह -- **तथेति।** आहारत्रैविध्यवदिति
-यावत्। कथमेतेषां प्रत्येकं त्रैविध्यं तत्राह -- **तेषामिति।**
+॥17.7॥ उत्तरश्लोकपूर्वार्धतात्पर्यमाह -- **आहाराणामिति।** रस्यादिवर्गस्य सात्त्विकपुरुषप्रियत्वं; कट्वादिवर्गस्य,राजसप्रियत्वं; यातयामादिवर्गस्य तामसप्रियत्वमिति दर्शनं कुत्रोपयुज्यते तत्राह -- **रस्येति।** श्लोकोत्तरार्धतात्पर्यमाह -- **तथेति।** आहारत्रैविध्यवदिति यावत्। कथमेतेषां प्रत्येकं त्रैविध्यं तत्राह -- **तेषामिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पोजऩम् सॆय्युम् ऎल्लोरुक्कुम् मूऩ्ऱु विदमाऩ आहारम् पिरियमाऩदायुम्, सुवै उळ्ळदायुम् आगिऱदु। अव् वाऱे यक्ञम्, तबस्, ताऩम्। (मुम्मूऩ्ऱु विदमाग इरुक्किऱदु) इऩि कूऱप्पोगुम् इन्द आहारादिगळिऩ् अऱियवेण्डिय पेदङ्गळैक् केळ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.7॥ अत्र सात्त्विकानां श्रद्धाराध्याहार-यज्ञतपोदानानां परिग्रहार्थं
-राजस-तामसानां वर्जनार्थं च तेषां प्रत्येकं त्रैविध्यं विधीयते।  
-तत्रापि
-श्रद्धा-त्रैविध्यं आराध्यत्रैविध्यं च प्राग् एवोक्तम्।  
-आहारादीनां
-त्रैविध्यं प्रतिज्ञा-पूर्वकम् आह -- **आहारस्त्व् इति।** आह्रियत
-इत्य्-आहारो ऽन्नं।  
-अतः परं प्रायेण पदार्थः स्पष्टस् तथापि
-क्वचित् क्वचित् किंचित्किंचिद्व्याख्यायते।
+॥17.7॥ अत्र सात्त्विकानां श्रद्धाराध्याहार-यज्ञतपोदानानां परिग्रहार्थं राजस-तामसानां वर्जनार्थं च तेषां प्रत्येकं त्रैविध्यं विधीयते।  
+तत्रापि श्रद्धा-त्रैविध्यं आराध्यत्रैविध्यं च प्राग् एवोक्तम्।  
+आहारादीनां त्रैविध्यं प्रतिज्ञा-पूर्वकम् आह -- **आहारस्त्व् इति।** आह्रियत इत्य्-आहारो ऽन्नं।  
+अतः परं प्रायेण पदार्थः स्पष्टस् तथापि क्वचित् क्वचित् किंचित्किंचिद्व्याख्यायते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.7॥ तत् तद् आहरेषु प्रीत्य्-अतिरेकेण सात्त्वित्वादिकं यज्ञादीनाम् अपि
-सत्त्वादि-गुण-भेदेन त्रिविधात्वं च बुद्ध्वा सात्त्विका आहारादयो ग्राह्याः
-राजसास्तमसाश् च परिवर्ज्या इति बोधयितुमारभते -- आहार इत्य्-आदिना।  
-आह्नियते
-इत्य् आहारो भक्ष्यादिरुपः सर्वस्य सात्त्विकादि-भेद-भिन्नस्य प्राणिजातस्य
-भोक्तुर् आहारो ऽपि त्रि-विधस् त्रि-प्रकारः प्रिय इष्टो भवति।  
-तथा
-यज्ञस् त्रि-विधः तथा दानं तेषामाहारादिनामिमं वक्ष्यमाणं भेदं शृणु।
+॥17.7॥ तत् तद् आहरेषु प्रीत्य्-अतिरेकेण सात्त्वित्वादिकं यज्ञादीनाम् अपि सत्त्वादि-गुण-भेदेन त्रिविधात्वं च बुद्ध्वा सात्त्विका आहारादयो ग्राह्याः राजसास्तमसाश् च परिवर्ज्या इति बोधयितुमारभते -- आहार इत्य्-आदिना।  
+आह्नियते इत्य् आहारो भक्ष्यादिरुपः सर्वस्य सात्त्विकादि-भेद-भिन्नस्य प्राणिजातस्य भोक्तुर् आहारो ऽपि त्रि-विधस् त्रि-प्रकारः प्रिय इष्टो भवति।  
+तथा यज्ञस् त्रि-विधः तथा दानं तेषामाहारादिनामिमं वक्ष्यमाणं भेदं शृणु।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.7॥ ये सात्त्विकास् ते देवा ये तु राजसास् तामसाश् च ते
-विपर्यस् तत्वाद् असुरा इति स्थिते सात्त्विका-नामादानाय राजस-तामसानां हानाय
-चाहार-यज्ञतपोदानानां त्रैविध्यम् आह -- आहारस्त्व् इति।  
-न केवलं श्रद्धैव
-त्रिविधा; आहारो ऽपि सर्वस्य प्रियस् त्रि-विध एव भवति।  
-सर्वस्य
-त्रिगुणात्मकत्वेन चतुर्थ्या विधाया असंभवात्।  
-यथा दृष्टार्थ
-आहारस् त्रि-विधस् तथा यज्ञतपोदानान्यदृष्टार्थान्यपि त्रि-विधानि।  
-तत्र यज्ञं
-व्याख्यास्यामो द्रव्यं देवता त्यागः इति कल्प-कारैर् देवतोद्देशेन
-द्रव्यत्यागो यज्ञ इति निरुक्तः।  
-स च यजतिना जुहोतिना च चोदितत्वेन यागो
-होमश् चेति द्वि-विधः।  
-उत्तिष्ठद्धोमा वषट्कार-प्रयोगान्ता
-याज्यापुरोनुवाक्यावन्तो यजतय उपविष्ट-होमाः; स्वाहाकार-प्रयोगान्ता
-याज्यापुरोनुवाक्या-रहिता जुहोतयः इति कल्प-कारैर् व्याख्यातो
-यज्ञ-शब्देनोक्तः।  
+॥17.7॥ ये सात्त्विकास् ते देवा ये तु राजसास् तामसाश् च ते विपर्यस् तत्वाद् असुरा इति स्थिते सात्त्विका-नामादानाय राजस-तामसानां हानाय चाहार-यज्ञतपोदानानां त्रैविध्यम् आह -- आहारस्त्व् इति।  
+न केवलं श्रद्धैव त्रिविधा; आहारो ऽपि सर्वस्य प्रियस् त्रि-विध एव भवति।  
+सर्वस्य त्रिगुणात्मकत्वेन चतुर्थ्या विधाया असंभवात्।  
+यथा दृष्टार्थ आहारस् त्रि-विधस् तथा यज्ञतपोदानान्यदृष्टार्थान्यपि त्रि-विधानि।  
+तत्र यज्ञं व्याख्यास्यामो द्रव्यं देवता त्यागः इति कल्प-कारैर् देवतोद्देशेन द्रव्यत्यागो यज्ञ इति निरुक्तः।  
+स च यजतिना जुहोतिना च चोदितत्वेन यागो होमश् चेति द्वि-विधः।  
+उत्तिष्ठद्धोमा वषट्कार-प्रयोगान्ता याज्यापुरोनुवाक्यावन्तो यजतय उपविष्ट-होमाः; स्वाहाकार-प्रयोगान्ता याज्यापुरोनुवाक्या-रहिता जुहोतयः इति कल्प-कारैर् व्याख्यातो यज्ञ-शब्देनोक्तः।  
 तपः कायेन्द्रिय-शोषणं,कृच्छ्र-चान्द्रायणादि।  
-दानं
-परस्वत्वापत्ति-फलकः स्व-स्वत्व-त्यागस्तेषाम् आहार-यज्ञ-तपोदानानां
-सात्त्विक-राजसताम् अस-भेदं मया व्याख्यायमानमिमं शृणु।
+दानं परस्वत्वापत्ति-फलकः स्व-स्वत्व-त्यागस्तेषाम् आहार-यज्ञ-तपोदानानां सात्त्विक-राजसताम् अस-भेदं मया व्याख्यायमानमिमं शृणु।
 </details>
 
 <details><summary>रामरायः - ७</summary>
@@ -473,6 +462,10 @@ be stated.
 <details><summary>Mahadeva Sastri</summary>
 
 The food also which is dear to each is three-fold, as also worship, austerity and gift. Do thou hear of this, their distinction.
+
+Now will be shown what sort of food—which is divided into three classes, viz., that which is savoury and oleaginous, and so on—is dear to the Sâttvic, Râjasic and Tâmasic men respectively, so that a man may know that he is one of Sattva or of Rajas or of Tamas as indicated by his own partiality for one or another particular class of food—such as the savoury and the oleaginous—and then give up the Râjasic and Tâmasic food and resort to Sàttvic one. Similarly, the object of the threefold division here made of sacrifice and the like according to the Sattva and other guṇas is to show how a man may find out and give up the Râjasic and Tàmasic ones and resort exclusively to the Sàttvic ones. The Lord says:
+
+Each: Every living being that eats. This: that which is going to be described. Their: of food (àhára), etc.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -489,6 +482,34 @@ The food also which is dear to each is three-fold, as also worship, austerity an
 श्रुत्वा सत्त्वाहार-यज्ञ-तपोदानावष्टम्भेन रजस्-तमो-गुण-वर्धक-माहारादिकं परित्यजेत्यर्थः ।  
 सात्त्विक-माहारं दर्शयति—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+७-९ ॥ दृष्टादृष्टविरोध इति । यातयामादिभक्षणस्य निषेधाददृष्टविरोघो बोध्यः
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-प्रसङ्गादिह आहारयज्ञतपोदानानाम् अपि सात्त्विकादिपुरुषप्रियत्वकृतेन भेदेन त्रैविध्यं प्रतिज्ञापूर्वकं प्रदर्शयंते तत्र सात्त्विकप्रियाणां तेषां ग्रहणाय तदितरेषां परिहाराय चेति--आहारेति । व्याख्या-आहारस्तु अपि भोजनं तु अपि सर्वस्य त्रिविधस्य भोक्तुः, त्रिविधः प्रिय इष्टो भवति । यज्ञस्तपस्तथा दानं सर्वस्य त्रिविधस्य कर्तुस्त्रि-
+
+विधं प्रियं भवति । तेषाम् त्रिविधानाम् आहारयज्ञतपोदानानां भेदं प्रकारम् इमम् अनन्तरमेव वक्ष्यमाणं शृणु ।  
+अवतरणम् - एवं हानादानार्थम् आहारत्रैविध्यं विभज्य अयेदानीं क्रमप्राप्तम् यज्ञत्रैविध्यं विभजन् तावत्सात्त्विकं यज्ञमाह आदानायꣳम्-अफलेति । व्याख्या-अफलाकाङ्क्षिभिः फलाकाङ्क्षारहितैः, विधिदृष्टो विधिना वेदवाक्यविशेषेण दृष्ट आवश्यकतया विहितो (बोधितो) यो यज्ञः, ऽयष्टव्यम् एवऽ यज्ञस्वरूपमेव निर्वर्तनीयं न तु अनेन फलान्तरं साध्यम् इति बुद्ध्वा मनः समाधाय ऽनाज्ञेन पुरुषार्थी मम कर्तव्यःऽ इत्येवं निश्चित्य इज्यते निर्वर्त्यतेशास्त्रतः सोऽग्निहोत्रदर्शपूर्णमासचातुर्मास्यपशुवन्धज्योतिष्टोमादिनित्यप्रयोगः सात्त्विको यज्ञ उच्यते ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+आहियत इत्याहारोऽन्नादिः; सोऽपि श्रद्धावत्सर्वस्य त्रिगुणात्मनः प्राणिजातस्य प्रियस्त्रिविध एव भवति । तथा यज्ञादयोऽपि । तेषां वक्ष्यमाणमिमं भेदं शृणु ।  
+तत्राहारभेदमाह त्रिभिः:—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+प्रासंगिकं परिसमाप्य आहारादिषु श्रद्धानिष्ठं गुणत्रैविध्यं दर्शयति । आहार इति । यथा श्रद्धा गुणभेदेन त्रिविधा भवति तथा सर्वस्य सर्वजनस्य आहारोपि अन्नादिरपि त्रिविधः तिस्रः विधाः प्रकाराः यस्य सः त्रिविधः त्रिपकारः गुणापेक्षया प्रियो भवति इष्टो भवति । तथा यज्ञः त्रिविधः भवति । तथा तपः त्रिविधं भवति । तथा दानं त्रिविधं भवति । त्वं तेषां आहारादीनां इमं वक्ष्यमाणं भेदं असांकर्यं शृणु अवधारय । एतच्च राजसतामसआहारयज्ञादिपरित्यागेन सात्त्विकाहारयज्ञादिसेवया सत्त्ववृद्धौ यत्नः कर्त्तव्यः इति एतदर्थं कथ्यते ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+इदानीं सात्त्विकराजसतामसानां प्राणिनामाहारं दर्शयितुमाह — आहारस्त्विति । आह्रियत इत्याहारोऽभ्यवहार्यम्, सर्वस्य सात्त्विकराजसतामसस्य प्राणिनस्त्रिविधस्त्रिप्रकारः सात्त्विको राजसस्तामसश्चेति भवति जायते प्रियोऽभिमतः । तथा तद्वत्त्रिविधस्य प्राणिनस्त्रिविधः सात्त्विको राजसस्तामसो यज्ञः प्रियो भवति । तथा तपस्तथा दानम् । तेषामाहारयज्ञतपोदानानां भेदमिमं सात्त्विकराजसतामसलक्षणं शृण्वाकर्णय ।
 </details>
 </details>
 
@@ -510,6 +531,18 @@ The food also which is dear to each is three-fold, as also worship, austerity an
 <details><summary>Subba Rau</summary>
 
 Further, the favourite food of all is also of three kinds; so also their sacrifice, austerity and charitableness; listen to the classification among them.
+
+V. Of all: of three kinds of souls. The classification: the classification of souls according to food, &c., as well as of food, &c. (7.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** एवं श्रद्धाभेदः सात्त्विकादिजीवस्वरूपभेदज्ञापक इत्युक्तम् । इदानीम् आहारयज्ञतपोदानभेदोऽपि तद्भेदज्ञापक इत्युच्यते– आहार इत्यादिभिः श्लोकैः । तुशब्दश्चशब्दार्थः । सर्वस्यापि प्राणिसमूहस्य प्रिय इष्ट आहारो ऽन्नादिस् त्रिविधः सात्त्विकादिभेदेन त्रिप्रकारः । तथा यज्ञो दानं तपश् च त्रिविधमेव । तेषाम् आहारादीनां भेदं सात्त्विकादि इति भावः । इमं वक्ष्यमाणं शृणु ॥ ७ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+न केवलं श्रद्धैव त्रिविधा, आहारोऽपि सर्वस्य त्रिविधः एव प्रियो भवति। सर्वस्य त्रिगुणात्मकत्वेन चतुर्थविधाया असम्भवात्। दृष्टार्थाहारवत् अदृष्टार्थयज्ञदानतपोदानान्यपि त्रिविधानि। तत्र देवतोद्देशेन द्रव्यत्यागो यज्ञः। यजतिना जुहोतिना च चोदितत्वेन यागो होमश्चेति द्विविधः। उत्तिष्ठद्धोमा वषट्कारप्रयोगान्ता याज्यानुवाक्यावन्तो¹ यजतयः उपविष्टहोमाः, स्वाहाकारप्रयोगान्ता याज्यानुवाक्यारहिता² जुहोतय इति कल्पकारैर्व्याख्यातो यज्ञपदेनोक्तः। तपः कृच्छ्रादि। दानं परस्वत्वापत्तिफलकः स्वत्वत्यागः। तेषां यज्ञादीनां राजसतामसभादं मयोच्यमानम् इमं शृणु । तत्राहारभेदमाह - आयुरिति॥
 </details>
 </details>
 
@@ -536,18 +569,12 @@ Further, the favourite food of all is also of three kinds; so also their sacrifi
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥17.7॥ अथ पुनरपि प्रकृतमेव शास्त्रीयेषु वैदिकेषु यागादिषु गुणभेदतोऽपि
-विशेषं प्रपञ्चयति लौकिकेषु त्वाहारमूलत्वात्सत्त्वादिवृद्धेरित्याह --
-आहारस्त्विति। त्रिविधः प्रियः। तथा यज्ञस्तपो दानं चेति त्रितयं
-श्रौतशास्त्रीयं तेषां भेदमिमं वक्ष्यमाणं शृणु।
+॥17.7॥ अथ पुनरपि प्रकृतमेव शास्त्रीयेषु वैदिकेषु यागादिषु गुणभेदतोऽपि विशेषं प्रपञ्चयति लौकिकेषु त्वाहारमूलत्वात्सत्त्वादिवृद्धेरित्याह -- आहारस्त्विति। त्रिविधः प्रियः। तथा यज्ञस्तपो दानं चेति त्रितयं श्रौतशास्त्रीयं तेषां भेदमिमं वक्ष्यमाणं शृणु।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥17.7॥ एवं धर्मभेदानुक्त्वा आहारादिभेदेनापि तद्भेदज्ञानमाह --
-आहारस्त्वित्याद्यैः। तु पुनः आहारोऽपि सर्वस्य त्रिविधस्य लोकस्य त्रिविधः
-सात्त्विकादिरूपः प्रियो भवति। तथा यज्ञो यजनं; तपः देहादिक्लेशः; दानं;
-तेषां भेदं अग्रे मया प्रोच्यमानमिमं शृणु।
+॥17.7॥ एवं धर्मभेदानुक्त्वा आहारादिभेदेनापि तद्भेदज्ञानमाह -- आहारस्त्वित्याद्यैः। तु पुनः आहारोऽपि सर्वस्य त्रिविधस्य लोकस्य त्रिविधः सात्त्विकादिरूपः प्रियो भवति। तथा यज्ञो यजनं; तपः देहादिक्लेशः; दानं; तेषां भेदं अग्रे मया प्रोच्यमानमिमं शृणु।
 </details>
 </details>
 
@@ -557,11 +584,43 @@ Further, the favourite food of all is also of three kinds; so also their sacrifi
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥17.7॥ आहारादिभेदादपि सात्त्विकादिभेदं दर्शयितुमाह **--
-आहारस्त्वित्यादित्रयोदशभिः।** सर्वस्यापि जनस्य य,आहारोऽन्नादिः स तु
-यथायथं त्रिविधः प्रियो भवति। तथा यज्ञतपोदानानि च त्रिविधानि भवन्ति।
-तेषां च वक्ष्यमाणमिमं भेदं श्रृणु। एतच्च राजसतामसाहारयज्ञादिपरित्यागेन
-सात्त्विकाहारयज्ञादिसेवया सत्त्ववृद्धौ यत्नः कर्तव्य इत्येतदर्थं कथ्यते।
+॥17.7॥ आहारादिभेदादपि सात्त्विकादिभेदं दर्शयितुमाह **-- आहारस्त्वित्यादित्रयोदशभिः।** सर्वस्यापि जनस्य य,आहारोऽन्नादिः स तु यथायथं त्रिविधः प्रियो भवति। तथा यज्ञतपोदानानि च त्रिविधानि भवन्ति। तेषां च वक्ष्यमाणमिमं भेदं श्रृणु। एतच्च राजसतामसाहारयज्ञादिपरित्यागेन सात्त्विकाहारयज्ञादिसेवया सत्त्ववृद्धौ यत्नः कर्तव्य इत्येतदर्थं कथ्यते।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तद् एवं ये शास्त्र-विधि-त्यागिनः काम-चारेण वर्तन्ते पूर्वाध्यायोक्ता ये चास्मिन्न् अध्याये आसुर-शास्त्र-विधिना यक्ष-रक्षः-प्रेतादीन् यजन्ते, ये चाशास्त्रीयं तप-आदिकं कुर्वन्ति ते सर्वे आसुर-सर्ग-मध्य-गता एव भवन्तीति प्रकरणार्थः । तथाप्य् आहारादीनां वक्ष्यमाणानां त्रैविध्यात् तद्वतां यथा-योगं दैवम् आसुरं च सर्गं स्वयम् एव विविच्य जानीत्य् आह आहारस् त्व् इत्य् आदि त्रयोदशभिः ॥७॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं स्थिते तद्-आहारादीनाम् अपि त्रैविध्यम् आह आहारस् त्व् इति । श्रद्धावत् सर्वस्य प्रियो ऽन्नादिर् आहारो ऽपि त्रिविधो भवति । एवं यज्ञादीनि च त्रिविधानि । तेषाम् आहारादीनां चतुर्णाम् ॥७॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं परिहार्यमासुरत्वं प्रदर्श्य सात्त्विकानामुपादानार्थं राजसतामसानां परिहारार्थं यज्ञतपोदानानां गुणतस्त्रैविध्यं वक्तुं तावत् सात्त्विकादियज्ञादेरन्तःकरणनिमित्तत्वादन्तःकरणस्य शुद्धेस्तु "अन्नमयं हि सोम्य ! मनः आहारशुद्धौ सत्त्वशुद्धिः" इति श्रुत्या आहारशुद्धिमूलत्वानिश्चयादाहारस्य गुणतस्त्रैविध्यं वक्तुं प्रतिजानीते-आहारस्त्वपीति । न केवलं श्रद्धैव देहिनां त्रिविधा भवति । किंतु सर्वस्य जनस्य यस्तु आहारः प्रियो भवति, सोऽपि त्रिविध एव । सर्वस्य त्रिगुणात्मकत्वेन स्वस्वप्रकृत्यनुसारात्त्रिविधेष्वेवैकतमः प्रियः, नतु चतुर्थः कश्चिदित्यर्थः । तथा यज्ञास्तथा तपो दानं च त्रिविधं भवति । तेषामाहारादीनां भेदमिमं वक्ष्यमाणं शृणु ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवं निष्ठाया यथा त्रैविध्यं तथा आहारादावपि अस्ति त्रैविध्यमिति प्रसङ्गादुपदिशति । सर्वस्य जगतः आहारोऽपि तत्तदनुगुणतया प्रियस्त्रिविधो भवति । एवमेव यज्ञस्तपो दानं चेति सर्वं तथैव त्रिविधम् तेषामिदं वक्ष्यमाणभेदं शृणु ॥ ७ ॥
+</details>
 
 </details>
 
@@ -572,8 +631,7 @@ Further, the favourite food of all is also of three kinds; so also their sacrifi
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-17.7 Even the food which is dear to all is threefold. So are sacrifices,
-austeritty and gifts. Listen about this distinction among them.
+17.7 Even the food which is dear to all is threefold. So are sacrifices, austeritty and gifts. Listen about this distinction among them.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -588,8 +646,7 @@ austeritty and gifts. Listen about this distinction among them.
 
 <details><summary>शङ्करनारायणः</summary>
 
-17.7. Further, the food also, which is dear to all, is of three kinds.
-So are \[their\] sacrifice, austerity and charity. Listen to this distinction of them.
+17.7. Further, the food also, which is dear to all, is of three kinds. So are \[their\] sacrifice, austerity and charity. Listen to this distinction of them.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -599,24 +656,41 @@ So are \[their\] sacrifice, austerity and charity. Listen to this distinction of
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-17.7 आहारः food; तु indeed; अपि also; सर्वस्य of all; त्रिविधः
-threefold; भवति is; प्रियः dear; यज्ञः sacrifice; तपः austerity; तथा
-also; दानम् almsgiving; तेषाम् their; भेदम् distinction; इमम् this;
-श्रृणु hear.Commentary Each Every being that eats.Imam This That which is going to be described.Tesham Their Of food; etc.According to the Gunas; a mans taste for a particular food is determined. There are three kinds of food that a man can eat.All foods have different properties.
-Different foods exercise different effects on different compartments of the brain or the mind. A confection of sparrow; meat; fish; eggs; onion and garlic excites passion. Fruits; barley; etc.; render the mind calm and serene. The nature of food greatly influences the being of a man.
-Man feels a desire for particular foods according to his Guna or temperament.The body is the instrument by which man accomplishes all his purposes in the world. It is the horse that takes him to his destination or goal (Moksha). Therefore it should be kept clean; strong and healthy.
-The body is a mould prepared by the mind for its activities. There is an intimate connection between the body and the mind. The nature and condition of the body has a vital effect upon the mind and activities.
-Therefore the materials or foods that build the body and the mind should be pure; wholesome; nutritious; substantial and bland.Everything in this world is threefold. The food is either Sattvic; Rajasic or Tamasic according to its,character and effect upon the body and the mind. You can find out the nature or temperament of a man from the nature of the food he takes. You can find out your own nature; whether you are Sattvic; Rajasic or Tamasic; from your predilection to particular food and then abandon the Rajasic and the Tamasic foodstuffs and take to the Sattvic diet.Why is there also a triple division in sacrifice; austerity and charity Because this threefold division is according to the nature of the Gunas. You can find out and abandon the Rajasic and the Tamasic ones and take recourse exclusively to the Sattvic ones.The practice of Krichhra and Chandrayana Vratas that produce emaciation of the body and the senses is austerity. Tapas means meditation also. It produces Brahmatejas or divine splendour and glow on the face.
+17.7 आहारः food; तु indeed; अपि also; सर्वस्य of all; त्रिविधः threefold; भवति is; प्रियः dear; यज्ञः sacrifice; तपः austerity; तथा also; दानम् almsgiving; तेषाम् their; भेदम् distinction; इमम् this; श्रृणु hear.Commentary Each Every being that eats.Imam This That which is going to be described.Tesham Their Of food; etc.According to the Gunas; a mans taste for a particular food is determined. There are three kinds of food that a man can eat.All foods have different properties. Different foods exercise different effects on different compartments of the brain or the mind. A confection of sparrow; meat; fish; eggs; onion and garlic excites passion. Fruits; barley; etc.; render the mind calm and serene. The nature of food greatly influences the being of a man. Man feels a desire for particular foods according to his Guna or temperament.The body is the instrument by which man accomplishes all his purposes in the world. It is the horse that takes him to his destination or goal (Moksha). Therefore it should be kept clean; strong and healthy. The body is a mould prepared by the mind for its activities. There is an intimate connection between the body and the mind. The nature and condition of the body has a vital effect upon the mind and activities. Therefore the materials or foods that build the body and the mind should be pure; wholesome; nutritious; substantial and bland.Everything in this world is threefold. The food is either Sattvic; Rajasic or Tamasic according to its,character and effect upon the body and the mind. You can find out the nature or temperament of a man from the nature of the food he takes. You can find out your own nature; whether you are Sattvic; Rajasic or Tamasic; from your predilection to particular food and then abandon the Rajasic and the Tamasic foodstuffs and take to the Sattvic diet.Why is there also a triple division in sacrifice; austerity and charity Because this threefold division is according to the nature of the Gunas. You can find out and abandon the Rajasic and the Tamasic ones and take recourse exclusively to the Sattvic ones.The practice of Krichhra and Chandrayana Vratas that produce emaciation of the body and the senses is austerity. Tapas means meditation also. It produces Brahmatejas or divine splendour and glow on the face.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The food also liked by each is threefold, as also sacrifice, austerity and gift. Listen about these distinctions among them.
+
+To show the distinction about (people being) Sāttvika etc., even from the differences in food etc., the Lord says in the thirteen verses beginning with: The food etc. The food, cooked rice, etc., that is liked by each person is threefold according to his type; similarly sacrifice, austerity and gift are also threefold. Listen about these distinctions among them that is going to be stated. This is being declared in order that people may give up Rājasika and Tāmasika food, sacrifice, etc., and strive to increase their Sattva by resorting to Sāttvika food, sacrifice, etc.
 </details>
 
 <details><summary>Telang</summary>
 
 The food also, which is liked by all, and likewise the sacrifice, the penance, and gifts, are of three kinds. Listen to the distinctions regarding them as follows.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Listen to their distinctions as follows.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The food also which is liked by each of them is threefold, as also Yajna, austerity and almsgiving. Do thou hear this, their distinction.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The food also which is dear to each is threefold, as also sacrifice, austerity and almsgiving. Hear thou the distinction of these.(7)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The food also which is dear to each is threefold, as also sacrifice, austerity and almsgiving. Hear thou the distinction of these. (7)
+
+** आहारः** food; **तु** indeed **अपि**; also; **सर्वस्य** of all; **त्रिविधः** threefold; **भवति** is; **प्रियः** dear; **यज्ञः** sacrifice; **तपः** austerity; **तथा** also; **दानं** gift; **तेषाम्** of these, **भेदं** distinction; **इमं** this; **शृणु** hear.
 </details>
 </details>
 
@@ -627,87 +701,40 @@ The food also, which is liked by all, and likewise the sacrifice, the penance, a
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।17.7।। आहार भी सबको तीन प्रकारका प्रिय होता है और वैसे ही यज्ञ, दान और
-तप भी तीन प्रकारके होते हैं अर्थात् शास्त्रीय कर्मोंमें भी तीन प्रकारकी
-रुचि होती है, तू उनके इस भेदको सुन।
+॥17.7॥ आहार भी सबको तीन प्रकारका प्रिय होता है और वैसे ही यज्ञ, दान और तप भी तीन प्रकारके होते हैं अर्थात् शास्त्रीय कर्मोंमें भी तीन प्रकारकी रुचि होती है, तू उनके इस भेदको सुन।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।17.7।।***व्याख्या --***  **आहारस्त्वपि सर्वस्य त्रिविधो भवति प्रियः
---** चौथे श्लोकमें भगवान्ने अर्जुनके प्रश्नके अनुसार मनुष्योंकी निष्ठाकी
-परीक्षाके लिये सात्त्विक; राजस और तामस -- तीन तरहके यजन बताये। परन्तु
-जिसकी श्रद्धा; रुचि; प्रियता यजनपूजनमें नहीं है; उनकी निष्ठाकी पहचान
-कैसे हो इसके लिये बताया कि जिनकी यजनपूजनमें श्रद्धा नहीं है; ऐसे
-मनुष्योंको भी शरीरनिर्वाहके लिये भोजन तो करना ही पड़ता है; चाहे वे
-नास्तिक हों; चाहे आस्तिक हों; चाहे वैदिक अथवा ईसाई; पारसी; यहूदी; यवन
-आदि किसी सम्प्रदायके हों। उन सबके लिये यहाँ **आहारस्त्वपि** पद देकर कहा
-है कि निष्ठाकी पहचानके लिये केवल यजनपूजन ही नहीं है; प्रत्युत भोजनकी
-रुचिसे ही उनकी निष्ठाकी पहचान हो जायगी। मनुष्यका मन स्वाभाविक ही जिस
-भोजनमें ललचाता है अर्थात् जिस भोजनकी बात सुनकर; उसे देखकर और उसे चखकर मन
-आकृष्ट होता है; उसके अनुसार उसकी सात्त्विकी; राजसी या तामसी निष्ठा मानी
-जाती है। यहाँ कोई ऐसा भी कह सकता है कि सात्त्विक; राजस और तामस आहार
-कैसाकैसा होता है -- इसे बतानेके लिये यह प्रकरण आया है। स्थूलदृष्टिसे
-देखनेपर तो ऐसा ही दीखता है परन्तु विचारपूर्वक गहराईसे देखनेपर यह बात
-दीखती नहीं। वास्तवमें यहाँ आहारका वर्णन नहीं है; प्रत्युत आहारीकी रुचिका
-वर्णन है। अतः आहारीकी श्रद्धाकी पहचान कैसे हो यह बतानेके लिये ही यह
-प्रकरण आया है।  
+॥17.7॥***व्याख्या --***  **आहारस्त्वपि सर्वस्य त्रिविधो भवति प्रियः --** चौथे श्लोकमें भगवान्ने अर्जुनके प्रश्नके अनुसार मनुष्योंकी निष्ठाकी परीक्षाके लिये सात्त्विक; राजस और तामस -- तीन तरहके यजन बताये। परन्तु जिसकी श्रद्धा; रुचि; प्रियता यजनपूजनमें नहीं है; उनकी निष्ठाकी पहचान कैसे हो इसके लिये बताया कि जिनकी यजनपूजनमें श्रद्धा नहीं है; ऐसे मनुष्योंको भी शरीरनिर्वाहके लिये भोजन तो करना ही पड़ता है; चाहे वे नास्तिक हों; चाहे आस्तिक हों; चाहे वैदिक अथवा ईसाई; पारसी; यहूदी; यवन आदि किसी सम्प्रदायके हों। उन सबके लिये यहाँ **आहारस्त्वपि** पद देकर कहा है कि निष्ठाकी पहचानके लिये केवल यजनपूजन ही नहीं है; प्रत्युत भोजनकी रुचिसे ही उनकी निष्ठाकी पहचान हो जायगी। मनुष्यका मन स्वाभाविक ही जिस भोजनमें ललचाता है अर्थात् जिस भोजनकी बात सुनकर; उसे देखकर और उसे चखकर मन आकृष्ट होता है; उसके अनुसार उसकी सात्त्विकी; राजसी या तामसी निष्ठा मानी जाती है। यहाँ कोई ऐसा भी कह सकता है कि सात्त्विक; राजस और तामस आहार कैसाकैसा होता है -- इसे बतानेके लिये यह प्रकरण आया है। स्थूलदृष्टिसे देखनेपर तो ऐसा ही दीखता है परन्तु विचारपूर्वक गहराईसे देखनेपर यह बात दीखती नहीं। वास्तवमें यहाँ आहारका वर्णन नहीं है; प्रत्युत आहारीकी रुचिका वर्णन है। अतः आहारीकी श्रद्धाकी पहचान कैसे हो यह बतानेके लिये ही यह प्रकरण आया है।  
   
-यहाँ **सर्वस्य** और **प्रियः** पद यह बतानेके लिये आये हैं कि
-सामान्यरूपसे सम्पूर्ण मनुष्योंमें एकएककी किसकिस भोजनमें रुचि होती है;
-जिससे उनकी सात्त्विकी; राजसी और तामसी निष्ठाकी पहचान हो। ऐसे ही
-**यज्ञस्तपस्था दानम् (टिप्पणी प₀ 841.1)** पद यह बतानेके लिये आये हैं कि
-जितने भी शास्त्रीय कर्म हैं; उनमें भी उन मनुष्योंकी यज्ञ; तप आदि किसकिस
-कर्ममें कैसीकैसी रुचि -- प्रियता होती है। यहाँ **तथा** कहनेका तात्पर्य
-यह है कि जैसे पूजन तीन तरहका होता है और जैसे आहार तीन तरहका प्रिय होता
-है;,इसी तरह शास्त्रीय यज्ञ; तप आदि कर्म भी तीन तरहके होते हैं। इससे यहाँ
-एक और बात भी सिद्ध होती है कि शास्त्र; सत्सङ्ग; विवेचन; वार्तालाप;
-कहानी; पुस्तक; व्रत; तीर्थ; व्यक्ति आदि जोजो भी सामने आयेंगे; उनमें जो
-सात्त्विक होगा वह सात्त्विक मनुष्यको; जो राजस होगा; वह राजस मनुष्यको और
-जो तामस होगा; वह तामस मनुष्यको प्रिय लगेगा।  
+यहाँ **सर्वस्य** और **प्रियः** पद यह बतानेके लिये आये हैं कि सामान्यरूपसे सम्पूर्ण मनुष्योंमें एकएककी किसकिस भोजनमें रुचि होती है; जिससे उनकी सात्त्विकी; राजसी और तामसी निष्ठाकी पहचान हो। ऐसे ही **यज्ञस्तपस्था दानम् (टिप्पणी प॰ 841.1)** पद यह बतानेके लिये आये हैं कि जितने भी शास्त्रीय कर्म हैं; उनमें भी उन मनुष्योंकी यज्ञ; तप आदि किसकिस कर्ममें कैसीकैसी रुचि -- प्रियता होती है। यहाँ **तथा** कहनेका तात्पर्य यह है कि जैसे पूजन तीन तरहका होता है और जैसे आहार तीन तरहका प्रिय होता है;,इसी तरह शास्त्रीय यज्ञ; तप आदि कर्म भी तीन तरहके होते हैं। इससे यहाँ एक और बात भी सिद्ध होती है कि शास्त्र; सत्सङ्ग; विवेचन; वार्तालाप; कहानी; पुस्तक; व्रत; तीर्थ; व्यक्ति आदि जोजो भी सामने आयेंगे; उनमें जो सात्त्विक होगा वह सात्त्विक मनुष्यको; जो राजस होगा; वह राजस मनुष्यको और जो तामस होगा; वह तामस मनुष्यको प्रिय लगेगा।  
   
-**तेषां भेदमिमं श्रृणु --** यज्ञ; तप और दानके भेद सुनो अर्थात् मनुष्यकी
-स्वाभाविक रुचि; प्रवृत्ति और प्रसन्नता किसकिसमें होती है; उसको तुम सुनो।
-जैसे अपनी रुचिके अनुसार कोई ब्राह्मणको दान देना पसंद करता है; तो कोई
-अन्य साधारण मनुष्यको दान देना ही पसंद करता है। कोई शुद्ध आचरणवाले
-व्यक्तियोंके साथ मित्रता करते हैं; तो कोई जिनका खानपान; आचरण आदि शुद्ध
-नहीं हैं; ऐसे मनुष्योंके साथ ही मित्रता करते हैं; आदिआदि **(टिप्पणी प₀
-841.2)**। तात्पर्य यह कि सात्त्विक मनुष्योंकी रुचि सात्त्विक खानपान;
-रहनसहन; कार्य; समाज; व्यक्ति आदिमें होती है और उन्हींका सङ्ग करना उनको
-अच्छा लगता है। राजस मनुष्योंकी रुचि राजस खानपान; रहनसहन; कार्य; समाज;
-व्यक्ति आदिमें होती है और उन्हींका सङ्ग उनको अच्छा लगता है। तामस
-मनुष्योंकी रुचि तामस खानपान; रहनसहन आदिमें तथा शास्त्रनिषिद्ध आचरण
-करनेवाले नीच मनुष्योंके साथ उठनेबैठने; खानेपीने; बातचीत करने; साथ रहने;
-मित्रता करने आदिमें होती है और उन्हींका सङग उनको अच्छा लगता है तथा वैसे
-ही आचरणोंमें उनकी प्रवृत्ति होती है।  
+**तेषां भेदमिमं श्रृणु --** यज्ञ; तप और दानके भेद सुनो अर्थात् मनुष्यकी स्वाभाविक रुचि; प्रवृत्ति और प्रसन्नता किसकिसमें होती है; उसको तुम सुनो। जैसे अपनी रुचिके अनुसार कोई ब्राह्मणको दान देना पसंद करता है; तो कोई अन्य साधारण मनुष्यको दान देना ही पसंद करता है। कोई शुद्ध आचरणवाले व्यक्तियोंके साथ मित्रता करते हैं; तो कोई जिनका खानपान; आचरण आदि शुद्ध नहीं हैं; ऐसे मनुष्योंके साथ ही मित्रता करते हैं; आदिआदि **(टिप्पणी प॰ 841.2)**। तात्पर्य यह कि सात्त्विक मनुष्योंकी रुचि सात्त्विक खानपान; रहनसहन; कार्य; समाज; व्यक्ति आदिमें होती है और उन्हींका सङ्ग करना उनको अच्छा लगता है। राजस मनुष्योंकी रुचि राजस खानपान; रहनसहन; कार्य; समाज; व्यक्ति आदिमें होती है और उन्हींका सङ्ग उनको अच्छा लगता है। तामस मनुष्योंकी रुचि तामस खानपान; रहनसहन आदिमें तथा शास्त्रनिषिद्ध आचरण करनेवाले नीच मनुष्योंके साथ उठनेबैठने; खानेपीने; बातचीत करने; साथ रहने; मित्रता करने आदिमें होती है और उन्हींका सङग उनको अच्छा लगता है तथा वैसे ही आचरणोंमें उनकी प्रवृत्ति होती है।  
   
 ,
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।17.7।। इस श्लोक में भगवान् श्रीकृष्ण आगे वर्णन किये जाने वाले विषय का
-नाम निर्देश करते हैं। मनुष्य का स्वभाव उसके कार्यकलापों में व्यक्त होता
-है। उसका प्रिय आहार; मित्रगण; मन की भावनाएं; जीवन विषयक दृष्टिकोण आदि
-उसके स्वभाव की श्रेणी को इंगित करते हैं। प्रत्येक व्यक्ति किसी न किसी
-गुण विशेष के आधिक्य से प्रभावित रहता है। मनुष्य का आन्तरिक स्वभाव तथा
-बाह्याचरण पर किस गुण की अधिकता से किस प्रकार का प्रभाव पड़ता है इसका
-विश्लेषण आगे के श्लोकों में किया गया है। यहाँ इस बात का ध्यान रखना चाहिए
-कि इन श्लोकों का प्रयोजन अन्य लोगों का वर्गीकरण करने के लिए नहीं हैं।
-हिन्दू धर्म आत्मविद्या का उपदेश देता है। अत साधक का प्रयत्न अपने
-आत्मस्वरूप को अभिव्यक्त करने के लिए होना चाहिए। आत्मा के सौन्दर्य को
-व्यक्त करने एवं आत्मिक बल को प्राप्त करने के लिए समस्त साधकों को चित्त
-शुद्धि के हेतु प्रयत्न करना होगा। चित्तशुद्धि का अर्थ है; रजोगुण के
-विक्षेप तथा तमोगुण के प्रमाद और मोह का त्यागकर सत्त्वगुण की रचनात्मक
-सजगता और आध्यात्मिक आभा में मन की दृढ़ स्थिति। सर्व प्रथम आहार को बताते
-हैं
+॥17.7॥ इस श्लोक में भगवान् श्रीकृष्ण आगे वर्णन किये जाने वाले विषय का नाम निर्देश करते हैं। मनुष्य का स्वभाव उसके कार्यकलापों में व्यक्त होता है। उसका प्रिय आहार; मित्रगण; मन की भावनाएं; जीवन विषयक दृष्टिकोण आदि उसके स्वभाव की श्रेणी को इंगित करते हैं। प्रत्येक व्यक्ति किसी न किसी गुण विशेष के आधिक्य से प्रभावित रहता है। मनुष्य का आन्तरिक स्वभाव तथा बाह्याचरण पर किस गुण की अधिकता से किस प्रकार का प्रभाव पड़ता है इसका विश्लेषण आगे के श्लोकों में किया गया है। यहाँ इस बात का ध्यान रखना चाहिए कि इन श्लोकों का प्रयोजन अन्य लोगों का वर्गीकरण करने के लिए नहीं हैं। हिन्दू धर्म आत्मविद्या का उपदेश देता है। अत साधक का प्रयत्न अपने आत्मस्वरूप को अभिव्यक्त करने के लिए होना चाहिए। आत्मा के सौन्दर्य को व्यक्त करने एवं आत्मिक बल को प्राप्त करने के लिए समस्त साधकों को चित्त शुद्धि के हेतु प्रयत्न करना होगा। चित्तशुद्धि का अर्थ है; रजोगुण के विक्षेप तथा तमोगुण के प्रमाद और मोह का त्यागकर सत्त्वगुण की रचनात्मक सजगता और आध्यात्मिक आभा में मन की दृढ़ स्थिति। सर्व प्रथम आहार को बताते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।17.7।। (अपनीअपनी प्रकृति के अनुसार) सब का प्रिय भोजन भी तीन प्रकार का
-होता है; उसी प्रकार यज्ञ; तप और दान भी तीन प्रकार के होते हैं; उनके भेद
-को तुम मुझसे सुनो।।
+॥17.7॥ (अपनीअपनी प्रकृति के अनुसार) सब का प्रिय भोजन भी तीन प्रकार का होता है; उसी प्रकार यज्ञ; तप और दान भी तीन प्रकार के होते हैं; उनके भेद को तुम मुझसे सुनो॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+भोजन भी सबको अपनी-अपनी प्रकृतिके अनुसार तीन प्रकारका प्रिय होता है। वैसे ही यज्ञ, तप और दान भी तीन-तीन प्रकारके होते हैं।[७] उनके इस पृथक्-पृथक् भेदको तू मुझसे सुन॥७॥
+
+[७]:मनुष्य जैसा आहार करता है, वैसा ही उसका अन्तःकरण बनता है और अन्तःकरणके अनुरूप ही श्रद्धा भी होती है। आहार शुद्ध होगा तो उसके परिणामस्वरूप अन्तःकरण भी शुद्ध होगा—‘आहारशुद्धौ सत्त्वशुद्धिः’ (छान्दोग्य० ७।२६।२)। अन्तःकरणकी शुद्धिसे ही विचार, भाव, श्रद्धादि गुण और क्रियाएँ शुद्ध होंगी। अतएव इस प्रसंगमें आहारका विवेचन करके यह भाव दिखलाया गया है कि सात्त्विक, राजस और तामस आहारोंमें जो आहार जिसको प्रिय होता है, वह उसी गुणवाला होता है। इसी भावसे श्लोकमें ‘प्रिय’ शब्द देकर विशेष लक्ष्य कराया गया है। अतः आहारकी दृष्टिसे भी उसकी पहचान हो सकती है। यही बात यज्ञ, दान और तपके विषयमें भी समझ लेनी चाहिये।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥17.7॥ प्राणियों को जो आहार प्रिय होता है वह भी तीन प्रकार का होता है । वैसे ही यज्ञ, तप तथा दानसभी - ये सभी भी तीन प्रकार के होते हैं । इन का भेद तुम मुझ से सुनो ।
 </details>
 </details>
 

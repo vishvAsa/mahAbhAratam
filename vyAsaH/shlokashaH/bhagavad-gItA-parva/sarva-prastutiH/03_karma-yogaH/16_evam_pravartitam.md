@@ -16,7 +16,7 @@ title = "16 एवम् प्रवर्तितम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/16_evam_pravartitam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः।  
 अघायुरिन्द्रियारामो मोघं पार्थ स जीवति॥3.16॥
@@ -34,6 +34,7 @@ title = "16 एवम् प्रवर्तितम्"
 "अन्नाद् भवन्ति भूतानि" इत्यत्र भूत-शब्द-निर्दिष्टानि सजीवानि शरीराणि।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus this wheel is set in motion by the Supreme Person: From food arise embodied selves which are denoted by the word 'beings':
@@ -60,6 +61,7 @@ Thus this wheel is set in motion by the Supreme Person: From food arise embodied
 इत्य् अन्योन्य-कार्य-कारण-भावेन चक्रवत् परिवर्तमानम्  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 from rain food; from sacrifice rain; sacrifice from activities which constitute the exercise of an agent; and activity from the embodied self; and again the body endowed with life from food. In this manner there is a seence which revolves like a wheel through the mutual relations of cause and effect.
@@ -83,6 +85,7 @@ from rain food; from sacrifice rain; sacrifice from activities which constitute 
 अघारम्भायैवास्य आयुर्, अघ-परिणतं वोभयरूपं वा सो ऽघायुः।+++(5)+++  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Hence, He who is engaged in spiritual practice - whether one is alified for Karma Yoga or Jnana Yoga - if he does not follow, i.e., does not keep in motion the wheel which revolves in a circle through mutual relation of cause and effect - that person by not maintaining his bodily subsistence by means of the 'remainder of sacrifice,' lives in sin. His life begins in sin or develops in sin, or is of both these kinds; he lives the life of sin.
@@ -109,6 +112,7 @@ Hence, He who is engaged in spiritual practice - whether one is alified for Karm
 आत्मावलोकन-विमुखतया विषय-भोगैकरतिर् भवति।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus he is a reveller in his senses and not in his self. The senses become the pleasure-gardens of one whose mind and body are not nourished by the 'remainders of sacrifices.' Rajas and Tamas preponderate in his body. Being thus turned away from the vision of the self, he rejoices only in the enjoyment of the senses.
@@ -127,6 +131,7 @@ Thus he is a reveller in his senses and not in his self. The senses become the p
 **मोघं पार्थ स जीवति।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, even if he were to attempt for the vision of the self, it will be fruitless. So he lives in vain, O Arjuna.
@@ -148,6 +153,65 @@ Sri Krsna now says that there is no need for the performance of the 'great sacri
 <details><summary>Govindacharya</summary>
 
 'Thus is the wheel made to revolve. Whoso, here, doth not follow it, his is a life of sin,—he is a reveller in the garden of the senses,—he liveth a vain life, O Pārtha.'
+
+From food, all creatures spring, and from rain, of course, comes food. That it is so, the world is witness to.
+
+As for Yajña causing rain, we know it so from the authority of the Śāstras, for it is therein declared :—
+
+'Oblations well delivered into the fire, mount up to the sun. From the sun is born rain etc.'[^gov_3_16_1]
+
+[^gov_3_16_1]: Manu. III-76; 'Agnau prāṣ-tāhutis samyag ādityam upatishṭhate &c. This is also quoted at end of VI-73, Maitri. Upº. Asiat: Society of Bengal Edtn. p. 284 (Engl :)
+
+And actions, such as the earning of money etc., by an agent, result in Yajña. And actions proceed from the body (brahma).
+
+The term brahma (here) denotes the body, an aggregate of material particles. That such denotation is sanctioned, may be seen from the Veda-passage:—
+
+‘From Him, this brahma (matter=the extended stuff=body) name, form, as well as food are born’[^gov_3_16_2]
+
+[^gov_3_16_2]: If brahma as interpreted here by some commentators is Supreme Spirit, the Supreme spirit Springing from Akshara or Spirit, again, would be meaningless. Some others interpret it as the Vedas. Both are irrelevant here.
+
+This use of the term is also found in the Gītā:—
+
+‘My womb is the extensive brahma’ (xiv-3). Hence our interpretation of the passage ‘karma brahmodbhavam’ meaning ‘that actions proceed from the body’—a compound of matter—is correct.
+
+Brahm-ākshara sam-udbhavam; the term akshara (the imperishable) refers to jīvātma, the individual soul, for it is jīvātma, who informs the body and obtains gratification from food, water etc., and so fortified, is able to engage in action. Hence the body which serves as the instrument of jīvātma for work, is said to spring from it (akshara).[^gov_3_16_3] Thus ‘the all-prevalent body,’ i.e., the body that every votary of Yajña must own, is the inevitable requisite for Yajña.
+
+[^gov_3_16_3]: If brahma as interpreted here by some commentators is Supreme Spirit, the Supreme spirit Springing from Akshara or Spirit, again, would be meaningless. Some others interpret it as the Vedas. Both are irrelevant here.
+
+(From Yajña, rain; from rain food and so on, again), is the wheel set in motion by the Supreme Spirit.
+
+‘From food comes all beings:’ Bhūtas are beings or creatures, meaning embodied entities (souls=ātmas) or souls clothed in bodies.
+
+Thus:—food from rain; rain from yajña; yajña from works, performed by a doer; works from a living body; living bodies again from food; is the wheel of ceaseless antecedents and sequences.
+
+Whoso that is born here,—be he karma-yogi or jñāna-yogi—, follows not this wheel, leads a sinful life by the reason that he omits to nourish or support his embodied existence by the leavings of Yajña-dedicated food.
+
+Aghāyuḥ = He whose is a life of sin: means either he whose life is devoted to commision of sin, or he whose life is born of sin. It may mean both.
+
+Therefore he becomes an indriyārāmaḥ: or he who has the senses for his pleasure-garden, meaning he who indulges in the delights of the senses.
+
+And therefore he is no ātmārāmaḥ: or he who would revel in the delights of the garden of ātmā (or spiritual transports of bliss). In other words the person (aghāyuḥ) is one who is exclusively addicted to sensuous enjoyments.
+
+Food, not consecrated to yajña before-hand, nourishing the body and the mind, provokes rajas (passions) and tamas (darkness of intellect etc). A man in whom these dispositions are uppermost, becomes hostile to achieving ātma-illumination, and finds all his pleasures in the gratifications of the senses alone.
+
+(With a necessary body then, which is to be used as an instrument for Divine Worship, and which has therefore to be served with food, let one act and fulfil this object. He who does not do so), albeit his attempt to practice jñāna-yoga, is destined to fail.
+
+‘He, therefore, Pārtha! lives a useless life’.
+
+It is now shown that necessity for works such as the mahā-yajñas[^gov_3_16_4], incumbent for the several castes (varṇa)[^gov_3_16_5] and orders (āśrama)[^gov_3_16_6], ceases in the case of that person who is a mukta, (the liberated), and therefore he is under no obligation to adopt any Means whatever to accomplish ātma-vision.
+
+[^gov_3_16_4]: See note 2, p. 96.
+
+[^gov_3_16_5]: See notes 1 and 2, p: 65.
+
+[^gov_3_16_6]: See notes 1 and 2, p: 65.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) A person who is not following this samsaara-chakra (the wheel of Life), set in motion (by Bhagavaan Sri-Krishna), is actually living in sin. Such persons are using their senses for sense-gratification only and their lives are lived in vain.
+
+(The body should be maintained by eating the remnants from Sacrifices – Prasadham only. On the contrary, if this body is nourished with food that is not offered in proper sacrifices, it is only fed with sin and the consequences are: Rajo-GuNa and Thamo-GuNa will certainly possess this body. All such lives are lived in-vain, not attaining the goal of human life – Salvation - reaching Sri-VaikunTam at the end of this life).
 </details>
 </details>
 
@@ -158,12 +222,80 @@ Sri Krsna now says that there is no need for the performance of the 'great sacri
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥3.16॥ **एवम्** इत्थम् ईश्वरेण वेद-यज्ञ-पूर्वक जगच्**चक्रं** **प्रवर्तितं न अनुवर्तयति इह** लोके **यः** कर्मणि अधिकृतः सन् **अघायुः** अघं पापम् आयुः जीवनं यस्य सः अघायुः पाप-जीवनः इति यावत्।  
-**इन्द्रियारामः** इन्द्रियैः आरामः आरमणम् आक्रीडा विषयेषु यस्य सः इन्द्रियारामः **मोघं** वृथा **हे पार्थ स जीवति**॥  
-तस्मात् अज्ञेन अधिकृतेन कर्तव्यम् एव कर्मेति प्रकरणार्थः।  
+॥3.16॥ **एवम्** इत्थम् ईश्वरेण वेद-यज्ञ-पूर्वक जगच्**चक्रं** **प्रवर्तितं न अनुवर्तयति इह** लोके **यः** कर्मणि अधिकृतः सन् **अघायुः** अघं पापम् आयुः जीवनं यस्य सः अघायुः पाप-जीवनः इति यावत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+3.16 O Partha, sah, he; jivati, lives; mogham, in vain; yah, who, though competent for action; na anuvartayati, does not follow; iha, here, in the world; cakram, the wheel of the world; evam, thus; pravartitam, set in motion, by God, on the basis of the Vedas and the sacrifices; aghayuh, whose life (ayuh) is sinful (agham), i.e. whose life is vile; and indriya-aramah, who indulges in the senses-who has his arama, sport, enjoyment, with objects, indriyaih, through the senses.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+॥3.16॥ इस लोकमें जो मनुष्य कर्माधिकारी होकर इस प्रकार ईश्वरद्वारा वेद और यत्नपूर्वक चलाये हुए इस जगत्चक्रके अनुसार ( वेदाध्ययनयज्ञादि ) कर्म नहीं करता हे पार्थ वह पापायु अर्थात् पापमय जीवनवाला और इन्द्रियारामी अर्थात् इन्द्रियोंद्वारा विषयोंमें रमण करनेवाला व्यर्थ ही जीता है उस पापीका जीना व्यर्थ ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥3.16॥ अधिकृतेनाध्ययनादि-द्वारा जगच्-चक्रम् अनुवर्तनीयमन्यथेश्वराज्ञातिलङ्घिनस्तस्य प्रत्यवायः स्याद् इत्य् आह **एवम् इति।**न कर्मणामनारम्भात् इत्य्-आदिनोक्तमुपसंहरति **तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु ईस्वरऩाल् वेदम् यक्ञमूलमाग इन्द जगत्सक्ति पिरविर्त्तिक्कप्पट्टदै कर्मत्तिल् अदिगारियाय् इरुन्दुम् अऩुरिक् कविल्लैयो अवर्गळ् पाब जीवऩत्तै उडैयवर्गळागिऱार्गळ्। मेलुम् इन्दिरियाराम ऎऩ्ऱाल् इन्दिरियङ्गळ् मूलमाग विषयङ्गळिलेये रमित्तुक्कॊण्डिरुप्पवर्गळ् आगिय पाबिगळ् जीवऩम् वीणागिऱदु।
+
+</details>
+
+</details>
+
+  
+**इन्द्रियारामः** इन्द्रियैः आरामः आरमणम् आक्रीडा विषयेषु यस्य सः इन्द्रियारामः **मोघं** वृथा **हे पार्थ स जीवति**॥
+
+  
+तस्मात् अज्ञेन अधिकृतेन कर्तव्यम् एव कर्मेति प्रकरणार्थः।   
 प्राक् आत्म-ज्ञान-निष्ठा-योग्यताप्राप्तेः तादर्थ्येन कर्म-योगानुष्ठानम् अधिकृतेन अनात्मज्ञेन कर्तव्यमेवेत्येतत् न कर्मणामनारम्भात् इत्य् अत आरभ्य शरीरयात्रापि च ते न प्रसिध्येद-कर्मणः  
-इत्य् एवम् अन्तेन प्रतिपाद्य यज्ञार्थात् कर्मणो ऽन्यत्र इत्य्-आदिना मोघं पार्थ स जीवति इत्य् एवम्-अन्तेनापि ग्रन्थेन प्रासङ्गिकम् अधिकृतस्य अनात्म-विदः कर्मानुष्ठाने बहु कारणम् उक्तम्।  
-तद् अकरणे च दोष-संकीर्तनं कृतम्॥  
+इत्य् एवम् अन्तेन प्रतिपाद्य यज्ञार्थात् कर्मणो ऽन्यत्र इत्य्-आदिना मोघं पार्थ स जीवति इत्य् एवम्-अन्तेनापि ग्रन्थेन प्रासङ्गिकम् अधिकृतस्य अनात्म-विदः कर्मानुष्ठाने बहु कारणम् उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, the gist of the topic under discussion is that action must be undertaken by one who is alified (for action) but is unenlightened. In the verses beginning from, '(A person does not attain freedom from action by adstaining from action' (4) and ending with, 'You perform the obligatory duties…And, through inaction, even the maintenance of your body will not be possible' (8), it has been proved that before one attains fitness for steadfastness in the knowledge of the Self, it is the bounden duty of a person who is alified for action, but is not enlightened, to undertake Karma-yoga for that purpose. And then, also in the verses commencing from '(This man becomes bound) by actions other than that action meant for God' (9) and ending with 'O Partha, he lives in vain,' many reasons \[Such as, that it pleases God, secures the affection of the gods, and so on.\] have been incidentally stated as to why a competent person has to undertake actions; and the evils arising from their non-performance have also been emphatically declared.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये इस प्रकरणका अर्थ यह हुआ कि अज्ञानी अधिकारीको कर्म अवश्य करना चाहिये। अनात्मज्ञ अधिकारी पुरुषको आत्मज्ञानकी योग्यता प्राप्त होनेके पहले ज्ञाननिष्ठाप्राप्तिके लिये कर्मयोगका अनुष्ठान अवश्य करना चाहिये यह न कर्मणामनारम्भात् यहाँसे लेकर शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः इस श्लोकतकके वर्णनसे प्रतिपादन करके यज्ञार्थात्कर्मणोऽन्यत्र से लेकर मोघं पार्थ स जीवति तकके ग्रन्थसे भी आत्मज्ञानसे रहित कर्माधिकारीके लिये कर्मोंके अनुष्ठान करनेमें बहुतसे प्रसङ्गानुकूल कारण कहे गये तथा उन कर्मोंके न करनेमें बहुतसे दोष भी बतलाये गये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+जगच्चक्रस्य प्राग्-उक्तप्रकारेणानुवर्तने वृथा जीवनम् अघसाधनं यस्मात्तस्माज्जीवता नियतं कर्म कर्तव्यम् इत्यर्थः। यद्य्-अधिकृतेन कर्तव्यम् एव कर्म तर्हि किम् इत्यज्ञेनेति विशिष्यते ज्ञान-निष्ठेनापि तत्कर्तव्यमेवाधिकृतत्वाविशेषाद् इत्याशङ्क्य  
+पूर्वोक्तमनुवदति **प्राग् इति।** नहि ज्ञान-कर्मणोर्विरोधाज्ज्ञान-निष्ठेन कर्म कर्तुं शक्यते तथा चानात्मज्ञेनैव चित्तशुद्ध्यादि-परंपरया  
+ज्ञानार्थं कर्मानुष्ठेयम् इति प्रतिपादितमित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् अक्ञाऩियागि कर्मत्तिल् अदिगारमुडैयवऩुक्के कर्मम् अवसियम् सॆय्यवेण्डुम् ऎऩ्बदु इन्द पिरगरणत् तिऩ् (सन्दर्प्पत्तिऩ्) पॊरुळ्।
+
+कर्मत्तिल् अदिगारमुडैय अनात्म पुरुषऩाल् आत्मञाऩत् तिऱ्काऩ योक्यदै अडैवदऱ्कुमुऩ् अदै अडैवदिऩ् पॊरुट्टु कर्मयोगम् अवसियम् कडैबिडिक्कवेण्डुम्। इदैये, न कर्मणामनारम्भात्, ऎऩ्ऱु तॊडङ्गि शरीरयात्रापि च ते न प्रसिध्येदकर्मणः ऎऩ्ऱु इव्वाऱु मुडियक् कूऱि-
+
+यज्ञार्थात्कर्मणोऽन्यत्र ऎऩ्ऱु आरम्बित्तु मोघं पार्थ स जीवति ऎऩ्ऱु इव्वाऱु किरन्दत्तिल् कर्मत्तिल् अदिगारमुडैय अनात्म वित्तिऱ्कु कर्माऩुष्ट्टाऩम् अवसियम् ऎऩ्बदिल् अनेगगारणङ्गळ् कूऱप्पट्टुळ्ळदु। अव्वाऱेगर्मानुष्टाऩम् सॆय्याविडिल् अदऩाल् एऱ्पडुम् तोषमुम् कूऱप्पट्टुळ्ळदु।
+
+</details>
+
+</details>
+
+  
+तद् अकरणे च दोष-संकीर्तनं कृतम्॥   
 एवं स्थिते किम् एवं प्रवर्तितं चक्रं सर्वेणानुवर्तनीयम् आहोस्वित् पूर्वोक्त-कर्म-योगानुष्ठानोपाय-प्राप्याम् अनात्म-विदः  
 ज्ञानयोगेनैव निष्ठाम् आत्मविद्भिः साङ्ख्यैः अनुष्ठेयामप्राप्तेनैव इत्य्-एवम्-अर्थम् अर्जुनस्य प्रश्नम् आशङ्क्य  
 स्वयम् एव वा शास्त्रार्थस्य विवेक-प्रतिपत्त्य्-अर्थम् एतं वै तम् आत्मानं विदित्वा  
@@ -171,154 +303,65 @@ Sri Krsna now says that there is no need for the performance of the 'great sacri
 पुत्रैषणादिभ्यो व्युत्थायाथ भिक्षाचर्यं शरीर-स्थिति-मात्र-प्रयुक्तं चरन्ति  
 न तेषामात्म-ज्ञान-निष्ठा-व्यतिरेकेण अन्यत् कार्यम् अस्ति  
 इत्य्-एवं श्रुत्य्-अर्थम् इह गीताशास्त्रे प्रतिपिपादयिषितमाविष्कुर् वन् आह भगवान्
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.16॥ **एवम्** इत्थम् ईश्वरेण वेदयज्ञपूर्वक जगच्**चक्रं** **प्रवर्तितं न अनुवर्तयति इह** लोके **यः** कर्मणि अधिकृतः सन् **अघायुः** अघं पापम् आयुः जीवनं यस्य सः अघायुः पापजीवनः इति यावत्। **इन्द्रियारामः** इन्द्रियैः आरामः आरमणम् आक्रीडा विषयेषु यस्य सः इन्द्रियारामः **मोघं** वृथा **हे पार्थ स जीवति**॥ तस्मात् अज्ञेन अधिकृतेन कर्तव्यमेव कर्मेति प्रकरणार्थः। प्राक् आत्मज्ञाननिष्ठायोग्यताप्राप्तेः तादर्थ्येन कर्मयोगानुष्ठानम् अधिकृतेन अनात्मज्ञेन कर्तव्यमेवेत्येतत् न कर्मणामनारम्भात् इत्यत आरभ्य शरीरयात्रापि च ते न प्रसिध्येदकर्मणः इत्येवमन्तेन प्रतिपाद्य यज्ञार्थात् कर्मणोऽन्यत्र इत्यादिना मोघं पार्थ स जीवति इत्येवमन्तेनापि ग्रन्थेन प्रासङ्गिकम् अधिकृतस्य अनात्मविदः कर्मानुष्ठाने बहु कारणमुक्तम्। तदकरणे च दोषसंकीर्तनं कृतम्॥ एवं स्थिते किमेवं प्रवर्तितं चक्रं सर्वेणानुवर्तनीयम् आहोस्वित् पूर्वोक्तकर्मयोगानुष्ठानोपायप्राप्याम् अनात्मविदः ज्ञानयोगेनैव निष्ठाम् आत्मविद्भिः साङ्ख्यैः अनुष्ठेयामप्राप्तेनैव इत्येवमर्थम् अर्जुनस्य प्रश्नमाशङ्क्य स्वयमेव वा शास्त्रार्थस्य विवेकप्रतिपत्त्यर्थम् एतं वै तमात्मानं विदित्वा निवृत्तमिथ्याज्ञानाः सन्तः ब्राह्मणाः मिथ्याज्ञानवद्भिः अवश्यं कर्तव्येभ्यः पुत्रैषणादिभ्यो व्युत्थायाथ भिक्षाचर्यं शरीरस्थितिमात्रप्रयुक्तं चरन्ति न तेषामात्मज्ञाननिष्ठाव्यतिरेकेण अन्यत् कार्यमस्ति इत्येवं श्रुत्यर्थमिह गीताशास्त्रे प्रतिपिपादयिषितमाविष्कुर्वन् आह भगवान्
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.16 O Partha, sah, he; jivati, lives; mogham, in vain; yah, who, though
-competent for action; na anuvartayati, does not follow; iha, here, in
-the world; cakram, the wheel of the world; evam, thus; pravartitam, set
-in motion, by God, on the basis of the Vedas and the sacrifices;
-aghayuh, whose life (ayuh) is sinful (agham), i.e. whose life is vile;
-and indriya-aramah, who indulges in the senses-who has his arama, sport,
-enjoyment, with objects, indriyaih, through the senses. Therefore, the
-gist of the topic under discussion is that action must be undertaken by
-one who is alified (for action) but is unenlightened. In the verses
-beginning from, '(A person does not attain freedom from action by
-adstaining from action' (4) and ending with, 'You perform the obligatory
-duties৷৷.And, through inaction, even the maintenance of your body will
-not be possible' (8), it has been proved that before one attains fitness
-for steadfastness in the knowledge of the Self, it is the bounden duty
-of a person who is alified for action, but is not enlightened, to
-undertake Karma-yoga for that purpose. And then, also in the verses
-commencing from '(This man becomes bound) by actions other than that
-action meant for God' (9) and ending with 'O Partha, he lives in vain,'
-many reasons \[Such as, that it pleases God, secures the affection of
-the gods, and so on.\] have been incidentally stated as to why a
-competent person has to undertake actions; and the evils arising from
-their non-performance have also been emphatically declared. Such being
-the conclusion, the estion arises whether the wheel thus set in motion
-should be followed by all, or only by one who is ignorant of the Self
-and has not attained to the steadfastness which is fit to be practised
-by the Sankhyas, the knowers of the Self, through the Yoga of Knowledge
-only, and which is acired by one ignorant of the Self through the means
-of the practice of Karma-yoga mentioned above; Either anticipating
-Arjuna's estion to this effect, or in order to make the meaning of the
-scripture (Gita) clearly understood, the Lord, revealing out of His own
-accord that the following substance of the Upanisads-Becoming freed from
-false knowledge by knowing this very Self, the Brahmanas renounce what
-is a compulsory duty for those having false knoweldge, viz, desire for
-sons, etc., and then lead a mendicant life just for the purpose of
-maintaining the body; they have no duty to perform other than
-steadfastness in the knowledge of the Self (cf. Br. 3.5.1)-has been
-presented here in the Gita, says:
+Such being the conclusion, the estion arises whether the wheel thus set in motion should be followed by all, or only by one who is ignorant of the Self and has not attained to the steadfastness which is fit to be practised by the Sankhyas, the knowers of the Self, through the Yoga of Knowledge only, and which is acired by one ignorant of the Self through the means of the practice of Karma-yoga mentioned above; Either anticipating Arjuna's estion to this effect, or in order to make the meaning of the scripture (Gita) clearly understood, the Lord, revealing out of His own accord that the following substance of the Upanisads-Becoming freed from false knowledge by knowing this very Self, the Brahmanas renounce what is a compulsory duty for those having false knoweldge, viz, desire for sons, etc., and then lead a mendicant life just for the purpose of maintaining the body; they have no duty to perform other than steadfastness in the knowledge of the Self (cf. Br. 3.5.1)-has been presented here in the Gita, says:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.16॥ इस लोकमें जो मनुष्य कर्माधिकारी होकर इस प्रकार ईश्वरद्वारा वेद
-और यत्नपूर्वक चलाये हुए इस जगत्चक्रके अनुसार ( वेदाध्ययनयज्ञादि ) कर्म
-नहीं करता हे पार्थ वह पापायु अर्थात् पापमय जीवनवाला और इन्द्रियारामी
-अर्थात् इन्द्रियोंद्वारा विषयोंमें रमण करनेवाला व्यर्थ ही जीता है उस
-पापीका जीना व्यर्थ ही है। इसलिये इस प्रकरणका अर्थ यह हुआ कि अज्ञानी
-अधिकारीको कर्म अवश्य करना चाहिये। अनात्मज्ञ अधिकारी पुरुषको आत्मज्ञानकी
-योग्यता प्राप्त होनेके पहले ज्ञाननिष्ठाप्राप्तिके लिये कर्मयोगका
-अनुष्ठान अवश्य करना चाहिये यह न कर्मणामनारम्भात् यहाँसे लेकर
-शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः इस श्लोकतकके वर्णनसे प्रतिपादन
-करके यज्ञार्थात्कर्मणोऽन्यत्र से लेकर मोघं पार्थ स जीवति तकके ग्रन्थसे
-भी आत्मज्ञानसे रहित कर्माधिकारीके लिये कर्मोंके अनुष्ठान करनेमें बहुतसे
-प्रसङ्गानुकूल कारण कहे गये तथा उन कर्मोंके न करनेमें बहुतसे दोष भी
-बतलाये गये। यदि ऐसा है तो क्या इस प्रकार चलाये हुए इस सृष्टिचक्रके
-अनुसार सभीको चलना चाहिये अथवा पूर्वोक्त कर्मयोगानुष्ठानरूप उपायसे
-प्राप्त होनेवाली और आत्मज्ञानी साङ्ख्ययोगियोंद्वारा सेवन किये जाने योग्य
-ज्ञानयोगसे ही सिद्ध होनेवाली निष्ठाको न प्राप्त हुए अनात्मज्ञको ही इसके
-अनुसार बर्तना चाहिये ( या तो ) इस प्रकार अर्जुनके प्रश्नकी आशङ्का करके (
-भगवान् बोले )
+यदि ऐसा है तो क्या इस प्रकार चलाये हुए इस सृष्टिचक्रके अनुसार सभीको चलना चाहिये अथवा पूर्वोक्त कर्मयोगानुष्ठानरूप उपायसे प्राप्त होनेवाली और आत्मज्ञानी साङ्ख्ययोगियोंद्वारा सेवन किये जाने योग्य ज्ञानयोगसे ही सिद्ध होनेवाली निष्ठाको न प्राप्त हुए अनात्मज्ञको ही इसके अनुसार बर्तना चाहिये ( या तो ) इस प्रकार अर्जुनके प्रश्नकी आशङ्का करके ( भगवान् बोले )
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.16॥ अधिकृतेनाध्ययनादि-द्वारा
-जगच्-चक्रम् अनुवर्तनीयमन्यथेश्वराज्ञातिलङ्घिनस्तस्य प्रत्यवायः स्याद् इत्य् आह
-**एवम् इति।**न कर्मणामनारम्भात् इत्य्-आदिनोक्तमुपसंहरति **तस्माद् इति।**
-जगच्चक्रस्य प्राग्-उक्तप्रकारेणानुवर्तने वृथा जीवनम् अघसाधनं
-यस्मात्तस्माज्जीवता नियतं कर्म कर्तव्यम् इत्यर्थः।  
-यद्य्-अधिकृतेन कर्तव्यम् एव
-कर्म तर्हि किम् इत्यज्ञेनेति विशिष्यते ज्ञान-निष्ठेनापि
-तत्कर्तव्यमेवाधिकृतत्वाविशेषाद् इत्याशङ्क्य  
-पूर्वोक्तमनुवदति **प्राग् इति।**
-नहि ज्ञान-कर्मणोर्विरोधाज्ज्ञान-निष्ठेन कर्म कर्तुं शक्यते तथा
-चानात्मज्ञेनैव चित्तशुद्ध्यादि-परंपरया  
-ज्ञानार्थं कर्मानुष्ठेयम् इति
-प्रतिपादितमित्यर्थः।  
-तर्हि यज्ञार्थाद् इत्यादि।  
-किमर्थं नहि तत्र
-ज्ञान-निष्ठा प्रतिपाद्यते कर्म-निष्ठा तु पूर्वम् एवोक्तत्वान् नात्र
-वक्तव्येत्याशङ्क्य वृत्तम् अर्थान्तरमनुवदति **प्रतिपाद्येति।**
-प्रासङ्गिकमज्ञस्य कर्म-कर्तव्यतोक्ति-प्रसङ्गागतम् इति यावद्
-बहु-कारणम् ईश्वर-प्रसादो देवताप्रीतिश् चेत्यादि  
-दोष-संकीर्तनंतैर्दत्तानप्रदाय
-इत्यादि।
+तर्हि यज्ञार्थाद् इत्यादि। किमर्थं नहि तत्र ज्ञान-निष्ठा प्रतिपाद्यते कर्म-निष्ठा तु पूर्वम् एवोक्तत्वान् नात्र वक्तव्येत्याशङ्क्य वृत्तम् अर्थान्तरमनुवदति **प्रतिपाद्येति।** प्रासङ्गिकमज्ञस्य कर्म-कर्तव्यतोक्ति-प्रसङ्गागतम् इति यावद् बहु-कारणम् ईश्वर-प्रसादो देवताप्रीतिश् चेत्यादि  
+दोष-संकीर्तनंतैर्दत्तानप्रदाय इत्यादि।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुक्कुम्बॊऴुदु इव्वाऱु पिरविर्त्तिक्किऩ्ऱसम् सार सक्किरमाऩदु ऎल्लोरालुम् अनुष्टिक्कवेण्डियदा? अल्लदु आत्मावै अऱियादवऩ् मुऩ् कूऱप्पट्ट कर्माऩुष्ट्टाऩ रूब उबायत्तिऩाल् अडैयक्कूडियदुम्, आत्मक्ञाऩिगळाल् साङ्गियर्गळाल् अऩुष्ट्टिक्कत्तक्कदुमाऩ ञाऩ योग निष्ट्टैयै पॆऱुव ताल् मात्तिरमे अनुष्टिक्क वेण्डियदा? ऎऩ्ऱु इव्वाऱु इन्द किरन्दत्तिऩ् पॊरुळ् नऩ्ऱाग विळङ्गुम्बडि अर्जुऩऩुडैय विऩावाग पगवाऩ् स्वयमागवे सङ्गित्तुक् कूऱुगिऱार्।
+
+ऎन्द अन्द पिरसित्त आत्मा उळ्ळदो अदै अऱिन्दु तऩ्ऩुडैय मित्या ञाऩत्तै नीक्किय महात्माक्कळागिय पिरामणर्गळ् यक्ञत्तै अऩुष्टिप्पदऱ्कु अवसियमाऩ पुत्तिरादिगळिल् आसै अऱ्ऱवर्गळागि सरीर यात्तिरैक्कुत् तेवैयाऩ पिक्षै मुदलाऩ कर्मङ्गळैच् चॆय्गिऱार्गळ्। अप्पडिप्पट्ट आत्मञाऩिगळुक्कु आत्म ञाऩ निष्ट्टै तविर वेऱु सॆय्यवेण्डिय कर्माक्कळ् ऒऩ्ऱुमिल्लै। (पिरुहदारण्यग सुरुदि) इन्द सुरुदि तात्परियत्तै इन्द कीदा सास्तिरत्तिल् पिरदिबादिप्पदऱ्कु (ऎडुत्तु विळक्कुवदऱ्कु) इच्चित्तवरागि पगवाऩ् इव्वाऱु कूऱलाऩार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.16॥ भवत्व् एवं ततः किं फलितमित्य् अत आह **एवम् इति।** भूतानाम् आदौ
-वेदाधिगमस् ततः कर्मानुष्ठानं ततो देवानां तृप्तिस् ततो वृष्टिस् ततो ऽन्नं ततो
-भूतानि तेषां वेदाधिगम इत्य्-एवं-रूपं चक्रमिव चक्रं निरन्तरम् आवर्तमानं
-जगद्यात्रानिर्वाहक नानुवर्तयति नानुतिष्ठति सो ऽघायुः पाप-जीवनः
-इन्द्रियारामो न तु धर्माराम आत्मारामो वा मोघं व्यर्थं दंशमशकादिवज्जीवति।
-यस्त्वेतद्-अनुवर्तयति स जगद्-उपकारको धन्य इति भावः।  
-तथा च श्रुतिःअथो अयं वा
-आत्मा सर्वेषां भूतानां लोकः स यज् जुहोति यद् यजते तेन देवानां लोको ऽथ
-यद् अनुब्रूते तेन ऋषीणामथ यत् पितृभ्यो निपृणाति यत् प्रजामिच्छति तेन
-पितॄणामथ यन् मनुष्यान् वासयते यदेभ्योऽशनं ददाति तेन मनुष्याणाम् अथ
-यत् पशुभ्यस्तृणोदकं विन्दति तेन पशूनां यद् अस्य गृहेषु श्वापदो
-वयांस्यापिपीलिकाभ्य उपजीवन्ति तेन तेषां लोकः इति।
+॥3.16॥ भवत्व् एवं ततः किं फलितमित्य् अत आह **एवम् इति।** भूतानाम् आदौ वेदाधिगमस् ततः कर्मानुष्ठानं ततो देवानां तृप्तिस् ततो वृष्टिस् ततो ऽन्नं ततो भूतानि तेषां वेदाधिगम इत्य्-एवं-रूपं चक्रमिव चक्रं निरन्तरम् आवर्तमानं जगद्यात्रानिर्वाहक नानुवर्तयति नानुतिष्ठति सो ऽघायुः पाप-जीवनः इन्द्रियारामो न तु धर्माराम आत्मारामो वा मोघं व्यर्थं दंशमशकादिवज्जीवति। यस्त्वेतद्-अनुवर्तयति स जगद्-उपकारको धन्य इति भावः।  
+तथा च श्रुतिःअथो अयं वा आत्मा सर्वेषां भूतानां लोकः स यज् जुहोति यद् यजते तेन देवानां लोको ऽथ यद् अनुब्रूते तेन ऋषीणामथ यत् पितृभ्यो निपृणाति यत् प्रजामिच्छति तेन पितॄणामथ यन् मनुष्यान् वासयते यदेभ्योऽशनं ददाति तेन मनुष्याणाम् अथ यत् पशुभ्यस्तृणोदकं विन्दति तेन पशूनां यद् अस्य गृहेषु श्वापदो वयांस्यापिपीलिकाभ्य उपजीवन्ति तेन तेषां लोकः इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥3.16॥ फलितम् आह।  
-एवम् ईश्वरेण वेद-यज्ञ-पूर्वकं जगच्चकं प्रवर्तितं य इहलोके
-कर्माधिकृतो नानुवर्तयति नानुतिष्ठति  
-स अधायुर् अघं पापम् आयुर् जीवनं यस्य स
-इन्द्रियैर् आरमणं विषय-सेवनं यस्य सः व्यर्थं जीवति।  
-त्वया तु
-जगच्-चक्र-प्रवर्तकस्य ममानुसरणम् अवश्यं कर्तव्यम् इति द्योतयन्नाह **पार्थेति।**
-तस्मादज्ञेनाधिकृतेन कर्म कर्तव्यम् एवेति प्रकरणार्थः।
+एवम् ईश्वरेण वेद-यज्ञ-पूर्वकं जगच्चकं प्रवर्तितं य इहलोके कर्माधिकृतो नानुवर्तयति नानुतिष्ठति  
+स अधायुर् अघं पापम् आयुर् जीवनं यस्य स इन्द्रियैर् आरमणं विषय-सेवनं यस्य सः व्यर्थं जीवति।  
+त्वया तु जगच्-चक्र-प्रवर्तकस्य ममानुसरणम् अवश्यं कर्तव्यम् इति द्योतयन्नाह **पार्थेति।** तस्मादज्ञेनाधिकृतेन कर्म कर्तव्यम् एवेति प्रकरणार्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.16॥ भवत्व् एवं ततः किं फलितमित्याह आदौ
-परमेश्वरात् सर्वावभासक-नित्य-निर्दोष-वेदाविर्भावः ततः
-कर्म-परिज्ञानं-ततो ऽनुष्ठानाद् धर्मोत्पादः  
-ततः पर्जन्यस्ततो ऽन्नं ततो भूतानि
-पुनस् तथैव भूतानां कर्म-प्रवृत्तिर् इत्य्-एवं परमेश्वरेण प्रवर्तितं चक्रं
-सर्वजगन्निर्वाहकं यो नानुवर्तयति  
-नानुतिष्ठति सो ऽघायुः पाप-जीवनो मोघं
-व्यर्थम् एव जीवति।  
+॥3.16॥ भवत्व् एवं ततः किं फलितमित्याह आदौ परमेश्वरात् सर्वावभासक-नित्य-निर्दोष-वेदाविर्भावः ततः कर्म-परिज्ञानं-ततो ऽनुष्ठानाद् धर्मोत्पादः  
+ततः पर्जन्यस्ततो ऽन्नं ततो भूतानि पुनस् तथैव भूतानां कर्म-प्रवृत्तिर् इत्य्-एवं परमेश्वरेण प्रवर्तितं चक्रं सर्वजगन्निर्वाहकं यो नानुवर्तयति  
+नानुतिष्ठति सो ऽघायुः पाप-जीवनो मोघं व्यर्थम् एव जीवति।  
 हे पार्थ तस्य जीवनान् मरणम् एव वरम्।  
-जन्मान्तरे
-धर्मानुष्ठान-संभवादित्यर्थः।  
-तथाच श्रुतिःअथो अयं वा आत्मा सर्वेषां
-भूतानां लोकः स यज्जुहोति यद् यजते तेन देवानां लोको ऽथ यद् अनुब्रूते तेन
-ऋषीणामथ यत् पितृभ्यो निपृणाति यत् प्रजामिच्छते तेन पितॄणामथ
-यन् मनुष्यान् वासयते यदेभ्योऽशनं ददाति  
-तेन मनुष्याणाम् अथ यत् पशुभ्यस्तृणोदकं
-विन्दति तेन पशूनां यद् अस्य गृहेषु श्वापदा वयांस्यापिपीलिकाभ्य उपजीवन्ति
-तेन तेषां लोकः इति।  
+जन्मान्तरे धर्मानुष्ठान-संभवादित्यर्थः।  
+तथाच श्रुतिःअथो अयं वा आत्मा सर्वेषां भूतानां लोकः स यज्जुहोति यद् यजते तेन देवानां लोको ऽथ यद् अनुब्रूते तेन ऋषीणामथ यत् पितृभ्यो निपृणाति यत् प्रजामिच्छते तेन पितॄणामथ यन् मनुष्यान् वासयते यदेभ्योऽशनं ददाति  
+तेन मनुष्याणाम् अथ यत् पशुभ्यस्तृणोदकं विन्दति तेन पशूनां यद् अस्य गृहेषु श्वापदा वयांस्यापिपीलिकाभ्य उपजीवन्ति तेन तेषां लोकः इति।  
 ब्रह्म-विदं व्यावर्तयति इन्द्रियाराम इति।  
-यत
-इन्द्रियैर् विषयेष्वारमति अतः कर्माधिकारी
-संस्तद्-अकरणात् पापमेवाविचिन्वन्व्यर्थम् एव जीवतीत्यभिप्रायः।
+यत इन्द्रियैर् विषयेष्वारमति अतः कर्माधिकारी संस्तद्-अकरणात् पापमेवाविचिन्वन्व्यर्थम् एव जीवतीत्यभिप्रायः।
 </details>
 
 <details><summary>रामरायः - १६</summary>
@@ -410,6 +453,12 @@ presented here in the Gita, says:
 <details><summary>Mahadeva Sastri</summary>
 
 He who follows not here the wheel thus set in motion, who is of sinful life, indulging in senses, he lives in vain, O son of Prithâ.
+
+He who ought to perform action, but who, indulging in sensual pleasures, does not follow the wheel of the world thus set revolving by Îsvara on the basis of the Veda and sacrifices,[^ms_3_16_1] he lives in vain.
+
+[^ms_3_16_1]: i. e., he who does not follow the wheel by studying the Vedas and performing the sacrifices therein enjoined, as commanded by Isvara.
+
+The main drift, therefore, of this section (iii. 4-16) is that action should be performed by the ignorant man, for whom it is intended. In iii. 4-8, it was taught that till he attains the qualification for Devotion to the knowledge of the Self, the man who knows not the Self and is therefore qualified (for action only) should resort to Devotion to action as a means of attaining Devotion to knowledge; and, further, there were incidentally propounded (in iii. 9-16) many reasons why the man who knows not the Self and is (therefore) qualified for action should perform it. Mention, too, has been made of evils arising from a neglect of action.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -513,6 +562,21 @@ He who follows not here the wheel thus set in motion, who is of sinful life, ind
 ज्ञानिनः किंचिद् अपि कर्तव्यं नास्तीति  
 सर्वज्ञो भगवान् अत एवाह—यस्त्विति द्वाभ्यम् ।
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१६ ॥ रतिस्तृप्तिस्तुष्टयो मनोवृत्तिविशेषा इति । न्यायनये तु रतिरुत्कटेच्छा । तृप्तिः कामितलाभप्रयुक्तलब्धाधिकतज्जातीयेच्छाराहित्ये सति सुखविशेषः । कामितमभोजनं भोजनार्थिना दिलाभेऽपि तज्जातीयलब्धाधिकेच्छावतो लब्धप्रयुक्तसुखसत्त्वेऽपि न तृप्तिव्यवहारोऽपि तु नास्मि तृप्तो परं देहीति व्यवहार इति सत्यन्तम् । तादृशेच्छाविरहेऽप्यज्ञानाद्युपयोगप्रयुक्तसुखविरहे तृप्तलव्यवहारवारणाय विशेष्यदलम् । तुष्टिरल्पलाभेऽपि तदधिकवाञ्छाराहित्यम् । उपचारादेवमुच्यत इति । आत्मरत्यादिशब्दा अनात्मविषयकत्याद्यभाववति भवन्ति लाक्षणिका रत्यादिपदानामुक्तमनोवृत्तिविशेषेषु शक्तत्वान्मुख्यस्यात्मसाक्षात्कारवति रत्यादिपदार्थस्याभावादित्युपचारादित्युकम् । आत्मरतिरात्मतृप्त आत्मसंतुष्ट इत्येवमुपचारादुच्यत इत्यन्वयः । य एवंभूत इति । आत्मरत्यादिमानित्यर्थः । अधिकारहेत्वभावादिति । क्रियाकर्मकरणकर्त्रादिद्वैतदर्शनस्याधिकारहेतोरभावादित्यर्थः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अन्नात् भुक्ताच्छुक्रशोणितरूपेण परिणतात् भूतानि प्राणिनः उत्पद्यन्ते ; ऽअन्नाद्भूतानि जायन्तेऽ इति श्रुतेः । अन्नस्य च संभवः पर्जन्याद्भवति ; ऽयामिरादित्यस्तपति रश्मिभिस्ताभिः पर्जन्यो वर्षति पर्जन्येनौषधिवनस्पतयः प्रजायन्त ओषधिवनस्पतिभिरन्नं भवतिऽ इति श्रुतेः । स च पर्जन्यो यज्ञाद्भवति ; ऽअग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते । आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाःऽ इति यजीयाहुतेः पर्जन्यवृष्टिहेतुत्वस्मरणात् । स च यज्ञः कर्मसमुद्भवः कर्मणा ऋत्विग्यजमानव्यापाररूपेण समुत्पद्यते । तच्च कर्म यज्ञविषयकप्रवृत्तिरूपं ब्रह्मोद्भवं विद्धि, ब्रह्म वेदस्तस्मादुद्भूतं जानीहि । तच्च वेदाख्यं ब्रह्म अक्षरात्प्रणवात्समुद्भूतम् ; ऽओं तत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः । ब्राह्मणास्तेन वेदाश्च यज्ञाश्चऽ — विहिताः पुराऽ इति वक्ष्यमाणत्वात्। ननु ब्रह्मैव मुख्यं जगच्चक्रप्रवृत्तिहेतुः, यज्ञस्त्वन्नपर्जन्यादिवत्स्वयमपि कश्चिद्ब्रह्माधिष्ठितो जगच्चक्रप्रवर्तकः; तथा च केनातिशयेन यज्ञस्यावश्यकर्तव्यतेत्याशङ्क्य तस्यान्नादिभ्योऽतिशयमाह— तस्मादिति। ऽतेन रक्तं रागात्ऽ इत्यादाविव बुद्धिस्थपरामर्शकोऽयं तच्छब्दः। तस्माद्विचित्रतरजगद्विरचनानिर्वाहकतया यज्ञस्यान्नपर्जन्यादिभ्योऽतिशयितत्वात् सर्वगतमपि सर्वेण्यन्नादीन्याधिष्ठातृत्वेन प्राप्तमपि परं ब्रह्म नित्यं सर्वदा यज्ञे प्रतिष्ठितं प्रतिष्ठां विश्रान्तिं प्राप्तम्। न हि यज्ञशब्दोपलक्षितं कर्म विना नीचमध्यमोत्तमभावरूपजगद्वैचित्र्यभारवाहि किंचिदस्ति, यदाश्रय ब्रह्मणो वैषम्यनैर्घृण्यदोषधावितस्य विश्रान्तिः स्यात्। श्रूयते हि— ऽपुण्यः पुण्येन कर्मणा भवति पापः पापेनऽ इति; सूत्रितं च भगवता बादरायणेन— ऽवैषम्यनैर्घृण्ये न सापेक्षत्वात् तथा हि दर्शयतिऽ इति। अतो विचित्रतरजगच्चक्रप्रवृत्तौ कर्मैव मुख्यं कारणमित्यर्थः। अस्तु, ततः किं फलितम्? तत्राह— एवं प्रवर्तितं चक्रमिति फलितम्। एवमुक्तप्रकारेण ऽप्रथमं प्रणवः, प्रणवाद्वेदः, वेदात्प्रवृत्तिः, प्रवृत्तेर्यज्ञः, यज्ञात्पर्जन्यः, पर्जन्यादन्नम्, अन्नाद्भूतानि भूतेम्यश्चोच्चारणेनाभिव्यज्यमानत्वात्प्रणवः, पुनः प्रणवाद्वेदःऽ इत्यन्योन्यकार्यकारणभावेन चक्रवत्परिवर्तमानमिदं परमेश्वरेण प्रवर्तितं जगच्चक्रं यो नानुवर्तयति अनुवृत्तं न करोति, एकस्य पश्चादेकमिति परस्परानुस्यूततया प्रवृत्तेर्मध्यगतयज्ञविलोपनेन विच्छेदनमनुवर्तनम्, तत्करोति; नाशयतीति यावत्। स जगच्चक्रविच्छेदी अघायुः पापजीवनः मोघं व्यर्थमेव जीवति । धिक्तस्य जीवनम्; ततो मरणमेव वरम्, जन्मान्तरे कर्मानुष्ठानसंभवादित्यर्थः । तर्हि तत्त्वज्ञानिनोऽपि कर्माननुष्ठातुर्व्यर्थजीवनता स्यादित्याशङ्क्य तं व्यावर्तयति— इन्द्रियाराम इति । इन्द्रियशब्दस्तद्बाह्यविषयपरः । इन्द्रियेष्वेवारमतीतीन्द्रियारामः, न त्वात्मारामः । कर्माधिकार्येव तदनुष्ठानादघायुर्मोघं जीवति, न ज्ञानीत्यर्थः ॥ १४—१६ ॥  
+एवं तावत् ऽज्ञानयोगेन सांख्यानां कर्मयोगेण योगिनाम्ऽ इति प्रस्तुत्य ऽन कर्मणामनारम्भात्ऽ इत्यादिभिस्त्रयोदशभिः श्लोकैः कर्माधिकारिणां कर्मकर्तव्यताप्रतिपादनेन ऽकर्मयोगेण योगिनाम्ऽ इत्येतन्निपुणतरमुपपादितम् । इदानीम् ऽज्ञानयोगेन सांख्यानाम्ऽ इत्येतदुपपादयितुं ज्ञानिनः कर्मकर्तव्यत्वाभावं दर्शयति द्वाभ्याम्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+एवं प्रवर्त्तितमिति । हे पार्थ हे पृथापुत्र! आदौ परमेश्वरात् वेदाविर्भावः वेदात् कर्मानुष्ठानं कर्मानुष्ठानात् यज्ञः यज्ञात् पर्जन्यः पर्जन्यात् अन्नसंभवः अन्नसंभवात् भूतानि भूतेभ्यः पुनः तथैव भूतानां कर्मप्रवृत्तिः एवंप्रकारेण परमेश्वरेण प्रवर्त्तितं निर्मितं चक्रं सर्वजगन्निर्वाहकं नानुवर्त्तयति नानुतिष्ठति यः पुरुषः सः इह लोके मोघं व्यर्थं जीवति । तस्य पुरुषस्य जीवनात् मरणं वरं श्रेष्ठम् । कथंभूतः सः । अघायुः अघं पापरूपं आयुर्यस्य सः अघायुः । पुनः कथंभूतः सः । इंद्रियारामः इंद्रियेषु आरामो विश्रांतिर्यस्य सः इंद्रियारामः ।
 </details>
 </details>
 
@@ -523,22 +587,77 @@ He who follows not here the wheel thus set in motion, who is of sinful life, ind
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥3.16॥ तानि चाक्षराणि भूताभिव्यङ्ग्यानीति चक्रम्। तदेतज्जगच्चक्रं यो
-नानुवर्तयति स तद्विनाशकत्वादघायुः पापनिमित्तमेव यस्यायुः सोऽघायुः।
+॥3.16॥ तानि चाक्षराणि भूताभिव्यङ्ग्यानीति चक्रम्। तदेतज्जगच्चक्रं यो नानुवर्तयति स तद्विनाशकत्वादघायुः पापनिमित्तमेव यस्यायुः सोऽघायुः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥3.16॥ नन्वत्र कार्यकारणपरम्परैवोक्ता न चक्रं तत्कथं उच्यतेएवं
-प्रवर्तितं चक्रम् इति तत्राह **तानि चे**ति। तानि वेदाख्यानि।
-चक्राप्रवृत्तौ कथमघायुष्ट्वादिकं इत्यतो व्याचष्टे **तदेतदि**ति।
-आयुषोऽघत्वाभावात् कथमघायुः इत्यत आह **पापे**ति।
-तादर्थ्यात्ताच्छब्द्यमित्यर्थः।
+॥3.16॥ नन्वत्र कार्यकारणपरम्परैवोक्ता न चक्रं तत्कथं उच्यतेएवं प्रवर्तितं चक्रम् इति तत्राह **तानि चे**ति। तानि वेदाख्यानि। चक्राप्रवृत्तौ कथमघायुष्ट्वादिकं इत्यतो व्याचष्टे **तदेतदि**ति। आयुषोऽघत्वाभावात् कथमघायुः इत्यत आह **पापे**ति। तादर्थ्यात्ताच्छब्द्यमित्यर्थः।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+कर्म कर्तव्यमित्यत्र हेत्वन्तरमुच्यते "अन्नादिति "। अत्र कथमन्नस्य पर्जन्याद्देवविशेषादवत्पत्तिः । कथं च तस्य यज्ञादुत्पत्तिः। कथं चान्नादिति परम्पराया एवोक्तत्वात् चक्रमित्युच्यत इत्याशंकां परिहर्तुं ब्रह्माक्षरशब्दयोरन्यार्थकल्पनां च निराकर्तुं स्मृत्यैव व्याचष्टे ॥ जननादिति ॥ परं जन्यं यस्यासौ तथोक्तः । यज्ञादिति ॥ यज्ञसमाराधितदेवताया भवतीत्यर्थः । यज्ञो देवतोद्देशेन द्रव्यपरित्यागः । कर्म तदितरक्रिया । वाक्याज्जायते । कथं नित्यो जायते गम्यते अवगम्यत इत्यर्थः । वेदेन यथावदवगत एवेश्वरः सत्कर्म कारयतीति भावः । यत एवं परम्परया यज्ञाभिव्यङ्ग्यस्तस्मात् । भगवतो यज्ञे प्रतिष्ठितत्वाद्यज्ञानुष्ठानेन चक्रप्रवृत्तौ भगवदभिव्यक्तिनिमित्तं च सुकृतं भवति, न केवलं भूतस्थितिहेतुत्वनिमित्तमिति भावः ॥ चक्रं नानुवर्तयतीति ॥ कर्म न करोतीत्यर्थः । विश्वस्य चक्रान्तर्भावात्कर्माकरणेन चक्राप्रवृत्तौ विश्वहन्तृत्वं चेत् गार्हस्थ्येतराश्रमाननुष्ठानं प्रसज्येत । कर्मणां यज्ञदानतपोरूपेण त्रैविद्यदाश्रमान्तरे च यज्ञाद्यभावादित्यत आह ॥ वाचिक इति ॥ वाचिकः स्वध्यायादिः । मानसो ध्यानादिः ॥ विशेषत इति ॥ सर्वसाधारण्येऽपि अन्येषामन्येऽपि सन्त्येषामयमेवेत्यर्थः । अन्येषां यज्ञान्तरमाह ॥ वनस्थस्येति ॥ अक्रतुः पश्वालम्भनहीनः । शुश्रूषाद्यात्मक इत्यादिपदेनाग्निपूजा । विद्याभयादीत्यादिपदेन स्वभोक्तव्यान्नदानम् । अन्नपूर्वकं विद्याभयादिदानम् । स्वभोक्तव्यादधिकमापाद्यान्नदानमिह विवक्षितम् । अन्नं तु मूलफलादि । "ब्रह्माक्षरसमुद्भवम् "इतत्र ब्रह्मपदेन वेदोऽक्षरपदेन ब्रह्मोच्यत इत्यपव्याख्यानं हेत्वन्तरेण प्रत्याख्याति ॥ ब्रह्मेति ॥ यद्यत्र ब्रह्मपदेन वेदोऽक्षरपदेन ब्रह्मोच्यते तर्हि उपिर ब्रह्मणः "तस्मात्सर्वगतं ब्रह्म "इति ब्रह्मपदेन प्रत्यभिज्ञा न स्यात् । यत्पदेन यन्न प्रकृतं तस्य तत्पदेन कारणविशेषं विना परामर्शादनात् । न च तत्र वेदपरामर्शः । तस्य यज्ञे प्रतिष्ठितत्वोक्तेरनुपयुक्तत्वादिति भावः । दोषान्तरं चाह ॥ चक्रेति ॥ वेदात्कर्मणामुत्पत्त्यभावाद्ब्रह्मणो वेदस्योत्पत्त्यभावात् भूतेभ्यो ब्रह्मणो जननाभावादर्थान्तरकल्पने वेदादेश्चक्राप्रवेशः स्यात् । व्यक्त्यर्थाङ्गीकारे बहूनां पदानाममुख्यार्थतापात इति भावः ॥ १४ ॥ १५ ॥
+
+कर्म कर्तव्यमित्यत्र युक्त्यन्तरमुच्यते ॥ यस्त्विति ॥ तत्र सन्तोषस्तुप्तिरापूर्तिरित्यादेस्तृप्तिसन्तोषशब्दयोरेकार्थत्वात् "आत्मतृप्तः
 </details>
 
 <details><summary>Subba Rau</summary>
 
 He who does not contribute to the working of the wheel that has been thus set in motion,—he is sinful of life, he rejoices in the senses, O Partha, he lives in vain.
+
+V. Thus set in motion: observed and conducted in this manner by the ancients, by the glorious Lord Himself, for the benefit of beings. The wheel i.e. the world. Does not........working: does not discharge his share of the duties as enjoined upon him. Since he is a part of the wheel, i.e., the world, he becomes by omitting to do the interrupter of its working and so he lives a life of sin and all his life appears meant for sinful deeds. Rejoices in the senses: finds gratification in the objects of sense. Lives in vain: of course rushes into hell.
+
+I. Sacrifices, charitable gifts and austerities are the three sets of duties for the householder. There are similar duties for the other three orders of men; namely, II. To impart instruction, to promise shelter to the fugitive, to offer the needy the food they have got to eat; III. Study of the Vedas, teaching and meditation and so on. Such are the sacrifices or duties to be accomplished in thought and word. Those relating to the body or those of deed are Chandrayana and such other austerities. There is thus no class of men who have not or cannot find duties to fulfil and contribute to the working of the great wheel of the world. Accordingly the Smriti says: "Declared is the round of duties to be especially accomplished in word and thought, particularly by the ascetics." (16.)
+
+A. If, for reasons given above in, "It cannot be, &c." (4) and from the illustration given from verse 10 there should result some loss from omission, and some great benefit from the performance, of duties, it would follow that even to set the heart upon the Lord in intense meditation forgetful of everything else ought not to be made, lest some Karma or duty should then go unattended to and this should occasion some loss or liability to punishment. To correct this view the Lord observes :
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+एवं प्रवर्तितं चक्रम् इत्यत्र चक्रम् अनादिकालमारभ्य परिवर्तमानं पुण्यचक्रम् ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+तादर्थ्यादिति ॥ आयुषः पापफलकत्वात् पापवाचकाघशब्द-प्रतिपाद्यत्वं लाङ्गलं जीवनमितिवदित्यर्थः ।
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ कथमघायुरिति ॥ सामानाधिकरण्यं कथमित्यर्थः । ननु कथमनेन सामानाधिकरण्योपपत्तिः? इत्यत आह– तादर्थ्यादिति ॥ आयुषोऽघसाधनत्वात् ताच्छब्द्यम् अघशब्दवाच्यत्वम् । ‘आयुर्वै घृतम्’ इत्यादिप्रयोगदर्शनादित्यर्थः । अयमत्र चक्रप्रकारः । आदौ भूतानि प्राणिजातानि अन्नाज्जायन्ते, तेन तेषां बलोपचयात् । तदन्नं पर्जन्याज्जायते । स च पर्जन्यो यज्ञात् । आदित्याभिप्राये बलाभिवृद्धेः, मेघसन्तत्यभिप्राये च वार्षुकत्वादिविशिष्टमेघानां यज्ञेन जननात् । स च यज्ञः कर्मणो जायते । तच्च कर्म परब्रह्मणः । तच्च परं ब्रह्म वेदरूपाक्षराभिव्यङ्ग्यत्वात् तज्जातमित्युच्यते । तानि चाक्षराणि भूतेभ्यो जायन्ते, सम्यगन्नादिनाऽभिवृद्धबलैर्हि भूतैरुच्चारणे कृते वेदाख्याक्षराणि व्यज्यन्ते । तानि च भूतानि पुनरन्नाद् इत्येवं भूत-अन्न-पर्जन्य-यज्ञ-कर्म-परब्रह्म-वेदानां कार्यकारणभावेन पुनः पुनः परिवर्तनाच्चक्रं द्रष्टव्यम् । भाष्ये – नित्यं यज्ञे प्रतिष्ठितमिति ॥ तथा चैवं स्ववर्णाश्रमोचित-यज्ञादिकर्माकरणे चक्रविघातप्रसक्त्या पापप्राप्तेः पूर्वैरेवं यज्ञादिकरणेन चक्रस्यानुवर्तितत्वाच्चावश्यं स्वस्ववर्णाश्रमोचितं कर्म कार्यमित्येवं स्वस्ववर्णाश्रमोचितकर्मणः कर्तव्यत्वेऽनेन निन्दा-रूपोऽर्थवाद उक्तो भवतीत्याशयः ॥ १६ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ तद्विनाशकत्वाज् जगच्चक्रविनाशकत्वेन विश्वहन्तृत्वादिति भाष्यार्थः । तादर्थ्यादिति ॥ आयुषोऽघार्थत्वात् पापफलकत्वात् पापवाचकाघशब्देन विशेषण-मुपपद्यत इति ताच्छब्द्यम् । स शब्दो यस्य तत् तच्छब्दं, तस्य भावस्ताच्छब्द्यम् । तच्छब्दार्थत्वमित्यर्थः ॥ १६ ॥
+
+गीताक्षरार्थस्तु– एवं पुरातनैर्भगवतैव वा प्राणिनामिष्टसिद्धये प्रवर्तितं जगच्चक्रम् इह अधिकृतलोके यो नानुवर्तयति नानुतिष्ठतीति यावत्, सो ऽघायुस् तादर्थ्यात् ताच्छब्द्यम् । विश्वस्य चक्रेऽन्तर्भावात्, कर्माकरणेन चक्राप्रवर्तनाद्, विश्वविनाशकतया विश्वहन्तृत्वाद् अघनिमित्तम् आयुर् जीवनमस्येति तथा । इन्द्रियाराम इन्द्रियैरारामो रमणं विषयेषु यस्य स तथा । इन्द्रियैर् आ समन्ताद् रामो रमणं विषयेषु यस्य स तथेति वा । हे पार्थ मोघं वृथा जीवति स्वजीवनं नरकपातहेतुं वहतीति । संन्यासिनामपि तात्पर्ये यज्ञदानाद्यस्तीत्युक्तत्वान्न आश्रमान्तरविरोधः ॥ १६ ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+उक्तोपयोगस्य प्रकृतोपयोगं दर्शयन् श्लोकं व्याचष्टे– तदेतदिति ॥ पापस्य निमित्तम्, पापं निमित्तमस्येति चेत्यर्थः ॥ १६ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+‘एवं प्रवर्तितम्’ इति श्लोकं व्याचष्टे– तदेतदिति ॥१६॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+"कर्मणा बध्यते जन्तुः" इत्यादिकमप्यवैष्णवकर्मविषयमित्याह ॥ यज्ञार्थादिति ॥ "ज्ञो नाम भगवान् विष्णुस्तं यात्युद्देश एष यः । स यज्ञ इति सम्प्रोक्तो विहिते कर्मणि स्थितः ॥ " "जननात्परसस्यादेः पर्जन्यो मेघसन्ततिः । स रयज्ञात्कर्मणः सोऽपि समस्तं कर्म केशवात् ॥ स नित्योऽप्यक्षरततिरूपाद्वाक्याद्धि गम्यते । वाक्यमुच्चार्यते भूतैस्तान्यन्नात्तच्च मेघतः ॥ तस्मात्सर्वगतो विष्णुर्नित्यं यज्ञे प्रतिष्ठितः । एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः । स पापो विश्वहन्तृत्वान्नरके मज्जति ध्रुवम् ॥ वाचिको मानसो यज्ञो न्यासिनां तु विशेषतः । वनस्थस्याक्रतुर्यज्ञः क्रत्वादिर्गृहिणो.़खिलः ॥ शुश्रूषाद्यात्मको यज्ञो विहितो ब्रह्मचारिणः । विद्याभयादिदानं च सर्वेषामपि सम्मतम् ॥ गृहिणो वित्तदानं तु वनस्थस्यान्नपूर्वकम् । सर्वैः कार्यं तपो घोररमिति सर्वे त्रिकर्मिणः ॥ " इति नारदीये । ब्रह्माक्षरशब्दार्थयोर्व्यत्यासे "तस्मात्सर्वगतं ब्रह्म" इति प्रत्यभिज्ञाविरोधश्चक्राप्रवेशश्च ॥ १४ ॥ १५ ॥ १६ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
+
+॥ अथ तृतीयोऽध्यायः ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+आदौ परमेश्वरप्रेरितभूतैः कर्म हस्तादिव्यापाररूपम्, ततो यज्ञः, ततः पर्जन्यः, ततोऽन्नम्, ततो भूतानीति एवम् ईश्वरेण प्रवर्तितं चक्रं यो नानुवर्तयति नानुतिष्ठति, सोऽघायुः पापजीवनः मोघं व्यर्थमेव जीवति। तज्जीवनान्मरणमेव वरमित्यर्थः। ब्रह्मविदं व्यावर्तयति - इन्द्रियाराम इति॥ यतः इन्द्रियैर्विषयेष्वारामो᳙ यस्य सः। असम्प्रज्ञातसमाधिनिष्ठो बाह्यानुसन्धानशून्यः स एवम्भूतं चक्रमनन्रुतिष्ठन्नपि न प्रत्यवैतीत्याह - य इति॥
 </details>
 </details>
 
@@ -588,20 +707,12 @@ He who does not contribute to the working of the wheel that has been thus set in
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥3.16॥ यस्मादेवं प्रजापतिना कृतोपदेशेनैव भूतानां पुरुषार्थसिद्ध्यर्थं
-कर्माज्ञप्तं प्रवर्त्तितम् तस्मात्तदननुवर्त्तयतो वृथैव जीवितमित्याह एवं
-प्रवर्त्तित्तमिति। कर्मचक्रं कर्मणोऽनुशासनं वा यो नर इन्द्रियारामो
-नानुसरति।
+॥3.16॥ यस्मादेवं प्रजापतिना कृतोपदेशेनैव भूतानां पुरुषार्थसिद्ध्यर्थं कर्माज्ञप्तं प्रवर्त्तितम् तस्मात्तदननुवर्त्तयतो वृथैव जीवितमित्याह एवं प्रवर्त्तित्तमिति। कर्मचक्रं कर्मणोऽनुशासनं वा यो नर इन्द्रियारामो नानुसरति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥3.16॥ एवं भगवदात्मकं कर्म यो न करोति तस्य व्यर्थं जीवनमित्याह एवमिति।
-एवं प्रकारेण प्रवर्तितं चक्रं स्वतःप्रवृत्तं मदिच्छया मत्क्रीडार्थं
-प्रवृत्तं यो नानुवर्तयति नानुतिष्ठति स अघायुः पापायुः पापमेवायुर्यस्य
-तादृशः। इन्द्रियारामः इन्द्रियेष्वेव इन्द्रियार्थं वा आरमति न तु मदर्थं
-मयि वा अतो मोघं व्यर्थं स जीवति। पार्थेति सम्बोधनात् स्वभक्तत्वात्तव तथा
-ज्ञानमनुचितमिति ज्ञापितम्।
+॥3.16॥ एवं भगवदात्मकं कर्म यो न करोति तस्य व्यर्थं जीवनमित्याह एवमिति। एवं प्रकारेण प्रवर्तितं चक्रं स्वतःप्रवृत्तं मदिच्छया मत्क्रीडार्थं प्रवृत्तं यो नानुवर्तयति नानुतिष्ठति स अघायुः पापायुः पापमेवायुर्यस्य तादृशः। इन्द्रियारामः इन्द्रियेष्वेव इन्द्रियार्थं वा आरमति न तु मदर्थं मयि वा अतो मोघं व्यर्थं स जीवति। पार्थेति सम्बोधनात् स्वभक्तत्वात्तव तथा ज्ञानमनुचितमिति ज्ञापितम्।
 </details>
 </details>
 
@@ -611,13 +722,220 @@ He who does not contribute to the working of the wheel that has been thus set in
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥3.16॥ यस्मादेवं परमेश्वरेणैव भूतानां पुरुषार्थसिद्धये कर्मादिचक्रं
-प्रवर्तितं तस्मात्तदुकुर्वतो वृथैव जीवितमित्याह **एवमिति।**
-परमेश्वरवाक्यभूताद्वेदाख्याद्ब्रह्मणः पुरुषाणां कर्मणि प्रवृत्तिः ततः
-कर्मनिष्पत्तिः ततः पर्जन्यः ततोऽन्नम् ततो भूतानि भूतानां च पुनस्तथैव
-कर्मणि प्रवृत्तिरित्येवं प्रवर्तितं चक्रं यो नानुवर्तयति नानुतिष्ठति
-सोऽघायुः अघं पापरुपमायुर्यस्य सः। यत इन्द्रियैर्विषयेष्वेव रमति न तु
-ईश्वराराधनार्थे कर्मणि। अतो मोघं व्यर्थ स जीवति।
+॥3.16॥ यस्मादेवं परमेश्वरेणैव भूतानां पुरुषार्थसिद्धये कर्मादिचक्रं प्रवर्तितं तस्मात्तदुकुर्वतो वृथैव जीवितमित्याह **एवमिति।** परमेश्वरवाक्यभूताद्वेदाख्याद्ब्रह्मणः पुरुषाणां कर्मणि प्रवृत्तिः ततः कर्मनिष्पत्तिः ततः पर्जन्यः ततोऽन्नम् ततो भूतानि भूतानां च पुनस्तथैव कर्मणि प्रवृत्तिरित्येवं प्रवर्तितं चक्रं यो नानुवर्तयति नानुतिष्ठति सोऽघायुः अघं पापरुपमायुर्यस्य सः। यत इन्द्रियैर्विषयेष्वेव रमति न तु ईश्वराराधनार्थे कर्मणि। अतो मोघं व्यर्थ स जीवति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/03_karma-yogaH/16_evam_pravartitam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+एतद्-अनुष्ठाने प्रत्यवायम् आह एवम् इति । चक्रं पूर्व-पश्चाद्-भागेन प्रवर्तितम् । यज्ञान् पर्जन्यः । पर्जन्याद् अन्नम् । अन्नात् पुरुषः । पुरुषात् पुनर् यज्ञः । यज्ञात् पर्जन्य इत्य् एवं चक्रं यो नानुवर्तयति यज्ञानुष्ठानेन न परिवर्तयति, स अघायुः पाप-व्याप्तायुः । को नरके न मङ्क्ष्यतीति भावः ॥१६॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+यज्ञाकरणे दोषम् आहैवम् इति । परस्माद् ब्रह्मणो वेदाविर्भावस् तस्माद् ब्रह्म-प्रतिबोधकात् यज्ञस् ततः पर्जन्यस् ततो ऽन्नं ततो भूतानि पुनस् तथैव भूतानां कर्म-प्रवृत्तिर् इत्य् एवं निखिल-जगन्-निर्वाहकं परेशेन प्रजापतिना प्रवर्तितं चक्रं यो नानुवर्तयति स जनः परेश-विमुखो ऽघायुः पाप-जीवनो मोघं व्यर्थम् एव जीवति । हे पार्थ यद् असाव् इन्द्रियैर् विषयेष्व् एव रमते न तु पर-ब्रह्माभिमते यज्ञे तच्-छेषाशने च ॥१६॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/03_karma-yogaH/16_evam_pravartitam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एतेन किं निर्दिष्टमित्यत आह-एवमिति । अयं भावः परमेश्वरेणादौ सृष्टिकाले स्वस्मिन् लीनानां जीवानां तत्तत्कर्मफलभोगसिद्धये स्वांशभूतजीवानुप्रवेशेन प्रकृतिपरिणामद्वारा नामरूपविभागं कृत्वा, चतुर्मुखद्वारेण ब्राह्मणादीनुत्पाद्य सृष्टिवृद्ध्यर्थं तेभ्योऽन्नादिभोगं प्रदर्श्य, ततो ब्राह्मणादीनां यज्ञादिकर्मोत्पादनसामर्थ्यं, ततः कर्मोत्पत्तिस्ततो यज्ञसंभवस्ततो वृष्टिस्ततः पुनरन्नोत्पत्तिस्ततः सजीवानि शरीराणीत्येवं प्रकारेणेश्वरेण प्रवर्तितं जगच्चक्रमिह जगति कर्माधिकारे वर्तमानो यः स्वाधिकारानुसारं नानुवर्तयति, यज्ञादिकर्मणा सृष्टिं न वर्धयति सोऽघायुरधार्थमेवायुर्यस्य स तथाभूतो भवति । यतः इन्द्रियारामः इन्द्रियप्रीतयेऽयज्ञशिष्टान्नवर्धितदेहत्वेन देवपित्रतिथिवञ्चकः पापवर्धक एवेत्यर्थः । हे पार्थ स पुरुषो मोघं वृथैव जीवति तज्जीवनान्मरणं श्रेय इति भावः ॥
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः । अघायुर् इन्द्रियारामो मोघं पार्थ स जीवति ॥
+
+एवम् इत्य् उक्तपरामर्शः । प्रवर्तितं मयाजातिना चक्रम् इव
+
+जगच्चक्रम् । कर्मभ्यो भूतानि भूतेभ्यः कर्मेति । तत्र यः कर्म न करोति तेन जगच्चक्रं नानुवर्तितं भवति । निमित्ताकरणान् नैमित्तिकम् एव नाशितं भवतीत्य् अर्थः । सो ऽयम् अघायुः पापायुर् इन्द्रियैर् आराम आक्रीडा विषयेषु यस्यासौ इन्द्रियारामाः । मोघं वृथैव हे पार्थ स जीवति ॥ १६ ॥
+
+किं काचिद् अवस्थास्ति यस्यां कर्मत्याग इष्ट इति । अस्ति लोकव्यवहारः । अतस् तस्य ब्रह्मभूतस्य तत्प्रागवस्थायाम् इत्य् आह ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+पर्यवसितार्थंकिमस्ति?
+
+एवं-उक्तप्रकारेण
+
+प्रवर्तितं-भगवतैवप्रवर्तितं,
+
+प्रवृत्तिरूपेणउपपादितम्
+
+चक्रं-चकतिर्गतिकर्मा,सर्वजगन्निर्वाहकं
+
+यः
+
+नअनुवर्तयति-कर्मनकरोति
+
+सः
+
+अघायुः-अघनिमित्तंआयुःयस्य
+
+इन्द्रियारामः-इन्द्रियैःविषयेषुरतिमान्,कर्माधिकारीसन्तदकरणात्पापमेवअचिन्वति
+
+मोघंजीवति-
+
+मोघं-निष्फलम्
+
+व्यर्थमेवजीवति,तस्यजीवनात्मरणमेववरम्!नकेवलंव्यर्थंजीवति,किंतुविहिताकरण
+
+प्रत्यवायेनअनेककल्पंनरकंचअधिगच्छति।
+
+कथंवरंमरणम्-जन्मान्तरेधर्मानुष्ठानसंभवात्।(अत्रमरणंवरमितिन।निन्दात्मकअर्थवादमेवअभिप्रेतम्)
+
+_____ _____
+
+सदाचरणचक्रस्यप्रवर्तकाप्रवर्तकयोः
+
+स्तुतिनिन्दापरमेवेदंश्लोकम्।
+
+अप्रवर्तकस्यनिन्दा..जीवतिमोघं
+
+प्रवर्तकस्यस्तुतिः..जीवतिअमोघंइति
+
+He is a sinner who will not conform to the cycle of cosmic for functions established by Veda , he lives in the sphere of senses and his life is in vain.
+
+सःhe
+
+जीवतिlives
+
+मोघंin vain
+
+यःwho
+
+नअनुवर्तयतिdoes not follow
+
+इहhere
+
+चक्रम्the wheel of the world
+
+एवंthus
+
+प्रवर्तितंset in motion
+
+अघायुःwhose life is sinful
+
+इन्द्रियआरामःwho indulges in senses
+
+_నన్దిని_
+
+ఈవిధంగాప్రవర్తిస్తున్నజగచ్చక్రాన్నిఅనుసరించనివాడుపాపజీవనుడు,వాడుఇంద్రియలోలుడు,వానిజీవితంవృథా.
+
+యఃयः=ఎవడు,
+
+ఇహइह=ఈలోకంలో
+
+ఏవంప్రవర్తితంచక్రమ్एवंप्रवर्तितंचक्रम्=ఇలాస్థిరీకరింపబడినజగచ్చక్రాన్ని
+
+అనువర్తయతినअनुवर्तयतिन=అనుసరించడో
+
+...........
+
+సఃఇన్ద్రియారామఃसःइन्द्रियारामः=వాడుఇన్ద్రియలోలుడు,
+
+సఃఅఘాయుఃसःअघायुः=వాడుపాపజీవి,
+
+సఃమోఘంజీవతిसःमोघंजीवति=వానిజీవితంవ్యర్థము.
+
+చర్చ-
+
+శ్రుతిముఖంగాయజ్ఞసంతతిని(త్యాగాలను)సృష్టించినభగవంతుడు-
+
+యజ్ఞంద్వారావర్షాన్ని(త్యాగంద్వారాప్రజాభీష్టాలను,వివిధభోగాలను)ఉత్పత్తిచేసి
+
+ప్రాణులసృష్టీ,నిర్వహణాచేసేకోరికతో
+
+తానైనడిపేజగచ్చక్రాన్నిఎవరుఅనుసరించవలె?
+
+శక్తిసామర్ధ్యాలుకలవాళ్ళుఅందరూఅనుసరించవలెను.
+
+నియమానుసారంఅలాచేయకుండా,
+
+1.ఇన్ద్రియారాములై(ఇన్ద్రియవిషయాలలోసర్వదారమించేవారు
+
+ఇన్ద్రియారాములు), విషయభోగలంపటులై,
+
+2.అఘాయువులై,आयुषःफलमघमेवयस्यसःअघायुः, (ఎవరిఆయువుయొక్కఫలముపాపమే అగునోవాడుఅఘాయువు)
+
+అఘాయుః-అఘ\+ఆయుః.
+
+ఆయువుఅంటేశరీరములోప్రాణవాయువుసంచరించుట.ఎవనిశరీరములో
+
+ప్రాణవాయుసంచారముకేవలంపాపముకొఱకేఅగుచున్నదోవాడుఅఘాయువు.
+
+కాకులవలె,నిష్ప్రయోజకమైనవృక్షాలవలెవ్యర్థమైన,నిష్ఫలమైనజీవితాన్నిగడుపుతారో-వారు,
+
+ఈశ్వరాజ్ఞోల్లంఘనదోషంతో-విహితకర్మలు(చేయవలసినపనులు)చేయకుండా,
+
+అవిహితకర్మలు(చేయగూడనిపనులు)చేస్తూఉంటారోవారుఅనేకకల్పాలు
+
+నరకాన్నిపొందుతారు. నరకంఎందుకు?
+
+విహితకర్మాచరణచేయనివాడుతూష్ణీంభావముతోకూర్చోడు;అవిహితకర్మలనుచేస్తాడు. (అన్నధర్మరాజుయొక్కభూమినీధనంజయార్జితధనాన్నీదుర్ద్యూతంలో
+
+ఆక్రమించినతమ్ముడు దుర్యోధనుడు-ఘోషయాత్ర,ఉత్తరగోగ్రహణాదులతో
+
+దురాక్రమణలుకొనసాగించి సర్వంసహాసహితసర్వవంశమునూ
+
+నశింపజేసుకున్నాడు! )
+
+అందువల్లఅనాత్మజ్ఞుడైనముముక్షువు-
+
+సంసారాన్నితరించేందుకూ,లోకహితంకోసమూఉక్తకర్మానుష్ఠానము
+
+చేయవలెననిసిద్ధమైనది.
+
+జగచ్చక్రము-మొదటభూతములువేదమునుతెలుసుకొనుట,దానివల్ల
+
+కర్మాచరణము,దానితోదేవతలకుతృప్తి,దైవతృప్తితోవర్షము,వర్షంతోఆహారం.ఆహారంతోభూతములఉత్పత్తి,తిరిగిప్రాణులువేదమునుతెలుసుకొనును.
+
+ఈజగచ్చక్రముఅనుసరించినవాడుమొదటధర్మారాముడుతరువాత
+
+ఆత్మారాముడుఅగును.
+
+అనుసరించనివాడుదోమలవలె,నల్లులవలెవ్యర్థుడగును.
+
+కనుకఅధికారికర్మలనుఆచరించవలె.
+
+చక్రప్రవర్తనముగృహస్థులకేకాదు;మిగతాఆశ్రమములకుకూడా
+
+విద్యాదాన
+
+అభయదాన
+
+అన్నదాన
+
+అధ్యయన,అధ్యాపనములు..
+
+వివిదిశాసంన్యాసులకు,ఆశ్రమసంన్యాసులకుఆసంన్యాసముగౌణముకనుకवाचिकोमानसोयज्ञोन्यासिनांतुविशेषतःఅనికృచ్ఛ్రచాన్ద్రాయణాదితపస్సులు
+
+జ్ఞేయములు,
+
+కౌన్తేయ!-ఈసంబోధన"నువ్వయితేమాత్రంనావాడవు,కనుకఅఘాయువువూ,ఇన్ద్రియారామునివీకాకుండానాఅనుయాయివిఅగుటశ్రేయోదాయక"మని
+
+సూచనకు,ఇతిభావః....mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवमित्थं प्रवर्तितमीश्वरेणैव व्यवस्थापितं चक्रं जगच्चक्रं यो नानुइन्द्रियाण्येव यस्यारामः क्रीडास्थानानि तादृशत्वात् अघायुः पापमयायुः मोघं व्यर्थमेव जीवति । एतादृशां जघन्यं जीवनमेवं निर्दिशन्ति शरणाः आशानिबद्धाः शतशो मृताः पुरा तथैव चान्नात्खलु कोटिशो मृताः । नितंबिनीस्वर्णभुवां कृते मृतास्सहस्रशस्ते भवरोगपीडिताः ।  
+विचार्यमाणे बहुधा गुहेश्वर त्वदर्थमेकोऽपि मृतो न दृश्यते । इति भगवत्सेवार्थमेव यो जीवेत्स एव धन्य इत्याशयं प्रकटयन्ति ते ॥ १६ ॥
+</details>
 
 </details>
 
@@ -653,20 +971,43 @@ He who does not contribute to the working of the wheel that has been thus set in
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-3.16 एवम् thus; प्रवर्तितम् set revolving; चक्रम् wheel; न not;
-अनुवर्तयति follows; इह here; यः who; अघायुः living in sin; इन्द्रियारामः
-rejoicing in the senses; मोघम् in vain; पार्थ O Partha; सः he; जीवति
-lives.Commentary This is the wheel of action set in motion by the Creator on the basis of the Veda and sacrifice.He who does not follow the wheel by studying the Vedas and performing the sacrifices prescribed therein but who indulges only in sensual pleasures lives in vain. He is wasting his life. He is leading a worthless life indeed.One who does not live in accordance with this law and who is selfish commits sin. He violates the law of the Creator and that is the worst sin.
+3.16 एवम् thus; प्रवर्तितम् set revolving; चक्रम् wheel; न not; अनुवर्तयति follows; इह here; यः who; अघायुः living in sin; इन्द्रियारामः rejoicing in the senses; मोघम् in vain; पार्थ O Partha; सः he; जीवति lives.Commentary This is the wheel of action set in motion by the Creator on the basis of the Veda and sacrifice.He who does not follow the wheel by studying the Vedas and performing the sacrifices prescribed therein but who indulges only in sensual pleasures lives in vain. He is wasting his life. He is leading a worthless life indeed.One who does not live in accordance with this law and who is selfish commits sin. He violates the law of the Creator and that is the worst sin.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who does not follow here this cycle thus set revolving, who leads a sinful life and delights in the senses, in vain, O Pārtha (Arjuna), does he live.
+
+Thus as the Lord Himself has set in motion this cycle of action etc., so that beings may realize the sumum bonum of life, therefore the life of one who does not practise it, is in vain. This is being stated: He who does not etc. From Brahman called the Veda, which is but the word of the Lord, comes the prediliction of men for action, from that the accomplishment of action, from that rain, from rain food, from food beings and again the prediliction of (these) beings for action, as before; he who does not follow, act in keeping with, this cycle thus set revolving, who leads a sinful life, for he rejoices through his senses in the sense-objects alone, and not in action performed for worshipping the Lord; therefore in vain, uselessly, does he live.
 </details>
 
 <details><summary>Telang</summary>
 
 He who in this world does not turn round the wheel revolving thus, is of sinful life, indulging his senses, and, O son of Prithâ! he lives in vain.
+</details>
+
+<details><summary>Ganguli</summary>
+
+He who conformeth not to this wheel that is thus revolving, that man of sinful life delighting (the indulgence of) his senses, liveth in vain, O Partha.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He, who here follows not the wheel thus set revolving, living in sin, and satisfied in the senses, O son of Prithâ,—he lives in vain.
+
+> *Note:* The wheel of action started by Prajâpati on the basis of Veda and sacrifice.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who on earth doth not follow the wheel thus revolving, sinful of life and rejoicing in the senses, he, O son of Pritha, liveth in vain.(16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who on earth doth not follow the wheel thus revolving, sinful of life and rejoicing in the senses, he, O son of Pṛithâ, liveth in vain. (16)
+
+**एवं** thus; **प्रवर्तितं** set turning; **चक्रं** wheel; **न** not; **अनुवर्तयाते** follows; **इह** here; **यः** who; **अघायुः = अघं आयुः यस्य सः** evil, life, whose, he; **इंद्रियारामः = इंद्रियेषु आरामः यस्य सः** in the senses, rejoicing, whose, he; **मोघं** uselessly **पार्थ** O Parthâ; **सः** be; **जीवति** lives.;
 </details>
 </details>
 
@@ -677,70 +1018,40 @@ He who in this world does not turn round the wheel revolving thus, is of sinful 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।3.16।। हे पार्थ! जो मनुष्य इस लोकमें इस प्रकार परम्परासे प्रचलित
-सृष्टिचक्रके अनुसार नहीं चलता, वह इन्द्रियोंके द्वारा भोगोंमें रमण
-करनेवाला अघायु (पापमय जीवन बितानेवाला) मनुष्य संसारमें व्यर्थ ही जीता
-है।
+॥3.16॥ हे पार्थ! जो मनुष्य इस लोकमें इस प्रकार परम्परासे प्रचलित सृष्टिचक्रके अनुसार नहीं चलता, वह इन्द्रियोंके द्वारा भोगोंमें रमण करनेवाला अघायु (पापमय जीवन बितानेवाला) मनुष्य संसारमें व्यर्थ ही जीता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।3.16।।***व्याख्या--*'पार्थ'--**नवें श्लोकमें प्रारम्भ किये हुए
-प्रकरणका उपसंहार करते हुए भगवान् यहाँ अर्जुनके लिये पार्थ सम्बोधन देकर
-मानो यह कह रहे हैं कि तुम उसी पृथा(कुन्ती) के पुत्र हो जिसने आजीवन कष्ट
-सहकर भी अपने कर्तव्यका पालन किया था। अतः तुम्हारेसे भी अपने कर्तव्यकी
-अवहेलना नहीं होनी चाहिये। जिस युद्धको तू घोर कर्म कह रहा है वह तेरे लिये
-घोर कर्म नहीं प्रत्युत यज्ञ (कर्तव्य) है। इसका पालन करना ही सृष्टिचक्रके
-अनुसार बरतना है और इसका पालन न करना सृष्टिचक्रके अनुसार न बरतना है।
+॥3.16॥***व्याख्या--*'पार्थ'--**नवें श्लोकमें प्रारम्भ किये हुए प्रकरणका उपसंहार करते हुए भगवान् यहाँ अर्जुनके लिये पार्थ सम्बोधन देकर मानो यह कह रहे हैं कि तुम उसी पृथा(कुन्ती) के पुत्र हो जिसने आजीवन कष्ट सहकर भी अपने कर्तव्यका पालन किया था। अतः तुम्हारेसे भी अपने कर्तव्यकी अवहेलना नहीं होनी चाहिये। जिस युद्धको तू घोर कर्म कह रहा है वह तेरे लिये घोर कर्म नहीं प्रत्युत यज्ञ (कर्तव्य) है। इसका पालन करना ही सृष्टिचक्रके अनुसार बरतना है और इसका पालन न करना सृष्टिचक्रके अनुसार न बरतना है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।3.16।। खनिज वनस्पति एवं पशु जगत् के समस्त सदस्य अपनी स्वाभाविक
-प्रवृत्ति से ही यज्ञ भावना का पालन करते हुए प्रकृति में प्रवर्तित
-कर्मचक्र के निर्विघ्न चलने में अपना योगदान देते हैं। केवल मनुष्य को ही
-यह स्वतन्त्रता है कि चाहे तो वह इसका पालन करे अथवा विरोध। जब तक किसी
-पीढ़ी के अधिकसेअधिक लोग सामंजस्यकेनियम के अनुसार जीवन जीते हैं तब तक
-उतनी ही अधिक मात्रा में वे सुख समृद्धि से सम्पन्न होकर रहते हैं। ऐसे काल
-को ही सामाजिक और सांस्कृतिक जीवन का स्वर्ण युग कहा जाता है।  
+॥3.16॥ खनिज वनस्पति एवं पशु जगत् के समस्त सदस्य अपनी स्वाभाविक प्रवृत्ति से ही यज्ञ भावना का पालन करते हुए प्रकृति में प्रवर्तित कर्मचक्र के निर्विघ्न चलने में अपना योगदान देते हैं। केवल मनुष्य को ही यह स्वतन्त्रता है कि चाहे तो वह इसका पालन करे अथवा विरोध। जब तक किसी पीढ़ी के अधिकसेअधिक लोग सामंजस्यकेनियम के अनुसार जीवन जीते हैं तब तक उतनी ही अधिक मात्रा में वे सुख समृद्धि से सम्पन्न होकर रहते हैं। ऐसे काल को ही सामाजिक और सांस्कृतिक जीवन का स्वर्ण युग कहा जाता है।  
   
-परन्तु सभी मनुष्यों के लिये सदैव यह सम्भव नहीं होता कि वे इस सनातन नियम
-का दृढ़तापूर्वक पालन कर सकें। इतिहास के किसीकिसी काल में मनुष्य इस नियम
-के विरुद्ध खड़ा हो जाता है और तब जीवन में शांति और विकास का राज्य विखरता
-हुआ अन्त में मात्र खण्डहर रह जाता है। ऐसे तिमिराच्छन्न युग निराशा और
-अशांति युद्ध और महामारी बाढ़ और अकाल से प्रताड़ित और त्रस्त युग होते
-हैं। स्वाभाविक ही मन में यह प्रश्न उठता है कि सुख शान्ति का उज्ज्वल दिवस
-अस्त होकर जगत् में निराशा और अविवेक की अन्धकारपूर्ण रात्रि आने का क्या
-कारण है इसका उत्तर गीता में दिया गया हुआ है।  
+परन्तु सभी मनुष्यों के लिये सदैव यह सम्भव नहीं होता कि वे इस सनातन नियम का दृढ़तापूर्वक पालन कर सकें। इतिहास के किसीकिसी काल में मनुष्य इस नियम के विरुद्ध खड़ा हो जाता है और तब जीवन में शांति और विकास का राज्य विखरता हुआ अन्त में मात्र खण्डहर रह जाता है। ऐसे तिमिराच्छन्न युग निराशा और अशांति युद्ध और महामारी बाढ़ और अकाल से प्रताड़ित और त्रस्त युग होते हैं। स्वाभाविक ही मन में यह प्रश्न उठता है कि सुख शान्ति का उज्ज्वल दिवस अस्त होकर जगत् में निराशा और अविवेक की अन्धकारपूर्ण रात्रि आने का क्या कारण है इसका उत्तर गीता में दिया गया हुआ है।  
   
-व्यक्तियों से समाज बनता है। किसी समाज की उपलब्धियों के कारण हम उसे कितना
-ही गौरवान्वित करें फिर भी समाज के निर्माता व्यक्तियों के व्यक्तिगत
-योगदान की अवहेलना नहीं की जा सकती। व्यक्तियों के योग्य होने पर समाज
-सरलता से आगे बढ़ता है। परन्तु इकाई रूप व्यक्तियों का त्रुटिपूर्णसंगठन
-होने पर सम्पूर्ण समाज रूपी महल ही ढह जाता है। मनुष्य का विनाशकारी जीवन
-प्रारम्भ होता है उसके अत्यधिक इन्द्रियों के विषय में रमने से देह को ही
-अपना स्वरूप समझकर उसके पोषण एवं सुखसुविधाओं का ध्यान रखने में ही वे
-व्यस्त हो जाते हैं। अत्यधिक देहासक्ति के कारण वे पशुवत विषयोपभोग के
-अतिरिक्त जीवन का अन्य श्रेष्ठ लक्ष्य ही नहीं जानते और इसलिये उच्च जीवन
-जीने के मार्ग के ज्ञान की भी उन्हे कोई आवश्यकता अनुभव नहीं होती। ऐसे युग
-में कोई भी व्यक्ति यज्ञ की भावना से कर्म करने में प्रवृत्त नहीं होता
-जिसके बिना उत्पादन के लिये अनुकूल परिस्थितियाँ (पर्जन्य) नहीं बनतीं
-जिससे कि उत्पादन क्षमता (देव) आनन्ददायक पोषक वस्तुओं (अन्न) के रूप में
-प्रगट हो सकें। विषयों के भोगियों को यहां इन्द्रिया रामा कहा गया जिनमें
-से प्रत्येक व्यक्ति केवल अपने ही भोग की चिन्ता करता है और अनजाने ही
-विश्व के कर्मचक्र में घर्षण उत्पन्न करता है। इन लोगों का जीवन पापपूर्ण
-माना गया है और गीता का कथन है वे व्यर्थ ही जीते हैं।  
+व्यक्तियों से समाज बनता है। किसी समाज की उपलब्धियों के कारण हम उसे कितना ही गौरवान्वित करें फिर भी समाज के निर्माता व्यक्तियों के व्यक्तिगत योगदान की अवहेलना नहीं की जा सकती। व्यक्तियों के योग्य होने पर समाज सरलता से आगे बढ़ता है। परन्तु इकाई रूप व्यक्तियों का त्रुटिपूर्णसंगठन होने पर सम्पूर्ण समाज रूपी महल ही ढह जाता है। मनुष्य का विनाशकारी जीवन प्रारम्भ होता है उसके अत्यधिक इन्द्रियों के विषय में रमने से देह को ही अपना स्वरूप समझकर उसके पोषण एवं सुखसुविधाओं का ध्यान रखने में ही वे व्यस्त हो जाते हैं। अत्यधिक देहासक्ति के कारण वे पशुवत विषयोपभोग के अतिरिक्त जीवन का अन्य श्रेष्ठ लक्ष्य ही नहीं जानते और इसलिये उच्च जीवन जीने के मार्ग के ज्ञान की भी उन्हे कोई आवश्यकता अनुभव नहीं होती। ऐसे युग में कोई भी व्यक्ति यज्ञ की भावना से कर्म करने में प्रवृत्त नहीं होता जिसके बिना उत्पादन के लिये अनुकूल परिस्थितियाँ (पर्जन्य) नहीं बनतीं जिससे कि उत्पादन क्षमता (देव) आनन्ददायक पोषक वस्तुओं (अन्न) के रूप में प्रगट हो सकें। विषयों के भोगियों को यहां इन्द्रिया रामा कहा गया जिनमें से प्रत्येक व्यक्ति केवल अपने ही भोग की चिन्ता करता है और अनजाने ही विश्व के कर्मचक्र में घर्षण उत्पन्न करता है। इन लोगों का जीवन पापपूर्ण माना गया है और गीता का कथन है वे व्यर्थ ही जीते हैं।  
   
-अब एक प्रश्न है क्या इस प्रकार प्रवर्तित चक्र का पालन सबको अनिवार्य है
-अथवा केवल उसके लिये जिसे ज्ञानयोग में अभी निष्ठा प्राप्त नहीं हुई है
-उत्तर में भगवान् कहते हैं
+अब एक प्रश्न है क्या इस प्रकार प्रवर्तित चक्र का पालन सबको अनिवार्य है अथवा केवल उसके लिये जिसे ज्ञानयोग में अभी निष्ठा प्राप्त नहीं हुई है उत्तर में भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।3.16।। जो पुरुष यहाँ इस प्रकार प्रवर्तित हुए चक्र का अनुवर्तन नहीं
-करता हे पार्थ इंन्द्रियों में रमने वाला वह पाप आयु पुरुष व्यर्थ ही जीता
-है।।
+॥3.16॥ जो पुरुष यहाँ इस प्रकार प्रवर्तित हुए चक्र का अनुवर्तन नहीं करता हे पार्थ इंन्द्रियों में रमने वाला वह पाप आयु पुरुष व्यर्थ ही जीता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे पार्थ! जो पुरुष इस लोकमें इस प्रकार परम्परासे प्रचलित सृष्टिचक्रके[१] अनुकूल नहीं बरतता अर्थात् अपने कर्तव्यका पालन नहीं करता, वह इन्द्रियोंके द्वारा भोगोंमें रमण करनेवाला पापायु पुरुष व्यर्थ ही जीता है॥१६॥
+
+[१]:मनुष्यके द्वारा की जानेवाली शास्त्रविहित क्रियाओंसे यज्ञ होता है, यज्ञसे वृष्टि होती है, वृष्टिसे अन्न होता है, अन्नसे प्राणी उत्पन्न होते हैं, पुनः उन प्राणियोंके ही अन्तर्गत मनुष्यके द्वारा किये हुए कर्मोंसे यज्ञ और यज्ञसे वृष्टि होती है। इस तरह यह सृष्टिपरम्परा सदासे चक्रकी भाँति चली आ रही है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥3.16॥ इस तरह चल रहे इस चक्र में जो हिस्सा नहीं लेता, सहायक नहीं होता, अपनी ईन्द्रीयों में डूबा हुआ वह पाप जीवन जीने वाला, व्यर्थ ही, हे पार्थ, जीता है ॥
 </details>
 </details>
 

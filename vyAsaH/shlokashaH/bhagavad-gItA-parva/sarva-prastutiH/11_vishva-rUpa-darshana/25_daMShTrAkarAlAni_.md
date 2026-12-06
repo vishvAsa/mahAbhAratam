@@ -16,12 +16,26 @@ title = "25 दंष्ट्राकरालानि च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/25_daMShTrAkarAlAni_.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 दंष्ट्राकरालानि च ते मुखानि  
 दृष्ट्वैव कालानलसन्निभानि।  
 दिशो न जाने न लभे च शर्म  
 प्रसीद देवेश जगन्निवास॥11.25॥
+</details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+दंष्ट्राकराळानि च ते मुखानि दृष्ट्वैव कालानलसन्निभानि ।  
+दिशो न जाने न लभे च शर्म प्रसीद देवेश जगन्निवास॥२५॥
+</details>
+
+<details><summary>मूलम् - गोरक्षपुर-पाठः</summary>
+
+दंष्ट्राकरालानि च ते मुखानि  
+दृष्ट्वैव कालानलसंनिभानि ।  
+दिशो न जाने न लभे न शर्म  
+प्रसीद देवेश जगन्निवास ॥ २५ ॥
 </details>
 </details>
 
@@ -35,6 +49,7 @@ title = "25 दंष्ट्राकरालानि च"
 ॥11.25॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥11.25॥ अवयवान्तरेभ्यो मुखानाम् अति-भीषणत्व-व्यञ्जनाय "**दंष्ट्रा**" इति श्लोकः,  
@@ -42,9 +57,11 @@ title = "25 दंष्ट्राकरालानि च"
 </details>
 </details>
 
+
 युगान्त-कालानलवत् सर्व-संहारे प्रवृत्तान्य् अति-घोराणि तव **मुखानि दृष्ट्वा दिशो न जाने सुखं च न लभे।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Looking at Your mouths, extremely terrifying and like cosmic fire at the end of the universe, and operating for the destruction of everything, I have lost the sense of recognising the arters of the sky, nor do I feel happy and peaceful.
@@ -59,10 +76,12 @@ Looking at Your mouths, extremely terrifying and like cosmic fire at the end of 
 </details>
 </details>
 
+
 जगतां **निवास देवेश** ब्रह्मादीनाम् ईश्वराणाम् अपि परम-महेश्वर! मां प्रति प्रसन्नो भव;  
 यथाहं प्रकृतिं गतो भवामि, तथा कुर्व् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 O Abode of all the worlds, O Lord of all the Devas, namely, O Overlord of even gods like Brahma! Be gracious unto me. The meaning is: 'Do act in such a way that I may attain my natural condition.
@@ -81,12 +100,14 @@ O Abode of all the worlds, O Lord of all the Devas, namely, O Overlord of even g
 </details>
 </details>
 
+
 एवं सर्वस्य जगतः स्वायत्त-स्थिति-प्रवृत्तित्वं दर्शयन् पार्थ-सारथी राज-वेष-च्छद्मनावस्थितानां धार्त्तराष्ट्राणां  
 यौधिष्ठिरेष्व् अनुप्रविष्टानां चासुरांशानां संहारेण भू-भारावतरणं स्व-मनीषितं स्वेनैव करिष्यमाणं पार्थाय दर्शयामास।  
 स च पार्थो भगवतः स्रष्टृत्वादिकं सर्वैश्वर्यं साक्षात्-कृत्य  
 तस्मिन्न् एव भगवति सर्वात्मनि धार्तराष्ट्रादीनाम् उपसंहारम् अनागतम् अपि तत्-प्रसाद-लब्धेन दिव्येन चक्षुषा पश्यन्न् इदं प्रोवाच --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Arjuna's charioteer (Parthasarathi), thus showing that all the worlds depend upon Him for their existence and activities, showed to the son of Prtha (Arjuna) that what He wanted to do, making Arjuna a mere instrument of His, was to lighten the burden of the earth through the destruction of all those who were of Asuric manifestations and who, in the guise of kings, were presenting themselves as the sons of Dhrtarastra and their followers. Many such embodiments of Asuras were present also in the ranks of Yudhisthira's followers. And Arjuna, after having realised with the divine eyes, received through His grace, the complete manifestation of the Lord as the Creator etc., witnessed also the slaughter of the followers of the sons of Dhrtarastra etc., in that Lord Himself, who is the Self of all, even though it (the slaughter) had not happened actually according to human calculations. Arjuna continues:
@@ -96,7 +117,23 @@ Arjuna's charioteer (Parthasarathi), thus showing that all the worlds depend upo
 
 <details><summary>Govindacharya</summary>
 
-'Beholding Thy Visages terrific with tushes, and flaming like the Fires of Time,footnote{The consuming Fires at cataclysmal periods.} I forget where I am, nor find comfort. Mercy, O God of gods! O Kosmos-Refuge!.'
+'Beholding Thy Visages terrific with tushes, and flaming like the Fires of Time,[^gov_v_11_25_1] I forget where I am, nor find comfort. Mercy, O God of gods! O Kosmos-Refuge!.'
+
+[^gov_v_11_25_1]: The consuming Fires at cataclysmal periods.
+
+Viewing Thy many a Visage, terrific like Time-flames,[^gov_11_25_1] waiting to consume, when the ends of Yugas come round, I fail to recognize directions, and I feel my happiness fled. O Habitat of the Kosmos! O, Supreme Lord of devas, of Brahmā and of Īśa too! deign to be kind, and let me return to my old nature's ways.[^gov_11_25_2]
+
+[^gov_11_25_1]: The consuming Fires at cataclysmal periods.
+
+[^gov_11_25_2]: That is, going back to his material condition with the usual physical eye-sight etc.
+
+In this manner did Pārtha's Charioteer[^gov_11_25_3] demonstrate to him how all the Universe rested on Him, lived from Him and functioned through Him. He will now prove to Pārtha (Arjuna), the destruction, He Himself, out of His Will, is going to bring on those who were seen siding with the party of Dhṛitarāshtra in the guise of kings, and of those belonging to Yudhishṭira,—possessed of Āsuric natures—so that (mother-) earth be rid of such burdens.
+
+[^gov_11_25_3]: Srī Krishṇa.
+
+Arjuna,—after having realized, with the spiritual eyes with which the Lord blessed Him, the Divine Powers of the Lord in His aspect as creating etc.,—now sees in the Lord, the all-Soul, with the self-same eyes, the event how all the hosts belonging to Dhṛitarāshtra meet their destruction,—though an event which has not actually yet happened.
+
+Arjuna continues:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -278,6 +315,13 @@ such powerful Gods as Chaturmukha Brahma and others are not able to see your ter
 And Arjuna praying to Lord as प्रसीद does not indicate that Bhagavan was angry with him. So  
 that is very well explained in bhashya as यथाहं प्रकृति गतो भवामि तथा कुरु.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”Looking at Your mouths, with fearful fangs, and looking like an all-consuming final destructive Cosmic-Fire, I am unable to find any directions or any happiness. Be merciful, O Supreme Lord of all the gods! O Supreme Abode of all the Universes!
+
+(The Supreme Lord Sriman-Narayana is glorified as the Lord of all gods - dheveSa, in all the SRuthi-s, like Manthra-Raaja-padha-sthothram composed by Lord Sankara in AhirbuDhnya-Samhitha as: “dhaasa bhuuthaa: swatha: sarve hy-aathmaana: Paramaathmana: - athoham-api the dhaasa: ithi mathvaa namaamy-aham“).
+</details>
 </details>
 
 </div>
@@ -289,79 +333,98 @@ that is very well explained in bhashya as यथाहं प्रकृति 
 
 ॥11.25॥ --,**दंष्ट्राकरालानि** दंष्ट्राभिः करालानि विकृतानि **ते तव मुखानि दृष्ट्वैव** उपलभ्य **  
 कालानल-संनिभानि** प्रलय-काले लोकानां दाहकः अग्निः कालानलः  
-तत्-सदृशानि कालानल-संनिभानि मुखानि दृष्ट्वेत्य् एतत्।  
-**दिशः** पूर्वापर-विवेकेन **न जाने** दिङ्मूढो जातः अस्मि।  
-अतः **न लभे च** न उपलभे च **शर्म** सुखम्।  
-अतः **प्रसीद** प्रसन्नो भव हे **देवेश; जगन्निवास**॥  
-येभ्यो मम पराजयाशङ्का या आसीत् सा च अपगता।  
-,यतः --,
-</details>
+तत्-सदृशानि कालानल-संनिभानि मुखानि दृष्ट्वेत्य् एतत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.25॥ --,**दंष्ट्राकरालानि** दंष्ट्राभिः करालानि विकृतानि **ते तव मुखानि दृष्ट्वैव** उपलभ्य **कालानलसंनिभानि** प्रलयकाले लोकानां दाहकः अग्निः कालानलः तत्सदृशानि कालानलसंनिभानि मुखानि दृष्ट्वेत्येतत्। **दिशः** पूर्वापरविवेकेन **न जाने** दिङ्मूढो जातः अस्मि। अतः **न लभे च** न उपलभे च **शर्म** सुखम्। अतः **प्रसीद** प्रसन्नो भव हे **देवेश; जगन्निवास**॥ येभ्यो मम पराजयाशङ्का या आसीत् सा च अपगता। ,यतः --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.25 Drstva eva, having merely seen; te, Your; mukhani, mouths;
-damstra-karalani, made terrible with (their) teeth; and
-kala-anala-sannibhani, resembling the fire of Dissolution is kalanala;
-similar to that; na jane, I have lost; the sense of disah, direction-I
-do not know the directions as to which is East or which is West; and
-hence, na labhe, find no; sarma, comfort. Therefore, prasida, be
-gracious; devesa, O Lord of gods; jagannivasa, O Abode of the Universe!
-'The apprehension which was there of my getting defeated by those
-offers, that too has cleared away, since-'
+11.25 Drstva eva, having merely seen; te, Your; mukhani, mouths; damstra-karalani, made terrible with (their) teeth; and kala-anala-sannibhani, resembling the fire of Dissolution is kalanala; similar to that; na jane, I have lost; the sense of disah, direction-I do not know the directions as to which is East or which is West; and hence, na labhe, find no; sarma, comfort.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.25॥ क्योंकि --, दाढ़ोंसे युक्त भयंकर -- विकराल आकृतिवाले और
-कालाग्निके समान अर्थात् प्रलयकालमें लोकोंको भस्मीभूत करनेवाली जो
-कालाग्नि है; उसके समान आपके मुखोंको देखकर मैं इन दिशाओंको पूर्व और
-पश्चिमके विवेकपूर्वक नहीं जानता हूँ अर्थात् मुझे दिग्भ्रम हो गया है।
-इसीसे ( आपके स्वरूपका दर्शन करते हुए भी ) मुझे विश्राम -- सुख नहीं मिल
-रहा है; सो हे देवेश हे जगन्निवास आप प्रसन्न होइये।  
-  
-,
+॥11.25॥ क्योंकि --, दाढ़ोंसे युक्त भयंकर -- विकराल आकृतिवाले और कालाग्निके समान अर्थात् प्रलयकालमें लोकोंको भस्मीभूत करनेवाली जो कालाग्नि है; उसके समान आपके मुखोंको देखकर मैं इन दिशाओंको पूर्व और पश्चिमके विवेकपूर्वक नहीं जानता हूँ अर्थात् मुझे दिग्भ्रम हो गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.25॥ दृश्यमाने ऽपि भगवद्-देहे परितोषाद्य्-अभावे कारणान्तरं
-प्रश्न-पूर्वकम् आह -- **कस्माद् इति।** दृष्ट्वैवेत्य् एव कारेण
-प्राप्तिर् व्यावर्त्यते।
+॥11.25॥ दृश्यमाने ऽपि भगवद्-देहे परितोषाद्य्-अभावे कारणान्तरं प्रश्न-पूर्वकम् आह -- **कस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वक्रमाऩ पऱ्कळिऩाल् विगारमाऩदुम् पिरळयगालत्तिल् उलगङ्गळै तहिक्कुम् कालाक्किऩिक्कु ऒप्पाऩदुमाऩ मुगङ्गळैप् पार्त्तदुम् ऎदु किऴक्कु, मेऱ्कु ऎऩ्ऱविवेगमऱ्ऱदिसैगळै अऱिव तिल् मूडऩाग उळ्ळेऩ्। नाऩ् सुगत्तैयुम् अडैयविल्लै। हे! तेवेस! जगन्निवास! आगैयाल् ऎऩ्ऩै रक्षित्तु पिरसऩ्ऩमाग वेण्डुगिऱेऩ्।
+
+</details>
+
+</details>
+
+  
+**दिशः** पूर्वापर-विवेकेन **न जाने** दिङ्मूढो जातः अस्मि।   
+अतः **न लभे च** न उपलभे च **शर्म** सुखम्।
+
+  
+अतः **प्रसीद** प्रसन्नो भव हे **देवेश; जगन्निवास**॥   
+येभ्यो मम पराजयाशङ्का या आसीत् सा च अपगता।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, prasida, be gracious; devesa, O Lord of gods; jagannivasa, O Abode of the Universe! 'The apprehension which was there of my getting defeated by those offers, that too has cleared away, since-'
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसीसे ( आपके स्वरूपका दर्शन करते हुए भी ) मुझे विश्राम -- सुख नहीं मिल रहा है; सो हे देवेश हे जगन्निवास आप प्रसन्न होइये।   
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्ट्वैवेत्य् एव कारेण प्राप्तिर् व्यावर्त्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळिडम् इरुन्दु ऎऩक्कु तोल्वि वरुमो ऎऩ्ऱ सन्देगम् इरुन्ददो अदु नीङ्गिविट्टदु। आगैयाल् -
+
+</details>
+
+</details>
+
+  
+,यतः --,
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥11.25॥ कालानलः प्रलयाग्निस् तत्तुल्यानि।  
-प्रसीद प्रसन्नः सुखदो
-भवेत्य् अर्थः।
+प्रसीद प्रसन्नः सुखदो भवेत्य् अर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.25॥ दंष्ट्राभिः करानि विकृतानि प्रलय-कालाग्नि-सदृशानि च दृष्टैव न तु
-प्राप्य दिशः पूर्वापर-विवेकेन न जानामि।  
-शर्म सुखं च न लभे अतो हे देवेश हे
-जगन्निवास; प्रसीद प्रसन्नो भव।  
-तव देवेशत्वं जगन्निवासत्वं च प्रत्यक्षेण
-मयोपलब्धं यदर्थं मम प्रार्थना आसीद् इति द्योतनार्थं संबोधन-द्वयम्।
+॥11.25॥ दंष्ट्राभिः करानि विकृतानि प्रलय-कालाग्नि-सदृशानि च दृष्टैव न तु प्राप्य दिशः पूर्वापर-विवेकेन न जानामि।  
+शर्म सुखं च न लभे अतो हे देवेश हे जगन्निवास; प्रसीद प्रसन्नो भव।  
+तव देवेशत्वं जगन्निवासत्वं च प्रत्यक्षेण मयोपलब्धं यदर्थं मम प्रार्थना आसीद् इति द्योतनार्थं संबोधन-द्वयम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥11.25॥ दंष्ट्रेति।  
-दंष्ट्राभिः करालानि विकृतत्वेन भयंकराणि
-प्रलय-कालानल-सदृशानि च ते मुखानि दृष्ट्वैव न तु तानि प्राप्य भय-वशेन दिशः
-पूर्वापरादि-विवेकेन न जाने।  
+दंष्ट्राभिः करालानि विकृतत्वेन भयंकराणि प्रलय-कालानल-सदृशानि च ते मुखानि दृष्ट्वैव न तु तानि प्राप्य भय-वशेन दिशः पूर्वापरादि-विवेकेन न जाने।  
 अतो न लभे च शर्म सुखं त्वद्-रूप-दर्शने ऽपि।  
-अतो
-हे देवेश हे जगन्-निवास; प्रसीद प्रसन्नो भव मां प्रति यथा भयाभावेन
-त्वद्-दर्शन-जं सुखं प्राप्नुयाम् इति शेषः।
+अतो हे देवेश हे जगन्-निवास; प्रसीद प्रसन्नो भव मां प्रति यथा भयाभावेन त्वद्-दर्शन-जं सुखं प्राप्नुयाम् इति शेषः।
 </details>
 
 <details><summary>रामरायः - २५</summary>
@@ -383,6 +446,8 @@ offers, that too has cleared away, since-'
 <details><summary>Mahadeva Sastri</summary>
 
 Having seen Thy mouths which are fearful with tusks and resemble Time's Fires, I know not the four quarters, nor do I find peace; be Thou gracious, O Lord of Gods and Abode of the Universe!
+
+Time's Fires: the fires which consume the worlds at the time of dissolution (pralaya). I know not the four quarters: I cannot distinguish the East and the West, I cannot discriminate the different quarters.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -407,6 +472,29 @@ Having seen Thy mouths which are fearful with tusks and resemble Time's Fires, I
 यत एवम् अतो जगन्निवास ! प्रसीद प्रसन्नो भव ।  
 अस्माकं जयः परेषां पराजयश् च विस्पष्टम् अवलोकित इत्याह—अमी इति पञ्चभिः ।
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या—च=किञ्च दंष्ट्राकरालानि दंष्ट्राभिः करालानि विकृतानि, कालानलसंनिभानि कालानलः प्रलयकालवर्ती लोकानां दाहकोऽग्निः, तत्संनिभानि तत्सदृशानि, ते तव विश्वरूपधरस्य मुखानि दृष्ट्वैव, ऽएवकारेण प्राप्तिव्यावर्त्यतेऽ इत्यानन्दगिरिः । अहं दिशः पूर्वापरादिविवेकेन न जाने दिङ्मूढः संजातोऽस्मि । (अतः) शर्म च सुखं च न लभे नोपलभे । (अतो) हे देवेश, हे जगन्निवास, हे जगदाधार, प्रसीद त्वं प्रसन्नो भव ।  
+अवतरणम्—येभ्यः पराजयस्य ममाऽऽशङ्का आसीत्सा च अपगता मम--अमीति ।  
+व्याख्या--अमी च धृतराष्ट्रस्य पुत्राः दुर्योधनप्रभृतयः सर्वे एकं युयुत्सुं विनेति मधुसूदनसरस्वती धनपतिश्च । अवनिपालसंघैः अवनीं पृथ्वों पालयन्तीति अवनिपाला भूपाला जयद्रथप्रभृतयस्तेषां संघैः समूहैः सहैव संहता एव ऽत्वरमाणा विशन्तिऽ इति व्यवहितेन संवन्धः । (किञ्च) भीष्मो द्रोणः तथा असौ मम प्रसिद्धः प्रतिद्वन्द्वी सूतपुत्रः कर्णः, अस्मदीयैरपि योधमुख्यैर्योधानां मुख्यैः प्रधानैर्धृष्टद्युम्नप्रभृतिभिः सह वक्त्राणि ते त्वरमाणा विशन्तीति उत्तरेणान्वयः ।  
+....त्वरमाणाः सन्तः द्रुतगत्येत्यर्थः । दंष्ट्राकरालानि दंष्ट्राभिः करालानि विकृतानि भयानकनि भयजनकानि ते तव विश्वरूपस्य वक्त्राणि अवतरणम्-कथं प्रविशन्ति मुखानि ? इत्याह-यथेति । व्याख्या-तत्रेदं निदर्शनम् । यथा नदीनां स्रवन्तीनां बहवो बहुसंख्यका अम्बुवेगा अम्पूनां वेगा जलानां त्वराविशेषाः समुद्रमेव अभिमुखाः सन्तः द्रवन्ति प्रविशन्ति तथा तेन प्रकारेण तद्वत् नरलोकवीरा मनुष्यलोकशूरा अमी भीष्मादयः, अभिविज्वलन्ति अभितः प्रकाशमानानि तव विश्वरूपस्य वक्त्राणि मुखानि प्रविशन्ति ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे देवेश, दंष्ट्राभिः करालानि विकृतत्वेनातीव भयंकराणि प्रलयकालाग्निसदृशानि च ते मुखानि दृष्ट्वैव न तु प्राप्य भयातिश्येन दिशः पूर्वापरादिविवेकेन न जाने। अतः शर्म सुखं न लभे। जगन्निवास, प्रसीद। यथाहं प्रकृतिं गतः स्यां तथा कुर्वित्यर्थः ॥ एवमु ऽपश्य मे पार्थ रूपाणिऽ इत्यादिना ऽपश्याद्य सचराचरम्ऽ इत्यन्तेन प्रतिज्ञातं स्वकीयं विश्वरूपं दर्शयन् ऽयचान्यद्द्रष्टुमिच्छसिऽ इत्यनेनोक्तं निखिलधार्तराष्ट्रविनाशमपि भगवान्पार्थाय दर्शयामास । तदेतत्पद्यन्नाह पञ्चभिः:—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तव विश्वरूपस्य मुखानि दृष्ट्वैव अवलोक्यैव दिशः पूर्वाद्याः न जाने दिग्विभागं न जानामि । चेत्यपरं शर्म सुखं न लभे न प्राप्नोमि । हे जगन्निवास ! जगतां निवासः वसतिस्थानं यस्मिन् सः अथवा जगति निवासो यस्य सः जगन्निवासः तत्संबुद्धौ हे जगन्निवास ! त्वं प्रसीद प्रसन्नो भव। भयहेतुत्वे मुखानि विशिनष्टि । कथंभूतानि मुखानि। दंष्ट्राकरालानि दंष्ट्राभिः विकटदंष्ट्राभिः करालानेइ भयानकानी । पुनः कथंभूतानि । कालानलसंनिभानि काले प्रलयकाले अनलः अग्निः कालानलः कालानलेन संनिभानि सदृशानि कालानलसंनिभानि जाज्वल्यमानानि ।  
+ननु-मया प्रसन्नेनैव विश्वरूपं दर्शितम् । प्रसीदेति पुनः किमिति प्रार्थयसे ?। सत्यम्। इदानीं अन्यथादर्शनात् इत्यभिप्रायेणाह द्वाभ्याम् । अमी चेति । यन्मरणनिमित्तं शोचामि ते अमी प्रत्यक्षाः धृतराष्ट्रस्य पुत्राः दुर्योधनादयः सर्वेपि अवनिपालसंघैः सह अवनिं पृथिवीं पालयंति ते अवनिपालाः अवनिपालानां जयद्रथादीनां संघाः समाजाः अवनिपालसंघाः तैः सह त्वां अनुलक्ष्य त्वरमाणाः संतः त्वरयंति ते त्वरमाणाः ते तव वक्त्राणि मुखानि विशंति प्रविशंति इति द्वयेनान्वयः । ननु-दुर्योधनादयः सपत्नभावेन वर्त्तंते ते मन्मुखेषु प्रविशंतु तन्मरणे का वा क्षतिः ?
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+दंष्ट्रेति । शर्म सुखम् ।
 </details>
 </details>
 
@@ -425,9 +513,24 @@ Having seen Thy mouths which are fearful with tusks and resemble Time's Fires, I
 ॥11.25॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+दृष्टविश्वरूपो दृष्टानुवादव्याजेन स्तौति "पश्यामि "इति । तत्र कमसरूपासने स्थितं ब्रह्माणमित्यल्पार्थत्वाप्रतीतिनिरासाय कमलासनस्थपदं व्याचष्टे ॥ कमलेति ॥ कथं ब्रह्मणो ब्रह्मणि स्थितत्वमित्यतो रुद्रस्येशपदोदितस्येदं विशेषमिति भावेनाह ॥ रुद्रमिति ॥ भवेदिदं व्याख्यानं यदि रुद्रस्य ब्रह्मणि स्थितत्वं भवेत्, तदेव कुत इत्यत आह ॥ विष्णुमिति ॥ १५-१८ । । "द्यावापृथिव्योः "इत्यत्र त्वयेत्युक्त्यैवेकेनेति सिद्धत्वात् किमर्थं पुनरेकेनेत्युच्यत इत्यतस्तस्य सार्थक्यमाह ॥ द्यावापृथिव्योरिति ॥ "अनादिमध्यान्तम् "इति परिमाणानन्त्यमुच्यत इत्यन्यथाप्रतीति सम्भवात् किमर्थमुच्यते किमर्थमुच्यते प्रायो भीता इत्यत आह ॥ अर्जुनादिति ॥ एतद्वचनबलेन लोकत्रयशब्दस्य तत्र स्थितविश्वरूपदर्शनयोग्यप्रतिबन्धकहीनभक्तविषयत्वात् भगवतः किञ्चिदुग्रत्वात्तद्दर्शनां भयस्यापि सम्भवात् "दृष्ट्वाऽद्भुतं "इत्यादिवाक्यमुपपन्नमिति भावः । "पश्यामि देवांस्तव देहे "इत्युक्तत्वात् "अमी हि त्वा सुरसङ्घा "इति पारोक्ष्येण निर्दिष्टा मुक्ताः । तत्रामुक्ता इत्यपौनुरुक्त्यमिति भावः । भवेदपुनरुक्तिर्यद्येतत् मुक्तविषयं स्यात् । तदेव कुतः? परोक्षनिर्देशस्यामुक्तेष्वपि सम्भवादिति चेन्न । "त्वां विशन्ति "इति स्वेच्छयैव भगवत्प्रवेशोक्तेरिति भावेनाह ॥ विशंतीति ॥ तथापि कुतो मुक्तविषयत्वमस्येत्यत आह ॥ प्रवेश इति ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 Having just seen Thy mouths terrific with fearful teeth, resembling the flames of Pralaya-time. I do not see the directions nor find peace of mind; be merciful, O Ruler of the gods, the abode of the world.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु कस्मात् ? दंष्ट्राकरालानीति ॥ दंष्ट्रा-करालानि दंष्ट्राभिर्विकृतानि अत एव भयानकानि कालानलसन्निभानि प्रलयानलसदृशानि । पारवश्यादियमुक्तिः– दिशो न जान इति ॥ शर्म सुखम् । जगन्निवास जगदाधार ॥ २५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+दंष्ट्राभिः करालानि = विकृतत्वेन भयङ्कराणि प्रलयकालानलसदृशानि च ते मुखानि दृष्ट्वैव नतु तानि प्राप्य। भयवशेन दिशः पूर्वापरादिविवेकेन न जाने। अतः न लभे च शर्म सुखं त्वद्रूपदर्शनेऽपि। अतो हे देवेश हे जगन्निवास प्रसीद प्रसन्नो भव मां प्रति 'यथा भयाभावेन त्वद्दर्शनजं सुखं प्राप्नुयाम्' इति शेषः।
 </details>
 </details>
 
@@ -467,12 +570,7 @@ Having just seen Thy mouths terrific with fearful teeth, resembling the flames o
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.25॥ किञ्च भयाधिक्येन पुनर्विज्ञापयति -- दंष्ट्राकरालानीति। हे देवेश
-सर्वपूज्य ते मुखानि दंष्ट्राभिः करालानि भयोत्पादकानि। च पुनः
-कालानलसन्निभानि प्रलयाग्निसन्निभानि दृष्ट्वैव भयाद्दिशो न जाने गत्वा
-प्राप्यस्थानं न जानामि। शर्म त्वदवलोकनरूपं च सुखं न लभे। अतो हे
-जगन्निवास जगत्पालक जगतः सुखस्थितिरूप प्रसन्नो भव प्राप्यं स्थानं
-दर्शयेति भावः।
+॥11.25॥ किञ्च भयाधिक्येन पुनर्विज्ञापयति -- दंष्ट्राकरालानीति। हे देवेश सर्वपूज्य ते मुखानि दंष्ट्राभिः करालानि भयोत्पादकानि। च पुनः कालानलसन्निभानि प्रलयाग्निसन्निभानि दृष्ट्वैव भयाद्दिशो न जाने गत्वा प्राप्यस्थानं न जानामि। शर्म त्वदवलोकनरूपं च सुखं न लभे। अतो हे जगन्निवास जगत्पालक जगतः सुखस्थितिरूप प्रसन्नो भव प्राप्यं स्थानं दर्शयेति भावः।
 </details>
 </details>
 
@@ -482,9 +580,38 @@ Having just seen Thy mouths terrific with fearful teeth, resembling the flames o
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.25॥ किंच **-- दंष्ट्रेति।** भो देवेश; तव मुखानि दृष्ट्वा भयावेशेन
-दिशो न जानामि। शर्म च सुखं न लभे। भो जगन्निवास प्रसन्नो भव। कीदृशानि
-मुखानि। दंष्ट्राभिः करालानि कालानलः प्रलयाग्निस्तत्सदृशानि।
+॥11.25॥ किंच **-- दंष्ट्रेति।** भो देवेश; तव मुखानि दृष्ट्वा भयावेशेन दिशो न जानामि। शर्म च सुखं न लभे। भो जगन्निवास प्रसन्नो भव। कीदृशानि मुखानि। दंष्ट्राभिः करालानि कालानलः प्रलयाग्निस्तत्सदृशानि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/25_daMShTrAkarAlAni_.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+दंष्ट्रेति । कालानलः प्रलयाग्निस् तत्-सन्निभानि तत्-तुल्यानि । शर्म सुखम् ॥२५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/25_daMShTrAkarAlAni_.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किंच दंष्ट्रेति । दंष्ट्राभिः करालाने भयानकानि कालानलवत्सर्वसंहारे प्रवृत्तानि ते मुखानि दृष्ट्वैव भयावेशेन दिशो न जाने, शर्म सुखं च न लभे । तस्माद्धे देवेश ब्रह्मादिदेवानां लोकेश्वराणामपीश्वर हे जगन्निवास प्रसीद प्रसन्नो भव । यथाऽहं भयनिवृत्त्या प्रकृतिस्थो भवेयं तथा कुर्वित्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+दंष्ट्राकरालानि दंष्ट्राभिरतिभयंकराणि कालानलसन्निभानि प्रलयातदाप्रभृत्येव दिशोऽपि न जाने शर्म सुखं च न लभे न प्राप्नोमि । हे देवेश देवानामीश्वर जगन्निवास जगतामाधारभूत मह्यं सदयं प्रसीद प्रसन्नो भव ॥ २५ ॥
+</details>
 
 </details>
 
@@ -515,26 +642,62 @@ Having just seen Thy mouths terrific with fearful teeth, resembling the flames o
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.25 Having seen Thy mouths fearful with teeth (blazing) like the fires of cosmic dissolution, I know not the four arters, nor do I find peace.
-Have mercy, O Lord of the gods, O abode of the universe.
+11.25 Having seen Thy mouths fearful with teeth (blazing) like the fires of cosmic dissolution, I know not the four arters, nor do I find peace. Have mercy, O Lord of the gods, O abode of the universe.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.25 दंष्ट्राकरालानि fearful with teeth; च and; ते Thy; मुखानि mouths;
-दृष्ट्वा having seen; एव even; कालानलसन्निभानि blazing like Pralayafires; दिशः the four arters; न not; जाने know; न not; लभे do (I)
-obtain; च and; शर्म peace; प्रसीद have mercy; देवेश O Lord of the gods;
-जगन्निवास O abode of the universe.Commentary Jagannivasa The substratum of the universe.Kalanala The fires which consume the worlds during the final dissolution of the worlds (Pralaya). Time (Kala) is the consumer of all that is manifest.Diso no jane I do not know the four arters. I cannot distinguish the east from the west; nor the north from the south.
+11.25 दंष्ट्राकरालानि fearful with teeth; च and; ते Thy; मुखानि mouths; दृष्ट्वा having seen; एव even; कालानलसन्निभानि blazing like Pralayafires; दिशः the four arters; न not; जाने know; न not; लभे do (I) obtain; च and; शर्म peace; प्रसीद have mercy; देवेश O Lord of the gods; जगन्निवास O abode of the universe.Commentary Jagannivasa The substratum of the universe.Kalanala The fires which consume the worlds during the final dissolution of the worlds (Pralaya). Time (Kala) is the consumer of all that is manifest.Diso no jane I do not know the four arters. I cannot distinguish the east from the west; nor the north from the south.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Seeing verily Your mouths fearful with teeth, and blazing like the fire of dissolution, I know not the cardinal points, nor do I find pleasure; O Lord of the gods, O abode of the universe, be merciful.
+
+Further: Seeing etc. O Lord of the gods, seeing Your mouths, I, overcome with fear, know not the cardinal points, nor do I find pleasure, happiness. O abode of the universe, be merciful (propitious).
+
+What kind of mouths? Fearful with teeth and blazing like the fire of dissolution[^sr1].
+
+[^sr1]: That consumes the universe at the end of a cycle.
 </details>
 
 <details><summary>Telang</summary>
 
 And seeing your mouths terrible by the jaws, and resembling the fire of destruction, I cannot recognise the (various) directions, I feel no comfort. Be gracious, O lord of gods! who pervadest the universe.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Be gracious, O God of gods, O thou that art the refuge of the Universe.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Having seen Thy mouths, fearful with tusks, (blazing) like Pralaya-fires, I know not the four quarters, nor do I find peace; have mercy, O Lord of the Devas, O Abode of the universe.
+
+> *Note:* Pralaya-fires: The fires which consume the worlds at the time of the final dissolution (Pralaya) of the universe
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Fierce as those flames which shall  
+Consume, at close of all,  
+Earth, Heaven! Ah me! I see no Earth and Heaven!  
+Thee, Lord of Lords! I see,  
+Thee only- only Thee!  
+Now let Thy mercy unto me be given,
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Like Time's destroying flames I see Thy teeth, Upstanding, spread within expanded jaws; Nought know I anywhere, no shelter find; Mercy, O God ! re of all the worlds ! (25)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Like Time's destroying flames I see Thy teeth, Upstanding, spread within expanded jaws; Nought know I anywhere, no shelter find, Mercy, O God! refuge of all the worlds! (25)
+
+**दंष्ट्राकरालानि = दंष्ट्राभिः करालानि** with teeth, terrible; **च** and; **ते** thy; **मुखानि** mouths; **दृष्ट्वा** having seen; **एव** even; **कालानलसंनिभानि = कालस्य अनलस्य च संनिभानि** of time, of the fire, and, resembling; **दिशः** quarters; **न** not; **जाने** know; **न** not; **लभे** obtain; **च** and; **शर्म** protection; **प्रसीद** be pleased; **देवेश = देवानां ईश** of the Gods, O Lord, **जगन्निवास = जगतः निवास** of the world, O dwelling.
 </details>
 </details>
 
@@ -545,73 +708,36 @@ And seeing your mouths terrible by the jaws, and resembling the fire of destruct
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.25।। आपके प्रलयकालकी अग्निके समान प्रज्वलित और दाढ़ोंके कारण विकराल
-(भयानक) मुखोंको देखकर मुझे न तो दिशाओंका ज्ञान हो रहा है और न शान्ति ही
-मिल रही है। इसलिये हे देवेश ! हे जगन्निवास ! आप प्रसन्न होइये।
+॥11.25॥ आपके प्रलयकालकी अग्निके समान प्रज्वलित और दाढ़ोंके कारण विकराल (भयानक) मुखोंको देखकर मुझे न तो दिशाओंका ज्ञान हो रहा है और न शान्ति ही मिल रही है। इसलिये हे देवेश ! हे जगन्निवास ! आप प्रसन्न होइये।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.25।।***व्याख्या--*'दंष्ट्राकरालानि च ते मुखानि दृष्ट्वैव
-कालानलसन्निभानि'--** महाप्रलयके समय सम्पूर्ण त्रिलोकीको भस्म करनेवाली जो
-अग्नि प्रकट होती है; उसे संवर्तक अथवा कालाग्नि कहते हैं। उस कालाग्निके
-समान आपके मुख है, जो भयंकर-भयंकर दाढ़ोंके कारण बहुत विकराल हो रहे हैं।
-उनको देखनेमात्रसे ही बड़ा भय लग रहा है। अगर उनका कार्य देखा जाय तो उसके
-सामने किसीका टिकना ही मुश्किल है।  
+॥11.25॥***व्याख्या--*'दंष्ट्राकरालानि च ते मुखानि दृष्ट्वैव कालानलसन्निभानि'--** महाप्रलयके समय सम्पूर्ण त्रिलोकीको भस्म करनेवाली जो अग्नि प्रकट होती है; उसे संवर्तक अथवा कालाग्नि कहते हैं। उस कालाग्निके समान आपके मुख है, जो भयंकर-भयंकर दाढ़ोंके कारण बहुत विकराल हो रहे हैं। उनको देखनेमात्रसे ही बड़ा भय लग रहा है। अगर उनका कार्य देखा जाय तो उसके सामने किसीका टिकना ही मुश्किल है।  
   
-**'दिशो न जाने न लभे च शर्म'--** ऐसे विकराल मुखोंको देखकर मुझे दिशाओंका
-भी ज्ञान नहीं हो रहा है। इसका तात्पर्य है कि दिशाओंका ज्ञान होता है
-सूर्यके उदय और अस्त होनेसे। पर वह सूर्य तो आपके नेत्रोंकी जगह है अर्थात्
-वह तो आपके विराट्रूपके अन्तर्गत आ गया है। इसके सिवाय आपके चारों ओर महान्
-प्रज्वलित प्रकाश-ही-प्रकाश दीख रहा है (11। 12), जिसका न उदय और न अस्त हो
-रहा है। इसलिये मेरेको दिशाओंका ज्ञान नहीं हो रहा है और विकराल मुखोंको
-देखकर भयके कारण मैं किसी तरहका सुख और शान्ति भी प्राप्त नहीं कर रहा
-हूँ।**'प्रसीद देवेश जगन्निवास'--**आप सब देवताओंके मालिक हैं और सम्पूर्ण
-संसार आपमें ही निवास कर रहा है। अतः कोई भी देवता, मनुष्य भयभीत होनेपर
-आपको ही तो पुकारेगा! आपके सिवाय और किसको पुकारेगा; तथा और कौन सुनेगा;
-इसलिये मैं भी आपको पुकारकर कह रहा हूँ कि हे देवेश ! हे जगन्निवास ! आप
-प्रसन्न होइये। भगवान्के विकराल रूपको देखकर अर्जुनको ऐसा लगा कि भगवान्
-मानो बड़े क्रोधमें आये हुए हैं। इस भावनाको लेकर ही भयभीत अर्जुन भगवान्से
-प्रसन्न होनेके लिये प्रार्थना कर रहे हैं।  
+**'दिशो न जाने न लभे च शर्म'--** ऐसे विकराल मुखोंको देखकर मुझे दिशाओंका भी ज्ञान नहीं हो रहा है। इसका तात्पर्य है कि दिशाओंका ज्ञान होता है सूर्यके उदय और अस्त होनेसे। पर वह सूर्य तो आपके नेत्रोंकी जगह है अर्थात् वह तो आपके विराट्रूपके अन्तर्गत आ गया है। इसके सिवाय आपके चारों ओर महान् प्रज्वलित प्रकाश-ही-प्रकाश दीख रहा है (11। 12), जिसका न उदय और न अस्त हो रहा है। इसलिये मेरेको दिशाओंका ज्ञान नहीं हो रहा है और विकराल मुखोंको देखकर भयके कारण मैं किसी तरहका सुख और शान्ति भी प्राप्त नहीं कर रहा हूँ।**'प्रसीद देवेश जगन्निवास'--**आप सब देवताओंके मालिक हैं और सम्पूर्ण संसार आपमें ही निवास कर रहा है। अतः कोई भी देवता, मनुष्य भयभीत होनेपर आपको ही तो पुकारेगा! आपके सिवाय और किसको पुकारेगा; तथा और कौन सुनेगा; इसलिये मैं भी आपको पुकारकर कह रहा हूँ कि हे देवेश ! हे जगन्निवास ! आप प्रसन्न होइये। भगवान्के विकराल रूपको देखकर अर्जुनको ऐसा लगा कि भगवान् मानो बड़े क्रोधमें आये हुए हैं। इस भावनाको लेकर ही भयभीत अर्जुन भगवान्से प्रसन्न होनेके लिये प्रार्थना कर रहे हैं।  
   
-***सम्बन्ध --***अब अर्जुन आगेके दो श्लोकोंमें मुख्य-मुख्य योद्धाओंका
-विराट्रूपमें प्रवेश होनेका वर्णन करते हैं।
+***सम्बन्ध --***अब अर्जुन आगेके दो श्लोकोंमें मुख्य-मुख्य योद्धाओंका विराट्रूपमें प्रवेश होनेका वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.25।। जैसा कि श्लोक में वर्णन किया गया है; अर्जुन ऐसे भयंकर रूप को
-देखकर अपना धैर्य और सुख खो रहा है। सर्वभक्षी; सबको एक रूपकर देने वाले
-काल का यह चित्र है। जब दृष्टि के समक्ष ऐसा विशाल दृश्य उपस्थित हो जाता
-है; और वह भी इतने आकस्मिक रूप से; तो विशालता का उसका परिमाण ही
-विवेकशक्ति का मानो गला घोंट देता है और क्षणभर के लिए वह व्यक्ति
-संवेदनाशून्य हो जाता है। भ्रान्तिजन्य दुर्व्यवस्था की दशा को यहाँ इन
-शब्दों में व्यक्त किया गया है कि; मैं दिशाओं को नहीं जान पा रहा हूँ। बात
-यहीं पर नहीं समाप्त होती। मैं न धैर्य रख पा रहा हूँ और न शान्ति,को
-भी। आत्यन्तिक विस्मय की इस स्थिति में आश्चर्यचकित मानव यह अनुभव करता है
-कि उसकी शारीरिक शक्ति; मानसिक क्षमतायें और बुद्धि की सूक्ष्मदर्शिता अपने
-भिन्नभिन्न रूप में तथा सामूहिक रूप में भी वस्तुत महत्त्वशून्य साधन हैं।
-छोटा सा अहंकार अपने मिथ्या अभिमान के आवरण और मिथ्या शक्ति के कवच को
-त्यागकर पूर्ण विवस्त्र हुआ स्वयं को नम्र भाव से समष्टि की शक्ति के समक्ष
-समर्पित कर देता है। परम दिव्य; समष्टि शक्ति के सम्मुख जिस व्यक्ति ने
-पूर्णरूप से अपने खोखले अभिमानों की अर्थशून्यता समझ ली है; उसके लिए केवल
-एक आश्रय रह जाता है; और वह है प्रार्थना। इस श्लोक के अन्त में अर्जुन
-प्रार्थना करता है; हे देवेश हे जगन्निवास आप प्रसन्न हो जाइये। इस
-प्रार्थना के द्वारा व्यासजी यह दर्शाते हैं कि मान और दम्भ से पूर्ण हृदय
-वाले व्यक्ति के द्वारा कभी भी वास्तविक प्रार्थना नहीं की जा सकती है। जब
-व्यक्ति इस विशाल समष्टि विश्व में अपनी तुच्छता समझता है; केवल तभी वह
-सच्चे हृदय से स्वत प्रार्थना करता है। अर्जुन इस युद्ध में अपनी विजय के
-प्रति सशंक था। 21वें श्लोक से प्रारम्भ किये गये इस प्रकरण का मुख्य
-उद्देश्य अर्जुन को भावी घटनाओं का कुछ बोध कराना है। उसे युद्ध के परिणाम
-के प्रति आश्वस्त करते हुए; अब भगवान् सीधे ही सेनाओं के योद्धाओं को काल
-के मुख में प्रवेश करते हुए दिखाते हैं
+॥11.25॥ जैसा कि श्लोक में वर्णन किया गया है; अर्जुन ऐसे भयंकर रूप को देखकर अपना धैर्य और सुख खो रहा है। सर्वभक्षी; सबको एक रूपकर देने वाले काल का यह चित्र है। जब दृष्टि के समक्ष ऐसा विशाल दृश्य उपस्थित हो जाता है; और वह भी इतने आकस्मिक रूप से; तो विशालता का उसका परिमाण ही विवेकशक्ति का मानो गला घोंट देता है और क्षणभर के लिए वह व्यक्ति संवेदनाशून्य हो जाता है। भ्रान्तिजन्य दुर्व्यवस्था की दशा को यहाँ इन शब्दों में व्यक्त किया गया है कि; मैं दिशाओं को नहीं जान पा रहा हूँ। बात यहीं पर नहीं समाप्त होती। मैं न धैर्य रख पा रहा हूँ और न शान्ति,को भी। आत्यन्तिक विस्मय की इस स्थिति में आश्चर्यचकित मानव यह अनुभव करता है कि उसकी शारीरिक शक्ति; मानसिक क्षमतायें और बुद्धि की सूक्ष्मदर्शिता अपने भिन्नभिन्न रूप में तथा सामूहिक रूप में भी वस्तुत महत्त्वशून्य साधन हैं। छोटा सा अहंकार अपने मिथ्या अभिमान के आवरण और मिथ्या शक्ति के कवच को त्यागकर पूर्ण विवस्त्र हुआ स्वयं को नम्र भाव से समष्टि की शक्ति के समक्ष समर्पित कर देता है। परम दिव्य; समष्टि शक्ति के सम्मुख जिस व्यक्ति ने पूर्णरूप से अपने खोखले अभिमानों की अर्थशून्यता समझ ली है; उसके लिए केवल एक आश्रय रह जाता है; और वह है प्रार्थना। इस श्लोक के अन्त में अर्जुन प्रार्थना करता है; हे देवेश हे जगन्निवास आप प्रसन्न हो जाइये। इस प्रार्थना के द्वारा व्यासजी यह दर्शाते हैं कि मान और दम्भ से पूर्ण हृदय वाले व्यक्ति के द्वारा कभी भी वास्तविक प्रार्थना नहीं की जा सकती है। जब व्यक्ति इस विशाल समष्टि विश्व में अपनी तुच्छता समझता है; केवल तभी वह सच्चे हृदय से स्वत प्रार्थना करता है। अर्जुन इस युद्ध में अपनी विजय के प्रति सशंक था। 21वें श्लोक से प्रारम्भ किये गये इस प्रकरण का मुख्य उद्देश्य अर्जुन को भावी घटनाओं का कुछ बोध कराना है। उसे युद्ध के परिणाम के प्रति आश्वस्त करते हुए; अब भगवान् सीधे ही सेनाओं के योद्धाओं को काल के मुख में प्रवेश करते हुए दिखाते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.25।। आपके विकराल दाढ़ों वाले और प्रलयाग्नि के समान प्रज्वलित मुखों
-को देखकर, मैं न दिशाओं को जान पा रहा हूँ और न शान्ति को प्राप्त हो रहा
-हूँ; इसलिए हे देवेश! हे जगन्निवास! आप प्रसन्न हो जाइए।।
+॥11.25॥ आपके विकराल दाढ़ों वाले और प्रलयाग्नि के समान प्रज्वलित मुखों को देखकर, मैं न दिशाओं को जान पा रहा हूँ और न शान्ति को प्राप्त हो रहा हूँ; इसलिए हे देवेश! हे जगन्निवास! आप प्रसन्न हो जाइए॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+दाढ़ोंके कारण विकराल और प्रलयकालकी अग्निके समान प्रज्वलित आपके मुखोंको देखकर मैं दिशाओंको नहीं जानता हूँ और सुख भी नहीं पाता हूँ। इसलिये हे देवेश! हे जगन्निवास! आप प्रसन्न हों[२_२५]॥२५॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.25॥ आपके विकराल भयानक दाँतो को देख कर और काल-अग्नि के समान भयानक प्रज्वलित मुखों को देख कर मुझे दिशाओं कि सुध नहीं रही, न ही मुझे शान्ति प्राप्त हो रही है । प्रसन्न होईये हे देवेश (देवों के ईश), हे जगन्-निवास ।
 </details>
 </details>
 

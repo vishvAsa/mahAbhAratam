@@ -27,47 +27,32 @@ title_full = "041 (श्रीमद्भगवद्\u200cगीताया�
 अर्जुन उवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.1" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/01_ye_shAstravidhimu.md">
 
-ये शास्त्रविधिमुत्सृज्य यजन्ते श्रद्धयान्विताः।  
-तेषां निष्ठा तु का कृष्ण सत्त्वमाहो रजस्तमः ॥ १ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.1 …{Loading}…</h2></summary>
+
++++(अर्जुन उवाच)+++
+
+ये **शास्त्रविधिम् उत्सृज्य**  
+**यजन्ते** श्रद्धयाऽन्विताः।  
+तेषां **निष्ठा** तु **का** कृष्ण  
+सत्त्वम् आहो रजस् तमः॥17.1॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/01_ye_shAstravidhimu/)
 
-ये शास्त्रविधिमुत्सृज्य यजन्ते श्रद्धयान्विताः।  
-तेषां निष्ठा तु का कृष्ण सत्त्वमाहो रजस्तमः ॥ १ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/01_ye_shAstravidhimu.md"></div>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/01_ye_shAstravidhimu.md"></div>
 
-_अर्जुन बोले—_ हे कृष्ण! जो श्रद्धासे युक्त मनुष्य शास्त्रविधिको त्यागकर देवादिका पूजन करते हैं,[२] उनकी स्थिति फिर कौन-सी है? सात्त्विकी है अथवा राजसी किंवा तामसी[१]॥१॥
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/01_ye_shAstravidhimu.md"></div>
 
-[१]:जो शास्त्रको न जाननेके कारण शास्त्रविधिका त्याग करके श्रद्धाके साथ पूजन आदि करनेवाले हैं, वे कैसे स्वभाववाले हैं—दैव स्वभाववाले या आसुरस्वभाववाले? इसका स्पष्टीकरण पहले नहीं हुआ। अतः उसीको समझनेके लिये अर्जुनका यह प्रश्न है कि ऐसे लोगोंकी स्थिति सात्त्विकी है अथवा राजसी या तामसी? अर्थात् वे दैवीसम्पदावाले हैं या आसुरीसम्पदावाले?
-
-ऊपरके विवेचनसे यह पता लगता है कि संसारमें निम्नलिखित पाँच प्रकारके मनुष्य हो सकते हैं—
-
-(१) जिनमें श्रद्धा भी है और जो शास्त्रविधिका पालन भी करते हैं, ऐसे पुरुष दो प्रकारके हैं—एक तो निष्कामभावसे कर्मोंका आचरण करनेवाले और दूसरे सकामभावसे कर्मोंका आचरण करनेवाले। निष्कामभावसे आचरण करनेवाले दैवीसम्पदायुक्त सात्त्विक पुरुष मोक्षको प्राप्त होते हैं; इनका वर्णन प्रधानतया गीताके सोलहवें अध्यायके पहले तीन श्लोकोंमें तथा इस अध्यायके ग्यारहवें, चौदहवेंसे सत्रहवें और बीसवें श्लोकोंमें है। सकामभावसे आचरण करनेवाले सत्त्वमिश्रित राजस पुरुष सिद्धि, सुख तथा स्वर्गादि लोकोंको प्राप्त होते हैं; इनका वर्णन गीताके दूसरे अध्यायके बयालीसवें, तैंतालीसवें और चौवालीसवेंमें, चौथे अध्यायके बारहवेंमें, सातवेंके बीसवें, इक्कीसवें और बाईसवेंमें और नवें अध्यायके बीसवें, इक्कीसवें और तेईसवें तथा इस अध्यायके बारहवें, अठारहवें और इक्कीसवें श्लोकोंमें है।
-
-(२) जो लोग शास्त्रविधिका किसी अंशमें पालन करते हुए यज्ञ, दान, तप आदि कर्म तो करते हैं, परंतु जिनमें श्रद्धा नहीं होती, उन पुरुषोंके कर्म असत् (निष्फल) होते हैं; उन्हें इस लोक और परलोकमें उन कर्मोंसे कोई भी लाभ नहीं होता। इनका वर्णन गीताके इस अध्यायके अट्ठाईसवें श्लोकमें किया गया है।
-
-(३) जो लोग अज्ञताके कारण शास्त्रविधिका तो त्याग करते हैं, परंतु जिनमें श्रद्धा है, ऐसे पुरुष श्रद्धाके भेदसे सात्त्विक भी होते हैं और राजस तथा तामस भी। इनकी गति भी इनके स्वरूपके अनुसार ही होती है। इनका वर्णन इस अध्यायके दूसरे, तीसरे तथा चौथे श्लोकोंमें किया गया है।
-
-(४) जो लोग न तो शास्त्रको मानते हैं और न जिनमें श्रद्धा ही है; इससे जो काम, क्रोध और लोभके वश होकर अपना पापमय जीवन बिताते हैं, वे आसुरी-सम्पदावाले लोग नरकोंमें गिरते हैं तथा नीच योनियोंको प्राप्त होते हैं। उनका वर्णन गीताके सातवें अध्यायके पंद्रहवें श्लोकमें, नवेंके बारहवेंमें, सोलहवें अध्यायके सातवेंसे लेकर बीसवेंतकमें और इस अध्यायके पाँचवें, छठे एवं तेरहवें श्लोकोंमें है।
-
-(५) जो लोग अवहेलनासे शास्त्रविधिका त्याग करते हैं और अपनी समझसे उन्हें जो अच्छा लगता है, वही करते हैं, उन यथेच्छाचारी पुरुषोंमें जिनके कर्म शास्त्रनिषिद्ध होते हैं, उन तामस पुरुषोंको तो नरकादि दुर्गतिकी प्राप्ति होती है और जिनके कर्म अच्छे होते हैं, उन पुरुषोंको शास्त्रविधिका त्याग कर देनेके कारण कोई भी फल नहीं मिलता। इसका वर्णन गीताके सोलहवें अध्यायके तेईसवें श्लोकमें किया गया है। ध्यान रहे कि इनके द्वारा जो पापकर्म किये जाते हैं, उनका फल—तिर्यक्-योनियोंकी प्राप्ति और नरकोंकी प्राप्ति—अवश्य होता है।
-
-इन पाँच प्रकारके मनुष्योंके वर्णनमें प्रमाणस्वरूप जिन श्लोकोंका संकेत किया गया है, उनके अतिरिक्त अन्यान्य श्लोकोंमें भी इनका वर्णन है; परंतु यहाँ उन सबका उल्लेख करनेसे बहुत विस्तार हो जाता, इसलिये नहीं किया गया।
-
-[२]:यद्यपि शास्त्रविधिके त्यागकी बात गीताके सोलहवें अध्यायके तेईसवें श्लोकमें भी कही जा चुकी थी और यहाँ भी कहते हैं; पर इन दोनोंके भावमें बड़ा अन्तर है। वहाँ अवहेलनापूर्वक किये जानेवाले शास्त्रविधिके त्यागका वर्णन है और यहाँ न जाननेके कारण होनेवाले शास्त्रविधिके त्यागका है। उनको तो शास्त्रकी परवा ही नहीं है; अतः वे मनमाने ढंगसे जिस कर्मको अच्छा समझते हैं, उसे करते हैं। इसीलिये वहाँ ‘वर्तते कामकारतः’ कहा गया है; परंतु यहाँ ‘यजन्ते श्रद्धयान्विताः’ कहा है, अतः इन लोगोंमें श्रद्धा है, जहाँ श्रद्धा होती है, वहाँ अवहेलना नहीं हो सकती। इन लोगोंको परिस्थिति और वातावरणकी प्रतिकूलतासे, अवकाशके अभावसे अथवा परिश्रम तथा अध्ययन आदिकी कमीसे शास्त्रविधिका ज्ञान नहीं होता और इस अज्ञताके कारण ही इनके द्वारा उसका त्याग होता है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-तस्माच्छास्त्रं प्रमाणं ते इति प्रश्नबीजमुपलभ्यार्जुन उवाच -- य इति। ये पुरुषाः शास्त्रविधिम्। शास्त्रपदेनात्र श्रुतिसदाचारकुलाचारा गृह्यन्ते। सर्वेषां तेषां धर्मे प्रमाणत्वात्। तत्र योऽधिगतो विधिर्विधेयं तदुत्सृज्य सर्वात्मना परित्यज्य यजन्ते पूजयन्ति तातकूपादीन्। मत्पित्रा कृतोऽयं कूपो गङ्गाशतादप्यधिकोऽत्रैव स्नानपानावगाहनपरिचर्याप्रदक्षिणप्रक्रमणरूपादेतत्सेवनादहमिष्टं फलमवश्यं प्राप्स्यामीति तत्र दृढतरया श्रद्धयान्विताः सन्तस्तेषां निष्ठा इयं का कीदृशी किं सत्त्वं सात्त्विकी वा पित्र्ये कूपे श्रद्धाधिक्यदर्शनात्। किं रजः राजसी वा तेषां निष्ठा शास्त्रातिक्रमेण कामकाररूपत्वात्। आहो इति प्रश्ने। किं तमः तामसी वा सा निष्ठा रङ्गे रजतधीरिवाशास्त्रीयाया अल्पे महत्त्वबुद्धेर्विपर्यासरूपाया दर्शनात्। यदपि तु भाष्ये वृद्धव्यवहारदर्शनादेव श्रद्दधानतया देवादीन्यजन्त इत्युक्तं, तत्राप्यविगीत एव वृद्धव्यवहारो ग्राह्यः। अविगीतेऽस्मिंस्तामसत्वादिशङ्काया अयोगात् ॥१॥
-</details>
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/01_ye_shAstravidhimu.md"></div>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -75,887 +60,704 @@ _अर्जुन बोले—_ हे कृष्ण! जो श्रद
 श्रीभगवानुवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.2" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/02_shrI_bhagavAnuvAc.md">
 
-_त्रिविधा भवति श्रद्धा देहिनां सा स्वभावजा_ २_।_  
-सात्त्विकी राजसी चैव तामसी चेति तां शृणु ॥ २ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.2 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+**त्रिविधा** भवति **श्रद्धा**  
+देहिनां सा स्वभावजा।  
+सात्त्विकी राजसी चैव  
+तामसी चेति तां श्रृणु॥17.2॥
+
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Arjuna said, 'What is the state, O Krishna, of those who abandoning the ordinance of the scriptures, perform sacrifices endued with faith? It is one of Goodness, or Passion, or Darkness?'
-
-"The Holy One said, 'The faith of embodied (creatures) is of three kinds. It is (also) born of their (individual) natures. It is good, passionate, and dark. Hear now these.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-_त्रिविधा भवति श्रद्धा देहिनां सा स्वभावजा_ २_।_  
-सात्त्विकी राजसी चैव तामसी चेति तां शृणु ॥ २ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_श्रीभगवान् बोले—_ मनुष्योंकी वह शास्त्रीय संस्कारोंसे रहित केवल स्वभावसे उत्पन्न श्रद्धा सात्त्विकी और राजसी तथा तामसी—ऐसे तीनों प्रकारकी ही होती है। उसको तू मुझसे सुन॥२॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवं सामान्यतः पृष्टे सामान्यमेवोत्तरं श्रीभगवानुवाच -- त्रिविधेति। स्वभावः प्राग्भवीयौ धर्माधर्मौ ततो जाता स्वभावजा। यदि प्राग्भवे सात्त्विको देवतापूजादिधर्मोऽनेनानुष्ठितस्तर्हि तस्य शुद्धसात्त्विक्येव श्रद्धा भवति। यदि राजसो यक्षादिपूजारूपस्तर्हि राजस्येव। यदि तामसो भूतप्रेतादिपूजारूपस्तर्हि तामसी श्रद्धा भवति। एवं त्रिविधा श्रद्धा देहिनां देहाभिमानवतां भवति तां मया व्याख्यास्यमानां शृणु ॥२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सत्त्वानुरूपा सर्वस्य श्रद्धा भवति भारत।  
-श्रद्धामयोऽयं पुरुषो यो यच्छ्रद्धः स एव सः ॥ ३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/02_shrI_bhagavAnuvAc/)
 
-The faith of one, O Bharata, is conformable to his own nature. A being here is full of faith; and whatever is one's faith, one is even that.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/02_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/02_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/02_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/02_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.3" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/03_sattvAnurUpA_sarv.md">
 
-सत्त्वानुरूपा सर्वस्य श्रद्धा भवति भारत।  
-श्रद्धामयोऽयं पुरुषो यो यच्छ्रद्धः स एव सः ॥ ३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.3 …{Loading}…</h2></summary>
+
+**सत्त्वानुरूपा** सर्वस्य  
+**श्रद्धा** भवति भारत।  
+श्रद्धा-मयोऽयं पुरुषो  
+यो यच्-छ्रद्धः स एव सः॥17.3॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे भारत! सभी मनुष्योंकी श्रद्धा उनके अन्तःकरणके अनुरूप होती है। यह पुरुष श्रद्धामय है, इसलिये जो पुरुष जैसी श्रद्धावाला है, वह स्वयं भी वही है[३]॥३॥  
-सम्बन्ध—श्रद्धाके अनुसार मनुष्योंकी निष्ठाका स्वरूप बतलाया गया; इससे यह जाननेकी इच्छा हो सकती है कि ऐसे मनुष्योंकी पहचान कैसे हो कि कौन किस निष्ठावाला है। इसपर भगवान् कहते हैं—
-
-[३]:पुरुषका वास्तविक स्वरूप तो गुणातीत ही है; परंतु यहाँ उस पुरुषकी बात है, जो प्रकृतिमें स्थित है और प्रकृतिसे उत्पन्न तीनों गुणोंसे सम्बद्ध है; क्योंकि गुणजन्य भेद ‘प्रकृतिस्थ पुरुष’ में ही सम्भव है। जो गुणोंसे परे है, उसमें तो गुणोंके भेदकी कल्पना ही नहीं हो सकती। यहाँ भगवान् यह बतलाते हैं कि जिसकी अन्तःकरणके अनुरूप जैसी सात्त्विकी, राजसी या तामसी श्रद्धा होती है—वैसी ही उस पुरुषकी निष्ठा या स्थिति होती है अर्थात् जिसकी जैसी श्रद्धा है, वही उसका स्वरूप है। इससे भगवान्‌ने श्रद्धा, निष्ठा और स्वरूपकी एकता करते हुए ‘उनकी कौन-सी निष्ठा है’ अर्जुनके इस प्रश्नका उत्तर दिया है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ननु “श्रद्धावित्तो भूत्वात्मन्येवात्मानं पश्येत्” इति श्रद्धाया आत्मदर्शने साधनेष्वन्तरङ्गत्वमुच्यते, कथं तस्या राजसत्वं तामसत्वं चोच्यत इत्यत आह -- सत्त्वेति। प्राक्कर्मसंस्कारोपतं यादृशं बुद्धिसत्त्वं सात्त्विकं राजसं तामसं वा तदनुरूपैव सात्त्विक्यादिरूपा देवतादिपूजासु फलावश्यम्भावनिश्चयात्मिका श्रद्धापि भवति। तथायं पुरुषोऽपि श्रद्धामयः श्रद्धाप्रधानो यो यच्छ्रद्धो, यो यया श्रद्धयोपेतः स एव स इति सात्त्विक्या श्रद्धयोपेतः सात्त्विक एव, राजस्या राजसस्तामस्या तामस इति। एवं सति यदि तातकूपभक्तः पूर्वपुण्यवशात्तातं देववन्मन्यते, तर्हि तं सात्त्विकं पुण्डरीकमिव देवा अनुगृह्णन्ति नित्यकर्मत्यागनिमित्तमपि दोषमस्यापनुदन्ति। यदि त्वेनं मन्त्रादिना सिद्धं पूर्ववासनावशाद्यक्षादिरूपं मन्यते तदा तं राजसं राजसा यक्षा एवानुगृह्णन्ति। नास्य कामकारवतो नित्यकर्मत्यागजं दोषमपनेतुमर्हन्ति। नहि देवतापराधी यक्षैस्त्रातुं शक्यते। यदि त्वयं प्रेतः पिता मत्कुटुम्बं माबाधिष्टेति सर्वं धर्मं त्यक्त्वा एनमस्य प्रियं कूपं पूजयामीति मन्यते तदां तं पितरि प्रेतत्वबुद्धियोगाद्विपर्यस्तं तामसं प्रेता एवानुगृह्णन्ति क्षुद्रभोगैर्देवाश्च नरके पातयन्ति ॥३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यजन्ते सात्त्विका देवान् यक्षरक्षांसि राजसाः।  
-प्रेतान् भूतगणांश्चान्ये यजन्ते तामसा जनाः ॥ ४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/03_sattvAnurUpA_sarv/)
 
-They that are of the quality of goodness worship the gods; they that are of the quality of passion (worship) the Yakshas and the Rakshasas; other people that are of the quality of darkness worship departed spirits and hosts of Bhutas.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/03_sattvAnurUpA_sarv.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/03_sattvAnurUpA_sarv.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/03_sattvAnurUpA_sarv.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/03_sattvAnurUpA_sarv.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.4" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/04_yajante_sAttvikA.md">
 
-यजन्ते सात्त्विका देवान् यक्षरक्षांसि राजसाः।  
-प्रेतान् भूतगणांश्चान्ये यजन्ते तामसा जनाः ॥ ४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.4 …{Loading}…</h2></summary>
+
+यजन्ते सात्त्विका **देवान्**  
+**यक्ष-रक्षांसि** राजसाः।  
+**प्रेतान् भूत-गणांश्** चान्ये  
+यजन्ते तामसा जनाः॥17.4॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-सात्त्विक पुरुष देवोंको पूजते हैं,[१] राजस पुरुष यक्ष और राक्षसोंको[२] तथा अन्य जो तामस मनुष्य हैं, वे प्रेत और भूतगणोंको[३] पूजते हैं॥४॥
-
-[१]:अभिप्राय यह है कि देवताओंको पूजनेवाले मनुष्य सात्त्विक हैं—सात्त्विकी निष्ठावाले हैं। देवताओंसे यहाँ सूर्य, चन्द्र, अग्नि, वायु, इन्द्र, वरुण, यम, अश्विनीकुमार और विश्वेदेव आदि शास्त्रोक्त देव समझने चाहिये।'''यहाँ देवपूजनरूप क्रिया सात्त्विक होनेके कारण उसे करनेवालोंको सात्त्विक बतलाया है; परंतु पूर्ण सात्त्विक तो वही है, जो सात्त्विक क्रियाको निष्कामभावसे करता है।'''
-
-[२]:यक्षसे कुबेरादि और राक्षसोंसे राहु-केतु आदि समझना चाहिये।
-
-[३]:मरनेके बाद जो पापकर्मवश भूत-प्रेतादिके वायुप्रधान देहको प्राप्त होते हैं, वे भूत-प्रेत कहलाते हैं।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-कुत एतदेवं कल्प्यते यस्मात्सात्त्विकादयो देवादीनेव यजन्ते इत्याह -- यजन्त इति। यजन्ते पूजयन्ति ॥४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अशास्त्रविहितं घोरं तप्यन्ते ये तपो जनाः।  
-दम्भाहंकार-संयुक्ताः कामरागबलान्विताः ॥ ५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/04_yajante_sAttvikA/)
 
-अशास्त्रविहितं घोरं तप्यन्ते ये तपो जनाः।  
-दम्भाहंकारसंयुक्ताः कामरागबलान्विताः ॥ ५ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/04_yajante_sAttvikA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/04_yajante_sAttvikA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/04_yajante_sAttvikA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/04_yajante_sAttvikA.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.5" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/05_ashAstravihita~N_.md">
 
-जो मनुष्य शास्त्रविधिसे रहित केवल मनःकल्पित घोर तपको तपते हैं तथा दम्भ और अहंकारसे युक्त[४] एवं कामना, आसिक्त और बलके अभिमानसे भी युक्त हैं॥५॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.5 …{Loading}…</h2></summary>
 
-[४]:जिसमें नाना प्रकारके आडम्बरोंसे शरीर और इन्द्रियोंको कष्ट पहुँचाया जाता है और जिसका स्वरूप बड़ा भयानक होता है, इस प्रकारके शास्त्रविरुद्ध भयानक तप करनेवाले मनुष्योंमें श्रद्धा नहीं होती। वे लोगोंको ठगनेके लिये और उनपर रोब जमानेके लिये पाखण्ड रचते हैं तथा सदा अहंकारसे फूले रहते हैं। इसीसे उन्हें दम्भ और अहंकारसे युक्त कहा गया है।
+**अ-शास्त्र-विहितं** घोरं  
+**तप्यन्ते** ये तपो जनाः।  
+दम्भाहङ्कार-संयुक्ताः  
+काम-राग-बलान्विताः …॥17.5॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सात्त्विकानां दौर्लभ्यमभिप्रेत्याह -- अशास्त्रेति। शास्त्रं वेदादि तद्विरोधिना कौलिकाद्यागमेन विहितं घोरं स्वमांसहोमेन ब्राह्मणलोहितादिना वा देवतासन्तर्पणाद्यात्मकं ये जनास्तपस्तप्यन्ते तानासुरनिश्चयान्विद्धीति द्वयोः सम्बन्धः। दम्भो धर्मध्वजित्वम् । अहङ्कारः स्वस्मिन्पूज्यताबुद्धिः ताभ्यां संयुक्ताः। कामरागो विषयाभिलाषः। बलं साहसेनापि विषयसाधने उत्साहस्ताभ्यामन्विताः ॥५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_कर्षयन्तः शरीरस्थं भूतग्राममचेतसः_ ५_ ।_  
-मां चैवान्तःशरीरस्थं तान् विद्ध्यासुरनिश्चयान् ॥ ६ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Those people who practise severe ascetic austerities not ordained by the scriptures, are given up to hypocrisy and pride, and endued with desire of attachment, and violence,--those persons possessed of no discernment, torturing the groups of organs in (their) bodies and Me also seated within (those) bodies,--should be known to be of demoniac resolves. Food which is dear to all is of three kinds. Sacrifice, penance, and gifts are likewise (of three kinds).
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-_कर्षयन्तः शरीरस्थं भूतग्राममचेतसः_ ५_ ।_  
-मां चैवान्तःशरीरस्थं तान् विद्ध्यासुरनिश्चयान् ॥ ६ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो शरीररूपसे स्थित भूतसमुदायको और अन्तःकरणमें स्थित मुझ परमात्माको भी कृश करनेवाले हैं,[६] उन अज्ञानियोंको तू आसुरस्वभाववाले जान॥६॥  
-सम्बन्ध—त्रिविध स्वाभाविक श्रद्धावालोंके तथा घोर तप करनेवाले लोगोंके लक्षण बतलाकर अब भगवान् सात्त्विकका ग्रहण और राजस-तामसका त्याग करानेके उद्देश्यसे सात्त्विक-राजस-तामस आहार, यज्ञ, तप और दानके भेद सुननेके लिये अर्जुनको आज्ञा देते हैं—
-
-[६]:शरीरको क्षीण और दुर्बल करना तथा स्वयं अपने आत्माको या किसीके भी आत्माको दुःख पहुँचाना भूतसमुदायको और परमात्माको कृश करना है; क्योंकि सबके हृदयमें आत्मरूपसे परमात्मा ही स्थित हैं।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-कर्शयन्तः शरीरस्थं भूतग्राममचेतसः।  
-मां चैवान्तःशरीरस्थं तान्विद्ध्यासुरनिश्चयान् ॥६॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-कर्शयन्तः कृशं कुर्वन्तः। भूतग्रामं करणसमूहम्। अचेतसो मूढाः। मां चान्तःशरीरस्थं भोक्तृरूपेण शरीरान्तःस्थं मां परमेश्वरं वा भोग्यस्य शरीरस्य कृशीकरणेन मदाज्ञालङ्घनेन वा कृशीकुर्वन्तः तान्विद्ध्यासुरनिश्चयान् ॥६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आहारस्त्वपि सर्वस्य त्रिविधो भवति प्रियः।  
-यज्ञस्तपस्तथा दानं तेषां भेदमिमं शृणु ॥ ७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/05_ashAstravihita~N_/)
 
-Listen to their distinctions as follows.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/05_ashAstravihita~N_.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/05_ashAstravihita~N_.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/05_ashAstravihita~N_.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/05_ashAstravihita~N_.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.6" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/06_karShayantaH_shar.md">
 
-आहारस्त्वपि सर्वस्य त्रिविधो भवति प्रियः।  
-यज्ञस्तपस्तथा दानं तेषां भेदमिमं शृणु ॥ ७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.6 …{Loading}…</h2></summary>
+
+… **कर्षयन्तः** शरीर-स्थं  
+**भूत-ग्रामम्** अचेतसः।  
+मां चैवान्तःशरीरस्थं  
+तान् विद्ध्य् **आसुर-निश्चयान्**॥17.6॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-भोजन भी सबको अपनी-अपनी प्रकृतिके अनुसार तीन प्रकारका प्रिय होता है। वैसे ही यज्ञ, तप और दान भी तीन-तीन प्रकारके होते हैं।[७] उनके इस पृथक्-पृथक् भेदको तू मुझसे सुन॥७॥
-
-[७]:मनुष्य जैसा आहार करता है, वैसा ही उसका अन्तःकरण बनता है और अन्तःकरणके अनुरूप ही श्रद्धा भी होती है। आहार शुद्ध होगा तो उसके परिणामस्वरूप अन्तःकरण भी शुद्ध होगा—‘आहारशुद्धौ सत्त्वशुद्धिः’ (छान्दोग्य० ७।२६।२)। अन्तःकरणकी शुद्धिसे ही विचार, भाव, श्रद्धादि गुण और क्रियाएँ शुद्ध होंगी। अतएव इस प्रसंगमें आहारका विवेचन करके यह भाव दिखलाया गया है कि सात्त्विक, राजस और तामस आहारोंमें जो आहार जिसको प्रिय होता है, वह उसी गुणवाला होता है। इसी भावसे श्लोकमें ‘प्रिय’ शब्द देकर विशेष लक्ष्य कराया गया है। अतः आहारकी दृष्टिसे भी उसकी पहचान हो सकती है। यही बात यज्ञ, दान और तपके विषयमें भी समझ लेनी चाहिये।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अत्र सात्त्विकानां श्रद्धाराध्याहारयज्ञतपोदानानां परिग्रहार्थं राजसतामसानां वर्जनार्थं च तेषां प्रत्येकं त्रैविध्यं विधीयते। तत्रापि श्रद्धात्रैविध्यम् आराध्यत्रैविध्यं च प्रागेवोक्तम्। आहारादीनां त्रैविध्यं प्रतिज्ञापूर्वकमाह -- आहारस्त्विति। आह्रियत इत्याहारोऽन्नम्। अतः परं प्रायेण पदार्थः स्पष्टस्तथापि क्वचित्क्वचित्किञ्चित्किञ्चिद्व्याख्यायते ॥७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आयुः-सत्त्व–बलारोग्य-सुख-प्रीति-विवर्धनाः ।  
-_रस्याः_ १_ स्निग्धाः_ २_ स्थिरा_ ३_ हृद्या_ ४_ आहाराः_ ५_ सात्त्विकप्रियाः ॥ ८ ॥_
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/06_karShayantaH_shar/)
 
-Those kinds of food that increase life's period, energy, strength, health, well-being, and joy, which are savoury, oleaginous, nutritive, and agreeable, are liked by God.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/06_karShayantaH_shar.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/06_karShayantaH_shar.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/06_karShayantaH_shar.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/06_karShayantaH_shar.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.7" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md">
 
-आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः ।  
-_रस्याः_ १_ स्निग्धाः_ २_ स्थिरा_ ३_ हृद्या_ ४_ आहाराः_ ५_ सात्त्विकप्रियाः ॥ ८ ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.7 …{Loading}…</h2></summary>
+
+**आहारस्** त्व् अपि सर्वस्य  
+**त्रिविधो** भवति प्रियः।  
+**यज्ञस् तपस् तथा दानं**  
+तेषां भेदम् इमं श्रृणु॥17.7॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-आयु, बुद्धि, बल, आरोग्य, सुख और प्रीतिको बढ़ानेवाले[६] रसयुक्त, चिकने और स्थिर रहनेवाले तथा स्वभावसे ही मनको प्रिय—ऐसे आहार अर्थात् भोजन करनेके पदार्थ सात्त्विक पुरुषको प्रिय होते हैं॥८॥
-
-[६]:(१) आयुका अर्थ है उम्र या जीवन। जीवनकी अवधिका बढ़ जाना आयुका बढ़ना है।''' (२) सत्त्वका अर्थ है बुद्धि। बुद्धिका निर्मल, तीक्ष्ण एवं यथार्थ तथा सूक्ष्मदर्शिनी होना ही सत्त्वका बढ़ना है।'''''' (३) बलका अर्थ है सत्कार्यमें सफलता दिलानेवाली मानसिक और शारीरिक शक्ति। इस आन्तर एवं बाह्यशक्तिका बढ़ना ही बलका बढ़ना है।'''''' (४) मानसिक और शारीरिक रोगोंका नष्ट होना ही आरोग्यका बढ़ना है।'''''' (५) हृदयमें संतोष, सात्त्विक प्रसन्नता और पुष्टिका होना तथा मुखादि शरीरके अंगोंपर शुद्धभावजनित आनन्दके चिह्नोंका प्रकट होना सुख है; इनकी वृद्धि सुखका बढ़ना है।'''''' (६) चित्तवृत्तिका प्रेमभावसम्पन्न हो जाना और शरीरमें प्रीतिकर चिह्नोंका प्रकट होना ही प्रीतिका बढ़ना है।''''''  उपर्युक्त आयु, बुद्धि और बल आदिको बढ़ानेवाले जो दूध, घी, शाक, फल, चीनी, गेहूँ, जौ, चना, मूँग और चावल आदि सात्त्विक आहार हैं, उन सबको समझानेके लिये आहारका यह लक्षण किया गया है।'''
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-आयुर्जीवनम्। सत्त्वमुत्साहः। बलं शक्तिः। आरोग्यं रोगराहित्यम्। सुखं चित्तप्रसादः। प्रीतिरभिरुचिः। एतेषां विवर्धनाः वृद्धिकराः ते आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः। रस्याः रसोपेताः। स्निग्धाः स्नेहवन्तः। स्थिराः देहे रसांशेन चिरकालस्थायिनः। हृद्याः दृष्टमात्रा एव हृदयप्रियाः। आहाराः घृतक्षीरसितादयः सात्त्विकप्रियाः ॥८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-कट्‌वम्ललवणात्युष्णतीक्ष्ण-रूक्ष-विदाहिनः ।  
-आहारा राजसस्येष्टा दुःखशोकामयप्रदाः ॥ ९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva/)
 
-कट्‌वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः ।  
-आहारा राजसस्येष्टा दुःखशोकामयप्रदाः ॥ ९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.8" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/08_AyuHsattvabalArog.md">
 
-कड़वे, खट्टे, लवणयुक्त, बहुत गरम, तीखे, रूखे, दाह-कारक और दुःख, चिन्ता तथा रोगोंको उत्पन्न करनेवाले आहार अर्थात् भोजन करनेके पदार्थ[७] राजस पुरुषको प्रिय होते हैं॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.8 …{Loading}…</h2></summary>
 
-[७]:नीम, करेला आदि पदार्थ कड़वे हैं, इमली आदि खट्‌टे हैं, क्षार तथा विविध भाँतिके नमक नमकीन हैं, बहुत गरम-गरम वस्तुएँ अति उष्ण हैं, लाल मिर्च आदि तीखे हैं, भाड़में भूँजे हुए अन्नादि रूखे हैं और राई आदि पदार्थ दाहकारक हैं।'''उपर्युक्त पदार्थोंको खानेके समय गले आदिमें तकलीफका होना, जीभ, तालू आदिका जलना, दाँतोंका आम जाना, चबानेमें दिक्कत होना, आँखों और नाकोंमें पानी आ जाना, हिचकी आना आदि जो कष्ट होते हैं, उन्हें ‘दुःख’ कहते हैं। खानेके बाद जो पश्चात्ताप होता है, उसे ‘चिन्ता’ कहते हैं और खानेसे जो बीमारियाँ उत्पन्न होती हैं, उन्हें ‘रोग’ कहते हैं। इन कड़वे, खट्टे आदि पदार्थोंके खानेसे ये दुःख, चिन्ता और रोग उत्पन्न होते हैं। इसलिये इन्हें ‘दुःख, चिन्ता और रोगोंको उत्पन्न करनेवाले’ कहा है। अतएव इनका त्याग करना उचित है।'''
+आयुः-सत्त्व-बलारोग्य-  
+सुख-प्रीति-विवर्धनाः।  
+रस्याः स्निग्धाः स्थिरा हृद्या  
+**आहाराः सात्त्विक-प्रियाः**॥17.8॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-कट्विति। अतिशब्दः सर्वत्र सम्बध्यते। अतिकटु निम्बादि । अत्यम्लातिलवणात्युष्णाः प्रसिद्धाः। अतितीक्ष्णो मरीचादि । अतिरूक्षः स्नेहशून्यः कङ्गुकोद्रवादिः। अतिविदाही राजिकादिः। दुःखं तात्कालिकी पीडा। शोकः पश्चाद्भाविदौर्मनस्यम्। आमयो धातुवैषम्यापादनेन रोगस्तत्प्रदाः ॥९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_यातयामं_ ८_ गतरसं_ ९_ पूति_ १०_ पर्युषितं_ ११_ च यत्।_  
-_उच्छिष्टमपि_ १२_ चामेध्यं_ १३_ भोजनं तामसप्रियम् ॥ १० ॥_
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/08_AyuHsattvabalArog/)
 
-Those kinds of food which are bitter, sour, salted, over-hot, pungent, dry, and burning, and which produce pain, grief and disease, are desired by the passionate.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/08_AyuHsattvabalArog.md"></div>
 
-The food which is cold, without savour, stinking and corrupt, and which is even refuse, and filthy, is dear to men of darkness.
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/08_AyuHsattvabalArog.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/08_AyuHsattvabalArog.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/08_AyuHsattvabalArog.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.9" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/09_kaTvamlalavaNAtyu.md">
 
-_यातयामं_ ८_ गतरसं_ ९_ पूति_ १०_ पर्युषितं_ ११_ च यत्।_  
-_उच्छिष्टमपि_ १२_ चामेध्यं_ १३_ भोजनं तामसप्रियम् ॥ १० ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.9 …{Loading}…</h2></summary>
+
+कट्व्-अम्ल-लवणात्य्-उष्ण-  
+तीक्ष्ण-रूक्ष-विदाहिनः।  
+**आहारा राजसस्येष्टा**  
+**दुःख-शोकामय-प्रदाः**॥17.9॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो भोजन अधपका, रसरहित, दुर्गन्धयुक्त, बासी और उच्छिष्ट है तथा जो अपवित्र भी है, वह भोजन तामस पुरुषको प्रिय होता है॥१०॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-यातयामं प्रहरात्प्राक्कृतं शीतलतां गतमित्यर्थः। यातयामम् अर्धपक्वं निर्वीर्यस्य गतरसेनैवोक्तत्वादिति भाष्यम्। गतरसं रसविमुक्तम् । पूति दुर्गन्धि । पर्युषितं पक्वं सद्रात्र्यन्तरितम् । उच्छिष्टं भुक्तावशिष्टम् । अमेध्यं यज्ञानर्हम् । भोजनम् अन्नं तामसप्रियम् ॥१०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_अफलाकाङ्क्षिभिर्यज्ञो_ १ २_ विधिदृष्टो य इज्यते।_  
-_यष्टव्यमेवेति मनः समाधाय स सात्त्विकः_ ३_ ॥ ११ ॥_
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/09_kaTvamlalavaNAtyu/)
 
-That sacrifice is good which, being prescribed by the ordinance, is performed by persons, without any longing for the fruit (thereof) and the mind being determined (to it under the belief) that its performance is a duty.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/09_kaTvamlalavaNAtyu.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/09_kaTvamlalavaNAtyu.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/09_kaTvamlalavaNAtyu.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/09_kaTvamlalavaNAtyu.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.10" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/10_yAtayAma~N_gatara.md">
 
-_अफलाकाङ्क्षिभिर्यज्ञो_ १ २_ विधिदृष्टो य इज्यते।_  
-_यष्टव्यमेवेति मनः समाधाय स सात्त्विकः_ ३_ ॥ ११ ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.10 …{Loading}…</h2></summary>
+
+यात-यामं गत-रसं  
+पूति पर्युषितं च यत्।  
+उच्छिष्टम् अपि **चामेध्यं**  
+**भोजनं तामस-प्रियम्**॥17.10॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो शास्त्रविधिसे नियत, यज्ञ करना ही कर्तव्य है—इस प्रकार मनको समाधान करके, फल न चाहनेवाले पुरुषोंद्वारा किया जाता है, वह सात्त्विक है॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-यज्ञत्रैविध्यमाह -- अफलेति। विधिदृष्टः आवश्यकतया विहितः। यष्टव्यमेव न तु यज्ञाद्दृष्टमदृष्टं वा फलं प्राप्तव्यमिति मनः समाधाय समाहितं कृत्वा यो यज्ञ इज्यते स सात्त्विकः ॥११॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अभिसंधाय तु फलं दम्भार्थमपि चैव यत्।  
-इज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम् ॥ १२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/10_yAtayAma~N_gatara/)
 
-But that which is performed in expectation of fruit and even for the sake of ostentation, know that sacrifice, O chief of the sons of Bharata, to be of the quality of passion.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/10_yAtayAma~N_gatara.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/10_yAtayAma~N_gatara.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/10_yAtayAma~N_gatara.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/10_yAtayAma~N_gatara.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.11" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md">
 
-अभिसंधाय तु फलं दम्भार्थमपि चैव यत्।  
-इज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम् ॥ १२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.11 …{Loading}…</h2></summary>
+
+**अ-फलाकाङ्क्षिभिर् यज्ञो**  
+विधि-दृष्टो य इज्यते।  
+यष्टव्यम् एवेति मनः  
+समाधाय स **सात्त्विकः**॥17.11॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-परंतु हे अर्जुन! केवल दम्भाचरणके लिये अथवा फलको भी दृष्टिमें रखकर जो यज्ञ किया जाता है, उस यज्ञको तू राजस जान[४]॥१२॥
-
-[४]:जो यज्ञ किसी फलप्राप्तिके उद्देश्यसे किया गया है, वह शास्त्रविहित और श्रद्धापूर्वक किया हुआ होनेपर भी राजस है, एवं जो दम्भपूर्वक किया जाता है, वह भी राजस है; फिर जिसमें ये दोनों दोष हों, उसके ‘राजस’ होनेमें तो कहना ही क्या है?
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-राजसं यज्ञमाह -- अभिसन्धायेति। विधिहीनं शास्त्रोक्तविधिहीनम्। असृष्टं न दत्तमन्नं यस्मिन् तम् असृष्टान्नम् ॥१२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_विधिहीनमसृष्टान्नं_ ५_ मन्त्र-हीनमदक्षिणम्_ ६_ ।_  
-श्रद्धाविरहितं यज्ञं तामसं परिचक्षते ॥ १३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya/)
 
-That sacrifice which is against the ordinance, in which no food is dealt out, which is devoid of mantras (sacred verse), in which no fees are paid to the brahmanas assisting to it, and which is void of faith, is said to be of the quality of darkness.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.12" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md">
 
-_विधिहीनमसृष्टान्नं_ ५_ मन्त्रहीनमदक्षिणम्_ ६_ ।_  
-श्रद्धाविरहितं यज्ञं तामसं परिचक्षते ॥ १३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.12 …{Loading}…</h2></summary>
+
+अभिसंधाय तु फलं  
+दम्भार्थम् अपि चैव यत्।  
+इज्यते भरतश्रेष्ठ  
+तं **यज्ञं विद्धि राजसम्**॥17.12॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-शास्त्रविधिसे हीन, अन्नदानसे रहित, बिना मन्त्रोंके, बिना दक्षिणाके और बिना श्रद्धाके किये जानेवाले यज्ञको तामस यज्ञ कहते हैं॥१३॥  
-सम्बन्ध—इस प्रकार तीन तरहके यज्ञोंके लक्षण बतलाकर, अब तपके लक्षणोंका प्रकरण आरम्भ करते हुए चार श्लोकोंद्वारा सात्त्विक तपके लक्षण बतलाते हैं—
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-विधिहीनं शास्त्रोक्तविधिहीनम्। असृष्टं न दत्तमन्नं यस्मिन् तम् असृष्टान्नम् ॥१३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_देवद्विजगुरु-प्राज्ञ-पूजनं_ ७_ शौचमार्जवम् ।_  
-ब्रह्मचर्यमहिंसा च शारीरं तप उच्यते ॥ १४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/12_abhisandhAya_tu/)
 
-_देवद्विजगुरुप्राज्ञपूजनं_ ७_ शौचमार्जवम् ।_  
-ब्रह्मचर्यमहिंसा च शारीरं तप उच्यते ॥ १४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.13" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md">
 
-देवता, ब्राह्मण, गुरु और ज्ञानीजनोंका पूजन, पवित्रता,[८] सरलता,[१] ब्रह्मचर्य[२] और अहिंसा[३]—यह शरीरसम्बन्धी तप कहा जाता है[४]॥१४॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.13 …{Loading}…</h2></summary>
 
-[१]:यहाँ शरीरकी अकड़ और ऐंठ आदि वक्रताके त्यागका नाम ‘सरलता’ है।
+विधि-हीनम् असृष्टान्नं  
+**मन्त्रहीनम् अदक्षिणम्**।  
+**श्रद्धा-विरहितं** यज्ञं  
+**तामसं** परिचक्षते॥17.13॥+++(5)+++
 
-[२]:यहाँ ‘ब्रह्मचर्य’ शब्द शरीरसम्बन्धी सब प्रकारके मैथुनोंके त्याग और भलीभाँति वीर्य धारण करनेका बोधक है।
-
-[३]:शरीरद्वारा किसी भी प्राणीको किसी भी प्रकारसे कभी जरा भी कष्ट न पहुँचानेका नाम ही यहाँ ‘अहिंसा’ है।
-
-[४]:उपर्युक्त क्रियाओंमें शरीरकी प्रधानता है अर्थात् इनसे शरीरका विशेष सम्बन्ध है और ये इन्द्रियोंके सहित शरीरको उसके समस्त दोषोंका नाश करके पवित्र बना देनेवाली हैं, इसलिये इन सबको ‘शरीरसम्बन्धी तप’ कहते हैं।
-
-[८]:यहाँ ‘पवित्रता’ केवल शारीरिक शौचका वाचक है; क्योंकि वाणीकी शुद्धिका वर्णन अगले पंद्रहवें श्लोकमें और मनकी शुद्धिका वर्णन सोलहवें श्लोकमें अलग किया गया है। जल-मृतिकादिके द्वारा शरीरको स्वच्छ और पवित्र रखना एवं शरीरसम्बन्धी समस्त चेष्टाओंका उत्तम होना ही शरीरकी पवित्रता है (गीता १६।३)
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-देवाः विष्ण्वाद्याः। द्विजा ब्राह्मणाः। गुरवो मातृपित्राचार्यादयः। प्राज्ञाः ब्रह्मनिष्ठाः। तेषां पूजनम्। आर्जवमकौटिल्यम् ॥१४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्।_ ५  
-स्वाध्यायाभ्यसनं चैव वाङ्‌मयं तप उच्यते ॥ १५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA/)
 
-Reverence to the gods, regenerate ones, preceptors, and men of knowledge, purity, uprightness, the practices of a Brahmacharin, and abstention from injury, are said to constitute the penance of the body. The speech which causeth no agitation, which is true, which is agreeable and beneficial, and the diligent study of the Vedas, are said to be the penance of speech. Serenity of the mind, gentleness, taciturnity, self-restraint, and purity of the disposition,--these are said to be the penance of the mind. This three-fold penance performed with perfect faith, by men without desire of fruit, and with devotion, is said to be of the quality of goodness.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md"></div>
 
-That penance which is performed for the sake of (gaining) respect, honour, and reverence, with hypocrisy, (and) which is unstable and transient is said to be of the quality of passion. That penance which is performed under a deluded conviction, with torture of one's self, and for the destruction of another, is said to be of the quality of darkness.
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.14" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/14_devadvijaguruprAj.md">
 
-_अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्।_ ५  
-स्वाध्यायाभ्यसनं चैव वाङ्‌मयं तप उच्यते ॥ १५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.14 …{Loading}…</h2></summary>
+
+देव-द्विज-गुरु-प्राज्ञ-  
+**पूजनं शौचम्** आर्जवम्।  
+**ब्रह्मचर्यम् अहिंसा** च  
+**शारीरं तप** उच्यते॥17.14॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो उद्वेग न करनेवाला, प्रिय और हितकारक एवं यथार्थ भाषण है तथा जो वेद-शास्त्रोंके पठनका एवं परमेश्वरके नाम-जपका अभ्यास है, वही वाणीसम्बन्धी तप कहा जाता है॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-प्रियं च तत् हितं च प्रियहितम्। श्रवणकाले परिणामे च सुखदमित्यर्थः ॥१५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_मनःप्रसादः_ ६_ सौम्यत्वं_ ७_ मौनमात्मविनिग्रहः_ ८ ९_।_  
-_भाव-संशुद्धिर् इत्य् एतत्_ १०_ तपो मानसमुच्यते ॥ १६ ॥_
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/14_devadvijaguruprAj/)
 
-That gift which is given because it ought to be given, to one who cannot return any service for it, in a proper time, and to a proper person, is said to be of the quality of goodness.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/14_devadvijaguruprAj.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/14_devadvijaguruprAj.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/14_devadvijaguruprAj.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/14_devadvijaguruprAj.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.15" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/15_anudvegakaraM_vAk.md">
 
-_मनःप्रसादः_ ६_ सौम्यत्वं_ ७_ मौनमात्मविनिग्रहः_ ८ ९_।_  
-_भावसंशुद्धिरित्येतत्_ १०_ तपो मानसमुच्यते ॥ १६ ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.15 …{Loading}…</h2></summary>
+
+अनुद्वेगकरं वाक्यं  
+सत्यं प्रियहितं च यत्।  
+स्वाध्यायाभ्यसनं चैव  
+**वाङ्मयं तप** उच्यते॥17.15॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+</div>
 
-मनकी प्रसन्नता, शान्तभाव, भगवच्चिन्तन करनेका स्वभाव, मनका निग्रह और अन्तःकरणके भावोंकी भलीभाँति पवित्रता—इस प्रकार यह मनसम्बन्धी तप कहा जाता है॥१६॥
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/15_anudvegakaraM_vAk/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/15_anudvegakaraM_vAk.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/15_anudvegakaraM_vAk.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/15_anudvegakaraM_vAk.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/15_anudvegakaraM_vAk.md"></div>
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.16" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/16_manaHprasAdaH_sau.md">
 
-मनःप्रसादः रागद्वेषादिराहित्यम्। सौम्यत्वं परहितैषित्वम्। मौनं वाक्संयमः। आत्मविनिग्रहो मनोनिरोधः। भावशुद्धिः परैर्व्यवहारकाले मायाराहित्यम् । इति एवम्प्रकारम् अन्यद्दयादिकम् एतन्मानसं तप उच्यते ॥१६॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.16 …{Loading}…</h2></summary>
+
+**मनःप्रसादः** सौम्यत्वं  
+**मौनम्** आत्म-विनिग्रहः।  
+**भाव-संशुद्धिर्** इत्येतत्  
+**तपो मानसम्** उच्यते॥17.16॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/16_manaHprasAdaH_sau/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/16_manaHprasAdaH_sau.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/16_manaHprasAdaH_sau.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/16_manaHprasAdaH_sau.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/16_manaHprasAdaH_sau.md"></div>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - 17.17</summary>
 
 श्रद्धया परया तप्तं तपस्तत् त्रिविधं नरैः।  
-_अफलाकाङ्‌क्षिभिर्युक्तैः_ ११_ सात्त्विकं परिचक्षते ॥ १७ ॥_
+अफलाकाङ्‌क्षिभिर्युक्तैः सात्त्विकं परिचक्षते ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/17_shraddhayA_parayA/)
 
-That, however, which is given reluctantly, for return of services (past or expected), or even with an eye to fruit,--that gift is said to be of the quality of passion.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/17_shraddhayA_parayA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/17_shraddhayA_parayA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/17_shraddhayA_parayA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/17_shraddhayA_parayA.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.18" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/18_satkAramAnapUjArt.md">
 
-श्रद्धया परया तप्तं तपस्तत् त्रिविधं नरैः।  
-_अफलाकाङ्‌क्षिभिर्युक्तैः_ ११_ सात्त्विकं परिचक्षते ॥ १७ ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.18 …{Loading}…</h2></summary>
+
+**सत्कार-मान-पूजार्थं**  
+तपो दम्भेन चैव यत्।  
+क्रियते तद् इह प्रोक्तं  
+**राजसं** चलम् अध्रुवम्॥17.18॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-फलको न चाहनेवाले योगी पुरुषोंद्वारा परमश्रद्धासे किये हुए[१२] उस पूर्वोक्त तीन प्रकारके तपको सात्त्विक कहते हैं[१३]॥१७॥  
-सम्बन्ध—अब राजस तपके लक्षण बतलाये जाते हैं—
-
-[१२]:शास्त्रोंमें उपर्युक्त तपका जो कुछ भी महत्त्व, प्रभाव और स्वरूप बतलाया गया है, उसपर प्रत्यक्षसे भी बढ़कर सम्मानपूर्वक पूर्ण विश्वास होना ‘परम श्रद्धा’ है और ऐसी श्रद्धासे युक्त होकर बड़े-से-बड़े विघ्नों या कष्टोंकी कुछ भी परवा न करके सदा अविचलित रहते हुए अत्यन्त आदर और उत्साहपूर्वक उपर्युक्त तपका आचरण करते रहना ही उसे परम श्रद्धासे करना है।
-
-[१३]:अभिप्राय यह है कि शरीर, वाणी और मनसम्बन्धी उपर्युक्त तप ही सात्त्विक हो सकते हैं। साथ ही यह भी दिखलाया है कि यद्यपि ये तप स्वरूपसे तो सात्त्विक हैं; परंतु वे पूर्ण सात्त्विक तब होते हैं, जब इस श्लोकमें बतलाये हुए भावसे किये जाते हैं।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-श्रद्धया परया तप्तं तपस्तत्त्रिविधं नरैः।  
-अफलकाङ्क्षिभिर्युक्तैः सात्त्विकं परिचक्षते ॥१७॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-त्रिविधं कायिकवाचिकमानसभेदेन। युक्तैरवहितैः ॥१७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_सत्कारमानपूजार्थं तपो दम्भेन_ १_ चैव यत्।_  
-_क्रियते तदिह प्रोक्तं राजसं चलमध्रुवम्_ २_ ॥ १८ ॥_
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/18_satkAramAnapUjArt/)
 
-_सत्कारमानपूजार्थं तपो दम्भेन_ १_ चैव यत्।_  
-_क्रियते तदिह प्रोक्तं राजसं चलमध्रुवम्_ २_ ॥ १८ ॥_
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/18_satkAramAnapUjArt.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/18_satkAramAnapUjArt.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/18_satkAramAnapUjArt.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/18_satkAramAnapUjArt.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.19" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano.md">
 
-जो तप सत्कार, मान और पूजाके लिये तथा अन्य किसी स्वार्थके लिये भी[३] स्वभावसे या पाखण्डसे किया जाता है, वह अनिश्चित एवं क्षणिक फलवाला तप यहाँ राजस कहा गया है॥१८॥  
-सम्बन्ध—अब तामस तपके लक्षण बतलाते हैं, जो कि सर्वथा त्याज्य हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.19 …{Loading}…</h2></summary>
 
-[३]:तपकी प्रसिद्धिसे जो इस प्रकार जगत्‌में बड़ाई होती है कि यह मनुष्य बड़ा भारी तपस्वी है, इसकी बराबरी कौन कर सकता है, यह बड़ा श्रेष्ठ है आदि—उसका नाम ‘सत्कार’ है। किसीको तपस्वी समझकर उसका स्वागत करना, उसके सामने खड़े हो जाना, प्रणाम करना, मानपत्र देना या अन्य किसी क्रियासे उसका आदर करना ‘मान’ है, तथा उसकी आरती उतारना, पैर धोना, पत्र-पुष्पादि षोडशोपचारसे पूजा करना, उसकी आज्ञाका पालन करना—इन सबका नाम ‘पूजा’ है। इन सबके लिये जो लौकिक या शास्त्रीय तपका आचरण किया जाता है, वही सत्कार, मान और पूजाके लिये तप करना है। इसके सिवा अन्य किसी स्वार्थकी सिद्धिके लिये किया जानेवाला तप भी राजस है।
+मूढ-ग्राहेणात्मनो यत्  
+**पीडया** क्रियते तपः।  
+**परस्योत्सादनार्थं** वा  
+तत् **तामसम्** उदाहृतम्॥17.19॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सत्कारः लोके साधुरयमिति वाक्पूजा। मानोऽभ्युत्थानाभिवादनादिकायिकी पूजा। पूजा लाभादि। एतदर्थं दम्भेन च यत्तपः क्रियते तद्राजसम् । चलं विनाशि। अध्रुवमनिश्चितफलम् ॥१८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_मूढग्राहेणात्मनो_ ४_ यत् पीडया क्रियते तपः।_  
-परस्योत्सादनार्थं वा तत् तामसमुदाहृतम् ॥ १९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano/)
 
-_मूढग्राहेणात्मनो_ ४_ यत् पीडया क्रियते तपः।_  
-परस्योत्सादनार्थं वा तत् तामसमुदाहृतम् ॥ १९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.20" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/20_dAtavyamiti_yaddA.md">
 
-जो तप मूढतापूर्वक हठसे, मन, वाणी और शरीरकी पीड़ाके सहित अथवा दूसरेका अनिष्ट करनेके लिये किया जाता है, वह तप तामस कहा गया है[५]॥१९॥  
-सम्बन्ध—तीन प्रकारके तपोंका लक्षण करके अब दानके तीन प्रकारके लक्षण कहते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.20 …{Loading}…</h2></summary>
 
-[५]:जिस तपका वर्णन इसी अध्यायके पाँचवें और छठे श्लोकोंमें किया गया है, जो अशास्त्रीय, मनःकल्पित, घोर और स्वभावसे ही तामस है, जिसमें दम्भकी प्रेरणासे या अज्ञानसे पैरोंको पेड़की डालीमें बाँधकर सिर नीचा करके लटकना, लोहेके काँटोंपर बैठना तथा इसी प्रकारकी अन्यान्य घोर क्रियाएँ करके बुरी भावनासे अर्थात् दूसरोंकी सम्पत्तिका हरण करने, उसका नाश करने, उनके वंशका उच्छेद करने अथवा उनका किसी प्रकार कुछ भी अनिष्ट करनेके लिये जो अपने मन, वाणी और शरीरको ताप पहुँचाना है—उसे ‘तामस तप’ कहते हैं।
+दातव्यम् इति यद् **दानं**  
+दीयते **ऽनुपकारिणे**।  
+देशे काले च पात्रे च  
+तद् दानं **सात्त्विकं** स्मृतम्॥17.20॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-मूढग्राहेणाविवेककृतेन दुराग्रहेण। आत्मनः शरीरस्य उत्सादनार्थं विनाशार्थम् ॥१९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-दातव्यमिति यद् दानं दीयतेऽनुपकारिणे।  
-देशे काले च पात्रे च तद् दानं सात्त्विकं स्मृतम्॥२०॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/20_dAtavyamiti_yaddA/)
 
-In an unfit place and at an unfit time, the gift that is made to an unworthy object, without respect, and with contempt, is said to be of the quality of darkness.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/20_dAtavyamiti_yaddA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/20_dAtavyamiti_yaddA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/20_dAtavyamiti_yaddA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/20_dAtavyamiti_yaddA.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.21" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr.md">
 
-दातव्यमिति यद् दानं दीयतेऽनुपकारिणे।  
-देशे काले च पात्रे च तद् दानं सात्त्विकं स्मृतम्॥२०॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.21 …{Loading}…</h2></summary>
+
+यत् तु **प्रत्युपकारार्थं**  
+फलम् उद्दिश्य वा पुनः।  
+दीयते च **परिक्लिष्टं** तद्  
+दानं **राजसं** स्मृतम्॥17.21॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-दान देना ही कर्तव्य है[६]—ऐसे भावसे जो दान देश तथा काल[७] और पात्रके प्राप्त होनेपर[८] उपकार न करनेवालेके प्रति दिया जाता है, वह दान सात्त्विक कहा गया है[१]॥२०॥
-
-[१]:जिसका अपने ऊपर उपकार है, उसकी सेवा करना तथा यथासाध्य उसे सुख पहुँचानेका प्रयास करना तो मनुष्यका कर्तव्य ही है। उसे जो लोग दान समझते हैं, वे वस्तुतः उपकारीका तिरस्कार करते हैं और जो लोग उपकारीकी सेवा नहीं करना चाहते, वे तो कृतघ्नकी श्रेणीमें हैं; अतएव अपना उपकार करनेवालेकी तो सेवा करनी ही चाहिये।'''यहाँ अनुपकारीको दान देनेकी बात कहकर भगवान् यह भाव दिखलाते हैं कि दान देनेवाला दानके पात्रसे बदलेमें किसी प्रकारके जरा भी उपकार पानेकी इच्छा न रखे। जिससे किसी भी प्रकारका अपना स्वार्थका सम्बन्ध मनमें नहीं है, उस मनुष्यको जो दान दिया जाता है—वही सात्त्विक है। इससे वस्तुतः दाताकी स्वार्थबुद्धिका ही निषेध किया गया है।'''
-
-[६]:वर्ण, आश्रम, अवस्था और परिस्थितिके अनुसार शास्त्रविहित दान करना—अपने स्वत्वको यथाशक्ति दूसरोंके हितमें लगाना मनुष्यका परम कर्तव्य है। यदि वह ऐसा नहीं करता तो मनुष्यत्वसे गिरता है और भगवान्‌के कल्याणमय आदेशका अनादर करता है। अतः जो दान केवल इस कर्तव्य बुद्धिसे ही दिया जाता है, जिसमें इस लोक और परलोकके किसी भी फलकी जरा भी अपेक्षा नहीं होती—वही दान पूर्ण सात्त्विक है।
-
-[७]:जिस देश और जिस कालमें जिस वस्तुकी आवश्यकता हो, उस वस्तुके दानद्वारा सबको यथायोग्य सुख पहुँचानेके लिये वही योग्य देश और काल है। इसके अतिरिक्त कुरुक्षेत्र, हरिद्वार, मथुरा, काशी, प्रयाग, नैमिषारण्य आदि तीर्थस्थान और ग्रहण, पूर्णिमा, अमावस्या, संक्रान्ति, एकादशी आदि पुण्यकाल—जो दानके लिये शास्त्रोंमें प्रशस्त माने गये हैं, वे भी योग्य देश-काल हैं।
-
-[८]:जिसके पास जहाँ जिस समय जिस वस्तुका अभाव हो, वह वहीं और उसी समय उस वस्तुके दानका पात्र है। जैसे—भूखे, प्यासे, नंगे, दरिद्र, रोगी, आर्त, अनाथ और भयभीत प्राणी अन्न, जल, वस्त्र, निर्वाहयोग्य धन, औषध, आश्वासन, आश्रय और अभयदानके पात्र हैं। आर्त प्राणियोंकी पात्रतामें जाति, देश और कालका कोई बन्धन नहीं है। उनकी आतुरदशा ही पात्रताकी पहचान है। इनके सिवा जो श्रेष्ठ आचरणोंवाले विद्वान्, ब्राह्मण, उत्तम ब्रह्मचारी, वानप्रस्थ और संन्यासी तथा सेवाव्रती लोग हैं—जिनको जिस वस्तुका दान देना शास्त्रमें कर्तव्य बतलाया गया है—वे भी अपने-अपने अधिकारके अनुसार यथाशक्ति धन आदि सभी आवश्यक वस्तुओंके दानपात्र हैं।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-दातव्यमेवेति बुद्ध्या यद्दानं प्रदेयद्रव्यं दीयते न तु फलमुद्दिश्य दीयते। कस्मै अनुपकारिणे प्रत्युपकारासमर्थाय। देशे कुरुक्षेत्रादौ काले सङ्क्रान्त्यादौ यद्दीयते तत्सात्त्विकमिति सम्बन्धः। यच्च पात्रे दानं समर्पणं तदपि सात्त्विकमिति योजना। अत्र आद्यो दानशब्दः कर्मणि व्युत्पन्नः प्रदेयद्रव्यवाची कर्मभूतः। तत्संयोगात्सम्प्रदाने चतुर्थ्यपेक्षा। द्वितीयस्तु भावव्युत्पन्नस्त्यागमात्रवाची। तेन तत्र पात्रभूते पुंसि न चतुर्थ्यपेक्षा “कर्मणा यमभिप्रैति स सम्प्रदानम्” इति हि पारिभाषिक्याः सम्प्रदानसञ्ज्ञाया अत्र कर्मविभक्त्यभावेनाप्रवृत्तेः। तेन पात्रे इति चतुर्थ्यर्थे सप्तमीति वा , पातृशब्दस्य चतुर्थीयमिति वा कल्पनं व्यर्थमेव। दानशब्दस्यावृत्त्या च देशकालानुपकारित्वविशिष्टे दानमित्येका कोटिः। पात्रे दानमित्यपरा। उभयसमुच्चये तु महान्गुण इति भावः ॥२०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यत्तु प्रत्युपकारार्थं फलमुद्दिश्य वा पुनः।  
-दीयते च परिक्लिष्टं तद् दानं राजसं स्मृतम् ॥ २१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr/)
 
-यत्तु प्रत्युपकारार्थं फलमुद्दिश्य वा पुनः।  
-दीयते च परिक्लिष्टं तद् दानं राजसं स्मृतम् ॥ २१ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.22" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/22_adeshakAle.md">
 
-किंतु जो दान क्लेशपूर्वक[२] तथा प्रत्युपकारके प्रयोजनसे[३] अथवा फलको दृष्टिमें रखकर[४] फिर दिया जाता है, वह दान राजस कहा गया है॥२१॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.22 …{Loading}…</h2></summary>
 
-[२]:किसीके धरना देने, हठ करने या भय दिखलाने अथवा प्रतिष्ठित और प्रभावशाली पुरुषोंके कुछ दबाव डालनेपर बिना ही इच्छाके मनमें विषाद और दुःखका अनुभव करते हुए निरुपाय होकर जो दान दिया जाता है, वह क्लेशपूर्वक दान देना है।
+अ-देश-काले यद् दानम्  
+**अपात्रेभ्यश्** च दीयते।  
+**असत्-कृतम् अवज्ञातं**  
+तत् **तामसम्** उदाहृतम्॥17.22॥
 
-[३]:जो मनुष्य बराबर अपने काममें आता है या आगे चलकर जिससे अपना कोई छोटा या बड़ा काम निकालनेकी सम्भावना या आशा है, ऐसे व्यक्ति या संस्थाओंको दान देना प्रत्युपकारके प्रयोजनसे दान देना है।
-
-[४]:मान, बड़ाई, प्रतिष्ठा और स्वर्गादि इस लोक और परलोकके भोगोंकी प्राप्तिके लिये या रोग आदिकी निवृत्तिके लिये जो किसी वस्तुका दान किसी व्यक्ति या संस्थाको दिया जाता है, वह फलके उद्देश्यसे दान देना है।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-परिक्लिष्टं कथमेतावद्द्रव्यव्ययः कर्तव्य इत्याकुलतायुक्तं यथा स्यात्तथा दीयत इति क्रियाविशेषणम् ॥२१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अदेशकाले यद् दानमपात्रेभ्यश्च दीयते।  
-असत्कृतमवज्ञातं तत् तामसमुदाहृतम् ॥ २२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/22_adeshakAle/)
 
-OM, TAT, SAT, this is said to be the three-fold designation of Brahma.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/22_adeshakAle.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/22_adeshakAle.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/22_adeshakAle.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/22_adeshakAle.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.23" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/23_tatsaditi_nirdesh.md">
 
-अदेशकाले यद् दानमपात्रेभ्यश्च दीयते।  
-असत्कृतमवज्ञातं तत् तामसमुदाहृतम् ॥ २२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.23 …{Loading}…</h2></summary>
+
+**"ॐ तत् सद्"** इति निर्देशो  
+**ब्रह्मणस् त्रिविधः** स्मृतः।  
+ब्राह्मणास् तेन वेदाश् च  
+यज्ञाश् च विहिताः पुरा॥17.23॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो दान बिना सत्कारके[५] अथवा तिरस्कारपूर्वक[६] अयोग्य देश-कालमें[७] और कुपात्रके[८] प्रति दिया जाता है, वह दान तामस कहा गया है॥२२॥  
-सम्बन्ध—अब सात्त्विक यज्ञ, दान और तप उपादेय क्यों हैं; भगवान्‌से उनका क्या सम्बन्ध है तथा उन सात्त्विक यज्ञ, तप और दानोंमें जो अंग-वैगुण्य हो जाय, उसकी पूर्ति किस प्रकार होती है—यह सब बतलानेके लिये अगला प्रकरण आरम्भ किया जाता है—
-
-[५]:यथायोग्य अभिवादन, कुशल-प्रश्न, प्रियभाषण और आसन आदिद्वारा सम्मान न करके जो रूखाईसे दान दिया जाता है, वह बिना सत्कारके दिया जानेवाला दान है।
-
-[६]:पाँच बात सुनाकर, कड़वा बोलकर, धमकाकर, फिर न आनेकी कड़ी हिदायत देकर, दिल्लगी उड़ाकर अथवा अन्य किसी भी प्रकारसे वचन, शरीर या संकेतके द्वारा अपमानित करके जो दान दिया जाता है, वह तिरस्कारपूर्वक दिया जानेवाला दान है।
-
-[७]:जिस देश-कालमें दान देना आवश्यक नहीं है अथवा जहाँ दान देना शास्त्रमें निषेध किया है, वे देश और काल दानके लिये अयोग्य हैं।
-
-[८]:जिन मनुष्योंको दान देनेकी आवश्यकता नहीं है तथा जिनको दान देनेका शास्त्रमें निषेध है, वे धर्मध्वजी, पाखण्डी, कपटवेषधारी, हिंसा करनेवाले, दूसरोंकी निन्दा करनेवाले, दूसरोंकी जीविकाका छेदन करके अपने स्वार्थसाधनमें तत्पर, बनावटी विनय दिखानेवाले, मद्य-मांस आदि अभक्ष्य वस्तुओंको भक्षण करनेवाले, चोरी, व्यभिचार आदि नीच कर्म करनेवाले, ठग, जुआरी और नास्तिक आदि सभी दानके लिये अपात्र हैं।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-असत्कृतं प्रियभाषणपादप्रक्षालनादिपूजासत्कारस्तद्रहितम्। अवज्ञातं पात्रपरिभवयुक्तम्। दानं प्रदेयं हिरण्यादि ॥२२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-ॐ तत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः।  
-ब्राह्मणास्तेन वेदाश्च यज्ञाश्च विहिताः पुरा ॥ २३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/23_tatsaditi_nirdesh/)
 
-By that (Brahma), the Brahmanas and the Vedas, and the Sacrifices, were ordained of old.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/23_tatsaditi_nirdesh.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/23_tatsaditi_nirdesh.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/23_tatsaditi_nirdesh.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/23_tatsaditi_nirdesh.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.24" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/24_tasmAdomityudAhRt.md">
 
-ॐ तत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः।  
-ब्राह्मणास्तेन वेदाश्च यज्ञाश्च विहिताः पुरा ॥ २३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.24 …{Loading}…</h2></summary>
+
+तस्माद् **ओम्** इत्य् उदाहृत्य  
+यज्ञ-दान-तपः-क्रियाः।  
+प्रवर्तन्ते विधानोक्ताः  
+सततं ब्रह्म-वादिनाम्॥17.24॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-ॐ, तत्, सत्—ऐसे यह तीन प्रकारका सच्चिदानन्दघन ब्रह्मका नाम कहा है;[९] उसी ब्रह्मसे सृष्टिके आदिकालमें ब्राह्मण और वेद तथा यज्ञादि[१] रचे गये॥२३॥  
-सम्बन्ध—परमेश्वरके उपर्युक्त ॐ, तत् और सत्—इन तीन नामोंका यज्ञ, दान, तप आदिके साथ क्या सम्बन्ध है? ऐसी जिज्ञासा होनेपर कहते हैं—
-
-[१]:यहाँ ‘ब्राह्मण’ शब्द ब्राह्मण आदि समस्त प्रजाका, ‘वेद’ चारों वेदोंका, ‘यज्ञ’ शब्द यज्ञ, तप, दान आदि समस्त शास्त्रविहित कर्तव्यकर्मोंका वाचक है।
-
-[९]:जिस परमात्मासे समस्त कर्ता, कर्म और कर्म-विधिकी उत्पति हुई है, उस भगवान्‌के वाचक ‘ॐ’, ‘तत्’ और ‘सत्’—ये तीनों नाम हैं; अतः इनके उच्चारण आदिसे उन सबके अंगवैगुण्यकी पूर्ति हो जाती है। अतएव प्रत्येक कामके आरम्भमें परमेश्वरके नामोंका उच्चारण करना परम आवश्यक है।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-ओं तत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः।  
-ब्राह्मणास्तेन वेदाश्च यज्ञाश्च विहिताः पुरा ॥२३॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अदृष्टार्थानां यज्ञदानतपःप्रभृतीनां वैकल्यशङ्कायां साद्गुण्यसिद्ध्यर्थं प्रायश्चित्तमुपदिश्यते -- तत्सदिति। ओमिति तदिति सदिति च त्रिविधस्त्रिप्रकारोऽयं ब्रह्मणो निर्देशो नाम्नां पाठः। यथा सहस्रनाम्नां पाठे सहस्रं नामानि एवमस्मिन्नपि नामपाठे त्रीण्येव नामानीत्यर्थः। “ओमिति ब्रह्म” इति तैत्तिरीयके। “तदिति वा एतस्य महतो भूतस्य नाम भवति” इत्यैतरेयके। “सदेव सोम्येदमग्र आसीत्” इति छान्दोग्ये च एतेषां शब्दानां ब्रह्मनामत्वप्रसिद्धेः। तेन नामत्रयेण ब्राह्मणादयो विहिताः। पुरा सर्गादौ ब्राह्मणाः एतन्नामत्रयोच्चारणसामर्थ्येनैव विधात्रा विप्रादयो विहिताः। प्रकाशिता इत्यर्थः ॥२३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तस्मादोमित्युदाहृत्य यज्ञ-दानतपः-क्रियाः ।  
-प्रवर्तन्ते विधानोक्ताः सततं ब्रह्मवादिनाम् ॥ २४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/24_tasmAdomityudAhRt/)
 
-Therefore, uttering the syllable OM, the sacrifices, gifts, and penances, prescribed by the ordinance, of all utterers of Brahma begin.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/24_tasmAdomityudAhRt.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/24_tasmAdomityudAhRt.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/24_tasmAdomityudAhRt.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/24_tasmAdomityudAhRt.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.25" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/25_tadityanabhisandh.md">
 
-तस्मादोमित्युदाहृत्य यज्ञदानतपःक्रियाः ।  
-प्रवर्तन्ते विधानोक्ताः सततं ब्रह्मवादिनाम् ॥ २४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.25 …{Loading}…</h2></summary>
+
++++(प्रीयतां)+++ **तद्** इत्य् +++(उदाहृत्य)+++ - **अनभिसन्धाय**  
+**फलं** यज्ञ-तपः-क्रियाः।  
+दान-क्रियाश् च विविधाः  
+**क्रियन्ते** मोक्ष-काङ्क्षिभिः॥17.25॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इसलिये वेदमन्त्रोंका उच्चारण करनेवाले श्रेष्ठ पुरुषोंकी शास्त्रविधिसे नियत यज्ञ, दान और तपरूप क्रियाएँ सदा ‘ॐ’ इस परमात्माके नामको उच्चारण करके ही आरम्भ होती हैं[२]॥२४॥
-
-[२]:जिस परमेश्वरसे इन यज्ञादि कर्मोंकी उत्पत्ति हुई है, उसका नाम होनेके कारण ओंकारके उच्चारणसे समस्त कर्मोंका अंगवैगुण्य दूर हो जाता है तथा वे पवित्र और कल्याणप्रद हो जाते हैं। यह भगवान्‌के नामकी अपार महिमा है।'''इसीलिये वेदोक्त मन्त्रोंके उच्चारणपूर्वक यज्ञादि कर्म करनेके अधिकारी विद्वान् ब्राह्मण, क्षत्रिय और वैश्योंके यज्ञ, दान, तप आदि समस्त शास्त्रविहित शुभ कर्म सदा ओंकारके उच्चारणपूर्वक ही होते हैं।'''
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-यस्मादेतन्नामत्रयपूर्वकम् एतेषां विधानं सर्गादौ दृष्टं तस्मात्त्रिष्वेतेषु नामसु ओमित्येकमेव नाम उदाहृत्य ब्रह्मवादिनां वैदिकानां विधानोक्ताः वेदोक्ताः यज्ञादयः क्रियाः सततं प्रवर्तन्ते। तथा च श्रुतिः “ओमिति ब्रह्मा प्रसौति । ओमिति शास्त्राणि शंसन्ति । ओमित्यध्वर्युः प्रतिगरं प्रतिगृणाति । ओमिति सामानि गायन्ति” इति यज्ञे सर्वेषामृत्विजां क्रिया ओङ्कारपूर्विका इत्येतद्दर्शयति ॥२४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तदित्यनभिसंधाय फलं यज्ञतपःक्रियाः ।  
-दानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षिभिः ॥ २५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/25_tadityanabhisandh/)
 
-Uttering TAT, the various rites of sacrifice, penance, and gifts, without expectation of fruit, are performed by those that are desirous of deliverance. SAT is employed to denote existence and goodness.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/25_tadityanabhisandh.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/25_tadityanabhisandh.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/25_tadityanabhisandh.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/25_tadityanabhisandh.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.26" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/26_sadbhAve_sAdhubhA.md">
 
-तदित्यनभिसंधाय फलं यज्ञतपःक्रियाः ।  
-दानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षिभिः ॥ २५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.26 …{Loading}…</h2></summary>
+
+सद्-भावे साधु-भावे च  
+**सद्** इत्य् एतत् **प्रयुज्यते**।  
+प्रशस्ते कर्मणि तथा  
+सच्-छब्दः पार्थ युज्यते॥17.26॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-तत् अर्थात् ‘तत्’ नामसे कहे जानेवाले परमात्माका ही यह सब है—इस भावसे फलको न चाहकर नाना प्रकारकी यज्ञ, तपरूप क्रियाएँ तथा दानरूप क्रियाएँ कल्याणकी इच्छावाले पुरुषोंद्वारा की जाती हैं[३]॥२५॥
-
-[३]:जो विहित कर्म करनेवाले साधारण वेदवादी हैं, वे फलकी इच्छा या अहंता-ममताका त्याग नहीं करते; किंतु जो कल्याणकामी मनुष्य हैं, जिनको परमेश्वरकी प्राप्तिके सिवा अन्य किसी वस्तुकी आवश्यकता नहीं है, वे समस्त कर्म अहंता, ममता, आसक्ति और फल-कामनाका सर्वथा त्याग करके केवल परमेश्वरके ही लिये उनके आज्ञानुसार किया करते हैं।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ओमिति नाम्नः काम्याकाम्यकर्मसाधारण्येन यज्ञादौ विनियोगमुक्त्वा, तदिति नाम्नो निष्कामेषु मुमुक्षुकर्मसु विनियोगं दर्शयति -- तदिति। मोक्षकाङ्क्षिभिः फलमनभिसन्धाय विविधाः यज्ञतपःक्रियाः दानक्रियाश्च क्रियन्ते इति योजना। ननु फलं चेन्नाभिसन्धीयते तर्हि किमभिसन्धाय क्रियन्त इत्याकाङ्क्षायामाह -- तदिति। क्रियन्ते इति। सर्वाः क्रियास्तदिति ब्रह्मेति क्रियन्ते। यथा ब्रह्मवादिभिः ‘ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम्। ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना’ इत्युक्तदिशा सर्वाः ससाधनफलाः क्रियाः ब्रह्मैवेदं सर्वमितिबुद्ध्या क्रियन्ते तथा मुमुक्षुभिरपीत्यर्थः। यदेव हि मुक्तानां स्वाभाविकं शीलं तदेव मुमुक्षूणां शास्त्रेण विधीयत इति प्रसिद्धेः। फलमनभिसन्धायेति सान्निध्यात्तदितीत्यत्रापि सामर्थ्यादभिसन्धायेति लभ्यते। तेन फलमनभिसन्धाय तदित्यभिसन्धाय क्रियाः प्रवर्तन्त इत्यन्वयोऽपि सुलभ एव। तदिति ब्रह्माभिधानमुच्चार्येति भाष्येऽपि उदाहृत्येति पूर्वश्लोकोक्तक्रियानुवृत्त्या योजनमस्मदुक्ताभिप्रायेणैव व्याख्येयम् उच्चारणस्यापि ब्रह्मानुसन्धानार्थत्वादिति दिक् ॥२५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सद्भावे साधुभावे च सदित्येतत् प्रयुज्यते।  
-प्रशस्ते कर्मणि तथा सच्छब्दः पार्थ युज्यते ॥ २६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/26_sadbhAve_sAdhubhA/)
 
-Likewise, O son of Pritha, the word SAT is used in any auspicious act.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/26_sadbhAve_sAdhubhA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/26_sadbhAve_sAdhubhA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/26_sadbhAve_sAdhubhA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/26_sadbhAve_sAdhubhA.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.27" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/27_yajne_tapasi.md">
 
-सद्भावे साधुभावे च सदित्येतत् प्रयुज्यते।  
-प्रशस्ते कर्मणि तथा सच्छब्दः पार्थ युज्यते ॥ २६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.27 …{Loading}…</h2></summary>
+
+यज्ञे तपसि दाने च  
+स्थितिः **सद्** इति चोच्यते।  
+कर्म चैव तद्-अर्थीयं  
+**सद्** इत्य् एवाभिधीयते॥17.27॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-‘सत्’—इस प्रकार यह परमात्माका नाम सत्यभावमें[४] और श्रेष्ठभावमें[५] प्रयोग किया जाता है तथा हे पार्थ! उत्तम कर्ममें भी[६] ‘सत्’ शब्दका प्रयोग किया जाता है॥२६॥
-
-[४]:‘सद्भाव’ (सत्यभाव) नित्य भावका अर्थात् जिसका अस्तित्व सदा रहता है, उस अविनाशी तत्त्वका वाचक है और वही परमेश्वरका स्वरूप है। इसलिये उसे ‘सत्’ नामसे कहा जाता है।
-
-[५]:अन्तःकरणका जो शुद्ध और श्रेष्ठभाव है, उसका वाचक यहाँ ‘साधुभाव’ है। वह परमेश्वरकी प्राप्तिका हेतु है; इसलिये उसमें परमेश्वरके ‘सत्’ नामका प्रयोग किया जाता है अर्थात् उसे ‘सद्‌भाव’ कहा जाता है।
-
-[६]:जो शास्त्रविहित करनेयोग्य शुभ कर्म है, वह निष्कामभावसे किये जानेपर परमात्माकी प्राप्तिका हेतु है; इसलिये उसमें परमात्माके ‘सत्’ नामका प्रयोग किया जाता है अर्थात् उसे ‘सत् कर्म’ कहा जाता है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ओन्तच्छब्दयोर्विनियोगमुक्त्वा सच्छब्दस्य विनियोगमाह द्वाभ्याम् -- सद्भावे इति। सद्भावे अस्तित्वे, साधुभावे समीचीनत्वे सच्छब्दः सदिदं कर्मेति प्रशस्ते कर्मणि सत्सत्त्वं वेदोक्तत्वादस्त्येवेति सच्छब्दः प्रयुज्यते आस्तिकैः ॥२६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यज्ञे तपसि दाने च स्थितिः सदिति चोच्यते।  
-कर्म चैव तदर्थीयं सदित्येवाभिधीयते ॥ २७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/27_yajne_tapasi/)
 
-यज्ञे तपसि दाने च स्थितिः सदिति चोच्यते।  
-कर्म चैव तदर्थीयं सदित्येवाभिधीयते ॥ २७ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/27_yajne_tapasi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/27_yajne_tapasi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/27_yajne_tapasi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/27_yajne_tapasi.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 17.28" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/17_shraddhA-traya-vibhA/28_ashraddhayA_hutam.md">
 
-तथा यज्ञ, तप और दानमें जो स्थिति है, वह भी ‘सत्’ इस प्रकार कही जाती है[७] और उस परमात्माके लिये किया हुआ कर्म निश्चयपूर्वक सत्—ऐसे कहा जाता है[८]॥२७॥  
-सम्बन्ध—इस प्रकार श्रद्धापूर्वक किये हुए शास्त्र-विहित यज्ञ, तप, दान आदि कर्मोंका महत्त्व बतलाया गया; उसे सुनकर यह जिज्ञासा होती है कि जो शास्त्रविहित यज्ञादि कर्म बिना श्रद्धाके किये जाते हैं, उनका क्या फल होता है; इसपर भगवान् इस अध्यायका उपसंहार करते हुए कहते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 17.28 …{Loading}…</h2></summary>
 
-[७]:यज्ञ, तप और दानसे यहाँ सात्त्विक यज्ञ, तप और दानका निर्देश किया गया है तथा उनमें जो श्रद्धा और प्रेमपूर्वक आस्तिक बुद्धि है, जिसे निष्ठा भी कहते हैं, उसका वाचक यहाँ ‘स्थिति’ शब्द है; ऐसी स्थिति परमेश्वरकी प्राप्तिमें हेतु है, इसलिये वह ‘सत्’ है।
+**अश्रद्धया हुतं** दत्तं  
+तपस् तप्तं कृतं च यत्।  
+**असद्** इत्य् उच्यते पार्थ  
+न च तत् प्रेत्य नो इह +++(फलदम्)+++॥17.28॥
 
-[८]:जो कोई भी कर्म केवल भगवान्‌के आज्ञानुसार उन्हींके लिये किया जाता है, जिसमें कर्ताका जरा भी स्वार्थ नहीं रहता—ऐसा कर्म कर्ताके अन्तःकरणको शुद्ध बनाकर उसे परमेश्वरकी प्राप्ति करा देता है, इसलिये वह ‘सत्’ है।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-किञ्च यज्ञादौ स्थितिर्निष्ठा सदिति समीचीनेति उच्यते। तदर्थः सच्छब्दार्थो ब्रह्म तदर्थीयं तदर्थं कृतं तदर्थीयं परमेश्वरप्राप्त्यर्थं कृतं कर्म सदित्येव समीचीनमित्येवाभिधीयते लोके। तदेवम् असात्त्विकं विगुणं वा यज्ञादिकं श्रद्धापूर्वकं ब्रह्मणोऽभिधानत्रयोच्चारणेन सात्त्विकं सद्गुणं च सम्पादितं भवति ॥२७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_अश्रद्धया हुतं दत्तं तपस्तप्तं कृतं च यत्_ १_।_  
-असदित्युच्यते पार्थ न च तत् प्रेत्य नो इह॥२८॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/17_shraddhA-traya-vibhA/28_ashraddhayA_hutam/)
 
-Constancy in sacrifices, in penances and in gifts, is also called SAT, and an act, too, for the sake of That is called SAT. Whatever oblation is offered (to the fire), whatever is given away, whatever penance is performed, whatever is done, without faith, is, O son of Pritha, said to be the opposite of SAT; and that is nought both here and hereafter. '
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/28_ashraddhayA_hutam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/28_ashraddhayA_hutam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/28_ashraddhayA_hutam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/28_ashraddhayA_hutam.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-_अश्रद्धया हुतं दत्तं तपस्तप्तं कृतं च यत्_ १_।_  
-असदित्युच्यते पार्थ न च तत् प्रेत्य नो इह॥२८॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! बिना श्रद्धाके किया हुआ हवन, दिया हुआ दान एवं तपा हुआ तप और जो कुछ भी किया हुआ शुभ कर्म है—वह समस्त ‘असत्’—इस प्रकार कहा जाता है; इसलिये वह न तो इस लोकमें लाभदायक है और न मरनेके बाद ही[२]॥२८॥
-
-[२]:हवन, दान और तप तथा अन्यान्य शुभ कर्म श्रद्धापूर्वक किये जानेपर ही अन्तःकरणकी शुद्धिमें और इस लोक या परलोकके फल देनेमें समर्थ होते हैं। बिना श्रद्धाके किये हुए शुभ कर्म व्यर्थ हैं, इसीसे उनको ‘असत्’ और ‘वे इस लोक या परलोकमें कहीं भी लाभप्रद नहीं हैं’—ऐसा कहा है।
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 
@@ -966,12 +768,9 @@ _अश्रद्धया हुतं दत्तं तपस्तप्�
 
 इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्‌भगवद्‌गीतापर्वके अन्तर्गत ब्रह्मविद्या और योगशास्त्ररूप श्रीमद्‌भगवद्‌गीतोपनिषद्, श्रीकृष्णार्जुन-संवादमें श्रद्धात्रयविभागयोग नामक सत्रहवाँ अध्याय पूरा हुआ॥१७॥ भीष्मपर्वमें इकतालीसवाँ अध्याय पूरा हुआ॥४१॥
 </details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सर्वत्र श्रद्धैव साद्गुण्यहेतुरिति व्यतिरेकमुखेनाह -- अश्रद्धयेति। हुतं होमः। दत्तं दानम्। तपस्तप्तमनुष्ठितं कृतमश्रद्धया विहितं भगवन्नामस्मरणमपि यच्चान्यत्तत्सर्वमसत् अभावभूतमित्युच्यते। पार्थ? अतएव तत् प्रेत्य मृत्वा परलोके नोपयुज्यते। इहास्मिन् लोके वा नो नैवोपयुज्यते। तस्मात् श्रद्धैव सात्त्विकी मातेव सुखकामैः शरणीकरणीयेति भावः ॥२८॥
 </details>
-</details>
+
+<details><summary>गोरक्षपुर-टिप्पनी (परिशिष्टम्)</summary>
 
 [२]:जो श्रद्धा शास्त्रके श्रवण-पठनादिसे होती है, उसे ‘शास्त्रजा’ कहते हैं और जो पूर्वजन्मोंके तथा इस जन्मके कर्मोंके संस्कारानुसार स्वाभाविक होती है, वह ‘स्वभावजा’ कहलाती है।
 
@@ -1032,4 +831,4 @@ _अश्रद्धया हुतं दत्तं तपस्तप्�
 [४]:तपके वास्तविक लक्षणोंको न समझकर जिस किसी भी क्रियाको तप मानकर उसे करनेका जो हठ या दुराग्रह है, उसे ‘मूढग्राह’ कहते हैं।
 
 [१]:‘यत्’ पदसे यहाँ निषिद्ध कर्मोंका समाहार नहीं है; क्योंकि निषिद्ध कर्मोंके करनेमें श्रद्धाकी आवश्यकता नहीं है और उनका फल भी श्रद्धापर निर्भर नहीं है। उनको करते भी वे ही मनुष्य हैं, जिनकी शास्त्र, महापुरुष और ईश्वरमें पूर्ण श्रद्धा नहीं होती। जिनको विश्वास नहीं है, उनको भी पापकर्मोंका दुःखरूप फल अवश्य ही मिलता है। अतः यहाँ यज्ञ, दान और तपरूप शुभ क्रियाओंके साथ-साथ आया हुआ ‘यत् कृतम्’ पद उसी जातिकी क्रियाका वाचक है।
-
+</details>

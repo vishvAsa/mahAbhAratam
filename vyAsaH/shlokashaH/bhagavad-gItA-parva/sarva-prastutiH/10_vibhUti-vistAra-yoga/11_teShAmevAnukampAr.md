@@ -16,7 +16,7 @@ title = "11 तेषामेवानुकम्पार्थमहमज�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 तेषामेवानुकम्पार्थमहमज्ञानजं तमः।  
 नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता॥10.11॥
@@ -33,6 +33,7 @@ title = "11 तेषामेवानुकम्पार्थमहमज�
 ॥10.11॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥10.11॥ उक्त-बुद्धियोगोत्पत्ति-प्रतिबन्ध-निरसनं **तेषाम् एव** इति श्लोकेनोच्यत इत्य् अभिप्रायेणाह -- **किञ्चेति**।
@@ -45,6 +46,7 @@ title = "11 तेषामेवानुकम्पार्थमहमज�
 ज्ञान-विरोधि-प्राचीन-कर्म-रूपाज्ञानजं मद्-व्यतिरिक्त-विषय-प्रावण्य-रूपं पूर्वाभ्यस्तं **तमो नाशयामि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 To show favour to them alone, abiding in their mental activity, i.e., established as the object of thought in their mind, and manifesting the host of My auspicious attributes by the brillinat lamp called knowledge relating to Me, - I dispel the darkness incompatible with knowledge. This darkness is born of ignorance in the form of old Karma consisting of attachment to objects other than Myself, to which they were previously habituated.
@@ -89,6 +91,7 @@ To show favour to them alone, abiding in their mental activity, i.e., establishe
 **एवं सकलेतर-विसजातीयं भगवद्-असाधारणं शृण्वतां निरतिशयानन्द-जनकं कल्याण-गुण-गण-योगं तद्-ऐश्वर्य-विततिं च श्रुत्वा तद्-विस्तारं श्रोतुकामो ऽर्जुन उवाच --**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus having heard of the Lord as having a host of auspicious attributes, and of the extent of His sovereign glories which are unie and different from all others and which generate unsurpassed bliss in listeners, - Arjuna desired to listen to the details about them and said:
@@ -99,6 +102,12 @@ Thus having heard of the Lord as having a host of auspicious attributes, and of 
 <details><summary>Govindacharya</summary>
 
 'Solely, out of tender grace for them, Pārtha!, do I destroy their ignorance-born darkness, by the resplendent light of wisdom, filling the course of their thoughts.'
+
+Out of compassion alone for them, I am present in their mind-functions (or mind-workings) as their chief Object (i. e., subject-matter of their thoughts). And there do I make manifest to them My Blessed Attributes.
+
+The light is Myself in his thoughts,—the light of wisdom,—shining. The darkness is that begotten of ignorance,—darkness to which men are long inured. Ignorance is what is found in the shape of past Karma. This darkness is antagonistic to wisdom, and produces a desire for things other than Myself. And I do dispel it.
+
+Having heard thus, the character of Bhagavān (1) as in his vibhūti, or splendour of manifested Kosmic works, and (2) as in his yoga, or in relation to Blessed Attributes,—a character, unique and matchless,—a character productive of infinite bliss to hearers, Arjuna asked with the desire to know at greater length this two-fold character of Bhagavan:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -239,6 +248,11 @@ Sri ShankaraBhashya is also very nice here – He says ज्ञानदीप�
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Out of deep compassion for such devotees, I will (Bhagavaan Sri-Krishna) always shower My grace on them, by living in their minds as their sole object of love and will drive away the darkness born of ignorance (due to their previous Karma-s) from their minds, by the brilliant lamp of Knowledge (and make them continue their Bhakthi-Yoga filled with unconditional love for Me, the Parama-Purusha – Bhagavaan Sri-Krishna).
+</details>
 </details>
 
 </div>
@@ -251,159 +265,89 @@ Sloka
 ॥10.11॥ --,**तेषामेव** कथं नु नाम श्रेयः स्यात् इति **अनुकम्पार्थं** दयाहेतोः **अहम् अज्ञान-जम्** अविवेकतः जातं मिथ्या-प्रत्यय-लक्षणं मोहान्धकारं **तमः नाशयामि; आत्म-भावस्थः**  
 आत्मनः भावः अन्तःकरणाशयः तस्मिन्नेव स्थितः सन् **ज्ञान-दीपेन**  
 विवेक-प्रत्यय-रूपेण भक्ति-प्रसाद-स्नेहाभिषिक्तेन मद्-भावनाभिनिवेश-वातेरितेन ब्रह्म-चर्यादि-साधन-संस्कारवत् प्रज्ञा-वर्तिना विरक्तान्तःकरणाधारेण  
-विषय-व्यावृत्त-चित्तराग-द्वेषा-कलुषित-निवातापवरक-स्थेन नित्य-प्रवृत्तैकाग्र्य-ध्यान-जनित-सम्यग्-दर्शन**भास्वता** ज्ञान-दीपेनेत्य् अर्थः॥  
-यथोक्तां भगवतः विभूतिं योगं च श्रुत्वा अर्जन उवाच
---,**अर्जन उवाच --,**
-</details>
+विषय-व्यावृत्त-चित्तराग-द्वेषा-कलुषित-निवातापवरक-स्थेन नित्य-प्रवृत्तैकाग्र्य-ध्यान-जनित-सम्यग्-दर्शन**भास्वता** ज्ञान-दीपेनेत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.11॥ --,**तेषामेव** कथं नु नाम श्रेयः स्यात् इति **अनुकम्पार्थं** दयाहेतोः **अहम् अज्ञानजम्** अविवेकतः जातं मिथ्याप्रत्ययलक्षणं मोहान्धकारं **तमः नाशयामि; आत्मभावस्थः** आत्मनः भावः अन्तःकरणाशयः तस्मिन्नेव स्थितः सन् **ज्ञानदीपेन** विवेकप्रत्ययरूपेण भक्तिप्रसादस्नेहाभिषिक्तेन मद्भावनाभिनिवेशवातेरितेन ब्रह्मचर्यादिसाधनसंस्कारवत्प्रज्ञावर्तिना विरक्तान्तःकरणाधारेण विषयव्यावृत्तचित्तरागद्वेषाकलुषितनिवातापवरकस्थेन नित्यप्रवृत्तैकाग्र्यध्यानजनितसम्यग्दर्शन**भास्वता** ज्ञानदीपेनेत्यर्थः॥ यथोक्तां भगवतः विभूतिं योगं च श्रुत्वा अर्जन उवाच
---,**अर्जन उवाच --,**
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.11 Anukampartham, out of compassion; tesam eva, for them alone,
-anxious as to how they may have bliss; aham, I; atmabhavasthah, residing
-in their hearts-atmabhavah means the seat that is the heart; being
-seated there itself; nasayami, destroy; tamah, the darkness; ajnanajam,
-born of ignorance, originating from non-discrimination, the darkness of
-delusion known as false comprehension; jnana-dipena, with the lamp of
-Knowledge, in the form of discriminating comprehension; i.e. bhasvata,
-with the luminous lamp of Knowledge-fed by the oil of divine grace
-resulting from devotion, fanned by the wind of intensity of meditation
-on Me, having the wick of the intellect imbued with the impressions
-arising from such disciplines as celibacy etc., in the receptacle of the
-detached mind, placed in the windless shelter of the mind withdrawn from
-objects and untainted by likes and dislikes, and made luminous by full
-Illumination resulting from the practice of constant concentration and
-meditation. After hearing the above-described majesty and yoga of the
-Lord,
+10.11 Anukampartham, out of compassion; tesam eva, for them alone, anxious as to how they may have bliss; aham, I; atmabhavasthah, residing in their hearts-atmabhavah means the seat that is the heart; being seated there itself; nasayami, destroy; tamah, the darkness; ajnanajam, born of ignorance, originating from non-discrimination, the darkness of delusion known as false comprehension; jnana-dipena, with the lamp of Knowledge, in the form of discriminating comprehension; i.e. bhasvata, with the luminous lamp of Knowledge-fed by the oil of divine grace resulting from devotion, fanned by the wind of intensity of meditation on Me, having the wick of the intellect imbued with the impressions arising from such disciplines as celibacy etc., in the receptacle of the detached mind, placed in the windless shelter of the mind withdrawn from objects and untainted by likes and dislikes, and made luminous by full Illumination resulting from the practice of constant concentration and meditation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.11॥ आपकी प्राप्तिके कौनसे प्रतिबन्धके कारणका नाश करनेवाला बुद्धियोग
-आप उन भक्तोंको देते हैं और किसलिये देते हैं इस आकाङ्क्षापर कहते हैं --,
-उन ( मेरे भक्तों ) का किसी तरह भी कल्याण हो ऐसा अनुग्रह करनेके लिये ही
-मैं उनके आत्मभावमें स्थित हुआ अर्थात् आत्माका भाव जो अन्तःकरण है उसमें
-स्थित हुआ उनके अविवेकजन्य मिथ्या प्रतीतिरूप,मोहमय अन्धकारको प्रकाशमय
-विवेकबुद्धिरूप ज्ञानदीपकद्वारा नष्ट कर देता हूँ। अर्थात् जो भक्तिके
-प्रसादरूप घृतसे परिपूर्ण है और मेरे स्वरूपकी भावनाके अभिनिवेशरूप वायुकी
-सहायतासे प्रज्वलित हो रहा है; जिसमें ब्रह्मचर्य आदि साधनोंके संस्कारोंसे
-युक्त बुद्धिरूप बत्ती है; आसक्तिरहित अन्तःकरण जिसका आधार है; जो विषयोंसे
-हटे हुए और रागद्वेषरूप कालुष्यसे रहित हुए चित्तरूप वायुरहित अपवारकमें (
-ढकनेमें ) स्थित है और जो निरन्तर अभ्यास किये हुए एकाग्रतारूप ध्यानजनित;
-पूर्ण ज्ञानस्वरूप प्रकाशसे युक्त है; उस ज्ञानदीपकद्वारा ( मैं उनके मोहका
-नाश कर देता हूँ )।
+॥10.11॥ आपकी प्राप्तिके कौनसे प्रतिबन्धके कारणका नाश करनेवाला बुद्धियोग आप उन भक्तोंको देते हैं और किसलिये देते हैं इस आकाङ्क्षापर कहते हैं --, उन ( मेरे भक्तों ) का किसी तरह भी कल्याण हो ऐसा अनुग्रह करनेके लिये ही मैं उनके आत्मभावमें स्थित हुआ अर्थात् आत्माका भाव जो अन्तःकरण है उसमें स्थित हुआ उनके अविवेकजन्य मिथ्या प्रतीतिरूप,मोहमय अन्धकारको प्रकाशमय विवेकबुद्धिरूप ज्ञानदीपकद्वारा नष्ट कर देता हूँ। अर्थात् जो भक्तिके प्रसादरूप घृतसे परिपूर्ण है और मेरे स्वरूपकी भावनाके अभिनिवेशरूप वायुकी सहायतासे प्रज्वलित हो रहा है; जिसमें ब्रह्मचर्य आदि साधनोंके संस्कारोंसे युक्त बुद्धिरूप बत्ती है; आसक्तिरहित अन्तःकरण जिसका आधार है; जो विषयोंसे हटे हुए और रागद्वेषरूप कालुष्यसे रहित हुए चित्तरूप वायुरहित अपवारकमें ( ढकनेमें ) स्थित है और जो निरन्तर अभ्यास किये हुए एकाग्रतारूप ध्यानजनित; पूर्ण ज्ञानस्वरूप प्रकाशसे युक्त है; उस ज्ञानदीपकद्वारा ( मैं उनके मोहका नाश कर देता हूँ )।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.11॥ भगवत्-प्राप्तेर् बुद्धि-साध्यत्वे सत्य् अनित्यत्वापत्तेस्त्वमापे
-भक्तेभ्यो बुद्धि-योगं ददासीत्य-युक्तम् इति शङ्कते -- **किम्-अर्थम् इति।** तेषां
-बुद्धि-योगं किमर्थं ददासीति संबन्धः।  
-भगवत्-प्राप्ति-प्रतिबन्धक-नाशको
-बुद्धि-योगस् तेन नास्ति तत्-प्राप्तेरनित्यत्वमित्याशङ्क्याह -- **कस्येति।**
-भक्तानां तत्-प्राप्ति-प्रतिबन्धकं विविच्य दर्शयति --
-**इत्य् आकाङ्क्षायाम् इति।** अविवेको नामाज्ञानं ततो जातं मिथ्याज्ञानं
-तद् उभयम् एकीकृत्य तमो विवक्ष्यते।  
-न च तन्-नाशकत्वं जडस्य
-कस्यचित् तद् अन्तर्भूतस्य युक्तं तेनाहं नाशयामीत्युक्तम्।  
-केवल-चैतन्यस्य
-जड-बुद्धि-वृत्तेरिवाज्ञानाद्यनाशकत्वम् आशङ्क्य विशिनष्टि -- **आत्मेति।**
-तस्याशयस् तन्-निष्ठो वृत्ति-विशेषः।
-वाक्योत्थ-बुद्धिवृत्त्यभिव्यक्तश्चिद्-आत्मा
-सहाय-सामर्थ्याद् अज्ञानादि-निवृत्ति-हेतुर् इत्यर्थः।
-बुद्धीद्ध-बोधस्याज्ञानादि-निवर्तकत्वम् उक्त्वा
-बोधेद्ध-बुद्धेस् तन्-निवर्तकत्वम् इति पक्षान्तरम् आह -- **ज्ञानेति।**
-देहाद्य्-अव्यक्तान्तानात्म-वर्गातिरिक्तवस्तु-गोचरत्वम् आह -- **विवेकेति।**
-भगवति सदा विहितया भक्त्या तस्य प्रसादो ऽनुग्रहः स एव
-स्नेहस्तेनासेचनद्वाराऽस्योत्पत्तिम् आह -- **भक्तीति।** मय्येव
-भावनायामभिनिवेशो वातस् तेन प्रेरितो ऽयं जायते;  
-नहि वात-प्रेरणम् अन्तरणादौ
-दीपस्योत्पत्तिर् इत्याह -- **मद्-भावनेति।** ब्रह्मचर्यम् अष्टाङ्गमादि-शब्देन
-शमादि-ग्रहः।  
-तेन हेतुनाहित-संस्कारवती या प्रज्ञा तथा-विध-वर्ति-निष्ठश् चायं
-नहि वर्त्य्-अतिरेकेण दीपो निर्वर्त्यते तदा -- **ब्रह्मचर्येति।** न
-चाधाराद् ऋते दीपस्योत्पत्तिर् अदृष्टत्वाद् इत्याह -- **विरक्तेति।**
-यद् विषयेभ्यो व्यावृत्तं चित्तं रागाद्यकलुषितं  
-तद् एव निवातमपवारकं तत्र
-स्थितत्वम् अस्य दर्शयति -- **विषयेति।** भास्वतेति विशेषणं विशदयति --
-**नित्येति।** सदातनं चित्तैकाग्र्यं तत्-पूर्वकं ध्यानं तेन जनितं
-सम्यग्-दर्शनं फलं तद् एव भास् तद्वता तत्पर्यन्तेनेत्य् अर्थः।  
-तेनाज्ञाने
-सकार्ये निवृत्ते भगवद्-भावः स्वयम् एव प्रकाशीभवतीति मत्वा व्याख्यातम् एव
-पदम् अनुवदति -- **ज्ञानेति।**
+॥10.11॥ भगवत्-प्राप्तेर् बुद्धि-साध्यत्वे सत्य् अनित्यत्वापत्तेस्त्वमापे भक्तेभ्यो बुद्धि-योगं ददासीत्य-युक्तम् इति शङ्कते -- **किम्-अर्थम् इति।** तेषां बुद्धि-योगं किमर्थं ददासीति संबन्धः। भगवत्-प्राप्ति-प्रतिबन्धक-नाशको बुद्धि-योगस् तेन नास्ति तत्-प्राप्तेरनित्यत्वमित्याशङ्क्याह -- **कस्येति।** भक्तानां तत्-प्राप्ति-प्रतिबन्धकं विविच्य दर्शयति -- **इत्य् आकाङ्क्षायाम् इति।** अविवेको नामाज्ञानं ततो जातं मिथ्याज्ञानं तद् उभयम् एकीकृत्य तमो विवक्ष्यते। न च तन्-नाशकत्वं जडस्य कस्यचित् तद् अन्तर्भूतस्य युक्तं तेनाहं नाशयामीत्युक्तम्। केवल-चैतन्यस्य जड-बुद्धि-वृत्तेरिवाज्ञानाद्यनाशकत्वम् आशङ्क्य विशिनष्टि -- **आत्मेति।** तस्याशयस् तन्-निष्ठो वृत्ति-विशेषः। वाक्योत्थ-बुद्धिवृत्त्यभिव्यक्तश्चिद्-आत्मा सहाय-सामर्थ्याद् अज्ञानादि-निवृत्ति-हेतुर् इत्यर्थः। बुद्धीद्ध-बोधस्याज्ञानादि-निवर्तकत्वम् उक्त्वा बोधेद्ध-बुद्धेस् तन्-निवर्तकत्वम् इति पक्षान्तरम् आह -- **ज्ञानेति।** देहाद्य्-अव्यक्तान्तानात्म-वर्गातिरिक्तवस्तु-गोचरत्वम् आह -- **विवेकेति।** भगवति सदा विहितया भक्त्या तस्य प्रसादो ऽनुग्रहः स एव स्नेहस्तेनासेचनद्वाराऽस्योत्पत्तिम् आह -- **भक्तीति।** मय्येव भावनायामभिनिवेशो वातस् तेन प्रेरितो ऽयं जायते;  
+नहि वात-प्रेरणम् अन्तरणादौ दीपस्योत्पत्तिर् इत्याह -- **मद्-भावनेति।** ब्रह्मचर्यम् अष्टाङ्गमादि-शब्देन शमादि-ग्रहः। तेन हेतुनाहित-संस्कारवती या प्रज्ञा तथा-विध-वर्ति-निष्ठश् चायं नहि वर्त्य्-अतिरेकेण दीपो निर्वर्त्यते तदा -- **ब्रह्मचर्येति।** न चाधाराद् ऋते दीपस्योत्पत्तिर् अदृष्टत्वाद् इत्याह -- **विरक्तेति।** यद् विषयेभ्यो व्यावृत्तं चित्तं रागाद्यकलुषितं  
+तद् एव निवातमपवारकं तत्र स्थितत्वम् अस्य दर्शयति -- **विषयेति।** भास्वतेति विशेषणं विशदयति -- **नित्येति।** सदातनं चित्तैकाग्र्यं तत्-पूर्वकं ध्यानं तेन जनितं सम्यग्-दर्शनं फलं तद् एव भास् तद्वता तत्पर्यन्तेनेत्य् अर्थः। तेनाज्ञाने सकार्ये निवृत्ते भगवद्-भावः स्वयम् एव प्रकाशीभवतीति मत्वा व्याख्यातम् एव पदम् अनुवदति -- **ज्ञानेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवर्गळुक्कु ऎव्वाऱु च्रेयस् (नऩ्मै) उण्डागुमो अव्वाऱु करुणैयिऩाल्, अविवेगत्तिऩाल् उण्डाऩ मित्तिया ञाऩरूब मोहान्दगारमागिय तमस्सै, ऎप्पॊऴुदुम् अवर्गळि टत्तिल् उळ्ळ आत्मबावऩैयिऩाल् अवर्गळिऩ् अन्दक्कर णत्तिल् इरुन्दुगॊण्डु विवेगबुत्ति रूब ञाऩम् ऎऩ्ऩुम् विळक्किऩाल् नाऩ् नासम् सॆय्गिऱेऩ्।
+
+पक्तियिऩाल् उण्डाऩ अऩुक्किरहम् ऎऩ्ऱऎण्णैयिऩाल् निरप्पप्पट्टदु। ऎऩ्ऩुडैय पावऩैयागवे इरुक्कुम् अबिऩिवे सम्(विडामुयऱ्सि) ऎऩ्ऩुम् काऱ्ऱिऩाल् ऎरिन्दु कॊण्डिरुक्किऱदु। पिरह्मच्चर्यम् मुदलिय सादऩङ्गळाल् उण्डाऩ संस्कारत्तुडऩ् कूडिय पुत्तिरूब पक्ति। असक्ति(विरक्ति) उडैय अन्दक्करणत्तिऩुडैय आदरविऩाल् विषयङ्गळिल् विरुप्पमऱ्ऱु, रागत्तुवेषङ्ग ळिऩाल् कलङ्गप्पडाद सित्तम् ऎऩ्ऩुम् काऱ्ऱु अऱ्ऱु, मेलुम् इडैविडामल् ऎप्पॊऴुदुम् अप्पियासम् सॆय्। एगाक्किर त्याऩत् ताल् उण्डाऩ सम्यक्तर्सऩम् (यदार्त्त ञाऩम्) ऎऩ्ऩुम् ऒळि उडैयदु ञाऩदीबम् (ञाऩ विळक्कु) ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+यथोक्तां भगवतः विभूतिं योगं च श्रुत्वा अर्जन उवाच --,**अर्जन उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+After hearing the above-described majesty and yoga of the Lord,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु कूऱप्पट्ट पगवाऩुडैय विबूदियैयुम् योगत्तैयुम् केट्टु अर्जुऩऩ् कूऱिऩाऩ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥10.11॥ किं च तेषां भक्तानाम् उपर्य् अनुकम्पार्थं  
-न स्व-प्रयोजन-सिद्ध्य्-अर्थं
-राजवत्।  
-बुद्धि-योग-प्रदानेनाज्ञान-जमविवेकाद् उत्थितं मिथ्या-प्रत्यय-लक्षणं
-मोहान्धकारं तमो-नामकं सर्वानर्थ-निदान-मूलाज्ञान-नाशेन नाशयामि।  
-आत्म-भावस्थ
-आत्मनो भावो ऽन्तःकरण-गृहं तत्स्थः।  
+न स्व-प्रयोजन-सिद्ध्य्-अर्थं राजवत्।  
+बुद्धि-योग-प्रदानेनाज्ञान-जमविवेकाद् उत्थितं मिथ्या-प्रत्यय-लक्षणं मोहान्धकारं तमो-नामकं सर्वानर्थ-निदान-मूलाज्ञान-नाशेन नाशयामि।  
+आत्म-भावस्थ आत्मनो भावो ऽन्तःकरण-गृहं तत्स्थः।  
 ज्ञान-रूपेण दीपेन।  
 भास्वता प्रबलेन।  
-अयं
-भावः -- तत्त्वम् असीति वाक्य-जा ब्रह्माकारान्तःकरण-वृत्तिः स्वोत्पत्तये
-श्रवणम् अनन-ध्यानानि शमादीनि कर्माणि चापेक्षते।  
-यथा दीपः स्वोत्पत्तये
-तैल-वर्त्यग्न्यादीन्।  
-उत्पन्ना तु तमो-नाशेन स्व-विषय-प्रकाशनार्थं
-प्रत्ययावृत्ति-लक्षणं प्रसंख्यानं च कर्मभिर् उपकारं वा नापेक्षते।  
-नहि
-ज्ञाते घटे तद् आकार-प्रत्ययावृत्तिर् वा कर्मापेक्षा वा
-तज्-ज्ञानदार्ढ्यायापेक्षते।  
-प्रमाण-व्याप्ति-मात्र-सापेक्षत्वात् ज्ञानस्य।
-तस्माद्ये उत्पन्न-ज्ञानानाम् अपि प्रसंख्यानापेक्षां कर्मभिर् उपकारापेक्षां च
-वदन्ति ते बलाद् एव मोक्षस्य कृतकतामनित्यतां च प्रार्थयन्त इति दिक्।
+अयं भावः -- तत्त्वम् असीति वाक्य-जा ब्रह्माकारान्तःकरण-वृत्तिः स्वोत्पत्तये श्रवणम् अनन-ध्यानानि शमादीनि कर्माणि चापेक्षते।  
+यथा दीपः स्वोत्पत्तये तैल-वर्त्यग्न्यादीन्।  
+उत्पन्ना तु तमो-नाशेन स्व-विषय-प्रकाशनार्थं प्रत्ययावृत्ति-लक्षणं प्रसंख्यानं च कर्मभिर् उपकारं वा नापेक्षते।  
+नहि ज्ञाते घटे तद् आकार-प्रत्ययावृत्तिर् वा कर्मापेक्षा वा तज्-ज्ञानदार्ढ्यायापेक्षते।  
+प्रमाण-व्याप्ति-मात्र-सापेक्षत्वात् ज्ञानस्य। तस्माद्ये उत्पन्न-ज्ञानानाम् अपि प्रसंख्यानापेक्षां कर्मभिर् उपकारापेक्षां च वदन्ति ते बलाद् एव मोक्षस्य कृतकतामनित्यतां च प्रार्थयन्त इति दिक्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥10.11॥ मत्-प्राप्ति-बन्धक-नाशकं बुद्धि-योगं ददामीत्याशयेनाह।  
-तेषामेव
-मच्-चित्तत्वादि-प्रकारैर् भजताम् अनुकम्पार्थ दया-हेतोर् अहम् अज्ञान-जं
-मूलाज्ञानाज् जातं मिथ्या-प्रत्यय-लक्षणं तमो मोहा-बन्धकारं ज्ञान-दीपेन
-नाशयामि।  
-अचेतनस्य नाशकत्वासंभवादहमित्य् उक्तं
-निखिल-भ्रामधिष्ठानत्वेनाखिल-भासकल्य  
-केवल-चैतन्यस्यापि तद् असंभवात्।
-आत्मभावस्थो ज्ञान-दीपेन भास्वतेत्युक्तं।  
-आत्मनो
-भावो ऽन्तःकरणाशयस्तस्मिन्नवस्थितः
-तत्त्वम् अस्यादि-महा-वाक्योत्यान्तःकरण-वृत्त्य्-अभिव्यक्तः सन् तेनैव
-वृत्ति-ज्ञान-दीपेन भक्त्यादिना भास्वता देदीप्यमानेन समूलाज्ञानं
-मत्-प्राप्ति-प्रतिबन्धकं मिथ्याप्रत्यवलक्षणं तमो नाशयामीत्यर्थः।
+तेषामेव मच्-चित्तत्वादि-प्रकारैर् भजताम् अनुकम्पार्थ दया-हेतोर् अहम् अज्ञान-जं मूलाज्ञानाज् जातं मिथ्या-प्रत्यय-लक्षणं तमो मोहा-बन्धकारं ज्ञान-दीपेन नाशयामि।  
+अचेतनस्य नाशकत्वासंभवादहमित्य् उक्तं निखिल-भ्रामधिष्ठानत्वेनाखिल-भासकल्य  
+केवल-चैतन्यस्यापि तद् असंभवात्। आत्मभावस्थो ज्ञान-दीपेन भास्वतेत्युक्तं।  
+आत्मनो भावो ऽन्तःकरणाशयस्तस्मिन्नवस्थितः तत्त्वम् अस्यादि-महा-वाक्योत्यान्तःकरण-वृत्त्य्-अभिव्यक्तः सन् तेनैव वृत्ति-ज्ञान-दीपेन भक्त्यादिना भास्वता देदीप्यमानेन समूलाज्ञानं मत्-प्राप्ति-प्रतिबन्धकं मिथ्याप्रत्यवलक्षणं तमो नाशयामीत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.11॥ दीयमानस्य बुद्धि-योगस्यात्म-प्राप्तौ फले मध्य-वर्तिनं व्यापारमाह
--- तेषामेव कथं श्रेयः स्याद् इत्य् अनुग्रहार्थं आत्म-भावस्थ
-आत्माकारान्तःकरण-वृत्तौ विषयत्वेन स्थितो ऽहं
-स्व-प्रकाश-चैतन्यानन्दाद् वय-लक्षण आत्मा  
-तेनैव मद्-विषयान्तःकरण-परिणाम-रूपेण
-ज्ञान-दीपेन दीप-सदृशेन ज्ञानेन भास्वता
-चिद्-आभास-युक्तेनाप्रतिबद्धेनाज्ञान–जमज्ञानोपादानकं तमो मिथ्या-प्रत्यय-लक्षणं
-स्व-विषयावरणमन्धकारं तद् उपादाना ऽज्ञान-नाशेन नाशयामि।
-सर्व-भ्रमोपादानस्याज्ञानस्य,ज्ञान-निवर्त्यत्वाद् उपादान-नाश-निवर्त्यत्वाच्चोपादेयस्य।
-यथा दीपेनान्धकारे निवर्तनीये दीपोत्पत्तिम् अन्तरेण न कर्मणो ऽभ्यासस्य
-वापेक्षा विद्यमानस्यैव च वस्तुनो ऽभिव्यक्तिस्ततो नानुत्पन्नस्य
-कस्यचिद् उत्पत्तिस् तथा ज्ञानेनाज्ञाने निवर्तनीये न
-ज्ञानोत्पत्तिमन्तरेणान्यस्य कर्मणो ऽभ्यासस्य वापेक्षा विद्यमानस्यैव च
-ब्रह्म-भावस्य मोक्षस्याभिव्यक्तिस्ततो नानुत्पन्नस्योत्पत्तिर् येन
-क्षयित्वं कर्मादि-सापेक्षत्वं वा भवेद् इति रूप-कालंकारेण सूचितो ऽर्थः।
-भास्वतेत्य्-अनेन तीव्रपवनादेरिवासंभवनादेः प्रतिबन्धकस्याभावः सूचितः।
-ज्ञानस्य च दीप-साधर्म्यं स्व-विषयावरण-निवर्तकत्वं स्व-व्यवहारेण
-सजातीय–परानपेक्षत्वं स्वोत्पत्त्य्-अतिरिक्त-सहकार्यनपेक्षत्वमित्यादि-रूपक-बीजं
-द्रष्टव्यम्।
+॥10.11॥ दीयमानस्य बुद्धि-योगस्यात्म-प्राप्तौ फले मध्य-वर्तिनं व्यापारमाह -- तेषामेव कथं श्रेयः स्याद् इत्य् अनुग्रहार्थं आत्म-भावस्थ आत्माकारान्तःकरण-वृत्तौ विषयत्वेन स्थितो ऽहं स्व-प्रकाश-चैतन्यानन्दाद् वय-लक्षण आत्मा  
+तेनैव मद्-विषयान्तःकरण-परिणाम-रूपेण ज्ञान-दीपेन दीप-सदृशेन ज्ञानेन भास्वता चिद्-आभास-युक्तेनाप्रतिबद्धेनाज्ञान–जमज्ञानोपादानकं तमो मिथ्या-प्रत्यय-लक्षणं स्व-विषयावरणमन्धकारं तद् उपादाना ऽज्ञान-नाशेन नाशयामि। सर्व-भ्रमोपादानस्याज्ञानस्य,ज्ञान-निवर्त्यत्वाद् उपादान-नाश-निवर्त्यत्वाच्चोपादेयस्य। यथा दीपेनान्धकारे निवर्तनीये दीपोत्पत्तिम् अन्तरेण न कर्मणो ऽभ्यासस्य वापेक्षा विद्यमानस्यैव च वस्तुनो ऽभिव्यक्तिस्ततो नानुत्पन्नस्य कस्यचिद् उत्पत्तिस् तथा ज्ञानेनाज्ञाने निवर्तनीये न ज्ञानोत्पत्तिमन्तरेणान्यस्य कर्मणो ऽभ्यासस्य वापेक्षा विद्यमानस्यैव च ब्रह्म-भावस्य मोक्षस्याभिव्यक्तिस्ततो नानुत्पन्नस्योत्पत्तिर् येन क्षयित्वं कर्मादि-सापेक्षत्वं वा भवेद् इति रूप-कालंकारेण सूचितो ऽर्थः। भास्वतेत्य्-अनेन तीव्रपवनादेरिवासंभवनादेः प्रतिबन्धकस्याभावः सूचितः। ज्ञानस्य च दीप-साधर्म्यं स्व-विषयावरण-निवर्तकत्वं स्व-व्यवहारेण सजातीय–परानपेक्षत्वं स्वोत्पत्त्य्-अतिरिक्त-सहकार्यनपेक्षत्वमित्यादि-रूपक-बीजं द्रष्टव्यम्।
 </details>
 
 <details><summary>रामरायः - ११</summary>
@@ -495,6 +439,10 @@ Lord,
 <details><summary>Mahadeva Sastri</summary>
 
 Out of mere compassion for them, I, abiding in their self, destroy the darkness born of ignorance, by the luminous lamp of wisdom.
+
+Out of mere compassion: out of mercy, anxious as to how they may attain bliss. I dwell in their antaḥ-karaṇa[^ms_10_11_1] which is engaged in thinking exclusively of the Self and destroy the darkness of ignorance,—that illusory knowledge which is caused by the absence of discrimination,—by the lamp of wisdom, by the lamp of discriminatory knowledge, fed by the oil of pure Devotion (Bhakti-prasāda), fanned by the wind of earnest meditation on Me, furnished with the wick of right intuition purified by the cultivation of piety, chastity and other virtues, held in the antaḥ-karaṇa which is completely detached from all worldly concerns, placed in the wind-sheltered enclosure of the mind which is withdrawn from the sense-objects and untainted by attachment and aversion, and shining with the light of right knowledge generated by incessant practice of concentration and meditation.
+
+[^ms_10_11_1]: i. e., in the antaḥ-karaṇa functioning on the plane of Spirit exclusively. Darkness here includes both the beginningless nescience and the illusory perception resulting from that nescience. It cannot be removed by matter or any material phenomenon, belonging as it does to the same class as darkness; therefore the Lord has said that He Himself destroys darkness. But the Spirit (Chaitanya) cannot directly remove darkness. It is only an intellectual state that is found to illumine an object unknown before. Hence it is that the Spirit removes ignorance by itself shining through a state of the intellect such as the one induced by the teaching of the Śāstra. It is either the Spirit manifesting itself through an intellectual state, or an intellectual state pervaded by the Spirit, that can destroy nescience and illusory knowledge.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -518,6 +466,27 @@ Out of mere compassion for them, I, abiding in their self, destroy the darkness 
 तज्-ज्ञान-फलं च श्रुत्वा निरूपाधिक-भावस्य भगवत्-प्रसादतः स्व-बुद्धि-गोचरत्वे ऽपि सर्व-प्राणि-बुद्ध्य्-अगोचरत्वात् सर्व-प्राणि-साधारणं सोपाधिकं भागवतं भावं  
 मन्दानुकम्पया भगवन्-मुखतः स्फुटयितुं परं ब्रह्मेत्यादि-विशेषणैः स्तुवन्नर्जुन उवाच—परमिति सप्तभिः ।
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+११-१७ ॥ जनार्दनेति । जनैरर्थ्यते याच्यत इति जनार्दनत्यस्य व्युत्पत्तिः । त्वद्वाक्यमित्यनुक्तेरिति । यदि तदुक्तं स्यात्तदैकरूपकमेव स्यादनुक्तौ तस्य तदध्याहारे तात्पर्यसत्त्वे रूपकम् । अनध्याहारे चोपमानवाचकपदेनोपमेयस्य निगरणादतिशयोक्तिः । इदं न वाक्यमित्यध्याहारे कथ्यमाने वाक्यरूपे धर्मिण्यमृतत्वारोपार्थं वाक्यलस्यापह्वादपहुतिरित्युक्तरत्नारत्नत्रयप्रापणहेतुत्वाद्धेतुत्वेनोपन्यासो युज्यते । संकर इति । न निश्चितानामन्यं संकरोऽपितु तात्पर्यसंदेहात्संदेग्धानामिति बोध्यम्
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+युक्तः । वस्तुतस्तु भासमानदीपस्य यथा प्रभैव मुख्यं स्वरूपं तथैवात्र ज्ञानदीपस्य मुख्यं स्वरूपं सम्यग्दर्शनमेवास्ति । अभेदेऽपि ऽराहोः शिरःऽ इतिवत् कल्पनया भेदव्यवहारो भास्वता ज्ञानदीपेनेति । अतो भास्वतेत्यस्य सम्यग्दर्शनपर्यन्तेनेत्यर्थः कृतोऽस्ति आनन्दगिरिणाऽपि । ऽअहं ब्रह्माऽस्मिऽ ऽअहमस्मिपरं ब्रह्मऽ इत्याकारा महावाक्याज्जाता अन्तःकरणवृत्तिरेव भास्वान् ज्ञानदीपः सम्यग्दर्शनलक्षणः सम्यग्दर्शनपर्यन्तः । सा च जडत्वात् स्वयम् अज्ञाननिर्वर्तिका न स्यात् किन्तु तस्यां वृत्तौ अभिव्यक्तश्चिदात्मा भगवानेव तया वृत्त्या ज्ञानदीपेन सम्यग्दर्शनलक्षणेन अज्ञानं मिथ्याप्रत्ययलक्षणम् अविवेकरूपञ्च निवारयति । अत उक्तम्-ऽअहमज्ञानजं तमःऽ नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वतेति । तमोनाशे सति यथा पूर्वसिद्धमेव घटादि प्रकाशते तथैव आवरणनाशे सति पूर्वप्राप्त एव चिदात्मा प्रकाशते प्राप्त इव भवति यः सावरणदशायाम् अप्राप्त इव आसीत् स एव पूर्वप्राप्तोऽपि आवरणनाशे सति पुनः प्राप्त इव भवतीति ऽमाम् उपयान्तिऽ इत्यनेन न मोक्षस्य कृतकत्वम् आयातीति भावः । यद्यपि यथोक्तब्रह्माकारबुद्धिवृत्यभिव्यक्तश्चिदात्मैव अज्ञानं नाशयति तथापि न तादृशबुद्धिवृत्तिं विना । इतिकृत्वा तादृशबुद्धिवृत्तेर्दीप्तुल्यत्वम् तत्रापि वस्तुतस्तु चिदात्मैव प्रकाशस्वरूपः । प्रकाशरूपचिदात्मव्यञ्जकतयैव दीपतुल्यत्वं तादृशबुद्धिवृत्तेरिति तस्याः करणत्वम् । बुद्धीद्धबोधस्य बोधेद्धबुद्धेर्वा भगवद्गीतामते विनिगमनाविरहाद् अज्ञाननाशकत्वमिति । अतएवात्र आनन्दगिरिः—ऽ (नाशयात्मभावस्थ इत्यन्तेन) बुद्धीद्धबोधस्य अज्ञानादिनिवर्तकत्वमुक्त्वा बोधेद्धबुद्धेस्तन्निवर्तकत्वमिति पक्षान्तरमाह ज्ञानेतिऽ इति प्राह ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तेषां भक्तानामनुकम्पार्थं निरतिशयपुरुषार्थप्रापणेनानुग्रहार्थम् आत्मभावस्थः, आत्मा स्वयं भगवान्, तदाकारो यो भावस्तेषां मनोवृत्तिः, तत्र तिष्ठतीत्यात्मभावस्थः अहमेव तैरप्रार्थितत्वेऽपि भास्वता प्रकाशमानेन ज्ञानलक्षणदीपेन तेषामज्ञानजं तमः संसारं तदुपादानाज्ञाननाशेन नाशयामि । ज्ञाने दीपत्वनिरूपणेनेदं सूचितम्— यथा दीपेनान्धकारनिवृत्तौ पूर्वं तत्र सदेव घटाद्यभिव्यज्यते न तु नूतनं किंचिदुत्पद्यते, तथा ज्ञानेनाज्ञाननिवृत्तौ जातायां पूर्व विद्यमान एव ब्रह्मभावरूपो मोक्षः प्रकाशते न तु पूर्वमसन्पश्चाज्जायत इति । दीप्त्वनिरूपणबीजं च ज्ञानस्य स्वप्रागभावव्यतिरिक्तस्वविषयावरणस्वनिवर्त्यस्वदेशगतवस्त्वन्तरपूर्वकत्वमिति विवरणाचार्योक्तं द्रष्टव्यम् । भास्वतेत्यनेन तीव्रपवनादेरिवासंभावनादेः प्रतिबन्धकध्याभावो विवक्षितः । आत्मभावस्य इत्यस्यान्यद्व्याख्यानम्— भक्तैरप्रार्थितमपि बुद्धियोगं किमर्थं तेभ्यः प्रयच्छसीत्यत्र मुख्यं हेतुमाह— आत्मभावस्थ इति । तेषां भक्तानामात्मभावस्तादात्म्यम्, तत्रैव तिष्ठतीत्यात्मभावस्थः तदेकनिष्ठः, तदासक्त इति यावत् । तद्वेदमहमानस्तादात्म्यलिप्सया तेषां मद्भावापत्तिरूपमोक्षहेतुज्ञानयोगं ददामीत्यर्थः । यद्यपि भक्तेभ्यो बुद्धियोगाप्रदानेऽपि भक्तात्मभावप्रतिपत्तिर्भगवतः संभवति; तथापि भक्तानां भगवदात्मभावप्रतिपत्तिं विना भगवतो भक्तात्मभावप्रतिपत्तिर्न संभवति, ऽये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्ऽ इति स्वामिभृत्यन्यायेन भक्तेषु प्रतिपद्यमानेषु भगवतापि तथैव प्रतिपत्तव्यत्वात् । एतदभिप्रायेणैव खलु ऽज्ञानी त्वात्मैव मे मतम्ऽ इत्युक्तम् । अन्यथा ज्ञानिवदज्ञानिनोऽप्यात्मत्वाज्ज्ञानिग्रहणमनर्थकं स्यात् । अतो भक्तानां ब्रह्मभावापत्तिहेतुज्ञानमन्तरा भगवतो भक्तात्मभावो न सिध्यतीति तदर्थं स्वयमेव तेभ्यस्तं ददातीति भावः ।  
+एवं संक्षेपेणोक्तां भगवद्विभूतिमाकर्ण्य विस्तरेण शुश्रूषुर्भगवन्तं स्तुवन्
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+आत्मभावः आत्मभावे तिष्ठतीति । यद्वा आत्मनः बुद्धेः भावः प्रेम आत्मभावः आत्मभावे तिष्ठतीति आत्मभावस्थः ममानंदरूपत्वात् यत्र प्रेम वर्त्तते तत्रैव अहं यत्र अहं तत्रैव सूर्य्यवत् तमोनाशः । कथंभूतेन ज्ञानदीपेन । भास्वता स्वयंप्रकाशमानेनेत्यर्थः ।  
+आहुरिति । हे भगवन् ! पूर्वं सर्वे सूक्ष्मार्थदर्शिनः ऋषयः नारदादयः त्वां यथा आहुः कथयंति तथा त्वं स्वयमेव मे मां वा मह्यं ब्रवीषि स्वात्मानं कथयसि । सर्वे के ? तानेव कांश्चित् कथयति । देवर्षिः देवश्चासौ ऋषिश्च देवर्षिः नारदः अरं संसारदुःखसाधनं अज्ञानं न ददातीति
 </details>
 </details>
 
@@ -539,6 +508,25 @@ Out of mere compassion for them, I, abiding in their self, destroy the darkness 
 <details><summary>Subba Rau</summary>
 
 Only out of mercy, I standing in their heart, destroy the darkness of Nescience by the refulgent light of wisdom.
+
+V. Darkness (Tamas): bonds of misery. Refulgent: by this is indicated the superior virtue of wisdom to pierce through the darkness and destroy it. (11.)
+
+A. Arjuna praises the Lord and prays for a detailed description (11 to 18) of the Vibhûti which has been briefly told.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+तेषामेवानुकम्पार्थमहमज्ञानजं तमः । नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता इत्यत्र आत्मभावस्थः आत्मनां जीवानां भावे चित्ते स्थितः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+अनाद्यज्ञानकृतसंसारबन्धसत्त्वात् कथं त्वत्प्राप्तिः ? इत्यत उक्तम्– तेषामेवेति ॥ उक्तप्रकारकभजनवताम् अनुकम्पार्थम् अनुग्रहार्थमेव, न पुनः किमपि फलमुद्दिश्य, इत्येवकारः । अज्ञानजं तमस् तम इव क्लेशरूपं संसारम् । आत्मभावस्थः स्वचित्तवृत्तौ विषयतया स्थितः सन् भास्वता विरोधिनाशनदक्षतया दीप्यमानेन, ज्ञानमेव दीपस् तेन नाशयामि इति ॥ ११ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+तेषामेव कथम् ? मोक्षः स्यादित्यनुग्रहार्थम्। आत्मभावस्थः आत्मनश्चित्तस्य भावे अपरोक्षवृत्तौ विषयतया स्थितः। मया प्रसन्नेन प्रकाशितेन स्वविषयापरोक्षज्ञानाख्यदीपेन भास्वता अनादिकालसञ्चिताविद्यानिवर्तने क्षमेण वातादिस्थानीयासम्भावनाविपरीतभावनाशन्येन अज्ञानजम् अनाद्यविद्याहेतुकं देहगेहादावहंममेति मिथ्याज्ञानरूपं तमः तत्क्षणमेव नाशयामि। भगवतोऽद्भुतविभूतियोगं श्रुत्वाऽत्युत्कण्ठितः पृच्छति - परमिति॥
 </details>
 </details>
 
@@ -589,23 +577,12 @@ Only out of mercy, I standing in their heart, destroy the darkness of Nescience 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.11॥ आत्मज्ञानमपि तेषां मयैव सम्पाद्यते इत्याह --
-तेषामेवानुकम्पार्थमिति। जनो वै लोक एतस्मिन्नविद्याकामकर्मभिः। उच्चावचासु
-गतिषु वेद स्वां गतिं भ्रमन्। इति सञ्चिन्त्य भगवान्महाकारुणिको विभुः।
-तेषामन्तरात्मत्वं अङ्गीकृत्य स्थितो भास्वता
-ज्ञानदर्पणेनात्मविषयकसाक्षात्कारेणोभयाज्ञानजं तमो देहाध्यासादिना
-विषयप्रावण्यरूपं पूर्वाभ्यस्तं सर्वं नाशयामि। एवं च भगवदीयानां
-निजानामहमेव सर्वयोगक्षेमसाधको नान्य इति द्योत्यते।
+॥10.11॥ आत्मज्ञानमपि तेषां मयैव सम्पाद्यते इत्याह -- तेषामेवानुकम्पार्थमिति। जनो वै लोक एतस्मिन्नविद्याकामकर्मभिः। उच्चावचासु गतिषु वेद स्वां गतिं भ्रमन्। इति सञ्चिन्त्य भगवान्महाकारुणिको विभुः। तेषामन्तरात्मत्वं अङ्गीकृत्य स्थितो भास्वता ज्ञानदर्पणेनात्मविषयकसाक्षात्कारेणोभयाज्ञानजं तमो देहाध्यासादिना विषयप्रावण्यरूपं पूर्वाभ्यस्तं सर्वं नाशयामि। एवं च भगवदीयानां निजानामहमेव सर्वयोगक्षेमसाधको नान्य इति द्योत्यते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.11॥ नन्वन्यबोधने तेषामज्ञत्वाद्बहुकालव्यासङ्गेन सेवावियोगक्लेशः
-स्यादिति कथं बोधनं स्यात् इत्याशङ्क्याहतेषामेवेति। तेषामेव भक्तानामेव
-अनुकम्पार्थं मत्सेवाविप्रयोगक्लेशाभावार्थम्; आत्मभावस्थेषु तेषु
-स्वीयत्वभावयुक्तोऽहमन्येषामज्ञानजं तमः संसारात्मकं भास्वता स्फुरद्रूपेण
-ज्ञानदीपेन नाशयामि। ततः संसाराज्ञानविमुक्तानां शीघ्रं स्वरूपबोधात् पुनः
-परस्परं मद्गुणकथनेन परमानन्द एव भवति; न तु क्लेश इति भावः।
+॥10.11॥ नन्वन्यबोधने तेषामज्ञत्वाद्बहुकालव्यासङ्गेन सेवावियोगक्लेशः स्यादिति कथं बोधनं स्यात् इत्याशङ्क्याहतेषामेवेति। तेषामेव भक्तानामेव अनुकम्पार्थं मत्सेवाविप्रयोगक्लेशाभावार्थम्; आत्मभावस्थेषु तेषु स्वीयत्वभावयुक्तोऽहमन्येषामज्ञानजं तमः संसारात्मकं भास्वता स्फुरद्रूपेण ज्ञानदीपेन नाशयामि। ततः संसाराज्ञानविमुक्तानां शीघ्रं स्वरूपबोधात् पुनः परस्परं मद्गुणकथनेन परमानन्द एव भवति; न तु क्लेश इति भावः।
 </details>
 </details>
 
@@ -615,11 +592,51 @@ Only out of mercy, I standing in their heart, destroy the darkness of Nescience 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.11॥ बुद्धियोगं दत्त्वा च तस्यानुभवपर्यन्तं तमापाद्याविद्याकृतं
-संसारं नाशयामीत्याह **-- तेषामिति।**
-तेषामनुकम्पार्थमनुग्रहार्थमेवाज्ञानाज्जातं तमः संसाराख्यं नाशयामि। कुत्र
-वा स्थितः सन्केन साधनेन तमो नाशयसीत्यत,आह। आत्मभावस्थः बुद्धिवृत्तौ
-स्थितः सन् भास्वता विस्फुरता ज्ञानलक्षणेन दीपेन नाशयामि।
+॥10.11॥ बुद्धियोगं दत्त्वा च तस्यानुभवपर्यन्तं तमापाद्याविद्याकृतं संसारं नाशयामीत्याह **-- तेषामिति।** तेषामनुकम्पार्थमनुग्रहार्थमेवाज्ञानाज्जातं तमः संसाराख्यं नाशयामि। कुत्र वा स्थितः सन्केन साधनेन तमो नाशयसीत्यत,आह। आत्मभावस्थः बुद्धिवृत्तौ स्थितः सन् भास्वता विस्फुरता ज्ञानलक्षणेन दीपेन नाशयामि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+ननु च विद्यादि-वृत्तिं विना कथं त्वद्-अधिगमः ? तस्मात् तैर् अपि तद्-अर्थं यतनीयम् एव ? तत्र नहि नहीत्य् आह तेषाम् एव न त्व् अन्येषां योगिनाम् अनुकपार्थं मद्-अनुकम्पा येन प्रकारेण स्यात् तद्-अर्थम् इत्य् अर्थः । तैर् मद्-अनुकम्पा-प्राप्तौ कापि चिन्ता न कार्या यतस् तेषां मद्-अनुकम्पा-प्राप्त्य्-अर्थम् अहम् एव यतमानो वर्त एवेति भावः । आत्म-भावस्थस् तेषां बुद्धि-वृत्तऔ स्थितः । ज्ञानं मद्-एक-प्रकाश्यत्वान् न सात्त्विकं निर्गुणत्वे ऽपि भक्त्य्-उत्थ-ज्ञानतो ऽपि विलक्षणं यत् तद् एव दीपस् तेन । अहम् एव नाशयामीति तैः कथं तद्-अर्थं प्रयतनीयम् ? तेषां नित्याभियुक्तानां योग-क्षेमं वहाम्य् अहं [गीता ९।२२] इति मद्-उक्तेस् तेषां व्यवहारिकः पारमार्थिकश् च सर्वो ऽपि भारो मया वोढम् अङ्गीकृत एवेति भावः ।
+
+श्रीमद्-गीता सर्व-सार-भूता भूतापताप-हृत् ।  
+चतुः-श्लोकीयम् आख्याता ख्याता सर्व-निशर्म-कृत् ॥११॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ननु चिरन्तनस्याविद्या-तिमिरस्य सत्त्वात् तेषां हृदि कथं तत्-प्रकाशः स्याद् इति चेत् तत्राह तेषाम् एवेति । तेषाम् एव मां विना प्राणान् धर्तुम् असमर्थानां मद्-एकान्तिनाम् एव, न तु स-निष्ठानाम् अनुकम्पार्थं मत्-कृपा-पात्रत्वार्थम् । अहम् एवात्म-भावस्थो ऽरविन्द-कोषे भृङ्ग इव तद्-भावे स्थितो दिव्य-स्वरूप-गुणांस् तत्र प्रकाशयंस् तद्-विषयक-ज्ञान-रूपेण भास्वता दीपेन ज्ञान-विरोध्य्-अनादि-कर्म-रूपाज्ञान-जं मद्-अन्य-विषय-स्पृहा-रूपं तमो नाशयामि । तेषाम् एकान्त-भावेन प्रसादितो ऽहं योग-क्षेमवद् बुद्धि-वृत्तेर् उद्भावनं तद्-वर्ति-तमो-विनाशं च करोमीति तत्-सर्व-निर्वाह-भारो ममैवेति न तैः कुत्राप्य् अर्थे प्रयतितव्यम् इत्य् उक्तम् ।
+
+नवमादि-द्वये गीता-गर्भे ऽस्मिन् यत् प्रकीर्तितम् ।  
+तद् एव गीता-शास्त्रार्थ-सारं बोध्यं विचक्षणैः ॥११॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किंच-तेषामिति । तेषामेव प्रीतिपूर्वकं भजतामेवानुकम्पार्थमनुग्रहार्थमात्मभावस्थो बुद्धिवृत्तौ स्थितः सन्नज्ञानजं प्राचीनकर्मरूपाज्ञानजं तमो धर्मभूतज्ञानावरणं भास्वता प्रकाशमानेन मद्द्विषयकज्ञानाख्येन दीपेन नाशयामि ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+तादृशज्ञानयोगस्य फलं निर्दिशति तेषामेव मां भजतामेव अनुकंपार्थं दयाहेतोः अहं आत्मभावस्थ आत्मनोऽन्तःकरणस्य भाव आशयस्तत्र विद्यमानस्सन् भास्वता प्रकाशवता ज्ञानदीपेन ज्ञानाख्यदीपेन अज्ञानजं अज्ञानप्रभवं तमः अन्धकारं नाशयामि ध्वंसयामि । तथा च ध्वस्ततमसो ज्ञानिनो निराकारं परमशिवं मां प्राप्नुवन्ति ॥ ११ ॥
+
+एवं भगवता स्वप्रभावेऽभिहिते दैवीप्रकृतियुक्तोऽर्जुनः अभिवृद्धभगवद्भक्तिः भूयोऽपि भगवन्महिमातिशयं विस्तरेण श्रोतुमिच्छन् अतिविनयेन भगवन्तं स्तुत्वा पृच्छति -
+</details>
 
 </details>
 
@@ -635,8 +652,7 @@ Only out of mercy, I standing in their heart, destroy the darkness of Nescience 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.11 Out of compassion for them alone, I, residing in their hearts,
-destroy the darkness born of ignorance with the luminous lamp of Knowledge.
+10.11 Out of compassion for them alone, I, residing in their hearts, destroy the darkness born of ignorance with the luminous lamp of Knowledge.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -651,22 +667,19 @@ destroy the darkness born of ignorance with the luminous lamp of Knowledge.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-10.11 Out of mere compassion for them, I, dwelling within their Self,
-destroy the darkness born of ignorance by the luminous lamp of knowledge.
+10.11 Out of mere compassion for them, I, dwelling within their Self, destroy the darkness born of ignorance by the luminous lamp of knowledge.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.11 तेषाम् for them; एव mere; अनुकम्पार्थम् out of compassion; अहम् I;
-अज्ञानजम् born of ignorance; तमः darkness; नाशयामि (I) destroy;
-आत्मभावस्थः dwelling within their self; ज्ञानदीपेन by the lamp of knowledge; भास्वता luminous.Commentary Luminous lamp of knowledge The Lord dwells in the heart of the devotees who constantly think of Him and destroys the veil or the darkness born of ignorance due to the absence of discrimination; by the luminous lamp of knowledge fed by the oil of pure devotion; fanned by the wind of profound meditation on Him;
-provided with the wick of right intuition; generated by the constant cultivation of celibacy; piety and other divine virtues held in the chambers of the heart free from worldliness; placed in the innermost recesses of the mind free from the wind of senseattractions (withdrawn from the objects of the senses) and untainted by likes and dislikes; and shining with the light of knowledge of the Self caused by the constant practice of meditation.The lamp is not in need of an instrument or means or any sort of practice for the removal of darkness. The generation of the light itself is ite sufficient to remove the darkness. As soon as the darkness is removed by the light; the pot; the chair and the other articles are seen. Even so the dawn of knowledge of the Self itself is ite sufficient to remove ignorance. No other Karma or,practice is necessary. After the ignorance is removed by the knowledge of the Self;
-Brahman alone shines in Its pristine glory.
+10.11 तेषाम् for them; एव mere; अनुकम्पार्थम् out of compassion; अहम् I; अज्ञानजम् born of ignorance; तमः darkness; नाशयामि (I) destroy; आत्मभावस्थः dwelling within their self; ज्ञानदीपेन by the lamp of knowledge; भास्वता luminous.Commentary Luminous lamp of knowledge The Lord dwells in the heart of the devotees who constantly think of Him and destroys the veil or the darkness born of ignorance due to the absence of discrimination; by the luminous lamp of knowledge fed by the oil of pure devotion; fanned by the wind of profound meditation on Him; provided with the wick of right intuition; generated by the constant cultivation of celibacy; piety and other divine virtues held in the chambers of the heart free from worldliness; placed in the innermost recesses of the mind free from the wind of senseattractions (withdrawn from the objects of the senses) and untainted by likes and dislikes; and shining with the light of knowledge of the Self caused by the constant practice of meditation.The lamp is not in need of an instrument or means or any sort of practice for the removal of darkness. The generation of the light itself is ite sufficient to remove the darkness. As soon as the darkness is removed by the light; the pot; the chair and the other articles are seen. Even so the dawn of knowledge of the Self itself is ite sufficient to remove ignorance. No other Karma or,practice is necessary. After the ignorance is removed by the knowledge of the Self; Brahman alone shines in Its pristine glory.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Just to bless them, I, residing in their intellect, destroy the darkness born of ignorance by the resplendent light of knowledge.
+
+And having given him the Yoga of understanding, I make it last till he attains realization, and destroy his mundane existence that results from ignorance. This is being stated: Just to bless etc. Just to bless, favour, them, I destroy the darkness called mundane world, born of ignorance. Remaining where, or by what means do You destroy the darkness? That is being answered: Residing in their self, in the functions of their intellect, and by the resplendent, shining, light of knowledge.
 </details>
 
 <details><summary>Telang</summary>
@@ -683,6 +696,30 @@ And remaining in their hearts, I destroy, with the brilliant lamp of knowledge, 
 
 [^telang_10_p1_n5]: By the mere operation of my thought. As to ancients, cf. Aitareya-âranyaka, p. 136.
 </details>
+
+<details><summary>Ganguli</summary>
+
+Of them, for compassion's sake.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Out of mere compassion for them, I, abiding in their hearts, destroy the darkness (in them) born of ignorance, by the luminous lamp of knowledge.
+
+> *Note:* Luminous lamp of knowledge—characterised by discrimination; fed by the oil of contentment due to Bhakti; fanned by the wind of absorbing meditation on Me; furnished with the wick of pure consciousness evolved by the constant cultivation of Brahmacharyam and other pious virtues; held in the reservoir of the heart devoid of worldliness; placed in the wind-sheltered recess of the mind, withdrawn from the sense-objects, and untainted by attachment and aversion; shining with the light of right knowledge, engendered by incessant practice of concentration.—Sankara.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Out of pure compassion for them, dwelling within their SELF, I destroy the ignorance-born darkness by the shining lamp of wisdom.(11)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Out of pure compassion for them, dwelling within their SELF, I destroy the ignorance-born darkness bythe shining lamp of wisdom. (11)
+
+**तेषाम्** of them; **एव** even; **अनुकंपार्थं = अनुकम्यायाः अर्थं** of compassion, for the sake; **अहं** I; **अज्ञानज= अज्ञानात् जातं** from unwisdom, born; **तमः** darkness; **नाशयामि** (I) destroy; **आत्मभावस्थः = आत्मनः भावे स्थितः** of the self, in the nature, seated; **ज्ञानदीपेन = ज्ञानस्य दीपेन** of wisdom, with the light; **भास्वता** (with the) shining.
+</details>
 </details>
 
 </div>
@@ -692,94 +729,33 @@ And remaining in their hearts, I destroy, with the brilliant lamp of knowledge, 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.11।। उन भक्तोंपर कृपा करनेके लिये ही उनके स्वरूप (होनेपन) में
-रहनेवाला मैं उनके अज्ञानजन्य अन्धकारको देदीप्यमान ज्ञानरूप दीपकके द्वारा
-सर्वथा नष्ट कर देता हूँ।
+॥10.11॥ उन भक्तोंपर कृपा करनेके लिये ही उनके स्वरूप (होनेपन) में रहनेवाला मैं उनके अज्ञानजन्य अन्धकारको देदीप्यमान ज्ञानरूप दीपकके द्वारा सर्वथा नष्ट कर देता हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.11।।***व्याख्या--*'तेषामेवानुकम्पार्थमहमज्ञानजं तमः'--**उन
-भक्तोंके हृदयमें कुछ भी सांसारिक इच्छा नहीं, होती। इतना ही नहीं, उनके
-भीतर मुझे छोड़कर मुक्तितककी भी इच्छा नहीं होती **(टिप्पणी प₀ 547)**।
-अभिप्राय है कि वे न तो सांसारिक चीजें चाहते हैं और न पारमार्थिक चीजें
-(मुक्ति, तत्त्वबोध आदि) ही चाहते हैं। वे तो केवल प्रेमसे मेरा भजन ही
-करते हैं। उनके इस निष्कामभाव और प्रेमपूर्वक भजन करनेको देखकर मेरा हृदय
-द्रवित हो जाता है। मैं चाहता हूँ कि मेरे द्वारा उनकी कुछ सेवा बन जाय, वे
-मेरेसे कुछ ले लें। परन्तु वे मेरेसे कुछ लेते नहीं तो द्रवित हृदय होनेके
-कारण केवल उनपर कृपा करनेके लिये कृपा-परवश होकर मैं उनके अज्ञानजन्य
-अन्धकारको दूर कर देता हूँ। मेरे द्रवित हृदय होनेका कारण यह है कि मेरे
-भक्तोंमें किसी प्रकारकी किञ्चिन्मात्र भी कमी न रहे।
+॥10.11॥***व्याख्या--*'तेषामेवानुकम्पार्थमहमज्ञानजं तमः'--**उन भक्तोंके हृदयमें कुछ भी सांसारिक इच्छा नहीं, होती। इतना ही नहीं, उनके भीतर मुझे छोड़कर मुक्तितककी भी इच्छा नहीं होती **(टिप्पणी प॰ 547)**। अभिप्राय है कि वे न तो सांसारिक चीजें चाहते हैं और न पारमार्थिक चीजें (मुक्ति, तत्त्वबोध आदि) ही चाहते हैं। वे तो केवल प्रेमसे मेरा भजन ही करते हैं। उनके इस निष्कामभाव और प्रेमपूर्वक भजन करनेको देखकर मेरा हृदय द्रवित हो जाता है। मैं चाहता हूँ कि मेरे द्वारा उनकी कुछ सेवा बन जाय, वे मेरेसे कुछ ले लें। परन्तु वे मेरेसे कुछ लेते नहीं तो द्रवित हृदय होनेके कारण केवल उनपर कृपा करनेके लिये कृपा-परवश होकर मैं उनके अज्ञानजन्य अन्धकारको दूर कर देता हूँ। मेरे द्रवित हृदय होनेका कारण यह है कि मेरे भक्तोंमें किसी प्रकारकी किञ्चिन्मात्र भी कमी न रहे।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.11।। कभीकभी कोई वस्तु विद्यमान होते हुए भी हमारी दृष्टि के लिए
-आच्छादित रहती है; क्योंकि उसे देखने के लिए कुछ अनुकूल परिस्थितियों की
-आवश्यकता होती है। ध्वनि सुनने के लिए उसमें आवश्यक स्पन्दन होने चाहिए तथा
-यह भी आवश्यक है कि वे ध्वनि तरंगे हमारे कानों तक पहुँचे। इसी प्रकार;
-अपेक्षित प्रकाश के अभाव में वस्तु के समक्ष होने पर भी उसका नेत्रों
-द्वारा ग्रहण नहीं किया जा सकता। यदि हम अन्धकार में मेज पर पड़ी अपना कुंजी
-(चाभी) को टटोलकर खोज रहे हों और उसी समय कोई व्यक्ति स्विच दबाकर कमरे को
-प्रकाशित कर देता है; तो हमें अपनी कुंजी दिखाई पड़ती है। हम कह सकते हैं
-कि उस व्यक्ति के इस दयापूर्ण कार्य ने हमें कुंजी की प्राप्ति करायी;
-परन्तु यह कहना सर्वथा असंगत होगा कि प्रकाश ने उस कुंजी को उत्पन्न
-किया। इस दृष्टान्त के द्वारा वेदान्त में यह ज्ञान कराया जाता है कि आत्मा
-तो सदा हमारे हृदय में ही विद्यमान है; किन्तु प्रतिकूल परिस्थितियों के
-कारण यथार्थ अनुभव के लिए उपलब्ध नहीं है। उन प्रतिकूल तत्त्वों की
-निवृत्ति होने पर वह आत्मा अपने शुद्ध स्वरूप से अनुभव किया जा सकता है।
-आत्मा को आच्छादित करने वाला वह आवरण है अज्ञानजनित अंधकार। स्मरण रहे कि
-इस अज्ञान अवस्था में भी आत्मा अपने शुद्ध स्वरूप से विद्यमान रहता है;
-परन्तु हमारे साक्षात् अनुभव के लिए उपलब्ध नहीं होता। जो साधक बुद्धियोग
-में दृढ़ स्थिति प्राप्त कर लेते हैं; वे आत्मा के अपरोक्ष ज्ञान के पात्र
-बन जाते हैं। बुद्धियोग की साधना अवस्था में ध्याता और ध्येय में भेद होता
-है; जिसे सविकल्प समाधि कहते हैं। इस श्लोक में यह कहा गया है कि इस
-सविकल्प अवस्था से वह साधक; मानो किसी ईश्वरीय कृपा से पूर्ण निर्विकल्प
-समाधि की स्थिति में स्थानान्तरित किया जाता है। वस्तुत; सविकल्प समाधि की
-स्थिति तक ही साधक अपने पुरुषार्थ के द्वारा पहुँच सकता है। यह बुद्धियोग
-भी मानो किसी अन्य स्थान से प्राप्त होता है; तात्पर्य यह है कि वह कोई
-सावधानीपूर्वक किये गये किसी प्रयत्न का फल नहीं; वरन् सहज स्वाभाविक आंशिक
-दैवी प्रेरणा है। अहंकार और शुद्ध आत्मा के मध्य का सघन कुहासा जब विरल हो
-जाता है; तब इस दैवी प्रेरणा का अनुभव होता है। जब यह कोहरा पूर्णतया नष्ट
-हो जाता है; तब पूर्ण आत्म साक्षात्कार अपने स्वयंप्रकाश स्वरूप में होता
-है। एक अन्धेरे कमरे में मेज पर रेडियम के डायल की एक घड़ी रखी हुई है; जिस
-पर कागज; पुस्तक आदि पड़े हुए होने से वह दिखाई नहीं देती। जब कोई व्यक्ति
-अन्धेरे में ही उसे खोजता हुआ उन कागजों को हटा देता है; तो वह घड़ी स्वयं
-ही चमकती हुई दिखाई पड़ती है। उसकी चमक ही उसकी परिचायक होती है। सनातन
-सत्य भी अज्ञान से आवृत्त हुआ अभाव रूप प्रतीत हो सकता है; किन्तु अज्ञान
-की निवृत्ति होने पर; वह स्वयं अपने प्रकाश से ही प्रकाशित होता है; और उसे
-जानने के लिए अन्य किसी प्रमाण की आवश्यकता नहीं रहती। जब अज्ञान का
-अन्धकार; प्रकाशमय ज्ञान के दीपक से नष्ट हो जाता है तब आत्मा अपने एकमेव
-अद्वितीय; सर्वव्यापी और परिपूर्ण स्वरूप में स्वत प्रकट होता है। अपने
-भक्तों के हृदय में स्थित स्वयं भगवान् इस आत्मा के प्रकटीकरण की क्रिया को
-उनके ऊपर अनुग्रह करने के भाव से सम्पन्न करते हैं; किन्तु वास्तविकता यह
-है कि यह अनुग्रह स्वयं के ऊपर ही है। जब मैं चलतेचलते थक जाता हूँ तब मैं
-किसी स्थान पर बैठ जाता हूँ केवल अपने ही प्रति अनुकम्पा के कारण। इस
-अनुकम्पा के लिए उचित मूल्य चुकाये बिना साधक को सीधे ही इसकी प्राप्ति
-नहीं हो सकती। दिन के समय; मेरे कमरे की खिड़कियां खोल देने पर; सूर्य
-प्रकाश अनुकम्पावशात् मेरे लिए कमरे को प्रकाशित करता है। जैसा कि हम जानते
-हैं कि जब तक वे खिड़कियां खुली रहती हैं; तब तक सूर्य को यह स्वतन्त्रता
-नहीं है कि वह अपनी दया का द्वार बन्द कर ले। उसी प्रकार उसकी दया तब तक
-प्रकट भी नहीं होगी; जब तक मैं अपने कमरे की खिड़कियां नहीं खोल देता हूँ।
-संक्षेपत; सूर्य प्रकाश का आह्वान उसी क्षण होता है; जब उसके मार्ग का
-अवरोधक दूर हो जाता है। इसी प्रकार; प्रारम्भिक साधनाओं के अभ्यास से साधक
-बुद्धियोग का पात्र बनता है। तत्पश्चात् इसके निरन्तर प्रयत्नपूर्वक किये
-गये अभ्यास से वह अज्ञान तथा तज्जनित विक्षेपों के आवरण को सर्वथा नष्ट कर
-देता है। तत्काल ही आत्मा अपने स्वयं के प्रकाश में ही प्रकाश स्वरूप से
-प्रकाशित होता है। मेघों को चीरकर जाती हुई विद्युत् को देखने के लिए किसी
-अन्य प्रकाश की आवश्यकता नहीं होती। जीवन के सर्वोच्च व्यवसाय अथवा लक्ष्य
-चित्तशुद्धि और आत्मसाक्षात्कार की प्राप्ति के लिए दिये गये उपदेश का खण्ड
-यहाँ पर समाप्त हो जाता है; तथापि अर्जुन को इससे सन्तोष नहीं होता; और
-इसलिए वह अपनी शंका को व्यक्त करते हुए भगवान् से सहायता के लिए अनुरोध
-करता है; जिससे कि साक्षात् अनुभव के द्वारा वह स्वयं सत्य की पुष्टि कर
-सके। भगवान् के मुख से उनकी विभूति और योग के विषय में श्रवण कर; अर्जुन
-अपनी जिज्ञासा प्रकट करता है --
+॥10.11॥ कभीकभी कोई वस्तु विद्यमान होते हुए भी हमारी दृष्टि के लिए आच्छादित रहती है; क्योंकि उसे देखने के लिए कुछ अनुकूल परिस्थितियों की आवश्यकता होती है। ध्वनि सुनने के लिए उसमें आवश्यक स्पन्दन होने चाहिए तथा यह भी आवश्यक है कि वे ध्वनि तरंगे हमारे कानों तक पहुँचे। इसी प्रकार; अपेक्षित प्रकाश के अभाव में वस्तु के समक्ष होने पर भी उसका नेत्रों द्वारा ग्रहण नहीं किया जा सकता। यदि हम अन्धकार में मेज पर पड़ी अपना कुंजी (चाभी) को टटोलकर खोज रहे हों और उसी समय कोई व्यक्ति स्विच दबाकर कमरे को प्रकाशित कर देता है; तो हमें अपनी कुंजी दिखाई पड़ती है। हम कह सकते हैं कि उस व्यक्ति के इस दयापूर्ण कार्य ने हमें कुंजी की प्राप्ति करायी; परन्तु यह कहना सर्वथा असंगत होगा कि प्रकाश ने उस कुंजी को उत्पन्न किया। इस दृष्टान्त के द्वारा वेदान्त में यह ज्ञान कराया जाता है कि आत्मा तो सदा हमारे हृदय में ही विद्यमान है; किन्तु प्रतिकूल परिस्थितियों के कारण यथार्थ अनुभव के लिए उपलब्ध नहीं है। उन प्रतिकूल तत्त्वों की निवृत्ति होने पर वह आत्मा अपने शुद्ध स्वरूप से अनुभव किया जा सकता है। आत्मा को आच्छादित करने वाला वह आवरण है अज्ञानजनित अंधकार। स्मरण रहे कि इस अज्ञान अवस्था में भी आत्मा अपने शुद्ध स्वरूप से विद्यमान रहता है; परन्तु हमारे साक्षात् अनुभव के लिए उपलब्ध नहीं होता। जो साधक बुद्धियोग में दृढ़ स्थिति प्राप्त कर लेते हैं; वे आत्मा के अपरोक्ष ज्ञान के पात्र बन जाते हैं। बुद्धियोग की साधना अवस्था में ध्याता और ध्येय में भेद होता है; जिसे सविकल्प समाधि कहते हैं। इस श्लोक में यह कहा गया है कि इस सविकल्प अवस्था से वह साधक; मानो किसी ईश्वरीय कृपा से पूर्ण निर्विकल्प समाधि की स्थिति में स्थानान्तरित किया जाता है। वस्तुत; सविकल्प समाधि की स्थिति तक ही साधक अपने पुरुषार्थ के द्वारा पहुँच सकता है। यह बुद्धियोग भी मानो किसी अन्य स्थान से प्राप्त होता है; तात्पर्य यह है कि वह कोई सावधानीपूर्वक किये गये किसी प्रयत्न का फल नहीं; वरन् सहज स्वाभाविक आंशिक दैवी प्रेरणा है। अहंकार और शुद्ध आत्मा के मध्य का सघन कुहासा जब विरल हो जाता है; तब इस दैवी प्रेरणा का अनुभव होता है। जब यह कोहरा पूर्णतया नष्ट हो जाता है; तब पूर्ण आत्म साक्षात्कार अपने स्वयंप्रकाश स्वरूप में होता है। एक अन्धेरे कमरे में मेज पर रेडियम के डायल की एक घड़ी रखी हुई है; जिस पर कागज; पुस्तक आदि पड़े हुए होने से वह दिखाई नहीं देती। जब कोई व्यक्ति अन्धेरे में ही उसे खोजता हुआ उन कागजों को हटा देता है; तो वह घड़ी स्वयं ही चमकती हुई दिखाई पड़ती है। उसकी चमक ही उसकी परिचायक होती है। सनातन सत्य भी अज्ञान से आवृत्त हुआ अभाव रूप प्रतीत हो सकता है; किन्तु अज्ञान की निवृत्ति होने पर; वह स्वयं अपने प्रकाश से ही प्रकाशित होता है; और उसे जानने के लिए अन्य किसी प्रमाण की आवश्यकता नहीं रहती। जब अज्ञान का अन्धकार; प्रकाशमय ज्ञान के दीपक से नष्ट हो जाता है तब आत्मा अपने एकमेव अद्वितीय; सर्वव्यापी और परिपूर्ण स्वरूप में स्वत प्रकट होता है। अपने भक्तों के हृदय में स्थित स्वयं भगवान् इस आत्मा के प्रकटीकरण की क्रिया को उनके ऊपर अनुग्रह करने के भाव से सम्पन्न करते हैं; किन्तु वास्तविकता यह है कि यह अनुग्रह स्वयं के ऊपर ही है। जब मैं चलतेचलते थक जाता हूँ तब मैं किसी स्थान पर बैठ जाता हूँ केवल अपने ही प्रति अनुकम्पा के कारण। इस अनुकम्पा के लिए उचित मूल्य चुकाये बिना साधक को सीधे ही इसकी प्राप्ति नहीं हो सकती। दिन के समय; मेरे कमरे की खिड़कियां खोल देने पर; सूर्य प्रकाश अनुकम्पावशात् मेरे लिए कमरे को प्रकाशित करता है। जैसा कि हम जानते हैं कि जब तक वे खिड़कियां खुली रहती हैं; तब तक सूर्य को यह स्वतन्त्रता नहीं है कि वह अपनी दया का द्वार बन्द कर ले। उसी प्रकार उसकी दया तब तक प्रकट भी नहीं होगी; जब तक मैं अपने कमरे की खिड़कियां नहीं खोल देता हूँ। संक्षेपत; सूर्य प्रकाश का आह्वान उसी क्षण होता है; जब उसके मार्ग का अवरोधक दूर हो जाता है। इसी प्रकार; प्रारम्भिक साधनाओं के अभ्यास से साधक बुद्धियोग का पात्र बनता है। तत्पश्चात् इसके निरन्तर प्रयत्नपूर्वक किये गये अभ्यास से वह अज्ञान तथा तज्जनित विक्षेपों के आवरण को सर्वथा नष्ट कर देता है। तत्काल ही आत्मा अपने स्वयं के प्रकाश में ही प्रकाश स्वरूप से प्रकाशित होता है। मेघों को चीरकर जाती हुई विद्युत् को देखने के लिए किसी अन्य प्रकाश की आवश्यकता नहीं होती। जीवन के सर्वोच्च व्यवसाय अथवा लक्ष्य चित्तशुद्धि और आत्मसाक्षात्कार की प्राप्ति के लिए दिये गये उपदेश का खण्ड यहाँ पर समाप्त हो जाता है; तथापि अर्जुन को इससे सन्तोष नहीं होता; और इसलिए वह अपनी शंका को व्यक्त करते हुए भगवान् से सहायता के लिए अनुरोध करता है; जिससे कि साक्षात् अनुभव के द्वारा वह स्वयं सत्य की पुष्टि कर सके। भगवान् के मुख से उनकी विभूति और योग के विषय में श्रवण कर; अर्जुन अपनी जिज्ञासा प्रकट करता है --
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.11।। उनके ऊपर अनुग्रह करने के लिए मैं उनके अन्त:करण में स्थित होकर,
-अज्ञानजनित अन्धकार को प्रकाशमय ज्ञान के दीपक द्वारा नष्ट करता हूँ।।
+॥10.11॥ उनके ऊपर अनुग्रह करने के लिए मैं उनके अन्त:करण में स्थित होकर, अज्ञानजनित अन्धकार को प्रकाशमय ज्ञान के दीपक द्वारा नष्ट करता हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! उनके ऊपर अनुग्रह करनेके लिये उनके अन्तःकरणमें स्थित हुआ मैं स्वयं ही उनके अज्ञानजनित अन्धकारको प्रकाशमय तत्त्वज्ञानरूप दीपकके द्वारा नष्ट कर देता हूँ[४_११]॥११॥  
+सम्बन्ध—गीताके सातवें अध्यायके पहले श्लोकमें अपने समग्ररूपका ज्ञान करानेवाले जिस विषयको सुननेके लिये भगवान्ने अर्जुनको आज्ञा दी थी तथा दूसरे श्लोकमें जिस विज्ञानसहित ज्ञानको पूर्णतया कहनेकी प्रतिज्ञा की थी, उसका वर्णन भगवान्ने सातवें अध्यायमें किया। उसके बाद आठवें अध्यायमें अर्जुनके सात प्रश्नोंका उत्तर देते हुए भी भगवान्ने उसी विषयका स्पष्टीकरण किया; किंतु वहाँ कहनेकी शैली दूसरी रही, इसलिये नवम अध्यायके आरम्भमें पुनः विज्ञानसहित ज्ञानका वर्णन करनेकी प्रतिज्ञा करके उसी विषयको अंग-प्रत्यंगोंसहित भलीभाँति समझाया। तदनन्तर दूसरे शब्दोंमें पुनः उसका स्पष्टीकरण करनेके लिये दसवें अध्यायके पहले श्लोकमें उसी विषयको पुनः कहनेकी प्रतिज्ञा की और पाँच श्लोकोंद्वारा अपनी योगशक्ति और विभूतियोंका वर्णन करके सातवें श्लोकमें उनके जाननेका फल अविचल भक्तियोगकी प्राप्ति बतलायी। फिर आठवें और नवें श्लोकोंमें भक्तियोगके द्वारा भगवान्के भजनमें लगे हुए भक्तोंके भाव और आचरणका वर्णन किया और दसवें तथा ग्यारहवेंमें उसका फल अज्ञानजनित अन्धकारका नाश और भगवान्की प्राप्ति करा देनेवाले बुद्धियोगकी प्राप्ति बतलाकर उस विषयका उपसंहार कर दिया। इसपर भगवान्की विभूति और योगको तत्त्वसे जानना भगवत्प्राप्तिमें परम सहायक है, यह बात समझकर अब सात श्लोकोंमें अर्जुन पहले भगवान्की स्तुति करके भगवान्से उनकी योगशक्ति और विभूतियोंका विस्तारसहित वर्णन करनेके लिये प्रार्थना करते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.11॥ उन पर अपनी कृपा करने के लिये मैं उनके अन्तकरण में स्थित होकर, अज्ञान से उत्पन्न हुये उनके अँधकार को ज्ञान रूपी दीपक जला कर नष्ट कर देता हूँ ।
 </details>
 </details>
 

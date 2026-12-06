@@ -16,12 +16,18 @@ title = "24 नभःस्पृशन्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/24_nabhaHspRshan.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 नभःस्पृशं दीप्तमनेकवर्णं  
 व्यात्ताननं दीप्तविशालनेत्रम्।  
 दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा  
 धृतिं न विन्दामि शमं च विष्णो॥11.24॥
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+नभःस्पृशं दीप्तमनेकवर्णं व्यात्ताननं दीप्तविशालनेत्रम् ।  
+दृष्ट्वा हि त्वा प्रव्यथितान्तरात्मा धृतिं न विन्दामि शमं च विष्णो ॥ २४ ॥
 </details>
 </details>
 
@@ -44,6 +50,7 @@ title = "24 नभःस्पृशन्"
 इत्यादि-श्रुति-सिद्ध-त्रिगुण-प्रकृत्य्-अतीत-परम-व्योम-वाची;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The term 'Nabhas' denotes the Supreme Heaven (Parama-Vyoman), which is beyond the Prakrti composed of the three Gunas as established by the Sruti passages such as: 'That is in the Imperishable Supreme Heaven' (Ma. Na. U., 1.2), 'Him, sun-coloured and beyond Tamas' (Sve., 3.8) 'The dweller beyond the Rajas' (Rg. S., 2.6.25.5) and 'He who is the president in the Supreme Heaven' (Rg. S., 8.9.17.7).
@@ -56,23 +63,23 @@ The term 'Nabhas' denotes the Supreme Heaven (Parama-Vyoman), which is beyond th
 </details>
 </details>
 
+
 स-विकारस्य प्रकृति-तत्त्वस्य पुरुषस्य च सर्वावस्थस्य  
 कृत्स्नस्याश्रयतया "नभः-स्पृशम्" इति वचनात्,  
 "द्यावा-पृथिव्योर् इदम् अन्तरं हि व्याप्तम्" (गीता 11।20) इति पूर्वोक्तत्वाच् च।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-This can be understood as implied in the statement that 'the form touches the Supreme Heaven.' It expresses the idea that it is the foundation of all - of the principle of the Prakrti with its conditions, and of the individual selves in all states. It has also been initially declared:
-'For by You alone are pervaded the interspace of heaven and earth ৷৷.'
-(11.20).
+This can be understood as implied in the statement that 'the form touches the Supreme Heaven.' It expresses the idea that it is the foundation of all - of the principle of the Prakrti with its conditions, and of the individual selves in all states. It has also been initially declared: 'For by You alone are pervaded the interspace of heaven and earth …' (11.20).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 अत्र प्रसिद्ध-प्राकृताकाश-परत्वे गार्गि-विद्योक्ताकाश-शब्दवन् मूल-प्रकृति-विषयत्वे वा को दोषः इत्यत्राह -- **स-विकारस्येति**।  
 
-> इहैकस्थं जगत् कृत्स्नं ৷৷. यच् चान्यद् द्रष्टुम् इच्छसि \[11।7\]  
+> इहैकस्थं जगत् कृत्स्नं … यच् चान्यद् द्रष्टुम् इच्छसि \[11।7\]  
 > बहून्य् अदृष्ट-पूर्वाणि पश्य \[11।6\]
 
 इत्यादिकं ह्य् उक्तम् इति भावः।  
@@ -83,9 +90,11 @@ This can be understood as implied in the statement that 'the form touches the Su
 </details>
 </details>
 
+
 **दीप्तम् अनेक-वर्णं व्यात्ताननं दीप्त-विशाल-नेत्रं त्वां दृष्ट्वा प्रव्यथितान्तरात्मा** अत्यन्त-भीत-मना
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Beholding Your form shining, multicoloured, and with yawning mouths and large and resplendent eyes, my inner being trembles in fear.
@@ -103,10 +112,12 @@ This can be understood as implied in the statement that 'the form touches the Su
 </details>
 </details>
 
+
 **धृतिं न विन्दामि;** देहस्य धारणं न लभे।  
 मनसश् चेन्द्रियाणां **च शमं** न लभे।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I am unable to find support, namely, I am unable to find support for the body. I am unable to get peace of mind and of the senses.
@@ -120,10 +131,12 @@ I am unable to find support, namely, I am unable to find support for the body. I
 </details>
 </details>
 
+
 **विष्णो** व्यापिन्!  
 सर्व-व्यापिनम् अति-मात्रम् अत्यद्भुतम् अति-घोरं च त्वां दृष्ट्वा प्रशिथिल-सर्वावयवो व्याकुलेन्द्रियश् च भवामीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 O Visnu, namely, O Pervader, beholding You pervading everything, incomparable in magnitude, extremely wonderful and terrible, I find my limbs ivering and my senses agitated.' Such is the meaning.
@@ -140,7 +153,39 @@ O Visnu, namely, O Pervader, beholding You pervading everything, incomparable in
 
 <details><summary>Govindacharya</summary>
 
-'O Vishṇu! footnote{The 259th and 663rd name of God = He who pervades all.} my very inner self quakes at seeing Thee reaching the firmament, effulgent, of numerous colors, wide-opened mouths, and large shining eyes; and neither courage nor peace can I command.'
+'O Vishṇu![^gov_v_11_24_1] my very inner self quakes at seeing Thee reaching the firmament, effulgent, of numerous colors, wide-opened mouths, and large shining eyes; and neither courage nor peace can I command.'
+
+[^gov_v_11_24_1]: The 259th and 663rd name of God = He who pervades all.
+
+The term nabhas = firmament or vault above, is in reference to the parama-vyoma or the Supreme Space or Regions above, beyond the three Guṇas, (or the Heavens) chanted in the Śrutis as :—
+
+‘That in the High Imperishable Vault (vyoma) ’[^gov_11_24_1].,
+
+[^gov_11_24_1]: ‘Tad akshare parame vyoman’ ahā-Nār : Up° : 1.
+
+‘The Sun-colored, beyond Tamas ’[^gov_11_24_2],.
+
+[^gov_11_24_2]: ‘Āditya-varṇam tamasaḥ parastāt’ Tait : Araṇ : III-13.
+
+‘The Dweller beyond this Rajas ’[^gov_11_24_3],.
+
+[^gov_11_24_3]: ‘Kshayantam asya rajasaḥ parāke’ Tait : Saṁh : II-2-12.
+
+‘He who is his (soul’s) Supervisor, in the sublime firmament (vyoma),’[^gov_11_24_4] etc.
+
+[^gov_11_24_4]: ‘Yo asy-ādhyakshaḥ parame vyoman’. Tait : Saṁh : II-2-12.
+
+Nabhas-spṛiśam = reaching the firmament, means that Thou art the (infinite) Shelter or Receptacle of all the changeful Prakṛiti-principle, and the Purusha-principle in all its several states of existence (bound, free etc). Also in a previous stanza, it was declared :—
+
+‘Indeed is the interval betwixt the heavens and the earth filled’ etc (Gītā : XI—20.
+
+Antarātma = my very inner soul, means the mind.
+
+Courage : To sustain bodily existence.
+
+Peace = Placidity for the senses. O Vishṇu=O Thou, Who art all-Pervading!
+
+At sight of Thy most Miraculous and Awful Apparition, all my limbs quiver and all my senses are aghast.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -606,6 +651,13 @@ context and hence व्य
 ापिन् is the bhashya.  
 अतिमात्रम् means महापरिमाणम्.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”O Supreme Lord Sri-Mahaa-VishNu! Looking at Your form, almost touching the Heavens, dazzling, with so many colors, with yawning mouths and with large radiant eyes, my inner self is trembling with fear and I could not find any support or peace.
+
+(Mahaa-NaaraayaNa-Upanishat 1-2 glorifies that Supreme Heaven as Parama-Vyoma that never disappears – “…. तदक्षरे परमे व्योमन्“. Likewise, SvethaaSvathaara-Upanishat 3-8 says that the Supreme Lord Sriman-Narayana is of the Colour of Sun and is beyond darkness, “वेदाहम् एतं पुरुषं महान्तम् आदित्य-वर्णं तमसः परस्तात्“. That Supreme Lord Sriman-NarayaNa, who is Imperishable (Akshara / Avyaya ) is glorified in the Rig-Veda Samhitha as the Dweller beyond Rajas, the Lord of the Supreme Heavens etc.., ).
+</details>
 </details>
 
 </div>
@@ -620,84 +672,81 @@ context and hence व्य
 यस्मिन् त्वयि तं त्वां दीप्त-विशाल-नेत्रं **दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा**  
 प्रव्यथितः प्रभीतः अन्तरात्मा मनः  
 यस्य मम सः अहं प्रव्यथितान्तरात्मा  
-सन् **धृतिं धैर्यं न विन्दामि** न लभे **शमं च** उपशमनं मनस्तुष्टिं हे **विष्णो**॥  
-कस्मात् --,
-</details>
+सन् **धृतिं धैर्यं न विन्दामि** न लभे **शमं च** उपशमनं मनस्तुष्टिं हे **विष्णो**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.24॥ --,**नभःस्पृशं** द्युस्पर्शम् इत्यर्थः; **दीप्तं** प्रज्वलितम्; **अनेकवर्णम्** अनेके वर्णाः भयंकराः नानासंस्थानाः यस्मिन् त्वयि तं त्वाम् अनेकवर्णम्; **व्यात्ताननं** व्यात्तानि विवृतानि आननानि मुखानि यस्मिन् त्वयि तं त्वां व्यात्ताननम्; **दीप्तविशालनेत्रं** दीप्तानि प्रज्वलितानि विशालानि विस्तीर्णानि नेत्राणि यस्मिन् त्वयि तं त्वां दीप्तविशालनेत्रं **दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा** प्रव्यथितः प्रभीतः अन्तरात्मा मनः यस्य मम सः अहं प्रव्यथितान्तरात्मा सन् **धृतिं धैर्यं न विन्दामि** न लभे **शमं च** उपशमनं मनस्तुष्टिं हे **विष्णो**॥ कस्मात् --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.24 O Visnu, hi, verily; drstva, seeing; tvam, You; nabhah-sprsam,
-touching heaven; diptam, blazing; aneka-varnam, with many colours,
-(i.e.) possessed of many frightening forms; vyatta-ananam, open-mouthed;
-dipta-visala-netram, with firey large eyes; I, pravyathita-antara-atma,
-becoming terrified in my mind; na vindami, do not find; dhrtim,
-steadiness; ca, and; samam, peace, calmness of mind. Why;
+11.24 O Visnu, hi, verily; drstva, seeing; tvam, You; nabhah-sprsam, touching heaven; diptam, blazing; aneka-varnam, with many colours, (i.e.) possessed of many frightening forms; vyatta-ananam, open-mouthed; dipta-visala-netram, with firey large eyes; I, pravyathita-antara-atma, becoming terrified in my mind; na vindami, do not find; dhrtim, steadiness; ca, and; samam, peace, calmness of mind.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.24॥ उसमें यह कारण है कि --, आपके आकाशका स्पर्श किये हुए यानी
-स्वर्गतक व्याप्त; प्रदीप्त -- प्रकाशमान और अनेक वर्णोंवाले अर्थात् अनेक
-भयंकर आकृतियोंसे युक्त देखकर तथा फैलाये हुए मुखोंवाले -- जिस शरीरमें
-फैलाये हुए बहुतसे मुख हैं ऐसे और दीप्त विशाल नेत्रोंवाले -- जिसके
-बड़ेबड़े नेत्र प्रज्वलित हो रहे हैं ऐसे; देखकर हे विष्णो
-प्रव्यथितअन्तरात्मा -- अत्यन्त भयभीत अन्तःकरणवाला मैं अर्थात् जिसका मन
-भयसे व्याकुल हो रहा है ऐसा; मैं धैर्य और उपशमको अर्थात् मनकी तृप्तिरूप
-शान्तिको नहीं पा रहा हूँ।  
+॥11.24॥ उसमें यह कारण है कि --, आपके आकाशका स्पर्श किये हुए यानी स्वर्गतक व्याप्त; प्रदीप्त -- प्रकाशमान और अनेक वर्णोंवाले अर्थात् अनेक भयंकर आकृतियोंसे युक्त देखकर तथा फैलाये हुए मुखोंवाले -- जिस शरीरमें फैलाये हुए बहुतसे मुख हैं ऐसे और दीप्त विशाल नेत्रोंवाले -- जिसके बड़ेबड़े नेत्र प्रज्वलित हो रहे हैं ऐसे; देखकर हे विष्णो प्रव्यथितअन्तरात्मा -- अत्यन्त भयभीत अन्तःकरणवाला मैं अर्थात् जिसका मन भयसे व्याकुल हो रहा है ऐसा; मैं धैर्य और उपशमको अर्थात् मनकी तृप्तिरूप शान्तिको नहीं पा रहा हूँ।  
   
 ,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥11.24॥ अर्जुनस्य विश्वरूपदर्शनेन व्यथितत्वे हेतुमाह -- **तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ताङ्गळ् आगासम् तॊट्टीर्गळ् ऎऩ्ऱाल् आगासम् वरैयिलुम् वियाबित्तुप् पिरगासिक्किऩ्ऱीर्गळ्, अनेगविदमाऩ वर्णङ्गळुडऩ् कूडिय पयङ्गर तोऱ्ऱत्तै उडैयवरागवुम्, अनेग मुगङ्गळ् वियाबित्तदायुम्, ज्वलिक्किऩ्ऱविसालमाऩ अनेग कण्गळुडैयव रागवुम्, उळ्ळ रूबत्तैप् पार्त्तु हे विष्णु! नाऩ् मिगवुम् पयत् तिऩाल् वियागूलमाऩ मऩत्तिऩऩाय् इरुन्दुगॊण्डु तैरियत् तैयो आऩन्दमागिय सान्दियैयो अडैयादावऩाय् इरुक्किऱेऩ्।
+
+</details>
+
+</details>
+
+  
+कस्मात् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Why;
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩ् ऎऩिल्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.24॥ करालत्व-प्रपञ्चनेन स्व-व्यथामेवाह -- **नभ इति।** नभः-स्पृशं
-व्योम-व्यापिनम्।  
+॥11.24॥ करालत्व-प्रपञ्चनेन स्व-व्यथामेवाह -- **नभ इति।** नभः-स्पृशं व्योम-व्यापिनम्।  
 दीप्तम् अग्निवज्जाज्वल्यमानम्।  
-व्यात्ताननं विस्तारित-मुखम्।
-दीप्त-विशाल-नेत्रं रक्त-नेत्रमित्य् अर्थः।  
-हि प्रत्यक्षं त्वा त्वां दृष्ट्वा
-प्रव्यथितान्तरात्मा प्रकर्षेण व्यथित-चित्तो धृतिं धैर्यं न विन्दामि न लभे
-शमं च शान्तिं स्वास्थ्यं च न लभे हे विष्णो व्यापक; भयानकं त्वद्-आक्रान्तं
-देशं त्यक्त्वान्यत्र गन्तुम् अशक्यं तव व्यापकत्वाद् इति भावः।
+व्यात्ताननं विस्तारित-मुखम्। दीप्त-विशाल-नेत्रं रक्त-नेत्रमित्य् अर्थः।  
+हि प्रत्यक्षं त्वा त्वां दृष्ट्वा प्रव्यथितान्तरात्मा प्रकर्षेण व्यथित-चित्तो धृतिं धैर्यं न विन्दामि न लभे शमं च शान्तिं स्वास्थ्यं च न लभे हे विष्णो व्यापक; भयानकं त्वद्-आक्रान्तं देशं त्यक्त्वान्यत्र गन्तुम् अशक्यं तव व्यापकत्वाद् इति भावः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥11.24॥ स्व-व्यथायां कारणम् आह -- नभ इति।  
-नभः-स्पृशं द्यु-स्पृशं; दीप्तं
-ज्वलितं; अनेके नाना भयंकरा वर्णा यस्मिन् तं; व्याक्तानि विवृतानि
-भयंकराणि मुखानि यस्मिन्तं प्रज्वलितानि विस्तीर्णानि नेत्राणि यस्मिन्तं;
-त्वां दृष्ट्वा प्रव्यथितश् चलितो ऽन्तरात्मा मनो यस्य सो ऽयं धैर्यं न लभे
-अतएव शमं मनस्तुष्टिं न लभे।  
-व्यापनशीलता तव मया दृष्टा ऽधुना
-द्रष्टुमसमर्थो ऽस्मीति सूचयन्नाह हे विष्णो  
-इति; व्यापनशीलस्त्वं मनोगतम् अपि
-जानासीति वा संबोध-नाशयः।
+नभः-स्पृशं द्यु-स्पृशं; दीप्तं ज्वलितं; अनेके नाना भयंकरा वर्णा यस्मिन् तं; व्याक्तानि विवृतानि भयंकराणि मुखानि यस्मिन्तं प्रज्वलितानि विस्तीर्णानि नेत्राणि यस्मिन्तं; त्वां दृष्ट्वा प्रव्यथितश् चलितो ऽन्तरात्मा मनो यस्य सो ऽयं धैर्यं न लभे अतएव शमं मनस्तुष्टिं न लभे।  
+व्यापनशीलता तव मया दृष्टा ऽधुना द्रष्टुमसमर्थो ऽस्मीति सूचयन्नाह हे विष्णो  
+इति; व्यापनशीलस्त्वं मनोगतम् अपि जानासीति वा संबोध-नाशयः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥11.24॥ भयानकत्वम् एव प्रपञ्चयति -- नभः-स्पृशम् इति।  
-न केवलं प्रव्यथित एवाहं
-त्वां दृष्ट्वा किंतु प्रव्यथितो ऽन्तरात्मा मनो यस्य सोहं धृतिं धैर्यं
-देहेन्द्रियादि-धारण-सामर्थ्यं शमं च मनः-प्रसादं न विन्दामि न लभे।  
-हे
-विष्णो; त्वां कीदृशम्।  
-नभःस्पृशमन्तरिक्षव-व्यापिनं दीप्तं ज्वलितं
-अनेक-वर्णं भयं-कर-नाना-संस्थान-युक्तम् व्यात्ताननं विवृत-मुखं दीप्त-विशाल-नेत्रं
-प्रज्वलित-विस्तीर्ण-चक्षुषं त्वां दृष्ट्वा हि एव प्रव्यथितान्तरात्माहं
-धृतिं शमं च न विन्दामीत्यन्वयः।
+न केवलं प्रव्यथित एवाहं त्वां दृष्ट्वा किंतु प्रव्यथितो ऽन्तरात्मा मनो यस्य सोहं धृतिं धैर्यं देहेन्द्रियादि-धारण-सामर्थ्यं शमं च मनः-प्रसादं न विन्दामि न लभे।  
+हे विष्णो; त्वां कीदृशम्।  
+नभःस्पृशमन्तरिक्षव-व्यापिनं दीप्तं ज्वलितं अनेक-वर्णं भयं-कर-नाना-संस्थान-युक्तम् व्यात्ताननं विवृत-मुखं दीप्त-विशाल-नेत्रं प्रज्वलित-विस्तीर्ण-चक्षुषं त्वां दृष्ट्वा हि एव प्रव्यथितान्तरात्माहं धृतिं शमं च न विन्दामीत्यन्वयः।
 </details>
 
 <details><summary>रामरायः - २४</summary>
@@ -720,6 +769,10 @@ steadiness; ca, and; samam, peace, calmness of mind. Why;
 <details><summary>Mahadeva Sastri</summary>
 
 On seeing Thee (Thy Form) touching the sky, blazing in many colours, with mouths wide open, with large fiery eyes, I am terrified at heart and find no courage nor peace, O Vishṇu.
+
+Many colours; fearful, putting on different shapes.
+
+Wherefore?—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -735,6 +788,26 @@ On seeing Thee (Thy Form) touching the sky, blazing in many colours, with mouths
 धृतिं धैर्यं शमं तुष्टिं च न विन्दामि नोपलभ इत्यर्थः ।  
 दृश्यमाने ऽपि भगवद्-रूपे धृति-तुष्टयभावे हेत्वन्तरमाह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-अर्जुनस्य विश्वरूपदर्शनेन व्यथितत्वे हेतुमेव प्रपञ्चयतिनभ इति । व्याख्या-हे विष्णो, त्वां विश्वरूपधरं नभःस्पृशं द्युस्पर्शम्, दीप्तं प्रज्वलितम् अनेकवर्णम् अनेके अनल्पा वर्णा भयङ्करा नानासंस्थाना यस्मिन् तम्, व्यात्ताननं व्यात्तानि विवृतानि आननानि मुखानि यस्य तम्, दीप्तविशालनेत्रं दीप्तानि प्रज्वलितानि विशालानि विस्तीर्णानि नेत्राणि यस्य तम् दृष्ट्वा हीति प्रत्यक्षम् । प्रव्यथितान्तरात्मा प्रव्यथितः प्रभीतः, अन्तरात्मा मनो यस्य सः सन्, अहं धृतिं धैर्यम्, शमम्, शान्तिं च न विन्दामि न लभे ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे विष्णो, नभः स्पृशतीति नभःस्पृशं दीप्तं प्रज्वलितं भयंकरानेकवर्णं व्यात्ताननं विवृतमुखं दीप्तविशालनेत्रं त्वां दृष्ट्वा प्रव्यथितान्तरात्मा भीतमनस्कोऽहं धृतिं धैर्यं शमं चेन्द्रियप्रसादं न विन्दामि न लभे ।  
+न केवलं धैर्यभ्रंशमात्रम्, किं तु मोहितोऽपि जातोऽस्मीत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+नभःस्पृशमिति । हे विष्णो ! वेष्टयति व्याप्नोतीति विष्णुः तत्संबुद्धौ हे विष्णो! हे व्यापनशील! अहं त्वां अभिनवरूपं दृष्ट्वा अवलोक्य धृतिं धैर्यं चेत्यपरं शमं शांतिं न विंदामि न लभे । कथंभूतः अहम्। प्रव्यथितांतरात्मा प्रव्यथितः दुःखितः अंतरात्मा मनो यस्य सः प्रव्यथितांतरात्मा । कथंभूतं त्वाम् । नभःस्पृशं नभः आकाशं स्पृशतीति नभःस्पृक् तं अंतरिक्षव्यापिनम् । पुनः कथंभूतम् । दीप्तं तेजोमयम् । पुनः कथंभूतम् । अनेकवर्णं अनेके बहवः वर्णाः यस्य सः तं अनेकवर्णम् । पुनः कथंभूतम् । व्यात्ताननं व्यात्तानि विवृतानि आननानि मुखानि यस्य सः तं व्यात्ताननम्। पुनः कथंभूतम् । दीप्तविशालनेत्र विशालानि विस्तीर्णानि च तानि नेत्राणि च विशालनेत्राणि दीप्तानि विशालनेत्राणि यस्य सः दीप्तविशालनेत्रः तम् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+नभ इति। व्यात्ताननं व्यात्तानि विवृतान्याननानि यस्यासौ व्यात्ताननः।
 </details>
 </details>
 
@@ -756,6 +829,18 @@ On seeing Thee (Thy Form) touching the sky, blazing in many colours, with mouths
 <details><summary>Subba Rau</summary>
 
 Thee, touching heaven, blazing, of many hues, with open mouth, and shining vast-orbed eyes, having seen Thee, agitated in mind, I do not find my strength or peace, O Vishnu.
+
+V. Sama: Sukha, happy state of mind, peace. (24.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु तत्र कारणम्– नभःस्पृशमिति ॥ त्वा त्वां दृष्ट्वा हि इति स्वानुभवसिद्धतोच्यते । प्रव्यथितो ऽन्तरात्मा मनो यस्यासौ तथोक्तः । धृतिं न विन्दामि धैर्यं न लभे शमम् उपशमं मनस्तुष्टिं च । विष्णुशब्दार्थो दशम उक्तः ॥ २४ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+न केवलं प्रव्यथित एवाहं त्वां दृष्ट्वा, किन्तु प्रथितोऽन्तरात्मा मनो यस्य सोऽहं। धृतिं धैर्यं देहेन्द्रियादिधारणसामर्थ्यं शमं च मनःप्रसादं न विन्दामि न लभे। हे विष्णो त्वां कीदृशम् ? नभःस्पृशम् अन्तरिक्षव्यापिनः दीप्तम् प्रज्वलितम् अनेकवर्णं भयङ्करनानासंस्थानयुक्तं व्यात्ताननं विवृतमुखं दीप्तविशालनेत्रं प्रज्वलितविस्तीर्णचक्षुषम्। त्वां दृष्ट्वा हि एव प्रव्यथितान्तरात्मा धृतिं शमं च न विन्दामीत्यन्वयः।
 </details>
 </details>
 
@@ -795,15 +880,7 @@ Thee, touching heaven, blazing, of many hues, with open mouth, and shining vast-
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.24॥ किञ्च केवलस्वाधिष्ठितदेहाध्यासेन जीवस्यैव न भयं; किन्तु
-त्वदंशस्यान्तरात्मनोऽपि भयं समुत्पन्नमित्याह -- नभस्स्पृशमिति। नभ आकाशं
-स्पृशति तदाकाशव्यापि ज्ञातुमशक्यम्। दीप्तं प्रज्वलत्तेजोराशिं
-ध्यानैकयोग्यम्। अनेकवर्णम् अनेके शुक्ललोहितादयो वर्णा यस्य तं
-निश्चययोग्यम्। व्यात्ताननं व्यात्तानि प्रसारितानि आननानि यस्य तं
-प्रार्थनायोग्यम्; दीप्तविशालनेत्रंदीप्तानि ज्वलद्रूपाणि विशालानि
-नेत्राणि यस्य तं दर्शनायोग्यम्। एतादृशं त्वां दृष्ट्वा प्रव्यथितः
-अतरात्मा यस्य तादृशो हि निश्चयेन धृतिं धैर्यं शमं च शान्तिं; न विन्दामि
-न प्राप्नोमीत्यर्थः। स्वरक्षणार्थं विष्णो इति सम्बोधनम्।
+॥11.24॥ किञ्च केवलस्वाधिष्ठितदेहाध्यासेन जीवस्यैव न भयं; किन्तु त्वदंशस्यान्तरात्मनोऽपि भयं समुत्पन्नमित्याह -- नभस्स्पृशमिति। नभ आकाशं स्पृशति तदाकाशव्यापि ज्ञातुमशक्यम्। दीप्तं प्रज्वलत्तेजोराशिं ध्यानैकयोग्यम्। अनेकवर्णम् अनेके शुक्ललोहितादयो वर्णा यस्य तं निश्चययोग्यम्। व्यात्ताननं व्यात्तानि प्रसारितानि आननानि यस्य तं प्रार्थनायोग्यम्; दीप्तविशालनेत्रंदीप्तानि ज्वलद्रूपाणि विशालानि नेत्राणि यस्य तं दर्शनायोग्यम्। एतादृशं त्वां दृष्ट्वा प्रव्यथितः अतरात्मा यस्य तादृशो हि निश्चयेन धृतिं धैर्यं शमं च शान्तिं; न विन्दामि न प्राप्नोमीत्यर्थः। स्वरक्षणार्थं विष्णो इति सम्बोधनम्।
 </details>
 </details>
 
@@ -813,11 +890,43 @@ Thee, touching heaven, blazing, of many hues, with open mouth, and shining vast-
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.24॥ न केवलं भीतोऽहमित्येतावदेव अपि तु **-- नभःस्पृशमिति।** नभः
-स्पृशतीति नभःस्पृक्तं। अन्तरिक्षव्यापिनमित्यर्थः। दीप्तं तेजोयुक्तम्।
-अनेके वर्णा यस्य तमनेकवर्णम्; व्यात्तानि विवृतान्याननानि यस्य तम्;
-दीप्तानि विशालानि नेत्राणि यस्य तम् एवंभूतं त्वां दृष्ट्वा
-प्रव्यथितोऽन्तरात्मा मनो यस्य सोऽहम् धृतिं धैर्यमुपशमं च न लभे।
+॥11.24॥ न केवलं भीतोऽहमित्येतावदेव अपि तु **-- नभःस्पृशमिति।** नभः स्पृशतीति नभःस्पृक्तं। अन्तरिक्षव्यापिनमित्यर्थः। दीप्तं तेजोयुक्तम्। अनेके वर्णा यस्य तमनेकवर्णम्; व्यात्तानि विवृतान्याननानि यस्य तम्; दीप्तानि विशालानि नेत्राणि यस्य तम् एवंभूतं त्वां दृष्ट्वा प्रव्यथितोऽन्तरात्मा मनो यस्य सोऽहम् धृतिं धैर्यमुपशमं च न लभे।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/24_nabhaHspRshan.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+शमम् उपशमम् ॥२४॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+तथैतद्-रूपोपसंहार-फलकं दैन्यं प्रकाशयन्न् आह नभः-स्पृशम् इति द्वाभ्याम् । अहं च त्वां दृष्ट्वा प्रव्यथितान्तरात्मा भीतोद्विग्न-मनाः सन् धृतिम् उपशमं च न विन्दामि न लभे । हे विष्णो ! कीदृशं ? नभः-स्पृशम् अन्तरीक्ष-व्यापिनम् व्यात्ताननं विसृतास्यम् । व्यक्तार्थम् अन्यत् । अत्र काल-रूपत्व-दर्शन-हेतुको भयानक-रसः स्वस्योक्तः ॥२४॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/24_nabhaHspRshan.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+अहं त्वतिव्याकुलचित्तोऽस्मीत्याह-नभःस्पृशामिति । अत्र नभःशब्दो “ योऽस्याध्यक्षः परमे व्योमन् तदक्षरे परमे व्योमन् ” इत्यादिश्रुत्यभिहितप्रकृत्यतीतपरमव्योमवाचकः सर्वविकाराश्रयभूतत्रिगुणाश्रयप्रकृतेः सर्वावस्थावस्थितस्य पुरुषस्य चाश्रयतया वर्तमानत्वान्नभः परमव्योम स्पृशते इति नभस्पृशं, दीप्तं प्रज्वलितम्, अनेके सितकृष्णपीतादयो वर्णा यस्य तमनेकवर्णं व्यात्तानि विवृतानि आननानि यस्य तं, दीप्तानि विशालानि नेत्राणि यस्य तमेवंभूतं त्वां दृष्ट्वा प्रव्यथितान्तरात्मा प्रकर्षेण व्यथितान्तःकरणोऽहं धृतिं देहधारणं न विन्दामि न लभे । शमं चेन्द्रियाणां शान्तिं च न लभे । हे विष्णो बाह्याभ्यन्तरव्यापक मम बाह्याभ्यन्तरव्यथां त्वं जानासीत्यभिप्रायः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे विष्णो नभःस्पृशं आकाशस्पर्शि दीप्तं प्रकाशमानं अनेकवर्णं बहुवर्णयुक्तं व्यात्ताननं विवृतास्यं तीप्तविशालनेत्रं दीप्तं प्रकाशमानं विशालं च नेत्रं यस्य तादृशं त्वां दृष्ट्वा प्रव्यथितान्तरात्मा भीतमनस्कः अहं धृतिं धैर्यं न विन्दामि न प्राप्नोमि शमं शान्तिं च न प्राप्नोमि ॥ २४ ॥
+</details>
 
 </details>
 
@@ -828,8 +937,7 @@ Thee, touching heaven, blazing, of many hues, with open mouth, and shining vast-
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.24 When I behold You touching the Supreme Heaven, shining,
-multicoloured, with yawning mouths and large resplendent eyes, my inner being trembles in fear. I am unable to find support or peace, O Visnu.
+11.24 When I behold You touching the Supreme Heaven, shining, multicoloured, with yawning mouths and large resplendent eyes, my inner being trembles in fear. I am unable to find support or peace, O Visnu.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -854,19 +962,51 @@ multicoloured, with yawning mouths and large resplendent eyes, my inner being tr
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.24 नभःस्पृशम् touching the sky; दीप्तम् shining; अनेकवर्णम् in many colours; व्यात्ताननम् with mouths wide open; दीप्तविशालनेत्रम् with larve fiery eyes; दृष्ट्वा having seen; हि verily; त्वाम् Thee;
-प्रव्यथितान्तरात्मा terrified at heart; धृतिम् courage; न not; विन्दामि
-(I) find; शमम् peace; च and; विष्णो O Vishnu.Commentary Dhriti also means patience and strength. Sama also means control.The vision of the Cosmic Form has frightened Arjuna considerably.
+11.24 नभःस्पृशम् touching the sky; दीप्तम् shining; अनेकवर्णम् in many colours; व्यात्ताननम् with mouths wide open; दीप्तविशालनेत्रम् with larve fiery eyes; दृष्ट्वा having seen; हि verily; त्वाम् Thee; प्रव्यथितान्तरात्मा terrified at heart; धृतिम् courage; न not; विन्दामि (I) find; शमम् peace; च and; विष्णो O Vishnu.Commentary Dhriti also means patience and strength. Sama also means control.The vision of the Cosmic Form has frightened Arjuna considerably.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O Vishnu, seeing You touching the sky, blazing, of many hues, with gaping mouths and large fiery eyes, I am frightened at heart, and I feel neither fortitude nor peace.
+
+It is not that I am merely frightened, but also, O Vishnu, etc. Touching the sky, pervading the region between heaven and earth; blazing, glowing; of many hues, multi-coloured; having gaping mouths and many large fiery eyes: Seeing You of this form, I am frightened at heart, and I feel neither fortitude, steadiness, nor peace, equanimity.
 </details>
 
 <details><summary>Telang</summary>
 
 Seeing you, O Vishnu! touching the skies, radiant, possessed of many hues, with a gaping mouth, and with large blazing eyes, I am much alarmed in my inmost self, and feel no courage, no tranquillity.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Beholding thy mouths that are terrible in consequence of (their) tusks, and that are fierce (as the all-destroying fire at the end of the Yuga), I cannot recognise the points of the horizon nor can I command peace of mind.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+On seeing Thee touching the sky, shining in many a colour, with mouths wide open, with large fiery eyes, I am terrified at heart, and find no courage nor peace, O Vishnu.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+O Eyes of God! O Head!  
+My strength of soul is fled,  
+Gone is heart's force, rebuked is mind's desire!  
+When I behold Thee so,  
+With awful brows a-glow,  
+With burning glance, and lips lighted by fire
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Radiant, Thou touchest heaven, rainbow-hued, With opened mouths and shining vast-orbed eyes. My inmost self is quaking, having seen, My strength is withered, Vishnu, and my peace .(24)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Radiant Thou touchest heaven; rainbow-hued, With opened mouths and shining vast-orbed eyes. My inmost self is quaking, having seen, My strength is withered, Viṣhṇu, and my peace. (24)
+
+**नभःस्पृशं = नभः स्पृशति इति तं** heaven, touches, thus; **दीप्तं** shining; **अनेकवर्णं = अनेके वर्णाः यस्य तम्** various, colours, whose, him; **व्यात्ताननं = व्यात्तानि आननानि यस्य तम्** opened, mouths, whose, him; **दीप्तविशालनेत्रम् = दीप्तानि विशालानि नेत्राणि यस्य तम्** shining, large, eyes, him; **दृष्ट्वा** having seen; **हि** indeed; **त्वां** Thee; **प्रव्यथितांतरात्मा= प्रव्यथितः अन्तरात्मा यस्य सः** trembling, mind, whose, he; **धृतिं** strength; **न** not; **विंदामि** (I) find; **शमं** control; **च** and; **विष्णो** O Viṣhṇu.
 </details>
 </details>
 
@@ -877,58 +1017,32 @@ Seeing you, O Vishnu! touching the skies, radiant, possessed of many hues, with 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.24।। हे विष्णो ! आपके अनेक देदीप्यमान वर्ण हैं, आप आकाशको स्पर्श कर
-रहे हैं, आपका मुख फैला हुआ है आपके नेत्र प्रदीप्त और विशाल हैं। ऐसे आपको
-देखकर भयभीत अन्तःकरणवाला मैं धैर्य और शान्तिको प्राप्त नहीं हो रहा हूँ।
+॥11.24॥ हे विष्णो ! आपके अनेक देदीप्यमान वर्ण हैं, आप आकाशको स्पर्श कर रहे हैं, आपका मुख फैला हुआ है आपके नेत्र प्रदीप्त और विशाल हैं। ऐसे आपको देखकर भयभीत अन्तःकरणवाला मैं धैर्य और शान्तिको प्राप्त नहीं हो रहा हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.24।।***व्याख्या--***\[बीसवें श्लोकमें तो अर्जुनने विराट्रूपकी
-लम्बाई-चौड़ाईका वर्णन किया, अब यहाँ केवल लम्बाईका वर्णन करते हैं। \]
+॥11.24॥***व्याख्या--***\[बीसवें श्लोकमें तो अर्जुनने विराट्रूपकी लम्बाई-चौड़ाईका वर्णन किया, अब यहाँ केवल लम्बाईका वर्णन करते हैं। \]
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.24।। अर्जुन द्वारा अनुभव किया गया यह आसाधारण अद्भुत और उग्र दृश्य
-किसी एक स्थान पर केन्द्रित नहीं किया जा सकता था। वस्तुत; वह सर्वव्यापकता
-की सीमा तक फैला हुआ था। परन्तु; अर्जुन ने अपनी आन्तरिक दृष्टि में उसे एक
-परिच्छिन्न रूप और निश्चित आकार में देखा। अरूप गुणों (जैसे स्वतन्त्रता;
-प्रेम; राष्ट्रीयता इत्यादि) को जब भी हम बौद्धिक दृष्टि से समझते हैं; तब
-हम उसे एक निश्चित आकार प्रदान करते हैं; जो स्वयं के ज्ञान के लिए ही होता
-है; परन्तु कदापि इन्द्रियगोचर नहीं होता। इसी प्रकार; यद्यपि विराट् रूप
-तो विश्वव्यापी है; परन्तु अर्जुन को ऐसा अनुभव होता है; मानो; उसका कोई
-आकार विशेष है। किन्तु; पुन जब वह इस अनुभूत दृश्य का वर्णन करने का
-प्रयत्न करता है; तो उसके वचन उसकी ही भावनाओं को व्यक्त नहीं कर पाते और
-उसका अपना प्रयोजन ही सिद्ध नहीं हो पाता है। अर्जुन देखता है कि समस्त लोक
-उस विराट् पुरुष को देखकर भयभीत हो रहे हैं; जिसमें; बहुत मुख; नेत्र; बहुत
-बाहु; उरु और पैरों वाले; बहुत उदरों वाले आदि रूप हैं और वह कहता है; मैं
-भी भयभीत हो रहा हूँ। यह भी सबने अनुभव किया होगा कि यदि हम किसी उत्तेजित
-जनसमुदाय के मध्य अथवा सत्संग में होते हैं; तब वहाँ के वातावरण का हमारे
-मन पर भी उसी प्रकार का प्रभाव पड़ता है। सब लोक भयभीत हुये हैं; और अर्जुन
-स्वीकार करता है कि; मैं भी व्याकुल हो रहा हूँ। अपनी ही स्वीकारोक्ति के
-बाद उसे यह भय लगना एक क्षत्रिय पुरुष के लिए अपमानजनक और कायरता का लक्षण
-जान पड़ा। इसलिए; अपने भय को उचित सिद्ध करने के लिए वह उस भयंकर रूप को
-अनन्तरूप अर्थात् रूपविहीन बताते हुए कहता है कि विश्वरूप अपने में सबको
-समेटे हुए है। यह विराट् रूप आकाश को स्पर्श कर रहा है। असंख्य वर्णों से
-वह दीप्तमान हो रहा है। उसके विशाल आग्नेय नेत्र चमक रहे हैं। उसका मुख
-सबका भक्षण कर रहा है। यह सब सम्मिलित रूप में देवताओं के साहस को भी डगमगा
-देने वाला है। अर्जुन यह भी स्वीकार करता है कि इस रूप के दर्शन से मैं
-भयभीत हूँ मुझे न धैर्य प्राप्त हो रहा है और न शान्ति। यहाँ ध्यान देने की
-बात है कि इस प्रकार के संवेदनाशून्य भय की स्थिति में वह विश्वरूप को; हे
-विष्णो कहकर सम्बोधित करता है। जैसा कि मैनें प्रारम्भ में कहा है अर्जुन की
-अर्न्तदृष्टि में अत्यन्त स्पष्ट अनुभव हो रहा विराट् रूप; वस्तुत अनन्त
-परमात्मा का इस विश्व के नाम और रूपों के असीम विस्तार की दृष्टि से किया
-गया वर्णन है। गीता के विद्यार्थियों को इन सूक्ष्म विचारधाराओं का विस्मरण
-नहीं होने देना चाहिए जिन्हें व्यासजी ने परिश्रमी और लगनशील साधकों के लाभ
-के लिए गुप्त रख छोड़ा है अपने भय का कारण बताते हुए अर्जुन कहता है
+॥11.24॥ अर्जुन द्वारा अनुभव किया गया यह आसाधारण अद्भुत और उग्र दृश्य किसी एक स्थान पर केन्द्रित नहीं किया जा सकता था। वस्तुत; वह सर्वव्यापकता की सीमा तक फैला हुआ था। परन्तु; अर्जुन ने अपनी आन्तरिक दृष्टि में उसे एक परिच्छिन्न रूप और निश्चित आकार में देखा। अरूप गुणों (जैसे स्वतन्त्रता; प्रेम; राष्ट्रीयता इत्यादि) को जब भी हम बौद्धिक दृष्टि से समझते हैं; तब हम उसे एक निश्चित आकार प्रदान करते हैं; जो स्वयं के ज्ञान के लिए ही होता है; परन्तु कदापि इन्द्रियगोचर नहीं होता। इसी प्रकार; यद्यपि विराट् रूप तो विश्वव्यापी है; परन्तु अर्जुन को ऐसा अनुभव होता है; मानो; उसका कोई आकार विशेष है। किन्तु; पुन जब वह इस अनुभूत दृश्य का वर्णन करने का प्रयत्न करता है; तो उसके वचन उसकी ही भावनाओं को व्यक्त नहीं कर पाते और उसका अपना प्रयोजन ही सिद्ध नहीं हो पाता है। अर्जुन देखता है कि समस्त लोक उस विराट् पुरुष को देखकर भयभीत हो रहे हैं; जिसमें; बहुत मुख; नेत्र; बहुत बाहु; उरु और पैरों वाले; बहुत उदरों वाले आदि रूप हैं और वह कहता है; मैं भी भयभीत हो रहा हूँ। यह भी सबने अनुभव किया होगा कि यदि हम किसी उत्तेजित जनसमुदाय के मध्य अथवा सत्संग में होते हैं; तब वहाँ के वातावरण का हमारे मन पर भी उसी प्रकार का प्रभाव पड़ता है। सब लोक भयभीत हुये हैं; और अर्जुन स्वीकार करता है कि; मैं भी व्याकुल हो रहा हूँ। अपनी ही स्वीकारोक्ति के बाद उसे यह भय लगना एक क्षत्रिय पुरुष के लिए अपमानजनक और कायरता का लक्षण जान पड़ा। इसलिए; अपने भय को उचित सिद्ध करने के लिए वह उस भयंकर रूप को अनन्तरूप अर्थात् रूपविहीन बताते हुए कहता है कि विश्वरूप अपने में सबको समेटे हुए है। यह विराट् रूप आकाश को स्पर्श कर रहा है। असंख्य वर्णों से वह दीप्तमान हो रहा है। उसके विशाल आग्नेय नेत्र चमक रहे हैं। उसका मुख सबका भक्षण कर रहा है। यह सब सम्मिलित रूप में देवताओं के साहस को भी डगमगा देने वाला है। अर्जुन यह भी स्वीकार करता है कि इस रूप के दर्शन से मैं भयभीत हूँ मुझे न धैर्य प्राप्त हो रहा है और न शान्ति। यहाँ ध्यान देने की बात है कि इस प्रकार के संवेदनाशून्य भय की स्थिति में वह विश्वरूप को; हे विष्णो कहकर सम्बोधित करता है। जैसा कि मैनें प्रारम्भ में कहा है अर्जुन की अर्न्तदृष्टि में अत्यन्त स्पष्ट अनुभव हो रहा विराट् रूप; वस्तुत अनन्त परमात्मा का इस विश्व के नाम और रूपों के असीम विस्तार की दृष्टि से किया गया वर्णन है। गीता के विद्यार्थियों को इन सूक्ष्म विचारधाराओं का विस्मरण नहीं होने देना चाहिए जिन्हें व्यासजी ने परिश्रमी और लगनशील साधकों के लाभ के लिए गुप्त रख छोड़ा है अपने भय का कारण बताते हुए अर्जुन कहता है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.24।। हे विष्णो! आकाश के साथ स्पर्श किये हुए देदीप्यमान अनेक रूपों
-से युक्त तथा विस्तरित मुख और प्रकाशमान विशाल नेत्रों से युक्त आपको देखकर
-भयभीत हुआ मैं धैर्य और शान्ति को नहीं प्राप्त हो रहा हूँ।।
+॥11.24॥ हे विष्णो! आकाश के साथ स्पर्श किये हुए देदीप्यमान अनेक रूपों से युक्त तथा विस्तरित मुख और प्रकाशमान विशाल नेत्रों से युक्त आपको देखकर भयभीत हुआ मैं धैर्य और शान्ति को नहीं प्राप्त हो रहा हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+क्योंकि हे विष्णो! आकाशको स्पर्श करनेवाले, देदीप्यमान, अनेक वर्णोंसे युक्त तथा फैलाये हुए मुख और प्रकाशमान विशाल नेत्रोंसे युक्त आपको देखकर भयभीत अन्तःकरणवाला मैं धीरज और शान्ति नहीं पाता हूँ॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.24॥ आकाश को छूते, अनेकों प्रकार (वर्णों) वाले आपके दीप्तमान रूप, जिनके खुले हुये विशाल मुख हैं और प्रज्वलित (दिप्तमान) विशाल नेत्र हैं - आपके इस रुप को देख कर मेरी अन्तर आत्मा भयभीत (प्रव्यथित) हो रही है । न मुझे धैर्य मिल रहा हैं, हे विष्णु, और न ही शान्ति ।
 </details>
 </details>
 

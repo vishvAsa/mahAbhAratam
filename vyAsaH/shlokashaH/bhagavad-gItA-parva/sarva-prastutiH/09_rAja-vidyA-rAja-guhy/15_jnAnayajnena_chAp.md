@@ -16,7 +16,7 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/15_jnAnayajnena_chAp.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 ज्ञानयज्ञेन चाप्यन्ये यजन्तो मामुपासते।  
 एकत्वेन पृथक्त्वेन बहुधा विश्वतोमुखम्॥9.15॥
@@ -33,6 +33,7 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 ॥9.15॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥9.15॥ "भजन्त्य् अनन्यमनसः" इत्य् अनन्य-मनस्त्वेन प्रथमम् उपासनं विशेषितं, ततश् च कीर्तनादिभिर् अन्तरङ्गैः। अथ वेद्याकार-विशेष-प्रदर्शनेनापि तद् एव विशेष्यते -- **ज्ञान-यज्ञेन** इत्यादिना "सद्-असच् चाहम् अर्जुन" [9।19] इत्य् अन्तेन।
@@ -42,6 +43,7 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 **अन्ये अपि** महात्मानः पूर्वोक्तैः कीर्तनादिभिर् ज्ञानाख्येन **यज्ञेन च यजन्तो माम् उपासते।** कथम्? **बहुधा पृथक्त्वेन** जगद्-आकारेण **विश्वतोमुखं** विश्व-प्रकारम् अवस्थितं **माम् एकत्वेनोपासते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Other high-minded persons worship Me by singing My names, etc., already described; and they also perform the sacrifice called knowledge. They worship Me, who, by being 'characterised by diversity in various ways' in the form of the cosmos, is a multiform, namely, having all entities as modes (Prakaras) and also as One (the Prakari).
@@ -60,6 +62,7 @@ Other high-minded persons worship Me by singing My names, etc., already describe
 **एतद् उक्तं भवति --** भगवान् वासुदेव एव नाम-रूप-विभागानर्हातिसूक्ष्म-चिद्-अचिद्-वस्तु-शरीरः सन् सत्य-सङ्कल्पो विविध-विभक्त-नाम-रूप-स्थूल-चिद्-अचिद्-वस्तु-शरीरः स्याम् इति सङ्कल्प्य, स एक एव देव-तिर्यङ्-मनुष्य-स्थावराख्य-विचित्र-जगच्-छरीरो ऽवतिष्ठत इत्य् अनुसन्दधानाश् च माम् उपासते इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The purport is this: The Lord Vasudeva alone, having the body comprising animate and inanimate entities in an extremely subtle form (in the state of Cosmic dissolution) incapable of distinctness by name and form, resolves by His unfailing true will power: 'May I become embodied in gross animate and inanimate entities, distinguished variously by name and form.' He alone then abides, with the variegated cosmos as His body, comprising gods, animals, men and immobile things. They worship Me by contemplating on Me thus.
@@ -79,6 +82,7 @@ The purport is this: The Lord Vasudeva alone, having the body comprising animate
 तथा हि विश्व-शरीरो ऽहम् एवावस्थित इत्य् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore Sri Krsna declares: 'I, having the universe for My body, alone abide'.
@@ -88,7 +92,23 @@ Therefore Sri Krsna declares: 'I, having the universe for My body, alone abide'.
 
 <details><summary>Govindacharya</summary>
 
-'Others again worship Me with the Sacrifice of Knowledge,footnote{Or what may be called the 'homage of intellectual worship'.} and (so) meditate on Me as the Unity, the Distinctivity, the Diversity, the Infinity?'footnote{This verse explains the pure mental form of contemplative devotion without bodily service).}
+'Others again worship Me with the Sacrifice of Knowledge,[^gov_v_9_15_1] and (so) meditate on Me as the Unity, the Distinctivity, the Diversity, the Infinity?'[^gov_v_9_15_2]
+
+[^gov_v_9_15_1]: Or what may be called the 'homage of intellectual worship'.
+
+[^gov_v_9_15_2]: This verse explains the pure mental form of contemplative devotion without bodily service).
+
+Others, the great-souled, there are, who by means of the aforesaid methods of hymning etc., meditate on Me with what is called the 'Knowledge-Sacrifice.'[^gov_9_15_1] How? By reflecting Me as the Unity comprising the infinite varied diversity displayed in the form of the Kosmos. The gist of the teaching here is, thus, this:—
+
+[^gov_9_15_1]: Or what may be called the 'homage of intellectual worship'.
+
+The Blessed Lord Vāsudeva[^gov_9_15_2] alone is (the Unity) having as his body in the most tenuous subtle state, the Principles of Intelligents (chit) and Non-Intelligents (achit), having no names, forms or divisions (or partition). By His unopposable Will he resolves: 'I shall be as My manifested mode having for My body the Principles of Intelligents and Non-Intelligents in their gross state, having names, forms and divisions.'
+
+[^gov_9_15_2]: See note 2, p: 246.
+
+Hence, He Himself, the Unity, is seen as in His manifested Kosmic body, exhibiting the marvellous variety of existences, such as the devas, Hes the human, the animal and the stationary kingdoms. Contemplating Me thus, do they worship Me.
+
+And therefore do I declare that I am the Kosmic-constitutioned:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -413,6 +433,13 @@ Brahman which was ONE became MANY can be known only from Shastras. That kind of
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Other devotees also worship Me (Bhagavaan Sri-Krishna) through the offering of Jnaana-Yajna (Sacrifice of Knowledge). They know Me as one with diversity in numerous ways and in multiple forms and as One having all the entities as My body.
+
+(These multiple forms can be seen in the Cosmic Form – ViSwa-Ruupa of Bhagavaan Sri-Krishna, with Primal-Matter known as PrakRuthi or Mahath, Ahamkaara and the other 24 thaththva-s making up to become the Cosmic Shell – Brahmaanda. There are 14 worlds in our Brahmaanda, and there are Millions of such Brahmaanda-s, each presided by a Brahma. Each Brahmaanda is filled with Trillions of Souls, in different bodies of gods, humans, animals and plants. All the Millions of Brahmaanda-s are pervaded by Bhagavaan Sri-Krishna and function under His control).
+</details>
 </details>
 
 </div>
@@ -424,123 +451,107 @@ Sloka
 
 ॥9.15॥ -- --,**ज्ञान-यज्ञेन** ज्ञानम् एव भगवद्-विषयं यज्ञः  
 तेन ज्ञान-यज्ञेन; **यजन्तः** पूजयन्तः **  
-माम्** ईश्वरं **च अपि अन्ये** अन्याम् उपासनां परित्यज्य **उपासते।** तच् च ज्ञानम् -- **एकत्वेन**  
-एकम् एव परं ब्रह्म इति परमार्थ-दर्शनेन यजन्तः उपासते।  
+माम्** ईश्वरं **च अपि अन्ये** अन्याम् उपासनां परित्यज्य **उपासते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+9.15 Anye, others, giving up others forms of adoration; ca, verily; upasate, worship; mam, Me, God; yajantah, by adoring, glorifying; api, exclusively; jnana-yajnene ekatvena, through the sacrifice of the knowledge of oneness-knowledge of God itself being the sacrifice; and that knowledge consists in the realization of the highest truth that the supreme Brahman is verily one.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+॥9.15॥ वे किसकिस प्रकारसे उपासना करते हैं सो कहते हैं --, कुछ ( ज्ञानीजन ) दूसरी उपासनाओंको छोड़कर भगवद्विषयक ज्ञानरूप यज्ञसे मेरा पूजन करते हुए उपसना किया करते हैं अर्थात् परमब्रह्म परमात्मा एक ही है; ऐसे एकत्वरूप परमार्थज्ञानसे पूजन करते हुए मेरी उपासना करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥9.15॥ उपासनप्रकारभेदप्रतिपित्सया पृच्छति -- **ते केनेति।** तत्प्रकारभेदोदीरणार्थं श्लोकमवतारयति -- **उच्यत इति।** इज्यते पूज्यते परमेश्वरोऽनेनेति प्रकृते ज्ञाने यज्ञशब्दः। ईश्वरं चेति चकारोऽवधारणे।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऱ्ऱ उबासऩैगळैट्टु विट्टु पगवत्विषयमान ञाऩरूब यक्ञत्तिऩाल् ईस्वरऩागिय ऎऩ्ऩै पूजिक्किऱार्गळ्। परमात्मा ऒरुवऩे ऎऩ्ऱएगत्तुवरूब परमार्त्त ञाऩत्तिऩाल् पूजै सॆय्बवर्गळ् ऎऩ्ऩैये उबासिक्किऱार्गळ्।
+
+</details>
+
+</details>
+
+तच् च ज्ञानम् -- **एकत्वेन**  
+एकम् एव परं ब्रह्म इति परमार्थ-दर्शनेन यजन्तः उपासते।   
 केचिच् च **पृथक्त्वेन, आदित्य-चन्द्रादि-भेदेन  
 स एव भगवान् विष्णुः अवस्थितः इति उपासते।  
 केचित्** बहुधा **अवस्थितः स एव भगवान् सर्वतो मुखः विश्वरुपः  
 इति तं विश्वरूपं सर्वतो-मुखं बहुधा बहु-प्रकारेण उपासते॥  
 यदि बहुभिः प्रकारैः उपासते; कथं त्वामेव उपासते इति; अत आह --,**
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.15॥ -- --,**ज्ञानयज्ञेन** ज्ञानमेव भगवद्विषयं यज्ञः तेन ज्ञानयज्ञेन; **यजन्तः** पूजयन्तः **माम्** ईश्वरं **च अपि अन्ये** अन्याम् उपासनां परित्यज्य **उपासते।** तच्च ज्ञानम् -- **एकत्वेन** एकमेव परं ब्रह्म इति परमार्थदर्शनेन यजन्तः उपासते। केचिच्च **पृथक्त्वेन, आदित्यचन्द्रादिभेदेन स एव भगवान् विष्णुः अवस्थितः इति उपासते। केचित्** बहुधा **अवस्थितः स एव भगवान् सर्वतोमुखः विश्वरुपः इति तं विश्वरूपं सर्वतोमुखं बहुधा बहुप्रकारेण उपासते॥ यदि बहुभिः प्रकारैः उपासते; कथं त्वामेव उपासते इति; अत आह --,**
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.15 Anye, others, giving up others forms of adoration; ca, verily;
-upasate, worship; mam, Me, God; yajantah, by adoring, glorifying; api,
-exclusively; jnana-yajnene ekatvena, through the sacrifice of the
-knowledge of oneness-knowledge of God itself being the sacrifice; and
-that knowledge consists in the realization of the highest truth that the
-supreme Brahman is verily one. Adoring with that (knowledge) they
-worship Me. And some others Me prthaktvena, multifariously-in different
-forms as the sun, moon, etc. They worship (Me) by thinking that, Visnu
-who is God Himself exists in different forms as the sun etc. Still
-others worship Me thinking that, that very God who is visvatomukhah,
-mulitiformed, who has His facr everywhere, i.e., who is the Cosmic
-Person; exists bahudha, variously. In numerous ways they worship Him,
-the Cosmic Person, who has His face everywhere. 'If they worship in
-numerous ways, how is it that they worship You alone;' Hence the Lord
-says:
+Adoring with that (knowledge) they worship Me. And some others Me prthaktvena, multifariously-in different forms as the sun, moon, etc. They worship (Me) by thinking that, Visnu who is God Himself exists in different forms as the sun etc. Still others worship Me thinking that, that very God who is visvatomukhah, mulitiformed, who has His facr everywhere, i.e., who is the Cosmic Person; exists bahudha, variously. In numerous ways they worship Him, the Cosmic Person, who has His face everywhere. 'If they worship in numerous ways, how is it that they worship You alone;' Hence the Lord says:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.15॥ वे किसकिस प्रकारसे उपासना करते हैं सो कहते हैं --, कुछ (
-ज्ञानीजन ) दूसरी उपासनाओंको छोड़कर भगवद्विषयक ज्ञानरूप यज्ञसे मेरा पूजन
-करते हुए उपसना किया करते हैं अर्थात् परमब्रह्म परमात्मा एक ही है; ऐसे
-एकत्वरूप परमार्थज्ञानसे पूजन करते हुए मेरी उपासना करते हैं। और कोईकोई
-पृथक् भावसे अर्थात् आदित्य; चन्द्रमा आदिके भेदसे इस प्रकार समझकर उपासना
-करते हैं कि वही भगवान् विष्णु; सूर्य आदिके रूपमें स्थित हुए हैं। तथा
-कितने ही भक्त ऐसा समझकर कि वही सब ओर मुखवाले विश्वमूर्ति भगवान् अनेक
-रूपसे स्थित हो रहे हैं। उन विश्वरूप विराट् भगवान्हीकी विविध प्रकारसे
-उपासना करते हैं।
+और कोईकोई पृथक् भावसे अर्थात् आदित्य; चन्द्रमा आदिके भेदसे इस प्रकार समझकर उपासना करते हैं कि वही भगवान् विष्णु; सूर्य आदिके रूपमें स्थित हुए हैं। तथा कितने ही भक्त ऐसा समझकर कि वही सब ओर मुखवाले विश्वमूर्ति भगवान् अनेक रूपसे स्थित हो रहे हैं। उन विश्वरूप विराट् भगवान्हीकी विविध प्रकारसे उपासना करते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.15॥ उपासनप्रकारभेदप्रतिपित्सया पृच्छति -- **ते केनेति।**
-तत्प्रकारभेदोदीरणार्थं श्लोकमवतारयति -- **उच्यत इति।** इज्यते पूज्यते
-परमेश्वरोऽनेनेति प्रकृते ज्ञाने यज्ञशब्दः। ईश्वरं चेति चकारोऽवधारणे।
-देवतान्तरध्यानत्यागमपिशब्दसूचितं दर्शयति -- **अन्यामिति।** अन्ये
-ब्रह्मनिष्ठामिति यावत्। ज्ञानयज्ञमेव विभजते -- **तच्चेति।**
-उत्तमाधिकारिणामुपासनमुक्त्वा मध्यमानामधिकारिणामुपासनप्रकारमाह --
-**केचिच्चेति।** तेषामेव प्रकारान्तरेणोपासनमुदीरयति -- **केचिदिति।**
-बहुप्रकारेणाग्न्यादित्यादिरूपेणेति यावत्।
+देवतान्तरध्यानत्यागमपिशब्दसूचितं दर्शयति -- **अन्यामिति।** अन्ये ब्रह्मनिष्ठामिति यावत्। ज्ञानयज्ञमेव विभजते -- **तच्चेति।** उत्तमाधिकारिणामुपासनमुक्त्वा मध्यमानामधिकारिणामुपासनप्रकारमाह -- **केचिच्चेति।** तेषामेव प्रकारान्तरेणोपासनमुदीरयति -- **केचिदिति।** बहुप्रकारेणाग्न्यादित्यादिरूपेणेति यावत्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सिलर् सूरियऩ् वेऱु सन्दिरऩ् वेऱु ऎऩ्ऱबेदरूबमाग अन्द पगवाऩ् विष्णुवे अन्द सूरियऩ् मुदलिय रूबमाग इरुक्किऱार् ऎऩ्ऱु उबासिक्किऩ्ऱऩर्।
+
+सिलर् अनेग विदमाग इरुक्किऩ्ऱअवरे पगवाऩ् (सर्वदो मुग) ऎङ्गुम् मुगम् उळ्ळवर् विस्वरूबर् ऎऩ्ऱु अन्द सर्वदोमुग मायुळ्ळ विस्वरूबरै अनेग पिरगारमाग उबासिक्किऱार्गळ्।
+
+अनेग विदमाग उबासिप्पवर्गळ् उम्मैये उबासिक्किऩ्ऱार् कळ् ऎऩ्बदु ऎव्वाऱु? अदै कूऱुगिऩ्ऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥9.15॥ ज्ञान-यज्ञेन निर्विकल्प-समाधिना पातञ्जलाः।  
-एकत्वेन अहम् एव
-भगवान् वासुदेव इत्यभेदेनौपनिषदाः।  
-पृथक्त्वेन अयम् ईश्वरो मम-स्वामीति
-बुद्ध्या प्राकृताः।  
-अन्ये पुनर् बहुधा बहु-प्रकारं विश्वतो-मुखं
-सर्वैर् द्वारैर् यत् किंचिद् दृष्टं तद् भगवत्-स्वरूपम् एव; यच्छ्रुतं
-तत्-तन्-नामैव; यद् दत्तं भुक्तं वा तत् तद् अर्पितम् एवेत्येवं विश्वतो-मुखं यथा
-स्यात् तथा माम् उपासते।
+एकत्वेन अहम् एव भगवान् वासुदेव इत्यभेदेनौपनिषदाः।  
+पृथक्त्वेन अयम् ईश्वरो मम-स्वामीति बुद्ध्या प्राकृताः।  
+अन्ये पुनर् बहुधा बहु-प्रकारं विश्वतो-मुखं सर्वैर् द्वारैर् यत् किंचिद् दृष्टं तद् भगवत्-स्वरूपम् एव; यच्छ्रुतं तत्-तन्-नामैव; यद् दत्तं भुक्तं वा तत् तद् अर्पितम् एवेत्येवं विश्वतो-मुखं यथा स्यात् तथा माम् उपासते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥9.15॥ एवम् उपासना-प्रकारः सर्वोपासक-साधारणो दर्शितः।  
-तत्रासाधारणं तम् आह --
-ज्ञानयज्ञेन।  
-ज्ञानम् एव परमात्म-विषयं तत्पूजनरुपत्वाद् यज्ञस् तेन ज्ञानयज्ञेन
-यजन्तः पूजयन्तः मां परमात्मानम् अन्ये उत्तमाः।  
-चकार उक्तानाम् अनुक्तानां
-च,साधारणानाम् उपासना-प्रकाराणां समुच्चयार्थः।  
-अपि शब्द
-इन्द्रादि-देवतोपासनापरित्यागार्थः।  
-तथाचान्यामुपासनां परित्यज्य माम् उपासत
-इत्य् अर्थः।  
+तत्रासाधारणं तम् आह -- ज्ञानयज्ञेन।  
+ज्ञानम् एव परमात्म-विषयं तत्पूजनरुपत्वाद् यज्ञस् तेन ज्ञानयज्ञेन यजन्तः पूजयन्तः मां परमात्मानम् अन्ये उत्तमाः।  
+चकार उक्तानाम् अनुक्तानां च,साधारणानाम् उपासना-प्रकाराणां समुच्चयार्थः।  
+अपि शब्द इन्द्रादि-देवतोपासनापरित्यागार्थः।  
+तथाचान्यामुपासनां परित्यज्य माम् उपासत इत्य् अर्थः।  
 तच् च ज्ञानम् एकम् एव परं ब्रह्मेति परमार्थ-दर्शनं तेन यजन्ते।  
-यत् तु
-अन्ये पूर्वोक्त-साधनानुष्ठानासमर्था ज्ञानयज्ञेनत्वं वाहम् अस्मि भगवो
-देवते ऽहं वै त्वमसि इत्यादि-श्रुत्युक्तम् अहं-ग्रहोपासनं ज्ञानमति
-तच्-चिन्त्यम्।  
-मुख्या-मुख्ययोर् मुख्ये संभवत्य-मुख्य-ग्रहणस्यान्याय्यत्वात्।
-एतेन ज्ञान-यज्ञेन निर्विकल्प-समाधिना पातञ्चला इति प्रत्युक्तम्।  
-केचिच् च स
-एव भगवान् बहुधा व्यवस्थितो विश्वतो-मुखो विश्वरपस्तं बहुधा बहु-प्रकारेण
-उपासते मन्दाः।
+यत् तु अन्ये पूर्वोक्त-साधनानुष्ठानासमर्था ज्ञानयज्ञेनत्वं वाहम् अस्मि भगवो देवते ऽहं वै त्वमसि इत्यादि-श्रुत्युक्तम् अहं-ग्रहोपासनं ज्ञानमति तच्-चिन्त्यम्।  
+मुख्या-मुख्ययोर् मुख्ये संभवत्य-मुख्य-ग्रहणस्यान्याय्यत्वात्। एतेन ज्ञान-यज्ञेन निर्विकल्प-समाधिना पातञ्चला इति प्रत्युक्तम्।  
+केचिच् च स एव भगवान् बहुधा व्यवस्थितो विश्वतो-मुखो विश्वरपस्तं बहुधा बहु-प्रकारेण उपासते मन्दाः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.15॥ इदानीं य एवम् उक्त-श्रवणम् अनन-निदिध्यासना-समर्थास्ते ऽपि त्रिविधा उत्तमा
-मध्यमा मन्दाश् चेति सर्वे ऽपि स्वानुरूप्येण माम् उपासत इत्य् आह -- अन्ये
-पूर्वोक्त-साधनानुष्ठानासमर्थाः ज्ञानयज्ञेनत्वं वा अहम् अस्मि भगवो देवते अहं
-वै त्वमसि इत्यादिश्रुत्युक्तमहग्-रहापासनं ज्ञानं स एव
-परमेश्वर-यजन-रूपत्वाद् यज्ञस् तेन।  
+॥9.15॥ इदानीं य एवम् उक्त-श्रवणम् अनन-निदिध्यासना-समर्थास्ते ऽपि त्रिविधा उत्तमा मध्यमा मन्दाश् चेति सर्वे ऽपि स्वानुरूप्येण माम् उपासत इत्य् आह -- अन्ये पूर्वोक्त-साधनानुष्ठानासमर्थाः ज्ञानयज्ञेनत्वं वा अहम् अस्मि भगवो देवते अहं वै त्वमसि इत्यादिश्रुत्युक्तमहग्-रहापासनं ज्ञानं स एव परमेश्वर-यजन-रूपत्वाद् यज्ञस् तेन।  
 चकार एवार्थे।  
-अपि शब्दः
-साधनान्तर-त्यागार्थः।  
-केचित् साधनान्तर-निस्पृहाः सन्त
-उपास्योपासकाभेद-चिन्तारूपेण ज्ञान-यज्ञेनैकत्वेन भेद-व्यावृत्त्या
-मामेवोपासते चिन्तयन्त्य् उत्तमाः।  
-अन्ये तु केचिन्मध्यमाः
-पृथक्त्वेनोपास्योपासकयोर्भेदेनआदित्यो ब्रह्मेत्यादेशः
-इत्यादि-श्रुत्युक्तेन प्रतीकोपासन-रूपेण ज्ञानयज्ञेन मामेवोपासते।
-अन्येत्वहं-ग्रहोपासने वाऽसमर्थाः केचिन्मन्दाः कांचिदन्यां देवतां
-चोपासीनाः कानिचित्कर्माणि वा कुर्वाणा बहुधा तैस्तैर्बहुभिः
-प्रकारैर् विश्वरूपं सर्वात्मानं मामेवोपासते तेन तेन ज्ञानयज्ञेनेति
-उत्तरोत्तराणां क्रमेण पूर्व-पूर्व-भूमिलाभः।
+अपि शब्दः साधनान्तर-त्यागार्थः।  
+केचित् साधनान्तर-निस्पृहाः सन्त उपास्योपासकाभेद-चिन्तारूपेण ज्ञान-यज्ञेनैकत्वेन भेद-व्यावृत्त्या मामेवोपासते चिन्तयन्त्य् उत्तमाः।  
+अन्ये तु केचिन्मध्यमाः पृथक्त्वेनोपास्योपासकयोर्भेदेनआदित्यो ब्रह्मेत्यादेशः इत्यादि-श्रुत्युक्तेन प्रतीकोपासन-रूपेण ज्ञानयज्ञेन मामेवोपासते। अन्येत्वहं-ग्रहोपासने वाऽसमर्थाः केचिन्मन्दाः कांचिदन्यां देवतां चोपासीनाः कानिचित्कर्माणि वा कुर्वाणा बहुधा तैस्तैर्बहुभिः प्रकारैर् विश्वरूपं सर्वात्मानं मामेवोपासते तेन तेन ज्ञानयज्ञेनेति उत्तरोत्तराणां क्रमेण पूर्व-पूर्व-भूमिलाभः।
 </details>
 
 <details><summary>रामरायः - १५</summary>
@@ -653,6 +664,10 @@ says:
 <details><summary>Mahadeva Sastri</summary>
 
 Worshipping by the wisdom-sacrifice, others adore Me, the All-faced, in various ways, as One, as different.
+
+Knowledge of the Lord is itself a sacrifice. Worshipping by this sacrifice of wisdom, others [^ms_9_15_1] adore Me, having abandoned all other forms of worship. And that knowledge varies thus: — Some worship with the knowledge of the real truth that 'One, verily, is the Para-Brahman.' Some worship with the knowledge that the Lord Vishṇu Himself exists as different beings, as the sun, the moon and the like. Others worship Him, — who exists in all forms — as the All-faced, thinking that the one Lord exists in all the different forms, with his face on all sides.
+
+[^ms_9_15_1]: The Brahma-nishṭhas, those who are devoted to Brahman.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -696,6 +711,10 @@ Worshipping by the wisdom-sacrifice, others adore Me, the All-faced, in various 
 चेतनाचेतनेषु भगवान्नेक एवावस्थित इत्य् उपासते, ‘एको देवो बहुधा संनिविष्टः’ इति श्रुतेः ।  
 एकस्त्वं बहुधा कथम् उपास्यो भवसीति तत्राह—अहमिति चतुर्भिः ।
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+वासुदेवः सर्वमिति सर्वात्मकत्वदर्शनं ज्ञानम्, तदेव यज्ञः, तेन ज्ञानयज्ञेन मां यजन्तः ज्ञानपूजां कुर्वन्तः उपासते अनुसंदधते । ज्ञाने यज्ञत्वनिरूपणं तु ऽश्रेयान्द्रव्यमयाद्यज्ञाज्ज्ञानयज्ञःऽ इति चतुर्थाध्यायोक्तश्रेष्ठत्वस्मारणायेति ध्येयम् । अपि चेत्यनेन पूर्वश्लोकोक्तभजनस्य ज्ञानयज्ञात्त्वादज्ञाङ्गिभावकृतसमुच्चयो दर्शितः । ज्ञानयज्ञे प्रकारभेदानाह— एकत्वेनेति । ब्रह्यैवाहमित्यैक्यानुसंधानरूप एको ज्ञानयज्ञः; तथा पृथक्त्वेन आदित्यचन्द्रादिरूपेण भगवानेक एव बहुधा स्थित इत्यनुसंधानरूपो द्वितीयो ज्ञानयज्ञः; तथा विश्वतोमुखं विश्वरूपम्, सर्वात्मको भगवानित्यनुसंधानरूपस्तृतीयो ज्ञानयज्ञः । एतेषां च वस्तुतः स्वरूपभेदाभावेऽपि मुखभेदमात्रान्भेदः ॥ विश्वरूपत्वमेव प्रपञ्चयति चतुर्भिः:—
 </details>
 </details>
 
@@ -706,26 +725,77 @@ Worshipping by the wisdom-sacrifice, others adore Me, the All-faced, in various 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥9.15॥ सर्वत्र एक एव नारायणः स्थितः इत्येकत्वेन; पृथक्त्वेन सर्वतो
-वैलक्षण्येन। बहुधा हि तस्य रूपं,आभाति शुक्लमिव लोहितमिवाथो नीलमथोऽर्जुनं
-इति सनत्सुजाते \[म.भा.5।44।26\]दैवमेवापरे \[4।25\] इत्युक्तप्रकारेण बहवो
-वा बहुधा।
+॥9.15॥ सर्वत्र एक एव नारायणः स्थितः इत्येकत्वेन; पृथक्त्वेन सर्वतो वैलक्षण्येन। बहुधा हि तस्य रूपं,आभाति शुक्लमिव लोहितमिवाथो नीलमथोऽर्जुनं इति सनत्सुजाते \[म.भा.5।44।26\]दैवमेवापरे \[4।25\] इत्युक्तप्रकारेण बहवो वा बहुधा।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥9.15॥ एकत्वेनाद्वैतभावनयेति व्याख्यानमसत्; मिथ्याभावनात्वादिति भावेनाह
-**सर्वत्रे**ति। सर्वत्र स्थितो नारायण एक एवेति योजना।
-पृथक्त्वेनादित्यचन्द्रादिरूपेणेत्यसदिति (शं.) भावेनाह --
-**पृथक्त्वेने**ति। अपरस्तु पृथक्त्वेनेत्येतत्सम्यग्व्याख्याय
-**बहु**धेत्येतदादित्यादिरूपेणेति व्याख्यातवानत आह -- **बहुधे**ति।
-कथमित्यत आगमेनैव दर्शयति -- **शुक्लमिवे**ति। इवशब्दोऽप्यर्थः।
-प्रकारान्तरेण व्याख्याति -- **दैवमेवे**ति।
+॥9.15॥ एकत्वेनाद्वैतभावनयेति व्याख्यानमसत्; मिथ्याभावनात्वादिति भावेनाह **सर्वत्रे**ति। सर्वत्र स्थितो नारायण एक एवेति योजना। पृथक्त्वेनादित्यचन्द्रादिरूपेणेत्यसदिति (शं.) भावेनाह -- **पृथक्त्वेने**ति। अपरस्तु पृथक्त्वेनेत्येतत्सम्यग्व्याख्याय **बहु**धेत्येतदादित्यादिरूपेणेति व्याख्यातवानत आह -- **बहुधे**ति। कथमित्यत आगमेनैव दर्शयति -- **शुक्लमिवे**ति। इवशब्दोऽप्यर्थः। प्रकारान्तरेण व्याख्याति -- **दैवमेवे**ति।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+यथाक्रमं व्याख्यानम् ॥
+
+प्रतिज्ञातं विज्ञानमुच्यते "अहं क्रतुः "इति । तत्र हरेः क्रत्वादिस्वरूपत्वमुच्यत इत्यन्यथाप्रतीतिनिरासाय स्मृत्यैव व्याचष्टे
 </details>
 
 <details><summary>Subba Rau</summary>
 
 And worshipping by Gnanayagna some others also meditate on Me of the omnipresent form as one, as different, in various ways.
+
+V. Some others also : Some other Mahâtmâs also. Worshipping by Gnanayagna : studying, thinking, and contemplating the sacred things and imparting instruction to others; delighted with the knowledge of God's glories ; such is the real worship. Mukha in the original should be taken as part put for the whole. As different : as different from all the world. In various ways : as brilliant, blue, as of golden hue, &c., (Vide Chapter IV).
+
+As one, &c. : As of one form, viz., Narayana. As of different forms : Vasudeva, Sankarshana, &c., (5 forms). In various ways : as of twelve, twenty-four, and numberless forms. (15.)
+
+A. To impart the promised Vignana the object of it is introduced in the following four verses.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+ज्ञानयज्ञेन चाप्यन्ये यजन्तो मामुपासते । एकत्वेन पृथक्त्वेन बहुधा विश्वतोमुखम् इत्यत्र एकत्वेन स्वावतारगुणादिष्वेकत्वेन । पृथक्त्वेन जीवजडात्मकात् प्रपञ्चात् पृथक्त्वेन । बहुधा श्रवणमनननिदिध्यासनादिरूपेण, ‘सच्चिदानन्द आत्मेति मानुषैस्तु सुरेश्वरैः । यथाक्रमं बहुगुणैर्ब्रह्मणा त्वखिलैर्गुणैः’ इति स्मृत्युक्तप्रकारेण बहुधा वा ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+ननु गीतायामेकत्वेन मामुपासत इत्येकत्वस्योपासना-प्रकारत्त्वमुक्तम् । भाष्ये तु सर्वत्र स्थितस्य तत्प्रतीयत इत्यत आह– सर्वत्र स्थित इति ॥ इवशब्दाद् वस्तुतः शुक्लत्वाद्यभावप्रतीतावाह– इवशब्दोऽप्यर्थ इति ॥ १५ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+व्यवहितत्वादन्वयमाह– सर्वत्रेति ॥ अपरः भास्करः । सम्यगिति ॥ ‘सर्वतो वैलक्षण्येन’ इत्येवं सम्यगित्यर्थः । तस्य भेदाभेदवादित्वादिति भावः । अल्पत्वादेरिवशब्दमुख्यार्थस्य प्रकृतेऽसम्भवादाह– इवशब्दोऽप्यर्थ इति ॥ तथाच परस्परसमुच्चयार्थो द्रष्टव्यः । दैवमेवेतीति ॥ तथा चैकत्वेन, पृथक्त्वेन, ‘दैवमेव’ इत्युक्त-प्रकारेण ‘बहुधा बहवः यजन्तः यज्ञभेदवन्तो मामुपासते’ इति गीतार्थः ॥ १५ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘एकत्वेन ‘एकमेव परं ब्रह्म’, ‘वासुदेवः सर्वम्’ इत्येवं-रूपपरमार्थदर्शनेन’ इति शङ्करभाष्यतात्पर्यम्– औतभावनयेति ॥ मिथ्याभावनात्वा-दिति ॥ सा च ‘न च रमन्त्यहो असदुपासनया’, ‘अयोग्यानि अनुपास्यानि, अफलत्व-विपर्ययाभ्याम्’ इत्यादौ अनर्थहेतुरावेदितेति भावः । ‘एक एव नारायणः स्थितः’ इति कथम् । अव्याकृताकाशादेरपि सर्वत्रावस्थितत्वाद्, इति शङ्कां परिहर्तुमन्वयं दर्शयति– सर्वत्र स्थित इति ॥ ‘आदित्यचन्द्रादिभेदेन स एव भगवान् विष्णुरवस्थित इत्युपासते’ इति शङ्करभाष्यं सङ्क्षिप्यानुवदति– पृथक्त्वेनादित्येति ॥ इत्यसदिति ॥ मिथ्योपासनात्वापातादिति भावः । सम्यक् ‘सर्वतो वैलक्षण्येन’ इति भाष्यरीत्या । ‘शुक्लादिरूपतयेवोपासते’ इति प्रतीतिर् मिथ्योपासनात्वापातादयुक्तेति भावेनेवशब्दार्थमाह– इवशब्द इति ॥ ‘इत्युक्तप्रकारेण’ इति भाष्ये ‘दैवमेवापरे यज्ञं योगिनः पर्युपासते’ इत्यादिना चतुर्थे यज्ञभेदोक्तिप्रस्तावोक्तप्रकारेण ‘बहव उपासका बहुभिः प्रकारैरुपासते’ इति वा ‘बहुधोपासते’ इति वचनार्थः । तत्र ‘एवं बहुविधा यज्ञा वितता ब्रह्मणो मुखे’ इति सर्वयज्ञैर्भगवत उपास्यत्वावेदनादिति व्याख्यानं द्रष्टव्यम् ॥
+
+गीताक्षरार्थस्तु अन्येऽपि च महात्मानः ज्ञानयज्ञेन यजन्तः पूजयन्तो मामुपासते श्रवणमननध्यानानि नित्यमनुतिष्ठन्तः सन्त एकत्वेन ‘सर्वत्र स्थितो नारायण एक एव’ इति भावनया पृथक्त्वेन सर्वतो वैलक्षण्येन बहुधा शुक्लनीलपीतादिरूपवत्त्वेन च मामुपासते । यद्वा बहुधा ‘दैवमेवापरे यज्ञम्’ इत्यादिचतुर्थाध्यायोक्तदिशा बहव उपासका विश्वतोमुखं सन्तं भगवन्तम् उपासते । अत्र पक्षे धाप्रत्ययो न विधार्थे, किन्तु स्वार्थ इति ॥ १५ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ दैवमेवेति ॥ ‘दैवमेवापरे यज्ञंं योगिनः पर्युपासते । ब्रह्माग्नावपरे यज्ञं यज्ञेनैवोपजुह्वति’ इत्यादिना चतुर्थोक्तदिशेत्यर्थः ॥ १५ ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+अल्पत्वादेरिवशब्दमुख्यार्थस्य बाधाद्व्याख्याति– इवशब्दोऽप्यर्थ इति ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+एकत्वेन इत्यादेरर्थं सप्रमाणकमाह– सर्वत्रेति ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" एकमूर्तिश्चतुर्मूर्तिरथवा पञ्चमूर्तिकः । द्वादशादिप्रभेदो वा पूज्यते सज्जनैर्हरिः ॥ " इति च ॥ १५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अन्ये महात्मानः तदुक्तकीर्तनादिभिर्भगवदाकारपरोक्षवृत्तिप्रवाहरूपज्ञानाख्ययज्ञेन च मां यजन्तः सेवमाना नारायणं सर्वान्तर्यामिणं मत्स्यादिरूपेण बहुधा स्थितं विश्वतोमुखं सर्वस्य व्यापकं नानारूपवानचिन्त्यशक्तिर्भगवानेक एवेति एकत्वेन, सदनन्तगुणवत्तया सर्वेभ्यो मुक्तामुक्तजीवजडेभ्यः पृथक्त्वेन विलक्षणत्वेन मामुपासते । प्रतिज्ञातं निरतिशयैश्वर्यज्ञानं पुनरप्याह - अहमिति चतुर्भिः॥
 </details>
 </details>
 
@@ -772,26 +842,12 @@ And worshipping by Gnanayagna some others also meditate on Me of the omnipresent
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥9.15॥ किञ्च ज्ञानयज्ञेन चेति। भक्योपासते इति पूर्वमुक्तम्। ज्ञानयज्ञेन
-चोपासते इत्यधुनोच्यते। अत्र यज्ञपदेनब्रह्मार्पणं ब्रह्म हविः \[4।24\]
-इति पूर्वोक्तप्रकारः स्मारित इति गम्यते। तेन च मामक्षरस्वरूपमुपासते।
-तत्रापि प्रकारभेदः। केचिदेकत्वेनसोऽस्मि इत्यात्माभेदभावनया
-तान्त्रिकाः। आत्मानं परमं ध्यायेत् इत्यादिवाक्यात्। केचित्पृथक्त्वेन
-राजसतान्त्रिका भेदभावनया दासोऽस्मीति रूपया मां स्वामिनमुपासते। केचित्तु
-बहुधा शिवशक्तिसूर्यगणेशादिरूपेण। यद्वा ब्रह्मवादिनः बहुधा
-घटपटादिजगदाकारेणाविकृतमेव सन्तमेवं विश्वतोमुखं विश्वप्रकारत्वेनावस्थितं
-सर्वतः पाणिपादान्तं सर्वतोक्षिशिरोमुखं मामुपासते।
+॥9.15॥ किञ्च ज्ञानयज्ञेन चेति। भक्योपासते इति पूर्वमुक्तम्। ज्ञानयज्ञेन चोपासते इत्यधुनोच्यते। अत्र यज्ञपदेनब्रह्मार्पणं ब्रह्म हविः \[4।24\] इति पूर्वोक्तप्रकारः स्मारित इति गम्यते। तेन च मामक्षरस्वरूपमुपासते। तत्रापि प्रकारभेदः। केचिदेकत्वेनसोऽस्मि इत्यात्माभेदभावनया तान्त्रिकाः। आत्मानं परमं ध्यायेत् इत्यादिवाक्यात्। केचित्पृथक्त्वेन राजसतान्त्रिका भेदभावनया दासोऽस्मीति रूपया मां स्वामिनमुपासते। केचित्तु बहुधा शिवशक्तिसूर्यगणेशादिरूपेण। यद्वा ब्रह्मवादिनः बहुधा घटपटादिजगदाकारेणाविकृतमेव सन्तमेवं विश्वतोमुखं विश्वप्रकारत्वेनावस्थितं सर्वतः पाणिपादान्तं सर्वतोक्षिशिरोमुखं मामुपासते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥9.15॥ एवं भक्तानां भजनप्रकारमुक्त्वा ज्ञानिनामाह -- ज्ञानयज्ञेनेति।
-अन्ये ज्ञानिनो ज्ञानयज्ञेन चापि ज्ञानात्मकयजनप्रकारेण चापि यजन्तो
-हृद्येव मां पूजयन्त उपासते भजन्त इत्यर्थः। अपिशब्देन चकारेण च
-पूर्वोक्तभजनापेक्षया हीनत्वं व्यज्यते। ज्ञानभजने बहवः प्रकाराः सन्ति;
-तानाह -- एकत्वेनसोऽहं ब्रह्मास्मि \[ \] इति प्रकारेण पृथक्त्वेन योगेन
-शरणागमनरीत्या बहुधा सर्वत्र तद्रूपेण विश्वतोमुखं सर्वात्मकं माम्;
-एवमनेकप्रकारेण मामुपासते भजन्त इत्यर्थः।
+॥9.15॥ एवं भक्तानां भजनप्रकारमुक्त्वा ज्ञानिनामाह -- ज्ञानयज्ञेनेति। अन्ये ज्ञानिनो ज्ञानयज्ञेन चापि ज्ञानात्मकयजनप्रकारेण चापि यजन्तो हृद्येव मां पूजयन्त उपासते भजन्त इत्यर्थः। अपिशब्देन चकारेण च पूर्वोक्तभजनापेक्षया हीनत्वं व्यज्यते। ज्ञानभजने बहवः प्रकाराः सन्ति; तानाह -- एकत्वेनसोऽहं ब्रह्मास्मि \[ \] इति प्रकारेण पृथक्त्वेन योगेन शरणागमनरीत्या बहुधा सर्वत्र तद्रूपेण विश्वतोमुखं सर्वात्मकं माम्; एवमनेकप्रकारेण मामुपासते भजन्त इत्यर्थः।
 </details>
 </details>
 
@@ -801,11 +857,62 @@ And worshipping by Gnanayagna some others also meditate on Me of the omnipresent
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥9.15॥ किंच **-- ज्ञानेति।** वासुदेवः सर्वमित्येवं सर्वात्मत्वदर्शनं
-ज्ञानं तदेव यज्ञस्तेन ज्ञानयज्ञेन मां यजन्तः पूजयन्तोऽन्येऽप्युपासते;
-तत्रापि केचिदेकत्वेन एकमेव परं ब्रह्मेति परमार्थदर्शनरूपाभेदभावनया;
-केचित्पृथक्त्वेन दासोऽहमिति पृथग्भावनया; केचित्तु विश्वतोमुखं सर्वात्मकं
-मां बहुधा ब्रह्मरुद्रादिरूपेणोपासते।
+॥9.15॥ किंच **-- ज्ञानेति।** वासुदेवः सर्वमित्येवं सर्वात्मत्वदर्शनं ज्ञानं तदेव यज्ञस्तेन ज्ञानयज्ञेन मां यजन्तः पूजयन्तोऽन्येऽप्युपासते; तत्रापि केचिदेकत्वेन एकमेव परं ब्रह्मेति परमार्थदर्शनरूपाभेदभावनया; केचित्पृथक्त्वेन दासोऽहमिति पृथग्भावनया; केचित्तु विश्वतोमुखं सर्वात्मकं मां बहुधा ब्रह्मरुद्रादिरूपेणोपासते।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/09_rAja-vidyA-rAja-guhy/15_jnAnayajnena_chAp.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तद् एवम् अत्राध्याये पूर्वाध्याये चानन्य-भक्त एव महात्म-शब्द-वाच्य आर्तादि-सर्व-भक्तेभ्यो न्यूनाः । अहङ्ग्रहोपासकाः प्रतीकोपासका विश्वरूपोपासकास् तान् दर्शयति ज्ञान-यज्ञेनेति । अन्ये न महात्मनः पूर्वोक्त-साधनानुष्ठानासमर्थः इत्य् अर्थः । ज्ञान-यज्ञेन त्वं वा अहम् अस्मि भगवो देवता अहं वै त्वम् असि इत्य् आदि श्रुत्य्-उक्तम् अहङ्ग्रहोपासनं ज्ञानम् । स एव परमेश्वर-यजन-रूपत्वाद् यज्ञस् तेन । च-कार एवार्थे । अपि शब्दः साधनान्तर-त्यागार्थः । एकत्वेन उपास्योपासकयोर् अभेद-चिन्तन-रूपेण । ततो ऽपि न्यूना अन्ये पृथक्त्वेन भेद-चिन्तन-रूपेण आदित्यो ब्रह्मेत्य्-आदेशः [छाउ ३।१९।१] इत्य् आदि श्रुत्य्-उक्तेन प्रतीकोपासनेन ज्ञान-यज्ञेन । अन्ये ततो ऽपि मन्दा बहुधा बहुभिः प्रकारैर् विश्वतोमुखं विश्व-रूपं सर्वात्मानं माम एवोपासते इति मधुसूदन-सरस्वती-पादानां व्याख्या ।
+
+अत्र नादेवो देवम् अर्चयेत् इति तान्त्रिक-दृष्ट्या गोपालो ऽहम् इति भावनावत्त्वे या गोपालोपासना सा अहङ्ग्रहोपासना । तथा यः परमेश्वरो विष्णुः स हि सूर्य एष नान्यः । स हि इन्द्र एव नान्यः । स हि सोम एव नान्यः इत्य् एवं भेदेनैकस्या एव भगवद्-विभूतेर् या उपासना सा प्रतीकोपासना । विष्णुः सर्व इति समस्त-विभूत्य्-उपासना विश्वरूपोपासनेति ज्ञान-यज्ञस्य त्रैविध्यम् । यद् वा एकत्वेन पृथक्त्वेन इत्य् एक एव अहङ्ग्रहोपासना गोपालो ऽहं गोपालस्य दासो ऽहम् इत्य् उभय-भावना-मयी समुद्र-गामिनी नदीव समुद्र-भिन्नो ऽभिन्ना चेति । तदा च ज्ञान-यज्ञस्य त्रैविध्यम् ॥१५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं केवल-स्वरूप-निष्ठान् कीर्तनादि-शुद्ध-भक्ति-प्रधानान् महात्म-शब्दितान् अभिधाय गुणी-भूत-तत्-कीर्तनादि-ज्ञान-प्रधानान् भक्तान् आह ज्ञानेति । पूर्वतो ऽन्ये केचन भक्ताः पूर्वोक्तेन कीर्तनादि-ज्ञान-यज्ञेन च यजन्तो माम् उपासते । तत्र प्रकारम् आह बहुधा बहु-प्रकारेण पृथक्त्वेन प्रपञ्चाकारेण प्रधान-महद्-आद्यात्मना विश्वतोमुखम् इन्द्रादि-दैवतात्मना चावस्थितं माम् एकत्वेनोपासते । अयम् अत्र निष्कर्षः - सूक्ष्म-चिद्-अचिच्-छक्तिमान् सत्य-सङ्कल्पः कृष्णो बहु स्याम् इति स्वीयेन सङ्कल्पेन स्थूल-चिद्-अचिच्-छक्तिमान् एक एव ब्रह्मादि-स्तम्बान्त-विचित्र-जगद्-रूपतयावतिष्ठत इत्य् अनुसन्धिना तादृशस्य मम कीर्तनादिना च माम् उपासत इति ॥१५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/09_rAja-vidyA-rAja-guhy/15_jnAnayajnena_chAp.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तेभ्योऽपि विशिष्टा महात्मानो मामुपासत इत्याह-ज्ञानयज्ञेनेति । अन्येऽपि महात्मानो मामुपासते । किं कुर्वन्तो ज्ञानयज्ञेन चकारात्पूर्वोक्तैः कीर्तनादिभिश्च यजन्तः पूजयन्तः । ज्ञानप्रकारमाह-एकत्वेन पृथक्त्वेनेति । सर्वाभेदेन सर्वभेदेन चेत्यर्थः । तदेवोपपादयति-बहुधा विश्वतोमुखमिति । विश्वतोमुखं विश्वान्तर्यामिणमेकत्वेन, बहुधा बहुप्रकारं व्यष्ट्यन्तर्यामिणं बहुत्वेन तद्वैलक्षण्येन च । तथाहि "सर्वं खल्विदं ब्रह्म तज्जलान्" इति "आत्मैवेदं सर्वं, वासुदेवः सर्वम्" इति ऽसकलमिदमहं च वासुदेवः परमपुमान् परमेश्वरः स एकः। सर्वगत्वादनन्तस्य स एवाहमवस्थितःऽ इत्यादिश्रुतिस्मृत्यभिहितसर्वचेतनाचेतनजगदात्मकत्वेन विश्वरूपं सन्तं मामेकत्वेनावगत्य "नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान् । यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद यस्य पृथिवी शरीरं यः पृथिवीमन्तरो यमयत्येष ते आत्माऽन्तर्याम्यमृतः। वायुर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव एकस्तथा सर्वभूतान्तरात्मा रूपं रूपं प्रतिरूपो बहिश्च । सूर्यो यथा सर्वलोकस्य चक्षुर्न लिप्यते चाक्षुषैर्बाह्यदोषैः । एकस्तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः" इत्यादिश्रुतिभ्यो बहुधा बहुरूपं सन्तमपि मां तद्धर्मास्पृष्टस्वभावतया पृथक्त्वेन सर्वचेतनाचेतनजगतोऽत्यन्तवैलक्षण्येनोपासते इत्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(ज्ञानयज्ञेन चाप्य् अन्ये यजन्ते माम् उपासते । एकत्वेन पृथक्त्वेन बहुधा विश्वतोमुखम् ॥ )
+
+ज्ञानेति । ज्ञानम् एव यज्ञो ज्ञानयज्ञः । यजन्तः पूजयन्तो माम् उपासते । सातत्येन परमेश्वरे चित्तधारणम् उपासनम् । ते चैकत्वेनात्मानम् इदं सर्वं वासुदेवः सर्वम् इत्य् अनया (बुद्ध्या) समस्तभेदप्रपञ्चं परमकारणपरमात्मनि चेतः प्रविलाप्य तदात्मनावतिष्ठन्ते । ते चैते ब्रह्मविदः श्रेष्ठाः । अन्ये पुनर् एवम् असक्ताः पृथक्त्वेनोपासते । बहुधा बहुभिः प्रकारैर् आदित्ये चन्द्रमस्य् अग्नौ परमात्मानं चिन्तयन्ति । विश्वतोमुखं सर्वतो मुखानि
+
+१. भूतानामादि २. स्थिर ३. सर्वमित्य^ इत्येतदनन्तरं समस्त^ इत्येतस्मात्पूर्वं कानिचिनाक्षराण्यस्पष्टानि ४. परमकरण
+
+द्वाराणि (यस्य) तं विश्वतोमुखम् । यद् एवालम्बनत्वेनोपादीयते वक्ष्यमाणं तद् एव तत्प्राप्त्युपायतां प्रतिपद्यते ॥ १५ ॥
+
+तद् इदानीं प्रपञ्चयति ---
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अत्रैव प्रकारभेद उच्यते । अन्ये तु उपासकाः ज्ञानयज्ञेन चापि मां यजंतः एकत्वेन पृथक्त्वेन बहुधा च केचिदेकमेव परं ब्रह्म सर्वव्यापकमिति अन्ये केचित् इन्द्रचन्द्रादिभेदेन एकमेव ब्रह्म पृथक् पृथक्
+
+अवस्थितमिति अपरे तु बहुधा अनंतरूपं परब्रह्मेति बहुभावापन्नत्वेन मां विश्वतोमुखं सर्वव्यापकं एकत्वेन पृथक्त्वेन बहुधा चावस्थितं ज्ञात्वा उपासते उपासनं कुर्वंति ॥ १५ ॥
+
+स्वस्य विश्वतोमुखत्वेन सर्वमहमेवेति येन केनचिदुपासनं मम युक्तमेवेति कथनाय स्वस्य सर्वात्मकत्वमेव चतुर्भिः श्लोकैराह -
+</details>
 
 </details>
 
@@ -821,20 +928,17 @@ And worshipping by Gnanayagna some others also meditate on Me of the omnipresent
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.15 Others verily worship Me by adoring exclusively through the sacrifice of the knowledge of oneness; (others worship Me)
-multifariously, and (others) as the multiformed existing variously.
+9.15 Others verily worship Me by adoring exclusively through the sacrifice of the knowledge of oneness; (others worship Me) multifariously, and (others) as the multiformed existing variously.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-9.15 Others worship Me with full consciousness as the One, the Manifold,
-the Omnipresent, the Universal.
+9.15 Others worship Me with full consciousness as the One, the Manifold, the Omnipresent, the Universal.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-9.15. \[Of them\] some worship Me by knowledge-sacrifice and others by offering sacrifices; \[thus\] they worship Me, the Universally-faced
-\[either\] as One \[or\] as Many.
+9.15. \[Of them\] some worship Me by knowledge-sacrifice and others by offering sacrifices; \[thus\] they worship Me, the Universally-faced \[either\] as One \[or\] as Many.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -844,21 +948,38 @@ the Omnipresent, the Universal.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-9.15 ज्ञानयज्ञेन with the wisdomsacrifice; च and; अपि also; अन्ये
-others; यजन्तः sacrificing; माम् Me;,उपासते worhsip; एकत्वेन as one;
-पृथक्त्वेन as different; बहुधा in various ways; विश्वतोमुखम् the Allfaced.Commentary Others too sacrificing by the wisdomsacrifice; i.e.;
-seeing the Self in all; adore Me the One and the manifold; present everywhere. They regard all the forms they see as the forms of God; all sounds they hear as the names of God. They give all objects they eat as offerings unto the Lord in vaious ways.Some adore Him with the knowledge that there is only one Reality; the Supreme Being Who is ExistenceKnowledgeBliss. They identify themselves with the Truth or Brahman. This is the Monistic view of the Vedantins. Some worship Him making a distinction between the Lord and themselves with the attitude of master and servant. This is the view of the Dualistic School of philosophy. Some worship Him with the knowledge that He exists as the various divinities; Brahma; Vishnu; Rudra; Siva; etc.Visvatomukham Others worship Him who has assumed all the manifold forms in the world;
-Who exists in all the forms as the Allfaced (the one Lord exists in all the different forms with His face on all sides; as it were). (Cf.IV.33)
+9.15 ज्ञानयज्ञेन with the wisdomsacrifice; च and; अपि also; अन्ये others; यजन्तः sacrificing; माम् Me;,उपासते worhsip; एकत्वेन as one; पृथक्त्वेन as different; बहुधा in various ways; विश्वतोमुखम् the Allfaced.Commentary Others too sacrificing by the wisdomsacrifice; i.e.; seeing the Self in all; adore Me the One and the manifold; present everywhere. They regard all the forms they see as the forms of God; all sounds they hear as the names of God. They give all objects they eat as offerings unto the Lord in vaious ways.Some adore Him with the knowledge that there is only one Reality; the Supreme Being Who is ExistenceKnowledgeBliss. They identify themselves with the Truth or Brahman. This is the Monistic view of the Vedantins. Some worship Him making a distinction between the Lord and themselves with the attitude of master and servant. This is the view of the Dualistic School of philosophy. Some worship Him with the knowledge that He exists as the various divinities; Brahma; Vishnu; Rudra; Siva; etc.Visvatomukham Others worship Him who has assumed all the manifold forms in the world; Who exists in all the forms as the Allfaced (the one Lord exists in all the different forms with His face on all sides; as it were). (Cf.IV.33)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Worshipping through the knowledge-sacrifice others adore Me, either as identical or as separate, or they adore Me, the manifold, in different forms.
+
+Further: Worshipping etc. The realization of Him as the universal Self in the form, "All this is Vāsudeva", is knowledge; that itself is the sacrifice. Worshipping through that knowledge-sacrifice others adore Me. Of these, again, some adore Me as being identical, thinking themselves to be non-separate from Me; some adore Me as being separate, thinking, 'I am His servant'; but some adore Me, the manifold, the universal Self, in different forms, in the form of Brahmā, Rudra, etc.
 </details>
 
 <details><summary>Telang</summary>
 
 And others again, offering up the sacrifice of knowledge, worship me as one, as distinct, and as all-pervading in numerous forms.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Others, too, sacrificing by the Yajna of knowledge (i.e., seeing the Self in all), worship Me the All-Formed, as one, as distinct, as manifold.
+
+> *Note:* All-Formed: He who has assumed all the manifold forms in the universe.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Others also, sacrificing with the sacrifice of wisdom, worship Me as the One and the Manifold everywhere present.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Others also sacrificing with the sacrifice of wisdom, worship Me as the One and the Manifold everywhere present. (15)
+
+**ज्ञानयज्ञेन = ज्ञानस्य यज्ञेन** of wisdom, with the sacrifice; **च** and; **अपि** also; **अन्ये** others; **यजंतः** sacrificing; **मां** me; **उपासते** worship; **एकत्वेन** by the oneness; **पृथक्त्वेन** by the manifoldness; **बहुधा** by the many; **विश्वतोमुखम् = विश्वतः मुखं यस्य तम्** on all sides, face, whose, him.
 </details>
 </details>
 
@@ -869,121 +990,33 @@ And others again, offering up the sacrifice of knowledge, worship me as one, as 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।9.15।। दूसरे साधक ज्ञानयज्ञके द्वारा एकीभावसे (अभेद-भावसे) मेरा पूजन
-करते हुए मेरी उपासना करते हैं और दूसरे कई साधक अपनेको पृथक् मानकर चारों
-तरफ मुखवाले मेरे विराट्ररुपकी अर्थात् संसारको मेरा विराट्ररुप मानकर
-(सेव्य-सेवकभावसे) मेरी अनेक प्रकारसे उपासना करते हैं।
+॥9.15॥ दूसरे साधक ज्ञानयज्ञके द्वारा एकीभावसे (अभेद-भावसे) मेरा पूजन करते हुए मेरी उपासना करते हैं और दूसरे कई साधक अपनेको पृथक् मानकर चारों तरफ मुखवाले मेरे विराट्ररुपकी अर्थात् संसारको मेरा विराट्ररुप मानकर (सेव्य-सेवकभावसे) मेरी अनेक प्रकारसे उपासना करते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।9.15।।***व्याख्या--***\[जैसे, भूखे आदमियोंकी भूख एक होती है और भोजन
-करनेपर सबकी तृप्ति भी एक होती है परन्तु उनकी भोजनके पदार्थोंमें रुचि
-भिन्न-भिन्न होती है। ऐसे ही परिवर्तनशील अनित्य संसारकी तरफ लगे हुए लोग
-कुछ भी करते हैं, पर उनकी तृप्ति नहीं होती, वे अभावग्रस्त ही रहते हैं। जब
-वे संसारसे विमुख होकर परमात्माकी तरफ ही चलते हैं, तब परमात्माकी प्राप्ति
-होनेपर उन सबकी तृप्ति हो जाती है अर्थात् वे कृतकृत्य, ज्ञात-ज्ञातव्य और
-प्राप्त-प्राप्तव्य हो जाते हैं। परन्तु उनकी रुचि, योग्यता, श्रद्धा,
-विश्वास आदि भिन्नभिन्न होते हैं। इसलिये उनकी उपासनाएँ भी भिन्न-भिन्न
-होती हैं। \]
+॥9.15॥***व्याख्या--***\[जैसे, भूखे आदमियोंकी भूख एक होती है और भोजन करनेपर सबकी तृप्ति भी एक होती है परन्तु उनकी भोजनके पदार्थोंमें रुचि भिन्न-भिन्न होती है। ऐसे ही परिवर्तनशील अनित्य संसारकी तरफ लगे हुए लोग कुछ भी करते हैं, पर उनकी तृप्ति नहीं होती, वे अभावग्रस्त ही रहते हैं। जब वे संसारसे विमुख होकर परमात्माकी तरफ ही चलते हैं, तब परमात्माकी प्राप्ति होनेपर उन सबकी तृप्ति हो जाती है अर्थात् वे कृतकृत्य, ज्ञात-ज्ञातव्य और प्राप्त-प्राप्तव्य हो जाते हैं। परन्तु उनकी रुचि, योग्यता, श्रद्धा, विश्वास आदि भिन्नभिन्न होते हैं। इसलिये उनकी उपासनाएँ भी भिन्न-भिन्न होती हैं। \]
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।9.15।। ज्ञानयज्ञ में कोई कर्मकाण्ड नहीं होता। इस यज्ञ में यजमान साधक
-का यह सतत प्रयत्न होता है कि दृश्यमान विविध नामरूपों में एकमेव चैतन्य
-स्वरूप आत्मा की अभिव्यक्ति और चेतनता को वह देखे और अनुभव करे। यह साधना
-वे साधक ही कर सकते हैं; जिन्होंने वेदान्त के इस प्रतिपादन को समझा है कि
-अव्यय आत्मा सर्वत्र व्याप्त है और अपने सत्स्वरूप में इस दृश्यमान विविधता
-तथा उनकी परस्पर वैचित्र्यपूर्ण क्रियायों को धारण किये हुये है। विभिन्न
-व्यावसायिक प्रतिष्ठानों द्वारा निर्मित चॉकलेटों के आकार; रंग; स्वाद;
-मूल्य आदि भिन्नभिन्न होते हुए भी सब चॉकलेट ही हैं; और इसलिए उन सबका
-वास्तविक धर्म मधुरता; सभी में एक समान होता है। उस मधुरता को चाहने वाले
-बालक सभी प्रकार की चॉकलेटों को प्रसन्नता से खाते हैं। इसी प्रकार
-आत्मज्ञान का साधक सभी नाम और रूपों में; सभी परिस्थितियों और दशाओं में एक
-ही आत्मा की अभिव्यक्ति का अवलोकन करता है; निरीक्षण करता है और पहचानता
-है। जिस किसी आभूषण विशेष में हीरे जड़े हों; हीरे के व्यापारी के लिए वह
-सब प्रकाश और आभा के बिन्दु ही हैं। वह उनकी आभा के अनुसार उनका मूल्यांकन
-करता है; न कि उस आभूषण की रचनाकृति या सौन्दर्य को देखकर। आत्मानुभवी पुरुष
-अपने आत्मस्वरूप को सब प्रकार के कर्मों; शब्दों और विचारों में व्यक्त
-देखते हुए जगत् में विचरण करता है। जिस प्रकार सहस्र दर्पणों के मध्य स्थित
-दीपज्योति के करोड़ों प्रतिबिम्ब सर्वत्र दिखाई देते हैं; उसी प्रकार;
-आत्मस्वरूप में स्थित ज्ञानी पुरुष जब जगत् में विचरण करता है; तब वह
-सर्वत्र अपनी आत्मा को ही नृत्य करते हुए देखता है; जो उस पर सब ओर से
-कटाक्ष करती हुई उसे सदैव पूर्णत्व के आनन्द से हर्षविभोर करती रहती
-है। नेत्रों की दीप्ति में; मित्र की मन्दस्मिति और शत्रु के कृत्रिम हास्य
-में; ईर्ष्या के कठोर शब्दों में और प्रेम के कोमल स्वरों में; शीत और उष्ण
-में; जय और पराजय में; समस्त मनुष्यों; पशुओं; वृक्ष लताओं में और जड़
-वस्तुओं के संग में सर्वत्र वह सच्चिदानन्द परमात्मा का ही मंगल दर्शन करता
-है यही अर्थ है ईश्वर दर्शन अथवा आत्मदर्शन का; जिसका विश्व के समस्त
-धर्मशास्त्रों में गौरव से गान किया गया है। असंख्य नामरूपों में ईश्वर की
-मन्दस्मिति को देखने और पहचानने का अर्थ ही निरन्तर ज्ञानयज्ञ की भावना में
-रमना और जीना है। समस्त रूपों में उसकी पूजा करना; समस्त परिस्थितियों में
-उसका ध्यान रखना; मन की समस्त वृत्तियों के साथ उसका अनुभव करना ही आत्मा
-के अखण्ड स्मरण में जीना है। ऐसे पुरुष ज्ञानयज्ञ के द्वारा मेरी उपासना
-करते हैं। प्रारम्भिक अवस्था में सर्वत्र आत्मदर्शन की साधना प्रयत्न साध्य
-होने के कारण उसमें साधक को कष्ट और तनाव का अनुभव होता है। परन्तु
-जैसेजैसे साधक की आध्यात्म दृष्टि विकसित होती जाती है; वैसेवैसे उसके लिए
-यह साधना सरल बनती जाती है; और वह एक ही आत्मा को इसके ज्योतिर्मय वैभव के
-असंख्य रूपों में छिटक कर फैली हुई देखता है। यही है विश्वतो मुखम् ईश्वर
-का विराट् स्वरूप। ज्ञानी पुरुष न केवल यह जानता है कि नानाविध उपाधियों से
-आत्मा सदा असंस्पर्शित है; अलिप्त है; वरन् वह यह भी अनुभव करता है कि
-विश्व की समस्त उपाधियों में वही एक आत्मा क्रीड़ा कर रही है। एक बार आकाश
-में स्थित जगत् से अलिप्त सूर्य को पहचान लेने पर; यदि हम उसके असंख्य
-प्रतिबिम्ब भी दर्पणों या जल में देखें; तब भी एक सूर्य होने का हमारा
-ज्ञान लुप्त नहीं हो जाता। सर्वत्र हम उस एक सूर्य को ही देखते और पहचानते
-हैं। यदि कोई पुरुष अपने मन की शान्ति और समता को किसी एकान्त और शान्त
-स्थान में ही बनाये रख सकता है; तो वेदान्त के अनुसार; उसका आत्मनुभव कदापि
-पूर्ण नहीं कहा जा सकता है। यदि केवल समाधि स्थिति के विरले क्षणों में ही
-उसे आत्मानुभूति होती है; तो ऐसा पुरुष; वह तत्त्वदर्शी नहीं है; जिसकी
-उपनिषद् के ऋषियों ने प्रशंसा की है। यह तो हठयोगियों का मार्ग है।
-अन्तर्बाह्य सर्वत्र एक ही आत्मतत्त्व को पहचानने वाला ही वास्तविक ज्ञानी
-पुरुष है। एक तत्त्व सबको व्याप्त करता है परन्तु उसे कोई व्याप्त नहीं कर
-सकता। ऐसे अनुभवी पुरुष के लिए किसी व्यापारिक केन्द्र का अत्यन्त व्यस्त
-एवं तनावपूर्ण वातावरण आत्मदर्शन के लिए उतना ही उपयुक्त है जितना हिमालय
-की घाटियों की अत्यन्त शान्त और एकान्त कन्दराओं का। वह चर्मचक्षुओं से
-नहीं; वरन् ज्ञान के अन्तचक्षुओं से सर्वत्र एकमेव अद्वितीय आत्मा का ही
-दर्शन करता है। मेरे हाथों और पैरों में; मैं सदा एक समान व्याप्त रहता हूँ।
-मैं जानता हूँ कि मैं उन सब में हूँ। क्या इस ज्ञान से मेरे हाथ पैर लुप्त
-हो जाते हैं; जैसे सूर्योदय पर कोहरा यदि कोई ऐसा कहता है; तो वह खिल्ली
-उड़ाकर जाने वाला पागलपन ही है; कोई वैज्ञानिक कथन नहीं। जैसे एक ही समय
-में मैं अपने शरीर के अंगप्रत्यंग में स्थित हुआ जाग्रत् अवस्था में जगत्
-का अनुभव करता हूँ; वैसे ही; आत्मज्ञानी पुरुष जानता है कि उसकी आत्मा ही
-अपने अनन्त साम्राज्य में सम्पूर्ण विश्व को व्याप्त किये हुए हैं एक रूप
-में; पृथक् रूप में और विविध रूप में। वेदान्त प्रतिपादित दिव्यत्व की पहचान
-और अनन्त का अनुभव अन्तर्बाह्य जीवन में है। कोई संयोगवश प्राप्त यह क्षणिक
-अनुभव नहीं है। यह कोई ऐसा अवसर नहीं है कि जिसे लड्डू वितरित कर मनाने के
-पश्चात् सदा के लिए उस अनुभव से निवृत्ति हो जाय। जिस प्रकार विद्यालयी
-शिक्षा से मनुष्य द्वारा प्राप्त किया गया ज्ञान समस्त कालों और
-परिस्थितियों में यहाँ तक कि स्वप्न में भी उसके साथ रहता है; उससे भी कहीं
-अधिक शक्तिशाली; कहीं अधिक अंतरंग और कहीं अधिक दृढ़ ज्ञानी पुरुष का
-आत्मानुभव होता है। आत्मवित् आत्मा ही बन जाता है। इसमें रंचमात्र भी संदेह
-नहीं है। वेदान्त के द्वारा प्रतिपादित इस सत्य की पुष्टि दूसरी पंक्ति में
-की गई है कि मुझ विराट स्वरूप परमात्मा को वे एकत्व भाव से; पृथक् भाव से
-और अन्य कई प्रकार से उपासते हैं। अब तक हमने जो विवेचन किया है उसे यहाँ
-प्रमाणित किया गया है। इसमें कोई संदेह नहीं कि जब ध्यानाभास द्वारा मन
-प्रशान्त हो जाता है; तब एकमेव अद्वितीय आत्मा का उसके शुद्ध स्वरूप में
-अनुभव होता है। मिट्टी का ज्ञाता मिट्टी के बने विभिन्न प्रकार के घटों में
-एक ही मिट्टी को सरलता से देख सकता है घटों के रूप; रंग और आकार उसके
-मिट्टी के ज्ञान को नष्ट नहीं कर सकते। इसी प्रकार पारमार्थिक सत्य पर जो
-आभासिक और मोहक नाम और रूप अध्यस्त हैं; वे ज्ञानी पुरुष की दृष्टि से सत्य
-को न कभी आच्छादित कर सकते हैं और न वे ऐसा करते ही हैं। सत्य के द्रष्टा
-ऋषि आत्मा को न केवल प्रत्येक व्यक्ति में पृथक्पृथक् रूप से पहचानते हैं;
-वरन् जैसा कि यहाँ वेदान्त के समर्थक भगवान् श्रीकृष्ण उद्घोष करते हैं
-ज्ञानीजन सत्य को प्रत्येक रूप में पहचानते हैं; जो विश्वतोमुख है अर्थात्
-जिसके मुख सर्वत्र हैं। यह कहना सर्वथा असंगत है कि मिट्टी का ज्ञाता
-मिट्टी के घट को केवल दक्षिण या वाम भाग में ही पहचानता है मिट्टी उस घट
-में सर्वत्र व्याप्त है और जहाँ मिट्टी नहीं वहां घट भी नहीं है। यदि आत्मा
-का अभाव हो; तो सृष्टि की विविधता की प्रतीति या दर्शन कदापि सम्भव नहीं हो
-सकता। यदि विविध रूपों में; विभिन्न प्रकार से पूजा और उपासना की जाती हो;
-तो वे सब एक ही परमात्मा की पूजा कैसे हो सकती हैं
+॥9.15॥ ज्ञानयज्ञ में कोई कर्मकाण्ड नहीं होता। इस यज्ञ में यजमान साधक का यह सतत प्रयत्न होता है कि दृश्यमान विविध नामरूपों में एकमेव चैतन्य स्वरूप आत्मा की अभिव्यक्ति और चेतनता को वह देखे और अनुभव करे। यह साधना वे साधक ही कर सकते हैं; जिन्होंने वेदान्त के इस प्रतिपादन को समझा है कि अव्यय आत्मा सर्वत्र व्याप्त है और अपने सत्स्वरूप में इस दृश्यमान विविधता तथा उनकी परस्पर वैचित्र्यपूर्ण क्रियायों को धारण किये हुये है। विभिन्न व्यावसायिक प्रतिष्ठानों द्वारा निर्मित चॉकलेटों के आकार; रंग; स्वाद; मूल्य आदि भिन्नभिन्न होते हुए भी सब चॉकलेट ही हैं; और इसलिए उन सबका वास्तविक धर्म मधुरता; सभी में एक समान होता है। उस मधुरता को चाहने वाले बालक सभी प्रकार की चॉकलेटों को प्रसन्नता से खाते हैं। इसी प्रकार आत्मज्ञान का साधक सभी नाम और रूपों में; सभी परिस्थितियों और दशाओं में एक ही आत्मा की अभिव्यक्ति का अवलोकन करता है; निरीक्षण करता है और पहचानता है। जिस किसी आभूषण विशेष में हीरे जड़े हों; हीरे के व्यापारी के लिए वह सब प्रकाश और आभा के बिन्दु ही हैं। वह उनकी आभा के अनुसार उनका मूल्यांकन करता है; न कि उस आभूषण की रचनाकृति या सौन्दर्य को देखकर। आत्मानुभवी पुरुष अपने आत्मस्वरूप को सब प्रकार के कर्मों; शब्दों और विचारों में व्यक्त देखते हुए जगत् में विचरण करता है। जिस प्रकार सहस्र दर्पणों के मध्य स्थित दीपज्योति के करोड़ों प्रतिबिम्ब सर्वत्र दिखाई देते हैं; उसी प्रकार; आत्मस्वरूप में स्थित ज्ञानी पुरुष जब जगत् में विचरण करता है; तब वह सर्वत्र अपनी आत्मा को ही नृत्य करते हुए देखता है; जो उस पर सब ओर से कटाक्ष करती हुई उसे सदैव पूर्णत्व के आनन्द से हर्षविभोर करती रहती है। नेत्रों की दीप्ति में; मित्र की मन्दस्मिति और शत्रु के कृत्रिम हास्य में; ईर्ष्या के कठोर शब्दों में और प्रेम के कोमल स्वरों में; शीत और उष्ण में; जय और पराजय में; समस्त मनुष्यों; पशुओं; वृक्ष लताओं में और जड़ वस्तुओं के संग में सर्वत्र वह सच्चिदानन्द परमात्मा का ही मंगल दर्शन करता है यही अर्थ है ईश्वर दर्शन अथवा आत्मदर्शन का; जिसका विश्व के समस्त धर्मशास्त्रों में गौरव से गान किया गया है। असंख्य नामरूपों में ईश्वर की मन्दस्मिति को देखने और पहचानने का अर्थ ही निरन्तर ज्ञानयज्ञ की भावना में रमना और जीना है। समस्त रूपों में उसकी पूजा करना; समस्त परिस्थितियों में उसका ध्यान रखना; मन की समस्त वृत्तियों के साथ उसका अनुभव करना ही आत्मा के अखण्ड स्मरण में जीना है। ऐसे पुरुष ज्ञानयज्ञ के द्वारा मेरी उपासना करते हैं। प्रारम्भिक अवस्था में सर्वत्र आत्मदर्शन की साधना प्रयत्न साध्य होने के कारण उसमें साधक को कष्ट और तनाव का अनुभव होता है। परन्तु जैसेजैसे साधक की आध्यात्म दृष्टि विकसित होती जाती है; वैसेवैसे उसके लिए यह साधना सरल बनती जाती है; और वह एक ही आत्मा को इसके ज्योतिर्मय वैभव के असंख्य रूपों में छिटक कर फैली हुई देखता है। यही है विश्वतो मुखम् ईश्वर का विराट् स्वरूप। ज्ञानी पुरुष न केवल यह जानता है कि नानाविध उपाधियों से आत्मा सदा असंस्पर्शित है; अलिप्त है; वरन् वह यह भी अनुभव करता है कि विश्व की समस्त उपाधियों में वही एक आत्मा क्रीड़ा कर रही है। एक बार आकाश में स्थित जगत् से अलिप्त सूर्य को पहचान लेने पर; यदि हम उसके असंख्य प्रतिबिम्ब भी दर्पणों या जल में देखें; तब भी एक सूर्य होने का हमारा ज्ञान लुप्त नहीं हो जाता। सर्वत्र हम उस एक सूर्य को ही देखते और पहचानते हैं। यदि कोई पुरुष अपने मन की शान्ति और समता को किसी एकान्त और शान्त स्थान में ही बनाये रख सकता है; तो वेदान्त के अनुसार; उसका आत्मनुभव कदापि पूर्ण नहीं कहा जा सकता है। यदि केवल समाधि स्थिति के विरले क्षणों में ही उसे आत्मानुभूति होती है; तो ऐसा पुरुष; वह तत्त्वदर्शी नहीं है; जिसकी उपनिषद् के ऋषियों ने प्रशंसा की है। यह तो हठयोगियों का मार्ग है। अन्तर्बाह्य सर्वत्र एक ही आत्मतत्त्व को पहचानने वाला ही वास्तविक ज्ञानी पुरुष है। एक तत्त्व सबको व्याप्त करता है परन्तु उसे कोई व्याप्त नहीं कर सकता। ऐसे अनुभवी पुरुष के लिए किसी व्यापारिक केन्द्र का अत्यन्त व्यस्त एवं तनावपूर्ण वातावरण आत्मदर्शन के लिए उतना ही उपयुक्त है जितना हिमालय की घाटियों की अत्यन्त शान्त और एकान्त कन्दराओं का। वह चर्मचक्षुओं से नहीं; वरन् ज्ञान के अन्तचक्षुओं से सर्वत्र एकमेव अद्वितीय आत्मा का ही दर्शन करता है। मेरे हाथों और पैरों में; मैं सदा एक समान व्याप्त रहता हूँ। मैं जानता हूँ कि मैं उन सब में हूँ। क्या इस ज्ञान से मेरे हाथ पैर लुप्त हो जाते हैं; जैसे सूर्योदय पर कोहरा यदि कोई ऐसा कहता है; तो वह खिल्ली उड़ाकर जाने वाला पागलपन ही है; कोई वैज्ञानिक कथन नहीं। जैसे एक ही समय में मैं अपने शरीर के अंगप्रत्यंग में स्थित हुआ जाग्रत् अवस्था में जगत् का अनुभव करता हूँ; वैसे ही; आत्मज्ञानी पुरुष जानता है कि उसकी आत्मा ही अपने अनन्त साम्राज्य में सम्पूर्ण विश्व को व्याप्त किये हुए हैं एक रूप में; पृथक् रूप में और विविध रूप में। वेदान्त प्रतिपादित दिव्यत्व की पहचान और अनन्त का अनुभव अन्तर्बाह्य जीवन में है। कोई संयोगवश प्राप्त यह क्षणिक अनुभव नहीं है। यह कोई ऐसा अवसर नहीं है कि जिसे लड्डू वितरित कर मनाने के पश्चात् सदा के लिए उस अनुभव से निवृत्ति हो जाय। जिस प्रकार विद्यालयी शिक्षा से मनुष्य द्वारा प्राप्त किया गया ज्ञान समस्त कालों और परिस्थितियों में यहाँ तक कि स्वप्न में भी उसके साथ रहता है; उससे भी कहीं अधिक शक्तिशाली; कहीं अधिक अंतरंग और कहीं अधिक दृढ़ ज्ञानी पुरुष का आत्मानुभव होता है। आत्मवित् आत्मा ही बन जाता है। इसमें रंचमात्र भी संदेह नहीं है। वेदान्त के द्वारा प्रतिपादित इस सत्य की पुष्टि दूसरी पंक्ति में की गई है कि मुझ विराट स्वरूप परमात्मा को वे एकत्व भाव से; पृथक् भाव से और अन्य कई प्रकार से उपासते हैं। अब तक हमने जो विवेचन किया है उसे यहाँ प्रमाणित किया गया है। इसमें कोई संदेह नहीं कि जब ध्यानाभास द्वारा मन प्रशान्त हो जाता है; तब एकमेव अद्वितीय आत्मा का उसके शुद्ध स्वरूप में अनुभव होता है। मिट्टी का ज्ञाता मिट्टी के बने विभिन्न प्रकार के घटों में एक ही मिट्टी को सरलता से देख सकता है घटों के रूप; रंग और आकार उसके मिट्टी के ज्ञान को नष्ट नहीं कर सकते। इसी प्रकार पारमार्थिक सत्य पर जो आभासिक और मोहक नाम और रूप अध्यस्त हैं; वे ज्ञानी पुरुष की दृष्टि से सत्य को न कभी आच्छादित कर सकते हैं और न वे ऐसा करते ही हैं। सत्य के द्रष्टा ऋषि आत्मा को न केवल प्रत्येक व्यक्ति में पृथक्पृथक् रूप से पहचानते हैं; वरन् जैसा कि यहाँ वेदान्त के समर्थक भगवान् श्रीकृष्ण उद्घोष करते हैं ज्ञानीजन सत्य को प्रत्येक रूप में पहचानते हैं; जो विश्वतोमुख है अर्थात् जिसके मुख सर्वत्र हैं। यह कहना सर्वथा असंगत है कि मिट्टी का ज्ञाता मिट्टी के घट को केवल दक्षिण या वाम भाग में ही पहचानता है मिट्टी उस घट में सर्वत्र व्याप्त है और जहाँ मिट्टी नहीं वहां घट भी नहीं है। यदि आत्मा का अभाव हो; तो सृष्टि की विविधता की प्रतीति या दर्शन कदापि सम्भव नहीं हो सकता। यदि विविध रूपों में; विभिन्न प्रकार से पूजा और उपासना की जाती हो; तो वे सब एक ही परमात्मा की पूजा कैसे हो सकती हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।9.15।। कोई मुझे ज्ञानयज्ञ के द्वारा पूजन करते हुए एकत्वभाव से उपासते
-हैं, कोई पृथक भाव से, कोई बहुत प्रकार से मुझ विराट स्वरूप (विश्वतो
-मुखम्) को उपासते हैं।।
+॥9.15॥ कोई मुझे ज्ञानयज्ञ के द्वारा पूजन करते हुए एकत्वभाव से उपासते हैं, कोई पृथक भाव से, कोई बहुत प्रकार से मुझ विराट स्वरूप (विश्वतो मुखम्) को उपासते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+दूसरे ज्ञानयोगी मुझ निर्गुण-निराकार ब्रह्मका ज्ञान-यज्ञके द्वारा अभिन्नभावसे पूजन करते हुए भी मेरी उपासना करते हैं,[८_१५] और दूसरे मनुष्य बहुत प्रकारसे स्थित मुझ विराट्स्वरूप परमेश्वरकी पृथक् भावसे उपासना करते हैं[९_१५]॥१५॥  
+सम्बन्ध—समस्त विश्वकी उपासना भगवान्की ही उपासना कैसे है—यह स्पष्ट समझानेके लिये अब चार श्लोकोंद्वारा भगवान् इस बातका प्रतिपादन करते हैं कि समस्त जगत् मेरा ही स्वरूप है—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥9.15॥ और दूसरे कुछ लोग ज्ञान यज्ञ द्वारा मुझे उपासते हैं । अलग अलग रूपों में एक ही देखते हुये, और इन बहुत से रुपों को ईश्वर का विश्वरूप ही देखते हुये ।
 </details>
 </details>
 

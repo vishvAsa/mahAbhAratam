@@ -16,7 +16,7 @@ title = "69 या निशा"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/69_yA_nishA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 या निशा सर्वभूतानां तस्यां जागर्ति संयमी।  
 यस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेः॥2.69॥
@@ -41,6 +41,7 @@ title = "69 या निशा"
 ॥2.69॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥2.69॥ एवम् उपायम् उपदिश्य फलम् उपदिशतीत्य् आह -- **एवम्** इति।  
@@ -54,6 +55,7 @@ title = "69 या निशा"
 **या** आत्म-विषया बुद्धिः **सर्व-भूतानां निशा** निशेवाप्रकाशिका।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That Buddhi (understanding) which has the self for its object, is night to all beings, i.e., is obscure like night to all.
@@ -71,6 +73,7 @@ That Buddhi (understanding) which has the self for its object, is night to all b
 **तस्याम्** आत्म-विषयायां बुद्धौ इन्द्रिय-**संयमी** प्रसन्न-मना **जागर्ति** आत्मानम् अवलोकयन्न् **आस्त** इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 But he, who has subdued the senses and is serene, is awake in respect of the self. The meaning is that he has the vision of the self.
@@ -89,6 +92,7 @@ But he, who has subdued the senses and is serene, is awake in respect of the sel
 **यस्यां** शब्दादि-विषयायां बुद्धौ सर्वाणि **भूतानि जाग्रति** प्रबुद्धानि भवन्ति, **सा** शब्दादि-विषया बुद्धिर् आत्मानं **पश्यतो मुनेर् निशे**वाप्रकाशिका भवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 All beings are awake, i.e., are actively cognisant in respect of objects of the senses like sound. But such sense objects are like things enshrouded by night to the sage who is awake to the self.
@@ -106,7 +110,15 @@ All beings are awake, i.e., are actively cognisant in respect of objects of the 
 
 <details><summary>Govindacharya</summary>
 
-‘What is night to all creatures, then awake is the saṁyamī (sense-victor); when all creatures are awake, that is night to the seeing muni.’footnote{‘The silent and steady meditator,’ read verse 56 and Commentary thereon (ante). A holy retired man. An Ascetic.}
+‘What is night to all creatures, then awake is the saṁyamī (sense-victor); when all creatures are awake, that is night to the seeing muni.’[^gov_v_2_69_1]
+
+[^gov_v_2_69_1]: ‘The silent and steady meditator,’ read verse 56 and Commentary thereon (ante). A holy retired man. An Ascetic.
+
+What understanding concerning ātmā is darkness to all creatures—i.e., that understanding or wisdom about ātmā which like night does not shine to them—in that understanding or wisdom concerning ātmā, the saṁyamī or the conquerer of the senses, has his mind lucidly awake or serenely alive. This means that he remains seeing ātmā.
+
+What understanding—which occupies itself with sensuous delights, sound etc.,—all other creatures are awake in or alive to,—that sensuous understanding does not shine, like night, to the ātmā-seeing muni[^gov_2_69_1].
+
+[^gov_2_69_1]: ‘The silent and steady meditator,’ read verse 56 and Commentary thereon (ante). A holy retired man. An Ascetic.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -243,6 +255,11 @@ as आत्मानं पश्यतो. The individual self is the object o
 
 Page 27 of 33
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“When all human beings are asleep (in Thamo-GuNa – being in the dark with respect to the Soul, like in the night), the Yogi (samyami, with senses completely under his control) is awake. When all others are awake (engaged in mundane material activities - eating, sleeping, defending and mating), that will be a night for a realized-Soul (Muni) who is able to see (the uselessness of material possessions and associated misery).
+</details>
 </details>
 
 </div>
@@ -252,366 +269,467 @@ Page 27 of 33
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥2.69॥  
+॥2.69॥   
   
-**या निशा** रात्रिः सर्व-पदार्थानाम् अविवेककरी तमः-स्वभावत्वात् **सर्व-भूतानां** सर्वेषां भूतानाम्।  
-किं तत् परमार्थ-तत्त्वं स्थित-प्रज्ञस्य विषयः।  
-यथा नक्तञ्चराणाम् अहर् एव सद्-अन्येषां निशा भवति  
-तद्वत् नक्तञ्चर-स्थानीयानाम् अज्ञानां सर्व-भूतानां निशेव निशा परमार्थ-तत्त्वम् अगोचरत्वादतद्-बुद्धीनाम्।  
-**तस्यां** परमार्थ-तत्त्व-लक्षणायाम् अज्ञान-निद्रायाः  
-प्रबुद्धो **जागर्ति** **संयमी** संयम् अवान् जितेन्द्रियो योगीत्यर्थः।  
-**यस्यां** ग्राह्य-ग्राहक-भेद-लक्षणायामविद्या-निशायां प्रसुप्तान्येव **भूतानि  
-**जाग्रति **इति उच्यन्ते यस्यां निशायां प्रसुप्ता  
-इव स्वप्न-दृशः** सा निशा **अविद्यारूपत्वात् परमार्थ-तत्त्वं** पश्यतो मुनेः॥  
-अतः कर्माणि अविद्यावस्थायाम् एव चोद्यन्ते न विद्यावस्थायाम्।  
-विद्यायां हि सत्याम् उदिते सवितरि शार्वरम् इव तमः प्रणाशमुपगच्छति अविद्या।  
-प्राक् विद्योत्पत्तेः अविद्या प्रमाण-बुद्ध्या  
-गृह्यमाणा क्रिया-कारक-फल-भेद-रूपा सती  
-  
-सर्व-कर्महेतुत्वं प्रतिपद्यते।  
-न अप्रमाण-बुद्ध्या गृह्यमाणायाः कर्महेतुत्वोपपत्तिः  
-प्रमाण-भूतेन वेदेन मम चोदितं कर्तव्यं कर्म इति हि कर्मणि कर्ता प्रवर्तते न अविद्या-मात्रम् इदं सर्वं निशेव इति।  
-यस्य पुनः निशेव अविद्या-मात्रम् इदं  
-सर्वं भेद-जातम् इति ज्ञानं तस्य आत्मज्ञस्य सर्व-कर्म-संन्यासे एव अधिकारो न प्रवृत्तौ।  
-तथा च दर्शयिष्यति तद् बुद्धयस् तद् आत्मानः इत्य्-आदिना ज्ञान-निष्ठायाम् एव तस्य अधिकारम्॥  
-तत्रापि प्रवर्तक-प्रमाणाभावे प्रवृत्त्य्-अनुपपत्तिः  
-इति चेत् न स्वात्म-विषयत्वाद् आत्म-विज्ञानस्य।  
-न हि आत्मनः स्वात्मनि प्रवर्तक-प्रमाणापेक्षता आत्मत्वाद् एव।  
-तद् अन्तत्वाच् च सर्वप्रमाणानां प्रमाणत्वस्य।  
-न हि आत्मस्वरूपाधिगमे सति पुनः प्रमाण-प्रमेय-व्यवहारः संभवति।  
-प्रमातृत्वं हि आत्मनः निवर्तयति अन्त्यं प्रमाणम् निवर्तयदेव च अप्रमाणीभवति स्वप्न-कालप्रमाणम् इव प्रबोधे।  
-लोके च वस्त्व् अधिगमे प्रवृत्ति-हेतुत्वादर्शनात् प्रमाणस्य।  
-तस्मात् न आत्म-विदः कर्मण्य् अधिकार इति सिद्धम्॥  
-विदुषः त्यक्तैषणस्य स्थित-प्रज्ञस्य यतेर् एव मोक्ष-प्राप्तिः  
-न तु असंन्यासिनः काम-कामिनः इत्य् एतम् अर्थं दृष्टान्तेन प्रतिपादयिष्यन् आह
-</details>
+**या निशा** रात्रिः सर्व-पदार्थानाम् अविवेककरी तमः-स्वभावत्वात् **सर्व-भूतानां** सर्वेषां भूतानाम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.69॥  
-  
-**या निशा** रात्रिः सर्वपदार्थानामविवेककरी तमःस्वभावत्वात् **सर्वभूतानां** सर्वेषां भूतानाम्। किं तत् परमार्थतत्त्वं स्थितप्रज्ञस्य विषयः। यथा नक्तञ्चराणाम् अहरेव सदन्येषां निशा भवति तद्वत् नक्तञ्चरस्थानीयानामज्ञानां सर्वभूतानां निशेव निशा परमार्थतत्त्वम् अगोचरत्वादतद्बुद्धीनाम्। **तस्यां** परमार्थतत्त्वलक्षणायामज्ञाननिद्रायाः प्रबुद्धो **जागर्ति** **संयमी** संयमवान् जितेन्द्रियो योगीत्यर्थः। **यस्यां** ग्राह्यग्राहकभेदलक्षणायामविद्यानिशायां प्रसुप्तान्येव **भूतानि  
-**जाग्रति **इति उच्यन्ते यस्यां निशायां प्रसुप्ता इव स्वप्नदृशः** सा निशा **अविद्यारूपत्वात् परमार्थतत्त्वं** पश्यतो मुनेः॥  
-अतः कर्माणि अविद्यावस्थायामेव चोद्यन्ते न विद्यावस्थायाम्। विद्यायां हि सत्याम् उदिते सवितरि शार्वरमिव तमः प्रणाशमुपगच्छति अविद्या। प्राक् विद्योत्पत्तेः अविद्या प्रमाणबुद्ध्या गृह्यमाणा क्रियाकारकफलभेदरूपा सती  
-  
-सर्वकर्महेतुत्वं प्रतिपद्यते। न अप्रमाणबुद्ध्या गृह्यमाणायाः कर्महेतुत्वोपपत्तिः प्रमाणभूतेन वेदेन मम चोदितं कर्तव्यं कर्म इति हि कर्मणि कर्ता प्रवर्तते न अविद्यामात्रमिदं सर्वं निशेव इति। यस्य पुनः निशेव अविद्यामात्रमिदं  
-सर्वं भेदजातम् इति ज्ञानं तस्य आत्मज्ञस्य सर्वकर्मसंन्यासे एव अधिकारो न प्रवृत्तौ। तथा च दर्शयिष्यति तद्बुद्धयस्तदात्मानः इत्यादिना ज्ञाननिष्ठायामेव तस्य अधिकारम्॥  
-तत्रापि प्रवर्तकप्रमाणाभावे प्रवृत्त्यनुपपत्तिः इति चेत् न स्वात्मविषयत्वादात्मविज्ञानस्य। न हि आत्मनः स्वात्मनि प्रवर्तकप्रमाणापेक्षता आत्मत्वादेव। तदन्तत्वाच्च सर्वप्रमाणानां प्रमाणत्वस्य। न हि आत्मस्वरूपाधिगमे सति पुनः प्रमाणप्रमेयव्यवहारः संभवति। प्रमातृत्वं हि आत्मनः निवर्तयति अन्त्यं प्रमाणम् निवर्तयदेव च अप्रमाणीभवति स्वप्नकालप्रमाणमिव प्रबोधे। लोके च वस्त्वधिगमे प्रवृत्तिहेतुत्वादर्शनात् प्रमाणस्य। तस्मात् न आत्मविदः कर्मण्यधिकार इति सिद्धम्॥  
-विदुषः त्यक्तैषणस्य स्थितप्रज्ञस्य यतेरेव मोक्षप्राप्तिः न तु असंन्यासिनः कामकामिनः इत्येतमर्थं दृष्टान्तेन प्रतिपादयिष्यन् आह
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.69 ya, that which; sarva-bhutanam, for all creatures; is nisa, night
-which being darkness (tamah) by nature, obliterates distinctions among
-all things; what is that; that is the Reality which is the supreme Goal,
-accessible to the man of steady wisdom. As that which verily appears as
-day to the nocturnal creatures is night for others, similarly the
-Reality wich is the supreme Goal appears to be night, as it were, to all
-unenlightened beings who are comparable to the nocturnal creatures,
-because It is beyond the range of vision of those who are devoid of that
-wisdom. Samyami, the self-restrained man, whose organs are under
-control, i.e. the yogi \[The man of realization.\] who has arisen from
-the sleep of ignorance; jagarti, keeps awake; tasyam, in that (night)
-characterized as the Reality, the supreme Goal. That night of ignorance,
-characterized by the distinctions of subjects and objects, yasyam in
-which; bhutani, the creatures, who are really asleep; are said to be
-jagrati, keeping awake, in which night they are like dreamers in sleep;
-sa nisa, it is night; pasyatah, to the seeing; muneh, sage, who
-perceives the Reality that is the supreme Goal, because that (night) is
-ignorance by nature. Therefore, rites and duties are enjoined only
-during the state of ignorance, not in the state of enlightenment. For,
-when Knowledge dawns, ignorance becomes eradicated like the darkness of
-night after sun-rise. \[It may be argued that even after illumination
-the phenomenal world, though it is known to be false, will continue to
-be perceived because of the persistence of past impressions; therefore
-there is scope for the validity of the scriptural injunctions even in
-the case of an illumined soul. The answer is that there will be no scope
-for the injunctions, because the man of realization will then have no
-ardent leaning towards this differentiated phenomenal world which makes
-an injunction relevant.\] Before the rise of Knowledge, ignorance,
-accepted as a valid means of knowledge and presenting itself in the
-different forms of actions, means and results, becomes the cause of all
-rites and duties. It cannot reasonably become the source of rites and
-duties (after Realization) when it is understood as an invalid means of
-knowledge. For an agent becomes engaged in actions when he has the idea,
-'Actions have been enjoined as a duty for me by the Vedas, which are a
-valid means of knowledge'; but not when he understands that 'all this is
-mere ignorance, like the night'. Again, the man to whom has come the
-Knowledge that all these differences in their totality are mere
-ignorance like the night, to that man who has realized the Self, there
-is eligibility only for renouncing all actions, not for engaging in
-actions. In accordance with this the Lord will show in the verse, 'Those
-who have their intellect absorbed in That, whose Self is That' (5.17)
-etc., that he has competence only for steadfastness in Knowledge.
-Objection: May it not be argued that, there will be no reason for being
-engaged even in that (steadfastness in Knowledge) if there be no valid
-means of knowledge \[Vedic injunctions.\] to impel one to that.
-\[Because, without an injunction nobody would engage in a duty, much
-less in steadfastness to Knowledge.\] Answer: No, since 'knowledge of
-the Self' relates to one's own Self. Indeed, by the very fact that It is
-the Self, and since the validity of all the means of knowledge
-culminates in It, \[The validity of all the means of knowledge holds
-good only so long as the knowledge of the Self has not arisen.\]
-therefore the Self does not depend on an injunction to impel It towards
-Itself. \[Does the injunction relate to the knowledge of the Self. or to
-the Self Itself; The first alternative is untenable because a valid
-means of knowledge reveals its objects even without an injunction. The
-second alternative also is untenable because the Self is self-revealing,
-whereas an injunction is possible in the case of something yet to be
-achieved. And one's own Self is not an object of that kind.\] Surely,
-after the realization of the true nature of the Self, there is no scope
-again for any means to, or end of, knowledge. The last valid means of
-(Self-) knowledge eradicates the possibility of the Self's becoming a
-perceiver. And even as it eradicates, it loses its own
-authoritativeness, in the same way as the means of knowledge which is
-valid in dream becomes unauthoritative during the waking state. In the
-world, too, after the preception of an abject, the valid means of that
-perception is not seen to be a cause impelling the knower (to any action
-with regard to that object). Hence, it is established that, for an
-knower of the Self, there remains no eligibility for rites and duties.
-The attainment of Liberation is only for the sannyasin \[Liberation is
-attained only by one who, after aciring an intellectual knowledge of the
-Self in a general way, is endowed with discrimination and detachment,
-has arisen above all desires, has become a monk in the primary sense,
-and has directly realized the Self by going through the process of
-sravana (understanding of Upanisadic texts about the Self), etc.\], the
-man of enlightenment, who has renounced all desires and is a man of
-steady wisdom; but not for him who has not renounced and is desirious of
-the objects (of the senses). Such being the case, with a view to
-establishing this with the help of an illustration, the Lord says:
+2.69 ya, that which; sarva-bhutanam, for all creatures; is nisa, night which being darkness (tamah) by nature, obliterates distinctions among all things; what is that; that is the Reality which is the supreme Goal, accessible to the man of steady wisdom.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.69॥ यह जो लौकिक और वैदिक व्यवहार है वह सबकासब अविद्याका कार्य है अतः
-जिसको विवेकज्ञान प्राप्त हो गया है ऐसे स्थितप्रज्ञके लिये अविद्याकी
-निवृत्तिके साथहीसाथ ( यह व्यवहार भी ) निवृत्त हो जाता है और अविद्याका
-विद्याके साथ विरोध होनेके कारण उसकी भी निवृत्ति हो जाती है। इस
-अभिप्रायको स्पष्ट करते हुए कहते हैं  
-  
-तामस स्वभावके कारण सब पदार्थोंका अविवेक करानेवाली रात्रिका नाम निशा है।
-सब भूतोंकी जो निशा अर्थात् रात्रि है  
-वह ( निशा ) क्या है ( उ₀ ) परमार्थतत्त्व जो कि स्थितप्रज्ञका विषय है (
-ज्ञेय है )। जैसे उल्लू आदि रजनीचरोंके लिये दूसरोंका दिन भी रात होती है
-वैसे ही निशाचरस्थानीय जो सम्पूर्ण अज्ञानी मनुष्य हैं जिनमें
-परमार्थतत्त्वविषयक बुद्धि नहीं है उन सब भूतोंके लिये अज्ञात होनेके कारण
-यह परमार्थतत्त्व रात्रिकी भाँति रात्रि है।  
-उस परमार्थतत्त्वरूप रात्रिमें अज्ञाननिद्रासे जगा हुआ संयमी अर्थात्
-जितेन्द्रिय योगी जागता है।  
-ग्राह्यग्राहकभेदरूप जिस अविद्यारात्रिमें सोते हुए भी सब प्राणी जागते हैं
-ऐसे कहा जाता है अर्थात् जिस रात्रिमें सब प्राणी सोते हुए स्वप्न
-देखनेवालोंके सदृश जागते हैं। वह ( सारा दृश्य ) अविद्यारूप होनेके कारण
-परमार्थतत्त्वको जाननेवाले मुनिके लिये रात्रि है।  
-सुतरां ( यह सिद्ध हुआ कि ) अविद्याअवस्थामें ही ( मनुष्यके लिये )
-कर्मोंका विधान किया जाता है विद्यावस्थामें नहीं क्योंकि जैसे सूर्यके उदय
-होनेपर रात्रिसम्बन्धी अन्धकार दूर हो जाता है उसी प्रकार ज्ञान उदय होनेपर
-अज्ञान नष्ट हो जाता है।  
-ज्ञानोत्पत्तिसे पहलेपहले प्रमाणबुद्धिसे ग्रहण की हुई अविद्या ही क्रिया
-कारक और फल आदिके भेदोंमें परिणत होकर सब कर्म करवानेका हेतु बन सकती है
-अप्रमाणबुद्धिसे ग्रहण की हुई ( अविद्या ) कर्म करवानेका कारण नहीं बन
-सकती।  
-क्योंकि प्रमाणस्वरूप वेदने मेरे लिये अमुक कर्तव्यकर्मोंका विधान किया है
-ऐसा मानकर ही कर्ता कर्ममें प्रवृत्त होता है यह सब रात्रिकी भाँति
-अविद्यामात्र है इस तरह समझकर नहीं होता।  
-जिसको ऐसा ज्ञान प्राप्त हो गया है कि यह सारा दृश्य रात्रिकी भाँति
-अविद्यामात्र ही है उस आत्मज्ञानीका तो सर्व कर्मोंके संन्यासमें ही अधिकार
-है प्रवृत्तिमें नहीं।  
-इस प्रकार तद्बुद्धयस्तदात्मानः इत्यादि श्लोकोंसे उस ज्ञानीका अधिकार
-ज्ञाननिष्ठामें ही दिखलायेंगे।  
-पू₀ उस ज्ञाननिष्ठामें भी ( तत्त्ववेत्ताको ) प्रवृत्त करनेवाले प्रमाणका (
-विधिवाक्यका ) अभाव है इसलिये उसमें भी उसकी प्रवृत्ति नहीं हो सकती।  
-उ₀ यह कहना ठीक नहीं क्योंकि आत्मज्ञान अपने स्वरूपको विषय करनेवाला है अतः
-अपने स्वरूपज्ञानके विषयमें प्रवृत्त करनेवाले प्रमाणकी अपेक्षा नहीं होती।
-वह आत्मज्ञान स्वयं आत्मा होनेके कारण स्वतःसिद्ध है और उसीमें सब
-प्रमाणोंके प्रमाणत्वका अन्त है अर्थात् आत्मज्ञान होनेतक ही प्रमाणोंका
-प्रमाणत्व है अतः आत्मस्वरूपका साक्षात् होनेके बाद प्रमाण और प्रमेयका
-व्यवहार नहीं बन सकता।  
-( आत्मज्ञानरूप ) अन्तिम प्रमाण आत्माके प्रमातापनको भी निवृत्त कर देता
-है। उसको निवृत्त करता हुआ वह स्वयं भी जागनेके बाद स्वप्नकालके प्रमाणकी
-भाँति अप्रमाणी हो जाता है अर्थात् लुप्त हो जाता है।  
-क्योंकि व्यवहारमें भी वस्तु प्राप्त होनेके बाद कोई प्रमाण ( उस वस्तुकी
-प्राप्तिके लिये ) प्रवृत्तिका हेतु होता नहीं देखा जाता।  
-इसलिये यह सिद्ध हुआ कि आत्मज्ञानीका कर्मोंमें अधिकार नहीं है।
+॥2.69॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.69॥ आत्म-विदः स्थित-प्रज्ञस्य
-सर्व-कर्म-परित्यागे ऽधिकारस् तद् विपरीतस्याज्ञस्य कर्मणीत्येतस्मिन्नर्थे
-समनन्तर-श्लोकम् अवतारयति **योऽयमिति।** अविद्यानिवृत्तौ
-सर्व-कर्म-निवृत्तिश् चेत् तन्-निवृत्तिर् एव कथम् इत्य् आशङ्क्याह
-**अविद्यायाश् चेति।** स्फुटीकुर्वन् बाह्याभ्यन्तर-करणानां
-पराक् प्रत्यक् प्रवृत्तिवत्तथा-विधे दर्शने च मिथो विरुध्येते
-पराग्-दर्शनस्यानाद्यात्मावरणाविद्या-कार्यत्वाद् आत्म-दर्शनस्य च
-तन्-निवर्तकत्वात्ततश्चात्मदर्शनार्थमिन्द्रियाण्यर्थेभ्यो
-निगृह्णीयाद् इत्याहेति योजना।  
-सर्व-प्राणिनां निशा पदार्थाविवेक-करीत्य्-अत्र
-हेतुम् आह **तमः-स्वभावत्वाद् इति।** सर्व-प्राणि-साधारणीं प्रसिद्धां निशां
-दर्शयित्वा तामेव प्रकृतानुगुणत्वेन प्रश्न-पूर्वकं विशदयति **किं
-तद् इत्य्-आदिना।** स्थित-प्रज्ञ-विषयस्य परमार्थ-तत्त्वस्य प्रकाशैक-स्वभावस्य
-कथम् अज्ञानं प्रति निशात्वमित्याशङ्क्याह **यथेति।** तत्र हेतुम् आह
-**अगोचरत्वाद् इति।** अतद्-बुद्धीनां परमार्थ-तत्त्वातिरिक्ते द्वैत-प्रपञ्चे
-प्रवृत्त-बुद्धीनामप्रतिपन्नत्वात् परमार्थ-तत्त्वं निशेवाविदुषामित्यर्थः।
-तस्याम् इत्यादि व्याचष्टे **तस्याम् इति।** निशावदुक्तायामवस्थायाम् इति यावत्
-योगीति ज्ञानी कथ्यते।  
-द्वितीयार्धं विभजते **यस्याम् इति।** प्रसुप्तानां
-जागरणं विरुद्धमित्याशङ्क्याह **प्रसुप्ता** **इवेति।**
-परमार्थ-तत्त्वम् अनुभवतो निवृत्ताविद्यस्य संन्यासिनो द्वैतावस्था निशेत्यत्र
-हेतुम् आह **अविद्या-रूपत्वाद् इति।** परमार्थावस्था निशेत्यविदुषां विदुषां
-तु द्वैतावस्था तथेति स्थिते फलितम् आह **अत इति।** अविद्यावस्थायाम् एव
-क्रिया-कारक-फल-भेद-प्रतिभानादित्यर्थः।  
-विद्योदये ऽपि
-तत्-प्रतिभानाविशेषात् पूर्वम् इव कर्माणि विधीयेरन्नित्याशङ्क्याह
-**विद्यायाम् इति।** अविद्यानिवृत्तौ बाधितानुवृत्त्या विभाग-भाने ऽपि नास्ति
-कर्म-विधिर्-विभागाभिनिवेशाभावादित्यर्थः।  
-अविद्यावस्थायाम् एव कर्मणीत्युक्तं
-व्यक्तीकरोति **प्राग् इति।** विद्योदयात् पूर्वं बाधकाभावादबाधिता विद्या
-क्रियादि-भेदम् आपाद्य प्रमाण-रूपया बुद्ध्या ग्राह्यतां प्राप्य
-कर्म-हेतुर् भवति क्रियादि-भेदाभिमानस्य तद्धेतुत्वादित्यर्थः।  
+॥2.69॥ आत्म-विदः स्थित-प्रज्ञस्य सर्व-कर्म-परित्यागे ऽधिकारस् तद् विपरीतस्याज्ञस्य कर्मणीत्येतस्मिन्नर्थे समनन्तर-श्लोकम् अवतारयति **योऽयमिति।** अविद्यानिवृत्तौ सर्व-कर्म-निवृत्तिश् चेत् तन्-निवृत्तिर् एव कथम् इत्य् आशङ्क्याह **अविद्यायाश् चेति।** स्फुटीकुर्वन् बाह्याभ्यन्तर-करणानां पराक् प्रत्यक् प्रवृत्तिवत्तथा-विधे दर्शने च मिथो विरुध्येते पराग्-दर्शनस्यानाद्यात्मावरणाविद्या-कार्यत्वाद् आत्म-दर्शनस्य च तन्-निवर्तकत्वात्ततश्चात्मदर्शनार्थमिन्द्रियाण्यर्थेभ्यो निगृह्णीयाद् इत्याहेति योजना। सर्व-प्राणिनां निशा पदार्थाविवेक-करीत्य्-अत्र हेतुम् आह **तमः-स्वभावत्वाद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तामस स्वबावत्तिऩाल् ऎल्ला पदार्त्तङ्गळैयुम् विवेग मऱ्ऱवैगळाय् सॆय्युम् रात्तिरि (इरवु) ऎऩप्पडुम् निषा ऎल्ला पूदङ्गळुक्कुम् (निषा ऎऩ्ऱ) इरवागुम्।
+
+</details>
+
+</details>
+
   
-न विद्यावस्थायामित्य् उक्तं प्रपञ्चयति **नाप्रमाणेति।** उत्पन्नायां च
-विद्यायामविद्याया निवृत्तत्वात् क्रियादि-भेद-भानम् अप्रमाणम् इति
-बुद्धिर् उत्पद्यते तथा गृह्यमाणा यथोक्त-विभाग-भागिन्य् अप्य् अविद्या न
-कर्म-हेतुत्वं प्रतिपद्यते बाधितत्वेन  
+किं तत् परमार्थ-तत्त्वं स्थित-प्रज्ञस्य विषयः।   
+यथा नक्तञ्चराणाम् अहर् एव सद्-अन्येषां निशा भवति  
+तद्वत् नक्तञ्चर-स्थानीयानाम् अज्ञानां सर्व-भूतानां निशेव निशा परमार्थ-तत्त्वम् अगोचरत्वादतद्-बुद्धीनाम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As that which verily appears as day to the nocturnal creatures is night for others, similarly the Reality wich is the supreme Goal appears to be night, as it were, to all unenlightened beings who are comparable to the nocturnal creatures, because It is beyond the range of vision of those who are devoid of that wisdom.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह जो लौकिक और वैदिक व्यवहार है वह सबकासब अविद्याका कार्य है अतः जिसको विवेकज्ञान प्राप्त हो गया है ऐसे स्थितप्रज्ञके लिये अविद्याकी निवृत्तिके साथहीसाथ ( यह व्यवहार भी ) निवृत्त हो जाता है और अविद्याका विद्याके साथ विरोध होनेके कारण उसकी भी निवृत्ति हो जाती है। इस अभिप्रायको स्पष्ट करते हुए कहते हैं  
+  
+तामस स्वभावके कारण सब पदार्थोंका अविवेक करानेवाली रात्रिका नाम निशा है। सब भूतोंकी जो निशा अर्थात् रात्रि है  
+वह ( निशा ) क्या है ( उ॰ ) परमार्थतत्त्व जो कि स्थितप्रज्ञका विषय है ( ज्ञेय है )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्व-प्राणि-साधारणीं प्रसिद्धां निशां दर्शयित्वा तामेव प्रकृतानुगुणत्वेन प्रश्न-पूर्वकं विशदयति **किं तद् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदु ऎदु ऎऩिल् स्तिदप्रक्ञऩुडैय विषयमाऩ परमार्त्त तत्तुवमागुम्। ऎव्वाऱु इरविल् सञ्जरिक्कुम् (आन्दै मुदलिय वैगळुक्कु) पगले इरवागुमो अव्वाऱे इरविल् सञ्जरिप्पवैगळुक्कु ऒप्पाऩवर्गळ् ऎल्ला अक्ञाऩ पुरुषर्गळुम्। अवर्ग ळुक्कु परमार्त्त तत्तुव विषयत्तै पुत्तियाऩदु अऱिया तदिऩाले ऎल्ला पिराणिगळुम् अक्ञाऩम् एऱ्पडुवदिऩाल् अन्द परमार्त्त तत्तुवमाऩदु अवर्गळुक्कु इरवु पोल् इरुक्किऱदु।
+
+</details>
+
+</details>
+
+  
+**तस्यां** परमार्थ-तत्त्व-लक्षणायाम् अज्ञान-निद्रायाः  
+प्रबुद्धो **जागर्ति** **संयमी** संयम् अवान् जितेन्द्रियो योगीत्यर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Samyami, the self-restrained man, whose organs are under control, i.e. the yogi \[The man of realization.\] who has arisen from the sleep of ignorance; jagarti, keeps awake; tasyam, in that (night) characterized as the Reality, the supreme Goal.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे उल्लू आदि रजनीचरोंके लिये दूसरोंका दिन भी रात होती है वैसे ही निशाचरस्थानीय जो सम्पूर्ण अज्ञानी मनुष्य हैं जिनमें परमार्थतत्त्वविषयक बुद्धि नहीं है उन सब भूतोंके लिये अज्ञात होनेके कारण यह परमार्थतत्त्व रात्रिकी भाँति रात्रि है। उस परमार्थतत्त्वरूप रात्रिमें अज्ञाननिद्रासे जगा हुआ संयमी अर्थात् जितेन्द्रिय योगी जागता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्थित-प्रज्ञ-विषयस्य परमार्थ-तत्त्वस्य प्रकाशैक-स्वभावस्य कथम् अज्ञानं प्रति निशात्वमित्याशङ्क्याह **यथेति।** तत्र हेतुम् आह **अगोचरत्वाद् इति।** अतद्-बुद्धीनां परमार्थ-तत्त्वातिरिक्ते द्वैत-प्रपञ्चे प्रवृत्त-बुद्धीनामप्रतिपन्नत्वात् परमार्थ-तत्त्वं निशेवाविदुषामित्यर्थः। तस्याम् इत्यादि व्याचष्टे **तस्याम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द परमार्त्त तत्तुवरूबमाऩ इरवागिय अक्ञाऩ नित्ति रैयिलिरुन्दु विऴिप्पडैन्दवऩ् (सम्यमि) अदावदु जिदेन्दिरियऩ् (इन्दिरियङ्गळै जॆयित्तवऩ्) योगि ऎऩप्पडुवाऩ् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+**यस्यां** ग्राह्य-ग्राहक-भेद-लक्षणायामविद्या-निशायां प्रसुप्तान्येव **भूतानि  
+**जाग्रति **इति उच्यन्ते यस्यां निशायां प्रसुप्ता  
+इव स्वप्न-दृशः** सा निशा **अविद्यारूपत्वात् परमार्थ-तत्त्वं** पश्यतो मुनेः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That night of ignorance, characterized by the distinctions of subjects and objects, yasyam in which; bhutani, the creatures, who are really asleep; are said to be jagrati, keeping awake, in which night they are like dreamers in sleep; sa nisa, it is night; pasyatah, to the seeing; muneh, sage, who perceives the Reality that is the supreme Goal, because that (night) is ignorance by nature.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ग्राह्यग्राहकभेदरूप जिस अविद्यारात्रिमें सोते हुए भी सब प्राणी जागते हैं ऐसे कहा जाता है अर्थात् जिस रात्रिमें सब प्राणी सोते हुए स्वप्न देखनेवालोंके सदृश जागते हैं। वह ( सारा दृश्य ) अविद्यारूप होनेके कारण परमार्थतत्त्वको जाननेवाले मुनिके लिये रात्रि है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+निशावदुक्तायामवस्थायाम् इति यावत् योगीति ज्ञानी कथ्यते। द्वितीयार्धं विभजते **यस्याम् इति।** प्रसुप्तानां जागरणं विरुद्धमित्याशङ्क्याह **प्रसुप्ता** **इवेति।** परमार्थ-तत्त्वम् अनुभवतो निवृत्ताविद्यस्य संन्यासिनो द्वैतावस्था निशेत्यत्र हेतुम् आह **अविद्या-रूपत्वाद् इति।** परमार्थावस्था निशेत्यविदुषां विदुषां तु द्वैतावस्था तथेति स्थिते फलितम् आह **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द ग्राह्यग्राहकभेदलक्षणायाम् (क्राह्य किराहगबेद लक्षणा याम्) उणर्वदुम्, उणरप्पडुवदुमाऩ पेदमागिय अवित्तिया ऎऩ्ऱइरविल् उऱङ्गुगिऩ्ऱबिराणिगळ् विऴित्तिरुक्किऩ्ऱऩर् ऎऩ्ऱु कूऱप्पडुगिऱदु। ऎन्द इरविल् तूङ्गिऩवैबोल् सॊप्ऩम् काण्गिऩ्ऱऩवो अवै अक्ञाऩमादलाल्, परमार्त्त तत्तु वत्तै अऱिन्द ञाऩिक्कु अदु इरवागुम्।
+
+</details>
+
+</details>
+
+  
+अतः कर्माणि अविद्यावस्थायाम् एव चोद्यन्ते न विद्यावस्थायाम्।   
+विद्यायां हि सत्याम् उदिते सवितरि शार्वरम् इव तमः प्रणाशमुपगच्छति अविद्या।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, rites and duties are enjoined only during the state of ignorance, not in the state of enlightenment. For, when Knowledge dawns, ignorance becomes eradicated like the darkness of night after sun-rise.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां ( यह सिद्ध हुआ कि ) अविद्याअवस्थामें ही ( मनुष्यके लिये ) कर्मोंका विधान किया जाता है विद्यावस्थामें नहीं क्योंकि जैसे सूर्यके उदय होनेपर रात्रिसम्बन्धी अन्धकार दूर हो जाता है उसी प्रकार ज्ञान उदय होनेपर अज्ञान नष्ट हो जाता है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् कर्मङ्गळ् अवित्तिया अवस्तैयिल्दाऩ् विदिक्कप्पडुगिऩ्ऱऩ। वित्तिया अवस्तैयिल् (ञाऩ कालत्तिल्) अल्ल। सूरियऩ् उदित्तबॊऴुदु इरविऩ् इरुळाऩदु ऎव्वाऱु नीङ्गु किऱदो अव्वाऱु ञाऩम् उण्डाऩ उडऩ् अक्ञाऩम् मुऴुवदुम् नासमागिऱदु।
+
+</details>
+
+</details>
+
+  
+प्राक् विद्योत्पत्तेः अविद्या प्रमाण-बुद्ध्या  
+गृह्यमाणा क्रिया-कारक-फल-भेद-रूपा सती  
+  
+सर्व-कर्महेतुत्वं प्रतिपद्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+\[It may be argued that even after illumination the phenomenal world, though it is known to be false, will continue to be perceived because of the persistence of past impressions; therefore there is scope for the validity of the scriptural injunctions even in the case of an illumined soul. The answer is that there will be no scope for the injunctions, because the man of realization will then have no ardent leaning towards this differentiated phenomenal world which makes an injunction relevant.\] Before the rise of Knowledge, ignorance, accepted as a valid means of knowledge and presenting itself in the different forms of actions, means and results, becomes the cause of all rites and duties. It cannot reasonably become the source of rites and duties (after Realization) when it is understood as an invalid means of knowledge. For an agent becomes engaged in actions when he has the idea, 'Actions have been enjoined as a duty for me by the Vedas, which are a valid means of knowledge'; but not when he understands that 'all this is mere ignorance, like the night'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ज्ञानोत्पत्तिसे पहलेपहले प्रमाणबुद्धिसे ग्रहण की हुई अविद्या ही क्रिया कारक और फल आदिके भेदोंमें परिणत होकर सब कर्म करवानेका हेतु बन सकती है अप्रमाणबुद्धिसे ग्रहण की हुई ( अविद्या ) कर्म करवानेका कारण नहीं बन सकती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अविद्यावस्थायाम् एव क्रिया-कारक-फल-भेद-प्रतिभानादित्यर्थः। विद्योदये ऽपि तत्-प्रतिभानाविशेषात् पूर्वम् इव कर्माणि विधीयेरन्नित्याशङ्क्याह **विद्यायाम् इति।** अविद्यानिवृत्तौ बाधितानुवृत्त्या विभाग-भाने ऽपि नास्ति कर्म-विधिर्-विभागाभिनिवेशाभावादित्यर्थः। अविद्यावस्थायाम् एव कर्मणीत्युक्तं व्यक्तीकरोति **प्राग् इति।** विद्योदयात् पूर्वं बाधकाभावादबाधिता विद्या क्रियादि-भेदम् आपाद्य प्रमाण-रूपया बुद्ध्या ग्राह्यतां प्राप्य कर्म-हेतुर् भवति क्रियादि-भेदाभिमानस्य तद्धेतुत्वादित्यर्थः। न विद्यावस्थायामित्य् उक्तं प्रपञ्चयति **नाप्रमाणेति।** उत्पन्नायां च विद्यायामविद्याया निवृत्तत्वात् क्रियादि-भेद-भानम् अप्रमाणम् इति बुद्धिर् उत्पद्यते तथा गृह्यमाणा यथोक्त-विभाग-भागिन्य् अप्य् अविद्या न कर्म-हेतुत्वं प्रतिपद्यते बाधितत्वेन  
 अभासतया तद्धेतुत्वायोगादित्यर्थः।
-विद्या-विद्या-विभागेनोक्तमेव विशेषं विवृणोति **प्रमाण-भूतेनेति।**
-यथोक्तेन वेदेन कामनाजीवनादि-मतो मम कर्म विहितं तेन मया तत्-कर्तव्यम् इति
-मन्वानः सन् कर्मण्य् अज्ञो ऽधिक्रियते  
-तं प्रति साधन-विशेष-वादिनो वेदस्य
-प्रवर्तकत्वादित्यर्थः।  
-सर्वमेवेदम् अविद्या-मात्रं द्वैतं निषेवेतेति
-मन्वानस् तु न प्रवर्तते कर्मणीति व्यावर्त्यमाह **नाविद्येति।** विदुषो न
-कर्मण्य् अधिकारश्चेत्तस्याधिकारस्  
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩ उऱ्पत्तिक्कु मुऩ् पिरमाण पुत्तियिऩाल् किरहिक्कप्पट्ट अक्ञाऩमाऩदु सॆय्गै, सॆय्बवऩ्, पलम् मुदलिय पेदरूबत्तै अडैन्दु ऎल्लाक् कर्मङ्गळुक्कुम् कारणत् तऩ्मैयै अडैगिऩ्ऱदु। प्रमाणमल्ल ऎऩ्ऱ पुत्तियिऩाल् किरहिक्कप्पट्ट (अऱिविऱ्कु) कर्माविऩ् कारणमागुम् तऩ्मै किडैयादु।
+
+</details>
+
+</details>
+
+  
+न अप्रमाण-बुद्ध्या गृह्यमाणायाः कर्महेतुत्वोपपत्तिः  
+प्रमाण-भूतेन वेदेन मम चोदितं कर्तव्यं कर्म इति हि कर्मणि कर्ता प्रवर्तते न अविद्या-मात्रम् इदं सर्वं निशेव इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि प्रमाणस्वरूप वेदने मेरे लिये अमुक कर्तव्यकर्मोंका विधान किया है ऐसा मानकर ही कर्ता कर्ममें प्रवृत्त होता है यह सब रात्रिकी भाँति अविद्यामात्र है इस तरह समझकर नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विद्या-विद्या-विभागेनोक्तमेव विशेषं विवृणोति **प्रमाण-भूतेनेति।** यथोक्तेन वेदेन कामनाजीवनादि-मतो मम कर्म विहितं तेन मया तत्-कर्तव्यम् इति मन्वानः सन् कर्मण्य् अज्ञो ऽधिक्रियते  
+तं प्रति साधन-विशेष-वादिनो वेदस्य प्रवर्तकत्वादित्यर्थः। सर्वमेवेदम् अविद्या-मात्रं द्वैतं निषेवेतेति मन्वानस् तु न प्रवर्तते कर्मणीति व्यावर्त्यमाह **नाविद्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरमाणमाग उळ्ळ वेदत्तिल् ऎऩक्कु विदिक्कप्पट्टदु कर्ममाऩदु ऎऩ्ऩाल् सॆय्यप्पडवेण्डुम् ऎऩ्ऱु ऎण्णियल्लवो कर्त्तावाऩवऩ् कर्मत्तिल् पिरविर्त्तिक्किऩ्ऱाऩ्। आऩाल् इवै ऎल्लाम् अवित्यैदाऩ्। इरवैप् पोल ऎऩ्ऱु निऩैत्तवऩुक्कु कर्मा ऎप्पडि वरुम्?
+
+</details>
+
+</details>
+
+  
+यस्य पुनः निशेव अविद्या-मात्रम् इदं  
+सर्वं भेद-जातम् इति ज्ञानं तस्य आत्मज्ञस्य सर्व-कर्म-संन्यासे एव अधिकारो न प्रवृत्तौ।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, the man to whom has come the Knowledge that all these differences in their totality are mere ignorance like the night, to that man who has realized the Self, there is eligibility only for renouncing all actions, not for engaging in actions. In accordance with this the Lord will show in the verse, 'Those who have their intellect absorbed in That, whose Self is That' (5.17) etc., that he has competence only for steadfastness in Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिसको ऐसा ज्ञान प्राप्त हो गया है कि यह सारा दृश्य रात्रिकी भाँति अविद्यामात्र ही है उस आत्मज्ञानीका तो सर्व कर्मोंके संन्यासमें ही अधिकार है प्रवृत्तिमें नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विदुषो न कर्मण्य् अधिकारश्चेत्तस्याधिकारस्  
 तर्हि कुत्रेत्याशङ्क्याह **यस्येति।**
-तस्यात्मज्ञस्य फल-भूतसंन्यासाधिकारे वाक्य-शेषं प्रमाणयति **तथाचेति।**
-प्रवर्तकं प्रमाणं विधिस् तद् अभावे कर्मस्विव विदुषो ज्ञान-निष्ठायाम् अपि
-प्रवृत्तेर् अनुपपत्तेराश्रयणीयो ज्ञानवतो ऽपि विधिर् इति शङ्कते
-**तत्रापीति।** किमात्मज्ञानं विधिम् अपेक्षते किं वात्मा।  
-नाद्यः।  
-तस्य
-स्वरूप-विषयस्य यथा प्रमाण-प्रमेयमुत्पत्तेर् विध्य्-अनपेक्षत्वाद् इत्य् आह  **न
-स्वात्मेति।** न द्वितीय इत्य् आह **नहीति।** प्रवर्तक-प्रमाण-शब्दितस्य
-विधेः साध्य-विषयत्वाद् आत्मनश् चासाध्यत्वाद् इति हेतुम् आह **आत्मत्वाद् एवेति।**
-आत्मतज्-ज्ञानयोर् विध्य्-अनपेक्षत्वे ऽपि ज्ञानिनो मानम् एव व्यवहारं प्रति
-नियमार्थं विध्य्-अपेक्षा स्याद् इत्याशङ्क्याह **तद् अन्तत्वाच् चेति।** सर्वेषां
-प्रमाणानां प्रामाण्यस्यात्म-ज्ञानोदयावसानत्वात्तस्मिन्नुत्पन्ने
-व्यवहारस्य निरवकाशत्वान्न तत्-प्रति नियमाय ज्ञानिनो विधिर् इत्यर्थः।
-उक्तम् एव व्यक्तीकरोति **नहीति।** धर्माधिगमवद् आत्माधिगमे ऽपि किम् इति
-यथोक्तो व्यवहारो न भवतीत्याशङ्क्याह **प्रमातृत्वंहीति।** तन्-निवृत्तौ
-कथम् अद्वैत-ज्ञानस्य प्रामाण्यमित्याशङ्क्याह **निवर्तयद् एवेति।**
-निवर्तयद् अद्वैत-ज्ञानं स्वयं निवृत्तेर् न प्रमाणमित्य् अत्र दृष्टान्तम् आह
-**स्वप्नेति।** आत्म-ज्ञानस्य विध्य्-अनपेक्षत्वे हेत्वन्तरम् आह **लोके
-चेति।** व्यवहार-भूमौ हि प्रमाणस्य वस्तु-निश् चय-फल-पर्यन्तत्वे सति
-प्रवर्तक-विधि-सापेक्षत्वानुपलम्भादद्वैत-ज्ञानम् अपि प्रमाणवान्न विधिम् अपेक्षते
-रज्ज्वादि-ज्ञानवद् इत्यर्थः।  
-आत्म-ज्ञान-वतस् तन्-निष्ठा-विधिम् अन्तरेण
-ज्ञानमाहात्म्येनैव सिद्धत्वात् तस्य कर्म-संन्यासे ऽधिकारो न
-कर्मणीत्युपसंहरति **तस्माद् इति।  
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩवे ऎवऩुक्कु इन्द ऎल्ला पेद कूट्टङ्गळुम् इरवु पोल् (अक्ञाऩमे) अवित्या मात्तिरमाय् तोऩ्ऱुगिऱञाऩम् उण्डागिऱदो (अवऩुक्कु) अन्द आत्म ञाऩिक्कु ऎल्ला कर्मङ्गळैयुम् तियागम् (सन्नियासम्) सॆय्वदिलेये अदिगारमे अऩ्ऱि पिरविर्त्तियिलिल्लै।
+
+</details>
+
+</details>
+
+  
+तथा च दर्शयिष्यति तद् बुद्धयस् तद् आत्मानः इत्य्-आदिना ज्ञान-निष्ठायाम् एव तस्य अधिकारम्॥   
+तत्रापि प्रवर्तक-प्रमाणाभावे प्रवृत्त्य्-अनुपपत्तिः  
+इति चेत् न स्वात्म-विषयत्वाद् आत्म-विज्ञानस्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: May it not be argued that, there will be no reason for being engaged even in that (steadfastness in Knowledge) if there be no valid means of knowledge \[Vedic injunctions.\] to impel one to that. \[Because, without an injunction nobody would engage in a duty, much less in steadfastness to Knowledge.\] Answer: No, since 'knowledge of the Self' relates to one's own Self. Indeed, by the very fact that It is the Self, and since the validity of all the means of knowledge culminates in It, \[The validity of all the means of knowledge holds good only so long as the knowledge of the Self has not arisen.\] therefore the Self does not depend on an injunction to impel It towards Itself.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार तद्बुद्धयस्तदात्मानः इत्यादि श्लोकोंसे उस ज्ञानीका अधिकार ज्ञाननिष्ठामें ही दिखलायेंगे। पू॰ उस ज्ञाननिष्ठामें भी ( तत्त्ववेत्ताको ) प्रवृत्त करनेवाले प्रमाणका ( विधिवाक्यका ) अभाव है इसलिये उसमें भी उसकी प्रवृत्ति नहीं हो सकती। उ॰ यह कहना ठीक नहीं क्योंकि आत्मज्ञान अपने स्वरूपको विषय करनेवाला है अतः अपने स्वरूपज्ञानके विषयमें प्रवृत्त करनेवाले प्रमाणकी अपेक्षा नहीं होती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्यात्मज्ञस्य फल-भूतसंन्यासाधिकारे वाक्य-शेषं प्रमाणयति **तथाचेति।** प्रवर्तकं प्रमाणं विधिस् तद् अभावे कर्मस्विव विदुषो ज्ञान-निष्ठायाम् अपि प्रवृत्तेर् अनुपपत्तेराश्रयणीयो ज्ञानवतो ऽपि विधिर् इति शङ्कते **तत्रापीति।** किमात्मज्ञानं विधिम् अपेक्षते किं वात्मा। नाद्यः। तस्य स्वरूप-विषयस्य यथा प्रमाण-प्रमेयमुत्पत्तेर् विध्य्-अनपेक्षत्वाद् इत्य् आह  **न स्वात्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेगाण्बिक्कप् पोगिऱार् -
+
+अदिले (पिरह्मत्तिले) पुत्तियै उडैयवराय् ऎऩ्ऱ मुदलिय सुलोगङ्गळाल् अवऩुक्कु ञाऩ निष्ट्टैयिल् ताऩ् अदिगारम् ऎऩ्बदैक् काट्टुगिऱार्।
+
+अन्द ञाऩ निष्ट्टैयिल् (तत्तुव वेत्ताविऱ्कु) पिरविर्त्ति इल्लादबोदु अन्द ञाऩ निष्ट्टैयिलुम् पिरविर्त्ति मेऱ्कॊळ्ळ मुडियादु ऎऩ्ऱाल्
+
+</details>
+
+</details>
+
+  
+न हि आत्मनः स्वात्मनि प्रवर्तक-प्रमाणापेक्षता आत्मत्वाद् एव।   
+तद् अन्तत्वाच् च सर्वप्रमाणानां प्रमाणत्वस्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+\[Does the injunction relate to the knowledge of the Self. or to the Self Itself; The first alternative is untenable because a valid means of knowledge reveals its objects even without an injunction. The second alternative also is untenable because the Self is self-revealing, whereas an injunction is possible in the case of something yet to be achieved. And one's own Self is not an object of that kind.\] Surely, after the realization of the true nature of the Self, there is no scope again for any means to, or end of, knowledge. The last valid means of (Self-) knowledge eradicates the possibility of the Self's becoming a perceiver.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न द्वितीय इत्य् आह **नहीति।** प्रवर्तक-प्रमाण-शब्दितस्य विधेः साध्य-विषयत्वाद् आत्मनश् चासाध्यत्वाद् इति हेतुम् आह **आत्मत्वाद् एवेति।** आत्मतज्-ज्ञानयोर् विध्य्-अनपेक्षत्वे ऽपि ज्ञानिनो मानम् एव व्यवहारं प्रति नियमार्थं विध्य्-अपेक्षा स्याद् इत्याशङ्क्याह **तद् अन्तत्वाच् चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु अल्ल, एऩॆऩिल् आत्मञाऩमाऩदु तऩ् विषयमाग स्वात्म (सॊन्द) विषयमाय् इरुप्पदाल्। तऩ्ऩुडैय स्वस्वरूब विषयत्तिल् पिरविर्त्ति सॆय्वदऱ्कु पिरमाणत्तिऩ् अबेक्षै वेण्डियदिल्लै अल्लवा। (विदिक्कप्पडुवदिल्लै). अन्द आत्मञाऩम् ताऩे आत्मावाग इरुप्पदाल् स्वदस्सित् तमाय् इरुक्किऱदु। मेलुम् अदिल् ऎल्ला पिरमाणङ्गळुडैय पिरमाणत्तुत्वत्तिऱ्कु मुडिवाऩदु एऱ्पडुगिऱदु। आत्मञाऩम् एऱ् पडुंवरै पिरमाणङ्गळुक्कु पिरमाणत्तुवम् इरुक्किऱदु। आगैयाल् आत्म स्वरूबत्तै साक्षात्करित्तबॊऴुदु मीण्डुम् पिरमाण, पिरमेय वियवहारमाऩदु एऱ्पडवे मुडियादु।
+
+</details>
+
+</details>
+
+  
+न हि आत्मस्वरूपाधिगमे सति पुनः प्रमाण-प्रमेय-व्यवहारः संभवति।   
+प्रमातृत्वं हि आत्मनः निवर्तयति अन्त्यं प्रमाणम् निवर्तयदेव च अप्रमाणीभवति स्वप्न-कालप्रमाणम् इव प्रबोधे।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And even as it eradicates, it loses its own authoritativeness, in the same way as the means of knowledge which is valid in dream becomes unauthoritative during the waking state.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह आत्मज्ञान स्वयं आत्मा होनेके कारण स्वतःसिद्ध है और उसीमें सब प्रमाणोंके प्रमाणत्वका अन्त है अर्थात् आत्मज्ञान होनेतक ही प्रमाणोंका प्रमाणत्व है अतः आत्मस्वरूपका साक्षात् होनेके बाद प्रमाण और प्रमेयका व्यवहार नहीं बन सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्वेषां प्रमाणानां प्रामाण्यस्यात्म-ज्ञानोदयावसानत्वात्तस्मिन्नुत्पन्ने व्यवहारस्य निरवकाशत्वान्न तत्-प्रति नियमाय ज्ञानिनो विधिर् इत्यर्थः। उक्तम् एव व्यक्तीकरोति **नहीति।** धर्माधिगमवद् आत्माधिगमे ऽपि किम् इति यथोक्तो व्यवहारो न भवतीत्याशङ्क्याह **प्रमातृत्वंहीति।** तन्-निवृत्तौ कथम् अद्वैत-ज्ञानस्य प्रामाण्यमित्याशङ्क्याह **निवर्तयद् एवेति।** निवर्तयद् अद्वैत-ज्ञानं स्वयं निवृत्तेर् न प्रमाणमित्य् अत्र दृष्टान्तम् आह **स्वप्नेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(आत्मञाऩरूब) अन्दिमप् पिरमाणमाऩ ञाऩम् आत्मा विऱ्कु पिरमादावाग इरुक्कुम् तऩ्मैयैये नीक्कुगिऱदु। (आत्म ञाऩ रूब अन्दिमप् पिरमाणमाऩदु) (पिरमादा तऩ्मैयै) नीक्कि ञाऩम् (पिरबोदम्) एऱ्पट्टवुडऩ् स्वप्ऩगाल प्रमाणम् पोल अप्रमाणमागिऱदु।
+
+</details>
+
+</details>
+
+  
+लोके च वस्त्व् अधिगमे प्रवृत्ति-हेतुत्वादर्शनात् प्रमाणस्य।   
+तस्मात् न आत्म-विदः कर्मण्य् अधिकार इति सिद्धम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In the world, too, after the preception of an abject, the valid means of that perception is not seen to be a cause impelling the knower (to any action with regard to that object). Hence, it is established that, for an knower of the Self, there remains no eligibility for rites and duties.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( आत्मज्ञानरूप ) अन्तिम प्रमाण आत्माके प्रमातापनको भी निवृत्त कर देता है। उसको निवृत्त करता हुआ वह स्वयं भी जागनेके बाद स्वप्नकालके प्रमाणकी भाँति अप्रमाणी हो जाता है अर्थात् लुप्त हो जाता है। क्योंकि व्यवहारमें भी वस्तु प्राप्त होनेके बाद कोई प्रमाण ( उस वस्तुकी प्राप्तिके लिये ) प्रवृत्तिका हेतु होता नहीं देखा जाता। इसलिये यह सिद्ध हुआ कि आत्मज्ञानीका कर्मोंमें अधिकार नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्म-ज्ञानस्य विध्य्-अनपेक्षत्वे हेत्वन्तरम् आह **लोके चेति।** व्यवहार-भूमौ हि प्रमाणस्य वस्तु-निश् चय-फल-पर्यन्तत्वे सति प्रवर्तक-विधि-सापेक्षत्वानुपलम्भादद्वैत-ज्ञानम् अपि प्रमाणवान्न विधिम् अपेक्षते रज्ज्वादि-ज्ञानवद् इत्यर्थः। आत्म-ज्ञान-वतस् तन्-निष्ठा-विधिम् अन्तरेण ज्ञानमाहात्म्येनैव सिद्धत्वात् तस्य कर्म-संन्यासे ऽधिकारो न कर्मणीत्युपसंहरति **तस्माद् इति।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+प्रमाणमाऩदु ऎङ्गेयुमे उलगिल् प्रविरुत्तियैत् तूण्डुवदिल्लै।
+
+आगैयाल् आत्मावै अऱिन्दवर्गळुक्कु कर्मत्तिल् अदिगारम् इल्लै ऎऩ्ऱु तीर्माऩमागिऱदु।
+
+</details>
+
+</details>
+
+  
+विदुषः त्यक्तैषणस्य स्थित-प्रज्ञस्य यतेर् एव मोक्ष-प्राप्तिः  
+न तु असंन्यासिनः काम-कामिनः इत्य् एतम् अर्थं दृष्टान्तेन प्रतिपादयिष्यन् आह
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The attainment of Liberation is only for the sannyasin \[Liberation is attained only by one who, after aciring an intellectual knowledge of the Self in a general way, is endowed with discrimination and detachment, has arisen above all desires, has become a monk in the primary sense, and has directly realized the Self by going through the process of sravana (understanding of Upanisadic texts about the Self), etc.\], the man of enlightenment, who has renounced all desires and is a man of steady wisdom; but not for him who has not renounced and is desirious of the objects (of the senses). Such being the case, with a view to establishing this with the help of an illustration, the Lord says:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ए षणात्रयङ्गळै तियागम् सॆय्द स्तिदप्पिरक् ञऩायुम्, वित्वाऩायुम् उळ्ळ सन्नियासिदाऩ् मोक्षत्तै अडैवाऩ्। कामत्तै विरुम्बुगिऱसन्नियासमऱ्ऱवऩ् अडैयमाट्टाऩ् ऎऩ्ऱबॊरुळै तिरुष्टान्द मूलमाग ऎडुत्तुक् काट्टि कूऱुगिऱार्।-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.69॥ यदा पञ्चावतिष्ठन्ते इत्य् उदाहृत-श्रुतेःतामाहुः परमां गतिम् इत्य्-एतं
-चतुर्थं पादं व्याचष्टे **या निशेति।** सर्वेषां भूतानाम् अज्ञानां या निशेव
-निशा यस्यां मध्यंदिने उलूका इवानन्धा अप्य् अन्धा एव सर्वे प्राणिनो भवन्ति
-तस्यां तस्मिन् प्रत्यग्ज्योतिषि संयमी इन्द्रिय-मनो-बुद्धीनां निग्रहण-शीलो
-योगी जागर्ति इन्द्रियादीनां दृक्-शक्तिलोपेऽप्यनुपरतदृक्-शक्तिर् एवास्ते।  
-तथा
-च श्रुतिःनहि द्रष्टुर् दृष्टेर् विपरिलोपो विद्यते ऽविनाशित्वात् इति।
-यस्यामविद्या-ख्यायां निशायां क्रिया-कारकादि-द्वैत-स्वप्न-प्रवर्तिकायां
-सर्वाणि भूतानि जाग्रति निशीथे उलूका इव स्वस्व-व्यापारे प्रवर्तन्ते सा
-अविद्या पश्यतो मुनेः आत्म-दर्शनवतो योगिनः प्रारब्ध-कर्मणा
-विदेह-कैवल्य-प्रतिबन्धाल्लेशतो ऽनुवर्तमाना  
-व्युत्थान-काले व्यवहारतो ऽस्य
-गाढान् धकारवती निशेव क्लेशकरी भवति।  
-अतिसुकुमारा हि योगिनो
-बाह्य-व्यवहाराद् उद्विजन्ते नरा इव गाढान्धकारे संचारात्।  
-यथोक्तं
-योग-भाष्येअक्षि-मात्र-कल्पो हि विद्वान्  
+॥2.69॥ यदा पञ्चावतिष्ठन्ते इत्य् उदाहृत-श्रुतेःतामाहुः परमां गतिम् इत्य्-एतं चतुर्थं पादं व्याचष्टे **या निशेति।** सर्वेषां भूतानाम् अज्ञानां या निशेव निशा यस्यां मध्यंदिने उलूका इवानन्धा अप्य् अन्धा एव सर्वे प्राणिनो भवन्ति तस्यां तस्मिन् प्रत्यग्ज्योतिषि संयमी इन्द्रिय-मनो-बुद्धीनां निग्रहण-शीलो योगी जागर्ति इन्द्रियादीनां दृक्-शक्तिलोपेऽप्यनुपरतदृक्-शक्तिर् एवास्ते।  
+तथा च श्रुतिःनहि द्रष्टुर् दृष्टेर् विपरिलोपो विद्यते ऽविनाशित्वात् इति। यस्यामविद्या-ख्यायां निशायां क्रिया-कारकादि-द्वैत-स्वप्न-प्रवर्तिकायां सर्वाणि भूतानि जाग्रति निशीथे उलूका इव स्वस्व-व्यापारे प्रवर्तन्ते सा अविद्या पश्यतो मुनेः आत्म-दर्शनवतो योगिनः प्रारब्ध-कर्मणा विदेह-कैवल्य-प्रतिबन्धाल्लेशतो ऽनुवर्तमाना  
+व्युत्थान-काले व्यवहारतो ऽस्य गाढान् धकारवती निशेव क्लेशकरी भवति।  
+अतिसुकुमारा हि योगिनो बाह्य-व्यवहाराद् उद्विजन्ते नरा इव गाढान्धकारे संचारात्।  
+यथोक्तं योग-भाष्येअक्षि-मात्र-कल्पो हि विद्वान्  
 अत्यल्पदुःखलेशेनाप्य् उद्विजते इति।  
-अत्र
-वार्तिकानिकारक-व्यवहारे हि शुद्धं वस्तु न वीक्ष्यते।  
-शुद्धे वस्तुनि
-सिद्धे च कारक-व्यापृतिस्तथा।  
+अत्र वार्तिकानिकारक-व्यवहारे हि शुद्धं वस्तु न वीक्ष्यते।  
+शुद्धे वस्तुनि सिद्धे च कारक-व्यापृतिस्तथा।  
 काकोलूक-निशेवायं संसारो ऽज्ञात्म-वेदिनोः।  
-या
-निशा सर्व-भूतानाम् इत्य् अवोचत्स्वयं हरिः।  
+या निशा सर्व-भूतानाम् इत्य् अवोचत्स्वयं हरिः।  
 इति।  
-बुद्ध-तत्त्वस्य लोको ऽयं
-जडोन्मत्त-पिशाचवत्।  
+बुद्ध-तत्त्वस्य लोको ऽयं जडोन्मत्त-पिशाचवत्।  
 बुद्ध-तत्त्वो ऽपि लोकस्य जडोन्मत्त-पिशाचवत्।  
 इति।  
-तद् एवं
-किमासीतेत्यस्योत्तरं-यदा संहरते चायम् इत्य्-आदिना एतद् अन्तेन ग्रन्थेन
-स्थित-प्रज्ञः सदा समाधिमनुतिष्ठन् परमां गतिं प्राप्यास्त इत्य्-उक्तम्।
+तद् एवं किमासीतेत्यस्योत्तरं-यदा संहरते चायम् इत्य्-आदिना एतद् अन्तेन ग्रन्थेन स्थित-प्रज्ञः सदा समाधिमनुतिष्ठन् परमां गतिं प्राप्यास्त इत्य्-उक्तम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.69॥ एवं स्थित-प्रज्ञ-लक्षण-वर्णनेन मुमुक्षुभिर् अतियत्नेन
-स्थित-प्रज्ञत्वाय समनस्केन्द्रिय-निग्रहः कर्तव्य इत्य् उक्तम्।
-उत्पन्न-विवेक-विज्ञानस्य स्थित-प्रज्ञस्य तु स्वतः-सिद्ध एव
-समनस्केन्द्रिय-संयमः।  
-अविद्याविरोधिन्या विद्यया समूलस्य सर्व-व्यवहारस्य
-निवृत्तेर् इत्य् एतद् वक्तुकामो ऽविद्यावस्थायाम् एव कर्माणि विधीयन्ते न
-विद्यावस्थायाम् इति द्योतयन्नाह **येति।** सर्व-भूतानाम् उलूक-स्थानीयानां या
-निशेव निशा रात्रिः परमार्थ-तत्त्व-लक्षणा  
-तस्याम् अज्ञान-निद्रातः प्रबुद्धः
-संयमी स्थित-प्रज्ञो ज्ञान-योगी जागर्ति यस्यां
-ग्राह्य-ग्राहक-लक्षणायामविद्यायां भूतानि जाग्रति सा पश्यतो मुनेर् निशेव
-निशेत्यर्थः।
+॥2.69॥ एवं स्थित-प्रज्ञ-लक्षण-वर्णनेन मुमुक्षुभिर् अतियत्नेन स्थित-प्रज्ञत्वाय समनस्केन्द्रिय-निग्रहः कर्तव्य इत्य् उक्तम्। उत्पन्न-विवेक-विज्ञानस्य स्थित-प्रज्ञस्य तु स्वतः-सिद्ध एव समनस्केन्द्रिय-संयमः।  
+अविद्याविरोधिन्या विद्यया समूलस्य सर्व-व्यवहारस्य निवृत्तेर् इत्य् एतद् वक्तुकामो ऽविद्यावस्थायाम् एव कर्माणि विधीयन्ते न विद्यावस्थायाम् इति द्योतयन्नाह **येति।** सर्व-भूतानाम् उलूक-स्थानीयानां या निशेव निशा रात्रिः परमार्थ-तत्त्व-लक्षणा  
+तस्याम् अज्ञान-निद्रातः प्रबुद्धः संयमी स्थित-प्रज्ञो ज्ञान-योगी जागर्ति यस्यां ग्राह्य-ग्राहक-लक्षणायामविद्यायां भूतानि जाग्रति सा पश्यतो मुनेर् निशेव निशेत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥2.69॥ तद् एवं मुमुक्षुणा प्रज्ञास्थैर्याय  
-प्रयत्न-पूर्वकम् इन्द्रिय-संयमः
-कर्तव्य इत्य् उक्तं स्थित-प्रज्ञस्य तु स्वतः-सिद्ध एव  
+प्रयत्न-पूर्वकम् इन्द्रिय-संयमः कर्तव्य इत्य् उक्तं स्थित-प्रज्ञस्य तु स्वतः-सिद्ध एव  
   
 सर्वेन्द्रिय-संयम इत्य् आह।  
-या
-वेदान्त-वाक्य–जनित-साक्षात्-कार-रूपा ऽहं-ब्रह्मास्मीति प्रज्ञा
-सर्व-भूतानाम् अज्ञानां निशेव निशा तां  
+या वेदान्त-वाक्य–जनित-साक्षात्-कार-रूपा ऽहं-ब्रह्मास्मीति प्रज्ञा सर्व-भूतानाम् अज्ञानां निशेव निशा तां  
   
-प्रत्य-प्रकाश-रूपत्वात् तस्यां ब्रह्म-विद्या-लक्षणायां सर्व-भूत-निशायां जागर्ति
-अज्ञान-निद्रायाः प्रबुद्धः सन्सावधानो वर्तते।  
+प्रत्य-प्रकाश-रूपत्वात् तस्यां ब्रह्म-विद्या-लक्षणायां सर्व-भूत-निशायां जागर्ति अज्ञान-निद्रायाः प्रबुद्धः सन्सावधानो वर्तते।  
 संयमी  
   
 इन्द्रिय-संयम् अवान् स्थित-प्रज्ञ इत्य् अर्थः।  
-यस्यां तु
-द्वैत-दर्शन-लक्षणायामविद्या-निद्रायां प्रसुप्तान्येव भूतानि जाग्रति
-स्वप्नवद्व्यवहरन्ति सा निशा न प्रकाशत आत्म-तत्त्वं पश्यतो ऽपरोक्षतया मुनेः
-स्थित-प्रज्ञस्य।  
+यस्यां तु द्वैत-दर्शन-लक्षणायामविद्या-निद्रायां प्रसुप्तान्येव भूतानि जाग्रति स्वप्नवद्व्यवहरन्ति सा निशा न प्रकाशत आत्म-तत्त्वं पश्यतो ऽपरोक्षतया मुनेः स्थित-प्रज्ञस्य।  
 यावद् धि न प्रबुध्यते तावद् एव स्वप्न-दर्शनं  
   
 बोध-पर्यन्तत्वाद् भ्रमस्य।  
-तत्त्व-ज्ञान-काले तु न भ्रम-निमित्तः
-कश्चिद् व्यवहारः।  
-तद् उक्तं वार्तिककारैःकारक-व्यवहारे हि शुद्धं वस्तु न
-वीक्ष्यते।  
+तत्त्व-ज्ञान-काले तु न भ्रम-निमित्तः कश्चिद् व्यवहारः।  
+तद् उक्तं वार्तिककारैःकारक-व्यवहारे हि शुद्धं वस्तु न वीक्ष्यते।  
 शुद्धे वस्तुनि सिद्धे च कारक-व्यापृतिस्तथा॥  
-काकोलूक-निशेवायं
-संसारो ज्ञात्म-वेदिनोः।  
+काकोलूक-निशेवायं संसारो ज्ञात्म-वेदिनोः।  
 या निशा  
   
 सर्व-भूतानाम् इत्य् अवोचत् स्वयं हरिः॥  
 इति।  
-तथाच यस्य विपरीत-दर्शनं तस्य न
-वस्तुदर्शनं विपरीत-दर्शनस्य वस्त्व-दर्शन-जन्यत्वात् यस्य च वस्तुदर्शनं तस्य
-न विपरीत-दर्शनं विपरीत-दर्शन-कारणस्य वस्त्व-दर्शनस्य वस्तु-दर्शनेन
-बाधितत्वात्।  
-तथाच श्रुतिःयत्र वा अन्यद् इव स्यात् तत्रान्यो ऽन्यत्पश्येत्।
-यत्रत्वस्य सर्वमात्मैवाभूत्तत्केन कं पश्येत्॥  
-इति
-विद्या-विद्ययोर् व्यवस्थाम् आह।  
-यथा काकस्य रात्र्यन्धस्य दिनम् उलूकस्य
-दिवान्धस्य निशा रात्रौ पश्यतश् चोलूकस्य यद् दिनं रात्रिर् एव सा काकस्येति
-महद्-आश्चर्यम् एतत्।  
-अतस् तत्त्व-दर्शिनः कथम् आविद्यक-क्रिया-कारकादि-व्यवहारः
-स्याद् इति स्वतः-सिद्ध एव तस्येन्द्रिय-संयम इत्य्-अर्थः।
+तथाच यस्य विपरीत-दर्शनं तस्य न वस्तुदर्शनं विपरीत-दर्शनस्य वस्त्व-दर्शन-जन्यत्वात् यस्य च वस्तुदर्शनं तस्य न विपरीत-दर्शनं विपरीत-दर्शन-कारणस्य वस्त्व-दर्शनस्य वस्तु-दर्शनेन बाधितत्वात्।  
+तथाच श्रुतिःयत्र वा अन्यद् इव स्यात् तत्रान्यो ऽन्यत्पश्येत्। यत्रत्वस्य सर्वमात्मैवाभूत्तत्केन कं पश्येत्॥  
+इति विद्या-विद्ययोर् व्यवस्थाम् आह।  
+यथा काकस्य रात्र्यन्धस्य दिनम् उलूकस्य दिवान्धस्य निशा रात्रौ पश्यतश् चोलूकस्य यद् दिनं रात्रिर् एव सा काकस्येति महद्-आश्चर्यम् एतत्।  
+अतस् तत्त्व-दर्शिनः कथम् आविद्यक-क्रिया-कारकादि-व्यवहारः स्याद् इति स्वतः-सिद्ध एव तस्येन्द्रिय-संयम इत्य्-अर्थः।
 </details>
 
 <details><summary>रामरायः - ६९</summary>
@@ -830,6 +948,10 @@ establishing this with the help of an illustration, the Lord says:
 <details><summary>Mahadeva Sastri</summary>
 
 What is night to all beings, therein the self-controlled one is awake. Where all beings are awake, that is the night of the sage who sees.
+
+In the case of the man who possesses discriminative knowledge and whose knowledge has become steady, his experience of all matters, temporal and spiritual (laukika and vaidika, sensuous and supersensuous), ceases on the cessation of nescience (avidyâ); for, it is the effect of nescience; and nescience ceases because it is opposed to knowledge. To make this clear, the Lord proceeds:
+
+To all beings the Supreme Reality is night. Night is by nature tâmasic, and, as such, causes confusion of things. The Reality is accessible only to a man of steady knowledge. Just as what is day to others becomes night to night-wanderers, so, to all beings who are ignorant and who correspond to the night-wanderers, the Supreme Reality is dark, is like night; for it is not accessible to those whose minds are not in It. With reference to that Supreme Reality, the self-restrained Yogin who has subdued the senses, and who has shaken off the sleep of Avidyâ (nescience), is fully awake. When all beings are said to be awake, i. e., when all beings, who in reality sleep in the night of ignorance, imbued with the distinct notions of perceiver and things perceived, are as it were mere dreamers in sleep at night,--that state is night in the eye of the sage who knows the Supreme Reality; for, it is nescience itself.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -915,6 +1037,27 @@ What is night to all beings, therein the self-controlled one is awake. Where all
 स एव निरुपाधिः स्थिर-बुद्धिर् अवगन्तव्यः।  
 स एव च सदैव मुक्तो मुनीश्वरः॥६९॥
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+जाग्रदादिवयं जाग्रत्स्वप्नसुषुप्तिरूपावस्थात्रयं तत्र ज्ञेया विषयाश्च भावाभावविभागः सत्त्वासत्त्वविभागश्च प्रमाणवृत्तिसहकारेण साक्षिणः सत्तया वस्तुग्राहकत्वात् अविद्यावृत्तिसहकारेणाज्ञातत्वादिनऽसत्तया ग्राहकत्वाद् इदमिदानीं सदिदं नेदमिदानीं असदिदं नेति विभागः तिष्ठति स अध्यासवशात्संस्कान्निषयांस्तदाकारवृत्तीस्तत्प्रयुक्तेच्छाप्रयत्नादींस्तत्प्रयुक्तसुखदुःखादींश्च गृह्णन् प्रमातृकर्तृभोक्तृरूपतामवास्तविकीं प्रतिपन्नो बद्ध इव अहं ब्रह्मास्मीति श्रुत्या निर्दुष्टनिखिलोपाधिसंबन्धशुद्धब्रह्मरूपतया बोध्यते न कश्चिद्वास्तविकप्रमात्रादिर्नाप्रमात्रादिरित्यर्थः, एवंचास्य पक्षस्य बन्धप्रसक्तौ प्रमाणत्वं सिद्धम् । पाकस्थले सर्वविशेषगुणनिवृत्त्यर्हर्मिनिवृत्तिमन्तरेण दर्शनादाह-प्रागभावासहवृत्तेरिति । तत्र पाकजप्रागभावस्य सत्त्वेनोक्तनिवृत्तेस्तत्सहवृत्तित्वान्न व्यभिचारः । स्वाभाविक इति । अथ यद्यपि न्यायादिदर्शनेऽस्ति स्वभाववादो निराकृतस्तथापि स्वभावः स्वस्यासाधारणो धर्मः शरीरात्मामेवग्रहरूपं मिथ्याज्ञानं तत्प्रयुक्तो बन्ध इत्यभ्युपेयते स्वाभाविक एव बन्ध इति न स्वाभाविक इत्यसंगतमिति चेन्न । स्वभाव एव स्वाभाविकः स्वभावश्च स्वात्मको भावो वा अनागन्तुकः स्वधर्मो वा स्वकारणजन्यः स्वनाशनाश्यों वा भावः । - तन्नैवंविधो बन्ध आत्मन इति हि न स्वाभाविकः । अथ तदेतस्यायादिदर्शनेसाधारणम् । बुद्ध्याद्युपाधिकृत इत्यपि बुद्धिपदस्य मिथ्याज्ञानपरत्वान्मनःपरत्वाद्रा उपाधिपदस्य जातीतरधर्मपरत्वाच्च न्यायादिदर्शने नेतुं शक्यम् । तथा सति हन्ततर्हीत्याद्युत्तरग्रन्थस्यासंगतिरितिचेदुच्यते ।
+
+सदोषत्वेन संदिग्धप्राप्त्यलक्षणाद्दोषरहितत्वेन निश्चितस्यागमस्यैव प्रबलत्वेन विषयमिथ्यात्वग्राहकाद्वैतश्रुत्या तस्यैव हि बाधः स्यात् । तथाच यस्यौपाधिकसत्वविषयत्वस्यैव वाच्यत्वात् । नापि हि मिथ्यात्वविरोधिकत्रिकालाबाध्यत्वस्य प्रत्यक्षायोग्यस्य विषयत्वं प्रत्यक्षेऽभ्युपगच्छामः । किं त्वनुगतसद्रूपस्य सत्त एव प्रत्यक्षायोग्यस्य संबन्धं तादात्म्यरूपं प्रत्यक्षादिविषयमूरीकुर्मः । तच्च तादात्म्यं भ्रमावरणसद्रूपचितो विषयत्वरूपं न मिथ्यात्वविरोधि अपितु साधकमेव यो हि यथाकल्पनास्वरूपस्सिध्या गोचरीक्रियते स तथैव भवति सिद्धो गोचरीकृतश्वाविद्यादिपदार्थोऽनादिसन्ततया घटादिरुत्पत्ति विनाशतत्तद्देशकालादिसंबन्धितयेति ते तथैव भवन्ति सिद्धाः । कल्पना च नोत्पत्तेः प्रयोजिकेति न नियमेन पूर्वमपेक्षिता न स्थितेरिति न सदैव स्थितिकालेऽपीति । यदाकदाचिदपि भवन्ती सद्रूपेण विषयं गोचरयन्ती सिद्धिरूपा विषयस्य सिद्धत्वमापादयन्ती तुच्छव्यावृत्तेः प्रयोजिकेति । साचेयं कल्पनान्तन्तेऽप्यज्ञाननाशे ज्ञानादज्ञाननाशः सन्नेवंरूपांसंसारकाल एव जायमाना विद्या नाशेऽपि कल्पितत्वस्य प्रयोजिकेत्यनन्तत्वेऽप्यविद्यादिनाशस्य न कल्पितत्वहानिरिति चेदुच्यते । नहि बाधितः सन् कश्चिदुत्पद्यते । घटादिव्यावहारिकाणां शुक्तिरजतादिप्रातीतिकानों च बाधात्प्रागेवोत्पत्तिदर्शनात् ।
+
+६९ ॥ प्रविशन्तीति । प्रमाणवृत्त्यभिव्यक्तयत्संबंधाश्रया भवन्तीत्यर्थः । विकर्तुमिति । रागद्वेषादिकं जनयितुमित्यर्थः । लौकिकालौकिककर्मविक्षेपेति । पाकभोजनपानतृप्तिगमनोपवेशनशयनादिलौकिकमलौकिकमिष्टापूर्तादि तत्तत्फलं च तद्विक्षेपस्तदुत्पत्तितत्प्रतिभासादिस्तन्निवृत्तिरज्ञानस्य तदखिलहेतोरभावात् । बाधितानुवृत्ताविद्याकार्यनिवृत्तिमिति । बाधितं सदपि प्रारब्धवशादनुवृत्तं प्रति भासमानमविद्याकार्यं क्रियातत्फलादिकं तन्निवृत्तिं पारमार्थिकीमित्यर्थः । यद्वा पूर्वोक्ता निवृत्तिः स्थितप्रज्ञस्य जीवन्मुक्तयवस्थाभिप्रायेण । द्वितीया तु जीवन्मुक्त्यवस्थायां यद्बाधितानुवृत्तमविद्याकार्यं तस्यापि निवृत्तिः प्रारब्धक्षयेण विदेहकैवल्याभिप्रायेण । निर्वृत्तिमिति पाठस्तु सुगमः । प्रारब्धवशेन बाधानुवृत्ताविद्याकार्यनिष्पत्तिमित्यर्थसंभवात् । दैवाधीनेति । प्रारब्धाधीनेत्यर्थः ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+न प्रकाशते दृष्टिदोषादिति । (तद्वैपरीत्येन) यस्याम् (तु) अविद्यायां निशायामिव मूढजनज्ञानावरणस्वभावायाम् भूतानि मूढलोकरूपाणि जाग्रति लक्षणया जाग्रतीव । अर्थात् यथा अर्धनिद्रिताः स्वप्नदर्शिनो जनाः स्वप्ने तं तं व्यवहारं कुर्वन्ति जागरिता इव तथैव अज्ञाननिद्रायां वस्तुतः प्रसुप्तान्येव मूढभूतानि स्वप्न इव सकलं व्यवहारं कुर्वन्ति इति । सा अविद्या, पश्यतस्तत्त्वसाक्षात्कारं कुर्वतः । मुनेः स्थितप्रज्ञस्य । निशा निशेव निद्रास्थानम् अस्तीति शेषः । स्थितप्रज्ञो न तत्र व्यवहरतीत्यर्थः । एतेन ऽकर्माणि शास्त्रेण अविद्यावस्थां प्राप्तस्यैव विधीयन्ते न विद्यावस्थां प्राप्तस्येतिऽ भगवता बोधितम् । तस्माद् नात्मविदः कर्मण्यधिकार इति सिद्धम् ।  
+अवतरणम्- ऽविदुषस्त्यक्तैषणस्य यतेरेव मोक्षप्राप्ति र्नतु असंयमिनः कामकामिनःऽ इत्येतमर्थं दृष्टान्तेन प्रतिपादयिष्यन् आह भगवानापूर्येति ।  
+व्याख्या-आपो जलव्यक्तयः (नाना नदीनदादिप्रवाहद्वारेण--दृष्टिद्वारेण च सर्वदिग्भ्यः प्राप्ताः) आपूर्यमाणम् स्वात्मभिः (जलव्यक्तिभिः) समन्ताद् प्रियमाणम् (अपि) अचलप्रतिष्ठम् अचला अविक्रिया एव प्रतिष्ठा अवस्थितैर्यस्य तम् । अनतिक्रान्तमर्यादम् स्वात्मनि अविक्रियमेव सन्तम् । समुद्रं सागरम् । प्रविशन्ति प्रविश्य प्रलीयन्ते (अविकुर्वन्त्य एव ) यद्वत्, यथा । तद्वत् तथा (अंविकुर्वन्त एव) सर्वे सर्वविषयेभ्यः प्राप्ताः । अशेषाः । (अपि) कामा इच्छाभेदाः (विषय संनिधावपि) यं मुनिं स्थितप्रज्ञं संयमिनम् अविक्रियमेव सन्तं, प्रविशन्ति बाधितानुवृत्त्या तस्य प्रारब्धशेषेण आक्षिप्ता अपि प्रविश्य आत्मन्येव, प्रलीयन्ते, न स्ववशं कुर्वन्ति । स (एव) एवं भूतस्त्यक्तैषणः स्थितप्रज्ञो मुनिरेव, शान्तिं मोक्षम् । आप्नोति लभते । न कामकामी । काम्यन्ते इति कामाः शब्दादयो विषयाः । तान् कामयितुं शीलं यस्य सः, विषयाभिलाषी मूढः । न शान्तिम् आप्नोतीत्यर्थः ।  
+अवतरणम्-यस्मादेवं तस्माद्- विहायेति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+या निशेति । या वेदांतवाक्यजनितसाक्षात्काररूपा अहं ब्रह्मास्मीति बुद्धिः सर्वभूतानां सर्वाणि च तानि भूतानि च सर्वभूतानि तेषां अज्ञानिनां निशा निशेव निशा अस्ति तस्यां ब्रह्मविद्यालक्षणायां सर्वभूतनिशायां संयमी जितेंद्रियः स्थितप्रज्ञः जागर्ति अज्ञाननिद्रायाः प्रबुद्धः सन् सावधानो वर्तते यस्यां विषयनिष्ठायां भूतानि जाग्रति प्रतिबुद्ध्यंते सा विषयनिष्ठा पश्यतः पश्यतीति पश्यन् तस्य आत्मतत्त्वं पश्यतः मुनेः स्थितप्रज्ञस्य निशा रात्रिः अस्ति तस्यां दर्शनादिव्यापारः तस्य नास्ति ।
 </details>
 </details>
 
@@ -925,40 +1068,82 @@ What is night to all beings, therein the self-controlled one is awake. Where all
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥2.69॥ उक्तं लक्षणं पिण्डीकृत्याह या निशेति। या सर्वभूतानां निशा
-परमेश्वरस्वरूपलक्षणा। यस्यां सुप्तानीव न किञ्चिज्जानन्ति
-तस्यामिन्द्रियसंयुक्तो ज्ञानी जागर्ति सम्यगापरोक्ष्येण पश्यति
-परमात्मानमित्यर्थः। यस्यां विषयलक्षणायां भूतानि जाग्रति तस्यां निशायामिव
-सुप्तः प्रायो न जानाति। मत्तादिवद्गमनादिप्रवृत्तिः। तदुक्तन्देहं (च तं न
-चरमः) तु तत्र चरमम् भाग.3।28।37देहोऽपि दैववशगः भाग.3।28।3811।13।37 इति
-श्लोकाभ्याम्। मननयुक्तो मुनिः। पश्यत इत्यस्य साधनमाह।
+॥2.69॥ उक्तं लक्षणं पिण्डीकृत्याह या निशेति। या सर्वभूतानां निशा परमेश्वरस्वरूपलक्षणा। यस्यां सुप्तानीव न किञ्चिज्जानन्ति तस्यामिन्द्रियसंयुक्तो ज्ञानी जागर्ति सम्यगापरोक्ष्येण पश्यति परमात्मानमित्यर्थः। यस्यां विषयलक्षणायां भूतानि जाग्रति तस्यां निशायामिव सुप्तः प्रायो न जानाति। मत्तादिवद्गमनादिप्रवृत्तिः। तदुक्तन्देहं (च तं न चरमः) तु तत्र चरमम् भाग.3।28।37देहोऽपि दैववशगः भाग.3।28।3811।13।37 इति श्लोकाभ्याम्। मननयुक्तो मुनिः। पश्यत इत्यस्य साधनमाह।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥2.69॥ ज्ञानिनः सर्वकर्मत्यागप्रतिपादनार्थायया निशा इत्ययं श्लोक इति
-कश्चित्। तत्र तत्प्रतिपादकाक्षराश्रवणात् प्रमाणविरोधाच्चेत्याशयेन
-तत्प्रतिपाद्यमाह **उक्तलक्षण**मिति चतुश्श्लोक्या विक्षिप्योक्तम्।
-नन्वत्रोक्तं किमपि न प्रतीयत इत्यत आह **ये**ति। परमेश्वरस्वरूपस्य
-निशासाम्यमुपपादयति **यस्या**मिति। विषयत्वमधिकरणत्वं चाविवक्षित्वा
-कारकत्वमात्रविवक्षया साम्यमिदमुक्तम्। संयमीत्यस्याक्षरार्थं
-**इन्द्रिये**ति प्रकरणलभ्योऽर्थो **ज्ञानी**ति। उत्तरार्धार्थमाह
-**यस्या**मिति। अत्रापि पूर्ववत्साम्यम्। यदि न किञ्चित्पश्यति कथं तर्हि
-तस्य गमनादिप्रवृत्तिः इत्यत आह **मत्तादिव**दिति। कुत एतत् इत्यत आह
-**तदुक्त**मिति। मुनेरित्युक्तत्वाच्चतुर्थाश्रमिण एव ज्ञानमिति
-व्याख्यानमसदिति भावेनाह **मननयुक्त** इति। याज्ञवल्क्यादीनामयतीनामपि
-ज्ञानश्रवणादिति भावः। मननस्य प्राङ्निवृत्तत्वात्पश्यतो मुनेः इति कथं
-इत्यत आह **पश्यत** इति। दर्शनसाधनत्वेन मननमिहोक्तं न तु
-तत्समकालीनतयेत्यर्थः। एतच्च प्राङ्मननादेः स्पष्टदर्शनसाधनत्वानुक्तेः
-प्रसङ्गादिहोक्तम्। ननुस्थितधीः किं प्रभाषेत 2।54 इत्याद्यु(देरु)त्तरमयं
-श्लोक इति प्रागुक्तं तत्कथमिदानीं लक्षणपरतया व्याख्यातः अन्यपरादपि
-तल्लाभ इत्याशयेनेति ब्रूमः अन्यथाप्रभाषेत
-इत्यादेरुत्तरमाहेत्यत्रैवावेक्ष्यत् किं तत्र स्थानप्रदर्शनादिना इति।
+॥2.69॥ ज्ञानिनः सर्वकर्मत्यागप्रतिपादनार्थायया निशा इत्ययं श्लोक इति कश्चित्। तत्र तत्प्रतिपादकाक्षराश्रवणात् प्रमाणविरोधाच्चेत्याशयेन तत्प्रतिपाद्यमाह **उक्तलक्षण**मिति चतुश्श्लोक्या विक्षिप्योक्तम्। नन्वत्रोक्तं किमपि न प्रतीयत इत्यत आह **ये**ति। परमेश्वरस्वरूपस्य निशासाम्यमुपपादयति **यस्या**मिति। विषयत्वमधिकरणत्वं चाविवक्षित्वा कारकत्वमात्रविवक्षया साम्यमिदमुक्तम्। संयमीत्यस्याक्षरार्थं **इन्द्रिये**ति प्रकरणलभ्योऽर्थो **ज्ञानी**ति। उत्तरार्धार्थमाह **यस्या**मिति। अत्रापि पूर्ववत्साम्यम्। यदि न किञ्चित्पश्यति कथं तर्हि तस्य गमनादिप्रवृत्तिः इत्यत आह **मत्तादिव**दिति। कुत एतत् इत्यत आह **तदुक्त**मिति। मुनेरित्युक्तत्वाच्चतुर्थाश्रमिण एव ज्ञानमिति व्याख्यानमसदिति भावेनाह **मननयुक्त** इति। याज्ञवल्क्यादीनामयतीनामपि ज्ञानश्रवणादिति भावः। मननस्य प्राङ्निवृत्तत्वात्पश्यतो मुनेः इति कथं इत्यत आह **पश्यत** इति। दर्शनसाधनत्वेन मननमिहोक्तं न तु तत्समकालीनतयेत्यर्थः। एतच्च प्राङ्मननादेः स्पष्टदर्शनसाधनत्वानुक्तेः प्रसङ्गादिहोक्तम्। ननुस्थितधीः किं प्रभाषेत 2।54 इत्याद्यु(देरु)त्तरमयं श्लोक इति प्रागुक्तं तत्कथमिदानीं लक्षणपरतया व्याख्यातः अन्यपरादपि तल्लाभ इत्याशयेनेति ब्रूमः अन्यथाप्रभाषेत इत्यादेरुत्तरमाहेत्यत्रैवावेक्ष्यत् किं तत्र स्थानप्रदर्शनादिना इति।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+पिण्डीकृत्योक्तलक्षमुच्यते या निशेति । तत्र सर्वप्रेरकाणां देवानामपि ज्ञानित्वाज्ज्ञानिनां परमात्मेतरादर्शने लोकयात्रोच्छेदः स्यादित्यतस्तद्वाक्यं देवेतरज्ञानिविषयतया स्मृत्यैव व्याचष्टे ॥ देवेभ्य इति ॥ "यथाऽन्यैः "इत्यनेन पूर्वार्धतात्पर्यमुक्तं भवति । यथाज्ञैर्बृह्म न ज्ञायत इत्यर्थः ॥ सूर्यवदिति ॥ सूर्यो यथा स्वतेजसा सर्वं प्रकाशयत्येवं स्वज्ञानेन सर्वं विषयीकुर्वन्तीत्यर्थः ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 In respect of that which is the night of all beings the man of self-restraint keeps awake; in respect of which the beings are awake, that is the night of the contemplating sage who sees (the Lord).
+
+V. This may be taken also as a summary of the foregoing description of the man of wisdom.
+
+That which is the night, &c.—What is dark, unperceived of all other beings, viz, the Lord's glory and Self, which beings as if immersed in deep sleep do not at all see. In respect of that the sage is always wakeful, is always seeing it directly, never loses sight of it. But in respect of the objects of sense, the beings are wakeful, i.e., they are devoted to them, whereas those objects are the night to the sage. He is plunged in meditation and taken up with the blissful sight of the glorious Lord; he does not know or think of those things. The word Muni is used in its derivative sense 'one contemplating'; it is taken as an attribute by changing the order, as the idea conveyed by the word logically refers to the earlier step.
+
+If this is true, what is the explanation for the movements and activities of sages like Suka? In the case of ordinary sages, it should be noted that the Prarabdha Karma has the power to now and then interrupt the sight of Brahman, and that, in the short intervals of darkness and under the force of habit, with almost no intention or consciousness, they are seen to go about like an intoxicated person. But this explanation does not apply to the activities of the gods who both consciously rule the world and live in the glorious sight of the Lord; otherwise the very conduct of the world might be interrupted. (69.)
+
+A. The activity of the wise might somehow be explained as that of a drunken man. But the evident experience of the objects of sense which cannot be brought about without conscious endeavour to adapt means to ends, remains unexplained. So the Lord illustrates how that takes place in the case of the wise.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+या निशा सर्वभूतानां तस्यां जागर्ति संयमी । यस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेः इत्यत्र सर्वभूतानां परलोकविचारणं निशा, रात्राविवान्धकारवशात् । तस्यां रात्रौ संयमी जागर्ति । तस्य तत्रान्धकारो नास्तीत्यर्थः । सदा परलोकविचारमेव करोतीति भावः । यस्यां स्वकुटुम्बभरणा- दिक्रियायां भूतानि जाग्रति जागरणं प्राप्तास्तिष्ठन्ति, सा कुटुम्बभरणादिक्रिया निशा निशाप्राया मुनेस्तत्र दृष्टिर्न पततीति भावः ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ प्रमाणविरोधाच्चेति ॥ ‘पश्यन्नपीममात्मानं कुर्यात् कर्माविचारयन्’ इत्यादि प्रमाणविरोधादित्यर्थः । नन्वीश्वरस्याज्ञानविषयत्वेऽपि न तदधि-करणत्वं निशायास्त्वज्ञानाधिकरणत्वेऽपि न तद्विषयत्वम् । तत् कथं तयोः साम्यमुक्तमित्यत आह– विषयत्वमिति ॥ कारकत्वमात्रेति ॥ विषयरूपकर्मणि अधिकरणे चानुगतं यत्कारकत्वसामान्यं तन्मात्रविवक्षयेत्यर्थः । अत्रापीति ॥ विषयेषु ज्ञानाभावरूपज्ञानि-निष्ठाज्ञानविषयत्वं निशायां तदधिकरणत्वं चाविवक्षित्वा कारकत्वमात्रविवक्षया साम्यमुक्त-मित्यर्थः ।
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ अक्षरेति ॥ पदवाक्ये तु दूरापास्ते इति भावः ॥ प्रमाणविरोधाच्चेति ॥ ‘ज्ञानी तु कर्माणि सदोदितानि कुर्यात्’ इत्यादिप्रमाणविरोधाच्चेत्यर्थः । चतुश्लोक्यां ‘प्रजहाति’ इत्याद्यायाम् ॥ अत्रोक्तमिति ॥ अत्र ‘या निशा’ इति श्लोके चतुःश्लोक्यामुक्तं न प्रतीयत इत्यर्थः । ननु परमेश्वरस्वरूपनिशाकालयोः कथं साम्यम् ? सर्वभूतनिष्ठाज्ञानं प्रति ईश्वरस्वरूपस्य विषयत्वेन, निशाकालस्य तु सुप्तभूताज्ञानं प्रत्यधि-करणत्वेन वैलक्षण्यादित्यत आह– विषयत्वमित्यादि ॥ विषयत्वं कर्मत्वम् । यद्यपीश्वर-स्वरूपनिशाकालयोर्विषयत्वाधिकरणत्वाभ्यां वैलक्षण्येन न साम्यम्, तथाऽप्यज्ञानं प्रति यत् कारकत्वं तेन साम्यं विवक्षितमित्यर्थः । मूले ‘सुप्तानीव’ इत्यस्य सुप्तानि भूतानीव सुप्तजना इवेत्यर्थः । ननु विषयनिशाकालयोः कथं साम्यम् ? विषयाणां ज्ञानिनिष्ठज्ञानाभावरूपाज्ञानं प्रति विषयत्वात्, निशाकालस्य च सुप्तभूतनिष्ठाज्ञानं प्रत्यधिकरणत्वेन वैलक्षण्यादित्यत आह– अत्रापीति ॥ विषयत्वमधिकरणत्वं चाविवक्षित्वा कारकत्वमात्रविवक्षया साम्यमित्यर्थः ॥ मूले निशायां सुप्त इवेत्यन्वयः । सम्प्रज्ञातसमाध्यभिप्रायेण ‘प्रायः’ इत्युक्तमिति द्रष्टव्यम् ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ कश्चिदिति ॥ तथा चाह शङ्करः ‘यस्यां ग्राह्यग्राहक-भेदलक्षणायामविद्यानिद्रायां प्रसुप्तान्येव भूतानि जाग्रतीत्युच्यन्ते सा निशा । अविद्यारूपत्वात् । परमार्थतत्त्वं पश्यतो मुनेरतः कर्माण्यविद्यावस्थायामेव चोद्यन्ते न विद्यावस्थायाम्’ इति, ‘यस्य पुनर्निशेवाऽविद्यामात्रमिदं सर्वं भेदजातमिति बुद्धिस् तस्याऽत्मज्ञस्य सर्वकर्मसंन्यास एवा-त्रोच्यते’ इति, ‘तस्मान्नाऽत्मविदः कर्मण्यधिकार इति स्थितम्’ इति च । अक्षरेति ॥ भूतानि विषयलम्पटानि, ज्ञानी तु परमात्मानमापरोक्ष्येण पश्यन्न तथाविध इति श्रवणेन ज्ञानिनः कर्माभावाश्रवणादित्यर्थः । प्रमाणेति ॥ ‘पश्यन्नपीममात्मानं कुर्यात् कर्माविचारयन्’ इत्यादिश्रुतिस्मृतिविरोधाच्चेत्यर्थः । ‘प्रजहाति’ इत्याद्यया ‘विनिवर्तन्ते’ इत्यतः प्राक्तन्या चतुःश्लोक्या । ‘द्विगोः’ इति ङीप् ॥
+
+ननु परमेश्वरस्वरूपस्याज्ञानविषयत्वेऽपि न तदधिकरणत्वम् । निशायास्त्वज्ञानाधि-करणत्वेऽपि न तद्विषयत्वम् । अतः कथं तयोः साम्यमुच्यत इत्यत आह– विषयत्वमधि-करणत्वं चेति ॥ कारकत्वमात्रेति ॥ विषयरूपकर्मकारके अधिकरणे चानुस्यूतं यत् कारकत्वं तन्मात्रेत्यर्थः । अक्षरार्थ इति ॥ रूढ्या संन्यासिवाचित्वस्य प्रसिद्धत्वेऽपि नासावत्र ग्राह्य इति भावः । जागर्तीति जागरणमात्रं प्रतीयत इत्यतस्तत्तात्पर्यमभाषत आचार्यः सम्यगित्यादीति स्फुटत्वादव्याख्याय ‘यस्याम्’ इति भाष्यमवतारयति–उत्तरेति ॥ अत्रापि उत्तरार्धेऽपि । विषयेषु ज्ञानाभावरूपज्ञानिनिष्ठाज्ञानविषयत्वं निशायां तदधिकरणत्वं चाविवक्षित्वा कारकत्वमात्रविवक्षया विषयाणां निशायाश्च साम्यमुक्तं वेदितव्यमित्यर्थः । पश्यतीति ॥ ‘पश्यतः’ इति गीतानुसाराद् भाष्ये जानातीत्येतत् पश्यतीति व्याख्येयमिति भावेनैवमुक्तम् । एतज् ज्ञानिनो मत्तादिवदेव प्रवृत्तिर् न तु रागादिनेत्येतत् कस्मात् प्रमाणादवगन्तव्यमित्यर्थः ॥
+</details>
+
+<details><summary>पाण्डुरङ्गिकेशवाचार्यः - वाक्यार्थप्रदीपः</summary>
+
+ननु सर्वभूतनिष्ठाज्ञानं प्रति ईश्वरस्वरूपस्य कर्मत्ववत् तदधि-करणत्वे निशारूपकालस्य तदधिकरणत्ववत् तत्कर्मत्वे वा ईश्वरस्वरूपनिशारूपकालयोर-वैलक्षण्याद् दृष्टान्तदार्ष्टान्तिकभावसम्भवेऽपि परमेश्वररूपस्य तत्कर्मत्वेऽपि तदधिकरणत्वाभावेन निशारूपकालस्य तदधिकरणत्वेऽपि तत्कर्मत्वाभावेन वैषम्यात् कथं दृष्टान्तदार्ष्टान्तिकभावः ? इत्यत ईश्वरे सतोऽपि कर्मत्वस्याविवक्षया कारकत्वस्यैव च विवक्षया निशायाः सतोऽपि तदधिकरणत्वस्याविवक्षया कारकत्वमात्रविवक्षया ईश्वरस्वरूपनिशाकालयोः कारकत्वेन साम्याद् युक्त एव दृष्टान्तदार्ष्टान्तिकभाव इत्याशयेनाह– विषयत्वमिति ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ प्रमाणविरोधाच्चेति ॥ ‘कुर्वन्नेवेह कर्माणि’ इत्यादि प्रमाणेनेति भावः ॥ चतुःश्लोक्येति ॥ ‘प्रजहाति’ इत्यादि ‘विषयाः’ इत्यन्तचतुःश्लोक्येत्यर्थः ॥ द्विगोरिति ङीप् ॥ पूर्ववत् साम्यमिति ॥ कारकत्वमात्रेण, न त्वधिकरणत्वमात्रेण इत्यर्थः॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+ननु सर्वभूतनिष्ठाज्ञानं प्रति ईश्वरस्वरूपस्य विषयत्वेन निशारूप-कालस्य भूतज्ञानं प्रत्यधिकरणत्वेन वैलक्षण्यात् कथं परमेश्वरस्वरूपनिशाकालयोः साम्यवचन-मित्यत आह– विषयत्वमिति ॥ कारकत्वमात्रेति ॥ कर्मत्वमेव विषयत्वमिति भावः । अत्रापीति ॥ विषयाणां ज्ञानिनिष्ठज्ञानाभावरूपाज्ञानं प्रति विषयत्वं तज्ज्ञानविषयत्वाभावमिति यावत् । निशाकालस्य सुप्तनिष्ठाज्ञानं प्रति अधिकरणत्वमविवक्षित्वा कारकत्वमात्रविवक्षया तस्यां निशायामिव सुप्तः प्रायो न जानाति इत्यनेन विषयसमूहनिशाकालयोः साम्यममुक्त-मित्यर्थः ।
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+प्रकीर्णत्वेनोक्तं स्थितप्रज्ञलक्षणं झटिति बुद्ध्यारोहाय सङ्क्षिप्याहेत्यर्थः । मननयुक्तत्वं भगवद्दर्शनसाधनमाहेत्यर्थः ॥ ६९ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+निगृहीतेन्द्रियतामात्रस्य सुषुप्तावतिव्याप्तिरित्याशङ्कां परिहर्तुमुत्तरश्लोकमवतार्य व्याचष्टे– उक्तमिति ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अज्ञानां सर्वभूतानां या भगवद्विषयकस्थिरप्रज्ञा निशेव निशा, यस्यां अज्ञानि भूतानि गाढनिद्रायामिव शेते संयमी यतचित्तेन्द्रियः जागर्ति सम्यगापरोक्ष्येण पश्यतीत्यर्थः। यस्यां विषयभोगरूपायां ज्ञान्यपेक्षया निशायां भूतानि परमेश्वरविमुखानि जाग्रति मुनेः परमेश्वरमननशीलस्य सा निशा। तस्यां स निद्रातीत्यर्थः। यथा काकस्य रात्र्यन्धस्य दिनम् उलूकस्य दिवान्धस्य निशा, रात्रौ पश्यतश्चोलूकस्य यद्दिनं रात्रिरेव सा काकस्य, तथा ज्ञाज्ञयोः। ननु बाह्यार्थानुसन्धानं विना ज्ञानिनो युज्येतापि कथञ्चिद्रमनादिकम्। विषयानुभवस्तु दृश्यमानः कथं स्यात् ? तस्य नियतसाधनसाध्यानुसन्धानं विनाऽनुदयादित्याशङ्क्य तस्य विषयानुभवप्रकारमाह -
 </details>
 </details>
 
@@ -1015,20 +1200,12 @@ In respect of that which is the night of all beings the man of self-restraint ke
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥2.69॥ तस्यैवान्येभ्यो वैलक्षण्येन लक्षणमाह या निशेति। याऽऽत्मविषया
-बुद्धिः संसारिणां स्वपतामिव निशेवाऽप्रकाशिका अज्ञानतिमिरोपहतमतीनां
-आत्मदर्शनव्यवहारायोग्या तस्यां संयमी जागर्ति। यस्यां च
-शब्दादिविषयिण्याम्। एवं विलक्षणलक्षणो मुनिर्दर्शितः।
+॥2.69॥ तस्यैवान्येभ्यो वैलक्षण्येन लक्षणमाह या निशेति। याऽऽत्मविषया बुद्धिः संसारिणां स्वपतामिव निशेवाऽप्रकाशिका अज्ञानतिमिरोपहतमतीनां आत्मदर्शनव्यवहारायोग्या तस्यां संयमी जागर्ति। यस्यां च शब्दादिविषयिण्याम्। एवं विलक्षणलक्षणो मुनिर्दर्शितः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥2.69॥ नन्वेतादृशेन्द्रियनिग्रहकृत् किल्लँक्षणः इत्यपेक्षायामाह या
-निशेति। सर्वभूतानां या निशा रात्रौ निद्रायामिव विषयसुखेषु सर्वेषां या
-निशा सुखावाप्तिः। नितरां शं सुखं यस्यामिति निशा। तस्यां संयमी
-इन्द्रियनिग्रहकर्त्ता जागर्ति न सुखमवाप्नोतीत्यर्थः। यस्यां निशाया
-भूतानि जाग्रति न सुखं प्राप्नुवन्ति सा भगवत्सुखं पश्यतो मननशीलस्य निशा
-सुखाप्तिः। तत्सुखस्य कथनायोग्यत्वान्मुनेरिति विशेषणमुक्तम्।
+॥2.69॥ नन्वेतादृशेन्द्रियनिग्रहकृत् किल्लँक्षणः इत्यपेक्षायामाह या निशेति। सर्वभूतानां या निशा रात्रौ निद्रायामिव विषयसुखेषु सर्वेषां या निशा सुखावाप्तिः। नितरां शं सुखं यस्यामिति निशा। तस्यां संयमी इन्द्रियनिग्रहकर्त्ता जागर्ति न सुखमवाप्नोतीत्यर्थः। यस्यां निशाया भूतानि जाग्रति न सुखं प्राप्नुवन्ति सा भगवत्सुखं पश्यतो मननशीलस्य निशा सुखाप्तिः। तत्सुखस्य कथनायोग्यत्वान्मुनेरिति विशेषणमुक्तम्।
 </details>
 </details>
 
@@ -1038,16 +1215,455 @@ In respect of that which is the night of all beings the man of self-restraint ke
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥2.69॥ ननु च कश्चिदपि प्रसुप्त इव दर्शनादिव्यापारशून्यः सर्वात्मना
-निगृहीतेन्द्रियो लोके न दृश्यते अतोऽसंभावितमिदं लक्षणमित्याशङ्क्याह
-**या निशेति।** सर्वेषां भूतानां या निशा निशेव निशा आत्मनिष्ठा
-आत्माज्ञानध्वान्तावृतमतीनां तस्यां दर्शनादिव्यवहाराभावात्
-तस्यामात्मनिष्ठायां संयमी निगृहीतेन्द्रियो जागर्ति प्रबुध्यते यस्यां तु
-विषयबुद्ध्या भूतानि जाग्रति प्रबुद्ध्यन्ते सा आत्मतत्त्वं पश्यतो
-मुनेर्निशा। तस्यां दर्शनादिव्यापारस्तस्य नास्तीत्यर्थः। एतदुक्तं भवति।
-यथा दिवान्धानामुलूकादीनां रात्रावेव दर्शनं न तु दिवसे एवं
-ब्रह्मज्ञस्योन्मीलिताक्षस्यापि ब्रह्मण्येव दृष्टिर्नतु विषयेषु। अतो
-नासंभावितमिदं लक्षणमिति।  
+॥2.69॥ ननु च कश्चिदपि प्रसुप्त इव दर्शनादिव्यापारशून्यः सर्वात्मना निगृहीतेन्द्रियो लोके न दृश्यते अतोऽसंभावितमिदं लक्षणमित्याशङ्क्याह **या निशेति।** सर्वेषां भूतानां या निशा निशेव निशा आत्मनिष्ठा आत्माज्ञानध्वान्तावृतमतीनां तस्यां दर्शनादिव्यवहाराभावात् तस्यामात्मनिष्ठायां संयमी निगृहीतेन्द्रियो जागर्ति प्रबुध्यते यस्यां तु विषयबुद्ध्या भूतानि जाग्रति प्रबुद्ध्यन्ते सा आत्मतत्त्वं पश्यतो मुनेर्निशा। तस्यां दर्शनादिव्यापारस्तस्य नास्तीत्यर्थः। एतदुक्तं भवति। यथा दिवान्धानामुलूकादीनां रात्रावेव दर्शनं न तु दिवसे एवं ब्रह्मज्ञस्योन्मीलिताक्षस्यापि ब्रह्मण्येव दृष्टिर्नतु विषयेषु। अतो नासंभावितमिदं लक्षणमिति।  
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/02_sAnkhya-yogaH_sarva-/69_yA_nishA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+स्थित-प्रज्ञस्य तु स्वतः-सिद्ध एव सर्वेन्द्रिय-निग्रह इत्य् आह येति । बुद्धिर् हि द्विविधा भवति आत्म-प्रवणा विषय-प्रवणा च । तत्र या आत्म-प्रवणा बुद्धिः सा सर्व-भूतानां निशा । निशायां किं किं स्याद् इति तस्यां स्वपन्तो जना यथा न जानन्ति, तथैव आत्म-प्रवण-बुद्धौ प्राप्यमाणं वस्तु सर्व-भूतानि न जानन्ति । किन्तु तस्यां संयमी स्थित-प्रज्ञो जागर्ति । न तु स्वपिति । अत आत्म-बुद्धि-निष्ठम् आनन्दं साक्षाद् अनुभवति । यस्यां विषय-प्रवणायां बुद्धौ भूतानि जाग्रति, तन्-निष्ठं विषय-सुख-शोक-मोहादिकं साक्षाद् अनुभवन्ति न तु तत्र स्वपन्ति । सा मुनेः स्थित-प्रज्ञस्य निशा तन्-निष्ठं किम् अपि नानुभवति इत्य् अर्थः । किन्तु पश्यतः सांसारिकानां सुख-दुःख-प्रदान् विषयान् तत्रौदासीन्येनावलोकयतः स्वभोग्यान् विषयान् अपि यथोचितं निर्लेपम् आददानस्येत्य् अर्थः ॥६९॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+साधकावस्थस्य स्थित-प्रज्ञस्येन्द्रिय-संयमः प्रयत्न-साध्य इत्य् उक्तम् । सिद्धावस्थस्य तु तस्य तन्-नियमः स्वाभाविक इत्य् आह या निशेति । विविक्तात्म-निष्ठा विषय-निष्ठा चेति बुद्धिर् द्विविधा । यात्म-निष्ठा बुद्धिः सर्व-भूतानां निशा-रूपकेणोपमात्र व्यज्यते रात्रि-तुल्या तद्वद् अप्रकाशिका । रात्राव् इवात्म-निष्ठायां बुद्धौ स्वपन्तो जनास् तल्-लभ्यम् आत्मानं सर्वे नानुभवन्तीत्य् अर्थः । संयमी जितेन्द्रियस् तु तस्यां जागर्ति न तु स्वपिति । तया लभ्यम् आत्मानम् अनुभवतीत्य् अर्थः । यस्यां विष्य-निष्ठायां बुद्धौ भूतानिओ जाग्रति विषय-भोगान् अनुभवन्ति न तु तत्र स्वपन्ति सा मुनेः स्थित-प्रज्ञस्य निशा । तस्य विषय-भोगाप्रकाशिकेत्य् अर्थः । कीदृशस्येत्य् आह पश्यत इति । आत्मानं साक्षाद् अनुभवतः प्रारब्धआकृष्टान् विषयान् अप्य् औदासीन्येन भुञ्जानस्य चेत्य् अर्थः । नर्तकी-मूर्ध-घटावधान-न्यायेनात्म-दृष्टेर् न तद्-अन्य-रस-ग्रह इति भावः ।
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/02_sAnkhya-yogaH_sarva-/69_yA_nishA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+ननु सर्वेन्द्रियव्यापारशून्यः स्थितप्रज्ञ उक्तस्तथाभूतो न कोऽपि दृश्यते, किं त्वन्यजनवद्दर्शनश्रवणादिव्यापारः स्थितप्रज्ञस्याप्यवर्जनीयः कथमुक्तार्थः संभाव्येतेत्याशङ्क्य स्थितप्रज्ञस्य दर्शनादि सर्वलोकविलक्षणमित्याह-या निशेति । सर्वभूतानां प्राणिनां या निशेव निशा आत्मस्वरूपादिवर्शनयोग्या बुद्धिवृत्तिः, विषयासक्तचेतसां दर्शनाद्ययोग्यतया गाढान्धतमस्वती कुहूर्रार्वरीव तस्यामात्मस्वरूपादिवर्शनाई बुद्धिवृत्तौ प्राणिमात्रनिशायां संयमी सम्यङ्‌नियमितबाह्यान्तःकरणो मुनिर्जागर्ति, प्रबुद्धः सन् याथात्म्येन शास्त्रतत्त्वं बुद्धावनुभवति । यस्यां तु विषयानुभवयोग्यायामनात्मनिष्ठायां बुद्धिवृत्तौ भूतानि अवशीकृतबाह्यान्तःकरणा प्राणिनः जाग्रति सावधानतया वर्तन्ते सा विषयानुभवयोग्या बुद्धिवृत्तिः आत्मतत्त्वं याथात्म्येन पश्यतो मुनेर्निशा निशेव निशा विषयदर्शनानर्हा बुद्धिवृत्तिरित्यर्थः । अतः संभावितमेवेदं स्थितप्रज्ञस्य लक्षणमिति सिद्धम् ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+या निशा सर्वभूतानां तस्यां जागर्ति संयमी । यस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेः ॥
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+_నన్దినీ_
+
+స్థూలార్థం-
+
+భోగాలన్నీవిడిచిపెట్టి,దేనినీకోరకుండా,అహంకారమమకారాలులేకుండా
+
+సంచరించేవాడుశాంతినిపొందును.
+
+యఃపుమాన్-ఏపురుషుడు,పరమపురుషార్థాన్నిసాధించినవాడేపురుషుడు,
+
+అన్యుడు పశుప్రాయుడు
+
+సర్వాన్కామాన్-అన్నికోరికలనూ,బాహ్యమైనఇల్లూవాకిలీమఱియుఆన్తరమైనకోరికలయొక్కవాసనలనుకూడా
+
+విహాయ-విశేషంగావీడి,हाविषादशुगार्तिषुకనుకకామాలన్నీదుఃఖాయతనములే,ओहाक्त्यागेకనుకవిడువదగినవే
+
+నిర్మమః-భగవంతుడేఇచ్చినఆహారాదికంమీదకూడాఇదినాదిఅనేభావన
+
+లేకుండా
+
+నిరహఙ్కారః-అహంబ్రహ్మభావంతోదేహంనుంచిఈదేహంనేనుఅనేబుద్ధి
+
+నిర్గతమైనవాడు
+
+నిస్పృహః-విషయాలమీదిసుఖాశపోయిన
+
+చరతి-సంచరించే,తినే,అనుభవించేవాడు
+
+సః-అతడుగదా!
+
+శాన్తిమ్-ఆత్యన్తికసంసారోపరమలక్షణశాన్తిని
+
+అధిగచ్ఛతి-జ్ఞానబలంతోపొందుతాడు.
+
+ధ్యాయతోవిషయాన్పుంసః(ध्यायतोविषयान्पुंसः)అనేశ్లోకంలోవిషయాలను
+
+చూడకపోయినా,వాటినిగురించివినకపోయినా-కేవలధ్యానమాత్రంతోనేకోరికలుమొదలైనఅనర్థాలుపుట్టివిద్వాంసులనైనానాశనంచేస్తాయనిచెప్పుటజరిగింది-
+
+మఱిబ్రహ్మనిష్ఠనువిడిచిపెట్టి,బాహ్యవృత్తిలోఉండిపోయి,ఇంద్రియాలద్వారావిషయాలనుగ్రహిచుటయేపరమావధిగాపెట్టుకున్న,కామకామియైయథేచ్ఛగా
+
+విహరించేవానిగురించిచెప్పవలసిందియేమున్నది? (కైముతికన్యాయం) .
+
+అందుకేవిదేహకైవల్యంకావాలనుకునేబ్రహ్మవేత్తయైనయతిఅన్నివిధాలా
+
+'విషయగ్రహణము'కూడాచేయకుండా,అన్నిఇంద్రియాలనూనిగ్రహించి,
+
+ఎల్లప్పుడూఆత్మనిష్ఠలోనేఉండవలెననీ,అలాఉన్నవాడేవిదేహముక్తిని
+
+పొందగలడనీభగవంతుడుప్రతిపాదిస్తున్నాడు.
+
+పుమాన్(पुमान्) ....
+
+పురుషుడనిఎవరినిఅనవలెను?అతిదుర్లభమైనమోక్షపురుషార్థాన్ని
+
+మహాప్రయత్నంతోపొందేబ్రహ్మవేత్తపురుషశబ్దవాచ్యుడు.
+
+అటువంటియతితానునిరహంకారియై(నిరహంకారిఅనగా'బ్రహ్మమేనేను' -అనేబ్రహ్మములోరూఢమైనఆత్మత్వాభినివేశంద్వారా- 'నేనుదేహాన్ని'అనేఅహంకారంతొలగినవాడు).అనగానిత్యమూ,నిరంతరమూ
+
+సమాధినిష్ఠలోఉండుటవల్ల,అనాత్మతాదాత్మ్యాన్నినిర్మూలించుకొని మనస్సుకుగలముడినివిప్పుకున్నవాడు.అనాత్మవస్తువులతోతాదాత్మ్యం
+
+చెందుటఒకగ్రంథి(ముడి) .
+
+నిర్మముడు(निर्ममः)...
+
+అనాత్మలోమునిగిఉండనినిరహంకారియేనిర్మముడు.
+
+నిర్మముడుఅంటే-దేహమూ,దేహధర్మాలూ,దైహికకర్మలూ,దేహావస్థలూ మొదలైనవాటినుండిమమతారూపమైనబంధంతొలగిపోయినవాడు. (మమతఅంటేనాదిఅనేభావం) .
+
+మమకారం...
+
+ఇదినాది,వీళ్ళునావాళ్ళుఅనేభావంమమకారము.
+
+ఇది'నా'దేహము, 'నా'మనస్సు, 'నా'ఇంద్రియాలు..
+
+నాదేహాదులతోసంబంధంవున్న'నా'భార్య, 'నా'పుత్రులు, 'నా'ప్రభుత-వీటినేమమతలేదామమకారంఅంటారు. (ఇదినాదేశము,వీరునాప్రజలు..కూడామమతయేఐనాశ్రుతి-పంచకోశములలోఅన్నంకన్నప్రాణం,ప్రాణంకన్నామనస్సు,మనస్సుకన్నావిజ్ఞానం,
+
+విజ్ఞానంకన్నాకూడాఆనందంవిశిష్టమనిచెప్పినవిధంగావైయక్తికమైన
+
+దేహగేహాదులకన్నాదేశంవిశిష్టమే)
+
+బ్రహ్మతాదాత్మ్యప్రాప్తితోవిద్వాంసునికిశరీరంపైఅహంభావంపోగా–
+
+శరీరధర్మాదులలోమమత్వభావంపోవుటయుక్తమేకదా!
+
+ఈకారణంవల్లనేనిఃస్పృహుడు-
+
+నిఃస్పృహుడుఅంటేవిషయాలనుండిదూరీకరించినసుఖాంశాలక్షణమైన
+
+స్పృహఎవనికోవాడు.
+
+చరతి-అంటేనడత,ఆహారమున్నూ.బ్రహ్మవేత్తఒకేచోటఉండడనికూడా
+
+గూఢార్థముचरैवेतिఅనిశ్రుతికదా!త్రిలోకసంచారినారదర్షిఒకదృష్టాన్తము.
+
+चरैवेति....
+
+चरశబ్దానికినడువుమని,ముందుకువెళ్ళుతూఉండుమనీఅర్థము.
+
+సాధనకొనసాగుతూనేఉండాలిఅనేదిఅన్తరార్థము.
+
+ఋగ్వేదంలోఒకఆఖ్యాయికఉన్నది-హరిశ్చంద్రపుత్రుడురోహితుడు.రోహితుడువరుణభయంతో,మరణభయంతోఅడవులలోనికిపారిపోయినడుస్తూనడుస్తూమున్ముందుకువెళుతూఉంటేవరుణుడేకరుణించివృద్ధరూపంతోమూడుసార్లుప్రత్యక్షమైనడుస్తూనే ఉండుమనిచరైవ,చరైవ,చరైవఅనిచెప్పాడు.
+
+(పారిపోవుటఎందుకు?అజీగర్తదంపతులుతుచ్ఛుడుగాభావించినతమరెండవకొడుకుశునశ్శేఫుణ్ణిహరిశ్చంద్రమహారాజుకువిక్రయించితేగానీరోహితుడు
+
+జీవించనలవిగానిపరిస్థితిఅది,తుచ్ఛత్వమెందుకు?
+
+అజీగర్తునికిపెద్దకొడుకుపైనమిక్కుటమైనప్రేమ;పితృకర్మకుజ్యేష్ఠుడు
+
+శ్రేష్ఠుడని.అజీగర్తునిభార్యకుచిన్నకొడుకుపైఅధికప్రేమ.
+
+రెండవకొడుకుఅటుపితృకర్మకూఇటుమాతృప్రేమకూఅనర్హుడగుటవలన
+
+శునశ్శేఫుణ్ణిత్యాగంచేసారు.హరిశ్చంద్రమహారాజుకుఅమ్మివేసారు.)
+
+విషయసుఖాభావంసంభవమేనా?బ్రహ్మతాదాత్మ్యంతోశరీరంనేనుఅనే
+
+భావమేఅంతరించుటవల్లశరీరధర్మాదులలోఅనాత్మత్వంబోధపడి,
+
+ఆఅనాత్మత్వందూరమగుటవల్లవిద్వాంసునికిమమత్వంలేకపోవుటయుక్తమే.
+
+అందుకేబాహ్యశబ్దవాచ్యాలైనఅన్నికోరికలూ,అన్నివిషయాలూవిడిచిపెట్టి,
+
+వెండివలెనేకనబడేముత్యపుచిప్ప(శుక్తిరజతన్యాయం)వంటిప్రాపంచిక
+
+విషయాలునిష్ప్రయోజనమనిగ్రహించి,వాటినిఇంద్రియాలతోస్వీకరించకుండా,ఈసర్వమూనేనేననితెలుసుకొని,సర్వమూమరియుస్వమూబ్రహ్మగానేచూస్తూकामान्नीकामरूप्यनुसञ्चरन्మొదలైనవేదోక్తప్రకారంగా,ఈపృథ్విఅంతాఉదాసీనుడై,అసంగుడుగాపర్యటించేపరమహంస-ఆత్యన్తికసంసారోపరమలక్షణమైన శాంతిని,విదేహముక్తినిపొందగలడు.
+
+ప్రపంచోపశమంకానిదేముక్తిలభించదు.
+
+సర్వమూబ్రహ్మగానేవీక్షించే,బ్రహ్మానందాన్నిఅనుభవించేబ్రహ్మవేత్తసర్వత్రాతిరుగుతూ,స్థిరనివాసంలేకుండాఉంటాడు.ఇతిభావః....mvr
+
+శ్రీమద్భగవద్గీత श्रीमद्भगवद्गीता 2.72
+
+**ఏషాబ్రాహ్మీస్థితిఃపార్థనైనాంప్రాప్యవిముహ్యతి,**
+
+**స్థిత్వాస్యామంతకాలేఽపిబ్రహ్మనిర్వాణమృచ్ఛతి.**
+
+**एषाब्राह्मीस्थितिःपार्थनैनांप्राप्यविमुह्यति,**
+
+**स्थित्वास्यामन्तकालेऽपिब्रह्मनिर्वाणमृच्छति।**
+
+**____________________________**
+
+_नन्दिनी_
+
+सांख्यनिष्ठांफलेनस्तौति-
+
+एषा-
+
+एषाअसङ्गपूर्विका
+
+एषाब्रह्मप्रापिका
+
+एषास्थितप्रज्ञलक्षणा
+
+एषाअभिहिता
+
+एषासांख्यबुद्धिः
+
+ब्राह्मी-ब्रह्मविषया
+
+स्थितिः-निष्ठा
+
+एनांस्थितिंप्राप्ययःकश्चिदपिपुनः
+
+नविमुह्यति-नदेहात्मबुद्धिःप्राप्नोति
+
+(विमोहः-सर्वेषांप्राणिनांअहंइतिविशिष्टोमोहःविमोहः)
+
+स्थित्वाअस्य-अस्यांस्थित्याम्
+
+अन्तकालेअपि-मरणासन्नकालेअपि,अन्त्येअपिवयसिक्षणंस्थित्वाअपि
+
+ब्रह्मनिर्वाणं-ब्रह्मणिनिर्वाणं
+
+निर्वाणं-निष्क्रियम्,नित्यानन्दरसम्
+
+अथवा
+
+निर्वाणं-निर्गतंयानं=गमनंयस्मिन्,लयम्
+
+ऋच्छति-प्राप्नोति
+
+किंपुनःवक्तव्यंबाल्यमारभ्ययावज्जीवंस्थित्वाप्राप्नोतिइति
+
+पार्थ-
+
+पः-संसारमृत्योःपातीतिपरमात्मा
+
+तमेव
+
+अर्थयते-वाञ्छतिइतिपार्थः,
+
+हेपार्थ-हेमुमुक्षो
+
+This is the status of Brahma. None gets deluded once he attains it .
+
+Abiding in it one will gain super- consciousness in Brahma , even if one attains this knowledge in the third quarter of life.
+
+ब्राह्मीस्थितिः_the status of Brahma_ is the status engendered in Brahma.It is attained after renouncing all works.
+
+Having won the status of Brahma, one is no longer deluded.
+
+One achieves the bliss of Brahma stationing oneself in it , at least after the age of fifty. (वनजाin Hindi meaning go to the forest to study the Aranyaka , Upanishads, and pave way for renouncing.)
+
+No need to speak about a person who renounces the works right from the station of celibacyब्रह्मचर्यआश्रम. Brahma charya means the stage of studenthood.
+
+_నన్దినీ_
+
+స్థూలార్థం-
+
+బ్రాహ్మీస్థితిఇటువంటిది;ఈస్థితినిచేరుకున్నవాడుమోహాన్నిపొందడు.
+
+అంత్యకాలంలోఐనాసరే,అంటేముసలితనంలోఐనాఫరవాలేదు,ఈస్థితికి
+
+చేరుకున్నవాడు బ్రహ్మానందాన్నిపొందుతాడు.
+
+(వేదంప్రారంభించినప్పటినుండేబ్రహ్మమందునిలిచివున్నవాడు
+
+బ్రహ్మానందాన్నిపొందుతాడనిప్రత్యేకంగాచెప్పవలసినఅవసరమేలేదు-
+
+కైముతికం.)
+
+బ్రాహ్మీస్థితిఅంటేఇదియే.దీన్నిపొందినవారుఎవరూమళ్ళీమోహగ్రస్తులు
+
+కారు.ఉత్తరవయస్సులోకూడాఈబ్రాహ్మీస్థితిలోనిలిచిఉన్నవారుమోక్షమునుపొందుతారు.
+
+हेपार्थ!హేపార్థ=అర్జునా!ముముక్షువునుసంసారమృత్యువునుండి
+
+రక్షించేవాడుకనుకపఃఅంటేపరమాత్మ.ఆపరమాత్మయేకావలెనని
+
+కోరుకునేవాడు,అర్థించేవాడుపార్థుడు!
+
+एषाब्राह्मीस्थितिःఏషాబ్రాహ్మీస్థితిః=బ్రహ్మత్వసిద్ధినిపొందినమనుష్యునిలక్షణముఇదే
+
+.......
+
+एषांप्राप्यఏషాంప్రాప్య=ఈబ్రాహ్మీస్థితినిపొందినతరువాత
+
+नविमुह्यतिనవిముహ్యతి=మళ్ళీమోహాన్నిపొందడు.మళ్ళీసంసరించడు-పుట్టడు
+
+.......
+
+अन्तकालेअपिఅంతకాలేఅపి=మరణసమయంలో'కూడా' ,కేవలమూమరణకాలంలోమాత్రమేకాదుసుమాఅనిఒకఅర్థం.
+
+మరణసమయంలోమృత్యువేదనతోమనస్సువిక్షేపాన్నిపొందిఉంటుందికనుకబాల్యంనుంచీకూడావిషయైకలంపటులుకాకుండాజ్ఞానోపార్జనచేయుటమేలు;అప్పుడుకూడాउत्तरेवयसिलोमंछिन्दीथఅంటూకర్మఠులైయేఉండవద్దని
+
+ఉపదేశము.
+
+अस्यांस्थित्वाఅస్యాంస్థిత్వా=ఈస్థితిలోఉండేవాడు
+
+......
+
+ब्रह्मनिर्वाणम्బ్రహ్మనిర్వాణమ్=బ్రహ్మానందాన్ని,
+
+निर्वाणम्నిర్వాణమ్అంటే?
+
+అశరీరమ్.
+
+(निर्वांतिनिर्गच्छन्तिदुःखादयोअस्मिन्) ,
+
+वा=गतिःइतिधातुः,निर्वाति=शाम्यति.
+
+कायोबाणंशरीरंचఅనికోశము,
+
+గీర్వాణాఃఅంటేగీరేవశాపలక్షణా,వాణోబాణోయేషాంతే,
+
+వబయోరభేదఃకదా.
+
+అనిన్ద్రియాఃమొదలైనవాటివలెనిర్వాణశబ్దప్రతిపాదనము.
+
+నర్మదబాణముनर्मदबाणम्అని(లింగమునర్మదానదినుండివచ్చినదైతే)
+
+అనుటప్రసిద్ధము.कंकरकंकरमेशङ्करఅనినానుడి.ప్రాకృతాదివిగ్రహరాహిత్యముఅనిభావము.ఈవిధంగాకార్యబ్రహ్మవ్యావృత్తిఅవుతున్నది.బ్రహ్మమునకు
+
+నిరాకారత్వంప్రాప్తించినట్లయినది.ఆనిరాకారత్వప్రతిషేధానికి'నిర్వాణ'శబ్దమా?విజ్ఞులుచెప్పవలె.
+
+బౌద్ధులనిర్వాణముసనాతనధర్మపుమోక్షముకాదు.
+
+क्षणिकाःसर्वसंस्काराइतियावासनास्थिरा,
+
+समार्गइतिविज्ञेयःसचमोक्षोऽभिधीयतेఅనిసర్వదర్శనసంగ్రహముబౌద్ధుల
+
+మోక్షమునుగుఱించిచెప్పింది.
+
+ప్రతిషేధముకర్తృత్వాభావసూచకము.
+
+ऋच्छतिఋచ్ఛతి=పొందుతాడు.
+
+బ్రహ్మనిష్ఠోపసంహారము
+
+ముముక్షువైనయతికి
+
+1)ఉపనిషత్తులశ్రవణజన్యజ్ఞానమూ
+
+2)ప్రపంచోపశమమూ-అనగాప్రాపంచికవాసనలనుండీ,కామక్రోధాదులనుండీ,అహంకారమమకారాలనుండీవిడివడుట....
+
+విదేహముక్తికిసరిపోవనినిశ్చయించినభగవంతుడు-పరమకృపాళువుకనుక
+
+3)समाधावचलाबुद्धिःసమాధిలోనిశ్చలమైనబుద్ధిఅనిబ్రహ్మనిష్ఠనుప్రస్తుతించి,
+
+నిరంతరమూబ్రహ్మనిష్ఠతోఅన్నికామనలనూజయించి,శరీరయాత్రాదులలో
+
+కూడా బ్రహ్మస్వరూపియై,బ్రహ్మములోనేస్థితుడైఅహంమమాది
+
+బంధనాలనుండివిడివడినవిద్వాంసునికేముక్తిదొరుకుతుంది/ఇతరపద్ధతులద్వారాదొరుకదుఅనిప్రతిపాదించి,
+
+ఇప్పుడు-ముముక్షువువీటినేసంపాదించవలెననీ,వీటిద్వారానేముక్తి
+
+దొరుకుతుందనీ,ఇతరమార్గాలద్వారాముక్తిదొరుకదనీసూచిస్తూభగవంతుడుబ్రహ్మనిష్ఠోపసంహారం"ఏషాబ్రాహ్మీ..."అనేశ్లోకంతోచేస్తున్నాడు.
+
+హేపార్థहेपार्थ=ఓముముక్షువా,మోక్షాన్నికోరేవాడా-ఇదిహేతుగర్భసంబోధన
+
+(స్వరూపంతోనేప్రకాశింపజేసి,ముముక్షువునుసంసారమృత్యువునుండి
+
+రక్షించేవాడుఅనిపార్థశబ్దానికిఅర్థం) .
+
+पः=परमात्मा
+
+तमेवअर्थ्यतेवाञ्छतीतिपार्थः,మోక్షార్థీఅనిసంబోధన.
+
+ఓపార్థా,ముముక్షూనేనుచెప్పేదివిను.
+
+ब्राह्मी=ब्रह्मप्राप्तेःनियतकारणत्वात्ब्रह्मप्रापिकास्थितिःनिष्ठाబ్రహ్మనుప్రాప్తింపజేసేనిష్ఠ.
+
+విదేహకైవల్యార్థీ,బ్రహ్మవిదుడూఐనముముక్షువుపైనచెప్పినబ్రహ్మనిష్ఠను
+
+పొంది,అనుష్ఠించి,తిరిగిమోహంలోపడడు.
+
+विमोहःవిమోహఃఅంటే-సర్వప్రాణులలోనూనేనున్నానుఅనేవిశిష్టమోహం
+
+విమోహము.
+
+a)విఅంటేవిశేషమైన;b)విఅంటేవిగతమైన.
+
+నేనుసాధారణప్రాణినే;బ్రహ్మమునుకాదుఅనుకుంటేవిశేషమోహము.
+
+నేనుసాధారణప్రాణిమాత్రుడనుకాను;బ్రహ్మమునేఅనేదివిగతమోహము.
+
+బ్రహ్మనిష్ఠలోనిలిచినబ్రహ్మవేత్తమళ్ళీజన్మమృత్యుపరంపరలోపడడు.
+
+ఇంకా పూర్వాయువుఅనగాయాభైఏళ్ళవయస్సులోపేసాధనసంపన్నుడై,
+
+పూర్వజన్మలోని వివిదిశాసంన్యాసం,శ్రవణంమొదలైనపుణ్యకర్మపరిపాక
+
+కారణంగావిద్వాంసుడుప్రారబ్ధబలవిశేషంతోకొన్నాళ్ళుసంసారంలోనికివచ్చి
+
+పడినప్పటికీ,ఊరికిదూరంకాటికిదగ్గరా-
+
+ఐనఅంత్యావస్థలోనైనాఫరవాలేదు;బ్రహ్మనిష్ఠలోస్థితుడై,బ్రహ్మప్రాప్తిని
+
+పొందవచ్చును,ముక్తుడుకావచ్చును.
+
+विज्ञायचरमावस्थादेवताभ्योनृपोत्तमः,
+
+खट्वांगोनामराजर्षिःमुहूर्तेमुक्तिमेयिवान्।అనేభాగవతాంతర్గతఖట్వాంగమహారాజు
+
+చరిత్రప్రసిద్ధము. (భాగవతం2.1.13లోఖట్వాంగమహారాజుచరిత్రఉన్నది.
+
+खट्वांगोनामराजर्षिःज्ञात्वेयत्तामिहायुषः
+
+मुहूर्तात्सर्वमुत्सृज्य
+
+गतवानभयंहरिम्।
+
+ఆయనతనజీవితకాలంఇంకాఒకేఒక్కగడియ,అనగా24నిమిషాలు,మిగిలి
+
+ఉన్నదనితెలిసివెంటనేఅన్నీవిడిచిపెట్టిమోక్షాన్నిపొందాడు). దేహత్యాగసమయంలోనిశ్చితముగాబ్రాహ్మీస్థితిలోఉండుటమంచిదేఐనా ఆవశ్యకముకాదు;ఇదిఉత్తరాయణంలోప్రాణంవిడిచిపెట్టుటవంటిదిమాత్రమే.ఇక్కడఅపిశబ్దముअतश्चायनेऽपिदक्षिणे(4.2.20)అనేసూత్రంప్రకారంఅర్థం
+
+చేసుకోవలె(दक्षिणायनाधिकरणम्20.21) .
+
+కనుకకైవల్యార్థియైనయతిబాహ్యవిషయప్రవృత్తినివీడి,యిదేబ్రాహ్మీనిష్ఠలోనేఉండిపోతాడు.
+
+బ్రహ్మచర్యాశ్రమంలోనేసంపాదించుకున్నజ్ఞానవైరాగ్యములతోఆస్థితినుంచి
+
+పతనమవకుండా ఆనిష్ఠలోనేఉండిపోయిసర్వకర్మలసంన్యాసంచేసిన
+
+మహానుభావుడుమళ్ళీసంసరించడు,అనిచెప్పేదేమున్నది?
+
+నిగమనము-సాఙ్ఖ్యంతోసంబంధంకలదికనుకఇదిసాఙ్ఖ్యయోగము.
+
+ఈఅధ్యాయంలోఅక్కడక్కడాకర్మయోగంకూడాచెప్పబడిఉన్నాతఱచుగా
+
+సాఙ్ఖ్యమునుచెప్పినందువలనఛత్రిన్యాయముతోసాఙ్ఖ్యయోగమనేపేరు
+
+వ్యవహారంలోఉన్నది.సాఙ్ఖ్యమునకుయత్కిఞ్చిత్వివరణముసంస్కృతములో
+
+ఇవ్వబడింది.
+
+ఇతిభావః....mvr
+
+**ఇతిశ్రీమహాభారతేశతసాహస్ర్యాంసంహితాయాం**
+
+**వైయాసిక్యాంభీష్మపర్వణి**
+
+**శ్రీమద్భగవద్గీతాసుఉపనిషత్సుబ్రహ్మవిద్యాయాంయోగశాస్త్రే**
+
+**శ్రీకృష్ణార్జునసంవాదేద్వితీయోఽధ్యాయః.**
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+यथा निशाचराणां निशैव दिवा भवति तेषां दिवैव अस्माकं निशा भवति तथा सर्वभूतानां सर्वप्राणिनां या निशा तमः सर्वपदार्थानां अविवेकहेतुरदर्शनकारणं संपद्यते तस्यां तमसि संयमी योगी जागर्ति सर्वं पश्यति । लोकस्तु तद्विपरीतवर्तन एव वर्तते । अतस्तेषां विवेक एव स्वेष्टविरोधित्वात् तम उच्यते । योगी तावदन्धकारे वस्तूनां बाह्यरूपाणि यद्यपि न पश्यति किन्तु प्रकाशमानं ब्राह्मं चिद्रूपं पश्यत्येव ।  
+तदानीमविवेकिनस्तु बाह्यप्रकाशाभावात् वस्तुनां बाह्यरूपाणि न हि पश्यन्ति । परन्तु अन्तर्विराजमानं चिद्रूपं द्रष्टुं न शक्यत एव तेषाम् । अतो ज्ञानिनां या जागृदवस्था सा अज्ञानिनां निशावस्था संपद्यते । यदा अज्ञानिना सर्वाणि वस्तूनि बाह्यदृष्ट्या अवलोक्यन्ते तदा ज्ञानिना तानि न दृश्यन्त एव प्रयुत सः सर्वत्र परमात्म प्रकाशमेव पश्यति । बाह्यानि रूपाण्यपि तस्य ब्रह्मभावेनैव दृश्यन्ते । अविवेकिनां स्वेष्टविरोधित्वात् यो विवेकस्तमो भवति स एव योगिनां स्वेष्ट-साधनत्वात् दिवा संपद्यते ।  
+एवं यस्यामविवेकावस्थायां भूतानि इतरप्राणिनः जाग्रति सर्वं पश्यन्ति सैवावस्था पश्यतो मुनेः परमर्थ-तत्त्वं पश्यतो योगिनः
+
+निशा भवति । अविवेकदशायां हि मानवः सर्वं करोति । सा त्ववस्था ज्ञानिनः स्वेष्टवस्तुविरोधित्वात् निशेव भवति । तथाच अविवेकिनो यत्र रमन्ते तत् विवेकिनां जुगुप्सितं भवति । विवेकिना यत् जुगुप्सितं तदेव च मूर्खाणां प्रियतमं भवतीत्युक्तं भवति ॥ ६९ ॥
+
+एवञ्च उक्तरीत्या विवेकिनः आत्मातिरिक्तविषयवितृष्णस्यैव शान्तिर्मोक्षो वा भवितुमर्हति न तु आत्मातिरिक्तक्षुद्रात्यन्तहेयार्थतृष्णस्येति सदृष्टान्तमुपपादयति -
+</details>
 
 </details>
 
@@ -1058,8 +1674,7 @@ In respect of that which is the night of all beings the man of self-restraint ke
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-2.69 What is night for all beings, in it the controlled one is awake;
-when all beings are awake, that is the night to the sage who sees.
+2.69 What is night for all beings, in it the controlled one is awake; when all beings are awake, that is the night to the sage who sees.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -1074,32 +1689,85 @@ when all beings are awake, that is the night to the sage who sees.
 
 <details><summary>शङ्करनारायणः</summary>
 
-2.69. What is night for every \[other\] being, in that a man of
-self-restraint is awake; wherein \[every other\] being is awake, that is
-night for the sage who sees \[the truth\].
+2.69. What is night for every \[other\] being, in that a man of self-restraint is awake; wherein \[every other\] being is awake, that is night for the sage who sees \[the truth\].
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-2.69 That which is night to all beings, in that the self-controlled man is awake; when all beings are awake, that is night for the Muni (sage)
-who sees.
+2.69 That which is night to all beings, in that the self-controlled man is awake; when all beings are awake, that is night for the Muni (sage) who sees.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.69 या which; निशा night; सर्वभूतानाम् of all beings; तस्याम् in that;
-जागर्ति wakes; संयमी the selfcontrolled; यस्याम् in which; जाग्रति wake;
-भूतानि all beings; सा that; निशा night; पश्यतः (of the) seeing; मुनेः of the Muni.Commentary That which is real for the wordlyminded people is illusion for the sage; and vice versa. The sage lives in the Self. This is day for him. He is unconscious of the wordly phenomena. They are night for him; as it were. The ordinary man is unconscious of his real nature. Life in the spirit is night for him. He is experiencing the objects of sensual enjoyment. This is day for him. The Self is a nonentity for him For a sage this world is a nonentity.The wordlyminded people are in utter darkness as they have no knowledge of the Self. What is darkness for them is all light for the sage. The Self; Atman or Brahman is night for the worldlyminded persons. But the sage is fully awake. He is directly cognising the supreme Reality; the Light of lights. He is full of illumination and AtmaJnana or knowledge of the Self.
+2.69 या which; निशा night; सर्वभूतानाम् of all beings; तस्याम् in that; जागर्ति wakes; संयमी the selfcontrolled; यस्याम् in which; जाग्रति wake; भूतानि all beings; सा that; निशा night; पश्यतः (of the) seeing; मुनेः of the Muni.Commentary That which is real for the wordlyminded people is illusion for the sage; and vice versa. The sage lives in the Self. This is day for him. He is unconscious of the wordly phenomena. They are night for him; as it were. The ordinary man is unconscious of his real nature. Life in the spirit is night for him. He is experiencing the objects of sensual enjoyment. This is day for him. The Self is a nonentity for him For a sage this world is a nonentity.The wordlyminded people are in utter darkness as they have no knowledge of the Self. What is darkness for them is all light for the sage. The Self; Atman or Brahman is night for the worldlyminded persons. But the sage is fully awake. He is directly cognising the supreme Reality; the Light of lights. He is full of illumination and AtmaJnana or knowledge of the Self.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That which to all creatures is night, is where the man of self-control is wide awake, and that in which (all) creatures are wide awake is night to the sage who sees.
+
+It may be urged: But we do not see any one in this world so perfectly self-controlled as to be like one in deep sleep free from all activities like seeing. Therefore this definition is altogether inapplicable. Apprehending such a doubt the text says: That etc. That which to all creatures is night, is night, as it were, viz., self-abstraction, for in that (spiritual sphere) those whose minds are covered by the darkness of ignorance about the Self do not experience anything, is where, in which condition of abiding in the Self, the man of self-control, one who has controlled the senses, is wide awake. But the condition of being engrossed in the sense-objects (material condition) in which all ordinary creatures are wide awake, is night to the sage who sees the Self (only). He does not experience anything in it. This is what is meant: Just as owls etc., which are blind by day see only during the night and not during the day, so also one who has realized Brahman, though his eyes are wide open, sees only Brahman and not the sense-objects. Therefore this definition is not altogether inapplicable.
 </details>
 
 <details><summary>Telang</summary>
 
 The self-restrained man is awake, when it is night for all beings; and when all beings are awake, that is the night of the right-seeing sage.
+</details>
+
+<details><summary>Ganguli</summary>
+
+The restrained man is awake when it is night for all creatures; and when other creatures are awake that is night to a discerning Muni.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That which is night to all beings, in that the self-controlled man wakes. That in which all beings wake, is night to the Self-seeing Muni.
+
+> *Note:* Where all beings are in darkness, there the Muni sees, and vice versa. The consciousness of the man of realisation is so full of God that he cannot see anything apart from Him. The ignorant man, on the other hand, lives in the world of plurality alone and God is a nonentity to him.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(2.69–72)*
+
+Only with him who holds his mastery,  
+Shows wisdom perfect. What is midnight-gloom  
+To unenlightened souls shines wakeful day  
+To his clear gaze; what seems as wakeful day  
+Is known for night, thick night of ignorance,  
+To his true-seeing eyes. Such is the Saint!  
+And like the ocean, day by day receiving  
+Floods from all lands, which never overflows;  
+Its boundary-line not leaping, and not leaving,  
+Fed by the rivers, but unswelled by those;-  
+So is the perfect one! to his soul's ocean  
+The world of sense pours streams of witchery,  
+They leave him as they find, without commotion,  
+Taking their tribute, but remaining sea.  
+Yea! whoso, shaking off the yoke of flesh  
+Lives lord, not servant, of his lusts; set free  
+From pride, from passion, from the sin of "Self,"  
+Toucheth tranquillity! O Pritha's Son!  
+That is the state of Brahm! There rests no dread  
+When that last step is reached! Live where he will,  
+Die when he may, such passeth from all 'plaining,  
+To blest Nirvana, with the Gods, attaining.
+
+*HERE ENDETH CHAPTER II OF THE BHAGAVAD-GITA, Entitled "Sankhya-Yog," Or "The Book of Doctrines."*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That which is the night of all beings, for the disciplined man is the time of waking; when other beings are waking, then is it night for the sage who seeth[^78]\*(69)
+
+[^78]: "* The "
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That which is the night of all beings, for the disciplined man is the time of waking; when other beings are waking, then is night for the Muni who seeth.¹ (69)
+
+**या** which; **निशा** night; **संवभूतानां = सर्वेषां भूतानां** (of) all, of beings; **तस्यां** in that; **जागर्ति**wakes; **संयमी** the disciplined (one); **यस्यां** in which; **जाग्रति** wake; **भूतानि** creatures ; **सा** that ; **निशा** night; **पश्यतः** (of the) seeing ; **मुनेः** of the muni.¹
 </details>
 </details>
 
@@ -1110,122 +1778,50 @@ The self-restrained man is awake, when it is night for all beings; and when all 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।2.69।। सम्पूर्ण प्राणियों की जो रात (परमात्मासे विमुखता) है, उसमें
-संयमी मनुष्य जागता है, और जिसमें सब प्राणी जागते हैं (भोग और संग्रहमें
-लगे रहते हैं), वह तत्त्वको जाननेवाले मुनिकी दृष्टिमें रात है।
+॥2.69॥ सम्पूर्ण प्राणियों की जो रात (परमात्मासे विमुखता) है, उसमें संयमी मनुष्य जागता है, और जिसमें सब प्राणी जागते हैं (भोग और संग्रहमें लगे रहते हैं), वह तत्त्वको जाननेवाले मुनिकी दृष्टिमें रात है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-2.69।।***व्याख्या--*'या निशा सर्वभूतानाम्'--**जिनकी इन्द्रियाँ और मन
-वशमें नहीं हैं, जो भोगोंमें आसक्त है, वे सब परमात्मतत्त्वकी तरफसे सोये
-हुए हैं। परमात्मा क्या है; तत्त्वज्ञान क्या है; हम दुःख क्यों पा रहे
-हैं; सन्तापजलन क्यों हो रही है; हम जो कुछ कर रहे हैं; उसका परिणाम क्या
-होगा;--इस तरफ बिलकुल न देखना ही उनकी रात है, उनके लिये बिलकुल अँधेरा
-है।  
-यहाँ**'भूतानाम्'**कहनेका तात्पर्य है कि जैसे पशु-पक्षी आदि दिनभर
-खाने-पीनेमें लगे रहते हैं, ऐसे ही जो मनुष्य रातदिन खाने-पीनेमें,
-सुख-आराममें, भोगों और संग्रहमें, धन कमानेमें ही लगे हुए हैं, उन
-मनुष्योंकी गणना भी पशु-पक्षी आदिमें ही है। कारण कि परमात्मतत्त्वसे विमुख
-रहनेमें पशुपक्षी आदिमें और मनुष्योंमें कोई अन्तर नहीं है। दोनों ही
-परमात्मतत्त्वकी तरफसे सोये हुए हैं। हाँ, अगर कोई अन्तर है तो वह इतना ही
-है कि पशु-पक्षी आदिमें विवेक-शक्ति जाग्रत् नहीं है इसिलिये वे खानेपीने
-आदिमें ही लगे रहते हैं; और मनुष्योंमें भगवान्की कृपासे वह विवेक-शक्ति
-जाग्रत है, जिससे वह अपना कल्याण कर सकता है, प्राणिमात्रकी सेवा कर सकता
-है, परमात्माकी प्राप्ति कर सकता है। परन्तु उस विवेक-शक्तिका दुरूपयोग
-करके मनुष्य पदार्थोंका संग्रह करनेमें एवं उनका भोग करनेमें लग जाते हैं,
-जिससे वे संसारके लिये पशुओंसे भी अधिक दुःखदायी हो जाते हैं। कारण कि
-पशु-पक्षी तो बेचारे जितनेसे पेट भर जाय, उतना ही खाते हैं, संग्रह नहीं
-करते; परन्तु मनुष्यको कहीं भी जो कुछ पदार्थ आदि मिल जाता है, वह उसके
-काममें आये चाहे न आये, उसका तो वह संग्रह कर ही लेता है और दूसरोंके
-काममें आनेमें बाधा डाल देता है।  
-**'तस्यां जागर्ति संयमी'--**मनुष्योंकी जो रात है अर्थात् परमात्माकी
-तरफसे, अपने कल्याणकी तरफसे जो विमुखता है, उसमें संयमी मनुष्य जागता है।
-जिसने इन्द्रियों और मनको वशमें किया है, जो भोग और संग्रहमें आसक्त नहीं
-है, जिसका ध्येय केवल परमात्मा है, वह संयमी मनुष्य है। परमात्मतत्त्वको,
-अपने स्वरूपको, संसारको यथार्थ-रूपसे जानना ही उसका रातमें जागना है।  
-**'यस्यां जाग्रति भूतानि'--**जो भोग और संग्रहमें बड़े सावधान रहते हैं,
-एक-एक पैसेका हिसाब रखते हैं, जमीनके एक-एक इंचका खयाल रखते है; जितने
-रूपये अधिकारमें आ जायँ वे चाहे न्यायपूर्वक हों अथवा अन्यायपूर्वक, उसमें
-वे बड़े खुश होते हैं कि इतनी पूँजी तो हमने ले ही ली है, इतना लाभ तो हमें
-हो ही गया है--इस तरह वे सांसारिक क्षणभङ्गुर भोगोंको बटोरनेमें और
-आदर-सत्कार, मान-बड़ाई आदि प्राप्त करनेमें ही लगे रहते हैं, उनमें बड़े
-सावधान रहते हैं यही उन लोगोंका जागना है।  
-**'सा निशा पश्यतो मुनेः'--** जिन सांसारिक पदार्थोंका भोग और संग्रह
-करनेमें मनुष्य अपनेको बड़ा बुद्धिमान्, चतुर मानते हैं और उसीमें राजी
-होते हैं, संसार और परमात्मतत्त्वको जाननेवाले मननशील संयमी मनुष्यकी
-दृष्टिमें वह सब रातके समान है; बिलकुल अँधेरा है।  
-जैसे, बच्चे खेलते हैं तो वे कंकड़-पत्थर, काँचके लाल-पीले टुकड़ोंको लेकर
-आपसमें लड़ते हैं। अगर वह मिल जाता है तो राजी होते हैं कि मैंने बहुत बड़ा
-लाभ उठा लिया और अगर वह नहीं मिलता तो दुःखी हो जाते हैं कि मेरी बड़ी भारी
-हानि हो गयी। परन्तु जिसके मनमें कंकड़-पत्थर आदिका महत्त्व नहीं है, ऐसा
-समझदार व्यक्ति समझता है कि इन कंकड़-पत्थरोंके मिलनेसे क्या लाभ हुआ और न
-मिलनेसे क्या हानि हुई; इन बच्चोंको अगर कंकड़-पत्थर मिल भी जायँगे, तो ये
-कबतक उनके साथ रहेंगे; इसी तरह भोग और संग्रहमें लगे हुए मनुष्य भोगोंके
-लिये लड़ाई-झगड़ा, झूठ-कपट, बेईमानी आदि करते हैं और उनको प्राप्त करके
-राजी होते हैं, खुशी मनाते हैं कि हमने बहुत लाभ ले लिया। परन्तु संसारको
-और परमात्मतत्त्वको जाननेवाला मननशील संयमी मनुष्य साफ देखता है कि भोग मिल
-गये, आदर-सत्कार हो गया, सुखआराम हो गया, खा-पी लिया, खूब श्रृंगार कर लिया
-तो क्या हो गया; इसमें मनुष्योंको क्या मिला; इनमेंसे इनके साथ क्या चलेगा;
-ये कबतक इन भोगोंको साथमें रखेंगे; इन भोगोंसे होनेवाली वृत्ति कितने दिनतक
-ठहरेगी; इस तरह उसकी दृष्टिमें प्राणियोंका जागना रातके समान है।  
-वह मननशील संयमी मनुष्य परमात्माको, अपने स्वरूपको और संसारके परिणामको तो
-जानता ही है, वह पदार्थोंको भी अच्छी तरहसे जानता है कि कौन-सा पदार्थ
-किसके हितमें लग सकता है, इससे दूसरोंको कितना लाभ होगा। वह पदार्थोंका
-अपनी-अपनी जगह ठीक तरहसे सदुपयोग करता है। उनको दूसरोंकी सेवामें लगाता
-है।  
-जैसे नेत्रोंमे दोष होनेपर जब हम आकाशको देखते हैं, तब उसमें जाले-से दीखते
-हैं और आँखें मीच लेनेपर भी मोर-पंखकी तरह वे जाले दीखते हैं; परन्तु उनके
-दीखनेपर भी हमारी बुद्धिमें यह अटल निश्चय रहता है कि आकाशमें जाले नहीं
-है। ऐसे ही इन्द्रियों और अन्तःकरणके द्वारा संसार दीखनेपर भी मननशील संयमी
-मनुष्यकी बुद्धिमें यह अटल निश्चय रहता है कि वास्तवमें संसार नहीं है,
-केवल प्रतीतिमात्र है।  
+2.69॥***व्याख्या--*'या निशा सर्वभूतानाम्'--**जिनकी इन्द्रियाँ और मन वशमें नहीं हैं, जो भोगोंमें आसक्त है, वे सब परमात्मतत्त्वकी तरफसे सोये हुए हैं। परमात्मा क्या है; तत्त्वज्ञान क्या है; हम दुःख क्यों पा रहे हैं; सन्तापजलन क्यों हो रही है; हम जो कुछ कर रहे हैं; उसका परिणाम क्या होगा;--इस तरफ बिलकुल न देखना ही उनकी रात है, उनके लिये बिलकुल अँधेरा है।  
+यहाँ**'भूतानाम्'**कहनेका तात्पर्य है कि जैसे पशु-पक्षी आदि दिनभर खाने-पीनेमें लगे रहते हैं, ऐसे ही जो मनुष्य रातदिन खाने-पीनेमें, सुख-आराममें, भोगों और संग्रहमें, धन कमानेमें ही लगे हुए हैं, उन मनुष्योंकी गणना भी पशु-पक्षी आदिमें ही है। कारण कि परमात्मतत्त्वसे विमुख रहनेमें पशुपक्षी आदिमें और मनुष्योंमें कोई अन्तर नहीं है। दोनों ही परमात्मतत्त्वकी तरफसे सोये हुए हैं। हाँ, अगर कोई अन्तर है तो वह इतना ही है कि पशु-पक्षी आदिमें विवेक-शक्ति जाग्रत् नहीं है इसिलिये वे खानेपीने आदिमें ही लगे रहते हैं; और मनुष्योंमें भगवान्की कृपासे वह विवेक-शक्ति जाग्रत है, जिससे वह अपना कल्याण कर सकता है, प्राणिमात्रकी सेवा कर सकता है, परमात्माकी प्राप्ति कर सकता है। परन्तु उस विवेक-शक्तिका दुरूपयोग करके मनुष्य पदार्थोंका संग्रह करनेमें एवं उनका भोग करनेमें लग जाते हैं, जिससे वे संसारके लिये पशुओंसे भी अधिक दुःखदायी हो जाते हैं। कारण कि पशु-पक्षी तो बेचारे जितनेसे पेट भर जाय, उतना ही खाते हैं, संग्रह नहीं करते; परन्तु मनुष्यको कहीं भी जो कुछ पदार्थ आदि मिल जाता है, वह उसके काममें आये चाहे न आये, उसका तो वह संग्रह कर ही लेता है और दूसरोंके काममें आनेमें बाधा डाल देता है।  
+**'तस्यां जागर्ति संयमी'--**मनुष्योंकी जो रात है अर्थात् परमात्माकी तरफसे, अपने कल्याणकी तरफसे जो विमुखता है, उसमें संयमी मनुष्य जागता है। जिसने इन्द्रियों और मनको वशमें किया है, जो भोग और संग्रहमें आसक्त नहीं है, जिसका ध्येय केवल परमात्मा है, वह संयमी मनुष्य है। परमात्मतत्त्वको, अपने स्वरूपको, संसारको यथार्थ-रूपसे जानना ही उसका रातमें जागना है।  
+**'यस्यां जाग्रति भूतानि'--**जो भोग और संग्रहमें बड़े सावधान रहते हैं, एक-एक पैसेका हिसाब रखते हैं, जमीनके एक-एक इंचका खयाल रखते है; जितने रूपये अधिकारमें आ जायँ वे चाहे न्यायपूर्वक हों अथवा अन्यायपूर्वक, उसमें वे बड़े खुश होते हैं कि इतनी पूँजी तो हमने ले ही ली है, इतना लाभ तो हमें हो ही गया है--इस तरह वे सांसारिक क्षणभङ्गुर भोगोंको बटोरनेमें और आदर-सत्कार, मान-बड़ाई आदि प्राप्त करनेमें ही लगे रहते हैं, उनमें बड़े सावधान रहते हैं यही उन लोगोंका जागना है।  
+**'सा निशा पश्यतो मुनेः'--** जिन सांसारिक पदार्थोंका भोग और संग्रह करनेमें मनुष्य अपनेको बड़ा बुद्धिमान्, चतुर मानते हैं और उसीमें राजी होते हैं, संसार और परमात्मतत्त्वको जाननेवाले मननशील संयमी मनुष्यकी दृष्टिमें वह सब रातके समान है; बिलकुल अँधेरा है।  
+जैसे, बच्चे खेलते हैं तो वे कंकड़-पत्थर, काँचके लाल-पीले टुकड़ोंको लेकर आपसमें लड़ते हैं। अगर वह मिल जाता है तो राजी होते हैं कि मैंने बहुत बड़ा लाभ उठा लिया और अगर वह नहीं मिलता तो दुःखी हो जाते हैं कि मेरी बड़ी भारी हानि हो गयी। परन्तु जिसके मनमें कंकड़-पत्थर आदिका महत्त्व नहीं है, ऐसा समझदार व्यक्ति समझता है कि इन कंकड़-पत्थरोंके मिलनेसे क्या लाभ हुआ और न मिलनेसे क्या हानि हुई; इन बच्चोंको अगर कंकड़-पत्थर मिल भी जायँगे, तो ये कबतक उनके साथ रहेंगे; इसी तरह भोग और संग्रहमें लगे हुए मनुष्य भोगोंके लिये लड़ाई-झगड़ा, झूठ-कपट, बेईमानी आदि करते हैं और उनको प्राप्त करके राजी होते हैं, खुशी मनाते हैं कि हमने बहुत लाभ ले लिया। परन्तु संसारको और परमात्मतत्त्वको जाननेवाला मननशील संयमी मनुष्य साफ देखता है कि भोग मिल गये, आदर-सत्कार हो गया, सुखआराम हो गया, खा-पी लिया, खूब श्रृंगार कर लिया तो क्या हो गया; इसमें मनुष्योंको क्या मिला; इनमेंसे इनके साथ क्या चलेगा; ये कबतक इन भोगोंको साथमें रखेंगे; इन भोगोंसे होनेवाली वृत्ति कितने दिनतक ठहरेगी; इस तरह उसकी दृष्टिमें प्राणियोंका जागना रातके समान है।  
+वह मननशील संयमी मनुष्य परमात्माको, अपने स्वरूपको और संसारके परिणामको तो जानता ही है, वह पदार्थोंको भी अच्छी तरहसे जानता है कि कौन-सा पदार्थ किसके हितमें लग सकता है, इससे दूसरोंको कितना लाभ होगा। वह पदार्थोंका अपनी-अपनी जगह ठीक तरहसे सदुपयोग करता है। उनको दूसरोंकी सेवामें लगाता है।  
+जैसे नेत्रोंमे दोष होनेपर जब हम आकाशको देखते हैं, तब उसमें जाले-से दीखते हैं और आँखें मीच लेनेपर भी मोर-पंखकी तरह वे जाले दीखते हैं; परन्तु उनके दीखनेपर भी हमारी बुद्धिमें यह अटल निश्चय रहता है कि आकाशमें जाले नहीं है। ऐसे ही इन्द्रियों और अन्तःकरणके द्वारा संसार दीखनेपर भी मननशील संयमी मनुष्यकी बुद्धिमें यह अटल निश्चय रहता है कि वास्तवमें संसार नहीं है, केवल प्रतीतिमात्र है।  
   
-***सम्बन्ध--***मननशील संयमी मनुष्यको संसार रातकी तरह दीखता है। इसपर यह
-प्रश्न उठता है कि क्या वह सांसारिक पदार्थोंके सम्पर्कमें आता ही नहीं;
-अगर नहीं आता तो उसका जीवननिर्वाह कैसे होता है; और अगर आता है तो उसकी
-स्थिति कैसे रहती है इन बातोंका विवेचन करनेके लिये आगेका श्लोक कहते हैं।
+***सम्बन्ध--***मननशील संयमी मनुष्यको संसार रातकी तरह दीखता है। इसपर यह प्रश्न उठता है कि क्या वह सांसारिक पदार्थोंके सम्पर्कमें आता ही नहीं; अगर नहीं आता तो उसका जीवननिर्वाह कैसे होता है; और अगर आता है तो उसकी स्थिति कैसे रहती है इन बातोंका विवेचन करनेके लिये आगेका श्लोक कहते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।2.69।। ज्ञानी और अज्ञानी की दृष्टियों के बीच के भेद को स्पष्ट करना इस
-श्लोक का प्रयोजन है। शरीर और मन की उपाधियों के माध्यम से अनुभूत जगत्
-अध्यात्म के खुले वातायन से देखे गये हृदय से भिन्न होता है। यहाँ रूपक की
-भाषा में सिद्धांत को इतने पूर्ण रूप से कहा गया है कि अनेक शुष्क तर्क
-करने वाले लोग उसमें निहित काव्य के सौन्दर्य को देख नहीं पाते। काव्य और
-ज्ञान का समन्वय करना आर्य लोगों की विशेषता है और जब दार्शनिक कवि व्यास
-जी पूर्णत्व के आनन्द को व्यक्त करने के लिये अपनी लेखनी और भोजपत्र उठाते
-थे तब वे गीता में कविता से श्रेष्ठ अन्य कोई माध्यम प्रयुक्त नहीं कर सकते
-थे।  
-अज्ञानी पुरुष जगत् को यथार्थ रूप में कभी नहीं देखता वह जगत् को अपने मन
-के रंग में रंगकर देखता है और फिर बाह्य वस्तुओं को ही दोषयुक्त समझता है।
-रंगीन चश्मे द्वारा जगत् को देखने पर वह रंगीन ही दिखाई देगा किन्तु जब
-कांच को हटा देते हैं तब वह जगत् जैसा है वैसा ही प्रतीत होता है।  
-आज जब हम शरीर मन और बुद्धि के माध्यम से जगत् को देखते हैं तब वह
-स्वाभाविक ही परिच्छिन्न और दोषयुक्त अनुभव होता है किन्तु यह सब दोष
-उपाधियों का ही है। स्थितप्रज्ञ पुरुष अपनी ज्ञान की दृष्टि से जब देखता है
-तब उसे पूर्णत्व और आनन्द का ही अनुभव होता है।  
-जब एक विद्युत अभियन्ता (इंजीनियर) किसी महानगर में पहुँचता है जहाँ संध्या
-के समय से ही सभी दिशाओं में विद्युत का प्रकाश जगमगाता है तब वह प्रश्न
-करता है कि यह ए.सी. है या डी. सी. जबकि उसी दृश्य को एक अनपढ़ ग्रामीण
-व्यक्ति आश्चर्य चकित होकर देखते हुए चिल्ला उठता है कि बिना तेल और बत्ती
-के प्रकाश को मैं देख रहा हूँ उस ग्रामीण की दृष्टि से वहां न विद्युत है
-और न ए. सी. डी. सी. की समस्या उस अभियन्ता की दृष्टि ग्रामीण को अज्ञात है
-और वह अभियन्ता भी उस ग्रामीण के आश्चर्य को समझ नहीं पाता।  
-इस श्लोक में यह बताया गया है कि अज्ञानी र्मत्य जीव आत्मस्वरूप के प्रति
-सोया हुआ है जिसके प्रति ज्ञानी पुरुष पूर्णरूप से जागरूक है। जिन सांसारिक
-विषयों के प्रति अज्ञानी लोग सजग होकर व्यवहार करते हैं और दुख भोगते हैं
-स्थितप्रज्ञ पुरुष उसे रात्रि अर्थात् अज्ञान की अवस्था ही समझते हैं।  
-जिसने समस्त कामनाओं का त्याग किया वही ज्ञानी भक्त मोक्ष प्राप्त करता है
-और कामी पुरुष कभी नहीं। इसे एक दृष्टान्त द्वारा भगवान् समझाते हैं
+॥2.69॥ ज्ञानी और अज्ञानी की दृष्टियों के बीच के भेद को स्पष्ट करना इस श्लोक का प्रयोजन है। शरीर और मन की उपाधियों के माध्यम से अनुभूत जगत् अध्यात्म के खुले वातायन से देखे गये हृदय से भिन्न होता है। यहाँ रूपक की भाषा में सिद्धांत को इतने पूर्ण रूप से कहा गया है कि अनेक शुष्क तर्क करने वाले लोग उसमें निहित काव्य के सौन्दर्य को देख नहीं पाते। काव्य और ज्ञान का समन्वय करना आर्य लोगों की विशेषता है और जब दार्शनिक कवि व्यास जी पूर्णत्व के आनन्द को व्यक्त करने के लिये अपनी लेखनी और भोजपत्र उठाते थे तब वे गीता में कविता से श्रेष्ठ अन्य कोई माध्यम प्रयुक्त नहीं कर सकते थे।  
+अज्ञानी पुरुष जगत् को यथार्थ रूप में कभी नहीं देखता वह जगत् को अपने मन के रंग में रंगकर देखता है और फिर बाह्य वस्तुओं को ही दोषयुक्त समझता है। रंगीन चश्मे द्वारा जगत् को देखने पर वह रंगीन ही दिखाई देगा किन्तु जब कांच को हटा देते हैं तब वह जगत् जैसा है वैसा ही प्रतीत होता है।  
+आज जब हम शरीर मन और बुद्धि के माध्यम से जगत् को देखते हैं तब वह स्वाभाविक ही परिच्छिन्न और दोषयुक्त अनुभव होता है किन्तु यह सब दोष उपाधियों का ही है। स्थितप्रज्ञ पुरुष अपनी ज्ञान की दृष्टि से जब देखता है तब उसे पूर्णत्व और आनन्द का ही अनुभव होता है।  
+जब एक विद्युत अभियन्ता (इंजीनियर) किसी महानगर में पहुँचता है जहाँ संध्या के समय से ही सभी दिशाओं में विद्युत का प्रकाश जगमगाता है तब वह प्रश्न करता है कि यह ए.सी. है या डी. सी. जबकि उसी दृश्य को एक अनपढ़ ग्रामीण व्यक्ति आश्चर्य चकित होकर देखते हुए चिल्ला उठता है कि बिना तेल और बत्ती के प्रकाश को मैं देख रहा हूँ उस ग्रामीण की दृष्टि से वहां न विद्युत है और न ए. सी. डी. सी. की समस्या उस अभियन्ता की दृष्टि ग्रामीण को अज्ञात है और वह अभियन्ता भी उस ग्रामीण के आश्चर्य को समझ नहीं पाता।  
+इस श्लोक में यह बताया गया है कि अज्ञानी र्मत्य जीव आत्मस्वरूप के प्रति सोया हुआ है जिसके प्रति ज्ञानी पुरुष पूर्णरूप से जागरूक है। जिन सांसारिक विषयों के प्रति अज्ञानी लोग सजग होकर व्यवहार करते हैं और दुख भोगते हैं स्थितप्रज्ञ पुरुष उसे रात्रि अर्थात् अज्ञान की अवस्था ही समझते हैं।  
+जिसने समस्त कामनाओं का त्याग किया वही ज्ञानी भक्त मोक्ष प्राप्त करता है और कामी पुरुष कभी नहीं। इसे एक दृष्टान्त द्वारा भगवान् समझाते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।2.69।। सब प्रणियों के लिए जो रात्रि है; उसमें संयमी पुरुष जागता है और
-जहाँ सब प्राणी जागते हैं; वह (तत्त्व को) देखने वाले मुनि के लिए रात्रि
-है।।
+॥2.69॥ सब प्रणियों के लिए जो रात्रि है; उसमें संयमी पुरुष जागता है और जहाँ सब प्राणी जागते हैं; वह (तत्त्व को) देखने वाले मुनि के लिए रात्रि है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+सम्पूर्ण प्राणियोंके लिये जो रात्रिके समान है, उस नित्य ज्ञानस्वरूप परमानन्दकी प्राप्तिमें स्थितप्रज्ञ योगी जागता है[१] और जिस नाशवान् सांसारिक सुखकी प्राप्तिमें सब प्राणी जागते हैं, परमात्माके तत्त्वको जाननेवाले मुनिके लिये वह रात्रिके समान है[२]॥६९॥
+
+[१]:जैसे प्रकाशसे पूर्ण दिनको उल्लू अपने नेत्रदोषसे अन्धकारमय देखता है, वैसे ही अनादिसिद्ध अज्ञानके परदेसे अन्तःकरणरूप नेत्रोंकी विवेक-विज्ञानरूप प्रकाशनशक्तिके आवृत रहनेके कारण अविवेकी मनुष्य स्वयंप्रकाश नित्यबोध परमानन्दमय परमात्माको नहीं देख पाते। उस परमात्माकी प्राप्तिरूप सूर्यके प्रकाशित होनेसे जो परम शान्ति और नित्य आनन्दका प्रत्यक्ष अनुभव होता है, वह वास्तवमें दिनकी भाँति प्रकाशमय है, तो भी परमात्माके गुण, प्रभाव, रहस्य और तत्त्वको न जाननेवाले अज्ञानियोंके लिये रात्रिके समान है। उसीमें स्थितप्रज्ञ पुरुषका जो उस सच्चिदानन्दघन परमात्माके स्वरूपको प्रत्यक्ष करके निरन्तर स्थित रहना है, यही उसका उस सम्पूर्ण प्राणियोंकी रात्रिमें जागना है।
+
+[२]:जैसे स्वप्नसे जगे हुए मनुष्यका स्वप्नके जगत्से कुछ भी सम्बन्ध नहीं रहता, वैसे ही परमात्मतत्त्वको जाननेवाले ज्ञानीके अनुभवमें एक सच्चिदानन्दघन परमात्मासे भिन्न किसी भी वस्तुकी सत्ता नहीं रहती। वह ज्ञानी इस दृश्य जगत्के स्थानमें इसके अधिष्ठानरूप परमात्मतत्त्वको ही देखता है, अतएव उसके लिये समस्त सांसारिक भोग और विषयानन्द रात्रिके समान हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥2.69॥ जो सब के लिये रात है उसमें संयमी जागता है, और जिसमे सब जागते हैं उसे मुनि रात की तरह देखता है ॥
 </details>
 </details>
 

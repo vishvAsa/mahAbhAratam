@@ -27,658 +27,535 @@ title_full = "038 (श्रीमद्भगवद्\u200cगीताया�
 श्रीभगवानुवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.1" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/01_shrI_bhagavAnuvAc.md">
 
-_परं भूयः प्रवक्ष्यामि ज्ञानानां ज्ञानमुत्तमम्_ १_।_  
-यज्ज्ञात्वा मुनयः सर्वे परां सिद्धिमितो गताः ॥ १ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.1 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+परं भूयः **प्रवक्ष्यामि**  
+ज्ञानानां **ज्ञानम्** उत्तमम्।  
+यज् ज्ञात्वा मुनयः सर्वे  
+परां सिद्धिमितो गताः॥14.1॥
+
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"The Holy One said, 'I will again declare (to thee) that supernal science of sciences, that excellent science, knowing which all the munis have attained to the highest perfection from (the fetters of) this body.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-_परं भूयः प्रवक्ष्यामि ज्ञानानां ज्ञानमुत्तमम्_ १_।_  
-यज्ज्ञात्वा मुनयः सर्वे परां सिद्धिमितो गताः ॥ १ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_श्रीभगवान् बोले—_ ज्ञानोंमें भी अति उत्तम उस परम ज्ञानको मैं फिर कहूँगा, जिसको जानकर सब मुनिजन इस संसारसे मुक्त होकर परम सिद्धिको प्राप्त हो गये हैं[२]॥१॥
-
-[२]:यहाँ ‘मुनिजन’ शब्दसे ज्ञानयोगके साधनद्वारा परम गतिको प्राप्त ज्ञानियोंको समझना चाहिये; तथा जिसको ‘परब्रह्मकी प्राप्ति’ कहते हैं, जिसका वर्णन ‘परम शान्ति’, ‘आत्यन्तिक सुख’ और ‘अपुनरावृत्ति’ आदि अनेक नामोंसे किया गया है, जहाँ जाकर फिर कोई वापस नहीं लौटता—यहाँ मुनिजनोंद्वारा प्राप्त की जानेवाली ‘परम सिद्धि’ भी वही है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-पूर्वाध्यायान्ते भूतप्रकृतिमोक्षं च ये विदुस्ते परं यान्तीत्युक्तं, तत्र का वा भूतप्रकृतिः किमाश्रयेण तस्या भूतजनकत्वं कथं वा बन्धकत्वं कथं च ततो मोक्षः किञ्च मुक्तानां लक्षणमित्येतदर्थजातं विवरीतुं चतुर्दशोऽध्याय आरभ्यते। तत्र रुच्युत्पादनार्थं परं ज्ञानं स्तुवन् श्रीभगवानुवाच -- परमिति। परं सर्वोत्कृष्टं ब्रह्मविषयत्वात् ज्ञानं भूयः पुनः असकृदुक्तमपि प्रवक्ष्यामि। किं तत्स्वरूपम् आह। ज्ञानानाममानित्वादीनां यज्ञादीनां ज्ञानसाधनानां मध्ये यदुत्तमं मोक्षफलत्वादन्तरङ्गं तदेव तत्। अहं घटं जानामीत्यत्राहमर्थस्य घटाकारवृत्तेर्घटस्य च ज्ञानमस्तीति विषयभेदात् ज्ञानत्रयमस्ति। तत्राद्यद्वयं नान्तरीयकं, यच्च उत्तमं चरमं घटप्रकाशफलरूपं ज्ञानं तदेव परं ब्रह्मेत्यर्थः। यथोक्तं वार्तिककारैः “परागर्थप्रमेयेषु या फलत्वेन सम्मता। संवित्सैवेह ज्ञेयोऽर्थो वेदान्तोक्तिप्रमाणतः” इति। यत् ज्ञानं ज्ञात्वा वेदान्तवाक्यजन्यया धीवृत्त्या अपरोक्षीकृत्य परां सिद्धिं मोक्षमितः संसारात्संसारं विहाय गताः प्राप्ताः ॥१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः_ ३_।_  
-सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥ २ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/01_shrI_bhagavAnuvAc/)
 
-_इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः_ ३_।_  
-सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥ २ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/01_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/01_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/01_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/01_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.2" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/02_ida~n_jnAnamupAsh.md">
 
-इस ज्ञानको आश्रय करके[४] अर्थात् धारण करके मेरे स्वरूपको प्राप्त हुए पुरुष सृष्टिके आदिमें पुनः उत्पन्न नहीं होते और प्रलयकालमें भी व्याकुल नहीं होते[५]॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.2 …{Loading}…</h2></summary>
 
-[४]:इस प्रकरणमें वर्णित ज्ञानके अनुसार प्रकृति और पुरुषके स्वरूपको समझकर गुणोंके सहित प्रकृतिसे सर्वथा अतीत हो जाना और निर्गुण-निराकार सच्चिदानन्दघन परमात्माके स्वरूपमें अभिन्नभावसे स्थित रहना ही इस ज्ञानका आश्रय लेना है।
+इदं **ज्ञानम् उपाश्रित्य**  
+मम साधर्म्यम् आगताः।  
+**सर्गेऽपि नोपजायन्ते**  
+**प्रलये न व्यथन्ति** च॥14.2॥
 
-[५]:इससे भगवान्‌ने यह दिखलाया है कि इन अध्यायोंमें बतलाये हुए ज्ञानका आश्रय लेकर तदनुसार साधन करके जो पुरुष परब्रह्म परमात्माके स्वरूपको अभेदभावसे प्राप्त हो चुके हैं, वे मुक्त पुरुष न तो महासर्गके आदिमें पुनः उत्पन्न होते हैं और न प्रलयकालमें पीड़ित ही होते हैं। वस्तुतः सृष्टिके सर्ग और प्रलयसे उनका कोई सम्बन्ध ही नहीं रह जाता।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-इदं ज्ञानं विषयविषयिरूपविकल्पविनिर्मुक्तम् उपाश्रित्य मम ईश्वरस्य साधर्म्यं सर्वात्मत्वं सर्वनियन्तृत्वं सर्वभावाधिष्ठातृत्वमित्यादिधर्मसाम्यं साधर्म्यमागताः। तथा च श्रुतयः “य एवं वेदाहं ब्रह्मास्मीति स इदं सर्वं भवति।”, “सर्वस्य वशी सर्वस्येशानः सर्वस्याधिपतिः”, “स न साधुना कर्मणा भूयान्नो एवासाधुना कनीयान्” इति ज्ञानफलम् ईश्वरसाधर्म्यप्राप्तिमाहुः। किञ्च भुशुण्डीप्रभृतयो ज्ञानबलादेव सर्गेऽपि न जायन्ते? प्रलयकाले च तत्तद्भूतभावं गच्छन्तो न प्रलयाग्न्यादिभिर्व्यथन्ते व्यथां प्राप्नुवन्ति। इदं श्लोकद्वयं भाष्ये वक्ष्यमाणज्ञानस्तुत्यर्थत्वेनैव व्याख्यातम्। तज्ज्ञानमुपाश्रित्य ज्ञानसाधनमनुष्ठायेति पदार्थः। शेषं स्पष्टम् ॥२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-मम योनिर्महद् ब्रह्म तस्मिन् गर्भं दधाम्यहम्।  
-सम्भवः सर्वभूतानां ततो भवति भारत ॥ ३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/02_ida~n_jnAnamupAsh/)
 
-Resorting to this science, and attaining to my nature, they are not reborn even on (the occasion of) a (new) creation and are not disturbed at the universal dissolution. The mighty Brahma is a womb for me. Therein I place the (living) germ. Thence, O Bharata, the birth of all beings taketh place.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/02_ida~n_jnAnamupAsh.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/02_ida~n_jnAnamupAsh.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/02_ida~n_jnAnamupAsh.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/02_ida~n_jnAnamupAsh.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.3" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/03_mama_yonirmahadbr.md">
 
-मम योनिर्महद् ब्रह्म तस्मिन् गर्भं दधाम्यहम्।  
-सम्भवः सर्वभूतानां ततो भवति भारत ॥ ३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.3 …{Loading}…</h2></summary>
+
+मम +++(प्रजाजननाय)+++ **योनिर्** महद् **ब्रह्म**  
+तस्मिन् **गर्भं दधाम्य् अहम्** +++(वासुदेवः)+++।  
+संभवः सर्व-भूतानां  
+ततो भवति भारत॥14.3॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! मेरी महत्-ब्रह्मरूप मूल प्रकृति सम्पूर्ण भूतोंकी योनि है अर्थात् गर्भाधानका स्थान है[६] और मैं उस योनिमें चेतनसमुदायरूप गर्भको स्थापन करता हूँ[७]। उस जड-चेतनके संयोगसे सब भूतोंकी उत्पत्ति होती है[८]॥
-
-[६]:समस्त जगत्‌की कारणरूपा जो मूल प्रकृति है, जिसे ‘अव्यक्त’ और ‘प्रधान’ भी कहते हैं; उस प्रकृतिका वाचक ‘महत्’ विशेषणके सहित ‘ब्रह्म’ शब्द है। यहाँ उसे ‘योनि’ नाम देकर भगवान्‌ने यह भाव दिखलाया है कि समस्त प्राणियोंके विभिन्न शरीरोंका यही उपादान-कारण है और यही गर्भाधानका आधार है।
-
-[७]:महाप्रलयके समय अपने-अपने संस्कारोंके सहित परमेश्वरमें स्थित जीवसमुदायका जो महासर्गके आदिमें प्रकृतिके साथ विशेष सम्बन्ध कर देना है, वही उस चेतनसमुदायरूप गर्भको प्रकृतिरूप योनिमें स्थापन करना है।
-
-[८]:उपर्युक्त जड-चेतनके संयोगसे जो भिन्न-भिन्न आकृतियोंमें सब प्राणियोंका सूक्ष्मरूपसे प्रकट होना है, वही उनकी उत्पत्ति है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अथेदानीं का वा भूतप्रकृतिः किमाश्रयेण तस्या भूतजनकत्वं तदाह -- ममेति। मम शुद्धचिन्मात्रस्य योनिः प्रवेशस्थानम्। महद्ब्रह्म महत्तत्त्वस्य प्रथमकार्यस्य ब्रह्म बृंहकं कारणमव्यक्ताव्याकृतापरपर्यायं त्रिगुणात्मकमायाख्यं तस्मिन् गर्भं स्वप्रतिबिम्बरूपं दधाम्यर्पयामि अहं चिदात्मा। ततो मत्प्रतिबिम्बगर्भिता या माया ततः सर्वेषां भूतानां भवनधर्माणां महदादीनां हिरण्यगर्भादीनां च सम्भव उत्पत्तिर्भवति हे भारत ! एतेन चित्प्रतिबिम्बसापेक्षत्वोपपादनेन प्रकृतेः साङ्ख्याभिमतं स्वातन्त्र्यं निरस्तम् ॥३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्वयोनिषु कौन्तेय मूर्तयः सम्भवन्ति याः।  
-तासां ब्रह्म महद्योनिरहं बीजप्रदः पिता ॥ ४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/03_mama_yonirmahadbr/)
 
-सर्वयोनिषु कौन्तेय मूर्तयः सम्भवन्ति याः।  
-तासां ब्रह्म महद्योनिरहं बीजप्रदः पिता ॥ ४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/03_mama_yonirmahadbr.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/03_mama_yonirmahadbr.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/03_mama_yonirmahadbr.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/03_mama_yonirmahadbr.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.4" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/04_sarvayoniShu_kaun.md">
 
-हे अर्जुन! नाना प्रकारकी सब योनियोंमें जितनी मूर्तियाँ अर्थात् शरीरधारी प्राणी उत्पन्न होते हैं,[१] प्रकृति तो उन सबकी गर्भ धारण करनेवाली माता है और मैं बीजको स्थापन करनेवाला पिता हूँ[२]॥४॥  
-सम्बन्ध—जीवोंके नाना प्रकारकी योनियोंमें जन्म लेनेकी बात तो चौथे श्लोकतक कही गयी, किंतु वहाँ गुणोंकी कोई बात नहीं आयी। इसलिये अब वे गुण क्या हैं? उनका संग क्या है? किस गुणके संगसे अच्छी योनिमें और किस गुणके संगसे बुरी योनिमें जन्म होता है?—इन सब बातोंको स्पष्ट करनेके लिये इस प्रकरणका आरम्भ करते हुए भगवान् अब पहले उन तीनों गुणोंकी प्रकृतिसे उत्पत्ति और उनके विभिन्न नाम बतलाकर फिर उनके स्वरूप और उनके द्वारा जीवात्माके बन्धन-प्रकारका क्रमशः पृथक्-पृथक् वर्णन करते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.4 …{Loading}…</h2></summary>
 
-[१]:यहाँ ‘मूर्ति’ शब्द देव, मनुष्य, राक्षस, पशु और पक्षी आदि नाना प्रकारके भिन्न-भिन्न वर्ण और आकृतिवाले शरीरोंसे युक्त समस्त प्राणियोंका वाचक है। उन प्राणियोंका स्थूलरूपसे जन्म ग्रहण करना ही उनका उत्पन्न होना है।
+सर्व-योनिषु कौन्तेय  
+मूर्तयः सम्भवन्ति याः।  
+तासां **ब्रह्म महद्-योनिर्**  
+**अहं बीज-प्रदः** पिता॥14.4॥+++(5)+++
 
-[२]:इससे भगवान्‌ने यह दिखलाया है कि उन सब मूर्तियोंके जो सूक्ष्म-स्थूल शरीर हैं, वे सब प्रकृतिके अंशसे बने हुए हैं और उन सबमें जो चेतन आत्मा है, वह मेरा अंश है। उन दोनोंके सम्बन्धसे समस्त मूर्तियाँ अर्थात् शरीरधारी प्राणी प्रकट होते हैं, अतएव प्रकृति उनकी माता है और मैं पिता हूँ।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-किञ्च सर्वेषु भूतेषु योनिषु उपादानभूतेषु पृथिव्यामोषधय इव या मूर्तयः शरीराणि सुरनरतिर्यक्स्थावरात्मकानि चतुर्विधानि सम्भवन्ति तासां मूर्तीनां ब्रह्ममहत्पूर्वोक्तं महतो ब्रह्म ब्रह्ममहत्। राजदन्तादित्वादुपसर्जनस्य परनिपातः। मायैव योनिरित्यर्थः। अहं तु तासां बीजप्रदः पिता तास्वपि स्वप्रतिबिम्बस्यार्पयिता। यथा पुरुषो भार्यायामनुशयिसम्पृक्तं रेतो निषिञ्चति ततो भार्यातः पिण्डोत्पत्तिः रेतोंशतस्तत्र चैतन्योत्पत्तिरिति चैतन्यविशिष्टस्य पिण्डस्य पिताऽहं माता च मायेत्यर्थः ॥४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः।  
-निबध्नन्ति महाबाहो देहे देहिनमव्ययम् ॥ ५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/04_sarvayoniShu_kaun/)
 
-Whatever (bodily) forms, O son of Kunti, are born in all wombs, of them Brahma is the mighty womb, (and) I the seed-imparting Sire.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/04_sarvayoniShu_kaun.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/04_sarvayoniShu_kaun.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/04_sarvayoniShu_kaun.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/04_sarvayoniShu_kaun.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.5" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/05_sattvaM_rajastama.md">
 
-सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः।  
-निबध्नन्ति महाबाहो देहे देहिनमव्ययम् ॥ ५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.5 …{Loading}…</h2></summary>
+
+सत्त्वं रजस् तम इति  
+**गुणाः** प्रकृति-संभवाः।  
+**निबध्नन्ति** महाबाहो  
+देहे देहिनम् अव्ययम् +++(पुरुषम्)+++॥14.5॥ +++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! सत्त्वगुण, रजोगुण और तमोगुण—ये प्रकृतिसे उत्पन्न तीनों गुण[३] अविनाशी जीवात्माको शरीरमें बाँधते हैं[४]॥५॥
-
-[३]:अभिप्राय यह है कि गुण तीन हैं; सत्त्व, रज और तम उनके नाम हैं और तीनों परस्पर भिन्न हैं। ये तीनों गुण प्रकृतिके कार्य हैं एवं समस्त जड पदार्थ इन्हीं तीनोंका विस्तार है।
-
-[४]:जिसका शरीरमें अभिमान है, उसीपर इन गुणोंका प्रभाव पड़ता है और वास्तवमें स्वरूपसे वह सब प्रकारके विकारोंसे रहित और अविनाशी है, अतएव उसका बन्धन हो ही नहीं सकता। अनादिसिद्ध अज्ञानके कारण उसने बन्धन मान रखा है। इन तीनों गुणोंका जो अपने अनुरूप भोगोंमें और शरीरोंमें इसका ममत्व, आसक्ति और अभिमान उत्पन्न कर देना है—यही उन तीनों गुणोंका उसको शरीरमें बाँध देना है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवम् ईश्वराश्रयेण प्रकृतिर्भूतानि सृजतीत्युक्तम् । इदानीं सा कथम्भूता निबध्नातीति तदुच्यते -- सत्त्वमिति। प्रकृतिः सत्त्वरजस्तमसां साम्यावस्था। ततः सकाशात्परस्पराङ्गाङ्गिभावेन वैषम्येण उद्रिच्यमानाः प्रकृतिसम्भवा इत्युच्यन्ते, न तु प्रकृतितो वैशेषिकाणामिव द्रव्याद्गुणा अन्ये एते हे महाबाहो ! देहे अव्ययमविकारिणमपि देहिनं स्थूणायां वत्समिव रशनाभूता गुणा निबध्नन्ति ॥५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तत्र सत्त्वं निर्मलत्वात् प्रकाशकमनामयम्।  
-सुखसङ्गेन बध्नाति ज्ञानसङ्गेन चानघ ॥ ६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/05_sattvaM_rajastama/)
 
-Goodness, passion, darkness, these qualities, born of nature, bind down, O thou of mighty arms, the eternal embodied [soul] in the body. Amongst these, Goodness, from its unsullied nature, being enlightening and free from misery, bindeth (the soul), O sinless one, with the attainment of happiness and of knowledge.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/05_sattvaM_rajastama.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/05_sattvaM_rajastama.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/05_sattvaM_rajastama.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/05_sattvaM_rajastama.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.6" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/06_tatra_sattvam.md">
 
-तत्र सत्त्वं निर्मलत्वात् प्रकाशकमनामयम्।  
-सुखसङ्गेन बध्नाति ज्ञानसङ्गेन चानघ ॥ ६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.6 …{Loading}…</h2></summary>
+
+तत्र +++(गुणेषु)+++ **सत्त्वं** निर्मलत्वात्  
+**प्रकाशकम्** अनामयम्।  
+सुख-सङ्गेन बध्नाति  
+**ज्ञान-सङ्गेन** चानघ॥14.6॥ +++(5)+++
+
+### टिप्पनी
+ज्ञानसङ्ग इत्य् उक्तम्। यत्र चिन्तनशीलता - चौर्यादाव् अपि - तत्र सत्त्वगुणो लक्षणीयः।
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे निष्पाप! उन तीनों गुणोंमें सत्त्वगुण तो निर्मल होनेके कारण प्रकाश करनेवाला और विकाररहित है[५], वह सुखके सम्बन्धसे और ज्ञानके सम्बन्धसे अर्थात् उसके अभिमानसे बाँधता है[६]॥६॥
-
-[५]:सत्त्वगुणका स्वरूप सर्वथा निर्मल है, उसमें किसी भी प्रकारका कोई दोष नहीं है; इसी कारण वह प्रकाशक और अनामय है। उससे अन्तःकरण और इन्द्रियोंमें प्रकाशकी वृद्धि होती है; एवं दुःख, विक्षेप, दुर्गुण और दुराचारोंका नाश होकर शान्तिकी प्राप्ति होती है।
-
-[६]:‘सुख’ शब्द यहाँ गीताके अठारहवें अध्यायके छत्तीसवें और सैंतीसवें श्लोकोंमें जिसकेन लक्षण बतलाये गये हैं, उस ‘सात्त्विक सुख’ का वाचक है। उस सुखकी प्राप्तिके समय जो ‘मैं सुखी हूँ’ इस प्रकार अभिमान हो जाता है तथा ‘ज्ञान’ बोधशक्तिका नाम है; उसके प्रकट होनेपर जो उसमें ‘मैं ज्ञानी हूँ’, ऐसा अभिमान हो जाता है; वह उसे गुणातीत अवस्थासे वंचित रख देता है, अतः यही सत्त्वगुणका जीवात्माको सुख और ज्ञानके संगसे बाँधना है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-तत्र कः केन सङ्गेन बध्नातीत्युच्यते -- तत्रेति। तत्र तेषु गुणेषु सत्त्वं निर्मलत्वाद्दुःखमोहाख्यमलराहित्यात् प्रकाशकम् आलोकवत्सर्वार्थावद्योतकम्, यतोऽनामयं रजस्तमोभ्यामनभिभूतम्। तत्सुखसङ्गेन ज्ञानसङ्गेन च नरम् अविद्यया तिरोहितस्वरूपज्ञानानन्दम् अहं सुखी अहं ज्ञानीत्यभिमानेन अन्तःकरणवृत्तिधर्मयोः सुखज्ञानयोरात्मनि आरोपेण बध्नाति। हे अनघ अव्यसनिन् ॥६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-रजो रागात्मकं विद्धि तृष्णासङ्ग-समुद्भवम्।  
-तन्निबध्नाति कौन्तेय कर्मसङ्गेन देहिनम् ॥ ७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/06_tatra_sattvam/)
 
-Know that passion, having desire for its essence, is born of thirst and attachment. That, O son of Kunti, bindeth the embodied (soul) by the attachment of work. Darkness, however, know, is born of ignorance, (and) bewilders all embodied [soul].
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/06_tatra_sattvam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/06_tatra_sattvam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/06_tatra_sattvam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/06_tatra_sattvam.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.7" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/07_rajo_rAgAtmakam.md">
 
-रजो रागात्मकं विद्धि तृष्णासङ्गसमुद्भवम्।  
-तन्निबध्नाति कौन्तेय कर्मसङ्गेन देहिनम् ॥ ७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.7 …{Loading}…</h2></summary>
+
+**रजो रागात्मकं** विद्धि  
+तृष्णा-सङ्ग-समुद्भवम्।  
+तन् **निबध्नाति** कौन्तेय  
+**कर्म-सङ्गेन** देहिनम्॥14.7॥ +++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! रागरूप रजोगुणको कामना और आसक्तिसे उत्पन्न जान[७]। वह इस जीवात्माको कर्मोंके और उनके फलके सम्बन्धसे बाँधता है[८]॥७॥
-
-[७]:कामना और आसक्तिसे रजोगुण बढ़ता है तथा रजोगुणसे कामना और आसक्ति बढ़ती है। इनका परस्पर बीज और वृक्षकी भाँति अन्योन्याश्रय सम्बन्ध है। इनमें रजोगुण बीजस्थानीय और कामना, आसक्ति आदि वृक्षस्थानीय हैं। बीज वृक्षसे ही उत्पन्न होता है, तथापि वृक्षका कारण भी बीज ही है। इसी बातको स्पष्ट करनेके लिये कहीं रजोगुणसे कामनादिकी उत्पत्ति और कहीं कामनादिसे रजोगुणकी उत्पत्ति बतलायी गयी है।
-
-[८]:‘इन सब कर्मोंको मैं करता हूँ’ कर्मोंमें कर्तापनके इस अभिमानपूर्वक ‘मुझे इसका अमुक फल मिलेगा’ ऐसा मानकर कर्मोंके और उनके फलोंके साथ अपना सम्बन्ध स्थापित कर लेनेका नाम ‘कर्मसंग’ है; इसके द्वारा रजोगुणका जो इस जीवात्माको जन्म-मृत्युरूप संसारमें फँसाये रखना है, वही उसका कर्मसंगके द्वारा जीवात्माको बाँधना है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-रजोगुणो रागो रञ्जना तदात्मकं विद्धि। तृष्णा प्राप्यमाणेष्वप्यर्थेष्वतृप्तिः। सङ्गः प्राप्ते विषये मनसः प्रीतिलक्षणः संश्लेषस्तयोः समुद्भवं निदानभूतं तद्रजो हे कौन्तेय? कर्मसङ्गेन दृष्टादृष्टार्थेषु कर्मसु सङ्गस्तत्परता तेन निबध्नाति देहिनं देहाभिमानिनम् ॥७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तमस्त्वज्ञानजं विद्धि मोहनं सर्वदेहिनाम्।  
-प्रमादालस्य निद्राभिस् तन्निबध्नाति भारत ॥ ८ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/07_rajo_rAgAtmakam/)
 
-That bindeth, O Bharata, by error, indolence, and sleep.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/07_rajo_rAgAtmakam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/07_rajo_rAgAtmakam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/07_rajo_rAgAtmakam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/07_rajo_rAgAtmakam.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.8" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/08_tamastvajnAnajaM_.md">
 
-तमस्त्वज्ञानजं विद्धि मोहनं सर्वदेहिनाम्।  
-प्रमादालस्यनिद्राभिस्तन्निबध्नाति भारत ॥ ८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.8 …{Loading}…</h2></summary>
+
+**तमस्** त्व् **अज्ञानजं** विद्धि  
+मोहनं सर्व-देहिनाम्।  
+**प्रमादालस्य-निद्राभिस्**  
+तन् **निबध्नाति** भारत॥14.8॥ +++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! सब देहाभिमानियोंको मोहित करनेवाले[१] तमोगुणको तो अज्ञानसे उत्पन्न जान[२]। वह इस जीवात्माको प्रमाद, आलस्य और निद्राके द्वारा बाँधता है[३]॥८॥  
-सम्बन्ध—इस प्रकार सत्त्व, रज और तम—इन तीनों गुणोंका स्वरूप और उनके द्वारा जीवात्माके बाँधे जानेका प्रकार बतलाकर अब उन तीनों गुणोंका स्वाभाविक व्यापार बतलाते हैं—
-
-[१]:अन्तःकरण और इन्द्रियोंमें ज्ञानशक्तिका अभाव करके उनमें मोह उत्पन्न कर देना ही तमोगुणका सब देहाभिमानियोंको मोहित करना है।
-
-[२]:इस अध्यायके सत्रहवें श्लोकमें तो अज्ञानकी उत्पत्ति तमोगुणसे बतलायी है और यहाँ तमोगुणको अज्ञानसे उत्पन्न बतलाया गया—इसका अभिप्राय यह है कि तमोगुणसे अज्ञान बढ़ता है और अज्ञानसे तमोगुण बढ़ता है। इन दोनोंमें भी बीज और वृक्षकी भाँति अन्योन्याश्रय सम्बन्ध है, अज्ञान बीजस्थानीय है और तमोगुण वृक्षस्थानीय है।
-
-[३]:अन्तःकरण और इन्द्रियोंकी व्यर्थ चेष्टाका एवं शास्त्रविहित कर्तव्यपालनमें अवहेलनाका नाम ‘प्रमाद’ है। कर्तव्यकर्मोंमें अप्रवृत्तिरूप निरुद्यमताका नाम ‘आलस्य’ है। तन्द्रा, स्वप्न और सुषुप्ति—इन सबका नाम ‘निद्रा’ है। इन सबके द्वारा जो तमोगुणका इस जीवात्माको मुक्तिके साधनसे वंचित रखकर जन्म-मृत्युरूप संसारमें फँसाये रखना है—यही उसका प्रमाद, आलस्य और निद्राके द्वारा जीवात्माको बाँधना है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-तमोगुणस्तु पूर्वाभ्यां विलक्षणः। अज्ञानं मायाया आवरणशक्तिस्तत उद्भूतम् अज्ञानजं विद्धि। अतः सर्वेषां देहिनां मोहनं भ्रान्तिहेतुः। प्रमादोऽनवहितत्वं स च सत्त्वकार्यप्रकाशविरोधी। आलस्यं जडता तच्च रजःकार्यप्रवृत्तिविरोधि। उभयकार्यनिरोधिनी तमोगुणालम्बना वृत्तिर्निद्रा ताभिस्तत्तमो नितरां बध्नाति। हे भारत ! देहिनमित्यनुवर्तते ॥८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सत्त्वं सुखे संजयति रजः कर्मणि भारत।  
-ज्ञानमावृत्य तु तमः प्रमादे संजयत्युत ॥ ९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/08_tamastvajnAnajaM_/)
 
-Goodness uniteth (the soul) with pleasure; Passion, O Bharata, uniteth with work; but darkness, veiling knowledge, uniteth with error.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/08_tamastvajnAnajaM_.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/08_tamastvajnAnajaM_.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/08_tamastvajnAnajaM_.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/08_tamastvajnAnajaM_.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.9" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe.md">
 
-सत्त्वं सुखे संजयति रजः कर्मणि भारत।  
-ज्ञानमावृत्य तु तमः प्रमादे संजयत्युत ॥ ९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.9 …{Loading}…</h2></summary>
+
+**सत्त्वं सुखे** सञ्जयति  
+**रजः कर्मणि** भारत।  
+ज्ञानम् आवृत्य तु **तमः**  
+**प्रमादे** सञ्जयत्य् उत॥14.9॥ +++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! सत्त्वगुण सुखमें लगाता है[४] और रजोगुण कर्ममें[५] तथा तमोगुण तो ज्ञानको ढककर प्रमादमें भी लगाता है[६]॥९॥  
-सम्बन्ध—सत्त्व आदि तीनों गुण जिस समय अपने-अपने कार्यमें जीवको नियुक्त करते हैं, उस समय वे ऐसा करनेमें किस प्रकार समर्थ होते हैं—यह बात अगले श्लोकमें बतलाते हैं—
-
-[४]:‘सुख’ शब्द यहाँ सात्त्विक सुखका वाचक है (गीता १८।३६, ३७) और सत्त्वगुणका जो इस मनुष्यको सांसारिक भोगों और चेष्टाओंसे तथा प्रमाद, आलस्य और निद्रासे हटाकर आत्मचिन्तन आदिके द्वारा सात्त्विक सुखसे संयुक्त कर देना है—यही उसको सुखमें लगाना है।
-
-[५]:‘कर्म’ शब्द यहाँ (इस लोक और परलोकके भोगरूप फल देनेवाले) शास्त्रविहित सकामकर्मोंका वाचक है। नाना प्रकारके भोगोंकी इच्छा उत्पन्न करके उनकी प्राप्तिके लिये उन कर्मोंमें मनुष्यको प्रवृत्त कर देना ही रजोगुणका मनुष्यको उन कर्मोंमें लगाना है।
-
-[६]:जब तमोगुण बढ़ता है, तब वह कभी तो मनुष्यकी कर्तव्य-अकर्तव्यका निर्णय करनेवाली विवेकशक्तिको नष्ट कर देता है और कभी अन्तःकरण और इन्द्रियोंकी चेतनाको नष्ट करके निद्राकी वृत्ति उत्पन्न कर देता है—यही उसका मनुष्यके ज्ञानको आच्छादित करना है और कर्तव्यपालनमें अवहेलना कराके व्यर्थ चेष्टाओंमें नियुक्त कर देना ‘प्रमाद’ में लगाना है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सत्त्वमुत्कृष्टं सत् सुखे दुःखकारणमभिभूय सञ्जयति संश्लेषं जनयति। एवमुत्तरत्रापि। ज्ञानं प्रकाशम् आवृत्त्य प्रमादे अवश्यकर्तव्यस्याकरणे ॥९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-रजस्तमश्चाभिभूय सत्त्वं भवति भारत।  
-रजः सत्त्वं तमश्चैव तमः सत्त्वं रजस्तथा ॥ १० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe/)
 
-Passion and darkness, being repressed, Goodness remaineth, O Bharata. Passion and goodness (being repressed), darkness (remaineth); (and) darkness and goodness (being repressed), passion (remaineth). When in this body, in all its gates, the light of knowledge is produced, then should one know that goodness hath been developed there. Avarice, activity, performance of works, want of tranquillity, desire,--these, O bull of Bharata's race, are born when passion is developed.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.10" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/10_rajastamashchAbhi.md">
 
-रजस्तमश्चाभिभूय सत्त्वं भवति भारत।  
-रजः सत्त्वं तमश्चैव तमः सत्त्वं रजस्तथा ॥ १० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.10 …{Loading}…</h2></summary>
+
+रजस् तमश् **चाभिभूय**  
+**सत्त्वं** **भवति** भारत +++(क्वचित्)+++।  
+**रजः** सत्त्वं तमश् चैव +++(क्वचित्)+++  
+**तमः** सत्त्वं रजस् तथा +++(क्वचित्)+++॥14.10॥
+
+### टिप्पनी
+चौर्येऽपि सत्त्वगुणो वर्तते - चिन्तनं यतो ऽपेक्षितम्। चौर्यादौ रजोधीनः सत्त्वगुणः। धर्मिष्ठेषु सक्रियेषु तु सत्त्वाधीनो रजोगुणः।
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! रजोगुण और तमोगुणको दबाकर सत्त्वगुण[७], सत्त्वगुण और तमोगुणको दबाकर रजोगुण,[८]—वैसे ही सत्त्वगुण और रजोगुणको दबाकर तमोगुण[९] होता है अर्थात् बढ़ता है[१]॥१०॥  
-सम्बन्ध—इस प्रकार अन्य दो गुणोंको दबाकर प्रत्येक गुणके बढ़नेकी बात कही गयी। अब प्रत्येक गुणकी वृद्धिके लक्षण जाननेकी इच्छा होनेपर क्रमशः सत्त्वगुण, रजोगुण और तमोगुणकी वृद्धिके लक्षण बतलाये जाते हैं—
-
-[१]:गुणोंकी वृद्धिमें निम्नलिखित दस हेतु श्रीमद्भागवतमें बतलाये हैं—'''आगमोऽपः प्रजा देशः कालः कर्म च जन्म च। ध्यानं मन्त्रोऽथ संस्कारो दशैते गुणहेतवः॥'''[[(११।१३।४)]]‘शास्त्र, जल, संतान, देश, काल, कर्म, जन्म, चिन्तन, मन्त्र और संस्कार—ये दस गुणोंके हेतु हैं अर्थात् गुणोंको बढ़ानेवाले हैं। अभिप्राय यह है कि उपर्युक्त पदार्थ जिस गुणसे युक्त होते हैं, उनका संग उसी गुणको बढ़ा देता है।’
-
-[७]:रजोगुणके कार्य लोभ, प्रवृत्ति और भोगवासनादि तथा तमोगुणके कार्य निद्रा, आलस्य और प्रमाद आदिको दबाकर जो सत्त्वगुणका ज्ञान, प्रकाश और सुख आदिको उत्पन्न कर देना है, यही रजोगुण और तमोगुणको दबाकर सत्त्वगुणका बढ़ जाना है।
-
-[८]:जिस समय सत्त्वगुण और तमोगुणकी प्रवृत्तिको रोककर रजोगुण अपना कार्य आरम्भ करता है, उस समय शरीर, इन्द्रिय और अन्तःकरणमें चंचलता, अशान्ति, लोभ, भोगवासना और नाना प्रकारके कर्मोंमें प्रवृत्त होनेकी उत्कट इच्छा उत्पन्न हो जाती है—यही सत्त्वगुण और तमोगुणको दबाकर रजोगुणका बढ़ जाना है।
-
-[९]:जिस समय सत्त्वगुण और रजोगुणकी प्रवृत्तिको रोककर तमोगुण अपना कार्य आरम्भ करता है, उस समय शरीर, इन्द्रियाँ और अन्तःकरणमें मोह आदि बढ़ जाते हैं और प्रमादमें प्रवृत्ति हो जाती है, वृत्तियाँ विवेकशून्य हो जाती हैं—यही सत्त्वगुण और रजोगुणको दबाकर तमोगुणका बढ़ना है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सत्त्वादयः कदा स्वस्वकार्ये प्रभवन्तीत्याशङ्क्येतरेतरयोरभिभवे सतीत्याह -- रज इति। रजस्तमसी अभिभूय सत्त्वं भवति वर्धते। एवं रजोपि सत्वतमसी अभिभूय भवति। तथा तमोऽपि सत्त्वरजसी अभिभूय भवतीत्यर्थः ॥१०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्वद्वारेषु देहेऽस्मिन् प्रकाश उपजायते।  
-ज्ञानं यदा तदा विद्याद् विवृद्धं सत्त्वमित्युत ॥ ११ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/10_rajastamashchAbhi/)
 
-सर्वद्वारेषु देहेऽस्मिन् प्रकाश उपजायते।  
-ज्ञानं यदा तदा विद्याद् विवृद्धं सत्त्वमित्युत ॥ ११ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/10_rajastamashchAbhi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/10_rajastamashchAbhi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/10_rajastamashchAbhi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/10_rajastamashchAbhi.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.11" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/11_sarvadvAreShu.md">
 
-जिस समय इस देहमें[२] तथा अन्तःकरण और इन्द्रियोंमें चेतनता और विवेकशक्ति उत्पन्न होती है, उस समय ऐसा जानना चाहिये कि सत्त्वगुण बढ़ा है[३]॥११॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.11 …{Loading}…</h2></summary>
 
-[२]:अभिप्राय यह है कि सत्त्वगुणकी वृद्धिका अवसर मनुष्य-शरीरमें ही मिल सकता है और इसी शरीरमें सत्त्वगुणकी सहायता पाकर मनुष्य मुक्तिलाभ कर सकता है, दूसरी योनियोंमें ऐसा अधिकार नहीं है।
+सर्व-द्वारेषु देहे ऽस्मिन्  
++++(वस्तु-यथात्म्य-)+++**प्रकाश उपजायते**।  
+**ज्ञानं** यदा तदा विद्याद्  
+**विवृद्धं सत्त्वम्** इत्य् उत॥14.11॥ +++(5)+++
 
-[३]:शरीरमें चेतनता, हलकापन तथा इन्द्रिय और अन्तःकरणमें निर्मलता और चेतनाकी अधिकता हो जाना ही ‘प्रकाश’ का उत्पन्न होना है एवं सत्य-असत्य तथा कर्तव्य-अकर्तव्यका निर्णय करनेवाली विवेकशक्तिका जाग्रत् हो जाना ‘ज्ञान’ का उत्पन्न होना है। जिस समय प्रकाश और ज्ञान—इन दोनोंका प्रादुर्भाव होता है, उस समय अपने-आप ही संसारमें वैराग्य होकर मनमें उपरति और सुख-शान्तिकी बाढ़-सी आ जाती है तथा राग-द्वेष, दुःख-शोक, चिन्ता, भय, चंचलता, निद्रा, आलस्य और प्रमाद आदिका अभाव-सा हो जाता है। उस समय मनुष्यको सावधान होकर अपना मन भजन-ध्यानमें लगानेकी चेष्टा करनी चाहिये; तभी सत्त्वगुणकी प्रवृत्ति अधिक समय ठहर सकती है; अन्यथा उसकी अवहेलना कर देनेसे शीघ्र ही तमोगुण या रजोगुण उसे दबाकर अपना कार्य आरम्भ कर सकते हैं।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-तत्तद्गुणोद्भवलिङ्गान्याह त्रिभिः -- सर्वेति। अस्मिन्देहे यदा सर्वेषु द्वारेषु बाह्याभ्यन्तरविषयोपलब्धिसाधनेषु बाह्याभ्यन्तरकरणेषु। प्रकाशः स्वस्वविषयावरणविरोधी परिणामविशेषो जायते, तेन च ज्ञानं शब्दादिविषयस्य याथात्म्येन प्रकाशो यदा जायते तदा सत्त्वं विवृद्धमिति विद्याज्जानीयात्। उत अपि सुखादिलिङ्गेनापि जानीयादित्यर्थः ॥११॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-लोभः प्रवृत्तिरारम्भः कर्मणामशमः स्पृहा।  
-रजस्येतानि जायन्ते विवृद्धे भरतर्षभ ॥ १२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/11_sarvadvAreShu/)
 
-लोभः प्रवृत्तिरारम्भः कर्मणामशमः स्पृहा।  
-रजस्येतानि जायन्ते विवृद्धे भरतर्षभ ॥ १२ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/11_sarvadvAreShu.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/11_sarvadvAreShu.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/11_sarvadvAreShu.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/11_sarvadvAreShu.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.12" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/12_lobhaH_pravRttirA.md">
 
-हे अर्जुन! रजोगुणके बढ़नेपर लोभ प्रवृत्ति, स्वार्थबुद्धिसे कर्मोंका सकामभावसे आरम्भ, अशान्ति और विषयभोगोंकी लालसा—ये सब उत्पन्न होते हैं[४]॥१२॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.12 …{Loading}…</h2></summary>
 
-[४]:जिसके कारण मनुष्य प्रतिक्षण धनकी वृद्धिके उपाय सोचता रहता है, धनके व्यय करनेका समुचित अवसर प्राप्त होनेपर भी उसका त्याग नहीं करता एवं धनोपार्जनके समय कर्तव्य-अकर्तव्यका विवेचन छोड़कर दूसरेके स्वत्वपर भी अधिकार जमानेकी इच्छा या चेष्टा करने लगता है, उस धनकी लालसाका नाम ‘लोभ’ है। नाना प्रकारके कर्म करनेके लिये मानसिक भावोंका जाग्रत् होना ‘प्रवृत्ति’ है। उन कर्मोंको सकामभावसे करने लगना उनका ‘आरम्भ’ है। मनकी चंचलताका नाम ‘अशान्ति’ है और किसी भी प्रकारके सांसारिक पदार्थोंको अपने लिये आवश्यक मानना ‘स्पृहा’ है। रजोगुणकी वृद्धिके समय इन लोभ आदि भावोंका प्रादुर्भाव होना ही उनका उत्पन्न हो जाना है।
+लोभः प्रवृत्तिर् आरम्भः  
+**कर्मणाम् अशमः स्पृहा**।  
+**रजस्य्** एतानि जायन्ते  
+**विवृद्धे** भरतर्षभ॥14.12॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-लोभः प्राप्ताधिके गर्धः। प्रवृत्तिः अग्निहोत्रादौ। आरम्भो गृहादेः। कर्मणाम् अशमः सतामसतां वा कार्याणामनुपरमः। स्पृहा दृष्टे परधनादावुपादित्सा। रजसि विवृद्धे सति एतानि लिङ्गानि जायन्ते हे भरतर्षभ ॥१२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अप्रकाशो ऽप्रवृत्तिश् च प्रमादो मोह एव च।  
-तमस्येतानि जायन्ते विवृद्धे कुरुनन्दन ॥ १३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/12_lobhaH_pravRttirA/)
 
-Gloom, inactivity, error, and delusion also,--these, O son of Kuru's race, are born when darkness is developed.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/12_lobhaH_pravRttirA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/12_lobhaH_pravRttirA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/12_lobhaH_pravRttirA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/12_lobhaH_pravRttirA.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.13" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/13_aprakAsho-pravRtt.md">
 
-अप्रकाशोऽप्रवृत्तिश्च प्रमादो मोह एव च।  
-तमस्येतानि जायन्ते विवृद्धे कुरुनन्दन ॥ १३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.13 …{Loading}…</h2></summary>
+
+अप्रकाशो ऽप्रवृत्तिश् च  
+**प्रमादो मोह** एव च।  
+**तमस्य्** एतानि जायन्ते  
+**विवृद्धे** कुरुनन्दन॥14.13॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! तमोगुणके बढ़नेपर अन्तःकरण और इन्द्रियोंमें अप्रकाश, कर्तव्यकर्मोंमें अप्रवृत्ति और प्रमाद अर्थात् व्यर्थ चेष्टा और निद्रादि अन्तःकरणकी मोहिनी वृत्तियाँ—ये सब ही उत्पन्न होते हैं[५]॥१३॥  
-सम्बन्ध—इस प्रकार तीनों गुणोंकी वृद्धिके भिन्न-भिन्न लक्षण बतलाकर अब दो श्लोकोंमें उन गुणोंमेंसे किस गुणकी वृद्धिके समय मरकर मनुष्य किस गतिको प्राप्त होता है, यह बतलाया जाता है—
-
-[५]:मनुष्यके इन्द्रिय और अन्तःकरणमें दीप्तिका अभाव हो जाना ही ‘अप्रकाश’ का उत्पन्न होना है। कोई भी कर्म अच्छा नहीं लगना, केवल पड़े रहकर ही समय बितानेकी इच्छा होना, यह ‘अप्रवृत्ति’ का उत्पन्न होना है। शरीर और इन्द्रियोंद्वारा व्यर्थ चेष्टा करते रहना और कर्तव्यकर्ममें अवहेलना करना, यह ‘प्रमाद’ का उत्पन्न होना है। मनका मोहित हो जाना; किसी बातकी स्मृति न रहना; तन्द्रा, स्वप्न या सुषुप्ति-अवस्थाका प्राप्त हो जाना; विवेकशक्तिका अभाव हो जाना; किसी विषयको समझनेकी शक्तिका न रहना—यही सब ‘मोह’ का उत्पन्न होना है। ये सब लक्षण तमोगुणकी वृद्धिके समय उत्पन्न होते हैं, अतएव इनमेंसे कोई-सा भी लक्षण अपनेमें देखा जाय, तब मनुष्यको समझना चाहिये कि तमोगुण बढ़ा हुआ है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सत्यपि बोधके गुर्वादौ अप्रकाशः सत्त्वकार्यप्रकाशानुदयः। अप्रवृत्तिः सत्यपि प्रवृत्तिनिमित्ते रजःकार्यप्रवृत्त्यनुदयः। प्रमादः कार्याकार्यविवेकराहित्यम्। मोहो निद्रालस्यादिरूपः ॥१३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_यदा सत्त्वे प्रवृद्धे तु प्रलयं याति देहभृत्_ १_।_  
-तदोत्तमविदां लोकानमलान् प्रतिपद्यते ॥ १४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/13_aprakAsho-pravRtt/)
 
-_यदा सत्त्वे प्रवृद्धे तु प्रलयं याति देहभृत्_ १_।_  
-तदोत्तमविदां लोकानमलान् प्रतिपद्यते ॥ १४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/13_aprakAsho-pravRtt.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/13_aprakAsho-pravRtt.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/13_aprakAsho-pravRtt.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/13_aprakAsho-pravRtt.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.14" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/14_yadA_sattve.md">
 
-जब यह मनुष्य सत्त्वगुणकी वृद्धिमें मृत्युको प्राप्त होता है[२] तब तो उत्तम कर्म करनेवालोंके निर्मल दिव्य स्वर्गादि लोकोंको प्राप्त होता है॥१४॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.14 …{Loading}…</h2></summary>
 
-[२]:इस प्रकरणमें ऐसे मनुष्यकी गतिका निरूपण किया जाता है, जिसकी स्वाभाविक स्थिति दूसरे गुणोंमें होते हुए भी सात्त्विक गुणकी वृद्धिमें मृत्यु हो जाती है। ऐसे मनुष्यमें जिस समय पूर्वसंस्कार आदि किसी कारणसे सत्त्वगुण बढ़ जाता है—अर्थात् जिस समय ग्यारहवें श्लोकके वर्णनानुसार उसके समस्त शरीर, इन्द्रिय और अन्तःकरणमें ‘प्रकाश’ और ‘ज्ञान’ उत्पन्न हो जाता है, उस समय स्थूल शरीरसे मन, इन्द्रियों और प्राणोंके सहित जीवात्माका सम्बन्ध-विच्छेद हो जाना ही सत्त्वगुणकी वृद्धिमें मृत्युको प्राप्त होना है।
+यदा **सत्त्वे प्रवृद्धे** तु  
+प्रलयं याति देहभृत्।  
+**तदोत्तम-विदां लोकान्**  
+अमलान् **प्रतिपद्यते**॥14.14॥
+
+### टिप्पनी
+कश्चनाजन्म-मरून्मत्तः सत्त्वाधिक्याद् राक्षसज्ञानम् बहु सम्पाद्य सत्त्वनिष्ठ-रजसा वर्तेत "लोकमोचने" वा पीडनात्मके। तत्र किम् ऊर्ध्वगतिः; न। तत्र सत्त्वगुणप्रवृत्ताव् अपि राक्षसग्रन्थनिबद्धत्वात् स कुण्ठितः। न तावद् रजस् तस्य सत्त्वाधीनम्।
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-प्रलयं मरणम्। उत्तमविदां हिरण्यगर्भाद्युपासकानां देवानां वा लोकान्। अमलान्निर्दुःखान् ॥१४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते।  
-तथा प्रलीनस्तमसि मूढयोनिषु जायते ॥ १५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/14_yadA_sattve/)
 
-When the holder of a body goeth to dissolution while goodness is developed, then he attaineth to the spotless regions of those that know the Supreme.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/14_yadA_sattve.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/14_yadA_sattve.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/14_yadA_sattve.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/14_yadA_sattve.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.15" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/15_rajasi_pralayam.md">
 
-रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते।  
-तथा प्रलीनस्तमसि मूढयोनिषु जायते ॥ १५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.15 …{Loading}…</h2></summary>
+
+**रजसि** प्रलयं गत्वा  
+**कर्म-सङ्गिषु जायते**।  
+तथा प्रलीनस् **तमसि**  
+**मूढ-योनिषु** जायते॥14.15॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-रजोगुणके बढ़नेपर मृत्युको प्राप्त होकर[३] कर्मोंकी आसक्तिवाले मनुष्योंमें उत्पन्न होता है तथा तमोगुणके बढ़नेपर मरा हुआ[४] मनुष्य कीट, पशु आदि मूढ़योनियोंमें उत्पन्न होता है॥१५॥  
-सम्बन्ध—सत्त्व, रज और तम—इन तीनों गुणोंकी वृद्धिमें मरनेके भिन्न-भिन्न फल बतलाये गये; इससे यह जाननेकी इच्छा होती है कि इस प्रकार कभी किसी गुणकी और कभी किसी गुणकी वृद्धि क्यों होती है; इसपर कहते हैं—
-
-[३]:सात्त्विक और तामस पुरुषके भी हृदयमें जिस समय बारहवें श्लोकके अनुसार लोभ, प्रवृत्ति आदि राजसभाव बढ़े हुए होते हैं, उस समय जो स्थूल शरीरसे मन, इन्द्रियों और प्राणोंके सहित जीवात्माका सम्बन्ध-विच्छेद हो जाना है—वही रजोगुणकी वृद्धिमें मृत्युको प्राप्त होना है।
-
-[४]:जिस समय सात्त्विक और राजस पुरुषके भी हृदयमें तेरहवें श्लोकके अनुसार ‘अप्रकाश’, ‘अप्रवृत्ति’ और ‘प्रमाद’ आदि तामसभाव बढ़े हुए हों, उस समय जो स्थूल शरीरसे मन, इन्द्रियों और प्राणोंके सहित जीवात्माका सम्बन्ध-विच्छेद हो जाना है, वही तमोगुणकी वृद्धिमें मृत्युको प्राप्त होना है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-कर्मसङ्गिषु श्रौतस्मार्तकर्मानुष्ठातृषु मनुष्येषु। मूढयोनिषु तिर्यक्स्थावरचाण्डालादिषु ॥१५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_कर्मणः_ ५_ सुकृतस्याहुः सात्त्विकं निर्मलं फलम्।_  
-रजसस्तु फलं दुःखमज्ञानं तमसः फलम् ॥ १६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/15_rajasi_pralayam/)
 
-_कर्मणः_ ५_ सुकृतस्याहुः सात्त्विकं निर्मलं फलम्।_  
-रजसस्तु फलं दुःखमज्ञानं तमसः फलम् ॥ १६ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/15_rajasi_pralayam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/15_rajasi_pralayam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/15_rajasi_pralayam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/15_rajasi_pralayam.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.16" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/16_karmaNaH_sukRtasy.md">
 
-श्रेष्ठ कर्मका तो सात्त्विक अर्थात् सुख, ज्ञान और वैराग्यादि निर्मल फल कहा है।[६] राजस कर्मका फल दुःख[७] एवं तामस कर्मका फल अज्ञान[८] कहा है॥१६॥  
-सम्बन्ध—ग्यारहवें, बारहवें और तेरहवें श्लोकोंमें सत्त्व, रज और तमोगुणकी वृद्धिके लक्षणोंका क्रमसे वर्णन किया गया; इसपर यह जाननेकी इच्छा होती है कि ‘ज्ञान’ आदिकी उत्पत्तिको सत्त्व आदि गुणोंकी वृद्धिके लक्षण क्यों माना गया। अतएव कार्यकी उत्पत्तिसे कारणकी सत्ताको जान लेनेके लिये ज्ञान आदिकी उत्पत्तिमें सत्त्व आदि गुणोंको कारण बतलाते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.16 …{Loading}…</h2></summary>
 
-[६]:जो शास्त्रविहित कर्तव्यकर्म निष्कामभावसे किये जाते हैं, उन सात्त्विक कर्मोंके संस्कारोंसे अन्तःकरणमें जो ज्ञान-वैराग्यादि निर्मल भावोंका बार-बार प्रादुर्भाव होता रहता है और मरनेके बाद जो दुःख और दोषोंसे रहित दिव्य प्रकाशमय लोकोंकी प्राप्ति होती है, वही उनका ‘सात्त्विक और निर्मल फल’ है।
++++(सात्त्विकस्य ज्ञानपूर्णस्य)+++ कर्मणः सुकृतस्याहुः  
+सात्त्विकं **निर्मलं फलम्**।  
+**रजसस्** तु +++(कर्मणा)+++ फलं +++(सुखमिश्रं)+++ **दुःखम्**  
+**अज्ञानं तमसः** +++(कर्मणा)+++ फलम्॥14.16॥
 
-[७]:जो कर्म भोगोंकी प्राप्तिके लिये अहंकारपूर्वक बहुत परिश्रमके साथ किये जाते हैं (गीता १८।२४), वे राजस हैं। ऐसे कर्मोंके करते समय तो परिश्रमरूप दुःख होता ही है, परंतु उसके बाद भी वे दुःख ही देते रहते हैं। उनके संस्कारोंसे अन्तःकरणमें बार-बार भोग, कामना, लोभ और प्रवृत्ति आदि राजसभाव स्फुरित होते हैं—जिनसे मन विक्षिप्त होकर अशान्ति और दुःखोंसे भर जाता है। उन कर्मोंके फलस्वरूप जो भोग प्राप्त होते हैं, वे भी अज्ञानसे सुखरूप दीखनेपर भी वस्तुतः दुःखरूप ही होते हैं और फल भोगनेके लिये जो बार-बार जन्म-मरणके चक्रमें पड़े रहना पड़ता है, वह तो महान् दुःख है ही।
-
-[८]:जो कर्म बिना सोचे-समझे मूर्खतावश किये जाते हैं और जिनमें हिंसा आदि दोष भरे रहते हैं (गीता १८।२५), वे ‘तामस’ हैं। उनके संस्कारोंसे अन्तःकरणमें मोह बढ़ता है और मरनेके बाद जिन योनियोंमें तमोगुणकी अधिकता है—ऐसी जडयोनियोंकी प्राप्ति होती है; वही उसका फल ‘अज्ञान’ है।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सुकृतस्य सात्त्विकस्य कर्मणः फलं निर्मलं दुःखाज्ञानमलशून्यं सात्त्विकं ज्ञानवैराग्यादिकम्। रजसो राजसस्य कर्मणः फलं दुःखम्। तमसस्तामसस्य कर्मणः फलम् अज्ञानम्। सात्विकादिकर्मलक्षणं च नियतं सङ्गरहितम् इत्यादिनाऽष्टादशे वक्ष्यति ॥१६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सत्त्वात् संजायते ज्ञानं रजसो लोभ एव च।  
-प्रमादमोहौ तमसो भवतोऽज्ञानमेव च ॥ १७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/16_karmaNaH_sukRtasy/)
 
-Going to dissolution when passion prevails, one is born among those that are attached to work.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/16_karmaNaH_sukRtasy.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/16_karmaNaH_sukRtasy.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/16_karmaNaH_sukRtasy.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/16_karmaNaH_sukRtasy.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.17" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md">
 
-सत्त्वात् संजायते ज्ञानं रजसो लोभ एव च।  
-प्रमादमोहौ तमसो भवतोऽज्ञानमेव च ॥ १७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.17 …{Loading}…</h2></summary>
+
+**सत्त्वात्** सञ्जायते **ज्ञानं**  
+**रजसो लोभ** एव च।  
+**प्रमाद-मोहौ तमसो**  
+भवतो ऽज्ञानमेव च॥14.17॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-सत्त्वगुणसे ज्ञान[१] उत्पन्न होता है और रजोगुणसे निस्संदेह लोभ[२] तथा तमोगुणसे प्रमाद और मोह उत्पन्न होते हैं और अज्ञान भी होता है॥१७॥
-
-[१]:यहाँ ‘ज्ञान’ शब्दसे यह समझना चाहिये कि ज्ञान, प्रकाश और सुख, शान्ति आदि सभी सात्त्विकभावोंकी उत्पत्ति सत्त्वगुणसे होती है।
-
-[२]:यहाँ ‘लोभ’ शब्दसे भी यही समझना चाहिये कि लोभ, प्रवृत्ति, आसक्ति, कामना, स्वार्थपूर्वक कर्मोंका आरम्भ आदि सभी राजसभावोंकी उत्पत्ति रजोगुणसे होती है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एतादृशफलवैचित्र्ये पूर्वोक्तमेव हेतुमाह -- सत्त्वादिति ॥१७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः।  
-_जघन्यगुणवृत्तिस्था अधो गच्छन्ति तामसाः ॥ १८ ॥_ ३
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate/)
 
-ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः।  
-_जघन्यगुणवृत्तिस्था अधो गच्छन्ति तामसाः ॥ १८ ॥_ ३
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.18" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/18_Urdhva~N_gachChan.md">
 
-सत्त्वगुणमें स्थित पुरुष स्वर्गादि उच्च लोकोंको जाते हैं, रजोगुणमें स्थित राजस पुरुष मध्यमें अर्थात् मनुष्यलोकमें ही रहते हैं और तमोगुणके कार्यरूप निद्रा, प्रमाद और आलस्यादिमें स्थित तामस पुरुष अधोगतिको अर्थात् कीट, पशु आदि नीच योनियोंको तथा नरकोंको प्राप्त होते हैं[४]॥१८॥  
-सम्बन्ध—गीताके तेरहवें अध्यायके इक्कीसवें श्लोकमें जो यह बात कही थी कि गुणोंका संग ही इस मनुष्यके अच्छी-बुरी योनियोंकी प्राप्तिरूप पुनर्जन्मका कारण है; उसीके अनुसार इस अध्यायमें पाँचवेंसे अठारहवें श्लोकतक गुणोंके स्वरूप तथा गुणोंके कार्यद्वारा बँधे हुए मनुष्योंकी गति आदिका विस्तारपूर्वक प्रतिपादन किया गया। इस वर्णनसे यह बात समझायी गयी कि मनुष्यको पहले तम और रजोगुणका त्याग करके सत्त्वगुणमें अपनी स्थिति करनी चाहिये और उसके बाद सत्त्वगुणका भी त्याग करके गुणातीत हो जाना चाहिये। अतएव गुणातीत होनेके उपाय और गुणातीत अवस्थाका फल अगले दो श्लोकोंद्वारा बतलाया जाता है—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.18 …{Loading}…</h2></summary>
 
-[४]:चौदहवें और पंद्रहवें श्लोकोंमें तो दूसरे गुणोंमें स्वाभाविक स्थितिके होते हुए भी मरणकालमें जिस गुणकी वृद्धिमें मृत्यु होती है, उसीके अनुसार गति होनेकी बात कही गयी है और यहाँ जिनकी स्वाभाविक स्थायी स्थिति सत्त्वादि गुणोंमें है, उनकी गतिके भेदका वर्णन किया गया है। इसलिये ही यहाँ सदा तमोगुणके कार्योंमें स्थित रहनेवाले तामस मनुष्यको नरकादिकी प्राप्ति होनेकी बात भी कही गयी है।
+**ऊर्ध्वं गच्छन्ति सत्त्वस्था**  
+**मध्ये** तिष्ठन्ति **राजसाः**।  
+जघन्य-गुणवृत्तिस्था  
+**अधो** गच्छन्ति **तामसाः**॥14.18॥
+
 </details>
 
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः।  
-जघन्यगुणवृत्तस्था अधो गच्छन्ति तामसाः ॥१८॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-यतः सत्त्वादिभ्यो ज्ञानादीनि जायन्तेऽतः सत्त्वादिवृद्धिकाले प्रलयं गच्छन्तः। क्रमेणोत्तममध्यमाधमासु योनिषु जायन्त इत्याह -- ऊर्ध्वमिति। ऊर्ध्वं देवभावे। मध्ये मानुषभावे। अधः नरकतिर्यक्स्थावरभावे। जघन्यं निन्द्यं यद्गुणवृत्तं निद्रालस्यप्रमादादि तत्स्थास्तामसाः ॥१८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नान्यं गुणेभ्यः कर्तारं यदा द्रष्टानुपश्यति।  
-गुणेभ्यश्च परं वेत्ति मद्भावं सोऽधिगच्छति ॥ १९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/18_Urdhva~N_gachChan/)
 
-नान्यं गुणेभ्यः कर्तारं यदा द्रष्टानुपश्यति।  
-गुणेभ्यश्च परं वेत्ति मद्भावं सोऽधिगच्छति ॥ १९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/18_Urdhva~N_gachChan.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/18_Urdhva~N_gachChan.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/18_Urdhva~N_gachChan.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/18_Urdhva~N_gachChan.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.19" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/19_nAnya~N_guNebhyaH.md">
 
-जिस समय द्रष्टा[५] तीनों गुणोंके अतिरिक्त अन्य किसीको कर्ता नहीं देखता[६] और तीनों गुणोंसे अत्यन्त परे सच्चिदानन्दघनस्वरूप मुझ परमात्माको तत्त्वसे जानता है, उस समय वह मेरे स्वरूपको प्राप्त होता है[७]॥१९॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.19 …{Loading}…</h2></summary>
 
-[५]:मनुष्य स्वाभाविक तो अपनेको शरीरधारी समझकर कर्ता और भोक्ता बना रहता है, परंतु जिस समय शास्त्र और आचार्यके उपदेशद्वारा विवेक प्राप्त करके वह अपनेको द्रष्टा समझने लग जाता है, उस समयका वर्णन यहाँ किया जाता है।
+नान्यं गुणेभ्यः कर्तारं  
+यदा द्रष्टा ऽनुपश्यति।  
++++(तदा)+++ गुणेभ्यश् च **परं** +++(पुरुषं)+++ **वेत्ति**,  
+मद्-भावं सोऽधिगच्छति॥14.19॥ +++(4)+++
 
-[६]:इन्द्रिय, अन्तःकरण और प्राण आदिकी श्रवण, दर्शन, खान-पान, चिन्तन-मनन, शयन-आसन और व्यवहार आदि सभी स्वाभाविक चेष्टाओंके होते समय सदा-सर्वदा अपनेको निर्गुण-निराकार सच्चिदानन्दघन ब्रह्ममें अभिन्नभावसे स्थित देखते हुए जो ऐसे समझना है कि गुणोंके अतिरिक्त अन्य कोई कर्ता नहीं है; गुणोंके कार्य इन्द्रिय, मन, बुद्धि और प्राण आदि ही गुणोंके कार्यरूप इन्द्रियादिके विषयोंमें बरत रहे हैं (गीता ५।८, ९); अतः गुण ही गुणोंमें बरत रहे हैं (गीता ३।२८); मेरा इनसे कुछ भी सम्बन्ध नहीं है—यही गुणोंसे अतिरिक्त अन्य किसीको कर्ता न देखना है।
-
-[७]:अपनेको निर्गुण-निराकार ब्रह्मसे अभिन्न समझ लेनेपर जो उस एकमात्र सच्चिदानन्दघन ब्रह्मसे भिन्न किसी भी सत्ताका न रहना और सर्वत्र एवं सदा-सर्वदा केवल परमात्माका प्रत्यक्ष हो जाना ही उसे तत्त्वसे जानना है। ऐसी स्थितिके बाद जो सच्चिदानन्दघन ब्रह्मकी अभिन्नभावसे साक्षात् प्राप्ति हो जाती है, वही भगवद्भाव यानी भगवान्‌के स्वरूपको प्राप्त होना है।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-कथं प्रकृतिः पुरुषं बध्नातीत्यस्योत्तरमुक्तम्। कथं वा ततोऽस्य मुक्तिरित्यस्योत्तरमाह -- नान्यमिति। गुणेभ्यः कार्यकारणविषयाकारपरिणतेभ्योऽन्यं दृशिमात्रम् आत्मानं द्रष्टा जीवः कर्तारं नानुपश्यति विवेकमनु न पश्यति। किन्तु गुणा एव कर्तार इत्येव पश्यति न त्वहं कर्तेति। तथा गुणेभ्यः परं गुणव्यापारसाक्षिभूतं मां यदा वेत्ति तदा स वेदिता मद्भावं ब्रह्मभावं गच्छति। अन्यथा तु गुणभावं गतो भवति ॥१९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-गुणानेतानतीत्य त्रीन् देही देहसमुद्भवान्।  
-जन्म-मृत्युजरादुःखैर् विमुक्तो ऽमृतम् अश्नुते ॥ २० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/19_nAnya~N_guNebhyaH/)
 
-गुणानेतानतीत्य त्रीन् देही देहसमुद्भवान्।  
-जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते ॥ २० ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/19_nAnya~N_guNebhyaH.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/19_nAnya~N_guNebhyaH.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/19_nAnya~N_guNebhyaH.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/19_nAnya~N_guNebhyaH.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.20" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/20_guNAnetAnatItya.md">
 
-यह पुरुष शरीरकी उत्पत्तिके कारणरूप इन तीनों गुणोंको उल्लंघन करके[१] जन्म, मृत्यु, वृद्धावस्था और सब प्रकारके दुःखोंसे मुक्त हुआ परमानन्दको प्राप्त होता है[२]॥२०॥  
-सम्बन्ध—इस प्रकार जीवन-अवस्थामें ही तीनों गुणोंसे अतीत होकर मनुष्य अमृतको प्राप्त हो जाता है—इस रहस्ययुक्त बातको सुनकर गुणातीत पुरुषके लक्षण, आचरण और गुणातीत बननेके उपाय जाननेकी इच्छासे अर्जुन पूछते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.20 …{Loading}…</h2></summary>
 
-[१]:रज और तमका सम्बन्ध छूटनेके बाद यदि सत्त्वगुणसे सम्बन्ध बना रहे तो वह भी मुक्तिमें बाधक होकर पुनर्जन्मका कारण बन सकता है; अतएव उसका सम्बन्ध भी त्याग देना चाहिये। आत्मा वास्तवमें असंग है, गुणोंके साथ उसका कुछ भी सम्बन्ध नहीं है; तथापि जो अनादिसिद्ध अज्ञानसे इनके साथ सम्बन्ध माना हुआ है, उस सम्बन्धको ज्ञानके द्वारा तोड़ देना और अपनेको निर्गुण-निराकार सच्चिदानन्दघन ब्रह्मसे अभिन्न और गुणोंसे सर्वथा सबन्धरहित समझ लेना अर्थात् प्रत्यक्ष अनुभव कर लेना ही गुणोंसे अतीत हो जाना यानी तीनों गुणोंको उल्लंघन करना है।
+गुणान् एतान् अतीत्य त्रीन्  
+देही देह-समुद्भवान्।  
+जन्म-मृत्यु-जरा-दुःखैर्  
+विमुक्तो **ऽमृतम् अश्नुते**॥14.20॥
 
-[२]:जन्म और मरण तथा बाल, युवा और वृद्ध-अवस्था शरीरकी होती है एवं आधि और व्याधि आदि सब प्रकारके दुःख भी इन्द्रिय, मन और प्राण आदिके संघातरूप शरीरमें ही व्याप्त रहते हैं। अतः तत्त्वज्ञानके द्वारा शरीरसे सर्वथा सम्बन्धरहित हो जाना ही जन्म, मृत्यु, जरा और दुःखोंसे सर्वथा मुक्त हो जाना है तथा जो अमृतस्वरूप सच्चिदानन्दघन ब्रह्मको अभिन्नभावसे प्रत्यक्ष कर लेना है, जिसे उन्नीसवें श्लोकमें भगवद्भावकी प्राप्तिके नामसे कहा गया है—वही यहाँ ‘अमृत’ का अनुभव करना है।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
+</div>
 
-कथं त्वद्भावं गच्छतीति तत्राह -- गुणानिति। एतान्गुणान् महदादित्रयोविंशतिविकारात्मना,परिणतान् देहसमुद्भवान् स्थूलदेहस्य समुद्भवो येभ्यस्तानतीत्य जीवन्नेवातिक्रम्य निर्विकल्पकसमाध्यभ्यासेन बाधित्वाऽमृतं मोक्षमश्नुते प्राप्नोति। एतेनानन्दावाप्तिर्गुणात्ययप्रयोजनमुक्तम्। यतो मुक्तो जन्ममृत्युजरादुःखैर्विमुक्तः सन्निति त्वनर्थनिवृत्तिरुक्ता ॥२०॥
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/20_guNAnetAnatItya/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/20_guNAnetAnatItya.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/20_guNAnetAnatItya.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/20_guNAnetAnatItya.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/20_guNAnetAnatItya.md"></div>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -686,35 +563,33 @@ _जघन्यगुणवृत्तिस्था अधो गच्छ�
 अर्जुन उवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.21" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/21_kairlingaistrIngu.md">
 
-कैर्लिङ्गैस्त्रीन् गुणानेतानतीतो भवति प्रभो।  
-किमाचारः कथं चैतांस्त्रीन् गुणानतिवर्तते ॥ २१ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.21 …{Loading}…</h2></summary>
+
++++(अर्जुन उवाच)+++
+
+
+**कैर् लिंगैस्** त्रीन् गुणान्  
+**एतान् अतीतो भवति** प्रभो।  
+किम् आचारः, कथं चैतांस्  
+त्रीन् गुणान् अति-वर्तते॥14.21॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/21_kairlingaistrIngu/)
 
-Likewise, dissolved during darkness, one is born in wombs that beget the ignorant.
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/21_kairlingaistrIngu.md"></div>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/21_kairlingaistrIngu.md"></div>
 
-कैर्लिङ्गैस्त्रीन् गुणानेतानतीतो भवति प्रभो।  
-किमाचारः कथं चैतांस्त्रीन् गुणानतिवर्तते ॥ २१ ॥
-</details>
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/21_kairlingaistrIngu.md"></div>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_अर्जुन बोले—_ इन तीनों गुणोंसे अतीत पुरुष किन-किन लक्षणोंसे युक्त होता है और किस प्रकारके आचरणोंवाला होता है तथा हे प्रभो! मनुष्य किस उपायसे इन तीनों गुणोंसे अतीत होता है॥२१॥  
-सम्बन्ध—इस प्रकार अर्जुनके पूछनेपर भगवान् उनके प्रश्नोंमेंसे ‘लक्षण’ और ‘आचरण’ विषयक दो प्रश्नोंका उत्तर चार श्लोकोंद्वारा देते हैं—
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-प्रकृतितो मुक्तिप्रकारे उक्तेऽथ मुक्तलक्षणानि पृच्छन्नर्जुन उवाच -- कैरिति। कैर्लिङ्गैश्चिह्नैस्त्रीन्गुणानेतान्व्याख्यातानतीतो भवति पुमान् हे प्रभो? स च किमाचारः कोऽस्याचारः कथं केन च प्रकारेणैतांस्त्रीन्गुणानतिक्रम्य वर्तते ॥२१॥
-</details>
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/21_kairlingaistrIngu.md"></div>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -722,212 +597,165 @@ _अर्जुन बोले—_ इन तीनों गुणोंस�
 श्रीभगवानुवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.22" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/22_shrI_bhagavAnuvAc.md">
 
-प्रकाशं च प्रवृत्तिं च मोहमेव च पाण्डव।  
-न द्वेष्टि सम्प्रवृत्तानि न निवृत्तानि काङ्‌क्षति ॥ २२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.22 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
++++(सत्त्व-जन्यं)+++ प्रकाशं च +++(रजो-जन्यं)+++ प्रवृत्तिं च  
++++(तमो-जन्यं)+++ मोहम् एव च पाण्डव।  
+**न द्वेष्टि** +++(गुणप्रभावेण)+++ सम्प्रवृत्तानि,  
+**न** +++(गुणप्रभावेण)+++ निवृत्तानि **काङ्क्षति**॥14.22॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/22_shrI_bhagavAnuvAc/)
 
-प्रकाशं च प्रवृत्तिं च मोहमेव च पाण्डव।  
-न द्वेष्टि सम्प्रवृत्तानि न निवृत्तानि काङ्‌क्षति ॥ २२ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/22_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/22_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/22_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/22_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.23" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/23_udAsInavadAsIno_g.md">
 
-_श्रीभगवान् बोले—_ हे अर्जुन! जो पुरुष सत्त्व-गुणके कार्यरूप प्रकाशको[३] और रजोगुणके कार्यरूप प्रवृत्तिको[४] तथा तमोगुणके कार्यरूप मोहको[५] भी न तो प्रवृत्त होनेपर उनसे द्वेष करता है और न निवृत्त होनेपर उनकी आकांक्षा करता है॥२२॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.23 …{Loading}…</h2></summary>
 
-[३]:गुणातीत पुरुषके अंदर ज्ञान, शान्ति और आनन्द नित्य रहते हैं; उनका कभी अभाव नहीं होता। इसीलिये यहाँ सत्त्वगुणके कार्योंमें केवल प्रकाशके विषयमें कहा है कि उसके शरीर, इन्द्रिय और अन्तःकरणमें यदि अपने-आप सत्त्वगुणकी प्रकाशवृत्तिका प्रादुर्भाव हो जाता है तो गुणातीत पुरुष उससे द्वेष नहीं करता और जब तिरोभाव हो जाता है तो पुनः उसके आगमनकी इच्छा नहीं करता; उसके प्रादुर्भाव और तिरोभावमें सदा ही उसकी एक-सी स्थिति रहती है।
+उदासीनवद् आसीनो  
+गुणैर् यो **न** +++(द्वेषाकाङ्क्षाद्वारेण)+++ **विचाल्यते**।  
+गुणा वर्तन्त इत्येव  
+**यो ऽवतिष्ठति, नेङ्गते** +++(=न चेष्टते [स्वात्मना])+++॥14.23॥
 
-[४]:नाना प्रकारके कर्म करनेकी स्फुरणाका नाम प्रवृत्ति है। इसके सिवा जो काम, लोभ, स्पृहा और आसक्ति आदि रजोगुणके कार्य हैं—वे गुणातीत पुरुषमें नहीं होते। कर्मोंका आरम्भ गुणातीतके शरीर-इन्द्रियोंद्वारा भी होता है, वह ‘प्रवृत्ति’ के अन्तर्गत ही आ जाता है; अतएव यहाँ रजोगुणके कार्योंमेंसे केवल ‘प्रवृत्ति’ में ही राग-द्वेषका अभाव दिखलाया गया है। अभिप्राय यह है कि किसी भी स्फुरणा और क्रियाके प्रादुर्भाव और तिरोभावमें सदा ही उसकी एक-सी ही स्थिति रहती है।
-
-[५]:अन्तःकरणकी जो मोहिनीवृत्ति है—जिससे मनुष्यको तन्द्रा, स्वप्न और सुषुप्ति आदि अवस्थाएँ प्राप्त होती हैं तथा शरीर, इन्द्रिय और अन्तःकरणमें सत्त्वगुणके कार्य प्रकाशका अभाव-सा हो जाता है—उसका नाम ‘मोह’ है। इसके सिवा जो अज्ञान और प्रमाद आदि तमोगुणके कार्य हैं, उनका गुणातीतमें अभाव हो जाता है; क्योंकि अज्ञान तो ज्ञानके पास आ नहीं सकता और प्रमाद बिना कर्ताके करे कौन? इसलिये यहाँ तमोगुणके कार्यमें केवल ‘मोह’ के प्रादुर्भाव और तिरोभावमें राग-द्वेषका अभाव दिखलाया गया है। अभिप्राय यह है कि जब गुणातीत पुरुषके शरीरमें तन्द्रा, स्वप्न या निद्रा आदि तमोगुणकी वृत्तियाँ व्याप्त होती हैं, तब तो गुणातीत उनसे द्वेष नहीं करता और जब वे निवृत्त हो जाती हैं, तब वह उनके पुनरागमनकी इच्छा नहीं करता। दोनों अवस्थाओंमें ही उसकी स्थिति सदा एक-सी रहती है।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-तत्राद्यस्योत्तरमाह -- प्रकाशमिति। प्रकाशप्रवृत्तिमोहाः सत्त्वरजस्तमसां कार्याणि। व्युत्थानावस्थायां तानि सम्यक् प्रवृत्तानि। सामान्ये नपुंसकम्। तान्सम्प्रवृत्तान्न द्वेष्टि। नापि समाध्यवस्थायां तानि निवृत्तानि सन्ति काङ्क्षति। सोऽयं नित्यसमाधिस्थो ब्रह्मविद्वरिष्ठः यं प्रकृत्य श्रीभागवते स्मर्यते “देहं च नश्वरमवस्थितमुत्थितं वा सिद्धो न पश्यति” इति। अत्र वासिष्ठे सप्तयोगभूमय उक्ताः “ज्ञानभूमिः शुभेच्छाख्या प्रथमा समुदाहृता। विचारणा द्वितीया तु तृतीया तनुमानसा। सत्त्वापत्तिश्चतुर्थी स्यात्ततोऽसंसक्तिनामिका। पदार्थाभावनी षष्ठी सप्तमी तुर्यगा स्मृता” इति। तत्र यथोक्ता साधनसम्पत् मुमुक्षान्ता प्रथमा। श्रवणमननाख्यविचारात्मिका द्वितीया। निदिध्यासनरूपा तृतीया। एताः साधनभूमयः। सत्त्वापत्तिर्ब्रह्मसाक्षात्काररूपा चतुर्थी फलभूता। यस्यां योगी कृतार्थोऽपि जीवन्मुक्तिसुखं पुष्कलं नानुभवति। परास्तिस्रो जीवन्मुक्तेरवान्तरभेदाः। तत्रापि पञ्चम्यां भूमौ स्वयं स्थितः स्वयमेव व्युत्तिष्ठति। षष्ठ्यां परप्रयत्नेन सप्तम्यां तु न स्वतः परतो वा व्युत्तिष्ठति। सोऽयं नित्यसमाधिस्थः प्रकाशमित्यनेन श्लोकेनोक्तः ॥२२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_उदासीनवदासीनो_ १_ गुणैर्यो न विचाल्यते।_  
-गुणा वर्तन्त इत्येव योऽवतिष्ठति नेङ्गते ॥ २३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/23_udAsInavadAsIno_g/)
 
-The fruit of good action is said to be good and untainted. The fruit, however, of passion, is misery; (and) the fruit of Darkness is ignorance. From goodness is produced knowledge; from passion, avarice; (and) from darkness are error and delusion, and also ignorance. They that dwell in goodness go on high; they that are addicted to passion dwell in the middle; (while) they that are of darkness, being addicted to the lowest quality, go down.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/23_udAsInavadAsIno_g.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/23_udAsInavadAsIno_g.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/23_udAsInavadAsIno_g.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/23_udAsInavadAsIno_g.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.24" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/24_samaduHkhasukhaH_.md">
 
-_उदासीनवदासीनो_ १_ गुणैर्यो न विचाल्यते।_  
-गुणा वर्तन्त इत्येव योऽवतिष्ठति नेङ्गते ॥ २३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.24 …{Loading}…</h2></summary>
+
+सम-दुःख-सुखः स्वस्थः  
+सम-लोष्टाश्म-काञ्चनः।  
+**तुल्य-प्रियाप्रियो धीरस्**  
+तुल्य-निन्दात्म-संस्तुतिः॥14.24॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो साक्षीके सदृश स्थित हुआ गुणोंके द्वारा विचलित नहीं किया जा सकता[२] और गुण ही गुणोंमें बरतते हैं—ऐसा समझता हुआ जो सच्चिदानन्दघन परमात्मामें एकीभावसे स्थित रहता है[३] एवं उस स्थितिसे कभी विचलित नहीं होता[४]॥२३॥
-
-[२]:जिन जीवोंका गुणोंके साथ सम्बन्ध है, उनको ये तीनों गुण उनकी इच्छा न होते हुए भी बलात् नाना प्रकारके कर्मोंमें और उनके फलभोगोंमें लगा देते हैं एवं उनको सुखी-दुःखी बनाकर विक्षेप उत्पन्न कर देते हैं तथा अनेकों योनियोंमें भटकाते रहते हैं; परंतु जिसका इन गुणोंसे सम्बन्ध नहीं रहता, उसपर इन गुणोंका कोई प्रभाव नहीं रह जाता। गुणोंके कार्यरूप शरीर, इन्द्रिय और अन्तःकरणकी अवस्थाओंका परिवर्तन तथा नाना प्रकारके सांसारिक पदार्थोंका संयोग-वियोग होते रहनेपर भी वह अपनी स्थितिमें सदा निर्विकार एकरस रहता है; यही उसका गुणोंद्वारा विचलित नहीं किया जाना है।
-
-[३]:इन्द्रिय, मन, बुद्धि और प्राण आदि समस्त करण और शब्दादि सब विषय—ये सभी गुणोंके ही विस्तार हैं; अतएव इन्द्रिय, मन और बुद्धि आदिका जो अपने-अपने विषयोंमें विचरना है—वह गुणोंका ही गुणोंमें बरतना है, आत्माका इनसे कुछ भी सम्बन्ध नहीं है। आत्मा नित्य, चेतन, सर्वथा असंग, सदा एकरस, सच्चिदानन्दस्वरूप है—ऐसा समझकर निर्गुण-निराकार सच्चिदानन्दघन पूर्णब्रह्म परमात्मामें जो अभिन्नभावसे सदाके लिये नित्य स्थित हो जाना है, वही ‘गुण ही गुणोंमें बरत रहे हैं यह समझकर परमात्मामें स्थित रहना’ है।
-
-[४]:गुणातीत पुरुषको गुण विचलित नहीं कर सकते, इतनी ही बात नहीं है; वह स्वयं भी अपनी स्थितिसे कभी किसी भी कालमें विचलित नहीं होता।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अथ षष्ठ्यां पदार्थाभावन्यां गतो ब्रह्मविद्वरीयानुच्यते -- उदासीनवदिति। योऽयं समाधावुदासीन इवास्ते व्युत्थाने किमपि प्रयोजनमपश्यन्। इदं मम कर्तव्यमस्तीति वासनाशून्यत्वात्। य आस्ते एव न तु परप्रयत्नमन्तरेण कदाचिदपि गुणैर्विचाल्यते। परेण व्युत्थापितोऽपि गुणान्पश्यन् गुणा वर्तन्त इत्येव ज्ञात्वा योऽवतिष्ठति स्तब्ध एव वर्तते न तु गुणकृतैरिष्टानिष्टस्पर्शैरिङ्गते चलति। अयमर्थः -- यथा कश्चिद्भुञ्जानो रसनामौढ्यात्स्वयं शाकादिरसं न विन्दति। परेण ज्ञापितोऽपि कञ्चिद्रसविशेषमुपलभ्यापि तत्रोदासीन एवास्ते। झटित्येव विशेषदर्शनस्य तिरोधानान्न तत्कृतं सुखं दुःखं वा पश्यति तद्वदयं ज्ञेयः ॥२३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-समदुःखसुखः स्वस्थः समलोष्टाश्म-काञ्चनः ।  
-तुल्यप्रियाप्रियो धीरस्तुल्य-निन्दाऽऽत्म-संस्तुतिः ॥ २४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/24_samaduHkhasukhaH_/)
 
-समदुःखसुखः स्वस्थः समलोष्टाश्मकाञ्चनः ।  
-तुल्यप्रियाप्रियो धीरस्तुल्यनिन्दाऽऽत्मसंस्तुतिः ॥ २४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/24_samaduHkhasukhaH_.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/24_samaduHkhasukhaH_.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/24_samaduHkhasukhaH_.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/24_samaduHkhasukhaH_.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.25" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/25_mAnApamAnayostuly.md">
 
-जो निरन्तर आत्मभावमें स्थित, दुःख-सुखको समान समझनेवाला,[५] मिट्टी, पत्थर और स्वर्णमें समानभाववाला, ज्ञानी, प्रिय तथा अप्रियको एक-सा माननेवाला[६] और अपनी निन्दा-स्तुतिमें भी समानभाववाला है[७]॥२४॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.25 …{Loading}…</h2></summary>
 
-[५]:साधारण मनुष्योंकी स्थिति प्रकृतिके कार्यरूप स्थूल, सूक्ष्म और कारण—इन तीन प्रकारके शरीरोंमेंसे किसी एकमें रहती ही है; अतः वे ‘स्वस्थ’ नहीं हैं, किंतु ‘प्रकृतिस्थ’ हैं और ऐसे पुरुष ही प्रकृतिके गुणोंको भोगनेवाले हैं (गीता १३।२१), इसलिये वे सुख-दुःखमें सम नहीं हो सकते। गुणातीत पुरुषका प्रकृति और उसके कार्यसे कुछ भी सम्बन्ध नहीं रहता; अतएव वह ‘स्वस्थ’ है—अपने सच्चिदानन्दस्वरूपमें स्थित है। इसलिये शरीर, इन्द्रिय और अन्तःकरणमें सुख और दुःखोंका प्रादुर्भाव और तिरोभाव होते रहनेपर भी गुणातीत पुरुषका उनसे कुछ भी सम्बन्ध न रहनेके कारण वह उनके द्वारा सुखी-दुःखी नहीं होता; उसकी स्थिति सदा सम ही रहती है। यही उसका सुख-दुःखको समान समझना है।
+मानापमानयोस् तुल्यस्  
+**तुल्यो मित्रारि-पक्षयोः**।  
++++("गुणानाम् आरम्भः, न ममे"ति)+++ सर्वाऽऽरम्भ-परित्यागी  
+**गुणातीतः स उच्यते**॥14.25॥
 
-[६]:जो पदार्थ शरीर, इन्द्रिय, मन और बुद्धिके अनुकूल हो तथा उनका पोषक, सहायक एवं सुखप्रद हो, वह लोकदृष्टिसे ‘प्रिय’ कहलाता है और जो पदार्थ उनके प्रतिकूल हो, उनका क्षयकारक, विरोधी एवं ताप पहुँचानेवाला हो, वह लोकदृष्टिसे ‘अप्रिय’ माना जाता है। साधारण मनुष्योंको प्रिय वस्तुके संयोगमें और अप्रियके वियोगमें राग और हर्ष तथा अप्रियके संयोगमें और प्रियके वियोगमें द्वेष और शोक होते हैं; किंतु गुणातीतमें ऐसा नहीं होता, वह सदा-सर्वदा राग-द्वेष और हर्ष-शोकसे सर्वथा अतीत रहता है।
-
-[७]:किसीके सच्चे या झूठे दोषोंका वर्णन करना निन्दा है और गुणोंका बखान करना स्तुति है; इन दोनोंका सम्बन्ध—अधिकतर नामसे और कुछ शरीरसे है। गुणातीत पुरुषका ‘शरीर’ और उसके ‘नाम’ से किंचिन्मात्र भी सम्बन्ध न रहनेके कारण उसे निन्दा या स्तुतिके कारण शोक या हर्ष कुछ भी नहीं होता।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अथ पञ्चम्यां भूमावसंसक्तिनामिकायां स्थितो ब्रह्मविद्वर उच्यते -- समेति। समाधौ समे दुःखसुखे यस्य स समदुःखसुखः। स्वस्थः स्वेनैव स्वेच्छयैव तिष्ठतीति स्वस्थः। यदा तु न समाधाविच्छा तदा स्वयमेव व्युत्तिष्ठतीति भावः। सोऽपि व्युत्थानावस्थायां समलोष्टाश्मकाञ्चनो विरक्त इत्यर्थः। तुल्यप्रियाप्रियः तुल्यनिन्दात्मसंस्तुतिश्च। प्रियाप्रिययोर्निन्दास्तुत्योश्च प्राप्तौ तुल्यो हर्षविषादशून्यः। अत्र हेतुर्धीर इति। यथा कश्चिच्छूरस्तीव्रप्रहारवेदनार्तोऽपि न व्यामुह्यति धैर्याद्वेदनां चानुभवति तद्वदयं हर्षविषादावनुभवन्नपि धैर्यान्न चलति। पूर्वस्य तु जातायामपि वेदनायां हर्षाद्युदय एव नास्ति। तत्पूर्वस्य तु वेदनैव नास्तीति भेदः। एतेन श्लोकत्रयेण सर्वेषां जीवन्मुक्तानां समाधौ लिङ्गानि तत्संवेद्यान्याचाराश्च परसंवेद्यानि लिङ्गान्युक्तानि ॥२४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-मानापमानयोस् तुल्यस्तुल्यो मित्रारिपक्षयोः ।  
-_सर्वारम्भपरित्यागी_ ८_ गुणातीतः स उच्यते ॥ २५ ॥_
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/25_mAnApamAnayostuly/)
 
-When an observer recognises none else to be an agent save the qualities, and knows that which is beyond (the qualities), he attaineth to my nature.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/25_mAnApamAnayostuly.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/25_mAnApamAnayostuly.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/25_mAnApamAnayostuly.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/25_mAnApamAnayostuly.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.26" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/26_mA~n_cha.md">
 
-मानापमानयोस्तुल्यस्तुल्यो मित्रारिपक्षयोः ।  
-_सर्वारम्भपरित्यागी_ ८_ गुणातीतः स उच्यते ॥ २५ ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.26 …{Loading}…</h2></summary>
+
+मां च योऽव्यभिचारेण  
+**भक्ति-योगेन सेवते**।  
+स गुणान् समतीत्यैतान्  
+**ब्रह्म-भूयाय**+++(=भावाय)+++ **कल्पते**॥14.26॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो मान और अपमानमें सम है,[१] मित्र और वैरीके पक्षमें भी सम है[२] एवं सम्पूर्ण आरम्भोंमें कर्तापनके अभिमानसे रहित है, वह पुरुष गुणातीत कहा जाता है[३]॥  
-सम्बन्ध—इस प्रकार अर्जुनके दो प्रश्नोंका उत्तर देकर अब गुणातीत बननेके उपायविषयक तीसरे प्रश्नका उत्तर दिया जाता है। यद्यपि इस अध्यायके उन्नीसवें श्लोकमें भगवान्‌ने गुणातीत बननेका उपाय अपनेको अकर्ता समझकर निर्गुण-निराकार सच्चिदानन्दघन ब्रह्ममें नित्य-निरन्तर स्थित रहना बतला दिया था एवं उपर्युक्त चार श्लोकोंमें गुणातीतके जिन लक्षण और आचरणोंका वर्णन किया गया है, उनको आदर्श मानकर धारण करनेका अभ्यास भी गुणातीत बननेका उपाय माना जाता है; किंतु अर्जुनने इन उपायोंसे भिन्न दूसरा कोई सरल उपाय जाननेकी इच्छासे प्रश्न किया था, इसलिये प्रश्नके अनुकूल भगवान् दूसरा सरल उपाय बतलाते हैं—
-
-[१]:मान और अपमानका सम्बन्ध अधिकतर शरीरसे है। अतः जिनका शरीरमें अभिमान है, वे संसारी मनुष्य मानमें राग और अपमानमें द्वेष करते हैं; इससे उनको मानमें हर्ष और अपमानमें शोक होता है तथा वे मान करनेवालेके साथ प्रेम और अपमान करनेवालेसे वैर भी करते हैं; परंतु ‘गुणातीत’ पुरुषका शरीरसे कुछ भी सम्बन्ध न रहनेके कारण न तो शरीरका मान होनेसे उसे हर्ष होता है और न अपमान होनेसे शोक ही होता है। उसकी दृष्टिमें जिसका मानापमान होता है, जिसके द्वारा होता है एवं जो मान-अपमानरूप कार्य है—ये सभी मायिक और स्वप्नवत् हैं; अतएव मान-अपमानसे उसमें किंचिन्मात्र भी राग-द्वेष और हर्ष-शोक नहीं होते। यही उसका मान और अपमानमें सम रहना है।
-
-[२]:यद्यपि गुणातीत पुरुषका अपनी ओरसे किसी भी प्राणीमें मित्र या शत्रुभाव नहीं होता, इसलिये उसकी दृष्टिमें कोई मित्र अथवा वैरी नहीं है, तथापि लोग अपनी भावनाके अनुसार उसमें मित्र और शत्रुभावकी कल्पना कर लेते हैं; किंतु वह दोनों पक्षवालोंमें समभाव रखता है, उसके द्वारा बिना राग-द्वेषके ही समभावसे सबके हितकी चेष्टा हुआ करती है, वह किसीका भी बुरा नहीं करता और उसकी किसीमें भी भेदबुद्धि नहीं होती। यही उसका मित्र और वैरीके पक्षोंमें सम रहना है।
-
-[३]:अभिप्राय यह है कि इस अध्यायके बाईसवें, तेईसवें, चौबीसवें और पचीसवें श्लोकोंमें जिन लक्षणोंका वर्णन किया गया है, उन सब लक्षणोंसे जो युक्त है, उसे लोग ‘गुणातीत’ कहते हैं। यही गुणातीत पुरुषकी पहचानके चिह्न हैं और यही उसका आचार-व्यवहार है। अतएव जबतक अन्तःकरणमें राम-द्वेष, विषमता, हर्ष-शोक, अविद्या और अभिमान लेशमात्र भी रहे, तबतक साधकको समझना चाहिये कि अभी गुणातीत-अवस्था नहीं प्राप्त हुई है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अथ चतुर्थ्यां भूमौ सत्त्वापत्तिसञ्ज्ञायां स्थितस्य योगिनः समाधिसुखाभावेन स्वसंवेद्यलिङ्गाभावात्तत्त्वनिश्चयेन द्वैतस्य बाधाल्लिङ्गमाचारश्च परसंवेद्य एव तदाह -- मानेति। यथाहि परीक्षकः कूटकार्षापणस्य लाभे विनाशे वा हर्षविषादशून्यो न च तल्लाभार्थं यत्नमारभते? मूढस्तु ताभ्यां बाध्यते तल्लाभार्थं यत्नं चारभते? एवं विद्वान् द्वैतं मरुमरीचिकाह्रदसमानं पश्यन् तत्र मानापमानयोर्वा मित्रारिपक्षयोर्वा तुल्य एव न त्वन्यतरलाभाय परिहाराय वा यत्नमारभते अतो गुणातीत इत्युच्यते। सर्वत्र पदार्थः स्पष्टः ॥२५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-मां च योऽव्यभिचारेण भक्तियोगेन सेवते।  
-स गुणान् समतीत्यैतान् ब्रह्मभूयाय कल्पते ॥ २६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/26_mA~n_cha/)
 
-The embodied [soul], by transcending these three qualities which constitute the source of all bodies, enjoyeth immortality, being freed from birth, death, decrepitude, and misery.' [^g6_6_38_1_n1] [^g6_6_38_1_n2] [^g6_6_38_1_n3] [^g6_6_38_1_n4]
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/26_mA~n_cha.md"></div>
 
-[^g6_6_38_1_n1]: Itas is explained by Sreedhara as "from the fetters of this body."
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/26_mA~n_cha.md"></div>
 
-[^g6_6_38_1_n2]: Sreedhara makes mahat an adjective of yoni; Sankara makes it an adjective of Brahma. K. T. Telang follows Sankara.
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/26_mA~n_cha.md"></div>
 
-[^g6_6_38_1_n3]: Happiness and knowledge are attributes of the mind, not of the soul. Hence, when attached to the soul, they are as fetters from which the soul should be freed.
-
-[^g6_6_38_1_n4]: Deha samudbhava is explained by the commentators as having their "samudbhava or parinama in deha." It is an instance of the vahuvrihi compound.
-
-"Arjuna said, 'What are indications, O Lord, of one who hath transcended these three qualities? What is his conduct? How also doth one transcend these three qualities?"
-
-"The Holy One said, 'He who hath no aversion for light, activity, and even delusion, O son of Pandu, when they are present, nor desireth them when they are absent, who, seated as one unconcerned, is not shaken by those qualities; who sitteth and moveth not, thinking that it is the qualities (and not he) that are engaged (in their respective functions); to whom pain and pleasure are alike, who is self-contained, and to whom a sod of earth, a stone, and gold are alike; to whom the agreeable and the disagreeable are the same; who hath discernment; to whom censure and praise are the same; to whom honour and dishonour are the same; who regardeth friend and foe alike; who hath renounced all exertion--is said to have transcended the qualities. He also who worshippeth Me with exclusive devotion, he, transcending those qualities, becometh fit for admission into the nature of Brahma. For I am the stay of Brahma, of immortality, of undestructibility, of eternal piety, and of unbroken felicity.' [^g6_6_38_3_n1] [^g6_6_38_3_n2]
-
-[^g6_6_38_3_n1]: Light, activity, and delusion are the three qualities as indicated by their effects.
-
-[^g6_6_38_3_n2]: Pratishtha is explained by Sankara as "something on which another (here Brahma) stays or rests." Sreedhara explains it as Pratima. Telang following Sreedhara, renders it "embodiment;" Mr. Davies, as "seat." Amritasya and Avyayasya are taken separately by the commentators.
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/26_mA~n_cha.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 14.27" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/14_guNa-traya-vibhAga-y/27_brahmaNo_hi.md">
 
-मां च योऽव्यभिचारेण भक्तियोगेन सेवते।  
-स गुणान् समतीत्यैतान् ब्रह्मभूयाय कल्पते ॥ २६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 14.27 …{Loading}…</h2></summary>
+
+**ब्रह्मणो** हि **प्रतिष्ठाऽहम्**  
+अमृतस्याव्ययस्य च।  
+शाश्वतस्य च धर्मस्य  
+सुखस्यैकान्तिकस्य च॥14.27॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो पुरुष अव्यभिचारी भक्तियोगके द्वारा मुझको निरन्तर भजता है,[४] वह भी इन तीनों गुणोंको भलीभाँति लाँघकर सच्चिदानन्दघन ब्रह्मको प्राप्त होनेके लिये योग्य बन जाता है[५]॥२६॥  
-सम्बन्ध—उपर्युक्त श्लोकमें सगुण परमेश्वरकी उपासनाका फल निर्गुण-निराकार ब्रह्मकी प्राप्ति बतलाया गया तथा इस अध्यायके उन्नीसवें श्लोकमें गुणातीत-अवस्थाका फल भगवद्भावकी प्राप्ति एवं बीसवें श्लोकमें ‘अमृत’ की प्राप्ति बतलाया गया। अतएव फलमें विषमताकी शंकाका निराकरण करनेके लिये सबकी एकताका प्रतिपादन करते हुए इस अध्यायका उपसंहार करते हैं—
-
-[४]:केवलमात्र एक परमेश्वर ही सर्वश्रेष्ठ हैं; वे ही हमारे स्वामी, शरण लेनेयोग्य, परम गति और परम आश्रय तथा माता-पिता, भाई-बन्धु, परम हितकारी और सर्वस्व हैं; उनके अतिरिक्त हमारा कोई नहीं है—ऐसा समझकर उनमें जो स्वार्थरहित अतिशय श्रद्धापूर्वक अनन्यप्रेम है अर्थात् जिस प्रेममें स्वार्थ, अभिमान और व्यभिचारका जरा भी दोष न हो, जो सर्वथा और सर्वदा पूर्ण और अटल रहे, जिसका तनिक-सा अंश भी भगवान्‌से भिन्न वस्तुके प्रति न हो और जिसके कारण क्षणमात्रकी भी भगवान्‌की विस्मृति असह्य हो जाय, उस अनन्यप्रेमका नाम ‘अव्यभिचारी भक्तियोग’ है।ऐसे भक्तियोगके द्वारा जो निरन्तर भगवान्‌के गुण, प्रभाव और लीलाओंका श्रवण-कीर्तन-मनन, उनके नामोंका उच्चारण, जप तथा उनके स्वरूपका चिन्तन आदि करते रहना है एवं मन, बुद्धि और शरीर आदिको तथा समस्त पदार्थोंको भगवान्‌का ही समझकर निष्कामभावसे अपनेको केवल निमित्तमात्र समझते हुए उनके आज्ञानुसार उन्हींकी सेवारूपमें समस्त क्रियाओंको उन्हींके लिये करते रहना है—यही अव्यभिचारी भक्तियोगके द्वारा भगवान्‌को निरन्तर भजना है।
-
-[५]:गुणातीत होनेके साथ ही मनुष्य ब्रह्मभावको अर्थात् जो निर्गुण-निराकार सच्चिदानन्द पूर्णब्रह्म है, जिसको पा लेनेके बाद कुछ भी पाना बाकी नहीं रहता, उसको अभिन्नभावसे प्राप्त करनेके योग्य बन जाता है और तत्काल ही उसे ब्रह्मकी प्राप्ति हो जाती है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अथ कथं त्रीन्गुणानतिवर्तत इत्यस्योत्तरं विवक्षन् साधनभूतासु तिसृषु भूमिषु तृतीयां तनुमानसामाह -- मां चेति। यश्च साधको मां प्रत्यगात्मानम्। चकारस्त्वर्थे पूर्वभूमिस्थापेक्षयास्य वैलक्षण्यं द्योतयति। अव्यभिचारेण वृत्त्यन्तरानन्तरितेन भक्तियोगेन मयि भगवति तैलधारावदविच्छिन्नवृत्तिप्रवाहिमनःप्रणिधानरूपेण,योगेन सेवते ध्यायति स एवं सूक्ष्मीकृतचित्त एतान् गुणान् समतीत्य ध्यानपरिपाकान्ते सत्त्वमपि बाधित्वा ब्रह्मभूयाय ब्रह्मभावाय कल्पते योग्यो भवति।भुवो भावे इति भवतेर्भावे क्यप् ॥२६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-_ब्रह्मणो_ १_ हि प्रतिष्ठा-हम् अमृतस्याव्ययस्य_ २_ च।_  
-_शाश्वतस्य च धर्मस्य_ ३_ सुखस्यैकान्तिकस्य च ॥ २७ ॥_
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/14_guNa-traya-vibhAga-y/27_brahmaNo_hi/)
 
-_ब्रह्मणो_ १_ हि प्रतिष्ठाहममृतस्याव्ययस्य_ २_ च।_  
-_शाश्वतस्य च धर्मस्य_ ३_ सुखस्यैकान्तिकस्य च ॥ २७ ॥_
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/27_brahmaNo_hi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/27_brahmaNo_hi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/27_brahmaNo_hi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/27_brahmaNo_hi.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-क्योंकि उस अविनाशी परब्रह्मका और अमृतका तथा नित्यधर्मका और अखण्ड एकरस आनन्दका आश्रय मैं हूँ[४]॥
-
-[४]:गीताके पाँचवें अध्यायके इक्कीसवें श्लोकमें जो ‘अक्षय सुख’ के नामसे, छठे अध्यायके इक्कीसवें श्लोकमें ‘आत्यन्तिक सुख’ के नामसे और अट्ठाईसवें श्लोकमें ‘अत्यन्त सुख’ के नामसे कहा गया है, उसी नित्य परमानन्दको यहाँ ‘ऐकान्तिक सुख’ अर्थात् अखण्ड एकरस आनन्द कहा गया है। उसका आश्रय (प्रतिष्ठा) अपनेको बतलाकर भगवान्‌ने यह भाव दिखलाया है कि वह नित्य परमानन्द मेरा ही स्वरूप है, मुझसे भिन्न कोई अन्य वस्तु नहीं है; अतः उसकी प्राप्ति मेरी ही प्राप्ति है।
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 
@@ -938,12 +766,9 @@ _शाश्वतस्य च धर्मस्य_ ३_ सुखस्य�
 
 इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्‌भगवद्‌गीतापर्वके अन्तर्गत ब्रह्मविद्या और योगशास्त्ररूप श्रीमद्‌भगवद्‌गीतोपनिषद्‌में, श्रीकृष्णार्जुन-संवादमें गुणत्रयविभागयोग नामक चौदहवाँ अध्याय पूरा हुआ॥१४॥ भीष्मपर्वमें अड़तीसवाँ अध्याय पूरा हुआ॥३८॥
 </details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-विषयप्रदर्शनद्वारा विचारणाख्यां द्वितीयां भूमिमाह -- ब्रह्मणो हीति। ब्रह्मणो वेदस्य प्रतिष्ठा तात्पर्येण पर्यवसानस्थानमहमेव। अमृतस्य कर्मब्रह्मोभयदर्शनद्वाराऽमृतसाधनस्य। अव्ययस्य अनादित्वादनन्तत्वाच्चापौरुषेयत्वेनाप्रामाण्यशङ्काकलङ्कशून्यस्य। स्वतःप्रमाणभूतस्येत्यर्थः। एतेनोपक्रमोपसंहारादिपर्यालोचनया वेदाविरुद्धतर्कोपकरणया कृत्स्नस्य वेदस्य तात्पर्यं मद्दर्शनकामेन निर्णेतव्यमिति विचारणाख्या द्वितीया भूमिरुक्ता। हेतुफलोपदर्शनमुखेन शुभेच्छाख्यां प्रथमां भूमिमाह -- शाश्वतस्येति। काम्यधर्मवत्फलदानेन नाशाभावात् भगवत्यर्पितो नित्यो धर्मः शाश्वतः। विविदिषादिपारम्पर्येण मोक्षाख्यशाश्वतफलहेतुत्वात्। शाश्वतस्य च धर्मस्य प्रतिष्ठा परमं प्राप्यं फलमहमेव। तथा ऐकान्तिकं विषयसङ्गजन्यसुखव्यभिचारि स्वरूपभूतं मोक्षसुखं तस्यापि प्रतिष्ठा पराकाष्ठा अहमेव। एवं निष्कामधर्मेण विशुद्धचित्तस्यैकान्तिकसुखेच्छा भवति सेयं शुभेच्छाख्या प्रथमा भूमिः। अत्र परां परां भूमिमारोढुमशक्तस्य पूर्वा पूर्वा भूमिरुपदिश्यते। यथा ध्यानेनात्मनि पश्यन्तीत्यत्र निदिध्यासनाशक्तस्य साङ्ख्यनामा विचारस्तत्राप्यशक्तस्य कर्मयोग उपदिश्यते तद्वत् ॥२७॥
 </details>
-</details>
+
+<details><summary>गोरक्षपुर-टिप्पनी (परिशिष्टम्)</summary>
 
 [१]:श्रुति-स्मृति-पुराणादिमें विभिन्न विषयोंको समझानेके लिये जो नाना प्रकारके बहुत-से उपदेश हैं, उन सभीका वाचक यहाँ ‘ज्ञानानाम्’ पद है। उनमेंसे प्रकृति और पुरुषके स्वरूपका विवेचन करके पुरुषके वास्तविक स्वरूपको प्रत्यक्ष करा देनेवाला जो तत्त्वज्ञान है, यहाँ भगवान् उसी ज्ञानका वर्णन करनेकी प्रतिज्ञा करते हैं। वह ज्ञान परमात्माके स्वरूपको प्रत्यक्ष करानेवाला और जीवात्माको प्रकृतिके बन्धनसे छुड़ाकर सदाके लिये मुक्त कर देनेवाला है, इसलिये उस ज्ञानको अन्यान्य ज्ञानोंकी अपेक्षा उतम और पर (अत्यन्त उत्कृष्ट) बतलाया गया है।
 
@@ -964,4 +789,4 @@ _शाश्वतस्य च धर्मस्य_ ३_ सुखस्य�
 [२]:‘अमृतस्य’ पद भी जिसको पाकर मनुष्य अमर हो जाता है अर्थात् जन्म-मृत्युरूप संसारसे सदाके लिये छूट जाता है, उस ब्रह्मका ही वाचक है। उसकी प्रतिष्ठा अपनेको बतलाकर भगवान्‌ने यह दिखलाया है कि वह अमृत भी मैं ही हूँ, अतएव इस अध्यायके बीसवें श्लोकमें और गीताके तेरहवें अध्यायके बारहवें श्लोकमें जो ‘अमृत’ की प्राप्ति बतलायी गयी है, वह मेरी ही प्राप्ति है।
 
 [३]:जो नित्यधर्म है, जिस धर्मको गीताके नवें अध्यायके दूसरे श्लोकमें ‘धर्म्य’ कहा है और बारहवें अध्यायके अन्तिम श्लोकमें ‘धर्म्यामृत’ नाम दिया गया है तथा इस प्रकरणमें जो गुणातीतके लक्षणोंके नामसे वर्णित हुआ है—उसका वाचक यहाँ ‘शाश्वतस्य’ विशेषणके सहित ‘धर्मस्य’ पद है। ऐसे धर्मकी प्रतिष्ठा अपनेको बतलाकर भगवान्‌ने यह भाव दिखलाया है कि वह मेरी प्राप्तिका साधन होनेके कारण मेरा ही स्वरूप है; क्योंकि इस धर्मका आचरण करनेवाला किसी अन्य फलको न पाकर मुझको ही प्राप्त होता है।
-
+</details>

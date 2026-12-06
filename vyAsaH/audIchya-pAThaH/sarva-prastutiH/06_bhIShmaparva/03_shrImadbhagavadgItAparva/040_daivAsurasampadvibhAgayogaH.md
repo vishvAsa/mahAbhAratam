@@ -27,623 +27,494 @@ title_full = "040 (श्रीमद्भगवद्\u200cगीताया�
 श्रीभगवानुवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 16.1</summary>
 
-अभयं सत्त्व-संशुद्धिर् ज्ञान–योग-व्यवस्थितिः ।
+अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः ।  
+दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/01_shrI_bhagavAnuvAc/)
 
-अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः ।
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/01_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/01_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/01_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/01_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details><summary>Misc Detail</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.2" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/02_ahiMsA.md">
 
-_दानं दमश्च यज्ञश्च स्वाध्यायस्तप_ २_ आर्जवम् ॥ १ ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.2 …{Loading}…</h2></summary>
 
-[२]:अपने धर्मका पालन करनेके लिये कष्ट सहन करके जो अन्तःकरण और इन्द्रियोंको तपाना है, उसीका नाम यहाँ ‘तपः’ पद है। गीताके सतरहवें अध्यायमें जिस शारीरिक, वाचिक और मानसिक तपका निरूपण है—यहाँ ‘तपः’ पदसे उसका निर्देश नहीं है; क्योंकि उसमें अहिंसा, सत्य, शौच, स्वाध्याय और आर्जव आदि जिन लक्षणोंका तपके अंगरूपमें निरूपण हुआ है, यहाँ उनका अलग वर्णन किया गया है।
+अहिंसा **सत्यम् अक्रोधस्**  
+**त्यागः** शान्तिर् अपैशुनम्।  
+**दया** भूतेष्व् अलोलुप्त्वं  
+**मार्दवं** ह्रीर् अचापलम्॥16.2॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_श्रीभगवान् बोले—_ भयका सर्वथा अभाव, अन्तःकरणकी पूर्ण निर्मलता, तत्त्वज्ञानके लिये ध्यानयोगमें निरन्तर दृढ़ स्थिति और सात्त्विक दान, इन्द्रियोंका दमन, भगवान्, देवता और गुरुजनोंकी पूजा तथा अग्निहोत्र आदि उत्तम कर्मोंका आचरण एवं वेद-शास्त्रोंका पठन-पाठन तथा भगवान्‌के नाम और गुणोंका कीर्तन, स्वधर्मपालनके लिये कष्टसहन और शरीर तथा इन्द्रियोंके सहित अन्तःकरणकी सरलता॥१॥
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_अहिंसा_ १_ सत्यमक्रोधस्त्यागः_ २_ शान्तिरपैशुनम्_ ३_ ।_  
-_दया_ ४_ भूतेष्वलोलुप्त्वं मार्दवं_ ५_ ह्रीरचापलम्_ ६_ ॥ २ ॥_
-
-[१]:किसी भी प्राणीको कभी कहीं भी लोभ, मोह या क्रोधपूर्वक अधिक मात्रामें, मध्य मात्रामें या थोड़ा-सा भी किसी प्रकारका कष्ट स्वयं देना, दूसरेसे दिलवाना या कोई किसीको कष्ट देता हो तो उसका अनुमोदन करना—हर हालतमें हिंसा है। इस प्रकारकी हिंसाका किसी भी निमित्तसे मन, वाणी, शरीरद्वारा न करना—अर्थात् मनसे किसीका बुरा न चाहना, वाणीसे किसीको न तो गाली देना, न कठोर वचन कहना और न किसी प्रकारके हानिकारक वचन ही कहना तथा शरीरसे न किसीको मारना, न कष्ट पहुँचाना और न किसी प्रकारकी हानि ही पहुँचाना आदि—ये सभी अहिंसाके भेद हैं।
-
-[२]:केवल गुण ही गुणोंमें बरत रहे हैं, मेरा इन कर्मोंसे कुछ भी सम्बन्ध नहीं है—ऐसा मानकर अथवा मैं तो भगवान्‌के हाथकी कठपुतलीमात्र हूँ, भगवान् ही अपने इच्छानुसार मेरे मन, वाणी और शरीरसे सब कर्म करवा रहे हैं, मुझमें न तो अपने-आप कुछ करनेकी शक्ति है और न मैं कुछ करता ही हूँ—ऐसा मानकर कर्तृत्व-अभिमानका त्याग करना ही त्याग है या कर्तव्यकर्म करते हुए उनमें ममता, आसक्ति, फल और स्वार्थका सर्वथा त्याग करना भी त्याग है एवं आत्मोन्नतिमें विरोधी वस्तु, भाव और क्रियामात्रके त्यागका नाम भी ‘त्याग’ कहा जा सकता है।
-
-[३]:दूसरेके दोष देखना या उन्हें लोगोंमें प्रकट करना अथवा किसीकी निन्दा या चुगली करना पिशुनता है; इसके सर्वथा अभावका नाम ‘अपैशुन’ है।
-
-[४]:किसी भी प्राणीको दुःखी देखकर उसके दुःखको जिस किसी प्रकारसे किसी भी स्वार्थकी कल्पना किये बिना ही निवारण करनेका और सब प्रकारसे उसे सुखी बनानेका जो भाव है, उसे ‘दया’ कहते हैं। दूसरोंको कष्ट नहीं पहुँचाना ‘अहिंसा’ है और उनको सुख पहुँचानेका भाव ‘दया’ है। यही अहिंसा और दयाका भेद है।
-
-[५]:अन्तःकरण, वाणी और व्यवहारमें जो कठोरताका सर्वथा अभाव होकर उनका अतिशय कोमल हो जाना है, उसीको ‘मार्दव’ कहते हैं।
-
-[६]:हाथ-पैर आदिको हिलाना, तिनके तोड़ना, जमीन कुरेदना, बेमतलब बकते रहना, बेसिर-पैरकी बातें सोचना आदि हाथ-पैर, वाणी और मनकी व्यर्थ चेष्टाओंका नाम चपलता है। इसीको प्रमाद भी कहते हैं। इसके सर्वथा अभावको ‘अचापल’ कहते हैं।
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मन, वाणी और शरीरसे किसी प्रकार भी किसीको कष्ट न देना, यथार्थ और प्रिय भाषण, अपना अपकार करनेवालेपर भी क्रोधका न होना, कर्मोंमें कर्तापनके अभिमानका त्याग, अन्तःकरणकी उपरति अर्थात् चित्तकी चंचलताका अभाव, किसीकी भी निन्दादि न करना, सब भूतप्राणियोंमें हेतुरहित दया, इन्द्रियोंका विषयोंके साथ संयोग होनेपर भी उनमें आसक्तिका न होना, कोमलता, लोक और शास्त्रसे विरुद्ध आचरणमें लज्जा और व्यर्थ चेष्टाओंका अभाव॥२॥
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-श्रीभगवानुवाच —  
-अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः।  
-दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥१॥  
-अहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम्।  
-दया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम् ॥२॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-नवमाध्याये राक्षसी आसुरी दैवी चेति तिस्रः सम्पद उक्तास्तासु राक्षसीमासुर्यामेवान्तर्भाव्य द्वे एव सम्पदावत्र व्युत्पाद्येते “द्वया ह प्राजापत्या देवाश्चासुराश्च” इति श्रुतावभयसत्त्वशुद्ध्यादिधीवृत्तयो देवाः, दम्भदर्पादिधीवृत्तयोऽसुरा इति द्वैराश्यस्यैव दर्शनात्। पूर्वाध्यायान्ते ‘इदमुक्तं मयानघ’ इत्यर्जुनं सम्बोधयताऽनघत्वं दैवसम्पत्तिमत्त्वं तद्विपर्ययस्त्वासुरीसम्पदिति दर्शयितुं श्रीभगवानुवाच -- अभयमिति। अभयं स्वोच्छेदबुद्ध्यभावः। सत्त्वसंशुद्धिः चित्तनैर्मल्यम्। ज्ञानं श्रवणादिजन्यं? योगो ज्ञातेऽर्थे चित्तप्रणिधानं तयोर्व्यवस्थितिर्निष्ठा(निर्दिष्टा), एषा मुख्या दैवीसम्पत्। दानं यथाशक्ति संविभागोऽन्नादीनाम्। दमो बाह्येन्द्रियनियमः। यज्ञः श्रौतस्मार्तादिः। स्वाध्यायो वेदाध्ययनम्। तपो वक्ष्यमाणलक्षणं शारीरादित्रिविधम्। आर्जवम् ऋजुत्वं सर्वदा ॥१॥
-
-किञ्च अहिंसा प्राणिपीडावर्जनम्। सत्यमप्रियानृतवर्जनं यथाभूतार्थभाषणम्। अक्रोधः परैराक्रुष्टस्याभिहतस्य वा प्राप्तस्य क्रोधस्योपशमनम्। त्यागः सर्वकर्मसन्न्यासः पूर्वं दानस्योक्तत्वात्। शान्तिरन्तःकरणस्योपरमः। पैशुनं परदोषप्रकाशनमपैशुनं तद्वर्जनम्। दया दुःखितेषु भूतेषु कृपा। अलोलुप्त्वमिन्द्रियाणां विषयसन्निधावप्यविक्रिया। मार्दवं मृदुता। ह्रीर्लज्जा। अचापलम् असति प्रयोजने वाक्पाणिपादादीनामव्यापारयितृत्वम् ॥२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता।  
-भवन्ति सम्पदं दैवीमभिजातस्य भारत ॥ ३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/02_ahiMsA/)
 
-"The Holy One said, 'Fearlessness, purity of heart, perseverance in (the pursuit of) knowledge and Yoga meditation, gifts, self-restraint, sacrifice, study of the Vedas, ascetic penances, uprightness, abstention from injury, truth, freedom from anger, renunciation, tranquillity, freedom from reporting other's faults, compassion for all creatures, absence of covetousness, gentleness, modesty, absence of restlessness, vigour, forgiveness, firmness, cleanliness, absence of quarrelsomeness, freedom from vanity,--these become his, O Bharata, who is born to godlike possessions.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/02_ahiMsA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/02_ahiMsA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/02_ahiMsA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/02_ahiMsA.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.3" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/03_tejaH_xamA.md">
 
-तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता।  
-भवन्ति सम्पदं दैवीमभिजातस्य भारत ॥ ३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.3 …{Loading}…</h2></summary>
+
+**तेजः** क्षमा धृतिः शौचम्  
+अद्रोहो **नाति-मानिता**।  
+**भवन्ति** सम्पदं **दैवीम्**  
+**अभिजातस्य** भारत॥16.3॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-तेज,[७] क्षमा, धैर्य,[८] बाहरकी शुद्धि एवं किसीमें भी शत्रुभावका न होना और अपनेमें पूज्यताके अभिमानका अभाव—ये सब तो हे अर्जुन! दैवी-सम्पदाको लेकर उत्पन्न हुए पुरुषके लक्षण हैं[९]॥३॥
-
-[७]:श्रेष्ठ पुरुषोंकी उस शक्तिविशेषका नाम तेज है, जिसके कारण उनके सामने विषयासक्त और नीच प्रकृतिवाले मनुष्य भी प्रायः अन्यायाचरणसे रुककर उनके कथनानुसार श्रेष्ठ कर्मोंमें प्रवृत्त हो जाते हैं।
-
-[८]:भारी-से-भारी आपत्ति, भय या दुःख उपस्थित होनेपर भी विचलित न होना; काम, क्रोध, भय या लोभसे किसी प्रकार भी अपने धर्म और कर्तव्यसे विमुख न होना ‘धैर्य’ है।
-
-[९]:इस अध्यायके पहले श्लोकसे लेकर इस श्लोकके पूर्वार्द्धतक ढाई श्लोकोंमें छब्बीस लक्षणोंके रूपमें उस दैवीसम्पद्‌रूप सद्‌गुण और सदाचारका ही वर्णन किया गया है। अतः ये सब लक्षण जिसमें स्वभावसे विद्यमान हों अथवा जिसने साधनद्वारा प्राप्त कर लिये हों, वही पुरुष दैवीसम्पद्‌से युक्त है।
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_दम्भो_ १०_ दर्पोऽभिमानश्च क्रोधः पारुष्यमेव च।_
-
-[१०]:मान, बड़ाई, पूजा और प्रतिष्ठाके लिये, धनादिके लोभसे या किसीको ठगनेके अभिप्रायसे अपनेको धर्मात्मा, भगवद्भक्त, ज्ञानी या महात्मा प्रसिद्ध करना अथवा दिखाऊ धर्मपालनका, दानीपनका, भक्तिका, व्रत-उपवासादिका, योग-साधनका और जिस किसी भी रूपमें रहनेसे अपना काम सधता हो, उसीका ढोंग रचना ‘दम्भ’ है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-किञ्च तेजः प्रागल्भ्यं न तूग्रता। क्षमा आक्रुष्टस्य ताडितस्य वान्तर्विक्रियानुत्पत्तिः। उत्पन्नाया विक्रियायाः प्रशमनमक्रोध इत्युक्तम्। धृतिर्देहेन्द्रियेष्ववसादं प्राप्तेषु तस्य प्रतिषेधकोऽन्तःकरणवृत्तिविशेषो येनोत्तम्भितानि देहादीनि नावसीदन्ति। शौचं द्विविधं मृज्जलाभ्यां बाह्यम्? आन्तरं मनोबुद्ध्योर्नैर्मल्यं मायारागादिकालुष्याभावः। अद्रोहः परजिघांसाया अभावः। नातिमानिता अत्यन्तं मानराहित्यम्। एतानि अभयादीनि दैवीं सत्त्वप्रधानां सम्पदम् अभिलक्ष्य जातस्य स्वभावतो भवन्ति हे भारत ॥३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अज्ञानं चाभिजातस्य पार्थ सम्पदमासुरीम् ॥ ४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/03_tejaH_xamA/)
 
-अज्ञानं चाभिजातस्य पार्थ सम्पदमासुरीम् ॥ ४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/03_tejaH_xamA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/03_tejaH_xamA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/03_tejaH_xamA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/03_tejaH_xamA.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.4" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/04_dambho_darpo-bhim.md">
 
-हे पार्थ! दम्भ, घमण्ड[१] और अभिमान[२] तथा क्रोध,[३] कठोरता[४] और अज्ञान[५] भी—ये सब आसुरी-सम्पदाको लेकर उत्पन्न हुए पुरुषके लक्षण हैं[६]॥४॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.4 …{Loading}…</h2></summary>
 
-[१]:विद्या, धन, कुटुम्ब, जाति, अवस्था, बल और ऐश्वर्य आदिके सम्बन्धसे जो मनमें गर्व होता है—जिसके कारण मनुष्य दूसरोंको तुच्छ समझकर उनकी अवहेलना करता है, उसका नाम ‘घमण्ड’ है।
+**दम्भो** दर्पो ऽभिमानश् च  
+क्रोधः पारुष्यम् एव च।  
+**अज्ञानं** +++(भवन्ति)+++ **चाभिजातस्य**  
+पार्थ सम्पदम् **आसुरीम्**॥16.4॥
 
-[२]:अपनेको श्रेष्ठ, बड़ा या पूज्य समझना, मान, बड़ाई, प्रतिष्ठा और पूजा आदिकी इच्छा रखना एवं इन सबके प्राप्त होनेपर प्रसन्न होना ‘अभिमान’ है।
-
-[३]:बुरी आदतके अथवा क्रोधी मनुष्योंके संगके कारण या किसीके द्वारा अपना तिरस्कार, अपकार या निन्दा किये जानेपर, मनके विरुद्ध कार्य होनेपर, किसीके द्वारा दुर्वचन सुनकर या किसीका अन्याय देखकर—इत्यादि किसी भी कारणसे अन्तःकरणमें जो द्वेषयुक्त उत्तेजना हो जाती है—जिसके कारण मनुष्यके मनमें प्रतिहिंसाके भाव जाग्रत् हो उठते हैं, नेत्रोंमें लाली आ जाती है, होठ फड़कने लगते हैं, मुखकी आकृति भयानक हो जाती है, बुद्धि मारी जाती है और कर्तव्यका विवेक नहीं रह जाता—इत्यादि किसी प्रकारकी भी ‘उत्तेजित वृत्ति’ का नाम ‘क्रोध’ है।
-
-[४]:कोमलताके अत्यन्त अभावका नाम कठोरता है। किसीको गाली देना, कटुवचन कहना, ताने मारना आदि वाणीकी कठोरता है, विनयका अभाव शरीरकी कठोरता है तथा क्षमा और दयाके विरुद्ध प्रतिहिंसा और क्रूरताके भावको मनकी कठोरता कहते हैं।
-
-[५]:सत्य-असत्य और धर्म-अधर्म आदिको यथार्थ न समझना या उनके सम्बन्धमें विपरीत निश्चय कर लेना ही यहाँ ‘अज्ञान’ है।
-
-[६]:इस श्लोकमें दुर्गुण और दुराचारोंके समुदायरूप आसुरीसम्पद् संक्षेपमें बतलायी गयी है। अतः ये सब या इनमेंसे कोई भी लक्षण जिसमें विद्यमान हो, उसे आसुरीसम्पदासे युक्त समझना चाहिये।
 </details>
 
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-दम्भो दर्पोऽतिमानश्च क्रोधः पारुष्यमेव च।  
-अज्ञानं चाभिजातस्य पार्थ सम्पदमासुरीम् ॥४॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अथेदानीं रजस्तमोमयी आसुरी सम्पदुच्यते -- दम्भ इति। दम्भो धर्मध्वजित्वम्। दर्पः धनाभिजननिमित्त उत्सेकः। अभिमान आत्मनि पूज्यताबुद्धिः। क्रोधः प्रसिद्धः। पारुष्यं निष्ठुरभाषणम्। अज्ञानम् अविवेकजनितो मिथ्याप्रत्ययः। एते आसुरीं सम्पदमभिलक्ष्य जातस्य भवन्ति हे पार्थ ॥४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-दैवी सम्पद् विमोक्षाय निबन्धायासुरी मता।  
-मा शुचः सम्पदं दैवीमभिजातोऽसि पाण्डव ॥ ५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/04_dambho_darpo-bhim/)
 
-Hypocrisy, pride, conceit, wrath, rudeness and ignorance, are, O son of Pritha, his who is born to demoniac possessions.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/04_dambho_darpo-bhim.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/04_dambho_darpo-bhim.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/04_dambho_darpo-bhim.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/04_dambho_darpo-bhim.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.5" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/05_daivI_sampadvimox.md">
 
-दैवी सम्पद् विमोक्षाय निबन्धायासुरी मता।  
-मा शुचः सम्पदं दैवीमभिजातोऽसि पाण्डव ॥ ५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.5 …{Loading}…</h2></summary>
+
+**दैवी** सम्पद् **विमोक्षाय**  
+**निबन्धायासुरी** मता।  
+मा शुचः - सम्पदं दैवीम्  
+अभिजातोऽसि पाण्डव॥16.5॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-दैवी-सम्पदा मुक्तिके लिये[७] और आसुरी-सम्पदा बाँधनेके लिये मानी गयी है। इसलिये हे अर्जुन! तू शोक मत कर, क्योंकि तू दैवी-सम्पदाको लेकर उत्पन्न हुआ है॥५॥
-
-[७]:इसी अध्यायके पहले श्लोकसे लेकर तीसरे श्लोकतक सात्त्विक गुण और आचरणोंके समुदायरूप जिस दैवी-सम्पदाका वर्णन किया गया है, वह मनुष्यको संसारबन्धनसे सदाके लिये सर्वथा मुक्त करके सच्चिदानन्दघन परमेश्वरसे मिला देनेवाली है—ऐसा वेद, शास्त्र और महात्मा सभी मानते हैं।
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_द्वौ भूतसर्गौ_ ८_ लोकेऽस्मिन् दैव आसुर एव च।_
-
-[८]:‘सर्ग’ सृष्टिको कहते हैं, भूतोंकी सृष्टिको भूतसर्ग कहते हैं। यहाँ ‘अस्मिन् लोके’ से मनुष्यलोकका संकेत किया गया है तथा इस अध्यायमें मनुष्योंके लक्षण बतलाये गये हैं, इसी कारण यहाँ ‘भूतसर्गौ’ पदका अर्थ ‘मनुष्यसमुदाय’ किया गया है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अनयोः सम्पदोः कार्यमाह -- दैवीति। दैवी पूर्वोक्ता। अर्जुनस्य शङ्का किमहमासुर्यां सम्पदि जातोऽस्मीति तामपनुदति मा शुच इति ॥५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-दैवो विस्तरशः प्रोक्त आसुरं पार्थ मे शृणु ॥ ६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/05_daivI_sampadvimox/)
 
-God-like possessions are deemed to be for deliverance; the demoniac for bondage. Grieve not, O son of Pandu, for thou art born to god-like possessions.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/05_daivI_sampadvimox.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/05_daivI_sampadvimox.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/05_daivI_sampadvimox.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/05_daivI_sampadvimox.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.6" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/06_dvau_bhUtasargau.md">
 
-दैवो विस्तरशः प्रोक्त आसुरं पार्थ मे शृणु ॥ ६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.6 …{Loading}…</h2></summary>
+
+**द्वौ भूत-सर्गौ** लोकेऽस्मिन्  
+दैव आसुर एव च।  
+दैवो विस्तरशः प्रोक्त  
+**आसुरं** पार्थ मे **श्रृणु**॥16.6॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! इस लोकमें भूतोंकी सृष्टि यानी मनुष्यसमुदाय दो ही प्रकारका है,[९] एक तो दैवी प्रकृतिवाला और दूसरा आसुरी प्रकृतिवाला। उनमेंसे दैवी प्रकृतिवाला तो विस्तारपूर्वक कहा गया, अब तू आसुरी प्रकृतिवाले मनुष्यसमुदायको भी विस्तारपूर्वक मुझसे सुन॥
-
-[९]:मनुष्योंके दो समुदायोंमेंसे जो सात्त्विक है, वह तो दैवी प्रकृतिवाला है और जो रजोमिश्रित तमःप्रधान है, वह आसुरी प्रकृतिवाला है। ‘राक्षसी’ और ‘मोहिनी’ प्रकृतिवाले मनुष्योंको यहाँ आसुरी प्रकृतिवाले समुदायके अन्तर्गत ही समझना चाहिये।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-द्वौ भूतसर्गौ लोकेऽस्मिन्दैव आसुर एव च।  
-दैवो विस्तरशः प्रोक्त आसुरं पार्थ मे शृणु ॥६॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-द्वौ द्विसङ्ख्यौ भूतसर्गौ भूतानां स्वभावौ मे मद्वचनाच्छृणु ॥६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-प्रवृत्तिं च निवृत्तिं च जना न विदुरासुराः।  
-न शौचं नापि चाचारो न सत्यं तेषु विद्यते॥७॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/06_dvau_bhUtasargau/)
 
-प्रवृत्तिं च निवृत्तिं च जना न विदुरासुराः।  
-न शौचं नापि चाचारो न सत्यं तेषु विद्यते॥७॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/06_dvau_bhUtasargau.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/06_dvau_bhUtasargau.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/06_dvau_bhUtasargau.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/06_dvau_bhUtasargau.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.7" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/07_pravRtti~n_cha.md">
 
-आसुरस्वभाववाले मनुष्य प्रवृत्ति और निवृत्ति—इन दोनोंको ही नहीं जानते[१०]। इसलिये उनमें न तो बाहर-भीतरकी शुद्धि है, न श्रेष्ठ आचरण है और न सत्यभाषण ही है॥७॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.7 …{Loading}…</h2></summary>
 
-[१०]:जिस कर्मके आचरणसे इस लोक और परलोकमें मनुष्यका यथार्थ कल्याण होता है, वही कर्तव्य है। मनुष्यको उसीमें प्रवृत्त होना चाहिये और जिस कर्मके आचरणसे अकल्याण होता है, वह अकर्तव्य है, उससे निवृत्त होना चाहिये। भगवान्‌ने यहाँ यह भाव दिखलाया है कि आसुरस्वभाववाले मनुष्य इस कर्तव्य-अकर्तव्य-सम्बन्धी प्रवृत्ति और निवृत्तिको बिलकुल नहीं समझते; इसलिये जो कुछ उनके मनमें आता है, वही करने लगते हैं।
+प्रवृत्तिं च निवृत्तिं च  
+जना **न विदुर्** आसुराः।  
+न शौचं नापि **चाचारो**  
+न **सत्यं** तेषु विद्यते॥16.7॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-प्रवृत्तिं विधिवाक्यं निवृत्तिं निषेधवाक्यं न विदुः। धर्माधर्मयोरिष्टानिष्टहेतुत्वज्ञानरहिता इत्यर्थः ॥७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम् ।  
-अपरस्परसम्भूतं किमन्यत् कामहैतुकम् ॥ ८ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-(There are) two kinds of created beings in this world, viz., the god-like and the demoniac.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम् ।  
-अपरस्परसम्भूतं किमन्यत् कामहैतुकम् ॥ ८ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वे आसुरी प्रकृतिवाले मनुष्य कहा करते हैं कि जगत् आश्रयरहित, सर्वथा असत्य और बिना ईश्वरके,[१] अपने-आप केवल स्त्री-पुरुषके संयोगसे उत्पन्न है, अतएव केवल काम ही इसका कारण है। इसके सिवा और क्या है?॥८॥  
-सम्बन्ध—ऐसे नास्तिक सिद्धान्तके माननेवालोंके स्वभाव और आचरण कैसे होते हैं? इस जिज्ञासापर अब भगवान् अगले चार श्लोकोंमें उनके लक्षणोंका वर्णन करते हैं—
-
-[१]:यहाँ आसुरी प्रकृतिवाले मनुष्योंकी मनगढ़ंत कल्पनाका वर्णन किया गया है। वे लोग ऐसा मानते हैं कि न तो इस चराचर जगत्‌का भगवान् या कोई धर्माधर्म ही आधार है तथा न इस जगत्‌की कोई नित्य सत्ता है अर्थात् न तो जन्मसे पहले या मरनेके बाद किसी भी जीवका अस्तित्व है एवं न कोई इसका रचयिता, नियामक और शासक ईश्वर ही है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-असत्यं सत्यवर्जितं जगत्प्राणिजातम्। तथाऽप्रतिष्ठं धर्माधर्माख्या प्रतिष्ठा आश्रयस्तच्छून्यम्। अनीश्वरम् अनियन्तृकम् आहुः। अपरस्परसम्भूतं “अपरस्पराः क्रियासातत्ये” इति सुट्। बीजाङ्कुरवत्परस्परकारणीभूतानां धर्माधर्मतद्वासनानां यत्सातत्यं तस्मात्सम्भूतम्। किमन्यल्लोकेऽस्ति न किञ्चिदपि धर्माद्यपेक्षया उत्पद्यते? किन्तु सर्वं कामहैतुकं स्त्रीपुंसयोर्मिथुनीभावः कामस्तदुत्थमेव। स्वभावादेव जन्तुर्जायते न त्वदृष्टादित्यर्थः ॥८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-एतां दृष्टिमवष्टभ्य नष्टात्मानो ऽल्पबुद्धयः ।  
-प्रभवन्त्य् उग्र-कर्माणः क्षयाय जगतोऽहिताः ॥ ९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/07_pravRtti~n_cha/)
 
-एतां दृष्टिमवष्टभ्य नष्टात्मानोऽल्पबुद्धयः ।  
-प्रभवन्त्युग्रकर्माणः क्षयाय जगतोऽहिताः ॥ ९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/07_pravRtti~n_cha.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/07_pravRtti~n_cha.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/07_pravRtti~n_cha.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/07_pravRtti~n_cha.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.8" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/08_asatyamapratiShTh.md">
 
-इस मिथ्या ज्ञानको अवलम्बन करके—जिनका स्वभाव नष्ट हो गया है तथा जिनकी बुद्धि मन्द है, वे सबका अपकार करनेवाले क्रूरकर्मी मनुष्य केवल जगत्‌के नाशके लिये ही समर्थ होते हैं[२]॥९॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.8 …{Loading}…</h2></summary>
 
-[२]:नास्तिक सिद्धान्तवाले मनुष्य आत्माकी सत्ता नहीं मानते, वे केवल देहवादी या भौतिकवादी ही होते हैं; इससे उनका स्वभाव भ्रष्ट हो जाता है, उनकी किसी भी सत्कार्यके करनेमें प्रवृत्ति नहीं होती। उनकी बुद्धि भी अत्यन्त मन्द होती है; वे जो कुछ निश्चय करते हैं, सब केवल भोग-सुखकी दृष्टिसे ही करते हैं। उनका मन निरन्तर सबका अहित करनेकी बात ही सोचा करता है, इससे वे अपना भी अहित ही करते हैं तथा मन, वाणी, शरीरसे चराचर जीवोंको डराने, दुःख देने और उनका नाश करनेवाले बड़े-बड़े भयानक कर्म ही करते रहते हैं।
++++(बहु-प्रमाण-तिरस्काराद्)+++ अ-सत्यम् अ-प्रतिष्ठं ते  
+**जगद् आहुर् अनीश्वरम्**।  
+अ-परस्-पर-सम्भूतं  
+किम् अन्यत् **काम-हैतुकम्**॥16.8॥+++(5)+++
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एतान्मनुपदोक्तां लौकायतिकानामभिप्रेतां दृष्टिमवष्टभ्य तामाश्रित्य नष्टात्मानः, कामादिवशेन नष्टधैर्याः। यतोऽल्पे क्षुद्रे दृष्टसुखे एव बुद्धिर्येषां तेऽल्पबुद्धयः। अहिताः हिंस्राः ॥९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः ।  
-मोहाद् गृहीत्वासद्‌ग्राहान् प्रवर्तन्ते ऽशुचिव्रताः ॥ १० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/08_asatyamapratiShTh/)
 
-The god-like have been described at length.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/08_asatyamapratiShTh.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/08_asatyamapratiShTh.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/08_asatyamapratiShTh.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/08_asatyamapratiShTh.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.9" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/09_etAn_dRShTimavaSh.md">
 
-काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः ।  
-मोहाद् गृहीत्वासद्‌ग्राहान् प्रवर्तन्तेऽशुचिव्रताः ॥ १० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.9 …{Loading}…</h2></summary>
+
+एतां दृष्टिम् अवष्टभ्य+++(=अवलम्ब्य)+++  
+नष्टात्मानो ऽल्प-बुद्धयः।  
+**प्रभवन्त्य् उग्र-कर्माणः**  
+क्षयाय जगतो ऽहिताः॥16.9॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वे दम्भ, मान और मदसे युक्त मनुष्य किसी प्रकार भी पूर्ण न होनेवाली कामनाओंका आश्रय लेकर, अज्ञानसे मिथ्या सिद्धान्तोंको ग्रहण करके और भ्रष्ट आचरणोंको धारण करके[३] संसारमें विचरते हैं॥१०॥
-
-[३]:जिनके खान-पान, रहन-सहन, बोल-चाल, व्यवसाय-वाणिज्य, देन-लेन और बर्ताव-व्यवहार आदि शास्त्रविरुद्ध और भ्रष्ट होते हैं, वे भ्रष्ट आचरणोंवाले कहे जाते हैं।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-असद्ग्राहान् वश्याकर्षणनिध्यञ्जनकायसिद्ध्यादिसाधनेषु असत्सु असमीचीनेषु ग्राहा निर्बन्धा अत्यन्ताभिनिवेशास्तान् गृहीत्वा अशुचीनि मद्यमांसादिसापेक्षाणि व्रतानि नियमविशेषा येषां ते तथाभूताः सन्तः कुमार्गप्रवर्तनेन प्रवर्तन्ते जगतः क्षयायेति सम्बन्धः ॥१०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-चिन्तामपरिमेयां च प्रलयान्ताम् उपाश्रिताः ।  
-कामोपभोगपरमा एतावदिति निश्चिताः ॥ ११ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/09_etAn_dRShTimavaSh/)
 
-Hear now, from me, O son of Pritha, about the demoniac. Persons of demoniac nature know not inclination or disinclination. Neither purity, nor good conduct, nor truth exist in them. They say that the universe is void of truth, of guiding principle, (and) of ruler; produced by the union of one another (male and female) from lust, and nothing else. Depending on this view, these men of lost selves, little intelligence, and fierce deeds, these enemies (of the world), are born for the destruction of the universe. Cherishing desires that are insatiable, and endued with hypocrisy, conceit and folly, they adopt false notions through delusion and engage in unholy practices. Cherishing boundless thoughts limited by death (alone), and regarding the enjoyment of (their) desires as the highest end, they are persuaded that that is all.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/09_etAn_dRShTimavaSh.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/09_etAn_dRShTimavaSh.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/09_etAn_dRShTimavaSh.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/09_etAn_dRShTimavaSh.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.10" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/10_kAmamAshritya_duS.md">
 
-चिन्तामपरिमेयां च प्रलयान्तामुपाश्रिताः ।  
-कामोपभोगपरमा एतावदिति निश्चिताः ॥ ११ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.10 …{Loading}…</h2></summary>
+
+कामम् आश्रित्य दुष्पूरं  
+दम्भ-मान-मदान्विताः।  
+मोहाद् गृहीत्वा ऽसद्-ग्राहान्  
+**प्रवर्तन्ते ऽशुचि-व्रताः**॥16.10॥+++(4)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-तथा वे मृत्युपर्यन्त रहनेवाली असंख्य चिन्ताओंका आश्रय लेनेवाले, विषयभोगोंके भोगनेमें तत्पर रहनेवाले और ‘इतना ही सुख है’ इस प्रकार माननेवाले होते हैं॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-चिन्तां योगक्षेमविषयाम्। प्रलयान्तां मरणावधिम्। एतावत् देह एवात्मा कामभोग एव पुरुषार्थ इतोऽन्यन्नास्ति इति निश्चिताः निश्चयवन्तः। तथा च बार्हस्पत्यं सूत्रं “चैतन्यविशिष्टः कामः पुरुषः”। “काम एवैकः पुरुषार्थः” इति च ॥११॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आशापाशशतैर्बद्धाः कामक्रोधपरायणाः ।  
-ईहन्ते कामभोगार्थमन्यायेनार्थ-सञ्चयान् ॥ १२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/10_kAmamAshritya_duS/)
 
-Fettered by the hundred nooses of hope, addicted to lust and wrath, they covet to obtain this wealth to-day,--This I will obtain later,--This wealth I have,--This (wealth) will be mine in addition,--This foe hath been slain by me,--I will slay even others,--I am lord,--I am the enjoyer,--I am successful, powerful, happy,--I am rich and of noble birth,--Who else is there that is like me?--I will sacrifice,--I will make gifts,--I will be merry,--thus deluded by ignorance,--tossed about by numerous thoughts, enveloped in the meshes of delusion, attached to the enjoyment of objects of desire, they sink into foul hell.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/10_kAmamAshritya_duS.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/10_kAmamAshritya_duS.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/10_kAmamAshritya_duS.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/10_kAmamAshritya_duS.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.11" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/11_chintAmaparimeyA~.md">
 
-आशापाशशतैर्बद्धाः कामक्रोधपरायणाः ।  
-ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान् ॥ १२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.11 …{Loading}…</h2></summary>
+
+**चिन्ताम्** अपरिमेयां च  
+प्रलयान्ताम् **उपाश्रिताः**।  
+कामोपभोग-परमा  
+"+++(जीवनम्)+++ एतावद्" इति निश्चिताः॥16.11॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वे आशाकी सैकड़ों फाँसियोंसे बँधे हुए[४] मनुष्य काम-क्रोधके परायण होकर विषय-भोगोंके लिये अन्यायपूर्वक धनादि पदार्थोंको संग्रह करनेकी चेष्टा करते रहते हैं[५]॥१२॥
-
-[४]:आसुरस्वभाववाले मनुष्य मनमें उठनेवाली कल्पनाओंकी पूर्तिके लिये भाँति-भाँतिकी सैकड़ों आशाएँ लगाये रहते हैं। उनका मन कभी किसी विषयकी आशामें लटकता है, कभी किसीमें खिंचता है और कभी किसीमें अटकता है; इस प्रकार आशाओंके बन्धनसे वे कभी छूटते ही नहीं। इसीसे उनको सैकड़ों आशाओंकी फाँसियोंसे बँधे हुए कहा गया है।
-
-[५]:विषय-भोगोंके उद्देश्यसे जो काम-क्रोधका अवलम्बन करके अन्यायपूर्वक अर्थात् चोरी, ठगी, डाका, झूठ, कपट, छल, दम्भ, मार-पीट, कूटनीति, जूआ, धोखेबाजी, विष-प्रयोग, झूठे मुकद्दमे और भय-प्रदान आदि शास्त्रविरुद्ध उपायोंके द्वारा दूसरोंके धनादिको हरण करनेकी चेष्टा करना है—यही विषय-भोगोंके लिये अन्यायसे अर्थसंचय करनेका प्रयत्न करना है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अन्यायेन परवञ्चनादिना अर्थसञ्चयान् धनराशीन् ईहन्ते लिप्सन्ते ॥१२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इदमद्य मया लब्धमिमं प्राप्स्ये मनोरथम्।  
-इदमस्तीदमपि मे भविष्यति पुनर्धनम् ॥ १३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/11_chintAmaparimeyA~/)
 
-Self-conceited, stubborn, filled with the pride and intoxication of wealth, they perform sacrifices that are nominally so, with hypocrisy and against the (prescribed) ordinance.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/11_chintAmaparimeyA~.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/11_chintAmaparimeyA~.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/11_chintAmaparimeyA~.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/11_chintAmaparimeyA~.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.12" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/12_AshApAshashatairb.md">
 
-इदमद्य मया लब्धमिमं प्राप्स्ये मनोरथम्।  
-इदमस्तीदमपि मे भविष्यति पुनर्धनम् ॥ १३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.12 …{Loading}…</h2></summary>
+
+आशा-पाश-शतैर् बद्धाः  
+काम-क्रोध-परायणाः।  
+**ईहन्ते** काम-भोगार्थम्  
+**अन्यायेनार्थ-सञ्चयान्**॥16.12॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वे सोचा करते हैं कि मैंने आज यह प्राप्त कर लिया है और अब इस मनोरथको प्राप्त कर लूँगा। मेरे पास यह इतना धन है और फिर भी यह हो जायगा॥१३॥
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-इदमद्य मया लब्धमिदं प्राप्स्ये मनोरथम्।  
-इदमस्तीदमपि मे भविष्यति पुनर्धनम् ॥१३॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-आशापाशान्विवृणोति -- इदमद्येति ॥१३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-असौ मया हतः शत्रुर्हनिष्ये चापरानपि।  
-ईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान्सुखी ॥ १४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/12_AshApAshashatairb/)
 
-Wedded to vanity, power, pride, lust and wrath, these revilers hate Me in their own bodies and those of others.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/12_AshApAshashatairb.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/12_AshApAshashatairb.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/12_AshApAshashatairb.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/12_AshApAshashatairb.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.13" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/13_idamadya_mayA.md">
 
-असौ मया हतः शत्रुर्हनिष्ये चापरानपि।  
-ईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान्सुखी ॥ १४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.13 …{Loading}…</h2></summary>
+
+इदम् अद्य मया **लब्धम्**,  
+इमं **प्राप्स्ये** मनो-रथम्।  
+इदम् **अस्तीदम्** अपि मे  
+**भविष्यति** पुनर् धनम्॥16.13॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वह शत्रु मेरे द्वारा मारा गया और उन दूसरे शत्रुओंको भी मैं मार डालूँगा। मैं ईश्वर हूँ, ऐश्वर्यको भोगनेवाला हूँ। मैं सब सिद्धियोंसे युक्त हूँ और बलवान् तथा सुखी हूँ[१]॥१४॥
-
-[१]:इससे यह भाव दिखलाया गया है कि अहंकारके साथ ही वे मानमें भी चूर रहते हैं, इससे ऐसा समझते हैं कि ‘संसारमें हमसे बड़ा और है ही कौन; हम जिसे चाहें; मार दें, बचा दें, जिसकी चाहें जड़ उखाड़ दें या रोप दें।’ अतः बड़े गर्वके साथ कहते हैं—‘अरे! हम सर्वथा स्वतन्त्र हैं, सब कुछ हमारे ही हाथोंमें तो है; हमारे सिवा दूसरा कौन ऐश्वर्यवान् है, सारे ऐश्वर्योंके स्वामी हमीं तो हैं। सारे ईश्वरोंके ईश्वर परम पुरुष भी तो हमीं हैं। सबको हमारी ही पूजा करनी चाहिये। हम केवल ऐश्वर्यके स्वामी ही नहीं, समस्त ऐश्वर्यका भोग भी करते हैं। हमने अपने जीवनमें कभी विफलताका अनुभव किया ही नहीं; हमने जहाँ हाथ डाला, वहीं सफलताने हमारा अनुगमन किया। हम सदा सफलजीवन हैं, परम सिद्ध हैं, भविष्यमें होनेवाली घटना हमें पहलेसे ही मालूम हो जाती है। हम सब कुछ जानते हैं, कोई बात हमसे छिपी नहीं है। इतना ही नहीं, हम बड़े बलवान् हैं; हमारे मनोबल या शारीरिक बलका इतना प्रभाव है कि जो कोई उसका सहारा लेगा, वही उस बलसे जगत्‌पर विजय पा लेगा। इन्हीं सब कारणोंसे हम परम सुखी हैं; संसारके सारे सुख सदा हमारी सेवा करते हैं और करते रहेंगे।’
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-क्रोधपरायणत्वं कामपरायणत्वं च पूर्वोत्तराभ्यामर्थाभ्यामाह -- असाविति। ईश्वरः समर्थः सर्वेषां निग्रहे। सिद्धः लब्धाखिलभोगसाधनः। बलवान् विषयोपभोगे समर्थः। अतएव सुखी ॥१४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आढ्योऽभिजनवानस्मि कोऽन्योऽस्ति सदृशो मया।  
-यक्ष्ये दास्यामि मोदिष्य इत्यज्ञानविमोहिताः ॥ १५ ॥  
-अनेकचित्तविभ्रान्ता मोहजालसमावृताः ।  
-प्रसक्ताः कामभोगेषु पतन्ति नरकेऽशुचौ ॥ १६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/13_idamadya_mayA/)
 
-These haters (of Me), cruel, the vilest among men, and unholy, I hurl continually down into demoniac wombs.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/13_idamadya_mayA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/13_idamadya_mayA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/13_idamadya_mayA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/13_idamadya_mayA.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.14" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/14_asau_mayA.md">
 
-आढ्योऽभिजनवानस्मि कोऽन्योऽस्ति सदृशो मया।  
-यक्ष्ये दास्यामि मोदिष्य इत्यज्ञानविमोहिताः ॥ १५ ॥  
-अनेकचित्तविभ्रान्ता मोहजालसमावृताः ।  
-प्रसक्ताः कामभोगेषु पतन्ति नरकेऽशुचौ ॥ १६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.14 …{Loading}…</h2></summary>
+
+असौ मया **हतः** शत्रुर्  
+**हनिष्ये** चापरान् अपि।  
+**ईश्वरो ऽहम्** अहं भोगी  
+सिद्धोऽहं बलवान् सुखी॥16.14॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मैं बड़ा धनी और बड़े कुटुम्बवाला हूँ। मेरे समान दूसरा कौन है? मैं यज्ञ करूँगा, दान दूँगा और आमोद-प्रमोद करूँगा। इस प्रकार अज्ञानसे मोहित रहनेवाले तथा अनेक प्रकारसे भ्रमित चित्तवाले मोहरूप जालसे समावृत और विषयभोगोंमें अत्यन्त आसक्त आसुरलोग महान् अपवित्र नरकमें गिरते हैं[२]॥१५-१६॥
-
-[२]:अभिप्राय यह है कि ऐसे मनुष्य कामोपभोगके लिये भाँति-भाँतिके पाप करते हैं और उनका फल भोगनेके लिये उन्हें विष्ठा, मूत्र, रुधिर, पीब आदि गंदी वस्तुओंसे भरे दुःखदायक कुम्भीपाक, रौरवादि घोर नरकोंमें गिरना पड़ता है।
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_आत्मसम्भाविताः_ ३_ स्तब्धा_ ४_ धनमानमदान्विताः ।_
-
-[३]:जो अपने ही मनसे अपने-आपको सब बातोंमें सर्वश्रेष्ठ, सम्मान्य, उच्च और पूज्य मानते हैं, वे ‘आत्मसम्भावित’ हैं।
-
-[४]:जो घमण्डके कारण किसीके साथ—यहाँतक कि पूजनीयोंके प्रति भी विनयका व्यवहार नहीं करते, वे ‘स्तब्ध’ हैं।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-आढ्यो धनी। अभिजनवान् कुलीनः । अज्ञानेन अविवेकेन मोहिताः विविधं भ्रमं प्रापिताः ॥१५॥
-
-अनेकं नास्ति एकं चिन्तनीयं यस्य तदनेकं बहुषु विषयेषु पूर्वोक्तेषु लग्नं चित्तं येषां ते अनेकचित्तास्ते च ते विभ्रान्ताश्च । किमिदमादौ साधनीयमिदमादौ साधनीयमिति विशेषेण भ्रान्त्याकुला अनेकचित्तविभ्रान्ताः। मोहः असत्स्वपि सद्बुद्धिस्तदेव जालं तेन सम्यगावृताः। प्रसक्ताः प्रकर्षेण लग्नाः। अशुचौ विण्मूत्रादिमये ॥१६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् ॥ १७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/14_asau_mayA/)
 
-यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् ॥ १७ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/14_asau_mayA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/14_asau_mayA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/14_asau_mayA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/14_asau_mayA.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.15" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/15_ADhyo-bhijanavAna.md">
 
-वे अपने-आपको ही श्रेष्ठ माननेवाले घमण्डी पुरुष धन और मानके मदसे युक्त होकर केवल नाममात्रके यज्ञोंद्वारा पाखण्डसे शास्त्रविधिरहित यजन करते हैं॥१७॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.15 …{Loading}…</h2></summary>
+
+आढ्यो **ऽभिजनवान् अस्मि**  
+**को ऽन्यो ऽस्ति** सदृशो मया।  
+यक्ष्ये, दास्यामि, मोदिष्य  
+इत्य् अ-ज्ञान-विमोहिताः॥16.15॥
+
 </details>
 
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-आत्मसम्भाविताः स्तब्धा धनमानमदान्विताः।  
-यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् ॥१७॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-आत्मनैवात्मानं महान्तं मन्यन्ते ते आत्मसम्भाविताः। स्तब्धाः अप्रणताः। धननिमित्तो मानो गर्वो मद उन्मत्तता ताभ्यामन्विताः धनमानमदान्विताः। नामयज्ञैर्नाममात्रैर्यज्ञैः। दम्भेन धर्मध्वजितया अविधिपूर्वकं यथोक्तधनज्ञानस्वयमृत्विक्पत्न्यादिशुद्धिरहितं यजन्ते ॥१७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अहंकारं बलं दर्पं कामं क्रोधं च संश्रिताः।
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/15_ADhyo-bhijanavAna/)
 
-अहंकारं बलं दर्पं कामं क्रोधं च संश्रिताः।
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/15_ADhyo-bhijanavAna.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/15_ADhyo-bhijanavAna.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/15_ADhyo-bhijanavAna.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/15_ADhyo-bhijanavAna.md"></div>
 </details>
 
-<details><summary>Misc Detail</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.16" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/16_anekachittavibhrA.md">
 
-_मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः_ ५_ ॥ १८ ॥_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.16 …{Loading}…</h2></summary>
 
-[५]:दूसरोंके दोष देखना, देखकर उनकी निन्दा करना, उनके गुणोंका खण्डन करना और गुणोंमें दोषारोपण करना एवं भगवान् और संत पुरुषोंमें भी दोष देखते रहना—इन सब दोषोंसे युक्त मनुष्यको ‘अभ्यसूयक’ कहते हैं।
+अनेकचित्त-विभ्रान्ता  
+मोह-जाल-समावृताः।  
+प्रसक्ताः काम-भोगेषु  
+**पतन्ति नरके** ऽशुचौ॥16.16॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वे अहंकार, बल, घमण्ड, कामना और क्रोधादिके परायण और दूसरोंकी निन्दा करनेवाले पुरुष अपने और दूसरोंके शरीरमें स्थित मुझ अन्तर्यामीसे द्वेष करनेवाले होते हैं[६]॥१८॥  
-सम्बन्ध—इस प्रकार सातवेंसे अठारहवें श्लोकोंतक आसुरीस्वभाववालोंके दुर्गुण और दुराचार आदिका वर्णन करके अब उन दुर्गुण-दुराचारोंमें त्याज्य-बुद्धि करानेके लिये अगले दो श्लोकोंमें भगवान् वैसे लोगोंकी घोर निन्दा करते हुए उनकी दुर्गतिका वर्णन करते हैं—
-
-[६]:सभीके अंदर अन्तर्यामीरूपसे परमेश्वर स्थित हैं। अतः किसीसे विरोध या द्वेष करना, किसीका अहित करना और किसीको दुःख पहुँचाना अपने और दूसरोंके शरीरमें स्थित परमेश्वरसे ही द्वेष करना है।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अहङ्कारं बलं दर्पं कामं क्रोधं च संश्रिताः।  
-मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः ॥१८॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अहङ्कारोऽहमेव सर्वश्रेष्ठ इति बुद्धिः। बलं शारीरं धनाभिजननिमित्तं च। दर्पं परावज्ञाम्। कामं क्रोधं च संश्रिताः। मां सर्वदेहेषु प्रविष्टम्। आत्मदेहे स्वदेहशोषणेन ‘कर्षयन्तः शरीरस्थं भूतग्राममचेतसः। मां चैवान्तःशरीरस्थं तान्विद्ध्यासुरनिश्चयान्’ इति वक्ष्यमाणदिशा परदेहे च हिंसादिना प्रद्विषन्तः। अभ्यसूयकाः सर्वत्र गुणेषु वेदोक्तेषु शमादिषु अशक्तत्वादिलक्षणं दोषमारोपयन्तः ॥१८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तानहं द्विषतः क्रूरान् संसारेषु नराधमान्।  
-क्षिपाम्यजस्रमशुभान् आसुरीष्वेव योनिषु ॥ १९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/16_anekachittavibhrA/)
 
-तानहं द्विषतः क्रूरान् संसारेषु नराधमान्।  
-क्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु ॥ १९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/16_anekachittavibhrA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/16_anekachittavibhrA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/16_anekachittavibhrA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/16_anekachittavibhrA.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.17" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md">
 
-उन द्वेष करनेवाले पापाचारी और क्रूरकर्मी नराधमोंको मैं संसारमें बार-बार आसुरी योनियोंमें[७] ही डालता हूँ॥१९॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.17 …{Loading}…</h2></summary>
 
-[७]:सिंह, बाघ, सर्प, बिच्छू, सूअर, कुत्ते और कौए आदि जितने भी पशु, पक्षी, कीट, पतंग हैं—ये सभी आसुरी योनियाँ हैं।
+आत्म-सम्भाविताः स्तब्धा  
+धन-मान-मदान्विताः।  
+**यजन्ते नाम-यज्ञैस्** ते  
+दम्भेनाविधि-पूर्वकम्॥16.17॥+++(5)+++
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
+</div>
 
-तेषां फलमाह -- तानिति। सर्वभूतसमोऽप्यहं तान् वेदोक्तशासनातिगान् भूतद्रोहकर्तॄन्। अहमन्तरात्मा न तु तटस्थो येन मम वैषम्यं स्यात्। पूर्वसंस्कारात्ते तथैव पापं कुर्वन्ति तदनुरूपं फलं च प्राप्नुवन्तीत्यर्थः ॥१९॥
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.18" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/18_ahankAram_balam.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.18 …{Loading}…</h2></summary>
+
+अहङ्कारं बलं दर्पं  
+कामं क्रोधं च संश्रिताः।  
+**माम्** आत्म-पर-देहेषु  
+**प्रद्विषन्तो** ऽभ्यसूयकाः॥16.18॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/18_ahankAram_balam/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/18_ahankAram_balam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/18_ahankAram_balam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/18_ahankAram_balam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/18_ahankAram_balam.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.19" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/19_tAnahan_dviShataH.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.19 …{Loading}…</h2></summary>
+
+तान् अहं द्विषतः क्रूरान्  
+**संसारेषु** नराधमान्।  
+**क्षिपाम्य्** अजस्रम् अशुभान्  
+आसुरीष्व् एव योनिषु॥16.19॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/19_tAnahan_dviShataH/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/19_tAnahan_dviShataH.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/19_tAnahan_dviShataH.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/19_tAnahan_dviShataH.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/19_tAnahan_dviShataH.md"></div>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - 16.20</summary>
 
 आसुरीं योनिमापन्ना मूढा जन्मनि जन्मनि।  
 मामप्राप्यैव कौन्तेय ततो यान्त्यधमां गतिम् ॥ २० ॥
@@ -651,149 +522,156 @@ _मामात्मपरदेहेषु प्रद्विषन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/20_asurIM_yonimApann/)
 
-आसुरीं योनिमापन्ना मूढा जन्मनि जन्मनि।  
-मामप्राप्यैव कौन्तेय ततो यान्त्यधमां गतिम् ॥ २० ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/20_asurIM_yonimApann.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/20_asurIM_yonimApann.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/20_asurIM_yonimApann.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/20_asurIM_yonimApann.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.21" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/21_trividhan_narakas.md">
 
-हे अर्जुन! वे मूढ़ मुझको न प्राप्त होकर[१] जन्म-जन्ममें आसुरी योनिको प्राप्त होते हैं, फिर उससे भी अति नीच गतिको ही प्राप्त होते हैं अर्थात् घोर नरकोंमें पड़ते हैं॥२०॥  
-सम्बन्ध—आसुरस्वभाववाले मनुष्योंको लगातार आसुरी योनियोंके और घोर नरकोंके प्राप्त होनेकी बात सुनकर यह जिज्ञासा हो सकती है कि उनके लिये इस दुर्गतिसे बचकर परम गतिको प्राप्त करनेका क्या उपाय है; इसपर कहते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.21 …{Loading}…</h2></summary>
 
-[१]:मनुष्ययोनिमें जीवको भगवत्प्राप्तिका अधिकार है। इस अधिकारको प्राप्त होकर भी जो मनुष्य इस बातको भूलकर, दैव-स्वभावरूप भगवत्प्राप्तिके मार्गको छोड़कर आसुरस्वभावका अवलम्बन करते हैं, वे मनुष्य-शरीरका सुअवसर पाकर भी भगवान्‌को नहीं पा सकते—यही भाव दिखलानेके लिये भगवान्‌ने अपनेको न पानेकी बात कही है।
+त्रि-विधं नरकस्येदं  
+द्वारं नाशनम् आत्मनः।  
++++(अधर्म्यम् अज्ञानपूर्वकं)+++ **कामः क्रोधस् तथा लोभस्**+++(=कामप्राप्ताव् अप्य् असन्तुष्टिः)+++  
+तस्माद् एतत् त्रयं **त्यजेत्**॥16.21॥+++(5)+++
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-आसुरयोनिप्राप्तेरपि फलमाह -- आसुरीमिति। अधमां नारकीम्। तिर्यक्स्थावरादिरूपां वा ॥२०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः।  
-कामः क्रोधस्तथा लोभस्तस्मादेतत् त्रयं त्यजेत् ॥ २१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/21_trividhan_narakas/)
 
-Coming into demoniac wombs, deluded birth after birth, they, O son of Kunti, without attaining to Me go down to the vilest state. Three-fold is the way to hell, ruinous to the self, viz., lust, wrath, likewise avarice. Therefore, these three, one should renounce. Freed from these three gates of darkness, a man, O son of Kunti, works out his own welfare, and then repairs to his highest goal. He who, abandoning the ordinances of the scriptures, acts only under the impulses of desire, never attains to perfection, nor happiness, nor the highest goal.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/21_trividhan_narakas.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/21_trividhan_narakas.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/21_trividhan_narakas.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/21_trividhan_narakas.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.22" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/22_etairvimuktaH_kau.md">
 
-त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः।  
-कामः क्रोधस्तथा लोभस्तस्मादेतत् त्रयं त्यजेत् ॥ २१ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.22 …{Loading}…</h2></summary>
+
+एतैर् विमुक्तः कौन्तेय  
+तमो-द्वारैस् त्रिभिर् नरः।  
+आचरत्य् आत्मनः श्रेयस्  
+ततो **याति परां गतिम्**॥16.22॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-काम, क्रोध तथा लोभ—ये तीन प्रकारके नरकके द्वार आत्माका नाश करनेवाले अर्थात् उसको अधोगतिमें ले जानेवाले हैं[२]। अतएव इन तीनोंको त्याग देना चाहिये॥२१॥
-
-[२]:स्त्री, पुत्र आदि समस्त भोगोंकी कामनाका नाम ‘काम’ है; इस कामनाके वशीभूत होकर ही मनुष्य चोरी, व्यभिचार और अभक्ष्य-भोजनादि नाना प्रकारके पाप करते हैं। मनके विपरीत होनेपर जो उत्तेजनामय वृत्ति उत्पन्न होती है, उसका नाम ‘क्रोध’ है; क्रोधके आवेशमें मनुष्य हिंसा-प्रतिहिंसा आदि भाँति-भाँतिके पाप करते हैं। धनादि विषयोंकी अत्यन्त बढ़ी हुई लालसाको ‘लोभ’ कहते हैं। लोभी मनुष्य उचित अवसरपर धनका त्याग नहीं करते एवं अनुचितरूपसे भी उपार्जन और संग्रह करनेमें लगे रहते हैं; इसके कारण उनके द्वारा झूठ, कपट, चोरी और विश्वासघात आदि बड़े-बड़े पाप बन जाते हैं। मनुष्य जबसे काम, क्रोध, लोभके वशमें होते हैं, तभीसे वे अपने विचार, आचरण और भावोंमें गिरने लगते हैं। काम, क्रोध और लोभके कारण उनसे ऐसे कर्म होते हैं, जिनसे उनका शारीरिक पतन हो जाता है, मन बुरे विचारोंसे भर जाता है, बुद्धि बिगड़ जाती है, क्रियाएँ सब दूषित हो जाती हैं और इसके फलस्वरूप उनका वर्तमान जीवन सुख, शान्ति और पवित्रतासे रहित होकर दुःखमय बन जाता है तथा मरनेके बाद उनको आसुरी योनियोंकी और नरकोंकी प्राप्ति होती है। इसीलिये इन त्रिविध दोषोंको ‘नरकके द्वार और आत्माका नाश करनेवाले’ बतलाया गया है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-सङ्क्षेपमासुर्याः सम्पत्तेराह -- त्रिविधमिति ॥२१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-एतैर्विमुक्तः कौन्तेय तमो-द्वारैस्त्रिभिर् नरः ।  
-आचरत्यात्मनः श्रेयस्ततो याति परां गतिम् ॥ २२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/22_etairvimuktaH_kau/)
 
-Therefore, the scriptures should be thy authority in determining what should be done and what should not be done.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/22_etairvimuktaH_kau.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/22_etairvimuktaH_kau.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/22_etairvimuktaH_kau.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/22_etairvimuktaH_kau.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.23" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/23_yaH_shAstravidhim.md">
 
-एतैर्विमुक्तः कौन्तेय तमोद्वारैस्त्रिभिर्नरः ।  
-आचरत्यात्मनः श्रेयस्ततो याति परां गतिम् ॥ २२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.23 …{Loading}…</h2></summary>
+
+यः **शास्त्र-विधिम् उत्सृज्य**  
+वर्तते काम-कार-तः।  
+न स सिद्धिम् अवाप्नोति  
+**न सुखं** न परां गतिम्॥16.23॥+++(5)+++
+
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+> यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः।  
+न स सिद्धिमवाप्नोति न सुखं न परां गतिम्॥16.23॥
+॥16.23॥ --,
+
+> "यः शास्त्रविधिं" शास्त्रं= वेदः तस्य विधिं कर्तव्याकर्तव्यज्ञानकारणं विधिप्रतिषेधाख्यम्" 
+
+इति शङ्करः।
+
+> "शास्त्रविधिं वेदविहितं धर्ममुत्सृज्य यः कामकारतो यथेच्छं वर्तते स सिद्धिं तत्त्वज्ञानं न प्राप्नोति।" 
+
+इति श्रीधरस्वामी।
+
+> "उत्सृज्याश्रद्धया परित्यज्य **कामकारतः** स्वेच्छामात्रेण **वर्तते** विहितमपि नाचरति निषिद्धमप्याचरति यः **सः** सं**सिद्धिं** पुरुषार्थप्राप्तियोग्यामन्तःकरणशुद्धिं कर्माणि कुर्वन्नपि नाप्नोति। न **सुखमै**हिकं, नापि **परां** प्रकृष्टां **गतिं** स्वर्गं मोक्षं वा।" 
+
+इति मधुसूदनसरस्वती ।
+
+> तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ।  
+> ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि॥16.24॥
+
+> "यस्माच्छास्त्र-विमुखतया कामाधीनप्रवृत्तिर् ऐहिक-पारत्रिक-सर्वपुरुषार्थायोग्या तस्मा**त्ते** तव श्रेयोऽर्थिनः **कार्याकार्यव्यवस्थितौ** … **शास्त्रं** वेदतदुपजीविस्मृतिपुराणादिकमेव बोधकं **प्रमाणं** नान्यत् स्वोत्प्रेक्षा\-बुद्धवाक्यादी\-त्यभिप्रायः। " 
+
+\- भगवद्गीतायां‌ 16.24 इत्यत्र मधुसूदनसरस्वती 
+
+> "वेदः कृत्स्नोऽधिगन्तव्यः सरहस्यो द्विजन्मना \[मनुः2।165\] इति विधिरुत्सृष्टो हि तैः। ये वै वेदं न पठन्ते न चार्थं वेदोज्झांस्तान्विद्धि सानूनबुद्धीन् इति माधुच्छन्दसश्रुतिः। " 
+
+इति स्मारयति मध्वः 16.25 इत्यत्र।  
+जयतीर्थः \- 
+
+> "अर्थज्ञानपर्यन्तोऽयं विधिः। अयं च सर्वान्द्विजन्मनः प्राप्तस्तैरज्ञानिभिरुत्सृष्टश्च अतोऽज्ञात्वेति युक्तमित्यर्थः। अत्र श्रुतिसम्मतिं चाऽऽह"।
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! इन तीनों नरकके द्वारोंसे मुक्त पुरुष अपने कल्याणका आचरण करता है,[३] इससे वह परमगतिको जाता है अर्थात् मुझको प्राप्त हो जाता है॥२२॥  
-सम्बन्ध—जो उपर्युक्त दैवीसम्पदाका आचरण न करके अपनी मान्यताके अनुसार कर्म करता है, वह परमगतिको प्राप्त होता है या नहीं? इसपर कहते हैं—
-
-[३]:काम, क्रोध और लोभ आदि आसुरीसम्पदाका त्याग करके शास्त्रप्रतिपादित सद्‌गुण और सदाचाररूप दैवीसम्पदाका निष्कामभावसे सेवन करना ही कल्याणके लिये आचरण करना है।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-कामादित्रयत्यागे किं स्यादत आह -- एतैरिति। तमोद्वारैः तमसो नरकस्य दुःखमोहात्मकस्य द्वारभूतैर्विमुक्तः सन्। आत्मनः श्रेयः कल्याणं भगवदाराधनादिकमाचरति। ततः परां गतिं मोक्षं याति तस्मात्कामादित्रयं त्यजेदिति ॥२२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः।  
-न स सिद्धिमवाप्नोति न सुखं न परां गतिम्॥२३॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/23_yaH_shAstravidhim/)
 
-It behoveth thee to do work here, having ascertained what hath been declared by the ordinances of the scriptures.'" [^g6_6_40_1_n1] [^g6_6_40_1_n2] [^g6_6_40_1_n3]
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/23_yaH_shAstravidhim.md"></div>
 
-[^g6_6_40_1_n1]: I adopt Sankara's explanation of the last compound of the first line of this sloka, Sreedhara explains it differently.
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/23_yaH_shAstravidhim.md"></div>
 
-[^g6_6_40_1_n2]: Prabritti I render "inclination" and Nivritti as "disinclination." The inclination is, as all the commentators explain, towards righteous actions, and the disinclination,--consequently, is about all unrighteous actions. K. T. Telang renders these words as "action" and "inaction". Mr. Davies, following the French version of Burnouf, takes them to mean "the creation and its end."
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/23_yaH_shAstravidhim.md"></div>
 
-[^g6_6_40_1_n3]: Sankara seems to connect the genitive Jagatas with achitas Sreedhara connects it (which is natural) with Kshayaya, which I accept.
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/23_yaH_shAstravidhim.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 16.24" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/16_daivAsura-sampad-vib/24_tasmAchChAstram.md">
 
-यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः।  
-न स सिद्धिमवाप्नोति न सुखं न परां गतिम्॥२३॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 16.24 …{Loading}…</h2></summary>
+
+तस्माच् **छास्त्रं प्रमाणं ते**  
+कार्याकार्य-व्यवस्थितौ।  
+ज्ञात्वा शास्त्र-विधानोक्तं  
+कर्म कर्तुम् इहार्हसि॥16.24॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो पुरुष शास्त्रविधिको त्यागकर अपनी इच्छासे मनमाना आचरण करता है, वह न सिद्धिको प्राप्त होता है, न परमगतिको और न सुखको ही[४]॥२३॥
-
-[४]:वेद और वेदोंके आधारपर रचित स्मृति, पुराण, इतिहासादि सभीका नाम शास्त्र है। आसुरीसम्पदाके आचार-व्यवहार आदिके त्यागका और दैवीसम्पदारूप कल्याणकारी गुण-आचरणोंके सेवनका ज्ञान शास्त्रोंसे ही होता है। कर्तव्य और अकर्तव्यका ज्ञान करानेवाले शास्त्रोंके विधानकी अवहेलना करके अपनी बुद्धिसे अच्छा समझकर जो मनमाने तौरपर मान-बड़ाई-प्रतिष्ठा आदि किसीकी भी इच्छाविशेषको लेकर आचरण करना है, यही शास्त्रविधिको त्यागकर मनमाना आचरण करना है। ऐसे कर्म करनेवाले कर्ताको कोई भी फल नहीं मिलता अर्थात् परमगति नहीं मिलती—इसमें तो कहना ही क्या है, लौकिक अणिमादि सिद्धि और स्वर्गप्राप्तिरूप सिद्धि भी नहीं मिलती एवं संसारमें सात्त्विक सुख भी नहीं मिलता।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-न केवलं काष्ठतपस्विवत्कामादित्यागमात्रेणोच्छास्त्रवर्ती सिध्यतीत्याह -- य इति। शास्त्रविधिं शास्त्रेण इष्टसाधनतयाऽनिष्टसाधनतया च ज्ञापितं “ब्राह्मणो यजेत”, “न सुरां पिबेत्” इत्यादिना विहितं निषिद्धं च उत्सृज्य विहितमकरणेन निषिद्धमाचरणेन च उत्सृज्य यो वर्तते कामकारत इच्छया स सिद्धिं चित्तशुद्धिं,सुखं वैराग्यादिजनितां तृप्तिं परां गतिं मोक्षं च नावाप्नोति ॥२३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तस्माच्छास्त्रं प्रमाणं ते कार्याकार्य-व्यवस्थितौ।  
-ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि ॥ २४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/16_daivAsura-sampad-vib/24_tasmAchChAstram/)
 
-तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ।  
-ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि ॥ २४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/24_tasmAchChAstram.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/24_tasmAchChAstram.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/16_daivAsura-sampad-vib/24_tasmAchChAstram.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/16_daivAsura-sampad-vib/24_tasmAchChAstram.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इससे तेरे लिये इस कर्तव्य और अकर्तव्यकी व्यवस्थामें शास्त्र ही प्रमाण है। ऐसा जानकर तू शास्त्रविधिसे नियत कर्म ही करनेयोग्य है[१]॥२४॥
-
-[१]:इससे यह भाव दिखलाया गया है कि क्या करना चाहिये और क्या नहीं करना चाहिये—इसकी व्यवस्था श्रुति, वेदमूलक स्मृति और पुराण-इतिहासादि शास्त्रोंसे प्राप्त होती है। अतएव इस विषयमें मनुष्यको मनमाना आचरण न करके शास्त्रोंको ही प्रमाण मानना चाहिये अर्थात् इन शास्त्रोंमें जिन कर्मोंके करनेका विधान है, उनको करना चाहिये और जिनका निषेध है, उन्हें नहीं करना चाहिये। तथा उन शास्त्रविहित शुभ कर्मोंका आचरण भी निष्कामभावसे ही करना चाहिये, क्योंकि शास्त्रोंमें निष्कामभावसे किये हुए शुभ कर्मोंको ही भगवत्प्राप्तिमें हेतु बतलाया है।
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 
@@ -804,10 +682,4 @@ It behoveth thee to do work here, having ascertained what hath been declared by 
 
 इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्भगवद्‌गीतापर्वके अन्तर्गत ब्रह्मविद्या एवं योगशास्त्ररूप श्रीमद्भगवद्‌गीतोपनिषद, श्रीकृष्णार्जुनसंवादमें दैवासुरसम्पद्‌विभागयोग नामक सोलहवाँ अध्याय पूरा हुआ॥१६॥ भीष्मपर्वमें चालीसवाँ अध्याय पूरा हुआ॥४०॥
 </details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-यस्माच्छास्त्रातिगः शुद्ध्यादिकं त्रयं नाप्नोति तस्मात्ते तव शुद्ध्यादिकामस्य शास्त्रमेव प्रमाणं किं कार्यं किं न कार्यमित्यस्यां व्यवस्थायाम्। एवं ज्ञात्वा शास्त्रम् इदं कर्तव्यमिदं न कर्तव्यमिति शासनं वेदाज्ञारूपम् । विधानं च तदुल्लङ्घने प्रतिसमाधानम्। अग्निहोत्राद्यकरणेऽयं दोषस्तत्परिहारार्थमिदं कृच्छ्रादिकं प्रायश्चित्तम्। ब्रह्महत्यादिकरणेऽयं दोषस्तत्परिहारार्थमिदमश्वमेधादि अन्यद्वा प्रायश्चित्तम्। शास्त्रं च विधानं च ताभ्यामुक्तं कर्म इह मनुष्यलोके कर्तुमर्हसि। लोकान्तरे कर्मस्वनधिकारं दर्शयितुमिहेत्युक्तं तदेवं शास्त्रानुवर्तिन एव चित्तशुद्ध्यादिकं नान्यस्येति सिद्धम् ॥२४॥
 </details>
-</details>
-

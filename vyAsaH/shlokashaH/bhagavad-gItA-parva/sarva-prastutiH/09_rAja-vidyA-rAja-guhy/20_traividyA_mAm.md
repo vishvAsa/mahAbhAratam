@@ -16,12 +16,18 @@ title = "20 त्रैविद्या माम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/20_traividyA_mAm.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 त्रैविद्या मां सोमपाः पूतपापा  
 यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते।  
 ते पुण्यमासाद्य सुरेन्द्रलोक  
 मश्नन्ति दिव्यान्दिवि देवभोगान्॥9.20॥
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+त्रैविद्या मां सोमपाः पूतपापा यज्ञेरिष्ट्वा स्वर्गतिं प्रार्थयन्ते ।  
+ते पुण्यमासाद्य सुरेन्द्रलोकमश्नन्ति दिव्यान्दिवि देवभोगान् ॥ २० ॥
 </details>
 </details>
 
@@ -35,6 +41,7 @@ title = "20 त्रैविद्या माम्"
 ॥9.20॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥9.20॥ "सदसच्चाहमर्जुन" इत्य् अस्यानन्तरं "त्रैविद्याः" इत्यादिकम् असङ्गतम् इति शङ्कायां  
@@ -50,6 +57,7 @@ title = "20 त्रैविद्या माम्"
 ऋग्-यजुः-साम-रूपास् तिस्रो विद्यास् त्रिविद्यम्; केवलं त्रिविद्य-निष्ठाः **त्रैविद्याः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The three Vedas consist of the Rk, Yajus and Saman. The followers of the three Vedas are called 'Trai-vidyah',
@@ -70,6 +78,7 @@ The three Vedas consist of the Rk, Yajus and Saman. The followers of the three V
 त्रय्यन्त-निष्ठा हि महात्मानः पूर्वोक्त-प्रकारेणाखिल-वेद-वेद्यं माम् एव ज्ञात्वा, अति-मात्र-मद्-भक्ति-कारित-कीर्तनादिभिर् ज्ञान-यज्ञेन च मद्-एक-प्राप्या माम् एवोपासते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 but they are not devoted to Vedanta (or Trayyanta). The great souls, who rely on Vedanta, know Me, as mentioned before, to be the only object to be known from all the Vedas. Considering Me as the highest object of attainment, they worship Me through singing My names etc., caused by deep devotion to Me, and also through the sacrifice of knowledge.
@@ -97,6 +106,7 @@ but they are not devoted to Vedanta (or Trayyanta). The great souls, who rely on
 त्रैविद्यास् तु वेद-प्रतिपाद्य-केवलेन्द्रादि-याग-शिष्ट-सोमान् पिबन्तः **पूत-पापाः** स्वर्गादि-प्राप्ति-विरोधि-पापात् पूतास्
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 But the followers of the three Vedas drink the Soma beverage, forming the remainder of sacrifices in honour of Indra and other divinities, as prescribed by the Vedas. They are thery purified of evil that stand in the way of attainment of heaven.
@@ -117,6 +127,7 @@ But the followers of the three Vedas drink the Soma beverage, forming the remain
 तैः केवलेन्द्रादि-दैवत्यतयानुसंहितैर् **यज्ञैर्** वस्तुतस् तद्-रूपं **माम् इष्ट्वा**, तथावस्थितं माम् अजानन्तः **स्वर्गतिं प्रार्थयन्ते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In these sacrifices, in which Indra etc., are regarded as divinties, they really worship Me in the forms of these divinities. They 'however' do not know that I abide in them in that way, and so they pray for the way to heaven etc.
@@ -138,6 +149,7 @@ In these sacrifices, in which Indra etc., are regarded as divinties, they really
 **ते पुण्यं** दुःखासम्भिन्नं **सुरेन्द्र-लोकं** प्राप्य तत्र **दिव्यान् देव-भोगान्** अश्नन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 After attaining the world of Indra, which is free from unhappiness, they enjoy everywhere the divine pleasures.
@@ -817,6 +829,13 @@ enjoyments there. The word गतागति shows it is like a flood and innum
 
 causes cannot be even expressed.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those who are well-versed in the three Vedha-s (Ruk, Yajur and Saama) get purified by drinking the Soma Juice (by doing the Yajna-s) and worship Me to reach the Heavens (Swarga-Loka). Reaching the Heavens, the place of the Chief of the gods (Indhra), they will enjoy all the celestial pleasures of gods until all the puNya-phalam of their meritorious deeds is exhausted.
+
+(the first half of the 3 Vedha-s – Ruk, Yajur and Saama, deals with the Karma-Kaanda, for desire-motivated worship, that can, at the most get us Swarga-loka to enjoy all the celestial pleasures, which are limited to the extent of our PuNya-Karma-s - positive actions. But, Vedhaantha – Upanishath-s, the second half of the Vedha-s, deals with how to attain Salvation that is Eternal, through Pure Bhakthi Yoga or SaraNaagathi).
+</details>
 </details>
 
 </div>
@@ -828,102 +847,80 @@ causes cannot be even expressed.
 
 ॥9.20॥ --,**त्रैविद्याः** ऋग्यजुः-साम-विदः **मां** वस्वादि-देव-रूपिणं **सोमपाः** सोमं पिबन्तीति सोमपाः;  
 तेनैव सोम-पानेन **पूत-पापाः** शुद्ध-किल्बिषाः; **यज्ञैः** अग्निष्टोमादिभिः **इष्ट्वा**  
-पूजयित्वा **स्वर्गतिं** स्वर्ग-गमनं स्वरेव गतिः स्वर्गतिः ताम्; **प्रार्थयन्ते।** **ते** च **पुण्यं** पुण्य-फलम् **आसाद्य**  
-संप्राप्य **सुरेन्द्र-लोकं** शत-क्रतोः स्थानम् **अश्नन्ति** भुञ्जते **दिव्यान् दिवि** भवान् अप्राकृतान् **देव-भोगान्** देवानां भोगान्॥
-</details>
+पूजयित्वा **स्वर्गतिं** स्वर्ग-गमनं स्वरेव गतिः स्वर्गतिः ताम्; **प्रार्थयन्ते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.20॥ --,**त्रैविद्याः** ऋग्यजुःसामविदः **मां** वस्वादिदेवरूपिणं **सोमपाः** सोमं पिबन्तीति सोमपाः; तेनैव सोमपानेन **पूतपापाः** शुद्धकिल्बिषाः; **यज्ञैः** अग्निष्टोमादिभिः **इष्ट्वा** पूजयित्वा **स्वर्गतिं** स्वर्गगमनं स्वरेव गतिः स्वर्गतिः ताम्; **प्रार्थयन्ते।** **ते** च **पुण्यं** पुण्यफलम् **आसाद्य** संप्राप्य **सुरेन्द्रलोकं** शतक्रतोः स्थानम् **अश्नन्ति** भुञ्जते **दिव्यान् दिवि** भवान् अप्राकृतान् **देवभोगान्** देवानां भोगान्॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.20 Those, again, who are ignorant and desirous of pleasures,
-trai-vidyah, who are versed in the three Vedas, who know the Rk, Yajus
-and Sama Vedas; somapah, who are drinkers of Soma; and who, as a result
-of that very drinking of Soma, are puta-papah, purified of sin;
-prarthayante, pray for; the svargatim, heavenly goal, the attainment of
-heaven-heaven itself being the goal \[Ast. adds this portion-svareva
-gatih, heaven itself being the goal.-Tr.\]-; istva, by worshipping; mam,
-Me, existing in the forms of gods such as the Vasus and others; yajnaih,
-through sacrifices such as the Agnistoma etc. And asadya, having
-reached; surendra-lokam, the place (world) of the kind of gods, of
-Indra; (which is) punyam, the result of righteousness; te, they;
-asnanti, enjoy; divi, in heaven; the devyan, divine, heavenly,
-supernatural;; deva-bhogan, pleasures of gods.
+9.20 Those, again, who are ignorant and desirous of pleasures, trai-vidyah, who are versed in the three Vedas, who know the Rk, Yajus and Sama Vedas; somapah, who are drinkers of Soma; and who, as a result of that very drinking of Soma, are puta-papah, purified of sin; prarthayante, pray for; the svargatim, heavenly goal, the attainment of heaven-heaven itself being the goal \[Ast. adds this portion-svareva gatih, heaven itself being the goal.-Tr.\]-; istva, by worshipping; mam, Me, existing in the forms of gods such as the Vasus and others; yajnaih, through sacrifices such as the Agnistoma etc.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.20॥ परंतु जो विषयवासनायुक्त अज्ञानी --, ऋक्; यजु और साम -- इन तीनों
-वेदोंको जाननेवाले; सोमरसका पान करनेवाले और पापरहित हुए अर्थात् सोमरसका
-पान करनेसे जिनके पाप नष्ट हो गये हैं ऐसे सकाम पुरुष वसु आदि देवोंके
-रूपमें स्थित मुझ परमात्माका अग्निष्टोमादि यज्ञोंद्वारा पूजन करके
-स्वर्गप्राप्तिकी इच्छा करते हैं। वे अपने पुण्यके फलस्वरूप इन्द्रके
-स्थानको पाकर स्वर्गमें देवताओंके दिव्य भोगोंको भोगते हैं अर्थात्
-देवताओंके जो स्वर्गमें होनेवाले अप्राकृत भोग हैं उनको भोगते हैं।
+॥9.20॥ परंतु जो विषयवासनायुक्त अज्ञानी --, ऋक्; यजु और साम -- इन तीनों वेदोंको जाननेवाले; सोमरसका पान करनेवाले और पापरहित हुए अर्थात् सोमरसका पान करनेसे जिनके पाप नष्ट हो गये हैं ऐसे सकाम पुरुष वसु आदि देवोंके रूपमें स्थित मुझ परमात्माका अग्निष्टोमादि यज्ञोंद्वारा पूजन करके स्वर्गप्राप्तिकी इच्छा करते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.20॥ भगवद्-भक्तानाम् अपि निष्कामाना(णा)मेव मुक्तिर् इति दर्शयितुं सकामानां
-पुंसां संसारम् अवतारयति -- **ये पुनर् इति।** तिस्रो विद्या अधीयते विदन्तीति
-वा; त्रैविद्या वेद-विदस् तद् आह -- **ऋग् इति।** वस्वादीत्यादि-शब्देन
-सवन-द्वयेशानाद् इत्यारुद्राश् च गृह्यन्ते।  
-शुद्ध-किल्बिषाः निरस्त-पापा इति
-यावत्।
+॥9.20॥ भगवद्-भक्तानाम् अपि निष्कामाना(णा)मेव मुक्तिर् इति दर्शयितुं सकामानां पुंसां संसारम् अवतारयति -- **ये पुनर् इति।** तिस्रो विद्या अधीयते विदन्तीति वा; त्रैविद्या वेद-विदस् तद् आह -- **ऋग् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+रिक्, यजुर्, सामम् ऎऩप्पडुम् मूऩ्ऱु वेदङ्गळैयुम् अऱिन्द वर्गळायुम् सोमबाऩत्तैप् परुगियवर्गळायुम् सोमबाऩत्तैप् परुगियदाल् पाबमऱ्ऱवर्गळायुम् उळ्ळ सगामबुरुषर्गळ् वसु मुद लिय तेवर्गळुडैय रूबत्तिल् इरुक्कुम् परमात्मावागिय ऎऩ्ऩै अक्ऩिष्टोमादि यक्ञङ्गळ् मूलमाग पूजै सॆय्दु सुवर्गत्तै अडैवदऱ्कु पिरार्त्तिक्किऱार्गळ्। अवर्गळ् नूऱुयागमुडैय इन् दिरऩदु उलगै पुण्यत्तिऩ् पयऩाग अडैन्दु अङ्गुळ्ळ तिव्य माऩ तेवर्गळुडैय पोगङ्गळै अऩुबविक्किऱार्गळ्।
+
+</details>
+
+</details>
+
+**ते** च **पुण्यं** पुण्य-फलम् **आसाद्य**  
+संप्राप्य **सुरेन्द्र-लोकं** शत-क्रतोः स्थानम् **अश्नन्ति** भुञ्जते **दिव्यान् दिवि** भवान् अप्राकृतान् **देव-भोगान्** देवानां भोगान्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And asadya, having reached; surendra-lokam, the place (world) of the kind of gods, of Indra; (which is) punyam, the result of righteousness; te, they; asnanti, enjoy; divi, in heaven; the devyan, divine, heavenly, supernatural;; deva-bhogan, pleasures of gods.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे अपने पुण्यके फलस्वरूप इन्द्रके स्थानको पाकर स्वर्गमें देवताओंके दिव्य भोगोंको भोगते हैं अर्थात् देवताओंके जो स्वर्गमें होनेवाले अप्राकृत भोग हैं उनको भोगते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वस्वादीत्यादि-शब्देन सवन-द्वयेशानाद् इत्यारुद्राश् च गृह्यन्ते। शुद्ध-किल्बिषाः निरस्त-पापा इति यावत्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.20॥ ये पुनर् उक्तेषु प्रकारेष्व् अन्यतमेनापि मां न भजन्ते ते केवल-कर्मठाः
-कां गतिं प्राप्नुवन्तीति शृणु -- **त्रैविद्या इति।** तिस्रः
-ऋग्यजुः-साम-रूपाः विद्या येषां ते त्रिविद्याः त एव त्रैविद्याः सोमपाः
-सोम-पायिनो याज्ञिकाः यज्ञैर् मामिष्ट्वा  
-स्वर्गतिं फलं प्रार्थयन्ते।
-दिव्यान-प्राकृतान् संकल्प-मात्रोपनतान् दुःखासंभिन्नान्।
+॥9.20॥ ये पुनर् उक्तेषु प्रकारेष्व् अन्यतमेनापि मां न भजन्ते ते केवल-कर्मठाः कां गतिं प्राप्नुवन्तीति शृणु -- **त्रैविद्या इति।** तिस्रः ऋग्यजुः-साम-रूपाः विद्या येषां ते त्रिविद्याः त एव त्रैविद्याः सोमपाः सोम-पायिनो याज्ञिकाः यज्ञैर् मामिष्ट्वा  
+स्वर्गतिं फलं प्रार्थयन्ते। दिव्यान-प्राकृतान् संकल्प-मात्रोपनतान् दुःखासंभिन्नान्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.20॥ एवं ते सततं कीर्तयन्तः यतन्तश्च दृढव्रताः। नमस्यन्तश्च मां
-भक्त्या नित्ययुक्ता उपासते। ज्ञानयज्ञेन एकत्वेन पृथकत्वेन बहुधा चोपासते
-इति पूर्वोक्तैर्वृत्तिप्रकारैः मां पूजयन्तस्ते साक्षात्परंपरया च मामेव
-प्राप्नुवन्तीर्थादुक्तम् इदानीमाज्ञानां भगवद्भक्तिवर्जितानां
-केवलकर्मजडानां स्वर्गप्राप्त्यापि संसारानिवृत्तिरित्याह -- त्रैविधा
-इत्यादिना। ऋग्यजुःसामवेदप्रतिपादितकर्ममात्रज्ञाः याज्ञिकाः सोमं
-पिबन्तीति सोमपास्तेनैव सोमपानेन पूतानि सर्वगप्रतिबन्धकानि येषां ते
-शुद्धकिल्बिषाः धूतपापा इतियावत्।
-यज्ञैरग्निष्टोमादिभिर्मामिन्द्रवस्वादिरुपिणमजानन्तोऽपि वस्तुवृत्त्या
-तद्रूपिणं मामिष्ट्वा पजयित्वा ये स्वर्गतिं स्वर्गगमनं गम्यत इति गतिः फल
-स्वरेव गतिरिति वा तां प्रार्थयन्ते च पुण्यं पुण्यफलं सुरेन्द्रस्य
-देवराजस्य पुरंदरस्य लोकं स्वर्गलोकं आसाद्य संप्राप्य दिवि स्वर्गे
-दिव्यान् दिविभवान् देवभोगान् देवैर्भोक्तुं योग्यान् भोगानश्रन्ति
-भुञ्जते।
+॥9.20॥ एवं ते सततं कीर्तयन्तः यतन्तश्च दृढव्रताः। नमस्यन्तश्च मां भक्त्या नित्ययुक्ता उपासते। ज्ञानयज्ञेन एकत्वेन पृथकत्वेन बहुधा चोपासते इति पूर्वोक्तैर्वृत्तिप्रकारैः मां पूजयन्तस्ते साक्षात्परंपरया च मामेव प्राप्नुवन्तीर्थादुक्तम् इदानीमाज्ञानां भगवद्भक्तिवर्जितानां केवलकर्मजडानां स्वर्गप्राप्त्यापि संसारानिवृत्तिरित्याह -- त्रैविधा इत्यादिना। ऋग्यजुःसामवेदप्रतिपादितकर्ममात्रज्ञाः याज्ञिकाः सोमं पिबन्तीति सोमपास्तेनैव सोमपानेन पूतानि सर्वगप्रतिबन्धकानि येषां ते शुद्धकिल्बिषाः धूतपापा इतियावत्। यज्ञैरग्निष्टोमादिभिर्मामिन्द्रवस्वादिरुपिणमजानन्तोऽपि वस्तुवृत्त्या तद्रूपिणं मामिष्ट्वा पजयित्वा ये स्वर्गतिं स्वर्गगमनं गम्यत इति गतिः फल स्वरेव गतिरिति वा तां प्रार्थयन्ते च पुण्यं पुण्यफलं सुरेन्द्रस्य देवराजस्य पुरंदरस्य लोकं स्वर्गलोकं आसाद्य संप्राप्य दिवि स्वर्गे दिव्यान् दिविभवान् देवभोगान् देवैर्भोक्तुं योग्यान् भोगानश्रन्ति भुञ्जते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.20॥ एवम् एकत्वेन पृथक्त्वेन बहुधा चेति त्रिविधा अपि निष्कामाः सन्तो
-भगवन्तमुपासीनाः सत्त्व-शुद्धि-ज्ञानोत्पत्ति-द्वारेण क्रमेण मुच्यन्ते।  
-ये तु
-सकामाः सन्तो न केनापि प्रकारेण भगवन्तम् उपासते किंतु स्वस्व-काम-साधनानि
-काम्यान्य् एव कर्माण्य् अनुतिष्ठन्ति  
-ते सत्त्व-शोधकाभावेन ज्ञान-साधमनधिरूढाः
-पुनः-पुनर्-जन्म–मरण-प्रबन्धेन सर्वदा संसार-दुःखमेवानुभवन्तीत्याह द्वाभ्यां।
-ऋग्वेदयजुर्-वेद-साम-वेद-लक्षणा हौत्राध्वर्य-वौद्गात्र-प्रतिपत्तिहेतवस्तिस्रो
-विद्या येषां ते त्रिविद्याः त्रिविद्या एव स्वार्थिक-तद्धितेन
-त्रैविद्यास् तिस्रो विद्या वदन्तीति वा वेद-त्रय-विदो याज्ञिकाः
-यज्ञैर् अग्निष्टोमादिभिः क्रमेण सवन-त्रये वसु-रुद्रादित्य-रूपिणं
-मामीश्वरम् इष्ट्वा तद् रूपेण मामजानन्तो ऽपि वस्तु-वृत्तेन पूजयित्वा अभिषुत्य
-हुत्वा च सोमं पिबन्तीति समोपाः सन्तस् तेनैव सोम-पानेन पूत-पापा
-निरस्तस्व-भोग-प्रतिबन्धक-पापाः सकामतया स्वर्गतिं प्रार्थयन्ते न तु
-सत्त्व-शुद्धि-ज्ञानोत्पत्त्यादि।  
-ते दिवि स्वर्गे लोके पुण्यं पुण्य-फलं
-सर्वोत्कृष्टं सुरेन्द्र-लोकं शत-क्रतोः स्थानमासाद्य
-दिव्यान् मनुष्यैर् अलभ्यान् देव-भोगान्  
+॥9.20॥ एवम् एकत्वेन पृथक्त्वेन बहुधा चेति त्रिविधा अपि निष्कामाः सन्तो भगवन्तमुपासीनाः सत्त्व-शुद्धि-ज्ञानोत्पत्ति-द्वारेण क्रमेण मुच्यन्ते।  
+ये तु सकामाः सन्तो न केनापि प्रकारेण भगवन्तम् उपासते किंतु स्वस्व-काम-साधनानि काम्यान्य् एव कर्माण्य् अनुतिष्ठन्ति  
+ते सत्त्व-शोधकाभावेन ज्ञान-साधमनधिरूढाः पुनः-पुनर्-जन्म–मरण-प्रबन्धेन सर्वदा संसार-दुःखमेवानुभवन्तीत्याह द्वाभ्यां। ऋग्वेदयजुर्-वेद-साम-वेद-लक्षणा हौत्राध्वर्य-वौद्गात्र-प्रतिपत्तिहेतवस्तिस्रो विद्या येषां ते त्रिविद्याः त्रिविद्या एव स्वार्थिक-तद्धितेन त्रैविद्यास् तिस्रो विद्या वदन्तीति वा वेद-त्रय-विदो याज्ञिकाः यज्ञैर् अग्निष्टोमादिभिः क्रमेण सवन-त्रये वसु-रुद्रादित्य-रूपिणं मामीश्वरम् इष्ट्वा तद् रूपेण मामजानन्तो ऽपि वस्तु-वृत्तेन पूजयित्वा अभिषुत्य हुत्वा च सोमं पिबन्तीति समोपाः सन्तस् तेनैव सोम-पानेन पूत-पापा निरस्तस्व-भोग-प्रतिबन्धक-पापाः सकामतया स्वर्गतिं प्रार्थयन्ते न तु सत्त्व-शुद्धि-ज्ञानोत्पत्त्यादि।  
+ते दिवि स्वर्गे लोके पुण्यं पुण्य-फलं सर्वोत्कृष्टं सुरेन्द्र-लोकं शत-क्रतोः स्थानमासाद्य दिव्यान् मनुष्यैर् अलभ्यान् देव-भोगान्  
 देव-देहोपभोग्यान् कामानश्नन्ति भुञ्जते।
 </details>
 
@@ -962,6 +959,10 @@ supernatural;; deva-bhogan, pleasures of gods.
 <details><summary>Mahadeva Sastri</summary>
 
 Men of the three Vedas, the soma-drinkers, purified from sin, worshipping Me by sacrifices, pray for the goal of heaven; they reach the holy world of the Lord of the Gods and enjoy in heaven the heavenly pleasures of the Gods.
+
+Those men of wisdom who are devoted to Me, adoring Me by the sacrifices mentioned above, leading lives of Retirement in various forms described above, and regarding Me as One or as different,—they reach Myself according to their knowledge. But as regards those who are ignorant and who long for objects of desire,
+
+Men who know the three Vedas, the Ṛik, the Sâman and the Yajus; who drink Soma and are thereby purified from sins; who worship Me as the Vasus and other gods by sacrifices such as the Agnishtoma; who seek for Svarga as the reward of their sacrifices;—they go to the world of Indra who had performed a hundred sacrifices, and there enjoy supernatural (a-pràkṛita) pleasures.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -991,6 +992,11 @@ Men of the three Vedas, the soma-drinkers, purified from sin, worshipping Me by 
 दिवि स्वर्गे दिव्यानानुत्तमान् देव-भोगान् अश्नन्ति भुञ्जते ।  
 स्वर्ग-प्राप्तिर् अपि भगवत्-प्राप्ति-तुल्येति तत्राह--
 </details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+थवा तिस्रः विद्याः अधीयते जानंति ते त्रैविद्याः । वेदत्रयोक्तकर्मतत्परा इत्यर्थः । इंद्रादिरूपेण मां वासुदेवं अत्रजानंतः संत: अवजानंति अपमानयंति ते अवजानंतः अज्ञानेन देवतांतरोद्देशेन मामेव यज्ञैः वेदत्रयविहितैः यज्ञैः इष्ट्वा पूजयित्वा स्वर्गतिं स्वर्गस्य गतिः फलं स्वर्गतिः तां अंतवत् स्वर्गफलं प्रार्थयंते इच्छंति । कथंभूताः त्रैविद्याः । सोमपाः सोमं यज्ञं संपाद्य तच्छेषं सोमं पिबंति ते सोमपाः अत एव पूतपापाः तेनैव सोमपानेन पूतं पापं येषां ते पूतपापाः शोधितैकमनसः । ते त्रैविद्याः पुण्यं पुण्यफलसाध्यं सुरेंद्रलोकं सुराणां देवानां इंद्रः सुरेंद्रः तस्य इंद्रस्य लोकः तं सुरेंद्रलोकं इंद्रलोकं आसाद्य प्राप्य दिवि स्वर्गलोके देवभोगान् देवानां भोगाः देवभोगाः तान् देवभोगान् अश्नंति भुंजंति । कथंभूतान् देवभोगान् । दिव्यान् दिवि स्वर्गलोके भवाः दिव्याः तान् ।  
+ते तमिति । ते वेदत्रयविहितकर्मपराः इंद्रादिदेवतायाजकाः तं प्रसिद्धं स्वर्गलोकं तत्रत्यं दिव्यभोगजन्यं सुखं भुक्त्वा अनुभूय पुण्ये पुण्यकर्मणि क्षीणे सति नश्यति सति स्वर्गलोकात् च्युताः संत: भ्रष्टाः संत: मर्त्यलोकं मर्त्यानां मनुष्याणां लोकः तं मर्त्यलोकं भूप्रदेशं विशंति प्रविशंति । एवं पुनरपि पूर्वसंस्कारयोगेन ते इंद्रादिदेवतायाजकाः त्रयीधर्मं वेदत्रयीविहितं कर्म अनुप्रपन्नाः संतः अनुयुक्ताः संत: गतागतं यातायातं वारंवारं स्वर्गं गत्वा पुनः मर्त्यलोकं प्रत्यागमनं लभंते प्राप्नुवंति । कथंभूताः ते । काम-
 </details>
 </details>
 
@@ -1001,24 +1007,39 @@ Men of the three Vedas, the soma-drinkers, purified from sin, worshipping Me by 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥9.20 -- 9.21॥ तथापि मद्भजनमेवान्यदेवताभजनाद्वरमिति दर्शयति --
-त्रैविद्या इत्यादिना।
+॥9.20 -- 9.21॥ तथापि मद्भजनमेवान्यदेवताभजनाद्वरमिति दर्शयति -- त्रैविद्या इत्यादिना।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥9.20 -- 9.21॥ सदसच्चाहमर्जुन \[9।16\] इति
-विज्ञानस्योपसंहृतत्वादुत्तरस्यासङ्गतिमाशङ्क्याह -- **तथापी**ति। अहं
-क्रतुः \[9।16\] इत्यादिना सर्वक्रत्वादिभोक्तृत्वं यदुक्तं भगवतस्तदसदिति
-वक्ष्यामीति गूढाभिसन्धिना यदि सर्वत्र भोक्ता भगवान्; तर्हि किं भागवतानां
-त्रैविद्यानां च फलसाम्यमेव इति,पृष्टस्येदमुत्तरमित्याशयः। तथापि सर्वत्र
-भगवतो भोक्तृत्वेऽपि मद्भजनं भागवतैरनुष्ठितम्; देवतेति पित्राद्युपलक्षणम्
-त्रैविद्याद्यनुष्ठिताद्वरमुत्कृष्टफलम्। इत्यादिना श्लोकत्रयेण।
+॥9.20 -- 9.21॥ सदसच्चाहमर्जुन \[9।16\] इति विज्ञानस्योपसंहृतत्वादुत्तरस्यासङ्गतिमाशङ्क्याह -- **तथापी**ति। अहं क्रतुः \[9।16\] इत्यादिना सर्वक्रत्वादिभोक्तृत्वं यदुक्तं भगवतस्तदसदिति वक्ष्यामीति गूढाभिसन्धिना यदि सर्वत्र भोक्ता भगवान्; तर्हि किं भागवतानां त्रैविद्यानां च फलसाम्यमेव इति,पृष्टस्येदमुत्तरमित्याशयः। तथापि सर्वत्र भगवतो भोक्तृत्वेऽपि मद्भजनं भागवतैरनुष्ठितम्; देवतेति पित्राद्युपलक्षणम् त्रैविद्याद्यनुष्ठिताद्वरमुत्कृष्टफलम्। इत्यादिना श्लोकत्रयेण।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 The Traividyas who drink the juice of Soma and are thereby purified from sin, having performed sacrifices, pray to Me for the goal of Svarga; having ascended the happy abode of the Ruler of the gods, they enjoy the celestial pleasures in the celestial region.
+
+V. Traividyas: Rik, Sama, Yajus. Those that possess Traividyas are Trividyas. They know that Vishnu is the Supreme Being; but are generally contented with the superficial understanding of the Vedas and think that the sacrifices are to be made to propitiate the other gods for the sake of Svarga, &c.; accordingly they perform sacrifices and at the close formally offer them to Vishnu. They drink of the Soma juice left after sacrificing and thereby they have their sins washed off. They only solicit the attainment of Svarga as a reward for their righteous deeds. They go to the region of Indra and partake of the enjoyments of that celestial region. (20.)
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+त्रैविद्या मां सोमपाः पूतपापा यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते इत्यत्र तिस्रो विद्याः वेदविद्याः, तत्सम्बन्धिन्अस्त्रैविद्याः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताश्लोकाक्षरार्थस्तु- ‘अहं क्रतुः’ इत्यादिना सर्वक्रत्वादि-भोक्तृत्वमपि भगवतोऽभिसंहितम् । तत्र यदि सर्वत्र भोक्ता भगवांस्तर्हि भागवतादीनां त्रैविद्या-दीनां च फलसाम्यमेव स्यात् ? भगवद्भोगनिमित्तकत्वात् फलस्य, इत्यभिप्रायेण प्रश्ने, उत्तरम्– त्रैविद्या इत्यादि ॥ तिस्रो विद्या ऋग्यजुस्सामलक्षणा येषां ते त्रिविद्याः, त एव प्रज्ञादित्वात् त्रैविद्याः, विष्णुं सर्वोत्तमं ज्ञात्वाऽपि त्रय्यां मुखतः प्रतीयमानं स्वर्गाद्युद्देश्यकान्यदेवतायजनं बुद्ध्वा तथैवानुष्ठाय, अन्ते विष्णौ समर्पणं कुर्वाणा इत्यर्थः । मां यज्ञैरिष्ट्वा अन्ते मयि समर्प्य, सोमपाः पूतपापा यज्ञशिष्टसोमरसपानेन शोधितकल्मषा इति यावत् । स्वर्गतिं स्वर्गादिफलं प्रार्थयन्ते । ते च पुण्यं पुण्यप्राप्यसुरेन्द्रलोकम् आसाद्य प्राप्य दिवि स्वर्गे दिव्यान् उत्तमान् देवभोगान् देवभोगसदृशान् अश्नन्ति भुञ्जते ॥ २० ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" अनन्यदेवतायागाद् भक्त्युद्रेकादकामनात् । सदा योगाच्च वैशिष्ट्यं त्रैविद्याद्वैष्णवादपि ॥ स्याद्धि भागवतस्यैव तेन ब्रह्मादयोऽखिलाः । अश्वमेधादिभिर्यज्ञैरपि केशवयाजिनः ॥ वैष्णवा इति बुद्ध्यैव मानयन्त्यन्यदेवताः ॥ " इत्याग्नेये । " सम्यग् गुणगणज्ञानादुपासा पर्युपासना । " इति च ॥ २०-२३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+ऋग्वेदयजुर्वेदसामवेदरूपा हौत्राध्वर्यवौद्गात्रप्रतिपत्तिहेतवस्तिस्रो विद्या येषां ते त्रिविद्या एव त्रैविद्याः। तिस्रो विद्या वदन्तीति वेदत्रयविदो याज्ञिका यज्ञैः अग्निष्टोमादिभिः माम् इन्द्राद्यन्तर्यामिणम् इष्ट्वा तत्र मामजानन्तोऽपि वस्तुवृत्तेन पूजयित्वाऽभिष्टुत्य हुत्वा सोमं पिबन्तीति सोमपाः सन्तः, तेनैव सोमपानेन पूतपापाः निरस्तस्वर्गभोगबन्धकपापाः सकामतया स्वर्गतिं प्रार्थयन्ते, ते दिवि स्वर्गलोके पुण्यं पुण्यफलं सर्वोत्कृष्टं सुरेन्द्रलोकं शतक्रतोः स्थानम् आसाद्य प्राप्य दिव्यान् मनुष्यैरलभ्यान् देवभोगान् देवदेहोपभोग्यान् कामान् अश्नन्ति भुञ्जते।
 </details>
 </details>
 
@@ -1053,37 +1074,12 @@ The Traividyas who drink the juice of Soma and are thereby purified from sin, ha
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥9.20 -- 9.21॥ त्रैविद्या इति। त्रिगुणात्मकत्रिवेदविद्यायां निष्णाताः;
-तथा च त्रिगुणकर्मकारिणः तथाविधैरेव यज्ञैस्तत्तद्देवताविशेषं समाराध्य
-वस्तुतस्तत्राहमेवेति मामित्युक्तम्। स्वर्गतिं
-प्रार्थयन्ते॥ स्वर्गतिमित्युपलक्षणं कर्मानुगुणलोकानाम्। तथाहि निबन्धे --
-सात्त्विकः सात्त्विकं कर्म यथा श्रुतिपरः कृती। स्वर्गलोकस्तस्य
-सिद्धयेद्विमानैस्त्रीभिरावृतः॥ पुण्यस्य तु तिरोधाने
-पतत्यर्वाक्शिरास्ततः। पुण्यशेषं समादाय समीचीनेषु जायते। राजसं कर्म
-कुर्वाणो मेर्वादिसुखभाग्भवेत्। तामसं कर्म कुर्वाणोऽधोलोके
-सुखभाग्भवेत्॥ राजसं सात्विकं कुर्वन् दैत्यसर्गेषु जायते। राजसं कर्म
-कुर्वाणश्चन्द्रलोके सुखी भवेत्। वृष्टिद्वाराऽन्नरूपः सन् रेतोयोनिषु
-जायते। तामसं कर्म कुर्वाणो यक्षलोके सुखी भवेत्। तामसः सात्विकं कुर्वन्
-पितृलोके महीयते। राजसं कर्म कुर्वाणो भूतादिसुखमाप्नुयात्॥ तामसं कर्म
-कुर्वाणः सर्पादिसुखभाग्भवेत्। सर्वेषां पुनरावृत्तिस्तथा कर्म पुनर्भवः
-इति। तदाह -- क्षीणे पुण्ये इति। न तु क्षीणे लोके तद्यथेह कर्मजितो
-\[चितो\] लोकः क्षीयत एवमेव अमुत्र पुण्यजितो \[चितो\] लोकः क्षीयते
-\[छां.उ.8।1।6\] इति श्रुतिस्तूपचारमात्रम्। एवं त्रयीधर्मपराः कामकामा
-गतागतमवाप्नुवन्ति जन्ममरणपर्यावर्त्तमनुभवन्तो गुणप्रवाहमार्गे पतिता
-भवन्तीत्यर्थः। अयं जायस्य म्रियस्वेति तृतीयो दुष्टोऽधर्म -- (गुण)
-प्रवाहमार्ग उक्तः; तत्र अधर्मप्रवाहमार्गे जीवा नाङ्गीकृताः केनापि
-स्वरूपेण किन्तु माययेति सिद्धान्तः।
+॥9.20 -- 9.21॥ त्रैविद्या इति। त्रिगुणात्मकत्रिवेदविद्यायां निष्णाताः; तथा च त्रिगुणकर्मकारिणः तथाविधैरेव यज्ञैस्तत्तद्देवताविशेषं समाराध्य वस्तुतस्तत्राहमेवेति मामित्युक्तम्। स्वर्गतिं प्रार्थयन्ते॥ स्वर्गतिमित्युपलक्षणं कर्मानुगुणलोकानाम्। तथाहि निबन्धे -- सात्त्विकः सात्त्विकं कर्म यथा श्रुतिपरः कृती। स्वर्गलोकस्तस्य सिद्धयेद्विमानैस्त्रीभिरावृतः॥ पुण्यस्य तु तिरोधाने पतत्यर्वाक्शिरास्ततः। पुण्यशेषं समादाय समीचीनेषु जायते। राजसं कर्म कुर्वाणो मेर्वादिसुखभाग्भवेत्। तामसं कर्म कुर्वाणोऽधोलोके सुखभाग्भवेत्॥ राजसं सात्विकं कुर्वन् दैत्यसर्गेषु जायते। राजसं कर्म कुर्वाणश्चन्द्रलोके सुखी भवेत्। वृष्टिद्वाराऽन्नरूपः सन् रेतोयोनिषु जायते। तामसं कर्म कुर्वाणो यक्षलोके सुखी भवेत्। तामसः सात्विकं कुर्वन् पितृलोके महीयते। राजसं कर्म कुर्वाणो भूतादिसुखमाप्नुयात्॥ तामसं कर्म कुर्वाणः सर्पादिसुखभाग्भवेत्। सर्वेषां पुनरावृत्तिस्तथा कर्म पुनर्भवः इति। तदाह -- क्षीणे पुण्ये इति। न तु क्षीणे लोके तद्यथेह कर्मजितो \[चितो\] लोकः क्षीयत एवमेव अमुत्र पुण्यजितो \[चितो\] लोकः क्षीयते \[छां.उ.8।1।6\] इति श्रुतिस्तूपचारमात्रम्। एवं त्रयीधर्मपराः कामकामा गतागतमवाप्नुवन्ति जन्ममरणपर्यावर्त्तमनुभवन्तो गुणप्रवाहमार्गे पतिता भवन्तीत्यर्थः। अयं जायस्य म्रियस्वेति तृतीयो दुष्टोऽधर्म -- (गुण) प्रवाहमार्ग उक्तः; तत्र अधर्मप्रवाहमार्गे जीवा नाङ्गीकृताः केनापि स्वरूपेण किन्तु माययेति सिद्धान्तः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥9.20॥ एवं बहुप्रकारकं यत्स्वस्वरूपमुक्तं तदज्ञात्वा ये
-यज्ञाद्रिकमन्यया कुर्वन्ति सकामास्ते जन्ममरणात्मके संसारे तिष्ठन्तीत्याह
-द्वाभ्याम् -- त्रैविद्या इति। त्रैविद्याः वेदत्रयीनिरूपितकर्मकर्त्तारः।
-सोमपाः यज्ञशेषामृतपातारः। पूतपापाः कर्मिणां पापसम्भवाद्विधूतकल्मषाः।
-यज्ञैरेव वा विधूतकल्मषाः। मां यज्ञैरिष्ट्वा मदाज्ञारूपत्वेन
-भक्तिप्रतिबन्धनिवर्तकत्वमज्ञात्वा तत्स्वरूपं चाज्ञात्वा स्वर्गतिं
-इन्द्रादिलोकं प्रार्थयन्ते।
+॥9.20॥ एवं बहुप्रकारकं यत्स्वस्वरूपमुक्तं तदज्ञात्वा ये यज्ञाद्रिकमन्यया कुर्वन्ति सकामास्ते जन्ममरणात्मके संसारे तिष्ठन्तीत्याह द्वाभ्याम् -- त्रैविद्या इति। त्रैविद्याः वेदत्रयीनिरूपितकर्मकर्त्तारः। सोमपाः यज्ञशेषामृतपातारः। पूतपापाः कर्मिणां पापसम्भवाद्विधूतकल्मषाः। यज्ञैरेव वा विधूतकल्मषाः। मां यज्ञैरिष्ट्वा मदाज्ञारूपत्वेन भक्तिप्रतिबन्धनिवर्तकत्वमज्ञात्वा तत्स्वरूपं चाज्ञात्वा स्वर्गतिं इन्द्रादिलोकं प्रार्थयन्ते।
 </details>
 </details>
 
@@ -1093,18 +1089,55 @@ The Traividyas who drink the juice of Soma and are thereby purified from sin, ha
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥9.20॥ तदेवम्अवजानन्ति मां मूढा इत्यादिश्लोकद्वयेन क्षिप्रफलाशया
-देवतान्तरं भजन्तो मां नाद्रियन्त इत्यभक्ता दर्शिताः। महात्मानस्तु मां
-पार्थ इत्यादिना च भक्ता उक्तास्तत्रैकत्वेन पृथक्त्वेन वा परमेश्वरं
-श्रीवासुदेवं ये न भजन्ति तेषां जन्ममृत्युप्रवाहो दुर्वार इत्याह **--
-त्रैविद्या मामिति द्वाभ्याम्।** ऋग्यजुःसामलक्षणास्तिस्रो विद्या येषां ते
-त्रिविद्याः एव त्रैविद्याः स्वार्थे तद्धितः। तिस्रो विद्या अधीयन्ते
-जानन्तीति वा त्रैविद्याः। वेदत्रयोक्तकर्मतत्परा इत्यर्थः।
-वेदत्रयविहितैर्यज्ञैर्मामिष्ट्वा ममैव रूपं देवतान्तरमित्यजानन्तोऽपि
-वस्तुत इन्द्रादिरूपेण मामेवेष्ट्वा संपूज्य यज्ञशेषं सोमं पिबन्तीति
-सोमपाः तेनैव पूतपापाः शोधितकल्मषाः सन्तः स्वर्गतिं स्वर्गं प्रति गतिं ये
-प्रार्थयन्ते ते पुण्यफलरूपं सुरेन्द्रस्य लोकं स्वर्गमासाद्य प्राप्य दिवि
-स्वर्गे दिव्यानुत्तमान्देवानां भोगानश्नन्ति भुञ्जते।
+॥9.20॥ तदेवम्अवजानन्ति मां मूढा इत्यादिश्लोकद्वयेन क्षिप्रफलाशया देवतान्तरं भजन्तो मां नाद्रियन्त इत्यभक्ता दर्शिताः। महात्मानस्तु मां पार्थ इत्यादिना च भक्ता उक्तास्तत्रैकत्वेन पृथक्त्वेन वा परमेश्वरं श्रीवासुदेवं ये न भजन्ति तेषां जन्ममृत्युप्रवाहो दुर्वार इत्याह **-- त्रैविद्या मामिति द्वाभ्याम्।** ऋग्यजुःसामलक्षणास्तिस्रो विद्या येषां ते त्रिविद्याः एव त्रैविद्याः स्वार्थे तद्धितः। तिस्रो विद्या अधीयन्ते जानन्तीति वा त्रैविद्याः। वेदत्रयोक्तकर्मतत्परा इत्यर्थः। वेदत्रयविहितैर्यज्ञैर्मामिष्ट्वा ममैव रूपं देवतान्तरमित्यजानन्तोऽपि वस्तुत इन्द्रादिरूपेण मामेवेष्ट्वा संपूज्य यज्ञशेषं सोमं पिबन्तीति सोमपाः तेनैव पूतपापाः शोधितकल्मषाः सन्तः स्वर्गतिं स्वर्गं प्रति गतिं ये प्रार्थयन्ते ते पुण्यफलरूपं सुरेन्द्रस्य लोकं स्वर्गमासाद्य प्राप्य दिवि स्वर्गे दिव्यानुत्तमान्देवानां भोगानश्नन्ति भुञ्जते।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/09_rAja-vidyA-rAja-guhy/20_traividyA_mAm.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+एवं त्रिविधोपासनावन्तो ऽपि भक्ता एव माम् एव परमेश्वरं जानन्तो मुच्यन्ते । ये तु कर्मिणस् ते न मुच्यन्त एवेत्य् आह द्वाभ्यां त्रैविद्या इति । ऋग्-यजुः-साम-लक्षणास् तिस्रो विद्या अधीयन्ते जानन्ति वा त्रैविद्या वेद-त्रयोक्त-कर्म-परा इत्य् अर्थः । यज्ञैर् माम् इष्ट्वेन्द्रादयो ममैव रूपाणि इत्य् अजानन्तो ऽपि वस्तुत इन्द्रादि-रूपेण माम् एवेष्ट्वा यज्ञ-शेषं सोमं पिबन्तीति सोमपास् ते पुण्यं प्राप्य ॥२०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं स्वभक्तानां वृत्तम् अभिधाय तेषाम् एव विशेषं बोधयितुं स्व-विमुखानां वृत्तिम् आह त्रैविद्या इति द्वाभ्याम् । तिसॄणां विद्यानां समाहारस् त्रिविद्यं । तद् ये ऽधीयन्ते विदन्ति च ते त्रैविद्याः । तद् अधीते तद् वेद इति सूत्राद् अण् । ऋग्-यजुः-सामोक्त-कर्म-परा इत्य् अर्थः । त्रयी-विहितैर् ज्योतिष्टोमादिभिर् यज्ञैर् माम् इष्ट्वेन्द्रादयो ममैव रूपाण्य् अविद्वन्तो ऽपि वस्तुतस् तत्-तद्-रूपेणावस्थितं माम् एवारध्येत्य् अर्थः । सोमपा यज्ञ-शेषं सोमं पिबन्तः । पूत-पापा विनष्ट्-स्वर्गादि-प्राप्ति-विरोध-कल्मषाः सन्तो ये स्वर्गतिं प्रार्थयन्ते ते पुण्यम् इत्य् आदि विस्फुटार्थः । मयैव दत्तम् इति शेषः ॥२०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/09_rAja-vidyA-rAja-guhy/20_traividyA_mAm.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तदेवं भगवन्तमवजानतामभक्तानां राक्षस्यादिप्रकृतिनिरूपणेन तदनुरूपं फलमप्यर्थादुक्तम् । ततो ज्ञानभक्तिनिष्ठानां महात्मनां भक्तानां दैवीप्रकृतिनिरूपणेन भगवदनुग्रहफलं ज्ञेयम् । इदानीं येन भगवद्विरोधिनो न वा भक्ताः, किंतु स्वर्गादिफलकामुकाः केवलेंद्रादिदेवभक्तास्तेषामिहामुत्र गतागतमेव फलमित्याह द्वाभ्याम्-त्रैविद्या इति । ऋग्यजुःसामाख्यास्तिस्रो विद्याः स्वाभीष्टार्थबोधिका येषां ते त्रिविद्यास्त्रिविद्या एव त्रैविद्याः वेदत्रययुक्तकर्मनिष्ठा नतु त्रिविद्याशिरस्कोषनिषन्निष्ठा इत्यर्थः । वेदत्रयविहितैर्यज्ञैरग्निष्टोमादिभिर्वस्तुतो मामिन्द्रादिरूपमिष्ट्वा तथा मामजानन्तः केवलमिन्द्रादिवुद्ध्या पूजयित्वा यज्ञशेषं सोमं पिवन्तीति सोमपास्तत एव पूतपापाः स्वर्गादिविरोधिपापान्निर्मुक्ताः सन्तः स्वर्गगतिं स्वर्गप्राप्तिमेव गतिं यज्ञफलं ये प्रार्थयन्ते ते पुण्यफलरूपं सुरेन्द्रलोकमासाद्य दिवि स्वर्गे दिव्यान् दिवि भवान् देवसंबन्धिभोगानश्नन्ति भुञ्जते ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(त्रैविद्या मां सोमपाः पूतपापा यज्ञैर् इष्ट्वा स्वर्गतिं प्रार्थयन्ते । ते पुण्यम् आसाद्य सुरेन्द्रलोकम् अश्नन्ति दिव्यान् दिवि देवभोगान् ॥ )
+
+१. कच्यन्तः २. `अवस्थितंऽ एतदन्तरम् एकम् अक्षरम् अस्पष्टम् । तद् अनन्तरं मपरं इति वर्तते । ततः परम् एकम् अक्षरम् अस्पष्ठं मूलकोषे
+
+त्रैविद्येति । तिस्रो विद्या येषां ते त्रैविद्याः । स्वार्थे तद्धितः । वेदत्रयविहितकर्माण इत्य् अर्थः । सोमपास् तत एव पूतपापाः संशोधितकल्मषा यज्ञैर् इष्ट्वा माम् एवेन्द्रादिरूपेणावस्थितं वस्तुतो न पुनस् ते जानन्ति स्वर्गतिं स्वर्गगमनम् । ते पुण्यं पुण्यकर्मसाध्यं शतक्रतोः स्थानं भुञ्जन्ति दिव्यान् अनुभवन्ति भोगान् ॥ २० ॥
+
+ते च ---
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+त्रैविद्याः ऋग्यजुस्सामविदः केवलकर्मकाण्डपराः सोमपाः सोमं पिबन्तीति तादृशः । तेन सोमपानेन पूतपापाः परिशुद्धाः यज्ञैः सोमादियज्ञैः मामिष्ट्वा पूजयित्वा स्वर्गतिं स्वर्गरूपं फलं प्रार्थयन्ते । अपेक्षन्ते । ते च पुण्यं तत्पुण्यफलभूतं सुरेन्द्रलोकं देवेन्द्रलोकं स्वर्गमासाद्य प्राप्य दिवि तस्मिन् देवलोके दिव्यान् देवभोगान् देवानां ये भोगास्तानश्नन्ति अनुभवन्ति । परमात्मसंपर्कं विहाय केवलभोगदृष्ट्या यदि कर्म आचर्यते तदाऽत्र स्वर्गे च सुखं अनुभवितुं यद्यपि शक्यते । तथापि तत् चिरस्थायि न भवेत् ।  
+कर्मफलं यावत्पर्यन्तं वर्तेत तावदवधिकमेव सुखं विन्देत साधकः ततोऽधिकं सुखं न कदापि लभेत ॥
+</details>
 
 </details>
 
@@ -1140,27 +1173,40 @@ The Traividyas who drink the juice of Soma and are thereby purified from sin, ha
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-9.20 त्रैविद्याः the knowers of the three Vedas; माम् Me; सोमपाः the drinkers of Soma; पूतपापाः purified from sin; यज्ञैः by sacrifices;
-इष्ट्वा worshipping; स्वर्गतिम् way to heaven; प्रार्थयन्ते pray; ते
-they; पुण्यम् holy; आसाद्य having reached; सुरेन्द्रलोकम् the world of the Lord of gods; अश्नन्ति eat (enjoy); दिव्यान् divine; दिवि in heaven;
-देवभोगान् the divine pleasures.Commentary May aspirants climb up to a certain height on the ladder of Yoga. They are irresistibly swept away by the temptation of the higher planes (the heaven; and the plane of the celestial beings; etc.). They lose their power of discrimination and right understanding and thery lose themselves in heavenly enjoyments.
-The dwellers of the higher planes; the shining ones; tempt the aspirants in a variety of ways. They say unto them; O Yogi; we are very much pleased with your austerities and dispassion; spiritual practices and divine alities. This is the plane for your final resting which you have obtained through your merit and your austerities. We are all your servants to obey your orders and carry out your ;nds or behests. Here is the celestial car for you. You can move about anywhere you like. Here are the celestial damsels to attend on you. They will please you with their celestial music. Here is the wishfulfilling ree which will give you whatever you want. Here is the celestial nectar in the golden cup;
-which will make you immortal. Here is the celestial lake of supreme joy.
-You can swim freely in this lake. The uncautious Yogi is easily carried away by the invitations of the gods and the sweet flowery speeches. He gets false satisfaction or contentment. He thinks that he has reached the highest goal of Yoga. He yields to the templations and his energy is dissipated in various directions. As soon as his merits are exhausted he comes down to this earthplane. He will have to start his upward climb on the spiritual lader once more. But that dispassionate Yogi who is endowed with strong discrimination rejects ruthlessly these invitations from the gods; marches boldly on his spiritual path and stops not till he attains the highest rung on the ladder of Yoga or the highest summit on the hill of knowledge or Nirvikalpa Samadhi. He is fully conscious that enjoyments in heaven are as much worthless as those of this illusory world. The pleasures of heaven are subtle; exceedingly intense and extremely intoxicating. That is the reason why the uncautious;
-nonvigilant and less dispassionate aspirant yields easily to the temptations of the higher planes. Even in this physical plane; in the West and in America where there is abundance of wealth; plenty of dollars and gold; people enjoy subtle and intense sensual pleasures.
-Every day scientists bring out new inventions; new forms of sensual pleasures for the gratification of the mischievous and revolting senses.
-Even an abstemious man of simple habits of India becomes a changed man when he lives in America or Europe for some time. He yields to the temptations. Such is the power of Maya. Such is the influence of temptation. Such is the strength of the senses. That man who is endowed with strong discrimination; sustained dispassion; good selfanalytic power; and burning yearning for liberation; can resist temptations and he aloen can be really happy. He alone can attain the highest goal of life; the final beatitude or the sublime vision of the Infinite.Those who drink the Soma juice are purified from sin.Sacrifices Such as the Agnistoma; Jyotistoma. They worship Me as the Vasus and other deities
-(Rudras and Adityas) by sacrifices such as the Agnistoma.Indra is the Lord of the gods. He is called Satakratu because he had performed a hundred sacrifices. The divine pleasures are the supernatural pleasures of the heaven.DivyaBhoga An enjoyment that is beyond the reach of man or an enjoyment that can be had only by the celestial body of the gods or an enjoyment given by the gods in the heaven. The term Bhoga indicates sensual pleasures. Though the heavenly pleasuresare of a very subtle nature; yet,they are sensual pleasures only. (Cf.II.45)
+9.20 त्रैविद्याः the knowers of the three Vedas; माम् Me; सोमपाः the drinkers of Soma; पूतपापाः purified from sin; यज्ञैः by sacrifices; इष्ट्वा worshipping; स्वर्गतिम् way to heaven; प्रार्थयन्ते pray; ते they; पुण्यम् holy; आसाद्य having reached; सुरेन्द्रलोकम् the world of the Lord of gods; अश्नन्ति eat (enjoy); दिव्यान् divine; दिवि in heaven; देवभोगान् the divine pleasures.Commentary May aspirants climb up to a certain height on the ladder of Yoga. They are irresistibly swept away by the temptation of the higher planes (the heaven; and the plane of the celestial beings; etc.). They lose their power of discrimination and right understanding and thery lose themselves in heavenly enjoyments. The dwellers of the higher planes; the shining ones; tempt the aspirants in a variety of ways. They say unto them; O Yogi; we are very much pleased with your austerities and dispassion; spiritual practices and divine alities. This is the plane for your final resting which you have obtained through your merit and your austerities. We are all your servants to obey your orders and carry out your ;nds or behests. Here is the celestial car for you. You can move about anywhere you like. Here are the celestial damsels to attend on you. They will please you with their celestial music. Here is the wishfulfilling ree which will give you whatever you want. Here is the celestial nectar in the golden cup; which will make you immortal. Here is the celestial lake of supreme joy. You can swim freely in this lake. The uncautious Yogi is easily carried away by the invitations of the gods and the sweet flowery speeches. He gets false satisfaction or contentment. He thinks that he has reached the highest goal of Yoga. He yields to the templations and his energy is dissipated in various directions. As soon as his merits are exhausted he comes down to this earthplane. He will have to start his upward climb on the spiritual lader once more. But that dispassionate Yogi who is endowed with strong discrimination rejects ruthlessly these invitations from the gods; marches boldly on his spiritual path and stops not till he attains the highest rung on the ladder of Yoga or the highest summit on the hill of knowledge or Nirvikalpa Samadhi. He is fully conscious that enjoyments in heaven are as much worthless as those of this illusory world. The pleasures of heaven are subtle; exceedingly intense and extremely intoxicating. That is the reason why the uncautious; nonvigilant and less dispassionate aspirant yields easily to the temptations of the higher planes. Even in this physical plane; in the West and in America where there is abundance of wealth; plenty of dollars and gold; people enjoy subtle and intense sensual pleasures. Every day scientists bring out new inventions; new forms of sensual pleasures for the gratification of the mischievous and revolting senses. Even an abstemious man of simple habits of India becomes a changed man when he lives in America or Europe for some time. He yields to the temptations. Such is the power of Maya. Such is the influence of temptation. Such is the strength of the senses. That man who is endowed with strong discrimination; sustained dispassion; good selfanalytic power; and burning yearning for liberation; can resist temptations and he aloen can be really happy. He alone can attain the highest goal of life; the final beatitude or the sublime vision of the Infinite.Those who drink the Soma juice are purified from sin.Sacrifices Such as the Agnistoma; Jyotistoma. They worship Me as the Vasus and other deities (Rudras and Adityas) by sacrifices such as the Agnistoma.Indra is the Lord of the gods. He is called Satakratu because he had performed a hundred sacrifices. The divine pleasures are the supernatural pleasures of the heaven.DivyaBhoga An enjoyment that is beyond the reach of man or an enjoyment that can be had only by the celestial body of the gods or an enjoyment given by the gods in the heaven. The term Bhoga indicates sensual pleasures. Though the heavenly pleasuresare of a very subtle nature; yet,they are sensual pleasures only. (Cf.II.45)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The knowers of the Vedas, purified from sins by drinking the Soma juice and worshipping Me with sacrifices, pray for access to heaven; they having attained the meritorious sphere of Indra, experience in heaven celestial enjoyments of the gods.
+
+In this way it has been shown in the two verses beginning with, "The ignorant deride Me", etc. (Verse 11), that people who worship other gods with the hope of getting quick results do not regard the Lord, and thereby the non-devotees have been described. And by, "But the greatsouled ones, O Pārtha", etc. (Verse 13), the Lord's devotees have been described. Now, for those who do not worship the Lord Vāsudeva either as identical with or as separate from themselves a succession of births and deaths is inevitable. This is being stated in the two verses beginning with: The knowers etc. Traividyā; The knowers of the three forms of knowledge (the Vedas), viz., Ṛich, Yajus and Sāman are Trividyā. 'Traividyā' is the same as 'Trividyā', the lengthening of the first vowel introducing no new meaning. Or it may mean: Those who study or know the three forms of knowledge, i.e., those who are devoted to rituals prescribed by the three Vedas. Worshipping Me with sacrifices prescribed by the three Vedas—in reality worshipping Me alone in the form of Indra and other gods, though not knowing that they are but manifestations of Myself, drinking the Soma juice, the remains of the sacrifice, and by that very act being purified from sins, cleansed of all taints, those who pray for access to heaven—they having attained the meritorious—attained as a result of virtuous deeds—sphere of Indra or heaven, experience in heaven, celestial, excellent, enjoyments of the gods.
 </details>
 
 <details><summary>Telang</summary>
 
 Those who know the three (branches of) knowledge, who drink the Soma juice, whose sins are washed away, offer sacrifices and pray to me for a passage into heaven; and reaching the holy world of the lord of gods, they enjoy in the celestial regions the celestial pleasures of the gods.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The knowers of the three Vedas, worshipping Me by Yajna, drinking the Soma, and (thus) being purified from sin, pray for passage to heaven; reaching the holy world of the Lord of the Devas, they enjoy in heaven the divine pleasures of the Devas.
+
+> *Note:* Lord of the Devas—Indra, who is called Satakratu, because he had performed a hundred sacrifices.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The knowers of the three,\*[^210] the Soma-drinkers, the purified from sin, worshipping Me with sacrifice, pray of Me the way to heaven ; they, ascending to the holy world of the Ruler of the Shining Ones, eat in heaven the divine feasts of the Shining Ones.(20)
+
+[^210]: "* The Three Vedas."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The knowers of the three, the Soma-drinkers, the purified from sin, worshipping Me with sacrifice, pray of Me the way to heaven; they, ascending to the holy world of the Ruler of the Shining Ones, eat in heaven the divine feasts of the Shining Ones. (20)
+
+**त्रैविद्याः = तिस्त्रः विद्याः येषां ते** three, sciences (Vedas), whose, they; **मां** me; **सोमपाः = सोमं पिबंति इति** the soma, drink, thus; **पूतपापाः= पूतं पापं येषाम् ते** purified, sin, whose, they; **यज्ञैः** with; sacrifices; **इष्ट्वा** having sacrificed; **स्वर्गतिं** heaven-way; **प्रार्थयंते** ask; **ते** they; **पुण्यं** pure; **आसाद्य** having reached; **सुरेंद्रलोकम् = सुराणां इंद्रस्य लोकं** of the Gods, (of) Indra, the world; **अश्नंति** eat; **दिव्यान्** divine; **दिवि** in heaven; **देवभोगान् = देवानाम्** **भोगान्** of the Gods, the enjoyments,
 </details>
 </details>
 
@@ -1171,46 +1217,34 @@ Those who know the three (branches of) knowledge, who drink the Soma juice, whos
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।9.20।। वेदत्रयीमें कहे हुए सकाम अनुष्ठानको करनेवाले और सोमरसको
-पीनेवाले जो पापरहित मनुष्य यज्ञोंके द्वारा इन्द्ररूपसे मेरा पूजन करके
-स्वर्ग-प्राप्तिकी प्रार्थना करते हैं, वे पुण्यके फलस्वरूप इन्द्रलोकको
-प्राप्त करके वहाँ स्वर्गमें देवताओंके दिव्य भोगोंको भोगते हैं।
+॥9.20॥ वेदत्रयीमें कहे हुए सकाम अनुष्ठानको करनेवाले और सोमरसको पीनेवाले जो पापरहित मनुष्य यज्ञोंके द्वारा इन्द्ररूपसे मेरा पूजन करके स्वर्ग-प्राप्तिकी प्रार्थना करते हैं, वे पुण्यके फलस्वरूप इन्द्रलोकको प्राप्त करके वहाँ स्वर्गमें देवताओंके दिव्य भोगोंको भोगते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।9.20।।***व्याख्या--'*****त्रैविद्याः मां सोमपाः ৷৷. दिव्यान्दिवि
-देवभागान्'--**संसारके मनुष्य प्रायः यहाँके भोगोंमें ही लगे रहते हैं
-उनमें जो भी विशेष बुद्धिमान् कहलाते हैं, उनके हृदयमें भी
-उत्पत्ति-विनाशशील वस्तुओंका महत्त्व रहनेके कारण जब वे ऋक्, साम और यजुः
--- इन तीनों वेदोंमें कहे हुए सकाम कर्मोंका तथा उनके फलका वर्णन सुनते
-हैं, तब वे (वेदोंमें आस्तिकभाव होनेके कारण) यहाँके भोगोंकी इतनी परवाह न
-करके स्वर्गके भोगोंके लिये ललचा उठते हैं और स्वर्गप्राप्तिके लिये
-वेदोंमें कहे हुए यज्ञोंके अनुष्ठानमें लग जाते हैं। ऐसे मनुष्योंके लिये
-ही यहाँ **'त्रैविद्याः'** पद आया है।  
+॥9.20॥***व्याख्या--'*****त्रैविद्याः मां सोमपाः … दिव्यान्दिवि देवभागान्'--**संसारके मनुष्य प्रायः यहाँके भोगोंमें ही लगे रहते हैं उनमें जो भी विशेष बुद्धिमान् कहलाते हैं, उनके हृदयमें भी उत्पत्ति-विनाशशील वस्तुओंका महत्त्व रहनेके कारण जब वे ऋक्, साम और यजुः -- इन तीनों वेदोंमें कहे हुए सकाम कर्मोंका तथा उनके फलका वर्णन सुनते हैं, तब वे (वेदोंमें आस्तिकभाव होनेके कारण) यहाँके भोगोंकी इतनी परवाह न करके स्वर्गके भोगोंके लिये ललचा उठते हैं और स्वर्गप्राप्तिके लिये वेदोंमें कहे हुए यज्ञोंके अनुष्ठानमें लग जाते हैं। ऐसे मनुष्योंके लिये ही यहाँ **'त्रैविद्याः'** पद आया है।  
   
-सोमलता अथवा सोमवल्ली नामकी एक लता होती है। उसके विषयमें शास्त्रमें आता
-है कि जैसे शुक्लपक्षमें प्रतिदिन चन्द्रमाकी एक-एक कला बढ़ते-बढ़ते
-पूर्णिमाको कलाएँ पूर्ण हो जाती हैं और कृष्णपक्षमें प्रतिदिन एक-एक कला
-क्षीण होते-होते अमावस्याको कलाएँ सर्वथा क्षीण हो जाती हैं ऐसे ही उस
-सोमलताका भी शुक्लपक्षमें प्रतिदिन एक-एक पत्ता निकलते-निकलते पूर्णिमातक
-पंद्रह पत्ते निकल आते हैं और कृष्णपक्षमें प्रतिदिन एक-एक पत्ता
-गिरते-गिरते अमावस्यातक पूरे पत्ते गिर जाते हैं **(टिप्पणी प₀ 506)**। उस
-सोमलताके रसको सोमरस कहते हैं। यज्ञ करनेवाले उस सोमरसको वैदिक मन्त्रोंके
-द्वारा अभिमन्त्रित करके पीते हैं, इसलिये उनको **'सोमपाः'** कहा गया है।
+सोमलता अथवा सोमवल्ली नामकी एक लता होती है। उसके विषयमें शास्त्रमें आता है कि जैसे शुक्लपक्षमें प्रतिदिन चन्द्रमाकी एक-एक कला बढ़ते-बढ़ते पूर्णिमाको कलाएँ पूर्ण हो जाती हैं और कृष्णपक्षमें प्रतिदिन एक-एक कला क्षीण होते-होते अमावस्याको कलाएँ सर्वथा क्षीण हो जाती हैं ऐसे ही उस सोमलताका भी शुक्लपक्षमें प्रतिदिन एक-एक पत्ता निकलते-निकलते पूर्णिमातक पंद्रह पत्ते निकल आते हैं और कृष्णपक्षमें प्रतिदिन एक-एक पत्ता गिरते-गिरते अमावस्यातक पूरे पत्ते गिर जाते हैं **(टिप्पणी प॰ 506)**। उस सोमलताके रसको सोमरस कहते हैं। यज्ञ करनेवाले उस सोमरसको वैदिक मन्त्रोंके द्वारा अभिमन्त्रित करके पीते हैं, इसलिये उनको **'सोमपाः'** कहा गया है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।9.20।। च्ड्ढड्ढ क्दृथ्र्थ्र्ड्ढदद्यठ्ठद्धन्र् द्वदड्डड्ढद्ध 9.21
+॥9.20॥ च्ड्ढड्ढ क्दृथ्र्थ्र्ड्ढदद्यठ्ठद्धन्र् द्वदड्डड्ढद्ध 9.21
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।9.20।। तीनों वेदों के ज्ञाता (वेदोक्त सकाम कर्म करने वाले), सोमपान
-करने वाले एवं पापों से पवित्र हुए पुरुष मुझे यज्ञों के द्वारा पूजकर
-स्वर्ग प्राप्ति चाहते हैं; वे पुरुष अपने पुण्यों के फलरूप इन्द्रलोक को
-प्राप्त कर स्वर्ग में दिव्य देवताओं के भोग भोगते हैं।।
+॥9.20॥ तीनों वेदों के ज्ञाता (वेदोक्त सकाम कर्म करने वाले), सोमपान करने वाले एवं पापों से पवित्र हुए पुरुष मुझे यज्ञों के द्वारा पूजकर स्वर्ग प्राप्ति चाहते हैं; वे पुरुष अपने पुण्यों के फलरूप इन्द्रलोक को प्राप्त कर स्वर्ग में दिव्य देवताओं के भोग भोगते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+तीनों वेदोंमें विधान किये हुए सकामकर्मोंको करनेवाले, सोमरसको पीनेवाले, पापरहित पुरुष[८_२०] मुझको यज्ञोंके द्वारा पूजकर स्वर्गकी प्राप्ति चाहते हैं; ये पुरुष अपने पुण्योंके फलरूप स्वर्गलोकको[९_२०] प्राप्त होकर स्वर्गमें दिव्य देवताओंके भोगोंको भोगते हैं॥२०॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥9.20॥ तीन वेदों (ऋग, साम, यजुर) के ज्ञाता, सोम (चन्द्र) रस का पान करने वाले, क्षीण पाप लोग स्वर्ग प्राप्ति की इच्छा से यज्ञों द्वारा मेरा पूजन करते हैं । उन पुण्य कर्मों के फल स्वरूप वे देवताओं के राजा इन्द्र के लोक को प्राप्त कर, देवताओं के दिव्य भोगों का भोग करते हैं ।
 </details>
 </details>
 

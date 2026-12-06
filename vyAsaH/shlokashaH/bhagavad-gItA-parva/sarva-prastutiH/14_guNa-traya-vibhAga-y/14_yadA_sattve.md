@@ -19,7 +19,7 @@ title = "14 यदा सत्त्वे"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/14_yadA_sattve.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यदा सत्त्वे प्रवृद्धे तु प्रलयं याति देहभृत्।  
 तदोत्तमविदां लोकानमलान्प्रतिपद्यते॥14.14॥
@@ -46,6 +46,7 @@ title = "14 यदा सत्त्वे"
 **प्रतिपद्यते** प्राप्नोति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 When the 'Sattva prevails' i.e., while the Sattva continues to be prevalent, if the embodies self meets with death, It reaches the pure worlds, i.e., regions conducive to the knowledge of the self.
@@ -61,6 +62,7 @@ When the 'Sattva prevails' i.e., while the Sattva continues to be prevalent, if 
 आत्म-याथात्म्य-ज्ञान-साधनेषु पुण्य-कर्मस्व् अधिकरोतीत्य् उक्तं भवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The purport is this: If Satva preponderates in a person at the time of death, he will be rorn in the families of those who have the knowledge of the self, and thus be alified to perform auspicious acts which are the means of attaining the true knowledge of the self.
@@ -71,6 +73,14 @@ The purport is this: If Satva preponderates in a person at the time of death, he
 <details><summary>Govindacharya</summary>
 
 'If the embodied passes into death, when Satvam is regnant, then doth he attain to the spotless abodes of the blest.'
+
+If the ego meets death when satvam holds sway, then he attains to the numerous blessed regions of those men who are knowers of the good=knowers of the good truth viz: the truth of ātma.[^gov_14_14_1]
+
+[^gov_14_14_1]: 'The knowers of good (uttamavidām) or ātma-knowers.
+
+Amalān=Spotless or exempt from blemish, meaning devoid of ignorance.
+
+The purport is that the fate of the person who dies under the influence of Satvam would be such as to determine his future incarnations to take place in the environments of such holy people as are ātma-enlightened, and having been so born, would be impulsed to persist in the path of doing meritorious works, enabling him to further improve his ātma-knowledge thereby.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -256,6 +266,13 @@ liberation परमात्मोपासने or prapatti is a must. That i
 
 Through the grace of Bhagavan such a one would get the ultimate benefit is the bhaava.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“If the Soul leaves the body (this paancha-bhauthika-Sariira – the physical body) when Saththva GuNa is predominant, that Soul attains the Pure worlds (Indhra-Loka, Suurya-Loka or Brahma-Loka) of those who know the Higher subjects (about the Soul & Super-Soul - Bhagavaan Sri-Krishna).
+
+(Here, the Pure world means, the Soul will attain such worlds as – Indhra-Loka, Suurya-Loka, Brahma-Loka etc.., where it is more conducive to practice Self-Realization and also God-Realization. After that, the Soul will take birth in the families of highly religious or prosperous devotees or that of great Yogis, as given in Bhagavad-Gita 6-41 & 6-42. The Highest goal anyone can aspire for is enjoying that Eternal Bliss – Brahma-anubhavam, of serving our Divine Parents – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana, in Sri-VaikunTam).
+</details>
 </details>
 
 </div>
@@ -267,75 +284,54 @@ Through the grace of Bhagavan such a one would get the ultimate benefit is the b
 
 ॥14.14॥ --,**यदा सत्त्वे प्रवृद्धे** उद्भूते **तु प्रलयं** मरणं **याति** प्रतिपद्यते **  
 देहभृत्** आत्मा; **तदा उत्तम-विदां** महद्-आदि-तत्त्व-विदाम् इत्य् एतत्; **लोकान् अमलान्** मल-रहितान् **प्रतिपद्यते** प्राप्नोति इत्य् एतत्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.14॥ --,**यदा सत्त्वे प्रवृद्धे** उद्भूते **तु प्रलयं** मरणं **याति** प्रतिपद्यते **देहभृत्** आत्मा; **तदा उत्तमविदां** महदादितत्त्वविदाम् इत्येतत्; **लोकान् अमलान्** मलरहितान् **प्रतिपद्यते** प्राप्नोति इत्येतत्॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.14 Yada, when; deha-bhrt, an embodied one, the soul; yati, undergoes;
-pralayam, death; sattve pravrddhe, while sattva is predominant; tu,
-exclusively; \[Tu is used to exclude rajas and tamas.-S.\] tada, then;
-pratipadyate, he attains, i.e. gains; the amalan, tainless, stainless;
-lokan, worlds; \[The worlds of Brahma, etc., which are free from the
-impurity of predominance either of rajas or tamas.\] uttamavidam, of
-those who know the highest, i.e. of those who have known the
-principles-mahat and the rest.
+14.14 Yada, when; deha-bhrt, an embodied one, the soul; yati, undergoes; pralayam, death; sattve pravrddhe, while sattva is predominant; tu, exclusively; \[Tu is used to exclude rajas and tamas.-S.\] tada, then; pratipadyate, he attains, i.e. gains; the amalan, tainless, stainless; lokan, worlds; \[The worlds of Brahma, etc., which are free from the impurity of predominance either of rajas or tamas.\] uttamavidam, of those who know the highest, i.e. of those who have known the principles-mahat and the rest.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.14॥ मरणसमयकी अवस्थाके द्वारा जो फल मिलता है; वह सब भी आसक्ति और
-रागसे ही होनेवाला तथा गुणजन्य ही होता है; यह दिखानेके लिये कहते हैं --,
-जब यह शरीरधारी जीव; सत्त्वगुणकी वृद्धिमें मृत्युको प्राप्त होता है; तब
-उत्तम तत्त्वको जाननेवालोंके अर्थात् महत्तत्त्वादिको जाननेवालोंके निर्मल
--- मलरहित लोकोंको प्राप्त होता है।
+॥14.14॥ मरणसमयकी अवस्थाके द्वारा जो फल मिलता है; वह सब भी आसक्ति और रागसे ही होनेवाला तथा गुणजन्य ही होता है; यह दिखानेके लिये कहते हैं --, जब यह शरीरधारी जीव; सत्त्वगुणकी वृद्धिमें मृत्युको प्राप्त होता है; तब उत्तम तत्त्वको जाननेवालोंके अर्थात् महत्तत्त्वादिको जाननेवालोंके निर्मल -- मलरहित लोकोंको प्राप्त होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.14॥ सात्त्विकादीनां भावानां पार-लौकिकं फल-विभागमुदाहरति --
-**मरणेति।** सङ्गः सक्ती रागस् तृष्णा तद् बलाद् अनुष्ठान-द्वारा
-लभ्यमानमित्यर्थः।  
-गौणं सत्त्वादि-गुण-प्रयुक्तम् इति यावत्।  
-तत्र
-सत्त्व-गुण-वृद्धि-कृत-फल-विशेषम् आह -- **यद् एति।**
-मल-रहिताव्रजस्-तमसोर् अन्यतरस्योद्भवो मलं तेन
-रहितानागमसिद्धान् ब्रह्म-लोकादीनित्यर्थः।
+॥14.14॥ सात्त्विकादीनां भावानां पार-लौकिकं फल-विभागमुदाहरति -- **मरणेति।** सङ्गः सक्ती रागस् तृष्णा तद् बलाद् अनुष्ठान-द्वारा लभ्यमानमित्यर्थः। गौणं सत्त्वादि-गुण-प्रयुक्तम् इति यावत्। तत्र सत्त्व-गुण-वृद्धि-कृत-फल-विशेषम् आह -- **यद् एति।** मल-रहिताव्रजस्-तमसोर् अन्यतरस्योद्भवो मलं तेन रहितानागमसिद्धान् ब्रह्म-लोकादीनित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदु सरीरत्तै उडैय जीवऩ् सत्वगुणत्तुडऩ् कूडिय पुत्तियुडऩ् मरणत्तै अडैगिऩ्ऱाऩो अप्पॊऴुदु महत् मुदलिय तत्वम् अऱिन्दवर्गळुडैय मलमऱ्ऱलोगङ् गळै अडैगिऱार्गळ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥14.14॥ प्रलयं मरणम्।  
-उत्तमविदां हिरण्य-गर्भाद्य्-उपासकानां देवानां वा
-लोकान्।  
+उत्तमविदां हिरण्य-गर्भाद्य्-उपासकानां देवानां वा लोकान्।  
 अमलान् निर्दुःखान्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥14.14॥ मरणद्वारेणापि यत् पार-लौकिकं फलं प्राप्यते तद् अपि सहेतुकं सर्वं
-सत्तवादि-गुण-प्रयुक्तम् एवेति दर्शयन्नाह -- यद् एति द्वाभ्याम्।  
-तत्र
-सत्त्व-वृद्धि-कृतं फल-विशेषम् आह।  
-यदा सत्त्वे विवृद्धे उद्भूते देहभृज् जीवः
-प्रलयः मरणं याति प्राप्नोति तदा उत्तम-विदां
-महत्-तत्त्व-हिरण्य-गर्भादि-तत्त्व–विदां तद् उपासकानां लोकानागमसिद्धान्
-ब्रह्म-लोकादीन-मलान् रजस्-तमसोर् अन्यतरद् उद्भूतं मलं तेन रहितान् प्रतिपद्यते
-प्राप्नोतीत्यर्थः।
+॥14.14॥ मरणद्वारेणापि यत् पार-लौकिकं फलं प्राप्यते तद् अपि सहेतुकं सर्वं सत्तवादि-गुण-प्रयुक्तम् एवेति दर्शयन्नाह -- यद् एति द्वाभ्याम्।  
+तत्र सत्त्व-वृद्धि-कृतं फल-विशेषम् आह।  
+यदा सत्त्वे विवृद्धे उद्भूते देहभृज् जीवः प्रलयः मरणं याति प्राप्नोति तदा उत्तम-विदां महत्-तत्त्व-हिरण्य-गर्भादि-तत्त्व–विदां तद् उपासकानां लोकानागमसिद्धान् ब्रह्म-लोकादीन-मलान् रजस्-तमसोर् अन्यतरद् उद्भूतं मलं तेन रहितान् प्रतिपद्यते प्राप्नोतीत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.14॥ इदानीं मरण-समये विवृद्धानां सत्त्वादीनां फल-विशेषम् आह द्वाभ्याम्
--- सत्त्वे प्रवृद्धे सति यदा प्रलयं मृत्युं याति प्राप्नोति देहभृत्
-देहाभिमानी जीवस् तदोत्तमा ये हिरण्य-गर्भादयस् तद् विदां तद् उपासकानां
-लोकान् देव-सुखोपभोग-स्थान-विशेषानम् अलान् रजस्-तमोमल-रहितान् प्रतिपद्यते
-प्राप्नोति।
+॥14.14॥ इदानीं मरण-समये विवृद्धानां सत्त्वादीनां फल-विशेषम् आह द्वाभ्याम् -- सत्त्वे प्रवृद्धे सति यदा प्रलयं मृत्युं याति प्राप्नोति देहभृत् देहाभिमानी जीवस् तदोत्तमा ये हिरण्य-गर्भादयस् तद् विदां तद् उपासकानां लोकान् देव-सुखोपभोग-स्थान-विशेषानम् अलान् रजस्-तमोमल-रहितान् प्रतिपद्यते प्राप्नोति।
 </details>
 
 <details><summary>रामरायः - १४</summary>
@@ -359,7 +355,13 @@ principles-mahat and the rest.
 
 <details><summary>Mahadeva Sastri</summary>
 
-If the embodied one meets death when Sattva is predominant, then he attains to the spotless regions footnote{The Brahma-loka and the like, where Rajas and Tamas never predominate, as we are told in the scriptures (âgamas).—A.} of the knowers of the Highest.
+If the embodied one meets death when Sattva is predominant, then he attains to the spotless regions [^ms_14_14_v_1] of the knowers of the Highest.
+
+[^ms_14_14_v_1]: The Brahma-loka and the like, where Rajas and Tamas never predominate, as we are told in the scriptures (âgamas).—A.
+
+Whatever result is obtained after death,—even that is caused by attachment and desire and is all due to the gunas. This is taught as follows:
+
+The embodied one: the Self. The Highest: the Mahat and the like principles (Tattvas).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -389,6 +391,10 @@ If the embodied one meets death when Sattva is predominant, then he attains to t
 अमलाः सुख-भोग-स्थान-विशेषास्तान् लोकान् प्रतिपद्यते ।  
 रजस्-तमसोरेद्रके मरणं प्रपन्नस्य फल-विशेषं विवृणोति—
 </details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इदानीं मरणावसरे यस्मिन् गुणे विवृद्धे सति यत्फलं भविष्यति तत् आह द्वाभ्याम् । यदेति । यदा यस्मिन् मरणावसरे सत्त्वगुणे प्रवृद्धे सति वृद्धिंगते सति देहभृत् देहं बिभर्तीति देहभृत् जीवः प्रलयं प्रकर्षेण लयः मृत्युः प्रलयः तं मरणं याति प्राप्नोति तदा तस्मिन् मरणावसरे देहभृत् जीवः उत्तमविदां उत्तमं अश्वमेधादिना प्राप्य कार्यं ब्रह्म विदंति जानंति ते उत्तमविदः तेषां उत्तमविदां अथवा उत्तमान् हिरण्यगर्भादीन् विदंति उपासते तेषां लोकान् भोग्यत्वेन लोक्यंत इति लोकाः तान प्रतिपद्यते प्राप्नोति । कथंभूतान् लोकान् । अमलान् न विद्यंते मलाः येषु ते अमलाः तान् अमलान् रजस्तमप्रतिबंधराहित्येन सत्त्वाधिक्यात् प्रकाशमयान् ।
 </details>
 </details>
 
@@ -410,6 +416,23 @@ If the embodied one meets death when Sattva is predominant, then he attains to t
 <details><summary>Subba Rau</summary>
 
 If Satva especially prevails when the embodied one goes to dissolution, then he attains to the pure worlds of those that know the Highest.
+
+V. Attains to the pure worlds: attains to the pure bodies, i.e., is born in the family of the pure-spirited. The highest: the Vishnu. (14.)
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+तदोत्तमविदां लोकानमलान् प्रतिपद्यते इत्यत्र उत्तमविदाम् उत्तम- ज्ञानिनाम् ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** तत्तद्गुणवृद्ध्यवस्थायां परेतानां गतिभेद उच्यते– यदा सत्त्व इत्यादिना ॥ देहभृद् जीवः प्रलयं मरणम् उत्तमविदां सर्वोत्तमविष्णु-ज्ञानिनां लोकान् देहान् प्रतिपद्यते । सात्त्विकानां कुले सत्त्वगुणप्राकट्यानुकूलदेहयोगी जायत इति तात्पर्यम् ॥ १४ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सत्त्वे प्रवृद्धे सति प्रलयं मृत्युं याति प्राप्नोति देहभृत् देहाभिमानी जीवः। उत्तमो हरिः, तद्विदां हिरण्यगर्भादीनां लोकान् तत्स्वामिकान्² अमलान् रजस्तमोमलरहितान् प्रतिपद्यते प्राप्नोति। संसारपादपोऽनादिर्दुर्ज्ञेयश्चाकृतात्मनाम्। तच्छेदं स्वमाहात्म्यं च पञ्चदश उच्यते॥ पूर्वाध्याये संसारबीजरूपं गुणत्रयमुक्तम्। अत्र समग्रं सारमुक्त्वा तदत्ययेच्छं प्रति प्रागुक्तं तदत्ययसाधनं सुखबोधाय प्रपञ्चयति पञ्चदशे। 'मां च योऽव्यभिचारेणऽ१ इत्यनेन स्वभजनस्य गुणातिक्रमहेतुतोक्ता। तत् कथं मनुष्यसाम्यतया दृश्यमानस्यैतादृशमाहात्म्यम् ? इति मन्दाशङ्कानिराकरणायानन्यसाधारणं स्वमाहात्म्यं च वदति। तत्रादौ जगतो वृक्षसाम्यमाह -ऊर्ध्वेति॥
 </details>
 </details>
 
@@ -456,20 +479,12 @@ If Satva especially prevails when the embodied one goes to dissolution, then he 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥14.14॥ मरणसमये प्रवृद्धानां सत्त्वादीनां फलं गतिभेदमाह -- यदेति
-द्वाभ्याम्। सत्त्वे प्रवृद्धे तु प्रलयं गतो देही योगिनामुत्तमोपायविदां
-देहान्प्रपद्यते; अर्थात्तत्कुले भवति। तत्र जन्मवान्
-भूत्वाऽऽत्मयाथात्म्यज्ञानसाधनेषु पुण्यकर्मस्वधिकारी भवतीत्युक्तं
-उत्तमलोकान्वा प्राप्नोति।
+॥14.14॥ मरणसमये प्रवृद्धानां सत्त्वादीनां फलं गतिभेदमाह -- यदेति द्वाभ्याम्। सत्त्वे प्रवृद्धे तु प्रलयं गतो देही योगिनामुत्तमोपायविदां देहान्प्रपद्यते; अर्थात्तत्कुले भवति। तत्र जन्मवान् भूत्वाऽऽत्मयाथात्म्यज्ञानसाधनेषु पुण्यकर्मस्वधिकारी भवतीत्युक्तं उत्तमलोकान्वा प्राप्नोति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥14.14॥ एवं विवृद्धौ सत्यां मरणान्तं तेन
-यान्त्यतस्तत्सम्बन्धिदेहाप्तिर्भवतीत्याह -- यदेतिपद्येन। सत्त्वे
-प्रवृद्धे -- तुशब्दोऽन्यव्यवच्छेदकः -- यदा देहभृज्जीवः प्रलयं याति
-मृत्युमवाप्नोति तदोत्तमविदान् उत्तमैर्ज्ञानिभिर्ये ज्ञातुं योग्यास्तान्
-लोकान् अमलान् वैष्णवब्राह्मणादीन् प्रतिपद्यते प्राप्नोतीत्यर्थः।
+॥14.14॥ एवं विवृद्धौ सत्यां मरणान्तं तेन यान्त्यतस्तत्सम्बन्धिदेहाप्तिर्भवतीत्याह -- यदेतिपद्येन। सत्त्वे प्रवृद्धे -- तुशब्दोऽन्यव्यवच्छेदकः -- यदा देहभृज्जीवः प्रलयं याति मृत्युमवाप्नोति तदोत्तमविदान् उत्तमैर्ज्ञानिभिर्ये ज्ञातुं योग्यास्तान् लोकान् अमलान् वैष्णवब्राह्मणादीन् प्रतिपद्यते प्राप्नोतीत्यर्थः।
 </details>
 </details>
 
@@ -479,10 +494,43 @@ If Satva especially prevails when the embodied one goes to dissolution, then he 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥14.14॥ मरणसमय एव वृद्धानां सत्त्वाद्रीनां फलविशेषमाह **-- यदेति
-द्वाभ्याम्**। सत्त्वे प्रवृद्धे सति यदा जीवो मृत्युं प्राप्नोति तदा
-उत्तमान् हिरण्यगर्भादीन्विदन्ति उपासत इत्युत्तमविदस्तेषां ये अमलाः
-प्रकाशमया लोकाः सुखोपभोगस्थानविशेषास्तान्प्रतिपद्यते प्राप्नोति।
+॥14.14॥ मरणसमय एव वृद्धानां सत्त्वाद्रीनां फलविशेषमाह **-- यदेति द्वाभ्याम्**। सत्त्वे प्रवृद्धे सति यदा जीवो मृत्युं प्राप्नोति तदा उत्तमान् हिरण्यगर्भादीन्विदन्ति उपासत इत्युत्तमविदस्तेषां ये अमलाः प्रकाशमया लोकाः सुखोपभोगस्थानविशेषास्तान्प्रतिपद्यते प्राप्नोति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/14_guNa-traya-vibhAga-y/14_yadA_sattve.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+प्रलयं याति मृत्युं प्राप्नोति । तदा उत्तमं विन्दन्ति लभन्त इत्य् उत्तम-विदो हिरण्य-गर्भाद्य्-उपासकास् तेषां लोकान् अमलान् सुख-प्रदान् ॥१४॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+मृति-काले विवृद्धानां गुणानां फल-विशेषान् आह यद् एति द्वाभ्याम् । सत्त्वे प्रवृद्धे सति यदा देह-भृज् जीवः प्रलयं याति म्रियते, तदोत्तम-विदां हिरण्य-गर्भाद्य्-उपासकानां लोकान् दिव्य-भोगोपेतान् प्रतिपद्यते लभते । अमलान् रजस्-तमो-मल-हीनान् ॥१४॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/14_guNa-traya-vibhAga-y/14_yadA_sattve.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+इदानीं देहिनः सत्त्वादिगुणवृद्धौ मरणे गुणानुरूपलोकविशेषप्राप्तिमाह-यदेति द्वाभ्याम् । यदा सत्त्वे प्रवृद्धे सति देहभृज्जीवः प्रलयं याति मृत्युं प्राप्नोति, तदा उत्तमा देवादिहिरण्यगर्भांन्तास्तद्विदां तदुपासकानां लोकान्स्वर्गादिसत्यान्तान् तत्तदुचितभोगस्थानविशेषानमलान् रजस्तमोमलरहितान् प्रतिपद्यते प्राप्नोति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अथ मरणकाले सत्त्वादिगुणानां कृत्यमाह । यदा यस्मिन्काले सत्त्वे सत्त्वगुणे प्रवृद्धे सति अभिवृद्धे सति देहभृत् जीवः प्रलयं मरणं पञ्चत्वं याति प्राप्नोति तदा स जीवः उत्तमविदां तत्त्वज्ञानिनाममलान् मलरहितान् पुण्यान् लोकान् प्रतिपद्यते प्राप्नोति ॥ १४ ॥
+</details>
 
 </details>
 
@@ -493,8 +541,7 @@ If Satva especially prevails when the embodied one goes to dissolution, then he 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-14.14 If the embodied self meets with dissoution when Sattva prevails,
-then It proceeds to the pure worlds of those who know the highest.
+14.14 If the embodied self meets with dissoution when Sattva prevails, then It proceeds to the pure worlds of those who know the highest.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -514,26 +561,48 @@ then It proceeds to the pure worlds of those who know the highest.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-14.14 If the embodied one meets with death when Sattva is predominant,
-then he attains to the spotless worlds of the knowers of the Highest.
+14.14 If the embodied one meets with death when Sattva is predominant, then he attains to the spotless worlds of the knowers of the Highest.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.14 यदा when; सत्त्वे in Sattva; प्रवृद्धे having become predominant;
-तु verily; प्रलयम् death; याति meets; देहभृत् the embodied one; तदा
-then; उत्तमविदाम् of the knowers of the Highest; लोकान् to the worlds;
-अमलान् of the spotless; प्रतिपद्यते (he) attains.Commentary Lokan Amalan Sptless worlds Brahmaloka and the like where Rajas and Tamas never predominate.The Highest Deities such as Hiranyagarbha.
+14.14 यदा when; सत्त्वे in Sattva; प्रवृद्धे having become predominant; तु verily; प्रलयम् death; याति meets; देहभृत् the embodied one; तदा then; उत्तमविदाम् of the knowers of the Highest; लोकान् to the worlds; अमलान् of the spotless; प्रतिपद्यते (he) attains.Commentary Lokan Amalan Sptless worlds Brahmaloka and the like where Rajas and Tamas never predominate.The Highest Deities such as Hiranyagarbha.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 If the embodied self meets with death when Sattva is predominant, then it attains the pure spheres of the worshippers of the highest deities.
+
+The result of the predominance of Sattva etc., at the time of death in particular is being stated in the two verses beginning with: If the embodied self etc. If the embodied self meets with death when Sattva is predominant, then it attains the pure, luminous, spheres, particular places of enjoyment, of the worshippers of the highest deities such as the Hiraṇyagarbha.
 </details>
 
 <details><summary>Telang</summary>
 
 When an embodied (self) encounters death, while goodness is developed, then he reaches the untainted worlds of those who know the highest.
+</details>
+
+<details><summary>Ganguli</summary>
+
+When the holder of a body goeth to dissolution while goodness is developed, then he attaineth to the spotless regions of those that know the Supreme.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+If the embodied one meets death when Sattva is predominant, then he attains to the spotless regions of the worshippers of the Highest.
+
+> *Note:* Spotless regions: The Brahma-loka and the like.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+If Harmony verily prevaileth when the embodied goeth to dissolution, then he goeth forth to the spotless worlds of the great Sages.(14)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+If Harmony verily prevaileth when the embodied goeth to dissolution, then he goeth forth to the spotless worlds of the great Sages.(14)
+
+**यश** when; **सत्वे** in (the state of) harmony; **प्रवृद्धे** (in having become) increased; **तु** indeed; **मलयं** to dissolution; **याति** goes; **देहभृत्** the supporter of a body; **तदा** then; **उत्तमविदाम्=उत्तमं विदंनि इति तेषाम्** the, (they) know, thus, of them; **लोकान्** to the worlds; **अमलान्** of the spotless; **प्रतिपद्यते** goes.
 </details>
 </details>
 
@@ -544,80 +613,34 @@ When an embodied (self) encounters death, while goodness is developed, then he r
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।14.14।। जिस समय सत्त्वगुण बढ़ा हो, उस समय यदि देहधारी मनुष्य मर जाता
-है, तो वह,उत्तमवेत्ताओंके निर्मल लोकोंमें जाता है।
+॥14.14॥ जिस समय सत्त्वगुण बढ़ा हो, उस समय यदि देहधारी मनुष्य मर जाता है, तो वह,उत्तमवेत्ताओंके निर्मल लोकोंमें जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।14.14।।***व्याख्या --***  **यदा सत्त्वे प्रवृद्धे ৷৷. प्रतिपद्यते
---** जिस कालमें जिसकिसी भी देहधारी मनुष्यमें; चाहे वह सत्त्वगुणी;
-रजोगुणी अथवा तमोगुणी ही क्यों न हो; जिसकिसी कारणसे सत्त्वगुण तात्कालिक
-बढ़ जाता है अर्थात् सत्त्वगुणके कार्य स्वच्छता; निर्मलता आदि वृत्तियाँ
-तात्कालिक बढ़ जाती हैं; उस समय अगर उस मनुष्यके प्राण छूट जाते हैं; तो वह
-उत्तम (शुभ) कर्म करनेवालोंके निर्मल लोकोंमें चला जाता है।**उत्तमविदाम्**
-कहनेका तात्पर्य है कि जो मनुष्य उत्तम (शुभ) कर्म ही करते हैं; अशुभकर्म
-कभी करते ही नहीं अर्थात् उत्तम ही उनके भाव हैं; उत्तम ही उनके कर्म हैं
-और उत्तम ही उनका ज्ञान है; ऐसे पुण्यकर्मा लोगोंका जिन लोकोंपर अधिकार हो
-जाता है; उन्हीं निर्मल लोकोंमें वह मनुष्य चला जाता है; जिसका शरीर
-सत्त्वगुणके बढ़नेपर छूटा है। तात्पर्य है कि उम्रभर शुभकर्म करनेवालोंको
-जिन ऊँचेऊँचे लोकोंकी प्राप्ति होती है; उन्हीं लोकोंमें तात्कालिक बढ़े
-हुए सत्त्वगुणकी वृत्तिमें प्राण छूटनेवाला जाता है। सत्त्वगुणकी वृद्धिमें
-शरीर छोड़नेवाले मनुष्य पुण्यात्माओंके प्राप्तव्य ऊँचे लोकोंमें जाते हैं
--- इससे सिद्ध होता है कि गुणोंसे उत्पन्न होनेवाली वृत्तियाँ कर्मोंकी
-अपेक्षा कमजोर नहीं हैं। अतः सात्त्विक वृत्ति भी पुण्यकर्मोंके,समान ही
-श्रेष्ठ है। इस दृष्टिसे शास्त्रविहित पुण्यकर्मोंमें भी भावका ही महत्त्व
-है; पुण्यकर्मविशेषका नहीं। इसलिये सात्त्विक भावका स्थान बहुत ऊँचा है।
-पदार्थ; क्रिया; भाव और उद्देश्य -- ये चारों क्रमशः एकदूसरेसे ऊँचे होते
-हैं। रजोगुण और तमोगुणकी अपेक्षा सत्त्वगुणकी वृत्ति सूक्ष्म और व्यापक होती
-है। लोकमें भी स्थूलकी अपेक्षा सूक्ष्मका आहार कम होता है जैसे -- देवतालोग
-सूक्ष्म होनेसे केवल सुगन्धिसे ही तृप्त हो जाते हैं। हाँ; स्थूलकी अपेक्षा
-सूक्ष्ममें शक्ति अवश्य अधिक होती है। यही कारण है कि सूक्ष्मभावकी
-प्रधानतासे अन्तसमयमें सत्त्वगुणकी वृद्धि; मनुष्यको ऊँचे लोकोंमें ले जाती
-है।**अमलान्** कहनेका तात्पर्य है कि सत्त्वगुणका स्वरूप निर्मल है अतः
-सत्त्वगुणके बढ़नेपर जो मरता है; उसको निर्मल लोकोंकी ही प्राप्ति होती
-है। यहाँ यह शङ्का होती है कि उम्रभर शुभकर्म करनेवालोंको जिन लोकोंकी
-प्राप्ति होती है; उन लोकोंमें सत्त्वगुणकी वृत्ति बढ़नेपर मरनेवाला कैसे
-चला जायगा भगवान्की यह एक विशेष छूट है कि अन्तकालमें मनुष्यकी जैसी मति
-होती है; वैसी ही उसकी गति होती है (गीता 8। 6)। अतः सत्त्वगुणकी वृत्तिके
-बढ़नेपर शरीर छोड़नेवाला मनुष्य उत्तम लोकोंमें चला जाय -- इसमें शङ्काकी
-कोई बात ही नहीं है।
+॥14.14॥***व्याख्या --***  **यदा सत्त्वे प्रवृद्धे … प्रतिपद्यते --** जिस कालमें जिसकिसी भी देहधारी मनुष्यमें; चाहे वह सत्त्वगुणी; रजोगुणी अथवा तमोगुणी ही क्यों न हो; जिसकिसी कारणसे सत्त्वगुण तात्कालिक बढ़ जाता है अर्थात् सत्त्वगुणके कार्य स्वच्छता; निर्मलता आदि वृत्तियाँ तात्कालिक बढ़ जाती हैं; उस समय अगर उस मनुष्यके प्राण छूट जाते हैं; तो वह उत्तम (शुभ) कर्म करनेवालोंके निर्मल लोकोंमें चला जाता है।**उत्तमविदाम्** कहनेका तात्पर्य है कि जो मनुष्य उत्तम (शुभ) कर्म ही करते हैं; अशुभकर्म कभी करते ही नहीं अर्थात् उत्तम ही उनके भाव हैं; उत्तम ही उनके कर्म हैं और उत्तम ही उनका ज्ञान है; ऐसे पुण्यकर्मा लोगोंका जिन लोकोंपर अधिकार हो जाता है; उन्हीं निर्मल लोकोंमें वह मनुष्य चला जाता है; जिसका शरीर सत्त्वगुणके बढ़नेपर छूटा है। तात्पर्य है कि उम्रभर शुभकर्म करनेवालोंको जिन ऊँचेऊँचे लोकोंकी प्राप्ति होती है; उन्हीं लोकोंमें तात्कालिक बढ़े हुए सत्त्वगुणकी वृत्तिमें प्राण छूटनेवाला जाता है। सत्त्वगुणकी वृद्धिमें शरीर छोड़नेवाले मनुष्य पुण्यात्माओंके प्राप्तव्य ऊँचे लोकोंमें जाते हैं -- इससे सिद्ध होता है कि गुणोंसे उत्पन्न होनेवाली वृत्तियाँ कर्मोंकी अपेक्षा कमजोर नहीं हैं। अतः सात्त्विक वृत्ति भी पुण्यकर्मोंके,समान ही श्रेष्ठ है। इस दृष्टिसे शास्त्रविहित पुण्यकर्मोंमें भी भावका ही महत्त्व है; पुण्यकर्मविशेषका नहीं। इसलिये सात्त्विक भावका स्थान बहुत ऊँचा है। पदार्थ; क्रिया; भाव और उद्देश्य -- ये चारों क्रमशः एकदूसरेसे ऊँचे होते हैं। रजोगुण और तमोगुणकी अपेक्षा सत्त्वगुणकी वृत्ति सूक्ष्म और व्यापक होती है। लोकमें भी स्थूलकी अपेक्षा सूक्ष्मका आहार कम होता है जैसे -- देवतालोग सूक्ष्म होनेसे केवल सुगन्धिसे ही तृप्त हो जाते हैं। हाँ; स्थूलकी अपेक्षा सूक्ष्ममें शक्ति अवश्य अधिक होती है। यही कारण है कि सूक्ष्मभावकी प्रधानतासे अन्तसमयमें सत्त्वगुणकी वृद्धि; मनुष्यको ऊँचे लोकोंमें ले जाती है।**अमलान्** कहनेका तात्पर्य है कि सत्त्वगुणका स्वरूप निर्मल है अतः सत्त्वगुणके बढ़नेपर जो मरता है; उसको निर्मल लोकोंकी ही प्राप्ति होती है। यहाँ यह शङ्का होती है कि उम्रभर शुभकर्म करनेवालोंको जिन लोकोंकी प्राप्ति होती है; उन लोकोंमें सत्त्वगुणकी वृत्ति बढ़नेपर मरनेवाला कैसे चला जायगा भगवान्की यह एक विशेष छूट है कि अन्तकालमें मनुष्यकी जैसी मति होती है; वैसी ही उसकी गति होती है (गीता 8। 6)। अतः सत्त्वगुणकी वृत्तिके बढ़नेपर शरीर छोड़नेवाला मनुष्य उत्तम लोकोंमें चला जाय -- इसमें शङ्काकी कोई बात ही नहीं है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।14.14।। मरणोपरान्त जीव के अस्तित्व तथा उसकी गति का विषय इन्द्रिय अगोचर
-है। अत प्रस्तुत प्रकरण में प्रतिपादित सिद्धांत के सत्यत्त्व की पुष्टि
-इसी देह में रहते हुए इन्द्रियों के द्वारा नहीं हो सकती है किन्तु मनुष्य
-के वर्तमान जीवन के मानसिक व्यवहार का सूक्ष्म अध्ययन करने पर प्रस्तुत
-सिद्धांत की युक्तियुक्तता के विषय में कोई सन्देह नहीं रह जाता है। कोई
-चिकित्सक अकस्मात् किसी दिन स्थापत्यशास्त्र (गृह निर्माण के विज्ञान) की
-किसी सूक्ष्म समस्या के विषय में चिन्तन नहीं प्रारम्भ करता और न ही कोई
-अभियन्ता रातों रात कर्करोग (कैंसर) के उपचार की प्रेरणा पाता है। किसी भी
-समय दोनों ही व्यक्ति अपनी शिक्षा दीक्षा के अनुरूप विषय का ही चिन्तन करते
-हैं। इस प्रकार; वर्तमान देह में ही हम वैचारिक जीवन का सातत्य अनुभव करते
-हैं। यह सातत्य; वर्षों; महीनों; सप्ताहों; दिनों और प्रत्येक क्षण के
-विचारों में भी देखने को मिलता है। प्रत्येक क्षण का विचार पूर्व क्षण के
-विचार का विस्तार मात्र है। इस प्रकार; यदि हमें वैचारिकजीवन में एक
-निरन्तरता और नियमबद्धता का स्पष्ट अनुभव होता है; जिसकी अखण्डता भूत;
-वर्तमान और भविष्य में बनी रहती है; तब मृत्यु के समय अकस्मात् इस शृंखला
-के टूटने का कोई कारण सिद्ध नहीं होता है। मृत्यु एक अनुभव विशेष मात्र है;
-जो उत्तरकाल के अनुभवों को प्रभावित कर सकता है। परन्तु यह कोई नवीन विशेष
-बात नहीं है; क्योंकि प्रत्येक अनुभव ही अपने पश्चात् के अनुभव को अपने
-गुणदोष से प्रभावित करता रहता है। अत जीवन पर्यन्त के विचारों के संयुक्त
-परिणाम से ही देहत्याग के पश्चात् जीव की गति निर्धारित होती है। यद्यपि इस
-भौतिक जगत् से उसका सम्बन्ध समाप्त हो जाता है; तथापि उसका वैचारिक जीवन
-बना रहता है। भगवान् कहते हैं कि सत्वगुण प्रवृद्ध हो और उस समय जीव
-देहत्याग करे; तो वह उत्तमवित् लोगों के निर्मल लोकों को प्राप्त होता है।
-ये स्वर्ग से लेकर ब्रह्मलोक तक के लोक हैं। ब्रह्मलोक में रज और तम का
-प्रभाव नगण्य होने के कारण वह लोक परम सुखी है।
+॥14.14॥ मरणोपरान्त जीव के अस्तित्व तथा उसकी गति का विषय इन्द्रिय अगोचर है। अत प्रस्तुत प्रकरण में प्रतिपादित सिद्धांत के सत्यत्त्व की पुष्टि इसी देह में रहते हुए इन्द्रियों के द्वारा नहीं हो सकती है किन्तु मनुष्य के वर्तमान जीवन के मानसिक व्यवहार का सूक्ष्म अध्ययन करने पर प्रस्तुत सिद्धांत की युक्तियुक्तता के विषय में कोई सन्देह नहीं रह जाता है। कोई चिकित्सक अकस्मात् किसी दिन स्थापत्यशास्त्र (गृह निर्माण के विज्ञान) की किसी सूक्ष्म समस्या के विषय में चिन्तन नहीं प्रारम्भ करता और न ही कोई अभियन्ता रातों रात कर्करोग (कैंसर) के उपचार की प्रेरणा पाता है। किसी भी समय दोनों ही व्यक्ति अपनी शिक्षा दीक्षा के अनुरूप विषय का ही चिन्तन करते हैं। इस प्रकार; वर्तमान देह में ही हम वैचारिक जीवन का सातत्य अनुभव करते हैं। यह सातत्य; वर्षों; महीनों; सप्ताहों; दिनों और प्रत्येक क्षण के विचारों में भी देखने को मिलता है। प्रत्येक क्षण का विचार पूर्व क्षण के विचार का विस्तार मात्र है। इस प्रकार; यदि हमें वैचारिकजीवन में एक निरन्तरता और नियमबद्धता का स्पष्ट अनुभव होता है; जिसकी अखण्डता भूत; वर्तमान और भविष्य में बनी रहती है; तब मृत्यु के समय अकस्मात् इस शृंखला के टूटने का कोई कारण सिद्ध नहीं होता है। मृत्यु एक अनुभव विशेष मात्र है; जो उत्तरकाल के अनुभवों को प्रभावित कर सकता है। परन्तु यह कोई नवीन विशेष बात नहीं है; क्योंकि प्रत्येक अनुभव ही अपने पश्चात् के अनुभव को अपने गुणदोष से प्रभावित करता रहता है। अत जीवन पर्यन्त के विचारों के संयुक्त परिणाम से ही देहत्याग के पश्चात् जीव की गति निर्धारित होती है। यद्यपि इस भौतिक जगत् से उसका सम्बन्ध समाप्त हो जाता है; तथापि उसका वैचारिक जीवन बना रहता है। भगवान् कहते हैं कि सत्वगुण प्रवृद्ध हो और उस समय जीव देहत्याग करे; तो वह उत्तमवित् लोगों के निर्मल लोकों को प्राप्त होता है। ये स्वर्ग से लेकर ब्रह्मलोक तक के लोक हैं। ब्रह्मलोक में रज और तम का प्रभाव नगण्य होने के कारण वह लोक परम सुखी है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।14.14।। जब यह जीव (देहभृत्) सत्त्वगुण की प्रवृद्धि में मृत्यु को
-प्राप्त होता है, तब उत्तम कर्म करने वालों के निर्मल अर्थात् स्वर्गादि
-लोकों को प्राप्त होता है।।
+॥14.14॥ जब यह जीव (देहभृत्) सत्त्वगुण की प्रवृद्धि में मृत्यु को प्राप्त होता है, तब उत्तम कर्म करने वालों के निर्मल अर्थात् स्वर्गादि लोकों को प्राप्त होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जब यह मनुष्य सत्त्वगुणकी वृद्धिमें मृत्युको प्राप्त होता है[२] तब तो उत्तम कर्म करनेवालोंके निर्मल दिव्य स्वर्गादि लोकोंको प्राप्त होता है॥१४॥
+
+[२]:इस प्रकरणमें ऐसे मनुष्यकी गतिका निरूपण किया जाता है, जिसकी स्वाभाविक स्थिति दूसरे गुणोंमें होते हुए भी सात्त्विक गुणकी वृद्धिमें मृत्यु हो जाती है। ऐसे मनुष्यमें जिस समय पूर्वसंस्कार आदि किसी कारणसे सत्त्वगुण बढ़ जाता है—अर्थात् जिस समय ग्यारहवें श्लोकके वर्णनानुसार उसके समस्त शरीर, इन्द्रिय और अन्तःकरणमें ‘प्रकाश’ और ‘ज्ञान’ उत्पन्न हो जाता है, उस समय स्थूल शरीरसे मन, इन्द्रियों और प्राणोंके सहित जीवात्माका सम्बन्ध-विच्छेद हो जाना ही सत्त्वगुणकी वृद्धिमें मृत्युको प्राप्त होना है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥14.14॥ जब देहभृत सत्त्व के बढे होते हुये मृत्यु को प्राप्त होता है, तब वह उत्तम ज्ञानमंद लोगों के अमल (स्वच्छ) लोकों को जाता है ।
 </details>
 </details>
 

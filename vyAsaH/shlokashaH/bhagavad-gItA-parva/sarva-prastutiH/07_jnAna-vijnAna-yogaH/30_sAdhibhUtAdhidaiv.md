@@ -16,10 +16,15 @@ title = "30 साधिभूताधिदैवम् माम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/07_jnAna-vijnAna-yogaH/30_sAdhibhUtAdhidaiv.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 साधिभूताधिदैवं मां साधियज्ञं च ये विदुः।  
 प्रयाणकालेऽपि च मां ते विदुर्युक्तचेतसः॥7.30॥
+</details>
+
+<details><summary>कुम्भकोण-पाठ-टिप्पनी</summary>
+
+6-31-* ज्ञानविज्ञानयोगोनाम इति माध्वपाठः ॥
 </details>
 </details>
 
@@ -33,6 +38,7 @@ title = "30 साधिभूताधिदैवम् माम्"
 ॥7.30॥ अत्र **य** इति पुनर्-निर्देशात् पूर्व-निर्दिष्टेभ्यो ऽन्ये अधिकारिणो ज्ञायन्ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Here, other alified persons distinct from those already mentioned (i.e., those who desire Kaivalya) are to be understood, because of the mention again of the term 'those' (ye).
@@ -50,6 +56,7 @@ Here, other alified persons distinct from those already mentioned (i.e., those w
 **साधिभूतं साधिदैवं माम्** ऐश्वर्यार्थिनो ये विदुर् इत्य् एतद् अनुवाद-स्वरूपम् अप्य् अप्राप्तार्थत्वात् तद्-विधायकम् एव।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Even though the declaration - those seekers of fortune who know Me as being connected with the higher material entities' (Adhibhuta) and 'with that which is higher to divinities' (Adhidaiva) i.e., the self in Its lordship - resmles a repetition, it is really an injunction on account of the meaning not being known otherwise.
@@ -68,6 +75,7 @@ Even though the declaration - those seekers of fortune who know Me as being conn
 अर्थ-स्वाभाव्यात् -- त्रयाणां हि नित्य-नैमित्तिक-रूप--महा-यज्ञाद्य्-अनुष्ठानम् अवर्जनीयम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The statement of knowing Me as being connected with the sacrifice is also enjoined as an injunction for all the three types of differently alified aspirants (those who aspire for Kaivalya, wealth and liberation) without any difference, because of the nature of the subject matter, that being sacrificial. None of the three types of aspirants can give up the performance of the great sacrifices and other rituals in the form of periodical and occasional rituals.
@@ -85,6 +93,7 @@ The statement of knowing Me as being connected with the sacrifice is also enjoin
 ते च **प्रयाण-काले ऽपि** स्व-प्राप्यानुगुणं **मां विदुः**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They know Me at the hour of death in a way corresponding with their objectivies.
@@ -100,6 +109,7 @@ They know Me at the hour of death in a way corresponding with their objectivies.
 **ते च** इति चकारात् पूर्वे जरा-मरण-मोक्षाय यतमानाश् च **प्रयाण-काले ऽपि विदुः** इति समुच्चीयन्ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Because of the term ca (too) in 'they too,' those who have been mentioned before as 'striving for release from old age and death' are also to be understood along with the others as knowing Me at the hour of death.
@@ -117,6 +127,7 @@ Because of the term ca (too) in 'they too,' those who have been mentioned before
 अनेन ज्ञानिनो ऽप्य् अर्थ-स्वाभाव्यात् **साधियज्ञं मां विदुः, प्रयाण-काले ऽपि** स्व-प्राप्यानुगुणं मां विदुर् इत्य् उक्तं भवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 By this, even the Jnanin knows Me as being connected with the sacrifice on account of the nature of the meaning of the subject treated (i.e., sacrifice). They also know Me even at the hour of death in a way corresponding with their objective. The purport is that, besides the others mentioned earlier like the knower of the Self, those others who are now described as knowing Him with Adhibhuta, Adhidaiva and Adhiyajna are to be included among those who will know Him at the time of death.
@@ -134,7 +145,29 @@ By this, even the Jnanin knows Me as being connected with the sacrifice on accou
 
 <details><summary>Govindacharya</summary>
 
-‘Those, the others, (have to) know Me as Adhibhūtafootnote{For Mahā-yajñas, read note 2, p: 96,}, as Adhidaiva, and as Adhiyajña; and all of them (have to) know Me, at time of death, mind-collected.’
+‘Those, the others, (have to) know Me as Adhibhūta[^gov_v_7_30_1], as Adhidaiva, and as Adhiyajña; and all of them (have to) know Me, at time of death, mind-collected.’
+
+[^gov_v_7_30_1]: For Mahā-yajñas, read note 2, p: 96,
+
+The plural pronoun ‘ye’=those, the others, is repeated in this verse, in order to show that the pronoun does not relate to the ‘votaries already referred to (in verse 29).
+
+Though a relative pronoun has invariably the force of referring back to a previously noted subject, yet the pronoun in this verse, viz., ‘ye’ (those) has an independent sense, inasmuch as it is indicative of another class of votaries viz., those who seek fortune, the aiśvary-ārthī, to whom the knowledge of Me as identified with Adhibūta, and as identified with Adhidaiva are requisites. To him therefore, the preceding verse has no allusion.
+
+The knowledge of Me as identified with Adhi-yajña, is a knowledge which all the three classes of God-worshippers have to acquire, in common; for it is evident that the obligation to perform the Mahā-yajñās[^gov_7_30_1] etc., in the shape of daily and casual duties, devolves equally on all of them.
+
+[^gov_7_30_1]: For Mahā-yajñas, read note 2, p: 96,
+
+All of them have also, in common, to know Me (i. e., remember Me) at the time of departure or death, the character of that memory of Me being in accordance with the ideal which each class of the votaries (mentioned) has prescribed to itself as its goal.
+
+That the class who ‘strive for deliverance from dotage and death’ (verse 29 ante) comes in for the above-said memory-requisite at time of death, is indicated by the conjunctive particle ‘cha’ meaning ‘and’ (all of them).
+
+The conclusion from the tenor of the verses above (viz., 29 and 30) is that it is a requisite for the jñāni (the God-sage also,—compatible with the ideal of his own Goal—to know Me as indentified with Adhi-yajña, and have My memory at the time of death.[^gov_7_30_2]
+
+[^gov_7_30_2]: The terms Adhibhūta, Adhidaiva, Adhiyajña, Tad-Brahma, Adhyātma, and all-Karma form the subject-matter of Lecture VIII, following.
+
+OM TAT SAT.
+
+Thus closes The Seventh Discourse, Named Paramahaṁsa-Vijñāna-Yoga, Or Supreme Saintly Wisdom, With Śrī Rāmānuja's Commentary thereon, Between ŚRĪ KRISHṆA and Arjuna, In the Science of Yoga, In the Divine Wisdom of the Upanishads, Or the Chants of Śrī Bhagavān, The Bhagavad-Gītā.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -422,6 +455,22 @@ made clear in this part of the Bhashya.
 
 Page 81 of 81
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Also, those devotees who know Me (Bhagavaan Sri-Krishna) along with Adhi-bhuutha (higher material entities), Adhi-dhaiva (higher than gods like Indhra, Prajaapathi etc..) and ADhi-Yajna (the Supreme Lord Sri-Krishna, who is propitiated by all the Yajna-s), should think of Me at the time of death, with their minds focused in meditation.
+
+(Devotees seeking AiSvarya – lordship, should know ADhi-bhuutha and ADhi-dhaiva, and those seeking Kaivalya - Self-Realization and the Jnaani, seeking the Lord Himself – Sri-VaikunTa Praapthi, should know ADhi-yajna and anthima-smRuthi – the final remembrance of Bhagavaan Sri-Krishna, at the last moment. Chandhogya-Upanishat 7-26-2 says that when the memory is well established, release from the knots of the heart happens - “… स्मृति-लम्भे सर्व-ग्रन्थीनां विप्रमोक्षस् तस्मै मृदित-कषायाय तमसस् पारं दर्शयति …“ and Mundaka-Upanishat 2-2-8 says that the chains of the heart are broken when all karmas perish - “भिद्यते हृदय-ग्रन्थिश् छिद्यन्ते सर्व-संशयाः । क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ॥“).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु, ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे ज्ञान-विज्ञान-योगो नाम सप्तमो ऽध्यायः ॥७॥
+
+ithi Sriimath Bhagavadh-Giithaasu Upanishathsu Brahma vidhyaayaam Yoga Saasthre  
+Sri Krishna-Arjuna samvaadhe Jnaana-Vijnaana yogo naama sapthama:-aDhyaaya: 7.
+
+Thus ends the Seventh Chapter named Jnaana-Vijnaana Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
+</details>
 </details>
 
 </div>
@@ -432,118 +481,90 @@ Page 81 of 81
 <details><summary>शङ्करः</summary>
 
 ॥7.30॥ **साधिभूताधिदैवम्** अधिभूतं च अधिदैवं च अधिभूताधिदैवम् सह अधिभूताधिदैवेन वर्तते  
-इति साधिभूताधिदैवं च **मां ये विदुः** **साधियज्ञं** च सह अधियज्ञेन साधियज्ञं ये विदुः **प्रयाण-काले अपि च** मरण-काले अपि च **मां ते विदुः युक्त-चेतसः** समाहित-चित्ता इति॥  
-इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीता-भाष्ये  
-  
-सप्तमो ऽध्यायः॥
-</details>
+इति साधिभूताधिदैवं च **मां ये विदुः** **साधियज्ञं** च सह अधियज्ञेन साधियज्ञं ये विदुः **प्रयाण-काले अपि च** मरण-काले अपि च **मां ते विदुः युक्त-चेतसः** समाहित-चित्ता इति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.30॥ **साधिभूताधिदैवम्** अधिभूतं च अधिदैवं च अधिभूताधिदैवम् सह अधिभूताधिदैवेन वर्तते इति साधिभूताधिदैवं च **मां ये विदुः** **साधियज्ञं** च सह अधियज्ञेन साधियज्ञं ये विदुः **प्रयाणकाले अपि च** मरणकाले अपि च **मां ते विदुः युक्तचेतसः** समाहितचित्ता इति॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्यश्रीमच्छंकरभगवतः कृतौ श्रीमद्भगवद्गीताभाष्ये  
-  
-सप्तमोऽध्यायः॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.30 Ye, those who; viduh, know; mam, Me; sa-adhi-bhuta-adhidaivam, as
-existing in the physical and the divine planes; ca, and also;
-sa-adhiyajnam, as existing in the context of the sacrifice; te, they;
-yukta-cetasah, of concentrated minds-those who have their minds absorbed
-in God; viduh, know; mam, Me; api ca, even; prayanakale, at the time of
-death. \[For those who are devoted to God, there is not only the
-knowledge of Brahman as identified with all individuals and all actions
-(see previous verse), but also the knowledge of It as existing in all
-things on the physical, the divine and the sacrificial planes. Those who
-realize Brhaman as existing in the context of all the five, viz of the
-individual, of actions, of the physical,of the divine, and of the
-sacrifices-for them with such a realization there is no forgetting, loss
-of awareness, of Brahman even at the critical moment of death.\]
+7.30 Ye, those who; viduh, know; mam, Me; sa-adhi-bhuta-adhidaivam, as existing in the physical and the divine planes; ca, and also; sa-adhiyajnam, as existing in the context of the sacrifice; te, they; yukta-cetasah, of concentrated minds-those who have their minds absorbed in God; viduh, know; mam, Me; api ca, even; prayanakale, at the time of death. \[For those who are devoted to God, there is not only the knowledge of Brahman as identified with all individuals and all actions (see previous verse), but also the knowledge of It as existing in all things on the physical, the divine and the sacrificial planes. Those who realize Brhaman as existing in the context of all the five, viz of the individual, of actions, of the physical,of the divine, and of the sacrifices-for them with such a realization there is no forgetting, loss of awareness, of Brahman even at the critical moment of death.\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.30॥ ( इसी प्रकार ) जो मनुष्य मुझ परमेश्वरको साधिभूताधिदैव अर्थात्
-अधिभूत और अधिदैवके सहित जानते हैं एवं साधियज्ञ अर्थात् अधियज्ञके सहित भी
-जानते हैं वे निरुद्धचित्त योगी लोग मरणकालमें भी मुझे यथावत् जानते हैं।
+॥7.30॥ ( इसी प्रकार ) जो मनुष्य मुझ परमेश्वरको साधिभूताधिदैव अर्थात् अधिभूत और अधिदैवके सहित जानते हैं एवं साधियज्ञ अर्थात् अधियज्ञके सहित भी जानते हैं वे निरुद्धचित्त योगी लोग मरणकालमें भी मुझे यथावत् जानते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.30॥ न केवलं भगवन्-निष्ठानां सर्वाध्यात्मिक-कर्मात्मक-ब्रह्म-वित्त्वम् एव
-किंत्वधिभूतादि-सहितं तद् वेदित्वम् अपि सिध्यतीत्याह **साधिभूतेति।** अध्यात्मं
-कर्माधिभूतम् अधिदैवम् अधियज्ञश् चेति पञ्चकम् एतद् ब्रह्म ये विदुस्तेषां
-यथोक्त-ज्ञानवतां समाहित-चेत-सामा-पदवस्थायाम् अपि  
-भगवत्-तत्त्व-ज्ञानम् अप्रतिहतं
-तिष्ठतीत्याह **प्रयाणेति।**अपि चेति निपाताभ्यां तस्याम् अवस्थायां
-करणग्रामस्य व्यग्रतया ज्ञानासंभवे ऽपि मयि  
-समाहित-चित्तानाम् उक्त-ज्ञानवतां
-भगवत्-तत्त्व-ज्ञानम् अयत्न-लभ्यम् इति द्योत्यते।  
-तद् अनेन सप्तमेनोत्तममधिकारिणं
-प्रति ज्ञेयं निरूपयता तद् अर्थम् एव  
-सर्वात्मकत्वादिकमुपदिशता
-प्रकृति-द्वय-द्वारेण सर्व-कारणत्वाद् इति च वदता तत्-पद-वाच्यं तल्-लक्ष्यं
-चोपक्षिप्तम्।  
-इति
-श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-ज्ञान0
-सप्तमो ऽध्यायः॥7॥
+॥7.30॥ न केवलं भगवन्-निष्ठानां सर्वाध्यात्मिक-कर्मात्मक-ब्रह्म-वित्त्वम् एव किंत्वधिभूतादि-सहितं तद् वेदित्वम् अपि सिध्यतीत्याह **साधिभूतेति।** अध्यात्मं कर्माधिभूतम् अधिदैवम् अधियज्ञश् चेति पञ्चकम् एतद् ब्रह्म ये विदुस्तेषां यथोक्त-ज्ञानवतां समाहित-चेत-सामा-पदवस्थायाम् अपि  
+भगवत्-तत्त्व-ज्ञानम् अप्रतिहतं तिष्ठतीत्याह **प्रयाणेति।**अपि चेति निपाताभ्यां तस्याम् अवस्थायां करणग्रामस्य व्यग्रतया ज्ञानासंभवे ऽपि मयि  
+समाहित-चित्तानाम् उक्त-ज्ञानवतां भगवत्-तत्त्व-ज्ञानम् अयत्न-लभ्यम् इति द्योत्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु ऎवर्गळ् परमेच्वरऩाऩ ऎऩ्ऩै, अदिबूदम्, अदि तॆय्वम् अव्वाऱे अदियक्ञम् इवैगळुडऩ् कूडियवऩाग अऱिगिऱार्गळो अवर्गळ् ऒरुनिलैप्पडुत्तप्पट्ट सित्तमुडैयवर्गळागि मरणगालत्तिल् ऎऩ्ऩै अऱिगिऱार्गळ्।
+
+</details>
+
+</details>
+
+  
+इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीता-भाष्ये  
+  
+सप्तमो ऽध्यायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् अनेन सप्तमेनोत्तममधिकारिणं प्रति ज्ञेयं निरूपयता तद् अर्थम् एव  
+सर्वात्मकत्वादिकमुपदिशता प्रकृति-द्वय-द्वारेण सर्व-कारणत्वाद् इति च वदता तत्-पद-वाच्यं तल्-लक्ष्यं चोपक्षिप्तम्। इति श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-ज्ञान॰ सप्तमो ऽध्यायः॥7॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ओम् तत्सदिदि श्रीमत्पगवत्कीदासू उबनिषत्सु प्रह्मवित् यायाम् योगसास्त्रे श्रीक्रुष्णार्जुऩ संवादे क्ञाऩविक् ञाऩयोगो नाम सप्तमोत्याय:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥7.30॥ एवं तत्-पदार्थ-विवेकं सद्यो मुक्तिहेतुं समाप्य
-तत्-प्राप्त्य्-उपाय-भूतान्य् उपासनानि  
-क्रमम् उक्ति-फलानि विस्तरेण वक्तुकामः
-संक्षेपेण सूत्रयति **साधिभूतेति।** अधिभूतं च अधिदैवं च ताभ्यां सहितं
-साधिभूताधिदैवम्।  
-तथा ऽधियज्ञेन सहितं साधियज्ञं च मां ये विदुर्-उपासते ते
-युक्त-चेतसः।  
-यतो नित्यं समाहित-चित्तास् ततो मां प्रयाण-काले ऽपि
-सर्व-जन-व्यामोहके विदुर् एव।  
-भावनादार्ढ्यान्मरण-काले ऽपि तस्य ज्ञानस्य प्रमोषो
-न भवत्य् अतो भगवति नैरन्तर्येण दृढा भावना कर्तव्येति भावः।  
-अधिभूतादि-पदार्थं
-तु भगवानेव व्याख्यास्यतीति नोक्तवन्तो वयम्।
+॥7.30॥ एवं तत्-पदार्थ-विवेकं सद्यो मुक्तिहेतुं समाप्य तत्-प्राप्त्य्-उपाय-भूतान्य् उपासनानि  
+क्रमम् उक्ति-फलानि विस्तरेण वक्तुकामः संक्षेपेण सूत्रयति **साधिभूतेति।** अधिभूतं च अधिदैवं च ताभ्यां सहितं साधिभूताधिदैवम्।  
+तथा ऽधियज्ञेन सहितं साधियज्ञं च मां ये विदुर्-उपासते ते युक्त-चेतसः।  
+यतो नित्यं समाहित-चित्तास् ततो मां प्रयाण-काले ऽपि सर्व-जन-व्यामोहके विदुर् एव।  
+भावनादार्ढ्यान्मरण-काले ऽपि तस्य ज्ञानस्य प्रमोषो न भवत्य् अतो भगवति नैरन्तर्येण दृढा भावना कर्तव्येति भावः।  
+अधिभूतादि-पदार्थं तु भगवानेव व्याख्यास्यतीति नोक्तवन्तो वयम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥7.30॥ ननु मरण-काले तेषां त्वद्-विस्मरणस्य संभवात् कथं संसारान् मोक्ष
-इत्य् आशङ्क्याह सेति।  
-अधिभूतं चाधिदैवं चाधिभूताधिदैवम् इति
-समाहार-द्वन्द्वस्तेन सहवर्तत इति तम् अधियज्ञेन सह वर्तत इति तं च मां ये
-विदुः प्रयाण-काले मरण-काले ऽपि च मां ते युक्त-चेतसो विदुरतस्तेषां
-मोक्ष-प्राप्तौ न को ऽपि संदेह इति।  
-साधिभूतादि-पदार्थस् तु मूलएव
-स्फुटी-भविष्यति।  
-तद् अनेन सप्तमाध्यानेनोक्तमाधिकारिणं प्रति ज्ञेयं निरुपयता
-तज्-ज्ञानार्थ मध्यमाधिकारिणं प्रति  
-तत्-पद-वाच्यं प्रतिपादयता तत्-पद-वाच्यं
-तल्-लक्ष्यं च प्रदर्शितम्।  
-श्री-गीता-भाष्योत्कर्षदीपिकायां
-सप्तमोध्यायः॥7॥
+॥7.30॥ ननु मरण-काले तेषां त्वद्-विस्मरणस्य संभवात् कथं संसारान् मोक्ष इत्य् आशङ्क्याह सेति।  
+अधिभूतं चाधिदैवं चाधिभूताधिदैवम् इति समाहार-द्वन्द्वस्तेन सहवर्तत इति तम् अधियज्ञेन सह वर्तत इति तं च मां ये विदुः प्रयाण-काले मरण-काले ऽपि च मां ते युक्त-चेतसो विदुरतस्तेषां मोक्ष-प्राप्तौ न को ऽपि संदेह इति।  
+साधिभूतादि-पदार्थस् तु मूलएव स्फुटी-भविष्यति।  
+तद् अनेन सप्तमाध्यानेनोक्तमाधिकारिणं प्रति ज्ञेयं निरुपयता तज्-ज्ञानार्थ मध्यमाधिकारिणं प्रति  
+तत्-पद-वाच्यं प्रतिपादयता तत्-पद-वाच्यं तल्-लक्ष्यं च प्रदर्शितम्।  
+श्री-गीता-भाष्योत्कर्षदीपिकायां सप्तमोध्यायः॥7॥
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥7.30॥ न चैवं-भूतानां मद्-भक्तानां मृत्युकालेऽपि  
-विवश-करणतया मद्-विस्मरणं
-शङ्कनीयम् यतः साधिभूताधिदैवमधिभूताधिदैवाभ्यां सहितं तथा साधियज्ञं
-चाधियज्ञेन च सहितं मां ये विदुश्-चिन्तयन्ति ते युक्त-चेतसः सर्वदा मयि
-समाहित-चेतसः सन्तस् तत्-संस्कार-पाटवात् प्रयाण-काले प्राणोत्क्रमण-काले
-करण-ग्रामस्यात्यन्तन्यग्रतायाम् अपि  
-चकाराद् अयत्नेनैव मत्-कृपया मां सर्वात्मानं
-विदुर् जानन्ति तेषां मृति-काले ऽपि मदाकारैव चित्त-वृत्तिः
-पूर्वोपचित-संस्कार-पाटवाद् भवति।  
-तथाच ते मद्-भक्ति-योगात् कृतार्था एवेति भावः।
-अधिभूताधिदैवाधिय-ज्ञ-शब्दानुत्तरे ऽध्याये ऽर्जुन-प्रश्न-पूर्वकं व्याख्यास्यति
-भगवान् इति सर्वमनाविलम्।  
-तदत्रोत्तमाधिकारिणं प्रति ज्ञेयं मध्यमाधिकारिणं
-प्रति च ध्येयं लक्षणया मुख्यया च वृत्त्या  
-तत्-पद-प्रतिपाद्यं ब्रह्म
-निरूपितम्।
+विवश-करणतया मद्-विस्मरणं शङ्कनीयम् यतः साधिभूताधिदैवमधिभूताधिदैवाभ्यां सहितं तथा साधियज्ञं चाधियज्ञेन च सहितं मां ये विदुश्-चिन्तयन्ति ते युक्त-चेतसः सर्वदा मयि समाहित-चेतसः सन्तस् तत्-संस्कार-पाटवात् प्रयाण-काले प्राणोत्क्रमण-काले करण-ग्रामस्यात्यन्तन्यग्रतायाम् अपि  
+चकाराद् अयत्नेनैव मत्-कृपया मां सर्वात्मानं विदुर् जानन्ति तेषां मृति-काले ऽपि मदाकारैव चित्त-वृत्तिः पूर्वोपचित-संस्कार-पाटवाद् भवति।  
+तथाच ते मद्-भक्ति-योगात् कृतार्था एवेति भावः। अधिभूताधिदैवाधिय-ज्ञ-शब्दानुत्तरे ऽध्याये ऽर्जुन-प्रश्न-पूर्वकं व्याख्यास्यति भगवान् इति सर्वमनाविलम्।  
+तदत्रोत्तमाधिकारिणं प्रति ज्ञेयं मध्यमाधिकारिणं प्रति च ध्येयं लक्षणया मुख्यया च वृत्त्या  
+तत्-पद-प्रतिपाद्यं ब्रह्म निरूपितम्।
 </details>
 
 <details><summary>रामरायः - ३०</summary>
@@ -608,7 +629,7 @@ Those who realise Me in the Adhibhûta (physical region), in the Adhidaiva (the 
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-इति श्रीमद्-भगवद्गीतासु० ज्ञान-विज्ञान-योगो नाम सप्तमो ऽध्यायः ॥  
+इति श्रीमद्-भगवद्गीतासु॰ ज्ञान-विज्ञान-योगो नाम सप्तमो ऽध्यायः ॥  
 साधिभूतेति ।  
 अधिभूतादि-शब्दार्थं भगवानुत्तराध्याये वक्ष्यतीति न व्याख्यातम् ।  
 ये अध्यात्म-कर्माधिभूताधिदैवाधिय-ज्ञ-विदो मद्-भक्ताः अधिभूतं चाधिदैवं चाधिभूताधिदैवम् ।  
@@ -625,6 +646,21 @@ Those who realise Me in the Adhibhûta (physical region), in the Adhidaiva (the 
 सप्तमाध्यायान्ते ऽते ब्रह्म तद् विदुः कृत्स्नम्ऽ इत्य्-आदिना भगवद्-उपदिष्ट-प्रश्न-बीजम् उपलभ्य  
 ब्रह्माध्यात्मदि-सप्त-विधार्थं जिज्ञासुर् अर्जुन उवाच — किम् इति द्वाभ्याम् ।
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+३० ॥ इति श्रीमन्मैथिलधर्मदत्तशर्मणा विरचिते गीतागूढार्थदीपिकालोके सप्तमोऽध्यायः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अधिभूतादिशब्दानुत्तराध्याये भगवानेव व्याख्यास्यति । अधिभूतेन अधिदैवेन अधियज्ञेन च सहितं मां ये विदुश्चिन्तयन्ति, ते युक्तचेतसः सर्वदा मयि समाहितचित्ताः सन्तः तत्संस्कारपाटवात् प्रयाणकाले मरणसमये । अपि चेत्यनेन सकलकरणव्याकुलीभावाज्ज्ञानोदयानर्हत्वमुच्यते ।ताहशेऽप्यन्तकाले मां सर्वात्मानं विदुः । मदाकारैव चित्तवृत्तिर्मत्कृपया तेषां भवतीति न योगभ्रंशः। कृत्यर्थः ।  
+एवं सप्तमेऽध्याये तत्पदार्थस्य भगवतो नारायणस्य परब्रह्मणो भजनमुपदिष्टम्। तदेवाष्टमे प्रपञ्च्यते। तत्र तावत्पूर्वाध्यायान्ते ऽते ब्रह्म तद्विदुः कृत्स्नमध्यात्मं कर्म चाखिलम्ऽ इत्यादिनोपक्षिप्तब्रह्माध्यात्मादिसप्तपदार्थनिरूपणरूपोऽयमध्याय इति सप्तमाष्टमयोः संगतिं दर्शयन्नेवार्जुनप्रश्नमवतारयति द्वाभ्याम्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+साधिभूताधिदैवमिति । ये पुण्यकर्मानुष्ठानेन शुद्धसत्त्वानुभवाः युक्तचेतसः संतः युक्तं मदेकनिष्ठं चेतो अंतःकरणं येषां ते युक्तचेतसः अनुलक्ष्येण उत्पन्नसाक्षात्काराः संतः साधिभूताधिदैवं अधिभूतं च अधिदैवं च अधिभूताधिदैवे अधिभूताधिदैवाभ्यां सह वर्त्तत इति साधिभूताधिदैवः तं चेत्यपरं साधियज्ञं अधियज्ञेन सह वर्त्तत इति साधियज्ञः तं साधियज्ञं अधिभूतादिशब्दानां अर्थं भगवान्नैव अंतराध्याये व्याख्यास्यति । मां परमात्मानं विदुः चिंतयंति जानंतीत्यर्थः । ते पुरुषाः युक्तचेतसः संतः सर्वदा मयि समाहितचेतसः संतः प्रयाणकाले प्राणोत्क्रमणकाले इंद्रियग्रामस्य अत्यंतव्यग्रतायामपि अयत्नेनैव मत्कृपया मां सर्वात्मानं विदुः जानंति । तेषां मृतिकालेपि मदाकारैव चित्तवृत्तिः पूर्वोपचितसंस्कारपाटवात् भवति । तथा च ते मद्भक्तियोगात् कृतार्था एवेति भावः ।
 </details>
 </details>
 
@@ -643,9 +679,48 @@ Those who realise Me in the Adhibhûta (physical region), in the Adhidaiva (the 
 ॥7.30॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+भगवज्ज्ञानेन किं भवतीत्यत उच्यते-जरेति । तत्र भगवता तद्ब्रह्मेत्युक्तेऽपि न ब्रह्मणो भगवतः सकाशादन्यत्वं शङ्कनीयम् । तदाशङ्कापरिहारायैव साधिभूताधिदैवं ब्रह्मेति वक्तव्ये मामित्युक्तत्वादिति भावेनाह ॥ तदिति ॥ इत्युक्ते जातामिति शेषः ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 Those who know Me together with Adhibhuta and Adhidaiva, and with Adhiyagna and also at the time of departing,—those are the persons devoting their mind (to contemplation).
+
+V The latter half may also be rendered thus; Those who remember Me even at the hour of departing are such as have devoted their minds to the Lord and depend and consequently they alone know that Brahman. (30.)
+
+Thus ends the Seventh Adhyaya of the Upanishads of the Bhagavad Gîtâ entitled the Gnana-Vignana Yoga."
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+साधिभूताधिदैवं मां साधियज्ञं च ये विदुः । प्रयाणकालेऽपि च मां ते विदुर्युक्तचेतस इत्यत्र साधिभूताधिदैवम् अधिभूताधिदेवैः सहितं तेषां हृदिस्थमित्यर्थः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ साधिभूतेति । साधिभूताधिदैवम् अधिभूताधिदैवसहितम्, साधियज्ञम् अधियज्ञसहितं च मां ये विदुः, अपि च प्रयाणकाले मरणकाले मामेव विदुुस् ते युक्त-चेतसः समाहितमानसाः । ‘तद्ब्रह्म’ इत्युक्तौ भगवतो ब्रह्मणोऽन्यत्वशङ्कायां तत्परिहारार्थं ‘साधिभूताधिदैवं माम्’ इत्युक्तमित्युत्तरप्रस्थाने भगवत्पादाः ॥
+
+‘कामैस्तैस्तैः’ इत्यादेः ‘यत्सर्वे मिश्रयाजिनः’ इत्यादिना अथ केचन द्वेषिणोऽपि सन्ती-त्युच्यते– अव्यक्तमितीति । यत् केषाञ्चिदद्वैतज्ञानं तदपि मदिच्छयेत्युक्तम्– नाहं प्रकाश इतीति ।
+
+‘जीवधर्मानीश्वरे तु यो जीवेष्वैश्वरानपि ।
+
+विद्याज्जीवैश्वरैक्यं वा द्वन्द्वमोही स उच्यते ॥’
+
+इत्यादिना च तात्पर्यनिर्णयतट्टीकयोरर्थान्तरस्योक्तावपि, को विशेषस्तवान्येभ्य इत्यत आह– अव्यक्तमिति ॥ अज्ञानं च मदिच्छयेत्याह– नाहमिति ॥ ‘द्वन्द्वमोहेन सुखदुःखादि-विषयमोहेन’ इत्यादि भाष्यतट्टीकादिरीत्याऽत्रास्माभिरर्थ उक्त इति न विसंवादः शङ्कनीयः । एवमन्यत्रापीति ।
+
+॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमत्सूरीन्द्रतीर्थपूज्यपादशिष्येण सुमतीन्द्रयतिना विरचितायां प्रमेयदीपिकाव्याख्यायां भावरत्नसमाख्यायां सप्तमोऽध्यायः ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+दद्ब्रत्युक्तेऽन्यत्वशंकां निवारयति ॥ साधिभूताधिदैवमिति ॥ ३० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अधिभूताधिदैवेन सहितं ब्रह्मसञ्ज्ञितं मां ये विदुः जानन्ति ये च यज्ञाख्येन मद्रूपान्तरेण सहितं च मां विन्दन्ति ते मयि न्यस्तमनसो भूत्वा मरणकाले मामेव प्राप्नुवन्तीत्यर्थः। ‘ते ब्रह्म तद्विदुः कृत्स्नमध्यात्मं कर्म च’ इति ‘अधिभूतमधिदैवं विदुः’ इति वक्तव्ये साधिभूताधिदैवं माम् इत्युक्तिरधिभूतादिज्ञानस्य स्वज्ञानार्थत्वसूचनार्था। अध्यात्मादिशब्दार्था उत्तराध्याये वक्ष्यन्ते। भगवद्भजनादन्यस्तज्ज्ञानोपायो नास्तीति भावः। ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे ज्ञानविज्ञानयोगो नाम सप्तमोऽध्यायः। सप्तमान्ते सप्तपदार्था ज्ञेयत्वेन भगवतोक्ताः। तान् ज्ञातुमर्जुनः पृच्छति
 </details>
 </details>
 
@@ -686,11 +761,7 @@ Those who know Me together with Adhibhuta and Adhidaiva, and with Adhiyagna and 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥7.30॥ साधिभूतेति। अत्रये इति पुनर्निदेशात्पूर्वनिर्दिष्टेभ्योऽन्ये
-जिज्ञासव उक्ता इत्यवसीयते। ये च मां (साधिभूतं) साधिदैवं साधियज्ञमिति
-विशेषसहितं विदुरिति। किञ्च भगवत्तत्त्वजिज्ञासवः प्राणानां प्रयाणकालेऽपि
-ते च मां तथाभूतमात्मानं विदुः। किम्भूतास्ते युक्तचेतस इति योगसिद्धिरन्ते
-सूचिता।
+॥7.30॥ साधिभूतेति। अत्रये इति पुनर्निदेशात्पूर्वनिर्दिष्टेभ्योऽन्ये जिज्ञासव उक्ता इत्यवसीयते। ये च मां (साधिभूतं) साधिदैवं साधियज्ञमिति विशेषसहितं विदुरिति। किञ्च भगवत्तत्त्वजिज्ञासवः प्राणानां प्रयाणकालेऽपि ते च मां तथाभूतमात्मानं विदुः। किम्भूतास्ते युक्तचेतस इति योगसिद्धिरन्ते सूचिता।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -712,11 +783,63 @@ Those who know Me together with Adhibhuta and Adhidaiva, and with Adhiyagna and 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥7.30॥ न चैवंभूतानां योगभ्रंशशङ्कापीत्याह **साधिभूताधिदैवमिति।**
-अधिभूतादिशब्दानामर्थं भगवानेवानन्तराध्याये व्याख्यास्यति।
-अधिभूतेनाधिदैवेन च सहाधियज्ञेन च सहितं ये मां भजन्ति ते युक्तचेतसः
-मय्यासक्तमनसः प्रयाणकालेऽपि मरणसमयेऽपि मां विदुर्जानन्ति नतु तदापि
-व्याकुलीभूय मां विस्मरन्ति। अतो मद्भक्तानां न योगभ्रंशशङ्केत्यर्थः।
+॥7.30॥ न चैवंभूतानां योगभ्रंशशङ्कापीत्याह **साधिभूताधिदैवमिति।** अधिभूतादिशब्दानामर्थं भगवानेवानन्तराध्याये व्याख्यास्यति। अधिभूतेनाधिदैवेन च सहाधियज्ञेन च सहितं ये मां भजन्ति ते युक्तचेतसः मय्यासक्तमनसः प्रयाणकालेऽपि मरणसमयेऽपि मां विदुर्जानन्ति नतु तदापि व्याकुलीभूय मां विस्मरन्ति। अतो मद्भक्तानां न योगभ्रंशशङ्केत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/07_jnAna-vijnAna-yogaH/30_sAdhibhUtAdhidaiv.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+मद्-भक्ति-प्रभावाद् येषाम् ईदृशं मज्-ज्ञानं स्यात् तेषाम् अन्त-काले ऽपि तद् एव ज्ञानं स्यात् । न त्व् अन्येषाम् इव कर्मोपस्थापिता भावि-देह-प्राप्त्य्-अनुरूपा मतिर् इत्य् आह साधिभूतेति । अधिभूतादयो ऽग्रिमाध्याये व्याख्यास्यन्ते । भक्ता एव हरेस् तत्त्व-विदो मायां तरन्ति, ते चोक्ताः षड्-विधा अत्रेत्य् अध्यायार्थो निरूपितः ॥३०॥
+
+इति सारार्थ-वर्षिण्यां हर्षिण्यां भक्त-चेतसाम् ।  
+गीतासु सप्तमो ऽध्यायः सङ्गतः सङ्गतः सताम् ॥७॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+न च तत्-सेवया प्राप्तं तज्-ज्ञानं कदाचिद् अपि भ्रंशेत्य् आह साधीति । अधिभूतेनाधिदैवेनाधियज्ञेन च सहितं मां ये विदुः सत्-प्रसङ्गाज् जानन्ति, ते प्रयाण-काले मृत्यु-समये ऽपि मां विदुर् न तु तद्-अन्यवद् व्यग्राः सन्तो मां विस्मरन्तीत्य् अर्थः ॥३०॥
+
+मां विदुस् तत्त्वतो भक्ता मन्-मायाम् उत्तरन्ति ते ।  
+ते पुनः पञ्चधेत्य् एष सप्तमस्य विनिर्णयः ॥
+
+इति श्रीमद्-भगवद्-गीतोपनिषद्-भाष्ये सप्तमो ऽध्यायः ।  
+॥७॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/07_jnAna-vijnAna-yogaH/30_sAdhibhUtAdhidaiv.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+अन्यानपि वेत्तृन्समुच्चीय तद्वेदनफलं वदन्नध्यायमुपसंहरति-साधिभूताधिदैवमिति। अधिभूतेनाधिदैवेन च तथा अधियज्ञेन च सह मां येऽर्थार्थिनो ज्ञानिनो वा विदुस्ते सर्वे प्रयाणकालेऽपि मरणसमयेऽपि स्वप्राप्यफलानुगुणं मां विदुः। ब्रह्माध्यात्मधिभूतादिशब्दानामर्थमनन्तराध्यायेऽर्जुनप्रश्नपूर्वकं श्रीभगवानैव वक्ष्यति ।  
+स्वैश्वर्यं भक्तश्रैष्ठ्यं च बन्धमोक्षादिकारणम् ॥ स्वभक्तकृपयाऐवेह सप्तमे हरिणोदितम् ॥ इति श्रीमद्भगवद्गीताटीकायां तत्त्वप्रकाशिकायां जगद्विजयिश्रीकेशवकाश्मीरिभट्टाचार्यविरचितायां सप्तमोऽध्यायः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(साधिभूताधिदैवं मां साधियज्ञं च ये विदुः । प्रयाणकाले ऽपि च मां ते विदुर् युक्तचेतसः ॥ )
+
+साधिभूतेति ॥ ३० ॥
+
+(इति श्रीमद्)भगवद्भास्करकृते गीताभाष्ये सप्तमो ऽध्यायः ॥
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+ये पूर्वोक्तास्साधकाः साधिभूताधिदैवं अधिभूतं भूतसंबंधिविषयः । अधिदैवं देवसंबंधिविषयः ।  
+अध्यात्मसंबन्धिविषयः पूर्वश्लोक एवोक्तः । अधिभूताधिदैवविशिष्टं एवं साधियज्ञं यज्ञसंबन्धिविषयो ह्यधियज्ञं तद्विशिष्टं च मां ये विदुस्ते युक्तचेतसस्समाहितमनसस्सन्तः प्रयाणकाले च अन्तिमकालेऽपि च मां विदुः । कदापि ते मां न हि विस्मरेयुः ॥ ३० ॥
+</details>
 
 </details>
 
@@ -747,29 +870,60 @@ Those who know Me together with Adhibhuta and Adhidaiva, and with Adhiyagna and 
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-7.30 Those who know Me with the Adhibhuta (pertaining to the elements),
-Adhidaiva (pertaining to the gods) and the Adhiyajna (pertaining to the sacrifice) know Me even at the time of death, steadfast in mind.
+7.30 Those who know Me with the Adhibhuta (pertaining to the elements), Adhidaiva (pertaining to the gods) and the Adhiyajna (pertaining to the sacrifice) know Me even at the time of death, steadfast in mind.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-7.30 साधिभूताधिदैवम् with the Adhibhuta and the Adhidaiva together; माम्
-Me; साधियज्ञम् with the Adhiyajna; च and; ये who; विदुः know; प्रयाणकाले
-at the time of death; अपि even; च and; माम् Me; ते they; विदुः know;
-युक्तचेतसः steadfast in mind.Commentary They who are steadfast in mind;
-who have taken refuge in Me; who know Me as the knowledge of elements in the physical plane; as the knowledge of the gods in the celestial or mental plane; as the knowledge of the sacrifice in the realm of sacrifice; are not affected by death. They do not lose their memory.
-They continue to keep up the consciousness of Me even at the time of their departure from this world. Those who worship Me along with these three know Me even at the time of death. (Cf.VIII.25)(This chapter is known by the names Vijnana Yoga and Jnana Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the Science of the Eternal;
-the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the seventh discourse entitledThe Yoga of Wisdom and Realisation. ,
+7.30 साधिभूताधिदैवम् with the Adhibhuta and the Adhidaiva together; माम् Me; साधियज्ञम् with the Adhiyajna; च and; ये who; विदुः know; प्रयाणकाले at the time of death; अपि even; च and; माम् Me; ते they; विदुः know; युक्तचेतसः steadfast in mind.Commentary They who are steadfast in mind; who have taken refuge in Me; who know Me as the knowledge of elements in the physical plane; as the knowledge of the gods in the celestial or mental plane; as the knowledge of the sacrifice in the realm of sacrifice; are not affected by death. They do not lose their memory. They continue to keep up the consciousness of Me even at the time of their departure from this world. Those who worship Me along with these three know Me even at the time of death. (Cf.VIII.25)(This chapter is known by the names Vijnana Yoga and Jnana Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the Science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the seventh discourse entitledThe Yoga of Wisdom and Realisation. ,
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Those who know Me together with what concerns beings, the gods and sacrifices—fix their mind (on Me) and know Me even at the time of death.
+
+For such people there is no fear of a lapse from Yoga also. This is being stated: Those who etc. The meaning of the terms 'what concerns beings (Adhibhuta) etc.' the Lord Himself will explain in the next chapter. Those who know Me together with what concerns beings, what concerns the gods (Adhidaiva) and what concerns sacrifices (Adhiyajna), fix their mind on (Me), have their minds intent on Me, and know Me even at the time of passing away, i.e., death. Even at that moment they do not get perplexed and forget Me. Therefore there is no fear of a lapse from Yoga for My devotees. This is the idea.
+
+That the knowledge of Brahman is attained without effort by the devotees of Krishna, is clearly stated in the seventh (chapter) entitled 'The Yoga of Realization.'
 </details>
 
 <details><summary>Telang</summary>
 
 And those who know me with the Adhibhûta, the Adhidaiva, and the Adhiyagña, having minds devoted to abstraction, know me at the time of departure (from this world).
+</details>
+
+<details><summary>Ganguli</summary>
+
+And they who know me with the Adhibhuta, the Adhidaiva, and the Adhiyajna, having minds fixed on abstraction, know me at the time of their departure (from this world).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Those who know Me with the Adhibhuta, the Adhidaiva, and the Adhiyajna, (continue to) know Me even at the time of death, steadfast in mind.
+
+> *Note:* Their consciousness of Me continues as ever, unaffected by the change of approaching death.
+
+*The end of the seventh chapter, designated The Way of Knowledge with Realisation.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+They who know Me as the knowledge of the elements, as that of the Shining Ones, and as that of the Sacrifice[^168]they harmonised in mind, know Me verily even in the time of forthgoing.[^169] (30)
+
+[^168]: " These six terms are: Brahman, Adhyâtma, Karma, Adbibhûta, Adhidaiva, Adhiyajña"
+
+[^169]: ". + Death-going forth from the body."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+They who know Me as the knowledge of the Elements, as that of the Shining Ones, and as that of the Sacrifice, they, harmonised in mind, know Me verily even in the time of forthgoing[^19].(30)
+
+[^19]: " Death—going forth from the body."
+
+**साधिभूताधिदैवं=अधिभूतेन च अधिदैवेन च सह** with the adhibhuta (concerning the elements), and, with the adhidaiva (concerning the gods), together; **साधियज्ञं=अधियज्ञेन सह** with the adhiyajña (concerning the sacrifice), together; **मां** me; **च** and; **ये** who; **विदुः** know; **प्रयाणकाले=प्रयाणस्य काले** of going-forth, in the time; **अपि** also; **च** and; **मां** me; **ते** they; **विदुः** know; **युक्तचेतसः=युक्तं चेतः येषाम् ते** balanced, mind, whose, they.
+
+**
 </details>
 </details>
 
@@ -780,170 +934,52 @@ And those who know me with the Adhibhûta, the Adhidaiva, and the Adhiyagña, ha
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।7.30।। जो मनुष्य अधिभूत, अधिदैव और अधियज्ञके सहित मुझे जानते हैं, वे
-युक्तचेता मनुष्य अन्तकालमें भी मुझे ही जानते हैं अर्थात् प्राप्त होते
-हैं।
+॥7.30॥ जो मनुष्य अधिभूत, अधिदैव और अधियज्ञके सहित मुझे जानते हैं, वे युक्तचेता मनुष्य अन्तकालमें भी मुझे ही जानते हैं अर्थात् प्राप्त होते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।7.30।।***व्याख्या--'*साधिभूताधिदैवं मां साधियज्ञं च ये
-विदुः'--**\[पूर्वश्लोकमें निर्गुणनिराकारको जाननेका वर्णन करके अब
-सगुणसाकारको जाननेकी बात कहते हैं। \]यहाँ अधिभूत नाम भौतिक स्थूल सृष्टिका
-है जिसमें तमोगुणकी प्रधानता है। जितनी भी भौतिक सृष्टि है उसकी स्वतन्त्र
-सत्ता नहीं है। उसका क्षणमात्र भी स्थायित्व नहीं है। फिर भी यह भौतिक
-सृष्टि सत्य दीखती है अर्थात् इसमें सत्यता स्थिरता सुखरूपता श्रेष्ठता और
-आकर्षण दीखता है। यह सत्यता आदि सबकेसब वास्तवमें भगवान्के ही हैं
-क्षणभङ्गुर संसारके नहीं। तात्पर्य है कि जैसे बर्फकी सत्ता जलके बिना नहीं
-हो सकती ऐसे ही भौतिक स्थूल सृष्टि अर्थात् अधिभूतकी सत्ता भगवान्के बिना
-नहीं हो सकती। इस प्रकार तत्त्वसे यह संसार भगवत्स्वरूप ही है ऐसा जानना ही
-अधिभूतके सहित भगवान्को जानना है। अधिदैव नाम सृष्टिकी रचना करनेवाले
-हिरण्यगर्भ ब्रह्माजीका है जिनमें रजोगुणकी प्रधानता है। भगवान् ही
-ब्रह्माजीके रूपमें प्रकट होते हैं अर्थात् तत्त्वसे ब्रह्माजी भगवत्स्वरूप
-ही हैं ऐसा जानना ही अधिदैवके सहित भगवान्को जानना है। अधियज्ञ नाम भगवान्
-विष्णुका है जो अन्तर्यामीरूपसे सबमें व्याप्त हैं और जिनमें सत्त्वगुणकी
-प्रधानता है। तत्त्वसे भगवान् ही अन्तर्यामीरूपसे सबमें परिपूर्ण हैं ऐसा
-जानना ही अधियज्ञके सहित भगवान्को जानना है। अधिभूत अधिदैव और अधियज्ञके
-सहित भगवान्को जाननेका तात्पर्य है कि भगवान् श्रीकृष्णके शरीरके किसी एक
-अंशमें विराट्रूप है (गीता 10। 42 11। 7) और उस विराट्रूपमें अधिभूत (अनन्त
-ब्रह्माण्ड) अधिदैव (ब्रह्माजी) और अधियज्ञ (विष्णु) आदि सभी हैं जैसा कि
-अर्जुनने कहा है हे देव मैं आपके शरीरमें सम्पूर्ण प्राणियोंको जिनकी
-नाभिसे कमल निकला है उन विष्णुको कमलपर विराजमान ब्रह्मको और शंकर आदिको
-देख रहा हूँ (गीता 11। 15)। अतः तत्त्वसे अधिभूत अधिदैव और अधियज्ञ भगवान्
-श्रीकृष्ण ही हैं। श्रीकृष्ण ही समग्र भगवान् हैं। '**प्रयाणकालेऽपि च मां
-ते विदुर्युक्तचेतसः'--**जो संसारके भोगों और संग्रहकी
-प्राप्तिअप्राप्तिमें समान रहनेवाले हैं तथा संसारसे सर्वथा उपरत होकर
-भगवान्में लगे हुए हैं वे पुरुष युक्तचेता हैं। ऐसे युक्तचेता मनुष्य
-अन्तकालमें भी मेरेको ही जानते हैं अर्थात् अन्तकालकी पीड़ा आदिमें भी वे
-मेरेमें ही अटलरूपसे स्थित रहते हैं। उनकी ऐसी दृढ़ स्थिति होती है कि वे
-स्थूल और सूक्ष्मशरीरमें कितनी ही हलचल होनेपर भी कभी किञ्चिन्मात्र भी
-विचलित नहीं होते।  
+॥7.30॥***व्याख्या--'*साधिभूताधिदैवं मां साधियज्ञं च ये विदुः'--**\[पूर्वश्लोकमें निर्गुणनिराकारको जाननेका वर्णन करके अब सगुणसाकारको जाननेकी बात कहते हैं। \]यहाँ अधिभूत नाम भौतिक स्थूल सृष्टिका है जिसमें तमोगुणकी प्रधानता है। जितनी भी भौतिक सृष्टि है उसकी स्वतन्त्र सत्ता नहीं है। उसका क्षणमात्र भी स्थायित्व नहीं है। फिर भी यह भौतिक सृष्टि सत्य दीखती है अर्थात् इसमें सत्यता स्थिरता सुखरूपता श्रेष्ठता और आकर्षण दीखता है। यह सत्यता आदि सबकेसब वास्तवमें भगवान्के ही हैं क्षणभङ्गुर संसारके नहीं। तात्पर्य है कि जैसे बर्फकी सत्ता जलके बिना नहीं हो सकती ऐसे ही भौतिक स्थूल सृष्टि अर्थात् अधिभूतकी सत्ता भगवान्के बिना नहीं हो सकती। इस प्रकार तत्त्वसे यह संसार भगवत्स्वरूप ही है ऐसा जानना ही अधिभूतके सहित भगवान्को जानना है। अधिदैव नाम सृष्टिकी रचना करनेवाले हिरण्यगर्भ ब्रह्माजीका है जिनमें रजोगुणकी प्रधानता है। भगवान् ही ब्रह्माजीके रूपमें प्रकट होते हैं अर्थात् तत्त्वसे ब्रह्माजी भगवत्स्वरूप ही हैं ऐसा जानना ही अधिदैवके सहित भगवान्को जानना है। अधियज्ञ नाम भगवान् विष्णुका है जो अन्तर्यामीरूपसे सबमें व्याप्त हैं और जिनमें सत्त्वगुणकी प्रधानता है। तत्त्वसे भगवान् ही अन्तर्यामीरूपसे सबमें परिपूर्ण हैं ऐसा जानना ही अधियज्ञके सहित भगवान्को जानना है। अधिभूत अधिदैव और अधियज्ञके सहित भगवान्को जाननेका तात्पर्य है कि भगवान् श्रीकृष्णके शरीरके किसी एक अंशमें विराट्रूप है (गीता 10। 42 11। 7) और उस विराट्रूपमें अधिभूत (अनन्त ब्रह्माण्ड) अधिदैव (ब्रह्माजी) और अधियज्ञ (विष्णु) आदि सभी हैं जैसा कि अर्जुनने कहा है हे देव मैं आपके शरीरमें सम्पूर्ण प्राणियोंको जिनकी नाभिसे कमल निकला है उन विष्णुको कमलपर विराजमान ब्रह्मको और शंकर आदिको देख रहा हूँ (गीता 11। 15)। अतः तत्त्वसे अधिभूत अधिदैव और अधियज्ञ भगवान् श्रीकृष्ण ही हैं। श्रीकृष्ण ही समग्र भगवान् हैं। '**प्रयाणकालेऽपि च मां ते विदुर्युक्तचेतसः'--**जो संसारके भोगों और संग्रहकी प्राप्तिअप्राप्तिमें समान रहनेवाले हैं तथा संसारसे सर्वथा उपरत होकर भगवान्में लगे हुए हैं वे पुरुष युक्तचेता हैं। ऐसे युक्तचेता मनुष्य अन्तकालमें भी मेरेको ही जानते हैं अर्थात् अन्तकालकी पीड़ा आदिमें भी वे मेरेमें ही अटलरूपसे स्थित रहते हैं। उनकी ऐसी दृढ़ स्थिति होती है कि वे स्थूल और सूक्ष्मशरीरमें कितनी ही हलचल होनेपर भी कभी किञ्चिन्मात्र भी विचलित नहीं होते।  
   
 **भगवान्के समग्ररूपसम्बन्धी** **विशेष बात**  
   
 (1)  
   
-प्रकृति और प्रकृतिके कार्य क्रिया पदार्थ आदिके साथ अपना सम्बन्ध माननेसे
-ही सभी विकार पैदा होते हैं और उन क्रिया पदार्थ आदिकी प्रकटरूपसे सत्ता
-दीखने लग जाती है। परन्तु प्रकृति और प्रकृतिके कार्यसे सर्वथा
-सम्बन्धविच्छेद करके भगवत्स्वरूपमें स्थित होनेसे उनकी स्वतन्त्र सत्ता उस
-भगवत्तत्त्वमें ही लीन हो जाती है। फिर उनकी कोई स्वतन्त्र सत्ता नहीं
-दीखती। जैसे किसी व्यक्तिके विषयमें हमारी जो अच्छे और बुरेकी मान्यता है वह
-मान्यता हमारी ही की हुई है। तत्त्वसे तो वह व्यक्ति भगवान्का स्वरूप है
-अर्थात् उस व्यक्तिमें तत्त्वके सिवाय दूसरा कोई स्वतन्त्र व्यक्तित्व ही
-नहीं है। ऐसे ही संसारमें यह ठीक है यह बेठीक है इस प्रकार ठीकबेठीककी
-मान्यता हमारी ही की हुई है। तत्त्वसे तो संसार भगवान्का स्वरूप ही है। हाँ
-संसारमें जो वर्णआश्रमकी मर्यादा है ऐसा काम करना चाहिये और ऐसा नहीं करना
-चाहिये यह जो विधिनिषेधकी मर्यादा है इसको महापुरुषोंने जीवोंके कल्याणार्थ
-व्यवहारके लिये मान्यता दी है। जब यह भौतिक सृष्टि नहीं थी तब भी भगवान् थे
-और इसके लीन होनेपर भी भगवान् रहेंगे इस तरहसे जब वास्तविक भगवत्तत्त्वका
-बोध हो जाता है तब भौतिक सृष्टिकी सत्ता भगवान्में ही लीन हो जाती है
-अर्थात् इस सृष्टिकी स्वतन्त्र सत्ता नहीं रहती। इसका यह तात्पर्य नहीं है
-कि संसारकी स्वतन्त्र सत्ता न रहनेपर संसार मिट जाता है उसका अभाव हो जाता
-है प्रत्युत अन्तःकरणमें सत्यत्वेन जो संसारकी सत्ता और महत्ता बैठी हुई थी
-जो कि जीवके कल्याणमें बाधक थी वह नहीं रहती। जैसे सोनेके गहनोंकी अनेक
-तरहकी आकृति और अलगअलग उपयोग होनेपर भी उन सबमें एक ही सोना है ऐसे ही
-भगवद्भक्तके द्वारा अनेक तरहका यथायोग्य सांसारिक व्यवहार होनेपर भी उन
-सबमें एक ही भगवत्तत्त्व है ऐसी अटलबुद्धि रहती है। इस तत्त्वको समझनेके
-लिये ही उन्तीसवें और तीसवें श्लोकमें समग्ररूपका वर्णन हुआ है। (2)  
+प्रकृति और प्रकृतिके कार्य क्रिया पदार्थ आदिके साथ अपना सम्बन्ध माननेसे ही सभी विकार पैदा होते हैं और उन क्रिया पदार्थ आदिकी प्रकटरूपसे सत्ता दीखने लग जाती है। परन्तु प्रकृति और प्रकृतिके कार्यसे सर्वथा सम्बन्धविच्छेद करके भगवत्स्वरूपमें स्थित होनेसे उनकी स्वतन्त्र सत्ता उस भगवत्तत्त्वमें ही लीन हो जाती है। फिर उनकी कोई स्वतन्त्र सत्ता नहीं दीखती। जैसे किसी व्यक्तिके विषयमें हमारी जो अच्छे और बुरेकी मान्यता है वह मान्यता हमारी ही की हुई है। तत्त्वसे तो वह व्यक्ति भगवान्का स्वरूप है अर्थात् उस व्यक्तिमें तत्त्वके सिवाय दूसरा कोई स्वतन्त्र व्यक्तित्व ही नहीं है। ऐसे ही संसारमें यह ठीक है यह बेठीक है इस प्रकार ठीकबेठीककी मान्यता हमारी ही की हुई है। तत्त्वसे तो संसार भगवान्का स्वरूप ही है। हाँ संसारमें जो वर्णआश्रमकी मर्यादा है ऐसा काम करना चाहिये और ऐसा नहीं करना चाहिये यह जो विधिनिषेधकी मर्यादा है इसको महापुरुषोंने जीवोंके कल्याणार्थ व्यवहारके लिये मान्यता दी है। जब यह भौतिक सृष्टि नहीं थी तब भी भगवान् थे और इसके लीन होनेपर भी भगवान् रहेंगे इस तरहसे जब वास्तविक भगवत्तत्त्वका बोध हो जाता है तब भौतिक सृष्टिकी सत्ता भगवान्में ही लीन हो जाती है अर्थात् इस सृष्टिकी स्वतन्त्र सत्ता नहीं रहती। इसका यह तात्पर्य नहीं है कि संसारकी स्वतन्त्र सत्ता न रहनेपर संसार मिट जाता है उसका अभाव हो जाता है प्रत्युत अन्तःकरणमें सत्यत्वेन जो संसारकी सत्ता और महत्ता बैठी हुई थी जो कि जीवके कल्याणमें बाधक थी वह नहीं रहती। जैसे सोनेके गहनोंकी अनेक तरहकी आकृति और अलगअलग उपयोग होनेपर भी उन सबमें एक ही सोना है ऐसे ही भगवद्भक्तके द्वारा अनेक तरहका यथायोग्य सांसारिक व्यवहार होनेपर भी उन सबमें एक ही भगवत्तत्त्व है ऐसी अटलबुद्धि रहती है। इस तत्त्वको समझनेके लिये ही उन्तीसवें और तीसवें श्लोकमें समग्ररूपका वर्णन हुआ है। (2)  
   
-उपासनाकी दृष्टिसे भगवान्के प्रायः दो रूपोंका विशेष वर्णन आता है एक सगुण
-और एक निर्गुण। इनमें सगुणके दो भेद होते हैं एक सगुणसाकार और एक
-सगुणनिराकार। परन्तु निर्गुणके दो भेद नहीं होते निर्गुण निराकार ही होता
-है। हाँ निराकारके दो भेद होते हैं एक सगुणनिराकार और एक
-निर्गुणनिराकार। उपासना करनेवाले दो रुचिके होते हैं एक सगुणविषयक रुचिवाला
-होता है और एक निर्गुणविषयक रुचिवाला होता है। परन्तु इन दोनोंकी उपासना
-भगवान्के सगुणनिराकार रूपसे ही शुरू होती है जैसे परमात्मप्राप्तिके लिये
-कोई भी साधक चलता है तो वह पहले परमात्मा है इस प्रकार परमात्माकी सत्ताको
-मानता है और वे परमात्मा सबसे श्रेष्ठ हैं सबसे दयालु हैं उनसे बढ़कर कोई
-है नहीं ऐसे भाव उसके भीतर रहते हैं तो उपासना सगुणनिराकारसे ही शुरू हुई।
-इसका कारण यह है कि बुद्धि प्रकृतिका कार्य (सगुण) होनेसे निर्गुणको पकड़
-नहीं सकती। इसलिये निर्गुणके उपासकका लक्ष्य तो निर्गुणनिराकार होता है पर
-बुद्धिसे वह सगुणनिराकारका ही चिन्तन करता है **(टिप्पणी प₀ 445)**। सगुणकी
-ही उपासना करनेवाले पहले सगुणसाकार मानकर उपासना करते हैं। परन्तु मनमें
-जबतक साकाररूप दृढ़ नहीं होता तबतक प्रभु हैं और वे मेरे सामने हैं ऐसी
-मान्यता मुख्य होती है। इस मान्यतामें सगुण भगवान्की अभिव्यक्ति जितनी अधिक
-होती है उतनी ही उपासना ऊँची मानी जाती है। अन्तमें जब वह सगुणसाकाररूपसे
-भगवान्के दर्शन भाषण स्पर्श और प्रसाद प्राप्त कर लेता है तब उसकी उपासनाकी
-पूर्णता हो जाती है। निर्गुणकी उपासना करनेवाले परमात्माको सम्पूर्ण
-संसारमें व्यापक समझते हुए चिन्तन करते हैं। उनकी वृत्ति जितनी ही सूक्ष्म
-होती चली जाती है उतनी ही उनकी उपासना ऊँची मानी जाती है। अन्तमें सांसारिक
-आसक्ति और गुणोंका सर्वथा त्याग होनेपर जब मैं तू आदि कुछ भी नहीं रहता
-केवल चिन्मयतत्त्व शेष रह जाता है तब उसकी उपासनाकी पूर्णता हो जाती है। इस
-प्रकार दोनोंकी अपनीअपनी उपासनाकी पूर्णता होनेपर दोनोंकी एकता हो जाती है
-अर्थत् दोनों एक हीतत्त्वको प्राप्त हो जाते हैं **(टिप्पणी प₀ 446.1)**।
-सगुणसाकारके उपासकोंको तो भगवत्कृपासे निर्गुणनिराकारका भी बोध हो जाता है
-**मम दरसन फल परम अनूपा। जीव पाव निज सहज सरूपा।।**(मानस 3। 36। 5)
-निर्गुणनिराकारके उपासकमें यदि भक्तिके संस्कार हैं और भगवान्के दर्शनकी
-अभिलाषा है तो उसे भगवान्के दर्शन हो जाते हैं अथवा भगवान्को उससे कुछ काम
-लेना होता है तो भगवान् अपनी तरफसे भी दर्शन दे सकते हैं। जैसे
-निर्गुणनिराकारके उपासक मधुसूदनाचार्यजीको भगवान्ने अपनी तरफसे दर्शन दिये
-थे **(टिप्पणी प₀ 446.2)**। (3)  
+उपासनाकी दृष्टिसे भगवान्के प्रायः दो रूपोंका विशेष वर्णन आता है एक सगुण और एक निर्गुण। इनमें सगुणके दो भेद होते हैं एक सगुणसाकार और एक सगुणनिराकार। परन्तु निर्गुणके दो भेद नहीं होते निर्गुण निराकार ही होता है। हाँ निराकारके दो भेद होते हैं एक सगुणनिराकार और एक निर्गुणनिराकार। उपासना करनेवाले दो रुचिके होते हैं एक सगुणविषयक रुचिवाला होता है और एक निर्गुणविषयक रुचिवाला होता है। परन्तु इन दोनोंकी उपासना भगवान्के सगुणनिराकार रूपसे ही शुरू होती है जैसे परमात्मप्राप्तिके लिये कोई भी साधक चलता है तो वह पहले परमात्मा है इस प्रकार परमात्माकी सत्ताको मानता है और वे परमात्मा सबसे श्रेष्ठ हैं सबसे दयालु हैं उनसे बढ़कर कोई है नहीं ऐसे भाव उसके भीतर रहते हैं तो उपासना सगुणनिराकारसे ही शुरू हुई। इसका कारण यह है कि बुद्धि प्रकृतिका कार्य (सगुण) होनेसे निर्गुणको पकड़ नहीं सकती। इसलिये निर्गुणके उपासकका लक्ष्य तो निर्गुणनिराकार होता है पर बुद्धिसे वह सगुणनिराकारका ही चिन्तन करता है **(टिप्पणी प॰ 445)**। सगुणकी ही उपासना करनेवाले पहले सगुणसाकार मानकर उपासना करते हैं। परन्तु मनमें जबतक साकाररूप दृढ़ नहीं होता तबतक प्रभु हैं और वे मेरे सामने हैं ऐसी मान्यता मुख्य होती है। इस मान्यतामें सगुण भगवान्की अभिव्यक्ति जितनी अधिक होती है उतनी ही उपासना ऊँची मानी जाती है। अन्तमें जब वह सगुणसाकाररूपसे भगवान्के दर्शन भाषण स्पर्श और प्रसाद प्राप्त कर लेता है तब उसकी उपासनाकी पूर्णता हो जाती है। निर्गुणकी उपासना करनेवाले परमात्माको सम्पूर्ण संसारमें व्यापक समझते हुए चिन्तन करते हैं। उनकी वृत्ति जितनी ही सूक्ष्म होती चली जाती है उतनी ही उनकी उपासना ऊँची मानी जाती है। अन्तमें सांसारिक आसक्ति और गुणोंका सर्वथा त्याग होनेपर जब मैं तू आदि कुछ भी नहीं रहता केवल चिन्मयतत्त्व शेष रह जाता है तब उसकी उपासनाकी पूर्णता हो जाती है। इस प्रकार दोनोंकी अपनीअपनी उपासनाकी पूर्णता होनेपर दोनोंकी एकता हो जाती है अर्थत् दोनों एक हीतत्त्वको प्राप्त हो जाते हैं **(टिप्पणी प॰ 446.1)**। सगुणसाकारके उपासकोंको तो भगवत्कृपासे निर्गुणनिराकारका भी बोध हो जाता है **मम दरसन फल परम अनूपा। जीव पाव निज सहज सरूपा॥**(मानस 3। 36। 5) निर्गुणनिराकारके उपासकमें यदि भक्तिके संस्कार हैं और भगवान्के दर्शनकी अभिलाषा है तो उसे भगवान्के दर्शन हो जाते हैं अथवा भगवान्को उससे कुछ काम लेना होता है तो भगवान् अपनी तरफसे भी दर्शन दे सकते हैं। जैसे निर्गुणनिराकारके उपासक मधुसूदनाचार्यजीको भगवान्ने अपनी तरफसे दर्शन दिये थे **(टिप्पणी प॰ 446.2)**। (3)  
   
-वास्तवमें परमात्मा सगुणनिर्गुण साकारनिराकार सब कुछ हैं। सगुणनिर्गुण तो
-उनके विशेषण हैं नाम हैं। साधक परमात्माको गुणोंके सहित मानता है तो उसके
-लिये वे सगुण हैं और साधक उनको गुणोंसे रहित मानता है तो उसके लिये वे
-निर्गुण हैं। वास्तवमें परमात्मा सगुण तथा निर्गुण दोनों हैं और दोनोंसे
-परे भी हैं। परन्तु इस वास्तविकताका पता तभी लगता है जब बोध होता
-है। भगवान्के सौन्दर्य माधुर्य ऐश्वर्य औदार्य आदि जो दिव्य गुण हैं उन
-गुणोंके सहित सर्वत्र व्यापक परमात्माको सगुण कहते हैं। इस सगुणके दो भेद
-होते हैं
+वास्तवमें परमात्मा सगुणनिर्गुण साकारनिराकार सब कुछ हैं। सगुणनिर्गुण तो उनके विशेषण हैं नाम हैं। साधक परमात्माको गुणोंके सहित मानता है तो उसके लिये वे सगुण हैं और साधक उनको गुणोंसे रहित मानता है तो उसके लिये वे निर्गुण हैं। वास्तवमें परमात्मा सगुण तथा निर्गुण दोनों हैं और दोनोंसे परे भी हैं। परन्तु इस वास्तविकताका पता तभी लगता है जब बोध होता है। भगवान्के सौन्दर्य माधुर्य ऐश्वर्य औदार्य आदि जो दिव्य गुण हैं उन गुणोंके सहित सर्वत्र व्यापक परमात्माको सगुण कहते हैं। इस सगुणके दो भेद होते हैं
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।7.30।। आत्मानुभवी पुरुष न केवल मन के स्वभाव (अध्यात्म) और कर्म ऋ़े
-स्वरूप को ही जानते हैं वरन् वे अधिभूत (पंच विषय रूप जगत्) अधिदैव
-(इन्द्रिय मन और बुद्धि की कार्य प्रणाली) और अधियज्ञ अर्थात् उन
-परिस्थितियों को भी जानते हैं जिनमें विषय ग्रहण रूप यज्ञ सम्पन्न होता
-है। ईश्वर के किसी रूप विशेष के भक्त के विषय में सम्भवत यह धारणा उचित हो
-सकती है कि भक्तजन अव्यावहारिक होते हैं और उनमें सांसारिक जीवन को
-सफलतापूर्वक जीने की कुशलता नहीं होती। एक सगुण उपासक अपने इष्ट देवता का
-ध्यान करने में ही इतना भावुक और व्यस्त हो जाता है कि उसमें संसार को
-समझने की न रुचि होती है और न क्षमता। परन्तु वेदान्त शास्त्र में
-आत्मज्ञानी पुरुष का जो चित्रण मिलता है उसके अनुसार वह पुरुष न केवल
-आत्मानुभव में दृढ़निष्ठ होता है वरन् वह सर्वत्र सदा एवं समस्त
-परिस्थितियों में अपने मन का स्वामी बना रहता है और ऐसी सार्मथ्य से
-सम्पन्न होता है जिसे सम्पूर्ण जगत् को स्वीकार करना पड़ता है। ऐसा
-स्वामित्व प्राप्त पुरुष ही जगत् को नेतृत्व प्रदान कर सकता है। सब प्रकार
-के असंयम एवं विपर्ययों से मुक्त वह ज्ञानी पुरुष अध्यात्म और अधिभूत को
-जानते हुए जगत् में ईश्वर के समान रहता है। सारांशत इस अध्याय की समाप्ति
-भगवान् की इस घोषणा के साथ होती है कि जो पुरुष मुझे जानता है वह सब कुछ
-जानता है। भगवान् श्रीकृष्ण के समान वह अपनी वर्तमान तथा भावी पीढ़ियों के
-भाग्य निर्माण में मार्गदर्शक बनता है। इस अध्याय के अन्तिम दो श्लोक उनमें
-प्रयुक्त पारिभाषिक शब्दों का पूर्णरूप से वर्णन नहीं करते हैं। ये
-सूत्ररूप श्लोक हैं जिनका विस्तृत विवेचन अगले अध्याय में किया गया है। दो
-अध्यायों को संबद्ध करने की पारम्परिक शास्त्रीय पद्धतियों में से यह एक
-पद्धति है। conclusionँ़ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु
-ब्रह्मविद्यायां योगशास्त्रे  
+॥7.30॥ आत्मानुभवी पुरुष न केवल मन के स्वभाव (अध्यात्म) और कर्म ऋ़े स्वरूप को ही जानते हैं वरन् वे अधिभूत (पंच विषय रूप जगत्) अधिदैव (इन्द्रिय मन और बुद्धि की कार्य प्रणाली) और अधियज्ञ अर्थात् उन परिस्थितियों को भी जानते हैं जिनमें विषय ग्रहण रूप यज्ञ सम्पन्न होता है। ईश्वर के किसी रूप विशेष के भक्त के विषय में सम्भवत यह धारणा उचित हो सकती है कि भक्तजन अव्यावहारिक होते हैं और उनमें सांसारिक जीवन को सफलतापूर्वक जीने की कुशलता नहीं होती। एक सगुण उपासक अपने इष्ट देवता का ध्यान करने में ही इतना भावुक और व्यस्त हो जाता है कि उसमें संसार को समझने की न रुचि होती है और न क्षमता। परन्तु वेदान्त शास्त्र में आत्मज्ञानी पुरुष का जो चित्रण मिलता है उसके अनुसार वह पुरुष न केवल आत्मानुभव में दृढ़निष्ठ होता है वरन् वह सर्वत्र सदा एवं समस्त परिस्थितियों में अपने मन का स्वामी बना रहता है और ऐसी सार्मथ्य से सम्पन्न होता है जिसे सम्पूर्ण जगत् को स्वीकार करना पड़ता है। ऐसा स्वामित्व प्राप्त पुरुष ही जगत् को नेतृत्व प्रदान कर सकता है। सब प्रकार के असंयम एवं विपर्ययों से मुक्त वह ज्ञानी पुरुष अध्यात्म और अधिभूत को जानते हुए जगत् में ईश्वर के समान रहता है। सारांशत इस अध्याय की समाप्ति भगवान् की इस घोषणा के साथ होती है कि जो पुरुष मुझे जानता है वह सब कुछ जानता है। भगवान् श्रीकृष्ण के समान वह अपनी वर्तमान तथा भावी पीढ़ियों के भाग्य निर्माण में मार्गदर्शक बनता है। इस अध्याय के अन्तिम दो श्लोक उनमें प्रयुक्त पारिभाषिक शब्दों का पूर्णरूप से वर्णन नहीं करते हैं। ये सूत्ररूप श्लोक हैं जिनका विस्तृत विवेचन अगले अध्याय में किया गया है। दो अध्यायों को संबद्ध करने की पारम्परिक शास्त्रीय पद्धतियों में से यह एक पद्धति है। conclusion ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे  
   
-श्रीकृष्णार्जुनसंवादे ज्ञानविज्ञानयोगो नाम सप्तमोऽध्याय।। इस प्रकार
-श्रीकृष्णार्जुनसंवाद के रूप में ब्रह्मविद्या और योगशास्त्र स्वरूप
-श्रीमद्भगवद्गीतोपनिषद् का ज्ञानविज्ञानयोग नामक सप्तम अध्याय समाप्त होता
-है। उपनिषदों में उपदिष्ट सिद्धांत महर्षि व्यास के समय केवल काव्यत्मक
-पूर्णत्व के काल्पनिक वर्णन के रूप में रह गये थे जिनका जीवन की वास्तविकता
-से कोई सम्बन्ध नहीं था। इस प्रकार अपनी संस्कृति के मूल वैभव एवं सार्मथ्य
-से विलग हुए हिन्दुओं की सांस्कृतिक चेतना में पुनर्जीवित करना आवश्यक था।
-यह कार्य उन्हें उनके दार्शनिक सिद्धांतों में सौन्दर्य एवं तेजस्विता को
-दर्शा कर सम्पन्न किया जा सकता था। इस अध्याय में भगवान् श्रीकृष्ण ने
-निश्चयात्मक रूप से यह सिद्ध किया है तथा इस पर बल दिया है कि वेदान्त
-प्रतिपादित पूर्णत्व कोई कल्पना नहीं वरन् वह साधक की वास्तविक उपलब्धि बन
-सकती है जिसे जीवन में सफलतापूर्वक जी कर वह अप्ानी पीढ़ी का कल्याण कर
-सकता है। अत इस अध्याय का ज्ञानविज्ञानयोग शीर्षक अत्यन्त उपयुक्त है। केवल
-ज्ञान विशेष उपयोगी नहीं होता। ज्ञान का पूर्णत्व उसके यथार्थ अनुभव में
-है। ज्ञान का उपदेश तो दिया जा सकता है परन्तु अनुभव (विज्ञान) नहीं। धर्म
-तत्त्व ज्ञान का उपदेश देता है और उसके साथ ही उन उपायों का भी निर्देशन
-करता है जिनके द्वारा वह ज्ञान साधक का अपना विज्ञान बन सके और जीवन के साथ
-एकरूप हो जाय। इस प्रकार धर्म का प्रयोजन ऐसे अनुभवी पुरुषों का निर्माण
-करना है जो जीवन के परम पुरुषार्थ को प्राप्त करके धर्म को सत्योचित
-प्रमाणित कर सकें और अपनी पीढ़ियों को आनन्दाभिभूत करके कृतार्थ करने में
-सक्षम हों।
+श्रीकृष्णार्जुनसंवादे ज्ञानविज्ञानयोगो नाम सप्तमोऽध्याय॥ इस प्रकार श्रीकृष्णार्जुनसंवाद के रूप में ब्रह्मविद्या और योगशास्त्र स्वरूप श्रीमद्भगवद्गीतोपनिषद् का ज्ञानविज्ञानयोग नामक सप्तम अध्याय समाप्त होता है। उपनिषदों में उपदिष्ट सिद्धांत महर्षि व्यास के समय केवल काव्यत्मक पूर्णत्व के काल्पनिक वर्णन के रूप में रह गये थे जिनका जीवन की वास्तविकता से कोई सम्बन्ध नहीं था। इस प्रकार अपनी संस्कृति के मूल वैभव एवं सार्मथ्य से विलग हुए हिन्दुओं की सांस्कृतिक चेतना में पुनर्जीवित करना आवश्यक था। यह कार्य उन्हें उनके दार्शनिक सिद्धांतों में सौन्दर्य एवं तेजस्विता को दर्शा कर सम्पन्न किया जा सकता था। इस अध्याय में भगवान् श्रीकृष्ण ने निश्चयात्मक रूप से यह सिद्ध किया है तथा इस पर बल दिया है कि वेदान्त प्रतिपादित पूर्णत्व कोई कल्पना नहीं वरन् वह साधक की वास्तविक उपलब्धि बन सकती है जिसे जीवन में सफलतापूर्वक जी कर वह अप्ानी पीढ़ी का कल्याण कर सकता है। अत इस अध्याय का ज्ञानविज्ञानयोग शीर्षक अत्यन्त उपयुक्त है। केवल ज्ञान विशेष उपयोगी नहीं होता। ज्ञान का पूर्णत्व उसके यथार्थ अनुभव में है। ज्ञान का उपदेश तो दिया जा सकता है परन्तु अनुभव (विज्ञान) नहीं। धर्म तत्त्व ज्ञान का उपदेश देता है और उसके साथ ही उन उपायों का भी निर्देशन करता है जिनके द्वारा वह ज्ञान साधक का अपना विज्ञान बन सके और जीवन के साथ एकरूप हो जाय। इस प्रकार धर्म का प्रयोजन ऐसे अनुभवी पुरुषों का निर्माण करना है जो जीवन के परम पुरुषार्थ को प्राप्त करके धर्म को सत्योचित प्रमाणित कर सकें और अपनी पीढ़ियों को आनन्दाभिभूत करके कृतार्थ करने में सक्षम हों।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।7.30।। जो पुरुष अधिभूत और अधिदैव तथा अधियज्ञ के सहित मुझे जानते हैं,
-वे युक्तचित्त वाले पुरुष अन्तकाल में भी मुझे जानते हैं।।
+॥7.30॥ जो पुरुष अधिभूत और अधिदैव तथा अधियज्ञ के सहित मुझे जानते हैं, वे युक्तचित्त वाले पुरुष अन्तकाल में भी मुझे जानते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+एवं जो पुरुष अधिभूत और अधिदैवके सहित तथा अधियज्ञके सहित (सबके आत्मरूप) मुझे अन्तकालमें भी जानते हैं, वे युक्तचित्तवाले पुरुष मुझे जानते हैं[१] अर्थात् प्राप्त हो जाते हैं॥३०॥
+
+इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्भगवद्गीतापर्वके अन्तर्गत ब्रह्मविद्या एवं योगशास्त्ररूप श्रीमद्भगवद्गीतोपनिषद्, श्रीकृष्णार्जुनसंवादमें ज्ञान-विज्ञानयोग नामक सातवाँ अध्याय पूरा हुआ॥७॥ भीष्मपर्वमें इकतीसवाँ अध्याय पूरा हुआ॥३१॥
+
+[३]:जन्म-जन्मान्तरसे शुभकर्म करते-करते जिनका स्वभाव सुधरकर शुभकर्मशील बन गया है और पूर्वसंस्कारोंके बलसे अथवा महत्संगके प्रभावसे जो इस जन्ममें भी भगवदाज्ञानुसार शुभकर्म ही करते हैं, उन शुभकर्म करनेवालोंको ‘सृकृती’ कहते हैं।
+
+[५]:जिस जन्ममें मनुष्य भगवान्का ज्ञानी भक्त बन जाता है, वही उसके बहुत-से जन्मोंके अन्तका जन्म है; क्योंकि भगवान्को इस प्रकार तत्त्वसे जान लेनेके पश्चात् उसका पुनः जन्म नहीं होता; वही उसका अन्तिम जन्म होता है।
+
+[६]:भगवान्ने इसी अध्यायके दूसरे श्लोकमें विज्ञानसहित जिस ज्ञानके जाननेकी प्रशंसा की थी, जिस प्रेमी भक्तने उस विज्ञानसहित ज्ञानको प्राप्त कर लिया है तथा तीसरे श्लोकमें जिसके लिये कहा है कि कोई एक ही मुझे तत्त्वसे जानता है, उसीके लिये यहाँ ‘ज्ञानवान्’ शब्दका प्रयोग हुआ है। इसीलिये अठारहवें श्लोकमें भगवान्ने उसको अपना स्वरूप बतलाया है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥7.30॥ वे सभी भूतों में, दैव में, और यज्ञ में मुझे जानते हैं । मृत्युकाल में भी इसी बुद्धि से युक्त चित्त से वे मुझे ही जानते हैं ।
 </details>
 </details>
 

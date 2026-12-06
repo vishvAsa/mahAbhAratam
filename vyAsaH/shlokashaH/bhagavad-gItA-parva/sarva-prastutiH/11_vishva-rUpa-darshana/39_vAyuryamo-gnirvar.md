@@ -16,12 +16,18 @@ title = "39 वायुर्यमोऽग्निर्वरुणः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/39_vAyuryamo-gnirvar.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 वायुर्यमोऽग्निर्वरुणः शशाङ्कः  
 प्रजापतिस्त्वं प्रपितामहश्च।  
 नमो नमस्तेऽस्तु सहस्रकृत्वः  
 पुनश्च भूयोऽपि नमो नमस्ते॥11.39॥
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+वायुर्यमोऽग्निर्वरुणः शशाङ्कः प्रजापतिस्त्वं प्रपितामहश्च ।  
+नमो नमस्तेऽतु सहस्रकृत्वः पुनश्च भूयोऽपि नमो नमस्ते ॥ ३९ ॥
 </details>
 </details>
 
@@ -35,6 +41,7 @@ title = "39 वायुर्यमोऽग्निर्वरुणः"
 ॥11.39॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥11.39॥
@@ -56,6 +63,7 @@ title = "39 वायुर्यमोऽग्निर्वरुणः"
 पितामहादीनाम् आत्मतया तत्-तच्-छब्द-वाच्यस् त्वम् एवेत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 You alone are the great-grandsire of all and also grandfather etc. The Prajapatis are the fathers of all creatures. Hiranyagarbha (Brahma), the father of the Prajapatis, is the grandsire of all creatures. You, being the father of even Hiranyagarbha, are great grandfather of all creatures. You alone are denoted by the several terms by which these beings are known. Such is the meaning.
@@ -75,6 +83,7 @@ You alone are the great-grandsire of all and also grandfather etc. The Prajapati
 अत्यद्भुताकारं भगवन्तं दृष्ट्वा हर्षोत्फुल्ल-नयनो ऽत्यन्त-साध्वसावनतः सर्वतो नमस्करोति --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Beholding the Lord in a most marvellous form, Arjuna, bent with great awe, saluted Him from all sides with his eyes widely open from joy.
@@ -111,6 +120,10 @@ Beholding the Lord in a most marvellous form, Arjuna, bent with great awe, salut
 <details><summary>Govindacharya</summary>
 
 38½. 'Vāyu, and Yama, Agni and Varuṇa, and the moon art Thou; the Grand-sire and the Great Grand-sire'.
+
+Hence by all terms such as Vāyu etc., Thou alone art implied:
+
+Thou art the Great Grand-sire: The Prajāpatis are the Patriarchs of all creatures. The Father of the Prajāpatis is Hiraṇyagarbha, and therefore Thou art the Grand-Sire = Pitāmaha. Of Hiraṇyagarbha also, Thou art the Father and therefore the great Grand-sire of creatures = Prapitāmaha; the sense being that every term such as Pitāmaha, is Thy name by the fact of Thy being the indwelling Soul of all viz., Hiraṇyagarbha etc.,
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -410,6 +423,11 @@ Page 64 of 89
 
 many times. That is what Arjuna is doing here.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Supreme Lord Sri-Krishna! You are Vaayu (the wind-god), Yama (the god in-charge of Dharma and/or death), Agni (the fire-god), VaruNa (the rain-god), SaSaanka (the Moon), Prajaapathi (Brahma and creators like Dhaksha, KaShyapa etc.., in-charge of progeny) and the great-grand-father (Prajaapathi is like a father to all of us, Prajapathis’ father, the four-faced-Brahma is the grand-father and Brahma’s father, the Supreme Lord Sriman-Narayana is the Great-Grand-Father). Salutations and Salutations a Thousand times to You, O Supreme Lord Sri-Krishna! And again and again repeated Salutations to You.
+</details>
 </details>
 
 </div>
@@ -420,96 +438,115 @@ many times. That is what Arjuna is doing here.
 <details><summary>शङ्करः</summary>
 
 ॥11.39॥ --,**वायुः** त्वं **यम**श्च **अग्निः वरुणः** अपां पतिः **शशाङ्कः** चन्द्रमाः **प्रजापतिः** **  
-त्वं** कश्यपादिः **प्रपितामहश् च** पितामहस्यापि पिता प्रपितामहः; ब्रह्मणो ऽपि पिता इत्यर्थः।  
-**नमो नमः ते** तुभ्यम् **अस्तु सहस्र-कृत्वः।  
-पुनश् च भूयो ऽपि नमो नमः ते।** बहुशो नमस्कार-क्रियाभ्यासावृत्ति-गणनं कृत्वसुचा उच्यते।  
-पुनश् च भूयो ऽपि इति श्रद्धाभक्त्य्-अतिशयात् अपरितोषम् आत्मनः दर्शयति॥  
-तथा --,
-</details>
+त्वं** कश्यपादिः **प्रपितामहश् च** पितामहस्यापि पिता प्रपितामहः; ब्रह्मणो ऽपि पिता इत्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.39॥ --,**वायुः** त्वं **यम**श्च **अग्निः वरुणः** अपां पतिः **शशाङ्कः** चन्द्रमाः **प्रजापतिः** **त्वं** कश्यपादिः **प्रपितामहश्च** पितामहस्यापि पिता प्रपितामहः; ब्रह्मणोऽपि पिता इत्यर्थः। **नमो नमः ते** तुभ्यम् **अस्तु सहस्रकृत्वः। पुनश्च भूयोऽपि नमो नमः ते।** बहुशो नमस्कारक्रियाभ्यासावृत्तिगणनं कृत्वसुचा उच्यते। पुनश्च भूयोऽपि इति श्रद्धाभक्त्यतिशयात् अपरितोषम् आत्मनः दर्शयति॥ तथा --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.39 You are vayuh, Air; yamah, Death; and agnih, Fire; varunah, the
-god of the waters; sasankah, the moon; prajapatih, the Lord of the
-creatures- Kasyapa and others \[See note on p.2.-Tr.\]; and
-pra-pitamahah, the Great-grandfather, i.e. the Father ever of Brahma
-(Hiranyagarbha). Namo, salutations; namah, salutation; astu, be; te, to
-You; sahasra-krtvah, a thousand times. Punah ca bhuyah api namo te,
-salutation to You again and again; namah, salutation! The suffix
-krtvasuc (after sahasra) indicates performance and repetition of the act
-of salutation a number of times. The words punah ca bhuyah api (again
-and again) indicate his own dissatisfaction \[Dissatisfaction with only
-a few salutations.\] owing to abundance of reverence and devotion. So
-also,
+11.39 You are vayuh, Air; yamah, Death; and agnih, Fire; varunah, the god of the waters; sasankah, the moon; prajapatih, the Lord of the creatures- Kasyapa and others \[See note on p.2.-Tr.\]; and pra-pitamahah, the Great-grandfather, i.e. the Father ever of Brahma (Hiranyagarbha).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.39॥ तथा --, आप ही वायु; यम; अग्नि; जलके राजा वरुण; चन्द्रमा और
-कश्यपादि प्रजापति हैं और आप ही पितामहके भी पिता प्रपितामह हैं अर्थात्
-ब्रह्माके भी पिता हैं। आपको हजारों बार नमस्कार हो; नमस्कार हो फिर भी
-बारंबार आपको नमस्कार हो; नमस्कार हो। सहस्र शब्दसे कृत्वसुच् प्रत्यय कर
-देनेसे अनेकोंबार नमस्कार क्रियाके अभ्यास और आवृत्तिकी गणनाका प्रतिपादन
-हो जाता है परंतु फिर भी पुनश्च भूयोऽपि इन शब्दोंसे अर्जुन अतिशय श्रद्धा
-और भक्तिके कारण नमस्कार करताकरता मैं तृप्त नहीं हुआ हूँ ऐसा अपना भाव
-दिखलाता है।  
-  
-,
+॥11.39॥ तथा --, आप ही वायु; यम; अग्नि; जलके राजा वरुण; चन्द्रमा और कश्यपादि प्रजापति हैं और आप ही पितामहके भी पिता प्रपितामह हैं अर्थात् ब्रह्माके भी पिता हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.39॥ तस्य सर्वात्मत्वे हेत्वन्तरमाह -- **किञ्चेति।**
-कश्यपादिरित्यादिशब्देन विराड्दक्षादयो गृह्यन्ते। पितामहो ब्रह्मा तस्य
-पिता सूत्रात्मान्तर्यामी चेत्याह -- **ब्रह्मणोऽपीति।**
-सर्वदेवतास्त्वमेवेत्युक्ते फलितमाह -- **नम इति।** सहस्रकृत्व इति
-कृत्वसुचो विवक्षितमर्थमाह -- **बहुश इति।** पुनरुक्तितात्पर्यमाह --
-**पुनश्चेति।** श्रद्धाभक्त्योरतिशयात्कृतेऽपि नमस्कारे परितोषाभावो
-बुद्धेरात्मनोऽलंप्रत्ययराहित्यं तद्दर्शनार्थं पुनरुक्तिरित्यर्थः।
+॥11.39॥ तस्य सर्वात्मत्वे हेत्वन्तरमाह -- **किञ्चेति।** कश्यपादिरित्यादिशब्देन विराड्दक्षादयो गृह्यन्ते। पितामहो ब्रह्मा तस्य पिता सूत्रात्मान्तर्यामी चेत्याह -- **ब्रह्मणोऽपीति।** सर्वदेवतास्त्वमेवेत्युक्ते फलितमाह -- **नम इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ताङ्गळ् वायु, यमऩ्, अक्ऩि, जलत्तिऱ्कॆल्लाम् ईसऩागिय वरुणऩ्, सन्दिरऩ्। तङ्गळ् कच्यबादि पिरजाबदि, पाट्टऩुक्कुम् तगप्पऩ् अदावदु पिरम्माविऱ्कुम् तगप्पऩ्। उङ्गळुक्कु आयिरम् तडवै नमस्कारम्, मीण्डुम् मीण्डुम् नमस्कारम्।
+
+</details>
+
+</details>
+
+  
+**नमो नमः ते** तुभ्यम् **अस्तु सहस्र-कृत्वः।  
+पुनश् च भूयो ऽपि नमो नमः ते।** बहुशो नमस्कार-क्रियाभ्यासावृत्ति-गणनं कृत्वसुचा उच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Namo, salutations; namah, salutation; astu, be; te, to You; sahasra-krtvah, a thousand times. Punah ca bhuyah api namo te, salutation to You again and again; namah, salutation! The suffix krtvasuc (after sahasra) indicates performance and repetition of the act of salutation a number of times.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आपको हजारों बार नमस्कार हो; नमस्कार हो फिर भी बारंबार आपको नमस्कार हो; नमस्कार हो। सहस्र शब्दसे कृत्वसुच् प्रत्यय कर देनेसे अनेकोंबार नमस्कार क्रियाके अभ्यास और आवृत्तिकी गणनाका प्रतिपादन हो जाता है परंतु फिर भी पुनश्च भूयोऽपि इन शब्दोंसे अर्जुन अतिशय श्रद्धा और भक्तिके कारण नमस्कार करताकरता मैं तृप्त नहीं हुआ हूँ ऐसा अपना भाव दिखलाता है।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सहस्रकृत्व इति कृत्वसुचो विवक्षितमर्थमाह -- **बहुश इति।** पुनरुक्तितात्पर्यमाह -- **पुनश्चेति।** श्रद्धाभक्त्योरतिशयात्कृतेऽपि नमस्कारे परितोषाभावो बुद्धेरात्मनोऽलंप्रत्ययराहित्यं तद्दर्शनार्थं पुनरुक्तिरित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आयिरम् तडवै नमस्कारम् ऎऩ्बदै अनेग तडवै नमस्का रम् ऎऩ्ऱु कॊळ्ळवेण्डुम्। मीण्डुम्, मीण्डुम् ऎऩ्ऱु कूऱि तऩक्कु इऩ्ऩुम् तिरुप्ति एऱ्पडविल्लै ऎऩ्बदैक् काण्बिक्किऱार्।
+
+</details>
+
+</details>
+
+  
+पुनश् च भूयो ऽपि इति श्रद्धाभक्त्य्-अतिशयात् अपरितोषम् आत्मनः दर्शयति॥   
+तथा --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The words punah ca bhuyah api (again and again) indicate his own dissatisfaction \[Dissatisfaction with only a few salutations.\] owing to abundance of reverence and devotion. So also,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.39॥ सर्व-देवतात्मत्वेन स्तौति -- **वायुर् इति।**
-प्रजापतिर् दक्षादिश् चतुर्मुखो वा।  
+॥11.39॥ सर्व-देवतात्मत्वेन स्तौति -- **वायुर् इति।** प्रजापतिर् दक्षादिश् चतुर्मुखो वा।  
 प्रपितामहश् चतुर्-मुख-पिता।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.39॥ किंच वाय्वादिस्त्वं शशाङ्कश् चन्द्रः प्रजापतिः
-कश्यादिर् हिरण्य-गर्भान्तः पितामहस्य हिरण्य-गर्भस्यापि पिता।  
-तथाचइन्द्रं
-मित्रं वरुणम् अग्निमाहुरथो दिव्यः स सुपर्णो गरुत्मान्।  
-एकं सद्-विप्रा बहुधा
-वदन्त्यग्निं यमं मातरिश्वानम् आहुः इत्यादि-मन्त्र-ब्राह्मण-वादाः।  
-यत
-एतादृशस्त्वं जगद्-उत्पत्त्यादि-कर्ता  
-सर्वेश्वरः सर्वज्ञः सर्वगम्यः
-सर्वात्मा ऽपरिच्छिन्नः सर्व-नमस्कार्यो ऽपरिमित-नमस्करोणापि मम
-तृप्तिर् नास्तीत्याशयेनाह -- नमो नम् अस्त इत्य्-आदिना।
+॥11.39॥ किंच वाय्वादिस्त्वं शशाङ्कश् चन्द्रः प्रजापतिः कश्यादिर् हिरण्य-गर्भान्तः पितामहस्य हिरण्य-गर्भस्यापि पिता।  
+तथाचइन्द्रं मित्रं वरुणम् अग्निमाहुरथो दिव्यः स सुपर्णो गरुत्मान्।  
+एकं सद्-विप्रा बहुधा वदन्त्यग्निं यमं मातरिश्वानम् आहुः इत्यादि-मन्त्र-ब्राह्मण-वादाः।  
+यत एतादृशस्त्वं जगद्-उत्पत्त्यादि-कर्ता  
+सर्वेश्वरः सर्वज्ञः सर्वगम्यः सर्वात्मा ऽपरिच्छिन्नः सर्व-नमस्कार्यो ऽपरिमित-नमस्करोणापि मम तृप्तिर् नास्तीत्याशयेनाह -- नमो नम् अस्त इत्य्-आदिना।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥11.39॥ वायुर् इति।  
-वायुर् यमोऽग्निर्वरुणः शशाङ्कः।
-सूर्यादीनामप्युपलक्षणम् एतत्।  
+वायुर् यमोऽग्निर्वरुणः शशाङ्कः। सूर्यादीनामप्युपलक्षणम् एतत्।  
 प्रजापतिर् विराट् हिरण्य-गर्भश् च।  
-प्रपितामहश् च
-पितामहस्य हिरण्य-गर्भस्यापि पिता च त्वम्।  
-यस्माद् एवं
-सर्वदेवात्मकत्वात्त्वम् एव सर्वैर् नमस्कार्योसि तस्मान् ममापि वराकस्य नमो
-नमस् ते तुभ्यमस्तु सहस्र-कृत्वः।  
-पुनश् च भूयोपि पुनर् अपि नमो नमस् ते।
-भक्तिश्रद्धातिशयेन नमस्कारेष्व् अलं-प्रत्ययाभावो ऽनया नमस्कार-वृत्त्या
-सूच्यते।
+प्रपितामहश् च पितामहस्य हिरण्य-गर्भस्यापि पिता च त्वम्।  
+यस्माद् एवं सर्वदेवात्मकत्वात्त्वम् एव सर्वैर् नमस्कार्योसि तस्मान् ममापि वराकस्य नमो नमस् ते तुभ्यमस्तु सहस्र-कृत्वः।  
+पुनश् च भूयोपि पुनर् अपि नमो नमस् ते। भक्तिश्रद्धातिशयेन नमस्कारेष्व् अलं-प्रत्ययाभावो ऽनया नमस्कार-वृत्त्या सूच्यते।
 </details>
 
 <details><summary>रामरायः - ३९</summary>
@@ -541,6 +578,10 @@ also,
 <details><summary>Mahadeva Sastri</summary>
 
 Thou art Vâyu, Yama, Agni, Varuna, the Moon, Prajâpati, and the Great Grand-Father. Hail! Hail to Thee! a thousand times, and again and again hail! hail to Thee!
+
+Prajâpati: such as Kasyapa. Great Grand-Father: the father even of Brahmá. Again: This shows Arjuna's dissatisfaction due to his extreme faith and devotion.
+
+And,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -570,6 +611,22 @@ Thou art Vâyu, Yama, Agni, Varuna, the Moon, Prajâpati, and the Great Grand-Fa
 पुनश् च भूयो ऽपि नमो नमस्त इति श्रद्धा-भक्त्य्-अतिशय-ख्यापनार्थम् ।  
 प्रकारान्तरेण भगवद्-भावम् अनुभूय स्वाभिमुखी-करणाय प्रह्वीभावं करोति—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+३९ ॥ स्तादित्यसः लोट्लकारे रूपम् । पुरः अग्रे नमोऽस्त्वित्यर्थः
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+वाय्वादिग्रहणमनुक्तदेवतान्तरोपलक्षणार्थम् । वाय्वादिप्रजापत्यन्ताः सकलदेवतास्त्वम् । प्रपितामहश्च त्वम्, हिरण्यगर्भजनकत्वेन पितामहपितृत्वात् । अतस्ते तुभ्यं सहस्रकृत्वः सहस्रशो नमोऽस्तु । पुनश्च भूयोऽपीत्यनयोः प्रत्येकं सहस्रकृत्व इत्यनुषङ्गः । अनेन भक्तिविश्वासातिशयप्रयुक्ता नमस्कारेष्वतृप्तिरात्मनो दर्शिता भवति ॥  
+सर्वमपि भगवदात्मकं पश्यन्सर्वतो नमस्करोति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यमः यमयति यथाकर्म सर्वप्राणि नः दमयतीति यमः त्वमेवासि । अग्निः देवांनां मुखं त्वमेवासि । वरुणः अपांपतिः त्वमेवासि । शशांकः शशस्य अंकः लाञ्छनं यस्य सः शशांकः चंद्रः देवभोग्यः त्वमेवासि । प्रजापतिः प्रजानां पतिः प्रजापतिः वैराजपुरुषः त्वमेवासि । प्रपितामहः हिरण्यगर्भः त्वमेव असि । त्वमेवेति प्रत्येकं संबंधः । यतः सर्वात्मकस्त्वं ततः सहस्रशस्तुभ्यं नमोस्त्वित्याह । हे विश्वरूपिन् ! ते तुभ्यं सहस्रकृत्वः सहस्रवारं नमः नमः नमस्कारः नमस्कारः अस्तु । आदरे वीप्सा नाम द्विरुक्तिः । चेत्यपरं पुन: पुनरंपि भूयः अधिकं ते तभ्यं नमो नमः नमस्कारः अस्तु ।  
+पूर्व विशेषत्वेन नमस्कृत्य इदानीं सामान्यतः प्राच्यादिदिगवस्थं भगवंतं प्रणमति । नम इति । अथ विशेषनमस्कारानंतरं पुरस्तात् प्राच्यां दिशि सामान्यतः वर्त्तमानाय ते तुभ्यं नमः नमस्कारः अस्तु । पृष्ठतः प्रतीच्यां दिशि वर्तमानाय ते तुभ्यं नमः नमस्कारः अस्तु । हे सर्व ! हे सर्वस्वरूप ! सर्वतः सर्वासु दिक्षु नमः नमस्कारः अस्तु । ऽब्रह्मैवेदं पुरस्तात् पश्चात् दक्षिणतश्चोत्तरेणेति श्रुतेःऽ । सर्वत्र सर्वरूपेण वर्तमानाय सामान्येन नमस्कारोस्तु इति उक्तं सर्वात्मत्वं प्रभावातिशयेन दर्शयति । हे अनंतवीर्य ! अनंतं अक्षीणं वीर्य सामर्थ्यं यस्य सः अनंतवीर्यः
 </details>
 </details>
 
@@ -580,31 +637,34 @@ Thou art Vâyu, Yama, Agni, Varuna, the Moon, Prajâpati, and the Great Grand-Fa
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥11.37 -- 11.40॥ कथं स्थाने इति तदाह -- कस्मादित्यादिना।
-पूर्णश्चासावात्मा चेति महात्मा। आत्मशब्दश्चोक्तो भारते -- यच्चाप्नोति
-यदादत्ते यच्चात्ति विषयानिह। यच्चास्य सन्ततो भावस्तस्मादात्मेति भण्यते
-इति। तत्परं सदसतः परम्। असच्च सच्चैव च यद्विश्वं सदसतः परम्।
-\[म.भा.1।1।23\] इति भारते।
+॥11.37 -- 11.40॥ कथं स्थाने इति तदाह -- कस्मादित्यादिना। पूर्णश्चासावात्मा चेति महात्मा। आत्मशब्दश्चोक्तो भारते -- यच्चाप्नोति यदादत्ते यच्चात्ति विषयानिह। यच्चास्य सन्ततो भावस्तस्मादात्मेति भण्यते इति। तत्परं सदसतः परम्। असच्च सच्चैव च यद्विश्वं सदसतः परम्। \[म.भा.1।1।23\] इति भारते।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥11.37 -- 11.40॥ सर्वे नमस्यन्ति \[11।36\] इत्येतद्युक्तमिति
-स्वयमेवोक्त्वाकस्माच्च ते न नमेरन् इति विरुद्धं कथं पृच्छति इत्यत आक्षेप
-एवायमिति ज्ञापयन् तन्निवर्त्याशङ्काप्रदर्शनपूर्वकमवतारयति -- **कथ**मिति।
-इति शङ्कायामिति शेषः तत्तस्या उत्तरम्।
-महात्मन्नक्षुद्रचित्तेत्यल्पार्थप्रतीतिनिरासार्थमाह -- **पूर्णश्चे**ति।
-आत्मा,जीव इति प्रतीतिं वारयितुमाह -- **आत्मे**ति। उक्तो निरुक्तः।
-यद्यस्मात्। आप्नोतेर्मन्। पकारस्य च तकारः। आङ्पूर्वाद्दाञः स एव प्रत्ययः
-आकारलोपस्तत्वम्। आङ्पूर्वाददो मन्। तत्वं च। इह देहे। सन्ततो भावो नित्या
-सत्ता। आङ्पूर्वात्तनोतेर्ङ्मन्। सदसद्भावात्मकं विश्वं त्वमेवेति
-सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति
-भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
+॥11.37 -- 11.40॥ सर्वे नमस्यन्ति \[11।36\] इत्येतद्युक्तमिति स्वयमेवोक्त्वाकस्माच्च ते न नमेरन् इति विरुद्धं कथं पृच्छति इत्यत आक्षेप एवायमिति ज्ञापयन् तन्निवर्त्याशङ्काप्रदर्शनपूर्वकमवतारयति -- **कथ**मिति। इति शङ्कायामिति शेषः तत्तस्या उत्तरम्। महात्मन्नक्षुद्रचित्तेत्यल्पार्थप्रतीतिनिरासार्थमाह -- **पूर्णश्चे**ति। आत्मा,जीव इति प्रतीतिं वारयितुमाह -- **आत्मे**ति। उक्तो निरुक्तः। यद्यस्मात्। आप्नोतेर्मन्। पकारस्य च तकारः। आङ्पूर्वाद्दाञः स एव प्रत्ययः आकारलोपस्तत्वम्। आङ्पूर्वाददो मन्। तत्वं च। इह देहे। सन्ततो भावो नित्या सत्ता। आङ्पूर्वात्तनोतेर्ङ्मन्। सदसद्भावात्मकं विश्वं त्वमेवेति सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Thou art Vayu and Yama, Agni, Varuna, Sasanka, Prajapati; and Thou art the grandsire. Bow to Thee a thousand times again and again; again and again I bow to Thee.
+
+V. In this verse Vayu and other terms predicate of the Lord the attributes which their etymology convey. (39.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु अपि च ‘वायुर् यमो ऽग्निर् वरुणः शशाङ्कः प्रजापतिर् दक्ष,कश्यपादिः । वाय्वादेः सत्ताप्रवृत्तिप्रतीतयस्त्वदधीनाः’ इत्यर्थः । ‘वायुर्बल-ज्ञानयोगाच्छशाङ्कोऽतिसुखाङ्कितः’ इति वचनाद् वाय्वादिशब्दमुख्यार्थ इति वा । प्रपितामहः पितामहश् चतुर्मुखः, तस्यापि पिता प्रपितामहः, चतुर्मुखजनक इत्यर्थः । बहुशो नमस्कार-क्रियाभ्यावृत्तिगणनं कृत्वसुचोच्यते । ‘पुनश्च भूयोऽपि’ इति श्रद्धाभक्त्यतिशयभरितत्वमात्मनो दर्शयति ॥ ३९ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" वायुर्बलज्ञानयोगात् शशाङ्‌कोऽतिसुखाकिंतः । इन्द्रः स परमैश्वर्यादिति नानाभिधो हिरः ॥ " इति च ॥ ३९-४१ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+वाययति सर्वान् गमयति प्रेरयतीति वायुः। यच्छत्यन्तःस्थ इति यमः। अङ्गयति चेष्टयतीति अग्निः। मुमुक्षुभिः सेव्यत्वेन स्वाश्रितान् वृणु। धर्माणां पौष्कल्यस्य भगवत्वेव सत्त्वेन समन्वयाध्यायोक्तरीत्या सर्वशब्दवाच्यः स एवेति भावः। प्रजानां पतिः। जगत्पितुरपि चतुर्मुखस्यापि पिता त्वमेव। यतः सर्वदेवानां नियामकः पिता च त्वमतो मम तुभ्यं नमोऽस्तु सहस्रकृत्वः पुनश्च भूयोऽपि पुनरपि नमस्ते भक्तिश्रद्धातिशयेन नमस्कारेष्वलंप्रत्ययाभावो नमस्कारावृत्त्या सूच्यते।
 </details>
 </details>
 
@@ -639,20 +699,12 @@ Thou art Vayu and Yama, Agni, Varuna, Sasanka, Prajapati; and Thou art the grand
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.39॥ वायुर्यम इति सर्वरूपत्वेऽप्येकस्याव्ययत्वमित्यैश्वर्यं वैराग्यं
-वा अतस्ते सहस्रकृत्वो नमो नम इति सभयं प्रणमति।
+॥11.39॥ वायुर्यम इति सर्वरूपत्वेऽप्येकस्याव्ययत्वमित्यैश्वर्यं वैराग्यं वा अतस्ते सहस्रकृत्वो नमो नम इति सभयं प्रणमति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.39॥ वायुरिति। वायुः सर्वप्रेरकः सर्वप्राणरूपः; यमः सर्वनियमनः;
-अग्निः सर्वाधारः वरुणः जलाधिपः सर्वरसपूरकः; शशाङ्कः सर्वानन्दकरः;
-प्रजापतिः सर्वोत्पादकः। च पुनः प्रपितामहः ब्रह्मणोऽपि पिता अतः
-सर्वरूपस्त्वं तस्मात् पूर्वोक्ताः कथं तुभ्यं न नमस्कुर्युः। अतः
-सर्वरूपत्वादाधिदैविकत्वात् त्वमेव नमस्यः। अतोऽहमपि नमस्करोमि सहस्रकृत्वः
-सहस्रशः ते तुभ्यं नमो नमोऽस्तु। अस्त्वितिपदेन त्वमङ्गीकुर्विति
-ज्ञापितम्। पुनश्चाङ्गीकारानन्तरमपि भूयः वारंवारं ते नमो नमः
-करोमीत्यर्थः।
+॥11.39॥ वायुरिति। वायुः सर्वप्रेरकः सर्वप्राणरूपः; यमः सर्वनियमनः; अग्निः सर्वाधारः वरुणः जलाधिपः सर्वरसपूरकः; शशाङ्कः सर्वानन्दकरः; प्रजापतिः सर्वोत्पादकः। च पुनः प्रपितामहः ब्रह्मणोऽपि पिता अतः सर्वरूपस्त्वं तस्मात् पूर्वोक्ताः कथं तुभ्यं न नमस्कुर्युः। अतः सर्वरूपत्वादाधिदैविकत्वात् त्वमेव नमस्यः। अतोऽहमपि नमस्करोमि सहस्रकृत्वः सहस्रशः ते तुभ्यं नमो नमोऽस्तु। अस्त्वितिपदेन त्वमङ्गीकुर्विति ज्ञापितम्। पुनश्चाङ्गीकारानन्तरमपि भूयः वारंवारं ते नमो नमः करोमीत्यर्थः।
 </details>
 </details>
 
@@ -662,12 +714,38 @@ Thou art Vayu and Yama, Agni, Varuna, Sasanka, Prajapati; and Thou art the grand
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.39॥ इतश्च त्वमेव सर्वैर्नमस्कार्यः सर्वदेवात्मकत्वादिति
-स्तुवन्स्वयमपि नमस्करोति **-- वायुरिति।** वाय्वादिरूपस्त्वमिति
-सर्वदेवतात्मकत्वोपलक्षणार्थमुक्तम्। प्रजापतिः पितामहस्तस्यापि
-जनकत्वात्प्रपितामहस्त्वम्। अतस्ते तुभ्यं सहस्रकृत्वः सहस्रशो नमोऽस्तु।
-भूयोपि पुनरपि सहस्रकृत्वो नमो नम इति भक्तिश्रद्धाभरातिरेकेण नमस्कारेषु
-तृप्तिमनधिगच्छन्बहुशः प्रणमति।
+॥11.39॥ इतश्च त्वमेव सर्वैर्नमस्कार्यः सर्वदेवात्मकत्वादिति स्तुवन्स्वयमपि नमस्करोति **-- वायुरिति।** वाय्वादिरूपस्त्वमिति सर्वदेवतात्मकत्वोपलक्षणार्थमुक्तम्। प्रजापतिः पितामहस्तस्यापि जनकत्वात्प्रपितामहस्त्वम्। अतस्ते तुभ्यं सहस्रकृत्वः सहस्रशो नमोऽस्तु। भूयोपि पुनरपि सहस्रकृत्वो नमो नम इति भक्तिश्रद्धाभरातिरेकेण नमस्कारेषु तृप्तिमनधिगच्छन्बहुशः प्रणमति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/39_vAyuryamo-gnirvar.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अतः सर्व-शब्द-वाच्यस् त्वम् इत्य् आह वायुर् इति । सर्व-देवोपलक्षणं वाय्व्-आदि-सर्व-देव-रूपस् त्वं प्रजापतिश् चतुरास्यः पितामहस् त्वं तत्-पितृत्वात् प्रपितामहस् त्वं भवसि कङ्कणादिषु कनकस्येव चिद्-अचिच्-छक्तिमतस् तव कारणस्य वाय्व्-आदिषु व्याप्तेस् तत् तत् सर्व-रूपस् त्वम् अतः सर्व-नमस्यो ऽसीति मया त्वं नमस्यसे इत्य् आह नमो नमः ॥३९॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/39_vAyuryamo-gnirvar.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किंच-वायुरिति । वाय्वादिरूपस्त्वं, सर्वप्रजायाः सन्ततेः पतिः सर्वस्य जनकः पितामहस्त्वं तस्यापि जनकत्वात् प्रपितामहश्च त्वमेव । एवं सर्वात्मभूतोऽसि, तस्मात्ते तुभ्यं सहस्रकृत्वः सहस्रवारान्नमो नमोऽस्तु । पुनश्च भूयोऽपि नमो नमः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अमूर्तपरमात्मनो भक्तानुग्रहलीलायां घृतकाठिन्यन्यायेन परिगृहीवरुणः अग्निः शशाङ्कश्चन्द्रः प्रजापतिः कश्यपादिः प्रपितामहश्च त्वमेव । पितामहश्चतुर्मुखस्तस्यापि जनकत्वात् त्वं प्रपितामहः । अतस्ते सहस्रकृत्वः बहुवारं नमोऽस्तु । पुनश्च भूयोऽपि ते नमो नमः । एवं भक्त्यतिशयात् नमस्कारस्यावृत्तिः ॥ ३९ ॥
+</details>
 
 </details>
 
@@ -678,19 +756,17 @@ Thou art Vayu and Yama, Agni, Varuna, Sasanka, Prajapati; and Thou art the grand
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.39 (a) You are Yayu, Yama, Agini, Varuna, Sasanka, Prajapati and the great-grandsire৷৷. (b) ৷৷. Hail, Hail unto You, a thousand times! Hail unto You again and yet again!
+11.39 (a) You are Yayu, Yama, Agini, Varuna, Sasanka, Prajapati and the great-grandsire… (b) … Hail, Hail unto You, a thousand times! Hail unto You again and yet again!
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.39 You are Air, Death, Fire, the god of the waters, the moon, the Lord of the creatures, and the Greater-grandfather. Salutations!
-Salutation be to You a thousand times; salutation to You again and again! Salutation!
+11.39 You are Air, Death, Fire, the god of the waters, the moon, the Lord of the creatures, and the Greater-grandfather. Salutations! Salutation be to You a thousand times; salutation to You again and again! Salutation!
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-11.39 Thou art the Wind, Thou art Death, Thou art the Fire, the Water,
-the Moon, the Father and the Grandfather. Honour and glory to Thee a thousand and a thousand times! Again and again, salutation be to Thee, O my Lord!
+11.39 Thou art the Wind, Thou art Death, Thou art the Fire, the Water, the Moon, the Father and the Grandfather. Honour and glory to Thee a thousand and a thousand times! Again and again, salutation be to Thee, O my Lord!
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -700,27 +776,64 @@ the Moon, the Father and the Grandfather. Honour and glory to Thee a thousand an
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.39 Thou art Vayu, Yama, Agni, Varuna, the moon, the Creator, and the great-grandfather. Salutations, salutations unto Thee, a thousand times,
-and again salutations, salutations unto Thee.
+11.39 Thou art Vayu, Yama, Agni, Varuna, the moon, the Creator, and the great-grandfather. Salutations, salutations unto Thee, a thousand times, and again salutations, salutations unto Thee.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.39 वायुः Vayu; यमः Yama; अग्निः Agni; वरुणः Varuna; शशाङ्कः moon;
-प्रजापतिः Prajapati; त्वम् Thou; प्रपितामहः greatgrandfather; च and;
-नमःनमः salutations; ते to Thee; अस्तु be; सहस्रकृत्वः thousand times;
-पुनः again; च and; भूयः again; अपि also ; नमःनमः salutations; ते to Thee.Commentary Prajapati Marichi and others were the seven mindborn sons of Brahma. Kasyapa descended from Marichi and from Kasyapa came all other progeny. Therefore; Marichi; Kasyapa and others are known as Prajapatis or the gods or progeny. The word Prajapati here is interpreted by some as Kasyapa and other Prajapatis. But as the word has been used here in the singular number it is appropriate to take Brahma as Prajapati. Brahma is the grandfather (Pitamaha) of Kasyapa. Brahma or the Hiranyagarbha is the Karya Brahman (effect). Isvara is the Karana Brahman (the cause for Brahma). Therefore; Isvara is the greatgrandfather. He is the father of,even Brahma.Isvara has Maya as the limiting adjunct. Maya is His causal body. Isvara has no plane. Maya is in an undifferentiated state. She is in a state where the alities of Nature (Gunas) are in eilibrium. When the eilibrium is disturbed through the will of Isvara; the three Gunas; Brahma; Vishnu and Siva manifest.Thou art the moon alludes to and includes the sun also.Punah;
-Bhuyah Again. Salutations a thousand times and again salutations. This indicates that Arjuna had intense faith in and boundless devotion for Lord Krishna. He was not satisfied even if he prostrated himself a thousand times.
+11.39 वायुः Vayu; यमः Yama; अग्निः Agni; वरुणः Varuna; शशाङ्कः moon; प्रजापतिः Prajapati; त्वम् Thou; प्रपितामहः greatgrandfather; च and; नमःनमः salutations; ते to Thee; अस्तु be; सहस्रकृत्वः thousand times; पुनः again; च and; भूयः again; अपि also ; नमःनमः salutations; ते to Thee.Commentary Prajapati Marichi and others were the seven mindborn sons of Brahma. Kasyapa descended from Marichi and from Kasyapa came all other progeny. Therefore; Marichi; Kasyapa and others are known as Prajapatis or the gods or progeny. The word Prajapati here is interpreted by some as Kasyapa and other Prajapatis. But as the word has been used here in the singular number it is appropriate to take Brahma as Prajapati. Brahma is the grandfather (Pitamaha) of Kasyapa. Brahma or the Hiranyagarbha is the Karya Brahman (effect). Isvara is the Karana Brahman (the cause for Brahma). Therefore; Isvara is the greatgrandfather. He is the father of,even Brahma.Isvara has Maya as the limiting adjunct. Maya is His causal body. Isvara has no plane. Maya is in an undifferentiated state. She is in a state where the alities of Nature (Gunas) are in eilibrium. When the eilibrium is disturbed through the will of Isvara; the three Gunas; Brahma; Vishnu and Siva manifest.Thou art the moon alludes to and includes the sun also.Punah; Bhuyah Again. Salutations a thousand times and again salutations. This indicates that Arjuna had intense faith in and boundless devotion for Lord Krishna. He was not satisfied even if he prostrated himself a thousand times.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 You are the Wind-god, Death, Fire, the Sea-god, the moon, Prajāpati (Brahmā) and also the great-grandsire; salutations, a thousandfold salutation to You; salutations again and again to You, salutations.
+
+For another reason You are worthy of salutation from all, viz., that You are the Self of all the gods—praising the Lord thus, Arjuna also offers his own solutations: You are etc. You are the Wind-god etc., is stated to imply, 'You are the sum of all the gods', Prajāpathi, the grandsire (Brahmā). You being even his progenitor, You are the great grandsire; therefore a thousandfold salutation to You. Again a thousandfold salutation to You. Through excessive devotion, reverence and fear, not feeling satisfied with offering salutation, Arjuna offers salutations many, many times.
 </details>
 
 <details><summary>Telang</summary>
 
 You are the wind, Yama, fire, Varuna, the moon, you Pragâpati, and the great grandsire. Obeisance be to thee a thousand times, and again and again obeisance to thee!
+</details>
+
+<details><summary>Ganguli</summary>
+
+Thou art Vayu, Yama, Agni, Varuna, Moon, Prajapati, and Grandsire.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thou art Vâyu, Yama, Agni, Varuna, the Moon, Prajâpati, and the Great-Grandfather. Salutation, salutation to Thee, a thousand times, and again and again salutation, salutation to Thee!
+
+> *Note:* Vâyu... Moon: The God of wind, death, fire, waters, and the moon.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+The first of mortal men.  
+Again, Thou God! again  
+A thousand thousand times be magnified!  
+Honour and worship be-  
+Glory and praise,- to Thee  
+Namo, Namaste, cried on every side;  
+Cried here, above, below,  
+Uttered when Thou dost go,  
+Uttered where Thou dost come! Namo! we call;  
+Namostu! God adored!  
+Namostu! Nameless Lord  
+Hail to Thee! Praise to Thee Thou One in all;
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Thou art Vâyu and Yama, Agni, moon, Varuna, Father, Grandsire of all ; Hail, hail to Thee ! a thousand times all hail ! Hail unto Thee! again, again all hail !(39)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Thou art Vâyu and Yama, Agni, moon, Varuṇa, Father, Grandsire of all: Hail, hail to Thee! a thousand times all hail! Hail unto Thee! again, again, all hail! (39)
+
+**वायुः** Vâyu; **यमः** Yama; **अग्निः** Agni; **वरुणः** Varuṇa; **शशांकः** moon; **प्रजापतिः** Prajâpati; **त्वं** Thou; **प्रपितामहः** great-grand-father; **च** and; **नमः** hail; **नमः** hail; **ते** to thee; **अस्तु** be; **सहस्रकृत्वः** thousand times; **पुनः** again; **च** and; **भूयः** again; **अपि** also; **नमः** hail; **नमः** hail; **ते** to thee.
 </details>
 </details>
 
@@ -731,44 +844,32 @@ You are the wind, Yama, fire, Varuna, the moon, you Pragâpati, and the great gr
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.39।। आप ही वायु, यमराज, अग्नि, वरुण, चन्द्रमा, दक्ष आदि प्रजापति और
-प्रपितामह (ब्रह्माजीके भी पिता) हैं। आपको हजारों बार नमस्कार हो! नमस्कार
-हो ! ! और फिर भी आपको बार-बार नमस्कार हो ! नमस्कार हो !
+॥11.39॥ आप ही वायु, यमराज, अग्नि, वरुण, चन्द्रमा, दक्ष आदि प्रजापति और प्रपितामह (ब्रह्माजीके भी पिता) हैं। आपको हजारों बार नमस्कार हो! नमस्कार हो ! ! और फिर भी आपको बार-बार नमस्कार हो ! नमस्कार हो !
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.39।।***व्याख्या--*वायुः--**जिससे सबको प्राण मिल रहे हैं, मात्र
-प्राणी जी रहे हैं, सबको सामर्थ्य मिल रही है, वह वायु आप ही हैं।
+॥11.39॥***व्याख्या--*वायुः--**जिससे सबको प्राण मिल रहे हैं, मात्र प्राणी जी रहे हैं, सबको सामर्थ्य मिल रही है, वह वायु आप ही हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.39।। अब तक अर्जुन भगवान् श्रीकृष्ण के पर; अक्षर और निर्गुण स्वरूप
-का स्तुतिगान कर रहा था। एक उपासक के मन में यह प्रश्न आ सकता है कि इस
-सर्वातीत निर्गुण स्वरूप सत्य का उसके अपने इष्ट देवता (उपास्य) के साथ
-निश्चित रूप से क्या सम्बन्ध है। प्राचीनकाल में प्राय प्राकृतिक शक्तियों
-के अधिष्ठातृ देवताओं की श्रद्धापूर्वक आराधना; प्रार्थना और उपासना की
-जाती थी। वेदकालीन साधकगण अन्तकरण की शुद्धि तथा एकाग्रता के लिए जिन
-देवताओं की उपासना करते थे; उनमें प्रमुख वायु; यम; अग्नि; वरुण (जल का
-देवता); शशांङ्क (चन्द्रमा) और सृष्टिकर्ता प्रजापति। इन देवताओं का आह्वान
-स्त्रोतगान; पूजा तथा यज्ञयागादि के द्वारा किया जाता था। उस काल के
-शिक्षित वर्ग के लोगों के मन को भी ईश्वर के यही रूप इष्ट थे। प्राय
-सर्वत्र; लोग साधन को ही साध्य (लक्ष्य) समझने की गलती करते हैं। परन्तु;
-यहाँ अर्जुन प्रामाणिक ज्ञान के आधार पर यह दर्शाता है कि वस्तुत अनन्त
-तत्त्व ही समस्त देवताओं का मूल स्वरूप है। तथापि उस अनन्त को अर्जुन
-भगवान् श्रीकृष्ण के रूप में देखता है। वेदान्त का यह सिद्धांत है कि एक ही
-परमात्मा विविध उपाधियों के द्वारा व्यक्त होकर इन देवताओं के रूप में
-प्राप्त होता है। वर्तमान काल में भी भक्तगण अपने इष्ट देवता के रूप में
-परमेश्वर का आह्वान कर अपने इष्ट को ही देवाधिदेव कहते हैं। इस देवेश को ही
-अर्जुन प्रणाम करता है।
+॥11.39॥ अब तक अर्जुन भगवान् श्रीकृष्ण के पर; अक्षर और निर्गुण स्वरूप का स्तुतिगान कर रहा था। एक उपासक के मन में यह प्रश्न आ सकता है कि इस सर्वातीत निर्गुण स्वरूप सत्य का उसके अपने इष्ट देवता (उपास्य) के साथ निश्चित रूप से क्या सम्बन्ध है। प्राचीनकाल में प्राय प्राकृतिक शक्तियों के अधिष्ठातृ देवताओं की श्रद्धापूर्वक आराधना; प्रार्थना और उपासना की जाती थी। वेदकालीन साधकगण अन्तकरण की शुद्धि तथा एकाग्रता के लिए जिन देवताओं की उपासना करते थे; उनमें प्रमुख वायु; यम; अग्नि; वरुण (जल का देवता); शशांङ्क (चन्द्रमा) और सृष्टिकर्ता प्रजापति। इन देवताओं का आह्वान स्त्रोतगान; पूजा तथा यज्ञयागादि के द्वारा किया जाता था। उस काल के शिक्षित वर्ग के लोगों के मन को भी ईश्वर के यही रूप इष्ट थे। प्राय सर्वत्र; लोग साधन को ही साध्य (लक्ष्य) समझने की गलती करते हैं। परन्तु; यहाँ अर्जुन प्रामाणिक ज्ञान के आधार पर यह दर्शाता है कि वस्तुत अनन्त तत्त्व ही समस्त देवताओं का मूल स्वरूप है। तथापि उस अनन्त को अर्जुन भगवान् श्रीकृष्ण के रूप में देखता है। वेदान्त का यह सिद्धांत है कि एक ही परमात्मा विविध उपाधियों के द्वारा व्यक्त होकर इन देवताओं के रूप में प्राप्त होता है। वर्तमान काल में भी भक्तगण अपने इष्ट देवता के रूप में परमेश्वर का आह्वान कर अपने इष्ट को ही देवाधिदेव कहते हैं। इस देवेश को ही अर्जुन प्रणाम करता है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.39।। आप वायु, यम, अग्नि, वरुण, चन्द्रमा, प्रजापति (ब्रह्मा) और
-प्रपितामह (ब्रह्मा के भी कारण) हैं; आपके लिए सहस्र बार नमस्कार, नमस्कार
-है, पुन: आपको बारम्बार नमस्कार, नमस्कार है।।
+॥11.39॥ आप वायु, यम, अग्नि, वरुण, चन्द्रमा, प्रजापति (ब्रह्मा) और प्रपितामह (ब्रह्मा के भी कारण) हैं; आपके लिए सहस्र बार नमस्कार, नमस्कार है, पुन: आपको बारम्बार नमस्कार, नमस्कार है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+आप वायु, यमराज, अग्नि, वरुण, चन्द्रमा, प्रजाके स्वामी ब्रह्मा और ब्रह्माके भी पिता हैं। आपके लिये हजारों बार नमस्कार! नमस्कार हो!! आपके लिये फिर भी बार-बार नमस्कार! नमस्कार!!॥३९॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.39॥ आप ही वायु हैं, आप ही यम हैं, आप ही अग्नि हैं, आप ही वरुण (जल देवता) हैं, आप ही चन्द्र हैं, प्रजापति भी आप ही हैं, और प्रपितामहा (पितामह अर्थात पिता-के-पिता के भी पिता) भी आप हैं । आप को नमस्कार है, नमस्कार है, सहस्र (हज़ार) बार मैं आपको नमस्कार करता हूँ । और फिर से आपको नमस्कार है, नमस्कार है ।
 </details>
 </details>
 

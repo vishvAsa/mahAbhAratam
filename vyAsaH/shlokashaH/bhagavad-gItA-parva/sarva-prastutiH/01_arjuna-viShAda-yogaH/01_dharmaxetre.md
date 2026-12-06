@@ -18,7 +18,7 @@ title = "01 धर्मक्षेत्रे"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/01_arjuna-viShAda-yogaH/01_dharmaxetre.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 धृतराष्ट्र उवाच  
 धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः।  
@@ -27,7 +27,7 @@ title = "01 धर्मक्षेत्रे"
 
 <details><summary>मूलम् - अभिनवगुप्तः</summary>
 
-धर्मक्षेत्रे कुरुक्षेत्रे सर्वक्षत्रसमागमे।
+धर्मक्षेत्रे कुरुक्षेत्रे सर्वक्षत्रसमागमे।  
 मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय॥1.1॥
 </details>
 </details>
@@ -38,7 +38,9 @@ title = "01 धर्मक्षेत्रे"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
+
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - तात्पर्यचन्द्रिका-मङ्गलम्</summary>
 
 **वेदान्ताचार्य-विरचिता तात्पर्यचन्द्रिका**
@@ -63,6 +65,7 @@ title = "01 धर्मक्षेत्रे"
 > वस्तुताम् उपयातो ऽहं यामुनेयं नमामि तम् ॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - मङ्गलश्लोक-व्याख्या</summary>
 
 श्रीमद्-गीतां व्याचिख्यासुः,  
@@ -91,6 +94,7 @@ title = "01 धर्मक्षेत्रे"
 ### अवतारिका
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - उपोद्घात-सङ्गतिः</summary>
 
 अथाभिमत-पर-दैवतस्य भगवतः स्वरूप-रूप-गुण-विभवादि-भावना-वर्णनाभ्याम् अर्थाद् अभङ्गुरं मङ्गलम् आचरन्,  
@@ -128,6 +132,7 @@ title = "01 धर्मक्षेत्रे"
 श्रियः पतिः, निखिल-हेय-प्रत्यनीक-कल्याणैकतानः,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - श्रीमत्त्वं कल्याणैकतानत्वं च</summary>
 
 **श्रियः पतिर्** इत्यादिना ।  
@@ -154,6 +159,7 @@ title = "01 धर्मक्षेत्रे"
 स्वेतर-समस्त-वस्तु-विलक्षणानन्त-ज्ञानानन्दैक-स्वरूपः,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - अनन्त-ज्ञानानन्दैक-स्वरूपत्वम्</summary>
 
 त्रि-विधानां चेतनाचेतनानां पराधीनत्वादि-साम्याद् एवं-भूतं वस्त्व्-अन्तरं नास्तीत्य् अभिप्रायेणाह -- **स्वेतरे**ति ।  
@@ -178,6 +184,7 @@ title = "01 धर्मक्षेत्रे"
 स्वाभाविकानवधिकातिशय-ज्ञान-बलैश्वर्य-वीर्य-शक्ति-तेजः-प्रभृत्य्-असङ्ख्येय-कल्याण-गुण-गण-महोदधिः,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - स्वाभाविक-कल्याण-गुण-गणः</summary>
 
 **स्वाभाविके**ति ।  
@@ -221,6 +228,7 @@ title = "01 धर्मक्षेत्रे"
 स्वाभिमतानुरूपैक-रूपाचिन्त्य-दिव्याद्भुत-नित्य-निरवद्य-निरतिशयौज्ज्वल्य-सौन्दर्य-सौगन्ध्य-सौकुमार्य-लावण्य-यौवनाद्य्-अनन्त-गुण-निधि-दिव्य-रूपः,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - दिव्य-रूपम्</summary>
 
 अथ कारणोपासनादि-प्रकरणेष्व् अस्त्र-भूषणाध्यायादिषु च प्रतिपन्नं विलक्षण-विग्रह-योगं दर्शयति -- **स्वाभिमते**ति ।  
@@ -276,6 +284,7 @@ title = "01 धर्मक्षेत्रे"
 स्वानुरूपासङ्ख्येयाचिन्त्य-शक्ति-नित्य-निरवद्य-निरतिशय-कल्याण-दिव्यायुधः,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - दिव्य-भूषणानि दिव्यायुधानि च</summary>
 
 एवं स्वरूप-तद्-गुणौ विग्रह-तद्-गुणौ च प्रतिपाद्य, विग्रहाश्रितम् आभरण-वर्गम् आयुध-वर्गं च दर्शयति -- **स्वोचिते**त्यादि-पद-द्वयेन ।  
@@ -307,6 +316,7 @@ title = "01 धर्मक्षेत्रे"
 स्वाभिमतानुरूप-नित्य-निरवद्य- -स्वरूप-रूप-गुण- -विभवैश्वर्य-शीलाद्य्- -अनवधिकातिशयासङ्ख्येय-कल्याण-गुण-गण- -श्री-वल्लभः,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - श्री-वल्लभत्वम्</summary>
 
 पूर्वं स्वरूप-निरूपकतया सामान्यतो ऽभिहितां श्रियं  
@@ -404,6 +414,7 @@ title = "01 धर्मक्षेत्रे"
 स्वसङ्कल्पानुविधायि-स्वरूप-स्थिति-प्रवृत्ति-भेदाशेष-शेषतैक-रति-रूप-नित्य-निरवद्य-निरतिशय-ज्ञान-क्रियैश्वर्याद्य्-अनन्त-गुण-गणापरिमित-सूरिभिर् अनवरताभिष्टुत-चरण-युगलः,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - नित्य-परिजन-सूरयः</summary>
 
 अथ नित्य-परिजन-विशिष्टतां दर्शयति -- **स्वसङ्कल्पे**ति ।  
@@ -451,6 +462,7 @@ title = "01 धर्मक्षेत्रे"
 वाङ्-मनसाऽपरिच्छेद्य-स्वरूप-स्वभावः,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - वाङ्-मनसापरिच्छेद्यत्वम्</summary>
 
 स्तुति-विषयत्व-प्रसक्तम् ऐश्वर्यादेर् इयत्ता-रूपं परिच्छेदम् अपाकरोति -- **वाङ्-मनसे**ति ।  
@@ -476,6 +488,7 @@ title = "01 धर्मक्षेत्रे"
 स्वोचित-विविध-विचित्रानन्त-भोग्य-भोगोपकरण-भोग-स्थान-समृद्धानन्ताश्चर्यानन्त-महा-विभवानन्त-परिमाण-नित्य-निरवद्याक्षर-परम-व्योम-निलयः,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - नित्य-विभूति-योगः</summary>
 
 **स्वोचिते**त्यादि ।  
@@ -496,6 +509,7 @@ title = "01 धर्मक्षेत्रे"
 विविध-विचित्रानन्त-भोग्य-भोक्तृ-वर्ग-परिपूर्ण-निखिल-जगद्-उदय-विभव-लय-लीलः,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - लीला-विभूति-योगः</summary>
 
 अथ लीला-विभूति-योग-प्रतिपादन-मुखेन "यतो वा इमानि" इत्यादि-वाक्यैः "जन्माद्य् अस्य यतः" इति सूत्रेण च,  
@@ -530,6 +544,7 @@ title = "01 धर्मक्षेत्रे"
 परं ब्रह्म पुरुषोत्तमो नारायणः, ब्रह्मादि-स्थावरान्तम् अखिलं **जगत् सृष्ट्वा**,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - परं ब्रह्म पुरुषोत्तमो नारायणः</summary>
 
 एवं ब्रह्म-लक्षण-योगात् नारायणस्यैव पर-ब्रह्मत्वं दर्शयन्,  
@@ -566,6 +581,7 @@ title = "01 धर्मक्षेत्रे"
 तेषु तेषु लोकेष्व् **अवतीर्यावतीर्य** तैस् तैर् आराधितस् तत्-तद्-इष्टानुरूपं धर्मार्थ-काम-मोक्षाख्यं फलं **प्रयच्छन्**,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - अवतार-सामान्यं तत्-प्रयोजनं च</summary>
 
 अथ स्वेच्छयावतारं तत्-प्रयोजनं च वक्तुम् अनवतार-दशायां तत्-प्रयोजनानिर्वृत्तिं दर्शयति -- **स्वेने**त्यादिना **अगोचर** इत्य् अन्तेन ।  
@@ -619,6 +635,7 @@ title = "01 धर्मक्षेत्रे"
 निरतिशय-सौन्दर्य-सौशील्यादि-गुण-गणाविष्कारेणाक्रूर-मालाकारादीन् **परम-भागवतान् कृत्वा**,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - कृष्णावतार-विशेषः</summary>
 
 एवम् अवतार-सामान्यं तत्-प्रयोजनं च दर्शितम् ।  
@@ -671,6 +688,7 @@ title = "01 धर्मक्षेत्रे"
 पाण्डु-तनय-युद्ध-प्रोत्साहन-व्याजेन परम-पुरुषार्थ-लक्षण-मोक्ष-साधनतया वेदान्तोदितं स्व-विषयं ज्ञान-कर्मानुगृहीतं **भक्ति-योगम् अवतारयाम् आस** ।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - भक्ति-योगावतरणम्</summary>
 
 एवं प्राचीन-भगवच्-चरितस्य श्रीमद्-गीतार्थोपदेशेन सङ्गतिः प्रदर्शिता ।  
@@ -709,6 +727,7 @@ title = "01 धर्मक्षेत्रे"
 पार्थं रथिनम्, **आत्मानं च सारथिं सर्वलोक-साक्षिकं चकार** ।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - सारथ्य-स्वीकारः</summary>
 
 एवं शास्त्रं सङ्गमय्य, शास्त्रोपोद्धातं सङ्गमयितुं **पाण्डु-तनय** इत्यादिना सूचितं पूर्व-वृत्तान्तं प्रकटयन्  
@@ -733,6 +752,7 @@ title = "01 धर्मक्षेत्रे"
 ॥1.1॥ एवं ज्ञात्वापि सर्वात्मनान्धो धृतराष्ट्रः सुयोधन-विजय-बुभुत्सया सञ्जयं पप्रच्छ ।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Svāmī Ādidevānanda omits Rāmānuja's introductory Maṅgala and Avatārikā bhūmikā; his combined 1.1–1.19 translation ("1.1 - 1.19 Dhrtarastra said - Sanjaya said ...") begins with Duryodhana's speech and is interleaved under `19_sa_ghoSho.md`.
@@ -763,7 +783,125 @@ Svāmī Ādidevānanda omits Rāmānuja's introductory Maṅgala and Avatārikā
 
 <details><summary>Govindacharya</summary>
 
-Dhṛitarāshṭra asked:—"O Sañjaya! what did my people and the Pāṇḍavās do, assembled on the plains of Kurukshetra,footnote{A tract of land to the east of the Jamna (yamuna) river, in the upper part of the Doab near Dehli. Hastināpura was its capital.}—the land of Dharma (righteousness),—to carry on war?"
+Dhṛitarāshṭra asked:—"O Sañjaya! what did my people and the Pāṇḍavās do, assembled on the plains of Kurukshetra,[^gov_v_1_1_1]—the land of Dharma (righteousness),—to carry on war?"
+
+[^gov_v_1_1_1]: A tract of land to the east of the Jamna (yamuna) river, in the upper part of the Doab near Dehli. Hastināpura was its capital.
+
+To the feet of Blest Rāmānuja, / Do I resort as (my) Refuge,— / Bhagavad[^gov_1_1_1]–Rāmānuja, Mercy's Ocean, / Who, from his love of the lotus-feet of Achyuta[^gov_1_1_2], / Regarded everything else as trivial.[^gov_1_1_3]
+
+[^gov_1_1_1]: This is an honorific title given to all great men and saints and sages. Its etymology and esotericism, when applied to God, will be explained further on.
+
+[^gov_1_1_2]: Achyuta is the 101st, 320th, 557th name of God, meaning chiefly, ‘He who does not abandon those who trust Him’ (vide Bhattar’s Sahasra-nāma-bhāshya).
+
+[^gov_1_1_3]: The sacred Vedic Syllable, known as praṇava, uttered at the commencement of all Scriptural recitations, and written at the beginning of all Holy Works. The mysteries of this symbol are explained in the Upanishats. (vide. p. 5 of Hinduism, Introd : 1, “Five Topics,” by Yogi Pārthasārathi Aiyangār).
+
+THE LORD of ṢRĪ[^gov_1_1_4]; Whose essential nature is the being the sole Reservoir of all illustrious Attributes[^gov_1_1_5], the Antithesis to all evil (hēya[^gov_1_1_6]),—(such Attributes) as Wisdom (jñāna[^gov_1_1_7]), and Bliss (ānanda[^gov_1_1_8]);—Who is the great Ocean of the legions of the boundless, exalted and countless glorious qualities, behoving His (essential) nature, such as Omniscience (jñāna), Strength (bala), Sovereignty (aiṣvarya), Constancy (vīrya), Power (ṣakti), and Lustre (tejas)[^gov_1_1_9]; Whose Divine Form is a mine of effulgence, beauty, comelinesss, (eternal) youth, and other Perfections of the Person,--beyond conception, divine, wonderful, constant, uninjurable[^gov_1_1_10], and superb, which are immutable and accordant with His will[^gov_1_1_11]--; Who is adorned in transcendental Ornaments[^gov_1_1_12],--diverse, marvellous, countless, wonderful and permanent, worthy of Him and perfect--; Who is accoutred in illustrious divine Weapons[^gov_1_1_13], agreeing with His nature,--innumerable, of inconceivable power, eternal, beyond injury[^gov_1_1_14] an beyond praise--; Who is the beloved of Śrī,--Śrī, Who is perfect in all the multitude of limitless, marvellous and innumerable qualities such as amiability (ṣīla) &c.,--harmonizing and co-ordinating with Him in nature, form, state (regal = vibhava), and plenitude or empire (aiṣvarya)--; Who has at His feet, ever singing hallelujahs, countless Illuminated Angels[^gov_1_1_15], whose essence, being, and wonderful works are in accordance with His will;—their delight solely consisting in rendering all service to Him, possessed as they are of a multitude of vast, eternal, uninjurable[^gov_1_1_16] and sublime attributes, past definition by speech or thought—; Who has His abode in the super-celestial Firmament[^gov_1_1_17] called akshara (the imperishable),—conforming with His nature, diversified, strange, endless, and abounding in objects,—means,—and localities,—of enjoyment;—that Firmament, of infinite wonderment, infinite glory, infinite extension, ever-existent and removed from harm[^gov_1_1_18]—; Whose will and pleasure, it is, to dramatically display the Universe in its modes of projection, sustentation, and dissolution—the Universe so replete with various and curious objects of enjoyment, and hosts of enjoyers thereof— : Who is Param Brahma[^gov_1_1_19], Purushottama[^gov_1_1_20], and Nārāyaṇa[^gov_1_1_21];—He (the Lord of Śrī), having made the kosmos from Brahmā[^gov_1_1_22] down to the immoveables[^gov_1_1_23], retired into His own Self, so that to the meditations and adorations of Brahmā, the celestials (devas), and the mortals, He became incognizant. But He, being the vast Ocean of infinite Mercy and Condescension, Love and Bounty, willed to assume (material) forms similar to those of His creatures, without abandoning His own essential divine (immaterial) nature, and repeatedly made descents (among them) as Incarnations[^gov_1_1_24] in the several spheres (where the creatures dwelt). (So accessible) To those by whom He was worshipped, He granted their desires, to wit, any of the four-fold aspirations of man, dharma (meritorious work done here carrying with it the virtue of bringing future happiness, mundane or otherwise), artha (riches and general prosperity), kāma (enjoyments), moksha (deliverance or Salvation). The object of Incarnations is to relieve the earth of its burden (of sin and suffering), but at the same time no less is the Lord's intention thereof that He should be within reach of even people of our (sinful), description. To fulfil this purpose, He manifested himself on earth so as to be actually an Object for all men's sights to see, and performed such other wonderful acts as to captivate the hearts and the eyes of all creatures high and low. (For example, in the Avatār as Kṛishṇa) He destroyed (evil pests to society such as) Pūtanā[^gov_1_1_25] and Ṣakaṭa[^gov_1_1_26], Yamaḻa[^gov_1_1_27] and Arjuna,[^gov_1_1_28] Arishṭa,[^gov_1_1_29] Pralamba[^gov_1_1_30] and Dhenuka,[^gov_1_1_31] Kāḷiya,[^gov_1_1_32] Keṣi[^gov_1_1_33] and Kuvalayāpīḍa,[^gov_1_1_34] Chāṇūra[^gov_1_1_35] and Mushtika,[^gov_1_1_36] Thōsala,[^gov_1_1_37] Kaṁsa[^gov_1_1_38]&c.
+
+[^gov_1_1_4]: ṢRĪ is the name of the Lord's Consort, esoterically the Sophia or the Logos, the eternally-united power of Īṣvara, and doing the function of a Mediatrix between the souls and the Lord. Īṣvara symbolizes JUSTICE, and Ṣrī, MERCY. Both are united in the God-head. Ṣrī is called Ṣraddhā as in "Ṣraddhayā devo devatvam aṣnute" (Krishna Yajur Veda, Ka. I, Pra. 3, Pan. 11, Va. 9). For esoteric explanations, read, Uttara-gopāla-tāpani Upanishat, Vishṇu Purāṇa, I. 9, 117-133, and Kenopanishat, III-12 (Ṣobhamānām u Mām &c.). Ṣrī is She who serves the Lord to serve Her creatures, vice versa.
+
+[^gov_1_1_5]: Kant says:--"Reason forms the idea of God, as the absolute substance and union of all perfections, or as the 'most perfect being'" Vide Brahma-Sūtra III-2-11: na sthānatoz pi parasyōbhayalingam sarvatra hi.
+
+[^gov_1_1_6]: Heya. I have found this word difficult to render. It is derived from the root 'ha' to quit, meaning that which is to be avoided or that which should be shunned. Dr. Rajendralala Mitra says:--"When heya is used as an adjective, this phrase 'that which is to be shunned' is too lumbering to be used with convenience. 'Avoidance-worthy' conveys the exact meaning, and is more easy of manipulation, but it too is lumbering. A single term is wanted, and not knowing any English word of the kind, I use what appears to me to approach the nearest to the original, without being its exact equivalent." I have decided to use the word "evil," as the best and most convenient word.
+
+[^gov_1_1_7]: Vide, 'satyam jñānam anantam Brahma' (Tait. Up. ; Ānandavalli, 1).
+
+[^gov_1_1_8]: Vide, 'Ānando Brahmeti vyajānat': Tait: Up; Bhr: valli, 6.) also, 'Raso vai saḥ rasamhy-eva &c.' (Tait Up.; Ānan: valli. 7.) also, 'Sahiṣrīramṛtam satām' (Yajus, ash. 3, pra. 7.) Jñāna and Ānanda are what may be called Primary Qualities.
+
+[^gov_1_1_9]: These are the 6 Chief Qualities of the Infinite one which may be called "Secondary Qualities." Spinoza says, (Def. VI) :--"By God we understand an absolute infinite Being, an unchangeable Essence, with infinite attributes, each of which expresses an infinite and eternal essence." And Huxley remarks on this :--"(God so conceived is one that only a very great fool would deny even in his heart." C/f. 'Yathā ratnāni jaladher-asaṅ-khyeyāni putraka! Tathā guṇāhyanantasya asaṅkhyeyā Mahātmanaḥ' (Mātsya Purāṇa).
+
+[^gov_1_1_10]: The term translated here is 'nir-avadya.' It means, invulnerable, invincible, out of the pale of danger, above imperilment &c.
+
+[^gov_1_1_11]: There are many Upanishad passages in support of all Attributes and the Divine Form. I quote only one "Bhārūpas-Satyasaṅkalpa, ākāśātmā, Sarvakarmā, Sarvakām-as-Sarvagandhaḥ-Sarvarasaḥ-Sarvam-idam-abhyāttho2vāky-anādaraḥ (Ch: Up: III-14).
+
+[^gov_1_1_12]: The esoteric interpretation of the Ornament-and Weapon-symbols of the Divinity is explained elsewhere. Symbology and metaphor are the national characteristics of Āryan writings. They represent great Truths and Kosmic Facts.
+
+[^gov_1_1_13]: There are many Upanishad passages in support of all Attributes and the Divine Form. I quote only one "Bhārūpas-Satyasaṅkalpa, ākāśātmā, Sarvakarmā, Sarvakām-as-Sarvagandhaḥ-Sarvarasaḥ-Sarvam-idam-abhyāttho2vāky-anādaraḥ (Ch: Up: III-14).
+
+[^gov_1_1_14]: The term translated here is 'nir-avadya.' It means, invulnerable, invincible, out of the pale of danger, above imperilment &c.
+
+[^gov_1_1_15]: Sūris or the Nitya sūris, the Eternals, or the eternally Free Souls, corresponding to the "Eternal Inheritances' of the Gnostics.
+
+[^gov_1_1_16]: See Footnote No: 2, P: 7.
+
+[^gov_1_1_17]: This is a short description of the beatitude of the spiritual regions, for a detailed account of which, the reader is referred to the Mahā-nārāyaṇopanishat, Vaikuṇṭha-gadya, Bhāgavata, and Lokāchārya's Archirādi &c.
+
+[^gov_1_1_18]: See Footnote No: 2, P: 7.
+
+[^gov_1_1_19]: 'The Great, par excellence,' the 669th name of God.
+
+[^gov_1_1_20]: 'The Super-excellent Person,' the 24th name of God, (vide also, Pātañjala Yoga-Sūtra I. 24, which says purusha-viśeshaḥ)—Purusha is the common term to denote a thinking substance from an unthinking substance. Utpurusha=bound soul; uttara-purusha=liberated soul, uttama-purusha=the ever-free soul; Purushottama=Soul Supreme=God.
+
+[^gov_1_1_21]: The 'All-Comprehending,' the 246th name of God (vide, footnote, p. 2. Yogī Parthasārāthy Aiyangār's Hinduism.)
+
+[^gov_1_1_22]: The Demi-urge, or the Fecundating Element of God personalized, the four-faced Prajāpati, the Sub-Lord for Special creations of limited systems such as a Brahmāṇḍa.
+
+[^gov_1_1_23]: Minerals and plants,
+
+[^gov_1_1_24]: God has five (hypostatised) aspects, para, vyūha, vibhava, antaryāmin and archāvatāra. Incarnations or Avatārs belong to vibhava. (vide p. 9 & 10 of 'Five Topics,' Hinduism, by Yogi Pārthasārathi Ayyangār).
+
+[^gov_1_1_25]: Vide Vishṇu Purāṇa V-5, 7 to 11.
+
+[^gov_1_1_26]: Ibid, V-6, 1 to 2.
+
+[^gov_1_1_27]: Ibid, V-6, 16 to 18.
+
+[^gov_1_1_28]: Ibid, V-6, 16 to 18.
+
+[^gov_1_1_29]: Ibid, V-14, 1 to 14.
+
+[^gov_1_1_30]: Ibid, V-9, 9 to 36.
+
+[^gov_1_1_31]: Read Vishṇu Purāṇa V-8, 1 to 13.
+
+[^gov_1_1_32]: Ibid, V-7, 3 to 80.
+
+[^gov_1_1_33]: Ibid, V-16, 1 to 15.
+
+[^gov_1_1_34]: Ibid, V-20, 31 to 41.
+
+[^gov_1_1_35]: Ibid, V-15, 7 and V-20, 64 to 76.
+
+[^gov_1_1_36]: Ibid, V-20, 77 to 78.
+
+[^gov_1_1_37]: Ibid, V-20, 79.
+
+[^gov_1_1_38]: Ibid, V-20, 80 to 88. Also consult other works as Bhāgavata, Harivaṁṣa, Gopāla-tāpani Upanishat and Kṛishṇā Upanishat.
+
+He delighted the worlds with His looks and language overflowing with the nectar of amity and love. Such men as Akrūra[^gov_1_1_39] and Mālākāra[^gov_1_1_40] became most godly (i. e., Saints) enraptured by the most agreeable Presence, the condescending deportment and numerous other qualities exhibited (by Lord Kṛishṇa.)
+
+[^gov_1_1_39]: Vish-Pur. V-17, 18, 19 (adh:)
+
+[^gov_1_1_40]: Ibid, V-19, 16 to 29.
+
+Under the pretext of having to persuade Arjuna to fight, Śrī Kṛishṇa promulgated the doctrine of Bhakti-Yoga[^gov_1_1_41],—led up to by Jñāna[^gov_1_1_42] and Karma,[^gov_1_1_43]—or that Path of Loving-Devotion which is the burthen of all the Vedānta-teaching, and by which He is indicated as The Only Object of Love, and that, loved, He Himself is The Means to lead man to the climax of his ambition, viz., Moksha (salvation or the final liberation from all ephemeral and conditioned existences).
+
+[^gov_1_1_41]: Bhakti is exclusive loving devotion to God. (See Bh: Gīta-Books. VII to XII).
+
+[^gov_1_1_42]: Jñāna is intellectually or psychologically realising soul and through it, God.
+
+[^gov_1_1_43]: Karma is work, or performing righteous works. Detailed descriptions of Bhakti, Jñāna and Karma will appear in the sequel.
+
+Thus then, when Kauravas[^gov_1_1_44] and Pāṇḍavas[^gov_1_1_45] became belligerents, He, Bhagavān,[^gov_1_1_46] Purushottama[^gov_1_1_47] and God of gods, appeared as Anthropomorph (Kṛishṇa), with a view to shower benefits on the world; and allowing Himself to be overpowered by love for His faithful dependents, gave Himself up to their service, and posted Pārtha[^gov_1_1_48] in his war-chariot, Himself undertaking the duty of the Charioteer so as to be witnessed by the whole Universe.[^gov_1_1_49]
+
+[^gov_1_1_44]: The descendents of Kuru, See Genealogical tree appended at the end of this book.
+
+[^gov_1_1_45]: The descendents of Pāṇḍu
+
+[^gov_1_1_46]: Bhagavān is He Who has the six chief attributes, described in the Proem, p. 6 and 7. Vide Vishṇu Purāṇa VI-5, 79: 'Jñāna-śakti-balaiśvarya-vīrya-tejāṁsy-aśeshataḥ' &c.,
+
+[^gov_1_1_47]: Purushottama: read note 4, p. 8.
+
+[^gov_1_1_48]: A patronymic of Arjuna, the Pāṇḍu champion of the Mahābhārata war (see Genealogical Tree and note 1 p. 15).
+
+[^gov_1_1_49]: i.e., the Universe witnessing the spectacle of God's Sacrifice for man, ocularly demonstrated by Kṛishṇa acting, for example, the part of a servant, a chariot-driver, &c., to his faithful Arjuna.
+
+Dhṛitarāshṭra[^gov_1_1_50] though knowing the state of affairs to be thus, yet totally blind (not merely physically blind,—which he was—but spiritually also) questioned Sañjaya,[^gov_1_1_51] with a desire to learn of the victory of Suyodhana[^gov_1_1_52] (his own son thus):—
+
+[^gov_1_1_50]: Lit: 'the bearer of the kingdom', the father of Duryodhana.
+
+[^gov_1_1_51]: The minister, charioteer and envoy of Dhṛitarāshṭra.
+
+[^gov_1_1_52]: Same as Duryodhana, the son of Dhṛitarāshṭra, and cousin-enemy of the Pāṇḍavas.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -773,7 +911,7 @@ Dhṛitarāshṭra asked:—"O Sañjaya! what did my people and the Pāṇḍav�
 धृतराष्ट्र उवाच  
 धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः ।  
 मामकाः पाण्डवाश्चै  
-व किमकुर्वत सञ्जय ।। 1 ॥  
+व किमकुर्वत सञ्जय ॥ 1 ॥  
 
 O Sanjaya (Sanjaya), in the place of dharma (dharma kshetre) called Kurukshetra (kurukshetre), those who have congregated (samavetaah) with the intention of waging a war (yuyutsavah), my people (maamakaah) and the Paandavaas (paandavaah) - what did they do (kim akurvata)?
 
@@ -782,51 +920,51 @@ Page 2 of 26
 [[P3]] सञ्जय उवाच  
 दृष्ट्वा तु पाण्डवानीकं व्यू  
 ढं दुर्योधनस्तदा ।  
-आचार्यमुपसङ्गम्य राजा वचनमब्रवीत् ।। 2 ॥  
+आचार्यमुपसङ्गम्य राजा वचनमब्रवीत् ॥ 2 ॥  
 
 Sanjaya said: Then (Tadaa), King Duryodhana (raajaa duryodhanah), having seen (drushtvaa tu) the formation (vyoodham) of the Paandava army in the form of a vyooha (paandavaaneekam), having approached (upasangamya) Aachaarya Drona (aachaaryam), said so (vachanam abraveet)
 
 पश्यैतां पाण्डुपुत्राणामाचार्य महतीं चमूम् । व्यू  
-ढां द्रुपदपुत्रेण तव शिष्येण धीमता ।। 3 ॥  
+ढां द्रुपदपुत्रेण तव शिष्येण धीमता ॥ 3 ॥  
 
 (Duryodhana said:) O Aachaarya (Aachaarya), see (pashya) this mighty army (etaam mahateem chamoom) of the Paandavaas (paandu putraanaam), which is arranged (vyoodhaam) by Drishtadyumna, the son of Drupada (drupada putrena), who is your disciple (tava shishyena), who is very intelligent (dheemataa).
 
 अत्र शूरा महेष्वासा भीमार्जुनसमा युधि ।  
 युयुधानो विराटश्च  
 द्रुपदश्च  
-महारथः ।। 4 ॥  
+महारथः ॥ 4 ॥  
 धृष्टकेतुश्चे  
 कितानः काशिराजश्च  
 वीर्यवान् ।  
 पुरुजित्कुन्तिभोजश्च  
 शैब्यश्च  
-नरपुङ्गवः ।। 5 ॥  
+नरपुङ्गवः ॥ 5 ॥  
 युधामन्युश्च  
 विक्रान्त उत्तमौजाश्च  
 वीर्यवान् ।  
 सौभद्रो द्रौपदेयाश्च  
-सर्व एव महारथाः ।। 6 ॥  
+सर्व एव महारथाः ॥ 6 ॥  
 
 In this army (Atra), the great warriors (shooraah), who have held large bows (maheshvaasaah), equivalent to Bheema and Arjuna (bheema arjuna samaah) in the art of waging war (yudhi) - Yuyudhaana (Saatyaki) (yuyudhaanah), King Viraata (viraatah cha), Mahaaratha Drupada (drupadah cha mahaarathah), Drushtaketu (drushtaketuh), Chekitaana (chekitaanah), the Page 3 of 26 [[P4]] valiant Kaashi raaja (kaashi raajah cha veeryavaan), Purujit (purujit), Kuntibhoja (kunti bhojah cha), the superior among men Shaibya (shaibyah cha narapungavah), the valiant Yudhaamanyu (yudhaamanyuh cha vikraantah), the valiant Uttamoujas (uttamoujas cha veeryavaan), the son of Subhadra - Abhimanyu (soubhadrah), the sons of Draupadi (droupadeyaah), are all there. They are all (sarva eva) mahaarathaas (mahaarathaah).
 
 अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम ।  
-नायका मम सैन्यस्य सञ्ज्ञार्थं तान् ब्रवीमि ते ।। 7 ॥  
+नायका मम सैन्यस्य सञ्ज्ञार्थं तान् ब्रवीमि ते ॥ 7 ॥  
 भवान्भीष्मश्च  
 कर्णश्च कृपश्च  
 समितिञ्जयः ।  
-अश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च ।। 8 ॥  
+अश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च ॥ 8 ॥  
 अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः ।  
-नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः ।। 9 ॥  
+नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः ॥ 9 ॥  
 
 O superior one among Brahmins (Dvijottama), know about (taan nibodha) the special ones (vishishtaah ye) and leaders (naayakaah) among our army (asmaakam tu sainyasya). I will tell you for your knowing (Te sanjnyaartham braveemi). You (Bhavaan), Bheeshma (bheeshmah), Karna (karnah cha), the victorious Krupa (krupah cha samitinjayah), Ashwatthaama (ashwatthaama), Vikarna (vikarnah cha), and Somadatti (tathaa eva somadattih), and similarly, his son Bhoorishravas. And then (anye cha), many more valiant warriors (bahavah shooraah), who are willing to lay down their lives (tyakta jeevitaah) for my sake (mat arthe). They hold different types of weapons (naanaa shastra praharanaah), and all of them (sarve) are proficient in war (yuddha vishaaradaah).
 
 अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम् ।  
-पर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम् ।। 10 ॥  
+पर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम् ॥ 10 ॥  
 
 Page 4 of 26 [[P5]] Therefore (Tat), our army (asmaakam balam), which is protected by Bheeshma (bheeshma abhirakshitam) is not enough to defeat the enemy (aparyaaptam). That army of the Paandavaas (eteshaam idam tu balam), which is protected by Bheema (bheema abhirakshitam) is enough to win the war (paryaaptam).
 
 अयनेषु च सर्वेषु यथाभागमवस्थिताः ।  
-भीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि ।। 11 ॥  
+भीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि ॥ 11 ॥  
 
 All of you (bhavantah sarva eva), in all the paths taken by the armies (sarveshu ayaneshu cha), being divided into subdivisions as originally done (yathaa bhaagam avasthitaah)
 
@@ -851,6 +989,15 @@ With his grace, he gets to know that Viveka wins over in the end (Pandavas). To 
 
 Sanjaya says – दृष्ट्वा तु - ‘tu’ – the moment he saw, he got some kind of fear. This is told till
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Sanjaya narrating all the events at Kurukshethra to DhRutharaashtra)
+
+DhRutharaashtra said: “O Sanjaya ! My sons (one hundred of them, headed by DhuryoDhana) and Paandava-s (five of them – YuDhishtira, Bhiima, Arjuna, Nakula and Sahadheva), having assembled at the holy land (Dharma-Kshethra) of Kurukshethra, what did they do, eager to fight.
+
+(Sanjaya, the son of GavalgaNa, is the Minister and Personal-Advisor and also the Chariot-Driver for DhRutharaashtra. And DhRutharaashtra’s wishful thinking and high expectations are that his unholy - aDhaarmic sons to win the war at the Holy Land - Dharma-Kshethra called Kurukshethra, and that too with Dharma personified as Bhagavaan Sri-Krishna being the Chariot-driver for Arjuna on the Paandava-s side).
+</details>
 </details>
 
 </div>
@@ -859,15 +1006,15 @@ Sanjaya says – दृष्ट्वा तु - ‘tu’ – the moment he sa
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
+
+<details><summary>शङ्करः</summary>
 
 1.1 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.1 Sri Sankaracharya did not comment on this sloka. The commentary
-starts from 2.10.
+1.1 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
@@ -877,182 +1024,75 @@ starts from 2.10.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥1.1॥ एवं गीताशास्त्रस्य साध्य-साधन-भूत-निष्ठा-द्वय-विषयस्य
-परापराभिधेय-प्रयोजनवतो व्याख्येयत्वं प्रतिपाद्य व्याख्यातु-कामः शास्त्रं
-तद् एक-देशस्य प्रथमाध्यायस्य द्वितीयाध्यायैक-देश-सहितस्य तात्पर्यम् आह **अत्र
-चेति।** गीताशास्त्रे प्रथमाध्याये प्रथमश्लोके कथा-संबन्ध-प्रदर्शन-परे
-स्थिते सतीति यावत्।  
-तत्रैवम् अक्षर-योजना **धृतराष्ट्र उवाचेति।** धृतराष्ट्रो हि
-प्रज्ञा-चक्षुर्-बाह्य-चक्षुर्-अभावाद् बाह्यम् अर्थं प्रत्यक्षयितुम् अनीशः
-सन्नभ्याश-वर्तिनं संजयमात्मनो हितोपदेष्टारं पृच्छति **धर्म-क्षेत्र इति।**
-धर्मस्य तद् वृद्धेश् च क्षेत्रम् अभिवृद्धि-कारणं यदुच्यते कुरु-क्षेत्रम् इति तत्र
-समवेताः संगता युयुत्सवो योद्धुकामास् ते च केचिन्मदीया दुर्योधन-प्रभृतयः
-पाण्डवाश् चापरे युधिष्ठिरादयस् ते च सर्वे युद्ध-भूमौ संगता भूत्वा किमकुर्वत
-कृतवन्तः।
+॥1.1॥ एवं गीताशास्त्रस्य साध्य-साधन-भूत-निष्ठा-द्वय-विषयस्य परापराभिधेय-प्रयोजनवतो व्याख्येयत्वं प्रतिपाद्य व्याख्यातु-कामः शास्त्रं तद् एक-देशस्य प्रथमाध्यायस्य द्वितीयाध्यायैक-देश-सहितस्य तात्पर्यम् आह **अत्र चेति।** गीताशास्त्रे प्रथमाध्याये प्रथमश्लोके कथा-संबन्ध-प्रदर्शन-परे स्थिते सतीति यावत्।  
+तत्रैवम् अक्षर-योजना **धृतराष्ट्र उवाचेति।** धृतराष्ट्रो हि प्रज्ञा-चक्षुर्-बाह्य-चक्षुर्-अभावाद् बाह्यम् अर्थं प्रत्यक्षयितुम् अनीशः सन्नभ्याश-वर्तिनं संजयमात्मनो हितोपदेष्टारं पृच्छति **धर्म-क्षेत्र इति।** धर्मस्य तद् वृद्धेश् च क्षेत्रम् अभिवृद्धि-कारणं यदुच्यते कुरु-क्षेत्रम् इति तत्र समवेताः संगता युयुत्सवो योद्धुकामास् ते च केचिन्मदीया दुर्योधन-प्रभृतयः पाण्डवाश् चापरे युधिष्ठिरादयस् ते च सर्वे युद्ध-भूमौ संगता भूत्वा किमकुर्वत कृतवन्तः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥1.1॥ तत्र युद्धोद्यमं श्रुत्वौत्सुक्यादग्रिमं वृत्तान्तं
-बुभुत्सुर्-धृतराष्ट्र उवाच **धर्म-क्षेत्र इति।** तत्र वेदेतेषां
-कुरुक्षेत्रं देव-यजनमास इति कर्म-काण्ड-प्रसिद्धं कुरुक्षेत्रमन्यत्अविमुक्तं
-वै कुरुक्षेत्रं देवानां देव-यजनं सर्वेषां भूतानां ब्रह्म-सदनम्
-इत्य् अविमुक्ताख्यं ब्रह्म-प्राप्ति-स्थान-भूतं कुरु-क्षेत्रम् अन्यत्।
-ब्रह्म-सदनत्वं चास्य अत्र हि जन्तोः प्राणेषूत्क्रम-माणेषु रुद्रस्तारकं
-ब्रह्म व्याचष्टे येनासावमृती-भूत्वा मोक्षी भवतीति वाक्य-शेषेण
-व्युत्पादितम्।  
-एतद् व्यावृत्त्य्-अर्थं धर्म-क्षेत्रे इति विशेषणम्।
-कुरु-देशान्तर्गतं हि कुरुक्षेत्रं धर्म-क्षेत्रम् एव न तु तद् ब्रह्म-सदनम्।
-प्रवर्ग्य-काण्डे तस्य धर्म-क्षेत्रत्व-मात्र-श्रवणात्।  
-तत्र समवेता मिलिताः
-युयुत्सवो योद्धुमिच्छवः।  
-पाण्डवानां पृथग् ग्रहणं तेषु
-ममत्वाभाव-सूचनार्थम्।
+॥1.1॥ तत्र युद्धोद्यमं श्रुत्वौत्सुक्यादग्रिमं वृत्तान्तं बुभुत्सुर्-धृतराष्ट्र उवाच **धर्म-क्षेत्र इति।** तत्र वेदेतेषां कुरुक्षेत्रं देव-यजनमास इति कर्म-काण्ड-प्रसिद्धं कुरुक्षेत्रमन्यत्अविमुक्तं वै कुरुक्षेत्रं देवानां देव-यजनं सर्वेषां भूतानां ब्रह्म-सदनम् इत्य् अविमुक्ताख्यं ब्रह्म-प्राप्ति-स्थान-भूतं कुरु-क्षेत्रम् अन्यत्। ब्रह्म-सदनत्वं चास्य अत्र हि जन्तोः प्राणेषूत्क्रम-माणेषु रुद्रस्तारकं ब्रह्म व्याचष्टे येनासावमृती-भूत्वा मोक्षी भवतीति वाक्य-शेषेण व्युत्पादितम्।  
+एतद् व्यावृत्त्य्-अर्थं धर्म-क्षेत्रे इति विशेषणम्। कुरु-देशान्तर्गतं हि कुरुक्षेत्रं धर्म-क्षेत्रम् एव न तु तद् ब्रह्म-सदनम्। प्रवर्ग्य-काण्डे तस्य धर्म-क्षेत्रत्व-मात्र-श्रवणात्।  
+तत्र समवेता मिलिताः युयुत्सवो योद्धुमिच्छवः।  
+पाण्डवानां पृथग् ग्रहणं तेषु ममत्वाभाव-सूचनार्थम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥1.1॥ इह खलु परम-कारुणिकः परिपूर्णानन्द-स्वभावः
-सकलैश्वर्य-संपन्नस् त्रि-गुणात्मिकया स्व-वशी-कृतया निजमाययोपात्तकायो भगवान्
-वासुदेवः शोक-मोहाभिभूतं जीव-निकायमुद्दिधीर्षुर् यद् गीताशास्त्रं
-सर्व-वेद-सारभूतं काण्ड-त्रयात्मकं तत्त्वम्-पदा–खण्डार्थ-प्रतिपादकं
-निज-विग्रहायार्जुनाय ग्राहयाम् आस।  
-तद् एव क्रम् अप्राप्तं दया-निधिर् वेद-व्यासो
-महा-भारते निबध्नाति **धृतराष्ट्र उवाचेत्यादि।** तत्र धृतराष्ट्र उवाच
-केषां प्रहृष्टास्तत्राग्रे योधा युध्यन्ति संजय।  
-उदग्र-मनसः केऽत्र के वा
-दीना विचेतसः॥  
+॥1.1॥ इह खलु परम-कारुणिकः परिपूर्णानन्द-स्वभावः सकलैश्वर्य-संपन्नस् त्रि-गुणात्मिकया स्व-वशी-कृतया निजमाययोपात्तकायो भगवान् वासुदेवः शोक-मोहाभिभूतं जीव-निकायमुद्दिधीर्षुर् यद् गीताशास्त्रं सर्व-वेद-सारभूतं काण्ड-त्रयात्मकं तत्त्वम्-पदा–खण्डार्थ-प्रतिपादकं निज-विग्रहायार्जुनाय ग्राहयाम् आस।  
+तद् एव क्रम् अप्राप्तं दया-निधिर् वेद-व्यासो महा-भारते निबध्नाति **धृतराष्ट्र उवाचेत्यादि।** तत्र धृतराष्ट्र उवाच केषां प्रहृष्टास्तत्राग्रे योधा युध्यन्ति संजय।  
+उदग्र-मनसः केऽत्र के वा दीना विचेतसः॥  
 के पूर्वं प्राहरंस्तत्र युद्धे हृदयकम्पिनि।  
-मामकाः
-पाण्डवानां वा तन्ममाचक्ष्व संजय॥  
-इत्य्-आदिना कृतं प्रश्नं वैशंपायनो
-जनमेजयं-प्रति संक्षिप्योपोद्धातायानुवदति **धृतराष्ट्र उवाचेति।** मामकाः
-मदीयाः दुर्योधनादयः पाण्डवाः पाण्डुपुत्राः युधिष्ठिरादयः युयुत्सवः
-योद्धुमिच्छवः।  
-धर्मस्योपचय-स्थानत्वात् धर्म-क्षेत्रे कुरुक्षेत्रे
-श्रुति-स्मृति–लोक-प्रसिद्धे समवेता मिलिताः सन्तः किमकुर्वत किं कृतवन्तः।
-स्व-धर्म-भूतं धर्म-युद्धं कृतवन्त  
-उताधर्म-युद्धम् इति धर्म-क्षेत्र-पदेन बोधितम्।
-युयुत्सया समवेता इति मया विस्तरेण श्रुतं तद् अनन्तरं यथा यत्-कृतवन्तः तथा
-तद् विस्तरेण वदेत्याशयः।  
-भीष्म-पतनेन कलहस्यानर्थ-बोधकानां भवद्-आदि-वाक्यानां
-सम्यग् जयो जात इति ध्वनयन् संबोधयति **संजयेति।**
-राग-द्वेषादि-दोषान्सभ्यग्जितवान् असीति कृत्वा निर्व्याजेन त्वया कथनीयम् इति
-सूचनार्थं संजयेति संबोधनम् इति केचित्।  
+मामकाः पाण्डवानां वा तन्ममाचक्ष्व संजय॥  
+इत्य्-आदिना कृतं प्रश्नं वैशंपायनो जनमेजयं-प्रति संक्षिप्योपोद्धातायानुवदति **धृतराष्ट्र उवाचेति।** मामकाः मदीयाः दुर्योधनादयः पाण्डवाः पाण्डुपुत्राः युधिष्ठिरादयः युयुत्सवः योद्धुमिच्छवः।  
+धर्मस्योपचय-स्थानत्वात् धर्म-क्षेत्रे कुरुक्षेत्रे श्रुति-स्मृति–लोक-प्रसिद्धे समवेता मिलिताः सन्तः किमकुर्वत किं कृतवन्तः। स्व-धर्म-भूतं धर्म-युद्धं कृतवन्त  
+उताधर्म-युद्धम् इति धर्म-क्षेत्र-पदेन बोधितम्। युयुत्सया समवेता इति मया विस्तरेण श्रुतं तद् अनन्तरं यथा यत्-कृतवन्तः तथा तद् विस्तरेण वदेत्याशयः।  
+भीष्म-पतनेन कलहस्यानर्थ-बोधकानां भवद्-आदि-वाक्यानां सम्यग् जयो जात इति ध्वनयन् संबोधयति **संजयेति।** राग-द्वेषादि-दोषान्सभ्यग्जितवान् असीति कृत्वा निर्व्याजेन त्वया कथनीयम् इति सूचनार्थं संजयेति संबोधनम् इति केचित्।  
 किमा आक्षेपो ऽपि ध्वनितः।  
-अयोग्यं
-कृतवन्त इत्य् अर्थः।  
-धर्म-क्षेत्रे हिंसाप्रधानस्य युद्धस्यानुचितत्वात्।
-मामकानाम् अधार्मिकत्वेन तत्-संभवे ऽपि परम-धार्मिकत्वेन प्रसिद्धाः पाण्डवाः
-युधिष्ठिरादयो भीष्मादि-पातनं किं कृतवन्त इति द्योतयन्नाह
-**पाण्डवाश् चेति।** पाण्डवेषु मम-काराभाव-प्रदर्शनेन तेषु द्रोहम् अभिव्यनक्तीति
-केचित्।  
-यत् तु पाण्डवानां जय-कारणं बहु-विधं पूर्वमाकर्ण्य
-स्व-पुत्र-राज्य–भ्रंशाद्भीतो धृतराष्ट्रः पप्रच्छ  
-स्व-पुत्र-जय-कारणमाशंसन्
-धृतराष्ट्र इत्य्-आदिना।  
-किं कृतवन्तः किं पूर्वोक्त-युयुत्सानुसारेण युद्धम् एव
-कृतवन्तः उत केनचिन्निमित्तेन युयुत्सानिवृत्त्या ऽन्यदेव किंचित्कृतवन्तः।
-भीमार्जुनादि-वीर-पुरुष-निमित्तं दृष्ट-भयं युयुत्सानि-वृत्ति-कारणं प्रसिद्धम् एव।
-अदृष्ट-भयम् अपि दर्शयितुम् आह **धर्म-क्षेत्र इति।** तस्मिन् गताः पाण्डवाः
-पूर्वम् एव धार्मिकाः।  
-यदि पक्ष-द्वय-हिंसानिमित्तादधर्माद्भीता निवर्तेन् ततः
-प्राप्त-राज्या एव मत्पुत्राः।  
-अथवा धर्म-क्षेत्र-माहात्म्येन पापिनाम् अपि
-मत्पुत्राणां कदाचिच् चित्त-प्रसादाः स्यात् तदा च ते ऽनुतप्ताः कपटोपात्तं
-राज्यं पाण्डवेभ्यो यदि दद्युः तर्हि विनापि युद्धं हता एवेति
-स्व-पुत्र-राज्य-लाभे पाण्ड-वराज्या-लाभे च दृढतरमुपायमपश्यतो महानुद्वेग एव
-प्रश्न-बीजम् इति केचिद् वर्णयन्ति तद् उपेक्ष्यम्।  
-अथ गावल्-गणिर् धीमान् समराद् एत्य
-संजयः।  
+अयोग्यं कृतवन्त इत्य् अर्थः।  
+धर्म-क्षेत्रे हिंसाप्रधानस्य युद्धस्यानुचितत्वात्। मामकानाम् अधार्मिकत्वेन तत्-संभवे ऽपि परम-धार्मिकत्वेन प्रसिद्धाः पाण्डवाः युधिष्ठिरादयो भीष्मादि-पातनं किं कृतवन्त इति द्योतयन्नाह **पाण्डवाश् चेति।** पाण्डवेषु मम-काराभाव-प्रदर्शनेन तेषु द्रोहम् अभिव्यनक्तीति केचित्।  
+यत् तु पाण्डवानां जय-कारणं बहु-विधं पूर्वमाकर्ण्य स्व-पुत्र-राज्य–भ्रंशाद्भीतो धृतराष्ट्रः पप्रच्छ  
+स्व-पुत्र-जय-कारणमाशंसन् धृतराष्ट्र इत्य्-आदिना।  
+किं कृतवन्तः किं पूर्वोक्त-युयुत्सानुसारेण युद्धम् एव कृतवन्तः उत केनचिन्निमित्तेन युयुत्सानिवृत्त्या ऽन्यदेव किंचित्कृतवन्तः। भीमार्जुनादि-वीर-पुरुष-निमित्तं दृष्ट-भयं युयुत्सानि-वृत्ति-कारणं प्रसिद्धम् एव। अदृष्ट-भयम् अपि दर्शयितुम् आह **धर्म-क्षेत्र इति।** तस्मिन् गताः पाण्डवाः पूर्वम् एव धार्मिकाः।  
+यदि पक्ष-द्वय-हिंसानिमित्तादधर्माद्भीता निवर्तेन् ततः प्राप्त-राज्या एव मत्पुत्राः।  
+अथवा धर्म-क्षेत्र-माहात्म्येन पापिनाम् अपि मत्पुत्राणां कदाचिच् चित्त-प्रसादाः स्यात् तदा च ते ऽनुतप्ताः कपटोपात्तं राज्यं पाण्डवेभ्यो यदि दद्युः तर्हि विनापि युद्धं हता एवेति स्व-पुत्र-राज्य-लाभे पाण्ड-वराज्या-लाभे च दृढतरमुपायमपश्यतो महानुद्वेग एव प्रश्न-बीजम् इति केचिद् वर्णयन्ति तद् उपेक्ष्यम्।  
+अथ गावल्-गणिर् धीमान् समराद् एत्य संजयः।  
 प्रत्यक्षदर्शी सर्वस्य भूत-भव्य-भविष्यतः॥  
-ध्यायतो धृतराष्ट्रस्य
-सहसोपेत्य दुःखितः।  
+ध्यायतो धृतराष्ट्रस्य सहसोपेत्य दुःखितः।  
 आचष्ट निहतं भीष्म भारतानां पिताम् अहम्।  
-संजयो ऽहं महा-राज
-नमस् ते भरतर्षभ॥  
+संजयो ऽहं महा-राज नमस् ते भरतर्षभ॥  
 हतो भीष्मः शान्तनवो भारतानां पितामहः।  
-यो ररक्ष समेतानां
-दश-रात्रमनीकहा॥  
+यो ररक्ष समेतानां दश-रात्रमनीकहा॥  
 जगामास्तमिवादित्यः कृत्वा कर्म सुदुष्करम्।  
-यः स शक्र
-इवाक्षोभ्यो वर्षन्बाणन्सहस्त्रशः॥  
+यः स शक्र इवाक्षोभ्यो वर्षन्बाणन्सहस्त्रशः॥  
 जघान युधि योधानामर्बुदं दशभिर्दिनैः।  
-स
-शेते निहतो भूमौ वात-रुग्ण इव द्रुमः॥
-इत्यादि-संक्षेपोक्तिपर-पूर्व-ग्रन्थ-विरोधात्।  
-ननु संक्षेपेण श्रुतम् अपि
-मोहाद् विस्मृत्य धृतराष्ट्रेण प्रश्नः कृत इतिचेन्न।  
-प्रश्नस्य
-पूर्व-ग्रन्थानुरोधेनास्मदीयोक्त-रीत्या सभ्यगुपपत्तेः।
-पूर्वोक्त-विरुद्ध-प्रश्न-व्याख्यान-कर्तॄणाम् एव मोहाद् इति दिक्।  
-यत्त्वन्ये
-धर्म-क्षेत्र-पदं
-कुरु-क्षेत्र-पदादविमुक्त–क्षेत्र-प्रतिपत्तिर्माभूदित्य् एतद् अर्थम् इति।  
-तन् न।
-कुरु-क्षेत्राद् आगतं संजयं किमविमुक्त-क्षेत्रे समवेता इति संशयरहितंप्रति
-विशेषणानर्थक्यात्।  
-अन्येषाम् अपि लोक-प्रसिद्य्धा पूर्व-ग्रन्थेन च निर्णयस्य
-सत्त्वात्।
+स शेते निहतो भूमौ वात-रुग्ण इव द्रुमः॥ इत्यादि-संक्षेपोक्तिपर-पूर्व-ग्रन्थ-विरोधात्।  
+ननु संक्षेपेण श्रुतम् अपि मोहाद् विस्मृत्य धृतराष्ट्रेण प्रश्नः कृत इतिचेन्न।  
+प्रश्नस्य पूर्व-ग्रन्थानुरोधेनास्मदीयोक्त-रीत्या सभ्यगुपपत्तेः। पूर्वोक्त-विरुद्ध-प्रश्न-व्याख्यान-कर्तॄणाम् एव मोहाद् इति दिक्।  
+यत्त्वन्ये धर्म-क्षेत्र-पदं कुरु-क्षेत्र-पदादविमुक्त–क्षेत्र-प्रतिपत्तिर्माभूदित्य् एतद् अर्थम् इति।  
+तन् न। कुरु-क्षेत्राद् आगतं संजयं किमविमुक्त-क्षेत्रे समवेता इति संशयरहितंप्रति विशेषणानर्थक्यात्।  
+अन्येषाम् अपि लोक-प्रसिद्य्धा पूर्व-ग्रन्थेन च निर्णयस्य सत्त्वात्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥1.1॥ तत्रअशोच्यान्वशोचस्त्वम् इत्य्-आदिना
-शोक-मोहादि-सर्वासुर-पाप्मनिवृत्त्य्-उपायोपदेशेन  
-स्व-धर्मानुष्ठानात् पुरुषार्थः
-प्राप्यताम् इति भगवद्-उपदेशः सर्व-साधारणः।  
-भगवद्-अर्जुन-संवाद-रूपा चाख्यायिका
-विद्या-स्तुत्य्-अर्था जनकयाज्ञवल्क्य-संवादादिवदुपनिषत्सु।  
-कथं प्रसिद्ध-महानुभावोऽप्यर्जुनो
-राज्य–गुरु-पुत्र-मित्रादिष्वहमेषां ममैत
-इत्य्-एवं-प्रत्यय-निमित्त–स्नेह-निमित्ताभ्यां शोक-मोहाभ्याम् अभिभूत-विवेक-विज्ञानः
-स्वतएव क्षत्र-धर्मे युद्धे प्रवृत्तो ऽपि तस्माद् युद्धाद् उपर-राम।  
-पर-धर्मं च
-भिक्षाजीवनादि क्षत्रियं-प्रति प्रतिषिद्धं कर्तुं प्रववृते।  
-तथाच
-महत्य्-अनर्थे मग्नो ऽभूत् भगवद्-उपदेशाच्चेमां विद्यां लब्ध वा शोक-मोहावपनीय पुनः
-स्व-धर्मे प्रवृत्तः कृत-कृत्यो बभूवेति प्रशस्ततरेयं महाप्रयोजना विद्येति
-स्तूयते।  
+॥1.1॥ तत्रअशोच्यान्वशोचस्त्वम् इत्य्-आदिना शोक-मोहादि-सर्वासुर-पाप्मनिवृत्त्य्-उपायोपदेशेन  
+स्व-धर्मानुष्ठानात् पुरुषार्थः प्राप्यताम् इति भगवद्-उपदेशः सर्व-साधारणः।  
+भगवद्-अर्जुन-संवाद-रूपा चाख्यायिका विद्या-स्तुत्य्-अर्था जनकयाज्ञवल्क्य-संवादादिवदुपनिषत्सु।  
+कथं प्रसिद्ध-महानुभावोऽप्यर्जुनो राज्य–गुरु-पुत्र-मित्रादिष्वहमेषां ममैत इत्य्-एवं-प्रत्यय-निमित्त–स्नेह-निमित्ताभ्यां शोक-मोहाभ्याम् अभिभूत-विवेक-विज्ञानः स्वतएव क्षत्र-धर्मे युद्धे प्रवृत्तो ऽपि तस्माद् युद्धाद् उपर-राम।  
+पर-धर्मं च भिक्षाजीवनादि क्षत्रियं-प्रति प्रतिषिद्धं कर्तुं प्रववृते।  
+तथाच महत्य्-अनर्थे मग्नो ऽभूत् भगवद्-उपदेशाच्चेमां विद्यां लब्ध वा शोक-मोहावपनीय पुनः स्व-धर्मे प्रवृत्तः कृत-कृत्यो बभूवेति प्रशस्ततरेयं महाप्रयोजना विद्येति स्तूयते।  
 अर्जुनापदेशेन चोपदेशाधिकारी दर्शितः।  
-तथाच व्याख्यास्यते।
-स्व-धर्म-प्रवृत्तौ जातायाम् अपि तत्-प्रच्युति-हेतु-भूतौ शोक-मोहौ कथं भीष्मम् अहं
-संख्ये इत्य्-आदिनार्जुनेन दर्शितौ।  
-अर्जुनस्य युद्धाख्ये स्वधर्में विनापि
-विवेकं किं-निमित्ता प्रवृत्तिर् इति-दृष्ट्वा तु पाण्डवानीकम् इत्य्-आदिना
-पर-सैन्य-चेष्टितं तन्-निमित्तम् उक्तम्।  
-तद् उपोद्धातत्वेन धृतराष्ट्र-प्रश्नः
-संजयं प्रति धर्म-क्षेत्रे इत्य्-आदिना श्लोकेन।  
-तत्र धृतराष्ट्र उवाचेति
-वैशम्पायन-वाक्यं जनमेजयं प्रति।  
-पाण्डवानां जय-कारणं बहु-विधं पूर्वमाकर्ण्य
-स्व-पुत्र-राज्य-भ्रंशाद्भीतो धृतराष्ट्रः पप्रच्छ  
-स्व-पुत्र-जय-कारणमाशंसन्।
-पूर्वं युयुत्सवो योद्धुमिच्छवो ऽपि सन्तः कुरु-क्षेत्रे समवेताः संगताः
-मामका मदीया दुर्योधनादयः पाण्डवाश् च युधिष्ठिरादयः किमकुर्वत किं
-कृतवन्तः।  
-किं पुर्वोद्भूत-युयुत्सानुसारेण युद्धम् एव कृतवन्त उत
-केनचिन्निमित्तेन युयुत्सानिवृत्त्यान्यदेव किंचित्कृतवन्तः
-भीष्मार्जुनादि-वीर-पुरुष-निमित्तं दृष्ट-भयं युयुत्सानिवृत्ति-कारणं
-प्रसिद्धम् एव अदृष्ट-भयम् अपि दर्शयितुम् आह धर्म-क्षेत्र इति।  
-धर्मस्य
-पूर्वम् अविद्यमानस्योत्पत्तेर् विद्यमानस्य च वृद्धेर् निमित्तं सस्यस्येव
-क्षेत्रं यत् कुरुक्षेत्रं सर्व-श्रुति-स्मृति-प्रसिद्धम्।  
-बृहस्पतिर् उवाच
-याज्ञवल्क्यं यद् अनु कुरुक्षेत्रं देवानां देव-यजनं सर्वेषां भूतानां
-ब्रह्म-सदनम् इति जाबाल-श्रुतेःकुरु-क्षेत्रं वै देव-यजनम् इति शत-पथ-श्रुतेश् च।
-तस्मिन् गताः पाण्डवाः पूर्वम् एव धार्मिकाः यदि
-पक्ष-द्वय-हिंसानिमित्ताद-धर्माद् गीता निवर्तेरंस्ततः प्राप्त-राज्या एव
-मत्पुत्राः अथवा धर्म-क्षेत्र-माहात्म्येन पापानाम् अपि मत्पुत्राणां
-कदाचिच् चित्त-प्रसादः स्यात् तदा च ते ऽनुतप्ताः प्राक्कपटोपात्तं राज्यं
-पाण्डवेभ्यो यदि दद्युस् तर्हि विनापि युद्धं हता एवेति स्व-पुत्र-राज्य-लाभे
-पाण्डवराज्य-लाभे च दृढतरमुपायमपश्यतो महान् उद्वेग एव प्रश्न-बीजम्।  
-संजयेति च
-संबोधनं राग-द्वेषादि-दोषान् सम्यग्जितवान् असीति कृत्वा निर्व्याजम् एव कथनीयं
-त्वयेति सूचनार्थम्।  
-मामकाः किमकुर्वतेत्येतावतैव प्रश्न-निर्वाहे
-पाण्डवाश् चेति पृथङ्निर्दिशन्पाण्डवेषु मम-काराभाव-प्रदर्शनेन
-तद् द्रोहमभिव्यनक्ति।
+तथाच व्याख्यास्यते। स्व-धर्म-प्रवृत्तौ जातायाम् अपि तत्-प्रच्युति-हेतु-भूतौ शोक-मोहौ कथं भीष्मम् अहं संख्ये इत्य्-आदिनार्जुनेन दर्शितौ।  
+अर्जुनस्य युद्धाख्ये स्वधर्में विनापि विवेकं किं-निमित्ता प्रवृत्तिर् इति-दृष्ट्वा तु पाण्डवानीकम् इत्य्-आदिना पर-सैन्य-चेष्टितं तन्-निमित्तम् उक्तम्।  
+तद् उपोद्धातत्वेन धृतराष्ट्र-प्रश्नः संजयं प्रति धर्म-क्षेत्रे इत्य्-आदिना श्लोकेन।  
+तत्र धृतराष्ट्र उवाचेति वैशम्पायन-वाक्यं जनमेजयं प्रति।  
+पाण्डवानां जय-कारणं बहु-विधं पूर्वमाकर्ण्य स्व-पुत्र-राज्य-भ्रंशाद्भीतो धृतराष्ट्रः पप्रच्छ  
+स्व-पुत्र-जय-कारणमाशंसन्। पूर्वं युयुत्सवो योद्धुमिच्छवो ऽपि सन्तः कुरु-क्षेत्रे समवेताः संगताः मामका मदीया दुर्योधनादयः पाण्डवाश् च युधिष्ठिरादयः किमकुर्वत किं कृतवन्तः।  
+किं पुर्वोद्भूत-युयुत्सानुसारेण युद्धम् एव कृतवन्त उत केनचिन्निमित्तेन युयुत्सानिवृत्त्यान्यदेव किंचित्कृतवन्तः भीष्मार्जुनादि-वीर-पुरुष-निमित्तं दृष्ट-भयं युयुत्सानिवृत्ति-कारणं प्रसिद्धम् एव अदृष्ट-भयम् अपि दर्शयितुम् आह धर्म-क्षेत्र इति।  
+धर्मस्य पूर्वम् अविद्यमानस्योत्पत्तेर् विद्यमानस्य च वृद्धेर् निमित्तं सस्यस्येव क्षेत्रं यत् कुरुक्षेत्रं सर्व-श्रुति-स्मृति-प्रसिद्धम्।  
+बृहस्पतिर् उवाच याज्ञवल्क्यं यद् अनु कुरुक्षेत्रं देवानां देव-यजनं सर्वेषां भूतानां ब्रह्म-सदनम् इति जाबाल-श्रुतेःकुरु-क्षेत्रं वै देव-यजनम् इति शत-पथ-श्रुतेश् च। तस्मिन् गताः पाण्डवाः पूर्वम् एव धार्मिकाः यदि पक्ष-द्वय-हिंसानिमित्ताद-धर्माद् गीता निवर्तेरंस्ततः प्राप्त-राज्या एव मत्पुत्राः अथवा धर्म-क्षेत्र-माहात्म्येन पापानाम् अपि मत्पुत्राणां कदाचिच् चित्त-प्रसादः स्यात् तदा च ते ऽनुतप्ताः प्राक्कपटोपात्तं राज्यं पाण्डवेभ्यो यदि दद्युस् तर्हि विनापि युद्धं हता एवेति स्व-पुत्र-राज्य-लाभे पाण्डवराज्य-लाभे च दृढतरमुपायमपश्यतो महान् उद्वेग एव प्रश्न-बीजम्।  
+संजयेति च संबोधनं राग-द्वेषादि-दोषान् सम्यग्जितवान् असीति कृत्वा निर्व्याजम् एव कथनीयं त्वयेति सूचनार्थम्।  
+मामकाः किमकुर्वतेत्येतावतैव प्रश्न-निर्वाहे पाण्डवाश् चेति पृथङ्निर्दिशन्पाण्डवेषु मम-काराभाव-प्रदर्शनेन तद् द्रोहमभिव्यनक्ति।
 </details>
 
 <details><summary>रामरायः - १</summary>
@@ -1362,27 +1402,27 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 उपक्रमोपसंहारौ ( १ ) अभ्यासः ( २ ) अपूर्वता ( ३ ) फलम् (४) अर्थ-वादः ( ५ ) उपपत्तिः (६)  
 इत्य्-एवं षड् लिङ्गानि भवन्ति।  
 तत्र प्रकरण-प्रतिपाद्यस्यार्थस्य तदाद्य्-अन्वयोः प्रतिपादनमित्य्-एवं-स्वरूपम् उपक्रमोपसंहाराख्यमेकं लिङ्गम्।  
-सोऽयमुपक्रमोपसंहारो गीताशास्त्र एवं दृश्यते—'अशोच्यानन्वशोचस्त्वम्०' (२।११) 'तस्माद् एवं विदित्वैनं नानुशोचितुम् अर्हसि' (२।२५ ) 'एषा तेऽभिहिता सांख्ये बुद्धिः’(२।३९) इत्य्-एवं ज्ञानेन गीताशास्त्रम् उपक्रम्य,  
-उपसंहारोऽपि 'इति ते ज्ञानम् आख्यातम्' (८।६३) 'सर्व-धर्मान् परित्यज्य०’ (१८।६६) 'कच्चिद् अज्ञान-संमोहः प्रनष्टस् ते धनं-जय' (१८।७२) 'नष्टो मोहः स्थितिर् लब्धा... स्थितोऽस्मि गत-संदेहः०’(१८।७३) हेऽच्युत त्वत्-प्रसादान् मोहो  
+सोऽयमुपक्रमोपसंहारो गीताशास्त्र एवं दृश्यते—'अशोच्यानन्वशोचस्त्वम्॰' (२।११) 'तस्माद् एवं विदित्वैनं नानुशोचितुम् अर्हसि' (२।२५ ) 'एषा तेऽभिहिता सांख्ये बुद्धिः’(२।३९) इत्य्-एवं ज्ञानेन गीताशास्त्रम् उपक्रम्य,  
+उपसंहारोऽपि 'इति ते ज्ञानम् आख्यातम्' (८।६३) 'सर्व-धर्मान् परित्यज्य॰’ (१८।६६) 'कच्चिद् अज्ञान-संमोहः प्रनष्टस् ते धनं-जय' (१८।७२) 'नष्टो मोहः स्थितिर् लब्धा... स्थितोऽस्मि गत-संदेहः०’(१८।७३) हेऽच्युत त्वत्-प्रसादान् मोहो  
 नष्टोऽथ चाऽऽत्मस्वरूप-स्मृतिर्जाताऽतो गत-संदेहः-स्थितोऽस्मीत्येवं ज्ञानेनैव कृतोऽस्ति।  
 प्रकरण-प्रतिपाद्यस्य तन्-मध्ये पौनःपुन्येन प्रतिपादनम् अभ्यासः।  
 सोऽप्यत्रैवं दृश्यते—‘श्रद्धावान् लभते ज्ञानम्’(४।३९) 'यज् ज्ञात्वा न पुनर्मोहम् (४।३५) 'ज्ञानं तेऽहं सविज्ञानम्' (७।२) ‘ज्ञान-यज्ञेन’ (९।१५) ‘ददामि बुद्धि-योगम्' (१०।१०) 'मद्-अनुग्रहाय-परमं गुह्यम् अध्यात्म-संज्ञितम्' (११।  
 १) ‘परं भूयः प्रवक्ष्यामि ज्ञानानां ज्ञानम् उत्तमम्' (१४।१) ‘एतद्बुद्ध्वा बुद्धिमान् स्यात्' (१५।२०) ‘बुद्धियोगमुम् आश्रित्य' (१८।५७) इत्य्-एवम् उपक्रान्तस्याऽऽत्म-ज्ञानस्यैव वारं वारम् उल्लेखः कृतोऽस्ति।  
 प्रकरण-प्रतिपाद्यस्य प्रमाणान्तराविषयी-करणम् अपूर्वता।  
-साऽप्यत्रैवम्—'नाहं प्रकाशः सर्वस्व०’ (७।२५) 'कश्चिन्मां वेत्ति तत्त्वतः (७।३) ‘न तु मां शक्यसे द्रष्टुम्' (११।८) इत्य्-एवं तत्र तत्र परमात्म-स्वरूप-ज्ञानस्यापूर्वता व्यक्तीकृता।  
+साऽप्यत्रैवम्—'नाहं प्रकाशः सर्वस्व॰’ (७।२५) 'कश्चिन्मां वेत्ति तत्त्वतः (७।३) ‘न तु मां शक्यसे द्रष्टुम्' (११।८) इत्य्-एवं तत्र तत्र परमात्म-स्वरूप-ज्ञानस्यापूर्वता व्यक्तीकृता।  
 प्रकरण-प्रतिपाद्यस्य तत्र तत्र श्रूयमाणं प्रयोजनं कलम्।  
 तच्चाप्यत्रास्ति।  
-यथा—'बहवो ज्ञानतपसा० (४।१०) 'सर्वं ज्ञान-प्लवेनैव०' (४।३६) 'ज्ञानाग्निः सर्व-कर्माणि भस्मसासात् कुरुतेऽर्जुन' (४।३७) 'यो माम् अजमनादिं च वेत्ति लोक-महेश्वरम्।  
+यथा—'बहवो ज्ञानतपसा॰ (४।१०) 'सर्वं ज्ञान-प्लवेनैव॰' (४।३६) 'ज्ञानाग्निः सर्व-कर्माणि भस्मसासात् कुरुतेऽर्जुन' (४।३७) 'यो माम् अजमनादिं च वेत्ति लोक-महेश्वरम्।  
 असंमूढः स मर्त्येषु सर्व-पापैः प्रमुच्यते' (१०।३) 'ये विदुर्यान्ति ते परम्' (१३।१४ ) 'इदं ज्ञानम् उपाश्रित्य मम साधर्म्यम् आगताः।  
 सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च' (१४।२) इत्य्-एवं स्थले स्थलेऽज्ञान-निरासः  
 सर्व-कर्मदाहो दुरित-ध्वंसोऽग्रे मोक्षश्चेत्यात्म-ज्ञानस्य फलान्य् अभिहितानि।  
 प्रकरण-प्रतिपाद्यस्य तत्र तत्र प्रशंसनम् अर्थ-वादः।  
-स चात्र यथा 'दूरेण ह्यवरं कर्म०' (२।४९) 'श्रेयान् द्रव्यमयाद्यज्ञाज्ज्ञान-यज्ञः परंतप०' (४।३३) 'नहि ज्ञानेन सदृशं पवित्रम् इह विद्यते' (४।३८) 'ज्ञानी त्वात्मैव मेमतम्’(७।१८) इत्य्-एवं स्थले स्थले  
+स चात्र यथा 'दूरेण ह्यवरं कर्म॰' (२।४९) 'श्रेयान् द्रव्यमयाद्यज्ञाज्ज्ञान-यज्ञः परंतप॰' (४।३३) 'नहि ज्ञानेन सदृशं पवित्रम् इह विद्यते' (४।३८) 'ज्ञानी त्वात्मैव मेमतम्’(७।१८) इत्य्-एवं स्थले स्थले  
 साक्षान् निन्दाद् वारा च ज्ञानं प्रशंसितम्।  
 प्रकरण-प्रतिपाद्यार्थ-साधने तत्र तत्र श्रूयमाणा युक्तिर् उपपत्तिः।  
 साऽप्यत्रः गीताशास्त्र इत्थं दृश्यते—'यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः।  
 इन्द्रियाणीन्द्रियार्थे भ्यस् तस्य प्रज्ञा प्रतिष्ठिता' (२।५८ ) 'तद् विद्धि प्रणिपातेन परिप्रश्नेन सेवया' (४।३४ ) 'अथ चित्तं समाधातुं न शक्नोषि मयि स्थिरम्।  
-अभ्यास-योगेन ततो मामिच्छाऽऽप्तुं धनं-जय' (२।१९) 'बुद्ध्या विशुद्धया युक्तो०’ (१८।५१) इत्य् आरभ्य 'विमुच्य  
+अभ्यास-योगेन ततो मामिच्छाऽऽप्तुं धनं-जय' (२।१९) 'बुद्ध्या विशुद्धया युक्तो॰’ (१८।५१) इत्य् आरभ्य 'विमुच्य  
 निर्ममः शान्तो ब्रह्म-भूयाय कल्पते।  
 ततो मां तत्त्वतो ज्ञात्वा विशते तद् अनन्तरम् (१८/५५) इत्य्-एवम् आत्म-ज्ञान-निष्ठायां युक्तिः प्रदर्शिता।  
 एवं मीमांसा-पद्धत्या गीताशास्त्रार्थस्य पर्यालोचनायां क्रियमाणायां तात्पर्य-निर्णायकानि  
@@ -1407,7 +1447,7 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 अग्नेर् आपः।  
 अद्भ्यःपृथिवी।  
 पृथिव्या ओषधयः।  
-ओषधीभ्योऽन्नम् (तै० २।१) इति तैत्तिरीयोक्ताकाश-वाय्व्-आदि-क्रमेणोत्पद्यमानेऽस्मिञ्जगति व्यवहार-दशायां सर्वत्र सर्वैर्भेदोऽनुभूयते।  
+ओषधीभ्योऽन्नम् (तै॰ २।१) इति तैत्तिरीयोक्ताकाश-वाय्व्-आदि-क्रमेणोत्पद्यमानेऽस्मिञ्जगति व्यवहार-दशायां सर्वत्र सर्वैर्भेदोऽनुभूयते।  
 किंतु परमार्थतोऽयं भेद एव सत्य आहोस्विद् अभेद इति संशयः।
 
 ननु भेदः प्रत्यक्षतोऽनुभूयते चेत्कुतः संशयः।  
@@ -1432,8 +1472,8 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 अद्वैतं तु साक्षाच्छ्रुत्य्-अर्थ एवेति महान् विशेषः।
 
 किंच मोक्षावस्था-प्रतिपादिकायां 'यस्मिन् सर्वाणि भूतान्यात्मैवाभूद्विजानतः।  
-तत्र को मोहः कः शोक एकत्वमनुपश्यतः' ( ईशा ० ) इति श्रुताव् एकत्वमनुपश्यत इत्य् एकत्वानुभवः सिद्धवद् अनूदितः।  
-ननु ‘आत्मा वा अरे द्रष्टव्यः' (बृ० २।  
+तत्र को मोहः कः शोक एकत्वमनुपश्यतः' ( ईशा॰ ) इति श्रुताव् एकत्वमनुपश्यत इत्य् एकत्वानुभवः सिद्धवद् अनूदितः।  
+ननु ‘आत्मा वा अरे द्रष्टव्यः' (बृ॰ २।  
 ४।  
 ५) इति श्रुतौ भेदोऽपि सिद्धवद् गृहीत इति तुल्यमेवेति चेन्मैवम्।  
 वैषम्यात्।  
@@ -1504,7 +1544,7 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 द्वैत-निषेधे च श्रुतेर् अपि निषेधाद् अग्रे बोधकत्वाभाव एव भवति।  
 तथा चावस्था-भेदेन श्रुतीनाम् अविरोध एव भवति।
 
-यद् अपि च ‘उपसंहार-दर्शनान्नेति चेन्न क्षीरवद् धि’(ब्र० सू० २।१) इति ह्यसूत्रकारैग्रहणः-क्षीर-दृष्टान्त आम्नातः।  
+यद् अपि च ‘उपसंहार-दर्शनान्नेति चेन्न क्षीरवद् धि’(ब्र॰ सू॰ २।१) इति ह्यसूत्रकारैग्रहणः-क्षीर-दृष्टान्त आम्नातः।  
 तथा च परिणाम-वाद एव सूत्र-काराणाम् अभिमतः।  
 दधि हि क्षीरस्य परिणाम एव न विवर्त इति द्वैत-वादिभिर् उक्तं तद् अतीव तुच्छम्।  
 नैव दृष्टान्ते सर्वांशेन साम्यम् अपेक्ष्यते।  
@@ -1606,8 +1646,8 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 
 तथाऽपि तादृशेन भगवता सह मित्रस्येव म आह्वानावहासादिकोऽत्यन्तानुचितो व्यवहार आसीद् इति चिन्तयतश् च विषादः।  
 यच् च तद् भगवतो दिव्यं रूपम् अर्जुनस्य मनस्यानन्द-विस्मय-भयानां परमावधिमतिरेकम् अजनयत् तद् विषादस्याप्यतिरेकं परमावधिं जनयेद् एवेति युक्तम् उत्पश्यामः।  
-अत एव च 'सखेति मत्वा०’ १ (११।४१) 'यच्चावहासार्थम् असत्-कृतोऽसि० तत् क्षामये' ( ११।४२ ) इत्य्-एवं स्वापराधोक्ति-पूर्वकं क्षमा प्रार्थिता।  
-तथा ‘तस्मात्प्रणम्य० अर्हसि देव सोढुम्' ( ११।  
+अत एव च 'सखेति मत्वा॰’ १ (११।४१) 'यच्चावहासार्थम् असत्-कृतोऽसि॰ तत् क्षामये' ( ११।४२ ) इत्य्-एवं स्वापराधोक्ति-पूर्वकं क्षमा प्रार्थिता।  
+तथा ‘तस्मात्प्रणम्य॰ अर्हसि देव सोढुम्' ( ११।  
 ४४ ) इत्य्-एवं प्रकृत-श्लोकेऽपि प्रणाम-काय-प्रणिधान ( लोटांगण घालणे ) प्रभृति-स्वकीयाचरणोक्ति-पूर्वकं क्षमा प्रार्थितेति बोध्यम्।  
 अत्र च किं सोढुम् अर्हसीत्येवं सहन-क्रियायाः  
 कर्माकाङ्क्षायां 'तत् क्षामये' ( ११।  
@@ -1672,7 +1712,7 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 एतेन शान्तरसप्रधानेऽत्र वेदान्त-शास्त्रे प्रियः प्रियाया इति शृङ्गार-रसानुगुणो दृष्टान्तो नोचित इत्य् अपास्तम्।  
 अत्र शृङ्गार-रसस्य प्रतीतावपि तस्य दृष्टान्त-गतत्वेन  
 शान्तर–सव्यधिकरणत्वात्।  
-'आश्रयैक्ये विरुद्धो यः स कार्यो भिन्न-संश्रयः' (का० प्र० ७) इत्य्-उक्त-रीत्याऽत्र शृङ्गार-शान्तयोर् व्याश्रयत्वस्य स्पष्टत्वात्।  
+'आश्रयैक्ये विरुद्धो यः स कार्यो भिन्न-संश्रयः' (का॰ प्र॰ ७) इत्य्-उक्त-रीत्याऽत्र शृङ्गार-शान्तयोर् व्याश्रयत्वस्य स्पष्टत्वात्।  
 दृष्टान्त-गतो यः शृङ्गार-रसानुगुणो शस्तेन दृष्टान्त-दार्ष्टान्तिकयोः साम्यस्य विवक्षितत्वे हि स्यान्नाम तथादोषः।  
 प्रकृते तु तेनांशेन वैषम्यम् एव।  
 वैषम्यं च वस्तुगतं विद्यत इत्य् एव न तु वाक्यार्थानुबन्धि।  
@@ -1775,7 +1815,7 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 यच् च प्रियायेति चतुर्थ्य्-अन्त-पदच्छेदे संधेरार्षत्व-कल्पनं नेत्यानुगुण्यं प्रदर्शितं तत्रैकं संधित्सतोऽपरं प्रच्य्-अवत इति न्यायापातः।  
 संधेरार्षकत्व-कल्पनं दूरी-कुर्वतः षष्ठ्य्-अर्थे चतुर्थ्यां आर्षत्व-कल्पनं गले पततीति।  
 किंच संधेर् उपपत्तिः प्राक्-प्रदर्शिता।  
-षष्ठ्य्-अर्थे चतुर्थ्या उपपत्तिस् तु केवलं ‘व्यत्ययो बहुलम्' ( पा० सू० ३।  
+षष्ठ्य्-अर्थे चतुर्थ्या उपपत्तिस् तु केवलं ‘व्यत्ययो बहुलम्' ( पा॰ सू॰ ३।  
 १।  
 ८५ ) इत्य्-एवं बाहुलकं शरणीकरणीयम्।  
 किंच यः संधेर् उपपत्ति-प्रकारः स चतुर्थ्य्-अन्त-पदच्छेदेऽपि प्रिय इति पदे त्वयाऽप्यङ्गीकर्तव्य एव।  
@@ -1799,7 +1839,7 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 अत इयम् अवश्यं संग्राह्या।  
 अस्याः संग्रहे क्रियमाणे सत्य-न्यासां सर्वासां व्याख्यानां संग्रह-फलं लभेदित्याशास्य समर्पयत्यमुं लेखं श्रीसच्चिद् आनन्दाख्यस्य संस्थाधीशितुश्चरणकमलयोः—
 
-पुण्य-पत्तने कार्ति० शु० चतुर्थ्यां शुक्र-वासरे शके १८६०।
+पुण्य-पत्तने कार्ति॰ शु॰ चतुर्थ्यां शुक्र-वासरे शके १८६०।
 
 आनन्दाश्रमस्थप्रधानग्रन्थावलीसंस्क  
 रणाधिकृतो **मारुलकरोपाह्वः शंकरशास्त्री—भारद्वाजः।**
@@ -2438,7 +2478,7 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 तथाऽर्जुनेऽधिकार-संपत्तिः संपिपादयिषिता भगवतो मनसि।  
 एतच् च।
 
-‘उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस् तत्त्व-दर्शिनः' ( भ०गी० ४।३४ )
+‘उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस् तत्त्व-दर्शिनः' ( भ॰गी॰ ४।३४ )
 
 इत्य् उक्त्या स्पष्टं भवति।  
 तथा चाव्यभिचारेण मोक्ष-पथ-पर्यवसायिनी  
@@ -2522,7 +2562,7 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 > ‘यदि माम-प्रतीकारमशस्त्रं शस्त्र-पाणयः।  
 > धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत्। १। ४६।  
 > एवम् उक्त्वाऽर्जुनः संख्ये रथोपस्थ उपाविशत्।  
-> विसृज्य सशरं चापं शोक-संविग्न-मानसः॥ ( गी० १।४७ )
+> विसृज्य सशरं चापं शोक-संविग्न-मानसः॥ ( गी॰ १।४७ )
 
 इत्य् एव सांसारिकाद्य्-उद्ध-कर्मणः सकाशान्निवृत्तस्यार्जुनस्य  
 तत्र युद्धे प्रवृत्तिः संपादितेति विरुद्धम्" इत्य् अपास्तम्।  
@@ -2537,7 +2577,7 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 न तु सा तथाविधा केनचित् क्रियते कर्तुं शक्यते वा।  
 तद् उक्तं भगवतैव—
 
-‘न कर्मणामनारम्भान् नैष्कर्म्यं पुरुषोऽश्नुते' ( गी० ३।  
+‘न कर्मणामनारम्भान् नैष्कर्म्यं पुरुषोऽश्नुते' ( गी॰ ३।  
 ४ ) इति।
 
 नैष्कर्म्यं च निरपेक्षा निवृत्तिर् एव।  
@@ -2547,7 +2587,7 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 सापेक्षा कर्म-निवृत्तिस् तु द्वार-पिधानेऽर्गला-स्थानीयेति साऽत्यन्त्यं गर्हणीया प्रथमतस् त्याज्या भवति।  
 सैव चार्जुनस्योदितेति महत्-कष्टं मन्यमानो भगवान् 'कथम् इय-मत्रोदिता' इत्य् आश्चर्य-चकित-चेताश् च
 
-‘क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्य् उपपद्यते' ( गी० २।३ )
+‘क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्य् उपपद्यते' ( गी॰ २।३ )
 
 इत्य्-एवं वाक्-पारुष्य-पूर्वकं तदनुपपत्तिं प्रदर्शितवान्।  
 यद्यपि वैराग्यं निःश्रेय-समार्गानुकूलं न तु कर्मणि प्रवृत्तिस्  
@@ -2646,7 +2686,7 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 यस्य ह्यर्थस्य प्राक्तन-संदर्भ-सहायेनैव वक्ष्यमाणकार्योपयोगस् तत्र पूर्व-संदर्भ-प्रदर्शनम् आवश्यकम्।  
 प्रकृते हि वेदान्तशास्त्रीय-सिद्धान्त-जातं यावता भागेन ग्रथितं तावान्भागो गीताशब्देन व्यवहर्तव्य इति निर्विवादम् एव।  
 तत्र प्रथमतो नित्यानित्यवस्तु-विवेको न त्वेवाहं० ( २।  
-१२ ) मात्रास्पर्शा० ( २।  
+१२ ) मात्रास्पर्शा॰ ( २।  
 १४ ) इत्य्-अत्र ग्रथितः।  
 स च पूर्व-प्रसङ्ग-विशेषेणावश्य-वक्तव्यतया समुपस्थित इति नान्तरीयकतयोक्तः।  
 तम् अन्तरेणार्जुन-शोक-निवारणस्याशक्यत्वात्।  
@@ -2708,7 +2748,7 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 निष्कण्टकं मे राज्यं स्यात्' इत्य् एवं युद्ध-विषयेऽतीव त्वरितं मनोऽभूत्।  
 अस्यां चावस्थितौ तदानीं दुर्योधनेनाप्रेरितस्यापि भीष्माचार्यस्य ‘युद्धं प्रारभ्यते' इत्य् एवं स्वयम् अकथयतश् च सहसैव युद्धारम्भ-सूचकं सिंहनादमाकर्ण्य  
 कथं हर्षो दुर्योधनस्य न स्यात्।  
-किंच पश्यैतां पाण्डुपुत्राणाम् आचार्यºइत्य्-एवं द्रोणाचार्यं-प्रति वक्तुं प्रवृत्तस्य दुर्योधनस्य 'भीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि' इत्य् एतत् पर्यन्तं भाषणम् अत्र निर्दिश्यते।  
+किंच पश्यैतां पाण्डुपुत्राणाम् आचार्य॰ इत्य्-एवं द्रोणाचार्यं-प्रति वक्तुं प्रवृत्तस्य दुर्योधनस्य 'भीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि' इत्य् एतत् पर्यन्तं भाषणम् अत्र निर्दिश्यते।  
 तावतैव च तद् भाषणम् अवसितम् अथवाऽग्रे किंचिद् वक्तव्यं  
 तन्-मनसि स्याद् इति न निर्णेतुं शक्यते।  
 यतो न तत्र 'एवम् उक्त्वा विरराम' इति 'ततः' इति वा वागवसान-बोधकं किंचिन्निर्दिष्टं दृश्यते।  
@@ -2733,6 +2773,56 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 यत्र च पाण्डवा मदीयाश् च युद्ध-निमित्तेन संगताः, तैश्च तत्रैतावत्-काल-पर्यन्तं  
 परस्-परम् उद्दिश्य किं कृतं तत् सत्वरं मां कथयेति॥१॥
 </details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+त्रुदराष्ट्र उवास-  
+तर्मक्षेत्रे कुरुक्षेत्रे समवेदा युयुत्सव: ।  
+मामगा: पाण्डवाच्चैव किमगुर्वद सञ्जय ॥ १ ॥
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+उपोद्घातःस भगवान् सृष्ट्वेदं जगत् तस्य स्थितिं चिकीर्षुर्मरीच्यादीन् प्रजापतीन् अग्रे सृष्ट्वा तान् प्रवृत्तिलक्षणं वेदोक्तं धर्मं ग्राहयामास । ततोऽन्यांश्च सनकसनन्दनादीन् उत्पाद्य तान् निवृत्तिलक्षणं ज्ञानवैराग्यगम्यं शमदमादिरूपं वेदोक्तं धर्मं ग्राहयामास । “द्विविधो हि वेदोक्तो धर्मः, प्रवृत्तिलक्षणो
+
+ततः पुनर्दीर्घेण कालेन कलौ बुद्धिमालिन्यात् पण्डितम्मन्यैर्दुगृहीतं स्वगीतार्थमवलोक्य स एवादिकर्ता भगवान् नारायणाख्यः कृष्णः स्वाऽभिन्नभगवच्छङ्करस्यांशतः श्रीशङ्कराचार्यो भूत्वा स्वाऽभीष्टसिद्धान्तार्थप्रतिपादकं शाङ्करभाष्यं गीताशास्त्रे रचयामास। पुनश्च दीर्घेण कालेन कलिकालप्रभावादिदमपि शाङ्करभाष्यं दुर्विज्ञेयं संजातम्। अत एव भगवता प्रेरितोऽहं वंशीधरेण वंशीधराख्यः शाङ्करभाष्यानुसारिणीं गीताशास्त्रे गीतावंशीं तनोमि यथाऽद्यत्वे दुर्गमस्तद्भाप्यार्थः सुकुमारमतिभिरपि सुगृहीतः स्यादिति। तस्याऽस्य गीताशास्त्रस्य संक्षेपतः प्रयोजनं सहेतुकस्य संसारबन्धस्य अत्यन्तोपरमलक्षणं निःश्रेयसम्। तच्च सर्वकर्मसंन्यासपूर्वकाद् आत्मज्ञाननिष्ठारूपाद् निवृत्तिलक्षणाद् धर्माद् भवति। सोऽयं गीतार्थधर्मः। तदुक्तं--ऽसर्वधर्मान् परित्यज्य मामेकं शरणं व्रजऽ (१८।६६) इति। अभ्युदयार्थोऽपि यः प्रवृत्तिलक्षणो धर्मो वर्णान् आश्रमांश्च उद्दिश्य विहितः स देवादिस्यानप्राप्तिहेतुरपि सन् ईश्वरार्पणबुद्ध्याऽनुष्ठीयमानः सत्त्वशुद्धये भवति फलाऽभिसन्धिवर्जितः। शुद्धसत्त्वस्य च ज्ञाननिष्ठायोग्यताप्राप्तिद्वारेण ज्ञानोत्पत्तिहेतुत्वेन च निःश्रेयसहेतुत्वमपि प्रतिपद्यते। तथा च इममेवार्थम् अभिसंधाय वक्ष्यति ऽब्रह्मण्याधायकर्माणिऽ (५।१०) ऽयोगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वात्मशुद्धयेऽ (५।११) इति।
+
+इमं द्विप्रकारं धर्मं निःश्रेयसप्रयोजनं परमार्थतत्त्वं च वासुदेवाख्यं परब्रह्म अभिधेयभूतं विशेषतोऽभिव्यञ्जयद् विशिष्टसंबन्धाऽभिधेयवद् गीताशास्त्रःमिदम्। यतोऽस्यार्थे विज्ञाते समस्तपुरुषार्थसिद्धिइरतस्तद्विवरणे यत्नः क्रियते मया। अवतरणम्--तत्र भगवद्वेदव्यासविरचिते महाभारतग्रन्थे भीष्मपर्वणि त्रयोदशाध्यायाद् चतुर्विंशमध्यायं यावच्छ्रीमद्भगवद्गीतापूर्वाङ्गान्तरगर्वभूतं विद्यते। तत्र पञ्चविंशादध्यायादारभ्य द्विचत्वारिंशम्-अध्यायं यावच्छ्रीमद्भगवद्गीताशास्त्रं विराजते। तत्र त्रयोदशे संजयेन धृतराष्ट्राय भीष्मस्य मृत्योनिवेदनं--ऽसंजयोऽहं महाराज, नमस्ते भरतर्षभ। हतो भीष्मः शान्तनवो भरतानां पितामहः ॥ऽ (१३।३)-इत्यादिना। चतुर्दशे विलपतो धृतराष्ट्रस्य भीष्मवधविस्तृतवृत्तान्तजिज्ञासया प्रश्नः संजयं प्रति। पञ्चदशातु त्रयोविंशं यावत् संजयेन युद्धारम्भस्य भूमिकानां वर्णनम्। चतुर्विंशे सैनिकानां हर्षोत्साहविषये धृतराष्ट्रस्य प्रश्ने संजयेन तदुत्तरस्य कथनम्। पञ्चविंशे पुनर्धृतराष्ट्रस्य प्रश्ने--ऽधर्मक्षेत्रे कुरुक्षेत्रेऽ इत्यादिना एकेन श्लोकेन ततः प्रभृति संजयेन अष्टादशभिरध्यायै र्द्विचत्वारिंशमध्यायं यावत्, सम्पूर्णस्य भगवद्गीताशास्त्रस्य निवेदनम्। तत्र ऽधृतराष्ट्र उवाचऽ ऽसंजय उवाचऽ इति वचनं परीक्षित्पुत्रं जनमेजयं प्रति भारतकथानिवेदनाय प्रवृत्तस्य वैशम्पायनस्य मुनेरस्ति। ततश्च सम्प्रति वैशम्पायनमुनिर्जनमेजयं राजानं प्रति गीताशास्त्रस्थ श्रीकृष्णार्जुनसंवादस्य प्रस्तावनाय कथामारभते-
+
+व्याख्या—संजय, हे सञ्जय, धर्मक्षेत्रे धर्मस्य प्रवृत्तिनिवृत्तिलक्षणस्य यथोक्तस्य क्षेत्रम् सस्यस्येव उत्पत्तिवृद्धयोः स्थानम् तस्मिन् । कुरुक्षेत्रे पाण्डवधार्तराष्ट्राणाम् आदिपुरुषः कुरुनामा बभूव । तस्य तपःस्थानविशेषः कुरुक्षेत्रं नाम, तस्मिन् । अस्य धर्मक्षेत्रत्वं महाभारते शल्यपर्वणि त्रिपञ्चाशत्तमेऽध्याये स्पष्टम् । धर्मक्षेत्रे इति विशेषणेन तत्र करिष्यमाणो धर्मविचारः सूचितः । समवेता एकत्रभूताः । युयुत्सवो योद्धुम्, इच्छवः । मामकाः मम धृतराष्ट्रस्य इमे । पाण्डवाः पाण्डोरिमे । उभयत्र ‘तस्येदम्’ (पा० सू०) इत्यण् । चेति समुच्चयार्थः । एवेति पादपूरणार्थः । किम् अकुर्वत कृतवन्तः ? अस्य युद्धारम्भाद् अव्यवहिते पूर्वकाले इति शेषः सामर्थ्याद् गम्यते । तथा हि एतत्प्रश्नस्य उत्तरे संजयेन गीताशास्त्रस्य अष्टादशभिरध्यायैस्ततः परेण एकेन त्रिचत्वारिंशेन अध्यायेन सहितैः कृते सति महाभारते भीष्मपर्वणि चतुश्चत्वारिंशेऽध्याये धृतराष्ट्रः पुनयुद्धारम्भविषये प्रश्नं करिष्यति ऽधृतराष्ट्र उवाच—एवं व्यूढेष्वनीकेषु मामकेष्वितरेषु च । के पूर्वं प्राहरंस्तत्र कुरवः पाण्डवा नु किम् ॥ऽ (४४।१) इत्येवम् । ततश्च तदा सञ्जयः कौरवपाण्डवयोः प्रथमदिनस्य युद्धारम्भं वर्णयिष्यतीति । तस्माद् युद्धारम्भाऽव्यवहितपूर्वकालवृत्तिघटनाया एव विषयेऽयं प्रश्नः संगच्छते । अवतरणम्—एवं प्रश्ने स̍ंजयः ऽकिमुत्तरं कृतवान् धृतराष्ट्रं प्रति इत्यपेक्षायाम् जनमेजयमाह वैशम्पायनः (मूलम्) संजय उवाच--इत्यादि ।
+
+प्रसिद्ध्या बीजपतेरेव पिण्डादिप्राप्तिर्न क्षेत्रपतेरिति लुप्तपिण्डोदकक्रियत्वादवश्यं पितॄणां पातो भवति । क्षेत्रजपुत्रस्मृतिस्तु इहलोके वंशस्थापनमात्रपरा । नतु तेन क्षेत्रपतेः कश्चिदामुष्मिक उपकारोऽस्ति श्रुतिविरोधात् ।" इत्युक्तम् । अत्र वैदिकी प्रसिद्धिरपि पूर्वोक्ता दर्शिता नीलकण्ठेन- "सा हि ऽन शेषो अग्ने अन्यजातमस्तिऽ इति श्रुतिः । अन्यस्माज्जातं शेषोऽपत्यं नास्तीति तदर्थः ऽअन्योदर्यो मनसा पि न मन्तव्यो ममायं पुत्रः ऽइति यास्कवचनाच्चऽ ये यजामहेऽ इतिशास्त्रात् ये वयं स्मस्तेवयं यजामहेइत्यर्थकाद्दृश्यमानस्य पित्रादेः संशयग्रस्तत्वाद् अयं मम पितै वेति निश्चयस्य दुःसाध्यत्वात् । मन्त्रश्च ऽयोऽहमस्मि स सन्यजेऽ । ब्राह्मणे अर्थवादश्च ऽन चैतद् विद्मो ब्राह्मणाः स्मो वयम् अब्राह्मणावाऽ । इति ॥ऽ इति॥ ४०-४२॥ अवतरणम् अधुना कुलक्षयकृतदोषानुपसंहरति - दोषैरिति । व्याख्या-जनार्दन, हे दुर्जनविनाशन, कुलघ्नानां स्वकुलघातकानाम् वर्णसंकरकारकैः वर्णयोः संकरः कारकः प्रयोजको येषां तैः वर्णयोः संकरस्य कारकैश्चेति तन्त्रेण समासद्वयम् । वर्णसंकरप्रयोज्यैः वर्णसंकरप्रयोजकैश्चेत्यर्थः । एतैः पूर्वोक्तैः सनातनकुलधर्मप्रणाशाऽधर्माऽभिभव-स्त्रीव्यभिचार-पिण्डोदकक्रियालोप-पितृनरकपात-स्वनरकपातात्मकैः, दोषैः, जातिधर्माः स्वकुलघ्नानामेव अवशिष्टानां क्षत्रियत्वादिक्रियातिनिबन्धना वर्णधर्माः शाश्वताः परम्पराप्राप्ता नित्याः कुलधर्माश्च वंशधर्माश्च चकाराद् आश्रमधर्माश्च उत्साद्यन्ते विनाश्यन्ते । कुलघ्नानामित्यस्य दोषैरित्यत्र जातिधर्मा इत्यादी च संबन्धः । उत्सन्नकुलधर्माणां उत्सन्ना विनष्टाः कुलधर्मा उपलक्षणतया जात्याश्रमकुलधर्मा येषां तेषाम् । मनुष्याणाम् मनोर्र्जातिमन्तो मनुष्यास्तेषाम् ऽमनोर्जातावञ्च्यतौषुकू चऽ (पा. सू.) इतियत्षुकौ । नरके रौरवादौ, नियतं निश्चितं,
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तत्र तावद्भगवान्बादरायणः श्रीकृष्णार्जुनसंवादरूपं गीताशास्त्रमवतारयितुकामस्तत्प्रस्तावनार्थत्वेन कुरुपाण्डवयुद्धसंनाहं निरूप्यतुमुपोद्घातत्वेन प्रथमतः संजयं प्रति धृतराष्ट्रप्रश्नमुपक्षिपति—
+
+हे संजय, मामकाः पाण्डवाश्च किमकुर्वतेति प्रथममन्वयः । व्यासप्रसादलब्धदिव्यचक्षुषा सम्यग्जयति उत्कर्षेण वर्तत इति संजयः । तादृशस्य तव न किंचिदविदितमस्ति; अतो मत्पुत्रेषु पाण्डवेषु च यद्यद्वृत्तम्, तत्सर्वं वक्तुमर्हस्त्वमिति हेतुगर्भमिदं संबोधनम् । मामकाः पाण्डवाश्चेति स्वकीयेभ्यः पाण्डवानां पृथङ्निर्देशेन तेषु ममकाराभावोक्तेर्दुर्योधनादीनां जयः पाण्डवानां पराजयश्च स्वाभिमतोऽर्थः प्रदर्शितः । तदेवोपपादयति— धर्मक्षेत्र इति । धर्मस्य क्षेत्रं जन्मस्थानं यत्कुरुक्षेत्रं तस्मिन्युयुत्सव एव सन्तः समवेता इत्युत्तरार्धगतैवकारेण सहान्वयः । अत्र धर्मक्षेत्र इत्यनेन— विपदानलाक्षागृहदहनकपटराज्यग्रहणाद्यधर्ममार्गेण स्वपुत्रैर्बहुशः क्लेशिता अपि पाण्डवाः स्वयमिदानीं दुर्योधनादिषु तथाविधमधर्म्यं कर्म किंचिन्न करिष्यन्ति, धर्मक्षेत्रे तादृशाधर्ममार्गस्यासंभावितत्वादिति सूचितम् । तेन च स्वपुत्राणां प्राक्तनदौष्ट्यप्रयुक्ततथाविधवाधकाभावः प्रदर्शितः । कुरुक्षेत्र इत्यनेन तु— लोके सर्वोऽपि स्वक्षेत्रे प्रवलः; इदं तु कुरुक्षेत्रं न तु पाण्डवक्षेत्रम्; अतोऽत्र कुरूणामेव प्राबल्यमिति माधकमुक्तम् । ममवेता इत्यनेन च समुदायापरपर्यायं समवायं प्राप्ता इत्यर्थकेन समाक्षौहिणीसमुदायरूपात्पाण्डवबलादेकादशाक्षौहिणीसमुदायस्याधिक्येन ततोऽपि स्वपुत्राणां जय इति सूचितम् । युयुत्सव इत्यनेन-महाभिमानी दुर्योधनः पाण्डवबलक्षत्रधर्मानुचितभिक्षाचर्यादिहीनवृत्तिं न सहते, किं तु समये युद्धमेव चिकीर्षति; अतो युयुत्साय्यपुनत्कारम् नमाधनमपि स्वपुत्रासाधारणमिति सूचितम् ।
+
+दुर्योधन इत्यादि यः । ...ध्यश्चेत्यनुक्त्वा मामकाः पाण्डवाश्चेत्युक्त्येदं सूचितम्— मर्दाय ... यं मन्तु एवार्हन्ति, न तु मदनुजमत्पुत्रा वा; ततः पञ्चद्वयार्थ पाण्ड... कथं युयुत्सति तेष्वन्याय इति। एवमस्य श्लोकस्य लोकद्दष्ट्या प्रतीयमानः प्रकृतकथोपोद्घातो धृतराष्ट्रप्रश्नरूपोऽर्थः कथितः । अथान्यस्तात्त्विकार्थोऽस्ति । यथा हि रामायणप्रवृत्त्युपोद्घातभूतस्य ऽमा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः समाःऽ। यत्क्रौञ्चमिथुनादेकमवधीः काममोहितम्ऽ इति श्लोकस्याग्रिमकथोपोद्घातभूताद्राहर्मीकिकृतव्याधशापरूपात्प्रकृतार्थादन्यो रावणसंहारकरघुनाथमहिमवर्णनरूपस्तात्त्विकोऽर्थः । तथा धृतराष्ट्रप्रश्नरूपात्प्रकृतार्थादन्यो भगवद्गीतामहिमवर्णनरूपस्तात्त्विकार्थो युज्यते । तमेनं दर्शयामः— मामकाः पाण्डवाश्च किमकुर्वतेति पूर्ववदेव प्रथममन्वयः । किमित्येतत्कुत्सायामाश्चर्ये च वर्तते, उभयत्रापि लोके प्रयोगात् । तत्र कौरवपक्षे मामकाः किमकुर्वतेति कुत्सितमकुर्वन्नित्यर्थः । पाण्डवपक्षे त्वाश्चर्यमकुर्वन्नित्यर्थः । तत्र कौरवपक्षे तावदुच्यते—धर्मक्षेत्र इति । धर्मावतारत्वाद्युधिष्ठिरो धर्मः, तदुपलक्षिताः पाण्डवाः; तेषां क्षेत्रं शरीरं कृष्णः, ऽमम प्राणा हि पाण्डवाःऽ इति भगवत्प्राणत्वेनोक्तानां पाण्डवानां भगवदन्तर्वर्तित्वावध्यंभावेन भगवतः पाण्डवशरीरत्वाविष्करणात्। तदेव श्रीकृष्णाख्यं धर्मक्षेत्रं कुरुक्षेत्रम्, देवयजनस्थानत्वात्। ऽयज्ञेन यज्ञमयजन्त देवाःऽ इति भगवान्देवयजनस्थानत्वेन श्रुतः।
+
+तथा कुरुक्षेत्रमपि, ऽयदनु कुरुक्षेत्रं देवानां देवयजनम्ऽ इति जाबालश्रुतेः, ऽकुरुक्षेत्रं वै देवयजनम्ऽ इति शानयथश्रुतेश्च। तस्मिन्कुरुक्षेत्रे युयुत्सव एव सन्तः समवेता मामका इति सम्बन्धः। कृष्णशरीरान्तर्गततदीयप्राणभूताः पाण्डवास्तच्छरीरभूतं कृष्णमपहाय योद्धमशक्या इति पाण्डवैः सह युयुत्सवः कौरवाः कृष्णेनैव युयुत्सवः संपन्नाः। ते च तथाभूताः सन्तस्तत्रैव श्रीकृष्णाख्ये कुरुक्षेत्रे समवेता अपृथग्भावेन संवद्धा निर्हीनाः। ऽअमी च त्वां धृतराष्ट्रस्य पुत्राःऽ इति प्रस्तुत्य ऽयथा प्रदीप्तं ज्वलनं पतंगा विशन्ति नाशाय समृद्धवेगाः। तथैव नाशाय विशन्तिऽ इत्यादिविश्वरूपाध्यायोक्तरीत्या भगवति प्रविष्टा इति यावत्। एतादृशा मामकाः कुत्सितमेवाकुर्वन्तीत्यर्थः। मामका इत्यनेन ममान्धस्य पुत्रा दुर्योधनादयोऽप्यन्धा एव; ततस्तेषामात्मनाशमविज्ञाय ज्वलनपतंगन्यायेन भगवति विलयो युक्त इति व्यज्यते। अत्र कौरवाणां भगवति विलयप्रदर्शनेन ऽमयैवैते निहता: पूर्वम्ऽ इति श्लोकार्थो दर्शितः। तेन च बहुमेनावलाब्याः कथं नष्टा इति शङ्का निरस्ता, भगवद्वलस्य सर्ववलापवादित्वात्। कः पुनः पाण्डवैः सह युयुत्सतः कुरूनिहन्तुं भगवतः सम्बन्ध इति शङ्कानिरासाय भगवतः पाण्डवानां च शरीरशरीरिभावं दर्शयितुं धर्मक्षेत्रे इत्युक्तम्। तस्यैव कुरुक्षेत्रत्वनिरूपणेन कुरुक्षेत्रे कुरवो बलिष्ठा इत्याशा निरस्ता, भगवत एव कुरुक्षेत्रत्वे तस्यापि प्रतिकूलत्वात्। युयुत्सापुरुषकारस्तु दुर्योधने व्यभिचरित इति ऽदृष्ट्वा तु पाण्डवानीकम्ऽ इत्यग्रिमश्लोक एव स्फुटीभविष्यति। मामका एव राज्यार्हा इति महदान्ध्यम्।
+
+जात्यन्धतया राजपदानर्हमपि ज्येष्ठतानुरोधेन राजपदे निधाय सर्वमपि राज्यनिर्वाहं कृतवतः पाण्डोः पुत्रेषु पाण्डुमर्यादयैव पालयितव्येषु, यदा स्वयं नेभ्यो विभज्य राज्यं दत्त्वा कपटेनापहृत्य पुनस्तैस्तद्याचितः पञ्चग्राममात्रमपि ततः सूच्यग्रभूमिमपि युद्धं विना न दातुमिष्येत, तदा को नाम पाण्डवेष्वन्यायो यत्र तैर्योद्धव्यमिति स्पष्टम्। एवं च प्रकृतार्थव्याख्यानसमये यद्धृतराष्ट्रेण स्वपुत्रोत्कर्षकारणमुक्तं तत्सर्वं निरस्तमिति ध्येयम्। सोऽयं कौरवपक्षेऽर्थः। अथ पाण्डवपक्षे— तत्र धर्मक्षेत्रे कुरुक्षेत्रे इति पूर्ववदेव व्याख्येयम्। ताद‌ऋशे श्रीकृष्णे समवेताः मन्तो युयुत्सव इति यथाश्रुत एवान्वयः। समवेताः समवायसंबन्धं प्राप्ता इत्यर्थः। अयुतसिद्धयोः संबन्धः समवायः। अयुतसिद्धिश्च द्वयोरेकस्यापराश्रयनियमः। पाण्डवाश्च भगवत्प्राणभूताः स्वशरीरभूतं भगवन्तमाश्रित्यैवावतिष्ठन्त इति समवेतपदम्वारस्यम्। एवंभूता युयुत्सव एत्र च मन्तः पाण्डवाः किमाश्चर्यमकुर्वतेति योजना। युयुत्सया प्रवृत्तानां हि सार्वभौमपदलाभो युज्यते, न तु सार्वभौमादिब्रह्मानन्दान्ता यदीयपरमानन्दसागरर्शीकरास्ताद‌ऋशज्ञानलाभस्तेषामस्ति। अत्र पुनर्जुनो युयुत्सयैव प्रवृत्तः स्वजनं कथं हनिष्यामीति मोहेन श्रीकृष्णमुपसद्य तदुपदिष्टगीतामृत झननिरञ्जनः परं तत्त्वमधिगत्य सद्य एव युद्धमोहेन संसारमोहमपि विधूतवानित्यतः काचान्त्रेगिणो दिव्यमणिलाभ इव युयुत्सोरर्जुनस्य तत्त्वज्ञानलाभोऽत्यन्तविचित्र इति भावः। पाण्डवा इत्यनेन- परिशुद्धस्वभावो ह्यर्थः पाण्डुः;
+
+तस्य पुत्रा अपि तथैवेति तेषां भगवन्निष्ठा तत्प्रसादसमासादितैहिकामुष्मिकश्रेयःसंपत्तिश्च युज्यत इति व्यज्यते। संजयेति च संबोधयन्नस्मिन्नर्थे ऽतत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः।ऽ तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्ममऽ इति वदन्भवानेव साक्षीति दर्शयति। एवं च युद्धमोहापनयनकामनयार्जुन इव अन्योऽपि यः कश्चिच्चेन केनापि कामेन भगवन्तमवष्टभ्य तदुपदिष्टगीतापरिनिष्ठितः कृतकृत्यो भवतीति सर्वैरपि श्रेयोर्थिभिर्गीताः शरणीकरणीया इति सोऽयमर्थो धृतराष्ट्रेणाविवक्षितोऽपि ऽमा निषाद—ऽ इतिवद्भगवत्या सत्यसरस्वत्या स्वयं मूपनीयमानः पण्डितानां हृदयंगम इत्यास्तामतिविस्तरः । इत्थं निजतनयविजयदुराशाविष्टेन धृतराष्ट्रेण मामकाः पाण्डवाश्च किमकुर्वतेति पृष्टस्तदुराशानिरासाय प्रथमकौरवयुत्तान्तं तावत्संजय उवाच ऽदृष्ट्वाऽ इत्यादिना ऽततः श्वेतैर्हयैःऽ इत्यतः प्राक्तनेन ग्रन्थेन—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+श्रीगणेशाय नमः । श्रीह्मालसारमणो जयति । हे संजय ! सं कोपं जयंतीति संजयः तत्संबुद्धौ । सः कोपे चारणे ख्यात इत्येकाक्षरः । मामकाः मम इमे मामकाः दुर्योधनादयः च पांडवाः पंडोः अपत्यानि पुमांसः पांडवाः धर्मक्षेत्रे धर्मरूपं च तत् क्षेत्रं भूमिः धर्मक्षेत्रं तस्मिन् कुरुक्षेत्रे कुरोः कुरुराज्ञः क्षेत्रं तस्मिन् समवेताः संतः मिलिताः संतः किं अकुर्वत किं कृतवंतः । कथंभूताः मामकाः पांडवाश्च । युयुत्सवः योद्धुं इच्छंति ते युयुत्सवः ।  
+हे आचार्य हे द्रोणाचार्य ! त्वं पांडुपुत्राणां पांडोः पुत्राः पांडुपुत्राः तेषां पांडवानां एतां पुरोवर्तिनीं चमूं सेनां पश्य अवलोकय । कथंभूतां चमूम् । महतीं विस्तृताम् । पुनः कथंभूतां चमूम्। द्रुपदपुत्रेण द्रुपदस्य पुत्रः सुतः तेन धृष्टद्युम्नेन व्यूढां व्यूहरचनया अधिष्ठिताम् । कथंभूतेन द्रुपदपुत्रेण तव शिष्येण । पुनः कथंभूतेन । धीमता धीर्विद्यते यस्य सः धीमान् तेन धीमता बुद्धिमता ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+मूकं करोति वाचालं पङ्गं लङ्घयते गिरिम् । यत्कृपा तमहं वन्दे परमानन्दमाधवम् ।
+
+इह खलु सकललोकहितावतारः परमकारुणिको भगवान्देवकीनन्दनस्तत्त्वज्ञानविजृम्भितशोकमोहविभ्रंशितविवेकतया निजधर्मपरित्यागपरधर्माभिसन्धिपरमर्जुनं धर्मज्ञानरहस्योपदेशलवेन तस्माच्छोकमोहसागरादुद्धधार । तमेव भगवदुपदिष्टमर्थं कृष्णद्वैपायनः सप्तभिः श्लोकशतैरुपनिबबन्ध । तत्र तावद्धर्मक्षेत्र इत्यादिना विषीदन्निदमब्रवीत् [ १२८ ] इत्यन्तेन ग्रन्थेन श्रीकृष्णार्जुनसंवादप्रस्तावाय कथा निरूप्यते । ततःपरमासमाप्तेस्तयोर्धर्मज्ञानार्थः संवादः । तत्र ‘धर्मक्षेत्रेऽ इत्यनेन श्लोकेन धृतराष्ट्रेण हस्तिनापुरस्थितं समीपस्थं स्वसारथिं सञ्जयं प्रति कुरुक्षेत्रवृत्तान्ते पृष्टे सञ्जयो हस्तिनापुरस्थितोऽपि व्यासप्रसादाल्लब्धदिव्यचक्षुः कुरुक्षेत्रवृत्तान्तं साक्षात्पश्यन्धृतराष्ट्राय निवेदयामास ऽदृष्ट्वा तु पाण्डवानीकं ऽ इत्यादिना । धर्मक्षेत्र इति । हे सञ्जय ! मामका दुर्योधनादयश्चान्ये पाण्डवा युधिष्ठिरादयो युयुत्सवो योद्धुकामा धर्मक्षेत्रे धर्मप्रसवभूमौ कुरुक्षेत्रे समवेता मिलिताः सन्तः किमकुर्वत किं विदधुः ? ।
+
+हनुमत्कृतं पैशाचभाष्यम् । सन्तोषं च गुरुं वन्दे परं संवित्प्रदायकम् । शान्तिसिंहासना रूढमानन्दामृतभोगदम् ।
+</details>
 </details>
 </details>
 
@@ -2743,19 +2833,352 @@ Source: [EB](https://www.ebharatisampat.in/readbook3.php?bookid=NDY0MDg5MzYyOTEz
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥1.1॥ Sri Madhvacharya did not comment on this sloka. The commentary
-starts from 2.11.
+॥1.1॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥1.1॥ Sri Jayatirtha did not comment on this sloka. The commentary
-starts from 2.11.
+॥1.1॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+न्यायदीपिका- इन्दिरावदनाम्भोजराजहमसाय विष्णवे । अमन्दानन्दसन्दोहसुन्दराकृतये नमः ॥
+
+धर्मविज्ञानवैराग्यपरमैश्वर्यशालिनः । आनन्दरीर्थभगवत्पादान् वन्दे निरन्तरम् ॥
+
+स पद्मनाभतीर्थार्कगोगणोऽस्तु दृशे मम । न तत्त्वमार्गे गमनं विना यदुपजीवनम् ॥
+
+प्रणम्य चरणद्वन्द्वं गुरूणां तत्कृपाबलात् । व्याकरिष्ये यथाबोधं गीतातत्पर्यनिर्णयम् ॥
+
+अथाशेषपुरिषार्थहेतुभूतामन्यैरन्यथा व्याख्यातां गीतां यथावद्व्याख्यातुकामो भगवानाचार्यः प्रारिप्सितस्य ग्रन्थस्याविघ्नेन परिसमाप्त्यादिप्रयोजनामिष्टदेवतानतिं शिष्टाचारपरम्परादिप्राप्तां शिष्यजनशिक्षार्थं ग्रन्थे निबध्नाति, ग्रन्थारम्भं च प्रतिजानीते ॥ समस्तेति ॥ अन्तरायपरिजिहीर्षादिमन्तो देवतान्तरनतिमाचरन्तो दृष्टाः । तत्किं नारायणप्रणामेनेत्यत उक्तम् ॥ समस्तेत्यादि ॥ नारायणस्यैव समस्तगुणसम्पूर्णत्वेनाशेषदोषदूरत्वेन निखिलप्रार्थितप्रदानसामर्थ्यादितरेषां तत्प्रसादासादितशक्तिमत्त्वात्तत्प्रणाम एव कर्तव्य इति भावः । सम्पूर्णमिति गुणानां प्रत्येकं पूर्णतामाह । विवर्जितमिति च दोषवर्जनस्य निःशेषताम् । समस्तगीतासु भगवद्गीतायाः प्राधान्यज्ञापनाय गीतेत्येवोक्तम् । "मुख्यस्य निर्विशेषेण शब्द"इति स्मृतेः । स्वयमेव गीताभाष्यस्य कृतत्वात् किं पुररारम्भेणेत्यतस्तात्पर्यमित्युक्तम् । व्याख्यातत्वेऽपि गीतायास्तदर्थस्य शिष्याणां बुद्ध्यारोहार्थं शब्दानुकरणाद्यन्तरेण पुनस्तात्पर्यिमेवोच्यत इति भावः ।
+
+नन्वनेकेषु ग्रन्थेषु विद्यमानेषु को विशेषो गीताया येन तस्या एव तात्पर्यमुच्यते । अपि च, भारतमध्यगतत्वाद्गीतायाः कुतस्तस्या एव पृथक् तात्पर्यमुच्यत इत्यतो भारतस्य सर्वशास्त्रोत्तमत्वाद्युक्तं तदन्तर्गतगीताया एव तात्पर्यकथनम् । भारतेऽपि गीताया उत्तमत्वात्तस्याः पृक्तात्पर्यकथनं चोपपन्नमिति परिहारमभिप्रेत्य भारतस्य सरिवशास्त्रोत्तमत्वं, भारतेऽपि गीताया एव उत्तमत्वमेव कुत इत्यतन्तत्पुराणवचनेन साधयित ॥ शास्त्रेष्विति ॥ भारतेऽपि गीतानामसहस्रयोरुत्तमत्वं कुत इत्यत आह ॥ तदिति ॥ भारतज्ञानादप्याञ्जस्येन गीतादिज्ञानस्य मोक्षसाधनत्वाद्युक्तं भारतेऽपि गीतादेरुत्तमत्वमिति भावः ।
+
+गीतानामसहस्रसमानशास्त्रान्तरज्ञानस्याप्याञ्जस्येन मोक्षहेतुत्वात् को विशेषो गीतादेरित्यत आह ॥ नेति ॥
+
+भाररतस्य सर्वशास्त्रोत्तमत्वमेव कुत इत्यत आह ॥ भारतमिति ॥ वेदपदेन वेदयन्तीति सर्वशास्त्राण्युच्यन्ते । भारतादेस्तुलाऽऽरोपणं नाम तत्प्रतिनिधेरारोपणम् । एतदेव कुत इत्यतो महाभारतशब्दार्थपर्यालोचनयैव ज्ञायत इत्याह ॥ महत्त्वादिति ॥ मदत्त्वात्तत एव भारोण ततत्वाच्च महाभारतमित्यर्थः । किञ्च महाभारतशब्दनिर्वचनज्ञानादेव यदा सर्वपापक्षयो भवति तदा किं वैच्यं तस्य सर्वशास्त्रोत्तमत्वमिति भावेनाह ॥ निरुक्तमिति ॥ निरुक्तं निर्वचनम् । अस्य महाभारतरशब्दस्य ।
+
+भारतस्यैवं सर्वशास्त्रोत्तमत्वे किं निमित्तमित्यतः परमाप्तकृतत्वं दर्शयति ॥ स्वयमिति ॥
+
+नन्वाप्तो नाम यथार्थदर्शी यथादृष्टार्थवादी च । तत्र व्यासस्य यथार्थदर्शित्वं कुतः ? भगवदवतारेष्वपि पृथ्वादिष्वज्ञानादिदर्शनादित्यत उक्तम् ॥ स्वयमिति ॥
+
+अस्तु व्यासस्य यथार्थदर्शित्वं साक्षान्नारायणावतारत्वेनाज्ञानभ्रमसन्देहशून्यत्वात् । यथादृष्टार्थवादित्वं तु कुतः ? तस्य प्रमादेनायथादृष्टवादित्वाभावेऽपि विप्रलिप्सया तत्सम्भवादित्यत आह ॥ ब्रह्मेति ॥ वक्तुर्विप्रलिप्सा श्रोतृणामयोग्यतायां सम्भवति । प्रकृते च ब्रह्मादीनां योग्यानामेव श्रोतृत्वेन भगवतो विप्रलम्भाभावाद्युक्तं यथादृष्टार्थवादित्वमिति भावः अपहासेनायथादृष्टार्थवादित्वं किं न स्यादित्यत आह ॥ तत्त्वेति ॥ अपहासस्य प्रसङ्गदोषनिबन्धनत्वादत्र च तत्त्वनिर्णयस्य प्रसक्तत्वेन तदसम्भवान्नात्रापहासेनापि व्यासस्यायथादृष्टार्थवादित्वमिति भावः एवंभूताप्तरचितत्वस्य भागवतादिष्वपि साम्यात्को विशेषो भारतस्येत्यत उक्तम् ॥ केवलमिति ॥ नासुरमोहनाद्यर्थमप्यत्रान्यदुच्यते । अन्यथाप्रतीतस्य गुह्यदर्शनभाषाभ्यामुक्तत्वात् । अन्यत्र क्वचिद्व्यामोहनार्थमन्यथा कथनादिति भावः । एवं परमाप्तिमूलत्वेनैव न भारतस्य सर्वशास्त्रोत्तमत्वं किन्तु वेदसंवादितया पञ्चमवेदत्वेनापीति भावेनाह ॥ पञ्चममिति ॥
+
+एवं गीतातात्पर्यकथनस्य युक्ततां प्रसाध्य श्रोतृशेमुषीमनुकूलयिष्यन्नादावेव अशेषगीताप्रतिपाद्यमर्थं सङ्क्षेपेण दर्शयति ॥ तत्रेति ॥
+
+तत्र गीतायाम् । इति कथ्यत इति शेषः । कृष्णस्याप्यर्जुनादविशेषात्कथं तद्वोधकत्वमित्यतो भगवान्नारायण इत्युक्तम् । आप्तसमस्तकामस्य भगवतः किमर्जुनबोधनेनेत्यत उक्तम् ॥ आत्मन इति ॥ प्रयोजनाभावेऽपि प्रीत्यतिशयवशान्मकतुरपत्यपालनवत्तद्बोधनं यक्तुमिति भावः । अर्जुनस्य भगवत्प्रियत्वमेव कुतः ? अपरोक्षज्ञानित्वात् "ज्ञीनी प्रियतमोऽतो मे"इति स्मृतेरिति चेत्तद्व कुत इत्यत आह ॥उत्तमेति ॥ एतदपि कुत इत्यत आह ॥ साक्षादिति ॥ साक्षादिन्द्रः पुरन्दरः । साक्षादवतारो नावेशमात्रमिति वा । अत्र देवत्वमेव वक्तव्यम् । इन्द्रावतारमिति स्वरूपकथनम् । अर्जुनबोधने का प्राप्तिरित्यत आह ॥ नारायणेति ॥ बान्धवादिनिग्रहस्याधर्मत्वात् किमुच्यतेऽधर्मत्वेनाशङ्क्येत्यत एतन्निग्रहस्य कैमुत्येन धर्मत्वमाह ॥ क्षत्रियाणामिति ॥ भागवतमात्रस्यैतादृशनिग्रहः परमधर्मः । अत्रैव नियुक्तानां क्षत्रियाणां तु विशेषतोऽपि परमधर्म इत्यर्थः । बान्धवादिनिग्रहः कथं परमधर्म इत्यतो बान्धवादीति वक्तव्ये नारायणद्विट्तदनुबन्धीत्युक्तम् । बान्धवादित्वेऽपि केषाञ्चिन्नारायणद्वेषित्वात् केषाञ्चित्तत्सम्बन्धित्वात् तन्निग्रहो धर्म एवेति भावः ।
+
+नन्वयं धर्मश्चेच्छास्त्रोदित एव भवेत् । तथा च न शास्त्रविदुषाऽधर्मत्वेनाऽशङ्क्येत । शङ्क्यते च । अतो न धर्म इत्यत आह ॥ बन्धुस्नेहादिति ॥ न शास्त्रमुखेनेयं शङ्का । अपि तु स्नेहमात्रनिबन्धनैवेति भावः । ज्ञानिनः स्नेहमात्रेण सञ्जातया शङ्कया कथं स्वकीयपरमधर्मनिवृत्तिरित्यत उक्तम् ॥ निवृत्तप्रायमिति ॥ एवमाशङ्कया निवृत्तप्रायश्चेदेतद्युद्धकरणमेव बोधनीयं, भगवन्महिमादिके किमर्थमुच्यत इत्यतो बोध्यार्थमाह ॥ स्वेति ॥ न केवलं युद्धादिस्वविहितवृत्तिमात्रं परमो धर्मः । येन तदेव बोध्यं स्यात् । अपि तु भक्त्यादिकमपि । तत्रार्जुनस्य धर्मैकदेशेऽधर्मशङ्कायामपि प्राप्तलोकोपकाराय पमग्रधर्मो भगवता बोध्यते । तत्र भगवन्महिमाद्युक्तिस्तु भक्त्युत्पादनायेति भावः ।
+
+ननु युद्धादिस्वविहितवृत्तिनिवृत्तोऽप्यर्जुनो न परमधर्मनिवृत्तः । भक्त्यादिमत्त्वात् । अतः किं बोध्यत इत्यत आह ॥ तदिति ॥ न भक्त्यादिकं प्रत्येकं परमधर्मः । येन तावता तस्य न परमधर्मनिवृत्तिः । किन्तु मिलितमेव । अतेऽन्यतमाभावेऽपि परमधर्मनिवृत्तेर्युक्तं तद्बोधनमिति भावः । तर्हि प्रकृत्यादिवर्णनं क्वोपयुज्युत इत्यतोऽस्तु स्वविहितवृत्तेर्धक्मत्वं, तद्विरुद्धस्याधर्मत्वं च । भगवद्भक्त्या तदाराधनस्य धर्मत्वं तद्विरुद्धस्याधर्मत्वं च कुत इत्याशङ्कानिवाराणाय सर्वस्य भगवदधीनत्वहेतुं वक्तुं सर्वनिरूपणमिति भावेनाह ॥ भगवदिति ॥ सर्वस्य भगवदधीनत्वेन धर्माधर्मतया भगवन्नियतयोरेव तथाभावात्तस्य चैवं विधयोरेव तथा नियमनोपपत्तेरिति भावः ।
+
+नन्वर्जुनस्य देवत्वादि कुतः । स्वविहितेत्यादेर्गीतातात्पर्यार्थत्वं च कुत इत्यत आह ॥ सर्वञ्चेति ॥ अर्जुनो देव इत्याद्येतच्च सर्वं गीतायांमेवावगम्यते । न च प्रमाणान्तरं तत्रान्वेषणीयम् । स्वविहितेत्यादिकं च सर्वं गीतायामवगम्यत एव । न तु तदर्थतया बलादुच्यत इत्यर्थः । तत्र तावन्नारायणद्विट्नुबन्धिनिग्रहं बन्धुस्नेहादधर्मत्वेनाऽऽशङ्क्य ततो न्विऋत्तप्रायमर्जुनं भगवान्नारायणो बोधयतीत्येतावद्गीतायां स्फुटमवगम्यते । "यच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मे"इति प्रार्थनात्तस्य निवृत्तप्रायातावगमात् । साक्षान्निवृत्तौ तदनुपपत्तेः ।
+
+नारायणद्विट्तदनुबन्धिनिग्रहस्य क्षत्रियाणां परमधर्मत्वं गीतायां केनावगम्यत इत्यत आह ॥ अथेति ॥ युद्धस्य उक्तविधस्येति शेषः । अवगम्यत इति सर्वत्रानुषज्यते ।
+
+स्वविहितवृत्त्या भक्त्या भगवदाराधनमेव परमधर्मः । तद्विरुद्धः सर्वोऽप्यधर्म इत्येतत्केनावगम्यते इत्यत आह ॥ यत इति ॥ यत इत्यनेन स्वविहितवृत्त्या भक्त्या भगवदाराधनस्य कर्तव्यत्वमवगम्यते । भक्त्याऽर्चनस्यैवाभ्यर्चनत्वात् । स्वकर्मणेत्यनेन स्वविहितवृत्त्या भगवदाराधनस्यैव मुख्यतः कर्तव्यत्वम् । मोक्षसाधनस्यैव मुख्यकर्तव्यत्वात् । श्रेयानित्यनेन स्वविहितवृत्तेः कर्तव्यत्वमस्वविहितवृत्तेस्त्यज्यत्वं च । श्रेयस एव कर्तव्यत्वादश्रेयसस्त्याज्यत्वात् । सर्वेत्यनेन भक्त्या भगवदाराधनस्य कर्तव्यत्वम् । सर्वगुह्यतमतया, हितसाधनतया, भगवत्प्रप्तिसाधनतया च विहितस्य कर्तव्यत्वात् । सर्वधर्मानित्यनेन स्वविहितवृत्त्या भक्त्या भगवदाराधनसैव कर्तव्यत्वं, तदन्यस्य त्याज्यत्वं च । स्वविहितवृत्त्या भक्त्या भगवदाराधनसैव शरणागतित्वात् । सर्वधर्मपदेनैतद्विरुद्धस्य धर्माभासस्य विवक्षितत्वात् । सर्वपापगमनहेतुतया विहितस्य कर्तव्यत्वात् । तदर्थत्वेन निषिद्धस्य त्याज्यत्वात् ॥ स्वधर्मेण ॥ भक्त्या चेति संयोजेयम् । कर्तव्यत्याज्यत्वाभ्यां धर्माधर्मत्व इति भावः।
+
+ननु श्रवणादिरूपस्वविहितवृत्त्यैव परोक्षापरोक्षज्ञनयोर्ज्ञानिनोऽपि मोक्षस्य गीतायामेव तदधीनत्वावगमात् । न चैवं श्रवणादिवैय्यर्थ्यम् । अन्यथा ज्ञानादेर्भक्त्याधीनत्वानुपपत्तिरिति वाच्यम् । श्रवणादेर्ज्ञानादिसाधनत्वेऽपि भक्तेरेव तेभ्यः श्रवणादिसर्वसाधनेभ्य उत्तिमत्वस्यात्र विवक्षितत्वादिति भावः ।
+
+ननुप न भक्त्या स्वविहितवृत्त्या भगवदाराधनं कर्तव्यं तद्विरुद्धं त्याज्यमिति गीताभिमतम् । तत्र भक्तिमतः कर्तव्यत्याज्याभाव१मात्रस्याभिमतत्वादित्यत आह ॥ मत्कर्मेति ॥
+
+न भक्तस्य कर्तव्यत्याज्याभावो गीताभिमतः । तत्रैव भक्तस्यापि स्वविहितवृत्त्या भगवदाराधनस्य तद्विरुद्धस्य त्याज्यतयाऽवगमादिति भावः । तदुक्तं स्वविहितवृत्तिरूपं मद्विषयं च कर्म मत्कर्म तदेव तत्कर्म । हङ्गवर्जितोस्वविहिताभगवद्विषयकर्मसङ्गवर्जितः । तदेव विकर्मोच्यते । भगवत्प्रप्तिहेतुतयोक्तमेव कर्म कर्तव्यम् । तदर्थत्वेन निषिद्धमेव त्याज्यमिति ।
+
+नन्वर्जुनस्य ज्ञानित्वे कथं तं प्रति स्वविहितवृत्त्या भगवदाराधनं विधीयते । ज्ञानिनस्तदभावस्य गीताभिमतत्वादित्यत आह ॥ कुर्विति ॥
+
+न ज्ञानिनः स्वविहितवृत्त्याद्यभावो गीताऽमितः । तत्र "एवं ज्ञात्वा कृतं कर्म पूर्वैरपि मुमुक्षुभिः । कुरु कर्मैव"इति ज्ञानिनोऽपि स्वविहितवृत्त्यादेः कर्तव्यतयाऽवगमादिति भावः स्वविहितं, भगवदर्थमेव पूर्वैः कृतं तदुभयमेव भगवत्कर्म ।
+
+यदुक्तमर्जुनो भगवतोऽतिप्रियोपरोक्षज्ञान्युत्तमाधिकारी देवश्चेति तत्केनावगम्यत इत्यत आह ॥ सुदुर्दर्शमिति ॥
+
+सुदुर्दर्शमित्यनेनापरोक्षज्ञानित्वमवगम्यते । देवैः सह पठितत्वेन देवत्वं च । इष्टोसीति प्रियतमत्वम् । दैवीति देवत्वम् । महात्मान इत्यनन्यमनस्कतया भगवन्तं भजतां देवत्वमपरोक्षज्ञानित्वं चावगम्यते । तादृशभजनवतश्चार्जुनस्य तज्ज्ञायते । दर्शयामासेत्यपरोक्षज्ञानित्वम् । भगवदतिप्रियत्वं देवत्वं चेति संयोजेयम् । देवत्वेनैवोत्तमाधिकारित्वं चावगतम् ।
+
+यदुक्तं सर्वस्य भगवदधीनत्वं तत्केनावगम्यते । तथात्वे च तस्य सर्वस्माद्भेदेन, सर्वस्य च सत्यत्वेन, तस्य सर्वोत्तमत्वेन, सर्वगुणपूर्णत्वेन, निर्दोषत्वेनानन्याधीनत्वेन, मोक्षप्रदत्वेन, सर्वशास्त्रप्रतिपाद्यत्वेन च भाव्यम् । सर्वस्य तदधीनतायाः साक्षात्परम्परया चैतत्सापेक्षत्वात् । तदेतत्सर्वं केनावगम्यत इत्यत आह ॥ नेति ॥
+
+न मे विदुरित्यनेन पूर्णत्व१मवगम्यते । अहमादिरिति सर्वोत्तमत्वम् । यो मामिति निर्दोषत्वं, सर्वस्य तदधीनत्वं, तज्ज्ञानान्मोक्षश्च । जन्मादीनां दोषत्वात् । सर्वपापक्षयस्य मोक्षत्वात् । बुद्धिरिति सर्वस्य तदधीनत्वम् । एतामिति तज्ज्ञानान्मोक्षः । निष्कम्पयोगस्य सुयुज्यत्वात् । अहमिति सर्वस्य तदधीनत्वं तज्ज्ञानान्मोक्षश्च । अज्ञानजतमसः संसारत्वात् । तेषामिति तज्ज्ञानान्मोक्षः । भोक्तारमिति सर्वस्य तदधीनत्वं तज्ज्ञानान्मोक्षश्च । शान्तेर्मोक्षत्वात् । ज्ञानमितित सर्वशास्त्राणां तत्परत्वम् । भगवज्ज्ञानेनैव सर्वशास्त्राणां ज्ञातत्वोक्तेः ।
+
+अहमिति सर्वस्य तदधीनत्वम् । मत्त इति सर्वोत्तमत्वम् । मयीति सर्वस्य तदधीनत्वम् । इदमिति तज्ज्ञानान्मोक्षः । राजेति सर्वशास्त्राणां तत्परत्वम् । भगवद्विद्यायाः प्राधान्योक्तेः । प्रधानानुसारित्वाच्चाप्रधानानाम् । मयेति सर्वस्य तदधीनत्वं निर्दोषत्वं च । ततेः प्रेरणार्थत्वात् । अव्यक्तपदेन चाकार्यत्वोक्तेः । न चाहमिति तस्यानन्याधीनत्वम् । भूतभृदिति सर्वस्य तदधीनत्वम् । तस्यानन्याधीनत्वं च । न त्वदिति सर्वोत्तमत्वम् । परमिति सर्वशास्त्राणां तत्परत्वम् । ज्ञायतेऽनेनति ज्ञानशब्दोदितभगवच्छास्त्रस्य सर्वशास्त्रोत्तमत्वोक्तेः । अप्रधानस्य प्रधानानुयायित्वात् । ममेति सर्वस्य तदधीनत्वम् । ब्रह्मणो हीति सर्वस्य तदधीनत्वं तज्ज्ञानान्मोक्षश्च । द्वाविति सर्वस्माद्भगवतो भेदः, सर्वोत्तमत्वं, सर्वस्य तदधीनत्वं, सर्वशास्त्राणां तत्परत्वं तज्ज्ञानान्मोक्षश्च ।
+
+न मे पार्थेति पूर्णत्वम् । प्रथमाऽदिपदेनासत्यमप्रतिष्ठं त इत्यादि, द्वितीयन जगत्सत्यत्वं गृह्यते ।
+
+युदुक्तं ज्ञानिनोऽपि भगवत्कर्मेति तत्र श्रुतिं योदाहरति ॥ अधेति ॥ अथ विष्णो ते स्तुतिर्यज्ञश्च हविष्मता ज्ञानिनाऽप्यर्थ्यः साध्यश्चेत्यर्थः । ज्ञानिनो मोक्षनियमात्किं कर्मणेत्यत आह ॥ पश्यन्नपीति ॥ सुनियतं वर्णाश्रमोचितम् । आप्नुयात् तेनेति शेषः । यद्यस्मात्तेनात्मनः कॢप्तमानन्दोत्कर्षमाप्नुयात्तस्मादिति वा ।
+
+यदुक्तं विष्णुभक्तेरेव सर्वसाधनोत्तमत्वमित्यादि तत्र श्रुतिं दर्शयित ॥ भक्त्येति ॥
+
+ज्ञानं विना भक्तेरभावात्कथं भक्त्या ज्ञानमित्यत उक्तम् ॥ अनाकुलमिति ॥ प्रागल्पतयाऽऽकुलस्य सतोऽनाकुलत्वं भक्त्याभवतीति भावः । मोक्षसाधनत्वाद्भक्तेस्तदनन्तरमभावाऽशङ्कां प्रसङ्गाद्वारयति ॥ मुक्तोऽपीति ॥ ऊयसी भक्तिः भूयोभक्तिः । मुक्तौ भेदाभावात्साम्याद्वा न भक्तिर्युक्तेत्यत उक्तम् ॥ तद्वश इति ॥ मुक्तौ भक्तिसद्भावे सुखादिफलमपि स्यात् । अन्यथा तदनुपपत्तेः । फलाङ्गीकारे च वृद्ध्यादिप्राप्तिरित्यत आह ॥ साध्येति ॥ न मुक्तभक्तेः फलसद्भावः । तस्याः साधनत्वाभावात् । न चैतावताऽनुपपत्तिः । यः पूर्वतनभक्त्या साध्य आनन्दस्तत्स्वरूपत्वेन भक्तेः फलत्वात् । फलस्य च तदाऽनुभवादिति भावः ।
+
+कीदृशी सा विष्णुभक्तिरित्यत आह ॥ ब्रह्मेति ॥ कथं भक्तेरेव ज्ञानादिसाधनत्वमुच्यते । श्रवणादेस्तत्साधनत्वश्रवणादित्यत आह ॥ सर्वेति ॥ तदेव विवृणोति ॥ तेमैवेति ॥ मोक्षो मोक्षादिः । अतिपरिपक्वभक्तियोग एव मोक्षसाधनं, न भगवद्दृष्टिः । सा तु तत्साधनत्वान्मोक्षसाधनत्वेनोच्यते । परिक्वभक्तियोग एव दृष्टिसाधनं, न तु ध्यानम् । तत्तु तत्साधनमिति दृष्टिसाधनतयोच्यते । पक्वो भक्तियोग एव ज्ञानसाधनं, न तु श्रवणादि । तत्तु तत्साधनतया ज्ञानसाधनत्वेनोच्यत इति भावः ।
+
+यदुक्तम् अर्जुनस्य देवत्वादुत्तमाधिकारित्वं, ततोऽपरोक्षज्ञानित्वमिति तत्रार्जुनस्य देवत्वोत्तमाधिकारित्वयोर्व्याप्तौ, उत्तमाधिकारित्वापरोक्षज्ञानित्वयोर्व्याप्तौ च श्रुतिमुदाहरति ॥ अधमेति ॥ मर्त्या मर्तयोत्तमाः । समा मध्यमाः । देवानामुत्तमाधिकारित्वं कुत इत्यतो ब्रह्मदर्शनाविनाभावादित्याह ॥ नैवेति ॥ कथं तर्हि तेषां श्रवणाद्युपलभ्यत इत्यत आह ॥ तिरोहितमिति ॥ एवं च्न्न पुनः श्रोतव्यं पूर्ववत्, भूयस्तिरोभावप्राप्तेरित्यत आह ॥ बहुवारेति ॥ तदभ्यासात् श्रवणाद्यभ्यासात् ।
+
+बहुवाराभ्यासेन ज्ञानस्यातिरोभावः क्व दृष्ट इत्यत आह ॥ यथेति ॥ अभ्यासप्रदर्शनार्थमुक्तं व्यासेति । प्रथमश्रवणाद्येवैतत्किं न स्यादित्यत उक्तं देवानामिति । देवत्वेन प्रागपि श्रवणाद्यस्त्येवेति भावः ।
+
+यद्विष्णोर्ब्रह्मरुद्रादिसर्वोत्तमत्वमुक्तं तत्र श्रुतीरुदाहरति ॥ अस्येति ॥ अस्याभिलषितसेचकस्य आ समन्तादीशस्य विष्णोर्देवस्य हविर्भिः प्रभरणे कृते बन्धको रुद्रो रौद्रं महिमानं लेभे यथा तथाश्विनौ युवामप्यन्नवद्वर्तनं प्राप्तौ स्थ इत्यर्थः । आसीज्जगदादौ । मुनिर्मौनी । समचिन्तयदेते जायन्तामिति । विश्वो वायुः । इतमग्रोऽस्य जगतोऽग्रे । सर्वोत्कर्ष इति श्रुतिः सर्वशास्त्राणां तत्परत्वे तज्ज्ञानान्मोक्षे च मानं भवति । सत्यं मुख्यम् । ततः विष्णुतः । विष्णो त्वं मितेः परोऽसि । मूर्त्यैव पूर्णोऽसि न तु कीर्त्यादिमात्रेण । अतस्ते महिमानं नान्ये प्राप्नुवन्तीत्यर्थः ।
+
+यदुक्तं ज्ञानिनामपि कर्म कार्यं, तेनानन्दातिशयश्च भवतीति तदयुक्तम् । यस्त्वति ज्ञानिनस्तदुभयाभावस्योक्तत्वादित्यत आह ॥ यस्त्वित ॥ नानेन ज्ञानेन ज्ञानिनः कर्माद्यभावः सिद्ध्यति । अस्यात्मरतित्वादि विशेषणानां मुक्त एव मुख्यत्वेन पूर्वोत्तरवाक्यानुसारेण च मुक्तविषयतयाज्ञानिमात्रविषयत्वाभावादित्यर्थः । अत्र सर्वथा देहाद्यभिमानमुक्तत्वेनासंप्रज्ञातसमाधिस्थोऽपि मुक्त उच्यते । स्मृतिसमाख्यानाच्चैतन्मुक्तविषयमित्याह ॥ यस्त्विति ॥
+
+तथापि न ज्ञानिनः कर्माकरणं ३युक्तम् । ज्ञानयोगेनेति ज्ञानिनां कर्माभावोक्तेः । न चास्य मुक्तविषयत्वं वक्तुं शक्यते। ज्ञानेनैव ज्ञानिनां मुक्तिरित्युक्तेरित्यत आह ॥ ज्ञानेति ॥ न ज्ञानिनां कर्माङ्गीकारेप्येतद्वाक्यविरोधः । अस्य यतिविषयत्वात् । तेषामप्येतद्वाह्यकर्मसङ्कोचापेक्षयैव ज्ञानेन मोक्षमाह । न तु कर्माभाववाभिप्रायेणेति भावः । ज्ञानिनां सर्वकर्माभाव एवास्यार्थः किं न स्यादित्यतो भगवतैव तदसम्भसस्योक्तत्वादित्याह ॥ न हीति ॥ नात्र ज्ञानिनः शरीरयात्रार्थमर्मत्यागो विवक्षित इति ब्रूमो येनासम्भवः स्यात् । किन्तु यज्ञादिकर्मत्याग एव । तस्यैव मोक्षविरोधित्वादिति चेन्न । कामादिरहितयज्ञादेरबन्धकत्वाभिप्रायेण भगवताऽभिहितत्वादित्याह ॥ एतानीति ॥ अज्ञविषयोऽयं विधिः किं न स्यादिति चेन्न । ज्ञानिन एव श्रुत्या तथाविधकर्मणो विहितत्वादित्याह ॥ ज्ञानीति ॥ उदितानि, श्रुत्यादौ कर्तव्यतयेति शेषः । तथाप्येतद्वाक्यस्योक्तार्थः कुत इति चेत्समाख्यानादित्याह ॥ नेति ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Dhritarashtra said:—On the field of Kurus, which promotes righteousness, what did they, O Sanjaya, my people (my sons) and the Pandavas who eager for battle had (there) met together.
+
+The Bhagavata states that the Vedas are not to be studied by Women, Sudras, or fallen Brahmins; and for their sake the glorious Vyasa has been so gracious as to write the Mahabharata. They are to obtain their knowledge of Dharma (duty) and God by means of the Tantra works explained to them in part.
+
+The Mahabharata consists of eighteen Parvans or books viz., 1. Sambhava. 2. Sabha. 3. Aranya. 4. Virata. 5. Udyoga. 6. Bhishma. 7. Drona. 8. Karna. 9. Salya. 10. Gadâ. 11. Saushuptika. 12. Sânti. 13. A'nusâsanika. 14. A'swamedhika. 15. Mausala. 16. Mahâprasthâna. 17. Svargârohana. 18. Bhavishyat parvan. Here in the Bhishma Parvan is to be found the Bhagavad-Gita, the dialogue between Sri Krishna and Arjuna, which is an epitome of all the teachings contained in the Bharata, the very nectarine essence of the Bharata-parijata. It consists of eighteen Chapters or discourses; the first six treat of knowledge as a means of attaining to final beatitude; the second six deal with the means of acquiring such knowledge, while the last six chapters discuss, explain and add to what has been stated in the preceding Chapters. The first Chapter and a few verses of the second are intended to show the occasion for Sri Krishna's precepts to Arjuna.
+
+[Note.—Though he was aware, as everyone did, that the Pandavas were the receptacle of God's grace, D. enquired Sanjaya in the hope of hearing that his sons were victorious.]
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+गीतां कृष्णमुखाज्जातां शीतांशोरिव चन्द्रिकाम् । आसेव्य भवदावोत्थघर्मं निर्मूलयाम्यहम् ॥
+
+धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सव इत्यत्र बहूनामेकभूमौ युगपत्संयोगं समवायं वदन् श्रीकृष्णः संयोगविशेष एव समवाय इति सूचयति ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+श्रीशेषशयनं नौमि निःशेषगुणबृंहितम् ।
+
+अशेेषदोषरहितं विशेषज्ञं विमुक्तिदम् ॥ १ ॥
+
+वेदयन् वेदसारार्थं खेदयन् हृद्गतं तमः ।
+
+मोदयन् साधुसङ्घातं कृष्णोष्णांशुः प्रसीदतु ॥ २ ॥
+
+ध्वंसितान्यमतध्वान्तं श्रीमध्वब्रध्नमाश्रये ।
+
+जयतीर्थं च सूक्तार्थं सत्सार्थात्यर्थसंस्तुतम् ॥ ३ ॥
+
+रघुनाथपदासक्तं रघूत्तममुनीश्वरम् ।
+
+भावबोधकृतं वेदभावबोधप्रसिद्धये ॥ ४ ॥
+
+समस्तसल्लोकनुतोरुकीर्तिं प्रशस्तविद्यांशुसमेतमूर्तिम् ।
+
+निरस्तनिःशेषजनान्तरार्तिं श्रीतिर्मलाचार्यमहं प्रपद्ये ॥ ५ ॥
+
+भावबोधकृदुक्तार्थं वदन्नेव तदुज्झितम् ।
+
+वाक्यादि व्याकरिष्येऽहं सफलस्तेन मे श्रमः ॥ ६ ॥
+
+प्रारिप्सितग्रन्थाविघ्नपरिसमाप्त्याद्यर्थं कृतमिष्टदेवतादिस्तुतिनतिरूपं मङ्गलं शिष्यशिक्षार्थं ग्रन्थादौ निबध्नाति– गुणगणेति ॥ ग्रन्थस्य वाङ्मुखव्यापारसाध्यत्वात्तद्देवतात्वेनावश्यं वन्दनीया रमा पृथङ् न वन्दनीयेति ज्ञापयितुं रमायाः पतिमित्युक्तम् । नारायणप्रणामवद्व्यास-प्रणामोऽप्यवश्वं कार्यः व्याचिख्यासितभाष्यमूलगीताकर्तृत्वादिति भावेनाह– जगदघदहन-ञ्चेति ॥ वासवीसूनंु चेत्यन्वयः । अत्रापि पूर्वविशेषणं ग्राह्यमिति ग्राहयितुं विशेषणानन्तरं चशब्दप्रयोगः । परमगुरुमपि पद्मानाभतीर्थादिकं च । मे गुरुञ्च अक्षोभ्यतीर्थं चेत्यर्थः ॥ १ ॥
+
+व्याख्येयत्वोपयुक्तं प्रामाण्यं विषयादिकं च सूचयन्नेव चिकीर्षितं निर्दिशति– आनन्देति ॥ अत्र भगवत्पदेन भाष्यकर्तुर्विवक्षितार्थतत्वज्ञानाद्युक्त्या आप्तोक्तत्वेन भाष्यस्य प्रामाण्यं सूचितम् । गीताभाष्यमित्यनेन गीताविषयादिकमेवास्य विषयादीति सूचितम् । व्याख्यास्ये इति ॥ ‘चक्षिङ् व्यक्तायां वाची’त्यस्य ‘चक्षिङः ख्याञि’ति ख्याञादेशे तस्य ञित्वा-द्व्याख्यानफलस्य पुण्यादेः कर्तृगामित्वादात्मनेपदम्। ‘स्वरितञितः कर्त्रभिप्राये क्रियाफले’ इत्युक्तेरिति बोध्यम् । तेन ख्याधातोः परस्मैपदित्वात् सिद्धान्तकौमुद्यादौ सार्वधातुकमात्र-विषयत्वोक्तेश्च कथमेतद् रूपमित्यपास्तम् । यत्क्वचिद्व्याख्यास्यामीति प्रायोजि तत् क्रियाफलस्य कर्तृगामित्वाविवक्षयेति ॥ २ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+नमामि तर्काभयचक्रशङ्खपाणी सदा मध्वकराभिपूज्यौ ।
+
+श्रीव्यासकृष्णौ परिपूर्णबोधांस्तथा जयार्यानितरान् गुरूंश्च ॥
+
+वेदेशयोगिनं वन्दे यादवार्यगुरोर्गुरुम् ।
+
+छान्दोग्यभाष्यटीकायाः कर्तारमहमादरात् ॥
+
+अध्यात्मदर्शने दक्षान् शापानुग्रहयोः पटून् ।
+
+कृष्णनाम्नः पितॄन् वन्दे कृष्णपादाब्जदर्शिनः ॥
+
+श्रीमन्न्यायसुधाया यैर्भावः सम्यक् प्रकाशितः ।
+
+तान् वन्दे यादवाचार्यान् सदा विद्यागुरून् मम ॥
+
+अथैतत्कृपया श्रीनिवासाख्यायुतसूरिणा ।
+
+गीताभाष्यस्य टीकायाः क्रियते भावदीपिका ॥
+
+बुधैरपि सुदुर्बोधे ग्रन्थे यन्मम साहसम् ।
+
+तत् पारयन्तु निपुणा गुरुपादरजःकणाः ॥
+
+सर्वज्ञकल्पाष्टीकाकारा जयतीर्थश्रीचरणाः श्रीमद्गीताभाष्यं यथावद् व्याख्यातुकामा विघ्न-विघातादिप्रयोजनं स्वेष्टदेवताया लक्ष्मीपतेस्तथा मूलगुरोरादिगुरोः परमगुरोः स्वगुरोश्च वन्दन-रूपमङ्गलं कृत्वा शिष्यशिक्षायै ग्रन्थादावुपनिबध्नन्ति– गुणगणनिलयमिति ॥ वाङ्मनस-व्यापाररूपग्रन्थारम्भसमये सकलवाङ्मनसदेवताया रमाया वन्दनस्यावश्यं कर्तव्यत्वात् पृथग् वन्दनस्य च ‘क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम्’ इत्यादिनोत्तरत्र भगवता निराकरणा-न्नारायणविशेषणत्वेनैव सा वन्दनीयेति सूचयितुं रमायाः पतिमित्युक्तम् ॥ वासवीसूनुमिति ॥ वसोरपत्यं स्त्री वासवी सत्यवती, तत्सूनुं कानीनं बादरायणमित्यर्थः । चशब्दाद् गुणगण-निलयमिति रमापतिविशेषणस्यात्राप्यनुकर्षः । व्याचिख्यासितभाष्यमूलभूतगीताकर्तृत्वोपाधिना पृथङ्नतिरिति द्रष्टव्यम् । व्याचिख्यासितभाष्यकर्तृत्वोपाधिना पूर्णबोधान् प्रणमति– मुनीति ॥ मुनिमण्डलालङ्कारभूतम् । चशब्दाज्जगदघदहनमित्यस्य विशेषणस्यानुकर्षः । परमं गुरुं श्रीपद्मनाभतीर्थश्रीचरणम् । मे गुरुम् अक्षोभ्यतीर्थश्रीचरणम् ॥ १ ॥
+
+एवं देवतादिप्रणाममाचरित्वा स्वचिकीर्षितं प्रतिजानीते– आनन्दतीर्थेति ॥ भगवच्छब्दः पूज्यार्थः । पादशब्दः स्वरूपवाची । ‘उत्तमानां स्वरूपं तु पादशब्देन भण्यते’ इति वचनात् । तथाचाऽनन्दतीर्थाख्या ये पूज्यस्वरूपवन्त आचार्यास्तैर्विनिर्मितं विशेषेणेतरवैलक्षण्येन निर्मित- मित्यर्थः । भगवद्गीताभाष्यमिति सामान्योक्त्याऽन्यकृतभाष्यप्रसक्तौ सत्यां तत्परिहारायेदं विशेषणमिति ज्ञातव्यम् । तेषां पूर्ववन्दितानां करुणाबलात् ॥
+
+**उमर्जीकृष्णाचार्यविरचितः**
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+श्रीमन्तो जानकीजानेः पदपङ्कजपांसवः ॥
+
+जयन्ति सीतावक्षोजकुङ्कुमश्रीविडम्बिनः ॥ १ ॥
+
+येनाखण्डि मुदैव खण्डपरशोरुद्दण्डकाण्डासनं
+
+भूदेवीतनयाऽप्यलाभि सरसैरङ्गैरपाङ्गैरपि ।
+
+सद्धर्मद्युतिहर्म्यनिर्मितलसन्नर्मोत्थशर्मोदयः
+
+श्रीरामो मम मानसे विलसतात् सीतासहायस्सदा ॥ २ ॥
+
+सज्जनाम्भोरुहपुषे वेदव्यासाभिधाजुषे ।
+
+तमस्तोममुषे तस्मै परस्मै ज्योतिषे नमः ॥ ३ ॥
+
+आमोदं यो व्यतानीद् रघुकुलतिलके सेवया श्रीहनूमान्
+
+भीमात्मा कृष्णदेवे प्रबलधरणिपव्याजवैरीन्द्रहत्या ।
+
+मध्वाख्यो ब्रम्हसूत्रप्रभृतिकृतिकृतान्योक्तभाष्यादिकृत्या
+
+श्रीवेदव्यासदेवे स दिशतु सुदृशं श्रीमदानन्दतीर्थः ॥ ४ ॥
+
+यस्मादभ्युदगाद् दशप्रकरणीमन्दारवल्ली मणि-
+
+श्रेणीमेयसुदीपिकादिकृतिरास्वाद्या बुधैस्सा सुधा ।
+
+वादावल्यमृतांशुमूर्तिरमला तत्त्वप्रकाशेन्दिरा
+
+भूयाच्छ्रीजयतीर्थदेशिकपयोम्भोधिर्विभूत्यै स मे ॥ ५ ॥
+
+श्रीमध्वशास्त्रदुग्धाब्धिमामथ्योद्धृतमादरात् ।
+
+ग्रन्थत्रयामृतं येन व्यासराजं तमाश्रये ॥ ६ ॥
+
+श्रीराघवेन्द्रतीर्थश्रीचरणामरभूरुहम् ।
+
+कामिताखिलकल्याणकलनोन्मुखमाभजे ॥ ७ ॥
+
+भूरिमनीषागमचितकरणान् श्रीजयतीर्थव्रतिकृतिशरणान् ।
+
+सन्ततमीडे सुचरितवरणान् वेङ्कटनारायणगुरुचरणान् ॥ ८ ॥
+
+अथ तत्कृपया श्रीमज्जयतीर्थार्यनिर्मिताम् ।
+
+श्रीमद्गीताभाष्यटीकामहं सेवे यथामति ॥ ९ ॥
+
+श्रीमान् जयतीर्थार्यवर्यः प्रारिप्सिताविघ्नपरिसमाप्त्यादिप्रयोजनं विशिष्टेष्टदेवतागुरुप्रणामरूपं मङ्गलं ग्रन्थादौ निबध्नाति– गुणगणेति ॥ देवतावन्दनानन्तरं गुरुतारतम्यसीमानं वेदव्यासं वन्दते– वासवीसूनुमिति ॥ वसोरपत्यं स्त्री वासवी सत्यवती । तस्यास्सूनुं सुतं वेदव्यास-मित्यर्थः । जगदघदहनं तत्त्वोपदेशेन सल्लोकमोक्षदमिति यावत् । चशब्दो गुणगणनिलयत्वस्य रमापतित्वस्य चानुकर्षणार्थः । पूर्णबोधं सर्वज्ञार्यम् । मे मम । गुरुम् अक्षोभ्यतीर्थम् । परमं गुरुं माधवतीर्थम् । इदं च पद्यं भाष्याद्यपद्यत्रिपादीव्याख्यानरूपम् । गुणगणनिलयमिति परिपूर्णपदस्य, रमायाः पतिमिति नारायणपदस्य, जगदघदहनमिति सर्वदोषविवर्जितपदस्य, वासवीसूनुमिति आनितिपदस्य, गुरुमपि परमं गुरुमिति गुरूनित्यस्य, वन्द इति नत्वेत्यस्य च स्पष्टीकरणात् । सकलवाङ्मनसदेवतायाः श्रीदेव्या ग्रन्थारम्भकाले वन्दनीयत्वात् पृथग् वन्दन-स्यानुचितत्वात् तद्वन्दनमपि भगवदुपसर्जनत्वेन कर्तव्यमिति दर्शयितुं रमायाः पतिमित्युक्तम् । व्याचिख्यासितभाष्यमूलभूतगीताकर्तृत्वेन मूलगुरुत्वेन च वासवीसूनुर्वन्दितः ॥
+
+भाष्ये देवतागुरुप्रणामानन्तरं चिकीर्षितप्रतिज्ञादर्शनाट् टीकाकारोऽपि स्वव्याख्येयभाष्य-प्रामाण्यादिकं सूचयंश्चिकीर्षितं प्रतिजानीते– आनन्दतीर्थेति ॥ अत्र भगवत्पदेन भाष्यकारस्य विवक्षितार्थतत्त्वज्ञानाद्युक्त्या तत्प्रोक्तत्वेन भाष्यस्य प्रामाण्यं सूचितम् । गीताभाष्यमित्युक्त्या च गीताविषयाद्येवास्यापि विषयादीत्यपि । व्याख्यास्य इत्यत्र चक्षिङः ख्यादेशे तस्य ञित्वाद् व्याख्यानफलस्य पुण्यादेः कर्तृगामित्वाच्च आत्मनेपदम् । ‘स्वरितञितः कर्त्रभिप्राये क्रियाफले’ इत्युक्तेः । अत एव ख्याधातोः परस्मैपदित्वात् सार्वधातुकमात्रविषयत्वस्य वैयाकरणैरुक्तत्वाच्च कथं व्याख्यास्य इति प्रयोग इति निरस्तम् । तत्करुणाबलाद् आनन्दतीर्थभगवत्पादाचार्य-करुणाबलादिति वदन् सर्वप्रज्ञप्रणीतभाष्यव्याख्याने स्वस्य सामग्रीसम्पत्तिमभिसन्धत्ते ॥
+
+**श्रीनिवासतीर्थविरचिता**
+</details>
+
+<details><summary>पाण्डुरङ्गिकेशवाचार्यः - वाक्यार्थप्रदीपः</summary>
+
+॥ श्रीवेदव्यासाय नमः ॥ श्रीगुरुराजो विजयतेतराम् ॥
+
+यद्विद्याधीशगुरोः शुश्रूषान्या न रोचते तस्मात् ॥
+
+अस्त्वेषा भक्तियुता श्रीविद्याधीशपादयोः सेवा ॥ १ ॥
+
+गुणगणनिलयमिति ॥ गुणगणाश्रयत्वाद् गुणगणनिलयमित्यर्थः । निर् निश्चितमयते प्रवर्ततेऽस्मिन्निति । निरुपपदादयतेर् अधिकरणपुंसि संज्ञायां घः प्रायेणेति घप्रत्ययः । नन्वेवं निरय इति स्यान्नतु निलय इति । ‘कृपो रो ल’ इति विशेषस्मरणेनात्र लत्वासम्भवात् । न चोपसर्गस्यायताविति सूत्र उपसर्गस्याप्ययतौ परे लत्वविधानादत्र तदुपपत्तिरिति वाच्यम् । निस्दुस् इत्येतयोः सान्तयोरुपसर्गयो रुत्वस्यासिद्धत्वाल्लत्वाप्राप्तिरिति वृत्तावुक्तत्वेनात्र उपसर्गस्यायतावित्यनेनापि लत्वाप्राप्तेरिति चेन् न । ‘रो ल’ इति योगविभागात्तदुपपत्तेः । तदुक्तं सुधायाम्– ‘रो ल इति योगविभागाल्लत्वम्’ इति । न च योगविभागाश्रयणेऽपि न लत्वसम्भवः । ससजुषोरुरिति रुत्वस्य पूर्वत्रासिद्धमिति लत्वं प्रत्यसिद्धत्वादिति वाच्यम् । योगविभागस्येष्टसिद्धार्थत्वेन तत्सामर्थ्येन रुत्वस्यासिद्धत्वाभावस्यापि सिद्धत्वात् । अन्यथा योगविभागाश्रयणानर्थक्यापातात् ॥
+
+ननु निरिति रेफान्त उपसर्ग एवायम् । तस्य चोपसर्गस्यायतावित्यनेनैव लत्वसिद्धेरनर्थकं योगविभागाश्रयणम् । नच सान्तव्यतिरेकेण रेफान्त उपसर्ग एव नास्ति । तत्कथं तदाश्रयणे-नोक्तनिर्वाह इति वाच्यम् । ‘निरः कुषः’ इति सौत्रनिर्देशानुसारेण रेफान्तस्यापि तस्याकर एव स्थितत्वात् । यथोक्तम्–‘निरः कुष’ इति सूत्रव्याख्यानावसरे निसिति वक्तव्ये निरिति निर्देशेन रेफान्तमप्युसर्गान्तरमस्तीति ज्ञायते । तस्य च निलयनमिति उपसर्गस्यायताविति लत्वं भवति । निसो हि रुत्वस्य सिद्धत्वाल्लत्वं न स्यादिति । उक्तं च हरदत्तेन ‘उपसर्गस्यायतौ’ इति सूत्र-व्याख्यावसरे सकारान्तपरोऽयं ग्रन्थः । रेफान्तयोस्तु भवितव्यमेव लत्वेनेति । उक्तं च नव्येनापि । निरःकुषः सुदुरोरधिकरण इत्यादि निर्देशाद् रेफान्तावप्युपसर्गौ स्तः । तयोस्तु भवितव्यमेव लत्वेनेति । तत्किमर्थं योगविभागाश्रयणमिति चेदुच्यते । प्रादिषु निस्दुसिति सान्तयोरेव पाठात् । तथा ‘निसस्तपतावनासेवन’ इति सान्ततया सौत्रनिर्देशात् । ‘अयोग-वाहानामविशेषण’ इति प्रकरणे निष्कृतमित्युदाहृत्य, ‘इगुपधस्य सकारस्य यो विसर्जनीय’ इति भाष्यकारोक्तेः, ‘उपसर्गस्यायतौ’ इति सूत्रे निस्–दुस् इत्येतयोः रुत्वस्यासिद्धत्वात् ‘निरयणं दुरयणमित्यत्र लत्वं न भवति’ इति वामनोक्तेश्च, सान्त एवायमुपसर्गः । ‘निरःकुष’ इति ‘सुदुरोरधिकरण’ इति रेफान्तयोरनयोः सौत्रनिर्देशेऽपि प्रादिष्वपाठात्, भाष्यकारा-नभिमतेश्च, न रेफान्तत्वमाश्रयितुमुचितम् । सौत्रनिर्देशस्त्वेकमुनिनिर्देशतया मुनिद्वयनिर्देशानु-सारेण छान्दस एव । हरदत्ताद्युक्तिस्तु भाष्यविरोधादयुक्तैवेत्यभिप्रायकत्वाद्योगविभागाश्रयण-स्यादोषत्वादिति । यद्वा निपूर्वाद् लीङ् श्लेषण इत्यस्मान् निलीयतेऽस्मिन्निति अधिकरणेे घप्रत्यये सार्वधातुकेति गुणेऽयादेशे सति निलयशब्दनिष्पत्तिरिति द्रष्टव्यम् ॥
+
+**श्रीसुमतीन्द्रतीर्थविरचितः**
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+लक्ष्मीनारायणं नत्वा तथा मध्वादिदेशिकान् ।
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+नत्वा श्रीशं मध्वमुनिं जयार्यं गुरोर्गुरुं गुरुमप्यादरेण ।
+
+श्रीमद्गीताभाष्यटीकासुभावं वक्ष्ये शक्त्या गुरुशिक्षानुसारात् ॥
+
+श्रीमद्गीताभाष्यं व्याचिख्यासुर्जयतीर्थश्रीमच्चरणो विघ्नविघातादिप्रयोजनं स्वेष्टदेवतानमनरूपं मङ्गलमादावाचरति– गुणगणनिलयमिति ॥ वासवीसूनुं चेति पूर्णबोधं चेति आद्यद्वितीयच-शब्दसम्बन्धः । रमापतौ वासवीसूनौ च प्रथमविशेषणसमुच्चयार्थश्चाद्यश्चशब्दः । वेदव्यासस्य रमापतित्वेऽपि व्याचिख्यासितभाष्यमूलभूतगीताकर्तृत्वेन पृथङ्नमनमिति ज्ञातव्यम् । रमापतिं वासवीसूनुमित्यनयोरेकं विशेषणमेकं विशेष्यमिति वा । ग्रन्थारम्भकाले सकलवाङ्मनस-नियामिकाया रमाया वन्दनेन भाव्यम् । तस्य च पृथक् कर्तुमयोग्यत्वाद्रमाया इत्युक्तम् ॥
+
+**श्रीराघवेन्द्रतीर्थविरचितः**
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+देवोऽपि द्योतनाद्यः सुररिपुविजयादुच्चकान्त्या स्तुतोऽयं
+
+देवैस्तैरात्मभक्तैर्व्यवहितकरणात् सर्वगत्या च रत्या ।
+
+सर्वैर्दोषैर्विहीनस्त्वमितगुणतनुः सर्वसामर्थ्यपूर्णः
+
+श्रीमन्नारायणस्तं श्रुतिनुतिपरमं कृष्णगीतं नमामि ॥ १ ॥
+
+क्षीराब्धेरेत्य तीरं विधिहरमुखराशेषदेवेशनुत्या
+
+प्रीतः प्राप्तः क्षितिं यः स्वखिलगुणतनुर् भारतं भारताद्यः ।
+
+चक्रे चक्राब्जलक्ष्मारुणकरचरणस्तं बदर्यां मुनीन्द्रैः
+
+सेव्यं ब्रह्मादिविद्भिर्दशसुमतिगुरुं व्यासमीशं नमामि ॥ २ ॥
+
+तस्माच्छ्रुत्वा शुकान्तर्गतवरवपुषा भारतीड्यो सुविद्या-
+
+माद्यां वायुः प्रधानः प्रधनमुपगतान् हन्ति विष्णुद्विषो यः ।
+
+वाचा यद्वत् स्वदोष्णा स पुनरिह कलौ कृष्णगीतासुभाष्यं
+
+चक्रे भूचक्रगस्तं शरणमहमगां श्रीमदानन्दतीर्थम् ॥ ३ ॥
+
+तत्कारुण्याप्तविद्याः सुभरितहरितः पद्मनाभार्यतीर्था-
+
+दित्या यत्सम्भवन्तो हरिचरणगता मायिदैत्यान् क्षिपन्ति ।
+
+तत्पादाब्जे प्रणम्य प्रणतसुसुखदे कृष्णगीतासुभाष्यं
+
+व्याख्यास्ये तत्प्रसादान्मम मतिममलास्ते प्रसन्नाः पुनन्तु ॥ ४ ॥
+
+श्रीमद्भगवद्गीताभाष्यमारभमाणो भगवानाचार्यस् तत्प्रतिपाद्यलक्षणं श्रीभगवन्तं नारायण-मिष्टदेवतां परां नमस्कृत्य, तत्प्रणेतृत्वात्, साक्षात्स्वोपदेष्टृत्वात्, हृद्गतत्वेन सर्वविद्या-प्रवर्तकत्वेन गुरुत्वेनापि तमेव श्रीबादरायणं पृथङ्नमस्कृत्य ग्रन्थारम्भं प्रतिजानीते– देवमिति ॥ सर्वदाऽपि भगवत्प्रवणान्तःकरणैः कार्यविशेषात् पृथग्विशेषात् क्रियते । तत्कथनं सदाचारपरिपालनाय । आन् इति गुरुविशेषणम् । अकारवाच्यान् विष्णूनित्यर्थः । गीतेति कृष्णगीतैव उच्यते । तथा ‘मुख्यस्य निर्विशेषेण शब्दोऽन्येषां विशेषतः’ इति ॥ तन्मुख्यत्वं च सर्वलोकसिद्धम् ॥
+
+**श्रीजयतीर्थमुनिविरचिता**
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+गुणगणनिलयं प्रणम्य कृष्णं जगदघहननं च वासवीसूनुम् ।
+
+गुरुकुलतिलकं सुपूर्णबोधं गुरुमपि विवृणोमि गीतिकाभाष्यम् ॥
+
+श्रीमद्भगवद्गीतां व्याख्यातुकामो भगवानाचार्यः स्वेष्टदेवतात्वेन गुरुत्वेन च नारायणं नत्वा ग्रन्थारम्भं प्रतिजानीते– देवमिति ॥ ‘आन् विष्णून्’ इति बहुवचनं गुरुत्वाभिप्रायेण । ‘मुख्यस्य निर्विशेषेण शब्दः’ इति वचनाद् गीतेति भगवद्गीतोच्यते ॥
+
+**श्रीनरहरितीर्थविरचिता गीताभाष्य**
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+श्रीमद्धनुमद्भीममध्वान्तर्गतरामकृष्णवेदव्यासात्मक लक्ष्मीहयग्रीवाय नमः श्रीमदानन्दतीर्थभगवत्पादाचार्यविरचितः गीतातात्पर्यनिर्णयः ॥ श्रीगुरुभ्यो नमः हरिः ॐ ॥ गीतातात्पर्यम्- समस्तगुणसम्पूर्णं सर्वदोषविवर्जितम् । नारायणं नमस्कृत्य गीतातात्पर्यमुच्यते ॥ शास्त्रेषु भावरतं सारं तत्र नामसहस्रकम् । वैष्णवं कृष्णगीता च तज्‌ज्ञानान्मुच्यतेऽञ्जसा ॥ न भारतसमं शास्त्रं कुत एवानयोः समम् । भारतं सर्ववेदाश्च तुलामारोपिताः पुरा ॥ देवैर्ब्रझादिभिः सर्बैरृषिभिश्च समन्वितैः । व्यासस्यैवाज्ञया तत्र त्वत्यरिच्यत भारतम् ॥ महत्त्वाद्भारवत्त्वाच्च महाभारतमुच्यते । निरुक्तमस्य यो वेद सर्वपापैः प्रमुच्यते ॥ स्वयं नारायणो देवैर्ब्रझरुद्रेन्द्रपूर्वकैः । अर्थितो व्यासतें प्राप्य केवलं तत्त्वनिर्णयम् ॥ चकार पञ्चमं वेदं महाभारतसंज्ञितम् ॥ इति ब्रझाण्डे । तत्र साक्षादिन्द्रावतारमुत्तमाधिकारिणमात्मनः प्रियतमर्जुनं क्षत्रियणां विशेषतोऽपि परमधर्मं नारायणदिविट्‌तदनुबन्धिनिग्रहं?१ ?१बन्धुस्नेहादधर्मत्वेनाशङ्क्य ततो निवृत्तप्रायं स्वविहितवृत्त्या भक्त्या भगवदाराधनमेव परमो धर्मस्तद्विरुद्धः सर्वोऽप्यधर्मो भगवदधीनत्वात्वर्वस्येति बोधयति भगवान्नारायणः । सर्वञ्चैतदत्रैवावगम्यते ॥ अथ चेत्त्वं धर्म्यमिमं सङ्ग्रामं न करिष्यसि । ततः स्वधर्मं कीर्तिं च हित्वा पापमवाप्स्यसि ॥ इत्यादिना युद्धस्य स्वधर्मत्वम् । यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् । स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ॥ श्रेयाम् स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् ।
+
+सर्वं गुह्यतमं भूयः श्रृणु मे परमं वचः । इष्टोऽसि मे दृढमिति ततो वक्ष्यामि ते हितम् ॥ मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु । मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे ॥ सर्वधर्मान् परित्यज्य मामेकं शरणं व्रज । अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥ इत्यादिना स्वधर्मेणैव भगवदाराधनस्यैव कर्तव्यत्वं, तदन्यस्य त्याज्यत्वं च । नाहं वेदैर्न तपसा दानेन न चेज्यया । शक्य एवंविधो दृष्टुं दृष्टवानसि मां यथा ॥ भक्त्या त्वनन्यया शक्य अहमेवंविधोऽर्जुन । ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परन्तप ॥ (गी.११-५३-५४) इत्यादिना विष्णुभक्तेरेव सर्वसाधनोत्तमत्वं परोक्षापरोक्षज्ञानयोर्ज्ञानिनोऽपि मोक्षस्य तदधीनत्वं च । मत्कर्मकृन्मत्परमो मद्भक्तः सङ्गवर्जितः । निर्वैरः सर्वभूतेषु यः स मामेति पाण्डव ॥ (गी। ११-५५) इत्यादिना भक्तस्यापि तत्कर्म विकर्मक्यागश्च । कुरु कर्मैव तस्मात्त्वं पूर्वैः पूर्वतरं कृतम् । (गी.४-१५) इत्यादिना ज्ञानिनोऽपि भगवत्कर्म । सुदुर्दर्शमिदं रूपं दृष्टनानसि यन्मम । देवा अप्यस्य रूपस्य नित्यं दर्शनकाङ्क्षिणः ॥ (गी.११-५२) इष्टोसि मे दृढमिति ततो१ वक्ष्यामि ते हितम् । (गी.१८-६४) दैवी सम्पद्विमोक्षाय निबन्धायासुरी मते । मा शुचः सम्पदं दैवीमभिजातोऽसि पाण्डव । (गी.१६-५) महात्मानस्तु मां पार्थ दैवीं प्रकृतिमाश्रिताः । भजन्त्यनन्यमनसो ज्ञात्वा भूतादिमन्यायम् ॥ (गी.९-१३) दर्शयामास पार्थाय परमं रूपमैश्वरम् । (गी.११-९) इत्यादिनाऽर्जुनस्योत्तमाधिकारित्वमपरोक्षज्ञानित्वंच । न मे विदुः सुरगणाः प्रभवं न महर्षयः ।
+
+अहमादिर्हि देवानां महर्षीणां च सर्वशः । यो मामजमनादिं च वेत्ति लोकमहेश्वरम् । असंमूढः स मर्त्येषु सर्वपापैः प्रमुच्यते । बुद्धिर्ज्ञानमसंमोहः क्षमा सत्यं दमः शमः । (गी.१०। २-४) महर्षयः सप्त पूर्वे । (गी.१०-६) एतां विभूतिं योगं च । (गी.१०-७) अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते । इति मत्वा भजन्ते मां बुधा भावसमन्विताः । (गी.१०-८) तेषामेवानुकम्पार्थमहमज्ञानजं तमः । १नाशयामि । (गी.१०-११) तेषामहं समुद्धर्ता मृत्युसंसारसागरात् । (गी.१२-७) भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम् । सुहृदं सर्वभूतानां ज्ञात्वा मां शान्तमृच्छति । (गी.५-२९) ज्ञानं तेऽहं सविज्ञानमिदं वक्ष्याम्यशेषतः । यज्‌ज्ञात्वा नेह भूयोऽन्यज्‌ज्ञातव्यमवशिष्यते । (गी.७-२) अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा । मत्तः परतरं नान्यत्किञ्जिदस्ति धनञ्जय । मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव । (गी.७-६,७) इदं तु ते गुह्यतमं प्रवक्ष्याम्यनसूयवे । ज्ञानं विज्ञानसहितं यज्‌ज्ञात्वा मोक्ष्यसेऽशुभात् । राजविद्या राजगुह्यम् । (गी.९-१,२) मया ततमिदं सर्वं जगदव्यक्तमूर्तिना । मत्स्थानि सर्वभूतानि न चाहं तेष्ववस्थितः । भूतभृन्न च भूतस्थः । (गी.९-४,५) न त्वत्समोऽस्त्यभ्यधिकः कुतोऽन्यः । (गी.११-४३) परं भूयः प्रवक्ष्यामि ज्ञानानां ज्ञामुत्तमम् । (गी। १४-१) मम योनिर्महद्ब्रझ तस्मिन् गर्भं दधाम्यहम् । सम्भवः सर्वभूतानां ततो भवति भारत । (गी.१४-३) ब्रझणो हि प्रतिष्ठाऽहममृतस्याव्ययस्य च । शाश्वतस्य च धर्मस्य सुखस्यैकान्तिकस्य च । (गी.१४-२७) द्वाविमौ पुरुषौ लोके क्षरश्चाक्षर एव च ।
+
+क्षरः सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते ॥ उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः । यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः ॥ यस्मात्क्षरमतीतोऽहमक्षरादपि चोत्तमः । अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः ॥ योमामेवमसम्मूढो जानाति पुरुषोत्तमम् । स सरिवविद्भजति मां सर्वभावेन भारत ॥ इति गुह्यतमं शास्त्रमिदमुक्तं मयाऽनघ । एतद्बुध्वा बुदिधिमान् स्यात्कृतकृत्यश्च भारत ॥ (गी। १५। १६-२०) नमे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन । नानवाप्तमवाप्तव्यं ॥ ॥ ॥ ॥ ॥ । (गी। ३-२२) इत्यादिना सर्वस्माद्भमवतो भेदः, सर्वस्य तदधीनत्वं, १सर्वगुणपूर्णत्वं, सर्वशास्त्राणां तत्परत्वं तथा तज्‌ज्ञानादेव मोक्ष इत्यादि । अधा ते विष्णो विदुषा चिदर्घ्यः स्तोमो यज्ञश्च राघ्यो हविष्मता । (ऋ। मं। १, सू। १५६-१) पश्यन्नपीममात्मानं कुर्यात्कर्माविचारयन् । यदात्मनः सुनियतमानन्दोत्कर्षमाप्नुयात् ॥ भक्त्या प्रसन्नः परमो दद्याज्‌ज्ञानमनाकुलम् । भक्तिं च भूयसीं ताभ्यां प्रसन्नो दर्शनं व्रजोत् ॥ ततोऽपि भूयसीं भक्तिं दद्यात्ताभ्यां विमोचयेत् । मुक्तोऽपि तद्वशो नित्यं भूयोभक्तिसमन्वितः । सा१ध्यानन्दस्वरपैव भक्तिर्नैवात्र साधनम् ॥ ब्रझरुद्ररमादिभ्योऽप्युत्तमत्वं स्वतन्त्रताम् । सर्वस्य तदधीनत्वं च विज्ञाय विष्णोस्तत्राखिलाधिकः । तेनैव मोक्षो नान्येन दृष्ट्यादिस्तस्य साधनम् ॥ अधमाधिकारिणो मर्त्या मुक्तावृष्यादिकाः समाः । अधिकार्युत्तमा देवाः प्राणस्तत्रोत्तमोत्तमः ॥ नैव देवपदं प्राप्ताः ब्रझदर्शनवर्जिताः । तिरोहितं तथाप्येते श्रृण्वन्ति क्रीडयाऽथवा ॥ बहुवारतदभ्यासात्तिरोभावोऽपि नो भवेत् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
+
+भावदीपः-
+
+लक्ष्मीनारायणं नत्वा पूर्णबोधादिसद्गुरून् ।
+
+गीतातात्पर्यटीकाया भावदीपं करोम्यहम् ॥
+
+सकलवाङ्मनसदेवतेन्द्रिरोपसर्जनकभगवन्नतिरूपं मङ्गलं ग्रन्थादावाचरति ॥ इन्दिरेति ॥ एतच्च न सोख्यातिशयाय, किन्तु तदनुग्रहार्थमेवेति भावेनोक्तममन्देत्यादि । ’अशरीरः प्रज्ञात्मा’ इत्युक्तेः कथमशरीरस्य वदनाम्भोजराजहंसत्वमिति शङ्कासत्वमिति शंकानिरासायोक्तं सुन्दराकृतय इति । प्राकृतदेहनिषेधपरा श्रुतिरिति भावः ।
+
+ग्रन्थकर्तृन्नमति ॥ धर्मेति ॥ गुरुत्वाद्बहुवचनम् । एवमग्रेऽपि । प्राचीनटीकाकर्तृनर्थयते ॥ स पद्मनाभेति ॥ सूर्यकिरणसमूहो यथा लोकस्य ज्ञानाय भवति, तथैतेषां वाक्समूहो मम ज्ञानायास्तु । उत्तरार्धेऽप्यर्थद्वयं ज्ञेयम् । श्रीपद्मनाभेति पाठे यच्छब्दश्रवणात् स गोगण इति योज्यम् । अक्षोभ्यतीर्थाख्यखगुरून् नत्वा चिकीर्षितं प्रतिजानीते ॥ प्रणम्येति ॥
+
+॥ अथेति ॥ प्रतिग्रन्थव्याख्याऽऽरभ्यत इत्यारम्भार्थोऽथशब्दः । व्याख्याने बीचोक्तिरशेषेत्यादि । यथावदित्येतद्घटनायोक्तमन्यैरित्यादि । परिसमाप्त्यादीत्यादिपदेन प्रचयसङ्ग्रहः । परम्परादीत्यादिपदेन तदनुमितायाः ’प्रारिप्सितसमाप्त्यादिकामः स्वेष्टदेवतानतिं कुर्यात्’ इति श्रुतेर्ग्रहः । निबन्धनस्य कृत्योक्तिः शिष्येति । शिष्यैरप्येतदवश्यं कार्यमिति ज्ञापनार्थमित्यर्थः ।
+
+समस्तपदेनापौनरुक्त्यमाह ॥ सम्पूर्णमिति ॥ सम्मतगीतास्विति ॥ वेणुगीताभ्रमरगीतागोपिकागीताभिक्षुगीतेत्यादिरूपास्वत्यर्थः ।
+
+॥ तस्या एवेति ॥ भारतस्य वा तदन्तर्गतग्रन्थान्तरस्य वा त्यागेनेति योज्यम् । नन्वित्यादिना कृतचोद्यस्य शास्त्रेष्विति श्लोकस्थपूर्वोत्तरार्धतात्पर्योक्त्योत्तरमाह भारतस्येत्यादिना ।
+
+प्रतिनिधेः पाषाणादेः । महत्त्वं भारहेतुरित्याह ॥ महत्वात्तत एव भारेण ततत्वादिति ॥ महत्वाद्भारो महभारः । निरुक्तत्वादेव महत आ पञ्चमीसमासश्च ज्ञेयः । तेन महाभारेण ततत्वाद्व्याप्तत्वात् । महाभारोपपदात् तनोतेर्डप्रत्यय इति भावः । निर्वचनमवयवार्थकथनम् । ’एष विष्णोर्भगवतः कला भुवनपावनी’ इत्यादि पृथुं प्रति त्रषिभिरुक्तं हृदि कृत्वा शंकते ॥ पृथ्यवादिष्विति ॥ आदिपदेन बलरामकार्तवीर्यार्जुनादिग्रहः । ’आविवेश पृथुं देवः शङ्खी चक्री चतुर्भूजः’ इत, ’पृथुहैहयादयो जीवास्तेष्वाविष्टो हरिः स्वयम्’ इत्यादिवचनात्तेषां न साक्षादवतारत्वमस्तीति भावेन स्वयंशब्दार्थमाह ॥ साक्षान्नारायणेति ॥ गुह्येति ॥ भाषाद्वयं भारततात्पर्यद्वितीये व्यक्तम् । अन्यत्र पुराणेषु ॥
+
+उपोद्धातः- ॥ अनुकूलयिष्यन्निति ॥ सङ्क्षेपेणोक्ते प्रपञ्चं जिज्ञासवो भवन्तीति प्रपञ्चनेऽपि जिज्ञानाजननमत्रानुमूलनमिति भावः ॥ इति शेष इति ॥ नारायणपदानन्तरं इतिपदं कथ्यत इति पदञ्चाध्याहार्यमित्यर्थः ॥ इति स्मतेरिति ॥ ’ज्ञानेनासौ विभर्ति माम्’ इति भागवतस्मृतेरित्यर्थः ॥ अत्र ज्ञानित्वे ॥ ’नैव देवपदं प्राप्ता ब्रह्मदर्शनवर्जिताः’ । इति स्मृतेरिति भावः ॥ अत्रैवेति ॥ द्विट्तदनुबन्धिनिग्रह एवेत्यर्थः ॥ केषाञ्चिदिति ॥ दुर्योधनादीनां । भीष्मद्रोणादीनां तदनुबन्धित्वादिति भावः ॥ शास्त्रविदुषा ॥ अर्जुनेनेत्यर्थः ॥ धर्मैकदेश इति ॥ युद्धरूपे । समग्रधर्मः स्वविहितवृत्तिभगवद्भक्त्यादिरूपः ॥ मिलितमेवेति ॥ भक्तिवैराग्यादिपूर्वकं स्वविहितवृत्तिः परमधर्म इत्यर्थः । युद्धनिवृत्तिरपि परमधर्मविरुद्धत्वादधर्म एवेति तद्बोधनमपि कार्यमेवेत्यर्थः ॥ तथाभावात् ॥ धर्माधर्मभावादित्यर्थः । तद्विरुद्धमपि धर्मत्वेन नियमयति चेत् धर्मो भवत्येवेत्यत आह ॥ तस्य चेति ॥ हरेः स्वभक्त्यादिपूर्वकस्वविहितवृत्तितद्विरुद्धरूपयोरेव धर्माधर्मत्वेन नियमनोपपत्तिरित्यर्थः ॥ उक्तविधस्येति ॥ भक्तिपूर्वं स्वविहितवृत्त्या क्रियमाणस्य भगवदाराधनस्येत्यर्थः । कर्तव्यत्वे हेतुश्चतुर्थपादेन लब्ध इति भावेनाह ॥ मोक्षेति ॥ ते हितमिति मामेवैष्यसीत्याभ्यां लब्धहेत् आह हितेत्यादिना ॥ त्याज्यत्वं चेति ॥ अवगम्यत इति योज्यम् । तद्व्यनक्ति भक्त्येत्यादिना । स्वधर्मेणेत्यनुवादेन शेषमाह ॥ भक्त्या चेति संयोज्यमिति ॥ भक्त्या भगवदाराधनमेव धर्मस्तद्विरुद्धस्त्वधर्म इत्येषोर्थोऽनेन कथं लब्ध इत्यत आह ॥ कर्तव्येति ॥ परमधर्मत्वेन भक्तिर्गीतायामभिमतेति कुत इत्यतो मूलं योजयति ॥ परोक्षेति ॥ ज्ञातुं द्रष्टुं चेत्युक्तपरोक्षापरोक्षयोः प्रवेष्टुं चेत्युक्तज्ञानिमोक्षस्य च भक्त्या त्वनन्ययेति भक्त्यधीनत्वावगमादित्यर्थः ॥ अन्यथेति ॥ ज्ञानस्य श्रवणाद्यधीनत्व इत्यर्थः । शंकोत्तरत्वेन मूलार्थमाह ॥ श्रवणादेरिति ॥ उत्तमत्वस्येति ॥ तथा च सूत्रं-ऽऽपरेण च शब्दस्य ताद्विध्यं भूयस्त्वात्त्वनुबन्धःऽ’ (ब्र.सू। ३-३-५४) इति ॥ तत्रेति ॥ सर्वधर्मानिति श्लोके कर्तव्यस्य त्याज्यस्य चाभावोऽभिमत इत्यर्थः । हेयोपादेयाभावेन
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+तत्र प्रस्तोष्यमाणायां ब्रह्मविद्यायामुपोद्धातत्वेनार्जुनस्य शोकमोहादिकं निरूपणीयम्। तन्निरूपणाय सञ्जयधृतराष्ट्रसंवादनिरूपणम्। युधिष्ठिरस्य विजयहेतुं श्रीकृष्णस्य दयादिकम्, स्वपुत्रस्य पराजयहेतुं श्रीकृष्णप्रातिकूल्यमधर्मादिकं च जानन्नपि पुत्रस्नेहादाहार्यसंशयवान् धृतराष्ट्र: पृच्छति-
+
+हे सञ्जय मामकाः मम पुत्रा दुर्योधनादयः, पाण्डवाः युधिष्ठिरादयः कुरुक्षेत्रे समवेताः मिलिताः सन्तः किमकुर्वत किं कृतवन्तः ? कीदृशाः ? युयुत्सवः योद्धुमिच्छन्तः। कीदृशे कुरुक्षेत्रे ? धर्मक्षेत्रे विद्यमानधर्मस्य वर्धके, अपूर्वधर्मोत्पादके च१ एतादृशं प्राप्य धर्मार्द्रचित्ताः सन्तो युद्धान्निवृत्ताः, युद्धं कृतवन्तो वा ? यदि कृतवन्तस्तर्हि कथं कृतवन्तः? इति प्रश्नार्थः।¹ एवं कृपालोकव्यवहारनेत्राभ्यामपि हीनस्य जात्यन्धस्य² पुत्रस्नेहाभिनिविष्टस्य धृतराष्ट्रस्य प्रश्ने विदिताभिप्रायस्य सञ्जयस्यातिधार्मिकस्य प्रतिवचनमवतारयति वैशम्पायनः³ - तदस्माकमपर्याप्तम् पाण्डवानां विजयेऽसमर्थं भाति। यतोऽतिवृद्धेन भीष्मेणाभिरक्षितम्। एतेषाम् पाण्डवानां तु बलम् अस्मद्विजये पर्याप्तं समर्थं भाति। यतो यूनाभिनिविष्टेन भीमेनाभिरक्षितम्
 </details>
 </details>
 
@@ -2764,6 +3187,38 @@ Dhritarashtra said:—On the field of Kurus, which promotes righteousness, what 
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/01_dharmaxetre.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
+<details><summary>अभिनवगुप्तः - मङ्गलम्</summary>
+
+य एष विततस्फुरद्विविधभावचक्रात्मकः परस्परविभेदवान्विषयतामुपागच्छति ।  
+यदेकमयभावनावशत एत्यभेदान्वयं स शंभुरशिवापहो जयति बोधभासां निधिः ॥ १-१ ॥
+
+द्वैपायनेन मुनिना यदिदं व्यधायि सास्त्रं सहस्रशतसंमितमत्र मोक्षः ।  
+माधान्यतः फलतया प्रथितस्तदन्य- धर्मादि तस्य परिपोषयितुं प्रगीतम् ॥ १-२ ॥
+
+मोक्षश्च नाम सकलाप्रविभागरूपे सर्वज्ञसर्वकरणादिशुभस्वभावे ।  
+आकाङ्क्ष्य विरहिते भगवत्यधीशे नित्योदिते लय इयान्प्रथिः समासात् ॥ १-३ ॥
+
+यद्यप्यन्यप्रसङ्गेषु मोक्षो नामात्र गीयते ।  
+तथापि भगवद्गीताः सम्यक्तत्प्राप्तिदायिकाः ॥ १-४ ॥
+
+तास्वन्यैः प्राक्तनैर्व्याख्याः कृता यद्यपि भूयसा ।  
+न्याय्यस्तथाप्युद्यमो मे तद्गूढार्थप्रकाशकः ॥ १-५ ॥
+
+भट्टेन्दुराजादाम्नाय विविच्य च चिरं धिया ।  
+कृतोऽभिनवगुप्तेन सोऽयं गीतार्थसंग्रहः ॥ १-६ ॥
+
+अथ प्रथमोऽध्यायः
+
+विद्याविद्यात्मनोर्द्वयोरभिभाव्याभिभावकात्मकत्वं प्रदर्शयितुं प्रथमाध्यायप्रस्तावः ।  
+नह्यनुत्पन्नविद्यालेशावकाश उपदेशभाजनम् नापि निर्मूलितसमस्ताविद्याप्रपञ्चः एककोटिविश्रान्तस्य तु ततः कोटेश्च्यावयितुमशक्यत्वात् ।  
+अज्ञविपर्यस्तयोस्तु उपदेश्यत्वं यदुच्यते तत्क्वचिदेव ।  
+तथात्वौन्मुख्योपदेष्टव्येऽर्थे सन्दिग्धतैव ।  
+अत एव संशयनिर्णोदक एवोपदेश इति विद्याविद्याङ्गसंघट्टमयः संशय उच्यते ।  
+देवासुरसृष्टिश्च विद्याविद्यामयीति तत्कथोपक्रमणमेव मोक्षमार्गोपदेशनम् ।  
+ज्ञानं च प्रधानं कर्माणि चापहर्तव्यानीति कर्मणां ज्ञाननिष्ठतया क्रियमाणानामपि न बन्धकत्वमिति ज्ञानप्राधान्यम् नान्तरीयकत्वं तु कर्मणाम् न तु ज्ञानकर्मणी समशीर्षकतया समुञ्चीयेते इत्यत्र तात्पर्यम् ।  
+एवमेव च मुनेरभिप्रायं यथास्थानं प्रतिपादयिष्याम इति किमन्यैस्तत्त्वदर्शनविघ्नमात्रफलैर्वाग्जालैः ॥
+</details>
+
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 ॥1.1॥ धर्मक्षेत्र इति।  
@@ -2805,30 +3260,14 @@ Dhritarashtra said:—On the field of Kurus, which promotes righteousness, what 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥1.1॥ धर्मक्षेत्रे इत्यारभ्यस घोषो धार्तराष्ट्राणां 1।19 इत्यन्तं
-सम्बन्धः। अत्रैतदध्यायव्याख्या श्रीविठ्ठलेशप्रभुकृता बोध्या।
+॥1.1॥ धर्मक्षेत्रे इत्यारभ्यस घोषो धार्तराष्ट्राणां 1।19 इत्यन्तं सम्बन्धः। अत्रैतदध्यायव्याख्या श्रीविठ्ठलेशप्रभुकृता बोध्या।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥1.1॥ वैशम्पायनस्तु जनमेजयाय कथासङ्गतिं वक्तुं प्रथमतो
-धृतराष्ट्रसंवादमाह। तत्र धृतराष्ट्रो बहुधा पाण्डवान् धर्मपरानेवावगत्य
-बन्धलक्षणमधर्मं कथं कृतवन्त इत्यभिप्रेत्य पृच्छति। अत्र ह्येवं
-कथाप्रकारः सञ्जय आगत्य पूर्वं सेनापतिमरणं वक्ति ततो धृतराष्ट्रेण
-तत्परिदेवने कृते पश्चात्तन्निवृत्तौ सर्वा कथां विस्तारेण वदतीति। तत्र
-पाण्डवानां स्वल्पं सैन्यं स्वस्य तु महत् स्वस्य शूराश्च भूयांसः तेषां
-सर्वेषामेव पश्यतां तैरुपेक्षितो भीष्मो रणे पतितः उत पाण्डवैः प्रसह्य
-मारितः पाण्डवाश्च तादृशे क्षेत्रे पितामहावज्ञालक्षणमधर्मं कथं कृतवन्तः
-इति ज्ञातुं हे सञ्जय धर्मक्षेत्रे धर्मोत्पत्तिभूमौ कुरुक्षेत्रे मामकाः
-मत्पुत्राः पाण्डवाः पाण्डुपुत्राश्च युयुत्सवो योद्धुकामाः समवेताः
-मिलिताः किमकुर्वत किं कृतवन्तः।  
+॥1.1॥ वैशम्पायनस्तु जनमेजयाय कथासङ्गतिं वक्तुं प्रथमतो धृतराष्ट्रसंवादमाह। तत्र धृतराष्ट्रो बहुधा पाण्डवान् धर्मपरानेवावगत्य बन्धलक्षणमधर्मं कथं कृतवन्त इत्यभिप्रेत्य पृच्छति। अत्र ह्येवं कथाप्रकारः सञ्जय आगत्य पूर्वं सेनापतिमरणं वक्ति ततो धृतराष्ट्रेण तत्परिदेवने कृते पश्चात्तन्निवृत्तौ सर्वा कथां विस्तारेण वदतीति। तत्र पाण्डवानां स्वल्पं सैन्यं स्वस्य तु महत् स्वस्य शूराश्च भूयांसः तेषां सर्वेषामेव पश्यतां तैरुपेक्षितो भीष्मो रणे पतितः उत पाण्डवैः प्रसह्य मारितः पाण्डवाश्च तादृशे क्षेत्रे पितामहावज्ञालक्षणमधर्मं कथं कृतवन्तः इति ज्ञातुं हे सञ्जय धर्मक्षेत्रे धर्मोत्पत्तिभूमौ कुरुक्षेत्रे मामकाः मत्पुत्राः पाण्डवाः पाण्डुपुत्राश्च युयुत्सवो योद्धुकामाः समवेताः मिलिताः किमकुर्वत किं कृतवन्तः।  
   
-स्वपुत्राणामधर्मपरायणत्वाद्धर्मक्षेत्रेऽप्यधर्ममेव कृतवन्तः किंवा
-धर्ममिति स्वीयानां प्रश्नः पाण्डवाश्च धर्मपरायणास्तत्र धर्मक्षेत्रे
-द्रोणादीन् गुरून् कथं मारितवन्तः इति तेषां प्रश्नः। इदमेव चकारेण
-द्योतितम्यत्तेषां धर्मपरायणत्वम्। तथा चैकमरणेनैवान्यस्य
-राज्यप्राप्तिरिति निश्चित्यापि किं कृतवन्त इत्यर्थः। सञ्जयस्य
-वरप्राप्तसर्वज्ञत्वमालक्ष्य सम्बोधनम्।
+स्वपुत्राणामधर्मपरायणत्वाद्धर्मक्षेत्रेऽप्यधर्ममेव कृतवन्तः किंवा धर्ममिति स्वीयानां प्रश्नः पाण्डवाश्च धर्मपरायणास्तत्र धर्मक्षेत्रे द्रोणादीन् गुरून् कथं मारितवन्तः इति तेषां प्रश्नः। इदमेव चकारेण द्योतितम्यत्तेषां धर्मपरायणत्वम्। तथा चैकमरणेनैवान्यस्य राज्यप्राप्तिरिति निश्चित्यापि किं कृतवन्त इत्यर्थः। सञ्जयस्य वरप्राप्तसर्वज्ञत्वमालक्ष्य सम्बोधनम्।
 </details>
 </details>
 
@@ -2838,20 +3277,688 @@ Dhritarashtra said:—On the field of Kurus, which promotes righteousness, what 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-**॥1.1॥** इह खलु सकललोकहितावतारः सकलवन्दितचरणः परमकारुणिको भगवान्
-देवकीनन्दनस्तत्त्वाज्ञानविजृम्भितशोकमोहविभ्रंशितविवेकतया
-निजधर्मत्यागपरधर्माभिसंधिपरमर्जुनं धर्मज्ञानरहस्योपदेशप्लवेन
-तस्माच्छोकमोहसागरादुद्दधार। तमेव भगवदुपदिष्टमर्थं कृष्णद्वैपायनः सप्तभिः
-श्लोकशतैरुपनिबबन्ध। तत्र च प्रायशः श्रीकृष्णमुखनिःसृतानेव श्लोकानलिखत्
-कांश्चित्तत्संगतये स्वयं व्यरचयत्। यथोक्तं गीतामाहात्म्ये गीता सुगीता
-कर्तव्या किमन्यैः शास्त्रविस्तरैः। या स्वयं पद्मनाभस्य
-मुखपद्माद्विनिःसृता॥ इति। तत्र तावद्धर्मक्षेत्र इत्यादिना  
+**॥1.1॥** इह खलु सकललोकहितावतारः सकलवन्दितचरणः परमकारुणिको भगवान् देवकीनन्दनस्तत्त्वाज्ञानविजृम्भितशोकमोहविभ्रंशितविवेकतया निजधर्मत्यागपरधर्माभिसंधिपरमर्जुनं धर्मज्ञानरहस्योपदेशप्लवेन तस्माच्छोकमोहसागरादुद्दधार। तमेव भगवदुपदिष्टमर्थं कृष्णद्वैपायनः सप्तभिः श्लोकशतैरुपनिबबन्ध। तत्र च प्रायशः श्रीकृष्णमुखनिःसृतानेव श्लोकानलिखत् कांश्चित्तत्संगतये स्वयं व्यरचयत्। यथोक्तं गीतामाहात्म्ये गीता सुगीता कर्तव्या किमन्यैः शास्त्रविस्तरैः। या स्वयं पद्मनाभस्य मुखपद्माद्विनिःसृता॥ इति। तत्र तावद्धर्मक्षेत्र इत्यादिना  
   
-विषीदन्निदमब्रवीदित्यन्तेन ग्रन्थेन श्रीकृष्णार्जुनसंवादप्रस्तावाय कथा
-निरूप्यते **धर्मक्षेत्र इति।** भो संजय धर्मभूमौ कुरुक्षेत्रे मत्पुत्राः
-पाण्डुपुत्राश्च युयुत्सवो योद्धुमिच्छन्तः समवेता मिलिताः सन्तः किं
-कृतवन्तः।  
+विषीदन्निदमब्रवीदित्यन्तेन ग्रन्थेन श्रीकृष्णार्जुनसंवादप्रस्तावाय कथा निरूप्यते **धर्मक्षेत्र इति।** भो संजय धर्मभूमौ कुरुक्षेत्रे मत्पुत्राः पाण्डुपुत्राश्च युयुत्सवो योद्धुमिच्छन्तः समवेता मिलिताः सन्तः किं कृतवन्तः।  
   
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/01_dharmaxetre.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+गौरांशुकः सत्-कुमुद-प्रमोदी स्वाभिख्यया गोस्-तमसो निहन्ता । श्री-कृष्ण-चैतन्य-सुध-निधिर् मे मनो ऽधितिष्ठन् स्वरतिं करोतु ॥
+
+प्राचीन-वाचः सुविचार्य सो ऽहम् अज्ञो ऽपि गीतामृत-लेश-लिप्सुः । यतेः प्रभोर् एव मते तद् अत्र सन्तः क्षमध्वं शरणागतस्य ॥
+
+इह खलु सकल-शास्त्राभिमत-श्रीमच्-चरण-सरोज-भजनः स्वयं भगवान् नराकृति-पर-ब्रह्म-श्री-वसुदेव-सूनुः साक्षाच्-छ्री-गोपाल-पुर्याम् अवतीर्यापार-परमातर्क्य-प्रापञ्चिक-सकल-लोचन-गोचरीकृतो भवाब्धि-निमज्जमानान् जगज्-जनान् उधृत्य स्व-सौन्दर्य-माधुर्यास्वादनया स्वीय-प्रेम-महाम्बुधौ निमज्जयामास ।
+
+शिष्ट-रक्षा दुष्ट-निग्रह-व्रत-निष्ठा-महिष्ठ-प्रतिष्ठो ऽपि भुवो भार-दुःखापहार-मिषेण दुष्टानाम् अपि स्व-द्वेष्टॄणाम् अपि महा-संसार-ग्रासीभूतानाम् अपि मुक्ति-दान-लक्षणं परम-रक्षणम् एव कृत्वा स्वान्तर्धानोत्तर-काल-जनिष्यमाणान् अनाद्य्-अविद्या-बन्ध-निबद्न्हन-शोक-मोहाद्याकुलान् अपि जीवान् उद्धर्तुं शास्त्र-कृन्-मुनि-गण-गीयमान-यशश् च धर्तुं स्व-प्रिय-सखं तादृश-स्वेच्छा-वशाद् एव रण-मूर्धन्य् उद्भूत-शोक-मोहं श्रीमद्-अर्जुनं लक्ष्यीकृत्य काण्ड-त्रितयात्मक-सर्व-वेद-तात्पर्य-पर्यवसितार्थ-रत्नालङ्कृतं श्री-गीता-शास्त्रम् अष्टादशाध्यायम् अन्तर्भूताष्टादश-विद्यं साक्षाद् विद्यमानीकृतम् इव परम-पुरुषार्थम् आविर्भावयाम्बभूव ।
+
+तत्राध्यायानां षट्केनन् प्रथमेन निष्काम-कर्म-योगः । द्वितीयेन भक्ति-योगः । तृतीयेन ज्ञान-योगो दर्शितः । तत्रापि भक्ति-योगस्यातिरहस्यत्वाद् उभय-सङ्जीवकत्वेनाभ्यर्हितत्वात् सर्व-दुर्लभत्वाच् च मध्यवर्तीकृतः । कर्म-ज्ञानयोर् भक्ति-राहित्येन वैयर्थ्यात् ते द्वे भक्ति-मिश्रे एव सम्मतीकृते ।
+
+भक्तिस् तु द्विविधा केवला प्रधानीभूता च । तत्राद्या स्वत एव परम-प्रबला । ते द्वे कर्म-ज्ञाने विनैव विशुद्ध-प्रभावती अकिञ्चना अनन्यादि-शब्द-वाच्या । द्वितीया तु कर्म-ज्ञान-मिश्रेत्य् अखिलम् अग्रे विवृतीभविष्यति ।
+
+अथार्जुनस्य शोक-मोहौ कथम्भूताव् इत्य् अपेक्षायां महाभारत-वक्ता श्री-वैशम्पायनो जनमेजयं प्रति तत्र भीष्म-पर्वणि कथाम् अवतारयति धृतराष्ट्र उवाच इति । कुरुक्षेत्रे युयुत्सवो युद्धार्थं सङ्गता मामका दुर्योधनाद्याः पाण्डवाश् च युधिष्ठिरादयः किं कृतवन्तस् तद् ब्रूहि । ननु युयुत्सव इति त्वं ब्रवीष्य् एवातो युद्धम् एव कर्तुम् उद्यतास् ते तद् अपि किम् अकुर्वतेति केनाभिप्रायेण पृच्छसीत्य् अत आह धर्मक्षेत्र इति । कुरुक्षेत्रं देव-यजनम् इति श्रुतेस् तत्-क्षेत्रस्य धर्म-प्रवर्तकत्वं प्रसिद्धम् ।
+
+अतस् तत्-संसर्ग-महिम्ना यद्य् अधर्मिकाणाम् अपि दुर्योधनादीनां क्रोध-निवृत्त्या धर्मे मतिः स्यात् । पाण्डवास् तु स्वभावत एव धार्मिकास् ततो बन्धु-हिंसनम् अनुचितम् इत्य् उभयेषाम् अपि विवेके उद्भूते सन्धिर् अपि सम्भाव्यते । ततश् च ममानन्द एवेति सञ्जयं प्रति ज्ञापयितुम् इष्टो भावो बाह्यः । आभ्यन्तरस् तु सन्धौ सति पूर्ववत् सकण्टकम् एव राज्यं मद्-आत्मजानाम् इति मे दुर्वार एव विषादः । तस्माद् अस्माकीनो भीष्मस् त्व् अर्जुनेन दुर्जय एवेत्य् अतो युद्धम् एव श्रेयस् तद् एव भूयाद् इति तु तन्-मनोरथोपयोगी दुर्लक्ष्यः ।
+
+अत्र धर्म-क्षेत्रे इति क्षेत्र-पदेन धर्मस्य धर्मावतारस्य सपरिकर-युधिष्ठिरस्य धान्यस्थानीयत्वम् । तत्-पालकस्य श्री-कृष्णस्य कृषि-बल-स्थानीयत्वम् । कृष्ण-कृत-नाना-विध-साहाय्यस्य जल-सेचन-सेतु-बन्धनादि-स्थानीयत्वम् । श्री-कृष्ण-संहार्य-दुर्योधनादेर् धान्य-द्वेषि-धान्याकार-तृण-विशेष-स्थानीयत्वं च बोधितं सरस्वत्या ॥१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+सत्यानन्ताचिन्त्य-शक्त्य्-एक-पक्षे सर्वाध्यक्षे भक्त-रक्षातिदक्षे । श्री-गोविन्दे विश्व-सर्गादि-कण्डे पूर्णानन्दे नित्यम् आस्तां मतिर् मे ॥
+
+अज्ञान-नीरधिर् उपैति यया विशेषं भक्तिः परापि भजते परिपोषम् उच्चैः । तत्त्वं परं स्फुरति दुर्गमम् अप्य् अजस्रं साद्गुण्य-भृत् स्वरचितां प्रणमामि गीताम् ॥
+
+अथ सुख-चिद्-घनः स्वयं भगवान् अचिन्त्य-शक्तिः पुरुषोत्तमः स्व-सङ्कल्पायत्त-विचित्र-जगद्-उदयादि-विरिञ्च्य्-आदि-सञ्चिन्त्य-चरणः स्व-जन्मादि-लीलया स्व-तुल्यान् सहाविर्भूतान् पार्षदान् प्रहर्षयंस् तयैव जीवान् बहून् अविद्याशार्दूलीवदनाद् विमोच्य स्वान्तर्धानोत्तर-भाविनो ऽन्यानुद्दिधीर्षुर् आहव-मूर्ध्नि स्वात्म-भूतम् अप्य् अर्जुनम् अवितर्क्य-स्व-शक्त्या समोहम् इव कुर्वन् तन्-मोह-विमार्जनापदेशेन सपरिकर-स्वात्म-याथात्म्यैक-निरूपिकां स्व-गीतोपनिषदम् उपादिशत् ।
+
+तस्यां खल्व् ईश्वर-जीव-प्रकृति-काल-कर्माणि पञ्चार्था वर्ण्यन्ते । तेषु विभु-संविद् ईश्वरः । अणु-संविज् जीवः । सत्त्वादि-गुण-त्रयाश्रयो द्रव्यं प्रकृतिः । त्रैगुण्य-शून्यं जड-द्रव्यं कालः । पुं-प्रयत्न-निष्पाद्यम् अदृष्टादि-शब्द-वाच्यं कर्मेति ।
+
+तेषां लक्षणानि । एष्व् ईश्वरादीनि चत्वारि नित्यानि । जीवादीनि त्व् ईश्वर-वश्यानि । कर्म तु प्राग्-अभाववद् अनादि विनाशि च । तत्र संवित्-स्वरूपो ऽपीश्वरो जीवश् च संवेत्तास्मद्-अर्थश् च - विज्ञानम् आनन्दं ब्रह्म, यः सर्वज्ञः सर्ववित्, मन्ता बोद्धा कर्ता विजानात्मा पुरुषः, इत्य् आदि श्रुतेः । सो ऽकामयत बहु स्याम्, सुखम् अहम् अस्वाप्सं न किञ्चिद् अवेदिषम् इत्य् आदि श्रुतेश् च । न चोभयत्र महत्-तत्त्व-जातो ऽयम् अहङ्कारः ।
+
+तदा तस्यानुत्पत्तेर् विलीनत्वाच् च । स च स च कर्ता भोक्ता सिद्धः सर्वज्ञः सर्व-वित् कर्ता बोद्धा इति पदेभ्यः । अनुभवितृत्वं कह्लु भोक्तृत्वं सर्वाभ्युपगतम् । सो ऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता इति श्रुतेस् तूभयोस् तत् प्रव्यक्तम् । यद्यपि संवित्-स्वरूपात् संवेत्तृत्वादि नान्यत् प्रकाश-स्वरूपाद् रवेर् इव प्रकाशकत्वादि, तथापि विशेष-सामर्थ्यात् तद्-अन्यत्व-व्यवहारः । विशेषश् च भेद-प्रतिनिधिर् न भेदः । स च भेदाभावे ऽपि भेद-कार्यस्य धर्म-धर्मि-भावादि-व्यवहारस्य हेतुः ।सत्ता सती भेदो भिन्नः कालः सर्वदास्तीत्य् आदिषु विद्वद्भिः प्रतीतः । तत्-प्रतीत्य्-अन्यथानुपपत्त्या - एवं धर्मान् पृथक् पश्यंस् तान् एवानुविधावति इति श्रुत्या च सिद्धः । इह हि ब्रह्म-धर्मान् अभिधाय तद्-भेदः प्रतिषिध्यते ।
+
+न खलु भेद-प्रतिनिधेस् तस्याप्य् अभावे धर्म-धर्मि-भाव-धर्म-बहुत्वे शक्ये वक्तुम् इत्य् अनिच्छुभिर् अपि स्वीकार्याः स्युः त इमे ऽर्थाः शास्त्रे ऽस्मिन् यथास्थानम् अनुसन्धेयाः । इह हि जीवात्म-परमात्म-तद्-धाम तत्-प्राप्त्य्-उपायानां स्वरूपाणि यथावन् निरूप्यन्ते । तत्र जीवात्म-याथात्म्य-परमात्म-याथात्म्योपयोगितया परमात्म-याथात्म्यं तु तद्-उपासनोपयोगितया प्रकृत्यादिकं तु परमात्मनः स्रष्टुर् उपकरणतयोपदिश्यते ।
+
+तद्-उपायाश् च कर्म-ज्ञान-भक्ति-भेदात् त्रेध । तत्र श्रुत-तत्-तत्-फलनैर् अपेक्षेण कर्तृत्वाभिनिवेश-परित्यागेन चानुष्ठितस्य स्व-विहितस्य कर्मणः हृद्-विशुद्धि-द्वारा ज्ञान-भक्त्योर् उपकारित्वात् परम्परया तत्-प्राप्ताव् उपायत्वम् । तच् च श्रुति-विहित-कर्म हिंसा-शून्यम् अत्र मुख्यम् । मोक्ष-धर्मे पिता-पुत्रादि-संवादात् हिंसावत् तु गौणं विप्रकृष्टत्वात् तयोस् तु साक्षाद् एव तथात्वम् ।
+
+ननु, तथानुष्ठितेन कर्मणा हृद्-विशुद्ध्या ज्ञानोदयेन मुक्तौ सत्यां भक्त्या को विशेषः । उच्यते, ज्ञानम् एव किञ्चिद् विशेषाद् भक्तिर् इति । निर्णिमेष-वीक्षण-कटाक्ष-वीक्षण-वदनयोर् अन्तरं चिद्-विग्रहतयानुसन्धिर् ज्ञानं तेन तत् सालोक्यादिः । विचित्र-लीला-रसाश्रयतयानुसन्धिस् तु भक्तिस् तया क्रोडीकृत-सालोक्यादि-तद्-वरीवस्यानन्द-लाभः पुमर्थः । भक्तेर् ज्ञानत्वं तु "सच्-चिद्-आनन्दैक-रसे भक्ति-योगे तिष्ठति" इति श्रुतेः सिद्धम् ।
+
+तद् इदं श्रवणादि-भावादि-शब्द-व्यपदिष्टं दृष्टम् । ज्ञानस्य श्रवणाद्याकारत्वं चित्-सुखस्य विष्णोः कुन्तलादि-प्रतीकत्ववत् प्रत्येतव्यम् इति वक्ष्यामः । षट्-त्रिके ऽस्मिन् शास्त्रे प्रथमेन षट्केनेश्वरांशस्य जीवस्यांशीश्वर-भक्त्य्-उपयोगि-स्वरूप-दर्शनम् । तच् चान्तर्-गत-ज्ञान-निष्काम-कर्म-साध्यं निरूप्यते । मध्येन परम-प्राप्यस्यांशीश्वरस्य प्रापणी भक्तिस् तन्-महिम-धी-पूर्विकाभिधीयते । अन्त्येन तु पूर्वोदितानाम् एवेश्वरादीनां स्वरूपाणि परिशोध्यन्ते । त्रयाणां षट्कानां कर्म-भक्ति-ज्ञान-पूर्वता-व्यपदेशस् तु तत्-तत्-प्राधान्येनैव । चरमे भक्तेः प्रतिपत्तेश् चोक्तिस् तु रत्न-सम्पुटोर्ध्व-लिखित-तत्-सूचक-लिपि-न्यायेन ।
+
+अस्य शास्त्रस्य श्रद्धालुः सद्-धर्म-निष्ठो विजितेन्द्रियो ऽधिकारी । स च स-निष्ठ-परिनिष्ठित-निरपेक्ष-भेदात् त्रिविधः । तेषु स्वर्गादि-लोकान् अपि दिदृक्ष्र् निष्ठया स्व-धर्मान् हर्य्-अर्चन-रूपान् आचरन् प्रथमः । लोक-सञ्जिघृक्षया तान् आचरन् हरि-भक्ति-निरतो द्वितीयः । स च स च साश्रमः । सत्य-तपो-जपादिभिर् विशुद्ध-चित्तो हर्य्-एक-निरतस् तृतीयो निराश्रमः । वाच्य-वाचक-भावः सम्बन्धः । वाच्य उक्त-लक्षणः श्री-कृष्णः । वाचकस् तद्-गीता-शास्त्रं तादृशः सो ऽत्र विषयः । अशेष-क्लेश-निवृत्ति-पूर्वकस् तत्-साक्षात्-कारस् तु प्रयोजनम् इत्य् अनुबन्ध-चतुष्टयम् । अत्रेश्वरादिषु त्रिषु ब्रह्म-शब्दो ऽक्षर-शब्दश् च बद्ध-जीवेषु तद्-देहेषु च क्षर-शब्दः । ईश्वर-जीव-देहे मनसि बुद्धौ धृतौ यत्ने चात्म-शब्दः । त्रिगुणायां वासनायां शीले स्वरूपे च प्रकृति-शब्दः । सत्ताभिप्राय-स्वभाव-पदार्थ-जन्मसु क्रियास्व् आत्मसु च भाव-शब्दः । कर्मादिषु त्रिषु चित्त-वृत्ति-निरोधे च योग-शब्दः पठ्यते । एतच् छास्त्रं खलु स्वयं भगवतः साक्षाद् वचनं सर्वतः श्रेष्ठं -- गीता सुगीता कर्तव्या किम् अन्यैः शास्त्र-विस्तरैः । या स्वयं पद्मनाभस्य मुख-पद्माद् विनिःसृता ॥ इति पाद्मात् ।
+
+धृतराष्ट्रादि-वाक्यं तु तत्-सङ्गति-लाभाय द्वैपायनेन विरचितम् । तच् च लवणाकर-निपात-न्यायेन तन्-मयम् इत्य् उपोद्घातः ।
+
+सङ्ग्राम-मूर्ध्नि संवादो यो ऽभूद् गोविन्द-पार्थयोः । तत्-सङ्गत्यै कथां प्राख्याद् गीतासु प्रथमे मुनिः ॥
+
+इति तावद् भगवद्-अर्जुन-संवादं प्रस्तौतुं कथा निरूप्यते। धर्मक्षेत्रे इत्य् आदिभिः सप्त-विंशत्या । तद्-भगवतः पार्थ-सारथ्यं विद्वान् धृतराष्ट्रः स्व-पुत्र-विजये सन्दिहानः सञ्जयं पृच्छतीत्य् आह । जन्मेजयं प्रति वैशम्पायनः धृतराष्ट्र उवाचेति । युयुत्सवो योद्धुम् इच्छवो मामका मत्-पुत्राः पाण्डवाश् च कुरुक्षेत्रे समवेताः किम् अकुर्वतेति ।
+
+ननु युयुत्सवः समवेता इति त्वम् एवात्थ्य ततो युधेरन्न् एव पुनः किम् अकुर्वतेति कस् ते भाव इति चेत्, तत्राह - धर्मक्षेत्र इति । "यद् अनु कुरुक्षेत्रं देवानां देव-यजनं सर्वेषां भूतानां ब्रह्म-सदनम् इत्य् आदि-श्रवणाद् धर्म-प्ररोहि-भूमि-भूतं कुरुक्षेत्रं प्रसिद्धम् । तत्-प्रभावाद् विनष्ट-विद्वेषा मत्-पुत्राः किं पाण्डवेभ्यस् तद्-राज्यं दातुं निश्चिक्युः । किं वा, पाण्डवाः सदैव धर्म-शीला धर्म-क्षेत्रे तस्मिन् कुल-क्षय-हेतुकाद् अधर्माद् भीता वन-प्रवेशम् एव श्रेयो विममृशुर् इति । हे सञ्जयेति व्यास-प्रसादाद् विनष्ट-राग-द्वेषस् त्वं तथ्यं वदेत्य्-अर्थः । पाण्डवानां मामकत्वानुक्तिर् धृतराष्ट्रस्य तेषु द्रोहम् अभिव्यनक्ति । धान्य-क्षेत्रात् तद्-विरोधिनां धान्याभासानाम् इव धर्म-क्षेत्रात् तद्-विरोधिनां धर्माभासानां त्वत्-पुत्राणाम् अपगमो भावीति धर्म-क्षेत्र-शब्देन गीर्-देव्या व्यज्यते ॥१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/01_arjuna-viShAda-yogaH/01_dharmaxetre.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+श्रीकेशवाचार्यविरचिता-तत्त्वप्रकाशिकाटीका यो मायागुणदोषलेशरहितः स्वाभाविकैः सद्गुणैः स्वातन्त्र्याखिलविज्ञताद्यगणितैर्युक्तोऽब्जजादिस्तुतः ॥ भक्ताभीष्टप्रदो रमैकरमणो वेदैकगम्यो हि यः तं वन्दे मनसा गिरा च शिरसा गोपीप्रियं श्रीहरिम् ।  
+यस्य श्रीकरुणार्णवस्य करुणालेशेन बालो ध्रुवः स्वेष्टं प्राप्य समार्थ्यधाम समगाद्रङ्कोऽप्यविन्दच्छ्रियम् ॥ याता मुक्तिमजामिलादिपतिताः शैलोऽपि पूज्योऽभवत् तं श्रीमाधवमाश्रितेष्टदमहं नित्यं शरण्यं भजे ।
+
+अथ स्वभावतोऽपास्ताखिलाविद्याक्लेशकर्मजन्मादिषड्भावसत्त्वादिगुणकार्यसम्बन्धः सत्यज्ञानानन्तस्वरूपो ज्ञानशक्तिबलैश्वर्यतेजोवीर्यवात्सल्यौदार्यकारुण्यक्षमादयामाधुर्यलावण्यमार्दवाद्यनन्तकल्याणगुणमहोदधिः समस्तक्षेत्रज्ञप्रकृतिका लकर्मनियन्ता अतिशयसाम्यवर्जितो विष्वक्सेनगरुडादिनित्यमुक्तैर्निषेवितो ब्रह्मरुद्रेन्द्राद्यचिन्त्यमहिमा तद्वन्द्यो वेदान्तैकवेद्यो जगज्जन्मादिहेतुः प्रणतार्त्तिक्षपणस्वभावः उभयविभूतिर्भगवान्श्रीपुरुषोत्तमो देवासुरसंग्रामनिहतावनितलावतीर्णराजन्य रूपदैत्यदानवचमूबृन्द्राक्रान्तभूभूरिभारोत्तरणाय ब्रह्मरुद्रादिदेवतावृन्दैः स्तोत्राराधनप्रार्थितो भूभारोत्तरणाय यादवकुल आविर्बभूवेति सर्वजनप्रसिद्धं भगवदवतारप्रयोजनं । नैतद्भगवतो मुख्यं तात्पर्यं यतस्तस्य वराहपृथुपरशुरामादिवदंशकलामात्रेणापि भूभारमपहर्तुं समर्थत्वात् ऽपृथिवीं चान्तरिक्षं च दिवं च पुरुषोत्तमः । विचेष्टयति भूतानि क्रीडन्निव सनातनः ॥ कालचक्रं जगच्चक्रं युगचक्रं च केशवः । आत्मयोगेन भगवान्परिवर्तयतेऽनिशम् ॥ कालस्य च हि मृत्योश्च जङ्गमस्थावरस्य च । ईशते भगवान्नेकः सत्यमेतद्ब्रवीमि ते ऽ इति महाभारतोक्तात्यद्भुतप्रभावस्य भगवतोऽचिन्त्यशक्तेर्न केवलं भूभारहरणायैवाविर्भावः । किन्तु अक्षपादकणादसाङ्ख्यजैमिन्यादिभिः शास्त्रकृद्भिर्हिरण्यगर्भपाशुपतसौरगाणपतमतावादिभिश्च प्रणीतैः, परतत्त्वापह्नवपरैरन्यविषयैः शास्त्रैः स्वभक्तिज्ञानहीनान्सङ्कीर्णमतीन् जीवान्वीक्ष्य कृष्णद्वैपायनरूपेण परतत्त्वप्रकाशकशारीरकमीमांसादिसच्छास्त्रनिरूपणेनोक्तमतानि निरस्तानि ।
+
+तथापि भागवतधर्मविरोध्यासुरराजन्यप्राये लोके भागवतधर्मप्रवृत्त्यभावमेवान्वीक्ष्य भवाब्धिपतितजनता तत्तरणासाधारणोपायस्वज्ञानभक्तिप्रवृत्त्यर्थं कलिमलापहरण्यतिमानुषाणि कर्माणि कर्तुं स्वदर्शने चातकवदत्युत्कण्ठितचेतसां स्वाश्रितानन्यरसिकभक्तानां नन्दयशोदागोपीगोपाक्रूरोद्धवादीनामतिकमनीयमाधुर्यलावण्यादिगुणनिधिमूर्त्तिदर्शनमधुरालापमनोहरलीलाभिर्मनोऽभिलाषपूर्त्त्यर्थं च भूभारोद्धरणव्याजेन वसुदेवदेवकीभक्तिवशीभूतोऽजहद्गुणशक्तिः पूर्णानन्दरूपेणैव तयोः पुत्रभावेनाविर्बभूव । तथोक्तं श्रीभागवते कुन्तीस्तुतौ पक्षान्तराण्युपन्यस्य ऽभवेऽस्मिन् क्लिश्यमानानामविद्याकामकर्मभिः । श्रवणस्मरणाहीणि करिष्यन्निति केचनऽ इत्युक्तत्वा तच्छ्रवणादिफलकथनेनास्यैव पक्षस्य सिद्धान्तितत्वात् । तत्र स्वस्वरूपज्ञानोपदेशेन तावद्भिन्नन्य नन्दव्रजं गत्वा नन्दयशोदादीन्सुखयित्वा पूतनादिकेश्यन्तासुरसंहरणवत्सपालनकालियदमनगोवर्द्धनोद्धरणरासलीलादिव्याजेन चतुर्मुखसहस्राक्षपुष्पधन्वादिगर्वापहररूपां निरङ्कुशां पारमेश्वरीं लीलां विधाय लीलयैव कंसादीन्निहत्य पितृविमोचनं गुरोर्विद्याग्रहणं तत्सुतप्रदानेनानृण्यरूपस्वधर्मं च प्रदर्श्य यवनान्निहत्य द्वारकामेत्य तत्र रुक्मिणीहरणमहोक्षदमननरकासुरसंहरणादिनानाश्चर्यविवाहान्कृत्वा यादवकुन्तीसुतादिस्वभक्तोत्कर्षं दर्शयितुं भक्तिकण्टकान् पौण्ड्रकजरासन्धचैद्यशाल्वादीन्भूभाररूपान्हतवान् । अवशिष्टं भूभारमपाकर्तुं दुर्योधनार्जुनभीमादीन्निमित्तीकृत्य महाभारतयुद्धारम्भं कारयामास ।
+
+तत्र स्वप्रियभक्तकुन्तीसुतानुकम्पयाऽर्जुनसारथ्यमङ्गीकृतवान् तदोभयसैन्यमध्ये स्वजनबन्धुगुरुवधपातकभयेन युद्धान्निवृत्य रथोपाविष्टं युद्धकरणे कुलघ्नतारूपो महान्दोषो, युद्धत्यागे स्वधर्महानिः स्यादित्युभयथाऽप्यनिष्टमेव कथं मे श्रेयः स्यादिति शोकमोहसागरे निमग्नमर्जुनमुपलक्ष्य सर्वमुमुक्षुभक्तानुकम्पया ज्ञानकर्मोपासनात्मकत्रिकाण्डविषयकसकलवेदसारभूतगीताशास्त्रोपदेशैस्तत उज्जहार । तच्च स्वयमेवार्जुनो वक्ष्यति ऽनष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाऽच्युत । स्थितोऽस्मि गतसन्देहः करिष्ये वचनं तव ऽ इति । तच्च गीताशास्त्रं पञ्चचत्वारिंशदधिकसप्तशतश्लोकैर्महाभारते भगवता व्यासेन निबद्धं । तदुक्तं भीष्मपर्वणि ऽ षट्शतानि सविंशानि श्लोकानां प्राह केशवः। अर्जुनः सप्तपञ्चाशत्सप्तषष्टिं तु सञ्जयः ॥ धृतराष्ट्रः श्लोकमेकं गीताया मानमुच्यतेऽ । तत्र शोकनिवृत्तिकारणमात्मस्वरूपगुणादियाथात्म्यज्ञानमेव “ तरति शोकमात्मवित् ” इति श्रुतेः । आत्मा द्विविधः ऽजीवात्मपरमात्मभेदात् । तत्र जीवक्षेत्रज्ञपुरुषादिशब्दाभिधेयो ज्ञानस्वरूपो ज्ञातृत्वादिधर्माश्रयः सर्वदा परमेश्वरायत्तस्वरूपस्थितिप्रवृत्तिकोऽणुपरिमाणकः प्रतिशरीरं भिन्नो बन्धमोक्षार्ह आद्यः । तद्बन्धहेतुः सत्त्वादिगुणमयप्रधानप्रकृतिमायादिशब्दवाच्यं देहेन्द्रियादिरूपेण परिणतमचेतनद्रव्यम् । सर्वज्ञः सर्वशक्तिः सत्यज्ञानानन्तस्वरूपः सर्वात्मा प्रकृतिपुरुषकर्मकालनियन्ताऽतिशयसाम्यरहितः सर्वाऽऽराध्यः स्वतन्त्रसत्ताश्रयः सर्वत्रैकस्वरूपो हरिनारायणादिशब्दाभिधेयः परब्रह्मभूतो भगवान् वासुदेवो द्वितीयः ।
+
+तत्प्राप्यसाधारणहेतुस्तदनन्यभक्तियोग इति साक्षाद्भगवतोपदिष्टं तदेतदध्यायषट्कत्रयात्मकं गीताशास्त्रमप्रामाण्यकारणबुद्धिमान्यदुराग्रहादिदोषचतुष्टयशून्यत्वात्सर्वविदुषां प्रमाणतममत एव तस्य सर्वशास्त्रश्रेष्ठत्वमुक्तं वाराहे ऽ सारथ्यमर्जुनस्यादौ कुर्वन्गीतामृतं ददौ । लोकत्रयोपकाराय तस्मै कृष्णात्मने नमः ॥ संसारसागरं घोरं तर्तुमिच्छति यो नरः । गीतानावं समारुह्य पारं याति सुखेन सः ॥ गीताज्ञानं श्रुतं नैव सदैवभ्यासयोगतः । मोक्षमिच्छति मूढात्मा याति बालस्य हास्यताम् ॥ ये शृण्वन्ति पठन्ति च गीताशास्त्रमहर्निशम् । न ते वै मानुषा ज्ञेया देवरूपा न संशयः ॥ धिक्तस्य मानुषं देहं धिग्ज्ञानं धिक्कुलीनताम् । गीतार्थं यो न जानाति नाधमस्तत्परो जनः ॥ गीतागीतं न यज्ज्ञानं तद्विद्ध्यासुरसंमतम् । तन्मोघं धर्मरहितं वेदवेदान्तगर्हितम् ॥ तस्माद्धर्ममयी गीता सर्वज्ञानप्रयोजिका । सर्वशास्त्रमयी यस्मात्तस्माद्गीता विशिष्यते ॥ऽ इत्यादिना । अत एव बहुभिराचार्यैः स्वस्वमतानुसारेण व्याख्यातमिदं शास्त्रं परन्तु तेषां सर्वज्ञत्वाभावात्तद्व्याख्यानानां शास्त्रविरुद्धांशेनापि युक्तत्वान्न सर्वमुमुक्षूपादेयत्वं, किन्तु ऽ उदयव्यापिनी ग्राह्या कुले तिथिरुपोषगे । निम्बार्को भगवान्येषषां वाञ्छितार्थप्रदायकः ऽ इति भविष्यपुराणे श्रीव्यासवचनाच्छ्रीनिएवार्काचार्यस्यैव भगवच्छब्दाभिहितत्वेन सर्वज्ञत्वात्सर्वेभ्यः प्राचीनाचार्यत्वाच्च तद्व्याख्यानस्यैव सर्वश्रुतिसूत्राविरुद्धत्वेन परमश्रेयोऽर्थिभिरुपादेयत्वं ।
+
+तस्य त्वतिगम्भीरार्थतया शारीरकमीमांसादिसर्ववेदान्तोक्तसाधनसम्पन्नसूक्ष्मबुद्ध्यधिकारकित्वेन मन्दमतीनां तत्र प्रवेशानर्हत्वात्तेषां तदर्थजिज्ञासूनामल्पप्रयत्नानां मुमुक्षूणामुपकारायञ्ञसा तदुक्तार्थोपलब्धये तच्चरणस्मरणैकबलेन तत्कृपालब्धतदुक्तसिद्धान्तेन मया श्रीभगवद्गीताटीका सुगमा तत्त्वप्रकाशिकाभिधा यथामति विधीयते । तया श्रीवासुदेवो भगवान्प्रसीदतु । तत्र तावद् ऽ अशोच्यानन्वशोचस्त्वम्ऽ इत्यारभ्यार्जुनस्य शोकमोहापनोदाय भगवदुपदेशं वर्णयितुमर्जुनस्य सहेतुकशोकदर्शनाय प्रथमाध्याय्यारम्भः । तत्र च स्वपुत्रजयाभिलाषी नष्टदृष्टिरर्जुनस्य गिरीशतोषणदिव्यास्त्रलाभो घोषयात्रायां दुर्योधनस्य गन्धर्वेभ्यो मोचनं विराटनगर उत्तरगोग्रहे कौरवोषणीषादिहरणमित्यादिवहुशः श्रुताद्भुतपौरुषशङ्कितात्मा धृतराष्ट्रस्तदनुकम्पया श्रीवेदव्यासदत्तमहाभारतसर्ववृत्तान्तविषयकज्ञानदृष्टिं सञ्जयं पृच्छति स्मेत्याह वैशम्पायनो जनमेजयं प्रतिधृतराष्ट्र उवाचेति । प्रश्नमेवाह-धर्मक्षेत्र इति। युयुत्सवो योद्धुमिच्छवो मामका। मम पुत्रा दुर्योधनादयः पाण्डवाश्च युधिष्ठिरादयः धर्मक्षेत्रे धर्मोत्पत्तिभूमौ “ कुरुक्षेत्रं वै देवयजनम् ” इति श्रुतेः ऽब्रह्मवेदी कुरुक्षेत्रं पुण्यं ब्रह्मर्षिसेवितम् । तस्मिन् वसन्ति ये राजन् ते शोच्याः कथञ्चनऽ इत्यादिमहाभारतादिप्रसिद्धमाहात्म्ये समवेताः किमकुर्वत । उभयसैन्यमध्ये दिव्यास्त्रविदो महाप्रबलवीरान्भीष्मार्जुनार्दीन्दृष्ट्वा . युद्धव्यवसायं त्यक्त्वा शममास्थिता वा युद्धोद्योगमेव कुर्वन्तः स्थिता इति प्रश्नार्थः ।
+
+धर्मक्षेत्र इत्यस्य अधार्मिका अपि मत्पुत्राः कपटापहृतं पाण्डवराज्यं पितृवधजन्यकोपाविष्टपरशुरामकृतपितृनिष्कृतिहेतुक्षत्रियवधतद्रुधिरापूरितकुण्डपञ्चकतर्पितभृग्वादिपितृसन्तुष्टिदत्ततत्प्रार्थितकुण्डतत्क्षेत्रपावनत्ववरयोगाद्देवयजनभूमित्वात्कुरुराजस्तपसा च जातधर्मोत्पादकत्वतद्वृद्धिहेतुत्वरूपकुरुक्षेत्रप्रभावाद्धर्मबुद्धयुत्पत्त्या यदि तेभ्य एव दद्युस्तर्हि युद्धं विनैव नष्टप्रायाः स्युः । अथवा पूर्वमेव धार्मिकाः पाण्डवाः धर्मक्षेत्रसंगत्या धर्मवृद्धया स्वजनबन्धुजनवधनिमित्तं राज्यं यदि नेच्छेयुश्चेत्तर्हि सपुत्रः सुखी स्यामित्यभिप्रायः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+भास्करभाष्यस्य प्रथमपृष्ठस्य द्वे वाक्ये आनन्दजयतीर्थकृतगीताटीकाया उद्धृते । तयोः साहाय्येन भास्करकृतगीताभाष्यस्य लुप्तप्रथमपृष्ठस्य विषयोनुमातुं शक्यते । ते वाक्ये १. शास्त्रप्रयोजनाभिधाने प्रस्तुते ऽवतारप्रयोजनाभिधानम् असंगतम् । २. ज्ञानकर्मसमुच्चयसाध्यत्वान् मोक्षस्य तत्प्रतिपादनाय गीतारम्भे न धर्मादिप्रतिपादनार्थम् । तदर्थानां मन्वादिधर्मशास्त्राणां सनकादियोगशास्त्राणां च प्रतिकालं विद्यमानत्वात् । जयतीर्थटीकायाम् यद् आह भास्कर इति वाक्याद् अनन्तरम् उपलभेते इमे वाक्ये । तत्र प्रथमं वाक्यं षष्ठे पृष्ठे द्वितीयं वाक्यं नवमे पृष्ठे ।
+
+श्रीभगवद्गीताया भगवद्भास्करकृतभगवदाशयानुसरणाभिधानभाष्यम् ।
+
+(इदं हि त्रिषु लोकेषु महज्ज्ञानं) प्रतिष्टितम् । विस्तरैश् च समासैश् च धार्यते यद् द्विजातिभिः ॥
+
+योधीते भारत पुण्यं ब्राह्मणो नियतव्रतः । श्रावयेच् च महापुण्यं तस्य धर्मः सनातनः ॥
+
+तपोनियमम् आस्थाय कृतम् एतन् महर्षिणा । तस्मान् नियमसंयुक्तैर् अध्येयं ब्राह्मणैर् इदम् । कृष्णप्रोक्तम् इमां पुण्यां भारतीम् उत्तमां कथाम् । श्रावयिष्यन्ति ये विप्रा ये च श्रोष्यन्ति मानवाः ॥
+
+इत्येवमादौ श्रावयिष्यन्ति इत्यत्र विप्रग्रहणाद् द्विजातीनाम् एवाध्ययने श्रवणे चाधिकारो दर्शितः । इतरेषां तु ये तु श्रोश्यन्ति मानवा इति मानवग्रहणाच् छ्रवण एवाधिकारः शास्त्रविरोधाच् चाध्ययने नाधिकारः ।
+
+तथा चोक्तं शुकोत्पत्तौ
+
+सर्वस् तरतु दुर्गाणि सर्वो भद्राणि पश्यतु । श्रावयेच् चतुरो वर्णान् कृत्वा ब्राह्मणम् अग्रतः ॥
+
+१. प्रतिष्टितम् २. यद्विजातिभिः ३. तयोर्नियममास्थाय ४. ^नियम^ ५. कृक्ष्म^ ६. ^तीसुन्नमां ७. श्रावयन्ति चरेः ८. द्रवमादौ ९. श्रावयन्तीत्यत्र १०. ^णाद्विजातीनामध्ययने ११. ^च्छ्रवण एवेति अधिकार शास्त्रविरोधाच्च नाधिकारः १२. तथा च शुकोत्पन्तौ १३. दुर्गाण १४. पश्यनु
+
+इति चातुर्वर्ण्यमध्यपातिनः शूद्रस्य श्रवणमात्रं विधीयते । रामायणे ह्य् अयम् एवार्थो विशेषेण प्रतिपादितः
+
+पठं द्विजो वागृषभत्वम् ईयात् स्यात् क्षत्रियो भूमिपतित्वम् अमीयात् । वैश्यस् तथा सर्वधनत्वम् ईयाच् छृण्वन् हि शूद्रोपि महत्त्वम् ईयात् ॥
+
+इत्य् अत्रेतिहासश्रवणमात्रम् एव शूद्रादेर् निर्णीतम् । तत्रापि चाख्यायिकामात्रश्रवणे न तु रहस्यवेदान्तार्थप्रतिपादनप्रदेशेषु सनत्सुजातीयगीतामोक्षधर्मादिषु तस्य वेदाध्ययनश्रवणतदर्थपरिज्ञानतदनुष्टानानां प्रतिषेधस्मरणात् । तथा च मनुस्मृतौ
+
+न शूद्राय मतिं दद्यान् नोच्चिष्टं न हविष्कृतम् । न चास्योपदिशेद् धर्मं न चास्य व्रतम् आदिशेत् ॥
+
+इति चादृष्टार्थमतिदानधर्मोपदेशादिनिषेधात् । न च स्वमनीषिकया ब्राह्मणोपदेशम् अनपेक्ष्य पुस्तकादेस् तद्विवरणाद् वा तदर्थम् अधिगम्य कर्मानुतिष्ठतः फलाय तद् भवति प्रत्युत शास्त्रनिषिद्धेनानुपनीतेन गृहीतं (शास्त्रज्ञान)म् अनर्थोत्पादकम् । यतो न्यायस्मृत्याचाराविरोधी यः पदार्थः स शास्त्रार्थः । तत्र न्यायः यथोत्कृष्टनिकृष्टवर्णयोर् न (कर्म) तुल्य(ता) तथा न सदृशधर्मता युक्ता । तद् उक्तम्
+
+१. वर्णान ..... इतिवर्णमध्य^ २. श्रवणमात्रविधानात् ३. ^णो धायमेवार्थो^ ४. प्रतिपादिनः ५. वाग्वृषभत्व^ ६. ^त्कृता तथा त्वया भूमिपतिपतित्व^ ७. ^याछण्वन् हि शूद्रोपि ८. निर्णातम् ९. ^कामत्र^ १०. सनत्सुतातगीना^ ११. वेदाध्ययनं १२. ^न्नोछ्चिष्टं^ १३. ^दिशेम्दं र्मन्नचा^ १४. चावृष्टार्थ^ १५. ^द्वादिगम्यास्यान्नतिष्टतः १६. तभ्दवति १७. प्रच्युत् १८. ^निषद्धेनानुपेयेन गृ^ १९. पदार्थस्म
+
+अपवर्गे ऽधिकारस् तु स्त्रीशूद्राणां भवेद् यदि । जात्युत्कर्षो द्विजातीनाम् अनर्थाय ततो भवेत् ॥ इति ।
+
+स्मृतिर् अपि
+
+विदुषा ब्राह्मणेनेदम् अध्येतव्यं प्रयत्नतः । शिष्येभ्यश् च प्रवक्तव्यं सम्यङ् नान्येन केनचित् ॥ इति ।
+
+आचारश् चार्य्यदेशे ज्ञानशास्त्रश्रवणे तस्याप्रवृत्त्यैवावेदितः यः शास्त्रविधिम् उत्सृज्य इत्यादिना चेहापि प्रत्ययस्य प्रतिपादयिष्यमाणत्वात् । अत एवोक्तम्
+
+अधिकारं विना यस् तु गृःणाति शास्त्रम् अन्यथा । तत् त्यक्त्वा पावनं कृत्वा स्वधर्मं पुनर् आश्रयेत् ॥
+
+पावनं प्रायश्चित्तम् । मनुना चाध्ययनश्रवणतदर्थानुष्ठानयुक्तस्यैव द्विजातेर् ज्ञानेधिकारो दर्शितः
+
+अधीत्य विधिवद् वेदान् पुत्रान् उत्पाद्य धर्मतः । इष्ट्वा च शक्तितो यज्ञैर् मनो मोक्षे निवेशयेत् ॥
+
+तद्रहितस्य द्विजातेर् अपि मोक्षेधिकारो नोक्तः
+
+अनधीत्य द्विजो वेदम् अनुत्पाद्य तथा प्रजाम् । अनिष्ट्वा चैव यज्ञैश् च मोक्षम् इच्छन् व्रजत्य् अधः ॥
+
+शूद्रस्य च वसिष्टमुनिनाप्य् उपनयनादिभिर् असंस्कार्यत्वं प्रतिपादितम् ।
+
+१. ^नथाय २. ^वेधदि ३. ^नेद्दमध्ये^ ४. प्रकर्तव्यम् ५. ^चिदिनि ६. ^प्रतिपादियिष्यमानत्वाद्दतरावोक्तम् ७. गृहीतं शास्त्रमन्युथा ८. तत्त्वत्त्का ९. ^नुष्टान्युक्तस्येव १०. द्विजाती ज्ञानोधिकारो दर्शितः ११. ^नुत्रातुत्पाध^ १२. दृष्ट्वा १३. निवेषयेत् १४. ^क्षेरधिरौक्तः १५. प्रज्ञाम् १६. अन्विष्वा १७. पत्तैश्चा १८. पसिष्ट ... संस्कारयत्वं^
+
+तथा च तत्रोक्तम् गायत्र्या ब्राह्मणम् असृजत त्रिष्टुभा राजन्यं जगत्या वैश्यं न केनचिच् छन्दसा शूद्रम् इत्य् असंस्कार्यो विज्ञायत इति । किं च भगवता साक्षाद् धर्मेणापि शापवशाद् विदुराख्यशूद्रजन्मनात्मज्ञानविषये धृतराष्ट्रपृष्टेन शूद्रयोनिस्थत्वाद् अनधिकारित्वं मन्यमानेन वेदार्थोपदेशार्थं सनत्सुजातम् आनयता तत्रानधिकारो दर्शितः । तथा च तेनैव तत्रोक्तम्
+
+शूद्रयोनाव् अहंआतो नातो ऽन्यद् वक्तुम् उत्सहे । ब्राह्मीं हि योनिम् आपन्नः सुगुह्यम् अपि यो वदेत् ॥
+
+न ते(न) गर्ह्यो देवानां तस्माद् एतद् ब्रवीमि ते ॥
+
+एवं च ब्राह्मणयोनिव्यतिरिक्तान्ययोनिजो यदि गुह्यं वेदार्थं वदति तदा देवादिभिर् असौ गर्ह्यते निषिद्धसेवनेन पापयोगान् नरकादौ प्रक्षिप्यत इत्य् अर्थः ।
+
+कुमारस्य तु या बुद्धिर् वेद तां शाश्वतीम् अहम् ।
+
+कुमारस्यानुज्झितब्रह्मचर्यस्य सनत्सुजातस्य या बुद्धिर् यज् ज्ञानम् बोधनं बुद्धिः ताम् अहं वेद । निरतिशयज्ञानयुक्तो ऽसाव् इति जातिस् मरत्वाज् जानामि । किं तु निकृष्टजातिस्थत्वेनानधिकाराद् वक्तुं न शक्नोमि ।
+
+१. त्रिष्ट्भा राजन्य २. जगता ३. ^चिच्छन्दश्रा ४. ^संस्कारो ५. ^दन्ततधिकारि^ ६. सनत्सजातमानयत्र ७. अधिकारि दर्शितः ८. ^वकुमुत्सहे ब्राह्मो ९. ^पत्रस्सुगुत्वमपि यो वधवेत् १०. ^द्वृवीमि ११. ब्राह्मणयोनिव्यतिरिक्तोन्ययोनिजो १२. गत्वते १३. निषिद्वासे^ १४. ^स्य त्वया वुद्भिर्वेदतां १५. ^नुजित^ १६. ^तथ्या १७. वुद्धिर्यक्षानं १८. ^जानाग्मि १९. वक्नु न शक्नोमि
+
+यस् ते गुह्यान् प्रकाशांश् च सर्वान् हृदयसंश्रयान् । प्रवक्ष्यति महाराज सर्वबुद्धिमतां वरः ॥
+
+किं बहुना साङ्ख्यादिशास्त्रेष्व् अपि ब्राह्मणानाम् एवासुरिप्रभृतीनां भगवद्भिः कपिलमुनिप्रमुखैर् महात्मभिर् ज्ञानोपदेशः कृतो नान्यस्य । इत्य् अतो ऽपि न शूद्रादेर् ज्ञाने ऽधिकारो ऽस्ति । तस्मात् सकलेतिहासपुराणधर्मशास्त्रादिपौर्वापर्यपर्यालोचनेनायम् एव वाक्यार्थ इति स्थितम् । शास्त्रैकसमधिगम्या किलाधिकारव्यवस्था धर्माधर्मव्यवस्थावन् न प्रमाणान्तरगम्या । को हि नाम भगवतो धर्मस्य हेतुतो निश्चयम् अवधारितुं शक्तः । हेतुतश् च धर्मव्यवस्थायां (करिष्यमाणायां) हेत्वनवस्थानाद् धर्मानवस्थानम् अपि प्रसज्येतेति । अतश् च
+
+स्त्रियो वैश्यास् तथा शूद्रास् ते ऽपि यान्ति परां गतिम् ।
+
+इतीदम् अपि लिङ्गम् ।
+
+किं पुनर् ब्राह्मणाः पुण्या भक्ता राजर्षयस् तथा ।
+
+इत्य् अपि कृतब्राह्मणराजर्षिविषयकप्रवर्तकविधिप्ररोचनार्थवादत्वेन द्रष्टव्यम् न तु स्वार्थप्रतिपादनपरम् । लिं गं हि प्रमाणान्तरतः प्राप्तस्यैवार्थस्य द्योतकं भवति नाप्राप्तस्याप्रापकम्, ते ऽपि यान्ति इत्य् अभिधायकवर्तमानकालवाचिप्रत्ययान्तशब्दनिर्देशात् पूर्वोक्तविधिसापेक्षत्वेन साकाङ्क्षत्वाच् च । वास्तवेन रूपेणान्यपरं यद्वाक्यं शब्देन चान्यार्थप्रतिपादकं तल्लिं गम् ।
+
+१. अतस्सते गुह्यकात् प्रकाशांश्च सर्वां त्वदसंश्रयान् २. बहुता ३. ^नामोवासुरि ४. भगवद्भिः ५. ^प्रसुखैर्म^ ६. ^स्येत्यातो^ ७. ^करोस्ति ८. ^र्वायर्यपर्यालोचनपापमेव ९. शास्त्वकैसम^ १०. शक्रः ११. ^वादत्येन १२. द्रष्टव्यं १३. ^घोनक १४. नाप्रप्तस्य १५. प्रायकं १६. ^लर्वचिप्र^ १७. ^वेन तुपेण १८. यद्यवांशेब्दे^
+
+विधिनिषेधशेषतया त्व् अर्थवादानां प्रवृत्तिः न तु स्वार्थप्रतिपादकतया विषभक्षणादिवाक्यवद् अर्थवादवाक्यानां परार्थत्वात् स्वार्थे तात्पर्याभावाद् अन्यपरत्वाद् विधिविहितार्थस्तावकतया निषिद्धार्थनिन्दितृतया च प्रवृत्तेर् इति । एतच् च निपुणतरम् अत्रैव नवमे ऽध्याये वक्ष्यामः । अन्यच् च
+
+ज्ञानं विज्ञानम् आस्तिक्यं ब्राह्मं कर्म स्वभावजम् ।
+
+इति ब्राह्मणस्यैव भगवान् धर्मः श्रेयःसाधनम् इति दर्शयिष्यति । यतो ऽदिकृतानाम् आर्य्याणां द्विजातीनाम् एव श्रुतिविहितनित्यनैमित्तिककर्मक्षपितकल्मषमोहभयायासानाम् उपास्यमान एष परमात्मातिग्रहनः संसारोपप्लवरहितो ऽनन्तो ऽक्षयो ऽनादिर् अजो ऽमनोमयो निर्विकल्पो ऽपापः सर्वलोकेश एक एव सर्वशरीरावस्थितः सर्वपदार्थावस्थितः सतता(सा)दितविमलभावः सर्वशक्तिः स्वशक्तिविभवजनितसकलाद्वैतसद्रूपः प्र(त्यक्षो) भवति । साधनवीर्यात् तेषाम् एव हि श्रुतिस्मृत्युक्तप्रशस्तयमनियमप्रमुखयोगाङ्गादिसम्भवाद् उपासकत्वेन च तेषाम् एव नियमात् त एव च तम् आत्मानं पश्यन्ति । तथा चानुक्रमण्यादाव् अपि भगवता व्यासेनो(क्तम्)
+
+यत् तद् यतिवरा मुक्ता ध्यानयोगबलान्विताः । प्रतिबिम्बम् इवादर्शे पश्यन्त्य् आत्मन्य् अवस्थितम् ॥
+
+१. स्वर्थवादा^ २. बिवभ^ ३. पदार्थत्वात् स्वार्थो ४. ^भाषाद्^ ५. ^र्थास्ताषकतया ६. निदितृतया ७. मवृत्तेरिति ८. एत च ९. तत्रेवेन^ १०. ^मास्तिकं ११. ब्राह्मकर्मरखभा^ १२. धर्म १३. दृशयि^ १४. ^नैमित्रिक^ .... ^मोहमपायासानाम्^ १५. संसारायप्लवरहितो^ ... ^नाधिरजो १६. ^नाविकलोनापासस्सर्व^ १७. एकएक १८. ^सकलद्वैत^ १९. ^वीर्यते^ २०. ^षामवनियमात् नरावच २१. पश्यति २२. ^मरापादा^ २३. यं तं यति^ २४. युक्ता २५. प्रतिविन्धमिवादर्शे
+
+यद् अक्षरं वेदविदो वदन्ति (विशन्ति) यद् यतरो वीतरागाः ।
+
+इत्यादिना विशिष्टजातीयाश्रमिविषये धानेनात्मोपलम्भनम् उपपन्नं भवतीति प्रदर्शितम् ।
+
+नाहं प्रकाशः सर्वस्य योगम् आयासम् आवृतः ।
+
+इति भगवान् एव शूद्रादेर् आत्मदर्शनाभावं प्रतिपादयिष्यति । द्वैपायनो ऽपि
+
+शान्तात्मानो द्विजश्रेष्ठाः प्राप्नुवन्ति तदक्षरम् इति ।
+
+अतः शूद्रदेर् ध्यानादिना क्रियमाणेनापि न तत्प्राप्तिर् भवति नियमविधेर् भं गभयाद् अखिलविद्याया अधिकृतानुष्ठिताया (एव) फलदातृत्वावगमात् । अविहितेन तूत्कृष्टजातीयकर्मणा योगेन ज्ञानेन च शूद्रादिर् उत्कर्ष नेतुं न शक्यते । न हि कार्ष्णायसं भूयो ऽप्य् अनलसन्तापनेन सुवर्णत्वम् आपादयितुं शक्यम् । क्रिया हि द्रव्यं विलापयति नाद्रव्यम् । वेदस्मृतिलिं गेभ्यः किल ब्राह्मणस्यैव मुख्यया वृत्त्या मोक्षाधिकारो ऽवगम्यते न क्षत्रियवैश्ययोः योगाभ्यासाधिकारे सत्य् अपि । तद् उक्तम्
+
+बन्धमोक्षव्यवस्थित्यां प्रमाणं चोदना स्वतः । वेदस्यानतिशङ्क्यत्वाद् अनपेक्षतया तथा ॥
+
+१. ^धिदो २. नात्मोयलम्भ द्रति ३. ^समावृन्त इति ४. शूद्रदेरात्मादर्शनाभावं ५. प्रतियादि^ ६. द्वेपा ७. श्रेष्टाः ८. ^वन्तिहितसक्षमि^ ९. ^देव्यानां दि^ १०. तन्त्प्राप्तिर्भ^ ११. ^मविधायाभगमांयाः किल विधाया १२. ^नुष्टितायाः १३. ^स्वत्कृष्ट^ १४. योगज्ञानेन १५. उत्कर्ष १६. कार्त्मायसं १७. ^पादृषितुं शक्य १८. विनयति १९. ^लिगेभ्यः २०. सति
+
+विधिर् नियुङ्क्ते ऽधिकृतम् उत्तमं श्रेयसे सदा । अशास्त्रीयात् फलासं गात् स्वयं कामी हि बध्यते ॥
+
+अपुनर्जन्मसम्बन्धो यस्माच् छब्दैकगोचरः ॥ इति ।
+
+यत् तु राजर्षीणां जनकश्वपतिप्रवाहणप्रभृतीनां महाभा(र)तादौ मोक्षश्रवणं तत् कस्याञ्चिद् विशिष्टायाम् अवस्थायां प्रवृत्तयागत्वेन यजमानानां तु मन्त्राप्तसम्बोधाविर्भावे सति न सर्वदा । यागस्थानां हि तेषां ब्राह्मणत्वं श्रूयते । तथा च शतपथश्रुतिः
+
+सा यां काञ्चन यजते ब्रह्मैव भूत्वा यजत इति ।
+
+तद्वधे च स्मृतौ ब्रह्महत्याप्रायश्चित्तम् आम्नातम्
+
+यागस्थक्षत्रियं हन्ता चरेद् ब्रह्महणिव्रतम् इति ।
+
+एवं च क्षत्रियवैश्ययोर् अपि न तथा ब्राह्मणेन तुल्यतया मोक्षे ऽधिकारः तस्माद् द्विजातीनाम् एव । योगाभ्यासेन तु प्रयतमानानाम् अप्य् अनधिकृतानां शूद्रादीनां विद्यमाने हृदयपुण्डरीके ऽपि (नाधिकारः) तिरश्चाम् इवेति । किं च यथा सौर आलोको दिवाचराणां एव भूतानाम् आक्षं जनयति न तु रात्रिचरणां कौशिकादीनां तुल्ये ऽपि प्रकाशदातृत्वे तद्वत् ।
+
+यद् अयं समुदायार्थः गर्भाधानादिसंस्कारसंस्कृतो यो यथाविध्युपनीतो यथाशक्तिचीर्णवेदव्रतादिको ऽर्थावबोधपर्यन्तवेदाध्ययनसंस्कृतो गृहाद् वनं वनान् मौनम् आश्रमाणां समुच्चयम् अङ्गीकृत्य विकल्पे वा ब्रह्मचर्याद् यथारुचि शान्तो
+
+१. विधिन्नियुङ्क्त्ते .... मुत्तन्यश्रे .... वध्यने । २. यस्माछब्दैक^ ३. सुमाताप्तसम्बोधा^ ४. या ५. यजने ६. तदूधे च स्मतो व्राहाहसाप्रापाश्चित्तमास्ना^ ७. क्षत्रविहुतां चरेद्वह्मनिस्मृतव्रतम् ८. ^धिकार्यः .... ^तस्मष्ट्विजा^ ९. शूद्रादिनां विद्यमानहदयपुंडरीकेति^ १०. दिवाचराणामेव भूतानामाकोज^ ११. समुद्रापार्थः १२. पथाविधि उप^ १३. विकल्पन्धा ब्रह्माधर्याद्यथा^
+
+दान्तः श्रद्दधानः सो ऽपवर्गे ऽधिकारभाक् यतः सूत्रकारः स्वधर्माणां विध्यर्थत्वं न मन्यते
+
+कर्मणां सहकारित्वं सहैवेति श्रुतेर् मतम् । न ह्य् अनाश्रमिणो वेदो योग्यत्वम् इह मन्यते ॥
+
+देवोपकारः कर्तव्यो देवान् भावयतेति ह ।
+
+अतः यावज्जीवं प्रकुर्वीत स्वकर्माणि यथाविधि । संस्कुर्वीत स्वधर्मैश् च स्मृतितो ऽवगतं तथा ॥
+
+महायज्ञैश् च यज्ञैश् च अष्टाव् आत्मगुणा इति चत्वारिंशत् संस्कारा इति च । अपि (च) संयतानाम् एव यज्ञादयश् च श्रूयते । तत्त्वप्रकरणे किल
+
+विद्ययाश्रमिणो योगो नान्यस्येति श्रुतेर् मतम् ॥
+
+कर्मणा तस्य विज्ञानं तद्भावम् उपनीयते । पश्चाद् आपन्नतद्भावो देहम् एतं विमुञ्चति ॥ इति ।
+
+तथा चात्र वाजसनेयिनां यज्ञसूत्रकारः कात्यायनो ऽधिकारविवेकम् उक्तवान् अथातो ऽधिकारः (इति) । अथशब्द आनन्तर्यार्थः । अतःशब्दो हेत्वर्थः । यतो वेदाध्ययनं पूर्ववृत्तम् अतस् तदर्थज्ञानावसरे प्रथमम् अधिकारो निरूप्यते कस्यात्राधिकार इति । अधिकारशब्दस्यैव तावत्
+
+१. दाशूः २.श्रद्दधान^ ३. विधार्थत्वं न मन्यत ४. नत्यनाश्रमिणो ५. कर्तर्व्यो ६. प्रक्रुर्वीत ७. संस्कर्वति स्वधर्माश्च ... ^तोगतं ८. अष्टौ चात्मगुणाः ९. ^शश्च संस्कारा इति १०. इति चाप्यतु सपताम् ११. श्रूयते १२. तत्व^ १३. विज्ञामं १४. ^तद्भाव^ १५. ^तद्भावो १६. ^मेत विमुञ्च इति १७. कात्यायतो १८. शब्दे १९. ^त्रधिका^
+
+को ऽर्थः अयम् उच्यते
+
+अभ्युपगतागमप्रामाण्यानां पुरुषाणां शास्त्रेण यद्य् अस्य कर्तव्यतया विधीयते तत्र तस्यागमपारतन्त्र्येणानुष्ठानाङ्गीकरणम् । तथा यच् छास्त्रेण निषिध्यते न कलञ्जं भक्षयेत् इत्यादि तत्र प्रतिषिध्यमानक्रियस्य मुख्यस्याधिकारिणो जिघत्साप्रयुक्तरागनिबन्धनः कलञ्जभक्षणप्रवृत्तिनिषेधार्थः शास्त्रपारतन्त्र्येणैव । अकारणसङ्कल्प औदासीन्याश्रयणं चाधिकारः । तद् उक्तं भट्टेन
+
+विधिना युज्यते यत्र न हन्यान् न पिबेद् इति । तत्रौदासीन्यवस्त्व् एव प्रतिपत्तावलम्बने ॥
+
+औदासीन्यं प्रवृत्त्युपरमो व्यापाराभावः स्वामित्वेन यो व्यापारस्याधिकारस् तस्याभाव इत्य् उक्तः । तेनैतद् उक्तं भवति --इदम् अग्निहोत्रादि कर्म मत्सम्बन्धितया विहितम् अतो मम कर्तव्यम् । इदं च परहिंसादि तथैव निषिद्धम् अतो न कर्तव्यम् इति ब्राह्मणादिर् अवगच्छति । एष अधिकारशब्दार्थ इति । तद् उक्तम् ---
+
+यत्र यस्याधिकारो ऽस्ति नित्ये नैमित्तिके च सः । बध्यते न हि सर्वो हि शास्त्रातिक्रमबन्धनैः ॥ इति ।
+
+शास्त्रदृष्ट्याधिकारो निरूप्यत इत्य् अत्र नियोज्यत्वं तावद् आह ब्राह्मणराजन्यवैश्यानां श्रुतिः । तथा च ---
+
+१. कार्थः २. पारतं जेणानुष्टानाङ्गी^ ३. यछास्त्रेण ४. भक्षयेत्यादि ५. ^क्रियोर्मुखस्याधिकारणो ६. ^भुक्षण ... ^धार्थं ७. ^पारतंशैण^ ८. सङ्कल्पडौकादासीन्या^ ९. भद्देन १०. प्रवृन्नि उप^ ११. व्यापारस्योधिकार^ १२. सत्सम्बन्धितया १३. ^रिवगच्छतीति १४. राषोधि^ १५. ^अधिकरो^ १६. त र्व नहि^ १७. कात्रदिश्याधिकारो निरूप्यत इत्यत्र १८. नियोज्यास्तावदा^ १९. ^चैश्यानां २०. श्रुतेः
+
+वसन्ते ब्राह्मणेनाध्येयो ग्रीष्मो राजन्येन शरदि वैश्येन इति श्रुतिः । किं च अङ्गहीनाश्रोत्रियषण्डपतितशूद्रवर्जम् इत्य् अङ्गहीनानाम् अन्धमूकपङ्ग्वादीनाम् आज्यावेक्षणोपस्थानवचनविष्णुक्रमणादिष्व् असामर्थ्यात् कर्मणि नाधिकारः । अश्रोत्रियस्य साङ्गवेदाध्ययनविज्ञानरहितस्य यथावच् छास्त्रानवबोधे मन्त्राणां देवतादिसतत्त्वानगमाद् अनधिकारः । उक्तं च ---
+
+वैधे कृतार्थकं शास्त्रम् अवैधं नानुशास्ति हि । इति । षण्डस्य क्लीबस्य पूर्वजन्मार्जितदुष्टकर्मसूचकत्वेन दुष्कृतित्वाद् अनधिकारो दायादिविभागप्रतिषेधात् तस्य कर्मणां च द्रव्यादिसाध्यत्वाद् विभवयुक्तस्य पुत्रिण आधानादिसंयोगात् क्लीबस्यापुत्रिणो नाधिकारः । तथा चोक्तम्
+
+पतितव्याधिशूद्राणां यावद् वचनम् इष्यते । अधिकारो न सर्वस्मिन् नमुचेः षण्डकस्य च ॥ इति ।
+
+पतितो ब्रह्महादिः । तस्यानधिकारो महापातकित्वात् । शूद्रस्य चानधिकारः । कुतो ऽथातःशब्दाभ्यां वेदाध्ययनानन्तर्यद्योतकाभ्यां यस्य वेदाध्ययनं तस्य कर्मण्य् अधिकार इति ज्ञापितत्वात् । कर्माधिकृतस्य च ज्ञाने ऽधिकारो ज्ञानेन कर्मणः समुच्चयनात् । तथा चोक्तम् ---
+
+१. वसन्ने २. ^धेयो ३. राज्ञेन्येन ४. अङ्गहिनाः ..... शंवपतित^ ५. अङ्गहिना^ ... मूकसन्त्वादी^ ... वाच्यनिविस्मुकमणादिषु सामर्थ्यात् कर्मण्यन्नाधिकारः ६. ^त्त्र्य्षस्यासङ्गवेवृध्यप^ ७. मन्त्राणान्दे^ ८. वैये कृतार्थेकं ९. ^वैधनानुशास्त्रि १०. शंवस्य ११. ^दुत कर्म^ १२. दयादि^ १३. कर्मणा १४. ^दूभण्यस्य १५. आदाना^ १६. गालीवस्यापुत्रिणो नधिकारः १७. ^व्यान्यशू^ १८. ^वचनामि^ १९. पंडत्कस्य २०. ब्रह्महादि २१. चानाधिकारः २२. ^ध्ययनानन्तर्यधोतकाभ्यां २३. समुश्चयनात् । तथा चाक्तम्
+
+निःश्रेयसायाधिकृतान् विद्या कर्म व्यबोधयत् । ... ... कर्मश्रुतिर् एवानुशास्ति तान् ॥ इति
+
+तस्माच् छूद्रो यज्ञे ऽनवकॢप्त इति तस्य कर्मपर्युदासाद् मूर्खत्वाच् च । मूर्खत्वं च तस्योपनयनवेदाध्ययनतदर्थाधिगमप्रतिषेधात् । तथा च गौतमः
+
+शूद्रश् चतुर्थो वर्ण एकजातिर् न च संस्कारम् अर्हति । (इति)
+
+तथा अथास्य वेदम् उपशृण्वतस् त्रपुजतुभ्यां श्रोत्रप्रतिपूरणम् उदाहरणे जिह्वोच्छेदो धारणे हि शरीरभेद इति ।
+
+वशिष्टो ऽप्य् आह
+
+पद्युर् वा एष श्मशानं यच् छूद्रस् तस्माच् छूद्रसमीपे नाध्येतव्यम् इति ।
+
+न चानधिकृतेन कृतं कर्म शास्त्रप्रत्ययं फलं सम्पादयितुम् अर्हति शास्त्रलक्षणत्वात् फलसम्बन्धस्योत्कर्षापकर्षयोश् च । उक्तं च
+
+अवैधत्वाद् अनग्नित्वान् नाधिकारो ऽस्ति कर्मसु । श्रौतेष्व् अवैधताप्य् अस्य वेदाध्ययनवर्जनात् ॥
+
+यः स्वाध्यायम् अधीयीत कुर्यात् कर्म स ए(व) तत् । अवैदुष्याद् अतः शूद्रः कर्मणः पर्युदस्यते ॥
+
+१. निःश्रीयंसा^ २. विधा ... व्यंवोधयत् ३. कर्मश्रूति^ ४. तस्माछूद्रो यज्ञेनवक्लिप्त इति ५. ^पर्यदासात् ६. ^स्योयनयन^ ..... ^तद्दर्थादिगम^ ७. अथास्य ८. ^मुपशूण्वतरत्र पुजतु^ ९. जिद्वाल्लेदः १०. शरोर^ ११. सिष्टोप्याह १२. यद्वद्वा ए^ ..... शानं य छूद्रा तस्माछूद्रसमीये नाछेतव्यम् १३. चानधिकृतेन १४. अवैघत्वा १५. त्रोतेघवैघता^ १६. यस्त्वाध्यायमधीत कूर्यात् १७. अवैदुषादतः शूद्रो १८. कर्मण्यः
+
+किं सर्वेभ्यः न ।
+
+स्मार्तं च पितृयज्ञादिं शूद्रः कुर्याद् यथाश्रुतम् । तद् विद्वत्ताम् अवाप्त्यैव कथञ्चिद् द्विजसंश्रयात् ॥
+
+श्रौताद् अधिकृतानां तु यावद्विहितसेवनात् । निषिद्धवर्जनाच् चापि पारम्पर्येण सद्गतिः ॥
+
+हीनाद् धीनाच् छुभं जन्म पारम्पर्येण यद् अभवेत् । अनुग्रहः स एषो ऽस्य पुंसः श्रुतिकृतो मतः ॥
+
+तस्माच् छूद्रादीनां कर्मण्य् अनधिकाराद् अस्मिन् शास्त्रे एतत्प्रतिपादिते च योगाभ्यासे नास्त्य् अधिकार इति । किं च
+
+आत्माभ्यासो ऽपि नास्यास्ति विप्रसेवेति हि स्मृतेः । तेषाम् एवानुकम्पेति द्विजातेर् अधिकारिता ॥
+
+तेषाम् एवेतिशब्देन ब्राह्मणस्य स्तुतिः कृता । शूद्रयोनाव् अहंआत इत्यादि बहु दृश्यते ॥
+
+एवमादि बहुवाक्यजातं भारते तत्र तत्र दृश्यते ग्रन्थगौरवभयात् तु न लिख्यत इति । उक्तं च
+
+अधिकार्य् एव शास्त्रार्थं शक्तः साधयितुं यतः । तत्सिद्धाव् अप्रभुत्वं हि ज्ञातात्रानधिकारिता ॥ इति ।
+
+१. स्मार्थं २. कूर्याप्रथा^ ३. तद्वद्वत्ता^ ४. श्रौतानाधि^ ५. ^चापि पारस्पर्येण सदूतिः ६. हीनाद्वीनाछुभं ७. ^पार्येण पदवेत् ८. अनुग्रहस्सस्स एषोस्य ९. श्रूति १०. ^स्माछूद्रादीनाकर्मण्यनाधि^ ११. नास्सधिकारः १२. नास्सस्ति १३. ^कारितातोमीतिचापिशब्देन^ १४. स्तुतिकृता १५. ^वाकजातं १६. भयालुर्न लिख्यत १७. शक्रः १८. ^कारेतेति
+
+इत्थं शूद्रादेर् मोक्षाभावाद् धर्मार्थकामलक्षणे त्रिवर्गे च पुरुषार्थे सति हीनाधिकाराद् गीताशास्त्रादेस् तेनाध्ययनादि न कर्तव्यम् । यस्माद् यो यत्रानधिकृतः स तदिष्टबुद्ध्यापि (अनुतिष्ठन्) न केवलं तत्फलं न प्राप्नोति यावद् अपरेण प्रत्यवायेनापि युज्यते । यथा राजादिना यः कुत्रचिद् अप्य् अनियुक्तः पुरुषः स तदीयग्रामादौ स्वातन्त्र्येण ग्रामव्यापारादि कुर्वंस् तस्माद् राजादेः शरीरधनदण्डादिलक्षणं प्रत्यवायं प्राप्नोति तथा शास्त्रे ऽपि यो यत्रानधिकृतस् तदिष्टार्थम् अपि कुर्वन् प्रत्यवैति । यथा च श्लैष्मिकहितम् औषधं भक्षयन्न् आरोग्यार्थं पैत्तिको नैरुज्यं न लभते प्रत्युत रोगप्रकोपेण पीड्यते एवम् इहापि बोद्धव्यम् । उक्तं च
+
+पर्युदस्तो हि यो यस्माच् छास्त्रीयाद् अपि कर्मणः । स तत्रानधिकारी स्याद् दानादौ दीक्षितो यथा ॥
+
+एवं चाधिकृतेनानुष्ठितं कर्म फलसाधकं न स्वबुद्ध्यैवानधिकृतेनेति शास्त्रनियमः । एतच् च भगवान् एव वक्ष्यति
+
+यः शास्त्रविधिम् उत्सृज्य वर्तते कामकारतः । न स सिद्धिम् अवाप्नोति न सुखं न परां गतिम् ॥
+
+१. ^क्षावद्धर्मार्थकामा^ २. ^हानधिकाराद्रोतासास्त्रादे^ ३. ^स्सतदष्टवुड्र्यापि ४. पुरुषस्स तदीपग्रामोदखातन्त्र्येण ५. राज्ञादेः ६. घनदञ्जादि^ ७. प्रत्यवायुं ८. कृतस्तदृष्टार्थमपि ९. श्लौं जिकहितमौषधं यैतिकं औषधवुपि भक्षयन् प्रत्युत १०. प्रकोपेन पीड्र्यत यवमिहापि वोभ्दव्यम् ११. तत्रानधिकारी १२. ^द्वानादौक्षितो १३. ^नुष्टितं १४. ^साधकलस्ववुड्रौवा^ १५. मत्सृज्य १६. परा^
+
+यतः
+
+प्रतिषेधम् अतिक्रम्य प्रत्यवेयात् कृतान् नरः तस्मात् तस्यानतिक्रान्तौ नित्यं युक्ततरो भवेत् ॥ इति ।
+
+यतः किल सर्वेण पुरुषेणाविहितानुष्ठानप्रतिषिद्धसेवननिमित्तजनितपापहेतुकविविधनरकरौरवासिपत्रवनक्रकचच्छेदनश्वशृगालादिकृमिकीटभक्षणवेदनापूयशोणितकर्दममज्जनादियाम्ययातनाशताद्यनर्थसङ्कटादिसन्त्रासाच् छरणैषिणा स्थावरकीटपतङ्गादियोनिसहस्रावर्तभ्रमणसद्योमरणजराव्याधिक्षुत्पिपासाबन्धनाङ्गच्छेदादिदुःखभयोच्छेदकारि शास्त्रीयं कर्मानुष्ठीयते । तत् पुनर् उत्कृष्टं कर्म निषिद्धत्वाद् विरुद्धं सद्गतानुगतिकत्वेनादृष्टबुद्ध्यानुष्ठीयमानम् अप्य् अविहितत्वेनाशास्त्रीयत्वान् न केवलं निष्फलं भवति यावत् प्रत्युतानधिकृतत्वेन प्रत्यवायकरत्वात् परलोके बहुविधनरकपाताद्युपद्रववृन्दोत्पादकम् इति ज्ञात्वा शूद्रादिना नैवात्र नित्यम् आत्मा क्षपणीयः । तथा चेहैव वक्ष्यति
+
+वरं स्वधर्मो विगुणः परधर्मात् स्वनुष्ठितात् । स्वधर्मे निधनं श्रेयः परधर्मो भ्यावहः ॥
+
+वरं श्रेयन् । दर्शयति च मनुर् अपि
+
+परधर्मेण जीवन् हि सद्यः पतति जातितः ।
+
+१. प्रत्यवेयालुरान्नरः २. वित्यं ३. विहितनुष्टानप्रतिषेध .... हेलुक .... रौरवासियत्र .... चछेरनश्वसृगालादिक्रिमि .... शोणितकर्मममजनादि .... शताधनर्थसङ्कटामीवसन्त्रास^ ४. ^स्थावरस्कीट .... भ्रमणाघद्वो .... क्ष्त्वात्पिपासावन्धनां गछेददिडुःखभय^ ५. कर्मानुष्टोषते ६. ^पुनरुत्कष्टकर्म निसिद्धत्वाद्^ ७. सैतानुगतिकत्वेनादृष्टवुद्भ्यानुष्टीयमानमप्यविहितत्वं नाशास्त्रीयत्वान्न^ ८. प्रत्युतानुधिकृत्वेन ९. ^करत्वान्पर^ १०. ^पातद्वुपद्रव^ ११. नेवात्रनित्तमात्मा १२. तथार्चेहैव १३. वरं श्रेषान् स्वधर्मो १४. भयावद्बादर्याति
+
+शूद्रजातितो ऽपि भ्रष्टस् तिर्यगादिजातिं प्राप्नोतीति वाक्यार्थः ।
+
+वेदे मन्त्रेषु गृह्येषु श्रुतिस्मृतिनिषेधतः । नाधिकारो ऽस्ति शूद्रस्य पुराणादिषु भारत ॥
+
+ब्राह्मणं तु पुरस्कृत्य शृण्वतः फलम् ईरितम् । स्त्रियो वैश्यास् तथा शूद्राः शुद्धाः सुखम् अवप्नुयुः ॥ इति ।
+
+यतः
+
+तिर्यग्भ्यः पुरुषाः श्रेष्ठाः कार्याकार्यविवेकतः । तन्त्राधिकारात् तेभ्यो ऽपि द्विजा वेदाधिकारतः ॥
+
+अधिका(रा)त् प्रवचने तेभ्यः श्रेष्ठा द्विजोत्तमाः । श्रुत्या स्मृत्याधिकारार्थं श्रैष्ट्यम् एषां प्रकाशते ॥ इति ।
+
+तथा च मनुः
+
+ब्राह्मणो जायमानो हि पृथिव्याम् अधिजायते । ईश्वरः सर्वभूतानां धर्मको(श)स्य गुप्तये ॥
+
+तद् एवम् उक्तसम्बन्धाभिधेयप्रयोजनं प्रतिपादिताधिकारविशेषम् एतच्छास्त्रं व्याख्यातुं श्रोतुं च योग्यम् इति । अतो ऽस्य व्याख्यानम् आरभ्यते ।
+
+अनेकैश् च व्याख्यातृभिः स्वपक्षनिक्षिप्तदृष्टिभिर् इतस् ततः कृष्यमाणम् अनवस्थाम् आपद्यमानं गीताशास्त्रम् अपवर्गप्राप्त्युपदेशमहाप्रयोजनम् । (अतः) भगवतो ऽभिप्रेते सन्मार्गे स्थापयितुम् अयं यत्नः क्रियते ।
+
+१. शूद्रता तितो .... जानिं प्राप्नोतीति तद्दर्थं वाक्यार्थः २. गृहे च ३. पुरणादिषु ४. पुरस्कत्य ५. शूद्रस्सुखमवाप्नुयात् ६. षतस्ति^ ७. श्रेष्टाः ८. कार्याकर्य^ ९. तत्राधि^ १०. श्रेष्ठ्यमेष्य पृत्काशते ११. ईश्वरः १२ तदेवमुक्त^ १३. विशेषयं शास्त्रं व्याख्यातं १४. श्रोतु च १५. योग्यमित्येतोस्य व्याख्याख्यान^ १६. ^रितस्तनः १७. ^मान्नं ... प्राप्नुपदेशान्^ १८. यत्वात्क्रियते
+
+नन्व् इतिहासपुराणानां पौरुषेयत्वाद् अपवर्गप्राप्तिलक्षणे ऽतीन्द्रियार्थे न स्वतः प्रामाण्यं सम्भवति । सत्यम् एतत् । किं तु मन्त्रार्थवादास् तेषां मूलम् इति न्यायविद्भिः स्थापितम् । अतस् तेत्र मूलं स्युः
+
+धर्माणां विप्रकीर्णानां वेदज्ञातृप्रयत्नतः । कृतं संहरणं साक्षाद् धर्मावगतिहेतुकम् ॥
+
+वैदिकानां (हि) शब्दानां प्रस्थानात् तु विलक्षणम् । स्मृतीनां रचनेयं हि पुंप्रणीता विलक्षणा ॥
+
+भगवद्व्यासादिस्मरणं च स्वतः प्रामणम् एव । ते हि साक्षात्कृतधर्मत्वात् करतलगतामलकवत् सकलं वेदार्थं प्रत्यक्षेणैव पश्यन्ति । तद् उक्तम् साक्षात्कृतधर्माण ऋषयो बभूवुर् इति । न ह्य् अस्मदादिवद् व्यासादयो ऽतीन्द्रियम् अर्थं न पश्यन्तीति वक्तुं श(क्यम्) । विधूत(क)ल्मषत्वाद् ईश्वरानुग्रहाद् वेदार्थस्य वोपनिबन्धनाच् च सम्भवत्य् एवतीन्द्रियार्थदर्शनं तेषाम् इत्य् अदोषः ।
+
+इत्थं स्थिते ऽर्जुनस्य ज्ञानकर्मोपदेशप्रसङ्गम् अवतारयितुं प्रस्तुतकथासमाप्तौ कार्यान्तरं जिज्ञासुर् धृतराष्ट्रः पुनः सञ्जयं पृच्छंस् तावद् आह
+
+धर्मक्षेत्रे कुरुक्षेत्रे सर्वक्ष्त्रसमागमे । मामकाः पाण्डवाश् चैव किम् अकुर्वत सञ्जय ॥
+
+हे सञ्जय कुरुक्षेत्राख्ये देशे धर्मप्रसवहेतुत्वाद् धर्मस्य
+
+१. पौरुषेयद्वाद् ... लक्षणेतीन्द्रियार्थे २. ^वादस्ते^ ३. न्यायविम्दिसथापितम् ४. तत्र ५. धमाणां ६. वेदादातृत्यपत्नतः .... हण ७. विलक्षणार्थं स्मृतीनां रचनीयं ८. विकल्षणात् ९. वासदिस्मणं १०. पश्यति ११. ^वद्यासादयोतीन्द्रियमर्थं .... नश १२. ^दिश्वरानुग्रहाद् १३. वोपनीवन्धनाश्च सभवेत्येवातिद्रियाथ^ १४. समाप्तो .... जितासुर्धृत^ १५. सययंपृस्तावदादावहे
+
+क्षेत्रे स्थाने सर्वक्षत्रसमागमे सन्निधाने सति मत्सन्बन्धिनस् तनयाः पाण्डुपुत्राश् च किम् अकुर्वत किम् अनुष्ठितवन्त इति । पूर्वं राजऋषिणा तपस्यता तत्र धर्मः किलोप्त इति कुरुक्षेत्रस्य धर्मक्षेत्रत्वम् । अत्र कुरुतातो धर्मं क्षिप्रं त्राणो भविष्यतीति कुरुक्षेत्रस्य कुरुक्षेत्रत्वम् इत्य् आहुः पौराणिकाः ॥ १ ॥
+</details>
+
+<details><summary>गोपालानन्दः</summary>
+
+धर्मक्षेत्र इति. हे सञ्जय ! युयुत्सवः - योद्धुमिच्छन्तः. धर्मक्षेत्रे - धर्मस्य देवयजनरूपस्य क्षेत्रम् - भूमिः देवयजनस्थानमित्यर्थः. तस्मिन् कुरुक्षेत्रे. तत्र जाबालश्रुतिः - यदनु कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम् (जा॰उ॰१.१). तथा शतपथश्रुतिश्च - कुरुक्षेत्रं देवयजनम् इति. समवेताः - सङ्गताः, मामकाः - मदीयाः पुत्राः, स्नेहव्यञ्जकोऽयं निर्देशः. पाण्डवाः - पाण्डुपुत्राश्च, अप्रीतिसूचकोऽयं निर्देशः. किमकुर्वत. किं कुर्वन्ति स्म.. १..
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+प्रथमषट्के कर्मनिष्ठा ।
+
+१ कर्म
+
+२ कर्म त्यागः
+
+३ त्वं पदार्थः ( विशुद्धात्मा )
+
+द्वितीयषट्के भगवद्भक्तिनिष्ठा  ।
+
+१ भगवान्
+
+२ तत् पदार्थः
+
+तृतीयषट्के ज्ञाननिष्ठा  ।
+
+त्वं पदार्थस्य,  तत् पदार्थस्य ऐक्यम्
+
+धर्मक्षेत्रे  ---
+
+धर्मक्षेत्रं  -
+
+a) धर्मप्रधानत्वात्  वा
+
+b)  धर्मप्रदत्वात् वा
+
+c) धर्मक्षयात् त्रायत इति वा
+
+कुरुक्षेत्रे  - " कुरुक्षेत्रं वै देवयजनम् " इति शतपथश्रुतिः ,
+
+"यदनु कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम्  " इति जाबालश्रुतेः ।
+
+पितृदेवताः अपि संतुष्टाः अत्र, पितृवधजन्यकोपाविष्ट परशुरामकृत- शत्रुरुधिरापूरककुणूडपञ्चकत्वात्
+
+समवेताः  -  समवायं प्राप्ताः,
+
+तस्मिन् गताः
+
+युयुत्सवः  -  योद्धुमित्सवः
+
+मामकाः  -  ममपुत्राः  दुर्योधनादयः
+
+पाण्डवाः  -  पूर्वमेव धार्मिकाः , पृथङ्निर्देशात् तेषु ममकाराभावः
+
+किं अकुर्वत  ?  युद्धोद्योगमेव कुर्वन्तः/ धर्मबुद्ध्या युद्धं विनैव नष्टप्रायाः स्युः।
+
+संजय!  -  रागद्वेषादिदोषान्  सम्यक्  जितवानसि  ! निर्व्याजमेव कथनीयं त्वया इति सूचयति। ....mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+श्रीमद्भगवद्गीतावीरशैवभाष्यम्
+
+ॐ शिवाय परब्रह्मणे नमः
+
+चिद्रूपशक्त्या विलसन्सदैव जीवात्ममोक्षस्थितिबन्धहेतुः ।  
+मृत्युञ्जयः पाशविमोचनेन पायान्मुदा किङ्करभावनम्रान् ॥ १ ॥
+
+सात्त्विकैरर्चितो योगिभिस्सेवितः कृत्तिना रञ्जितो भस्मना रूषितः ।  
+गङ्गया शोभितो भोगिना वेष्टितो नंदिनाराधितः पातु वश्शङ्करः ॥ २ ॥
+
+लिङ्गस्य तत्त्वं निहितं हि लोके सर्वैर्यथा ग्राह्यमनन्यभक्त्या ।  
+तथा प्रचारं कुरुते स्म नित्यं दिव्योपदेशात् गुरुरेणुकार्यः ॥ ३ ॥
+
+नामामि शंभुं गुरुरूपधारिणं सनातनं शाश्वतधर्मबोधकम् ।  
+लिङ्गोद्भवं लिङ्गसमानवैभवं यो विश्वमावृत्त्य विराजतेऽनिशम् ॥ ४ ॥
+
+यो वीरशैवं स्थिरयन्महीतले संराजतेऽद्यापि सुनिर्मले हृदि ।  
+अगस्त्यसंबोधितया दिशाधुना कुर्यात्स देवश्शुभसन्ततिं पराम् ॥ ५ ॥
+
+वैराग्यमूलं वरशून्यपीठं सुज्ञानलभ्यं गुरुरल्लमार्यः ।  
+गुहेशनिष्ठस्समलञ्चकार लोकेषु स्थित्वाऽयमलोकधर्मा ॥ ६ ॥
+
+तदीयपीठे विलसन् शिवात्मको योगीश्वरः श्रीगुरुतोण्टदार्यः ।  
+भक्तान्सदा पातु कृपाप्रसादाद्यदर्थमेवागत एष देवः ॥ ७ ॥
+
+निर्लिप्तमूर्तिः शिवयोगिवर्यश्चिदात्मको निर्मलज्योतिरूपः ।  
+सन्दर्शयामास तदीयरूपं ह्यमूर्तमस्यां भुवि सञ्चरन्यः ॥ ८ ॥
+
+वैराग्यतत्त्वं परिनिष्ठितं चेत्सद्भक्तवृन्दं समलङ्करोति ।  
+तस्यैव दार्ढ्याय गृहीतवेषो ह्यमूर्तशंभुर्भुवि सञ्चचार ॥ ९ ॥
+
+स एव शंभुर्मुरुघेशनाम्ना निरञ्जनं पीठमुदारुरोह ।  
+बृहन्मठे योगसमाधिमग्नो जगद्गुरुर्लोकहितैकनिष्ठया ॥ १० ॥
+
+निर्लेपनं नाम भवाब्धितारणं रागादिदुःखौघनिवारणौषधम् ।  
+मायाख्यशक्तेः परिमार्जनं वरं तत्त्वार्थविज्ञानविचारभूषणम् ॥ ११ ॥
+
+एतादृशं दिव्यतपः फलोदयं हृद्रोगनाशाय समर्थमौषधम् ।  
+प्रदातुमीशश्चरजङ्गमाह्वयो विराजते शुद्धविरक्तमुद्रया ॥ १२ ॥
+
+महानुभावो मुरुघेशवर्यः पापौघसन्त्रासनिबद्धकक्ष्यः ।  
+योगेन दिव्यं परिगृह्य देहं सदानुगृह्णाति समस्तभक्तान् ॥ १३ ॥
+
+मुरुघेश एषो भुवि शून्यपीठे चिद्रूपदेहे विमले विराजते ।  
+नमामि तं सद्गुरुमल्लिकार्जुनं यत्पादपद्मे विनिविष्टमानसः ॥ १४ ॥
+
+विद्वद्भिरासेवितदिव्यपादं सद्भक्तिगम्यं चिरशांतियुक्तम् ।  
+शास्त्रार्थसंशोधनबद्धलक्ष्यं वैराग्यवीरं चरलिङ्गमीडे ॥ १५ ॥
+
+सदानुरक्तो जगतो हितावहे सत्कर्मवृन्दे मुरुघेशतुष्टये ।  
+फलाभिसंधिं परिहाय लौकिकीं विशालदृष्ट्या विलसत्ययं भुवि ॥ १६ ॥
+
+जगद्गुरुस्सोऽयमुदारभावात् श्रीकृष्णगीतार्थविवेचनाय ।  
+समन्वयाख्यं गुरुभाष्यमेतत्प्रकाशयामास जगद्धिताय ॥ १७ ॥
+
+स एव चित्ते निवसन्मदीये सिद्धार्यभाष्यं वरवीरशैवम् ।  
+शिवप्रियं सर्वसमीहितं यत् संयोजयामास विशुद्धबुद्ध्या ॥ १८ ॥
+
+इदं च भाष्यं मुरुघेशतुष्ट्या पितुश्च तुष्ट्यै प्रभवत्विदानीम् ।  
+आज्ञा तदीया परिपालितैषा जगद्गुरोः पूर्णकृपाप्रसादात् ॥ १९ ॥
+
+भाष्यं वितन्यादुपयुक्तमर्थं मनस्तु नित्यं लभतां चिदैक्यम् ।  
+बुद्धिः प्रसन्ना रमतां गुहेशे शक्तेर्विकासोऽस्तु शिवप्रसादात् ॥ २० ॥
+
+चिदात्मकोऽयं मुरुघेशदेवस्संवीक्ष्य भृत्यं करुणार्द्रदृष्ट्या ।  
+गीतार्थसंशोधनकार्यरङ्गे समाधियोगं वितरत्वमोघम् ॥ २१ ॥
+
+विचित्रानन्तशक्तिविशिष्टं परमशिवसदाशिवरुद्रादिशब्दैरभिधीयमानं परब्रह्मैव जगदात्मना परिणमत इति निरूपितं शक्तिविशिष्टाद्वैतदर्शने ।  
+एकमेव परं ब्रह्म तत्तच्छक्तिविशिष्टतया तत्तत्कार्यं निर्वहति । एवं सृष्टिस्थितिसंहारादिकं जगद्व्यापारं लीलया निर्वर्तयदेव परशिवब्रह्म स्वीयानन्दानुभवेन आत्मारामं च विराजते । तत्र सृष्ट्यनुकूलज्ञानरक्षणानुकूलक्रियाशक्तिविशिष्टः स एव विष्णुरिति कथ्यते । तथैव संहारानुकूलज्ञानक्रियासमन्वयात्मकशक्तिविशिष्टस्स एव कालरुद्र इत्यभिधीयते । यतः प्रलयाधिकारी कालरुद्रो यस्य जीवस्यावसानकालत्रिमूर्तयोऽपि परशिवब्रह्मणो विभूतिरूपा एव । अत एव ब्रह्मविष्णुकालरुद्रपरः । एवं त्रिमूर्तिरूपतः स्थित्वा सृष्टिस्थितिसंहारान् निर्वहन् परमात्मा यद यदा अधर्मभारवशात् जगदेव विनाशोन्मुखं भवेत् तदा तदा रक्षणाधिकारिविष्णुरूपेण जगति स्वयमेवावतीर्य जगद्रक्षणं करोति ।  
+एवं जगद्रक्षणार्थं अमूर्तः परमात्मैव दिव्यमूर्तरूपेण विष्णुनाम्ना अवतरति । एवं विष्णोर्दशावतारा अपि भगवतः पराशक्ति-विशिष्टस्य परशिवस्य लोककारुण्यलीलाविभूतय एव । त्रिमूर्तिष्वन्यतमोऽयं विष्णुः परशिवनिष्टायाः पराशक्तेरंश इति सामाम्नायरुद्रसूक्ते निर्दिष्टम् । एकैव शक्तिः परमेश्वरस्य भिन्ना चतुर्धा विनियोगकाले । भोगे भवानी समरेषु दुर्गा क्रोधे च काली त्ववने हि विष्णुः । इति तत्र विष्णोः पराशक्त्यंशत्वमुपदिष्टम् । अतो रक्षणार्थं नियुक्तो विष्णुः शिवस्य प्राणशक्तिरूप एव ।
+
+अयं च परशिवः त्रिमूर्त्यतीतोऽपि त्रिमूर्त्यात्मकस्सन् जगद्व्यापारं निर्वहतीति लोकवत्तु लीलाकैवल्यम् इत्येतद्ब्रह्मसूत्रव्याख्याने श्रीपति-
+
+पण्डिताराध्यैर्निरूपितम् । यतश्शिव एव त्रिमूर्त्यात्मकेन रूपेण परिणतो भूत्वा जगतो हितं साधयत्यतस्स एव महादेव इति परिगणितः । अथ कस्माद्रुच्यते महादेव? यतः आत्मज्ञानयोगैश्वर्येण महति महीयते तस्मादुच्यते महादेवः इति व्यपदेशात् सर्वेश्वरत्वं सर्वान्तर्यामित्वं सर्वफलप्रदातृत्वं च महादेवे शिवे परमकारण एव व्यवस्थाप्यत इति श्रीकरभाष्ये त्रिमूर्तिसकाशात् जगद्व्यापारनिर्वहणं निराकारशिवस्य लीलाविनोद इति सम्यगुक्तम् । एतेषु त्रिमूर्तीनामवतारेषु विश्रुतौ रामकृष्णावतारौ । तयोश्च रामावतारस्सद्वर्तनसौशील्यादिगुणैस्सत्क्रिया-नुष्ठानमार्गे च सुप्रतिष्ठितो विराजते । कृष्णावतारस्तु विशेषतस्तत्त्वोप-देशाय दिव्यादर्शतया विश्रुतः । अनेन चोपदेशेन कृष्णोऽर्जुनव्याजेन त्रिगुणात्मकान् सर्वान् जीविनः पावयति । एतस्याप्युपदेशस्य रामावतारे शिवेनोपदिष्टा गीतैव मूलाधार इति निर्विवादम् । पुरा त्रेतायुगे सीतावियोगस्वांशभूतं तं समाधातुं त्रिमूर्तिभिस्सह वैभवेन दण्डकारण्यमुपागतेन दिव्यमङ्गलविग्रहेण शिवेन सदयमनुगृहीतविराजते । तदानीमुपदिष्टं शिवतत्त्वं श्रद्धयाकर्ण्य श्रीरामचन्द्रो निरतिशयं मनस्समाधानमलभत । तदानीं श्रीरामे संस्काररूपेण स्थितः प्राक्तनोऽयमुपदेशः कृष्णावतारेऽर्जुनविषादं परिहृत्य तं कर्तव्यनिष्ठं कर्तुमशक्नोत् । कृष्णमुखेन समायातो दिव्योपदेशः अर्जुनं निमित्तिकृत्य तद्रूपास्सर्वे जीवा यथेश्वरप्रीत्यर्थमेव लोके व्यवहरन्तो नित्यसुखनुभवेयुस्तथा तेषु दिव्यां स्फूर्तिं स्वरूपस्मृतिं चोत्पादयन् वर्तत इति विश्रुतमेव । त्रेतायुगे शिवगीतामृतेन समाहितचेतनो रामो यथा सच्चारित्र्येणात्मानं पावयामास तथा तदीयात्मसंस्कारेण स एव द्वापरयुगे कृष्णाभिधानेनावतीर्य अर्जुनव्याजेन सर्वानार्तान् जीवानुपदेष्टुमपारयत् । अयमाशयः अपि च स्मर्यते इत्येतत्सूत्रार्थगीताशास्त्रमपीश्वराल्लब्ध्वा तदाज्ञावशादेव
+
+कृष्णेनार्जुनायोपदिष्टम् इत्येवमुल्लेखितम् । तत्रत्यैः प्रस्ताव एवं वर्तते ।  
+मयैतद्भाषितं ज्ञानं हितार्थं ब्रह्मवादिनाम् । दातव्यं शान्तचित्तेभ्यः शिष्येभ्यो भवता सदा । इति शिवो राममादिशत् । तथैव नारायणोऽपि भगवान् देवकीतनयोः हरिः । अर्जुनाय स्वयं साक्षाद्दत्तशिवाज्ञानिर्वाहमावेदयति । अयमेव व्यासः पद्मपूराणान्तर्गतायां शिवगीतायां रामायदण्डकारण्ये पार्वतीपतिना पुरा । या प्रोक्ता शिवगीताख्या गुह्यात् गुह्यतमं हि सा । इति रामावतारे शिवोपदिष्टाया गीतायाः गोप्यतां प्राचीनतां च सम्यक् प्रकटयति । स एवोपदेशो महाभारतकाले कृष्णावतारे प्रसिद्धिं गतः प्रचारातिशयमलभत । यतोऽस्मिन्नेवावतारे नष्टमध्यात्मज्ञानमर्जुनं निमित्तिकृत्य सर्वलोकहिताय पुनस्समुपदिष्टं परमात्मना श्रीक्षृणद्वारा । स एवोपदेशो भगवद्गतेत्युच्यते । शास्त्रदृष्ट्या दूपदेशो वामदेववत् इत्येतत्सूत्रार्थविवरणवेलायां श्रीकरभाष्ये श्रीकृष्णः परशिवतादात्म्यमापन्नः शिवोऽहंभावनया शिवतत्त्वमुपदिशतीत्याशयः वामदेवदृष्टान्तेन सम्यक् प्रकटितः । वामदेवो महर्षिरुपदेशावसरे प्रतिपदं अहं मनुरभवम् इत्यादिना स्वस्यैव सर्वात्मकत्वं निर्दिशति ।  
+तद्वत्कृष्णोऽप्युपदेशावसरे अयं सर्वोऽपि स्वस्यैवोपदेश इत्येवाविष्करोति ।  
+दण्डकारण्ये भगवता परमशिवेन श्रीरामचन्द्रः सर्वो वै रुद्रः एक एव रुद्रो न द्वितोयाय तस्थे शिव एको ध्येयश्शिवङ्करस्सर्वमत्यत्परित्यज्य सर्वधर्मान् परित्यज्य मामेकं शरणं व्रज इत्यादिना सर्ववेदान्तसारभूतं शिवज्ञानमुपदिष्टः किल । स एव रामः कृष्णावतारेऽर्जुनं प्रति वासुदेवस्सर्वमिति स महात्मा सुदुर्लभः ममैवांशो जीवलोके जीवभूतस्सनातनः इत्यादीनि वाक्यानि शिवतादात्म्यदृष्ट्या उपदिदेश । ब्रह्म वेद ब्रह्मैव भवति इति श्रुतिरेव शिष्यस्य बुद्धावस्थायां गुरुणा ऐक्यं उपदिशति । शिवेनोपदिष्टं शिवतत्त्वं ज्ञात्वा रामो यथात्मारामस्सन्
+
+शिवस्समपद्यत तथा स एव कृष्णरूपेणावतीर्णस्तमेव संस्कारमलभत ।  
+अतः कृष्णोऽपि शिव एव सन्नुपदेशावसरे अहमेव कर्ता कारयिता भोक्ता प्रेरयिता इत्यादिना क्रमेणास्मत्पदमनेकेषु सन्दर्भेषु प्रयुंक्ते । तच्च श्रुतियुक्त्यनुभवानुरोधेन युज्यत एव । अत एव विद्यमानास्वप्यनेकासु गीतासु इयमेव सर्वैराद्रियते । अस्याः विष्णुगीतेति नाम विहाय भगवद्गीतेति नामकथनादेव सर्ववैशिष्ट्यं सूच्यते । अत एव सर्वैरप्याचार्यैः शङ्कररामानुजादिभिः स्वस्वमतानुसारेणेयं व्याख्याताऽस्ति । परं तु शक्तिविशिष्टाद्वैतमतरीत्यैतावता कालेन केनापि व्याख्यानस्याकरणा-
+
+शक्तिविशिष्टाद्वैतदर्शने हि कार्मङ्गकात् ज्ञानादेव मुक्तिरिति निरूपितम् । अत एव भगवानपि जीवननिर्वहणरूपे युद्धरङ्ग एवेदं शास्त्रमुपादिशत् ।  
+पाण्डवानां राज्यं द्यूतादिभिर्दुरुपायैर्दुर्योधनोऽपजहार । तस्य वचनानुसारेण पाण्डवाः द्वादशवर्षाणि वनवासं एकवर्षमज्ञातदुराशाग्रस्तः पञ्च ग्रामानपि नाहं दास्यामि । यदि शक्तिरस्ति युष्माकं गृह्यतां राज्यं बलप्रदर्शनेन इति धार्ष्ट्यादवोचत् । अन्ते गत्यन्तराययुः । ये च वेदविदो विप्रा ये चाध्यात्मविदो जनाः । ते वदन्ति महात्मानं कृष्णं धर्मं सनातनम् । एवं धर्मस्वरूपी श्रीकृष्णः पाण्डवपक्षे स्थित्वाऽश्रितवात्सल्यादर्जुनस्य सारथ्यमप्यङ्गीकृत्य धर्मसंस्थापदुर्योधनादीनां शतानां कौरवाणां पिता धृतराष्ट्रो जात्यन्धो वृद्धः युद्धं द्रष्टुमशक्तस्तद्विषयं तदातदा ज्ञातुमियेष प्रार्थयामास च तदुपायं श्रीव्यासमहर्षिम् । व्यासोऽपि कृपया सञ्जयमाहूय तस्मै दिव्यदृष्टिं दत्वा प्रतिदिनं यद्युद्धरङ्गे प्रवर्तते तत्सर्वमपि त्वयाऽस्मै वक्तव्यम् इत्यादिदेश । एवं नियुक्तं सञ्जयं धृतराष्ट्रो युद्धवार्तां श्रोतुमिच्छया पप्रच्छ ।
+
+एवं क्रमेण भगवद्गीता आरभते । एवं ज्ञानक्रियासमन्वयमार्गाव्यवहारानुगुणस्य शक्तिविशिष्टाद्वैतदर्शनस्यातीव सम्मतः इत्यभिज्ञा विश्वसन्ति । ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः । लिप्यते न स पापेन पद्मपत्रमिवाम्भसा । इति खलु गीता उपदेशति । एतदनुसारेण यः हृदये निवसतेश्वरेण संयुज्य फलाभिसन्धिं विना व्यवहरति तस्य पापलेपो न संभवति । हृदये प्रभुर्निवसतीति यो जानाति सः स्वीयं कर्मफलं तस्मै समर्पयितुं प्रभवति । एवं फलार्पणादेव कर्म तं न बध्नाति । अयमेव कर्मयोग इति गीतायां निर्दिश्यते । अयं च योगः ज्ञानकर्मयोरुभयोरपि समप्राधान्यं निर्दिशति । शक्तिविशिष्टाद्वैतसाधनीयेऽद्वैत-रूपे सामरस्ये ज्ञानक्रियासमन्वयमार्गस्य महती आवश्यकता वर्तते । जीवः यदा स्वस्मिन् विद्यमानं परशिवं ज्ञात्वा तस्मै स्वीयं सर्वमपि कर्मफलं भक्त्या समर्पयति तदानीमेव तदीया चित्तशक्तिः चिद्रूपतया परिणमते । अयमेव मुक्त्यपरनामधेयः शक्तिविकास इति तत्र परिगणितः । एवं शक्तिविशिष्टाद्वैततत्त्वं गीतायां सम्यगन्वेतीत्यनयापि दिशाऽस्य व्याख्यानेऽद्य प्रयत्नः कृतः ।
+
+एतद्दर्शनरीत्या अस्या व्याख्यानस्यावकाशे सत्त्वेऽपि तत्रत्यानि कानिचिद-
+
+यदा यदा हि धर्मस्य ग्लानिर्भवति भारत ।  
+अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम् ॥
+
+परित्राणाय साधूनां विनाशाय च दुष्कृताम् ।  
+धर्मसंस्थापनार्थाय संभवामि युगे युगे ॥
+
+इति भगवद्गीतायां श्रीकृष्णः परमात्मौपम्यदृष्ट्या स्वीयावतारोद्देशं निरूपयति । अत्र अहं संभवामि इत्यादौ अस्मच्छब्दः न तावत्
+
+कृष्णावतारमूर्तिमात्रवाची तादृशमानुषमूर्तेर्नश्वरत्वात् तस्य सर्वजत्कारणत्वासंभवाच्च । तद्वदेव स शब्दः न तन्मूलभूतविष्णुसृष्टिप्रलयकर्तृत्वा-भावेन च अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा इत्यादौ सृष्टिप्रलय-कर्तृत्वोक्तेर्विरोधप्रसंङ्गात् । अतः सृष्टिस्थितिसंहाररूपत्रिविधकार्य-कर्तृणां त्रिमूर्तीनामपि मूलभूतपरशिवब्रह्मपर एवास्मच्छब्द इति निर्विवादमेतत् । अतः श्रीकृष्णः परशिवब्रह्मणोऽवतार एव । यतस्त्रिमूर्तयः परशिवस्य लीलाविनोदभूमयो दिव्यविभूतय एव । ननु तर्हि कृष्णस्य विष्ण्ववतारत्वेन प्रसिद्धिः कथमविरासीदित्याक्षेपस्सञ्जायते । विष्णुर्हि पालनानुकूलक्रियाशक्तिविशिष्टं परशिवब्रह्मैव । न तत्र कस्यापि विप्रतिपत्तिस्संभवेत् । कृष्णेनापि दुर्योधनाद्यासुरीशक्तेर्दमनद्वारा पाण्डवादिदैवीशक्त्युत्कर्षसंपादनेन जगद्रक्षणकार्यनिर्वाहात् सः विष्णोरवतार इत्यपि कथ्यते । विष्णुना तदवतारभूतेन कृष्णेन च यत्कार्यं निरुह्यते यद्वचनं प्रोच्यते तत्सर्वं तदन्तर्यामिणा परंज्योतितावत्केवलपाठकास्ते अनधिगतसाक्षात्काररूपानुभवाः परस्परं मात्सर्यासूयादिभिः हृदयं कलुषीकृत्य परमात्मरूपिणं श्रीकृष्णं दिव्यामृतरूपं तदुपदेशं च द्विषन्ति । न हि विवेकिनां त्रिमूर्तिषु तारतम्यबुद्धिस्सञ्जायेत न वा त्रिमूर्तीनां परशिवान्यत्वभावना चोत्पद्येत । तादृशतारतम्यबुद्धिरन्यत्वभावना च शास्त्रेष्यत्यन्तं निन्दिता परिदृश्यते । यथा आकरग्रन्थेषु ब्रह्माण्डपुराणे भवानहं च विश्वात्मन् एक एव हि कारणम् । जगतोऽस्य जगत्यर्थे भेदेनावां व्यवस्थितौ ।  
+त्वया यदभवद्दत्तं तद्दत्तमखिलं मया । मत्तो न भिन्नमात्मानं द्रष्टुमर्हसि शङ्कर । इति शङ्करं प्रति विष्णोर्वचनम् । भविष्योत्तरपुराणे विष्णोरन्यं तु पश्यन्ति ये मां ब्रह्मणमेव वा । कुतर्कमतयो मूढाः पच्यन्ते नरकेष्वधः । ये च मूढा दुरात्मानो भिन्नं पश्यन्ति मां हरेः ।  
+ब्रह्माणं वाऽथवा तेषां भ्रूणहत्यासमं त्वघम् । इति भक्तान्प्रति शङ्करवचनम् । अहं त्वं
+
+सर्वगो देव त्वमेवाहं जनार्दन आवयोरन्तरं नास्ति शब्दैरर्थैर्जगत्पते ।
+
+यानि नामानि गोविन्द तव लोके महान्ति वै ।  
+तान्येव मम नामानि नात्र कार्या विचारणा ॥
+
+त्वदुपासा जगन्नाथ सैवास्तु मम गोपते ।  
+यश्च त्वां द्वेष्टि हे देव स मां द्वेष्टि न संशयं ॥
+
+इति महाभारते विष्णुं प्रति शङ्करवचनम् । एवं शिवविष्ण्वोरैकात्म्यं सम्यक् प्रतिपाद्यते प्रमाणग्रन्थेषु ।
+
+परं तु भगवद्गीता शिवांशभूतेन कृष्णेन प्रोक्तापि तदुपदेशकः कृष्णः सूत्रप्रोता दारुमयी योषेव शिवप्रेरितमेवाशयमाविष्करोति ।  
+तदीय- विश्वरूपाविष्करणसमये सः पश्य मे योगमैश्वरम् इति स्वान्तरङ्गे विराजमानामीश्वरमहाविभूतिमेवार्जुनाय प्रदर्शयति ।  
+ईश्वरस्सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति । तत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि चोत्तमम् । इतीश्वरप्रसादसिद्धिमेवार्जुनायावश्यलभ्यास्वात्मान्येव प्रयुङ्क्ते यज्ञफलभोक्ता स्वयमेवेति निर्दिशति यत्करोषि यदश्नासि - तत्सर्वं मह्यं समर्पय त्यार्जुनायोपदिशति च । तथापि तच्चित्तास्तद्गतप्राणाः इत्यनेकेषु सन्दर्भेषु तच्छब्दमेव प्रयुज्य कृष्णस्सर्वेष्वपीश्वरार्पणबुद्धिमेवोत्पादयति । यत्रास्मच्छब्दः प्रयुज्यते उपदेशवेलायां तत्र स शब्दो न हि प्राकृतिकः किन्तु पारमेश्वरीय इति मन्तव्यम् । प्रकृतिसम्बन्धी त्वहङ्कारः विश्रुत एवास्ति ।  
+भक्तानुग्रहलीला-निर्वाहाय इयमेव पराहन्ता सर्वैरप्यनुभविभिरुपयुज्यते । परमात्मनि ये समरसं विलीनास्ते तावत्तादृशीं स्थितिमधिगच्छंति । कृष्णस्तावत् पराहान्तास्थितौ वर्तमानो लोकसंग्रहार्थमव्याजप्रेम्णा पूर्णकामोऽप्यनासक्त इव व्यवहरति । यतः कृष्णो मानवस्सन्नपि शिवयोगेन शिवभावे स्थित्वा लोकं पश्यति अतस्तस्योपदेशे अस्मच्छब्द-प्रयोगे परस्परबाधो न संघटते ।  
+गीतार्थसमालोचनेनापि कृष्णस्य शिवतादात्म्यभावना हृद्गतासीदिति स्पष्टं प्रतिभाति ॥
+
+परमेश्वरस्यापि विष्ण्ववतारभूते कृष्णे प्रीतिः एवमेव निरतिशया आसीत् ।  
+कूर्मपुराणान्तर्गतायां शिवगीतायां शिवोऽपि विष्णोर्विषये तथैव आत्मीयतया स्वीयमाशयमाविष्करोति । शिवः तत्रैवं रामायोपदिशति ममिषा परमा मूर्तिर्नारायणसमाह्वया । सर्वभूतात्मभूतस्था शान्ता चाक्षरसंज्ञिका ।
+
+तस्मादेष महायोगी मद्भक्तः पुरुषोत्तमः ।  
+अर्चनीयो नमस्कार्यः पत्प्रीतिजननाय हि ॥ इति ।
+
+एतादृशं गौरवं नारायणविषये शिवः प्रकटयति । यो विष्णुं निन्दति सो मदनुग्रहं न लभते इति पद्मपुराणान्तर्गतायां शिवगीतायां शिव एवोपदिशति । नमो भगवते रुद्राय विष्णवे मृत्युर्मे पाहि इति भगवती श्रुतिरेव शिवकेशवयोस्तादात्म्यमुपदिशति । आदित्यपुराणे विष्णुं प्रति शिववचनं सुशोभतेऽस्मिन्सदर्भे । प्रकृतिस्त्वं सुरश्रेष्ठ पुरुषोऽहं न संशयः । त्वन्मयं मन्मयं सर्वमव्यक्तपुरुषात्मकम् । एतादृशं मधुरं बान्धव्यं सहजतया वर्तते तयोः । प्रकृतिः परमो विष्णुः पुरुषः परमश्शिवः इति कूर्मपुराणे अभिधीयते । आ वो राजानमध्वरस्य होतारं रुद्रम् इति श्रुतौ यज्ञपतित्वं सर्वान्तर्यामिणो महादेवस्य सर्वकारणस्य रुद्राभिधेयस्य शिवस्यैव निर्दिष्टम् । अत एवाथर्वणिकी श्रुतिः विश्वाधिको रुद्रो महर्षिः इति तस्य विश्वाधिक्यं स्थापयति । आखुस्ते रुद्र पशुस्तं जुषस्वैष ते रुद्रभागस्सह स्वस्रांबिकया इति श्रुतौ यज्ञभूमौ अग्रपूजास्वीकारार्थं रुद्र एव आहूयते । अत एव कैवल्ये उमासहायं परमेश्वरं प्रभुम् इत्यारभ्य स एव विष्णुस्स प्राणस्स कालोऽग्निः स चन्द्रमाः इत्यादिना विष्ण्वादिसर्वदेवात्मकः परमशिव एवेति सम्यगुपदिष्टम् । शब्दविशेषात् इत्येतत्सूत्रभाष्ये शिवोपासनया शिवभावमापन्नस्य नारायणस्यानितरसाधारणव्यापकत्वान्तर्यामित्वादयो धर्माः नारायणेऽपि दृश्यन्ते । इति स्पष्टं निर्दिष्टम् ।
+
+नारायणात्परो भक्तो मम नास्ति वरानने ।
+
+भार्यात्वं वृषभत्वं च बाणत्वमगमत्पुरा ।
+
+इति स्कान्दे शिववचनं विराजते । द्रोणपर्वण्यश्वत्थामानं प्रति शिववचनमेवं वर्तते ।
+
+अहं यथावदाराध्यः कृष्णेनाक्लिष्टकर्मणा ।  
+तस्मादिष्टतमः कृष्णादन्यो मम न विद्यते ॥
+
+शिवविष्ण्वोस्सम्बन्ध एवं विलसति । सौरसंहिता तावत्
+
+शिवस्य परतत्त्वार्थं स्वयं ज्ञात्वा शिवस्तथा ।  
+उवाच विष्णवे विष्णुः पद्मगर्भाय प्रोक्तवान् ॥
+
+इत्यादिना क्रमेण शिवविष्ण्वोरुपास्योपासकभावं गुरुशिष्यभावं च सम्यगुपदिशति । व्यासभुजस्तम्भनानन्तरं व्यासं प्रति विष्णुवचनं स्कान्दे
+
+अहमेव जगत्कर्ता मम कर्ता महेश्वरः
+
+एवं प्रवर्तते ।
+
+वैदिकस्सर्वकर्माणि शिवमुद्दिश्य कारयेत्
+
+इति शैवपुराणे स्पष्टं विधीयते । श्राद्धप्रारंभे
+
+ईशानः पितृरूपेण महादेवो महेश्वरः ।  
+प्रियतां भगवानीशः परमात्मा सदाशिवः
+
+इति शिवप्रीतिकरत्वेन शिवाराधनरूपं गुरुजङ्गमसन्तर्पणात्मकं श्राद्धकर्मवैदिकैराचरणीयमित्युपदिष्टम् । अत एव वन्दे सुकुन्दप्रियम् इति स्कान्दे शिवस्य विष्णुवल्लभत्वं तत्प्रियत्वं च यन्निर्दिष्टम् तत्समञ्जसमेव भाति । शिवकेशवसंभूतं कलये कालभैरवम् इति शक्ति पुराणे कालभैरवः शिवकेशवयोः प्रियपुत्रत्वेन निर्दिश्यते । एवं शिवनारायणयोरैक्यबोधकानि वाक्यानि परश्शतानि सन्ति ॥
+
+न केवलं कृष्णोऽमूर्तशिवतत्त्वबोधक एव परं तु प्राक्तनसंस्कारानुरोधेन प्रेरितः शैवमहर्षिवर्येणोपमन्युनानुगृहीतशिवदीक्षासंस्कारः मूर्तशिवपूजामहत्त्वमपि सम्यगजानात् । किं नाम शिवाराधनमिति तेन पृष्टः सः महर्षिरेवमुत्तरयति सर्वाभयाप्रदानं च सर्वानुग्रहणं तथा । सर्वोपकारकरणं शिवस्याराधनं विदुः । इति । शिवतत्त्वं स्वस्मै बोधयितुं श्रीकृष्णः उपमन्युमहर्षिं प्रार्थयामासेति वायुसंहितायां भगवन् श्रोतुमिच्छामि शिवेन परिभाषितम् ।
+
+वेदसारं शिवज्ञानं स्वाश्रितानां विमुक्तये । (अध्या. ४०-१) इत्यभिधीयते ।
+
+उपमन्युमहर्षिः श्रीकृष्णाय शिवदीक्षां ददाविति कूर्मपुराणे अभिधीयते । एवमुक्त्वा ददौ ज्ञानमुपमन्युर्महामुनिः । व्रतं पाशुपतं योगं कृष्णायाक्लिष्टकर्मणे । स तेन मुनिवर्येण व्याहृतो मधुसूदनः । तत्रैव तपसा देवं रुद्रमाराधयत्प्रभुम् ॥ इति । कृष्णेनार्जुनेन च कृतं शिवलिङ्गार्चनं द्रोणपर्वणि निर्दिश्यते । शत्रुपक्षीययोस्तयोः शिवलिङ्गार्चनादेव अश्वत्थाम्नः प्रयत्नः पराहत इति तत्र स्पष्टमुच्यते ।  
+अत्र कृष्णाय अक्लिष्टकर्मेति विशेषणमन्वर्थं दृश्यते । सः सर्वमपि कर्म क्लेशं विनैव साधयितुं प्राभवदित्यर्थोऽनेन द्योत्यते ।  
+अतश्चायमादर्शभूतः कर्मयोगी आसीदेवेति ध्वन्यते । पराशक्तेः पुरुषरूपोऽयं कृष्णोऽत एव न केवलं शिवेन किन्तु सर्वैरपि देवैर्विशेषतः प्रशस्यते । एवं च रक्षणरूपजगद्व्यापारनिर्वहणेऽय-मतीव निपुण आसीदित्ययमंशो महाभारतेऽनेकवारमनूद्यते । यतस्सः कर्मयोगी आसीदत एव तत्त्वज्ञान्यपि सन् तत्त्वोपदेशाय शक्तश्च बभूव । अत एवायं परमशिवभक्तः कृष्णः शिवस्य हृदयरूपिणी प्राणशक्तिरेवा-सीदिति निर्विवादमेतत् । एतादृश्याः विशालभावनायाः संस्कारजन्यत्वात् कृष्णश्शिवानुग्रहेण लब्धसकलैश्वर्यः अर्जुनसदृशं समग्रमपि लोकं कल्याणबुद्ध्यैवापश्यत् । सर्वलोकहिते रतिस्तस्मिन्सहजतयाविरासीत् ।
+
+सर्वाकारे चिदानन्दे सत्यरूपिणी शाश्वते ।  
+पराकाशमये तस्मिन् परब्रह्मणि निर्मले ।  
+एकीभावमुपेतानां योगिनां परमात्मनाम् ॥
+
+इति रेणुकाचार्यवर्यैर्निर्दिष्टेषु शिवयोगिसार्वभौमेष्वन्यतमः श्रीकृष्णः परमात्मपदेनैव व्यवहारयोग्यस्सञ्जातः । भेदशङ्काविवर्जिते सर्वात्मनि निराकारे परे तत्त्वे विलीय निर्विकल्पतया व्योमवत्स्थितेः कृष्णः कस्य वा ज्योतिर्मयः परमात्मा न भवेत्? स्वप्रकाशे निरन्तरे चिदाकारे ज्योतिर्लिङ्गे एकीभावमुपेतो भगवान् श्रीकृष्णः कस्य वा मान्यो न भवेत्? एवं परब्रह्मणि विलीनस्स भगवान् साक्षात्कृतधर्मत्वात् त्रिगुणातीतत्वाच्च सर्वमान्यः संभूतः । परशिवं विदित्वा तस्मिन् समरसं विलीनो योगी परशिव एव
+
+संपद्यत इति सर्वप्रमाणभूता श्रुतिरेव भगवती स्पष्टमुपदिशति । यतः श्रीकृष्णस्स्वयमनुभूतगुहेश्वरस्तदीयलीलानाटकसूत्रधारी आसीदत एवेश्वरभावे स्थित्वेश्वरतादात्म्येनैवोपदिदेश । न तत्र काप्यनुपपत्तिः ।  
+ईश्वरदर्शनात् सर्वेऽप्येकजातीया एव भवन्ति । सा च जातिराध्यात्मिकेति विश्रुता ।  
+इयं च जातिर्दीक्षाग्निदग्धाऽभिनवा अतिवर्णाश्रमेति परिगण्यते । अस्यां असाधारणायां जातौ पुनर्जातास्ते महात्मान अद्भुतां पारमेश्वरीं शक्तिमधिगतवन्तः लोककल्याणापेक्षयैव सर्वदा जागृता वर्तन्ते ।  
+एतादृशासु असाधारणासु महाव्यक्तिष्वन्यतमो हि कृष्णो लोकहितार्थमेव दिव्यममूर्तं तत्त्वमुपादिशत् । एतच्च तत्त्वमुपनिषत्सागरादुद्द्धृतं दिव्यामृतमेव । एतत्पानेन मानवो देवस्संपद्यते मर्त्योऽपि अमृतो जायते त्रिगुणबद्धः पशुसदृशो जीवस्त्रिगुणातीत ईश्वरस्संपद्यते ।  
+एवमध्यात्मसारभूतायाः श्रीकृष्णगीतायाः ज्ञानक्रियासमन्वयरूपत्वात् तत्प्रतिपादकं भाष्यमत्यावश्यकमिति सर्वे पण्डितवर्याः बहोः कालादारभ्य विश्वसन्तः प्रयतमानाश्च वर्तन्त इति प्रमोदस्थानमेतत् ॥
+
+दिव्योपदेशः येन केनापि पुंसा यया कयापि स्त्रिया वा समागछतु । सोऽवश्यं वर्धिष्णुभिर्भक्त्या परिग्रहीतव्या । मात्सर्यमुत्सार्य विचार्य कार्यं आर्यास्समर्यादमुदाहरन्तु इति खलु नीतिमतामादर्शो मार्गः प्रसरति । तमेव मार्गमनुसरन्तो वयं भगवता दिव्यमूर्तरूपिणा कृष्णपरमात्मना समुपदिष्टमूर्तपरशिवतत्त्वं तत्प्राप्त्यनुकूलमूर्तो-पासनरहस्यं च सम्यक् जानीम । तमसावृताभस्मत्प्रकृतिं सांत्वयितुं भगवदुपदेशानुरोधेन यथा- कथंचित् प्रयतामहै । आसुरीसंपद्साधयाम । कामाग्निदग्धा वयं भगवद्विहितया दिव्यामृतवृष्ट्या सम्यक्सिञ्चिताः तृप्ताश्शान्ताश्च भवाम । नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना । न चाभावयतः शान्तिरशांतस्य कुतस्सुखम् ।
+
+एवं गीतायां भगवानेवोपदिशति । तस्मात्सर्वेषु कालेषु योगयुक्तो भवार्जुन इति योगनिष्ठां च स एवोपदिशति । मानवैस्सर्वैरपि सर्वदा शिवयोगनिष्ठैरेव भवितव्यं । व्यवाहारमग्नैरपि सर्वैः स्वीयहृदये विराजमानो गुहेश्वरः सर्वदा निर्मलेन मनसा परिचिन्तनीयः । अयमेव योग इति गीता निर्दिशति । एतादृशयोगयुक्ताः पुरुषाः स्त्रियो वा व्यवहारनिरता अपि गुणदोषैर्न बाध्यन्ते । एतादृशेषु न कदापि कर्म लिप्यते । एवं निर्लिप्तं जीवनं निर्वहन् परमवैराग्यशाली चिदाकाशे विहरन्नात्मारामः श्रीकृष्णः कथं वा शक्तिविकासरूपशिवयोगलक्षणं नाधिगच्छेत्? वैभवेन गोपिकास्त्रीभिर्विहरन्नेव परमवैराग्यसुखमनुभवन् सः उभयोरपि तयोरावश्यकतां सर्वेभ्यः प्रदर्शनाय कथं वा न प्रभवेत्? तदर्थमेव निर्लिप्ततया यः सर्वत्र सञ्जचार स तादृशो भगवान् वासुदेवः पराशक्तिरूपः कस्मै शिवानुग्रहं न दद्यात्? शिवमये जगत्यव्यक्ततया निवसतः शिवस्य प्रकाशनाय शिवभक्ताग्रगण्येन कृष्णपरमात्मना प्रदर्शितो दिव्यो मार्गः कस्मै साधकाय न स्वदेत? अतो भगवद्गीता कृष्णप्रोक्तापि न केवलं वैष्णवानां शैवानां वा किन्तु वीरशैवानामप्यतीव मान्या विराजत इति विश्वजनीनमेतत् ॥
+
+एतादृश्या आप्तवाक्यरूपायाः परमात्मनैव स्वतः प्रोक्तायाः प्रमाणअनिवार्यमिति प्रतिभाति । प्रस्थानत्रयान्तर्भूताया गीतायाः ज्ञानक्रियादेहाभिमानं परित्यज्य देहस्थं परमेश्वरं प्रस्थातुं येऽभिलषन्ति तेषां सर्वेषामपि ज्ञानकर्मसमन्वय आवश्यक इत्यनुभविनो वदन्ति । तथा प्रस्थातुकामानां सर्वेषामपि साधकानां गीताभाष्यं विश्रान्त्यावहः प्रकरणग्रन्थो भवितुमर्हतीत्यभियुक्तोक्त्यात्र प्रवर्तनं युज्यत एव ।  
+दहराकाशे चिदानन्दमये रममाणस्य
+
+शिवभक्तिसम्पन्नस्य कृष्णस्य ऐश्वरो योगः यदि न प्रकाश्येत तदा महता तमसा आवृता भवेम भगवदंशभूता वयं सर्वेऽपि । हृदये विराजमाने प्राणलिङ्गे सुषुप्त्यानन्दमनुभवन् कृष्णो यद्दिव्यतत्त्वतथैवास्माकं सङ्कोचप्रकृतिर्न विकासमधिगच्छेत् । तथा च वयं सद्रूपं सर्वव्यापि पारमैश्वर्यमनुभवितुं न पारयेम । सन्नपि हृदयप्रकाशो न कदाप्यस्माकं जीवने स्फुरेत् । निष्कलङ्कज्ञानस्वरूपा अपि वयं विस्मृत्या अज्ञानान्धकारे मोहान्धा इव परितपेम । एतावान्दिव्यसन्देशो नास्माकं हृदयं प्रविशेत् । अतो निर्मत्सरया दृष्ट्या गीतार्थविवरणं विवेकिभिरनुसन्धेयम् । विनैव वर्णाश्रमलिङ्गवयोपरमयोगीश्वरो भगवान् कृष्णः कस्मै साधकाय न रोचेत? अत एतद्चेदन्धेनैव नीयमाना यथान्धास्तथा मोहतमसि पतित्वा वयं जन्मसार्थक्यं नाधिगच्छेम । मानवजीवने तावत् कृतकृत्यता प्रतिनिमिषं साधनीयैव । एतच्च साधनं ईश्वरानुग्रहाधीनमेव ।  
+ईश्वरानुग्रहोऽपि हृदयवैशाल्यमात्मविश्वासं चावलम्बते ।  
+एवमनुगृहीता यदि वयं न स्याम तदा प्रकृतिरस्मान्नियुञ्जीत । एवं प्रकृतिबद्धा वयं पशव इव यदि भोगिनो भवेम तदा योगानन्दस्य गन्धोऽपि न स्यादस्मासु । अतस्त्यागभोग-योगसमन्वयाख्यो जीवनमार्ग एवावश्यमस्माभिराश्रयणीयः । शक्तो दयालुः प्रभुराश्रयार्हः इति खलु लौकिका अभिप्रयन्ति । कृष्णस्त्वेतदुभय-लक्षणसंपन्न एव वर्तते ।  
+अतस्स्मन्वयजीवननिर्वाहाय कृष्णगीतैवास्माकं दिव्यसंजीविनी भवितुमर्हति । अतस्तदर्थविवरणरूपं भाष्यं चिराभिलिषितमधुना भगवत्कृपयाऽविर्भूतामति प्रमोदस्थानमेतत् ॥
+
+स्वीयकर्मानुसारेण देहमधिगतवान् जीवो जातिमतकुलगोत्रसङ्कोचं
+
+विहाय स्वस्वरूपज्ञानेन प्रकृतिदत्तां परिमितिं हित्वा स्वान्तर्वर्तिनं गुहेश्वरमन्तर्बहिश्चोपास्य तस्मिन्नेव समरसं विलीय लोके व्यवहरेत् ।  
+अयमेव भगवद्गीतायाः सारसन्देशः । एतादृशो दिव्यसन्देशः कस्य अप्रियो भवेत् । तत्र वर्णाश्रमयोर्न्यूनाधिक्यगणनायाः अवकाशः कुत्र वर्तेत ##? न लभेरन् तर्हि तज्जन्मसार्थक्यं कथमधिगम्येत? ये त्वात्मानन्दं नानुभवन्तीह जन्मनि ते तावत्सर्वदा भेददृष्टय एव वर्तेरन् । नहि तैरात्मकल्याणं कदापि साध्येत । लोककल्याणसाधनं तावद्दूराभगवद्गीतार्थं ज्ञातुं न पारयेयुः । साक्षात्कृतधर्मसु ज्ञानिषु ये वर्णाश्रमभेदं न गणयन्ति त एव त्रिगुणात्मकात् पाशात् मुक्ता भवेयुः ।  
+तत्त्वदर्शिनो ज्ञानिनः दिक्कालाद्यनवच्छिन्नाः अतिवर्णाश्रमिणः परंविगतस्पृहा निर्लिप्तवर्तनेन आत्मारामास्सन्त एव लोककल्याणमद्भूतया रीत्या अनायायासेनैव निर्वहन्तो जगदादर्शास्संपद्यते । एते शुद्धसत्त्वा वेदांतविचारविनिश्चितार्था निरञ्जनस्थितौ आत्मानन्दमनुभवन्त एव त्रिगुणबद्धेष्वपि मानवेष्वव्याजप्रेम्णा हृदयविकासमुत्पादयंति ।  
+सर्वभूतहिते रता एते महानुभावाः परमेश्वरसाक्षात्कारेण परमेश्वरा एव सन्तः सर्वेषामाकर्षकत्वात् गुरुशब्दवाच्यास्सदुप-देशेन सर्वेषां श्रेयस्साधनाय सर्वत्र सञ्चरंतश्चरजङ्गमाः निरञ्जनमूर्तयः शिवयोगिन इति च व्यवह्रियंते ॥
+
+एवं गुरुचररूपधारी परमेश्वरः सर्वेषा साधकानां हितरक्षणाय सर्वत्र निर्लिप्ततया निवसन् सर्वं कर्म लीलयैव निर्वहन् कर्मयोगस्य दिव्यमादर्शं सर्वेभ्यः प्रदातुं कृष्णुमूर्तेस्सकाशात् आध्यात्मदिव्योपदेशः कृष्णरूपेण मानवेनाभिहित इति भावनयैव यस्तं नानुमोदते सः न कदाप्याध्यात्मसुख-
+
+स्पर्शमपि लभेत् । एतादृशदिव्यतत्त्वबोधकः श्रीकृष्णः केषां मानसीं दैहिकीं च व्यथां न परिहरेत् ? गुणान् रुन्धे इति गुरुः इति व्युत्पत्त्या क्रिया-सारोक्तदिशा सत्त्वरजस्तमोरूपान् त्रिगुणानतीत्य निस्त्रैगुण्यस्थितौ निर्लिप्ततया विराजमानः परमयोगीश्वरः श्रीकृष्णः कस्य न प्रियो भवेत्##? कृष्णरूपमादर्शकर्मयोगिनं को विवेकी न संभावयेत्? परं तु गीतोपदेशः न केवलं पारिभाषिकः किन्तु सार्वजनिकव्यवहारविषय एव ।  
+तत्रत्यास्सर्वे विचाराः दैनन्दिनवार्तामेव प्रतिपादयंति ।  
+धृतराष्ट्रपुत्रा-स्तावत् दुरभिमानदुरहङ्कारद्योतका रजस्तमोगुणप्रचुराः आसुरीसंपदाविष्टा दुर्विचारा इति परिगण्यन्ते । तथैव पाण्डुपुत्रास्तावत् ज्ञानक्रियासमन्वयसूचकास्सत्त्वप्रधानाः दैवीसंपद्भरितास्सद्-विचारा इति संभाव्यन्ते । तथैव श्रीकृष्णो निराकारपरशिवब्रह्मण-स्साकारमूर्तिरित्येव सन्मान्यते ।  
+कृष्णरूपस्येश्वरस्य सङ्कल्पेन सद्विचाराणां दुर्विचारैस्सह प्रवृत्तं युद्धमेव महाभारतमित्यनु-भविभिर्भाव्यते । ईश्वरानुग्रहेण दुर्विचाराः कौरवाः पराजयं प्राप्नुवन्ति सद्विचारास्तु पाण्डवा दिग्विजयं प्राप्य नित्यसुखिनः संपद्यन्ते ॥
+
+गीतानुसारेण अयं सच्छब्दः परमात्मनि शुद्धजीवे तदीयप्रशस्तकर्मणि च प्रयुज्यते । कृष्णपरमात्मनि सच्छब्दं प्रयोक्तुं न कस्यापि विरोधो वर्तते ।  
+तथैवार्जुनरूपे शुद्धजीवेऽपि सच्छब्दप्रयोगो युज्यते । तेनैव क्रमेण धर्मस्थापनाय ईश्वरोक्तेन मार्गेण परब्रह्मान्वेषणरूपं महाभारतं युद्धं निमित्तमात्रं निर्वहता अर्जुनरूपेण शुद्धजीवेन निर्वर्त्यमानं अधर्मनिर्मूलनरूपं धर्मस्थिरीकरणरूपं च प्रशस्तं कर्म सच्छब्देन व्यवह्रियते । एतादृशेषु सद्विचारेषु जिहासामुत्पादयन्तीयं श्रीकृष्णगीता तदन्तर्यामिपरशिवब्रह्मोपदेश-रूपत्वादेव भग्वद्गीतेति निराकारतत्त्वबोधकेन पवित्रनाम्ना व्यवह्रियमाणा सर्वसाधकानां मनोमंदिरमधिवसति । परमेश्वर-प्रसादलब्धाया एतादृश्याः पवित्रगीताया वीरशैवमतपरं भाष्यं एतावत्पर्यंतं नाविरासीदिति विषादस्थानमेतत् ॥
+
+किं नाम वीरशैवमतस्वरूपम्? तन्मतसम्मतस्यास्य भाष्यस्य का
+
+नामावश्यकता? इत्ययं प्रश्नोऽत्र समालोच्यः । वीरशैवमतं तावत् जीव-ब्रह्मणोर्बद्धावस्थायां स्वाभाविकं द्वैतं बुद्धावस्थायां स्वाभाविकमद्वैतं चानुमोदते । अत एव द्वैताद्वैतमते शुद्धे वीरशैवैकसंज्ञके । सर्वश्रुतिसमन्वयः इति श्रीशैलपीठाध्यक्षैर्जगद्द्वैता-द्वैतबोधकयोरुभयोरपि श्रुत्योस्समन्वयेनेदं मतं समन्वयाख्यया सर्वत्र विश्रुतम् । श्रुत्युक्तो जीवेश्वरयोर्भेदः सहज एवेत्यस्मिन्मते परिगण्यते । न तत्रोपाधिकल्पना युज्यते । ज्ञाऽज्ञौ द्वावजावीशानीशौ द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिस्वजाते इत्याद्याः श्रुतयः गुहां प्रविष्टावात्मानौ हि तद्दर्शनात् इत्यादीनि ब्रह्मसूत्राणि च जीवेश्वरभेदं सहजतया स्पष्टमेवोपदिशंति न त्वौपाधिकतया तं सूचयंति । अतो वीरशैवमतं जीवेश्वरभेदं स्वाभाविकमित्यङ्गीकृत्य वैदिकविश्वासं साधयामास । तथैव तत्त्वमसि अयमात्मा ब्रह्म सर्वो ह्येष रुद्रः इत्याद्याः श्रुतयः जीवेश्वरयोरैक्यरूपं सामरस्यापरनामधेय-मद्वैतं बोधयंति । तदपि वीरशैवमते सम्यगनुस्त्रियते । शिवांशभूतो जीवः शिवाद्भिन्नोऽपि निरन्तरं शिवमुपास्य स्वीयं भेदं क्रमशः परिहाय स्वांशिनि शिवे विलीनो भवति । अयमेव विलयः आत्यन्तिकपाशनिवृत्त्या जीवेश्वरसंयोगरूपं सामरस्यं साधयति ।  
+इदमेवैक्यसुखं निरञ्जनाख्यं सामरस्यमित्यनुभविनो वदंति । यो गुरुणा दीक्षासंस्कारमधिगम्य तल्लिङ्गानुभवं जङ्गमेन च वर्धयित्वा लिङ्गनिष्ठो भवेत् स एव अङ्गशब्दवाच्यः संपद्यते । अं परमात्मानं गच्छतीत्यङ्गम् । परमात्मनि समरसतया विलीनो भवितुं प्रभवति तादृशः सुसंस्कृतो जीवः । अयं वीरशैवमते अङ्गमित्युच्यते ।  
+तदानुकूल्यायैव तदीयहृदये विराजमान ईश्वरोऽपि लिङ्गशब्दवाच्यो भवति ।  
+ईश्वरस्सर्व-भूतानां हृद्देशेऽर्जुन तिष्ठति इत्यत्रोपदिष्ट एवेश्वरो वीरशैवमते प्राणवत्प्रियमिष्टलिङ्गमित्यभिधीयते । अङ्गनामको जीवः निरन्तरोपासन-द्वारा ईश्वरानुग्रहेण हृदयविकासमधिगच्छति ।  
+तादृशे निर्मले ज्योतिर्मये हृदये समरसं विलीनो जीवः ईश्वरानन्दमनुभवन्नेव
+
+लोकव्यवहारानपि निर्लिप्ततया निर्वोढुं प्रभवति । इदमेवं लिङ्गाङ्गनित्यानन्द-रूपमुक्तिसाधकत्वादेव भगवद्गीता प्रस्थानत्रये प्रख्याततया परिगणिता विराजते । एतादृशस्य गीताप्रस्थानस्य सर्वश्रुतिसमन्वय-प्रकारेण ज्ञानक्रियासमन्वयात्मकेन मार्गेण च कालभेदेनावस्था-भेदेन भेदाभेदयोरुभयोरपि सत्यत्वव्यवस्थापकं सर्वमतसम्मतं भाष्यं महता कालेन पण्डितवर्यैर्महास्वामिभिर्महाजनैश्च निरीक्ष्य-माणमासीत् ।  
+तदेवेदमद्य समागतमित्यात्मविश्वासेन सहृदयेषु विज्ञाप्यते ॥
+
+न केवलं भेदाभेदसमन्वयात्मकमेवेदं भाष्यं किंतु परशिवश्रुतौ तावत् परशिवब्रह्म क्वचित्सगुणं क्वचिन्निर्गुणं क्वचित्साकारं क्वचिन्निराकारं क्वचित्सविशेषं क्वचिन्निर्विशेषं इति बहुधा प्रतिपादनात् परस्परविरोध इव दृश्यते । सर्वैः प्रमाणतयाभ्युपगतयां श्रुतौ एतादृशो विरोधो न कदापि युज्यते । अतश्च अधिकारिभेदेनैतादृश्यो विप्रतिपत्तयः समन्वेतव्याः । एतदर्थमेव समन्वयाधिकरणं प्रवृत्तं सूत्रप्रस्थाने । नो चेत् सर्वसंप्रतिपन्नायाः श्रुतेः प्रामाण्यं व्याहन्येत ।  
+वीरशैवमतं तावत् परमात्मनि मूर्तममूर्तं चोभयं रूपमङ्गीअमूर्तत्वमात्रं परमार्थतयाङ्गीक्रियते । द्वैतमते विशिष्टाद्वैतमते च परमात्मनो मूर्तत्वमात्रमभ्युपगम्यते । श्रुतिस्तु द्वे वाव ब्रह्मणो रूपे मूर्तं चामूर्तमेव च इति तस्योभयमपि रूपं सत्यतयैव निर्वक्ति । अतो वीरशैवमतं मन्दाधिकारिभ्यः परमात्मनो मूर्तरूपं उत्तमाधिकारिभ्यश्चामूर्तरूपं च आवश्यकमित्यङ्गीकरोति । अयं चाङ्गीकारः परमात्मनः शक्तिवैचित्र्यमेवावलंबते । शक्तिसंपर्कं विना परमात्मन्येतादृशः समन्वयो न संघटते । परमात्मनः शक्तिसंकोचावस्थायां निर्गुणश्रुतिं निर्विशेषश्रुतिं च समन्वेतुं सुशकं भवेत् । तथैव सगुणश्रुतिं सविशेषश्रुतिं च परमात्मनः शक्तिविकासावस्थायां समन्वेतुं सुकरं भवेत् । अद्वैतमते तावदेतादृशस्य समन्वयस्यावकाश एव नास्ति । परमात्मना
+
+निर्वर्त्यमानं सत्यं जगद्व्यापारमपलपितुमनुभवविरोधः प्रसज्येत ।  
+सत्यं वस्तु न कदापि मिथ्याभवितुमर्हति । जीवेन देहे निर्वर्त्यमानं पूजादिकमपि मिथ्येति वक्तुं न शक्यते । सर्वं व्यवहारं यथार्थतया निर्वहन् मानवो यदि तं केवलव्यावहारिकमिति यदि भावयेत् तदा तस्य बुद्धौ यत्किञ्चित् वैपरीत्यं संभाव्यमेव । अतः द्वैतभावनया यद्यत्क्रियते तत्सर्वमपि यथार्थमेवेति ग्राह्यम् । एवं द्वैतस्यापि सत्यत्वाङ्गिकारः शक्तिवैशिष्ट्यं विना न संघटत एव । यतः शिव एव जीवरूपतया परिणमते एतस्यां परिणामावस्थायां शिवस्याद्भुतायां निरर्गलशक्तौ यः कश्चन सङ्कोचः अद्वैतिभिरप्यवश्यमभ्युपगम्य एव । जीवः शिवांशस्सन्नपि शक्तिसङ्कोचेनैव याथार्थ्येन मोहं गतस्संसारचक्रे परिभ्रमन् वर्तते ।  
+एतस्यामवस्थायां तं परब्रह्मैवेति को वा विवेकी वदेत् । तथैव सः न कदापि परब्रह्म भवितुमर्हति इत्यपि न कोऽपि वदेत् यतः स परमात्मनस्संबद्ध एव वर्तते अपि तु परमात्म-निष्ठया मायाशक्त्या सहजतया विभिन्नोऽविवेकेन परमात्मानं स्वबन्धुं विस्मृत्य स्वतन्त्रतया स्वयमेव व्यवहरति ।  
+तादृशं जीवं ब्रह्मैवेति तथैव न ब्रह्मेति च वक्तुं न शक्यते । अत एव तस्य बद्धावस्थायां जीवभावः सत्यतयैवाङ्गीकार्यः । स एव विवेकदशायां स्वीयबन्धोरानन्दमयस्य परमात्मनः पुर्णपरिचयेन तस्मिन् समरसं विलीय शक्तिविकासमधिगच्छति । अयं च शक्तिविकासो जीवस्य बुद्धावस्थैव । एवं शक्तिसङ्कोचविकासाङ्गीकारेणैव जीवपरमात्मतद्वीकासावस्थैव शिवभाव इत्यभ्युपगमेनैव व्यवहारः समन्वेतीति शास्त्रमपि सफलं भवेत् । शक्तिसङ्कोचेन जीवस्सन्नपि शक्तिविकासेनैककाल एव शिवभावेऽपि यदि परमशिवो विराजते तदानीमेव तस्य जगत्पतित्वं प्रभुत्वं च सिद्ध्येत । एवं परमात्मनि शक्तिवैशिष्ट्यस्याभ्युपगमः सर्वानुभवसिद्धः शास्त्रप्रमाणगम्यश्च । अत एव वीरशैवमते शक्तिशिवजीवयोर्यस्सं-बन्ध उपवर्ण्यते
+
+स एव वीरशमतेऽपि यथार्थतया निर्दिश्यते ॥
+
+इदमेव शक्तिवैशिष्ट्यं निर्मित्तीकृत्य परमात्मनि श्रुतिसमन्वयः शिवानिष्कलङ्को निराधारः निर्लिप्तः शिव उच्यते । अनन्तानन्तकल्याणगुणैकघन ईश्वरः । शिव इत्युच्यते सद्भिः शिवतत्त्वार्थवेविभिः । इति स्मृतौ शिवशब्द-वाच्यं परब्रह्म उभयलिङ्गमिति श्रीकरभाष्ये उभयलिङ्गाधिकरणे श्रीपतिपण्डिताराध्यैः व्याख्यातम् ।  
+उपस्थितेऽतस्तद्वचनात् (३-३-४०) इत्येतत्-सूत्रभाष्ये सर्ववेदान्तमुख्यार्थवेदिभिः रेवणसिद्धमरुलसिद्धोद्भटानिर्गुणश्रुतीनां शक्तिसङ्कोचविषयत्वमिति व्यवस्था निर्णीता इत्यभिधीयते ।  
+लोकवत्तु लीला कैवल्यं इत्यस्मिन्सूत्रे परब्रह्मणः शिवस्य शक्तिप्राचुर्यतया सृष्ट्युन्मुखस्थितौ लीलाश्रयत्वं संहारानन्तरं पुनस्सृष्टिपर्यंतं स्वेच्छया शक्तिसङ्कोचत्वेन केवलत्वमुपदिष्टमिति श्रीकरभाष्ये कथ्यते ।  
+निरञ्जनजङ्गमपुङ्गवेन अल्लमप्रभुदेवेनापि लीले यादोडे उमापति लीले तप्पिदोडे स्वयंभु इत्यादिना एकस्मिन्नेव परमात्मनि सृष्टिकाले भक्तानुसृष्टेः अनन्तरमपि परमात्मनो जीवावस्थायां शक्तिसंकोचः भक्तानुग्रहलीला-निर्वाहाय शक्तिविकासश्चावश्युमभ्युपगन्तव्यः ।  
+एवं सर्वश्रुति-समन्वयसाधनेन वीरशैवमतं शक्तिविशिष्टाद्वैतदर्शनमभ्युपगम्य सर्वमतसाधारण्येन सर्वेषां च साधकानां श्रेयोवहत्वेन सर्वाभि-लषितं सत् विराजते ।  
+एतन्मतसम्मतस्समन्वयमार्गो भगवद्गीतायां सङ्गछत इति हि निर्विवादम् । त्रिमुर्त्यन्तर्गतस्य तु अमूर्तपरशिवे सामरस्यं वस्तुतो विद्यत एव । तद्बोधिका समन्वयदृष्तिरेव भगवद्गीतायामनूद्यते । विष्णोरवतारभूतः कृष्णः शिवतादात्म्येनैव शिवतत्त्वमुपदिशति । एतत्पठनेन मूर्तोपासकास्सर्वेऽपि तत्तन्मूर्तिद्वारा अमूर्तपरमशिवानु-ग्रहं लब्ध्वा देहरूपे देवालये सर्वत्रावृतं मलदोषं दूरीकृत्य निर्मलास्सञ्जायन्त
+
+इत्याश्वासनं भगवद्गीता सर्वेभ्यस्साधकेभ्यो ददाति । निर्मला एव साधकाः योगमार्गेण शिरसि हृदये भ्रूमध्ये च विराजमानेन भावव्यवहरन्तः सर्वानपि जीवानात्मीयतया प्रीणयेयुः । एतादृशी आत्मौपम्यप्रसादास्साधकाः नित्यतृप्ताश्शान्ताश्च भवन्ति । एवं भगवद्गीतायां विश्वजनीनमाशयमाविष्कुर्वदिदं वीरशैवभाष्यं न केवलं वीरशैवानां किन्तु सर्वेषामाध्यात्मजीविनां स्वान्तर्गतमहादेव-
+
+जात्यन्धो धृतराष्ट्रः मनोर्नैर्मल्येनेश्वरानुग्रहं लब्ध्वा तत्प्रसादाच्च ज्ञाननेत्रं यथाधिगच्छत् तथा अभिमानबद्धा अपि जीवाः अज्ञानान्धास्सन्तोऽपि भगवद्गीतावलोकनेन ज्ञानाग्निदग्धकर्माणईश्वरावासभूतोऽयं देह एव धर्मक्षेत्रं संपद्यते । हृदयं तद्विजानीयात् विश्वस्यायतनं महत् इत्यत्र मानवदेहे हृदयं विश्वात्मनो दिव्यलीलाविनोदस्थानमिति निर्दिष्टम् । एतादृशं हृदयं यथा अकलुषितं भवेत्तथा यदि संशोध्येत तदा तत्र विराजमानं प्रकाशरूपं प्राणसर्वैस्साधकैः । पाशरूपैस्त्रिगुणैर्बद्धो जीवः त्रिगुणात्मकैर्विषयैः रूपरसगन्धस्पर्शशब्दैरवश्यं युद्ध्यमान एव वर्तते । एतैः पञ्चभिर्भोग्यविषयैरावृतस्य मानवस्य द्वंद्वयुद्धं नित्यमेव प्रवर्तते । महाभारतं युद्धं सर्वेषामपि जीवितसमये सदभ्यस्तमेव ।  
+धर्मस्वरूपी जीवस्सच्चिदानन्दात्मकोऽधर्मरूपेण सत्त्वरजस्तमोगुणात्मनित्यं प्रसज्यैव वर्तते । इदानीं जीवः किं चिच्छक्तिमाश्रयेत् अथवा चित्तशक्ति-माश्रयेत् इति महद्धर्षणमुत्पद्यते । चिच्छक्तिस्तावत् परमात्मतेजस्स्वरूपिणी सच्चिदानन्दात्मिका प्राणशक्तिरेव । अत एवोपनिषदि परशिवब्रह्म प्राणा-राममिति श्रूयते । एतादृशी परमात्मनिष्ठा प्राणशक्तिस्सङ्कृचिता सती देहेऽप्यत्र जीवेन सह वर्तते । एवं च जीवः किं चिच्छक्तिं शरणं गच्छेत्? अथवा चित्तशक्तिपरिणामभूतान्
+
+मोहकारिणो भोग्यविषयान् किं समाश्रयेत्? इत्येवं सन्दिग्धावस्थायां जीवो निवसति । एतत्सन्देहपरिहाराय बाह्यं तु चक्षुर्नहि शक्नोति ।  
+तच्चान्तःप्रवेशाय न प्रभवेत् ? अतो मनोनैर्मल्यमन्तश्चक्षुरेवेईश्वरार्पण-धिया यदि भुनक्ति तदा तत्सर्वं प्रसादरूपेण परिणमते ।  
+इदमेव प्रसादजीवनं सर्वेषां नित्यसुखसाधकमिति शिवः श्रीरामाय कृतयुग एव सम्यगुपदिष्टवानासीत् । यत्करोषि यदश्नासि यज्जुहोषि ददासि यत् ।  
+यत्तपस्यसि राम त्वं तत्कुरुष्व मदर्पणम् । ततः परतरा नास्ति भक्तिर्मयि रघूत्तम । अत्रोपदिष्ट एव सर्वार्पणभावो भगवद्गीतायामप्यनूद्यते । अनेन प्रसादजीवनेन सर्वे वयं प्रसन्नचेतसो भवाम । अस्मदीया युवानो युवत्यश्चैवं प्रसन्ना निर्मलाश्च भूत्वा स्वीयमज्ञानान्धकारं परिहाय ज्ञानचक्षुषा शोभेरन् । यद्यपि पुराणेषु क्वचित्क्वचित् परमात्मनः मूर्तामूर्तोभयस्थितितारतम्यकथनादिकं यद्यपि दृश्यते । क्वचित् शिवस्य श्रैष्ट्यं क्वचित् विष्णोः श्रेष्ठत्वमित्यादि निर्दिश्यते । तथापि तत्सर्वं न हि निन्दा निन्दितुं प्रवृत्ता अपि तु स्तुत्यं स्तोतुम् इति न्यायेन प्रसक्तांशप्रशंसार्थमेवेति ब्रह्मविदो जानन्ति । निन्द्यमंशं निंदितुं तादृशी निन्दा न हि प्रवर्तते किंतु प्रकरणोचितं स्तोत्रार्हमंशं प्रशंसितुमेव सा तत्र प्रवर्तत इति विवेकिभिर्ज्ञेयम् । तत्रापाततो दृश्यमानां निंदामवलोक्य देवालयोऽयं देहो न कलुषी-कर्तव्यः । अत मूर्तोपासनेनापि मानवोऽमूर्तशिवैक्यसुखमिहैवास्मिन् जन्मन्येव प्रसादकायेऽनुभवितुं पारयतीति दिव्यं सन्देशं गीता दुःखसागरमग्नाय मानवसमाजाय समनुगृह्णाति । अयं च संदेशः परमात्मन एव साक्षादागतस्सन् सर्वानपि साधकान् तत्तप्रकृत्यनुरोधेन सांत्वयन् विराजते ।  
+अधिकं पुरस्तात्प्रकरणानुरोधेन वक्ष्यते । अथ संदर्भोचितमनुबन्धचतुष्टयं संसूच्य प्रकृतमनुसरामः ॥
+
+हृदये विराजमानो जीवोऽपि निराकार एव सन् न केनापि स्वयमेव
+
+अनुभूयते । परमात्मांशभूतस्सः अत्यल्पप्रमाणोऽपि परमात्मचेतनस्सन् इच्छाज्ञानक्रियाशक्त्याश्रयः तथा जीवोऽपि तदाश्रय एव वर्तते ।  
+अथापि परमात्मशक्तिरन्यादृशी अपरिमताऽनन्ता जीवशक्तिस्तावत्सर्वसाधारणा परिमिताऽन्तवती च । चेतनत्वेनैकजातीयो जीवः शक्तिविकासेन परमात्मनि सामरस्यमवश्यमधिगच्छत्येव । एतदर्थमेव स्वस्य परमात्मनश्च संयोगोऽस्मिन्नेव प्रसादकायेऽधिगन्तव्यः । अनेन च संयोगेन आत्मौपम्यरूपं समदर्शनं अत्रैवानुभवितुं शक्नोति मानवः । एतादृशयोगसाधनाय भगवद्गीता अस्माकं प्रधानं शरणं भवितु-मर्हति । अयमेव शिवयोग इति शिवागमेषु निगद्यते । येन केनापि नाम्ना व्यवहृतमपि तत्त्वं सर्वेषामपि सुखपरिणाम्येव संपद्यते ।  
+एतादृश-शिवयोगस्वरूपं भगवद्गीता लीलयैव विवृणोति एतदधिगमाय अनेकान् मार्गानुपदिशति च । अतोऽत्र अङ्गलिङ्गाभिधयोः जीवपरमयोस्संयोगरूप-सामरस्यप्रतिपादनमेव विषयः । एतादृशेन संयोगेन जीवस्य स्वरूप-विज्ञानं तस्मिन्नन्तर्यामितया निवसतः इष्टप्राणभावात्मकस्य च शिवस्य अनुभवः तादृशेन ज्ञानामृतेन तृप्तस्य जीवस्यात्मारामतयाव-स्थानमित्येतत्सर्वमत्र प्रयोजनम् ।  
+ग्रन्थस्यास्य प्रकृतेन विषयेन संबन्धः प्रतिपाद्यप्रतिपादकरूपः प्रसिद्ध एव । अधिकारिणश्चात्रा-धीततर्कव्याकरणालङ्कारशास्त्राः सम्यगनुभूतकाव्यनाटकरसाः समधिगतान्तःकरणनैर्मल्याः देहात्मविवेचनपटव सद्बुद्धिसद्भाव-नायुक्ताः चित्रविचित्रप्रपञ्चस्वभावविज्ञाननिरताः स्त्रीपुरुषरूपास्सर्वे साधकाः ।  
+एवमनुबन्धचतुष्टयेषु निरूपितेषु अधिकारिदृष्ट्या कश्चन आक्षेप उद्भवेत् । ननु स्त्रीणां तत्त्वोपदेशस्यानर्हतायाः शास्त्रप्रतिपादि-तत्वात् कथं ता अपि गीताया अधिकारिण्यो भवेयुः ? अयं च विचारो यद्यपि गहनो गंभीरश्च वर्तते । तथापि निष्पक्षपातया दृष्ट्या विचार्यमाणे तासां तत्त्वशास्त्रविज्ञाने अवकाशः प्राक्तनकालादपि दृश्यत एव । उपनिषत्काले मैत्रेय्याद्याः स्त्रियो न केवलमात्मतत्वं स्वयमधिगतवत्यः किंतु तादृशमुपदेशं पुरुषेभ्योऽपि दत्तवत्य इति ज्ञायते । याज्ञवल्क्यः स्वभार्यायै
+
+तदीयं दायं विभज्य प्रदातुमैच्छत् । तदा सा तमपृच्छत् यद्यमृतस्य त्वाशास्ति वित्तेन ? इति । सः प्रत्यवदत् अमृतस्य तु न आशास्ति वित्तेन इति ।  
+तदानीं साऽब्रवीत् किमहं तेन कृर्यां यद्यहममृता न स्याम् इति । अहो कीदृशं धीरं घनगंभीरं वचनमेतत् । कीदृशं वीर्यं वर्चश्च तत्र द्योत्यते । यदेव श्रद्धया विद्ययोपनिषदा क्रियते उच्यते चिन्त्यते च तदेव वीर्यवत्तरं भवति । एतदृशं वचनं कार्यं च किमर्थं न शोभेतेदानींतनासु युवतिष्वपि? स्त्रीषु पुरुषेषु च विद्यमानं ब्रह्मैकविधमेव । अयमंशो बसवार्येणापि सम्यगनूद्यते जले यथा गूढतमोऽस्ति वह्नी रसश्च सस्येषु यथा निबद्धः । गन्धश्च पुष्पेषु यथा निरूढस्तथैव जीवेषु परो निगूढः । बालासु सौहार्दमिवास्ति गूढं महेश्वरस्सर्वगतोऽपि गुप्तः । एवं देहे परमात्मनोऽवस्थानमुपवर्णयितुं कन्यास्नेहमेवोपमानतया निर्दिशति भगवान् बसवार्यः । एवं च स्त्रीषु पुरुषेषु परमात्मन एकरूपत्वात् तस्य परिचयमधिगन्तुं पुरुषाणामिव स्त्रीणामपि समान एवावकाशः सहजतया विलसति । अतस्ता अप्यधिकारिण्यः संपद्यन्ते । गीताप्रास्थनमेव स्त्रीशूद्रादीनुद्दिश्य प्रवृत्तमिति भगवान् व्यासो महाभारते कथयति । स्त्रीशूद्रद्विजबन्धूनां त्रयी न श्रुतिगोचरा । इति भारतमाख्यानं कृपया मुनिना कृतम् । एवं व्यासमहर्षिः स्त्रीशूद्रान् कर्मभ्रष्टान् ब्राह्मणांश्चोद्दिश्यैव महाभारतांतर्गतं गीताशास्त्रं रचयामास । स्त्रियो वैश्यास्तथा शूद्राः इत्युक्त्वा श्रीकृष्णोऽपि स्त्रीणां वैश्यानां शूद्राणामपि परमात्मस्वरूपविज्ञानाय अवकाशं परिकल्पयति । अतोऽत्र विनैव लिङ्गवयोभेदं जिज्ञासुसामान्यस्यापि अधिकारोऽस्तीति महान्विशेषः । अयोग्यः पुरुषो नास्ति योजकस्तत्र दुर्लभः इत्यभियुक्तोक्त्या पुरुषाभिधेयानां पुंरूपाणां स्त्रीरूपाणां सर्वेषामपि गीतायां प्रवेशो विद्यत एव । मानवदेहे चेतनरूपो जीवः पुरुष उच्यते । स्त्रीष्वपि वर्तमानः स एव जीवः पुरुषपदवाच्यो भवति । अतः स्त्रीणामपि वस्तुतः पुरुषत्वात् गीताप्रस्थानेऽवकाशो युज्यत एवेति सर्वमवदातम् ॥
+
+एवं मानवसामान्यमुद्धारयितुं प्रवृत्तं गीताप्रस्थानमारभमाणस्तदाविर्भावस्यावकाशं कल्पयति धृतराष्ट्रप्रश्नद्वारा धृतराष्ट्र उवाच इत्यादिना-
+
+धर्मक्षेत्रे पुण्यक्षेत्रभूते कुरुक्षेत्रे समवेतास्सङ्गता युयुत्सवः युद्धं कर्तुमिच्छंतो मामकाः मत्पुत्रा दुर्योधनादयः पाण्डवाश्चैव पाण्डुपुत्रा युधिष्ठिरादयश्च किं अकुर्वत? अस्मत्पक्षीयं प्रबलमधिकं च सैन्यं वीक्ष्य तस्याधिक्यं बलिष्ठतां चावगत्य पाण्डवानां स्वविजयसन्देहात् युद्धादुपरतिरेव आसीद्वा? उत तैः सह युद्धमेव प्रवृत्तं वा? इति स्वपुत्राभिमानात् धृतराष्ट्रः कुतूहलेन सञ्जयं युद्धवार्तां पृच्छति ॥ १ ॥
+</details>
 
 </details>
 
@@ -2877,8 +3984,7 @@ Dhritarashtra said:—On the field of Kurus, which promotes righteousness, what 
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.1. Dhrtarastra said O Sanjaya ! What did my men and the sons of Pandu do in the Kuruksetra, the field of righteousness, where the entire warring class has assembled ; or O Sanjaya ! What did the selfish intentions and the intentions born of wisdom do in the human body which is the field-of-duties, the repository of the senseorgans and in which all the murderous ones (passions and asceticism etc.) are confronting
-\[each other\].
+1.1. Dhrtarastra said O Sanjaya ! What did my men and the sons of Pandu do in the Kuruksetra, the field of righteousness, where the entire warring class has assembled ; or O Sanjaya ! What did the selfish intentions and the intentions born of wisdom do in the human body which is the field-of-duties, the repository of the senseorgans and in which all the murderous ones (passions and asceticism etc.) are confronting \[each other\].
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -2888,10 +3994,7 @@ Dhritarashtra said:—On the field of Kurus, which promotes righteousness, what 
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.1 धर्मक्षेत्रे on the holy plain; कुरुक्षेत्रे in Kurukshetra; समवेताः
-assembled together; युयुत्सवः desirous to fight; मामकाः my people;
-पाण्डवाः the sons of Pandu; च and; एव also; किम् what; अकुर्वत did do;
-सञ्जय O Sanjaya.  
+1.1 धर्मक्षेत्रे on the holy plain; कुरुक्षेत्रे in Kurukshetra; समवेताः assembled together; युयुत्सवः desirous to fight; मामकाः my people; पाण्डवाः the sons of Pandu; च and; एव also; किम् what; अकुर्वत did do; सञ्जय O Sanjaya.  
   
 Commentary Dharmakshetra -- that place which protects Dharma is Dharmakshetra. Because it was in the land of the Kurus; it was called Kurukshetra.  
   
@@ -2901,12 +4004,93 @@ Sanjaya is one who has conered likes and dislikes and who is impartial.
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Dhritarāshtra said : Gathered on the holy plain of Kurukshetra, O Sanjaya, what did my sons and the sons of Pāndu, eager to fight, do ?
+
+(1) I bow down to the wonderful Mādhava (Sri Krishna), the embodiment of supreme Bliss, who with one mouth expressed what had been taught with dexterity by Sesha through innumerable mouths.
+
+(2) After respectfully bowing down to Vishnu and Shiva, the Lord of the universe, and being guided by devotion to them, I am writing this commentary called Subodhini on the Gītā.
+
+(3) After scrutinizing according to my lights the views of the commentator (Sankara), and likewise the words of his expounders, I am beginning this commentary on the Gītā.
+
+(4) This gloss called Subodhini, a mere intelligent reading of which elucidates the meaning of the Gītā, should always be meditated upon by the wise.
+
+The extremely gracious Lord, Sri Krishna, the son of Devaki, incarnated Himself in this world for the good of humanity, when His feet were worshipped by all. He rescued Arjuna, who was intent on giving up his own duties (viz., those of a Kshatriya) and taking to those of another (viz., of a Brāhmana), owing to his discrimination being overpowered by grief and infatuation, resulting from ignorance of the Truth, from that ocean of grief and infatuation, with the boat consisting of teachings on esoteric wisdom relating to duties. That very subject-matter taught by the Lord, Krishna-Dvaipāyana (Vyāsa) has treated in seven hundred verses. Therein he has written down mostly the very verses uttered by Sri Krishna, composing (only) a few verses of his own to bring out the connection As has been stated in the Greatness of the Gītā: “That Gītā which issued from the lotus-like lips of Padmanābha (Sri Krishna) Himself, must be well assimilated; what is the use of a multiplicity of other Scriptures?”
+
+Here, the passage beginning with, “Gathered on the holy plain” etc., and ending with, “Spoke these words in grief” (I. 27), is put in a narrative form in order to introduce the dialogue between Sri Krishna and Arjuna. After that till the end (we have) their dialogue bearing on the knowlegde of duty. Now, when Dhritarāshtra asked his charioteer, Sanjaya, who was by his side in Hastināpura, as to what happened at Kurukshetra in the verse, "O Sanjaya, what did my sons" etc., Sanjaya, who had received divine sight through the grace of Vyāsa, related though residing in Hastināpura, to Dhritarāshtra the events of Kurukshetra as if he directly saw them, in the words: "Having seen the army of the sons of Pāndu" etc.
+
+Gathered etc. O Sanjaya, gathered or assembled, on the holy plain of Kurukshetra, what did my sons and the sons of Pāndu, eager to fight, intent on fighting, do?
 </details>
 
 <details><summary>Telang</summary>
 
+Dhritarâshtra said: What did my (people) and the Pândavas do, O Sañgaya! when they assembled together on the holy field of Kurukshetra, desirous to do battle?
+</details>
+
+<details><summary>Ganguli</summary>
+
+(This where is the Bhagavad Gita proper starts. I have added the chapter headings to aid in comparison with other translations, they are not part of the original Ganguli text.--John Bruno Hare)
+
+Dhritarashtra said,--"Assembled together on the sacred plain of Kurukshetra from desire of fighting what did my sons and the Pandavas do. O Sanjaya."
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Dhritarâshtra said: Tell me, O Sanjaya! Assembled on Kurukshetra, the centre of religious activity, desirous to fight, what indeed did my people and the Pândavas do?
+
+> *Note:* True it is that the two parties were gathered together for battle, but was the influence of Kurukshetra, the sacred centre of religious and spiritual activity from of old, barren of any result? Did not the spiritual influence of the spot affect any of the leaders in a way unfavourable to the occurrence of the battle? is the purport of Dhritarâshtra's question.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(1.1–11)*
+
+Dhritirashtra. Ranged thus for battle on the sacred plain-  
+On Kurukshetra- say, Sanjaya! say  
+What wrought my people, and the Pandavas?  
+Sanjaya. When he beheld the host of Pandavas,  
+Raja Duryodhana to Drona drew,  
+And spake these words: "Ah, Guru! see this line,  
+How vast it is of Pandu fighting-men,  
+Embattled by the son of Drupada,  
+Thy scholar in the war! Therein stand ranked  
+Chiefs like Arjuna, like to Bhima chiefs,  
+Benders of bows; Virata, Yuyudhan,  
+Drupada, eminent upon his car,  
+Dhrishtaket, Chekitan, Kasi's stout lord,  
+Purujit, Kuntibhoj, and Saivya,  
+With Yudhamanyu, and Uttamauj  
+Subhadra's child; and Drupadi's;- all famed!  
+All mounted on their shining chariots!  
+On our side, too,- thou best of Brahmans! see  
+Excellent chiefs, commanders of my line,  
+Whose names I joy to count: thyself the first,  
+Then Bhishma, Karna, Kripa fierce in fight,  
+Vikarna, Aswatthaman; next to these  
+Strong Saumadatti, with full many more  
+Valiant and tried, ready this day to die  
+For me their king, each with his weapon grasped,  
+Each skilful in the field. Weakest- meseems-  
+Our battle shows where Bhishma holds command,  
+And Bhima, fronting him, something too strong!  
+Have care our captains nigh to Bhishma's ranks  
+Prepare what help they may! Now, blow my shell!"
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
 Dhritarâshtra said:
-What did my (people) and the Pândavas do, O Sañgaya! when they assembled together on the holy field of Kurukshetra, desirous to do battle?
+
+On the holy plain, on the field of Kuru,\*[^1]gathered together, eager for battle, what did they,O Sanjaya, my people and the Pândavas? (1)
+
+[^1]: "The common ancestor of the contending parties,he Kurus and the Pandavas, in the impending battle,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Dhritarâṣhṭra said:**
+
+On the holy plain, on the field of Kuru, gathered together, eager for battle, what did they, O Sañjaya, my people and the Pâṇḍavas?
+
+**धृतराष्ट्रः** Dhritarâṣhṭra; **उवाच** said;**धर्मक्षेत्रे** = **धर्मस्य क्षेत्रे** of dharma, in (on) the field; **कुरुक्षेत्रे** = **कुरोः क्षेत्रे** of Kura, in (on) the field; **समवेताः**gathered together; **युयुत्सवः** wishing to fight; **मामकाः** mine; **पांडवाः** = **पांडोः पुत्राः** of Pâṇḍu, the sons; **च** and ; **एव** also; **किम्** what; **अकुर्वत** did they; **संजय** O Sañjaya.
 </details>
 </details>
 
@@ -2917,134 +4101,48 @@ What did my (people) and the Pândavas do, O Sañgaya! when they assembled toget
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।1.1।। धृतराष्ट्र बोले (टिप्पणी प₀ 1.2) - हे संजय! (टिप्पणी प₀ 1.3)
-धर्मभूमि कुरुक्षेत्र में युद्ध की इच्छा से इकट्ठे हुए मेरेे और पाण्डु के
-पुत्रों ने भी क्या किया;
+॥1.1॥ धृतराष्ट्र बोले (टिप्पणी प॰ 1.2) - हे संजय! (टिप्पणी प॰ 1.3) धर्मभूमि कुरुक्षेत्र में युद्ध की इच्छा से इकट्ठे हुए मेरेे और पाण्डु के पुत्रों ने भी क्या किया;
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-1।।***व्याख्या--*** **'धर्मक्षेत्रे' 'कुरुक्षेत्रे'--** कुरुक्षेत्र में
-देवताओं ने यज्ञ किया था। राजा कुरु ने भी यहाँ तपस्या की थी। यज्ञादि
-धर्ममय कार्य होने से तथा राजा कुरु की तपस्याभूमि होने से इसको धर्मभूमि
-कुरुक्षेत्र कहा गया है।  
-  यहाँ ॓**'धर्मक्षेत्रे'** और **'कुरुक्षेत्रे'** पदों में
-**'क्षेत्र'** शब्द देने में धृतराष्ट्र का अभिप्राय है कि यह अपनी
-कुरुवंशियों की भूमि है। यह केवल लड़ाई की भूमि ही नहीं है, प्रत्युत
-तीर्थभूमि भी है, जिसमें प्राणी जीते-जी पवित्र कर्म करके अपना कल्याण कर
-सकते हैं। इस तरह लौकिक और पारलौकिक सब तरह का लाभ हो जाय-- ऐसा विचार करके
-एवं श्रेष्ठ पुरुषों की सम्मति लेकर ही युद्ध के लिये यह भूमि चुनी गयी
-है।  
-  संसार में प्रायः तीन बातों को लेकर लड़ाई होती है-- भूमि, धन और
-स्त्री। इस तीनों में भी राजाओं का आपस में लड़ना मुख्यतः जमीन को लेकर
-होता है। यहाँ **'कुरुक्षेत्रे'** पद देने का तात्पर्य भी जमीन को लेकर
-ल़ड़ने में है। कुरुवंश में धृतराष्ट्र और पाण्डु के पुत्र सब एक हो जाते
-हैं। कुरुवंशी होने से दोनों का कुरुक्षेत्र में अर्थात् राजा कुरु की जमीन
-पर समान हक लगता है। इसलिये (कौरवों द्वारा पाण्डवों को उनकी जमीन न देने
-के कारण) दोनों जमीन के लिये लड़ाई करने आये हुए हैं।  
-  यद्यपि अपनी भूमि होने के कारण दोनों के लिये **'कुरुक्षेत्रे'** पद
-देना युक्तिसंगत, न्यायसंगत है, तथापि हमारी सनातन वैदिक संस्कृति ऐसी
-विलक्षण है कि कोई भी कार्य करना होता है, तो वह धर्म को सामने रखकर ही
-होता है। युद्ध-जैसा कार्य भी धर्मभूमि-- तीर्थभूमि में ही करते हैं, जिससे
-युद्ध में मरने वालों का उद्धार हो जाय, कल्याण हो जाय। अतः यहाँ
-कुरुक्षेत्र के साथ **'धर्मक्षेत्रे'** पद आया है।  
-  यहाँ आरम्भ में **'धर्म'** पद से एक और बात भी मालूम होती है। अगर
-आरम्भ के **'धर्म'** पद में से **'धर्'** लिया जाय और अठारहवें अध्याय के
-अन्तिम श्लोक के **'मम'** पदों से **'म'** लिया जाय, तो **'धर्म'** शब्द बन
-जाता है। अतः सम्पूर्ण गीता धर्म के अन्तर्गत है अर्थात् धर्म का पालन करने
-से गीता के सिद्धान्तों का पालन हो जाता है और गीता के सिद्धान्तों के
-अनुसार कर्तव्य कर्म करने से धर्म का अनुष्ठान हो जाता है।  
-  इन **'धर्मक्षेत्रे कुरुक्षेत्रे'** पदों से सभी मनुष्यों को यह शिक्षा
-लेनी चाहिये कि कोई भी काम करना हो तो वह धर्म को सामने रखकर ही करना
-चाहिये। प्रत्येक कार्य सबके हित की दृष्टि से ही करना चाहिये, केवल अपने
-सुख-आराम-की दृष्टि से नहीं; और कर्तव्य-अकर्तव्य के विषय में शास्त्र को
-सामने रखना चाहिये (गीता 16। 24)।  
-**  'समवेता युयुत्सवः'--**राजाओं के द्वारा बारबार सन्धि का प्रस्ताव
-रखने पर भी दुर्योधन ने सन्धि करना स्वीकार नहीं किया। इतना ही नहीं,
-भगवान् श्रीकृष्ण के कहने पर भी मेरे पुत्र दुर्योधन ने स्पष्ट कह दिया कि
-बिना युद्ध के मैं तीखी सूई की नोक-जितनी जमीन भी पाण्डवों को नहीं दूँगा।
-**(टिप्पणी प₀ 2.1)** तब मजबूर होकर पाण्डवों ने भी युद्ध करना स्वीकार
-किया है। इस प्रकार मेरे पुत्र और पाण्डुपुत्र-- दोनों ही सेनाओं के सहित
-युद्ध की इच्छा से इकट्ठे हुए हैं।  
-  दोनों सेनाओं में युद्ध की इच्छा रहने पर भी दुर्योधन में युद्ध की
-इच्छा विशेषरूप से थी। उसका मुख्य उद्देश्य राज्य-प्राप्ति का ही था। वह
-राज्य-प्राप्ति धर्म से हो चाहे अधर्म से, न्याय से हो चाहे अन्याय से,
-विहित रीति से हो चाहे निषिद्ध रीति से, किसी भी तरह से हमें राज्य मिलना
-चाहिये-- ऐसा उसका भाव था। इसलिये विशेषरूप से दुर्योधन का पक्ष ही
-युयुत्सु अर्थात् युद्ध की इच्छावाला था।  
-  पाण्डवों में धर्म की मुख्यता थी। उनका ऐसा भाव था कि हम चाहे जैसा
-जीवन-निर्वाह कर लेंगे, पर अपने धर्म में बाधा नहीं आने देंगे, धर्म के
-विरुद्ध नहीं चलेंगे। इस बात को लेकर महाराज युधिष्ठिर युद्ध नहीं करना
-चाहते थे। परन्तु जिस माँ की आज्ञा से युधिष्ठिर ने चारों भाइयों सहित
-द्रौपदी से विवाह किया था, उस माँ की आज्ञा होने के कारण ही महाराज
-युधिष्ठिर की युद्ध में प्रवृत्ति हुई थी **(टिप्पणी प₀ 2.2)** अर्थात्
-केवल माँ के आज्ञा-पालनरूप धर्म से ही युधिष्ठिर युद्ध की इच्छावाले हुये
-हैं। तात्पर्य है कि दुर्योधन आदि तो राज्य को लेकर ही युयुत्सु थे, पर
-पाण्डव धर्म को लेकर ही युयुत्सु बने थे।  
-**  'मामकाः पाण्डवाश्चैव'--** पाण्डव धृतराष्ट्र को (अपने पिता के बड़े
-भाई होने से) पिता के समान समझते थे और उनकी आज्ञा का पालन करते थे।
-धृतराष्ट्र के द्वारा अनुचित आज्ञा देने पर भी पाण्डव उचित-अनुचित का विचार
-न करके उनकी आज्ञा का पालन करते थे। अतः यहाँ **'मामकाः'** पद के अन्तर्गत
-कौरव **(टिप्पणी प₀ 3.1)** और पाण्डव दोनों आ जाते हैं। फिर भी
-**'पाण्डवाः'** पद अलग देने का तात्पर्य है कि धृतराष्ट्र का अपने पुत्रों
-में तथा पाण्डुपुत्रों में समान भाव नहीं था। उनमें पक्षपात था,अपने
-पुत्रों के प्रति मोह था। वे दुर्योधन आदि को तो अपना मानते थे, पर
-पाण्डवों को अपना नहीं मानते थे। **(टिप्पणी प₀ 3.2)** इस कारण उन्होंने
-अपने पुत्रों के लिये **'मामकाः'** और पाण्डुपुत्रों के लिये **'पाण्डवा'**
-पद का प्रयोग किया है; क्योंकि जो भाव भीतर होते हैं, वे ही प्रायः वाणी से
-बाहर निकलते हैं। इस द्वैधीभाव के कारण ही धृतराष्ट्र को अपने कुल के संहार
-का दुःख भोगना पड़ा। इससे मनुष्यमात्र को यह शिक्षा लेनी चाहिये कि वह अपने
-घरों में, मुहल्लों में, गाँवों में, प्रान्तों में, देशों में,
-सम्प्रदायों में द्वैधीभाव अर्थात् ये अपने हैं, ये दूसरे हैं-- ऐसा भाव न
-रखे। कारण कि द्वैधीभाव से आपस में प्रेम, स्नेह नहीं होता, प्रत्युत कलह
-होती है।  
-  यहाँ **'पाण्डवाः'** पद के साथ **'एव'** पद देने का तात्पर्य है कि
-पाण्डव तो बड़े धर्मात्मा हैं; अतः उन्हें युद्ध नहीं करना चाहिये था।
-परन्तु वे भी युद्ध के लिये रणभूमि में आ गये तो वहाँ आकर उन्होंने क्या
-किया;  
-**  'मामकाः'** और **'पाण्डवाः'** **(टिप्पणी प₀ 3.3)** इनमें से पहले
-**'मामकाः'** पद का उत्तर सञ्जय आगे के (दूसरे) श्लोक से तेरहवें श्लोक तक
-देंगे कि आपके पुत्र दुर्योधन ने पाण्डवों की सेना को देखकर द्रोणाचार्य के
-मन में पाण्डवों के प्रति द्वेष पैदा करने के लिये उनके पास जाकर पाण्डवों
-के मुख्य-मुख्य सेनापतियों के नाम लिये। उसके बाद दुर्योधन ने अपनी सेना के
-मुख्य-मुख्य योद्धाओं के नाम लेकर उनके रण-कौशल आदि की प्रशंसा की।
-दुर्योधन को प्रसन्न करने के लिये भीष्मजी ने जोर से शंख बजाया। उसको सुनकर
-कौरव-सेना में शंख आदि बाजे बज उठे। फिर चौदहवें श्लोक से उन्नीसवें श्लोक
-तक **'पाण्डवाः'** पद का उत्तर देंगे कि रथ में बैठे हुए पाण्डवपक्षीय
-श्रीकृष्ण ने शंख बजाया। उसके बाद अर्जुन, भीम, युधिष्ठिर, नकुल, सहदेव आदि
-ने अपने-अपने शंख बजाये, जिससे दुर्योधन की सेना का हृदय दहल गया। उसके बाद
-भी सञ्जय पाण्डवों की बात कहते-कहते बीसवें श्लोक से श्रीकृष्ण और अर्जुन
-के संवाद का प्रसङ्ग आरम्भ कर देंगे।  
-**  'किमकुर्वत'-- 'किम्'** शब्द के तीन अर्थ होते हैं-- विकल्प, निन्दा
-(आक्षेप) और प्रश्न।  
-  युद्ध हुआ कि नहीं; इस तरह का विकल्प तो यहाँ लिया नहीं जा सकता;
-क्योंकि दस दिन तक युद्ध हो चुका है और भीष्म जी को रथ से गिरा देने के बाद
-सञ्जय हस्तिनापुर आकर धृतराष्ट्र को वहाँ की घटना सुना रहे हैं।  
-  'मेरे और पाण्डु के पुत्रों ने यह क्या किया, जो कि युद्ध कर बैठे!
-उनको युद्ध नहीं करना चाहिये था'-- ऐसी निन्दा या आक्षेप भी यहाँ नहीं लिया
-जा सकता; क्योंकि युद्ध तो चल ही रहा था और धृतराष्ट्र के भीतर भी
-आक्षेपपूर्वक पूछने का भाव नहीं था।
+1॥***व्याख्या--*** **'धर्मक्षेत्रे' 'कुरुक्षेत्रे'--** कुरुक्षेत्र में देवताओं ने यज्ञ किया था। राजा कुरु ने भी यहाँ तपस्या की थी। यज्ञादि धर्ममय कार्य होने से तथा राजा कुरु की तपस्याभूमि होने से इसको धर्मभूमि कुरुक्षेत्र कहा गया है।  
+  यहाँ **'धर्मक्षेत्रे'** और **'कुरुक्षेत्रे'** पदों में **'क्षेत्र'** शब्द देने में धृतराष्ट्र का अभिप्राय है कि यह अपनी कुरुवंशियों की भूमि है। यह केवल लड़ाई की भूमि ही नहीं है, प्रत्युत तीर्थभूमि भी है, जिसमें प्राणी जीते-जी पवित्र कर्म करके अपना कल्याण कर सकते हैं। इस तरह लौकिक और पारलौकिक सब तरह का लाभ हो जाय-- ऐसा विचार करके एवं श्रेष्ठ पुरुषों की सम्मति लेकर ही युद्ध के लिये यह भूमि चुनी गयी है।  
+  संसार में प्रायः तीन बातों को लेकर लड़ाई होती है-- भूमि, धन और स्त्री। इस तीनों में भी राजाओं का आपस में लड़ना मुख्यतः जमीन को लेकर होता है। यहाँ **'कुरुक्षेत्रे'** पद देने का तात्पर्य भी जमीन को लेकर ल़ड़ने में है। कुरुवंश में धृतराष्ट्र और पाण्डु के पुत्र सब एक हो जाते हैं। कुरुवंशी होने से दोनों का कुरुक्षेत्र में अर्थात् राजा कुरु की जमीन पर समान हक लगता है। इसलिये (कौरवों द्वारा पाण्डवों को उनकी जमीन न देने के कारण) दोनों जमीन के लिये लड़ाई करने आये हुए हैं।  
+  यद्यपि अपनी भूमि होने के कारण दोनों के लिये **'कुरुक्षेत्रे'** पद देना युक्तिसंगत, न्यायसंगत है, तथापि हमारी सनातन वैदिक संस्कृति ऐसी विलक्षण है कि कोई भी कार्य करना होता है, तो वह धर्म को सामने रखकर ही होता है। युद्ध-जैसा कार्य भी धर्मभूमि-- तीर्थभूमि में ही करते हैं, जिससे युद्ध में मरने वालों का उद्धार हो जाय, कल्याण हो जाय। अतः यहाँ कुरुक्षेत्र के साथ **'धर्मक्षेत्रे'** पद आया है।  
+  यहाँ आरम्भ में **'धर्म'** पद से एक और बात भी मालूम होती है। अगर आरम्भ के **'धर्म'** पद में से **'धर्'** लिया जाय और अठारहवें अध्याय के अन्तिम श्लोक के **'मम'** पदों से **'म'** लिया जाय, तो **'धर्म'** शब्द बन जाता है। अतः सम्पूर्ण गीता धर्म के अन्तर्गत है अर्थात् धर्म का पालन करने से गीता के सिद्धान्तों का पालन हो जाता है और गीता के सिद्धान्तों के अनुसार कर्तव्य कर्म करने से धर्म का अनुष्ठान हो जाता है।  
+  इन **'धर्मक्षेत्रे कुरुक्षेत्रे'** पदों से सभी मनुष्यों को यह शिक्षा लेनी चाहिये कि कोई भी काम करना हो तो वह धर्म को सामने रखकर ही करना चाहिये। प्रत्येक कार्य सबके हित की दृष्टि से ही करना चाहिये, केवल अपने सुख-आराम-की दृष्टि से नहीं; और कर्तव्य-अकर्तव्य के विषय में शास्त्र को सामने रखना चाहिये (गीता 16। 24)।  
+**  'समवेता युयुत्सवः'--**राजाओं के द्वारा बारबार सन्धि का प्रस्ताव रखने पर भी दुर्योधन ने सन्धि करना स्वीकार नहीं किया। इतना ही नहीं, भगवान् श्रीकृष्ण के कहने पर भी मेरे पुत्र दुर्योधन ने स्पष्ट कह दिया कि बिना युद्ध के मैं तीखी सूई की नोक-जितनी जमीन भी पाण्डवों को नहीं दूँगा। **(टिप्पणी प॰ 2.1)** तब मजबूर होकर पाण्डवों ने भी युद्ध करना स्वीकार किया है। इस प्रकार मेरे पुत्र और पाण्डुपुत्र-- दोनों ही सेनाओं के सहित युद्ध की इच्छा से इकट्ठे हुए हैं।  
+  दोनों सेनाओं में युद्ध की इच्छा रहने पर भी दुर्योधन में युद्ध की इच्छा विशेषरूप से थी। उसका मुख्य उद्देश्य राज्य-प्राप्ति का ही था। वह राज्य-प्राप्ति धर्म से हो चाहे अधर्म से, न्याय से हो चाहे अन्याय से, विहित रीति से हो चाहे निषिद्ध रीति से, किसी भी तरह से हमें राज्य मिलना चाहिये-- ऐसा उसका भाव था। इसलिये विशेषरूप से दुर्योधन का पक्ष ही युयुत्सु अर्थात् युद्ध की इच्छावाला था।  
+  पाण्डवों में धर्म की मुख्यता थी। उनका ऐसा भाव था कि हम चाहे जैसा जीवन-निर्वाह कर लेंगे, पर अपने धर्म में बाधा नहीं आने देंगे, धर्म के विरुद्ध नहीं चलेंगे। इस बात को लेकर महाराज युधिष्ठिर युद्ध नहीं करना चाहते थे। परन्तु जिस माँ की आज्ञा से युधिष्ठिर ने चारों भाइयों सहित द्रौपदी से विवाह किया था, उस माँ की आज्ञा होने के कारण ही महाराज युधिष्ठिर की युद्ध में प्रवृत्ति हुई थी **(टिप्पणी प॰ 2.2)** अर्थात् केवल माँ के आज्ञा-पालनरूप धर्म से ही युधिष्ठिर युद्ध की इच्छावाले हुये हैं। तात्पर्य है कि दुर्योधन आदि तो राज्य को लेकर ही युयुत्सु थे, पर पाण्डव धर्म को लेकर ही युयुत्सु बने थे।  
+**  'मामकाः पाण्डवाश्चैव'--** पाण्डव धृतराष्ट्र को (अपने पिता के बड़े भाई होने से) पिता के समान समझते थे और उनकी आज्ञा का पालन करते थे। धृतराष्ट्र के द्वारा अनुचित आज्ञा देने पर भी पाण्डव उचित-अनुचित का विचार न करके उनकी आज्ञा का पालन करते थे। अतः यहाँ **'मामकाः'** पद के अन्तर्गत कौरव **(टिप्पणी प॰ 3.1)** और पाण्डव दोनों आ जाते हैं। फिर भी **'पाण्डवाः'** पद अलग देने का तात्पर्य है कि धृतराष्ट्र का अपने पुत्रों में तथा पाण्डुपुत्रों में समान भाव नहीं था। उनमें पक्षपात था,अपने पुत्रों के प्रति मोह था। वे दुर्योधन आदि को तो अपना मानते थे, पर पाण्डवों को अपना नहीं मानते थे। **(टिप्पणी प॰ 3.2)** इस कारण उन्होंने अपने पुत्रों के लिये **'मामकाः'** और पाण्डुपुत्रों के लिये **'पाण्डवा'** पद का प्रयोग किया है; क्योंकि जो भाव भीतर होते हैं, वे ही प्रायः वाणी से बाहर निकलते हैं। इस द्वैधीभाव के कारण ही धृतराष्ट्र को अपने कुल के संहार का दुःख भोगना पड़ा। इससे मनुष्यमात्र को यह शिक्षा लेनी चाहिये कि वह अपने घरों में, मुहल्लों में, गाँवों में, प्रान्तों में, देशों में, सम्प्रदायों में द्वैधीभाव अर्थात् ये अपने हैं, ये दूसरे हैं-- ऐसा भाव न रखे। कारण कि द्वैधीभाव से आपस में प्रेम, स्नेह नहीं होता, प्रत्युत कलह होती है।  
+  यहाँ **'पाण्डवाः'** पद के साथ **'एव'** पद देने का तात्पर्य है कि पाण्डव तो बड़े धर्मात्मा हैं; अतः उन्हें युद्ध नहीं करना चाहिये था। परन्तु वे भी युद्ध के लिये रणभूमि में आ गये तो वहाँ आकर उन्होंने क्या किया;  
+**  'मामकाः'** और **'पाण्डवाः'** **(टिप्पणी प॰ 3.3)** इनमें से पहले **'मामकाः'** पद का उत्तर सञ्जय आगे के (दूसरे) श्लोक से तेरहवें श्लोक तक देंगे कि आपके पुत्र दुर्योधन ने पाण्डवों की सेना को देखकर द्रोणाचार्य के मन में पाण्डवों के प्रति द्वेष पैदा करने के लिये उनके पास जाकर पाण्डवों के मुख्य-मुख्य सेनापतियों के नाम लिये। उसके बाद दुर्योधन ने अपनी सेना के मुख्य-मुख्य योद्धाओं के नाम लेकर उनके रण-कौशल आदि की प्रशंसा की। दुर्योधन को प्रसन्न करने के लिये भीष्मजी ने जोर से शंख बजाया। उसको सुनकर कौरव-सेना में शंख आदि बाजे बज उठे। फिर चौदहवें श्लोक से उन्नीसवें श्लोक तक **'पाण्डवाः'** पद का उत्तर देंगे कि रथ में बैठे हुए पाण्डवपक्षीय श्रीकृष्ण ने शंख बजाया। उसके बाद अर्जुन, भीम, युधिष्ठिर, नकुल, सहदेव आदि ने अपने-अपने शंख बजाये, जिससे दुर्योधन की सेना का हृदय दहल गया। उसके बाद भी सञ्जय पाण्डवों की बात कहते-कहते बीसवें श्लोक से श्रीकृष्ण और अर्जुन के संवाद का प्रसङ्ग आरम्भ कर देंगे।  
+**  'किमकुर्वत'-- 'किम्'** शब्द के तीन अर्थ होते हैं-- विकल्प, निन्दा (आक्षेप) और प्रश्न।  
+  युद्ध हुआ कि नहीं; इस तरह का विकल्प तो यहाँ लिया नहीं जा सकता; क्योंकि दस दिन तक युद्ध हो चुका है और भीष्म जी को रथ से गिरा देने के बाद सञ्जय हस्तिनापुर आकर धृतराष्ट्र को वहाँ की घटना सुना रहे हैं।  
+  'मेरे और पाण्डु के पुत्रों ने यह क्या किया, जो कि युद्ध कर बैठे! उनको युद्ध नहीं करना चाहिये था'-- ऐसी निन्दा या आक्षेप भी यहाँ नहीं लिया जा सकता; क्योंकि युद्ध तो चल ही रहा था और धृतराष्ट्र के भीतर भी आक्षेपपूर्वक पूछने का भाव नहीं था।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।1.1।। सम्पूर्ण गीता में यही एक मात्र श्लोक अन्ध वृद्ध राजा धृतराष्ट्र
-ने कहा है। शेष सभी श्लोक संजय के कहे हुए हैं जो धृतराष्ट्र को युद्ध के
-पूर्व की घटनाओं का वृत्तान्त सुना रहा था।  
-निश्चय ही अन्ध वृद्ध राजा धृतराष्ट्र को अपने भतीजे पाण्डवों के साथ किये
-गये घोर अन्याय का पूर्ण भान था। वह दोनों सेनाओं की तुलनात्मक शक्तियों से
-परिचित था। उसे अपने पुत्र की विशाल सेना की सार्मथ्य पर पूर्ण विश्वास था।
-यह सब कुछ होते हुये भी मन ही मन उसे अपने दुष्कर्मों के अपराध बोध से हृदय
-पर भार अनुभव हो रहा था और युद्ध के अन्तिम परिणाम के सम्बन्ध में भी उसे
-संदेह था। कुरुक्षेत्र में क्या हुआ इसके विषय में वह संजय से प्रश्न पूछता
-है। महर्षि वेदव्यास जी ने संजय को ऐसी दिव्य दृष्टि प्रदान की थी जिसके
-द्वारा वह सम्पूर्ण युद्धभूमि में हो रही घटनाओं को देख और सुन सकता था।
+॥1.1॥ सम्पूर्ण गीता में यही एक मात्र श्लोक अन्ध वृद्ध राजा धृतराष्ट्र ने कहा है। शेष सभी श्लोक संजय के कहे हुए हैं जो धृतराष्ट्र को युद्ध के पूर्व की घटनाओं का वृत्तान्त सुना रहा था।  
+निश्चय ही अन्ध वृद्ध राजा धृतराष्ट्र को अपने भतीजे पाण्डवों के साथ किये गये घोर अन्याय का पूर्ण भान था। वह दोनों सेनाओं की तुलनात्मक शक्तियों से परिचित था। उसे अपने पुत्र की विशाल सेना की सार्मथ्य पर पूर्ण विश्वास था। यह सब कुछ होते हुये भी मन ही मन उसे अपने दुष्कर्मों के अपराध बोध से हृदय पर भार अनुभव हो रहा था और युद्ध के अन्तिम परिणाम के सम्बन्ध में भी उसे संदेह था। कुरुक्षेत्र में क्या हुआ इसके विषय में वह संजय से प्रश्न पूछता है। महर्षि वेदव्यास जी ने संजय को ऐसी दिव्य दृष्टि प्रदान की थी जिसके द्वारा वह सम्पूर्ण युद्धभूमि में हो रही घटनाओं को देख और सुन सकता था।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।1.1।। धृतराष्ट्र ने कहा -- हे संजय ! धर्मभूमि कुरुक्षेत्र में एकत्र हुए
-युद्ध के इच्छुक (युयुत्सव:) मेरे और पाण्डु के पुत्रों ने क्या किया;
+॥1.1॥ धृतराष्ट्र ने कहा -- हे संजय ! धर्मभूमि कुरुक्षेत्र में एकत्र हुए युद्ध के इच्छुक (युयुत्सव:) मेरे और पाण्डु के पुत्रों ने क्या किया;
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+_धृतराष्ट्र बोले—_ हे संजय! धर्मभूमि कुरुक्षेत्रमें एकत्र हुए युद्धकी इच्छावाले मेरे और पाण्डुके पुत्रोंने क्या किया?॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥1.1॥ हे संजय, धर्मक्षेत्र में युद्ध की इच्छा से इकट्ठे हुये मेरे और पाण्डव के पुत्रों ने क्या किया ।  
+संजय बोलेः
 </details>
 </details>
 

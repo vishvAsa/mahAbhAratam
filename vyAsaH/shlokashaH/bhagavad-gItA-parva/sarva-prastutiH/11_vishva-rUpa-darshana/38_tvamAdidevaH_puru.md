@@ -16,7 +16,7 @@ title = "38 त्वमादिदेवः पुरुषः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/38_tvamAdidevaH_puru.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 त्वमादिदेवः पुरुषः पुराण  
 स्त्वमस्य विश्वस्य परं निधानम्।  
@@ -33,6 +33,14 @@ title = "38 त्वमादिदेवः पुरुषः"
 
 (अभिनवगुप्तपाठे ३९)
 </details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+त्वमादिदेवः पुरुषः पुराणः  
+त्वमस्य विश्वस्य परं निधानम् ।  
+वेत्ताऽसि वेद्यं च परं च धाम  
+त्वया ततं विश्वमनन्तरूप॥३८॥
+</details>
 </details>
 
 </div>
@@ -45,6 +53,7 @@ title = "38 त्वमादिदेवः पुरुषः"
 ॥11.38॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-भागः (11.37)</summary>
 
 ॥ 11.38 **कस्मात्** इत्यादिकं पूर्वेण सङ्गमयति -- **युक्तताम्** इति।  
@@ -80,6 +89,7 @@ title = "38 त्वमादिदेवः पुरुषः"
 विश्वस्य शरीर-भूतस्यात्मतया परमाधार-भूतस् त्वम् एव इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 You are the Primal God, the Ancient Person. You are the supreme resting place of the universe. The meaning is that You are the supreme foundation of the universe which constitutes Your body, as You are its Self. [It is to be noted how Ramanuja derives here the meaning of 'individual self' for the word Aksara, which helps him to explain 'Kutasth'oksara ucchyate' in 15.16]
@@ -97,6 +107,7 @@ You are the Primal God, the Ancient Person. You are the supreme resting place of
 एवं सर्वात्मतयावस्थितस् त्वम् एव **परं च धाम** स्थानं प्राप्य-स्थानम् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 You alone are all the knowers and all that must be known. You alone, abiding thus as the Self of all, are the 'Dhaman' (abode), namely, the goal to be attained.
@@ -126,6 +137,7 @@ You alone are all the knowers and all that must be known. You alone, abiding thu
 त्वयात्मत्वेन विश्वं चिद्-अचिन्-मिश्रं जगत् ततं -- व्याप्तम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 By You, O infinite of form, is the universe pervaded. By You the universe, composed of conscient beings and non-conscient matter, is 'Tatam', pervaded.
@@ -140,6 +152,7 @@ By You, O infinite of form, is the universe pervaded. By You the universe, compo
 अतस् त्वम् एव वाय्वादि-शब्द-वाच्य इत्य् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Arjuna says: 'Therefore You alone are expressed by the terms Vayu etc.'
@@ -151,7 +164,25 @@ Arjuna says: 'Therefore You alone are expressed by the terms Vayu etc.'
 
 37-37½. O Infinite! Devas'-Lord! Universe's Abode! Thou art the Imperishable, the Effect and the Cause, and What that is beyond. Thou art the Original Lord, the Ancient Purusha, the Superb Prop of the Kosmos.
 
-'Thou art the Knower and the Knowablefootnote{Vedyah = the 165th name of God. Vide: Sahasra-nāma-Bhāshya.}; the Superb Asylum; by Thee, O Infinite-formed! is the Kosmos filled.
+'Thou art the Knower and the Knowable[^gov_v_11_38_1]; the Superb Asylum; by Thee, O Infinite-formed! is the Kosmos filled.
+
+[^gov_v_11_38_1]: Vedyah = the 165th name of God. Vide: Sahasra-nāma-Bhāshya.
+
+Ananta=Endless=Infinite. Nivāsa=Abode=Rest. Aksharam = Undeclining = Imperishable = the Category of Jīvātmas, or individual souls as declared in such Śrutis as: 'The illuminated (soul) is neither born nor dieth.'[^gov_11_38_1]
+
+[^gov_11_38_1]: Kaṭh: Up°: I-2-18: 'Najāyate mriyatevā vipaśchit.'
+
+Thou art Thyself the Effect (sat) and the Cause (asat): This refers to the Category of Prakṛiti, or matter.
+
+Sat is with reference to matter's existence in its manifested or differentiated state = Effect. And asat with reference to its latent or undifferentiated state (or indiscernible state) = Cause. The Effect is when there are names, forms and parts, distinguishing objects; the Cause, when all names, forms and parts are obliterated.
+
+What that is beyond is in reference to the mukt-ātmas, or liberated souls who are beyond both the above-mentioned Categories of (bound) souls and matter. Thou Thyself art this also.
+
+Hence, 'Thou art the original Lord, the Ancient Purusha, and the Prop Supreme of the Kosmos.'
+
+Nidhānam = Rest or Receptacle, for all the Kosmos is rested in Thee;—meaning that as soul is to body, Thou art the Highest Support of the Kosmos.
+
+What in the Universe are the sum of Knowers and the Knowable, Thou art that. Abiding as Spirit (or Soul) in all, Thou art the Highest ne plus ultra Goal. All existences, Sentient as well as Insentient, are impregnate with Thee as (their) Spirit.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -854,6 +885,13 @@ body – यस्य पृथिवी शरीरम् य: पृथिव
 
 jagatyaam jagat’ – whatever is existing in this world and other worlds also is all pervaded by Bhagavan. That is why HE is only the knower and the known that is told in this sloka.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“You are the Primeval Lord, and the most Ancient Person (Purusha) and You are the Supreme resting place (support) of all the Universes. You are the Knower and that which must be known (Knowledge) and You are the Supreme Abode (VaikunTa-Dhaama). O You of Infinite Forms! All these Universes are pervaded by You only.
+
+(puraaNa means puraa-api nava: - though He is the Most Ancient Person, still He is Incarnating as New again and again, in every Yuga. This Universe is composed of Chit and Achit – the Sentient and the Nonsentient and Lord Sriman-NaaraayaNa is the Supreme-Lord, iiSwara of both Chith and Achith and He is the substratum for them all to rest before and after each day of Brahma, when there is no creation during the night of Brahma).
+</details>
 </details>
 
 </div>
@@ -863,81 +901,116 @@ jagatyaam jagat’ – whatever is existing in this world and other worlds also 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥11.38॥ --,**त्वम् आदिदेवः;** जगतः स्रष्ट्टत्वात्।  
+॥11.38॥ --,**त्वम् आदिदेवः;** जगतः स्रष्ट्टत्वात्।   
 **पुरुषः;** पुरि शयनात् **पुराणः** चिरंतनः **त्वम्** एव **अस्य विश्वस्य परं** प्रकृष्टं **निधानं** निधीयते  
-अस्मिन् जगत् सर्वं महा-प्रलयादौ इति।  
-किञ्च; **वेत्ता असि;** वेदिता असि सर्वस्यैव वेद्य-जातस्य।  
-यत् च **वेद्यं** वेदनार्हं तच्**च** असि **परं च धाम** परमं पदं वैष्णवम्।  
-**त्वया ततं** व्याप्तं **विश्वं** समस्तम्; हे **अनन्त-रूप** अन्तो न विद्यते तव रूपाणाम्॥  
-किञ्च
---,
-</details>
+अस्मिन् जगत् सर्वं महा-प्रलयादौ इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.38॥ --,**त्वम् आदिदेवः;** जगतः स्रष्ट्टत्वात्। **पुरुषः;** पुरि शयनात् **पुराणः** चिरंतनः **त्वम्** एव **अस्य विश्वस्य परं** प्रकृष्टं **निधानं** निधीयते अस्मिन् जगत् सर्वं महाप्रलयादौ इति। किञ्च; **वेत्ता असि;** वेदिता असि सर्वस्यैव वेद्यजातस्य। यत् च **वेद्यं** वेदनार्हं तच्**च** असि **परं च धाम** परमं पदं वैष्णवम्। **त्वया ततं** व्याप्तं **विश्वं** समस्तम्; हे **अनन्तरूप** अन्तो न विद्यते तव रूपाणाम्॥ किञ्च
---,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.38 You are the adi-devah, primal Deity, because of being the creator
-of the Universe; the puranah, ancient, eternal; purusah,
-Person-(derived) in the sense of 'staying in the town (pura) that is the
-body'. You verily are the param, suprem; nidhanam, Resort, in which this
-entire Universe comes to rest at the time of final dissolution etc.
-Besides, You are the vetta, knower of all things to be known. You are
-also the vedyam, object of knowledge-that which is fit to be known; and
-the param, supreme; dhama, Abode, the supreme State of Visnu.
-Anantarupa, O You of infinite forms, who have no limit to Your own
-forms; the entire visvam, Universe; tatam, is pervaded; tvaya, by You.
-Further,
+11.38 You are the adi-devah, primal Deity, because of being the creator of the Universe; the puranah, ancient, eternal; purusah, Person-(derived) in the sense of 'staying in the town (pura) that is the body'. You verily are the param, suprem; nidhanam, Resort, in which this entire Universe comes to rest at the time of final dissolution etc.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.38॥ अर्जुन फिर भी स्तुति करता है --, आप जगत्के रचयिता होनेके कारण
-आदिदेव हैं और शरीररूप पुरमें रहनेके कारण सनातन पुरुष हैं तथा आप ही इस
-विश्वके परम उत्तम स्थान हैं अर्थात् महाप्रलयादिमें समस्त जगत् जिसमें
-स्थित होता है वह ( जगत्का आश्रय ) आप ही हैं। तथा समस्त जाननेयोग्य
-वस्तुओंके आप जाननेवाले हैं और जो जाननेयोग्य हैं वह भी आप ही हैं। आप ही
-परम धाम -- परम वैष्णवपद हैं। हे अनन्तरूप समस्त विश्व आपसे परिपूर्ण है --
-व्याप्त है। आपके रूपोंका अन्त नहीं है।  
-  
-,
+॥11.38॥ अर्जुन फिर भी स्तुति करता है --, आप जगत्के रचयिता होनेके कारण आदिदेव हैं और शरीररूप पुरमें रहनेके कारण सनातन पुरुष हैं तथा आप ही इस विश्वके परम उत्तम स्थान हैं अर्थात् महाप्रलयादिमें समस्त जगत् जिसमें स्थित होता है वह ( जगत्का आश्रय ) आप ही हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.38॥ संप्रति जगत्स्रष्टृत्वादिनापि तद्योग्यत्वमस्तीति स्तुतिद्वारा
-दर्शयति -- **पुनरपीति।** जगतः स्रष्टा पुरुषो हिरण्यगर्भ इति पक्षं
-प्रत्याह -- **पुराण इति।** स्रष्टृत्वं निमित्तमेवेति
-तटस्थेश्वरवादिनस्तान्प्रत्युक्तं -- **त्वमेवेति।**
-महाप्रलयादावित्यादिपदमवान्तरप्रलयार्थम्। ईश्वरस्योभयथा कारणत्वं
-सर्वज्ञत्वेन साधयति -- **किञ्चेति।**
-वेद्यवेदितृभावेनाद्वैतानुपपत्तिमाशङक्याह -- **यच्चेति।**
-मुक्त्यालम्बनस्य ब्रह्मणोऽर्थान्तरत्वमाशङ्कित्वोक्तं -- **परं चेति।**
-यत्परमं पदं तदपि च त्वमेवेति संबन्धः। तस्य पूर्णत्वमाह -- **त्वयेति।**
-व्याप्यव्यापकत्वेन भेदं शङ्कित्वा कल्पितत्वात्तस्य मैवमित्याह --
-**अनन्तेति।**
+॥11.38॥ संप्रति जगत्स्रष्टृत्वादिनापि तद्योग्यत्वमस्तीति स्तुतिद्वारा दर्शयति -- **पुनरपीति।** जगतः स्रष्टा पुरुषो हिरण्यगर्भ इति पक्षं प्रत्याह -- **पुराण इति।** स्रष्टृत्वं निमित्तमेवेति तटस्थेश्वरवादिनस्तान्प्रत्युक्तं -- **त्वमेवेति।** महाप्रलयादावित्यादिपदमवान्तरप्रलयार्थम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उलगै सिरुष्टि सॆय्ददाल् ताङ्गळे आदिदेवऩ्। सरीरमागिय पुरत्तिल् वसिप्पदाल् पुरुषऩ्। ताङ्गळ् ऎप्पॊऴुदुम् इरुप्पदाल् पुरादऩर्। ताङ्गळे इन्द विच्वत्तिऱ्कॆल्लाम् (उलगिऱ्कॆल्लाम्) उत्तम स्ताऩम् आगुम्। ऎव्वाऱॆऩिल् महा पिरळय कालत्तिल् इन्द उलगम् मुऴुवदुम् तङ्गुमिडम्।
+
+</details>
+
+</details>
+
+  
+किञ्च; **वेत्ता असि;** वेदिता असि सर्वस्यैव वेद्य-जातस्य।   
+यत् च **वेद्यं** वेदनार्हं तच्**च** असि **परं च धाम** परमं पदं वैष्णवम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, You are the vetta, knower of all things to be known. You are also the vedyam, object of knowledge-that which is fit to be known; and the param, supreme; dhama, Abode, the supreme State of Visnu.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा समस्त जाननेयोग्य वस्तुओंके आप जाननेवाले हैं और जो जाननेयोग्य हैं वह भी आप ही हैं। आप ही परम धाम -- परम वैष्णवपद हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ईश्वरस्योभयथा कारणत्वं सर्वज्ञत्वेन साधयति -- **किञ्चेति।** वेद्यवेदितृभावेनाद्वैतानुपपत्तिमाशङ्क्याह -- **यच्चेति।** मुक्त्यालम्बनस्य ब्रह्मणोऽर्थान्तरत्वमाशङ्कित्वोक्तं -- **परं चेति।** यत्परमं पदं तदपि च त्वमेवेति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् अव्वाऱे अऱियप्पड वेण्डिय पॊरुळ्गळै यॆल्लाम् ताङ्गळ् अऱिबवराय् इरुक्किऱीर्। अऱियप्पडवेण्डिय पॊरुळ् ऎदुवो अदुवुम् ताङ्गळागवे इरुक्किऩ्ऱीर्। मेलाऩ वैष्णव पदमाग इरुक्किऩ्ऱीर्। तङ्गळाल् इन्द उलगम् मुऴुवदुम् वियाबिक्कप्पट्टुळ्ळदु। उङ्गळुडैय रूबङ्गळुक्कु मुडिवे किडैयादु।
+
+</details>
+
+</details>
+
+  
+**त्वया ततं** व्याप्तं **विश्वं** समस्तम्; हे **अनन्त-रूप** अन्तो न विद्यते तव रूपाणाम्॥   
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Anantarupa, O You of infinite forms, who have no limit to Your own forms; the entire visvam, Universe; tatam, is pervaded; tvaya, by You. Further,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे अनन्तरूप समस्त विश्व आपसे परिपूर्ण है -- व्याप्त है। आपके रूपोंका अन्त नहीं है।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्य पूर्णत्वमाह -- **त्वयेति।** व्याप्यव्यापकत्वेन भेदं शङ्कित्वा कल्पितत्वात्तस्य मैवमित्याह -- **अनन्तेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.38॥ पुनर् अपि स्तौति -- **त्वम् इति।** आदिदेवो जगतः स्रष्टृत्वात्।
-पुरुषः सर्व-शरीरशायी।  
+॥11.38॥ पुनर् अपि स्तौति -- **त्वम् इति।** आदिदेवो जगतः स्रष्टृत्वात्। पुरुषः सर्व-शरीरशायी।  
 पुराणः शरीरनाशादिनाप्यविनश्यन्।  
-विश्वस्यास्य त्वं
-परं निधानं निधीयतेऽस्मिन्निति लय-स्थानम्।  
-साङ्ख्यानां जडां प्रकृतिं
-वारयति।  
+विश्वस्यास्य त्वं परं निधानं निधीयतेऽस्मिन्निति लय-स्थानम्।  
+साङ्ख्यानां जडां प्रकृतिं वारयति।  
 वेत्ता ज्ञाता।  
 वेद्यं तद् दृश्यं च त्वम् एव।  
-परं
-वेत्तृ-वेद्याभ्याम् अन्यत् धाम चैतन्यम्।  
-त्वया विश्वं ततं व्याप्तं
-स्व-सत्तास्फूर्तिभ्याम्।  
+परं वेत्तृ-वेद्याभ्याम् अन्यत् धाम चैतन्यम्।  
+त्वया विश्वं ततं व्याप्तं स्व-सत्तास्फूर्तिभ्याम्।  
 हे अनन्त-रूप त्रि-विध-परिच्छेद-शून्य-स्वरूप।
 </details>
 
@@ -945,48 +1018,29 @@ Further,
 
 ॥11.38॥ पुनर् अपि स्तौति।  
 त्वम् आदि-देवः ब्रह्मादि-जनकत्वात्।  
-भगवतस्ताटस्थ्यं
-वारयति।  
+भगवतस्ताटस्थ्यं वारयति।  
 पुरि शयनात् पुरुष इति।  
 पुरि विनाशान् नाशा-शङ्कां वारयति।  
-पुराणः
-चिरंतनः त्वमस्य विश्वस्य परं निधानं महा-प्रलयादौ सर्वं
-जगन्निधीयतेऽस्मिन्निति परं प्रकृष्टं निधानं लय-स्थानमतो न कर्तृ-मात्रम् अपि
-तु प्रकृतिर् अपीति भावः।  
+पुराणः चिरंतनः त्वमस्य विश्वस्य परं निधानं महा-प्रलयादौ सर्वं जगन्निधीयतेऽस्मिन्निति परं प्रकृष्टं निधानं लय-स्थानमतो न कर्तृ-मात्रम् अपि तु प्रकृतिर् अपीति भावः।  
 किंच वेत्तासि ज्ञातासि।  
-सर्वस्यैव वेद्यं-जातस्य
-भेदं वारयति।  
+सर्वस्यैव वेद्यं-जातस्य भेदं वारयति।  
 वेद्यं च यच् च ज्ञातुं योग्यं वस्तु तच्चासि।  
-प्राप्यम् अपि परं
-त्वमेवेत्याह।  
-परं च धाम परमं वैष्णव-पदं मोक्षाख्यं सच मोक्षाख्यस्त्वं न
-क्वचिन्मेरुपृष्ठदौ तिष्ठसि किंतु त्वया परमधाम्ना ततं व्यापतं समस्तं
-विश्वं यतस्त्व रुपाणां कैवल्यादीनाम् अन्तः परिच्छेदो न विद्यते इति
-हे ऽनन्तरुप।
+प्राप्यम् अपि परं त्वमेवेत्याह।  
+परं च धाम परमं वैष्णव-पदं मोक्षाख्यं सच मोक्षाख्यस्त्वं न क्वचिन्मेरुपृष्ठदौ तिष्ठसि किंतु त्वया परमधाम्ना ततं व्यापतं समस्तं विश्वं यतस्त्व रुपाणां कैवल्यादीनाम् अन्तः परिच्छेदो न विद्यते इति हे ऽनन्तरुप।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥11.38॥ भक्त्य्-उद्रेकात् पुनर् अपि स्तौति -- त्वम् इति।  
-त्वम् आदिदेवो जगतः
-सर्ग-हेतुत्वात् पुरुषः पूरयिता पुराणो ऽनादिः  
-त्वम् अस्य विश्वस्य परं निधानं
-लय-स्थानत्वात् निधीयते सर्वमस्मिन्निति।  
-एवं
-सृष्टि-प्रलय-स्थानत्वेनोपादानत्वम् उक्त्वा सर्वज्ञत्वेन प्रधानं
-व्यावर्तयन् निमित्तताम् आह -- वेत्तेति।  
+त्वम् आदिदेवो जगतः सर्ग-हेतुत्वात् पुरुषः पूरयिता पुराणो ऽनादिः  
+त्वम् अस्य विश्वस्य परं निधानं लय-स्थानत्वात् निधीयते सर्वमस्मिन्निति।  
+एवं सृष्टि-प्रलय-स्थानत्वेनोपादानत्वम् उक्त्वा सर्वज्ञत्वेन प्रधानं व्यावर्तयन् निमित्तताम् आह -- वेत्तेति।  
 वेत्ता वेदिता।  
-सर्वस्यापि
-द्वैतापत्तिं वारयति।  
+सर्वस्यापि द्वैतापत्तिं वारयति।  
 यच् च वेद्यं तद् अपि त्वम् एवासि।  
-वेदन-रूपे वेदितरि
-परमार्थ-संबन्धाभावेन सर्वस्य वेद्यस्य कल्पितत्वात् अतएव परं च धाम
-यत् सच्चिद्–आनन्द-घनम् अविद्या तत्-कार्य-निर्मुक्तं विष्णोः परमं पदं तद् अपि
-त्वम् एवासि।  
-त्वया सद्-रूपेण स्फुरण-रूपेण च कारणेन ततं व्याप्तम् इदं स्वतः
-सत्तास्फूर्ति-शून्यं विश्वं कार्यं मायिक-संबन्धेनैव स्थिति-काले।  
-हे
-अनन्त-रूप अपरिच्छिन्न-स्वरूप।
+वेदन-रूपे वेदितरि परमार्थ-संबन्धाभावेन सर्वस्य वेद्यस्य कल्पितत्वात् अतएव परं च धाम यत् सच्चिद्–आनन्द-घनम् अविद्या तत्-कार्य-निर्मुक्तं विष्णोः परमं पदं तद् अपि त्वम् एवासि।  
+त्वया सद्-रूपेण स्फुरण-रूपेण च कारणेन ततं व्याप्तम् इदं स्वतः सत्तास्फूर्ति-शून्यं विश्वं कार्यं मायिक-संबन्धेनैव स्थिति-काले।  
+हे अनन्त-रूप अपरिच्छिन्न-स्वरूप।
 </details>
 
 <details><summary>रामरायः - ३८</summary>
@@ -1037,6 +1091,10 @@ Further,
 <details><summary>Mahadeva Sastri</summary>
 
 Thou art the Primal God, the Ancient Purusha; Thou art the Supreme Abode of all this, Thou art the Knower and the Knowable and the Supreme Abode. By Thee is all pervaded, O Being of infinite forms.
+
+Primal God: because Thou art the creator of the Universe. Purusha: so called because He lies in the body. Abode: that in which the Universe rests during the Great Pralaya and such other periods. Knower: of all the knowable things. Supreme Abode: of Vishnu.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1077,6 +1135,25 @@ Thou art the Primal God, the Ancient Purusha; Thou art the Supreme Abode of all 
 हे अनन्त-रूप ! त्वयैकेन समस्तं विश्वं ततम् आत्मत्वेन कवलितमित्यर्थः ।  
 पूर्वोक्तैः सप्तभिर् हेतुभिः सार्वात्म्यं प्रतिपाद्य तत्रैव हेत्वन्तरमाह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+क्ताभ्यां परं प्रकृष्टं तयोरपि मूलकारणम् अक्षरं ब्रह्मेति निरुपाधिकयच्छ्रू यते तदपि त्वमेवाऽसीत्यर्थः । अतो भवान् सुतरां नमस्कारादियोग्यैत्याशयः ।  
+अवतरणम्—सम्प्रति जगत्स्रष्टृत्वादिनापि नमस्कारादियोग्यो भवानस्तीति स्तुत्या दर्शयन् भगवन्तं स्तौति--त्वमिति ।  
+व्याख्या—हे अनन्तरूप, न विद्यतेऽन्तो रूपाणां यस्य सः, त्वम्, आदिदेवोऽसि, जगतः स्रष्टृत्वात् (तथा) पुराणश्चिरन्तनः पुरुषः पुरि शरीरेशयनाद् असि । (तथा) त्वम् अस्य प्रत्यक्षस्य विश्वस्य जगतः परं प्रकृष्टं निधानं निधीयतेऽस्मिन् जगत्सर्वम् महाप्रलयादौ सोऽसि । तदसि इति वा (किञ्च) त्वं त्वमेव वेत्ता वेदिता असि, वेद्यञ्च वेदनाहं च त्वमेवासि, परं धाम च परमं पदं च वैष्णवम् चैतन्यस्वरूपम् सच्चिदानन्दात्मकं त्वमेवासि । (तथा) त्वया विश्वं समस्तं जगत् ततं व्याप्तम् ।  
+अवतरणम्—किञ्च—वायुरिति ।  
+व्याख्या—त्वं त्वमेव वायुरसि, यमोऽसि, अग्निरसि, वरुणोऽसि, शशाङ्कश्चन्द्रमाः, असि, प्रजापतिः कश्यपादिः प्रजापालकोऽसि, प्रपितामहश्च तथा पितामहस्य ब्रह्मणोऽपि पिताऽसि । (अतः) ते तुभ्यम् सहस्रकृत्वः सहस्रवारं नमो नमोऽस्तु पुनः पुनर्नमस्कारोऽस्तु । पुनश्च भूयोऽपि ते तुभ्यं नमो नमोऽस्तु । वारं वारं पुनर्वारं वारं पुनश्च वारं वारं तुभ्यं नमस्कारोऽस्तु इत्यर्थः । पुनश्चेति भूयोऽपीति द्विः प्रयोगौ च द्वौ इति शब्दैः श्रद्धाभक्त्यतिशयाद् आत्मनोऽपरितोषं नमस्करगे दर्शयति ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+आदिदेवो देवानामादिस्त्वमसि ; तव त्वादिः कोऽपि नास्ति । यतस्त्वं पुराणः अनादिः । अत्र हेतुः — पुरुष इति । ऽपूर्वमेवाहमिहासमिति तत्पुरुषस्य पुरुषत्वम्ऽ इति श्रुतिप्रसिद्धः पुरुषत्वम् ; अतोऽनादिः । अनेन जगदुत्पत्तिस्थानत्वमुक्तम् ; तल्लयस्थानत्वमप्याह — त्वमस्येति । निर्धीयतेऽस्मिन्निति निधानं लयस्थानम् । यस्मादेवं जगदुत्पत्तिस्थितिलयाधिष्ठानभूतस्त्वं तस्माद्धृदयात्मकं जगत्सर्वमपि त्वत्तो नातिरिच्यते ; त्वमेव च परं ब्रह्मेत्याह — वेत्तासि वेद्यं च परं च धामेति । ऽघटः सन्ऽ ऽपटः सन्ऽ इत्यादिना सत्त्वेनानुभूयमानस्य जगतः कथं त्वद्व्यतिरेकेणासत्त्वम् ? अत आह — त्वयेति । हे अनन्तरूप, त्वया अधिष्ठानेन इदं विश्वं ततं व्याप्तं रज्जुशुक्तिशकलेनेव रूप्यम् । अतोऽधिष्ठानसत्तयैव जगतः सत्त्वप्रतीतिः, न तु पृथक्सत्तास्तीत्यर्थः ।  
+यस्मादेवं त्वदन्यद्वस्तु किंचिदपि न विद्यते, तस्मात्सर्वदेवतात्मकस्त्वमेव सर्वनमस्कार्यं इति त्वामेव बहुधा नमस्करोमीत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+त्वां विना किमपि नास्तीत्याह । त्वमादिदेव इति । हे अनंतरूप ! अनंतानि अपरिमितानि रूपाणि यस्य सः अनंतरूपः तत्संबुद्धौ हे अनंतरूप ! हे अपरिच्छिन्नमूर्त्ते ! त्वं आदिदेवः देवाणां ब्रह्मादीनां आदिः कारणं इति आदिदेवः असि । कथंभूतः त्वम् । पुरुषः पुरा आस इति पुरुषः पूर्णः । पुनः कथंभूतः पुरुषः । पुराणः पुरापि सर्वस्मात् पूर्वं विद्यमानोपि नवः नित्यं नूतनः इति पुराणः । किं च त्वं अस्य चराचरस्य विश्वस्य जगतः परं श्रेष्ठं निधानं निधीयते यस्मिन्निति अथवा प्रलये सर्वं लयमाप्नुते इति निधानं लयस्थानं असि । चेत्यपरं त्वं वेत्ता वेत्तीति वेत्ता वेत्ति अंतर्बहिः सर्व जानातीति तथोक्तः असि । त्वं वेद्यं सर्वैः वेदैः प्रतिपादितुं योग्यं वेद्यं असि । चेत्यपरं परं श्रेष्ठं धाम स्थितिकाले सर्वेषां निवासस्थानं यद्वा पातीति पं रमयतीति रं पं च रं च परं धाम स्वयंप्रकाशस्वभावं त्वमेव असि । जगत् पालयन् रमयतीत्यर्थः । अत एव त्वया चिद्रूपेण विश्वं जडं ततं व्याप्तं जडमपि यद्विश्वं चैतन्येन चेतनवत् प्रतीयते । सैव तत्र व्याप्तिरित्यर्थः ।
 </details>
 </details>
 
@@ -1087,31 +1164,32 @@ Thou art the Primal God, the Ancient Purusha; Thou art the Supreme Abode of all 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥11.37 -- 11.40॥ कथं स्थाने इति तदाह -- कस्मादित्यादिना।
-पूर्णश्चासावात्मा चेति महात्मा। आत्मशब्दश्चोक्तो भारते -- यच्चाप्नोति
-यदादत्ते यच्चात्ति विषयानिह। यच्चास्य सन्ततो भावस्तस्मादात्मेति भण्यते
-इति। तत्परं सदसतः परम्। असच्च सच्चैव च यद्विश्वं सदसतः परम्।
-\[म.भा.1।1।23\] इति भारते।
+॥11.37 -- 11.40॥ कथं स्थाने इति तदाह -- कस्मादित्यादिना। पूर्णश्चासावात्मा चेति महात्मा। आत्मशब्दश्चोक्तो भारते -- यच्चाप्नोति यदादत्ते यच्चात्ति विषयानिह। यच्चास्य सन्ततो भावस्तस्मादात्मेति भण्यते इति। तत्परं सदसतः परम्। असच्च सच्चैव च यद्विश्वं सदसतः परम्। \[म.भा.1।1।23\] इति भारते।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥11.37 -- 11.40॥ सर्वे नमस्यन्ति \[11।36\] इत्येतद्युक्तमिति
-स्वयमेवोक्त्वाकस्माच्च ते न नमेरन् इति विरुद्धं कथं पृच्छति इत्यत आक्षेप
-एवायमिति ज्ञापयन् तन्निवर्त्याशङ्काप्रदर्शनपूर्वकमवतारयति -- **कथ**मिति।
-इति शङ्कायामिति शेषः तत्तस्या उत्तरम्।
-महात्मन्नक्षुद्रचित्तेत्यल्पार्थप्रतीतिनिरासार्थमाह -- **पूर्णश्चे**ति।
-आत्मा जीव इति प्रतीतिं वारयितुमाह -- **आत्मे**ति। उक्तो निरुक्तः।
-यद्यस्मात्। आप्नोतेर्मन्। पकारस्य च तकारः। आङ्पूर्वाद्दाञः स एव प्रत्ययः
-आकारलोपस्तत्वम्। आङ्पूर्वाददो मन्। तत्वं च। इह देहे। सन्ततो भावो नित्या
-सत्ता। आङ्पूर्वात्तनोतेर्ङ्मन्। सदसद्भावात्मकं विश्वं त्वमेवेति
-सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति
-भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
+॥11.37 -- 11.40॥ सर्वे नमस्यन्ति \[11।36\] इत्येतद्युक्तमिति स्वयमेवोक्त्वाकस्माच्च ते न नमेरन् इति विरुद्धं कथं पृच्छति इत्यत आक्षेप एवायमिति ज्ञापयन् तन्निवर्त्याशङ्काप्रदर्शनपूर्वकमवतारयति -- **कथ**मिति। इति शङ्कायामिति शेषः तत्तस्या उत्तरम्। महात्मन्नक्षुद्रचित्तेत्यल्पार्थप्रतीतिनिरासार्थमाह -- **पूर्णश्चे**ति। आत्मा जीव इति प्रतीतिं वारयितुमाह -- **आत्मे**ति। उक्तो निरुक्तः। यद्यस्मात्। आप्नोतेर्मन्। पकारस्य च तकारः। आङ्पूर्वाद्दाञः स एव प्रत्ययः आकारलोपस्तत्वम्। आङ्पूर्वाददो मन्। तत्वं च। इह देहे। सन्ततो भावो नित्या सत्ता। आङ्पूर्वात्तनोतेर्ङ्मन्। सदसद्भावात्मकं विश्वं त्वमेवेति सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+जयद्रथस्य द्रोणादिवद्विशिष्योक्तिः कथम्? तावत्सामर्थ्याभावादित्यत आह ॥ जयद्रथस्येति ॥ योऽस्य शिरः छिन्नं भूमौ पातयेत्तच्छिरो भिद्यतामिति पितृदत्तातिबलिष्ठवरादेवास्य विशेषोक्तिर्न तु द्रोणादिवत् सामर्थ्यविशेषादित्यर्थः । ननु जीवन्त एव कथं "मयैवेति निहताः "इत्युच्यते । तथात्वे च कथं "जेताऽसि "इत्युच्यत इत्यत आह ॥ निहता इति ॥ निहताप्रायत्वं नामापहृतायुष्ट्वेन सन्निकृष्टमरणत्वम् । यदि साक्षान्न निहतास्तर्हि हन्ता भवेति वक्तव्यम् । निमित्तमात्रं भवेति कथमुच्यत इत्यत आह ॥ पश्चादिति ॥ तस्य स्वातन्त्र्येण हन्तृत्वाभावात् निमित्तमात्रमित्युक्तमिति भावः मृतमारणायोगात् "मया हतांस्त्वं जहि "इति कथमुच्यत इत्यतो वाऽह ॥ पश्चादिति ॥ अर्जुने स्थित्वा तस्यैव हन्तृत्वात् मया हतेषु त्वमपि हन्तेति व्यवहारविषयो भवेत्येव भगवतोच्यत इति भावः ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Thou art the first of the gods, the ancient person; Thou art the highest support of this universe. Thou art the perfect Knower, what ought to be known, the highest effulgence. By Thee is pervaded the universe, O one of unlimited essence.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु किञ्च त्वम्् आदिदेवः देवानामादिः, पुरि शयनात् पुरुषः, पुराणश् चिरन्तनः । ‘निधीयतेऽस्मिन्’ इति निधानम् आश्रयः । वेत्ता वेदिता ज्ञाता असि । वेद्यं वेदनकर्म वस्तुजातं च त्वमेव त्वदधीनमेव वेद्यं परमं वेद्यं स्वरूपात्मकं च त्वमेव । वेत्ता ‘विद विचारणे’ इत्यस्माद् अनिट्कात् ‘विचारयिता’ इति वा । परं धाम तेजश्च त्वमेव । अनन्तरूप अनन्तं कालतोऽन्तहीनं रूपमस्येति अनन्तरूपः, तत्सम्बुद्धिः । ‘नान्तं न मध्यं न पुनस्तवादिं पश्यामि’ इति परिमाणानन्त्यस्योक्तत्वात्, ‘त्वया ततं विश्वम्’ इति पुनरुक्तिर् इति चेन्न । ‘नान्तं पश्यामि’ इत्युक्ते नेश्वरस्य परिमाणानन्त्यं सिध्यति, इत्यपि प्रतीतेस् तन्निवृत्त्यर्थं ‘न केवलमहं न पश्यामि’, किन्तु ‘त्वया ततं च विश्वम्’ इत्युक्तत्वेन सप्रयोजनत्वाद् न पुनरुक्तिरिति तात्पर्यात् । तथापि ‘पश्यामि त्वां सर्वतोऽनन्तरूपम्’ ‘द्यावापृथिव्योरिदमन्तरं हि व्याप्तं त्वयैकेन दिशश्च सर्वाः’ इत्यादि पुनरुक्तिरिति चेन्न । एतद्वाक्यजातस्य विष्णोर्देशतः कालतो गुणतश्चानन्त्ये स्वस्य महातात्पर्यज्ञापनार्थाभ्यासरूपत्वेन सप्रयोजनत्वाद् इत्युत्तरप्रस्थाने व्यक्तम् ॥ ३८ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+त्वमादिदेवः जगतः कारणत्वात्। पुरुषः पूर्णः पूरयिताऽन्तर्यामी च। पुराणः चिरन्तनः। त्वमस्य विश्वस्य परं निधानं विश्वस्योत्पत्तिस्थितिलयाधार इत्यर्थः। जगदुदयादिकर्तृत्वेन प्रधानाल्पज्ञजीवव्यावृत्त्यर्थं सर्वज्ञत्वमाह - वेत्तासि वेदिता। सर्वस्यापि वेद्यं च सर्ववेदवेद्यं च सर्वश्रुतयश्च त्वामेव बोधयन्तीत्यर्थः। 'वेदैश्च सर्वैरहमेव वेद्यःऽ१ इति वक्ष्यमाणत्वात्। सर्वज्ञो मुख्यवृत्त्या सर्वश्रुतिबोध्यानन्तगुणो मुमुक्षुज्ञेयो मुक्तप्राप्यस्त्वमेवेत्यर्थः। परं धाम प्रकाशरूपं भूतानामप्याश्रयरूपं वा त्वमेव। इदं सर्वं जगत् त्वया अनन्तशक्तिनाऽऽधारत्वेनोत्पादकत्वेन पालकत्वेन नियामकत्वेन च ततं व्याप्तम्। बद्धमुक्तजीवजडानां पालकादिस्त्वमेवेत्यर्थः। अनन्तरूप अनन्तरूपेष्वपि देशकालगुणैरियत्ताहीनैकरूपाय। ‘तदेकमव्ययमनन्तरूपम्’ इति श्रुतेः। वैदिकसर्वशब्दवाच्यस्त्वमेवेत्याह - वायुरिति॥
 </details>
 </details>
 
@@ -1146,23 +1224,12 @@ Thou art the first of the gods, the ancient person; Thou art the highest support
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.38॥ त्वमिति। ज्ञानं वेत्तासि वेद्यं चेति
-विरुद्धधर्माश्रयत्वमक्षरत्वं च पुनः स्फोटयति -- परं धामेति। तद्धाम परमं
-मम \[8।2115।6\] इत्यनेनैकार्थ्यमेति। त्वया ततं विश्वं इति
-व्याख्यानभूतंमया ततमिदं सर्वं जगदव्यक्तमूर्तिना \[9।4\] इत्यादेः।
+॥11.38॥ त्वमिति। ज्ञानं वेत्तासि वेद्यं चेति विरुद्धधर्माश्रयत्वमक्षरत्वं च पुनः स्फोटयति -- परं धामेति। तद्धाम परमं मम \[8।2115।6\] इत्यनेनैकार्थ्यमेति। त्वया ततं विश्वं इति व्याख्यानभूतंमया ततमिदं सर्वं जगदव्यक्तमूर्तिना \[9।4\] इत्यादेः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.38॥ किञ्च -- त्वमादिदेव इति। त्वं देवानामादिः तथा त्वं
-ब्रह्मणोऽप्यसीत्यत आह -- पुरुषः। तत् त्वमक्षरेऽपि वर्तस इत्यतः पुराणः
-पुरुषोत्तम इत्यर्थः। पुरुषोत्तमधर्मानेवाह -- त्वमस्य परिदृश्यमानस्य
-विश्वस्य परमुत्कृष्टं आधिदैविकरूपेण स्वस्मिन् स्थानं स्वरतीच्छारूपं
-निधानं लयस्थानं परं विश्वस्य क्रीडाप्रकटितस्वरूपज्ञानेन सर्वत्र रमणकर्ता
-त्वमसि विश्वस्य विश्वस्मिन् वा। वेद्यं ज्ञेयं त्वं च त्वमेवेत्यर्थः। च
-पुनः परं धाम वैकुण्ठाख्यं तेजोरूपं पुरुषोत्तमगृहात्मकं वा त्वम्। हे
-अनन्तरूप इदं विश्वं त्वया ततं व्याप्तं
-त्वद्रूपमेवेत्यर्थः। अनन्तरूपमिति।
+॥11.38॥ किञ्च -- त्वमादिदेव इति। त्वं देवानामादिः तथा त्वं ब्रह्मणोऽप्यसीत्यत आह -- पुरुषः। तत् त्वमक्षरेऽपि वर्तस इत्यतः पुराणः पुरुषोत्तम इत्यर्थः। पुरुषोत्तमधर्मानेवाह -- त्वमस्य परिदृश्यमानस्य विश्वस्य परमुत्कृष्टं आधिदैविकरूपेण स्वस्मिन् स्थानं स्वरतीच्छारूपं निधानं लयस्थानं परं विश्वस्य क्रीडाप्रकटितस्वरूपज्ञानेन सर्वत्र रमणकर्ता त्वमसि विश्वस्य विश्वस्मिन् वा। वेद्यं ज्ञेयं त्वं च त्वमेवेत्यर्थः। च पुनः परं धाम वैकुण्ठाख्यं तेजोरूपं पुरुषोत्तमगृहात्मकं वा त्वम्। हे अनन्तरूप इदं विश्वं त्वया ततं व्याप्तं त्वद्रूपमेवेत्यर्थः। अनन्तरूपमिति।
 </details>
 </details>
 
@@ -1172,11 +1239,45 @@ Thou art the first of the gods, the ancient person; Thou art the highest support
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.38॥ किंच **-- त्वमिति।** त्वमादिदेवो देवानामादिः। यतः पुराणोऽनादिः
-पुरुषवस्त्वम्। अतएव त्वमस्य विश्वस्य परं निधानं लयस्थानम्; तथा विश्वस्य
-वेत्ता वेदिता ज्ञाता च त्वम्; यच्च वेद्यं वस्तुजातं परं च धाम वैष्णवं
-पदं तदपि त्वमेवासि। अतएव हे अनन्तरूप; त्वयैव विश्वमिदं ततं व्याप्तम्।
-एतैश्च सप्तभिर्हेतुभिस्त्वमेव नमस्कार्य इति भावः।
+॥11.38॥ किंच **-- त्वमिति।** त्वमादिदेवो देवानामादिः। यतः पुराणोऽनादिः पुरुषवस्त्वम्। अतएव त्वमस्य विश्वस्य परं निधानं लयस्थानम्; तथा विश्वस्य वेत्ता वेदिता ज्ञाता च त्वम्; यच्च वेद्यं वस्तुजातं परं च धाम वैष्णवं पदं तदपि त्वमेवासि। अतएव हे अनन्तरूप; त्वयैव विश्वमिदं ततं व्याप्तम्। एतैश्च सप्तभिर्हेतुभिस्त्वमेव नमस्कार्य इति भावः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/38_tvamAdidevaH_puru.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+निधानं लय-स्थानं परं धाम गुणातीतं स्वरूपम् ॥३८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+त्वम् इति । परं निधानम् परमाश्रयो निधीयते ऽस्मिन् इति निरुक्तेः । जगति यो वेत्ता यच् च वेद्यं तद् उभयं त्वम् एव । कुत एवम् इति चेत् तत्राह यत् त्वया विश्वम् इदं ततं तद्-व्यापित्वाद् इत्य् अर्थः । यच् च परं धाम परम-व्योमाख्यं प्राप्य-स्थानम् तद् अपि त्वम् एव पराख्य-त्वच्-छक्ति-वैभवत्वात् तस्य धाम्नः ॥३८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/38_tvamAdidevaH_puru.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किंच-त्वमिति । त्वमादिदेवो देवानामादिः, यतः पुराणोऽनादिः पुरुषः अतस्त्वमस्य विश्वस्य परं निधानं निधीयतेऽस्मिन्निति निधानं विश्वस्यात्मतया परमाधारभूतस्त्वमेवेत्यर्थः । विश्ववेत्ता प्रत्यक्षतया ज्ञाता त्वमसि । वेद्यं च वस्तुजातं त्वमेव । परं च धाम स्थानं वैष्णवं पदं वैकुण्ठाख्यं त्वमेव । अत एव हे अनन्तरूप त्वया विश्वं ततं व्याप्तम् । एतैरपि विशेषणैस्त्वमेव नमस्कार्य इति भावः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+त्वमेव आदिदेवः सर्वेषामपि देवानामादौ स्थितो देवः । एवं पुराणः सनातनः पुरुषस्त्वमेव । अस्य विश्वस्य जगत परं परमं निधानमातत्त्वमसि
+
+त्वमेव परं उत्तमं च धाम तेजः । हे अनन्त वि"वाकार त्वया विश्वं जगत्-
+</details>
 
 </details>
 
@@ -1187,7 +1288,7 @@ Thou art the first of the gods, the ancient person; Thou art the highest support
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.38 (a) You are the Primal God and the Ancient Person. You are the Supreme resting place of the universe৷৷. (b)৷৷.You are the knower and that which must be known, and the Supreme abode. By You, O infinite of form, is this universe pervaded.
+11.38 (a) You are the Primal God and the Ancient Person. You are the Supreme resting place of the universe… (b)…You are the knower and that which must be known, and the Supreme abode. By You, O infinite of form, is this universe pervaded.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -1212,18 +1313,46 @@ Thou art the first of the gods, the ancient person; Thou art the highest support
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.38 त्वम् Thou; आदिदेवः the primal God; पुरुषः Purusha; पुराणः the ancient; त्वम् Thou; अस्य of (this); विश्वस्य of Universe; परम् the Supreme; निधानम् Refuge; वेत्ता Knower; असि (Thou) art; वेद्यम् to be known; च and; परम् the Supreme; च and; धाम abode; त्वया by Thee; ततम् is pervaded; विश्वम् the Universe; अनन्तरूप O Being of infinite forms.Commentary Primal God; because the Lord is the creator of the universe.Purusha; because the Lord lies in the body (Puri Sayanat).Nidhaanam That in which the world rests during the great deluge or cosmic dissolution.The pot comes out of the clay and gets merged in clay. Even so the world has come out of the Lord and gets dissolved or involved in the Lord. So the Lord is the material cause of the world.
-Therefore; He is the primal God and the supreme refuge also.Vetta Knower of the knowable things. As the Lord is omniscient; He knows all about the world; and He is the instrumental or the efficient cause of this world.Param Dhama Supreme Abode of Vishnu. Just as the rope (the substratum for the superimposed snake) pervades the snake; so also Brahman or Vishnu through His Nature as ExistenceKnowledgeBliss Absolute pervades the whole universe.Moreover --
+11.38 त्वम् Thou; आदिदेवः the primal God; पुरुषः Purusha; पुराणः the ancient; त्वम् Thou; अस्य of (this); विश्वस्य of Universe; परम् the Supreme; निधानम् Refuge; वेत्ता Knower; असि (Thou) art; वेद्यम् to be known; च and; परम् the Supreme; च and; धाम abode; त्वया by Thee; ततम् is pervaded; विश्वम् the Universe; अनन्तरूप O Being of infinite forms.Commentary Primal God; because the Lord is the creator of the universe.Purusha; because the Lord lies in the body (Puri Sayanat).Nidhaanam That in which the world rests during the great deluge or cosmic dissolution.The pot comes out of the clay and gets merged in clay. Even so the world has come out of the Lord and gets dissolved or involved in the Lord. So the Lord is the material cause of the world. Therefore; He is the primal God and the supreme refuge also.Vetta Knower of the knowable things. As the Lord is omniscient; He knows all about the world; and He is the instrumental or the efficient cause of this world.Param Dhama Supreme Abode of Vishnu. Just as the rope (the substratum for the superimposed snake) pervades the snake; so also Brahman or Vishnu through His Nature as ExistenceKnowledgeBliss Absolute pervades the whole universe.Moreover --
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 You are the primeval God, the ancient Being, You are the supreme repository of this universe, You are the knower and the knowable, and the highest abode; O You of infinite form, by You is the universe pervaded.
+
+Further: You are etc. You are the primeval God, the first among the gods. Since you are the ancient, beginningless, Being, therefore You are the supreme repository, place of dissolution, of this universe. Likewise, You are the knower of the universe, and You are everything that is knowable, as also the highest abode, the status of Vishnu. Therefore, O You of infinite form, by You is this universe pervaded. Owing to these seven reasons You alone are worthy of salutation—this is the idea.
 </details>
 
 <details><summary>Telang</summary>
 
 You are the primal god, the ancient being, you are the highest support of this universe. You are that which has knowledge, that which is the object of knowledge, you are the highest goal. By you is this universe pervaded., O you of infinite forms!
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thou art the Primal Deva, the Ancient Purusha; Thou art the Supreme Refuge of this universe, Thou art the Knower, and the One Thing to be known; Thou art the Supreme Goal. By Thee is the universe pervaded, O Boundless Form.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Of Narak, Yama dark;  
+And Agni's shining spark;  
+Varuna's waves are Thy waves. Moon and starlight  
+Are Thine! Prajapati  
+Art Thou, and 'tis to Thee  
+They knelt in worshipping the old world's far light,
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+First of the Gods, most ancient Man Thou art. Supreme receptacle of all that lives ; Knower and known, the dwelling-place on high ; In Thy vast Form the universe is spread.(38)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+First of the Gods, most ancient Man Thou art, Supreme receptacle of all that lives; Knower and known, the dwelling-place on high; In Thy vast Form the universe is spread. (38)
+
+**त्वं** Thou; **आदिदेवः** first God; **पुरुषः** Man; **पुराणः** ancient; **त्वं** thou; **अस्य** (of) this; **विश्वस्य** of world; **परं** highest; **निधानम्** treasure-house; **वेत्ता** knower; **असि** (thou) art; **वेद्यं** to be known; **च** and; **परं** highest; **च** and; **धाम** dwelling; **त्वया** by Thee; **ततं** spread; **विश्वम्** the universe; **अनन्तरूप** O endless-Formed.
 </details>
 </details>
 
@@ -1234,63 +1363,32 @@ You are the primal god, the ancient being, you are the highest support of this u
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.38।। आप ही आदिदेव और पुराणपुरुष हैं तथा आप ही इस संसारके परम आश्रय
-हैं। आप ही सबको जाननेवाले, जाननेयोग्य और परमधाम हैं। हे अनन्तरूप ! आपसे
-ही सम्पूर्ण संसार व्याप्त है।
+॥11.38॥ आप ही आदिदेव और पुराणपुरुष हैं तथा आप ही इस संसारके परम आश्रय हैं। आप ही सबको जाननेवाले, जाननेयोग्य और परमधाम हैं। हे अनन्तरूप ! आपसे ही सम्पूर्ण संसार व्याप्त है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.38।।***व्याख्या--*'त्वमादिदेवः पुरुषः पुराणः'--** आप सम्पूर्ण
-देवताओंके आदिदेव हैं; क्योंकि सबसे पहले आप ही प्रकट होते हैं। आप
-पुराणपुरुष हैं; क्योंकि आप सदासे हैं और सदा ही रहनेवाले हैं।
+॥11.38॥***व्याख्या--*'त्वमादिदेवः पुरुषः पुराणः'--** आप सम्पूर्ण देवताओंके आदिदेव हैं; क्योंकि सबसे पहले आप ही प्रकट होते हैं। आप पुराणपुरुष हैं; क्योंकि आप सदासे हैं और सदा ही रहनेवाले हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.38।। आदिदेव आत्मा ही आदिकर्ता है। चैतन्यस्वरूप आत्मा से ही
-सृष्टिकर्ता ब्रह्माजी की उत्पत्ति हुई है। समष्टि मन और बुद्धि से
-अविच्छिन्न (मर्यादित; सीमित) आत्मा ही ब्रह्माजी कहलाता है। विश्व के परम
-आश्रय सम्पूर्ण विश्व परमात्मा में निवास करता है; इसलिए उसे यहाँ विश्व का
-परम आश्रय कहा गया है। जैसा कि पहले भी कहा जा चुका है; विश्व शब्द से केवल
-स्थूल जगत् ही नहीं समझना चाहिए; वरन् पूर्व श्लोक में वर्णित सत् और असत्
-(व्यक्त और अव्यक्त) का सम्मिलित रूप ही विश्व कहलाता है। विश्व शब्द को इस
-प्रकार समझ लेने पर वेदान्त के विद्यार्थियों को इस जीवन का सम्पूर्ण अर्थ
-समझने में कोई कठिनाई नहीं होगी। हम शरीर; मन और बुद्धि की जड़ उपाधियों के
-द्वारा जगत् का अनुभव करते हैं। ये स्वत जड़ होने के कारण उनमें अपना
-चैतन्य नहीं है। आत्म चैतन्य के सम्बन्ध से ही वे चेतनवत् व्यवहार करने में
-सक्षम होती हैं। वस्तुत; इन जड़ पदार्थों अथवा उपाधियों की उत्पत्ति आत्मा
-से नहीं हो सकती; क्योंकि आत्मा अविकारी है। हम यह भी नहीं कह सकते कि जड़
-जगत् की उत्पत्ति किसी अन्य स्वतन्त्र कारण से हुई है; क्योंकि आत्मा ही
-सर्वव्यापी; एकमेव अद्वितीय सत्य है। इसलिए; वेदान्त में कहा गया है कि यह
-विश्व परम सत्य ब्रह्म पर अध्यस्त (अध्यारोपित) है; जैसे भ्रान्तिकाल में
-प्रेत स्तम्भ में अध्यस्त होता है। इस प्रकार की भ्रान्ति में; वह स्तम्भ
-ही प्रेत और उसकी गति का तथा उससे उत्पन्न हुई प्रतिक्रियायों का विधान
-कहलायेगा। वस्तुत; स्तम्भ के अतिरिक्त भूत का कोई अस्तित्व या सत्यत्व नहीं
-है। इसी प्रकार यहाँ अर्जुन परमात्मा का निर्देश अत्यन्त सुन्दर प्रकार से
-विश्व के विधान कहकर करता है। आप ज्ञाता और ज्ञेय हैं चैतन्य ही वह तत्त्व
-है; जो हमारे अनुभवों को सत्यत्व प्रदान करता है। चैतन्य से प्रकाशित हुए
-बिना इस जड़ जगत् का ज्ञान सम्भव नहीं होता; इसलिए यहाँ चैतन्यस्वरूप
-भगवान् श्रीकृष्ण को ज्ञाता कहा गया है। आत्म साक्षात्कार हेतु उपदिष्ट सभी
-साधनाओं की प्रक्रिया यह है कि इन्द्रियादि के द्वारा विचलित होने वाला मन
-का ध्यान बाह्य विषयों से निवृत्त कर उसे आत्मस्वरूप में स्थिर किया जाय।
-जब यह मन वृत्तिशून्य हो जाता है; तब शुद्ध चैतन्य स्वरूप आत्मा का
-साक्षात् अनुभवगम्य बोध होता है। इसलिए आत्मा को यहाँ वेद्य अर्थात् जानने
-योग्य तत्त्व कहा गया है। सम्पूर्ण विश्व आपके द्वारा व्याप्त है जैसे समस्त
-मिष्ठानों में मधुरता व्याप्त है या तरंगों में जल व्याप्त है; वैसे ही
-विश्व में परमात्मा व्याप्त है। अभी कहा गया था कि अधिष्ठान के अतिरिक्त
-अध्यस्त वस्तु का कोई अस्तित्व नहीं होता। आत्मा ही वह अधिष्ठान है; जिस पर
-यह नानाविश्व सृष्टि की प्रतीति हो रही है। इसलिए यहाँ उचित ही कहा गया है
-कि आपके द्वारा यह विश्व व्याप्त है। यह केवल उपनिषद् प्रतिपादित उस सत्य
-की ही पुनरुक्ति है कि अनन्त ब्रह्म सबको व्याप्त करता है; परन्तु उसे कोई
-व्याप्त नहीं कर सकता है।
+॥11.38॥ आदिदेव आत्मा ही आदिकर्ता है। चैतन्यस्वरूप आत्मा से ही सृष्टिकर्ता ब्रह्माजी की उत्पत्ति हुई है। समष्टि मन और बुद्धि से अविच्छिन्न (मर्यादित; सीमित) आत्मा ही ब्रह्माजी कहलाता है। विश्व के परम आश्रय सम्पूर्ण विश्व परमात्मा में निवास करता है; इसलिए उसे यहाँ विश्व का परम आश्रय कहा गया है। जैसा कि पहले भी कहा जा चुका है; विश्व शब्द से केवल स्थूल जगत् ही नहीं समझना चाहिए; वरन् पूर्व श्लोक में वर्णित सत् और असत् (व्यक्त और अव्यक्त) का सम्मिलित रूप ही विश्व कहलाता है। विश्व शब्द को इस प्रकार समझ लेने पर वेदान्त के विद्यार्थियों को इस जीवन का सम्पूर्ण अर्थ समझने में कोई कठिनाई नहीं होगी। हम शरीर; मन और बुद्धि की जड़ उपाधियों के द्वारा जगत् का अनुभव करते हैं। ये स्वत जड़ होने के कारण उनमें अपना चैतन्य नहीं है। आत्म चैतन्य के सम्बन्ध से ही वे चेतनवत् व्यवहार करने में सक्षम होती हैं। वस्तुत; इन जड़ पदार्थों अथवा उपाधियों की उत्पत्ति आत्मा से नहीं हो सकती; क्योंकि आत्मा अविकारी है। हम यह भी नहीं कह सकते कि जड़ जगत् की उत्पत्ति किसी अन्य स्वतन्त्र कारण से हुई है; क्योंकि आत्मा ही सर्वव्यापी; एकमेव अद्वितीय सत्य है। इसलिए; वेदान्त में कहा गया है कि यह विश्व परम सत्य ब्रह्म पर अध्यस्त (अध्यारोपित) है; जैसे भ्रान्तिकाल में प्रेत स्तम्भ में अध्यस्त होता है। इस प्रकार की भ्रान्ति में; वह स्तम्भ ही प्रेत और उसकी गति का तथा उससे उत्पन्न हुई प्रतिक्रियायों का विधान कहलायेगा। वस्तुत; स्तम्भ के अतिरिक्त भूत का कोई अस्तित्व या सत्यत्व नहीं है। इसी प्रकार यहाँ अर्जुन परमात्मा का निर्देश अत्यन्त सुन्दर प्रकार से विश्व के विधान कहकर करता है। आप ज्ञाता और ज्ञेय हैं चैतन्य ही वह तत्त्व है; जो हमारे अनुभवों को सत्यत्व प्रदान करता है। चैतन्य से प्रकाशित हुए बिना इस जड़ जगत् का ज्ञान सम्भव नहीं होता; इसलिए यहाँ चैतन्यस्वरूप भगवान् श्रीकृष्ण को ज्ञाता कहा गया है। आत्म साक्षात्कार हेतु उपदिष्ट सभी साधनाओं की प्रक्रिया यह है कि इन्द्रियादि के द्वारा विचलित होने वाला मन का ध्यान बाह्य विषयों से निवृत्त कर उसे आत्मस्वरूप में स्थिर किया जाय। जब यह मन वृत्तिशून्य हो जाता है; तब शुद्ध चैतन्य स्वरूप आत्मा का साक्षात् अनुभवगम्य बोध होता है। इसलिए आत्मा को यहाँ वेद्य अर्थात् जानने योग्य तत्त्व कहा गया है। सम्पूर्ण विश्व आपके द्वारा व्याप्त है जैसे समस्त मिष्ठानों में मधुरता व्याप्त है या तरंगों में जल व्याप्त है; वैसे ही विश्व में परमात्मा व्याप्त है। अभी कहा गया था कि अधिष्ठान के अतिरिक्त अध्यस्त वस्तु का कोई अस्तित्व नहीं होता। आत्मा ही वह अधिष्ठान है; जिस पर यह नानाविश्व सृष्टि की प्रतीति हो रही है। इसलिए यहाँ उचित ही कहा गया है कि आपके द्वारा यह विश्व व्याप्त है। यह केवल उपनिषद् प्रतिपादित उस सत्य की ही पुनरुक्ति है कि अनन्त ब्रह्म सबको व्याप्त करता है; परन्तु उसे कोई व्याप्त नहीं कर सकता है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.38।। आप आदिदेव और पुराण (सनातन) पुरुष हैं। आप इस जगत् के परम आश्रय,
-ज्ञाता, ज्ञेय, (जानने योग्य) और परम धाम हैं। हे अनन्तरूप आपसे ही यह
-विश्व व्याप्त है।।
+॥11.38॥ आप आदिदेव और पुराण (सनातन) पुरुष हैं। आप इस जगत् के परम आश्रय, ज्ञाता, ज्ञेय, (जानने योग्य) और परम धाम हैं। हे अनन्तरूप आपसे ही यह विश्व व्याप्त है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+आप आदिदेव और सनातन पुरुष हैं, आप इस जगत्के परम आश्रय और जाननेवाले[६] तथा जाननेयोग्य[७_३८] और परम धाम[१_३८] हैं। हे अनन्तरूप[२]! आपसे यह सब जगत् व्याप्त अर्थात् परिपूर्ण है[३_३८]॥३८॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.38॥ आप ही आदि-देव (पुरातन देव) हैं, सनातन पुरुष हैं, आप ही इस संसार के परम आश्रय (निधान) हैं । आप ही ज्ञाता हैं और ज्ञेय (जिन्हें जानना चाहिये) हैं । आप ही परम धाम हैं और आप से ही यह संपूर्ण संसार व्याप्त है, हे अनन्त रुप ।
 </details>
 </details>
 

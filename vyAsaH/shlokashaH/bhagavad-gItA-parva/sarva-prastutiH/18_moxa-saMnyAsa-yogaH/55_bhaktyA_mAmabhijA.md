@@ -16,7 +16,7 @@ title = "55 भक्त्या मामभिजानाति"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/55_bhaktyA_mAmabhijA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 भक्त्या मामभिजानाति यावान्यश्चास्मि तत्त्वतः।  
 ततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम्॥18.55॥
@@ -39,6 +39,7 @@ title = "55 भक्त्या मामभिजानाति"
 ॥18.55॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **तत्-फलम् आहे**ति -- अव्यवहितं व्यवहितं चेति शेषः।
@@ -49,6 +50,7 @@ title = "55 भक्त्या मामभिजानाति"
 तं **माम्** एवं-रूपया **भक्त्या तत्त्वतो** ऽ**भिजानाति।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Through such devotion, he knows 'who I am,' i.e., knows My own essence and My nature, and 'what I am,' i.e., in My attributes and glory.
@@ -70,6 +72,7 @@ Through such devotion, he knows 'who I am,' i.e., knows My own essence and My na
 **मां तत्त्वतो ज्ञात्वा तदनन्तरं** तत्त्व-ज्ञानानन्तरं **ततो** भक्तितो **मां विशते** प्रविशति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Knowing Me truly, he rises to a higher level than this Bhakti, and aciring knowledge of the truth, enters into Me through devotion.
@@ -88,6 +91,7 @@ Knowing Me truly, he rises to a higher level than this Bhakti, and aciring knowl
 तत्त्वतः स्वरूप-स्वभाव-गुण-विभूति-दर्शनोत्तर-काल-भाविन्या ऽनवधिकातिशय-भक्त्या मां प्राप्नोतीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The meaning is that he attains Me by means of infinite and unsurpassed Bhakti which develops subseent in time to the vision of the nature, attributes and glory of the Lord in reality.
@@ -107,9 +111,10 @@ The meaning is that he attains Me by means of infinite and unsurpassed Bhakti wh
 इति तस्या एव तत्त्वतः प्रवेश-हेतुताभिधानात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Here the term 'Tatah' (through) denotes that devotion is the cause of attainment; for it has been stated to be the cause of entrance n the text, 'But by singel-minded devotion it is possible ৷৷.' (11.54).
+Here the term 'Tatah' (through) denotes that devotion is the cause of attainment; for it has been stated to be the cause of entrance n the text, 'But by singel-minded devotion it is possible …' (11.54).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -127,6 +132,7 @@ Here the term 'Tatah' (through) denotes that devotion is the cause of attainment
 इदानीं काम्यानाम् अपि कर्मणाम् उक्तेनैव प्रकारेणानुष्ठीयमानानां स एव विपाक इत्याह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In this way, the crowning development has been told starting from the disinterested performance of periodical and occasional rites suitable for the various stations and stages of life, which are to be performed to propitiate the Supreme Person. Sri Krsna now explains that even for actions meant for attaining desired objects (Kamya-karmas) the crowning stage is the same as for these described above, provided they too are done not for fulfilling one's desires but as offerings to propitiate the Supreme Person.
@@ -136,7 +142,22 @@ In this way, the crowning development has been told starting from the disinteres
 
 <details><summary>Govindacharya</summary>
 
-'By Love, doth he full know, Who and What I am in truth; by it, after knowing Me in truth doth he enter into Me.'footnote{Cp: Bh: Gī: VIII-22; XI-54.}
+'By Love, doth he full know, Who and What I am in truth; by it, after knowing Me in truth doth he enter into Me.'[^gov_v_18_55_1]
+
+[^gov_v_18_55_1]: Cp: Bh: Gī: VIII-22; XI-54.
+
+Who I am = Who I am in essence, and by essential attributes what I am = What I am by manifested attributes and manifested glories of the Universe. By Bhakti or Love, (i.e., the emotional part of man's nature—which constitutes the subjectivity of the heart—employed in seeking out God), of this kind, one finds Me out in My true-Self. This knowledge or finding Me out means the obtaining of the vision of Myself as I am in essence, in essential attributes, properties and glories (such as that which Arjuna saw, described in the Eleventh Lecture). After this Vision, is the 'entering' into Me, i.e., joining Me, borne aloft by the same intense Love.
+
+Tataḥ='By it' means here thereby (not there)=by Bhakti, this constituting verily the Means by which the said 'entry' into Me, is in reality effected; this is testified to by what has been declared in the Stanza:
+
+'But by Love, undivided, I am possible' (Gī: XI-54).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Through Supreme Devotion only (Para-Bhakthi), a person will know Me (Bhagavaan Sri-Krishna) completely, who I am (Svaruupa of Bhagavaan Sri-Krishna) and what I am (the Svabhaava of Bhagavaan Sri-Krishna), and knowing Me (Bhagavaan Sri-Krishna) in reality, such a person alone will enter into Me (Sri-VaikunTam, the Parama-Padham).
+
+(Only such devotees who really know the Supreme Lord Sriman-Narayana, will attain Sri-VaikunTam, to enjoy Brahma-anubhavam with Bhagavaan, in any bhaava the devotee chooses – Vaatsalya, Sakhya, Dhaasya, MaaDhurya Bhaava-s. Reference to this are in Bhagavad-Gita itself, in 4-9: “जन्म कर्म च मे दिव्यम् एवं यो वेत्ति तत्त्वतः । त्यक्त्वा देहं पुनर्-जन्म - नैति माम् एति सो ऽर्जुन ॥”. 11-54 says: “भक्त्या त्व् अनन्यया शक्य – अहम् एवं-विधो ऽर्जुन ।”. Here, Svabhaava of the Lord refers to the Svaruupa-Niruupaka-Dharma-s - Sathyathvam, Jnaanathvam, Ananthathvam, Aanandhathvam, Amalathvam and ….,. Once the nature of Bhagvaan Sri-Krishna is established with the above qualities, then His other qualities refer to the Niruupitha-Svaruupa-ViSeshaNa-s - Jnaana, Bala, AiSvarya, Viirya, Sakthi, Theja and on and on …, . Para-Bhakthi is the direct means to attain Bhagvaan Sri-Krishna and Para-Jnaanam and Parama-Bhakthi are different stages of that Para-Bhakthi).
 </details>
 </details>
 
@@ -148,404 +169,472 @@ In this way, the crowning development has been told starting from the disinteres
 <details><summary>शङ्करः</summary>
 
 ॥18.55॥ -- **भक्त्या माम् अभिजानाति यावान्** अहम् उपाधि-कृत-विस्तर-भेदः; **यश् च** अहम् अस्मि विध्वस्त-सर्वोपाधि-भेदः  
-उत्तमः पुरुषः आकाश-कल्पः; तं माम् अद्वैतं चैतन्य-मात्रैक-रसम् अजरम् अभयम् अनिधनं **तत्त्वतः** अभिजानाति।  
-**ततः माम्** एवं **तत्त्वतः ज्ञात्वा विशते  
-तद् अनन्तरं** माम् एव ज्ञानानन्तरम्।  
-नात्र ज्ञान-प्रवेश-क्रिये भिन्ने विवक्षिते ज्ञात्वा विशते तद् अनन्तरम् इति।  
-किं तर्हि फलान्तराभावात् ज्ञान-मात्रम् एव; क्षेत्र-ज्ञं चापि मां विद्धि (गीता 13।2) इति उक्तत्वात्॥  
-  
-ननु विरुद्धम् इदम् उक्तम् ज्ञानस्य या परा निष्ठा तया माम् अभिजानाति (गीता 18।50) इति।  
-कथं विरुद्धम् इति चेत्; उच्यते -- यदैव यस्मिन् विषये ज्ञानम् उत्पद्यते  
-ज्ञातुः; तदैव तं विषयम् अभिजानाति ज्ञाता  
-इति न ज्ञान-निष्ठां ज्ञानावृत्ति-लक्षणाम् अपेक्षते  
-इति अतश् च ज्ञानेन न अभिजानाति; ज्ञानावृत्त्या तु ज्ञान-निष्ठया अभिजानातीति।  
-नैष दोषः ज्ञानस्य स्वात्मोत्पत्ति-परिपाक-हेतु-युक्तस्य प्रतिपक्ष-विहीनस्य  
-यत् आत्मानुभव-निश्चयावसानत्वं तस्य निष्ठा-शब्दाभिलापात्।  
-शास्त्राचार्योपदेशेन ज्ञानोत्पत्तिहेतुं सहकारि-कारणं बुद्धि-विशुद्धत्वादि अमानित्वादि-गुणं च अपेक्ष्य  
-जनितस्य क्षेत्रज्ञ-परमात्मैकत्व-ज्ञानस्य  
-कर्तृत्वादि-कारक-भेद-बुद्धि-निबन्धन-सर्व–कर्म-संन्यास-सहितस्य स्वात्मानुभव–निश्चय-रूपेण यत् अवस्थानम्; सा परा ज्ञान-निष्ठा इति उच्यते।  
-सा इयं ज्ञान-निष्ठा आर्तादि-भक्ति-त्रयापेक्षया  
-परा चतुर्थी भक्तिर् इति उक्ता।  
-तया परया भक्त्या भगवन्तं तत्त्वतः अभिजानाति;  
-यद् अनन्तरम् एव ईश्वर-क्षेत्रज्ञ-भेद-बुद्धिः अशेषतः निवर्तते।  
-अतः ज्ञान-निष्ठा-लक्षणतया भक्त्या माम् अभिजानातीति वचनं न विरुध्यते।  
-अत्र च सर्वं निवृत्ति-विधायि शास्त्रं वेदान्तेतिहास-पुराण-स्मृति-लक्षणं न्याय-प्रसिद्धम् अर्थवत् भवति -- विदित्वा৷৷৷৷  
-व्युत्थायाथ भिक्षाचर्यं चरन्ति (बृह0 उ₀ 3।5।1) तस्मान्न्यासमेषां तपसामतिरिक्तम् आहुः (ना0 उ₀ 2।79) न्यास एवात्यरेचयत् (ना0 उ₀ 2।78) इति।  
-संन्यासः कर्मणां न्यासः वेदानिमं च लोकममुं च परित्यज्य (आप0 ध0 1।23।13) त्यज धर्ममधर्मं च ( महा0 शा0 329।40) इत्यादि।  
-इह च प्रदर्शितानि वाक्यानि।  
-न च तेषां वाक्यानाम् आनर्थक्यं युक्तम् न च अर्थ-वादत्वम् स्व-प्रकरण-स्थत्वात्; प्रत्यग्-आत्माविक्रिय-स्वरूप-निष्ठत्वाच् च मोक्षस्य।  
-न हि पूर्व-समुद्रं जिगिमिषोः प्रातिलोम्येन प्रत्यक्-समुद्र-जिगमिषुणा समान-मार्गत्वं संभवति।  
-प्रत्यग्-आत्म-विषय-प्रत्यय-संतान-करणाभिनिवेशश् च ज्ञान-निष्ठा  
-सा च प्रत्यक्-समुद्र-गमनवत् कर्मणा सह-भावित्वेन विरुध्यते।  
-पर्वत-सर्षपयोर् इव अन्तरवान् विरोधः प्रमाण-विदां निश्चितः।  
-तस्मात् सर्व-कर्म-संन्यासेनैव ज्ञान-निष्ठा कार्या इति सिद्धम्॥  
-स्व-कर्मणा भगवतः अभ्यर्चन-भक्ति-योगस्य सिद्धि-प्राप्तिः फलं ज्ञान-निष्ठायोग्यता;  
-यन्-निमित्ता ज्ञान-निष्ठा मोक्ष-फलावसाना  
-सः भगवद्-भक्ति-योगः अधुना स्तूयते शास्त्रार्थोपसंहार-प्रकरणे शास्त्रार्थनिश्चयदार्ढ्याय --,
-</details>
+उत्तमः पुरुषः आकाश-कल्पः; तं माम् अद्वैतं चैतन्य-मात्रैक-रसम् अजरम् अभयम् अनिधनं **तत्त्वतः** अभिजानाति।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.55॥ -- **भक्त्या माम् अभिजानाति यावान्** अहम् उपाधिकृतविस्तरभेदः; **यश्च** अहम् अस्मि विध्वस्तसर्वोपाधिभेदः उत्तमः पुरुषः आकाशकल्पः; तं माम् अद्वैतं चैतन्यमात्रैकरसम् अजरम् अभयम् अनिधनं **तत्त्वतः** अभिजानाति। **ततः माम्** एवं **तत्त्वतः ज्ञात्वा विशते तदनन्तरं** मामेव ज्ञानानन्तरम्। नात्र ज्ञानप्रवेशक्रिये भिन्ने विवक्षिते ज्ञात्वा विशते तदनन्तरम् इति। किं तर्हि फलान्तराभावात् ज्ञानमात्रमेव; क्षेत्रज्ञं चापि मां विद्धि (गीता 13।2) इति उक्तत्वात्॥  
-  
-ननु विरुद्धम् इदम् उक्तम् ज्ञानस्य या परा निष्ठा तया माम् अभिजानाति (गीता 18।50) इति। कथं विरुद्धम् इति चेत्; उच्यते -- यदैव यस्मिन् विषये ज्ञानम् उत्पद्यते ज्ञातुः; तदैव तं विषयम् अभिजानाति ज्ञाता इति न ज्ञाननिष्ठां ज्ञानावृत्तिलक्षणाम् अपेक्षते इति अतश्च ज्ञानेन न अभिजानाति; ज्ञानावृत्त्या तु ज्ञाननिष्ठया अभिजानातीति। नैष दोषः ज्ञानस्य स्वात्मोत्पत्तिपरिपाकहेतुयुक्तस्य प्रतिपक्षविहीनस्य यत् आत्मानुभवनिश्चयावसानत्वं तस्य निष्ठाशब्दाभिलापात्। शास्त्राचार्योपदेशेन ज्ञानोत्पत्तिहेतुं सहकारिकारणं बुद्धिविशुद्धत्वादि अमानित्वादिगुणं च अपेक्ष्य जनितस्य क्षेत्रज्ञपरमात्मैकत्वज्ञानस्य कर्तृत्वादिकारकभेदबुद्धिनिबन्धनसर्वकर्मसंन्याससहितस्य स्वात्मानुभवनिश्चयरूपेण यत् अवस्थानम्; सा परा ज्ञाननिष्ठा इति उच्यते। सा इयं ज्ञाननिष्ठा आर्तादिभक्तित्रयापेक्षया परा चतुर्थी भक्तिरिति उक्ता। तया परया भक्त्या भगवन्तं तत्त्वतः अभिजानाति; यदनन्तरमेव ईश्वरक्षेत्रज्ञभेदबुद्धिः अशेषतः निवर्तते। अतः ज्ञाननिष्ठालक्षणतया भक्त्या माम् अभिजानातीति वचनं न विरुध्यते। अत्र च सर्वं निवृत्तिविधायि शास्त्रं वेदान्तेतिहासपुराणस्मृतिलक्षणं न्यायप्रसिद्धम् अर्थवत् भवति -- विदित्वा৷৷৷৷ व्युत्थायाथ भिक्षाचर्यं चरन्ति (बृह0 उ₀ 3।5।1) तस्मान्न्यासमेषां तपसामतिरिक्तमाहुः (ना0 उ₀ 2।79) न्यास एवात्यरेचयत् (ना0 उ₀ 2।78) इति। संन्यासः कर्मणां न्यासः वेदानिमं च लोकममुं च परित्यज्य (आप0 ध0 1।23।13) त्यज धर्ममधर्मं च ( महा0 शा0 329।40) इत्यादि। इह च प्रदर्शितानि वाक्यानि। न च तेषां वाक्यानाम् आनर्थक्यं युक्तम् न च अर्थवादत्वम् स्वप्रकरणस्थत्वात्; प्रत्यगात्माविक्रियस्वरूपनिष्ठत्वाच्च मोक्षस्य। न हि पूर्वसमुद्रं जिगिमिषोः प्रातिलोम्येन प्रत्यक्समुद्रजिगमिषुणा समानमार्गत्वं संभवति। प्रत्यगात्मविषयप्रत्ययसंतानकरणाभिनिवेशश्च ज्ञाननिष्ठा सा च प्रत्यक्समुद्रगमनवत् कर्मणा सहभावित्वेन विरुध्यते। पर्वतसर्षपयोरिव अन्तरवान् विरोधः प्रमाणविदां निश्चितः। तस्मात् सर्वकर्मसंन्यासेनैव ज्ञाननिष्ठा कार्या इति सिद्धम्॥ स्वकर्मणा भगवतः अभ्यर्चनभक्तियोगस्य सिद्धिप्राप्तिः फलं ज्ञाननिष्ठायोग्यता; यन्निमित्ता ज्ञाननिष्ठा मोक्षफलावसाना सः भगवद्भक्तियोगः अधुना स्तूयते शास्त्रार्थोपसंहारप्रकरणे शास्त्रार्थनिश्चयदार्ढ्याय --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.55 Bhaktya, through devotion, through that devotion described as
-Knowledge; abhijanati, he knows; mam, Me; tattvatah, in reality; as to
-yavan, what I am, with the extensive differences created by limiting
-adjuncts; and yah asmi, who I am when all distinctions create by the
-limiting adjuncts are destroyed-Me who am the supreme Person comparable
-to space \[In points of all-pervasiveness and non-attachment.\] and
-one-without-a-second, absolute, homogeneous Consciousness, birthless,
-ageless, immortal, fearless and deathless. Tatah, then; jnatva, having
-known; mam, Me, thus; tattvatah, in truth; visate, he enters into Me,
-Myself; tadanantaram, immediately after that (Knowledge). Here, by
-saing, 'having known, he enters without delay', it is not meant that the
-acts of 'knowing' and 'entering immediately after' are different. What
-then; What is meant is the absolute Knowledge itself that has to no
-other result, \[In place of phalantarabhava-jnana-matram eva, Ast. reads
-'phalantarbhavat jnanamatram eva, absolute Knowledge itself, since there
-is no other result'.-Tr.\] for it has been said, 'And৷৷.understand Me to
-be the "Knower of the field", (13.2). Opponent: Has it not been
-contradictory to say, he knows Me through that which is the supreme
-steadliness (nistha) in Knowledge; Vedantin: If it be asked, How it is
-contradictory; Opponent: The answer is: Whenever any Knowledge of
-something arises in a knower, at that very moment the knower knows that
-object. Hence, he does not depend on steadfastness in Knowledge which
-consists in the repetition of the act of knowing. And therefore, it is
-contradictory to say one knows not through knowledge, but through
-steadfastness in knowledge which is a repetition of the act of knowing.
-Vedantin: There is no such fault, since the culmination of
-Knowledge-which (Knowledge) is associated with the causes of its
-unfoldment and maturity, and which has nothing to contradict it- in the
-conviction that one's own Self has been realized is what is referred to
-by the word nistha (consummation): When knowledge-which concerns the
-identity of the 'Knower of the field' and the supreme Self, and which
-remains associated with the renunciation of all actions that arise from
-the perception of the distinction among their accessories such as agent
-etc., and which unfolds from the instruction of the scriptures and
-teachers, depending on purity of the intellect etc. and humility etc.
-which are the auxiliary cuases of the origin and maturity of
-Knowledge-continues in the form of the conviction that one's own Self
-has been realized, then that continuance is called the supreme
-steadfastness (nistha) in Knowledge. This steadfastness in Knowledge
-that is such has been spoken of as the highest, the fourth kind of
-devotion in relation to the three other devotions viz of the afflicted,
-etc. (cf. 7.16). Through that highest devotion one realizes the Lord in
-truth. Immediately after that the idea of difference between the Lord
-and the Knower of the field vanishes totally. There-fore the statement,
-'one knows Me through devotion in the form of steadfastness in
-Knowledge', is not contradictory. And, in this sense, all the
-scriptures-consisting of Vedanta (Upanisads etc.), History, Mythology
-and Smrtis-, as for instance, 'Knowing (this very Self the Brahmanas)
-renounce৷৷.and lead a mendicant's life' (Br. 3.5.1), 'Therefore they
-speak of monasticism as excellent among these austerities' (Ma. Na.
-24.1), 'Monasticism verily became supreme' (ibid. 21.2), which enjoin
-renunciation become meaningful. Thus, monasticism means renunciation of
-rites and duties. There are also the texts, 'Having renounced the Vedas
-as well as this world and the next' (Ap. Dh. Su. 2.9.13), and 'Give up
-religion and irreligion' (Mbh. Sa. 329.40; 331.44), etc. And here (in
-the Gita) also various relevant) passages have been pointed out. In is
-not porper that those texts should be meaningless. Nor are they merely
-eulogistic, since they occur in their own contexts. Besides, Liberation
-consists in being established in the changeless real nature of the
-indwelling Self. Indeed, it is not possible that one who wants to go to
-the eastern sea and the other who wants to go in the opposite direction
-to the western sea can have the same course! And steadfastness in
-Knowledg consists in being totally absorbed in maintaining a current of
-thought with regard to the indwelling Self. And that is opposed to
-coexistence with duties, like going to the western sea. It has been the
-conclusion of those versed in the valid means of knowledge that the
-difference between them is as wide as that between a mountain and a
-mustard seed! Therefore it is established that one should have recourse
-to steadfastness in Knowledge only, by relinishing all rites and duties.
-The fruit of the attainment of success from the Yoga of Devotion
-consisting in worshiping the Lord with one's own actions is the ability
-to remain steadfast in Knowledge, from which, follows stead-fastness in
-Knowledge, culminating in the result, Liberation. That Yoga of Devotion
-to the Lord is now being praised in this concluding section dealing with
-the purport of the Scripture, with a veiw to generating a firm
-conviction with regard to it (the purport of the Scripture):
+18.55 Bhaktya, through devotion, through that devotion described as Knowledge; abhijanati, he knows; mam, Me; tattvatah, in reality; as to yavan, what I am, with the extensive differences created by limiting adjuncts; and yah asmi, who I am when all distinctions create by the limiting adjuncts are destroyed-Me who am the supreme Person comparable to space \[In points of all-pervasiveness and non-attachment.\] and one-without-a-second, absolute, homogeneous Consciousness, birthless, ageless, immortal, fearless and deathless.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.55॥ उसके बाद उस ज्ञानलक्षणा --, भक्तिसे मैं जितना हूँ और जो हूँ;
-उसको तत्त्वसे जान लेता है। अभिप्राय यह है कि मैं जितना हूँ; यानी
-उपाधिकृत विस्तारभेदसे जितना हूँ और जो हूँ; यानी वास्तवमें समस्त
-उपाधिभेदसे रहित; उत्तमपुरुष और आकाशकी तरह ( व्याप्त ) जो मैं हूँ; उस
-अद्वैत; अजर; अमर; अभय और निधनरहित मुझको तत्त्वसे जान,लेता है। फिर मुझे
-इस तरह तत्त्वसे जानकर तत्काल मुझमें ही प्रवेश कर जाता है। यहाँ ज्ञात्वा
-विशते तदनन्तरम् इस कथनसे ज्ञान और उसके अनन्तर प्रवेशक्रिया; यह दोनों
-भिन्नभिन्न विवक्षित नहीं हैं। तो क्या है फलान्तरके अभावका ज्ञानमात्र ही
-विवक्षित है क्योंकि क्षेत्रज्ञ भी तू मुझे ही समझ ऐसे कहा गया है। पू₀ --
-यह कहना विरुद्ध है कि ज्ञानकी जो परा निष्ठा है उससे मुझे जानता है। यदि
-कहो कि विरुद्ध कैसे है तो बतलाते हैं; जब ज्ञाताको जिस विषयका ज्ञान होता
-है; वह उसी समय उस विषयको जान लेता है; ज्ञानकी बारम्बार आवृत्ति करनारूप
-ज्ञाननिष्ठाकी अपेक्षा नहीं करता। इसलिये वह ( ज्ञेय पदार्थको ) ज्ञानसे
-नहीं जानता; ज्ञानावृत्तिरूप ज्ञाननिष्ठासे जानता है यह कहना विरुद्ध है।
-उ₀ -- यह दोष नहीं है क्योंकि अपनी उत्पत्ति और परिपाकके हेतुओंसे युक्त
-एवं विरोधरहित ज्ञानका जो अपने स्वरूपानुभवमें निश्चयरूपसे पर्यवसान --
-स्थित हो जाना है; उसीको निष्ठा शब्दसे कहा गया है। अभिप्राय यह है कि
-ज्ञानकी उत्पत्ति और परिपाकके हेतु; जो विशुद्धबुद्धि आदि और अमानित्वादि
-सहकारी कारण हैं; उनकी सहायतासे; शास्त्र और आचार्यके उपदेशसे उत्पन्न हुआ;
-जो मैं कर्ता हूँ; मेरा यह कर्म है इत्यादि कारकभेदबुद्धिजनित समस्त
-कर्मोंके संन्याससहित क्षेत्रज्ञ और ईश्वरकी एकताका ज्ञान है; उसका जो अपने
-स्वरूपके अनुभवमें निश्चयरूपसे स्थित रहना है; उसे परा ज्ञाननिष्ठा कहते
-हैं। वही यह ज्ञाननिष्ठा आर्त आदि तीन भक्तियोंकी अपेक्षासे चतुर्थ परा
-भक्ति कही गयी है। उस,( ज्ञाननिष्ठारूप ) परा भक्तिसे भगवान्को तत्त्वसे
-जानता है जिससे उसी समय ईश्वर और क्षेत्रज्ञविषयक भेदबुद्धि पूर्णरूपसे
-निवृत्त हो जाती है। इसलिये ज्ञाननिष्ठारूप भक्तिसे मुझे जानता है यह कहना
-विरुद्ध नहीं होता। ऐसा मान लेनेसे वेदान्त; इतिहास; पुराण और स्मृतिरूप
-समस्त निवृत्तिविधायक शास्त्र; सार्थक हो जाते हैं अर्थात् उन सबका
-अभिप्राय सिद्ध हो जाता है। आत्माको जानकर ( तीनों तरहकी एषणाओंसे ) विरक्त
-होकर फिर भिक्षाचरण करते हैं; पुरुषार्थका अन्तरंग साधन होनेके कारण
-संन्यास ही इन सब तपोंमें अधिक कहा गया है; अकेला संन्यास ही उन सबको
-उल्लंघन कर जाता है; कर्मोंके त्यागका नाम संन्यास है; वेदोंको तथा इस लोक
-और परलोकको परित्याग करके; धर्मअधर्मको छोड़ इत्यादि शास्त्रवाक्य हैं। तथा
-यहाँ भी ( संन्यासपरक ) बहुतसे वचन दिखाये गये हैं। उन सब वचनोंको व्यर्थ
-मानना उचित नहीं और अर्थवादरूप मानना भी ठीक नहीं क्योंकि वे अपने
-प्रकरणमें स्थित हैं। इसके सिवा अन्तरात्माके अविक्रियस्वरूपमें
-निश्चयरूपसे स्थित हो जाना ही मोक्ष है। इसलिये भी,( पूर्वोक्त बात ही
-सिद्ध होती है ) क्योंकि पूर्वसमुद्रपर जानेकी इच्छावालेका उसके प्रतिकूल
-पश्चिमसमुद्रपर जानेकी इच्छावालेके साथ समान मार्ग नहीं हो सकता।
-अन्तरात्मविषयक प्रतीतिका निरन्तरता रखनेके आग्रहका नाम ज्ञाननिष्ठा है।
-उसका कर्मोंके साथ रहना,( पूर्वकी ओर जानेकी इच्छावालेके लिये )
-पश्चिमसमुद्रकी ओर जानेकी मार्गकी भाँति विरुद्ध है। प्रमाणवेत्ताओने उनका
-पर्वत और राईके समान भेद निश्चित किया है। सुतरां यह सिद्ध हुआ कि
-सर्वकर्मसंन्यासपूर्वक ही ज्ञाननिष्ठा करनी चाहिये।
+॥18.55॥ उसके बाद उस ज्ञानलक्षणा --, भक्तिसे मैं जितना हूँ और जो हूँ; उसको तत्त्वसे जान लेता है। अभिप्राय यह है कि मैं जितना हूँ; यानी उपाधिकृत विस्तारभेदसे जितना हूँ और जो हूँ; यानी वास्तवमें समस्त उपाधिभेदसे रहित; उत्तमपुरुष और आकाशकी तरह ( व्याप्त ) जो मैं हूँ; उस अद्वैत; अजर; अमर; अभय और निधनरहित मुझको तत्त्वसे जान,लेता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.55॥ ननु समाधिसाध्येन परमभक्त्यात्मकेन ज्ञानेन किमपूर्वमवाप्यते
-तत्राह -- **तत इति।** भक्त्या समाधिजन्यया मां ब्रह्माभिमुख्येन
-प्रत्यक्तया जानाति व्याप्नोतीत्यर्थः। तदेव ज्ञानं भक्तिपराधीनं विवृणोति
--- **यावानिति।** आकाशकल्पत्वमनवच्छिन्नत्वमसङ्गत्वं च। चैतन्यस्य
-विषयसापेक्षत्वं प्रतिक्षिपति -- **अद्वैतमिति।** ये तु
-द्रव्यबोधात्मत्वमात्मनो मन्यन्ते तान्प्रत्युक्तं -- **चैतन्यमात्रेति।**
-आत्मनि तन्मात्रेऽपि धर्मान्तरमुपेत्य धर्मधर्मित्वं प्रत्याह --
-**एकरसमिति।** सर्वविक्रियाराहित्योक्त्या कौटस्थ्यमात्मनो व्यवस्थापयति --
-**अजमिति।** उक्तविक्रियाभावे तद्धेत्वज्ञानासंबन्धं हेतुमाह --
-**अभयमिति।** तत्त्वज्ञानमनूद्य तत्फलं विदेहकैवल्यं लम्भयति -- **तत
-इति।** तत्त्वज्ञानस्य तस्मादनन्तरप्रवेशक्रियायाश्च भिन्नत्वं प्राप्तं
-प्रत्याह -- **नात्रेति।** भिन्नत्वाभावे का
-गतिर्भेदोक्तेरित्याशङ्क्यौपचारिकत्वमाह -- **किं तर्हीति।** प्रवेश इति
-शेषः। ब्रह्मप्राप्तिरेव फलान्तरमित्याशङ्क्य ब्रह्मात्मनोर्भेदाभावान्न
-ज्ञानातिरिक्ता तत्प्राप्तिरित्याह -- **क्षेत्रज्ञं चेति।** ज्ञाननिष्ठया
-परया भक्त्या मामभिजानातीत्युक्तमाक्षिपति -- **नन्विति।** विरुद्धत्वं
-स्फोरयितुं पृच्छति -- **कथमिति।** विरोधस्फुटीकरणं प्रतिजानीते -- **उच्यत
-इति।** तत्र ज्ञानस्योत्पत्तेरेव विषयाभिव्यक्तिरित्याह -- **यदेति।**
-एवकारनिरस्यं दर्शयति -- **न ज्ञानेति।** इत्यावयोः सिद्धमिति शेषः।
-ज्ञानस्योत्पत्तेरेव विषयाभिव्यक्तत्वेऽपि कथं प्रकृते विरोधधीत्याशङ्क्याह
--- **ततश्चेति।** विरुद्धमिति शेषः। शङ्कितं विरोधं निरस्यति -- **नैष दोष
-इति।** उक्तमेव हेतुं प्रपञ्चयति -- **शास्त्रेति।** यो हि
-शास्त्रानुसार्याचार्योपदेशस्तेन ज्ञानोत्पत्तिःआचार्यवान्पुरुषो वेद इति
-श्रुतेः। तस्याश्च परिपाकः संशयादिप्रतिबन्धध्वंसस्तत्र हेतुभूतमुपदेशस्यैव
-सहकारिकारणं यद्बुद्धिशुद्ध्यादि तदपेक्ष्य तस्मादेवोपदेशाज्जनितं
-यदैक्यज्ञानं तस्य कारकभेदबुद्धिनिबन्धनानि यानि सर्वाणि कर्माणि तेषां
-संन्यासेन सहितस्य फलरूपेण स्वात्मन्येव सर्वप्रकल्पनारहिते यदवस्थानं सा
-ज्ञानस्य परा निष्ठेति व्यवह्रियते प्रामाणिकैरित्यर्थः। यदि यथोक्ता परा
-ज्ञाननिष्ठा कथं तर्हि सा चतुर्थी भक्तिरित्युक्तेति तत्राह --
-**सेयमिति।** यथोक्तया भक्त्या भगवत्तत्त्वज्ञानं सिध्यतीत्याह --
-**तयेति।** तत्त्वज्ञानस्य फलमाह -- **यदनन्तरमिति।** ज्ञाननिष्ठारूपाया
-भगवद्भक्तेस्तत्त्वज्ञानानतिरेकात्तत्फलस्य
-चाज्ञाननिवृत्तेस्तन्मात्रत्वाद्भेदोक्तेश्चौपचारिकत्वात्प्रकृतं
-वाक्यमविरुद्धमित्युपसंहरति -- **अत इति।** औपदेशिकैक्यज्ञानस्य
-सर्वकर्मसंन्याससहितस्य स्वरूपावस्थानात्मकस्य
-परमपुरुषार्थौपयिकत्वमित्यस्मिन्नर्थे मानमाह -- **अत्र चेति।** तदेव
-शास्त्रमुदाहरति -- **विदित्वेत्यादिना।** दर्शितानि वाक्यानि सर्वकर्माणि
-मनसेत्यादीनि। नन्वेषां वाक्यानामविवक्षितार्थत्वान्नास्ति स्वार्थे
-प्रामाण्यमित्याशङ्क्याध्ययनविध्युपात्तत्वाद्वेदवाक्यानां
-तदनुरोधित्वाच्चेतरेषां नैवमित्याह -- **नचेति।** तथापि
-सोऽरोदीदित्यादिवन्न स्वार्थे मानतेत्याशङ्क्याह -- **नचार्थवादत्वमिति।**
-इतश्च मुमुक्षोरपेक्षितमोक्षौपयिकज्ञाननिष्ठस्य संन्यासेऽधिकारो न
-कर्मनिष्ठायामित्याह -- **प्रत्यगिति।** ज्ञाननिष्ठस्य
-कर्मनिष्ठाविरुद्धेत्यत्र दृष्टान्तमाह -- **नहीति।**
-ज्ञाननिष्ठास्वरूपानुवादपूर्वकं कर्मनिष्ठया तस्याः सहभावित्वं विरुद्धमिति
-दार्ष्टान्तिकमाह -- **प्रत्यगात्मेति।** कथं
-ज्ञानकर्मणोर्विरोधधीरित्याशङ्क्य कर्मणां ज्ञाननिवर्त्यत्वस्य
-श्रुतिस्मृतिसिद्धत्वादित्याह -- **पर्वतेति।**
-अन्तरवानुभयोरेकधर्मिनिष्ठत्वेन साङ्कर्याभावसंपादकभेदवानित्यर्थः।
-ज्ञानकर्मणोरसमुच्चये फलितमुपसंहरति -- **तस्मादिति।**
+॥18.55॥ ननु समाधिसाध्येन परमभक्त्यात्मकेन ज्ञानेन किमपूर्वमवाप्यते तत्राह -- **तत इति।** भक्त्या समाधिजन्यया मां ब्रह्माभिमुख्येन प्रत्यक्तया जानाति व्याप्नोतीत्यर्थः। तदेव ज्ञानं भक्तिपराधीनं विवृणोति -- **यावानिति।** आकाशकल्पत्वमनवच्छिन्नत्वमसङ्गत्वं च। चैतन्यस्य विषयसापेक्षत्वं प्रतिक्षिपति -- **अद्वैतमिति।** ये तु द्रव्यबोधात्मत्वमात्मनो मन्यन्ते तान्प्रत्युक्तं -- **चैतन्यमात्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उबादिगळिऩाल् नाऩ् पलविद पेदङ्गळ् उडैयवऩ् पोल् इरुप्पदागवुम्, नाऩ् उबादि पेदङ्गळऱ्ऱ मेलाऩ पुरुषऩायुम् आगासत्तिऱ्कु ऒप्पाग ऎङ्गुम् निऱैन्दवऩायुम् इरुक्कुम् ऎऩ्ऩै त्वैदमऱ्ऱवऩ्, सैदऩ्य एगरस रूबऩ्, पिऱप्पऱ्ऱवऩ्, मूप्पऱ्ऱवऩ्, मरणमऱ्ऱवऩ्, पयम् अऱ्ऱवऩ्, मुडिवु अऱ्ऱवऩ्, ऎऩ्ऩुडैय तत्तुवत्तै (उण्मैस्वरूबत्तै) पक्तियिऩाल् अऱिगिऱाऩ्।
+
+</details>
+
+</details>
+
+  
+**ततः माम्** एवं **तत्त्वतः ज्ञात्वा विशते  
+तद् अनन्तरं** माम् एव ज्ञानानन्तरम्।   
+नात्र ज्ञान-प्रवेश-क्रिये भिन्ने विवक्षिते ज्ञात्वा विशते तद् अनन्तरम् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tatah, then; jnatva, having known; mam, Me, thus; tattvatah, in truth; visate, he enters into Me, Myself; tadanantaram, immediately after that (Knowledge).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर मुझे इस तरह तत्त्वसे जानकर तत्काल मुझमें ही प्रवेश कर जाता है। यहाँ ज्ञात्वा विशते तदनन्तरम् इस कथनसे ज्ञान और उसके अनन्तर प्रवेशक्रिया; यह दोनों भिन्नभिन्न विवक्षित नहीं हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मनि तन्मात्रेऽपि धर्मान्तरमुपेत्य धर्मधर्मित्वं प्रत्याह -- **एकरसमिति।** सर्वविक्रियाराहित्योक्त्या कौटस्थ्यमात्मनो व्यवस्थापयति -- **अजमिति।** उक्तविक्रियाभावे तद्धेत्वज्ञानासंबन्धं हेतुमाह -- **अभयमिति।** तत्त्वज्ञानमनूद्य तत्फलं विदेहकैवल्यं लम्भयति -- **तत इति।** तत्त्वज्ञानस्य तस्मादनन्तरप्रवेशक्रियायाश्च भिन्नत्वं प्राप्तं प्रत्याह -- **नात्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु ऎऩ्ऩै उळ्ळवाऱु अऱिन्दु अदऩ्बिऩ् ऎऩ्ऩैये अडैगिऩ्ऱाऩ्।
+
+इङ्गु अदै अऱिन्दु, अदऩ् पिऩ् अडैगिऱाऩ् ऎऩ्ऱु कूऱियदु ञाऩम्, अदऩ्बिऩ् अदै अडैवदु ऎऩ्ऱु वॆव्वेऱाग विळक्कप्पडविल्लै। ऎव्वाऱु ऎऩिल् ञाऩमे ताऩ् पलम् अदैक् काट्टिलुम् वेऱु पलऩ् किडैयादु। इदैये क्षेत्रक्ञम् साबि माम् वित्ति ऎऩ्ऱु कूऱप्पट्टदाल्।
+
+</details>
+
+</details>
+
+  
+किं तर्हि फलान्तराभावात् ज्ञान-मात्रम् एव; क्षेत्र-ज्ञं चापि मां विद्धि (गीता 13।2) इति उक्तत्वात्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Here, by saing, 'having known, he enters without delay', it is not meant that the acts of 'knowing' and 'entering immediately after' are different. What then; What is meant is the absolute Knowledge itself that has to no other result, \[In place of phalantarabhava-jnana-matram eva, Ast. reads 'phalantarbhavat jnanamatram eva, absolute Knowledge itself, since there is no other result'.-Tr.\] for it has been said, 'And…understand Me to be the "Knower of the field", (13.2).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तो क्या है फलान्तरके अभावका ज्ञानमात्र ही विवक्षित है क्योंकि क्षेत्रज्ञ भी तू मुझे ही समझ ऐसे कहा गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भिन्नत्वाभावे का गतिर्भेदोक्तेरित्याशङ्क्यौपचारिकत्वमाह -- **किं तर्हीति।** प्रवेश इति शेषः। ब्रह्मप्राप्तिरेव फलान्तरमित्याशङ्क्य ब्रह्मात्मनोर्भेदाभावान्न ज्ञानातिरिक्ता तत्प्राप्तिरित्याह -- **क्षेत्रज्ञं चेति।**
+
+</details>
+
+</details>
+
+  
+  
+ननु विरुद्धम् इदम् उक्तम् ज्ञानस्य या परा निष्ठा तया माम् अभिजानाति (गीता 18।50) इति।   
+कथं विरुद्धम् इति चेत्; उच्यते -- यदैव यस्मिन् विषये ज्ञानम् उत्पद्यते  
+ज्ञातुः; तदैव तं विषयम् अभिजानाति ज्ञाता  
+इति न ज्ञान-निष्ठां ज्ञानावृत्ति-लक्षणाम् अपेक्षते  
+इति अतश् च ज्ञानेन न अभिजानाति; ज्ञानावृत्त्या तु ज्ञान-निष्ठया अभिजानातीति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Opponent: Has it not been contradictory to say, he knows Me through that which is the supreme steadliness (nistha) in Knowledge; Vedantin: If it be asked, How it is contradictory; Opponent: The answer is: Whenever any Knowledge of something arises in a knower, at that very moment the knower knows that object. Hence, he does not depend on steadfastness in Knowledge which consists in the repetition of the act of knowing. And therefore, it is contradictory to say one knows not through knowledge, but through steadfastness in knowledge which is a repetition of the act of knowing.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- यह कहना विरुद्ध है कि ज्ञानकी जो परा निष्ठा है उससे मुझे जानता है। यदि कहो कि विरुद्ध कैसे है तो बतलाते हैं; जब ज्ञाताको जिस विषयका ज्ञान होता है; वह उसी समय उस विषयको जान लेता है; ज्ञानकी बारम्बार आवृत्ति करनारूप ज्ञाननिष्ठाकी अपेक्षा नहीं करता। इसलिये वह ( ज्ञेय पदार्थको ) ज्ञानसे नहीं जानता; ज्ञानावृत्तिरूप ज्ञाननिष्ठासे जानता है यह कहना विरुद्ध है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञाननिष्ठया परया भक्त्या मामभिजानातीत्युक्तमाक्षिपति -- **नन्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द ञाऩत्तिऩ् मेलाऩ (परा) निष्ट्टैयो अन्द ञाऩत् ताल् ऎऩ्ऩै अऱियमुडियुम् ऎऩ्ऱु कूऱियदु पॊरुन्दादु। ऎदऩाल् पॊरुन्दादु ऎऩिल् कूऱप्पडुगिऱदु। ऎप्पॊऴुदु ऎन्द विषयत्तिल् ञादाविऱ्कु (अऱिबवऩुक्कु) अन्द विषयत्तिऩ् ञाऩम् उण्डागिऱदो अप्पॊऴुदु ञादा अऱिगिऱाऩ्। अदऱ्कु अडिक्कडि आवर्त्ति सॆय्यवेण्डिय ञाऩनिष्ट्टै तेवैयिल्लै। आगैयाल् ञेयवस्तुवै आत्मावै (तऩ्ऩै) ञाऩत्तिऩाल् अवऩ् अऱिवदिल्लै। ञाऩविरुत्तिरूब ञाऩनिष्ट्टैयिऩाल् अऱिगिऱाऩ् ऎऩ्ऱु कूऱुदल् पॊरुत्तमऱ्ऱदाग इरुक्किऱदु।
+
+</details>
+
+</details>
+
+  
+नैष दोषः ज्ञानस्य स्वात्मोत्पत्ति-परिपाक-हेतु-युक्तस्य प्रतिपक्ष-विहीनस्य  
+यत् आत्मानुभव-निश्चयावसानत्वं तस्य निष्ठा-शब्दाभिलापात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- यह दोष नहीं है क्योंकि अपनी उत्पत्ति और परिपाकके हेतुओंसे युक्त एवं विरोधरहित ज्ञानका जो अपने स्वरूपानुभवमें निश्चयरूपसे पर्यवसान -- स्थित हो जाना है; उसीको निष्ठा शब्दसे कहा गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विरुद्धत्वं स्फोरयितुं पृच्छति -- **कथमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द तोषम् ञाऩत्तिऱ्कु इल्लै। एऩ् ऎऩिल् ञाऩम् उण्डावदऱ्कुम् परिबागत्तिऱ्कुम् कारणमुम्, तडैगळ् इल्लाद तुमाय् आत्म अऩुबवत्तिऩाल् निच्चयमाऩ मुडिवु ऎदुवो अदै निष्ट्टै ऎऩ्ऱ सप्तत्तिऩाल् विळक्कप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+शास्त्राचार्योपदेशेन ज्ञानोत्पत्तिहेतुं सहकारि-कारणं बुद्धि-विशुद्धत्वादि अमानित्वादि-गुणं च अपेक्ष्य  
+जनितस्य क्षेत्रज्ञ-परमात्मैकत्व-ज्ञानस्य  
+कर्तृत्वादि-कारक-भेद-बुद्धि-निबन्धन-सर्व–कर्म-संन्यास-सहितस्य स्वात्मानुभव–निश्चय-रूपेण यत् अवस्थानम्; सा परा ज्ञान-निष्ठा इति उच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vedantin: There is no such fault, since the culmination of Knowledge-which (Knowledge) is associated with the causes of its unfoldment and maturity, and which has nothing to contradict it- in the conviction that one's own Self has been realized is what is referred to by the word nistha (consummation): When knowledge-which concerns the identity of the 'Knower of the field' and the supreme Self, and which remains associated with the renunciation of all actions that arise from the perception of the distinction among their accessories such as agent etc., and which unfolds from the instruction of the scriptures and teachers, depending on purity of the intellect etc. and humility etc. which are the auxiliary cuases of the origin and maturity of Knowledge-continues in the form of the conviction that one's own Self has been realized, then that continuance is called the supreme steadfastness (nistha) in Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह है कि ज्ञानकी उत्पत्ति और परिपाकके हेतु; जो विशुद्धबुद्धि आदि और अमानित्वादि सहकारी कारण हैं; उनकी सहायतासे; शास्त्र और आचार्यके उपदेशसे उत्पन्न हुआ; जो मैं कर्ता हूँ; मेरा यह कर्म है इत्यादि कारकभेदबुद्धिजनित समस्त कर्मोंके संन्याससहित क्षेत्रज्ञ और ईश्वरकी एकताका ज्ञान है; उसका जो अपने स्वरूपके अनुभवमें निश्चयरूपसे स्थित रहना है; उसे परा ज्ञाननिष्ठा कहते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विरोधस्फुटीकरणं प्रतिजानीते -- **उच्यत इति।** तत्र ज्ञानस्योत्पत्तेरेव विषयाभिव्यक्तिरित्याह -- **यदेति।** एवकारनिरस्यं दर्शयति -- **न ज्ञानेति।** इत्यावयोः सिद्धमिति शेषः। ज्ञानस्योत्पत्तेरेव विषयाभिव्यक्तत्वेऽपि कथं प्रकृते विरोधधीत्याशङ्क्याह -- **ततश्चेति।** विरुद्धमिति शेषः। शङ्कितं विरोधं निरस्यति -- **नैष दोष इति।** उक्तमेव हेतुं प्रपञ्चयति -- **शास्त्रेति।** यो हि शास्त्रानुसार्याचार्योपदेशस्तेन ज्ञानोत्पत्तिः आचार्यवान्पुरुषो वेद इति श्रुतेः। तस्याश्च परिपाकः संशयादिप्रतिबन्धध्वंसस्तत्र हेतुभूतमुपदेशस्यैव सहकारिकारणं यद्बुद्धिशुद्ध्यादि तदपेक्ष्य तस्मादेवोपदेशाज्जनितं यदैक्यज्ञानं तस्य कारकभेदबुद्धिनिबन्धनानि यानि सर्वाणि कर्माणि तेषां संन्यासेन सहितस्य फलरूपेण स्वात्मन्येव सर्वप्रकल्पनारहिते यदवस्थानं सा ज्ञानस्य परा निष्ठेति व्यवह्रियते प्रामाणिकैरित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सास्तिरम् कुरु उबदेसत्तिऩाल् ञाऩम् उण्डावदऱ्कुम् अदु मुदिर्न्दु पक्कुवत्तिऱ्काऩ कारणत्तिऱ्कु उबयोगमाय् उळ्ळ अमाऩित्तुवादि अन्दक्करण सुत्ति मुदलियवैगळै अबेक्षित्तु उण्डाऩ क्षेत्तिरक्ञ परमात्मा ऒऩ्ऱे ऎऩ्ऱ ञाऩत्तिऱ्कु कर्त्ता मुदलिय कारगबेद पुत्तियिऩाल् पन्दप्पट्ट ऎल्लाक् कर्मङ्गळैयुम् विट्टु नीङ्गियवऩुडैय स्वात्म अऩुबव निच्चय रूबमाग ऎन्द निलैत्तल् उळ्ळदो अदु मेलाऩ ञाऩ निष्ट्टै ऎऩ्ऱु कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+सा इयं ज्ञान-निष्ठा आर्तादि-भक्ति-त्रयापेक्षया  
+परा चतुर्थी भक्तिर् इति उक्ता।   
+तया परया भक्त्या भगवन्तं तत्त्वतः अभिजानाति;  
+यद् अनन्तरम् एव ईश्वर-क्षेत्रज्ञ-भेद-बुद्धिः अशेषतः निवर्तते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This steadfastness in Knowledge that is such has been spoken of as the highest, the fourth kind of devotion in relation to the three other devotions viz of the afflicted, etc. (cf. 7.16). Through that highest devotion one realizes the Lord in truth. Immediately after that the idea of difference between the Lord and the Knower of the field vanishes totally.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वही यह ज्ञाननिष्ठा आर्त आदि तीन भक्तियोंकी अपेक्षासे चतुर्थ परा भक्ति कही गयी है। उस,( ज्ञाननिष्ठारूप ) परा भक्तिसे भगवान्को तत्त्वसे जानता है जिससे उसी समय ईश्वर और क्षेत्रज्ञविषयक भेदबुद्धि पूर्णरूपसे निवृत्त हो जाती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यदि यथोक्ता परा ज्ञाननिष्ठा कथं तर्हि सा चतुर्थी भक्तिरित्युक्तेति तत्राह -- **सेयमिति।** यथोक्तया भक्त्या भगवत्तत्त्वज्ञानं सिध्यतीत्याह -- **तयेति।** तत्त्वज्ञानस्य फलमाह -- **यदनन्तरमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द ञाऩनिष्ट्टैयाऩदु आर्त्तऩ् मुदलिय मूऩ्ऱु पक् तिगळैक् काट्टिलुम् मेलाऩदु। इदु नाऩ्गावदागिय पक्ति ऎऩ्ऱु कूऱप्पट्टदु। अन्द मेलाऩ पक्तियिऩाल् पगवाऩै उळ्ळबडि अऱिन्दुगॊळ्गिऱाऩ्। अदऩ् पिऩ्ऩरे ईस्वरऩ् क्षेत्तिरक्ञऩ् ऎऩ्ऱबेदबुत्ति अडियोडु नीङ्गुगिऱदु। आगैयाल् ञाऩ निष्ट्टै रूब पक्तियिऩाल् ऎऩ्ऩै अऱिगिऱाऩ् ऎऩ्ऱु कूऱिय वसऩम् विरुत्तमाऩदु अल्ल।
+
+</details>
+
+</details>
+
+  
+अतः ज्ञान-निष्ठा-लक्षणतया भक्त्या माम् अभिजानातीति वचनं न विरुध्यते।   
+अत्र च सर्वं निवृत्ति-विधायि शास्त्रं वेदान्तेतिहास-पुराण-स्मृति-लक्षणं न्याय-प्रसिद्धम् अर्थवत् भवति -- विदित्वा…  
+व्युत्थायाथ भिक्षाचर्यं चरन्ति (बृह॰ उ॰ 3।5।1) तस्मान्न्यासमेषां तपसामतिरिक्तम् आहुः (ना॰ उ॰ 2।79) न्यास एवात्यरेचयत् (ना॰ उ॰ 2।78) इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+There-fore the statement, 'one knows Me through devotion in the form of steadfastness in Knowledge', is not contradictory. And, in this sense, all the scriptures-consisting of Vedanta (Upanisads etc.), History, Mythology and Smrtis-, as for instance, 'Knowing (this very Self the Brahmanas) renounce…and lead a mendicant's life' (Br. 3.5.1), 'Therefore they speak of monasticism as excellent among these austerities' (Ma. Na. 24.1), 'Monasticism verily became supreme' (ibid. 21.2), which enjoin renunciation become meaningful.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये ज्ञाननिष्ठारूप भक्तिसे मुझे जानता है यह कहना विरुद्ध नहीं होता। ऐसा मान लेनेसे वेदान्त; इतिहास; पुराण और स्मृतिरूप समस्त निवृत्तिविधायक शास्त्र; सार्थक हो जाते हैं अर्थात् उन सबका अभिप्राय सिद्ध हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञाननिष्ठारूपाया भगवद्भक्तेस्तत्त्वज्ञानानतिरेकात्तत्फलस्य चाज्ञाननिवृत्तेस्तन्मात्रत्वाद्भेदोक्तेश्चौपचारिकत्वात्प्रकृतं वाक्यमविरुद्धमित्युपसंहरति -- **अत इति।** औपदेशिकैक्यज्ञानस्य सर्वकर्मसंन्याससहितस्य स्वरूपावस्थानात्मकस्य परमपुरुषार्थौपयिकत्वमित्यस्मिन्नर्थे मानमाह -- **अत्र चेति।** तदेव शास्त्रमुदाहरति -- **विदित्वेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुप्पदाल् ऎल्ला निविर्त्ति मार्क्कत्तै विदिक् किऩ्ऱ वेदान्दम्, इदिहासङ्गळ् पुराणङ्गळ् स्मिरुदिगळ् ऎल्लाम् अर्त्तमुळ्ळदागिऩऱ्ऩ।
+
+विदित्वा व्युत्तायाद पिक्षासर्यम् सरन्दि = अऱिन्दु विरक्ति अडैन्दवऩागि पिक्षै ऎडुत्तु सञ्जरिक्किऩ्ऱार्गळ्।, तस्माऩ् न् यासमेषाम् तबसामदिरिक्तमाहु: = इन्द न्यासमाऩदु तबस् सैक् काट्टिलुम् मेलाऩदु ऎऩ्ऱु कूऱुवर्। न्यास एवात्यरेच्च यत् = आगैयाल् सन्नियासत्तैये मेऱ्कॊळ् ऎऩ्बदु सन्निया सम् अदावदु कर्माक्कळै विडुदल् आगुम्। वेदानिमम् स लोगम मुम् स परित्यज्य = वेदङ्गळैयुम्, इगलोगत्तैयुम् मेल् उल कत्तैयुम् तियागम् सॆय्दु, त्यज तर्ममदर्मम् स = तर्मङ्गळ्, अदर् मङ्गळ् (विदि, निषेदङ्गळ्) इरण्डैयुम् विट्टुविडु, ऎऩ्बदु मुदलिय वाक्कियङ्गळाल् काण्बिक्कप्पट्टुळ्ळदु।
+
+</details>
+
+</details>
+
+  
+संन्यासः कर्मणां न्यासः वेदानिमं च लोकममुं च परित्यज्य (आप॰ ध॰ 1।23।13) त्यज धर्ममधर्मं च ( महा॰ शा॰ 329।40) इत्यादि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, monasticism means renunciation of rites and duties. There are also the texts, 'Having renounced the Vedas as well as this world and the next' (Ap. Dh. Su. 2.9.13), and 'Give up religion and irreligion' (Mbh. Sa. 329.40; 331.44), etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आत्माको जानकर ( तीनों तरहकी एषणाओंसे ) विरक्त होकर फिर भिक्षाचरण करते हैं; पुरुषार्थका अन्तरंग साधन होनेके कारण संन्यास ही इन सब तपोंमें अधिक कहा गया है; अकेला संन्यास ही उन सबको उल्लंघन कर जाता है; कर्मोंके त्यागका नाम संन्यास है; वेदोंको तथा इस लोक और परलोकको परित्याग करके; धर्मअधर्मको छोड़ इत्यादि शास्त्रवाक्य हैं।
+
+</details>
+
+</details>
+
+  
+इह च प्रदर्शितानि वाक्यानि।   
+न च तेषां वाक्यानाम् आनर्थक्यं युक्तम् न च अर्थ-वादत्वम् स्व-प्रकरण-स्थत्वात्; प्रत्यग्-आत्माविक्रिय-स्वरूप-निष्ठत्वाच् च मोक्षस्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And here (in the Gita) also various relevant) passages have been pointed out. In is not porper that those texts should be meaningless. Nor are they merely eulogistic, since they occur in their own contexts. Besides, Liberation consists in being established in the changeless real nature of the indwelling Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा यहाँ भी ( संन्यासपरक ) बहुतसे वचन दिखाये गये हैं। उन सब वचनोंको व्यर्थ मानना उचित नहीं और अर्थवादरूप मानना भी ठीक नहीं क्योंकि वे अपने प्रकरणमें स्थित हैं। इसके सिवा अन्तरात्माके अविक्रियस्वरूपमें निश्चयरूपसे स्थित हो जाना ही मोक्ष है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दर्शितानि वाक्यानि सर्वकर्माणि मनसेत्यादीनि।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द वाक्कियङ्गळ् अर्त्तमऱ्ऱदागवो, अर्त्तवादमा कवो (कौणमागवो) करुदुदल् सरियल्ल। एऩ् ऎऩिल् तमदु पिरगरणत्तिल् उळ्ळवैगळेयागुम्।
+
+</details>
+
+</details>
+
+  
+न हि पूर्व-समुद्रं जिगिमिषोः प्रातिलोम्येन प्रत्यक्-समुद्र-जिगमिषुणा समान-मार्गत्वं संभवति।   
+प्रत्यग्-आत्म-विषय-प्रत्यय-संतान-करणाभिनिवेशश् च ज्ञान-निष्ठा  
+सा च प्रत्यक्-समुद्र-गमनवत् कर्मणा सह-भावित्वेन विरुध्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, it is not possible that one who wants to go to the eastern sea and the other who wants to go in the opposite direction to the western sea can have the same course! And steadfastness in Knowledg consists in being totally absorbed in maintaining a current of thought with regard to the indwelling Self. And that is opposed to coexistence with duties, like going to the western sea.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये भी,( पूर्वोक्त बात ही सिद्ध होती है ) क्योंकि पूर्वसमुद्रपर जानेकी इच्छावालेका उसके प्रतिकूल पश्चिमसमुद्रपर जानेकी इच्छावालेके साथ समान मार्ग नहीं हो सकता। अन्तरात्मविषयक प्रतीतिका निरन्तरता रखनेके आग्रहका नाम ज्ञाननिष्ठा है। उसका कर्मोंके साथ रहना,( पूर्वकी ओर जानेकी इच्छावालेके लिये ) पश्चिमसमुद्रकी ओर जानेकी मार्गकी भाँति विरुद्ध है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नन्वेषां वाक्यानामविवक्षितार्थत्वान्नास्ति स्वार्थे प्रामाण्यमित्याशङ्क्याध्ययनविध्युपात्तत्वाद्वेदवाक्यानां तदनुरोधित्वाच्चेतरेषां नैवमित्याह -- **नचेति।** तथापि सोऽरोदीदित्यादिवन्न स्वार्थे मानतेत्याशङ्क्याह -- **नचार्थवादत्वमिति।** इतश्च मुमुक्षोरपेक्षितमोक्षौपयिकज्ञाननिष्ठस्य संन्यासेऽधिकारो न कर्मनिष्ठायामित्याह -- **प्रत्यगिति।** ज्ञाननिष्ठस्य कर्मनिष्ठाविरुद्धेत्यत्र दृष्टान्तमाह -- **नहीति।** ज्ञाननिष्ठास्वरूपानुवादपूर्वकं कर्मनिष्ठया तस्याः सहभावित्वं विरुद्धमिति दार्ष्टान्तिकमाह -- **प्रत्यगात्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मोक्षम् ऎऩ्बदु किरियै अऱ्ऱबिरत्यक् आत्म स्वरू पत्तिल् निच्चय रूबमाग निलैत्तिरुत्तले आगुम्। आगैयाल् किऴक्कु तिसैयिल् उळ्ळ समुत्तिरत्तिऱ्कु सॆल्ल इच्चिप्प वऩुडैय मार्क्कमुम्, मेऱ्कु तिसैयिल् उळ्ळ समुत्तिरत्तिऱ्कु सॆल्ल इच्चिप्पवऩुडैय मार्क्कमुम् ऒरे मार्क्कमाग (वऴियाग) इरुक्कादु।
+
+पिरत्यक् आत्मविषयमाऩ प्रदीदियिऩ् (उणर्विऩ्) तॊडर्च्चियै मिगुन्द ऊक्कत्तुडऩुम्, आक्रोषत्तुडऩ् मेऱ्कॊळ्ळुदले ञाऩनिष्ट्टैयागुम्। अन्द निष्ट्टै याऩदु किऴक्कुत् तिसैयिल् उळ्ळ समुत्तिरत्तिऱ्कु सॆल्लुवदु पोल् आगुम्। कर्म मार्क्कमाऩदु अदऱ्कु मुऱ्ऱिलुम् माऱाऩ मेऱ्कु समुत्तिरत्तिऱ्कु सॆल्लुवदुबोल् विरुत्तमाऩदागुम्।
+
+</details>
+
+</details>
+
+  
+पर्वत-सर्षपयोर् इव अन्तरवान् विरोधः प्रमाण-विदां निश्चितः।   
+तस्मात् सर्व-कर्म-संन्यासेनैव ज्ञान-निष्ठा कार्या इति सिद्धम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It has been the conclusion of those versed in the valid means of knowledge that the difference between them is as wide as that between a mountain and a mustard seed! Therefore it is established that one should have recourse to steadfastness in Knowledge only, by relinishing all rites and duties.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रमाणवेत्ताओने उनका पर्वत और राईके समान भेद निश्चित किया है। सुतरां यह सिद्ध हुआ कि सर्वकर्मसंन्यासपूर्वक ही ज्ञाननिष्ठा करनी चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं ज्ञानकर्मणोर्विरोधधीरित्याशङ्क्य कर्मणां ज्ञाननिवर्त्यत्वस्य श्रुतिस्मृतिसिद्धत्वादित्याह -- **पर्वतेति।** अन्तरवानुभयोरेकधर्मिनिष्ठत्वेन साङ्कर्याभावसंपादकभेदवानित्यर्थः। ज्ञानकर्मणोरसमुच्चये फलितमुपसंहरति -- **तस्मादिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मलैक्कुम्, कडुगुक्कुम् उळ्ळदु पोल् वेऱुबाडु उडैयदु ऎऩ्ऱु सास्तिर पिरमाणत्तै अऱिन्दवर्गळुडैय निच्चयमागुम्। आगैयाल् ऎल्लाक् कर्मङ्गळैयुम् विट्टु विट्टे ञाऩनिष्ट् टैयै कैगॊळ्ळवेण्डुम् ऎऩ्बदु सित्तमागिऱदु।
+
+</details>
+
+</details>
+
+  
+स्व-कर्मणा भगवतः अभ्यर्चन-भक्ति-योगस्य सिद्धि-प्राप्तिः फलं ज्ञान-निष्ठायोग्यता;  
+यन्-निमित्ता ज्ञान-निष्ठा मोक्ष-फलावसाना  
+सः भगवद्-भक्ति-योगः अधुना स्तूयते शास्त्रार्थोपसंहार-प्रकरणे शास्त्रार्थनिश्चयदार्ढ्याय --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The fruit of the attainment of success from the Yoga of Devotion consisting in worshiping the Lord with one's own actions is the ability to remain steadfast in Knowledge, from which, follows stead-fastness in Knowledge, culminating in the result, Liberation. That Yoga of Devotion to the Lord is now being praised in this concluding section dealing with the purport of the Scripture, with a veiw to generating a firm conviction with regard to it (the purport of the Scripture):
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तऩ्ऩुडैय कर्मङ्गळिऩालुम् पगवाऩै पूजै सॆय्दल् मुदलिय पक्तियोगत्तिऩाल् ञाऩनिष्ट्टैक्काऩ योक्यदै ऎऩ्ऱबलऩ् अडैयप्पडुगिऱदु। ञाऩनिष्ट्टैयुम् अदऩाल् मुडिवाऩ मोक्षमुम् ऎदऩ् निमित्तत्ताल् एऱ्पडुगिऱदो अन्द पगवत् पक्ति योगत्तै इप्पॊऴुदु सास्तिर अर्त्तत्तै मुडिक् किऩ्ऱ इन्द पिरगरणत्तिल् सास्तिरार्त्तत्तिऩ् निच्चयत्तै तिड माक्कुवदऱ्काग स्तुदिक्किऩ्ऱार् (पुगऴुगिऩ्ऱार्)
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.55॥ अस्या अद्वैतात्म-तत्त्व–ज्ञान-लक्षणाया भक्तेः फलम् आह --
-**भक्त्येति।** मां उक्त-विधया भक्त्या ज्ञानी अभितः साकल्येन जानाति।
-साकल्यम् एवाह -- **यावान् इति।** किम् अहम् अणु-परिमाणो वा देह-संमितो वा
-तार्किकाणाम् इवाकाशवत् सकल–मूर्त–द्रव्य-संयोगित्व-लक्षण-विभुत्वाश्रयो वा
-सप्रपञ्चाद्वैतवादिनाम् इव स्व-गत-भेदवान्वाऽखण्डैक-रसो वेति परिमाणतस् तत्त्वतो
-मां तत्-पदार्थं जानाति तथा यश्चास्मीति।  
-देहेन्द्रिय-प्राण-मन-सामन्यतमः
-कियत्-कालस्थायी वा क्षणिक-विज्ञान-रूपो वा शून्यं वा कर्ता भोक्ता वा जडो वा
-जडा-जड-रूपो वा चिद्-रूपो वा कर्तृत्व-भोक्तृत्व-वर्जित आनन्दघनो वेति तत्त्वतः
-सर्व-संशय-राहित्येन माम-जरम् अमरम् अभयम् अशोकं जानाति।  
-तथा च श्रुतिःभिद्यते
-हृदय-ग्रन्थिश् छिद्यन्ते सर्व-संशयाः।  
-क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे
-परावरे इति आत्म-दर्शने सति सर्व-संशयोच्छेदं दर्शयति।  
-एवं-क्षेत्र-ज्ञं चापि
-मां विद्धि सर्व-क्षेत्रेषु भारत इत्य्-उक्तेः सर्व-क्षेत्रेष्व् एकं मां विभुं
-सच्चिद् आनन्द-घनं तत्त्वतो ज्ञात्वा  
-सर्वोपाधि-विनिर्मुक्तं याथात्म्येन
-ज्ञात्वा साक्षात्-कृत्य ततो व्याप्तो ब्रह्म-भावं गतो भवतीत्यर्थः।  
-ब्रह्म
-वेद ब्रह्मैव भवति इति श्रुतेः।  
-यद् वा तत इति कारण-ब्रह्म-भावापत्तिः
-सार्वात्म्य-रूपा प्रथममुक्ता।  
-य एवं वेदाहं ब्रह्मास्मीति स इदं सर्वं भवति स
-एतम् एव पुरुषं ब्रह्म ततमम् अपश्यत् इत्यादि-श्रुतिभ्यो मुक्तानां
-सार्वात्म्यावगमात्।  
+॥18.55॥ अस्या अद्वैतात्म-तत्त्व–ज्ञान-लक्षणाया भक्तेः फलम् आह -- **भक्त्येति।** मां उक्त-विधया भक्त्या ज्ञानी अभितः साकल्येन जानाति। साकल्यम् एवाह -- **यावान् इति।** किम् अहम् अणु-परिमाणो वा देह-संमितो वा तार्किकाणाम् इवाकाशवत् सकल–मूर्त–द्रव्य-संयोगित्व-लक्षण-विभुत्वाश्रयो वा सप्रपञ्चाद्वैतवादिनाम् इव स्व-गत-भेदवान्वाऽखण्डैक-रसो वेति परिमाणतस् तत्त्वतो मां तत्-पदार्थं जानाति तथा यश्चास्मीति।  
+देहेन्द्रिय-प्राण-मन-सामन्यतमः कियत्-कालस्थायी वा क्षणिक-विज्ञान-रूपो वा शून्यं वा कर्ता भोक्ता वा जडो वा जडा-जड-रूपो वा चिद्-रूपो वा कर्तृत्व-भोक्तृत्व-वर्जित आनन्दघनो वेति तत्त्वतः सर्व-संशय-राहित्येन माम-जरम् अमरम् अभयम् अशोकं जानाति।  
+तथा च श्रुतिःभिद्यते हृदय-ग्रन्थिश् छिद्यन्ते सर्व-संशयाः।  
+क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे इति आत्म-दर्शने सति सर्व-संशयोच्छेदं दर्शयति।  
+एवं-क्षेत्र-ज्ञं चापि मां विद्धि सर्व-क्षेत्रेषु भारत इत्य्-उक्तेः सर्व-क्षेत्रेष्व् एकं मां विभुं सच्चिद् आनन्द-घनं तत्त्वतो ज्ञात्वा  
+सर्वोपाधि-विनिर्मुक्तं याथात्म्येन ज्ञात्वा साक्षात्-कृत्य ततो व्याप्तो ब्रह्म-भावं गतो भवतीत्यर्थः।  
+ब्रह्म वेद ब्रह्मैव भवति इति श्रुतेः।  
+यद् वा तत इति कारण-ब्रह्म-भावापत्तिः सार्वात्म्य-रूपा प्रथममुक्ता।  
+य एवं वेदाहं ब्रह्मास्मीति स इदं सर्वं भवति स एतम् एव पुरुषं ब्रह्म ततमम् अपश्यत् इत्यादि-श्रुतिभ्यो मुक्तानां सार्वात्म्यावगमात्।  
 ततमं तततमम्।  
-एकस्तकारश्छान्दस्यां प्रक्रियायां
-लुप्तो द्रष्टव्य इति श्रुति-भाष्यम्।  
-अनन्तरं कारण-भावापत्तेर् अनुपदम् एव तत्
-ब्रह्म तच्छब्दाभिधेयन्तदिति वा एतस्य महतो भूतस्य नाम भवति इति श्रुतेः।
-शुद्धं ब्रह्म विशते दर्पणापाये प्रतिबिम्बो बिम्बम् इव प्रविशति।
-कार्योपाधिनीं जीवानां कारणोपाधीश्वर-प्राप्ति-द्वारैव
-निष्कल-ब्रह्म-प्राप्तिर् इत्य् आवेदितं प्राग् एव।  
-यद् वा मां ज्ञात्वा तद् विशत
-इत्य् एतावतैव ज्ञान-प्रवेशयोः पौर्वापर्ये सिद्धे तद् अनन्तरम् इति पदेन तच्छब्देन
-बुद्धिस्थं देहं परामृश्य तत्-पातानन्तरम् इति व्याख्येयम्।  
-यतो जाते ऽपि
-तत्त्व-ज्ञाने यावद्-देह-पातं प्रारब्ध-कर्मणां प्रतिबन्धाद् विदेह-कैवल्यं न
-प्राप्यते।  
+एकस्तकारश्छान्दस्यां प्रक्रियायां लुप्तो द्रष्टव्य इति श्रुति-भाष्यम्।  
+अनन्तरं कारण-भावापत्तेर् अनुपदम् एव तत् ब्रह्म तच्छब्दाभिधेयन्तदिति वा एतस्य महतो भूतस्य नाम भवति इति श्रुतेः। शुद्धं ब्रह्म विशते दर्पणापाये प्रतिबिम्बो बिम्बम् इव प्रविशति। कार्योपाधिनीं जीवानां कारणोपाधीश्वर-प्राप्ति-द्वारैव निष्कल-ब्रह्म-प्राप्तिर् इत्य् आवेदितं प्राग् एव।  
+यद् वा मां ज्ञात्वा तद् विशत इत्य् एतावतैव ज्ञान-प्रवेशयोः पौर्वापर्ये सिद्धे तद् अनन्तरम् इति पदेन तच्छब्देन बुद्धिस्थं देहं परामृश्य तत्-पातानन्तरम् इति व्याख्येयम्।  
+यतो जाते ऽपि तत्त्व-ज्ञाने यावद्-देह-पातं प्रारब्ध-कर्मणां प्रतिबन्धाद् विदेह-कैवल्यं न प्राप्यते।  
 अन्यथा ज्ञान-समकालम् एव देह-पातापत्तिः स्यात्।  
-विमुक्तश् च
-विमुच्यते भूयश् चान्ते विश्वमाया-निवृत्तिः इति मुक्तस्य मुक्तिं
-निवृत्तायाश् च मायायाः पुनर्निवृत्तिं वदज्-जीवन्-मुक्ति-शास्त्रं बाधितं
-स्यात्।  
-यथा तार्किकाणां नष्टे ऽपि समवायिकारणे पटादिकं क्षण-मात्रम् अवतिष्ठते
-एवम् अस्माकम् अप्य् अनादि-कालाया देहाद्य्-उपादान-भूताया अविद्याया विनाशे ऽपि
-किंचित्कालं देहादि-प्रतिभानं युज्यते।  
-ईदृशम् एव जीवन्मुक्तम् अपेक्ष्य
-भगवतोक्तं-उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस् तत्त्व-दर्शिनः इति।
-स्थित-प्रज्ञ-लक्षण-स्मृतिर् अपि तल्-लक्षणाभिधित्सयैव प्रववृते इति दिक्।
+विमुक्तश् च विमुच्यते भूयश् चान्ते विश्वमाया-निवृत्तिः इति मुक्तस्य मुक्तिं निवृत्तायाश् च मायायाः पुनर्निवृत्तिं वदज्-जीवन्-मुक्ति-शास्त्रं बाधितं स्यात्।  
+यथा तार्किकाणां नष्टे ऽपि समवायिकारणे पटादिकं क्षण-मात्रम् अवतिष्ठते एवम् अस्माकम् अप्य् अनादि-कालाया देहाद्य्-उपादान-भूताया अविद्याया विनाशे ऽपि किंचित्कालं देहादि-प्रतिभानं युज्यते।  
+ईदृशम् एव जीवन्मुक्तम् अपेक्ष्य भगवतोक्तं-उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस् तत्त्व-दर्शिनः इति। स्थित-प्रज्ञ-लक्षण-स्मृतिर् अपि तल्-लक्षणाभिधित्सयैव प्रववृते इति दिक्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥18.55॥ ततश् च ज्ञान-लक्षणया भक्त्या मामभिजनाति  
-यावान् अहम् उपाधि-कृतवस्थार-भेदो
-यश् चास्मि विध्वस्त-सर्वोपाधि-भेद उत्तमः पुरुष आकाशवदसङ्गो निर्विकारस् तं
-माम-द्वैत-चैतन्यमात्रैकरसमजरमम् अरम-भयम् अनिधनं भक्त्या तत्त्वतो ऽभिजानाति ततो
-मामेवं तत्त्वतो ज्ञात्वा तद् अनन्तरं माम् एव विशते प्राप्नोति।  
-अत्र
-ज्ञान-प्रवेश-क्रिये भिन्ने न विवक्षिते।  
-भेदोक्तिस्त्वौपचारिकी ततो मामेवं
-तत्त्वतो ज्ञात्वा तद् अनन्तरं माम् एव विशते प्राप्नोति।  
-अत्र
-ज्ञान-प्रवेश-क्रिये भिन्ने न विवक्षिते।  
-भेदोक्तित्वौपचारिकी बोध्या।
-ब्रह्म-प्राप्तिस् तु ज्ञानान्नातिरिच्यते।  
-क्षेत्र-ज्ञं चापि मां विद्धीति
-ब्रह्मात्मनोरभेदस्योक्तत्वात्।  
-भक्त्या निदिध्यासनात्मिकया
-माम-द्वितीयम् आत्मानम् अभिजानाति साक्षात्करोति  
-तद् अनन्तरं बलवत् प्रारब्ध-कर्म-भोगेन
-देह-पातानन्तरं न तु ज्ञानान्तरम् एव।  
-क्त्वा प्रत्येनैव तल्-लाभे
-तद् अनन्तरम् इत्यस्य वैयर्थ्यापाताद् इति केचित्।  
-इतरे तु विशत्यात्मनि
-स्व-सिद्धये ऽनिर्वचनीय-संबन्धेनेति विशत् सर्वानर्थ-मूलम् अज्ञानं तस्मै
-तत्सविला-समुन्मूलयितुं ज्ञात्वाऽपरोक्षी-कृत्य तद् अनन्तरं अनतरं
-भेदस्तच्छून्यं शाश्वतं पदम् अव्ययमाप्राप्नोतीत्युत्तर श्लोक-स्थानुषङ्गेण
-व्याख्येयम् इति वदन्ति।  
-तत्तवतो याथात्म्येन ज्ञात्वा साक्षात्-कृत्य ततो
-व्याप्तः ब्रह्म-भावं गतो भवतीत्यर्थः।  
-ब्रह्म वेद ब्रह्मैव भवति इति
-श्रुतेः।  
-यद् वा तत इति कारण-ब्रह्म-भावापत्तिः सार्वात्भ्यरुपा प्रथममुक्ता।
-अनन्तरं कारण-भावापत्तेर् अनुपदम् एव तद् ब्रह्म  
-तत्-पदाभिधेयं शुद्धं ब्रह्म
-विशते।  
-दर्पणाद्य्-अपाये प्रतिबिम्बो विम्बम् इव प्रविशतीत्यर्थ इत्य्-अन्ये।
-तद् एतद्य्वाख्यान-त्रयम् अपि सर्वज्ञैर् आचार्यैः ध्यान-योग-परो नित्यमित्यत्र
-निदिध्यासनस्योक्तत्वाद्भक्तिं इत्य् अस्य पराम् इति विशेषणस्य च वैयर्थ्यं
-तच्छब्देनाप्रस्तुत-परामर्शस्यानुषङ्गाध्याहारादि-क्लेश-व्याप्तायाः
-कुकल्पनायाश् चानौचित्यम् अभिप्रेत्य त्यक्त्वाद् उपेक्ष्यम्।
-तथाचायमर्थःआचार्यावान् पुरुषो वेद इति श्रुत्या
-शास्त्रानुसार्याचार्योपदेशेन ज्ञानोत्पत्तिः।  
-तस्य च परिपाके
-असंभावनादि-प्रध्वंसे हेतु-भूतम् उपदेशस्यैव मह-कारि-कारणं बुद्धि-विशुद्धत्वादि
-अमानित्वादिगणं चापेक्ष्य तस्मादेवोपदेशाज् जनितस्य
-क्षेत्रज्ञ-परात्मैकत्व-ज्ञानस्य  
-कारक-भेद-बुद्धि-निबन्धन-सर्व-कर्म-संन्यास-सहितस्य
-स्वात्मानुभवरुपेण स्वात्मन्येव सर्व-कल्पना-रहितस्य यद् अवस्थानं सा ज्ञानस्य
-परा निष्ठेत्युच्यते; सेयं ज्ञान-निष्ठा आर्तदिभक्ति-त्रयापेक्षया परा
-चतुर्थी भक्तिर् इत्य् उक्त्वा तया परया भक्त्या भगवन्तं तत्त्वतो ऽभिजानाति
-यद् अनन्तम् एवेश्वर-क्षेत्रज्ञ-भेद-बुद्धिर् अशेषं ततो निवर्तते।
-क्त्वाप्रत्ययेनोक्तमानन्तर्यमव्यवहितं न तु किंचिद्य्ववधान-युक्तम् इति
-बोधनायानन्तरमित्य् उक्तम् इति।
+यावान् अहम् उपाधि-कृतवस्थार-भेदो यश् चास्मि विध्वस्त-सर्वोपाधि-भेद उत्तमः पुरुष आकाशवदसङ्गो निर्विकारस् तं माम-द्वैत-चैतन्यमात्रैकरसमजरमम् अरम-भयम् अनिधनं भक्त्या तत्त्वतो ऽभिजानाति ततो मामेवं तत्त्वतो ज्ञात्वा तद् अनन्तरं माम् एव विशते प्राप्नोति।  
+अत्र ज्ञान-प्रवेश-क्रिये भिन्ने न विवक्षिते।  
+भेदोक्तिस्त्वौपचारिकी ततो मामेवं तत्त्वतो ज्ञात्वा तद् अनन्तरं माम् एव विशते प्राप्नोति।  
+अत्र ज्ञान-प्रवेश-क्रिये भिन्ने न विवक्षिते।  
+भेदोक्तित्वौपचारिकी बोध्या। ब्रह्म-प्राप्तिस् तु ज्ञानान्नातिरिच्यते।  
+क्षेत्र-ज्ञं चापि मां विद्धीति ब्रह्मात्मनोरभेदस्योक्तत्वात्।  
+भक्त्या निदिध्यासनात्मिकया माम-द्वितीयम् आत्मानम् अभिजानाति साक्षात्करोति  
+तद् अनन्तरं बलवत् प्रारब्ध-कर्म-भोगेन देह-पातानन्तरं न तु ज्ञानान्तरम् एव।  
+क्त्वा प्रत्येनैव तल्-लाभे तद् अनन्तरम् इत्यस्य वैयर्थ्यापाताद् इति केचित्।  
+इतरे तु विशत्यात्मनि स्व-सिद्धये ऽनिर्वचनीय-संबन्धेनेति विशत् सर्वानर्थ-मूलम् अज्ञानं तस्मै तत्सविला-समुन्मूलयितुं ज्ञात्वाऽपरोक्षी-कृत्य तद् अनन्तरं अनतरं भेदस्तच्छून्यं शाश्वतं पदम् अव्ययमाप्राप्नोतीत्युत्तर श्लोक-स्थानुषङ्गेण व्याख्येयम् इति वदन्ति।  
+तत्तवतो याथात्म्येन ज्ञात्वा साक्षात्-कृत्य ततो व्याप्तः ब्रह्म-भावं गतो भवतीत्यर्थः।  
+ब्रह्म वेद ब्रह्मैव भवति इति श्रुतेः।  
+यद् वा तत इति कारण-ब्रह्म-भावापत्तिः सार्वात्भ्यरुपा प्रथममुक्ता। अनन्तरं कारण-भावापत्तेर् अनुपदम् एव तद् ब्रह्म  
+तत्-पदाभिधेयं शुद्धं ब्रह्म विशते।  
+दर्पणाद्य्-अपाये प्रतिबिम्बो विम्बम् इव प्रविशतीत्यर्थ इत्य्-अन्ये। तद् एतद्य्वाख्यान-त्रयम् अपि सर्वज्ञैर् आचार्यैः ध्यान-योग-परो नित्यमित्यत्र निदिध्यासनस्योक्तत्वाद्भक्तिं इत्य् अस्य पराम् इति विशेषणस्य च वैयर्थ्यं तच्छब्देनाप्रस्तुत-परामर्शस्यानुषङ्गाध्याहारादि-क्लेश-व्याप्तायाः कुकल्पनायाश् चानौचित्यम् अभिप्रेत्य त्यक्त्वाद् उपेक्ष्यम्। तथाचायमर्थःआचार्यावान् पुरुषो वेद इति श्रुत्या शास्त्रानुसार्याचार्योपदेशेन ज्ञानोत्पत्तिः।  
+तस्य च परिपाके असंभावनादि-प्रध्वंसे हेतु-भूतम् उपदेशस्यैव मह-कारि-कारणं बुद्धि-विशुद्धत्वादि अमानित्वादिगणं चापेक्ष्य तस्मादेवोपदेशाज् जनितस्य क्षेत्रज्ञ-परात्मैकत्व-ज्ञानस्य  
+कारक-भेद-बुद्धि-निबन्धन-सर्व-कर्म-संन्यास-सहितस्य स्वात्मानुभवरुपेण स्वात्मन्येव सर्व-कल्पना-रहितस्य यद् अवस्थानं सा ज्ञानस्य परा निष्ठेत्युच्यते; सेयं ज्ञान-निष्ठा आर्तदिभक्ति-त्रयापेक्षया परा चतुर्थी भक्तिर् इत्य् उक्त्वा तया परया भक्त्या भगवन्तं तत्त्वतो ऽभिजानाति यद् अनन्तम् एवेश्वर-क्षेत्रज्ञ-भेद-बुद्धिर् अशेषं ततो निवर्तते। क्त्वाप्रत्ययेनोक्तमानन्तर्यमव्यवहितं न तु किंचिद्य्ववधान-युक्तम् इति बोधनायानन्तरमित्य् उक्तम् इति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.55॥ भक्त्येति।  
-ततश् च भक्त्या निदिध्यासनात्मिकया ज्ञान-निष्ठया
-माम-द्वितीयम् आत्मानम् अभिजानाति साक्षात्-करोति।  
-यावान् विभुर् नित्यश् च यश् च
-परिपूर्ण-सत्य-ज्ञानानन्दघनः सदा विध्वस्त-सर्वोपाधिरखण्डैक-रस एकस्तावन्तं
-चाभिजानाति।  
-ततो माम् एवं तत्त्वतो ज्ञात्वाहमस्म्यखण्डानन्दाद्वितीयं
-ब्रह्मेति साक्षात्-कृत्य विशते अज्ञान तत्-कार्य-निवृत्तौ सर्वोपाधि-शून्यतया
-सद्-रूप एव भवति।  
-तद् अनन्तरं बलवत् प्रारब्ध-कर्म-भोगेन देहत्यागानन्तरं न तु
-ज्ञानानन्तरम् एव।  
-क्त्वा प्रत्ययेनैव तल्-लाभे तद् अनन्तरम् इत्यस्य
-वैयर्थ्यापातात् तस्मात् तस्य तावद् एव चिरं यावन् न विमोक्ष्ये ऽथ संपत्स्ये
-इति श्रुत्य्-अर्थ एवात्र दर्शितो भगवता।  
-यद्यपि ज्ञानेनाज्ञानं निवर्तितम् एव
-दीपेनेव तमस् तस्य तद्विरोधिस्वभावत्वात्  
-तथापि तद् उपादेयम् अहंकार-देहादि
-निरुपादानम् एव यावत्-प्रारब्ध-कर्म-भोगम् अनुवर्तते दृष्टत्वाद् एव।  
-नहि
-दृष्टेनुपपन्नं नाम।  
-तार्किकैर् अपि हि
-समवायिकारण-नाशाद् द्रव्य-नाशम् अङ्गीकुर्वद्भिर् निरुपादानं द्रव्यं क्षण-मात्रं
-तिष्ठतीत्यङ्गीकृतम्।  
-नित्य-परमाणु-समवेतद्व्यणुक-नाशे त्व-समवायिकारण-नाशाद् एव
-द्रव्य-नाशः समवाय-निरूपित-कारण-नाशत्वमुभयोर् अनुगतम् इति नानुगमः।
-येत्व-समवायिकारण-नाशम् एव सर्वत्र कार्य-द्रव्य-नाशकम् इच्छन्ति
-तेषामाश्रय-नाश-स्थले क्षण-द्वयम् अनुपादानं कार्यं तिष्ठति।  
-एवंच तत्रैव
-प्रतिबन्ध-सन्निपते बहु-कालावस्थितिः केन वार्येत।  
-प्रारब्धकर्मणश् च
-प्रतिबन्धकत्वं श्रुति-सिद्धम् अन्तःकरण-देहाद्य्-अवस्थित्य्-अन्यथानुपपत्ति-सिद्धं च।
-एवं शिष्य-सेवकाद्यदृष्टम् अपि तत्-प्रतिबन्धकं तद् अभावम् अपेक्ष्य च पूर्व-सिद्ध
-एवाज्ञान-नाशस् तत्-कार्यम् अन्तःकरणादिकं नाशयतीति न पुनर् ज्ञानापेक्षा।
-तद् उक्तंतीर्थे श्वपच्-अगृहे वा नष्ट-स्मृतिर् अपि परित्य-जन्देहम्।
-ज्ञान-समकालम् उक्तः कैवल्यं याति हत-शोकः।  
+ततश् च भक्त्या निदिध्यासनात्मिकया ज्ञान-निष्ठया माम-द्वितीयम् आत्मानम् अभिजानाति साक्षात्-करोति।  
+यावान् विभुर् नित्यश् च यश् च परिपूर्ण-सत्य-ज्ञानानन्दघनः सदा विध्वस्त-सर्वोपाधिरखण्डैक-रस एकस्तावन्तं चाभिजानाति।  
+ततो माम् एवं तत्त्वतो ज्ञात्वाहमस्म्यखण्डानन्दाद्वितीयं ब्रह्मेति साक्षात्-कृत्य विशते अज्ञान तत्-कार्य-निवृत्तौ सर्वोपाधि-शून्यतया सद्-रूप एव भवति।  
+तद् अनन्तरं बलवत् प्रारब्ध-कर्म-भोगेन देहत्यागानन्तरं न तु ज्ञानानन्तरम् एव।  
+क्त्वा प्रत्ययेनैव तल्-लाभे तद् अनन्तरम् इत्यस्य वैयर्थ्यापातात् तस्मात् तस्य तावद् एव चिरं यावन् न विमोक्ष्ये ऽथ संपत्स्ये इति श्रुत्य्-अर्थ एवात्र दर्शितो भगवता।  
+यद्यपि ज्ञानेनाज्ञानं निवर्तितम् एव दीपेनेव तमस् तस्य तद्विरोधिस्वभावत्वात्  
+तथापि तद् उपादेयम् अहंकार-देहादि निरुपादानम् एव यावत्-प्रारब्ध-कर्म-भोगम् अनुवर्तते दृष्टत्वाद् एव।  
+नहि दृष्टेनुपपन्नं नाम।  
+तार्किकैर् अपि हि समवायिकारण-नाशाद् द्रव्य-नाशम् अङ्गीकुर्वद्भिर् निरुपादानं द्रव्यं क्षण-मात्रं तिष्ठतीत्यङ्गीकृतम्।  
+नित्य-परमाणु-समवेतद्व्यणुक-नाशे त्व-समवायिकारण-नाशाद् एव द्रव्य-नाशः समवाय-निरूपित-कारण-नाशत्वमुभयोर् अनुगतम् इति नानुगमः। येत्व-समवायिकारण-नाशम् एव सर्वत्र कार्य-द्रव्य-नाशकम् इच्छन्ति तेषामाश्रय-नाश-स्थले क्षण-द्वयम् अनुपादानं कार्यं तिष्ठति।  
+एवंच तत्रैव प्रतिबन्ध-सन्निपते बहु-कालावस्थितिः केन वार्येत।  
+प्रारब्धकर्मणश् च प्रतिबन्धकत्वं श्रुति-सिद्धम् अन्तःकरण-देहाद्य्-अवस्थित्य्-अन्यथानुपपत्ति-सिद्धं च। एवं शिष्य-सेवकाद्यदृष्टम् अपि तत्-प्रतिबन्धकं तद् अभावम् अपेक्ष्य च पूर्व-सिद्ध एवाज्ञान-नाशस् तत्-कार्यम् अन्तःकरणादिकं नाशयतीति न पुनर् ज्ञानापेक्षा। तद् उक्तंतीर्थे श्वपच्-अगृहे वा नष्ट-स्मृतिर् अपि परित्य-जन्देहम्। ज्ञान-समकालम् उक्तः कैवल्यं याति हत-शोकः।  
 इति।  
-न जानामीत्यादि-प्रत्ययस् तु
-तस्य
-निवृत्ताज्ञानस्याप्यज्ञान-नाश-जनितात्  
+न जानामीत्यादि-प्रत्ययस् तु तस्य निवृत्ताज्ञानस्याप्यज्ञान-नाश-जनितात्  
 तद् अनुपादानात् साक्षाद्-आत्माश्रयाद् एव  
-अज्ञान-संस्कारात् तत्त्व-ज्ञान-संस्कार-निर्वर्त्याद् अन्तःकरण-स्थित्य्-अवधेर् इति
-विवरण-कृतः अहं ब्रह्मास्मीति चरम-साक्षात्-कारानन्तरम् अहं ब्रह्म न भवामि न
-जानामीत्यादि-प्रत्ययो नास्त्य् एव।  
-यदि परं घटं न जानामीत्यादि-प्रत्ययः
-स्यात् तद् उपपादनाय चेयं संस्कार-कल्पनेति नानुपपन्नम्।  
-अज्ञान-लेश-पदेनाप्य् अयम् एव
-संस्कारो विवक्षितः।  
-नहि सावयवमज्ञानं येन कियन्नश्यति कियत्तिष्ठतीति
-वाच्यम्।  
+अज्ञान-संस्कारात् तत्त्व-ज्ञान-संस्कार-निर्वर्त्याद् अन्तःकरण-स्थित्य्-अवधेर् इति विवरण-कृतः अहं ब्रह्मास्मीति चरम-साक्षात्-कारानन्तरम् अहं ब्रह्म न भवामि न जानामीत्यादि-प्रत्ययो नास्त्य् एव।  
+यदि परं घटं न जानामीत्यादि-प्रत्ययः स्यात् तद् उपपादनाय चेयं संस्कार-कल्पनेति नानुपपन्नम्।  
+अज्ञान-लेश-पदेनाप्य् अयम् एव संस्कारो विवक्षितः।  
+नहि सावयवमज्ञानं येन कियन्नश्यति कियत्तिष्ठतीति वाच्यम्।  
 अनिर्वचनीयत्वात्।  
-एक-देशाभ्युपगमे तु तन्-निवृत्त्य्-अर्थं पुनश् चरमं
-ज्ञानम् अपेक्षितम् एव।  
-तच् च मृति-काले दुर्घटम् इति तत्त्व-ज्ञान-संस्कार-नाश्यता
-तस्याभ्युपेया।  
-ततश् च संस्कार-पक्षान् न को ऽपि विशेष इति पूर्वोक्तैव कल्पना
-श्रेयसी।  
-ईदृश-जीवन्मुक्त्य्-अपेक्षया च प्राग्-भगवतोक्तं-उपदेक्ष्यन्ति ते
-ज्ञानं ज्ञानिनस् तत्त्व-दर्शिनः इति स्थित-प्रज्ञ-लक्षणानि च व्याख्यातानि।
-तस्मात् साधूक्तं विशते तद् अनन्तरम् इति।
+एक-देशाभ्युपगमे तु तन्-निवृत्त्य्-अर्थं पुनश् चरमं ज्ञानम् अपेक्षितम् एव।  
+तच् च मृति-काले दुर्घटम् इति तत्त्व-ज्ञान-संस्कार-नाश्यता तस्याभ्युपेया।  
+ततश् च संस्कार-पक्षान् न को ऽपि विशेष इति पूर्वोक्तैव कल्पना श्रेयसी।  
+ईदृश-जीवन्मुक्त्य्-अपेक्षया च प्राग्-भगवतोक्तं-उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस् तत्त्व-दर्शिनः इति स्थित-प्रज्ञ-लक्षणानि च व्याख्यातानि। तस्मात् साधूक्तं विशते तद् अनन्तरम् इति।
 </details>
 
 <details><summary>रामरायः - ५५</summary>
@@ -885,6 +974,14 @@ conviction with regard to it (the purport of the Scripture):
 <details><summary>Mahadeva Sastri</summary>
 
 By Devotion he knows Me in truth, what and who I am; then, knowing Me in truth, he forthwith enters into Me.
+
+By Bhakti, by the Devotion of Knowledge, he knows Me as I am in the divers manifestations caused by upādhis. He knows who I am, he knows that I am devoid of all the differences caused by the upādhis, that I am the Supreme Purusha, that I am like unto ākāsa; he knows Me to be non-dual, the one Consciousness (Chaitanya), pure and simple, unborn, undecaying, undying, fearless, deathless. Thus knowing Me in truth, he enters into Myself immediately after attaining knowledge.
+
+It is not meant here that the act of knowing and the act of entering are two distinct acts.—What then is the act of entering?—It is the knowledge itself; for, there is nothing to be effected (by knowledge) other than itself, as the Lord has taught, “Do thou also know Me as Kshetrajna.” (xiii. 2).
+
+(Objection):—The statement that “by the supreme devotion of knowledge he knows Me,” involves a contradiction.— How?—Thus: when the knowledge of a certain object arises in the knower, then and then alone the knower knows that object; no devotion to that knowledge, no repetition of the knowledge, is necessary. Therefore, the statement that "he knows Me, not by knowledge, but by devotion to knowledge, by a repetition of knowledge," involves a contradiction.
+
+(Answer):—This objection does not apply here; for, the word "devotion (nishthà)" means that the knowledge aided by all the favourable conditions of its rise and development and freed from obstacles culminates in a firm conviction by one's own experience. When the knowledge of the unity of the individual Self (Kshetrajna) and the Supreme Self (Paramàtman), generated by the teachings of the Scriptures and the master under conditions favourable to the rise and ripening of that knowledge—viz., purity of mind, humility and other attributes (xiii. 7, et seq.),—and accompanied with the renunciation of all works which are associated with the idea of distinctions such as the agent and other factors of action, culminates in a firm conviction by one's own experience, then the knowledge is said to have attained supreme consummation. This jñána-nishthà (Devotion of Knowledge) is referred to as the Supreme or fourth
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -964,6 +1061,34 @@ By Devotion he knows Me in truth, what and who I am; then, knowing Me in truth, 
 तद् अनन्तरं तज्ज्ञानस्यापि ब्रह्मात्म-समाप्तत्वान् मां विशते, विदेहमुक्तो भवतीत्यर्थः ।  
 मद्-आराधन-लक्षण-निष्काम-कर्मानुष्ठान-जनित-चित्त-शुद्धि-प्राप्य-सम्यग्ज्ञान - द्वारा मुमुक्षुः कैवल्यं यातीत्युपसंहरति—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+५५–५४ ॥ समवायिनिरूपितेति । वस्तुत इदं दुर्निरूपमेवान्यतरत्वमनुगतं कारणतावच्छेदकं कारणव्यवहितोत्तरत्वस्य कार्यतावच्छेदकत्वमुपगम्य कारणताद्वयं वा स्वीकरणीयम्
+
+५५–६० ॥ ईश्वराधीनतामिति । स्वभावस्य प्राग्भवीयादृष्टसंस्काररूपस्याचेतनस्य चेतनाधिष्ठानमन्तरेणाकिञ्चित्करत्वाज्जीवस्यातीन्द्रियतत्साक्षात्कारकर्तुरधिष्ठानासंभवात्तदधिष्ठातृतयेश्वरस्येश्वराधीनतामुपगतामित्यर्थः । एतेन वैषम्यनैर्घृण्यादेरीशस्य नावकाशः । भक्तिरपि पूर्व विशुद्धज्ञानात्मिकैवोक्ता । ज्ञानातिरिक्तस्य मोक्षसाधनतायाः श्रुतैव प्रतिषेधाद्विस्तरेणेह प्रागुक्तत्वाच्च । वासुदेवोऽपि ब्रह्मैव तत्प्रसादोऽपि विमलतत्त्वसाक्षात्कार एव ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+तदनन्तरं तु ज्ञानप्राप्तेर्मोक्षं विन्देतेति भावः। कर्मानुष्ठानेन ईश्वराराधनेश्वरप्रसादद्वारा ज्ञाननिष्ठायोग्यतां प्राप्नोति न कर्मानुष्ठानादेव साक्षादिति च भावः ।  
+अवतरणम्-यतः स्वधर्मानुष्ठानस्य बुद्धिशुद्ध्यादिद्वारा मोक्षावसायित्वम् । अतस्तदनुष्ठानमावश्यकम् इत्याह-श्रेयानिति ।  
+व्याख्या-स्वधर्मः स्वोधर्मः स्व धर्मः यथावर्णं यथोक्तलक्षणभेदः कर्मात्मा ऽविगुणोऽपि इत्यपि शब्दो द्रष्टव्यःऽ इति भाष्यम् । विगुणोऽपि असम्यग् अनुष्ठितोऽपि, परधर्मात् स्वेतरवर्णधर्मात् स्वनुष्ठितात् साद्गुण्येन संपादितादपि अत्रापि अपिशब्दो भाष्ये व्याख्यातस्तृतीयेऽध्याये । तत्रापि ईदृश एकः श्लोकः श्रेयान् स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् । स्वधर्मे निधनं श्रेयः परधर्मोभयावहः । (३।३५) इति । श्रेयान् प्रशस्यतरः परधर्मस्य भयावहत्वादिति भावः। ननु युद्धादि लक्षणं स्वधर्मं कुर्वन् क्षत्रियः कृष्यादि लक्षणं स्वधर्मं कुर्वन् वैश्यो हिंसाधीनं पापं प्राप्नुयाताम् ? इत्येवमन्योऽपि ? ततः कथं स्वधर्मः श्रेयान् ? इत्यत आह- स्वभाव नियतं स्वभावेन नियतं स्वभावजम् । यदुक्तं ऽब्रह्मकर्म स्वभावजम्ऽ ऽक्षात्रं कर्म स्वभावजम्ऽ ऽवैश्यकर्म स्वभावजम्ऽ ऽशूद्रस्याऽपि स्वभावजम्ऽ इत्यत्र स्वभावजमिति, तदेवात्रोक्तं स्वभावनियतमिति एवंभूतं कर्म कुर्वन् अनुतिष्ठन् किल्विषं पापं न आप्नोति विहितस्य पापाऽजनकत्वा दिति भावः। यथा विषजातस्य कृमेर्विषं न दोषकरं तथेति च भावः ।  
+अवतरणम्-अनन्तर पूर्वश्लोकेन ऽस्वभावनियतं दोषवदपि कर्म कुर्वन् किल्विषं नाप्नोति । यथा विषजातः कृमिर्विषनिमित्तं मरणं नापद्यते तद्वद्ऽ इत्युक्तम् । ननु र्तहि दोषरहितमेव भिक्षाटनादिकं सर्वैरनुष्ठीयताम् अतो न पापप्राप्त्याशङ्का इति चेद् ? मैवम्, परधर्मो भयावहःऽ (३।३५) परकीय धर्मस्य भयावहत्वोक्तेरिति, इति। ननु र्तहि पापप्राप्तिशङ्कां परिहर्तुम् अकर्मनिष्ठत्वमेव सर्वेषां स्यात् ? अनात्मज्ञो इत्यपि न वक्तव्यम् आत्मज्ञानाऽभावे तस्याऽसंभवाद्, न हि कश्चित् क्षणमपि जातु तिष्ठत्यकर्मकृत्ऽ (३।५) इत्युक्तत्वात् । तस्मात्प्रकारान्तराऽसंभवात्, विहितं कर्म दोष वदपि कर्तव्यम् एवेत्याह-सहजमिति ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+भक्त्या ज्ञानलक्षणया मामभिजानाति साक्षात्करोति । कीदृशम्? यावानहमुपाधिकृतविस्तारभेदः, यश्चाहमस्मि निरस्तसमस्तोपाधिभेदः सत्यज्ञानानन्दघनः, तं मां जानाति । ततस्तेन भक्तिलक्षणज्ञानेन मामेव तत्त्वतो ज्ञात्वा तदनन्तरं मां विशते प्रविशाति; मद्रूपो भवतीत्यर्थः । ऽब्रह्म वेद ब्रह्मैव भवतिऽ ऽस एव तदभवत्ऽ ऽब्रह्मैव सन्ब्रह्माप्येतिऽ ऽस योगी ब्रह्मनिर्वाणं ब्रह्मभूतोऽधिगच्छतिऽ ऽमद्भक्त एतद्विज्ञाय मद्भावायोपपद्यतेऽ इत्यादिप्रमाणशतमिहानुसंधेयम् । ऽज्ञात्वा विशतेऽ इत्यनेनैव प्रवेशस्य ज्ञानानन्तर्ये सिद्धेऽपि पुनः ऽतदनन्तरम्ऽ इत्युक्त्या कर्मफलस्य स्वर्गादेरिव ज्ञानफलस्य मुक्तेः साधानोत्तरविलम्बो नास्तीति दर्शितम् । यद्वा न विद्यतेऽन्तरम् भेदोऽस्येत्यनन्तरम्, तदिति ब्रह्म; अद्वितीयब्रह्मरूपं मां ज्ञात्वा विशतीत्यर्थः । यत्त्वत्र रामानुजेन व्याख्यातम्— ऽमां तत्त्वतो ज्ञात्वा तदनन्तरं तत्त्वज्ञानानन्तरं ततो भक्तितो मां प्रविशति। मद्विभूतिगुणदर्शनोत्तरकालभाविन्यानवधिकातिशयभक्त्या मां प्राप्नोतीत्यर्थः। तथा च तत इति प्राप्तिहेतुतया निर्दिष्टा भक्तिरेव, ऽभक्त्या त्वनन्यया शक्यःऽ इति तस्या एव प्रवेशहेतुत्वश्रवणात्ऽ इति; तत्र वक्तव्यम्— किमियं भक्तिर्ज्ञानरूपा किं वा ज्ञानहेतुरर्थान्तरम्? आद्ये, इष्टापत्तिः। अन्त्ये तु परमात्मप्रवेशहेतुत्वेनाभिमताया भक्तेः ऽभक्त्या मामभिजानातिऽ इति ज्ञानहेतुत्वेन पूर्वार्धोक्तभक्त्यभिन्नत्वे तस्यास्तत्त्वदर्शनोत्तरकालभावित्वमनुपपन्नम्। तद्भिन्नत्वे तु तत इति पूर्वोक्तभक्तिपरामर्शकसर्वनामशब्दानुपपत्तिः। किं च प्रेमरूपा क्रिया भक्तिर्ज्ञानस्यैव साधनं ज्ञानमेव तु मुक्ति प्रति साधनमिति गीताचार्यस्य भगवतो मतम्, यदाहुः स्वयमेव—ऽतेषां सततयुक्तानां भजतां प्रीतिपूर्वकम्। ददामि बुद्धियोगं तं येन मामुपयान्ति ते। मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यतेऽ इति। अतो भक्तेर्मुक्तिहेतुत्वमयुक्तम्। पराकान्तं च पूर्वाचार्यैर्मुक्तेर्ज्ञानैकसाध्यत्वव्यवस्थापने। ऽभक्त्या त्वनन्यया शक्यःऽ इति तु ज्ञानद्वारकमेव मुक्तिहेतुत्वं भक्तेः प्रतिपादयति, ऽददामि बुद्धियोगम्ऽ इति प्रागुक्तवचनैकार्थ्यात् ऽज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परंतपऽ इति वाक्यशेषे प्रवेशरूपमुक्तिहेतोः, साक्षात्कारत्वोक्तेश्चेति दिक्॥  
+अथेदानीं फलत्यागपूर्वकभगवदेकाराधनरूपकर्मानुष्ठानलक्षणसात्त्विकत्यागात्मकसंन्यासस्तत्त्वज्ञानहेतुरित्यमुमध्यायार्थमुपसंहर्तुं प्रशंमति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+रागो यस्मात् तत् विरागं विरागमेव वैराग्यं ब्रह्म समुपाश्रितः सम्यक् तादात्म्यलक्षणसामीप्येन उपाश्रितः स्थितः समुपाश्रितः ।  
+ततोपि किं इत्यत आह । भक्त्येति । हे कौंतेय ! अहं यावान्
+
+देशकालवस्तुपरिच्छेदशून्यः अस्मि चेत्यपरं यः सत्यज्ञानरूपः अस्मि ब्रह्मभूतः भक्त्या ऐकात्म्यलक्षणयां मां परमात्मानं तत्त्वतः याथात्म्यज्ञानेन देशकालवस्तुपरिच्छेदशून्यं सत्यज्ञानरूपं परमात्मानं अभिजानाति समीपं जानाति । किंच ततः तदनंतरं यथार्थज्ञानप्राप्त्यनंतरं तत्त्वतः यथाशास्त्रं ज्ञात्वा अहं ब्रह्मास्मीति विदित्वा अनुभूय तदनंतरं प्रारब्धक्षयानंतरं मां सत्यादिलक्षणं विशते विशति विदेहकैवल्यं प्राप्नोति इत्यर्थः । यथा घटध्वंसे घटाकाशः महाकाशं प्रविशते तद्वत् ।
 </details>
 </details>
 
@@ -982,9 +1107,32 @@ By Devotion he knows Me in truth, what and who I am; then, knowing Me in truth, 
 ॥18.55॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+यदुक्तं नैष्कर्म्यसिद्धिसाधनं निबोधेत्येवोच्यते, न तु तदनन्तरं ब्रह्मप्राप्तिसाधनमिति । तदयुक्तम् । बुद्ध्या विशुद्धयेत्यादिसाधनमुक्त्वा ब्रह्मभूयाय कल्पत इत्युक्तत्वात् । अन्यथा नैष्कर्म्यसिद्धिं प्राप्तो भूत्वेति वक्तव्यत्वादित्याशंकां परिहरन् ब्रह्मभूयपदस्यान्यथाप्रतीतिनिरासायार्थमाह ॥ विमुच्येति ॥ ज्ञानानन्तरं लक्ष्मीप्राप्तौ साधनानामनावश्यकत्वात् नैष्कर्म्यसिद्धिं प्राप्तो भूत्वेत्यत्राभिप्रेतमेवेति भावः ॥
+
+’यतः प्रवृत्तिः ’ इत्युक्तमेव विशिष्यते- ’सर्व ’ इति । तत्र मद्व्यपाश्रयश्चेत् यथेष्टतो निषिद्धान्यनिषिद्धानि वा सर्वमर्माणि कुर्वाणः शाश्वतं पदं प्राप्नोतीत्यन्यथाप्रतीतिनिरासाय तद्व्याचष्टे ॥ विहितानीति ॥ मद्व्यपाश्रय इति ॥ मय्येव समर्पयन्नित्यर्थः । प्रतीतार्थ एव किं न स्यादित्यत आह ॥ न हीति ॥ नात्र यथेष्टतो निषिद्धानिषिद्धकर्माचरणे तात्पर्यं कल्प्यम् । तथासति भगवदाश्रयस्य विहिताकारणेऽप्यत्र तात्पर्यप्रसङ्गात् । निषिद्धकरणविहिताकरणयोः समानत्वदित्यर्थः । अत्र भगवदाश्रितस्य विहिताकरणेऽपि तात्पर्यं स्यादेवेत्यत आह॥ मामिति ॥ यद्यत्र भगवदाश्रितस्य विहिताकरणेऽपि तात्पर्यं तर्हि भगवदाश्रितस्यैवार्जुनस्य ’मामनुस्मर उध्य च ’ इत्यादौ विहितयुद्धाकरणे ’अथ चेत्त्वमिमं धर्म्यं ’ इत्यादौ प्राक् प्रत्यवाय उक्तः । तद्विरोधः स्यादिति भावः
+
+। प्रतीतार्थानङ्गीकारेऽपिशब्दवैय्यर्थ्यमित्यत आह ॥ अपीति ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 When by such devotion he duly understands with truth how I am all-pervading, what I am by name and substance, only after having thus truly known Me, he enters into Me.
+
+V. Thus: by the strength of devotion. Enters into Me: becomes released from Samsara. (55.)
+
+A. Giving a few more necessary steps Sri Krishna concludes the subject matter of this Sastra.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** ततश्च किम् इत्यत उच्यते– भक्त्येति ॥ यावान् अहं यत्परिमाणः देशकालगुणैर्व्याप्तो यश्च यन्नामा यद्रूपश्च अस्मि तावन्तं च मां तत्त्वतः स्वस्वयोग्यतानुसारेणेति यावत्, तथा भक्त्या मामभिजानाति सम्यगवबुध्यते ततो भक्तिप्रास्यनन्तरं स्वगतभेदरहितं तद् वैदिकवेद्यत्वहेतुना तच्छब्दवाच्यं ब्रह्म मां विशते प्रविशति प्रपद्यत इत्यर्थः ॥ ५५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+तया भक्त्या सदनन्तगुणमाकाशवदसङ्गोदासीनमपि विश्वोदयादिकर्तारं सर्वभूतसममपि स्वाश्रितवत्सलं दुष्टनिग्रहतत्परं मां मत्प्रसादलब्धज्ञानेन तत्त्वतः जानाति यावान् अघटघटनापटीयोऽनन्तशक्तिमान् यश्च चिदानन्दघनस्वरूपः, तं मां तत्त्वतो जानाति, नत्वैन्द्रजालिकमिवाविद्यमानप्रदर्शकप्रतारकं मायाविनं दैत्य इव जानाति। यथा दैत्या अघटघटनापटीयस्सामर्थ्यं मिथ्या, अयं प्रतारक इति जानन्ति, मृषाज्ञानित्वात्। अयः न तथा जानाति। किन्तु, यादृशमबाधितं मदचिन्त्यसामर्थ्यं तादृशं स्वयोग्यतानुसारात् सम्यग् जानातीत्यर्थः। ततः भक्तिपूर्वकापरोक्षोत्तरं मां तत्त्वतः³ ज्ञात्वा मां विशते मत्साम्यरूपं सायुज्यं प्राप्नोति तदनन्तरं मत्प्रसादयुक्तापरोक्षज्ञानाव्यवहितोत्तरक्षणमेव। नतु किञ्चिद्विलम्बेनेत्यर्थः। यद्वा, ततः भक्तिपूर्वकमदपरोक्षज्ञानानन्तरं तत्त्वतः प्रारब्धकर्मक्षयपूर्वकं ज्ञात्वा तदनन्तरं प्रारब्धकर्मक्षयसहितभगवदपरोक्षाव्यवहितोत्तरक्षणं विशते इत्यर्थः। ननु शुद्धान्तकरणेन क्षत्रियादिना किं कर्माण्यनुष्ठेयानि? किं वा सर्वकर्मसन्यासः कर्तव्यः? नाद्यः। शुद्धान्तःकरणस्य कर्मानधिकारात्। ‘योगारूढस्य तस्यैव शमः कारणमुच्यतेऽ४ इत्यादिना योगारूढस्य कर्मनिषेधाच्च। न द्वितीयः। 'स्वधर्मे निधनं श्रेयः परधर्मो भयावहः' इत्यादिना ब्राह्मणधर्मस्य सर्वकर्मसन्न्यासस्य क्षत्रियादिकं प्रति निषेधात्। नच कर्मानुष्ठानकर्मत्यागयोरन्यतरमन्तरेण तृतीयः प्रकारोऽस्ति। तस्मादुभयोरपि प्रतिषिद्धत्वे गत्यन्तराभावेन चावश्यकर्तव्ये प्रतिषेधातिक्रमे कर्मत्याग एव श्रेयान्। बन्धहेतुपरित्यागेन मोक्षसाधनपौष्कल्यात्। नतु कर्माण्यनुष्ठेयानि चित्तविक्षेपहेतुत्वेन मोक्षसाधनज्ञानप्रतिबन्धकत्वादित्यभिप्रायमर्जुनस्य लक्ष्याह - सर्वेति॥
 </details>
 </details>
 
@@ -1011,24 +1159,7 @@ When by such devotion he duly understands with truth how I am all-pervading, wha
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.55॥ भक्त्येति। स मदीयया भक्त्या निर्गुणया निर्गुणविषयकत्वात्परया
-मामेकं निर्गुणं पुरुषोत्तममभिजानाति तत्त्वतः यावान्यश्चास्मीति।
-यादृशैश्वर्याद्यनन्तालौकिकगुणविशिष्टो यादृशलीलापरिकरसहितः
-प्राकृतगुणसृष्टिरहितो ब्रह्मपरमात्मा भगवानिति भेदेन ततो नामविस्तृतोऽस्मि
-यथातथा मामभिजानाति; एवं अभिज्ञानमुक्तं भागवतचतुश्श्लोक्यांयावानहं
-यथाभावो यद्रूपगुणकर्मकः \[भाग.2।9।31\] इत्यादि। तदनन्तरं तत्त्वतो मां
-पुरुषोत्तमं ज्ञात्वेत्यनुवादः तत्त्वतो वा पुरुषोत्तमं मां विशते प्रवेश
-एव फलंनिर्गुणा मुक्तिरस्माद्धि सगुणा साऽन्यसेवया इति
-निबन्धेअलौकिकसामर्थ्यं सायुज्यं सेवोपयोगिदेहो वा वैकुण्ठादिषु इति
-सेवाफले च निरूपितम्। अथवाऽऽविशते पुरुषोत्तमाविष्टो भवति।
-अतएवोक्तमाचार्यैः सुबोधिन्यांशुको भावनया गोकुले स्थित्वाऽऽह य एतदिति स
-भगवान् इति च। तेन ब्रह्मभूतोऽपि शुकः श्रीपुरुषोत्तमभक्तितत्त्वज्ञानतः
-श्रीपुरुषोत्तमाविष्ट एव तल्लीलामध्यपाती भवतीत्यवसीयते। तदनन्तरं तेन
-नान्तरं भेदो यथा भवति तथेति वा। तथा च श्रुतिः -- ब्रह्मविदाप्नोति परं
-\[तैत्ति.2।1।1\] य(त)दक्षरे परमे व्योमन् \[महाना.1।2\] यो वेद निहितं
-गुहायां \[तै.उ.2।1।1\] सोऽश्नुते सर्वान्कामान्सह ब्रह्मणा विपश्चिता
-\[तैत्ति.2।1।1\] इति। एतेनाक्षरमार्गात् भगवन्मार्गे वैलक्षण्यं यत्र
-भगवानेव प्रमाणं प्रमेयं चेति दर्शितम्।
+॥18.55॥ भक्त्येति। स मदीयया भक्त्या निर्गुणया निर्गुणविषयकत्वात्परया मामेकं निर्गुणं पुरुषोत्तममभिजानाति तत्त्वतः यावान्यश्चास्मीति। यादृशैश्वर्याद्यनन्तालौकिकगुणविशिष्टो यादृशलीलापरिकरसहितः प्राकृतगुणसृष्टिरहितो ब्रह्मपरमात्मा भगवानिति भेदेन ततो नामविस्तृतोऽस्मि यथातथा मामभिजानाति; एवं अभिज्ञानमुक्तं भागवतचतुश्श्लोक्यांयावानहं यथाभावो यद्रूपगुणकर्मकः \[भाग.2।9।31\] इत्यादि। तदनन्तरं तत्त्वतो मां पुरुषोत्तमं ज्ञात्वेत्यनुवादः तत्त्वतो वा पुरुषोत्तमं मां विशते प्रवेश एव फलंनिर्गुणा मुक्तिरस्माद्धि सगुणा साऽन्यसेवया इति निबन्धेअलौकिकसामर्थ्यं सायुज्यं सेवोपयोगिदेहो वा वैकुण्ठादिषु इति सेवाफले च निरूपितम्। अथवाऽऽविशते पुरुषोत्तमाविष्टो भवति। अतएवोक्तमाचार्यैः सुबोधिन्यांशुको भावनया गोकुले स्थित्वाऽऽह य एतदिति स भगवान् इति च। तेन ब्रह्मभूतोऽपि शुकः श्रीपुरुषोत्तमभक्तितत्त्वज्ञानतः श्रीपुरुषोत्तमाविष्ट एव तल्लीलामध्यपाती भवतीत्यवसीयते। तदनन्तरं तेन नान्तरं भेदो यथा भवति तथेति वा। तथा च श्रुतिः -- ब्रह्मविदाप्नोति परं \[तैत्ति.2।1।1\] य(त)दक्षरे परमे व्योमन् \[महाना.1।2\] यो वेद निहितं गुहायां \[तै.उ.2।1।1\] सोऽश्नुते सर्वान्कामान्सह ब्रह्मणा विपश्चिता \[तैत्ति.2।1।1\] इति। एतेनाक्षरमार्गात् भगवन्मार्गे वैलक्षण्यं यत्र भगवानेव प्रमाणं प्रमेयं चेति दर्शितम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -1050,10 +1181,83 @@ When by such devotion he duly understands with truth how I am all-pervading, wha
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.55॥ ततश्च **-- भक्त्या मामिति।** तया च परया भक्त्या तत्त्वतो
-मामभिजानाति। कथंभूतम्; यावान् सर्वव्यापी यश्चास्मि
-सच्चिदानन्दघनस्तथाभूतम्। ततश्च मामेवं तत्त्वतो ज्ञात्वा तदनन्तरं तस्य
-ज्ञानस्याप्युपरमे सति मां विशते। परमानन्दरूपो भवतीत्यर्थः।
+॥18.55॥ ततश्च **-- भक्त्या मामिति।** तया च परया भक्त्या तत्त्वतो मामभिजानाति। कथंभूतम्; यावान् सर्वव्यापी यश्चास्मि सच्चिदानन्दघनस्तथाभूतम्। ततश्च मामेवं तत्त्वतो ज्ञात्वा तदनन्तरं तस्य ज्ञानस्याप्युपरमे सति मां विशते। परमानन्दरूपो भवतीत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/55_bhaktyA_mAmabhijA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+ननु तया लब्धया भक्त्या तदानीं तस्य किं स्याद् इत्य् अतो ऽर्थान्त्र-न्यासेनाह भक्त्येति । अहं यावान् यश् चास्मि तं मां तत्-पदार्थं ज्ञानी वा नानाविधो भक्तो वा भक्त्यैव तत्त्वतो ऽभिजानाति । भक्त्याहम् एकया ग्राह्यः इति मद्-उक्तेः (भ्प् ११।१४।११) । यस्माद् एवं तस्मात् प्रस्तुतः स ज्ञानी ततस् तया भक्त्यैव तद्-अनन्तरं विद्योपरमाद् उत्तर-काल एव मां ज्ञात्वा मां विशति मत्-सायुज्य-सुखम् अनुभवति । मम मायातीतत्वाद् अविद्यायाश् च मायात्वाद् विद्ययाप्य् अहम् अवगम्य[*एन्द्नोते] इति भावः ।
+
+यत् तु साङ्ख्य-योगौ च वैराग्यं तपो भक्तिश् च केशवे । पञ्च-पर्वैव विद्या इति नारद-पञ्चरात्रे विद्या-वृत्तित्वेन भक्तिः श्रूयते । तत् खलु ह्लादिनी-शक्ति-वृत्तेर् भक्तेर् एव कला काचिद् विद्या-साफल्यार्थं विद्यायां प्रविष्टा । कर्म-साफल्यार्थं कर्म-योगे ऽपि प्रविशति । तया विना कर्म-ज्ञान-योगादीनां श्रम-मात्रत्वोक्तेः । यतो निर्गुणा भक्तिः सद्-गुणमय्या विद्याया वृत्तिर् वस्तुतो न भवति, अतो ह्य् अज्ञान-निवर्तकत्वेनैव विद्यायाः कारणत्वं तत्-पदार्थ-ज्ञाने तु भक्तेर् एव ।
+
+किं च - सत्त्वात् सञ्जायते ज्ञानम् इति स्मृतेः (गीता १४।१७) सत्त्वजं ज्ञानं सत्त्वम् एव । तच् च सत्त्वं विद्या-शब्देनोच्यते यथा तथा भक्त्य्-उत्थं ज्ञानं भक्तिर् एव सैव क्वचित् भक्ति-शब्देन क्वचित् ज्ञान-शब्देन चोच्यत इति ज्ञानम् अपि द्विविधं द्रष्टव्यम् । तत्र प्रथमं ज्ञानं सन्न्यस्य द्वितीयेन ज्ञानेन ब्रह्म-सायुज्यम् आप्नुयाद् इत्य् एकादश-स्कन्ध-पञ्चविंशत्य्-अध्याय-दृष्ट्यापि[*एन्द्नोते] ज्ञेयम् । अत्र केचिद् भक्त्या विनैव केवलेनैव ज्ञानेन सायुज्यार्थिनस् ते ज्ञानि-मानिनः क्लेश-मात्र-फला अतिविगीता एव । अन्ये तु भक्त्या विना केवलेन ज्ञानेन न मुक्तिर् इति ज्ञात्वा भक्ति-मिश्रम् एव ज्ञानम् अभस्यन्तो भगवांस् तु मायोपाधिर् एवेति भगवद्-वपुर् गुण-मयं मन्यमाना योगारूढत्व-दशाम् अपि प्राप्तास् ते ऽपि ज्ञानिनो विमुक्त-मानिनो विगीता एव । यद् उक्तम् -
+
+मुख-बाहूरु-पादेभ्यः पुरुषस्याश्रमैः सह । चत्वारो जज्ञिरे वर्णा गुणैर् विप्रादयः पृथक् ॥ (भ्प् ११।५।२)
+
+य एवं पुरुषं साक्षाद् आत्म-प्रभवम् ईश्वरम् । न भजन्त्य् अवजानन्ति स्थानाद् भ्रष्टाः पतन्त्य् अधः ॥ (भ्प् ११।५।३) इति ।
+
+अस्यार्थः ये न भजन्ति ये च भजन्तो ऽप्य् अवजानन्ति ते सन्न्यासिनो ऽपि विनष्ट-विद्या अप्य् अधः पतन्ति । तथा च ह्य् उक्तम् -
+
+ये ऽन्ये ऽरविन्दाक्ष विमुक्त-मानिनस् त्वय्य् अस्त-भावाद् अविशुद्ध-बुद्धयः । आरुह्य कृच्छ्रेण परं पदं ततः पतन्त्य् अधो ऽनादृत-युष्मद्-अङ्घ्रयः ॥ (भ्प् १०।२।३२) इति ।
+
+अत्र आङ्घ्रि-पदं भक्त्यैव प्रयुक्तं विवक्षितम् । अनादृत-युष्मद्-अङ्घ्रय इति तनोर् गुण-मयत्व-बुद्धिर् एव तनोर् अनादरः । यद् उक्तं -
+
+अवजानन्ति मां मूढा मानुषीं तनुम् आश्रितम् । (गीता ९।११) इति ।
+
+वस्तुतस् तु मानुषी सा तनुः सच्चिदानन्दम् अप्य् एव । तस्याः दृश्यत्वं तु दुस्तर्क्य-तदीय-कृपा-शक्ति-प्रभावाद् एव । यद् उक्तम् नारायणाध्यात्म-वचनम् -
+
+नित्याव्यक्तो ऽपि भगवान् ईक्ष्(य्)अते निज-शक्तितः । ताम् ऋते परमानन्दं कः पश्येत् तम् इमं प्रभुम् ॥ इति ।
+
+एवं च भगवत्-तनोः सच्चिदानन्दमयत्वे क् प्तं सच्-चिद्-आनन्द-विग्रहम् श्री-वृन्दावन-सुर-भूरुह-तलासीनम् इति (ग्तु १।३३) । शाब्दं ब्रह्म वपुर् दधत् इत्य् आदि श्रुतिः-स्मृति-पर-सहस्र-वचनेषु प्रमाणेषु सत्स्व् अपि - मायां तु प्रकृतिं विद्यान् मायिनं तु महेश्वरम् इति (श्वेतु ४।२) इति श्रुति-दृष्ट्यैव भगवान् अपि मायोपाधिर् इति मन्यन्ते किन्तु स्वरूप-भूतया नित्य-शक्त्या मायाख्यया युतः । अतो माय-मयं विष्णुं प्रवदन्ति सनातनम् इति माध्व-भाष्य-प्रमाणित-श्रुतेः । मायां त्व् इत्य् अत्र माया-शब्देन स्वरूप-भूता चिच्-छक्तिर् एवाभिधीयते न त्व् अस्वरूप-भूता त्रिगुण-मय्य् एव शक्तिर् इति तस्याः श्रुतेर् अर्थं न मन्यन्ते । यद् वा प्रकृतिं दुर्गां मायिनं तु महेश्वरं शम्भुं विद्याद् इत्य् अर्थम् अपि नैव मन्यन्ते ।
+
+अतो भगवद्-अपराधेन जीवन्-मुक्त्व-दशां प्राप्ता अपि ते ऽधः पतन्ति । यद् उक्तं वासना-भाष्य-धृतं परिशिष्ट-वचनम् ।
+
+जीवन्-मुक्ता अपि पुनर् यान्ति संसार-वासनाम् । यद्य् अचिन्त्य-महा-शक्तौ भगवत्य् अपराधिनः ॥ इति ।
+
+ते च फल-प्राप्तौ सत्याम् अर्थात् नास्ति साधनोपयोग इति मत्वा ज्ञान-सन्न्यास-काले ज्ञानं तत्र गुणी-भूतां भक्तिम् अपि सन्त्यज्य, मिथ्यैवापरोक्षानुभवं त्व् अस्य मन्यन्ते । श्री-विग्रहापराधेन भक्त्या अपि ज्ञानेन सार्धम् अन्तर्धानाद् भक्तिं ते पुनर् नैव लभन्ते । भक्त्या विना च तत्-पदार्थाननुभावान् मृषा-समाधयो जीवन्-मुक्त-मानिन एव ते ज्ञेयाः । यद् उक्तम् - ये ऽन्ये ऽरविन्दाक्ष विमुक्त-मानिनः इति ।
+
+ये तु भक्ति-मिश्रं ज्ञानम् अभ्यस्यन्तो भगवन्-मूर्तिं सच्-चिद्-आनन्दमयीम् एव मानयानाः क्रमेणाविद्याविद्ययोर् उपरामे परां भक्तिं लभन्ते । ते जीवन्-मुक्ता द्विविधाः । एके सायुज्यार्थं भक्तिं कुर्वन्तस् तयैव तत् पदार्थम् अपरोक्षीकृत्य तस्मिन् सायुज्यं लभन्ते ते सङ्गीता एव । अपरे भूरिभागा यादृच्छिक-शान्त-महा-भागवत-सङ्ग-प्रभावेन त्यक्त-मुमुक्षाः शुकादिवद् भक्ति-रस-माधुर्यास्वाद एव निमज्जन्ति, ते तु परम-सङ्गीता एव । यद् उक्तम् -
+
+आत्मारामाश् च मुनयो निर्ग्रन्था अप्य् उरुक्रमे कुर्वन्त्य् अहैतुकीं भक्तिम् इत्थम्भूत-गुणो हरिः ॥ (भ्प् १।७।१०) इति ।
+
+तद् एवं चतुर्विधा ज्ञानिनो द्वये विगीताः पतन्ति, द्वये सङ्गीतास् तरन्ति संसारम् इति ॥५५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ततः किं तद् आह भक्त्येति । स्वरूपतो गुणतश् च यो ऽहं विभूतितश् च यावान् अहम् अस्मि तं माम् परया मद्-भक्त्या तत् त्व् अभिजानात्य् अनुभवति । ततो मत्-परम-भक्तितो हेतोर् उक्त-लक्षणं मां तत्त्वतो याथात्म्येन ज्ञात्वानुभूय तद्-अनन्तरं तत एव हेतोर् मां विशते मया सह युज्यते । पुरं प्रविशति इत्य् अत्र पुर-संयोग एव प्रतीयते न तु पुरात्मकत्वम् ।
+
+अत्र तत्त्वतो ऽभिज्ञाने प्रवेशे च भक्तिर् एव हेतुर् उक्तो बोध्यः । भक्त्या त्व् अनन्यया शक्यः इत्य् (गीता ११।५४) आदि पूर्वोक्तेः । तद्-अनन्तरम् इति मत्-स्वरूप-गुण-विभूति-तात्त्विकानुभवाद् उत्तरस्मिन् काले इत्य् अर्थः । यद् वा, परया भक्त्या मां तत्त्वतो ज्ञात्वा ततस् तां भक्तिम् आदायैव मां विशते । ल्यब्-लोपे कर्मणि पञ्चमी । मोक्षे ऽपि भक्तिर् अस्तीत्य् आह सूत्र-कृत् आप्रायणात् तत्रापि हि दृष्टम् इति (व्स् ४।१।१२) आप्रायणाद् आमोक्षात् तत्रापि च मोक्से भक्तिर् अनुवर्तते इति श्रुतौ दृष्टम् इति सूत्रार्थः । भक्त्या विनष्टाविद्यानां भक्त्याः स्वादो विवर्धते सितया नष्ट-पित्तानां सितास्वादवद् इति रहस्य-विदः । इत्थं च स-निष्ठानां साधन-साध्य-पद्धतिर् उक्ता ॥५५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/55_bhaktyA_mAmabhijA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+ततश्च “भक्तिरेवैनं वर्धयति, भक्तिरेवैनं दर्शयति, भक्तिवशः पुरुषो भक्तिरेव भूयसी” इति श्रुत्युक्तं भक्तेर्भगवद्दर्शनासाधारणकारणत्वं तद्वशीकरणत्वं चाह-भक्त्येति । ततस्तया भक्त्या यावान् यादृशगुणशक्तिविभूतिमानहं यश्च सच्चिदानन्दविग्रहः सर्वज्ञः सर्वकारणं सर्वान्तर्यामी देशकालवस्तुपरिच्छेदशून्यः सर्वव्यापकोऽपि सर्वदोषास्पृष्टः सकलचेतनाचेतनभिन्नाभिन्नस्वभावस्तं मां तत्त्वतः संशयविपर्ययराहित्येनाभिजानाति, साक्षादनुभवति । ततो मां तत्त्वतो ज्ञात्वा तदनन्तरं मयि विशते निरतिशयानन्दं मामनुभवन्निरतिशयानुरागेण सर्वदा मां परिचरन्नभिनिविष्टो मयि वर्तते, कदाचिन्मद्दृष्ट्यगोचरो न भवति । तद्भक्त्या वशीभूतोऽहमपि कदाचित्तद्दृष्ट्यगोचरो न भवामीत्यर्थः । “यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति । तस्याहं न प्रणश्यामि स च मे न प्रणश्यति” इत्युक्तरीत्या सर्वदा मद्दर्शनपरिचर्यया मद्विनाभावेन मय्येव वर्तते । न च मत्तः कदाचिद्वियुज्यते इति भावः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+तादृश्या च परया भक्त्या अहं तत्त्वतो यावान् यावत्प्रमाणो यश्च
+
+यादृशश्चास्मि तादृशमेव मामभिजानाति सम्यक् जानाति भक्तः ।  
+तदनन्तरं मामेव तत्त्वतो ज्ञात्वा तत एव हेतोर्मामेव विशते प्रविशति ।  
+भक्त्या त्वनत्यया शक्यः इति पूर्वमेवोक्तम् तथा च ज्ञाननिष्ठायाः पराकाष्ठा परशिवेन सहैकीभाव एवत्यर्थः ॥ ५५ ॥
+</details>
 
 </details>
 
@@ -1069,8 +1273,7 @@ When by such devotion he duly understands with truth how I am all-pervading, wha
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.55 Through devotion he knows Me in reality, as to what and who I am.
-Then, having known Me in truth, he enters (into Me) immediately after that (Knowledge).
+18.55 Through devotion he knows Me in reality, as to what and who I am. Then, having known Me in truth, he enters (into Me) immediately after that (Knowledge).
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -1090,27 +1293,49 @@ Then, having known Me in truth, he enters (into Me) immediately after that (Know
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.55 भक्त्या by devotion; माम् Me; अभिजानाति (he) knows; यावान् what;
-यः who; च and; अस्मि (I) am; तत्त्वतः in truth; ततः then; माम् Me;
-तत्त्वतः in truth; ज्ञात्वा having known; विशते (he) enters; तत् that;
-अनन्तरम् afterwards.Commentary My devotee; O Arjuna; who has attained to union with Me through singleminded and unflinching devotion is verily My very Self. Devotion culminates in knowledge. Devotion begins with two and ends in one. ParaBhakti (supreme devotion) and Jnana are one.
-Devotion is the mother. Knowledge is the son. By devotion he knows that I am allpervading pure,consciousness he knows that I am nondual; unborn;
-decayless; causeless; selfluminous; indivisible; unchanging he knows that I am destitute of all the differences caused by the limiting adjuncts he knows that I am the support; source; womb; basis; and substratum of everything he knows that I am the ruler of all beings he knows that I am the Supreme Purusha; the controller of Maya; and that this world is a mere appearance. Thus knowing Me in truth or in essence;
-he enters into Me soon after attaining Selfknowledge.The act of knowing and the act of entering are not two distinct acts. Knowing is becoming.
-Knowing is attaining Selfknowledge. To know That is to become That.
-Entering is knowing or beoming That. Entering is the attainment of Selfknowledge or Selfrealisation. These are all jugglery of words only.
-Knowing and entering are synonymous terms. It is very difficult to understand or comprehend transcendental spiritual matters. The teachers use various terms or expressions; analogies; similes; parables; stories;
-etc. to make the aspirant grasp the matter clearly and lucidly. Words are imperfect and languages are defective. They cannot fully express the inner spiritual experiences. The teacher somehow or other expresses to the students or aspirants these spiritual ideas. The aspirant himself will have to realise the Self. That is beyond the reach of words of expressions or analogies of similes. How can there be similes for that nondual Brahman These words are a sort of help or prop for the aspirants to lean upon in the beginning to understand spiritual matters. When he realises the Self; these words are of no value to him. He himself becomes an embodiment of knowledge.
+18.55 भक्त्या by devotion; माम् Me; अभिजानाति (he) knows; यावान् what; यः who; च and; अस्मि (I) am; तत्त्वतः in truth; ततः then; माम् Me; तत्त्वतः in truth; ज्ञात्वा having known; विशते (he) enters; तत् that; अनन्तरम् afterwards.Commentary My devotee; O Arjuna; who has attained to union with Me through singleminded and unflinching devotion is verily My very Self. Devotion culminates in knowledge. Devotion begins with two and ends in one. ParaBhakti (supreme devotion) and Jnana are one. Devotion is the mother. Knowledge is the son. By devotion he knows that I am allpervading pure,consciousness he knows that I am nondual; unborn; decayless; causeless; selfluminous; indivisible; unchanging he knows that I am destitute of all the differences caused by the limiting adjuncts he knows that I am the support; source; womb; basis; and substratum of everything he knows that I am the ruler of all beings he knows that I am the Supreme Purusha; the controller of Maya; and that this world is a mere appearance. Thus knowing Me in truth or in essence; he enters into Me soon after attaining Selfknowledge.The act of knowing and the act of entering are not two distinct acts. Knowing is becoming. Knowing is attaining Selfknowledge. To know That is to become That. Entering is knowing or beoming That. Entering is the attainment of Selfknowledge or Selfrealisation. These are all jugglery of words only. Knowing and entering are synonymous terms. It is very difficult to understand or comprehend transcendental spiritual matters. The teachers use various terms or expressions; analogies; similes; parables; stories; etc. to make the aspirant grasp the matter clearly and lucidly. Words are imperfect and languages are defective. They cannot fully express the inner spiritual experiences. The teacher somehow or other expresses to the students or aspirants these spiritual ideas. The aspirant himself will have to realise the Self. That is beyond the reach of words of expressions or analogies of similes. How can there be similes for that nondual Brahman These words are a sort of help or prop for the aspirants to lean upon in the beginning to understand spiritual matters. When he realises the Self; these words are of no value to him. He himself becomes an embodiment of knowledge.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 By devotion he knows Me truly, how much and what I am. Then, having known Me truly, he forthwith enters into Me.
+
+Then, By devotion etc. By that supreme devotion he knows Me truly: As of what, nature? How much, i.e., all pervading, and what, i.e., Existence, Knowledge, Bliss Absolute, I am. Then, having known Me truly, after that when his knowledge, too, is at rest, he enters into Me, that is to say, he becomes one with supreme Bliss.
 </details>
 
 <details><summary>Telang</summary>
 
 By (that) devotion he truly understands who I am and how great. And then understanding me truly, he forthwith enters into my (essence).
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(18.55–61)*
+
+By (that) devotion he truly understandeth Me. What I am, and who I am; then understanding Me truly, he entereth into Me forthwith.
+
+Even performing all actions at all times having refuge in Me, he obtaineth, through my favour, the seat that is eternal and imperishable. Dedicating in thy heart all actions to Me, being devoted to Me, resorting to mental abstraction, fix thy thoughts constantly on Me. Fixing thy thoughts on Me, thou wilt surmount all difficulties through my grace. But if from self-conceit thou wilt not listen, thou wilt (then) utterly perish. If, having recourse to self-conceit, thou thinkest--I will not fight,--that resolution of thine would be vain, (for) Nature will constrain thee. That which, from delusion, thou dost not wish to do, thou wilt do involuntarily, bound by thy own duty springing from (thy own) nature. The Lord, O Arjuna, dwelleth in the region of the heart of beings, turning all beings as if mounted on a machine, by his illusive power. Seek shelter with Him in every way, O Bharata.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+By devotion he knows Me in reality, what and who I am; then having known Me in reality, he forthwith enters into Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+By devotion he knoweth Me in essence, who and what I am ; having thus known Me in essence he forthwith entereth into the Supreme[^360] (55)
+
+[^360]: " THAT."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+By devotion he knoweth Me in essence, who and what I am; having thus known Me in essence he forthwith entereth into the Supreme.(55)
+
+**भक्त्या** by devotion; **मां** me; **अभिजानाति** (he) knows; **यावान्** how much; **यः** who; **च** and **अस्मि** (I) am; **तत्त्वतः** essentially; **ततः** thence; **मां** me; **तत्त्वतः** essentially; **ज्ञात्वा**
+
+having known; **विशते** (he) enters; **तत्** that; **अनंतरम्** afterwards.
 </details>
 </details>
 
@@ -1121,175 +1346,55 @@ By (that) devotion he truly understands who I am and how great. And then underst
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.55।। उस पराभक्तिसे मेरेको, मैं जितना हूँ और जो हूँ -- इसको तत्त्वसे
-जान लेता है तथा मेरेको तत्त्वसे जानकर फिर तत्काल मेरेमें प्रविष्ट हो
-जाता है।
+॥18.55॥ उस पराभक्तिसे मेरेको, मैं जितना हूँ और जो हूँ -- इसको तत्त्वसे जान लेता है तथा मेरेको तत्त्वसे जानकर फिर तत्काल मेरेमें प्रविष्ट हो जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.55।।***व्याख्या --***  **भक्त्या मामभिजानाति --** जब
-परमात्मतत्त्वमें आकर्षण; अनुराग हो जाता है; तब साधक स्वयं उस परमात्माके
-सर्वथा समर्पित हो जाता है; उस तत्त्वसे अभिन्न हो जाता है। फिर उसका अलग
-कोई (स्वतन्त्र) अस्तित्व नहीं रहता अर्थात् उसके अहंभावका अतिसूक्ष्म अंश
-भी नहीं रहता। इसलिये उसको प्रेमस्वरूपा प्रेमाभक्ति प्राप्त हो जाती है।
-उस भक्तिसे परमात्मतत्त्वका वास्तविक बोध हो जाता है। ,ब्रह्मभूतअवस्था हो
-जानेपर संसारके सम्बन्धका तो सर्वथा त्याग हो जाता है; पर मैं ब्रह्म हूँ;
-मैं शान्त हूँ; मैं निर्विकार हूँ; ऐसा सूक्ष्म अहंभाव रह जाता है। यह
-अहंभाव जबतक रहता है; तबतक परिच्छिन्नता और पराधीनता रहती है। कारण कि यह
-अहंभाव प्रकृतिका कार्य है और प्रकृति पर है इसलिये पराधीनता रहती है।
-परमात्माकी तरफ आकृष्ट होनेसे; पराभक्ति होनेसे ही यह अहंभाव मिटता है
-**(टिप्पणी प₀ 949.1)**। इस अहंभावके सर्वथा मिटनेसे ही तत्त्वका वास्तविक
-बोध होता है।**यावान् --** सातवें अध्यायके आरम्भमें भगवान्ने अर्जुनको
-समग्ररूप सुननेकी आज्ञा दी कि मेरेमें जिसका मन आसक्त हो गया है; जिसको
-मेरा ही आश्रय है; वह अनन्यभावसे मेरे साथ दृढ़तापूर्वक सम्बन्ध रखते हुए
-मेरे जिस समग्ररूपको जान लेता है; उसको तुम सुनो। यही बात भगवान्ने सातवें
-अध्यायके अन्तमें कही कि जरामरणसे मुक्ति पानके लिये जो मेरा आश्रय लेकर
-यत्न करते हैं; वे ब्रह्म; सम्पूर्ण अध्यात्म और सम्पूर्ण कर्मको अर्थात्
-सम्पूर्ण निर्गुणविषयको जान लेते हैं और अधिभूत; अधिदैव और अधियज्ञके सहित
-मुझको अर्थात् सम्पूर्ण सगुणविषयको जान लेते हैं। इस प्रकार निर्गुण और
-सगुणके सिवाय राम; कृष्ण; शिव; गणेश; शक्ति; सूर्य आदि अनेक रूपोंमें प्रकट
-होकर परमात्मा लीला करते हैं; उनको भी जान लेना -- यही पराभक्तिसे
-**यावान्** अर्थात् समग्ररूपको जानना है।**यश्चास्मि तत्त्वतः --** वे ही
-परमात्मा अनेक रूपोंमें; अनेक आकृतियोंमें; अनेक शक्तियोंको साथ लेकर; अनेक
-कार्य करनेके लिये बारबार प्रकट होते हैं; और वे ही परमात्मा अनेक
-सम्प्रदायोंमें अपनीअपनी भावनाके अनुसार अनेक इष्टदेवोंके रूपमें कहे जाते
-हैं। वास्तवमें परमात्मा एक ही हैं। इस प्रकार मैं जो हूँ -- इसे तत्त्वसे
-जान लेता है।  
+॥18.55॥***व्याख्या --***  **भक्त्या मामभिजानाति --** जब परमात्मतत्त्वमें आकर्षण; अनुराग हो जाता है; तब साधक स्वयं उस परमात्माके सर्वथा समर्पित हो जाता है; उस तत्त्वसे अभिन्न हो जाता है। फिर उसका अलग कोई (स्वतन्त्र) अस्तित्व नहीं रहता अर्थात् उसके अहंभावका अतिसूक्ष्म अंश भी नहीं रहता। इसलिये उसको प्रेमस्वरूपा प्रेमाभक्ति प्राप्त हो जाती है। उस भक्तिसे परमात्मतत्त्वका वास्तविक बोध हो जाता है। ,ब्रह्मभूतअवस्था हो जानेपर संसारके सम्बन्धका तो सर्वथा त्याग हो जाता है; पर मैं ब्रह्म हूँ; मैं शान्त हूँ; मैं निर्विकार हूँ; ऐसा सूक्ष्म अहंभाव रह जाता है। यह अहंभाव जबतक रहता है; तबतक परिच्छिन्नता और पराधीनता रहती है। कारण कि यह अहंभाव प्रकृतिका कार्य है और प्रकृति पर है इसलिये पराधीनता रहती है। परमात्माकी तरफ आकृष्ट होनेसे; पराभक्ति होनेसे ही यह अहंभाव मिटता है **(टिप्पणी प॰ 949.1)**। इस अहंभावके सर्वथा मिटनेसे ही तत्त्वका वास्तविक बोध होता है।**यावान् --** सातवें अध्यायके आरम्भमें भगवान्ने अर्जुनको समग्ररूप सुननेकी आज्ञा दी कि मेरेमें जिसका मन आसक्त हो गया है; जिसको मेरा ही आश्रय है; वह अनन्यभावसे मेरे साथ दृढ़तापूर्वक सम्बन्ध रखते हुए मेरे जिस समग्ररूपको जान लेता है; उसको तुम सुनो। यही बात भगवान्ने सातवें अध्यायके अन्तमें कही कि जरामरणसे मुक्ति पानके लिये जो मेरा आश्रय लेकर यत्न करते हैं; वे ब्रह्म; सम्पूर्ण अध्यात्म और सम्पूर्ण कर्मको अर्थात् सम्पूर्ण निर्गुणविषयको जान लेते हैं और अधिभूत; अधिदैव और अधियज्ञके सहित मुझको अर्थात् सम्पूर्ण सगुणविषयको जान लेते हैं। इस प्रकार निर्गुण और सगुणके सिवाय राम; कृष्ण; शिव; गणेश; शक्ति; सूर्य आदि अनेक रूपोंमें प्रकट होकर परमात्मा लीला करते हैं; उनको भी जान लेना -- यही पराभक्तिसे **यावान्** अर्थात् समग्ररूपको जानना है।**यश्चास्मि तत्त्वतः --** वे ही परमात्मा अनेक रूपोंमें; अनेक आकृतियोंमें; अनेक शक्तियोंको साथ लेकर; अनेक कार्य करनेके लिये बारबार प्रकट होते हैं; और वे ही परमात्मा अनेक सम्प्रदायोंमें अपनीअपनी भावनाके अनुसार अनेक इष्टदेवोंके रूपमें कहे जाते हैं। वास्तवमें परमात्मा एक ही हैं। इस प्रकार मैं जो हूँ -- इसे तत्त्वसे जान लेता है।  
   
-**ततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम् --** ऐसा मुझे तत्त्वसे जानकर
-तत्काल **(टिप्पणी प₀ 949.2)** मेरेमें प्रविष्ट हो जाता है अर्थात् मेरे
-साथ भिन्नताका जो भाव था; वह सर्वथा मिट जाता है। तत्त्वसे जाननेपर उसमें जो
-अनजानपना था; वह सर्वथा मिट जाता है और वह उस तत्त्वमें प्रविष्ट हो जाता
-है। यही पूर्णता है और इसीमें मनुष्यजन्मकी सार्थकता है।  
+**ततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम् --** ऐसा मुझे तत्त्वसे जानकर तत्काल **(टिप्पणी प॰ 949.2)** मेरेमें प्रविष्ट हो जाता है अर्थात् मेरे साथ भिन्नताका जो भाव था; वह सर्वथा मिट जाता है। तत्त्वसे जाननेपर उसमें जो अनजानपना था; वह सर्वथा मिट जाता है और वह उस तत्त्वमें प्रविष्ट हो जाता है। यही पूर्णता है और इसीमें मनुष्यजन्मकी सार्थकता है।  
   
 **विशेष बात**  
   
-जीवका परमात्मामें प्रेम (रति; प्रीति या आकर्षण) स्वतः है। परन्तु जब यह
-जीव प्रकृतिके साथ सम्बन्ध जोड़ लेता है; तब वह परमात्मासे विमुख हो जाता
-है और उसका संसारमें आकर्षण हो जाता है। यह आकर्षण ही वासना; स्पृहा;
-कामना; आशा; तृष्णा आदि नामोंसे कहा जाता है। इस वासना आदिका जो विषय
-(प्रकृतिजन्य पदार्थ) है; वह क्षणभङ्गुर और परिवर्तनशील है तथा यह जीवात्मा
-स्वयं; नित्य और अपरिवर्तनशील है। परन्तु ऐसा होते हुए भी प्रकृतिके साथ
-तादात्म्य होनेसे यह परिवर्तनशीलमें आकृष्ट हो जाता है। इससे इसको मिलता तो
-कुछ नहीं; पर कुछ मिलेगा -- इस भ्रम; वासनाके कारण यह जन्ममरणके चक्करमें
-पड़ा हुआ महान् दुःख पाता रहता है। इससे छूटनेके लिये भगवान्ने योग बताया
-है। वह योग जडतासे सम्बन्धविच्छेद करके परमात्माके साथ नित्ययोगका अनुभव
-करा देता है।  
+जीवका परमात्मामें प्रेम (रति; प्रीति या आकर्षण) स्वतः है। परन्तु जब यह जीव प्रकृतिके साथ सम्बन्ध जोड़ लेता है; तब वह परमात्मासे विमुख हो जाता है और उसका संसारमें आकर्षण हो जाता है। यह आकर्षण ही वासना; स्पृहा; कामना; आशा; तृष्णा आदि नामोंसे कहा जाता है। इस वासना आदिका जो विषय (प्रकृतिजन्य पदार्थ) है; वह क्षणभङ्गुर और परिवर्तनशील है तथा यह जीवात्मा स्वयं; नित्य और अपरिवर्तनशील है। परन्तु ऐसा होते हुए भी प्रकृतिके साथ तादात्म्य होनेसे यह परिवर्तनशीलमें आकृष्ट हो जाता है। इससे इसको मिलता तो कुछ नहीं; पर कुछ मिलेगा -- इस भ्रम; वासनाके कारण यह जन्ममरणके चक्करमें पड़ा हुआ महान् दुःख पाता रहता है। इससे छूटनेके लिये भगवान्ने योग बताया है। वह योग जडतासे सम्बन्धविच्छेद करके परमात्माके साथ नित्ययोगका अनुभव करा देता है।  
   
-गीतामें मुख्यरूपसे तीन योग कहे हैं -- कर्मयोग; ज्ञानयोग और भक्तियोग। इन
-तीनोंपर विचार किया जाय तो भगवान्का प्रेम तीनों ही योगोंमें है।
-कर्मयोगमें उसको कर्तव्यरति कहते हैं अर्थात् वह रति कर्तव्य होती है --
-**स्वे स्वे कर्मण्यभिरतः** (18। 45)। \[कर्मयोगकी यह रति अन्तमें
-आत्मरतिमें परिणत हो जाती है (गीता 2। 55 3। 17) और जिस कर्मयोगीमें
-भक्तिके संस्कार हैं; उसकी यह रति भगवद्रतिमें परिणत हो जाती है। \]
-ज्ञानयोगमें उसी प्रेमको आत्मरति कहते हैं अर्थात् वह रति स्वरूपमें होती
-है -- **योऽन्तःसुखोऽन्तरारामः** (5। 24)। और भक्तियोगमें उसी प्रेमको
-भगवद्रति कहते हैं अर्थात् वह रति भगवान्में होती है **(टिप्पणी प₀
-950.1)** -- **तुष्यन्ति च रमन्ति च** (10। 9)। इस प्रकार इन तीनों
-योगोंमें रति होनेपर भी गीतामें भगवद्रति की विशेषरूपसे महिमा गायी गयी
-है।  
+गीतामें मुख्यरूपसे तीन योग कहे हैं -- कर्मयोग; ज्ञानयोग और भक्तियोग। इन तीनोंपर विचार किया जाय तो भगवान्का प्रेम तीनों ही योगोंमें है। कर्मयोगमें उसको कर्तव्यरति कहते हैं अर्थात् वह रति कर्तव्य होती है -- **स्वे स्वे कर्मण्यभिरतः** (18। 45)। \[कर्मयोगकी यह रति अन्तमें आत्मरतिमें परिणत हो जाती है (गीता 2। 55 3। 17) और जिस कर्मयोगीमें भक्तिके संस्कार हैं; उसकी यह रति भगवद्रतिमें परिणत हो जाती है। \] ज्ञानयोगमें उसी प्रेमको आत्मरति कहते हैं अर्थात् वह रति स्वरूपमें होती है -- **योऽन्तःसुखोऽन्तरारामः** (5। 24)। और भक्तियोगमें उसी प्रेमको भगवद्रति कहते हैं अर्थात् वह रति भगवान्में होती है **(टिप्पणी प॰ 950.1)** -- **तुष्यन्ति च रमन्ति च** (10। 9)। इस प्रकार इन तीनों योगोंमें रति होनेपर भी गीतामें भगवद्रति की विशेषरूपसे महिमा गायी गयी है।  
   
-तपस्वी; ज्ञानी और कर्मी -- इन तीनोंसे भी योगी (समतावाला) श्रेष्ठ है
-(गीता 6। 46)। तात्पर्य यह है कि जडतासे सम्बन्ध रखते हुए बड़ा भारी तप
-करनेपर; बहुतसे शास्त्रोंका (अनेक प्रकारका) ज्ञानसम्पादन करनेपर और यज्ञ;
-दान; तीर्थ आदिके बड़ेबड़े अनुष्ठान करनेपर जो कुछ प्राप्त होता है; वह सब
-अनित्य ही होता है; पर योगीको नित्यतत्त्वकी प्राप्ति होती है। अतः तपस्वी;
-ज्ञानी और कर्मी -- इन तीनोंसे योगी श्रेष्ठ है। इस प्रकारके कर्मयोगी;
-ज्ञानयोगी; हठयोगी; लययोगी आदि सब योगियोंमें भी भगवान्ने भक्तियोगी को
-सर्वश्रेष्ठ बताया है (गीता 6। 47)। यही भक्तियोगी भगवान्के समग्ररूपको जान
-लेता है। साङ्ख्ययोगी भी पराभक्तिके द्वारा उस समग्ररूपको जान लेता है। उसी
-समग्ररूपका वर्णन यहाँ **यावान्** पदसे हुआ है **(टिप्पणी प₀ 950.2)**। इस
-प्रकरणके आरम्भमें अन्तःकरणकी शुद्धिरूप सिद्धिको प्राप्त हुआ साधक जिस
-प्रकार ब्रह्मको प्राप्त होता है -- यह कहनेकी प्रतिज्ञा की और बताया कि
-ध्यानयोगके परायण होनेसे वह वैराग्यको प्राप्त होता है। वैराग्यसे अहंकार
-आदिका त्याग करके ममतारहित होकर शान्त होता है। तब वह ब्रह्मप्राप्तिका
-पात्र होता है। पात्र होते ही उसकी ब्रह्मभूतअवस्था हो जाती है।
-ब्रह्मभूतअवस्था होनेपर संसारके सम्बन्धसे जो रागद्वेष; हर्षशोक आदि
-द्वन्द्व होते थे; वे सर्वथा मिट जाते हैं तो वह सम्पूर्ण प्राणियोंमें सम
-हो जाता है। सम होनेपर,पराभक्ति प्राप्त हो जाती है। वह पराभक्ति ही
-वास्तविक प्रीति है। उस प्रीतिसे परमात्माके समग्ररूपका बोध हो जाता है।
-बोध होते ही उस तत्त्वमें प्रवेश हो जाता है -- **विशते तदनन्तरम्**।  
+तपस्वी; ज्ञानी और कर्मी -- इन तीनोंसे भी योगी (समतावाला) श्रेष्ठ है (गीता 6। 46)। तात्पर्य यह है कि जडतासे सम्बन्ध रखते हुए बड़ा भारी तप करनेपर; बहुतसे शास्त्रोंका (अनेक प्रकारका) ज्ञानसम्पादन करनेपर और यज्ञ; दान; तीर्थ आदिके बड़ेबड़े अनुष्ठान करनेपर जो कुछ प्राप्त होता है; वह सब अनित्य ही होता है; पर योगीको नित्यतत्त्वकी प्राप्ति होती है। अतः तपस्वी; ज्ञानी और कर्मी -- इन तीनोंसे योगी श्रेष्ठ है। इस प्रकारके कर्मयोगी; ज्ञानयोगी; हठयोगी; लययोगी आदि सब योगियोंमें भी भगवान्ने भक्तियोगी को सर्वश्रेष्ठ बताया है (गीता 6। 47)। यही भक्तियोगी भगवान्के समग्ररूपको जान लेता है। साङ्ख्ययोगी भी पराभक्तिके द्वारा उस समग्ररूपको जान लेता है। उसी समग्ररूपका वर्णन यहाँ **यावान्** पदसे हुआ है **(टिप्पणी प॰ 950.2)**। इस प्रकरणके आरम्भमें अन्तःकरणकी शुद्धिरूप सिद्धिको प्राप्त हुआ साधक जिस प्रकार ब्रह्मको प्राप्त होता है -- यह कहनेकी प्रतिज्ञा की और बताया कि ध्यानयोगके परायण होनेसे वह वैराग्यको प्राप्त होता है। वैराग्यसे अहंकार आदिका त्याग करके ममतारहित होकर शान्त होता है। तब वह ब्रह्मप्राप्तिका पात्र होता है। पात्र होते ही उसकी ब्रह्मभूतअवस्था हो जाती है। ब्रह्मभूतअवस्था होनेपर संसारके सम्बन्धसे जो रागद्वेष; हर्षशोक आदि द्वन्द्व होते थे; वे सर्वथा मिट जाते हैं तो वह सम्पूर्ण प्राणियोंमें सम हो जाता है। सम होनेपर,पराभक्ति प्राप्त हो जाती है। वह पराभक्ति ही वास्तविक प्रीति है। उस प्रीतिसे परमात्माके समग्ररूपका बोध हो जाता है। बोध होते ही उस तत्त्वमें प्रवेश हो जाता है -- **विशते तदनन्तरम्**।  
   
-अनन्यभक्तिसे तो मनुष्य भगवान्को तत्त्वसे जान सकता है; उनमें प्रविष्ट हो
-सकता है और उनके दर्शन भी कर सकता है (गीता 11। 54) परन्तु साङ्ख्ययोगी
-भगवान्को तत्त्वसे जानकर उनमें प्रविष्ट तो होता है; पर भगवान् उसको दर्शन
-देनेमें बाध्य नहीं होते। कारण कि उसकी साधना पहलेसे ही विवेकप्रधान रही
-है; इसलिये उसको दर्शनकी इच्छा नहीं होती। दर्शन न होनेपर भी उसमें कोई कमी
-नहीं रहती अतः कमी माननी नहीं चाहिये।  
+अनन्यभक्तिसे तो मनुष्य भगवान्को तत्त्वसे जान सकता है; उनमें प्रविष्ट हो सकता है और उनके दर्शन भी कर सकता है (गीता 11। 54) परन्तु साङ्ख्ययोगी भगवान्को तत्त्वसे जानकर उनमें प्रविष्ट तो होता है; पर भगवान् उसको दर्शन देनेमें बाध्य नहीं होते। कारण कि उसकी साधना पहलेसे ही विवेकप्रधान रही है; इसलिये उसको दर्शनकी इच्छा नहीं होती। दर्शन न होनेपर भी उसमें कोई कमी नहीं रहती अतः कमी माननी नहीं चाहिये।  
   
-यहाँ उस तत्त्वमें प्रविष्ट हो जाना ही अनिर्वचनीय प्रेमकी प्राप्ति है।
-इसी प्रेमको नारदभक्तिसूत्रमें प्रतिक्षण वर्धमान कहा है **(टिप्पणी प₀
-951)**। इस प्रेममें सर्वथा पूर्णता हो जाती है अर्थात् उसके लिये करना;
-जानना और पाना कुछ भी बाकी नहीं रहता। इसलिये न करनेका राग रहता है; न
-जाननेकी जिज्ञासा रहती है; न जीनेकी आशा रहती है; न मरनेका भय रहता है और न
-पानेका लालच ही रहता है।  
+यहाँ उस तत्त्वमें प्रविष्ट हो जाना ही अनिर्वचनीय प्रेमकी प्राप्ति है। इसी प्रेमको नारदभक्तिसूत्रमें प्रतिक्षण वर्धमान कहा है **(टिप्पणी प॰ 951)**। इस प्रेममें सर्वथा पूर्णता हो जाती है अर्थात् उसके लिये करना; जानना और पाना कुछ भी बाकी नहीं रहता। इसलिये न करनेका राग रहता है; न जाननेकी जिज्ञासा रहती है; न जीनेकी आशा रहती है; न मरनेका भय रहता है और न पानेका लालच ही रहता है।  
   
-जबतक भगवान्में पराभक्ति अर्थात् परम प्रेम नहीं होता; तबतक
-ब्रह्मभूतअवस्थामें भी मैं ब्रह्म हूँ यह सूक्ष्म अहंकार रहता है। जबतक
-लेशमात्र भी अहंकार रहता है; तबतक परिच्छिन्नताका अत्यन्त अभाव नहीं होता।
-परन्तु मैं ब्रह्म हूँ यह सूक्ष्म अहंभाव तबतक जन्ममरणका कारण नहीं बनता;
-जबतक उसमें प्रकृतिजन्य गुणोंका सङ्ग नहीं होता क्योंकि गुणोंका सङ्ग
-होनेसे ही बन्धन होता है -- **कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु** (गीता
-13। 21)। उदाहरणार्थ -- गाढ़ नींदसे जगनेपर साधारण मनुष्यमात्रको सबसे पहले
-यह अनुभव होता है कि मैं हूँ। ऐसा अनुभव होते ही जब नाम; रूप; देश; काल
-जाति आदिके साथ स्वयंका सम्बन्ध जुड़ जाता है; तब मैं हूँ यह अहंभाव
-शुभअशुभ कर्मोंका कारण बन जाता है; जिससे जन्ममरणका चक्कर चल पड़ता है।
-परन्तु जो ऊँचे दर्जेका साधक होता है अर्थात् जिसकी निरन्तर
-ब्रह्मभूतअवस्था रहती है; उसके सात्त्विक ज्ञान (18। 20) में सब जगह ही
-अपने स्वरूपका बोध रहता है। परन्तु जबतक साधकका सत्त्वगुणके साथ सम्बन्ध
-रहता है; तबतक नींदसे जगनेपर तत्काल मैं ब्रह्म हूँ अथवा सब कुछ एक
-परमात्मा ही है -- ऐसी वृत्ति पकड़ी जाती है और मालूम होता है कि नींदमें
-यह वृत्ति छूट गयी थी; मानो उसकी भूल हो गयी थी और अब पीछे उस तत्त्वकी
-जागृति हो गयी है; स्मृति आ गयी है। गुणातीत हो जानेपर अर्थात् गुणोंसे
-सर्वथा सम्बन्धविच्छेद होनेपर विस्मृति और स्मृति -- ऐसी दो अवस्थाएँ नहीं
-होतीं अर्थात् नींदमें भूल हो गयी और अब स्मृति आ गयी -- ऐसा अनुभव नहीं
-होता; प्रत्युत नींद तो केवल अन्तःकरणमें आयी थी; अपनेमें नहीं; अपना
-स्वरूप तो ज्योंकात्यों रहा -- ऐसा अनुभव रहता है। तात्पर्य यह है कि
-निद्राका आना और उससे जगना -- ये दोनों प्रकृतिमें ही हैं; ऐसा उसका स्पष्ट
-अनुभव रहता है। इसी अवस्थाको चौदहवें अध्यायके बाईसवें श्लोकमें कहा है कि
-प्रकाश अर्थात् नींदसे जगना और मोह अर्थात् नींदका आना -- इन दोनोंमें
-गुणातीत पुरुषके किञ्चिन्मात्र भी रागद्वेष नहीं होते।  
+जबतक भगवान्में पराभक्ति अर्थात् परम प्रेम नहीं होता; तबतक ब्रह्मभूतअवस्थामें भी मैं ब्रह्म हूँ यह सूक्ष्म अहंकार रहता है। जबतक लेशमात्र भी अहंकार रहता है; तबतक परिच्छिन्नताका अत्यन्त अभाव नहीं होता। परन्तु मैं ब्रह्म हूँ यह सूक्ष्म अहंभाव तबतक जन्ममरणका कारण नहीं बनता; जबतक उसमें प्रकृतिजन्य गुणोंका सङ्ग नहीं होता क्योंकि गुणोंका सङ्ग होनेसे ही बन्धन होता है -- **कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु** (गीता 13। 21)। उदाहरणार्थ -- गाढ़ नींदसे जगनेपर साधारण मनुष्यमात्रको सबसे पहले यह अनुभव होता है कि मैं हूँ। ऐसा अनुभव होते ही जब नाम; रूप; देश; काल जाति आदिके साथ स्वयंका सम्बन्ध जुड़ जाता है; तब मैं हूँ यह अहंभाव शुभअशुभ कर्मोंका कारण बन जाता है; जिससे जन्ममरणका चक्कर चल पड़ता है। परन्तु जो ऊँचे दर्जेका साधक होता है अर्थात् जिसकी निरन्तर ब्रह्मभूतअवस्था रहती है; उसके सात्त्विक ज्ञान (18। 20) में सब जगह ही अपने स्वरूपका बोध रहता है। परन्तु जबतक साधकका सत्त्वगुणके साथ सम्बन्ध रहता है; तबतक नींदसे जगनेपर तत्काल मैं ब्रह्म हूँ अथवा सब कुछ एक परमात्मा ही है -- ऐसी वृत्ति पकड़ी जाती है और मालूम होता है कि नींदमें यह वृत्ति छूट गयी थी; मानो उसकी भूल हो गयी थी और अब पीछे उस तत्त्वकी जागृति हो गयी है; स्मृति आ गयी है। गुणातीत हो जानेपर अर्थात् गुणोंसे सर्वथा सम्बन्धविच्छेद होनेपर विस्मृति और स्मृति -- ऐसी दो अवस्थाएँ नहीं होतीं अर्थात् नींदमें भूल हो गयी और अब स्मृति आ गयी -- ऐसा अनुभव नहीं होता; प्रत्युत नींद तो केवल अन्तःकरणमें आयी थी; अपनेमें नहीं; अपना स्वरूप तो ज्योंकात्यों रहा -- ऐसा अनुभव रहता है। तात्पर्य यह है कि निद्राका आना और उससे जगना -- ये दोनों प्रकृतिमें ही हैं; ऐसा उसका स्पष्ट अनुभव रहता है। इसी अवस्थाको चौदहवें अध्यायके बाईसवें श्लोकमें कहा है कि प्रकाश अर्थात् नींदसे जगना और मोह अर्थात् नींदका आना -- इन दोनोंमें गुणातीत पुरुषके किञ्चिन्मात्र भी रागद्वेष नहीं होते।  
   
-***सम्बन्ध --***  पहले श्लोकमें अर्जुनने संन्यास और त्यागके तत्त्वके
-विषयमें पूछा तो उसके उत्तरमें भगवान्ने चौथेसे बारहवें श्लोकतक कर्मयोगका
-और इकतालीसवेंसे अड़तालीसवें श्लोकतक कर्मयोगका तथा संक्षेपमें भक्तियोगका
-वर्णन किया और तेरहवेंसे चालीसवें श्लोकतक विचारप्रधान साङ्ख्ययोगका तथा
-उन्चासवेंसे पचपनवें श्लोकतक ध्यानप्रधान साङ्ख्ययोगका एवं संक्षेपमें
-पराभक्तिकी प्राप्तिका वर्णन किया। अब भगवान् शरणागतिकी प्रधानतावाले
-भक्तियोगका वर्णन आरम्भ करते हैं।
+***सम्बन्ध --***  पहले श्लोकमें अर्जुनने संन्यास और त्यागके तत्त्वके विषयमें पूछा तो उसके उत्तरमें भगवान्ने चौथेसे बारहवें श्लोकतक कर्मयोगका और इकतालीसवेंसे अड़तालीसवें श्लोकतक कर्मयोगका तथा संक्षेपमें भक्तियोगका वर्णन किया और तेरहवेंसे चालीसवें श्लोकतक विचारप्रधान साङ्ख्ययोगका तथा उन्चासवेंसे पचपनवें श्लोकतक ध्यानप्रधान साङ्ख्ययोगका एवं संक्षेपमें पराभक्तिकी प्राप्तिका वर्णन किया। अब भगवान् शरणागतिकी प्रधानतावाले भक्तियोगका वर्णन आरम्भ करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.55।। परमात्मा से परम प्रेम अर्थात् पूर्ण तादात्म्य ही परा भक्ति है।
-उस परा भक्ति से ही साधक भक्त परमात्मा को तत्त्वत समझ सकता है। शास्त्र के
-श्रवण; अध्ययन आदि से प्राप्त किया गया ज्ञान प्राय परोक्ष होता है। जब वह
-ज्ञान; विज्ञान अर्थात् स्वानुभव बन जाता है; केवल तभी परमात्मा का यथार्थ
-बोध होता है। यावान् (मैं कितना हूँ) इसका अर्थ यह है कि परा भक्ति के
-द्वारा एक भक्त भगवान् के उपाधिकृत विस्तार को समझ लेता है। भगवान् की
-विभूतियों का वर्णन दसवें अध्याय में किया जा चुका है। यश्च अस्मि (मैं क्या
-हूँ) एक परम भक्त यह भी जान लेता है कि भगवान् का वास्तविक स्वरूप समस्त
-उपाधियों से वर्जित; निर्गुण; निर्विशेष है। सारांशत; भगवान् को तत्त्वत
-जानने का अर्थ उनके सर्वव्यापक एवं सर्वातीत इन दोनों ही स्वरूप को जानना
-है। हमें यह स्मरण रखना चाहिए कि सम्पूर्ण गीता में भगवान् श्रीकृष्ण अपने
-लिए जो मैं शब्द का प्रयोग करते हैं; वह अपने परमात्म स्वरूप की दृष्टि से
-ही कहते हैं; वसुदेव के पुत्र के रूप में नहीं। अत जब वे कहते हैं वह
-(साधक) मुझमें प्रवेश करता है; तब उसका अर्थ किसी गृह में प्रवेश के समान न
-होकर साधक की आत्मानुभूति से है। भक्त का आत्मस्वरूप भगवान् के
-परमात्मस्वरूप से भिन्न नहीं है। यहाँ कथित प्रवेश ऐसा ही है; जैसे स्वप्न
-द्रष्टा जाग्रत् पुरुष में प्रवेश करता है। इस श्लोक का तात्पर्य यह है कि
-एक साधन सम्पन्न उत्तम अधिकारी निदिध्यासन के द्वारा परमात्मा का अनुभव
-आत्मरूप से ही करता है; उससे भिन्न रहकर नहीं। जगत् के प्राणियों की सेवा के
-बिना ईश्वर की सेवा पूर्ण नहीं होती। भगवान् कहते हैं
+॥18.55॥ परमात्मा से परम प्रेम अर्थात् पूर्ण तादात्म्य ही परा भक्ति है। उस परा भक्ति से ही साधक भक्त परमात्मा को तत्त्वत समझ सकता है। शास्त्र के श्रवण; अध्ययन आदि से प्राप्त किया गया ज्ञान प्राय परोक्ष होता है। जब वह ज्ञान; विज्ञान अर्थात् स्वानुभव बन जाता है; केवल तभी परमात्मा का यथार्थ बोध होता है। यावान् (मैं कितना हूँ) इसका अर्थ यह है कि परा भक्ति के द्वारा एक भक्त भगवान् के उपाधिकृत विस्तार को समझ लेता है। भगवान् की विभूतियों का वर्णन दसवें अध्याय में किया जा चुका है। यश्च अस्मि (मैं क्या हूँ) एक परम भक्त यह भी जान लेता है कि भगवान् का वास्तविक स्वरूप समस्त उपाधियों से वर्जित; निर्गुण; निर्विशेष है। सारांशत; भगवान् को तत्त्वत जानने का अर्थ उनके सर्वव्यापक एवं सर्वातीत इन दोनों ही स्वरूप को जानना है। हमें यह स्मरण रखना चाहिए कि सम्पूर्ण गीता में भगवान् श्रीकृष्ण अपने लिए जो मैं शब्द का प्रयोग करते हैं; वह अपने परमात्म स्वरूप की दृष्टि से ही कहते हैं; वसुदेव के पुत्र के रूप में नहीं। अत जब वे कहते हैं वह (साधक) मुझमें प्रवेश करता है; तब उसका अर्थ किसी गृह में प्रवेश के समान न होकर साधक की आत्मानुभूति से है। भक्त का आत्मस्वरूप भगवान् के परमात्मस्वरूप से भिन्न नहीं है। यहाँ कथित प्रवेश ऐसा ही है; जैसे स्वप्न द्रष्टा जाग्रत् पुरुष में प्रवेश करता है। इस श्लोक का तात्पर्य यह है कि एक साधन सम्पन्न उत्तम अधिकारी निदिध्यासन के द्वारा परमात्मा का अनुभव आत्मरूप से ही करता है; उससे भिन्न रहकर नहीं। जगत् के प्राणियों की सेवा के बिना ईश्वर की सेवा पूर्ण नहीं होती। भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.55।। (उस परा) भक्ति के द्वारा मुझे वह तत्त्वत: जानता है कि मैं
-कितना (व्यापक) हूँ तथा मैं क्या हूँ। (इस प्रकार) तत्त्वत: जानने के
-पश्चात् तत्काल ही वह मुझमें प्रवेश कर जाता है, अर्थात् मत्स्वरूप बन जाता
-है।।
+॥18.55॥ (उस परा) भक्ति के द्वारा मुझे वह तत्त्वत: जानता है कि मैं कितना (व्यापक) हूँ तथा मैं क्या हूँ। (इस प्रकार) तत्त्वत: जानने के पश्चात् तत्काल ही वह मुझमें प्रवेश कर जाता है, अर्थात् मत्स्वरूप बन जाता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+उस परा भक्तिके द्वारा वह मुझ परमात्माको, मैं जो हूँ और जितना हूँ ठीक वैसा-का-वैसा तत्त्वसे जान लेता है[८] तथा उस भक्तिसे मुझको तत्त्वसे जानकर तत्काल ही मुझमें प्रविष्ट हो जाता है[९]॥५५॥  
+सम्बन्ध—अर्जुनकी जिज्ञासाके अनुसार त्यागका यानी कर्मयोगका और संन्यासका यानी सांख्ययोगका तत्त्व अलग-अलग समझाकर यहाँतक उस प्रकरणको समाप्त कर दिया; किंतु इस वर्णनमें भगवान्ने यह बात नहीं कही कि दोनोंमेंसे तुम्हारे लिये अमुक साधन कर्तव्य है; अतएव अर्जुनको भक्तिप्रधान कर्मयोग ग्रहण करानेके उद्देश्यसे अब भक्तिप्रधान कर्मयोगकी महिमा कहते हैं—
+
+[८]:इस परा भक्तिरूप तत्त्वज्ञानकी प्राप्ति होनेके साथ ही वह योगी उस तत्त्वज्ञानके द्वारा मेरे यथार्थ रूपको जान लेता है; मेरा निर्गुण-निराकार रूप क्या है तथा सगुण-निराकार और सगुण-साकार रूप क्या है, मैं निराकारसे साकार कैसे होता हूँ और पुनः साकारसे निराकार कैसे होता हूँ—इत्यादि कुछ भी जानना उसके लिये शेष नहीं रहता।
+
+[९]:परमात्माके तत्त्वज्ञान और उनकी प्राप्तिमें अन्तर यानी व्यवधान नहीं होता, परमात्माके स्वरूपको यथार्थ जानना और उनमें प्रविष्ट होना—दोनों एक साथ होते हैं। परमात्मा सबके आत्मरूप होनेसे वास्तवमें किसीको अप्राप्त नहीं हैं, अतः उनके यथार्थ स्वरूपका ज्ञान होनेके साथ ही उनकी प्राप्ति हो जाती है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.55॥ उस भक्ति द्वारा वह मुझे पूर्णत्या, जितना मैं हुँ, सार तक मुझे जान लेता है । और मुझे सार तक जान लेने पर मुझ में ही प्रवेश कर जाता है (मुझ में एक हो जाता है) ।
 </details>
 </details>
 

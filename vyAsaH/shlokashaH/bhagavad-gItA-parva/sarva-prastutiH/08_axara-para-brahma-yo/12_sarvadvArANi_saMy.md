@@ -16,10 +16,16 @@ title = "12 सर्वद्वाराणि संयम्य"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/12_sarvadvArANi_saMy.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च।  
 मूर्ध्न्याधायात्मनः प्राणमास्थितो योगधारणाम्॥8.12॥
+</details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+सर्वद्वाराणि संयम्य मनो हृदि निरुद्ध्य च ।  
+मूर्ध्न्याधायात्मनः प्राणमास्थितो योगधारणाम्॥१२॥
 </details>
 </details>
 
@@ -33,6 +39,7 @@ title = "12 सर्वद्वाराणि संयम्य"
 ॥8.12॥ सर्वाणि श्रोत्रादीनीन्द्रियाणि ज्ञान-द्वार-भूतानि **संयम्य** स्व-व्यापारेभ्यो विनिवर्त्य,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Subduing all the senses like ear etc., which constitute the 'doorways' for sense impressions, i.e., withdrawing them from their natural functions;
@@ -51,9 +58,11 @@ Subduing all the senses like ear etc., which constitute the 'doorways' for sense
 </details>
 </details>
 
+
 हृदय-कमल-निविष्टे मय्य् अक्षरे **मनो निरुध्य**,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 holding the mind in Me, the imperishable 'seated within the lotus of the heart';
@@ -70,10 +79,12 @@ holding the mind in Me, the imperishable 'seated within the lotus of the heart';
 </details>
 </details>
 
+
 **योगा**ख्यां **धारणाम् आस्थितः** --  
 मय्य् एव निश्चलां स्थितिम् आस्थितः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 practising 'steady abstraction of mind (Dharana) which is called concentration or Yoga,' i.e., abiding in Me alone in a steady manner;
@@ -99,9 +110,11 @@ practising 'steady abstraction of mind (Dharana) which is called concentration o
 </details>
 </details>
 
+
 **ओम् इत्य् एकाक्षरं ब्रह्म** मद्-वाचकं **व्याहरन्** वाच्यं **माम् अनुस्मरन्**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 uttering the sacred 'syllable Om,' the brahman which connotes Me; remembering Me, who am expressed by the syllable Om;
@@ -173,7 +186,7 @@ uttering the sacred 'syllable Om,' the brahman which connotes Me; remembering Me
 
 इति। तथा "**ओं खं ब्रह्म खं पुराणम्** \[बृ.उ.5।1।1\]" इति।  
 
-> ओम् इत्य् एतद् अक्षरम् आदौ ৷৷. ब्रह्मास्य पादाश् चत्वारो वेदाश् चतुष्पाद् इदम् अक्षरं \[परं ब्रह्म\] पूर्वा ऽस्य मात्रा पृथिव्यकारः
+> ओम् इत्य् एतद् अक्षरम् आदौ … ब्रह्मास्य पादाश् चत्वारो वेदाश् चतुष्पाद् इदम् अक्षरं \[परं ब्रह्म\] पूर्वा ऽस्य मात्रा पृथिव्यकारः
 
 इत्यारभ्य --
 
@@ -286,9 +299,11 @@ uttering the sacred 'syllable Om,' the brahman which connotes Me; remembering Me
 </details>
 </details>
 
+
 **आत्मनः प्राणं मूर्ध्न्य् आधाय देहं त्यजन् यः प्रयाति स याति परमां गतिं** --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 and fixing his 'life-breath within the head' - whosoever abandons the body and departs in this way reaches the highest state.
@@ -311,9 +326,11 @@ and fixing his 'life-breath within the head' - whosoever abandons the body and d
 </details>
 </details>
 
+
 प्रकृति-वियुक्तं मत्-समानाकारम् अपुनर्-आवृत्तिम् आत्मानं प्राप्नोतीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He reaches the pure self freed from Prakrti, which is akin to My form. From that state there is no return. Such is the meaning.
@@ -327,12 +344,14 @@ He reaches the pure self freed from Prakrti, which is akin to My form. From that
 </details>
 </details>
 
+
 > यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति॥  
 > अव्यक्तो ऽक्षर इत्य् उक्तस् तम् आहुः परमां गतिम्। (गीता 8।20-21)
 
 इत्य् अनन्तरम् एव वक्ष्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Later on Sri Krsna will elucidate: 'They describe that as the highest goal of the Atman, which is not destroyed when all things are destroyed, which is unmanifest and imperishable' (8.20-21).
@@ -346,10 +365,12 @@ Later on Sri Krsna will elucidate: 'They describe that as the highest goal of th
 </details>
 </details>
 
+
 एवम् ऐश्वर्यार्थिनः कैवल्यार्थिनश् च स्व-प्राप्यानुगुणो भगवद्-उपासन-प्रकार उक्तः।  
 अथ ज्ञानिनो भगवद्-उपासन-प्रकारं प्राप्ति-प्रकारं चाह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, the modes of contemplation on the Lord by the aspirants after prosperity and Kaivalya (Atmann-consciousness) have been taught according to the goal they lead to. Now, Sri Krsna teaches the way of meditation on the Lord by the Jnanin and the mode of attainment by him.
@@ -360,6 +381,26 @@ Thus, the modes of contemplation on the Lord by the aspirants after prosperity a
 <details><summary>Govindacharya</summary>
 
 Stopping up all passages, locking the mind in the heart, forcing the prāṇa into the head, and thus establishing oneself in collected concentration (yoga-dhāraṇa), and methodically repeating the one-syllabled OM,—the Brahm—, whoso, thus, casteth away his body, intent on Me, goeth to the Supreme State.
+
+Stopping up passages, means: the repressing the sense-functions through the channels of the ear etc., in other words, abstracting the senses from their normal outgoing tendencies.
+
+Locking the mind in the heart, means: directing the thoughts (loving thoughts) towards Me, the Akshara, enthroned in the lotus-heart.
+
+Established in yoga-dhāraṇa, or collected concentration, means: perfect concentration of all attention on Me.
+
+Methodically repeating the one-syllabled OM. OM or AUM is the sign, symbol or appellation of the Indestructible.—(Akshara). OM being the sign, the indicator, I am the Indicated, Who is to be profoundly meditated upon.
+
+Whoso, holding up the prāṇa (life-breath) in the head, departs from the body, in the manner indicated, goes to the Exalted State.
+
+epilepsy. Newton had not time to think of marriage. 'It is good for a man not to touch a woman (I Cor., VII. 1) '...have made themselves eunuchs for the Kingdom of heavens' sake'. (Matt., XIX. 12), vide, p: 92, Engl: Tr: Tatva-traya by yogī Parthasārathi, Paramām gatim (the Exalted State) is the ātmā itself, as in essence contra-distinguished from matter, and comparable with My state, from which there is no return.
+
+It is this state (of self-realization) that is discoursed on in verses:—
+
+'He, who, when all beings perish, doth not perish (Bh: Gī: VIII-20).
+
+'It was described as Avyakta, Akshara; this, they say, is the Exalted State' (Bh: Gī: VIII-20½)
+
+The modes of Divine Meditation suited to those who are fortune-seekers (aiṣvary-ārthinaḥ), and to those who aspire after their self or soul (kaivaly-ārthinaḥ) have thus been declared. The mode of Divine Meditation suited to the jñānī or the God-aspirer, and the nature of his Goal are now declared:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -774,7 +815,7 @@ Several such pramanas clearly say that ओङ्कार is भगवद्व�
 that pranava one has to contemplate on Bhagavan.
 
 आत्मनः प्राणं मू᳕र्याधाय देहं त्यजन् यः प्रयाति; स याति परमां गति - प्रकृतिवियुक्तं मत्समानाकारं अपुनरावृत्तिम् आत्मानं  
-प्राप्नोति इत्यर्थः । 'यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ।। अव्य  
+प्राप्नोति इत्यर्थः । 'यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ अव्य  
 क्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ।' (8।20,21) इति  
 अनन्तरम् एव वक्ष्यते – A seeker after realization of Self attains आत्मन् only. That is told as परमां गतिम्  
 here. Because of that it indicates it is अपुनरावृत्तिलक्षण. So it is about the pure Self dissociated  
@@ -782,6 +823,11 @@ from Prakruti – प्रकृतिवियुक्त आत्मा as 
 this adhyaya itself where आत्मन् is addressed as परमगति.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A devotee interested in that goal (Parama-padham), will control all the senses (all the 10 senses - both Karma and Jnaana-indhriyas), which are like the gateways – doors, for sense-gratification. Such devotees fix their minds on Me, the Supreme Lord Sri-Krishna, who is in their hearts. They will center their PraaNa - life-breath, in the head (as DhaaraNa-Yoga) and maintain a steady concentration.
 </details>
 </details>
 
@@ -795,138 +841,76 @@ Sloka
 ॥8.12॥ --,**सर्वद्वाराणि** सर्वाणि च तानि द्वाराणि च सर्वद्वाराणि उपलब्धौ तानि सर्वाणि **संयम्य** संयमनं कृत्वा **  
 मनः हृदि** हृदय-पुण्डरीके **निरुध्य** निरोधं कृत्वा  
 निष्प्रचारमापाद्य तत्र वशीकृतेन मनसा हृदयात् ऊर्ध्वगामिन्या नाड्या  
-ऊर्ध्वम् आरुह्य **मूर्ध्नि आधाय** **आत्मनः प्राणम् आस्थितः** प्रवृत्तः **योग-धारणां** धारयितुम्॥  
-तत्रैव च धारयन् --,
-</details>
+ऊर्ध्वम् आरुह्य **मूर्ध्नि आधाय** **आत्मनः प्राणम् आस्थितः** प्रवृत्तः **योग-धारणां** धारयितुम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.12॥ --,**सर्वद्वाराणि** सर्वाणि च तानि द्वाराणि च सर्वद्वाराणि उपलब्धौ तानि सर्वाणि **संयम्य** संयमनं कृत्वा **मनः हृदि** हृदयपुण्डरीके **निरुध्य** निरोधं कृत्वा निष्प्रचारमापाद्य तत्र वशीकृतेन मनसा हृदयात् ऊर्ध्वगामिन्या नाड्या ऊर्ध्वमारुह्य **मूर्ध्नि आधाय** **आत्मनः प्राणम् आस्थितः** प्रवृत्तः **योगधारणां** धारयितुम्॥ तत्रैव च धारयन् --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-8.12 Samyamya, having controlled; sarva-dvarani, all the passages, the
-doors of perception; niruddhya, having confined; the manah, mind; hrdi,
-in the heart-not allowing it to spread out; and after that, with the
-help of the mind controlled therein, rising up through the nerve running
-upward from the heart, adhaya, having fixed; atmanah, his own; pranam,
-vital force; murdhni, in the lead; (and then) asthitah, continuing in;
-yogadharanam, the firmness in yoga-in order to make it steady-. And
-while fixing it there itself,
+8.12 Samyamya, having controlled; sarva-dvarani, all the passages, the doors of perception; niruddhya, having confined; the manah, mind; hrdi, in the heart-not allowing it to spread out; and after that, with the help of the mind controlled therein, rising up through the nerve running upward from the heart, adhaya, having fixed; atmanah, his own; pranam, vital force; murdhni, in the lead; (and then) asthitah, continuing in; yogadharanam, the firmness in yoga-in order to make it steady-.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.12॥ यहाँ भी कविं पुराणमनुशासितारम् यदक्षरं वेदविदो वदन्ति इस प्रकार
-प्रतिपादन किये हुए परब्रह्मकी प्राप्तिका पूर्वोक्तरूपसे उपायभूत जो ओंकार
-है उसकी कालान्तरमें मुक्तिरूप फल देनेवाली वही उपासना योगधारणासहित कहनी
-है तथा उसके प्रसङ्ग और अनुप्रसङ्गमें आनेवाली बातें भी कहनी हैं। इसलिये
-आगेका ग्रन्थ आरम्भ किया जाता है --, समस्त द्वारोंका अर्थात् विषयोंकी
-उपलब्धिके द्वाररूप जो समस्त इन्द्रियगोलक हैं उन सबका संयम करके एवं मनको
-हृदयकमलमें निरुद्ध करके अर्थात् संकल्पविकल्पसे रहित करके फिर वशमें किये
-हुए मनके सहारेसे हृदयसे ऊपर जानेवाली नाडीद्वारा ऊपर चढ़कर अपने प्राणोंको
-मस्तकमें स्थापन करके योगधारणाको धारण करनेके लिये प्रवृत्त हुआ साधक (
-परमगतिको प्राप्त होता है इस प्रकार अगले श्लोकसे सम्बन्ध है )।
+॥8.12॥ यहाँ भी कविं पुराणमनुशासितारम् यदक्षरं वेदविदो वदन्ति इस प्रकार प्रतिपादन किये हुए परब्रह्मकी प्राप्तिका पूर्वोक्तरूपसे उपायभूत जो ओंकार है उसकी कालान्तरमें मुक्तिरूप फल देनेवाली वही उपासना योगधारणासहित कहनी है तथा उसके प्रसङ्ग और अनुप्रसङ्गमें आनेवाली बातें भी कहनी हैं। इसलिये आगेका ग्रन्थ आरम्भ किया जाता है --, समस्त द्वारोंका अर्थात् विषयोंकी उपलब्धिके द्वाररूप जो समस्त इन्द्रियगोलक हैं उन सबका संयम करके एवं मनको हृदयकमलमें निरुद्ध करके अर्थात् संकल्पविकल्पसे रहित करके फिर वशमें किये हुए मनके सहारेसे हृदयसे ऊपर जानेवाली नाडीद्वारा ऊपर चढ़कर अपने प्राणोंको मस्तकमें स्थापन करके योगधारणाको धारण करनेके लिये प्रवृत्त हुआ साधक ( परमगतिको प्राप्त होता है इस प्रकार अगले श्लोकसे सम्बन्ध है )।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.12॥ वक्ष्यमाणेनोपायेनेत्य् उक्तं व्यक्तीकुर्वन्नोंकार-द्वारा
-ब्रह्मोपासनं श्रुत्युक्तमनुक्रामति -- **स यो हेति।**
-सत्य-कामेनाभिध्यान-फलं जिज्ञासुना भगवन्निति पिप्पलादः
-संबोध्याभिमुखी-क्रियते।  
-निपातौ तु प्रसिद्धम् अर्थम् एव द्योतयन्तावभिध्यानस्य
-फलत्वेन कर्तव्यत्वमावेदयतः।  
-मनुष्येषु मध्ये स योऽधिकृतो
-मनुष्यस् तत्-प्रसिद्धम् अभिध्यानं यथा सिध्यति तथा
-सर्व-वेद–सारभूतमोङ्कारमाभिमुख्येन ध्यायीत।  
-तच्चाभिध्यानमाप्रयाणाद् इति
-न्यायेन मरणान्तमनुष्ठेयम्।  
-स चैवमनुतिष्ठन् प्रकृतेनाभिध्यायेन लोकानां
-जेतव्यानां बहुत्वात् कतमं लोकं जयतीति प्रश्नं पृष्टवते सत्य-कामाय
-पिप्पलादनामा किलाचार्यः प्रतिवचनं प्रोवाच।  
-तत्र प्रथमम् अभिध्येयमोंकारं
-परापर-ब्रह्मत्वेन महीकरोति -- **एतद् वा इति।**
-त्रिमात्रेणाकारोकारमकारात्मकेनेति यावत्।  
-योऽभिध्यायीत तम् एव यथाभिध्यातं
-पुरुषम् अधिगच्छतीत्यादि-वचनेनोपासनमोंकारस्योक्तमित्य् अर्थः।
-प्रश्नश्रुतिवत्कठ-वल्ली च तत्रैवार्थे प्रवृत्तेत्याह -- **अन्यत्रेति।**
-अव्यवधानेनोपनिषदां व्यवधानेन च कर्म-श्रुतीनां परस्मिन्नात्मनि पर्यवसानं
-दर्शयति -- **सर्व इति।** तपसाम् अपि सर्वेषां चित्त-शुद्धि-द्वारा तत्रैव
-पर्यवसानमित्याह -- **तपांसीति।** तस्यैव च ज्ञानार्थमष्टाङ्गं ब्रह्मचर्यं
-तत्र तत्र विहितमित्याह -- **यदिच्छन्त इति।** तस्य पदनीयस्य ब्रह्मणः
-संक्षेपेण कथनम् ओंकार-द्वारकम् इति कथयति -- **ओमित्येतदिति।** उदाहृत-वचनानां
-तात्पर्यं दर्शयति -- **परस्येति।** तस्य वाचक-रूपेण वा तस्यैव प्रतीक-रूपेण
-वा विवक्षितस्योपासनं यथोक्तैर् वचनैर् उक्तम् इति संबन्धः।  
-ननु
-परस्मिन् ब्रह्मणि तत्त्वम् अस्यादि-वाक्याद् एवं प्रतिपत्तिर् अधिकारिणो भविष्यति
-किमित्य् उपासनमोङ्कारस्योपन्यस्य ते तत्राह -- **परेति।** यद्यपि
-विशिष्टस्याधिकारिणो विनैवोपासनमुपनिषद्भ्यो  
-ब्रह्मणि प्रतिपत्तिर् उत्पद्यते
-तथापि मन्दानां मध्यमानां च तद्धीहेतुत्वेनोङ्कारो विवक्षितस्तच्चोपासनं
-ब्रह्म-दृष्ट्या श्रुतिभिरुपदिष्टमित्यर्थः।  
-तस्य
-क्रमम् उक्ति-फलत्वाद् अनुष्ठेयत्वं सूचयति -- **कालान्तरेति।** भवत्य् एवं
-श्रुतीनां प्रवृत्तिस्तावता प्रकृते किमायातमित्याशङ्क्याह -- **उक्तं
-यद् इति।** तदेवेहापि वक्तव्यमित्य् उत्तरेण संबन्धः।
-उपासनमेवोपास्योपन्यास-द्वारा स्फोरयति -- **कविमित्यादिना।**
-पूर्वोक्त-रूपेणेत्यभिधानत्वेन प्रतीकत्वेन चेत्य्-अर्थः।
-श्रौतस्योपासनस्यानूद्यमानस्य सोपस्करत्वं संगिरते -- **योगेति।** तर्हि
-कथम् -- अनन्य-चेताः सततम् इत्यादि वक्ष्यते तत्राह -- **प्रसक्तेति।**
-ओंकारोपासनं प्रसक्तं तद् अनन्तरं तत् फलम् अनुप्रसक्तं तद् द्वारा
-चापुनर्-आवृत्त्यादि वक्तव्य-कोटि-निविष्टम् इत्य् अर्थः।  
-उक्ते ऽर्थे
-समनन्तर-ग्रन्थम् उत्थापयति -- **इत्य्-एवम्-अर्थ इति।** श्रोत्रादीनां कुत्र
-द्वारत्वं तत्राह -- **उपलब्धाव् इति।** तेषां संयमनं विषयेषु प्रवृत्तानां
-दोष-दर्शनद्वारा तेभ्यो वैमुख्यापादनम्।  
-को ऽयं मनसो हृदये निरोधस् तत्राह --
-**निष्प्रचारम् इति।** मनसो विषयाकारवृत्तिं निरुध्य हृदि वशीकृतस्य कार्यं
-दर्शयति -- **तत्रेति।** ऊर्ध्वम् इत्य्-अत्रापि हृदयाद् इति संबध्यते।
-सर्वाण्य् उपलब्धि-द्वाराणि श्रोत्रादीनि संनिरुध्य वायुम् अपि सर्वतो निगृह्य
-हृदयम् आनीय ततो निर्गतया सुषुम्नया कण्ठ-भ्रू-मध्यललाट-क्रमेण प्राणं
-मूर्ध-न्याधाय योग-धारणामारूढो ब्रह्म व्याहरन्मां च तद् अर्थम् अनुस्मरन्परमां
-गतिं यातीति संबन्धः।
+॥8.12॥ वक्ष्यमाणेनोपायेनेत्य् उक्तं व्यक्तीकुर्वन्नोंकार-द्वारा ब्रह्मोपासनं श्रुत्युक्तमनुक्रामति -- **स यो हेति।** सत्य-कामेनाभिध्यान-फलं जिज्ञासुना भगवन्निति पिप्पलादः संबोध्याभिमुखी-क्रियते। निपातौ तु प्रसिद्धम् अर्थम् एव द्योतयन्तावभिध्यानस्य फलत्वेन कर्तव्यत्वमावेदयतः। मनुष्येषु मध्ये स योऽधिकृतो मनुष्यस् तत्-प्रसिद्धम् अभिध्यानं यथा सिध्यति तथा सर्व-वेद–सारभूतमोङ्कारमाभिमुख्येन ध्यायीत। तच्चाभिध्यानमाप्रयाणाद् इति न्यायेन मरणान्तमनुष्ठेयम्। स चैवमनुतिष्ठन् प्रकृतेनाभिध्यायेन लोकानां जेतव्यानां बहुत्वात् कतमं लोकं जयतीति प्रश्नं पृष्टवते सत्य-कामाय पिप्पलादनामा किलाचार्यः प्रतिवचनं प्रोवाच। तत्र प्रथमम् अभिध्येयमोंकारं परापर-ब्रह्मत्वेन महीकरोति -- **एतद् वा इति।** त्रिमात्रेणाकारोकारमकारात्मकेनेति यावत्। योऽभिध्यायीत तम् एव यथाभिध्यातं पुरुषम् अधिगच्छतीत्यादि-वचनेनोपासनमोंकारस्योक्तमित्य् अर्थः। प्रश्नश्रुतिवत्कठ-वल्ली च तत्रैवार्थे प्रवृत्तेत्याह -- **अन्यत्रेति।** अव्यवधानेनोपनिषदां व्यवधानेन च कर्म-श्रुतीनां परस्मिन्नात्मनि पर्यवसानं दर्शयति -- **सर्व इति।** तपसाम् अपि सर्वेषां चित्त-शुद्धि-द्वारा तत्रैव पर्यवसानमित्याह -- **तपांसीति।** तस्यैव च ज्ञानार्थमष्टाङ्गं ब्रह्मचर्यं तत्र तत्र विहितमित्याह -- **यदिच्छन्त इति।** तस्य पदनीयस्य ब्रह्मणः संक्षेपेण कथनम् ओंकार-द्वारकम् इति कथयति -- **ओमित्येतदिति।** उदाहृत-वचनानां तात्पर्यं दर्शयति -- **परस्येति।** तस्य वाचक-रूपेण वा तस्यैव प्रतीक-रूपेण वा विवक्षितस्योपासनं यथोक्तैर् वचनैर् उक्तम् इति संबन्धः। ननु परस्मिन् ब्रह्मणि तत्त्वम् अस्यादि-वाक्याद् एवं प्रतिपत्तिर् अधिकारिणो भविष्यति किमित्य् उपासनमोङ्कारस्योपन्यस्य ते तत्राह -- **परेति।** यद्यपि विशिष्टस्याधिकारिणो विनैवोपासनमुपनिषद्भ्यो  
+ब्रह्मणि प्रतिपत्तिर् उत्पद्यते तथापि मन्दानां मध्यमानां च तद्धीहेतुत्वेनोङ्कारो विवक्षितस्तच्चोपासनं ब्रह्म-दृष्ट्या श्रुतिभिरुपदिष्टमित्यर्थः। तस्य क्रमम् उक्ति-फलत्वाद् अनुष्ठेयत्वं सूचयति -- **कालान्तरेति।** भवत्य् एवं श्रुतीनां प्रवृत्तिस्तावता प्रकृते किमायातमित्याशङ्क्याह -- **उक्तं यद् इति।** तदेवेहापि वक्तव्यमित्य् उत्तरेण संबन्धः। उपासनमेवोपास्योपन्यास-द्वारा स्फोरयति -- **कविमित्यादिना।** पूर्वोक्त-रूपेणेत्यभिधानत्वेन प्रतीकत्वेन चेत्य्-अर्थः। श्रौतस्योपासनस्यानूद्यमानस्य सोपस्करत्वं संगिरते -- **योगेति।** तर्हि कथम् -- अनन्य-चेताः सततम् इत्यादि वक्ष्यते तत्राह -- **प्रसक्तेति।** ओंकारोपासनं प्रसक्तं तद् अनन्तरं तत् फलम् अनुप्रसक्तं तद् द्वारा चापुनर्-आवृत्त्यादि वक्तव्य-कोटि-निविष्टम् इत्य् अर्थः। उक्ते ऽर्थे समनन्तर-ग्रन्थम् उत्थापयति -- **इत्य्-एवम्-अर्थ इति।** श्रोत्रादीनां कुत्र द्वारत्वं तत्राह -- **उपलब्धाव् इति।** तेषां संयमनं विषयेषु प्रवृत्तानां दोष-दर्शनद्वारा तेभ्यो वैमुख्यापादनम्। को ऽयं मनसो हृदये निरोधस् तत्राह -- **निष्प्रचारम् इति।** मनसो विषयाकारवृत्तिं निरुध्य हृदि वशीकृतस्य कार्यं दर्शयति -- **तत्रेति।** ऊर्ध्वम् इत्य्-अत्रापि हृदयाद् इति संबध्यते। सर्वाण्य् उपलब्धि-द्वाराणि श्रोत्रादीनि संनिरुध्य वायुम् अपि सर्वतो निगृह्य हृदयम् आनीय ततो निर्गतया सुषुम्नया कण्ठ-भ्रू-मध्यललाट-क्रमेण प्राणं मूर्ध-न्याधाय योग-धारणामारूढो ब्रह्म व्याहरन्मां च तद् अर्थम् अनुस्मरन्परमां गतिं यातीति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विषयङ्गळै अऱियक्कूडिय वायिल्गळाग उळ्ळ ऎल्ला इन् दिरियङ्गळैयुम् अडक्कि मऩदै हिरुदय कमलङ्गळिल् ऒडुक्कि ऎऩ् ऱाल् सङ्गल्ब विगल्बमऱ्ऱु, अदऩ् पिऩ् वसम् सॆय्यप्पट्ट मऩदोडु हिरुदयत्तिरुन्दु मेल् नोक्कि सॆल्लुम् नाडियिऩाल् मेले एऱि सिर सिल् पिराणऩै निऱुत्ति योगदारणैयै सॆय्वदऱ्कु पिरविर्त् तित्तवऩाय् (तलैप्पट्टवऩाय्) (परमगदियै अडैवाऩ् ऎऩ्बदु अडुत्त स्लोगत्तुडऩ् सम्बन्दम् एऱ्पडुगिऱदु।)
+
+</details>
+
+</details>
+
+  
+तत्रैव च धारयन् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And while fixing it there itself,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गेये निऱुत्तिऩवऩाय्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥8.12॥ भ्रुवोर् मध्ये कथं प्राणम् आवेशयेदित्यत आह -- **सर्वेति।** सर्वाणि
-शब्दादि-विषय-ग्रहण-द्वाराणीन्द्रियाणि संयम्य निगृह्य तथा हृदि मनो ऽपि
-निरुध्य तेषां कञ्चुक-भूतं प्राणं मूर्धन्यनाड्या सुषुम्नाख्यया मूर्ध्नि
-भ्रुवोर् मध्ये आधाय कथं योग-धारणां योग-शास्त्रोक्तां धारणां मनसो
-देश-विशेष-निबन्धिनीं आस्थितः अनुतिष्ठन् सन्।
+॥8.12॥ भ्रुवोर् मध्ये कथं प्राणम् आवेशयेदित्यत आह -- **सर्वेति।** सर्वाणि शब्दादि-विषय-ग्रहण-द्वाराणीन्द्रियाणि संयम्य निगृह्य तथा हृदि मनो ऽपि निरुध्य तेषां कञ्चुक-भूतं प्राणं मूर्धन्यनाड्या सुषुम्नाख्यया मूर्ध्नि भ्रुवोर् मध्ये आधाय कथं योग-धारणां योग-शास्त्रोक्तां धारणां मनसो देश-विशेष-निबन्धिनीं आस्थितः अनुतिष्ठन् सन्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥8.12॥ सर्वाणि च शब्दादि-विषयोपलब्धौ द्वाराणि श्रोत्रादीनीन्द्रियाणि
-संयम्य तत् तद् विषयेभ्यः संयमनं प्रत्याहरणं कत्वा हृदि हृत्-कमले मनो
-निरुध्य तत् तद् विषय-स्मरणान् निरोधनं च कृत्वा।  
-निष्प्रचारमापाद्येतियावत्।
-तत्र वशीकृतेन मनसा हृद्यादूर्ध्यगामिन्या नाड्योर्ध्वं
-भूमिकाजय-क्रमेणारुह्यात्मनः स्वस्य प्राणं मूर्ध-न्याधाय संस्थाप्य
-योग-धारणां धारयितुम् आस्थितः प्रवृत्तः सन् आत्मनो योग-धारणाम् इति वान्वयः।
+॥8.12॥ सर्वाणि च शब्दादि-विषयोपलब्धौ द्वाराणि श्रोत्रादीनीन्द्रियाणि संयम्य तत् तद् विषयेभ्यः संयमनं प्रत्याहरणं कत्वा हृदि हृत्-कमले मनो निरुध्य तत् तद् विषय-स्मरणान् निरोधनं च कृत्वा।  
+निष्प्रचारमापाद्येतियावत्। तत्र वशीकृतेन मनसा हृद्यादूर्ध्यगामिन्या नाड्योर्ध्वं भूमिकाजय-क्रमेणारुह्यात्मनः स्वस्य प्राणं मूर्ध-न्याधाय संस्थाप्य योग-धारणां धारयितुम् आस्थितः प्रवृत्तः सन् आत्मनो योग-धारणाम् इति वान्वयः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥8.12॥ तत्र प्रवक्ष्य इत प्रतिज्ञातम् अर्थं सोपकरणम् आह द्वाभ्याम् --
-सर्वाणीन्द्रिय-द्वाराणि संयम्य स्वस्व-विषयेभ्यः प्रत्याहृत्य
-विषय-दोष-दर्शनाभ्यासात् तत् तद् विमुखतामापादितैः श्रोत्रादिभिः
-शब्दादि-विषय-ग्रहणम् अकुर्वन्।  
-बाह्येन्द्रि-निरोधे ऽपि मनसः प्रचारः स्यादित्यत
-आह -- मनो हृदि निरुध्य च अभ्यास–वैराग्याभ्यां षष्ठे व्याख्याताभ्यां
-हृदय-देशे मनो निरुध्य निर्वृत्तिकतामापाद्य च।  
-अन्तर् अपि
-विषय-चिन्ताकुर्वन्नित्यर्थः।  
-एवं बहिर्-अन्तर्-उपलब्धि-द्वाराणि सर्वाणि
-संनिरुध्य क्रियाद्वारं प्राणम् अपि सर्वतो निगृह्य भूमि-जय-क्रमेण
-मूर्ध्न्याधाय भ्रुवोर् मध्ये तद् उपरि च गुरूपदिष्ट-मार्गेणावेश्यात्मनो
-योग-धारणाम् आत्म-विषय-समाधि-रूपां धारणामास्थितः।  
-आत्मन इति
-देवतादि-व्यावृत्त्य्-अर्थम्।
+॥8.12॥ तत्र प्रवक्ष्य इत प्रतिज्ञातम् अर्थं सोपकरणम् आह द्वाभ्याम् -- सर्वाणीन्द्रिय-द्वाराणि संयम्य स्वस्व-विषयेभ्यः प्रत्याहृत्य विषय-दोष-दर्शनाभ्यासात् तत् तद् विमुखतामापादितैः श्रोत्रादिभिः शब्दादि-विषय-ग्रहणम् अकुर्वन्।  
+बाह्येन्द्रि-निरोधे ऽपि मनसः प्रचारः स्यादित्यत आह -- मनो हृदि निरुध्य च अभ्यास–वैराग्याभ्यां षष्ठे व्याख्याताभ्यां हृदय-देशे मनो निरुध्य निर्वृत्तिकतामापाद्य च।  
+अन्तर् अपि विषय-चिन्ताकुर्वन्नित्यर्थः।  
+एवं बहिर्-अन्तर्-उपलब्धि-द्वाराणि सर्वाणि संनिरुध्य क्रियाद्वारं प्राणम् अपि सर्वतो निगृह्य भूमि-जय-क्रमेण मूर्ध्न्याधाय भ्रुवोर् मध्ये तद् उपरि च गुरूपदिष्ट-मार्गेणावेश्यात्मनो योग-धारणाम् आत्म-विषय-समाधि-रूपां धारणामास्थितः।  
+आत्मन इति देवतादि-व्यावृत्त्य्-अर्थम्।
 </details>
 
 <details><summary>रामरायः - १२</summary>
@@ -988,6 +972,8 @@ while fixing it there itself,
 <details><summary>Mahadeva Sastri</summary>
 
 Having closed all the gates, having confined mind in the heart, having fixed his life-breath in the head, engaged in firm Yoga, uttering Brahman, the one-syllabled 'Om,' thinking of Me, whoso departs, leaving the body, he reaches the Supreme Goal.
+
+Having closed all the avenues of knowledge and having concentrated thought in the lotus of the heart, and with thought thus controlled, he ascends by the Nâdî which passes upwards from the heart, and then fixing life-breath in the head, he utters the syllable 'Om', the appellation of the Brahman, and meditates on Me. 'Leaving the body, shows the mode of departure. The departure takes place by the Self leaving the body, not by the Self being destroyed.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1026,6 +1012,15 @@ Having closed all the gates, having confined mind in the heart, having fixed his
 ऽते ब्रह्म-लोकेषु परान्त-काले परामृताः परिमुच्यन्ति सर्वेऽ इति श्रुतेः ।  
 पूर्वोक्तम् उक्ति-द्वयं वायुधारण-कुशलानाम् एव, नेतरेषाम् इति तत्राह-
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+न तु यदेवान्ते स्मर्यंते तदेवाऽवाप्यते इति । एवं हि सति ज्ञानिनोऽपि यावच्छरीरभाविधातुदोषविकलितचित्तवृत्तेर्जडतां प्राप्तस्य तामसस्येव गतिः स्यात् । न च अभ्युपगमोऽत्र युक्तः, प्रमाणभूतश्रुतिविरोधात् । अस्ति हि तीर्थे श्वपचगृहे वा नष्टस्मृतिरपि परित्यजन् देहम् । ज्ञानसमकालमुक्तः कैवल्यं याति हृतशोकः ॥ऽ इति । ऽतनुं त्यजतु वा काश्यां श्वपचस्य गृहेऽथवा । ज्ञानसम्प्राप्तिसमये मुक्तोऽसौ विगतज्वरः ॥ऽ इति च । तस्माद् एवं विध्यनुवादौ-सदा येन भावितमन्तःकरणं तदेवान्ते प्रयाणानन्तरं प्राप्यते । तच्चस्मर्यंते न वा इति नात्र निर्बन्धः । अन्वानयश्च अयम् अपिशब्देन सूचितः । यं यं वापि इत्यत्र स्मरणस्य असर्वथाऽभावं वा शब्दः स्फुटयति । सदा च मत्परमो जनः सर्वथा स्यादिति तात्पर्यं मुनिरेव प्रकटयति ॥ऽ इति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सर्वद्वाराणीति । यः पुरुषः सर्वद्वाराणि सर्वाणि च तानि द्वाराणि च सर्वद्वाराणि शब्दादिप्रवेशमार्गाणि श्रोत्रादींद्रियाणि संयम्य स्वस्वविषयेभ्यः परावृत्य चेत्यपरं मनः संकल्पविकल्पात्मकचित्तवृत्तिवासनारूपं हृदि हृदये निरुध्य रोधयित्वा अभ्यासवैराग्याभ्यां निर्वृत्तिकतां आपाद्य अंतः विषयचिंतां अकृत्वा किंच मूर्ध्नि भ्रुवोर्मध्ये ब्रह्मरंध्रे आत्मनः स्वस्य प्राणं मुखनासिकासंचारिणं वायुं आधाय संस्थाप्य तदुपरि गुरूपदिष्टमार्गेण आवश्य योगधारणां योगेन आसनादिनियमेन धारणा तां आत्मविषयसमाधिरूपां धारणां आस्थितः सन् आश्रितः सन् ।
 </details>
 </details>
 
@@ -1036,31 +1031,27 @@ Having closed all the gates, having confined mind in the heart, having fixed his
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥8.12 -- 8.13॥ ब्रह्मनाडीं विना यद्यन्यत्र गच्छति तर्हि विना मोक्षं
-स्थानान्तरं प्राप्नोतीति सर्वद्वाराणि संयम्यनिर्गच्छंश्चक्षुषा सूर्यं
-दिशः श्रोत्रेण चैव हि इत्यादिवचनात् व्यासयोगे मोक्षधर्मे च। हृदि
-नारायणे। ह्रियते त्वया जगद्यस्माद्धृदित्येवं प्रभाषसे इति पाद्मे। नहि
-मूर्धनि प्राणे स्थिते हृदि मनसः स्थितिः सम्भवति। यत्र प्राणो मनस्तत्र
-तत्र जीवः परस्तथा इति व्यासयोगे। योगधारणामास्थितः योगभरण एवाभियुक्त
-इत्यर्थः।
+॥8.12 -- 8.13॥ ब्रह्मनाडीं विना यद्यन्यत्र गच्छति तर्हि विना मोक्षं स्थानान्तरं प्राप्नोतीति सर्वद्वाराणि संयम्यनिर्गच्छंश्चक्षुषा सूर्यं दिशः श्रोत्रेण चैव हि इत्यादिवचनात् व्यासयोगे मोक्षधर्मे च। हृदि नारायणे। ह्रियते त्वया जगद्यस्माद्धृदित्येवं प्रभाषसे इति पाद्मे। नहि मूर्धनि प्राणे स्थिते हृदि मनसः स्थितिः सम्भवति। यत्र प्राणो मनस्तत्र तत्र जीवः परस्तथा इति व्यासयोगे। योगधारणामास्थितः योगभरण एवाभियुक्त इत्यर्थः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥8.12 -- 8.13॥ ननुमनो निरुध्य इत्यनेनैव सर्वेन्द्रियसंयमनं लब्धम्
-तत्किं पुनरुच्यते मैवम् वायुसञ्चरणद्वाराणां नाडीनामत्र ग्रहणात्।
-तन्नियमनं किमर्थं इत्यत आह -- **ब्रह्मे**ति। इति हेतौ। इत्युक्तमिति
-शेषः। अत्र प्रमाणमाह -- **निर्गच्छन्नि**ति। सूर्यं गच्छति। मोक्षधर्मे
-चायमेवार्थ उक्त इति शेषः। हृदीत्यस्य प्रसिद्धार्थतानिरासार्थमाह --
-**हृदी**ति। हरतेः क्विप् च \[अष्टा.3।2।76\] इति क्विप् प्रसिद्धार्थ एव
-किं न स्यात् इत्यत आह -- **नही**ति। कुतो न सम्भवति इत्यत आह --
-**यत्रे**ति। आदौ हृदि निरुध्येत्यध्याहारो दोषः।
-मरणवेलायामखण्डस्मृतिर्वक्तव्या तत्कथं धारणोच्यते इत्यत आह -- **योगे**ति।
+॥8.12 -- 8.13॥ ननुमनो निरुध्य इत्यनेनैव सर्वेन्द्रियसंयमनं लब्धम् तत्किं पुनरुच्यते मैवम् वायुसञ्चरणद्वाराणां नाडीनामत्र ग्रहणात्। तन्नियमनं किमर्थं इत्यत आह -- **ब्रह्मे**ति। इति हेतौ। इत्युक्तमिति शेषः। अत्र प्रमाणमाह -- **निर्गच्छन्नि**ति। सूर्यं गच्छति। मोक्षधर्मे चायमेवार्थ उक्त इति शेषः। हृदीत्यस्य प्रसिद्धार्थतानिरासार्थमाह -- **हृदी**ति। हरतेः क्विप् च \[अष्टा.3।2।76\] इति क्विप् प्रसिद्धार्थ एव किं न स्यात् इत्यत आह -- **नही**ति। कुतो न सम्भवति इत्यत आह -- **यत्रे**ति। आदौ हृदि निरुध्येत्यध्याहारो दोषः। मरणवेलायामखण्डस्मृतिर्वक्तव्या तत्कथं धारणोच्यते इत्यत आह -- **योगे**ति।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Having closed all the gates and restrained the mind in Hrid and fixed his life-breath in the head, and having got to perfect concentration
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु–** एवं ध्येयमुक्त्वा तत्स्मरणप्रकारः प्रपञ्च्यते सर्वेति । सर्वद्वाराणि प्राणवायुसञ्चरणद्वारभूतसुषुम्नाव्यतिरिक्तनाडीः संयम्य हृदि नारायणे मनो निरुध्य विष्णुविषयं कृत्वा । ‘मनो निरुध्य’ इत्यनेनैव सर्वेन्द्रियसंयमनं लब्धम् । तत्किं पुनरुच्यते ‘द्वाराणीन्द्रियाणि’ इति । मैवम् । वायुसञ्चरणद्वाराणां नाडीनामत्र ग्रहणात् । आत्मनः स्वस्य प्राणं प्राणवायुं मूध््नर्याधाय, ‘सुषुम्नानाडीमार्गेण ब्रह्मरन्ध्रे निधाय’ इति विवृतिकृत्सूक्तिः । योगधारणाम् आस्थितो ऽखण्डस्मृतिरूपयोगभरण एवाभियुक्तः ॥ १२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सर्वेन्द्रियद्वाराणि संयम्य विषयेभ्यो दोषदर्शनाभ्यासेन प्रत्याहृत्य। बाह्येन्द्रियनियमनेऽपि मनसः प्रचारः स्यात्। अत आह - मनो हृदि निरुध्य च हृदये मनो निरुद्ध्य, असम्प्रज्ञातसमाधिपर्यन्तं मनः² प्राप्य। एवं बहिरन्तरुपलब्धिद्वाराणि सर्वाणि निरुद्ध्य क्रियाद्वारं प्राणमपि सर्वतो निरुद्ध्य क्रमेण मूर्ध्न्याधाय भ्रुवोर्मध्ये तदुपरि वा गुरूपदिष्टमार्गेणावेश्य आत्मनः परमात्मनो योगस्य धारणाम् आस्थितः ।
 </details>
 </details>
 
@@ -1093,17 +1084,12 @@ Having closed all the gates and restrained the mind in Hrid and fixed his life-b
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥8.12 -- 8.13॥ तत्प्राप्तौ साङ्गमुपायमाह -- सर्वद्वाराणीति द्वाभ्याम्।
-ब्रह्मवादे ममैव नामरूपात्मकत्वादिति योगी मां ँइत्येकाक्षररूपमनुस्मरन्
-तथा व्याहरन्नन्तकाले परमामेतां पदत्वेन निर्दिष्टां गतिं याति।
+॥8.12 -- 8.13॥ तत्प्राप्तौ साङ्गमुपायमाह -- सर्वद्वाराणीति द्वाभ्याम्। ब्रह्मवादे ममैव नामरूपात्मकत्वादिति योगी मां ॐ इत्येकाक्षररूपमनुस्मरन् तथा व्याहरन्नन्तकाले परमामेतां पदत्वेन निर्दिष्टां गतिं याति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥8.12॥ प्रतिज्ञातस्वरूपमाह द्वाभ्याम् -- सर्वद्वाराणीति। सर्वाणि
-इन्द्रियद्वाराणि संयम्य वशीकृत्य लौकिकविषयान्मनोनिरुन्धनं कृत्वा मनश्च
-विकल्पादिधर्मत्यागेन हृदि निरुद्ध्य मूर्ध्नि भ्रुवोर्मध्ये भाग्यस्थाने
-प्राणमाधाय आत्मनो योगधारणामास्थित आश्रितः सन्।
+॥8.12॥ प्रतिज्ञातस्वरूपमाह द्वाभ्याम् -- सर्वद्वाराणीति। सर्वाणि इन्द्रियद्वाराणि संयम्य वशीकृत्य लौकिकविषयान्मनोनिरुन्धनं कृत्वा मनश्च विकल्पादिधर्मत्यागेन हृदि निरुद्ध्य मूर्ध्नि भ्रुवोर्मध्ये भाग्यस्थाने प्राणमाधाय आत्मनो योगधारणामास्थित आश्रितः सन्।
 </details>
 </details>
 
@@ -1113,11 +1099,51 @@ Having closed all the gates and restrained the mind in Hrid and fixed his life-b
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥8.12॥ प्रतिज्ञातमुपायं साङ्गमाह **-- सर्वेति द्वाभ्याम्।**
-सर्वाणीन्द्रियद्वाराणि संयम्य प्रत्याहृत्य।
-चक्षुरादिभिर्बाह्यविषयग्रहणमकुर्वन्नित्यर्थः। मनश्च हृदि निरुध्य।
-बाह्यविषयस्मरणमकुर्वन्नित्यर्थः। मूर्ध्नि भ्रूवोर्मध्ये प्राणमाधाय
-योगस्य धारणां स्थैर्यमास्थित आश्रितवान्सन्।
+॥8.12॥ प्रतिज्ञातमुपायं साङ्गमाह **-- सर्वेति द्वाभ्याम्।** सर्वाणीन्द्रियद्वाराणि संयम्य प्रत्याहृत्य। चक्षुरादिभिर्बाह्यविषयग्रहणमकुर्वन्नित्यर्थः। मनश्च हृदि निरुध्य। बाह्यविषयस्मरणमकुर्वन्नित्यर्थः। मूर्ध्नि भ्रूवोर्मध्ये प्राणमाधाय योगस्य धारणां स्थैर्यमास्थित आश्रितवान्सन्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/08_axara-para-brahma-yo/12_sarvadvArANi_saMy.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+उक्तम् अर्थं वदन् योगे प्रकारम् आह सर्वाणि चक्षुर्-आदीन्द्रिय-द्वाराणि संयम्य बाह्य-विषयेभ्यः प्रत्याहृत्य मनश् च हृद्य् एव निरुध्य विषयान्तरेष्व् असङ्कल्प्य मूर्ध्नि भ्रुवोर् मध्ये एव प्राणम् आधाय योग-धारणाम् आनख-शिख-मन्-मूर्ति-भावनाम् आश्रितः सन् ॐ इत्य् एकाक्षरं ब्रह्म-स्वरूपं व्याहरन् उच्चारयन् तद्-वाच्यं माम् अनुस्मरन्न् अनुध्यायन् परमां गतिं मत्-सालोक्यम् ॥१२-१३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+योग-प्रकारम् आह सर्वेति । सर्वाणि बहिर् ज्ञान-द्वाराणि श्रोत्रादीनि संयम्य शब्दादिभ्यो विषयेभ्यः प्रत्याहृत्य दोष-दर्शनाभ्यासेन तद्-विमुखैस् तैस् तान् गृह्णन् श्रोत्रादि-संयमे ऽपि मनः प्रचरेद् इत्य् अत आह हृदि स्थिते मयि अन्तर्-ज्ञान-द्वारं मनो निरुध्य निवेश्य मनसापि तान् स्मरन् । अथ क्रिया-द्वारं प्राणं च मूर्ध्नाधायादौ हृत्-पद्मे वशीकृत्य तस्माद् ऊर्ध्व-गतया सुषुम्णया गुरूपदिष्ट-वर्त्मना भूमि-जय-क्रमेण भ्रुवोर् मध्ये तद्-उपरि ब्रह्म-रन्ध्रे च संस्थाप्य आत्मनो मम योग-धारणाम् आआद-शिखं मद्-भावनम् आस्थितः कुर्वन् ।
+
+ॐ इति वाचकं ब्रह्म तत्र व्याहरन् अन्तर् उच्चारयन् तत् स्तौति एकाक्षरम् इति एकं प्रधानं च तद्-अक्षरम् अविनाशि चेति तथा तद् वाच्यं मां पर्मात्मानम् अनुस्मरन् ध्यायन् यो देहं त्यजन् प्रयाति स परमां गतिं मत्-सालोक्यतां याति ॥१२-१३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/08_axara-para-brahma-yo/12_sarvadvArANi_saMy.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तमेव प्रतिज्ञातमुपायं साङ्गमाह द्वाभ्याम्-सर्व्वेति । सर्वद्वाराणि श्रोत्रचक्षुरादीन्द्रियद्वाराणि संयम्य वाह्यविषयग्रहणायोग्यानि कृत्वा मनश्च हृदि निरुध्य वाह्यविषयसंकल्पशून्यं संपाद्य सर्ववाह्यक्रियाहेतुं प्राणं मूर्द्ध्नि भ्रूमध्यादुपरि ब्रह्मरन्ध्रे सुषुम्णामार्गेणावेश्य आत्मनो योगधारणां समाधिस्थैर्यमास्थितः सन् ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(सर्वद्वाराणि संयम्य मनो हृदि निरुद्ध्य च । मूर्ध्न्याधायात्मनः प्राणम् आस्थितो योगधारणाम् ॥ )
+
+सर्वेति । सर्वाणीन्द्रियद्वाराणि संयम्य मनो हृदयकमलनिलये परमेश्वरे सन्निरुद्ध्य तालुमूलविनिर्गतया ब्रह्मनाड्या
+
+१. ^स्थेर्येण २. सुवन्यया ३. निष्क्रमेत्यर्थः
+
+सुषुम्णाख्ययोर्द्द्वम् उद्गमय्यात्मनः प्राणं मूर्ध्न्याधायास्थितो योगधारणाम् । योगधारणां गृहीत्वेत्य् अर्थः ॥ १२ ॥
+</details>
 
 </details>
 
@@ -1126,10 +1152,14 @@ Having closed all the gates and restrained the mind in Hrid and fixed his life-b
 <div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/12_sarvadvArANi_saMy.md">
 
 <details open><summary><h2>English …{Loading}…</h2></summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+8.12 Who, controlling all the doors (senses), holding the mind within the heart, fixing his life-breath within the head, maintains himself in steady concentration;
+</details>
+
 <details><summary>गम्भीरानन्दः</summary>
 
-8.12 Having controlled all the passages, having confined the mind in the heart, and having fixed his own vital force in the head, (and then)
-continuing in the firmness in yoga;
+8.12 Having controlled all the passages, having confined the mind in the heart, and having fixed his own vital force in the head, (and then) continuing in the firmness in yoga;
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -1139,8 +1169,7 @@ continuing in the firmness in yoga;
 
 <details><summary>शङ्करनारायणः</summary>
 
-8.12. Properly controlling all the gates \[in the body\]; well restraining the mind in the heat; fixing one's own prana in the head;
-taking resort to the firmness of the Yoga;
+8.12. Properly controlling all the gates \[in the body\]; well restraining the mind in the heat; fixing one's own prana in the head; taking resort to the firmness of the Yoga;
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -1150,15 +1179,58 @@ taking resort to the firmness of the Yoga;
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-8.12 सर्वद्वाराणि all gates; संयम्य having controlled; मनः mind; हृदि in the heart; निरुध्य having confined; ट and; मूर्ध्नि in the head; आधाय
-having placed; आत्मनः of the self; प्राणम् breath; आस्थितः established
-(in); योगधारणाम् practice of concentration.Commentary The gates are the senses of knowledge. Closing the gates means control of all senses by the practice of Pratyahara or withdrawal of the consciousness from them.
-Even if the senses are controlled; the mind will be dwelling on the sensual objects. Therefore the mind is confined or fixed in the lotus of the heart and thery all the thoughts or mental modifications are also controlled. The whole lifreath is now taken up and fixed at the crown of the head (Brahmarandhra or the hole of Brahman).
+8.12 सर्वद्वाराणि all gates; संयम्य having controlled; मनः mind; हृदि in the heart; निरुध्य having confined; ट and; मूर्ध्नि in the head; आधाय having placed; आत्मनः of the self; प्राणम् breath; आस्थितः established (in); योगधारणाम् practice of concentration.Commentary The gates are the senses of knowledge. Closing the gates means control of all senses by the practice of Pratyahara or withdrawal of the consciousness from them. Even if the senses are controlled; the mind will be dwelling on the sensual objects. Therefore the mind is confined or fixed in the lotus of the heart and thery all the thoughts or mental modifications are also controlled. The whole lifreath is now taken up and fixed at the crown of the head (Brahmarandhra or the hole of Brahman).
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Controlling all the inlets (organs), confining the mind to the heart, fixing the life-breath in the head, betaking himself to absorption in Yoga, repeating the monosyllable Om, which is Brahman, and thinking of Me, he who departs leaving the body, attains the highest Goal.
+
+The proposed means together with its accessories is being stated in the two verses beginning with: Controlling etc. Controlling withdrawing, all the inlets of the organs, i.e., not cognizing external objects through the eyes, etc.; confining the mind to the heart, i.e., not remembering external objects; fixing the life-breath in the head, between the eyebrows, betaking himself to absorption, steadiness, in Yoga, repeating the monosyllable Om, which is Brahman Itself, since it expresses Brahman, or is a symbol of Brahman like images, etc., and thinking of Me, who am expressed by that (Om)—he who departs well by the path of light[^sr1] etc., leaving the body, attains the highest Goal, i.e., Myself.
+
+[^sr1]: Vide VIII. 25-26, VIII. 5, foot-note 2.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(8.12–13)*
+
+Casting off (this) body, he who departeth, stopping up all the doors, confining the mind within the heart, placing his own life-breath called Prana between the eye-brows, resting on continued meditation, uttering this one syllable Om which is Brahman, and thinking of me, attaineth to the highest goal.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+*(8.12–13)*
+
+Controlling all the senses, confining the mind in the heart, drawing the Prâna into the head, occupied in the practice of concentration, uttering the one-syllabled "Om"—the Brahman, and meditating on Me;—he who so departs, leaving the body, attains the Supreme Goal.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(8.12–13)*
+
+That way- the highest way- goes he who shuts  
+The gates of all his senses, locks desire  
+Safe in his heart, centres the vital airs  
+Upon his parting thought, steadfastly set;  
+And, murmuring OM, the sacred syllable-  
+Emblem of BRAHM- dies, meditating Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+All the gates\*[^188] closed, the mind confined in the heart, the life-breath fixed in his own head, concen trated by yoga,(12)
+
+[^188]: "*The gates of the body, i.e., the sense-organs."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+All the gates[^20]closed, the mind confined in the heart, the life-breath fixed in his own head, concentratedby yoga,(12)
+
+[^20]: "The gates of the body, i. e., the sense organs."
+
+**सर्वद्वाराणि=सर्वाणि द्वाराणि** all gates; **संयम्य** having controlled; **मनः** mind; **हृदि** in the heart; **निरुध्य** having confined; **च** and; **मूर्ध्नि** in the head; **आधाय** having placed; **आत्मनः** of the self; **प्राणं** breath; **आस्थितः** established(in); **योगधारणाम्=योगस्य धारणाम्** of yoga, concentration.
 </details>
 </details>
 
@@ -1169,31 +1241,42 @@ Controlling all the inlets (organs), confining the mind to the heart, fixing the
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।8.12 -- 8.13।। (इन्द्रियोंके) सम्पूर्ण द्वारोंको रोककर मनका हृदयमें
-निरोध करके और अपने प्राणोंको मस्तकमें स्थापित करके योगधारणामें सम्यक्
-प्रकारसे स्थित हुआ जो 'ऊँ' इस एक अक्षर ब्रह्मका उच्चारण और मेरा स्मरण
-करता हुआ शरीरको छोड़कर जाता है, वह परमगतिको प्राप्त होता है।
+॥8.12 -- 8.13॥ (इन्द्रियोंके) सम्पूर्ण द्वारोंको रोककर मनका हृदयमें निरोध करके और अपने प्राणोंको मस्तकमें स्थापित करके योगधारणामें सम्यक् प्रकारसे स्थित हुआ जो 'ऊँ' इस एक अक्षर ब्रह्मका उच्चारण और मेरा स्मरण करता हुआ शरीरको छोड़कर जाता है, वह परमगतिको प्राप्त होता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।8.12।।***व्याख्या--*'सर्वद्वाराणि संयम्य'--**(अन्तसमयमें) सम्पूर्ण
-इन्द्रियोंके द्वारोंका संयम कर ले अर्थात् शब्द, स्पर्श, रूप, रस और
-गन्ध-- इन पाँचों विषयोंसे श्रोत्र, त्वचा, नेत्र, रसना और नासिका-- इन
-पाँचों ज्ञानेन्द्रियोंको तथा बोलना, ग्रहण करना, गमन करना, मूत्र-त्याग और
-मल-त्याग-- इन पाँचों क्रियाओंसे वाणी, हाथ, चरण, उपस्थ और गुदा--इन पाँचों
-कर्मेन्द्रियोंको सर्वथा हटा ले। इससे इन्द्रियाँ अपने स्थानमें रहेंगी।
+॥8.12॥***व्याख्या--*'सर्वद्वाराणि संयम्य'--**(अन्तसमयमें) सम्पूर्ण इन्द्रियोंके द्वारोंका संयम कर ले अर्थात् शब्द, स्पर्श, रूप, रस और गन्ध-- इन पाँचों विषयोंसे श्रोत्र, त्वचा, नेत्र, रसना और नासिका-- इन पाँचों ज्ञानेन्द्रियोंको तथा बोलना, ग्रहण करना, गमन करना, मूत्र-त्याग और मल-त्याग-- इन पाँचों क्रियाओंसे वाणी, हाथ, चरण, उपस्थ और गुदा--इन पाँचों कर्मेन्द्रियोंको सर्वथा हटा ले। इससे इन्द्रियाँ अपने स्थानमें रहेंगी।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।8.12।। See Commentary under 8.13.
+॥8.12॥ See Commentary under 8.13.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।8.12।। सब (इन्द्रियों के) द्वारों को संयमित कर मन को हृदय में स्थिर
-करके और प्राण को मस्तक में स्थापित करके योगधारणा में स्थित हुआ।।
+॥8.12॥ सब (इन्द्रियों के) द्वारों को संयमित कर मन को हृदय में स्थिर करके और प्राण को मस्तक में स्थापित करके योगधारणा में स्थित हुआ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+॥8.12–13॥
+
+सब इन्द्रियोंके द्वारोंको रोककर[४] तथा मनको हृद्देशमें स्थिर करके,[५] फिर उस जीते हुए मनके द्वारा प्राणको मस्तकमें स्थापित करके, परमात्मासम्बन्धी योगधारणामें स्थित होकर जो पुरुष ‘ॐ’ इस एक अक्षररूप ब्रह्मको उच्चारण करता हुआ और उसके अर्थस्वरूप मुझ निर्गुण ब्रह्मका चिन्तन करता हुआ शरीरको त्यागकर जाता है, वह पुरुष परम गतिको प्राप्त होता है[६]॥१२-१३॥
+
+[४]:श्रोत्रादि पाँच ज्ञानेन्द्रिय और वाणी आदि पाँच कर्मेन्द्रिय—इन दसों इन्द्रियोंके द्वारा विषयोंका ग्रहण होता है, इसलिये इनको ‘द्वार’ कहते हैं। इसके अतिरिक्त इनके रहनेके स्थानों (गोलकों)-को भी ‘द्वार’ कहते हैं। इन इन्द्रियोंको बाह्य विषयोंसे हटाकर अर्थात् देखने-सुनने आदिकी समस्त क्रियाओंको बंद करके, साथ ही इन्द्रियोंके गोलकोंको भी रोककर इन्द्रियोंकी वृत्तिको अन्तर्मुख कर लेना ही सब द्वारोंका संयम करना है। इसीको योगशास्त्रमें ‘प्रत्याहार’ कहते हैं।
+
+[५]:नाभि और कण्ठ—इन दोनों स्थानोंके बीचका स्थान, जिसे हृदयकमल भी कहते हैं और जो मन तथा प्राणोंका निवासस्थान माना गया है, हृद्देश है और इधर-उधर भटकनेवाले मनको संकल्प-विकल्पोंसे रहित करके हृदयमें निरुद्ध कर देना ही उसको हृद्देशमें स्थिर करना है।
+
+[६]:निर्गुण-निराकार ब्रह्मको अभेदभावसे प्राप्त हो जाना, परम गतिको प्राप्त होना है। इसीको सदाके लिये आवागमनसे मुक्त होना, मुक्तिलाभ कर लेना, मोक्षको प्राप्त होना अथवा निर्वाण ब्रह्मको प्राप्त होना कहते हैं।
+
+[३]:यहाँ ज्ञानयोगीके अन्तकालका प्रसंग होनेसे ‘माम्’ पद सच्चिदानन्दघन निर्गुण-निराकार ब्रह्मका वाचक है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥8.12–13॥ अपने सभी द्वारों (अर्थात इन्द्रियों) को संयमशील कर, मन और हृदय को निरोद्ध कर (विषयों से निकाल कर), प्राणों को अपने मश्तिष्क में स्थित कर, इस प्रकार योग को धारण करते हुऐ । ॐ से अक्षर ब्रह्म को संबोधित करते हुऐ, और मेरा अनुस्मरन करते हुऐ, जो अपनी देह को त्यजता है, वह परम गति को प्राप्त करता है ।
 </details>
 </details>
 

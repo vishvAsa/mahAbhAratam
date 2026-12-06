@@ -16,7 +16,7 @@ title = "32 सर्गाणामादिरन्तश्च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सर्गाणामादिरन्तश्च मध्यं चैवाहमर्जुन।  
 अध्यात्मविद्या विद्यानां वादः प्रवदतामहम्॥10.32॥
@@ -35,6 +35,7 @@ title = "32 सर्गाणामादिरन्तश्च"
 तथा **च मध्यं** पालनं सर्वदा पाल्यमानानां पालयितारश् **चाहम् एवेत्य्** अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Those that undergo creation are 'creatures'. Their beginning is the cause. The meaning is that, of the creatures which are being created at all times, I am Myself the creator. Similarly, I am the end, namely the destroyer of everyone of those who are being destroyed at all times. Similarly I am the middle, namely, the sustentation. The meaning is, I am the sustainer of those who are being sustained at all times.
@@ -59,6 +60,7 @@ Those that undergo creation are 'creatures'. Their beginning is the cause. The m
 श्रेयः-साधन-भूतानां **विद्यानां** मध्ये परम-निःश्रेयस-साधन-भूता **अध्यात्म-विद्याहम्** अस्मि।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **अध्यात्म-विद्या** जीव-परमात्म-याथात्म्य-विद्या; सा विषयतः फलतश् च विद्यान्तरेभ्य उत्कृष्टा।
@@ -68,6 +70,7 @@ Those that undergo creation are 'creatures'. Their beginning is the cause. The m
 जल्प-वितण्डादि कुर्वतां तत्त्व-निर्णयाय प्रवृत्तो **वादो** यः, सो **ऽहम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of those who indulge in Jalpa (argument) and Vitanda (perverse criticism) etc., I am the fair reasoning which determines the truth.
@@ -87,6 +90,18 @@ Of those who indulge in Jalpa (argument) and Vitanda (perverse criticism) etc., 
 <details><summary>Govindacharya</summary>
 
 'I am, Arjuna! the Beginning, the End, also the Middle of creation. Of sciences, (I am) the Science of ātma; of the debaters, I am the argument.'
+
+Creation means the sum of things created. Of this, I am the Beginning, i. e., Cause; i. e., I Myself am the Creator of everything created, then and there.
+
+Similarly I am their End, i. e., I am Myself the Destroyer, then and there, of whatever things come to be destroyed.
+
+Similarly am I the Middle meaning Protector; i. e., whatever things are being protected, then and there, I am the Protector.
+
+Vāda is right argument employed in order to arrive at truth or truthful decision, differing from what are called Jalpa[^gov_10_32_1] and Vitaṇḍā.[^gov_10_32_2]
+
+[^gov_10_32_1]: and 2. Jalpa and Vitaṇḍā are both absurd ways of arguing, beyond even the rules of fallacy. Monier Williams describes Jalpa as 'the argument in which a disputant tries to assert his own opinion and to refute that of his adversary by overbearing reply or wrangling rejoinder. Vitaṇḍā consists in idly carping at the arguments or assertions of another without attempting to establish the opposite side of the question.
+
+[^gov_10_32_2]: and 2. Jalpa and Vitaṇḍā are both absurd ways of arguing, beyond even the rules of fallacy. Monier Williams describes Jalpa as 'the argument in which a disputant tries to assert his own opinion and to refute that of his adversary by overbearing reply or wrangling rejoinder. Vitaṇḍā consists in idly carping at the arguments or assertions of another without attempting to establish the opposite side of the question.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -351,6 +366,11 @@ that can lead to gaining the fruit of liberation – अपवर्गफल. S
 
 Page 64 of 77
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! Of all the creatures (beings that are created are called creatures), I am the Creator (the Efficient-Cause – PraDhaana-kaaraNa, whereas Prakruthi is the Material-Cause – Upaadhaana-kaaraNa), the Destroyer and also the Sustainer (aadhi, antha and maDhyam). Among all the Sciences (that give knowledge and educate us) I am the Science of the Self (Philosophy - Vedhaantha, dealing with the individual Self and also the Universal-Self or Super-Self or Paramaathma or Antharyaami). Among those who debate (arguing in a reasonable manner is Jalpa and in an unreasonable or pervert criticism is Vithanda), I am Vaadha - the fair-reasoning (open-minded arguments, leading to a logical conclusion to arrive at the truth).
+</details>
 </details>
 
 </div>
@@ -360,179 +380,172 @@ Page 64 of 77
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥10.32॥ --,सर्गाणां सृष्टीनाम् **आदिः अन्तश् च मध्यं चैव अहम्** उत्पत्ति-स्थिति-लयाः अहम् **अर्जुन।** भूतानां  
-जीवाधिष्ठितानाम् एव आदिः अन्तश् च इत्याद्य् उक्तम् उपक्रमे;  
-इह तु सर्वस्यैव सर्ग-मात्रस्य इति विशेषः।  
-**अध्यात्म-विद्या विद्यानां** मोक्षार्थत्वात् प्रधानम् अस्मि।  
-**वादः** अर्थ-निर्णय-हेतुत्वात् **प्रवदतां** प्रधानम्; अतः सः **अहम्** अस्मि।  
-प्रवक्तृ-द्वारेण वदन-भेदानाम् एव  
-वाद-जल्प-वितण्डानाम् इह ग्रहणं प्रवदताम् इति॥
-</details>
+॥10.32॥ --,सर्गाणां सृष्टीनाम् **आदिः अन्तश् च मध्यं चैव अहम्** उत्पत्ति-स्थिति-लयाः अहम् **अर्जुन।**
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.32॥ --,सर्गाणां सृष्टीनाम् **आदिः अन्तश्च मध्यं चैव अहम्** उत्पत्तिस्थितिलयाः अहम् **अर्जुन।** भूतानां जीवाधिष्ठितानामेव आदिः अन्तश्च इत्याद्युक्तम् उपक्रमे; इह तु सर्वस्यैव सर्गमात्रस्य इति विशेषः। **अध्यात्मविद्या विद्यानां** मोक्षार्थत्वात् प्रधानमस्मि। **वादः** अर्थनिर्णयहेतुत्वात् **प्रवदतां** प्रधानम्; अतः सः **अहम्** अस्मि। प्रवक्तृद्वारेण वदनभेदानामेव वादजल्पवितण्डानाम् इह ग्रहणं प्रवदताम् इति॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.32 O Arjuna sarganam, of creations; I am the adih, beginning; ca, and
-; he antah, end; ca eva, as also; the madhyam, middle-I am the origin,
-continuance and dissolution. At the commencement (verse 20) origin, end,
-etc. only of things possessed of souls were spoken of, but here the
-mention is of all creations in general. This is the difference.
-Vidyanam, among knowledges; I am the adhyatma-vidya, knowledge of the
-Self, it being the foremost because of its leading to liberation.
-Pravadatam, of those who date; aham, I; am vadah, Vada, which is
-preeminent since it is a means to determining true purport. Hence I am
-that . By the word pravadatam are here meant the different kinds of date
-held by dators, viz Vada, Jalpa, and Vitanda. \[Vada: discussion with
-open-mindedness, with a veiw to determining true purport; jalpa:
-pointless date; Vitanda: wrangling discussion. \[Jalpa is that mode of
-date by which both parties establish their own viewpoint through direct
-and indirect proofs, and refute the view of the opponent through
-circumvention (Chala) and false generalization (Jati) and by pointing
-out unfitness (of the opponent) tobe argued with (Nigraha-sthana). But
-where one party establishes his viewpoint, and the other refutes it
-through circumvention, false generalization and showing the unfitness of
-the opponent to be argued with, without establishing his own views, that
-is termed Vitanda. Jalpa and Vitanda result only in a trial of streangth
-between the opponents, who are both desirous of victory, But the result
-of Vada is the ascertainment of truth between the teacher and the
-disciple or between others, both unbiased.-Gloss of Sridhara Swami on
-this verse.\]-Tr.\]
+10.32 O Arjuna sarganam, of creations; I am the adih, beginning; ca, and ; he antah, end; ca eva, as also; the madhyam, middle-I am the origin, continuance and dissolution.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.32॥ हे अर्जुन सृष्टियोंका आदि; अन्त और मध्य अर्थात् उत्पत्ति;
-स्थिति और प्रलय मैं हूँ। आरम्भमें तो भगवान्ने अपनेको केवल चेतनाधिष्ठित
-प्राणियोंका ही आदि; मध्य और अन्त बतलाया है; परन्तु यहाँ समस्त
-जगत्मात्रका आदि; मध्य और अन्त बतलाते हैं; यह विशेषता है। समस्त
-विद्याओंमें जो कि मोक्ष देनेवाली होनेके कारण प्रधान है; वह
-अध्यात्मविद्या मैं हूँ। शंकासमाधान करनेके समय बोले जानेवाले वाक्योंमें
-जो अर्थनिर्णयका हेतु होनेसे प्रधान है वह वाद नामक वाक्य मैं हूँ। यहाँ
-प्रवदताम् इस पदसे वक्ताद्वारा बोले जानेवाले वाद; जल्प और वितण्डा -- इन
-तीन प्रकारके वचनभेदोंका ही ग्रहण है ( बोलनेवालोंका नहीं )।
+॥10.32॥ हे अर्जुन सृष्टियोंका आदि; अन्त और मध्य अर्थात् उत्पत्ति; स्थिति और प्रलय मैं हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.32॥ अहमादिश्चेत्यादावुक्तम् एव पुनरिहोच्यते।  
-तथाच न
-पुनर्-उक्तिर् इत्याशङ्क्याह -- **भूतानाम् इति।** सर्ग-शब्देन सृज्य्-अन्त इति
-सर्वाणि कार्याणि गृह्यन्ते -- **अध्यात्म-विद्येति।**
-आत्मन्यन्तःकरणपरिणतिर् अविद्यानिवर्तिका गृहीता।  
-प्रवदतां संबन्धी वादो
-वीतराग-कथा तत्त्व-निर्णयावसाना।  
-यदा प्रवदताम् इति लक्षणया कथा-भेदोपादानं तदा
-निर्धारणे षष्ठीत्याह -- **प्रवक्त्रिति।**
+॥10.32॥ अहमादिश्चेत्यादावुक्तम् एव पुनरिहोच्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे अर्जुऩा! सिरुष्ट्टियिऩ् आदियुम्, मुडिवुम्, मत्तियिल् इरुप्पदुम् नाऩे। उऱ्पत्ति, स्तिदि, लयम् आगियवै नाऩे। आरम्बत्तिल् पगवाऩ् तऩ्ऩै सेदऩत्तै अदिष्ट्टाऩम् उडैय जीवर्गळुक्कुत्ताऩ् आदि, अन्दम् मुदलियवैगळै कूऱिऩार्। आऩाल् इङ्गु जगत् अदावदु सिरुष्ट्टिक्कप्पट्ट ऎल्लावऱ् ऱिऱ्कुम् मुऴुवदऱ्कुम् आदि, अन्दम्(मुडिवु), मत्तियिल् इरुप्पदु ऎऩ्ब वैगळैक् कूऱुगिऱार् ऎऩ्बदु विसे षम्।
+
+</details>
+
+</details>
+
+भूतानां  
+जीवाधिष्ठितानाम् एव आदिः अन्तश् च इत्याद्य् उक्तम् उपक्रमे;  
+इह तु सर्वस्यैव सर्ग-मात्रस्य इति विशेषः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+At the commencement (verse 20) origin, end, etc. only of things possessed of souls were spoken of, but here the mention is of all creations in general. This is the difference.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आरम्भमें तो भगवान्ने अपनेको केवल चेतनाधिष्ठित प्राणियोंका ही आदि; मध्य और अन्त बतलाया है; परन्तु यहाँ समस्त जगत्मात्रका आदि; मध्य और अन्त बतलाते हैं; यह विशेषता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथाच न पुनर्-उक्तिर् इत्याशङ्क्याह -- **भूतानाम् इति।**
+
+</details>
+
+</details>
+
+  
+**अध्यात्म-विद्या विद्यानां** मोक्षार्थत्वात् प्रधानम् अस्मि।   
+**वादः** अर्थ-निर्णय-हेतुत्वात् **प्रवदतां** प्रधानम्; अतः सः **अहम्** अस्मि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vidyanam, among knowledges; I am the adhyatma-vidya, knowledge of the Self, it being the foremost because of its leading to liberation. Pravadatam, of those who date; aham, I; am vadah, Vada, which is preeminent since it is a means to determining true purport. Hence I am that .
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+समस्त विद्याओंमें जो कि मोक्ष देनेवाली होनेके कारण प्रधान है; वह अध्यात्मविद्या मैं हूँ। शंकासमाधान करनेके समय बोले जानेवाले वाक्योंमें जो अर्थनिर्णयका हेतु होनेसे प्रधान है वह वाद नामक वाक्य मैं हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्ग-शब्देन सृज्य्-अन्त इति सर्वाणि कार्याणि गृह्यन्ते -- **अध्यात्म-विद्येति।** आत्मन्यन्तःकरणपरिणतिर् अविद्यानिवर्तिका गृहीता। प्रवदतां संबन्धी वादो वीतराग-कथा तत्त्व-निर्णयावसाना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वित्यैगळिल् मोक्षत्तै कॊडुप्पदाल् आत्मवित्यै मुक् यमाऩदाग इरुक्किऱदु। अन्द आत्मवित्यैयाग इरुक्किऱेऩ्। तर्क्कम् सॆय्बवर्गळिल् अर्त्तम् सॆय्वदिल् उबयोगमाऩ वादम् मुक्कियमाग इरुक्किऱदु। अन्द वादरूबमाऩ वाक्कागवुम् नाऩ् इरुक्किऱेऩ्। इङ्गु पिरवददाम् ऎऩ्ऱबदत्तिऱ्कु ऒरु वगैप् पेच्चुक् कळागिय वादम्, जल्बम्, विदण्डावादम् इवैगळै ऎडुत्तुक् कॊळ्ळ वेण्डुम्। इवैगळुळ् उण्मैयाऩ पॊरुळै अऱिन्दु कॊळ्वदऱ्कु सादगमाग इरुप्पदाल् वादत्तै मुक्कियमाऩदाग करुदवेण्डुम्।
+
+</details>
+
+</details>
+
+  
+प्रवक्तृ-द्वारेण वदन-भेदानाम् एव  
+वाद-जल्प-वितण्डानाम् इह ग्रहणं प्रवदताम् इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By the word pravadatam are here meant the different kinds of date held by dators, viz Vada, Jalpa, and Vitanda. \[Vada: discussion with open-mindedness, with a veiw to determining true purport; jalpa: pointless date; Vitanda: wrangling discussion. \[Jalpa is that mode of date by which both parties establish their own viewpoint through direct and indirect proofs, and refute the view of the opponent through circumvention (Chala) and false generalization (Jati) and by pointing out unfitness (of the opponent) tobe argued with (Nigraha-sthana). But where one party establishes his viewpoint, and the other refutes it through circumvention, false generalization and showing the unfitness of the opponent to be argued with, without establishing his own views, that is termed Vitanda. Jalpa and Vitanda result only in a trial of streangth between the opponents, who are both desirous of victory, But the result of Vada is the ascertainment of truth between the teacher and the disciple or between others, both unbiased.-Gloss of Sridhara Swami on this verse.\]-Tr.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ प्रवदताम् इस पदसे वक्ताद्वारा बोले जानेवाले वाद; जल्प और वितण्डा -- इन तीन प्रकारके वचनभेदोंका ही ग्रहण है ( बोलनेवालोंका नहीं )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यदा प्रवदताम् इति लक्षणया कथा-भेदोपादानं तदा निर्धारणे षष्ठीत्याह -- **प्रवक्त्रिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.32॥ सर्गाणां भौतिकानां भूतानाम् आदिर् अन्त इति प्राग् एवोक्तत्वात्।
-विद्यानां चतुर्-दश-संख्यानां मध्ये अध्यात्म-विद्या बन्धच्छेदहेतुत्वात्।
-प्रवदतां प्रवक्तृ-द्वारेण वदन-भेदा एव वाद-जल्पवितण्डा इह गृह्यन्ते।  
-तेषां
-मध्ये वादस् तत्त्व-निर्णयार्थत्वाद् अहम्।
+॥10.32॥ सर्गाणां भौतिकानां भूतानाम् आदिर् अन्त इति प्राग् एवोक्तत्वात्। विद्यानां चतुर्-दश-संख्यानां मध्ये अध्यात्म-विद्या बन्धच्छेदहेतुत्वात्। प्रवदतां प्रवक्तृ-द्वारेण वदन-भेदा एव वाद-जल्पवितण्डा इह गृह्यन्ते।  
+तेषां मध्ये वादस् तत्त्व-निर्णयार्थत्वाद् अहम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥10.32॥ सर्गाणां सृष्टीनाम् उत्पत्ति-स्थिति प्रलयानाम्।  
-अहं एतादृशो ऽपि
-परमार्थतः शुद्ध एवेति द्योतयन्नाह -- हे अर्जुनेति।  
-एतज्ज्ञानं
-शुद्धात्म-ज्ञान-साधनम् इति वा संबोध-नाशयः।  
-अहम् आदिश् च मध्यं च भूतानाम् अन्त एव च
-इत्य् उपक्रमे भूतानां जीव-विष्टानाम् अहम् आद्यादिर् इत्य् उक्तम्।  
-इह तु सर्वस्यैव
-सर्गमात्रस्येति न पौनरुक्त्यम्।  
-नन्व् अहम् आदिश् च मध्यं चेत्य्-अत्र
-सृष्ट्य्-आदि-कर्तुत्वं परमैश्वर्यमुक्तं; अत्र तूत्प्तिप्रलय-स्थितयो
-मद्-विभूतित्वेन ध्येया इत्युत्यते इति विशेष इत्य्-अनेन प्रकारेण विशेष
-आचार्यैः कुतो नोक्त इति चेत् अद्यादि-शब्दानाम् उभयत्रैकरुपत्वेन
-विशेषाश्रुतत्वात्।  
-उपक्रमे पर्वार्ध-भूत-शब्दानुरोधेन भूत-शब्दस्य
-जीवाविष्ट-भूत-बोधकत्वेन सृज्य-मात्र-बोधक-सर्ग-शब्दे च विशेषस्य श्रुतत्वात्
-श्रुतहान्यश्रुत-कल्पनाभयाद् इति गृहाण।  
-विद्यानाम् अध्यात्म-विद्याहम् अस्मि
-मोक्षार्थत्कदध्यात्म-विद्यायाः।  
-प्रवतदामित्य् अनेन वाद-जल्प-वितण्डानां
-ग्रहणम्।  
+अहं एतादृशो ऽपि परमार्थतः शुद्ध एवेति द्योतयन्नाह -- हे अर्जुनेति।  
+एतज्ज्ञानं शुद्धात्म-ज्ञान-साधनम् इति वा संबोध-नाशयः।  
+अहम् आदिश् च मध्यं च भूतानाम् अन्त एव च इत्य् उपक्रमे भूतानां जीव-विष्टानाम् अहम् आद्यादिर् इत्य् उक्तम्।  
+इह तु सर्वस्यैव सर्गमात्रस्येति न पौनरुक्त्यम्।  
+नन्व् अहम् आदिश् च मध्यं चेत्य्-अत्र सृष्ट्य्-आदि-कर्तुत्वं परमैश्वर्यमुक्तं; अत्र तूत्प्तिप्रलय-स्थितयो मद्-विभूतित्वेन ध्येया इत्युत्यते इति विशेष इत्य्-अनेन प्रकारेण विशेष आचार्यैः कुतो नोक्त इति चेत् अद्यादि-शब्दानाम् उभयत्रैकरुपत्वेन विशेषाश्रुतत्वात्।  
+उपक्रमे पर्वार्ध-भूत-शब्दानुरोधेन भूत-शब्दस्य जीवाविष्ट-भूत-बोधकत्वेन सृज्य-मात्र-बोधक-सर्ग-शब्दे च विशेषस्य श्रुतत्वात् श्रुतहान्यश्रुत-कल्पनाभयाद् इति गृहाण।  
+विद्यानाम् अध्यात्म-विद्याहम् अस्मि मोक्षार्थत्कदध्यात्म-विद्यायाः।  
+प्रवतदामित्य् अनेन वाद-जल्प-वितण्डानां ग्रहणम्।  
 वादादि-स्वरुपबोध-कामि गौतमसूत्राणि।  
-प्रमाण-तर्क-साधनोपालम्भः
-सिद्धान्ताविरुद्धः पञचावयवोपपन्नः पक्ष-प्रतिपक्ष-परिग्रहो वादः।
-यथोक्तोपन्नः छल-जाति-निग्रह-स्था-साधनोपालम्भो जल्पः।  
-सपक्ष-स्थापन–हीना
-वितण्डेति।  
-पक्ष-प्रतिपक्षौ विप्रतिपत्तिकोटी तयोः परिग्रहो वादः
-साधनोद्देश्यकोक्तिप्रत्युक्तिर् उपवचन–संदर्भः।  
-ननु तावन्-मात्रं
-कथान्तर-साधारणम् अत आह -- प्रमाणेत्यादिना।  
+प्रमाण-तर्क-साधनोपालम्भः सिद्धान्ताविरुद्धः पञचावयवोपपन्नः पक्ष-प्रतिपक्ष-परिग्रहो वादः। यथोक्तोपन्नः छल-जाति-निग्रह-स्था-साधनोपालम्भो जल्पः।  
+सपक्ष-स्थापन–हीना वितण्डेति।  
+पक्ष-प्रतिपक्षौ विप्रतिपत्तिकोटी तयोः परिग्रहो वादः साधनोद्देश्यकोक्तिप्रत्युक्तिर् उपवचन–संदर्भः।  
+ननु तावन्-मात्रं कथान्तर-साधारणम् अत आह -- प्रमाणेत्यादिना।  
 प्रत्यपादूह इत्य् अन्वयः।  
-उपालम्भः
-दूषणं प्रमाणतर्काभ्यां तद् रूपेण ज्ञाताभ्यां साधनोपालम्भौ यत्र स तथा।
-ज्ञानम् अत्रानाहार्यं विवक्षितं सिद्धान्तेनाविरुद्धः पञ्चावयवैर् उपपन्न
-इत्य् एदाद् विशेषण-द्वयं निग्रह-स्थान-विशेष-नियमार्थम्।  
-जल्पं लक्षयति -- यथेति।
-यथोक्तेषु यद् उपपन्नं तेनोपपन्न इत्य् अर्थः।  
-तथाच प्रमाण-तर्क-साधनोपालम्भः
-पक्ष-प्रतिपक्ष-परिग्रह इत्य् अस्य योग्यतया परामर्शः।  
-प्रमाण-तर्काभ्यां
-तद् रूपेण ज्ञाताब्यां न तु ज्ञाने ऽनाहार्यत्वं विवक्षितम्।
-आरोपित-प्रमाण-भावेनापि जल्पस्य निर्वाहात्।  
-छलदिभिः साधनस्य
-परकीयानुमानस्योपालम्भो यत्रेत्यर्थः।  
-छलेत्यादिना विजगीषुकथात्वं बोध्यते।
-विजिगीषुर् हि छलादिकं करोति।  
-तथा चोभय-पक्ष-स्थापनवती विजगीषुकथा जल्प
-इत्य् अर्थः।  
+उपालम्भः दूषणं प्रमाणतर्काभ्यां तद् रूपेण ज्ञाताभ्यां साधनोपालम्भौ यत्र स तथा। ज्ञानम् अत्रानाहार्यं विवक्षितं सिद्धान्तेनाविरुद्धः पञ्चावयवैर् उपपन्न इत्य् एदाद् विशेषण-द्वयं निग्रह-स्थान-विशेष-नियमार्थम्।  
+जल्पं लक्षयति -- यथेति। यथोक्तेषु यद् उपपन्नं तेनोपपन्न इत्य् अर्थः।  
+तथाच प्रमाण-तर्क-साधनोपालम्भः पक्ष-प्रतिपक्ष-परिग्रह इत्य् अस्य योग्यतया परामर्शः।  
+प्रमाण-तर्काभ्यां तद् रूपेण ज्ञाताब्यां न तु ज्ञाने ऽनाहार्यत्वं विवक्षितम्। आरोपित-प्रमाण-भावेनापि जल्पस्य निर्वाहात्।  
+छलदिभिः साधनस्य परकीयानुमानस्योपालम्भो यत्रेत्यर्थः।  
+छलेत्यादिना विजगीषुकथात्वं बोध्यते। विजिगीषुर् हि छलादिकं करोति।  
+तथा चोभय-पक्ष-स्थापनवती विजगीषुकथा जल्प इत्य् अर्थः।  
 वितण्डां लक्षयति -- सेति।  
-स जल्पः स्थापन-द्वयवत्त्वं विहाय
-जल्पैक-देशः।  
-प्रतिपक्षो द्वितीयः पक्षस्था च प्रतिपक्ष-स्थापन-हीना विजिगीषु-कथा
-वितण्डेति।  
+स जल्पः स्थापन-द्वयवत्त्वं विहाय जल्पैक-देशः।  
+प्रतिपक्षो द्वितीयः पक्षस्था च प्रतिपक्ष-स्थापन-हीना विजिगीषु-कथा वितण्डेति।  
 तथाचार्थ-निर्णय-हेतुत्वाद् वादस्य श्रेष्ठत्वाद् वादो ऽहमस्मि।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.32॥ सर्गाणाम् अचेतनसृष्टीनामादिर् अन्तश् च मध्यं चोत्पत्ति-स्थिति-लया अहम् एव।
-हे अर्जुन; भूतानां जीवाविष्टानां चेतनत्वेन प्रसिद्धानामेवादिर् अन्तश् च
-मध्यं चेत्य्-उक्तम् उपक्रमे।  
+॥10.32॥ सर्गाणाम् अचेतनसृष्टीनामादिर् अन्तश् च मध्यं चोत्पत्ति-स्थिति-लया अहम् एव। हे अर्जुन; भूतानां जीवाविष्टानां चेतनत्वेन प्रसिद्धानामेवादिर् अन्तश् च मध्यं चेत्य्-उक्तम् उपक्रमे।  
 इह त्व-चेतन-सर्गाणाम् इति न पौनरुक्त्यम्।  
-विद्यानां
-मध्ये ऽध्यात्म-विद्या मोक्ष-हेतुर् आत्म-तत्त्व-विद्याहम्।  
-प्रवदतां
-प्रवदत्-संबन्धिनां कथा-भेदानां वाद-जल्प-वितण्डात्मकानां मध्ये वादो ऽहम्।
-भूतानाम् अस्मि चेतनेत्यत्र यथा भूत-शब्देन  
-तत्-संबन्धिनः परिणामा लक्षितास् तथेह
-प्रवदच्छब्देन तत्-संबन्धिनः कथाभेदा लक्ष्यन्ते।  
-अतो निर्धारणोपपत्तिः।
-यथाश्रुतेतूभयत्रापि संबन्धे षष्ठी।  
-तत्र तत्त्व-बुभुत्स्वोर्वीतरागयोः
-सब्रह्मचारिणोर् गुरु-शिष्ययोर् वा प्रमाणेन तर्केण च साधन-दूषणात्मा
-सपक्ष-प्रतिपक्ष-परिग्रहस् तत्त्व-निर्णय-पर्यन्तो वादः।
-तद् उक्तं-प्रमाण-तर्क-साधनोपालम्भः सिद्धान्ताविरुद्धः पञ्चावयवोपपन्नः
-पक्ष-प्रतिपक्ष-परिग्रहो वादः इति।  
-वाद-फलस्य तत्त्व-निर्णयस्य
-दुर्दुरूढ-वादि-निराकरणेन संरक्षणार्थं विजिगीषु-कथे जल्पवितण्डे
-जय-पराजय-मात्र-पर्यन्ते।  
-तद् उक्तं-तत्त्वाध्यवसाय-संरक्षणार्थं जल्पवितण्डे
-बीज-प्ररोह-संरक्षणार्थं कण्टक-शाखा-प्रावरणवत् इति छल-जाति-निग्रह-स्थानैः
-पर-पक्षो दूष्यत इति जल्पे वितण्डायां च समानम्।  
-तत्र वितण्डायाम् एकेन
-स्व-पक्षः स्थाप्यत एव।  
+विद्यानां मध्ये ऽध्यात्म-विद्या मोक्ष-हेतुर् आत्म-तत्त्व-विद्याहम्।  
+प्रवदतां प्रवदत्-संबन्धिनां कथा-भेदानां वाद-जल्प-वितण्डात्मकानां मध्ये वादो ऽहम्। भूतानाम् अस्मि चेतनेत्यत्र यथा भूत-शब्देन  
+तत्-संबन्धिनः परिणामा लक्षितास् तथेह प्रवदच्छब्देन तत्-संबन्धिनः कथाभेदा लक्ष्यन्ते।  
+अतो निर्धारणोपपत्तिः। यथाश्रुतेतूभयत्रापि संबन्धे षष्ठी।  
+तत्र तत्त्व-बुभुत्स्वोर्वीतरागयोः सब्रह्मचारिणोर् गुरु-शिष्ययोर् वा प्रमाणेन तर्केण च साधन-दूषणात्मा सपक्ष-प्रतिपक्ष-परिग्रहस् तत्त्व-निर्णय-पर्यन्तो वादः। तद् उक्तं-प्रमाण-तर्क-साधनोपालम्भः सिद्धान्ताविरुद्धः पञ्चावयवोपपन्नः पक्ष-प्रतिपक्ष-परिग्रहो वादः इति।  
+वाद-फलस्य तत्त्व-निर्णयस्य दुर्दुरूढ-वादि-निराकरणेन संरक्षणार्थं विजिगीषु-कथे जल्पवितण्डे जय-पराजय-मात्र-पर्यन्ते।  
+तद् उक्तं-तत्त्वाध्यवसाय-संरक्षणार्थं जल्पवितण्डे बीज-प्ररोह-संरक्षणार्थं कण्टक-शाखा-प्रावरणवत् इति छल-जाति-निग्रह-स्थानैः पर-पक्षो दूष्यत इति जल्पे वितण्डायां च समानम्।  
+तत्र वितण्डायाम् एकेन स्व-पक्षः स्थाप्यत एव।  
 अन्येन च स दूष्यत एव।  
-जल्पेतूभाभ्याम् अपि स्व-पक्षः
-स्थाप्यत उभाभ्याम् अपि पर-पक्षो दूष्यत इति विशेषः।
-तद् उक्तं-यथोक्तोपपन्न-छल-जाति-निग्रह-स्थान-साधनोपालम्भो जल्पः;स
-प्रतिपक्ष-स्थापनाहीनो वितण्डा इति; अतो वितण्डाद्वय-शरीरत्वाज्जल्पोनाम नैका
-कथा किंतु शक्त्य्-अतिशय-ज्ञानार्थं समय-बन्ध-मात्रेण प्रवर्तत इति खण्डन-काराः।
-तत्त्वाध्यवसाय-पर्यवसायित्वेन तु वादस्य श्रेष्ठत्वम् उक्तम् एव।
+जल्पेतूभाभ्याम् अपि स्व-पक्षः स्थाप्यत उभाभ्याम् अपि पर-पक्षो दूष्यत इति विशेषः। तद् उक्तं-यथोक्तोपपन्न-छल-जाति-निग्रह-स्थान-साधनोपालम्भो जल्पः;स प्रतिपक्ष-स्थापनाहीनो वितण्डा इति; अतो वितण्डाद्वय-शरीरत्वाज्जल्पोनाम नैका कथा किंतु शक्त्य्-अतिशय-ज्ञानार्थं समय-बन्ध-मात्रेण प्रवर्तत इति खण्डन-काराः। तत्त्वाध्यवसाय-पर्यवसायित्वेन तु वादस्य श्रेष्ठत्वम् उक्तम् एव।
 </details>
 
 <details><summary>रामरायः - ३२</summary>
@@ -561,6 +574,10 @@ this verse.\]-Tr.\]
 <details><summary>Mahadeva Sastri</summary>
 
 Of creations I am the beginning and the middle and also the end; of all knowledges I am the knowledge of the Self, and Vâda of disputants.
+
+I am the source, the stay and the end of all evolution.—At the commencement (x. 20) it was said that He is the beginning, the middle, and the end of all sentient existence; but here the whole creation in general is referred to. The knowledge of the Self is the chief among all knowledges, because it leads to moksha. By 'disputants' we should here understand the several kinds of disputation,—váda, jalpa, vitandá,[^ms_10_32_1] &c. Vâda is the chief of them, as it is a means of determining truth.
+
+[^ms_10_32_1]: Vâda is that way of arguing, of which the object is to arrive at truth regarding a certain question. 'Jalpa' is an argument in which a disputant tries to assert his own opinion and to refute that of his adversary by overbearing reply or wrangling rejoinder. 'Vitandà' consists in idly carping at the arguments or assertions of another without attempting to establish the opposite side of the question
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -609,6 +626,20 @@ Of creations I am the beginning and the middle and also the end; of all knowledg
 अतो मद्-भूतित्वं तस्योपपद्यत इत्य् अर्थः ।  
 अकारद्वं-द्वकाल-धातारो मद्-भूतित्वेन ज्ञेया इति स्फुटयति-
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+३२ ॥ द्वन्द्वः सर्व एव सर्वपदार्थप्रधानस्तदतिरिक्तो न कश्चित् । तत्राव्ययीभावोऽश्वपरि दण्डादण्डि तिष्ठद्गुप्रभृति विहाय प्रायेण पूर्वपदार्थप्रधानस्तत्पुरुषः पूर्वकायार्धपिप्पल्यादिकं विहाय प्रायेणोत्तरपदार्थप्रधानो बहुव्रीहिः सर्व एवाम्यपदार्थप्रधान इति सर्वपदार्थप्राधान्यादन्येभ्यः समासेभ्यो द्वन्द्वस्य श्रैष्ठ्यमित्याह-उभयपदार्थेत्यादिना ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या—(किञ्च) हे अर्जुन, सर्गाणां सृष्टीनाम् आदिश्च अन्तश्च मध्यञ्चैव उत्पत्तिस्थितिप्रलयस्थानम् अहम् अहमेवास्मि । उपक्रमे भूतानां जीवाधिष्ठितानामेव आदिरन्तश्च मध्यञ्चाहमित्युक्तम् । इह तु सर्वस्यैव सर्गमात्रस्येति विशेषः । इदम् उत्तमाधिकारिणां ध्यानविवक्षयेति भाति उपक्रमोक्तवत् । अत्र शेषे षष्ठी । ऽभूतानां चेतना इत्यत्र यथा । विद्यानां मध्ये अध्यात्मविद्या मोक्षार्थत्वात् प्रधानम् अस्मि । (तथा) प्रवदतां प्रवक्तृणां मध्ये वदनभेदानां कथाभेदानां तिसृणां वादजल्पवितण्डानां मध्ये इत्यर्थः । वादोऽस्मि । अत्र भाष्ये --"वादोऽर्थनिर्णयहेतुत्वात् प्रवदतां प्रधानम् । अतः सोऽहमस्मि । प्रवक्तृद्वारेण वदनभेदानामेव वादजल्पवितण्डानामपिह ग्रहणं प्रवदतामिति" इत्युक्तम् । तत्र तत्त्वबुभुत्स्वोः कथा वादः । स्वपक्षस्थापनपरपक्षखण्डनवतो विजिगीष्वोः कथा जल्पः । विजिगीष्वोः कथैव एककर्तृकस्वपक्षस्थापनमात्रफलाऽपरकर्तृकप्रतिपक्षखण्डनमात्रफला वितण्डेति संक्षेपेण तासां भेदः । विस्तरस्तु न्यायदर्शने द्रष्टव्यः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सृज्यन्त इति सर्गाः प्राणिनः, तेषामादिमध्यान्ताः सृष्टिस्थितिसंहाराः स्रष्टृपालयितृसंहर्तारो वा; ते मद्विभूतय इत्यर्थः । विद्यानां मध्ये मोक्षहेतुरध्यात्मविद्याहम् । प्रवदच्छब्देन वादिवाचकेन वादजल्पवितण्डाख्यास्तत्संबन्धिकथा लक्ष्यन्ते । तत्र वादो नाम तत्त्वबुभुत्सया गुरुशिष्ययोः सब्रह्मचारिणोर्वा वीतरागयोः प्रमाणतर्काभ्यां स्वपक्षस्थापनपरपक्षदूषणात्मकः पक्षप्रतिपक्षपरिग्रहः । वादफलस्य तत्त्वनिर्णयस्य दुर्दुरूत्वादिनिराकरणेन संरक्षणार्थे विजिगीषुकथे जल्पवितण्डे जयमात्रफले । तदुक्तम्— ऽतत्त्वाध्यवसायसंरक्षणार्थे जल्पवितण्डेऽ इति । अत्र च्छलजातिनिग्रहस्थानैः परपक्षदूषणस्य जल्पवितण्डयोरविशेषेऽपि जल्पे वादिनोरुभयोरपि स्वपक्षस्थापनम् । वितण्डायां त्वेकेन स्वपक्षः स्थाप्योऽन्येन स दूष्य एव, न तु तस्य स्थाप्यः पक्षोऽस्तीति भेदः । एतासु च कथासु वादस्य तत्त्वनिर्णय फलकत्वेन श्रेष्ठत्वात्स मद्विभूतिरित्यर्थः । एवं च प्रवदतामित्यस्य कथापरत्वे निर्धारणे षष्ठी, प्रवक्तृमात्रपरत्वे तु संबन्धे षष्ठी । ऽभू-तानामस्मि चेतनाऽ इत्यत्रापि भूतशब्दस्य तत्संवन्धिमनोवृत्तिपरत्वे एवमेवेति ध्येयम् ।
 </details>
 </details>
 
@@ -630,6 +661,20 @@ Of creations I am the beginning and the middle and also the end; of all knowledg
 <details><summary>Subba Rau</summary>
 
 Of creations (creatures) I only am the beginning, the end and the middle, O Arjuna; of all the branches of knowledge I am the Adhyatma-Vidya; I am the debate of those that debate;
+
+V. Adhyatma Vidya: knowledge of the Lord as the Ruler and Master of the souls. I am the debate, &c. : of all the debates concerning various topics, the debate intended for the investigation of truth is one where I display My essence; so it is I. (32.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+सर्गाणामिति ॥ सृज्यन्त इति सर्गा भूतानि, तेषाम् आदिर् मध्यम् अन्तश्च तद्धेतुभूतोऽपि अहमेव । ‘अहमादिश्च मध्यं च भूतानामन्त एव च’ इत्युपक्रमे भूतोत्पत्तिस्थितिलयकर्तृत्वमात्रमुक्तम् । अत्र तु सृष्टिस्थितिलयलक्षणक्रियासु भगवतस्तिरोहित-विभूतिरूपाणि सन्ति उपासितव्यानीत्युच्यत इति भेद इति आहुः । केचित्तु पूर्वत्र सर्वप्राण्यु-दयादिनिमित्तत्वमुक्तम् । अत्र तु आकाशादिभूतोत्पत्त्यादिहेतुरस्मीत्युच्यत इति विशेष इत्याहुः । पूर्वोक्तं जगदुत्पत्त्यादिहेतुत्वम् अवश्यज्ञातव्यमिति विभावनयाऽत्र स एवार्थः स्मर्यत इति अपरे । अधिकश्चासावात्मा च अध्यात्मा, तद्विद्या अध्यात्मविद्या परब्रह्मविषयकज्ञानम्, तत्साधनविद्या वा । प्रवदतां वक्तृद्वारेण प्रवदनभेदानामेवेह वादजल्पवितण्डानां ग्रहणम् । प्रवदतां जल्पवितण्डादि कुर्वतामित्यपि आहुः । तन्मध्ये वा अहं तस्य तत्त्वनिर्णयहेतुत्वात्
+
+॥ ३२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सर्गाणाम् अचेतनसृष्टीनाम् आदिरन्तश्च मध्यं च उत्पत्तिस्थितिलयस्थानम् अहम् इत्यर्थः। भूतानां जीवाविष्टानां चेतनत्वेन प्रसिद्धानामेव ‘आदिरन्तश्च मध्यं च’ इत्युक्तमुपक्रमे। इह त्वचेतनवर्गाणामिति न पौनरुक्त्यम्। विद्यानां मध्ये अध्यात्मविद्या मोक्षहेतुरात्मतत्त्वविद्याऽहम्। प्रवदत्सम्बन्धिनां कथाभेदानां वादजल्पवितण्डात्मकानां मध्ये वादोऽहम्। यद्वा, प्रवदतां सम्बन्धी वादोऽहम् इत्यर्थः। सम्बन्धे षष्ठी नतु निर्धारणेऽतो यथाश्रुतमेव साधु। तत्र तत्त्वबुभुत्सोर्वीतरागयो सतीर्थयोर्गुरुशिष्ययोर्वा प्रमाणेन तर्केण च साधनदूषणात्मा पक्षप्रतिपक्षपरिग्रहस्तत्त्वनिर्णयपर्यन्तो वादः¹ वादफलस्य तत्त्वनिर्णयस्य दुर्द्रुरुढवादिनिराकरणेन संरक्षणार्थं विजिगीषुकथे जल्पवितण्डे जयपराजयपर्यन्ते। तदुक्तम् - ‘तत्त्वाध्यवसायसंरक्षणार्थं जल्पवितण्डे बीजप्ररोहसंरक्षणार्थं कण्टकशाखाप्रावरणत्’ इति। छलजातिनिग्रहस्थानैः परपक्षो दूष्यत इति जल्पवितण्डयोः समानम्। तत्र वितण्डायामेकेन स्वपक्षः स्थाप्यः, अनदोमैन्येएन दूष्यः। जल्पे तूभाभ्यां स्वपक्ष स्थाप्यः, उभाभ्यां च परपक्षो दूष्य इति विशेषः। तदुक्तम् - ‘छलजातिनिग्रहस्थानसाधनोपालम्भो¹ जल्पः’² ‘स प्रतिपक्षस्थापनाहीनो वितण्डा’³ इति।
 </details>
 </details>
 
@@ -662,24 +707,12 @@ Of creations (creatures) I only am the beginning, the end and the middle, O Arju
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.32॥ सर्गाणां पुष्टिप्रवाहमर्यादारूपाणां चाहमादिः कारणं;
-उत्तमाङ्गकायरूपः पुष्टेः प्रवाहस्यान्तरमनोरूपः मर्यादायाः मध्यं हृदयं
-वेदरूपः कारणम्। स्पष्टमन्यत्।
+॥10.32॥ सर्गाणां पुष्टिप्रवाहमर्यादारूपाणां चाहमादिः कारणं; उत्तमाङ्गकायरूपः पुष्टेः प्रवाहस्यान्तरमनोरूपः मर्यादायाः मध्यं हृदयं वेदरूपः कारणम्। स्पष्टमन्यत्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.32॥ सर्गाणामिति। सृज्यन्त इति सर्गा भूतादयश्च। स त्रिविधः
-कार्यसर्गः कारणसर्गः लीलात्मकश्च। तत्र कार्यसर्गो लौकिको
-बहिस्सृष्टिरूपः; स च जीवनाशरूपत्वात् प्रलयात्मकः। कारणसर्गस्तु
-मोक्षात्मकत्वादलौकिकः। तृतीयो भगवल्लीलात्मकः।
-तत्राऽप्यवान्तरभेदास्तत्त्वकालजीवादिरूपाः सन्ति तेषां सर्गाणां मध्ये
-आदिः कारणरूपोऽहम्। च पुनः। अन्तः रजोगुणात्मकब्रह्मकृतोऽन्तात्मकोऽप्यहम्।
-मध्यं लीलात्मसर्गोऽहमेव; च मत्स्वरूपमेवेत्यर्थः। हे अर्जुन
-मुक्त्यधिकारजातीय असताममुक्त्यर्थमेव सर्गत्रयं मद्रूपत्वेन
-चिन्तयेत्यर्थः। अध्यात्मेति। विद्यानां सर्वासां मध्ये
-अध्यात्मविद्याऽहमस्मि। प्रवदतां वादिनां वादः; वितण्डाजल्पपक्षत्रयमध्ये
-वादस्तत्त्वस्वरूपनिर्णयात्मकोऽहमस्मि।
+॥10.32॥ सर्गाणामिति। सृज्यन्त इति सर्गा भूतादयश्च। स त्रिविधः कार्यसर्गः कारणसर्गः लीलात्मकश्च। तत्र कार्यसर्गो लौकिको बहिस्सृष्टिरूपः; स च जीवनाशरूपत्वात् प्रलयात्मकः। कारणसर्गस्तु मोक्षात्मकत्वादलौकिकः। तृतीयो भगवल्लीलात्मकः। तत्राऽप्यवान्तरभेदास्तत्त्वकालजीवादिरूपाः सन्ति तेषां सर्गाणां मध्ये आदिः कारणरूपोऽहम्। च पुनः। अन्तः रजोगुणात्मकब्रह्मकृतोऽन्तात्मकोऽप्यहम्। मध्यं लीलात्मसर्गोऽहमेव; च मत्स्वरूपमेवेत्यर्थः। हे अर्जुन मुक्त्यधिकारजातीय असताममुक्त्यर्थमेव सर्गत्रयं मद्रूपत्वेन चिन्तयेत्यर्थः। अध्यात्मेति। विद्यानां सर्वासां मध्ये अध्यात्मविद्याऽहमस्मि। प्रवदतां वादिनां वादः; वितण्डाजल्पपक्षत्रयमध्ये वादस्तत्त्वस्वरूपनिर्णयात्मकोऽहमस्मि।
 </details>
 </details>
 
@@ -689,17 +722,48 @@ Of creations (creatures) I only am the beginning, the end and the middle, O Arju
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.32॥**सर्गाणामिति।** सृज्यन्त इति सर्गा आकाशादयस्तेषामादिरन्तश्च
-मध्यं चैवाहम्। अहमादिश्च मध्यं चेत्यत्र सृष्ट्यादिकर्तृत्वं
-पारमैश्वर्यमुक्तम्। अत्र तूत्पत्तिस्थितिलया मद्विभूतित्वेन ध्येया
-इत्युच्यत इति विशेषः। अध्यात्मविद्या आत्मविद्या प्रवदतां वादिनां
-संबन्धिन्यो वादजल्पवितण्डाख्यास्तिस्रः कथाः प्रसिद्धास्तासां मध्ये
-वादोऽहम्। यत्र द्वाभ्यामपि प्रमाणतस्तर्कतश्च स्वपक्षः स्थाप्यते;
-परपक्षश्छलजातिनिग्रहस्थानैर्दूष्यते स जल्पो नाम। यत्र त्वेकः स्वपक्षं
-स्थापयत्यन्यस्तु छलजातिनिग्रहस्थानैस्तत्पक्षं दूषयति नतु स्वपक्षं साधयति
-सा वितण्डा नाम कथा। तत्र जल्पवितण्डे विजिगीषमाणयोर्वादिनोः
-शक्तिपरीक्षामात्रफले; वादस्तु वीतरागयोः शिष्याचार्ययोरन्ययोर्वा
-तत्त्वनिर्णयफलश्च। अतोऽसौ श्रेष्ठत्वान्मद्विभूतिरित्यर्थः।
+॥10.32॥**सर्गाणामिति।** सृज्यन्त इति सर्गा आकाशादयस्तेषामादिरन्तश्च मध्यं चैवाहम्। अहमादिश्च मध्यं चेत्यत्र सृष्ट्यादिकर्तृत्वं पारमैश्वर्यमुक्तम्। अत्र तूत्पत्तिस्थितिलया मद्विभूतित्वेन ध्येया इत्युच्यत इति विशेषः। अध्यात्मविद्या आत्मविद्या प्रवदतां वादिनां संबन्धिन्यो वादजल्पवितण्डाख्यास्तिस्रः कथाः प्रसिद्धास्तासां मध्ये वादोऽहम्। यत्र द्वाभ्यामपि प्रमाणतस्तर्कतश्च स्वपक्षः स्थाप्यते; परपक्षश्छलजातिनिग्रहस्थानैर्दूष्यते स जल्पो नाम। यत्र त्वेकः स्वपक्षं स्थापयत्यन्यस्तु छलजातिनिग्रहस्थानैस्तत्पक्षं दूषयति नतु स्वपक्षं साधयति सा वितण्डा नाम कथा। तत्र जल्पवितण्डे विजिगीषमाणयोर्वादिनोः शक्तिपरीक्षामात्रफले; वादस्तु वीतरागयोः शिष्याचार्ययोरन्ययोर्वा तत्त्वनिर्णयफलश्च। अतोऽसौ श्रेष्ठत्वान्मद्विभूतिरित्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+सृज्यन्त इति सर्गा आकाशादयस् तेषाम् आदिः सृष्टिर् अन्तः संहारः । मध्यं पालनं चेति सृष्टि-स्थिति-प्रलया मद्-विभूतित्वेन ध्येया इत्य् अर्थः । अहम् आदिश् च मध्यं चेत्य् अत्र सृष्ट्य्-आदि-कर्ता परमेश्वर एवोक्तः । विद्यानां ज्ञानानां मध्ये अहम् आत्म-विद्या आत्म-ज्ञानम् । प्रवदतां स्व-पक्षं स्थापन-पर-पक्ष-दूषणादि-रूप-जल्प-वितण्डादि-कुर्वतां वादस् तत्त्व-निर्णयः प्रवृत्ति-सिद्धान्ते यः सो ऽहम् ॥३२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+सर्गाणां महद्-आदीनां जड-सृष्टीनाम् आदिर् अन्तो मध्यं चाहम् इति तेषां सर्ग-संहार-पालनानि मद्-विभूतितया भाव्यानीत्य् अर्थः । अहम् आदिश् च इत्य् आदौ मत्-स्वांश-चेतनानां भूतानां सर्गादि-हेतुर् मद्-विभूतिर् इत्य् उक्तमतो न पुनः पुनर्-उक्तिः ।
+
+अङ्गानि वेदाश् चत्वारो मीमांसा न्याय-विस्तरः ।  
+धर्म-शास्त्रं पुराणं च विद्या ह्य् एताश् चतुर्दश ॥
+
+इत्य् उक्तानां विद्यानां मध्ये ऽध्यात्म-विद्या सपरिकर-परमात्म-निर्णेत्री चतुर्लक्षणी वेदान्त-विद्याहम् एवेत्य् अर्थः । प्रवदतां सम्बन्धी यो वादः सो ऽहम् । तेषां खलु वाद-जल्प-वितण्डास् तिस्रः कथाः प्रसिद्धाः । तत्रोभय-साधनवती विजिगीषु-कथा जल्पः । यत्रोभाभ्यां प्रमाणेन तर्केन्ण स्व-पक्षः स्थाप्यते छल-जाति-निग्रह-स्थानैः पर-पक्षो दूष्यते स्व-पक्ष-स्थापन-हना पर-पक्ष-दूषणावसाना कथा वितण्डा । एते प्रवदतोर् विजिगीष्वोः शक्ति-मात्र-परीक्षके निष्फले तत्त्व-बुभुत्सु-कथा वादः । स च तत्त्व-निर्णय-फलकत्वेनोत्कृष्टत्वान् मद्-विभूतिर् इति ॥३२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+स० टी०-सर्गाणामिति । सर्गाणां सृज्यानामाकाशाद्यचेतनानामादिरन्तश्च मध्यं च उत्पत्तिस्थितिलया अहमेव । हे अर्जुन विद्यानां श्रेयःसाधनभूतानां मध्ये अध्यात्मविद्या आत्मानौ तत्त्वंपदार्थावधिकृत्य या विद्या तत्स्वरूपगुणसंबन्धवेदनात्मिकाऽध्यात्मविद्या परमनिश्चेयोरूपमोक्षसाधनभूतत्वादतिश्रेष्ठाऽहं, प्रवदतां प्रकर्षेण वदतां वादिनां संवन्धिन्यो या वादजल्पवितण्डात्मिकास्तिस्रः कथास्तासां मध्ये वादोऽहं, तत्र वीतरागद्वेषयोस्तत्त्वबुभुत्स्वोः सतीर्थयोर्गुरुशिष्ययोर्वा तत्त्वनिर्णयार्थं युक्तिप्रमाणाभ्यां स्थापनदूषणाभ्यां च स्वपक्षप्रतिपक्षपरिग्रहरूपा कथा वादः । तत्त्वसंरक्षणार्थं जल्पवितण्डे बीहरोहसंरक्षणार्थं कण्टकशाखाप्रावरणवत् । यत्र द्वयोर्जिगीष्वोस्तर्कप्रमाणाभ्यां स्वपक्षस्थापनपूर्विका छलजातिनिग्रहैः परपक्षनिरासफला कथा जल्पः । यत्र तु छलजातिनिग्रहस्थानैः परपक्षो दूष्यते एव नतु स्वपक्षः स्थाप्यते सा कथा वितण्डा । तत्राभियायान्तरेण प्रयुक्तस्य शब्दस्यार्थान्तरं प्रकल्य दूषणं छलम् । असदुत्तरं जातिः । सा च साधर्म्यवैधर्म्यादिभेदाद्बहुधा । अपजयहेतुर्निग्रहस्थानम् । तदपि प्रतिज्ञाहानिप्रतिज्ञान्तरादिभेदादनेकविधम् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे अर्जुन सर्गाणां सृष्टीनां आदिरन्तो मध्यं च अहमेव । सृष्टिस्थितिप्रवदतां परस्परं विवादं कुर्वतां वादोऽहमेव ॥ ३२ ॥
+</details>
 
 </details>
 
@@ -710,8 +774,7 @@ Of creations (creatures) I only am the beginning, the end and the middle, O Arju
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.32 Of creatures, I am the beginning and the end, and also the middle,
-O Arjuna. Of sciences I am the science of self (of the individual and Universal Self). Of those who argue, I am the fair reasoning.
+10.32 Of creatures, I am the beginning and the end, and also the middle, O Arjuna. Of sciences I am the science of self (of the individual and Universal Self). Of those who argue, I am the fair reasoning.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -736,22 +799,45 @@ O Arjuna. Of sciences I am the science of self (of the individual and Universal 
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.32 सर्गाणाम् among creations; आदिः the beginning; अन्तः the end; च
-and; मध्यम् the middle; च and; एव also; अहम् I; अर्जुन O Arjuna;
-अध्यात्मविद्या the science of the Self; विद्यानाम् among sciences; वादः
-logic; प्रवदताम् among controversialists; अहम् I.Commentary I am the metaphysics among all sciences. I am knowledge of the Self among all branches of knowledge. I am the argument of dators. I am the logic of disputants. I am the speech of orators.In verse 20 above the Lord says;
-I am the beginning; the middle and the end of the whole movable and immovable creation. Here the whole creation in general is referred to.As the knowledge of the Self leads to the attainment of the final beatitude of life or salvation; it is the chief among all branches of knowledge.Pravadatam By the word controversialists; we should here understand the various kinds of people using various kinds of argumentation in logic such as Vada; Jalpa and Vitanda. Yada is a way of arguing by which one gets at the truth of a certain estion. The aspirants who are free from RagaDvesha and jealousy raise amongst themselves estions and answers and enter into discussions on philosophical problems in order to ascertain and understand the nature of the Truth. They do not argue in order to gain victory over one another. This is Vada. Jalpa is wrangling in which one asserts his own opinion and refutes that of his opponent. Vitanda is idle carping at the arguments of ones opponents. No attempt is made to establish the other side of the estion. In Jalpa and Vitanda one tries to defeat another.
-There is desire for victory.
+10.32 सर्गाणाम् among creations; आदिः the beginning; अन्तः the end; च and; मध्यम् the middle; च and; एव also; अहम् I; अर्जुन O Arjuna; अध्यात्मविद्या the science of the Self; विद्यानाम् among sciences; वादः logic; प्रवदताम् among controversialists; अहम् I.Commentary I am the metaphysics among all sciences. I am knowledge of the Self among all branches of knowledge. I am the argument of dators. I am the logic of disputants. I am the speech of orators.In verse 20 above the Lord says; I am the beginning; the middle and the end of the whole movable and immovable creation. Here the whole creation in general is referred to.As the knowledge of the Self leads to the attainment of the final beatitude of life or salvation; it is the chief among all branches of knowledge.Pravadatam By the word controversialists; we should here understand the various kinds of people using various kinds of argumentation in logic such as Vada; Jalpa and Vitanda. Yada is a way of arguing by which one gets at the truth of a certain estion. The aspirants who are free from RagaDvesha and jealousy raise amongst themselves estions and answers and enter into discussions on philosophical problems in order to ascertain and understand the nature of the Truth. They do not argue in order to gain victory over one another. This is Vada. Jalpa is wrangling in which one asserts his own opinion and refutes that of his opponent. Vitanda is idle carping at the arguments of ones opponents. No attempt is made to establish the other side of the estion. In Jalpa and Vitanda one tries to defeat another. There is desire for victory.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of creations I am the beginning, the end, as also the middle, O Arjuna; of sciences I am metaphysics, and I am the constructive reasoning of the controversialists.
+
+Of creations etc. Those that are created are creations, viz., the ether etc.; of these I am the beginning, the end and the middle. In, "I am the beginning, the middle", etc. (verse 20) the Lord's agency in creation, etc. was stated. Here, however, it is being stated that creation, preservation and destruction are to be meditated upon as the Lord's glories. This is the difference between the two verses. Metaphysics, the science of the Self. Three kinds of discussions are well known with respect to controversialists, viz., Vāda, Jalpa and Vitaṇḍā. Of these I am Vāda or constructive reasoning. Jalpa is that mode of debate by which both parties establish their own viewpoint through direct and indirect proofs, and refute the view of the opponent through circumvention (Chhala) and false generalization (Jāti) and by pointing out unfitness (of the opponent) to be argued with (Nigraha-sthāna). But where one party establishes his viewpoint, and the other refutes it through circumvention, false generalization and showing the unfitness of the opponent to be argued with without establishing his own view, that is termed Vitaṇḍā. Of these, Jalpa and Vitaṇḍā result only in a trial of strength between the opponents, who are both desirous of victory. But the result of Vāda is the ascertainment of truth between the teacher and the disciple or between others, both unbiassed. This being the best, it is My glory[^sr1]. This is the meaning.
+
+[^sr1]: Since the best in everything is the Lord's glory.
 </details>
 
 <details><summary>Telang</summary>
 
 Of created things I am the beginning and the end and the middle also, O Arguna! Among sciences, I am the science of the Adhyâtma, and I am the argument of controversialists.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Of created things I am the beginning and the end and also the middle, O Arjuna. I am the knowledge of Supreme Spirit among all kinds of knowledge, and the disputation among disputants.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of manifestations I, am the beginning, the middle and also the end; of all knowledges I am the knowledge of the Self, and Vâda of disputants.
+
+> *Note:* Vâda. Discussion is classified under three heads: 1. Vâda; 2. Vitandâ; 3. Jalpa.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of creations the beginning and the ending, and also the middle am I, O Arjuna. Of sciences the science concerning the SELF; the speech of orators I. (32)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of creations the beginning and the ending and also the middle am I, O Arjuna. Of sciences the science concerning the SELF; the speech of orators I. (32)
+
+**सर्गाणां** of creations; **आदिः** the beginning; **अन्तः** the end; **च** and; **मध्यं** the middle; **च** and; **एव** even; **अहं** I; **अर्जुन** O Arjuna; **अध्यात्मविद्या = अध्यात्मनः विद्या** of concerning the self, the science; **विद्यानां** of sciences; **वादः** the speech; **प्रवदतां** of orators; **अहं** I.
 </details>
 </details>
 
@@ -762,64 +848,34 @@ Of created things I am the beginning and the end and the middle also, O Arguna! 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.32।। हे अर्जुन ! सम्पूर्ण सर्गोंके आदि, मध्य तथा अन्तमें मैं ही
-हूँ। विद्याओंमें अध्यात्मविद्या और परस्पर शास्त्रार्थ
-करनेवालोंका(तत्त्व-निर्णयके लिये किया जानेवाला) वाद मैं हूँ।
+॥10.32॥ हे अर्जुन ! सम्पूर्ण सर्गोंके आदि, मध्य तथा अन्तमें मैं ही हूँ। विद्याओंमें अध्यात्मविद्या और परस्पर शास्त्रार्थ करनेवालोंका(तत्त्व-निर्णयके लिये किया जानेवाला) वाद मैं हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.32।।***व्याख्या--*'सर्गाणामादिरन्तश्च मध्यं चैवाहम्'--**जितने सर्ग
-और महासर्ग होते हैं अर्थात् जितने प्राणियोंकी उत्पत्ति होती है, उनके
-आदिमें भी मैं रहता हूँ, उनके मध्यमें भी मैं रहता हूँ और उनके अन्तमें
-(उनके लीन होनेपर) भी मैं रहता हूँ। तात्पर्य है कि सब कुछ वासुदेव ही है।
-अतः मात्र संसारको, प्राणियोंको देखते ही भगवान्की याद आनी चाहिये।  
+॥10.32॥***व्याख्या--*'सर्गाणामादिरन्तश्च मध्यं चैवाहम्'--**जितने सर्ग और महासर्ग होते हैं अर्थात् जितने प्राणियोंकी उत्पत्ति होती है, उनके आदिमें भी मैं रहता हूँ, उनके मध्यमें भी मैं रहता हूँ और उनके अन्तमें (उनके लीन होनेपर) भी मैं रहता हूँ। तात्पर्य है कि सब कुछ वासुदेव ही है। अतः मात्र संसारको, प्राणियोंको देखते ही भगवान्की याद आनी चाहिये।  
   
-**'अध्यात्मविद्या विद्यानाम्'--**जिस विद्यासे मनुष्यका कल्याण हो जाता
-है, वह अध्यात्मविद्या कहलाती है **(टिप्पणी प₀ 562)**। दूसरी सांसारिक
-कितनी ही विद्याएँ पढ़ लेनेपर भी पढ़ना बाकी ही रहता है परन्तु इस
-अध्यात्मविद्याके प्राप्त होनेपर पढ़ना अर्थात् जानना बाकी नहीं रहता।
-इसलिये भगवान्ने इसको अपनी विभूति बताया है।
+**'अध्यात्मविद्या विद्यानाम्'--**जिस विद्यासे मनुष्यका कल्याण हो जाता है, वह अध्यात्मविद्या कहलाती है **(टिप्पणी प॰ 562)**। दूसरी सांसारिक कितनी ही विद्याएँ पढ़ लेनेपर भी पढ़ना बाकी ही रहता है परन्तु इस अध्यात्मविद्याके प्राप्त होनेपर पढ़ना अर्थात् जानना बाकी नहीं रहता। इसलिये भगवान्ने इसको अपनी विभूति बताया है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.32।। मैं सृष्टियों का आदि; अन्त और मध्य भी हूँ अपनी विभूतियों का
-वर्णन प्रारम्भ करने के पूर्व भगवान् श्रीकृष्ण का सामान्य कथन ही यहाँ
-प्रतिध्वनित होता है। वहाँ उन्होंने यह बताया है कि वे किस प्रकार प्रत्येक
-वस्तु और प्राणी की आत्मा हैं जबकि यहाँ वे सम्पूर्ण सृष्टि के अधिष्ठान के
-रूप में स्वयं का परिचय करा रहे हैं। कोई भी पदार्थ अपने मूल उपादानस्वरूप
-ऋ़ा त्याग करके नहीं रह सकता। स्वर्ण के बिना आभूषण; समुद्र के बिना तरंग
-और मिट्टी के बिना घट का अस्तित्व सिद्ध नहीं हो सकता। समस्त नाम और रूपों
-में उनके उपादान कारण का होना अपरिहार्य है। उपर्युक्त कथन के द्वारा
-भगवान् अपने सर्वभूतात्म भाव की दृष्टि से कहते हैं कि वे सृष्टियों के
-आदि; मध्य और अवसान हैं। विश्व की उत्पत्ति; स्थिति और लय ये सब उनमें ही
-होते हैं। जिस ज्ञानस्वरूप (चित्स्वरूप) के बिना अन्य वस्तुओं के ज्ञान
-कदापि संभव नहीं हो सकते; उस चैतन्यस्वरूप का ज्ञान सब ज्ञानों का राजा
-होना उपयुक्त ही है। सूर्यप्रकाश में ही समस्त वस्तुयें प्रकाशित होती हैं।
-वस्तुओं पर सूर्यप्रकाश के परावर्तित होने से ही वे दर्शन के योग्य बन जाती
-हैं। स्वाभाविक ही; भौतिक वस्तुओं के दर्शन में सूर्य सब नेत्रों का नेत्र
-है। उसी प्रकार; सब विद्याओं में अध्यात्मविद्या को राजविद्या या
-सर्वविद्याप्रतिष्ठा कहा गया है। मैं विवाद करने वालों में वाद हूँ
-श्रीशंकराचार्य के अनुसार; यहाँ प्रयुक्त प्रवदताम् (विवाद करने वालों में)
-शब्द से तात्पर्य विवाद के प्रकारों से है; व्यक्तियों से नहीं। जीवन के
-सभी क्षेत्रों में विवाद के तीन प्रकार हैं जल्प; वितण्डा और वाद। जल्प
-में; एक व्यक्ति प्रमाण और तर्क के द्वारा अपने पक्ष की स्थापना तथा विरोधी
-पक्ष का छल आदि प्रकारों से खण्डन करता है। जब कोई एक व्यक्ति अपने पक्ष को
-स्थापित करता है; और अन्य व्यक्ति छल आदि से केवल उसका खण्डन ही करता रहता
-है; परन्तु अपना कोई पक्ष स्थापित नहीं करता; तब उसे वितण्डा कहते हैं।
-गुरु शिष्य के मध्य अथवा अन्यों के मध्य तत्त्वनिर्णय के लिए जो
-युक्तियुक्त विवाद होता है उसे वाद कहते हैं। इस प्रकार हम देखते हैं कि
-जल्प और वितण्डा में उभय पक्ष का लक्ष्य केवल जयपराजय अथवा शक्ति परीक्षा
-मात्र होता है; जब कि वाद का लक्ष्य तथा फल तत्त्व निर्णय है। अत; भगवान्
-कहते हैं कि; मैं विवादों के प्रकारों में वाद हूँ। आगे
+॥10.32॥ मैं सृष्टियों का आदि; अन्त और मध्य भी हूँ अपनी विभूतियों का वर्णन प्रारम्भ करने के पूर्व भगवान् श्रीकृष्ण का सामान्य कथन ही यहाँ प्रतिध्वनित होता है। वहाँ उन्होंने यह बताया है कि वे किस प्रकार प्रत्येक वस्तु और प्राणी की आत्मा हैं जबकि यहाँ वे सम्पूर्ण सृष्टि के अधिष्ठान के रूप में स्वयं का परिचय करा रहे हैं। कोई भी पदार्थ अपने मूल उपादानस्वरूप ऋ़ा त्याग करके नहीं रह सकता। स्वर्ण के बिना आभूषण; समुद्र के बिना तरंग और मिट्टी के बिना घट का अस्तित्व सिद्ध नहीं हो सकता। समस्त नाम और रूपों में उनके उपादान कारण का होना अपरिहार्य है। उपर्युक्त कथन के द्वारा भगवान् अपने सर्वभूतात्म भाव की दृष्टि से कहते हैं कि वे सृष्टियों के आदि; मध्य और अवसान हैं। विश्व की उत्पत्ति; स्थिति और लय ये सब उनमें ही होते हैं। जिस ज्ञानस्वरूप (चित्स्वरूप) के बिना अन्य वस्तुओं के ज्ञान कदापि संभव नहीं हो सकते; उस चैतन्यस्वरूप का ज्ञान सब ज्ञानों का राजा होना उपयुक्त ही है। सूर्यप्रकाश में ही समस्त वस्तुयें प्रकाशित होती हैं। वस्तुओं पर सूर्यप्रकाश के परावर्तित होने से ही वे दर्शन के योग्य बन जाती हैं। स्वाभाविक ही; भौतिक वस्तुओं के दर्शन में सूर्य सब नेत्रों का नेत्र है। उसी प्रकार; सब विद्याओं में अध्यात्मविद्या को राजविद्या या सर्वविद्याप्रतिष्ठा कहा गया है। मैं विवाद करने वालों में वाद हूँ श्रीशंकराचार्य के अनुसार; यहाँ प्रयुक्त प्रवदताम् (विवाद करने वालों में) शब्द से तात्पर्य विवाद के प्रकारों से है; व्यक्तियों से नहीं। जीवन के सभी क्षेत्रों में विवाद के तीन प्रकार हैं जल्प; वितण्डा और वाद। जल्प में; एक व्यक्ति प्रमाण और तर्क के द्वारा अपने पक्ष की स्थापना तथा विरोधी पक्ष का छल आदि प्रकारों से खण्डन करता है। जब कोई एक व्यक्ति अपने पक्ष को स्थापित करता है; और अन्य व्यक्ति छल आदि से केवल उसका खण्डन ही करता रहता है; परन्तु अपना कोई पक्ष स्थापित नहीं करता; तब उसे वितण्डा कहते हैं। गुरु शिष्य के मध्य अथवा अन्यों के मध्य तत्त्वनिर्णय के लिए जो युक्तियुक्त विवाद होता है उसे वाद कहते हैं। इस प्रकार हम देखते हैं कि जल्प और वितण्डा में उभय पक्ष का लक्ष्य केवल जयपराजय अथवा शक्ति परीक्षा मात्र होता है; जब कि वाद का लक्ष्य तथा फल तत्त्व निर्णय है। अत; भगवान् कहते हैं कि; मैं विवादों के प्रकारों में वाद हूँ। आगे
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.32।। हे अर्जुन ! सृष्टियों का आदि, अन्त और मध्य भी मैं ही हूँ, मैं
-विद्याओं में अध्यात्मविद्या और विवाद करने वालों में (अर्थात् विवाद के
-प्रकारों में) मैं वाद हूँ।।
+॥10.32॥ हे अर्जुन ! सृष्टियों का आदि, अन्त और मध्य भी मैं ही हूँ, मैं विद्याओं में अध्यात्मविद्या और विवाद करने वालों में (अर्थात् विवाद के प्रकारों में) मैं वाद हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! सृष्टियोंका आदि और अन्त तथा मध्य भी मैं ही हूँ। मैं विद्याओंमें अध्यात्मविद्या[४] अर्थात् ब्रह्मविद्या और परस्पर विवाद करने-वालोंका तत्त्व-निर्णयके लिये किया जानेवाला वाद[५_३२] हूँ॥३२॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.32॥ सृष्टि का आदि, अन्त और मध्य भी मैं ही हूँ हे अर्जुन । सभी विद्याओं मे से अध्यात्म विद्या मैं हूँ । और वाद विवाद करने वालों के वाद में तर्क मैं हूँ ।
 </details>
 </details>
 

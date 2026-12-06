@@ -16,7 +16,7 @@ title = "15 सर्वस्य चाहम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/15_sarvasya_chAham.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सर्वस्य चाहं हृदि सन्निविष्टो  
 मत्तः स्मृतिर्ज्ञानमपोहनं च।  
@@ -43,6 +43,7 @@ title = "15 सर्वस्य चाहम्"
 ॥15.15॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥15.15॥ एक एव हि वायुः शारीरो ऽनेक-वृत्तिर् इति "पञ्चवृत्तिर् मनोवद् व्यपदिश्यते" \[ब्र॰ सू॰ 2।4।12\] इति सूत्र-भाष्येण "प्राणो ऽपानो व्यान उदानः समान इत्य् एतत् सर्वं प्राण एव" \[बृ॰ उ॰ 1।5।3\] इति श्रुत्योपपादितम्।  
@@ -54,6 +55,7 @@ title = "15 सर्वस्य चाहम्"
 सर्वं मत्-सङ्कल्पेन नियच्छन्न् **अहम्** आत्मतया **सन्निविष्टः**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 15.15 Controlling everything by My will, I exist as 'the self in their hearts', namely, in the place from which springs knowledge, the root of activity and inactivity of all beings as also of the Soma and digestive fire.
@@ -79,9 +81,10 @@ title = "15 सर्वस्य चाहम्"
 इत्याद्याः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-So the Srutis declare in the following texts: 'Entering within, He is the ruler of all things and the Self of all' (Tai. A., 3.11), 'He who, dwelling in the earth ৷৷. He who, dwelling in the self, is within the self ৷৷. who controls the earth' (Br. U. Madh., 3.7. 3. 22); 'The heart which is comparable to an inverted lotus-bud' (Ma. Na., 11.7); and 'Now, here, in the city of brahman, is an abode, a small lotus-flower' (Cha. U., 8.1.1).
+So the Srutis declare in the following texts: 'Entering within, He is the ruler of all things and the Self of all' (Tai. A., 3.11), 'He who, dwelling in the earth … He who, dwelling in the self, is within the self … who controls the earth' (Br. U. Madh., 3.7. 3. 22); 'The heart which is comparable to an inverted lotus-bud' (Ma. Na., 11.7); and 'Now, here, in the city of brahman, is an abode, a small lotus-flower' (Cha. U., 8.1.1).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -99,6 +102,7 @@ So the Srutis declare in the following texts: 'Entering within, He is the ruler 
 इत्याद्याः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Smrtis also declare thus: 'Visnu is the ruler of the whole universe, who permeates the universe' (V. P., 1.17. 20), 'He is the ruler of all, who is minutely small among those who are minutely small (Manu., 12.122); and 'He is the controller, the judge, the King, who is seated in your heart' (Ibid., 8.92).
@@ -109,6 +113,7 @@ The Smrtis also declare thus: 'Visnu is the ruler of the whole universe, who per
 स्मृतिः पूर्वानुभूत-विषयम् अनुभव-संस्कार-मात्रजं ज्ञानम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, the memory of all beings springs from Me alone. 'Memory' is knowledge springing from experience and its subtle impressions. They have for their contents past experiences.
@@ -126,6 +131,7 @@ Therefore, the memory of all beings springs from Me alone. 'Memory' is knowledge
 **ज्ञानम्** इन्द्रिय-लिङ्गागम-योगजो वस्तु-निश्चयः; सो ऽपि मत्तः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Knowledge' is determination of a thing through the senses, inference, the scriptures and intuitive meditation. This is also from Me.
@@ -140,6 +146,7 @@ Therefore, the memory of all beings springs from Me alone. 'Memory' is knowledge
 **अपोहनं च;** अपोहनं ज्ञान-निवृत्तिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 So does 'Apohana' too. 'Apohana' signifies the cessation of knowledge.
@@ -157,6 +164,7 @@ So does 'Apohana' too. 'Apohana' signifies the cessation of knowledge.
 स च मत्त एव।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Apohana' may also mean 'Uhana' (conjectural knowledge). Uhana is 'Uha' (conjecture). 'Uha' is that knowledge which is accessory to the actual means of knowledge (Pramana). It is done by determining whether that means of knowledge can be operative with reference to the particular subject-matter on hand, through the examination of the instruments of that means of knowledge (Pramana). This 'Uha' also comes from Me.
@@ -175,6 +183,7 @@ So does 'Apohana' too. 'Apohana' signifies the cessation of knowledge.
 तत्-प्रतिपादन-परैर् अपि सर्वैर् वेदैर् अहम् एव वेद्यः; देव-मनुष्यादि-शब्दैर् जीवात्मेव।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Indeed 'I am to be known from all the Vedas,' for I am the inner ruler of Agni, Surya, Soma, Vayu, Sun and Indra and other divinities as their self. The Vedas are intent on speaking of them (i.e., the divinities). 'I am to be known from all the Vedas; for, terms like gods, men etc., signify the individual selves in them.
@@ -213,6 +222,7 @@ Indeed 'I am to be known from all the Vedas,' for I am the inner ruler of Agni, 
 इति च।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I bring about the fruition of the Veda. 'Vedanta', here means the end, namely, the fruition, of Vedic injunctions like 'Let sacrifice be made to Indra' and 'Let sacrifice be made to Varuna.' For, all Vedas find their consummation in fruition. 'Antakrt' means grantor of fruits. The meaning is: 'I alone am the grantor of the fruition described in the Vedas.' This has been already declared in the verses beginning from, 'Whichever devotee seeks to worship with faith whatever form' and ending with, 'From that faith he gets the objects of his desire, granted in reality by Me alone' (7.21 - 22); and also 'I am the enjoyer and the only Lord of all sacrifices' (9.24).
@@ -233,6 +243,7 @@ I bring about the fruition of the Veda. 'Vedanta', here means the end, namely, t
 इतो ऽन्यथा यो वेदार्थं ब्रूते, न स वेदविद् इत्य् अभिप्रायः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I am the knower of the Vedas; I know the Veda that speaks about Me. The sense is that he who speaks of the meaning of the Vedas as otherwise than this import, is not the knower of the Vedas.
@@ -248,6 +259,7 @@ I am the knower of the Vedas; I know the Veda that speaks about Me. The sense is
 अतो मत्त एव सर्व-वेदानां सार-भूतम् अर्थं शृणु --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, listen from Me alone the meaning or the essene of the Vedas.
@@ -258,6 +270,44 @@ Therefore, listen from Me alone the meaning or the essene of the Vedas.
 <details><summary>Govindacharya</summary>
 
 'Verily am I enshrined in the hearts of all; from Me is memory, wisdom, and deprivation. And I, by all the Vedas, am to be known; I the Maker of the ends of the Vedas; and I too am the Veda-knower.'
+
+Inasmuch as the moon, and fire (Vaiṣvānara) constitute Parama-purusha's expressed glory, 'the expressions 'I, becoming the moon' (XV-13)., 'Becoming Vaiṣvānara' (XV-14) etc., are meant to indicate the predicated relation those objects stand to Him. That such relation subsists with reference to all things is next proved:
+
+As their Soul, ruling by My will, I am seated in the hearts of the moon, fire, and all the sum of beings,—the heart being the centre from which all intelligence (or consciousness=jñatā) radiates,—intelligence, the root of all impulses, positive (=active=pravṛitti) and negative (=passive=nivṛitti). So aver the Śrutis. For example:
+
+'Penetrating the interior, the all-Soul directs all creatures'[1]. 'Who seated in earth³... ... ..., Who, seated in the soul, guides inside the soul'². 'Resembling the lotus[^gov_15_15_1][^gov_15_15_2][^gov_15_15_3] flower-bud, with the point downward, is the heart etc'[^gov_15_15_4]. 'Now, the heart-lotus, in this city of brahma (=body) is the abode etc'[^gov_15_15_5].
+
+[^gov_15_15_1]: Tait: Āraṇ: III-11 (21).
+
+[^gov_15_15_2]: Bṛi: Up: V-7-3 - 22.
+
+[^gov_15_15_3]: " " " 3
+
+[^gov_15_15_4]: Tait: Up: Nārā: 11.
+
+[^gov_15_15_5]: Chh: Up: VIII-1-1.
+
+Also do Smṛitis thus aver. For example:
+
+'Vishṇu is the Judge of all the universe; He permeates it, and directs the minutiose of the minutest things.'[^gov_15_15_6] 'He the Judge, the Effulgent King, Who is seated in thy heart'[^gov_15_15_7] etc etc.
+
+[^gov_15_15_6]: Vish: Pur: 1-17-20.
+
+[^gov_15_15_7]: Manu: 12-112. VIII, 92.
+
+Hence, from Me comes to all, memory, (=smṛiti)=the consciousness awakened of a past experience. Also from Me is wisdom (=jñāna)=right knowledge of things accruing from sense (=perception), sign (=inference), Scriptural Authority (āgama) and meditation (=Yoga=intuitive or supersensuous perception).
+
+Also from Me is deprivation (apohana) of wisdom (or loss of consciousness); or apohanam may mean ūhanam, ūha=conjecture, or that power of the mind which hits on a probability or a probable hypothesis by reasoning out that such a probability or hypothesis must work out in such and such a manner. This is knowledge which would contribute to the constructing or the establishing of a fact (in the future) from what was but a conjectural theory hitherto.
+
+I am to be known by all the Vedas: since it is the Vedas that assert that of fire, the Sun, the wind, the moon, Indra etc., I am the Soul, and the Inner Guide. The terms, deva, man etc., (which may occur in the Vedas) are in allusion to the individual souls (jīvātmās, infilling those forms).
+
+Ved-ānta-kṛit: Anta=end=fruit, the fruit for performing such Veda-enjoined sacrifices as: 'Let sacrifice be made to Indra;' 'Let sacrifice be made to Varuṇa' etc.,
+
+As in fruit do all these Vedas find their ending (or consummation), so end means fruit.
+
+I am the Maker of the fruit, i. e., the Granter or Bestower of the fruit promised in the Vedas. This fact it may be remembered, was already declared, in the Stanzas:— 'Whatsoever form a devotee wishes in faith to worship, that very faith in him do I render firm' (Gī: VII-21). '(He) obtains his wishes thence verily granted by My-self' (Gī: VII-22). 'I verily am the Enjoyer of all sacrifices, and the Sole Lord' (Gī: IX-24).
+
+I am also the Veda-knower: for I know the Veda that teaches about Myself, in that I am the Giver of the fruit (to all My creatures). Whoso knows or understands the Veda otherwise than what has been taught here, is no knower (of it) at all.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -1551,6 +1601,15 @@ then it would not be proper as the question of not being Vedavit anytime does no
 How can वेदविच्च अहमेव be justified as it is said ये च वेदविदोविप्रा: (भा. व. 86-26) etc. for others also  
 as Vedavits is answered as एवं मदभिधायिनं वेदम् अहम् एव वेद.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I am (Bhagavaan Sri-Krishna) seated in the hearts of all beings (gods, humans, animals and plants / trees etc..,). Memory, Knowledge and their absence also, originate from Me only. In fact, I am (Bhagavaan Sri-Krishna) the only one to be realized from the study of all the Vedha-s. I am the only one who bestows the results of all the Vedhic activities and I am the only one who knows all the Vedha-s, and also the Upanishath-s – Vedhaantha, as also their (Vedha-s and Upanishath-s) inner meaning.
+
+(Lord Sri-Krishna is in the hearts of all – gods, humans, animals, trees)
+
+(The Supreme Lord Sri-Krishna is Bhagavaan, with all the six GuNa-s in Pari-puurNathvam, who fulfills all the desires of all beings in response to all their prayers either addressed to Him directly or addressed to other gods, is already mentioned in Bhagavad-Gita 7-21 and 7-22. Bhagavaan Sri-Krishna is the enjoyer of all sacrifices is said in Bhagavad-Gita 9-24. Chaandhogya-Upanishat-8-1-1 declares that He is the Supreme Lord in the city of Brahma, as stated in Dhara-Vidhya - one of the 32 Brahma-Vidhya-s as: अथ यद् इदम् अस्मिन् ब्रह्म-पुरे दहरं पुण्डरीकं वेश्म दहरो ऽस्मिन्न् अन्तराकाशस् तस्मिन् यद् अन्तस् तद् अन्वेष्टव्यं तद् वाव विजिज्ञासितव्यम् इति ॥ Taiththiriiya-AaraNyaka-3-11 states that the Supreme Lord Sriman-Narayana is the ruler of all beings, entering from within and the Super-Self in all beings – “ antha: pravishta: Saasthaajanaanaam sarvaathmaa “; BRuhadhaaraNyaka-Upanishath says in a similar way in 3-7-3 and 3-7-22 that the Supreme Lord Sriman-Narayana, who is dwelling in the Earth, … who is dwelling in the Self, who controls the Earth, .. who controls the Self … “यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद यस्य पृथिवी शरीरं यः पृथिवीम् अन्तरो यमयत्य् … “ and “ …. यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“).
+</details>
 </details>
 
 </div>
@@ -1562,159 +1621,186 @@ as Vedavits is answered as एवं मदभिधायिनं वेदम
 
 ॥15.15॥ --,**सर्वस्य** च प्राणि-जातस्य **अहम्** आत्मा सन् **हृदि** बुद्धौ **संनिविष्टः।** अतः **मत्तः**  
 आत्मनः सर्व-प्राणिनां **स्मृतिः ज्ञानं** तद् अपोहनं च अपगमनं च येषां यथा पुण्य-कर्मणां पुण्य-कर्मानुरोधेन  
-ज्ञानस्मृती भवतः; तथा पाप-कर्मणां पाप-कर्मानुरूपेण स्मृति-ज्ञानयोः **अपोहनं च** अपायनम् अपगमनं च।  
-**वेदैश् च सर्वैः अहम् एव** परमात्मा **वेद्यः** वेदितव्यः।  
-**वेदान्त-कृत्** वेदान्तार्थ-संप्रदाय-कृत् इत्य् अर्थः; **  
-वेद-वित्** वेदार्थ-वित् **एव च अहम्**॥  
-  
-भगवतः ईश्वरस्य नारायणाख्यस्य विभूति-संक्षेपः  
-उक्तः विशिष्टोपाधिकृतः यद् आदित्य-गतं तेजः (गीता 15।12) इत्य्-आदिना।  
-,अथ अधुना तस्यैव क्षराक्षरोपाधि-प्रविभक्ततया निरुपाधिकस्य केवलस्य स्वरूप-निर्दिधारयिषया उत्तरे श्लोकाः आरभ्यन्ते।  
-तत्र सर्वम् एव अतीतानागतानन्तराध्यायार्थ-जातं त्रिधा राशीकृत्य आह --,
-</details>
+ज्ञानस्मृती भवतः; तथा पाप-कर्मणां पाप-कर्मानुरूपेण स्मृति-ज्ञानयोः **अपोहनं च** अपायनम् अपगमनं च।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.15॥ --,**सर्वस्य** च प्राणिजातस्य **अहम्** आत्मा सन् **हृदि** बुद्धौ **संनिविष्टः।** अतः **मत्तः** आत्मनः सर्वप्राणिनां **स्मृतिः ज्ञानं** तदपोहनं च अपगमनं च येषां यथा पुण्यकर्मणां पुण्यकर्मानुरोधेन ज्ञानस्मृती भवतः; तथा पापकर्मणां पापकर्मानुरूपेण स्मृतिज्ञानयोः **अपोहनं च** अपायनम् अपगमनं च। **वेदैश्च सर्वैः अहमेव** परमात्मा **वेद्यः** वेदितव्यः। **वेदान्तकृत्** वेदान्तार्थसंप्रदायकृत् इत्यर्थः; **वेदवित्** वेदार्थवित् **एव च अहम्**॥  
-  
-भगवतः ईश्वरस्य नारायणाख्यस्य विभूतिसंक्षेपः उक्तः विशिष्टोपाधिकृतः यदादित्यगतं तेजः (गीता 15।12) इत्यादिना। ,अथ अधुना तस्यैव क्षराक्षरोपाधिप्रविभक्ततया निरुपाधिकस्य केवलस्य स्वरूपनिर्दिधारयिषया उत्तरे श्लोकाः आरभ्यन्ते। तत्र सर्वमेव अतीतानागतानन्तराध्यायार्थजातं त्रिधा राशीकृत्य आह --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-15.15 And aham, I, as the Self; san-nivistah, am seated; hrdi, in the
-hearts, in the intellects; sarvasya, of all creatures. Therefore, with
-regard to all the creatures, mattah, from Me, from the Self; are Smrtih,
-memory; jnanam, knowledge; and their apohanam, loss. The knowledge and
-memory of these creatures who perform good deeds come from Me in
-accordance with the good deeds; similarly, the loss, deterioration, of
-memory and knowledge of those who perform evil deeds comes from Me in
-accordance with the evil deeds. Aham eva, I alone, the supreme Self; am
-the vedyah, object to be known; sarvaih, through all; vedaih, the Vedas.
-I am also the vedanta-krt, the originator of the Vedanta, i.e., the
-source of the traditional school of the teachings of Vedanta; and aham
-eva, I Myself; am the veda-vit, knower of the Vedas, the knower of the
-teachings of the Vedas. In the verses beginning with, 'That light in the
-sun which৷৷.' (12), etc. have been stated briefly the majesty of God,
-the Lord called Naravana, which arise from special limiting adjuncts.
-Now then, the succeeding verses are begun with a view to determining the
-real nature of that very Lord as the Unconditioned and Absolute, by
-distinguishing Him from the limiting adjuncts, (viz) the mutable and the
-immutable. In that connection, after dividing into three parts \[The two
-limiting adjuncts-the mutable and the immutable-, and the supreme
-Self.\] all the teachings of the preceding and the immediately
-succeeding chapters, the Lord says:
+15.15 And aham, I, as the Self; san-nivistah, am seated; hrdi, in the hearts, in the intellects; sarvasya, of all creatures. Therefore, with regard to all the creatures, mattah, from Me, from the Self; are Smrtih, memory; jnanam, knowledge; and their apohanam, loss. The knowledge and memory of these creatures who perform good deeds come from Me in accordance with the good deeds; similarly, the loss, deterioration, of memory and knowledge of those who perform evil deeds comes from Me in accordance with the evil deeds.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.15॥ तथा --, मैं समस्त प्राणिमात्रका आत्मा होकर उनके अन्तःकरणमें
-स्थित हूँ। इसलिये समस्त प्राणियोंके स्मृति; ज्ञान और उनका लोप भी मुझ
-आत्मासे ही किया जाता है; अर्थात् जिन पुण्यकर्मा प्राणियोंको उनके
-पुण्यकर्मोंके अनुसार ज्ञान और स्मृति प्राप्त होते हैं तथा जिन
-पापाचारियोंके ज्ञान और स्मृतिका उनके पापकर्मानुसार लोप होता है ( वह
-मुझसे ही होता है )। समस्त वेदोंद्वारा मैं परमात्मा ही जाननेयोग्य हूँ।
-तथा वेदान्तका कर्ता; अर्थात् वेदान्तार्थके सम्प्रदायका कर्ता और वेदके
-अर्थको समझनेवाला भी मैं ही हूँ। यदादित्यगतं तेजः इत्यादि चार
-श्लोकोंद्वारा नारायण नामक भगवान् ईश्वरकी; विशेषउत्तम उपाधियोंसे,होनेवाली
-विभूतियाँ संक्षेपसे कही गयीं।
+॥15.15॥ तथा --, मैं समस्त प्राणिमात्रका आत्मा होकर उनके अन्तःकरणमें स्थित हूँ। इसलिये समस्त प्राणियोंके स्मृति; ज्ञान और उनका लोप भी मुझ आत्मासे ही किया जाता है; अर्थात् जिन पुण्यकर्मा प्राणियोंको उनके पुण्यकर्मोंके अनुसार ज्ञान और स्मृति प्राप्त होते हैं तथा जिन पापाचारियोंके ज्ञान और स्मृतिका उनके पापकर्मानुसार लोप होता है ( वह मुझसे ही होता है )।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.15॥ इतश् च सर्वात्मत्वेन सर्व-व्यवहारास्पदत्वमीश्वरस्येत्याह --
-**किञ्चेति।** प्राणिजातं ब्रह्मादि-पुत्तिकान्तम्।  
-आत्मतया बुद्धौ
-संनिविष्टत्वं तद् गुण-दोषाणाम् अशेषेण द्रष्टृत्वम्।  
-अतो बुद्धि-मध्यस्थस्य
-गुण-दोष-द्रष्टृत्वाद् इति यावत्।  
-मत्तः
-सर्व-कर्माध्यक्षाज्जगद्-यन्त्र-सूत्र-धारादित्यर्थः।  
-प्राणिनां
-स्मृति-ज्ञानयोस् तद् उपायस्य च भगवद्-अधीनत्वे  
-भगवतो वैषम्यं स्याद् इत्याशङ्क्याह
--- **येषाम् इति।** स्मृतिर् जन्मान्तरादावनुभूतस्य परामर्शः।
-देश-काल-स्वभाव–विप्रकृष्टस्यापि ज्ञानम् अनुभवः।  
-धर्माधर्माभ्यां विचित्रं
-कुर्वतो नेश्वरस्य वैषम्यम् इति भावः।  
-वेद-वेद्यं परं ब्रह्म भगवतो ऽन्यदिति
-शङ्कां वारयति -- **वेदैर् इति।** वेदान्तानां पौरुषेयत्वं परिहरति --
-**वेदेति।** तद् अर्थ-संप्रदाय-प्रवर्तकत्वार्थं  
-तद् अर्थ-याथातथ्य-ज्ञानवत्त्वम् आह --
-**वेदार्थेति।**
+॥15.15॥ इतश् च सर्वात्मत्वेन सर्व-व्यवहारास्पदत्वमीश्वरस्येत्याह -- **किञ्चेति।** प्राणिजातं ब्रह्मादि-पुत्तिकान्तम्। आत्मतया बुद्धौ संनिविष्टत्वं तद् गुण-दोषाणाम् अशेषेण द्रष्टृत्वम्। अतो बुद्धि-मध्यस्थस्य गुण-दोष-द्रष्टृत्वाद् इति यावत्। मत्तः सर्व-कर्माध्यक्षाज्जगद्-यन्त्र-सूत्र-धारादित्यर्थः। प्राणिनां स्मृति-ज्ञानयोस् तद् उपायस्य च भगवद्-अधीनत्वे  
+भगवतो वैषम्यं स्याद् इत्याशङ्क्याह -- **येषाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नाऩ् ऎल्ला जीवरासिगळिऩ् अन्दक्करणत्तिल् आत्मावाग इरुक्किऱेऩ्। आगैयाल् ऎल्ला पिराणिगळुडैय स्मिरुदि, ञाऩम् अवैगळुडैय मऱैवुगळ्, ऎऩ्ऩुडैय आत्मावि ऩाल् उण्डागिऩ्ऱऩ। ऎवर्गळ् पुण्यगर्मा सॆय्दार्गळो अवर्गळुडैय पुण्यत्तिऱ्कु तगुन्दवाऱु ञाऩमुम्, स्मिरुदियुम् उण्डागिऱदु। अव्वाऱे पाबगर्मङ्गळ् सॆय्दवर् कळुक्कु पाबगर्मा अऩुसरणैयाग स्मिरुदियुम्, ञाऩमुम् लोबमडैगिऱदु। (मऱैगिऱदु).
+
+</details>
+
+</details>
+
+  
+**वेदैश् च सर्वैः अहम् एव** परमात्मा **वेद्यः** वेदितव्यः।   
+**वेदान्त-कृत्** वेदान्तार्थ-संप्रदाय-कृत् इत्य् अर्थः; **  
+वेद-वित्** वेदार्थ-वित् **एव च अहम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Aham eva, I alone, the supreme Self; am the vedyah, object to be known; sarvaih, through all; vedaih, the Vedas. I am also the vedanta-krt, the originator of the Vedanta, i.e., the source of the traditional school of the teachings of Vedanta; and aham eva, I Myself; am the veda-vit, knower of the Vedas, the knower of the teachings of the Vedas.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+समस्त वेदोंद्वारा मैं परमात्मा ही जाननेयोग्य हूँ।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला वेदङ्गळालुम् परमात्मावागिय नाऩे अऱियप्पड वेण्डियवऩ्। नाऩे वेदान्दत्तिऱ्कु कर्त्ता ऎऩ्ऱाल् वेदान्द अर्त्तत्तुक्कु सम्बिरदाय कर्त्ता ऎऩ्बदु पॊरुळ्। नाऩे वेदान्दत्तिऩ् अर्त्तत्तै अऱिन्दवऩ्।
+
+</details>
+
+</details>
+
+  
+  
+भगवतः ईश्वरस्य नारायणाख्यस्य विभूति-संक्षेपः  
+उक्तः विशिष्टोपाधिकृतः यद् आदित्य-गतं तेजः (गीता 15।12) इत्य्-आदिना।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In the verses beginning with, 'That light in the sun which…' (12), etc. have been stated briefly the majesty of God, the Lord called Naravana, which arise from special limiting adjuncts.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा वेदान्तका कर्ता; अर्थात् वेदान्तार्थके सम्प्रदायका कर्ता और वेदके अर्थको समझनेवाला भी मैं ही हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्मृतिर् जन्मान्तरादावनुभूतस्य परामर्शः। देश-काल-स्वभाव–विप्रकृष्टस्यापि ज्ञानम् अनुभवः। धर्माधर्माभ्यां विचित्रं कुर्वतो नेश्वरस्य वैषम्यम् इति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पगवाऩागिय नारायणऩ् ऎऩप्पडुम् ईस्वरऩुडैय उत्तम माऩ उबादियिऩाल् उण्डागुम् विबूदिगळ् सुरुक्कमाग "यदा आदित्य कदम् तेज" ऎऩ्बदु मुदलिय स्लोगङ्गळाल् कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+,अथ अधुना तस्यैव क्षराक्षरोपाधि-प्रविभक्ततया निरुपाधिकस्य केवलस्य स्वरूप-निर्दिधारयिषया उत्तरे श्लोकाः आरभ्यन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now then, the succeeding verses are begun with a view to determining the real nature of that very Lord as the Unconditioned and Absolute, by distinguishing Him from the limiting adjuncts, (viz) the mutable and the immutable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदादित्यगतं तेजः इत्यादि चार श्लोकोंद्वारा नारायण नामक भगवान् ईश्वरकी; विशेषउत्तम उपाधियोंसे,होनेवाली विभूतियाँ संक्षेपसे कही गयीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वेद-वेद्यं परं ब्रह्म भगवतो ऽन्यदिति शङ्कां वारयति -- **वेदैर् इति।** वेदान्तानां पौरुषेयत्वं परिहरति -- **वेदेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इप्पॊऴुदु क्षरम् अक्षरम् ऎऩ्ऱ इन्द उबादिगळैयुम् तऩित्तऩियागक् कूऱि अन्द उबादिगळऱ्ऱ अन्द सुत्त परमार्त्त स्वरूबत्तै इदुदाऩ् ऎऩ्ऱु निच्चयम् सॆय्वदऱ्काग इऩिवरुम् स्लोगङ्गळ् आरम्बिक्कप्पडुगिऩ्ऱऩ। अवैगळिल् मुऩ्बु कूऱप् पट्टऩवुम् इऩि वरुम् अत्तियायङ्गळिल् कूऱप्पोगिऱ ऎल्ला अर्त्तङ्गळैयुम् मूऩ्ऱु विदमागप् पिरित्तुक् कूऱुगिऱार्।
+
+</details>
+
+</details>
+
+  
+तत्र सर्वम् एव अतीतानागतानन्तराध्यायार्थ-जातं त्रिधा राशीकृत्य आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In that connection, after dividing into three parts \[The two limiting adjuncts-the mutable and the immutable-, and the supreme Self.\] all the teachings of the preceding and the immediately succeeding chapters, the Lord says:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् अर्थ-संप्रदाय-प्रवर्तकत्वार्थं  
+तद् अर्थ-याथातथ्य-ज्ञानवत्त्वम् आह -- **वेदार्थेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥15.15॥ किंच सर्वस्य प्राणि-जातस्याहं हृदि संनिविष्ट आत्मेत्यर्थः।  
-अतो
-मत्त आत्मनस् तेषां स्मृतिर् ज्ञानं च पुण्यवताम्।  
-पापिनां तु तयोर् अपोहनं
-विस्मरणम् अज्ञानं च भवति।  
-तथा च सर्वैर् वेदैः
-कर्मोपास्ति-ज्ञानकाण्डात्मकैर् अहम् एव,परमात्मा वेद्यो वेदान्तकृत्
-वेदान्तोक्त-विद्या-संप्रदाय-कृत् वेद-विद्वेदार्थ-विच्चाहम् एव।  
-एतेन
-वेदान्तविद् वेदविच् च स्व-विभूतिर् इत्य् उक्तं भवति।
+अतो मत्त आत्मनस् तेषां स्मृतिर् ज्ञानं च पुण्यवताम्।  
+पापिनां तु तयोर् अपोहनं विस्मरणम् अज्ञानं च भवति।  
+तथा च सर्वैर् वेदैः कर्मोपास्ति-ज्ञानकाण्डात्मकैर् अहम् एव,परमात्मा वेद्यो वेदान्तकृत् वेदान्तोक्त-विद्या-संप्रदाय-कृत् वेद-विद्वेदार्थ-विच्चाहम् एव।  
+एतेन वेदान्तविद् वेदविच् च स्व-विभूतिर् इत्य् उक्तं भवति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥15.15॥ एवं तत्-पदस्य सर्वात्मत्वं सर्व-व्यहारास्तपदत्वं
-विवक्षुर् विभूति-वर्णनम् उपसंहरन्संकोचं परित्यजति -- सर्वस्येति।  
-सर्वस्य
-ब्रह्मादि-स्थावरान्तस्य प्राणिजातस्य हृदि संनिविष्टिः
-जीवात्मनान्तर्यामितया च।  
-बुद्धौ संन्निविष्टत्वं बुद्धि-तादात्म्यापन्नत्वं
-तद् गुण-दोषाणाम् अशेषेण द्रष्टुत्वं च।  
-अनेन जीवेनात्मना ऽनुप्रविश्य नामरुपे
-व्याकरवाणि।  
-यो विज्ञाने तिष्ठन् विज्ञानम् अन्तरः इत्यादि-श्रुतरे रतो बुद्धौ
-चिद्-आभास-रुपेण स्थितत्वात्; तन्-मध्यस्थ-गुण-दोष-द्रष्टृत्वाच् च।  
-मत्त आत्मनः
-सर्व-प्राणिनां स्मृतिर् जन्मान्तरादावनुभूतस्य परामर्शः
-तेशकाल-स्वभाव–विप्रकृष्टस्याप्यनुभवो ज्ञानं तद् अपोहनं च।  
-यथा पुण्य-कर्मिणां
-पुण्य-कर्मानुरोधेन ज्ञानस्मृती भवतः; तथा पाप-कर्मिणां पाप-कर्मानुपेण
-स्मृति-ज्ञानयोर् अपोहनम् अपगमनं च।  
+॥15.15॥ एवं तत्-पदस्य सर्वात्मत्वं सर्व-व्यहारास्तपदत्वं विवक्षुर् विभूति-वर्णनम् उपसंहरन्संकोचं परित्यजति -- सर्वस्येति।  
+सर्वस्य ब्रह्मादि-स्थावरान्तस्य प्राणिजातस्य हृदि संनिविष्टिः जीवात्मनान्तर्यामितया च।  
+बुद्धौ संन्निविष्टत्वं बुद्धि-तादात्म्यापन्नत्वं तद् गुण-दोषाणाम् अशेषेण द्रष्टुत्वं च।  
+अनेन जीवेनात्मना ऽनुप्रविश्य नामरुपे व्याकरवाणि।  
+यो विज्ञाने तिष्ठन् विज्ञानम् अन्तरः इत्यादि-श्रुतरे रतो बुद्धौ चिद्-आभास-रुपेण स्थितत्वात्; तन्-मध्यस्थ-गुण-दोष-द्रष्टृत्वाच् च।  
+मत्त आत्मनः सर्व-प्राणिनां स्मृतिर् जन्मान्तरादावनुभूतस्य परामर्शः तेशकाल-स्वभाव–विप्रकृष्टस्याप्यनुभवो ज्ञानं तद् अपोहनं च।  
+यथा पुण्य-कर्मिणां पुण्य-कर्मानुरोधेन ज्ञानस्मृती भवतः; तथा पाप-कर्मिणां पाप-कर्मानुपेण स्मृति-ज्ञानयोर् अपोहनम् अपगमनं च।  
 कर्माध्यक्षान् मत्त एव भवतीत्यर्थः।  
-अतः
-कारणात् सर्वैर् वेदैः
-कर्मकाण्डादिलक्ष्णैश् चकारात् स्मृतीतिहास-पुराणादिभीश्चाहमेव परमात्मा
-सर्वरुपो वेद्यो वेदितव्यः; अहम् एव वेदान्त-कृत् वेदान्तार्थ-संप्रदाय-कृत्
-सर्व-वेदार्थ-विच्चाहम् एव।
+अतः कारणात् सर्वैर् वेदैः कर्मकाण्डादिलक्ष्णैश् चकारात् स्मृतीतिहास-पुराणादिभीश्चाहमेव परमात्मा सर्वरुपो वेद्यो वेदितव्यः; अहम् एव वेदान्त-कृत् वेदान्तार्थ-संप्रदाय-कृत् सर्व-वेदार्थ-विच्चाहम् एव।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥15.15॥ सर्वस्य चेति।  
-किंच सर्वस्य ब्रह्मादि-स्थावरान्तस्य
-प्राणि-जातस्याहम् आत्मा सन् हृदि बुद्धौ संनिविष्टःस एष इह प्रविष्टः इति
-श्रुतेःअनेन जीवेनात्मनानुप्रविश्य नाम-रूपे व्याकरवाणि इति च।  
-अतो मत्त
-आत्मन एव हेतोः प्राणि-जातस्य यथानुरूपं स्मृतिरेतज् जन्मनि
-पूर्वानुभूतार्थ-विषया वृत्तिर् योगिनां च जन्मान्तरानुभूतार्थ-विषयापि।  
-तथा
-मत्त एव ज्ञानं विषयेन्द्रिय-संयोग-जं भवति।  
-योगिनां च
-देश-काल-विप्रकृष्टविषयमप्येवं काम-क्रोध-शोकादि-व्याकुल-चेतसामपोहनं च
-स्मृति-ज्ञानयोर् अपायश् च मत्त एव भवति।  
-एवं स्वस्य जीव-रूपताम् उक्त्वा
-ब्रह्म-रूपताम् आह।  
-वेदैश् च सर्वैरिन्द्रादि-देवता-प्रकाशकैर् अप्य् अहम् एव वेद्यः
-सर्वात्मत्वात्।  
-इन्द्रं मित्रं वरुणम् अग्नि-माहुरथो दिव्यः स सुपर्णो
-गरुत्मान्।  
-एकं सद्-विप्रा बहुधा वदन्त्यग्निं यमं मातरिश्वानम् आहुः इति
-मन्त्र-वर्णात्।  
+किंच सर्वस्य ब्रह्मादि-स्थावरान्तस्य प्राणि-जातस्याहम् आत्मा सन् हृदि बुद्धौ संनिविष्टःस एष इह प्रविष्टः इति श्रुतेःअनेन जीवेनात्मनानुप्रविश्य नाम-रूपे व्याकरवाणि इति च।  
+अतो मत्त आत्मन एव हेतोः प्राणि-जातस्य यथानुरूपं स्मृतिरेतज् जन्मनि पूर्वानुभूतार्थ-विषया वृत्तिर् योगिनां च जन्मान्तरानुभूतार्थ-विषयापि।  
+तथा मत्त एव ज्ञानं विषयेन्द्रिय-संयोग-जं भवति।  
+योगिनां च देश-काल-विप्रकृष्टविषयमप्येवं काम-क्रोध-शोकादि-व्याकुल-चेतसामपोहनं च स्मृति-ज्ञानयोर् अपायश् च मत्त एव भवति।  
+एवं स्वस्य जीव-रूपताम् उक्त्वा ब्रह्म-रूपताम् आह।  
+वेदैश् च सर्वैरिन्द्रादि-देवता-प्रकाशकैर् अप्य् अहम् एव वेद्यः सर्वात्मत्वात्।  
+इन्द्रं मित्रं वरुणम् अग्नि-माहुरथो दिव्यः स सुपर्णो गरुत्मान्।  
+एकं सद्-विप्रा बहुधा वदन्त्यग्निं यमं मातरिश्वानम् आहुः इति मन्त्र-वर्णात्।  
 एष उह्येव सर्वे देवाः इति च श्रुतेः।  
-वेदान्त-कृत्
-वेदान्तार्थ-संप्रदाय-प्रवर्तको वेद-व्यासादि-रूपेण।  
-न केवलम् एतावद् एव वेद-विदेव
-चाहं
-कर्मकाण्डोपासना-काण्ड-ज्ञान-काण्डात्मक-मन्त्र-ब्राह्मण-रूप–सर्व-वेदार्थ-विच्चाहम् एव।
-अतः साधूक्तं ब्रह्मणो हि प्रतिष्ठाहमित्यादि।
+वेदान्त-कृत् वेदान्तार्थ-संप्रदाय-प्रवर्तको वेद-व्यासादि-रूपेण।  
+न केवलम् एतावद् एव वेद-विदेव चाहं कर्मकाण्डोपासना-काण्ड-ज्ञान-काण्डात्मक-मन्त्र-ब्राह्मण-रूप–सर्व-वेदार्थ-विच्चाहम् एव। अतः साधूक्तं ब्रह्मणो हि प्रतिष्ठाहमित्यादि।
 </details>
 
 <details><summary>रामरायः - १५</summary>
@@ -1936,6 +2022,10 @@ succeeding chapters, the Lord says:
 <details><summary>Mahadeva Sastri</summary>
 
 And I am seated in the hearts of all: from Me are memory, knowledge, as well as their loss; it is I who am to be known by all the Vedas, I am indeed the author of the Vedânta as well as the knower of the Vedas.
+
+Moreover,
+
+I dwell in the hearts (buddhi) of all sentient beings as their Self.[*] Wherefore from Me [†], the Self of all sentient beings, are memory, knowledge, [‡] as well as their loss. Just as knowledge and memory occur in righteous persons as a result of their good deeds (puṇyakarmāṇi), so, as a result of their sins, loss of memory and knowledge occurs in the sinful. I, the Supreme Self, am to be known in all the Vedas. It is I who cause the Teaching of the Vedânta (Upanishads) to be handed down in regular succession, and It is I who know the Vedic Teaching.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1993,6 +2083,26 @@ And I am seated in the hearts of all: from Me are memory, knowledge, as well as 
 इदानीं सर्व-वेदान्त-सिद्धान्तार्थं निष्कलं पुरुषोत्तम-भावं  
 क्षराक्षरातीतत्वेन प्रतिपादयति—द्वाविति त्रिभिः ।
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-इतश्च सर्वात्मत्वेन सर्वव्यवहारास्पदत्वम् ईश्वरस्येत्याहसर्वस्येति । व्याख्या-च = किञ्च, सर्वस्य प्राणिजातस्य अहम् आत्मा सन् हृदि बुद्धौ संनिविष्टः प्रविश्य स्थितोऽस्मि । अतो मत्तः मद्रूपाद् आत्मनः सकाशात्
+
+सर्वप्राणिनां स्मृतिः-अनुभूतस्य परामर्शो भवति । ज्ञानम् अनुभवो भवति । अपोहनं च स्मृत्यनुभवयो रपोहनम् अपगमनं च भवतीति शेषः । पुण्यकर्माऽनुरोधेन पुण्यकर्मिणां ज्ञानस्मृती भवतः । तथा पापकर्मानुरोधेन पापकर्मिणां ज्ञानस्मृत्योरपगमनं भवति । अतः प्राणिकृताभ्यां धर्माऽधर्माभ्यां तत्फलदाने वैषम्यं कुर्वतो नेश्वरस्य नैर्घृण्यं न च पक्षपातः । अथ वेदवेद्यं परं ब्रह्म भगवतो वासुदेवाद् अन्यदिति शङ्कां वारयति-वेदैरिति । सर्वैर्वेदैश्च ऋग्यजुःसामाथर्वाख्यैः, अहमेव परमात्मा वेद्यो वेदितव्योऽस्मि । तथा । "वेदान्तकृद् वेदान्तार्थसम्प्रदायकृदित्यर्थः" इति भाष्यम् । अतो न वेदान्तानां पौरुषेयत्वम् । अहमस्मि इत्यनुवर्तते । ऽवेदविद् वेदार्थविदेव चेऽति भाष्यम् । अहमस्मीत्यर्थः । वेदार्थसम्प्रदाय प्रवर्तकत्वाय वेदार्थयाथात्म्यज्ञानवान् अहमेवास्मीति भावः । वेदान्तकृदिति वेदान्तानां पौरुषेयत्व प्रसक्तिरिति ऽवेदान्तानां पौरुषेयत्वं परिहरति भाष्यकारः—वेदान्तार्थसम्प्रदायकृदित्यर्थ इतिऽ इत्यानन्दगिरिः ।  
+अवतरणम्—भगवत ईश्वरस्य नारायणस्यस्य विभूतिसंक्षेप उक्तो विशिष्टोपाधिकृतो- ऽयदादित्यगतं तेजःऽ इत्यादिना । अथाऽधुना तस्यैव क्षराक्षरोपाधिप्रविभक्ततया निरुपाधिकस्य केवलस्य स्वरूपनिर्धारणार्थम् उत्तरश्लोका आरभ्यन्ते तत्र सर्वमेव अतीताऽनागताध्यायार्थजातं समस्तं गीताशास्त्रोक्तम्—त्रिधा राशीकृत्य आह— द्वाविमौ इति ।  
+व्याख्या—लोके संसारे क्षरश्च क्षरतीति क्षरो विनाशी एको राशिः । अक्षर एव च अविनाशी एव च अपरो राशिः । इमौ द्वौ पृथक्-पृथग् राशीकृतौ ऽपुरुषौऽ इत्युच्येते । कौ तौ क्षराऽक्षरपुरुषौ ? इत्यत आह-क्षर इति । सर्वाणि भूतानि समस्तविकारजातं क्षर उच्यते । कूटस्थः कूटो राशिः राशिरिवस्थितः । अथवा कूटो माया वञ्चना जिह्यतो कुटिलतेति पर्यायाः । तेन कूटेन स्थितः कूटस्थः । तेन कूटेन आवरणविक्षेपशक्तिद्वयरूपेण स्थितः कूटस्थ इति यावत् । ऽअनेकमायादिप्रकारेण स्थितः कूटस्थः ।ऽ इति भाष्यम् । ऽअक्षरः क्षराद् विपरीतो भगवतो माया शक्तिः क्षराख्यस्य पुरुषस्य उत्पत्तिबीजम्, अनेकसंसारिजन्तुकामकर्मादिसंस्काराश्रयः, अक्षरः पुरुष उच्यतेऽ कार्यकारणाख्यौ राशी दर्शयित्वा ताभ्यां विलक्षणं राश्यन्तरं दर्शयति--उत्तमेति । उत्तम उत्कृष्टतमः पुरुषस्तु आभ्यां क्षराऽक्षराभ्याम् उपाधिभ्याम् अत्यन्तविलक्षणः-क्षराऽक्षरोपाधिद्वयदोषेण अस्पृष्टो नित्यशुद्धबुद्धमुक्तस्वभावः, आभ्यां क्षराऽक्षराभ्यां जडराशिभ्याम् अन्य एव उभयभासकस्तृतीयश्चेतनराशिः परमात्मा इत्युदाहृतः । परमश्चासौ देहादिभ्योऽविद्याकृतात्मभ्यः, आत्मा च सर्वभूतानां प्रत्यक् चेतनः इत्यतः परमात्मेत्युक्तो वेदान्तेषु । उत्तमान्यशब्दौ परमात्मनोऽत्यन्तवैलक्षण्यं क्षराऽक्षरपुरुषाभ्यांसूचयतः । तस्माद् अक्षर शब्देन प्रत्यगात्मनो ग्रहणं कैश्चित् कृतं नात्र विद्वद्भिः कर्तव्यम् । जडवर्गस्य स्वातन्त्र्यं निरस्यति-यो लोकेति । यः परमात्मा अव्ययो विनाशरहितः, ईश्वरः, ईशनशीलः सर्वज्ञो नारायणाख्यः, लोकत्रयं भूर्भुवःस्वराख्यं स्वकीयया चैतन्यबलशक्त्या आविश्य प्रविश्य बिभर्ति, स्वरूपसद्भावमात्रेण धारयति, न त्वस्य लोकधारणे व्यापाराऽन्तरम् । ऽस्वरूपसद्भावमात्रेण बिभर्त्ति धारयतिऽ इति भाष्यम् । तत्रानन्दगिरिः ऽजगद्धारणे परस्य व्यापारान्तरं वारयति स्वरूपेति ।ऽ इति । ऽलोकत्रयम् इत्युपलक्षणम्, सर्वं जगद् अपि विवक्षितम् । चैतन्यबलशक्त्या चैतन्यमेव बलम् तत्र शक्तिर्माया तयेति यावद्ऽ इत्यानन्दगिरिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सर्वस्य ब्रह्मादिस्थावरान्तस्य प्राणिजातस्य अहमात्मा सन् हृदि बुद्धौ संनिविष्टः, ऽस एष इह प्रविष्ट आ नखाग्रेभ्यःऽ ऽअनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणिऽ ऽतत्सृष्ट्वा तदेवानुप्रविशात्ऽ इत्यादिश्रुतिभ्यः। अतो मत्त आत्मन एव हेतोः प्राणिजातस्य स्मृतिः पूर्वानुभूतविषयकज्ञानरूपा, ज्ञानं विषयेन्द्रियसंयोगजमनुभवरूपम्, अपोहनं स्मृतिज्ञानयोरपायश्च भवति। यस्मादेवमहं सर्वात्मकस्तस्मादिन्द्राग्न्यादिरूपः सर्वदेवतात्मकोऽहमेव तत्तत्प्रतिपादकैरपि सर्वैश्च वेदैर्वेद्यः । श्रूयते हि- ऽइन्द्रं मित्रं वरुणमग्निमाहुरथो दिव्यः स सुपर्णो गरुत्मान् । एकं सद्विप्रा बहुधा वदन्तिऽ ऽएकं सन्तं बहुधा कल्पयन्तिऽ ऽयो देवानां नामधा एक एवऽ इत्यादिरिति भावः । वेदान्तकृत् वेदान्तार्थसंप्रदायप्रवर्तंकस्तत्त्वज्ञानगुरुरहमेव । वेदविज्ञाहमेव । अतो मदुपदिष्टार्थोऽयं विश्वसनीयः । यः पुनरतोऽन्यथोपदिशति, न स गुरुर्न च वेदार्थविदित्यर्यः ।  
+एवं निरूपितं प्रत्यग्ब्रह्माद्वैतं निरुपाधिकब्रह्मात्मतत्त्वप्रदर्शनेनोपपादयितुं क्षराक्षरशब्दवाच्यकार्यकारणोपाधिद्वयविनिर्मुक्तं शुद्धमात्मानं प्रतिपादयति द्वाभ्याम्-
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इंद्रादिरूपेण अहमेव वेद्यः ईज्यः अस्मि । उपासनातादात्म्येन अहमेव वेद्यः ज्ञानेन अंतर्यामितया अहमेव वेद्यः सर्वस्वरूपेण ममैव विद्यमानत्वात् । कर्मभिः चित्तशुद्धिद्वारा उपासनया ऐकाग्र्यं संपाद्य ज्ञानेन अहं आत्मतया वेद्य इत्यर्थः । अहं वेदांतकृत् अस्मि । वेदनेन ज्ञानेन युक्ताः वेदाः वेदा एव अंताः सृष्टिस्थितिसंहारनिर्णयाः वेदांताः वेदांतान् करोतीति वेदांतकृत् । यद्वा वेदैः सर्वार्थप्रकाशकैः अंताः निर्णयाः वेदांताः वेदांतान् कृंतति भिनत्तीति वेदांतकृत् स्वकृतमर्यादासंरक्षणाय पृथक् करोतीति वेदांतकृत् अहमेव । यद्वा वेदाः साधनसाध्यादिविभागेन प्रवृत्तिद्योतकाः च अंताः अविद्यानाशेन तत्कार्यसाधनसाध्यविभागद्योतकाः वेदांताः वेदांतान् कृंतति नाशयति रज्ज्वां सर्पवत् आत्मनि विलापयतीति वेदांतकृत् अहमेव । किंच अहं वेदविदेव वेत्तीति वित् सर्वज्ञः वेदेभ्यः वित् सर्वज्ञः वेदवित् अहं अस्मि ।  
+इदानीं उत्तमाधिकारिणं उद्दिश्य शोधिततत्त्वंपदयोः एकार्थनिष्ठत्वेन स्वरूपलक्षणं दर्शयति त्रिभिः । द्वाविमाविति । लोके व्यवहारभूमौ इमौ वक्ष्यमाणौ द्वौ द्विसंख्याकौ पुरुषौ स्तः । द्वौ कौ । क्षरः चेत्यपरं अक्षरः तावेव क्षराक्षरावेव विभागेन दर्शयति । उक्तयोः पुरुषयोः मध्ये यः एकः त्वंपदवाच्यः पुरुषः क्षरः परिच्छिन्नोपाधित्वात् क्षरतीति क्षरः सर्वाणि समस्तानि भूतानि ब्रह्मादिस्थावरांतानि शरीराणि
 </details>
 </details>
 
@@ -2003,25 +2113,72 @@ And I am seated in the hearts of all: from Me are memory, knowledge, as well as 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥15.15॥ वेदनिर्णयात्मिका मीमांसा वेदान्ताः। तथा च सामवेदे
-प्राचीनशालाश्रुतिः -- स वेदान्तकृत्स कालकः इति स ह्येव युक्तिसूत्रकृत्स
-कालकः।
+॥15.15॥ वेदनिर्णयात्मिका मीमांसा वेदान्ताः। तथा च सामवेदे प्राचीनशालाश्रुतिः -- स वेदान्तकृत्स कालकः इति स ह्येव युक्तिसूत्रकृत्स कालकः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥15.15॥ वेदान्तकृदित्युपनिषदां कर्तेत्यन्यथाप्रतीतिनिरासार्थमाह --
-**वेदे**ति। वेदो वेदार्थः तस्यान्तो निर्णयस्तदात्मिका।
-तादर्थ्यात्ताच्छब्द्यं मीमांसा ब्राह्मी तस्याः कर्तेति शेषः। कुत एतत्
-इत्यत आह -- **तथा चे**ति।
-युक्तिसूत्रकृद्वेदार्थनिर्णयार्थयुक्तिसूचकवाक्यकृत्। स कालक इति
-द्वितीयेन कलधातोर्ज्ञानाद्यर्थतया
-प्रसिद्धत्वान्निगदव्याख्यानमेतदित्याचष्टे।
+॥15.15॥ वेदान्तकृदित्युपनिषदां कर्तेत्यन्यथाप्रतीतिनिरासार्थमाह -- **वेदे**ति। वेदो वेदार्थः तस्यान्तो निर्णयस्तदात्मिका। तादर्थ्यात्ताच्छब्द्यं मीमांसा ब्राह्मी तस्याः कर्तेति शेषः। कुत एतत् इत्यत आह -- **तथा चे**ति। युक्तिसूत्रकृद्वेदार्थनिर्णयार्थयुक्तिसूचकवाक्यकृत्। स कालक इति द्वितीयेन कलधातोर्ज्ञानाद्यर्थतया प्रसिद्धत्वान्निगदव्याख्यानमेतदित्याचष्टे।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+इति श्रीआदानन्दतीर्थभगवत्पादाचार्यविरचिते श्रीमद्भगवद्गीतातात्पर्यनिर्णये पञ्चदशोऽध्यायः ॥
+
+॥ अथ षोडशोऽध्यायः ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 - And I am seated in the heart of every being; from Me proceed memory, perception and misapprehension; what is by all the Vėdas made known is I alone; He who has made known the conclusions of the Vedas is Myself; I alone possess the full knowledge of what the Vedas import.
+
+V. He who has made known the conclusions of the Vedas: the author of the Brahma Sutra, Vyasa. By all the Vedas: in their primary and comprehensive sense. (15)
+
+A. The following show that Sri Krishna is the most exalted (Supreme Being).
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+आपातत ऐक्योक्तिवत् प्रतीयमानस्ववचनानां स्वयमेवार्थमाह – सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च । वेदैश्च सर्वै- रहमेव वेद्यो वेदान्तकृद्वेदविदेव चाहम्’ इति ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+‘अन्तोऽस्त्री निश्चये नाशे’ इति विश्वोक्तेराह– अन्तो निर्णय इति ॥ १५ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+‘मीमांसा मेयशेधनम्’ इत्युक्तत्वेन वेदरूपशब्दनिर्णयाकत्वा-भावादाह– वेदो वेदार्थ इति ॥ ‘मीमांसा त्रिविधा ज्ञेया ब्राह्मी दैवी च कार्मिकी’ इति वचनेन मीमांसायास्त्रैविध्याद् अत्र कर्ममीमांसादिग्रहणे तस्या जैमिन्यादिकृतत्वेन व्यासकृतत्वा-भावादाह– ब्राह्मीति ॥ कर्तेति ॥ ‘व्यासरूपेण’ इति शेषः । ‘स एव व्यासरूपेण वेदान्तकृदुदाहृतः’ इति तात्पर्योक्तेरिति ध्येयम् । निगदेति ॥ निगदनम् उच्चारणमेव तद्व्याख्यानमित्यर्थः । तथा च ‘कल ज्ञाने’ इत्यादिधातोज्ञ•तृत्वादिना कालः, स्वार्थे कः । तथा च ‘काल एव कालकः’ इति स्पष्टमिति द्रष्टव्यम् ॥ १५ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘अयं वेदः’ इति निर्णये, ‘अयम् ऋग्वेदः’, ‘अयं यजुर्वेदः’ इत्यादिनिर्णये वा न मीमांसोपयाग इत्यतो भाष्यगतवेदशब्दविवक्षितार्थमाह– वेदो वेदार्थ इति ॥ ‘अन्तोऽस्त्री निश्चये नाशे’ इत्यभिधानाद् ‘उभयोरपि दृष्टोऽन्तः’ इत्यत्र ‘अन्तो निर्णयः’ इति भाषणाच्चाह– अन्तो निर्णय इति ॥ मीमांसाया वेदार्थनिर्णयरूपत्वाभावादाह– तादर्थ्यादिति ॥ निर्णयप्रयोजनकत्वान् निर्णयशब्दार्थत्वमित्यर्थः । मुख्यो वेदार्थो हि भगवान् , तन्निर्णयात्मकत्वं च न कर्ममीमांसादेः, इत्यतोऽत्र मीमांसाशब्दविवक्षितार्थमाह– ब्राह्मीति ॥ ‘तस्या मीमांसायाः कर्ता’ इति वदन् मीमांसा वेदान्तः, तस्याः कर्ता वेदान्तकृद् इति भाष्यशेषो निरूपणीय इत्यभिसन्धत्ते । ‘युक्तिसूत्रकृत्’ इत्यत्र ‘युक्तीनां सूत्राणां कर्ता’ इति प्रतीतिनिरासायार्थमाह– वेदार्थेति ॥ युक्तिसूचकं च वाक्यं ब्रह्ममीमांसैव । तस्या एव ‘आकाशस्तल्लिङ्गात्’ इत्यादिसूत्ररूपाणाम् आकाशादिशब्दानां वेदमुख्यार्थभगवद्ग्रहणे परोवरीयस्त्वादियुक्तिसूचकवाक्यत्वादिति भावः । व्यासस्य ब्रह्मसूत्रकर्तृत्वाद् ‘अहं कर्ता’ इति कथं गीताचार्य उपदिशति इति शङ्का ‘स एव व्यासरूपेण वेदान्तकृदुदाहृतः’ इति प्रमाणोदाहरणेनोत्तरप्रस्थाने परिहृता ।
+
+ननु वेदान्तकृच्छब्द इव कालकशब्दोऽपि श्रुतावुपात्तः किमिति न व्याख्यातः पुनरुक्तश्च इत्यतस् तदभिप्रायमाह– स कालक इति द्वितीयेनेति ॥ पुनरनुवादेनेत्यर्थः । ‘कलधातोः’ इति वदन् कलधातुः पचाद्यजन्तः । कलयति जानातीति कलः, स एव प्रज्ञादित्वात् कालः, स एव कालकः, स्वार्थे कः, ‘ज्ञाता’ इत्यर्थ इत्यभिसन्धत्ते । ‘ज्ञानाद्यर्थत्वात्’ इत्यत्रादिशब्दार्थः ‘कालोऽस्मि लोकक्षयकृत् प्रवृद्धः’ इत्यत्र भाष्य एव स्फुटः । भावप्रदीपिकायां तु ‘कालकोऽ-ज्ञानहारी’ इति व्याख्यातम् । निगदव्याख्यानं निगदः पाठः, स एव व्याख्यानम् अर्थकथनं यस्य तत् तथा । एतत् कालकपदमित्यर्थः ॥ १५ ॥
+
+**गीताक्षरार्थस्तु** किञ्च सर्वस्य प्राणिजातस्य हृदि अन्तर्यामितया सन्निविष्टो ऽस्मि । मत्तः ‘पञ्चम्यास्तसिल्’। मद् एव स्मृतिः पूर्वानुभूतार्थविषया प्रतीतिर् ज्ञानम् अनुभवः, स्मृतिज्ञानयोर् अपोहनम् अपगमनं प्रमोषश्च भवति । अपोहनं विपरीतप्रत्यय इत्यपि आहुः । सर्वैर्वेदैरहमेव परममुख्यया वृत्त्या वेद्यो ज्ञातव्यः । वेदान्तकृद् वेदस्य अन्तो वेदान्तः, करोतीति कृत्, वेदान्तस्य कृद् वेदान्तकृद् इत्यत्र वेदशब्देन वेदार्थो गृह्यते । अन्तशब्देन निर्णयवचनेन निर्णायकग्रन्थः, तादर्थ्यात् ताच्छब्द्यम् । तथा च वेदार्थनिर्णायकमीमांसा वेदान्तशब्दार्थः, तस्याः कर्ता व्यासरूपेणाहमेवेति स तथोच्यते । वेदविद् वेदार्थस्य वेदिता च अहमेव मुख्यः ॥१५॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+‘हि’इत्यन्तप्रतीकं गृहीत्वा ‘स हि’ इत्यादिना ‘वेदान्तकृत्’ इत्येतावदेव व्याख्यातम् । ‘स कालकः’ इत्येतत्कुतो न व्याख्यातम् इत्यत आह– स कालक इति द्वितीयेनेति ॥ ‘इत्याचष्टे’ इत्यन्वयः ॥ १५ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+वेदान्तकृद् इत्यस्यार्थमुपनिषत्कर्तेति प्रतीतिनिरासाय सप्रमाणकमाह– वेदेति । कालकोज्ञानहारी ॥ १५ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+स एव व्यासरूपेण वेदान्तकृदुदाहृतः ॥ १५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सर्वस्य चतुर्विधप्राणिसमूहस्य हृदि नियामकत्वेन स्थितः सर्वान्तर्यामीत्यर्थः। ततश्च मत्तः एव हेतोः स्मृतिः एतज्जन्मनि पूर्वानुभूतार्थविषयका वृत्तिः, योगिनां च जन्मान्तरानुभूतार्थविषयकाऽपि। तथा ज्ञानं विषयेन्द्रियसंयोगजं भवति। योगिनां च देशकालविप्रकृष्टविषयकमपि। एवं कामक्रोधशोकादिव्याकुलचेतसाम् अपोहनं स्मृतिज्ञानयोरपायश्च मत्त एव भवति। कार्यमात्रजनकत्वात् सर्वान्तर्यामित्वाच्चाहमेव सर्वोत्तम इत्युक्त्वा, सर्ववेदवेद्योऽप्यहमेवेत्याह - वेदैश्च सर्वैः इन्द्रचन्द्ररुद्रादिपरतया प्रतीयमानैः अहमेव वेद्यः सकलप्रवृत्तिनिमित्तानां परमैश्वर्यादीनां मयि सत्वात्। वेदान्तकृत् वेदान्तः फलं तत्कृत् फलदाता। व्यासरूपेण वेदान्तार्थनिर्णायकब्रह्ममीमांसाशास्त्रकर्ताऽप्यहमेवेति वा' वेदविच्चाहमेव। अन्यपरतया प्रतीयमानोऽपि यो वेदः स मुख्यवृत्त्या मामेव वदतीति निगूढं वेदार्थमहमेव जानामि। मत्प्रसादादन्योऽपि जानातीत्यर्थः। पुरुषोत्तमत्वं मुमुक्षुज्ञेयमाह - द्वाविति॥ माहात्म्यं नन्दपुत्रस्य प्रमाणैः प्रतिपादितम्। शक्नुवन्ति न ये सोढुं तेऽक्षयं नरकं गताः॥ देवासुरस्वभावौ द्वौ निमित्ते बन्धमोक्षयोः। अपृष्टः कृपया ब्रूते षोडशे तु रमापतिः॥ पूर्वाध्याये ‘अधश्च मूलान्यनुसन्ततानि कर्मानुबन्धीनि मनुष्यलोके’ इत्यत्र मनुष्यदेहे प्राचीनकर्मानुसारेण व्यज्यमाना वासनाः संसारस्यावान्तरमूलत्वेनोक्तास्ताश्च दैव्यासुरी राक्षसी चेति प्राणिनां प्रकृतयो नवमे सूचिताः। ज्ञानसाधनानुष्ठानार्थं ‘निर्मान ॥ ’ इत्यादि देकस्वभावोऽर्थत उक्तः। ‘यतन्तोऽप्यकृतात्मानः’ इत्यासुरश्च। तत्र वेदबोधितकर्मात्मज्ञानोपायानुष्ठानप्रवृत्तिहेतुः सात्त्विकी शुभवासना दैवी प्रकृतिरित्युच्यते। एवं वैदिकनिषेधातिक्रमेण स्वभावसिद्धरागद्वेषानुसारिसर्वानर्थहेतुप्रवृत्तिहेतुभूता राजसी तामसी चासुरवासनाऽऽसुरी राक्षसी च प्रकृतिरुच्यते। तत्र च विषयभोगप्राधान्ये रागप्राबल्यादासुरित्वम्, हिंसाप्राधान्येन द्वेषप्राबल्याद्राक्षसीत्वमिति विवेकः। सम्प्रति तु शास्त्रानुसारेण तद्विहितप्रवृत्तिहेतुभूता सात्त्विकी शुभवासना दैवी सम्पत्। शास्त्रातिक्रमेण तन्निषिद्धप्रवृत्तिहेतुभूता राजसी तामसी चाशुभवासना राक्षस्यासुरयोरेकीकरणेनासुरी सम्पद्दिति द्वैराश्येन प्रतिपादयितुं षोडशाध्याय आरभ्यते। तत्रादौ ज्ञानसाधनत्वेनाभ्यर्हितत्वादैवीसम्पदाह -अभयमित्यादि॥
 </details>
 </details>
 
@@ -2032,14 +2189,12 @@ And I am seated in the hearts of all: from Me are memory, knowledge, as well as 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥15.15॥ अत एव बोध्यरूपतामुक्त्वा तद्बोध्यस्वरूपपृष्टपतितस्वातन्त्र्यबोधस्वभावमात्मानं परस्वभावं परमेश्वररूपं +++(;N परमेश्वरस्वरूपं)+++ सर्वज्ञानस्वतन्त्रं सर्वकर्तारं दर्शयितुमाह -- सर्वस्येति। सर्वस्य वेद्यस्य यत् हृत् समस्ताहरणस्वतन्त्रबोधस्वभावं; तत्र अहमिति यो विमर्शः तत एव अपूर्वाभासनामयं ( अपूर्वावभासना -- ) ज्ञानं विश्वमहासृष्टिरूपम् अयं घट एव इति सर्वात्मकभावखण्डनासारं विकल्पज्ञानात्मकमपोहनं +++(;N विकल्पनाज्ञाना
--- )+++ पाशवसृष्टिरूपमायामयप्रमात्रुचितम् स्मरणं च संस्कारशेषतां नीतस्य
-संहृतस्य पुनरवभासनात्मकमिति। इयता समस्तज्ञानानि संहृतानि इति सर्वज्ञतापूर्वकं स्वातन्त्र्यरूपं कर्तृत्वमुक्तम्। सर्वैरिति -- संभूय किल सर्वशास्त्राणां परमेशतत्त्वमेव निरूप्यम्। वेदवेदान्तकर्तृत्वेन कर्मफलतत्संबन्धादिद्वारतया अशेषविशेषनिर्माणे; तदुन्मूलनेन पुनः स्वरूपप्रतिष्ठापने ( -- प्रतिष्ठा भगवत एव) भगवत एव स्वातन्त्र्यमिति विश्वकर्तृत्वमुक्तम्। अन्ये तु अपोहनम् अनेन अकृतेन +++(S;;N अन्येनाकृतेनेदं)+++ इदं भवति इति व्यतिरेकबुद्धिः। वेदान्तं करोति इत्यात्मसाद्भावेन +++(;N सद्भावेन)+++। एवं +++(N एतं)+++ वेदम्।
+॥15.15॥ अत एव बोध्यरूपतामुक्त्वा तद्बोध्यस्वरूपपृष्टपतितस्वातन्त्र्यबोधस्वभावमात्मानं परस्वभावं परमेश्वररूपं +++(;N परमेश्वरस्वरूपं)+++ सर्वज्ञानस्वतन्त्रं सर्वकर्तारं दर्शयितुमाह -- सर्वस्येति। सर्वस्य वेद्यस्य यत् हृत् समस्ताहरणस्वतन्त्रबोधस्वभावं; तत्र अहमिति यो विमर्शः तत एव अपूर्वाभासनामयं ( अपूर्वावभासना -- ) ज्ञानं विश्वमहासृष्टिरूपम् अयं घट एव इति सर्वात्मकभावखण्डनासारं विकल्पज्ञानात्मकमपोहनं +++(;N विकल्पनाज्ञाना -- )+++ पाशवसृष्टिरूपमायामयप्रमात्रुचितम् स्मरणं च संस्कारशेषतां नीतस्य संहृतस्य पुनरवभासनात्मकमिति। इयता समस्तज्ञानानि संहृतानि इति सर्वज्ञतापूर्वकं स्वातन्त्र्यरूपं कर्तृत्वमुक्तम्। सर्वैरिति -- संभूय किल सर्वशास्त्राणां परमेशतत्त्वमेव निरूप्यम्। वेदवेदान्तकर्तृत्वेन कर्मफलतत्संबन्धादिद्वारतया अशेषविशेषनिर्माणे; तदुन्मूलनेन पुनः स्वरूपप्रतिष्ठापने ( -- प्रतिष्ठा भगवत एव) भगवत एव स्वातन्त्र्यमिति विश्वकर्तृत्वमुक्तम्। अन्ये तु अपोहनम् अनेन अकृतेन +++(S;;N अन्येनाकृतेनेदं)+++ इदं भवति इति व्यतिरेकबुद्धिः। वेदान्तं करोति इत्यात्मसाद्भावेन +++(;N सद्भावेन)+++। एवं +++(N एतं)+++ वेदम्।
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-15.15 Sarvasya etc. The heart (core) of all obejcts is the Awareness which has the freedom of drawing in all \[beings within itself\] In it exists \[as identical with it\] the I-consciousness. From This are born (1) the faculty knowing, which is illumining anything new - a faculty which is (hence) in the form the mighty creation of the universe; (2) he faculty of differentiating, like fancying 'This is nothing but a pot', which fancying is in essence a sort of limiting Its status of being everything; which is suitable for the perceiver, full-of-Illusion in the form of creating a bonded Soul; and (3) also the faculty of remembrance which is the faculty of reilluminating what has been reduced ot mental impression and has been \[thus\] with-drawn. These \[three\] are inclusive of all \[sorts of\] knowledge. Thus \[the Lord's primary\] doership, which is nothing but the sovereignty of will and which presupposes His ominscience, has been taught \[in this verse here\]. By means of all \[the Vedas\] etc. : Indeed nothing, but the Supreme Lord is to be explained and proved by all the scriptures. \[The description of the Lord\] as the author of the Vedas and the ends of the Vedas (Upanisads) amounts to say this :- The Bhagavat alone has got the sovereign freedom in creating the entire universe, through the medium for the actions, their results, their \[mutual\] connections etc., and in re-establishing it on His (or its) own nature after rooting it out. Thus the Lord's creatorship with regard to the universe is explained. Others say : The word apohanam denotes the faculty of excluding (viz), 'This results from this non-performance.' \[Again Vedantakrt\] means : 'He effects the final part of the Vedas' i.e৷৷ by absorbing them into Himself. Similarly \[with\] 'the Vedas' too.
+15.15 Sarvasya etc. The heart (core) of all obejcts is the Awareness which has the freedom of drawing in all \[beings within itself\] In it exists \[as identical with it\] the I-consciousness. From This are born (1) the faculty knowing, which is illumining anything new - a faculty which is (hence) in the form the mighty creation of the universe; (2) he faculty of differentiating, like fancying 'This is nothing but a pot', which fancying is in essence a sort of limiting Its status of being everything; which is suitable for the perceiver, full-of-Illusion in the form of creating a bonded Soul; and (3) also the faculty of remembrance which is the faculty of reilluminating what has been reduced ot mental impression and has been \[thus\] with-drawn. These \[three\] are inclusive of all \[sorts of\] knowledge. Thus \[the Lord's primary\] doership, which is nothing but the sovereignty of will and which presupposes His ominscience, has been taught \[in this verse here\]. By means of all \[the Vedas\] etc. : Indeed nothing, but the Supreme Lord is to be explained and proved by all the scriptures. \[The description of the Lord\] as the author of the Vedas and the ends of the Vedas (Upanisads) amounts to say this :- The Bhagavat alone has got the sovereign freedom in creating the entire universe, through the medium for the actions, their results, their \[mutual\] connections etc., and in re-establishing it on His (or its) own nature after rooting it out. Thus the Lord's creatorship with regard to the universe is explained. Others say : The word apohanam denotes the faculty of excluding (viz), 'This results from this non-performance.' \[Again Vedantakrt\] means : 'He effects the final part of the Vedas' i.e. by absorbing them into Himself. Similarly \[with\] 'the Vedas' too.
 </details>
 </details>
 
@@ -2050,57 +2205,12 @@ And I am seated in the hearts of all: from Me are memory, knowledge, as well as 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥15.15॥ तेषां च सर्वभूतजातस्य परमपुरुषसामानाधिकरण्यनिर्देशे हेतुमाह --
-सर्वस्येति। तेषा च सर्वभूतजातस्य चेति। सर्वस्य
-सकलप्रवृत्तिहेतुज्ञानोदयदेशे हृदि सर्वं स्वसङ्कल्पेन नियच्छन्नहमात्मतया
-सन्निविष्टः अन्तःप्रविष्टः शास्ता जनानां सर्वात्मा
-\[चित्त्यु.11।2तै.आ.3।11\] यः पृथिव्यां तिष्ठन् \[बृ.उ.3।7।3\] य आत्मनि
-तिष्ठन् \[श.प.ब्रा.14।6\] इत्यादिश्रुतेः। अतो मत्तः सर्वेषां स्मृतिः
-पूर्वानुभूतविषयसंस्कारमात्रजं ज्ञानं; ज्ञानमिन्द्रियलिङ्गागमयोगजो
-वस्तुनिश्चयः; सोऽपि मत्तः अपोहनं तयोः प्रमोषश्च मत्तः; ब्रह्मवादे स्वत
-एव सर्वसत्त्वात्। अपोहनमज्ञाननिवृत्तिरिति केचित्। यद्वा अपकृष्टमूहनं इदं
-प्रमाणमित्थं प्रवृर्त्तितुमर्हतीति
-प्रमाणप्रवृत्त्यर्हताविषयसामग्र्यादिनिरूपणजन्यं प्रमाणानुग्राहकं
-ज्ञानम्; तच्चापि मत्त एव। यतो वेदैश्च सर्वैरहमेव सर्वात्मना वेद्यः।
-ब्रह्मवादेऽग्निसोमसूर्यवाय्विन्द्रादीनां मदन्तर्यामिकत्वेन
-मद्रूपत्वात्तत्प्रतिपादनपरोऽपि वेदो मामेवाह सर्वम्। न च
-वेदान्तभूतैरुपनिषद्भिरेक एव प्रतिपाद्यते सर्वापवादमुखेनेति वाच्यम्;
-सर्वापवादमुखेन प्रतिपादनस्य जीवकल्पितत्वात्। न हि वेदान्तं
-सर्ववेदनिर्णयसिद्धान्तं मत्तोऽन्यः कोऽपि जानाति; मयैव
-कृष्णद्वैपायनात्मना ब्रह्मवादानुसारेण जीवकल्पिताध्यारोपवादनिरसनद्वारा
-तत्त्वनिश्चयादित्यर्थः। किमध्यारोपणमपोहनं च जीवकल्पितं न वा इति
-विचारणीयम्। अन्त्ये श्रुतिविरोधः; आद्ये इष्टापत्तिः; भगवत्कृतत्वे जगतः
-अलीकत्वस्यावचनीयत्वात्। विपरीतकल्पना च जीवकृतेति सिद्धान्तः; यत्तु
-माययैवेत्युच्यते तत्तु ब्रह्मवादे मायाऽपि न ततोऽन्यत्तत्त्वमिति
-समाधेयम्; सूत्रभाष्ये मायायाः पृथक्तया निरासनात्। आनुमानिकमप्येकेषामिति
-चेत् \[ब्र.सू.1।4।1\] इत्यादौ। तत्र चाव्यक्तस्यैवाक्षर इति नामोक्तम्।
-ब्रह्मवादे क्षरोऽक्षरस्तदतीत इत्येव स्वयं रमते स एव च सर्वशक्तिमान्
-स्वाज्ञाकारिणीं स्वतः पृथग्भावितां स्वीयमायां स्वभावकर्मसंज्ञां वा
-सदंशभूतां चिदंशभूतेषु क्षरेषु संयोजयति रमणार्थं; तदा प्रवाहः सिद्ध्यति
-अक्षरात्मत्वज्ञानतत्साधनशक्त्युदयनद्वारा रमणार्थं मर्यादा केवलं
-क्षराक्षरातीतस्वरूपप्रपञ्चेन रमणार्थं सृष्टेषु स्वप्रतिबिम्बभूतेषु तु
-भक्त्यात्मसु स नित्यं रममाण एवात्मारम इति
-पुष्टिरितिवेदान्तकृद्वेदार्थविदेव चाहं; नान्यः इत्युक्त्या मत्त एव
-सर्ववेदान्तानां सारमर्थं,शृण्विति पूर्वोक्तस्य सर्वस्य भाष्यमाभाष्यते
-भगवता भाष्यरूपत्त्वादस्याध्यायषट्कस्य।
+॥15.15॥ तेषां च सर्वभूतजातस्य परमपुरुषसामानाधिकरण्यनिर्देशे हेतुमाह -- सर्वस्येति। तेषा च सर्वभूतजातस्य चेति। सर्वस्य सकलप्रवृत्तिहेतुज्ञानोदयदेशे हृदि सर्वं स्वसङ्कल्पेन नियच्छन्नहमात्मतया सन्निविष्टः अन्तःप्रविष्टः शास्ता जनानां सर्वात्मा \[चित्त्यु.11।2तै.आ.3।11\] यः पृथिव्यां तिष्ठन् \[बृ.उ.3।7।3\] य आत्मनि तिष्ठन् \[श.प.ब्रा.14।6\] इत्यादिश्रुतेः। अतो मत्तः सर्वेषां स्मृतिः पूर्वानुभूतविषयसंस्कारमात्रजं ज्ञानं; ज्ञानमिन्द्रियलिङ्गागमयोगजो वस्तुनिश्चयः; सोऽपि मत्तः अपोहनं तयोः प्रमोषश्च मत्तः; ब्रह्मवादे स्वत एव सर्वसत्त्वात्। अपोहनमज्ञाननिवृत्तिरिति केचित्। यद्वा अपकृष्टमूहनं इदं प्रमाणमित्थं प्रवृर्त्तितुमर्हतीति प्रमाणप्रवृत्त्यर्हताविषयसामग्र्यादिनिरूपणजन्यं प्रमाणानुग्राहकं ज्ञानम्; तच्चापि मत्त एव। यतो वेदैश्च सर्वैरहमेव सर्वात्मना वेद्यः। ब्रह्मवादेऽग्निसोमसूर्यवाय्विन्द्रादीनां मदन्तर्यामिकत्वेन मद्रूपत्वात्तत्प्रतिपादनपरोऽपि वेदो मामेवाह सर्वम्। न च वेदान्तभूतैरुपनिषद्भिरेक एव प्रतिपाद्यते सर्वापवादमुखेनेति वाच्यम्; सर्वापवादमुखेन प्रतिपादनस्य जीवकल्पितत्वात्। न हि वेदान्तं सर्ववेदनिर्णयसिद्धान्तं मत्तोऽन्यः कोऽपि जानाति; मयैव कृष्णद्वैपायनात्मना ब्रह्मवादानुसारेण जीवकल्पिताध्यारोपवादनिरसनद्वारा तत्त्वनिश्चयादित्यर्थः। किमध्यारोपणमपोहनं च जीवकल्पितं न वा इति विचारणीयम्। अन्त्ये श्रुतिविरोधः; आद्ये इष्टापत्तिः; भगवत्कृतत्वे जगतः अलीकत्वस्यावचनीयत्वात्। विपरीतकल्पना च जीवकृतेति सिद्धान्तः; यत्तु माययैवेत्युच्यते तत्तु ब्रह्मवादे मायाऽपि न ततोऽन्यत्तत्त्वमिति समाधेयम्; सूत्रभाष्ये मायायाः पृथक्तया निरासनात्। आनुमानिकमप्येकेषामिति चेत् \[ब्र.सू.1।4।1\] इत्यादौ। तत्र चाव्यक्तस्यैवाक्षर इति नामोक्तम्। ब्रह्मवादे क्षरोऽक्षरस्तदतीत इत्येव स्वयं रमते स एव च सर्वशक्तिमान् स्वाज्ञाकारिणीं स्वतः पृथग्भावितां स्वीयमायां स्वभावकर्मसंज्ञां वा सदंशभूतां चिदंशभूतेषु क्षरेषु संयोजयति रमणार्थं; तदा प्रवाहः सिद्ध्यति अक्षरात्मत्वज्ञानतत्साधनशक्त्युदयनद्वारा रमणार्थं मर्यादा केवलं क्षराक्षरातीतस्वरूपप्रपञ्चेन रमणार्थं सृष्टेषु स्वप्रतिबिम्बभूतेषु तु भक्त्यात्मसु स नित्यं रममाण एवात्मारम इति पुष्टिरितिवेदान्तकृद्वेदार्थविदेव चाहं; नान्यः इत्युक्त्या मत्त एव सर्ववेदान्तानां सारमर्थं,शृण्विति पूर्वोक्तस्य सर्वस्य भाष्यमाभाष्यते भगवता भाष्यरूपत्त्वादस्याध्यायषट्कस्य।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥15.15॥ नन्वेवं प्राणिमात्रस्य भगवद्रूपाग्निपाचितान्नपोषात्
-केषाञ्चिद्भगवत्स्मरणं केषाञ्चिदस्मरणादिकं च कथं इत्यत आह -- सर्वस्य
-चेति। चकारोऽपिशब्दार्थे। सर्वस्यापि अहं हृदि प्रेरकत्वेनेश्वररूपेण
-प्रविष्टः तिष्ठामीत्यर्थः। ततः किं अत आह -- मत्तः
-प्रविष्टात्मकत्वान्मद्विचित्रेच्छया स्मृतिः
-पूर्वानुभूतमत्स्वरूपस्मरणपुष्ट्या तदुद्धारार्थम्। तथैव मुक्तिदानेच्छया
-ज्ञानम्। च पुनः। मोहोत्पादनेन नरकादियातनेच्छया अपोहनं स्मृतिज्ञानयोः
-प्रमोषो विस्मरणमित्यर्थः। भवतीति शेषः। ननु वेदास्तु
-शब्दात्मकास्तदध्ययनेन सूत्रैः गुरूक्तप्रकारेण च कथं न ज्ञानोदयः इत्यत
-आह। सर्वैः काण्डद्वयात्मकैर्वेदैरहमेव वेद्यः ज्ञेयः। अतो मदिच्छयैव
-वेदशब्दानां मद्वाक्यरूपाणामलौकिकानामर्थप्रकाशः; नान्यथेत्यर्थः।
-वेदान्तकृत् सूत्रप्रदर्शनेन सम्प्रदायप्रवर्त्तको व्यासादिरूपो
-गुरुरहमेवेत्यर्थः। च पुनः अहमेव वेदवित् तदुक्तप्रकारेण शिष्यादिहृदयस्थो
-ज्ञानप्रकाशेन ज्ञानवानित्यर्थः। अतो न वेदादिभिरपि ज्ञानमिति भावः।
+॥15.15॥ नन्वेवं प्राणिमात्रस्य भगवद्रूपाग्निपाचितान्नपोषात् केषाञ्चिद्भगवत्स्मरणं केषाञ्चिदस्मरणादिकं च कथं इत्यत आह -- सर्वस्य चेति। चकारोऽपिशब्दार्थे। सर्वस्यापि अहं हृदि प्रेरकत्वेनेश्वररूपेण प्रविष्टः तिष्ठामीत्यर्थः। ततः किं अत आह -- मत्तः प्रविष्टात्मकत्वान्मद्विचित्रेच्छया स्मृतिः पूर्वानुभूतमत्स्वरूपस्मरणपुष्ट्या तदुद्धारार्थम्। तथैव मुक्तिदानेच्छया ज्ञानम्। च पुनः। मोहोत्पादनेन नरकादियातनेच्छया अपोहनं स्मृतिज्ञानयोः प्रमोषो विस्मरणमित्यर्थः। भवतीति शेषः। ननु वेदास्तु शब्दात्मकास्तदध्ययनेन सूत्रैः गुरूक्तप्रकारेण च कथं न ज्ञानोदयः इत्यत आह। सर्वैः काण्डद्वयात्मकैर्वेदैरहमेव वेद्यः ज्ञेयः। अतो मदिच्छयैव वेदशब्दानां मद्वाक्यरूपाणामलौकिकानामर्थप्रकाशः; नान्यथेत्यर्थः। वेदान्तकृत् सूत्रप्रदर्शनेन सम्प्रदायप्रवर्त्तको व्यासादिरूपो गुरुरहमेवेत्यर्थः। च पुनः अहमेव वेदवित् तदुक्तप्रकारेण शिष्यादिहृदयस्थो ज्ञानप्रकाशेन ज्ञानवानित्यर्थः। अतो न वेदादिभिरपि ज्ञानमिति भावः।
 </details>
 </details>
 
@@ -2110,12 +2220,45 @@ And I am seated in the hearts of all: from Me are memory, knowledge, as well as 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥15.15॥ किंच **-- सर्वस्येति।** सर्वस्य प्राणिजातस्य हृदि
-सम्यगन्तर्यामिरूपेण प्रविष्टोऽहम्। अतश्च मत्त एव हेतोः प्राणिमात्रस्य
-पूर्वानुभूतार्थविषया स्मृतिर्भवति। ज्ञानं च विषयेन्द्रियसंयोगजं भवति।
-अपोहनं च तयोः प्रमोषो भवति। वेदैश्च सर्वैस्तत्तद्देवतादिरूपेणाहमेव
-वेद्यः। वेदान्तकृत्तत्संप्रदायप्रवर्तकश्च ज्ञानदो गुरुरहमित्यर्थः।
-वेदविदेव च वेदार्थविदहमेव।
+॥15.15॥ किंच **-- सर्वस्येति।** सर्वस्य प्राणिजातस्य हृदि सम्यगन्तर्यामिरूपेण प्रविष्टोऽहम्। अतश्च मत्त एव हेतोः प्राणिमात्रस्य पूर्वानुभूतार्थविषया स्मृतिर्भवति। ज्ञानं च विषयेन्द्रियसंयोगजं भवति। अपोहनं च तयोः प्रमोषो भवति। वेदैश्च सर्वैस्तत्तद्देवतादिरूपेणाहमेव वेद्यः। वेदान्तकृत्तत्संप्रदायप्रवर्तकश्च ज्ञानदो गुरुरहमित्यर्थः। वेदविदेव च वेदार्थविदहमेव।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/15_puruShottama-yogaH/15_sarvasya_chAham.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+यस्माद् अहम् एव वेदवित् तस्मात् सर्व-वेदार्थ-निष्कर्षं सङ्क्षेपेण ब्रवीमि शृणु इत्य् आह द्वाव् इमाव् इति त्रिभिः । लोके चतुर्दश-भुवनात्मके जड-प्रपञ्चे इमौ द्वौ पुरुषौ चेतनौ स्तः । कौ ताव् अत आह क्षरं स्व-स्वरूपात् क्षरति विच्युतो भवतीति क्षरो जीवः । स्व-स्वरूपान् न क्षरतीत्य् अक्षर ब्रह्मैव । एतद् वै तद् अक्षरं गार्गि ब्राह्मणा विविदिषन्ति । इति श्रुतेः । अक्षरं ब्रह्म परमम् इति स्मृतेश् च अक्षर-शब्दो ब्रह्म-वाचक एव दृष्टः । क्षराक्षरयोर् अर्थं पुनर् विशदयति सर्वाणि भूतानि एको जीव एव अनाद्य्-अविद्यया स्वरूप-विच्युतः सन् कर्म-परतन्त्रः समष्ट्य्-आत्मको ब्रह्मादि-स्थावरान्तानि भूतानि भवतीत्य् अर्थः । जात्या वा एकवचनम् । द्वितीय-पुरुषो ऽक्षरस् तु कूटस्थ एकेनैव स्वरूपेणविच्युतिमता सर्व-काल-व्यापी । एकरूपतया तु यः काल-व्यापी स कूटस्थः इत्य् अमरः ॥१६॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+बादरायणात्मना निर्णीतं वेदार्थं सङ्क्षिप्याह द्वाव् इति । लोक्यते तत्त्वम् अनेन इति व्युत्पत्तेर् लोके वेदे । द्वौ पुरुषौ प्रथितौ इमाव् इति प्रमाण-सिद्धता सूच्यते । तौ काव् इत्य् आह क्षरश् चेति । शरीर-क्षरणात् क्षरो ऽनेकावस्थो बद्धो ऽचित्-संसर्गैक-धर्म-सम्बन्धाद् एकत्वेन निर्दिष्टः । अक्षरस् तद्-अभावाद् एकावस्थो मुक्तो ऽचिद्-वियोगैक-धर्म-सम्बन्धाद् एकत्वेन निर्दिष्टः । क्षराक्षरौ स्फुटयति सर्वाणि ब्रह्मादि-स्तम्बान्तानि भूतानि क्षरः । कूतस्थः सदिअकावस्थो मुक्तस् त्व् अक्षरः । एकत्व-निर्देशः प्राग्-उक्त-युक्तेर् बोध्यः । बहवो ज्ञान-तपसा इत्य् आदेः । इदं ज्ञानम् उपाश्रित्य इत्य् आदेश् च बहुत्व-सङ्ख्याकः सः ॥१६॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/15_puruShottama-yogaH/15_sarvasya_chAham.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं जगद्यात्रानिर्वाहकादित्यचन्द्रादीनां स्वविभूतित्वमभिधायेदानीं सर्वचेतनाचेतनवस्तुजातस्य भगवदायत्तत्वं स्वस्य च स्वतन्त्रत्वं सर्वधीप्रवर्तकत्वं सर्ववेदवेद्यत्वमाचार्यत्वं चाहसर्वस्य चेति । सर्वस्य ब्रह्मादिप्राणिमात्रस्य हृदि सम्यगन्तर्यामिरूपेण निविष्टः, अतो मत्त एव हेतोः सर्वस्य पूर्वानुभूतार्थविषया स्मृतिर्भवति । ज्ञानं विषयेन्द्रियसंयोगजो यथावस्तुविषयानुभवः । अपोहनं च स्मृतिज्ञानयोः प्रमोषो मत्त एव भवति । वेदैश्च सर्वैरहमेव वेद्यः । इन्द्राग्निसूर्यमित्रावरुणवाय्वादिप्रतिपादकैरपि वेदैस्च्रेएन् वेद्यः मम सर्वात्मत्वात् । तथा च श्रुतयः--ऽ सर्वे वेदा यत्पदमामनन्ति नामानि सर्वाणि यमाविशन्ति सर्वे वेदा यत्रैकीभवन्तिऽ इत्याद्याः । अत एवोक्तं महाभारते ऽएतमेके वद्न्त्यग्निं मरुतोऽन्ये प्रजापतिम् । इन्द्रमेके परे प्राणमपरे ब्रह्म शाश्वतम् ॥ ज्योतींषि शुक्लानि च यानि लोके त्रयो लोका लोकपालास्त्रयी च । त्रयोऽग्नयश्चाहुतयश्च पञ्च सर्वे देवा देवकीपुत्र एव ॥ नमामः सर्ववचसां प्रतिष्ठा यत्र शाश्वती । वासुदेवपरा वेदा वासुदेवपरा मखाः । वेदे रामायणे चैव पुराणे भारते तथा । आदावन्ते च मध्ये च हरिः सर्वत्र गीयते ऽ इत्यादिवाक्यान्यप्यनुसन्धेयानि । वेदान्तकृत् वेदानां नानाविधार्थप्रतिपादनपराणां परस्परं विरुद्धार्थतया संशये जाते अन्तकृत् अविरोधप्रकारेण निर्णयकर्ता सर्वगुरुर्वेदान्तसंप्रदायप्रवर्तकोऽहमेव । “नमो वेदान्तवेद्याय गुरवे बुद्धिसाक्षिणे” इति श्रुतेः । वेदविच्चाहमेव । सर्ववेदाविरुद्धार्थविदहमेव । नतु मत्तोऽन्यः स्वतन्त्रः कश्चिज्ज्ञातुं समर्थः । मन्निर्णीतार्थं मत्प्रसादान्मदभिधायिनं वेदं यो वेद सोऽपि वेदवित् । अतोऽन्यथा वेदार्थं यो वक्ति न स वेदविदिति भावः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+सर्वस्यापि प्राणिजातस्य अहमेव हृदि हृदयगुहायां सन्निविष्टोऽन्तर्यामिसर्वमपि मत्त एव मत्कारणादेव भवति । सर्वस्यास्य अहमेव कारणमामेव प्रतिपादयन्ति । अहमेव वेदान्तकृत् वेदान्तानामुपदेष्टा । वेदविदेव चाहं अहमेव सर्ववेदविदस्मि । सर्वव्यापकस्य मूर्तामूर्तरूपस्य परमात्मनो महत्त्वप्रशंसका
+
+वेदाः पर्णशब्देन प्रागेव निर्दिष्टाः । अत एवं अद्भुतशक्तिविशिष्टस्य परमात्मनो महिमातिशयं वर्णयन्तो वेदाः तत्स्वरूपविज्ञानाय परमप्रमाणस्थानीया वर्तन्ते ॥ १५ ॥
+</details>
 
 </details>
 
@@ -2126,14 +2269,12 @@ And I am seated in the hearts of all: from Me are memory, knowledge, as well as 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-15.15 And I am seated in the hearts of all. From Me are memory,
-knowledge and their removal also. Indeed I alone am to be known from all the Vedas. I bring about the fruition of the rituals of Vedas; I alone am the knower of the Vedas.
+15.15 And I am seated in the hearts of all. From Me are memory, knowledge and their removal also. Indeed I alone am to be known from all the Vedas. I bring about the fruition of the rituals of Vedas; I alone am the knower of the Vedas.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-15.15 And I am seated in the hearts of all. From Me are memory,
-knowledge and their loss. I alone am the object to be known through all the Vedas; I am also the originator of the Vedanta, and I Myself am the knower of the Vedas.
+15.15 And I am seated in the hearts of all. From Me are memory, knowledge and their loss. I alone am the object to be known through all the Vedas; I am also the originator of the Vedanta, and I Myself am the knower of the Vedas.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -2143,8 +2284,7 @@ knowledge and their loss. I alone am the object to be known through all the Veda
 
 <details><summary>शङ्करनारायणः</summary>
 
-15.15. I am entered (the Self-conciousness is felt) in the heart of all;
-from Me (this Self-consciousness) come the faculty of memory, the faculty of knowing, and also the faculty of differentiating; none but Me is to be known by means of all the Vedas and I am alone the author of the final part of the Vedas and also the author of the Vedas themselves.
+15.15. I am entered (the Self-conciousness is felt) in the heart of all; from Me (this Self-consciousness) come the faculty of memory, the faculty of knowing, and also the faculty of differentiating; none but Me is to be known by means of all the Vedas and I am alone the author of the final part of the Vedas and also the author of the Vedas themselves.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -2154,23 +2294,43 @@ from Me (this Self-consciousness) come the faculty of memory, the faculty of kno
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-15.15 सर्वस्य of all; च and; अहम् I; हृदि in the heart; सन्निविष्टः
-seated; मत्तः from Me; स्मृतिः memory; ज्ञानम् knowledge; अपोहनम्
-(their) absence; च and; वेदैः by the Vedas; च and; सर्वैः (by) all; अहम्
-I; एव even; वेद्यः to be known; वेदान्तकृत् the author of the Vedanta;
-वेदवित् the knower of Vedas; एव even; च and; अहम् I.Commentary I am seated in the hearts of all sentient beings as their innermost Self.
-Therefore from Me; the Self of all beings; are memory; knowledge and their loss. Righteous persons have knowledge and memory as a result of virtuous deeds. Sinful persons have loss of memory and knowledge as a result of vicious deeds. Virtue promotes peace and hence intellectual powers.Apohanam Loss (destruction or absence) of memory and knowledge;
-as also of the reasoning faculty. The loss of memory and knowledge is due to lust; anger; grief and delusion.Smriti Memory. It is a special modification of the mind (Antahkarana Vritti) born of the Samskaras that causes the revival of the past experiences or enjoyments of sensual objects of this life in a worldy man who has not practised Yoga. A Yogi gets revival of experiences of his past lives and transcendental knowledge that is beyond time; space and causation and visible nature.I am the central topic of the Vedas. To understand the Vedas is to Know Me. I; the Supreme Being; am to be known in all the Vedas. It is I Who know the Vedic teaching or the meaning of the Vedas. I cause the teaching of the Vedanta to be handed down in regular succession. I am the author of what is beyond the Vedas; viz.; the Upanishads that constitute the Vedanta; that deal with the transcendental Supreme Being beyond all names and forms and devoid of all alities.A brief description of the glories of the Lord Narayana as manifested through special vehicles has been given in the above four verses. From the next verse a description of the form of Purushottama Who is free from any limiting adjunct is given. (Cf.X.20)
+15.15 सर्वस्य of all; च and; अहम् I; हृदि in the heart; सन्निविष्टः seated; मत्तः from Me; स्मृतिः memory; ज्ञानम् knowledge; अपोहनम् (their) absence; च and; वेदैः by the Vedas; च and; सर्वैः (by) all; अहम् I; एव even; वेद्यः to be known; वेदान्तकृत् the author of the Vedanta; वेदवित् the knower of Vedas; एव even; च and; अहम् I.Commentary I am seated in the hearts of all sentient beings as their innermost Self. Therefore from Me; the Self of all beings; are memory; knowledge and their loss. Righteous persons have knowledge and memory as a result of virtuous deeds. Sinful persons have loss of memory and knowledge as a result of vicious deeds. Virtue promotes peace and hence intellectual powers.Apohanam Loss (destruction or absence) of memory and knowledge; as also of the reasoning faculty. The loss of memory and knowledge is due to lust; anger; grief and delusion.Smriti Memory. It is a special modification of the mind (Antahkarana Vritti) born of the Samskaras that causes the revival of the past experiences or enjoyments of sensual objects of this life in a worldy man who has not practised Yoga. A Yogi gets revival of experiences of his past lives and transcendental knowledge that is beyond time; space and causation and visible nature.I am the central topic of the Vedas. To understand the Vedas is to Know Me. I; the Supreme Being; am to be known in all the Vedas. It is I Who know the Vedic teaching or the meaning of the Vedas. I cause the teaching of the Vedanta to be handed down in regular succession. I am the author of what is beyond the Vedas; viz.; the Upanishads that constitute the Vedanta; that deal with the transcendental Supreme Being beyond all names and forms and devoid of all alities.A brief description of the glories of the Lord Narayana as manifested through special vehicles has been given in the above four verses. From the next verse a description of the form of Purushottama Who is free from any limiting adjunct is given. (Cf.X.20)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am seated in the heart of all beings; from Me are memory and knowledge as also their loss. I alone am to be known through all the Vedas, I am the originator of the Vedāntic tradition, and I am also the knower of the Vedas.
+
+Further: I am seated etc. I have effectively entered the heart of all beings as the Inner Ruler. Hence from Me as the cause arises the memory concerning objects experienced before of every being, and knowledge due to the contact of the senses with their objects; as also their loss, removal. I alone am to be known in the form of the various gods, through all the Vedas, I am the originator of the Vedāntic tradition, i.e., the enlightening teacher promulgating it through a succession of disciples, and also the knower of the meaning of the Vedas.
 </details>
 
 <details><summary>Telang</summary>
 
 And I am placed in the heart of all; from me (come) memory, knowledge, and their removal; I alone am to be learnt from all the Vedas; I am the author of the Vedântas; and I alone know the Vedas.
+</details>
+
+<details><summary>Ganguli</summary>
+
+I am the objects of knowledge to be known by (the aid of) all the Vedas. I am the author of the Vedantas, and I alone am the knower of the Vedas. There are these two entities in the world, viz., the mutable and the immutable. The mutable is all (these) creatures.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I am centred in the hearts of all; memory and perception as well as their loss come from Me. I am verily that which has to be known by all the Vedas, I indeed am the Author of the Vedânta, and the Knower of the Veda am I.
+
+> *Note:* Memory—of what is experienced in the past births; and knowledge—of things transcending the ordinary limits of space, time and visible nature.—Anandagiri.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And I am seated in the hearts of all, and from Me memory and wisdom and their absence. And that which is to be known in all the Vedas am I ; and I indeed the Veda-knower and the author of the Vedanta.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And I am seated in the hearts of all, and from Me memory and wisdom and their absence. And that which is to be known in all the Vedas am I; and I indeed the Veda-knower and the author of the Vedânta.(15)
+
+**सर्वस्य** of all; **च** and; **अहं** I; **हृदि** in the heart; **संनिविष्टः** seated; **मत्तः** from me; **स्मृतिः** memory; **ज्ञानं** wisdom; **अपोहः** absence; **च** and **वेदैः** by the Vedas; **च** and; **सर्वैः** (by) all; **अहं** I;**एवं** even **बेद्यः** to be known **वेदांतकृत्** Vedânta maker; **वेदवित्** Veda-knower; **एव** even;**च** and; **अहं** I.
 </details>
 </details>
 
@@ -2181,317 +2341,81 @@ And I am placed in the heart of all; from me (come) memory, knowledge, and their
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।15.15।। मैं सम्पूर्ण प्राणियोंके हृदयमें स्थित हूँ। मेरेसे ही स्मृति,
-ज्ञान और अपोहन (संशय आदि दोषोंका नाश) होता है। सम्पूर्ण वेदोंके द्वारा
-मैं ही जाननेयोग्य हूँ। वेदोंके तत्त्वका निर्णय करनेवाला और वेदोंको
-जाननेवाला भी मैं ही हूँ।
+॥15.15॥ मैं सम्पूर्ण प्राणियोंके हृदयमें स्थित हूँ। मेरेसे ही स्मृति, ज्ञान और अपोहन (संशय आदि दोषोंका नाश) होता है। सम्पूर्ण वेदोंके द्वारा मैं ही जाननेयोग्य हूँ। वेदोंके तत्त्वका निर्णय करनेवाला और वेदोंको जाननेवाला भी मैं ही हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।15.15।।***व्याख्या --***  **सर्वस्य चाहं हृदि संनिविष्टः**
-**(टिप्पणी प₀ 776)** -- पीछेके श्लोकोंमें अपनी विभूतियोंका वर्णन करनेके
-बाद अब भगवान् यह रहस्य प्रकट करते हैं कि मैं स्वयं सब प्राणियोंके
-हृदयमें विद्यमान हूँ। यद्यपि शरीर; इन्द्रियाँ; मन; बुद्धि आदि सभी
-स्थानोंमें भगवान् विद्यमान हैं; तथापि हृदयमें वे विशेषरूपसे विद्यमान
-हैं। हृदय शरीरका प्रधान अङ्ग है। सब प्रकारके भाव हृदयमें ही होते हैं।
-समस्त कर्मोंमें भाव ही प्रधान होता है। भावकी शुद्धिसे समस्त पदार्थ;
-क्रिया आदिकी शुद्धि हो जाती है। अतः महत्त्व भावका ही है; वस्तु; व्यक्ति;
-कर्म आदिका नहीं। वह भाव हृदयमें होनेसे हृदयकी बहुत महत्ता है। हृदय
-सत्त्वगुणका कार्य है; इसलिये भी भगवान् हृदयमें विशेषरूपसे रहते
-हैं। भगवान् कहते हैं कि मैं प्रत्येक मनुष्यके अत्यन्त नजदीक उसके हृदयमें
-रहता हूँ अतः किसी भी साधकको (मेरेसे दूरी अथवा वियोगका अनुभव करते हुए भी)
-मेरी प्राप्तिसे निराश नहीं होना चाहिये। इसलिये पापीपुण्यात्मा;
-मूर्खपण्डित; निर्धनधनवान्; रोगीनिरोगी आदि कोई भी स्त्रीपुरुष किसी भी
-जाति; वर्ण; सम्प्रदाय; आश्रम; देश; काल; परिस्थिति आदिमें क्यों न हो;
-भगवत्प्राप्तिका वह पूरा अधिकारी है। आवश्यकता केवल भगवत्प्राप्तिकी ऐसी
-तीव्र अभिलाषा; लगन; व्याकुलताकी है; जिसमें भगवत्प्राप्तिके बिना रहा न
-जाय।  
+॥15.15॥***व्याख्या --***  **सर्वस्य चाहं हृदि संनिविष्टः** **(टिप्पणी प॰ 776)** -- पीछेके श्लोकोंमें अपनी विभूतियोंका वर्णन करनेके बाद अब भगवान् यह रहस्य प्रकट करते हैं कि मैं स्वयं सब प्राणियोंके हृदयमें विद्यमान हूँ। यद्यपि शरीर; इन्द्रियाँ; मन; बुद्धि आदि सभी स्थानोंमें भगवान् विद्यमान हैं; तथापि हृदयमें वे विशेषरूपसे विद्यमान हैं। हृदय शरीरका प्रधान अङ्ग है। सब प्रकारके भाव हृदयमें ही होते हैं। समस्त कर्मोंमें भाव ही प्रधान होता है। भावकी शुद्धिसे समस्त पदार्थ; क्रिया आदिकी शुद्धि हो जाती है। अतः महत्त्व भावका ही है; वस्तु; व्यक्ति; कर्म आदिका नहीं। वह भाव हृदयमें होनेसे हृदयकी बहुत महत्ता है। हृदय सत्त्वगुणका कार्य है; इसलिये भी भगवान् हृदयमें विशेषरूपसे रहते हैं। भगवान् कहते हैं कि मैं प्रत्येक मनुष्यके अत्यन्त नजदीक उसके हृदयमें रहता हूँ अतः किसी भी साधकको (मेरेसे दूरी अथवा वियोगका अनुभव करते हुए भी) मेरी प्राप्तिसे निराश नहीं होना चाहिये। इसलिये पापीपुण्यात्मा; मूर्खपण्डित; निर्धनधनवान्; रोगीनिरोगी आदि कोई भी स्त्रीपुरुष किसी भी जाति; वर्ण; सम्प्रदाय; आश्रम; देश; काल; परिस्थिति आदिमें क्यों न हो; भगवत्प्राप्तिका वह पूरा अधिकारी है। आवश्यकता केवल भगवत्प्राप्तिकी ऐसी तीव्र अभिलाषा; लगन; व्याकुलताकी है; जिसमें भगवत्प्राप्तिके बिना रहा न जाय।  
   
-परमात्मा सर्वव्यापी अर्थात् सब जगह समानरूपसे परिपूर्ण होनेपर भी हृदयमें
-प्राप्त होते हैं। जैसे गायके सम्पूर्ण शरीरमें दूध व्याप्त होनेपर भी वह
-उसके स्तनोंसे ही प्राप्त होता है अथवा पृथ्वीमें सर्वत्र जल रहनेपर भी वह
-कुएँ आदिसे ही प्राप्त होता है; ऐसे ही सूर्य; चन्द्र; अग्नि; पृथ्वी;
-वैश्वानर आदि सबमें व्याप्त होनेपर भी परमात्मा हृदय में प्राप्त होते हैं।
-(गीता 13। 17 18। 61)।  
+परमात्मा सर्वव्यापी अर्थात् सब जगह समानरूपसे परिपूर्ण होनेपर भी हृदयमें प्राप्त होते हैं। जैसे गायके सम्पूर्ण शरीरमें दूध व्याप्त होनेपर भी वह उसके स्तनोंसे ही प्राप्त होता है अथवा पृथ्वीमें सर्वत्र जल रहनेपर भी वह कुएँ आदिसे ही प्राप्त होता है; ऐसे ही सूर्य; चन्द्र; अग्नि; पृथ्वी; वैश्वानर आदि सबमें व्याप्त होनेपर भी परमात्मा हृदय में प्राप्त होते हैं। (गीता 13। 17 18। 61)।  
   
-**परमात्मप्राप्तिसम्बन्धी** **विशेष बात** हृदयमें निरन्तर स्थित रहनेके
-कारण परमात्मा वास्तवमें मनुष्यमात्रको प्राप्त हैं परन्तु जडता(संसार) से
-माने हुए सम्बन्धके कारण जडताकी तरफ ही दृष्टि रहनेसे नित्यप्राप्त
-परमात्मा अप्राप्त प्रतीत हो रहे हैं अर्थात् उनकी प्राप्तिका अनुभव नहीं
-हो रहा है। जडतासे सर्वथा सम्बन्धविच्छेद होते ही सर्वत्र विद्यमान
-(नित्यप्राप्त) परमात्मतत्त्व स्वतः अनुभवमें आ जाता है। परमात्मप्राप्तिके
-लिये जो सत्कर्म; सत्चर्चा और सत्चिन्तन किया जाता है; उसमें जडता(असत्) का
-आश्रय रहता ही है। कारण है कि जडता(स्थूल; सूक्ष्म और कारणशरीर) का आश्रय
-लिये बिना इनका होना सम्भव ही नहीं है। वास्तवमें इनकी सार्थकता जडतासे
-सम्बन्धविच्छेद करानेमें ही है। जडतासे,सम्बन्धविच्छेद तभी होगा; जब ये
-(सत्कर्म; सत्चर्चा और सत्चिन्तन) केवल संसारके हितके लिये ही किये जायँ;
-अपने लिये नहीं।  
+**परमात्मप्राप्तिसम्बन्धी** **विशेष बात** हृदयमें निरन्तर स्थित रहनेके कारण परमात्मा वास्तवमें मनुष्यमात्रको प्राप्त हैं परन्तु जडता(संसार) से माने हुए सम्बन्धके कारण जडताकी तरफ ही दृष्टि रहनेसे नित्यप्राप्त परमात्मा अप्राप्त प्रतीत हो रहे हैं अर्थात् उनकी प्राप्तिका अनुभव नहीं हो रहा है। जडतासे सर्वथा सम्बन्धविच्छेद होते ही सर्वत्र विद्यमान (नित्यप्राप्त) परमात्मतत्त्व स्वतः अनुभवमें आ जाता है। परमात्मप्राप्तिके लिये जो सत्कर्म; सत्चर्चा और सत्चिन्तन किया जाता है; उसमें जडता(असत्) का आश्रय रहता ही है। कारण है कि जडता(स्थूल; सूक्ष्म और कारणशरीर) का आश्रय लिये बिना इनका होना सम्भव ही नहीं है। वास्तवमें इनकी सार्थकता जडतासे सम्बन्धविच्छेद करानेमें ही है। जडतासे,सम्बन्धविच्छेद तभी होगा; जब ये (सत्कर्म; सत्चर्चा और सत्चिन्तन) केवल संसारके हितके लिये ही किये जायँ; अपने लिये नहीं।  
   
-किसी विशेष साधन; गुण; योग्यता; लक्षण आदिके बदलमें परमात्मप्राप्ति होगी
--- यह बिलकुल गलत धारणा है। किसी मूल्यके बदलेमें जो वस्तु प्राप्त होती
-है; वह उस मूल्यसे कम मूल्यकी ही होती है -- यह सिद्धान्त है। अतः यदि किसी
-विशेष साधन; योग्यता आदिके द्वारा ही परमात्मप्राप्तिका होना माना जाय; तो
-परमात्मा उस साधन; योग्यता आदिसे कम मूल्यके (कमजोर) ही सिद्ध होते हैं;
-जबकि परमात्मा किसीसे कम मूल्यके नहीं हैं (गीता 11। 43)। इसलिये वे किसी
-साधन आदिसे खरीदे नहीं जा सकते। इसके सिवाय अगर किसी मूल्य(साधन; योग्यता
-आदि) के बदलेमें परमात्माकी प्राप्ति मानी जाय; तो उनसे हमें लाभ भी क्या
-होगा क्योंकि उनसे अधिक मूल्यकी वस्तु (साधन आदि) तो हमारे पास पहलेसे है
-हीजैसे सांसारिक पदार्थ कर्मोंसे मिलते हैं; ऐसे परमात्माकी प्राप्ति
-कर्मोंसे नहीं होती क्योंकि परमात्मप्राप्ति किसी कर्मका फल नहीं है।
-प्रत्येक कर्मकी उत्पत्ति अहंभावसे होती है और परमात्मप्राप्ति अहंभावके
-मिटनेपर होती है। कारण कि अहंभाव कृति (कर्म) है और परमात्मा कृतिरहित हैं।
-कृतिरहित तत्त्वको किसी कृतिसे कैसे प्राप्त किया जा सकता है --
-**नास्त्यकृतः कृतेन।** तात्पर्य यह हुआ कि परमात्मतत्त्वकी प्राप्ति मन;
-बुद्धि; इन्द्रियाँ; शरीर आदि जडपदार्थोंके द्वारा नहीं; प्रत्युत जडताके
-त्यागसे होती है। जबतक मन; बुद्धि; इन्द्रियाँ; शरीर; देश; काल; वस्तु
-आदिका आश्रय है; तबतक एक परमात्माका आश्रय नहीं हो सकता। मन; बुद्धि आदिके
-आश्रयसे परमात्मप्राप्ति होगी -- यही साधककी मूल भूल है। अगर जडताका आश्रय
-और विश्वास छूट जाय तथा एकमात्र परमात्माका ही आश्रय और विश्वास हो जाय; तो
-परमात्मप्राप्तिमें देरी नहीं लग सकती।**मत्तः स्मृतिर्ज्ञानमपोहनं च --**
-किसी बातकी भूली हुई जानकारीका (किसी कारणसे) पुनः प्राप्त होना,स्मृति
-कहलाती है। स्मृति और चिन्तन -- दोनोंमें फरक है। नयी बातका चिन्तन और
-पुरानी बातकी स्मृति होती है। अतः चिन्तन संसारका और स्मृति परमात्माकी
-होती है क्योंकि संसार पहले नहीं था और परमात्मा पहले(अनादिकाल) से हैं।
-स्मृतिमें जो शक्ति है; वह चिन्तनमें नहीं है। स्मृतिमें कर्तापनका भाव कम
-रहता है; जबकि चिन्तनमें कर्तापनका भाव अधिक रहता है। एक स्मृति की जाती है
-और एक स्मृति होती है। जो स्मृति की जाती है; वह बुद्धिमें और जो होती है;
-वह स्वयंमें होती है। होनेवाली स्मृति जडतासे तत्काल सम्बन्धविच्छेद करा
-देती है। भगवान् यहाँ कहते हैं कि यह (होनेवाली) स्मृति मेरेसे ही होती
-है।  
+किसी विशेष साधन; गुण; योग्यता; लक्षण आदिके बदलमें परमात्मप्राप्ति होगी -- यह बिलकुल गलत धारणा है। किसी मूल्यके बदलेमें जो वस्तु प्राप्त होती है; वह उस मूल्यसे कम मूल्यकी ही होती है -- यह सिद्धान्त है। अतः यदि किसी विशेष साधन; योग्यता आदिके द्वारा ही परमात्मप्राप्तिका होना माना जाय; तो परमात्मा उस साधन; योग्यता आदिसे कम मूल्यके (कमजोर) ही सिद्ध होते हैं; जबकि परमात्मा किसीसे कम मूल्यके नहीं हैं (गीता 11। 43)। इसलिये वे किसी साधन आदिसे खरीदे नहीं जा सकते। इसके सिवाय अगर किसी मूल्य(साधन; योग्यता आदि) के बदलेमें परमात्माकी प्राप्ति मानी जाय; तो उनसे हमें लाभ भी क्या होगा क्योंकि उनसे अधिक मूल्यकी वस्तु (साधन आदि) तो हमारे पास पहलेसे है हीजैसे सांसारिक पदार्थ कर्मोंसे मिलते हैं; ऐसे परमात्माकी प्राप्ति कर्मोंसे नहीं होती क्योंकि परमात्मप्राप्ति किसी कर्मका फल नहीं है। प्रत्येक कर्मकी उत्पत्ति अहंभावसे होती है और परमात्मप्राप्ति अहंभावके मिटनेपर होती है। कारण कि अहंभाव कृति (कर्म) है और परमात्मा कृतिरहित हैं। कृतिरहित तत्त्वको किसी कृतिसे कैसे प्राप्त किया जा सकता है -- **नास्त्यकृतः कृतेन।** तात्पर्य यह हुआ कि परमात्मतत्त्वकी प्राप्ति मन; बुद्धि; इन्द्रियाँ; शरीर आदि जडपदार्थोंके द्वारा नहीं; प्रत्युत जडताके त्यागसे होती है। जबतक मन; बुद्धि; इन्द्रियाँ; शरीर; देश; काल; वस्तु आदिका आश्रय है; तबतक एक परमात्माका आश्रय नहीं हो सकता। मन; बुद्धि आदिके आश्रयसे परमात्मप्राप्ति होगी -- यही साधककी मूल भूल है। अगर जडताका आश्रय और विश्वास छूट जाय तथा एकमात्र परमात्माका ही आश्रय और विश्वास हो जाय; तो परमात्मप्राप्तिमें देरी नहीं लग सकती।**मत्तः स्मृतिर्ज्ञानमपोहनं च --** किसी बातकी भूली हुई जानकारीका (किसी कारणसे) पुनः प्राप्त होना,स्मृति कहलाती है। स्मृति और चिन्तन -- दोनोंमें फरक है। नयी बातका चिन्तन और पुरानी बातकी स्मृति होती है। अतः चिन्तन संसारका और स्मृति परमात्माकी होती है क्योंकि संसार पहले नहीं था और परमात्मा पहले(अनादिकाल) से हैं। स्मृतिमें जो शक्ति है; वह चिन्तनमें नहीं है। स्मृतिमें कर्तापनका भाव कम रहता है; जबकि चिन्तनमें कर्तापनका भाव अधिक रहता है। एक स्मृति की जाती है और एक स्मृति होती है। जो स्मृति की जाती है; वह बुद्धिमें और जो होती है; वह स्वयंमें होती है। होनेवाली स्मृति जडतासे तत्काल सम्बन्धविच्छेद करा देती है। भगवान् यहाँ कहते हैं कि यह (होनेवाली) स्मृति मेरेसे ही होती है।  
   
-परमात्माका अंश होते हुए भी जीव भूलसे परमात्मासे विमुख हो जाता है और अपना
-सम्बन्ध संसारसे मानने लगता है। इस भूलका नाश होनेपर मैं भगवान्का ही हूँ;
-संसारका नहीं ऐसा साक्षात् अनुभव हो जाना ही स्मृति है (गीता 18। 73)।
-स्मृतिमें कोई नया ज्ञान या अनुभव नहीं होता; प्रत्युत केवल विस्मृति(मोह)
-का नाश होता है। भगवान्से हमारा वास्तविक सम्बन्ध है। इस वास्तविकताका
-प्रकट होना ही स्मृतिका प्राप्त होना है। जीवमें निष्कामभाव (कर्मयोग);
-स्वरूपबोध (ज्ञानयोग) और भगवत्प्रेम (भक्तियोग) -- तीनों स्वतः विद्यमान
-हैं। जीवको (अनादिकालसे) इनकी विस्मृति हो गयी है। एक बार इनकी स्मृति हो
-जानेपर फिर विस्मृति नहीं होती। कारण कि यह स्मृति स्वयंमें जाग्रत् होती
-है। बुद्धिमें होनेवाली लौकिक स्मृति (बुद्धिके क्षीण होनेपर) नष्ट भी हो
-सकती है; पर स्वयं में होनेवाली स्मृति कभी नष्ट नहीं होती। किसी विषयकी
-जानकारीको ज्ञान कहते हैं। लौकिक और पारमार्थिक जितना भी ज्ञान है; वह
-सब,ज्ञानस्वरूप परमात्माका अभासमात्र है। अतः ज्ञानको भगवान् अपनेसे ही
-होनेवाला बताते हैं। वास्तवमें ज्ञान वही है; जो स्वयं से जाना जाय। अनन्त;
-पूर्ण और नित्य होनेके कारण इस ज्ञानमें कोई सन्देह या भ्रम नहीं होता।
-यद्यपि इन्द्रिय और बुद्धिजन्य ज्ञान भी ज्ञान कहलाता है; तथापि सीमित; अलग
-(अपूर्ण) तथा परिवर्तनशील होनेके कारण इस ज्ञानमें सन्देह या भ्रम रहता है
-जैसे -- नेत्रोंसे देखनेपर सूर्य अत्यन्त बड़ा होते हुए भी (आकाशमें)
-छोटासा दीखता है इत्यादि। बुद्धिसे जिस बातको पहले ठीक समझते थे; बुद्धिके
-विकसित अथवा शुद्ध होनेपर वही बात गलत दीखने लग जाती है। तात्पर्य यह है कि
-इन्द्रिय और बुद्धिजन्य ज्ञान करणसापेक्ष और अल्प होता है। अल्प ज्ञान ही
-अज्ञान कहलाता है। इसके विपरीत स्वयं का ज्ञान किसी करण(इन्द्रिय; बुद्धि
-आदि) की अपेक्षा नहीं रखता और वह सदा पूर्ण होता है। वास्तवमें इन्द्रिय और
-बुद्धिजन्य ज्ञान भी स्वयं के ज्ञानसे प्रकाशित होते हैं अर्थात् सत्ता
-पाते हैं। संशय; भ्रम; विपर्यय (विपरीत भाव); तर्कवितर्क आदि दोषोंके दूर
-होनेका नाम अपोहन है। भगवान् कहते हैं कि ये (संशय आदि) दोष भी मेरी कृपासे
-ही दूर होते हैं।  
+परमात्माका अंश होते हुए भी जीव भूलसे परमात्मासे विमुख हो जाता है और अपना सम्बन्ध संसारसे मानने लगता है। इस भूलका नाश होनेपर मैं भगवान्का ही हूँ; संसारका नहीं ऐसा साक्षात् अनुभव हो जाना ही स्मृति है (गीता 18। 73)। स्मृतिमें कोई नया ज्ञान या अनुभव नहीं होता; प्रत्युत केवल विस्मृति(मोह) का नाश होता है। भगवान्से हमारा वास्तविक सम्बन्ध है। इस वास्तविकताका प्रकट होना ही स्मृतिका प्राप्त होना है। जीवमें निष्कामभाव (कर्मयोग); स्वरूपबोध (ज्ञानयोग) और भगवत्प्रेम (भक्तियोग) -- तीनों स्वतः विद्यमान हैं। जीवको (अनादिकालसे) इनकी विस्मृति हो गयी है। एक बार इनकी स्मृति हो जानेपर फिर विस्मृति नहीं होती। कारण कि यह स्मृति स्वयंमें जाग्रत् होती है। बुद्धिमें होनेवाली लौकिक स्मृति (बुद्धिके क्षीण होनेपर) नष्ट भी हो सकती है; पर स्वयं में होनेवाली स्मृति कभी नष्ट नहीं होती। किसी विषयकी जानकारीको ज्ञान कहते हैं। लौकिक और पारमार्थिक जितना भी ज्ञान है; वह सब,ज्ञानस्वरूप परमात्माका अभासमात्र है। अतः ज्ञानको भगवान् अपनेसे ही होनेवाला बताते हैं। वास्तवमें ज्ञान वही है; जो स्वयं से जाना जाय। अनन्त; पूर्ण और नित्य होनेके कारण इस ज्ञानमें कोई सन्देह या भ्रम नहीं होता। यद्यपि इन्द्रिय और बुद्धिजन्य ज्ञान भी ज्ञान कहलाता है; तथापि सीमित; अलग (अपूर्ण) तथा परिवर्तनशील होनेके कारण इस ज्ञानमें सन्देह या भ्रम रहता है जैसे -- नेत्रोंसे देखनेपर सूर्य अत्यन्त बड़ा होते हुए भी (आकाशमें) छोटासा दीखता है इत्यादि। बुद्धिसे जिस बातको पहले ठीक समझते थे; बुद्धिके विकसित अथवा शुद्ध होनेपर वही बात गलत दीखने लग जाती है। तात्पर्य यह है कि इन्द्रिय और बुद्धिजन्य ज्ञान करणसापेक्ष और अल्प होता है। अल्प ज्ञान ही अज्ञान कहलाता है। इसके विपरीत स्वयं का ज्ञान किसी करण(इन्द्रिय; बुद्धि आदि) की अपेक्षा नहीं रखता और वह सदा पूर्ण होता है। वास्तवमें इन्द्रिय और बुद्धिजन्य ज्ञान भी स्वयं के ज्ञानसे प्रकाशित होते हैं अर्थात् सत्ता पाते हैं। संशय; भ्रम; विपर्यय (विपरीत भाव); तर्कवितर्क आदि दोषोंके दूर होनेका नाम अपोहन है। भगवान् कहते हैं कि ये (संशय आदि) दोष भी मेरी कृपासे ही दूर होते हैं।  
   
-शास्त्रोंकी बातें सत्य हैं या असत्य भगवान्को किसने देखा है संसार ही सत्य
-है इत्यादि संशय और भ्रम भगवान्की कृपासे ही मिटते हैं। सांसारिक
-पदार्थोंमें अपना हित दीखना; उनकी प्राप्तिमें सुख दीखना; प्रतिक्षण नष्ट
-होनेवाले संसारकी सत्ता दीखना आदि विपरीत भाव भी भगवान्की कृपासे ही दूर
-होते हैं। गीतोपदेशके अन्तमें अर्जुन भी भगवान्की कृपासे ही अपने मोहका
-नाश; स्मृतिकी प्राप्ति और संशयका नाश होना स्वीकार करते हैं (18।
-73)।**वेदैश्च सर्वैरहमेव वेद्यः --** यहाँ **सर्वैः** पद वेद एवं
-वेदानुकूल सम्पूर्ण शास्त्रोंका वाचक है। सम्पूर्ण शास्त्रोंका एकमात्र
-तात्पर्य परमात्माका वास्तविक ज्ञान कराने अथवा उनकी प्राप्ति करानेमें ही
-है। यहाँ भगवान् यह बात स्पष्ट करते हैं कि वेदोंका वास्तविक तात्पर्य मेरी
-प्राप्ति करानेमें ही है; सांसारिक भोगोंकी प्राप्ति करानेमें नहीं।
-श्रुतियोंमें सकामभावका विशेष वर्णन आनेका यह कारण भी है कि संसारमें सकाम
-मनुष्योंकी संख्या अधिक रहती है। इसलिये श्रुति (सबकी माता होनेसे) उनका भी
-पालन करती है।  
+शास्त्रोंकी बातें सत्य हैं या असत्य भगवान्को किसने देखा है संसार ही सत्य है इत्यादि संशय और भ्रम भगवान्की कृपासे ही मिटते हैं। सांसारिक पदार्थोंमें अपना हित दीखना; उनकी प्राप्तिमें सुख दीखना; प्रतिक्षण नष्ट होनेवाले संसारकी सत्ता दीखना आदि विपरीत भाव भी भगवान्की कृपासे ही दूर होते हैं। गीतोपदेशके अन्तमें अर्जुन भी भगवान्की कृपासे ही अपने मोहका नाश; स्मृतिकी प्राप्ति और संशयका नाश होना स्वीकार करते हैं (18। 73)।**वेदैश्च सर्वैरहमेव वेद्यः --** यहाँ **सर्वैः** पद वेद एवं वेदानुकूल सम्पूर्ण शास्त्रोंका वाचक है। सम्पूर्ण शास्त्रोंका एकमात्र तात्पर्य परमात्माका वास्तविक ज्ञान कराने अथवा उनकी प्राप्ति करानेमें ही है। यहाँ भगवान् यह बात स्पष्ट करते हैं कि वेदोंका वास्तविक तात्पर्य मेरी प्राप्ति करानेमें ही है; सांसारिक भोगोंकी प्राप्ति करानेमें नहीं। श्रुतियोंमें सकामभावका विशेष वर्णन आनेका यह कारण भी है कि संसारमें सकाम मनुष्योंकी संख्या अधिक रहती है। इसलिये श्रुति (सबकी माता होनेसे) उनका भी पालन करती है।  
   
-जाननेयोग्य एकमात्र परमात्मा ही हैं; जिनको जान लेनेपर फिर कुछ भी जानना
-बाकी नहीं रहता। परमात्माको जाने बिना संसारको कितना ही क्यों न जान लें;
-जानकारी कभी पूरी नहीं होती; सदा अधूरी ही रहती है **(टिप्पणी प₀ 778)**।
-अर्जुनमें भगवान्को जाननेकी विशेष जिज्ञासा थी। इसीलिये भगवान् कहते हैं कि
-सम्पूर्ण वेदों और शास्त्रोंके द्वारा जाननेयोग्य मैं स्वयं तुम्हारे सामने
-बैठा हूँ।  
+जाननेयोग्य एकमात्र परमात्मा ही हैं; जिनको जान लेनेपर फिर कुछ भी जानना बाकी नहीं रहता। परमात्माको जाने बिना संसारको कितना ही क्यों न जान लें; जानकारी कभी पूरी नहीं होती; सदा अधूरी ही रहती है **(टिप्पणी प॰ 778)**। अर्जुनमें भगवान्को जाननेकी विशेष जिज्ञासा थी। इसीलिये भगवान् कहते हैं कि सम्पूर्ण वेदों और शास्त्रोंके द्वारा जाननेयोग्य मैं स्वयं तुम्हारे सामने बैठा हूँ।  
   
-**वेदान्तकृत् --** भगवान्से ही वेद प्रकट हुए हैं (गीता 3। 15 17। 23)।
-अतः वे ही वेदोंके अन्तिम सिद्धान्तको ठीकठीक बताकर वेदोंमें प्रतीत
-होनेवाले विरोधोंका अच्छी तरह समन्वय कर सकते हैं। इसलिये भगवान् कहते हैं
-कि (वेदोंका पूर्ण वास्तविक ज्ञाता होनेके कारण) मैं ही वेदोंके यथार्थ
-तात्पर्यका निर्णय करनेवाला हूँ।**वेदविदेव चाहम् --** वेदोंके अर्थ; भाव
-आदिको भगवान् ही यथार्थरूपसे जानते हैं। वेदोंमें कौनसी बात किस भाव या
-उद्देश्यसे कही गयी है वेदोंका यथार्थ तात्पर्य क्या है इत्यादि बातें
-भगवान् ही पूर्णरूपसे जानते हैं क्योंकि भगवान्से ही वेद प्रकट हुए हैं।  
+**वेदान्तकृत् --** भगवान्से ही वेद प्रकट हुए हैं (गीता 3। 15 17। 23)। अतः वे ही वेदोंके अन्तिम सिद्धान्तको ठीकठीक बताकर वेदोंमें प्रतीत होनेवाले विरोधोंका अच्छी तरह समन्वय कर सकते हैं। इसलिये भगवान् कहते हैं कि (वेदोंका पूर्ण वास्तविक ज्ञाता होनेके कारण) मैं ही वेदोंके यथार्थ तात्पर्यका निर्णय करनेवाला हूँ।**वेदविदेव चाहम् --** वेदोंके अर्थ; भाव आदिको भगवान् ही यथार्थरूपसे जानते हैं। वेदोंमें कौनसी बात किस भाव या उद्देश्यसे कही गयी है वेदोंका यथार्थ तात्पर्य क्या है इत्यादि बातें भगवान् ही पूर्णरूपसे जानते हैं क्योंकि भगवान्से ही वेद प्रकट हुए हैं।  
   
-वेदोंमें भिन्नभिन्न विषय होनेके कारण अच्छेअच्छे विद्वान् भी एक निर्णय
-नहीं कर पाते (गीता 2। 53)। इसलिये वेदोंके यथार्थ ज्ञाता भगवान्का आश्रय
-लेनेसे ही वे वेदोंका तत्त्व जान सकते हैं और श्रुतिविप्रतिपत्ति से मुक्त
-हो सकते हैं। इस (पंद्रहवें) अध्यायके पहले श्लोकमें भगवान्ने संसारवृक्षको
-तत्त्वसे जाननेवाले मनुष्यको वेदवित् कहा था। अब इस श्लोकमें भगवान्
-स्वयंको वेदवित् कहते हैं। इसका तात्पर्य यह है कि संसारके यथार्थ तत्त्वको
-जान लेनेवाला महापुरुष भगवान्से अभिन्न हो जाता है। संसारके यथार्थ
-तत्त्वको जाननेका अभिप्राय है -- संसारकी स्वतन्त्र सत्ता नहीं है और
-परमात्माकी ही सत्ता है -- इस प्रकार जानते हुए संसारसे माने हुए सम्बन्धको
-छोड़कर अपना सम्बन्ध भगवान्से जोड़ना; संसारका आश्रय छोड़कर भगवान्के
-आश्रित हो जाना।  
+वेदोंमें भिन्नभिन्न विषय होनेके कारण अच्छेअच्छे विद्वान् भी एक निर्णय नहीं कर पाते (गीता 2। 53)। इसलिये वेदोंके यथार्थ ज्ञाता भगवान्का आश्रय लेनेसे ही वे वेदोंका तत्त्व जान सकते हैं और श्रुतिविप्रतिपत्ति से मुक्त हो सकते हैं। इस (पंद्रहवें) अध्यायके पहले श्लोकमें भगवान्ने संसारवृक्षको तत्त्वसे जाननेवाले मनुष्यको वेदवित् कहा था। अब इस श्लोकमें भगवान् स्वयंको वेदवित् कहते हैं। इसका तात्पर्य यह है कि संसारके यथार्थ तत्त्वको जान लेनेवाला महापुरुष भगवान्से अभिन्न हो जाता है। संसारके यथार्थ तत्त्वको जाननेका अभिप्राय है -- संसारकी स्वतन्त्र सत्ता नहीं है और परमात्माकी ही सत्ता है -- इस प्रकार जानते हुए संसारसे माने हुए सम्बन्धको छोड़कर अपना सम्बन्ध भगवान्से जोड़ना; संसारका आश्रय छोड़कर भगवान्के आश्रित हो जाना।  
   
-**प्रकरणसम्बन्धी** **विशेष बात** भगवान्ने श्रीमद्भगवद्गीताके चार
-अध्यायोंमें भिन्नभिन्न रूपोंसे अपनी विभूतियोंका वर्णन किया है -- सातवें
-अध्यायमें आठवें श्लोकसे बारहवें श्लोकतक सृष्टिके प्रधानप्रधान
-पदार्थोंमें कारणरूपसे सत्रह विभूतियोंका वर्णन करके भगवान्ने अपनी
-सर्वव्यापकता और सर्वरूपता सिद्ध की है। नवें अध्यायमें सोलहवें श्लोकसे
-उन्नीसवें श्लोकतक क्रिया; भाव; पदार्थ आदिमें कार्यकारणरूपसे सैंतीस
-विभूतियोंका वर्णन करके भगवान्ने अपनेको सर्वव्यापक बताया है। दसवें
-अध्यायका तो नाम ही विभूतियोग है। इस अध्यायमें चौथे और पाँचवें श्लोकमें
-भगवान्ने प्राणियोंके भावोंके रूपमें बीस विभूतियोंका और छठे श्लोकमें
-व्यक्तियोंके रूपमें पचीस विभूतियोंका वर्णन किया है। फिर बीसवें श्लोकसे
-उन्तालीसवें श्लोकतक भगवान्ने बयासी प्रधान विभूतियोंका विशेषरूपसे वर्णन
-किया है।  
+**प्रकरणसम्बन्धी** **विशेष बात** भगवान्ने श्रीमद्भगवद्गीताके चार अध्यायोंमें भिन्नभिन्न रूपोंसे अपनी विभूतियोंका वर्णन किया है -- सातवें अध्यायमें आठवें श्लोकसे बारहवें श्लोकतक सृष्टिके प्रधानप्रधान पदार्थोंमें कारणरूपसे सत्रह विभूतियोंका वर्णन करके भगवान्ने अपनी सर्वव्यापकता और सर्वरूपता सिद्ध की है। नवें अध्यायमें सोलहवें श्लोकसे उन्नीसवें श्लोकतक क्रिया; भाव; पदार्थ आदिमें कार्यकारणरूपसे सैंतीस विभूतियोंका वर्णन करके भगवान्ने अपनेको सर्वव्यापक बताया है। दसवें अध्यायका तो नाम ही विभूतियोग है। इस अध्यायमें चौथे और पाँचवें श्लोकमें भगवान्ने प्राणियोंके भावोंके रूपमें बीस विभूतियोंका और छठे श्लोकमें व्यक्तियोंके रूपमें पचीस विभूतियोंका वर्णन किया है। फिर बीसवें श्लोकसे उन्तालीसवें श्लोकतक भगवान्ने बयासी प्रधान विभूतियोंका विशेषरूपसे वर्णन किया है।  
   
-इस पन्द्रहवें अध्यायमें बारहवें श्लोकसे पन्द्रहवें श्लोकतक भगवान्ने अपना
-प्रभाव बतलानेके लिये तेरह विभूतियोंका वर्णन किया है **(टिप्पणी प₀
-779)**।  
+इस पन्द्रहवें अध्यायमें बारहवें श्लोकसे पन्द्रहवें श्लोकतक भगवान्ने अपना प्रभाव बतलानेके लिये तेरह विभूतियोंका वर्णन किया है **(टिप्पणी प॰ 779)**।  
   
-उपर्युक्त चारों अध्यायोंमें भिन्नभिन्न रूपमें विभूतियोंका वर्णन करनेका
-तात्पर्य यह है कि साधकको **वासुदेवः सर्वम्** (गीता 7। 19) सब कुछ वासुदेव
-ही है इस तत्त्वका अनुभव हो जाय। इसीलिये अपनी विभूतियोंका वर्णन करते समय
-भगवान्ने अपनी सर्वव्यापकताको ही विशेषरूपसे सिद्ध किया है जैसे -- **मत्तः
-परतरं नान्यत्किञ्चिदस्ति** (7। 7)  
+उपर्युक्त चारों अध्यायोंमें भिन्नभिन्न रूपमें विभूतियोंका वर्णन करनेका तात्पर्य यह है कि साधकको **वासुदेवः सर्वम्** (गीता 7। 19) सब कुछ वासुदेव ही है इस तत्त्वका अनुभव हो जाय। इसीलिये अपनी विभूतियोंका वर्णन करते समय भगवान्ने अपनी सर्वव्यापकताको ही विशेषरूपसे सिद्ध किया है जैसे -- **मत्तः परतरं नान्यत्किञ्चिदस्ति** (7। 7)  
   
-मेरेसे बढ़कर इस जगत्का दूसरा कोई भी महान् कारण नहीं
-है। ,**सदसच्चाहमर्जुन** (9। 19)  
+मेरेसे बढ़कर इस जगत्का दूसरा कोई भी महान् कारण नहीं है। ,**सदसच्चाहमर्जुन** (9। 19)  
   
-सत् और असत् -- सब कुछ मैं ही हूँ। ,**अहं सर्वस्य प्रभवो मत्तः सर्वं
-प्रवर्तते** (10। 8)  
+सत् और असत् -- सब कुछ मैं ही हूँ। ,**अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते** (10। 8)  
   
-मैं ही सबकी उत्पत्तिका कारण हूँ और मेरेसे ही सब जगत् चेष्टा करता है। ,**न
-तदस्ति विना यत्स्यान्मया भूतं चराचरम्।** (10। 39)  
+मैं ही सबकी उत्पत्तिका कारण हूँ और मेरेसे ही सब जगत् चेष्टा करता है। ,**न तदस्ति विना यत्स्यान्मया भूतं चराचरम्।** (10। 39)  
   
-चर और अचर कोई भी प्राणी ऐसा नहीं है; जो मेरेसे रहित हो अर्थात् चराचर सब
-प्राणी मेरे ही स्वरूप हैं। ,इसी प्रकार इस पन्द्रहवें अध्यायमें भी अपनी
-विभूतियोंके वर्णनका उपसंहार करते हुए भगवान् कहते हैं -- **सर्वस्य चाहं
-हृदि संनिविष्टः** (15। 15)  
+चर और अचर कोई भी प्राणी ऐसा नहीं है; जो मेरेसे रहित हो अर्थात् चराचर सब प्राणी मेरे ही स्वरूप हैं। ,इसी प्रकार इस पन्द्रहवें अध्यायमें भी अपनी विभूतियोंके वर्णनका उपसंहार करते हुए भगवान् कहते हैं -- **सर्वस्य चाहं हृदि संनिविष्टः** (15। 15)  
   
-मैं सम्पूर्ण प्राणियोंके हृदयमें सम्यक् प्रकारसे स्थित हूँ। तात्पर्य यह
-हुआ कि सम्पूर्ण प्राणी; पदार्थ परमात्माकी सत्तासे ही सत्तावान् हो रहे
-हैं। परमात्मासे अलग किसीकी भी स्वतन्त्र सत्ता नहीं है। प्रकाशके
-अभाव(अन्धकार)में कोई वस्तु दिखायी नहीं देती। आँखोंसे किसी वस्तुको
-देखनेपर पहले प्रकाश दीखता है; उसके बाद वस्तु दीखती है अर्थात् हरेक वस्तु
-प्रकाशके अन्तर्गत ही दीखती है किन्तु हमारी दृष्टि प्रकाशपर न जाकर
-प्रकाशित होनेवाली वस्तुपर जाती है। इसी प्रकार यावन्मात्र वस्तु; क्रिया;
-भाव; आदिका ज्ञान एक विलक्षण और अलुप्त प्रकाश -- ज्ञानके अन्तर्गत होता
-है; जो सबका प्रकाशक और आधार है। प्रत्येक वस्तुसे पहले ज्ञान (स्वयंप्रकाश
-परमात्मतत्त्व) रहता है। अतः संसारमें परमात्माको व्याप्त कहनेपर भी
-वस्तुतः संसार बादमें है और उसका अधिष्ठान परमात्मतत्त्व पहले है अर्थात्
-पहले परमात्मतत्त्व दीखता है; बादमें संसार। परन्तु संसारमें राग होनेके के
-कारण मनुष्यकी दृष्टि उसके प्रकाशक(परमात्मतत्त्व) पर नहीं जाती।  
+मैं सम्पूर्ण प्राणियोंके हृदयमें सम्यक् प्रकारसे स्थित हूँ। तात्पर्य यह हुआ कि सम्पूर्ण प्राणी; पदार्थ परमात्माकी सत्तासे ही सत्तावान् हो रहे हैं। परमात्मासे अलग किसीकी भी स्वतन्त्र सत्ता नहीं है। प्रकाशके अभाव(अन्धकार)में कोई वस्तु दिखायी नहीं देती। आँखोंसे किसी वस्तुको देखनेपर पहले प्रकाश दीखता है; उसके बाद वस्तु दीखती है अर्थात् हरेक वस्तु प्रकाशके अन्तर्गत ही दीखती है किन्तु हमारी दृष्टि प्रकाशपर न जाकर प्रकाशित होनेवाली वस्तुपर जाती है। इसी प्रकार यावन्मात्र वस्तु; क्रिया; भाव; आदिका ज्ञान एक विलक्षण और अलुप्त प्रकाश -- ज्ञानके अन्तर्गत होता है; जो सबका प्रकाशक और आधार है। प्रत्येक वस्तुसे पहले ज्ञान (स्वयंप्रकाश परमात्मतत्त्व) रहता है। अतः संसारमें परमात्माको व्याप्त कहनेपर भी वस्तुतः संसार बादमें है और उसका अधिष्ठान परमात्मतत्त्व पहले है अर्थात् पहले परमात्मतत्त्व दीखता है; बादमें संसार। परन्तु संसारमें राग होनेके के कारण मनुष्यकी दृष्टि उसके प्रकाशक(परमात्मतत्त्व) पर नहीं जाती।  
   
-परमात्माकी सत्ताके बिना संसारकी कोई सत्ता नहीं है। परन्तु परमात्मसत्ताकी
-तरफ दृष्टि न रहने तथा सांसारिक प्राणीपदार्थोंमें राग या सुखासक्ति रहनेके
-कारण उन प्राणीपदार्थोंकी पृथक् (स्वतन्त्र) सत्ता प्रतीत होने लगती है और
-परमात्माकी वास्तविक सत्ता (जो तत्त्वसे है) नहीं दीखती। यदि संसारमें राग
-या सुखासक्तिका सर्वथा अभाव हो जाय; तो तत्त्वसे एक परमात्मसत्ता ही दीखने
-या अनुभवमें आने लगती है। अतः विभूतियोंके वर्णनका तात्पर्य यही है कि किसी
-भी प्राणीपदार्थकी तरफ दृष्टि जानेपर साधकको एकमात्र भगवान्की स्मृति होनी
-चाहिये अर्थात् उसे प्रत्येक प्राणीपदार्थमें भगवान्को ही देखना चाहिये।
-(गीता 10। 41)।  
+परमात्माकी सत्ताके बिना संसारकी कोई सत्ता नहीं है। परन्तु परमात्मसत्ताकी तरफ दृष्टि न रहने तथा सांसारिक प्राणीपदार्थोंमें राग या सुखासक्ति रहनेके कारण उन प्राणीपदार्थोंकी पृथक् (स्वतन्त्र) सत्ता प्रतीत होने लगती है और परमात्माकी वास्तविक सत्ता (जो तत्त्वसे है) नहीं दीखती। यदि संसारमें राग या सुखासक्तिका सर्वथा अभाव हो जाय; तो तत्त्वसे एक परमात्मसत्ता ही दीखने या अनुभवमें आने लगती है। अतः विभूतियोंके वर्णनका तात्पर्य यही है कि किसी भी प्राणीपदार्थकी तरफ दृष्टि जानेपर साधकको एकमात्र भगवान्की स्मृति होनी चाहिये अर्थात् उसे प्रत्येक प्राणीपदार्थमें भगवान्को ही देखना चाहिये। (गीता 10। 41)।  
   
-वर्तमानमें समाजकी दशा बड़ी विचित्र है। प्रायः सब लोगोंके अन्तःकरणमें
-रुपयोंका बहुत ज्यादा महत्त्व हो गया है। रुपये खुद काममें नहीं आते;
-प्रत्युत उनसे खरीदी गयी वस्तुएँ ही काममें आती हैं परन्तु लोगोंने
-रुपयोंके उपयोगको खास महत्त्व न देकर उनकी संख्याकी वृद्धिको ही ज्यादा
-महत्त्व दे दिया इसलिये मनुष्यके पास जितने अधिक रुपये होते हैं; वह
-समाजमें अपनेको उतना ही अधिक बड़ा मान लेता है **(टिप्पणी प₀ 780)**। इस
-प्रकार रुपयोंको ही महत्त्व देनेवाला व्यक्ति परमात्माके महत्त्वको समझ ही
-नहीं सकता। फिर परमात्मप्राप्तिके बिना रहा न जाय -- ऐसी लगन उस मनुष्यके
-भीतर उत्पन्न हो ही कैसे सकती है जिसके भीतर यह बात बैठी हुई है कि
-रुपयोंके बिना रहा ही नहीं जा सकता अथवा रुपयोंके बिना काम ही नहीं चल
-सकता; उसकी परमात्मामें एक निश्चयवाली बुद्धि हो ही नहीं सकती। वह यह बात
-समझ ही नहीं सकता कि रुपयोंके बिना भी अच्छी तरह काम चल सकता है। जिस प्रकार
-व्यापारीको (एकमात्र धनप्राप्तिका उद्देश्य रहनेपर) माल लेने; माल देने आदि
-व्यापारसम्बन्धी प्रत्येक क्रियामें धन ही दीखता है; इसी प्रकार
-परमात्मतत्त्वके जिज्ञासुको (एकमात्र परमात्मप्राप्तिका उद्देश्य रहनेपर)
-प्रत्येक वस्तु; क्रिया आदिमें तत्त्वरूपसे परमात्मा ही दीखते हैं। उसको
-ऐसा अनुभव हो जाता है कि परमात्माके सिवाय दूसरा कोई तत्त्व है ही नहीं; हो
-सकता ही नहीं।  
+वर्तमानमें समाजकी दशा बड़ी विचित्र है। प्रायः सब लोगोंके अन्तःकरणमें रुपयोंका बहुत ज्यादा महत्त्व हो गया है। रुपये खुद काममें नहीं आते; प्रत्युत उनसे खरीदी गयी वस्तुएँ ही काममें आती हैं परन्तु लोगोंने रुपयोंके उपयोगको खास महत्त्व न देकर उनकी संख्याकी वृद्धिको ही ज्यादा महत्त्व दे दिया इसलिये मनुष्यके पास जितने अधिक रुपये होते हैं; वह समाजमें अपनेको उतना ही अधिक बड़ा मान लेता है **(टिप्पणी प॰ 780)**। इस प्रकार रुपयोंको ही महत्त्व देनेवाला व्यक्ति परमात्माके महत्त्वको समझ ही नहीं सकता। फिर परमात्मप्राप्तिके बिना रहा न जाय -- ऐसी लगन उस मनुष्यके भीतर उत्पन्न हो ही कैसे सकती है जिसके भीतर यह बात बैठी हुई है कि रुपयोंके बिना रहा ही नहीं जा सकता अथवा रुपयोंके बिना काम ही नहीं चल सकता; उसकी परमात्मामें एक निश्चयवाली बुद्धि हो ही नहीं सकती। वह यह बात समझ ही नहीं सकता कि रुपयोंके बिना भी अच्छी तरह काम चल सकता है। जिस प्रकार व्यापारीको (एकमात्र धनप्राप्तिका उद्देश्य रहनेपर) माल लेने; माल देने आदि व्यापारसम्बन्धी प्रत्येक क्रियामें धन ही दीखता है; इसी प्रकार परमात्मतत्त्वके जिज्ञासुको (एकमात्र परमात्मप्राप्तिका उद्देश्य रहनेपर) प्रत्येक वस्तु; क्रिया आदिमें तत्त्वरूपसे परमात्मा ही दीखते हैं। उसको ऐसा अनुभव हो जाता है कि परमात्माके सिवाय दूसरा कोई तत्त्व है ही नहीं; हो सकता ही नहीं।  
   
 **मार्मिक बात**  
   
-अर्जुनने चौदहवें अध्यायमें गुणातीत होनेका उपाय पूछा था। गुणोंके सङ्गसे
-ही जीव संसारमें फँसता है। अतः गुणोंका सङ्ग मिटानेके लिये भगवान्ने यहाँ
-अपने प्रभावका वर्णन किया है। छोटे प्रभावको मिटानेके लिये बड़े प्रभावकी
-आवश्यकता होती है। अतः जबतक जीवपर गुणों(संसार) का प्रभाव है; तबतक
-भगवान्के प्रभावको जाननेकी बड़ी आवश्यकता है। अपने प्रभावका वर्णन करते हुए
-भगवान्ने (इस अध्यायके बारहवेंसे पंद्रहवें श्लोकतक) यह बताया कि मैं ही
-सम्पूर्ण जगत्को प्रकाशित करता हूँ मैं ही पृथ्वीमें प्रवेश करके सब
-प्राणियोंको धारण करता हूँ मैं ही पृथ्वीपर अन्न उत्पन्न करके उसको पुष्ट
-करता हूँ जब मनुष्य उस अन्नको खाता है; तब मैं ही वैश्वानररूपसे उस अन्नको
-पचाता हूँ और मनुष्यमें स्मृति; ज्ञान और अपोहन भी मैं ही करता हूँ। इस
-वर्णनसे सिद्ध होता है कि आदिसे अन्ततक; समष्टिसे व्यष्टितककी सम्पूर्ण
-क्रियाएँ भगवान्के अन्तर्गत; उन्हींकी शक्तिसे हो रही हैं। मनुष्य अहंकारवश
-अपनेको उन क्रियाओँका कर्ता मान लेता है अर्थात् उन क्रियाओंको व्यक्तिगत
-मान लेता है और बँध जाता है।  
+अर्जुनने चौदहवें अध्यायमें गुणातीत होनेका उपाय पूछा था। गुणोंके सङ्गसे ही जीव संसारमें फँसता है। अतः गुणोंका सङ्ग मिटानेके लिये भगवान्ने यहाँ अपने प्रभावका वर्णन किया है। छोटे प्रभावको मिटानेके लिये बड़े प्रभावकी आवश्यकता होती है। अतः जबतक जीवपर गुणों(संसार) का प्रभाव है; तबतक भगवान्के प्रभावको जाननेकी बड़ी आवश्यकता है। अपने प्रभावका वर्णन करते हुए भगवान्ने (इस अध्यायके बारहवेंसे पंद्रहवें श्लोकतक) यह बताया कि मैं ही सम्पूर्ण जगत्को प्रकाशित करता हूँ मैं ही पृथ्वीमें प्रवेश करके सब प्राणियोंको धारण करता हूँ मैं ही पृथ्वीपर अन्न उत्पन्न करके उसको पुष्ट करता हूँ जब मनुष्य उस अन्नको खाता है; तब मैं ही वैश्वानररूपसे उस अन्नको पचाता हूँ और मनुष्यमें स्मृति; ज्ञान और अपोहन भी मैं ही करता हूँ। इस वर्णनसे सिद्ध होता है कि आदिसे अन्ततक; समष्टिसे व्यष्टितककी सम्पूर्ण क्रियाएँ भगवान्के अन्तर्गत; उन्हींकी शक्तिसे हो रही हैं। मनुष्य अहंकारवश अपनेको उन क्रियाओँका कर्ता मान लेता है अर्थात् उन क्रियाओंको व्यक्तिगत मान लेता है और बँध जाता है।  
   
-***सम्बन्ध --***  भगवान्ने इसी अध्यायके पहले श्लोकसे पंद्रहवें श्लोकतक
-(तीन प्रकरणोंमें) क्रमशः संसार; जीवात्मा और परमात्माका विस्तारसे वर्णन
-किया। अब उस विषयका उपसंहार करते हुए आगेके दो श्लोकोंमें उन तीनोंका
-क्रमशः क्षर; अक्षर और पुरुषोत्तम नामसे स्पष्ट वर्णन करते हैं।
+***सम्बन्ध --***  भगवान्ने इसी अध्यायके पहले श्लोकसे पंद्रहवें श्लोकतक (तीन प्रकरणोंमें) क्रमशः संसार; जीवात्मा और परमात्माका विस्तारसे वर्णन किया। अब उस विषयका उपसंहार करते हुए आगेके दो श्लोकोंमें उन तीनोंका क्रमशः क्षर; अक्षर और पुरुषोत्तम नामसे स्पष्ट वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।15.15।। यदि परमात्मा ही सर्वत्र विविध वस्तुओं; प्राणियों और क्षमताओं
-के रूप में व्यक्त हो रहा है; तो साधक को उसका अनुभव किस प्रकार हो सकता है
-भगवान् श्रीकृष्ण कहते हैं कि वे चैतन्यरूप से समस्त प्राणियों के हृदय में
-निवास करते हैं। यहाँ हृदय शब्द से शारीरिक अगंरूप हृदय अभिप्रेत नहीं है।
-वह मन जो प्रेम; क्षमा; उदारता; करुणा जैसे सद्गुणों से सम्पन्न है; हृदय
-कहलाता है। दर्शनशास्त्र में हृदय का अर्थ शान्त; प्रसन्न; सजग और जागरूक
-मन है; जो सर्वोच्च आत्मतत्त्व का अनुभव करनें में सक्षम होता है। हृदय को
-परमात्मा का निवास स्थान कहने का अभिप्राय यह है कि यद्यपि वह सर्वत्र
-विद्यमान है; तथापि उस चैतन्य का आत्मरूप से साक्षात् अनुभव अपने हृदय में
-ही संभव है। मुझसे ही स्मृति; ज्ञान और उनका अपोहन होता है यह सर्वविदित
-तथ्य है कि जड़ वस्तुओं और मृत देह को किसी प्रकार का भी स्मरण; ज्ञान या
-विस्मरण नहीं होता है। इससे यह सिद्ध होता है कि मनबुद्धि रूप सूक्ष्म शरीर
-में जब चैतन्य व्यक्त होता है; तभी वह ज्ञान प्राप्त करने में समर्थ होता
-है; तथा वह चैतन्य समस्त वृत्तियों को प्रकाशित करता है। हम अपने जीवन में
-जो अनुभव प्राप्त करते हैं वे सभी हमारे मन में संस्कार के रूप में एकत्रित
-रहते हैं। जीवन में आवश्यकतानुसार हमें उनका स्मरण होता है; और इस प्रकार
-वे हमारे वर्तमान और भविष्य के कर्मों में सहायक होते हैं। हमारी समस्त
-वर्तमान शिक्षा और विद्या पूर्वानुभवों की स्मृति ही है। यदि हमें अपनी
-स्मृतियों का भान ही न हो तो वे हमारे उपयोग के लिये उपलब्ध ही नहीं होंगी।
-वर्तमान की परिस्थितियों के साथ उचित प्रकार से प्रतिक्रिया करना और इस
-प्रकार नये नये अनुभवों को प्राप्त करना ही अपने ज्ञान को विस्तृत बनाने की
-प्रक्रिया है। यह प्रक्रिया चैतन्य के प्रकाश में ही संभव है। नवीन
-ज्ञानार्जन की प्रक्रिया में पूर्व की मिथ्या धारणाओं को त्यागने की हमारी
-क्षमता सिद्ध हो जाती है। इसे ही इस श्लोक में अपोहनम् कहा गया है। मिथ्या
-ज्ञान की विस्मृति अथवा उसको त्यागे बिना नवीन ज्ञानोपार्जन संभव नहीं हो
-सकता। ज्ञान; स्मृति एवं विस्मरण की इन आन्तरिक मानसिक क्रियाओं को चैतन्य
-प्रकाशित करता है। मैं ही समस्त वेदों के द्वारा जानने योग्य तत्त्व हूँ
-विश्व के सभी धर्म ग्रन्थों में परमात्मा की ही स्तुति एवं पूजा की गई है।
-परमात्मा का साक्षात्कार ही जीवन का परम लक्ष्य है और उसकी प्राप्ति में ही
-कृत्कृत्यता भी है। समस्त प्राणियों के हृदय में रम रहा यह चैतन्य ही वह
-एकमेव अद्वितीय; परमार्थ सत्य है; जो सम्पूर्ण अनुभूयमान विश्व का एकमात्र
-अधिष्ठान है। मैं वेदान्तकृत् और वेदों का ज्ञाता भी हूँ चैतन्य ही वह सनातन
-सत्य है और शेष सब उस पर अध्यस्त है; वह चैतन्य ही सबका सारतत्त्व है;
-जिसमें वेद भी समाविष्ट हैं। वेदान्त का श्रवण करके जो साधक वेदनिर्दिष्ट
-आत्मस्वरूप का साक्षात् अनुभव करता है; वह किसी भी दशा में उस चैतन्य से
-भिन्न नहीं होता। इसलिये भगवान् कहते हैं; वेदवित् भी मैं ही हूँ। उपर्युक्त
-चार श्लोकों का सारांश यह है कि सच्चिदानन्दस्वरूप ब्रह्म ही सूर्य में
-प्रकाश; पृथ्वी में उर्वरा शक्ति; चन्द्रमा में अन्नपोषक प्रकाश; शरीर में
-वैश्वानर अग्नि; और प्राणिमात्र के हृदय में आत्मरूप से विराजमान है। यह
-ब्रह्म ही वेदों के द्वारा जानने योग्य सत्य वस्तु है; जो प्रकृति की विविध
-शक्तियों के रूप में व्यक्त होकर इस लोक में भूतमात्र का जीवन संभव बनाता
-है। इसे जानने का अर्थ ही अनन्त तत्त्व का अनुभव करना है। अब तक के इन
-श्लोकों में भगवान् नारायण की विभूतियों का अर्थात् उपाधियों के माध्यम से
-प्रकट होने वाले उनके वैभव का वर्णन किया गया है। अब; अगले प्रकरण में
-भगवान् श्रीकृष्ण अपने निरुपाधिक; सर्वगत और नित्य स्वरूप को दर्शाते हैं।
-यह पारमार्थिक अनन्त तत्त्व हमारी बुद्धि की समस्त कल्पनाओं; जैसे सान्त और
-अनन्त; क्षर और अक्षर के परे स्थित है। हमारे अनुभवों के आपेक्षिक जगत् को
-बताते हुये; भगवान् कहते हैं
+॥15.15॥ यदि परमात्मा ही सर्वत्र विविध वस्तुओं; प्राणियों और क्षमताओं के रूप में व्यक्त हो रहा है; तो साधक को उसका अनुभव किस प्रकार हो सकता है भगवान् श्रीकृष्ण कहते हैं कि वे चैतन्यरूप से समस्त प्राणियों के हृदय में निवास करते हैं। यहाँ हृदय शब्द से शारीरिक अगंरूप हृदय अभिप्रेत नहीं है। वह मन जो प्रेम; क्षमा; उदारता; करुणा जैसे सद्गुणों से सम्पन्न है; हृदय कहलाता है। दर्शनशास्त्र में हृदय का अर्थ शान्त; प्रसन्न; सजग और जागरूक मन है; जो सर्वोच्च आत्मतत्त्व का अनुभव करनें में सक्षम होता है। हृदय को परमात्मा का निवास स्थान कहने का अभिप्राय यह है कि यद्यपि वह सर्वत्र विद्यमान है; तथापि उस चैतन्य का आत्मरूप से साक्षात् अनुभव अपने हृदय में ही संभव है। मुझसे ही स्मृति; ज्ञान और उनका अपोहन होता है यह सर्वविदित तथ्य है कि जड़ वस्तुओं और मृत देह को किसी प्रकार का भी स्मरण; ज्ञान या विस्मरण नहीं होता है। इससे यह सिद्ध होता है कि मनबुद्धि रूप सूक्ष्म शरीर में जब चैतन्य व्यक्त होता है; तभी वह ज्ञान प्राप्त करने में समर्थ होता है; तथा वह चैतन्य समस्त वृत्तियों को प्रकाशित करता है। हम अपने जीवन में जो अनुभव प्राप्त करते हैं वे सभी हमारे मन में संस्कार के रूप में एकत्रित रहते हैं। जीवन में आवश्यकतानुसार हमें उनका स्मरण होता है; और इस प्रकार वे हमारे वर्तमान और भविष्य के कर्मों में सहायक होते हैं। हमारी समस्त वर्तमान शिक्षा और विद्या पूर्वानुभवों की स्मृति ही है। यदि हमें अपनी स्मृतियों का भान ही न हो तो वे हमारे उपयोग के लिये उपलब्ध ही नहीं होंगी। वर्तमान की परिस्थितियों के साथ उचित प्रकार से प्रतिक्रिया करना और इस प्रकार नये नये अनुभवों को प्राप्त करना ही अपने ज्ञान को विस्तृत बनाने की प्रक्रिया है। यह प्रक्रिया चैतन्य के प्रकाश में ही संभव है। नवीन ज्ञानार्जन की प्रक्रिया में पूर्व की मिथ्या धारणाओं को त्यागने की हमारी क्षमता सिद्ध हो जाती है। इसे ही इस श्लोक में अपोहनम् कहा गया है। मिथ्या ज्ञान की विस्मृति अथवा उसको त्यागे बिना नवीन ज्ञानोपार्जन संभव नहीं हो सकता। ज्ञान; स्मृति एवं विस्मरण की इन आन्तरिक मानसिक क्रियाओं को चैतन्य प्रकाशित करता है। मैं ही समस्त वेदों के द्वारा जानने योग्य तत्त्व हूँ विश्व के सभी धर्म ग्रन्थों में परमात्मा की ही स्तुति एवं पूजा की गई है। परमात्मा का साक्षात्कार ही जीवन का परम लक्ष्य है और उसकी प्राप्ति में ही कृत्कृत्यता भी है। समस्त प्राणियों के हृदय में रम रहा यह चैतन्य ही वह एकमेव अद्वितीय; परमार्थ सत्य है; जो सम्पूर्ण अनुभूयमान विश्व का एकमात्र अधिष्ठान है। मैं वेदान्तकृत् और वेदों का ज्ञाता भी हूँ चैतन्य ही वह सनातन सत्य है और शेष सब उस पर अध्यस्त है; वह चैतन्य ही सबका सारतत्त्व है; जिसमें वेद भी समाविष्ट हैं। वेदान्त का श्रवण करके जो साधक वेदनिर्दिष्ट आत्मस्वरूप का साक्षात् अनुभव करता है; वह किसी भी दशा में उस चैतन्य से भिन्न नहीं होता। इसलिये भगवान् कहते हैं; वेदवित् भी मैं ही हूँ। उपर्युक्त चार श्लोकों का सारांश यह है कि सच्चिदानन्दस्वरूप ब्रह्म ही सूर्य में प्रकाश; पृथ्वी में उर्वरा शक्ति; चन्द्रमा में अन्नपोषक प्रकाश; शरीर में वैश्वानर अग्नि; और प्राणिमात्र के हृदय में आत्मरूप से विराजमान है। यह ब्रह्म ही वेदों के द्वारा जानने योग्य सत्य वस्तु है; जो प्रकृति की विविध शक्तियों के रूप में व्यक्त होकर इस लोक में भूतमात्र का जीवन संभव बनाता है। इसे जानने का अर्थ ही अनन्त तत्त्व का अनुभव करना है। अब तक के इन श्लोकों में भगवान् नारायण की विभूतियों का अर्थात् उपाधियों के माध्यम से प्रकट होने वाले उनके वैभव का वर्णन किया गया है। अब; अगले प्रकरण में भगवान् श्रीकृष्ण अपने निरुपाधिक; सर्वगत और नित्य स्वरूप को दर्शाते हैं। यह पारमार्थिक अनन्त तत्त्व हमारी बुद्धि की समस्त कल्पनाओं; जैसे सान्त और अनन्त; क्षर और अक्षर के परे स्थित है। हमारे अनुभवों के आपेक्षिक जगत् को बताते हुये; भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।15.15।। मैं ही समस्त प्राणियों के हृदय में स्थित हूँ। मुझसे ही स्मृति,
-ज्ञान और अपोहन (उनका अभाव) होता है। समस्त वेदों के द्वारा मैं ही वेद्य
-(जानने योग्य) वस्तु हूँ तथा वेदान्त का और वेदों का ज्ञाता भी मैं ही
-हूँ।।
+॥15.15॥ मैं ही समस्त प्राणियों के हृदय में स्थित हूँ। मुझसे ही स्मृति, ज्ञान और अपोहन (उनका अभाव) होता है। समस्त वेदों के द्वारा मैं ही वेद्य (जानने योग्य) वस्तु हूँ तथा वेदान्त का और वेदों का ज्ञाता भी मैं ही हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+मैं ही सब प्राणियोंके हृदयमें अन्तर्यामीरूपसे स्थित हूँ तथा मुझसे ही स्मृति, ज्ञान और अपोहन होता है[१] और सब वेदोंद्वारा मैं ही जाननेके योग्य हूँ[२] तथा वेदान्तका कर्ता[३] और वेदोंको जाननेवाला भी मैं ही हूँ॥१५॥  
+सम्बन्ध—पहलेसे छठे श्लोकतक वृक्षरूपसे संसारका, दृढ़ वैराग्यके द्वारा उसके छेदनका, परमेश्वरकी शरणमें जानेका, परमात्माको प्राप्त होनेवाले पुरुषोंके लक्षणोंका और परमधामस्वरूप परमेश्वरकी महिमाका वर्णन करते हुए अश्वत्थवृक्षरूप क्षर पुरुषका प्रकरण पूरा किया गया। तदनन्तर सातवें श्लोकसे ‘जीव’ शब्दवाच्य उपासक अक्षर पुरुषका प्रकरण आरम्भ करके उसके स्वरूप, शक्ति, स्वभाव और व्यवहारका वर्णन करनेके बाद उसे जाननेवालोंकी महिमा कहते हुए ग्यारहवें श्लोकतक उस प्रकरणको पूरा किया। फिर बारहवें श्लोकसे उपास्यदेव ‘पुरुषोत्तम’ का प्रकरण आरम्भ करके पंद्रहवें श्लोकतक उसके गुण, प्रभाव और स्वरूपका वर्णन करते हुए उस प्रकरणको भी पूरा किया। अब अध्यायकी समाप्तितक पूर्वोक्त तीनों प्रकरणोंका सार संक्षेपमें बतलानेके लिये अगले श्लोकोंमें क्षर, अक्षर और पुरुषोत्तमका वर्णन करते हैं—
+
+[१]:पहले देखी-सुनी या किसी प्रकार भी अनुभव की हुई वस्तु या घटनादिके स्मरणका नाम ‘स्मृति’ है। किसी भी वस्तुको यथार्थ जान लेनेकी शक्तिका नाम ‘ज्ञान’ है तथा संशय, विपर्यय आदि वितर्क-चालका वाचक ‘ऊहन’ है और उसके दूर होनेका नाम ‘अपोहन’ है। ये तीनों मुझसे ही होते हैं, यह कहकर भगवान्ने यह भाव दिखलाया है कि सबके हृदयमें स्थित मैं अन्तर्यामी परमेश्वर ही सब प्राणियोंके कर्मानुसार उपर्युक्त स्मृति, ज्ञान और अपोहन आदि भावोंको उनके अन्तःकरणमें उत्पन्न करता हूँ।
+
+[२]:इससे भगवान्ने यह भाव दिखलाया है कि वेदोंमें कर्मकाण्ड, उपासनाकाण्ड और ज्ञानकाण्डात्मक जितने भी वर्णन हैं, उन सबका अन्तिम लक्ष्य संसारमें वैराग्य उत्पन्न करके सब प्रकारके अधिकारियोंको मेरा ही ज्ञान करा देना है। अतएव उनके द्वारा जो मनुष्य मेरे स्वरूपका ज्ञान प्राप्त करते हैं, वे ही वेदोंके अर्थको ठीक समझते हैं। इसके विपरीत जो लोग सांसारिक भोगोंमें फँसे रहते हैं, वे उनके अर्थको ठीक नहीं समझते।
+
+[३]:इससे भगवान्ने यह भाव दिखलाया है कि वेदोंमें प्रतीत होनेवाले विरोधोंका वास्तविक समन्वय करके मनुष्यको शान्ति प्रदान करनेवाला मैं ही हूँ।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥15.15॥ मैं सभी प्राणियों के हृदय में स्थित हूँ । मुझ से ही स्मृति, ज्ञान होते है । सभी वेदों द्वारा मैं ही जानने योग्य हूँ । मैं ही वेदों का सार हुँ और मैं ही वेदों का ज्ञाता हुँ ।
 </details>
 </details>
 

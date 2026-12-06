@@ -18,7 +18,7 @@ title = "05 श्री भगवानुवाच"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/05_shrI_bhagavAnuvAc.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 श्री भगवानुवाच  
 पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः।  
@@ -36,6 +36,7 @@ title = "05 श्री भगवानुवाच"
 ॥11.5॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥11.5॥ अर्जुनस्य भगवत् आत्म-प्रदर्शने हेतुं प्रश्नादि-प्रकार-फलितम् अवस्था-विशेषं दर्शयन् **पश्य** इत्यादि-भगवद्-वाक्यस्य सङ्गतिम् आह -- **एवम्** इति।
@@ -45,6 +46,7 @@ title = "05 श्री भगवानुवाच"
 श्री-भगवान् उवाच -- **पश्य मे** सर्वाश्रयाणि **रूपाण्य्** अथ **शतशः सहस्रशश्** च **नाना-विधानि** नाना-प्रकाराणि,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Lord said Behold My forms which are the foundation of all, hundreds upon thousands, varied and possessing manifold modes.
@@ -69,6 +71,7 @@ The Lord said Behold My forms which are the foundation of all, hundreds upon tho
 **दिव्यानि** अप्राकृतानि,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They are divine, i.e., supernatural.
@@ -86,6 +89,7 @@ They are divine, i.e., supernatural.
 **नाना-वर्णाकृतीनि** शुक्ल-कृष्णादि-नाना-वर्णानि नानाकाराणि **च** पश्य।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They are multi-formed and multi-coloured like white, black etc. And they are of varied configurations. Behold that form!
@@ -102,6 +106,8 @@ They are multi-formed and multi-coloured like white, black etc. And they are of 
 <details><summary>Govindacharya</summary>
 
 - ‘Behold My forms Divine, Pārtha! by the hundred, and by the thousand, in every variety, in every color, and in every contour.’
+
+Gaze on My all-embracing (all-sustaining) Form, in hundred and in thousand phases. Divyāni=Divine=Immaterial transcendental colors: white, dark etc.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -229,6 +235,13 @@ manifestations those who desire different benefits can meditate upon the Lord ha
 colours and for that purpose also Bhagavan shows HIMSELF in such colours. The word आकृति  
 indicates specific forms of Bhagavan similar to सुर, नर, तिर्यक् etc.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “O PaarTha! (Arjuna, PruTha’s son - PruTha is original name of Kunthi), behold My Divine forms, that are Hundreds of Thousands, in many different forms, beyond-the-prakRuthi, all Divine, in different colours and shapes.
+
+(the Millions of forms of the Supreme Lord Sriman-Narayana could be in any of the five modes – Para, Vyuuha, Vibhava, Archa and Antharyaami and can also be in any number of all these Brahmaanda-s, with all Their sub- divisions in PrakRuthi, and beyond PrakRuthi in Sri-VaikunTam also, and in all the Millions of past Yuga-s).
+</details>
 </details>
 
 </div>
@@ -238,74 +251,61 @@ indicates specific forms of Bhagavan similar to सुर, नर, तिर्�
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥11.5॥ --,**पश्य मे पार्थ; रूपाणि शतशः** अथ सहस्रशः; अनेकशः इत्यर्थः।  
+॥11.5॥ --,**पश्य मे पार्थ; रूपाणि शतशः** अथ सहस्रशः; अनेकशः इत्यर्थः।   
 तानि च **नाना-विधानि** अनेक-प्रकाराणि दिवि भवानि **दिव्यानि** अप्राकृतानि **नाना-वर्णाकृतीनि** च नाना विलक्षणाः  
 नील-पीतादि-प्रकाराः वर्णाः तथा आकृतयश् च अवयव-संस्थान-विशेषाः  
 येषां रूपाणां तानि नाना-वर्णाकृतीनि च॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.5॥ --,**पश्य मे पार्थ; रूपाणि शतशः** अथ सहस्रशः; अनेकशः इत्यर्थः। तानि च **नानाविधानि** अनेकप्रकाराणि दिवि भवानि **दिव्यानि** अप्राकृतानि **नानावर्णाकृतीनि** च नाना विलक्षणाः नीलपीतादिप्रकाराः वर्णाः तथा आकृतयश्च अवयवसंस्थानविशेषाः येषां रूपाणां तानि नानावर्णाकृतीनि च॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.5 O son of Prtha, pasya, behold; me, My; rupani, forms; satasah, in
-(their) hundreds; atha, and; sahasrasah, in thousands, i.e. in large
-numbers. And they are nana-vidhani, of different kinds; divyani,
-celestial, supernatural; and nana-varna-akrtini, of various colours and
-shapes-forms which have different (nana) colours (varna) such as blue,
-yellow, etc. as also (different) shapes (akrtayah), having their parts
-differently arranged.
+11.5 O son of Prtha, pasya, behold; me, My; rupani, forms; satasah, in (their) hundreds; atha, and; sahasrasah, in thousands, i.e. in large numbers. And they are nana-vidhani, of different kinds; divyani, celestial, supernatural; and nana-varna-akrtini, of various colours and shapes-forms which have different (nana) colours (varna) such as blue, yellow, etc. as also (different) shapes (akrtayah), having their parts differently arranged.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.5॥ अर्जुन इस प्रकार प्रेरित हुए श्रीभगवान् बोले --, हे पार्थ तू
-मेरे सैकड़ोंहजारों अर्थात् अनेकों रूपोंको देख; जो कि नाना प्रकारके
-भेदवाले और दिव्य अर्थात् देवलोकमें होनेवाले -- अलौकिक हैं तथा नाना
-प्रकारके वर्ण और आकृतिवाले हैं अर्थात् जिनके नील; पीत आदि नाना प्रकारके
-वर्ण और अनेक आकारवाले अवयव हैं; ऐसे रूपोंको देख।
+॥11.5॥ अर्जुन इस प्रकार प्रेरित हुए श्रीभगवान् बोले --, हे पार्थ तू मेरे सैकड़ोंहजारों अर्थात् अनेकों रूपोंको देख; जो कि नाना प्रकारके भेदवाले और दिव्य अर्थात् देवलोकमें होनेवाले -- अलौकिक हैं तथा नाना प्रकारके वर्ण और आकृतिवाले हैं अर्थात् जिनके नील; पीत आदि नाना प्रकारके वर्ण और अनेक आकारवाले अवयव हैं; ऐसे रूपोंको देख।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.5॥ अर्जुनमतिभक्तं सखायं प्रार्थितप्रतिश्रवणेनाश्वासयितुमाह --
-**एवमिति।**
+॥11.5॥ अर्जुनमतिभक्तं सखायं प्रार्थितप्रतिश्रवणेनाश्वासयितुमाह -- **एवमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पार्त्त! ऎऩ्ऩुडैय नूऱ्ऱुक्कणक्काग, आयिरक् कणक्काग ऎऩ्ऱाल् अनेगविद रूबङ्गळैप् पार् ऎऩ्बदु पॊरुळ्। अनेगविदमाऩ अलौगिगमाऩ तॆय्वीगमाऩ करुप्पु, मञ्जळ् मुदलिय अनेगविदमाऩ वर्णङ्गळुडऩुम् अव्वाऱे अवयव विसेषणङ्गळुडऩ् कूडिय वडिवङ्गळ्(रूबङ्गळ्) आगुम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.5॥ एवं प्रार्थितः सन् भगवानुवाच -- **पश्येति।** शतश
-इत्य्-आदिनानन्तानीत्य् उक्तम्।  
+॥11.5॥ एवं प्रार्थितः सन् भगवानुवाच -- **पश्येति।** शतश इत्य्-आदिनानन्तानीत्य् उक्तम्।  
 नाना-वर्णानि नानाकृतीनि च।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥11.5॥ एवं प्रेरितो भगवान् उवाच।  
-पश्य मम शतशोऽथ सहस्त्रशः असंख्यातानि
-रुपाणि नाना-विधानि अनेक-प्रकारणि दिव्यानि अप्राकृतानि नाना
-नील-पीतादि-प्रकारा वर्णस् तथा आकृतयो ऽवयव-सन्निवेश-विशेषा येषां तानि यतस्त्वं
-पृथापुत्रः मम प्रेमास्पदः सखा अतः पश्येत द्योतयन् संबोधयति हे पार्थेति।
+पश्य मम शतशोऽथ सहस्त्रशः असंख्यातानि रुपाणि नाना-विधानि अनेक-प्रकारणि दिव्यानि अप्राकृतानि नाना नील-पीतादि-प्रकारा वर्णस् तथा आकृतयो ऽवयव-सन्निवेश-विशेषा येषां तानि यतस्त्वं पृथापुत्रः मम प्रेमास्पदः सखा अतः पश्येत द्योतयन् संबोधयति हे पार्थेति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.5॥ एवम् अत्यन्तभक्तेनार्जुनेन प्रार्थितः सन् श्री-भगवानुवाच -- पश्येति।
-अत्र क्रमेण श्लोक-चतुष्टये ऽपि पश्य  
-इत्यावृत्त्यात्यद्भुतरूपाणि
-दर्शयिष्यामि त्वं सावधानो भवेत्य् अर्जुनम् अभिमुखी-करोति भगवान्।  
-शतशोऽथ सहस्-रश
-इत्य् अपरिमितानि।  
-तानि च नाना-विधान्य् अनेक-प्रकाराणि दिव्यान्यत्यद्भुतानि नाना
-विलक्षणा वर्णा नील-पीतादि-प्रकारास् तथा आकृतयश् चावयव-संस्थान-विशेषा येषां
-तानि नाना-वर्णाकृतीनि च मम रूपाणि पश्य।  
+॥11.5॥ एवम् अत्यन्तभक्तेनार्जुनेन प्रार्थितः सन् श्री-भगवानुवाच -- पश्येति। अत्र क्रमेण श्लोक-चतुष्टये ऽपि पश्य  
+इत्यावृत्त्यात्यद्भुतरूपाणि दर्शयिष्यामि त्वं सावधानो भवेत्य् अर्जुनम् अभिमुखी-करोति भगवान्।  
+शतशोऽथ सहस्-रश इत्य् अपरिमितानि।  
+तानि च नाना-विधान्य् अनेक-प्रकाराणि दिव्यान्यत्यद्भुतानि नाना विलक्षणा वर्णा नील-पीतादि-प्रकारास् तथा आकृतयश् चावयव-संस्थान-विशेषा येषां तानि नाना-वर्णाकृतीनि च मम रूपाणि पश्य।  
 अर्हे लोट्।  
-द्रष्टुम् अर्हो भव हे
-पार्थ।
+द्रष्टुम् अर्हो भव हे पार्थ।
 </details>
 
 <details><summary>रामरायः - ५</summary>
@@ -327,6 +327,10 @@ differently arranged.
 <details><summary>Mahadeva Sastri</summary>
 
 See, O son of Pṛithâ, My heavenly forms, by hundreds and thousands, of different sorts, and of various colours and shapes.
+
+Thus implored by Arjuna, the Lord said: The Blessed Lord said:
+
+Heavenly: Supernatural. By hundreds and thousands: innumerable. Colours: such as blue, green and the like. Shapes: arrangements of parts.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -364,6 +368,16 @@ See, O son of Pṛithâ, My heavenly forms, by hundreds and thousands, of differ
 तत्र यान्यप्राकृतानि रूपाणि मे सन्ति  
 तान्येकदेशेनानुक्रामति— पश्येत्यादिना ।
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्--भक्ताऽभिलाषपरिपूरणाय भक्तवत्सलश्चतुर्भिः--श्रीभगवानुवाच । व्याख्या--हे पार्थ, शतशः शतं शतम् अथ तदनन्तरम् सहस्रशः सहस्रं सहस्रं च । ऽसंख्यैकवचनाच्चऽ (पा. सू.) इति वीप्सायां शस् । अनन्तानीत्यर्थः । नानाविधानि अनेकप्रकाराणि, नानावर्णाकृतीनि च नाना
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+आह । पश्येति । अथ अर्जुनवाक्यश्रवणानंतरं श्रीभगवान् उवाच । हे पार्थ ! मयि अंतर्बहिः सारथिनि सति किमिति कार्पण्यं भाषसे? एकं रूपं दर्शय इति । त्वं मम शतशः अपरिमितानि चेत्यपरं सहस्रशः तव इच्छया अनंतानि रूपाणि पश्य अवलोकय । कथंभूतानि रूपाणि । नानाविधानि अनेकप्रकाराणि । तवेच्छानुसारिणीत्यर्थः । पुनः कथंभूतानि । दिव्यानि द्योतनस्वभावानि स्वयंप्रकाशानि न तु दीपप्रकाशितानि । पुनः कथंभूतानि । नानावर्णाकृतीनि वर्णाः श्वेतरक्तपीतादयः च आकृतयश्च ह्रस्वदीर्घकृशस्थूलादयः वर्णाकृतयः नानाः अनेकप्रकाराः वर्णाकृतयो येषां तानि चकारात् अन्यानपि जयपराजयादीन् यथेच्छं पश्येत्यर्थः ।  
+इहेति । किंच हे गुडाकेश ! हे जितेंद्रिय ! त्वं इह एकस्मिन् प्रत्यक्षे मम देहे मम शरीरे कृत्स्नं संपूर्ण जगत् त्रैलोक्यं अद्य इदानीं पश्य । कथंभूतं जगत् । एकस्थं एकस्मिन् सारथिभूते मयि तिष्ठति तत् एक-
 </details>
 </details>
 
@@ -385,6 +399,16 @@ See, O son of Pṛithâ, My heavenly forms, by hundreds and thousands, of differ
 <details><summary>Subba Rau</summary>
 
 The blessed Lord said: Behold, O Partha, My forms by hundreds and thousands, of very many kinds, divine of various colours and shapes.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु एवं कौतूहलवता पार्थेन प्रार्थितेन भगवता ‘विश्वरूपदर्शनं कुरु’ इति विधीयते– भगवानुवाच पश्य मे पार्थेत्यादिना ॥ शतशः सहस्रश इत्यत्र ‘सङ्ख्यैकवचनाच्च वीप्सायाम्’ इति शस्प्रत्ययः । शतंशतं सहस्रंसहस्रमिति तदर्थः । एकस्यैवाभिन्नानन्तरूपात्मकत्वाद् ‘रूपाणि’ इति विशेषबलाद् बहुवचनम् । दिव्यानि अलौकिकानि वर्णाः शुक्लपीतादय आकृतयो ऽवयवसंनिवेशविशेषाः । नानाविधा वर्णाकृतयो येषां तानि तथोक्तानि ॥ ५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अत्र क्रमेण श्लोकचतुष्टयेऽपि ‘पश्य’ इत्याद्यावृत्त्या ‘अद्भुतरूपाणि दर्शयिष्यामि त्वं सावधानो भव’ इत्यर्जुनमभिमुखीकरोति भगवान्। शतशोऽथ सहस्रश इति॥ अमितानि। तानि च नानाविधानि अनेकप्रकाराणि दिव्यानि अद्भुतानि नाना विलक्षणा वर्णा नीलपीतादिप्रकारा तथा कृतयश्चावयवसंस्थानविशेषा येषां तानि नानावर्णाकृतीनि च मम रूपाणि पश्य। अर्हे लोट्। द्रष्टुमर्हो भवेत्यर्थः। यथा षोडशसहस्रादीनां विवाहे स्वस्य वसुदेवादेश्चैकस्मिन्नेव काले तावद्रूपत्वम्, अन्येषां तावद्रूपाज्ञानमघटनाघटनपटीयस्याचिन्त्यशक्त्योपपन्नम्, तथैकस्य वास्तवनेकरूपत्वमुपपद्यत इति भावः। दिव्यानि रूपाणि पश्येत्युक्ता तान्येवानुक्रामति - पश्येति॥
 </details>
 </details>
 
@@ -419,21 +443,12 @@ The blessed Lord said: Behold, O Partha, My forms by hundreds and thousands, of 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.5॥ एवं प्रार्थितः सन्नद्भुतमक्षरस्वरूपं दर्शयिष्यन्सावधानो भव
-इत्येवं अर्जुनमभिमुखीकरोति पश्येतिचतुर्भिः। पश्य मे पार्थ रूपाणि इति
-कूटस्थत्वादक्षरे स्वरूपे बहूनि रूपाणि सन्तीति बहुवचनम्।
+॥11.5॥ एवं प्रार्थितः सन्नद्भुतमक्षरस्वरूपं दर्शयिष्यन्सावधानो भव इत्येवं अर्जुनमभिमुखीकरोति पश्येतिचतुर्भिः। पश्य मे पार्थ रूपाणि इति कूटस्थत्वादक्षरे स्वरूपे बहूनि रूपाणि सन्तीति बहुवचनम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.5॥ एवं प्रार्थितः सन् तद्रूपं दर्शयिष्यन्नर्जुनं सावधानं करोति
-भगवान् -- पश्येत्यादिचतुर्भिः। हे पार्थ भक्तपुत्र कृपया दर्शयामीति
-सम्बोधनम्। अन्यथा पुरुषोत्तमदर्शनतोऽन्यदर्शनेच्छायामेतद्रसानुभवमपि न
-कारयेदिति भावः। मे मम शतशः सहस्रशः असङ्ख्यातानि; शतशः सहस्रशः यावदिच्छसि
-तावद्वा; नानाविधानि नानाफलकारकाणि रूपाणि यस्य नानाविधान्यपि दिव्यानि
-अलौकिकानि क्रीडात्मकानि; न तु प्रदर्शनार्थमेव कृतानि च पुनः तथैव
-नानावर्णाकृतीनि नाना अनेके वर्णाः शुक्ललोहितादयः आकृतयः अवयवादिविशेषाश्च
-येषां तानि।
+॥11.5॥ एवं प्रार्थितः सन् तद्रूपं दर्शयिष्यन्नर्जुनं सावधानं करोति भगवान् -- पश्येत्यादिचतुर्भिः। हे पार्थ भक्तपुत्र कृपया दर्शयामीति सम्बोधनम्। अन्यथा पुरुषोत्तमदर्शनतोऽन्यदर्शनेच्छायामेतद्रसानुभवमपि न कारयेदिति भावः। मे मम शतशः सहस्रशः असङ्ख्यातानि; शतशः सहस्रशः यावदिच्छसि तावद्वा; नानाविधानि नानाफलकारकाणि रूपाणि यस्य नानाविधान्यपि दिव्यानि अलौकिकानि क्रीडात्मकानि; न तु प्रदर्शनार्थमेव कृतानि च पुनः तथैव नानावर्णाकृतीनि नाना अनेके वर्णाः शुक्ललोहितादयः आकृतयः अवयवादिविशेषाश्च येषां तानि।
 </details>
 </details>
 
@@ -443,12 +458,38 @@ The blessed Lord said: Behold, O Partha, My forms by hundreds and thousands, of 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.5॥ एवं प्रार्थितः सन्नत्यद्भुतं रूपं दर्शयिष्यन्सावधानो
-भवेत्येवमर्जुनमभिमुखीकरोति **-- श्रीभगवानुवाच।** **पश्येति चतुर्भिः।**
-रूपस्यैकत्वेऽपि नानाविधत्वाद्रूपाणीति बहुवचनम्। अपरिमितान्यनेकप्रकाराणि
-देव्यान्यलौकिकानि मम रूपाणि पश्य। वर्णाः शुक्लकृष्णादयः।
-आकृतयोऽवयवसन्निवेशविशेषाः। नाना अनेकवर्णा आकृतयश्च येषां तानि
-नानावर्णाकृतीनि।
+॥11.5॥ एवं प्रार्थितः सन्नत्यद्भुतं रूपं दर्शयिष्यन्सावधानो भवेत्येवमर्जुनमभिमुखीकरोति **-- श्रीभगवानुवाच।** **पश्येति चतुर्भिः।** रूपस्यैकत्वेऽपि नानाविधत्वाद्रूपाणीति बहुवचनम्। अपरिमितान्यनेकप्रकाराणि देव्यान्यलौकिकानि मम रूपाणि पश्य। वर्णाः शुक्लकृष्णादयः। आकृतयोऽवयवसन्निवेशविशेषाः। नाना अनेकवर्णा आकृतयश्च येषां तानि नानावर्णाकृतीनि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/05_shrI_bhagavAnuvAc.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+ततश् च स्वांशस्य प्रकृत्य्-अन्तर्यामिणः प्रथम-पुरुषस्य सहस्र-शीर्षा पुरुषः सहस्राक्षः सहस्रपात् इति पुरुष-सूक्त-प्रोक्तं रूपं प्रथमम् इदं दर्शयामि । पश्चात् प्रस्तुतोपयोगित्वेन तस्यैव काल-रूपत्वम् अपि ज्ञापयिष्यामीति मनसि विमृष्यार्जुनं प्रति सावधानो भव इत्य् अभिमुखीकरोति । पश्य इति रूपाणीति । एकस्मिन्न् अपि मत्-स्वरूपे शतशो मत्-स्वरूपाणि मद्-विभूतीः ॥५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवम् अभ्यर्थितो भगवान् प्रकृत्य्-अन्तर्यामिणं सहस्र-शिरसं प्रशास्तृत्व-प्रधानं देवाकारं स्वांशं प्रदर्शयितुं प्रकृतोपयोगित्वात् तत्रैव कालात्मकतां च बोधयितुम् अर्जुनम् अवधापयतीत्य् आह पश्येति चतुर्षु । पश्येति पदावृत्तिर् दर्शनीयानां रूपाणाम् अत्यद्भुतत्व-द्योतनार्था च बोध्या । मे मम सहस्र-शीर्षाकारेण भासमानस्यैकस्यैव शतानि सहस्राणि च विभूति-भूतानि रूपाणि पश्य अर्हे लोट् तानि प्रष्टुम् अर्हो भवेत्य् अर्थः ॥५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/05_shrI_bhagavAnuvAc.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+भगवानव्याजवात्सल्येन अर्जुनस्य सत्सङ्कल्पमपूरयत् । हे पार्थ अर्जुन शतशः सहस्रशः नानाविधानि नानावर्णाकृतीनि अनेकविधवर्णाकृति-
+</details>
 
 </details>
 
@@ -459,14 +500,12 @@ The blessed Lord said: Behold, O Partha, My forms by hundreds and thousands, of 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.5 The Lord said Behold My forms, O Arjuna, hundreds upon thousands,
-manifold, divine, varied in hue and shape.
+11.5 The Lord said Behold My forms, O Arjuna, hundreds upon thousands, manifold, divine, varied in hue and shape.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.5 The Blessed Lord said O son of Prtha, behold My forms in (their)
-hundreds and in thousands, of different kinds, celestial, and of various colours and shapes.
+11.5 The Blessed Lord said O son of Prtha, behold My forms in (their) hundreds and in thousands, of different kinds, celestial, and of various colours and shapes.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -486,23 +525,60 @@ hundreds and in thousands, of different kinds, celestial, and of various colours
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.5 पश्य behold; मे My; पार्थ O Partha; रूपाणि forms; शतशः by hundreds;
-अथ and; सहस्रशः by thousands; नानाविधानि of different sorts; दिव्यानि
-divine; नानावर्णाकृतीनि of various colours and shapes; च and.Commentary Divyani Divine supernatural.Satasah; Sahasrasah By the hundreds and thousands -- countless.O Arjuna; I want you to behold the Cosmic Form.
-All beings and entities are there. The fat and the lean; the short and the tall; the red and the black; the active and the passive; the rich and the poor; the intelligent and the dull; the healthy and the sick;
-the noisy and the silent; those that are awake; those that are asleep;
-the beautiful and the ugly; and all grades of beings with their distinctive marks are all there. The blueness of the sky; the yellowness of the silk; the redness of the twilight; the blackness of the coal; the whiteness of the snow; and the greenness of the leaves will be seen by you. You will also behold the objects of various shapes.
+11.5 पश्य behold; मे My; पार्थ O Partha; रूपाणि forms; शतशः by hundreds; अथ and; सहस्रशः by thousands; नानाविधानि of different sorts; दिव्यानि divine; नानावर्णाकृतीनि of various colours and shapes; च and.Commentary Divyani Divine supernatural.Satasah; Sahasrasah By the hundreds and thousands -- countless.O Arjuna; I want you to behold the Cosmic Form. All beings and entities are there. The fat and the lean; the short and the tall; the red and the black; the active and the passive; the rich and the poor; the intelligent and the dull; the healthy and the sick; the noisy and the silent; those that are awake; those that are asleep; the beautiful and the ugly; and all grades of beings with their distinctive marks are all there. The blueness of the sky; the yellowness of the silk; the redness of the twilight; the blackness of the coal; the whiteness of the snow; and the greenness of the leaves will be seen by you. You will also behold the objects of various shapes.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said: See My various divine forms, O Pārtha, of diverse hues and shapes, by the hundreds and thousands.
+
+Being thus requested, the Blessed Lord, proceeding to show His most wonderful form, said to Arjuna in effect, “Be careful!”—in the four verses beginning with: See My etc. Though the form is one, yet as it had different varieties, the plural—'forms'—is used. See My various, of different types, divine, supernatural, forms of diverse hues—white, black, etc.—and shapes, particular arrangement of parts, (by the hundred and thousands), infinite in number.
 </details>
 
 <details><summary>Telang</summary>
 
-The Deity said:
-In hundreds and in thousands see my forms, O son of Prithâ! various, divine, and of various colours and shapes.
+The Deity said: In hundreds and in thousands see my forms, O son of Prithâ! various, divine, and of various colours and shapes.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(11.5–7)*
+
+"The Holy One said, 'Behold, O son of Pritha, my forms by hundreds and thousands, various, divine, diverse in hue and shape. Behold the Adityas, the Vasus, the Rudras, the Aswins, and the Maruts. Behold, O Bharata, innumerable marvels unseen before (by thee). Behold, O thou of curly hair, the entire universe of mobiles and immobiles, collected together in this body of mine, whatever else thou mayst wish to see. Thou art, however, not competent to behold me with this eye of thine.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Behold, O son of Prithâ, by hundreds and thousands, My different forms celestial, of various colours and shapes.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+So did Pandu's Son behold  
+All this universe enfold  
+All its huge diversity  
+Into one vast shape, and be  
+Visible, and viewed, and blended  
+In one Body- subtle, splendid,  
+Nameless- th' All-comprehending  
+God of Gods, the Never-Ending  
+Deity!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+Behold, O Pârtha, a Form of Me, a hundred-fold, a thousandfold, various in kind, divine, various in colours and shapes.(5)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Behold, O Pârtha, forms of Me, a hundredfold, a
+
+thousandfold, various in kind, divine, various in colours and shapes. (5)
+
+**पश्य** behold; **मे** my; **पार्थ** O Pârtha: **रूपाणि** forms; **शतशः** hundredfold; **अथ** and; **सहस्रशः** thousandfold; **नानाविधानि** of many modes; **दिव्यानि** divine; **नानावर्णाकृतीनि= नाना वर्णाः आकृतयः च येषां तानि** many, colors, forms, and, whose, them.
 </details>
 </details>
 
@@ -513,51 +589,32 @@ In hundreds and in thousands see my forms, O son of Prithâ! various, divine, an
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.5।। श्रीभगवान् बोले -- हे पृथानन्दन ! अब मेरे अनेक तरहके, अनेक अनेक
-वर्णों और आकृतियोंवाले सैकड़ों-हजारों दिव्यरूपोंको तू देख।
+॥11.5॥ श्रीभगवान् बोले -- हे पृथानन्दन ! अब मेरे अनेक तरहके, अनेक अनेक वर्णों और आकृतियोंवाले सैकड़ों-हजारों दिव्यरूपोंको तू देख।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.5।।***व्याख्या--***'**पश्य मे पार्थ रूपाणि शतशोऽथ
-सहस्रशः'--**अर्जुनकी संकोचपूर्वक प्रार्थनाको सुनकर भगवान् अत्यधिक
-प्रसन्न हुए; अतः अर्जुनके लिये **'पार्थ'** सम्बोधनका प्रयोग करते हुए
-कहते हैं कि तू मेरे रूपोंको देख। रूपोंमें भी तीन-चार नहीं, प्रत्युत
-सैकड़ों-हजारों रूपोंको देख अर्थात् अनगिनत रूपोंको देख। भगवान्ने जैसे
-विभूतियोंके विषय कहा है कि मेरी विभूतियोंका अन्त नहीं आ सकता, ऐसे ही
-यहाँ भगवान्ने,अपने रूपोंकी अनन्तता बतायी है।
+॥11.5॥***व्याख्या--***'**पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः'--**अर्जुनकी संकोचपूर्वक प्रार्थनाको सुनकर भगवान् अत्यधिक प्रसन्न हुए; अतः अर्जुनके लिये **'पार्थ'** सम्बोधनका प्रयोग करते हुए कहते हैं कि तू मेरे रूपोंको देख। रूपोंमें भी तीन-चार नहीं, प्रत्युत सैकड़ों-हजारों रूपोंको देख अर्थात् अनगिनत रूपोंको देख। भगवान्ने जैसे विभूतियोंके विषय कहा है कि मेरी विभूतियोंका अन्त नहीं आ सकता, ऐसे ही यहाँ भगवान्ने,अपने रूपोंकी अनन्तता बतायी है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.5।। यदि समस्त आभूषण का मूल तत्त्व स्वर्ण है; तो विश्व का प्रत्येक
-आभूषण समष्टि स्वर्ण में उपलब्ध होना चाहिए। आभूषण में स्वर्ण को देखना
-अपेक्षत सरल है; क्योंकि वह इन्द्रियों के द्वारा किया जाने वाला दर्शन; है
-अर्थात् वह इन्द्रियगोचर है। परन्तु नाना आकार प्रकार तथा वर्णों के समस्त
-आभूषणों को समष्टि स्वर्ण में देख पाना अधिक कठिन है; क्योंकि वह बुद्धि
-द्वारा दिया जाने वाला दर्शन है अर्थात बुद्धिगम्य दर्शन है। इस बात को
-ध्यान में रखकर भगवान् के कथन को पढ़ने पर उनका अभिप्राय स्वत स्पष्ट हो
-जाता है। मेरे शतश और सहस्रश नाना प्रकार आकार तथा वर्णों के अलौकिक रूपों
-को देखो। भगवान् श्रीकृष्ण को अपना विराट् स्वरूप धारण करने की आवश्यकता
-नहीं थी क्योंकि अर्जुन को केवल इतना ही करना था कि अपने समक्ष स्थित रूप
-को वह देखे। परन्तु दुर्भाग्य से; द्रष्टव्य रूप को देखने के लिए उपयुक्त
-दर्शन का उपकरण उसके पास नहीं था; और इसलिए; अर्जुन उन सबको नहीं देख सका;
-जो भगवान् श्रीकृष्ण में पहले से ही विद्यमान था। सुदूर स्थित कोई नक्षत्र
-या किसी अन्य वस्तु को देखने के लिए दूरदर्शी यन्त्र का उपयोग किया जाता
-है। परन्तु उस यन्त्र की अक्षरेखा पर होने मात्र से वह वस्तु दिखाई नहीं दे
-सकती। उसे देखने के लिये दूरदर्शी यन्त्र को समायोजित करना पड़ता है; जिससे
-कि वह वस्तु सूक्ष्म निरीक्षक के दृष्टिपथ में आ जाये। इसी प्रकार
-श्रीकृष्ण ने स्वयं को विराट् रूप में परिवर्तित नहीं किया; परन्तु अर्जुन
-को केवल आन्तरिक समायोजन करने में सहायता प्रदान की जिससे कि वह भगवान्
-श्रीकृष्ण में विद्यमान विश्वरूप का अवलोकन कर सके। इसीलिये; भगवान् कहतें
-हैं कि; देखो। वे इस श्लोक में उन दर्शनीय वस्तुओं को गिनाते हैं। वे दिव्य
-रूप कौनसे हैं अगले श्लोक में बताते हैं
+॥11.5॥ यदि समस्त आभूषण का मूल तत्त्व स्वर्ण है; तो विश्व का प्रत्येक आभूषण समष्टि स्वर्ण में उपलब्ध होना चाहिए। आभूषण में स्वर्ण को देखना अपेक्षत सरल है; क्योंकि वह इन्द्रियों के द्वारा किया जाने वाला दर्शन; है अर्थात् वह इन्द्रियगोचर है। परन्तु नाना आकार प्रकार तथा वर्णों के समस्त आभूषणों को समष्टि स्वर्ण में देख पाना अधिक कठिन है; क्योंकि वह बुद्धि द्वारा दिया जाने वाला दर्शन है अर्थात बुद्धिगम्य दर्शन है। इस बात को ध्यान में रखकर भगवान् के कथन को पढ़ने पर उनका अभिप्राय स्वत स्पष्ट हो जाता है। मेरे शतश और सहस्रश नाना प्रकार आकार तथा वर्णों के अलौकिक रूपों को देखो। भगवान् श्रीकृष्ण को अपना विराट् स्वरूप धारण करने की आवश्यकता नहीं थी क्योंकि अर्जुन को केवल इतना ही करना था कि अपने समक्ष स्थित रूप को वह देखे। परन्तु दुर्भाग्य से; द्रष्टव्य रूप को देखने के लिए उपयुक्त दर्शन का उपकरण उसके पास नहीं था; और इसलिए; अर्जुन उन सबको नहीं देख सका; जो भगवान् श्रीकृष्ण में पहले से ही विद्यमान था। सुदूर स्थित कोई नक्षत्र या किसी अन्य वस्तु को देखने के लिए दूरदर्शी यन्त्र का उपयोग किया जाता है। परन्तु उस यन्त्र की अक्षरेखा पर होने मात्र से वह वस्तु दिखाई नहीं दे सकती। उसे देखने के लिये दूरदर्शी यन्त्र को समायोजित करना पड़ता है; जिससे कि वह वस्तु सूक्ष्म निरीक्षक के दृष्टिपथ में आ जाये। इसी प्रकार श्रीकृष्ण ने स्वयं को विराट् रूप में परिवर्तित नहीं किया; परन्तु अर्जुन को केवल आन्तरिक समायोजन करने में सहायता प्रदान की जिससे कि वह भगवान् श्रीकृष्ण में विद्यमान विश्वरूप का अवलोकन कर सके। इसीलिये; भगवान् कहतें हैं कि; देखो। वे इस श्लोक में उन दर्शनीय वस्तुओं को गिनाते हैं। वे दिव्य रूप कौनसे हैं अगले श्लोक में बताते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.5।। श्रीभगवान् ने कहा -- हे पार्थ ! मेरे सैकड़ों तथा सहस्रों नाना
-प्रकार के और नाना वर्ण तथा आकृति वाले दिव्य रूपों को देखो।।
+॥11.5॥ श्रीभगवान् ने कहा -- हे पार्थ ! मेरे सैकड़ों तथा सहस्रों नाना प्रकार के और नाना वर्ण तथा आकृति वाले दिव्य रूपों को देखो॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+_श्रीभगवान् बोले—_ हे पार्थ! अब तू मेरे सैकड़ों-हजारों नाना प्रकारके और नाना वर्ण तथा नाना आकृति-वाले अलौकिक रूपोंको देख॥५॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.5॥ हे पार्थ, तुम मेरे रुपों का दर्शन करो । सैंकड़ों, हज़ारों, भिन्न भिन्न प्रकार के, दिव्य, भिन्न भिन्न वर्णों और आकृतियों वाले ।
 </details>
 </details>
 

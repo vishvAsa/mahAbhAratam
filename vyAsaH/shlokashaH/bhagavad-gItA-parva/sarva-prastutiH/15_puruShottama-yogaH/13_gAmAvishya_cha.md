@@ -16,7 +16,7 @@ title = "13 गामाविश्य च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/13_gAmAvishya_cha.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 गामाविश्य च भूतानि धारयाम्यहमोजसा।  
 पुष्णामि चौषधीः सर्वाः सोमो भूत्वा रसात्मकः॥15.13॥
@@ -33,6 +33,7 @@ title = "13 गामाविश्य च"
 ॥15.13॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवम् अन्येषाम् अपि सर्वेषां तत्-तद्-विशेष-कार्य-जनन-शक्तिः स्वकीयेति  
@@ -44,6 +45,7 @@ title = "13 गामाविश्य च"
 **अहं [गां]** पृथिवीम् **आविश्य** सर्वाणि **भूतान्य् ओजसा** ममाप्रतिहत-सामर्थ्येन **धारयामि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Entering the earth I uphold all beings by My strength, namely, by My irresistible power,
@@ -69,6 +71,7 @@ Entering the earth I uphold all beings by My strength, namely, by My irresistibl
 तथाहम् अमृतरसमयः **सोमो भूत्वा सर्वौषधीः पुष्णामि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Likewise, becoming the Soma consisting of the juice of the nectar, I nourish all herbs.
@@ -88,6 +91,10 @@ Likewise, becoming the Soma consisting of the juice of the nectar, I nourish all
 12½. 'Interpenetrating the earth, do I, by My vigour, support creatures (thereon).'
 
 'And becoming the juicy moon, I do nourish all the plants.'
+
+Gā=earth; Ojas=vigour or energy irresistible. Entering into the earth, I support all creatures thereon by My vigour.
+
+Similarly, I become the moon full of the essence (rasa) of ambrosia, and nourish the growth of plants.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -238,6 +245,11 @@ Shruti says, येन द्यौरुग्रा पृथिवी च द
 
 them with nectarine essence. And having Moon as my body, I am only responsible for the growth of plants, trees etc is the bhaava.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I (Bhagavaan Sri-Krishna) enter the Earth and uphold all beings (chara-and-achara - moving and non-moving beings – humans, animals, plants and trees) by My Divine Power. In the form of Moon, I am the one who will nourish all herbs and plants making them juicy (with their respective nourishing qualities, in the form of food).
+</details>
 </details>
 
 </div>
@@ -248,113 +260,154 @@ them with nectarine essence. And having Moon as my body, I am only responsible f
 <details><summary>शङ्करः</summary>
 
 ॥15.13॥ -- **गां** पृथिवीम् **आविश्य** प्रविश्य **धारयामि भूतानि** जगत् **अहम् ओजसा** बलेन यत् बलं कामराग-विवर्जितम् ऐश्वरं रूपं  
-जगद्-विधारणाय पृथिव्याम् आविष्टं येन पृथिवी गुर्वी न अधः पतति न विदीर् यते च।  
-तथा च मन्त्र-वर्णः -- येन द्यौरुग्रा पृथिवी च दृढा (तै0 सं0 4।1।8) इति; स दाधार पृथिवीम् (तै0 सं0 4।1।8) इत्यादिश् च।  
-अतः गामाविश्य च भूतानि चराचराणि धारयामि इति युक्तम् उक्तम्।  
-किं च; पृथिव्यां जाताः **ओषधीः सर्वाः** व्रीहियवाद्याः **पुष्णामि** पुष्टिमतीः रसस्वादुमतीश् च करोमि **सोमो भूत्वा  
-रसात्मकः** सोमः सन् रसात्मकः रस-स्वभावः।  
-सर्व-रसानाम् आकरः सोमः।  
-स हि सर्व-रसात्मकः सर्वाः ओषधीः स्वात्मरसान् अनुप्रवेशयन् पुष्णाति॥  
-किं च --,
-</details>
+जगद्-विधारणाय पृथिव्याम् आविष्टं येन पृथिवी गुर्वी न अधः पतति न विदीर् यते च।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.13॥ -- **गां** पृथिवीम् **आविश्य** प्रविश्य **धारयामि भूतानि** जगत् **अहम् ओजसा** बलेन यत् बलं कामरागविवर्जितम् ऐश्वरं रूपं जगद्विधारणाय पृथिव्याम् आविष्टं येन पृथिवी गुर्वी न अधः पतति न विदीर्यते च। तथा च मन्त्रवर्णः -- येन द्यौरुग्रा पृथिवी च दृढा (तै0 सं0 4।1।8) इति; स दाधार पृथिवीम् (तै0 सं0 4।1।8) इत्यादिश्च। अतः गामाविश्य च भूतानि चराचराणि धारयामि इति युक्तमुक्तम्। किं च; पृथिव्यां जाताः **ओषधीः सर्वाः** व्रीहियवाद्याः **पुष्णामि** पुष्टिमतीः रसस्वादुमतीश्च करोमि **सोमो भूत्वा रसात्मकः** सोमः सन् रसात्मकः रसस्वभावः। सर्वरसानाम् आकरः सोमः। स हि सर्वरसात्मकः सर्वाः ओषधीः स्वात्मरसान् अनुप्रवेशयन् पुष्णाति॥ किं च --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-15.13 Ca, and; avisya, entering; gam, the earth; aham, I; dharayami,
-sustain; bhutani, the beings, the world; ojasa, through (My) power, the
-power that belongs to God and is free from passing and attachment, (and)
-which has penetrated the earth to support it, and owing to which the
-heavy earth does not fall and does not crumble. There is a similar
-mantra: 'By which the heaven is made mighty, and the earth firm' (Tai.
-Sam. 4.1.8.5), and also, 'He supported the earth' (op.cit., 4.1.8.3),
-etc. Hence, it has rightly been said, 'Entering the earth I sustain the
-moving and non-moving beings.' Moreover, pusnami, I nourish, I make
-healthy and full of the sweet flavour of juices; sarvah, all; osadhih,
-the plants-paddy, barley, etc.; bhutva, by becoming; somah, Soma;
-rasatmakah, which is of the nature of sap. Soma consists of all the
-juices; it is the source of all juices. Indeed, it nourishes all plants
-by infusing its own juice into everything. Besides,
+15.13 Ca, and; avisya, entering; gam, the earth; aham, I; dharayami, sustain; bhutani, the beings, the world; ojasa, through (My) power, the power that belongs to God and is free from passing and attachment, (and) which has penetrated the earth to support it, and owing to which the heavy earth does not fall and does not crumble.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.13॥ तथा --, मैं पृथिवीमें प्रविष्ट होकर अपने उस बलसे; जो कि कामना
-और आसक्तिसे रहित मेरा ऐश्वर्यबल जगत्को धारण करनेके लिये पृथिवीमें
-प्रविष्ट है; जिस बलके कारण भारवती पृथिवी नीचे नहीं गिरती और फटती भी
-नहीं; सारे जगत्को धारण करता हूँ। यही बात वेदमन्त्र भी कहते हैं कि जिससे
-द्युलोक और भारवती पृथिवी दृढ़ है तथा वह पृथिवीको धारण करता है इत्यादि।
-अतः यह कहना ठीक ही है कि मैं पृथिवीमें प्रविष्ट होकर चराचर समस्त
-भूतप्राणियोंको धारण करता हूँ। तथा मैं ही रसस्वरूप चन्द्रमा होकर
-पृथिवीमें उत्पन्न होनेवाली धान; जौ आदि समस्त ओषधियोंका पोषण करता हूँ
-अर्थात् उनको पुष्ट और स्वादयुक्त किया करता हूँ। जो सब रसोंका आत्मा है;
-रस ही जिसका स्वभाव है; जो समस्त रसोंकी खानि है वह सोम है; वही अपने रसका
-सञ्चार करके; समस्त वनस्पतियोंका पोषण किया करता है।
+॥15.13॥ तथा --, मैं पृथिवीमें प्रविष्ट होकर अपने उस बलसे; जो कि कामना और आसक्तिसे रहित मेरा ऐश्वर्यबल जगत्को धारण करनेके लिये पृथिवीमें प्रविष्ट है; जिस बलके कारण भारवती पृथिवी नीचे नहीं गिरती और फटती भी नहीं; सारे जगत्को धारण करता हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.13॥ इतश् च सर्वात्मत्वं प्रकृत-पदस्य युक्तम् इत्याह -- **किञ्चेति।**
-ईश्वरो हि पृथिवी देवता-रूपेण पृथिवीं प्रविश्य  
-भूत-शब्दितं जगदैश्वरेणैव बलेन
-बिभर्ति।  
-ततो गुर्व्यपि पृथिवी विदीर्य नाधो निपततीत्य्-अत्र प्रमाणम् आह --
-**तथा चेति।** परस्यैव हिरण्यगर्भात्मनावस्थानान्न मन्त्रयोर् अन्य-परतेति भावः।
-देवतात्मना द्यावापृथिव्योरुग्रत्वमुद्धरणत्व-सामर्थ्यं तथापीश्वरायत्तम् एव
-स्वरूप-धारणं तद् अपेक्षया दुर्बलत्वाद् इति द्रष्टव्यम्।  
-ईश्वरस्य सर्वात्मत्वे
-हेत्वन्तरम् आह -- **किञ्चेति।** रसात्मक-सोम-रूपतापत्तावपि कथमोषधीर् ईश्वरः
-सर्वाः पुष्णातीत्याशङ्क्याह -- **सर्वेति।**
+॥15.13॥ इतश् च सर्वात्मत्वं प्रकृत-पदस्य युक्तम् इत्याह -- **किञ्चेति।** ईश्वरो हि पृथिवी देवता-रूपेण पृथिवीं प्रविश्य  
+भूत-शब्दितं जगदैश्वरेणैव बलेन बिभर्ति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नाऩ् पूमियिल् पिरवेसित्तु ऎऩदु वलिमैयिऩाल् इन्द पिर पञ्जत्तैत् ताङ्गुगिऱेऩ्। अन्द पलमाऩदु कामम्, रागम् अऱ्ऱऐस्वर्यम् अदु जगत्तैत् ताङ्गुवदऱ्काग पूमियिल् नुऴैन्दु उळ्ळदाल् पूमियाऩदु कीऴे विऴुवदो, उदिर्वदो इल्लै।
+
+</details>
+
+</details>
+
+  
+तथा च मन्त्र-वर्णः -- येन द्यौरुग्रा पृथिवी च दृढा (तै॰ सं0 4।1।8) इति; स दाधार पृथिवीम् (तै॰ सं0 4।1।8) इत्यादिश् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+There is a similar mantra: 'By which the heaven is made mighty, and the earth firm' (Tai. Sam. 4.1.8.5), and also, 'He supported the earth' (op.cit., 4.1.8.3), etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यही बात वेदमन्त्र भी कहते हैं कि जिससे द्युलोक और भारवती पृथिवी दृढ़ है तथा वह पृथिवीको धारण करता है इत्यादि।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ततो गुर्व्यपि पृथिवी विदीर्य नाधो निपततीत्य्-अत्र प्रमाणम् आह -- **तथा चेति।** परस्यैव हिरण्यगर्भात्मनावस्थानान्न मन्त्रयोर् अन्य-परतेति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे वेदमन्दिरमुम् कूऱुगिऱदु। (“येऩ त्यौरुक्रा प्रदिवी स त्रुडा" ऎदऩाल् मेल् उलगमुम् पारमुळ्ळ पूलोगमुम् तिडमाग इरुक्किऱदो), ऎऩ्ऱुम् “स तादार प्रुदिवीम्” = अदु पूमियैत् ताङ्गुगिऱदु, ऎऩ्बवै मुदलियवैगळालुम्, आगैयाल् पूमियिल् नुऴैन्दु सरासरमाऩ पूदङ्गळैत् तिडमागत् ताङ्गुगिऱेऩ् ऎऩ्ऱु कूऱियदु पॊरुन्दुम्।
+
+</details>
+
+</details>
+
+  
+अतः गामाविश्य च भूतानि चराचराणि धारयामि इति युक्तम् उक्तम्।   
+किं च; पृथिव्यां जाताः **ओषधीः सर्वाः** व्रीहियवाद्याः **पुष्णामि** पुष्टिमतीः रसस्वादुमतीश् च करोमि **सोमो भूत्वा  
+रसात्मकः** सोमः सन् रसात्मकः रस-स्वभावः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, it has rightly been said, 'Entering the earth I sustain the moving and non-moving beings.' Moreover, pusnami, I nourish, I make healthy and full of the sweet flavour of juices; sarvah, all; osadhih, the plants-paddy, barley, etc.; bhutva, by becoming; somah, Soma; rasatmakah, which is of the nature of sap.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः यह कहना ठीक ही है कि मैं पृथिवीमें प्रविष्ट होकर चराचर समस्त भूतप्राणियोंको धारण करता हूँ। तथा मैं ही रसस्वरूप चन्द्रमा होकर पृथिवीमें उत्पन्न होनेवाली धान; जौ आदि समस्त ओषधियोंका पोषण करता हूँ अर्थात् उनको पुष्ट और स्वादयुक्त किया करता हूँ। जो सब रसोंका आत्मा है; रस ही जिसका स्वभाव है; जो समस्त रसोंकी खानि है वह सोम है; वही अपने रसका सञ्चार करके; समस्त वनस्पतियोंका पोषण किया करता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+देवतात्मना द्यावापृथिव्योरुग्रत्वमुद्धरणत्व-सामर्थ्यं तथापीश्वरायत्तम् एव स्वरूप-धारणं तद् अपेक्षया दुर्बलत्वाद् इति द्रष्टव्यम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् पूमियिल् विळैयुम् नॆल् मुदलिय तावरङ्गळै ऎल्लाम् रसत्तोडु कूडियुळ्ळ सन्दिरऩ् वडिवमागि वळमै उडैयदागवुम् सुवै उळ्ळदागवुम् सॆय्गिऱेऩ्। ऎदु ऎल्ला रसङ्गळुक्कुम् आत्मावाय् इरुक्किऱदो अदऱ्कु रसमे स्वबा वम्। ऎल्ला रसङ्गळुडैय इरुप्पिडमाग सन्दिरऩ् इरुक्किऱदु। अदुवे ऎल्ला स्तावरङ्गळिलुम् तऩ्ऩुडैय रस रूबमाग पिरवेसित्तु (नुऴैन्दु) अदै पोषिक्किऱदु (वळरच्चॆय्गिऱदु).
+
+</details>
+
+</details>
+
+  
+सर्व-रसानाम् आकरः सोमः।   
+स हि सर्व-रसात्मकः सर्वाः ओषधीः स्वात्मरसान् अनुप्रवेशयन् पुष्णाति॥   
+किं च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Soma consists of all the juices; it is the source of all juices. Indeed, it nourishes all plants by infusing its own juice into everything. Besides,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ईश्वरस्य सर्वात्मत्वे हेत्वन्तरम् आह -- **किञ्चेति।** रसात्मक-सोम-रूपतापत्तावपि कथमोषधीर् ईश्वरः सर्वाः पुष्णातीत्याशङ्क्याह -- **सर्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥15.13॥ न केवलम् आदित्यादि-गत-प्रकाशन-सामर्थ्यं मामकम् अपि तु पृथिव्यादि-गतं
-भूत-धारण-व्यापन-सामर्थ्यम् अपि मदीयमेवेत्याह -- **गाम् इति।** गां पृथिवीमाविश्य
-तां पृथिवीं दृढां कृत्वा भूतान्य् अहम् एव धारयामि ओजसा बलेन।  
-अन्यथा पृथिवी
-सिकतामुष्टिवद्विशीर्येत।  
-तथा च मन्त्र-वर्णःयेन द्यौरुग्रा पृथिवी च दृढा
-इति।  
+॥15.13॥ न केवलम् आदित्यादि-गत-प्रकाशन-सामर्थ्यं मामकम् अपि तु पृथिव्यादि-गतं भूत-धारण-व्यापन-सामर्थ्यम् अपि मदीयमेवेत्याह -- **गाम् इति।** गां पृथिवीमाविश्य तां पृथिवीं दृढां कृत्वा भूतान्य् अहम् एव धारयामि ओजसा बलेन।  
+अन्यथा पृथिवी सिकतामुष्टिवद्विशीर्येत।  
+तथा च मन्त्र-वर्णःयेन द्यौरुग्रा पृथिवी च दृढा इति।  
 स दाधार पृथिवीं इति।  
-च तथाहम् एव सोमो रसात्मको जलात्मकः-रसो जलं रसो
-हर्षः इत्य् अनेकार्थमञ्जरी।  
-जलमयो भूत्वा सर्वा ओषधीः पुष्णामि च रसवतीः
-पुष्टाश् च करोमि।  
-सोमो हि स्वात्म-रसानुप्रवेशेन सर्वा ओषधीः पुष्णातीति
-प्रसिद्धम्।
+च तथाहम् एव सोमो रसात्मको जलात्मकः-रसो जलं रसो हर्षः इत्य् अनेकार्थमञ्जरी।  
+जलमयो भूत्वा सर्वा ओषधीः पुष्णामि च रसवतीः पुष्टाश् च करोमि।  
+सोमो हि स्वात्म-रसानुप्रवेशेन सर्वा ओषधीः पुष्णातीति प्रसिद्धम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥15.13॥ किंच यद्धलं कामराग-विवर्जितमैश्वरं जगद्विधाराणाय
-पृथिव्यामाविष्टं येन गुर्वी पृथ्वी नाधः पतति नापि
-सिकतामुष्टिवज्जलोपरिस्थितापि विशीर्यते।  
-तथाच मन्त्र-वर्णःयेन द्योरुग्रा
-पृथिवी च दृढा इति;स दाधार पृथिवीं इति च; तेनौजसा बलेन गां पृथिवीमाविश्य
-प्रविश्य भूतानि चराचराणि धारयामि।  
-किंच रसात्मकः सर्व-रस-स्वभावः सोमो
-भूत्वा स्वात्मरसावेशेन पृथिव्या जाता  
-ओषधीः सर्वा व्रीहियवाद्याः पुष्णामि
-पुष्टिमती रसस्वादवतीश् च करोमि।
+॥15.13॥ किंच यद्धलं कामराग-विवर्जितमैश्वरं जगद्विधाराणाय पृथिव्यामाविष्टं येन गुर्वी पृथ्वी नाधः पतति नापि सिकतामुष्टिवज्जलोपरिस्थितापि विशीर्यते।  
+तथाच मन्त्र-वर्णःयेन द्योरुग्रा पृथिवी च दृढा इति;स दाधार पृथिवीं इति च; तेनौजसा बलेन गां पृथिवीमाविश्य प्रविश्य भूतानि चराचराणि धारयामि।  
+किंच रसात्मकः सर्व-रस-स्वभावः सोमो भूत्वा स्वात्मरसावेशेन पृथिव्या जाता  
+ओषधीः सर्वा व्रीहियवाद्याः पुष्णामि पुष्टिमती रसस्वादवतीश् च करोमि।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥15.13॥ किंच गां पृथिवीं पृथिवी देवता-रूपेणाविश्य ओजसा निजेन बलेन पृथिवीं
-धूलिम् उष्टि-तुल्यां दृढी-कृत्य भूतानि पृथिव्याधेयानि वस्तून्य् अहम् एव धारयामि।
-अन्यथा पृथिवी सिकतामुष्टि-वद् विशीर्येताधो निमज्जेद्वा।  
-येन द्यौरुग्रा
-पृथिवी च दृढा इति मन्त्र-वर्णात् स दाधार पृथिवीं इति च हिरण्य-गर्भ-भावापन्नं
-भगवन्तमेवाह।  
-किंच रसात्मकः सर्व-रस-स्वभावः सोमो भूत्वा ओषधीः सर्वा
-व्रीहियवाद्याः पृथिव्यां जाता अहम् एव पुष्णामि पुष्टिमतीः स्वादु-मतीश् च
-करोमि।
+॥15.13॥ किंच गां पृथिवीं पृथिवी देवता-रूपेणाविश्य ओजसा निजेन बलेन पृथिवीं धूलिम् उष्टि-तुल्यां दृढी-कृत्य भूतानि पृथिव्याधेयानि वस्तून्य् अहम् एव धारयामि। अन्यथा पृथिवी सिकतामुष्टि-वद् विशीर्येताधो निमज्जेद्वा।  
+येन द्यौरुग्रा पृथिवी च दृढा इति मन्त्र-वर्णात् स दाधार पृथिवीं इति च हिरण्य-गर्भ-भावापन्नं भगवन्तमेवाह।  
+किंच रसात्मकः सर्व-रस-स्वभावः सोमो भूत्वा ओषधीः सर्वा व्रीहियवाद्याः पृथिव्यां जाता अहम् एव पुष्णामि पुष्टिमतीः स्वादु-मतीश् च करोमि।
 </details>
 
 <details><summary>रामरायः - १३</summary>
@@ -417,6 +470,14 @@ by infusing its own juice into everything. Besides,
 <details><summary>Mahadeva Sastri</summary>
 
 Penetrating the earth I support all beings by (My) Energy; and having become the watery moon I nourish all herbs.
+
+Moreover,
+
+Energy (ojas): the energy of the Îsvara. It is devoid of desires and passions. It permeates the earth for supporting the world. Held by that energy, the massive earth does not fall down and is not shattered to pieces. So it is chanted as follows:—
+
+"Whereby the vast heaven and the earth are firmly held." "He held the earth firm."—(Taittirîya-Samhitâ, 4-1-8).
+
+Thus do I, penetrating the Earth, support the moving and unmoving objects. Moreover, becoming the savoury moon, I nourish all the herbs germinating on the Earth, such as rice and wheat, and make them savoury. Soma (the moon) is the repository of all savours. It is indeed the savoury moon that nourishes all herbs by infusing savours into them.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -434,6 +495,12 @@ Penetrating the earth I support all beings by (My) Energy; and having become the
 पुष्टिमतीः स्वादु-मतीश् च करो मीत्यर्थः ।  
 इतश् च स्वस्य सर्वात्मकत्वे हेत्वन्तरमाह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम् —किञ्च-(अयञ्च विभूतिसंक्षेप ईश्वरस्य)—गामिति । व्याख्या —गां पृथिवीम्, आविश्य प्रविश्य (अहम्) ओजसा बलेन भूतानि जगद् धारयामि बिभर्मि । यद् बलं मम कामरागविवर्जितं वैष्णवम् ऐश्वरं जगद्विधारणाय पृथिव्या अन्तः-प्रविष्टम्, तेन बलेन जगद् धारयामीत्यर्थः । येन कारणेन गुर्वी अपि पृथिवी नाधःपतति, न च विदीर्यंते । तथा च
+
+मन्त्रवर्णः- ऽयेन द्यौरुप्रा पृथिवी च दृढाऽ (तै० सं० ४।
 </details>
 </details>
 
@@ -444,8 +511,7 @@ Penetrating the earth I support all beings by (My) Energy; and having become the
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥15.12 -- 15.14॥ पूर्वोक्तमेव ज्ञानं प्रपञ्चयति --
-यदादित्यगतमित्यादिना। गां भूमिम्।
+॥15.12 -- 15.14॥ पूर्वोक्तमेव ज्ञानं प्रपञ्चयति -- यदादित्यगतमित्यादिना। गां भूमिम्।
 </details>
 
 <details><summary>जयतीर्थः</summary>
@@ -456,6 +522,35 @@ Penetrating the earth I support all beings by (My) Energy; and having become the
 <details><summary>Subba Rau</summary>
 
 Having entered into the earth I support all beings by My own power, and having become Soma, the embodiment of Amrita Rasa, I nourish all plants.
+
+V. Having become Soma: under the name of Soma so-called because of gentleness. I enable all the plants and herbs to grow and develop. (13.)
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+गामाविश्य च भूतानि धारयाम्यहमोजसा । पुष्णामि चौषधीः सर्वाः सोमो भूत्वा रसात्मकः इत्यत्र गां भूमिम् । सोमो भूत्वा गामा- विश्येतिवत् सोमाविष्टो भूत्वा ।
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+‘गामाविश्य’ इत्यत्र गोशब्दो धेनुवाचीत्याशयेनाह– धेनोरिति
+
+॥ १३ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** किञ्च गां भूमिम् आविश्य भूतानि सशरीरान् जीवान् ओजसा बलेन स्वसामर्थ्येन धारयामि । किञ्चाहमेव रसात्मको ऽमृतरसम् आददानः, रसस्वामी वा सोमः सौम्यत्वात् सोमनामकः, चन्द्रगतत्वाच्च सोमशब्दवाच्यो भूत्वा सर्वा ओषधीर् व्रीहियवाद्याः पुष्णामि पुष्टिमतीः स्वादुमतीश्च करोमि ॥ १३ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+गोशब्दस्यानेकार्थत्वात् तस्यार्थमाह– गामिति ।
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+गां भूमिम् ओजसा अचिन्त्यशक्त्यता आविश्य प्रविश्य चराचरभूतानि धारयामि। भुवि यद्भूतादिधारणसामर्थ्यं तन्मदीयमित्यर्थः। अमृतप्रचुरः सोमो भूत्वा तत्र स्थित्वा व्रीह्याद्यौषधीः पुष्णामि वर्धयामि। चन्द्रे यदौषधीपोषणसामर्थ्यं तन्मदीयमित्यर्थः।
 </details>
 </details>
 
@@ -482,19 +577,12 @@ Having entered into the earth I support all beings by My own power, and having b
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥15.13॥ किञ्च सूर्यादिष्विव भूम्यादिष्वपि या धारणपोषणपाचनशक्तिः साऽपि
-मदीयेत्याह -- गामिति। ओजसा भुवमाविश्य भूतानि धारयामि तत्र
-धारणशक्तिर्मदंशतेजोभूता। पोषणशक्तिमाह -- सोम एव पुष्णामीति
-रसात्मकोऽमृतमयः सोमो भूत्वौषधीः व्रीह्याद्याः पुष्णामि। इदं च
-सोमोत्पत्तौ निरूपितम्।
+॥15.13॥ किञ्च सूर्यादिष्विव भूम्यादिष्वपि या धारणपोषणपाचनशक्तिः साऽपि मदीयेत्याह -- गामिति। ओजसा भुवमाविश्य भूतानि धारयामि तत्र धारणशक्तिर्मदंशतेजोभूता। पोषणशक्तिमाह -- सोम एव पुष्णामीति रसात्मकोऽमृतमयः सोमो भूत्वौषधीः व्रीह्याद्याः पुष्णामि। इदं च सोमोत्पत्तौ निरूपितम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥15.13॥ एवमेव सर्वरूपो भूत्वा सर्वं करोमीत्याह -- गामाविश्येति। गां
-पृथ्वीं ओजसा बलेन आविश्य अहं भूतानि धारयामि। अहमेव सोमः अमृतमयरसात्मको
-रसमयो भूत्वा औषधीः सर्वा व्रीह्यादिकाः भूतानां पृथ्वीरूपेण धृतानां
-रसपोषार्थं पुष्णामि पुष्टाः करोमि वर्धयामीत्यर्थः।
+॥15.13॥ एवमेव सर्वरूपो भूत्वा सर्वं करोमीत्याह -- गामाविश्येति। गां पृथ्वीं ओजसा बलेन आविश्य अहं भूतानि धारयामि। अहमेव सोमः अमृतमयरसात्मको रसमयो भूत्वा औषधीः सर्वा व्रीह्यादिकाः भूतानां पृथ्वीरूपेण धृतानां रसपोषार्थं पुष्णामि पुष्टाः करोमि वर्धयामीत्यर्थः।
 </details>
 </details>
 
@@ -504,9 +592,38 @@ Having entered into the earth I support all beings by My own power, and having b
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥15.13॥ किंच **-- गामाविश्येति।** गां पृथ्वीमोजसा बलेनाधिष्ठाय अहमेव
-चराचराणि भूतानि धारयामि; अहमेव रसमयः सोमो भूत्वा व्रीह्याद्यौषधीः सर्वाः
-संवर्धयामि।
+॥15.13॥ किंच **-- गामाविश्येति।** गां पृथ्वीमोजसा बलेनाधिष्ठाय अहमेव चराचराणि भूतानि धारयामि; अहमेव रसमयः सोमो भूत्वा व्रीह्याद्यौषधीः सर्वाः संवर्धयामि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/15_puruShottama-yogaH/13_gAmAvishya_cha.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+गां पृथ्वीम् ओजसा स्व-शक्त्याविश्याधिष्ठायाहम् एव चराचराणि भूतानि धारयामि । तथाहम् एवामृत-रसमयः सोमो भूत्वा ब्रीह्य्-आद्य्-औषधीः सर्वाः संवर्धयामि ॥१३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+गाम् इति पांशु-मुष्टि-तुल्यां गां पृथिवीम् ओजसा स्व-शक्त्याविश्य दृढीकृत्य भूतानि स्थिर-चराणि धारयामि । मन्त्र-वर्णश् चैवम् आह -- येन द्यौर् उग्रा पृथिवी च दृढा [ऋक् ८.७.३.१] इति । अन्यथासौ सिकता-मुष्टिवद्-विशीर्येण निमज्जेद् वेति भावः । तथाहम् एव रसात्मकः सोमो ऽमृतमयश् चन्द्रो भूत्वा सर्वा औषधीर् निखिला ब्रीह्य्-आद्याः पुष्णामि । स्वादु-विविध-रस-पूर्णाः करोमि । तथा च भूमिलोके स्थितस्य जीवस्य विविध-प्रासाद-बाटिका-तडागादि-क्रीडा-स्थानानि निर्माय नाना-रसान् भुञ्जानस्य तत्-तत्-साधनम् अहम् एवेति ॥१३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/15_puruShottama-yogaH/13_gAmAvishya_cha.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+गां भूमिं आविश्य प्रविश्य भूतानि सर्वानपि प्राणिनः ओजसा मद्बलेन अहमेव धारयामि । एवमेव रसात्मको सर्वरसमयस्सोमश्चन्द्रो भूत्वा अहमेव सर्वा ओषधीश्च पुष्णामि पोषयामि । ओषधीशो निशापतिः इति चन्द्रस्य ओषधीषत्वं प्रसिद्धमेव । सर्वेऽपि प्राणिनः परमात्मान-माश्रित्यैव तिष्ठन्ति । तदवलम्बनेनैव सर्वे जीवन्ति । एवं सर्वविश्रान्ति-स्थलभूतः परमात्मा शिवागमेषु स्थलशब्देनैव व्यवह्रियते । न केवलं सृष्ट्यनंतरं किंतु प्रलयकालेऽपि सर्वेषां जीवानां पञ्चतत्त्वानां च स एव विश्रांतिस्थलं संपद्यते । तथा च प्राक् अद्य उत्तरकाले च स एव चराचरात्मकस्यास्य जगत आश्रयभूतं विश्रांतिस्थलं वर्तते । अतस्तस्य स्थलाभिधानं सम्यक् शोभते । एवमेव चिदचितां लयगमनाश्रयत्वात् । सः लिङ्गमित्यप्यधीयते । अस्याखण्डलिङ्गस्य प्रकाशेनैव न केवलं सूर्यादयः परं त्वितरेऽपि जीवाः प्रकाशंते ॥ १३ ॥
+</details>
 
 </details>
 
@@ -522,20 +639,17 @@ Having entered into the earth I support all beings by My own power, and having b
 
 <details><summary>गम्भीरानन्दः</summary>
 
-15.13 And entering the earth I sustain the beings through (My) power;
-and nourish all the plants by becoming Soma \[According to S. and most other translators, Soma means the moon.-Tr.\] which is of the nature of sap.
+15.13 And entering the earth I sustain the beings through (My) power; and nourish all the plants by becoming Soma \[According to S. and most other translators, Soma means the moon.-Tr.\] which is of the nature of sap.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-15.13 1 enter this world and animate all My creatures with My vitality;
-and by My cool moonbeams I nourish the plants.
+15.13 1 enter this world and animate all My creatures with My vitality; and by My cool moonbeams I nourish the plants.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-15.13. And penetrating the earth I support \[all\] beings with \[My\]
-energy; being the sapful moon, I nourish all plants.
+15.13. And penetrating the earth I support \[all\] beings with \[My\] energy; being the sapful moon, I nourish all plants.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -545,23 +659,97 @@ energy; being the sapful moon, I nourish all plants.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-15.13 गाम the earth; आविश्य permeating; च and; भूतानि all beings;
-धारयामि support; अहम् I; ओजसा by (My) energy; पुष्णामि (I) nourish; च
-and; औषधीः the herbs; सर्वाः all; सोमः moon; भूत्वा having become
-रसात्मकः watery.Commentary The immanence of the Lord as the allsustaining life is described in this verse.Ojas The energy of the Lord (Isvara). The vast heaven and earth are firmly held by this energy.
-It permeates the earth to support the world. This energy is destitute of passion and attachment. As the vast earth is supported by the energy of the Lord; it does not fall; it is not broken down to pieces and it does not sink into the nether worlds.The Lord penetrates the earth and supports all movable and immovable objects by His energy.Rasatmakah somah The watery moon The moon is regarded as the repository of all savours or,fluids (Rasas). I; becoming the watery moon; nourish all herbs and plants such as rice; wheat; etc.; by infusing sap into them;
-and make them savoury. I feed the vegetable kingdom with My vital juice
-(Ojas) which pervades the soil and generates sweet juice or sap in herbs; plants and trees. The watery or savoury moon nourishes all herbs and plants by infusing sap or savours into them.Moreover --
+15.13 गाम the earth; आविश्य permeating; च and; भूतानि all beings; धारयामि support; अहम् I; ओजसा by (My) energy; पुष्णामि (I) nourish; च and; औषधीः the herbs; सर्वाः all; सोमः moon; भूत्वा having become रसात्मकः watery.Commentary The immanence of the Lord as the allsustaining life is described in this verse.Ojas The energy of the Lord (Isvara). The vast heaven and earth are firmly held by this energy. It permeates the earth to support the world. This energy is destitute of passion and attachment. As the vast earth is supported by the energy of the Lord; it does not fall; it is not broken down to pieces and it does not sink into the nether worlds.The Lord penetrates the earth and supports all movable and immovable objects by His energy.Rasatmakah somah The watery moon The moon is regarded as the repository of all savours or,fluids (Rasas). I; becoming the watery moon; nourish all herbs and plants such as rice; wheat; etc.; by infusing sap into them; and make them savoury. I feed the vegetable kingdom with My vital juice (Ojas) which pervades the soil and generates sweet juice or sap in herbs; plants and trees. The watery or savoury moon nourishes all herbs and plants by infusing sap or savours into them.Moreover --
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Entering the earth with My energy, I support the beings; and I nourish all the herbs, becoming the watery moon.
+
+Further: Entering etc. Entering the earth with My energy, presiding over it by My prowess, I support the moving and unmoving beings. I Myself becoming the watery moon, develop all the herbs such a rice.
 </details>
 
 <details><summary>Telang</summary>
 
 Entering the earth, I by my power support all things; and becoming the juicy moon, I nourish all herbs.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(15.13–14)*
+
+Entering into the earth I uphold creatures by my force; and becoming the juicy moon I nourish all herbs. Myself becoming the vital heat (Vaiswanara) residing in the bodies of creatures that breathe, (and) uniting with the upward and the downward life-breaths, I digest the four kinds of food. I am seated in the hearts of all. From Me are memory and knowledge and the loss of both.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Entering the earth with My energy, I support all beings, and I nourish all the herbs, becoming the watery moon.
+
+> *Note:* Energy—Ojas: The energy of the Ishvara, whereby the vast heaven and the earth are firmly held.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(15.13–19)*
+
+When, in this world of manifested life,  
+The undying Spirit, setting forth from Me,  
+Taketh on form, it draweth to itself  
+From Being's storehouse,- which containeth all,-  
+Senses and intellect. The Sovereign Soul  
+Thus entering the flesh, or quitting it,  
+Gathers these up, as the wind gathers scents,  
+Blowing above the flower.-beds. Ear and Eye,  
+And Touch and Taste, and Smelling, these it takes,-  
+Yea, and a sentient mind;- linking itself  
+To sense-things so.  
+The unenlightened ones  
+Mark not that Spirit when he goes or comes,  
+Nor when he takes his pleasure in the form,  
+Conjoined with qualities; but those see plain  
+Who have the eyes to see. Holy souls see  
+Which strive thereto. Enlightened, they perceive  
+That Spirit in themselves; but foolish ones,  
+Even though they strive, discern not, having hearts  
+Unkindled, ill-informed!  
+Know, too, from Me  
+Shineth the gathered glory of the suns  
+Which lighten all the world: from Me the moons  
+Draw silvery beams, and fire fierce loveliness.  
+I penetrate the clay, and lend all shapes  
+Their living force; I glide into the plant-  
+Root, leaf, and bloom- to make the woodlands green  
+With springing sap. Becoming vital warmth,  
+I glow in glad, respiring frames, and pass,  
+With outward and with inward breath, to feed  
+The body by all meats.  
+For in this world  
+Being is twofold: the Divided, one;  
+The Undivided, one. All things that live  
+Are "the Divided." That which sits apart,  
+"The Undivided."  
+Higher still is He,  
+The Highest, holding all, whose Name is LORD,  
+The Eternal, Sovereign, First! Who fills all worlds,  
+Sustaining them. And- dwelling thus beyond  
+Divided Being and Undivided- I  
+Am called of men and Vedas, Life Supreme,  
+The PURUSHOTTAMA.  
+Who knows Me thus,  
+With mind unclouded, knoweth all, dear Prince!  
+And with his whole soul ever worshippeth Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Permeating the soil, I support beings by my vital energy, and having become the delicious Soma I nourish all plants.(13)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Permeating the soil, I support beings by My vital energy, and having become the delicious Soma¹ I nourish all plants.(13)
+
+**गाम्**the earth; **आविश्य** having entered; **च** and; **भूतानि** beings; **धारयामि** support; अहं I **ओजसा** by vitality; **पुष्णामि** (I) nourish; **च** and; **ओषधीः** plants **सर्वाः** all; **सोमः** Soma; **भूत्वा** having become **रसात्मकः = रसः आत्मा यस्य सः** sap, nature, whose, it,
 </details>
 </details>
 
@@ -572,87 +760,40 @@ Entering the earth, I by my power support all things; and becoming the juicy moo
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।15.13।। मैं ही पृथ्वीमें प्रविष्ट होकर अपनी शक्तिसे समस्त प्राणियोंको
-धारण करता हूँ; और मैं ही रसमय चन्द्रमाके रूपमें समस्त
-ओषधियों-(वनस्पतियों-) को पुष्ट करता हूँ।
+॥15.13॥ मैं ही पृथ्वीमें प्रविष्ट होकर अपनी शक्तिसे समस्त प्राणियोंको धारण करता हूँ; और मैं ही रसमय चन्द्रमाके रूपमें समस्त ओषधियों-(वनस्पतियों-) को पुष्ट करता हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।15.13।।***व्याख्या --***  **गामाविश्य च भूतानि धारयाम्यहमोजसा --**
-भगवान् ही पृथ्वीमें प्रवेश करके उसपर स्थित सम्पूर्ण स्थावरजङ्गम
-प्राणियोंको धारण करते हैं। तात्पर्य यह है कि पृथ्वीमें जो धारणशक्ति
-देखनेमें आती है; वह पृथ्वीकी अपनी न होकर भगवान्की ही है **(टिप्पणी प₀
-774.1)**।  
+॥15.13॥***व्याख्या --***  **गामाविश्य च भूतानि धारयाम्यहमोजसा --** भगवान् ही पृथ्वीमें प्रवेश करके उसपर स्थित सम्पूर्ण स्थावरजङ्गम प्राणियोंको धारण करते हैं। तात्पर्य यह है कि पृथ्वीमें जो धारणशक्ति देखनेमें आती है; वह पृथ्वीकी अपनी न होकर भगवान्की ही है **(टिप्पणी प॰ 774.1)**।  
   
-वैज्ञानिक भी इस बातको स्वीकार करते हैं कि पृथ्वीकी अपेक्षा जलका स्तर
-ऊँचा है और पृथ्वीपर जलका भाग स्थलकी अपेक्षा बहुत अधिक है **(टिप्पणी प₀
-774.2)**। ऐसा होनेपर भी पृथ्वी जलमग्न नहीं होती -- यह भगवान्की
-धारणशक्तिका ही प्रभाव है। पृथ्वीके उपलक्षणसे यह समझना चाहिये कि पृथ्वीके
-सिवाय जहाँ भी धारणशक्ति देखनेमें आती है; वह सब भगवान्की ही है। पृथ्वीमें
-अन्नादि ओषधियोंको उत्पन्न करनेकी (उत्पादिका) शक्ति एवं
-गुरुत्वाकर्षणशक्ति भी भगवान्की ही समझनी चाहिये।**पुष्णामि चौषधीः सर्वाः
-सोमो भूत्वा रसात्मकः --** चन्द्रमामें दो शक्तियाँ हैं -- प्रकाशिकाशक्ति
-और पोषणशक्ति। प्रकाशिकाशक्तिमें अपने प्रभावका वर्णन पूर्वश्लोकमें करनेके
-बाद अब भगवान् इस श्लोकमें,चन्द्रमाकी पोषणशक्तिमें अपना प्रभाव बताते हैं
-कि चन्द्रमाके माध्यमसे सम्पूर्ण वनस्पतियोंको मैं ही पुष्ट करता
-हूँ। चन्द्रमा शुक्लपक्षमें पोषक और कृष्णपक्षमें शोषक होता है।
-शुक्लपक्षमें रसमय चन्द्रमाकी मधुर किरणोंसे अमृतवर्षा होनेके कारण ही
-लतावृक्षादि पुष्ट होते हैं और फलतेफूलते हैं। माताके उदरमें स्थित शिशु भी
-शुक्लपक्षमें वृद्धिको प्राप्त होता है। यहाँ **सोमः** पद चन्द्रलोकका वाचक
-है; चन्द्रमण्डलका नहीं। नेत्रोंसे हमें जो दीखता है; वह चन्द्रमण्डल है।
-चन्द्रमण्डलसे भी ऊपर (आँखोंसे न दीखनेवाला) चन्द्रलोक है। उपर्युक्त
-पदोंमें विशेषरूपसे **सोमः** पद देनेका अभिप्राय यह है कि चन्द्रमामें
-प्रकाशके साथसाथ अमृतवर्षाकी शक्ति भी है। वह अमृत पहले चन्द्रलोकसे
-चन्द्रमण्डलमें आता है और फिर चन्द्रमण्डलसे भूमण्डलपर आता है। यहाँ
-**ओषधीः** पदके अन्तर्गत गेहूँ; चना आदि सब प्रकारके अन्न समझने चाहिये।
-चन्द्रमाके द्वारा पुष्ट हुए अन्नका भोजन करनेसे ही मनुष्य; पशु; पक्षी आदि
-समस्त प्राणी पुष्टि प्राप्त करते हैं। ओषधियों; वनस्पतियोंमें शरीरको
-पुष्ट करनेकी जो शक्ति है; वह चन्द्रमासे आती है। चन्द्रमाकी वह पोषणशक्ति
-भी उसकी अपनी न होकर भगवान्की ही है। भगवान् ही चन्द्रमाको निमित्त बनाकर
-सबका पोषण करते हैं।  
+वैज्ञानिक भी इस बातको स्वीकार करते हैं कि पृथ्वीकी अपेक्षा जलका स्तर ऊँचा है और पृथ्वीपर जलका भाग स्थलकी अपेक्षा बहुत अधिक है **(टिप्पणी प॰ 774.2)**। ऐसा होनेपर भी पृथ्वी जलमग्न नहीं होती -- यह भगवान्की धारणशक्तिका ही प्रभाव है। पृथ्वीके उपलक्षणसे यह समझना चाहिये कि पृथ्वीके सिवाय जहाँ भी धारणशक्ति देखनेमें आती है; वह सब भगवान्की ही है। पृथ्वीमें अन्नादि ओषधियोंको उत्पन्न करनेकी (उत्पादिका) शक्ति एवं गुरुत्वाकर्षणशक्ति भी भगवान्की ही समझनी चाहिये।**पुष्णामि चौषधीः सर्वाः सोमो भूत्वा रसात्मकः --** चन्द्रमामें दो शक्तियाँ हैं -- प्रकाशिकाशक्ति और पोषणशक्ति। प्रकाशिकाशक्तिमें अपने प्रभावका वर्णन पूर्वश्लोकमें करनेके बाद अब भगवान् इस श्लोकमें,चन्द्रमाकी पोषणशक्तिमें अपना प्रभाव बताते हैं कि चन्द्रमाके माध्यमसे सम्पूर्ण वनस्पतियोंको मैं ही पुष्ट करता हूँ। चन्द्रमा शुक्लपक्षमें पोषक और कृष्णपक्षमें शोषक होता है। शुक्लपक्षमें रसमय चन्द्रमाकी मधुर किरणोंसे अमृतवर्षा होनेके कारण ही लतावृक्षादि पुष्ट होते हैं और फलतेफूलते हैं। माताके उदरमें स्थित शिशु भी शुक्लपक्षमें वृद्धिको प्राप्त होता है। यहाँ **सोमः** पद चन्द्रलोकका वाचक है; चन्द्रमण्डलका नहीं। नेत्रोंसे हमें जो दीखता है; वह चन्द्रमण्डल है। चन्द्रमण्डलसे भी ऊपर (आँखोंसे न दीखनेवाला) चन्द्रलोक है। उपर्युक्त पदोंमें विशेषरूपसे **सोमः** पद देनेका अभिप्राय यह है कि चन्द्रमामें प्रकाशके साथसाथ अमृतवर्षाकी शक्ति भी है। वह अमृत पहले चन्द्रलोकसे चन्द्रमण्डलमें आता है और फिर चन्द्रमण्डलसे भूमण्डलपर आता है। यहाँ **ओषधीः** पदके अन्तर्गत गेहूँ; चना आदि सब प्रकारके अन्न समझने चाहिये। चन्द्रमाके द्वारा पुष्ट हुए अन्नका भोजन करनेसे ही मनुष्य; पशु; पक्षी आदि समस्त प्राणी पुष्टि प्राप्त करते हैं। ओषधियों; वनस्पतियोंमें शरीरको पुष्ट करनेकी जो शक्ति है; वह चन्द्रमासे आती है। चन्द्रमाकी वह पोषणशक्ति भी उसकी अपनी न होकर भगवान्की ही है। भगवान् ही चन्द्रमाको निमित्त बनाकर सबका पोषण करते हैं।  
   
-***सम्बन्ध --***  समष्टिशक्तिमें अपना प्रभाव बतानेके बाद अब भगवान् जिस
-शक्तिसे व्यष्टिजगत्में क्रियाएँ हो रही हैं; उस व्यष्टिशक्तिमें अपना
-प्रभाव बताते हैं।
+***सम्बन्ध --***  समष्टिशक्तिमें अपना प्रभाव बतानेके बाद अब भगवान् जिस शक्तिसे व्यष्टिजगत्में क्रियाएँ हो रही हैं; उस व्यष्टिशक्तिमें अपना प्रभाव बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।15.13।। निसन्देह कृत्रिम उर्वरकों के आविष्कार के बहुत पूर्व से पृथ्वी
-का दीर्घ इतिहास रहा है। संभवत अतीत के कुछ युगों में वर्तमान समय से भी
-अधिक जनसंख्या इस पृथ्वी रही होगी। इस पर भी पृथ्वी ने जीवन को धारण कर रखा
-है। इस लोक के प्राणियों के धारणपोषण करने की पृथ्वी की क्षमता; उष्णता;
-खनिज द्रव्य आदि सभी भगवान् के ओजस्वरूप हैं। इसका अर्थ यह हुआ कि जो
-चैतन्य सूर्य की उपाधि में प्रकाश तथा उष्णता के रूप में व्यक्त होता है;
-वही चैतन्य पृथ्वी में उसकी उर्वरा शक्ति और जीवन को धारण करने वाली गुप्त
-पौष्टिकता के रूप में व्यक्त होता है। रसस्वरूप चन्द्रमा बनकर मैं औषधियों
-का पोषण करता हूँ वही एक चेतन तत्त्व चन्द्रमा के माध्यम से चन्द्रप्रकाश
-के रूप में व्यक्त होकर वनस्पतियों को पौष्टिक तत्त्वों से भर देता है। यदि
-इस कथन को पूर्व की पीढ़ी ने अस्वीकार किया होगा; तो आज की वैज्ञानिक
-शिक्षा पाये हुये विद्यार्थी गण इस कथन को चुनौती देने का साहस नहीं
-करेंगे। आधुनिक कृषि विज्ञान यह सिद्ध करता है कि ग्रहमण्डलों का; और विशेष
-रूप से चन्द्रमा का; कृषि की अनुमानित उपज से एक अटूट सम्बन्ध है आधुनिक
-प्रयोगों से प्राप्त विवरणानुसार जहाँ टमाटर के बीजों को पूर्णिमा के दिन
-बोया गया और पुन पूर्णिमा के दिन ही तोड़ा गया; तो वहाँ अनुसंधानकर्ताओं ने
-पाया कि टमाटर की उपज सामान्य की अपेक्षा अधिक हुई थी। यह एक सुविदित और
-सर्वत्र स्वीकृत तथ्य है कि बीजों के लिये सुरक्षित रखे गये धान को न केवल
-सूर्य के ताप में सुखाया जाता है; वरन् उसे चन्द्रमा के प्रकाश में भी रखा
-जाता है। प्राकृतिक तथा आयुर्वेदिक चिकित्सक भी कुछ औषधियों को किसी
-निश्चित अवधि तक चन्द्रमा के प्रकाश में रखते हैं; और उनका यह कथन है कि
-इससे उन औषधियों में रोगोपचार की क्षमता आ,जाती है। इस श्लोक में इन सभी
-तथ्यों को इंगित मात्र किया गया है; जिससे यह सिद्ध होता है कि भगवान्
-श्रीकृष्ण का कथन अवैज्ञानिक नहीं है। भौतिक जगत् के सूर्य; चन्द्रमा और
-अग्नि ये ऊर्जा के स्रोत वस्तुत अनन्तस्वरूप परमात्मा ही हैं। सूर्य में यह
-प्रकाश है और चन्द्रमा में वह रसस्वरूप पोषक तत्त्व है। वही चैतन्य पृथ्वी
-में प्रवेश कर समस्त प्राणियों का धारणपोषण करने वाला बन जाता है। और
+॥15.13॥ निसन्देह कृत्रिम उर्वरकों के आविष्कार के बहुत पूर्व से पृथ्वी का दीर्घ इतिहास रहा है। संभवत अतीत के कुछ युगों में वर्तमान समय से भी अधिक जनसंख्या इस पृथ्वी रही होगी। इस पर भी पृथ्वी ने जीवन को धारण कर रखा है। इस लोक के प्राणियों के धारणपोषण करने की पृथ्वी की क्षमता; उष्णता; खनिज द्रव्य आदि सभी भगवान् के ओजस्वरूप हैं। इसका अर्थ यह हुआ कि जो चैतन्य सूर्य की उपाधि में प्रकाश तथा उष्णता के रूप में व्यक्त होता है; वही चैतन्य पृथ्वी में उसकी उर्वरा शक्ति और जीवन को धारण करने वाली गुप्त पौष्टिकता के रूप में व्यक्त होता है। रसस्वरूप चन्द्रमा बनकर मैं औषधियों का पोषण करता हूँ वही एक चेतन तत्त्व चन्द्रमा के माध्यम से चन्द्रप्रकाश के रूप में व्यक्त होकर वनस्पतियों को पौष्टिक तत्त्वों से भर देता है। यदि इस कथन को पूर्व की पीढ़ी ने अस्वीकार किया होगा; तो आज की वैज्ञानिक शिक्षा पाये हुये विद्यार्थी गण इस कथन को चुनौती देने का साहस नहीं करेंगे। आधुनिक कृषि विज्ञान यह सिद्ध करता है कि ग्रहमण्डलों का; और विशेष रूप से चन्द्रमा का; कृषि की अनुमानित उपज से एक अटूट सम्बन्ध है आधुनिक प्रयोगों से प्राप्त विवरणानुसार जहाँ टमाटर के बीजों को पूर्णिमा के दिन बोया गया और पुन पूर्णिमा के दिन ही तोड़ा गया; तो वहाँ अनुसंधानकर्ताओं ने पाया कि टमाटर की उपज सामान्य की अपेक्षा अधिक हुई थी। यह एक सुविदित और सर्वत्र स्वीकृत तथ्य है कि बीजों के लिये सुरक्षित रखे गये धान को न केवल सूर्य के ताप में सुखाया जाता है; वरन् उसे चन्द्रमा के प्रकाश में भी रखा जाता है। प्राकृतिक तथा आयुर्वेदिक चिकित्सक भी कुछ औषधियों को किसी निश्चित अवधि तक चन्द्रमा के प्रकाश में रखते हैं; और उनका यह कथन है कि इससे उन औषधियों में रोगोपचार की क्षमता आ,जाती है। इस श्लोक में इन सभी तथ्यों को इंगित मात्र किया गया है; जिससे यह सिद्ध होता है कि भगवान् श्रीकृष्ण का कथन अवैज्ञानिक नहीं है। भौतिक जगत् के सूर्य; चन्द्रमा और अग्नि ये ऊर्जा के स्रोत वस्तुत अनन्तस्वरूप परमात्मा ही हैं। सूर्य में यह प्रकाश है और चन्द्रमा में वह रसस्वरूप पोषक तत्त्व है। वही चैतन्य पृथ्वी में प्रवेश कर समस्त प्राणियों का धारणपोषण करने वाला बन जाता है। और
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।15.13।। मैं ही पृथ्वी में प्रवेश करके अपने ओज से भूतमात्र को धारण करता
-हूँ और रसस्वरूप चन्द्रमा बनकर समस्त औषधियों का अर्थात् वनस्पतियों का
-पोषण करता हूँ।।
+॥15.13॥ मैं ही पृथ्वी में प्रवेश करके अपने ओज से भूतमात्र को धारण करता हूँ और रसस्वरूप चन्द्रमा बनकर समस्त औषधियों का अर्थात् वनस्पतियों का पोषण करता हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+और मैं ही पृथ्वीमें प्रवेश करके अपनी शक्तिसे सब भूतोंको धारण करता हूँ[४] और रसस्वरूप अर्थात् अमृतमय चन्द्रमा होकर सम्पूर्ण ओषधियोंको अर्थात् वनस्पतियोंको पुष्ट करता हूँ[५]॥१३॥
+
+[४]:इससे भगवान्ने यह भाव दिखलाया है कि इस पृथ्वीमें जो भूतोंको धारण करनेकी शक्ति प्रतीत होती है तथा इसी प्रकार और किसीमें जो धारण करनेकी शक्ति है, वह वास्तवमें उसकी नहीं, मेरी ही शक्तिका एक अंश है। अतएव मैं स्वयं ही पृथ्वीमें प्रविष्ट होकर अपने बलसे समस्त प्राणियोंको धारण करता हूँ।
+
+[५]:‘ओषधिः’ शब्द पत्र, पुष्प और फल आदि समस्त अंग-प्रत्यंगोंके सहित वृक्ष, लता और तृण आदि जिनके भेद हैं—ऐसी समस्त वनस्पतियोंका वाचक है तथा ‘मैं ही चन्द्रमा बनकर समस्त ओषधियोंका पोषण करता हूँ’ इससे भगवान्ने यह दिखलाया है कि जिस प्रकार चन्द्रमामें प्रकाशनशक्ति मेरे ही प्रकाशका अंश है, उसी प्रकार जो उसमें पोषण करनेकी शक्ति है, वह भी मेरी ही शक्तिका एक अंश है; अतएव मैं ही चन्द्रमाके रूपमें प्रकट होकर सबका पोषण करता हूँ।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥15.13॥ मैं ही सभी प्राणियों में प्रविष्ट होकर उन्हें धारण करता हूँ (उनका पालन पोषण करता हूँ) । मैं ही रसमय चन्द्र बनकर सभी औषधीयाँ (अनाज आदि) उत्पन्न करता हूँ ।
 </details>
 </details>
 

@@ -16,7 +16,7 @@ title = "42 सङ्करो नरकायैव"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/01_arjuna-viShAda-yogaH/42_sankaro_narakAyai.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सङ्करो नरकायैव कुलघ्नानां कुलस्य च।  
 पतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः॥1.42॥
@@ -47,6 +47,15 @@ title = "42 सङ्करो नरकायैव"
 
 The intermingling is verily damnation to both the caste-demolishers and the caste itself. For, deprived of the offerings of food, water and rites, the manes (pitaraḥ)footnote{Departed ancestors, to whom periodical offerings of food &c., are made by the surviving relatives.} of these (men) do indeed fall.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“This inter-mixing of classes leads all the members of the dynasty, as well as the destroyers of the dynasty, to hell and the departed ancestors fall degraded, being deprived of their traditional offerings of food and water - pinda and tharpaNa-s etc..,
+
+(All religious people offer Pinda & Water for all their departed ancestors)
+
+(If the mandatory tharpaNa-s – offering of water & Sesame seeds, and pinda-pradhaana – offering rice-balls and SraaDhdha-s are not done properly for the departed souls by such unwanted progeny from VarNa-sankara-families, the pithRu-s suffer in hell).
+</details>
 </details>
 
 </div>
@@ -55,15 +64,15 @@ The intermingling is verily damnation to both the caste-demolishers and the cast
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
+
+<details><summary>शङ्करः</summary>
 
 1.42 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.42 Sri Sankaracharya did not comment on this sloka. The commentary
-starts from 2.10.
+1.42 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
@@ -73,9 +82,7 @@ starts from 2.10.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥1.42॥ कुल-क्षय-कृतामेतैर् उदाहृतैर् दोषैर् वर्ण-संकर-हेतुभिर् जाति-प्रयुक्ता
-वंश-प्रयुक्ताश् च धर्माः सर्वे समुत्साद्यन्ते तेन
-कुल-क्षय-कारणाद्य्-उद्धाद् उपर तिरेव श्रेयसीत्याह **दोषैर् इति।  
+॥1.42॥ कुल-क्षय-कृतामेतैर् उदाहृतैर् दोषैर् वर्ण-संकर-हेतुभिर् जाति-प्रयुक्ता वंश-प्रयुक्ताश् च धर्माः सर्वे समुत्साद्यन्ते तेन कुल-क्षय-कारणाद्य्-उद्धाद् उपर तिरेव श्रेयसीत्याह **दोषैर् इति।  
 **
 </details>
 
@@ -88,25 +95,17 @@ starts from 2.10.
 
 <details><summary>धनपतिः</summary>
 
-॥1.42॥ वर्ण-संकरस्य दोष-पर्यवसायितां दर्शयति **संकर इति।** वर्ण-संकरः
-कुलघ्नानां कुल-हननकर्तॄणां कुलस्य चाधर्माभिभूतस्य नरकायैव नरकप्रदानायैव
-जायत इत्य् अनुषङ्गः।  
-कुलस्य संकरश् च कुलघ्नानां नरकायैव भवतीत्यन्वय इति
-केचित्।  
-न केवलं तेषामेव नर-कायापितु तत्-पितॄणाम् अपीत्याह **पतन्तीति।**
-एषां कुलघ्नानां कुलस्य च पितरः पतन्ति निरय-गामिनो भवन्ति।  
-हि
-यस्माल्लुप्ता पिण्डोदकयोः क्रिया येषां ते।  
-तत्-कर्तॄणां
-पुत्रपौत्रादीनामभावात्।  
-ततश् च प्रेतत्वादिनिवृत्ति-कारणाभावात्तेषां
-निरय-पतनम् एवावश्यम् आयातम् इत्य् अर्थः।
+॥1.42॥ वर्ण-संकरस्य दोष-पर्यवसायितां दर्शयति **संकर इति।** वर्ण-संकरः कुलघ्नानां कुल-हननकर्तॄणां कुलस्य चाधर्माभिभूतस्य नरकायैव नरकप्रदानायैव जायत इत्य् अनुषङ्गः।  
+कुलस्य संकरश् च कुलघ्नानां नरकायैव भवतीत्यन्वय इति केचित्।  
+न केवलं तेषामेव नर-कायापितु तत्-पितॄणाम् अपीत्याह **पतन्तीति।** एषां कुलघ्नानां कुलस्य च पितरः पतन्ति निरय-गामिनो भवन्ति।  
+हि यस्माल्लुप्ता पिण्डोदकयोः क्रिया येषां ते।  
+तत्-कर्तॄणां पुत्रपौत्रादीनामभावात्।  
+ततश् च प्रेतत्वादिनिवृत्ति-कारणाभावात्तेषां निरय-पतनम् एवावश्यम् आयातम् इत्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥1.42॥ जाति-धर्माः क्षत्रियत्वादि-निबन्धनाः कुल-धर्मा असाधारणाश् च
-एतैर् दोषैर् उत्साद्यन्ते उत्सन्नाः क्रियन्ते।  
+॥1.42॥ जाति-धर्माः क्षत्रियत्वादि-निबन्धनाः कुल-धर्मा असाधारणाश् च एतैर् दोषैर् उत्साद्यन्ते उत्सन्नाः क्रियन्ते।  
 विनाश्यन्त इत्य् अर्थः।
 </details>
 
@@ -159,6 +158,24 @@ Confusion of castes leads the family of these destroyers of families also to hel
 तथा च यथा नखाग्रे जायमानोऽपि सर्प-दंशः सकलं शिखापर्यन्तं देहं व्याप्नोति  
 तथा तेन पितॄणाम् अधःपातेन ब्रह्म-पर्यन्तं सकलं तत्कुलम् अधः-पत-नोन्मुखं भवति॥४२॥
 </details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सङ्गरो नरगायैव कुलक्नानाम् कुलस्य स ।  
+पदन्दि पिदरो ह्येषाम् लुप्तबिण्डोदगक्रिया: ॥ ४२ ॥
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+न केवलं कुलघ्नानां न वा केवलं संकीर्णस्यैव कुलस्य नरकपातः, किं तु तत्पितॄणामपीत्याह— पतन्तीति । अप्यर्थे हिशब्दः । एषां कुलघ्नानां पितरोऽपि लुप्ता पिण्डोदकयोः क्रिया येषां ते तथोक्ताः सन्तो नरके पतन्ति । कुलसंबन्धिनः पितरः पुत्रादिकर्तृभावेन लुप्तपिण्डोदकक्रियाः; कुलघ्नानां पितरस्तु कुलधैर्दत्तानि पिण्डोदकानि नोपभुञ्जीरन्निति लुप्तपिण्डोदकक्रिया इत्यभिप्रायः ।  
+ननु सांकर्यदोषवशात्कुलस्य नरकोऽस्तु, कुलघ्नानां तु कथं नरक इत्यत आह— वर्णसंकरकारकैः कुलघ्नानामेतैर्दोषैः शाश्वता वर्णधर्माः कुलधर्माश्च चकारादाश्रमधर्मादयश्च उत्साद्यन्ते विलोप्यन्ते । तथा च वर्णाश्रमादिधर्मनाशकत्वाद्वर्णसंकरकारित्वाच्च कुलघ्नानामपि नरको दुर्निवार इत्यर्थः ।  
+तर्हि कुलघ्नानामेव नरको युक्तः, न कुलस्येत्यत्राह—
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+सङ्कर इति । सङ्कर एषां कुलघ्नानां चापरं कुलस्यैव नरकाय भवतीति । हि यस्मादेषां कुलघ्नानां कुलहन्तॄणाम् । न केवलं तेषां कुलस्यैव नरकाय भवति, किन्तु एषां कुलघ्नानां स्वर्गारूढाः पितरो लुप्तपिण्डोदकक्रियाः सन्तः पतन्तीत्यर्थः ।
+</details>
 </details>
 </details>
 
@@ -169,14 +186,23 @@ Confusion of castes leads the family of these destroyers of families also to hel
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥1.42॥ Sri Madhvacharya did not comment on this sloka. The commentary
-starts from 2.11.
+॥1.42॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥1.42॥ Sri Jayatirtha did not comment on this sloka. The commentary
-starts from 2.11.
+॥1.42॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+अक्षरार्थस्तु– स एव दोष उच्यते– कुलक्षय इति ॥ सनातनाः– परम्परागताः । उत– प्रत्युत । अभिभवति– व्याप्नोति । ततश्च अधर्मातिशयवशात् कृष्ण । प्रदुष्यन्ति दूषिता भवन्ति कुलस्त्रियः ॥ ४०–४२ ॥
+
+दोषैरेतैः कुलघ्नानां वर्णसङ्करकारकैः ।
+
+उत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ॥ ४३ ॥
+
+उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन ।
 </details>
 </details>
 
@@ -214,11 +240,93 @@ starts from 2.11.
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥1.42॥ सङ्कराच्च नरक एव स्यादित्याह सङ्कर इति। सङ्करः कुलस्य नरकायैव
-भवति। एवकारेण पापभोगानन्तरं नरकोद्धरणाद्यभावो ज्ञापितः। कुलघ्नामेषां
-पितरश्च पतन्ति स्वधर्मोपार्जिताजादिलोकेम्यः। हीति युक्तश्चायमर्थः। यतो
-लुप्तपिण्डोदकक्रियाः लुप्ताः पिण्डोदकः क्रिया येषाम्।
+॥1.42॥ सङ्कराच्च नरक एव स्यादित्याह सङ्कर इति। सङ्करः कुलस्य नरकायैव भवति। एवकारेण पापभोगानन्तरं नरकोद्धरणाद्यभावो ज्ञापितः। कुलघ्नामेषां पितरश्च पतन्ति स्वधर्मोपार्जिताजादिलोकेम्यः। हीति युक्तश्चायमर्थः। यतो लुप्तपिण्डोदकक्रियाः लुप्ताः पिण्डोदकः क्रिया येषाम्।
 </details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/42_sankaro_narakAyai.md">
+
+<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
+
+**॥1.42॥** एवं सति सङ्कर इत्य् आदि । एषां कुल-घ्नानां पितरः पतन्ति । हि यस्मात् लुप्ताः पिण्डोदक-क्रिया येषां ते तथा ।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/42_sankaro_narakAyai.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+कुलस्य सङ्करः कुल-घ्नानां नरकायैवेति योजना । न केवलं कुल-घ्ना एव नरके पतन्ति, किन्तु तत्-पितरो ऽपीत्य् आह पतन्तीति हिर् हेतौ । पण्डादि दातॄणां पुत्रादीनाम् अभावाद् विलुप्त-पिण्डादि-क्रिया सन्तस् ते नरकायैव पतन्ति ॥४१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/01_arjuna-viShAda-yogaH/42_sankaro_narakAyai.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+संकरोत्पत्तिफलमाह—संकर इति। जात्यन्तरपुरुषादन्यस्त्रियां जातः संकरः। स कुलघ्नानां कुलस्य च नरकायैव भवति। न केवलं कुलघ्नानामेव नरकपातः किन्तु तत्पितॄणामपीत्याह— पतन्तीति। हि यतः सन्तत्यभावालुप्ताः पिण्डोदकक्रिया येषां ते। एषां कुलघ्नानां पितरः पतन्ति। नरके इति शेषः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+सङ्करो नरकायैव कुलध्नानां कुलस्य च । पतन्ति पितरो ह्य् एषां लुप्तपिण्डोदकक्रियाः ॥
+
+स वर्णसङ्करः कुलस्य नरकपतनाय कल्पते । यतः --- सन्ततिः शुद्धवंश्या तु पतरेह च शर्मणे । विपरीता तु नरकाय इत्य् आगमः । कुलध्नानां च नरकाय । यतो वर्णसङ्करोत्पत्तौ कुलध्नाः कारणभावं प्रतिपद्यन्ते । कस्मात् सङ्करो नरकाय । यस्माद् एषाम् उभयसैन्याश्रितकुलानां पितरः धर्म्यसन्तानाभावल् लुप्तपिण्डोदकक्रिया भवन्ति । पिण्डश् च उदकं च पिण्डोदके तयोः क्रियाः ता लुप्ता येषां ते श्राद्धादिविच्छेदे सति पतन्ति ॥
+
+पुनर् अपि शोकसंविग्नत्वात् सङ्क्षेपेण तद् एवालोचयन्न् आह ---
+</details>
+
+<details><summary>गोपालानन्दः</summary>
+
+तदनन्तरं किं भवेदित्यत्राह - सङ्कर इति. वर्णसङ्करः, कुलघ्नानाम् - राज्यलोभात् कुलं ये हतवन्तस्तेषाम्, हननादवशिष्टस्य कुलस्य च, नरकायैव, नरकपातार्थमित्यर्थः. न केवलं कुलघ्नानां कुलस्यैव वा नरकपतनम्, किन्तु - अन्येषामपि भवतीत्याह - हि यस्मात्. लुप्तपिण्डोदकक्रियाः - लुप्ताः पिण्डोदकक्रिया येषां ते. एषां पितरोऽपि पतन्ति. श्राद्धादिक्रियाकर्तृणां सुपुत्राणामभावात्, पितृपितामहादीनां नरके पतनं स्वर्गादधः पतनं वा भवतीत्यर्थः.. ४२..
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+_धर्मस्य विजयोऽस्तु ; अधर्मस्य नाशोऽस्तु_
+
+कुलस्य सङ्करः
+
+१) न केवलं कुलघ्नानामेव नरकाय ,
+
+२) अपि तु तत् पितॄणां अपि इति
+
+आह अर्जुनः ...
+
+कुलस्य च - पुत्रपौत्रादि सन्तानस्य च
+
+सङ्करः १) कुलघ्नानां, २) कुलस्य च ( भवति इति अध्याहारः) ।
+
+हि - यस्मात्
+
+एषां पितरः
+
+लुप्तपिण्डोदकक्रियाः - लुप्ता येषां क्रियाः सर्वाः पिण्डस्य च अपि उदकस्य च
+
+पतन्ति - निरयगामिनः भवन्ति।
+
+....mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+सङ्करो वर्णसांकर्यं कुलघ्नानां वर्णसङ्करहेतूभूतकुलक्षयकुलं नष्टं तेषामेव धर्मलोपः संभवेदिति न किन्तु य एतद्दोषहेतवः कुलक्षयकर्तारः तेऽपि तत्पापप्रभाववशात् क्रमशः क्षीणा भविष्यन्त्येवेत्युक्तम् । नरकायैवेति कथयित्वाह- पतन्तीति । हि यस्मात्कारणात् एषां कुलक्षयकारिणां क्षीणकुलानां च पितरः लुप्तपिण्डोदकक्रियाः नष्ट्वपैतृकव्यापाराः पतन्ति पतेयुः ।  
+पुत्रस्योत्पत्तिरेव एतादृश-ऋणपरिहारायेति विश्रुता । युद्धे सर्वेषां मरणात् श्राद्धां निर्वहन्तः पुरुषा एव न स्युः । यदा पैतृकक्रियैव परित्यक्ता भवेत् तदा पितृदेवताः कुपिता भवेयुः । अतश्च पितृस्वरूपमहादेवोद्देश्यकमाहेश्वराराधनरूपसत्कर्मत्यागेन तत्फलं नरकादिदुःखं सर्वेषां संभवेदेव ॥
+
+ननु वर्णसांङ्कर्यमात्रेण न पुत्रोत्पत्त्यसंभवः यो हि जायते कश्चित् स एव पितुदेवानुद्दिश्य भक्तमाहेश्वरसन्तर्पणं करिष्यतीत्युच्यते चेत् सोऽप्यसंभव इत्याह-
+</details>
+
 </details>
 
 </div>
@@ -248,27 +356,52 @@ starts from 2.11.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-1.42. Confusion of castes leads to hell the slayers of the family, for their forefathers fall, deprived of the offerings of rice-ball and water
-(libations).
+1.42. Confusion of castes leads to hell the slayers of the family, for their forefathers fall, deprived of the offerings of rice-ball and water (libations).
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.42 सङ्करः confusion of castes; नरकाय for the hell; एव also;
-कुलघ्नानाम् of the slayers of the family;  
+1.42 सङ्करः confusion of castes; नरकाय for the hell; एव also; कुलघ्नानाम् of the slayers of the family;  
   
-कुलस्य of the family; च and; पतन्ति fall; पितरः the forefathers; हि
-verily; एषां their; लुप्तपिण्डोदकक्रियाः deprived of the offerings of ricall and water.No Commentary.
+कुलस्य of the family; च and; पतन्ति fall; पितरः the forefathers; हि verily; एषां their; लुप्तपिण्डोदकक्रियाः deprived of the offerings of ricall and water.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The mixture of castes in the family only leads its destroyers to hell; their ancestors fall (from heaven), for they are deprived of the offerings of funeral cakes and drink.
+
+When this happens: The mixture etc. Their ancestors, the ancestors of these destroyers of the family, fall (from heaven), for they are deprived of the offerings of funeral cakes and drink.
 </details>
 
 <details><summary>Telang</summary>
 
 In consequence of the predominance of impiety, O Krishna! the women of the family become corrupt; and the women becoming corrupt, O descendant of Vrishni! intermingling of castes results; that intermingling necessarily leads the family and the destroyers of the family to hell; for when the ceremonies of (offering) the balls of food and water (to them) fail, their ancestors fall down (to hell).
+</details>
+
+<details><summary>Ganguli</summary>
+
+And the women becoming corrupt, an intermingling of castes happeneth, O descendant of Vrishni. This intermingling of castes leadeth to hell both the destroyer of the race and the race itself. The ancestors of those fall (from heaven), their rites of pinda and water ceasing.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Admixture of castes, indeed, is for the hell of the family and the destroyers of the family; their ancestors fall, deprived of the offerings of rice-ball and water.
+
+> *Note:* Verily, confusion of family is the hell of destroyers of family. (For then do) their own ancestors fall, deprived &c. This refers to the well-known Srâddha ceremony of the Hindus, the main principle of which consists in sending helpful thoughts to the dead relations, as well as to all the occupants of Pitri-loka (a temporary abode, immediately after death) accompanied with (to make the thoughts more forcible) concrete offerings. The poor are also fed to secure their good wishes.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+This confusion draggeth to hell the slayers ofthe family, and the family; for their ancestorsfall, deprived of rice-balls and libations.(42)
+
+1. Dharma; this is a wide word, primarily meaningthe essential nature of a thing, that which makes it tobe what it is externally: hence, the laws of its being,its duty and it includes religious rites, appropriateto those laws, customs, also righteousness.
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+This confusion draggeth to hell the slayers of the family and the family; for their ancestors fall, deprived of rice-balls and libations. (42)
+
+**संकरः** confusion; **नरकाय** (is) for hell; **एव** also; **कुलघ्नानाम्** of the slayers of the family, **कुलस्थ** of the family; **च** and; **पतंति** fall; **पितरः** the ancestors; **हि**verily; **एषां** of these; **लुप्तपिंडोदकक्रियाः = लुप्ता पिंडस्य च उदकस्य च क्रिया येषां ते** lost, of rice-balls, and of water, and, the rite, of whom, they.
 </details>
 </details>
 
@@ -279,63 +412,37 @@ In consequence of the predominance of impiety, O Krishna! the women of the famil
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।1.42।। वर्णसंकर कुलघातियों को और कुल को नरक में ले जानेवाला ही होता
-है। श्राद्ध और तर्पण न मिलने से इन- (कुलघातियों-) के पितर भी अपने स्थान
-से गिर जाते हैं।
+॥1.42॥ वर्णसंकर कुलघातियों को और कुल को नरक में ले जानेवाला ही होता है। श्राद्ध और तर्पण न मिलने से इन- (कुलघातियों-) के पितर भी अपने स्थान से गिर जाते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।1.42।।***व्याख्या--*'सङ्करो नरकायैव कुलघ्नानां कुलस्य
-च'--**वर्ण-मिश्रणसे पैदा हुए वर्णसंकर-(सन्तान-) में धार्मिक बुद्धि नहीं
-होती। वह मर्यादाओंका पालन नहीं करता; क्योंकि वह खुद बिना मर्यादासे पैदा
-हुआ है। इसलिये उसके खुदके कुलधर्म न होनेसे वह उनका पालन नहीं करता,
-प्रत्युत कुलधर्म अर्थात् कुलमर्यादासे विरुद्ध आचरण करता है।  
-जिन्होंने युद्धमें अपने कुलका संहार कर दिया है, उनको 'कुलघाती' कहते हैं।
-वर्णसंकर ऐसे कुलघातियोंको नरकोंमें ले जाता है। केवल कुलघातियोंको ही
-नहीं, प्रत्युत कुल-परम्परा नष्ट होनेसे सम्पूर्ण कुलको भी वह नरकोंमें ले
-जाता है।
+॥1.42॥***व्याख्या--*'सङ्करो नरकायैव कुलघ्नानां कुलस्य च'--**वर्ण-मिश्रणसे पैदा हुए वर्णसंकर-(सन्तान-) में धार्मिक बुद्धि नहीं होती। वह मर्यादाओंका पालन नहीं करता; क्योंकि वह खुद बिना मर्यादासे पैदा हुआ है। इसलिये उसके खुदके कुलधर्म न होनेसे वह उनका पालन नहीं करता, प्रत्युत कुलधर्म अर्थात् कुलमर्यादासे विरुद्ध आचरण करता है।  
+जिन्होंने युद्धमें अपने कुलका संहार कर दिया है, उनको 'कुलघाती' कहते हैं। वर्णसंकर ऐसे कुलघातियोंको नरकोंमें ले जाता है। केवल कुलघातियोंको ही नहीं, प्रत्युत कुल-परम्परा नष्ट होनेसे सम्पूर्ण कुलको भी वह नरकोंमें ले जाता है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।1.42।। अब अर्जुन वर्णसंकर के दुष्परिणामों को बताता है। जातियों के
-वर्णसंकर होने से अन्तर्बाह्य जीवन में नैतिक मूल्यों का ह्रास होता है और
-फलत परिवारिक व धार्मिक परम्परायें नष्ट हो जाती हैं।  
-हिन्दू धर्म के अनुसार मृत पितरों को पिण्ड और जल अर्पित किया जाता है।
-इसका तात्पर्य यह है कि पितर यह देखना चाहते हैं कि उनके द्वारा अत्यन्त
-परिश्रम से विकसित की गई और अपने पुत्रों आदि को सौपी गई सांस्कृतिक
-शुद्धता को वे किस सीमा तक बनाये रखते हैं और उसकी सुरक्षा किस प्रकार करते
-हैं। हमारे पूर्वजों द्वारा अथक परिश्रम से निर्मित उच्च संस्कृति को यदि
-हम नष्ट कर देते हैं तो वास्तव में हम उनका घोर अपमान करते हैं। यह कितनी
-आकर्षक और काव्यात्मक कल्पना है कि पितरगण अपने स्वर्ग के वातायन से देखते
-हैं कि उनके पुत्रादि अपनी संस्कृति की रक्षा करते हुये किस प्रकार का जीवन
-जीते हैं यदि वे यह देखेंगे क उनके द्वारा अत्यन्त श्रम से लगाये हुये
-उद्यानों को उनके स्वजनों ने उजाड़कर जंगल बना दिया है तो निश्चय ही उन्हें
-भूखप्यास के कष्ट के समान पीड़ा होगी। इस दृष्टि से अध्ययन करने पर यह
-श्लोक अत्यन्त उपयुक्त प्रतीत होता है। प्रत्येक पीढ़ी अपनी संस्कृति की
-आलोकित ज्योति भावी पीढ़ी के हाथों में सौंप देती है। नई पीढ़ी का यह
-कर्तव्य है कि वह इसे सावधानीपूर्वक आलोकित अवस्था में ही अपने आगे आने
-वाली पीढ़ी को भी सौंपे। संस्कृति की रक्षा एवं विकास करना हमारा पुनीत
-कर्तव्य है।  
-ऋषि मुनियों द्वारा निर्मित भारतीय संस्कृति आध्यात्मिक है जिसकी सुरक्षा
-धार्मिक विधियों पर आश्रित होती है। इसलिये हिन्दुओं के लिए संस्कृति और
-धर्म एक ही वस्तु है। हमारे प्राचीन साहित्य में संस्कृति शब्द का
-स्वतन्त्र उल्लेख कम ही मिलता है। उसमें अधिकतर धार्मिक विधियों के
-अनुष्ठान पर ही बल दिया गया है।  
+॥1.42॥ अब अर्जुन वर्णसंकर के दुष्परिणामों को बताता है। जातियों के वर्णसंकर होने से अन्तर्बाह्य जीवन में नैतिक मूल्यों का ह्रास होता है और फलत परिवारिक व धार्मिक परम्परायें नष्ट हो जाती हैं।  
+हिन्दू धर्म के अनुसार मृत पितरों को पिण्ड और जल अर्पित किया जाता है। इसका तात्पर्य यह है कि पितर यह देखना चाहते हैं कि उनके द्वारा अत्यन्त परिश्रम से विकसित की गई और अपने पुत्रों आदि को सौपी गई सांस्कृतिक शुद्धता को वे किस सीमा तक बनाये रखते हैं और उसकी सुरक्षा किस प्रकार करते हैं। हमारे पूर्वजों द्वारा अथक परिश्रम से निर्मित उच्च संस्कृति को यदि हम नष्ट कर देते हैं तो वास्तव में हम उनका घोर अपमान करते हैं। यह कितनी आकर्षक और काव्यात्मक कल्पना है कि पितरगण अपने स्वर्ग के वातायन से देखते हैं कि उनके पुत्रादि अपनी संस्कृति की रक्षा करते हुये किस प्रकार का जीवन जीते हैं यदि वे यह देखेंगे क उनके द्वारा अत्यन्त श्रम से लगाये हुये उद्यानों को उनके स्वजनों ने उजाड़कर जंगल बना दिया है तो निश्चय ही उन्हें भूखप्यास के कष्ट के समान पीड़ा होगी। इस दृष्टि से अध्ययन करने पर यह श्लोक अत्यन्त उपयुक्त प्रतीत होता है। प्रत्येक पीढ़ी अपनी संस्कृति की आलोकित ज्योति भावी पीढ़ी के हाथों में सौंप देती है। नई पीढ़ी का यह कर्तव्य है कि वह इसे सावधानीपूर्वक आलोकित अवस्था में ही अपने आगे आने वाली पीढ़ी को भी सौंपे। संस्कृति की रक्षा एवं विकास करना हमारा पुनीत कर्तव्य है।  
+ऋषि मुनियों द्वारा निर्मित भारतीय संस्कृति आध्यात्मिक है जिसकी सुरक्षा धार्मिक विधियों पर आश्रित होती है। इसलिये हिन्दुओं के लिए संस्कृति और धर्म एक ही वस्तु है। हमारे प्राचीन साहित्य में संस्कृति शब्द का स्वतन्त्र उल्लेख कम ही मिलता है। उसमें अधिकतर धार्मिक विधियों के अनुष्ठान पर ही बल दिया गया है।  
   
-वास्तव में हिन्दू धर्म सामाजिक जीवन में आध्यात्मिक संस्कृति संरक्षण की
-एक विशेष विधि है। धर्म का अर्थ है उन दिव्य गुणों को अपने जीवन में अपनाना
-जिनके द्वारा हमारा शुद्ध आत्मस्वरूप स्पष्ट प्रकट हो। अत कुलधर्म का अर्थ
-परिवार के सदस्यों द्वारा मिलजुलकर अनुशासन और ज्ञान के साथ रहने के नियमों
-से है। परिवार में नियमपूर्वक रहने से देश के एक योग्य नागरिक के रूप में
-भी हम आर्य संस्कृति को जी सकते हैं।
+वास्तव में हिन्दू धर्म सामाजिक जीवन में आध्यात्मिक संस्कृति संरक्षण की एक विशेष विधि है। धर्म का अर्थ है उन दिव्य गुणों को अपने जीवन में अपनाना जिनके द्वारा हमारा शुद्ध आत्मस्वरूप स्पष्ट प्रकट हो। अत कुलधर्म का अर्थ परिवार के सदस्यों द्वारा मिलजुलकर अनुशासन और ज्ञान के साथ रहने के नियमों से है। परिवार में नियमपूर्वक रहने से देश के एक योग्य नागरिक के रूप में भी हम आर्य संस्कृति को जी सकते हैं।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।1.42।। वह वर्णसंकर कुलघातियों को और कुल को नरक में ले जाने का कारण बनता
-है। पिण्ड और जलदान की क्रिया से वंचित इनके पितर भी नरक में गिर जाते हैं।
+॥1.42॥ वह वर्णसंकर कुलघातियों को और कुल को नरक में ले जाने का कारण बनता है। पिण्ड और जलदान की क्रिया से वंचित इनके पितर भी नरक में गिर जाते हैं।
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+वर्णसंकर कुलघातियोंको और कुलको नरकमें ले जानेके लिये ही होता है। लुप्त हुई पिण्ड और जलकी क्रियावाले अर्थात् श्राद्ध और तर्पणसे वंचित इनके पितरलोग भी अधोगतिको प्राप्त होते हैं॥४२॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥1.42॥ कुल के कुलघाती वर्णसंकर (वर्ण धर्म के न पालन से) नरक में गिरते हैं । इन के पितृ जन भी पिण्ड और जल की परम्पराओं के नष्ट हो जाने से (श्राद्ध आदि का पालन न करने से) अधोगति को प्राप्त होते हैं (उनका उद्धार नहीं होता) ।
 </details>
 </details>
 

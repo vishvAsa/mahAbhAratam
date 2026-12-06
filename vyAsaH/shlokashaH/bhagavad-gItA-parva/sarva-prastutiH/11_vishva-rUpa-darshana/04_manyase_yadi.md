@@ -16,7 +16,7 @@ title = "04 मन्यसे यदि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/04_manyase_yadi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 मन्यसे यदि तच्छक्यं मया द्रष्टुमिति प्रभो।  
 योगेश्वर ततो मे त्वं दर्शयाऽत्मानमव्ययम्॥11.4॥
@@ -42,6 +42,7 @@ title = "04 मन्यसे यदि"
 **आत्मानं** त्वाम् **अव्ययं मे दर्शय त्वम्।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 If You think that Your form as all-creator, as all-ruler and as all-supporter, can be seen by me, then, O Lord of Yoga - Yoga is the property of having knowledge and other auspicious attributes, for it will be said later on: 'Behold My Lordly Yoga' (11.8) - O treasure of knowledge, strength, sovereignty, valour, power and glory which are inconceivable in any one else! Reveal Yourself to me completely.
@@ -69,6 +70,7 @@ If You think that Your form as all-creator, as all-ruler and as all-supporter, c
 **अव्ययम्** इति क्रिया-विशेषणम्। त्वां सकलं मे दर्शयेत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Avyayam' (completely) is an adverb. The meaning is, 'Reveal everything about Yourself to me.'
@@ -85,6 +87,7 @@ If You think that Your form as all-creator, as all-ruler and as all-supporter, c
 एवं कौतूहलान्वितेन हर्ष-गद्गद-कण्ठेन पार्थेन प्रार्थितो भगवान् उवाच --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, prayed to by Arjuna, who was desirous to know, and whose voice was therefore choked with fervour, the Lord said as follows to him:
@@ -94,7 +97,15 @@ Thus, prayed to by Arjuna, who was desirous to know, and whose voice was therefo
 
 <details><summary>Govindacharya</summary>
 
-'Master!footnote{The 35th and 300th name of Vishṇu=the Master of hearts(Prabhu)} shouldst Thou deem Me fit to see (the Form), then do Thou, Yogeṣvara! reveal Thyself to me in all (things).'
+'Master![^gov_v_11_4_1] shouldst Thou deem Me fit to see (the Form), then do Thou, Yogeṣvara! reveal Thyself to me in all (things).'
+
+[^gov_v_11_4_1]: The 35th and 300th name of Vishṇu=the Master of hearts(Prabhu)
+
+If Thou so thinkest that Thy form, connotative of the Divine functions of 'all-Creater', 'all-Destroyer', 'all-Prop' etc., is fit to be seen by me, then do Thou reveal Thyself to me. Avyayam is an adverb meaning, in entirety. Yogeṣvara!=Lord of Yoga. Yoga=the consensus of Divine attributes: Wisdom, Power, Sovereignty, Energy, Wonder, Glory,[^gov_11_4_1] etc., not to be found allied to any other being save Thyself. That Yoga means this is testified to by:
+
+[^gov_11_4_1]: These are the Six Primary or Principal Attributes (explained elsewhere). Wisdom (jñāna)=Omniscience; Power (bala)=all-Supporting; Sovereignty (aiṣvarya)=all-Ruling; Energy (vīrya)=Exhaustlessness; Wonder (ṣakti)=miracle-working, and glory (tejas)=all-Overpowering. (Vide Tāt-Chan:p:3). These attributes have also been explained elsewhere.
+
+To supplicating Arjuna, who was so desirous, and whose voice was convulsive with rapturous emotion, spake the Blessed Lord thus:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -382,6 +393,13 @@ by this word. This denotes the form that is qualified by the entire set of auspi
 
 vibhuti, roopa etc. That is commented in bhashya as सकलम्.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhagavaan Sri-Krishna! If You think Your Divine Cosmic Form can be seen by me, then, O Lord of Yoga! (Bhagavaan Sri-Krishna, the repository of all KalyaaNa-guNas) Please reveal Yourself to me, completely (Your Divine Form that has NO end at all).
+
+(Arjuna is very humble in asking Bhagavaan Sri-Krishna to show him His Cosmic form, if the Lord thinks that he is qualified to see such Cosmic form. Also Arjuna’s material eyes can only see the praakRutha-forms but not the Divine form of Bhagavaan Sri-Krishna, that is beyond PrakRuthi. His Cosmic form is SuDhdha-Saththva in nature).
+</details>
 </details>
 
 </div>
@@ -392,85 +410,92 @@ vibhuti, roopa etc. That is commented in bhashya as सकलम्.
 <details><summary>शङ्करः</summary>
 
 ॥11.4॥ --,**मन्यसे** चिन्तयसि **यदि मया** अर्जुनेन **तत् शक्यं द्रष्टुम् इति प्रभो;** स्वामिन्; **योगेश्वर** योगिनो योगाः;  
-तेषां ईश्वरः योगेश्वरः; हे योगेश्वर।  
-यस्मात् अहम् अतीव अर्थी द्रष्टुम्; **ततः** तस्मात् मे मदर्थं **दर्शय त्वम् आत्मानम्** अव्ययम्॥  
-एवं चोदितः अर्जुनेन **श्री भगवान् उवाच --,**
-</details>
+तेषां ईश्वरः योगेश्वरः; हे योगेश्वर।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.4॥ --,**मन्यसे** चिन्तयसि **यदि मया** अर्जुनेन **तत् शक्यं द्रष्टुम् इति प्रभो;** स्वामिन्; **योगेश्वर** योगिनो योगाः; तेषां ईश्वरः योगेश्वरः; हे योगेश्वर। यस्मात् अहम् अतीव अर्थी द्रष्टुम्; **ततः** तस्मात् मे मदर्थं **दर्शय त्वम् आत्मानम्** अव्ययम्॥ एवं चोदितः अर्जुनेन **श्री भगवान् उवाच --,**
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.4 Prabho, O Lord, Master; yadi, if; manyase, You think; iti, that;
-tat sakyam, it is possible; drastum, to be see; maya, by me, by Arjuna;
-tatah, then, since I am very eager to see, therefore; yogeswara, O Lord
-of Yoga, of yogis-Yoga stands for yogis; their Lord is yogeswara; tvam,
-You; darsaya, show; me, me, for my sake; atmanam avyayam, Your eternal
-Self. Being thus implored by Arjuna,
+11.4 Prabho, O Lord, Master; yadi, if; manyase, You think; iti, that; tat sakyam, it is possible; drastum, to be see; maya, by me, by Arjuna; tatah, then, since I am very eager to see, therefore; yogeswara, O Lord of Yoga, of yogis-Yoga stands for yogis; their Lord is yogeswara; tvam, You; darsaya, show; me, me, for my sake; atmanam avyayam, Your eternal Self.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.4॥ हे स्वामिन् यदि मुझ अर्जुनद्वारा आप अपना वह रूप देखा जाना सम्भव
-समझते हैं; तो हे योगेश्वर अर्थात् योगियोंके ईश्वर मैं आपके उस रूपका
-दर्शन करनेकी उत्कट इच्छा करता हूँ; इसलिये आप मुझे अपना वह अविनाशी स्वरूप
-दिखलाइये।  
+॥11.4॥ हे स्वामिन् यदि मुझ अर्जुनद्वारा आप अपना वह रूप देखा जाना सम्भव समझते हैं; तो हे योगेश्वर अर्थात् योगियोंके ईश्वर मैं आपके उस रूपका दर्शन करनेकी उत्कट इच्छा करता हूँ; इसलिये आप मुझे अपना वह अविनाशी स्वरूप दिखलाइये।  
   
 ,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.4॥ द्रष्टुमयोग्ये कुतो दिदृक्षेत्याशङ्क्याह -- **मन्यस इति।**
-प्रभवति सृष्टिस्थितिसंहारप्रवेशप्रशासनेभ्य इति प्रभुः। लक्षणया
-योगशब्दार्थमाह -- **योगिन इति।** तत इत्यादि व्याचष्टे -- **यस्मादिति।**
+॥11.4॥ द्रष्टुमयोग्ये कुतो दिदृक्षेत्याशङ्क्याह -- **मन्यस इति।** प्रभवति सृष्टिस्थितिसंहारप्रवेशप्रशासनेभ्य इति प्रभुः। लक्षणया योगशब्दार्थमाह -- **योगिन इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पिरबो! ताङ्गळ् तङ्गळुडैय अन्द रूबत्तै अर्जुऩऩागिय ऎऩ्ऩाल् पार्क्कमुडियुम् ऎऩ्ऱु करुदिऩीर्गळाऩाल् हे योगेस्वर! ऎऩ्ऱाल् योगिगळुक्कॆल्लाम् ईस्वररे! ऎदऩाल् नाऩ् तङ्गळुडैय अन्द रूबत्तैप् पार्प्पदऱ्कु मिगुन्द विरुप्प मुळ्ळवऩाग इरुक्किऱेऩो अदऩाल् ऎऩ् पॊरुट्टु ताङ्गळ् तङ् गळुडैय नासमऱ्ऱरूबत्तैक् काट्टि अरुळ्वीराग।
+
+</details>
+
+</details>
+
+  
+यस्मात् अहम् अतीव अर्थी द्रष्टुम्; **ततः** तस्मात् मे मदर्थं **दर्शय त्वम् आत्मानम्** अव्ययम्॥   
+एवं चोदितः अर्जुनेन **श्री भगवान् उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Being thus implored by Arjuna,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत इत्यादि व्याचष्टे -- **यस्मादिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु अर्जुऩऩाल् तूण्डप्पट्टदिऩाल् पगवाऩ् कूऱुगिऱार्
+
+श्रीबगवाऩुवास
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.4॥**मन्यस इति।** हे योगेश्वर योगानां योगिनाम् ईश्वर; तद् रूपं यदि मया
-द्रष्टुं शक्यम् इति मन्यसे यदि मयि  
-तद् दर्शनाधिकारं पश्यसि ततस् तर्हि मे
-मह्यम् अव्ययं मायामयमात्मानं दर्शय।  
+॥11.4॥**मन्यस इति।** हे योगेश्वर योगानां योगिनाम् ईश्वर; तद् रूपं यदि मया द्रष्टुं शक्यम् इति मन्यसे यदि मयि  
+तद् दर्शनाधिकारं पश्यसि ततस् तर्हि मे मह्यम् अव्ययं मायामयमात्मानं दर्शय।  
 मायामयत्वादेवास्याव्ययत्वम्।  
-मायायां हि
-सर्वं सर्वात्मकं सर्वदास्तीति प्रसिद्धम्।  
-यथोक्तं वसिष्ठेन वर्तमानम् अतीतं च
-भविष्यत् स्थूलमण्वपि।  
+मायायां हि सर्वं सर्वात्मकं सर्वदास्तीति प्रसिद्धम्।  
+यथोक्तं वसिष्ठेन वर्तमानम् अतीतं च भविष्यत् स्थूलमण्वपि।  
 तथा दूरम् अदूरं च निमेषः कल्प इत्य् अपि।  
-चिदात्मनि
-स्थितान्येव पश्य माया-विजृम्भितम् इति।  
-नहि मरु-मरीचि-सरसी क्रमशः शुष्यति।
-अतो मायामयत्वादेवास्यैश्वरस्य रूपस्याप्यव्ययत्वम्।
+चिदात्मनि स्थितान्येव पश्य माया-विजृम्भितम् इति।  
+नहि मरु-मरीचि-सरसी क्रमशः शुष्यति। अतो मायामयत्वादेवास्यैश्वरस्य रूपस्याप्यव्ययत्वम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.4॥ यदि मया द्रष्टुं शक्यं त्वं मन्यसे चिन्तयसि ततो मे मह्यं
-मद्-अर्थम् आत्मानम् अव्ययम् अपक्षय-रहितं दर्शय दृष्टि-गोचरं कुरु।  
-नत्वाज्ञां करोमि
-किंतु प्रार्थयामि।  
-ब्रह्मादि-प्रभौ त्वय्याज्ञाया अयुक्तत्वाद् इति सूचयन्नाह
--- हे प्रभो इति।  
-मम दर्शनासामर्थ्ये ऽपि त्वं दर्शियितुं समर्थो ऽसीति वा
-संबोध-नाशयः।  
-यतो योगानां मत्व्-अर्थ-लक्षणया योगिनामैश्वरु-पदर्शने समर्थानां
-त्वम् ईश्वरस्तस्मान् माम् अपि योगिनं विधायात्मानं दर्शयेति ध्वनयन् संबोधयति --
-हे योगेश्वरेति।
+॥11.4॥ यदि मया द्रष्टुं शक्यं त्वं मन्यसे चिन्तयसि ततो मे मह्यं मद्-अर्थम् आत्मानम् अव्ययम् अपक्षय-रहितं दर्शय दृष्टि-गोचरं कुरु।  
+नत्वाज्ञां करोमि किंतु प्रार्थयामि।  
+ब्रह्मादि-प्रभौ त्वय्याज्ञाया अयुक्तत्वाद् इति सूचयन्नाह -- हे प्रभो इति।  
+मम दर्शनासामर्थ्ये ऽपि त्वं दर्शियितुं समर्थो ऽसीति वा संबोध-नाशयः।  
+यतो योगानां मत्व्-अर्थ-लक्षणया योगिनामैश्वरु-पदर्शने समर्थानां त्वम् ईश्वरस्तस्मान् माम् अपि योगिनं विधायात्मानं दर्शयेति ध्वनयन् संबोधयति -- हे योगेश्वरेति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.4॥ द्रष्टुम् अयोग्ये कुतस् ते दिदृक्षेत्याशङ्क्याह -- मन्यस इति।
-प्रभवति सृष्टि-स्थिति-संहार-प्रवेश-प्रशासनेष्व् इति प्रभुः हे प्रभो
-सर्वस्वामिन्; तत्तवैश्वरं रूपं मयार्जुनेन द्रष्टुं शक्यम् इति यदि मन्यसे
-जानासीच् छसि वा हे योगेश्वर सर्वेषा-मणिमादि-सिद्धि-शालिनां योगानां
-योगिनाम् ईश्वर; ततस् त्वद्-इच्छा-वशाद् एव मे मह्यम् अत्यर्थम् अर्थिने त्वं परम-कारुणिको
-दर्शय चाक्षुष-ज्ञान-विषयीकारय आत्मानम् ऐश्वर-रूप-विशिष्टम् अव्ययम् अक्षयम्।
+॥11.4॥ द्रष्टुम् अयोग्ये कुतस् ते दिदृक्षेत्याशङ्क्याह -- मन्यस इति। प्रभवति सृष्टि-स्थिति-संहार-प्रवेश-प्रशासनेष्व् इति प्रभुः हे प्रभो सर्वस्वामिन्; तत्तवैश्वरं रूपं मयार्जुनेन द्रष्टुं शक्यम् इति यदि मन्यसे जानासीच् छसि वा हे योगेश्वर सर्वेषा-मणिमादि-सिद्धि-शालिनां योगानां योगिनाम् ईश्वर; ततस् त्वद्-इच्छा-वशाद् एव मे मह्यम् अत्यर्थम् अर्थिने त्वं परम-कारुणिको दर्शय चाक्षुष-ज्ञान-विषयीकारय आत्मानम् ऐश्वर-रूप-विशिष्टम् अव्ययम् अक्षयम्।
 </details>
 
 <details><summary>रामरायः - ४</summary>
@@ -518,6 +543,22 @@ If Thou, O Lord, thinkest it possible for me to see it, do Thou, then, O Lord of
 परमदयालुर् अर्जुनेनैवं प्रार्थितं स्वरूपं दिदर्शयिषुः  
 श्रीभगवानुवाच— पश्येत्यादिभिश्चतुर्भिः ।
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+द्रष्टुमशक्ये कुतो दिदृक्षा ? इत्याशङ्क्याह--मन्यसे इति । हे प्रभो, प्रभवति सृष्टि स्थिति संहार प्रवेश प्रशासनेभ्य इति प्रभुस्तत्सम्बुद्धौ इत्यानन्दगिरिः । यदि तव तद् ऐश्वरं, वैष्णवं रूपं मया द्रष्टुं शक्यम् अस्तीति मन्यसे (तर्हि) हे योगेश्वर योगिनो योगास्तेषाम् ईश्वर, ततो यस्मादहम् अतीवार्था द्रष्टुम् ततस्तस्माद् मे मह्यम् अव्ययम् आत्मानं स्वकीयम् ऐश्वरं वैष्णवं रूपं दर्शय । प्रार्थनायां लोट् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे प्रभो, तत्त्वैश्वरं रूपं मयार्जुनेन द्रष्टुं शक्यमिति यदि मन्यसे, ततस्तर्हि योगेश्वर, त्वम् अव्ययमपरिच्छिन्नमात्मानं स्वरूपं मे दर्शय। अत्र मन्यस इत्यनेन त्वन्मननमेव मम दर्शने शक्तिः, न त्वन्यत्किंचिदस्तीत्युक्तं भवति। कथं पुनर्मननमात्रात्तव दर्शनाधिकार इत्यतः प्रभो इति हेतुगर्भं संबोधनम्। अनधिकारिणमप्यधिकारीकर्तुं शक्नोषि; अतस्त्वन्मननमेव ममाधिकारः, ऽइच्छामात्रं प्रभोः सृष्टिःऽ इति श्रुत्यादिति भावः। योगिजन एवाधिकारी मत्स्वरूपदर्शने; कथं त्वमयोग्यधिकारीकर्तव्य इत्याशङ्क्य अयोगिनमपि योगीकर्तुं शक्नोषीत्याह— योगेश्वरेति। योगोऽस्येपामिति योगा योगिनः। अर्शआद्यच्। तेषामीश्वर ।  
+तत्र यदुक्तम् ऽमन्यसे यदि तच्छक्यं मया द्रष्टुम्ऽ इति, तत्त्वमेत्र मद्रूपदर्शनाधिकारस्य दुर्लभत्वात्; तथापि त्वं मत्प्रसादाच्च-दधिकारीत्याह— पश्येति । अर्हार्थे लोट् । मत्प्रसादाद्रष्टुमर्हो भव-त्यर्थः । वक्ष्यति हि— ऽमया प्रसन्नेन तवार्जुनेदं रूपं परं दर्शितम्ऽ इति । शतसहस्रशब्दावपरिमितिवाचिनौ, ऽविश्वं शतं सहस्रं च स-र्वमक्षयवाचकम्ऽ इत्यभिधानात् । रूपस्यैकत्वेऽपि प्रकारभेदान-न्याद्रूपाणीति बहुवचनम् । अपरिमितत्वं चेत्येतद्दर्शयति— नाना-विधानीति । अनेकप्रकारत्वमेवोपपादयति— नानावर्णाकृतीनि नाना-विधा वर्णा नीलपीतादय आकृतयोऽवयवसंस्थानविशेषाश्च येषां तानि तथोक्तानि । दिव्यान्यत्यद्भुतानि च मम रूपाणि पश्य ।  
+एतदेव विवृणोति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+किं च मया अघटितमनोरथेन प्रार्थितमपि शक्यं चेत् तथा कुरु इति विनयतया प्रार्थयति । मन्यस इति । हे योगेश्वर ! योगिन एव योगाः योगानां ईश्वरः योगेश्वरः तत्संबुद्धौ हे योगेश्वर ! मया प्राकृतेन अर्जुनेन तत् दिव्यं तव रूपं द्रष्टुं अवलोकितुं शक्यं योग्यम् । अयमन्वयः हे प्रभो! हे निग्रहानुग्रहसमर्थ ! इति एवं त्वं मन्यसे यदि ततः तर्हि मे मह्यं आत्मानं सर्वोपादानं दर्शय-इति संबोधनद्वयेन सामर्थ्यं सूचितम् । कथंभूतं आत्मानम् । अव्ययं न विद्यते व्ययो यस्य सः तं नित्यम् ।
 </details>
 </details>
 
@@ -528,17 +569,39 @@ If Thou, O Lord, thinkest it possible for me to see it, do Thou, then, O Lord of
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥11.4॥ प्रभुः समर्थःनास्ति तस्मात्परं भूतं पुरुषाद्वै सनातनात् इति
-मोक्षधर्मे ()प्रभुरीशः समर्थश्च इत्याद्यभिधानम्।
+॥11.4॥ प्रभुः समर्थःनास्ति तस्मात्परं भूतं पुरुषाद्वै सनातनात् इति मोक्षधर्मे ()प्रभुरीशः समर्थश्च इत्याद्यभिधानम्।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥11.4॥ मन्यसे यदि इत्यत्र प्रभुशब्दो न स्वामित्वमात्रार्थः किन्तु
-तवातिसामर्थ्यात् त्वत्सामर्थ्येनैवातीन्द्रियस्यापि दर्शनमिति भावेन
-प्रयुक्त इत्याशयेनाह -- **प्रभुरि**ति। ईश्वरस्य निरतिशयसामर्थ्ये
-प्रमाणमाह -- **नास्ती**ति। भूतं समर्थम्। प्रभुशब्दस्य
-समर्थार्थत्वेऽभिधानमाह -- **प्रभुरि**ति।
+॥11.4॥ मन्यसे यदि इत्यत्र प्रभुशब्दो न स्वामित्वमात्रार्थः किन्तु तवातिसामर्थ्यात् त्वत्सामर्थ्येनैवातीन्द्रियस्यापि दर्शनमिति भावेन प्रयुक्त इत्याशयेनाह -- **प्रभुरि**ति। ईश्वरस्य निरतिशयसामर्थ्ये प्रमाणमाह -- **नास्ती**ति। भूतं समर्थम्। प्रभुशब्दस्य समर्थार्थत्वेऽभिधानमाह -- **प्रभुरि**ति।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+तस्मात् परं भूतं नास्तीत्येतत् प्रमाणविरुद्धमित्यतोभूतशब्दात् परमध्याहरति– भूतं समर्थमिति ॥ ४ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ अतीन्द्रियस्यापि विश्वरूपस्य । दर्शनम् ‘मम सम्भवति’ इति शेषः । प्रकृतोपयोगाय भूतशब्दार्थमाह– भूतमिति ॥ ४ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘प्रभुशब्दः प्रयुक्तः’ इति सम्बन्धः । अतीन्द्रियस्य ‘अतिक्रान्तमिन्द्रियम् अतीन्द्रियम्’ इति, ‘अत्यादयः क्रान्ताद्यर्थे द्वितीयया’ इति समासः । तस्य सामर्थ्ये प्रमाणत्वं घटयितुं भूतशब्दार्थमाह– भूतं समर्थमिति ॥ भवतेस्सत्तार्थत्वाद् ‘असमर्थस्य सत्ता न सत्ता’ इति औचित्यात् सामर्थ्यार्थकत्वमिति भावः । ‘तस्मात् परं भूतं नास्ति’ इत्येतत् प्रमाणविरुद्धम्् इत्यतो भूतशब्दात् परमध्याहरति– भूतं समर्थमिति इत्यपि एके ॥
+
+गीताक्षरार्थस्तु ‘कौतूहलपारवश्याद्् अहं द्रष्टुमिच्छामि’ इत्येतावतैव त्वया न प्रदर्शितव्यं तद्रूपम्, किं तर्हि; मन्यसे यदि तच्छक्यं मया द्रष्टुमिति ततस् तर्हि योगिन एव योगाः, ‘अर्श-आद्यच्’ तेषामीश्वर, अव्ययमात्मानं स्वरूपभूतमेव, न तु मायादिना निर्मितं तद्रूपं दर्शय । ‘प्रभो’ इति सम्बोधनम्, तवातिसमर्थत्वात् त्वत्सामर्थ्येनैवातीन्द्रियस्यापि दर्शनमिति भावयितुम्, स्वामित्वं प्रत्याख्यापयितुं च ॥ ४ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+मया द्रष्टुमिति प्रभो महायोगेश्वरो हरिर् इत्युक्तप्रभु-हरिशब्दौ सप्रमाणकं व्याचष्टे– प्रभुरिति ॥ ४ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+प्रभवति सृष्टिस्थितिसंहारप्रवेशप्रशासनेष्विति प्रभुः। हे प्रभो सर्वस्वामिन् तत् तवैश्वरं रूपं मया द्रष्टुं शक्यमिति मन्यसे जानासि, इच्छसि वा। हे योगेश्वर सर्वेषाम् अणिमादिसिद्धिशालिनां योगानां योगिनाम् ईश्वर। ततः तदिच्छावशादेव मे मह्यमत्यर्थिने त्वं परमकारुणिको दर्शय चाक्षुषज्ञानविषयीकारय। आत्मानम् ऐश्वररूपविशिष्टम् अव्ययम् अक्षरं सदैकाकारम्। स्वभक्तेनैवं प्रार्थितस्तत्राह - पश्येति॥
 </details>
 </details>
 
@@ -581,26 +644,12 @@ If Thou, O Lord, thinkest it possible for me to see it, do Thou, then, O Lord of
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.4॥ तत्रापि न मत्कृत्या लभ्यमिदं किन्तु त्वदिच्छयैवेत्याह -- मन्यसे
-यदीति। योगेश्वरेति साधारणो यो योगी भवति सोऽपि स्वमाहात्म्यं दर्शयति;
-त्वं तु योगेश्वरः सर्वसमर्थ इति दर्शय। अथवा ननु तव सारथ्ये निषण्णं
-वसुदेवसुतं मां किमित्येवं स्तौषीति चन्मैवं भ्रामयितव्यं;
-त्वदादिमुनिवाक्यविश्वासतः पुरुषोत्तमं परमेश्वरमेव त्वां
-जानन्नपीत्याशयेनाह योगेश्वरेति। न च तवैश्वर्यदर्शने कश्चित्प्रयासो
-योगेश्वरत्वादिति भावः।
+॥11.4॥ तत्रापि न मत्कृत्या लभ्यमिदं किन्तु त्वदिच्छयैवेत्याह -- मन्यसे यदीति। योगेश्वरेति साधारणो यो योगी भवति सोऽपि स्वमाहात्म्यं दर्शयति; त्वं तु योगेश्वरः सर्वसमर्थ इति दर्शय। अथवा ननु तव सारथ्ये निषण्णं वसुदेवसुतं मां किमित्येवं स्तौषीति चन्मैवं भ्रामयितव्यं; त्वदादिमुनिवाक्यविश्वासतः पुरुषोत्तमं परमेश्वरमेव त्वां जानन्नपीत्याशयेनाह योगेश्वरेति। न च तवैश्वर्यदर्शने कश्चित्प्रयासो योगेश्वरत्वादिति भावः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.4॥ स्वेच्छायां सत्यामपि भगवदिच्छाभावे च द्रष्टुमपि निर्बन्धेन न
-फलतीति विज्ञापयति -- मन्यस इति। हे प्रभो सर्वकरणसमर्थ यदि तद्रूपं मया
-द्रष्टुं शक्यं दर्शनानन्तरं फलरूपं भवति तथा चेन्मन्यसे फलरूपं भवत्विति;
-तदा योगेश्वर योगिनः स्वयोगबलेन सामर्थ्यं प्रकटयन्ति तेषां योग आगन्तुको
-धर्मः त्वं तु योगस्यापीश्वरस्तेन मम दर्शनसामर्थ्यमपि कृपया दत्त्वा
-दर्शय। एवं प्रार्थनायां प्रभुस्तद्रूपं दर्शयित्वा तत्रैव लीनं कुर्यात्
-तदा भक्तिरसानुभूतपुरुषोत्तमरूपानुभवो न भवेदतो विज्ञापयति -- तत इति। तत
-एतन्मनोरथपूर्त्यनन्तरम्। अव्ययमविनाशिनं आत्मानं पुरुषोत्तममानन्दमयं
-दर्शयेति भावः।
+॥11.4॥ स्वेच्छायां सत्यामपि भगवदिच्छाभावे च द्रष्टुमपि निर्बन्धेन न फलतीति विज्ञापयति -- मन्यस इति। हे प्रभो सर्वकरणसमर्थ यदि तद्रूपं मया द्रष्टुं शक्यं दर्शनानन्तरं फलरूपं भवति तथा चेन्मन्यसे फलरूपं भवत्विति; तदा योगेश्वर योगिनः स्वयोगबलेन सामर्थ्यं प्रकटयन्ति तेषां योग आगन्तुको धर्मः त्वं तु योगस्यापीश्वरस्तेन मम दर्शनसामर्थ्यमपि कृपया दत्त्वा दर्शय। एवं प्रार्थनायां प्रभुस्तद्रूपं दर्शयित्वा तत्रैव लीनं कुर्यात् तदा भक्तिरसानुभूतपुरुषोत्तमरूपानुभवो न भवेदतो विज्ञापयति -- तत इति। तत एतन्मनोरथपूर्त्यनन्तरम्। अव्ययमविनाशिनं आत्मानं पुरुषोत्तममानन्दमयं दर्शयेति भावः।
 </details>
 </details>
 
@@ -610,10 +659,43 @@ If Thou, O Lord, thinkest it possible for me to see it, do Thou, then, O Lord of
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.4॥ न चाहं द्रष्टुमिच्छामीत्येतावतैव त्वया तद्रूपं दर्शयितव्यम्।
-किं तर्हि **-- मन्यस इति।** योगिन एव योगास्तेषामीश्वर; मयार्जुनेन
-तद्रूपं द्रष्टुं शक्यमिति यदि मन्यसे ततस्तर्हि तद्रूपवन्तमात्मानमव्ययं
-नित्यं मम दर्शय।
+॥11.4॥ न चाहं द्रष्टुमिच्छामीत्येतावतैव त्वया तद्रूपं दर्शयितव्यम्। किं तर्हि **-- मन्यस इति।** योगिन एव योगास्तेषामीश्वर; मयार्जुनेन तद्रूपं द्रष्टुं शक्यमिति यदि मन्यसे ततस्तर्हि तद्रूपवन्तमात्मानमव्ययं नित्यं मम दर्शय।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/04_manyase_yadi.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+योगेश्वरेति अयोग्यस्यापि मम तद्-दर्शन-योग्यतायां तव योगैश्वर्यम् एव कारणम् इति भावः ॥४॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ऐश्वर्य-दर्शने भगवन्-सम्मतिं गृह्णाति मन्यसे यदीति । जानासीच्छसि वेत्य् अर्थः । हे प्रभो सर्व-स्वामिन् ! योगेश्वरेति सम्बोधयन्न् अयोग्यस्य मे त्वद्-दर्शने त्वच्-छक्तिर् एव हेतुर् इति व्यञ्जयति ॥४॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/04_manyase_yadi.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+ननु मद्रूपदर्शने तवेच्छाऽस्तीति स्यादेतत्तु देवादिदर्शनाशक्यं कथं द्रष्टुमर्हसीत्याशङ्कयाह-मन्यस इति। हे प्रभो सर्वसामर्थ्याश्रय तत्सर्वस्याधारभूतमैश्वरं रूपं मयाऽर्जुनेन त्वदनुग्राहेण द्रष्टुं शक्यमिति यदि जानासि, तर्हि योगेश्वर योगः सर्वसाधनकदम्बस्तस्येश्वर सर्वसाधनानां त्वदनुग्रहं विनाऽकिंचित्करत्वमित्यर्थः। ततः स्वानुग्रहादेव मेऽनन्यसाधनाय त्वं करुणार्णव अव्ययं नित्यमात्मन ऐश्वरं रूपं दर्शय दृष्टिविषयीकारयेत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे प्रभो योगेश्वर सर्वेषामधिपते योगानां सर्वेषां नियामक त्वदीयअव्ययमात्मानम् स्वात्मस्वरूपं मे दर्शन इति भक्त्या अर्जुनः परमात्मानं प्रार्थयामास ॥ ४ ॥
+</details>
 
 </details>
 
@@ -634,8 +716,7 @@ If Thou, O Lord, thinkest it possible for me to see it, do Thou, then, O Lord of
 
 <details><summary>पुरोहितस्वामी</summary>
 
-11.4 If Thou thinkest that it can be made possible for me to see it,
-show me, O Lord of Lords, Thine own Eternal Self.
+11.4 If Thou thinkest that it can be made possible for me to see it, show me, O Lord of Lords, Thine own Eternal Self.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -645,29 +726,83 @@ show me, O Lord of Lords, Thine own Eternal Self.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.4 If Thou, O Lord, thinkest it possible for me to see it, do Thou,
-then, O Lord of the Yogins, show me Thy imperishable Self.
+11.4 If Thou, O Lord, thinkest it possible for me to see it, do Thou, then, O Lord of the Yogins, show me Thy imperishable Self.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.4 मन्यसे Thou thinkest; यदि if; तत् that; शक्यम् possible; मया by me;
-द्रष्टुम् to see; इति thus; प्रभो O Lord; योगेश्वर O Lord of Yogins; ततः
-then; मे me; त्वम् Thou; दर्शय show; आत्मानम् (Thy) Self; अव्ययम्
-imperishable.Commentary Arjuna is very keen and eager to see the Cosmic Form of the Lord. He prays to Him to grant him the vision. This supreme vision can be obtained only through His grace.Yogesvara also means the Lord of Yoga. A Yogi is one who is endowed with the eight psychic powers
-(Siddhis). The Lord of the Yogins is Yogesvara. And; Yoga is identity of the individual soul with the Absolute. He who is able to bestow this realisation of identity on the deserving spiritual aspirant is Yogesvara.He Who is able to create; preserve; destroy; veil and graciously release is the Lord. (These five actions; Panchakriyas; are known respectively as Srishti; Sthiti; Samhara; Tirodhana and Anugraha.)
+11.4 मन्यसे Thou thinkest; यदि if; तत् that; शक्यम् possible; मया by me; द्रष्टुम् to see; इति thus; प्रभो O Lord; योगेश्वर O Lord of Yogins; ततः then; मे me; त्वम् Thou; दर्शय show; आत्मानम् (Thy) Self; अव्ययम् imperishable.Commentary Arjuna is very keen and eager to see the Cosmic Form of the Lord. He prays to Him to grant him the vision. This supreme vision can be obtained only through His grace.Yogesvara also means the Lord of Yoga. A Yogi is one who is endowed with the eight psychic powers (Siddhis). The Lord of the Yogins is Yogesvara. And; Yoga is identity of the individual soul with the Absolute. He who is able to bestow this realisation of identity on the deserving spiritual aspirant is Yogesvara.He Who is able to create; preserve; destroy; veil and graciously release is the Lord. (These five actions; Panchakriyas; are known respectively as Srishti; Sthiti; Samhara; Tirodhana and Anugraha.)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O Lord, if You think that (form of Yours) can be seen by me, then, O Lord of Yogis, show me Your eternal Self.
+
+You need not show me that Divine form just because I wish to see it. What, then?—If You etc. O Lord of Yoga, i.e., of the Yogis, if You think that form of Yours can be seen by me, i.e., by Arjuna, then show (me) Yourself, immutable or eternal that You are, as possessing that form.
 </details>
 
 <details><summary>Telang</summary>
 
 If, O lord! you think that it is possible for me to look upon it, then, O lord of the possessors of mystic power! show your inexhaustible form to me. [^telang_11_p1_n1]
 
-[^telang_11_p1_n1]: Madhusûdana takes power to mean capacity of becoming small or great, of obtaining what is wanted, &c. the so-called eight Bhûtis.
+[^telang_11_p1_n1]: Madhusûdana takes power to mean capacity of becoming small or great, of obtaining what is wanted, &c.; the so-called eight Bhûtis.
+</details>
+
+<details><summary>Ganguli</summary>
+
+If, O Lord, thou thinkest that I am competent to behold that (form), then, O Lord of mystic power, show me thy eternal Self. ' [^g6_6_35_1_n1] [^g6_6_35_1_n2]
+
+[^g6_6_35_1_n1]: Adhyatman, i.e., the relation between the Supreme and the individual soul. This my delusion, i.e., about my being the slayer.
+
+[^g6_6_35_1_n2]: Avyayam is that which has no decay. Ordinarily, it may be rendered "eternal." Telang renders it "inexhaustible". Elsewhere I have rendered it as "understanding."
+</details>
+
+<details><summary>Swarupananda</summary>
+
+If, O Lord, Thou thinkest me capable of seeing it, then, O Lord of Yogis, show me Thy immutable Self.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Thou canst not!- nor, with human eyes, Arjuna! ever mayest!  
+Therefore I give thee sense divine. Have other eyes, new light!  
+And, look! This is My glory, unveiled to mortal sight!  
+Sanjaya. Then, O King! to God, so saying,  
+Stood, to Pritha's Son displaying  
+All the splendour, wonder, dread  
+Of His vast Almighty-head.  
+Out of countless eyes beholding,  
+Out of countless mouths commanding,  
+Countless mystic forms enfolding  
+In one Form: supremely standing  
+Countless radiant glories wearing,  
+Countless heavenly weapons bearing,  
+Crowned with garlands of star-clusters,  
+Robed in garb of woven lustres,  
+Breathing from His perfect Presence  
+Breaths of every subtle essence  
+Of all heavenly odours; shedding  
+Blinding brilliance; overspreading-  
+Boundless, beautiful- all spaces  
+With His all-regarding faces;  
+So He showed! If there should rise  
+Suddenly within the skies  
+Sunburst of a thousand suns  
+Flooding earth with beams undeemed-of,  
+Then might be that Holy One's  
+Majesty and radiance dreamed of!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+If Thou thinkest that by me It can be seen, O Lord, Lord of Yoga, then show me Thine imperish able Self.(4)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+If thou thinkest that by me It can be seen, O Lord, Lord of Yoga, then show me Thine imperishable SELF. (4)
+
+**मन्यसे** thinkest; **यदि** if; **तत्** that; **शक्यं** possible; **मया** by me; **द्रष्टुम्** to see; **इति** thus; **प्रभो** O Lord; **योगेश्वर = योगस्य ईश्वर** of yoga, O Lord; **ततः** then; **मे** of (to) me; **त्वम्** thou; **दर्शय** show; **आत्मानं** (thy) self; **अव्ययं** imperishable.
 </details>
 </details>
 
@@ -678,46 +813,35 @@ If, O lord! you think that it is possible for me to look upon it, then, O lord o
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.4।। हे प्रभो ! मेरे द्वारा आपका वह परम ऐश्वर रूप देखा जा सकता है --
-ऐसा अगर आप मानते हैं, तो हे योगेश्वर ! आप अपने उस अविनाशी स्वरूपको मुझे
-दिखा दीजिये।
+॥11.4॥ हे प्रभो ! मेरे द्वारा आपका वह परम ऐश्वर रूप देखा जा सकता है -- ऐसा अगर आप मानते हैं, तो हे योगेश्वर ! आप अपने उस अविनाशी स्वरूपको मुझे दिखा दीजिये।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.4।।***व्याख्या--*'प्रभो'-- '**प्रभु' नाम सर्वसमर्थका है, इसलिये इस
-सम्बोधनका भाव यह मालूम देता है कि यदि आप मेरेमें विराट्रूप देखनेकी
-सामर्थ्य मानते हैं, तब तो ठीक है; नहीं तो आप मेरेको ऐसी सामर्थ्य दीजिये,
-जिससे मैं आपका वह ऐश्वर (ईश्वरसम्बन्धी) रूप देख सकूँ।
+॥11.4॥***व्याख्या--*'प्रभो'-- '**प्रभु' नाम सर्वसमर्थका है, इसलिये इस सम्बोधनका भाव यह मालूम देता है कि यदि आप मेरेमें विराट्रूप देखनेकी सामर्थ्य मानते हैं, तब तो ठीक है; नहीं तो आप मेरेको ऐसी सामर्थ्य दीजिये, जिससे मैं आपका वह ऐश्वर (ईश्वरसम्बन्धी) रूप देख सकूँ।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.4।। पूर्व श्लोक में व्यक्त की गई इच्छा को ही यहाँ पूर्ण नम्रता एवं
-सम्मान के साथ दोहराया गया है। अपने सामान्य व्यावहारिक जीवन में भी हम
-सम्मान पूर्वक प्रार्थना अथवा नम्र अनुरोध करते समय इस प्रकार की भाषा का
-प्रयोग करते हैं; जैसे यदि मुझे कुछ कहने की अनुमति दी जाये; मुझ पर बड़ी
-कृपा होगी; मुझे प्रस्तुत करने का सौभाग्य प्राप्त हुआ है इत्यादि। पाण्डव
-राजपुत्र अर्जुन; मानो; पुनर्विचार के फलस्वरूप पूर्व प्रयुक्त अपनी सैनिकी
-भाषा को त्यागकर नम्रभाव से अनुरोध करता है कि; यदि आप मुझे योग्य समझें;
-तो अपने अव्यय रूप का मुझे दर्शन कराइये। यहाँ बतायी गयी नम्रता एवं सम्मान
-किसी निम्न स्तर की इच्छा को पूर्ण कराने के लिए झूठी भावनाओं का प्रदर्शन
-नहीं है। भगवान् को सम्बोधित किये गये विशेषणों से ही यह बात स्पष्ट हो
-जाती है। प्रथम पंक्ति में अर्जुन भगवान् को प्रभो कहकर और फिर; योगेश्वर
-के नाम से सम्बोधित करता है। यह इस बात का सूचक है कि अर्जुन को अब यह
-विश्वास होने लगा था कि श्रीकृष्ण केवल कोई मनुष्य नहीं हैं; जो अपने शिष्य
-को मात्र बौद्धिक सन्तोष अथवा आध्यात्मिक प्रवचन देने में ही समर्थ हों। वह
-समझ गया है कि श्रीकृष्ण तो स्वयं प्रभु अर्थात् परमात्मा और योगेश्वर हैं।
-इसलिए यदि वे यह समझते हैं कि उनका शिष्य अर्जुन विराट् के दर्शन से
-लाभान्वित हो; तो वे उसकी इच्छा को पूर्ण करने में सर्वथा समर्थ हैं। यदि
-कोई उत्तम अधिकारी शिष्य एक सच्चे गुरु से कोई नम्र अनुरोध करता है; तो वह
-कभी भी गुरु के द्वारा अनसुना नहीं किया जाता है अत
+॥11.4॥ पूर्व श्लोक में व्यक्त की गई इच्छा को ही यहाँ पूर्ण नम्रता एवं सम्मान के साथ दोहराया गया है। अपने सामान्य व्यावहारिक जीवन में भी हम सम्मान पूर्वक प्रार्थना अथवा नम्र अनुरोध करते समय इस प्रकार की भाषा का प्रयोग करते हैं; जैसे यदि मुझे कुछ कहने की अनुमति दी जाये; मुझ पर बड़ी कृपा होगी; मुझे प्रस्तुत करने का सौभाग्य प्राप्त हुआ है इत्यादि। पाण्डव राजपुत्र अर्जुन; मानो; पुनर्विचार के फलस्वरूप पूर्व प्रयुक्त अपनी सैनिकी भाषा को त्यागकर नम्रभाव से अनुरोध करता है कि; यदि आप मुझे योग्य समझें; तो अपने अव्यय रूप का मुझे दर्शन कराइये। यहाँ बतायी गयी नम्रता एवं सम्मान किसी निम्न स्तर की इच्छा को पूर्ण कराने के लिए झूठी भावनाओं का प्रदर्शन नहीं है। भगवान् को सम्बोधित किये गये विशेषणों से ही यह बात स्पष्ट हो जाती है। प्रथम पंक्ति में अर्जुन भगवान् को प्रभो कहकर और फिर; योगेश्वर के नाम से सम्बोधित करता है। यह इस बात का सूचक है कि अर्जुन को अब यह विश्वास होने लगा था कि श्रीकृष्ण केवल कोई मनुष्य नहीं हैं; जो अपने शिष्य को मात्र बौद्धिक सन्तोष अथवा आध्यात्मिक प्रवचन देने में ही समर्थ हों। वह समझ गया है कि श्रीकृष्ण तो स्वयं प्रभु अर्थात् परमात्मा और योगेश्वर हैं। इसलिए यदि वे यह समझते हैं कि उनका शिष्य अर्जुन विराट् के दर्शन से लाभान्वित हो; तो वे उसकी इच्छा को पूर्ण करने में सर्वथा समर्थ हैं। यदि कोई उत्तम अधिकारी शिष्य एक सच्चे गुरु से कोई नम्र अनुरोध करता है; तो वह कभी भी गुरु के द्वारा अनसुना नहीं किया जाता है अत
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.4।। हे प्रभो ! यदि आप मानते हैं कि मेरे द्वारा वह आपका रूप देखा
-जाना संभव है, तो हे योगेश्वर ! आप अपने अव्यय रूप का दर्शन कराइये।।
+॥11.4॥ हे प्रभो ! यदि आप मानते हैं कि मेरे द्वारा वह आपका रूप देखा जाना संभव है, तो हे योगेश्वर ! आप अपने अव्यय रूप का दर्शन कराइये॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे प्रभो[६]! यदि मेरे द्वारा आपका वह रूप देखा जाना शक्य है—ऐसा आप मानते हैं, तो हे योगेश्वर! उस अविनाशी स्वरूपका मुझे दर्शन कराइये[७]॥४॥  
+सम्बन्ध—परम श्रद्धालु और परम प्रेमी अर्जुनके इस प्रकार प्रार्थना करनेपर तीन श्लोकोंमें भगवान् अपने विश्वरूपका वर्णन करते हुए उसे देखनेके लिये अर्जुनको आज्ञा देते हैं—
+
+[६]:जो बायें हाथसे भी बाण चला सकता हो, उसे ‘सव्यसाची’ कहते हैं। यहाँ भगवान्ने यह भाव दिखलाया है कि तुम तो दोनों ही हाथोंसे बाण चलानेमें अत्यन्त निपुण हो, तुम्हारे लिये इन शूरवीरोंपर विजय प्राप्त करना कौन-सी बड़ी बात है। फिर इन सबको तो वस्तुतः तुम्हें मारना ही क्या पड़ेगा, तुमने प्रत्यक्ष देख ही लिया कि सब-के-सब मेरे द्वारा पहलेहीसे मारे हुए हैं। तुम्हारा तो सिर्फ नामभर होगा। अतएव अब तुम इन्हें मारनेमें जरा भी हिचको मत। मार तो मैंने रखा ही है, तुम तो केवल निमित्तमात्र बन जाओ।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.4॥ हे प्रभो, यदि आप मानते हैं कि आपके उस रुप को मेरे द्वारा देख पाना संभव है, तो हे योगेश्वर, मुझे आप अपने अव्यय आत्म स्वरुप के दर्शन करवा दीजिये ।
 </details>
 </details>
 

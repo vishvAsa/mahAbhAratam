@@ -16,7 +16,7 @@ title = "43 दोषैरेतैः कुलघ्नानाम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/01_arjuna-viShAda-yogaH/43_doShairetaiH_kula.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 दोषैरेतैः कुलघ्नानां वर्णसङ्करकारकैः।  
 उत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः॥1.43॥
@@ -47,6 +47,11 @@ title = "43 दोषैरेतैः कुलघ्नानाम्"
 
 By the faults of these caste-breakers,—the authors of interminglement,—the ancient race-rules as well as the caste-rules of morality (dharma) are disregarded (and broken).
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Because of the sin of destroying the dynasties and thereby the inter-mixing of classes leading to unwanted progeny, all the ancient traditions of these dynasties, appropriate to those people born in those families (the family specific VarNa-aaSrama Dharma-s), are completely destroyed.
+</details>
 </details>
 
 </div>
@@ -55,15 +60,15 @@ By the faults of these caste-breakers,—the authors of interminglement,—the a
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
+
+<details><summary>शङ्करः</summary>
 
 1.43 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.43 Sri Sankaracharya did not comment on this sloka. The commentary
-starts from 2.10.
+1.43 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
@@ -73,10 +78,7 @@ starts from 2.10.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥1.43॥ किञ्च जाति-धर्मेषु कुल-धर्मेषु चोत्सन्नेषु तत् तद् धर्म-वर्जितानां
-मनुष्याणाम् अनधिकृतानां नरक-पतनध्रौव्यादनर्थ-करम् इदम् एव हेयमित्याह
-**उत्सन्नेति।** यथोक्तानां मनुष्याणां नरक-पातस्यावश्यकत्वे प्रमाणम् आह
-**इत्य् अनुशुश्रुम् एति।  
+॥1.43॥ किञ्च जाति-धर्मेषु कुल-धर्मेषु चोत्सन्नेषु तत् तद् धर्म-वर्जितानां मनुष्याणाम् अनधिकृतानां नरक-पतनध्रौव्यादनर्थ-करम् इदम् एव हेयमित्याह **उत्सन्नेति।** यथोक्तानां मनुष्याणां नरक-पातस्यावश्यकत्वे प्रमाणम् आह **इत्य् अनुशुश्रुम् एति।  
 **
 </details>
 
@@ -90,17 +92,13 @@ starts from 2.10.
 
 <details><summary>धनपतिः</summary>
 
-॥1.43॥ कुलघ्नानामेतैर् उक्तैर् दोषैर् वर्ण-संकरस्य कारकैर् हेतुभिः
-जाति-प्रयुक्ता धर्माः कुल-प्रयुक्ताश् च धर्माः सर्वे शाश्वताश् चिरन्तनाः
-समुत्साद्यन्ते उत्सन्ना विनष्टाः क्रियन्ते।
+॥1.43॥ कुलघ्नानामेतैर् उक्तैर् दोषैर् वर्ण-संकरस्य कारकैर् हेतुभिः जाति-प्रयुक्ता धर्माः कुल-प्रयुक्ताश् च धर्माः सर्वे शाश्वताश् चिरन्तनाः समुत्साद्यन्ते उत्सन्ना विनष्टाः क्रियन्ते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥1.43॥ ततश् च प्रेतत्व-परावृत्ति-कारणाभावान्  
-नरके एव केवलं निरन्तरं वासो
-भवति ध्रुवम् इत्य् अनुशुश्रुमेत्याचार्याणां मुखाद्वयं श्रुतवन्तो न
-स्वाभ्यूहेन कल्पयाम इति पूर्वोक्तस्यैव दृढी-करणम्।
+नरके एव केवलं निरन्तरं वासो भवति ध्रुवम् इत्य् अनुशुश्रुमेत्याचार्याणां मुखाद्वयं श्रुतवन्तो न स्वाभ्यूहेन कल्पयाम इति पूर्वोक्तस्यैव दृढी-करणम्।
 </details>
 
 <details><summary>रामरायः - ४३</summary>
@@ -163,6 +161,17 @@ By these evil deeds of the destroyers of families which cause the intermingling 
 एवं विजानानैर् अप्य् अस्माभिः कथम् इमे पुरो-दृश्यमाना दोषा उपेक्षणीयाः स्युः।  
 आदौ तावद् इदम् एव महत्-पापं संभवति यद् अमी गुरु-स्थानापन्नाः सर्वे वध्यत्वेनावलोकनीया भवन्ति॥४५॥
 </details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तोषैरेदै: कुलक्नानाम् वर्णसङ्गरगारगै: ।  
+उत्सात्यन्दे जादिदर्मा: कुलदर्माच्च साच्वदा: ॥ ४३ ॥
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+कुलघ्नानां कुलघातकानां एतैः कथितैः दोषैः जातिधर्माः जातेः धर्माः वर्णधर्माः चेत्यपरं शाश्वताः परंपरया प्राप्ताः कुलधर्माः कुलस्य धर्माः उत्साद्यंते लुप्यंते । चकारात् आश्रमधर्मादयः लुप्यंते । कथंभूतैः दोषैः । वर्णसंकरकारकैः वर्णानां संकरः वर्णसंकरः वर्णसंकरं कुर्वति ते वर्णसंकरकारकाः तैः ।
+</details>
 </details>
 </details>
 
@@ -173,14 +182,12 @@ By these evil deeds of the destroyers of families which cause the intermingling 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥1.43॥ Sri Madhvacharya did not comment on this sloka. The commentary
-starts from 2.11.
+॥1.43॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥1.43॥ Sri Jayatirtha did not comment on this sloka. The commentary
-starts from 2.11.
+॥1.43॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
 </details>
 </details>
 
@@ -218,12 +225,82 @@ starts from 2.11.
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥1.43॥ किञ्च कुलघ्नानां तु नरको भवत्येवान्न किं वाच्यम्
-यतस्तत्सम्बन्धात्सर्वत्रैव भूमौ धर्मनासो भवतीत्याह दोषैरेतैरिति।
-दोषैरेतैर्वर्णसङ्करकारकैरेतैः कुलघ्नानां दोषैर्जातिधर्माः शाश्वताः
-कुलधर्माश्च उत्साद्यन्ते लुप्यन्त इत्यर्थः। चकारेणाश्रमादिधर्माश्च
-परिगृह्यन्ते।
+॥1.43॥ किञ्च कुलघ्नानां तु नरको भवत्येवान्न किं वाच्यम् यतस्तत्सम्बन्धात्सर्वत्रैव भूमौ धर्मनासो भवतीत्याह दोषैरेतैरिति। दोषैरेतैर्वर्णसङ्करकारकैरेतैः कुलघ्नानां दोषैर्जातिधर्माः शाश्वताः कुलधर्माश्च उत्साद्यन्ते लुप्यन्त इत्यर्थः। चकारेणाश्रमादिधर्माश्च परिगृह्यन्ते।
 </details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/43_doShairetaiH_kula.md">
+
+<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
+
+**॥1.43॥** उक्त-दोषम् उपसंहरति दोषैर् इति द्वाभ्यां । उत्साद्यन्ते लुप्यन्ते । जाति-धर्मा वर्ण-धर्माः कुल-धर्माश् चेति च-काराद् आश्रम-धर्मादयो ऽपि गृह्यन्ते ॥४२॥
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/43_doShairetaiH_kula.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+दोषैर् इति । उत्साद्यन्ते लुप्यन्ते ॥४२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+उक्त-दोषम् उपसंहरति दोषैर् इति द्वाभ्यां । उत्साद्यन्ते विलुप्यन्ते । जाति-धर्माः क्षत्रियत्वादि-निर्बन्धनाः । कुल-धर्मास् त्व् असाधारणाः । च-शब्दाद् आश्रम-धर्मा ग्राह्याः ॥४२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/01_arjuna-viShAda-yogaH/43_doShairetaiH_kula.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+संकरस्य कुलतत्पितॄणामनर्थकारित्वमुक्तमिदानीं तद्धेतुभूतपुरुषाणामजस्रदुःखानुभूतिरूपं फलमाह—दोषैरिति द्वाभ्याम् । जातिधर्माः ब्राह्मणत्वक्षत्रियत्वादिजात्यसाधारणा वेदविहिताः कुलधर्माश्च शाश्वताः परमश्रेयः साधनभूताः सदाचार्योपदिष्टा वेदवेदान्तनिर्णीता भगवदुपासनादिप्रधानाः कुलघ्नानां वर्णसंकरकारकैरेतैर्दोषैरुत्साद्यन्ते विनाशयन्ते ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+दोषैर् एतैः कुलध्नानां वर्णसङ्करकारकैः । उत्साद्यते जातिर् धर्मः कुलधर्मश् च शाश्वतः ॥
+
+कुलध्नानां सम्बन्धिभिः एतैः यथोक्तैः कुलधर्मनाशाधर्माभिभवकुलस्त्रीदूषणैर् वर्णसङ्करकारकैर् हेतुभिः दोषैः कुलाभावाद् जातिधर्मो ऽनादिकालीनः क्षात्रः कुलधर्मश् चाध्ययनश्रद्धोदकदानादिः उत्साद्यते मूलत एव विलोप्यत इत्य् अर्थः ॥ ४२ ॥
+
+ततश् च ---
+</details>
+
+<details><summary>गोपालानन्दः</summary>
+
+पूर्वोक्तं दोषं - दृढीकुर्वन्नाह - दोषैरिति द्वाभ्याम् वर्णसङ्करकारकैः - कुलघ्नानामेतैरुक्तैर्दोषैः, शाश्वताः - सनातनाः, जातिधर्माः - क्षत्रियादिवर्णधर्माः, कुलधर्माः - कुलपरम्परया समागताः स्वासाधारणा धर्माश्च, उत्साद्यन्ते - उत्सन्नाः क्रियन्ते, विनाश्यन्त इति यावत्.. ४३..
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+_धर्मस्य जयोऽस्तु ; अधर्मस्य नाशोऽस्तु_
+
+कुलघ्नानां एतैः =उक्तैः , दोषैः = पापैः
+
+जातिधर्माः - क्षत्रियस्य रक्षणधर्मः, ब्राह्मणस्य भिक्षाटनं, अध्ययनादि वेदविहिताः ...
+
+वर्णसङ्करकारकैः - सङ्करहेतुभिः
+
+कुलधर्माः - भगवदुपासना विधानाः
+
+शाश्वताः - परम्पराप्राप्ताः
+
+च - आश्रमधर्माः च
+
+उत्साद्यन्ते - उत्सिज्य कृत्य/अकृत्य विचारं - लुप्यन्ते । ....mvr
+</details>
+
 </details>
 
 </div>
@@ -243,8 +320,7 @@ starts from 2.11.
 
 <details><summary>पुरोहितस्वामी</summary>
 
-1.43 By the destruction of our lineage and the pollution of blood,
-ancient class traditions and family purity alike perish.
+1.43 By the destruction of our lineage and the pollution of blood, ancient class traditions and family purity alike perish.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -259,19 +335,45 @@ ancient class traditions and family purity alike perish.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.43 दोषैः by evil deeds; एतैः (by) these; कुलघ्नानाम् of the family destroyers; वर्णसङ्करकारकैः causing intermingling of castes;
-उत्साद्यन्ते are destroyed; जातिधर्माः religious rites of the caste;
-कुलधर्माः family religious rites; च and; शाश्वताः eternal.No Commentary.
+1.43 दोषैः by evil deeds; एतैः (by) these; कुलघ्नानाम् of the family destroyers; वर्णसङ्करकारकैः causing intermingling of castes; उत्साद्यन्ते are destroyed; जातिधर्माः religious rites of the caste; कुलधर्माः family religious rites; च and; शाश्वताः eternal.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 From these sins of the destroyers of the family that lead to a mixture of castes, the long-standing traditions of the caste, the family, etc., are destroyed.
+
+The sinfulness referred to is being concluded in the two verses beginning with: From these sins etc. The traditions of the caste or tribe, and the family are destroyed, lost. Etc., includes the duties of the various orders of life (Āshrama)[^sr1] and so on.
+
+[^sr1]: The four Āshramas or orders of life are Brahmacharya or the life of a student, Gārhasthya or the householder's life, Vānaprastha or the life of a recluse, and Sannyāsa or the life of complete renunciation.
 </details>
 
 <details><summary>Telang</summary>
 
 By these transgressions of the destroyers of families, which occasion interminglings of castes, the eternal rites of castes and rites, of families are subverted.
+</details>
+
+<details><summary>Ganguli</summary>
+
+By these sins of destroyers of races, causing intermixture of castes, the rules of caste and the eternal rites of families become extinct.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+By these misdeeds of the destroyers of the family, bringing about confusion of castes, are the immemorial religious rites of the caste and the family destroyed.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+By these caste-confusing misdeeds of the slayersof the family, the everlasting caste customs\*[^23] andfamily customs[^23]are abolished.(43)
+
+[^23]: "Dharma."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+By these caste-confusing misdeeds of the slayers of the family, the everlasting caste customs and family customs are abolished. ms are abolished. (43)
+
+** दोषैः** by sins; **एतैः** (by) these; **कुलघ्नानां** of the family-slayers; **वर्णसंकरकारकैः = वर्णस्य संकरस्य कारकैः** of caste, of the confusion, by the doers; **उत्साद्यंते** are destroyed; **जातिधर्माः = जातेः धर्माः** of the caste, customs; **कुलधर्माः = कुलस्य धर्माः** of the family, customs; **च** and; **शाश्वताः** everlasting.
 </details>
 </details>
 
@@ -282,40 +384,33 @@ By these transgressions of the destroyers of families, which occasion intermingl
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।1.43।। इन वर्णसंकर पैदा करनेवाले दोषोंसे कुलघातियों के सदा से चलते आये
-कुलधर्म और जातिधर्म नष्ट हो जाते हैं।
+॥1.43॥ इन वर्णसंकर पैदा करनेवाले दोषोंसे कुलघातियों के सदा से चलते आये कुलधर्म और जातिधर्म नष्ट हो जाते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।1.43।।***व्याख्या--*'दोषैरेतैः कुलघ्नानाम् ৷৷. कुलधर्माश्च
-शाश्वताः'--**युद्धमें कुलका क्षय होनेसे कुलके साथ चलते आये कुलधर्मोंका
-भी नाश हो जाता है। कुलधर्मोंके नाशके कुलमें अधर्मकी वृद्धि हो जाती है।
-अधर्मकी वृद्धिसे स्त्रियाँ दूषित हो जाती हैं। स्त्रियोंके दूषित होनेसे
-वर्णसंकर पैदा हो जाते हैं। इस तरह इन वर्णसंकर पैदा करनेवाले दोषोंसे
-कुलका नाश करनेवालोंके जातिधर्म (वर्णधर्म) नष्ट हो जाते हैं।
+॥1.43॥***व्याख्या--*'दोषैरेतैः कुलघ्नानाम् … कुलधर्माश्च शाश्वताः'--**युद्धमें कुलका क्षय होनेसे कुलके साथ चलते आये कुलधर्मोंका भी नाश हो जाता है। कुलधर्मोंके नाशके कुलमें अधर्मकी वृद्धि हो जाती है। अधर्मकी वृद्धिसे स्त्रियाँ दूषित हो जाती हैं। स्त्रियोंके दूषित होनेसे वर्णसंकर पैदा हो जाते हैं। इस तरह इन वर्णसंकर पैदा करनेवाले दोषोंसे कुलका नाश करनेवालोंके जातिधर्म (वर्णधर्म) नष्ट हो जाते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।1.43।। पूर्व श्लोक की टीका का अर्थ अर्जुन के इस वाक्य से और अधिक
-स्पष्ट हो जाता है। जैसा कि हमने देखा धर्म का अर्थ है भारतीय आध्यात्मिक
-संस्कृति जिसका प्रशिक्षण प्रत्येक घर में ही प्रारम्भ से मिलता था। अर्जुन
-का यह भय कि इस गृहयुद्ध से जातिधर्म व कुलधर्म नष्ट हो जायेंगे सामान्य
-ज्ञान की बात है। यह सुविदित है कि प्रत्येक युद्ध के बाद समाज में नैतिक
-और सांस्कृतिक मूल्यों का सहसा कितना पतन होने लगता है। अनैतिकता और छलकपट
-की प्रवृत्तियों के नीचे दबा हाँफ रहा आज का युग उपरोक्त तथ्य का ज्वलंत
-उदाहरण है। युद्ध के बाद न केवल लंगड़े लूलों की संख्या बढ़ती है वरन् उससे
-भी भयंकर परिणाम मन की गंभीर विकृतियों के रूप में सामने आते हैं।  
-इन श्लोकों में हम अर्जुन को संसार के सर्वप्रथम युद्धविरोधी व्यक्ति के
-रूप में पाते हैं। इन अनुच्छेदों में वह शान्ति प्रिय लोगों के लिये
-सार्वकालिक तर्कों की एक सुन्दर शृंखला भेंट करता है।
+॥1.43॥ पूर्व श्लोक की टीका का अर्थ अर्जुन के इस वाक्य से और अधिक स्पष्ट हो जाता है। जैसा कि हमने देखा धर्म का अर्थ है भारतीय आध्यात्मिक संस्कृति जिसका प्रशिक्षण प्रत्येक घर में ही प्रारम्भ से मिलता था। अर्जुन का यह भय कि इस गृहयुद्ध से जातिधर्म व कुलधर्म नष्ट हो जायेंगे सामान्य ज्ञान की बात है। यह सुविदित है कि प्रत्येक युद्ध के बाद समाज में नैतिक और सांस्कृतिक मूल्यों का सहसा कितना पतन होने लगता है। अनैतिकता और छलकपट की प्रवृत्तियों के नीचे दबा हाँफ रहा आज का युग उपरोक्त तथ्य का ज्वलंत उदाहरण है। युद्ध के बाद न केवल लंगड़े लूलों की संख्या बढ़ती है वरन् उससे भी भयंकर परिणाम मन की गंभीर विकृतियों के रूप में सामने आते हैं।  
+इन श्लोकों में हम अर्जुन को संसार के सर्वप्रथम युद्धविरोधी व्यक्ति के रूप में पाते हैं। इन अनुच्छेदों में वह शान्ति प्रिय लोगों के लिये सार्वकालिक तर्कों की एक सुन्दर शृंखला भेंट करता है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।1.43।। इन वर्णसंकर कारक दोषों से कुलघाती दोषों से सनातन कुलधर्म और
-जातिधर्म नष्ट हो जाते हैं।
+॥1.43॥ इन वर्णसंकर कारक दोषों से कुलघाती दोषों से सनातन कुलधर्म और जातिधर्म नष्ट हो जाते हैं।
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+इन वर्णसंकरकारक दोषोंसे कुलघातियोंके सनातन कुलधर्म और जातिधर्म नष्ट हो जाते हैं॥४३॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥1.43॥ इस प्रकार वर्ण भ्रष्ट कुलघातियों के दोषों से उन के सनातन कुल धर्म और जाति धर्म नष्ट हो जाते हैं ।
 </details>
 </details>
 

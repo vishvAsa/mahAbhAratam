@@ -16,7 +16,7 @@ title = "23 अन्तवत्तु फलम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/07_jnAna-vijnAna-yogaH/23_antavattu_phalam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अन्तवत्तु फलं तेषां तद्भवत्यल्पमेधसाम्।  
 देवान्देवयजो यान्ति मद्भक्ता यान्ति मामपि॥7.23॥
@@ -33,6 +33,7 @@ title = "23 अन्तवत्तु फलम्"
 ॥7.23॥ **तेषाम् अल्प-मेधसाम्** अल्प-बुद्धीनाम् इन्द्रादि-मात्र-याजिनां तद्-आराधन-**फलं** स्वल्पम् **अन्तवच्** च **भवति।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The men of 'small understanding' means those whose understanding is poor, who worship only Indra and other divinities. The fruit of their worship is small and finite.
@@ -53,6 +54,7 @@ The men of 'small understanding' means those whose understanding is poor, who wo
 कुतः? **देवान् देव-यजो यान्ति** -- यत इन्द्रादीन् **देवान्** तद्-याजिनो **यान्ति।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Why; The worshippers of divinities like Indra go to the divinities.
@@ -68,6 +70,7 @@ Why; The worshippers of divinities like Indra go to the divinities.
 इन्द्रादयो हि परिच्छिन्न-भोगाः परिमित-काल-वर्तिनश् च। ततस् तत्-सायुज्यं प्राप्तास् तैः सह प्रच्यवन्ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 And Indra and other divinities possess limited joy and live only for a limited time. So if they attain eality of enjoyment with them, they also fall down along with them in due course;
@@ -89,6 +92,7 @@ And Indra and other divinities possess limited joy and live only for a limited t
 इति वक्ष्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 but My devotees, knowing that their acts are of the nature of My worship, renouncing attachment for finite, fruits, reach Me, having for their purpose the pleasing of Me alone. That is, they never more return to Samsara. For Sri Krsna teaches later on: 'But on reaching Me there is no rirth, O Arjuna' (8.16).
@@ -124,6 +128,7 @@ but My devotees, knowing that their acts are of the nature of My worship, renoun
 इतरे तु सर्व-समाश्रयणीयत्वाय मम मनुष्यादिष्व् अवतारम् अप्य् अकिञ्चित्-करं कुर्वन्तीत्य् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Now Sri Krsna declares: 'But these others (i.e., who worship Indra etc.) regard as insignificant even My incarnations among men and other beings in order to make Myself easy for all to resort to.'
@@ -134,6 +139,16 @@ Now Sri Krsna declares: 'But these others (i.e., who worship Indra etc.) regard 
 <details><summary>Govindacharya</summary>
 
 'But to those of small understanding, (all) fruit has an ending. The votaries of the deities join the deities; My votaries join Myself.'
+
+The fruits or rewards which the witless men who worship lower deities like Indra etc., obtain, are trivial and transient. Why?
+
+Because the worshippers of Indra etc., go to those very divinities whom they worship. The blessed state of Indra etc., is indeed restricted, and lasts, besides, for a time only. The worshippers achieve but that blessed state as is on a par with that of Indra etc., but when Indra and other deities reach the end of their happy state, they fall; with them do their worshippers necessarily also fall.
+
+As for My worshippers, they also perform the very same acts of worship as those men, but they do them with the knowledge that they are acts of My worship; and do them with regard for their appropriate fruits; do them as acts having for their reward nothing else than the pleasure they afford Me. My devotees, thus, attain to Myself, and they do not return (or fall, as the others do). Verily so, it is declared:—
+
+(Mām upetya etc.,) 'But, by joining Me, Kaunteya! there is no re-birth.' (viii-16).
+
+In the following verse, the Lord says: there are people who disregard even My Avatārs among men undertaken for the express purpose that they may have easy access to Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -466,6 +481,13 @@ Finally the vishrama sthaana is Bhagavan only for HIS devotees. That is the mean
 
 in sloka 23.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“But, perishable (very limited) are the fruits obtained by those devotees with very poor intelligence, who worship other gods. The worshippers of gods and goddesses will reach the worlds of those gods (all these worlds of these Deities are not eternal, and the worshippers of these gods will have to return to the planet Earth to take birth again and again). But, My devotees (of Bhagavaan Sri-Krishna) will reach Me (Sri-VaikunTam from where they will never return and enjoy the Brahma-anubhavam for ever).
+
+(Those who resort to worshipping the other gods and goddesses, to fulfill their desires, will only get limited and perishable boons, and can reach the perishable worlds of those gods only. At the time of deluge, all the worlds of these intermediary gods are also dissolved, and these devotees, along with those other gods must take birth again. Even Brahma-Loka will be dissolved at the end of the 100 years of Brahma and why talk about the intermediary worlds of Indhra etc.., gods. The Eternal world, VaikunTam, is the place of Bhagavaan Sri-Krishna and only those devotees who reach the Sri-VaikunTam, will Never return to take birth again, as they have no more karma to go through. Because the worshippers of the Supreme Lord Sri-Krishna always renounce the fruits of all their actions, they are not bound to Samsaara. Only by Knowing Him, one can overcome death, as given in the SvethaaSvathaara-Upanishat 3-8 as: “… तम् एव विदित्वातिमृत्युम् एति ….”).
+</details>
 </details>
 
 </div>
@@ -475,116 +497,118 @@ in sloka 23.
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥7.23॥ **अन्तवत्** विनाशि **तु फलं तेषां तत् भवति अल्पमेधसां** अल्प-प्रज्ञानाम्।  
-**देवान् देव यजो यान्ति** देवान् यजन्त इति देव-यजः ते देवान् यान्ति **मद्-भक्ता यान्ति माम् अपि।** एवं समाने अपि आयासे मामेव न प्रपद्यन्ते अनन्तफलाय अहो खलु कष्टं वर्तन्ते  
-इत्य् अनुक्रोशं दर्शयति भगवान्॥  
-किंनिमित्तं मामेव न प्रपद्यन्ते इत्युच्यते
-</details>
+॥7.23॥ **अन्तवत्** विनाशि **तु फलं तेषां तत् भवति अल्पमेधसां** अल्प-प्रज्ञानाम्।   
+**देवान् देव यजो यान्ति** देवान् यजन्त इति देव-यजः ते देवान् यान्ति **मद्-भक्ता यान्ति माम् अपि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.23॥ **अन्तवत्** विनाशि **तु फलं तेषां तत् भवति अल्पमेधसां** अल्पप्रज्ञानाम्। **देवान्देवयजो यान्ति** देवान् यजन्त इति देवयजः ते देवान् यान्ति **मद्भक्ता यान्ति मामपि।** एवं समाने अपि आयासे मामेव न प्रपद्यन्ते अनन्तफलाय अहो खलु कष्टं वर्तन्ते इत्यनुक्रोशं दर्शयति भगवान्॥ किंनिमित्तं मामेव न प्रपद्यन्ते इत्युच्यते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.23 Since those non-discriminating men with desires are engaged in
-disciplines for limited results, therefore, tat phalam, that result;
-tesam, of theirs; alpamedhasam, who are of poor intellect, of poor
-wisdom; antavat tu bhavati, is limited, ephemeral, indeed. Deva-yajah,
-the worshippers of gods; yanti, go; devan, to the gods. Madbhaktah, My
-devotees; yanti, to; mam api, to Me alone. 'Thus, though the effort
-needed is the same, they do not resort to me alone for the unlimited
-result. Alas! they are surely in a pitiable condition.' In this manner
-the Lord expresses his compassion. 'Why do they not take refuge in Me
-alone;' The answer is:
+7.23 Since those non-discriminating men with desires are engaged in disciplines for limited results, therefore, tat phalam, that result; tesam, of theirs; alpamedhasam, who are of poor intellect, of poor wisdom; antavat tu bhavati, is limited, ephemeral, indeed. Deva-yajah, the worshippers of gods; yanti, go; devan, to the gods.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.23॥ क्योंकि वे कामी और अविवेकी पुरुष विनाशशील साधनकी चेष्टा करनेवाले
-होते हैं इसलिये उन अल्पबुद्धिवालोंका वह फल नाशवान् विनाशशील होता है।
-देवयाजी अर्थात् जो देवोंका पूजन करनेवाले हैं वे देवोंको पाते हैं और मेरे
-भक्त मुझको ही पाते हैं। अहो बड़े दुःखकी बात है कि इस प्रकार समानपरिश्रम
-होनेपर भी लोग अनन्त फलकी प्राप्ति के लिये केवल मुझ परमेश्वरकी ही शरणमें
-नहीं आते। इस प्रकार भगवान् करुणा प्रकट करते हैं।
+॥7.23॥ क्योंकि वे कामी और अविवेकी पुरुष विनाशशील साधनकी चेष्टा करनेवाले होते हैं इसलिये उन अल्पबुद्धिवालोंका वह फल नाशवान् विनाशशील होता है। देवयाजी अर्थात् जो देवोंका पूजन करनेवाले हैं वे देवोंको पाते हैं और मेरे भक्त मुझको ही पाते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.23॥ प्रेक्षापूर्वकारिणि कामानां हितत्वाभावे हेतुम् आह **यस्माद् इति।**
-किञ्च ये कामिनस् ते न विवेकिनस्ततश्चाविवेकपूर्वकत्वात् कामानां कुतो
-हितत्वाशङ्केत्याह **अविवेकिन इति।** कामानाम् अनन्त-फलत्वेन हितत्वमाशङ्क्याह
-**अत इति।** तेषामविवेकपूर्वकत्वम् अतः-शब्दार्थः।  
-तु शब्दो ऽवधारणार्थः।
-काम-फलस्य विनाशित्वेकिमिति कामनिष्ठत्वं जन्तूनाम् इत्याशङ्क्य
-प्रज्ञा-मान्द्यादित्याह **अल्पेति।** किं तर्हि साधनम् अनन्त-फलायेत्याशङ्क्य
-भगवद्-भक्तिर् इत्याह **मद्-भक्ता इति।** अक्षरार्थम् उक्त्वा श्लोकस्य
-तात्पर्यार्थम् आह **एवम् इति।** देवताप्राप्तौ चेति शेषः।  
-मामवेत्यादौ
-देवताविशेषं प्रपद्यन्ते ऽन्तवत् फलायेति वक्तव्यम्।  
-उक्त-वैपरीत्ये
-कारणम् अविवेकातिरिक्तं नास्तीत्यभिप्रेत्याह **अहो खल्व् इति।**
+॥7.23॥ प्रेक्षापूर्वकारिणि कामानां हितत्वाभावे हेतुम् आह **यस्माद् इति।** किञ्च ये कामिनस् ते न विवेकिनस्ततश्चाविवेकपूर्वकत्वात् कामानां कुतो हितत्वाशङ्केत्याह **अविवेकिन इति।** कामानाम् अनन्त-फलत्वेन हितत्वमाशङ्क्याह **अत इति।** तेषामविवेकपूर्वकत्वम् अतः-शब्दार्थः। तु शब्दो ऽवधारणार्थः। काम-फलस्य विनाशित्वेकिमिति कामनिष्ठत्वं जन्तूनाम् इत्याशङ्क्य प्रज्ञा-मान्द्यादित्याह **अल्पेति।** किं तर्हि साधनम् अनन्त-फलायेत्याशङ्क्य भगवद्-भक्तिर् इत्याह **मद्-भक्ता इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द अल्ब पुत्ति उडैयवर्गळुडैय पलम् नासमुडैय तागिऱदु। वेऱु तेवदैगळै पूजै सॆय्बवर्गळ् अन्द अन्द तेवदैगळै अडैगिऱार्गळ्। ऎऩ्ऩुडैय पक्तर्गळ् ऎऩ्ऩैये अडैगिऱार्गळ्।
+
+</details>
+
+</details>
+
+एवं समाने अपि आयासे मामेव न प्रपद्यन्ते अनन्तफलाय अहो खलु कष्टं वर्तन्ते  
+इत्य् अनुक्रोशं दर्शयति भगवान्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Madbhaktah, My devotees; yanti, to; mam api, to Me alone. 'Thus, though the effort needed is the same, they do not resort to me alone for the unlimited result. Alas! they are surely in a pitiable condition.' In this manner the Lord expresses his compassion. 'Why do they not take refuge in Me alone;' The answer is:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अहो बड़े दुःखकी बात है कि इस प्रकार समानपरिश्रम होनेपर भी लोग अनन्त फलकी प्राप्ति के लिये केवल मुझ परमेश्वरकी ही शरणमें नहीं आते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अक्षरार्थम् उक्त्वा श्लोकस्य तात्पर्यार्थम् आह **एवम् इति।** देवताप्राप्तौ चेति शेषः। मामवेत्यादौ देवताविशेषं प्रपद्यन्ते ऽन्तवत् फलायेति वक्तव्यम्। उक्त-वैपरीत्ये कारणम् अविवेकातिरिक्तं नास्तीत्यभिप्रेत्याह **अहो खल्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु पूजै सॆय्वदिल् सममाऩ आयासम् इरुन्दालुम्, (वेऱु तेवदैगळै पूजै सॆय्बवर्गळ्) नासमडैयाद पलत्तै अडैवदऱ्कु ऎऩ्ऩै सरणमडैवदिल्लै। इव्वाऱाग पगवाऩ् इरक्कत्तैक् काट्टुगिऱार्।
+
+</details>
+
+</details>
+
+  
+किंनिमित्तं मामेव न प्रपद्यन्ते इत्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार भगवान् करुणा प्रकट करते हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩ् पॊरुट्टु अवर्गळ् ऎऩ्ऩैये सरणम् अडैवदिल् लै? ऎऩ्बदैक् कूऱुगिऱार्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥7.23॥ अल्पम् एधसांअथ
-यत्रान्यत् पश्यत्य् अन्यच् छृणोत्य् अन्यन्मनुते ऽन्यद्-विजानाति तद् अल्पम् इति
-श्रुतेः द्वैतम् अल्पं तत्रैव मेधा येषां ते।  
-बाह्यार्थाभिलाषिणामित्यर्थः।
-तेषां तत्-फलम् अन्तवत् सर्वस्य बाह्यार्थस्यान्तवत्त्वाद् एव।
-तुशब्दोऽभेदेनेश्वर-भक्तेभ्यो विभेदार्थः।  
-यतो देव-यजो देवान्यजन्ते इति
-देव-यजस् ते देवानन्त-युक्तानेव यान्ति।  
-एवं यक्ष-रक्षो भक्ता यक्षादीनेव
-यान्ति।  
+॥7.23॥ अल्पम् एधसांअथ यत्रान्यत् पश्यत्य् अन्यच् छृणोत्य् अन्यन्मनुते ऽन्यद्-विजानाति तद् अल्पम् इति श्रुतेः द्वैतम् अल्पं तत्रैव मेधा येषां ते।  
+बाह्यार्थाभिलाषिणामित्यर्थः। तेषां तत्-फलम् अन्तवत् सर्वस्य बाह्यार्थस्यान्तवत्त्वाद् एव। तुशब्दोऽभेदेनेश्वर-भक्तेभ्यो विभेदार्थः।  
+यतो देव-यजो देवान्यजन्ते इति देव-यजस् ते देवानन्त-युक्तानेव यान्ति।  
+एवं यक्ष-रक्षो भक्ता यक्षादीनेव यान्ति।  
 भूत-प्रेत-भक्ताश् च भूतादीने वेत्य् अपि द्रष्टव्यम्।  
-मद्-भक्तास् तु
-मामेवानन्तं यान्ति।  
+मद्-भक्तास् तु मामेवानन्तं यान्ति।  
 अतस् ते ऽनन्त-फल-भाज इत्य् अर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥7.23॥ समानेऽप्यायासे ऽन्तवत् फलासाधने तत् तद् देवताराधने प्रवर्तन्ते न तु
-माम् एव भगवन्तं सर्वात्मानं तत् तत्-कर्म-फल-प्रदं वासुदेवम् अनन्त-फलाय
-प्रतिपद्य्-अन्त इत्य् अहो तेषामल्प-बुद्धित  
-इत्यनुक्रोशं दर्शयन्नाह अन्तवद् इति।
-तेषां तत् तद् देवताराधनापराणाम् अल्पम् एधसांअथ
-यत्रान्यत् पश्यत्य् अन्यच् छृणोत्य् अन्यद् विजानाति तद् अल्पम् इति श्रुतेर् अल्पे
-द्वैते मेधा बुद्धिर् येषां ते भेदबुद्धय इत्य् अर्थः।  
-अल्पे ऽन्तवत् फले
-बुद्धिर् येषाम् इति वा अल्पे परिच्छिन्ने देवतान्तरे बुद्धिर् येषाम् इति वा
-अनल्पानन्त-फलाय वासुदेव एव भजनीयो न तु अन्तवत् फलाय देवतान्तरम् इति
-विवेक्तुमक्षमत्वात् स्वल्पा बुद्धिर् येषाम् इति वा फलम् अन्तवद् विनासि तु एव
-भवति तन्-मया दत्तम् अपि।  
+॥7.23॥ समानेऽप्यायासे ऽन्तवत् फलासाधने तत् तद् देवताराधने प्रवर्तन्ते न तु माम् एव भगवन्तं सर्वात्मानं तत् तत्-कर्म-फल-प्रदं वासुदेवम् अनन्त-फलाय प्रतिपद्य्-अन्त इत्य् अहो तेषामल्प-बुद्धित  
+इत्यनुक्रोशं दर्शयन्नाह अन्तवद् इति। तेषां तत् तद् देवताराधनापराणाम् अल्पम् एधसांअथ यत्रान्यत् पश्यत्य् अन्यच् छृणोत्य् अन्यद् विजानाति तद् अल्पम् इति श्रुतेर् अल्पे द्वैते मेधा बुद्धिर् येषां ते भेदबुद्धय इत्य् अर्थः।  
+अल्पे ऽन्तवत् फले बुद्धिर् येषाम् इति वा अल्पे परिच्छिन्ने देवतान्तरे बुद्धिर् येषाम् इति वा अनल्पानन्त-फलाय वासुदेव एव भजनीयो न तु अन्तवत् फलाय देवतान्तरम् इति विवेक्तुमक्षमत्वात् स्वल्पा बुद्धिर् येषाम् इति वा फलम् अन्तवद् विनासि तु एव भवति तन्-मया दत्तम् अपि।  
 तद् एवाह।  
-यतो देव यज इन्द्राद्य्-अर्चका देवानन्तवतो
-यान्ति गच्छन्ति।  
-मद्भक्तास्वार्तादयस् त्रयो ऽपि तत्-तदीप्सितं लब्धवा क्रमेण
-मां वासुदेवं सच्चिद्-आनन्द-घनम् अनन्तं मोक्षाभिधेयम् अपि यान्ति गच्छन्ति।
+यतो देव यज इन्द्राद्य्-अर्चका देवानन्तवतो यान्ति गच्छन्ति।  
+मद्भक्तास्वार्तादयस् त्रयो ऽपि तत्-तदीप्सितं लब्धवा क्रमेण मां वासुदेवं सच्चिद्-आनन्द-घनम् अनन्तं मोक्षाभिधेयम् अपि यान्ति गच्छन्ति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥7.23॥ यद्यपि सर्वा अपि देवताः सर्वात्मनो ममैव तनवस् तद् आराधनम् अपि वस्तुतो
-मद्-आराधनम् एव सर्वत्रापि च फल-दातान्तर्याम्य् अहम् एव तथापि साक्षान् मद्-भक्तानां च
-तेषां च वस् तुविवेकाविवेक-कृतं फल-वैषम्यं भवतीत्याह अल्पमेधसां
-मन्द-प्रज्ञत्वेन वस् तुविवेकासमर्थानां  
-तेषां तत् तद् देवता-भक्तानां तन्मया
-विहितम् अपि तत् तद् देवताराधन-जं फलं अन्तवद् एव विनाश्येव न तु मद्-भक्तानां
-विवेकिनाम् इवानन्तं फलं तेषामित्यर्थः।  
-कुत एवं यतो देवानिन्द्रादीनन्तवत एव
-देव-जयो मद्-अन्य-देवताराधन-परा यान्ति प्राप्नुवन्ति।  
-मद्-भक्तास् तु त्रयः सकामाः
-प्रथमं मत्-प्रसादाद् अभीष्टान् कामान् प्राप्नुवन्ति।  
-अपि शब्द-प्रयोगात्ततो
-मद्-उपासना-परिपाकान् मामन्-अन्तम् आनन्द-घनम् ईश्वरम् अपि यान्ति प्राप्नुवन्ति।  
-अतः
-समाने ऽपि सकामत्वे मद्-भक्तानाम् अन्य-देवता-भक्तानां च महद्-अन्तरं
-तस्मात् साधूक्तमुदाराः सर्व एवैत इति।
+॥7.23॥ यद्यपि सर्वा अपि देवताः सर्वात्मनो ममैव तनवस् तद् आराधनम् अपि वस्तुतो मद्-आराधनम् एव सर्वत्रापि च फल-दातान्तर्याम्य् अहम् एव तथापि साक्षान् मद्-भक्तानां च तेषां च वस् तुविवेकाविवेक-कृतं फल-वैषम्यं भवतीत्याह अल्पमेधसां मन्द-प्रज्ञत्वेन वस् तुविवेकासमर्थानां  
+तेषां तत् तद् देवता-भक्तानां तन्मया विहितम् अपि तत् तद् देवताराधन-जं फलं अन्तवद् एव विनाश्येव न तु मद्-भक्तानां विवेकिनाम् इवानन्तं फलं तेषामित्यर्थः।  
+कुत एवं यतो देवानिन्द्रादीनन्तवत एव देव-जयो मद्-अन्य-देवताराधन-परा यान्ति प्राप्नुवन्ति।  
+मद्-भक्तास् तु त्रयः सकामाः प्रथमं मत्-प्रसादाद् अभीष्टान् कामान् प्राप्नुवन्ति।  
+अपि शब्द-प्रयोगात्ततो मद्-उपासना-परिपाकान् मामन्-अन्तम् आनन्द-घनम् ईश्वरम् अपि यान्ति प्राप्नुवन्ति।  
+अतः समाने ऽपि सकामत्वे मद्-भक्तानाम् अन्य-देवता-भक्तानां च महद्-अन्तरं तस्मात् साधूक्तमुदाराः सर्व एवैत इति।
 </details>
 
 <details><summary>रामरायः - २३</summary>
@@ -618,6 +642,10 @@ alone;' The answer is:
 <details><summary>Mahadeva Sastri</summary>
 
 That result indeed is finite, (which accrues) to those men of small intellect. Worshippers of Gods (Devatās) go to Gods (Devatās); My devotees come unto Me.
+
+Though there is the same amount of exertion (in the two kinds of worship), people do not resort to Me so that they may attain infinite results. Alas! it is very miserable.—Thus does the Lord express His regret.
+
+Why do they not come unto Me?—it may be asked. The answer follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -671,6 +699,21 @@ That result indeed is finite, (which accrues) to those men of small intellect. W
 निर्हेतु-जात-कटाक्षतो भक्त-वृन्दानाम् अनितर-साधारण-कैवल्य-फल-प्रदातृत्वेन च सर्व-समर्थे त्वयि सति  
 सर्व-प्रकारेण त्वां विहाय त्वद्-विपरीत-विशेषण-विशिष्ट-क्षुद्र-देवताम् एव कथं भजन्तीति तत्राह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-यद्यपि सर्वा अपि देवता ममैव मूर्तयः । अतस्तदाराधनमपि ममैवाराधनम् तत्तत्फलदाताऽपि चाहमेव तथापि साक्षान्मद्भक्तानां च तेषाञ्च वस्तुविवेकाऽविवेककृतं फलवैषम्यं भवति इत्याह-अन्तवदिति । व्याख्या-अल्पमेधसाम् अल्पप्रज्ञानाम् अल्पप्रज्ञतयैव अन्यदेवताभक्तानाम् तेषां तत् फलम् मया विहितमपि तत्तद्देवताविशेषाराधनजं फलम् अन्तवत् तु अन्तवदेव । विनाश्येव । तु शब्दोऽवधारणार्थ इत्यानन्दगिरि । ऽयस्माद् अन्तवत्साधनव्यापारा अविवेकिनः कामिनश्च ते अतः ।ऽ इति भाष्यम् । मद्भक्तानां तु फलं न अन्तवत् किन्तु अनन्तं भवति । अनल्पमेधसो हि मद्भक्ता इति सामर्थ्याद् गम्यते । (यस्माद्) देवयजो देवान् इतरदेवान् भूतप्रेतयक्षादीन् ये यजन्ति ते. देवान् स्वस्वपूज्यमानान् भूतादीन् अन्तवत एव यान्ति प्राप्नुवन्ति । मद्भक्ता(स्तु)माम् अपि मामेव अनन्तं सच्चिदानन्दंयान्ति प्राप्नुवन्ति, ज्ञानिनस्तु साक्षादेव । आर्तादयः सकामा अपि त्रयः प्रथमं मत्प्रसादद्वाराऽभीष्टान् कामान् प्राप्नुवन्ति, ततो मदुपासनापरिपाकाद् ब्रह्मात्मैक्यज्ञानं मत्प्रसादात्प्राप्य मामपि यान्ति इत्यर्थः । अपिशब्दसामर्थ्यादयमर्थः प्रतीयते । एवं समानेऽपि पूजनाचायासे मामेव न प्रपद्यन्ते अनन्तफलाय । अहो खलु कष्टं वर्तन्ते इति करुणां दर्शयति भगवान् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तेषां तु अन्यदेवताभक्तानां मद्भक्तमपि तत्फलम् अन्तवद्भिनाशवद्भवति । तत्र हेतुः— अल्पमेधसाम् अल्पेषु परिच्छिन्नेषु क्षुद्रदैवतेषु मेधा बुद्धिर्येषां ते तथोक्ताः । एतदेव दर्शयति— देवान्देवयज इति । देवान्यजन्ति भजन्तीति देवयजः, ते देवानन्तवत एव यान्ति । इन्द्रादयो हि परिच्छिन्नभोगाः परिमितकालवर्तिनश्च । अतस्तान्प्राप्ता अपि तैः सहैव च्यवन्ते । मद्भक्तास्त्वार्तादयः मामनन्तं प्राप्नुवन्ति; ऽमामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यतेऽ इति हि वक्ष्यति । मामपीत्यपिशब्दः कामसमुच्चयार्थः । तथा चायं भावः— यथा हि घर्मशान्तये गङ्गामवगाहमानः स्वाभीप्सितां तापशान्तिमनभीप्सितं पावनत्वमपि लभते, तत्कस्य हेतोः? अवगाह्यमानगङ्गाजलस्वाभाव्यात्; तथा आर्तिपरिहारादिकामनया मां भजन्तः स्वाभीष्टान्कामान्मद्भजनमाहात्म्यप्रयुक्तमपुनरावृत्तिलक्षणं मत्प्राप्तिरूपं मोक्षमपि प्राप्नुवन्ति । अतो मद्भक्तानामन्यदेवताभक्तानां च महदन्तरम् । तस्मात्साधूक्तम् ऽउदाराः सर्व एवऽ इति ।  
+एवं च समाने प्रयासे महति च फलविशेषे सति मामनादृत्य देवतान्तरं भजन्ति; अहो जगन्मौढ्यमिति सानुक्रोशमनुशोचन्निव भगवानाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अंतवत्त्विति । तेषां देवतांतरोपासकानां जनानां तत्तद्देवताआराधनजं फलं तु अंतवत् अंतः विनाशः विद्यते यस्य तत् अंतवत् भवति । यथा मद्भक्तानां विवेकिनां अनंतं फलं भवति तथा तेषां न भवति । कथंभूतानां तेषाम् । अल्पमेधसां अल्पे क्षुद्रे तुच्छे विनाशशीले फले मेधा बुद्धिः येषां ते अल्पमेधसः तेषां अल्पमेधसां अल्पफलाभिलाषिणां देवयजः देवान् इंद्रादीन् यजंति ते देवयजः मदन्यदेवताआराधनपराः देवान् स्वर्गस्थान् इंद्रादीन् यांति स्वर्गं गत्वा देवैः दत्तान् कर्मफलभोगान् प्राप्नुवंति । मद्भक्ता अपि मामेव अधनं ईश्वरमेव भजंति ते मद्भक्ताः ममोपासकाः मां अक्षय्यं शश्वदेकरूपं यांति प्राप्नुवंति । मद्भक्तानां चेत्यपरं अन्यदेवताभक्तानां महदंतरमिति भावः ।
 </details>
 </details>
 
@@ -689,9 +732,33 @@ That result indeed is finite, (which accrues) to those men of small intellect. W
 ॥7.23॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+। तावदिति संयोज्यम् । केचन भागवताः पुरुषाः । केचन त्रैविद्याः सन्ति । तेषां च मोक्षादिकं फलमित्युक्तम् ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 But perishable is the fruit accruing to them who are of limited understanding; (for) to the gods they go, who worship the gods; My votaries go to Me also.
+
+V. Finite is the fruit accruing to those who, in spite of the knowledge that the Lord is far superior to Ramâ, Brahma &c., worship the other deities. Why? Because they are of poor understanding and pray for poor things. How does the fruit accruing to them become finite? When in spite of the knowledge they worship the other gods, they attain to them but not to Me; so they are led to finite results. Whereas My devotees attain to the other gods and ultimately reach Me also. So infinite are the results of worshipping Me. Therefore My worship should first proceed as the supreme duty. The other gods should be next worshipped as My followers. (23.)
+
+A. 'What is that peculiarity or difference between Thyself and the other gods by which the fruits accruing to those who come to Thee become infinite, whereas those relating to the other gods are limited?' The following answers the question.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+त्वत्तः प्राप्तफलानाम् इतरदेवताः प्रतिपद्यमानानां ‘हृतज्ञानाः’ इति निन्दनं तर्हि किमिति क्रियते इत्यत उच्यते अन्तवत्त्विति । विनाश्येव तेषां तद् इतरदेवताभिः प्राप्यं फलम् अल्पमेधसां क्षुद्रफल्गुबुद्धीनामिति हेत्वर्थगर्भम् । कथमन्तवत्त्वमित्यत उक्तं देवानिति । देवान् यजन्त इति देवयजस् ते देवान् यान्ति । मद्भक्ता ममानन्तफलदत्वज्ञानवन्तस्तु मामेव यान्ति । अपिशब्दः ‘आनुमानिकमप्येकेषाम्’ इत्यादाविव एवशब्दार्थः ॥ २३ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" ज्ञात्वा परत्वं विष्णोस्तु पृथग् देवान् यजन्नरः । याति देवांस्तदज्ञात्वा तम एव प्रपद्यते ॥ तथापि यावदन्यैस्तु साम्यं हीनत्वमेकताम् । न निश्चित्वन्ति जायन्ते संसारे ते पुनः पुनः ॥ " इति च ॥ २३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अल्पमेधसां मन्दप्रज्ञेन वस्तुविवेकासमर्थानां तत्तद्देवताभक्तानां मया विहितमपि तत्तद्देवता पिल्लर् आराधनजं फलम् अन्तवत् एव विनाश्येव। नतु मद्भक्तानां विवेकिनामिवानन्तं तेषामित्यर्थः। कुत एवम् ? यतो देवान् इन्द्रादीनन्तवन्त एव यजते मदन्यदेवताराधनपरा मामन्तर्यामिणं तत्र वस्तुगत्या स्थितं सर्वपूजाग्राहकं सर्वफलदं चाजानन्तो यान्ति नश्वरैर्देवैस्तत्तल्लोकैश्च सह नश्यन्तीत्यर्थः। मद्भक्ताः तु त्रयः सकामाः प्रथममभीष्टान् कामानवाप्नुवन्ति। ततो मद्भजनपरिपाकात् मामनन्तघनमीश्वरं यान्ति। अतः समानेऽपि सकामानां मद्भक्तानामन्यदेवताभक्तानां चायासे महदन्तरम्। तस्मात् साधूक्तम् 'उदाराः सर्व एवैतेऽ१ इति। ननु त्वद्भजनस्यैवम्फलकत्वे त्वद्विमुखाः सन्तः कथमन्यदेवानुपासते जीवाः? तत्राह - अव्यक्तमिति॥
 </details>
 </details>
 
@@ -732,32 +799,12 @@ But perishable is the fruit accruing to them who are of limited understanding; (
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥7.23॥ अतो भावभेदात्फलभेद इत्याह अन्तवदिति। तुशब्दो भेदं सूचयति।
-यतोऽल्पमेधसां इन्द्रादिमात्राङ्गयाजिनां शाखाफलपत्रान्यतरसेचकानामिव तेषां
-फलमल्पमन्तवद्विनाशि च भवति वदति चदेवान्देवयजो यान्ति इत्यादौ
-तत्तद्देवसायुज्यं चाप्याप्तव्यमेवेति। यागे तु श्रौते देवानां
-भगवदङ्गभूतत्वज्ञानपूर्वकमाराधनमिति न विरोधः। भक्तौ तु केवलं तदङ्गिन
-एवाराधने सर्वाराधनं भवतीति भावेन मूलरूपत्वादिति ज्ञेयम् किंबहुना यो यं
-भजते श्रद्धया तं तमेवतीत्यभिप्रायेण मद्भक्ता यान्ति मामपीत्युक्तम्।
+॥7.23॥ अतो भावभेदात्फलभेद इत्याह अन्तवदिति। तुशब्दो भेदं सूचयति। यतोऽल्पमेधसां इन्द्रादिमात्राङ्गयाजिनां शाखाफलपत्रान्यतरसेचकानामिव तेषां फलमल्पमन्तवद्विनाशि च भवति वदति चदेवान्देवयजो यान्ति इत्यादौ तत्तद्देवसायुज्यं चाप्याप्तव्यमेवेति। यागे तु श्रौते देवानां भगवदङ्गभूतत्वज्ञानपूर्वकमाराधनमिति न विरोधः। भक्तौ तु केवलं तदङ्गिन एवाराधने सर्वाराधनं भवतीति भावेन मूलरूपत्वादिति ज्ञेयम् किंबहुना यो यं भजते श्रद्धया तं तमेवतीत्यभिप्रायेण मद्भक्ता यान्ति मामपीत्युक्तम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥7.23॥ तर्हि त्वन्निर्मितफलाप्त्या चोत्तमत्वमेव तत्फलस्य कथं न इत्यत आह
-अन्तवत्त्विति। तु पुनः मन्निर्मितमपि फलं तेषामल्पमतिमतां भक्तिं विहाय
-कामपरत्वात् अन्तवत् विनाशयुक्तं भवतीत्यर्थः। तच्छब्देन तद्बुद्ध्यनुसारेण
-मया तत्फलं विधीयत इति व्यज्यते। ननु देवा अपि त्वदंशास्तद्भजने कथं
-नोत्तमफलम् इत्यत आह देवानिति देवयजः पूर्वोक्तप्रकारेण
-स्वकामितफलाप्त्यर्थं देवभजनकर्त्तारः। अथवा देवत्वेन तद्भजनकर्त्तारः न तु
-मदंशत्वेन स्फुरितस्तमानाः अतो देवान् यान्ति
-मत्सायुज्यकामाभावे प्राप्नुवन्ति। कामनायां तु तदेव प्राप्नुवन्तीत्यर्थः।
-अन्यदेवेषु देवत्वेन भजनकर्त्तारस्तत्सायुज्यमेव प्राप्नुवन्ति। कामनायां
-तु तदपि न प्राप्नुवन्त्यतः कामनयाऽपि मद्भजनमुत्तममित्याह मद्भक्ता इति।
-मद्भक्ताः मद्भजनकर्तारो मामपि यान्ति। कामनयाऽपि प्रवृत्ताः
-पूर्वोक्तप्रकारेण। मामपि प्राप्नुवन्ति। अतएवउदाराः सर्व एवैते 7।18 इति
-पूर्वमुक्तम्। अतोऽग्रे तेषां मोक्षः। अक्षरसायुज्यमपि प्राप्नुवन्ति। अतएव
-हरिवंशेअपत्यं द्रविणं दारा हारा हर्म्यं हया गजाः। सुखानि स्वर्गमोक्षौ च
-न दूरे हरिभक्तितः॥ इति। इदमेवापिशब्देन व्यज्यते।
+॥7.23॥ तर्हि त्वन्निर्मितफलाप्त्या चोत्तमत्वमेव तत्फलस्य कथं न इत्यत आह अन्तवत्त्विति। तु पुनः मन्निर्मितमपि फलं तेषामल्पमतिमतां भक्तिं विहाय कामपरत्वात् अन्तवत् विनाशयुक्तं भवतीत्यर्थः। तच्छब्देन तद्बुद्ध्यनुसारेण मया तत्फलं विधीयत इति व्यज्यते। ननु देवा अपि त्वदंशास्तद्भजने कथं नोत्तमफलम् इत्यत आह देवानिति देवयजः पूर्वोक्तप्रकारेण स्वकामितफलाप्त्यर्थं देवभजनकर्त्तारः। अथवा देवत्वेन तद्भजनकर्त्तारः न तु मदंशत्वेन स्फुरितस्तमानाः अतो देवान् यान्ति मत्सायुज्यकामाभावे प्राप्नुवन्ति। कामनायां तु तदेव प्राप्नुवन्तीत्यर्थः। अन्यदेवेषु देवत्वेन भजनकर्त्तारस्तत्सायुज्यमेव प्राप्नुवन्ति। कामनायां तु तदपि न प्राप्नुवन्त्यतः कामनयाऽपि मद्भजनमुत्तममित्याह मद्भक्ता इति। मद्भक्ताः मद्भजनकर्तारो मामपि यान्ति। कामनयाऽपि प्रवृत्ताः पूर्वोक्तप्रकारेण। मामपि प्राप्नुवन्ति। अतएवउदाराः सर्व एवैते 7।18 इति पूर्वमुक्तम्। अतोऽग्रे तेषां मोक्षः। अक्षरसायुज्यमपि प्राप्नुवन्ति। अतएव हरिवंशेअपत्यं द्रविणं दारा हारा हर्म्यं हया गजाः। सुखानि स्वर्गमोक्षौ च न दूरे हरिभक्तितः॥ इति। इदमेवापिशब्देन व्यज्यते।
 </details>
 </details>
 
@@ -767,12 +814,56 @@ But perishable is the fruit accruing to them who are of limited understanding; (
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥7.23॥ तदेव यद्यपि सर्वा अपि देवता ममैव मूर्तयः अतस्तदाराधनमपि वस्तुतो
-मदाराधनमेव तत्तत्फलदातापि चाहमेव तथापि साक्षान्मद्भक्तानां च तेषां
-फलवैषम्यं भवतीत्याह **अन्तवत्त्विति।** अल्पमेधसां परिच्छिन्नदृष्टीनां
-मया दत्तमपि तत्फलमन्तवद्विनाशि भवति। तदेवाह। देवान्यजन्तीति देवयजः ते
-देवानन्तवतो यान्ति। मद्भक्तास्तु मामनाद्यन्तं तं परमानन्दं
-प्राप्नुवन्ति।
+॥7.23॥ तदेव यद्यपि सर्वा अपि देवता ममैव मूर्तयः अतस्तदाराधनमपि वस्तुतो मदाराधनमेव तत्तत्फलदातापि चाहमेव तथापि साक्षान्मद्भक्तानां च तेषां फलवैषम्यं भवतीत्याह **अन्तवत्त्विति।** अल्पमेधसां परिच्छिन्नदृष्टीनां मया दत्तमपि तत्फलमन्तवद्विनाशि भवति। तदेवाह। देवान्यजन्तीति देवयजः ते देवानन्तवतो यान्ति। मद्भक्तास्तु मामनाद्यन्तं तं परमानन्दं प्राप्नुवन्ति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/07_jnAna-vijnAna-yogaH/23_antavattu_phalam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+किन्तु तेषां देवतान्तर-भक्तानाम् फलं तत्-तद्-देवताराधन-जन्यम् अन्तवत् नश्वरं कैञ्चित्कालिकं भवति । ननु आराधने श्रमे तुल्यो ऽपि देवतान्तर-भक्तानां फलं नश्वरं करोषि, स्व-भक्तानां त्व् अनश्वरं करोषीति त्वयि परमेश्वरे ऽयम् अन्यायस् तत्र नायम् अन्याय इत्य् आह देव-यजो देव-पूजका देवान् एव यान्ति प्राप्नुवन्ति । मत्-पूजका अपि माम् । अयम् अर्थः । ये हि यत्-पूजकास् ते तान् प्राप्नुवन्त्य् एवेति न्याय एव । तत्र यदि देवा अपि नश्वरास् तदा तद्-भक्ताः कथम् अनश्वरा भवन्तु । कथन्तरां या तद् भजन-फलं वा न नश्यतु । अतएव तद्-भक्ता अल्प-मेधस उक्ताः । भगवांस् तु नित्यस् तद्-भक्ता अपि नित्यास् तद्-भक्ति-भक्ति-फलं च सर्वं नित्यम् एवेति ॥२३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ननु देवाश् चेत् त्वत्-तनवस् तर्हि देव-भक्तानां तद्-भक्तानां च समानं फलं स्याद् इति चेत् तत्राह अन्तवद् इति । तेषाम् अल्प-मेधसाम् आदित्यादि-मात्र-बुद्ध्या, न तु मत्-तनुवुद्भ्याराधयतां तत्-तत्-फलम् अल्पम् अन्तवद् विनाशि च भवति, मत्-तनुवुद्भ्याराधयतां तु फलम् अनन्तम् अविनाशि चेति भावः । यस्माद् आदित्यादि-देव-याजिनस् तान् स्वेज्यान् मित-भोगान् मितायुषो यान्तीति, मद्-भक्तास् तु माम् एव नित्यापरिमित-स्वरूप-गुण-विभूति-मद्-आराधन-फलम् अनन्तम् अविनाशि चेइत् महद्-अन्तरम् इत्य् अर्थः ॥२३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/07_jnAna-vijnAna-yogaH/23_antavattu_phalam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+स्यादेतदन्यदेवभक्ता अपि त्वद्दत्तानेव कामान्देवेभ्यो लभन्त इति । एवमपि न तेषां कापि क्षतिः फलसिद्धेरविशेषादतस्तेभ्यस्त्वद्भक्तानां को विशेष इति चेत्तत्राह-अन्तवदिति । तुशब्दो महान्तं विशेषं दर्शयति । अल्पमेधसां मन्दप्रज्ञत्वेन तत्त्वविवेचनेऽकुशलानां तेषां तत्तद्देवताभक्तानां तद्देवताविशेषाराधनजं फलं तदध्यक्षेण मया दत्तमपि साक्षान्मदाराधनाभावादन्तवद्विनाशयेव भवति । कुतः यतो देवानिन्द्रादीन्ये यजन्ते ते देवयजस्तानेवान्तवतः कालविद्रुतान् देवान्यान्ति प्राप्नुवन्ति । यद्युपास्यभूता देवा एवान्तवन्तस्तर्हि तद्दत्तं फलमन्तवद्भवेदिति किमु वक्तव्यमिति भावः । मद्भक्तास्तु अपिशब्दात्प्रथमं मत्प्रसादात्कामानपि प्राप्नुवन्ति पश्चान्मद्भजनप्रभावान्निष्कामा भूत्वा मामनन्तस्वरूपगुणमहिमानं यान्ति प्राप्नुवन्ति अतः सकामा अपि मद्भक्ता अन्यदेवताभक्तवन्न संसरन्तीति महान्विशेषः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(अन्तवत् तु फलं तेषां तद् भवत्य् अल्पमेधसाम् । देवान् देवयजो यान्ति मद्भक्ताः शाश्वतं पदम् ॥ )
+
+अन्तेति । देवान् देवयजो यान्ति प्राप्नुवन्ति । मद्भक्ताः शास्वतं पदम् ॥ २३ ॥
+
+१. कथम् २० २. तनुदेवता
+
+किं पुनः कारणम् । केचिद् देवतान्तरं भजन्ते न त्वाम् इति तद् उच्यते ---
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अन्यभावनया आराधितैर्देवैर्दत्तं फलमशाश्वतमल्पमित्याह । अल्पमेपरमपुरुषार्थे येषां मतिः ते हि महामतयो महात्मान इति चोच्यन्ते । परं तु क्षुद्रा अल्पप्रज्ञाः महता प्रयासेन अल्पमेव फलं लभन्ते । परमात्मैव महानिति परिगणितः । परमात्मभावनया अर्चयतस्तु महदेवं फलं संपद्यते । तादृशी भावना यस्य न विद्यते तस्य तादृशे-नार्चनेन अल्पमेव फलं लभ्यते । तेषां तत्तु फलं महता आयासेन संपाद्यमानमपि तत्फलं अन्तवत् नश्वरमेव भवति । देवयजः नश्वरान् परमात्मातिरिक्तान् देवान् ये पूजयन्ति ते तु देवान् तादृशो नश्वरानेव देवान् यान्ति प्राप्नुवन्ति । मद्भक्तास्तु मत्पूजकास्तु मामपि मामेव यान्ति प्राप्नुवन्ति । परमत्मभावनया ये अर्चयन्ति ते परमात्मानमेव गच्छन्ति ।  
+एतादृश्यामपि स्थितौ मूर्खा मां भजित्वा शाश्वतं फलं न प्राप्नुवन्ति हीति शोचति भगवानेवम् । वक्ष्यति च आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।  
+मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते इति ॥ २३ ॥
+</details>
 
 </details>
 
@@ -788,20 +879,17 @@ But perishable is the fruit accruing to them who are of limited understanding; (
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.23 That result of theirs who are of poor intellect is indeed limited.
-The worshippers of gods go to the gods. My devotees go to Me alone.
+7.23 That result of theirs who are of poor intellect is indeed limited. The worshippers of gods go to the gods. My devotees go to Me alone.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-7.23 The fruit that comes to men of limited insight is, after all,
-finite. They who worship the Lower Powers attain them; but those who worship Me come unto Me alone.
+7.23 The fruit that comes to men of limited insight is, after all, finite. They who worship the Lower Powers attain them; but those who worship Me come unto Me alone.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-7.23. But, that fruit of those men of poor intellect is finite. Those,
-who perform sacrifices, aiming at the gods, go to gods, and My devotees go to Me.
+7.23. But, that fruit of those men of poor intellect is finite. Those, who perform sacrifices, aiming at the gods, go to gods, and My devotees go to Me.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -811,21 +899,38 @@ who perform sacrifices, aiming at the gods, go to gods, and My devotees go to Me
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-7.23 अन्तवत् finite; तु verily; फलम् the fruit; तेषाम् of them; तत्
-that; भवति is; अल्पमेधसाम् those of small intelligence; देवान् to the gods; देवयजः the worshippers of the gods; यान्ति go to; मद्भक्ताः My devotees; यान्ति go to; माम् Me; अपि also.Commentary The exertion in the two kinds is the same and yet people do not attempt to worship the Supreme Being in order to attain the maximum benefits or the infinite reward (liberation or Moksha). The reward obtained by men of small understandng and petty intellect who worship the minor deities is small;
-perishable and temporary.Yajnas (Vedic rituals); Homas (rituals in which oblations are offered into the sacred fire) and Tapas (penance) of various sorts can bestow only temporary rewards on the performer.
-Liberation from the wheel of transmigration alone will give everlasting bliss and eternal peace.Those who worship Indra and others are Sattvic devotees those who worship Yakshas and Rakshasas (demoniacal beings) are Rajasic devotees and those who worship the Bhutas and Pretas (discarnate spirits) are Tamasic devotees.The knowledge of those who worship the small deities is partial and incomplete. It cannot lead to liberation.
-(Cf.IX.25)
+7.23 अन्तवत् finite; तु verily; फलम् the fruit; तेषाम् of them; तत् that; भवति is; अल्पमेधसाम् those of small intelligence; देवान् to the gods; देवयजः the worshippers of the gods; यान्ति go to; मद्भक्ताः My devotees; यान्ति go to; माम् Me; अपि also.Commentary The exertion in the two kinds is the same and yet people do not attempt to worship the Supreme Being in order to attain the maximum benefits or the infinite reward (liberation or Moksha). The reward obtained by men of small understandng and petty intellect who worship the minor deities is small; perishable and temporary.Yajnas (Vedic rituals); Homas (rituals in which oblations are offered into the sacred fire) and Tapas (penance) of various sorts can bestow only temporary rewards on the performer. Liberation from the wheel of transmigration alone will give everlasting bliss and eternal peace.Those who worship Indra and others are Sattvic devotees those who worship Yakshas and Rakshasas (demoniacal beings) are Rajasic devotees and those who worship the Bhutas and Pretas (discarnate spirits) are Tamasic devotees.The knowledge of those who worship the small deities is partial and incomplete. It cannot lead to liberation. (Cf.IX.25)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But that fruit of these men of little understanding has an end; the worshippers of gods go to the gods, (but) My devotees come to Me.
+
+Thus, though all the gods are but manifestations of Myself, and hence worshipping them is in reality worshipping Me alone, and though it is I who am the bestower of the fruit of that as well, yet there is a difference between them (devotees of other deities) and My direct devotees as regards the fruit attained. This is being stated: But that etc., But that fruit of these men of little understanding, of limited vision, although granted by Me, has an end, is perishable. This is what is being stated: The worshippers of gods go to the gods, who are perishable. But My devotees attain Me, who am supreme Bliss with no beginning or end.
 </details>
 
 <details><summary>Telang</summary>
 
 But the fruit thus (obtained) by them, who have little judgment, is perishable. Those who worship the divinities go to the divinities, and my worshippers, too, go to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But the fruit (accruing) to these men of little understanding is limited. The worshippers of the Devas go to the Devas; My devotees too come to me.
+
+> *Note:* These men of little understanding: Though the amount of exertion is the same (in the two kinds of worship), these people do not take refuge in Me, by doing which they may attain infinite results.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Finite indeed the fruit that belongeth to those who are of small intelligence. To the Shining Ones go the worshippers of of the Shining Ones, but my devotees come unto Me.(23)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Finite indeed the fruit; that belongeth to those who are of small intelligence. To the Shining Ones go the worshippers of the Shining Ones, but My devotees come unto Me.(23)
+
+** अंतवत्** with an end; **तु** indeed; **फलं** the fruit; **तेषां** of them; **तत्** that; **भवति** is; **अल्पमेधसाम्=अल्पा मेधा येषां तेषां** small, intelligence, whose, of (to) them; **देवान्** to the gods; **देवयजः=देवान् यजन्ते इति** gods, worship, thus; **यांति** go; **मद्भक्ताः=मम भक्ताः** my, devotees; **यांति**go; **माम्** to me; **अपि** also.
 </details>
 </details>
 
@@ -836,70 +941,37 @@ But the fruit thus (obtained) by them, who have little judgment, is perishable. 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।7.23।। परन्तु उन अल्पबुद्धिवाले मनुष्योंको उन देवताओंकी आराधनाका फल
-अन्तवाला (नाशवान्) ही मिलता है। देवताओंका पूजन करनेवाले देवताओंको
-प्राप्त होते हैं और मेरे भक्त मेरे ही प्राप्त होते हैं।
+॥7.23॥ परन्तु उन अल्पबुद्धिवाले मनुष्योंको उन देवताओंकी आराधनाका फल अन्तवाला (नाशवान्) ही मिलता है। देवताओंका पूजन करनेवाले देवताओंको प्राप्त होते हैं और मेरे भक्त मेरे ही प्राप्त होते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।7.23।।***व्याख्या--*'अन्तवत्तु फलं तेषां
-तद्भवत्यल्पमेधसाम्'--**देवताओंकी उपासना करनेवाले अल्पबुद्धि-युक्त
-मनुष्योंको अन्तवाला अर्थात् सीमित और नाशवान् फल मिलता है। यहाँ शङ्का
-होती है कि भगवान्के द्वारा विधान किया हुआ फल तो नित्य ही होना चाहिये,
-फिर उनको अनित्य फल क्यों मिलता है; इसका समाधान यह है कि एक तो उनमें
-नाशवान् पदार्थोंकी कामना है और दूसरी बात, वे देवताओंको भगवान्से अलग
-मानते हैं। इसलिये उनको नाशवान् फल मिलता है। परन्तु उनको दो उपायोंसे
-अविनाशी फल मिल सकता है--एक तो वे कामना न रखकर (निष्कामभावसे) देवताओंकी
-उपासना करें तो उनको अविनाशी फल मिल जायगा और दूसरा, वे देवताओंको भगवान्से
-भिन्न न समझकर, अर्थात् भगवत्स्वरूप ही समझकर उनकी उपासना करें तो यदि
-कामना रह भी जायगी, तो भी समय पाकर उनको अविनाशी फल मिल सकता है अर्थात्
-भगवत्प्राप्ति हो सकती है। यहाँ **'तत्'** कहनेका तात्पर्य है कि फल तो मेरा
-विधान किया हुआ ही मिलता है, पर कामना होनेसे वह नाशवान् हो जाता है। यहाँ
-**'अल्पमेधसाम्'** कहनेका तात्पर्य है कि उनको नियम तो अधिक धारण करने
-पड़ते हैं तथा विधियाँ भी अधिक करनी पड़ती हैं, पर फल मिलता है सीमित और
-अन्तवाला। परन्तु मेरी आराधना करनेमें इतने नियमोंकी जरूरत नहीं है तथा
-उतनी विधियोंकी भी आवश्यकता नहीं है, पर फल मिलता है असीम और अनन्त। इस तरह
-देवताओंकी उपासनामें नियम हों अधिक, फल हो थोड़ा और हो जाय जन्म-मरणरूप
-बन्धन और मेरी आराधनामें नियम हों कम, फल हो अधिक और हो जाय कल्याण--ऐसा
-होनेपर भी वे उन देवताओंकी उपासनामें लगते हैं और मेरी उपासनामें नहीं
-लगते। इसलिये उनकी बुद्धि अल्प है, तुच्छ है।
+॥7.23॥***व्याख्या--*'अन्तवत्तु फलं तेषां तद्भवत्यल्पमेधसाम्'--**देवताओंकी उपासना करनेवाले अल्पबुद्धि-युक्त मनुष्योंको अन्तवाला अर्थात् सीमित और नाशवान् फल मिलता है। यहाँ शङ्का होती है कि भगवान्के द्वारा विधान किया हुआ फल तो नित्य ही होना चाहिये, फिर उनको अनित्य फल क्यों मिलता है; इसका समाधान यह है कि एक तो उनमें नाशवान् पदार्थोंकी कामना है और दूसरी बात, वे देवताओंको भगवान्से अलग मानते हैं। इसलिये उनको नाशवान् फल मिलता है। परन्तु उनको दो उपायोंसे अविनाशी फल मिल सकता है--एक तो वे कामना न रखकर (निष्कामभावसे) देवताओंकी उपासना करें तो उनको अविनाशी फल मिल जायगा और दूसरा, वे देवताओंको भगवान्से भिन्न न समझकर, अर्थात् भगवत्स्वरूप ही समझकर उनकी उपासना करें तो यदि कामना रह भी जायगी, तो भी समय पाकर उनको अविनाशी फल मिल सकता है अर्थात् भगवत्प्राप्ति हो सकती है। यहाँ **'तत्'** कहनेका तात्पर्य है कि फल तो मेरा विधान किया हुआ ही मिलता है, पर कामना होनेसे वह नाशवान् हो जाता है। यहाँ **'अल्पमेधसाम्'** कहनेका तात्पर्य है कि उनको नियम तो अधिक धारण करने पड़ते हैं तथा विधियाँ भी अधिक करनी पड़ती हैं, पर फल मिलता है सीमित और अन्तवाला। परन्तु मेरी आराधना करनेमें इतने नियमोंकी जरूरत नहीं है तथा उतनी विधियोंकी भी आवश्यकता नहीं है, पर फल मिलता है असीम और अनन्त। इस तरह देवताओंकी उपासनामें नियम हों अधिक, फल हो थोड़ा और हो जाय जन्म-मरणरूप बन्धन और मेरी आराधनामें नियम हों कम, फल हो अधिक और हो जाय कल्याण--ऐसा होनेपर भी वे उन देवताओंकी उपासनामें लगते हैं और मेरी उपासनामें नहीं लगते। इसलिये उनकी बुद्धि अल्प है, तुच्छ है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।7.23।। नाशवान् भोगों की इच्छा को पूर्ण करने के लिए मनुष्य जो कर्म करता
-है वह अनित्य होने से उसका फल भी क्षणभंगुर ही होता है। स्वर्ण से बने
-आभूषण स्वर्ण ही होंगे। कार्य का गुणधर्म पूर्णतया कारण पर निर्भर करता
-है। देशकाल से परिच्छिन्न कर्मों से प्राप्त फल अनित्य ही होगा चाहे वह सुख
-हो या दुख। सुख का अन्त दुख का प्रारम्भ है। अत जब कोई इच्छा पूर्ण हो जाती
-है तब यद्यपि क्षणमात्र के लिए सुख का आभास भी होता है परन्तु शीघ्र ही
-उसके समाप्त होने पर दुख का कटु अनुभव मनुष्य को होता है। भगवान् श्रीकृष्ण
-सामान्य नियम बताते हैं कि देवपूजक देवताओं को प्राप्त होते हैं। जिस नियम
-का जो अधिष्ठाता देवता है या जिस क्षेत्र में जो उत्पादन क्षमता है उसका
-आह्वान करने पर मनुष्य केवल उसी फल को प्राप्त कर सकता है। इसी प्रकार मेरे
-भक्त मुझे ही प्राप्त होते हैं। परिच्छिन्न भोगों के लिए मनुष्य इतना अधिक
-प्रयत्न करके अन्त में क्षणिक फल को ही प्राप्त करता है। यदि वही प्रयत्न
-वह दैवी जीवन जीने में करे तो उसे नित्य आनन्दस्वरूप की उपलब्धि हो सकती
-है। किन्तु मन की बहिर्मुखी प्रवृत्तियों के कारण वह अनात्म उपाधियों से
-तादात्म्य करके बाह्य वैषयिक जगत् में ही रमता है। विवेकी पुरुष विषयोपभोग
-की तुच्छता और व्यर्थता को पहचान कर उनसे विरक्त हो जाते हैं। विवेक और
-वैराग्य से सम्पन्न होकर जब वे आत्मस्वरूप का ध्यान करते हैं तब उन्हें परम
-आनन्दस्वरूप की वह अनुभूति होती है जो शरीर मन और बुद्धि तीनों के परे है
-नित्य है। गीता में भगवान् श्रीकृष्ण ने जो मैं शब्द का प्रयोग किया है वह
-उस अनन्त तत्त्व को सूचित करता है जो व्यष्टि और समष्टि का अधिष्ठान है। अत
-वे कहते हैं कि मेरे भक्त मुझे ही प्राप्त होते हैं तब उनका तात्पर्य
-ऐतिहासिक पुरुष देवकी पुत्र कृष्ण से नहीं वरन् चैतन्यस्वरूप पुरुष से होता
-है। इस दृष्टि से आत्मवित् आत्मस्वरूप ही बन जाता है। यही भगवान् श्रीकृष्ण
-के कथन का वास्तविक अभिप्राय है। तब क्या कारण है कि सामान्य जन आपको
-प्राप्त करने का प्रयत्न नहीं करता उत्तर है
+॥7.23॥ नाशवान् भोगों की इच्छा को पूर्ण करने के लिए मनुष्य जो कर्म करता है वह अनित्य होने से उसका फल भी क्षणभंगुर ही होता है। स्वर्ण से बने आभूषण स्वर्ण ही होंगे। कार्य का गुणधर्म पूर्णतया कारण पर निर्भर करता है। देशकाल से परिच्छिन्न कर्मों से प्राप्त फल अनित्य ही होगा चाहे वह सुख हो या दुख। सुख का अन्त दुख का प्रारम्भ है। अत जब कोई इच्छा पूर्ण हो जाती है तब यद्यपि क्षणमात्र के लिए सुख का आभास भी होता है परन्तु शीघ्र ही उसके समाप्त होने पर दुख का कटु अनुभव मनुष्य को होता है। भगवान् श्रीकृष्ण सामान्य नियम बताते हैं कि देवपूजक देवताओं को प्राप्त होते हैं। जिस नियम का जो अधिष्ठाता देवता है या जिस क्षेत्र में जो उत्पादन क्षमता है उसका आह्वान करने पर मनुष्य केवल उसी फल को प्राप्त कर सकता है। इसी प्रकार मेरे भक्त मुझे ही प्राप्त होते हैं। परिच्छिन्न भोगों के लिए मनुष्य इतना अधिक प्रयत्न करके अन्त में क्षणिक फल को ही प्राप्त करता है। यदि वही प्रयत्न वह दैवी जीवन जीने में करे तो उसे नित्य आनन्दस्वरूप की उपलब्धि हो सकती है। किन्तु मन की बहिर्मुखी प्रवृत्तियों के कारण वह अनात्म उपाधियों से तादात्म्य करके बाह्य वैषयिक जगत् में ही रमता है। विवेकी पुरुष विषयोपभोग की तुच्छता और व्यर्थता को पहचान कर उनसे विरक्त हो जाते हैं। विवेक और वैराग्य से सम्पन्न होकर जब वे आत्मस्वरूप का ध्यान करते हैं तब उन्हें परम आनन्दस्वरूप की वह अनुभूति होती है जो शरीर मन और बुद्धि तीनों के परे है नित्य है। गीता में भगवान् श्रीकृष्ण ने जो मैं शब्द का प्रयोग किया है वह उस अनन्त तत्त्व को सूचित करता है जो व्यष्टि और समष्टि का अधिष्ठान है। अत वे कहते हैं कि मेरे भक्त मुझे ही प्राप्त होते हैं तब उनका तात्पर्य ऐतिहासिक पुरुष देवकी पुत्र कृष्ण से नहीं वरन् चैतन्यस्वरूप पुरुष से होता है। इस दृष्टि से आत्मवित् आत्मस्वरूप ही बन जाता है। यही भगवान् श्रीकृष्ण के कथन का वास्तविक अभिप्राय है। तब क्या कारण है कि सामान्य जन आपको प्राप्त करने का प्रयत्न नहीं करता उत्तर है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।7.23।। परन्तु उन अल्प बुद्धि पुरुषों का वह फल नाशवान् होता है। देवताओं
-के पूजक देवताओं को प्राप्त होते हैं और मेरे भक्त मुझे ही प्राप्त होते
-हैं।।
+॥7.23॥ परन्तु उन अल्प बुद्धि पुरुषों का वह फल नाशवान् होता है। देवताओं के पूजक देवताओं को प्राप्त होते हैं और मेरे भक्त मुझे ही प्राप्त होते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+परंतु उन अल्प बुद्धिवालोंका[३] वह फल नाशवान् है तथा वे देवताओंको पूजनेवाले देवताओंको प्राप्त होते हैं और मेरे भक्त चाहे जैसे ही भजें, अन्तमें वे मुझको ही प्राप्त होते हैं[४]॥२३॥  
+सम्बन्ध—जब भगवान् इतने प्रेमी और दयासागर हैं कि जिस-किसी प्रकारसे भी भजनेवालेको अपने स्वरूपकी प्राप्ति करा ही देते हैं, तो फिर सभी लोग उनको क्यों नहीं भजते, इस जिज्ञासापर कहते हैं—
+
+[३]:देवोपासक कामनाओंके वशमें होकर, अन्य देवताओंको भगवान्से पृथक् मानकर, भोगवस्तुओंके लिये उनकी उपासना करते हैं, इसलिये उनको भक्तोंकी अपेक्षा निम्न श्रेणीके और ‘अल्पबुद्धि’ कहा गया है।
+
+[४]:भगवान्के नित्य दिव्य परमधाममें निरन्तर भगवान्के समीप निवास करना अथवा अभेदभावसे भगवान्में एकत्वको प्राप्त हो जाना, दोनोंहीका नाम ‘भगवत्प्राप्ति’ है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥7.23॥ अल्प बुद्धि वाले लोगों को इस प्रकार प्रप्त हुऐ यह फल अन्तशील हैं । देवताओं का यजन करने वाले देवताओं के पास जाते हैं लेकिन मेरा भक्त मुझे ही प्राप्त करता है ।
 </details>
 </details>
 

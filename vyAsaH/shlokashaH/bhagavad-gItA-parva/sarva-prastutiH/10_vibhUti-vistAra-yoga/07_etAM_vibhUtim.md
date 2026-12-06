@@ -16,7 +16,7 @@ title = "07 एतां विभूतिम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः।  
 सोऽविकम्पेन योगेन युज्यते नात्र संशयः॥10.7॥
@@ -33,6 +33,7 @@ title = "07 एतां विभूतिम्"
 ॥10.7॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥10.7॥ "**एतां विभूतिं योगं च**" इति -- पूर्वोक्तार्थस्य बुद्धिस्थ-क्रमेणानुवादः।  
@@ -49,6 +50,7 @@ title = "07 एतां विभूतिम्"
 **मम** हेय-प्रत्यनीक-कल्याण-गुण-रूपं **योगं च यस् तत्त्वतो वेत्ति,**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Supernal manifestation' is the glory (Vibhuti) of the Lord. He who in truth knows this supernal manifestation that all origination, sustentation and activity depend on Me, and also that Yoga of Mine which is in the form of auspicious attributes antagonistic to all that is evil -
@@ -76,6 +78,7 @@ title = "07 एतां विभूतिम्"
 **सो ऽविकम्पेन** अप्रकम्पेन भक्ति-योगेन **युज्यते; नात्र संशयः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 such a person becomes united with the Yoga or Bhakti of an unshakable nature. Of this, there is no doubt.
@@ -93,6 +96,7 @@ such a person becomes united with the Yoga or Bhakti of an unshakable nature. Of
 विभूति-ज्ञान-विपाक-रूपां भक्ति-वृद्धिं दर्शयति --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The meaning is: You yourself will see that the knowledge concerning the supernal manifestation and auspicious attributes of Mine will increase devotion. Sri Krsna now shows that the growth of devotion is of the form of the development of knowledge of His supreme state.
@@ -108,6 +112,16 @@ The meaning is: You yourself will see that the knowledge concerning the supernal
 <details><summary>Govindacharya</summary>
 
 'Whoso comprehends the truths of My vibhūti and yoga, will be linked in steady (bhakti-) yoga. No doubt is there about this.'
+
+(1) Vibhūti = aiṣvarya = Universal Sovereignty or Majesty, as displayed in all the marvellous works of creation, sustenance, and the workings of the Universe etc, all depending on Me.
+
+(2) Yoga = the consensus or assemblage of all the Glorious Attributes, exempt from all that is abhorrent.
+
+Whoso comprehends Me truly in My character comprised in (the two groups of) (1) vibhūti and (2) yoga, will succeed in acquiring unwavering or rapt devotion (bhakti-yoga).
+
+That is to say: the knowledge respecting My vibhūti and yoga, (or pondering over the Lord as seen in his wondrous works and conceived as with divine attributes), will aid in the arousing of devotion. That such is the case thou shalt experience thyself.
+
+The development of Bhakti resulting as the fruition of vibhūti-knowledge, is shown (thus):—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -284,6 +298,11 @@ when it is directly perceived – that is साक्षात्कार give
 
 Page 18 of 77
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That devotee who knows this truth of My Divine Lordship (Srushti, SThithi and Laya – Creation, Sustenance and Dissolution, are all under Bhagavaan Sri-Krishna’s control) and the splendor of all My (Bhagavaan Sri-Krishna’s) attributes (KalyaaNa-GuNa-s), becomes united with the unshakable Bhakthi-Yoga. Of this, let there be NO doubt.
+</details>
 </details>
 
 </div>
@@ -294,91 +313,90 @@ Page 18 of 77
 <details><summary>शङ्करः</summary>
 
 ॥10.7॥ --,**एतां** यथोक्तां **विभूतिं** विस्तारं **योगं च** युक्तिं च आत्मनः घटनम्; अथवा योगैश्वर्य-सामर्थ्यं सर्वज्ञत्वं योग-जं योगः  
-उच्यते; **मम** मदीयं योगं **यः वेत्ति तत्त्वतः** तत्त्वेन यथावद् इत्य् एतत्; **सः अविकम्पेन** अप्रचलितेन योगेन सम्यग्-दर्शन-स्थैर्य-लक्षणेन **युज्यते** संबध्यते।  
-**न अत्र संशयः** न अस्मिन् अर्थे संशयः अस्ति॥  
-कीदृशेन अविकम्पेन योगेन युज्यते इत्युच्यते --,
-</details>
+उच्यते; **मम** मदीयं योगं **यः वेत्ति तत्त्वतः** तत्त्वेन यथावद् इत्य् एतत्; **सः अविकम्पेन** अप्रचलितेन योगेन सम्यग्-दर्शन-स्थैर्य-लक्षणेन **युज्यते** संबध्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.7॥ --,**एतां** यथोक्तां **विभूतिं** विस्तारं **योगं च** युक्तिं च आत्मनः घटनम्; अथवा योगैश्वर्यसामर्थ्यं सर्वज्ञत्वं योगजं योगः उच्यते; **मम** मदीयं योगं **यः वेत्ति तत्त्वतः** तत्त्वेन यथावदित्येतत्; **सः अविकम्पेन** अप्रचलितेन योगेन सम्यग्दर्शनस्थैर्यलक्षणेन **युज्यते** संबध्यते। **न अत्र संशयः** न अस्मिन् अर्थे संशयः अस्ति॥ कीदृशेन अविकम्पेन योगेन युज्यते इत्युच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.7 Yah, one who; vetti, knows; tattvatah, truly, i.e. just as it is;
-etam, this, aforesaid; vibhutim. majesty, (divine) manifestations;
-\[Omnipresence.\] and yogam, yoga, action, My own ability to achieve
-\[God's omnipotence. (God's power of accomplishing the
-impossible.-M.S.)\]-or, the capacity for mystic powers, the omniscience
-resulting from yoga (meditation), is called yoga; sah, he; yujyate,
-becomes imbued with; avikampena, unwavering; yogena, Yoga, consisting in
-steadfastness in perfect knowledge. \[After realizing the personal God,
-he attains the transcendental Reality; the earlier knowledge leads to
-the latter.\] There is no samsayah, doubt; atra, about this. With what
-kind of unwavering Yoga does he become endued; This is being answered:
+10.7 Yah, one who; vetti, knows; tattvatah, truly, i.e. just as it is; etam, this, aforesaid; vibhutim. majesty, (divine) manifestations; \[Omnipresence.\] and yogam, yoga, action, My own ability to achieve \[God's omnipotence. (God's power of accomplishing the impossible.-M.S.)\]-or, the capacity for mystic powers, the omniscience resulting from yoga (meditation), is called yoga; sah, he; yujyate, becomes imbued with; avikampena, unwavering; yogena, Yoga, consisting in steadfastness in perfect knowledge.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.7॥ मेरी इस उपर्युक्त विभूतिको अर्थात् विस्तारको और योग -- युक्तिको
-अर्थात् अपनी मायिक घटनाको; अथवा योगसे उत्पन्न हुई सर्वज्ञतारूप
-सामर्थ्यको जो कि योगशब्दसे कही जाती है; जो तत्त्वसे -- यथार्थ जानता है;
-वह पुरुष पूर्ण ज्ञानकी स्थिरतारूप निश्चल योगसे युक्त हो जाता है; इस
-विषयमें ( कुछ भी ) संशय नहीं है।
+॥10.7॥ मेरी इस उपर्युक्त विभूतिको अर्थात् विस्तारको और योग -- युक्तिको अर्थात् अपनी मायिक घटनाको; अथवा योगसे उत्पन्न हुई सर्वज्ञतारूप सामर्थ्यको जो कि योगशब्दसे कही जाती है; जो तत्त्वसे -- यथार्थ जानता है; वह पुरुष पूर्ण ज्ञानकी स्थिरतारूप निश्चल योगसे युक्त हो जाता है; इस विषयमें ( कुछ भी ) संशय नहीं है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.7॥ सोपाधिकं प्रभावं भगवतो दर्शयित्वा तज्ज्ञानफलमाह -- **एतामिति।**
-बुद्ध्याद्युपादानत्वेन विविधा भूतिर्भवनं वैभवं सर्वात्मकत्वं तदाह --
-**विस्तारमिति।** ईश्वरस्य तत्तदर्थसंपादनसामर्थ्यं योगस्तदाह -- **आत्मन**
-**इति।** योगस्तत्फलमैश्वर्यं सर्वज्ञत्वं सर्वेश्वरत्वं च मदीयं
-शक्तिज्ञानलेशमाश्रित्य मन्वादयो भृग्वादयश्चेशते जानते च तदाह --
-**अथवेति।** यथा तौ विभूतियोगौ तथा वेदनस्य निरङ्कुशत्वं दर्शयति --
-**यथावदिति।** सोपाधिकं ज्ञानं निरुपाधिकज्ञाने द्वारमित्याह --
-**सोऽविकम्पेनेति।** उक्तेऽर्थे प्रतिबन्धाभावमाह -- **नास्मिन्निति।**
+॥10.7॥ सोपाधिकं प्रभावं भगवतो दर्शयित्वा तज्ज्ञानफलमाह -- **एतामिति।** बुद्ध्याद्युपादानत्वेन विविधा भूतिर्भवनं वैभवं सर्वात्मकत्वं तदाह -- **विस्तारमिति।** ईश्वरस्य तत्तदर्थसंपादनसामर्थ्यं योगस्तदाह -- **आत्मन** **इति।** योगस्तत्फलमैश्वर्यं सर्वज्ञत्वं सर्वेश्वरत्वं च मदीयं शक्तिज्ञानलेशमाश्रित्य मन्वादयो भृग्वादयश्चेशते जानते च तदाह -- **अथवेति।** यथा तौ विभूतियोगौ तथा वेदनस्य निरङ्कुशत्वं दर्शयति -- **यथावदिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेले कूऱप्पट्ट ऎऩ्ऩुडैय विबूदियाऩदु विस्तारमाऩदु। योगत्तुडऩुम् युक्तियुडऩुम् कूडियदु ऎऩ्ऱाल् तऩ्ऩुडैय मायैयिऩ् सॆयल् अल्लदु योगत्तिऩाल् उण्डाऩ सर्वक्ञ तऩ्मैया किय सामर्त्तियत्तै (वल्लमै) योगम् ऎऩ्ऱु कूऱप्पडुगिऱदु। ऎवऩ् ऎऩ्ऩुडैय यदार्त्त तत्तुवत्तै अऱिगिऱाऩो
+
+अवऩ् सलऩमऱ्ऱयोगत्तिऩाल् यदार्त्त ञाऩत्तै स्तिरमा क(तिडमाग) अडैगिऱाऩ्। इन्द विषयत्तिल् सन्देहमे इल्लै।
+
+</details>
+
+</details>
+
+  
+**न अत्र संशयः** न अस्मिन् अर्थे संशयः अस्ति॥   
+कीदृशेन अविकम्पेन योगेन युज्यते इत्युच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+\[After realizing the personal God, he attains the transcendental Reality; the earlier knowledge leads to the latter.\] There is no samsayah, doubt; atra, about this. With what kind of unwavering Yoga does he become endued; This is being answered:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सोपाधिकं ज्ञानं निरुपाधिकज्ञाने द्वारमित्याह -- **सोऽविकम्पेनेति।** उक्तेऽर्थे प्रतिबन्धाभावमाह -- **नास्मिन्निति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पडिप्पट्ट सलऩमऱ्ऱयोगत्तै अडैगिऱाऩ् ऎऩ्ऱु कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.7॥ उपास्तावधिकारिणम् आह -- **एताम् इति।** एतां वक्ष्यमाणां विभूतिं योगं
-च विश्वतो-मुखे भगवति मनः-समाधानं यस्तत्त्वतो वेत्ति सम्यग्-अनुष्ठातुं ज्ञातुं
-च समर्थो भवति सो ऽविकम्पेनाचलेन निर्विकल्पकेन षष्ठाध्यायोक्तेन योगेन
-मद्-विषयेण समाधिना युज्यते ततश् च कृतकृत्यो भवति।  
-नात्र संशय इति
-प्रवृत्त्य्-अतिशयार्थमुच्यते।  
+॥10.7॥ उपास्तावधिकारिणम् आह -- **एताम् इति।** एतां वक्ष्यमाणां विभूतिं योगं च विश्वतो-मुखे भगवति मनः-समाधानं यस्तत्त्वतो वेत्ति सम्यग्-अनुष्ठातुं ज्ञातुं च समर्थो भवति सो ऽविकम्पेनाचलेन निर्विकल्पकेन षष्ठाध्यायोक्तेन योगेन मद्-विषयेण समाधिना युज्यते ततश् च कृतकृत्यो भवति।  
+नात्र संशय इति प्रवृत्त्य्-अतिशयार्थमुच्यते।  
 भगवद्वचसि संशयासंभवात्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥10.7॥ स्व-प्रभावम् उक्त्वा तज्-ज्ञान-फलम् आह -- एताम् इति।  
-एतां यथोक्तां
-विभूतिं विविध-भावं विस्तीरम् इति यावत्।  
-परमात्मनस् तद् अर्थ-घटन-सामर्थ्यं योगः
-यल्लेश-संबन्धेन भृग्वादयो ज्ञानादि-मन्तो भवन्ति।  
-यद् वा योगैश्वर्य-सामर्थ्यं
-सर्वज्ञत्वं योग-जन्यं योग-शब्देनाभिधीयते।  
-तं यस् तत्त्वतो यथावद् वेत्ति
-जानाति सोऽप्रकम्पेनाप्रचलितेन योगेन  
-निरुपाधि-ब्रह्म-सम्यग्-ज्ञान-लक्षणेन
-युज्यते युक्तो भवति।  
+एतां यथोक्तां विभूतिं विविध-भावं विस्तीरम् इति यावत्।  
+परमात्मनस् तद् अर्थ-घटन-सामर्थ्यं योगः यल्लेश-संबन्धेन भृग्वादयो ज्ञानादि-मन्तो भवन्ति।  
+यद् वा योगैश्वर्य-सामर्थ्यं सर्वज्ञत्वं योग-जन्यं योग-शब्देनाभिधीयते।  
+तं यस् तत्त्वतो यथावद् वेत्ति जानाति सोऽप्रकम्पेनाप्रचलितेन योगेन  
+निरुपाधि-ब्रह्म-सम्यग्-ज्ञान-लक्षणेन युज्यते युक्तो भवति।  
 अस्मिन्नर्थे संशयो नास्ति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.7॥ एवं सोपाधिकस्य भगवतः प्रभावम् उक्त्वा तज्-ज्ञान-फलम् आह -- एतां
-प्राग्-उक्तां बुद्ध्यादि-महर्ष्यादि-रूपां विभूतिं विविध-भावं
-तत् तद् रूपेणावस्थितिं योगं च तत् तद् अर्थ-निर्माण-सामर्थ्यं।  
-परमैश्वर्यम् इति
-यावत्।  
-मम यो वेत्ति तत्त्वतः यथावत् सो ऽविकम्पेनाप्रचलितेन योगेन
-सम्यग्-ज्ञान-स्थैर्य-लक्षणेन समाधिना युज्यते।  
-नात्र संशयः प्रतिबन्धः
-कश्चित्।
+॥10.7॥ एवं सोपाधिकस्य भगवतः प्रभावम् उक्त्वा तज्-ज्ञान-फलम् आह -- एतां प्राग्-उक्तां बुद्ध्यादि-महर्ष्यादि-रूपां विभूतिं विविध-भावं तत् तद् रूपेणावस्थितिं योगं च तत् तद् अर्थ-निर्माण-सामर्थ्यं।  
+परमैश्वर्यम् इति यावत्।  
+मम यो वेत्ति तत्त्वतः यथावत् सो ऽविकम्पेनाप्रचलितेन योगेन सम्यग्-ज्ञान-स्थैर्य-लक्षणेन समाधिना युज्यते।  
+नात्र संशयः प्रतिबन्धः कश्चित्।
 </details>
 
 <details><summary>रामरायः - ७</summary>
@@ -413,6 +431,13 @@ kind of unwavering Yoga does he become endued; This is being answered:
 <details><summary>Mahadeva Sastri</summary>
 
 He who knows in truth this glory and power of Mine is endowed with unshaken Yoga; there is no doubt of it.
+
+He who knows in truth this vast extent of My being and My achievement (Yoga)—or Yoga may here stand for what is born of Yoga, viz., the power of achieving and controlling mighty things as well as Omniscience [^ms_10_7_1]—he is endowed with unshaken Yoga, i. e., with steadiness in right knowledge. [^ms_10_7_2]
+
+[^ms_10_7_1]: i. e., he who knows the fact that the Great Rishis and the Manus possessed their power and wisdom, as partaking of a very small portion of the Lord's power and wisdom.—(A.)
+[^ms_10_7_2]: The knowledge of the Conditioned is the doorway leading to the knowledge of the Unconditioned.—(A.)
+
+What is that unshaken Yoga with which they are endowed?—The answer follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -431,6 +456,24 @@ He who knows in truth this glory and power of Mine is endowed with unshaken Yoga
 अत्रास्मिन्नर्थे संशयो नास्तीत्यर्थः ।  
 पूर्वोक्त-सकलनिष्ठातो निष्कल-निष्ठा भवतीत्याह—अहमिति चतुर्भिः ।
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+एताम् ऽमहर्षयः--ऽ इति पूर्वश्लोकोक्तामृषिमन्वादिरूपां वि- भूतिं योगं च ऽबुद्धिर्ज्ञानम्ऽ इत्यादिनोक्तं बुद्ध्यादिप्रवर्तकत्वरूप- मैश्वर्यं तत्त्वतो यो वेत्ति, सः अविकम्पेन अप्रचलितेन योगेन मुक्ति- हेतुसम्यग्ज्ञानयोगेन युक्तो भवति ; नास्त्यत्र संशयः ।  
+एतदेवोपपादयति चतुर्भिः--
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+एतामिति । यः पुरुषः मम सर्वांतर्यामिणः एतां अनंतरोक्तां विभूतिं भृग्वादिरूपां चेत्यपरं योगं मम अचिंत्यघटनाचातुर्यं तत्त्वतः सत्यत्वेन वेत्ति जानाति । सः पुरुषः अविकंपेन अप्रचलितेन योगेन सम्यग्ज्ञानेन युज्यते युक्तो भवति । मम यथार्थात्मज्ञानवान् भवतीत्यर्थः । अत्र मद्विभूतियोगवित् सम्यग्ज्ञानी भवति इति अस्मिन् अर्थे संशयः नास्ति सर्वेषामपि मद्वाक्यं प्रमाणम् ।  
+बुधाः मां भजंते इति उक्तं तेषां भजनप्रकारं आह । मच्चित्ता इति । बुधाः मत्प्राप्तिविदः शिष्येभ्यः बोधयंतः संतः बोधयंति ते बोधयंतः सच्चिदानंदरूपेण परमेश्वरेण विना नामरूपादिकं किमपि नास्ति इति बोधं कुर्वतः तथा सर्वत्र न्यायेन सर्वे विद्वांसोपि संभूय परस्परं यथास्यात्तथा मां सच्चिदानंदविग्रहं कथयंतः संतः कथयंति ते कथयंतः स्वविषयं परमात्मानं मां नित्यं सर्वकालं निवेदयंतः तुष्यंति अनु-
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+३४ ) इति । मरुतां विभूतित्वे निदानं च दित्याचरितं भगवद्वतमिति ज्ञेयम् । तदुक्तं भागवते-[ ६।
+
+एतामिति । एतां विभूतिं विस्तारं योगं च विभूतिहेतुभूतं मदीयं यो वेत्ति तत्त्वतो यथावत् , सोऽविकम्पेन योगेन समाधिना युज्यते ।
 </details>
 </details>
 
@@ -449,9 +492,38 @@ He who knows in truth this glory and power of Mine is endowed with unshaken Yoga
 ॥10.7॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+विभूतिशब्देनाभिप्रेतमिति भावः । अस्तु योगशब्दस्योपायादिवाचित्वं तथाप्यत्र कोप्युपायो नोक्त इत्यतोऽत्र शक्तिरेवार्थः । सा चोक्तेति भावेनाह ॥ योग इति ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 This Vibhuti and Yoga of Mine, he who truly understandeth becomes endowed with unperturbed contemplation; of this there is no doubt.
+
+V. Vibhuti: Vi: excellent, supreme; bhuti: state of being unperceived by the gods, Rishis, &c., as stated above. Vibhuti: Vi + bhuti, the assuming of various forms to be spoken of later on. The central idea is the glorious nature and activity of the Lord. Yoga is the supreme power of the Lord, which is displayed to us through His creation of our faculties. The word Prabhava in verse 2 has been interpreted as Prabhâva or Power which is referred to by Yoga. (7.)
+
+A. To engender faith in the promised efficacy of the knowledge of the Lord's glories, Sri Krishna relates how some are worshipping Him with such knowledge.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः । सोऽविकम्पेन योगेन युज्यते नात्र संशयः इत्यत्र विशेषेण विशिष्टेषु भूतिः सन्निधानं यस्मात् तं योगम् उपायम् । सृष्टियोगेन समुच्चयार्थश्चशब्दः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+उक्तमाहात्म्यपरिज्ञातुः फलमुच्यते– एतामिति ॥ यः मम एतां ‘न विदुः सुरगणाः’ इत्यादिश्लोकोक्तां विभूतिं विशिष्टं भवनं सुरगणाद्यविज्ञेयतयोक्त-माहात्म्यम्, वक्ष्यमाणप्रकारेण विविधभवनं वा योगं बुद्ध्यादिसर्वधर्मस्रष्टृत्वोक्तिलभ्यं प्रभवपदोक्तं वा सामर्थ्यं च तत्त्वतः याथातथ्येन वेत्ति सो ऽविकम्पेन निश्चलेन योगेन ध्यानयोगेन युज्यते युक्तो भवति । अत्र एतस्मिन्नर्थे संशयो न ॥ ७ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" युज्यते येन योगोऽसावुपायः शक्तिरेव च । " इति च । विशिष्टभवनं विभूतिः । महत्त्वम्, विविधभवनं वा । योगः सामर्थ्यम् ॥ ७ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+एतां प्रागुक्तां मद्विभूतिं बुद्ध्यादिरूपाम्। भगवतो बुद्ध्याद्या अनन्ता अघटनघटनापटीयस्यः परमार्थभूता मुमुक्षुर्ज्ञेयाः, न त्विन्द्रजालवन्मृषेति तत्त्वतो यो वेत्ति, योगं सर्वजगदुदयादिकर्तृत्वसामर्थ्यं च तादृशमेव वेत्ति, सोऽविकम्पेन नाशादिशून्येन योगेन सार्धार्ख्यमत्सायुज्येन युज्यते नात्र संशयः। यादृशेन ज्ञानेन सायुज्याख्ययोगप्राप्तिः, तद्दर्शयति - अहमिति चतुर्भिः॥
 </details>
 </details>
 
@@ -495,18 +567,12 @@ This Vibhuti and Yoga of Mine, he who truly understandeth becomes endowed with u
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.7॥ एतां विभूतिमिति। तथाविधैश्वर्यं च यो वेत्ति तत्त्वतः स
-भक्तिरूपेण योगेन युज्यते।
+॥10.7॥ एतां विभूतिमिति। तथाविधैश्वर्यं च यो वेत्ति तत्त्वतः स भक्तिरूपेण योगेन युज्यते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.7॥ एतन्निरूपणप्रयोजनमाह -- एतामिति। एतां मदनुभावरूपां
-भृग्वादिलक्षणां तां मम विभूतिं क्रीडार्थैकप्रकटिताम् च पुनः
-क्रीडार्थप्रकटितसामग्र्या मम योगं तत्त्वतः मल्लीलारूपेण यो वेत्ति सः;
-अविकम्पेन निश्चलेन मद्वियोगादिरहितेन योगेन मत्संयोगेन भक्तिरूपेण
-युज्यते; युक्तो भवतीत्यर्थः। नात्र संशयः; अत्र सन्देहो नास्तीत्यर्थः।
-अनेन सन्देहे सति न भवतीति ज्ञापितम्।
+॥10.7॥ एतन्निरूपणप्रयोजनमाह -- एतामिति। एतां मदनुभावरूपां भृग्वादिलक्षणां तां मम विभूतिं क्रीडार्थैकप्रकटिताम् च पुनः क्रीडार्थप्रकटितसामग्र्या मम योगं तत्त्वतः मल्लीलारूपेण यो वेत्ति सः; अविकम्पेन निश्चलेन मद्वियोगादिरहितेन योगेन मत्संयोगेन भक्तिरूपेण युज्यते; युक्तो भवतीत्यर्थः। नात्र संशयः; अत्र सन्देहो नास्तीत्यर्थः। अनेन सन्देहे सति न भवतीति ज्ञापितम्।
 </details>
 </details>
 
@@ -516,9 +582,44 @@ This Vibhuti and Yoga of Mine, he who truly understandeth becomes endowed with u
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.7॥ यथोक्तविभूत्यादितत्त्वज्ञानस्य फलमाह **-- एतामिति।** एतां
-भृग्वादिलक्षणां मम विभूतिं; योगं चैश्वर्यलक्षणं तत्त्वतो यो वेत्ति
-सोऽविकम्पेन निःसंशयेन योगेन सम्यग्दर्शनेन युक्तो भवति। नास्त्यत्र संशयः।
+॥10.7॥ यथोक्तविभूत्यादितत्त्वज्ञानस्य फलमाह **-- एतामिति।** एतां भृग्वादिलक्षणां मम विभूतिं; योगं चैश्वर्यलक्षणं तत्त्वतो यो वेत्ति सोऽविकम्पेन निःसंशयेन योगेन सम्यग्दर्शनेन युक्तो भवति। नास्त्यत्र संशयः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+किन्तु भक्त्याहम् एकया ग्राह्यः [भ्प् ११।१४।११] इति मद्-उक्तेर् मद्-अनन्य-भक्त एव मत्-प्रसादान् मद्-वाचि दृढम् आस्तिक्यं दधानो मत्-तत्त्वं वेत्तीत्य् आह एतां सङ्क्षेपेणैव वक्ष्यमाणां विभूतिं योगं भक्ति-योगं च यस् तत्त्वतो वेत्ति । मत्-प्रभोः श्री-कृष्णस्य वाक्यत्वाद् इदम् एव परमं तत्त्वम् इति दृढतरास्तिक्यवान् एव यो वेत्ति सः । अविकल्पेन निश्चलेन योगेन मत्-तत्त्व-ज्ञान-लक्षणेन युज्यते युक्तो भवेद् अत्र नास्ति को ऽपि सन्देहः ॥७॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+उक्तार्थ-ज्ञान-फलम् आह एताम् इति । एतां विधि-रुद्रादि-देवता-सनकादि-महर्षि-स्वायम्भुवादि-मनु-प्रमुखः कृत्स्न्-प्रपञ्चो मद्-अधीन-स्थिति-प्रवृत्ति-ज्ञानैश्वर्य-शक्तिको भवतीत्य् एवं पारमैश्वर्य-लक्षणां विभूतिम् । योगम् अनाद्य्-अजत्वादिभिः कल्याण-गुण-रत्नैर् मम सम्बन्धं च यो वेत्ति सर्वेश्वरेण सर्वज्ञेन वासुदेवेनोपदिष्टम् इदं तात्त्विकं भवतीति दृढ-विश्वासेन यो गृह्णाति स अविकल्पेन स्थिरेण योगेन मद्-भक्ति-लक्षणेन युज्यते सम्पन्नो भवति । एतादृशतया मज्-ज्ञानं मद्-भक्तेर् उत्पादकं विवर्धकं चेति भावः ॥७॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवमुक्तबुद्ध्यादेर्महर्ष्यादेर्विभूतित्वं तद्याथात्म्यज्ञानस्य फलं चाह-एतामिति । एतां संप्रत्युक्तां बुद्ध्यादिमहर्ष्यादिरूपां मम विभूतिमैश्वर्यं योगं च तत्तदर्थनिर्माणसामर्थ्यं तत्त्वतो याथात्म्येन यो वेत्ति सोऽविकम्पेनाप्रचालितेन दृढेनेति यावत् , योगेन भक्त्याख्येन युज्यते युक्तो भवति नास्त्यत्र संशयः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एतां उक्तां मम विभूतिं ऐश्वरं वैभवं योगं तद्धटनासामर्थ्यं च यस्तत्त्वतो यथावत्तया वेत्ति जानाति सः अविकंप्येन सुदृढेन सुव्यवस्थितेन च योगेन शिवयोगेन युज्यते तादृशं योगं लभत इत्यर्थः ।  
+अस्मिन्विषये न संशयः ॥ ७ ॥
+</details>
 
 </details>
 
@@ -549,27 +650,45 @@ This Vibhuti and Yoga of Mine, he who truly understandeth becomes endowed with u
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-10.7 He who in truth knows these manifold manifestations of My Being and
-(this) Yoga-power of Mine becomes established in the unshakable Yoga;
-there is no doubt about it.
+10.7 He who in truth knows these manifold manifestations of My Being and (this) Yoga-power of Mine becomes established in the unshakable Yoga; there is no doubt about it.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.7 एताम् this; विभूतिम् (manifold) manifestation of My Being;
-Commentary Knowledge of the glory of the Lord is really conducive to Yoga. He who knows in essence the immanent pervading power of the Lord by which He causes the manifestations; and His diverse manifestations
-(Vibhutis); unites with Him in firm unalterable Yoga and attains eternal bliss and perfect harmony. From the ant to the Creator there is nothing except the Lord. He who knows in reality this extensive manifestation of the Lord and His Yoga (Yoga here stands for what is born of Yoga; viz.;
-infinite Yogic powers as well as omniscience); is endowed with firm unwavering Yoga. He lives in the Eternal and is endowed with the highest knowledge of the Self. He who has realised this Truth is free from the superiority and inferiority complexes. There i real awakening of wisdom in him. He will behold the Lord in all beings and all beings in the Lord. He will never hate any creature on this earth. This is a rare living cosmic experience. The Yogi realises that the Lord and His manifestations are one. He attains the supreme goal and is absorbed in Him through his wholehearted devotion. He is perfectly aware of his oneness with the Supreme by My divine Yoga.He can keep his balance of mind now in whatever environments and circumstances he is placed and can do any action without losing his consciousness of oneness or identity with the Supreme Self. (Cf.VII.25IX.5XI.8)What is that unshaken Yoga with which they are endowedThe answer follows.
+10.7 एताम् this; विभूतिम् (manifold) manifestation of My Being; Commentary Knowledge of the glory of the Lord is really conducive to Yoga. He who knows in essence the immanent pervading power of the Lord by which He causes the manifestations; and His diverse manifestations (Vibhutis); unites with Him in firm unalterable Yoga and attains eternal bliss and perfect harmony. From the ant to the Creator there is nothing except the Lord. He who knows in reality this extensive manifestation of the Lord and His Yoga (Yoga here stands for what is born of Yoga; viz.; infinite Yogic powers as well as omniscience); is endowed with firm unwavering Yoga. He lives in the Eternal and is endowed with the highest knowledge of the Self. He who has realised this Truth is free from the superiority and inferiority complexes. There i real awakening of wisdom in him. He will behold the Lord in all beings and all beings in the Lord. He will never hate any creature on this earth. This is a rare living cosmic experience. The Yogi realises that the Lord and His manifestations are one. He attains the supreme goal and is absorbed in Him through his wholehearted devotion. He is perfectly aware of his oneness with the Supreme by My divine Yoga.He can keep his balance of mind now in whatever environments and circumstances he is placed and can do any action without losing his consciousness of oneness or identity with the Supreme Self. (Cf.VII.25IX.5XI.8)What is that unshaken Yoga with which they are endowedThe answer follows.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who knows in truth this glory and power of Mine, attains unflinching Yoga; there is no doubt about this.
+
+The fruit of a true knowledge of the glories that have been expounded is being stated: He who etc. He who knows in truth this glory of Mine as Brighu and others and power as lordship, attains unflinching, certain, Yoga, complete realization; there is no doubt about this.
 </details>
 
 <details><summary>Telang</summary>
 
 Whoever correctly knows these powers and emanations of mine, becomes possessed of devotion free from indecision; of this (there is) no doubt.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who in reality knows these manifold manifestations of My being and (this) Yoga power of Mine, becomes established in the unshakable Yoga; there is no doubt about it.
+
+> *Note:* This Yoga power—i.e., the fact that the great Rishis and the Manus possessed their power and wisdom, as partaking of a very small portion of the Lord's infinite power and wisdom.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who knows in essence that sovereignty and yoga of Mine, he is harmonised by unfaltering yoga ; there is no doubt thereof.(7)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who knows in essence that sovereignty and yoga of Mine, he is harmonised by unfaltering yoga; there is no doubt thereof. (7)
+
+**एतां** this; **विभूतिं** sovereignty; **योगं** yoga; **च** and; **मम** of me; **यः** who; **वेत्ति** knows; **तत्त्वतः** by essence; **सः** he; **अविकं**-
+
+**पेन = न विकम्पते इति तेन** not, shakes, thus, by it; **योगेन** yoga; **युज्यते** is balanced; **न** not; **अत्र** here; **संशयः** doubt.
 </details>
 </details>
 
@@ -580,57 +699,37 @@ Whoever correctly knows these powers and emanations of mine, becomes possessed o
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.7।। जो मनुष्य मेरी इस विभूतिको और योगको तत्त्वसे जानता है अर्थात्
-दृढ़तापूर्वक मानता है, वह अविचल भक्तियोगसे युक्त हो जाता है; इसमें कुछ
-भी संशय नहीं है।
+॥10.7॥ जो मनुष्य मेरी इस विभूतिको और योगको तत्त्वसे जानता है अर्थात् दृढ़तापूर्वक मानता है, वह अविचल भक्तियोगसे युक्त हो जाता है; इसमें कुछ भी संशय नहीं है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.7।।***व्याख्या --*'एतां विभूतिं योगं च मम--एताम्'** सर्वनाम
-अत्यन्त समीपका लक्ष्य कराता है। यहाँ यह शब्द चौथेसे छठे श्लोकतक कही हुई
-विभूति और योगका लक्ष्य कराता है।
+॥10.7॥***व्याख्या --*'एतां विभूतिं योगं च मम--एताम्'** सर्वनाम अत्यन्त समीपका लक्ष्य कराता है। यहाँ यह शब्द चौथेसे छठे श्लोकतक कही हुई विभूति और योगका लक्ष्य कराता है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.7।। जो इस मेरी विभूति और योग को तत्त्व से जानता है; वह ब्रह्मज्ञान
-में निष्ठा प्राप्त करता है। इस श्लोक में प्रयुक्त इन दो शब्दों विभूति और
-योग का जो अर्थ सदैव बताया जाता है वह क्रमश भूतमात्र का विस्तार और
-ऐश्वर्य सार्मथ्य है। यद्यपि ये अर्थ सही हैं; तथापि वे इतने प्रभावी नहीं
-हैं कि पूर्व श्लोक में वर्णित सिद्धांत और इस श्लोक के साथ उसकी सूक्ष्म
-और सुन्दर संगति को व्यक्त कर सकें। सप्तर्षियों के माध्यम से समष्टि विश्व
-की अभिव्यक्ति ही परमात्मा की विभूति है जबकि चार मानस पुत्रों द्वारा
-सृष्ट जीव (व्यष्टि) के अनुभव का जगत् आत्मा का दिव्य योग है। व्यष्टि जीव
-के जगत् का अधिष्ठान आत्मा ही परमात्मा (ब्रह्म) है; जो सम्पूर्ण विश्व का
-आधार है। अत; यहाँ कहा गया है कि; जो पुरुष विभूति और योग इन दोनों को ही
-परमात्मा की दिव्य अभिव्यक्ति के रूप में साक्षात् जानता है; वही पुरुष
-अनन्त ब्रह्म का अपरोक्ष अनुभव करता है। उपर्युक्त विवेचन द्वारा पूर्व
-श्लोक में कथित सप्तर्षि तथा चार कुमारों की ब्रह्माजी के मन से उत्पत्ति
-हुई की उपयुक्तता को समझने में कठिनाई नहीं रह जाती। जब परमात्मा व्यष्टि
-और समष्टि मनों से अपने तादात्म्य को त्याग देता है; तब वह अपनी स्वमहिमा
-में ही प्रतिष्ठित होकर रमता है। समष्टि उपाधि के साथ तादात्म्य से वह
-ब्रह्म ईश्वर बन जाता है; और व्यष्टि के साथ संबंध से जीवभाव को प्राप्त हो
-जाता है। वेदान्त के इस अभिप्राय को समझना और उसी अनुभव में जीना ही
-अविकम्प योग है। इस योग से ही आत्मानुभूति में दृढ़ और स्थायी निष्ठा
-प्राप्त होती है। योग शब्द से कुछ ऐसा अर्थ समाज में प्रचलित हो गया था कि
-लोगों के मन में उसके प्रति भय व्याप्त हो गया था। गीता में; महर्षि व्यास;
-स्वयं भगवान् श्रीकृष्ण के मुखारविन्द से इस परिचित शब्द योग का अर्थ नए
-सन्दर्भ में इस प्रकार स्पष्ट करते हैं कि उसके प्रति व्याप्त आशंका
-निर्मूल हो जाती है और वह सबके लिए कल्याणकारक भी सिद्ध होता है। अविकम्प
-योग उतना ही अपूर्व है जितनी कि योग शब्द की विविध परिभाषायें हैं; जो गीता
-के पूर्वाध्यायों के विभिन्न श्लोकों में दी गयी हैं। गीता
-हिन्दूपुनरुत्थान की रचनात्मक क्रांति का वह एकमात्र धर्मग्रन्थ है; जिसका
-स्थान अन्य कोई ग्रन्थ नहीं ले सकता। आत्मस्वरूप के अखण्ड अनुभव में दृढ़ और
-स्थायी निष्ठा प्राप्त करने के लिए कौन सा निश्चित साधन है भगवान्
-श्रीकृष्ण अगले श्लोक में बताते हैं --
+॥10.7॥ जो इस मेरी विभूति और योग को तत्त्व से जानता है; वह ब्रह्मज्ञान में निष्ठा प्राप्त करता है। इस श्लोक में प्रयुक्त इन दो शब्दों विभूति और योग का जो अर्थ सदैव बताया जाता है वह क्रमश भूतमात्र का विस्तार और ऐश्वर्य सार्मथ्य है। यद्यपि ये अर्थ सही हैं; तथापि वे इतने प्रभावी नहीं हैं कि पूर्व श्लोक में वर्णित सिद्धांत और इस श्लोक के साथ उसकी सूक्ष्म और सुन्दर संगति को व्यक्त कर सकें। सप्तर्षियों के माध्यम से समष्टि विश्व की अभिव्यक्ति ही परमात्मा की विभूति है जबकि चार मानस पुत्रों द्वारा सृष्ट जीव (व्यष्टि) के अनुभव का जगत् आत्मा का दिव्य योग है। व्यष्टि जीव के जगत् का अधिष्ठान आत्मा ही परमात्मा (ब्रह्म) है; जो सम्पूर्ण विश्व का आधार है। अत; यहाँ कहा गया है कि; जो पुरुष विभूति और योग इन दोनों को ही परमात्मा की दिव्य अभिव्यक्ति के रूप में साक्षात् जानता है; वही पुरुष अनन्त ब्रह्म का अपरोक्ष अनुभव करता है। उपर्युक्त विवेचन द्वारा पूर्व श्लोक में कथित सप्तर्षि तथा चार कुमारों की ब्रह्माजी के मन से उत्पत्ति हुई की उपयुक्तता को समझने में कठिनाई नहीं रह जाती। जब परमात्मा व्यष्टि और समष्टि मनों से अपने तादात्म्य को त्याग देता है; तब वह अपनी स्वमहिमा में ही प्रतिष्ठित होकर रमता है। समष्टि उपाधि के साथ तादात्म्य से वह ब्रह्म ईश्वर बन जाता है; और व्यष्टि के साथ संबंध से जीवभाव को प्राप्त हो जाता है। वेदान्त के इस अभिप्राय को समझना और उसी अनुभव में जीना ही अविकम्प योग है। इस योग से ही आत्मानुभूति में दृढ़ और स्थायी निष्ठा प्राप्त होती है। योग शब्द से कुछ ऐसा अर्थ समाज में प्रचलित हो गया था कि लोगों के मन में उसके प्रति भय व्याप्त हो गया था। गीता में; महर्षि व्यास; स्वयं भगवान् श्रीकृष्ण के मुखारविन्द से इस परिचित शब्द योग का अर्थ नए सन्दर्भ में इस प्रकार स्पष्ट करते हैं कि उसके प्रति व्याप्त आशंका निर्मूल हो जाती है और वह सबके लिए कल्याणकारक भी सिद्ध होता है। अविकम्प योग उतना ही अपूर्व है जितनी कि योग शब्द की विविध परिभाषायें हैं; जो गीता के पूर्वाध्यायों के विभिन्न श्लोकों में दी गयी हैं। गीता हिन्दूपुनरुत्थान की रचनात्मक क्रांति का वह एकमात्र धर्मग्रन्थ है; जिसका स्थान अन्य कोई ग्रन्थ नहीं ले सकता। आत्मस्वरूप के अखण्ड अनुभव में दृढ़ और स्थायी निष्ठा प्राप्त करने के लिए कौन सा निश्चित साधन है भगवान् श्रीकृष्ण अगले श्लोक में बताते हैं --
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.7।। जो पुरुष इस मेरी विभूति और योग को तत्त्व से जानता है, वह पुरुष
-अविकम्प योग (अर्थात् निश्चल ध्यान योग) से युक्त हो जाता है, इसमें कुछ भी
-संशय नहीं है।।
+॥10.7॥ जो पुरुष इस मेरी विभूति और योग को तत्त्व से जानता है, वह पुरुष अविकम्प योग (अर्थात् निश्चल ध्यान योग) से युक्त हो जाता है, इसमें कुछ भी संशय नहीं है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जो पुरुष मेरी इस परमैश्वर्यरूप विभूतिको[३] और योगशक्तिको[४_७] तत्त्वसे जानता है,[५_७] वह निश्चल भक्तियोगसे युक्त हो जाता है—इसमें कुछ भी संशय नहीं है॥७॥  
+सम्बन्ध—भगवान्के प्रभाव और विभूतियोंके ज्ञानका फल अविचल भक्तियोगकी प्राप्ति बतलायी गयी, अब दो श्लोकोंमें उस भक्तियोगकी प्राप्तिका क्रम बतलाते हैं—
+
+[३]:पूर्वश्लोकमें जिसे बुद्धियोग कहा गया है; जिसके द्वारा प्रभाव और महिमा आदिके सहित निर्गुण-निराकारतत्त्वका तथा लीला, रहस्य, महत्त्व और प्रभाव आदिके सहित सगुण-निराकार और साकारतत्त्वका स्वरूप भलीभाँति जाना जाता है, ऐसे संशय, विपर्यय आदि दोषोंसे रहित ‘दिव्य बोध’ का वाचक यहाँ ‘भास्वता’ विशेषणके सहित ‘ज्ञानदीपेन’ पद है।
+
+[३]:इससे अर्जुन यह भाव दिखलाते हैं कि आपके वचनोंमें ऐसी माधुरी भरी है, उनसे आनन्दकी वह सुधाधारा बह रही है, जिसका पान करते-करते मन कभी अघाता ही नहीं। इस दिव्य अमृतका जितना ही पान किया जाता है, उतनी ही उसकी प्यास बढ़ती जा रही है। मन करता है कि यह अमृतमय रस निरन्तर ही पीता रहूँ।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.7॥ मेरी इस विभूति (संसार के जन्म कर्ता) और योग ऍश्वर्य को सार तक जानता है, वह अचल (भक्ति) योग में स्थिर हो जाता है, इसमें कोई शक नहीं ।
 </details>
 </details>
 

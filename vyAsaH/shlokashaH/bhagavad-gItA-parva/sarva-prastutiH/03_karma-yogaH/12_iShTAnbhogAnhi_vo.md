@@ -16,7 +16,7 @@ title = "12 इष्टान्भोगान्हि वो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/12_iShTAnbhogAnhi_vo.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 इष्टान्भोगान्हि वो देवा दास्यन्ते यज्ञभाविताः।  
 तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः॥3.12॥
@@ -24,7 +24,7 @@ title = "12 इष्टान्भोगान्हि वो"
 
 <details><summary>मूलम् - अभिनवगुप्तः</summary>
 
-इष्टान् भावान् हि वो
+इष्टान् भावान् हि वो  
 देवाः दास्यन्ते यज्ञभाविताः।  
 तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः॥3.12॥
 </details>
@@ -40,6 +40,7 @@ title = "12 इष्टान्भोगान्हि वो"
 ॥3.12॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.12॥ "ते देवा भावयन्तु वः" \[3।11\] इत्य्-उक्तस्य पोषणस्य प्रकारो,  
@@ -58,6 +59,7 @@ title = "12 इष्टान्भोगान्हि वो"
 इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 3.12 'Pleased by the sacrifice,' i.e., propitiated by the sacrifice, the gods, who have Me as their Self, will bestow on you the enjoyments you desire. Whatever objects are desired by persons keen on attaining release, the supreme end of human endeavour, all those will be granted by gods previously worshipped through many sacrifices. That is, whatever is solicited with more and more propitiation, all those enjoyments they will bestow on you.
@@ -77,6 +79,7 @@ title = "12 इष्टान्भोगान्हि वो"
 चोर **एव सः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Whoever enjoys the objects of enjoyment granted by them for the purpose of worshipping them, without giving them their due share in return - he is verily a thief.
@@ -94,6 +97,7 @@ Whoever enjoys the objects of enjoyment granted by them for the purpose of worsh
 तेन स्वात्म-पोषणम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 What is called 'theft' is indeed taking what belongs to another as one's own and using it for oneself, when it is really designed for the purpose of another.
@@ -138,6 +142,7 @@ What is called 'theft' is indeed taking what belongs to another as one's own and
 अपि तु निरय-गामित्वं च भविष्यतीत्य् अभिप्रायः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The purport is that such a person becomes unfit not only for the supreme end of human endeavour, but also will go down towards purgatory (Naraka).
@@ -160,6 +165,16 @@ Sri Krsna expands the same:
 <details><summary>Govindacharya</summary>
 
 'The devas, propitiated by sacrifice (yajña) will surely grant you all wished-for enjoyments. He is verily the thief who eats what is given by them without offering it to them.'
+
+Yajña-bhāvitāḥ=Honored or recognized by yajñas, i.e., worshipped. 'The devas, of whom I am the soul, shall confer on you whatever enjoyments you may pray for.' This means that whatever good you receive from them shall be such as would enable you to worship the devas again and again.
+
+If one should enjoy the gifts granted by them with the view that they may be worshipped by you in return, without offering to them beforehand, he is a thief indeed:
+
+Chaurya is larceny. Its definition is thus:—'It is the intention one forms that property which belongs to others, and for the use of which they have the right, is his own; and (by depriving them of the same, unlawfully) appropriates it to himself and lives by it.'
+
+Hence to an individual of this description, there is not only the forfeiture of the highest aspiration of man (moksha) but he will deserve a journey to the Infernum (niraya).
+
+The same subject is continued:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -353,6 +368,13 @@ Bhaktiyoga etc, one loses the अधिकार itself for purushartha.
 
 indicates the punishment will come in another life and so it cannot be refuted just because it is not seen here.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All the gods will be pleased with the Yajna-s you do and they will fulfill all your desired enjoyments. Any person, who enjoys the blessings bestowed by gods (By Bhagavaan Sri-Krishna, who is their Antharyaami), without offering the sacrifices to gods (in turn to Bhagavaan Sri-Krishna as Antharyaami) in Yajna-s, is certainly a thief.
+
+(it is the Supreme Lord Sriman-Narayana, the Supreme Lord of all gods, who is blessing us all with all our daily needs - food, water, air, heat, light etc..,. Anything that we enjoy without offering them to Him, will make us only thieves and we will be ending up in Naraka-loka, to go through that paapa-phalam. So, we all should at least say KrishNaarpaNam, before we eat, before we drink even water or give to charity etc.., ).
+</details>
 </details>
 
 </div>
@@ -363,90 +385,103 @@ indicates the punishment will come in another life and so it cannot be refuted j
 <details><summary>शङ्करः</summary>
 
 ॥3.12॥ **इष्टान्** अभिप्रेतान् **भोगान् हि वः** युष्मभ्यं **देवाः दास्यन्ते** वितरिष्यन्ति  
-स्त्री-पशु-पुत्रादीन् **यज्ञ-भाविताः** यज्ञैः वर्धिताः तोषिताः इत्य् अर्थः।  
-**तैः** देवैः **दत्तान्** भोगान् **अप्रदाय** अदत्त्वा  
-आनृण्यम् अकृत्वा इत्य् अर्थः **एभ्यः** देवेभ्यः **यः भुङ्क्ते**  
-स्वदेहेन्द्रियाण्येव तर्पयति **स्तेन एव** तस्कर एव **सः** देवादि-स्वापहारी॥  
-ये पुनः
-</details>
+स्त्री-पशु-पुत्रादीन् **यज्ञ-भाविताः** यज्ञैः वर्धिताः तोषिताः इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.12॥ **इष्टान्** अभिप्रेतान् **भोगान् हि वः** युष्मभ्यं **देवाः दास्यन्ते** वितरिष्यन्ति स्त्रीपशुपुत्रादीन् **यज्ञभाविताः** यज्ञैः वर्धिताः तोषिताः इत्यर्थः। **तैः** देवैः **दत्तान्** भोगान् **अप्रदाय** अदत्त्वा आनृण्यमकृत्वा इत्यर्थः **एभ्यः** देवेभ्यः **यः भुङ्क्ते** स्वदेहेन्द्रियाण्येव तर्पयति **स्तेन एव** तस्कर एव **सः** देवादिस्वापहारी॥ ये पुनः
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.12 'Yajna-bhavitah, being nourished, i.e. being satisfied, by
-sacrifices; devah, the gods; dasyante hi, will indeed give, will
-distribute; among vah, you; the istan, coveted; bhogan, enjoyments, such
-as wife, childeren and cattle. Sah, he; is eva, certainly; a stenah,
-thief, a stealer of the wealth of gods and others; yah, who; bhunkte,
-enjoys, gratifies only his own body and organs; with dattan, what
-enjoyable things have been given; taih, by them, by the gods; apradaya,
-without offering (these); hyah, to them, i.e. without repaying the d
-\[The three kinds of d-to the gods, to the rsis (sage), and to the
-manes-are repaid by satisfying them through sacrifices, celibacy
-(including study of the Vedas, etc.), and procreation, respectively.
-Unless one repays these ds, he incurs sin.\] to them.'
+3.12 'Yajna-bhavitah, being nourished, i.e. being satisfied, by sacrifices; devah, the gods; dasyante hi, will indeed give, will distribute; among vah, you; the istan, coveted; bhogan, enjoyments, such as wife, childeren and cattle.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.12॥ दूसरी बात यह भी है कि यज्ञद्वारा बढ़ाये हुए संतुष्ट किये हुए
-देवता लोग तुमलोगोंको स्त्री पशु पुत्र आदि इच्छित भोग देंगे। उन
-देवोंद्वारा दिये हुए भोगोंको उन्हें न देकर अर्थात् उनका ऋण न चुकाकर जो
-खाता है केवल अपने शरीर और इन्द्रियोंको ही तृप्त करता है वह देवताओंके
-स्वत्वको हरण करनेवाला चोर ही है।
+॥3.12॥ दूसरी बात यह भी है कि यज्ञद्वारा बढ़ाये हुए संतुष्ट किये हुए देवता लोग तुमलोगोंको स्त्री पशु पुत्र आदि इच्छित भोग देंगे।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.12॥ इतश् चाधिकृतेन कर्म कर्तव्यम् इत्याह **किञ्चेति।**
-कथम् अस्माभिर् भाविताः सन्तो देवा भावयिष्यन्त्य् अस्मान् इति तद् आह **इष्टान् इति।**
-यज्ञानुष्ठानेन पूर्वोक्त-रीत्या स्वर्गापवर्गयोर् भावे ऽपि कथं
-स्त्री-पशुपुत्रादि-सिद्धिर् इत्याशङ्क्य पूर्वार्धं व्याकरोति
-**इष्टानभिप्रेतान् इति।** पश्वादिभिश् च यज्ञानुष्ठान-द्वारा भोगो
-निवर्तनीयो ऽन्यथा प्रत्यवाय-प्रसङ्गाद् इत्य् उत्तरार्धं व्याचष्टे **तैरिति।**
-आनृण्यम् अकृत्वेत्य् अर्थः।  
-अथम् अर्थः देवानामृषीणां पितॄणां च यज्ञेन
-ब्रह्मचर्येण प्रजया च संतोषमनापाद्य  
-स्वकीयं कार्य-करण-संघातम् एव पोष्टुं
-भुञ्जानस्तस्करो भवतीति।
+॥3.12॥ इतश् चाधिकृतेन कर्म कर्तव्यम् इत्याह **किञ्चेति।** कथम् अस्माभिर् भाविताः सन्तो देवा भावयिष्यन्त्य् अस्मान् इति तद् आह **इष्टान् इति।** यज्ञानुष्ठानेन पूर्वोक्त-रीत्या स्वर्गापवर्गयोर् भावे ऽपि कथं स्त्री-पशुपुत्रादि-सिद्धिर् इत्याशङ्क्य पूर्वार्धं व्याकरोति **इष्टानभिप्रेतान् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+यक्ञत्तिऩाल् तिरुप्ति (विरुत्ति) अडैन्द तेवर्गळ् उङ्गळुक्कु स्त्रीगळ्, पसुक्कळ्, पुत्तिरर्गळ् मुदलिय इष्ट्ट पोगङ्गळै अळिप्पार्गळ्।
+
+</details>
+
+</details>
+
+  
+**तैः** देवैः **दत्तान्** भोगान् **अप्रदाय** अदत्त्वा  
+आनृण्यम् अकृत्वा इत्य् अर्थः **एभ्यः** देवेभ्यः **यः भुङ्क्ते**  
+स्वदेहेन्द्रियाण्येव तर्पयति **स्तेन एव** तस्कर एव **सः** देवादि-स्वापहारी॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sah, he; is eva, certainly; a stenah, thief, a stealer of the wealth of gods and others; yah, who; bhunkte, enjoys, gratifies only his own body and organs; with dattan, what enjoyable things have been given; taih, by them, by the gods; apradaya, without offering (these); hyah, to them, i.e. without repaying the d \[The three kinds of d-to the gods, to the rsis (sage), and to the manes-are repaid by satisfying them through sacrifices, celibacy (including study of the Vedas, etc.), and procreation, respectively. Unless one repays these ds, he incurs sin.\] to them.'
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उन देवोंद्वारा दिये हुए भोगोंको उन्हें न देकर अर्थात् उनका ऋण न चुकाकर जो खाता है केवल अपने शरीर और इन्द्रियोंको ही तृप्त करता है वह देवताओंके स्वत्वको हरण करनेवाला चोर ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पश्वादिभिश् च यज्ञानुष्ठान-द्वारा भोगो निवर्तनीयो ऽन्यथा प्रत्यवाय-प्रसङ्गाद् इत्य् उत्तरार्धं व्याचष्टे **तैरिति।** आनृण्यम् अकृत्वेत्य् अर्थः। अथम् अर्थः देवानामृषीणां पितॄणां च यज्ञेन ब्रह्मचर्येण प्रजया च संतोषमनापाद्य  
+स्वकीयं कार्य-करण-संघातम् एव पोष्टुं भुञ्जानस्तस्करो भवतीति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द तेवर्गळाल् अळिक्कप्पट्ट पोगङ्गळै अवर्गळुक्कु अळिक्कामल् अदावदु कडऩैत् तीर्क्कामल् ऎवऩ् तऩ् तेहत्तै युम् इन्दिरियङ्गळैयुम् तिरुप्ति सॆय्गिऱाऩो अवऩ् तेवर् मुदलाऩोर्गळुडैय सॊत्तैप् पऱित्तुगॊण्ड तिरुडऩे।
+
+</details>
+
+</details>
+
+  
+ये पुनः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् ऎवर्गळ् :
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥3.12॥ किंच इष्टान् पुत्रपश्वादीन्वो युष्मभ्यम्।  
-एभ्यो
-देवेभ्यस् तद् दत्तानेव व्रीहि-पश्वाज्यादीनप्रदायादत्त्वा देवतोद्देशेन
-द्रव्यत्यागात्मकं यागं नित्य-नैमित्तिकरूपं
-वैश्वदेवाग्निहोत्रजातेष्ट्यादिरूपमकृत्वेत्यर्थः।  
-अदत्त्वा यो भुङ्क्ते स
-स्तेन एव।
+एभ्यो देवेभ्यस् तद् दत्तानेव व्रीहि-पश्वाज्यादीनप्रदायादत्त्वा देवतोद्देशेन द्रव्यत्यागात्मकं यागं नित्य-नैमित्तिकरूपं वैश्वदेवाग्निहोत्रजातेष्ट्यादिरूपमकृत्वेत्यर्थः।  
+अदत्त्वा यो भुङ्क्ते स स्तेन एव।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.12॥ किंच ते देवा यज्ञैर् वर्धिता वो युष्मभ्यं इष्टान् भोगान्
-स्त्री-पुत्र-पशु-स्वर्णादीन् वितरिष्यन्ति।  
-यस् तु
-तैर्देवैर्दत्तान्भोगानेभ्यो देवेभ्यो ऽदत्त्वा आनृण्यम् अकृत्वा
-स्वदेहादीन्येव तर्पयति स तस्कर एव देवादि-स्वापहारी।
+॥3.12॥ किंच ते देवा यज्ञैर् वर्धिता वो युष्मभ्यं इष्टान् भोगान् स्त्री-पुत्र-पशु-स्वर्णादीन् वितरिष्यन्ति।  
+यस् तु तैर्देवैर्दत्तान्भोगानेभ्यो देवेभ्यो ऽदत्त्वा आनृण्यम् अकृत्वा स्वदेहादीन्येव तर्पयति स तस्कर एव देवादि-स्वापहारी।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.12॥ न केवलं पारत्रिकम् एव फलं यज्ञात् किंत्वेहिकमपीत्याह
-इष्टानभिलषितान् भोगान् पश्वन्न हिरण्यादीन् वो युष्म-भयं देवा दास्यन्ते
-वितरिष्यन्ति।  
+॥3.12॥ न केवलं पारत्रिकम् एव फलं यज्ञात् किंत्वेहिकमपीत्याह इष्टानभिलषितान् भोगान् पश्वन्न हिरण्यादीन् वो युष्म-भयं देवा दास्यन्ते वितरिष्यन्ति।  
 हि यस्मात् यज्ञैर्भावितास् तोषितास् ते।  
-यस्मात्तेः
-ऋणवद् भवद्भ्योः दत्ता भोगास् तस्मात्तैर्देवैर्दत्तान्भोगानेभ्यो
-देवेभ्यो ऽप्रदाय यज्ञेषु देवोद्देशेनाहुतीरसंपाद्य यो भुङ्क्ते
-देहेन्द्रियाण्येव तर्पयति स्तेन एव तस्कर एव स देवस्वापहारी
-देवर्णान-पाकरणात्।
+यस्मात्तेः ऋणवद् भवद्भ्योः दत्ता भोगास् तस्मात्तैर्देवैर्दत्तान्भोगानेभ्यो देवेभ्यो ऽप्रदाय यज्ञेषु देवोद्देशेनाहुतीरसंपाद्य यो भुङ्क्ते देहेन्द्रियाण्येव तर्पयति स्तेन एव तस्कर एव स देवस्वापहारी देवर्णान-पाकरणात्।
 </details>
 
 <details><summary>रामरायः - १२</summary>
@@ -485,6 +520,12 @@ Unless one repays these ds, he incurs sin.\] to them.'
 <details><summary>Mahadeva Sastri</summary>
 
 "Nourished by the sacrifice, the Gods shall indeed bestow on you the enjoyments ye desire." Whoso enjoys—without offering to Them—Their gifts, he is verily a thief.
+
+Pleased with your sacrifices, the Gods shall bestow on you all enjoyments, including women, cattle, children, &c. He who enjoys what is given by Gods, i.e., he who gratifies the cravings of his own body and senses[^ms_3_12_1] without discharging the debt due to the Gods, is a thief indeed, a robber of the property of the Gods, &c.
+
+[^ms_3_12_1]: i. e., he who is bent upon feeding his own body and senses without satisfying the Gods, the Rishis and the Pitris respectively by sacrifice, by the study of the sacred scriptures, and by offspring.
+
+On the other hand,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -513,6 +554,27 @@ Unless one repays these ds, he incurs sin.\] to them.'
 स स्तेनः तस्कर एव भवतीत्यर्थः ।  
 देवर्षिपितृभ्यो विभागशः स्वस्व-भाग-प्रदानान्तरं भुञ्जानस्य पापाभावं प्रकटयति-
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१२ ॥ अमृतमिति । अमृतत्वेन मन्वादिभिः परिभाषितमित्यर्थः । पञ्चयज्ञैरिति । देवर्षिपितृभूतममुष्ययज्ञैर्देवार्चनस्वाध्यायतर्पणश्राद्धवैश्वदेवबलिभिक्षाप्रदानातिथिसत्काररूपैरित्यर्थः । इदमिति । इदंपदेन यज्ञशिष्टाशिन इति पदस्थयज्ञपदं बोध्यम्-उपलक्षणमिति । अवश्यकर्तव्यत्वरूपेण बोधकमित्यर्थः । केषामित्यपेक्षायामाह-पञ्चत्यादि । अनुष्ठेयानीति चेति । चो हेत्वर्थे ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+हि = किञ्च-यज्ञ भाविता यज्ञवर्धिता यज्ञतोषिता देवा वो युस्मभ्यम्, इष्टान् शुभान् अभिलषितान् वा भोगान् धनस्त्रीपशुपुत्रादीन् दास्यन्ते वितरिष्यन्ति । तै दैवै र्दत्तान् भोगान् धनादीन् एभ्यो देवेभ्योऽप्रदाय पूजनादिना यज्ञेन प्रदानमकृत्वा आनृण्यम् अकृत्वा यो भुङ्क्ते स्वदेहेन्द्रियाणि एव तर्पयति,
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तैर्देवैर्दत्तान्भोगान् एभ्यो देवेभ्यः अप्रदाय अदत्त्वा यः स्वयं भुङ्क्ते स स्तेनः तस्कर एव देवस्वापहारित्वादित्यर्थः ।  
+यद्येवम्, विद्यमानं सर्वमप्यन्नादि भोग्यजातं देवस्वमेवेति तत्सर्वे देवेभ्यः प्रदाय स्वयं कथं देहधारणं कुर्यादित्याह— यज्ञाः पञ्च महायज्ञाः देवयज्ञः पितृयज्ञो भूतयज्ञो मनुष्ययज्ञो ब्रह्मयज्ञ इति। एतान्देवयज्ञादीनिर्वर्त्य तदवशिष्टांशेनामृताख्येन देहधारणं कुर्वन्तः सन्तः सत्पुरुषाः सर्वैः किल्बिषैः पञ्चसूनाकृतैः पापैर्मुच्यन्ते। पञ्च सूनाश्च स्मृतावुक्ताः—ऽकण्डनी पेषणी चुल्ली उदकुम्भी च मार्जनी। पञ्च सूना गृहस्थस्य ताभिः स्वर्गे न विन्दति॥ पञ्चसूनाकृतं पापं पञ्चयज्ञैर्व्यपोहतिऽ इति। एवमन्वयमुखेन यज्ञशिष्टाशनस्यावश्यकत्वमुक्त्वा व्यतिरेकमुखेनापि तदाह—भुञ्जत इति। ये तु आत्मकारणादात्मभोजनार्थमेव पचन्ति न तु वैश्वदेवादियज्ञार्थम्, ते पापा दुराचाराः अघमेव केवलं भुञ्जते; ऽकेवलाघो भवति केवलादीऽ इत्यादिश्रुतेः। इति प्रजापतिरुवाचेति योजना ॥ एवं यज्ञशिष्टाशनस्यावश्यकत्वाद्यज्ञादिकर्म कर्तव्यमित्युक्तम् । इदानीं जगच्चक्रप्रवृत्तिहेतुत्वेनापि कर्म कर्तव्यमित्याह त्रिभिः—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तदर्थं विष्णुप्रीत्यर्थं कर्म समाचर सम्यक् आचर ।  
+इष्टानिति । देवाः इंद्रादयः यज्ञभाविताः संतः यज्ञैः भाविताः यज्ञभाविताः तोषिताः संतः वः युष्मभ्यं वृष्ट्यादिद्वारेण भोगान् पश्वन्नहिरण्यादीन् दास्यंते । हि यस्मात् यः पुरुषः देवैः दत्तान् अन्नादिभोगान् येभ्यः देवेभ्यः पंचयज्ञादिभिः
 </details>
 </details>
 
@@ -534,6 +596,59 @@ Unless one repays these ds, he incurs sin.\] to them.'
 <details><summary>Subba Rau</summary>
 
 “For, propitiated by sacrifices the gods will confer on you the desired blessings; (but) he is verily a thief who eats without offering to them what they have given.”
+
+A. Now Brahma commends the worshipper.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव स इत्यत्र एभ्यः देवेभ्यः अप्रदाय अदत्त्वा ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+पर्जन्यशब्देनादित्यमात्रविवक्षयां ‘मेघचक्राभिमानी च पर्जन्यः’ इत्युत्तरभाष्यानानुगुण्यादाह– अत्र पर्जन्य इति ॥ वक्ष्यतीति ॥ अत्रैवाध्यायेऽग्रिमग्रन्थ इति शेषः । ननु यज्ञस्य कथं पर्जन्यान्नत्वं? चर्व्यत्वाभावादित्यत आह– पर्जन्योपभोग्यत्वादिति ॥ ननु पर्जन्यस्य यज्ञादुत्पत्यभावात् कथं तयोर्जन्यजनकता? इत्यत आह– उपभुक्तेन चेति ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ अत्रेतीति॥ वर्णाश्रमोचितकर्मणः कर्तव्यत्व इत्यर्थः । ‘मेघचक्राभिमानी च पर्जन्यः’ इत्युत्तरभाष्यानुसारेण ‘मेघः’ इत्युक्तम् ॥ इति वक्ष्यतीति ॥ अनुपदमेवेति शेषः । तथा च परित्यागरूपक्रियायाः पर्जन्योपभोग्यत्वमयुक्तमिति भावः । ‘पर्जन्येनाद्यते’ इति पर्जन्यान्नमिति व्युत्पत्तिमभिप्रेत्य व्याचष्टे– पर्जन्योपभोग्यत्वादिति ॥ ननु पर्जन्योपभोग्यत्वेऽपि कथं पर्जन्यकारणत्वम्? इत्यत आह– उपभुक्तेन चेति ॥ तस्य पर्जन्यस्य, ‘यद्बलाद्’ इत्यस्योपचयादित्यर्थः । पर्जन्यत्वम् पर्जन्यपदम् ॥ स यज्ञ इति ॥ पर्जन्यपदप्राप्तिहेतुभूतो यज्ञ इत्यर्थः । चक्रमापाद्यमिति ॥ ‘अन्नाद् भवन्ति’ इत्याद्युक्तक्रमेण सम्पाद्यमित्यर्थः । आपाद्यस्यैवेति ॥ ‘यज्ञाद् भवति’ इत्यापाद्यचक्रस्यैवेत्यर्थः । मूलं योजयति– आपाद्ये चेति ॥ सम्पाद्ये, ‘चक्रे’ इति शेषः । अत इति कोऽर्थ इति ॥ ‘अतस्त्वयाऽपि कर्म कर्तव्यम्’ इत्यत्र हेतुत्वेनोक्तस्य ‘अतःशब्दस्य कोऽर्थः’ इत्यर्थः ॥ चक्रप्रवृत्तीति ॥ त्वयाऽपि कर्म कृतं चेत् तेनापि यज्ञादिद्वारा चक्रप्रवृत्तिर्भविष्यतीति भावः ॥ कर्मत्वादिति ॥ चक्रप्रवृत्तिरूपफलं भविष्यतीति बुद्ध्या कर्म न कर्तव्यम् । किं नाम? पर्जन्यकृतकर्मणा त्वया क्रियमाणकर्मणः कर्मत्वेन साम्यात् त्वयाऽपि कर्म कर्तव्यमित्यर्थः ॥ पर्जन्योत्पत्त्यसम्भवे-नेति ॥ अत्र हि पर्जन्यशब्देन देवताऽभिप्रेता । तथैव पूर्वं शङ्कितत्वात् । तथा चेदानीन्तनेना-स्मदादिकर्मणा देवतोत्पत्त्यसम्भवेन ‘यज्ञाद् भवति पर्जन्यः’ इत्यस्यायोगाच्चक्राप्रवृत्तिरित्यर्थः ।
+
+ननु न चक्राप्रवृत्तिः । यथा पर्जन्यकृतयज्ञेन पर्जन्यस्य पर्जन्यत्वं जातम्, एवस्मत्कृत-यज्ञेनाप्यस्माकं पर्जन्यत्वं भविष्यति । तथा च ‘यज्ञाद् भवति पर्जन्यः’ इत्यस्य सम्भवेन युक्ता चक्रप्रवृत्तिरिति चेत्, तत्राऽह– न हीति ॥ कर्मकारिणः कर्मकर्तारः । तस्य नियताधिकारि-साध्यत्वादिति भावः । कर्मत्वसामान्येन कर्मत्वसाम्येन ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ अत्रेत्यनुवर्तत इति । वर्णाश्रमोचितकर्मणः सर्वथा कर्तव्यत्वे जगच्चक्रप्रवर्तकत्वरूपं हेतुम् अर्थवादहेतोरन्यम् आह गीताकार इति भाष्यं योजनीय-मिति भावः । ‘पर्जन्यादन्नसम्भवः । यज्ञाद् भवति पर्जन्यः’ इति गीतायां पर्जन्यशब्देन आदित्यमात्रविवक्षायां ‘मेघचक्राभिमानी पर्जन्यः’ इत्युत्तरभाष्यानानुगुण्यादाह– अत्र पर्जन्य इति ॥ ‘पर्जन्यौ रसदब्देन्द्रौ’ इत्यादिलौकिकप्रसिद्ध्या, ‘स्वगोभिर्भोक्तुमारेभे पर्जन्यः काल आगतः’ इत्यादिवैदिकप्रसिद्ध्या च, मेघादित्ययोः प्रतीतेरुभावपि विवक्षितावित्यर्थः । तत्र तथासति । ‘आदित्यस्य’ इत्यस्य ‘यज्ञः कारणत्वेनोच्यते’ इत्यनेन सम्बन्धः । पूर्वकालवर्तिन एव कारणत्वाद् यज्ञस्य पश्चात्तनस्य न कारणत्वं युक्तमिति भावः । पर्जन्यान्नत्वं, तत्कारणत्वं चोपपादयितुमाह– यद्यपीति ॥ अत्र गीताभाष्ययोः । पर्जन्योपभोग्यत्वाद् यत्र यज्ञे पर्जन्यो देवता तत्र दत्तस्य हविषः पर्जन्योपभोग्यत्वादित्यर्थः ।
+
+॥ देवतात्मा प्राप्तदेवपदः ॥ पर्जन्यत्वं पर्जन्यपदम् ॥ अत्र ‘यज्ञाद् भवति पर्जन्यः’ इत्यत्र । विवक्षायाः फलोक्तिः– तथा सतीति ॥ मुख्य एवेति ॥ पूर्वत्र तु बलाद्युपचयद्वारा गौण उद्भवः कल्प्य इति भावः । ‘पूर्वयज्ञविवक्षायाम्’ इत्यनन्तरं ‘चक्रप्रवेशः’ इत्यतः पूर्वं भाष्येऽपेक्षितमध्याहरति– तस्येति ॥ ‘इति शेष’ इत्यन्वयः । कृतचोद्यपरिहारस्फोरणाया-ध्याहृतस्य ‘तस्य’ इत्यस्यार्थमाह– पर्जन्यपदप्राप्तिहेतोर्यज्ञस्येति ॥ भाष्य एव ‘तस्य’ इति पाठ इति पक्षस्तु टीकाऽननुगुणः । तदा पर्जन्येन स्वपदप्राप्तये यदा यज्ञोऽनुष्ठीयते तदा । ‘तत्’ इत्यस्यार्थः– चक्रमिति ॥ जगच्चक्रमित्यर्थः । ‘हि’शब्दं व्यत्यस्य संयोजयन्नपेक्षितं पूरयति– आपाद्यं ह्यत्र विवक्षितमिति ॥ आपादितं पर्जन्यानुष्ठितम् ।
+
+‘कर्मविधये’ इत्येतद् ‘हि’शब्दमनुवर्तयन्नवतारयति– कुत इति ॥ ‘उच्यते’ इति शेष-पूरणम् । उपपादयति– यदीति ॥ अन्यथा विहितकर्माकरणे । तद्विघातः जगच्चक्रप्रवृत्ति-विघातः । ‘त्वया कृतो भविष्यति’ इति शेषः । त्वया अर्जुनोपलक्षितेनाधिकारिणा । कर्मविधिः कर्मविधानम् । आपाद्ये अनुष्ठेये चक्रे । ‘यज्ञव्यक्तिविशेषस्य’ इत्येतद्विवरणं– पर्जन्येति ॥ कर्मविधानानुपयोगित्वान्न चक्रे प्रवेश इत्युक्तोेपयोगं शङ्कते– प्राक् पर्जन्येनेति ॥ ‘यज्ञादिद्वारा’ इत्यत्र आदिशब्देन पर्जन्यादिग्रहणम् । पर्जन्योत्पत्त्यसम्भवेनेति ॥ कार्यत्वस्य पश्चात्तनत्वरूपत्वादिति भावः । पर्जन्योद्भवो नाम पर्जन्यत्वप्राप्तिः । स च प्रकृते न सम्भवतीत्याह– न हीति ॥ द्वितीयं ‘कर्मत्वात््’ इति द्वितीयपक्षम् । मात्रपदतात्पर्यमाह– फलेति ॥ क्लेशरूपत्वादिति ॥ फलरहितत्वादेवेति भावः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ अत्रेत्यनुवर्तत इति ॥ तदर्थस्तु प्रागुक्त एवेति भावः ॥ प्राचीनस्यापि चक्रप्रवेशमाशङ्कते– प्राक् पर्जन्येनेति ॥ स्वकीयमिति ॥ ‘स्वकीयमुदकं नद्यः समुद्रे नैव जानते । वायुस्तु तत् पृथग् ज्ञात्वा मेघे कृत्वा प्रवर्षति’ इति स्मृतावुच्यत इत्यर्थः ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ अत्र पर्जन्य इति । ‘मेघचक्राभिमानी च पर्जन्य’ इत्युत्तर-भाष्यानुरोधान्मेघ इत्युक्तम् । ननु ‘यज्ञः पर्जन्यान्नत्वात्’ इत्यादिना ‘मेघचक्राभिमानी च पर्जन्यः’ इत्यादिना च मुख्यमेव पर्जन्यस्य भवनं प्रतिपाद्यते । अतः कथं ‘प्रकारान्तरेण’ इत्युक्तम्? इत्यत आह– प्राक्पर्जन्यस्येति ।
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+तस्मिन्नेवार्थे तदुत्तरं प्रघट्टकमवतारयति– हेत्वन्तर-मिति ॥ ननु पूर्वसिद्धदेवताया एव यज्ञोद्देश्यत्वात् कथं यज्ञात् पर्जन्यो भवति ? इत्यत आह– यज्ञ इति ॥ आहुतिरूपत्वात् तदन्नत्वात् तत्कारणमुच्यते । न तु तज्जनकत्वा-दित्यर्थः । ननु पर्जन्यपदप्रापकतत्कृतपूर्वयज्ञविवक्षया ‘यज्ञाद्भवति पर्जन्यः’ इत्याद्युक्तिः किं न स्यात् ? इत्यत आह– पूर्वेति ॥ न ह्यर्जुनादिभिः सर्वै पर्जन्यपदप्रापकयज्ञः क्रियते । अतस्तस्य चक्रप्रवेशाभावप्रसङ्गान् नासौ ‘यज्ञाद्भवति पर्जन्यः’ इत्यत्र विवक्षित इत्यर्थः । ननु यज्ञत्वेन पर्जन्यपदकारणतत्कृतपूर्वयज्ञसमानजातीयत्वादिदानीन्तनसर्वपुरुषानुष्ठेय-यज्ञस्य सामान्यतः, स चक्रप्रविष्टः किं न स्यात् ? इत्यत आह– तद्धीति ॥ तच्चक्रं कर्मविध्युपयोग्येवापाद्यम् । नतु पर्जन्यपदकारणस्यार्जुनाद्यनुष्ठेययज्ञत्वसाम्यमात्रेणेदानीं चक्रमापाद्यम् । अर्जुनाद्यनुष्ठितयज्ञेन पर्जन्यादिद्वारा भूतोद्भवाभावात्, तदभावे भूत-विनाशाभावाच्च । न कर्मविध्युपयोग्येवंविधचक्रकरणमिति भावः ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+उत्तरप्रघट्टकं तत्रोदाहरति– हेत्वन्तरमिति ॥ यज्ञोद्देश्य-पर्जन्यस्य कथं यज्ञादुद्भवः ? इत्यत आह– यज्ञ इति ॥ पर्जन्यपदप्रापकयज्ञोऽत्र तत्कारणतयोच्यते इति किं न स्यात् ? इत्यत आह– पूर्वेति ॥ तदा तस्य चक्रप्रवेश आसीदेवेत्यत आह–तद्धीति ॥ तच्च कर्मविध्युपयोगितयैवापाद्यम् । न त्वितिहासरूपेण कथने कर्मविधिर्भवतीत्यर्थः । पर्जन्यकृतकर्मणा चक्रप्रवेशो जातः । अतस्त्वयाऽपि कर्म कार्यमिति कर्मविध्युपयोग इत्यत आह– नत्विति ॥ पर्जन्यकर्मण एव चक्रप्रवर्तकत्वे नेदानीं कर्म कार्यम् । न हीष्टानिष्टप्राप्तिपरिहारसाधनतावबोधं विना कर्मतामात्रेण कर्मणि प्रवृत्तिरित्यर्थः ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+इष्टान् भोगान् पश्वन्नहिरण्यादीन् वो युष्मभ्यं देवा दास्यन्ते, हि यतो यज्ञैर्भाविताः = तोषितास्ते यतस्तैरृणवद्भवद्भ्यो दत्ता भोगाः, तस्मात् तेभ्यो देवेभ्यो प्रदाय यज्ञादौ देवोद्देशेनाहुत्यादिकमदत्वा यो भुङ्क्ते देहेन्द्रियाण्येव तर्पयति स्तेन एव सः देवस्वापहारी देवर्णानपाकरणात्।
 </details>
 </details>
 
@@ -585,23 +700,12 @@ Unless one repays these ds, he incurs sin.\] to them.'
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥3.12॥ इष्टानिति। तैर्वृष्ट्यादिना दत्तानन्नादीन् अप्रदाय एभ्यो यो
-भुङ्क्ते स स्तेन एवेति जायमानो वै ब्राह्मणस्त्रिभिः ऋणवाञ्जायतेः ()
-ब्रह्मचर्येणर्षिभ्यो यज्ञेन देवेभ्यः प्रजाभिः पितृभ्य एष वानृणः इति
-श्रुतेस्त्रयाणामृणी चायमित्यतस्तैः पूर्वमृणं प्रदत्तवांस्तेभ्यः पुनर्न
-प्रत्ययेच्चोर एवेति तदनिवेदने दोष उक्तः।
+॥3.12॥ इष्टानिति। तैर्वृष्ट्यादिना दत्तानन्नादीन् अप्रदाय एभ्यो यो भुङ्क्ते स स्तेन एवेति जायमानो वै ब्राह्मणस्त्रिभिः ऋणवाञ्जायतेः () ब्रह्मचर्येणर्षिभ्यो यज्ञेन देवेभ्यः प्रजाभिः पितृभ्य एष वानृणः इति श्रुतेस्त्रयाणामृणी चायमित्यतस्तैः पूर्वमृणं प्रदत्तवांस्तेभ्यः पुनर्न प्रत्ययेच्चोर एवेति तदनिवेदने दोष उक्तः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥3.12॥ ननु श्रेयसोऽनेकरूपत्वात्किल्ँ लक्षण श्रेयःप्राप्तिर्भविष्यतीत्याह
-इष्टानिति। वो युष्मभ्यं यज्ञभाविता देवा इष्टान् भोगान्
-वृष्ट्यादिकरणेनान्नाद्दीन् दास्यन्ते। यद्वा वो युष्मभ्यं इष्टान्
-यदेवेष्टं भवताम्। भगवत्सेवौपयिकबलाद्यर्थकान्नादिसम्पत्त्यर्थं
-वृष्ट्यादिकं करिष्यन्तीत्यर्थः। ननु तैरेवान्नं देयं चेत्तदा तेभ्यः
-किमस्य यागकरणेन इत्यत आह तैरिति। तैर्दत्तान् अन्नादीन्
-एभ्यस्तद्दातृभ्योऽप्रदाय अदत्त्वा यो भुङ्क्ते भोगं करोति स स्तेन एव चोर
-एवेत्यर्थः।
+॥3.12॥ ननु श्रेयसोऽनेकरूपत्वात्किल्ँ लक्षण श्रेयःप्राप्तिर्भविष्यतीत्याह इष्टानिति। वो युष्मभ्यं यज्ञभाविता देवा इष्टान् भोगान् वृष्ट्यादिकरणेनान्नाद्दीन् दास्यन्ते। यद्वा वो युष्मभ्यं इष्टान् यदेवेष्टं भवताम्। भगवत्सेवौपयिकबलाद्यर्थकान्नादिसम्पत्त्यर्थं वृष्ट्यादिकं करिष्यन्तीत्यर्थः। ननु तैरेवान्नं देयं चेत्तदा तेभ्यः किमस्य यागकरणेन इत्यत आह तैरिति। तैर्दत्तान् अन्नादीन् एभ्यस्तद्दातृभ्योऽप्रदाय अदत्त्वा यो भुङ्क्ते भोगं करोति स स्तेन एव चोर एवेत्यर्थः।
 </details>
 </details>
 
@@ -611,10 +715,220 @@ Unless one repays these ds, he incurs sin.\] to them.'
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥3.12॥ एतदेव स्पष्टीकुर्वन्कर्माकरणे दोषमाह **इष्टानिति।**
-यज्ञैर्भाविताः सन्तो देवा वृष्ट्यादिद्वारेण वः युष्मभ्यं भोगान्दास्यन्ति
-हि। अतो देवैर्दत्तानन्नादीनेभ्यो देवेभ्यः पञ्चयज्ञादिभिरदत्त्वा यो
-भुङ्क्ते स तु चोर एव ज्ञेयः।
+॥3.12॥ एतदेव स्पष्टीकुर्वन्कर्माकरणे दोषमाह **इष्टानिति।** यज्ञैर्भाविताः सन्तो देवा वृष्ट्यादिद्वारेण वः युष्मभ्यं भोगान्दास्यन्ति हि। अतो देवैर्दत्तानन्नादीनेभ्यो देवेभ्यः पञ्चयज्ञादिभिरदत्त्वा यो भुङ्क्ते स तु चोर एव ज्ञेयः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/03_karma-yogaH/12_iShTAnbhogAnhi_vo.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+एतद् एव स्पष्टीकुर्वन् कर्माकरणे दोषम् आह इष्टान् इति । तैर् दत्तान् वृष्ट्य्-आदि-द्वारेणान्नादीन् नादीन् उत्पादेत्य् अर्थः । एभ्यो देवेभ्यः पञ्च-महा-यज्ञादिभिर् अदत्त्वा यो भुङ्क्ते, स तु चौर एव ॥१२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एतद् एव विशदयन् कर्मानुष्ठानेन दोषम् आह इष्टान् इति । पूर्व-भावित-मद्-अङ्ग-भूता देवा वो युष्मभ्यम् इष्टान् मुमुक्षु-काम्यान् उत्तरोत्तर-यज्ञापेक्षान् भोगान् दास्यन्ति वृष्ट्य्-आदि-द्वारा व्रीह्य्-आदीन् उत्पाद्येत्य् अर्थः । स्वार्चनार्थं तैर् देवैर् दत्तांस् तान् भोगान् एभ्यः पञ्च-यज्ञादिभिर् अप्रदाय केवलात्म-तृप्ति-करो यो भुङ्क्ते स स्तेनश् चौर एव । देवस् तान्य् अपहृत्य तैर् आत्मनः पोषात् । चौरो भूपाद् इव स यमाद् दण्डम् अर्हति पुमर्थानर्हः ॥१२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/03_karma-yogaH/12_iShTAnbhogAnhi_vo.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+उक्तार्थं दृढीकुर्वंस्तस्याकर्तुर्दोषमाह-इष्टानिति। यज्ञैर्भाविता देवा युष्मभ्यमिष्टान्भोगान्हि निश्चितं दास्यन्ते । यस्तैर्देवैर्दत्तान्भोगानैभ्यो देवेभ्योऽप्रदाय बलिवैश्वदेवाग्निहोत्राद्यकरणेनादत्त्वा यो भुंङ्क्ते स स्तेन एव, स चौरवद्दण्ड्य इति भावः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+इष्टान् कामान् हि वो देवा दास्यन्ते यज्ञभाविताः । तैर् दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः ॥
+
+इष्टान् कामान् इति । पूर्वार्धेन पूर्वश्लोकानुवादः । तैर् देवैर् दत्तात् भोगान् यो भुङ्क्ते तेभ्यो ऽदत्त्वा तान् उद्दिश्य यागम् अकृत्वा स्तेन एव सः । कर्तव्यम् अकुर्वन् प्रत्यवैतीत्य् अर्थः ॥ १२ ॥
+
+१. पुरीवाच २. प्रसाष्यधमेषवोस्तिष्टकामधुक् ३. प्रजा ४. सृष्ट्र्वेवाच ५. वै पुष्माकमिष्ट^ ६. कामां ... कमधुगित्याह ७. भूता ८. भावयन्त ९. विधूत्पायोतयत १०. देवान् ११. योनयन्तु १२. ^मवर्गर्थेनोपवंर्गप्राप्स्य १३. ... कुर्वतोनिप्रार्थमाह १४. तेर्दत्तानप्रदाषेभ्यो ये भूङ्क्ते १५. पूर्वार्द्धेनुवादैस्तेर्देवदत्तान् १६. भुक्ते १७. ... मकुर्वत्पत्प्रवेतीत्पर्थः
+
+ये तु पुनः ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+कर्म'अकरणे'दोषमाह
+
+यज्ञैःभावितादेवाःयुष्मध्वंइष्टान्भोगान्दास्यन्ति।
+
+देवैःदत्तान्अन्नादीन्देवेभ्योयज्ञादिभिःअप्रदाययोभुङ्क्तेसःचोरएव!
+
+इष्टान्-अभिलषितान्
+
+भोगान्-पशुअन्नहिरण्यादिऐहिकान्
+
+वः-युष्मभ्यं
+
+देवाः
+
+दास्यन्ति-वितरिष्यन्ति
+
+हि-निश्चयेन
+
+यज्ञभाविताः-यज्ञैःभाविताः
+
+भाविताः=तोषिताः
+
+दत्तान्-ऋणवत्भवद्भ्यःदत्तान्
+
+देवेभ्यो-एभ्यो
+
+अप्रदाय-बलिवैश्वदेवआदिअकरणेनअदत्त्वा
+
+यः
+
+भुङ्क्ते-देहमेवतर्पयति
+
+सः-देवस्वापहारी
+
+स्तेनःएव-चोरःएव
+
+Devas pleased by sacrifices will give you the enjoyments of your choice.
+
+He is a thief who enjoys these pleasures without being thankful as he misappropriated the wealth.
+
+......  ......  ...... ......
+
+How to express thanks ? It's through producing Dharmic children to make manes happy ,through learning vedic texts to please the Rishis and through sacrifice to please the Devas ….
+
+यज्ञभाविताःbeing satisfied by sacrifices
+
+देवाःthe gods
+
+दास्यन्तेहिwill indeed give
+
+वःyou
+
+इष्टान्भोगान्coveted enjoyments ( spouse, children, cattle)
+
+सःएवhe certainly is
+
+स्तेनःstealer of others' wealth
+
+यःwho
+
+भुङ्क्तेeats ( enjoys) gratifying only his body and extension of his body viz his children
+
+दत्तान्what enjoyable things have been given
+
+तैःby them
+
+अप्रदायwithout offering
+
+एभ्यःwithout repaying the debt- in this case through Yajna ie Karmaदेवानांअयज्ञेन
+
+కిఞ్చकिञ्च=ఇంకా,
+
+స్తుతిపరమైనఅర్థవాదం10,11శ్లోకాలలోచూచివున్నాము;ఇప్పుడు
+
+నిందాపరమైనఅర్థవాదం రాబోయేశ్లోకయుగ్మంలోచూద్దాము.
+
+యజ్ఞాలతో(కర్మలతో)ఆరాధితులైనదేవతలుమీరుకోరినకోరికలనుఇస్తారు;
+
+కనుకదేవతలేఇచ్చినవస్తువులనుఆదేవతలకునివేదించకుండాభోగించేవాడుఇతరులస్వత్వాన్ని దొంగిలించినవాడే!
+
+యజ్ఞభావితాఃयज्ञैःतोषिताय=యజ్ఞంతోపొంగిపోయిన
+
+దేవాః=దేవతలు
+
+వఃयुष्मभ्यं=మీకు
+
+భోగాన్దాస్యంతిహి=स्त्रीपशुपुत्रान्वितरिष्यन्तिहिభోగాలనుతప్పకుండాఇస్తారు
+
+................................
+
+తైఃदेवैः=దేవతలచేత
+
+दत्तान्भोगान्=ఈయబడినభోగాలను
+
+ఏభ్యోदेवेभ्यो=వారికి
+
+అప్రదాయ=अदत्त्वा,आनृण्यंअकृत्त्वा=ఈయకుండా[సంతానంతోపితరుల
+
+ఋణాన్ని,అధ్యయనంతోఋషిఋణాన్నీ,యజ్ఞంతోదేవఋణాన్నీ
+
+తీర్చకుండానే]
+
+.................................
+
+యోభుంక్తేस्वदेहेन्द्रियाणिएवतर्पयति=ఎవడుతనదేహం,తనఇంద్రియాలు,
+
+తనమనస్సునూ మాత్రమేతృప్తిపరుస్తాడో
+
+..................................
+
+సఃస్తేనఏవ=तस्करःएवसःदेवादिस्वापहारी(स्तेनचौर्ये) =వాడుదొంగయే,అనగాదేవతల,పితరులస్వత్వం[సొత్తును]అపహరించినవాడే.
+
+దేవతలఋణవిముక్తికైయజ్ఞము,ఋషులఋణవిముక్తికైచదువుకొనుట,
+
+పితరులఋణవిముక్తికైసంతానాన్నికనుట-చేయవలెను!
+
+देवानांयज्ञेन
+
+ऋषीणांब्रह्मचर्येण
+
+पित्ऋणांप्रजया.
+
+వేదం-
+
+1)मोघमन्नंविन्दतेअप्रचेताःయజ్ఞంచేయనివాడువ్యర్థంగాతింటున్నాడు.
+
+2)केवलाघोभवतिकेवलादीఇతరులకుపెట్టకుండా,ఒక్కడేతినేవాడుపాపిఅనీ
+
+చెపుతున్నది.
+
+............
+
+एकाक्रियाद्व्यर्थकरीबभूवఒకేక్రియరెండుఅర్థాలనుసాధించేదిఅవుతుంది-అనేన్యాయంచేత కర్మ
+
+-అటుసత్త్వశుద్ధిద్వారామోక్షహేతువూ,
+
+-ఇటువృష్ట్యాదిద్వారాజగత్స్థితిహేతువూఅవుతుంది.
+
+కనుకకర్మరెండువిధాలాకర్తవ్యమే!
+
+కర్మలచేతతృప్తులైనదేవతలు-
+
+a)పరలోకసుఖాన్నిమాత్రమేకాక
+
+b)ఇహలోకభోగాలనూఇస్తారు.ఇదిశ్లోకప్రథమార్ధంలోచెప్పిన
+
+'ఫలనిశ్చయము'.
+
+అనృణిఅయ్యేందుకుఅనగా,ఆఋణంతీర్చుకునేందుకు,కర్మాచరణ
+
+(యజ్ఞము)ఆవశ్యకము.
+
+దేవతలుఇచ్చినభోగాలనుఅనుభవించి,దేవతలకుపంచయజ్ఞములతో
+
+నివేదించని(అంతాతనపొట్టకేఅనుకునేవాని)నిన్దనుశ్లోకముయొక్క
+
+ఉత్తరార్ధముసూచిస్తున్నది.
+
+వెరసి,కర్మలనువిడిచిపెట్టుటగర్హనీయము,ఇతిభావః...mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+यज्ञभाविता यज्ञैर्भावितास्तोषिता हि देवा इन्द्रादयः व इष्टानभिमतान् भोगान् स्त्रीपशुपुत्रादीन् वः युष्मभ्यं दास्यन्ते वितरिष्यन्ति । एवं च यद्वत् दैहिकं सुखसाधनं लब्धं तत्सर्वमपि देवदत्तमिति भाव्यम् । एवं तैर्दत्तान् तानादायैभ्यो देवेभ्य अप्रदायादत्वा तेषां तृप्तिमकृत्वा यः केवलं
+
+स्वयमेव भुङ्के स्वदेहेन्द्रियाणि केवलं तर्पयन्ति सः स्तेन एव चोर एव भवेत् । देवैर्दत्तं तदीयाराधनरूपं यज्ञसाधनं कर्म यः स्वकीयभोगअकुर्वतां चौर्यरूपं महच्च पापं संभवत्येव । कर्मानुष्ठानातादृशपवित्रयज्ञा-चरणाय स्वकीयं मनस्ते सम्यक् प्रेरयन्ति । चित्त मदीयं शृणुताद्वचो हि शिवं समाहूय गुरो शिवेति । तथा सकृत्पूजनतश्शिवस्य शिवो भव त्वं शिवभावनायाः ॥ सकृत्समाहूय विभो हरेति भक्त्या समभ्यर्च्य हरो भव त्वम् । लिङ्गं समाहूय तदीयनाम्ना चिद्रूपमेतं गुरुमल्लिकार्जुनम् । सकृत्समभ्यर्च्य भवं वितीर्य त्वमेव लिङ्गं भव चित्त नित्यम् । इति शरणाः सर्वदेवात्मकस्य लिङ्गरूपिणश्शिवस्यार्चनेन मानवश्शिवो भवत्येवेति प्रतिपादयन्ति ।  
+चिद्रूपलिङ्गस्य चरात्मनस्ते संसर्गतो मे भवरोगनाशः इत्येतादृशो दृढ आत्मविश्वासस्तेषां चिरस्मरणीयोऽस्माकम् ।
+</details>
 
 </details>
 
@@ -635,8 +949,7 @@ Unless one repays these ds, he incurs sin.\] to them.'
 
 <details><summary>पुरोहितस्वामी</summary>
 
-3.12 For, fed, on sacrifice, nature will give you all the enjoyment you can desire. But he who enjoys what she gives without returning is,
-indeed, a robber.'
+3.12 For, fed, on sacrifice, nature will give you all the enjoyment you can desire. But he who enjoys what she gives without returning is, indeed, a robber.'
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -651,20 +964,43 @@ indeed, a robber.'
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-3.12 इष्टान् desired; भोगान् objects; हि so; वः to you; देवाः the gods;
-दास्यन्ते will give; यज्ञभाविताः nourished by sacrifice; तैः by them;
-दत्तान् give; अप्रदाय without offering; एभ्यः to them; यः who; भुङ्क्ते
-enjoys; स्तेनः thief; एव verily; सः he.Commentary When the gods are pleased with you sacrifices; they will bestow on you all the desired objects such as children; cattle; property; etc. He who enjoys what has been given to him by the gods; i.e.; he who gratifies the cravings of his own body and the senses without offering anything to the gods in return is a veritable thief. He is really a dacoit of the property of the gods.
+3.12 इष्टान् desired; भोगान् objects; हि so; वः to you; देवाः the gods; दास्यन्ते will give; यज्ञभाविताः nourished by sacrifice; तैः by them; दत्तान् give; अप्रदाय without offering; एभ्यः to them; यः who; भुङ्क्ते enjoys; स्तेनः thief; एव verily; सः he.Commentary When the gods are pleased with you sacrifices; they will bestow on you all the desired objects such as children; cattle; property; etc. He who enjoys what has been given to him by the gods; i.e.; he who gratifies the cravings of his own body and the senses without offering anything to the gods in return is a veritable thief. He is really a dacoit of the property of the gods.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 "Being entertained by sacrifices the gods will surely bestow on you the desired enjoyments. He who enjoys what is given by them without offering it to them, is indeed a thief.
+
+Explaining it further, the defect in not doing work is being stated: Being entertained etc. Being entertained by sacrifices the gods will surely bestow enjoyments on you through rain etc. Therefore he who enjoys food etc. given by the gods without offering it to them through the five daily sacrifices[^sr1] etc., is indeed a thief—should be regarded as such.
+
+[^sr1]: The five daily sacrifices or acts of piety to be performed by a Brāhmaṇa householder. They are, Brahmayajna or imparting scriptural knowledge to aspirants, Pitriyajna or offering oblations to the manes, Devayajna or sacrificial offerings to gods, Bhutayajna or offerings to all created beings and Nriyajna or entertainment of guests who may seek shelter with a householder.
 </details>
 
 <details><summary>Telang</summary>
 
 For pleased with the sacrifices, the gods will give you the enjoyments you desire. And he who enjoys himself without giving them what they have given, is, indeed, a thief.'
+</details>
+
+<details><summary>Ganguli</summary>
+
+Propitiated with sacrifices the gods will bestow on you the pleasures you desire. He who enjoyeth (himself) without giving them what they have given, is assuredly a thief. The good who eat the remnant of sacrifices are freed from all sins.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+"The Devas, cherished by Yajna, will give you desired-for objects." So, he who enjoys objects given by the Devas without offering (in return) to them, is verily a thief.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+“For, nourished by sacrifice, the Shining Ones shall bestow on you the enjoyments you desire." A thief verily is he who enjoyeth what is given by Them without returning Them aught.(12)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+“For, nourished by sacrifice, the Shining Ones shall bestow on you the enjoyments you desire.” A thief verily is he who enjoyeth what is given by Them without returning Them aught. (12)
+
+**इष्टान्** desired; **भोगान्** enjoyments; **हि** indeed; **वः** to you; **देवाः** the Gods; **दास्यंते** will give; **यज्ञभाविताः** = **यज्ञेन भाविताः** by sacrifice, nourished; **तैः** by them; **दत्तान्** given; **अप्रदाय** not having given ( returned ); **एभ्यः** to these; **यः** who; **भुंक्ते** enjoys; **स्तेनः** thief; **एव** only; **सः** he.
 </details>
 </details>
 
@@ -675,64 +1011,35 @@ For pleased with the sacrifices, the gods will give you the enjoyments you desir
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।3.12।। यज्ञसे भावित (पुष्ट) हुए देवता भी तुमलोगोंको (बिना माँगे ही)
-कर्तव्य-पालनकी आवश्यक सामग्री देते रहेंगे। इस प्रकार उन देवताओंसे
-प्राप्त हुई सामग्रीको दूसरोंकी सेवामें लगाये बिना जो मनुष्य स्वयं ही
-उसका उपभोग करता है, वह चोर ही है।
+॥3.12॥ यज्ञसे भावित (पुष्ट) हुए देवता भी तुमलोगोंको (बिना माँगे ही) कर्तव्य-पालनकी आवश्यक सामग्री देते रहेंगे। इस प्रकार उन देवताओंसे प्राप्त हुई सामग्रीको दूसरोंकी सेवामें लगाये बिना जो मनुष्य स्वयं ही उसका उपभोग करता है, वह चोर ही है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-3.12।।***व्याख्या--*'इष्टान्भोगान्हि वो देवा दास्यन्ते
-यज्ञभाविताः'--**यहाँ भी **'इष्टभोग'** शब्दका अर्थ इच्छित पदार्थ नहीं हो
-सकता। कारण कि पीछेके (ग्यारहवें) श्लोकमें परम कल्याणको प्राप्त होनेकी
-बात आयी है और उसके हेतुके लिये वह (बारहवाँ) श्लोक है। भोगोंकी इच्छा रहते
-परम कल्याण कभी हो ही नहीं सकता। अतः यहाँ **'इष्ट'** शब्द यज् धातुसे
-निष्पन्न होनेसे तथा **'भोग' (टिप्पणी प₀ 132.1)** शब्दका अर्थ आवश्यक
-सामग्री होनेसे उपर्युक्त पदोंका अर्थ होगा वे देवता तुमलोगोंको यज्ञ
-(कर्तव्यकर्म) करनेकी आवश्यक सामग्री देते रहेंगे। यहाँ **'यज्ञभाविताः
-देवाः'** पदोंका तात्पर्य है कि देवता तो अपना अधिकार समझकर मनुष्योंको
-आवश्यक सामग्री प्रदान करते ही हैं केवल मनुष्योंको ही अपना कर्तव्य निभाना
-है।**'तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते'** ब्रह्माजीने देवताओंके लिये
-**'ते देवाः'** पदोंका प्रयोग किया है क्योंकि उनके सामने मनुष्य थे देवता
-नहीं। परन्तु यहाँ **'एभ्यः'**पद (जो **इदम्** शब्दसे बनता है) का प्रयोग
-हुआ है जो समीपताका द्योतक है। भगवान्के लिये सभी समीप ही हैं (गीता 7।
-26)। इससे सिद्ध होता है कि अब यहाँसे भगवान्के वचन आरम्भ होते हैं।  
- यहाँ **'भुङ्क्ते' (टिप्पणी प₀ 132.2)** पदका तात्पर्य केवल भोजन करनेसे
-ही नहीं है प्रत्युत शरीरनिर्वाहकी समस्त आवश्यक सामग्री (भोजन, वस्त्र,
-धन, मकान आदि) को अपने सुख के लिये काममें लानेसे है।
+3.12॥***व्याख्या--*'इष्टान्भोगान्हि वो देवा दास्यन्ते यज्ञभाविताः'--**यहाँ भी **'इष्टभोग'** शब्दका अर्थ इच्छित पदार्थ नहीं हो सकता। कारण कि पीछेके (ग्यारहवें) श्लोकमें परम कल्याणको प्राप्त होनेकी बात आयी है और उसके हेतुके लिये वह (बारहवाँ) श्लोक है। भोगोंकी इच्छा रहते परम कल्याण कभी हो ही नहीं सकता। अतः यहाँ **'इष्ट'** शब्द यज् धातुसे निष्पन्न होनेसे तथा **'भोग' (टिप्पणी प॰ 132.1)** शब्दका अर्थ आवश्यक सामग्री होनेसे उपर्युक्त पदोंका अर्थ होगा वे देवता तुमलोगोंको यज्ञ (कर्तव्यकर्म) करनेकी आवश्यक सामग्री देते रहेंगे। यहाँ **'यज्ञभाविताः देवाः'** पदोंका तात्पर्य है कि देवता तो अपना अधिकार समझकर मनुष्योंको आवश्यक सामग्री प्रदान करते ही हैं केवल मनुष्योंको ही अपना कर्तव्य निभाना है।**'तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते'** ब्रह्माजीने देवताओंके लिये **'ते देवाः'** पदोंका प्रयोग किया है क्योंकि उनके सामने मनुष्य थे देवता नहीं। परन्तु यहाँ **'एभ्यः'**पद (जो **इदम्** शब्दसे बनता है) का प्रयोग हुआ है जो समीपताका द्योतक है। भगवान्के लिये सभी समीप ही हैं (गीता 7। 26)। इससे सिद्ध होता है कि अब यहाँसे भगवान्के वचन आरम्भ होते हैं।  
+ यहाँ **'भुङ्क्ते' (टिप्पणी प॰ 132.2)** पदका तात्पर्य केवल भोजन करनेसे ही नहीं है प्रत्युत शरीरनिर्वाहकी समस्त आवश्यक सामग्री (भोजन, वस्त्र, धन, मकान आदि) को अपने सुख के लिये काममें लानेसे है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।3.12।। देवताओं को सन्तुष्ट करने पर वे हमें सन्तुष्ट करते हैं कर्मकाण्ड
-के इस अबाध्य सिद्धान्त को श्रीकृष्ण दोहराते हैं। देव और यज्ञ इन दो
-शब्दों के पारम्परिक अर्थ के स्थान पर पूर्वश्लोकों के विवरण में बताये
-हुये अर्थ को हम यदि स्वीकार करें तभी इस श्लोक का अर्थ सत्य प्रमाणित होता
-है उत्पादनक्षमता (देव) का त्याग और अर्पण की भावना से आचरित कर्म (यज्ञ)
-के द्वारा पोषण करने पर वह हमें इष्ट फल प्रदान करेगा। यह जीवन का नियम
-है। जब हम सबको यज्ञ से फल प्राप्त होता है तब उसे आपस में बांटकर उपभोग
-करने का हमें पूर्ण अधिकार है। किसी भी प्राणी को सामूहिक प्रयत्न में
-सहयोग दिये बिना दूसरे के कर्मों का लाभ नहीं उठाना चाहिये। पूँजीवादी जीवन
-व्यवस्था में एक यह दुष्प्रवृत्ति दिखाई देती है कि लाखों कर्मचारियों के
-सामूहिक कर्मों का अधिक से अधिक लाभ अकेला व्यक्ति उठाना चाहता है। इस
-प्रकार की दुष्प्रवृत्ति अन्तत सभी कर्मक्षेत्रों में अव्यवस्था को जन्म
-देती है। परिणाम यह होता है कि जीवन के सामंजस्य में अव्यवस्था फैलाने से
-राष्ट्रीय और अन्तर्राष्ट्रीय शान्ति के लिये संकट उत्पन्न हो जाता है। इस
-श्लोक के दूसरी पंक्ति में कही हुई बात को आधुनिक अर्थशास्त्र की भाषा में
-इस प्रकार कहते हैं समाज का वह व्यक्ति जो उत्पादन किये बिना भोग करता है
-राष्ट्र के लिये भारस्वरूप है। यज्ञ (निस्वार्थ सेवा) किये बिना जो देवताओं
-से भोग प्राप्त करता है भगवान् श्रीकृष्ण उसे सामाजिक चोर की संज्ञा देते
-हैं। गीताकालीन सम्मानित नैतिक आदर्शों को देखते हुये चोर शब्द का प्रयोग
-कठोर किन्तु शक्तिशाली है जो भोगी एवं सामाजिक अपराधी व्यक्ति के भ्रष्ट
-एवं अनादर पूर्ण स्वभाव की ओर संकेत करता है। परन्तु
+॥3.12॥ देवताओं को सन्तुष्ट करने पर वे हमें सन्तुष्ट करते हैं कर्मकाण्ड के इस अबाध्य सिद्धान्त को श्रीकृष्ण दोहराते हैं। देव और यज्ञ इन दो शब्दों के पारम्परिक अर्थ के स्थान पर पूर्वश्लोकों के विवरण में बताये हुये अर्थ को हम यदि स्वीकार करें तभी इस श्लोक का अर्थ सत्य प्रमाणित होता है उत्पादनक्षमता (देव) का त्याग और अर्पण की भावना से आचरित कर्म (यज्ञ) के द्वारा पोषण करने पर वह हमें इष्ट फल प्रदान करेगा। यह जीवन का नियम है। जब हम सबको यज्ञ से फल प्राप्त होता है तब उसे आपस में बांटकर उपभोग करने का हमें पूर्ण अधिकार है। किसी भी प्राणी को सामूहिक प्रयत्न में सहयोग दिये बिना दूसरे के कर्मों का लाभ नहीं उठाना चाहिये। पूँजीवादी जीवन व्यवस्था में एक यह दुष्प्रवृत्ति दिखाई देती है कि लाखों कर्मचारियों के सामूहिक कर्मों का अधिक से अधिक लाभ अकेला व्यक्ति उठाना चाहता है। इस प्रकार की दुष्प्रवृत्ति अन्तत सभी कर्मक्षेत्रों में अव्यवस्था को जन्म देती है। परिणाम यह होता है कि जीवन के सामंजस्य में अव्यवस्था फैलाने से राष्ट्रीय और अन्तर्राष्ट्रीय शान्ति के लिये संकट उत्पन्न हो जाता है। इस श्लोक के दूसरी पंक्ति में कही हुई बात को आधुनिक अर्थशास्त्र की भाषा में इस प्रकार कहते हैं समाज का वह व्यक्ति जो उत्पादन किये बिना भोग करता है राष्ट्र के लिये भारस्वरूप है। यज्ञ (निस्वार्थ सेवा) किये बिना जो देवताओं से भोग प्राप्त करता है भगवान् श्रीकृष्ण उसे सामाजिक चोर की संज्ञा देते हैं। गीताकालीन सम्मानित नैतिक आदर्शों को देखते हुये चोर शब्द का प्रयोग कठोर किन्तु शक्तिशाली है जो भोगी एवं सामाजिक अपराधी व्यक्ति के भ्रष्ट एवं अनादर पूर्ण स्वभाव की ओर संकेत करता है। परन्तु
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।3.12।। यज्ञ द्वारा पोषित देवतागण तुम्हें इष्ट भोग प्रदान करेंगे। उनके
-द्वारा दिये हुये भोगों को जो पुरुष उनको दिये बिना ही भोगता है वह निश्चय
-ही चोर है।।
+॥3.12॥ यज्ञ द्वारा पोषित देवतागण तुम्हें इष्ट भोग प्रदान करेंगे। उनके द्वारा दिये हुये भोगों को जो पुरुष उनको दिये बिना ही भोगता है वह निश्चय ही चोर है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+यज्ञके द्वारा बढ़ाये हुए देवता तुमलोगोंको बिना माँगे ही इच्छित भोग निश्चय ही देते रहेंगे। इस प्रकार उन देवताओंके द्वारा दिये हुए भोगोंको जो पुरुष उनको बिना दिये स्वयं भोगता है, वह चोर ही है[३]॥१२॥
+
+[३]:देवतालोग सृष्टिके आदिकालसे मनुष्योंको सुख पहुँचानेके लिये—उनकी आवश्यकताओंको पूर्ण करनेके निमित्त पशु, पक्षी, औषध, वृक्ष, तृण आदिके सहित सबकी पुष्टि कर रहे हैं और अन्न, जल, पुष्प, फल, धातु आदि मनुष्योपयोगी समस्त वस्तुएँ मनुष्योंको दे रहे हैं; जो मनुष्य उन सब वस्तुओंको उन देवताओंका ऋण चुकाये बिना—उनका न्यायोचित स्वत्व उन्हें अर्पण किये बिना स्वयं अपने काममें लाता है, वह चोर होता है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥3.12॥ यज्ञों से संतुष्ट हुऐ देवता तुम्हें मन पसंद भोग प्रदान करेंगे । जो उनके दिये हुऐ भोगों को उन्हें दिये बिना खुद ही भोगता है वह चोर है ॥
 </details>
 </details>
 

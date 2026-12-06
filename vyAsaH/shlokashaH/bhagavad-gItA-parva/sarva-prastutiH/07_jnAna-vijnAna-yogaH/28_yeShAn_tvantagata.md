@@ -16,7 +16,7 @@ title = "28 येषान् त्वन्तगतम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/07_jnAna-vijnAna-yogaH/28_yeShAn_tvantagata.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 येषां त्वन्तगतं पापं जनानां पुण्यकर्मणाम्।  
 ते द्वन्द्वमोहनिर्मुक्ता भजन्ते मां दृढव्रताः॥7.28॥
@@ -39,6 +39,7 @@ title = "28 येषान् त्वन्तगतम्"
 ॥7.28॥ येषां त्व् अनेक-जन्मार्जितेनोत्कृष्ट-पुण्य-सञ्चयेन गुण-मयं द्वन्द्वेच्छा-द्वेष-हेतु-भूतं मदौन्मुख्य-विरोधि चानादि-काल-प्रवृत्तं **पापम् अन्तगतं** क्षीणम्,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 However, there are some whose sins, accruing from beginningless time, which cause desire or hatred to the pairs of opposites and annual the tendency towards Me, have come to an end, i.e., have become weakened, through the accumulation of good actions in numerous births,
@@ -69,6 +70,7 @@ However, there are some whose sins, accruing from beginningless time, which caus
 **ते** पूर्वोक्तेन सुकृत-तारतम्येन मां शरणम् अनुप्रपद्य गुण-मयान् मोहाद् विनिर्मुक्ता जरा-मरण-मोक्षाय प्रकृति-वियुक्तात्म-स्वरूप-दर्शनाय महते चैश्वर्याय मत्-प्राप्तये च **दृढ-व्रताः** दृढ-सङ्कल्पा माम् एव भजन्ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They resort to Me, devoid of delusion produced by the Gunas, and worship Me alone in proportion to the excellence of their Karmas previously described. In order to attain deliverance form old age and death and for aciring the supreme consummation of reaching Me, they remain steadfast in their vows.
@@ -89,6 +91,7 @@ They resort to Me, devoid of delusion produced by the Gunas, and worship Me alon
 तत्र तेषां त्रयाणां भगवन्तं भजमानानां ज्ञातव्य-विशेषान् उपादेयांश् च प्रस्तौति --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna enumerates what special things are to be known and what ought to be attained by these three classes of votaries of God:
@@ -98,7 +101,27 @@ Sri Krsna enumerates what special things are to be known and what ought to be at
 
 <details><summary>Govindacharya</summary>
 
-'But when sins of men of virtuous deeds have come to an end, then do they have their full dis- footnote{Vide, note 3, p: 42.}
+'But when sins of men of virtuous deeds have come to an end, then do they have their full dis-[^gov_v_7_28_1]
+
+[^gov_v_7_28_1]: Vide, note 3, p: 42.
+
+charge from the witchery of 'the pairs;' and with a will resolute, worship Me.'
+
+'Men of virtue' are those in whose case sins have dissolved away,—sins descended from an immemorial past, and obstructing them from becoming God-ward—sins which had been the cause of his longings and aversions. Exhausted become these sins by virtue of high merits acquired during many lives. Determined by the various degrees of such merit, men take shelter under Me, and are delivered from the guṇa-sated beguilements. They make a firm resolve to devote themselves to My worship, seeking either:—
+
+(1). Great fortune (riches, power etc.,) (aiṣvary-arthi)[^gov_7_28_1]
+
+[^gov_7_28_1]: This includes the aspirants, ārta and arthārthi (vide, verse 16, ante).
+
+(2). Enfranchisement from dotage and death (kaivaly-ārthi)[^gov_7_28_2]
+
+[^gov_7_28_2]: This is the class; jijñāsu (op: cit).
+
+(3) Myself, as their Goal. (moksha-ārthi)[^gov_7_28_3]
+
+[^gov_7_28_3]: This is the class: jñāni (op: cit). Vide, Foot notes also under verse 16.
+
+Enumeration is now (briefly) made of the qualifications which the above-said three classes of the Lord's own votaries, have to acquire, and the requisites of knowledge (they have to cultivate).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -295,6 +318,15 @@ also includes the discipline that one should reject the idea of worshipping only
 
 so on. The अवधारण एव and माम् explain that aspect.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“But those who do good deeds (that promote an attachment to Bhagavaan Sri-Krishna) and whose sins came to an end (at the time of SaraNaagathi), are liberated from the influence of Maaya arising out of the pairs of opposites (pleasure-pain, hot-cold etc..,). Such devotees worship Me, Bhagavaan Sri-Krishna, with firm vows (firm conviction that Bhagavaan Sri-Krishna is the only means and also the goal of Liberation).
+
+(the most fortunate Gopikas’ love for Bhagavaan Sri-Krishna has no match)
+
+(Sins are accruing to all of us from the beginningless time – from time immemorial, from the past Millions of births and will only come to an end through the Upaasana-s of Bhakthi-Yoga or SaraNaagathi. Such devotees will totally Surrender to Bhagavaan Sri-Krishna to attain Liberation from the repeated and endless cycles of Births-&-Deaths).
+</details>
 </details>
 
 </div>
@@ -308,102 +340,99 @@ so on. The अवधारण एव and माम् explain that aspect.
 जनानां पुण्य-कर्मणां** पुण्यं कर्म येषां सत्त्व-शुद्धि-कारणं विद्यते  
 ते पुण्य-कर्माणः तेषां पुण्य-कर्मणाम् **ते द्वन्द्वमोह-निर्मुक्ताः**  
 यथोक्तेन द्वन्द्वमोहेन निर्मुक्ताः **  
-भजन्ते मां** परमात्मानं **दृढ-व्रताः।** एवम् एव परमार्थ-तत्त्वं  
-नान्यथा इत्य् एवं सर्व-परित्याग-व्रतेन निश्चित-विज्ञानाः दृढ-व्रताः उच्यन्ते॥  
-ते किमर्थं भजन्ते इत्युच्यते
-</details>
+भजन्ते मां** परमात्मानं **दृढ-व्रताः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.28॥ **येषां तु** पुनः **अन्तगतं** समाप्तप्रायं क्षीणं **पापं जनानां पुण्यकर्मणां** पुण्यं कर्म येषां सत्त्वशुद्धिकारणं विद्यते ते पुण्यकर्माणः तेषां पुण्यकर्मणाम् **ते द्वन्द्वमोहनिर्मुक्ताः** यथोक्तेन द्वन्द्वमोहेन निर्मुक्ताः **भजन्ते मां** परमात्मानं **दृढव्रताः।** एवमेव परमार्थतत्त्वं नान्यथा इत्येवं सर्वपरित्यागव्रतेन निश्चितविज्ञानाः दृढव्रताः उच्यन्ते॥ ते किमर्थं भजन्ते इत्युच्यते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.28 Yesam jananam, those persons; tu, on the other hand;
-punya-karmanam, who are of virtuous deeds, in whom exist virtuous deeds
-that are the cause of purification of the mind; whose papam, sin;
-antagatam, has come to an end, is almost eradicated, attenuated; te,
-they; dvandva-moha-nirmuktah, being free from the delusion of duality as
-described; and drdhavratah, firm in their convictions-those who \[Here
-Ast. adds, 'sarva-parityaga-vratena, through the vow of relinishing
-everything'.-Tr.\] have the firm knowledge that the supreme Reality is
-such alone and not otherwise are called drdhavratah-; bhajante, adore;
-mam, Me, the supreme Self. Why do they worship; This is being answered:
+7.28 Yesam jananam, those persons; tu, on the other hand; punya-karmanam, who are of virtuous deeds, in whom exist virtuous deeds that are the cause of purification of the mind; whose papam, sin; antagatam, has come to an end, is almost eradicated, attenuated; te, they; dvandva-moha-nirmuktah, being free from the delusion of duality as described; and drdhavratah, firm in their convictions-those who \[Here Ast. adds, 'sarva-parityaga-vratena, through the vow of relinishing everything'.-Tr.\] have the firm knowledge that the supreme Reality is such alone and not otherwise are called drdhavratah-; bhajante, adore; mam, Me, the supreme Self.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.28॥ तो फिर इस द्वन्द्वमोहसे छूटे हुए ऐसे कौनसे मनुष्य हैं जो आपको
-शास्त्रोक्त प्रकारसे आत्मभावसे भजते हैं इस अपेक्षित अर्थको दिखानेके लिये
-कहते हैं जिन पुण्यकर्मा पुरुषोंके पापोंका लगभग अन्त हो गया होता है
-अर्थात् जिनके कर्म पवित्र यानी अन्तःकरणकी शुद्धिके कारण होते हैं वे
-पुण्यकर्मा हैं ऐसे उपर्युक्त द्वन्द्वमोहसे मुक्त हुए वे दृढ़व्रती पुरुष
-मुझ परमात्माको भजते हैं। परमार्थतत्त्व ठीक इसी प्रकार है दूसरी प्रकार
-नहीं ऐसे निश्चित विज्ञानवाले पुरुष दृढ़व्रती कहे जाते हैं।
+॥7.28॥ तो फिर इस द्वन्द्वमोहसे छूटे हुए ऐसे कौनसे मनुष्य हैं जो आपको शास्त्रोक्त प्रकारसे आत्मभावसे भजते हैं इस अपेक्षित अर्थको दिखानेके लिये कहते हैं जिन पुण्यकर्मा पुरुषोंके पापोंका लगभग अन्त हो गया होता है अर्थात् जिनके कर्म पवित्र यानी अन्तःकरणकी शुद्धिके कारण होते हैं वे पुण्यकर्मा हैं ऐसे उपर्युक्त द्वन्द्वमोहसे मुक्त हुए वे दृढ़व्रती पुरुष मुझ परमात्माको भजते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.28॥ यदि सर्वाणि भूतानि जन्म-प्रतिपद्यमानानि संमूढानि सन्ति
-भगवत्-तत्त्व-परिज्ञान-शून्यानि भगवद्-भजन-पराङ्मुखानि तर्हि शास्त्रानुरोधेन
-भगवद्-भजनमुच्यमानमधिकार्य-भावाद् अनर्थकम् आपद्येतेति शङ्कते **के पुनर् इति।**
-अनेकेषु जन्मसु सुकृत-वशाद् अपाकृत-दुरितानां द्वन्द्व-प्रयुक्तमोह-विरहिणां
-ब्रह्मचर्यादि-नियमवतां भगवद्-भजनाधिकारित्वान्न शास्त्र-विरोधो ऽस्तीति
-परिहरति **उच्यत इति।** तुशब्दद्योत्यमर्थम् आह **पुनर् इति।**
-उक्तार्थ-मात्र-सिद्ध्य्-अर्थं समाप्त-प्रायमित्य् उक्तम्।  
-प्रकृतोपयोगं पुण्यस्य
-कर्मणो दर्शयितुं विशिनष्टि **सत्त्वेति।**
-उभय-विध-शुद्धेर् द्वन्द्व-निमित्त–मोह-निवृत्ति-फलम् आह **ते द्वन्द्वेति।**
-मोह-निवृत्तेर्भगवन्-निष्ठापर्यन्तत्वम् आह **भजन्त इति।** तेषां
-नाना-परिग्रहवतां भगवद्-भजन-प्रतिहतिमाशङ्क्याह **दृढेति।**
+॥7.28॥ यदि सर्वाणि भूतानि जन्म-प्रतिपद्यमानानि संमूढानि सन्ति भगवत्-तत्त्व-परिज्ञान-शून्यानि भगवद्-भजन-पराङ्मुखानि तर्हि शास्त्रानुरोधेन भगवद्-भजनमुच्यमानमधिकार्य-भावाद् अनर्थकम् आपद्येतेति शङ्कते **के पुनर् इति।** अनेकेषु जन्मसु सुकृत-वशाद् अपाकृत-दुरितानां द्वन्द्व-प्रयुक्तमोह-विरहिणां ब्रह्मचर्यादि-नियमवतां भगवद्-भजनाधिकारित्वान्न शास्त्र-विरोधो ऽस्तीति परिहरति **उच्यत इति।** तुशब्दद्योत्यमर्थम् आह **पुनर् इति।** उक्तार्थ-मात्र-सिद्ध्य्-अर्थं समाप्त-प्रायमित्य् उक्तम्। प्रकृतोपयोगं पुण्यस्य कर्मणो दर्शयितुं विशिनष्टि **सत्त्वेति।** उभय-विध-शुद्धेर् द्वन्द्व-निमित्त–मोह-निवृत्ति-फलम् आह **ते द्वन्द्वेति।** मोह-निवृत्तेर्भगवन्-निष्ठापर्यन्तत्वम् आह **भजन्त इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎन्द पुण्यगर्माक्कळाल् पुरुषर्गळुडैय पाबङ्गळ् मुडिवडैन्ददो (नासम् अडैन्ददो) अन्द पुण्य कर्माक्कळ् पुण्यम् सॆय्दवर्गळिऩ् अन्दक्करण सुत्तिक्कु एदुवागिऱदु। अवर् कळ् मुऩ्बु कूऱप्पट्ट तुवन्दुव मोहत्तिलिरुन्दु विडुबट्टु अन्द तिडविरदर्गळ् परमात्मावागिय ऎऩ्ऩैये तॊऴुगिऱार्गळ्। इव्वाऱु परमार्त्त तत्तुवत्तैत् तविर वेऱु इल्लै ऎऩ्ऱ तीर्माऩम् उडैयवर्गळ् तिडविर तर्गळ् ऎऩप्पडुगिऱार्गळ्।
+
+</details>
+
+</details>
+
+एवम् एव परमार्थ-तत्त्वं  
+नान्यथा इत्य् एवं सर्व-परित्याग-व्रतेन निश्चित-विज्ञानाः दृढ-व्रताः उच्यन्ते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परमार्थतत्त्व ठीक इसी प्रकार है दूसरी प्रकार नहीं ऐसे निश्चित विज्ञानवाले पुरुष दृढ़व्रती कहे जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तेषां नाना-परिग्रहवतां भगवद्-भजन-प्रतिहतिमाशङ्क्याह **दृढेति।**
+
+</details>
+
+</details>
+
+  
+ते किमर्थं भजन्ते इत्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Why do they worship; This is being answered:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवर्गळ् ऎदऩ् पॊरुट्टु तॊऴुगिऱार्गळ् ऎऩ्ऱु कूऱुगिऱार्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥7.28॥ केषां तर्हि सार्वज्ञ्यं भवतीत्याशङ्क्याह **येषां त्विति**
-द्वाभ्याम्।  
-येषां पुनर् जनानां पुण्य-कर्मणां पापं अन्त-गतं अन्तं नाशं
-प्राप्तं।  
+॥7.28॥ केषां तर्हि सार्वज्ञ्यं भवतीत्याशङ्क्याह **येषां त्विति** द्वाभ्याम्।  
+येषां पुनर् जनानां पुण्य-कर्मणां पापं अन्त-गतं अन्तं नाशं प्राप्तं।  
 द्वितीया श्रिता इति समासः।  
-ते द्वन्द्वमोह उक्त-लक्षणस् तेन
-निर्मुक्ताः सन्तः प्रथमं दृढ-व्रताः शम-दम् आदि-दार्ढ्य भाजो भूत्वा मां
-भजन्ते।
+ते द्वन्द्वमोह उक्त-लक्षणस् तेन निर्मुक्ताः सन्तः प्रथमं दृढ-व्रताः शम-दम् आदि-दार्ढ्य भाजो भूत्वा मां भजन्ते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥7.28॥ के पुनस्त्वां विदित्वा यथाशास्त्र मात्मभावेन भजन्त
-इत्य् अपेक्षायाम् आह।  
-येषां तु पुनर्जनानां पुण्य-कर्मणां पुण्यं कर्म
-पाप-क्षय-द्वारा सत्त्व-शुद्धिकरं येषां ते पुण्य-कर्माणस् तेषां पापम् अन्तं
-समाप्तिं गतं प्राप्तम् ते यथोक्तद्वन्द्वमोहेन विनिर्मुक्ता वर्जिता अतएव
-दृढ-व्रताः एवम् एवात्म-तत्त्वं नान्यथेत्येवं सर्व-परित्यागेन निश्चित-विज्ञाना
-मां परमात्मानं भजन्ते।
+॥7.28॥ के पुनस्त्वां विदित्वा यथाशास्त्र मात्मभावेन भजन्त इत्य् अपेक्षायाम् आह।  
+येषां तु पुनर्जनानां पुण्य-कर्मणां पुण्यं कर्म पाप-क्षय-द्वारा सत्त्व-शुद्धिकरं येषां ते पुण्य-कर्माणस् तेषां पापम् अन्तं समाप्तिं गतं प्राप्तम् ते यथोक्तद्वन्द्वमोहेन विनिर्मुक्ता वर्जिता अतएव दृढ-व्रताः एवम् एवात्म-तत्त्वं नान्यथेत्येवं सर्व-परित्यागेन निश्चित-विज्ञाना मां परमात्मानं भजन्ते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥7.28॥ यदि सर्व-भूतानि संमोहं यान्ति कथं तर्हि चतुर्-विधा भजन्ते
-माम् इत्य् उक्तम्।  
+॥7.28॥ यदि सर्व-भूतानि संमोहं यान्ति कथं तर्हि चतुर्-विधा भजन्ते माम् इत्य् उक्तम्।  
 सत्यम्।  
-सुकृतातिशयेन तेषां क्षीण-पापत्वाद् इत्याह येषां
-त्वितर-लोक-विलक्षणानां जनानां सफल-जन्मनां पुण्य-कर्मणामनेकजन्मसु
-पुण्याचरण-शीलानां तैस्तैः पुण्यैः कर्मभिर् ज्ञान-प्रतिबन्धकं
-पापम् अन्त-गतम् अन्तम् अवसानं प्राप्तं ते पापाभावेन  
-तन्-निमित्तेन द्वन्द्वमोहेन
-राग-द्वेषादि-निबन्धन-विपर्यासेन स्वत एव निर्मुक्ताः पुनरावृत्त्य-योग्यत्वेन
-त्यक्ताः दृढ-व्रता अचाल्य-संकल्पाः सर्वथा भगवानेव भजनीयः स चैवंरुप एवेति
-प्रमाण-जनिता-प्रामाण्य-शङ्काशून्य-विज्ञानाः सन्तो मां परमात्मानं
-भजन्ते ऽनन्य-शरणाः सन्तः सेवन्ते।  
-एतादृशा एव चतुर्-विधा भजन्ते मामित्यत्र
-सुकृति-शब्देनोक्ताः।  
+सुकृतातिशयेन तेषां क्षीण-पापत्वाद् इत्याह येषां त्वितर-लोक-विलक्षणानां जनानां सफल-जन्मनां पुण्य-कर्मणामनेकजन्मसु पुण्याचरण-शीलानां तैस्तैः पुण्यैः कर्मभिर् ज्ञान-प्रतिबन्धकं पापम् अन्त-गतम् अन्तम् अवसानं प्राप्तं ते पापाभावेन  
+तन्-निमित्तेन द्वन्द्वमोहेन राग-द्वेषादि-निबन्धन-विपर्यासेन स्वत एव निर्मुक्ताः पुनरावृत्त्य-योग्यत्वेन त्यक्ताः दृढ-व्रता अचाल्य-संकल्पाः सर्वथा भगवानेव भजनीयः स चैवंरुप एवेति प्रमाण-जनिता-प्रामाण्य-शङ्काशून्य-विज्ञानाः सन्तो मां परमात्मानं भजन्ते ऽनन्य-शरणाः सन्तः सेवन्ते।  
+एतादृशा एव चतुर्-विधा भजन्ते मामित्यत्र सुकृति-शब्देनोक्ताः।  
 अतः सर्व-भूतानि संमोहं यान्तीत्युत्सर्गः।  
-तेषां मध्ये
-ये सुकृतिनस् ते संमोह-शून्या मां भजन्त इत्य् अपवाद इति न विरोधः।
-अयम् एवोत्सर्गः प्राग् अपि प्रतिपादितस्त्रिभिर् गुणमयैर्भावैरित्यत्र।
-तस्मात् सत्त्व-शोधक-पुण्य-कर्म-संचयाय सर्वदा यतनीयम् इति भावः।
+तेषां मध्ये ये सुकृतिनस् ते संमोह-शून्या मां भजन्त इत्य् अपवाद इति न विरोधः। अयम् एवोत्सर्गः प्राग् अपि प्रतिपादितस्त्रिभिर् गुणमयैर्भावैरित्यत्र। तस्मात् सत्त्व-शोधक-पुण्य-कर्म-संचयाय सर्वदा यतनीयम् इति भावः।
 </details>
 
 <details><summary>रामरायः - २८</summary>
@@ -431,6 +460,12 @@ mam, Me, the supreme Self. Why do they worship; This is being answered:
 <details><summary>Mahadeva Sastri</summary>
 
 Those mortals of pure deeds whose sin has come to an end, who are freed from the delusion of pairs, they worship Me with a firm resolve.
+
+Who then are free from the delusion of pairs and know Thee and worship Thee as their Self according to the Teaching (Śāstra)?—In answer to this, the Lord says:
+
+Those persons of good deeds—good deeds causing purity of mind—whose sin has almost come to an end are freed from the delusion of pairs spoken of above and worship Me, their Highest Self. They resolutely abandon all else, firm in the conviction that "This is the Supreme Reality and no other."
+
+With what object do they worship?—Listen:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -470,6 +505,35 @@ Those mortals of pure deeds whose sin has come to an end, who are freed from the
 एवं मद्-भजनेन ज्ञातव्यं मां ज्ञात्वा  
 मद्-भक्ताः कृतार्था भवन्तीत्याह--
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२८ ॥ तदित्यस्य विवरणं तत्पदलक्ष्यमिति ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे ज्ञानविज्ञानयोगो नाम सप्तमोऽध्यायः ।  
+रहिताः (अतएव) दृढव्रताः, ऽएवमेव परमार्थतत्त्वं यथा वेदान्तशास्त्रं वदति, नान्यथाऽ ऽसर्वविक्रियाशून्यः सच्चिदानन्दः परमात्माऽहम्ऽ- इत्येवं वेदान्तशास्त्रतः सुनिश्चितविज्ञानाः, इतरसर्वपरित्यागव्रतं दृढं येषां ते, मां परमात्मानं सच्चिदानन्दं प्रत्यगात्मभावेन भजन्ते ।  
+व्याख्या -जरामरणमोक्षाय जरामरणादिसंसारदुःखमुक्तये, इदं पूर्वान्वयि ऽभजन्ते मां दृढव्रताःऽ इतिपूर्वेण सह मध्यमणिन्यायेन अस्यान्वयः ! मध्यमाधिकारिणं प्रत्याह ऽमामाश्रित्य यतन्तिऽ इत्यादि । ये जना मां सगुणं सप्रपञ्चं परमात्मानम् आश्रित्य, मयि परमात्मनि, सामर्थ्यात् सगुणे इति गम्यते । समाहितचित्ताः सन्तः, इत्यर्थः यतन्ति प्रयतन्ते, भगवन्निष्ठासिद्धयर्थं बहिरङ्गाणां यज्ञादीनाम् अन्तरङ्गाणां श्रवणादीनां च अनुष्ठानं कुर्वन्ति । ते जनाः, तद् ब्रह्म परं ब्रह्म, विदुर्जानन्ति कृत्स्नम् समस्तम् अध्यात्मं प्रत्यगात्मविषयं वस्तु विदुः अखिलं समस्तं कर्म च विदुर्जानन्ति ।  
+व्याख्या-(किञ्च) मां सगुणं परमात्मानं साधिभूताधिदैवम्, अधिभूतं च अधिदैवञ्च ताभ्यां सह, साधियज्ञं च अधियज्ञेन सह च परमात्मानं ये विदुर्जानन्ति । ते युक्तचेतसः समाहितचित्ताः प्रयाणकालेऽपि च मरणकालेऽपि च पूर्वोपचितसंस्कारपाटवाद् मां परमात्मानं विदुर्जानन्ति । ततः संसाराद् मुच्यन्ते इत्यभिप्रायः ॥ इदन्तु बोध्यम् । ऽजरामरणादिलक्षणसंसारनिवृत्त्यर्थं निर्गुणं निष्प्रपञ्चं परमात्मानं माम् उत्तमाधिकारिणो जानन्तिऽ इत्युक्तं ऽमामेव ये प्रपद्यन्तेऽ इत्यादौ । मध्यमाधिकारिणामनुग्रहाय सगुणस्य सप्रपञ्चस्य ध्येयत्वमाह ऽमामाश्रित्य यतन्ति येऽ इत्यादिना । प्रयाणकालेऽपि च मां ते विदुर्युक्तचेतसःऽ इत्यनेन युक्तचेतसां मृत्युकालेऽपि भगवद्भावनाबशाद् भगवत्तत्त्वज्ञानम् अप्रतिह तिष्ठतीत्याह । तदेवम् अनेन सप्तमाध्यायेन उत्तमाधिकारिणं प्रति ज्ञेयं निर्गुणं ब्रह्म निरूपयता निर्गुणब्रह्मज्ञानार्थमेव मध्यमाधिकारिणं प्रति ध्येयं सगुणं ब्रह्म निरूपयता च तत्पदलक्ष्यं तत्पदवाच्यं च ऽतत् त्वमसिऽ इत्यन्नत्यं ब्रह्म दर्शितम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+येषां त्वनेकजन्मकृतसुकृतपुञ्जानां जनानां तत्पुण्यमहिम्ना पापं मज्ज्ञानप्रतिबन्धकमन्तं गतं नष्टम्, ते द्वन्द्वमोहेन पूर्वोक्तेन निर्मुक्ताः। अत एव दृढमचलं व्रतं नियमो येषां ते तथोक्ताः ; भगवानेव भजनीयः स चैवंरूप एवेति निश्चयवन्त इत्यर्थः। मां भजन्ते। एतादृशा एव ऽचतुर्विधा भजन्ते माम्ऽ इत्यत्रोक्ताः अत एव सुकृतिन इति तदुक्तम्। अतः ऽसर्वभूतानि संमोहं यान्तिऽ इत्युत्सर्गः, ऽतेषु सुकृतिनो भजन्तेऽ इत्यपवाद इत्यविरोधोऽध्यायार्थोपसंहारश्च ।  
+अथास्य फलं निरूपयन्नेवोत्तराध्यायसंगतिप्रदर्शनाय तत्प्रतिपाद्यमर्थमुपक्षिपति द्वाभ्याम्— जरामरणादिसर्वदुःखनिरासाय तदेकहेतुं मामीश्वरं वासुदेवमाश्रित्य ये यतन्ति भजन्ति, ते अन्तःकरणशुद्ध्या तद्ब्रह्म निर्गुणं तत्पदलक्ष्यं विदुर्जानन्ति; तथा अध्यात्मम् आत्मानं देहमधिकृत्य वर्तमानं कृत्स्नं कार्यकरणसंघातसहितं त्वंपदलक्ष्यं च विदुः; तथा तत्त्वंपदार्थैक्यज्ञानसाधनं यज्ञदानतपःश्रवणमननादि सकलं कर्म च विदुः अनुष्ठितवन्तो भवन्तीति यावत् ।  
+न चैवंविधानां मद्भक्तानामन्यकाले मद्विस्मरणशङ्कयाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+येषामिति । येषां तु इतरलोकविलक्षणानां तु पुण्यकर्मणां पुण्यरूपाणि कर्माणि येषां ते पुण्यकर्माणः तेषां पुण्यकर्मणां अनेकजन्मसु पुण्याचरणशीलानां मदुद्देशेन नित्यनैमित्तिककर्मानुष्ठानवतां प्रसिद्धानां जनानां जननधर्मिणां सफलजन्मनां तैः तैः पुण्यकर्मभिः पापं ज्ञानप्रतिबंधकं पापं अंतगतं नाशं प्राप्तम् । अस्तीति शेषः । ते पुण्यकर्माणः द्वंद्वमोहनिर्मुक्ताः संतः द्वंद्वयोः सुखदुःखयोः मोहः द्वंद्वमोहः द्वंद्वमोहेन रागद्वेषादिनिबंधनविपर्यासेन निर्मुक्ताः रहिताः द्वंद्वमोहनिर्मुक्ताः मां परमात्मानं भजंते वासुदेवः सर्वमिति ज्ञात्वा सप्रेमज्ञानसंपत्तिं कुर्वंति । कथंभूताः ते । दृढव्रताः दृढं व्रतं नियमः येषां ते दृढव्रताः अचलसंकल्पाः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+येषामिति । येषां त्वन्तगतं पापं दुष्कृतं जनानां पुण्यकर्मणां ते पुण्यकर्माणो द्वन्द्वमोहनिर्मुक्ता द्वन्द्वभ्रमरहिता भजन्ते सेवन्ते मां दृढव्रता दृढसङ्कल्पाः ।
 </details>
 </details>
 
@@ -485,16 +549,58 @@ Those mortals of pure deeds whose sin has come to an end, who are freed from the
 
 <details><summary>जयतीर्थः</summary>
 
-॥7.28॥ चतुर्विधाः 7।16 इत्यनेन गतार्थमुत्तरं वाक्यमित्यत आह
-**विपरीताश्चे**ति। त्वत्प्रपत्तेर्मायाकरणाकारणत्वात् स्वदोषाद्वा त्वां न
-प्रपद्यन्त इत्यत्र कथं निर्णयः इत्यतस्तदुक्तम्। सर्वभूतानि सम्मोहं
-यान्ति चेत् लुप्तो मुक्तिमार्ग इत्याशङ्क्याऽत्र द्वन्द्वमोहरहिताश्च
-केचित्सन्तीत्याहेत्यर्थः।
+॥7.28॥ चतुर्विधाः 7।16 इत्यनेन गतार्थमुत्तरं वाक्यमित्यत आह **विपरीताश्चे**ति। त्वत्प्रपत्तेर्मायाकरणाकारणत्वात् स्वदोषाद्वा त्वां न प्रपद्यन्त इत्यत्र कथं निर्णयः इत्यतस्तदुक्तम्। सर्वभूतानि सम्मोहं यान्ति चेत् लुप्तो मुक्तिमार्ग इत्याशङ्क्याऽत्र द्वन्द्वमोहरहिताश्च केचित्सन्तीत्याहेत्यर्थः।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Those men of righteous deeds whose sin is reduced to nothing, become freed from the delusion of the pairs of opposites and, being steadfast in vows, worship Me.
+
+V. Become freed...opposites; free from perverse notions with regard to both sets given above. (28.)
+
+A. If it be asked what is the benefit of worshipping the Lord, in reply the worship spoken of in the above is recapitulated and the perception of Brahman is shown to be its result.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+येषां त्वन्तगतं पापं जनानां पुण्यकर्मणाम् । ते द्वन्द्वमोहनिर्मुक्ता भजन्ते मां दृढव्रता इत्यत्र अन्तगतं नाशं प्राप्तम् ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ लुप्तो मुक्तिमार्ग इति । उपदेष्टॄणामभावादिति भावः ॥ २८ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ इत्यत्र इत्युभयकोटिकसंशये । तदुक्तमिति ॥ मोहाख्य-स्वदोषादेव न मां प्रपद्यन्ते, न मत्प्रपत्तेर्मायातरणाकारणत्वादिति निर्णायकम् ‘ न मां दुष्कृतिनः’ इत्यादिनोक्तमित्यर्थः । लुप्तो मुक्तिमार्ग इति ॥ उपदेष्टॄणामभावादिति भावः ॥ २८ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ गतार्थमिति । ‘सुकृतिनो भजन्ते’ इति सुकृतिनां भगवद्भजनमुक्तम् । अत्रापि ‘ते पुण्यकर्माणो भजन्ते’ इति वचने पुनरुक्तमित्यर्थः । एतच्चोद्य-निरासायार्थभेदं दर्शयति – त्वत्प्रपत्तेरिति ॥ तदुक्तं ‘चतुर्विधाः’ इति उक्तम् । लुप्तो मुक्तिमार्ग इति । ज्ञानस्यैव मुक्तयुपायत्वात् सर्वेषां शरीरसङ्ग्रहाद् आरभ्य इच्छाद्वेषसमुत्थद्वन्द्वमोहस्या-वर्जनीयतया उपदेष्टॄणामुपदेश्यानां च ज्ञानाभावप्रसक्त्या कस्यापि मुक्तिर्न स्यादिति भावः । अत्र ‘येषां त्वन्तगतं पापम्’ इति श्लोके ॥
+
+सर्वभूतानि सम्मोहं यान्ति चेद् लुप्तो मुक्तिमार्ग इत्याशङ्क्य द्वन्द्वमोहरहिताश्च केचित् सन्तीत्युच्यते येषामिति । अन्तगतं नाशं प्राप्तम्, ‘द्वितीया श्रितातीतपतितगत’ इति समासः । द्वन्द्वमोहनिर्मुक्ता द्वन्द्वविषयमिथ्याज्ञानहीना दृढव्रताः सन्तो मां भजन्ते ॥ २८ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+गतार्थतानिरासायार्थभेदं वक्ति– त्वत्प्रपत्तेरिति ॥ ‘दैवी ह्येषा’ इत्यादि श्लोकद्वयतात्पर्यानुवादः क्रमात् पञ्चम्यन्तद्वयेन ॥ तदुक्तमिति ॥ ‘चतुर्विधाः’ इत्याद्युक्त-मित्यर्थः ॥ ‘इच्छा’ इत्यादि श्लोकार्थानुवादः– सर्वभूतानीत्यादि ॥ २८ ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ लुप्तो मुक्तिमार्ग इति ॥ उपदेष्टृ ूणामभावादित्यर्थः ॥ २८ ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+ननु सर्वभूतानां सम्मोहे कथं चतुर्विधास्तं भजन्ते ? कथं च तत्रापि केचित् तमेव शरणं व्रजन्ति ? इत्याशङ्कापरिहारत्वेनोत्तरं श्लोकमवतारयति– विपरीताश्चेति ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+येषां तु इतरैर्विलक्षणानां सफलजन्मनां पुण्यकर्मणाम् अनेकजन्मसु पुण्याचरणशीलानां तैस्तैः पुण्यैः मदाराधनरूपैः स्वोचितनिष्कामकर्मभिर्मद्विषयकपापम् अन्तगतम् अन्तम् अवसानं प्राप्तं ते पापाभावेन निमित्तेन द्वन्द्वमोहेन = रागद्वेषादिनिबन्धनविपर्य्यासेन स्वत एव निर्मुक्ताः दृढव्रताः अचलसङ्कल्पाः सर्वथा भगवान्नेव भजनीयप्रेष्ठः स चैवंरूप एवेति प्रमाणजनिताप्रामाण्यशङ्काशून्यविज्ञानाः सन्तः मां सर्वेश्वरं भजन्ते अनन्यशरणाः सन्तः सेवन्ते। अतः सत्त्वशोधकमदाराधनरूपनिष्कामकर्मानुष्ठानाय यजनीयमिति भावः। ‘मां भजन्ते’ इत्युक्तानुवादेनोक्तमेव भगवद्भजनस्य विज्ञानाख्यं फलं तत्रान्योपायनिवृत्त्यर्थमाह - जरेति॥
 </details>
 </details>
 
@@ -536,24 +642,12 @@ Those men of righteous deeds whose sin is reduced to nothing, become freed from 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥7.28॥ येषां त्विति। सुकृतिनां जनानां पापमात्रं नष्टं पापरूपं
-प्रतिबन्धकं वा ते मां दृढव्रताः सन्तो भजन्ते। मां भजन्तो दृश्यन्त
-इत्यर्थः।
+॥7.28॥ येषां त्विति। सुकृतिनां जनानां पापमात्रं नष्टं पापरूपं प्रतिबन्धकं वा ते मां दृढव्रताः सन्तो भजन्ते। मां भजन्तो दृश्यन्त इत्यर्थः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥7.28॥ ननु ये मोहयुक्तास्तन्मध्ये तत्सङ्गिन एव केचन पूर्वमभजन्तः
-पश्चात् त्वद्भजनप्रवृत्ताः कथं भवन्ति इत्यत आह येषामिति। येषां
-दुर्लभानां भाग्यवतां पुण्यकर्मणां मद्दर्शनादिना पुण्याचरणशीलानां महत्सु
-विनयादियुक्तानाम्। तु पुनः जनादिक्लेशयुक्तानां पापं
-मत्स्वरूपज्ञानप्रतिबन्धकं अन्तभावं गतं प्राप्तं नष्टमिति यावत्। ते
-द्वन्द्वमोहनिर्मुक्ताः स्वसुखदुःखादिमोहनिर्मुक्ताः दृढव्रताः
-दृढसङ्कल्पाः मदेकनिष्ठाः मां भजन्ते। अत्रायं भावः पूर्वजन्मकृतं
-यत्किञ्चित् पुण्यकर्म तेन जन्मान्तरे प्रवृद्धमाने वाऽनेकजन्मनि वयसः
-परिपाके पुण्योपचितमरणभयेन तन्निवृत्त्यर्थं मद्भजनप्रवृत्ता भवन्ति।
-अतएवजन्मान्तरसहस्रेषु तपोज्ञानसमाधिभिः। नराणां क्षीणपापानां कृष्णे
-भक्तिः प्रजायते पां.गी.40 इति भागवतैरुक्तम्।
+॥7.28॥ ननु ये मोहयुक्तास्तन्मध्ये तत्सङ्गिन एव केचन पूर्वमभजन्तः पश्चात् त्वद्भजनप्रवृत्ताः कथं भवन्ति इत्यत आह येषामिति। येषां दुर्लभानां भाग्यवतां पुण्यकर्मणां मद्दर्शनादिना पुण्याचरणशीलानां महत्सु विनयादियुक्तानाम्। तु पुनः जनादिक्लेशयुक्तानां पापं मत्स्वरूपज्ञानप्रतिबन्धकं अन्तभावं गतं प्राप्तं नष्टमिति यावत्। ते द्वन्द्वमोहनिर्मुक्ताः स्वसुखदुःखादिमोहनिर्मुक्ताः दृढव्रताः दृढसङ्कल्पाः मदेकनिष्ठाः मां भजन्ते। अत्रायं भावः पूर्वजन्मकृतं यत्किञ्चित् पुण्यकर्म तेन जन्मान्तरे प्रवृद्धमाने वाऽनेकजन्मनि वयसः परिपाके पुण्योपचितमरणभयेन तन्निवृत्त्यर्थं मद्भजनप्रवृत्ता भवन्ति। अतएवजन्मान्तरसहस्रेषु तपोज्ञानसमाधिभिः। नराणां क्षीणपापानां कृष्णे भक्तिः प्रजायते पां.गी.40 इति भागवतैरुक्तम्।
 </details>
 </details>
 
@@ -563,9 +657,183 @@ Those men of righteous deeds whose sin is reduced to nothing, become freed from 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥7.28॥ कुतस्तर्हि केचन त्वां भजन्तो दृश्यन्ते तत्राह **येषामिति।**
-येषां तु पुण्याचरणशीलानां सर्वं प्रतिबन्धकं पापमन्तगतं नष्टं ते
-द्वन्द्वनिमित्तेन मोहेन निर्मुक्ताः दृढव्रता एकान्तिनः सन्तो मां भजन्ते।
+॥7.28॥ कुतस्तर्हि केचन त्वां भजन्तो दृश्यन्ते तत्राह **येषामिति।** येषां तु पुण्याचरणशीलानां सर्वं प्रतिबन्धकं पापमन्तगतं नष्टं ते द्वन्द्वनिमित्तेन मोहेन निर्मुक्ताः दृढव्रता एकान्तिनः सन्तो मां भजन्ते।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/07_jnAna-vijnAna-yogaH/28_yeShAn_tvantagata.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तर्हि केषां भक्ताव् अधिकार इत्य् अत आह येषां पुण्य-कर्मणां पापं त्वं तु गतम् अन्त-कालं प्रान्तं नश्यद्-अवस्थम्, न तु सम्यक् नष्टम् इत्य् अर्थः । तेषां सत्त्व-गुणोद्रेके सति तमो-गुण-ह्रासः । तस्मिन् सति तत्-कार्यो मोहो ऽपि ह्रसति । मोह-ह्रासे सति ते खलु अत्यासक्ति-रहिता यादृच्छिक-मद्-भक्त-सङ्गेन भजन्ते मात्रम् । ये तु भजनाद्य्-अभ्यासतः सम्यक् नष्ट-पापास् ते मोहेन निःशेषेण मुक्ता दृढ-व्रताः प्राप्त-निष्ठाः सन्तो मां भजन्ते । न चैवं पुण्य-कर्मैव सर्व-विधयोः भक्तेः कारणम् इति मन्तव्यम् ।
+
+यं न योगेन साङ्ख्येन दान-व्रत-तपो- ऽध्वरैः ।  
+व्याख्या-स्वाध्याय-सन्न्यासैः प्राप्नुयाद् यत्नवान् अपि ॥ [भ्प् ११।१२।९]
+
+इति भगवद्-उक्तेः । केवल-भक्ति-योगस्य पुण्यादि-कर्माश्रयं नैव कारणम् इति बहुशः प्रतिपादनात् ॥२८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ननु केषाञ्चित् त्वद्-भक्तिः प्रतीयते सा न स्यात् । सर्व-भूतानि सर्गे सम्मोहं यान्तीत्य् उक्तेर् इति चेत् तत्राह येषां प्राणिनां यादृच्छिक-महत्तम-दृष्टि-पातात् पापम् अन्त-गतं नाशं प्राप्तम् अभूत् विष्णोर् भूतानि भूतानां पावनाय चरन्ति हि [भ्प् ११।२।२८] इति स्मृतेः । कीदृशानाम् इत्य् आह पुण्येति । पुण्यं मनोज्ञं कर्म महत्तम-वीक्षण-रूपं येषां पुण्यं तु चार्व् अपि इत्य् अमरः । ते दृढ-व्रता महत्-प्रसङ्ग-प्राप्त-निष्ठा द्वन्द्व-मोहेन निर्मुक्ता मत्-तत्त्व-ज्ञाः सन्तो मां भजन्ते ॥२८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/07_jnAna-vijnAna-yogaH/28_yeShAn_tvantagata.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+ननु यदि सर्ग एव सर्वभूतानि संमोहं यान्ति चेत्कथं तर्हि केचित्त्वां भजन्तो दृश्यन्त इत्यत आह-येषामिति । येषां तु पूर्वजन्मसुकृतपुण्यकर्मणां जनानां सुकृतकार्यभूतोत्तमजन्मवतां पूर्वजन्मकृतपुण्यबलाज्जन्मत एव ज्ञानप्रतिबन्धकं पापमन्तगतमन्तमवसानं प्राप्तं नष्टमित्यर्थः । ते निष्पापाः सन्तो रागद्वेषनिमित्तेन द्वन्द्वमोहेन विपर्ययज्ञानेन निर्मुक्ता निःशेषेण मुक्तास्तत्त्वज्ञानार्हा दृढव्रताः सन्तो मां सर्वज्ञं सर्वकारणं सर्वेश्वरं सर्वकर्मफलप्रदातारमाश्रितवात्सल्यजलधिं भजन्ते सर्वात्मना सेवन्ते ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(येषां त्व् अन्तं गतं पापं जनानां पुण्यकर्मणाम् । ते द्वन्द्वमोहनिर्मुक्ता भजन्ते मां दृढव्रताः ॥ )
+
+येषाम् इति । येषां त्व् अन्तं गतं पापं क्षीणं पापं
+
+पुण्यकर्मोपचयात् ते रागद्वेषसमुत्थद्वन्द्वमोहविनिर्मुक्ता भजन्ते मां दृढव्रताः ॥ २८ ॥
+
+एवम् ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+Then , who are the delusion-free people , knowing You according to shaastras,worship You as their Self ?
+
+Bhagavan sets forth as follows,
+
+In brief,
+
+Those worship Me with steadfast will -
+
+who don't have any more sin, who act righteously and who are liberated from dualities.
+
+They worship Me , the Supreme Self, whose sins have almost been wiped out ,समाप्तप्रायं पापं , whose acts are righteousand productive of psychological purification,पुण्यकर्मणां सत्त्वशुद्धिकारणं , and get liberated from the delusive dualities , द्वन्द्वमोहनिर्मुक्ताः .
+
+Their worship is with a steadfast will,दृढव्रताः .
+
+మఱి, ద్వన్ద్వాల మోహంలోనుండి బయటపడి,శాస్త్రం చెప్పినవిధంగా ఆత్మభావంతో భజించేదిఎవరు ?
+
+భగవన్తుడు ఆ విషయాన్ని చెపుతున్నాడు,
+
+**యేషాంత్వన్తగతం పాపం జనానాం పుణ్యకర్మణామ్,**
+
+**తే ద్వన్ద్వమోహనిర్ముక్తా భజన్తే మాం దృఢవ్రతాః.**
+
+_నన్దిని_
+
+పాపాలు చాలామట్టుకు క్షీణించిన పుణ్యాత్ములు మాత్రము ( ఇది అపవాదమేను, ఇట్టివారు అరుదుగానే ఉంటారు )ఇచ్ఛాద్వేషాలనే ద్వన్ద్వాలు కలుగ జేసిన మోహంలోనుండి బయటపడి,దృఢ నిశ్చయంతోఆత్మను భజిస్తారు.
+
+'సర్వభూతాని' అని 27వ శ్లోకంలో చెప్పిన విధంగామోహం అన్ని ప్రాణులనూ కప్పివేస్తున్నదే,అదీ జన్మసమయంలోనే -మరి 'చతుర్విధా భజన్తే మామ్' అని చెప్పినావే,యీ నాలుగు విధాలుగా భజించేందుకు మిగిలింది ఎవరు అంటే -
+
+పూర్వజన్మలలోని పుణ్యఅతిశయం చేతజ్ఞానప్రతిబంధకాలైన పాపాలు నష్టప్రాయమగుట వల్ల (धर्मेण पापमनुदति అని శ్రుతి చెప్పింది కదా, కనుక ) రాగద్వేషాదులు వాటంతట అవే విడిచిపెట్టి పోవుటవల్ల పునరావృత్తి లేకపోవుటవల్లా,
+
+_దృఢ వ్రతాః_ - అచలమైన సంకల్పం కలవారు ,
+
+'నాతోసహఈజగత్తు అంతా బ్రహ్మమే' అనే నిశ్చయబుద్ధి కలవారు ,
+
+ఆత్మతత్త్వం ఇదే - మరొకటి కాదు అనే నిశ్చితవిజ్ఞానం కలవారు,
+
+_मां भजन्ते_నన్ను,పరమాత్మగా ,సేవిస్తారు .
+
+సారం- ఈజన్మలోని లేదా జన్మాన్తరంలోని నిష్కామకర్మాచరణంతో చిత్తశుద్ధి కలిగి,చిత్తశుద్ధితో మోహం తొలగిపోయి,
+
+మోహనిర్మూలనంతో ఆత్మానాత్మజ్ఞానం కలిగి,
+
+... క్రమంగాఆత్మసాక్షాత్కారాన్ని - క్రమ ముక్తిని-పొందుతారు,ఇతిభావః...mvr
+
+**साधिभूताधिदैवं मां साधियज्ञं च ये विदुः ,**
+
+**प्रयाणकालेपिच मां ते विदुर्युक्तचेतसः**
+
+**____________________________**
+
+_नन्दिनी_
+
+भक्तानां मृत्युकाले अपि मत् विस्मरणं न शङ्कनीयम्
+
+1 _अधिभूतं_-कार्यं सर्वम् ,
+
+2 _अधिदैवं_-हिरण्यगर्भः, अग्निः,
+
+ताभ्यां सह वर्तत इतिसाधिदैवम्
+
+3 _अधियज्ञं_-यज्ञाधिदेवता ।
+
+तेन सहवर्तत इति साधियज्ञम्
+
+तेन सहितं
+
+_मां_-परं ब्रह्म
+
+_युक्तचेतसः_- तत् स्मरणवन्तः सन्तः
+
+_ये विदुः_-स्वप्राप्यफलानुगुणं ये विदुः ( ये पश्यन्ति) , न तु मत्तो भिन्नं न श्रुण्वन्ति/
+
+न पश्यन्ति/ न स्मरन्तिअन्यः ।
+
+तदत्र शुद्धबुद्धीनां ज्ञेयं ब्रह्म निरूपितं,
+
+मध्याधिकारिणां ध्येयं बोधाय हरिणेरितम्।
+
+Iexist amidst elements and amidst divinities and sacrifices. Those who know that I exist in such manifestations can knowMe with concentrated minds ,at the time of departure ie death.
+
+**సాధిభూతాధిదైవం మాం సాధియజ్ఞం చ యే విదుః ,**
+
+**ప్రయాణకాలేపి చ మాం తే విదుర్యుక్తచేతసః .**
+
+_నన్దిని_
+
+_अधिभूत_ప్రాణుల సముదాయాన్ని అధిష్ఠించి ఉన్న నన్ను,
+
+_अधिदैव_ఇన్ద్రియాలను అధిష్ఠించి ఉన్న తత్త్వమైన నన్ను ,
+
+_अधियज्ञ_ యజ్ఞాన్ని ( త్యాగాన్ని) అధిష్ఠించిన తత్త్వం గా ఉన్న నన్ను ,
+
+తెలుసుకున్నవారు -మరణసమయంలో కూడా ఏకాగ్రచిత్తంతో నన్ను సాక్షాత్కరించుకుంటారు.
+
+ఇటువంటి నాభక్తులు - శరీరాన్ని విడిచిపెట్టేసమయంలో దేహేన్ద్రియాల బాధలు మిక్కుటంగా ఉన్నందువల్ల నన్ను విస్మరిస్తారనే శంక అక్కరలేదు.
+
+నన్ను భూతాలన్నిటిలోనూ,అన్ని దేవతలలోనూ/ అన్ని ఇన్ద్రియాలలోనూ,అన్ని త్యాగపూర్వక మహద్విషయాలలోనూ చూచే -సదా సమాహితమనస్సు గలవారు
+
+ఆ సంస్కారబలంతో ప్రాణోత్క్రమణకాలంలో, च'చ' కారం వల్ల అప్రయత్నంగానే , సర్వాత్మకుడనైన నన్ను తలుచుకుంటారు.ఆవిధంగా నా భక్తియోగంతో కృతార్థులవుతారు.
+
+భక్తులకు ప్రత్యక్షంగానో , పరోక్షంగానో పరమాత్మస్ఫురణ కలిగించే విషయజాతం ప్రపంచంలో సమృద్ధిగా వున్నది- అందుకే, భాగవతంగజేన్ద్ర మోక్షంలో ( 8. 04. 17 నుండి 23 వరకూ) ఫలశ్రుతిని చెప్పుతూ భగవన్తుడు-
+
+" తెల్లవారుఝామున లేచి నన్నో,నిన్నో,యీ సరస్సునో,పర్వతాలనో,గిరికన్దరాలనో,అడవినో,ఇక్కడ వర్ణించిన చెట్లూ మొక్కలనో,బ్రహ్మనో,శివుణ్ణో , పాలపుంతనో,శ్వేతద్వీపాన్నో,భగవదలంకారాలనో,ఆయుధాలనో,వేదాన్నో,నారదాది ఋషులనో,ఏదో ఒక అవతారాన్నో,ప్రహ్లాదాది భక్తులనో,చన్ద్ర సూర్య అగ్నులనో,ఓంకారాన్నో,గోవునో,వేదపండితులనో...గంగాది పుణ్యనదులనో,మంచి మనుష్యులనో తలుచుకుంటే చాలు - నేను,ప్రాణాత్యయంలో విమలమతిని ప్రసాదిస్తా" నన్నాడు -పరంపరయా భగవత్ స్ఫురణ జరుగుతుంది గనుక.
+
+మరణసమయం గుఱించి ఎందుకు చెప్పుట? అంటే,यान्ते मतिः सा गतिः , మృత్యుకాలంలో మనస్సు దేనిపై నిలిచిఉంటుందో ఆజన్మయే తదుపరి పుట్టుక కనుక.
+
+భరతచక్రవర్తి వానప్రస్థాశ్రమంలో ఉండికూడా మరణకాలంలో లేడిపిల్లను తలుచుకొని లేడిగానే ఇంకో జన్మను ఎత్తుట భాగవతం 5. 8. 27... इतरवन्मृगशरीरमवाप లో చెప్పబడినది కనుక.
+
+భక్తులకు యోగభ్రంశత్వశంక అక్కరలేదని పిణ్డితార్థము.
+
+ఈవిధంగా ఏడవ అధ్యాయం ఉత్తమాధికారి యొక్క జ్ఞేయాన్నిగురించి వివరించుట - మొదటఆ జ్ఞానం పొందేందుకైమధ్యమాధికారి కోసంతత్ పదవాచ్యాన్ని ప్రతిపాదించుట- తత్ పదవాచ్యాన్నీ , దాని లక్ష్యాన్నీ వివరించుట జరిగింది, ఇతిభావః ...mvr
+
+**इति श्रीमद्भगवद्गीताभाष्ये विज्ञानयोगो नाम सप्तमोध्यायः .**
+
+**____________________________________**
+
+**हरये नमः**
+
+**___________________________________**
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवं मायाया दुरतिक्रमत्वे तदीयमोहात्कदा मुक्तिः स्यादित्यत आह ।  
+पुण्यकर्मणां पुण्यशालिनां येषां जनानां तु पापमन्त्यगतं अन्तं नाशं गतं प्राप्तं समाप्तप्रायमित्यर्थः । ते द्वन्द्वमोहनिर्मुक्ताः द्वन्द्वरूपः पूर्वमुक्तो यो मोहः द्वन्द्वमोहस्तेन निर्मुक्ता दृढव्रताः परमात्मैव मम प्राप्यो नान्य इत्याकारकदृढव्रतविशिष्टास्सन्तो मां परामात्मानं भजन्ते सेवन्ते । एवं द्वंद्वमोहविनिर्मुक्ताः श्रद्धावंत एव परमात्मनि एकीभवितुमर्हन्तीत्यर्थः ॥ २८ ॥
+</details>
 
 </details>
 
@@ -576,8 +844,7 @@ Those men of righteous deeds whose sin is reduced to nothing, become freed from 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-7.28 But the doers of good deeds, whose sins have come to an end, are freed from the delusion of the pairs of opposites. They worship Me,
-steadfast in their vows.
+7.28 But the doers of good deeds, whose sins have come to an end, are freed from the delusion of the pairs of opposites. They worship Me, steadfast in their vows.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -592,31 +859,53 @@ steadfast in their vows.
 
 <details><summary>शङ्करनारायणः</summary>
 
-7.28. But those men of virtuous deeds, whose sin has come to an end-they, being free from the delusion of pairs \[of opposites\],
-worship Me with firm resolve.
+7.28. But those men of virtuous deeds, whose sin has come to an end-they, being free from the delusion of pairs \[of opposites\], worship Me with firm resolve.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-7.28 But those men of virtuous deeds whose sins have come to an end, and who are freed from the delusion of the pairs of opposites, worship Me,
-steadfast in their vows.
+7.28 But those men of virtuous deeds whose sins have come to an end, and who are freed from the delusion of the pairs of opposites, worship Me, steadfast in their vows.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-7.28 येषाम् of whom; तु but; अन्तगतम् is at the end; पापम् sin; जनानाम्
-of men; पुण्यकर्मणाम् of men of virtuous deeds; ते they;
-द्वन्द्वमोहनिर्मुक्ताः freed from the delusion of the pairs of opposites; भजन्ते worship; माम् Me; दृढव्रताः men steadfast in vows.Commentary By the performance of good deeds the heart is slowly purified Sattva increases Rajas and Tamas are gradually thinned out. The mind becomes serene and calm. The little selfarrogating personality slowly dies. You grow in spirituality. The divine flame becomes brighter and brighter. You become impersonal.Sin To forget ones identity with the Supreme Soul is the greatest sin. To see difference is sin. To take the body as the Self; to believe that this world is real is sin. Selfishness is sin. Egoism is sin. Ignorance is sin.Steadfast in vows The man steadfast in vows entertains a firm resolve I must realise the Self now I will not budge an inch from my seat till I attain Selfrealisation. He has the firm conviction that Brahman is the only Reality. This world is unreal. It is like a mirage. I can attain immortality and eternal bliss if I realise the Self only. There is not an iota of happiness in the sensual objects. Therefore the Lord says; Those persons of pure deeds worship Me steadfast in vows.
+7.28 येषाम् of whom; तु but; अन्तगतम् is at the end; पापम् sin; जनानाम् of men; पुण्यकर्मणाम् of men of virtuous deeds; ते they; द्वन्द्वमोहनिर्मुक्ताः freed from the delusion of the pairs of opposites; भजन्ते worship; माम् Me; दृढव्रताः men steadfast in vows.Commentary By the performance of good deeds the heart is slowly purified Sattva increases Rajas and Tamas are gradually thinned out. The mind becomes serene and calm. The little selfarrogating personality slowly dies. You grow in spirituality. The divine flame becomes brighter and brighter. You become impersonal.Sin To forget ones identity with the Supreme Soul is the greatest sin. To see difference is sin. To take the body as the Self; to believe that this world is real is sin. Selfishness is sin. Egoism is sin. Ignorance is sin.Steadfast in vows The man steadfast in vows entertains a firm resolve I must realise the Self now I will not budge an inch from my seat till I attain Selfrealisation. He has the firm conviction that Brahman is the only Reality. This world is unreal. It is like a mirage. I can attain immortality and eternal bliss if I realise the Self only. There is not an iota of happiness in the sensual objects. Therefore the Lord says; Those persons of pure deeds worship Me steadfast in vows.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But those of virtuous actions whose sins have been at an end, are freed from the delusion of the dualities and worship Me with firmness of vow.
+
+But then, how is it that some people are seen to worship You? That is being answered: But those etc. But those habituated to virtuous actions whose sins, which are obstructions in the way (of realization), have been at an end, destroyed, are freed from the delusion arising out of the dualities, and worship Me with firmness of vow, i.e., being devoted to Me alone.
 </details>
 
 <details><summary>Telang</summary>
 
 But the men of meritorious actions, whose sins have terminated, worship me, being released from the delusion (caused) by the pairs of opposites, and being firm in their beliefs.
+</details>
+
+<details><summary>Ganguli</summary>
+
+But those persons of meritorious deeds whose sins have attained their end, being freed from the delusion of pairs of opposites, worship me, firm in their vow (of that worship).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Those men of virtuous deeds, whose sin has come to an end,—they, freed from the delusion of the pairs of opposites, worship Me with firm resolve.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But those men of pure deeds, in whom sin is to an end, they, freed from the delusive pairs of opposites, worship Me, steadfast in rows.(28)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But those men of pure deeds, in whom sin is come to an end, they, freed from the delusive pairs of opposites, worship Me, steadfast in vows.
+
+**येषाम्** of whom; **तु** indeed; **अन्तगतं=अंतं गतं** gone, to end; **पापं** sin; **जनानाम्** of men;**पुण्यकर्मणाम्=पुण्यं कर्म येषाम् तेषाम्** pure, action, whose, of them; **ते** they; **द्वंद्वमोहनिर्मुक्ताः=द्वंद्वस्य मोहात् निर्मुक्ताः**of pairs, from delusion, freed; **भजंते** worship; **मां** me; **दृढव्रताः=दृढं व्रतं येषां ते** firm, row, whose, they.
+
+**जरामरणमोक्षाय मामाश्रित्य यतंति येI
 </details>
 </details>
 
@@ -627,68 +916,34 @@ But the men of meritorious actions, whose sins have terminated, worship me, bein
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।7.28।। परन्तु जिन पुण्यकर्मा मनुष्योंके पाप नष्ट गये हैं, वे
-द्वन्द्वमोहसे रहित हुए मनुष्य दृढ़व्रती होकर मेरा भजन करते हैं।
+॥7.28॥ परन्तु जिन पुण्यकर्मा मनुष्योंके पाप नष्ट गये हैं, वे द्वन्द्वमोहसे रहित हुए मनुष्य दृढ़व्रती होकर मेरा भजन करते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।7.28।।***व्याख्या--'*येषां त्वन्तगतं पापं जनानां पुण्यकर्मणाम्'**
-**द्वन्द्वमोहसे'--**मोहित मनुष्य तो भजन नहीं करते और जो द्वन्द्वमोहसे
-मोहित नहीं हैं वे भजन करते हैं तो भजन न करनेवालोंकी अपेक्षा भजन
-करनेवालोंकी विलक्षणता बतानेके लिये यहाँ तु पद आया है। जिन मनुष्योंने
-अपनेको तो भगवत्प्राप्ति ही करनी है इस उद्देश्यको पहचान लिया है अर्थात्
-जिनको उद्देश्यकी यह स्मृति आ गयी है कि यह मनुष्यशरीर भोग भोगनेके लिये
-नहीं है प्रत्युत भगवान्की कृपासे केवल उनकी प्राप्तिके लिये ही मिला है
-ऐसा जिनका दृढ़ निश्चय हो गया है वे मनुष्य ही पुण्यकर्मा हैं। तात्पर्य यह
-हुआ कि अपने एक निश्चयसे जो शुद्धि होती है पवित्रता आती है वह यज्ञ दान तप
-आदि क्रियाओंसे नहीं आती। कारण कि हमें तो एक भगवान्की तरफ ही चलना है यह
-निश्चय स्वयंमें होता हैऔर यज्ञ दान आदि क्रियाएँ बाहरसे होती
-हैं। '**अन्तगतं पापम्'**कहनेका भाव यह है कि जब यह निश्चय हो गया कि
-मेरेको तो केवल भगवान्की तरफ ही चलना है तो इस निश्चयसे भगवान्की सम्मुखता
-होनेसे विमुखता चली गयी जिससे पापोंकी जड़ ही कट गयी क्योंकि भगवान्से
-विमुखता ही पापोंका खास कारण है। सन्तोंने कहा है कि डेढ़ ही पाप है और
-डेढ़ ही पुण्य है। भगवान्से विमुख होना पूरा पाप है और दुर्गुणदुराचारोंमें
-लगना आधा पाप है। ऐसे ही भगवान्के सम्मुख होना पूरा पुण्य है और
-सद्गुणसदाचारोंमें लगना आधा पुण्य है। तात्पर्य यह हुआ कि जब मनुष्य
-भगवान्के सर्वथा शरण हो जाता है तब उसके पापोंका अन्त हो जाता है। दूसरा भाव
-यह है कि जिनका लक्ष्य केवल भगवान् हैं वे पुण्यकर्मा हैं क्योंकि भगवान्का
-लक्ष्य होनेपर सब पाप नष्ट हो जाते हैं। भगवान्का लक्ष्य होनेपर पुराने
-किसी संस्कारसे पाप हो भी जायगा तो भी वह रहेगा नहीं क्योंकि हृदयमें
-विराजमान भगवान् उस पापको नष्ट कर देते हैं
+॥7.28॥***व्याख्या--'*येषां त्वन्तगतं पापं जनानां पुण्यकर्मणाम्'** **द्वन्द्वमोहसे'--**मोहित मनुष्य तो भजन नहीं करते और जो द्वन्द्वमोहसे मोहित नहीं हैं वे भजन करते हैं तो भजन न करनेवालोंकी अपेक्षा भजन करनेवालोंकी विलक्षणता बतानेके लिये यहाँ तु पद आया है। जिन मनुष्योंने अपनेको तो भगवत्प्राप्ति ही करनी है इस उद्देश्यको पहचान लिया है अर्थात् जिनको उद्देश्यकी यह स्मृति आ गयी है कि यह मनुष्यशरीर भोग भोगनेके लिये नहीं है प्रत्युत भगवान्की कृपासे केवल उनकी प्राप्तिके लिये ही मिला है ऐसा जिनका दृढ़ निश्चय हो गया है वे मनुष्य ही पुण्यकर्मा हैं। तात्पर्य यह हुआ कि अपने एक निश्चयसे जो शुद्धि होती है पवित्रता आती है वह यज्ञ दान तप आदि क्रियाओंसे नहीं आती। कारण कि हमें तो एक भगवान्की तरफ ही चलना है यह निश्चय स्वयंमें होता हैऔर यज्ञ दान आदि क्रियाएँ बाहरसे होती हैं। '**अन्तगतं पापम्'**कहनेका भाव यह है कि जब यह निश्चय हो गया कि मेरेको तो केवल भगवान्की तरफ ही चलना है तो इस निश्चयसे भगवान्की सम्मुखता होनेसे विमुखता चली गयी जिससे पापोंकी जड़ ही कट गयी क्योंकि भगवान्से विमुखता ही पापोंका खास कारण है। सन्तोंने कहा है कि डेढ़ ही पाप है और डेढ़ ही पुण्य है। भगवान्से विमुख होना पूरा पाप है और दुर्गुणदुराचारोंमें लगना आधा पाप है। ऐसे ही भगवान्के सम्मुख होना पूरा पुण्य है और सद्गुणसदाचारोंमें लगना आधा पुण्य है। तात्पर्य यह हुआ कि जब मनुष्य भगवान्के सर्वथा शरण हो जाता है तब उसके पापोंका अन्त हो जाता है। दूसरा भाव यह है कि जिनका लक्ष्य केवल भगवान् हैं वे पुण्यकर्मा हैं क्योंकि भगवान्का लक्ष्य होनेपर सब पाप नष्ट हो जाते हैं। भगवान्का लक्ष्य होनेपर पुराने किसी संस्कारसे पाप हो भी जायगा तो भी वह रहेगा नहीं क्योंकि हृदयमें विराजमान भगवान् उस पापको नष्ट कर देते हैं
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।7.28।। जिन पुण्यकर्मी पुरुषों का पाप नष्ट हो गया है इस कथन को सम्यक्
-प्रकार से समझना आवश्यक है। पाप मनुष्य का स्वभाव नहीं हैं वेदान्त के
-अनुसार वह मनुष्य द्वारा किये गये गलत निर्णय अर्थात् विपरीत ज्ञान का
-परिणाम है जिसने आत्मचैतन्य को आच्छादित सा कर दिया है। पाप का मुख्य कारण
-है बाह्य स्थूल जगत् के निम्न स्तरीय विषयोपभोग के लिए हमारे मन की तृष्णा
-और स्पृहा। पापी पुरुष वह है जिसका अत्यधिक समय और ध्यान केवल अपने देहसुख
-के लिए ही व्यक्त होता है। ऐसे पुरुष में देह स्वामी और आत्मा उसकी दासी बन
-जाती है। बहिर्मुखी प्रवृत्ति वैषयिक सुखों की कामना मन में उठने वाली
-प्रत्येक निम्न कोटि की भावना का सन्तुष्टीकरण यह है पापी पुरुष की जीवन
-पद्धति। इस प्रकार का कामुक पाशविक जीवन अन्तकरण में वैसी ही वासनाएं
-उत्पन्न करता है। वासना के अनुसार ही विचार होते हैं। विचारानुसार कर्म और
-ये कर्म फिर वासना को ही दृढ़ करते हैं। मनुष्य की शान्ति और सन्तुष्टि को
-विनष्ट करने वाली वासनाविचारकर्म की श्रृंखला को तोड़ने के लिए मनुष्य को
-पुण्यकर्म का नया जीवन प्रारम्भ करने का उपदेश दिया जाता है। पुण्यकर्म पाप
-का विरोधी होने से उसके अन्तर्गत वे सब विचार भावनाएं तथा कर्म आते हैं जो
-ईश्वर को समर्पित होते हैं अर्थात् जिनका लक्ष्य ईश्वर प्राप्ति होता है।
-मैं देह हूँ के स्थान पर मैं आत्मा हूँ इस ज्ञान को दृढ़ करके कर्म करने पर
-वे अपना संस्कार उत्पन्न नहीं करेंगे। कुछ कालावधि में इन पुण्यसंस्कारों
-के दृढ़ होने पर पाप वासनाएं नष्ट हो जायेंगी। ऐसा पापयुक्त पुरुष सुख
-दुखादि रूप सभी प्रकार के द्वन्द्वमोह से निर्मुक्त हो जाता है। तब उसमें
-यह योग्यता आती है कि वह एकाग्रचित तथा दृढ़वती अर्थात् दृढ़ निश्चयी होकर
-आत्मा का ध्यान कर सके। साधन सम्पन्न साधक किस प्रयोजन से आत्मा का ध्यान
-करते हैं उत्तर है
+॥7.28॥ जिन पुण्यकर्मी पुरुषों का पाप नष्ट हो गया है इस कथन को सम्यक् प्रकार से समझना आवश्यक है। पाप मनुष्य का स्वभाव नहीं हैं वेदान्त के अनुसार वह मनुष्य द्वारा किये गये गलत निर्णय अर्थात् विपरीत ज्ञान का परिणाम है जिसने आत्मचैतन्य को आच्छादित सा कर दिया है। पाप का मुख्य कारण है बाह्य स्थूल जगत् के निम्न स्तरीय विषयोपभोग के लिए हमारे मन की तृष्णा और स्पृहा। पापी पुरुष वह है जिसका अत्यधिक समय और ध्यान केवल अपने देहसुख के लिए ही व्यक्त होता है। ऐसे पुरुष में देह स्वामी और आत्मा उसकी दासी बन जाती है। बहिर्मुखी प्रवृत्ति वैषयिक सुखों की कामना मन में उठने वाली प्रत्येक निम्न कोटि की भावना का सन्तुष्टीकरण यह है पापी पुरुष की जीवन पद्धति। इस प्रकार का कामुक पाशविक जीवन अन्तकरण में वैसी ही वासनाएं उत्पन्न करता है। वासना के अनुसार ही विचार होते हैं। विचारानुसार कर्म और ये कर्म फिर वासना को ही दृढ़ करते हैं। मनुष्य की शान्ति और सन्तुष्टि को विनष्ट करने वाली वासनाविचारकर्म की श्रृंखला को तोड़ने के लिए मनुष्य को पुण्यकर्म का नया जीवन प्रारम्भ करने का उपदेश दिया जाता है। पुण्यकर्म पाप का विरोधी होने से उसके अन्तर्गत वे सब विचार भावनाएं तथा कर्म आते हैं जो ईश्वर को समर्पित होते हैं अर्थात् जिनका लक्ष्य ईश्वर प्राप्ति होता है। मैं देह हूँ के स्थान पर मैं आत्मा हूँ इस ज्ञान को दृढ़ करके कर्म करने पर वे अपना संस्कार उत्पन्न नहीं करेंगे। कुछ कालावधि में इन पुण्यसंस्कारों के दृढ़ होने पर पाप वासनाएं नष्ट हो जायेंगी। ऐसा पापयुक्त पुरुष सुख दुखादि रूप सभी प्रकार के द्वन्द्वमोह से निर्मुक्त हो जाता है। तब उसमें यह योग्यता आती है कि वह एकाग्रचित तथा दृढ़वती अर्थात् दृढ़ निश्चयी होकर आत्मा का ध्यान कर सके। साधन सम्पन्न साधक किस प्रयोजन से आत्मा का ध्यान करते हैं उत्तर है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।7.28।। परन्तु जिन पुण्यकर्मी पुरुषों का पाप नष्ट हो गया है, वे
-द्वन्द्वमोह से निर्मुक्त और दृढ़वती पुरुष मुझे भजते हैं।।
+॥7.28॥ परन्तु जिन पुण्यकर्मी पुरुषों का पाप नष्ट हो गया है, वे द्वन्द्वमोह से निर्मुक्त और दृढ़वती पुरुष मुझे भजते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+परंतु निष्कामभावसे श्रेष्ठ कर्मोंका आचरण करनेवाले जिन पुरुषोंका पाप नष्ट हो गया है, वे राग-द्वेषजनित द्वन्द्वरूप मोहसे मुक्ता दृढनिश्चयी भक्त मुझको सब प्रकारसे भजते हैं[५]॥२८॥
+
+[५]:भगवान्को ही सर्वव्यापी, सर्वाधार, सर्वशक्तिमान्, सबके आत्मा और परम पुरुषोत्तम समझकर बुद्धिसे उनके तत्त्वका निश्चय, मनसे उनके गुण, प्रभाव, स्वरूप और लीला-रहस्यका चिन्तन, वाणीसे उनके नाम और गुणोंका कीर्तन, सिरसे उनको नमस्कार, हाथोंसे उनकी पूजा और दीन-दुःखी आदिके रूपमें उनकी सेवा, नेत्रोंसे उनके विग्रहके दर्शन, चरणोंसे उनके मन्दिर और तीर्थादिमें जाना तथा अपनी समस्त वस्तुओंको निःशेषरूपसे केवल उनके ही अर्पण करके सब प्रकार केवल उन्हींका हो रहना—यही ‘सब प्रकारसे उनको भजना’ है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥7.28॥ लेकिन जिनके पापों का अन्त हो गया है, वह पुण्य कर्म करने वाले लोग द्वन्द्वता से निर्मुक्त होकर, दृढ व्रत से मुझे भजते हैं ।
 </details>
 </details>
 

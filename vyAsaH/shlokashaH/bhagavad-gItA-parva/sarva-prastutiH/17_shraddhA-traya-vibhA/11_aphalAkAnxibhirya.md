@@ -16,7 +16,7 @@ title = "11 अफलाकाङ्क्षिभिर्यज्ञो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अफलाकाङ्क्षिभिर्यज्ञो विधिदृष्टो य इज्यते।  
 यष्टव्यमेवेति मनः समाधाय स सात्त्विकः॥17.11॥
@@ -39,6 +39,7 @@ title = "11 अफलाकाङ्क्षिभिर्यज्ञो"
 ॥17.11॥ फलाकाङ्क्षा-रहितैः पुरुषैर्
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥17.11॥ अफलस्य कस्यचिद् आकाङ्क्षा-प्रतीति-व्युदासायाऽऽह -- **फलाकाङ्क्षा-रहितैर्** इति।  
@@ -49,6 +50,7 @@ title = "11 अफलाकाङ्क्षिभिर्यज्ञो"
 **विधिदृष्टः** शास्त्र-दृष्टः, मन्त्र-द्रव्य-क्रियादिभिर् युक्तः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "**विधिदृष्ट**" इत्य् उक्ते प्रजापतिना दृष्टत्वं प्रतीयेत;  
@@ -62,6 +64,7 @@ title = "11 अफलाकाङ्क्षिभिर्यज्ञो"
 **यष्टव्यम् एवेति** भगवद्-आराधनत्वेन स्वयम्-प्रयोजनतया यष्टव्यम् इति **मनः समाधाय यो यज्ञ इज्यते, स सात्त्विकः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That sacrifice is marked by Sattva which is offered by those desiring no fruits, with the 'conviction', i.e., with the idea that it ought to be performed or that it should be offered for its own sake as worship of the Lord as enjoined in the injunctions of the Sastras, i.e., with hymns, right materials and proper rituals.
@@ -84,6 +87,12 @@ That sacrifice is marked by Sattva which is offered by those desiring no fruits,
 <details><summary>Govindacharya</summary>
 
 That Law-sanctioned Sacrifice (yajña) is Sātvika, which is done regardless of fruit, with such resolve of mind as: '(this) ought to be done.'
+
+Regardless of fruit = expecting not any reward for Sacrificial works &c. performed.
+
+Vidhi-dṛishtah = Ṣāstra-dṛishtah = Law-sanctioned.
+
+Yashtavyam = 'Ought to be done' as a duty, as in itself an end, since it is worship rendered to Bhagavān;—to be done completely in its three-fold features of Mantra, money and labour. Where a resolve like this is made in the mind, and a Yajña is performed, that Yajña is of Satva-character.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -262,6 +271,13 @@ several places can be seen - ज्ञानविधि पिऴैयाम�
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Only those sacrifices (Yajnaas / Puuja-s) are considered as Saathvik, when they are performed without desiring any benefits (nishkaama-karma – not seeking any karma-phalam – offering prayers NOT-for-Results as-returns), and performed with a firm conviction that they must be performed and also, as prescribed in the Scriptures (with the appropriate Manthra-s and with permitted materials as given in Scriptures).
+
+(Upavaasam – fasting is a good example. EkaadhaSi fasting is prescribed in many Scriptures and great Devotees like Ambariisha, Rukmaangadha, and many others observed strict EkaadhaSi fasting. BUT, there are many devotees who observe fasting on various other days to please various gods, expecting some favours as returns-for-their-fasting on those days of their choice, not sanctioned by Scriptures. Even that fasting is not observed properly as given in Scriptures but according to individual preferences as to what to eat and what not to eat on all fasting days).
+</details>
 </details>
 
 </div>
@@ -274,79 +290,55 @@ Sloka
 ॥17.11॥ --,**अफलाकाङ्क्षिभिः** अफलार्थिभिः **यज्ञः विधि-दृष्टः** शास्त्र-चोदनाद् ऋष्टो **यः** यज्ञः **इज्यते** निर्वर्त्यते; **यष्टव्यम् एवेति**  
 यज्ञ-स्वरूप-निर्वर्तनम् एव कार्यम् इति **मनः समाधाय;**  
 न अनेन पुरुषार्थो मम कर्तव्यः इत्य्-एवं निश्चित्य; **सः सात्त्विकः** यज्ञः उच्यते॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.11॥ --,**अफलाकाङ्क्षिभिः** अफलार्थिभिः **यज्ञः विधिदृष्टः** शास्त्रचोदनादृष्टो **यः** यज्ञः **इज्यते** निर्वर्त्यते; **यष्टव्यमेवेति** यज्ञस्वरूपनिर्वर्तनमेव कार्यम् इति **मनः समाधाय;** न अनेन पुरुषार्थो मम कर्तव्यः इत्येवं निश्चित्य; **सः सात्त्विकः** यज्ञः उच्यते॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-17.11 Sah, that; yajnah, sacrifice; vidhi-drstah, which is in accordance
-with the injunctions, which is known through scriptural unjunctions;
-(and) yah, which; is ijyate, performed; a-phala-akanksibhih, by persons
-who do not hanker after results; manah samadhaya, with the mental
-conviction; iti, that; yastavyam, eva, it is surely obligatory, their
-duty is to accomplish the sacrifice just as it should be-with the firm
-idea, 'I have no human goal to achieve through this'-; is said to be a
-sacrifice which is sattvikah, done through sattva.
+17.11 Sah, that; yajnah, sacrifice; vidhi-drstah, which is in accordance with the injunctions, which is known through scriptural unjunctions; (and) yah, which; is ijyate, performed; a-phala-akanksibhih, by persons who do not hanker after results; manah samadhaya, with the mental conviction; iti, that; yastavyam, eva, it is surely obligatory, their duty is to accomplish the sacrifice just as it should be-with the firm idea, 'I have no human goal to achieve through this'-; is said to be a sacrifice which is sattvikah, done through sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.11॥ अब तीन प्रकारके यज्ञ बतलाये जाते हैं --, फलकी इच्छा न करनेवाले
-पुरुषोंद्वारा; शास्त्रविधिसे नियत किये हुए जिस यज्ञका अनुष्ठान किया जाता
-है;,तथा यज्ञ करना ही यानी यज्ञके स्वरूपका सम्पादन करना ही कर्तव्य है इस
-प्रकार मनका समाधान करके अर्थात् इससे मुझे कोई पुरुषार्थ सिद्ध नहीं करना
-है ऐसा निश्चय करके जो यज्ञ किया जाता है; वह सात्त्विक कहलाता है।
+॥17.11॥ अब तीन प्रकारके यज्ञ बतलाये जाते हैं --, फलकी इच्छा न करनेवाले पुरुषोंद्वारा; शास्त्रविधिसे नियत किये हुए जिस यज्ञका अनुष्ठान किया जाता है;,तथा यज्ञ करना ही यानी यज्ञके स्वरूपका सम्पादन करना ही कर्तव्य है इस प्रकार मनका समाधान करके अर्थात् इससे मुझे कोई पुरुषार्थ सिद्ध नहीं करना है ऐसा निश्चय करके जो यज्ञ किया जाता है; वह सात्त्विक कहलाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.11॥ हानादानार्थमाहारत्रैविध्यम् एवं विभज्य क्रम् अप्राप्तं
-यज्ञत्रैविध्यं कथयति -- **अथेति।** तत्र सात्त्विकं यज्ञं ज्ञापयति --
-**अफलेति।** फलाभिसन्धिं विना यज्ञ-स्वरूपम् एव भाव्यम् इति बुद्ध्या
-शास्त्रतो ऽनुष्ठीयमानो यज्ञः सात्त्विक इत्य् अर्थः।
+॥17.11॥ हानादानार्थमाहारत्रैविध्यम् एवं विभज्य क्रम् अप्राप्तं यज्ञत्रैविध्यं कथयति -- **अथेति।** तत्र सात्त्विकं यज्ञं ज्ञापयति -- **अफलेति।** फलाभिसन्धिं विना यज्ञ-स्वरूपम् एव भाव्यम् इति बुद्ध्या शास्त्रतो ऽनुष्ठीयमानो यज्ञः सात्त्विक इत्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पलत्तिल् आसैयऱ्ऱु सास्त्र विदिप्पडि ऎवऩ् यक्ञत्तैच् चॆय्गिऱाऩो अवऩ् यक्ञस्वरूबत्तैक् कडैबिडिप्पदे ऎऩ् ऩुडैय मुक्कियमाऩ कारियम् (कडमै) ऎऩ्ऱु मऩदै ऒरुनि लैप्पडुत्ति पुरुषार्त्तत्तिऱ्काग नाऩ् यक्ञम् सॆय्यवेण्डिय तिल्लै ऎऩ्ऱु निच्चयम् सॆय्दु यक्ञम् सॆय्वदु सात्वीग यक्ञमागुम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.11॥ यज्ञत्रैविध्यम् आह -- **अफलेति।** विधि-दृष्टः आवश्यकतया विहितः।
-यष्टव्यम् एव न तु यज्ञाद् दृष्टम् अदृष्टं वा फलं प्राप्तव्यम् इति मनः समाधाय
-समाहितं कृत्वा यो यज्ञ इज्यते स सात्त्विकः।
+॥17.11॥ यज्ञत्रैविध्यम् आह -- **अफलेति।** विधि-दृष्टः आवश्यकतया विहितः। यष्टव्यम् एव न तु यज्ञाद् दृष्टम् अदृष्टं वा फलं प्राप्तव्यम् इति मनः समाधाय समाहितं कृत्वा यो यज्ञ इज्यते स सात्त्विकः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.11॥ एवमाहारत्रैक्धि्यं विभज्य क्रम् अप्राप्तं यज्ञ-त्रैविध्यं
-विभजन्नादावुपादेयं सात्त्विकं यज्ञम् आह।  
-अफलाकाङ्क्षिभिः
-फल-काङ्क्षा-वर्जितैर् अग्निष्टोंमादिः  
-विधि-दृष्टः शास्त्र-चोदनादृष्टो यो यज्ञो
-यष्टव्यम् एव यज्ञस्वरुपनिर्वर्तनम् एव कर्तव्यम् इति बुद्य्धा मनः-सामधाय नानेन
-पुरुषार्थो मम कर्तव्य इति निश्चित्येज्यते निर्वर्त्यते स सात्त्विको यज्ञ
-उच्यते।  
+॥17.11॥ एवमाहारत्रैक्धि्यं विभज्य क्रम् अप्राप्तं यज्ञ-त्रैविध्यं विभजन्नादावुपादेयं सात्त्विकं यज्ञम् आह।  
+अफलाकाङ्क्षिभिः फल-काङ्क्षा-वर्जितैर् अग्निष्टोंमादिः  
+विधि-दृष्टः शास्त्र-चोदनादृष्टो यो यज्ञो यष्टव्यम् एव यज्ञस्वरुपनिर्वर्तनम् एव कर्तव्यम् इति बुद्य्धा मनः-सामधाय नानेन पुरुषार्थो मम कर्तव्य इति निश्चित्येज्यते निर्वर्त्यते स सात्त्विको यज्ञ उच्यते।  
 स एव श्रेयोर्थिभिर् उपादेय इत्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.11॥ इदानीं क्रम् अप्राप्तं त्रिविधं यज्ञम् आह -- अफलेत्यादिना।
-अग्निहोत्र-दर्श-पूर्णमासचातुर्मास्य-पशुबन्ध-ज्योतिष्टोमादिर्यज्ञो द्वि-विधः
-काम्यो नित्यश् च।  
+॥17.11॥ इदानीं क्रम् अप्राप्तं त्रिविधं यज्ञम् आह -- अफलेत्यादिना। अग्निहोत्र-दर्श-पूर्णमासचातुर्मास्य-पशुबन्ध-ज्योतिष्टोमादिर्यज्ञो द्वि-विधः काम्यो नित्यश् च।  
 फल-निश्चयेन चोदितः काम्यः।  
-सर्वाङ्गोपसंहारेणैव
-मुख्य-कल्पेनानुष्ठेयः फल-संयोगं विना जीवनादि-निमित्त-संयोगेन
-चोदित-सर्वाङ्गोपसंहारासंभवे
-प्रतिनिध्याद्य्-उपादानेनामुख्य-कल्पेनाप्य् अनुष्ठेयो नित्यः; तत्र
-सर्वाङ्गोपसंहारासंभवे ऽपि प्रतिनिधिमुपादायावश्यं यष्टव्यम् एव
-प्रत्यवाय-परिहारायावश्यक-जीवनादि-निमित्तेन चोदितत्वाद् इति मनः समाधाय
-निश्चित्या फला–काङ्क्षिभिर् अन्तःकरण-शुद्ध्य्-अर्थितया
-काम्य-प्रयोग-विमुखैर् विधि-दृष्टो यथाशास्त्रं निश्चितो यो यज्ञ
-इज्यते ऽनुष्ठीयते स यथा-शास्त्रम् अन्तःकरण-शुद्ध्य्-अर्थम् अनुष्ठीयमानो नित्य-प्रयोगः
-सात्त्विको ज्ञेयः।
+सर्वाङ्गोपसंहारेणैव मुख्य-कल्पेनानुष्ठेयः फल-संयोगं विना जीवनादि-निमित्त-संयोगेन चोदित-सर्वाङ्गोपसंहारासंभवे प्रतिनिध्याद्य्-उपादानेनामुख्य-कल्पेनाप्य् अनुष्ठेयो नित्यः; तत्र सर्वाङ्गोपसंहारासंभवे ऽपि प्रतिनिधिमुपादायावश्यं यष्टव्यम् एव प्रत्यवाय-परिहारायावश्यक-जीवनादि-निमित्तेन चोदितत्वाद् इति मनः समाधाय निश्चित्या फला–काङ्क्षिभिर् अन्तःकरण-शुद्ध्य्-अर्थितया काम्य-प्रयोग-विमुखैर् विधि-दृष्टो यथाशास्त्रं निश्चितो यो यज्ञ इज्यते ऽनुष्ठीयते स यथा-शास्त्रम् अन्तःकरण-शुद्ध्य्-अर्थम् अनुष्ठीयमानो नित्य-प्रयोगः सात्त्विको ज्ञेयः।
 </details>
 
 <details><summary>रामरायः - ११</summary>
@@ -363,6 +355,10 @@ sacrifice which is sattvikah, done through sattva.
 <details><summary>Mahadeva Sastri</summary>
 
 That worship is Sâttvic which is offered by men desiring no fruit, as enjoined in the Law, with a fixed resolve in the mind that they should merely worship.
+
+Now the three sorts of worship will be described:
+
+That they should merely worship : that their duty lies in the mere performance of the worship itself, that no personal end has to be achieved by that means.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -379,6 +375,16 @@ That worship is Sâttvic which is offered by men desiring no fruit, as enjoined 
 स सात्त्विको यज्ञः चित्त-शुद्धि-हेतुत्वात् ।  
 सात्त्विक-यज्ञम् उक्त्वा राजस-यज्ञं दर्शयति—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यज्ञो द्विविधः काम्यो नित्यश्चेति । तत्र फलसंयोगेन चोदितः काम्यः ; स तु सर्वाङ्गोपसंहारेण मुख्यकल्पेनैवानुष्ठेयः । फलसंयोगं विना जीवनादिनिमित्तसंयोगेन चोदितः सर्वाङ्गोपसंहारासंभवे प्रतिनिध्यादयुपादानेनामुख्यकल्पेनाप्यनुष्ठेयो नित्यः । तत्र सर्वाङ्गोपसंहारासंभवेऽपि प्रतिनिधिमुपादायावश्यं यष्टव्यमेव, प्रत्यवायपरिहारायावश्यजीवनादिनिमित्तेन चोदितत्वादिति शास्त्रमर्यादा । तदनेन निश्चयेन मनः समाधायैकाग्रं कृत्वा अफलाकाङ्क्षिभिरीश्वरैकाराधनबुद्ध्या विधिदृष्टो यथाशास्त्रं निश्चितो यो यज्ञ इज्यतेऽनुष्ठीयते, स सात्त्विको यज्ञः ।  
+अभिसंधाय तु फलं दम्भार्थमपि चैव यत् । इज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+अफलेति । यष्टव्यमेवेति मनः कृत्वा यज्ञः सात्त्विकः ।
 </details>
 </details>
 
@@ -400,6 +406,16 @@ That worship is Sâttvic which is offered by men desiring no fruit, as enjoined 
 <details><summary>Subba Rau</summary>
 
 It is the Sâtvika yagna which is performed as prescribed in Sastra by those that do not desire the fruit, with the resolution of mind that sacrifices ought to be made by all means.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** अथ सात्त्विकादिजीवस्वरूपज्ञापकं यज्ञ-त्रैविध्यमुच्यते– अफलाकाङ्क्षिभिरिति त्रिभिः । अफलाकाङ्क्षिभिः फलाभिलाषरहितैः पुम्भिर् विधिदृष्टः शास्त्रचोदनया कर्तव्यतयाऽवगतः यो यज्ञः यष्टव्यमेव यज्ञानुष्ठानं कर्तव्यमेव । भगवत्प्रीत्युद्देशेन नान्यत् फलं साधनीयम् इति एवं मनः समाधाय एकाग्रं कृत्वा इज्यते यजिरत्र करणार्थः, क्रियते । विष्णौ मनः समाधाय सर्वयज्ञभोक्तृत्वेन इज्यमानदेवतान्तर्यामित्वेन विष्णुम् अनुसन्धायेति वा । सः यज्ञः सात्त्विकः सात्त्विकजीवस्वरूपज्ञापक उच्यते ॥ ११ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अग्निहोत्रदर्शपूर्णमासज्योतिष्टोमादिः यज्ञः काम्यो नित्यश्च फलसंयोगेन विहितः सर्वाङ्गोपसंहारेणैव मुख्यकल्पेनानुष्ठेयः। यावज्जीवननिमित्तसंयोगेन फलसंयोगं विनैव विहितः सर्वाङ्गोपसंहारासम्भवे यथाशत्त्यनुकल्पादिनाऽप्यनुष्ठेयो नित्यः, तत्र सर्वाङ्गोपसंहारासम्भवेऽपि प्रतिनिधिमुपादायावश्ययष्टव्यमेव प्रत्यवायावश्यकजीवनादिनिमित्तेन चोदितत्वात् इति मनः समाधाय निश्चित्य यः यज्ञः इज्यते अनुष्ठीयते सः यथाशास्त्रमन्तःकरणशुद्ध्यर्थमनुष्ठीयमानः सात्त्विकः ज्ञेयः।
 </details>
 </details>
 
@@ -431,12 +447,7 @@ It is the Sâtvika yagna which is performed as prescribed in Sastra by those tha
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥17.11॥ आहारानन्तरं यज्ञस्य प्रतिज्ञातत्वात् \[17।7\] त्रिविधयज्ञरूपमाह
--- अफलेति। न विद्यतेऽन्यत्फलं यस्मात्तादृशः स्वयमेव फलरूपो
-भगवत्प्रसादस्तदाकाङ्क्षिभिः पुरुषैः विधिना अवश्यकर्त्तव्यत्वेन दृष्टो
-बोधितो यो यज्ञो भगवदाज्ञप्तत्वात्यष्टव्यमेव; न तु फलानुसन्धानेन इति मनः
-समाधाय निश्चलं कृत्वा इज्यते अनुष्ठीयते स यज्ञः सात्त्विक इत्यर्थः।
-एतादृग्यज्ञकर्ता सात्त्विको ज्ञेयः।
+॥17.11॥ आहारानन्तरं यज्ञस्य प्रतिज्ञातत्वात् \[17।7\] त्रिविधयज्ञरूपमाह -- अफलेति। न विद्यतेऽन्यत्फलं यस्मात्तादृशः स्वयमेव फलरूपो भगवत्प्रसादस्तदाकाङ्क्षिभिः पुरुषैः विधिना अवश्यकर्त्तव्यत्वेन दृष्टो बोधितो यो यज्ञो भगवदाज्ञप्तत्वात्यष्टव्यमेव; न तु फलानुसन्धानेन इति मनः समाधाय निश्चलं कृत्वा इज्यते अनुष्ठीयते स यज्ञः सात्त्विक इत्यर्थः। एतादृग्यज्ञकर्ता सात्त्विको ज्ञेयः।
 </details>
 </details>
 
@@ -446,11 +457,43 @@ It is the Sâtvika yagna which is performed as prescribed in Sastra by those tha
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥17.11॥ यज्ञोऽपि त्रिविधः तत्र सात्त्विकं यज्ञमाह  ***--
-अफलाकाङ्क्षिभिरिति त्रिभिः।*** फलाकाङ्क्षारहितैः पुरुषैर्विधिना दृष्ट
-आवश्यकतया विहितो यो यज्ञ इज्यतेऽनुष्ठीयते स सात्त्विको यज्ञः। कथमिज्यते
-यष्टव्यमेवेति यज्ञानुष्ठानमेव कार्यं नान्यत्फलं साधनीयमित्येवं मनः
-समाधाय। एकाग्रं कृत्वेत्यर्थः।
+॥17.11॥ यज्ञोऽपि त्रिविधः तत्र सात्त्विकं यज्ञमाह  ***-- अफलाकाङ्क्षिभिरिति त्रिभिः।*** फलाकाङ्क्षारहितैः पुरुषैर्विधिना दृष्ट आवश्यकतया विहितो यो यज्ञ इज्यतेऽनुष्ठीयते स सात्त्विको यज्ञः। कथमिज्यते यष्टव्यमेवेति यज्ञानुष्ठानमेव कार्यं नान्यत्फलं साधनीयमित्येवं मनः समाधाय। एकाग्रं कृत्वेत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+अथ यज्ञस्य त्रैविध्यम् आह अफलाकाङ्क्षिभिर् इति । फलाकाङ्क्षा-राहित्ये कथं यज्ञे प्रवृत्तिर् अत आह -- यष्टव्यम् एवेति । स्वानुष्ठेयत्वेन शास्त्रोक्तत्वाद् अवश्य-कर्तव्यम् एतद् इति मनः समाधाय ॥११॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ यज्ञ-त्रैविध्यम् आह अफलेति त्रिभिः । अफलाकाङ्क्षिभिः फलेच्छा-शून्यैर् यो यज्ञ इज्यते क्रियते विधि-दृष्टो विधि-वाक्याज् जातः स सात्त्विकः । ननु फलेच्छां विना तत्र कथं प्रवृत्तिस् तत्राह यष्टव्यम् एवेति । मां प्रति वेदेनोक्तत्वात् तत् यजनम् एव कार्यम्, न तु तेन फलं साध्यम् इति मनः समाधायैकाग्रं कृत्वेत्य् अर्थः ॥११॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+इदानीमुक्तत्रिविधाहारसेविनां स्वभावानुगुणं सात्त्विकादिभेदेन यज्ञत्रैविध्यमाह त्रिभिःअफलाकाङ्क्षिभिरिति । फलाकाङ्क्षारहितैः पुरुषैर्विधिदृष्टः वेदविहितमन्त्रद्रव्यसंस्कारादिभिर्युक्तः यष्टव्यमेवेति पुरुषोत्तमाराधनप्रयोजनत्वेनावश्यमेव यष्टव्यमिति मनः समाधाय दृढीकृत्य यो यज्ञ इज्यते स सात्त्विकः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अफलाकांक्षिभिः फलकांक्षारहितैर्नरैर्विधिदृष्टः शास्त्रोक्तो यज्ञो यष्टव्यमेवेति मनस्समाधाय ममेदं कर्तव्यमिति मनसि निर्णयेन य इज्यते क्रियते स यज्ञस्सात्विकः कथ्यते । विनैव फलापेक्षां देहेन्द्रियमनोभावनया यो गुरुदेवपूजारूपो यज्ञः क्रियते स सात्विकस्स्मृतः ॥ ११ ॥
+</details>
 
 </details>
 
@@ -471,8 +514,7 @@ It is the Sâtvika yagna which is performed as prescribed in Sastra by those tha
 
 <details><summary>पुरोहितस्वामी</summary>
 
-17.11 Sacrifice is Pure when it is offered by one who does not covet the fruit thereof, when it is done according to the commands of scripture,
-and with implicit faith that the sacrifice is a duty.
+17.11 Sacrifice is Pure when it is offered by one who does not covet the fruit thereof, when it is done according to the commands of scripture, and with implicit faith that the sacrifice is a duty.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -487,24 +529,43 @@ and with implicit faith that the sacrifice is a duty.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-17.11 अफलाकाङ्क्षिभिः by men desiring no fruit; यज्ञः sacrifice;
-विधिदृष्टः as enjoined by the ordinance; यः which; इज्यते is offered;
-यष्टव्यम् ought to be offered; एव only; इति thus; मनः the mind; समाधाय
-having fixed; सः that; सात्त्विकः Sattvic or pure.Commentary When a sacrifice is done with all due Sattvic rites; faith and devotion;
-without the least taint of desire for reward; with the mind fixed on the sacrifice only; for its own sake (for the,sake of discharging the duty only); then it is said to be pure in its nature. Here the sacrifice is done in a disinterested spirit or with an attitude of desirelessness
-(Nishkamya Bhava) as an auxiliary to the attainment of the knowledge of the Self. Such selfless and desireless actions purify the mind and prepare the aspirant for the reception of divine light or knowledge of the Self. The Sattvic nature of a man forces him to do such selfless and desireless sacrifices. He does not care even for his own emancipation.
-He performs them with the firm belief that they ought to be done. He does them with the firm resolve that sacrifice is a duty.Yajna here is not limited to the ceremonial sacrifice. It is used in a broad sense.
-Any unselfish action done without attachment; without agency or egoism and without expectation of reward; as an offering unto the Lord; is a Yajna or sacrifice.
+17.11 अफलाकाङ्क्षिभिः by men desiring no fruit; यज्ञः sacrifice; विधिदृष्टः as enjoined by the ordinance; यः which; इज्यते is offered; यष्टव्यम् ought to be offered; एव only; इति thus; मनः the mind; समाधाय having fixed; सः that; सात्त्विकः Sattvic or pure.Commentary When a sacrifice is done with all due Sattvic rites; faith and devotion; without the least taint of desire for reward; with the mind fixed on the sacrifice only; for its own sake (for the,sake of discharging the duty only); then it is said to be pure in its nature. Here the sacrifice is done in a disinterested spirit or with an attitude of desirelessness (Nishkamya Bhava) as an auxiliary to the attainment of the knowledge of the Self. Such selfless and desireless actions purify the mind and prepare the aspirant for the reception of divine light or knowledge of the Self. The Sattvic nature of a man forces him to do such selfless and desireless sacrifices. He does not care even for his own emancipation. He performs them with the firm belief that they ought to be done. He does them with the firm resolve that sacrifice is a duty.Yajna here is not limited to the ceremonial sacrifice. It is used in a broad sense. Any unselfish action done without attachment; without agency or egoism and without expectation of reward; as an offering unto the Lord; is a Yajna or sacrifice.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That sacrifice which is performed according to scriptural injunctions by men desiring no fruit and with their mind fixed on it for its own sake is Sāttvika.
+
+Sacrifice, too, is threefold. Of these the Sāttvika sacrifice is being stated: That sacrifice etc. That sacrifice which is performed, offered, according to scriptural injunctions, as being enjoined by the Scriptures as compulsory, by men who have no desire for its fruit, is Sāttvika. How is it performed ? With their mind fixed, i.e., concentrated, on it, with the idea that it must be performed for its own sake, as a sacrifice, and not for gaining any other fruit.
 </details>
 
 <details><summary>Telang</summary>
 
 That sacrifice is good which, being prescribed in (scripture) ordinances, is performed by persons not wishing for the fruit (of it), and after determining (in their) mind that the sacrifice must needs be performed.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That sacrifice is good which, being prescribed by the ordinance, is performed by persons, without any longing for the fruit (thereof) and the mind being determined (to it under the belief) that its performance is a duty.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That Yajna is Sâttvika which is performed by men desiring no fruit, as enjoined by ordinance, with their mind fixed on the Yajna only, for its own sake.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The sacrifice which is offered by men without desire for fruit, as enjoined by the ordinances, under the firm belief that sacrifice is a duty, that is pure.(11)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The sacrifice which is offered by men without desire for fruit as enjoined by the ordinances, under the firm belief that sacrifice is a duty, that is pure.(11)
+
+**अफलाकांक्षिाभिः = न फलस्य कांक्षिभिः** not, of fruit, by the desirous; **यज्ञः** sacrifice; **विधिदृष्टः = विधौ** **दृष्टः** in the rule (of the Shâstra), seen (prescribed); **यः** which; **इज्यते** is offered; **यष्टव्यम्**
+
+ought to be offered; **एव** even; **इति** thus; **मनः** the mind; **समाधाय** having fixed; **सः** that; **सात्विकः** sâttvic.
 </details>
 </details>
 
@@ -515,97 +576,38 @@ That sacrifice is good which, being prescribed in (scripture) ordinances, is per
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।17.11।। यज्ञ करना कर्तव्य है -- इस तरह मनको समाधान करके फलेच्छारहित
-मनुष्योंद्वारा जो शास्त्रविधिसे नियत यज्ञ किया जाता है, वह सात्त्विक है।
+॥17.11॥ यज्ञ करना कर्तव्य है -- इस तरह मनको समाधान करके फलेच्छारहित मनुष्योंद्वारा जो शास्त्रविधिसे नियत यज्ञ किया जाता है, वह सात्त्विक है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।17.11।।***व्याख्या --***  **यष्टव्यमेवेति --** जब मनुष्यशरीर मिल गया
-और अपना कर्तव्य करनेका अधिकार भी प्राप्त हो गया; तो अपने वर्णआश्रममें
-शास्त्रकी आज्ञाके अनुसार यज्ञ करनामात्र मेरा कर्तव्य है। **एव इति --**
-ये दो अव्यय लगानेका तात्पर्य है कि इसके सिवाय दूसरा कोई भाव न रखे
-अर्थात् इस यज्ञसे लोकमें और परलोकमें मेरेको क्या मिलेगा इससे मेरेको क्या
-लाभ होगा -- ऐसा भाव भी न रहे; केवल कर्तव्यमात्र रहे। जब उससे कुछ मिलनेकी
-आशा ही नहीं रखनी है; तो फिर (फलेच्छाका त्याग करके) यज्ञ करनेकी जरूरत ही
-क्या है -- इसके उत्तरमें भगवान् कहते हैं -- **मनः समाधाय** अर्थात् यज्ञ
-करना हमारा कर्तव्य है ऐसे मनको समाधान करके यज्ञ करना
-चाहिये।**अफलाकाङ्क्षिभिः --** मनुष्य फलकी इच्छा रखनेवाला न हो अर्थात्
-लोकपरलोकमें मेरेको इस यज्ञका अमुक फल मिले -- ऐसा भाव रखनेवाला न
-हो।**यज्ञो विधिदृष्टो य इज्यते --** शास्त्रोंमें विधिके विषयमें जैसी
-आज्ञा दी गयी है; उसके अनुसार ही यज्ञ किया जाय। इस प्रकारसे जो यज्ञ किया
-जाता है; वह सात्त्विक होता है -- **स सात्त्विकः।**सात्त्विकताका
-तात्पर्य  
+॥17.11॥***व्याख्या --***  **यष्टव्यमेवेति --** जब मनुष्यशरीर मिल गया और अपना कर्तव्य करनेका अधिकार भी प्राप्त हो गया; तो अपने वर्णआश्रममें शास्त्रकी आज्ञाके अनुसार यज्ञ करनामात्र मेरा कर्तव्य है। **एव इति --** ये दो अव्यय लगानेका तात्पर्य है कि इसके सिवाय दूसरा कोई भाव न रखे अर्थात् इस यज्ञसे लोकमें और परलोकमें मेरेको क्या मिलेगा इससे मेरेको क्या लाभ होगा -- ऐसा भाव भी न रहे; केवल कर्तव्यमात्र रहे। जब उससे कुछ मिलनेकी आशा ही नहीं रखनी है; तो फिर (फलेच्छाका त्याग करके) यज्ञ करनेकी जरूरत ही क्या है -- इसके उत्तरमें भगवान् कहते हैं -- **मनः समाधाय** अर्थात् यज्ञ करना हमारा कर्तव्य है ऐसे मनको समाधान करके यज्ञ करना चाहिये।**अफलाकाङ्क्षिभिः --** मनुष्य फलकी इच्छा रखनेवाला न हो अर्थात् लोकपरलोकमें मेरेको इस यज्ञका अमुक फल मिले -- ऐसा भाव रखनेवाला न हो।**यज्ञो विधिदृष्टो य इज्यते --** शास्त्रोंमें विधिके विषयमें जैसी आज्ञा दी गयी है; उसके अनुसार ही यज्ञ किया जाय। इस प्रकारसे जो यज्ञ किया जाता है; वह सात्त्विक होता है -- **स सात्त्विकः।**सात्त्विकताका तात्पर्य  
   
-सात्त्विकताका क्या तात्पर्य होता है अब इसपर थोड़ा विचार करें।
-**यष्टव्यम् (टिप्पणी प₀ 846) --** यज्ञ करनामात्र कर्तव्य है -- ऐसा जब
-उद्देश्य रहता है; तब उस यज्ञके साथ अपना सम्बन्ध नहीं जुड़ता। परन्तु जब
-कर्तामें वर्तमानमें मान; आदर; सत्कार आदि मिलें; मरनेके बाद स्वर्गादि लोक
-मिलें तथा आगेके जन्ममें धनादि पदार्थ मिलें -- इस प्रकारकी इच्छाएँ होंगी;
-तब उसका उस यज्ञके साथ सम्बन्ध जुड़ जायगा। तात्पर्य है कि फलकी इच्छा
-रखनेसे ही यज्ञके साथ सम्बन्ध जुड़ता है। केवल कर्तव्यमात्रका पालन करनेसे
-उससे सम्बन्ध नहीं जुड़ता; प्रत्युत उससे सम्बन्धविच्छेद हो जाता है और
-(स्वार्थ तथा अभिमान न रहनेसे) कर्ताकी अहंता शुद्ध हो जाती है। इसमें एक
-बड़ी मार्मिक बात है कि कुछ भी कर्म करनेमें कर्ताका कर्मके साथ सम्बन्ध
-रहता है। कर्म कर्तासे अलग नहीं होता। कर्म कर्ताका ही चित्र होता है
-अर्थात् जैसा कर्ता होगा; वैसे ही कर्म होंगे। इसी अध्यायके तीसरे श्लोकमें
-भगवान्ने कहा है -- **यो यच्छ्रद्धः स एव सः** अर्थात् जो जैसी श्रद्धावाला
-है; वैसा ही उसका स्वरूप होता है और वैसा ही (श्रद्धाके अनुसार) उससे कर्म
-होता है। तात्पर्य यह है कि कर्ताका कर्मके साथ सम्बन्ध होता है और कर्मके
-साथ सम्बन्ध होनेसे ही कर्ताका बन्धन होता है। केवल कर्तव्यमात्र समझकर
-कर्म,करनेसे कर्ताका कर्मके साथ सम्बन्ध नहीं रहता अर्थात् कर्ता मुक्त हो
-जाता है। केवल कर्तव्यमात्र समझकर कर्म करना क्या है अपने लिये कुछ नहीं
-करना है; सामग्रीके साथ मेरा कोई सम्बन्ध नहीं है मेरा देश; काल; आदिसे भी
-कोई सम्बन्ध नहीं है केवल मनुष्य होनेके नाते जो कर्तव्य प्राप्त हुआ है;
-उसको कर देना है -- ऐसा भाव होनेसे कर्ता फलाकाङ्क्षी नहीं होगा और
-कर्मोंका फल कर्ताको बाँधेगा नहीं अर्थात् यज्ञकी क्रिया और यज्ञके फलके
-साथ कर्ताका सम्बन्ध नहीं होगा। गीता कहती है -- **कायेन मनसा बुद्ध्या
-केवलैरिन्द्रियैरपि।** (5। 11) अर्थात् करण (शरीर; इन्द्रियाँ आदि)
-उपकरण,(यज्ञ करनेमें उपयोगी सामग्री) और अधिकरण (स्थान) आदि किसीके भी साथ
-हमारा सम्बन्ध न हो।  
+सात्त्विकताका क्या तात्पर्य होता है अब इसपर थोड़ा विचार करें। **यष्टव्यम् (टिप्पणी प॰ 846) --** यज्ञ करनामात्र कर्तव्य है -- ऐसा जब उद्देश्य रहता है; तब उस यज्ञके साथ अपना सम्बन्ध नहीं जुड़ता। परन्तु जब कर्तामें वर्तमानमें मान; आदर; सत्कार आदि मिलें; मरनेके बाद स्वर्गादि लोक मिलें तथा आगेके जन्ममें धनादि पदार्थ मिलें -- इस प्रकारकी इच्छाएँ होंगी; तब उसका उस यज्ञके साथ सम्बन्ध जुड़ जायगा। तात्पर्य है कि फलकी इच्छा रखनेसे ही यज्ञके साथ सम्बन्ध जुड़ता है। केवल कर्तव्यमात्रका पालन करनेसे उससे सम्बन्ध नहीं जुड़ता; प्रत्युत उससे सम्बन्धविच्छेद हो जाता है और (स्वार्थ तथा अभिमान न रहनेसे) कर्ताकी अहंता शुद्ध हो जाती है। इसमें एक बड़ी मार्मिक बात है कि कुछ भी कर्म करनेमें कर्ताका कर्मके साथ सम्बन्ध रहता है। कर्म कर्तासे अलग नहीं होता। कर्म कर्ताका ही चित्र होता है अर्थात् जैसा कर्ता होगा; वैसे ही कर्म होंगे। इसी अध्यायके तीसरे श्लोकमें भगवान्ने कहा है -- **यो यच्छ्रद्धः स एव सः** अर्थात् जो जैसी श्रद्धावाला है; वैसा ही उसका स्वरूप होता है और वैसा ही (श्रद्धाके अनुसार) उससे कर्म होता है। तात्पर्य यह है कि कर्ताका कर्मके साथ सम्बन्ध होता है और कर्मके साथ सम्बन्ध होनेसे ही कर्ताका बन्धन होता है। केवल कर्तव्यमात्र समझकर कर्म,करनेसे कर्ताका कर्मके साथ सम्बन्ध नहीं रहता अर्थात् कर्ता मुक्त हो जाता है। केवल कर्तव्यमात्र समझकर कर्म करना क्या है अपने लिये कुछ नहीं करना है; सामग्रीके साथ मेरा कोई सम्बन्ध नहीं है मेरा देश; काल; आदिसे भी कोई सम्बन्ध नहीं है केवल मनुष्य होनेके नाते जो कर्तव्य प्राप्त हुआ है; उसको कर देना है -- ऐसा भाव होनेसे कर्ता फलाकाङ्क्षी नहीं होगा और कर्मोंका फल कर्ताको बाँधेगा नहीं अर्थात् यज्ञकी क्रिया और यज्ञके फलके साथ कर्ताका सम्बन्ध नहीं होगा। गीता कहती है -- **कायेन मनसा बुद्ध्या केवलैरिन्द्रियैरपि।** (5। 11) अर्थात् करण (शरीर; इन्द्रियाँ आदि) उपकरण,(यज्ञ करनेमें उपयोगी सामग्री) और अधिकरण (स्थान) आदि किसीके भी साथ हमारा सम्बन्ध न हो।  
   
-यज्ञकी क्रियाका आरम्भ होता है और समाप्ति होती है। ऐसे ही उसके फलका भी
-आरम्भ होता है और समाप्ति होती है। क्रिया और फल दोनों उत्पन्न होकर नष्ट
-होनेवाले हैं और स्वयं (आत्मा) नित्यनिरन्तर रहनेवाला है परन्तु यह (स्वयं)
-क्रिया और फलके साथ अपना सम्बन्ध मान लेता है। इस माने हुए सम्बन्धको यह
-जबतक नहीं छोड़ता; तबतक यह जन्ममरणरूप बन्धनमें पड़ा रहता है -- **फले
-सक्तो निबध्यते** (गीता 5। 12)।  
+यज्ञकी क्रियाका आरम्भ होता है और समाप्ति होती है। ऐसे ही उसके फलका भी आरम्भ होता है और समाप्ति होती है। क्रिया और फल दोनों उत्पन्न होकर नष्ट होनेवाले हैं और स्वयं (आत्मा) नित्यनिरन्तर रहनेवाला है परन्तु यह (स्वयं) क्रिया और फलके साथ अपना सम्बन्ध मान लेता है। इस माने हुए सम्बन्धको यह जबतक नहीं छोड़ता; तबतक यह जन्ममरणरूप बन्धनमें पड़ा रहता है -- **फले सक्तो निबध्यते** (गीता 5। 12)।  
   
-एक विलक्षण बात है कि गीतामें जो सत्त्वगुण कहा है; वह संसारसे
-सम्बन्धविच्छेद करके परमात्माकी तरफ ले जानेवाला होनेसे सत् अर्थात्
-निर्गुण हो जाता है **(टिप्पणी प₀ 847)**। दैवीसम्पत्तिमें भी जितने गुण
-हैं; वे सब सात्त्विक ही हैं। परन्तु दैवीसम्पत्तिवाला तभी परमात्माको
-प्राप्त होगा; जब वह सत्त्वगुणसे ऊँचा उठ जायगा अर्थात् जब गुणोंके सङ्गसे
-सर्वथा रहित हो जायगा।
+एक विलक्षण बात है कि गीतामें जो सत्त्वगुण कहा है; वह संसारसे सम्बन्धविच्छेद करके परमात्माकी तरफ ले जानेवाला होनेसे सत् अर्थात् निर्गुण हो जाता है **(टिप्पणी प॰ 847)**। दैवीसम्पत्तिमें भी जितने गुण हैं; वे सब सात्त्विक ही हैं। परन्तु दैवीसम्पत्तिवाला तभी परमात्माको प्राप्त होगा; जब वह सत्त्वगुणसे ऊँचा उठ जायगा अर्थात् जब गुणोंके सङ्गसे सर्वथा रहित हो जायगा।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।17.11।। प्रस्तुत खण्ड में यह दर्शाया गया है कि किस प्रकार मनुष्यों के
-कर्मों में भी उसके स्वभाव की सुरूपता और कुरूपता स्पष्ट होती
-है। अफलाकांक्षिभि सात्त्विक पुरुषों के यज्ञ कर्म सदैव फलासक्ति से रहित और
-निस्वार्थ भाव से किये जाते हैं। फल की प्राप्ति भविष्य में ही होती है; और
-इसलिए वर्तमान समय में उनकी चिन्ता करने में अपनी क्षमताओं को क्षीण करना
-अविवेक का ही लक्षण है। शास्त्रविधि से नियत किया हुआ वेदों में कर्मों का
-वर्गीकरण चार भागों में किया गया है। (1) काम्य कर्म अर्थात् व्यक्तिगत लाभ
-को लिए कामना से प्रेरित होकर किया गया कर्म; (2) निषिद्ध कर्म; (3) नित्य
-कर्म और (4) नैमित्तिक अर्थात् किसी निमित्त वशात् करने योग्य कर्म। इनमें
-से प्रथम दो प्रकार के कर्मों को त्यागना चाहिए तथा शेष कर्मों का पालन
-करना चाहिए। नित्य और नैमित्तिक कर्मों को ही सम्मिलित रूप में कर्तव्य
-कर्म कहते हैं। यह शास्त्रविधान है। तमोगुणी लोग शास्त्रविधि का सर्वथा
-उल्लंघन करते हैं; परन्तु सत्त्वगुणी लोग उसका सम्मान करते हैं। यह मेरा
-कर्तव्य है सदाचारी पुरुष सदा अपने कर्मों को केवल कर्तव्य की भावना से ही
-करते हैं। अत उन्हें फल की चिन्ता कभी नहीं होती है। इस प्रकार व्यर्थ में
-वे अपनी शक्तियों का अपव्यय नहीं होने देते। वे अपनी स्वरूपभूत शान्ति में
-स्थित रहते हैं। सात्त्विक पुरुष को इसी बात की प्रसन्नता होती है कि वह
-समाज कल्याण के उपयोगी कर्म कर सकता है। ऐसे कर्म ही सात्त्विक कहलाते हैं।
+॥17.11॥ प्रस्तुत खण्ड में यह दर्शाया गया है कि किस प्रकार मनुष्यों के कर्मों में भी उसके स्वभाव की सुरूपता और कुरूपता स्पष्ट होती है। अफलाकांक्षिभि सात्त्विक पुरुषों के यज्ञ कर्म सदैव फलासक्ति से रहित और निस्वार्थ भाव से किये जाते हैं। फल की प्राप्ति भविष्य में ही होती है; और इसलिए वर्तमान समय में उनकी चिन्ता करने में अपनी क्षमताओं को क्षीण करना अविवेक का ही लक्षण है। शास्त्रविधि से नियत किया हुआ वेदों में कर्मों का वर्गीकरण चार भागों में किया गया है। (1) काम्य कर्म अर्थात् व्यक्तिगत लाभ को लिए कामना से प्रेरित होकर किया गया कर्म; (2) निषिद्ध कर्म; (3) नित्य कर्म और (4) नैमित्तिक अर्थात् किसी निमित्त वशात् करने योग्य कर्म। इनमें से प्रथम दो प्रकार के कर्मों को त्यागना चाहिए तथा शेष कर्मों का पालन करना चाहिए। नित्य और नैमित्तिक कर्मों को ही सम्मिलित रूप में कर्तव्य कर्म कहते हैं। यह शास्त्रविधान है। तमोगुणी लोग शास्त्रविधि का सर्वथा उल्लंघन करते हैं; परन्तु सत्त्वगुणी लोग उसका सम्मान करते हैं। यह मेरा कर्तव्य है सदाचारी पुरुष सदा अपने कर्मों को केवल कर्तव्य की भावना से ही करते हैं। अत उन्हें फल की चिन्ता कभी नहीं होती है। इस प्रकार व्यर्थ में वे अपनी शक्तियों का अपव्यय नहीं होने देते। वे अपनी स्वरूपभूत शान्ति में स्थित रहते हैं। सात्त्विक पुरुष को इसी बात की प्रसन्नता होती है कि वह समाज कल्याण के उपयोगी कर्म कर सकता है। ऐसे कर्म ही सात्त्विक कहलाते हैं।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।17.11।। जो यज्ञ शास्त्रविधि से नियन्त्रित किया हुआ तथा जिसे "यह मेरा
-कर्तव्य है" ऐसा मन का समाधान (निश्चय) कर फल की आकांक्षा नहीं रखने वाले
-लोगों के द्वारा किया जाता है, वह यज्ञ सात्त्विक है।।
+॥17.11॥ जो यज्ञ शास्त्रविधि से नियन्त्रित किया हुआ तथा जिसे "यह मेरा कर्तव्य है" ऐसा मन का समाधान (निश्चय) कर फल की आकांक्षा नहीं रखने वाले लोगों के द्वारा किया जाता है, वह यज्ञ सात्त्विक है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जो शास्त्रविधिसे नियत, यज्ञ करना ही कर्तव्य है—इस प्रकार मनको समाधान करके, फल न चाहनेवाले पुरुषोंद्वारा किया जाता है, वह सात्त्विक है॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥17.11॥ जो यज्ञ फल की कामना किये बिना, यज्ञ विधि अनुसार किया जाये, यज्ञ करना कर्तव्य है - मन में यह बिठा कर किया जाये वह सात्त्विक है ।
 </details>
 </details>
 

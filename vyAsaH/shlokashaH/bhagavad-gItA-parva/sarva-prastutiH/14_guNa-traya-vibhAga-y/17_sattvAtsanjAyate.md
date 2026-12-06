@@ -16,7 +16,7 @@ title = "17 सत्त्वात्सञ्जायते"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च।  
 प्रमादमोहौ तमसो भवतोऽज्ञानमेव च॥14.17॥
@@ -42,6 +42,7 @@ title = "17 सत्त्वात्सञ्जायते"
 आत्म-याथात्म्यापरोक्ष-रूपं **ज्ञानं जायते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 From the increase of Sattva, knowledge i.e., 'true and direct knowledge' of the self arises.
@@ -51,6 +52,7 @@ From the increase of Sattva, knowledge i.e., 'true and direct knowledge' of the 
 **तथा प्रवृद्धाद् रजसः** स्वर्गादि-फल-**लोभो** जायते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 From Rajas develops likewise 'intense desire' for heaven etc.
@@ -63,6 +65,7 @@ From Rajas develops likewise 'intense desire' for heaven etc.
 ततश् च **अज्ञानं** ज्ञानाभावः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 From Tamas similarly develops 'negligence' leading to evil deeds; and from this, delusion, i.e., erroneous knowledge; and from that still more Tamas; and thence ignorance, namely absence of knowledge.
@@ -78,6 +81,12 @@ From Tamas similarly develops 'negligence' leading to evil deeds; and from this,
 <details><summary>Govindacharya</summary>
 
 'From Satvam springs forth wisdom; from Rajas avidity itself; inattention and infatuation come from Tamas, as well as unwisdom.'
+
+When thus Satvam goes on more and more increasing, wisdom, or more and more direct enlightenment (or verification) of ātma-nature is produced.
+
+Similarly, as Rajas goes on more and more increasing, more and more avidity or appetite is produced for Svarga and similar fruits.
+
+Similarly, Tamas increasing, produces inattention, meaning a proclivity for wickedness etc. Hence arises infatuation, or a distorted understanding. From this more and more Tamas is begotten. Thence unwisdom or nullification of wisdom or intelligence ensues.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -250,6 +259,13 @@ happens.
 
 In the previous sloka it was told that from the quality of satva the excess impurities of mind will be removed and their mind will become pure. It was also told that from the quality of rajas which has increased grief arises and from the quality of tamas which has increased ignorance arises. When these conditions happen, what important things happen due to them is told here. In the mind which is pure, knowledge of discrimination arises and the leads to the realization of the knowledge of the Self. From the quality of rajas, desire in the experience of wordly and heavenly pleasures arises. When the quality of tamas increases, engagement in wrong activities happens and that leads to wrong knowledge and finally lack of knowledge.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“From Saththva arises Knowledge, and greed only arises from Rajas. Negligence and delusion, which are just ignorance, arise from Thamas.
+
+(Saththva-Guna leads to Knowledge in the form of Self-Realization and God-Realization. Rajo-GuNa leads to intense desire to do desire-motivated-works and to be in Heaven and enjoy the purely temporary Svarga-Bhoga-s. Ignorance - Ajnaana is the absence of any kind of Knowledge that certainly leads to birth as animals and plants).
+</details>
 </details>
 
 </div>
@@ -259,38 +275,56 @@ In the previous sloka it was told that from the quality of satva the excess impu
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥14.17॥ --,**सत्त्वात्** लब्धात्मकात् **संजायते** समुत्पद्यते **ज्ञानम्; रजसो लोभ एव च; प्रमादमोहौ** च उभौ **तमसो भवतः; अज्ञानमेव च** भवति॥ किं च --,
-</details>
+॥14.17॥ --,**सत्त्वात्** लब्धात्मकात् **संजायते** समुत्पद्यते **ज्ञानम्; रजसो लोभ एव च; प्रमादमोहौ** च उभौ **तमसो भवतः; अज्ञानमेव च** भवति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.17॥ --,**सत्त्वात्** लब्धात्मकात् **संजायते** समुत्पद्यते **ज्ञानम्; रजसो लोभ एव च; प्रमादमोहौ** च उभौ **तमसो भवतः; अज्ञानमेव च** भवति॥ किं च --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.17 Sattvat, from sattva, when it predominates; sanjayate, is born;
-jnanam, knowledge; and rajasah, from rajas; is verily born lobhah,
-avarice. Tamasah, from tamas; bhavatah, are born; both pramada-mohau,
-in-advertence and delusion; as also ajnanam, ignorance \[Absence of
-discrimination.\]; eva ca, to be sure. Further,
+14.17 Sattvat, from sattva, when it predominates; sanjayate, is born; jnanam, knowledge; and rajasah, from rajas; is verily born lobhah, avarice. Tamasah, from tamas; bhavatah, are born; both pramada-mohau, in-advertence and delusion; as also ajnanam, ignorance \[Absence of discrimination.\]; eva ca, to be sure.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥14.17॥ गुणोंसे क्या उत्पन्न होता है ( सो कहते हैं -- )  
   
-उत्कर्षको प्राप्त हुए सत्त्वगुणसे ज्ञान उत्पन्न होता है और रजोगुणसे लोभ
-होता है तथा तमोगुणसे प्रमाद और मोह -- ये दोनों होते हैं और अज्ञान भी
-होता है।
+उत्कर्षको प्राप्त हुए सत्त्वगुणसे ज्ञान उत्पन्न होता है और रजोगुणसे लोभ होता है तथा तमोगुणसे प्रमाद और मोह -- ये दोनों होते हैं और अज्ञान भी होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.17॥ विहित-प्रतिषिद्ध-ज्ञान-कर्माणि सत्त्वादीनां लक्षणानि संक्षिप्य
-दर्शयति -- **किञ्चेति।** ज्ञानं सर्व-करण-द्वारकम्।  
-अज्ञानं विवेकाभावः।
+॥14.17॥ विहित-प्रतिषिद्ध-ज्ञान-कर्माणि सत्त्वादीनां लक्षणानि संक्षिप्य दर्शयति -- **किञ्चेति।** ज्ञानं सर्व-करण-द्वारकम्। अज्ञानं विवेकाभावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सत्तुवगुणम् ओङ्गुदलाल् ञाऩम् उण्डागिऱदु। रजोगुणत्तिऩ् ओङ्गुदलाल् लोबमुम्, आसक्ति, मोहम् इवैगळ् उण्डागिऩ्ऱऩ। तमसिऩाल् अक्ञाऩम् एऱ्पडुगिऱदु।
+
+</details>
+
+</details>
+
+किं च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -300,42 +334,27 @@ discrimination.\]; eva ca, to be sure. Further,
 
 <details><summary>धनपतिः</summary>
 
-॥14.17॥ किंच गुणेभ्यो भवति एतादृश-फल-वैचित्र्यमित्य् अपेक्षायाम् आह --
-सत्त्वाद् इति।  
+॥14.17॥ किंच गुणेभ्यो भवति एतादृश-फल-वैचित्र्यमित्य् अपेक्षायाम् आह -- सत्त्वाद् इति।  
 रजस्तम् असी अभिभूय लब्धात्मकात्मत्त्वाज्ज्ञानं संजायते।  
-रजसा
-सत्त्वं तमश् चाभिभूय लब्ध-स्वरुपाल्लोभः संजायते।  
-चः
-प्रवृत्त्यादि-समुच्चायार्थः।  
+रजसा सत्त्वं तमश् चाभिभूय लब्ध-स्वरुपाल्लोभः संजायते।  
+चः प्रवृत्त्यादि-समुच्चायार्थः।  
 एव कारो व्यभिचार-वारणार्थः।  
-एवं रजः-सत्त्वं
-चाभिभूयोद्भूतात्तमसः प्रमादमोहौ भवतो ऽज्ञानं च भवति।  
-अव्ययार्थः
-प्राग्वत्।  
-तथाच प्रकाश-जनक-सत्त्व-कार्यस्य कर्मणः प्रकाश-बहुलं सुखम् एव
-फलम् अनुरुपं लोभादिजन्करजःकार्यस्य कर्मणः दुःख-बहुलम् एव फलम् अनुरुपं
-प्रमादादि-जनकं तमःकार्यस्य कर्मणो ऽज्ञान-बहुलम् एव फलं उचितम् इति भावः।
+एवं रजः-सत्त्वं चाभिभूयोद्भूतात्तमसः प्रमादमोहौ भवतो ऽज्ञानं च भवति।  
+अव्ययार्थः प्राग्वत्।  
+तथाच प्रकाश-जनक-सत्त्व-कार्यस्य कर्मणः प्रकाश-बहुलं सुखम् एव फलम् अनुरुपं लोभादिजन्करजःकार्यस्य कर्मणः दुःख-बहुलम् एव फलम् अनुरुपं प्रमादादि-जनकं तमःकार्यस्य कर्मणो ऽज्ञान-बहुलम् एव फलं उचितम् इति भावः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.17॥ एतादृशे फल-वैचित्र्ये पूर्वोक्तम् एव हेतुम् आह -- सर्व-करण-द्वारकं
-प्रकाश-रूपं ज्ञानं सत्त्वात् संजायते;  
-अतस् तद् अनुरूपं सात्त्विकस्य कर्मणः
-प्रकाश-बहुलं सुखं फलं भवति।  
-रजसो लोभो विषय-कोटि-प्राप्त्यापि
-निवर्तयितुमशक्यो ऽभिलाषविशेषो जायते।  
-तस्य च निरन्तरम् उपचीयमानस्य
-पूरयितुम् अशक्यस्य सर्वदा।  
-दुःख-हेतुत्वात् तत्-पूर्वकस्य राजसस्य कर्मणो दुःखं
-फलं भवति।  
+॥14.17॥ एतादृशे फल-वैचित्र्ये पूर्वोक्तम् एव हेतुम् आह -- सर्व-करण-द्वारकं प्रकाश-रूपं ज्ञानं सत्त्वात् संजायते;  
+अतस् तद् अनुरूपं सात्त्विकस्य कर्मणः प्रकाश-बहुलं सुखं फलं भवति।  
+रजसो लोभो विषय-कोटि-प्राप्त्यापि निवर्तयितुमशक्यो ऽभिलाषविशेषो जायते।  
+तस्य च निरन्तरम् उपचीयमानस्य पूरयितुम् अशक्यस्य सर्वदा।  
+दुःख-हेतुत्वात् तत्-पूर्वकस्य राजसस्य कर्मणो दुःखं फलं भवति।  
 एवं प्रमादमोहौ तमसः सकाशाद् भवतो जायेते।  
-अज्ञानम् एव च भवति।
-एव कारः प्रकाश-प्रवृत्ति-व्यावृत्त्य्-अर्थः।  
-अतस् तामसस्य
-कर्मणस् तामस-ज्ञानादि-प्रायम् एव फलं भवतीति युक्तम् एवेत्यर्थः।  
-अत्र
-चाज्ञानम् अप्रकाशः प्रमादो मोहश्चाप्रकाशो ऽप्रवृत्तिश् चेत्य्-अत्र व्याख्यातौ।
+अज्ञानम् एव च भवति। एव कारः प्रकाश-प्रवृत्ति-व्यावृत्त्य्-अर्थः।  
+अतस् तामसस्य कर्मणस् तामस-ज्ञानादि-प्रायम् एव फलं भवतीति युक्तम् एवेत्यर्थः।  
+अत्र चाज्ञानम् अप्रकाशः प्रमादो मोहश्चाप्रकाशो ऽप्रवृत्तिश् चेत्य्-अत्र व्याख्यातौ।
 </details>
 
 <details><summary>रामरायः - १७</summary>
@@ -353,6 +372,12 @@ discrimination.\]; eva ca, to be sure. Further,
 <details><summary>Mahadeva Sastri</summary>
 
 From Sattva arises wisdom, and greed from Rajas; heedlessness and error arise from Tamas, and also ignorance.
+
+And what arises from the guṇas?
+
+From Sattva: When Sattva asserts itself.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -375,6 +400,11 @@ From Sattva arises wisdom, and greed from Rajas; heedlessness and error arise fr
 तमसस्तमौद्रिक्त-कर्मणः प्रमादमोहौ फलं भवतः अज्ञानम् एव च ।  
 सत्त्वादि-प्रवृत्ति-प्रधानानां फल-भेदं प्रत्याययति—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सर्वकरणद्वारकं प्रकाशरूपं ज्ञानं सत्त्वात्संजायते; अतस्तदनुरूपं सात्त्विकस्य कर्मणः प्रकाशबहुलं सुखं फलं भवति । रजसो लोभो जायते; तस्य च दुःखहेतुत्वाद्राजसस्य कर्मणो दुःखं फलं भवति । तमसस्तु प्रमादमोहाज्ञानानि भवन्ति; अतस्तामसस्य कर्मणस्तामसज्ञानादिप्रायमेव फलमिति युक्तमेवैतदित्यर्थः ।  
+इदानीं सत्त्वादिवृत्तशीलानां फलभेदमाह—
 </details>
 </details>
 
@@ -396,6 +426,22 @@ From Sattva arises wisdom, and greed from Rajas; heedlessness and error arise fr
 <details><summary>Subba Rau</summary>
 
 From Satva knowledge is produced; and from Rajas is produced only desire; heedlessness and delusion are from Tamas, as also ignorance.
+
+V. Knowledge: of Paratattva and Aparatattva, i.e., of the Supreme Being and of everything under Him. The desire: with regard to the attainment of Svarga, &c. (17.)
+
+A. Though knowledge, desire, heedlessness, &c., are the product of the three Gunas, they are not the fruits or the ultimate consequences. Now these are stated in the following.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** सत्त्वादिगुणफलं शृङ्गिग्राहिकया प्रदर्श्यते– सत्त्वादिति ॥ स्थूलाल्लौकिकम्, सूक्ष्मात् परमेश्वरविषयं ज्ञानं सम्यग् जायते । लोभः स्वर्गादिविषयासक्तिस् तदा दुःखमिश्रं सुखं च । तमसस्तु प्रमादमोहौ भवतः, अज्ञानं च भवति
+
+॥ १७ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सर्वकारणोद्धारकं प्रकाशरूपं ज्ञानं सत्त्वात् सञ्जायते। अतस्तदनुरूपसात्त्विकस्य कर्मणः प्रकाशबहुफलं सुखं फलं भवति। रजसो लोभः विषयकोटिप्राप्त्याऽपि निवर्तयितुमशक्याभिलाषविशेषो जायते। तस्य च निरन्तरमुपचीयमानस्य पूरयितुमशक्यस्य सर्वदा दुःखहेतुत्वात् तत्पूर्वकराजसस्य कर्मणो दुःखं फलं भवति। एवं प्रमादमोहौ प्राग्व्याख्यातौ तमसः सकाशात् भवतः जायेते। अतस्तामसस्य कर्मणस्तामसमज्ञानादिप्रायमेव फलं भवतीत्यर्थः।
 </details>
 </details>
 
@@ -428,18 +474,12 @@ From Satva knowledge is produced; and from Rajas is produced only desire; heedle
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥14.17॥ तर्हि सत्त्वादिजनितं निर्मलादिफलं किं इत्यत्राह -- सत्त्वादिति।
-ज्ञानं वस्तुयाथात्म्यापरोक्षरूपं जायते। रजसस्तु स्वर्गादौ फले लोभः; तमसः
-पुनरनवधानमोहतत्त्वज्ञानाभावः।
+॥14.17॥ तर्हि सत्त्वादिजनितं निर्मलादिफलं किं इत्यत्राह -- सत्त्वादिति। ज्ञानं वस्तुयाथात्म्यापरोक्षरूपं जायते। रजसस्तु स्वर्गादौ फले लोभः; तमसः पुनरनवधानमोहतत्त्वज्ञानाभावः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥14.17॥ ननु स्वरूपज्ञानाभावे कथं तादृक्कर्मकरणं सम्भवति इत्यत आह --
-सत्त्वादिति। सत्त्वात् ज्ञानं सञ्जायते; तादृक्स्वभावविशिष्टस्यैव
-प्रकटनात्। तथा रजसो रजोगुणाल्लोभः पापमूलको भवतीति। तस्य च
-दुःखात्मकत्वात्तदेव भवति। तमसस्तामसगुणात् प्रमादमोहौ भवतः। ततस्ताभ्यां
-चाज्ञानमेव भवतीत्यर्थः।
+॥14.17॥ ननु स्वरूपज्ञानाभावे कथं तादृक्कर्मकरणं सम्भवति इत्यत आह -- सत्त्वादिति। सत्त्वात् ज्ञानं सञ्जायते; तादृक्स्वभावविशिष्टस्यैव प्रकटनात्। तथा रजसो रजोगुणाल्लोभः पापमूलको भवतीति। तस्य च दुःखात्मकत्वात्तदेव भवति। तमसस्तामसगुणात् प्रमादमोहौ भवतः। ततस्ताभ्यां चाज्ञानमेव भवतीत्यर्थः।
 </details>
 </details>
 
@@ -449,11 +489,39 @@ From Satva knowledge is produced; and from Rajas is produced only desire; heedle
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥14.17॥ तत्रैव हेतुमाह **-- सत्त्वादिति।** सत्त्वाज्ज्ञानं संजायते।
-अतः सात्त्विकस्य कर्मणः प्रकाशबहुलं सुखं फलं भवति। रजसो लोभो जायते। तस्य
-च दुःखहेतुत्वात्; तत्पूर्वकस्य कर्मणो दुःखं फलं भवति। तमसस्तु
-प्रमादमोहाज्ञानानि भवन्ति। ततस्तामसस्य कर्मणोऽज्ञानप्रापकं फलं भवतीति
-युक्तमेवेत्यर्थः।
+॥14.17॥ तत्रैव हेतुमाह **-- सत्त्वादिति।** सत्त्वाज्ज्ञानं संजायते। अतः सात्त्विकस्य कर्मणः प्रकाशबहुलं सुखं फलं भवति। रजसो लोभो जायते। तस्य च दुःखहेतुत्वात्; तत्पूर्वकस्य कर्मणो दुःखं फलं भवति। तमसस्तु प्रमादमोहाज्ञानानि भवन्ति। ततस्तामसस्य कर्मणोऽज्ञानप्रापकं फलं भवतीति युक्तमेवेत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ईदृक्-फल-वैचित्र्ये प्राग् उक्तम् एव हेतुम् आह सत्त्वाद् इति । सत्त्वात् प्रकाश-लक्षणं ज्ञानं जायते । अतः सात्त्विकस्य कर्मणः प्रकाश-प्रचुरं सुखं फलम् । रजसो लोभस् तृष्णा-विशेषो यो विषयकोटिभिर् अप्य् अभिसेवितैर् दुष्पूरस् तस्य च दुःख-हेतुत्वात् तत्-पूर्वकस्य कर्मणो दुःख-प्रचुरं किञ्चित् सुखं फलम् । तमसस् तु प्रमादादीनि भवन्त्य् अतस् तत्-पूर्वकस्य कर्मणो ऽचैतन्य-प्रचुरं दुःखम् एव फलम् ॥१७॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवंभूतफलभेदे कारणगुणस्वभावमेव हेतुमाह-मत्त्वादिति । सत्त्वगुणात्सर्वज्ञानेन्द्रियद्वारेण प्रकाशाख्यं ज्ञानं संजायते । अतः सात्त्विकस्य कर्मणः स्वानुरूपं प्रकाशसुखबहुलं फलं भवति । रजसो लोभो विषयधनादिप्राप्तावप्यधिकतरोऽभिलाषो जायते । तस्य दुःखहेतुत्वात्तत्पूर्वकस्य कर्मणो दुःखं फलं भवति । एवं प्रमादमोहौ तमसः सकाशाद्भवतो जायेते, अज्ञानमेव च भवति न तु प्रकाशसुखलेश इत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+सत्त्वगुणात् ज्ञानं सञ्जायते ज्ञानस्य सत्त्वगुणकार्यत्वात् । एवमेव रजसो रजोगुणात् लोभः दुराशा जायते । रजोगुणहेतुकत्वं दुराशायाः विश्रुतमेव ।  
+तथैव तमसः तमोगुणात् प्रमादमोहौ प्रमादोऽनवधानता मोहोमौढ्यम् तथा अज्ञानमविवेकश्च जायते ॥ १७ ॥
+</details>
 
 </details>
 
@@ -474,8 +542,7 @@ From Satva knowledge is produced; and from Rajas is produced only desire; heedle
 
 <details><summary>पुरोहितस्वामी</summary>
 
-14.17 Purity engenders Wisdom, Passion avarice, and Ignorance folly,
-infatuation and darkness.
+14.17 Purity engenders Wisdom, Passion avarice, and Ignorance folly, infatuation and darkness.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -490,21 +557,43 @@ infatuation and darkness.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.17 सत्त्वात् from purity; सञ्जायते arises; ज्ञानम् knowledge; रजसः
-from activity; लोभः greed; एव even; च and; प्रमादमोहौ heedlessness and delusion; तमसः from inertia; अज्ञानम् ignorance; एव even; च
-and.Commentary From Sattva When Sattva becomes predominant. Sattva awakesn knowledge just as the sun causes daylight. Sattva enlightens the intellect.Greed is insatiable like fire. Greed brings misery and pain.
-Greed is born of Rajas. Rajas creates insatiable desire. Rajas makes one blind to the interests and the feelings of others. A Rajasic man treats others as tools to be utilised for his own selfadvancement or selfaggrandisement.Tamas produces shortsightedness; torpor and ignorance. A Tamasic man does not think a bit of the future conseences.
-He completely identifies himself with the body and begins to fight with people if they injure his body or speak ill of him. He is ready to do any sinful act in retaliation. He has no sense of proportion and no sense of balance or poise.
+14.17 सत्त्वात् from purity; सञ्जायते arises; ज्ञानम् knowledge; रजसः from activity; लोभः greed; एव even; च and; प्रमादमोहौ heedlessness and delusion; तमसः from inertia; अज्ञानम् ignorance; एव even; च and.Commentary From Sattva When Sattva becomes predominant. Sattva awakesn knowledge just as the sun causes daylight. Sattva enlightens the intellect.Greed is insatiable like fire. Greed brings misery and pain. Greed is born of Rajas. Rajas creates insatiable desire. Rajas makes one blind to the interests and the feelings of others. A Rajasic man treats others as tools to be utilised for his own selfadvancement or selfaggrandisement.Tamas produces shortsightedness; torpor and ignorance. A Tamasic man does not think a bit of the future conseences. He completely identifies himself with the body and begins to fight with people if they injure his body or speak ill of him. He is ready to do any sinful act in retaliation. He has no sense of proportion and no sense of balance or poise.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 From Sattva results knowledge, from Rajas only greed, and from Tamas nothing but inadvertence, delusion and ignorance.
+
+The reason for this variety of results is being stated:—From Sattva etc. From Sattva results knowledge. Therefore the result of Sāttvika action is happiness, which is highly luminous. From Rajas results greed; that (greed) being the cause of pain, the result of greedy action is pain. From Tamas result inadvertence, delusion and ignorance; therefore it is but mete that the result of Tāmasika action should be ignorance. This is the idea.
 </details>
 
 <details><summary>Telang</summary>
 
 From goodness is produced knowledge, from passion avarice, and from darkness heedlessness and delusion and ignorance also.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(14.17–18)*
+
+The fruit of good action is said to be good and untainted. The fruit, however, of passion, is misery; (and) the fruit of Darkness is ignorance. From goodness is produced knowledge; from passion, avarice; (and) from darkness are error and delusion, and also ignorance. They that dwell in goodness go on high; they that are addicted to passion dwell in the middle; (while) they that are of darkness, being addicted to the lowest quality, go down.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+From Sattva arises wisdom, and greed from Rajas; miscomprehension, delusion and ignorance arise from Tamas.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+From Harmony wisdom is born, and also greed from Motion; heedlessness and delusion are ofInertia and also unwisdom.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+From Harmony wisdom is born, and also greed from Mobility; heedlessness and delusion are of Inertia, and also unwisdom. (17)
+
+**सत्वात्** from harmony; **संजायते** is born; **ज्ञानं** wisdom; **रजसः** from mobility; **लोभः** greed; **एव** even; **च** and; **प्रमादमोहौ = प्रमादः च मोहः च** heedlessness, and, delusion, and; **तमसः** from inertia; **भवतः** (two) become; **अज्ञानं** ignorance; **एव** even; **च** and.
 </details>
 </details>
 
@@ -515,94 +604,40 @@ From goodness is produced knowledge, from passion avarice, and from darkness hee
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।14.17।। सत्त्वगुणसे ज्ञान और रजोगुणसे लोभ आदि ही उत्पन्न होते हैं;
-तमोगुणसे प्रमाद, मोह एवं अज्ञान भी उत्पन्न होता है।
+॥14.17॥ सत्त्वगुणसे ज्ञान और रजोगुणसे लोभ आदि ही उत्पन्न होते हैं; तमोगुणसे प्रमाद, मोह एवं अज्ञान भी उत्पन्न होता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।14.17।।***व्याख्या --***  **सत्त्वात्संजायते ज्ञानम् --**
-सत्त्वगुणसे ज्ञान होता है अर्थात् सुकृतदुष्कृत कर्मोंका विवेक जाग्रत्
-होता है। उस विवेकसे मनुष्य सुकृत; सत्कर्म ही करता है। उन सुकृत कर्मोंका
-फल सात्त्विक; निर्मल होता है।**रजसो लोभ एव च --** रजोगुणसे लोभ आदि पैदा
-होते हैं। लोभको लेकर मनुष्य जो कर्म करता है; उन कर्मोंका फल दुःख होता
-है। जितना मिला है; उसकी वृद्धि चाहनेका नाम लोभ है। लोभके दो रूप हैं --
-उचित खर्च न करना और अनुचित रीतिसे संग्रह करना। उचित कामोंमें धन खर्च न
-करनेसे; उससे जी चुरानेसे मनुष्यके मनमें अशान्ति; हलचल रहती है और अनुचित
-रीतिसे अर्थात् झूठ; कपट आदिसे धनका संग्रह करनेसे पाप बनते हैं; जिससे
-नरकोंमें तथा चौरासी लाख योनियोंमें दुःख भोगना पड़ता है। इस दृष्टिसे राजस
-कर्मोंका फल दुःख होता है।**प्रमादमोहौ तमसो भवतोऽज्ञानमेव च --** तमोगुणसे
-प्रमाद; मोह और अज्ञान पैदा होता है। इन तीनोंके बुद्धिमें आनेसे
-विवेकविरुद्ध काम होते हैं (गीता 18। 32); जिससे अज्ञान ही बढ़ता है; दृढ़
-होता है। यहाँ तो तमोगुणसे अज्ञानका पैदा होना बताया है और इसी अध्यायके
-आठवें श्लोकमें अज्ञानसे तमोगुणका पैदा होना बताया है। इसका तात्पर्य यह है
-कि जैसे वृक्षसे बीज पैदा होते हैं और उन बीजोंसे आगे बहुतसे वृक्ष पैदा
-होते हैं; ऐसे ही तमोगुणसे अज्ञान पैदा होता है और अज्ञानसे तमोगुण बढ़ता
-है; पुष्ट होता है। पहले आठवें श्लोकमें भगवान्ने प्रमाद; आलस्य और निद्रा
--- ये तीन बताये। परन्तु तेरहवें श्लोकमें और यहाँ प्रमाद तो बताया; पर
-निद्रा नहीं बतायी। इससे यह सिद्ध होता है कि आवश्यक निद्रा तमोगुणी नहीं
-है और निषिद्ध भी नहीं है तथा बाँधनेवाली भी नहीं है। कारण कि शरीरके लिये
-आवश्यक निद्रा तो सात्त्विक पुरुषको भी आती है और गुणातीत पुरुषको भी
-वास्तवमें अधिक निद्रा ही बाँधनेवाली; निषिद्ध और तमोगुणी है क्योंकि अधिक
-निद्रासे शरीरमें आलस्य बढ़ता है; पड़े रहनेका ही मन करता है; बहुत समय
-बरबाद हो जाता है।  
+॥14.17॥***व्याख्या --***  **सत्त्वात्संजायते ज्ञानम् --** सत्त्वगुणसे ज्ञान होता है अर्थात् सुकृतदुष्कृत कर्मोंका विवेक जाग्रत् होता है। उस विवेकसे मनुष्य सुकृत; सत्कर्म ही करता है। उन सुकृत कर्मोंका फल सात्त्विक; निर्मल होता है।**रजसो लोभ एव च --** रजोगुणसे लोभ आदि पैदा होते हैं। लोभको लेकर मनुष्य जो कर्म करता है; उन कर्मोंका फल दुःख होता है। जितना मिला है; उसकी वृद्धि चाहनेका नाम लोभ है। लोभके दो रूप हैं -- उचित खर्च न करना और अनुचित रीतिसे संग्रह करना। उचित कामोंमें धन खर्च न करनेसे; उससे जी चुरानेसे मनुष्यके मनमें अशान्ति; हलचल रहती है और अनुचित रीतिसे अर्थात् झूठ; कपट आदिसे धनका संग्रह करनेसे पाप बनते हैं; जिससे नरकोंमें तथा चौरासी लाख योनियोंमें दुःख भोगना पड़ता है। इस दृष्टिसे राजस कर्मोंका फल दुःख होता है।**प्रमादमोहौ तमसो भवतोऽज्ञानमेव च --** तमोगुणसे प्रमाद; मोह और अज्ञान पैदा होता है। इन तीनोंके बुद्धिमें आनेसे विवेकविरुद्ध काम होते हैं (गीता 18। 32); जिससे अज्ञान ही बढ़ता है; दृढ़ होता है। यहाँ तो तमोगुणसे अज्ञानका पैदा होना बताया है और इसी अध्यायके आठवें श्लोकमें अज्ञानसे तमोगुणका पैदा होना बताया है। इसका तात्पर्य यह है कि जैसे वृक्षसे बीज पैदा होते हैं और उन बीजोंसे आगे बहुतसे वृक्ष पैदा होते हैं; ऐसे ही तमोगुणसे अज्ञान पैदा होता है और अज्ञानसे तमोगुण बढ़ता है; पुष्ट होता है। पहले आठवें श्लोकमें भगवान्ने प्रमाद; आलस्य और निद्रा -- ये तीन बताये। परन्तु तेरहवें श्लोकमें और यहाँ प्रमाद तो बताया; पर निद्रा नहीं बतायी। इससे यह सिद्ध होता है कि आवश्यक निद्रा तमोगुणी नहीं है और निषिद्ध भी नहीं है तथा बाँधनेवाली भी नहीं है। कारण कि शरीरके लिये आवश्यक निद्रा तो सात्त्विक पुरुषको भी आती है और गुणातीत पुरुषको भी वास्तवमें अधिक निद्रा ही बाँधनेवाली; निषिद्ध और तमोगुणी है क्योंकि अधिक निद्रासे शरीरमें आलस्य बढ़ता है; पड़े रहनेका ही मन करता है; बहुत समय बरबाद हो जाता है।  
   
 **विशेष बात**  
   
-यह जीव साक्षात् परमात्माका अंश होते हुए भी जब प्रकृतिके साथ सम्बन्ध जोड़
-लेता है; तब इसका प्रकृतिजन्य गुणोंके साथ सम्बन्ध जुड़ जाता है। फिर
-गुणोंके अनुसार उसके अन्तःकरणमें वृत्तियाँ पैदा होती हैं। उन वृत्तियोंके
-अनुसार कर्म होते हैं और इन्हीं कर्मोंका फल ऊँचनीच गतियाँ होती हैं।
-तात्पर्य है कि जीवितअवस्थामें अनुकूलप्रतिकूल परिस्थितियाँ आती हैं और
-मरनेके बाद ऊँचनीच गतियाँ होती हैं। वास्तवमें उन कर्मोंके मूलमें भी
-गुणोंकी वृत्तियाँ ही होती हैं; जो कि पुनर्जन्मके होनेमें खास कारण हैं
-(गीता 13। 21)। तात्पर्य है कि गुणोंका सङ्ग कर्मोंसे कमजोर नहीं है। जैसे
-कर्म शुभअशुभ फल देते हैं; ऐसे ही गुणोंका सङ्ग भी शुभअशुभ फल देता है
-(गीता 8। 6)। इसीलिये पाँचवेंसे अठारहवें श्लोकतकके इस प्रकरणमें पहले
-चौदहवेंपन्द्रहवें श्लोकोंमें गुणोंकी तात्कालिक वृत्तियोंके बढ़नेका फल
-बताया और जीवितअवस्थामें जो परिस्थितियाँ आती हैं; उनको सोलहवें श्लोकमें
-बताया तथा आगे अठारहवें श्लोकमें गुणोंकी स्थायी वृत्तियोंका फल बतायेंगे।
-अतः वृत्तियों और कर्मोंके होनेमें गुण ही मुख्य हैं। इस पूरे प्रकरणमें
-गुणोंकी मुख्य बात इसी (सत्रहवें) श्लोकमें कही गयी है। जिसका उद्देश्य
-संसार नहीं है; प्रत्युत परमात्मा है; वह साधारण मनुष्योंकी तरह प्रकृतिमें
-स्थित नहीं है। अतः उसमें प्रकृतिजन्य गुणोंकी परवशता नहीं रहती और साधन
-करतेकरते आगे चलकर जब अहंता परिवर्तित होकर लक्ष्यकी दृढ़ता हो जाती है; तब
-उसको अपने स्वतःसिद्ध गुणातीत स्वरूपका अनुभव हो जाता है। इसीका नाम बोध
-है। इस बोधके विषयमें भगवान्ने इस अध्यायका पहलादूसरा श्लोक कहा और
-गुणातीतके विषयमें बाईसवेंसे छब्बीसवेंतकके पाँच श्लोक कहे। इस तरह यह पूरा
-अध्याय गुणोंसे अतीत स्वतःसिद्ध स्वरूपका अनुभव करनेके लिये ही कहा गया
-है।***सम्बन्ध --***  तात्कालिक गुणोंके बढ़नेपर मरनेवालोंकी गतिका वर्णन
-तो चौदहवेंपन्द्रहवें श्लोकोंमें कर दिया परन्तु जिनके जीवनमें सत्त्वगुण;
-रजोगुण अथवा तमोगुणकी प्रधानता रहती है; उनकी (मरनेपर) क्या गति होती है --
-इसका वर्णन आगेके श्लोकमें करते हैं।
+यह जीव साक्षात् परमात्माका अंश होते हुए भी जब प्रकृतिके साथ सम्बन्ध जोड़ लेता है; तब इसका प्रकृतिजन्य गुणोंके साथ सम्बन्ध जुड़ जाता है। फिर गुणोंके अनुसार उसके अन्तःकरणमें वृत्तियाँ पैदा होती हैं। उन वृत्तियोंके अनुसार कर्म होते हैं और इन्हीं कर्मोंका फल ऊँचनीच गतियाँ होती हैं। तात्पर्य है कि जीवितअवस्थामें अनुकूलप्रतिकूल परिस्थितियाँ आती हैं और मरनेके बाद ऊँचनीच गतियाँ होती हैं। वास्तवमें उन कर्मोंके मूलमें भी गुणोंकी वृत्तियाँ ही होती हैं; जो कि पुनर्जन्मके होनेमें खास कारण हैं (गीता 13। 21)। तात्पर्य है कि गुणोंका सङ्ग कर्मोंसे कमजोर नहीं है। जैसे कर्म शुभअशुभ फल देते हैं; ऐसे ही गुणोंका सङ्ग भी शुभअशुभ फल देता है (गीता 8। 6)। इसीलिये पाँचवेंसे अठारहवें श्लोकतकके इस प्रकरणमें पहले चौदहवेंपन्द्रहवें श्लोकोंमें गुणोंकी तात्कालिक वृत्तियोंके बढ़नेका फल बताया और जीवितअवस्थामें जो परिस्थितियाँ आती हैं; उनको सोलहवें श्लोकमें बताया तथा आगे अठारहवें श्लोकमें गुणोंकी स्थायी वृत्तियोंका फल बतायेंगे। अतः वृत्तियों और कर्मोंके होनेमें गुण ही मुख्य हैं। इस पूरे प्रकरणमें गुणोंकी मुख्य बात इसी (सत्रहवें) श्लोकमें कही गयी है। जिसका उद्देश्य संसार नहीं है; प्रत्युत परमात्मा है; वह साधारण मनुष्योंकी तरह प्रकृतिमें स्थित नहीं है। अतः उसमें प्रकृतिजन्य गुणोंकी परवशता नहीं रहती और साधन करतेकरते आगे चलकर जब अहंता परिवर्तित होकर लक्ष्यकी दृढ़ता हो जाती है; तब उसको अपने स्वतःसिद्ध गुणातीत स्वरूपका अनुभव हो जाता है। इसीका नाम बोध है। इस बोधके विषयमें भगवान्ने इस अध्यायका पहलादूसरा श्लोक कहा और गुणातीतके विषयमें बाईसवेंसे छब्बीसवेंतकके पाँच श्लोक कहे। इस तरह यह पूरा अध्याय गुणोंसे अतीत स्वतःसिद्ध स्वरूपका अनुभव करनेके लिये ही कहा गया है।***सम्बन्ध --***  तात्कालिक गुणोंके बढ़नेपर मरनेवालोंकी गतिका वर्णन तो चौदहवेंपन्द्रहवें श्लोकोंमें कर दिया परन्तु जिनके जीवनमें सत्त्वगुण; रजोगुण अथवा तमोगुणकी प्रधानता रहती है; उनकी (मरनेपर) क्या गति होती है -- इसका वर्णन आगेके श्लोकमें करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।14.17।। मन और बुद्धि के रंगमञ्च पर प्रवेश करने पर ये तीन गुण जिस
-भूमिका का निर्वाह करते हैं; उसका निर्देश इस श्लोक में किया गया है। इनका
-विस्तृत वर्णन पहले किया जा चुका है। सत्त्वगुण से ज्ञान उत्पन्न होता है
-स्वयं चैतन्यस्वरूप आत्मा में विषयों का अभाव होने से उसका किसी विषय को
-जानने का प्रश्न ही नहीं उठता। किन्तु चैतन्य से युक्त अन्तकरण की
-बुद्धिवृत्तियों विषयों को प्रकाशित करती है। यदि अन्तकरण शुद्ध और शान्त
-अर्थात् सात्त्विक हो तो उसकी ज्ञानक्षमता अधिक होती है। ऐसे शुद्ध मन के
-द्वारा ही नित्यशुद्धबुद्धमुक्त आत्मा का अपरोक्षानुभव हो सकता है। रजोगुण
-से लोभ तथा तज्जनित अनेक प्रकार की स्वार्थमूलक प्रवृत्तियां और विक्षेप
-उत्पन्न होते हैं। तमोगुण से प्रमाद; मोह और अज्ञान उत्पन्न होते हैं। विषय
-को किसी प्रकार से भी नहीं जानना अज्ञान है; जब कि दो वस्तुओं या कर्मों
-में विवेक का अभाव होना मोह कहलाता है। धर्मअधर्म; सत्यअसत्य; आत्माअनात्मा
-इत्यादि का विवेक न होना मोह है। किसी भी कर्म में सावधानी न रखना या वस्तु
-को अन्य प्रकार से समझना प्रमाद कहलाता है। इसके कारण बाह्य जगत् में सुख
-की कल्पना करके मनुष्य उसी में भटकता रहता है। सम्पूर्ण समुद्र में क्या एक
-पात्र भर मधुर जल मिल सकता है वस्तुत नहीं; परन्तु तमोगुण के वशीभूत पुरुष
-उसी के लिए प्रयत्न करता रहता है और जब उसे दुख भोगने पड़ते हैं; तो इसका
-दोष वह जगत् को देता है यह सब्ा तमोगुण का कार्य़ है। आगे कहते हैं
+॥14.17॥ मन और बुद्धि के रंगमञ्च पर प्रवेश करने पर ये तीन गुण जिस भूमिका का निर्वाह करते हैं; उसका निर्देश इस श्लोक में किया गया है। इनका विस्तृत वर्णन पहले किया जा चुका है। सत्त्वगुण से ज्ञान उत्पन्न होता है स्वयं चैतन्यस्वरूप आत्मा में विषयों का अभाव होने से उसका किसी विषय को जानने का प्रश्न ही नहीं उठता। किन्तु चैतन्य से युक्त अन्तकरण की बुद्धिवृत्तियों विषयों को प्रकाशित करती है। यदि अन्तकरण शुद्ध और शान्त अर्थात् सात्त्विक हो तो उसकी ज्ञानक्षमता अधिक होती है। ऐसे शुद्ध मन के द्वारा ही नित्यशुद्धबुद्धमुक्त आत्मा का अपरोक्षानुभव हो सकता है। रजोगुण से लोभ तथा तज्जनित अनेक प्रकार की स्वार्थमूलक प्रवृत्तियां और विक्षेप उत्पन्न होते हैं। तमोगुण से प्रमाद; मोह और अज्ञान उत्पन्न होते हैं। विषय को किसी प्रकार से भी नहीं जानना अज्ञान है; जब कि दो वस्तुओं या कर्मों में विवेक का अभाव होना मोह कहलाता है। धर्मअधर्म; सत्यअसत्य; आत्माअनात्मा इत्यादि का विवेक न होना मोह है। किसी भी कर्म में सावधानी न रखना या वस्तु को अन्य प्रकार से समझना प्रमाद कहलाता है। इसके कारण बाह्य जगत् में सुख की कल्पना करके मनुष्य उसी में भटकता रहता है। सम्पूर्ण समुद्र में क्या एक पात्र भर मधुर जल मिल सकता है वस्तुत नहीं; परन्तु तमोगुण के वशीभूत पुरुष उसी के लिए प्रयत्न करता रहता है और जब उसे दुख भोगने पड़ते हैं; तो इसका दोष वह जगत् को देता है यह सब्ा तमोगुण का कार्य़ है। आगे कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।14.17।। सत्त्वगुण से ज्ञान उत्पन्न होता है। रजोगुण से लोभ तथा तमोगुण
-से प्रमाद, मोह और अज्ञान उत्पन्न होता है।।
+॥14.17॥ सत्त्वगुण से ज्ञान उत्पन्न होता है। रजोगुण से लोभ तथा तमोगुण से प्रमाद, मोह और अज्ञान उत्पन्न होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+सत्त्वगुणसे ज्ञान[१] उत्पन्न होता है और रजोगुणसे निस्संदेह लोभ[२] तथा तमोगुणसे प्रमाद और मोह उत्पन्न होते हैं और अज्ञान भी होता है॥१७॥
+
+[१]:यहाँ ‘ज्ञान’ शब्दसे यह समझना चाहिये कि ज्ञान, प्रकाश और सुख, शान्ति आदि सभी सात्त्विकभावोंकी उत्पत्ति सत्त्वगुणसे होती है।
+
+[२]:यहाँ ‘लोभ’ शब्दसे भी यही समझना चाहिये कि लोभ, प्रवृत्ति, आसक्ति, कामना, स्वार्थपूर्वक कर्मोंका आरम्भ आदि सभी राजसभावोंकी उत्पत्ति रजोगुणसे होती है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥14.17॥ सत्त्व ज्ञान को जन्म देता है, रजो गुण लोभ को । तमो गुण प्रमाद, मोह और अज्ञान उत्पन्न करता है ।
 </details>
 </details>
 

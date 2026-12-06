@@ -18,62 +18,71 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.1" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/01_shrI_bhagavAnuvAc.md">
 
-श्री-भगवान् उवाच  
-भूय एव महा-बाहो शृणु मे परमं वचः ।  
-यत्ते ऽहं प्रीयमाणाय वक्ष्यामि हित-काम्यया ॥ १ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.1 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+भूय एव महाबाहो  
+**श्रृणु** मे परमं वचः।  
+यत्तेऽहं प्रीयमाणाय  
+**वक्ष्यामि** हित-काम्यया॥10.1॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/01_shrI_bhagavAnuvAc/)
 
-श्रीभगवानुवाच  
-भूय एव महाबाहो शृणु मे परमं वचः ।  
-यत्तेऽहं प्रीयमाणाय वक्ष्यामि हितकाम्यया ॥ १ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/01_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.2" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/02_na_me.md">
 
-न मे विदुः सुर-गणाः प्रभवं न महर्षयः ।  
-अहमादिर्हि देवानां महर्षीणां च सर्वशः ॥ २ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.2 …{Loading}…</h2></summary>
+
+**न** मे **विदुः** सुरगणाः  
+**प्रभवं** न महर्षयः।  
+अहम् आदिर् हि देवानां  
+महर्षीणां च सर्वशः॥10.2॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/02_na_me/)
 
-न मे विदुः सुरगणाः प्रभवं न महर्षयः ।  
-अहमादिर्हि देवानां महर्षीणां च सर्वशः ॥ २ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/02_na_me.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/02_na_me.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.3" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.3 …{Loading}…</h2></summary>
 
-न मे विदुः सुरगणाः प्रभवं न महर्षय इत्यत्र प्रभवं प्रभावं सामर्थ्यम् ।
-</details>
-</details>
+यो माम् **अजम्** अनादिं च  
+**वेत्ति** लोक-महेश्वरम्।  
+असम्मूढः स मर्त्येषु  
+**सर्वपापैः प्रमुच्यते**॥10.3॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यो माम् अजमनादिं च वेत्ति लोक-महेश्वरम् ।  
-असम्मूढः स मर्त्येषु सर्व-पापैः प्रमुच्यते ॥ ३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim/)
 
-यो मामजमनादिं च वेत्ति लोकमहेश्वरम् ।  
-असम्मूढः स मर्त्येषु सर्वपापैः प्रमुच्यते ॥ ३ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 10.4</summary>
 
 बुद्धिर् ज्ञानम् असम्मोहः क्षमा सत्यं दमः शमः ।  
 सुखं दुःखं भवो भवो भयं चाभयम् एव च ॥ ४ ॥
@@ -81,35 +90,32 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/04_buddhirjnAnamasam/)
 
-बुद्धिर्ज्ञानमसम्मोहः क्षमा सत्यं दमः शमः ।  
-सुखं दुःखं भवो भवो भयं चाभयमेव च ॥ ४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/04_buddhirjnAnamasam.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.5" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA.md">
 
-बुद्धिर्ज्ञानमसम्मोहः क्षमा सत्यं दमः शमः ।  
-सुखं दुःखं भवोऽभावो भयं चाभयमेव च॥४॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.5 …{Loading}…</h2></summary>
+
+अहिंसा समता तुष्टिस्  
+तपो दानं यशोऽयशः।  
+**भवन्ति भावा** भूतानां  
+**मत्त एव** पृथग्विधाः॥10.5॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अहिंसा समता तुष्टिस् तपो दानं यशोऽयशः ।  
-भवन्ति भावा भूतानां मत्त एव पृथग्-विधाः ॥ ५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA/)
 
-अहिंसा समता तुष्टिस्तपो दानं यशोऽयशः ।  
-भवन्ति भावा भूतानां मत्त एव पृथग्विधाः ॥ ५ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/05_ahiMsA_samatA.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 10.6</summary>
 
 महर्षयः सप्त पूर्वे चत्वारो मनवस् तथा ।  
 मद्भाव मानसा जाता येषां लोक इमाः प्रजाः ॥ ६ ॥
@@ -117,157 +123,160 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/06_maharShayaH_sapta/)
 
-महर्षयः सप्त पूर्वे चत्वारो मनवस्तथा ।  
-मद्भाव मानसा जाता येषां लोक इमाः प्रजाः ॥ ६ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/06_maharShayaH_sapta.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/06_maharShayaH_sapta.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.7" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md">
 
-महर्षयः सप्त पूर्वे चत्वारो मनवस्तथा ।  
-मद्भावा मानसा जाता येषां लोक इमाः प्रजाः॥६॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.7 …{Loading}…</h2></summary>
+
+एतां **विभूतिं** योगं च  
+मम यो **वेत्ति** तत्त्वतः।  
+सो ऽविकम्पेन **योगेन**  
+**युज्यते** नात्र संशयः॥10.7॥
+
 </details>
 
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-महर्षयः सप्त पूर्वे चत्वारो मनवस्तथा । मद्भावा मानसा जाता येषां लोक इमाः प्रजाः इत्यत्र चत्वारो मनवः प्रधानभूताः । मयि भावो भक्तिर्येषां ते मद्भावाः । मानसाः मनःप्रियाः । येषां लोकः जनः ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः ।  
-सो ऽविकम्पेन योगेन युज्यते नात्र संशयः ॥ ७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim/)
 
-एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः ।  
-सोऽविकम्पेन योगेन युज्यते नात्र संशयः ॥ ७ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.8" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.8 …{Loading}…</h2></summary>
 
-एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः । सोऽविकम्पेन योगेन युज्यते नात्र संशयः इत्यत्र विशेषेण विशिष्टेषु भूतिः सन्निधानं यस्मात् तं योगम् उपायम् । सृष्टियोगेन समुच्चयार्थश्चशब्दः ।
-</details>
-</details>
+अहं सर्वस्य प्रभवो  
+**मत्तः सर्वं प्रवर्तते**।  
+इति मत्वा भजन्ते मां  
+बुधा भाव-समन्विताः॥10.8॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।  
-इति मत्वा भजन्ते मां बुधा भाव-समन्विताः ॥ ८ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya/)
 
-अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।  
-इति मत्वा भजन्ते मां बुधा भावसमन्विताः ॥ ८ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/08_ahaM_sarvasya.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.9" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/09_machchittA_madgat.md">
 
-मच्चित्ता मद्-गत-प्राणा बोधयन्तः परस्-परम् ।  
-कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च ॥ ९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.9 …{Loading}…</h2></summary>
+
+मच्-चित्ता मद्-गत-प्राणा  
+**बोधयन्तः** परस्परम्।  
+**कथयन्तश्** च मां नित्यं  
+**तुष्यन्ति च रमन्ति च**॥10.9॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/09_machchittA_madgat/)
 
-मच्चित्ता मद्गतप्राणा बोधयन्तः परस्परम् ।  
-कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च ॥ ९ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/09_machchittA_madgat.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.10" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/10_teShAM_satatayukt.md">
 
-तेषां सततयुक्तानां भजतां प्रीति-पूर्वकम् ।  
-ददामि बुद्धि-योगं तं येन मामुपयान्ति ते ॥ १० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.10 …{Loading}…</h2></summary>
+
+तेषां सतत-युक्तानां  
+भजतां प्रीति-पूर्वकम्।  
+**ददामि बुद्धि-योगं** तं  
+येन **माम् उपयान्ति** ते॥10.10॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/10_teShAM_satatayukt/)
 
-तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम् ।  
-ददामि बुद्धियोगं तं येन मामुपयान्ति ते ॥ १० ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/10_teShAM_satatayukt.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.11" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md">
 
-तेषामेवानुकम्पार्थम् अहम् अज्ञान-जं तमः ।  
-नाशयाम्य् आत्मभावस्थो ज्ञान-दीपेन भास्वता ॥ ११ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.11 …{Loading}…</h2></summary>
+
+तेषाम् एवानुकम्पार्थम्  
+अहम् अज्ञान-जं **तमः**।  
+**नाशयाम्य्** आत्म-भाव-स्थो  
+ज्ञान-दीपेन भास्वता॥10.11॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr/)
 
-तेषामेवानुकम्पार्थमहमज्ञानजं तमः ।  
-नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता ॥ ११ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.12" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/12_param_brahma.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.12 …{Loading}…</h2></summary>
 
-तेषामेवानुकम्पार्थमहमज्ञानजं तमः । नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता इत्यत्र आत्मभावस्थः आत्मनां जीवानां भावे चित्ते स्थितः ।
-</details>
-</details>
++++(अर्जुन उवाच)+++
+
+परं ब्रह्म, परं धाम,  
+पवित्रं परमं भवान्।  
+पुरुषं शाश्वतं दिव्यम्  
+आदिदेवम् अजं विभुम् +++(आहुस्)+++॥10.12॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अर्जुन उवाच  
-परं ब्रह्म परं धाम पवित्रं परमं भवान् ।  
-पुरुषं शाश्वतं दिव्यम् आदि-देवमजं विभुम् ॥ १२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/12_param_brahma/)
 
-अर्जुन उवाच  
-परं ब्रह्म परं धाम पवित्रं परमं भवान् ।  
-पुरुषं शाश्वतं दिव्यमादिदेवमजं विभुम् ॥ १२ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/12_param_brahma.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.13" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/13_AhustvAmRShayaH_s.md">
 
-आहुस्त्वामृषयः सर्वे देवर्षिर्नारदस् तथा ।  
-असितो देवलो व्यासः स्वयं चैव ब्रवीषि मे ॥ १३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.13 …{Loading}…</h2></summary>
+
+**आहुस्** त्वाम् ऋषयः सर्वे  
+देवर्षिर् नारदस् तथा।  
+असितो देवलो व्यासः  
+स्वयं चैव **ब्रवीषि** मे॥10.13॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/13_AhustvAmRShayaH_s/)
 
-आहुस्त्वामृषयः सर्वे देवर्षिर्नारदस्तथा ।  
-असितो देवलो व्यासः स्वयं चैव ब्रवीषि मे ॥ १३ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/13_AhustvAmRShayaH_s.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
-
-आहुस्त्वामृषयः सर्वे देवर्षिर्नारदस्तथा ।  
-असितो देवलो व्यासः स्वयं चैव ब्रवीषि मे॥१३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 10.14</summary>
 
 सर्वतेमदृतं मन्ये यन्मां वदसि केशव ।  
 न हि ते भगवन्व्यक्तिं विदुर्देवा न दानवाः ॥ १४ ॥
@@ -275,527 +284,592 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma/)
 
-सर्वतेमदृतं मन्ये यन्मां वदसि केशव ।  
-न हि ते भगवन्व्यक्तिं विदुर्देवा न दानवाः ॥ १४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.15" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/15_svayamevAtmanA-tm.md">
 
-सर्वमेतदृतं मन्ये यन्मां वदसि केशव ।  
-न हि ते भगवन् व्यक्तिं विदुर्देवा न दानवाः॥१४॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.15 …{Loading}…</h2></summary>
+
+स्वयम् **एवात्मना ऽत्मानं**  
+**वेत्थ** त्वं पुरुषोत्तम।  
+भूत-भावन भूतेश  
+देवदेव जगत्-पते॥10.15॥
+
 </details>
 
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-न हि ते भगवन् व्यक्तिं विदुर्देवानदानवाः इत्यत्र व्यक्तिम् अवतारम् ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-स्वयम् एवात्मनात्मानं वेत्थ त्वं पुरुषोत्तम ।  
-भूत-भावन भूतेश देवदेव जगत्पते ॥ १५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/15_svayamevAtmanA-tm/)
 
-स्वयमेवात्मनात्मानं वेत्थ त्वं पुरुषोत्तम ।  
-भूतभावन भूतेश देवदेव जगत्पते ॥ १५ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/15_svayamevAtmanA-tm.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.16" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md">
 
-वक्तुम् अर्हस्य शेषेण दिव्या ह्यात्म-विभूतयः ।  
-याभिर् विभूतिभिर् लोकानिमांस्त्वं व्याप्य तिष्ठसि ॥ १६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.16 …{Loading}…</h2></summary>
+
+**वक्तुम्** अर्हस्य् अशेषेण  
+दिव्या ह्य् **आत्म-विभूतयः**।  
+याभिर् विभूतिभिर् लोकान्  
+इमांस् त्वं व्याप्य तिष्ठसि॥10.16॥
+
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-वक्तुमर्हस्यशेषेण दिव्या ह्यात्मविभूतयः ।  
-याभिर्विभूतिभिर्लोकानिमांस्त्वं व्याप्य तिष्ठसि ॥ १६ ॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-कथं विद्यामहं योगिंस्त्वां सदा परिचिन्तयन् ।  
-केषु केषु च भावेषु चिन्त्यो ऽसि भगवन्-मया ॥ १७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS/)
 
-कथं विद्यामहं योगिंस्त्वां सदा परिचिन्तयन् ।  
-केषु केषु च भावेषु चिन्त्योऽसि भगवन्मया ॥ १७ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.17" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md">
 
-विस्तरेणात्मनो योगं विभूतिं च जनार्दन ।  
-भूयः कथय तृप्तिर् हि शृण्वतो नास्ति मे ऽमृतम् ॥ १८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.17 …{Loading}…</h2></summary>
+
+**कथं विद्याम्** अहं योगिंस्  
+त्वां सदा परि-चिन्तयन्।  
+**केषु** केषु च भावेषु  
+**चिन्त्यो ऽसि** भगवन् मया॥10.17॥
+
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-विस्तरेणात्मनो योगं विभूतिं च जनार्दन ।  
-भूयः कथय तृप्तिर्हि शृण्वतो नास्ति मेऽमृतम् ॥ १८ ॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-श्री-भगवान् उवाच  
-हन्त ते कथयिष्यामि दिव्या ह्यात्म-विभूतयः ।  
-प्राधान्यतः कुरु-श्रेष्ठ नास्त्यन्तो विस्तरस्य मे ॥ १९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham/)
 
-श्रीभगवानुवाच  
-हन्त ते कथयिष्यामि दिव्या ह्यात्मविभूतयः ।  
-प्राधान्यतः कुरुश्रेष्ठ नास्त्यन्तो विस्तरस्य मे ॥ १९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.18" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/18_vistareNAtmano_yo.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.18 …{Loading}…</h2></summary>
 
-हन्त ते कथयिष्यामि दिव्या ह्यात्मविभूतयः इत्यत्र ‘केषुकेषु च भावेषु चिन्त्योऽसि’ इत्युक्तत्वात् सन्निधानमेव विभूतिः, न तु तैस्तैरैक्यम् ।
-</details>
-</details>
+विस्तरेणात्मनो योगं  
+**विभूतिं** च जनार्दन।  
+**भूयः कथय** तृप्तिर् हि  
+श्रृण्वतो नास्ति मेऽमृतम्॥10.18॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अहम् आत्मा गुडाकेश सर्व-भूताशय-स्थितः ।  
-अहम् आदिश् च मध्यं च भूतानाम् अन्त एव च ॥ २० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/18_vistareNAtmano_yo/)
 
-अहमात्मा गुडाकेश सर्वभूताशयस्थितः ।  
-अहमादिश्च मध्यं च भूतानामन्त एव च ॥ २० ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/18_vistareNAtmano_yo.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.19" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.19 …{Loading}…</h2></summary>
 
-अहमात्मा गुडाकेश सर्वभूताशयस्थितः इत्यत्र आत्मा परमात्मा । जडेभ्योऽपि चेतनेषु विशेषेण स्थिता विभूतिमूर्तिरियम् । अहमादिश्च मध्यं च भूतानामन्त एव च इत्यत्र आदिः सृष्टिकर्ता, मध्यं स्थितिकर्ता, अन्तः नाशकर्ता । वक्ष्यमाणविभूतिषु विष्णुकपिलव्यासवासुदेवरामाः पञ्च स्वरूप- विभूतयः । अन्याः तेषु तेषु विशेषेण सन्निहितविभूतयः । सर्वैक्यवादिनां गणश्रेष्ठेन एकैकेन ऐक्यकथनस्यासङ्गतत्वात् सन्निधानविशेषादेवेयमुक्तिरिति सर्वैरपि वक्तव्यम् । ‘केषु केषु च भावेषु चिन्त्योऽसि भगवन् मया’ इत्युप- क्रमाच्च ।
-</details>
-</details>
-</details>
++++(श्री भगवानुवाच)+++
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+हन्त ते **कथयिष्यामि**  
+दिव्या ह्य् आत्म-विभूतयः।  
+प्राधान्यतः कुरु-श्रेष्ठ  
+**नास्त्य् अन्तो विस्तरस्य** मे॥10.19॥
 
-आदित्यानाम् अहं विष्णुर् ज्योतिषां रविरंशुमान् ।  
-मरीचिर्मरुताम् अस्मि नक्षत्राणाम् अहं शशी ॥ २१ ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-आदित्यानामहं विष्णुर्ज्योतिषां रविरंशुमान् ।  
-मरीचिर्मरुतामस्मि नक्षत्राणामहं शशी ॥ २१ ॥
-</details>
-
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-मरीचिर्मरुतामस्मि इत्यत्र मरीचिरिति मरुत्सु श्रेष्ठस्य कस्यचि- न्नाम ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-वेदानां साम-वेदो ऽस्मि देवानाम् अस्मि वासवः ।  
-इन्द्रियाणां मनश्चास्मि भूतानाम् अस्मि चेतना ॥ २२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc/)
 
-वेदानां सामवेदोऽस्मि देवानामस्मि वासवः ।  
-इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना ॥ २२ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.20" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.20 …{Loading}…</h2></summary>
 
-भूतानामस्मि चेतना इत्यत्र चेतना ज्ञानम् ।
-</details>
-</details>
-</details>
+**अहम् आत्मा** गुडाकेश+++(=गुडाका [निद्रा]+ईश)+++  
+सर्व-भूताशय-स्थितः।  
+अहम् आदिश् च मध्यं च  
+भूतानाम् अन्त एव च॥10.20॥
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-रुद्राणां शङ्करश् चास्मि वित्तेशो यक्ष-रक्षसाम् ।  
-वसूनां पावकश्चास्मि मेरुः शिखरिणामहम् ॥ २३ ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-रुद्राणां शङ्करश्चास्मि वित्तेशो यक्षरक्षसाम् ।  
-वसूनां पावकश्चास्मि मेरुः शिखरिणामहम् ॥ २३ ॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम् ।  
-सेनानीनामहं स्कन्दः सरसामस्मि सागरः ॥ २४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh/)
 
-पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम् ।  
-सेनानीनामहं स्कन्दः सरसामस्मि सागरः ॥ २४ ॥
-</details>
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh.md"></div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-महर्षीणां भृगुरहं गिरामस्म्येकम् अक्षरम् ।  
-यज्ञानां जपयज्ञो ऽस्मि स्थावराणां हिमालयः ॥ २५ ॥
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh.md"></div>
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.21" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/21_AdityAnAmahaM.md">
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.21 …{Loading}…</h2></summary>
 
-महर्षीणां भृगुरहं गिरामस्म्येकमक्षरम् ।  
-यज्ञानां जपयज्ञोऽस्मि स्थावराणां हिमालयः ॥ २५ ॥
+आदित्यानाम् अहं **विष्णुर्**  
+ज्योतिषां **रविर्** अंशुमान्।  
+**मरीचिर्** मरुताम् अस्मि  
+नक्षत्राणाम् अहं **शशी**॥10.21॥+++(5)+++
+
 </details>
 
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-गिरामस्म्येकमक्षरम् इत्यत्र एकमक्षरम् ओङ्कारः ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अश्वत्थः सर्व-वृक्षाणां देवर्षीणां च नारदः ।  
-गन्धर्वाणां चित्र-रथः सिद्धानां कपिलो मुनिः ॥ २६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/21_AdityAnAmahaM/)
 
-अश्वत्थः सर्ववृक्षाणां देवर्षीणां च नारदः ।  
-गन्धर्वाणां चित्ररथः सिद्धानां कपिलो मुनिः ॥ २६ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/21_AdityAnAmahaM.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/21_AdityAnAmahaM.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.22" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md">
 
-उच्चैः श्रव-समश्वानां विद्धि माम् अमृतोद्भवम् ।  
-ऐरावतं गजेन्द्राणां नराणां च नराधिपम् ॥ २७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.22 …{Loading}…</h2></summary>
+
+वेदानां **साम-वेदो** ऽस्मि  
+देवानाम् अस्मि **वासवः**।  
+इन्द्रियाणां **मनश्** चास्मि  
+भूतानाम् अस्मि **चेतना**॥10.22॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-/)
 
-उच्चैः श्रवसमश्वानां विद्धि माममृतोद्भवम् ।  
-ऐरावतं गजेन्द्राणां नराणां च नराधिपम् ॥ २७ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.23" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md">
 
-आयुधानामहं वज्रं धेनूनाम् अस्मि कामधुक् ।  
-प्रजनश्चास्मि कन्दर्पः सर्पाणाम् अस्मि वासुकिः ॥ २८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.23 …{Loading}…</h2></summary>
+
+रुद्राणां **शङ्करश्** चास्मि  
+**वित्तेशो** यक्ष-रक्षसाम्।  
+वसूनां **पावकश्** चास्मि  
+**मेरुः** शिखरिणाम् अहम्॥10.23॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara/)
 
-आयुधानामहं वज्रं धेनूनामस्मि कामधुक् ।  
-प्रजनश्चास्मि कन्दर्पः सर्पाणामस्मि वासुकिः ॥ २८ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.24" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md">
 
-अनन्तश्चास्मि नागानां वरुणो यादसाम् अहम् ।  
-पितॄणामर्यमा चास्मि यमः संय-मताम् अहम् ॥ २९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.24 …{Loading}…</h2></summary>
+
+पुरोधसां च मुख्यं मां  
+विद्धि पार्थ **बृहस्पतिम्**।  
+सेनानीनाम् अहं **स्कन्दः**  
+सरसाम् अस्मि **सागरः**॥10.24॥+++(4)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha/)
 
-अनन्तश्चास्मि नागानां वरुणो यादसामहम् ।  
-पितॄणामर्यमा चास्मि यमः संयमतामहम् ॥ २९ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.25" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md">
 
-प्रह्लादश्चास्मि दैत्यानां कालः कलयताम् अहम् ।  
-मृगाणां च मृगेन्द्रोऽहं वैनतेयश् च पक्षिणाम् ॥ ३० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.25 …{Loading}…</h2></summary>
+
+महर्षीणां **भृगुर्** अहं  
+गिराम् अस्म्य् **एकम् अक्षरम्**।  
+यज्ञानां **जप-यज्ञो** ऽस्मि  
+स्थावराणां **हिमालयः**॥10.25॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu/)
 
-प्रह्लादश्चास्मि दैत्यानां कालः कलयतामहम् ।  
-मृगाणां च मृगेन्द्रोऽहं वैनतेयश्च पक्षिणाम् ॥ ३० ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.26" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md">
 
-पवनः पवताम् अस्मि रामः शस्त्रभृताम् अहम् ।  
-झषाणां मकरश् चास्मि स्रोतसामस्मि जाह्नवी ॥ ३१ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.26 …{Loading}…</h2></summary>
+
+**अश्वत्थः** सर्व-वृक्षाणां  
+देवर्षीणां च **नारदः**।  
+गन्धर्वाणां **चित्ररथः**  
+सिद्धानां **कपिलो** मुनिः॥10.26॥+++(4)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav/)
 
-पवनः पवतामस्मि रामः शस्त्रभृतामहम् ।  
-झषाणां मकरश्चास्मि स्रोतसामस्मि जाह्नवी ॥ ३१ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.27" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam.md">
 
-सर्गाणाम् आदिर् अन्तश्च मध्यं चैवाहम्-अर्जुन ।  
-अध्यात्म-विद्या विद्यानां वादः प्रवदताम् अहम् ॥ ३२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.27 …{Loading}…</h2></summary>
+
+**उच्चैःश्रवसम्** अश्वानां  
+विद्धि माम् अमृतोद्भवम्।  
+**ऐरावतं** गजेन्द्राणां  
+नराणां च **नराधिपम्**॥10.27॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam/)
 
-सर्गाणामादिरन्तश्च मध्यं चैवाहमर्जुन ।  
-अध्यात्मविद्या विद्यानां वादः प्रवदतामहम् ॥ ३२ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.28" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md">
 
-अक्षराणाम् अकारो ऽस्मि द्वन्द्वः सामासिकस्य च ।  
-अहम् एवाक्षयः कालो धाताऽहं विश्वतो-मुखः ॥ ३३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.28 …{Loading}…</h2></summary>
+
+आयुधानाम् अहं **वज्रं**  
+धेनूनाम् अस्मि **कामधुक्**।  
+प्रजनश्+++(=प्रजनयिता)+++ चास्मि **कन्दर्पः**  
+सर्पाणाम् अस्मि **वासुकिः**॥10.28॥+++(4)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj/)
 
-अक्षराणामकारोऽस्मि द्वन्द्वः सामासिकस्य च ।  
-अहमेवाक्षयः कालो धाताऽहं विश्वतोमुखः ॥ ३३ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.29" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.29 …{Loading}…</h2></summary>
 
-द्वन्द्वः सामासिकस्य च इत्यत्र सामासिकस्य समस्तसम्बन्धिनो व्यापारस्य ।
-</details>
-</details>
+**अनन्तश्** चास्मि नागानां  
+**वरुणो** यादसाम् अहम्।  
+पितॄणाम् **अर्यमा** चास्मि  
+**यमः** संयमताम् अहम्॥10.29॥+++(4)+++
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-मृत्युः सर्व-हरश्चाहमुद्भवश् च भविष्यताम् ।  
-कीर्तिः श्रीर्वाक्च नारीणां स्मृतिर् मेधा धृतिः क्षमा ॥ ३४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA/)
 
-मृत्युः सर्वहरश्चाहमुद्भवश्च भविष्यताम् ।  
-कीर्तिः श्रीर्वाक्च नारीणां स्मृतिर्मेधा धृतिः क्षमा ॥ ३४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.30" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.30 …{Loading}…</h2></summary>
 
-कीर्तिः श्रीर्वाक् च नारीणां स्मृतिर्मेधा धृतिः क्षमा इत्यत्र कीर्त्यादीनि सप्त कीर्त्याद्यभिमानिभूतश्रियो रूपाणि नारीणां मध्ये श्रेष्ठानि ।
-</details>
-</details>
+**प्रह्लादश्** चास्मि दैत्यानां  
+**कालः** कलयताम् अहम्।  
+मृगाणां च **मृगेन्द्रो** ऽहं  
+**वैनतेयश्** च पक्षिणाम्॥10.30॥+++(5)+++
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-बृहत्साम तथा साम्नां गायत्री छन्दसाम् अहम् ।  
-मासानां मार्गशीर्षो ऽहमृतूनां कुसुमाकरः ॥ ३५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi/)
 
-बृहत्साम तथा साम्नां गायत्री छन्दसामहम् ।  
-मासानां मार्गशीर्षोऽहमृतूनां कुसुमाकरः ॥ ३५ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.31" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/31_pavanaH_pavatAmas.md">
 
-द्यूतं छलयताम् अस्मि तेजस्तेजस्विनामहम् ।  
-जयो ऽस्मि व्यवसायो ऽस्मि सत्त्वं सत्त्ववताम् अहम् ॥ ३६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.31 …{Loading}…</h2></summary>
+
+**पवनः** पवताम् अस्मि  
+**रामः** शस्त्रभृतामहम्।  
+झषाणां **मकरश्** चास्मि  
+स्रोतसाम् अस्मि **जाह्नवी**॥10.31॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/31_pavanaH_pavatAmas/)
 
-द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम् ।  
-जयोऽस्मि व्यवसायोऽस्मि सत्त्वं सत्त्ववतामहम् ॥ ३६ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/31_pavanaH_pavatAmas.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.32" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas.md">
 
-वृष्णीनां वासुदेवो ऽस्मि पाण्डवानां धनञ्जयः ।  
-मुनीनामप्यहं व्यासः कवीनामुशना कविः ॥ ३७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.32 …{Loading}…</h2></summary>
+
+**सर्गाणाम्** आदिर् अन्तश् च  
+मध्यं चैवाहम् अर्जुन।  
+**अध्यात्म-विद्या** विद्यानां  
+**वादः** प्रवदतामहम्॥10.32॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas/)
 
-वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनञ्जयः ।  
-मुनीनामप्यहं व्यासः कवीनामुशना कविः ॥ ३७ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/32_sargANAmAdirantas.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.33" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/33_axarANAmakAro-smi.md">
 
-दण्डो दमयताम् अस्मि नीतिरस्मि जिगीषताम् ।  
-मौनं चैवास्मि गुह्यानां ज्ञानं ज्ञानवताम् अहम् ॥ ३८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.33 …{Loading}…</h2></summary>
+
+अक्षराणाम् **अकारो** ऽस्मि  
++++(उभयपदार्थप्रधानत्वान्मुख्यः)+++ **द्वन्द्वः** सामासिकस्य च।  
+अहम् एवाक्षयः **कालो**  
+**धाता** ऽहं विश्वतोमुखः॥10.33॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/33_axarANAmakAro-smi/)
 
-दण्डो दमयतामस्मि नीतिरस्मि जिगीषताम् ।  
-मौनं चैवास्मि गुह्यानां ज्ञानं ज्ञानवतामहम् ॥ ३८ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/33_axarANAmakAro-smi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/33_axarANAmakAro-smi.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.34" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/34_mRtyuH.md">
 
-यच्चापि सर्व-भूतानां बीजं तद् अहम् अर्जुन ।  
-न तद् अस्ति विना यत्स्यान्मया भूतं चराचरम् ॥ ३९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.34 …{Loading}…</h2></summary>
+
+**मृत्युः** सर्व-हरश् चाहम्  
+**उद्भवश्** च भविष्यताम्।  
+**कीर्तिः श्रीर् वाक्** च नारीणां  
+**स्मृतिर् मेधा धृतिः क्षमा**॥10.34॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/34_mRtyuH/)
 
-यच्चापि सर्वभूतानां बीजं तदहमर्जुन ।  
-न तदस्ति विना यत्स्यान्मया भूतं चराचरम् ॥ ३९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/34_mRtyuH.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/34_mRtyuH.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.35" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/35_bRhatsAma_tathA.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.35 …{Loading}…</h2></summary>
 
-उक्तस्ववचनानां स्वयमेवाभिप्रायमाह न तदस्ति विना यत्स्यान्मया भूतं चराचरम् इति । यत् चराचरं स्यात् तत् मया विनाभूतं नास्ति । किन्तु सर्वं मया अविनाभूतं व्याप्तम् । तत्र श्रेष्ठषु विभूतिरूपेण तिष्ठामीति भावः ।
-</details>
-</details>
+**बृहत्-साम** तथा साम्नां  
+**गायत्री** छन्दसाम् अहम्।  
++++(-1400तो -600 BCE वसन्तादिम् इवासूचयद् इति)+++ मासानां **मार्गशीर्षो** ऽहम्  
+**ऋतूनां** कुसुमाकरः॥10.35॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नान्तो ऽस्ति मम दिव्यानां विभूतीनां परन्तप ।  
-एष तूद्देशतः प्रोक्तो विभूतेर् विस्तरो मया ॥ ४० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/35_bRhatsAma_tathA/)
 
-नान्तोऽस्ति मम दिव्यानां विभूतीनां परन्तप ।  
-एष तूद्देशतः प्रोक्तो विभूतेर्विस्तरो मया ॥ ४० ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/35_bRhatsAma_tathA.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.36" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md">
 
-यद् यद् विभूतिमत् सत्त्वं श्रीमद्-ऊर्जितम् एव वा ।  
-तत्-तदेवावगच्छ त्वं मम तेजोंशसम्भवम् ॥ ४१ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.36 …{Loading}…</h2></summary>
+
+**द्यूतं** छलयताम् अस्मि  
+**तेजस्** तेजस्विनाम् अहम्।  
+**जयो** ऽस्मि **व्यवसायो** ऽस्मि  
+**सत्त्वं** सत्त्ववताम् अहम्॥10.36॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA/)
 
-यद्यद्विभूतिमत्सत्त्वं श्रीमदूर्जितमेव वा ।  
-तत्तदेवावगच्छ त्वं मम तेजोंशसम्भवम् ॥ ४१ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.37" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev.md">
 
-यद्यद्विभूतिमत्सत्वं श्रीमदूर्जितमेव वा ।  
-तत्तदेवावगच्छ त्वं मम तेजोंऽशसम्भवम्॥४१॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.37 …{Loading}…</h2></summary>
+
+वृष्णीनां **वासुदेवो** ऽस्मि  
+पाण्डवानां **धनंजयः**।  
+मुनीनाम् अप्यहं **व्यासः**  
+कवीनाम् उशना कविः॥10.37॥+++(5)+++
+
 </details>
 
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-यद्यद्यद्विभूतिमत्सत्त्वं श्रीमदुर्जितमेव वा । तत्तदेवावगच्छ त्वं मम तेजोंऽशसम्भवम् इत्यत्र मम तेजोंऽशात् सम्भवः सम्यक् भवः महिमा यस्य ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अथवा बहुनैतेन किं ज्ञातेन तवार्जुन ।  
-विष्टभ्याहम् इदं कृत्स्नम् एकांशेन स्थितो जगत् ॥ ४२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev/)
 
-अथवा बहुनैतेन किं ज्ञातेन तवार्जुन ।  
-विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत् ॥ ४२ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev.md"></div>
 </details>
 
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.38" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.38 …{Loading}…</h2></summary>
+
+**दण्डो** दमयताम् अस्मि  
+**नीतिर्** अस्मि जिगीषताम्।  
+**मौनं** चैवास्मि गुह्यानां  
+**ज्ञानं** ज्ञानवताम् अहम्॥10.38॥+++(5)+++
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.39" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.39 …{Loading}…</h2></summary>
+
+यच् चापि सर्वभूतानां  
+**बीजं** तद् अहम् अर्जुन।  
+न तद् अस्ति विना यत् स्यान्  
+मया भूतं चराचरम्॥10.39॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.40" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/40_nAnto-sti_mama.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.40 …{Loading}…</h2></summary>
+
+नान्तो ऽस्ति मम दिव्यानां  
+विभूतीनां परंतप।  
+एष **तूद्देशतः प्रोक्तो**  
+विभूतेर् विस्तरो मया॥10.40॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/40_nAnto-sti_mama/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/40_nAnto-sti_mama.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.41" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/41_yadyadvibhUtimats.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.41 …{Loading}…</h2></summary>
+
+यद् यद् विभूतिमत् सत्त्वं  
+**श्रीमद् ऊर्जितम्** एव वा।  
+तत् तद् एवावगच्छ त्वं  
+मम तेजोंऽश-संभवम्॥10.41॥+++(5)+++
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/41_yadyadvibhUtimats/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/41_yadyadvibhUtimats.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/41_yadyadvibhUtimats.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 10.42" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 10.42 …{Loading}…</h2></summary>
+
+अथवा बहुनैतेन  
+किं ज्ञातेन तवार्जुन।  
+विष्टभ्याहम् इदं कृत्स्नम्  
+**एकांशेन स्थितो जगत्**॥10.42॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten.md"></div>
+</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 

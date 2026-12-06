@@ -16,7 +16,7 @@ title = "41 तस्मात्त्वमिन्द्रियाण्�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/41_tasmAttvamindriyA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 तस्मात्त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ।  
 पाप्मानं प्रजहि ह्येनं ज्ञानविज्ञाननाशनम्॥3.41॥
@@ -24,9 +24,9 @@ title = "41 तस्मात्त्वमिन्द्रियाण्�
 
 <details><summary>मूलम् - अभिनवगुप्तः</summary>
 
-हर्षमस्य निवर्त्यैष
-शोकमस्य ददाति च ।
-भयं चास्य करोत्येष
+हर्षमस्य निवर्त्यैष  
+शोकमस्य ददाति च ।  
+भयं चास्य करोत्येष  
 मोहयंस्तु मुहुर्मुहुः ॥
 </details>
 </details>
@@ -41,6 +41,7 @@ title = "41 तस्मात्त्वमिन्द्रियाण्�
 ॥3.41॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.41॥ अथ कामस्यात्माधिष्ठानोपकरणेष्व् इन्द्रिय-मनो-बुद्धिषु  
@@ -54,6 +55,7 @@ title = "41 तस्मात्त्वमिन्द्रियाण्�
 इन्द्रिय-व्यापार-रूपे कर्म-योगे **इन्द्रियाणि नियम्य**,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 For whatever reason a person engaged in Jnana Yoga, which is of the nature of abandoning the activities of all the senses, should control this enemy in the shape of desire which turns him away from the self through creating infatuation for objects of the senses - for the same reason, you, who are yoked to the activities of the senses by reason of being in conjunction with the Prakrti, should, in the beginning itself, i.e., at the very beginning of the practice of the means for release, control the senses by the practice of Karma Yoga, which provides for the regulation of the working of the senses.
@@ -77,6 +79,7 @@ For whatever reason a person engaged in Jnana Yoga, which is of the nature of ab
 **पाप्मानं** काम-रूपं वैरिणं **प्रजहि** नाशय।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 And then you must destroy, i.e., slay this sinful enemy, which is in the shape of desire and which destroys knowledge and discrimination, i.e., knowledge relating to the nature of the self and of the discriminative power, which is the means to gain this knowledge.
@@ -110,7 +113,37 @@ Sri Krsna speaks of that which is most important among the adversaries:
 
 <details><summary>Govindacharya</summary>
 
-‘By first constrainingfootnote{Constraint is here used in preference to restraint or repression, to mean that the senses are to be ‘restrained’ from material pursuits, and ‘constrained’ to employ themselves in the performance of Śāstra-enjoined duties.} the senses therefore, O Bharatarshabha!,footnote{Epithet of Arjuna, meaning the Bull (or Lion) of the Bharata race.} do thou vanquish this sinner (lust), the destroyer of jñānafootnote{The beginnings of ātma-knowledge, or wisdom collectively.} and vijñāna.footnote{The thorough, complete or discriminative ātma-knowledge or wisdom, in a distributive sense.}
+‘By first constraining[^gov_v_3_41_1] the senses therefore, O Bharatarshabha!,[^gov_v_3_41_2] do thou vanquish this sinner (lust), the destroyer of jñāna[^gov_v_3_41_3] and vijñāna.[^gov_v_3_41_4]
+
+[^gov_v_3_41_1]: Constraint is here used in preference to restraint or repression, to mean that the senses are to be ‘restrained’ from material pursuits, and ‘constrained’ to employ themselves in the performance of Śāstra-enjoined duties.
+
+[^gov_v_3_41_2]: Epithet of Arjuna, meaning the Bull (or Lion) of the Bharata race.
+
+[^gov_v_3_41_3]: The beginnings of ātma-knowledge, or wisdom collectively.
+
+[^gov_v_3_41_4]: The thorough, complete or discriminative ātma-knowledge or wisdom, in a distributive sense.
+
+One, who is desirous of entering on the Path of jñāna-yoga, has to cease from the natural out-going tendencies of the senses; but lust, his foe in that disguise, creates, on the one hand, antipathy for ātma, and creates on the other hand, love (or sympathy) for sense-delights.
+
+Thou shalt, therefore, accustomed as thou art to the senses working in their own natural spheres,—because of thy intimate union with matter (prakṛiti)—constrain the senses to busy themselves, in their appropriate occupations pertaining to Karma-yoga.
+
+[Discarding (or repelling) lust from thee in this manner] vanquish that foe, the great sinner, the destroyer of jñāna[^gov_3_41_1] and vijñāna.[^gov_3_41_2]
+
+[^gov_3_41_1]: The beginnings of ātma-knowledge, or wisdom collectively.
+
+[^gov_3_41_2]: The thorough, complete or discriminative ātma-knowledge or wisdom, in a distributive sense.
+
+Jñāna[^gov_3_41_3] is knowledge relating to ātma-nature.
+
+[^gov_3_41_3]: The beginnings of ātma-knowledge, or wisdom collectively.
+
+Vijñāna[^gov_3_41_4] is deeper, inner or discriminative knowledge of the same.
+
+[^gov_3_41_4]: The thorough, complete or discriminative ātma-knowledge or wisdom, in a distributive sense.
+
+The chief of the obstacles which hampers the understanding, is (now) mentioned :—[^gov_3_41_5]
+
+[^gov_3_41_5]: 3+4. For example, to know generally that there is an immortal entity, ātmā, constitutes jñāna, but to know it deeper in its nature as atomic, essentially blissful, and so on, constitutes vijñāna. Or jñāna is previous knowledge, and vijñāna, after-knowledge; vide Commentary on this verse and also on XVIII-42; XVIII-73. Vide also Vilakshaṇa mokshādhikāra nirṇaya, p. 51 (Telugu edition, 1891) on the various kinds of jñāna.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -277,6 +310,13 @@ understood.
 पाप्मानं कामरूपं वैरिणं प्रजहि नाशय – Because काम is opposed to knowledge and gives undesired  
 fruits, it is told as enemy and addressed as पाप्मा as it is something to be rejected.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore, O Bharatharshabha! (the best in Bharata-Vamsa, Arjuna) Regulate the senses first, in the beginning itself (by engaging the senses in the practice of real Karma-Yoga). Wipe out (kill) this desire that destroys a person’s knowledge (of the Self) and the discrimination (that distinguishes the Soul from the body and others).
+
+(Senses should be brought under control at the very beginning, before we practice the Karma-Yoga. Like the uncontrolled horses taking the Chariot in all directions in an aimless way, uncontrolled Senses will make the Soul a victim of millions of illusions).
+</details>
 </details>
 
 </div>
@@ -289,137 +329,100 @@ fruits, it is told as enemy and addressed as पाप्मा as it is somethi
 ॥3.41॥ **तस्मात् त्वम् इन्द्रियाणि आदौ** पूर्वम् एव **नियम्य** वशीकृत्य **  
 भरतर्षभ पाप्मानं** पापाचारं कामं **प्रजहिहि** परित्यज **एनं** प्रकृतं वैरिणं **ज्ञान-विज्ञान-नाशनं** ज्ञानं  
 शास्त्रतः आचार्यतश् च आत्मादीनाम् अवबोधः विज्ञानं विशेषतः तद् अनुभवः  
-तयोः ज्ञान-विज्ञानयोः श्रेयः-प्राप्ति-हेत्वोः नाशनं नाशकरं प्रज-हिहि आत्मनः परित्यजेत्यर्थः॥  
-इन्द्रियाण्यादौ नियम्य कामं शत्रुं जहिहि इत्य् उक्तम् तत्र किम् आश्रयः कामं जह्यात् इत्युच्यते
-</details>
+तयोः ज्ञान-विज्ञानयोः श्रेयः-प्राप्ति-हेत्वोः नाशनं नाशकरं प्रज-हिहि आत्मनः परित्यजेत्यर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.41॥ **तस्मात् त्वम् इन्द्रियाणि आदौ** पूर्वमेव **नियम्य** वशीकृत्य **भरतर्षभ पाप्मानं** पापाचारं कामं **प्रजहिहि** परित्यज **एनं** प्रकृतं वैरिणं **ज्ञानविज्ञाननाशनं** ज्ञानं शास्त्रतः आचार्यतश्च आत्मादीनाम् अवबोधः विज्ञानं विशेषतः तदनुभवः तयोः ज्ञानविज्ञानयोः श्रेयःप्राप्तिहेत्वोः नाशनं नाशकरं प्रजहिहि आत्मनः परित्यजेत्यर्थः॥ इन्द्रियाण्यादौ नियम्य कामं शत्रुं जहिहि इत्युक्तम् तत्र किमाश्रयः कामं जह्यात् इत्युच्यते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.41 Since this is so, therefore, O scion of the Bharata dynasty, adau
-niyamya, after first controlling; indriyani, the organs; prajahihi,
-renounce; enam, this one, the enemy under consideration; which is
-papmanam, sinful-which is desire that is accustomed to sinning; and
-jnana-vijnana-nasanam, a destroyer of learning and wisdom, jnana,
-learning, means knowledge about the Self etc. from the scripures and a
-teacher. Vijnana, wisdom, means the full experience of that. Renounce,
-i.e. discard, from yourself the destroyer of those two-learning and
-wisdom, which are the means to the achievement Liberation. It has been
-said, 'After first controlling the organs, renounce desire the enemy'.
-As to that, by taking the support of what should one give up desire;
-This is being answered:
+3.41 Since this is so, therefore, O scion of the Bharata dynasty, adau niyamya, after first controlling; indriyani, the organs; prajahihi, renounce; enam, this one, the enemy under consideration; which is papmanam, sinful-which is desire that is accustomed to sinning; and jnana-vijnana-nasanam, a destroyer of learning and wisdom, jnana, learning, means knowledge about the Self etc. from the scripures and a teacher. Vijnana, wisdom, means the full experience of that. Renounce, i.e. discard, from yourself the destroyer of those two-learning and wisdom, which are the means to the achievement Liberation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.41॥ जब कि ऐसा है इसलिये हे भरतर्षभ तू पहले इन्द्रियोंको वशमें करके
-ज्ञान और विज्ञानके नाशक इस ऊपर बतलाये हुए वैरी पापाचारी कामका परित्याग
-कर। अभिप्राय यह कि शास्त्र और आचार्यके उपदेशसे जो आत्माअनात्मा और
-विद्याअविद्या आदि पदार्थोंका बोध होता है उसका नाम ज्ञान है एवं उसका जो
-विशेषरूपसे अनुभव है उसका नाम विज्ञान है अपने कल्याणकी प्राप्तिके कारणरूप
-उन ज्ञान और विज्ञानको यह काम नष्ट करनेवाला है इसलिये इसका परित्याग कर।
+॥3.41॥ जब कि ऐसा है इसलिये हे भरतर्षभ तू पहले इन्द्रियोंको वशमें करके ज्ञान और विज्ञानके नाशक इस ऊपर बतलाये हुए वैरी पापाचारी कामका परित्याग कर। अभिप्राय यह कि शास्त्र और आचार्यके उपदेशसे जो आत्माअनात्मा और विद्याअविद्या आदि पदार्थोंका बोध होता है उसका नाम ज्ञान है एवं उसका जो विशेषरूपसे अनुभव है उसका नाम विज्ञान है अपने कल्याणकी प्राप्तिके कारणरूप उन ज्ञान और विज्ञानको यह काम नष्ट करनेवाला है इसलिये इसका परित्याग कर।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.41॥ तेषां कामाश्रयत्वे सिद्धे साश्रयस्य तस्य परिहर्तव्यत्वम् आह **यत
-इति।** तस्माद् इन्द्रियादीनामाश्रयत्वाद् इति यावत् पूर्वं
-काम-निरोधात् प्राग्-अवस्थायामित्य् अर्थः।  
-तेषु नियमितेषु मनो-बुद्ध्योर् नियमः
-सिध्यति तत्-प्रवृत्तेर् इतर-प्रवृत्ति-व्यतिरेकेणाफलत्वाद् इति भावः।  
-पाप-मूलतया
-कामस्य तच्छब्दवाच्यत्वमुन्नेयम्।  
-कामस्य परित्याज्यत्वे वैरित्वं हेतुं
-साधयति **ज्ञानेति।** ज्ञान-विज्ञान-शब्दयोर् अर्थ-भेदम् आवेदयति
-**ज्ञानमित्यादिना।**
+॥3.41॥ तेषां कामाश्रयत्वे सिद्धे साश्रयस्य तस्य परिहर्तव्यत्वम् आह **यत इति।** तस्माद् इन्द्रियादीनामाश्रयत्वाद् इति यावत् पूर्वं काम-निरोधात् प्राग्-अवस्थायामित्य् अर्थः। तेषु नियमितेषु मनो-बुद्ध्योर् नियमः सिध्यति तत्-प्रवृत्तेर् इतर-प्रवृत्ति-व्यतिरेकेणाफलत्वाद् इति भावः। पाप-मूलतया कामस्य तच्छब्दवाच्यत्वमुन्नेयम्। कामस्य परित्याज्यत्वे वैरित्वं हेतुं साधयति **ज्ञानेति।** ज्ञान-विज्ञान-शब्दयोर् अर्थ-भेदम् आवेदयति **ज्ञानमित्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् हे परदरिषब! नी मुदलिल् इन्दिरियङ्गळै वसप्पडुत्ति ञाऩ विक्ञाऩङ्गळै नासम् सॆय्गिऩ्ऱइन्द ऎदिरियागिय पाबत्तैच् चॆय्गिऱगामत्तै विट्टुविडु।
+
+ञाऩम् ऎऩ्ऱाल् सास्तिरत्तालुम्, आच्चारिय उबदेसत्तालुम् एऱ्पडुम् आत्मा मुदलियवऱ्ऱिऩ् अऱिवु। विक्ञाऩम् ऎऩ्ऱाल् अवऱ्ऱिऩ् सिऱप्पाऩ अऩुबवम्। अन्द च्रेयस्सै अडैवदऱ्कुक् कारणमाऩ ञाऩ विक्ञाऩङ्गळै कॆडुक्किऩ्ऱ(कामत्तै)तै उऩ्ऩिडत्तिलिरुन्दु नीक्किविडु ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+इन्द्रियाण्यादौ नियम्य कामं शत्रुं जहिहि इत्य् उक्तम् तत्र किम् आश्रयः कामं जह्यात् इत्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It has been said, 'After first controlling the organs, renounce desire the enemy'. As to that, by taking the support of what should one give up desire; This is being answered:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मुदलिल् इन्दिरियङ्गळै अडक्कि काममागिय सत्रुवै नीक्कु ऎऩ्ऱु मुऩ्बु कूऱप्पट्टदु। अङ्गु ऎदै आच्रयित्तु कामत्तै नीक्क वेण्डुम् ऎऩ्ऱु कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.41॥**तस्माद् इति।** यस्माद् इन्द्रियाण्य् अस्याधिष्ठानं सामान्तस्येव
-गिरि-दुर्गादिकं तस्मात्तान्येव नियम्य वशीकृत्य एनं कामं हि निश्चयेन
-प्रजहि प्रकर्षेण नाशय।  
-गिरि-दुर्गादीन् स्वायत्तीकृत्य् एव तत्स्थं सामन्तं
-घ्नन्ति राजानस् तद्वत्।  
+॥3.41॥**तस्माद् इति।** यस्माद् इन्द्रियाण्य् अस्याधिष्ठानं सामान्तस्येव गिरि-दुर्गादिकं तस्मात्तान्येव नियम्य वशीकृत्य एनं कामं हि निश्चयेन प्रजहि प्रकर्षेण नाशय।  
+गिरि-दुर्गादीन् स्वायत्तीकृत्य् एव तत्स्थं सामन्तं घ्नन्ति राजानस् तद्वत्।  
 हन्तव्यत्वे हेतुः पाप्मानमत्युग्रम्।  
-तत्रापि
-हेतुः ज्ञान-विज्ञान-नाशनम् इति।  
-ज्ञानस्य शास्त्राचार्योपदेशजस्य परोक्षस्य
-विज्ञानस्य निदिध्यासन-परिपाकजस्यापरोक्षस्य च नाशनम्।
+तत्रापि हेतुः ज्ञान-विज्ञान-नाशनम् इति।  
+ज्ञानस्य शास्त्राचार्योपदेशजस्य परोक्षस्य विज्ञानस्य निदिध्यासन-परिपाकजस्यापरोक्षस्य च नाशनम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.41॥ तस्माद् इन्द्रिया दीनाम् आश्रयत्वात्त्वम् इन्द्रियाणि पूर्वं
-काम-निरोधात् प्राग्-अवस्थायां मोहनात् पूर्वम् इति वा नियम्य वशीकृत्य पाप्मानं
-पापाचारं कामं प्रजहि आत्मनः सकाशात् परित्यज।  
-कामस्य परित्याग एव मारणं न तु
-शस्त्रेण शिरश्छेदनम्।  
-एवं जहि शत्रुमित्य् उपसंहारे ऽपि परित्यजेत्येवार्थः।
-एतेन प्रजहि प्रकर्षेण जहि मारयेत भाष्यानुक्तं कैश्चिदुक्तं प्रत्युक्तम्।
-हि यस्माज्ज्ञान-विज्ञान-नाशनम्।  
-अस्य विशेषणस्य हेतु-गर्भस्य सूचयति हि शब्दः।
-तथाच यस्माद् इत्यस्याध्याहारो ऽपि नापेक्षितः।  
-एतेन हि प्रस्फुटम् इति
-प्रत्युक्तम्।  
-ज्ञानं शास्त्रत आचार्यतश्चात्मादीनाम् अवबोधः विज्ञानं विशेषतः
-तद् अनुभवः तयोर् ज्ञान-विज्ञानयोः श्रेयः-प्राप्ति-हेत्वोर् नाशनम्।  
-येतु ज्ञानं
-आत्म-विषयं विज्ञानं शास्त्रीयम्।  
-यद् वा ज्ञानं शास्त्राचार्योपदेश-जं
-विज्ञानं निदिध्यासनं-विज्ञाय प्रज्ञां कुर्वीति इति श्रुतेर् इति वर्णयन्ति
-तेषां व्याख्याने प्रथम-पक्षो ऽरुचिग्रस्तः।  
-अरूचिबीजं ज्ञानं विवेक-ज्ञानम् इति
-पूर्वं स्वेन व्याख्यातम्।  
-तच्चात्म-विषयं शास्त्रीयमेवेति विज्ञान-पदेन
-पौनरुक्त्यम्।  
-द्वितीयस् तु विज्ञानं विशेषतस् तद् अनुभव इति भाष्यस्य
-निदिध्यासन-परत्वं व्याख्याय तद् अविरुद्धो बोध्यः।  
-तेनेदमावृतं आवृतं
-ज्ञानम् एतेन ज्ञानम् आवृत्येत्यनुरोधेन नाशनम् इत्यस्यादर्शन-संपादकमित्यर्थः।  
-णश
-अदर्शन इति
-स्मरणात्।  
-ज्ञान-विज्ञानयोर् उत्पन्नयोरावरणात्मकाज्ञान-बाधकत्व-प्रसिद्य्धा
-विक्षेपात्मकाज्ञानेन कदाचित् प्रारब्ध-प्राबल्याद् आभास-रुपेणोत्पन्नस्य कामस्य
-तावत्काल-ज्ञान-विज्ञान-नाशनत्वम् उपपद्यते।  
-यद्वा मुमुक्षूणां
-मोक्ष-साधन-ज्ञान-विज्ञान-प्राप्तये यतमानेनेन्द्रियाणि नियम्य
-ज्ञान-विज्ञानावरकः कामो ह्यतव्य इति।  
-तथाच नाशनम् आवरकम् इति व्याख्याने ऽस्य
-सभ्यक्त्वेन घातकम् इत्यर्थ-भ्रान्त्या
-ज्ञान-विज्ञान-नाशा-संभवशङ्कायास् तद् उत्तरस्य चानव काशः।  
-भरतैर् अप्य् अयं शत्रुः
-परित्यक्तः त्वं तु भरतर्षभ इति सूचयन्नाह **भर-तर्षभेति।**
+॥3.41॥ तस्माद् इन्द्रिया दीनाम् आश्रयत्वात्त्वम् इन्द्रियाणि पूर्वं काम-निरोधात् प्राग्-अवस्थायां मोहनात् पूर्वम् इति वा नियम्य वशीकृत्य पाप्मानं पापाचारं कामं प्रजहि आत्मनः सकाशात् परित्यज।  
+कामस्य परित्याग एव मारणं न तु शस्त्रेण शिरश्छेदनम्।  
+एवं जहि शत्रुमित्य् उपसंहारे ऽपि परित्यजेत्येवार्थः। एतेन प्रजहि प्रकर्षेण जहि मारयेत भाष्यानुक्तं कैश्चिदुक्तं प्रत्युक्तम्। हि यस्माज्ज्ञान-विज्ञान-नाशनम्।  
+अस्य विशेषणस्य हेतु-गर्भस्य सूचयति हि शब्दः। तथाच यस्माद् इत्यस्याध्याहारो ऽपि नापेक्षितः।  
+एतेन हि प्रस्फुटम् इति प्रत्युक्तम्।  
+ज्ञानं शास्त्रत आचार्यतश्चात्मादीनाम् अवबोधः विज्ञानं विशेषतः तद् अनुभवः तयोर् ज्ञान-विज्ञानयोः श्रेयः-प्राप्ति-हेत्वोर् नाशनम्।  
+येतु ज्ञानं आत्म-विषयं विज्ञानं शास्त्रीयम्।  
+यद् वा ज्ञानं शास्त्राचार्योपदेश-जं विज्ञानं निदिध्यासनं-विज्ञाय प्रज्ञां कुर्वीति इति श्रुतेर् इति वर्णयन्ति तेषां व्याख्याने प्रथम-पक्षो ऽरुचिग्रस्तः।  
+अरूचिबीजं ज्ञानं विवेक-ज्ञानम् इति पूर्वं स्वेन व्याख्यातम्।  
+तच्चात्म-विषयं शास्त्रीयमेवेति विज्ञान-पदेन पौनरुक्त्यम्।  
+द्वितीयस् तु विज्ञानं विशेषतस् तद् अनुभव इति भाष्यस्य निदिध्यासन-परत्वं व्याख्याय तद् अविरुद्धो बोध्यः।  
+तेनेदमावृतं आवृतं ज्ञानम् एतेन ज्ञानम् आवृत्येत्यनुरोधेन नाशनम् इत्यस्यादर्शन-संपादकमित्यर्थः।  
+णश अदर्शन इति स्मरणात्।  
+ज्ञान-विज्ञानयोर् उत्पन्नयोरावरणात्मकाज्ञान-बाधकत्व-प्रसिद्य्धा विक्षेपात्मकाज्ञानेन कदाचित् प्रारब्ध-प्राबल्याद् आभास-रुपेणोत्पन्नस्य कामस्य तावत्काल-ज्ञान-विज्ञान-नाशनत्वम् उपपद्यते।  
+यद्वा मुमुक्षूणां मोक्ष-साधन-ज्ञान-विज्ञान-प्राप्तये यतमानेनेन्द्रियाणि नियम्य ज्ञान-विज्ञानावरकः कामो ह्यतव्य इति।  
+तथाच नाशनम् आवरकम् इति व्याख्याने ऽस्य सभ्यक्त्वेन घातकम् इत्यर्थ-भ्रान्त्या ज्ञान-विज्ञान-नाशा-संभवशङ्कायास् तद् उत्तरस्य चानव काशः।  
+भरतैर् अप्य् अयं शत्रुः परित्यक्तः त्वं तु भरतर्षभ इति सूचयन्नाह **भर-तर्षभेति।**
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.41॥ यस्माद् एवं तस्मात् यस्माद् इन्द्रियाधिष्ठानः कामो देहिनं मोहयति
-तस्मात्त्व मादौ मोहनात् पूर्वं काम-निरोधात् पूर्वम् इति वा इन्द्रियाणि
-श्रोत्रादीनि नियम्य वशीकृत्य।  
-तेषु हि वशीकृतेषु मनो-बुद्ध्योर् अपि वशीकरणं
-सिध्यति।
-संकल्पाध्यवसाययोर् बाह्येन्द्रिय-प्रवृत्ति-द्वारैवानर्थे हेतुत्वात्।  
-अत
-इन्द्रियाणि मनो-बुद्धिर् इति पूर्वं
-पृथङ्निर्दिश्यापीहेन्द्रियाणीत्येतावद् उक्तम्।  
-इन्द्रियत्वेन तयोर् अपि
-संग्रहो वा।  
+॥3.41॥ यस्माद् एवं तस्मात् यस्माद् इन्द्रियाधिष्ठानः कामो देहिनं मोहयति तस्मात्त्व मादौ मोहनात् पूर्वं काम-निरोधात् पूर्वम् इति वा इन्द्रियाणि श्रोत्रादीनि नियम्य वशीकृत्य।  
+तेषु हि वशीकृतेषु मनो-बुद्ध्योर् अपि वशीकरणं सिध्यति। संकल्पाध्यवसाययोर् बाह्येन्द्रिय-प्रवृत्ति-द्वारैवानर्थे हेतुत्वात्।  
+अत इन्द्रियाणि मनो-बुद्धिर् इति पूर्वं पृथङ्निर्दिश्यापीहेन्द्रियाणीत्येतावद् उक्तम्।  
+इन्द्रियत्वेन तयोर् अपि संग्रहो वा।  
 हे भरतर्षभ महा-वंश-प्रसूतत्वेन समर्थो ऽसि।  
-पाप्मानं
-सर्व-पाप-मूल-भूतमेनं कामं वैरिणं प्रजहि हि परित्यज।  
-हि स्फुटं प्रजहि
-प्रकर्षेण मारयेति वा।  
-जहि शत्रुमित्य् उपसंहाराच् च ज्ञानं
-शास्त्राचार्योपदेशजं परोक्षं विज्ञानम्  
-अपरोक्षं तत्फलं तयोर् ज्ञान-विज्ञानयोः
-श्रेयः-प्राप्तिहेत्वोर्नाशनम्।
+पाप्मानं सर्व-पाप-मूल-भूतमेनं कामं वैरिणं प्रजहि हि परित्यज।  
+हि स्फुटं प्रजहि प्रकर्षेण मारयेति वा।  
+जहि शत्रुमित्य् उपसंहाराच् च ज्ञानं शास्त्राचार्योपदेशजं परोक्षं विज्ञानम्  
+अपरोक्षं तत्फलं तयोर् ज्ञान-विज्ञानयोः श्रेयः-प्राप्तिहेत्वोर्नाशनम्।
 </details>
 
 <details><summary>रामरायः - ४१</summary>
@@ -437,6 +440,12 @@ This is being answered:
 <details><summary>Mahadeva Sastri</summary>
 
 Therefore, O lord of the Bharatas, restrain the senses first, do thou cast off this sinful thing which is destructive of knowledge and wisdom.
+
+Wherefore,
+
+Jñāna is the knowledge of the Self and other things acquired from the śāstra (scripture) and from a teacher (āchārya). Vijñāna is the personal experience of the things so taught. Do thou cast off from you the destroyer of jñāna and vijñāna which lead to the highest good.
+
+It has been taught, "first master the senses, and cast off desire, thy enemy." Now it may be asked,—Where should one take one's stand and cast off desire? The answer follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -457,6 +466,23 @@ Therefore, O lord of the Bharatas, restrain the senses first, do thou cast off t
 अत एवायं पाप्मा स्वाश्रितानां नरक-प्रापकत्वेन निर्घृणत्वात् तस्माद् यथोक्त-विशेषण-विशिष्टं स्वापकारिणं निर्दयं कामं निर्मूलयेत्यर्थः ।  
 केन हेतुना कामो जेतुं शक्य इति तत्राह—इन्द्रियाणीति द्वाभ्याम् ।
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—यत एवम्—तस्मादिति । व्याख्या - तस्मात् यस्मात्कामः स्वाधिष्ठानै र्ज्ञानऽभावृत्य देहिनं विमोहयति तस्मात् कारणात् । हे भरतर्षभ भरतवंशश्रेष्ठार्जुन, त्वम् आदौ पूर्वम् इन्द्रियाणि उपलक्षणतया इन्द्रियमनोबुद्धीः, नियम्य वशीकृत्य, पाप्मानं पापाचारं, ज्ञानविज्ञाननाशनम् ज्ञानम्-शास्त्रत आचार्यतश्च आत्मादीनाम् अवबोधः । विज्ञानं विशेषतस्तदनुभवः, तयोः श्रेयःप्राप्ते र्हेत्वो र्नाशनम्, एनं
+
+वैरिणं कामम्, प्रजहिहि प्रकर्षेण परित्यज । यद्वा प्रकर्षेण हि स्फुटम् जहि मारय । गिरिदुर्गादीन् स्वायत्तीकृत्य तत्र स्थितं शत्रुं राजानो यथा घ्नन्ति तथेति भावः । ज्ञानं शास्त्राचार्योपदेशजन्यं शाब्दवोधरूपं परोक्षम् । विज्ञानं तन्निदिध्यासनपरिफाकजं मानसं प्रत्यक्षम् इति विशेषः । प्रत्यक्षमेव ज्ञानं मोक्षसाधनं साक्षात्, प्रत्यक्षात्मकस्य भ्रमस्य प्रत्यक्षात्मकेनैव यथार्थज्ञानेन निवर्तनीयत्वादिति बोध्यम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्रेन्द्रियग्रहणेन मनोबुद्ध्योरपि ग्रहणमिन्द्रियत्वात्। एवं च यस्मादिन्द्रियाणि कामस्योपकरणानि तस्मात् त्वं प्रथमम् इन्द्रियाणि नियम्य निगृह्य पाप्मानं सर्वपापमूलभूतम् एनं वैरिणं कामं हि स्फुटं प्रजहि प्रकर्षेण मारय । शाखाच्छेदने वृक्षस्येव सहकारिभूतेन्द्रियनिग्रहे सति स्वयमेकाकितयावशिष्यमाणस्य कामस्य स्फुटमेव निर्र्हणं सम्यग्भवतीत्यर्थः । यद्वा प्रजहीति हनधातोर्नं लोण्मध्यमपुरुषैकवचनम् ; किं तु ऽओहाक्त्यागेऽ इत्यस्य लोण्मध्यमपुरुषे प्रजहिहीति रूपम् ऽजहातेश्चऽ इत्याकारस्येत्वम् । तथा च एनं प्रजहिहि परित्यजेत्यर्थः । ननु ज्ञाने सति कामः स्वयमेव विनङ्क्ष्यति; किमर्थमादावेव तज्जये यत्न इत्यत आह— ज्ञानविज्ञाननाशनम् । ज्ञानं शास्त्रीयं परोक्षं विज्ञानं त्वपरोक्षम् , तयोर्नाशनम् । कामजयं विना ज्ञानमेव नोत्पद्यते, उत्पत्तावपि नापरोक्षं भवतीत्यादावेव कामो जेतव्य इत्यर्थः ।  
+एवं भगवन्मतानुष्ठानोपयिकत्वेनेन्द्रियनिग्रहरूपं कामजयोपायमुक्त्वा इदानीम् ऽरसोऽप्यस्य परं दृष्ट्वा निवर्ततेऽ इति पूर्वाध्यायोक्तपरदर्शनरूपं निर्वासनकामनिरसनोपायमाह द्वाभ्याम्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तस्मात्त्वमिति । हे भरतर्षभ ! हे महावंशप्रसूत ! त्वं आदौ विमोहात्पूर्वमेव तस्मात् श्रेयःप्राप्तिहेतोः इंद्रियाणि श्रोत्रादीनि मनोबुद्धिरूपाणि नियम्य वशीकृत्य पाप्मानं सर्वपापमूलभूतं एनं कामं वैरिणं प्रजहि घातय त्यजेत्यर्थः । हि इति निश्चयेन । कथंभूतं एनम् । ज्ञानविज्ञाननाशनं ज्ञानं शास्त्राचार्योपदेशजं च विज्ञानं निदिध्यासनं ज्ञानविज्ञाने ज्ञानविज्ञाने नाशयतीति ज्ञानविज्ञाननाशनः तम् ।
 </details>
 </details>
 
@@ -467,25 +493,55 @@ Therefore, O lord of the Bharatas, restrain the senses first, do thou cast off t
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥3.40 3.41॥ वधार्थं शत्रोरधिष्ठानमाह इन्द्रियाणीति। एतैर्ज्ञानमावृत्त्य
-बुद्ध्यादिभिर्हि विषयगैर्ज्ञानमावृतं भवति। हृताधिष्ठानो हि
-शत्रुर्नश्यति।
+॥3.40 3.41॥ वधार्थं शत्रोरधिष्ठानमाह इन्द्रियाणीति। एतैर्ज्ञानमावृत्त्य बुद्ध्यादिभिर्हि विषयगैर्ज्ञानमावृतं भवति। हृताधिष्ठानो हि शत्रुर्नश्यति।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥3.40 3.41॥ इन्द्रियाणि इत्यादिकमपृष्टं किमर्थमुच्यत इत्यत आह
-**वधार्थमि**ति। एतदर्थमेव ह्यर्जुनेन बलवान् पृष्टः क्रियाद्वयश्रवणात्
-किं प्रतीन्द्रियादीनां करणत्वमिति न प्रतीयते। सन्निधानाद्विमोहनं
-प्रतीत्यन्यथा च प्रतीयतेऽत आह **एतैरि**ति। तदुपपादयति
-**बुद्ध्यादिभिरि**ति। इन्द्रियादित्वेनोक्तानमपि बुद्ध्यादित्वेन ग्रहणं
-प्राधान्यज्ञापनार्थम्। तस्मात्त्वमितीन्द्रियाणां निग्रहः
-कामहननायोपदिश्यते। तदुपपादयति **हृते**ति। नश्यति नाशयितुं शक्यो भवति।
+॥3.40 3.41॥ इन्द्रियाणि इत्यादिकमपृष्टं किमर्थमुच्यत इत्यत आह **वधार्थमि**ति। एतदर्थमेव ह्यर्जुनेन बलवान् पृष्टः क्रियाद्वयश्रवणात् किं प्रतीन्द्रियादीनां करणत्वमिति न प्रतीयते। सन्निधानाद्विमोहनं प्रतीत्यन्यथा च प्रतीयतेऽत आह **एतैरि**ति। तदुपपादयति **बुद्ध्यादिभिरि**ति। इन्द्रियादित्वेनोक्तानमपि बुद्ध्यादित्वेन ग्रहणं प्राधान्यज्ञापनार्थम्। तस्मात्त्वमितीन्द्रियाणां निग्रहः कामहननायोपदिश्यते। तदुपपादयति **हृते**ति। नश्यति नाशयितुं शक्यो भवति।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+शुभजनं धूमोऽग्निमिव किञ्चिदावृणोतीत्यादि द्रष्टव्यम् । कामश्च तदपेक्षितं दत्त्वा जेतव्य इत्यत आह ॥ महाशनस्येति ॥ महदपि दीयतामित्यत आह ॥ तस्येति ॥ अनेन "धूमेन "इत्यादि व्याख्यातं भवति । तर्हि कथं जेतव्य इत्यतस्तदधिष्ठानं तावदाह ॥ भुञ्जान इति ॥ एतेन "इन्द्रियाणि "इत्यस्यार्थ उक्तो भवति । अस्त्विदमधिष्ठानं, किमायुधं तद्वधायेत्यत आह ॥ ज्ञानेति ॥ अनेन "इन्द्रियाणि "इत्यादेस्तात्पर्यमुक्तं भवति । ननु "धूमेन "इति कामस्य सर्वावरणत्वमुक्तं, तत्पुनः किमर्थम् "आवृतं "इत्युच्यत इत्यत आह ॥ ज्ञानेति ॥ पूर्वं ज्ञानोत्पत्तिप्रतिबन्धकत्वेनाऽवरणत्वं कामस्योक्तम्, इदानीं तूत्पन्नज्ञानस्यापरोक्षज्ञानसाधनत्वप्रतिबन्धकतायाऽऽवरणत्वमुच्यते । अतो न पौनरुक्त्यामिति भावः । "दुष्पूरेणानलेन "इति पुनरुक्तमित्यत आह ॥ न केवलमिति ॥ कामो नालमिति मन्यते चेति कुत इत्यत आह ॥ अग्नेरिति ॥
+
+"इन्द्रियाणि "मनो बुद्धिः "इत्यादिना इन्द्रियमनोबुद्धीनामुक्तं प्रपञ्च्यत इत्यन्यथाप्रतीतिनिरासाय तत्स्मृत्यैव व्याचष्टे ॥ सर्वेभ्य इति ॥ सर्वेभ्योऽर्थाद्यभिमानिभ्यः । "ततो ब्रह्मा "इत्यादि तु "बुद्धेरात्मा महान् परः । महतः परमव्यक्तम् अस्यक्तात् पुरुषः
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Therefore, O Best of the Bharatas, having first restrained the senses, do thou slay him out, the evil thing; for, he is destructive of both knowledge and wisdom.
+
+V. Having first, &c. : not allowing the senses to travel toward the objects; if they at all go, not allowing the mind and heart to be influenced by the objects; even if the mind and heart are drawn to them, not allowing the self to be perturbed thereby. Destructive of, &c. : this furnishes reason why desire should be extinguished. The senses are required to be restrained, because the enemy that is deprived of his place is easy to be vanquished. This general principle is referred to by the particle Hi.
+
+A. In the last verse, knowledge, the weapon for slaying the enemy, is spoken of. The object to which that knowledge refers is first stated (here below).
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+दुर्गाद्यधिष्ठानग्रहणमात्रेण शत्रोर्नाशादर्शनादाह– नाशयितुं शक्य इति ॥ अनायासेन तन्नाशः कर्तुं शक्यत इत्यर्थः ॥ ४१ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+अधिष्ठानानाम् आहृतिमात्रेण शत्रुनाशे तन्नाशोपायतया वक्ष्यमाणज्ञानाख्यायुधोपदेशवैयर्थ्यम् इत्यतो ‘नश्यति’ इत्यस्य तात्पर्यमाह– नश्यति नाशयितुं शक्यो भवतीति ॥
+
+गीताक्षरार्थस्तु– यस्मादेवं विमोहयति कामस् तस्मात् पाप्मानं ब्रह्महत्यादिपापहेतुं ज्ञानं गुरूपदेशमात्रजनितं विज्ञानं शास्त्रजनितं ज्ञानं च नाशयतीति कर्तरि ल्युर् ल्युड् वा । ज्ञान-विज्ञानयोर्नाशनं नाशो यस्मादिति बहुव्रीहिर्वा । तम् एनम् अन्वादेश एनादेशः । कामं प्रजहि परित्यज्य । हृताधिष्ठानो हि शत्रुर्नाशयितुं शक्यो भवतीत्युपपत्तिसूचको हिशब्द इति स्वामिनः । इन्द्रियजयः कामहननोपाय इति ॥ ४१ ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+‘यत इन्द्रियाण्यधिष्ठानानि तस्य, अतस्तानि नियम्य, तं जहि’ इतीन्द्रियनियमनस्य तद्वधहेतुत्वमुच्यते । तत्कथम्? इत्यत आह– हृताधिष्ठानो हीति ॥ ४१ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+नन्विन्द्रियनियमनेन कथं पाप्मनोऽस्य वध उच्यते ‘तस्मात्’ इत्यनेन ? इत्यत आह– हृतेति ॥ ४१ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यस्मादिन्द्रियाधिष्ठानः कामो देहिनं मोहयति, तस्मात् त्वमादौ मोहनात् प्रागेव इन्द्रियाणि नियम्य। वशीकृतेषु तेषु मनोबुद्ध्योरपि वशीकरणं स्यात्। सङ्कल्पाध्यवसाययोः बाह्येन्द्रियप्रवृत्तिद्वारैव तदर्थहेतुत्वात्। पाप्मानम् पापमूलम् एनम् कामं वैरिणं प्रजहि। हि यतः ज्ञानं = परोक्षं विज्ञानम् = अपरोक्षम्, तयोर्नाशनम्।
 </details>
 </details>
 
@@ -529,18 +585,12 @@ Therefore, O Best of the Bharatas, having first restrained the senses, do thou s
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥3.40 3.41॥ अधुना तस्याधिष्ठानं वदन् जयोपायमाह इन्द्रियाणीति
-द्वाभ्याम्।
+॥3.40 3.41॥ अधुना तस्याधिष्ठानं वदन् जयोपायमाह इन्द्रियाणीति द्वाभ्याम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥3.41॥ एतैरङ्गभूतैः स मोहयति शत्रुस्तमेतन्निरोधेन जहिहीत्याह तस्मादिति।
-यस्मादिन्द्रियैरयं मोहयति तस्मादादौ त्वमिन्द्रियाणि तद्विषयेभ्यो नियम्य
-स्ववशे स्थापयित्वा हे भरतर्षभ एतन्नियमनसमर्थ ज्ञानविज्ञाननाशनं
-शास्त्रीयं भक्तिरूपं ज्ञानं विज्ञानं स्वरूपानुभवस्तयोर्नाशकर्त्तारं
-पाप्मानं पापरूपमेनमिदानीमपि मत्स्वरूपानुभवे विघ्नकर्त्तारं प्रजहिह्रि
-प्रकर्षेण जहिहि त्यज।
+॥3.41॥ एतैरङ्गभूतैः स मोहयति शत्रुस्तमेतन्निरोधेन जहिहीत्याह तस्मादिति। यस्मादिन्द्रियैरयं मोहयति तस्मादादौ त्वमिन्द्रियाणि तद्विषयेभ्यो नियम्य स्ववशे स्थापयित्वा हे भरतर्षभ एतन्नियमनसमर्थ ज्ञानविज्ञाननाशनं शास्त्रीयं भक्तिरूपं ज्ञानं विज्ञानं स्वरूपानुभवस्तयोर्नाशकर्त्तारं पाप्मानं पापरूपमेनमिदानीमपि मत्स्वरूपानुभवे विघ्नकर्त्तारं प्रजहिह्रि प्रकर्षेण जहिहि त्यज।
 </details>
 </details>
 
@@ -550,11 +600,208 @@ Therefore, O Best of the Bharatas, having first restrained the senses, do thou s
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥3.41॥ यस्मादेवं **तस्मात्त्वमिति।** आदौ विमोहात्पूर्वमेवेन्द्रियाणि
-मनो बुद्धिं च नियम्य पापरूपमेनं कामं हि स्फुटं प्रजहि घातय। यद्वा
-प्रजहिहि परित्यज। ज्ञानमात्मविषयम् विज्ञानं शास्त्रीयं तयोर्नाशकम्।
-यद्वा ज्ञानं शास्त्राचार्योपदेशजम् विज्ञानं निदिध्यासनजम्। तमेव धीरो
-विज्ञाय प्रज्ञां कुर्वीत इति श्रुतेः।
+॥3.41॥ यस्मादेवं **तस्मात्त्वमिति।** आदौ विमोहात्पूर्वमेवेन्द्रियाणि मनो बुद्धिं च नियम्य पापरूपमेनं कामं हि स्फुटं प्रजहि घातय। यद्वा प्रजहिहि परित्यज। ज्ञानमात्मविषयम् विज्ञानं शास्त्रीयं तयोर्नाशकम्। यद्वा ज्ञानं शास्त्राचार्योपदेशजम् विज्ञानं निदिध्यासनजम्। तमेव धीरो विज्ञाय प्रज्ञां कुर्वीत इति श्रुतेः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/03_karma-yogaH/41_tasmAttvamindriyA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+वैरिणः खल्व् आश्रये जिते सति वैरी जीयत इति नीतिर् अतः कामस्याश्रयेष्व् इन्द्रियादिषु यथोत्तरं दुर्जयत्वाधिक्यम् । अतः प्रथम-प्राप्तानीन्द्रियाणि दुर्जयान्य् अप्य् उत्तरापेक्षया सुजयानि । प्रथमं ते जीयन्ताम् इत्य् आह तस्माद् इति । इन्द्रियाणि नियम्येन यद्यपि पर-स्त्री-पर-द्रव्याद्य्-अपहरणे दुर्निवारं मनो गच्छत्य् एव । तद् अपि तत्र तत्र नेत्र-श्रोत्र-कर-चरणादीन्द्रिय-व्यापार-स्थ-गणनाद् इन्द्रियाणि न गमयेत्य् अर्थः । पाप्मानम् अत्युग्रं कामं जहीतीन्द्रिय-व्यापारस्थ-गणनम् अतिकालेन मनो ऽपि कामाद् विच्युतं भवतीति भावः ॥४१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+यस्माद् अयं काम-रूपो वैरी निखिलेन्द्रिय-व्यापार-विरति-रूपायात्म-ज्ञानायोद्यतस्य विषय-रस-प्रवणैर् इन्द्रियैर् ज्ञानम् आवृणोति तस्मात् प्रकृति-सृष्ट-देहादिमांस् त्वम् आदाव् आत्म-ज्ञानोदयायारम्भ-काल एवेन्द्रियाणि सर्वाणि तद्-व्यापार-रूपे निष्कामे कर्म-योगे नियम्य प्रवणानि कृत्वा एनं पाप्मानं कामं शत्रुं प्रजहि विनाशय । हि यस्माज् ज्ञानस्य शास्त्रीयस्य देहादि-विविक्तात्म-विषयकस्य विज्ञानस्य च तादृग्-आत्मानुभवस्य नाशनम् आवरकम् ॥४१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/03_karma-yogaH/41_tasmAttvamindriyA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+अधिष्ठाननिरूपणं तन्निग्रहपूर्वकं कामजयार्थमेव तदेवाह-तस्मादिति । यस्मादिन्द्रियाधिष्ठित एव कामो विमोहकस्तस्माद्धे भरतर्षभ त्वमादाविन्द्रियाणि नियम्य विषयेभ्यो निवर्त्य ततो ज्ञानविज्ञाननाशनं ज्ञानं गुरुशास्त्रोपदेशजं विज्ञानं मननानन्तरनिदिध्यासनजं तयोर्नाशनमत एव पाप्मानं सर्वपापहेतुत्वात्पापरूपमेनं कामं प्रजहि प्रकर्षेण नाशय । यथा पुनर्नोद्भवेदित्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(तस्मात् त्वम् इन्द्रियाण्य् आदौ नियम्य भरतर्षभ । पाप्मानं प्रजहीह्य् एनं ज्ञानविज्ञाननाशनम् ॥ )
+
+तस्माद् इति । इन्द्रियं मनो बुद्धिं (च) नियम्यादौ प्रथमम् एव
+
+पाप्मानम् एनं शत्रुं जहि विनाशय । ज्ञानविज्ञाननाशनम् । ज्ञानम् आत्मयाथात्म्यपरिज्ञानम् । विज्ञानम् (विशिष्टं तज्ज्ञानम्) । तदुभयनाशनम् । तद् अपि पृथक्कर्तव्यतया विधीयते श्रुतौ --विज्ञाय प्रज्ञां कुर्वीत --- इति । अन्यथा ज्ञानविज्ञानशब्दयोर् अर्थे भेदो न स्यात् ॥ ४६ ॥
+
+कस्य सन्निधौ कामस् तिष्ठतीति साक्षाद् दर्शयितुम् आह स्थूलं शरीरम् अपेक्ष्य ---
+
+१. जत्मिं २. ... वर्तते न तस्य विरोधे न बोधवे ३. ^त्याह ३७ ४. इन्द्रियाणिति ५. ... माश्रेयः ६. वर्तयति ३८ ७. इन्द्रियम् ८. बुद्धिनि^ ९. प्रथमतेस्याक्ष्मतमेनं १०. ज्ञानमत्मयथात्पपरिज्ञानं ११. तदुयासिनं १२. ... शदृयोरर्थेभेदो न स्पात् ३९
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+आदौ-विमोहात्पूर्वमेव
+
+इन्द्रियाणि-इन्द्रियोपलक्षणेनमनोबुद्धिंच
+
+नियम्य-विषयेभ्योनिवर्त्य
+
+ततः
+
+ज्ञानविज्ञाननाशनम्...
+
+ज्ञानं-गुरुशास्त्रउपदेशजम्
+
+विज्ञानं-विशेषतःतदनुभवः
+
+पाप्मानम्-सर्वपापमूलभूत॔वैरिणंकामं
+
+प्रजहि-प्रकर्षेणनाशय
+
+हि-स्फुटंप्रजहि।
+
+भरतर्षभ!-भरतैःअपिशत्रुरयंपरित्यक्तः,त्वंतुतेषांऋषभःश्रेष्ठः!
+
+_నన్దిని_
+
+స్థూలార్థము-కనుక(కామననిన్నుఆవరించకుండాఉండుటకు)
+
+-మొదటఇంద్రియాలనువశంచేసుకో.ఆతరువాత,జ్ఞానవిజ్ఞాననాశకమైన
+
+ఈకామనను పూర్తిగావిడిచిపెట్టు.
+
+Control the senses at the outset once you know the abode of the Craving . Give up this wicked Craving which is your foe who
+
+1) desroys the theoreticalknowledge learned through shaastras and the teachers
+
+2) destoys the realisation of the knowledge in practical life.
+
+These two factors lead to supreme well being - Shreyas.
+
+आदौनियम्य-control at first and then ,आदौ= even prior to the beginning of deluding act of desire
+
+इन्द्रियाणि- the sense organs, ( mind and intellect as synecdoche)
+
+प्रजहिहि- do definitely get rid of
+
+एनं- this one ( the enemy under consideration)
+
+पाप्मानं-sinful ( desire )
+
+ज्ञान-विज्ञान-नाशनम्...
+
+ज्ञानknowledge acquired through learning and Guru
+
+विज्ञानthe full experience of wisdom
+
+नाशनंdestroyer.
+
+కామనయొక్కనివృత్తిపూర్తిగాఅయితేతప్పబుద్ధినిశ్చలంకాదు.
+
+స్థిరబుద్ధిలేకుండాజ్ఞానంకలుగదు.జ్ఞానంఉంటేనేముక్తి-ज्ञानादेवहिकैवल्यम्.
+
+కనుకముముక్షువుకామాన్నితప్పనిసరిగాజయించితీరవలెనుఅని
+
+సూచించేందుకై-తస్మాత్త్వంఇంద్రియాద్యాదౌ...అనేశ్లోకాన్నిభగవంతుడు
+
+చెపుతున్నాడు.
+
+కామంయొక్కస్థావరాలనుతెలుసుకున్నాంకదా!మఱియీకామానికి గల
+
+బలాలేమి?
+
+a .ఇంద్రియాలు
+
+b.మనస్సు
+
+c.బుద్ధి-
+
+పైబలాలతోకామనఅనేశత్రువునీపైదాడిచేస్తుంది.
+
+సంకల్పంమనస్సులోపుట్టి,బుద్ధితోనిశ్చయింపబడి,ఇంద్రియాలద్వారాకదావినిర్గతమయ్యేది?
+
+నియమవిధి-శత్రువులహననంలోతారతమ్యభేదంఅవసరమా?
+
+"ఇంద్రియాణ్యాదౌ.. "అనిమొదటగాఇంద్రియాలనుఅదుపులోపెట్టుకొని..అనుటఎందుకు?
+
+ఆదౌఅంటే'కామముమోహపెట్టేకంటేముందే'
+
+1)అసిద్ధుడైతే-ఆసనాలతోప్రారంభించుటమేలు.పద్మాసనంవేసుకొని
+
+కూచున్నవ్యక్తికి చిత్తవిక్షేపంకలిగి-ఆఆసనంవిప్పటానికయినా
+
+యత్కించిత్సమయంఅవసరము!
+
+స్థిరంగాకూర్చొనుట(ఆసనసిద్ధి)కూడాఒకసాధనకుఫలితమేకదా!
+
+2)సిద్ధపక్షంలో-
+
+मनस्तुपूर्वमादद्यात्कुमीनमिवमत्स्यहा(చేపలనుపట్టేవ్యక్తిచంచలంగావున్నచేపనుమొదట పట్టేందుకుయత్నించినవిధంగా)అన్నట్లు-చంచలమూ,
+
+మూలమూఅయినమనస్సునే మొదటఅధీనంలోకితెచ్చుకొని-అనిభావం.
+
+ఈసిద్ధునివిషయంలోనైతేఆదిశబ్దానికి అనంతరకృత్యద్యోతకార్థంచెప్పుకొని
+
+-ఇంద్రియాలపనికిబుద్ధీ,బుద్ధికిమనస్సూమూలంకాబట్టి-మనోనాశానికే
+
+ప్రాధాన్యము.
+
+सदृशंचेष्टतेस्वस्याःप्रकृतेर्ज्ञानवानपिఅనేగీతావాక్యాన్నిబట్టి,ज्ञस्याज्ञस्यचदेहस्य....
+
+यावच्छरीरंतावद्धिदुःखेदुःखंसुखेसुखम्అనియోగవాసిష్ఠంనిర్వాణప్రకరణమును
+
+బట్టీ-అజ్ఞుడు వ్యవహరించినట్లుగానేవిజ్ఞుడూవ్యవహరిస్తాడు! (బన్ధమోక్షములకువాసనామాత్రభేదమే కారణము. )पश्वादिभिश्चाविशेषात्.
+
+'తెగబడినఱికెడువానికి
+
+కరియేల,తురంగమేల,కాల్బలమేలా?'
+
+నశింపజేయుటఎందుకు?
+
+సామంతరాజుకుగిరి,దుర్గాదికంఉన్నట్లే_కామునికిఅధిష్ఠానంఇన్ద్రియాలు_. కనుకస్థావరాలనువశపఱచుకుంటేకామంకూడావశపడుతుంది-నిర్జించవచ్చు.
+
+కామనజ్ఞాన,విజ్ఞాననాశకము-
+
+a)పరోక్షజ్ఞానంగ్రంథపఠన/శ్రవణజన్యము.దీనినిశ్రుతుల
+
+(సర్వంబ్రహ్మమొదలైన)తో, యుక్తులతో(పర్వతఃవహ్నిమాన్ధూమాత్-
+
+పొగవున్నదికనుకపర్వతంమీదనిప్పుఉండివుండాలి;
+
+సృష్టికనబడుతున్నదికనుకసృష్టికర్తఉండియేవుంటాడుమొదలైన
+
+అనుమానప్రమాణాదులతో)కలిగేబుద్ధి.ఇదిTheoretical knowledge .
+
+b)అపరోక్షజ్ఞానంఅనుభవజన్యము. Practical knowledge.ఇదిమహానసంలో
+
+(వంటయింటిలో)నిప్పువున్నదివంటిది-ఇంద్రియజన్యము.
+
+విషయవ్యాప్త వృత్తిజన్యజ్ఞానము.
+
+ఈరూపాలతోఅటుపరోక్షజ్ఞానంకానీ,ఇటుఅపరోక్షజ్ఞానంగానీమోక్షమే
+
+ప్రయోజనంగాగలవియై,సూర్యచంద్రులవలె-అవిశేషసవిశేష
+
+స్ఫురణరూపములైనయీరెండుజ్ఞానవిజ్ఞానములనుకూడాకామననశింపజేసేది-కనుకకామననువిధ్వంసంచేయవలెను-ఇతిభావః... mvr
+
+08 Aug 2023
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अत एव हे भरतर्षभ अर्जुन त्वं तस्मात् यस्मादिन्द्रियादीनि पुरुष-
+
+स्यात्मप्रभां नाशयन्ति तस्मात्कारणादादौ प्रथमं इन्द्रियाणि नियम्य वशिकृत्य व्यवस्थया सत्कार्येभ्य उपयुज्य ज्ञानविज्ञाननाशनं शास्त्र-जन्यं ज्ञानं विज्ञानं विशेषतस्तदनुभवरूपं ज्ञानं तयोरुभयोरपि विनाशकं एनं पाप्मानं पापहेतुं कामं जहि परित्यज ।  
+एवं सर्वानर्थमूलं कामं विषयसंग्रहणादाकृष्य सत्सङ्गे विनियोक्तुं यथामति प्रयतितव्यं मानवैः । हदिस्थेश्वरचिन्तया यः यथाशक्ति प्रयतेत स एव मनोनिग्रहाय प्रभवति । यः स्वाहङ्कारेण ईश्वरं विस्मृत्य स्वयमेव प्रयतेतः सः न कदापि मनो निगृह्णीत ॥ ४१ ॥
+</details>
 
 </details>
 
@@ -565,20 +812,17 @@ Therefore, O Best of the Bharatas, having first restrained the senses, do thou s
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-3.41 Therefore, O Arjuna, controlling the senses in the very beginning,
-slay this sinful thing that destroys both knowledge and discrimination.
+3.41 Therefore, O Arjuna, controlling the senses in the very beginning, slay this sinful thing that destroys both knowledge and discrimination.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.41 Therefore, O scion of the Bharata dynasty, after first controlling the organs, renounce this one \[A variant reading is, 'prajahi hi-enam,
-completely renounce this one'.-Tr.\] which is sinful and a destroyer of learning and wisdom.
+3.41 Therefore, O scion of the Bharata dynasty, after first controlling the organs, renounce this one \[A variant reading is, 'prajahi hi-enam, completely renounce this one'.-Tr.\] which is sinful and a destroyer of learning and wisdom.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-3.41 Therefore, O Arjuna, first control thy senses and then slay desire,
-for it is full of sin, and is the destroyer of knowledge and of wisdom.
+3.41 Therefore, O Arjuna, first control thy senses and then slay desire, for it is full of sin, and is the destroyer of knowledge and of wisdom.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -593,20 +837,43 @@ for it is full of sin, and is the destroyer of knowledge and of wisdom.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-3.41 तस्मात् therefore; त्वम् you; इन्द्रियाणि the senses; आदौ in the beginning; नियम्य having controlled; भरतर्षभ O best of the Bharatas;
-पाप्मानम् the sinful; प्रजहि kill; हि surely; एनम् this;
-ज्ञानविज्ञाननाशनम् the destroyer of knowledge and realisation
-(wisdom).Commentary Jnana is knowledge obtained through the study of scriptures. This is indirect knowledge or Paroksha Jnana. Vijnana is direct knowledge or personal experience or Anubhava through Selfrealisation or Aparoksha Jnana. Control the senses first and then kill desire.
+3.41 तस्मात् therefore; त्वम् you; इन्द्रियाणि the senses; आदौ in the beginning; नियम्य having controlled; भरतर्षभ O best of the Bharatas; पाप्मानम् the sinful; प्रजहि kill; हि surely; एनम् this; ज्ञानविज्ञाननाशनम् the destroyer of knowledge and realisation (wisdom).Commentary Jnana is knowledge obtained through the study of scriptures. This is indirect knowledge or Paroksha Jnana. Vijnana is direct knowledge or personal experience or Anubhava through Selfrealisation or Aparoksha Jnana. Control the senses first and then kill desire.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Therefore, controlling the senses at the very outset, O best of the Bharatas (Arjuna), kill this sinful thing which destroys realization and knowledge.
+
+Therefore etc. As it is so, controlling the senses, the mind and the intellect, at the very outset, even before being deluded, kill, destroy,—or (it may mean) give up—this sinful desire completely. Realization (Jñāna), i.e., knowledge of the Self, knowledge (Vijnāna), i.e., scriptural knowledge—that which destroys these two. Or (it may mean): Jñāna, i.e., knowledge resulting from the teachings of the Scripture and the preceptor; Vijnāna, that which results from meditation. For the Scripture says, “The intelligent aspirant, knowing about this alone, should attain intuitive knowledge” (Brih. 4. 4. 21).
 </details>
 
 <details><summary>Telang</summary>
 
 Therefore, O chief of the descendants of Bharata! first restrain your senses, then cast off this sinful thing which destroys knowledge and experience.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Therefore, restraining (thy) senses first, O bull of Bharata's race, cast off this wicked thing, for it destroyeth knowledge derived from instruction and meditation.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Therefore, O Bull of the Bharata race, controlling the senses at the outset, kill it,—the sinful, the destroyer of knowledge and realisation.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Therefore, O best of the Bhâratas, mastering first the senses, do thou slay this thing of sin, destructive of wisdom and knowledge.(41)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Therefore, O best of the Bharatas, mastering first
+
+the senses, do thou slay this thing of sin, destructive of wisdom and knowledge. (41)
+
+**तस्मात्** therefore ; **त्वम्** thou; **इंद्रियाणि** the senses; **आदौ** in the beginning; **नियम्य** having controlled; **भरतर्षभ = भरतानां ऋषभ** of the Bharatas, O best; **पाप्मानं** sin; **प्रजहि** slay; **हि** indeed; **एनं** this; **ज्ञानविज्ञाननाशनम् = ज्ञानस्य च विज्ञानस्य च नाशनम्** of knowledge, and, of special knowledge, destroyer.
 </details>
 </details>
 
@@ -617,85 +884,39 @@ Therefore, O chief of the descendants of Bharata! first restrain your senses, th
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।3.41।। इसलिये हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! तू सबसे पहले
-इन्द्रियोंको वशमें करके इस ज्ञान और विज्ञानका नाश करनेवाले महान् पापी
-कामको अवश्य ही बलपूर्वक मार डाल।
+॥3.41॥ इसलिये हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! तू सबसे पहले इन्द्रियोंको वशमें करके इस ज्ञान और विज्ञानका नाश करनेवाले महान् पापी कामको अवश्य ही बलपूर्वक मार डाल।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।3.41।।***व्याख्या--*'तस्मात्त्वमिन्द्रियाण्यादौ नियम्य
-भरतर्षभ'--**इन्द्रियोँको विषयोंमें भोग-बुद्धिसे प्रवृत्त न होने देना,
-अपितु केवल निर्वाह-बुद्धिसे अथवा साधन-बुद्धिसे प्रवृत्त होने देना ही
-उनको वशमें करना है। तात्पर्य है कि इन्द्रियोंकी विषयोंमें रागपूर्वक
-प्रवृत्ति न हो और द्वेषपूर्वक निवृत्ति न हो। (गीता 18। 10) रागपूर्वक
-प्रवृत्ति और द्वेषपूर्वक निवृत्ति होनेसे राग-द्वेष पुष्ट हो जाते हैं और
-न चाहते हुए भी मनुष्यको पतनकी ओर ले जाते हैं। इसलिये प्रवृत्ति और
-निवृत्ति अथवा कर्तव्य और अकर्तव्यको जाननेके लिये शास्त्र ही प्रमाण है।
-(गीता 16। 24) शास्त्रके अनुसार कर्तव्यका पालन और अकर्तव्यका त्याग करनेसे
-इन्द्रियाँ वशमें हो जाती है। काम को मारनेके लिये सबसे पहले इन्द्रियोंका
-नियमन करनेके लिये कहनेका कारण यह है कि जबतक मनुष्य इन्द्रियोंके वशमें
-रहता है तबतक उसकी दृष्टि तत्त्वकी ओर नहीं जाती; और तत्त्वकी ओर दृष्टि
-गये बिना अर्थात् तत्त्वका अनुभव हुए बिना 'काम' का सर्वथा नाश नहीं
-होता। मनुष्यकी प्रवृत्ति इन्द्रियोंसे ही होती है। इसलिये वह सबसे पहले
-इन्द्रियोँके विषयोंमें ही फँसता है, जिससे उसमें उन विषयोंकी कामना पैदा
-हो जाती है। कामना-सहित कर्म करनेसे मनुष्य पूरी तरह इन्द्रियोंके वशमें हो
-जाता है और इससे उसका पतन हो जाता है। परन्तु जो मनुष्य इन्द्रियोँको वशमें
-करके निष्काम-भावपूर्वक कर्तव्य-कर्म करता है, उनका शीघ्र ही उद्धार हो
-जाता है।  
+॥3.41॥***व्याख्या--*'तस्मात्त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ'--**इन्द्रियोँको विषयोंमें भोग-बुद्धिसे प्रवृत्त न होने देना, अपितु केवल निर्वाह-बुद्धिसे अथवा साधन-बुद्धिसे प्रवृत्त होने देना ही उनको वशमें करना है। तात्पर्य है कि इन्द्रियोंकी विषयोंमें रागपूर्वक प्रवृत्ति न हो और द्वेषपूर्वक निवृत्ति न हो। (गीता 18। 10) रागपूर्वक प्रवृत्ति और द्वेषपूर्वक निवृत्ति होनेसे राग-द्वेष पुष्ट हो जाते हैं और न चाहते हुए भी मनुष्यको पतनकी ओर ले जाते हैं। इसलिये प्रवृत्ति और निवृत्ति अथवा कर्तव्य और अकर्तव्यको जाननेके लिये शास्त्र ही प्रमाण है। (गीता 16। 24) शास्त्रके अनुसार कर्तव्यका पालन और अकर्तव्यका त्याग करनेसे इन्द्रियाँ वशमें हो जाती है। काम को मारनेके लिये सबसे पहले इन्द्रियोंका नियमन करनेके लिये कहनेका कारण यह है कि जबतक मनुष्य इन्द्रियोंके वशमें रहता है तबतक उसकी दृष्टि तत्त्वकी ओर नहीं जाती; और तत्त्वकी ओर दृष्टि गये बिना अर्थात् तत्त्वका अनुभव हुए बिना 'काम' का सर्वथा नाश नहीं होता। मनुष्यकी प्रवृत्ति इन्द्रियोंसे ही होती है। इसलिये वह सबसे पहले इन्द्रियोँके विषयोंमें ही फँसता है, जिससे उसमें उन विषयोंकी कामना पैदा हो जाती है। कामना-सहित कर्म करनेसे मनुष्य पूरी तरह इन्द्रियोंके वशमें हो जाता है और इससे उसका पतन हो जाता है। परन्तु जो मनुष्य इन्द्रियोँको वशमें करके निष्काम-भावपूर्वक कर्तव्य-कर्म करता है, उनका शीघ्र ही उद्धार हो जाता है।  
   
-**'एनम् ज्ञानविज्ञाननाशनम्'--'ज्ञान'**पदका अर्थ शास्त्रीय ज्ञान भी लिया
-जाता है; जैसे--ब्राह्मणके स्वाभाविक कर्मोंके अन्तर्गत **'ज्ञानम्'**पद
-शास्त्रीय ज्ञानके लिये ही आया है। (गीता 18। 42)। परन्तु यहाँ प्रसङ्गके
-अनुसार 'ज्ञान' का अर्थ विवेक (कर्तव्य-अकर्तव्यको अलग-अलग जानना) लेना ही
-उचित प्रतीत होता है। **'विज्ञान'** पदका अर्थ विशेष ज्ञान अर्थात्
-तत्त्वज्ञान (अनुभव-ज्ञान, असली ज्ञान या बोध) है। विवेक और
-तत्त्वज्ञान--दोनों ही स्वतःसिद्ध हैं। तत्त्व-ज्ञानका अनुभव तो सबको नहीं
-है, पर विवेकका अनुभव सभीको है। मनुष्यमें यह विवेक विशेषरूपसे है।
-अर्जुनके प्रश्न-(मनुष्य न चाहता हुआ भी पाप क्यों करता है;) में आये
-**'अनिच्छन्नपि'** पदसे भी यही सिद्ध होता है कि मनुष्यमें विवेक है और इस
-विवेकसे ही वह पाप और पुण्य-दोनोंको जानता है और पाप नहीं करना चाहता। पाप
-न करनेकी इच्छा विवेकके बिना नहीं होती। परन्तु यह 'काम' उस विवेकको ढक
-देता है और उसको जाग्रत् नहीं होने देता। विवेक जाग्रत् होनेसे मनुष्य
-भविष्यपर अर्थात् परिणामपर दृष्टि रखकर ही सब कार्य करता है। परन्तु
-कामनासे विवेक ढक जानेके कारण परिणामकी ओर दृष्टि ही नहीं जाती। परिणामकी
-तरफ दृष्टि न जानेसे ही वह पाप करता है। इस प्रकार जिसका अनुभव सबको है उस
-विवेकको भी जब यहकाम जाग्रत् नहीं होने देता तब जिसका अनुभव सबको नहीं है
-उस तत्त्वज्ञानको तो जाग्रत् होने ही कैसे देगा इसलिये यहाँ 'काम' को ज्ञान
-(विवेक) और विज्ञान (बोध) दोनोंका नाश करनेवाला बताया गया है। वास्तवमें
-यहकाम ज्ञान और विज्ञानका नाश (अभाव) नहीं करता, प्रत्युत उन दोनोंको ढक
-देता है अर्थात् प्रकट नहीं होने देता। उन्हें ढक देनेको ही यहाँ उनका नाश
-करना कहा गया है। कारण कि ज्ञान-विज्ञानका कभी नाश होता ही नहीं। नाश तो
-वास्तवमें 'काम' का ही होता है। जिस प्रकार नेत्रोंके सामने बादल
-आनेपरबादलोंने सूर्यको ढक दिया' ऐसा कहा जाता है, पर वास्तवमें सूर्य नहीं
-ढका जाता, प्रत्युत नेत्र ढके जाते हैं, उसी प्रकार 'कामनाने
-ज्ञान-विज्ञानको ढक दिया' ऐसा कहा तो जाता है, पर वास्तवमें ज्ञान-विज्ञान
-ढके नहीं जाते, प्रत्युत बुद्धि ढकी जाती है।
+**'एनम् ज्ञानविज्ञाननाशनम्'--'ज्ञान'**पदका अर्थ शास्त्रीय ज्ञान भी लिया जाता है; जैसे--ब्राह्मणके स्वाभाविक कर्मोंके अन्तर्गत **'ज्ञानम्'**पद शास्त्रीय ज्ञानके लिये ही आया है। (गीता 18। 42)। परन्तु यहाँ प्रसङ्गके अनुसार 'ज्ञान' का अर्थ विवेक (कर्तव्य-अकर्तव्यको अलग-अलग जानना) लेना ही उचित प्रतीत होता है। **'विज्ञान'** पदका अर्थ विशेष ज्ञान अर्थात् तत्त्वज्ञान (अनुभव-ज्ञान, असली ज्ञान या बोध) है। विवेक और तत्त्वज्ञान--दोनों ही स्वतःसिद्ध हैं। तत्त्व-ज्ञानका अनुभव तो सबको नहीं है, पर विवेकका अनुभव सभीको है। मनुष्यमें यह विवेक विशेषरूपसे है। अर्जुनके प्रश्न-(मनुष्य न चाहता हुआ भी पाप क्यों करता है;) में आये **'अनिच्छन्नपि'** पदसे भी यही सिद्ध होता है कि मनुष्यमें विवेक है और इस विवेकसे ही वह पाप और पुण्य-दोनोंको जानता है और पाप नहीं करना चाहता। पाप न करनेकी इच्छा विवेकके बिना नहीं होती। परन्तु यह 'काम' उस विवेकको ढक देता है और उसको जाग्रत् नहीं होने देता। विवेक जाग्रत् होनेसे मनुष्य भविष्यपर अर्थात् परिणामपर दृष्टि रखकर ही सब कार्य करता है। परन्तु कामनासे विवेक ढक जानेके कारण परिणामकी ओर दृष्टि ही नहीं जाती। परिणामकी तरफ दृष्टि न जानेसे ही वह पाप करता है। इस प्रकार जिसका अनुभव सबको है उस विवेकको भी जब यहकाम जाग्रत् नहीं होने देता तब जिसका अनुभव सबको नहीं है उस तत्त्वज्ञानको तो जाग्रत् होने ही कैसे देगा इसलिये यहाँ 'काम' को ज्ञान (विवेक) और विज्ञान (बोध) दोनोंका नाश करनेवाला बताया गया है। वास्तवमें यहकाम ज्ञान और विज्ञानका नाश (अभाव) नहीं करता, प्रत्युत उन दोनोंको ढक देता है अर्थात् प्रकट नहीं होने देता। उन्हें ढक देनेको ही यहाँ उनका नाश करना कहा गया है। कारण कि ज्ञान-विज्ञानका कभी नाश होता ही नहीं। नाश तो वास्तवमें 'काम' का ही होता है। जिस प्रकार नेत्रोंके सामने बादल आनेपरबादलोंने सूर्यको ढक दिया' ऐसा कहा जाता है, पर वास्तवमें सूर्य नहीं ढका जाता, प्रत्युत नेत्र ढके जाते हैं, उसी प्रकार 'कामनाने ज्ञान-विज्ञानको ढक दिया' ऐसा कहा तो जाता है, पर वास्तवमें ज्ञान-विज्ञान ढके नहीं जाते, प्रत्युत बुद्धि ढकी जाती है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।3.41।। जैसा कि पहले भी कहा जा चुका है श्रीकृष्ण बिना पर्याप्त तर्क
-दिये किसी सत्य का प्रतिपादन मात्र नहीं करते। अब वे यहाँ भी युक्तियुक्त
-विवेचन के पश्चात् इन्द्रियों को वश में करने का उपदेश देते हैं जिसके
-सम्पादन से अन्तकरण में स्थित कामना को नष्ट किया जा सकता है। इच्छा को यहाँ
-पापी कहने का कारण यह है कि वह अपने स्थूल रूप में हमें अत्यन्त निम्न स्तर
-के जीवन को जीने के लिए विवश कर देती है। धुएँ के समान सात्त्विक इच्छा
-होने पर भी हमारा शुद्ध अनन्तस्वरूप पूर्णरूप से प्रगट नहीं हो पाता। अत
-सभी प्रकार की इच्छाएँ कमअधिक मात्रा में पापयुक्त ही कही गयी हैं।  
+॥3.41॥ जैसा कि पहले भी कहा जा चुका है श्रीकृष्ण बिना पर्याप्त तर्क दिये किसी सत्य का प्रतिपादन मात्र नहीं करते। अब वे यहाँ भी युक्तियुक्त विवेचन के पश्चात् इन्द्रियों को वश में करने का उपदेश देते हैं जिसके सम्पादन से अन्तकरण में स्थित कामना को नष्ट किया जा सकता है। इच्छा को यहाँ पापी कहने का कारण यह है कि वह अपने स्थूल रूप में हमें अत्यन्त निम्न स्तर के जीवन को जीने के लिए विवश कर देती है। धुएँ के समान सात्त्विक इच्छा होने पर भी हमारा शुद्ध अनन्तस्वरूप पूर्णरूप से प्रगट नहीं हो पाता। अत सभी प्रकार की इच्छाएँ कमअधिक मात्रा में पापयुक्त ही कही गयी हैं।  
   
-चिकित्सक को किसी रोगी के लिए औषधि लिख देना सरल है परन्तु यदि वह औषधि
-आकाशपुष्प से बनायी जाती हो तो रोगी कभी स्वस्थ नहीं हो सकता इसी प्रकार
-गुरु का शिष्य को इन्द्रिय संयम का उपदेश देना तो सरल है परन्तु जब तक वे
-उसका कोई साधन नहीं बताते तब तक उनका उपदेश आकाश पुष्प से बनी औषधि के समान
-ही असम्भव समझा जायेगा। हम किस वस्तु का आश्रय लेकर इस इच्छा का त्याग करें
-इस प्रश्न का उत्तर है
+चिकित्सक को किसी रोगी के लिए औषधि लिख देना सरल है परन्तु यदि वह औषधि आकाशपुष्प से बनायी जाती हो तो रोगी कभी स्वस्थ नहीं हो सकता इसी प्रकार गुरु का शिष्य को इन्द्रिय संयम का उपदेश देना तो सरल है परन्तु जब तक वे उसका कोई साधन नहीं बताते तब तक उनका उपदेश आकाश पुष्प से बनी औषधि के समान ही असम्भव समझा जायेगा। हम किस वस्तु का आश्रय लेकर इस इच्छा का त्याग करें इस प्रश्न का उत्तर है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।3.41।। इसलिये, हे अर्जुन ! तुम पहले इन्द्रियों को वश में करके, ज्ञान
-और विज्ञान के नाशक इस कामरूप पापी को नष्ट करो।।
+॥3.41॥ इसलिये, हे अर्जुन ! तुम पहले इन्द्रियों को वश में करके, ज्ञान और विज्ञान के नाशक इस कामरूप पापी को नष्ट करो॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+इसलिये हे अर्जुन! तू पहले इन्द्रियोंको वशमें करके इस ज्ञान और विज्ञानका नाश करनेवाले[३] महान् पापी कामको अवश्य ही बलपूर्वक मार डाल॥४१॥  
+सम्बन्ध—पूर्वश्लोकमें इन्द्रियोंको वशमें करके कामरूप शत्रुको मारनेके लिये कहा गया। इसपर यह शंका होती है कि जब इन्द्रिय, मन और बुद्धिपर कामका अधिकार है और उनके द्वारा कामने जीवात्माको मोहित कर रखा है, तब ऐसी स्थितिमें वह इन्द्रियोंको वशमें करके कामको कैसे मार सकता है। इसपर कहते हैं—
+
+[३]:भगवान्के निर्गुण-निराकार तत्त्वके प्रभाव, माहात्म्य और रहस्यसे युक्त यथार्थ ज्ञानको ‘ज्ञान’ तथा सगुण-निराकार और दिव्य साकार तत्त्वके लीला, रहस्य, गुण, महत्त्व और प्रभावसे युक्त यथार्थ ज्ञानको ‘विज्ञान’ कहते हैं। इस ज्ञान और विज्ञानकी यथार्थ प्राप्तिके लिये हृदयमें जो आकांक्षा उत्पन्न होती है, उसको यह महान् कामरूप शत्रु अपनी मोहिनी शक्तिके द्वारा नित्य-निरन्तर दबाता रहता है अर्थात् उस आकांक्षाकी जागृतिसे उत्पन्न ज्ञान-विज्ञानके साधनोंमें बाधा पहुँचाता रहता है, इसी कारण ये प्रकट नहीं हो पाते, इसीलिये कामको उनका नाश करनेवाला बतलाया गया है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥3.41॥ इसलिये, हे भरतर्षभ, सबसे पहले तुम अपनी इन्द्रीयों को नियमित करो और इस पापमयी, ज्ञान और विज्ञान का नाश करने वाली इच्छा का त्याग करो ॥
 </details>
 </details>
 

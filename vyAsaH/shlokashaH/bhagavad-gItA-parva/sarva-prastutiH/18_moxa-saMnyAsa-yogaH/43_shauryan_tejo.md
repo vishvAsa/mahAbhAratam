@@ -16,7 +16,7 @@ title = "43 शौर्यन् तेजो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/43_shauryan_tejo.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम्।  
 दानमीश्वरभावश्च क्षात्रं कर्म स्वभावजम्॥18.43॥
@@ -39,6 +39,7 @@ title = "43 शौर्यन् तेजो"
 ॥18.43॥ **शौर्यं** युद्धे निर्भय-प्रवेश-सामर्थ्यम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Valour' is the ability of plunging into a battle without fear.
@@ -55,6 +56,7 @@ title = "43 शौर्यन् तेजो"
 **तेजः** परैर् अनभिभवनीयता।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Invincibility' is the capacity to remain undefeated by others.
@@ -71,6 +73,7 @@ title = "43 शौर्यन् तेजो"
 **दाक्ष्यं** सर्व-क्रिया-निर्वृत्ति-सामर्थ्यम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Steadiness' is the capacity to complete a work that has been started despite obstacles. 'Adroitness' is the ability in executing all works.
@@ -86,6 +89,7 @@ title = "43 शौर्यन् तेजो"
 **युद्धे चाप्य् अपलायनं** युद्धे चात्म-मरण-निश्चये ऽप्य् अनिवर्तनम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Apalayana' is not fleeing in a battle though one is convinced of one's death.
@@ -101,6 +105,7 @@ title = "43 शौर्यन् तेजो"
 **दानम्** आत्मीयस्य द्रव्यस्य पर-स्वत्वापादन-पर्यन्तस् त्यागः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Generosity' is parting with one's own possessions to others even to its entirety.
@@ -111,6 +116,7 @@ title = "43 शौर्यन् तेजो"
 एतत् क्षत्रियस्य **स्वभावजं कर्म**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Lordliness' is the capacity to govern all others. This is the duty of a Ksatriya born of his inherent nature.
@@ -128,6 +134,23 @@ title = "43 शौर्यन् तेजो"
 <details><summary>Govindacharya</summary>
 
 ‘Bravery, fire, constancy, adroitness, and not retreating in battle, benevolence, and the nature to rule;—these are duties native to the Kshatriya.’
+
+Ṣauryam = Bravery = The intrepid plunging into conflict. Tejas = fire = The invincibility or irresistible front presented to others.
+
+Dhṛitiḥ = Constancy = The perseverent carrying through any enterprize despite difficulties or hindrances.
+
+Dākshyam = Adroitness = The ability in execution of all work.
+
+Apalāyanam = Not running away from battle, albeit one is convinced of his death.
+
+Dānam = Benevolence = The parting with one's own property for the benefit of others.
+
+Īśvarabhāva = Nature or capacity to govern others. All these are duties proper to a Kshatriya.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Heroism (fearlessness in jumping into a battle-field), invincibility (undefeated by others), steadfastness (to complete the job that is started in spite of many obstacles), adroitness (skill in executing an undertaken job) and not-running-away from a battle, generous giving for charity and maintaining lordliness (ability to govern people) are the ordained duties of those born with their inherent nature of Kshathriya-s.
 </details>
 </details>
 
@@ -146,47 +169,39 @@ title = "43 शौर्यन् तेजो"
 देय-द्रव्येषु मुक्त-हस्तता; **ईश्वर-भावश् च** ईश्वरस्य भावः;  
 प्रभु-शक्ति-प्रकटी-करणम् ईशितव्यान् प्रति; **  
 क्षात्रं कर्म** क्षत्रिय-जातेः विहितं कर्म क्षात्रं कर्म **स्वभाव-जम्**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.43॥ --,**शौर्यं** शूरस्य भावः; **तेजः** प्रागल्भ्यम्; **धृतिः** धारणम्; सर्वावस्थासु अनवसादः भवति यया धृत्या उत्तम्भितस्य; **दाक्ष्यं** दक्षस्य भावः; सहसा प्रत्युत्पन्नेषु कार्येषु अव्यामोहेन प्रवृत्तिः; **युद्धे चापि अपलायनम्** अपराङ्मुखीभावः शत्रुभ्यः; **दानं** देयद्रव्येषु मुक्तहस्तता; **ईश्वरभावश्च** ईश्वरस्य भावः; प्रभुशक्तिप्रकटीकरणम् ईशितव्यान् प्रति; **क्षात्रं कर्म** क्षत्रियजातेः विहितं कर्म क्षात्रं कर्म **स्वभावजम्**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.43 Svabhavajam, the natural; ksatra-karma, \[A variant reading is
-ksatram karma.-Tr.\] enjoined duties of the Ksatriyas, of the Ksatriya
-caste; are sauryam, heroism; tejah, boldness; dhrtih, fortitude, as is
-seen in the case of one who is not depressed under all circumstances,
-being sustained by doggedness; daksyam, capability engagement without
-confusion in duties which suddenly present them-selves; api ca, and
-also; apalayanam, not retreating; yuddhe, from battle, not fleeing from
-enemies; danam, generosity, being free in the distribution of gifts;
-isvarabhavah, lordliness, manifesting (exercising) rulership over those
-who have to be ruled.
+18.43 Svabhavajam, the natural; ksatra-karma, \[A variant reading is ksatram karma.-Tr.\] enjoined duties of the Ksatriyas, of the Ksatriya caste; are sauryam, heroism; tejah, boldness; dhrtih, fortitude, as is seen in the case of one who is not depressed under all circumstances, being sustained by doggedness; daksyam, capability engagement without confusion in duties which suddenly present them-selves; api ca, and also; apalayanam, not retreating; yuddhe, from battle, not fleeing from enemies; danam, generosity, being free in the distribution of gifts; isvarabhavah, lordliness, manifesting (exercising) rulership over those who have to be ruled.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.43॥ शौर्यशूरवीरता; तेज दूसरोंसे न दबनेका स्वभाव; धृति --
-धारणाशक्ति; जिस शक्तिसे उत्साहित हुए मनुष्यका सभी अवस्थाओंमें अनवसाद (
-नाश या शोकका अभाव ) होता है; दक्षता -- सहसा प्राप्त हुए बहुतसे
-कार्योंमें बिना घबड़ाहटके प्रवृत्त होनेका स्वभाव तथा युद्धमें न
-भागनाशत्रुको पीठ न दिखानेका भाव। दान -- देनेयोग्य पदार्थोंको खुले हाथ
-देनेका स्वभाव और ईश्वरभाव यानी जिनका शासन करना है; उनके प्रति प्रभुत्व
-प्रकट करना। ये सब क्षत्रियोंके कर्म अर्थात् क्षत्रियजातिके लिये विहित
-उनके स्वाभाविक कर्म हैं।
+॥18.43॥ शौर्यशूरवीरता; तेज दूसरोंसे न दबनेका स्वभाव; धृति -- धारणाशक्ति; जिस शक्तिसे उत्साहित हुए मनुष्यका सभी अवस्थाओंमें अनवसाद ( नाश या शोकका अभाव ) होता है; दक्षता -- सहसा प्राप्त हुए बहुतसे कार्योंमें बिना घबड़ाहटके प्रवृत्त होनेका स्वभाव तथा युद्धमें न भागनाशत्रुको पीठ न दिखानेका भाव। दान -- देनेयोग्य पदार्थोंको खुले हाथ देनेका स्वभाव और ईश्वरभाव यानी जिनका शासन करना है; उनके प्रति प्रभुत्व प्रकट करना। ये सब क्षत्रियोंके कर्म अर्थात् क्षत्रियजातिके लिये विहित उनके स्वाभाविक कर्म हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.43॥ शूरस्य भावो विक्रमो बलवत्तरान् अपि प्रहर्तुं प्रवृत्तिः;
-प्रागल्भ्यं परैर् अधर्षणीयत्वम्।  
-महत्याम् अपि विपदि देहेन्द्रियोत्तम्भनी
-चित्त-वृत्तिर् धृतिर् इति व्याचष्टे -- **सर्वावस्थास्व् इति।** दक्षस्य भावम् एव
-विभजते -- **सहसेति।** स्वभावस् तु पूर्ववत्।
+॥18.43॥ शूरस्य भावो विक्रमो बलवत्तरान् अपि प्रहर्तुं प्रवृत्तिः; प्रागल्भ्यं परैर् अधर्षणीयत्वम्। महत्याम् अपि विपदि देहेन्द्रियोत्तम्भनी चित्त-वृत्तिर् धृतिर् इति व्याचष्टे -- **सर्वावस्थास्व् इति।** दक्षस्य भावम् एव विभजते -- **सहसेति।** स्वभावस् तु पूर्ववत्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सूरऩुडैय तऩ्मै सौरियम्। तेजस् ऎऩ्बदु तुणिवु। त्रुदि ऎऩ्ऱाल् ताङ्गुगिऱसक्ति। अदऩाल् ऎन्द निलैयिलुम् अयर्न्दिडामल् इरुक्कुम् तऩ्मै। ताक्ष्यम् ऎऩ्ऱाल् सामर्त्ति यम्, सुऱुसुऱुप्पुत्तऩ्मै। नडुविल् ताऩाग वन्द कारियङ्गळिल् मोहमडैयामल् ऎडुत्त कारियत्तिल् ईडुबडुदल्। युत्तत्तिलुम् ऎदिरिगळैक् कण्डु पुऱमुदुगु काट्टि ओडामल् इरुत्तल्।
+
+ताऩम् ऎऩ्बदु मऱ्ऱवर्गळुक्कुक् कॊडुप्पदिल् पऱ्ऱु अऱ्ऱगैगळ् उडैयवऩाय् इरुत्तल्। ईस्वर पावम् ऎऩ्ऱाल् ऎवर्गळ् आळप्पडवेण्डियवर्गळो अवर्गळैक् कुऱित्तु आळुम्दऩ्मै।
+
+क्षत्तिरिय कर्मम् ऎऩ्ऱाल् क्षत्तिरिय जादिक्कु विदिक्कप्पट्ट कर्मा। अदु अवर्गळुडैय स्वबावमाऩ कर्मा।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -194,53 +209,35 @@ who have to be ruled.
 ॥18.43॥ शौर्यं पराक्रमः।  
 तेजः प्रागल्भ्यम्।  
 धृतिर्धैर्यं।  
-दाक्ष्यं
-युद्धे कौशलम् उत्साहो वा।  
+दाक्ष्यं युद्धे कौशलम् उत्साहो वा।  
 दानम् औदार्यम्।  
-ईश्वर-भावः उन्मार्ग-वर्तिनां
-नियमन-शक्तिः।  
+ईश्वर-भावः उन्मार्ग-वर्तिनां नियमन-शक्तिः।  
 एतत्क्षात्रं कर्म स्वभाव-जम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥18.43॥ ब्राह्मणस्य कर्मोदाहृत्य क्षत्रियस्य तद् आह।  
-शौर्य शूरस्य भावो
-विक्रमो बलवत्तरान् अपि प्रहर्तुं प्रवृत्तिः।  
-तेजः प्रागल्भ्यं
-परैर् अधर्षणीयत्वम्।  
-धृतिः धारणं यया धृत्यात्मिकया चित्त-वृत्त्या
-सर्वावस्थासु देहेन्द्रिय-संघातस्यानवसादो भवति।  
-दक्षस्य भावो दाक्ष्यं सहसा
-प्रत्य्-उपस्थितेषु कार्येषु अव्यामोहेन बोध-कौशल्यम्।  
-युद्धेचाप्यपलायनं
-शत्रुभ्यो ऽपराङ्गुखत्वं चकारात् पराङगुखस्याहननम्।  
-दानं देयेषु वस्तुषु
-मुक्त-हस्तता।  
-ईश्वर-भावश् च ईश्वरस्य भाव ईशितव्यान प्रति
-प्रभु-शक्ति-प्रकटी-करणम्।  
+शौर्य शूरस्य भावो विक्रमो बलवत्तरान् अपि प्रहर्तुं प्रवृत्तिः।  
+तेजः प्रागल्भ्यं परैर् अधर्षणीयत्वम्।  
+धृतिः धारणं यया धृत्यात्मिकया चित्त-वृत्त्या सर्वावस्थासु देहेन्द्रिय-संघातस्यानवसादो भवति।  
+दक्षस्य भावो दाक्ष्यं सहसा प्रत्य्-उपस्थितेषु कार्येषु अव्यामोहेन बोध-कौशल्यम्।  
+युद्धेचाप्यपलायनं शत्रुभ्यो ऽपराङ्गुखत्वं चकारात् पराङगुखस्याहननम्।  
+दानं देयेषु वस्तुषु मुक्त-हस्तता।  
+ईश्वर-भावश् च ईश्वरस्य भाव ईशितव्यान प्रति प्रभु-शक्ति-प्रकटी-करणम्।  
 अनुक्तसमुच्चयार्थश्चः।  
-क्षात्रं
-क्षत्रिय-जातेर् विहितं करम स्वभाव-जं स्वभाव-प्रभवेन सत्त्वोपसर्जनरजो-गुणेन
-प्रविभक्तमित्य् अर्थः।
+क्षात्रं क्षत्रिय-जातेर् विहितं करम स्वभाव-जं स्वभाव-प्रभवेन सत्त्वोपसर्जनरजो-गुणेन प्रविभक्तमित्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.43॥ क्षत्रियस्य गुण-स्वभाव–कृतानि कर्माण्याह -- शौर्यम् इति।  
-शौर्यं
-विक्रमो बलवत्तरान् अपि प्रहर्तुं प्रवृत्तिः।  
-तेजः प्रागल्भ्यं
-परैर् अधर्षणीयत्वम्।  
-धृतिर् महत्याम् अपि विपदि देहेन्द्रिय-संघातस्यानवसादः।
-दाक्ष्यं दक्ष-भावः सहसा प्रत्युत्पन्नेषु  
-कार्येष्व् अव्यामोहेन प्रवृत्तिः।
-युद्धे चाप्यपलायनमपराङ्मुखी-भावः।  
-दानमसंकोचेन वित्तेषु
-स्व-स्वत्व-परित्यागेन परस्वत्वापादनम्।  
-ईश्वर-भावः
-प्रजापालनार्थमीशितव्येष्व् अर्थेषु प्रभु-शक्ति-प्रकटी-करणं च क्षत्र-कर्म
-क्षत्रिय-जातेर् विहितं कर्म स्वभाव-जं सत्त्वोपसर्जनरजो-गुण-स्वभावजम्।
+शौर्यं विक्रमो बलवत्तरान् अपि प्रहर्तुं प्रवृत्तिः।  
+तेजः प्रागल्भ्यं परैर् अधर्षणीयत्वम्।  
+धृतिर् महत्याम् अपि विपदि देहेन्द्रिय-संघातस्यानवसादः। दाक्ष्यं दक्ष-भावः सहसा प्रत्युत्पन्नेषु  
+कार्येष्व् अव्यामोहेन प्रवृत्तिः। युद्धे चाप्यपलायनमपराङ्मुखी-भावः।  
+दानमसंकोचेन वित्तेषु स्व-स्वत्व-परित्यागेन परस्वत्वापादनम्।  
+ईश्वर-भावः प्रजापालनार्थमीशितव्येष्व् अर्थेषु प्रभु-शक्ति-प्रकटी-करणं च क्षत्र-कर्म क्षत्रिय-जातेर् विहितं कर्म स्वभाव-जं सत्त्वोपसर्जनरजो-गुण-स्वभावजम्।
 </details>
 
 <details><summary>रामरायः - ४३</summary>
@@ -261,6 +258,8 @@ who have to be ruled.
 <details><summary>Mahadeva Sastri</summary>
 
 Bravery, boldness, fortitude, promptness, not flying from battle, generosity and lordliness are the duties of the Kshatriyas, born of nature.
+
+Fortitude: that by which upheld one is not subject to depression under any circumstances whatever. Promptness: the performing, without confusion, of duties which present themselves quite unexpectedly and demand ready action. Not flying from battle: not turning away from the foes. Lordliness: exercise of ruling power over those who are to be ruled.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -293,6 +292,16 @@ Bravery, boldness, fortitude, promptness, not flying from battle, generosity and
 क्षात्रं क्षत्रिय-स्वभाव–जम् इत्यर्थः ।  
 वैश्य-शूद्रयोः कर्माचष्टे—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+शौर्यं युद्धे निर्भयप्रवृत्तिः, तेजः परैरनभिभवनीयता, धृतिर्महत्यामपि विपद्यनवसादः, दाक्ष्यं प्रत्युत्पन्नेषु कार्येष्वव्यामोहेन तत्तत्कार्यनिर्वर्तनम्, युद्धे चापलायनमात्ममरणनिश्चयेऽप्यनिवर्तनम्, दानं देयेषु मुक्तहस्तत्वम्, ईश्वरभावो लोकनियमनशक्तिश्च क्षात्रं क्षत्रियजातेर्विहितं कर्म सत्त्वोपसर्जनरजोरूपस्वभावगुणजम् ।  
+वैश्यशूद्रयोः स्वभावगुणकर्माण्याह—
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+शौर्यमिति । शौर्यं मरणनिर्भयत्वम् । तेजः प्रतापः । धृतिर्धैर्यम् । दाक्ष्यं निपुणता । अपलायनं शत्रूणामभिमुखावस्थानम् । दानं हिरण्यादेः पात्रे समर्पणम् । क्षत्रियस्येदं क्षात्रं, स्वभावजं प्रकृतिभवम् ।
 </details>
 </details>
 
@@ -314,63 +323,34 @@ Bravery, boldness, fortitude, promptness, not flying from battle, generosity and
 <details><summary>Subba Rau</summary>
 
 Dauntlessness, majesty, courage, skill (dexterity), and also not fleeing from battle, generosity, the quality of a ruler (the ruling character), form the Kshatriya's duty born of his own nature.
+
+V. Generosity: the tendency to give away what he possesses to the worthy. The ruling character: consists in dealing out punishment to those that violate order, &c. It is defined thus: To obtain wealth by dint of force, to inflict corporeal punishment, to punish the unruly and to confiscate their property, constitute the ruling character, which should not be claimed or exercised by those other than Kshatriyas. It should also be noted that the virtues enumerated of the Brâhmaṇa are also to be found in a less degree in the Kshatriya. There are exceptions of divine emperors in whom the Brahmana virtues exceeded those in the Brahmana. Similarly the virtues of the Kshatriya should in some degree be found in the Brahmana. (43.)
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+दानमीश्वरभावश्च इत्यत्र ईश्वरभावः समर्थत्वबुद्धिः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** क्षत्रियकर्मोच्यते– शौर्यमिति ॥ शौर्यम् अभीरुत्वं, तेजः शरीरगतं वर्चः, धृतिर् धैर्यं, दाक्ष्यं पाटवं, युद्धेऽप्यपलायनं च दानम् औदार्यम्, ईश्वरभावः
+
+‘प्रसह्य वित्ताहरणं शारीरो दण्ड एव च ।
+
+अशिष्याणां शासनं च तथैवार्थविनाशनम् । एष ईश्वरभावः स्यात्..’
+
+इति शास्त्रावेदितं प्रभुशक्तिप्रकटीकरणं क्षात्रं क्षत्रजातेर्विहितं स्वभावजं क्षत्रजात्यसाधारणं कर्म ॥ ४३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+शौर्यं पराक्रमः, बलवत्तरानपि प्रहर्तुं प्रवृत्तिः। तेजः प्रागल्भ्यम्। धृतिः महापद्यपि देहेन्द्रियानवसादः दाक्ष्यं सहसा प्रत्युत्पन्नेषु कार्येष्वप्यव्यामोहेन प्रवृत्तिः। युद्धे चाप्यपलायनम् अपराङ्मुखीभवः। दानं वित्तस्य स्वत्वत्यागपूर्वकपरत्वापादनम्। ईश्वरभावः प्रजापालने प्रभुशक्तिप्रकटीकरणम्। क्षात्रं कर्म क्षत्रियजातिविहितं स्वभावजं कर्म।
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
 
-ऽशौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम् .  
-दानमीश्वरभावश्च क्षत्रियेऽन्ये गुणा अपिऽ .. ४३ ..
-
-ऽक्षत्रियोनब्रह्मगुणो वैश्यः कृष्यादिजीवनः .  
-तत ऊनः शमाद्यैर्यः शुश्रूषुः शूद्र उच्यते ..  
-अधिकाश्चेद् गुणाः शूद्रे ब्रह्माणादिः स उच्यते .  
-ब्राह्मणोऽप्यल्पगुणकः शूद्र एवेति कीर्तितः .  
-नरोऽपि यो देवगुणो देवो ज्ञेयो नृतां गतः ..ऽ  
-इति च . ऽस्वकर्मणा तमभ्यर्च्यऽ इति वचनात् क्षत्रियादिष्वपि शमाद्यनुवृत्तिः ज्ञायते . न हिशमादिकं विना .स्याभितोऽर्चनं भवति . सम्यक् शमादिभिरर्चनं ह्यभ्यर्चनम् . न च शमादीन् विना सिद्धिं विन्दति . ऽयज्ञदानतपःकर्म न त्याज्यम्ऽ इत्युक्तत्वाच्च . ऽशमो मन्निष्ठता बुद्धेर्दम इन्द्रियनिग्रह इति भगवते . न च क्षतिरियादिभिरपि शौचतपःशमादिभिर्हीनैर्भवितव्यमिति तत्तद्धर्मेषूच्यते . युक्ता ह्येतैः सर्वगुणैर्जनकतलाधारादयः . अतो युद्धेऽप्यपलायनमैश्वर्यं च क्षत्रियस्य विशेषगुणौ . तौ च कृष्यादयो जीवानार्थं शूश्रूषा याजनंजीवनार्थं प्रतिग्रहश्चेत्येत एवान्येषां परधर्माः .  
-ऽशौर्यं तेजो धृतिर्दाक्ष्यं दानं च क्षत्रियेऽधिकाः .  
-तद्धीना ब्राह्मणे तस्माद्वैश्ये शूद्रे ततोऽल्पकाः ..  
-अध्यापनं च शूश्रूषा जीवनार्थमृते सताम् .  
-विप्रादिषु क्रमाज्ज्ञेयाः शूद्रस्याध्यापनं विना .  
-एते नैसर्गिका भावाः स्याद्भावोऽन्योऽपि च क्वचित् ..  
-बलाद्विरुद्धभावस्तु हेयः स्वाभाविकोऽपि यः .  
-अनिसर्गोऽपि हि शुभो वर्धनीयः प्रयत्नतः ..  
-याजनैश्वर्यपूर्वास्तु नान्यैः कार्याः शुभा अपि .  
-अपलायनं च शूद्राणां ब्रह्मक्षत्रार्थमिष्यते ..ऽ इति च .  
-ऽप्रसह्य वित्ताहरणं शारीरो दण्ड एव च .  
-अशिष्याणां शासनं च तथैवार्थविनाशनम् ..  
-एष ईश्वरभावः स्यान्न कार्यः क्षत्रियेतरैः .  
-सर्वे विधर्मिणः शास्याः क्षत्रियैर्यत्नतः सदा ..  
-अङ्गाद्याहानिकृद्दण्डः शिष्येषु ब्राह्मणादिभिः .  
-कार्यो देहेऽपि शिष्यश्च स्वामिना स्वेन वाऽर्पितः ..  
-पुत्रानुजादयः सर्वे शिष्या एव निसर्गतः .  
-गुरवश्चैव मित्राणि सखिसब्रह्मचारिणः ..  
-संबन्धिनश्च सर्वेऽपि तत्तद्योग्यतयाऽखिसैः .  
-शिक्षणीयेषु भावेषु शिक्षणीयाः प्रयत्नतः ..  
-उन्मादे बन्धनाद्यैर्वा ताडनं न गुरोः क्वचित् .  
-पापं चरन्तस्त्वन्येऽपि सर्वैर्दृष्टिपथं गताः .  
-शक्तितो वारणीयाः स्युर्देशकालानुसारतः ..  
-तदुत्तमविरोद्धारः सन्त्याज्या गुरवोऽपि तु .  
-यथाशक्त्यनुशास्यैव कालतोऽपि न चेच्छुभाः ..  
-विष्णौ परमभक्तस्तु न त्याज्यः शास्य एव च .  
-शिक्षयंश्च गुरून् शिष्यो गुरुवन्नैव शिक्षयेत् ..  
-गहान्तो नानुशास्याश्च विरुद्धाचरिता अपि .  
-यदि च स्वाधिकानां ते विरोधं नैव कुर्वते ..ऽ इत्यादि च .  
-ऽआपत्सु विप्रः क्षात्रं तु विशां वा धर्ममाचरेत् .  
-क्षात्रासिद्धौ न शूद्रस्तु विप्रक्षत्रिययोः क्वचित् ..  
-क्षत्रियो ब्राह्ममापत्सु तदापत्सु विशामपि .  
-क्षत्रियो विप्रधर्माऽपि नैव भैक्ष्याप्रतिग्रही ..  
-वैश्य आपत्सु शौद्रं तु धर्ममेकं न चापरम् .  
-शूद्र आपत्सु विड्‌धर्मा तदापत्सु च कारुकः ..  
-शूद्रस्तु वैश्यधर्माऽपि नैव वेदाक्षरो भवेत् .  
-अत्यापदि क्षत्रियोऽपि पादशुश्रूषणं विना ..  
-शौद्रधर्मं चरन् विप्रक्षत्रियेषु न दुष्यति .  
-येषु कर्मसु याच्यः स्यात् स्वामिनाऽपि न याचिता ..  
-शौद्राण्यपि स्वधर्मत्वे क्षत्रियस्यापदो यदि .  
-आत्मनश्चेद् बलाधिक्यं सानुबन्धादपि प्रभोः ..  
-धर्मार्थं सेवतोऽर्थार्थं विप्रधर्मादिकाद्वरः .  
-प्रभुणा याच्यवृत्तिस्तु विशेषेणापि धर्मभाक् ..  
-बाह्वोर्बलोऽधिको यः स्यात् क्षत्रियो विद्ययाऽधिकः .  
-विप्रो भागवतौ चैतौ सेशा लोकास्तयोरिमे ..ऽ इत्यादि व्यासस्मृतौ .. ४४-४८ ..
+'शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम् । दानमीश्वरभावश्च क्षत्रियेऽन्ये गुणा अपि' ॥ ४३ ॥
 </details>
 </details>
 
@@ -397,17 +377,12 @@ Dauntlessness, majesty, courage, skill (dexterity), and also not fleeing from ba
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.43॥ क्षत्ति्रयस्य तदाह -- शौर्यमिति। धृतिर्धैर्यमक्लैब्यमिति यावत्।
-युद्धे दाक्ष्यम्। ईश्वरभाव ऐश्वर्यम्।
+॥18.43॥ क्षत्ति्रयस्य तदाह -- शौर्यमिति। धृतिर्धैर्यमक्लैब्यमिति यावत्। युद्धे दाक्ष्यम्। ईश्वरभाव ऐश्वर्यम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.43॥ क्षत्ति्रयस्याऽऽह -- शौर्यमिति। शौर्यं पराक्रमः; तेजः
-प्रगल्भता; धृतिर्धैर्यं; दाक्ष्यं सर्वकर्मकौशलं; युद्धे चापि अपलायनं
-अपराङ्मुखता। अपिशब्देन सर्वत्राऽपलायनत्वं; चकारेण द्यूतादपीति। दानं
-दानशीलता; च पुनः ईश्वरभावः नियमनैकस्वभावत्वम्; एतत् क्षात्त्रं कर्म
-क्षत्ति्रयस्य स्वभावजं स्वस्वभावाज्जातं कर्म।
+॥18.43॥ क्षत्ति्रयस्याऽऽह -- शौर्यमिति। शौर्यं पराक्रमः; तेजः प्रगल्भता; धृतिर्धैर्यं; दाक्ष्यं सर्वकर्मकौशलं; युद्धे चापि अपलायनं अपराङ्मुखता। अपिशब्देन सर्वत्राऽपलायनत्वं; चकारेण द्यूतादपीति। दानं दानशीलता; च पुनः ईश्वरभावः नियमनैकस्वभावत्वम्; एतत् क्षात्त्रं कर्म क्षत्ति्रयस्य स्वभावजं स्वस्वभावाज्जातं कर्म।
 </details>
 </details>
 
@@ -417,10 +392,44 @@ Dauntlessness, majesty, courage, skill (dexterity), and also not fleeing from ba
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.43॥ क्षत्रियस्य स्वाभाविकानि कर्माण्याह **-- शौर्यमिति।** शौर्यं
-पराक्रमः; तेजः प्रागल्भ्यम्; धृतिर्धैर्यम्; दाक्ष्यं कौशलं; युद्धे
-चाप्यपलायनपराङ्मुखता; दानमौदार्यम्; ईश्वरभावो नियमनशक्तिः;
-एतत्क्षत्रियस्य स्वभावजं कर्म।
+॥18.43॥ क्षत्रियस्य स्वाभाविकानि कर्माण्याह **-- शौर्यमिति।** शौर्यं पराक्रमः; तेजः प्रागल्भ्यम्; धृतिर्धैर्यम्; दाक्ष्यं कौशलं; युद्धे चाप्यपलायनपराङ्मुखता; दानमौदार्यम्; ईश्वरभावो नियमनशक्तिः; एतत्क्षत्रियस्य स्वभावजं कर्म।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/43_shauryan_tejo.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+सत्त्वोपसर्जन-रजः-प्रधानानां क्षत्रियाणां कर्माह - शौर्यं पराक्रमः तेजः प्रागल्भ्यं धृतिर् धैर्यं ईश्वर-भावो लोक-नियन्तृत्वम् ॥४३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+क्षत्रियस्याह शौर्यम् इति । शौर्यं युद्धे निर्भया प्रवृत्तिः । तेजः परैर् अधृष्यत्वम् । धृतिर् महत्य् अपि सङ्कटे देहेन्द्रियानावसादः । दाक्ष्यं क्रिया-सिद्ध्-कौशलम् । युद्धे स्व-मृत्यु-निश्चये ऽप्य् अपलायनम् तत्रावैमुख्यम् । दानम् असङ्कोचएन स्व-वित्त-त्यागः । ईश्वर-भावः प्रजा-पालनार्थ ईशितव्येषु शासनातिगेषु प्रभुत्व-शक्ति-प्रकाशः । एतत् क्षत्रियस्य स्वाभाविकं कर्म ॥४३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/43_shauryan_tejo.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+क्षत्रियस्य स्वभावजं कर्माह-शौर्यमिति । शौर्यं पराक्रमः महत्तरानपि रिपून् हन्तुं निःशङ्कतया प्रवर्त्तनस्वभावत्वमित्यर्थः । तेजः परैरनभिभवयोग्यत्वे सति पराभिभवनसामर्थ्यं, धृतिः युद्धादिकर्म्मण्यारब्धे आपद्यपि अवसादशून्यत्वं, दाक्ष्यं सर्वक्रियासाधनचातुर्यं, युद्धे चाप्यपलायनं मरणे ज्ञातेऽपि परेभ्योऽपराङ्मुखत्वं, दानमर्थिभ्यस्तत्तदर्थत्यागः, ईश्वरभावः प्रजापालनार्थमुत्पथगामिनां नियमनसामर्थ्यम्, एतत् क्षात्रं क्षत्रियस्य स्वभावजं कर्म ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+शौर्यं शूरभावः । तेजस्साहजिकः प्रभावः । धृतिर्धैर्यम् । दाक्ष्यमपि दक्षता । युद्धे रणरङ्गे अपलायनमपराङ्मुखत्वम् । दानमीश्वरभावो नियन्त्रणमपि चेति इदमेव स्वभावजं क्षात्रकर्म क्षात्रियस्य कर्म प्रोक्तम् ॥  
+४३ ॥
+</details>
 
 </details>
 
@@ -436,8 +445,7 @@ Dauntlessness, majesty, courage, skill (dexterity), and also not fleeing from ba
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.43 The natural duties of the Ksatriyas are heroism, boldness,
-fortitude, capability, and also not retreating from battle, generosity and lordliness.
+18.43 The natural duties of the Ksatriyas are heroism, boldness, fortitude, capability, and also not retreating from battle, generosity and lordliness.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -457,20 +465,41 @@ fortitude, capability, and also not retreating from battle, generosity and lordl
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.43 शौर्यम् prowess; तेजः splendour; धृतः firmness; दाक्ष्यम्
-dexterity; युद्धे in battle; च and; अपि also; अपलायनम् not fleeing;
-दानम् generosity; ईश्वरभावः lordliness; च and; क्षात्रम् of Kshatriyas;
-कर्म action; स्वभावजम् born of nature.Commentary It is the first duty of Kshatriya (man of the warrior class or of royal blood) to be brave and chivalrous. Bravery is that sublime virtue through which one is naturally strong; vigorous and courageous. In the face of the most terrible calamity the mind will not be in the least perturbed. The Kshatriya is firm under any unfavourable or trying conditions or circumstances. He does not get the least depression of spirit even when he is in adverse circumstances. It is the skill by which the reason finds out its path amidst all untoward circumstances and eventually attains its goal. This is firmness; fortitude or courage.Dakshya Promptness He is able to decide rightly on the spot in matters that deman prompt attention doing without confusion; of duties which present themselves all of a sudden and demand prompt action.As the sunflower always turns its face towards the sun so does he always face his enemies. He will ever avoid turning his back to them on the field of battle. He is absolutely fearless. Just as a tree gives away its flowers and fruits freely to whoever desires them; as the jasmine sends out its sweet fragrace in every direction; so will a Kshatriya generously give to another whatever may be asked of him. His charity is boundless.Lordliness A Kshatriya king enjoys sovereignty over his subjects owing to the sure protection he grants them; exercises ruling power over his subjects who are to be ruled; and raises the rod of chastisement to punish the unrighteous or the wicked.
+18.43 शौर्यम् prowess; तेजः splendour; धृतः firmness; दाक्ष्यम् dexterity; युद्धे in battle; च and; अपि also; अपलायनम् not fleeing; दानम् generosity; ईश्वरभावः lordliness; च and; क्षात्रम् of Kshatriyas; कर्म action; स्वभावजम् born of nature.Commentary It is the first duty of Kshatriya (man of the warrior class or of royal blood) to be brave and chivalrous. Bravery is that sublime virtue through which one is naturally strong; vigorous and courageous. In the face of the most terrible calamity the mind will not be in the least perturbed. The Kshatriya is firm under any unfavourable or trying conditions or circumstances. He does not get the least depression of spirit even when he is in adverse circumstances. It is the skill by which the reason finds out its path amidst all untoward circumstances and eventually attains its goal. This is firmness; fortitude or courage.Dakshya Promptness He is able to decide rightly on the spot in matters that deman prompt attention doing without confusion; of duties which present themselves all of a sudden and demand prompt action.As the sunflower always turns its face towards the sun so does he always face his enemies. He will ever avoid turning his back to them on the field of battle. He is absolutely fearless. Just as a tree gives away its flowers and fruits freely to whoever desires them; as the jasmine sends out its sweet fragrace in every direction; so will a Kshatriya generously give to another whatever may be asked of him. His charity is boundless.Lordliness A Kshatriya king enjoys sovereignty over his subjects owing to the sure protection he grants them; exercises ruling power over his subjects who are to be ruled; and raises the rod of chastisement to punish the unrighteous or the wicked.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Heroism, boldness, firmness, dexterity, not fleeing from the battle, generosity and lordliness, are the duties of a Kshatriya born of his nature.
+
+The natural duties of a Kshatriya are being stated: Heroism etc. Heroism, valour; boldness, spiritedness; firmness, steadiness; dexterity, skilfulness; not fleeing from the battle, not turning away (from the enemy), generosity, liberality; lordliness, leadership—these are the duties of a Kshatriya born of his nature.
 </details>
 
 <details><summary>Telang</summary>
 
 Valour, glory, Courage, dexterity, not slinking away from battle, gifts, exercise of lordly power, this is the natural duty of Kshatriyas.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Agriculture, tending of cattle, and trade, are the natural duties of Vaisyas.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Prowess, boldness, fortitude, dexterity, and also not flying from battle, generosity and sovereignty are the duties of the Kshatriyas, born of (their own) nature.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Prowess, splendour, firmness, dexterity, and also not flying from battle, generosity, the nature of a ruler, are the Kshattriya duty[^178], born of his own nature.(43)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Prowess, splendour, firmness, dexterity, and also not flying from battle, generosity, the nature of a ruler, are the Kṣhattriya duty, born of his own nature. (43)
+
+** शौर्यं** prowess; **तेजः** splendour; **धृतिः** firmness; **दाक्ष्यं** dexterity; **युद्धे** in battle; **च** and; **अपि** also; **अपलायनम्** not fleeing; **दानं** gift; **ईश्वरभावः = ईश्वरस्य भावः** of a lord, the nature; च and; **क्षात्रं**belonging to the Kṣhattriya;**कर्म** action; **स्वभावजं** own-nature-born.
 </details>
 </details>
 
@@ -481,97 +510,50 @@ Valour, glory, Courage, dexterity, not slinking away from battle, gifts, exercis
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.43।। शूरवीरता, तेज, धैर्य, प्रजाके संचालन आदिकी विशेष चतुरता,
-युद्धमें कभी पीठ न दिखाना, दान करना और शासन करनेका भाव -- ये सबकेसब
-क्षत्रियके स्वाभाविक कर्म हैं।
+॥18.43॥ शूरवीरता, तेज, धैर्य, प्रजाके संचालन आदिकी विशेष चतुरता, युद्धमें कभी पीठ न दिखाना, दान करना और शासन करनेका भाव -- ये सबकेसब क्षत्रियके स्वाभाविक कर्म हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.43।।***व्याख्या --***  **शौर्यम् --** मनमें अपने धर्मका पालन
-करनेकी तत्परता हो; धर्ममय युद्ध **(टिप्पणी प₀ 928)** प्राप्त होनेपर
-युद्धमें चोट लगने; अङ्ग कट जाने; मर जाने आदिका किञ्चिन्मात्र भी भय न हो;
-घाव होनेपर भी मनमें प्रसन्नता और उत्साह रहे तथा सिर कटनेपर भी पहलेजैसे
-ही अस्त्रशस्त्र चलाता रहे; इसका नाम शौर्य है।**तेजः --** जिस प्रभाव या
-शक्तिके सामने पापीदुराचारी मनुष्य भी पाप; दुराचार करनेमें हिचकते हैं;
-जिसके सामने लोगोंकी मर्यादाविरुद्ध चलनेकी हिम्मत नहीं होती अर्थात् लोग
-स्वाभाविक ही मर्यादामें चलते हैं; उसका नाम तेज है।**धृतिः --**
-विपरीतसेविपरीत अवस्थामें भी अपने धर्मसे विचलित न होने और शत्रुओंके
-द्वारा धर्म तथा नीतिसे विरुद्ध अनुचित व्यवहारसे सताये जानेपर भी धर्म तथा
-नीतिविरुद्ध कार्य न करके धैर्यपूर्वक उसी मर्यादामें चलनेका नाम धृति
-है।**दाक्ष्यम् --** प्रजापर शासन करनेकी; प्रजाको यथायोग्य व्यवस्थित
-रखनेकी और उसका संचालन करनेकी विशेष योग्यता; चतुराईका नाम दाक्ष्य
-है।**युद्धे चाप्यपलायनम् --** युद्धमें कभी पीठ न दिखाना; मनमें कभी हार
-स्वीकार न करना; युद्ध छोड़कर कभी,न भागना -- यह युद्धमें अपलायन है।  
+॥18.43॥***व्याख्या --***  **शौर्यम् --** मनमें अपने धर्मका पालन करनेकी तत्परता हो; धर्ममय युद्ध **(टिप्पणी प॰ 928)** प्राप्त होनेपर युद्धमें चोट लगने; अङ्ग कट जाने; मर जाने आदिका किञ्चिन्मात्र भी भय न हो; घाव होनेपर भी मनमें प्रसन्नता और उत्साह रहे तथा सिर कटनेपर भी पहलेजैसे ही अस्त्रशस्त्र चलाता रहे; इसका नाम शौर्य है।**तेजः --** जिस प्रभाव या शक्तिके सामने पापीदुराचारी मनुष्य भी पाप; दुराचार करनेमें हिचकते हैं; जिसके सामने लोगोंकी मर्यादाविरुद्ध चलनेकी हिम्मत नहीं होती अर्थात् लोग स्वाभाविक ही मर्यादामें चलते हैं; उसका नाम तेज है।**धृतिः --** विपरीतसेविपरीत अवस्थामें भी अपने धर्मसे विचलित न होने और शत्रुओंके द्वारा धर्म तथा नीतिसे विरुद्ध अनुचित व्यवहारसे सताये जानेपर भी धर्म तथा नीतिविरुद्ध कार्य न करके धैर्यपूर्वक उसी मर्यादामें चलनेका नाम धृति है।**दाक्ष्यम् --** प्रजापर शासन करनेकी; प्रजाको यथायोग्य व्यवस्थित रखनेकी और उसका संचालन करनेकी विशेष योग्यता; चतुराईका नाम दाक्ष्य है।**युद्धे चाप्यपलायनम् --** युद्धमें कभी पीठ न दिखाना; मनमें कभी हार स्वीकार न करना; युद्ध छोड़कर कभी,न भागना -- यह युद्धमें अपलायन है।  
   
-**दानम् --** क्षत्रियलोग दान करते हैं तो देनेमें कमी नहीं रखते; बड़ी
-उदारतापूर्वक देते हैं। वर्तमानमें दानपुण्य करनेका स्वभाव वैश्योंमें
-देखनेमें आता है परन्तु वैश्य लोग देनेमें कसाकसी करते हैं अर्थात् इतनेसे
-ही काम चल जाय तो अधिक क्यों दिया जाय -- ऐसा द्रव्यका लोभ उनमें रहता है।
-द्रव्यका लोभ रहनेसे धर्मका पालन करनेमें बाधा आ जाती है; कमी आ जाती है;
-जिससे सात्त्विक दान (गीता 17। 20) देनेमें कठिनता पड़ती है। परन्तु
-क्षत्रियोंमें दानवीरता होती है। इसलिये यहाँ दान शब्द क्षत्रियोंके
-स्वभावमें आया है।**ईश्वरभावश्च --** क्षत्रियोंमें स्वाभाविक ही शासन
-करनेकी प्रवृत्ति होती है। लोगोंके नीति; धर्म और मर्यादाविरुद्ध आचरण
-देखनेपर उनके मनमें स्वाभाविक ही ऐसी बात आती है कि ये लोग ऐसा क्यों कर
-रहें हैं और उनको नीति; धर्मके अनुसार चलानेकी इच्छा होती है। अपने
-शासनद्वारा सबको अपनीअपनी मर्यादाके अनुसार चलानेका भाव रहता है। इस
-ईश्वरभावमें अभिमान नहीं होता क्योंकि क्षत्रियजातिमें नम्रता; सरलता आदि
-गुण देखनेमें आते हैं। **क्षात्रं कर्म स्वभावजम् --** जो मात्र प्रजाकी
-दुःखोंसे रक्षा करे; उसका नाम क्षत्रिय है -- **क्षतात् त्रायत इति
-क्षत्रियः।** उस क्षत्रियके जो स्वाभाविक कर्म हैं; वे क्षात्रकर्म कहलाते
-हैं।  
+**दानम् --** क्षत्रियलोग दान करते हैं तो देनेमें कमी नहीं रखते; बड़ी उदारतापूर्वक देते हैं। वर्तमानमें दानपुण्य करनेका स्वभाव वैश्योंमें देखनेमें आता है परन्तु वैश्य लोग देनेमें कसाकसी करते हैं अर्थात् इतनेसे ही काम चल जाय तो अधिक क्यों दिया जाय -- ऐसा द्रव्यका लोभ उनमें रहता है। द्रव्यका लोभ रहनेसे धर्मका पालन करनेमें बाधा आ जाती है; कमी आ जाती है; जिससे सात्त्विक दान (गीता 17। 20) देनेमें कठिनता पड़ती है। परन्तु क्षत्रियोंमें दानवीरता होती है। इसलिये यहाँ दान शब्द क्षत्रियोंके स्वभावमें आया है।**ईश्वरभावश्च --** क्षत्रियोंमें स्वाभाविक ही शासन करनेकी प्रवृत्ति होती है। लोगोंके नीति; धर्म और मर्यादाविरुद्ध आचरण देखनेपर उनके मनमें स्वाभाविक ही ऐसी बात आती है कि ये लोग ऐसा क्यों कर रहें हैं और उनको नीति; धर्मके अनुसार चलानेकी इच्छा होती है। अपने शासनद्वारा सबको अपनीअपनी मर्यादाके अनुसार चलानेका भाव रहता है। इस ईश्वरभावमें अभिमान नहीं होता क्योंकि क्षत्रियजातिमें नम्रता; सरलता आदि गुण देखनेमें आते हैं। **क्षात्रं कर्म स्वभावजम् --** जो मात्र प्रजाकी दुःखोंसे रक्षा करे; उसका नाम क्षत्रिय है -- **क्षतात् त्रायत इति क्षत्रियः।** उस क्षत्रियके जो स्वाभाविक कर्म हैं; वे क्षात्रकर्म कहलाते हैं।  
   
 ***सम्बन्ध --***  अब वैश्य और शूद्रके स्वाभाविक कर्म बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.43।। क्षत्रिय पुरुष में रजोगुण की प्रधानता होती है। यहाँ भगवान्
-श्रीकृष्ण; किसी क्षत्रिय कुल में जन्मे व्यक्ति को ही क्षत्रिय नहीं कहते
-हैं। एक सच्चे क्षत्रिय पुरुष में जो गुण होते हैं; उनकी ही यहाँ गणना की
-गयी है। गीता में वर्णों का विभाजन मनुष्य के आन्तरिक स्वभाव एवं बाह्य
-आचरण के आधार पर किया गया है। शौर्य तेज से सम्पन्न व्यक्ति ही प्रजा का
-पालन एवं शासन करने में समर्थ होता है। धृति अपने लक्ष्य को दृढ़ता से धारण
-करना धृति है। मार्ग में कितने ही विघ्नों के आने पर भी अपने पथ से विचलित
-न होने के लिए धैर्य की आवश्यकता होती है; जिसे ही धृति कहते हैं। दाक्ष्य
-अर्थात् दक्षता। सैनिक प्रशिक्षण की भाषा में इसे सावधान का आदेश कहा जाता
-है। दक्षता का अर्थ है प्राप्त परिस्थिति का तत्काल और यथार्थ मल्यांकन
-करने की क्षमता। इसमें निर्णय के अनुसार तत्काल उसे कार्यान्वित करने की
-क्षमता का भी समावेश है। एक सच्चे क्षत्रिय की दक्षता अन्य लोगों के लिए
-ईर्ष्या का विषय बन जाती है। युद्ध से अपलायन उपर्युक्त गुणों से सम्पन्न
-पुरुष जीवन संघर्षों में सहज ही अपनी पराजय स्वीकार नहीं कर लेता। यहाँ
-युद्ध शब्द का वाच्यार्थ ही नहीं लेना चाहिए। जीवन में जो भी कठिन
-परिस्थितियाँ उत्पन्न होती हैं; उन सबका साहस के साथ सामना करना यहाँ
-अभिप्रेत है। न्याय्य लक्ष्य के विरुद्ध खड़ी होने वाली परिस्थितियों से
-पलायन न करना क्षत्रिय का धर्म है। दान कोई भी शासन या राजा तभी लोकप्रिय
-बनता है; जब वह मुक्तहस्त से दान करता है। वर्तमान समय में भी सभी
-प्रजातान्त्रिक राज्यों की सरकारें अपने बजट में कुछ धन की मात्रा सुरक्षित
-रखती हैं; जिस पर किसी प्रकार का विवाद या मतदान नहीं होता। क्षत्रिय पुरुष
-के कृपण होने पर उसे अपने कार्य में सफलता नहीं मिल सकती; क्योंकि उसकी
-सफलता उसके मित्रों एवं समर्थकों की संख्या पर निर्भर करती है। एक
-न्यायप्रिय क्षत्रिय को दयापूर्वक असहाय लोगों की मुक्तहस्त से सहायता करनी
-चाहिए। ईश्वरभाव अपनी सार्मथ्य पर दृढ़विश्वास के बिना कोई भी पुरुष शासन
-नहीं कर सकता। प्रजा के नेता में इतना दृढ़ आत्मविश्वास होना चाहिए कि उसके
-विश्वास से अन्य दुर्बल हृदय के लोगों का भी आत्मविश्वास जागृत हो उठे। इस
-प्रकार का ईश्वर भाव एक क्षत्रिय के लिए आवश्यक गुण है। उसकी शक्तिशाली
-उपस्थिति से ही आसपास के वातावरण में विद्युत् शक्ति कासा संचार हो जाना
-चाहिए। मात्र मुकुट या राजवस्त्रों से ही कोई पुरुष राजा नहीं बन सकता।
-राजमुकुट; राजवस्त्र एवं राजसिंहासन को अपने योग्य शासन का चयन कर सकने की
-अद्भुत कला प्राप्त है। ईश्वरभाव क्षत्रिय का सबसे प्रमुख लक्षण
-है। उपर्युक्त आठ गुणों को क्षात्र कर्म कहा गया है। इसका अर्थ यह है कि एक
-क्षत्रिय पुरुष को इन गुणों को सम्पादित करके इन्हें धारण करना चाहिए।
-लौकिक सत्ता के धारक नेता अध्यात्म के पथ प्रदर्शक नहीं बन सकते। परन्तु एक
-सच्चे शासक में यह सूक्ष्म क्षमता होनी चाहिए कि वह आध्यात्मिक जीवन
-मूल्यों को अपनी शासन प्रणाली में सम्मिलित कर सके और राष्ट्र के विविध
-कार्यक्षेत्रों में उन्हें व्यवहारिक रूप प्रदान कर सके। अगले श्लोक में
-वैश्य और शूद्र के कर्म बताते हैं
+॥18.43॥ क्षत्रिय पुरुष में रजोगुण की प्रधानता होती है। यहाँ भगवान् श्रीकृष्ण; किसी क्षत्रिय कुल में जन्मे व्यक्ति को ही क्षत्रिय नहीं कहते हैं। एक सच्चे क्षत्रिय पुरुष में जो गुण होते हैं; उनकी ही यहाँ गणना की गयी है। गीता में वर्णों का विभाजन मनुष्य के आन्तरिक स्वभाव एवं बाह्य आचरण के आधार पर किया गया है। शौर्य तेज से सम्पन्न व्यक्ति ही प्रजा का पालन एवं शासन करने में समर्थ होता है। धृति अपने लक्ष्य को दृढ़ता से धारण करना धृति है। मार्ग में कितने ही विघ्नों के आने पर भी अपने पथ से विचलित न होने के लिए धैर्य की आवश्यकता होती है; जिसे ही धृति कहते हैं। दाक्ष्य अर्थात् दक्षता। सैनिक प्रशिक्षण की भाषा में इसे सावधान का आदेश कहा जाता है। दक्षता का अर्थ है प्राप्त परिस्थिति का तत्काल और यथार्थ मल्यांकन करने की क्षमता। इसमें निर्णय के अनुसार तत्काल उसे कार्यान्वित करने की क्षमता का भी समावेश है। एक सच्चे क्षत्रिय की दक्षता अन्य लोगों के लिए ईर्ष्या का विषय बन जाती है। युद्ध से अपलायन उपर्युक्त गुणों से सम्पन्न पुरुष जीवन संघर्षों में सहज ही अपनी पराजय स्वीकार नहीं कर लेता। यहाँ युद्ध शब्द का वाच्यार्थ ही नहीं लेना चाहिए। जीवन में जो भी कठिन परिस्थितियाँ उत्पन्न होती हैं; उन सबका साहस के साथ सामना करना यहाँ अभिप्रेत है। न्याय्य लक्ष्य के विरुद्ध खड़ी होने वाली परिस्थितियों से पलायन न करना क्षत्रिय का धर्म है। दान कोई भी शासन या राजा तभी लोकप्रिय बनता है; जब वह मुक्तहस्त से दान करता है। वर्तमान समय में भी सभी प्रजातान्त्रिक राज्यों की सरकारें अपने बजट में कुछ धन की मात्रा सुरक्षित रखती हैं; जिस पर किसी प्रकार का विवाद या मतदान नहीं होता। क्षत्रिय पुरुष के कृपण होने पर उसे अपने कार्य में सफलता नहीं मिल सकती; क्योंकि उसकी सफलता उसके मित्रों एवं समर्थकों की संख्या पर निर्भर करती है। एक न्यायप्रिय क्षत्रिय को दयापूर्वक असहाय लोगों की मुक्तहस्त से सहायता करनी चाहिए। ईश्वरभाव अपनी सार्मथ्य पर दृढ़विश्वास के बिना कोई भी पुरुष शासन नहीं कर सकता। प्रजा के नेता में इतना दृढ़ आत्मविश्वास होना चाहिए कि उसके विश्वास से अन्य दुर्बल हृदय के लोगों का भी आत्मविश्वास जागृत हो उठे। इस प्रकार का ईश्वर भाव एक क्षत्रिय के लिए आवश्यक गुण है। उसकी शक्तिशाली उपस्थिति से ही आसपास के वातावरण में विद्युत् शक्ति कासा संचार हो जाना चाहिए। मात्र मुकुट या राजवस्त्रों से ही कोई पुरुष राजा नहीं बन सकता। राजमुकुट; राजवस्त्र एवं राजसिंहासन को अपने योग्य शासन का चयन कर सकने की अद्भुत कला प्राप्त है। ईश्वरभाव क्षत्रिय का सबसे प्रमुख लक्षण है। उपर्युक्त आठ गुणों को क्षात्र कर्म कहा गया है। इसका अर्थ यह है कि एक क्षत्रिय पुरुष को इन गुणों को सम्पादित करके इन्हें धारण करना चाहिए। लौकिक सत्ता के धारक नेता अध्यात्म के पथ प्रदर्शक नहीं बन सकते। परन्तु एक सच्चे शासक में यह सूक्ष्म क्षमता होनी चाहिए कि वह आध्यात्मिक जीवन मूल्यों को अपनी शासन प्रणाली में सम्मिलित कर सके और राष्ट्र के विविध कार्यक्षेत्रों में उन्हें व्यवहारिक रूप प्रदान कर सके। अगले श्लोक में वैश्य और शूद्र के कर्म बताते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.43।। शौर्य, तेज, धृति, दाक्ष्य (दक्षता), युद्ध से पलायन न करना, दान
-और ईश्वर भाव (स्वामी भाव) - ये सब क्षत्रिय के स्वाभाविक कर्म हैं।।
+॥18.43॥ शौर्य, तेज, धृति, दाक्ष्य (दक्षता), युद्ध से पलायन न करना, दान और ईश्वर भाव (स्वामी भाव) - ये सब क्षत्रिय के स्वाभाविक कर्म हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+शूरवीरता[११], तेज[१२], धैर्य[१३], चतुरता[१४] और युद्धमें न भागना[१], दान देना और स्वामिभाव[२]—ये सब-के-सब ही क्षत्रियके स्वाभाविक कर्म हैं[३]॥४३॥
+
+[१]:युद्ध करते समय भारी-से-भारी संकट आ पड़नेपर भी पीठ न दिखलाना, हर हालतमें न्यायपूर्वक सामना करके अपनी शक्तिका प्रयोग करते रहना और प्राणोंकी परवा न करके युद्धमें डटे रहना ही ‘युद्धमें न भागना’ है। इसी धर्मको ध्यानमें रखते हुए वीर बालक अभिमन्युने छः महारथियोंसे अकेले युद्ध करके प्राण दे दिये, किंतु शस्त्र नहीं छोड़े (महा०, द्रोण० ४९।२२)।
+
+[११]:बड़े-से-बड़ा बलवान् शत्रुका न्याययुक्त सामना करनेमें भय न करना तथा न्याययुक्त युद्ध करनेके लिये सदा ही उत्साहित रहना और युद्धके समय साहसपूर्वक गम्भीरतासे लड़ते रहना ‘शूरवीरता’ है। भीष्मपितामहका जीवन इसका ज्वलन्त उदाहरण है।
+
+[१२]:जिस शक्तिके प्रभावसे मनुष्य दूसरोंका दबाव मानकर किसी भी कर्तव्यपालनसे कभी विमुख नहीं होता और दूसरे लोग न्यायके और उसके प्रतिकूल व्यवहार करनेमें डरते रहते हैं, उस शक्तिका नाम ‘तेज’ है। इसीको प्रताप और प्रभाव भी कहते हैं।
+
+[१३]:बड़े-से-बड़ा संकट उपस्थित हो जानेपर—युद्धस्थलमें शरीरपर भारी-से-भारी चोट लग जानेपर, अपने पुत्र पौत्रादिके मर जानेपर, सर्वस्वका नाश हो जानेपर या इसी तरह अन्य किसी प्रकारकी भारी-से-भारी विपत्ति आ पड़नेपर भी व्याकुल न होना और अपने कर्तव्यपालनसे कभी विचलित न होकर न्यायानुकूल कर्तव्यपालनमें संलग्न रहना—इसीका नाम ‘धैर्य’ है।
+
+[१४]:परस्पर झगड़ा करनेवालोंका न्याय करनेमें, अपने कर्तव्यका निर्णय और पालन करनेमें, युद्ध करनेमें तथा मित्र, वैरी और मध्यस्थोंके साथ यथायोग्य व्यवहार करने आदिमें जो कुशलता है, उसीका नाम ‘चतुरता’ है।
+
+[२]:शासनके द्वारा लोगोंको अन्यायाचरणसे रोककर सदाचारमें प्रवृत्त करना, दुराचारियोंको दण्ड देना, लोगोंसे अपनी आज्ञाका न्याययुक्त पालन करवाना तथा समस्त प्रजाका हित सोचकर निःस्वार्थभावसे प्रेमपूर्वक पुत्रकी भाँति उसकी रक्षा और पालन-पोषण करना—‘स्वामिभाव’ है।
+
+[३]:उपर्युक्त कर्मोंमें क्षत्रियोंकी स्वाभाविक प्रवृत्ति होती है, इनका पालन करनेमें उन्हें किसी प्रकारकी कठिनाई नहीं होती। इन कर्मोंमें भी जो धृति, दान आदि सामान्य धर्म हैं, उनमें सबका अधिकार होनेके कारण वे अन्य वर्णवालोंके लिये अधर्म या परधर्म नहीं हैं; किंतु वे उनके स्वाभाविक कर्म नहीं हैं। इसी कारण वे उनके लिये प्रयत्नसाध्य हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.43॥ शौर्य, तेज, स्थिरता, दक्षता, युद्ध में पीठ न दिखाना, दान, स्वामी भाव - यह सब एक क्षत्रीय के स्वभाविक कर्म हैं ।
 </details>
 </details>
 

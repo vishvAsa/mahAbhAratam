@@ -18,7 +18,7 @@ title = "15 पश्यामि देवांस्तव"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/15_pashyAmi_devAMsta.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अर्जुन उवाच  
 पश्यामि देवांस्तव देव देहे  
@@ -48,6 +48,7 @@ title = "15 पश्यामि देवांस्तव"
 तथा **ब्रह्माणं** चतुर्-मुखम् अण्डाधिपतिम्;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Arjuna said O Lord! I behold in Your body all gods and all classes of living beings as also Brahma, the four-faced ruler of the cosmic egg.
@@ -57,6 +58,7 @@ Arjuna said O Lord! I behold in Your body all gods and all classes of living bei
 तथा **ईशं कमलासनस्थं** कमलासने ब्रह्मणि स्थितम् ईशं तन्-मते ऽवस्थितं
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 So too Siva (Isa) who is seated in the lotus-seated Brahma, meaning that Siva abides by the directions of Brahma.
@@ -67,6 +69,7 @@ So too Siva (Isa) who is seated in the lotus-seated Brahma, meaning that Siva ab
 **उरगांश् च** वासुकि-तक्षकादीन् **दीप्तान्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 So also all the seers of whom the divine seers are the foremost; and lustrous snakes like Vasuki, Taksaka etc.
@@ -82,6 +85,12 @@ So also all the seers of whom the divine seers are the foremost; and lustrous sn
 <details><summary>Govindacharya</summary>
 
 'I see, Lord! all the Gods in Thy Frame, and likewise all the diverse hosts of beings; Brahmā, and Īśa who is seated in Brahmā; all the Rishis and all the shining races of serpents'.
+
+Then did Arjuna perceiving the Lord Divine,—in a nook of whose Frame, upheld by Him, lay the whole marvellous Kosmos,— the Deva, the all-Wielder, and Container of all the wonderful countless glorious qualities such as wisdom etc,—became petrified with astonishment, his hairs bristling with transport of joy. And like an inanimate rod, fell prostrate, head bowed down; and with palms clasped, exclaimed:
+
+O Deva! In Thy Body, I do see all the gods; and similarly the several classes of creatures; similarly Brahmā, the four-faced ruler of the mundane egg (Brahmāṇḍa) similarly Īṣa or Śiva who is seated in Kamalāsana[^gov_11_15_1], (lotusseated) or Brahmā, meaning that Ṣiva is under the control of (his father) Brahmā; similarly all the Devarshis and other Ṛishis, and all the shining races of serpents, Vāsuki, Ṭakshaka etc..
+
+[^gov_11_15_1]: Vishṇu's navel is the lotus. Brahmā is born there. Hence he is called Kamalāsana or lotus-seated, vide Nāmalingānuśāsana I-17. Śiva is born from Brahmā. So he is said to be Kamalāsanastha or he who is seat-
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -199,6 +208,13 @@ give the meaning of Rudra for ईश but chaturmukha who rules over everyone. In
 
 Bhashya is unique in interpreting this sloka.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna said: “O Supreme Lord Sri-Krishna! I could see all the gods and all the different hosts of beings in Your Divine Body. I see Brahma, Sankara (iiSa) who is in Brahma, all the Sages and all the Divine Snakes.
+
+(There are 330 Million gods and goddesses and among them 33 gods are very famous – the 12 Aadhithya-s, 11 Rudhra-s, 8 Vasu-s and 2 ASwin-s. The Four-Faced Brahma, who is created by Lord Sriman-Narayana, is the Creator of all the other beings, and he is the husband of Saraswathi. Sankara in Brahma means that Sankara who is abiding by the directions of Brahma, who created him from the centre of his eye-brows, after creating the 4 Kumaara-s. The Divine snakes are Vaasuki, Thakshaka etc..,).
+</details>
 </details>
 
 </div>
@@ -217,105 +233,71 @@ Bhashya is unique in interpreting this sloka.
 **ब्रह्माणं** चतुर्मुखम् **ईशम्** ईशितारं प्रजानां **कमलासनस्थं** पृथिवी-पद्म-मध्ये मेरु-कर्णिकासन-स्थम् इत्यर्थः;  
 **ऋषींश्च** वसिष्ठादीन् **सर्वान्;  
 उरगांश्च** वासुकिप्रभृतीन् **दिव्यान्** दिवि भवान्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.15॥ --
-
-**पश्यामि** उपलभे हे **देव;  
-तव देहे देवान् सर्वान्;  
-तथा भूतविशेषसंघान्** भूतविशेषाणां स्थावरजङ्गमानां नानासंस्थान-विशेषाणां संघाः भूतविशेषसंघाः तान्;  
-किञ्च --  
-**ब्रह्माणं** चतुर्मुखम् **ईशम्** ईशितारं प्रजानां **कमलासनस्थं** पृथिवी-पद्म-मध्ये मेरु-कर्णिकासन-स्थम् इत्यर्थः;  
-**ऋषींश्च** वसिष्ठादीन् **सर्वान्;  
-उरगांश्च** वासुकिप्रभृतीन् **दिव्यान्** दिवि भवान्॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.15 Deva, O God; pasyami, I see, perceive; tava dehe, in Your body;
-sarvan, all; the devan, gods; tatha, as also; bhuta-visesa-sanghan,
-hosts of (various) classes of beings, groups of moving and non-moving
-living things having different shapes; and besides, brahmanam, Brahma,
-with four faces; isam, the Ruler of creatures; kamalasana-stham, sitting
-on a lotus seat, i.e. sitting on Mount Meru which forms the pericarp of
-the lotus that is the earth; and sarvan, all; the divyan, heavenly;
-rsin, sages-Vasistha and others; and (the heavenly) uragan,
-serpents-Vasuki and others.
+11.15 Deva, O God; pasyami, I see, perceive; tava dehe, in Your body; sarvan, all; the devan, gods; tatha, as also; bhuta-visesa-sanghan, hosts of (various) classes of beings, groups of moving and non-moving living things having different shapes; and besides, brahmanam, Brahma, with four faces; isam, the Ruler of creatures; kamalasana-stham, sitting on a lotus seat, i.e. sitting on Mount Meru which forms the pericarp of the lotus that is the earth; and sarvan, all; the divyan, heavenly; rsin, sages-Vasistha and others; and (the heavenly) uragan, serpents-Vasuki and others.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.15॥ जो विश्वरूप आपने मुझे दिखलाया है उसे मैं किस प्रकार देख रहा हूँ
--- ऐसा अपना अनुभव प्रकट करता हुआ अर्जुन बोला --, हे देव मैं आपके शरीरमें
-समस्त देवोंको तथा स्थावरजङ्गमरूप नाना प्रकारकी विभक्त आकृतिवाले  
+॥11.15॥ जो विश्वरूप आपने मुझे दिखलाया है उसे मैं किस प्रकार देख रहा हूँ -- ऐसा अपना अनुभव प्रकट करता हुआ अर्जुन बोला --, हे देव मैं आपके शरीरमें समस्त देवोंको तथा स्थावरजङ्गमरूप नाना प्रकारकी विभक्त आकृतिवाले  
 समस्त भूतविशेषोंके समूहोंको  
-एवं कमलासनपर विराजमान अर्थात् पृथ्वीरूप कमलमें
-सुमेरुरूप कर्णिकापर बैठे हुए प्रजाके शासनकर्ता चतुर्मुख ब्रह्माको;  
-वसिष्ठादि ऋषियोंको और वासुकि प्रभृति समस्त दिव्य अर्थात् देवलोकमें
-होनेवाले सर्पोंको देख रहा हूँ।
+एवं कमलासनपर विराजमान अर्थात् पृथ्वीरूप कमलमें सुमेरुरूप कर्णिकापर बैठे हुए प्रजाके शासनकर्ता चतुर्मुख ब्रह्माको;  
+वसिष्ठादि ऋषियोंको और वासुकि प्रभृति समस्त दिव्य अर्थात् देवलोकमें होनेवाले सर्पोंको देख रहा हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.15॥ कथं भगवन्तं प्रत्यर्जुनो भाषितवान् इति पृच्छति -- **कथम् इति।**
-तत्प्रश्नमपेक्षितं पूरयन्नवतारयति -- **यत्त्वयेति।** भूत-विशेष-सङ्घेषु
-देवानाम् अन्तर्भावे ऽपि पृथक्-करणम् उत्कर्षात्।  
-ब्रह्मणः सर्व-देवतात्मत्वे ऽपि
-तेभ्यो भेद-कथनं तद् उत्पादकत्वाद् इति मत्वाह -- **किञ्चेति।** ऋषीणामुर-गाणां च
-किंचिद् वैषम्यात् पृथक्त्वम्।  
-दिव्यानित्युभयेषां विशेषणम्।
+॥11.15॥ कथं भगवन्तं प्रत्यर्जुनो भाषितवान् इति पृच्छति -- **कथम् इति।** तत्प्रश्नमपेक्षितं पूरयन्नवतारयति -- **यत्त्वयेति।** भूत-विशेष-सङ्घेषु देवानाम् अन्तर्भावे ऽपि पृथक्-करणम् उत्कर्षात्। ब्रह्मणः सर्व-देवतात्मत्वे ऽपि तेभ्यो भेद-कथनं तद् उत्पादकत्वाद् इति मत्वाह -- **किञ्चेति।** ऋषीणामुर-गाणां च किंचिद् वैषम्यात् पृथक्त्वम्। दिव्यानित्युभयेषां विशेषणम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे तेवऩे! नाऩ् तङ्गळुडैय सरीरत्तिल् ऎल्ला तेवर्गळैयुम्, अव्वाऱेस्तावर जङ्गमरूबमाऩ अनेगविद वडिवङ् गळै उडैय ऎल्ला पूद विसेषङ्गळिल् समूहत्तैयुम्, मेलुम् पिरुदिवि रूबमाऩ तामरैयिल्, तामरैक्कऩियागिय सुमेरुविल् वीऱ्ऱिरुप्पवरुम्, पिरजैगळै आळुबवरुमागिय नाऩ्मुगप् पिरह्म् मावैयुम्, वसिष्टर् मुदलिय रिषिगळैयुम् तेवलोगत्तिल् इरुक्कुम् वासुगि मुदल् ऎल्ला सर्प्पङ्गळैयुम् पार्क्किऱेऩ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥11.15॥ देवानाद् इत्यादीन्।  
-भूत-विशेषाश् चतुर्-विधा जरा-युजादयस्तेषां
-संघान् समूहान्।  
+भूत-विशेषाश् चतुर्-विधा जरा-युजादयस्तेषां संघान् समूहान्।  
 ब्रह्माणं चतुर्-मुखम्।  
 ईशमीशितारम्।  
-कमलासनस्थमित्य् अनेन
-दूर-दर्शनम् उक्तम्।  
+कमलासनस्थमित्य् अनेन दूर-दर्शनम् उक्तम्।  
 उरगान् पाताल-स्थाननन्तादीन्।  
-दिव्यान् कैलासादौ
-स्थितान् वासुकि-प्रमुखान्।  
+दिव्यान् कैलासादौ स्थितान् वासुकि-प्रमुखान्।  
 एतेन व्यवहित-दर्शनम् उक्तम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥11.15॥ स्वानुभवमाविष्कुर्वन्नर्जुन उवाच।  
-हे देव; तव देहे
-देवानिन्द्रादीन् सर्वान् पश्यामि।  
+हे देव; तव देहे देवानिन्द्रादीन् सर्वान् पश्यामि।  
 तथा भूत-विशेषाणां समूहान् पश्यामि।  
-किंच
-ब्रह्माणं प्रजानां नियन्तरां पद्मासनस्थं ऋषींश्च वसिष्ठादीन्
-सर्वानुरगांश्च वासुकि-प्रभृतीन् दिव्यान पश्यामीति सर्वत्र संबन्धनीयम्।
-देवादीनां भूत-विशेषान्तत्वे ऽपि तेषामुत्कर्षात् पृथग् उपादानम्।  
-ब्रह्मणो
-देवत्वे ऽपि तज्-जनकत्वात् पृथग्-ग्रहणम्।
+किंच ब्रह्माणं प्रजानां नियन्तरां पद्मासनस्थं ऋषींश्च वसिष्ठादीन् सर्वानुरगांश्च वासुकि-प्रभृतीन् दिव्यान पश्यामीति सर्वत्र संबन्धनीयम्। देवादीनां भूत-विशेषान्तत्वे ऽपि तेषामुत्कर्षात् पृथग् उपादानम्।  
+ब्रह्मणो देवत्वे ऽपि तज्-जनकत्वात् पृथग्-ग्रहणम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.15॥ यद् भगवता दर्शितं विश्वरूपं तद् भगवद्-दत्तेन दिव्येन चक्षुषा
-सर्व-लोकादृश्यम् अपि पश्याम्य् अहो मम  
-भाग्य प्रकर्ष इति स्वानुभवमाविष्कुर् वन्
-अर्जुन उवाच -- पश्यामीति।  
+॥11.15॥ यद् भगवता दर्शितं विश्वरूपं तद् भगवद्-दत्तेन दिव्येन चक्षुषा सर्व-लोकादृश्यम् अपि पश्याम्य् अहो मम  
+भाग्य प्रकर्ष इति स्वानुभवमाविष्कुर् वन् अर्जुन उवाच -- पश्यामीति।  
 पश्यामि चाक्षुष-ज्ञान-विषयी-करोमि।  
-हे देव; तव
-देहे विश्वरूपे देवान् वस्वादीन् सर्वान्।  
-तथा भूत-विशेषाणां स्थावराणां
-जङ्गमानां च नाना-संस्थानानां संघान् समूहान्।  
-तथा ब्रह्माणं
-चतुर्-मुखम् ईशम् ईशितारं सर्वेषां कमलासनस्थं पृथिवी-पद्म-मध्ये
-मेरु-कर्णिकासनस्थं; भगवन्-नाभिकमलासनस्थमिति वा।  
-तथा ऋषींश्च
-सर्वान् वसिष्ठादीन् ब्रह्म-पुत्रान्।  
-उरगांश् च
-दिव्यान-प्राकृतान् वासुकि-प्रभृतीन् पश्यामीति सर्वत्रान्वयः।
+हे देव; तव देहे विश्वरूपे देवान् वस्वादीन् सर्वान्।  
+तथा भूत-विशेषाणां स्थावराणां जङ्गमानां च नाना-संस्थानानां संघान् समूहान्।  
+तथा ब्रह्माणं चतुर्-मुखम् ईशम् ईशितारं सर्वेषां कमलासनस्थं पृथिवी-पद्म-मध्ये मेरु-कर्णिकासनस्थं; भगवन्-नाभिकमलासनस्थमिति वा।  
+तथा ऋषींश्च सर्वान् वसिष्ठादीन् ब्रह्म-पुत्रान्।  
+उरगांश् च दिव्यान-प्राकृतान् वासुकि-प्रभृतीन् पश्यामीति सर्वत्रान्वयः।
 </details>
 
 <details><summary>रामरायः - १५</summary>
@@ -366,6 +348,8 @@ serpents-Vasuki and others.
 <details><summary>Mahadeva Sastri</summary>
 
 I see all the Gods, O God, in Thy body, as also hosts of various classes of beings: Brahmâ, the Lord, seated on the lotus-seat, and all Ṛishis and heavenly serpents.
+
+Various classes of beings: both animate and inanimate, and of various forms. Brahmá: the Four-faced, the Lord of creatures. He is seated in the centre of the Earth-Lotus, on the Meru which forms the cup or seed-vessel as it were of the Earth-Lotus. Rishis: such as Vasishtha. Serpents: such as Vásuki.
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -378,6 +362,22 @@ I see all the Gods, O God, in Thy body, as also hosts of various classes of bein
 नाभि-कमलासनस्थमिति वा युगपत् पश्यामि ।  
 यद् एक-देशे सर्वम् इदं दृष्टं तं देवं वर्णयति—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+किञ्च-दिव्यमाल्याम्बरधरं दिव्यानि अप्राकृतानि माल्यानि पुष्पाणि अम्बराणि वस्त्राणि च ध्रियन्ते येन ईश्वरेण तम्, दिव्यगन्धानुलेपनम् दिव्यं गन्धानुलेपनं यस्य तम्, सर्वाश्चर्यमयं सर्वाश्चर्यप्रायं सर्वाश्चर्यप्रचुरम्, अनन्तं नास्ति अन्तो यस्य तम्, अपरिच्छेदम्, विश्वतोमुखं सर्वतो मुखं विश्वतः सर्वतः मुखानि यस्य तम्, सर्वभूतात्मत्वात् । देवम् ईश्वरम्, ऽपार्थाय दर्शयामासेति पूर्वेण संबन्धः । ऽअर्जुनो ददर्श इति वा अध्याह्रियतेऽ इति भाष्यम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे देव, तव देहे सर्वान्देवानादित्यादीन्पश्यामि; सर्वान्भूतविशेषाणां स्थावरजङ्गमात्मकानां संघांश्च पश्यामि; तथा सर्वानृषीन्वसिष्ठादीन् सर्वानुरगान्वासुकिप्रभृतींश्च पश्यामि । एतेषां सर्वेषामीशमीडितारं कमलासनस्थं पृथिवीपद्ममध्ये मेरुकर्णिकासनस्थं भगवन्नाभिकमलासनस्थमिति वा; एवंभूतं ब्रह्माणं चतुर्मुखं च पश्यामि ।  
+किं च,
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ति क्रीडयतीति देवः तत्संबुद्धौ हे देव ! अहं तव सर्वरूपस्य देहे विश्वरूपाख्ये देहे सर्वान् यथासंख्याकान् देवान् अधिकारिणः पश्यामि । तथा भूतविशेषसंघान् भूतानां विशेषाः चराचरनिवेशाः भूतविशेषाः भूतविशेषाणां संघाः समुदायाः तान् पश्यामि । तथा ब्रह्माणं चतुर्वक्त्रं चेत्यपरं ईशं कर्पूरधवलं उमापतिं पश्यामि । कथंभूतं ब्रह्माणम् । कमलासनस्थं कमलस्य आसनं कमलासनं कमलासने तिष्ठतीति कमलासनस्थः तं त्वन्नाभिलोकपद्मस्थम्। तथा सर्वान् समस्तान् ऋषीन् वसिष्ठादीन् तथा दिव्यान् प्रभावातिशयान् उरगान् उरसा वक्षःस्थलेन गच्छंति ते उरगाः तान् वासुकिप्रमुखान् पश्यामि ।  
+किं देवादीनेव पश्यसि ? इति चेन्न । किं तु त्वामपि अपरिच्छिन्नत्वेन पश्यामीत्याह । अनेकेति । हे विश्वेश्वर ! हे विश्वरूप ! हे सर्वात्मक ! अहं त्वां सर्वतः सर्वत्र अनंतरूपं अनंतानि रूपाणि यस्य सः अनंतरूपः तं त्रिविधपरिच्छेदस्वभावशून्यं पश्यामि । किं निर्गुणत्वेन पश्यसि? न । किं तु सगुणत्वेन पश्यामीत्याह । कथंभूतम् । अनेकबाहूदरवक्त्रनेत्रं बाहवः हस्ताः च उदराणि वक्त्राणि च मुखानि नेत्राणि बाहूदरवक्त्रनेत्राणि अनेकानि परिमितानि बाहूदरवक्त्रनेत्राणि यस्मिन् सः तथोक्तः तम् । हे विश्वरूप ! हे सर्वात्मक ! अहं तव आदिं
 </details>
 </details>
 
@@ -399,13 +399,23 @@ I see all the Gods, O God, in Thy body, as also hosts of various classes of bein
 <details><summary>Subba Rau</summary>
 
 I behold all the gods, O Lord, in Thy body and all the various classes of beings; Brahma the four-faced, and Rudra in Kamalâsana (Brahma); and the Rishis all and serpents the wonderful.;
+
+V. Kamalasana, is the lotus-seated Brâhma. In him Rudra is seen; so the Padma Purana says with reference to the Visvarupa. Brahma is on Vishnu and in the lap of Brahma is Hara and on the various members of Hara all the gods depend. Accordingly here also seeing the gods in Vishnu is to be understood in the same order. (15.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु-** ‘धनञ्जयोऽभाषत’ इत्युक्तभाषणमेव विविच्योच्यते– अर्जुन उवाच .... पश्यामि इत्यादि सप्तदशभिः । तत्रापि दृष्टविश्वरूप-स्यार्जुनस्य दृष्टानुवादव्याजेन स्तवनप्रकार उच्यते– पश्यामीति ॥ देव , स्तुत्य, भूतविशेषाः प्राणिभेदा ब्रह्माणं चतुर्मुखं कमलासनस्थं कमलासने ब्रह्मणि स्थितम् ईशं रुद्रं दिव्यान् लोकविलक्षणान् उरगान् वासुकिप्रभृतिसर्पान् तव देहे पश्यामि ॥ १५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+पश्यामि चक्षुषा विषयीकरोमि। हे देव तव देहे देवान् इन्द्रादीन् सर्वान्, तथा भूतविशेषसङ्घान् स्थावरजङ्गमानां जरायुजस्वेदजोद्भिदण्डजानां सङ्घान् समूहान्। तथा ब्रह्माणं चतुर्मुखम् ईशम् रुद्रम्। कीदृशम् ? कमलासनस्थं कमलमासनं यस्य स कमलासनः, चतुर्मुखः। तदङ्कस्थमित्यर्थः।¹ ऋषींश्च सर्वान् वसिष्ठादीन् ब्रह्मपुत्रान् उरगांश्च दिव्यान् वासुकिप्रभृतीन्। ‘पश्यामि’ इति सर्वत्रान्वयः। यत्र भगवद्देहे सर्वमिदं दृष्टवान् तमेव विशिनष्टि - अनेकेति॥
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
 
-कमलासने ब्रह्मणि स्थितं रुद्रम् .  
-" विष्णु समाश्रितो ब्रह्मा ब्रह्मणोऽङ्‌कगतो हरः .  
-हरस्याङ्गविशेषेषु देवाः सर्वेऽपि संस्थिताः .. " इति पाद्मे .. १५-१८ ..
+कमलासने ब्रह्मणि स्थितं रुद्रम् । " विष्णु समाश्रितो ब्रह्मा ब्रह्मणोऽङ्‌कगतो हरः । हरस्याङ्गविशेषेषु देवाः सर्वेऽपि संस्थिताः ॥ " इति पाद्मे ॥ १५-१८ ॥
 </details>
 </details>
 
@@ -453,18 +463,12 @@ I behold all the gods, O Lord, in Thy body and all the various classes of beings
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.15॥ तदेवाह पश्यामीति सप्तदशभिः षोडशकलारूपैः एकेन प्रार्थनं च। हे
-देव श्रीकृष्णेन्दो तव देहे एतस्मिन्विश्वरूपे सर्वान्पश्यामि।
-भूतविशेषसङ्घान् जरायुजादिभेदविशेषान्।
+॥11.15॥ तदेवाह पश्यामीति सप्तदशभिः षोडशकलारूपैः एकेन प्रार्थनं च। हे देव श्रीकृष्णेन्दो तव देहे एतस्मिन्विश्वरूपे सर्वान्पश्यामि। भूतविशेषसङ्घान् जरायुजादिभेदविशेषान्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.15॥ तद्वाक्यमेवाह -- पश्यामीति सप्तदशभिः। हे देव पूज्य तव देहे
-उपचितस्वरूपे देवान् इन्द्रादीन् क्रीडामयान्; तथा क्रीडात्मकानेव सर्वान्
-भूतविशेषाणां चतुर्विधानां सङ्घान् समूहान्। दिव्यान् क्रीडार्थप्रकटितान्;
-ऋषीन् नारदादीन्; पुनस्तामसान् उरगान् शेषादीन्; तन्मूलभूतं कमलासनस्थं
-नाभिपद्मस्थं; ब्रह्माणम्; ईशं महादेवम्; एवमेतान् सर्वान् पश्यामि।
+॥11.15॥ तद्वाक्यमेवाह -- पश्यामीति सप्तदशभिः। हे देव पूज्य तव देहे उपचितस्वरूपे देवान् इन्द्रादीन् क्रीडामयान्; तथा क्रीडात्मकानेव सर्वान् भूतविशेषाणां चतुर्विधानां सङ्घान् समूहान्। दिव्यान् क्रीडार्थप्रकटितान्; ऋषीन् नारदादीन्; पुनस्तामसान् उरगान् शेषादीन्; तन्मूलभूतं कमलासनस्थं नाभिपद्मस्थं; ब्रह्माणम्; ईशं महादेवम्; एवमेतान् सर्वान् पश्यामि।
 </details>
 </details>
 
@@ -474,11 +478,43 @@ I behold all the gods, O Lord, in Thy body and all the various classes of beings
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.15॥ भाषणमेवाह **-- पश्यामीति सप्तदशभिः।** हे देव; तव देहे;
-देवानादित्यादीन्पश्यामि। तथा सर्वान्भूतविशेषाणां जरायुजाण्डजादीनां
-सङ्घांश्च; तथा दिव्यानृषीन्वसिष्ठादीन्; उरगांश्च तक्षकादीन्; तथा
-देवानामीशं स्वामिनं ब्रह्माणं च। कथंभूतम्। कमलासनस्थं
-पृथ्वीपद्मकर्णिकायां मेरौ स्थितम्; यद्वा त्वन्नाभिपद्मासनस्थम्।
+॥11.15॥ भाषणमेवाह **-- पश्यामीति सप्तदशभिः।** हे देव; तव देहे; देवानादित्यादीन्पश्यामि। तथा सर्वान्भूतविशेषाणां जरायुजाण्डजादीनां सङ्घांश्च; तथा दिव्यानृषीन्वसिष्ठादीन्; उरगांश्च तक्षकादीन्; तथा देवानामीशं स्वामिनं ब्रह्माणं च। कथंभूतम्। कमलासनस्थं पृथ्वीपद्मकर्णिकायां मेरौ स्थितम्; यद्वा त्वन्नाभिपद्मासनस्थम्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/15_pashyAmi_devAMsta.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+भूत-विशेषाणां जरायुजादीनां सङ्घान् । कमलासन-स्थं पृथ्वी-पद्म-कर्णिकायां सुमेरौ स्थितं ब्रह्माणम् ॥१५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+किम् अभाषत तद् आह पश्यामीति सप्तदशभिः । तथा भूत-विशेषाणां जरायुजादीनां सङ्घान् पश्यामि । ब्रह्माणम् चतुर्मुखम् कमलासने चतुर्मुखे स्थितम् तद्-अन्तर्यामिणम् ईशम् गर्भोदक-शयम् उरुगान् वासुक्य्-आदीन् सर्पान् ॥१५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/15_pashyAmi_devAMsta.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+त०टी०—अर्जुन उवाच–पश्यामीति । हे देवदेव तव देहे सर्वानिन्द्रवस्वादीन्देवान् पश्यामि । तथा सर्वान् भूतविशेषाणां स्थावरजङ्गमात्मकानां जरायुजाण्डजादिभेदभिन्नानां वा संघान् समूहान्, तथा ब्रह्माणं चतुर्मुखं ब्रह्माण्डाधिपं, तथेशं शङ्करं, कथंभूतं कमलासनस्थं कमलासने ब्रह्मणि स्थितं तदानुकूल्ये वर्तमानं, तथा सर्वान् भृगुमरीच्यादीनृषीन्, तथोरगान् वासुकितक्षकप्रभृतीन्सर्पान् पश्यामीति सर्वत्रान्वेति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+परमात्मनो दिव्यदर्शनलाभेन सन्तुष्टोऽर्जुनस्तस्मिन्नेव विश्वरूपे किं किमपश्यत्तत्सर्वमपि भक्तिनम्रो न्यवेदयत् । हे देव भगवन् तव देहे सर्वान् देवान् पश्यामि । तथा भूतविशेषसंघान् भूतविशेषाणां प्राणिईशं नियामकं प्रलयाधिकारिणं त्रिमूर्त्यन्तर्गतं कालरूद्रं तथैव ऋषींश्च दिव्यान् उरगांश्च सर्पांश्च पश्यामि । सः स्वयं विष्णोरवतारभूतत्वात् विष्णुरूपतया दृश्यत एव । एवं त्रिमूर्तयोऽपि भगवतोऽमूर्तपरमेश्वरस्य दिव्यमूर्तेः विश्वरूपे विराजमाना ह्यर्जुनेन सन्दृष्टाः । विष्णुरपि विश्वव्यापके रूपे अमूर्तः परमेश्वर एव वैकुण्ठवासिनो दिव्यमङ्गलविग्रहधारिणश्च स्थितौ स एव त्रिमूर्त्यन्तर्गतो विष्णुरिति भाव्यते । अत एव अमूर्तपरशिवस्य दिव्यमूर्तरूपाणां त्रिमूर्तीनां च भेदं न गणयन्त्यनुभविनः ॥ १५ ॥
+</details>
 
 </details>
 
@@ -499,40 +535,65 @@ I behold all the gods, O Lord, in Thy body and all the various classes of beings
 
 <details><summary>पुरोहितस्वामी</summary>
 
-11.15 Arjuna said: O almighty God! I see in Thee the powers of Nature,
-the various creatures of the world, the Progenitor on his lotus throne,
-the Sages and the shining angels.
+11.15 Arjuna said: O almighty God! I see in Thee the powers of Nature, the various creatures of the world, the Progenitor on his lotus throne, the Sages and the shining angels.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-11.15. Arjuna said O God ! In Your body I behold all gods and also hosts of different kinds of beings-the Lord Brahma seated on the lotus-seat;
-and all the seers and all the glowing serpents.
+11.15. Arjuna said O God ! In Your body I behold all gods and also hosts of different kinds of beings-the Lord Brahma seated on the lotus-seat; and all the seers and all the glowing serpents.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.15 Arjuna said I see all the gods, O God, in Thy body, and (also)
-hosts of various classes of beings, Brahma, the Lord, seated on the lotus, all the sages and the celestial serpents.
+11.15 Arjuna said I see all the gods, O God, in Thy body, and (also) hosts of various classes of beings, Brahma, the Lord, seated on the lotus, all the sages and the celestial serpents.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.15 पश्यामि (I) see; देवान् the gods; तव Thy; देव O God; देहे in the body; सर्वान् all; तथा also; भूतविशेषसङ्घान् hosts of various classes of beings; ब्रह्माणम् Brahma; ईशम् the Lord; कमलासनस्थम् seated on the lotus; ऋषीन् sages; च and; सर्वान् all; उरगान् serpents; च and; दिव्यान्
-divine.Commentary Arjuna describes his own experience of the Cosmic Form in this and the following verses; 15 to 31.Bhutaviseshasanghan Hosts of various classes of beings; both animate and inanimate. These numerous entities are in Thy Cosmic Form; like hairs on the human body.Brahma;
-the fourfaced; the Lord of all creatures; is seated in the centre of the earthlotus on the Meru which forms the thalamus as it were of the earthlotus.Sages; such as Vasishtha. Serpents; such as Vasuki.Moreover
---
+11.15 पश्यामि (I) see; देवान् the gods; तव Thy; देव O God; देहे in the body; सर्वान् all; तथा also; भूतविशेषसङ्घान् hosts of various classes of beings; ब्रह्माणम् Brahma; ईशम् the Lord; कमलासनस्थम् seated on the lotus; ऋषीन् sages; च and; सर्वान् all; उरगान् serpents; च and; दिव्यान् divine.Commentary Arjuna describes his own experience of the Cosmic Form in this and the following verses; 15 to 31.Bhutaviseshasanghan Hosts of various classes of beings; both animate and inanimate. These numerous entities are in Thy Cosmic Form; like hairs on the human body.Brahma; the fourfaced; the Lord of all creatures; is seated in the centre of the earthlotus on the Meru which forms the thalamus as it were of the earthlotus.Sages; such as Vasishtha. Serpents; such as Vasuki.Moreover --
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Arjuna said: In Your body, O Lord, I see the gods, as also all the hosts of various beings, Brahmā, the ruler seated on his lotus-seat, all the heavenly sages and serpents.
+
+What he (Arjuna) spoke is stated in these seventeen verses: In Your body, etc. O Lord, in Your body I see the gods, the Ādityas and others, as also all the hosts of various beings, viviparous, oviparous, etc.; as also the heavenly sages, Vasiṣṭha and others, and serpents, Takṣaka, etc.; so also the ruler, the lord, of those gods and others, viz., Brahmā—of what description?—seated on Mount Meru, the pericarp of the earth-lotus; or it may mean, seated on the lotus rising from Your navel.
 </details>
 
 <details><summary>Telang</summary>
 
-Arguna said:
-O god! I see within your body the gods, as also all the groups of various beings; and the lord Brahman seated on (his) lotus seat, and all the sages and celestial snakes.
+Arguna said: O god! I see within your body the gods, as also all the groups of various beings; and the lord Brahman seated on (his) lotus seat, and all the sages and celestial snakes.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Arjuna said: I see all the Devas, O Deva, in Thy body, and hosts of all grades of beings; Brahma, the Lord, seated on the lotus, and all the Rishis and celestial serpents.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+O Mystic, Awful One!  
+At sight of Thee, made known,  
+The Three Worlds quake; the lower gods draw nigh Thee;  
+They fold their palms, and bow  
+Body, and breast, and brow,  
+And, whispering worship, laud and magnify Thee!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Arjuna said:
+
+Within Thy Form, O God, the Gods I see, All grades of beings with distinctive marks; Brahma, theLord, upon His lotus-throne, The Rishis all, and Serpents, the Divine.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said:**
+
+Within Thy form, O God, the Gods I see, All grades of beings with distinctive marks; Brahmâ, the Lord, upon His lotus throne, The Ṛiṣhis all and Serpents, the Divine. (15)
+
+**पश्यामि** (I) see; **देवान्** the Gods; **तत्र** Thy; **देव** O God; **देहे** in the body; **सर्वान्** all; **तथा** also; **भूतविशेषसंघान् = भूतानाम् विशेषाणाम् संघान्** of beings, of (various) species, groups; **ब्रह्माणं** Brahmâ; **ईशं** the lord; **कमलासनस्थं = कमलस्य आसने स्थितं** of lotus, in seat, seated; **ऋषीन्** Ṛiṣhis; **सर्वान्** all; **उरगान्** serpents; **च** and; **दिव्यान्** divine.
 </details>
 </details>
 
@@ -543,52 +604,32 @@ O god! I see within your body the gods, as also all the groups of various beings
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.15।। अर्जुन बोले -- हे देव ! मैं आपके शरीरमें सम्पूर्ण देवताओंको,
-प्राणियोंके विशेष-विशेष समुदायोंको कमलासनपर बैठे हुए ब्रह्माजीको,
-शङ्करजीको, सम्पूर्ण ऋषियोंको और सम्पूर्ण दिव्य सर्पोंको देख रहा हूँ।
+॥11.15॥ अर्जुन बोले -- हे देव ! मैं आपके शरीरमें सम्पूर्ण देवताओंको, प्राणियोंके विशेष-विशेष समुदायोंको कमलासनपर बैठे हुए ब्रह्माजीको, शङ्करजीको, सम्पूर्ण ऋषियोंको और सम्पूर्ण दिव्य सर्पोंको देख रहा हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.15।।***व्याख्या--*पश्यामि देवांस्तव देव देहे सर्वांस्तथा
-भूतविशेषसङ्घान्--**अर्जुनकी भगवत्प्रदत्त दिव्य दृष्टि इतनी विलक्षण है कि
-उनको देवलोक भी अपने सामने दीख रहे हैं। इतना ही नहीं, उनको सब-की-सब
-त्रिलोकी दिख रही है। केवल त्रिलोकी ही नहीं, प्रत्युत त्रिलोकीके उत्पादक
-(ब्रह्मा), पालक (विष्णु) और संहारक (महेश) भी प्रत्यक्ष दीख रहे हैं। अतः
-अर्जुन वर्णन करते हैं कि मैं सम्पूर्ण देवोंको, प्राणियोंके समुदायोंको और
-ब्रह्मा तथा शङ्करको देख रहा हूँ।
+॥11.15॥***व्याख्या--*पश्यामि देवांस्तव देव देहे सर्वांस्तथा भूतविशेषसङ्घान्--**अर्जुनकी भगवत्प्रदत्त दिव्य दृष्टि इतनी विलक्षण है कि उनको देवलोक भी अपने सामने दीख रहे हैं। इतना ही नहीं, उनको सब-की-सब त्रिलोकी दिख रही है। केवल त्रिलोकी ही नहीं, प्रत्युत त्रिलोकीके उत्पादक (ब्रह्मा), पालक (विष्णु) और संहारक (महेश) भी प्रत्यक्ष दीख रहे हैं। अतः अर्जुन वर्णन करते हैं कि मैं सम्पूर्ण देवोंको, प्राणियोंके समुदायोंको और ब्रह्मा तथा शङ्करको देख रहा हूँ।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.15।। जब अर्जुन भगवान् श्रीकृष्ण को देव (प्रकाशस्वरूप) शब्द से
-सम्बोधित करता है; तब वह संजय की दी हुयी उपमा की ही पुष्टि करता है;
-जिसमें कहा गया था कि सहस्र सूर्यों के प्रकाश के समान विराट् पुरुष का तेज
-है। विश्वरूप में दृष्ट वस्तुओं को गिनाते हुये अर्जुन कहता है; मैं आपके
-शरीर में समस्त देवताओं और अनेक भूतविशेषों के समुदायों को देख रहा हूँ। इन
-सबका उल्लेख संजय भी पहले कर चुका है। दोनों के किये गये वर्णनों से ज्ञात
-होता है कि उस विराट् रूप में न केवल लौकिक वस्तुयें; वरन् अलौकिक दिव्य
-देवताओं को भी पहचाना जा सकता था। अर्जुन को उसमें ब्रह्मा; विष्णु महेश के
-भी दर्शन होते हैं। और इन सबके साथ अनेक ऋषिगण भी हैं। अर्जुन अनेक दिव्य
-सर्पों को भी देखता है। काव्य की यह एक शैली है कि प्राय श्रेष्ठ महान्
-कविजन सर्वोत्कृष्ठ का वर्णन करते समय अचानक किसी विद्रूप व उपहासास्पद के
-स्तर की वस्तुओं का वर्णन करने लगते हैं। इसका एकमात्र प्रयोजन यह होता है
-कि पाठकों को कुछ चौंकाकर उनका ध्यान विषय वस्तु की ओर आकर्षित किया जाय।
-इस विश्वरूप में ब्रह्माजी से लेकर सर्पों तक को प्रतिनिधित्व मिला है।
-वेदान्त का सिद्धान्त है कि जो पिण्ड में है; वही ब्रह्माण्ड में है; अथवा
-व्यष्टि ही समष्टि है। विश्व के महान् तत्त्वचिन्तकों ने इसी का वर्णन किया
-और अनुभव भी किया है। परन्तु इसके पूर्व किसी ने भी इस दार्शनिक सिद्धान्त
-का स्पष्ट एवं वस्तुनिष्ट प्रदर्शन नहीं किया था। इस कला के अग्रणी व्यासजी
-थे और अब तक इस कठिन कार्य में उनका अनुकरण करने का साहस किसी को नहीं हुआ
-है। अर्जुन; अब ऐसे रूप का वर्णन करता है जिसके विवरण से अत्यन्त साहसी
-पुरुष को भी अपना साहस खोते हुए अनुभव होगा
+॥11.15॥ जब अर्जुन भगवान् श्रीकृष्ण को देव (प्रकाशस्वरूप) शब्द से सम्बोधित करता है; तब वह संजय की दी हुयी उपमा की ही पुष्टि करता है; जिसमें कहा गया था कि सहस्र सूर्यों के प्रकाश के समान विराट् पुरुष का तेज है। विश्वरूप में दृष्ट वस्तुओं को गिनाते हुये अर्जुन कहता है; मैं आपके शरीर में समस्त देवताओं और अनेक भूतविशेषों के समुदायों को देख रहा हूँ। इन सबका उल्लेख संजय भी पहले कर चुका है। दोनों के किये गये वर्णनों से ज्ञात होता है कि उस विराट् रूप में न केवल लौकिक वस्तुयें; वरन् अलौकिक दिव्य देवताओं को भी पहचाना जा सकता था। अर्जुन को उसमें ब्रह्मा; विष्णु महेश के भी दर्शन होते हैं। और इन सबके साथ अनेक ऋषिगण भी हैं। अर्जुन अनेक दिव्य सर्पों को भी देखता है। काव्य की यह एक शैली है कि प्राय श्रेष्ठ महान् कविजन सर्वोत्कृष्ठ का वर्णन करते समय अचानक किसी विद्रूप व उपहासास्पद के स्तर की वस्तुओं का वर्णन करने लगते हैं। इसका एकमात्र प्रयोजन यह होता है कि पाठकों को कुछ चौंकाकर उनका ध्यान विषय वस्तु की ओर आकर्षित किया जाय। इस विश्वरूप में ब्रह्माजी से लेकर सर्पों तक को प्रतिनिधित्व मिला है। वेदान्त का सिद्धान्त है कि जो पिण्ड में है; वही ब्रह्माण्ड में है; अथवा व्यष्टि ही समष्टि है। विश्व के महान् तत्त्वचिन्तकों ने इसी का वर्णन किया और अनुभव भी किया है। परन्तु इसके पूर्व किसी ने भी इस दार्शनिक सिद्धान्त का स्पष्ट एवं वस्तुनिष्ट प्रदर्शन नहीं किया था। इस कला के अग्रणी व्यासजी थे और अब तक इस कठिन कार्य में उनका अनुकरण करने का साहस किसी को नहीं हुआ है। अर्जुन; अब ऐसे रूप का वर्णन करता है जिसके विवरण से अत्यन्त साहसी पुरुष को भी अपना साहस खोते हुए अनुभव होगा
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.15।। अर्जुन ने कहा -- हे देव! मैं आपके शरीर में समस्त देवों को तथा
-अनेक भूतविशेषों के समुदायों को और कमलासन पर स्थित सृष्टि के स्वामी
-ब्रह्माजी को, ऋषियों को और दिव्य सर्पों को देख रहा हूँ।।
+॥11.15॥ अर्जुन ने कहा -- हे देव! मैं आपके शरीर में समस्त देवों को तथा अनेक भूतविशेषों के समुदायों को और कमलासन पर स्थित सृष्टि के स्वामी ब्रह्माजी को, ऋषियों को और दिव्य सर्पों को देख रहा हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+_अर्जुन बोले—_ हे देव! मैं आपके शरीरमें सम्पूर्ण देवोंको तथा अनेक भूतोंके समुदायोंको, कमलके आसनपर विराजित ब्रह्माको, महादेवको[५_१५] और सम्पूर्ण ऋषियोंको तथा दिव्य सर्पोंको देखता हूँ[६]॥१५॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.15॥ हे देव, मुझे आप के देह में सभी देवता और अन्य समस्त जीव समूह, कमल आसन पर स्थित ब्रह्मा ईश्वर, सभी ऋषि, और दिव्य सर्प दिख रहे हैं ।
 </details>
 </details>
 

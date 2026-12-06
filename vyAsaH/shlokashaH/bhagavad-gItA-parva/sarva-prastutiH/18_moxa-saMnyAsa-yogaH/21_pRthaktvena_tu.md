@@ -16,7 +16,7 @@ title = "21 पृथक्त्वेन तु"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/21_pRthaktvena_tu.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 पृथक्त्वेन तु यज्ज्ञानं नानाभावान्पृथग्विधान्।  
 वेत्ति सर्वेषु भूतेषु तज्ज्ञानं विद्धि राजसम्॥18.21॥
@@ -41,6 +41,7 @@ title = "21 पृथक्त्वेन तु"
 आत्माख्यान् अपि **भावान् नाना**-भूतान् सित-दीर्घादि-पृथक्त्वेन च **पृथग्विधान्** फलादि-संयोग-योग्यान् कर्माधिकार-वेलायां **यद् ज्ञानं वेत्ति; तज् ज्ञानं राजसं विद्धि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Whatever knowledge perceives in Brahmana etc., at the time of work, the entity known as the Atman as of diverse nature because the bodies of those beings are tall or fair and are fit to attain the fruits of work - know that knowledge to be Rajasika. The point is this: It is not a condemnation of the plurality of Atman. The Atman, though distinct, is uniform everywhere. The bodily attributes do not affect it. The knowledge lacking this understanding is stigmatised as Rajasa.
@@ -63,6 +64,14 @@ Whatever knowledge perceives in Brahmana etc., at the time of work, the entity k
 <details><summary>Govindacharya</summary>
 
 'But that Knowledge, know, is Rājasa, which apprehends among all beings, plurality in substance, and variety in quality, as distinct.'
+
+Distinctness is that which appearances such as Brāhmaṇa etc., among beings, cause.
+
+Plurality in substance is considering ātma-substance to vary with the variance of the bodies.
+
+Variety in quality is considering ātma to have the qualities of whiteness, length etc.
+
+And this is Knowledge of the Rājasa-kind, which also includes those engaged in an act as having interest for the fruit thereof.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -208,6 +217,13 @@ atman here and hence explained as अत्माख्यान् भावा
 
 knowledge – means knows as such or has such knowledge. That is raajasa. Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Knowledge is called Raajasik, which makes a person see as different entities (Souls) of different nature, due to their different individualities. They see this difference due to the rewards they are experiencing.
+
+(due to the differences in the four VarNa-AaSrama-s, and also in different bodies of gods, humans, animals and plants, and with different physical features - tall, short, hefty, lean, fair, dark etc…, the Soul is seen as different due to these body attributes) .
+</details>
 </details>
 
 </div>
@@ -220,91 +236,60 @@ knowledge – means knows as such or has such knowledge. That is raajasa. Sloka
 ॥18.21॥ --,**पृथक्त्वेन तु** भेदेन प्रतिशरीरम् अन्यत्वेन **यत् ज्ञानं नानाभावान्** भिन्नान् आत्मनः **पृथग्-विधान्** पृथक्-प्रकारान् भिन्न-लक्षणान् इत्य् अर्थः; **वेत्ति** विजानाति  
 यत् ज्ञानं **सर्वेषु भूतेषु;** ज्ञानस्य कर्तृत्वासंभवात् येन ज्ञानेन वेत्ति इत्य् अर्थः; **  
 तत् ज्ञानं विद्धि राजसं** रजो-गुण-निर्वृत्तम्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.21॥ --,**पृथक्त्वेन तु** भेदेन प्रतिशरीरम् अन्यत्वेन **यत् ज्ञानं नानाभावान्** भिन्नान् आत्मनः **पृथग्विधान्** पृथक्प्रकारान् भिन्नलक्षणान् इत्यर्थः; **वेत्ति** विजानाति यत् ज्ञानं **सर्वेषु भूतेषु;** ज्ञानस्य कर्तृत्वासंभवात् येन ज्ञानेन वेत्ति इत्यर्थः; **तत् ज्ञानं विद्धि राजसं** रजोगुणनिर्वृत्तम्॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.21 Tu, but; viddhi, know; tat, that; jnanam, knowledge; to be
-rajasam, originating from rajas; yat, which; sarvesu bhutesu, amidst all
-things; vetti, apprehends-since knowledge cannot be an agent of
-hends-since knowledge cannot be an agent of action, therefore the
-meaning implied is, 'that, knowledge৷৷.through which one
-apprehends৷৷.'-; nana-bhavan, the different entities; prthagvidhan, of
-various kinds, i.e., those possessing diverse characteristics and
-different from oneself; prthakrvena, as distinct, as separate in each
-body.
+18.21 Tu, but; viddhi, know; tat, that; jnanam, knowledge; to be rajasam, originating from rajas; yat, which; sarvesu bhutesu, amidst all things; vetti, apprehends-since knowledge cannot be an agent of hends-since knowledge cannot be an agent of action, therefore the meaning implied is, 'that, knowledge…through which one apprehends…'-; nana-bhavan, the different entities; prthagvidhan, of various kinds, i.e., those possessing diverse characteristics and different from oneself; prthakrvena, as distinct, as separate in each body.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.21॥ और जो ज्ञान; सम्पूर्ण भूतोंमें भिन्नभिन्न प्रकारके भिन्नभिन्न
-भावोंको; आत्मासे अलग विलक्षण पृथक्रूपसे देखता है; अर्थात् प्रत्येक
-शरीरमें अलगअलग अपनेसे दूसरा आत्मा समझता है; उस ज्ञानको तू राजस यानी
-रजोगुणसे उत्पन्न हुआ जान। ज्ञानमें कर्तापन होना असम्भव है; इसलिये जो
-ज्ञान देखता है इसका आशय यह है कि जिस ज्ञानके द्वारा मनुष्य देखता है।
+॥18.21॥ और जो ज्ञान; सम्पूर्ण भूतोंमें भिन्नभिन्न प्रकारके भिन्नभिन्न भावोंको; आत्मासे अलग विलक्षण पृथक्रूपसे देखता है; अर्थात् प्रत्येक शरीरमें अलगअलग अपनेसे दूसरा आत्मा समझता है; उस ज्ञानको तू राजस यानी रजोगुणसे उत्पन्न हुआ जान। ज्ञानमें कर्तापन होना असम्भव है; इसलिये जो ज्ञान देखता है इसका आशय यह है कि जिस ज्ञानके द्वारा मनुष्य देखता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.21॥ द्वैतदर्शनान्यपि कानिचिद्भवन्ति सत्त्वनिर्वृत्तानि
-सम्यञ्चीत्याशङ्क्याह -- **यानीति।** तेषामसम्यक्त्वे हेतुमाह --
-**राजसानीति।** प्रतिदेहमन्यत्वेन भिन्नात्मनो येन ज्ञानेन जानाति
-तज्ज्ञानं राजसमिति व्याचष्टे -- **भेदेनेति।** पृथक्त्वं पृथग्विधत्वं च
-पुनरुक्तमित्याशङ्क्य हेतुहेतुमत्त्वेन विभागं विवक्षित्वाह --
-**भिन्नेति।** ज्ञानस्य ज्ञानकर्तृत्वमयुक्तमित्याशङ्क्याह -- **येनेति।**
+॥18.21॥ द्वैतदर्शनान्यपि कानिचिद्भवन्ति सत्त्वनिर्वृत्तानि सम्यञ्चीत्याशङ्क्याह -- **यानीति।** तेषामसम्यक्त्वे हेतुमाह -- **राजसानीति।** प्रतिदेहमन्यत्वेन भिन्नात्मनो येन ज्ञानेन जानाति तज्ज्ञानं राजसमिति व्याचष्टे -- **भेदेनेति।** पृथक्त्वं पृथग्विधत्वं च पुनरुक्तमित्याशङ्क्य हेतुहेतुमत्त्वेन विभागं विवक्षित्वाह -- **भिन्नेति।** ज्ञानस्य ज्ञानकर्तृत्वमयुक्तमित्याशङ्क्याह -- **येनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऒव्वॊरु सरीरत्तिलुम् पेदमागवुम्, अन्नियमागवुम् आत्मावैक् काट्टिलुम् वेऱागवुम् उळ्ळ लक्षणङ्गळुडऩ् कूडियदै ऎल्ला पिराणिगळिडत्तिलुम् उळ्ळ आत्मावाग अऱि युम् ञाऩम् ऎऩ्ऱदाल् ञाऩम् कर्त्तावाग सॊल्लप्पडामै याल् ऎन्द ञाऩत्तिऩाल् अऱिगिऱाऩो ऎऩ्ऱु पॊरुळ् कॊळ्ळ वेण्डुम् ऎऩ्बदु पॊरुळ्। अन्द ञाऩम् रजोगुणत्तिऩाल् आऩदागुम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.21॥ भेद-ज्ञाने राजसत्वम् आह -- **पृथक्त्वेनेति।** यत् पृथक्त्वेन
-भिन्नत्वेन।  
+॥18.21॥ भेद-ज्ञाने राजसत्वम् आह -- **पृथक्त्वेनेति।** यत् पृथक्त्वेन भिन्नत्वेन।  
 ज्ञानं तद् राजसम् इति संबन्धः।  
-,पृथक्त्वेनेत्य् एतद् विवृणोति।
-सर्वेषु भूतेषु पाञ्च-भौतिकत्वेनाविशिष्टेषु नानाभावान्
-सुर-नर-तिर्यक्-स्थावरत्व-भेदेन नानात्वानि।  
-बहुवचनम् अत्यन्त-भेद-प्रदर्शनार्थम्।
-पृथग्-विधान् एक-जातीयेष्व् अपि नरादिषु प्रत्येकं विभिन्न-प्रकारान् यज्-ज्ञानं
-वेत्ति विषयी-करोतीति।  
-येन ज्ञानेन वेत्तीति वक्तव्ये एधांसि
-पचन्तीतिवद्यज्-ज्ञानं वेत्तिति करणे कर्तृत्वोपचारो बोध्यः।  
-तेनात्मनां
-परस्पर-भेदस्तेषामीश्वराद् भेदस् तेभ्य ईश्वराद् अन्योन्यतश् च जड-वर्गस्य भेद
-इत्य्-अनौपाधिक-भेद-पञ्चक-ज्ञानं कुतार्किकाणां राजसमेवेत्यभिप्रायः।
+,पृथक्त्वेनेत्य् एतद् विवृणोति। सर्वेषु भूतेषु पाञ्च-भौतिकत्वेनाविशिष्टेषु नानाभावान् सुर-नर-तिर्यक्-स्थावरत्व-भेदेन नानात्वानि।  
+बहुवचनम् अत्यन्त-भेद-प्रदर्शनार्थम्। पृथग्-विधान् एक-जातीयेष्व् अपि नरादिषु प्रत्येकं विभिन्न-प्रकारान् यज्-ज्ञानं वेत्ति विषयी-करोतीति।  
+येन ज्ञानेन वेत्तीति वक्तव्ये एधांसि पचन्तीतिवद्यज्-ज्ञानं वेत्तिति करणे कर्तृत्वोपचारो बोध्यः।  
+तेनात्मनां परस्पर-भेदस्तेषामीश्वराद् भेदस् तेभ्य ईश्वराद् अन्योन्यतश् च जड-वर्गस्य भेद इत्य्-अनौपाधिक-भेद-पञ्चक-ज्ञानं कुतार्किकाणां राजसमेवेत्यभिप्रायः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.21॥ एवम् अद्वैत-वादिनां सात्त्विकमुपादेयम् उक्त्वा तार्किकाणां तद् राजसं
-हेयम् आह -- पृथक्त्वेन त्विति।  
-तुशब्दः
-संसारोच्छत्ति-हेतु-भूतात् पूर्वोक्तात् सात्त्विकाज् ज्ञानात्तदुच्छत्त्यहेतु-भूतस्य
-प्रत्युत तत्-कारणस्य वैलक्षण्यद्योतनार्थः।  
-पृथक्त्वेन प्रतिशरीरम् अन्यत्वेन
-हेतुना पृथग्-विधान् भिन्न-लक्षणान् नानाभावान् भिन्नात्मनः सर्वेषु भूतेषु
-यज्-ज्ञानं राजसं रजोनिर्वत्तं विद्धि।  
-यत् पृथकत्वेन स्थितेषु भूतेष्व् इति तु
-दूरान्वय-दोषेण आध्याहार-दोषेण च ग्रस्तत्वाद् आचार्यैर् उपेक्षितम्।
+॥18.21॥ एवम् अद्वैत-वादिनां सात्त्विकमुपादेयम् उक्त्वा तार्किकाणां तद् राजसं हेयम् आह -- पृथक्त्वेन त्विति।  
+तुशब्दः संसारोच्छत्ति-हेतु-भूतात् पूर्वोक्तात् सात्त्विकाज् ज्ञानात्तदुच्छत्त्यहेतु-भूतस्य प्रत्युत तत्-कारणस्य वैलक्षण्यद्योतनार्थः।  
+पृथक्त्वेन प्रतिशरीरम् अन्यत्वेन हेतुना पृथग्-विधान् भिन्न-लक्षणान् नानाभावान् भिन्नात्मनः सर्वेषु भूतेषु यज्-ज्ञानं राजसं रजोनिर्वत्तं विद्धि।  
+यत् पृथकत्वेन स्थितेषु भूतेष्व् इति तु दूरान्वय-दोषेण आध्याहार-दोषेण च ग्रस्तत्वाद् आचार्यैर् उपेक्षितम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.21॥ पृथक्त्वेनेति।  
-तुशब्दः प्राग्-उक्त-सात्त्विक-व्यतिरेक-प्रदर्शनार्थः।
-पृथक्त्वेन भेदेन स्थितेषु सर्व-भूतेषु देहादिषु नानाभावान्
-प्रतिदेहमन्यानात्मनः पृथग्-विधान् सुख-दुःखित्वादि-रूपेण परस्पर-विलक्षणान्।
-येन ज्ञानेन वेत्तीति वक्तव्ये यज्ज्ञानं वेत्तीति करणे
-कर्तृत्वोपचारादेधांसि पचन्तीतिवत् कर्तुर् अहंकारस्य तद् वृत्त्य्-अभेदाद् वा
-तज्-ज्ञानं विद्धि राजसम् इति पुनर् ज्ञान-पदम् आत्म-भेद-ज्ञानं अनात्म-भेद-ज्ञानं च
-परामृशति।  
-तेनात्मनां परस्परं भेदस्तेषामीश्वराद् भेदस् तेभ्य
-ईश्वराद् अन्योन्यतश् चाचेतन-वर्गस्य भेद इत्य्-अनौपाधिक-भेद-पञ्चक-ज्ञानं
-कुतार्किकाणां राजसमेवेत्यभिप्रायः।
+तुशब्दः प्राग्-उक्त-सात्त्विक-व्यतिरेक-प्रदर्शनार्थः। पृथक्त्वेन भेदेन स्थितेषु सर्व-भूतेषु देहादिषु नानाभावान् प्रतिदेहमन्यानात्मनः पृथग्-विधान् सुख-दुःखित्वादि-रूपेण परस्पर-विलक्षणान्। येन ज्ञानेन वेत्तीति वक्तव्ये यज्ज्ञानं वेत्तीति करणे कर्तृत्वोपचारादेधांसि पचन्तीतिवत् कर्तुर् अहंकारस्य तद् वृत्त्य्-अभेदाद् वा तज्-ज्ञानं विद्धि राजसम् इति पुनर् ज्ञान-पदम् आत्म-भेद-ज्ञानं अनात्म-भेद-ज्ञानं च परामृशति।  
+तेनात्मनां परस्परं भेदस्तेषामीश्वराद् भेदस् तेभ्य ईश्वराद् अन्योन्यतश् चाचेतन-वर्गस्य भेद इत्य्-अनौपाधिक-भेद-पञ्चक-ज्ञानं कुतार्किकाणां राजसमेवेत्यभिप्रायः।
 </details>
 
 <details><summary>रामरायः - २१</summary>
@@ -352,6 +337,10 @@ body.
 <details><summary>Mahadeva Sastri</summary>
 
 But that knowledge which, by differentiation, sees in all the creatures various entities of distinct kinds, that knowledge know thou as Râjasic.
+
+The dualistic fallacious systems of philosophy are Ràjasic and Tâmasic, and therefore they cannot directly bring about the cessation of samsâra.
+
+By differentiation : regarding them as different in different bodies. Entities : Selfs. Which sees, &c. : This should be interpreted to mean 'by which one sees,' since knowledge cannot be an agent.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -377,6 +366,27 @@ But that knowledge which, by differentiation, sees in all the creatures various 
 तज्-ज्ञानं राजसं रजो-गुण-निर्वृत्तं विद्धि ।  
 तामसज्ञानमाह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या—यत्तु ज्ञानं सर्वेषु भूतेषु सर्वदेहेषु पृथक्त्वेन प्रतिशरीरम् अन्यत्वेन शरीरभेदेन हेतुनेत्यर्थः । पृथग्विधान् पृथक् प्रकारान् भिन्नलक्षणान् इत्यर्थः । नानाभावान् बहून् आत्मनो वेत्ति जानाति ज्ञानस्य कर्तृत्वासंभवाद् येन ज्ञानेन वेत्तीत्यर्थः। तद् द्वैतदर्शनलक्षणं ज्ञानं राजसं रजोगुणनिर्वृत्तम् अत्रपृथक्त्वेनेति हेतुवचनम् । पृथग्विधान् इति हेतुमद्वचनमिति अपुनरुक्तिः ।  
+अवतरणम्—(किञ्च)-यत्तु इति ।  
+व्याख्या—यत्तु ज्ञानं दर्शनं, कृत्स्नवत् समस्तवत् सर्वविषयमिव एकस्मिन् कार्ये देहे वहिर्वा प्रतिमादौ सक्तम्—ऽएतावान् एव आत्मा ईश्वरो वा । नातः परम् अस्तीति । यथा नग्नक्षपणकादीनां शरीरानुवर्ती देहपरिमाणो जीव ईश्वरो वा पाषाणदार्वादिमात्रम्ऽ इत्येवम् एकस्मिन् कार्ये सक्तम् । अहैतुकम् निर्युक्तिकम् । अतत्त्वार्थवद् अयथाभूतार्थविषयम् । अल्पञ्च अल्पविषयत्वाद् अल्पफलकत्वाद् वा, तद् दर्शनं तामसं तमोगुणनिर्वृत्तम् उदाहृतम् कथितम् ऽतामसानां हि प्राणिनाम् अविवेकिनाम् ईदृशं ज्ञानं दृश्यतेऽ इति भाष्ये ।  
+अवतरणम्—अथ कर्मणां त्रैविध्यमुच्यते, तत्र सात्त्विकं तावदाह— नियमिति ।  
+व्याख्या - नियतम् आवश्यकं नित्यं नैमित्तिकञ्चेत्यर्थः । सङ्गरहितम् आसक्तिवर्जितम्, अरागद्वेषतः रागद्वेषाभ्याम् अप्रयुक्तेन, अफलप्रेप्सुना फलं प्रेप्सतीति फलप्रेप्सुस्तद्विपरीतेन, फलतृष्णारहितेन कर्त्रा, कृतं निर्वर्तितं यत् कर्म तत् सात्त्विकं सत्त्वगुणनिर्वृत्तम् उच्यते कथ्यते ।  
+अवतरणम्—राजसं कर्माह--यत्तु इति ।  
+व्याख्या—यत् तु कर्म बहुलायासम् बहुल आयासो यस्मिंस्तत् महता परिश्रमेण सहितम्, कामेप्सुना फलप्रेप्सुना साहंकारेण वा-ऽअहं विशिष्टोऽस्मिऽ इत्येवं साभिमानेन वा क्रियते निर्वर्त्यते, तत् कर्म राजसं रजोगुणनिर्वृत्तम् १३) ऽत्यज धर्ममधर्मञ्चऽ (महा. शा. ३२९।४०) इत्यादि । इह च दर्शितानि वाक्यानि (ऽसर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशीऽ (५।१३) इत्यादीनि) न च तेषां वाक्यानाम् आनर्थक्यं युक्तम् । न चार्थवादत्वं स्वप्रकरणस्थत्वात्) प्रत्यगात्माऽविक्रियस्वरूपनिष्ठत्वाच्च मोक्षस्य (ऽइतःच मुमुक्षोरपेक्षित मोक्षौ पयिक ज्ञाननिष्ठस्य संन्यासेऽधिकारो न कर्मनिष्ठायाम् इत्याह--प्रत्यगितिऽ इत्यानन्दगिरीये)ऽ न हि पूर्वं समुद्रं जिगमिषोः प्रातिलोम्येन प्रत्यक् समुद्रं जिगमिपुणा समानमार्गत्त्वं संभवति (ज्ञाननिष्ठस्य कर्मनिष्ठा विरुद्धा इत्यत्रायं दृष्टान्तः) । प्रत्यगात्मविषयप्रत्ययसंतानकरणाऽभिनिवेशश्च ज्ञाननिष्ठा । सा च प्रत्यक्समुद्रगमनवत् (ज्ञानप्रतिकूलेन) कर्मणा सहभावित्वेन विरुध्यते । पर्वतसर्षपयोरिव अन्तरवान् विरोधः प्रमाणविदां निश्चितः । तस्मात्सर्वकर्मसंन्यासेनैव ज्ञाननिष्ठा कार्या इति सिद्धम् ।" इति द्रष्टव्यम् । अत्र चानन्दगिरीये--"(ब्रह्मणः) आकाशकल्पत्वम्- अनवच्छिन्नत्वम् असङ्गत्वं च । चैतन्यस्य विषयापेक्षत्वं प्रतिक्षिपति (भाष्यकृत्) अद्वैतमिति । ये तु द्रव्यबोधात्मकत्वम् आत्मनो मन्यन्ते तान्प्रति उक्तं (भाष्यकृता) चैतन्यमात्रेति । आत्मनि चैतन्यमात्रेऽपि धर्मान्तरमुपेत्य धर्मधर्मित्वं (ये मन्यन्ते तान्) प्रत्याह
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+पृथक्त्वेन तु यज्ज्ञानमित्यस्यैव विवरणम् — सर्वेषु भूतेषु नाना-भावानिति । यद्वा पृथक्त्वेन स्थितेषु सर्वभूतेषु देहेषु नानाभावान्प्र-तिदेहं भिन्नभिन्नस्वरूपानात्मन् यथाविधान् सुखित्वदुःखित्वादिभि-न्नप्रकारान्यज्ज्ञानं वेत्ति, येन ज्ञानेन पश्यतीत्यर्थः । ऽएधांसि पच्यन्तिऽ इतिवत्करणे कर्तृत्वोपचारः । तद्राजसं विद्धि । तज्ज्ञान-मिति पुनर्ज्ञानग्रहणमनात्मभेदज्ञानं गृह्णाति । तथा च आत्मनां पर-स्परभेदः, तेषामीश्वरगन्धेदः, तेभ्य ईश्वरादन्योन्यतश्चाचेतनवर्गस्य भेद इत्यनौपाधिकभेदपञ्चकज्ञानं कुतार्किकाणां राजसमेवेत्युक्तं भवति ॥  
+तामसज्ञानमाह —
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+पृथक्त्वेन भेदेन नानाभावान्पृथग्विधांस्त्रिप्रकारान्वेत्ति जानाति । करणं कर्तृत्वेनोपचर्यते सर्वेषु भूतेषु । तज्ज्ञानं विद्धि राजसम् ।
 </details>
 </details>
 
@@ -398,6 +408,28 @@ But that knowledge which, by differentiation, sees in all the creatures various 
 <details><summary>Subba Rau</summary>
 
 The knowledge, which merely apprehends separateness in all beings, i.e., the various things to be of different nature, that knowledge know thou to be Ràjasa.
+
+V. The Râjasa knowledge is correct so for as it goes, but does not go beyond the outward things to find out the One pervading all; for it is prepared to leave that portion in doubt. This is the main distinction between the Sâtvika and the Râjasa conveyed by 'Tu' the particle of contrast.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+पृथक्त्वेन तु यज्ज्ञानं इत्यत्र पृथक्त्वेन हरेर्भिन्नभिन्नत्वेन । भूतानां भिन्नत्वज्ञानमुत्तमम्, हरिरूपेषु मिथो भेदज्ञानमधमम् । अतः सदसन्मिश्रत्वाद् राजसम् ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** यत्तु सर्वेषु भूतेषु जीवेषु पृथक्त्वेन भिन्नत्वेन ज्ञानं यच्च नानाभावान् नानाप्रकारान् पदार्थान्, जडानिति यावत् पृथग्विधान् प्रत्येकं भिन्नस्वरूपान् वेत्ति विषयीकरोति तज्ज्ञानं राजसं विद्धि ॥ विष्णोरन्यस्य प्रपञ्चस्य याथात्म्यम् अवगाहमानं सर्वभूतेषु विद्यमानं विष्णुमेकत्वेन अनवगाहमानं भगवत्स्वरूपं सन्दिग्धतयाऽव-गाहमानं च ज्ञानं राजसमिति यावत् । ‘सर्वभूतेषु पृथक्त्वेन यज्ज्ञानम् इत्यस्य व्याख्या नानानाभावान् इत्यादि तु उत्तरप्रस्थाने ॥ २१ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+'विष्णोरन्यस्य याथार्थ्यज्ञानं राजसमुच्यते । यदि विष्णुं न जानाति यदि वा मिश्रतत्त्ववित् ॥ अन्यथाकरणीयत्वात् कार्याख्यं जीवमेव यः । अकार्यं ब्रह्म जानाति स एवाखिलमित्यपि ॥ एकजीवपरिज्ञानात् कृत्स्नज्ञोऽस्मीति मन्यते । युक्तिविज्ञानराहित्यात्१ स्वपक्षस्याप्ययुक्तितः२ । अयुक्ततामेव गुणं मन्यते चाल्पदर्शनः । अतत्त्वार्थं जगद् ब्रूते तत्त्वार्थज्ञानवर्जनात् ॥ स मुख्यतामसज्ञानी ह्येकैकेनापि किं पुनः ॥ सर्वैरेतैर्विशेषैश्च युक्तः पापतमाधिकः ॥ ' इति पाद्मे । 'पृथक्त्वेन तु यज्ज्ञानं' इत्यस्य व्याख्या 'नानाभावान्' इत्यादि । सर्वगतमेकमीश्वरं न चानातीत्येतावतैव राजसत्वम् । एकस्य कृत्स्नवज्ज्ञानमेव तामसम् । मुक्तत्वादिरूपेण अन्यथा करणीयत्वात् परधीनत्वेनाल्पस्य जीवस्य स्वातन्त्र्यादिगुणपूर्णत्वात् कृत्स्नेन ब्रह्मणैक्यज्ञानं च महातामसम् । किं पुनस्तावन्मात्रं सर्वमिति ज्ञानम् । किं पुनस्तत्राप्येकजीवादन्यत् किमपि नास्तीति । अहैतुकं ज्ञानं सर्वमपि तामसम् । किमु तदेवोक्तलक्षणम् । अतत्त्वार्थवत् सदसद्वैलक्षण्याद्यन्यथार्थकल्पनायुक्तमेव तामसम् । किमु तदेवोक्तविशेषणैर्युक्तम् । प्रायोऽल्पज्ञानमपि तामसम् । अज्ञानबहुलत्वात् । किमु तदेवोक्तमिथ्याज्ञानबहुलमित्यपुनरुक्तिः । एकस्मिन् सर्वज्ञनं२ कार्ये जीवे पूर्णब्रह्मेति सक्तं ज्ञानं निर्युक्तिकं चातत्त्वार्थकल्पनायुक्तमल्पज्ञानं च पृथक् पृथक्३ तामसानीति वा । मायावादे त्वेतानि समस्तानि । अन्यत्रापि त्वहेतुकत्वादिकं विरुद्धवादिषु समं सर्वेषु ॥ २१-२२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सर्वभूतेषु स्थितमीश्वरं पृथक्त्वेन भूतेभ्यो भिन्नत्वेन तु वेत्ति यज्ज्ञानम्। तुशब्दः सर्वोत्तमत्वज्ञानं व्यावर्तयति। भूतेभ्यो भिन्नत्वेन, नतु सर्वोत्तमत्वेनेत्यर्थः। तथा नानावस्तुनो भिन्नान् जीवान् प्रत्येकं पृथग्विधान् वेत्ति विषयीकरोति। यज्ज्ञानं तद्राजसं स्मृतम्। यदा कर्म करोति जीवस्तदा स्वभावतः कर्तैव, यदा स्वर्गनरकादौ सुखादिकं भुङ्क्ते तदा स्वभावतस्तत्सुखादिभोक्तैवेति येन ज्ञानेन विषयीकरोति, नतु सर्वासु सुखदुःखभोक्तृत्वकर्मकर्तृत्वाद्यवस्थास्वनुगतं चिदानन्दघनं कर्मरूपाविद्यया कर्तृत्वभोक्तृत्वादिपुक्तमपि स्वभावतस्तद्रहितं जीवस्वरूपं विषयीकरोति तज्ज्ञानं स्वर्गनरकसंसृतिहेतुत्वाद्वाजसमिति भावः।
 </details>
 </details>
 
@@ -429,11 +461,7 @@ The knowledge, which merely apprehends separateness in all beings, i.e., the var
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.21॥ राजसमाह -- पृथक्त्वेनेति। ज्ञानस्य
-सात्त्विकात्मकत्वाद्वक्ष्यमाणज्ञानस्य शब्दमात्रसाम्यज्ञापनाय तुशब्दः।
-पृथक्त्वेन क्रीडामयैकराहित्येन तु नानाभावान् अनेकान् जीवान् पृथग्विधान्
-नानाभिलाषरूपान् सुखिदुःखीत्यादिपशुपक्षिमनुजतृणस्तम्बादीन् सर्वेषु भूतेषु
-येन पश्यति तज्ज्ञानं राजसं विक्षिप्तमानसात्मकं विद्धि।
+॥18.21॥ राजसमाह -- पृथक्त्वेनेति। ज्ञानस्य सात्त्विकात्मकत्वाद्वक्ष्यमाणज्ञानस्य शब्दमात्रसाम्यज्ञापनाय तुशब्दः। पृथक्त्वेन क्रीडामयैकराहित्येन तु नानाभावान् अनेकान् जीवान् पृथग्विधान् नानाभिलाषरूपान् सुखिदुःखीत्यादिपशुपक्षिमनुजतृणस्तम्बादीन् सर्वेषु भूतेषु येन पश्यति तज्ज्ञानं राजसं विक्षिप्तमानसात्मकं विद्धि।
 </details>
 </details>
 
@@ -443,10 +471,43 @@ The knowledge, which merely apprehends separateness in all beings, i.e., the var
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.21॥ राजसं ज्ञानमाह **-- पृथक्त्वेनेति।** पृथक्त्वेन तु
-यज्ज्ञानमित्यस्यैव विवरणं सर्वेषु भूतेषु देहेषु नानाभावान्वस्तुत
-एवानेकान्क्षेत्रज्ञान् पृथग्विधान्सुखीदुःखीत्यादिरूपेण विलक्षणान् येन
-ज्ञानेन वेत्ति तज्ज्ञानं राजसं विद्धि।
+॥18.21॥ राजसं ज्ञानमाह **-- पृथक्त्वेनेति।** पृथक्त्वेन तु यज्ज्ञानमित्यस्यैव विवरणं सर्वेषु भूतेषु देहेषु नानाभावान्वस्तुत एवानेकान्क्षेत्रज्ञान् पृथग्विधान्सुखीदुःखीत्यादिरूपेण विलक्षणान् येन ज्ञानेन वेत्ति तज्ज्ञानं राजसं विद्धि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/21_pRthaktvena_tu.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+राजसं ज्ञानम् आह सर्व-भूतेषु जीवात्मनः पृथक्त्वेन यज् ज्ञानम् इति । देह-नाश एवात्मनो नाश इत्य् असुराणां मतम् । अतएव पृथक् पृथग् देहेषु पृथक् पृथग् एवात्मेति तथा शास्त्र-करणात् पृथग्-विधान् नानाभावान् नानाभिप्रायान् । आत्मा सुख-दुःखाश्रय इति । सुख-दुःखाद्यनाश्रय इतिइ जड इति चेतन इति व्यापक इति । अऊउ-स्वरूप इति । अनेक इति इत्यादि कल्पान् येन एक इत्यादि वेद तद् राजसम् ॥२१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+राजस-ज्ञानम् आह पृथक्त्वेनेति । सर्वेषु भूतेषु देव-मनुष्यादि-देहेषु जीवात्मनः पृथक्त्वेन यज् ज्ञानं देह-विनाश एवात्म-विनाश इति यज् ज्ञानम् इत्य् अर्थः । येन च नाना-विधान् भावान् अभिप्रायान् वेत्ति । देह एवात्मेति देहाद् अन्यो देह-परिमाण आत्मेति । क्षणिक-विज्ञानम् आत्मेति नित्यावज्ञान-मात्र-विभुर् आत्मेति । देहाद् अन्यो नव-विशेष-गुणाश्रयो ऽजडो विभुर् आत्मेत्य् एवं लोकायतिक-जैन-बौद्ध-मायि-तार्किकादि-वादान् येन जानाति तद् राजसं ज्ञानम् ॥२१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/21_pRthaktvena_tu.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+राजसं ज्ञानमाह-पृथक्त्वेनेति । तुशब्दः पूर्वोक्तान्निकृष्टत्वद्योतनार्थः । पृथक्त्वेन दृश्यमानेषु ब्राह्मणादिषूत्तमाधमतया प्रतीयमानेषु भूतेषु नानाभावाञ्जीवात्मनः पृथग्विधान् तत्तद्देहयोगादुत्तमाधमान् सुखिदुःखिनः यज्ज्ञानं वेत्ति येन ज्ञानेन पुरुषो जानाति तज्ज्ञानं राजसं विद्धि।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+यच्च ज्ञानं सर्वेषु भूतेषु सर्ववस्तुषु पृथग्विधान् परस्परविलक्षणान् नानाभावान् नानात्वानि । वैविध्यमित्यर्थः । पृथक्त्वेनैव यथावदेव पृथक्त्वेन वेत्ति तत् ज्ञानं राजसं विद्धि । यथा प्रतीयमानतयैव यत् ज्ञानं भवति तद्राजसमित्यर्थः ॥ २१ ॥
+</details>
 
 </details>
 
@@ -472,8 +533,7 @@ The knowledge, which merely apprehends separateness in all beings, i.e., the var
 
 <details><summary>शङ्करनारायणः</summary>
 
-18.21. That instrument-of-knowledge, by means of which one considers the varied natures of different sorts in all beings as \[really\]
-different-that is regarded to be of the Rajas (Strand).
+18.21. That instrument-of-knowledge, by means of which one considers the varied natures of different sorts in all beings as \[really\] different-that is regarded to be of the Rajas (Strand).
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -483,20 +543,45 @@ different-that is regarded to be of the Rajas (Strand).
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.21 पृथक्त्वेन as different from one another; तु but; यत् which;
-ज्ञानम् knowledge; नानाभावान् various entities; पृथग्विधान् of distinct kinds; वेत्ति knows; सर्वेषु (in) all; भूतेषु in beings; तत् that;
-ज्ञानम् knowledge; विद्धि know; राजसम् Rajasic.Commentary Knowledge which sees As knowledge cannot be an agent; this should be interpreted to mean knowledge by which one sees.Entities Selves or souls.Different from one another Regarding them as different in different bodies.The knowledge that is led by the idea of separateness is passionate.
-Enveloping as it does the manifold creation with the veil of separateness; it deludes even the wise man. Owing to passionate knowledge; beings appear to be separate and the perception of unity is also lost sight of. That knowledge which beholds multiplicity in created objects and differentiates them as being small or great; according to their form and size; is of passionate nature and tainted. A man with passionate knowledge sees diversity everywhere. He beholds the many only.Now I will explain to thee; O Arjuna; knowledge that is of the ality of darkness; in order that thou mayest avoid it.
+18.21 पृथक्त्वेन as different from one another; तु but; यत् which; ज्ञानम् knowledge; नानाभावान् various entities; पृथग्विधान् of distinct kinds; वेत्ति knows; सर्वेषु (in) all; भूतेषु in beings; तत् that; ज्ञानम् knowledge; विद्धि know; राजसम् Rajasic.Commentary Knowledge which sees As knowledge cannot be an agent; this should be interpreted to mean knowledge by which one sees.Entities Selves or souls.Different from one another Regarding them as different in different bodies.The knowledge that is led by the idea of separateness is passionate. Enveloping as it does the manifold creation with the veil of separateness; it deludes even the wise man. Owing to passionate knowledge; beings appear to be separate and the perception of unity is also lost sight of. That knowledge which beholds multiplicity in created objects and differentiates them as being small or great; according to their form and size; is of passionate nature and tainted. A man with passionate knowledge sees diversity everywhere. He beholds the many only.Now I will explain to thee; O Arjuna; knowledge that is of the ality of darkness; in order that thou mayest avoid it.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But the knowledge by which one sees as distinct, in all beings, different entities of various kinds, should be known to be Rājasika.
+
+The Rājasika knowledge is being stated: But etc. But the knowledge by which one sees as distinct—this clause is elaborated in the rest of the verse—In all beings, or bodies, really different entities, or souls, of various kinds, diversely conditioned by pleasure, pain, etc., should be known to be Rājasika.
 </details>
 
 <details><summary>Telang</summary>
 
 Know that knowledge to be passionate, which is (based) on distinctions (between different entities), which sees in all things various entities of different kinds.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That knowledge which discerneth all things as diverse essences of different kinds in consequence of their separateness, know that that knowledge hath the quality of passion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But that knowledge which sees in all beings various entities of distinct kinds as different from one another, know thou that knowledge as Râjasika.
+
+> *Note:* Entities: Souls.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But that knowledge which regardeth the
+
+several manifold existences in all beings as separate, that knowledge know thou as of passion ;(21)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But that knowledge which regardeth the several manifold existences in all beings as separate, that knowledge know thou as of passion. (21)
+
+**पृथक्त्वेन** by separateness; **तु** indeed; **यत्** which; **ज्ञानं** wisdom; **नाना** various; **भावान्** natures; **पृथग्विधान्** of various kinds; **वेत्ति** kuows; **सर्वेषु** (in) all; **भूतेषु** in beings; **तत्** that; **ज्ञानं** knowledge; **विद्धि** know; **राजसं** râjasic.
 </details>
 </details>
 
@@ -507,44 +592,36 @@ Know that knowledge to be passionate, which is (based) on distinctions (between 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.21।। परन्तु जो ज्ञान अर्थात् जिस ज्ञानके द्वारा मनुष्य सम्पूर्ण
-प्राणियोंमें अलग-अलग अनेक भावोंको अलग-अलग रूपसे जानता है, उस ज्ञानको तुम
-राजस समझो।
+॥18.21॥ परन्तु जो ज्ञान अर्थात् जिस ज्ञानके द्वारा मनुष्य सम्पूर्ण प्राणियोंमें अलग-अलग अनेक भावोंको अलग-अलग रूपसे जानता है, उस ज्ञानको तुम राजस समझो।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.21।।***व्याख्या --***  **पृथक्त्वेन तु (टिप्पणी प₀ 904.1)
-यज्ज्ञानं नानाभावान् पृथग्विधान् --** राजस ज्ञानमें राग की मुख्यता होती
-है -- **रजो रागात्मकं विद्धि** (गीता 14। 7)। रागका यह नियम है कि वह
-जिसमें आ जाता है; उसमें किसीके प्रति आसक्ति; प्रियता पैदा करा देता है और
-किसीके प्रति द्वेष पैदा करा देता है। इस रागके कारण ही मनुष्य; देवता;
-यक्षराक्षस; पशुपक्षी; कीटपतङ्ग; वृक्षलता आदि जितने भी चरअचर प्राणी हैं;
-उन प्राणियोंकी विभिन्न आकृति; स्वभाव; नाम; रूप; गुण आदिको लेकर राजस
-ज्ञानवाला मनुष्य उनमें रहनेवाली एक ही अविनाशी आत्माको तत्त्वसे अलगअलग
-समझता है।**वेत्ति सर्वेषु भूतेषु तज्ज्ञानं विद्धि राजसम् --** इसी तरह
-जिस ज्ञानसे मनुष्य अलगअलग शरीरोंमें अन्तःकरण; स्वभाव; इन्द्रियाँ; प्राण
-आदिके सम्बन्धसे प्राणियोंको भी अलगअलग मानता है; वह ज्ञान राजस कहलाता है।
-राजस ज्ञानमें जडचेतनका विवेक नहीं होता।  
+॥18.21॥***व्याख्या --***  **पृथक्त्वेन तु (टिप्पणी प॰ 904.1) यज्ज्ञानं नानाभावान् पृथग्विधान् --** राजस ज्ञानमें राग की मुख्यता होती है -- **रजो रागात्मकं विद्धि** (गीता 14। 7)। रागका यह नियम है कि वह जिसमें आ जाता है; उसमें किसीके प्रति आसक्ति; प्रियता पैदा करा देता है और किसीके प्रति द्वेष पैदा करा देता है। इस रागके कारण ही मनुष्य; देवता; यक्षराक्षस; पशुपक्षी; कीटपतङ्ग; वृक्षलता आदि जितने भी चरअचर प्राणी हैं; उन प्राणियोंकी विभिन्न आकृति; स्वभाव; नाम; रूप; गुण आदिको लेकर राजस ज्ञानवाला मनुष्य उनमें रहनेवाली एक ही अविनाशी आत्माको तत्त्वसे अलगअलग समझता है।**वेत्ति सर्वेषु भूतेषु तज्ज्ञानं विद्धि राजसम् --** इसी तरह जिस ज्ञानसे मनुष्य अलगअलग शरीरोंमें अन्तःकरण; स्वभाव; इन्द्रियाँ; प्राण आदिके सम्बन्धसे प्राणियोंको भी अलगअलग मानता है; वह ज्ञान राजस कहलाता है। राजस ज्ञानमें जडचेतनका विवेक नहीं होता।  
   
 ***सम्बन्ध --***  अब तामस ज्ञानका वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.21।। जब हम इन्द्रिय; मन और बुद्धि के माध्यम से जगत् का अवलोकन करते
-हैं; तब; निसन्देह उसमें हमें असंख्य प्रकार के भेद दृष्टिगोचर होते हैं।
-परन्तु जो वस्तु जिस रूप में दिखाई देती है; उसके उसी रूप को सत्य समझ लेना
-अविवेक का लक्षण है। राजसी पुरुष का मन सदैव चंचल और अस्थिर रहने के कारण
-वह कभी शान्त मन से विचार नहीं कर पाता और यही कारण है कि वह दृष्टिगोचर
-भेद; जैसे वनस्पति; पशु; मनुष्य आदि को परस्पर सर्वथा भिन्न और सत्य मान
-लेता है। ऐसे ज्ञान को राजस ज्ञान कहते हैं।
+॥18.21॥ जब हम इन्द्रिय; मन और बुद्धि के माध्यम से जगत् का अवलोकन करते हैं; तब; निसन्देह उसमें हमें असंख्य प्रकार के भेद दृष्टिगोचर होते हैं। परन्तु जो वस्तु जिस रूप में दिखाई देती है; उसके उसी रूप को सत्य समझ लेना अविवेक का लक्षण है। राजसी पुरुष का मन सदैव चंचल और अस्थिर रहने के कारण वह कभी शान्त मन से विचार नहीं कर पाता और यही कारण है कि वह दृष्टिगोचर भेद; जैसे वनस्पति; पशु; मनुष्य आदि को परस्पर सर्वथा भिन्न और सत्य मान लेता है। ऐसे ज्ञान को राजस ज्ञान कहते हैं।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.21।। जिस ज्ञान के द्वारा मनुष्य समस्त भूतों में नाना भावों को
-पृथक्-पृथक् जानता है, उस ज्ञान को तुम राजस जानो।।
+॥18.21॥ जिस ज्ञान के द्वारा मनुष्य समस्त भूतों में नाना भावों को पृथक्-पृथक् जानता है, उस ज्ञान को तुम राजस जानो॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+किंतु जो ज्ञान अर्थात् जिस ज्ञानके द्वारा मनुष्य सम्पूर्ण भूतोंमें भिन्न-भिन्न प्रकारके नाना भावोंको अलग-अलग जानता है, उस ज्ञानको तू राजस जान[२]॥२१॥
+
+[२]:कीट, पतंग, पशु, पक्षी, मनुष्य, राक्षस और देवता आदि जितने भी प्राणी हैं, उन सबमें आत्माको उनके शरीरोंकी आकृतिके भेदसे और स्वभावके भेदसे भिन्न-भिन्न प्रकारके अनेक और अलग-अलग समझना ही राजस ज्ञान है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.21॥ जिस ज्ञान द्वारा मनुष्य सभी जीवों को अलग अलग विभिन्न प्रकार का देखता है, उस ज्ञान दृष्टि को तुम राजसिक जानो ।
 </details>
 </details>
 

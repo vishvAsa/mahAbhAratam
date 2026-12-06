@@ -16,7 +16,7 @@ title = "15 शरीरवाङ्मनोभिर्यत्कर्म"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/15_sharIravA~Nmanobh.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 शरीरवाङ्मनोभिर्यत्कर्म प्रारभते नरः।  
 न्याय्यं वा विपरीतं वा पञ्चैते तस्य हेतवः॥18.15॥
@@ -39,6 +39,7 @@ title = "15 शरीरवाङ्मनोभिर्यत्कर्म"
 ॥18.15॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥18.15॥ उक्त-विवरणतया श्लोक-द्वयस्यापुनर्-उक्तिं  
@@ -52,6 +53,7 @@ title = "15 शरीरवाङ्मनोभिर्यत्कर्म"
 **पञ्चैते हेतवः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 For all actions, performed through body, words or mind, whether they be authorized by the Sastras or not, the causes are these five.
@@ -82,6 +84,7 @@ For all actions, performed through body, words or mind, whether they be authoriz
 अधिष्ठीयते जीवात्मनेति महा-भूत-सङ्घात-रूपं शरीरम् अधिष्ठानम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 (1) The body, which is a conglomeration of the 'great elements,' is known as the seat, since it is governed by the individual self.
@@ -109,6 +112,7 @@ For all actions, performed through body, words or mind, whether they be authoriz
 इति च सूत्रोपपादितम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 (2) The agent is the individual self. That this individual self is the knower and the agent is established in the Vedanta-Sutras: 'For this reason, (the individual self) is the knower' (2.3.18) and 'The agent, on account of the scripture having a purport' (2.3.33.).
@@ -132,6 +136,7 @@ For all actions, performed through body, words or mind, whether they be authoriz
 **पृथग्-विधं** कर्म-निष्पत्तौ पृथग्-व्यापारम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 (3) The organs of various kinds are the five motor organs like that of speech, hands, feet etc., along with the mind. They are of various kinds, viz., they have different functions in completing an action.
@@ -164,11 +169,10 @@ For all actions, performed through body, words or mind, whether they be authoriz
 **विविधा च चेष्टा** विविधा वृत्तिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-(4) The different and distinctive functions of vital air - here the expression 'functions'
-(Cesta) means several functions. Distinctive are the functions of this
-fivefold vital air which sustains the body and senses through its divisions of Prana, Apana etc.
+(4) The different and distinctive functions of vital air - here the expression 'functions' (Cesta) means several functions. Distinctive are the functions of this fivefold vital air which sustains the body and senses through its divisions of Prana, Apana etc.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -208,10 +212,10 @@ fivefold vital air which sustains the body and senses through its divisions of P
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-(5) Divinity is the fifth among these causes. The purport is this: Among these, which constitute the conglomeration of causes of work the Divinity is the fifth. It is the Supreme Self, the Inner Ruler, who is the main cause in completing the action. It has been already affirmed: 'I am seated in the hearts of all. From Me are memory, knowledge and their removal also' (15.15), and He will say further: 'The Lord, O Arjuna, lives in the heart of every being casuing them to spin round and round by His power as if set on a wheel'
-(18.61).
+(5) Divinity is the fifth among these causes. The purport is this: Among these, which constitute the conglomeration of causes of work the Divinity is the fifth. It is the Supreme Self, the Inner Ruler, who is the main cause in completing the action. It has been already affirmed: 'I am seated in the hearts of all. From Me are memory, knowledge and their removal also' (15.15), and He will say further: 'The Lord, O Arjuna, lives in the heart of every being casuing them to spin round and round by His power as if set on a wheel' (18.61).
 </details>
 
 <details><summary>वेङ्कटनाथः - दैव-शब्दार्थ-विचारः</summary>
@@ -298,10 +302,10 @@ fivefold vital air which sustains the body and senses through its divisions of P
 "परात् तु तच्छ्रुतेः" (ब्र॰ सू॰ 2।3।41) इत्य् उपपादितम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-The agency of the individual self is dependent on the Supreme
-Self as established in the aphorism: 'But from the Supreme, because the scripture says so' (B. S., 2.3.41).
+The agency of the individual self is dependent on the Supreme Self as established in the aphorism: 'But from the Supreme, because the scripture says so' (B. S., 2.3.41).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -322,6 +326,7 @@ Self as established in the aphorism: 'But from the Supreme, because the scriptur
 विधि-निषेध-शास्त्राण्य् अनर्थकानि स्युः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Now an objection may be raised in this way: If the agency of the individual self is dependent on the Supreme Self and the individual self cannot be charged with moral responsibility, then the scriptures containing injunctions and prohibitions become useless, as the individual self cannot be enjoined to act in regard to any action.
@@ -349,6 +354,7 @@ Now an objection may be raised in this way: If the agency of the individual self
 "कृत-प्रयत्नापेक्षस् तु विहित-प्रतिषिद्धावैयर्थ्यादिभ्यः" (ब्र॰ सू॰ 2।3।42) इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The objection is disposed off by the author of the Vedanta-Sutras in the aphorism: 'But with a view to the effects made on account of the purposelessness of injunctions and prohibitions' (2.3.42).
@@ -373,11 +379,10 @@ The objection is disposed off by the author of the Vedanta-Sutras in the aphoris
 बहूनां हेतुत्वं विधि-निषेध-भाक्त्वं चेति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-The purport is this: By means of his senses, body etc., granted by the Supreme Self - having Him for their support, empowered by Him, and thus deriving power from Him - the individual self begins, of his own free will, the effort for directing the senses etc., for the purpose of performing actions conditioned by his body and organs. The individual self Itself, of Its own free will, is responsible for activity, since the Supreme Self, abiding within, causes It to act only by granting His permission, just as works such as moving heavy stones and timber are collectively the labour of many persons and they are together responsible for the effect. But each one of them
-(severally) also is responsible for it. In the same way each individual
-is answerable to Nature's law in the form of positive and negative ;ndments.
+The purport is this: By means of his senses, body etc., granted by the Supreme Self - having Him for their support, empowered by Him, and thus deriving power from Him - the individual self begins, of his own free will, the effort for directing the senses etc., for the purpose of performing actions conditioned by his body and organs. The individual self Itself, of Its own free will, is responsible for activity, since the Supreme Self, abiding within, causes It to act only by granting His permission, just as works such as moving heavy stones and timber are collectively the labour of many persons and they are together responsible for the effect. But each one of them (severally) also is responsible for it. In the same way each individual is answerable to Nature's law in the form of positive and negative ;ndments.
 </details>
 
 <details><summary>वेङ्कटनाथः - जीव-कर्तृत्वे परापेक्षत्व-परिहारः</summary>
@@ -454,6 +459,57 @@ is answerable to Nature's law in the form of positive and negative ;ndments.
 <details><summary>Govindacharya</summary>
 
 ‘Whatsoever act man doth by the body, speech and mind,—right or the reverse,—these five are its causes.’
+
+Right = That which Śāstra sanctions.
+
+The reverse = That which Śāstra proscribes.
+
+In all acts of any nature, whether they pertain to body, or speech or the mind, the following are their five-fold causes:—(1) adhishṭhānam = Seat = body, since it is the locus of the jīvātma, (soul)—or the collocation of the five great Elements: (Earth etc.,);
+
+(2). Kartā = Actor = jīvātma; or jīvātma endowed with the properties of intelligence and action (or capacities to think and to act) as established in the Brahma-Sūtras:
+
+‘He is knower (or intelligent),—therefore.’[^gov_18_15_1]
+
+[^gov_18_15_1]: II-3-19: ‘Jño’taeva.’
+
+‘He is actor,—Sāstrās (thus alone) becoming significant. ;[^gov_18_15_2]
+
+[^gov_18_15_2]: Br: Sūts II-3-33 ‘Karta &c.,’
+
+(3). The various instruments or organs (=karaṇam) are the quintuple groups, voice, hands, feet etc., with the manas = the organs endowed with different functions .all combining to produce an act.;
+
+(4). The several functions of various sorts mean the several functions of the five-fold (vital) air, in its divisions of Prāṇa, Apāna, etc. vitalizing the body and the senses ;
+
+(5) The Divinity (=Daivam) the Fifth: Divinity = Paramātma, the Inner Guide, is the Chief Fifth Factor in completing an act, since it has already been affirmed :
+
+‘Verily am I enthroned in the hearts of all; from Me is memory, wisdom and conjecture etc.’, (Gi: XV-15)
+
+And further also it will be found stated :
+
+‘Īṣvara, Arjuna! is seated in the heart-region of all beings, whirling all beings (as if) mounted on a machine.’ (Gi: XVIII-61).
+
+That the Jīvātma’s actorship (or the capacity of Jīvātma to act) is dependent on Paramātma, is established in the Brahma-Sūtras :
+
+‘Verily from (Him) the Superior—(for) so declares the Śruti.’[^gov_18_15_3]
+
+[^gov_18_15_3]: Br: Sūt: II-3-40.
+
+It may be brought forward as an objection that if Jīvātma’s agentship (or actorship) is dependent (or consequent) on Paramātma, then Jīvātma has no concern in work, and then the Ṣāstras embodying rules of injunction and interdiction become useless! This objection was however anticipated by the Sāstra-kāra himself, and met thus:
+
+‘But with a view to the efforts made;—on account of the (otherwise) purposelessness of the mandates and prohibitions (of Sāstras).[^gov_18_15_4]
+
+[^gov_18_15_4]: Br: Lū: II-3-41: 'Kṛita-prayama &c.,'
+
+The purport (of the whole) is this: Paramātma grants the body and its organs, and also the powers inherent in them, all dependent on Him; and Jīvātma, so equipped, and so empowered, but dependent himself on Him, manifests his will in the shape of effort through the organs. And Paramātma who is located inside him, allows him to act by His (silent) sanction. Jīva (soul) may in this sense be supposed to be the actor by self-will, and becomes himself subject to the mandatory and interdictory provisions (of Śāstra); for example: A heavy stone or timber requires the help of many persons to move, and though many people do constitute the combined cause in effecting the movement, there is the chief person for whose benefit alone the movement is effected, the benefit or non-benefit of the act done by more than one agent thus (accruing to the chief agent.[^gov_18_15_5]
+
+[^gov_18_15_5]: The soul's powers are delegated. He is endowed with the free-will to use them, a Law being given him to point out how to use it. Infraction becomes punishable. The soul is the subject of punishment necessarily. See articles on Predestination and Free-will. (Theosophist, 1897).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Whatever action a person undertakes, with the body, speech and the mind, whether permitted by the scriptures or not (permitted or forbidden by the scriptures), the above mentioned five are its causal factors.
+
+(for a better understanding of Verses 18-14 and 18-15, we have to learn a lot from the following Brahma-Suuthra-s: 2-3-18: ज्ञो ऽत एव ॥ - Jna:-atha eva – for this reason that it is not created, the individual Self is the real Knower; 2-3-33: कर्ता शास्त्रार्थवत्त्वात् ॥ - Karthaa Saasthra-arThavaththvaath – The Self is the agent, because the Scriptures having a definite meaning about it; 2-3-41: परात् तु तच्-छ्रुतेः ॥ - paraath-thu thath-SRuthe: - But from the Supreme, because the Scripture says so - that the individual Self is dependent (like a servant – Sesha) on the Supreme-Self, the Supreme Lord Sriman-Narayana; and 2-3-42: कृत-प्रयत्नापेक्षस् तु विहित-प्रतिषिद्धावैयर्थ्यादिभ्यः ॥ kRutha prayathna-apekshasthu vihitha prathishiDhdhaavaiyarThy-aadhibhya: - with a view to the effects made, because of the purposelessness of the injunctions and prohibitions in the matter of the Self).
 </details>
 </details>
 
@@ -465,135 +521,120 @@ is answerable to Nature's law in the form of positive and negative ;ndments.
 <details><summary>शङ्करः</summary>
 
 ॥18.15॥ --,**शरीरवाङ्मनोभिः यत् कर्म** त्रिभिः एतैः **प्रारभते** निर्वर्तयति **नरः; न्याय्यं वा** धर्म्यं शास्त्रीयम्; **विपरीतं वा** अशास्त्रीयम् अधर्म्यं यच्चापि निमिषित-चेष्टितादि जीवन-हेतुः  
-तद् अपि पूर्व-कृत-धर्माधर्मयोर् एव कार्यम् इति न्याय्य-विपरीतयोर् एव ग्रहणेन गृहीतम्; **पञ्च एते** यथोक्ताः **तस्य** सर्वस्यैव कर्मणो **हेतवः** कारणानि॥  
-ननु एतानि अधिष्ठानादीनि सर्व-कर्मणां निर्वर्तकानि कथम् उच्यते शरीरवाङ्मनोभिः यत् कर्म प्रारभते इति नैष दोषः विधि-प्रतिषेध-लक्षणं सर्वं कर्म  
-शरीरादि-त्रय-प्रधानम् तद् अङ्गतया दर्शन-श्रवणादि च जीवन-लक्षणं त्रिधैव राशीकृतम् उच्यते शरीरादिभिः आरभते इति।  
-फलकाले ऽपि तत्-प्रधानैः साधनैः भुज्यते  
-इति पञ्चानाम् एव हेतुत्वं न विरुध्यते इति॥
-</details>
+तद् अपि पूर्व-कृत-धर्माधर्मयोर् एव कार्यम् इति न्याय्य-विपरीतयोर् एव ग्रहणेन गृहीतम्; **पञ्च एते** यथोक्ताः **तस्य** सर्वस्यैव कर्मणो **हेतवः** कारणानि॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.15॥ --,**शरीरवाङ्मनोभिः यत् कर्म** त्रिभिः एतैः **प्रारभते** निर्वर्तयति **नरः; न्याय्यं वा** धर्म्यं शास्त्रीयम्; **विपरीतं वा** अशास्त्रीयम् अधर्म्यं यच्चापि निमिषितचेष्टितादि जीवनहेतुः तदपि पूर्वकृतधर्माधर्मयोरेव कार्यमिति न्याय्यविपरीतयोरेव ग्रहणेन गृहीतम्; **पञ्च एते** यथोक्ताः **तस्य** सर्वस्यैव कर्मणो **हेतवः** कारणानि॥ ननु एतानि अधिष्ठानादीनि सर्वकर्मणां निर्वर्तकानि कथम् उच्यते शरीरवाङ्मनोभिः यत् कर्म प्रारभते इति नैष दोषः विधिप्रतिषेधलक्षणं सर्वं कर्म शरीरादित्रयप्रधानम् तदङ्गतया दर्शनश्रवणादि च जीवनलक्षणं त्रिधैव राशीकृतम् उच्यते शरीरादिभिः आरभते इति। फलकालेऽपि तत्प्रधानैः साधनैः भुज्यते इति पञ्चानामेव हेतुत्वं न विरुध्यते इति॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.15 Yat, whatever; karma, action; narah, a man; prarabhate, performs;
-with these three-sarira-van-manobhih, with the body, speech and mind; be
-it nyayyam, just, rigtheous, conforming to the scriptures; va, or;
-viparitam, its reverse, not conforming to the scriptures, unrighteous;
-and even such activities like closing the eyes etc. whch are conseent on
-the fact of living (i.e. instinctive acts)-they also are certainly the
-result of righteous and unrighteous acts done in earlier lives, and
-hence they are understood by the very, use of the words 'just and its
-reverse'-; tasya, of it, of all activities without exception; ete,
-these; panca, five, as mentioned; are the hetavah, causes. Objection:
-Well, are not the locus etc. the cause of all actions; Why is it said,
-'৷৷.performs with the body, speech and mind'; Reply: This fault does not
-arise. All actions described as 'enjoined' or 'prohibited' are mainly
-based on the three, body etc. Seeing, hearing, etc., which are
-characteristics of life and are subsidiaries to these (body etc.)
-\[Seeing etc. are accomplished by the eye etc., which are part and
-parcel of the body etc.\] , are divided into three groups and spoken of
-in, 'performs with the body,' etc. Even at the time of reaping the
-fruits (of actions), they are experienced mainly through these (three).
-Hence, there is no contradiction with the assertion that the five are
-the causes.
+18.15 Yat, whatever; karma, action; narah, a man; prarabhate, performs; with these three-sarira-van-manobhih, with the body, speech and mind; be it nyayyam, just, rigtheous, conforming to the scriptures; va, or; viparitam, its reverse, not conforming to the scriptures, unrighteous; and even such activities like closing the eyes etc. whch are conseent on the fact of living (i.e. instinctive acts)-they also are certainly the result of righteous and unrighteous acts done in earlier lives, and hence they are understood by the very, use of the words 'just and its reverse'-; tasya, of it, of all activities without exception; ete, these; panca, five, as mentioned; are the hetavah, causes.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.15॥ मन; वाणी और शरीरसे अर्थात् इन तीनोंके द्वारा मनुष्य जो कुछ
-न्याययुक्त -- धर्ममयशास्त्रीय अथवा धर्मविरुद्ध -- अशास्त्रीय कर्म करता
-है; उन सबके ये उपर्युक्त पाँच हेतु यानी कारण हैं। जीवनके लिये जो कुछ आँख
-खोलनेमूँदने आदिकी भी चेष्टाएँ की जाती हैं; वे भी; पहले किये हुए पुण्य और
-पापका ही परिणाम हैं। अतः न्याय और विपरीत ( अन्याय ) के ग्रहणसे ऐसी समस्त
-चेष्टाओंका भी ग्रहण हो जाता,है। पू₀ -- जब कि अधिष्ठानादि ही समस्त
-कर्मोंके कारण हैं; तब यह कैसे कहा जाता है कि मन; वाणी और शरीरसे कर्म
-करता है उ₀ -- यह दोष नहीं है। विहित और निषेधरूप सारे कर्म शरीर; वाणी और
-मन इन्हीं तीनोंकी प्रधानतासे होनेवाले हैं; तथा देखनासुनना आदि
-जीवननिमित्तक चेष्टाएँ भी उन्हीं कर्मोंकी अङ्गभूत हैं; इसलिये समस्त
-कर्मोंको तीन भागोंमें बाँटकर ऐसा कहते हैं कि जो कुछ भी शरीर आदिद्वारा
-कर्म करता है ( क्योंकि ) फलभोगके समय भी शरीर आदि प्रधान कारणोंद्वारा ही
-फल भोगा जाता है। सुतरां उपर्युक्त अधिष्ठानादि पाँच कारणोंकी हेतुता ठीक
-है; इसमें विरोध नहीं है।
+॥18.15॥ मन; वाणी और शरीरसे अर्थात् इन तीनोंके द्वारा मनुष्य जो कुछ न्याययुक्त -- धर्ममयशास्त्रीय अथवा धर्मविरुद्ध -- अशास्त्रीय कर्म करता है; उन सबके ये उपर्युक्त पाँच हेतु यानी कारण हैं। जीवनके लिये जो कुछ आँख खोलनेमूँदने आदिकी भी चेष्टाएँ की जाती हैं; वे भी; पहले किये हुए पुण्य और पापका ही परिणाम हैं। अतः न्याय और विपरीत ( अन्याय ) के ग्रहणसे ऐसी समस्त चेष्टाओंका भी ग्रहण हो जाता,है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.15॥ पञ्चानाम् अधिष्ठानादीनामुक्तानां सर्व-कर्म-सिद्ध्य्-अर्थत्वं स्फुटयति
--- **शरीरेति।** ननु जीवन-कृतं निमेषोन्मेषादि-कर्मान्तरं साधारणम् अस्ति तत्कथं
-राशि-द्वय-करणम् इति तत्राह -- **यच् चेति।** अधिष्ठानादीनां कर्म-मात्र-हेतुत्वं
-प्रतिज्ञाय शारीरादि-त्रिविध-कर्म-हेतुत्वोक्तिरयुक्तेति शङ्कते --
-**नन्व् इति।** पूर्वापर-विरोधं परिहरति -- **नैष दोष इति।** ननु जीवन-कृतानि
-स्वाभाविकानि कर्माणि दर्शनादीनि विधि-निषेध-बाह्यत्वान्न
-देहादिनिर्वर्त्यानीत्याशङ्क्याह -- **तद् अङ्गतयेति।** तस्य देहादित्रयस्य
-प्रधानस्याङ्गं चक्षुर्-आदि तन्-निष्पाद्यत्वेन,जीवन-कृतं दर्शनादि
-प्रधान-कर्मण्य् अन्तर्भूतम् इति  
-त्रैविध्यमविरुद्धमित्यर्थः।  
-देहाद्यारम्भे
-त्रिविधे कर्मणि सर्व-कर्मान्तर्भावे ऽपि कथं पञ्चानामेवाधिष्ठानादीनां तत्र
-हेतुत्वं फलोपभोगकाले कारणान्तरापेक्षा-संभवाद् इत्याशङ्क्य जन्म-काल-भाविनो
-भोग-काल-भाविनश् च सर्वस्य कारणस्य  
-तेष्वेवान्तर्भावान्मैवमित्याह --
-**फलेति।**
+॥18.15॥ पञ्चानाम् अधिष्ठानादीनामुक्तानां सर्व-कर्म-सिद्ध्य्-अर्थत्वं स्फुटयति -- **शरीरेति।** ननु जीवन-कृतं निमेषोन्मेषादि-कर्मान्तरं साधारणम् अस्ति तत्कथं राशि-द्वय-करणम् इति तत्राह -- **यच् चेति।** अधिष्ठानादीनां कर्म-मात्र-हेतुत्वं प्रतिज्ञाय शारीरादि-त्रिविध-कर्म-हेतुत्वोक्तिरयुक्तेति शङ्कते -- **नन्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सरीरम्, वाक्कु मऩम् आगिय मूऩ्ऱिऩालुम् मऩिदऩ् सास्तिरत् तिल् उळ्ळ नियायमाऩ तर्मत्तुडऩ् सास्तिरत्तिल् कूऱप्पॆऱ्ऱ तुम्, अल्लदु तर्मत्तिऱ्कु विरोदमाऩ सास्तिरत्तिल् इल्लाद कर् मङ्गळैच् चॆय्गिऱाऩ्। इवै ऎल्लावऱ्ऱिऱ्कुम् मेले कूऱिय ऐन्दुम् कर्मत्तिऱ्कु कारणमागिऩ्ऱऩ। इमै कॊट्टुदल् मुदलिय जीविप्पदऱ्कु कारणम् ऎदुवो अदुवुम् मुऩ्बु सॆय्यप्पट्ट तर्म, अदर्मङ्गळिऩ् कारियम् आदलाल् नेर्मैयाऩदु, विरोदमाऩदु ऎऩ्ऱ नियायत्तिऩाल्दाऩ् किरहिक्कप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+ननु एतानि अधिष्ठानादीनि सर्व-कर्मणां निर्वर्तकानि कथम् उच्यते शरीरवाङ्मनोभिः यत् कर्म प्रारभते इति नैष दोषः विधि-प्रतिषेध-लक्षणं सर्वं कर्म  
+शरीरादि-त्रय-प्रधानम् तद् अङ्गतया दर्शन-श्रवणादि च जीवन-लक्षणं त्रिधैव राशीकृतम् उच्यते शरीरादिभिः आरभते इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Well, are not the locus etc. the cause of all actions; Why is it said, '…performs with the body, speech and mind'; Reply: This fault does not arise. All actions described as 'enjoined' or 'prohibited' are mainly based on the three, body etc. Seeing, hearing, etc., which are characteristics of life and are subsidiaries to these (body etc.) \[Seeing etc. are accomplished by the eye etc., which are part and parcel of the body etc.\] , are divided into three groups and spoken of in, 'performs with the body,' etc. Even at the time of reaping the fruits (of actions), they are experienced mainly through these (three).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- जब कि अधिष्ठानादि ही समस्त कर्मोंके कारण हैं; तब यह कैसे कहा जाता है कि मन; वाणी और शरीरसे कर्म करता है उ॰ -- यह दोष नहीं है। विहित और निषेधरूप सारे कर्म शरीर; वाणी और मन इन्हीं तीनोंकी प्रधानतासे होनेवाले हैं; तथा देखनासुनना आदि जीवननिमित्तक चेष्टाएँ भी उन्हीं कर्मोंकी अङ्गभूत हैं; इसलिये समस्त कर्मोंको तीन भागोंमें बाँटकर ऐसा कहते हैं कि जो कुछ भी शरीर आदिद्वारा कर्म करता है ( क्योंकि ) फलभोगके समय भी शरीर आदि प्रधान कारणोंद्वारा ही फल भोगा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पूर्वापर-विरोधं परिहरति -- **नैष दोष इति।** ननु जीवन-कृतानि स्वाभाविकानि कर्माणि दर्शनादीनि विधि-निषेध-बाह्यत्वान्न देहादिनिर्वर्त्यानीत्याशङ्क्याह -- **तद् अङ्गतयेति।** तस्य देहादित्रयस्य प्रधानस्याङ्गं चक्षुर्-आदि तन्-निष्पाद्यत्वेन,जीवन-कृतं दर्शनादि प्रधान-कर्मण्य् अन्तर्भूतम् इति  
+त्रैविध्यमविरुद्धमित्यर्थः। देहाद्यारम्भे त्रिविधे कर्मणि सर्व-कर्मान्तर्भावे ऽपि कथं पञ्चानामेवाधिष्ठानादीनां तत्र हेतुत्वं फलोपभोगकाले कारणान्तरापेक्षा-संभवाद् इत्याशङ्क्य जन्म-काल-भाविनो भोग-काल-भाविनश् च सर्वस्य कारणस्य  
+तेष्वेवान्तर्भावान्मैवमित्याह -- **फलेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदिष्ट्टाऩम् मुदलियवैगळे ऎल्लाक् कर्मङ्गळुक्कुम् कारणमाय् इरुक्कैयिल् ऎव्वाऱु मऩम्, वाक्कु, सरीरम् इवैगळाल् कर्मम् सॆय्यप्पडुगिऱदु ऎऩ्ऱु कूऱमुडियुम्?
+
+इन्द तोषम् एऱ्पडादु। विहिद कर्मङ्गळुम्, निषित्त कर्मङ्गळुम् आगिय ऎल्लाक् कर्मङ्गळुक्कुम् सरीरम्, वाक्कु मऩम् आगिय इम्मूऩ्ऱुम् मुक्यमाऩवै। अव्वाऱेबार्त्तल् केट्टल् मुदलिय जीवऩत्तिऱ्कु कारणमाऩ सॆयल्गळुम् अन्द कर्मङ्गळुक्कु अङ्ग पूदमागिऱदु। आगैयाल् ऎल्लाक्कर्मङ्गळुम् मूऩ्ऱुविदमागप् पिरिक्कप्पट्टु सरीरम् मुदलियवैगळाल् सॆयल्बडुगिऩ्ऱऩ ऎऩ्ऱु कूऱप्पडुगिऩ्ऱदु। अव्वाऱेबलऩै अऩुबविक्कुम् समयत्तिलुम् सरीरम् मुदलिय पिरदाऩ कारणङ्गळाल् ताऩ् पलबोगम् एऱ्पडुगिऱदु। मेले कूऱप्पट्ट अदिष्ट् टाऩम् मुदलिय ऐन्दु कारणङ्गळ् एदुवाऩदु सरिये। विरोदम् अल्ल।
+
+</details>
+
+</details>
+
+  
+फलकाले ऽपि तत्-प्रधानैः साधनैः भुज्यते  
+इति पञ्चानाम् एव हेतुत्वं न विरुध्यते इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, there is no contradiction with the assertion that the five are the causes.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां उपर्युक्त अधिष्ठानादि पाँच कारणोंकी हेतुता ठीक है; इसमें विरोध नहीं है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.15॥**शरीरेति।** न्याय्यं धर्म्यं शास्त्रीयम्।
-विपरीतमन्याय्यमधर्म्यमशास्त्रीयम्।  
-ननु शरीरादिभिस्त्रिभिर् आरभ्यते पञ्चैते
-तस्य हेतव इति च विप्रतिषिद्धमुच्यते।  
+॥18.15॥**शरीरेति।** न्याय्यं धर्म्यं शास्त्रीयम्। विपरीतमन्याय्यमधर्म्यमशास्त्रीयम्।  
+ननु शरीरादिभिस्त्रिभिर् आरभ्यते पञ्चैते तस्य हेतव इति च विप्रतिषिद्धमुच्यते।  
 नैष दोषः।  
-अत्रापि
-शरीर-पदेनाधिष्ठानस्य नर-पदेन कर्तुर्वाङ्मन इति करणस्यारभत इति चेष्टानां
-न्याय्यम् इति धर्माधर्म-रूपस्य दैवस्य च संग्रहात्।  
-सर्वेषु कर्मसु पञ्चानां
-समानेऽप्युपयोगे विधि-प्रतिषेध-लक्षणं त्रि-विधम् एव कर्म शास्त्रे
-प्रसिद्धम् इति।  
-इदं शारीरं कर्मेदं मानसम् इदं वाचिकम् इति व्यपदेशो देहादीनां
-प्राधान्यापेक्ष इति न कश्चिद् विरोधः।
+अत्रापि शरीर-पदेनाधिष्ठानस्य नर-पदेन कर्तुर्वाङ्मन इति करणस्यारभत इति चेष्टानां न्याय्यम् इति धर्माधर्म-रूपस्य दैवस्य च संग्रहात्।  
+सर्वेषु कर्मसु पञ्चानां समानेऽप्युपयोगे विधि-प्रतिषेध-लक्षणं त्रि-विधम् एव कर्म शास्त्रे प्रसिद्धम् इति।  
+इदं शारीरं कर्मेदं मानसम् इदं वाचिकम् इति व्यपदेशो देहादीनां प्राधान्यापेक्ष इति न कश्चिद् विरोधः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥18.15॥ पञ्चानां स्वरुपम् उक्त्वा कर्म-हेतुत्वम् आह -- शरीरेति।  
-यत् कर्म
-न्याय्यं वा धर्म्यं शास्त्रीयं विपरीतं वाऽधर्म्यमशास्त्रीयं य़च्चापि।
-निमिषित-चेष्टादि-जीवन-हेतुः तद् अपि पर्व-कृतधर्मादेर् एव कार्यम् इति
-न्याय्य-विपरीतयोर् ग्रहणेन ग्राह्यं यज्ञ्याय्यादि कर्म
-शरीरवाङ्ग्नोभिस्त्रिर्भिर्नरः प्रारभ्ते निर्वर्तयति यस्य सर्व-सस्यैव
-कर्मणः पञ्चैते यथोक्ता अधिष्ठानादयो हेतवः कारणानि।  
-ननु
-पञ्चैतानीत्यादिनाधिष्ठानादीनि सर्व-कर्मणां निवर्तकान्युक्तानि अत्र तु
-शरीर-वाङ्गनोभिः कर्म प्रारभत इत्य् उक्तम् अतः पूर्वापर-विरोध इति चेत्।  
-नैष दोषः।
-शरीराद्यारभ्ये त्रिविधे कर्मणि पञ्चानाम् अधिष्ठानादीनां हेतुत्वस्तय
-विवक्षणात् दर्शन-श्रवणादि च जीवन-लक्षण-त्रिविध-कर्मण्येवान्तर्भवतीति त्रिधैव
-राशीकृतमुच्यते।  
-ननु फलोपभोग-काले कारणान्तरापेक्षा-संभवात् कथं
-पञ्चानामेवाधिष्ठानादीनां तत्र हेतुत्वम् इति चेत् अपेक्षितस्य सर्वस्यापि
-कारणस्यैतेष्व् एवान्तर्भावात् पञ्चानां हेतुत्वं न विरुध्यते।
+यत् कर्म न्याय्यं वा धर्म्यं शास्त्रीयं विपरीतं वाऽधर्म्यमशास्त्रीयं य़च्चापि। निमिषित-चेष्टादि-जीवन-हेतुः तद् अपि पर्व-कृतधर्मादेर् एव कार्यम् इति न्याय्य-विपरीतयोर् ग्रहणेन ग्राह्यं यज्ञ्याय्यादि कर्म शरीरवाङ्ग्नोभिस्त्रिर्भिर्नरः प्रारभ्ते निर्वर्तयति यस्य सर्व-सस्यैव कर्मणः पञ्चैते यथोक्ता अधिष्ठानादयो हेतवः कारणानि।  
+ननु पञ्चैतानीत्यादिनाधिष्ठानादीनि सर्व-कर्मणां निवर्तकान्युक्तानि अत्र तु शरीर-वाङ्गनोभिः कर्म प्रारभत इत्य् उक्तम् अतः पूर्वापर-विरोध इति चेत्।  
+नैष दोषः। शरीराद्यारभ्ये त्रिविधे कर्मणि पञ्चानाम् अधिष्ठानादीनां हेतुत्वस्तय विवक्षणात् दर्शन-श्रवणादि च जीवन-लक्षण-त्रिविध-कर्मण्येवान्तर्भवतीति त्रिधैव राशीकृतमुच्यते।  
+ननु फलोपभोग-काले कारणान्तरापेक्षा-संभवात् कथं पञ्चानामेवाधिष्ठानादीनां तत्र हेतुत्वम् इति चेत् अपेक्षितस्य सर्वस्यापि कारणस्यैतेष्व् एवान्तर्भावात् पञ्चानां हेतुत्वं न विरुध्यते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.15॥ स्वरूपम् उक्त्वा तेषां पञ्चानां कर्म-हेतुत्वम् आह तृतीयेन।  
-शारीरं
-वाचिकं मानसिकं च विधि-प्रतिषेध-लक्षणं त्रिविधं कर्म धर्मशास्त्रेषु
-प्रसिद्ध-मक्ष-पादेन चोक्तं-प्रवृत्तिर्वाग्बुद्धि-शरीरारम्भः इति
-बुद्धिर् मनो ऽतः प्राधान्याभिप्रायेणोच्यते।  
-शरीरेण वाचा मनसा वा यत् कर्म
-प्रारभते निर्वर्तयति नरो मनुष्याधिकारत्वाच् छास्त्रस्य कीदृशं कर्म
-न्याय्यं वा; शास्त्रीयं धर्म विपरीतं वाऽशास्त्रीयमधर्मं यच् च
-निमिषित-चेष्टितादि जीवन-हेतुर् अन्यद् वा विहित-प्रतिषिद्ध-समं तत् सर्वं
-पूर्व-कृत-धर्माधर्मयोर् एव कार्यम् इति  
+शारीरं वाचिकं मानसिकं च विधि-प्रतिषेध-लक्षणं त्रिविधं कर्म धर्मशास्त्रेषु प्रसिद्ध-मक्ष-पादेन चोक्तं-प्रवृत्तिर्वाग्बुद्धि-शरीरारम्भः इति बुद्धिर् मनो ऽतः प्राधान्याभिप्रायेणोच्यते।  
+शरीरेण वाचा मनसा वा यत् कर्म प्रारभते निर्वर्तयति नरो मनुष्याधिकारत्वाच् छास्त्रस्य कीदृशं कर्म न्याय्यं वा; शास्त्रीयं धर्म विपरीतं वाऽशास्त्रीयमधर्मं यच् च निमिषित-चेष्टितादि जीवन-हेतुर् अन्यद् वा विहित-प्रतिषिद्ध-समं तत् सर्वं पूर्व-कृत-धर्माधर्मयोर् एव कार्यम् इति  
 न्याय्य-विपरीतयोर् एवान्तर्भूतम्।  
-पञ्चैते
-यथोक्ता अधिष्ठानादयस् तस्य सर्वस्यैव कर्मणो हेतवः कारणानि।
+पञ्चैते यथोक्ता अधिष्ठानादयस् तस्य सर्वस्यैव कर्मणो हेतवः कारणानि।
 </details>
 
 <details><summary>रामरायः - १५</summary>
@@ -647,6 +688,12 @@ the causes.
 <details><summary>Mahadeva Sastri</summary>
 
 Whatever action a man does by the body, speech and mind, right or the opposite, these five are its causes.
+
+Right: not opposed to dharma, taught in the sâstra. The opposite: what is opposed to dharma and opposed to sàstra. Even those actions,—the act of twinkling and the like,—which are the necessary conditions of life are denoted by the expression "the right or the opposite", since they are but the effects of the past dharma and a-dharma. Its causes: the causes of every action.
+
+(Objection):—The body, etc. (xviii. 14), are necessary factors in every action. Why do you speak of (a distinction in actions) in the words "whatever action a man does by the body, speech or mind?"
+
+(Answer):—This objection cannot be urged against us. In the performance of every action, whether enjoined or forbidden, one of the three—body, speech or mind—has a more prominent share than the rest, while seeing, hearing, and other activities, which form mere concomitants of life, are subordinate to the activity of that one. All actions are thus classed into three groups and are spoken of as performed by body, or speech, or mind. Even at the time of fruition, the fruit of an action is enjoyed through the instrumentality of body, speech and mind, one of them being more prominent than the rest. Hence no gainsaying of the assertion that all the five are the causes of action (xviii. 14).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -672,6 +719,32 @@ Whatever action a man does by the body, speech and mind, right or the opposite, 
 तस्य त्रिविधस्य कर्मणः पञ्चैते अधिष्ठानादयो हेतवः कर्म-त्रयस्य तन्-निर्वर्त्यत्वात् ।  
 ततः किमित्यपेक्षायामाह—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+शरीरग्रहणंविना सुखाधीन मप्यभावात्कर्मफलेन तस्यैवोपपादनम् । मायामयमेति । शरीरग्रहणं विशेषणमज्ञानां मायाया अज्ञानस्य सत्त्वेन तन्मयस्य तदुपादानकस्य शरीरग्रहणादेर्वशंभावित्वद्योतनार्थम् । जन्यफलमात्रस्य मायामयत्वे फलशब्दध्निरुक्तिं प्रमाणयति - फल्गुतयेति । फल्गुतया परमार्थसङ्गित्वेन तुच्छतयेत्यर्थः । यद्वा कर्मफलत्वेन सुखदुःखोदेः प्रसिद्धतया शरीरस्य फलपदार्थत्वे निरुक्ति मानमाह-फल्गुतयेति । अत्रपक्षे मायायामिति पाठेन भाव्यम् । ऽसमभिव्याहारात्ऽ इति सूत्रेण कात्यायनेन पूर्वपक्षेतमिल्यन्वयः । ऽअनङ्गं स्यात्ऽ इति सूत्रेण सिद्धान्तितं जैमिनिनेत्यन्वयः । गौणार्थस्येत्यादिकं तु सूत्रतात्पर्यार्थकथनम् । स्वल्पपूर्वजन्मकृतैन कर्मणोत्तरोत्तरजन्मन एव ग्रहणमित्येकभविककर्मपक्षे विद्यमानजन्मनि फलाभिसन्धित्यागेन कर्मकरणेऽपि फलसम्भवेन जन्मान्तरग्रहणमसङ्गत्य कर्मत्यागिनोऽपि न भवत्येवेत्युक्तविशेषप्रतिपादनमसङ्गतमित्यत आह - पराक्रान्तमिति । बहुतरश्रुतिस्मृत्यादिभिः कर्मणोऽनेकजन्मावच्छिन्नफलकलसिद्धेरेकभविकत्वमयुक्तमित्यादेस्तत्रतत्र विद्वद्भिः प्रतिपादनं कृतमिति तज्जन्मन इव तदग्रिमजन्मनोऽपि तज्जन्मपूर्वककर्मणा भवति सम्भव इति न विशेषप्रतिपादनमसङ्गतमिति भावः
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+शास्त्रीयम्, विपरीतं वा अधर्म्यम् अशास्त्रीयम्, यच्चापि निमिषितचेष्टादिदर्शनश्रवणादि च जीवनहेतुस्तदपि पूर्वकृतधर्माधर्मयोरेव कार्यमिति न्याय्यविपरीतयोरेव ग्रहणेन गृहीतम् । यत् कर्म प्रारभते करोति तस्य कर्मणः, एते यथोक्ताः पञ्च अधिष्ठानादयो हेतवः कारणानि सन्ति इति त्वं निबोध इत्यनेन अन्वयः । ननु शरीरादिभिस्त्रिभिर्यत्कर्म करोति तस्य कर्मणः पञ्च अधिष्ठानादयो हेतवः इति कथं संगच्छते ? त्रित्वपञ्चत्वयोविरोधात् । पूर्वापरग्रन्थविरोधः । इति चेदत्र भाष्यकृतः ... ऽननु अधिष्ठानादीनि सर्वकर्मणां कारणानि, कथमुच्यते शरीरवाङ्मनोभिः कर्म प्रारभते इति ? नैष दोषः विधिप्रतिषेधलक्षणं सर्वं कर्म शरीरादित्रयप्रधानम् तदङ्गतया दर्शनश्रवणादि च जीवनलक्षणं त्रिधैव राशीकृतमुच्यते । शरीरादिभिरारभते इति । फलकालेऽपि तत्प्रधानेर्भुज्यते इति पञ्चानामेव हेतुत्वं न विरुद्धयते ॥ इत्याहुः । अत्र श्रीधरस्वामी- ऽयथोक्तैः पञ्चभिः प्रारभ्यमाणं कर्म त्रिष्वेवान्तर्भाव्यशरीरवाङ्मनोभिरित्युक्तम्शारीरं वाचिकं मानसं च त्रिविधं कर्म इति प्रसिद्धेरिऽत्याह । मधुसूदनसरस्वती च- ऽशारीरं वाचिकं मानसिकं च विधिप्रतिषेधलक्षणं त्रिविधं कर्म धर्मशास्त्रेषु प्रसिद्धम् । अक्षपादेन चोक्तं ऽप्रवृत्तिर्वाग्बुद्धिशरीरारम्भःऽ इति । बुद्धिर्मनः । अतः प्राधान्याऽभिप्रायेणोच्यते । इत्युक्तवान् नीलकण्ठश्च- ऽइदं शारीरं कर्म इदं मानसमिदं वाचिकमितिव्यपदेशो देहादीनां प्राधान्यापेक्ष इति न कश्चिद् विरोधःऽ इति । तदेवं सर्वमेव कर्म वस्तुतोऽधिष्ठानादिभिः पञ्चभिरेव साध्यमपि प्रसिद्धद्यनुरोधाच्छरीरादिभिः प्रारभते इत्युक्तमित्यविरोधः । अत्रदण्डचक्रादिन्यायेन समुदाये कारणत्वस्य विवक्षायामपि उद्भूतावयवभेदस्य समुदायस्य विवक्षितत्वाद् हेतव इति बहुवचनं न विरुद्धम् । काव्यप्रकाशे तु ऽइति हेतुस्तदुद्भवेऽ इत्यत्र शक्तिनिपुणताऽभ्याससमुदायस्य अनुद्भूतावयवभेदस्य विवक्षया हेतुरित्येकवचनम् इत्यविरोधः । एवमेव विवक्षाभेदेनैव ऽसर्वः सर्वौ सर्वेऽ इत्येकवचनद्विवचनबहुवचनसिद्धिरिति तान्त्रिकाणां निर्णयः ।  
+३, ऽअयमात्मा ब्रह्मऽ (बृह. २।
+
+शरीरावच्छिन्नः कर्मेति कर्मवत्सूत्रे महाभाष्ये स्पष्टम् । यत्तु आवरणभङ्गो विषयता वा फलम् व्यापारस्तु ज्ञानमेवेति तन्न कर्मस्थक्रियकत्वापत्तेः ।ऽ इत्यादि । तत्र फलरूपं ज्ञानम् विषयोपलब्धिरेव नान्यत् । भावार्थकंल्युट्प्रत्ययेन निष्पन्नज्ञानशब्दस्य तु विषयप्रकाशनव्यापाररूपोऽर्थः । ज्ञानशब्दस्य उपलब्धिरूपे फलेऽर्थे तदनुकूलव्यापाररूपेऽर्थे च उभयथा प्रयोगः । हानोपादानादिप्रयोजन इति भाष्ये आदिपदेन उपेक्षाया ग्रहणम् । तत्र ज्ञायतेऽनेनेति भाष्यबोधितकरणल्युडन्तज्ञानशब्दस्य उपलब्धिरूपं फलात्मकमेव धीवृत्तिविशेषरूपं ज्ञानमर्थो न व्यापाररूपः, व्यापाररूपाणां सर्वकर्मणां प्रवर्तकत्वेनोच्यमानत्वात् न हि स्वमेव स्वस्य प्रवर्तकं स्यात् । अन्योऽन्याश्रयदोषात् । इदं चात्र बोध्यम्--अधिकरणस्य कारकत्वेऽपि न साक्षात् कर्माश्रयत्वम् । कर्तृकर्मद्वारेव अधिकरणस्य कर्माश्रयत्वम् इति. न क्षतिः अधिष्ठानमित्यादिश्लोके कर्मणां कर्तृकारकस्यैव पञ्च भेदा उक्ताः । इह तु कर्मसंग्रहे कारकाणां वैयाकरणैः परिभाषितानां कर्तृकरणकर्मणां सर्वकर्मसंग्रहत्वम् उक्तम् इति विशेषः । यद्यपि संप्रदानापादानयोरपि कर्तृकारकनिष्ठायाः प्रधानक्रियाया उत्पत्यनुकूलव्यापाराऽऽश्रयत्वम् करणकर्मणोरिव वर्तते इति तयोरपि अत्र ग्रहणं न्याय्यम् तथापि सम्प्रदानापादानयोः केवलदानविश्लेषक्रिययोरेव संग्रहत्वं, न सर्वकर्मणां संग्रहत्वमिति सर्वकर्मसंग्रहप्रसङ्गे न तयोर्ग्रहणं कृतम् । एवञ्च ज्ञानज्ञेयज्ञातॄणां सर्वकर्मप्रवर्तकानां त्रिगुणात्मकत्वाद् जडत्वाच्च आत्मनश्च चेतनत्वाद् निर्गुणत्वाच्चिदानन्दे निष्क्रिये आत्मनि निर्गुणे कथमपि कर्तृत्वस्य संस्पर्शो नास्ति इति प्रतिपादितम् अनेन श्लोकेन इत्यलम् ।  
+अवतरणम्-अथेदानीं क्रियाकारकफलानां सर्वेषाम् आत्मसंबन्धोनास्तीति दर्शयितुं तेषां गुणात्मकत्वात् सत्त्वरजस्तमोगुणभेदतस्त्रिविधो भेदो वक्तव्य इत्यारभ्यते-ज्ञानमिति ।  
+व्याख्या-ज्ञानम् ज्ञायते अनेनेति ज्ञानम् विषयप्रकाशनात्मा बुद्धेर्वृत्तिः। ज्ञायते विषयीक्रियते अनेनेत्यर्थः । बुद्धिस्तु वृत्तिमतीति बुद्धिज्ञानयोर्भेदः । कर्म क्रिया, न कर्तुरीप्सिततमं कर्मेति पारिभाषिकं कर्मकारकम् । कर्ता च
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+न्याय्यं शास्त्रीयं वा विपरीतमशास्त्रीयं वा यत्कर्म शरीरवाङ्नोभिः नरः प्राणी प्रारभते निर्वर्तयति, तस्य सर्वस्य कर्मणः एते अधिष्ठानादयः पञ्च हेतवः । एवं पञ्चभिरारभ्यमाणमपि कर्म शारीरं वाचिकं मानसिकमिति त्रैविध्यप्रसिद्ध्या त्रिष्वेवान्तर्भवतीत्यभिप्रायेण शरीरवाङ्मनोभिरित्युक्तम् । शरीरं च वाक्चेति विगृह्य ततः समस्तस्य शरीरवाक्पदस्य मनःपदेन द्वन्द्वो न तु केवलवाक्पदस्येत्यचतुरादिसूत्रनिपातितं वाङ्मनसित्यकारान्तत्वं न भवति ॥  
+यदर्थमधिष्ठानादीनां कर्मकारणत्वमुक्तं तदाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+नरः साधारणपुरुषः शरीरवाङ्मनोभिः शरीरं देहः च वाक् वाणी च मनः अंतःकरणं शरीरवाङ्मनांसि तैः शरीरवाङ्मनोभिः यत् प्रसिद्धं न्याय्यं न्यायात् न्यायेन वा अनपेतं युक्तं न्याय्यं धर्मरूपं वा अथवा विपरीतं अधर्भरूपं कर्म प्रारभते प्रकर्षेण करोति तस्य कर्मणः एते उक्ताः पंच अधिष्ठानादयः हेतवः कारणानि संति एतैर्विना किमपि कर्म न सिद्धयतीत्यर्थः ।  
+कस्तर्हि सुमतिः यस्य कर्मलेपो नास्ति इत्युक्तं इत्यपेक्षायामाह । यस्येति । हे पार्थ ! यस्य पुरुषस्य अहंकृतः अहमिति कर्त्ता अहंकृतः भावः अभिप्रायः नास्ति यद्वा अहंकृतः अहं करोतीति अहंकृत् तस्य अहंकृतः अहंकारस्य भावः कर्तृत्वाभिनिवेशः यस्य पुरुषस्य नास्ति अत एव
 </details>
 </details>
 
@@ -682,55 +755,87 @@ Whatever action a man does by the body, speech and mind, right or the opposite, 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥18.14 -- 18.15॥ अधिष्ठानं देहादिः। कर्ता विष्णुः स हि
-सर्वकर्तेत्युक्तम् जीवस्य चाकर्तृत्वे प्रमाणमुक्तम्। करणमिन्द्रियादि च।
-चेष्टाः क्रियाः हस्तादिक्रियाभिर्होमादिकर्माणि जायन्ते। ध्यानादेरपि
-मानसी चेष्टा कारणम्। पूर्वतनी चेष्टाऽपि संस्कारकारणत्वेन भवति।
-दैवमदृष्टम्। तथा चायास्यश्रुतिः -- देहो ब्रह्मार्थेन्द्रियाद्याः
-क्रियाश्च तथाऽदृष्टं पञ्चमं कर्महेतुः इति।
+॥18.14 -- 18.15॥ अधिष्ठानं देहादिः। कर्ता विष्णुः स हि सर्वकर्तेत्युक्तम् जीवस्य चाकर्तृत्वे प्रमाणमुक्तम्। करणमिन्द्रियादि च। चेष्टाः क्रियाः हस्तादिक्रियाभिर्होमादिकर्माणि जायन्ते। ध्यानादेरपि मानसी चेष्टा कारणम्। पूर्वतनी चेष्टाऽपि संस्कारकारणत्वेन भवति। दैवमदृष्टम्। तथा चायास्यश्रुतिः -- देहो ब्रह्मार्थेन्द्रियाद्याः क्रियाश्च तथाऽदृष्टं पञ्चमं कर्महेतुः इति।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥18.14 -- 18.15॥ अधिष्ठानादि करण एवान्तर्भूतमिति वक्ष्यति;
-तत्प्रबोधनायाधिष्ठानं निर्दिशति -- **अधिष्ठानमि**ति। आदिपदेन भूम्यादि।
-कर्ता जीव इति व्याख्यानमसदिति भावेनाऽऽह -- **कर्ते**ति। शंरीरवाङ्मनोभिः
-क्रियमाणानां कर्मणां कर्ता कथं विष्णुः इत्यत आह -- **स ही**ति।
-उक्तमुपपादितम्। तथापि जीवोऽत्र कर्ता किं न स्यात् इत्यत आह -- **जीवस्य
-चे**ति। अपराधीनत्वाभिप्रायेणेदं निराकरणं; पराधीनं
-कर्तृत्वमङ्गीकृत्यान्यत्र जीवो व्याख्यात इत्यविरोधः।
-भावसाधनताप्रतीतिनिरासार्थमाह -- **करणमि**ति। आदिपदेन स्रुवादि।
-भावसाधनार्थस्य साध्यत्वाच्चेष्टाग्रहणेन च गृहीतत्वाच्च। वायवीयाः
-प्राणापानाद्याश्चेष्टाः (शां.) इत्यसत्। द्रव्याभिधाने
-चेष्टात्वानुपपत्तेः। प्राणनाद्यभिधाने
-साध्यत्वात्कारकत्वानुपपत्तेरित्याशयवानाह -- **चेष्टा** इति। क्रियाणां
-साधकत्वात्कथं कारकत्वं इत्यत आह -- **हस्तादी**ति। सावान्तरव्यापारं हि
-करणं कारकमुच्यते। तत्राधिष्ठानादिपदैर्व्यापारिणो निर्दिश्यन्ते।
-क्रियाशब्देन त्ववान्तरा व्यापाराः। कारकाश्रिताभिरवान्तरक्रियाभिः
-प्रधानक्रियाजननं च प्रसिद्धमेवेत्यर्थः। नन्वत्र
-कारकाभिधानप्रसङ्गेऽधिष्ठानाद्येवोक्तं कर्मसम्प्रदानापादानानि कुतो
-नोक्तानि अधिष्ठानादीनां सर्वक्रियानुगमात् कर्मादीनां तदभावादिति ब्रूमः।
-तथा च वक्ष्यति -- शरीरवाङ्मनोभिर्यत् \[18।15\] इति। एवं,तर्हि चेष्टाऽपि
-न वक्तव्या। ध्यानादिजनने करणस्य मनसश्चेष्टाभावेनानुगमादित्यत आह --
-**ध्यानादेरपी**ति। आदिपदेन स्मरणं गृह्यते; ज्ञात एवार्थे ध्यानं भवति;
-ज्ञानं चात्मेन्द्रियसन्निकृष्टेनैव मनसा जायते; सन्निकर्षश्च
-मानसचेष्टाजन्यः; अतो ध्यानादेरपि मनस्सम्बन्धिनी चेष्टा कारणं भवतीति
-भावः। ननु नियतपूर्वक्षणे सत्कारणं न च ध्यानादिपूर्वक्षणे मनसि
-क्रियाऽस्ति चिरातीतत्वात्। मनोनैश्चल्यसाध्यत्वाद्ध्यानादेः। न च
-सन्निकर्षज्ञानद्वारा करणं तस्यापि चिरातीतत्वादित्यत आह -- पूर्वतनीति।
-पूर्वतनी चिरातीताऽपि मानसी क्रिया सन्निकर्षद्वारा
-ध्यानादिहेतुसंस्कारकारणत्वेन भवति; ध्यानादेः कारणसंस्कारस्य
-स्थायित्वादित्यर्थः। दैवमन्तर्यामिव्यापार इति कश्चित्; तदसत्
-कर्तेत्यनेनैवोक्तत्वात्। चक्षुराद्यनुग्राहकाः सूर्यादय इत्यपरः
-\[वें.ब्र.\] तदप्यसत् करणादिशब्दैरेव गृहीतत्वादिति भावेनाऽऽह --
-**दैवमदृष्टमि**ति। उक्तमर्थं श्रुतिसम्मत्याऽपि समर्थयते -- **तथा चे**ति।
-देह इत्युपलक्षणम्। हेतुः कारणम्। कर्म हेत्विति क्वचित्पाठः; तत्र छान्दसो
-लिङ्गव्यत्ययः।
+॥18.14 -- 18.15॥ अधिष्ठानादि करण एवान्तर्भूतमिति वक्ष्यति; तत्प्रबोधनायाधिष्ठानं निर्दिशति -- **अधिष्ठानमि**ति। आदिपदेन भूम्यादि। कर्ता जीव इति व्याख्यानमसदिति भावेनाऽऽह -- **कर्ते**ति। शंरीरवाङ्मनोभिः क्रियमाणानां कर्मणां कर्ता कथं विष्णुः इत्यत आह -- **स ही**ति। उक्तमुपपादितम्। तथापि जीवोऽत्र कर्ता किं न स्यात् इत्यत आह -- **जीवस्य चे**ति। अपराधीनत्वाभिप्रायेणेदं निराकरणं; पराधीनं कर्तृत्वमङ्गीकृत्यान्यत्र जीवो व्याख्यात इत्यविरोधः। भावसाधनताप्रतीतिनिरासार्थमाह -- **करणमि**ति। आदिपदेन स्रुवादि। भावसाधनार्थस्य साध्यत्वाच्चेष्टाग्रहणेन च गृहीतत्वाच्च। वायवीयाः प्राणापानाद्याश्चेष्टाः (शां.) इत्यसत्। द्रव्याभिधाने चेष्टात्वानुपपत्तेः। प्राणनाद्यभिधाने साध्यत्वात्कारकत्वानुपपत्तेरित्याशयवानाह -- **चेष्टा** इति। क्रियाणां साधकत्वात्कथं कारकत्वं इत्यत आह -- **हस्तादी**ति। सावान्तरव्यापारं हि करणं कारकमुच्यते। तत्राधिष्ठानादिपदैर्व्यापारिणो निर्दिश्यन्ते। क्रियाशब्देन त्ववान्तरा व्यापाराः। कारकाश्रिताभिरवान्तरक्रियाभिः प्रधानक्रियाजननं च प्रसिद्धमेवेत्यर्थः। नन्वत्र कारकाभिधानप्रसङ्गेऽधिष्ठानाद्येवोक्तं कर्मसम्प्रदानापादानानि कुतो नोक्तानि अधिष्ठानादीनां सर्वक्रियानुगमात् कर्मादीनां तदभावादिति ब्रूमः। तथा च वक्ष्यति -- शरीरवाङ्मनोभिर्यत् \[18।15\] इति। एवं,तर्हि चेष्टाऽपि न वक्तव्या। ध्यानादिजनने करणस्य मनसश्चेष्टाभावेनानुगमादित्यत आह -- **ध्यानादेरपी**ति। आदिपदेन स्मरणं गृह्यते; ज्ञात एवार्थे ध्यानं भवति; ज्ञानं चात्मेन्द्रियसन्निकृष्टेनैव मनसा जायते; सन्निकर्षश्च मानसचेष्टाजन्यः; अतो ध्यानादेरपि मनस्सम्बन्धिनी चेष्टा कारणं भवतीति भावः। ननु नियतपूर्वक्षणे सत्कारणं न च ध्यानादिपूर्वक्षणे मनसि क्रियाऽस्ति चिरातीतत्वात्। मनोनैश्चल्यसाध्यत्वाद्ध्यानादेः। न च सन्निकर्षज्ञानद्वारा करणं तस्यापि चिरातीतत्वादित्यत आह -- पूर्वतनीति। पूर्वतनी चिरातीताऽपि मानसी क्रिया सन्निकर्षद्वारा ध्यानादिहेतुसंस्कारकारणत्वेन भवति; ध्यानादेः कारणसंस्कारस्य स्थायित्वादित्यर्थः। दैवमन्तर्यामिव्यापार इति कश्चित्; तदसत् कर्तेत्यनेनैवोक्तत्वात्। चक्षुराद्यनुग्राहकाः सूर्यादय इत्यपरः \[वें.ब्र.\] तदप्यसत् करणादिशब्दैरेव गृहीतत्वादिति भावेनाऽऽह -- **दैवमदृष्टमि**ति। उक्तमर्थं श्रुतिसम्मत्याऽपि समर्थयते -- **तथा चे**ति। देह इत्युपलक्षणम्। हेतुः कारणम्। कर्म हेत्विति क्वचित्पाठः; तत्र छान्दसो लिङ्गव्यत्ययः।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Whatever action the man begins to do with the body, speech and mind, be it righteous or the contrary, of that these five are the cause.
+
+V. Here the instruments, body, speech and mind given, the other things are shown to be no constant factors. (15.)
+
+A. Well, what then?
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+शरीरवाङ्मनोजन्यकर्ममात्राधिष्ठानस्य प्रकृतत्वादाह– भूम्या-दीति ॥ आदिपदात् होमाद्यधिकरणाग्न्यादिसङ्ग्रहः । ननु द्वितीयाध्याये‘ न हि प्रतिबिम्बस्य क्रिया’ इत्यादिना जीवस्वातन्त्र्यनिषेधेन अर्थादीश्वरस्य कर्तृत्वं प्राप्तम् । न चार्थिकस्योक्तत्वम् । यः स्वार्थादर्थो न स चोदनार्थ इत्युक्तेरित्यत आह– उपपादितमिति ॥ नन्वेवं सति स्वतन्त्रास्वतन्त्रकर्त्रोः कर्तृशब्देनोक्तेरिति तात्पर्यनिर्णयविरोध इत्यत आह– साध्यत्वादिति ॥ अन्त्ये ॥ चेष्टाग्रहणेनेति ॥ किं प्राणादिशब्देन प्रसिद्धिबलात् प्राणादिद्रव्यमुच्यते । उत व्याख्येयचेष्टाशब्दबलात् प्राणादिनिष्ठक्रियेति विकल्प्याद्ये आह– द्रव्येति ॥ अन्त्ये आह– प्राणनादीति ॥ कारकत्वेति ॥ प्राणादीनामकरणत्वेन तत्क्रियाणां हस्तादिक्रियावद् व्यापारत्वेनापि कारकत्वायोगादित्यर्थः । नन्वेवं करणव्यापारसङ्ग्रहेऽपि नाधिष्ठानादिक्रियासङ्ग्रहः । तथा च नेयं क्रिया प्रतिकारणमात्रोक्तिः स्यादित्यत आह– सावान्तरेति ।
+
+------------------------------------------------------------------------
+
+भाष्यम्
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ तत्प्रबोधनायेति ॥ अधिष्ठानस्य करणेऽन्तर्भावस्य सुज्ञानाय अन्तर्भावयोग्यमधिष्ठानं निर्दिशतीत्यर्थः । ननु तात्पर्ये ‘त्रिविधः कर्मसङ्ग्रहः’ इति गीतावाक्यव्याख्यानावसरे ‘दैवशब्दोक्तेश्वरस्य मुख्यकर्तृत्वात् स्वतन्त्रास्वतन्त्रकर्त्रोः कर्तृशब्दे-नैवोक्तेस्त्रैविध्यम्’ इत्युक्तम् । तेन च ‘अधिष्ठानं तथा कर्ता’ इति पूर्ववाक्ये दैवशब्देनेश्वरः, कर्तृशब्देन जीव उक्त इति ज्ञायते । तथा च जीवस्याकर्तृत्वे प्रमाणमुक्तमिति जीवस्य कर्तृशब्दार्थत्वनिराकरणे तद्विरोधः स्याद् इत्यतोऽभिप्रायमाह– अपराधीनत्वाभिप्रायेणेति ॥ भावसाधनतेति ॥ भावः धात्वर्थः क्रियारूपः, तत्प्रतिपादकतेत्यर्थः । स्रुवादीति ॥ ‘स्रुवेण जुहोति’ इत्यादेस्तेषामपि करणत्वावगमादिति भावः । करणशब्दस्य भावसाधनत्वे होमादिक्रिया तदर्थ उत हस्तादिक्रिया । नाद्य इत्याह– भावसाधनार्थस्येति ॥ भावप्रतिपादकशब्दार्थ-स्येत्यर्थः । कृञ्धात्वर्थभूतहोमादिक्रियायाः साध्यतयाऽभिप्रेतत्वेन तत्कारणमध्ये परिगणनमयुक्त-मिति भावः । न द्वितीय इत्याह– चेष्टेति ॥ तथा च पुनरुक्तिरिति भावः । पुनरुक्ति-र्नास्तीत्याशङ्कते – वायवीया इति ॥ द्रव्येति ॥ प्राणादिरूपद्रव्यग्रहण इत्यर्थः । कार-कत्वेति ॥ क्रियाजनकत्वेत्यर्थः । हस्तादीन्द्रियाणां करणत्वेन तत्क्रियाणाम् अवान्तर-व्यापारत्वेन कारकत्ववत्, प्राणादीनां करणत्वाभावात् प्राणनादिक्रियाणाम् अवान्तरव्यापर-त्वेनापि क्रियाजनकत्वाभावेन कारकत्वानुपपत्तेरिति भावः । कारकत्वं क्रियाजनकत्वम् । आत्माश्रयादिति भावः । ननु क्रियाणां कथमवान्तरव्यापारत्वम् । तज्जनकत्वाभावाद् इत्यत आह– कारकाश्रिताभिरित्यादिना ॥
+
+॥ अधिष्ठानाद्येवेति ॥ कर्तृकर्मकरणसम्प्रदानापादानाधि-करणाख्यषट्कारकेषु अधिकरणकरणकर्त्राख्यकारकत्रयमेवोक्तमित्यर्थः । तदभावादिति ॥
+
+वृद्धिक्षयभयजीवितमरणं लज्जासत्तास्थितिजागरणम् ।
+
+शयनक्रीडानतिदीप्त्यर्थं धातुगणं तमकर्मकमाहुः ॥
+
+इत्युक्तवृद्ध्यादिक्रियासु कर्मादीनां कारकाणामननुगमादित्यर्थः । अधिष्ठानादीनां सर्वक्रिया-स्वनुगमः कुत इत्यतो गीतावाक्यमेव तज्ज्ञापकमित्याह– तथा चेति ॥ ‘शरीरवाङ्मनोभिर् यत् कर्म प्रारभते नरः’ इत्यत्र शरीरशब्देन अधिष्ठानकारकस्य, वाङ्मनश्शब्देन करणकारकस्य ‘नरः’ इत्यनेन कर्तृकारकस्य च कर्ममात्रारम्भेऽनुगमकोक्तेरित्यर्थः ॥ एवं तर्हीति ॥ कर्मादि-कारकाणां सर्वक्रियास्वनुगमाभावेनावक्तव्यत्व इत्यर्थः । मनस इति ॥ ध्यानकरणस्य मनो-रूपेन्द्रियस्यावान्तरव्यापारभूतचेष्टाया अभावादित्यर्थः । कारणत्वमुपपादयति– ज्ञान एवे-त्यादिना ॥ चेष्टा कारणमिति ॥ आत्मसन्निकर्षज्ञानद्वारा कारणमित्यर्थः । ध्यानादिपूर्वक्षणे मनसि क्रियाऽङ्गीकारे ध्यानमेव न सम्पद्यत इत्याह– मनोनैश्चल्येति ॥ ‘न च’ इत्यनन्तरं ‘मानसी चेष्टा’ इति शेषः । कारणं ध्यानकारणम् । तस्यापीति ॥ ज्ञानस्यापीत्यर्थः । त्रिक्षणावस्थायित्वादिति भावः । ननु मानसचेष्टायाः सन्निकर्षज्ञानजन्यसंस्कारद्वाराऽपि कथं ध्यानकारणत्वम्? संस्कारस्यापि क्षणिकत्वात्, इत्याशङ्क्याह– संस्कारस्येति ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ तत्प्रबोधनाय अन्तर्भावप्रबोधनाय। भूम्यादि ‘ग्राह्यम्’ इति शेषः । इति व्याख्यानमिति ॥ ‘कर्ता उपाधिलक्षणो भोक्ता जीवः’ इति शङ्कर-व्याख्यानमित्यर्थः । कथं विष्णुरिति ॥ जीवकर्तृत्वस्यानुभूयमानत्वादिति भावः । उपपादितम् उपपत्तियुक्ततया प्रतिपादितम्, द्वितीयादौ तत्र तत्र । ननु ‘स्वतन्त्रास्वतन्त्रकर्त्रोः कर्तृशब्दे-नैवोक्तेः’ इति जीवस्यास्वातन्त्र्यकर्तृशब्दार्थेन तात्पर्यनिर्णये व्याख्यातत्वाद् अत्र ‘कर्ता विष्णुः’, ‘जीवस्याकर्तृत्वे प्रमाणमुक्तम्’ इति कथम् । परस्परविरोधाद् इत्यतस्तात्पर्यनिर्णयवाक्य-भावमाह– अपराधीनकर्तृत्वाभिप्रायेणेति ॥ इदं भाष्यस्थम् । अन्यत्र तात्पर्यनिर्णये । भावसाधनतेति ॥ भावः धात्वर्थः निर्माणम्, ससाधनं शब्दनिष्पत्तौ निमित्तं यस्य स भावसाधनः करणशब्दः, तत्ताप्रतीतिर् निर्माणप्रतिपादकत्वप्रतीतिः, तन्निरासार्थमित्यर्थः । ‘स्रुवादि’ इत्यादिपदेन स्वधित्यादि, ‘ग्राह्यम्’ इति शेषः ।
+
+करणशब्दो भावसाधनः किं न स्याद् इति चेत्, तदत्र वक्तव्यं किं भावशब्देन होमादिक्रिया विवक्षिता, हस्तादिक्रिया वा इति विकल्पं मनसि निधाय, आद्ये दोषमाह– भावसाधनार्थस्येति ॥ धात्वर्थप्रतिपादको यः शब्दस् तदर्थस्येत्यर्थः । साध्यत्वादिति ॥ कृञ्धात्वर्थतया विवक्षितहोमादिक्रियायाः साध्यत्वेन निष्पाद्यत्वेन ‘पञ्चैतानि महाबाहो कारणानि निबोध मे’ इति कारणशब्दार्थपूर्वभावित्वानुपपत्तेरिति भावः । अन्ते दोषमाह– चेष्टाग्रहणेनेति ॥ तथा च भावसाधनताप्रतीतिर् अनुचितेति भावः । ‘वायवीयाः’ इत्यादि शङ्करभाष्याक्षरानुवादः । वायवीया वायुविकाराः । प्राणादिशब्देन प्राणापानादिद्रव्यं विवक्षितम् उत प्राणादिनिष्ठक्रिया प्राणनादिरूपा विवक्षिता इति विकल्पं हृदि निधाय, आद्ये दोषमाह– द्रव्याभिधान इति ॥ द्वितीय आह– प्राणनादीति ॥ साध्यत्वात् प्राणनादीनां पश्चाद्भावि-त्वात्, ‘कारणानि निबोध’ इत्युक्तकारणशब्दितपूर्वभावित्वानुपपत्तेरित्यर्थः । क्रियाणां चेष्टा-शब्दार्थानां साध्यत्वात् ‘कारणानि’ इत्युक्तकारकत्वं कथमित्यर्थः ।
+
+नन्वेवं करणव्यापारसङ्ग्रहेऽपि नाधिष्ठानादिक्रियासङ्ग्रहः । सति चैवं क्रियां प्रति करणमात्र-सङ्ग्रहोक्तिर्न स्याद् इत्यत आह– सावान्तरेति ॥ अधिष्ठानादिपदैर् अधिष्ठानकर्तृकरणादिपदैः क्रियाशब्देन ‘चेष्टाः क्रियाः’ इत्यत्रत्यक्रियाशब्देन कारकाश्रिताभिर् दण्डादिकारकाश्रिताभिर् अवान्तरक्रियाभिश् चक्रभ्रमिप्रभृतिभिः प्रधानक्रियाजननं घटनिर्माणलक्षणं क्रियानिष्पादनम् ।
+
+उत्तरमाह– अधिष्ठानादीनामिति ॥ कर्मादीनां कर्म-सम्प्रदानापादानानाम् । तदभावादिति ॥ वृद्धिक्षयभयजीवितमरणलज्जासत्तास्थितिजागरणशयन-क्रीडारुचिदीप्त्यर्थकधातूनाम् अकर्मकत्वानुभवेन तत्र कर्मादिकारकाणाम् अनुगमाभावादित्यर्थः । अधिष्ठानादीनां सर्वक्रियास्वनुगमने गीतामेव प्रमाणयति– तथा चेति ॥ ‘शरीरवाङ्मनोभिर्यत् कर्म प्रारभते नरः’ इत्युत्तरत्र शरीरशब्देनाधिष्ठानकारकस्य, वाक्छब्देन मनःशब्देन च करण-कारकस्य, ‘नरः’ इति कर्तृकारकस्य क्रियामात्रारम्भेऽनुगमाभिधानादुक्तं युक्तमित्यर्थः ॥ एवं तर्हि ‘यदनुगतं तद्वक्तव्यम्’ इति नियमे भाष्योक्तमुपपादयति– ज्ञात एवार्थ इत्यादिना ॥ आत्मेन्द्रियसन्निकृष्टेन आत्मेन्द्रियाभ्यां सन्निकृष्टेन तत्सन्निकर्ष आत्मेन्द्रियसन्निकर्षः । ‘मानसी’ इत्यस्यार्थः– मनःसम्बन्धिनीति ॥किञ्च ध्यानपूर्वक्षणे यदि मनसि चेष्टाऽभ्युपगम्यते तदा ध्यानमेव न सम्पद्यते इत्याशयेनाह– मनोनैश्चल्येति ॥ मानसचेष्टायाश् चिरातीतत्वेऽपि यागोऽदृष्टद्वारेव सन्निकर्षज्ञानद्बारा सा कारणं भविष्यति इत्याशङ्क्य निराह– न चेति ॥ तस्यापि मानसात्मेन्द्रियसन्निकर्षस्यापि । ध्यानादिहेतुसंस्कारेति ॥ ध्यानविषयस्य मानसवासनापरिमाणत्वाद् इति भावः । ‘भवति’ इत्यनुवादः, ‘ध्यानादेः कारणम’् इति तु शेषः । आदिपदेन स्मरणं ग्राह्यम् । मानसक्रियानन्तरं श्रोत्रादीन्द्रियसन्निकर्षो भवति । तेन च श्रोत्रादिसन्निकृष्टविषयानुभवः, तस्मिंश्च सति तज्जन्यसंस्कारपरिणतवस्तुविषयकमानसावलोकन-रूपध्यानजननात् परम्परया ध्यानहेतुर्भवति मानसी क्रियेति भावः ।
+</details>
+
+<details><summary>पाण्डुरङ्गिकेशवाचार्यः - वाक्यार्थप्रदीपः</summary>
+
+॥ भावसाधनतेति ॥ क्रियाकारणमिति भाव-साधनस्य करणशब्दस्य क्रियार्थताप्रतीतिनिरासायेत्यर्थः । भावव्युत्पत्त्या करणशब्दक्रिया-वत्वार्थत्वस्य सम्भवे किमथ•न्तरकल्पनया इत्यतो भावसाधनत्वं वदता किं होमादि-क्रियार्थत्वमभिमतम् उत हस्तादिकक्रियार्थत्वमिति विकल्प्य आद्यं दूषयति– भाव-साधनार्थस्येति । द्वितीयं दूषयति– चेष्टाग्रहणेनेति ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ तत्प्र(तद्बो)बोधनायेति ॥ अन्तर्भावबोधनायेत्यर्थः ॥ उक्तमुपपादितमिति ॥ सर्वकर्तृत्वोक्त्या ‘वा हि’ इति प्रमाणप्रसिद्ध्युक्त्या वा सर्वान्तःपाति-कर्मकर्तृत्वं कैमुत्यसिद्धमिति भावेनोपपादितमित्यर्थः ॥ जीवस्य चेतीति ॥ ‘जीवस्याकर्तृत्वे प्रमाणमुक्तम्’ इति भाष्ये नहि प्रतिबिम्बस्य क्रिया इत्यादिना द्वितीये ‘यत्र यत्रैव संयुक्तः’ इत्यादिना पञ्चदशे चोक्तमित्यर्थः ॥ अन्यत्रेति ॥ ‘स्वतन्त्रास्वतन्त्रकर्त्रोः कर्तृशब्देनोक्तश्च’ इति तात्पर्य इत्यर्थः । ‘कर्ता शास्त्रार्थवत्वात्’ इति सूत्रभाष्ये चेत्यर्थः ॥ भावेति ॥ करणं निर्माणप्रतीतीत्यर्थः ॥ साध्यत्वादिति ॥ निष्पाद्यमानस्य अवश्यपूर्ववर्तित्वरूपकारणात्वानु-पपत्तेरिति भावः । हस्तादिक्रियार्थत्वे दोषमाह चेष्टेति ॥ द्रव्येति ॥ वायुविकारप्राणादि-द्रव्येत्यर्थः ॥
+
+॥ अधिष्ठानादीनामिति ॥ देहेन्द्रियादृष्टकर्तृहस्तादिक्रियाणामित्यर्थः ॥ कर्मादीनां कर्म-कारकादीनामित्यर्थः । भूम्यां तिष्ठति, चैत्रश्चलति इत्यादावभावादिति भावः ॥ वक्ष्यतीति ॥ सर्वक्रियानुरूपगतिमधिष्ठानादेरिति योज्यम् ॥
+
+॥ तस्यापीति ॥ सन्निकर्षजज्ञानस्यापीत्यर्थः ॥ ध्यानादि-हेतुसंस्कारेति ॥ ध्यानविषयस्य मानसवासना परिणामत्वादिति भावः । भाष्ये शेषमाह– ध्यानादेः कारणमिति ॥ मानसक्रियानन्तरं तस्य तेन श्रोत्रादीन्द्रियसन्निकर्षे सति, स तस्य श्रोत्रादिसन्निकृष्टविषयानुभवे सति, तज्जन्यसंस्कारपरिणतवस्तुविषयकमानसावलोकनस्य ध्यान-त्वात् परम्परया ध्यानरूपक्रियाहेतुर्भवति मानसक्रियेति भावः ॥ अधिष्ठानादीनामिति ॥ देहेन्द्रियादृष्टकर्तृहस्तादिक्रियाणामित्यर्थः ॥ कर्मादीनां कर्मकारकादीनामित्यर्थः । भूम्यां तिष्ठति, चैत्रश्चलति इत्यादावभावादिति भावः ॥ वक्ष्यतीति ॥ सर्वक्रियानुरूपगतिमधिष्ठानादेरिति योज्यम् ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ तत्प्रबोधनायेति ॥ अन्तर्भावप्रबोधनाय तद्योग्यमधिष्ठानं निर्दिशतीत्यर्थः । ननु तात्पर्ये ‘त्रिविधः कर्मसङ्ग्रहः’ इति गीतावाक्यव्याख्यानावसरे दैवशब्दो-क्तेश्वरस्य मुख्यकर्तृत्वात् स्वतन्त्रास्वतन्त्रकर्त्रोः कर्तृशब्देनैवोक्तेस्त्रैविध्यमित्युक्तम् । तेन ‘अधिष्ठानं तथा कर्ता’ इति पूर्ववाक्ये दैवशब्देनेश्वरः, कर्तृशब्देन जीव उक्त इति ज्ञायते । तथा च जीवस्याकर्तृत्वे प्रमाणमुक्तमिति जीवस्य कर्तृशब्दार्थत्वनिराकरणेन तद्विरोधः स्यादित्यतोऽभिप्रायमाह– अपराधीनत्वाभिप्रायेणेति ॥
+
+ननु करणशब्दस्य भावसाधनत्वे होमादिक्रिया वा तदर्थम् उत हस्तादिक्रिया वेति विकल्पं मनसि निधाय नाद्य इत्याह– भावसाधनार्थस्येति ॥ न द्वितीय इत्याह– चेष्ठाग्रहणेनेति ॥ द्रव्याभिधान इति ॥ प्राणादिरूपद्रव्यग्रहणे इत्यर्थः । कारकत्वानुपपत्तेरिति ॥ हस्तादीन्द्रियाणां करणत्वेन तत्क्रियाणामवान्तरव्यापारत्वेन कारकत्वेऽपि प्राणादीनां कारणत्वा-भावात् प्राणनादिक्रियाणामवान्तरव्यापारत्वेनापि कारकत्वानुपपत्तेरिति भावः ।
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+अधिष्ठानपदं व्याचष्टे– अधिष्ठानमिति । आदिपदाद् भूम्यादि कर्तृपदेन जीव इति शङ्कानिरासायाह– कर्तेति । कुतो विष्णुपरतेत्यत आह– स हीति । ईश्वरस्यास्तु कर्तृत्वम्, जीवोऽत्र विवक्षित इत्यत आह– जीवस्येति । करणपदं व्याचष्टे– करणमिति । आदिपदेन स्रुगादि । चेष्टापदेन प्राणापानादि-वायुचेष्टेति असदित्याह – चेष्टा इति । ननु चेष्टाया एव पञ्चकारणान्युच्यन्ते, अतः कथं चेष्टा कारणम् इत्यत आह– हस्तादीति ।
+
+ननु ध्यानादिकर्मणः स्थैर्यसाध्यत्वात् कथं चेष्टा-जनकत्वम् ? इत्यत आह– ध्यानादेरपीति । न केवलं तत्कालीनचेष्टा कारणं किन्तु पूर्वत्वेनापीत्याह– पूर्वतनेति ।
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+शारीरं वाचिकं मानसं च विधिनिषेधरूपं त्रिविधं कर्म धर्मशास्त्रेषु प्रसिद्धम्। शरीरेण वाचा मनसा वा यत् कर्म प्रारभते नरः मनुष्याधिकारत्वाच्छास्त्रस्य। कीदृशम् ? न्याय्यं शास्त्रीयं धर्मं विपरीतं वा अशास्त्रीयमधर्मम्। यच्च निमिषितचेष्टितादि जीवनहेतुरन्यद्वा विहितप्रतिषिद्धसमं तत् सर्वं पूर्वकृतधर्माधर्मयोरेव कार्यमिति न्याय्यविपरीतयोरेवान्तर्भूतम्। पञ्चैते यथोक्ता अधिष्ठानादयः तस्य सर्वस्यैव कर्मणो हेतवः । केवलं स्वस्यैव कर्तृत्वाभिमानिनं निन्दति - तत्रेति॥
 </details>
 </details>
 
@@ -757,53 +862,12 @@ Whatever action the man begins to do with the body, speech and mind, be it right
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.14 -- 18.15॥ तथाहि अधिष्ठानमिति। शरीरवाङ्मनोभिरिति न्याय्यं
-शास्त्रीयं; विपरीतं निषिद्धं वा; अन्यत्सर्वं कर्म शारीरं वाचिकं मानसं च
-तस्य पञ्चते हेतवो भवन्ति। तान्याह -- अधिष्ठानं प्रथमं शरीरं कारणं; कर्ता
-जीवात्मा सांहकारो ज्ञाता संज्ञात एवकर्ता शास्त्रार्यवत्त्वात्
-\[ब्र.सू.2।3।33\] इति सूत्रात् करणं च समनस्कं
-चक्षुश्श्रोत्रादिज्ञानकर्मभेदात् पृथग्विधं गृहीतं कार्यस्वरूपतो
-विविधःश्चेष्टः प्राणादीनां वृत्तयोऽत्र कर्मणि हेतवः। दैवं च पञ्चमं
-अदृष्टमिति केचित् (माध्वाः)। वस्तुतस्तु
-पञ्चसङ्ख्यापूरणमुत्तममन्तर्यामिरूपं,कर्ममात्रनिष्पत्तौ प्रधानं;
-हेतुरित्यर्थः। उक्तं हि पाक् भगवता पुरुषोत्तमेन स्वान्तरे
-स्वरूपमाहात्म्यंहृदि सर्वस्य धिष्ठितं \[13।18\] इति।
-श्रीमदाचार्यैरप्युक्तं -- कृष्णात्परं नास्ति दैवं वस्तुतो दोषवर्जितम्
-इति। तथा च सूत्रेष्वपि तदन्तरात्मायत्तजीवात्मदेहेन्द्रियादेः
-कर्त्तृत्वंपरानुवृत्तेः इत्युपपादितंयथा च तक्षोभयथा \[ब्र.सू.2।3।40\]
-इति। अत्र भाष्यकारः -- ननु कर्मकारिणां कर्त्तृत्वभोक्तृत्वभेदो दृश्यते
-तथा च कर्तृत्वभोक्तृत्वयोर्भेदो भविष्यतीति चेत्; न यथा तक्षा रथं निर्माय
-तत्रारूढो विहरति पीठं वा स्वतो न व्याप्रियते वास्यादिद्वारेण वा;
-चकारादन्ये स्वार्थकर्त्तारः। अन्यार्थमपि करोतीति चेत्प्रकृतेऽपि
-सर्वहितार्थं प्रयतमानत्वात्। न च कर्तृत्वमात्रं दुःखरूपं पयःपानादेः
-सुखरूपत्वात्। तथा च स्वार्थं परार्थं कर्त्तृत्त्वं कारयितृत्वं च
-सिद्धम्। अन्यच्च -- परात्तु तच्छ्रुतेः \[ब्र.सू.2।3।41\] इति। कर्तृत्वं
-ब्रह्मगतमेव तत्सम्बन्धादेव जीवं कर्तृत्वं; तदंशत्वात् ऐश्वर्यादिवत् न तु
-जडैकगतं इति। अतः नान्योऽतोऽस्ति द्रष्टा \[बृ.उ.3।7।23\] इति
-सर्वकर्त्तृत्वं घटते। कुत एतत् श्रुतेः तस्यैव कर्तृकारयितृत्वश्रवणात्
-यमुन्निनीषति तं साधु कर्म कारयति यमधोनिनीषति तमसाधु कारयति इतिसर्वकर्ता;
-सर्वभोक्ता; सर्वनियन्ता इति सर्वरूपत्वान्न भगवति दोषः। तथाच सूत्रं --
-कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः \[ब्र.सू.2।3।42\]
-ननु वैषम्यनैर्घृण्ययोर्न परिहारः; अनादित्वेन स्वस्यैव कारयितृत्वादिति
-पक्षं तुशब्दो निवारयति प्रयत्नपर्यन्तं जीवकृत्यं अग्रे तस्याऽशक्यत्वात्
-स्वयमेव कारयति। यथा पुत्रं यतमानं बालं वा पदार्थगुणदोषौ वर्णयन्नपि
-तत्प्रयत्नाभिनिवेशं दृष्ट्वा तथैव कारयति सर्वत्र तत्कारणत्वाय तदानीं
-फलदातृत्वे या इच्छा तामेवानुवदतिउन्निनीषति अधोनिनीषति इति। अन्यथा
-विहितप्रतिषिद्धयोर्वैयर्थ्यापत्तिः; अप्रामाणिकत्वं च। फलदाने कर्मापेक्षः
-कर्मकारणे प्रयत्नापेक्षः कामे प्रवाहापेक्ष इति मर्यादारक्षार्थं
-वेदांश्चकार; ततो न ब्रह्मणि दोषगन्धोऽपि; न चानीश्वरत्वं मर्यादामार्गस्य
-तथैव निर्णयात् यत्रान्यथा स पुष्टिमध्ये इति।
+॥18.14 -- 18.15॥ तथाहि अधिष्ठानमिति। शरीरवाङ्मनोभिरिति न्याय्यं शास्त्रीयं; विपरीतं निषिद्धं वा; अन्यत्सर्वं कर्म शारीरं वाचिकं मानसं च तस्य पञ्चते हेतवो भवन्ति। तान्याह -- अधिष्ठानं प्रथमं शरीरं कारणं; कर्ता जीवात्मा सांहकारो ज्ञाता संज्ञात एवकर्ता शास्त्रार्यवत्त्वात् \[ब्र.सू.2।3।33\] इति सूत्रात् करणं च समनस्कं चक्षुश्श्रोत्रादिज्ञानकर्मभेदात् पृथग्विधं गृहीतं कार्यस्वरूपतो विविधःश्चेष्टः प्राणादीनां वृत्तयोऽत्र कर्मणि हेतवः। दैवं च पञ्चमं अदृष्टमिति केचित् (माध्वाः)। वस्तुतस्तु पञ्चसङ्ख्यापूरणमुत्तममन्तर्यामिरूपं,कर्ममात्रनिष्पत्तौ प्रधानं; हेतुरित्यर्थः। उक्तं हि पाक् भगवता पुरुषोत्तमेन स्वान्तरे स्वरूपमाहात्म्यंहृदि सर्वस्य धिष्ठितं \[13।18\] इति। श्रीमदाचार्यैरप्युक्तं -- कृष्णात्परं नास्ति दैवं वस्तुतो दोषवर्जितम् इति। तथा च सूत्रेष्वपि तदन्तरात्मायत्तजीवात्मदेहेन्द्रियादेः कर्त्तृत्वंपरानुवृत्तेः इत्युपपादितंयथा च तक्षोभयथा \[ब्र.सू.2।3।40\] इति। अत्र भाष्यकारः -- ननु कर्मकारिणां कर्त्तृत्वभोक्तृत्वभेदो दृश्यते तथा च कर्तृत्वभोक्तृत्वयोर्भेदो भविष्यतीति चेत्; न यथा तक्षा रथं निर्माय तत्रारूढो विहरति पीठं वा स्वतो न व्याप्रियते वास्यादिद्वारेण वा; चकारादन्ये स्वार्थकर्त्तारः। अन्यार्थमपि करोतीति चेत्प्रकृतेऽपि सर्वहितार्थं प्रयतमानत्वात्। न च कर्तृत्वमात्रं दुःखरूपं पयःपानादेः सुखरूपत्वात्। तथा च स्वार्थं परार्थं कर्त्तृत्त्वं कारयितृत्वं च सिद्धम्। अन्यच्च -- परात्तु तच्छ्रुतेः \[ब्र.सू.2।3।41\] इति। कर्तृत्वं ब्रह्मगतमेव तत्सम्बन्धादेव जीवं कर्तृत्वं; तदंशत्वात् ऐश्वर्यादिवत् न तु जडैकगतं इति। अतः नान्योऽतोऽस्ति द्रष्टा \[बृ.उ.3।7।23\] इति सर्वकर्त्तृत्वं घटते। कुत एतत् श्रुतेः तस्यैव कर्तृकारयितृत्वश्रवणात् यमुन्निनीषति तं साधु कर्म कारयति यमधोनिनीषति तमसाधु कारयति इतिसर्वकर्ता; सर्वभोक्ता; सर्वनियन्ता इति सर्वरूपत्वान्न भगवति दोषः। तथाच सूत्रं -- कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः \[ब्र.सू.2।3।42\] ननु वैषम्यनैर्घृण्ययोर्न परिहारः; अनादित्वेन स्वस्यैव कारयितृत्वादिति पक्षं तुशब्दो निवारयति प्रयत्नपर्यन्तं जीवकृत्यं अग्रे तस्याऽशक्यत्वात् स्वयमेव कारयति। यथा पुत्रं यतमानं बालं वा पदार्थगुणदोषौ वर्णयन्नपि तत्प्रयत्नाभिनिवेशं दृष्ट्वा तथैव कारयति सर्वत्र तत्कारणत्वाय तदानीं फलदातृत्वे या इच्छा तामेवानुवदतिउन्निनीषति अधोनिनीषति इति। अन्यथा विहितप्रतिषिद्धयोर्वैयर्थ्यापत्तिः; अप्रामाणिकत्वं च। फलदाने कर्मापेक्षः कर्मकारणे प्रयत्नापेक्षः कामे प्रवाहापेक्ष इति मर्यादारक्षार्थं वेदांश्चकार; ततो न ब्रह्मणि दोषगन्धोऽपि; न चानीश्वरत्वं मर्यादामार्गस्य तथैव निर्णयात् यत्रान्यथा स पुष्टिमध्ये इति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.15॥ पञ्चानामेव सर्वकर्महेतुत्वमाह -- शरीरेति। कर्म त्रिविधं शारीरं;
-वाचनिकं; मानसिकम्। अतः शरीरवाङ्मनोभिर्यत्कर्म नरो मनुष्यः प्रारभते
-न्याय्यं वा मदाज्ञया मदिच्छारूपं; विपरीतं स्वफलभोगार्थरूपं
-विपरीतमन्याय्यं वा प्रारभते तस्यैते पूर्वोक्ता पञ्च हेतवः; कारणरूपा
-इत्यर्थः। विकल्पवाचकवाशब्दद्वयेन मदिच्छाज्ञानाभावे न्याय्यस्य
-वेदोक्तत्वेनावश्यप्राप्तस्याऽपि विपरीतत्वं तज्ज्ञाने विपरीतस्याऽपि
-न्याय्यत्वमिति ज्ञापितम्।
+॥18.15॥ पञ्चानामेव सर्वकर्महेतुत्वमाह -- शरीरेति। कर्म त्रिविधं शारीरं; वाचनिकं; मानसिकम्। अतः शरीरवाङ्मनोभिर्यत्कर्म नरो मनुष्यः प्रारभते न्याय्यं वा मदाज्ञया मदिच्छारूपं; विपरीतं स्वफलभोगार्थरूपं विपरीतमन्याय्यं वा प्रारभते तस्यैते पूर्वोक्ता पञ्च हेतवः; कारणरूपा इत्यर्थः। विकल्पवाचकवाशब्दद्वयेन मदिच्छाज्ञानाभावे न्याय्यस्य वेदोक्तत्वेनावश्यप्राप्तस्याऽपि विपरीतत्वं तज्ज्ञाने विपरीतस्याऽपि न्याय्यत्वमिति ज्ञापितम्।
 </details>
 </details>
 
@@ -813,10 +877,44 @@ Whatever action the man begins to do with the body, speech and mind, be it right
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.15॥ एतेषामेव सर्वकर्महेतुत्वमाह **-- शरीरेति।** यथोक्तैः पञ्चभिः
-प्रारभ्यमाणं कर्म त्रिष्वेवान्तर्भाव्यशरीरवाङ्मनोभिरित्युक्तं शारीरं
-वाचिकं मानसं च त्रिविधं कर्मेति प्रसिद्धेः। शरीरादिभिर्यद्यत्कर्म धर्म्य
-वाऽधर्म्यं वा करोति नरस्तस्य सर्वस्य कर्मण एते पञ्च हेतवः।
+॥18.15॥ एतेषामेव सर्वकर्महेतुत्वमाह **-- शरीरेति।** यथोक्तैः पञ्चभिः प्रारभ्यमाणं कर्म त्रिष्वेवान्तर्भाव्यशरीरवाङ्मनोभिरित्युक्तं शारीरं वाचिकं मानसं च त्रिविधं कर्मेति प्रसिद्धेः। शरीरादिभिर्यद्यत्कर्म धर्म्य वाऽधर्म्यं वा करोति नरस्तस्य सर्वस्य कर्मण एते पञ्च हेतवः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/15_sharIravA~Nmanobh.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+शरीरादिभिर् इति शारीरं वाचिकं मानसं चेति कर्म त्रिविधम् । तच् च सर्वं द्विविधम् । न्याय्यं धर्म्यं विपरीतम् अन्याय्यम् अधर्म्यं । तस्य सर्वस्यापि कर्मण एते पञ्च-हेतवः ।
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+शरीरेति -- न्याय्यं शास्त्रीयम्, विपरीतम् अशास्त्रीयम् ॥ १५ ॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/15_sharIravA~Nmanobh.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+इमान्येव सर्वकर्महेतव इत्याह-शरीरेति । शरीरवाङ्मनोभिस्त्रिभिरेतैऐर्यत्कर्म नरः प्रारभते निर्वर्तयति न्याय्यं शास्त्रविहितं धर्म्त्यं, विपरीतं वा शास्त्रनिषिद्धं वा । न्याय्यविपरीतयोर्मध्ये प्राणापानाद्यन्यत्सर्वमन्तर्भवति । तस्य सर्वविधस्य कर्मणः पञ्चैते यथोक्ता हेतवः कारणानि भवन्ति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+नरो मनुष्यः शरीरवाङ्मनोभिः शरीरेण वाचा मनसा वा यत्कर्म न्याय्यं धर्मयुक्तं तद्विपरीतं वा अधर्मरूपं वा आरभते ।  
+सर्वविधस्यापि कर्मणस्तस्यैते पञ्च मिलित्वैव हेतवः कारणभूतानि । न तु एषु एकमात्रं कारणं भवेत् ॥ १५ ॥
+</details>
 
 </details>
 
@@ -827,8 +925,7 @@ Whatever action the man begins to do with the body, speech and mind, be it right
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.15 For whatever action a man undertakes by his body, speech and mind,
-whether right or wrong, i.e., enjoined or forbidden by the Sastras, the following five are its causes:
+18.15 For whatever action a man undertakes by his body, speech and mind, whether right or wrong, i.e., enjoined or forbidden by the Sastras, the following five are its causes:
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -853,19 +950,41 @@ whether right or wrong, i.e., enjoined or forbidden by the Sastras, the followin
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.15 शरीरवाङ्मनोभिः by (his) body; speech and mind; यत् whatever; कर्म
-action; प्रारभते performs; नरः man; न्याय्यम् right; वा or; विपरीतम् the reverse; वा or; पञ्च five; एते these; तस्य its; हेतवः causes.Commentary Nyayyam Right Not opposed to Dharma conformable to the scriptures justifiable.Viparitam The opposite What is opposite to Dharma and opposed to the scriptures unjustifiable.Even those actions; -- acts like winking and the like which are necessary conditions of life; are indicated by the term the right and the reverse; as they are effects of past Dharma and Adharma.Tasya Hetavah Its Causes The causes of every action.An objector argues In the previous verse it is said that the body; actor; various organs; etc.; are the necessary factors of every action. Why do you then make a distinction in actions by saying whatever action a man does by the body; speech and mindOur answer is In the performance of every action; one of the three -- body; speech or mind --
-has a more prominent share than the others while seeing; hearing and other activities which accompany or go along with life are subordinate to that one.Therefore all actions are classified under three groups and are spoken of as done by the body or speech or mind. The fruit of an actions also is enjoyed through the body; speech and mind and one of the three takes a more prominent share than the rest. Therefore; it is proper to say Whatever action a man performs with his body; speech and mind৷৷.
+18.15 शरीरवाङ्मनोभिः by (his) body; speech and mind; यत् whatever; कर्म action; प्रारभते performs; नरः man; न्याय्यम् right; वा or; विपरीतम् the reverse; वा or; पञ्च five; एते these; तस्य its; हेतवः causes.Commentary Nyayyam Right Not opposed to Dharma conformable to the scriptures justifiable.Viparitam The opposite What is opposite to Dharma and opposed to the scriptures unjustifiable.Even those actions; -- acts like winking and the like which are necessary conditions of life; are indicated by the term the right and the reverse; as they are effects of past Dharma and Adharma.Tasya Hetavah Its Causes The causes of every action.An objector argues In the previous verse it is said that the body; actor; various organs; etc.; are the necessary factors of every action. Why do you then make a distinction in actions by saying whatever action a man does by the body; speech and mindOur answer is In the performance of every action; one of the three -- body; speech or mind -- has a more prominent share than the others while seeing; hearing and other activities which accompany or go along with life are subordinate to that one.Therefore all actions are classified under three groups and are spoken of as done by the body or speech or mind. The fruit of an actions also is enjoyed through the body; speech and mind and one of the three takes a more prominent share than the rest. Therefore; it is proper to say Whatever action a man performs with his body; speech and mind…
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Whatever action a man performs by his body, speech and mind, whether proper or the reverse, has these five as its causes.
+
+That these alone are the causes of all actions is being stated: Whatever etc. Including all actions done by the five causes enumerated, in three kinds (those done by the body, speech and mind), it is said, by his body, speech and mind; for it is well known that all actions are either physical, vocal or mental. Whatever action a man performs by his body etc., whether virtuous or sinful, has these five as the causes of it all.
 </details>
 
 <details><summary>Telang</summary>
 
 Whatever action, just or otherwise, a man performs with his body, speech, and mind, these five are its causes.
+</details>
+
+<details><summary>Ganguli</summary>
+
+With body, speech, or mind, whatever work, just or the reverse, a man undertakes, these five are its causes.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whatever action a man performs by his body, speech and mind—whether right or the reverse—these five are its causes.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Whatever action a man performeth by his body, speech and mind,\*[^61] whether right or the reverse, these five are the cause thereof.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Whatever action a man performeth by his body, speech and mind, whether right or the reverse, these five are the cause thereof. (15)
+
+**शरीरवाङ्मनोभिः = शरीरेण च वाचा च मनसा च** with hody, and, with speech, and, with mind, and; **यत्** which; **कर्मं** action; **प्रारभते** undertakes; **नरः** a man; **न्याय्यं** just; **वा** or; **विपरीतं** evil; **वा** or; **पंच** five; **एते** these; **तस्य** of that; **हेतवः** causes.
 </details>
 </details>
 
@@ -876,83 +995,43 @@ Whatever action, just or otherwise, a man performs with his body, speech, and mi
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.15।। मनुष्य, शरीर वाणी और मनके द्वारा शास्त्रविहित अथवा
-शास्त्रविरुद्ध जो कुछ भी कर्म आरम्भ करता है, उसके ये (पूर्वोक्त) पाँचों
-हेतु होते हैं।
+॥18.15॥ मनुष्य, शरीर वाणी और मनके द्वारा शास्त्रविहित अथवा शास्त्रविरुद्ध जो कुछ भी कर्म आरम्भ करता है, उसके ये (पूर्वोक्त) पाँचों हेतु होते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.15।।***व्याख्या --***  **शरीरवाङ्मनोभिर्यत्कर्म ৷৷. पञ्चैते तस्य
-हेतवः --** पीछेके (चौदहवें) श्लोकमें कर्मोंके होनेमें जो अधिष्ठान आदि
-पाँच हेतु बताये गये हैं; वे पाँचों हेतु इन पदोंमें आ जाते हैं जैसे --
-**शरीर** पदमें अधिष्ठान आ गया; **वाक्** पदमें बहिःकरण और **मन** पदमें
-अन्तःकरण आ गया; **नरः** पदमें कर्ता आ गया; और **प्रारभते** पदमें
-सम्पूर्ण इन्द्रियोंकी चेष्टा आ गयी। अब रही **दैव** की बात। यह दैव
-अर्थात् संस्कार अन्तःकरणमें ही रहता है परन्तु उसका स्पष्ट रीतिसे पता
-नहीं लगता। उसका पता तो उससे उत्पन्न हुई वृत्तियोंसे और उसके अनुसार किये
-हुए कर्मोंसे ही लगता है। मनुष्य शरीर; वाणी और मनसे जो कर्म आरम्भ करता है
-अर्थात् कहीं शरीरकी प्रधानतासे; कहीं वाणीकी प्रधानतासे और कहीं मनकी
-प्रधानतासे जो कर्म करता है; वह चाहे न्याय्य -- शास्त्रविहित हो; चाहे
-विपरीत, -- शास्त्रविरुद्ध हो; उसमें ये (पूर्वश्लोकमें आये) पाँच हेतु
-होते हैं। शरीर; वाणी और मन -- इन तीनोंके द्वारा ही सम्पूर्ण कर्म होते
-हैं। इनके द्वारा किये गये कर्मोंको ही कायिक; वाचिक और मानसिक कर्मकी
-संज्ञा दी जाती है। इन तीनोंमें अशुद्धि आनेसे ही बन्धन होता है। इसीलिये
-इन तीनों(शरीर; वाणी और मन) की शुद्धिके लिये सत्रहवें अध्यायके चौदहवें;
-पन्द्रहवें और सोलहवें श्लोकमें क्रमशः कायिक; वाचिक और मानसिक तपका वर्णन
-किया गया है। तात्पर्य यह है कि शरीर; वाणी और मनसे कोई भी शास्त्रनिषिद्ध
-कर्म न किया जाय; केवल शास्त्रविहित कर्म ही किये जायँ; तो वह तप हो जाता
-है। सत्रहवें अध्यायके ही सत्रहवें श्लोकमें **अफलाकाङ्क्षिभिः** पद देकर
-यह बताया है कि निष्कामभावसे किया हुआ तप सात्त्विक होता है। सात्त्विक तप
-बाँधनेवाला नहीं होता; प्रत्युत मुक्ति देनेवाला होता है। परन्तु राजसतामस
-तप बाँधनेवाले होते हैं। इन शरीर; वाणी आदिको अपना समझकर अपने लिये कर्म
-करनेसे ही इनमें अशुद्धि आती है; इसलिये इनको शुद्ध किये बिना केवल विचारसे
-बुद्धिके द्वारा साङ्ख्यसिद्धान्तकी बातें तो समझमें आ सकती हैं परन्तु
-कर्मोंके साथ मेरा किञ्चिन्मात्र भी सम्बन्ध नहीं है -- ऐसा स्पष्ट बोध
-नहीं हो सकता। ऐसी हालतमें साधक शरीर आदिको अपना न समझे और अपने लिये कोई
-कर्म न करे तो वे शरीरादि बहुत जल्दी शुद्ध हो जायँगे अतः चाहे कर्मयोगकी
-दृष्टिसे इनको शुद्ध करके इनसे सम्बन्ध तोड़ ले; चाहे साङ्ख्ययोगकी दृष्टिसे
-प्रबल विवेकके द्वारा इनसे सम्बन्ध तोड़ ले। दोनों ही साधनोंसे प्रकृति और
-प्रकृतिके कार्यके साथ अपने माने हुए सम्बन्धका विच्छेद हो जाता है और
-वास्तविक तत्त्वका अनुभव हो जाता है। जिस समष्टिशक्तिसे संसारमात्रकी
-क्रियाएँ होती हैं; उसी समष्टिशक्तिसे व्यष्टि शरीरकी क्रियाएँ भी
-स्वाभाविक होती हैं। विवेकको महत्त्व न देनेके कारण स्वयं उन क्रियाओंमेंसे
-खानापीना; उठनाबैठना; सोनाजगना आदि जिन क्रियाओंका कर्ता अपनेको मान लेता
-है; वहाँ कर्मसंग्रह होता है अर्थात् वे क्रियाएँ बाँधनेवाली हो जाती हैं।
-परन्तु जहाँ स्वयं अपनेको कर्ता नहीं मानता; वहाँ कर्मसंग्रह नहीं होता।
-वहाँ तो केवल क्रियामात्र होती है। इसलिये वे क्रियाएँ फलोत्पादक अर्थात्
-बाँधनेवाली नहीं होतीं। जैसे; बचपनसे जवान होना; श्वासका आनाजाना; भोजनका
-पाचन होना तथा रस आदि बन जाना आदि क्रियाएँ बिना कर्तृत्वाभिमानके
-प्रकृतिके द्वारा स्वतःस्वाभाविक होती हैं और उनका कोई कर्मसंग्रह अर्थात्
-पापपुण्य नहीं होता। ऐसे ही कर्तृत्वाभिमान न रहनेपर सभी क्रियाएँ
-प्रकृतिके द्वारा ही होती हैं -- ऐसा स्पष्ट अनुभव हो जाता है।  
+॥18.15॥***व्याख्या --***  **शरीरवाङ्मनोभिर्यत्कर्म … पञ्चैते तस्य हेतवः --** पीछेके (चौदहवें) श्लोकमें कर्मोंके होनेमें जो अधिष्ठान आदि पाँच हेतु बताये गये हैं; वे पाँचों हेतु इन पदोंमें आ जाते हैं जैसे -- **शरीर** पदमें अधिष्ठान आ गया; **वाक्** पदमें बहिःकरण और **मन** पदमें अन्तःकरण आ गया; **नरः** पदमें कर्ता आ गया; और **प्रारभते** पदमें सम्पूर्ण इन्द्रियोंकी चेष्टा आ गयी। अब रही **दैव** की बात। यह दैव अर्थात् संस्कार अन्तःकरणमें ही रहता है परन्तु उसका स्पष्ट रीतिसे पता नहीं लगता। उसका पता तो उससे उत्पन्न हुई वृत्तियोंसे और उसके अनुसार किये हुए कर्मोंसे ही लगता है। मनुष्य शरीर; वाणी और मनसे जो कर्म आरम्भ करता है अर्थात् कहीं शरीरकी प्रधानतासे; कहीं वाणीकी प्रधानतासे और कहीं मनकी प्रधानतासे जो कर्म करता है; वह चाहे न्याय्य -- शास्त्रविहित हो; चाहे विपरीत, -- शास्त्रविरुद्ध हो; उसमें ये (पूर्वश्लोकमें आये) पाँच हेतु होते हैं। शरीर; वाणी और मन -- इन तीनोंके द्वारा ही सम्पूर्ण कर्म होते हैं। इनके द्वारा किये गये कर्मोंको ही कायिक; वाचिक और मानसिक कर्मकी संज्ञा दी जाती है। इन तीनोंमें अशुद्धि आनेसे ही बन्धन होता है। इसीलिये इन तीनों(शरीर; वाणी और मन) की शुद्धिके लिये सत्रहवें अध्यायके चौदहवें; पन्द्रहवें और सोलहवें श्लोकमें क्रमशः कायिक; वाचिक और मानसिक तपका वर्णन किया गया है। तात्पर्य यह है कि शरीर; वाणी और मनसे कोई भी शास्त्रनिषिद्ध कर्म न किया जाय; केवल शास्त्रविहित कर्म ही किये जायँ; तो वह तप हो जाता है। सत्रहवें अध्यायके ही सत्रहवें श्लोकमें **अफलाकाङ्क्षिभिः** पद देकर यह बताया है कि निष्कामभावसे किया हुआ तप सात्त्विक होता है। सात्त्विक तप बाँधनेवाला नहीं होता; प्रत्युत मुक्ति देनेवाला होता है। परन्तु राजसतामस तप बाँधनेवाले होते हैं। इन शरीर; वाणी आदिको अपना समझकर अपने लिये कर्म करनेसे ही इनमें अशुद्धि आती है; इसलिये इनको शुद्ध किये बिना केवल विचारसे बुद्धिके द्वारा साङ्ख्यसिद्धान्तकी बातें तो समझमें आ सकती हैं परन्तु कर्मोंके साथ मेरा किञ्चिन्मात्र भी सम्बन्ध नहीं है -- ऐसा स्पष्ट बोध नहीं हो सकता। ऐसी हालतमें साधक शरीर आदिको अपना न समझे और अपने लिये कोई कर्म न करे तो वे शरीरादि बहुत जल्दी शुद्ध हो जायँगे अतः चाहे कर्मयोगकी दृष्टिसे इनको शुद्ध करके इनसे सम्बन्ध तोड़ ले; चाहे साङ्ख्ययोगकी दृष्टिसे प्रबल विवेकके द्वारा इनसे सम्बन्ध तोड़ ले। दोनों ही साधनोंसे प्रकृति और प्रकृतिके कार्यके साथ अपने माने हुए सम्बन्धका विच्छेद हो जाता है और वास्तविक तत्त्वका अनुभव हो जाता है। जिस समष्टिशक्तिसे संसारमात्रकी क्रियाएँ होती हैं; उसी समष्टिशक्तिसे व्यष्टि शरीरकी क्रियाएँ भी स्वाभाविक होती हैं। विवेकको महत्त्व न देनेके कारण स्वयं उन क्रियाओंमेंसे खानापीना; उठनाबैठना; सोनाजगना आदि जिन क्रियाओंका कर्ता अपनेको मान लेता है; वहाँ कर्मसंग्रह होता है अर्थात् वे क्रियाएँ बाँधनेवाली हो जाती हैं। परन्तु जहाँ स्वयं अपनेको कर्ता नहीं मानता; वहाँ कर्मसंग्रह नहीं होता। वहाँ तो केवल क्रियामात्र होती है। इसलिये वे क्रियाएँ फलोत्पादक अर्थात् बाँधनेवाली नहीं होतीं। जैसे; बचपनसे जवान होना; श्वासका आनाजाना; भोजनका पाचन होना तथा रस आदि बन जाना आदि क्रियाएँ बिना कर्तृत्वाभिमानके प्रकृतिके द्वारा स्वतःस्वाभाविक होती हैं और उनका कोई कर्मसंग्रह अर्थात् पापपुण्य नहीं होता। ऐसे ही कर्तृत्वाभिमान न रहनेपर सभी क्रियाएँ प्रकृतिके द्वारा ही होती हैं -- ऐसा स्पष्ट अनुभव हो जाता है।  
   
-***सम्बन्ध --***  भगवान्ने साङ्ख्यसिद्धान्त बतानेके लिये जो उपक्रम किया
-है; उनमें कर्मोंके होनेमें पाँच हेतु बतानेका क्या आशय है -- इसका वर्णन
-आगेके श्लोकमें करते हैं।
+***सम्बन्ध --***  भगवान्ने साङ्ख्यसिद्धान्त बतानेके लिये जो उपक्रम किया है; उनमें कर्मोंके होनेमें पाँच हेतु बतानेका क्या आशय है -- इसका वर्णन आगेके श्लोकमें करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.15।। न्याय्य और विपरीत कर्मों से तात्पर्य क्रमश धर्म के अनुकूल और
-प्रतिकूल कर्मों से है। निरपवाद रूप से सब प्रकार कर्मों की सिद्धि के लिए
-शरीरादि पाँच कारणों की आवश्यकता होती है। यहाँ विशेष ध्यान देने योग्य बात
-यह है कि कर्मों के पञ्चविध कारणों का वर्णन केवल बोनट के नीचे स्थित इंजन
-का ही है; पेट्रोल का नहीं। पेट्रोल के बिना इंजन कार्य नहीं कर सकता और न
-ही केवल पेट्रोल के द्वारा यात्रा सफल और सुखद हो सकती है। इंजन और पेट्रोल
-के सम्बन्ध से वाहन में गति आती है और तब स्वामी की इच्छा के अनुसार चालक
-उसे गन्तव्य तक पहुँचा सकता है। इस उदाहरण को समझ लेने पर भगवान् श्रीकृष्ण
-के कथन का अभिप्राय स्पष्ट हो जायेगा। अकर्म चैतन्य स्वरूप आत्मा देहादि
-उपाधियों से तादात्म्य करके जीव के रूप में अनेक प्रकार की इच्छाओं से
-प्रेरित होकर उचितअनुचित कर्म करता है। इन समस्त कर्मों के लिए पूर्वोक्त
-पाँच कारणों की आवश्यकता होती है। पूर्व के दो श्लोकों का निष्कर्ष यह है कि
-मनुष्य का कर्तृत्वाभिमान मिथ्या है। भगवान् कहते हैं
+॥18.15॥ न्याय्य और विपरीत कर्मों से तात्पर्य क्रमश धर्म के अनुकूल और प्रतिकूल कर्मों से है। निरपवाद रूप से सब प्रकार कर्मों की सिद्धि के लिए शरीरादि पाँच कारणों की आवश्यकता होती है। यहाँ विशेष ध्यान देने योग्य बात यह है कि कर्मों के पञ्चविध कारणों का वर्णन केवल बोनट के नीचे स्थित इंजन का ही है; पेट्रोल का नहीं। पेट्रोल के बिना इंजन कार्य नहीं कर सकता और न ही केवल पेट्रोल के द्वारा यात्रा सफल और सुखद हो सकती है। इंजन और पेट्रोल के सम्बन्ध से वाहन में गति आती है और तब स्वामी की इच्छा के अनुसार चालक उसे गन्तव्य तक पहुँचा सकता है। इस उदाहरण को समझ लेने पर भगवान् श्रीकृष्ण के कथन का अभिप्राय स्पष्ट हो जायेगा। अकर्म चैतन्य स्वरूप आत्मा देहादि उपाधियों से तादात्म्य करके जीव के रूप में अनेक प्रकार की इच्छाओं से प्रेरित होकर उचितअनुचित कर्म करता है। इन समस्त कर्मों के लिए पूर्वोक्त पाँच कारणों की आवश्यकता होती है। पूर्व के दो श्लोकों का निष्कर्ष यह है कि मनुष्य का कर्तृत्वाभिमान मिथ्या है। भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.15।। मनुष्य अपने शरीर, वाणी और मन से जो कोई न्याय्य (उचित) या
-विपरीत (अनुचित) कर्म करता है, उसके ये पाँच कारण ही हैं।।
+॥18.15॥ मनुष्य अपने शरीर, वाणी और मन से जो कोई न्याय्य (उचित) या विपरीत (अनुचित) कर्म करता है, उसके ये पाँच कारण ही हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+मनुष्य[४] मन, वाणी और शरीरसे शास्त्रानुकूल अथवा विपरीत जो कुछ भी कर्म करता है, उसके ये पाँचों कारण हैं[५]॥१५॥  
+सम्बन्ध—इस प्रकार सांख्ययोगके सिद्धान्तसे समस्त कर्मोंकी सिद्धिके अधिष्ठानादि पाँच कारणोंका निरूपण करके अब, वास्तवमें आत्माका कर्मोंसे कोई सम्बन्ध नहीं है, आत्मा सर्वथा शुद्ध, निर्विकार और अकर्ता है—यह बात समझानेके लिये आत्माको कर्ता माननेवालेकी निन्दा करके अकर्ता माननेवालेकी स्तुति करते हैं—
+
+[४]:मनुष्यशरीरमें ही जीव पुण्य और पापरूप नवीन कर्म कर सकता है। अन्य सब भोगयोनियाँ हैं; उनमें पूर्वकृत कर्मोंका फल भोगा जाता है, नवीन कर्म करनेका अधिकार नहीं है।
+
+[५]:यहाँ मन, वाणी और शरीरद्वारा किये जानेवाले जितने भी पुण्य और पापरूप कर्म हैं—जिनका इस जन्म तथा जन्मान्तरमें जीवको फल भोगना पड़ता है—उन सबके ‘ये पाँचों कारण हैं’—इनमेंसे किसी एकके न रहनेसे कर्म नहीं बन सकता। इसीलिये बिना कर्तापनके किया जानेवाला कर्म वास्तवमें कर्म नहीं है।
+
+[२]:वर्ण, आश्रम, प्रकृति और परिस्थितिके भेदसे जिसके लिये जो कर्म कर्तव्य माने गये हैं—उन न्यायपूर्वक किये जानेवाले यज्ञ, दान, तप, विद्याध्ययन, युद्ध, कृषि, गोरक्षा, व्यापार, सेवा आदि समस्त शास्त्रविहित कर्मोंके समुदायका वाचक यहाँ ‘न्याय्यम्’ पद है।
+
+[३]:वर्ण, आश्रम, प्रकृति और परिस्थितिके भेदसे जिसके लिये जिन कर्मोंके करनेका शास्त्रोंमें निषेध किया गया है तथा जो कर्म नीति और धर्मके प्रतिकूल हैं—ऐसे असत्यभाषण, चोरी, व्यभिचार, हिंसा, मद्यपान, अभक्ष्य-भक्षण आदि समस्त पापकर्मोंका वाचक यहाँ ‘विपरीतम्’ पद है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.15॥ मनुष्य अपने शरीर, वाणी अथवा मन से जो भी कर्म का आरम्भ करता है, चाहे वह न्याय पूर्ण हो या उसके विपरीत, यह पाँच उस कर्म के हेतु (कारण) होते हैं ।
 </details>
 </details>
 

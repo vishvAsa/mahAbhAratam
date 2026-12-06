@@ -16,7 +16,7 @@ title = "05 न च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/05_na_cha.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 न च मत्स्थानि भूतानि पश्य मे योगमैश्वरम्।  
 भूतभृन्न च भूतस्थो ममात्मा भूतभावनः॥9.5॥
@@ -33,6 +33,7 @@ title = "05 न च"
 ॥9.5॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-टीका</summary>
 
 एवम् अध्याय-प्रधानार्थस्य प्रापकस्य माहात्म्यम् उक्तम्;  
@@ -69,6 +70,7 @@ title = "05 न च"
 **न च मत्स्थानि भूतानि** न घटादीनां जलादेर् इव मम धारकत्वम्;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 And yet 'beings do not abide in Me,' as I do not support them as a jug or any kind of vessel supports the water contained in them.
@@ -84,6 +86,7 @@ And yet 'beings do not abide in Me,' as I do not support them as a jug or any ki
 कथम्? मत्-सङ्कल्पेन।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 How then are they contained; By My will.
@@ -102,6 +105,7 @@ How then are they contained; By My will.
 को ऽसौ योगः?
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Behold My divine Yoga power, namely, My wonderful divine modes, unie to Me alone and having no comparison elsewhere. What are these modes;
@@ -124,6 +128,7 @@ Behold My divine Yoga power, namely, My wonderful divine modes, unie to Me alone
 सर्वेषां भूतानां भर्ताऽहं न च तैः कश्चिद् अपि ममोपकारः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'I am the upholder of all beings and yet I am not in them - My will sustains all beings.' The meaning is I am the supporter of all beings, and yet I derive no help for Myself whatever from them.
@@ -139,6 +144,7 @@ Behold My divine Yoga power, namely, My wonderful divine modes, unie to Me alone
 ममात्मैव भूतभावनः; मम मनो-मयः सङ्कल्प एव भूतानां भावयिता धारयिता नियन्ता च।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 My will alone projects, sustains and controls all beings.
@@ -168,6 +174,7 @@ My will alone projects, sustains and controls all beings.
 सर्वस्यास्य स्व-सङ्कल्पायत्त-स्थिति-प्रवृत्तित्वे निदर्शनम् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He gives an illustration to show how all beings depend on His will for their being and acts:
@@ -178,6 +185,57 @@ He gives an illustration to show how all beings depend on His will for their bei
 <details><summary>Govindacharya</summary>
 
 'Behold My Divine Power that while beings are not upheld by Me, I am yet the Upholder of all beings; and yet am I not seated in them. By my will I hold all.'
+
+All this Kosmos constituted of Sentient and Insentient creatures, is permeated by Me.
+
+By My subtle Form,=insensible or indiscernible (avyakta) Form. This means: 'My nature as the unrevealed presence, as the internal (hidden) Ruler (antaryāmin).' In spirit, thus, I pervade. I do so in My relation to the Universe as the Sovereign Lord (Ṣeshi),[^gov_9_5_1] and for sustaining and ordering it, as declared in the Śruti—(Antaryāmi-Brāhmaṇa):— '(He) Who sits in earth,......, Whom earth knows not,'[^gov_9_5_2] (He) Who sits in ātmā,......, Whom ātmā knows not'[^gov_9_5_3], etc, in which the pervasive character of the indwelling Deity in all sentient and insentient things, unseen by them, is evident.
+
+[^gov_9_5_1]: Vide, note 3, p: 261. The word Seshi is also rendered as Appro-
+
+[^gov_9_5_2]: Bṛi: Up: V-7-3 (Yaḥ prithivyām tishṭnam etc).
+
+[^gov_9_5_3]: Bṛi: Upº: 4-7-22, Kāṇvapāṭhaṣ (Ya ātmani tishṭhan etc).
+
+Hence all existences have their Rest in Me, in My aspect as the Internal Ruler. That I am the Internal Ruler, is expressed in the same Antaryāmi-Brāhmaṇa* thus:—
+
+'(He) to whom earth is body, Who, in the interior of earth, rules'[^gov_9_5_4]
+
+[^gov_9_5_4]: Bṛi: Upº: V-7-3, (Yasya prithivī śarīram etc).
+
+'(He), to Whom ātma is body, Who, in the interior of ātmā, rules.'[^gov_9_5_5]
+
+[^gov_9_5_5]: Bṛi: Upº: V-7-22 (Yasy-ātmā arīram etc.)
+
+By saying 'body' and 'Ruler', the subjection of all things to His rule, and all things deriving their existence from Him is established. Hence He is also the Sovereign Lord and Master (Ṣeshī).[^gov_9_5_6]
+
+[^gov_9_5_6]: priator and Disposer. The sense conveyed by the Ṣesha-ṣeshī relation is as in Cor: 5-15: 'they which live should not live unto themselves, but unto Him. * Bṛi Upº: V-7, goes by the name of Antaryāmi-Brāhmaṇa.
+
+'But I do not rest in them'. = As for Me, I do not derive support from them; meaning that I do not in any way owe to them My own Being.
+
+Beings are not upheld by Me.' This means that I am no held by them in the manner that a vessel upholds water, but that I support all existence by My will.
+
+Just fancy this wonderful Divine mode of Mine (yogam aiśvaram). The wonder or Divine Power is that my way is so unique and singular, and that it does not find comparison elsewhere.
+
+What is this yoga (wonderful Mode or Power)?
+
+'I am the Upholder of all beings, and yet I am not seated in them. By My will I hold all':—
+
+I am the Supporter of all beings (bhūta-bhṛit)[^gov_9_5_7] and I derive no kind of benefit from them.
+
+[^gov_9_5_7]: The 6th name of God. Cp: Taittirīya: Nārāyaṇaṁ: I-2; Kaushitaki Upº: III-9.
+
+Mam-ātma = My mind = My will. My abundance of will (manomayaḥ) alone is the Cause of existence, the Prop of existences, and What establishes an order for existences (Bhūta-bhāvanaḥ).[^gov_9_5_8]
+
+[^gov_9_5_8]: The 9th name of God = The Bearer, Nourisher, and Giver of all good things.
+
+An illustration is now given to show how all things depend on My will for their being and moving:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Yet, all these beings do not abide in Me (I do not hold all these beings, like a pot or a vessel, holding some water inside. All Souls have a certain degree of freedom - Free-Will). Look at the power of My Divine Yoga (the wonderful Divine Power that is Unique to Him, Bhagavaan Sri-Krishna), and see that I am the support (upholder) of all beings, and yet, I am not in those beings and My Will alone supports their entire existence.
+
+(The Divine Yoga Power of the Supreme Lord Sri-Krishna is manifested as His Divine modes, very Unique to Him only, like His Power to uphold all beings and yet not being in them and His Will sustains all beings and Himself not getting anything from them).
 </details>
 </details>
 
@@ -188,175 +246,191 @@ He gives an illustration to show how all beings depend on His will for their bei
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥9.5॥ -- **न च मत्स्थानि भूतानि** ब्रह्मादीनि।  
-**पश्य मे योगं** युक्तिं घटनं मे **मम ऐश्वरम्** ईश्वरस्य इमम् ऐश्वरम्; योगम् आत्मनो याथात्म्यमित्य् अर्थः।  
-तथा च श्रुतिः असंसर्गित्वात् असङ्गतां दर्शयति -- असङ्गो न हि सज्जते (बृह0 उ₀ 3।9।26) इति।  
-इदं च आश्चर्यम् अन्यत् पश्य -- भूतभृत् असङ्गो ऽपि सन् भूतानि बिभर्ति **न च भूतस्थः;** यथोक्तेन न्यायेन दर्शितत्वात् भूत-स्थत्वानुपपत्तेः।  
-कथं पुनरुच्यते असौ मम आत्मा इति विभज्य  
-देहादिसङ्घातं तस्मिन् अहंकारम् अध्यारोप्य लोक-बुद्धिम् अनुसरन् व्यपदिशति **  
-मम आत्मा** इति; न पुनः आत्मनः आत्मा अन्यः इति लोकवत् अजानन्।  
-तथा **भूतभावनः** भूतानि भावयति उत्पादयति वर्धयतीति वा भूतभावनः॥  
-यथोक्तेन श्लोक-द्वयेन उक्तम् अर्थं दृष्टान्तेन उपपादयन् आह --,
-</details>
+॥9.5॥ -- **न च मत्स्थानि भूतानि** ब्रह्मादीनि।   
+**पश्य मे योगं** युक्तिं घटनं मे **मम ऐश्वरम्** ईश्वरस्य इमम् ऐश्वरम्; योगम् आत्मनो याथात्म्यमित्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.5॥ -- **न च मत्स्थानि भूतानि** ब्रह्मादीनि। **पश्य मे योगं** युक्तिं घटनं मे **मम ऐश्वरम्** ईश्वरस्य इमम् ऐश्वरम्; योगम् आत्मनो याथात्म्यमित्यर्थः। तथा च श्रुतिः असंसर्गित्वात् असङ्गतां दर्शयति -- असङ्गो न हि सज्जते (बृह0 उ₀ 3।9।26) इति। इदं च आश्चर्यम् अन्यत् पश्य -- भूतभृत् असङ्गोऽपि सन् भूतानि बिभर्ति **न च भूतस्थः;** यथोक्तेन न्यायेन दर्शितत्वात् भूतस्थत्वानुपपत्तेः। कथं पुनरुच्यते असौ मम आत्मा इति विभज्य देहादिसङ्घातं तस्मिन् अहंकारम् अध्यारोप्य लोकबुद्धिम् अनुसरन् व्यपदिशति **मम आत्मा** इति; न पुनः आत्मनः आत्मा अन्यः इति लोकवत् अजानन्। तथा **भूतभावनः** भूतानि भावयति उत्पादयति वर्धयतीति वा भूतभावनः॥ यथोक्तेन श्लोकद्वयेन उक्तम् अर्थं दृष्टान्तेन उपपादयन् आह --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.5 Na ca bhutani, nor do the beings, beginning from Brahma; matsthani,
-dwell in Me. Pasya, behold; me, My; aisvaram, divine; yogam, Yoga,
-action, performance, i.e. this real nature of Myself. The Upanisadic
-text, too, similarly shows the absence of association (of the Self) due
-to Its being free from contact: '৷৷.unattached, for It is never
-attached' (Br. 3.9.26). Behold this other wonder: I am the bhuta-bhrt,
-sustainer of beings, though I am unattached. Ca, but; mama atma, My
-Self; na bhutasthah, is not contained in the bengs. As it has been
-explained according to the logic stated above, there is no possibility
-of Its remaining contained in beings. How, again, is it said, 'It is My
-Self; Following human understanding, having separated the aggregate of
-body etc. (from the Self) and superimposing eoism of them, the Lord
-calls It 'My Self'. But not that He has said so by ignorantly thinking
-like ordinary mortals that the Self is different from Himself. So also,
-I am the bhuta-bhavanah, originator of beings, one who gives birth to or
-nourishes the beings. By way of establishing with the help of an
-illustration the subject-matter \[Subject-matter-that the Self, which
-has no contact with anything, is the substratum of creation, continuance
-and dissolution.\] dealt with in the aforesaid two verses, the Lord
-says:
+9.5 Na ca bhutani, nor do the beings, beginning from Brahma; matsthani, dwell in Me. Pasya, behold; me, My; aisvaram, divine; yogam, Yoga, action, performance, i.e. this real nature of Myself.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.5॥ मैं असंसर्गी हूँ; इसलिये --, ( वास्तवमें ) ब्रह्मादि सब प्राणी भी
-मुझमें स्थित नहीं हैं; तू मेरे इस ईश्वरीय योग -- युक्ति -- घटनाको देख;
-अर्थात् मुझ ईश्वरके योगको यानी यथार्थ आत्मतत्त्वको समझ। संसर्गरहित आत्मा
-कहीं भी लिप्त नहीं होता यह श्रुति भी संसर्गरहित होनेके कारण ( आत्माकी )
-निर्लेपता दिखलाती है। यह और भी आश्चर्य देख कि भूतभावन मेरा आत्मा
-संसर्गरहित होकर भी भूतोंका भरणपोषण करता रहता है परंतु भूतोमें स्थित नहीं
-है। क्योंकि परमात्माका भूतोंमें स्थित होना सम्भव नहीं; यह बात उपर्युक्त
-न्यायसे स्पष्ट दिखलायी जा चुकी है। पू₀ -- ( जब कि आत्मा अपनेसे कोई अन्य
-वस्तु ही नहीं है ) तो मेरा आत्मा यह कैसे कहा जाता है उ₀ -- लौकिक
-बुद्धिका अनुकरण करते हुए देहादि संघातको आत्मासे अलग करके फिर उसमें
-अहंकारका अध्यारोप करके मेरा आत्मा ऐसा कहते हैं; आत्मा अपने आपसे भिन्न है
-ऐसा समझकर लोगोंकी भाँति अज्ञानपूर्वक ऐसा नहीं कहते। जो भूतोंको प्रकट
-करता है -- उत्पन्न करता है या बढ़ाता है उसको भूतभावन कहते हैं।
+॥9.5॥ मैं असंसर्गी हूँ; इसलिये --, ( वास्तवमें ) ब्रह्मादि सब प्राणी भी मुझमें स्थित नहीं हैं; तू मेरे इस ईश्वरीय योग -- युक्ति -- घटनाको देख; अर्थात् मुझ ईश्वरके योगको यानी यथार्थ आत्मतत्त्वको समझ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.5॥ परमेश्वरस्य भूतेषु स्थित्य्-अभावे ऽपि भूतानां तत्र स्थितिर् आस्थितेति
-कुतो ऽसङ्गत्वं तत्राह -- **अतएवेति।** न चेत्यत्र चकारो ऽवधारणार्थः।
-भूतानाम् ईश्वरे नैव स्थितिरित्यत्र हेतुम् आह -- **पश्येति।**
-आत्मनो ऽसङ्गत्वं,स्वरूपमित्य्-अत्र प्रमाणम् आह -- **तथा चेति।**
-असङ्गश् चेद् ईश्वरस् तर्हि कथं मत्-स्थानि भूतानीत्य् उक्तं कथं च तथोक्त्वा न च
-मत्-स्थानीति तद् विरुद्ध-मुदीरितमित्याशङ्क्याह -- **इदं चेति।** तर्हि
-भूत-संबन्धः स्याद् इति नेत्य् आह -- **न चेति।** यथोक्तेन न्यायेन।
-असङ्गत्वेनेति यावत्।  
-असङ्गतया वस्तुतो भूतासंबन्धे ऽपि कल्पनया तदविरोधान्न
-मिथो-विरोधो ऽस्तीति भावः।  
-आत्मनः सकाशाद् आत्मनो ऽन्यत्वायोगात् कुतः
-संबन्धोक्तिरित्याशङ्क्याह -- **असाविति।** (विभज्येति)।  
-यथा लोको
-वस्तु-तत्त्वम् अजानन् भेदम् आरोप्य ममायम् इति संबन्धम् अनुभवति न तथेह संबन्ध-व्यपदेश
-आत्मनि स्वतो भेदाभावादतो भेदे ऽसत्येव लोके
-संबन्ध-बुद्धि-दर्शनम् अनुसरन्भगवानात् मनो देहादि-संघातं विभज्याहंकारं
-तस्मिन्नारोप्य असौ ममात्मेति भेदं व्यपदिशति।  
-तथाच संघातस्य ममेति
-व्यपदेशात्ततो नि(कृ)ष्कृष्टस्य स्वरूपस्यात्म-शब्देन निर्देशान्न
-भूतस्थोऽसावित्यर्थः।  
-पूर्वोक्तासङ्गत्वाङ्गीकारेणैवात्मा भूतानि
-भावयतीत्याह -- **तथेति।**
+॥9.5॥ परमेश्वरस्य भूतेषु स्थित्य्-अभावे ऽपि भूतानां तत्र स्थितिर् आस्थितेति कुतो ऽसङ्गत्वं तत्राह -- **अतएवेति।** न चेत्यत्र चकारो ऽवधारणार्थः। भूतानाम् ईश्वरे नैव स्थितिरित्यत्र हेतुम् आह -- **पश्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(उण्मैयिल्) पिरह्म्मा मुदल् ऎल्लाप् पिराणिगळुम् ऎऩ्ऩि टत्तिल् सेर्क्कै अऱ्ऱु इरुक्किऱदु। ईस्वरऩागिय ऎऩ्ऩुडैय (आत्माविऩुडैय) ईस्वरत्तऩ्मै पॊरुन्दिय तिव्यमाऩ यदार्त्त तऩ्मैयैप् पार् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+तथा च श्रुतिः असंसर्गित्वात् असङ्गतां दर्शयति -- असङ्गो न हि सज्जते (बृह॰ उ॰ 3।9।26) इति।   
+इदं च आश्चर्यम् अन्यत् पश्य -- भूतभृत् असङ्गो ऽपि सन् भूतानि बिभर्ति **न च भूतस्थः;** यथोक्तेन न्यायेन दर्शितत्वात् भूत-स्थत्वानुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The Upanisadic text, too, similarly shows the absence of association (of the Self) due to Its being free from contact: '…unattached, for It is never attached' (Br. 3.9.26). Behold this other wonder: I am the bhuta-bhrt, sustainer of beings, though I am unattached. Ca, but; mama atma, My Self; na bhutasthah, is not contained in the bengs. As it has been explained according to the logic stated above, there is no possibility of Its remaining contained in beings.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+संसर्गरहित आत्मा कहीं भी लिप्त नहीं होता यह श्रुति भी संसर्गरहित होनेके कारण ( आत्माकी ) निर्लेपता दिखलाती है। यह और भी आश्चर्य देख कि भूतभावन मेरा आत्मा संसर्गरहित होकर भी भूतोंका भरणपोषण करता रहता है परंतु भूतोमें स्थित नहीं है। क्योंकि परमात्माका भूतोंमें स्थित होना सम्भव नहीं; यह बात उपर्युक्त न्यायसे स्पष्ट दिखलायी जा चुकी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मनो ऽसङ्गत्वं,स्वरूपमित्य्-अत्र प्रमाणम् आह -- **तथा चेति।** असङ्गश् चेद् ईश्वरस् तर्हि कथं मत्-स्थानि भूतानीत्य् उक्तं कथं च तथोक्त्वा न च मत्-स्थानीति तद् विरुद्ध-मुदीरितमित्याशङ्क्याह -- **इदं चेति।** तर्हि भूत-संबन्धः स्याद् इति नेत्य् आह -- **न चेति।** यथोक्तेन न्यायेन। असङ्गत्वेनेति यावत्। असङ्गतया वस्तुतो भूतासंबन्धे ऽपि कल्पनया तदविरोधान्न मिथो-विरोधो ऽस्तीति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे सुरुदियुम् सेर्क्कै तऩ्मै अऱ्ऱ आत्मा असङ्गम् ऎऩ्ऱु काण्बिक्किऱदु। (असङ्गो न हि सज्जदे) ऎऩ्ऱु।
+
+इऩ्ऩुम् ऒरु आच्चरियत्तैप् पार्। (परमात्मा) असङ्गऩाय् इरुन्दालुम् ऎल्लाप् पिराणिगळैयुम् रक्षिक्किऱार्। आऩाल् पिराणिगळिल् इरुन्दुगॊण्डु अल्ल। एऩॆऩिल् परमात्माविऱ्कु पिराणिगळिडत्तिल् निलैबॆऱुदल् ऎऩ्बदु सम्बविक्कादु। इन्द विषयम् मुऩ्बु कूऱप्पट्ट नियायत्ताल् काण्बिक्कप्पट्टुळ्ळदु।
+
+</details>
+
+</details>
+
+  
+कथं पुनरुच्यते असौ मम आत्मा इति विभज्य  
+देहादिसङ्घातं तस्मिन् अहंकारम् अध्यारोप्य लोक-बुद्धिम् अनुसरन् व्यपदिशति **  
+मम आत्मा** इति; न पुनः आत्मनः आत्मा अन्यः इति लोकवत् अजानन्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How, again, is it said, 'It is My Self; Following human understanding, having separated the aggregate of body etc. (from the Self) and superimposing eoism of them, the Lord calls It 'My Self'. But not that He has said so by ignorantly thinking like ordinary mortals that the Self is different from Himself.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- ( जब कि आत्मा अपनेसे कोई अन्य वस्तु ही नहीं है ) तो मेरा आत्मा यह कैसे कहा जाता है उ॰ -- लौकिक बुद्धिका अनुकरण करते हुए देहादि संघातको आत्मासे अलग करके फिर उसमें अहंकारका अध्यारोप करके मेरा आत्मा ऐसा कहते हैं; आत्मा अपने आपसे भिन्न है ऐसा समझकर लोगोंकी भाँति अज्ञानपूर्वक ऐसा नहीं कहते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मनः सकाशाद् आत्मनो ऽन्यत्वायोगात् कुतः संबन्धोक्तिरित्याशङ्क्याह -- **असाविति।** (विभज्येति)। यथा लोको वस्तु-तत्त्वम् अजानन् भेदम् आरोप्य ममायम् इति संबन्धम् अनुभवति न तथेह संबन्ध-व्यपदेश आत्मनि स्वतो भेदाभावादतो भेदे ऽसत्येव लोके संबन्ध-बुद्धि-दर्शनम् अनुसरन्भगवानात् मनो देहादि-संघातं विभज्याहंकारं तस्मिन्नारोप्य असौ ममात्मेति भेदं व्यपदिशति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुक्कुम्बॊऴुदु ऎव्वाऱु इदु ऎऩ्ऩुडैय आत्मा ऎऩ्ऱु कूऱप्पडुगिऱदु।
+
+लौगिग पुत्तियै अऩुसरित्तु तेहादि सङ्गादम् आत्मावै विड वेऱु ऎऩ्ऱु पिरित्तु अदिल् अगङ्गारत्तै आरोबम् सॆय्दु ऎऩ्ऩुडैय आत्मा ऎऩ्ऱु कूऱुगिऩ्ऱाऩ्। आऩाल् उलगत्तार् पोल् तऩ्ऩैक् काट्टिलुम् आत्मावेऱु ऎऩ्ऱु अऱियामल् कूऱविल्लै।
+
+</details>
+
+</details>
+
+  
+तथा **भूतभावनः** भूतानि भावयति उत्पादयति वर्धयतीति वा भूतभावनः॥   
+यथोक्तेन श्लोक-द्वयेन उक्तम् अर्थं दृष्टान्तेन उपपादयन् आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So also, I am the bhuta-bhavanah, originator of beings, one who gives birth to or nourishes the beings. By way of establishing with the help of an illustration the subject-matter \[Subject-matter-that the Self, which has no contact with anything, is the substratum of creation, continuance and dissolution.\] dealt with in the aforesaid two verses, the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो भूतोंको प्रकट करता है -- उत्पन्न करता है या बढ़ाता है उसको भूतभावन कहते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथाच संघातस्य ममेति व्यपदेशात्ततो नि(कृ)ष्कृष्टस्य स्वरूपस्यात्म-शब्देन निर्देशान्न भूतस्थोऽसावित्यर्थः। पूर्वोक्तासङ्गत्वाङ्गीकारेणैवात्मा भूतानि भावयतीत्याह -- **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे पिराणिगळै उण्डाक्कुगिऱाऩ्, वळर्क्किऱाऩ्, आगैयाल् (पूदबावऩ:)
+
+इरण्डु स्लोगङ्गळाल् कूऱप्पट्ट अर्त्तत्तै तिरुष्ट्टान् दत्तुडऩ् विळक्कुवदऱ्काग कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.5॥ एवमभ्युपगतमानन्दस्य जगद्-विवर्ताधिष्ठानत्वं तद् अप्य् अपवदति -- **न च
-मत्-स्थानीति।** अयंभावः -- अस्य द्वैतेन्द्र-जालस्य यद् उपादान-कारणम्।  
-अज्ञानं
-तद् उपाश्रित्य ब्रह्म-कारणमुच्यते  
-इति वार्तिकोक्तेरज्ञानम् एव जगत्-कारणं तच् च
-तुच्छम्।  
+॥9.5॥ एवमभ्युपगतमानन्दस्य जगद्-विवर्ताधिष्ठानत्वं तद् अप्य् अपवदति -- **न च मत्-स्थानीति।** अयंभावः -- अस्य द्वैतेन्द्र-जालस्य यद् उपादान-कारणम्।  
+अज्ञानं तद् उपाश्रित्य ब्रह्म-कारणमुच्यते  
+इति वार्तिकोक्तेरज्ञानम् एव जगत्-कारणं तच् च तुच्छम्।  
 अहं चासङ्गः।  
-ततश् च तुच्छतरेण तत्-कार्येण भूत-संघेन न
-ममासङ्गस्याधाराधेय-भाव-संबन्धोऽनिर्वचनीयोऽप्यस्ति।  
-आवृतं हि
-रज्ज्वादिकमनिर्वचनीयेन सर्पादिना संबध्यते।  
-अहं तु सर्वदानावृतः
-साक्षि-रूपत्वात् तत्-संबन्ध-शून्य इति न च मत्-स्थानि भूतानीत्य् उक्तम् इति।  
+ततश् च तुच्छतरेण तत्-कार्येण भूत-संघेन न ममासङ्गस्याधाराधेय-भाव-संबन्धोऽनिर्वचनीयोऽप्यस्ति।  
+आवृतं हि रज्ज्वादिकमनिर्वचनीयेन सर्पादिना संबध्यते।  
+अहं तु सर्वदानावृतः साक्षि-रूपत्वात् तत्-संबन्ध-शून्य इति न च मत्-स्थानि भूतानीत्य् उक्तम् इति।  
+
 
 > ननु साक्षिणस् तव ब्रह्मणो  
 > "युवा सुखी" चेति प्रतीत्य् एव भूत-संबन्धानुभवात्  
 कथं न च मत्-स्थानीत्य् उक्तिर् 
 
-इत्य् आशङ्क्याह -- **पश्य मे योगम् ऐश्वरम् इति।** मे मम
-भूतैः सह योगं युक्ति-घटनां पश्य।  
-ऐश्वरं ईश्वरेण मायाविना निर्मितं गगने
-गन्धर्वनगरम् इव।  
-अतएव मम कारण-शरीरस्यात्मा प्रत्यगानन्दे भूतभृद् अपि भूतस्थो
-न।  
+इत्य् आशङ्क्याह -- **पश्य मे योगम् ऐश्वरम् इति।** मे मम भूतैः सह योगं युक्ति-घटनां पश्य।  
+ऐश्वरं ईश्वरेण मायाविना निर्मितं गगने गन्धर्वनगरम् इव।  
+अतएव मम कारण-शरीरस्यात्मा प्रत्यगानन्दे भूतभृद् अपि भूतस्थो न।  
 चकारोऽप्यर्थे भिन्न-क्रमश् च।  
 खम् इव गन्धर्वनगरभृदपि तत्स्थं न।  
-तस्य
-तद् आकारेण परिणामासंभवात्।  
-एवं-रूपो ऽपि परानन्द-रूपो ममात्मा स भूत-भावनः
-भूतानां वृद्धिकरः।  
+तस्य तद् आकारेण परिणामासंभवात्।  
+एवं-रूपो ऽपि परानन्द-रूपो ममात्मा स भूत-भावनः भूतानां वृद्धिकरः।  
 एतस्यैवानन्दस्यान्यानि भूतानि मात्राम् उपजीवन्ति।  
-को
-ह्येवान्यात्कः प्राण्याद्य्-अदेष आकाश आनन्दो न स्यात् इत्यादि-श्रुतिभ्यः।
-आकाशे ऽव्याकृताख्ये स्वाधिष्ठान-भूत आनन्दो ऽनुस्यूतो न स्यात् तर्हि
-प्राणापान-क्रियां कश्चिद् अपि न कुर्यात् कारण-गतं जाड्यं कार्ये ऽपि स्यात्।
-आकाशे आनन्दानुबन्धे तु कारणस्य चेतनत्वात्  
-कार्यम् अपि चेतनावत्स्याद् इति
-श्रुत्य्-अर्थः।  
-बृहद्-आरण्यके ऽपियद्-ऊर्ध्वं गार्गि दिवो यद् अवाक् पृथिव्या यद् अन्तरा
-द्यावापृथिवी इमे यद् भूतं च भवच् च भविष्यच्चेत्याचक्षत आकाश एव तदोतं च
-प्रोतं च इति मायाविनि सर्वस्योत-प्रोतत्वमुक्त्वाकस्मिन्नु खल्व्-आकाश ओतश् च
-प्रोतश् च इत्यस्योत्तरम्एतस्मिन्खल्वक्षरे गार्गि आकाश ओतश् च प्रोतश् च
-इत्य-स्थूलादि-लक्षणस्याक्षरस्याकाशाधारत्वम् उक्तम्।
-तस्माद् युक्तम् उक्तम् आकाश-शरीरेण भगवता  
-कारणोपाधि–निष्कृष्ट-चिन्मात्राभिप्रायेण
-ममात्मा भूत-भावन इति।
+को ह्येवान्यात्कः प्राण्याद्य्-अदेष आकाश आनन्दो न स्यात् इत्यादि-श्रुतिभ्यः। आकाशे ऽव्याकृताख्ये स्वाधिष्ठान-भूत आनन्दो ऽनुस्यूतो न स्यात् तर्हि प्राणापान-क्रियां कश्चिद् अपि न कुर्यात् कारण-गतं जाड्यं कार्ये ऽपि स्यात्। आकाशे आनन्दानुबन्धे तु कारणस्य चेतनत्वात्  
+कार्यम् अपि चेतनावत्स्याद् इति श्रुत्य्-अर्थः।  
+बृहद्-आरण्यके ऽपियद्-ऊर्ध्वं गार्गि दिवो यद् अवाक् पृथिव्या यद् अन्तरा द्यावापृथिवी इमे यद् भूतं च भवच् च भविष्यच्चेत्याचक्षत आकाश एव तदोतं च प्रोतं च इति मायाविनि सर्वस्योत-प्रोतत्वमुक्त्वाकस्मिन्नु खल्व्-आकाश ओतश् च प्रोतश् च इत्यस्योत्तरम्एतस्मिन्खल्वक्षरे गार्गि आकाश ओतश् च प्रोतश् च इत्य-स्थूलादि-लक्षणस्याक्षरस्याकाशाधारत्वम् उक्तम्। तस्माद् युक्तम् उक्तम् आकाश-शरीरेण भगवता  
+कारणोपाधि–निष्कृष्ट-चिन्मात्राभिप्रायेण ममात्मा भूत-भावन इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.5॥ अतएव सर्व-सङ्ग-विवर्जिते मयि परमात्मनि वस्तुस् तु भूतान्य् अपि सर्वाणि
-न च स्थितानि।  
+॥9.5॥ अतएव सर्व-सङ्ग-विवर्जिते मयि परमात्मनि वस्तुस् तु भूतान्य् अपि सर्वाणि न च स्थितानि।  
 पश्य मे योगमैश्वम्।  
-योगं युक्तं घटनां ममैश्वरं
-याथात्म्य-भावम्।  
+योगं युक्तं घटनां ममैश्वरं याथात्म्य-भावम्।  
 तथाच श्रुतिःअङ्गो नहि सञ्जते इति।  
-इदं
-चान्यद् योगम् अधटितधटना-पटीयस्त्वं पश्य।  
-भूतभृन्नच भूतस्थो
-ममात्मा ऽसङ्गित्वात् भूतेषु न तिष्ठतीति  
-तथा वस्तुत एतादृशो ऽपि सन् भूतानि
-स्थावर-जङ्गमादीनि बिभर्ति धारयति पोषयतीति तथा भूत-भावनः भूतानि
-भावत्य् उत्पादयतीति तथा ममात्मेति तु भेदम् आरोप्य राहोः शरि इतिवत् प्रयोगः।
+इदं चान्यद् योगम् अधटितधटना-पटीयस्त्वं पश्य।  
+भूतभृन्नच भूतस्थो ममात्मा ऽसङ्गित्वात् भूतेषु न तिष्ठतीति  
+तथा वस्तुत एतादृशो ऽपि सन् भूतानि स्थावर-जङ्गमादीनि बिभर्ति धारयति पोषयतीति तथा भूत-भावनः भूतानि भावत्य् उत्पादयतीति तथा ममात्मेति तु भेदम् आरोप्य राहोः शरि इतिवत् प्रयोगः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.5॥ अतएव दिविष्ठ इवादित्ये कल्पितानि जल-चलनादीनि मयि कल्पितानि भूतानि
-परमार्थतो मयि न सन्ति।  
-त्वम् अर्जुनः प्राकृतीं मनुष्यबुद्धिं हित्वा पश्य
-पर्यालोचय।  
-मे योगं प्रभावमैश्वरं अघटन-घटना चातुर्यं मायाविन इव
-ममावलोकयेत्यर्थः।  
-नाहं कस्यचिद् आधेयो नापि कस्यचिद् आधारस्तथाप्य् अहं सर्वेषु
-भूतेषु मयि च सर्वाणि भूतानीति महतीयं माया।  
-यतो भूतानि सर्वाणि
-कार्याण्युपादानतया बिभर्ति धारयति पोषयतीति च भूतभृत् भूतानि सर्वाणि
-कर्तृतयोत्पादयतीति भूत-भावनः।  
-एवम् अभिन्न-निमित्तोपादान-भूतो ऽपि ममात्मा मम
-परमार्थ-स्वरूप-भूतः सच्चिद् आनन्द-घनो ऽसङ्गाद् वितीय-स्वरूपत्वान्न भूत-स्थः
-परमार्थतो न भूत-संबन्धी स्वप्नदृगिव  
-न परमार्थतः स्व-कल्पित-संबन्धीत्यर्थः।
-ममात्मेति राहोः शिर इतिवत् कल्पनया षष्ठी।
+॥9.5॥ अतएव दिविष्ठ इवादित्ये कल्पितानि जल-चलनादीनि मयि कल्पितानि भूतानि परमार्थतो मयि न सन्ति।  
+त्वम् अर्जुनः प्राकृतीं मनुष्यबुद्धिं हित्वा पश्य पर्यालोचय।  
+मे योगं प्रभावमैश्वरं अघटन-घटना चातुर्यं मायाविन इव ममावलोकयेत्यर्थः।  
+नाहं कस्यचिद् आधेयो नापि कस्यचिद् आधारस्तथाप्य् अहं सर्वेषु भूतेषु मयि च सर्वाणि भूतानीति महतीयं माया।  
+यतो भूतानि सर्वाणि कार्याण्युपादानतया बिभर्ति धारयति पोषयतीति च भूतभृत् भूतानि सर्वाणि कर्तृतयोत्पादयतीति भूत-भावनः।  
+एवम् अभिन्न-निमित्तोपादान-भूतो ऽपि ममात्मा मम परमार्थ-स्वरूप-भूतः सच्चिद् आनन्द-घनो ऽसङ्गाद् वितीय-स्वरूपत्वान्न भूत-स्थः परमार्थतो न भूत-संबन्धी स्वप्नदृगिव  
+न परमार्थतः स्व-कल्पित-संबन्धीत्यर्थः। ममात्मेति राहोः शिर इतिवत् कल्पनया षष्ठी।
 </details>
 
 <details><summary>रामरायः - ५</summary>
@@ -544,6 +618,12 @@ says:
 <details><summary>Mahadeva Sastri</summary>
 
 Nor do those beings dwell in Me; behold My Divine Yoga! Sustaining all beings, but not dwelling in them, is My Self, the cause of beings.
+
+And yet these beings, from Brahmâ downwards, dwell not in Me; behold My Divine working, the Divine Mystery, the real nature of the Self. Accordingly, the śruti speaks of the unattached condition of the Self, seeing that He is unconnected with any object: "Devoid of attachment, He is never attached."—(Brih. Up. 3-9-26.)
+
+Behold, there is yet another mystery. Though unattached, My Self supports all beings, but does not dwell in them, as shown above with reasons.*—Then how to justify the Lord's words, 'My Self'?—We answer: Separating (from the Real Self) the aggregate of the physical and other material environments, and regarding that aggregate as the 'I', the Lord speaks of the Self as 'My Self',—so far following only the popular conception; not certainly that He believes, as the masses ignorantly believe, that the Âtman, the Self, is distinct from Himself.† And further it is Myself that cause all beings to come into being, that cause all beings to grow.
+
+By way of illustrating by an example what has been taught in the two preceding verses, the Lord says:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -642,6 +722,11 @@ Nor do those beings dwell in Me; behold My Divine Yoga! Sustaining all beings, b
 प्रकृते तावद् यथा देहादि-जन्म-स्थिति-भङ्ग-कर्मणा जीवः श्लिष्यते, तथा त्वम् अपि भूत-ग्राम-जन्म-स्थिति-भङ्ग-कर्मणा श्लिष्यस इत्य् आकाङ्क्षायाम् ‘मया ततम् इदम्’ इत्यादि-श्लोक-द्वयेन  
 यो ऽर्थो ऽभिहितः तम् एतम् अर्थं दृष्टान्तेन स्पष्टयति—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+भूतानि चराचरात्मकानि भावयत्युद्भावयतीति भूतभावनः, तथा भूतानि बिभर्ति पोषयतीति भूतभृत्, भूतभावनो भूतभृच्चापि सन्मात्मा न भूतस्थः परमार्थतो न भूतसंबन्धी, भूतानां कल्पितत्वात्। न हि कल्पितेन रजतत्वेन शुक्तेर्वस्तुतः संबन्धोऽस्ति। तथा च शुक्तावारोपितस्य रजतत्वस्य वास्तवारजतात्मकशुक्तितत्त्वाविघातकत्ववद्ब्रह्मण्यारोपितस्य द्वैतप्रपञ्चस्य वास्तवाद्वैतस्वरूपब्रह्मतत्त्वाविरोधित्वाविष्यत्यूहमद्वितीयब्रह्मतत्त्वमिति भावः। यत्त्वत्र रामानुजव्याख्यानम्— ऽइदं सर्वं जगन्मयान्तर्यामिणा व्याप्तम्, ऽयः पृथिव्यां तिष्ठन्पृथिव्यामन्तरःऽ इत्यादिश्रुतेः। अतो मत्स्थानि मदधीनानि सर्वभूतानि, अहं तु न तदधीनः। न च मत्स्थानि भूतानीति स्वाधारकत्वनिषेधः स्वसंकल्पाधीनानीत्यर्थःऽ इति, तन्न; मत्स्थानि सर्वभूतानीति जगदधिष्ठानत्वपरम्, वाक्यशेषानुरोधेन मया ततमित्यस्याधिष्ठानतया जगद्व्यापिपरत्वस्यैव वक्तव्यत्वात्। न हि मत्स्यानीत्यस्य मदधीनानीत्यर्थः, तथा सति न च मत्स्थानीति तन्निषेधायोगात्। न चात्र स्वाधारकत्वरूपं मत्स्थत्वं निषिध्यत इति युक्तम्; पूर्वत्र स्वाधीनत्वरूपं मत्स्थत्वम्, अत्र स्वाधारकत्वरूपमिति वैरूप्यापातात्। न ह्येकरूपार्थे संभवति वैरूप्यं न्याय्यम्। ऽयः पृथिव्यां तिष्ठन्ऽ इत्यादिश्रुतिरपि ब्रह्मणो न पृथिव्याद्यधिष्ठानकत्वपरा, ऽस्वे महिम्निऽ इत्यादिप्रागुक्तश्रुतिविरोधात्। किं तु पृथिव्याद्यधिष्ठानतया तदन्वयित्वमात्रपरेत्यतो यथोक्त एवार्थः ।  
+न केवलं द्वैतप्रपञ्चस्य मिथ्यात्वादेव ब्रह्मणः पारमार्थिकतत्संबन्धाभावः, किं त्वसङ्गस्वभावत्वादपीत्याह—
 </details>
 </details>
 
@@ -652,31 +737,81 @@ Nor do those beings dwell in Me; behold My Divine Yoga! Sustaining all beings, b
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥9.5॥ मत्स्थत्वेऽपि यथा पृथिव्यां स्पृष्ट्वा स्थितानि न तथा मयीत्याह --
-न चेति। न दृश्यश्चक्षुषा चासौ न स्पृश्यः स्पर्शनेन च \[म.भा.12।339।21\]
-इति हि मोक्षधर्मे। संज्ञासंज्ञः \[म.भा.12।338।47\] इति च। ममात्मा देह एव
-भूतभावनः। महाविभूतेर्माहात्म्यशरीरइति इति मोक्षधर्मे
-\[म.भा.12।338।17475\]।
+॥9.5॥ मत्स्थत्वेऽपि यथा पृथिव्यां स्पृष्ट्वा स्थितानि न तथा मयीत्याह -- न चेति। न दृश्यश्चक्षुषा चासौ न स्पृश्यः स्पर्शनेन च \[म.भा.12।339।21\] इति हि मोक्षधर्मे। संज्ञासंज्ञः \[म.भा.12।338।47\] इति च। ममात्मा देह एव भूतभावनः। महाविभूतेर्माहात्म्यशरीरइति इति मोक्षधर्मे \[म.भा.12।338।17475\]।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥9.5॥ मत्स्थानि सर्वभूतानि \[9।4\] इत्युक्त्वा पुनः कथंन च मत्स्थानि
-इति व्याहृतमुच्यते इत्यत आह -- **मत्स्थत्वेऽपी**ति। **स्पृष्ट्वे**ति।
-स्पर्शनेन्द्रियेण तां ज्ञात्वाऽन्योन्यधर्मसंक्रान्तिमासाद्य चेत्यर्थः।
-परमेश्वरस्य स्पर्शनाद्यवेद्यत्वे प्रमाणमाह -- **ने**ति। संज्ञया शब्देनैव
-संज्ञा सम्यग् ज्ञानं यस्यासौ तथोक्तः। मत्स्थानीत्यादेरुक्तत्वात्
-भूतभृदित्यादिकं पुनरुक्तमित्यत आह -- **ममे**ति। प्राग्भूताधारत्वादिकं
-स्वस्योक्तम्; अत्र पुनरव्यक्तमूर्तिनेति मूर्तावुक्तायां साऽस्मदादीनामिव
-भिन्नेति भ्रान्तिनिरासार्थं स्वलक्षणं स्वदेहस्योच्यत
-इत्यर्थः। ,भूतभावनत्वस्याधिकस्योक्तेश्च न पुनरुक्तिरिति भावेनोक्तम् --
-**भूते**ति। स्यादिदं व्याख्यानं यदि भगवद्देहस्येदं भवेत्। तदेव कुतः
-इत्यत आह -- **महाविभूते**रिति। माहात्म्यमेव शरीरं यस्यासौ तथोक्तः।
+॥9.5॥ मत्स्थानि सर्वभूतानि \[9।4\] इत्युक्त्वा पुनः कथंन च मत्स्थानि इति व्याहृतमुच्यते इत्यत आह -- **मत्स्थत्वेऽपी**ति। **स्पृष्ट्वे**ति। स्पर्शनेन्द्रियेण तां ज्ञात्वाऽन्योन्यधर्मसंक्रान्तिमासाद्य चेत्यर्थः। परमेश्वरस्य स्पर्शनाद्यवेद्यत्वे प्रमाणमाह -- **ने**ति। संज्ञया शब्देनैव संज्ञा सम्यग् ज्ञानं यस्यासौ तथोक्तः। मत्स्थानीत्यादेरुक्तत्वात् भूतभृदित्यादिकं पुनरुक्तमित्यत आह -- **ममे**ति। प्राग्भूताधारत्वादिकं स्वस्योक्तम्; अत्र पुनरव्यक्तमूर्तिनेति मूर्तावुक्तायां साऽस्मदादीनामिव भिन्नेति भ्रान्तिनिरासार्थं स्वलक्षणं स्वदेहस्योच्यत इत्यर्थः। ,भूतभावनत्वस्याधिकस्योक्तेश्च न पुनरुक्तिरिति भावेनोक्तम् -- **भूते**ति। स्यादिदं व्याख्यानं यदि भगवद्देहस्येदं भवेत्। तदेव कुतः इत्यत आह -- **महाविभूते**रिति। माहात्म्यमेव शरीरं यस्यासौ तथोक्तः।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Moreover, the beings are not resting on Me; note My Lordly power; My Self the Creator of beings is the bearer of beings, but does not rest on the beings.
+
+V. Moreover....Me: so as to perceive him by the sense of touch and to be affected by each other's contact or to exchange the qualites of each other, the beings do not rest on him. The touch which is characteristic of the material substance does not exist in the Lord as the Sruti says (Vide Sutra Bhashya Sutra 5). The Smriti also says: "Neither is He visible to the sight, nor is He touched (perceived) by the sense of touch."
+
+When He is the support of all beings, how is it consistent to say that they do not rest on Him. In answer the second foot directs the inquirer to note the Supreme power of the Lord. "Yoga is a means, i.e., a power." Accordingly the translation is given.
+
+Previously an epithet has been used to Vishnu, viz., of Unmanifest nature; it might be supposed that the person of the Lord is a separable and different one as it is in our own case. To remove such a misconception the true definition of the support of all the beings, &c., is shown to be the characteristic only of the Lord's own essential self.
+
+Bhuta bhâvana: Bhâvana; the creator; Bhûta: being. The word Atman in this verse is used to denote person or body. The body or self of the Lord is spoken of as the Creator, Bearer and the Ruler within all beings; still, the Lord or Lord's person is not said to be in Bhûta i.e., depending upon the Bhûta. Here the use of Atma instead of Deha (body) is intended to remove the doubt that a body of non-intelligent matter might be predicated of the Lord and also to show that the Lord's person is not different from the Lord's essence and what may be spoken of as His person is the same intelligence as constitutes His essence. For the term Atma is capable at once of denoting intelligent nature and of conveying personality. (5.)
+
+A. Even if the Lord be the support of all, it might be thought improbable that, being so intimately connected with everything, He does not exchange His properties for those of other beings. To clear up such a wrong notion, Sri Krishna illustrates how the Lord remains unaffected though present in everything.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+न च मत्स्थानि भूतानि पश्य मे योगमैश्वरम् इत्यत्र योगं असङ्गत्वाख्योपायम् । योगशक्त्यैवेदमुक्तं, न तु मिथ्यात्वादिति भावः ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+ननु पृथिवीतद्गतभूतवद्विष्णुतद्गतभूतानामपि सम्बन्धसत्त्वात् कथं न तथा मयीत्युक्तमित्यत आह– स्पर्शनेन्द्रियेणेति ॥ सङ्क्रातिमिति । पृथिवीतद्गतमूतयो-रन्योन्यं गन्धादिधर्मसङ्क्रमवत् सङ्क्रान्तिमित्यर्थः ॥ ५ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+ननु पृथिव्यास्तद्गतभूतानां च परस्परसम्बन्धवद् विष्णो-स्तद्गतभूतानां च परस्परसम्बन्धोऽस्त्येव, अतः कथं व्यतिरेकदृष्टान्तत्वम् ? इत्यत आह– स्पर्शनेन्द्रियेणेति ॥ अन्योन्यधर्मसङ्क्रान्तिमिति ॥ पृथ्वीगतगन्धादेर्भूतशरीरे, भूतशरीरगत-गन्धादेस्तु पृथिव्यां प्रतीतेरिति भावः । इदम् भूतभावनत्वम् । माहात्म्यम् भूतभावनत्वरूपम्
+
+॥ ५ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+ननु पृथिवीतद्गतभूतानां सम्बन्ध इव भगवत्तद्गतभूतानामपि सम्बन्धोऽवर्जनीय एवेति कथं ‘न तथा मयि’ इत्युक्तिः ? इत्यत आह– स्पर्शनेन्द्रियेणेति ॥ तां पृथिवीम् इति योग्यकर्मसंयोजनम्, ‘...ज्ञात्वा’ इत्यन्तं ‘सृष्ट्वा’ इत्यस्य व्याख्यानम् । ‘...आसाद्य’ इत्यन्तं तु तत्तात्पर्यरूपम् । धर्मसङ्क्रान्तिं पृथिवी तद्गतभूतशरीरयोर् गन्धादि-धर्मसमाश्लेषम् । नन्वाधाराधेयभावे सति अन्योन्यधर्मसङ्क्रान्तिरवर्जनीयैव । किञ्चास्माकं स्पर्शनेन्द्रियेण तदज्ञानेऽपि केषाञ्चित्स्यात् । तेषामपि तदभावे न प्रमाणम् ? इत्यतो ‘न दृश्यः’ इत्यादिप्रमाणोदाहरणमिति भावेन तदवतारयति– परमेश्वरस्येति ॥ ‘न दृश्यश्चक्षुषा’ इति श्रवणादुक्तम्– स्पर्शनाद्यवेद्यत्व इति ॥ अदृश्यत्वस्यादित्वेऽपि प्रस्तुतत्वात् स्पर्शनं स्वशब्देनोपात्तम् । अदृश्यत्वं त्वादिपदेनेति ज्ञातव्यम् ।
+
+इन्द्रियादिप्रमाणागोचरस्य कथं प्रमेयत्वं स्यात् ? इत्यत आह – सञ्ज्ञासञ्ज्ञेति इति **भावप्रदीपिका**
+
+। तद्वाक्यमप्रतीतेर्व्याचष्टे– सञ्ज्ञयेति ॥ ‘सञ्ज्ञायत अनेन शब्देन’ इति व्युत्पत्त्या सञ्ज्ञाशब्दो वेदलक्षणशब्दपरः, सावधारणश्च । द्वितीयसञ्ज्ञाशब्दोऽपि सम्पूर्वा-ज्जानातेः ‘आतश्चोपसर्गे’ इत्यङ्प्रत्यये रूपम् । ‘यस्य’ इति कर्मणि षष्ठी । ‘तथोक्तः’ इत्यतः परं ‘तत्सम्बुद्धिः’ इति योज्यम् । तथा च **भावप्रदीपिका**
+
+‘तत्सम्बोधनम्’ इति । मोक्षधर्मे च ‘नमस्ते देवदेवेश’ इत्युपक्रम्य ‘सप्तमहाभागयाम्य सञ्ज्ञासञ्ज्ञ तुषित महातुषित’ इत्यादिना सम्बोधनरूपं भगवत्कर्मकं नारदस्तवनम् आम्नायते ।
+
+‘इत्यादेः’ इत्यत्रादिपदेन ‘न चाहं तेष्ववस्थितः’ इत्यस्य ग्रहः । ‘इत्यादिकम्’ इत्यत्रादि-शब्देन ‘न च भूतस्थः’ इत्यस्य ग्रहणम् । कृतचोद्यं परिहर्तुं भाष्यतात्पर्यमाह– प्रागिति ॥ सा मूर्तिः । स्वलक्षणं स्वस्य भगवतोऽसाधारणो धर्मः, भूताधारत्वादिकं स्वलक्षणम् । मूर्तावुक्तेः स्वाभेदसिद्धेर्न भेदभ्रान्तिर्भवितुमर्हतीति भावः । भूतभावनत्वस्य सर्वभूतोत्पादनस्य । अत्र पक्षे न भगवत्परत्वेऽपि पुनरुक्तिशङ्का । ‘ममात्मा मम स्वरूपमहमिति यावत्’ इत्युक्तं भवतीति आहुः । माहात्म्यं भूताधारत्वादिरूपं भूतभावनत्वादिरूपं च । उक्तमाहात्म्यसम्पन्न-शरीरकत्वस्यात्र विवक्षितत्वात् प्रमाणेन प्रकृतार्थसिद्धिरिति हृदयम् । स्पष्टं चैतद् उत्तरप्रस्थाने । ‘तथोक्तः’ इत्यनन्तरं ‘तत्सम्बुद्धिः’ इति शेषः । ‘महाविभूते माहात्म्यशरीर’ इति मोक्षधर्मे सम्बुद्ध्यन्तस्यैव पाठात् ॥ ५ ॥
+
+‘भूतानि मयि स्थितानि’ इत्युक्तौ अर्जुनस्य हृदये काचन शङ्का प्राप्ता ‘यथा पृथिव्यां स्थितानि भूतानि स्पर्शनेन्द्रियेण तां ज्ञात्वा, अन्योन्यधर्मसङ्कान्तिमासाद्य च वर्तन्ते, तथा वर्तन्ते चेत्, अनुपलम्भबाधः’ इति, तामिमां शङ्कां परिहर्तुमुच्यते– न च मत्स्थानीति ॥ मयि स्थितत्वेऽप्यन्योन्यधर्मसङ्क्रान्तिमासाद्य न तिष्ठन्ति । मम स्पर्शनाद्यवेद्यत्वादेर्न स्पृश्यः । ‘स्पर्शनेन’ इत्यादिमानसिद्धतयाऽचिन्त्यशक्तेरसङ्गतत्वात्, इति भावेनोक्तम्– ऐश्वरम् ॥ ईश्वरस्यायं स्वरूपभूत ऐश्वरः, तं योगं सामर्थ्यं मम पश्य इति । ‘अव्यक्तमूर्तिना’ इति मूर्तावुक्तायां साऽस्मदादीनामिव भिन्ना, इति भ्रमनिरासार्थं स्वलक्षणं भूताधारत्वादिकं स्वदेहस्याप्युच्यते– भूतभृदिति ॥ ममात्मा देहः भूतभावनः भूतानि भावयति उत्पादयतीति व्युत्पत्त्या सर्वभूतानामुत्पादयिता । प्राग्भूताधारत्वादिकं स्वस्योक्तम् । अत्र पुनः, उक्तभेद-भ्रमनिरासार्थं देहस्योच्यत इति न पुनरुक्तिः । किञ्च भगवत उक्तभूताधारत्वानुवादेन भूतो-त्पादकत्वस्याधिकस्यात्र निरूपणं क्रियत इति न पुनरुक्तिः । अयं चार्थो भूतभावनत्व-स्याधिकस्योक्तेश्च न पुनरुक्तिरिति टीकातोऽवगम्यते ॥ ५ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+‘यथा आकाश’ इत्यग्रेतनदृष्टान्तानुरोधेनाऽह– अन्योन्येति ॥ औष्ण्यशैत्यादिधर्मसम्बन्धमित्यर्थः ॥ स्वलक्षणमिति ॥ स्वकीयमसाधारणधर्ममित्यर्थः ॥५॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+ननु पृथिवी तद्गतभूतानां परस्परसम्बन्धवद् विष्णुतद्गतभूतानामपि सम्बन्धोऽस्त्येवातः कथं व्यतिरेकदृष्टान्तत्वमित्यत आह– स्पर्शनेन्द्रियेणेति ॥ धर्मसङ्क्रान्ति-मिति ॥ पृथिवीगतगन्धादेर्भूतशरीरे भूतशरीरगतगन्धादेस्तु पृथिव्यां प्रतीतेरिति भावः
+
+॥ ४, ५ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+‘मत्स्थानि सर्वभूतानि’ इत्युक्त्वा, कथं ‘न च मत्स्थानि’ इत्युच्यत इत्यत आह– मदिति ॥ भगवतः स्पर्शाद्यभावे प्रमाणमाह– नेति ॥ तर्हि तज्ज्ञानं कथमित्यत आह– सञ्ज्ञेति ॥ सञ्ज्ञा वेदस्तेन ज्ञानं यस्य तत्सम्बोधनम् । ‘अहं भूतभावनः’ इत्यनुक्त्वा ‘मम’इति कथमुच्यत इत्यत आह ममेति ॥ अत्रैव प्रमाणमाह– महाविभूत इति ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यथा पृथिव्यां स्थितानि पृथिवीस्पर्शनादिकमिन्द्रियेण ज्ञात्वा, अन्योन्यधर्मसङ्क्रान्तिं चासाद्य स्थितानि, न तथा मयि स्थितानीत्यर्थः। तत्र हेतुः ऐश्वरम् ईश्वरस्य भावं योगं सामर्थ्यं पश्य। युज्यतेऽनेन⁵ योगोऽघटनाघटनापटीयस्सामर्थ्यमित्यर्थः। ‘आत्मनि चैवं विचित्राश्च हि’⁶ इति सूत्रात्। ‘विचित्रशक्तिः पुरुषः पुराणः’ इति श्रुतेः। ‘असङ्गो ह्ययं पुरुषः’⁷ इत्यादिश्रुत्या सर्वोदयादिकर्तुर्निर्लेपरूपासङ्गत्वबोधनाच्च। भूतभृत् भूतानां वियदादीनां प्राणिनां धारकः पोषकश्चाहं न भूतस्थः भूतैः कृतोपकारो न भवामि। कुतः? यतः ममात्मा स्वरूपाभिन्नदेहो भूतभावनः भूतोत्पादकः। ‘नाभ्या आसीदन्तरिक्षम्’⁸ इत्यादिश्रुतेः। नित्यकर्मादिना चित्तशुद्धिः, श्रवणमनननिदिध्यासनादिना गुह्यतमत्वेन प्रतिज्ञातं वर्णितं च हरेरद्भुतैश्वर्यस्यापरोक्ष्यं ततो मुक्तिरिति भावः। तत्तत्कृतमललेपशून्यत्वेन सर्वभूताधारत्वं दृष्टान्तेनोपपादयति -
 </details>
 </details>
 
@@ -745,35 +880,12 @@ Moreover, the beings are not resting on Me; note My Lordly power; My Self the Cr
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥9.5॥ तेन भूतानि पञ्चमहाभूतानि प्राणिजातानि च नामरूपज्ञानकर्मात्मकानि
-मत्स्थानि अस्तिभातिप्रियत्वेन रूपेण नाम्ना च प्रकाशमाने मय्येवाक्षरे
-सर्वान्तर्यामिस्वरूपे उपादाने स्थितानि। द्वितीयपक्षे मत्स्थानि भूतानि
-मदायत्तस्थितिकानीत्यर्थः। अहं तु न तदायत्तस्थितिरित्याहनचाहं तेषु
-\[9।4\] इति। एवम्भूतो ममाखिलधर्माश्रयस्य मूलभूतस्य क्षराक्षरातीतस्य
-स्वैश्वर्यमहिमेति बोधयतिन च मत्स्थानि इति। निर्लेपतया
-विरुद्धसर्वधर्माश्रयत्वमाह। वस्तुतो न च मत्स्थानि नहि घटादीनामिव
-जलाद्यवलेपकत्वं (जलावधारकत्वं) मयि मदाधारशक्त्या तत्स्थितिरपि
-नान्यथेत्यचिन्त्यैश्वर्ययोगोऽयं ममेत्याहपश्य मे योगमैश्वरं इति। तथाहि मे
-मनोमयसङ्कल्प एव सर्वं कर्त्तुं शक्तोऽलौकिकयोगः स एवान्यव्यामोहको
-मायापदव्यपदिश्यमानोऽपि क्वचित् स च ममात्माऽक्षरस्वरूपोऽध्यात्मधर्माख्यो
-भूतानां भावयिता नियन्ता च तमेतं पश्य मम विरुद्धधर्माश्रयमालोचय। स
-किम्भूतः भूतभृन्न च भूतस्थ इति। न तत्सजातीयः; अपितु
-भूम्याद्यन्तर्वर्त्ती पालक उद्भावकश्च।
+॥9.5॥ तेन भूतानि पञ्चमहाभूतानि प्राणिजातानि च नामरूपज्ञानकर्मात्मकानि मत्स्थानि अस्तिभातिप्रियत्वेन रूपेण नाम्ना च प्रकाशमाने मय्येवाक्षरे सर्वान्तर्यामिस्वरूपे उपादाने स्थितानि। द्वितीयपक्षे मत्स्थानि भूतानि मदायत्तस्थितिकानीत्यर्थः। अहं तु न तदायत्तस्थितिरित्याहनचाहं तेषु \[9।4\] इति। एवम्भूतो ममाखिलधर्माश्रयस्य मूलभूतस्य क्षराक्षरातीतस्य स्वैश्वर्यमहिमेति बोधयतिन च मत्स्थानि इति। निर्लेपतया विरुद्धसर्वधर्माश्रयत्वमाह। वस्तुतो न च मत्स्थानि नहि घटादीनामिव जलाद्यवलेपकत्वं (जलावधारकत्वं) मयि मदाधारशक्त्या तत्स्थितिरपि नान्यथेत्यचिन्त्यैश्वर्ययोगोऽयं ममेत्याहपश्य मे योगमैश्वरं इति। तथाहि मे मनोमयसङ्कल्प एव सर्वं कर्त्तुं शक्तोऽलौकिकयोगः स एवान्यव्यामोहको मायापदव्यपदिश्यमानोऽपि क्वचित् स च ममात्माऽक्षरस्वरूपोऽध्यात्मधर्माख्यो भूतानां भावयिता नियन्ता च तमेतं पश्य मम विरुद्धधर्माश्रयमालोचय। स किम्भूतः भूतभृन्न च भूतस्थ इति। न तत्सजातीयः; अपितु भूम्याद्यन्तर्वर्त्ती पालक उद्भावकश्च।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥9.5॥ मत्स्थानि सर्वभूतानि \[9।4\] इत्युक्त्या भगवतस्ते भिन्ना
-भविष्यन्तीति ज्ञानेन व्यापकत्वे भ्रमो मा भवत्वित्यत आह -- न च
-मत्स्थानीति। च पुनः। तानि भूतानि जातान्यपि भिन्नतया मत्स्थानि न; किन्तु
-मदात्मकान्येवेत्यर्थः। ननु तर्हि कथं भेदप्रतीतिः इत्यत आह -- पश्य मे
-योगमैश्वरमिति। मे ऐश्वरं कर्तुमकर्तुमन्यथाकर्तुं समर्थत्वरूपं
-क्रीडात्मकं योगं पश्य। अयमर्थः -- मया क्रीडार्थमभेदेऽपि भेदो बोध्यते।
-एतदेव विशदयति -- भूतभृदिति। भूतानि आधारत्वेन धारयति स्वरसार्थं पोषयतीति
-भूतभृत्। भूतानि पालयति तथा भावयति स्वभावभावितानि करोतीति भूतभावनः।
-एतादृशोऽपि सन् ममात्मा मदात्मस्वरूपं भूतस्थो न भवति। अयं भावः -- तेषु
-क्रीडां कुर्वन्नपि यथा ते क्रीडार्थं सृष्टास्तत्र स्थिताः स्वाभिमानेन
-भिन्नतया,तिष्ठन्ति तथाऽहं न तिष्ठामि।
+॥9.5॥ मत्स्थानि सर्वभूतानि \[9।4\] इत्युक्त्या भगवतस्ते भिन्ना भविष्यन्तीति ज्ञानेन व्यापकत्वे भ्रमो मा भवत्वित्यत आह -- न च मत्स्थानीति। च पुनः। तानि भूतानि जातान्यपि भिन्नतया मत्स्थानि न; किन्तु मदात्मकान्येवेत्यर्थः। ननु तर्हि कथं भेदप्रतीतिः इत्यत आह -- पश्य मे योगमैश्वरमिति। मे ऐश्वरं कर्तुमकर्तुमन्यथाकर्तुं समर्थत्वरूपं क्रीडात्मकं योगं पश्य। अयमर्थः -- मया क्रीडार्थमभेदेऽपि भेदो बोध्यते। एतदेव विशदयति -- भूतभृदिति। भूतानि आधारत्वेन धारयति स्वरसार्थं पोषयतीति भूतभृत्। भूतानि पालयति तथा भावयति स्वभावभावितानि करोतीति भूतभावनः। एतादृशोऽपि सन् ममात्मा मदात्मस्वरूपं भूतस्थो न भवति। अयं भावः -- तेषु क्रीडां कुर्वन्नपि यथा ते क्रीडार्थं सृष्टास्तत्र स्थिताः स्वाभिमानेन भिन्नतया,तिष्ठन्ति तथाऽहं न तिष्ठामि।
 </details>
 </details>
 
@@ -783,15 +895,54 @@ Moreover, the beings are not resting on Me; note My Lordly power; My Self the Cr
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥9.5॥ किंच **-- नचेति।** नच मयि स्थितानि भूतान्यसङ्गत्वादेव मम। ननु
-तर्हि व्यापकत्वमाश्रयत्वं च पूर्वोक्तं विरुद्धमित्याशङ्क्याह **--
-यथेति।** म ऐश्वरमसाधारणं योगं युक्तिमघटितघटनाचातुर्यं पश्य।
-मदीययोगमायावैभवस्यावितर्क्यत्वान्न विरुद्धं किंचिदित्यर्थः।
-अन्यदप्याश्चर्यं पश्येत्याह -- भूतेति। भूतानि बिभर्ति धारयतीति भूतभृत्।
-भूतानि भावयति पालयतीति भूतभावनः। एवंभूतोऽपि ममात्मा परं स्वरूपं भूतस्थो
-न भवति॥ अयंभावः -- यथा जीवो देहं बिभ्रत्पालयंश्चाहंकारेण
-तत्संश्लिष्टस्तिष्ठत्येवमहं भूतानि धारयन्पालयन्नपि न तेषु तिष्ठामि;
-निरहंकारत्वादिति।
+॥9.5॥ किंच **-- नचेति।** नच मयि स्थितानि भूतान्यसङ्गत्वादेव मम। ननु तर्हि व्यापकत्वमाश्रयत्वं च पूर्वोक्तं विरुद्धमित्याशङ्क्याह **-- यथेति।** म ऐश्वरमसाधारणं योगं युक्तिमघटितघटनाचातुर्यं पश्य। मदीययोगमायावैभवस्यावितर्क्यत्वान्न विरुद्धं किंचिदित्यर्थः। अन्यदप्याश्चर्यं पश्येत्याह -- भूतेति। भूतानि बिभर्ति धारयतीति भूतभृत्। भूतानि भावयति पालयतीति भूतभावनः। एवंभूतोऽपि ममात्मा परं स्वरूपं भूतस्थो न भवति॥ अयंभावः -- यथा जीवो देहं बिभ्रत्पालयंश्चाहंकारेण तत्संश्लिष्टस्तिष्ठत्येवमहं भूतानि धारयन्पालयन्नपि न तेषु तिष्ठामि; निरहंकारत्वादिति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/09_rAja-vidyA-rAja-guhy/05_na_cha.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तत एव मयि स्थितान्य् अपि भूतानि न मत्-स्थानि ममासङ्गत्वाद् एवेति भावः । ननु तर्हि तव जगद्-व्यापकत्वम् जगद्-आश्रयत्वं च पूर्वोक्तं विरुद्धम् इत्य् आह पश्य मे योगम् ऐश्वरम् असाधारणं योगैश्वर्यम् अघटित-घटना-चातुर्य-मयम् । अन्यद् अप्य् आश्चर्यं पश्येत्य् आह भूतानि बिभर्ति धारयतीति भूत-भृत् । भूतानि भावयति पालयतीति भूत-भावनः । एवं भूतो ऽपि ममात्मा भूत-स्थो न भवतीति ममेति भगवति देह-देहि-विभागाभावात् । राहोः शिरः इतिवद् अभेदे ऽपि षष्ठी । अयं भावः - यथा जीवो देहं दधत् पालयन्न् अपि तस्मिन् आसक्त्या देह-स्थ एव भवति, एवम् अहं भूतानि दधत् पालयन्न् अपि मायिक-सर्व-भूत-शरीरो ऽपि न तत्रस्थो निःसङ्गत्वाद् इति ॥५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+नन्व् अतिगुरुं भारं वहतस् ते महान् खेदः स्याद् इति चेत् तत्राह न चेति । घटादाव् उदकादीनीव भार-भूतानि चभूतानि संसृष्टानि मयि न सन्ति । तर्हि मत्-स्थानि सअर्व-भूतानीत्य्-उक्ति-विरुद्धेतेति मयि न सन्ति । तर्हि मत्-स्थानि सर्व-भूतानीत्य्-उक्तिर् विरुद्धेतेति चेत् तत्रह पश्येति । ममैश्वरं मद्-असाधारणं योगं पश्य जानीहि युज्यते ऽनेन दुर्घटेषु कार्येषु इति निरुक्तेर् योगो ऽविचिन्त्य-शक्ति-वपुः सत्य-सङ्कल्पता-लक्षणो धरमस् तम् इत्य् अर्थः । एतद् एव विस्फुटयति भूत-भृद् इति भूत-भृत् भूतानां धारकः पालकश् चाहं भूतस्थो भूत-सम्पृक्तो नैव भवामि । यतो माम् आत्मा मन एव भूत-भावनः सत्य-सङ्कल्पता -लक्षणेनैश्वरेण योगेनैवाहं भूतानां धारणं पालनं च करोमि, न तु स्व-मूर्ति-व्यापारेणेत्य् अर्थः । श्रुतिश् चैवम् आह - एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रम् असौ विधृतौ तिष्ठत एतस्य वा अक्षरस्य प्रशासने गार्गि द्याव् आपृथिव्यौ विधृते तिष्ठतः [बउ ३।७।९] इत्य् आदिना । यद्यपि स्वरूपान् न मनो भिन्नम्, तथापि सत्ता सतीत्य् आदिवद् विशेषाद् वास्तवं भेद-कार्यम् आदायैव तथोक्तं बोध्यम् ॥५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/09_rAja-vidyA-rAja-guhy/05_na_cha.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किंच—न च मत्स्थानीति । मयि स्थितान्यपि भूतानि न च स्थितानि पात्रे घृतादिवन्मयि संसक्तानि न भवन्ति ममासङ्गत्वान् “असङ्गो ह्ययं पुरुषः” इति श्रुतेः । नन्वेवं चेत्तर्हि उक्तं व्यापकत्वमाश्रयत्वं च कथं संभावनीयं स्यादित्यत आह–पश्येति । मे परमेश्वरस्यैश्वरमसाधारणं योगमचिन्त्यशक्तिप्रभावं पश्य, अन्यत्रासंभावितत्वेऽपि अघटितघटनापटीयस्त्वसामर्थ्यरूपेण ममाचिन्त्यशक्तियोगेन न किमप्यसंभावनीयमित्यर्थः । तदेवोपपादयति-भूतभृदिति । बिभर्ति धारयति पोषयति वा तथाभूतोऽप्यहं न च भूतस्थो, यथा जीवो देहं धारयन्पालयन्वा तदहंकारेण तत्संसक्तो भवति, अहं तु भूतानां धारणपोषणकर्ताऽपि अहंकाराभावात्तत्संसक्तो न भवामीत्यर्थः । असङ्गत्वे कथं कार्योत्पत्तिरिति चेत्तत्राह–ममात्मा मम संकल्पलक्षण आत्मा मन एव भूतानां भावन उत्पादकः । “ सोऽकामयत बहु स्यां प्रजायेय ” इति श्रुतेः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(न च मत्स्थानि भूतानि पश्य मे योगम् ऐश्वरम् । भूतभृन् न च भूतस्थो ममात्मा भूतभावनः ॥ )
+
+१. ^मूर्तिना अतेन्द्रियेण २. चतुर्थश्लोकव्याख्यानानन्तरम् ४ ॥ कुण्ड इति तानि अक्षराणि तत्पत्रान्ते योग इति । अव्यहितपरपत्रारम्भे प्रथमपङ्क्तौ सि त्वत् न चेति इति द्वितीयपङ्क्तौ वर्तन्ते
+
+न चेति । भूतानि बिभर्तीति भूतभृत् । न च भूतेषु । यथा शरीरी जीवः । शरीराकारपरिणतानि भूतानि बिभर्ति तेषु चावस्थितो न चैवम् अहम् । भूतानि भावयतीति भूतभावनः ॥ ५ ॥
+
+(मत्स्थानि न च मत्स्थानि इति विरुद्धं पश्यं दृष्टान्तम् आह ---
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवं स्वस्यैकरीत्याऽवस्थानात् निर्लिप्ततामाह । एवं मे निर्लिप्ततयाऽवएतदेव मदीयं ईश्वरसंबन्धिसामर्थ्यम् । विचित्रमिमं महामहिमभूतभृत् भूतानि बिभ्रदपि सर्वाधारस्सन्नपि न च भूतस्थः भूतेष्वेव न तिष्ठामि । मम आत्माऽयं स्वरूपः भूतभावनः भूतानामुत्पादकः । न केवलं शिवः सर्वाधारः किन्तुसर्वोत्पादकश्च अस्तीति भावः ॥ ५ ॥
+</details>
 
 </details>
 
@@ -817,34 +968,71 @@ Moreover, the beings are not resting on Me; note My Lordly power; My Self the Cr
 
 <details><summary>शङ्करनारायणः</summary>
 
-9.5. Yet, the beings do not exist in Me. Look at the Sovereign Yoga of Mine. My Self is the sustainer of the beings, does not exist in beings,
-and cuases beings to be born.
+9.5. Yet, the beings do not exist in Me. Look at the Sovereign Yoga of Mine. My Self is the sustainer of the beings, does not exist in beings, and cuases beings to be born.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-9.5 Nor do beings exist in Me (in reality); behold My divine Yoga,
-supporting all beings, but not dwelling in them, is My Self, the efficient cause of beings.
+9.5 Nor do beings exist in Me (in reality); behold My divine Yoga, supporting all beings, but not dwelling in them, is My Self, the efficient cause of beings.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-9.5 न not; च and; मत्स्थानि dwelling in Me; भूतानि beings; पश्य behold;
-मे My; योगम् Yoga; ऐश्वरम् Divine; भूतभृत् supporting the beings; न not;
-च and; भूतस्थः dwelling in the beings; मम My; आत्मा Self; भूतभावनः
-bringing forth beings.Commentary Brahman or the Self no connection with any object as It is very subtle and attributes and formless and so It is unattached (Asanga). There cannot be any real connection between matter and Spirit. Saakara (an object with form) can have no connection with Nirakara (the formless). How could this be Devoid of attachment It is never attached. (Brihadaranyaka Upanishad; III.9.26) Though unattached;
-It supports all beings It is the efficient or instrumental cause It brings forth all beings but It does not dwell in them; because It is unconnected with any object. This is a great mystery. Just as the dreamer has no connection with the dream object; just as ether or air has no connection with the vessel; so also Brahman has no connection with the objects or the body. The connection between the Self and the physical body is illusory.The Adhishthana or support (Brahman) for the illusory object (Kalpitam) superimposed on,Brahman has no connection whatsoever with the alities or the defects of the objects that are superimposed on the Absolute. The snake is superimposed on a rope. The rope is the support (Adhishthana) for the illusory snake (Kalpitam).
-This is an example of superimposition or Adhyasa. (Cf.VII.25X.7.XI.8)
+9.5 न not; च and; मत्स्थानि dwelling in Me; भूतानि beings; पश्य behold; मे My; योगम् Yoga; ऐश्वरम् Divine; भूतभृत् supporting the beings; न not; च and; भूतस्थः dwelling in the beings; मम My; आत्मा Self; भूतभावनः bringing forth beings.Commentary Brahman or the Self no connection with any object as It is very subtle and attributes and formless and so It is unattached (Asanga). There cannot be any real connection between matter and Spirit. Saakara (an object with form) can have no connection with Nirakara (the formless). How could this be Devoid of attachment It is never attached. (Brihadaranyaka Upanishad; III.9.26) Though unattached; It supports all beings It is the efficient or instrumental cause It brings forth all beings but It does not dwell in them; because It is unconnected with any object. This is a great mystery. Just as the dreamer has no connection with the dream object; just as ether or air has no connection with the vessel; so also Brahman has no connection with the objects or the body. The connection between the Self and the physical body is illusory.The Adhishthana or support (Brahman) for the illusory object (Kalpitam) superimposed on,Brahman has no connection whatsoever with the alities or the defects of the objects that are superimposed on the Absolute. The snake is superimposed on a rope. The rope is the support (Adhishthana) for the illusory snake (Kalpitam). This is an example of superimposition or Adhyasa. (Cf.VII.25X.7.XI.8)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Nor are the beings in Me, behold My divine mystery; (though) the sustainer and the protector of beings, yet, My Self is not in these beings.
+
+Further: Nor are etc. Nor are the beings in Me[^sr1] just because of My non-contact. But in that case Your pervading all beings and being their support, which have been stated in the previous verse, would be contradicted? Anticipating such a doubt, the Lord says: Behold, etc. Behold My divine mystery, supernatural (power of) arrangement, the skill to make impossible things possible. That is to say, as the grandeur of My mysterious power is beyond all reasoning, there is no contradiction whatsoever. Behold yet other wonders, He says: (Though) the sustainer etc. Sustainer of beings, one who nourishes or maintains beings. The protector of beings, one who maintains or protects beings. Though My Self, My supreme reality, is such, yet it is not in these beings. This is the idea: Though I am the sustainer and protector of these beings, yet, being free from ego-consciousness I am not in them, unlike the embodied soul, which, as it sustains and protects the body, gets attached to it by reason of its ego-consciousness.
+
+[^sr1]: The statement made in the previous verse is contradicted here, and explanation is also given as to how these two contradictory statements are feasible.
 </details>
 
 <details><summary>Telang</summary>
 
 Nor yet do all entities live in me. See my divine power. Supporting all entities and producing all entities, my self lives not in (those) entities.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(9.5–22)*
+
+All entities are in me, but I do not reside in them. Nor yet are all entities in me. Behold my divine power. Supporting all entities and producing all entities, myself doth not (yet) reside in (those) entities. As the great and obiquitious atmosphere always occupieth space, understand that all entities reside in me in the same way. All entities, O son of Kunti, attain to my nature at the close of a Kalpa. I create them again at the beginning of a Kalpa. Regulating my own (independent) nature I create again and in this whole assemblage of entities which is plastic in consequence of its subjection to nature. Those acts, however, O Dhananjaya, do not fetter me who sitteth as one unconcerned, being unattached to those acts (of creation). Through me, the overlooker, primal nature produceth the (universe of) mobiles and immobiles. For the reason, O son of Kunti, the universe passeth through its rounds (of birth and destruction).
+
+Not knowing my supreme nature of the great lord of all entities, ignorant people of vain hopes, vain acts, vain knowledge, confounded minds, wedded to the delusive nature of Asuras and Rakshasas, disregard me (as one) that hath assumed a human body. But high-souled ones, O son of Pritha, possessed of divine nature, and with minds directed to nothing else, worship me, knowing (me) to be the origin of all entities and undestructible. Always glorifying me, (or) striving with firm vows, (or) bowing down to me, with reverence and ever devoted, (they) worship me. Others again, performing the sacrifice of knowledge, worship me, (some) as one, (some) as distinct, (some) as pervading the universe, in many forms. I am the Vedic sacrifice, I am the sacrifice enjoined in the Smritis, I am Swadha, I am the medicament produced from herbs; I am the mantra, I am the sacrificial libation, I am the fire, and I am the (sacrificial) offering. I am the father of this universe, the mother, the creator, grandsire; (I am) the thing to be known, the means by which everything is cleaned, the syllable Om, the Rik, the Saman and the Yajus, (I am) the goal, the supporter, the lord, the on-looker, the abode, the refuge, the friend, the source, the destruction, the support, the receptacle; and the undestructible seed. I give heat, I produce and suspend rain; I am immortality, and also death; and I am the existent and the non-existent, O Arjuna.
+
+They who know the three branches of knowledge, also drink the Soma juice, and whose sins have been cleansed worshipping me by sacrifices, seek admission into heaven; and these attaining to the sacred region of the chief of the gods, enjoy in heaven the celestial pleasure of the gods. Having enjoyed that celestial world of vast extent, upon exhaustion of their merit they re-enter the mortal world. It is thus that they who accept the doctrines of the three Vedas and wish for objects of desires, obtain going and coming. Those persons who, thinking (of me) without directing their minds to anything else, worship me, of those who are (thus) always devoted (to me)--I make them gifts and preserve what they have.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Nor do beings exist in Me (in reality), behold My Divine Yoga! Bringing forth and supporting the beings, My Self does not dwell in them.
+
+> *Note:* Vide vii. 12.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(9.5–6)*
+
+See! as the shoreless airs  
+Move in the measureless space, but are not space,  
+[And space were space without the moving airs];  
+So all things are in Me, but are not I.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Nor have beings root in Me; behold My sovereign Yoga! The support of beings, yet not rooted in beings, My SELF their efficient cause. (5)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Nor have beings root in Me; behold My sovereign yoga! The support of beings, yet not rooted in beings, My SELF their efficient cause. (5)
+
+**न** not; **च** and; **मत्स्थानि = मयि तिष्ठंति इति** in me. stand, thus; **भूतानि** beings; **पश्य** see; **मे** my; **योगम्** yoga; **ऐश्वरम्** sovereign; **भूतभृत् = भूतानि विभर्ति इति** beings, upholds, thus; **न** not; **च** and; **भूतस्थः = भूतेषु तिष्ठति इति** in beings, sits, thus; **मम** my; **आत्मा** self; **भूतभावनः = भूतानि भावयति इति**, beings, nourishes, thus.
 </details>
 </details>
 
@@ -855,84 +1043,34 @@ Nor yet do all entities live in me. See my divine power. Supporting all entities
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।9.4 -- 9.5।। यह सब संसार मेरे निराकार स्वरूपसे व्याप्त है। सम्पूर्ण
-प्राणी मुझ में स्थित हैं; परन्तु मैं उनमें स्थित नहीं हूँ तथा वे प्राणी
-भी मेरेमें स्थित नहीं हैं -- मेरे इस ईश्वर-सम्बन्धी योग-(सामर्थ्य-) को
-देख ! सम्पूर्ण प्राणियोंको उत्पन्न करनेवाला और उनका धारण, भरण-पोषण
-करनेवाला मेरा स्वरूप उन प्राणियोंमें स्थित नहीं है।
+॥9.4 -- 9.5॥ यह सब संसार मेरे निराकार स्वरूपसे व्याप्त है। सम्पूर्ण प्राणी मुझ में स्थित हैं; परन्तु मैं उनमें स्थित नहीं हूँ तथा वे प्राणी भी मेरेमें स्थित नहीं हैं -- मेरे इस ईश्वर-सम्बन्धी योग-(सामर्थ्य-) को देख ! सम्पूर्ण प्राणियोंको उत्पन्न करनेवाला और उनका धारण, भरण-पोषण करनेवाला मेरा स्वरूप उन प्राणियोंमें स्थित नहीं है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।9.5।।***व्याख्या--*'मया ततमिदं सर्वं
-जगदव्यक्तमूर्तिना'--**मन-बुद्धि-इन्द्रियोंसे जिसका ज्ञान होता है, वह
-भगवान्का व्यक्तरूप है और जो मन-बुद्धि-इन्द्रियोंका विषय नहीं है अर्थात्
-मन आदि जिसको नहीं जान सकते, वह भगवान्का अव्यक्तरूप है। यहाँ भगवान्ने
-**'मया'** पदसे व्यक्त(साकार) स्वरूप और,**'अव्यक्तमूर्तिना'** पदसे
-अव्यक्त-(निराकार-) स्वरूप बताया है। इसका तात्पर्य है कि भगवान्
-व्यक्तरूपसे भी हैं और अव्यक्तरूपसे भी हैं। इस प्रकार भगवान्की यहाँ
-व्यक्तअव्यक्त (साकारनिराकार) कहनेकी गूढ़ाभिसन्धि समग्ररूपसे है अर्थात्
-सगुणनिर्गुण, साकारनिराकार आदिका भेद तो सम्प्रदायोंको लेकर है, वास्तवमें
-परमात्मा एक हैं। ये सगुणनिर्गुण आदि एक ही परमात्माके अलगअलग विशेषण हैं,
-अलगअलग नाम हैं।  
+॥9.5॥***व्याख्या--*'मया ततमिदं सर्वं जगदव्यक्तमूर्तिना'--**मन-बुद्धि-इन्द्रियोंसे जिसका ज्ञान होता है, वह भगवान्का व्यक्तरूप है और जो मन-बुद्धि-इन्द्रियोंका विषय नहीं है अर्थात् मन आदि जिसको नहीं जान सकते, वह भगवान्का अव्यक्तरूप है। यहाँ भगवान्ने **'मया'** पदसे व्यक्त(साकार) स्वरूप और,**'अव्यक्तमूर्तिना'** पदसे अव्यक्त-(निराकार-) स्वरूप बताया है। इसका तात्पर्य है कि भगवान् व्यक्तरूपसे भी हैं और अव्यक्तरूपसे भी हैं। इस प्रकार भगवान्की यहाँ व्यक्तअव्यक्त (साकारनिराकार) कहनेकी गूढ़ाभिसन्धि समग्ररूपसे है अर्थात् सगुणनिर्गुण, साकारनिराकार आदिका भेद तो सम्प्रदायोंको लेकर है, वास्तवमें परमात्मा एक हैं। ये सगुणनिर्गुण आदि एक ही परमात्माके अलगअलग विशेषण हैं, अलगअलग नाम हैं।  
   
-गीतामें जहाँ सत्असत्, शरीरशरीरीका वर्णन किया गया है, वहाँ जीवके वास्तविक
-स्वरूपके लिये आया है-- **'येन सर्वमिदं ततम्'** (2। 17) क्योंकि यह
-परमात्माका साक्षात् अंश होनेसे परमात्माके समान ही सर्वत्र व्यापक है
-अर्थात् परमात्माके साथ इसका अभेद है। जहाँ सगुणनिराकारकी उपासनाका वर्णन
-आया है, वहाँ बताया है -- **'येन सर्वमिदं ततम्'** (8। 22), जहाँ कर्मोंके
-द्वारा भगवान्का पूजन बताया है, वहाँ भी कहा है -- **'येन सर्वमिदं ततम्'**
-(18। 46)। इन सबके साथ एकता करनेके लिये ही भगवान् यहाँ कहते हैं --'**मया
-ततमिदं सर्वम्'। 'मतस्थानि सर्वभूतानि'--** सम्पूर्ण प्राणी मेरेमें स्थित
-हैं अर्थात् पराअपरा प्रकृतिरूप सारा जगत् मेरेमें ही स्थित है। वह मेरेको
-छोड़कर रह ही नहीं सकता। कारण कि सम्पूर्ण प्राणी मेरेसे ही उत्पन्न होते
-हैं, मेरेमें ही स्थित रहते हैं और मेरेमें ही लीन होते हैं अर्थात् उनका
-उत्पत्ति,स्थिति और प्रलयरूप जो कुछ परिवर्तन होता है, वह सब मेरेमें ही
-होता है। अतः वे सब प्राणी मेरेमें स्थित हैं।**'न चाहं तेष्ववस्थितः'--**
-पहले भगवान्ने दो बातें कहीं -- पहली **'मया ततमिदं सर्वं
-जगदव्यक्तमूर्तिना'** और दूसरी **'मत्स्थानि सर्वभूतानि। '** अब भगवान् इन
-दोनों बातोंके विरुद्ध दो बातें कहते हैं।
+गीतामें जहाँ सत्असत्, शरीरशरीरीका वर्णन किया गया है, वहाँ जीवके वास्तविक स्वरूपके लिये आया है-- **'येन सर्वमिदं ततम्'** (2। 17) क्योंकि यह परमात्माका साक्षात् अंश होनेसे परमात्माके समान ही सर्वत्र व्यापक है अर्थात् परमात्माके साथ इसका अभेद है। जहाँ सगुणनिराकारकी उपासनाका वर्णन आया है, वहाँ बताया है -- **'येन सर्वमिदं ततम्'** (8। 22), जहाँ कर्मोंके द्वारा भगवान्का पूजन बताया है, वहाँ भी कहा है -- **'येन सर्वमिदं ततम्'** (18। 46)। इन सबके साथ एकता करनेके लिये ही भगवान् यहाँ कहते हैं --'**मया ततमिदं सर्वम्'। 'मतस्थानि सर्वभूतानि'--** सम्पूर्ण प्राणी मेरेमें स्थित हैं अर्थात् पराअपरा प्रकृतिरूप सारा जगत् मेरेमें ही स्थित है। वह मेरेको छोड़कर रह ही नहीं सकता। कारण कि सम्पूर्ण प्राणी मेरेसे ही उत्पन्न होते हैं, मेरेमें ही स्थित रहते हैं और मेरेमें ही लीन होते हैं अर्थात् उनका उत्पत्ति,स्थिति और प्रलयरूप जो कुछ परिवर्तन होता है, वह सब मेरेमें ही होता है। अतः वे सब प्राणी मेरेमें स्थित हैं।**'न चाहं तेष्ववस्थितः'--** पहले भगवान्ने दो बातें कहीं -- पहली **'मया ततमिदं सर्वं जगदव्यक्तमूर्तिना'** और दूसरी **'मत्स्थानि सर्वभूतानि। '** अब भगवान् इन दोनों बातोंके विरुद्ध दो बातें कहते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।9.5।। पूर्व श्लोक में भगवान् श्रीकृष्ण ने कहा है कि समस्त भूत अर्थात्
-सम्पूर्ण चराचर सृष्टि उनमें स्थित है; परन्तु वे उसमें नहीं हैं। उसी विषय
-के तर्क की अगली कड़ी बताते हुए वे अब कहते हैं कि वस्तुत; वे भूत मुझमें
-स्थित नहीं हैं; अर्थात् अनन्त से सान्त की उत्पत्ति कभी नहीं हुई स्तम्भ
-और प्रेत के दृष्टान्त का पुन उपयोग करते हुए; भगवान् की उक्ति स्तम्भ के
-इस कथन के तुल्य होगी कि; वास्तव में; मुझ विद्युत् स्तम्भ में प्रेत का
-अस्तित्व कदापि नहीं था। अनन्त स्वरूप शुद्ध चैतन्य परमात्मा में इस
-नानाविध जगत् का अस्तित्व न कभी था; न अब है और न कभी होगा। जाग्रत पुरुष
-के लिए स्वप्न के भोग कभी उपलब्ध नहीं होते। संक्षेप में; आत्मानुभव में इस
-नानाविध सृष्टि का दर्शन नहीं होता। वर्तमान में इसकी प्रतीति का कारण
-अज्ञानरूप आत्मविस्मृति है। यह आत्मा भूतमात्र को उत्पन्न करने वाला और उसका
-धारकपोषक है; जैसे; समस्त तरंगों का जन्मदाता और धारणपोषण करने वाला समुद्र
-है और फिर भी; मैं उनमें (भूतों में) स्थित नहीं हूँ। कैसे जैसे; समुद्र
-तरंगों में नहीं रहता अर्थात् उसके परिच्छेदों से सदा मुक्त रहता है। समस्त
-घटों की उत्पत्ति; स्थिति और धारण मिट्टी से ही है; तथापि उनमें से कोई एक
-घट अथवा घटसमुदाय न तो मिट्टी को परिभाषित कर सकता है और न उसके सम्पूर्ण
-ज्ञान को करा सकता है। दिव्य; सनातन शुद्ध चैतन्य स्वरूप परमात्मा ही वह
-अधिष्ठान है; जो इस नित्य परिवर्तनशील विविधरूप सृष्टि के विस्तृत हृदय को
-धारण और प्रकाशित करता है। ज्ञानेन्द्रियों के द्वारा बाह्य विषयों के ग्रहण
-से मन में विषयाकार वृत्तियाँ उत्पन्न होती हैं; जिन्हें सर्वरूपों में
-स्थित चैतन्य आत्मा प्रकाशित करता है। यदि यह चैतन्य न होता तो हमें अखण्ड
-अनुभवों की धारा के रूप में जीवन का कभी भान भी नहीं हो सकता था। जैसे
-कपड़े में कपास है; आभूषणों में स्वर्ण और अग्नि में उष्णता है; वैसे ही
-क्षर सृष्टि में अक्षर तत्त्व है। जाग्रत पुरुष के बिना स्वप्नद्रष्टा नहीं
-हो सकता जाग्रत पुरुष स्वप्न जगत् को व्याप्त किये रहता है; परन्तु वह
-स्वप्न से कभी दूषित या लिप्त नहीं होता और; जाग्रत पुरुष की दृष्टि से
-स्वप्न का अस्तित्व कभी होता ही नहीं। भगवान् श्रीकृष्ण यह अनुभव करते हैं
-कि विरोधाभास की यह भाषा अर्जुन जैसे सामान्य पुरुषों के लिए एक पहेली
-सिद्ध हो रही है; इसलिए करूणासागर भगवान् अपने शिष्य के लिए एक दृष्टान्त
-देते हैं --
+॥9.5॥ पूर्व श्लोक में भगवान् श्रीकृष्ण ने कहा है कि समस्त भूत अर्थात् सम्पूर्ण चराचर सृष्टि उनमें स्थित है; परन्तु वे उसमें नहीं हैं। उसी विषय के तर्क की अगली कड़ी बताते हुए वे अब कहते हैं कि वस्तुत; वे भूत मुझमें स्थित नहीं हैं; अर्थात् अनन्त से सान्त की उत्पत्ति कभी नहीं हुई स्तम्भ और प्रेत के दृष्टान्त का पुन उपयोग करते हुए; भगवान् की उक्ति स्तम्भ के इस कथन के तुल्य होगी कि; वास्तव में; मुझ विद्युत् स्तम्भ में प्रेत का अस्तित्व कदापि नहीं था। अनन्त स्वरूप शुद्ध चैतन्य परमात्मा में इस नानाविध जगत् का अस्तित्व न कभी था; न अब है और न कभी होगा। जाग्रत पुरुष के लिए स्वप्न के भोग कभी उपलब्ध नहीं होते। संक्षेप में; आत्मानुभव में इस नानाविध सृष्टि का दर्शन नहीं होता। वर्तमान में इसकी प्रतीति का कारण अज्ञानरूप आत्मविस्मृति है। यह आत्मा भूतमात्र को उत्पन्न करने वाला और उसका धारकपोषक है; जैसे; समस्त तरंगों का जन्मदाता और धारणपोषण करने वाला समुद्र है और फिर भी; मैं उनमें (भूतों में) स्थित नहीं हूँ। कैसे जैसे; समुद्र तरंगों में नहीं रहता अर्थात् उसके परिच्छेदों से सदा मुक्त रहता है। समस्त घटों की उत्पत्ति; स्थिति और धारण मिट्टी से ही है; तथापि उनमें से कोई एक घट अथवा घटसमुदाय न तो मिट्टी को परिभाषित कर सकता है और न उसके सम्पूर्ण ज्ञान को करा सकता है। दिव्य; सनातन शुद्ध चैतन्य स्वरूप परमात्मा ही वह अधिष्ठान है; जो इस नित्य परिवर्तनशील विविधरूप सृष्टि के विस्तृत हृदय को धारण और प्रकाशित करता है। ज्ञानेन्द्रियों के द्वारा बाह्य विषयों के ग्रहण से मन में विषयाकार वृत्तियाँ उत्पन्न होती हैं; जिन्हें सर्वरूपों में स्थित चैतन्य आत्मा प्रकाशित करता है। यदि यह चैतन्य न होता तो हमें अखण्ड अनुभवों की धारा के रूप में जीवन का कभी भान भी नहीं हो सकता था। जैसे कपड़े में कपास है; आभूषणों में स्वर्ण और अग्नि में उष्णता है; वैसे ही क्षर सृष्टि में अक्षर तत्त्व है। जाग्रत पुरुष के बिना स्वप्नद्रष्टा नहीं हो सकता जाग्रत पुरुष स्वप्न जगत् को व्याप्त किये रहता है; परन्तु वह स्वप्न से कभी दूषित या लिप्त नहीं होता और; जाग्रत पुरुष की दृष्टि से स्वप्न का अस्तित्व कभी होता ही नहीं। भगवान् श्रीकृष्ण यह अनुभव करते हैं कि विरोधाभास की यह भाषा अर्जुन जैसे सामान्य पुरुषों के लिए एक पहेली सिद्ध हो रही है; इसलिए करूणासागर भगवान् अपने शिष्य के लिए एक दृष्टान्त देते हैं --
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।9.5।। और (वस्तुत:) भूतमात्र मुझ में स्थित नहीं है; मेरे ईश्वरीय योग को
-देखो कि भूतों को धारण करने वाली और भूतों को उत्पन्न करने वाली मेरी आत्मा
-उन भूतों में स्थित नहीं है।।
+॥9.5॥ और (वस्तुत:) भूतमात्र मुझ में स्थित नहीं है; मेरे ईश्वरीय योग को देखो कि भूतों को धारण करने वाली और भूतों को उत्पन्न करने वाली मेरी आत्मा उन भूतों में स्थित नहीं है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+वे सब भूत मुझमें स्थित नहीं हैं; किंतु मेरी ईश्वरीय योगशक्तिको देख[७_५] कि भूतोंका धारण-पोषण करनेवाला और भूतोंको उत्पन्न करनेवाला भी मेरा आत्मा वास्तवमें भूतोंमें स्थित नहीं है[८_५]॥५॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥9.5॥ लेकिन फिर भी ये जीव मुझ में स्थित नहीं हैं । देखो मेरे योग ऍश्वर्य को, इन जीवों में स्थित न होते हुये भी मैं इन जीवों का पालन हार, और उत्पत्ति कर्ता हूँ ।
 </details>
 </details>
 

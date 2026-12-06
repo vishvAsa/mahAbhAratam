@@ -16,7 +16,7 @@ title = "12 काङ्क्षन्तः कर्मणाम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/04_jnAna-yogaH_brahmArp/12_kAnxantaH_karmaNA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 काङ्क्षन्तः कर्मणां सिद्धिं यजन्त इह देवताः।  
 क्षिप्रं हि मानुषे लोके सिद्धिर्भवति कर्मजा॥4.12॥
@@ -33,6 +33,7 @@ title = "12 काङ्क्षन्तः कर्मणाम्"
 ॥4.12॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥4.12॥ एवम् अध्यायार्थतया ऽभिहितेषु षट्सु प्रसञ्जकं प्रासङ्गिकं चोक्तम्।  
@@ -46,6 +47,7 @@ title = "12 काङ्क्षन्तः कर्मणाम्"
 सर्व एव पुरुषाः **कर्मणां** फलं काङ्क्षमाणा इन्द्रादि-**देवता** यथा-शास्त्रं **यजन्ते** आराधयन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 All men, desirous of the fruits of their actions, 'sacrifice', i.e., worship or propitiate Indra and other divinities only.
@@ -66,6 +68,7 @@ All men, desirous of the fruits of their actions, 'sacrifice', i.e., worship or 
 न तु कश्चिद् अनभिसंहित-फल इन्द्रादि-देवतात्म-भूतं सर्व-यज्ञानां भोक्तारं मां यजते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 But nobody worships Me abandoning attachment to fruits - Me, who am the Self of Indra and other divinities and the real enjoyer of all sacrifices.
@@ -87,6 +90,7 @@ But nobody worships Me abandoning attachment to fruits - Me, who am the Self of 
 मनुष्य-लोक-शब्दः स्वर्गादि-लोक-प्रदर्शनार्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Why is this so; Because in this world of men, fruits in the form of sons, cattle, food etc., follow soon from their performance of such sacrificial rites. The phrase, 'the world of men' implies heaven etc., also.
@@ -116,6 +120,7 @@ Why is this so; Because in this world of men, fruits in the form of sons, cattle
 न तु कश्चित् संसारोद्विग्न-हृदयो मुमुक्षुर् उक्त-लक्षणं कर्म-योगं मद्-आराधन-भूतम् आरभत इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Because the unending accumulation of evil heaped up from beginningless time has not been exhausted, all those worldly people lack discernment. Therefore they want rapid results and perform those rituals which consist of the worship of Indra and other divinities for the sake of sons, cattle, food etc., and for the sake of heaven etc. But none with his mind anguished by Samsara and aspiring for final release, practises Karma Yoga of the kind described above. Real Karma Yoga is My worship.
@@ -138,6 +143,7 @@ Because the unending accumulation of evil heaped up from beginningless time has 
 यथोक्त-कर्म-योगारम्भ-विरोधि-पाप-क्षय-हेतुम् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now speaks of the cause which annuls the evil obstructing the starting of Karma Yoga.
@@ -148,6 +154,20 @@ Sri Krsna now speaks of the cause which annuls the evil obstructing the starting
 <details><summary>Govindacharya</summary>
 
 'Those who wish for the fulfilment of works, worship the devatas (lower gods) here. In mortal realms, work-born fruit is speedily realized.'
+
+Generally all men, who long for the fruit of their works, worship Indra[^gov_4_12_1], and other devatas (material celestials). It is seldom that one takes to My worship—Me, Who am the Soul of Indra and other gods,—and Who am the actual Recipient of all Sacrifices (Yajñās). Why is this the case? Because the workers readily find the fulfilment of their works in the mortal regions alone, such as obtaining progeny, cattle, food etc., (all,—material prosperity).
+
+[^gov_4_12_1]: The Ruler of svarga,—the paradise or material heaven. He is also a Vedic Deity. He is the Original of Jupiter Tonans of the West and the Thor of the North. Derived from the root ind, to govern. Consult Vishṇu Purāṇa and other works for various accounts of Indra.
+
+Manushya-loka=mortal world: implies all material spheres, svarga etc., (included in the material globe, the brahmāṇḍa, the mundane egg).
+
+People of the world, witless by reason of the vast past accumulation of sins not having exhausted itself, desire (for) immediate fruit, to secure which, therefore, they readily resort to the worship of Indra and other minor deities. The fruit is either prosperity in this world, such as offspring, food, cattle etc., or prosperity in higher spheres, such as obtaining svarga.
+
+He is rare, who dreading saṁsāra[^gov_4_12_2] in his heart, aspires for moksha; who would therefore engage in karma-yoga, as a duty,—as worship rendered to Me.
+
+[^gov_4_12_2]: See note 1, p. 61 (transmigratory existence).
+
+(The next verse) points out the way how to get rid of sins which obstruct the undertaking of the kind of karma-yoga described above.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -401,6 +421,15 @@ do not see all these and say वरमद्य काक: श्वो मय�
 
 directed at Lord who is the inner-self of all other devatas and thus start karmayoga. Such karmayoga which is already told is nothing but the worship of Bhagavan only. And, people who are aware of this aspect of Bhagavan being the inner-self of all other gods and perform everything keeping this in mind all the time are very very rare. Page 41 of 105
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Some people worship different gods (like Indhra, Chandhra etc.., ), desiring some material benefits (Karma-Phalam) for their actions (Karmas). Success quickly happens (of getting those material benefits but not Sri-VaikunTa-Praapthi) as a result of such actions of worship (to those gods like Brahma etc…,) in this world of humans.
+
+(Forced by their desire for quick results, most of the people worship different gods like Brahma, Indhra, Chandhra etc.., without realizing that it is Bhagavaan Sri-Krishna who is the Inner-Self of all those gods. Bhagavaan Sri-Krishna is the real enjoyer of those sacrifices, and that it is He who sanctions all their desires, as given in Bhagavad-Gita-7-22. But,
+
+most often, people do not do exclusive worship of Bhagavaan Sri-Krishna, abandoning all attachment to Karma-Phalam. That is why almost all the people are caught in this vicious cycle of repeated Births-&-Deaths and fail to attain Salvation).
+</details>
 </details>
 
 </div>
@@ -412,147 +441,169 @@ directed at Lord who is the inner-self of all other devatas and thus start karma
 
 ॥4.12॥ **काङ्क्षन्तः** अभीप्सन्तः **कर्मणां सिद्धिं** फलनिष्पत्तिं प्रार्थयन्तः **यजन्ते इह** अस्मिन् लोके **देवताः** इन्द्राग्न्याद्याः  
 अथ योऽन्यां देवताम् उपास्ते अन्योऽसावन्यो ऽहमस्मीति  
-न स वेद यथा पशुर् एवं स देवानाम् (बृ0 उ₀ 1.4.10) इति श्रुतेः।  
-तेषां हि भिन्न-देवता-याजिनां फलाकाङ्क्षिणां क्षिप्रं शीघ्रं हि यस्मात् **मानुषे लोके** मनुष्य लोके हि शास्त्राधिकारः।  
-क्षिप्रं हि मानुषे लोके इति विशेषणात् अन्येष्व् अपि कर्मफलसिद्धिं दर्शयति भगवान्।  
-मानुषे लोके वर्णाश्रमादि-कर्माणि इति विशेषः  
-तेषां च वर्णाश्रमाद्य्-अधिकारि-कर्मणां फल**सिद्धिः** क्षिप्रं **भवति।  
-कर्म-जा** कर्मणो जाता॥  
-मानुषे एव लोके वर्णाश्रमादि-कर्माधिकारः  
-न अन्येषु लोकेषु इति नियमः किंनिमित्त  
-इति अथवा वर्णाश्रमादि-प्रविभागो पेताः मनुष्याः मम वर्त्म अनुवर्तन्ते सर्वशः इत्य् उक्तम्।  
-कस्मात् पुनः कारणात् नियमेन तवैव वर्त्म अनुवर्तन्ते न अन्यस्य इति उच्यते
-</details>
+न स वेद यथा पशुर् एवं स देवानाम् (बृ॰ उ॰ 1.4.10) इति श्रुतेः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.12॥ **काङ्क्षन्तः** अभीप्सन्तः **कर्मणां सिद्धिं** फलनिष्पत्तिं प्रार्थयन्तः **यजन्ते इह** अस्मिन् लोके **देवताः** इन्द्राग्न्याद्याः अथ योऽन्यां देवतामुपास्ते अन्योऽसावन्योऽहमस्मीति न स वेद यथा पशुरेवं स देवानाम् (बृ0 उ₀ 1.4.10) इति श्रुतेः। तेषां हि भिन्नदेवतायाजिनां फलाकाङ्क्षिणां क्षिप्रं शीघ्रं हि यस्मात् **मानुषे लोके** मनुष्यलोके हि शास्त्राधिकारः। क्षिप्रं हि मानुषे लोके इति विशेषणात् अन्येष्वपि कर्मफलसिद्धिं दर्शयति भगवान्। मानुषे लोके वर्णाश्रमादिकर्माणि इति विशेषः तेषां च वर्णाश्रमाद्यधिकारिकर्मणां फल**सिद्धिः** क्षिप्रं **भवति। कर्मजा** कर्मणो जाता॥ मानुषे एव लोके वर्णाश्रमादिकर्माधिकारः न अन्येषु लोकेषु इति नियमः किंनिमित्त इति अथवा वर्णाश्रमादिप्रविभागोपेताः मनुष्याः मम वर्त्म अनुवर्तन्ते सर्वशः इत्युक्तम्। कस्मात्पुनः कारणात् नियमेन तवैव वर्त्म अनुवर्तन्ते न अन्यस्य इति उच्यते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.12 Kanksantah, longing for, praying for; siddim, fruition,
-fructification of the results; karmanam, of actions; yajante, they
-worship; iha, here, in this world; devatah, the gods, Indra, Fire and
-others- which accords with the Upanisadic text, 'While he who worships
-another god thinking, "He is one, and I am another," does not know. He
-is like an animal to the gods' (Br. 1.4.10). \[This text points out that
-the reason for adoring other deties is the ignorance of the Self, which
-gives rise to the ideas of difference between the worshipped and the
-worshipper. As animals are beneficial to human beings, so also is the
-sacrificer to the gods, because through oblations he works for their
-pleasure!\] Hi, for, in the case of those, indeed, who sacrifice to
-other gods and long for results; (siddhih, success; karmaja, from
-action;) bhavati, comes; ksiparm, ickly; manuse-loke, in the human
-world, because the authority of the scriptures extends only over the
-human world. By the specific statement, 'For, in the human world,
-success comes ickly,' the Lord shows that results of actions can accrue
-even in the other worlds. The difference lies in this that, in the human
-world eligibility for \[Ast. and A.A. omit 'adhikara, elegibility for',
-and read karmani.-Tr.\] actions is according to castes, stages of life,
-etc. The fruition of the results of those actions of persons who are
-eligible according to castes, stages of life, etc. comes ickly. What is
-the reason for the rule that the competence for rites and duties
-according to castes, stages of life, etc. obtains only in the human
-world, but not in the other worlds; Or:-It has been said, 'Human beings,
-having such divisions as castes, stages of life, etc., follow My path in
-every way.' For what reason, again, do they as a rule follow Your path
-alone, but not of others; This is being answered:
+4.12 Kanksantah, longing for, praying for; siddim, fruition, fructification of the results; karmanam, of actions; yajante, they worship; iha, here, in this world; devatah, the gods, Indra, Fire and others- which accords with the Upanisadic text, 'While he who worships another god thinking, "He is one, and I am another," does not know. He is like an animal to the gods' (Br. 1.4.10).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.12॥ यदि रागादि दोषोंका अभाव होनेके कारण सभी प्राणियोंपर आप ईश्वरकी
-दया समान है एवं आप सब फल देनेमें समर्थ भी हैं तो फिर सभी मनुष्य मुमुक्षु
-होकर यह सारा विश्व वासुदेवरूप है इस प्रकारके ज्ञानसे केवल आपको ही क्यों
-नहीं भजते इसका कारण सुन कर्मोंकी सिद्धि चाहनेवाले अर्थात् फलप्राप्तिकी
-कामना करनेवाले मनुष्य इस लोकमें इन्द्र अग्नि आदि देवोंकी पूजा किया करते
-हैं। श्रुतिमें कहा है कि जो अन्य देवताकी इस भावसे उपासना करता है कि वह (
-देवता ) दूसरा है और मैं ( उपासक ) दूसरा हूँ वह कुछ नहीं जानता जैसे पशु
-होता है वैसे ही वह देवताओंका पशु है। ऐसे उन भिन्नरूपसे देवताओंका पूजन
-करनेवाले फलेच्छुक मनुष्योंकी इस मनुष्यलोकमें ( कर्मसे उत्पन्न हुई )
-सिद्धि शीघ्र ही हो जाती है क्योंकि मनुष्यलोकमें शास्त्रका अधिकार है ( यह
-विशेषता है )। क्षिप्रं हि मानुषे लोके इस वाक्यमें क्षिप्र विशेषणसे
-भगवान् अन्य लोकोंमें भी कर्मफलकी सिद्धि दिखलाते हैं। पर मनुष्यलोकमें
-वर्णआश्रम आदिके कर्मोंका अधिकार है यह विशेषता है। उन वर्णाश्रम आदिमें
-अधिकार रखनेवालोंके कर्मोंकी कर्मजनित फलसिद्धि शीघ्र होती है।
+॥4.12॥ यदि रागादि दोषोंका अभाव होनेके कारण सभी प्राणियोंपर आप ईश्वरकी दया समान है एवं आप सब फल देनेमें समर्थ भी हैं तो फिर सभी मनुष्य मुमुक्षु होकर यह सारा विश्व वासुदेवरूप है इस प्रकारके ज्ञानसे केवल आपको ही क्यों नहीं भजते इसका कारण सुन कर्मोंकी सिद्धि चाहनेवाले अर्थात् फलप्राप्तिकी कामना करनेवाले मनुष्य इस लोकमें इन्द्र अग्नि आदि देवोंकी पूजा किया करते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.12॥ अनुग्राह्याणां ज्ञान-कर्मानुरोधेन भगवता तेष्वनुग्रह-विधानात् तस्य
-रागद्वेषौ यदि न भवतस् तर्हि तस्य रागाद्य्-अभावाद् एव सर्वेषु
-प्राणिष्वनुग्रहेच्छा तुल्या प्राप्ता न च तस्यां सत्याम् एव फलस्याल्पीयसः
-संपादने सामर्थ्यं न तु भगवतो महतो मोक्षाख्यस्य फलस्य प्रदाने ऽशक्तिर् इति
-युक्तम् अप्रतिहत-ज्ञानेच्छा-क्रिया-शक्ति-मतस् तव सर्व-फल-प्रदान-सामर्थ्यात् तथाच
-यथोक्तानुजिघृक्षायां सत्यां त्वयि च यथोक्त-सामर्थ्यवति सति सर्वे
-फल्गुफलाद् अभ्युदयाद् विमुखा मोक्षमेवापेक्षमाणा ज्ञानेन त्वामेव किम् इति न
-प्रतिपद्येरन्निति चोदयति **यद् ईति।** मोक्षापेक्षाभावात् तद् उपाय-भूत-ज्ञानाद् अपि
-वैमुख्याद् भगवत्-प्राप्त्य्-अभावे हेतुमभिदधानः समाधत्ते **शृण्व् इति।**
-कर्म-फल-सिद्धिम् इच्छता किम् इति मानुषे लोके देवता-पूजनम् इष्यते तत्राह
-**क्षिप्रं हीति।** कर्म-फल-संपत्त्य्-अर्थिनां यष्टृयष्टव्य-विभाग-दर्शिनां
-तद् दर्शने कारणम् आत्म-ज्ञानमित्य् अत्र  
-बृहद्-आरण्यक-श्रुति-मुदाहरति **अथेति।**
-अविद्या-प्रकरणोपक्रमार्थमथेत्युक्तम्।  
-उपासनं भेददर्शनमित्य् अनूद्य
-कारणम् आत्माज्ञानं न तत्रेति दर्शयति **नेति।** यथास्मद्-आदीनां हल-वहनादिना
-पशुरुपकरोत्य् एवम् अज्ञो देवादीनां यागादिभिर् उपकरोतीत्याह **यथेति।** किम् इति ते
-फलाकाङ्क्षिणो भिन्न-देवता-याजिनो ज्ञान-मार्गं नापेक्षन्ते
-तत्रोत्तरार्धमुत्तरत्वेन योजयति **तेषामित्यादिना।**
-यस्माद् यथोक्तानाम् अधिकारिणां कर्म-प्रयुक्तं फलं लोक-विशेषे झटिति सिध्यति
-तस्मात्तेषां मोक्ष-मार्गाद् अस्ति वैमुख्यम् इत्यर्थः।  
-मानुष-लोक-विशेषणं
-किमर्थमित्याशङ्क्याह **मनुष्य-लोके हीति।** लोकान्तरेषु तर्हि
-कर्म-फल-सिद्धिर् नास्तीत्याशङ्क्य  
-क्षि-प्रविशेषणस्य तात्पर्यम् आह
-**क्षिप्रम् इति।** क्वचित् कर्म-फल-सिद्धिर् अविलम्बेन भवत्य् अन्यत्र तु विलम्बेनेति
-विभागे को हेतुर् इत्य् आशङ्क्य सामग्री-भावाभावाभ्यामित्याह **मानुष इति।**
-मनुष्य-लोके कर्म-फल-सिद्धेः शैघ्र्यात्  
-तद् अभिमुखानां ज्ञानमार्गवैमुख्यं
-प्रायिकमित्युपसंहरति **तेषामिति।**
+॥4.12॥ अनुग्राह्याणां ज्ञान-कर्मानुरोधेन भगवता तेष्वनुग्रह-विधानात् तस्य रागद्वेषौ यदि न भवतस् तर्हि तस्य रागाद्य्-अभावाद् एव सर्वेषु प्राणिष्वनुग्रहेच्छा तुल्या प्राप्ता न च तस्यां सत्याम् एव फलस्याल्पीयसः संपादने सामर्थ्यं न तु भगवतो महतो मोक्षाख्यस्य फलस्य प्रदाने ऽशक्तिर् इति युक्तम् अप्रतिहत-ज्ञानेच्छा-क्रिया-शक्ति-मतस् तव सर्व-फल-प्रदान-सामर्थ्यात् तथाच यथोक्तानुजिघृक्षायां सत्यां त्वयि च यथोक्त-सामर्थ्यवति सति सर्वे फल्गुफलाद् अभ्युदयाद् विमुखा मोक्षमेवापेक्षमाणा ज्ञानेन त्वामेव किम् इति न प्रतिपद्येरन्निति चोदयति **यद् ईति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मबलत्तिल् इच्चै उडैय मऩिदर्गळ् इन्द लोगत्तिल् इन्दिरऩ्, अक्नि मुदलिय तेवदैगळुक्कु पूजै सॆय्गिऱार्गळ्।
+
+अद यो अऩ्याम् तेवदामुबास्ते अऩ्यो असावाऩ्यो अहमस्मीदि न स वेदयदा पसुरेवम् स तेवाऩाम्, सुरुदियिल् इव्वाऱु कूऱप्पट्टुळ्ळदु। इन्द पावऩैयुडऩ् ऎवर्गळ् मऱ्ऱदेवदैगळै पूजै सॆय्गिऱार्गळो अवर्गळ्।
+
+अन्द तेवदै वेऱु नाऩ् वेऱु ऎऩ्ऱु कॊञ्जमुम् अऱियाद ताल् मऩिदर्गळुक्कु आडु, माडु मुदलियवै ऎव्वाऱो अव्वाऱे तेवदैगळुक्कु आगिऱार्गळ्।
+
+</details>
+
+</details>
+
+  
+तेषां हि भिन्न-देवता-याजिनां फलाकाङ्क्षिणां क्षिप्रं शीघ्रं हि यस्मात् **मानुषे लोके** मनुष्य लोके हि शास्त्राधिकारः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+श्रुतिमें कहा है कि जो अन्य देवताकी इस भावसे उपासना करता है कि वह ( देवता ) दूसरा है और मैं ( उपासक ) दूसरा हूँ वह कुछ नहीं जानता जैसे पशु होता है वैसे ही वह देवताओंका पशु है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वेऱुबलत्तिल् इच्चै उडैयवर्गळागि वेऱु तेवदैगञक्कु पूजै सॆय्गिऱमऩिदर्गळुक्कु इन्द मऩिद उलगत्तिल् विरै वागवे पलऩ् किडैक्किऱदु। एऩॆऩिल् मऩिद लोगत्तिल् ताऩ् सास्तिरत्तिऱ्कु अदिगारम् उळ्ळदु।
+
+</details>
+
+</details>
+
+  
+क्षिप्रं हि मानुषे लोके इति विशेषणात् अन्येष्व् अपि कर्मफलसिद्धिं दर्शयति भगवान्।   
+मानुषे लोके वर्णाश्रमादि-कर्माणि इति विशेषः  
+तेषां च वर्णाश्रमाद्य्-अधिकारि-कर्मणां फल**सिद्धिः** क्षिप्रं **भवति।  
+कर्म-जा** कर्मणो जाता॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+\[This text points out that the reason for adoring other deties is the ignorance of the Self, which gives rise to the ideas of difference between the worshipped and the worshipper. As animals are beneficial to human beings, so also is the sacrificer to the gods, because through oblations he works for their pleasure!\] Hi, for, in the case of those, indeed, who sacrifice to other gods and long for results; (siddhih, success; karmaja, from action;) bhavati, comes; ksiparm, ickly; manuse-loke, in the human world, because the authority of the scriptures extends only over the human world. By the specific statement, 'For, in the human world, success comes ickly,' the Lord shows that results of actions can accrue even in the other worlds. The difference lies in this that, in the human world eligibility for \[Ast. and A.A. omit 'adhikara, elegibility for', and read karmani.-Tr.\] actions is according to castes, stages of life, etc. The fruition of the results of those actions of persons who are eligible according to castes, stages of life, etc. comes ickly.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसे उन भिन्नरूपसे देवताओंका पूजन करनेवाले फलेच्छुक मनुष्योंकी इस मनुष्यलोकमें ( कर्मसे उत्पन्न हुई ) सिद्धि शीघ्र ही हो जाती है क्योंकि मनुष्यलोकमें शास्त्रका अधिकार है ( यह विशेषता है )। क्षिप्रं हि मानुषे लोके इस वाक्यमें क्षिप्र विशेषणसे भगवान् अन्य लोकोंमें भी कर्मफलकी सिद्धि दिखलाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मोक्षापेक्षाभावात् तद् उपाय-भूत-ज्ञानाद् अपि वैमुख्याद् भगवत्-प्राप्त्य्-अभावे हेतुमभिदधानः समाधत्ते **शृण्व् इति।** कर्म-फल-सिद्धिम् इच्छता किम् इति मानुषे लोके देवता-पूजनम् इष्यते तत्राह **क्षिप्रं हीति।** कर्म-फल-संपत्त्य्-अर्थिनां यष्टृयष्टव्य-विभाग-दर्शिनां तद् दर्शने कारणम् आत्म-ज्ञानमित्य् अत्र  
+बृहद्-आरण्यक-श्रुति-मुदाहरति **अथेति।** अविद्या-प्रकरणोपक्रमार्थमथेत्युक्तम्। उपासनं भेददर्शनमित्य् अनूद्य कारणम् आत्माज्ञानं न तत्रेति दर्शयति **नेति।** यथास्मद्-आदीनां हल-वहनादिना पशुरुपकरोत्य् एवम् अज्ञो देवादीनां यागादिभिर् उपकरोतीत्याह **यथेति।** किम् इति ते फलाकाङ्क्षिणो भिन्न-देवता-याजिनो ज्ञान-मार्गं नापेक्षन्ते तत्रोत्तरार्धमुत्तरत्वेन योजयति **तेषामित्यादिना।** यस्माद् यथोक्तानाम् अधिकारिणां कर्म-प्रयुक्तं फलं लोक-विशेषे झटिति सिध्यति तस्मात्तेषां मोक्ष-मार्गाद् अस्ति वैमुख्यम् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऩिदलोगत्तिल् ऎङ्गु विरैवाग ऎऩ्ऱविसेषणत्तिऩाल् मऱ्ऱलोगङ्गळिलुम् कूड कर्मबलऩ्गळ् एऱ्पडुम् ऎऩ्बदै पगवाऩ् काण्बिक्किऱार्।
+
+मऩिदलोगत्तिल् वर्णाच्रम मुदलियवैक्कु तगुन्दवाऱु कर्मत्तिल् अदिगारम् इरुत्तले अन्द विसेषणम्, अन्द वर्णाच्रम मुदलियवऱ्ऱिल् अदिगारमुडैयवऩुडैय कर्मत्तिऱ्कु एऱ्प कर्मत्तिऩाल् एऱ्पडुम् पलऩ् विरैवागवे सित्तिक्किऱदु।
+
+</details>
+
+</details>
+
+  
+मानुषे एव लोके वर्णाश्रमादि-कर्माधिकारः  
+न अन्येषु लोकेषु इति नियमः किंनिमित्त  
+इति अथवा वर्णाश्रमादि-प्रविभागो पेताः मनुष्याः मम वर्त्म अनुवर्तन्ते सर्वशः इत्य् उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What is the reason for the rule that the competence for rites and duties according to castes, stages of life, etc. obtains only in the human world, but not in the other worlds; Or:-It has been said, 'Human beings, having such divisions as castes, stages of life, etc., follow My path in every way.' For what reason, again, do they as a rule follow Your path alone, but not of others; This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पर मनुष्यलोकमें वर्णआश्रम आदिके कर्मोंका अधिकार है यह विशेषता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मानुष-लोक-विशेषणं किमर्थमित्याशङ्क्याह **मनुष्य-लोके हीति।** लोकान्तरेषु तर्हि कर्म-फल-सिद्धिर् नास्तीत्याशङ्क्य  
+क्षि-प्रविशेषणस्य तात्पर्यम् आह **क्षिप्रम् इति।** क्वचित् कर्म-फल-सिद्धिर् अविलम्बेन भवत्य् अन्यत्र तु विलम्बेनेति विभागे को हेतुर् इत्य् आशङ्क्य सामग्री-भावाभावाभ्यामित्याह **मानुष इति।** मनुष्य-लोके कर्म-फल-सिद्धेः शैघ्र्यात्  
+तद् अभिमुखानां ज्ञानमार्गवैमुख्यं प्रायिकमित्युपसंहरति **तेषामिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऩिदलोगत्तिल् मात्तिरमे वर्णाच्रम कर्मङ्गळुक्कु अदिगारि। आऩाल् मऱ्ऱलोगङ्गळिल् इल्लै ऎऩ् पदु नियमम्। इन्द नियमम् ऎन्द निमित्तत्ताल्-
+
+अल्लदु वर्णाच्रमादि विबागङ्गळुडैय मऩिदऩ् ऎप्पॊऴु तुम् ऎऩ् मार्क्कत्तैये अऩुसरिक्किऩ्ऱाऩ् ऎऩ्ऱु कूऱिऩीर्गळ्। मऱु पडियुम् नियममाग ऎऩ्ऩुडैय मार्क्कत्तै अऩुसरिक्कामल् मऱ्ऱमार्क्कत्तिल् ईडुबडुगिऩ्ऱऩर् ऎऩ्ऱु ऎन्द कारणत्तैक् कॊण्डु कूऱि अरुळिऩीर्गळ् ऎऩ्ऱाल् कूऱुगिऱेऩ्-
+
+</details>
+
+</details>
+
+  
+कस्मात् पुनः कारणात् नियमेन तवैव वर्त्म अनुवर्तन्ते न अन्यस्य इति उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उन वर्णाश्रम आदिमें अधिकार रखनेवालोंके कर्मोंकी कर्मजनित फलसिद्धि शीघ्र होती है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥4.12॥**काङ्क्षन्त इति।** हि यस्मात् मानुषे लोके कर्म-सिद्धिः
-काम्य-कर्म-फलं पुत्रपश्वादिकं क्षिप्रं भवति न तु निष्काम-कर्मजा
-चित्त-शुद्धिः।  
-अतो ये कर्मणां सिद्धिं फलं इहैव क्षिप्रं काङ्क्षन्तः
-काङ्क्षमाणा देवता इन्द्रादीन्यजन्ते ते ऽपि ममैव वर्त्मानुवर्तन्त इति
-पूर्वेणान्वयः।  
+॥4.12॥**काङ्क्षन्त इति।** हि यस्मात् मानुषे लोके कर्म-सिद्धिः काम्य-कर्म-फलं पुत्रपश्वादिकं क्षिप्रं भवति न तु निष्काम-कर्मजा चित्त-शुद्धिः।  
+अतो ये कर्मणां सिद्धिं फलं इहैव क्षिप्रं काङ्क्षन्तः काङ्क्षमाणा देवता इन्द्रादीन्यजन्ते ते ऽपि ममैव वर्त्मानुवर्तन्त इति पूर्वेणान्वयः।  
 वक्ष्यति चयेप्यन्य देवता-भक्ताः इत्यादि।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥4.12॥ ननु वासुदेवः सर्वम् इति ज्ञानार्थं सर्वे त्वामेव कुतो नानुवर्तन्त
-इत्य् आशङ्क्य मम वर्त्मेत्यादि-विवृण्वन् तत्र कारणम् आह।  
-काङ्क्षन्तः
-प्रार्थयन्तः इहास्मिल्ँ लोके इन्द्राग्नयादयः देवता यजन्ते।  
-हि
-यस्मान् मानुषे लोके काम्य-कर्मजा सिद्धिः फलं क्षिप्रं शीघ्रं भवति।
-क्षिप्रं मानुषे लोके इति विशेषणाद् अन्येष्व् अपि कर्मफलसिद्धिं दर्शयति भगवान्।
-मानुषे लोके वर्णाश्रमादि-कर्माणीति विशेषः।
+॥4.12॥ ननु वासुदेवः सर्वम् इति ज्ञानार्थं सर्वे त्वामेव कुतो नानुवर्तन्त इत्य् आशङ्क्य मम वर्त्मेत्यादि-विवृण्वन् तत्र कारणम् आह।  
+काङ्क्षन्तः प्रार्थयन्तः इहास्मिल्ँ लोके इन्द्राग्नयादयः देवता यजन्ते।  
+हि यस्मान् मानुषे लोके काम्य-कर्मजा सिद्धिः फलं क्षिप्रं शीघ्रं भवति। क्षिप्रं मानुषे लोके इति विशेषणाद् अन्येष्व् अपि कर्मफलसिद्धिं दर्शयति भगवान्। मानुषे लोके वर्णाश्रमादि-कर्माणीति विशेषः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥4.12॥ ननु त्वामेव भगवन्तं वासुदेवं किम् इति सर्वे न प्रपद्यन्त इति
-तत्राह कर्मणां सिद्धिं फलनिष्पत्तिं काङ्क्षन्त इह लोके देवताः
-देवानिन्द्राग्न्याद्यान्यजन्ते पूजयन्ति अज्ञान-प्रतिहतत्वान्नतु निष्कामाः
-सन्तो मां भगवन्तं वासुदेवम् इति शेषः।  
+॥4.12॥ ननु त्वामेव भगवन्तं वासुदेवं किम् इति सर्वे न प्रपद्यन्त इति तत्राह कर्मणां सिद्धिं फलनिष्पत्तिं काङ्क्षन्त इह लोके देवताः देवानिन्द्राग्न्याद्यान्यजन्ते पूजयन्ति अज्ञान-प्रतिहतत्वान्नतु निष्कामाः सन्तो मां भगवन्तं वासुदेवम् इति शेषः।  
 कस्मात्।  
-हि यस्मात्
-इन्द्रादि-देवता-याजिनां तत्-फल-काङ्क्षिणां कर्म-जा सिद्धिः कर्म-जन्यं फलं
-क्षिप्रं शीघ्रम् एव भवति मानुषे लोके।  
-ज्ञान-फलं
-त्वन्तःकरण-शुद्धि-सापेक्षत्वान्न क्षिप्रं प्रभवति।  
-मानुषे लोके कर्म-फलं
-शीघ्रं भवतीति विशेषणाद् अन्य-लोके ऽपि
-वर्णाश्रमधर्मव्यतिरिक्ति-कर्म-फल-सिद्धिर् भगवता सूचिता।
-यतस् तत् तत्-क्षुद्र-फल-सिद्ध्य्-अर्थं सकामा मोक्ष-विमुखाः अन्या देवता यजन्ते ऽतो
-न मुमुक्षव इव मां वासुदेवं साक्षात्ते प्रपद्यन्त इत्य् अर्थः।
+हि यस्मात् इन्द्रादि-देवता-याजिनां तत्-फल-काङ्क्षिणां कर्म-जा सिद्धिः कर्म-जन्यं फलं क्षिप्रं शीघ्रम् एव भवति मानुषे लोके।  
+ज्ञान-फलं त्वन्तःकरण-शुद्धि-सापेक्षत्वान्न क्षिप्रं प्रभवति।  
+मानुषे लोके कर्म-फलं शीघ्रं भवतीति विशेषणाद् अन्य-लोके ऽपि वर्णाश्रमधर्मव्यतिरिक्ति-कर्म-फल-सिद्धिर् भगवता सूचिता। यतस् तत् तत्-क्षुद्र-फल-सिद्ध्य्-अर्थं सकामा मोक्ष-विमुखाः अन्या देवता यजन्ते ऽतो न मुमुक्षव इव मां वासुदेवं साक्षात्ते प्रपद्यन्त इत्य् अर्थः।
 </details>
 
 <details><summary>रामरायः - १२</summary>
@@ -596,6 +647,12 @@ alone, but not of others; This is being answered:
 <details><summary>Mahadeva Sastri</summary>
 
 They who long after success in actions sacrifice here to the Gods; for, soon in this world of man accrues success from action.
+
+They who long after success in action sacrifice to the Gods, such as Indra and Agni. The sruti says:
+
+"He who, on the other hand, worships a separate God, thinking, 'He is separate from me and I am separate from Him'—he knows not. He is to the Devas as cattle (to men)." (Bri. Up. 1-4-10).
+
+For, quickly is the fruit of action reaped in this world of men by those who, with selfish ends in view, sacrifice to external Gods, performing the works enjoined on them according to their caste (varna) and order (âsrama). It is for this world of men that Vedic injunctions are meant.—By the expression "soon in this world of man" the Lord implies that even in other worlds actions produce results: the only difference being that it is only to this world of men that injunctions based upon castes and religious orders apply.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -635,6 +692,28 @@ They who long after success in actions sacrifice here to the Gods; for, soon in 
 उत्तम-मध्यमाधम-वर्णाश्रमादि-वैचित्र्यं नैष्कर्म्य-निष्कास–काम्य-कर्म-वैचित्र्यं  
 कर्तृ-कर्त्राद्य्-अधिकारि-भेद-वैचित्र्यं च विदधतः तव वैषम्याद्य्-असिद्धिः कथम् इति तत्राह--
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम् -- यदि तवेश्वरस्य रागादिदोषाऽभावात् सर्वप्राणिषु तुल्यायाम् अनुजिघृक्षायां सर्वफलप्रदानसामर्थ्ये च सति ऽवासुदेवः सर्वम्ऽ इति ज्ञानेनैव सर्वे मुमुक्षवः सन्तः कस्मात् त्वामेव सर्वे न प्रपद्यन्ते अन्यां देवतामाश्रयन्ति ? इतिचेच्छृणु तत्र कारणम्-काङ्क्षन्त इति । व्याख्या - इह अस्मिन् लोके कर्मणां वर्णाश्रमाद्यधिकारिकर्मणां सिद्धिं फलनिष्पत्ति काङ्क्षन्तः अभीप्सन्तो जनाः, देवता इन्द्राग्न्याद्याः, यजन्ते
+
+मद्भावम् मम ईश्वरस्य भावं कैवल्यम् मोक्षम् = आगताः प्राप्ताः इतरतपोनिरपेक्षज्ञाननिष्ठा इत्यस्य लिङ्गम् ज्ञानतपसेति विशेषणम् ।  
+अवतरणम्-मानुषे लोके वर्णाश्रमादिप्रविभागोपेता मनुष्या मम वर्त्मानुवर्तन्ते सर्वश इत्युक्तम् । कस्मात्पुनः कारणात् तवैव वर्त्मानुवर्तन्ते नान्यस्य ? अपि च मानुषे एव लोके वर्णाश्रमादिकर्माधिकारो नान्येषु लोकेषु इति नियमः किंनिमित्तकः ?--इत्येतत्प्रश्नद्वयं परिहरति चातुरिति । व्याख्या--मया ईश्वरेण चातुर्वर्ण्यम् चत्वार एव वर्णाश्श्चातुर्वर्ण्यम् । ऽचतुर्वर्णादिभ्यः स्वार्थे उपसंख्यानम्ऽ (का. वा.) इति स्वार्थे ष्यञ् । गुणकर्मविभागशः गुणाः सत्त्वरजस्तमांसि, कर्माणि शमदमादीनि, शौर्यतेजआदीनि, कृषिगोरक्ष्यादीनि, शुश्रूषा चेति । तेषां विभागः-- "तत्र सात्त्विकस्य सत्त्वप्रधानस्य ब्राह्मणस्य शमो दमस्तप इत्यादीनि कर्माणि । सत्त्वोपसर्जनरजःप्रधानस्य क्षत्रियस्य शौर्यंतेजःप्रभृतीनि कर्माणि, तमौपसर्जनरजःप्रधानस्य वैश्यस्य कृष्यादीनि कर्माणि, रजौपसर्जनतमःप्रधानस्य शूद्रस्य शुश्रूषैव कर्मैत्येवम्" इति भाष्यम् । तेन-तेन करणेनेति ऽसंख्यैकवचनाच्च वीप्सायाम्ऽ (पा.सू.) इति एकवचनात्करणकारकाद् वीप्सायां शस् । गुणकर्मविभागशः,सृष्टम्
+
+अविद्याभूमावेव भवतीति सिद्धान्तात् । ऽअहं तूष्णीं भवामिऽ इत्यहङ्काराऽभिसंधिहेतुत्वाद् निवृत्तिरूपमपि कर्म बन्धकमेव भवति मूढस्य । तस्माद् मूढदृष्टेर्लोकस्य एतद्विपरीतदर्शनद्वयं भ्रमात्मकं निराकर्तुं श्रीभगवान् आह-कर्मण्यकर्मेत्यादि । कर्मणि अकर्मणि चेति विषयसप्तम्यौ । कर्मविषये कर्माऽभावं पश्यति अकर्मविषये च कर्म पश्यतीत्यर्थः । कर्मणि, क्रियतैति कर्म व्यापारमात्रम्, शास्त्रविहितं शास्त्रनिषिद्धं तटस्थं चेति । तस्मिन् कर्मणि विषये शरीरेन्द्रियाश्रये मूढेन आत्मनि चिदानन्दे कूटस्थे निष्क्रिये अविक्रियेऽध्यस्तत्वाद् आत्मसमवेततया मूढलोकस्य प्रसिद्धे नौस्थस्य नावि गच्छन्त्यां नदीकूलस्थे नगे अगतिके अध्यस्तायां स्वप्रतिकूलगताविव, य आत्मज्ञः कूटस्थे आत्मनि चिदानन्दे अकर्म कर्माऽभावं यथाभूतं नदीकूलस्थनगे यथाभूतं गत्यभावमिव पश्येत् पश्यति, च =तथा यः आत्मज्ञः, अकर्मणि व्यापारोपरमे शरीरेन्द्रियाश्रये, मूढेन आत्मनि चिदानन्दे अध्यारोपिते, दूरस्थमार्गे गच्छत्सु चक्षुषोऽसन्निकृष्टेषु चैत्रमैत्रादिषु अध्यस्ते गत्यभाव इव, कर्म चैत्रमैत्रादिषु दूरवर्तिषु गच्छत्सु गतिमिव यथाभूतां शरीरेन्द्रियेषु निवृत्तिरूपं कर्म यथाभूतं पश्येत् पश्यति । स एवं कर्माऽकर्मविभागज्ञो यथाभूतदर्शी मनुष्येषु बुद्धिमान् पण्डितः । अस्तीति शेषः । (तथा) स युक्तः योगी, कृत्स्नकर्मकृत् सकलकर्मकृच्च, अस्तीति शेषः । सकलकर्मफलानां ज्ञानफलेऽन्तर्भावात् । सोऽशुभात्संसारान्मोक्षितः कृतकृत्यो भवतीत्यर्थः । ऽआत्मा निष्क्रियःऽ ऽकर्म च सदैव शरीरेन्द्रियादौ जायतेऽ इति हि सम्यग्दर्शनम् । अत्र प्रथमचरणेन कर्मविकर्मणोस्तत्त्वं द्वितीयचरणेन अकर्मणस्तत्त्वं प्रोक्तम् । एवञ्च ऽतत् ते कर्मप्रवक्ष्यामिऽ इति प्रतिज्ञा पूरिता ।  
+अवतरणम्-तदेतत्, सम्यग्दर्शनरूपम् कर्मण्यकर्मदर्शनं स्तौति पङ्भिः प्ररोचनाय-यस्येति ।  
+व्याख्या--यस्य यथोक्तस्य सम्यग्दर्शिनः सर्वे समारम्भाः समारभ्यन्त इति समारम्भाः सर्वाणि कर्माणि, कामसंकल्पवर्जिताः कामैस्तत्कारणभूतैः संकल्पैश्च वर्जिताः रहिताः भवन्तीतिशेषः । कामः फलतृष्णा । संकल्पः फलेच्छाकारणीभूतं फले इष्टत्वज्ञानम् । मुधैव चेष्टामात्रा अनुष्ठीयन्ते प्रवृत्तेनचेल्लोकसंग्रहार्थम् निवृत्तेन चेद् जीवनमात्रार्थम् । तम् कामसंकल्पवर्जित-
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सर्व एव पुरुषाः इह लोके कर्मणां सिद्धिं फलनिष्पत्तिं काङ्क्षन्तः इन्द्राद्या देवता एव यजन्ते पूजयन्ति; न तु कश्चिदप्यनभिसंहितफलो निखिलदेवतात्मकं मामिति शेषः । कुतस्तत्? हि यस्मादस्मिन्नेव मानुषे लोके कर्मजा पुत्रपश्वन्नराज्यादिसिद्धिः क्षिप्रं भवति । चिरकालसंचितदुरितावलीमलीमसमनसः सर्वेऽपि क्षिप्रफलकाङ्क्षयेन्द्रादिदेवताराधनमात्ररूपाण्येव कर्माणि कुर्वते, न तु कश्चिदपि संसारोद्विग्नहृदयो मुमुक्षया मामाश्रयत इत्यर्थः ।  
+किं च सर्वोऽपि लोकस्त्रिगुणात्मकत्वात्स्वस्वगुणानुरूपमेव तत्र तत्र प्रवर्तते, न तु मदाश्रयण एवेत्यभिप्रेत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+कांक्षंत इति। सकामभक्ताः कर्मणां सिद्धिं फलनिष्पत्तिं कांक्षंतः कांक्षंति इच्छंति ते कांक्षंतः संतः इह लोके देवताः इंद्रादिदेवान् यजंते पूजयंति। निष्कामास्तु मां भगवंतं वासुदेवं यजंते पूजयंति इति शेषः। हि यस्मात् इंद्रादिदेवतायाजिनां कर्मजा कर्मभ्यः जाता कर्मजा सिद्धिः कर्मफलसिद्धिः मानुषे मनुष्याणां अयं मानुषः तस्मिन् लोके क्षिप्रं शीघ्रं भवति ज्ञानफलं मोक्षः न भवति ।
 </details>
 </details>
 
@@ -645,26 +724,83 @@ They who long after success in actions sacrifice here to the Gods; for, soon in 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥4.12॥ कुतो मम वर्त्मानुवर्तन्ते क्षिप्रं हि अत एव हि फलप्राप्तिः।
-तस्मात्ते धनसनयः छां.उ.1।7।6 इति श्रुतिः।
+॥4.12॥ कुतो मम वर्त्मानुवर्तन्ते क्षिप्रं हि अत एव हि फलप्राप्तिः। तस्मात्ते धनसनयः छां.उ.1।7।6 इति श्रुतिः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥4.12॥ साधकं तु प्रमाणं पृच्छति **कुत** इति। मम वर्त्मानुवर्तन्ते 4।11
-इति यत्सर्वयज्ञादिभोक्तृत्वमुक्तम् तत्कुतः प्रमाणाज्ज्ञायते इत्यर्थः।
-सर्वकर्तृत्वं तु जीवानामस्वातन्त्र्यदर्शनात्सिद्धम्। इत्यत आहेति शेषः।
-हीत्यतः परमितिशब्दश्च। किमनेन प्रमाणमुक्तं इत्यत आह **अत एव ही**ति।
-कर्मजा सिद्धिः फलप्राप्तिस्तावत् क्षिप्रं प्रत्यक्षोपलभ्याऽस्ति। सा चात
-एव कर्मणां भगवता भुक्तत्वादेव हि युज्यते नान्यथेत्यर्थः।
-इन्द्रादिभ्योऽपि फलप्राप्त्युपपत्तेरुपक्षीणार्थापत्तिरित्यतश्चाह **अत एव
-ही**ति भगवत एव। अत्र हीति सूचितं प्रमाणमाह **तस्मादि**ति। धनसनयो
-धनलाभवन्तः।
+॥4.12॥ साधकं तु प्रमाणं पृच्छति **कुत** इति। मम वर्त्मानुवर्तन्ते 4।11 इति यत्सर्वयज्ञादिभोक्तृत्वमुक्तम् तत्कुतः प्रमाणाज्ज्ञायते इत्यर्थः। सर्वकर्तृत्वं तु जीवानामस्वातन्त्र्यदर्शनात्सिद्धम्। इत्यत आहेति शेषः। हीत्यतः परमितिशब्दश्च। किमनेन प्रमाणमुक्तं इत्यत आह **अत एव ही**ति। कर्मजा सिद्धिः फलप्राप्तिस्तावत् क्षिप्रं प्रत्यक्षोपलभ्याऽस्ति। सा चात एव कर्मणां भगवता भुक्तत्वादेव हि युज्यते नान्यथेत्यर्थः। इन्द्रादिभ्योऽपि फलप्राप्त्युपपत्तेरुपक्षीणार्थापत्तिरित्यतश्चाह **अत एव ही**ति भगवत एव। अत्र हीति सूचितं प्रमाणमाह **तस्मादि**ति। धनसनयो धनलाभवन्तः।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+। सेवायाश्च वैषम्यादिति भावः । त्रैविद्यानामन्यदेवतायाजित्वात् कथमुच्यते तां प्रपद्यन्त इतीत्यतो देवता यजन्तो यदि कर्मणां सिद्धिमाकाङ्क्षन्तो भवन्ति तर्हि मम वर्त्मानुवर्तन्त एव । अन्यथा कर्मफलाभावादित्युच्यते "मम "इति । तत्र त्रैविद्या अपि चेद्भगवद्वर्त्मानुवर्तन्ते तर्ह भागवतत्रैविद्यभेदो न स्यादित्यतः श्लोकं व्याचष्टे ॥ अन्येति ॥ मत्समर्पणेन अन्त इति शेषः । अत्र स्मृतिसंमतिं चाह ॥ अन्येति ॥ ११ ॥
+
+भगवद्भजनं विना कुतो न फलमित्यतस्तस्य पितृत्वाद्युज्यत इत्युच्यते "चातुर्वण्यं " इति । अत्र गुणानां त्रित्वात् कथं चातुर्वर्ण्यस्य गुणविभाग इत्याशंकां स्मृत्यैव परिहरति ॥ सत्त्वेति ॥ राजननात्त्विकेषु सात्त्विको ब्राह्मणः । सत्त्वमधिकं यतो रजसस्तद्वान् क्षत्रियः । समसत्त्वरजोवान् वैश्यः । सजोपेक्षयाऽधिकतमोवान् शूद्र इत्यर्थः । अनेन सत्त्वप्रधानत्वं ब्राह्मणादीनामुक्तम् । तस्यापवादमाह ॥ सात्त्विका एवेति ॥ वैष्णवा एव सात्त्विकाः सत्त्वप्रधानाः । न ब्राह्मणत्वादिप्रयुक्तं सात्त्विकत्वादीत्यर्थः ।
+
+कर्मविभागः कीदृश इत्यत आह ॥ कर्मेति ॥ यदि वैष्णवा एव सात्त्विकास्तर्हि ब्राह्मणाः सात्त्विकाः इत्याद्युक्तिः किंनिमित्तेत्याशंकां स्मृत्यैव परिहरित ॥ वैष्णवा इति ॥ अपरे द्वेषिणः । वैष्णवानां शूद्रादिषु दौर्लभ्यात् ब्राह्मणा एव सात्त्विका इत्यादिरूपेण सात्त्विकत्वादीनां वर्णाश्रमभेदेन भिन्नतोच्यत इत्यर्थः । यथा सात्त्विकत्वादिकं न वर्णामात्रलक्षणं तथा शमादिकमपि न वर्णमात्रलक्षणम् । किन्तु स्वाभाविकवर्णलक्षणमित्यत् स्मृतिमाह ॥ स्वाभाविक इति ॥ नन्वस्वाभाविकं ब्राह्मणत्वादिकं कीदृशमित्यत आह ॥ योनीति ॥ अयमिति प्रसिद्धः ।
+
+स्वाभाविकब्राह्मणस्यैव शमादिकम् । स्वाभाविकक्षत्रियस्यैव शौर्यादीत्याद्युक्तम् । तत्रापवादमाह ॥ विष्ण्विति ॥ शमपदोदिता विष्णुभक्तिः न केवलं ब्राह्मणस्यैव, अपि तु सर्ववर्णेष्वनुगतेत्यर्थः । उपलक्षणं चैतत् । दमादिकमप्येवं द्रष्टव्यम् । क्षत्रिये शमवति राष्ट्रविप्लवः स्यादित्यतो नायं शमः प्रसिद्धः । अपि तु विष्णुभक्तिरिति शम इति वक्तव्ये तदर्थ एवोक्तः । शमादीनां क्षत्रियादिष्वपि सद्भावे कथमयं ब्राह्मणोऽयं नेति स्वाभाविकवर्णभेदज्ञानमित्यत आह ॥ विश्वपतिमिति ॥ ब्राह्मणे शमादीनां बाहुल्यात् क्षत्रियादिषु क्रमेणाबहुलत्वात् शमादीनां बाहुल्याबाहुल्यतोऽयं ब्राह्मणोऽयं नेति स्वाभाविको वर्णभेदो ज्ञातव्य इत्यर्थः
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Those who desire the realisation (of the fruit) of their works are here worshipping the gods. For, in the world of men the accomplishment (arising) from action is sooner realised.
+
+V. The wise devoted to the Lord worship Him alone, knowing well that all the sacred acts have to be accepted by Him and that He is the impeller of all such acts. But the Traividyas who are devoted to the mere observance of Vedic rites do not perceive this truth; they only wish to see the fruits of their acts soon realised; and so worship the other gods. In the previous verse two things have been spoken of: (1) the authorship of all acts; (2) to be the receptacle of all acts. Of these the first cannot be attributed to the Jivas; for, evidently they are controlled by some power beyond, and it can be attributed to the All-powerful Lord alone. But how could we understand that He enjoys all the works? The second half proceeds to answer this. The drift of the answer is: only because the Lord accepts all the acts, their fruits soon accrue to the workers. Surely any other than the absolute Lord cannot be expected to dispense them readily.
+
+As Traividyas appear to worship the other deities, how to reconcile this with the foregoing statement, ‘all are following the path of Mine?’ In answer to this query the first half of this verse is to be construed as an adjectival clause qualifying all men in the latter half of the preceding verse. The meaning stands thus: All those men who in the world desirous of seeing their work accomplished propitiate the gods, ultimately offer their action to Me as required by the rules; so they (Traividyas) are also following the path of Mine. Otherwise they cannot so soon realise their purposes in the world. (12)
+
+A. Why should there be no realisation of the End without devotion to the Lord? Why is it that the Traividyas are not entitled to the same grand result as the wise are? The Lord, is the Father; he who abandons the Father and worships the other gods, deserves nothing at the hands of the Lord the Father; whence could he expect to reap the highest good? These thoughts are contained in the following.
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+सर्वयज्ञादिभोक्तृत्ववत्सर्वकर्तृत्वे कुतो न प्रमाणप्रश्न इत्यत आह– सर्वकर्तृत्वं त्विति ॥ उपक्षीणेति ॥ अन्यथोपपन्नेत्यर्थः ॥ १२ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+ननु भगवतः सर्वकर्मकर्तृत्व-सर्वयज्ञभोक्तृत्वयोरुभयोः प्रकृतत्वात्, तत्र सर्वकर्तृत्वं भगवतः कुतः प्रमाणाज्ज्ञायत इत्यपृष्ट्वा, सर्वभोक्तृत्व एव प्रमाणप्रश्नः कुत? इत्यतो भगवतः सर्वकर्तृत्वं सिद्धमस्तीति तत्र न प्रमाणं पृच्छ्यत इत्याशयेन कथं तत्सिद्धमस्तीत्यत-स्तदुपपादयति– सर्वकर्तृत्वमिति ॥ सिद्धं ‘भगवत’ इति शेषः ॥ नान्यथेत्यर्थ इति ॥ तथाच भगवतः सर्वयज्ञादिभोक्तृत्वे फलप्राप्त्यन्यथाऽनुपपत्तिरेव प्रमाणं ‘क्षिप्रं हि’ इत्यनेनोक्तमित्याशयः । अर्थापत्तेरन्यथाऽप्युपपत्तिमाशङ्कते– इन्द्रादिभ्योऽपीति ॥ उपक्षीणेति ॥ अर्थापत्तिफलं सर्वयज्ञभोक्तृत्वम् इन्द्रादावुपक्षीणमिति भावः । प्रमाणं छन्दोगोपनिषदम् । तस्मादितीति ॥ ‘तद्य इमे वीणायां गायन्ति एतं ते गायन्ति, तस्मात्ते धनसनयः’ इति श्रुतेरयमर्थः । ये इमे गायका वीणायां तद् राजादिकमुद्दिश्य गायन्ति ते एतं तदन्तर्गतं भगवन्तमुद्दिश्यैव गायन्ति । कुतः? यस्मात्ते धनसनयो धनलाभवन्तस्तावद्भवन्ति । ‘षण लाभे’ इति धातोः । ‘फलप्रदो वासुदेवोऽ-खिलस्य’ इति वचनात् । तथा च भगवतो यज्ञभोक्तृत्वाभावे भगवता फलप्राप्त्यनुपपत्तेरिति ॥१२॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+इति अत्र वाक्ये यत् सर्वयज्ञादिभोक्तृत्वं ‘मम वर्त्म’ इत्य-नेनोक्तमित्यर्थः । भगवतः सर्वकर्मकर्तृत्वं सर्वयज्ञभोक्तृत्वं च मम वर्त्मेति विवक्षितम् । तत्र सर्वयज्ञभोक्तृत्वे प्रमाणप्रश्नवत् सर्वकर्मकर्तृत्वे कुतो न प्रमाणप्रश्न इत्यत आह– सर्वकर्तृत्वं चेति ॥ ‘भगवतः’ इति शेषः । कुत इत्यनन्तरं शेषमाह– इत्यत इति ॥ इतिशब्दश्च शेषः । ‘फलप्राप्तिः’ इति भाष्यं कस्यार्थ इत्यतः सिद्धिशब्दार्थ इति वक्तुमाह – कर्मजेति ॥ ‘अत एव’ इत्यनूद्यार्थमाह– सा चात एवेति ॥ नान्यथेति ॥ तथा चार्थापत्तिः प्रमाणमिति भावः । उपक्षीणा अन्यथोपपन्ना । भगवत एव न त्विन्द्रादिभ्य इति पञ्चमी । अत्र भगवत एव फलप्राप्तिरित्यत्र । हीति सूचितं ‘क्षिप्रं हि’ इति गीतायां हिशब्देन सङ्क्षिप्योक्तम् । धनेति । धनस्य सनिर्येषामिति व्यधिकरणो बहुव्रीहिः । यद्वा ‘षण सम्भक्तौ’ इत्यस्य भावे रूपं ‘सनः’ इति । ततो मत्वर्थीय इकारस्तद्धितः । विचित्रा हि तद्धितगतिर् धनशब्दश्च प्रत्यक्षोपलभ्यफलमात्रोपलक्षणार्थ इति भावः । तथा च प्राचीनटीका । ‘वन्दिगानादितुष्टाद् राजादेर्यथा वन्दी धनं लभते तथा यागादि-तुष्टादिन्द्रादेरेव यजमानः फलं लभताम्, किं भगवता इत्याशङ्क्याह-तस्मादिति । वीणायामपि राजाद्यन्तःस्थं हरिमेव गायन्ति । अत एव ततो धनं लभन्ते । नान्यथा । तद्वद् इन्द्रादि-नामभिरिष्टाद्भगवत एव फलं लभन्ते’ इति ॥
+
+गीताक्षरार्थस्तु - तत्राप्यस्ति विशेष इत्युच्यते काङ्क्षन्त इति ॥ अहमेव सर्वयज्ञानां भोक्ता च प्रेरकश्च । तदेतज्ज्ञात्वा भागवता निष्कामा मामेव यजन्ते । त्रैविद्यास्त्वेतत् तत्त्वतोऽजानानाः कर्मणां सिद्धिं फलप्राप्तिं काङ्क्षन्तो ऽपेक्षमाणा अन्यदेवता यजन्ते । अन्ते भगवदर्पणं च कुर्वन्ति । एवं सेवायां विशेषसद्भावाद् युक्तं फलतारतम्यमिति ।
+
+इदमत्र विवेक्तव्यम् । भागवतानां भगवद्वर्त्मानुवर्तनं सर्वकर्मकर्तृत्व-प्रेरकत्व-सर्वयज्ञभोक्तृत्वा-द्यनुसन्धानपूर्वकं कर्माद्यनुष्ठानं, त्रैविद्यानां तु नोक्तानुसन्धानेन यजनं, किन्तु फलाकाङ्क्षावशाद् अन्यदेवतायजनम् अन्ते भगवदर्पणमात्रम् । इदमेव तेषां भगवद्वर्त्मानुवर्तनम् । अतो भागवतानां मोक्षः, इतरेषां स्वर्गाद्येवेति । तथा चोत्तरप्रस्थाने अन्यदेवतायाजिनामप्यन्ते भगवत्समर्पणेन वैष्णवमार्गानुवर्तनेनैव सम्यक् फलं भवति ।
+
+‘अन्यदेवतापूजाऽपि यस्मिन्नन्ते समर्पिता ।
+
+स्वर्गादिफलहेतुः स्यान्नान्यथा तं हरिं भजेत् ॥’ इति ।
+
+ननु ‘मम वर्त्म’ इति भगवतः सर्वकर्मकर्तृत्वं सर्वयज्ञादिभोक्तृत्वं चोक्तम् । तत्र सर्वकर्मकर्तृत्वं जीवानामस्वातन्त्र्यदर्शनाद् भगवत एव सिद्धम् । सर्वयज्ञभोक्तृत्वं कुतः प्रमाणाज्ज्ञेयमित्यत उक्तम् – क्षिप्रं हीति ॥ कर्मजा सिद्धिः कर्मजफलप्राप्तिस्तावत् क्षिप्रं प्रत्यक्षोपलभ्याऽस्ति । सा च कर्मणां भगवता भुक्तत्वादेव हि युज्यते, नान्यथा । इन्द्रादिभ्योऽपि प्राप्यमाणफलसिद्धिरन्ततो भगवद-धीनैवेत्यर्थापत्तिरुक्तेऽर्थे प्रमाणमिति ॥ १२ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ इति यदिति ॥ इत्यनेन यत्सर्वयज्ञादिभोक्तृत्वमुक्तमित्यर्थः
+
+॥ १२ ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+नन्वस्तु सर्वदेवतानामवाच्यत्वं विष्णोः, तथाऽपि भागवत-कर्तृकेष्वेव यागेषु सर्वदेवतानामभिर् भगवानीड्यः स्यात् । त्रैविद्यकर्तृकेष्विन्द्रादय एव किं न स्युः ? इति भावेनाशङ्क्य, तदुत्तरत्वेनोत्तरमवतार्य व्याचष्टे– कुत इति ॥ नहि देवतादिवन् मनुष्यजनिश्चिरकालेन फलं साधयति । यदि कस्मिञ्चिद्यागे न गृह्णीयाद्धविर्भगवान् तर्हि तस्य फलं न स्यात् । न हि भगवद्भजनं विना फलमिति भावः ॥
+
+ननु वीणागानादिवद् यागादितुष्टा इन्द्रादय एव फलदाः स्युः, किं तत्र भगवता ? इत्यत आह– तस्मादिति । वीणायामपि राजाद्यन्तःस्थितंं हरिमेव गायन्ति । अत एव ततो धनं लभन्ते, नान्यथा । तद्वद् इन्द्रादिनामभिरिष्टाद् भगवत एव यथायोग्यं फलं लभन्ते, त्रैविद्या भागवताश्चेति भावः ॥ १२ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+ननु सर्वकर्तृत्वाद्भोक्तृत्वाच्च ‘मम वर्त्मानुवर्तन्ते, इत्युक्तम् । तत्कुतो ज्ञायते ? इत्याशङ्कोत्तरत्वेनोत्तरश्लोकं व्याचष्टे– कुत इति । यतो भगवानेव भोक्ता, तत एव हि फलप्राप्तिः । नान्यथा सा स्यात् । अतः फलप्राप्तिदर्शनादहमेव भोक्तेति ज्ञायत इत्यर्थः । ननु राजादिभ्योऽपि सेवितेभ्यः फलं लभ्यते । अतः कथं भगवत एव फलदातृत्वमित्यत आह– तस्मादिति ॥ १२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सर्व एव पुरुषाः कर्मणां सिद्धिं फलम् इह अस्मिन्नेव जन्मनि काङ्क्षन्तः इन्द्राद्याः देवताः यजन्ते। नतु फलाभिसन्धिराहित्येन सर्वयज्ञानां भोक्तारमिन्द्राद्यन्तःस्थं सर्वफलदातारं मां भजन्ते। तमोरजोभ्यामाविष्टचित्तत्वेन तेषां पापाविष्टचित्तत्वेन च कामान् विहाय निष्कामतया मदाराधने प्रवृत्तिर्न भवति। ‘विषयाविष्टचित्तानां कृष्णावेशसमुद्भवैः। नराणां क्षीणपापानां कृष्णे भक्तिः प्रजायते॥’ इत्यादिस्मृतेरित्याशयेनाह - क्षिप्रमिति॥ क्षिप्रम् अस्मिन्नेव जन्मनि मानुषे लोके ज्योतिष्टोमादिकर्मजा पश्वन्नपुत्राद्या सिद्धिर्भवति। अक्षीणानादिकालसञ्चितसद्सत्कर्मवासनाप्रवाहेन लुप्तविवेका अत्यन्तविषयभोगत्वरिताः क्षिप्रफलाभिकाङ्क्षिणः पुत्रान्नाद्यर्थतया सर्वाणि कर्माणीन्द्राद्याराधनमात्राणि कुर्वन्ति। नतु संसारदुःखैनोद्विग्नचित्ता निष्कामं मदाराधनरूपं कर्म कुर्वन्तीति भावः। देहारम्भकभक्तगुणवैषम्याज्जगत्पितुर्मम भजनाभावः२, ततस्तेषां मोक्षेऽनधिकार इति बोधयितुं गुणभेदेन प्रजानामुत्पत्तिं स्वकर्तृकामाह - चातुर्वर्ण्यमिति॥ युक्तः जितेन्द्रियः, विषयभोगालम्पटो भगवत्प्रीत्यर्थमिदं कर्म न मम फलायेत्यभिप्रायवान् कर्मफलं त्यक्त्वा, कर्माणि कुर्वन् शान्तिं मोक्षाख्यां नैष्ठिकीं सत्त्वशुद्धिं श्रवणमनननिदिध्यासनापरोक्षप्रसादनिष्ठाक्रमेण जाताम्। यस्तु अयुक्तः अजितेन्द्रियः, उक्ताभिप्रायशून्यः सः कामकारेण कामतः प्रवृत्त्या मम फलायैवेदं कर्म करोमीति फले सक्तो निबध्यते तत्तत्कर्मफलभोगाय नीचोच्चयोनिं नितरां गच्छतीत्यर्थः। अपक्ककषायस्यास्थिरचित्तस्य कर्मयोगः श्रेयानिति पूर्वं प्रपञ्च्य, अधुना पक्ककषायस्य शुद्धचित्तस्य सन्न्यास एव श्रेयानित्याह - सर्वेति॥
 </details>
 </details>
 
@@ -709,12 +845,7 @@ Those who desire the realisation (of the fruit) of their works are here worshipp
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥4.12॥ ननु देवान्तरभजनमन्ये कुर्वन्ति इह किं इति तत्राह काङ्क्षन्त इति।
-हि यतः देवान्तरभजनेन कृत्वा शीघ्रं मानुषे लोके सिद्धिः फलं प्राकृतं
-कर्मजं भवति अतो देवता इन्द्रादीन् यजन्ते भगवन्तं न मां क्षिप्रं
-फलदातृत्वाभावनिश्चयात् निरुपाधिकस्यौपाधिककामितदाने
-विचारस्तत्पूर्वकपरीक्षा शोधनेन च विलम्बसम्भवात् तथाभावेन
-दातृत्वादित्यवगम्य क्षिप्रफलदानौपाधिकान्देवान्यजन्त इत्युक्तम्।
+॥4.12॥ ननु देवान्तरभजनमन्ये कुर्वन्ति इह किं इति तत्राह काङ्क्षन्त इति। हि यतः देवान्तरभजनेन कृत्वा शीघ्रं मानुषे लोके सिद्धिः फलं प्राकृतं कर्मजं भवति अतो देवता इन्द्रादीन् यजन्ते भगवन्तं न मां क्षिप्रं फलदातृत्वाभावनिश्चयात् निरुपाधिकस्यौपाधिककामितदाने विचारस्तत्पूर्वकपरीक्षा शोधनेन च विलम्बसम्भवात् तथाभावेन दातृत्वादित्यवगम्य क्षिप्रफलदानौपाधिकान्देवान्यजन्त इत्युक्तम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -723,16 +854,7 @@ Those who desire the realisation (of the fruit) of their works are here worshipp
 
 **इह** अस्मिन्न् एव **जन्मनि सिद्धिं काङ्क्षन्तो** ये वाञ्छन्ति तादृशाः सन्तः कर्मणां **देवताः** कर्माधिष्ठातार इन्द्रादयस्तान् **यजन्ते**। यतः **क्षिप्रं** शीघ्रं **मानुषे लोके** अस्मिन्न् एव जन्मनि **कर्मजा सिद्धिर् भवति**, न मत्-प्राप्तिः। **हीति** युक्तत्वाय। 
 
-तथा चायमर्थः पुरुषोत्तमसम्बन्धो न लौकिक-देह-प्राप्यः किन्त्व्-अलौकिक-स्वरूप-प्राप्यः। तत्स्वरूपं च लौकिकदेहेन
-सेवायां क्रियमाणायां प्रेमोत्पत्त्या परीक्षासिद्ध्यनन्तरं तापे जाते
-तदनुभवार्थत्यागानन्तरमेतद्देहनिवृत्त्यनन्तरं भवति। तत्रापि परीक्षासिद्धौ
-परमतापे सति तदनुभवः स्यात्। सोऽपि क्लेशानन्दानुभवात्मकः। एतत्सर्वं व्रजे
-प्रसिद्धं कालीय अन्तर्गतभगवदन्तर्धानपुनःप्राकट्यरमणवनगमन
-श्रीमदुद्धवप्रसङ्गादिभिः। अन्यदेवानां तु जीववदंशरूपत्वादत्रैव मनुष्यलोके
-शीघ्रं तदर्थकृतकर्मसिद्धिर्भवति। अतोऽत्रैव शीघ्रं फलाभिलाषिणस्तत्र
-प्रवर्तन्ते न मद्भजने तत्र प्रवृत्तौ तेषां तत्सिद्धिर्भवति। देवानां
-मत्स्वरूपत्वादत्रैव लौकिकदेहेन लौकिकफलसिद्धिर्युक्तैवेति ज्ञापनाय
-हीति।
+तथा चायमर्थः पुरुषोत्तमसम्बन्धो न लौकिक-देह-प्राप्यः किन्त्व्-अलौकिक-स्वरूप-प्राप्यः। तत्स्वरूपं च लौकिकदेहेन सेवायां क्रियमाणायां प्रेमोत्पत्त्या परीक्षासिद्ध्यनन्तरं तापे जाते तदनुभवार्थत्यागानन्तरमेतद्देहनिवृत्त्यनन्तरं भवति। तत्रापि परीक्षासिद्धौ परमतापे सति तदनुभवः स्यात्। सोऽपि क्लेशानन्दानुभवात्मकः। एतत्सर्वं व्रजे प्रसिद्धं कालीय अन्तर्गतभगवदन्तर्धानपुनःप्राकट्यरमणवनगमन श्रीमदुद्धवप्रसङ्गादिभिः। अन्यदेवानां तु जीववदंशरूपत्वादत्रैव मनुष्यलोके शीघ्रं तदर्थकृतकर्मसिद्धिर्भवति। अतोऽत्रैव शीघ्रं फलाभिलाषिणस्तत्र प्रवर्तन्ते न मद्भजने तत्र प्रवृत्तौ तेषां तत्सिद्धिर्भवति। देवानां मत्स्वरूपत्वादत्रैव लौकिकदेहेन लौकिकफलसिद्धिर्युक्तैवेति ज्ञापनाय हीति।
 </details>
 </details>
 
@@ -742,11 +864,186 @@ Those who desire the realisation (of the fruit) of their works are here worshipp
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥4.12॥ तर्हि मोक्षार्थमेव किमिति सर्वे त्वां न भजन्तीत्यत आह
-**काङ्क्षन्त इति।** कर्मणां सिद्धिं फलं काङ्क्षन्तः प्रायशः इह
-मनुष्यलोके इन्द्रादिदेवता एव यजन्ते नतु साक्षान्मामेव। हि यस्मात्कर्मजा
-सिद्धिः कर्मजं फलं शीघ्रं भवति नतु ज्ञानफलं कैवल्यम्।
-दुष्प्राप्यत्वाज्ज्ञानस्य।
+॥4.12॥ तर्हि मोक्षार्थमेव किमिति सर्वे त्वां न भजन्तीत्यत आह **काङ्क्षन्त इति।** कर्मणां सिद्धिं फलं काङ्क्षन्तः प्रायशः इह मनुष्यलोके इन्द्रादिदेवता एव यजन्ते नतु साक्षान्मामेव। हि यस्मात्कर्मजा सिद्धिः कर्मजं फलं शीघ्रं भवति नतु ज्ञानफलं कैवल्यम्। दुष्प्राप्यत्वाज्ज्ञानस्य।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/04_jnAna-yogaH_brahmArp/12_kAnxantaH_karmaNA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तत्रापि मनुष्येषु मध्ये कामिनस् तु मम साक्षाद्-भूतम् अपि भक्ति-मार्गं परिहाय शीघ्र-फल-साधकं कर्म-वर्त्मैवानुवर्तन्त इत्य् आह काङ्क्षन्त इति । कर्मजा सिद्धिः स्वर्गादिमयी ॥१२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं प्रासङ्गिकं प्रोच्य प्रकृतस्य निष्काम-कर्मणो ज्ञानाकारत्वं वदिष्यंस् तद् अनुष्ठातुं विरलत्वम् आह काङ्क्षन्त इति । इह लोके ऽनादि-भोग-वासना-नियन्त्रिताः प्राणिनः कर्मणां सिद्धिं पशुपुत्रादि-फल-निष्पत्तिं काङ्क्षन्तो ऽनित्याल्प-दान् अपीन्द्रादि-देवान् यजन्ते सकामैः कर्मभिर् न तु सर्व-देवेश्वरं नित्यानन्द-फल-प्रदम् अपि मां निष्कामैस् तैर् यजन्ते । हि यस्माद् अस्मिन् मानुषे लोके कर्मजा सिद्धिः क्षिप्रं भवति । निष्काम-कर्माराधितान् मत्तो ज्ञानतो मोक्ष-लक्षणा सिद्धिस् तु चिरेणैव भवतीति । सर्वे लोका भोग-वासना-ग्रस्त-सद्-असद्-विवेकाः शीघ्र-भोगेच्छवस् तद्-अर्थं मद्-भृत्यान् देवान् भजन्ति । न तु कश्चित् सद्-असद्-विवेकी संसार-दुःख-वित्रस्त-दुःख-निवृत्तये निष्काम-कर्मभिः सर्व-देवेशं मां भजतीति विरलस् तद्-अधिकारीति भावः ॥१२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/04_jnAna-yogaH_brahmArp/12_kAnxantaH_karmaNA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं चेत्तर्हि सर्वे जना निष्कामा भूत्वा मोक्षार्थं साक्षात्त्वामेव कुतो नाश्रयन्ते इत्यत आह—कांक्षन्त इति । कर्मणां सिद्धिं धनस्त्रीपुत्रपश्वादिप्राप्तिरूपां सिद्धिं कांक्षन्तो वाञ्छन्तः प्राय इह कर्माधिकारिणि मनुष्यलोके देवता इन्द्रादीनेव यजन्ते, नतु साक्षान्मां भजन्ते । कुतः हि यस्मात्कर्मजा सिद्धिः देवताराधनजं कर्म क्षुद्रफलं क्षिप्रं शीघ्रं भवति, ज्ञानफलो मोक्षस्तु न शीघ्रं भवति तस्यानेकजन्मसाधनसिद्धिलभ्यत्वात् ऽ अनेकजन्मसंसिद्धस्ततो याति परां गतिम् ऽ इति वक्ष्यति। अतस्तेषां मुमुक्षाभावात् क्षुद्रफलसिद्ध्यर्थं क्षुद्रफलदा देवता एव यजन्ते, न साक्षान्मामाश्रयन्ते इति भावः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(काङ्क्षन्तः कर्मणां सिद्धिं यजन्त इह देवताः । क्षिप्रं हि मानुषे लोके सिद्धिर् भवति कर्मजा ॥ )
+
+काङ्क्षन्ति इति । कर्मसम्बन्धिनीं सिद्धिं काङ्क्षन्तो यजन्ते
+
+१. जानामेव २. ज्ञानतपो ---ला ३. यन्दंयुक्तम् ---ला ४. शरणनर्थक्यात् ५. तानेन ६. शदशमिति ७. ... तपोभ्यांर्वप्रतिपद्यन्ते ८. किन्न ९. यं इति व षे फजाथिनो मां प्रति पर्द्यनतां ... फलप्रात्थार्थोप्य ... ^इत्याह पवगोर्थिनो भान्ते तांश्चापवर्गप्रदाने नातु गृह्णामि --- व १०. वस्त्रार्थ फलार्थि^ ११. व--- कोषे मो इति नास्ति ला ल--- कोषे तु मो इत्य् एत्तस्यानन्तरं काङ्क्षन्नि इत्यस्मात् पूर्वमिषद्रिक्तं स्थानं वर्तते १२. काङ्क्षत इति ---व १३. सम्बन्धिनो ---व
+
+देवता यागेन पूजयन्ति । यतः क्षिप्रं हि मानुषे लोके (इति)
+
+अनुवादः । कर्मविपरिणामस्यानियतकालत्वात् मानुषे लोक इति नियमार्थम् ।
+
+कर्मजा सिद्धिर् मनुष्यलोक एव (मनु)ष्याधिकारत्वाच् छास्त्रस्य । ज्ञानजा तु सिद्धिर् ब्रह्मलोका(दाव् अ)पि भवति । श्रुतिर् अपि --- तद् यो यो देवानां प्रत्यबुद्ध्यत स एव तद् अभवत् (तथ)र्षीणां तथा मनुष्याणाम् --- इति । तत्रैव ज्ञानप्रकर्षम् आसाद्य मुच्यते । तथा च पुराणस्मृतिः ---
+
+ब्रह्मणा सह ते सर्वे (सम्प्राप्ते प्रति)सञ्चरे । परस्यान्ते कृतात्मानः प्रविशन्ति परं पदम् ॥ इति ।
+
+इह च वक्ष्यति दैवी सिद्धिर् विमोक्षाय --- इति । तस्मान् मनु(ष्येण त्वयार्जु)नेनावश्यं कर्म कर्तव्यम् इति तात्पर्यार्थः ॥ १२ ॥
+
+मनुष्याः सर्वे मम वर्त्मानुवर्तन्त इत्य् उक्तम् । के पुनस् ते । केन वा ते सृष्टा इत्य् आह ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+त्वामेवसर्वात्मकंकिमितिसर्वेनप्रपद्यन्ते?
+
+कर्मणांसिद्धिं-फलनिष्पत्तिम्
+
+काङ्क्षन्तः-वाञ्छन्तः
+
+इह-कर्माधिकारिणिमनुष्यलोके
+
+देवताः-इन्द्रादीनेव
+
+यजन्ते-पूजयन्ति।
+
+कुतः
+
+हि-यस्मात्
+
+कर्मजासिद्धिः-कर्मजन्यंफलम्
+
+क्षिप्रंभवति-शीघ्रमेवभवति।(ज्ञानफलःमोक्षस्तुनशीघ्रंभवति)
+
+सकामाक्षुद्रफलसिद्ध्यर्थंअन्यादेवतायजन्ते।साक्षात्मांनआश्रयन्ते।
+
+_నన్దిని_
+
+అందరూమోక్షార్థులేఅయి-నిన్నేఎందుకుఆశ్రయించుటలేదు?
+
+కాంక్షన్తఃకర్మణాంసిద్ధింయజన్తఇహదేవతాః,
+
+క్షిప్రంహిమానుషేలోకేసిద్ధిర్భవతికర్మజా.
+
+కర్మణాంసిద్ధిమ్-కర్మలసిద్ధిని
+
+కాంక్షన్తః-కోరేవాళ్ళై
+
+ఇహదేవతాఃయజన్తే-ఈలోకంలోదేవతలనుపూజిస్తారు.
+
+..............
+
+మానుషేలోకే-మనుష్యలోకంలో
+
+కర్మజాసిద్ధిః-కర్మలవలనకలిగేసిద్ధి
+
+క్షిప్రంభవతిహి=తొందరగాకలుగుతుందికదా!
+
+कांक्षन्तः- People offer sacrifices to Devas like Indra and Agni ,seeking to obtain success in their works .
+
+Bruhadaranyaka Upanishad 1.4.10 says ...यथापशुःएवंसदेवानाम्, that person is like a sacrificial animal for those Devas .
+
+These people think that Devas are different from Me .
+
+Success is gained quickly through offer sacrifices to other Deities prompted by desire for their fruits .
+
+Why should people get quicker results when they are in Manushya loka ? It's because of existence of Varna (not caste) and Aashrama system in this loka.
+
+Works do yield their results in other lokas too but not swiftly because of the absence of Life Stations ( Aashrama system etc ) in other lokas .
+
+చర్చ-
+
+అన్నిశ్రుతులలోనూప్రసిద్ధమైన,మోక్షసన్నికృష్టకారణమైనజ్ఞానయోగాన్నివిడిచిపెట్టి,పణ్డితులుకూడాకర్మమార్గాన్నేఎందుకుఅనుసరిస్తున్నారు?అనేఆశంకకు–
+
+కర్మయోగముయుక్తమే-ఎందుకంటేకర్మతోచిత్తశుద్ధి,చిత్తశుద్ధితోనేజ్ఞానయోగం
+
+సిద్ధిస్తుంది.చిత్తశుద్ధిరహితుడు గనుక అన్నికర్మలనూవిడిచిపెట్టి-జ్ఞానయోగంలో
+
+ప్రవృత్తుడాయెనా...అతనికిజ్ఞాననిష్ఠకలుగదు.జ్ఞాననిష్ఠసిద్ధించనిదేమోక్షమూకలుగక,అటుజ్ఞానఫలమూ,ఇటుకర్మఫలంకూడాసిద్ధించక"ఉభయతోప్యసుఖం..."అని
+
+కుయోగులగురించిశ్రుతిగీతలు(భాగవతం10.87. 39,यदिनसमुद्धरन्ति...)
+
+వర్ణించినట్లుగాభ్రష్టుడవుతాడు. (విశ్వనాథసత్యనారాయణ-భ్రష్టయోగినికవిజన్మబడసినాడఅనితననుతాను
+
+వినయశీలుడైవర్ణించుకున్నాడేగానీనిజానికిఅతడుభ్రష్టయోగికానేకాడు.అదిఒక
+
+భక్తిసంప్రదాయము;నైచ్యానుసంధానము.)
+
+కనుకమోక్షానికికారణమైనచిత్తశుద్ధినికర్మలతోనేసంపాదించుటయుక్తము;కనుక
+
+విచక్షణుడైన మనుష్యుడుకర్మలనేచేస్తాడుఅనేఆశయంతో"కాంక్షంతఃకర్మణాం..."
+
+అనిభగవంతుడు చెపుతున్నాడు-
+
+ఈలోకంలోఇంద్రాగ్న్యాదిదేవతలప్రసాదసిద్ధికిఆజ్యాదిహవిస్సు(అజాభవంఆజ్యం–అజా శబ్దం మేకకేకాకగవాదిజంతుసామాన్యముకూడా)లతోఆరాధించేపండితులు
+
+శ్రద్ధాభక్తిపూర్వకంగాఅనుష్ఠించేశ్రౌతాదికర్మలఫలంచిత్తశుద్ధినికలిగించినామార్గాన్నే
+
+అనువర్తింపజేస్తుందని పూర్వశ్లోకంతోఅన్వయము.
+
+क्षिप्रम्క్షిప్రమ్-తొందరగా.
+
+హఠయోగాదులవల్లకూడాధీశుద్ధినిసంపాదించవచ్చునుకదా,కర్మలతోనేచిత్తశుద్ధినిపొందుటఎందుకుఅనేఆశంకకు,అవి-
+
+1.అవైదికాలు
+
+2.జ్ఞానులకువిహితాలుకావు
+
+3.బహుకాలభావ్యములు-
+
+కనుకకర్మతోనేభవితవ్యముఅనేఆశయంతో'క్షిప్రం'అంటున్నాడు.
+
+हिహి-ఏకారణంతోమనుష్యలోకంలో,కర్మభూమిలో,
+
+कर्मजाःకర్మజాః-వైదికకర్మానుష్ఠానసంపన్నమైన
+
+सिद्धिःసిద్ధి-చిత్తశుద్ధిలక్షణమైనది
+
+क्षिप्रम्క్షిప్రం-శీఘ్రముగానేకలుగుతుందో,అనిఅర్థము.
+
+యజ్ఞంలోఆరాధించబడేదేవతలుప్రసన్నులగుటతోమనఃప్రసాదంకలుగుతుంది.
+
+.....
+
+క్షిప్రసిద్ధిమానవలోకంలోనేఎందుకు?
+
+చాతుర్వర్ణ్య,చతురాశ్రమవ్యవస్థమనుష్యలోకంలోనేవున్నది(ప్రస్తుతకాలంలోవర్ణవ్యవస్థలేనేలేదు;ఆశ్రమవ్యవస్థకేవలమూసంన్యాసాశ్రమానికేపరిమితమైవున్నది)
+
+అన్యలోకాలలో లేదుఇతిభావః... mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+ननु सर्वेऽपि मोक्षार्थमेव त्वां कुतो न समाश्रयन्ते ? लौकिकफलप्राप्ता-वपि तस्य क्षणिकत्वात् संसारपाश एव नियतः स्यात् ।  
+कथमेते जनाः भव-बन्धमेवाभिलषेयुरित्यत्राहकर्मणामैहिकामुष्मिककर्मणां सिद्धिं फलसिद्धिं कांक्षन्तोऽपेक्षन्तो मनुष्या इहास्मिन्लोके देवता इन्द्रादिदेवान् यजन्ते पूजयन्ति । हि यस्मात् मानुषे लोके कर्मजा सिद्धिः कर्माधीनैहिका-मुष्मिकफलप्राप्तिः क्षिप्रं शीघ्रं भवति । एवं च शीघ्रफलप्राप्तिम-पेक्षमाणाः पुरुषाः स्त्रियश्च तदनुगुणदेवान् तत्तदुद्देशेनैव पूजयन्ति न तु मोक्षार्थं मामाश्रयन्ते । यस्य मलकर्मक्षयः सन्निहितः स एम अमृतरूपं मोक्षमपेक्षते लभते अनुभवति च । सर्वेऽपि तथा न वर्तन्तेऽस्मिन् चित्रविचित्रप्रपञ्चे । पृथिवीकाञ्चननितंबिनी-
+
+प्राप्त्यर्थमेव मूर्खाः प्राणानपि परित्यजन्ति । भवपाशबद्धास्ते एवमफलप्रदानं मानवेच्छाधीनमिति निष्पक्षपातया दृष्ट्या वदति ॥ १२ ॥
+</details>
 
 </details>
 
@@ -762,8 +1059,7 @@ Those who desire the realisation (of the fruit) of their works are here worshipp
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.12 Longing for the fruition of actions (of their rites and duties),
-they worship the gods here. For, in the human world, success from action comes ickly.
+4.12 Longing for the fruition of actions (of their rites and duties), they worship the gods here. For, in the human world, success from action comes ickly.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -773,8 +1069,7 @@ they worship the gods here. For, in the human world, success from action comes i
 
 <details><summary>शङ्करनारायणः</summary>
 
-4.12. Those, who are desirous of success of their actions, perform sacrifices intending the deities. For, the success born of
-\[ritualistic\] actions is ick in the world of men.
+4.12. Those, who are desirous of success of their actions, perform sacrifices intending the deities. For, the success born of \[ritualistic\] actions is ick in the world of men.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -784,20 +1079,43 @@ they worship the gods here. For, in the human world, success from action comes i
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.12 काङ्क्षन्तः those who long for; कर्मणाम् of actions; सिद्धिम्
-success; यजन्ते sacrifice; इह in this world; देवताः gods; क्षिप्रम्
-ickly; हि because; मानुषे in the human; लोके (in the) world; सिद्धिः
-success; भवति is attained; कर्मजा born of action.Commentary It is very difficult to attain to the knowledge of the Self or Selfrealisation. It demans perfect renunciation. The aspirnat should possess the four means and many other virtues; and practise constant and intense meditaion. But worldly success can be attained ickly and easily.
+4.12 काङ्क्षन्तः those who long for; कर्मणाम् of actions; सिद्धिम् success; यजन्ते sacrifice; इह in this world; देवताः gods; क्षिप्रम् ickly; हि because; मानुषे in the human; लोके (in the) world; सिद्धिः success; भवति is attained; कर्मजा born of action.Commentary It is very difficult to attain to the knowledge of the Self or Selfrealisation. It demans perfect renunciation. The aspirnat should possess the four means and many other virtues; and practise constant and intense meditaion. But worldly success can be attained ickly and easily.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 People seeking the fruit of actions worship the gods in this world; for in this world of men the fruit of action comes quickly.
+
+It may be urged: Then why don't all worship You for attaining Liberation alone? This is being answered: People seeking etc. People seeking the fruit of actions generally worship Indra and other gods alone in this world of mortals, and not Me directly; for the fruit of action comes very soon, and not Liberation, which is the result of knowledge, as knowledge is hard to attain.
 </details>
 
 <details><summary>Telang</summary>
 
 Desiring the success of actions, men in this world worship the divinities, for in this world of mortals, the success produced by action is soon obtained.
+</details>
+
+<details><summary>Ganguli</summary>
+
+It is my way, O Partha, that men follow on all sides. Those in this world who are desirous of the success of action worship the gods, for in this world of men success resulting from action is soon attained. The quadruple division of castes was created by me according to the distinction of qualities and duties.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Longing for success in action, in this world, (men) worship the gods. Because success, resulting from action, is, quickly attained in the human world.
+
+> *Note:* Because success... human world: Worldly success is much easier of attainment than Self-knowledge. Hence it is that the ignorant do not go in for the latter.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+They who long after success in action on earth worship the Shining Ones ; for in brief space verily, in this world of men, success is born of action. (12)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+They who long after success in action on earth sacrifice to the Shining Ones; for in brief space verily, in this world of men, success is born of action. (12)
+
+** कांक्षतः** desiring; **कर्मणां** of actions; **सिद्धिं** success; **यजंते** (they) sacrifice to; **इह** here; **देवताः** the Shining Ones; **क्षिप्रं** quickly; **हि** indeed; **मानुषे** in the human; **लोके** (in the) world; **सिद्धिः** success; **भवति** is; **कर्मजा** karma-born.
 </details>
 </details>
 
@@ -808,123 +1126,44 @@ Desiring the success of actions, men in this world worship the divinities, for i
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।4.12।। कर्मोंकी सिद्धि (फल) चाहनेवाले मनुष्य देवताओंकी उपासना किया
-करते हैं; क्योंकि इस मनुष्यलोकमें कर्मोंसे उत्पन्न होनेवाली सिद्धि जल्दी
-मिल जाती है।
+॥4.12॥ कर्मोंकी सिद्धि (फल) चाहनेवाले मनुष्य देवताओंकी उपासना किया करते हैं; क्योंकि इस मनुष्यलोकमें कर्मोंसे उत्पन्न होनेवाली सिद्धि जल्दी मिल जाती है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-4.12।।***व्याख्या--*'काङ्क्षन्तः कर्मणां सिद्धिं यजन्त इह
-देवताः'--**मनुष्यको नवीन कर्म करनेका अधिकार मिला हुआ है। कर्म करनेसे ही
-सिद्धि होती है--ऐसा प्रत्यक्ष देखनेमें आता है। इस कारण मनुष्यके
-अन्तःकरणमें यह बात दृढ़तासे बैठी हुई है कि कर्म किये बिना कोई भी वस्तु
-नहीं मिलती। वे ऐसा समझते हैं कि सांसारिक वस्तुओंकी तरह भगवान्की प्राप्ति
-भी कर्म (तप, ध्यान, समाधि आदि) करनेसे ही होती है। नाशवान् पदार्थोंकी
-कामनाओंके कारण उनकी दृष्टि इस वास्तविकताकी ओर जाती ही नहीं कि सांसारिक
-वस्तुएँ कर्मजन्य हैं, एकदेशीय हैं, हमें नित्य प्राप्त नहीं हैं, हमारेसे
-अलग हैं और परिवर्तनशील हैं, इसलिये उनकी प्राप्तिके लिये कर्म करने आवश्यक
-हैं। परन्तु भगवान् कर्मजन्य नहीं हैं, सर्वत्र परिपूर्ण हैं, हमें
-नित्यप्राप्त हैं, हमारेसे अलग नहीं हैं और अपरिवर्तनशील हैं, इसलिये
-भगवत्प्राप्तिमें सांसारिक वस्तुओंकी प्राप्तिका नियम नहीं चल सकता।
-भगवत्प्राप्ति केवल उत्कट अभिलाषासे होती है। उत्कट अभिलाषा जाग्रत् न
-होनेमें खास कारण सांसारिक भोगोंकी कामना ही है।  
+4.12॥***व्याख्या--*'काङ्क्षन्तः कर्मणां सिद्धिं यजन्त इह देवताः'--**मनुष्यको नवीन कर्म करनेका अधिकार मिला हुआ है। कर्म करनेसे ही सिद्धि होती है--ऐसा प्रत्यक्ष देखनेमें आता है। इस कारण मनुष्यके अन्तःकरणमें यह बात दृढ़तासे बैठी हुई है कि कर्म किये बिना कोई भी वस्तु नहीं मिलती। वे ऐसा समझते हैं कि सांसारिक वस्तुओंकी तरह भगवान्की प्राप्ति भी कर्म (तप, ध्यान, समाधि आदि) करनेसे ही होती है। नाशवान् पदार्थोंकी कामनाओंके कारण उनकी दृष्टि इस वास्तविकताकी ओर जाती ही नहीं कि सांसारिक वस्तुएँ कर्मजन्य हैं, एकदेशीय हैं, हमें नित्य प्राप्त नहीं हैं, हमारेसे अलग हैं और परिवर्तनशील हैं, इसलिये उनकी प्राप्तिके लिये कर्म करने आवश्यक हैं। परन्तु भगवान् कर्मजन्य नहीं हैं, सर्वत्र परिपूर्ण हैं, हमें नित्यप्राप्त हैं, हमारेसे अलग नहीं हैं और अपरिवर्तनशील हैं, इसलिये भगवत्प्राप्तिमें सांसारिक वस्तुओंकी प्राप्तिका नियम नहीं चल सकता। भगवत्प्राप्ति केवल उत्कट अभिलाषासे होती है। उत्कट अभिलाषा जाग्रत् न होनेमें खास कारण सांसारिक भोगोंकी कामना ही है।  
   
-भगवान् तो पिताके समान हैं और देवता दूकानदारके समान। अगर दूकानदार वस्तु न
-दे, तो उसको पैसे लेनेका अधिकार नहीं है; परन्तु पिताको पैसे लेनेका भी
-अधिकार है और वस्तु देनेका भी। बालकको पितासे कोई वस्तु लेनेके लिये कोई
-मूल्य नहीं देना पड़ता, पर दूकानदारसे वस्तु लेनेके लिये मूल्य देना पड़ता
-है। ऐसे ही भगवान्से कुछ लेनेके लिये कोई मूल्य देनेकी जरूरत नहीं है;
-परन्तु देवताओंसे कुछ प्राप्त करनेके लिये विधिपूर्वक कर्म करने पड़ते हैं।
-दूकानदारसे बालक दियासलाई, चाकू आदि हानिकारक वस्तुएँ भी पैसे देकर खरीद
-सकता है; परन्तु यदि वह पितासे ऐसी हानिकारक वस्तुएँ माँगे तो वे उसे नहीं
-देंगे और पैसे भी ले लेंगे। पिता वही वस्तु देते हैं, जिसमें बालकका हित
-हो। इसी प्रकार देवतालोग अपने उपासकोंको (उनकी उपासना साङ्गोपाङ्ग होनेपर)
-उनके हित-अहितका विचार किये बिना उनकी इच्छित वस्तुएँ दे देते हैं; परन्तु
-परमपिता भगवान् अपने भक्तोंको अपनी इच्छासे वे ही वस्तुएँ देते हैं, जिसमें
-उनका परमहित हो। ऐसे होनेपर भी नाशवान् पदार्थोंकी आसक्ति, ममता और कामनाके
-कारण अल्प-बुद्धिवाले मनुष्य भगवान्की महत्ता और सुहृत्ताको नहीं जानते
-इसलिये वे अज्ञानवश देवताओंकी उपासना करते हैं (गीता 7। 20 23 9। 23 24)।  
+भगवान् तो पिताके समान हैं और देवता दूकानदारके समान। अगर दूकानदार वस्तु न दे, तो उसको पैसे लेनेका अधिकार नहीं है; परन्तु पिताको पैसे लेनेका भी अधिकार है और वस्तु देनेका भी। बालकको पितासे कोई वस्तु लेनेके लिये कोई मूल्य नहीं देना पड़ता, पर दूकानदारसे वस्तु लेनेके लिये मूल्य देना पड़ता है। ऐसे ही भगवान्से कुछ लेनेके लिये कोई मूल्य देनेकी जरूरत नहीं है; परन्तु देवताओंसे कुछ प्राप्त करनेके लिये विधिपूर्वक कर्म करने पड़ते हैं। दूकानदारसे बालक दियासलाई, चाकू आदि हानिकारक वस्तुएँ भी पैसे देकर खरीद सकता है; परन्तु यदि वह पितासे ऐसी हानिकारक वस्तुएँ माँगे तो वे उसे नहीं देंगे और पैसे भी ले लेंगे। पिता वही वस्तु देते हैं, जिसमें बालकका हित हो। इसी प्रकार देवतालोग अपने उपासकोंको (उनकी उपासना साङ्गोपाङ्ग होनेपर) उनके हित-अहितका विचार किये बिना उनकी इच्छित वस्तुएँ दे देते हैं; परन्तु परमपिता भगवान् अपने भक्तोंको अपनी इच्छासे वे ही वस्तुएँ देते हैं, जिसमें उनका परमहित हो। ऐसे होनेपर भी नाशवान् पदार्थोंकी आसक्ति, ममता और कामनाके कारण अल्प-बुद्धिवाले मनुष्य भगवान्की महत्ता और सुहृत्ताको नहीं जानते इसलिये वे अज्ञानवश देवताओंकी उपासना करते हैं (गीता 7। 20 23 9। 23 24)।  
   
-**'क्षिप्रं हि मानुषे लोके सिद्धिर्भवति कर्मजा'--**यह मनुष्यलोक कर्मभूमि
-है--**'कर्मानुबन्धीनि मनुष्यलोके'** (गीता 15। 2)। इसके सिवाय दूसरे लोक
-(स्वर्ग-नरकादि) भोगभूमियाँ हैं। मनुष्यलोकमें भी नया कर्म करनेका अधिकार
-मनुष्यको ही है, पशु-पक्षी आदिको नहीं। मनुष्य-शरीरमें किये हुए कर्मोंका
-फल ही लोक तथा परलोकमें भोगा जाता है।  
+**'क्षिप्रं हि मानुषे लोके सिद्धिर्भवति कर्मजा'--**यह मनुष्यलोक कर्मभूमि है--**'कर्मानुबन्धीनि मनुष्यलोके'** (गीता 15। 2)। इसके सिवाय दूसरे लोक (स्वर्ग-नरकादि) भोगभूमियाँ हैं। मनुष्यलोकमें भी नया कर्म करनेका अधिकार मनुष्यको ही है, पशु-पक्षी आदिको नहीं। मनुष्य-शरीरमें किये हुए कर्मोंका फल ही लोक तथा परलोकमें भोगा जाता है।  
   
-मनुष्यलोकमें कर्मोंकी आसक्तिवाले मनुष्य रहते हैं--**'कर्मसङ्गिषु
-जायते'** (गीता 14। 15)। कर्मोंकी आसक्तिके कारण वे कर्मजन्य सिद्धिपर ही
-लुब्ध होते हैं। कर्मोंसे जो सिद्धि होती है, वह यद्यपि शीघ्र मिल जाती है,
-तथापि वह सदा रहनेवाली नहीं होती। जब कर्मोंका आदि और अन्त होता है, तब
-उनसे होनेवाली सिद्धि (फल) सदा कैसे रह सकती है; इसलिये नाशवान् कर्मोंका
-फल भी नाशवान् ही होता है। परन्तु कामनावाले मनुष्यकी दृष्टि शीघ्र
-मिलनेवाले फलपर तो जाती है, पर उसके नाशकी ओर नहीं जाती। विधिपूर्वक
-साङ्गोपाङ्ग किये गये कर्मोंका फल देवताओंसे शीघ्र मिल जाया करता है;
-इसलिये वे देवताओंकी ही शरण लेते हैं और उन्हींकी आराधना करते हैं।
-कर्मजन्य फल चाहनेके कारण वे कर्मबन्धनसे मुक्त नहीं होते और परिणामस्वरूप
-बारंबार जन्मते-मरते रहते हैं। जो वास्तविक सिद्धि है वह कर्मजन्य नहीं है।
-वास्तविक सिद्धि 'भगवत्प्राप्ति' है। भगवत्प्राप्तिके साधन--कर्मयोग,
-ज्ञानयोग और भक्तियोग भी कर्मजन्य नहीं हैं। योगकी सिद्धि कर्मोंके द्वारा
-नहीं होती, प्रत्युत कर्मोंके सम्बन्ध-विच्छेदसे होती है।  
+मनुष्यलोकमें कर्मोंकी आसक्तिवाले मनुष्य रहते हैं--**'कर्मसङ्गिषु जायते'** (गीता 14। 15)। कर्मोंकी आसक्तिके कारण वे कर्मजन्य सिद्धिपर ही लुब्ध होते हैं। कर्मोंसे जो सिद्धि होती है, वह यद्यपि शीघ्र मिल जाती है, तथापि वह सदा रहनेवाली नहीं होती। जब कर्मोंका आदि और अन्त होता है, तब उनसे होनेवाली सिद्धि (फल) सदा कैसे रह सकती है; इसलिये नाशवान् कर्मोंका फल भी नाशवान् ही होता है। परन्तु कामनावाले मनुष्यकी दृष्टि शीघ्र मिलनेवाले फलपर तो जाती है, पर उसके नाशकी ओर नहीं जाती। विधिपूर्वक साङ्गोपाङ्ग किये गये कर्मोंका फल देवताओंसे शीघ्र मिल जाया करता है; इसलिये वे देवताओंकी ही शरण लेते हैं और उन्हींकी आराधना करते हैं। कर्मजन्य फल चाहनेके कारण वे कर्मबन्धनसे मुक्त नहीं होते और परिणामस्वरूप बारंबार जन्मते-मरते रहते हैं। जो वास्तविक सिद्धि है वह कर्मजन्य नहीं है। वास्तविक सिद्धि 'भगवत्प्राप्ति' है। भगवत्प्राप्तिके साधन--कर्मयोग, ज्ञानयोग और भक्तियोग भी कर्मजन्य नहीं हैं। योगकी सिद्धि कर्मोंके द्वारा नहीं होती, प्रत्युत कर्मोंके सम्बन्ध-विच्छेदसे होती है।  
   
-***शङ्का--'***कर्मयोग' की सिद्धि तो कर्म करनेसे ही बतायी गयी
-है--**'आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते'** (गीता 6। 3), तो फिर
-कर्मयोग कर्मजन्य कैसे नहीं है;***समाधान--***कर्मयोगमें कर्मोंसे और
-कर्म-सामग्रीसे सम्बन्ध-विच्छेद करनेके लिये ही कर्म किये जाते हैं। योग
-(परमात्माका नित्य-सम्बन्ध) तो स्वतःसिद्ध और स्वाभाविक है। अतः योग अथवा
-परमात्मप्राप्ति कर्मजन्य नहीं है। वास्तवमें कर्म सत्य नहीं है, प्रत्युत
-परमात्मप्राप्तिके साधनरूप कर्मोंका विधान सत्य है। कोई भी कर्म जब सत्के
-लिये किया जाता है, तब उसका परिणाम सत् होनेसे उस कर्मका नाम भी सत् हो
-जाता है--**'कर्म चैव तदर्थीयं सदित्येवाभिधीयते'** (गीता 17। 27)।  
+***शङ्का--'***कर्मयोग' की सिद्धि तो कर्म करनेसे ही बतायी गयी है--**'आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते'** (गीता 6। 3), तो फिर कर्मयोग कर्मजन्य कैसे नहीं है;***समाधान--***कर्मयोगमें कर्मोंसे और कर्म-सामग्रीसे सम्बन्ध-विच्छेद करनेके लिये ही कर्म किये जाते हैं। योग (परमात्माका नित्य-सम्बन्ध) तो स्वतःसिद्ध और स्वाभाविक है। अतः योग अथवा परमात्मप्राप्ति कर्मजन्य नहीं है। वास्तवमें कर्म सत्य नहीं है, प्रत्युत परमात्मप्राप्तिके साधनरूप कर्मोंका विधान सत्य है। कोई भी कर्म जब सत्के लिये किया जाता है, तब उसका परिणाम सत् होनेसे उस कर्मका नाम भी सत् हो जाता है--**'कर्म चैव तदर्थीयं सदित्येवाभिधीयते'** (गीता 17। 27)।  
   
-अपने लिये कर्म करनेसे ही 'योग'-(परमात्माके साथ नित्ययोग-) का अनुभव नहीं
-होता। कर्मयोगमें दूसरोंके लिये ही सब कर्म किये जाते हैं, अपने लिये
-अर्थात् फल-प्राप्तिके लिये नहीं--**'कर्मण्येवाधिकारस्ते मा फलेषु
-कदाचन'**(गीता 2। 47)। अपने लिये कर्म करनेसे मनुष्य बँधता है (गीता 3। 9)
-और दूसरोंके लिये कर्म करनेसे वह मुक्त होता है (गीता 4। 23)। कर्मयोगमें
-दूसरोंके लिये ही सब कर्म करनेसे कर्म और फलसे सम्बन्ध-विच्छेद हो जाता है,
-जो 'योग' का अनुभव करानेमें हेतु है। कर्म करनेमें 'पर' अर्थात् शरीर,
-इन्द्रियाँ, मन, बुद्धि, पदार्थ, व्यक्ति, देश, काल आदि
-परिवर्तनशीलवस्तुओंकी सहायता लेनी पड़ती है। 'पर' की सहायता लेना
-परतन्त्रता है। स्वरूप ज्यों-का-त्यों है। उसमें कभी कोई परिवर्तन नहीं
-होता। इसलिये उसकी अनुभूतिमें 'पर' कहे जानेवाले शरीरादि पदार्थोंके
-सहयोगकी लेशमात्र भी अपेक्षा, आवश्यकता नहीं है। 'पर' से माने हुए
-सम्बन्धका त्याग होनेसे स्वरूपमें स्वतःसिद्ध स्थितिका अनुभव हो जाता है।  
+अपने लिये कर्म करनेसे ही 'योग'-(परमात्माके साथ नित्ययोग-) का अनुभव नहीं होता। कर्मयोगमें दूसरोंके लिये ही सब कर्म किये जाते हैं, अपने लिये अर्थात् फल-प्राप्तिके लिये नहीं--**'कर्मण्येवाधिकारस्ते मा फलेषु कदाचन'**(गीता 2। 47)। अपने लिये कर्म करनेसे मनुष्य बँधता है (गीता 3। 9) और दूसरोंके लिये कर्म करनेसे वह मुक्त होता है (गीता 4। 23)। कर्मयोगमें दूसरोंके लिये ही सब कर्म करनेसे कर्म और फलसे सम्बन्ध-विच्छेद हो जाता है, जो 'योग' का अनुभव करानेमें हेतु है। कर्म करनेमें 'पर' अर्थात् शरीर, इन्द्रियाँ, मन, बुद्धि, पदार्थ, व्यक्ति, देश, काल आदि परिवर्तनशीलवस्तुओंकी सहायता लेनी पड़ती है। 'पर' की सहायता लेना परतन्त्रता है। स्वरूप ज्यों-का-त्यों है। उसमें कभी कोई परिवर्तन नहीं होता। इसलिये उसकी अनुभूतिमें 'पर' कहे जानेवाले शरीरादि पदार्थोंके सहयोगकी लेशमात्र भी अपेक्षा, आवश्यकता नहीं है। 'पर' से माने हुए सम्बन्धका त्याग होनेसे स्वरूपमें स्वतःसिद्ध स्थितिका अनुभव हो जाता है।  
   
-***सम्बन्ध--***आठवें श्लोकमें अपने अवतारके उद्देश्यका वर्णन करके नवें
-श्लोकमें भगवान्ने अपने कर्मोंकी दिव्यताको जाननेका माहात्म्य बताया।
-कर्मजन्य सिद्धि चाहनेसे ही कर्मोंमें अदिव्यता (मलिनता) आती है। अतः
-कर्मोंमें दिव्यता (पवित्रता) कैसे आती है--इसे बतानेके लिये अब भगवान्
-अपने कर्मोंकी दिव्यताका विशेष वर्णन करते हैं।
+***सम्बन्ध--***आठवें श्लोकमें अपने अवतारके उद्देश्यका वर्णन करके नवें श्लोकमें भगवान्ने अपने कर्मोंकी दिव्यताको जाननेका माहात्म्य बताया। कर्मजन्य सिद्धि चाहनेसे ही कर्मोंमें अदिव्यता (मलिनता) आती है। अतः कर्मोंमें दिव्यता (पवित्रता) कैसे आती है--इसे बतानेके लिये अब भगवान् अपने कर्मोंकी दिव्यताका विशेष वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।4.12।। सुकर्म अथवा दुष्कर्म करने के लिये आत्म चैतन्य अथवा ईश्वर की
-शक्ति की समान रूप से आवश्यकता है और वह उपलब्ध भी है। परन्तु मन की
-प्रवृत्ति बहिर्मुखी ही बनी रहने के कारण है इन्द्रियों का विषयों के साथ
-सम्पर्क होने पर निम्न स्तर के सुख की संवेदनाओं में उसकी आसक्ति। इस
-प्रकार के सुख सरलता से प्राप्त भी हो जाते हैं। अनेक प्रयत्नों के बावजूद
-हम वैषयिक सुख में ही रमते हैं जिसका कारण भगवान् बताते हैं मनुष्य लोक में
-कर्म की सिद्धि शीघ्र ही होती है। इस जगत् में विषयोपभोग के द्वारा सुख पाना
-सामान्य मनुष्य के लिये सरल प्रतीत होता है। वह सुख निकृष्ट होने पर भी
-बिना किसी प्रतिरोध के मिलता है और इस कारण सुख शान्ति की इच्छा करने वाला
-पुरुष अपनी आध्यात्मिक शक्ति को व्यर्थ ही इन वस्तुओं की प्राप्ति और भोग
-करने में खो देता है। इस कथन के सत्यत्व का हम सबको अनुभव है। उपर्युक्त
-विवरण का सम्बन्ध केवल लौकिक सामान्य भोगों में ही सीमित नहीं वरन् हमारी
-अन्य उपलब्धियों से भी है। वनस्पति एवं पशु जगत् की अपेक्षा हम सुनियोजित
-कर्मों के द्वारा प्रकृति को अपने लिये अधिक सुख प्रदान करने को बाध्य कर
-सकते हैं। जीवन के उत्कृष्ट एवं निकृष्ट मार्गों का अनुसरण करने वाले लोगों
-को हम उनकी अन्तर्मुखी और बहिर्मुखी प्रवृत्तियों के आधार पर विभाजित कर
-सकते हैं इन बहिर्मुखी लोगों का फिर चार प्रकार से वर्गीकरण किया जा सकता
-है जिसका आधार है उनके विचार (गुण) और कर्म।
+॥4.12॥ सुकर्म अथवा दुष्कर्म करने के लिये आत्म चैतन्य अथवा ईश्वर की शक्ति की समान रूप से आवश्यकता है और वह उपलब्ध भी है। परन्तु मन की प्रवृत्ति बहिर्मुखी ही बनी रहने के कारण है इन्द्रियों का विषयों के साथ सम्पर्क होने पर निम्न स्तर के सुख की संवेदनाओं में उसकी आसक्ति। इस प्रकार के सुख सरलता से प्राप्त भी हो जाते हैं। अनेक प्रयत्नों के बावजूद हम वैषयिक सुख में ही रमते हैं जिसका कारण भगवान् बताते हैं मनुष्य लोक में कर्म की सिद्धि शीघ्र ही होती है। इस जगत् में विषयोपभोग के द्वारा सुख पाना सामान्य मनुष्य के लिये सरल प्रतीत होता है। वह सुख निकृष्ट होने पर भी बिना किसी प्रतिरोध के मिलता है और इस कारण सुख शान्ति की इच्छा करने वाला पुरुष अपनी आध्यात्मिक शक्ति को व्यर्थ ही इन वस्तुओं की प्राप्ति और भोग करने में खो देता है। इस कथन के सत्यत्व का हम सबको अनुभव है। उपर्युक्त विवरण का सम्बन्ध केवल लौकिक सामान्य भोगों में ही सीमित नहीं वरन् हमारी अन्य उपलब्धियों से भी है। वनस्पति एवं पशु जगत् की अपेक्षा हम सुनियोजित कर्मों के द्वारा प्रकृति को अपने लिये अधिक सुख प्रदान करने को बाध्य कर सकते हैं। जीवन के उत्कृष्ट एवं निकृष्ट मार्गों का अनुसरण करने वाले लोगों को हम उनकी अन्तर्मुखी और बहिर्मुखी प्रवृत्तियों के आधार पर विभाजित कर सकते हैं इन बहिर्मुखी लोगों का फिर चार प्रकार से वर्गीकरण किया जा सकता है जिसका आधार है उनके विचार (गुण) और कर्म।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।4.12।। (सामान्य मनुष्य) यहाँ (इस लोक में) कर्मों के फल को चाहते हुये
-देवताओं को पूजते हैं; क्योंकि मनुष्य लोक में कर्मों के फल शीघ्र ही
-प्राप्त होते हैं।।
+॥4.12॥ (सामान्य मनुष्य) यहाँ (इस लोक में) कर्मों के फल को चाहते हुये देवताओं को पूजते हैं; क्योंकि मनुष्य लोक में कर्मों के फल शीघ्र ही प्राप्त होते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+इस मनुष्यलोकमें कर्मोंके फलको चाहनेवाले लोग देवताओंका पूजन किया करते हैं; क्योंकि उनको कर्मोंसे उत्पन्न होनेवाली सिद्धि शीघ्र मिल जाती है॥१२॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥4.12॥ जो किये काम मे सफलता चाहते हैं वो देवताओ का पूजन करते हैं । इस मनुष्य लोक में कर्मों से सफलता शीघ्र ही मिलती है ॥
 </details>
 </details>
 

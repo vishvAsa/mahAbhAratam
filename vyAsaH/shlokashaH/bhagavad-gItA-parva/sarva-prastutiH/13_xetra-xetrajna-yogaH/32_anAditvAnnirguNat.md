@@ -16,7 +16,7 @@ title = "32 अनादित्वान्निर्गुणत्वा�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/32_anAditvAnnirguNat.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अनादित्वान्निर्गुणत्वात्परमात्मायमव्ययः।  
 शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते॥13.32॥
@@ -33,6 +33,7 @@ title = "32 अनादित्वान्निर्गुणत्वा�
 ॥13.31॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.32॥ आत्मनो नित्यत्वानित्यत्वापरिणामित्वादिभिर् उक्तं वैधर्म्यं सहेतुकं स्थिरीकरोति -- **अनादित्वाद्** इति श्लोकेन।
@@ -42,6 +43,7 @@ title = "32 अनादित्वान्निर्गुणत्वा�
 **अयं परमात्मा** देहान् निष्कृष्य स्वभावेन निरूपितः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This 'supreme self' (Atman) has been defined as having a nature different from that of the body.
@@ -57,6 +59,7 @@ This 'supreme self' (Atman) has been defined as having a nature different from t
 **शरीरस्थो ऽप्य् अनादित्वाद्** अनारभ्यत्वाद् **अव्ययः** व्यय-रहितः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 While existing in the body, It is 'immutable', i.e., It is not liable to decay as It is 'without a beginning,' i.e., never created at any point of time.
@@ -73,6 +76,7 @@ While existing in the body, It is 'immutable', i.e., It is not liable to decay a
 देह-स्वभावैर् न लिप्यते; न बध्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Because It is 'free from Gunas,' being devoid of Sattva and other Gunas of Prakrti, It neither acts nor gets tainted; It is not tainted by the alities of the body.
@@ -93,6 +97,7 @@ Because It is 'free from Gunas,' being devoid of Sattva and other Gunas of Prakr
 यद्यपि निर्गुणत्वान् न करोति, नित्य-संयुक्तो देह-स्वभावैः कथं न लिप्यत इत्य् अत्राह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Granted that the self being without Gunas, does not act; but how is it possible that the Atman is not tainted by Its constant association with the alities of the body; To this, Sri Krsna replies:
@@ -102,7 +107,28 @@ Granted that the self being without Gunas, does not act; but how is it possible 
 
 <details><summary>Govindacharya</summary>
 
-'As, being subtle, the all-pervading ākāṣa (space) is soiled not, so is ātma tainted not, though everywhere present in body.'
+‘When he percieves the diversity of existence centred in the unity; that from thence (unity) alone is expansion, then doth he attain to brahma (soul).’
+
+Diversity (pṛithag-bhāva) is the diversity such as being deva, being man, being short, being tall etc., seen in the variety of existences such as deva and the rest,—existences constituted of the dual principles of prakṛiti (matter-stuff) and purusha (spirit-stuff)
+
+Eka-stham = centred in the unity = the unic principle (=eka-tatva) = the matter-stuff not the soul-stuff.
+
+Expansion (vistāra) is the multiplication of differentiated existences to run on in successive form-manifestations such as children, grand-children etc., all emanating from that unic matter-principle. Whoso thus perceives that all differences have their origin in matter, (not ātma), attains to brahma, i. e., realizes ātma in its state of infinitely expanded consciousness.
+
+This exalted ātma (=param-ātma) has now been defined as of a nature distinct from that of the body.
+
+Though stationed in the body, ātma is inexhaustible or devoid of exhaustion (=perishment) inasmuch as it did not begin (at any point of time). (The meaning is that infinite in time means infinite in nature).
+
+Quality-less=Destitute of satva and other qualities.
+
+And therefore acts not and is tainted not i. e., is not affected by the properties of the body.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Arjuna, Kunthi’s son) Paramaathma – Bhagavaan Sri-Krishna (superior to and Master of both the Chethana Souls and Achethana PrakRuthi), even though residing in all the beings (as Antharaathma), is Immutable (Avyaya), without a beginning (anaadhi) and being devoid of any and all GuNa-s (like Sathva, Rajas, Thamas), and He neither does anything nor gets tainted, by being in the body.
+
+(Bhagavaan Sri-Krishna, being Supreme, the ruler, is Immutable - means not liable to any kind of decay or death. Devoid of GuNa-s means, is of the form of Pure Knowledge and Bliss – Jnaana-Aanandha-maya-dheva. Not having any of the Sathva, Rajas and Thamo GuNa-s because the GuNa-s belong to PrakRuthi. Anaadhithvaath means never created at any point of time, without a beginning and it also means without an end).
 </details>
 </details>
 
@@ -115,353 +141,377 @@ Granted that the self being without Gunas, does not act; but how is it possible 
 
 ॥13.32॥ --,**अनादित्वात्** अनादेर् भावो ऽनादित्वम्;  
 आदिः कारणम्;  
-तद् यस्य नास्ति तद् अनादि।  
-
-यद् ध्य् आदिमत्  
-तत् स्वेनात्मना व्येति।  
-अयं त्व् अनादित्वान् निरवयव इति कृत्वा  
-न व्येति। 
-
-तथा **निर्गुणत्वात्।**  
-सगुणो हि गुण-व्ययाद् व्येति,  
-अयं तु निर्गुणत्वाच् च न व्येतीति  
-**परमात्मा ऽयम् अव्ययः** नास्य व्ययो विद्यत इत्यव्ययः। 
-
-<details><summary>विश्वास-टिप्पनी</summary>
-
-अत्रापि 
-
-> **निर्गुणं** सत्त्व-रजस्तमांसि गुणाः तैर् वर्जितं तत् ज्ञेयम्
-
-इत्येव सङ्गच्छते?? 
-</details>
-
-यत एवम् अतो **शरीरस्थो ऽपि;**  
-शरीरेष्वात्मन उपलब्धिर् भवतीति शरीरस्थ उच्यते  
-तथापि **न करोति।**  
-
-तद्-अकरणाद् एव  
-तत्-फलेन न लिप्यते।  
-यो हि कर्ता स कर्म-फलेन लिप्यते।  
-अयं त्वकर्तातो न फलेन **लिप्यते** इत्य् अर्थः॥ 
-
-> कः पुनर् देहेषु करोति लिप्यते च?  
-यदि तावद् अन्यो देही करोति लिप्यते च;  
-तत इदम् अनुपपन्नम् उक्तं क्षेत्रज्ञेश्वरैकत्वं -  
-"क्षेत्र-ज्ञं चापि मां विद्धि" (गीता 13।2)  
-इत्यादि। 
->
-> अथ नास्तीश्वराद् अन्यो देही;  
-कः करोति लिप्यते चेति वाच्यम्,  
-परो वा नास्तीति।  
-
-सर्वथा दुर्विज्ञेयं दुर्वाच्यं चेति भगवत्-प्रोक्तम् औपनिषदं  
-दर्शनं परित्यक्तं वैशेषिकैः साङ्ख्यार्हत-बौद्धैश् च।  
-तत्रायं परिहारो भगवता स्वेनैवोक्तः  
-"स्वभावस् तु प्रवर्तते" (गीता 5।14) इति।  
-अविद्या-मात्र-स्वभावो हि करोति लिप्यत इति व्यवहारो भवति;  
-न तु परमार्थत एकस्मिन् परमात्मनि तद् अस्ति।  
-
-अत एतस्मिन् परमार्थ-साङ्ख्य-दर्शने स्थितानां  
-ज्ञान-निष्ठानां परम-हंस-परिव्राजकानां  
-तिरस्कृताविद्या-व्यवहाराणां  
-कर्माधिकारो नास्तीति  
-तत्र तत्र दर्शितं भगवता॥  
-
-किम् इव न करोति न लिप्यत इत्य्-अत्र दृष्टान्तम् आह --,
-</details>
+तद् यस्य नास्ति तद् अनादि।   
+ यद् ध्य् आदिमत्  
+तत् स्वेनात्मना व्येति।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.32॥ --,**अनादित्वात्** अनादेर् भावोऽनादित्वम्;  
-आदिः कारणम्;  
-तद् यस्य नास्ति तद् अनादि।  
-
-यद् ध्य् आदिमत्  
-तत् स्वेनात्मना व्येति।  
-अयं त्व् अनादित्वान् निरवयव इति कृत्वा  
-न व्येति। 
-
-तथा **निर्गुणत्वात्।**  
-सगुणो हि गुणव्ययाद् व्येति,  
-अयं तु निर्गुणत्वाच्च न व्येतीति  
-**परमात्मा ऽयम् अव्ययः** नास्य व्ययो विद्यत इत्यव्ययः। 
-
-<details><summary>विश्वास-टिप्पनी</summary>
-
-अत्रापि 
-
-> **निर्गुणं** सत्त्वरजस्तमांसि गुणाः तैर् वर्जितं तत् ज्ञेयम्
-
-इत्येव सङ्गच्छते?? 
-</details>
-
-यत एवमतो **शरीरस्थोऽपि;**  
-शरीरेष्वात्मन उपलब्धिर्भवतीति शरीरस्थ उच्यते  
-तथापि **न करोति।**  
-
-तद्-अकरणाद् एव  
-तत्-फलेन न लिप्यते। यो हि कर्ता स कर्मफलेन लिप्यते।  
-अयं त्वकर्तातो न फलेन **लिप्यते** इत्यर्थः॥ 
-
-> कः पुनर्देहेषु करोति लिप्यते च?  
-यदि तावद् अन्यो देही करोति लिप्यते च;  
-तत इदम् अनुपपन्नम् उक्तं क्षेत्रज्ञेश्वरैकत्वं -  
-"क्षेत्रज्ञं चापि मां विद्धि" (गीता 13।2)  
-इत्यादि। 
->
-> अथ नास्तीश्वराद् अन्यो देही;  
-कः करोति लिप्यते चेति वाच्यम्,  
-परो वा नास्तीति।  
-
-सर्वथा दुर्विज्ञेयं दुर्वाच्यं चेति भगवत्प्रोक्तम् औपनिषदं दर्शनं परित्यक्तं वैशेषिकैः साङ्ख्यार्हत-बौद्धैश् च।  
-तत्रायं परिहारो भगवता स्वेनैवोक्तः  
-"स्वभावस्तु प्रवर्तते" (गीता 5।14) इति।  
-अविद्या-मात्र-स्वभावो हि करोति लिप्यत इति व्यवहारो भवति;  
-न तु परमार्थत एकस्मिन् परमात्मनि तदस्ति।  
-
-अत एतस्मिन् परमार्थ-साङ्ख्य-दर्शने स्थितानां  
-ज्ञान-निष्ठानां परम-हंस-परिव्राजकानां तिरस्कृताविद्या-व्यवहाराणां  
-कर्माधिकारो नास्तीति  
-तत्र तत्र दर्शितं भगवता॥  
-
-किमिव न करोति न लिप्यत इत्यत्र दृष्टान्तम् आह --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.32 Anadivat, being without beginning: Adih means cause; that which
-has no cause is anadih. That which has a cause undergoes loss of its own
-characteristics. But this One, being causeless, has no parts. This being
-so, It does not suffer loss. So also, nirgunatvat, being without
-alities: indeed, It si only something possessing alities that perishes
-owing to the losss of its alities. But this One, being without alities,
-does not perish. Hence, ayam, this; paramatma, supreme Self; is avyayah,
-immutable. It suffers no depletion. Therefore It is immutable. Since
-this is so, therefore, api, although; sarira-sthah, existing in the
-body-since the perception of the Self occurs in the bodies, It is said
-to be 'existing in the body'; even then, It na, does not; karoti, act.
+13.32 Anadivat, being without beginning: Adih means cause; that which has no cause is anadih. That which has a cause undergoes loss of its own characteristics.
 
-From the very fact that It does not act, It na, is not; lipyate,
-affected by the result of any action. For, one who is an agent of action
-becomes affected by its result. But this One is not an agent. Hence It is not affected by any result. This is the meaning. 
-
-Objection: Who is it, again, that acts in the body and becomes affected; On the one hand,
-if there be some embodied being other than the supreme Self who acts and
-becomes affected, then it has been improper to say in, 'And also understand Me to be the Knower of the field,' etc., that the Knower of
-the field and God are one. Again, if there be no embodied being who is different from God, then it has to be stated who is it that acts and gets affected. Or it has to be asserted that the supreme One does not exist. \[If the supreme One also acts like us, then He is no God.\]
-
-Thus, since the Upanisadic philosophy as stated by the Lord is in every way difficult to understand and difficult to explain, it has therefore
-been abandoned by the Vaisesikas, the Sankhyas, the Jainas and the
-Buddhists. Reply: As to that, the following refutation has been stated
-by the Lord Himself in, 'But it is Nature that acts' (5.14). Indeed,
-Nature, which is nothing but ignorance, acts and becomes affected. In
-this way empirical dealing becomes possible; but in reality it does not
-occur in the one supreme Self. It has been accordingly shown by the Lord
-in various places that there is no duty to be performed by those who
-adhere to this philosophy of discriminating knowledge of the supreme
-Reality, who are steadfast in Knowledge, who have spurned actions
-arising out of ignorance, and who are mendicants belonging to the
-highest Order of monks. The Lord cites an illustration to show like what
-It does not act and is not affected:
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.32॥ एक ही आत्मा सब शरीरोंका आत्मा माना जानेसे; उसका उन सबके दोषोंसे
-सम्बन्ध होगा; ऐसी शंका होनेपर यह कहा जाता है --, आदि कारणको कहते हैं;
-जिसका कोई कारण न हो; उसका नाम अनादि है और अनादिके भावका नाम अनादित्व है
-यह परमात्मा अनादि होनेके कारण अव्यय है क्योंकि जो वस्तु आदिमान् होती है;
-वही अपने,स्वरूपसे क्षीण होती है। किंतु यह परमात्मा अनादि है; इसलिये
-अवयवरहित है। अतः इसका क्षय नहीं होता। तथा निर्गुण होनेके कारण भी यह
-अव्यय है क्योंकि जो वस्तु गुणयुक्त होती है; उसका गुणोंके क्षयसे क्षय
-होता है। परंतु यह ( आत्मा ) गुणरहित है; अतः इसका क्षय नहीं होता। सुतरां
-यह परमात्मा अव्यय है; अर्थात् इसका व्यय नहीं होता। ऐसा होनेके कारण यह
-आत्मा शरीरमें स्थित हुआ भीशरीरमें रहता हुआ भी कुछ नहीं करता है; तथा कुछ
-न करनेके कारण ही उसके फलसे भी लिप्त नहीं होता है। आत्माकी शरीरमें
-प्रतीति होती है; इसलिये शरीरमें स्थित कहा जाता है। क्योंकि जो कर्ता होता
-है वही कर्मोंके फलसे लिप्त होता है। परंतु यह अकर्ता है; इसलिये फलसे
-लिप्त नहीं होता; यह अभिप्राय है। पू₀ -- तो फिर शरीरोंमें ऐसा कौन है जो
-कर्म करता है और उसके फलसे लिप्त होता है यदि यह मान लिया जाय कि;
-परमात्मासे भिन्न कोई शरीरी कर्म करता है और उसके फलसे लिप्त होता है तब तो
-क्षेत्रज्ञ भी तू मुझे ही जान इस प्रकार जो क्षेत्रज्ञ और ईश्वरकी एकता कही
-है; वह अयुक्त ठहरेगी। यदि यह माना जाय कि ईश्वरसे पृथक् अन्य कोई शरीरी
-नहीं है तो यह बतलाना चाहिये फिर कौन करता और लिप्त होता है अथवा यह कह
-देना चाहिये कि ( इन सबसे ) पर कोई ईश्वर ही नहीं है। ( बात तो यह है कि )
-भगवान्द्वारा कहा हुआ यह उपनिषद्रूप दर्शन सर्वथा दुर्विज्ञेय और दुर्वाच्य
-है; इसीलिये वैशेषिक; साङ्ख्य; जैन और बौद्धमतावलम्बियोंद्वारा यह छोड़ दिया
-गया है। उ₀ -- इसका उत्तर स्वभाव ही बर्तता है ऐसा कहकर भगवान्ने स्वयं ही
-दे दिया है क्योंकि अविद्यामात्र स्वभाववाला ही करता है; और लिप्त होता है;
-इसीसे यह व्यवहार चल रहा है। वास्तवमें अद्वितीय परमात्मामें वे ( कर्तापन
-और लिप्त होना आदि ) नहीं हैं। सुतरां इस वास्तविक ज्ञानदर्शनमें स्थित हुए
-ज्ञाननिष्ठ; परमहंस परिव्राजक संन्यासियोंका जिन्होंने अविद्याकृत समस्त
-व्यवहारका तिरस्कार कर दिया है; कर्मोंमें अधिकार नहीं है -- यह बात जगहजगह
-भगवान्द्वारा दिखलायी गयी है।
+॥13.32॥ एक ही आत्मा सब शरीरोंका आत्मा माना जानेसे; उसका उन सबके दोषोंसे सम्बन्ध होगा; ऐसी शंका होनेपर यह कहा जाता है --, आदि कारणको कहते हैं; जिसका कोई कारण न हो; उसका नाम अनादि है और अनादिके भावका नाम अनादित्व है यह परमात्मा अनादि होनेके कारण अव्यय है क्योंकि जो वस्तु आदिमान् होती है; वही अपने,स्वरूपसे क्षीण होती है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.31॥ परिपूर्णत्वेन सर्वात्मत्वे प्राप्तमात्मनो देहादि तेन
-कर्तृत्वादिना तद्वत्त्वं दृष्टं हि पवित्रस्यापि
-पञ्चगव्यादेरपवित्रसंसर्गात्तद्दोषेण दुष्टत्वमित्याशङ्कामनूद्योत्तरत्वेन
-श्लोकमवतारयति -- **एकस्येति।** अनादित्वमेव साधयति -- **आदिरिति।** तथापि
-किं स्यादित्याशङ्क्य कार्यत्वकृतव्ययाभावः सिध्यतीत्याह -- **यद्धीति।**
-तथापि गुणापकर्षद्वारको व्ययो भविष्यति नेत्याह -- **तथेति।**
-निरवयवत्वादेव सावयवद्वारकस्य निर्गुणत्वाद्गुणद्वारकस्य च व्ययस्याभावेऽपि
-स्वभावतो व्ययः स्यादित्याशङ्क्याह -- **परमात्मेति।** परमात्मनः स्वतः
-परतो वा व्ययाभावे फलितमाह -- **यत इति।** स्वमहिमप्रतिष्ठस्य कथं
-शरीरस्थत्वं तत्राह -- **शरीरेष्विति।** सर्वगतत्वेन सर्वात्मत्वेन च
-देहादौ स्थितोऽपि स्वतो देहाद्यात्मना वा न करोति कूटस्थत्वाद्देहादेश्च
-कल्पितत्वादित्यर्थः। कर्तृत्वाभावेऽपि भोक्तृत्वं स्यादित्याशङ्क्याह --
-**तदकरणादिति।** तंदेवोपपादयति -- **यो** **हीति।** परस्य कर्तृत्वादेरभावे
-कस्य तदिष्टमिति पृच्छति -- **कः पुनरिति।** परस्मादन्यस्य कस्यचिज्जीवस्य
-कर्तृत्वादीत्याशङ्कामनुवदति -- **यदीति।** तस्मिन्पक्षे प्रक्रमभङ्गः
-स्यादिति दूषयति -- **तत इति।**
-ईश्वरातिरिक्तजीवानङ्गीकारान्नोपक्रमविरोधोऽस्तीति शङ्कते -- **अथेति।**
-तर्हि प्रतीतकर्तृत्वादेरधिकरणं वक्तव्यमिति पूर्ववाद्याह -- **क इति।**
-परस्यैव कर्तृत्वाद्याधारत्वान्नास्ति वक्तव्यमित्याशङ्क्याह -- **परो
-वेति।** नास्तीति वाच्यमिति पूर्वेण संबन्धः। नहि कर्तृत्वादिभाक्त्वे
-परस्यास्मदादिवदीश्वरत्वमिति भावः। परस्यान्यस्य वा कर्तृत्वादावविशिष्टे
-शरीरस्थोऽपीत्यादिश्रुतिमूलमपि ज्ञातुं वक्तुं चाशक्यत्वात्त्याज्यमेवेति
-परीक्षकसंमत्योपसंहरति -- **सर्वथेति।** परस्य
-वस्तुनोऽकर्तुरभोक्तुश्चाविद्यया तदारोपादादेयमेव भगवन्मतमिति परिहरति --
-**तत्रेति।** तमेव परिहारं प्रपञ्चयति -- **अविद्येति।** व्यावहारिके
-कर्तृत्वादाविष्टे पारमार्थिकमेव किं,नेष्यते तत्राह -- **नत्विति।**
-वास्तवकर्तृत्वाद्यभावे लिङ्गमुपन्यस्यति -- **अत इति।**
+॥13.31॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अनादियिऩुडैय पावम् अनादित्तुवम्। ऎदऱ्कु ऒरु कारण मुम् इल्लैयो अदु अनादि। ऎदऱ्कु आदित्तुवम् उळ्ळदो अदऱ्कु तऩ्ऩुडैय स्वरूबत्तिऩ् अऴिवु उण्डागिऱदु। आऩाल् आत्मा अनादियाय् इरुप्पदाल् अदऱ्कु अवयवङ्गळ् इल्लाददिऩाल् अदऱ्कु ऒरुनाळुम् नासम् उण्डागादु।
+
+</details>
+
+</details>
+
+  
+अयं त्व् अनादित्वान् निरवयव इति कृत्वा  
+न व्येति।
+
+तथा **निर्गुणत्वात्।**   
+सगुणो हि गुण-व्ययाद् व्येति,  
+अयं तु निर्गुणत्वाच् च न व्येतीति  
+**परमात्मा ऽयम् अव्ययः** नास्य व्ययो विद्यत इत्यव्ययः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But this One, being causeless, has no parts. This being so, It does not suffer loss. So also, nirgunatvat, being without alities: indeed, It si only something possessing alities that perishes owing to the losss of its alities. But this One, being without alities, does not perish. Hence, ayam, this; paramatma, supreme Self; is avyayah, immutable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किंतु यह परमात्मा अनादि है; इसलिये अवयवरहित है। अतः इसका क्षय नहीं होता। तथा निर्गुण होनेके कारण भी यह अव्यय है क्योंकि जो वस्तु गुणयुक्त होती है; उसका गुणोंके क्षयसे क्षय होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परिपूर्णत्वेन सर्वात्मत्वे प्राप्तमात्मनो देहादि तेन कर्तृत्वादिना तद्वत्त्वं दृष्टं हि पवित्रस्यापि पञ्चगव्यादेरपवित्रसंसर्गात्तद्दोषेण दुष्टत्वमित्याशङ्कामनूद्योत्तरत्वेन श्लोकमवतारयति -- **एकस्येति।** अनादित्वमेव साधयति -- **आदिरिति।** तथापि किं स्यादित्याशङ्क्य कार्यत्वकृतव्ययाभावः सिध्यतीत्याह -- **यद्धीति।** तथापि गुणापकर्षद्वारको व्ययो भविष्यति नेत्याह -- **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सगुणम् उळ्ळदे कुणम्, कुणत्तुडऩ् उडैयदु सगुणम्, कुणम् नासमडैन्दाल् अदुवुम् नासमडैयुम्। इदु (आत्मा) निर् कुणमाय् इरुप्पदाल् नासमडैयादु। इन्द परमात्मा अव्ययम्। अदऱ्कु नासम् इल्लाददाल् अव्ययमागुम्।
+
+</details>
+
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+अत्रापि
+
+> **निर्गुणं** सत्त्व-रजस्तमांसि गुणाः तैर् वर्जितं तत् ज्ञेयम्
+
+इत्येव सङ्गच्छते?? </details>
+
+यत एवम् अतो **शरीरस्थो ऽपि;**  
+शरीरेष्वात्मन उपलब्धिर् भवतीति शरीरस्थ उच्यते  
+तथापि **न करोति।**   
+ तद्-अकरणाद् एव  
+तत्-फलेन न लिप्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु यह ( आत्मा ) गुणरहित है; अतः इसका क्षय नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+निरवयवत्वादेव सावयवद्वारकस्य निर्गुणत्वाद्गुणद्वारकस्य च व्ययस्याभावेऽपि स्वभावतो व्ययः स्यादित्याशङ्क्याह -- **परमात्मेति।** परमात्मनः स्वतः परतो वा व्ययाभावे फलितमाह -- **यत इति।** स्वमहिमप्रतिष्ठस्य कथं शरीरस्थत्वं तत्राह -- **शरीरेष्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इव्वाऱो अदऩाल् सरीरत्तिल् इरुन्दालुम् ऎऩ् पदु सरीरत्तिल् आत्मा पुलप्पडुगिऱदाल् सरीरत्तिल् इरुप्पदागक् कूऱप्पडुगिऱदु। अव्वाऱु इरुन्दालुम् कर्मम् ऒऩ्ऱुम् सॆय्वदिल् लै। आगैयाल् अदऩ् पलऩ् अदै ऒट्टादु।
+
+</details>
+
+</details>
+
+  
+यो हि कर्ता स कर्म-फलेन लिप्यते।   
+अयं त्वकर्तातो न फलेन **लिप्यते** इत्य् अर्थः॥
+
+> कः पुनर् देहेषु करोति लिप्यते च?
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It suffers no depletion. Therefore It is immutable. Since this is so, therefore, api, although; sarira-sthah, existing in the body-since the perception of the Self occurs in the bodies, It is said to be 'existing in the body'; even then, It na, does not; karoti, act.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां यह परमात्मा अव्यय है; अर्थात् इसका व्यय नहीं होता। ऐसा होनेके कारण यह आत्मा शरीरमें स्थित हुआ भीशरीरमें रहता हुआ भी कुछ नहीं करता है; तथा कुछ न करनेके कारण ही उसके फलसे भी लिप्त नहीं होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्वगतत्वेन सर्वात्मत्वेन च देहादौ स्थितोऽपि स्वतो देहाद्यात्मना वा न करोति कूटस्थत्वाद्देहादेश्च कल्पितत्वादित्यर्थः। कर्तृत्वाभावेऽपि भोक्तृत्वं स्यादित्याशङ्क्याह -- **तदकरणादिति।** तंदेवोपपादयति -- **यो** **हीति।** परस्य कर्तृत्वादेरभावे कस्य तदिष्टमिति पृच्छति -- **कः पुनरिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् कर्मम् (कर्त्तावो) सॆय्गिऱाऩो अवऩै कर्मब लऩ् सेरुम्। आऩाल् इन्द आत्मा अगर्त्ता आगैयाल् पलऩ् इवऩै ऒट्टादु।
+
+</details>
+
+</details>
+
+  
+यदि तावद् अन्यो देही करोति लिप्यते च;  
+तत इदम् अनुपपन्नम् उक्तं क्षेत्रज्ञेश्वरैकत्वं -  
+"क्षेत्र-ज्ञं चापि मां विद्धि" (गीता 13।2)  
+इत्यादि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+From the very fact that It does not act, It na, is not; lipyate, affected by the result of any action. For, one who is an agent of action becomes affected by its result. But this One is not an agent.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आत्माकी शरीरमें प्रतीति होती है; इसलिये शरीरमें स्थित कहा जाता है। क्योंकि जो कर्ता होता है वही कर्मोंके फलसे लिप्त होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परस्मादन्यस्य कस्यचिज्जीवस्य कर्तृत्वादीत्याशङ्कामनुवदति -- **यदीति।** तस्मिन्पक्षे प्रक्रमभङ्गः स्यादिति दूषयति -- **तत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् यार् कर्मत्तै सॆय्गिऱार्गळ्? यार् पलऩै अडै किऱार्गळ्? इव्वाऱु ऎडुत्तुक्कॊण्डाल् परमात्मावैत् तविर वेऱु ऎन्द सरीरि कर्मत्तै सॆय्दु पलत्तै अडैगिऱाऩ्। अप् पॊऴुदु (“क्षेत्रक्ञम् साबि माम् वित्ति”) ऎऩ्बदु मुदलियवै कळाल् क्षेत्तिरक्ञऩ्, ईस्वरऩ् ऒऩ्ऱेऒऩ्ऱु ऎऩ्ऱु कूऱियदु पॊरुत्तमऱ्ऱदागुम्।
+
+</details>
+
+</details>
+
+>
+> अथ नास्तीश्वराद् अन्यो देही;  
+कः करोति लिप्यते चेति वाच्यम्,  
+परो वा नास्तीति।
+  
+ सर्वथा दुर्विज्ञेयं दुर्वाच्यं चेति भगवत्-प्रोक्तम् औपनिषदं  
+दर्शनं परित्यक्तं वैशेषिकैः साङ्ख्यार्हत-बौद्धैश् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence It is not affected by any result. This is the meaning. Objection: Who is it, again, that acts in the body and becomes affected; On the one hand, if there be some embodied being other than the supreme Self who acts and becomes affected, then it has been improper to say in, 'And also understand Me to be the Knower of the field,' etc., that the Knower of the field and God are one.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु यह अकर्ता है; इसलिये फलसे लिप्त नहीं होता; यह अभिप्राय है। पू॰ -- तो फिर शरीरोंमें ऐसा कौन है जो कर्म करता है और उसके फलसे लिप्त होता है यदि यह मान लिया जाय कि; परमात्मासे भिन्न कोई शरीरी कर्म करता है और उसके फलसे लिप्त होता है तब तो क्षेत्रज्ञ भी तू मुझे ही जान इस प्रकार जो क्षेत्रज्ञ और ईश्वरकी एकता कही है; वह अयुक्त ठहरेगी।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ईश्वरातिरिक्तजीवानङ्गीकारान्नोपक्रमविरोधोऽस्तीति शङ्कते -- **अथेति।** तर्हि प्रतीतकर्तृत्वादेरधिकरणं वक्तव्यमिति पूर्ववाद्याह -- **क इति।** परस्यैव कर्तृत्वाद्याधारत्वान्नास्ति वक्तव्यमित्याशङ्क्याह -- **परो वेति।** नास्तीति वाच्यमिति पूर्वेण संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ईस्वरऩैक् काट्टिलुम् वेऱु तेहि इल्लैयॆऩिल् यार् कर्मत्तैच् चॆय्गिऱाऩ्? पलऩैयुम् अडैगिऱाऩ् ऎऩ्बदैयुम् कूऱवेण्डुम्। अल्लदु परमात्मा इल्लै ऎऩ्ऱु सॊल्ल वेण्डुम्।
+
+पगवाऩाल् उरैक्कप्पट्ट उबनिषत्रूबमाऩ तर्सऩम् (करुत्तु) ऎव्वगैयालुम् अऱिवदऱ्कु मिक्क कडुमैयाऩदुम्, कूऱ मुडियाददुमागुम् ऎऩ्ऱु वैसेषिगर्गळालुम्, साङ्गियर्गळा लुम्, आर्हदर्गळालुम्, पौत्तर्गळालुम् तळ्ळप्पट्टदागुम्।
+
+</details>
+
+</details>
+
+  
+तत्रायं परिहारो भगवता स्वेनैवोक्तः  
+"स्वभावस् तु प्रवर्तते" (गीता 5।14) इति।   
+अविद्या-मात्र-स्वभावो हि करोति लिप्यत इति व्यवहारो भवति;  
+न तु परमार्थत एकस्मिन् परमात्मनि तद् अस्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, if there be no embodied being who is different from God, then it has to be stated who is it that acts and gets affected. Or it has to be asserted that the supreme One does not exist. \[If the supreme One also acts like us, then He is no God.\]
+
+Thus, since the Upanisadic philosophy as stated by the Lord is in every way difficult to understand and difficult to explain, it has therefore been abandoned by the Vaisesikas, the Sankhyas, the Jainas and the Buddhists. Reply: As to that, the following refutation has been stated by the Lord Himself in, 'But it is Nature that acts' (5.14).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदि यह माना जाय कि ईश्वरसे पृथक् अन्य कोई शरीरी नहीं है तो यह बतलाना चाहिये फिर कौन करता और लिप्त होता है अथवा यह कह देना चाहिये कि ( इन सबसे ) पर कोई ईश्वर ही नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नहि कर्तृत्वादिभाक्त्वे परस्यास्मदादिवदीश्वरत्वमिति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गु पगवाऩ् सुयमागवे "स्वबावस्तु पिरवर्त्तदे" = स्वबावमागवे कर्मम् सॆय्गिऱार्गळ्) ऎऩ्ऱु कूऱि इरुक्किऱार्। अवित्यै मात्तिर स्वबावत्तिऩालेये सॆय्गिऱाऩ् पऱ्ऱुगिऱदु ऎऩ्ऱ वियवहारङ्गळ् एऱ्पडुगिऩ्ऱऩ। आऩाल् उण्मैयिल् अत्विदीयमाऩ परमात्माविऩिडत्तिल् इल्लै।
+
+</details>
+
+</details>
+
+  
+ अत एतस्मिन् परमार्थ-साङ्ख्य-दर्शने स्थितानां  
+ज्ञान-निष्ठानां परम-हंस-परिव्राजकानां  
+तिरस्कृताविद्या-व्यवहाराणां  
+कर्माधिकारो नास्तीति  
+तत्र तत्र दर्शितं भगवता॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, Nature, which is nothing but ignorance, acts and becomes affected. In this way empirical dealing becomes possible; but in reality it does not occur in the one supreme Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( बात तो यह है कि ) भगवान्द्वारा कहा हुआ यह उपनिषद्रूप दर्शन सर्वथा दुर्विज्ञेय और दुर्वाच्य है; इसीलिये वैशेषिक; साङ्ख्य; जैन और बौद्धमतावलम्बियोंद्वारा यह छोड़ दिया गया है। उ॰ -- इसका उत्तर स्वभाव ही बर्तता है ऐसा कहकर भगवान्ने स्वयं ही दे दिया है क्योंकि अविद्यामात्र स्वभाववाला ही करता है; और लिप्त होता है; इसीसे यह व्यवहार चल रहा है। वास्तवमें अद्वितीय परमात्मामें वे ( कर्तापन और लिप्त होना आदि ) नहीं हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परस्यान्यस्य वा कर्तृत्वादावविशिष्टे शरीरस्थोऽपीत्यादिश्रुतिमूलमपि ज्ञातुं वक्तुं चाशक्यत्वात्त्याज्यमेवेति परीक्षकसंमत्योपसंहरति -- **सर्वथेति।** परस्य वस्तुनोऽकर्तुरभोक्तुश्चाविद्यया तदारोपादादेयमेव भगवन्मतमिति परिहरति -- **तत्रेति।** तमेव परिहारं प्रपञ्चयति -- **अविद्येति।** व्यावहारिके कर्तृत्वादाविष्टे पारमार्थिकमेव किं,नेष्यते तत्राह -- **नत्विति।** वास्तवकर्तृत्वाद्यभावे लिङ्गमुपन्यस्यति -- **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् अत्विदीयमाऩ उण्मैयाऩ साङ्गिय तर्सऩत् तिल् निलैत्तिरुक्कुम् ञाऩनिष्ट्टर्गळागिय परमहंस परिव्रा जगर्गळुक्कु (सन्नियासिगळुक्कु) अवित्यैयिऩाल् उण्डाऩ वियवहारङ्गळै तिरस्कारम् (तियागम्) सॆय्ददिऩाल् अवर्ग ळुक्कु कर्मत्तिल् अदिगारम् इल्लै ऎऩ्बदै पगवाऩाल् अङ्गु अङ्गु ऎडुत्तु काट्टप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+ किम् इव न करोति न लिप्यत इत्य्-अत्र दृष्टान्तम् आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It has been accordingly shown by the Lord in various places that there is no duty to be performed by those who adhere to this philosophy of discriminating knowledge of the supreme Reality, who are steadfast in Knowledge, who have spurned actions arising out of ignorance, and who are mendicants belonging to the highest Order of monks. The Lord cites an illustration to show like what It does not act and is not affected:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां इस वास्तविक ज्ञानदर्शनमें स्थित हुए ज्ञाननिष्ठ; परमहंस परिव्राजक संन्यासियोंका जिन्होंने अविद्याकृत समस्त व्यवहारका तिरस्कार कर दिया है; कर्मोंमें अधिकार नहीं है -- यह बात जगहजगह भगवान्द्वारा दिखलायी गयी है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदैप् पोल् सॆय्वदिल्लै, पऱ्ऱुवदु इल्लै ऎऩ्बदै इङ्गु तिरुष्टान्दत्तुडऩ् कूऱुगिऱार्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.32॥ नन्व् आत्मनो विभुत्वेन रूपेण कर्तृत्वं मास्वीकारि
-देहाद्य्-अवच्छिन्ने न तु रूपेण तद् वक्तव्यम्  
-अन्यथानुभव-विरोधाद् इत्याशङ्क्याह --
-**अनादित्वाद् इति।** अयं सर्वेषां प्राणिनां नित्यापरोक्षः परमो
-देहादिभ्यो ऽपरमेभ्य आत्मभ्यो ऽन्यः कोश-पञ्चकातीत आत्मा परमात्मा।  
-अव्ययः न
-व्येति परिच्छिद्यते देशतः कालतो वस्तुतश् चेत्यव्ययः।  
-अव्ययत्वे हेतुः --
-**अनादित्वाद् इति।** यद् धि आदिमदाकाशादि तद् व्येति न त्वयं व्येति
-अनादित्वात्।  
-नन्व् अनादि-भावस्यानन्त्य-नियमेनात्मनः कालतः परिच्छेदो मास् तु।
-तथा देशतः परिच्छिन्नस्य नाशावश्यं-भावाद् अनादित्वायोगाच् च देशतो ऽपि परिच्छेदो
-ब्रह्मणो मास् तु।  
+॥13.32॥ नन्व् आत्मनो विभुत्वेन रूपेण कर्तृत्वं मास्वीकारि देहाद्य्-अवच्छिन्ने न तु रूपेण तद् वक्तव्यम्  
+अन्यथानुभव-विरोधाद् इत्याशङ्क्याह -- **अनादित्वाद् इति।** अयं सर्वेषां प्राणिनां नित्यापरोक्षः परमो देहादिभ्यो ऽपरमेभ्य आत्मभ्यो ऽन्यः कोश-पञ्चकातीत आत्मा परमात्मा।  
+अव्ययः न व्येति परिच्छिद्यते देशतः कालतो वस्तुतश् चेत्यव्ययः।  
+अव्ययत्वे हेतुः -- **अनादित्वाद् इति।** यद् धि आदिमदाकाशादि तद् व्येति न त्वयं व्येति अनादित्वात्।  
+नन्व् अनादि-भावस्यानन्त्य-नियमेनात्मनः कालतः परिच्छेदो मास् तु। तथा देशतः परिच्छिन्नस्य नाशावश्यं-भावाद् अनादित्वायोगाच् च देशतो ऽपि परिच्छेदो ब्रह्मणो मास् तु।  
 ननु परमाणुवद्भ-विष्यतीतिचेन्न।  
-दशदिग्-अवच्छेद्य-प्रदेश-भेदवतो
-द्रव्यस्य निरवयवत्व-रूपाणुत्वासिद्धेः।  
-नहि परमाणोः पूर्वदिगवच्छिन्नो भागः
-पश्चिमया व्यवच्छेत्तुं शक्यते अनुभव-विरोधात्।  
-देशतः परिच्छेदाभावाद् एव
-सजातीय-विजातीयवस्तु-सद्भाव-कृतः,परिच्छेदो ऽपि मास् तु तथापि
-विचित्र-शक्ति-युक्तस्याभिनव-प्रपञ्च-रचनापटीयसः परस्य
-सर्वेश्वरत्व–सर्वज्ञत्वादि-गुण-युक्तस्य स्व-गत-भेदो ऽवश्यंभावी।
-स्व-शक्तिमायावच्छिन्नेन रूपेण जगत्-कर्तृत्वं
-देहावच्छेदेनाग्रिहोत्रादि-कर्तृत्वं चावश्यं वक्तव्यम् इत्याशङ्क्याह --
-**निर्गुणत्वाद् इति।** यो हि गुण-वानाकाशादिः सं संयोगं विभागं वोपाधिं
-प्राप्य स्व-गुणं शब्दम् आविष्करोति  
-न तु स्वस्मिन्नसन्तं स्पर्शं
-केनचिद् अप्य् उपाधिना दर्शयितुम् ईष्टे।  
-एवं आत्मा सर्व-गुण-हीनः सत्य् अप्य् अवच्छेदलाभे
-कर्तृत्वादिकं गुणमाविष्कर्तुं न समर्थ इति।  
-फलितम् आह -- **शरीरस्थो ऽपीति।**
-स्पष्टार्थम् एतत्।
+दशदिग्-अवच्छेद्य-प्रदेश-भेदवतो द्रव्यस्य निरवयवत्व-रूपाणुत्वासिद्धेः।  
+नहि परमाणोः पूर्वदिगवच्छिन्नो भागः पश्चिमया व्यवच्छेत्तुं शक्यते अनुभव-विरोधात्।  
+देशतः परिच्छेदाभावाद् एव सजातीय-विजातीयवस्तु-सद्भाव-कृतः,परिच्छेदो ऽपि मास् तु तथापि विचित्र-शक्ति-युक्तस्याभिनव-प्रपञ्च-रचनापटीयसः परस्य सर्वेश्वरत्व–सर्वज्ञत्वादि-गुण-युक्तस्य स्व-गत-भेदो ऽवश्यंभावी। स्व-शक्तिमायावच्छिन्नेन रूपेण जगत्-कर्तृत्वं देहावच्छेदेनाग्रिहोत्रादि-कर्तृत्वं चावश्यं वक्तव्यम् इत्याशङ्क्याह -- **निर्गुणत्वाद् इति।** यो हि गुण-वानाकाशादिः सं संयोगं विभागं वोपाधिं प्राप्य स्व-गुणं शब्दम् आविष्करोति  
+न तु स्वस्मिन्नसन्तं स्पर्शं केनचिद् अप्य् उपाधिना दर्शयितुम् ईष्टे।  
+एवं आत्मा सर्व-गुण-हीनः सत्य् अप्य् अवच्छेदलाभे कर्तृत्वादिकं गुणमाविष्कर्तुं न समर्थ इति।  
+फलितम् आह -- **शरीरस्थो ऽपीति।** स्पष्टार्थम् एतत्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥13.32॥ नन्व् एकस्यात्मनः सर्वत्र समवस्थितत्वेन
-देहादि-गत-कर्तृत्वादिमत्त्वं प्राप्तं पवित्रस्यापि गङ्गाजलादेः
-अपवित्र-प्राण्युतरान्तर-दोषेण दोषवक्त्ववदिति तत्राह -- अनादित्वादीति।  
-अयं
-परमात्माव्ययो ऽपक्षय-रहितः कूटस्थ इत्य् अर्थः।  
-तत्र,व्ययस् त्रि-विधः स्वभावतो
-वा; अवयवद् वारको वा गुणाद् वारको वा।  
-स्वतस् तु पर-ब्रह्मणो न संभवतीति
-कथयितुं परमात्मेत्युक्तम्।  
+॥13.32॥ नन्व् एकस्यात्मनः सर्वत्र समवस्थितत्वेन देहादि-गत-कर्तृत्वादिमत्त्वं प्राप्तं पवित्रस्यापि गङ्गाजलादेः अपवित्र-प्राण्युतरान्तर-दोषेण दोषवक्त्ववदिति तत्राह -- अनादित्वादीति।  
+अयं परमात्माव्ययो ऽपक्षय-रहितः कूटस्थ इत्य् अर्थः।  
+तत्र,व्ययस् त्रि-विधः स्वभावतो वा; अवयवद् वारको वा गुणाद् वारको वा।  
+स्वतस् तु पर-ब्रह्मणो न संभवतीति कथयितुं परमात्मेत्युक्तम्।  
 द्वितीयासंभवे हेतुम् आह -- अनादित्वाद् इति।  
-आदिः
-कारणं नास्ति तद् अनादि।  
-घटादेर् आदिमत्त्वेन सावयवत्वाद्य्वयो दृष्टः;
-आत्मनस्तवनादित्वेन निरवयवत्वाद् अवयवद् वारको व्ययो न संभवतीत्यर्थः।  
-तृतीयं
-निराकरोति -- निर्गुणत्वाद् इति।  
-तथा सगुणो गुण-व्ययाद्य्वेति अयं तु
-निर्गुणत्वान्न व्येति।  
+आदिः कारणं नास्ति तद् अनादि।  
+घटादेर् आदिमत्त्वेन सावयवत्वाद्य्वयो दृष्टः; आत्मनस्तवनादित्वेन निरवयवत्वाद् अवयवद् वारको व्ययो न संभवतीत्यर्थः।  
+तृतीयं निराकरोति -- निर्गुणत्वाद् इति।  
+तथा सगुणो गुण-व्ययाद्य्वेति अयं तु निर्गुणत्वान्न व्येति।  
 गुण-द्वारको ऽस्य व्ययो न संभवतीत्यर्थः।  
-यत एवम् अतः
-शरीरस्थोपि शरीरेष्वात्मन उपलब्धि-धर्मवतीति शरीरस्थ उच्यते।  
-सर्वगतत्वेन
-सर्वात्मत्वेन च देहादौ स्थितो ऽपि स्वतो देहात्मना वा न करोति
-कूट-स्थात्वाद्देहादेश् च तस्मिन् कल्पितत्वादित्यर्थः।  
-कर्तृत्वाभावाद् एव
-कर्म-फलेन न लिप्यते।  
-कुन्त्य्-उत्पन्न-शरीर-स्थस्यापि तव कर्तृत्वं लेपश् च
-नास्तीति संबोध-नाशयः।  
-ननु एवं यः शरीरस्थः करोति लिप्यते च स कः
-किम् उक्त-लक्षणादकर्तुरलिप्ताद् आत्मनो ऽन्यः किंचा ऽनन्यः।  
-नाद्यः तत्त्वम् असि;
-क्षेत्रज्ञं चापि मां विद्धीति
-क्षेत्रज्ञेश्वरैकत्व-प्रतिपादनानुपप्ति-प्रसङ्गात्।  
-द्वितीये परमात्मनः
-कर्तत्वाद्य्-अभावेन प्रतीयमानस्य कर्तृत्वादेर् अधिकरणं वाच्यम्।  
-तथाच सर्वथेदं
-दुरुपपादमितिचेन्न।  
-स्वभावस् तु प्रवर्तत इत्य् अविद्या-मात्र-स्वभावो हि करोति
-लिप्यत इति व्यवहार-दशायामाविद्यकस्य कर्तृत्वादेर् भगवतैव निरुपितत्वात्।
-एवंच प्रत्यगभिन्ने ब्रह्मण्याविधकं कर्तृत्वादि न पारमार्थिकम् इति भगवता
-प्रोक्ते औपनिषदे परमार्थ-साङ्ख्य-दर्शने दुर्विज्ञयत्वात्
-साङ्ख्यवैसेषिकादिभि-भ्रान्तिजन्यय  
-पूर्वोक्त-शङ्क्या परित्यक्ते स्थितानां
-ज्ञान-निष्ठानाम् अविद्या-परिकल्पित-कर्तृत्वाद्य्-अपगमेन मोक्ष-प्राप्तिः
-नत्वन्यस्मिन् शुक्तिर् उप्य-कल्पे  
+यत एवम् अतः शरीरस्थोपि शरीरेष्वात्मन उपलब्धि-धर्मवतीति शरीरस्थ उच्यते।  
+सर्वगतत्वेन सर्वात्मत्वेन च देहादौ स्थितो ऽपि स्वतो देहात्मना वा न करोति कूट-स्थात्वाद्देहादेश् च तस्मिन् कल्पितत्वादित्यर्थः।  
+कर्तृत्वाभावाद् एव कर्म-फलेन न लिप्यते।  
+कुन्त्य्-उत्पन्न-शरीर-स्थस्यापि तव कर्तृत्वं लेपश् च नास्तीति संबोध-नाशयः।  
+ननु एवं यः शरीरस्थः करोति लिप्यते च स कः किम् उक्त-लक्षणादकर्तुरलिप्ताद् आत्मनो ऽन्यः किंचा ऽनन्यः।  
+नाद्यः तत्त्वम् असि; क्षेत्रज्ञं चापि मां विद्धीति क्षेत्रज्ञेश्वरैकत्व-प्रतिपादनानुपप्ति-प्रसङ्गात्।  
+द्वितीये परमात्मनः कर्तत्वाद्य्-अभावेन प्रतीयमानस्य कर्तृत्वादेर् अधिकरणं वाच्यम्।  
+तथाच सर्वथेदं दुरुपपादमितिचेन्न।  
+स्वभावस् तु प्रवर्तत इत्य् अविद्या-मात्र-स्वभावो हि करोति लिप्यत इति व्यवहार-दशायामाविद्यकस्य कर्तृत्वादेर् भगवतैव निरुपितत्वात्। एवंच प्रत्यगभिन्ने ब्रह्मण्याविधकं कर्तृत्वादि न पारमार्थिकम् इति भगवता प्रोक्ते औपनिषदे परमार्थ-साङ्ख्य-दर्शने दुर्विज्ञयत्वात् साङ्ख्यवैसेषिकादिभि-भ्रान्तिजन्यय  
+पूर्वोक्त-शङ्क्या परित्यक्ते स्थितानां ज्ञान-निष्ठानाम् अविद्या-परिकल्पित-कर्तृत्वाद्य्-अपगमेन मोक्ष-प्राप्तिः नत्वन्यस्मिन् शुक्तिर् उप्य-कल्पे  
 साङ्ख्यादि-परिकल्पितते निष्टावताम् इति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.32॥ आत्मनः स्वतो ऽकर्तृत्वे ऽपि शरीर-संबन्धाद् औपाधिकं कर्तृत्वं
-स्याद् इत्य् आशङ्कामपानुदन् यः पश्यति तथात्मानमकर्तारं स
-पश्यतीत्येतद्-विवृणोति -- अनादित्वाद् इति।  
-अयम् अपरोक्षः परमात्मा
-परमेश्वराभिन्नः प्रत्यगात्मा अव्ययो न व्येतीत्यव्ययः।  
-सर्व-विकार-शून्य
-इत्य् अर्थः।  
-तत्र व्ययो द्विधा धर्मिणः स्वरूपस्यैवोत्पत्तिमत्तया वा;
-धर्मिस्वरूपस्यानुत्पाद्यत्वे ऽपि धर्माणामेवोत्पत्त्यादिमत्तया वा;
-तत्राद्यम् अपाकरोति -- अनादित्वाद् इति।  
+॥13.32॥ आत्मनः स्वतो ऽकर्तृत्वे ऽपि शरीर-संबन्धाद् औपाधिकं कर्तृत्वं स्याद् इत्य् आशङ्कामपानुदन् यः पश्यति तथात्मानमकर्तारं स पश्यतीत्येतद्-विवृणोति -- अनादित्वाद् इति।  
+अयम् अपरोक्षः परमात्मा परमेश्वराभिन्नः प्रत्यगात्मा अव्ययो न व्येतीत्यव्ययः।  
+सर्व-विकार-शून्य इत्य् अर्थः।  
+तत्र व्ययो द्विधा धर्मिणः स्वरूपस्यैवोत्पत्तिमत्तया वा; धर्मिस्वरूपस्यानुत्पाद्यत्वे ऽपि धर्माणामेवोत्पत्त्यादिमत्तया वा; तत्राद्यम् अपाकरोति -- अनादित्वाद् इति।  
 आदिः प्राग् असत्त्वावस्था।  
-सा नास्ति
-सर्वदा सत आत्मनः अतस् तस्य कारणाभावाज्जन्माभावः।  
-नह्य् अनादेर् जन्म संभवति।
-तद् अभावे च तद् उत्तर-भाविनो भाव-विकारा न संभवन्त्य् एव।  
-अतो न स्वरूपेण
-व्येतीत्यर्थः।  
-द्वितीयं निराकरोति -- निर्गुणत्वाद् इति।
-निर्धर्मकत्वादित्यर्थः।  
-नहि धर्मिणम् अधिकृत्य कश्चिद् धर्म उपैत्यपैति वा
-धर्मधर्मिणोस् तादात्म्यात्।  
-,अयं तु निर्धर्मको ऽतो न धर्म-द्वारापि
-व्येतीत्यर्थः।  
-अविनाशी वा अरेयमात्मा ऽनुच्छित्ति-धर्मा इति श्रुतेः।
-यस्माद् एष,जायते ऽस्ति वर्धते विपरिणमते ऽपक्षीयते विनश्यतीत्येवं
-षड्भाव–विकार-शून्यः आध्यासिकेन संबन्धेन शरीरस्थोपि तस्मिन् कुर्वत्ययम् आत्मा
-न करोति।  
-यथाध्यासिकेन संबन्धेन जलस्थः सविता तस्मिंश्चलत्य् अपि न चलत्य् एव
-तद्वत्।  
-यतो न करोति किंचिद् अपि कर्म अतः केनापि कर्म-फलेन न लिप्यते यो हि
-यत्-कर्मकरोति स तत्-फलेन लिप्यते न त्वयम्।  
+सा नास्ति सर्वदा सत आत्मनः अतस् तस्य कारणाभावाज्जन्माभावः।  
+नह्य् अनादेर् जन्म संभवति। तद् अभावे च तद् उत्तर-भाविनो भाव-विकारा न संभवन्त्य् एव।  
+अतो न स्वरूपेण व्येतीत्यर्थः।  
+द्वितीयं निराकरोति -- निर्गुणत्वाद् इति। निर्धर्मकत्वादित्यर्थः।  
+नहि धर्मिणम् अधिकृत्य कश्चिद् धर्म उपैत्यपैति वा धर्मधर्मिणोस् तादात्म्यात्।  
+,अयं तु निर्धर्मको ऽतो न धर्म-द्वारापि व्येतीत्यर्थः।  
+अविनाशी वा अरेयमात्मा ऽनुच्छित्ति-धर्मा इति श्रुतेः। यस्माद् एष,जायते ऽस्ति वर्धते विपरिणमते ऽपक्षीयते विनश्यतीत्येवं षड्भाव–विकार-शून्यः आध्यासिकेन संबन्धेन शरीरस्थोपि तस्मिन् कुर्वत्ययम् आत्मा न करोति।  
+यथाध्यासिकेन संबन्धेन जलस्थः सविता तस्मिंश्चलत्य् अपि न चलत्य् एव तद्वत्।  
+यतो न करोति किंचिद् अपि कर्म अतः केनापि कर्म-फलेन न लिप्यते यो हि यत्-कर्मकरोति स तत्-फलेन लिप्यते न त्वयम्।  
 अकर्तृत्वादित्यर्थः।  
-इच्छा
-द्वेषः सुखं दुःखमित्यादीनां क्षेत्र-धर्मत्व-कथनात् प्रकृत्यैव च कर्माणि
-क्रियमाणानीति माया-कार्यत्व-व्यपदेशाच् च।  
-अतएव परमार्थ-दर्शिनां
-सर्व-कर्माधिकार-निवृत्तिर् इति प्राग् व्याख्यातम्।  
-एतेनात्मनो
-निर्धर्मकत्व–कथनात्स्व-गतभेदोपि निरस्तः।  
-प्रकृत्यैव च कर्माणीत्यत्र
-सजातीय-भेदो निवारितः; यदा भूत-पृथग्-भावमित्यत्र विजातीय-भेदः;
-अनादित्वान्निर्गुणत्वादित्यत्र स्व-गतो भेद इत्य् अद्वितीयं ब्रह्मैवात्मेति
-सिद्धम्।
+इच्छा द्वेषः सुखं दुःखमित्यादीनां क्षेत्र-धर्मत्व-कथनात् प्रकृत्यैव च कर्माणि क्रियमाणानीति माया-कार्यत्व-व्यपदेशाच् च।  
+अतएव परमार्थ-दर्शिनां सर्व-कर्माधिकार-निवृत्तिर् इति प्राग् व्याख्यातम्।  
+एतेनात्मनो निर्धर्मकत्व–कथनात्स्व-गतभेदोपि निरस्तः।  
+प्रकृत्यैव च कर्माणीत्यत्र सजातीय-भेदो निवारितः; यदा भूत-पृथग्-भावमित्यत्र विजातीय-भेदः; अनादित्वान्निर्गुणत्वादित्यत्र स्व-गतो भेद इत्य् अद्वितीयं ब्रह्मैवात्मेति सिद्धम्।
 </details>
 
 <details><summary>रामरायः - ३२</summary>
@@ -509,7 +559,21 @@ It does not act and is not affected:
 
 <details><summary>Mahadeva Sastri</summary>
 
-As the all-pervading âkâsa is, from its subtletyfootnote{Because âkàsa is so subtle that it pervades all without obstruction, it is not at all affected by mire, etc., which it pervades.—A.}, never soiled, so the Self seated in the body everywhere is not soiled.
+Having no beginning, having no qualities, this Supreme Self, imperishable, though dwelling in the body, O son of Kuntî, neither acts nor is tainted.
+
+If the one Self be the Self in all the bodies, then He must be necessarily affected by their defects. To avoid this conclusion it is said:
+
+The Self has no beginning, no cause. That which has a cause perishes by itself, whereas This(Self) does not perish, because, as having no cause, He is without parts. Further, He does not perish because He is without qualities; for that which has qualities perishes by loss of qualities; whereas the Self does not perish, because He is devoid of qualities. Thus the Supreme Self is imperishable. He suffers no destruction. Therefore, though dwelling in the body,—the Self is said to dwell in the body because the Self is manifested in the body,—yet He does not act. Because He does not act, He is not affected by the results of acts. The meaning is this:—He that is an agent is affected by the fruit of the act; but this (the Self) is a non-agent and is therefore not tainted by the fruit of action.
+
+(Objection):—Who, then, in the bodies acts and is tainted? If, on the one hand, an embodied self, distinct from the Supreme Self, acts and is tainted, then the identity of Kshetrajña with the Ísvara spoken of in such places as xiii. 2 would be inexplicable. If, on the other hand, there be no embodied self distinct from the Ísvara, then tell me who acts and is tainted: or say that the Ísvara is not Supreme.[^ms_13_32_1] On the ground that the doctrine of the Upanishads taught by the Lord is thus in every way difficult to understand and difficult to explain, it has been abandoned by the Vaiseshikas, as well as by the Sánkhyas, the Árhatas, and the Buddhists.
+
+[^ms_13_32_1]: If the Isvara be the doer and enjoyer, He is no longer the Isvara, any more than ourselves.—A.
+
+(Answer):—As regards this objection, the following answer[^ms_13_32_2] has been afforded by the Lord Himself.—"It is Nature that acts" (xiii. 2). The idea that there is one who acts and is tainted is a mere illusion (avidyâ) and nothing else. Action does not really exist in the Supreme Self. It has, for this very reason, been pointed out by the Lord here and there that there is no necessity of performing works (karma) for those devotees of Wisdom, for the order of Paramahamsa-Parivrâjakas, who adhere to this doctrine of Supreme Truth (Paramàrtha-Sánkhya-darsana) and have risen above avidyá and vyavahàra, nescience and all experience (due to avidyá).
+
+[^ms_13_32_2]: The answer is this: The Supreme is in reality neither the doer nor the enjoyer. Agency and enjoyment are attributed to Him by avidyà. Therefore the Lord's teaching should be accepted as true.—A.
+
+Like what does He not act, like what is he not tainted?—Here follows the illustration:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -564,6 +628,25 @@ As the all-pervading âkâsa is, from its subtletyfootnote{Because âkàsa is so
 अनादित्वादिति । यद्ध्यादिमत्तत्स्वेनात्मना व्येति सावयवत्वात् । यस्यादिः कारणं नास्ति सो ऽनादिः, तद्भावो ऽनादित्वम्, तस्मादनादित्वात् संभूतिप्रयुक्तव्ययशून्य इत्यर्थः । सगुणं वस्तु गुणव्ययाद्व्येति । अयं तु निर्गुणत्वात् न व्येति । स्वतः परतो वा व्ययो ऽस्य न विद्यत इत्यव्ययः । अव्यक्तादिदेहान्तात्परत्वेन विभानात्परमात्मा सर्वगतत्वे ऽप्यात्मनः शरीरेषूपलब्धिर्भवतीति शरीरस्थ इत्युच्यते, तथा ऽपि न करोति किंचिदपि कर्म, कर्माकरणादेव तत्फलेन न लिप्यते । यः करोति स हि कर्मफलेन लिप्यते । यतो ऽयमकर्ता अतो न लिप्यते । क्षीरसुराभाण्डयोः मूर्तद्रव्यत्वेन संश्लेषात् क्षीरस्यापवित्रतोचिता । क्षेत्रक्षेत्रज्ञयोः मूर्तामूर्तत्वेन घटाकाशयोरिव संश्लेषायोगान्नापवित्रताऽवकाश इति भावः । कः पुनरसौ शरीरस्थः कर्म करोति तेन लिप्यत इत्युच्यते । स तावच्छरीरी परस्माद्भिन्नो यदि स्यात्तदा ऽ क्षेत्रज्ञं चापि मां विद्धि ऽ इति क्षेत्रज्ञेश्वरत्वमनुपपन्नम् । यदि क्षेत्रज्ञादन्यः संसारी न स्यात् तदा करोति लिप्यते इत्याद्यनुपपन्नतरं भवेत् । तथा सति करोति लिप्यत इति व्यवहृतिः कथं प्रवर्तत इत्याशङ्कायां पूर्वमेव भगवतोक्तम् ऽ स्वभावस्तु प्रवर्तते ऽ इति । अविद्यामात्रस्वभावः करोति लिप्यत इति व्यवह्रियते, न परमार्थतो ऽव्यवहार्ये क्षेत्रज्ञे व्यवहारः संभवति ऽअमात्रश्चतुर्थो ऽव्यवहार्यः प्रपञ्चोपशमः शिवो ऽद्वैतः꣡ऽ इत्यादिश्रुतेः । यत एवमतः परमात्मदर्शनेन तिरस्कृताविद्यातत्कार्याणां परमहंसपरिव्राजकानां कर्माधिकारस्तत्र तत्र निराकृतः ऽतस्य कार्यं न विद्यतेऽ ऽज्ञाने परिसमाप्यतेऽ इत्यादिनेत्यर्थः ।  
 किमिवात्मा न करोति न लिप्यत इत्यपेक्षायामाकाशदृष्टान्तेनात्मनो निर्लेपत्वं प्रकटयति—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—आत्मज्ञानेन को लाभः ? इति पुनराह—य एवमिति । व्याख्या--यः कश्चिद्, ऽएवं यथोक्तप्रकारेणऽ इति भाष्ये । यथोक्तप्रकारेण—जीवेश्वरादि सर्वकल्पनाधिष्ठानत्वेन इत्यर्थः ।ऽ इत्यानन्दगिरिः । पुरुषं वेत्ति ऽअयमहम्ऽ इति आत्मभावेन साक्षात्करोति । प्रकृतिञ्च यथोक्ताम् अनाद्यनिर्वान्याम् सर्वानर्थोपाधिभूताम्, अविद्यालक्ष्णाम्, गुणैः स्वविकारैर्यथोक्तैः, सह प्रागुक्तया एकत्वगोचरया विद्यया निर्वर्तिताम् अभावम् आपादितां वेत्ति अनुभवति स आत्मैकत्वसाक्षात्कारी, ऽसर्वथा प्रारब्धकर्मवशाद् इन्द्रवद् विधिम् अतिक्रम्य वर्तमानोऽपि भूयो न जायतेऽ इति मधुसूदनसरस्वती । सर्वथा सर्वप्रकारेण विहितेन निषिद्धेन च वर्तमानोऽपि वर्णाश्रमधर्मान् उल्लङ्घ्य प्रवर्तमानोऽपि भूयः पतितेऽस्मिन् विद्वच्छरीरे पुनर्देहान्तराय नाऽभिजायते नोत्पद्यते । देहान्तरं न गृह्णातीत्यर्थः । अपिशब्दात् किमुवक्तव्यं स्ववृत्तस्थो भूयो नाभि जायते इति, इत्यभिप्रायः । तथा च श्रुतयः— ऽक्षीयन्ते चास्य कर्माणिऽ (मु. उ. २।
+
+परिहारो भगवता स्वेनैव उक्तः-ऽस्वभावस्तु प्रवर्ततेऽ (५।१४) इति । अविद्यामात्रस्वभावो हि ऽकरोति लिप्यतेऽ इति व्यवहारो भवति । न तु परमार्थत एकस्मिन् परमात्मनि तदस्ति । अत एतस्मिन् परमार्थसांख्यदर्शने स्थितानां ज्ञाननिष्ठानां परमहंसपरिव्राजकानां-तिरस्कृताऽविद्याव्यवहाराणां कर्माऽधिकारो नास्ति, इति तत्र तत्र दर्शितं भगवता ॥" इत्युक्तमत्र भाष्ये ।  
+गीतासु सर्ववेदार्थं यः प्रकाशितवान् परम् । वन्दे तं परमानन्दं कृष्णं शङ्करमद्वयम् ।  
+ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु वंशीव्याख्यायां वंशीधरमिश्रकृतायां शाङ्करभाष्यानुसारिण्यां त्रयोदशोऽध्यायः ।
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+३० ॥ नसन्त्येवेति । यद्यप्यनादिरविद्या जन्मरहितापि तत्तद्विकारवती तत्त्वज्ञानात्स्वरूपेणापि विनश्यतीत्यनादिलादित्यस्याव्ययहेतुलकथनमसङ्गतं तथाप्युत्पत्तिरहितस्य स्वरूपेण भावभूतविकारावस्थापन्नरूपेण न विनाश इत्यत्र तात्पर्यमविद्यापि हि भावभूतचरमतत्त्वसाक्षात्कारत्मकविकारावस्थापन्नैव विनश्यतीति न हेत्वसङ्गतिः । विकारवत्तस्या अपि कल्पितत्वेन सर्वकल्पितविरोधिज्ञानोदये स्वरूपतोऽपि तस्या अत्यन्तं हि विनाश इति । स्वगतभेद इति । गुणक्रियावस्थायेकविशिष्टस्य गुणक्रियायन्तरैः स्वस्याद्यो भेद इत्यर्थः
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+उत्पत्त्यादिहीनत्वात् चेत्यपरं निर्गुणत्वात् निर्गुणस्य भावः निर्गुणत्वं तस्मात् वर्णाश्रमादिगुणरहितत्वात् न करोति कर्मणा न लिप्यते। कर्मफलेन असंस्पृष्टो भवतीत्यर्थः ।  
+अध्यायार्थं क्षेत्रक्षेत्रज्ञविविक्तज्ञानं सकलं उपसंहरति । क्षेत्रक्षेत्रज्ञयोरिति । ये आत्मानात्मविवेकिनः संन्यासिनः एवं
 </details>
 </details>
 
@@ -574,30 +657,68 @@ As the all-pervading âkâsa is, from its subtletyfootnote{Because âkàsa is so
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥13.32॥ न च व्ययादिस्तस्येत्याह -- अनादित्वादिति। सादि हि प्रायो व्ययि
-गुणात्मकं च। न करोतीत्यादेरर्थ उक्तः पुरस्तात्। न लौकिकक्रियादिस्तस्य।
-अतोन प्रज्ञं इत्यादिवदिति।
+॥13.32॥ न च व्ययादिस्तस्येत्याह -- अनादित्वादिति। सादि हि प्रायो व्ययि गुणात्मकं च। न करोतीत्यादेरर्थ उक्तः पुरस्तात्। न लौकिकक्रियादिस्तस्य। अतोन प्रज्ञं इत्यादिवदिति।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥13.32॥ अव्यय इत्यनुवादेन लेपाभावमात्रं विधीयत
-इत्यन्यथाप्रतीतिनिरासार्थमाह -- **न चे**ति। एतेनाव्ययत्वमपि
-साध्यमप्राप्तत्वादित्युक्तं भवति। तस्य विष्णोः अनेन जीवविशेषणमेतत् तस्य
-प्राप्तिसद्भावेन प्रतिषेधोपपत्तेरिति निरस्तम्। विष्णोरपिशरीरस्थोऽपि इति
-प्राप्तेरुक्तत्वात् अनादित्वनिर्गुणत्वयोरव्ययत्वे हेतुत्वमुपपादयितुं
-व्याप्तिमाह -- **सादी**ति। यद्व्ययि तत्प्रायः सादि गुणात्मकं चेति योजना।
-प्रागभावे व्यभिचारपारहारायप्रायः इत्युक्तम्। ससाद्यव
-गुणात्मकमेवेत्यवधारणेन यथास्थितयोजना वा। न करोति निर्गुणत्वादिति
-ईश्वरस्य क्रियागुणाभावः प्रतीयत इत्यत आह -- **न करोती**ति।
-पुरस्तादुक्तमेव स्मारयति -- **ने**ति। इत्यादिवदक्रियत्वादिकं
-व्याख्येयमिति शेषः। यद्यप्यव्ययत्वमप्यत्र साध्यं तथापि तल्लोकतो ज्ञातुं
-शक्यत इति लोपाभावमात्रं; यथा सर्वगतिमित्युपपद्यते।
+॥13.32॥ अव्यय इत्यनुवादेन लेपाभावमात्रं विधीयत इत्यन्यथाप्रतीतिनिरासार्थमाह -- **न चे**ति। एतेनाव्ययत्वमपि साध्यमप्राप्तत्वादित्युक्तं भवति। तस्य विष्णोः अनेन जीवविशेषणमेतत् तस्य प्राप्तिसद्भावेन प्रतिषेधोपपत्तेरिति निरस्तम्। विष्णोरपिशरीरस्थोऽपि इति प्राप्तेरुक्तत्वात् अनादित्वनिर्गुणत्वयोरव्ययत्वे हेतुत्वमुपपादयितुं व्याप्तिमाह -- **सादी**ति। यद्व्ययि तत्प्रायः सादि गुणात्मकं चेति योजना। प्रागभावे व्यभिचारपारहारायप्रायः इत्युक्तम्। ससाद्यव गुणात्मकमेवेत्यवधारणेन यथास्थितयोजना वा। न करोति निर्गुणत्वादिति ईश्वरस्य क्रियागुणाभावः प्रतीयत इत्यत आह -- **न करोती**ति। पुरस्तादुक्तमेव स्मारयति -- **ने**ति। इत्यादिवदक्रियत्वादिकं व्याख्येयमिति शेषः। यद्यप्यव्ययत्वमप्यत्र साध्यं तथापि तल्लोकतो ज्ञातुं शक्यत इति लोपाभावमात्रं; यथा सर्वगतिमित्युपपद्यते।
 </details>
 
 <details><summary>Subba Rau</summary>
 
-Just as Akasa present everywhere does not become affected by reason of its subtle nature, so also Atma (Paramatma) is unassailed though in every kind of body.
+When he properly perceives the separateness of souls from each other and from Hari, and the soul’s abiding in the One (i.e., in Hari alone) and from Him alone the expansion,—he then attains to Brahman.
+
+V. From Him……Expansion: the origination of all beings from the Lord only. Properly perceives: properly: according to the gradation and peculiarity of origination in each case. (31.)
+
+A. It has been said that, though present in every being, the Lord is unperishing. But it seems the connection with body might bring about change, decrease, &c. But Sri Krishna shows the reason for the absence of any such change or attachment to consequences.
+
+V. Though this Paramatma of whom we have been speaking is present in everybody, He is not subject to any change, since He has no beginning and is not limited in power by the three Gunas; neither is He affected by any anxiety, pain or misery. He is said to do nothing, for His action is not like that of any finite being.
+
+The reason that He has no beginning should be qualified by the clause 'He who is a positive existence.'
+
+"All this indeed is Brahman," "Purusha alone is all this:" These and similar statements seem to convey that Vishnu is identical with all the intelligent and non-intelligent existences, a view adopted by many thinkers also. In the face of this how to understand the separateness of Vishnu from all other beings? In reply Sri Krishna points out with a reason that such a view arises from want of correct insight into the spirit of Srutis. Now one of the negatives is to be construed with Sarîrastha. The ideas are as follow.
+
+This Paramâtma is not even Sarîrastha, i.e., is not the Jiva who attached to the body experiences pleasure and pain, &c. When He is not even the dweller of the body, certainly He is not the non-intelligent body or matter. Whence is this? For He has no beginning, i.e., the beginning of receiving a corporeal existence like Jiva. Being free from the three Gunas He is not subject to the decay or change affecting that body. He does everything for, He is the doer of all; but He is not attached to the fruits: so He is not the enjoyer of the consequences. But all these circumstances are reversed in the case of the Jiva. For instance, as the Sutra says, 'While the Lord does act, but is not assailed by the results, the Jiva having no independent activity does not act, but acting under the direction of the Lord, is subject to the experience of the consequences. (32.)
+
+A. The absence of any influence of the results upon the Lord is illustrated in the following.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+अनादित्वान्निर्गुणत्वात् परमात्माऽयमव्ययः । शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते इत्यत्र अनादित्वात् देहेन सह जायमानजीववत् जीवदेहजन्मनि स्वस्य जन्माभावात्, त्रिविधजीववत् सत्वादिगुणरहितत्वाच्च परमात्मा न करोति, न लिप्यते जीवदेहजन्मनि स्वस्य जन्माभावेन पापकर्तृ- जीवदेहस्य स्वदेहत्वाभावात् तत् पापकर्म च परमात्मनो न । अत एव तेन पाप्मना न लिप्यते च । न हि क्रूरपुरुषेण स्वदोष्णा कस्यचित् कपोले ताड्यमाने शान्तोऽपि ताडयिता वा ताडनफलभोक्ता वा भवेत् । न वा शिष्यविद्याप्रेरको गुरुः शिष्ययोर्विवादे विवादी, नापि तयोः पराजये सति पराजयीति भावः ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+ननु अनादित्वनिर्गुणत्वाभ्यामव्ययत्वे साध्ये व्यतिरेकव्याप्त्युप-पादनाय ‘सादि हि’ इत्युक्त म् । न च तद्युक्तम् । व्यतिरेकव्याप्तेः साध्याभावोक्तिपूर्वकं प्रदर्शनीयत्वादित्यत आह– यद्व्ययीति । साद्येवेति ॥ समभिव्याहृतपदार्थतावच्छेदक-व्यापकत्वस्य सर्वत्रैवकारार्थत्वादिति भावः ॥ ३२ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ अनेन ‘तस्य’ इति वचनेन । प्राप्तीति ॥ लेपप्राप्ती-त्यर्थः । ननु ‘सादि गुणात्मकं च’ इति वक्तव्यम् इत्यतो योजयति– यद्व्ययीति ॥ अभावस्य निरुपादानकत्वाद् गुणात्मकत्वं च नास्तीति ज्ञेयम् । साद्येवेति ॥ ‘वह्निमानेव धूमवान् इतिवद् व्याप्यस्य व्यापकायोगव्यवच्छेदोक्तौ व्याप्तिरेव प्रदर्शिता भवतीति भावः । इतीति ॥ पदाभ्याम् । नन्वत्र अव्ययत्वअक्रियत्वलेपाभावाख्ये साध्यत्रयेऽक्रियत्वं पूर्वोक्त-न्यायेनोपपादितम् । लेपाभावस्तूपपाद्यते । अव्ययत्वमपि कस्मान्नोपपाद्यते इत्यत आह– यद्यपीत्यादिना ॥ साध्यमिति ॥ तथा च तदप्युपपादनीयमिति भावः । लोकत इति ॥ लोकावगतव्याप्तिकोक्तानादित्वाद्यनुमानादित्यर्थः ॥ ३२-३४ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+एकशब्देन विष्णोः प्रकृतत्वात् तच्छब्देन स एव ग्राह्य इति भावेनाह– तस्य विष्णोरिति ॥ अनेन ‘तस्य विष्णोः’ इति वचनेन । एतत् ‘अनादित्वान्निर्गुणत्वात्’ इति वचनम् । तस्य जीवस्य प्राप्तिसद्भावेन ‘अहं कर्ता, भोक्ताऽस्मि इति प्रतीतेः कर्तृत्वलेपप्राप्तिसद्भावेन प्राप्तेरुक्तत्वात् । तथा च ‘न करोति न लिप्यते’ इति प्रतिषेधोपपत्तिरिति भावः । अव्ययत्वे साध्ये व्यतिरेकव्याप्त्युपपादनायाह– सादि हि प्रायो व्ययि गुणात्मकञ्चेति ॥ तदयुक्तम् । व्यतिरेकव्याप्तिप्रदर्शने साध्याभावस्यादौ वक्तव्यत्वा-दित्यतो यथावद्योजयति– यद्व्ययीति ॥ विनाशीत्यर्थः । साद्येवेति ॥ ‘वह्निमानेव धूमवान्’ इत्यादौ इव व्याप्यस्य व्यापकायोगव्यवच्छेदवचनेन व्याप्तिरेव प्रदर्शिता भवतीति भावः । ‘न करोति’ इत्यनेन क्रियाभावः ‘निर्गुणत्वात्’ इत्यनेन गुणाभावः प्रतीयत इत्यर्थः । साध्यं तथा चोपपादनीयमिति भावः । लोकत इति ॥ ‘यद् भावत्वे सति अज्ञानातिरिक्तमनादि तदव्ययम्’ इति व्याप्तिर्देशादौ ज्ञातुं शक्यत इत्यर्थ इति गीतायाम् । एतच्च ‘अव्यय इत्यनुवादेन’ इत्यादिना प्रागुक्तान्यथाप्रतीतेर्बीजखण्डनायोक्तमिति ज्ञेयमिति स्वामिनः ॥
+
+**गीताक्षरार्थस्तु–** ननु ‘विनश्यत्सु तिष्ठतोऽपि अविनश्यन्तम्’ इत्यविनाशशब्दितव्यया-भावोक्तिरयुक्ता । शरीरसम्बन्धेन व्ययादेरावश्यकत्वाद् इत्यतो न विष्णोर्व्ययादिरित्युच्यते– अनादित्वादिति ॥ हे कौन्तेय शरीरस्थोऽपि अयं परमात्मा ‘अनादित्वात्’ इति हेतुः प्रागभावे व्यभिचारपरिहाराय ‘भावत्वे सति’ इति विशेषणीयः । भावत्वे सत्यनादित्वाद् आदिमत्त्वशून्यत्वात् सत्त्वादिगुणेभ्यो निर्गतत्वाच्च अव्ययो देहतोऽपि नाशरहितः न लिप्यते तत्कृतपुण्यपापैर्न सङ्गच्छते च, लौकिकक्रियाराहित्यात् ‘नप्रज्ञं नसुखम्’ इत्यादिवन् न करोति इत्येतदपि व्याख्येयम् ॥ ३२ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ यद्व्ययीति ॥ यथाश्रुतयोजनायां ध्वंसे मुक्तौ चानैकान्त्या-पत्तेर् व्यतिरेकव्याप्त्युक्त्यनापत्तेश्चेति भावः ॥ इत्यवधारणेनेति ॥ तदा हेत्वभावस्य व्यापकत्वम्, अव्ययत्वरूपसाध्याभावस्य व्याप्यत्वमुक्तं भवतीति भावः ॥ व्यतिरेकव्याप्तौ व्यापकाभावस्य व्याप्यत्वाद् अनादिव्ययत्वस्य चाव्यापकत्वात्, व्यापकाभावपूर्वं व्याप्तिं दर्शयति– यद्यपीति ॥ लोकत इति ॥ ‘यदनादि तदव्ययम्’ इत्यस्य देशकालादौ ज्ञातुं शक्यत्वाद् इति तदनुपपाद्य लेपाभावमात्रं गीतायामुपपाद्यत इत्यर्थः । एतच्च ‘अव्ययम् इत्यनुवादेन’ इत्यादिना प्रागुक्तान्यथाप्रतीतेर्बीजखण्डनायोक्तमिति ज्ञेयम् ॥ ३२ ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+ननु सादि व्ययि गुणात्मकं चेति कथं निर्देशः । व्यतिरेकि-व्याप्तावव्ययत्वरूपसाध्याभावस्य प्रथमं वक्तव्यत्वात्, अनादित्वाभावनिर्गुणत्वाभावयोर्व्याप्ति-वचनस्य प्रकृतानुपयोगाच्चेत्यतो वाक्यं यथावद्योजयति – यद् व्ययीति ॥ साद्येवेति ॥ वह्निमानेव धूमवानितिवद् व्याप्यस्य व्यापकायोगव्यवच्छेदवचने व्याप्तिः प्रदर्शिता भवतीति भावः ॥ ३२ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+सर्वेषु भूतेषु तिष्ठति चेत्, नाशः स्यात् तन्नाशेन तस्येत्याशङ्क्य, उक्तं– विनश्यत्सु इति । तदुपासनपरतया अनादित्वाद् इति श्लोकमवतारयति– न चेति । शरीरस्थत्वेऽपि व्ययवृद्ध्यादि नास्ति । कुतो नाश इत्यर्थः । अव्ययत्वानादित्वादेर्हेतुत्वं घटयति– सादीति । सादि प्रायो व्ययि, गुणात्मकं सर्वत्र व्ययीत्यर्थः । न करोति इत्यत्रान्यथाप्रतीतिनिरासायाह– नेति ॥
 </details>
 </details>
 
@@ -650,22 +771,12 @@ Just as Akasa present everywhere does not become affected by reason of its subtl
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.32॥ स्वतः पुरुषस्य प्राकृतसम्बन्धाभाव इत्युपपादयति --
-अनादित्वादिति। परमात्माऽन्तःपुरुषः अथवा अक्षररूपत्वेन
-अनादित्वान्निर्गुणत्वादयं आत्मा जीवः पुरुषोऽव्ययः केवलं भगवदिच्छया स्वतः
-पृथग्भावितोऽप्यकर्त्ताऽलिप्तः अध्यासेनैव तथा; नान्यथेति भावः।
+॥13.32॥ स्वतः पुरुषस्य प्राकृतसम्बन्धाभाव इत्युपपादयति -- अनादित्वादिति। परमात्माऽन्तःपुरुषः अथवा अक्षररूपत्वेन अनादित्वान्निर्गुणत्वादयं आत्मा जीवः पुरुषोऽव्ययः केवलं भगवदिच्छया स्वतः पृथग्भावितोऽप्यकर्त्ताऽलिप्तः अध्यासेनैव तथा; नान्यथेति भावः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.32॥ ननु यथा ब्रह्मांशस्यादिजीवस्य देहसम्बन्धात्
-कर्मलेपस्तेनैवाज्ञानं तन्नाशश्च प्रेरकात्मसम्बन्धात्तस्यैव
-जीवसम्बन्धालेपे सति कथं समदर्शनं इत्याशङ्क्याऽऽह -- अनादित्वादिति।
-यस्यैवोत्पत्तिस्तस्यैवान्यसम्बन्धेन नाशः। स च
-अनादिर्नत्वाविद्यकजीवभाववदुत्पत्तिरतएव तत्सम्बन्धाभावार्थं साक्षित्वं
-पूर्वं निरूपितम्। तस्मात् गुणसम्बन्धिन एव तन्नाशे नाशः; स च
-निर्गुणस्तस्मादयं परमात्मा अव्ययः परसम्बन्धादिनाशशून्यः। अतः शरीरस्थोऽपि
-कर्माणि न करोति; अत एव न लिप्यते।
+॥13.32॥ ननु यथा ब्रह्मांशस्यादिजीवस्य देहसम्बन्धात् कर्मलेपस्तेनैवाज्ञानं तन्नाशश्च प्रेरकात्मसम्बन्धात्तस्यैव जीवसम्बन्धालेपे सति कथं समदर्शनं इत्याशङ्क्याऽऽह -- अनादित्वादिति। यस्यैवोत्पत्तिस्तस्यैवान्यसम्बन्धेन नाशः। स च अनादिर्नत्वाविद्यकजीवभाववदुत्पत्तिरतएव तत्सम्बन्धाभावार्थं साक्षित्वं पूर्वं निरूपितम्। तस्मात् गुणसम्बन्धिन एव तन्नाशे नाशः; स च निर्गुणस्तस्मादयं परमात्मा अव्ययः परसम्बन्धादिनाशशून्यः। अतः शरीरस्थोऽपि कर्माणि न करोति; अत एव न लिप्यते।
 </details>
 </details>
 
@@ -675,12 +786,43 @@ Just as Akasa present everywhere does not become affected by reason of its subtl
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.32॥ तथापि परमेश्वरस्य संसारावस्थायां देहकर्मसंबन्धनिमित्तैः
-कर्मभिस्तत्फलैश्च सुखदुःखादिवैषम्यं दुष्परिहरमिति कुतः समदर्शनं तत्राह
-**-- अनादित्वादिति।** यदुत्पत्तिमत्तदेव हि व्येति विनाशमेति। यच्च
-गुणवद्वस्तु तस्य गुणनाशे व्ययो भवति। अयं तु परमात्मा
-अनादिर्निर्गुणश्चातोऽव्ययः। अविकारीत्यर्थः। तस्माच्छरीरे स्थितोऽपि
-किंचिन्न करोति; नच कर्मफलैर्लिप्यत इति।
+॥13.32॥ तथापि परमेश्वरस्य संसारावस्थायां देहकर्मसंबन्धनिमित्तैः कर्मभिस्तत्फलैश्च सुखदुःखादिवैषम्यं दुष्परिहरमिति कुतः समदर्शनं तत्राह **-- अनादित्वादिति।** यदुत्पत्तिमत्तदेव हि व्येति विनाशमेति। यच्च गुणवद्वस्तु तस्य गुणनाशे व्ययो भवति। अयं तु परमात्मा अनादिर्निर्गुणश्चातोऽव्ययः। अविकारीत्यर्थः। तस्माच्छरीरे स्थितोऽपि किंचिन्न करोति; नच कर्मफलैर्लिप्यत इति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/32_anAditvAnnirguNat.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+ननु कारणं गुण-सङ्गो ऽस्य सद्-असद्-योनि-जन्मसु इत्य् उक्तम् । तत्र देह-गतत्वेन तुल्यत्वे ऽपि जीवात्मैव गुण-लिप्तः संसरति न तु परमात्मेति । कुत इत्य् अत आह अनादित्वाद् इति । न विद्यते आदिः कारणं यतः स अनादिः । यथा पञ्चम्य्-अन्त-पदार्थेनानुत्तम-शब्देन परमोत्तम उच्यते तथैव अनादि-शब्देन परम-कारणम् उच्यते । ततश् चानादित्वात् परम-कारणत्वात् निर्गुणत्वान् निर्गता गुणः सृष्ट्यादयो यतस् तस्य भावस् तत्त्वं तस्माच् च जीवात्मनो विलक्षणो ऽयं परमात्मा । अव्ययः सर्वदैव सर्वथैव स्वीय-ज्ञानानन्दादि-व्यय-रहितः । शरीर-स्थो ऽपि तद्-धर्माग्रहणात् न करोति जीववत् न कर्ता, न भोक्ता भवति, न च लिप्यते शरीर-गुण-लिप्तश् च न भवति ॥३१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ननु परेशम् आत्मानं च विविक्तं पश्यति कृतार्थो भवतीत्य् उक्तिर् अयुक्ता एतेभ्य एव भूतेभ्यः समुत्थाय तान्य् एवानु विनश्यति न प्रेत्य् असञ्ज्ञास्ति इति जीवस्य देहेन सहोत्पत्ति-विनाश-श्रवणाद् इति चेत् तत्राह अनादित्वाद् इति । अयम् आत्मा जीवः शरीरस्थो ऽप्य् अनादित्वात् परम्-अव्ययो ऽव्ययत्व-प्रधान-धर्मत्वाद् विनाश-शून्यो निर्गुणत्वाद् विशुद्ध-ज्ञानानन्दत्वान् न युद्ध-यज्ञादि-कर्म करोति । अतः शरीरेन्द्रिय-स्वभावेनोत्पत्ति-विनाश-लक्षणेन न लिप्यते । श्रुत्य्-अर्थस् त्व् औपचारिकतया नेयः ॥३१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/32_anAditvAnnirguNat.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+ननु भवत्वात्मनः प्रकृतिवैलक्षण्यं तन्निमित्तं कर्तृत्वं च न स्वत इति । तथाऽपि शरीरेऽवस्थानदशायां तत्संबन्धनिमित्तैः कर्मभिस्तज्जन्यसुखदुःखादिभिश्च यदि लिप्येत तर्हि कथमकर्तृत्वं समत्वदर्शनं च स्यादित्याशङ्क्याह-अनादित्वादिति । आदिजन्मस्वरूपतस्तद्रहितत्वात्, निर्गुणत्वात्स्वरूपेण मायागुणसंबन्धरहितत्वात् अयं परमात्माऽव्ययः विनाशवर्जितः । देहमनोबुद्धयोऽपि आत्मशब्दवाच्यास्तेभ्योऽपि परत्वाच्छ्रेष्ठत्वादयं क्षेत्रज्ञः परमात्मेत्युक्तः । यदुत्पत्तिमत्प्रकृतिगुणवच्च वस्तु तस्य व्ययो नाशो भवति । अयं तु न तथा अतोऽव्ययस्तस्माच्छरीरस्थोऽपि शरीरे वर्तमानोऽपि हे कौन्तेय ! न करोति न लिप्यते । देहस्वभावैः परिणामादिभिर्न युज्यते ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे कौन्तेयः अव्ययो व्ययरहितः अयमपि परमात्मा शरीरस्थोऽपि सर्वप्राणितिष्ठति इत्युच्यते किल । स्वतः अनादित्वात् उत्पत्तिरहितत्वात् सत्त्वरजस्तमोरहितत्वात् न करोति न किञ्चिदपि कर्म करोति । सर्वमपि कर्म त्रिगुणैर्निर्वर्त्यमानमेव कार्यजातमपि त्रिगुणात्मकमेव वर्तते । एवं कार्यकारणयोरुभयोरपि त्रिगुणात्मकत्वात् तादृग्गुणरहितस्य परमात्मनः कर्तृत्वं न संभत्येव । अत एव भगवान् स्पष्टमुपदिशति त्रिगुणा प्रकृतिरेव हि सर्वं करोति इति । एवं शरीरस्थोऽपि परमात्मा यदि यत्किञ्चिन्न करोति चेत् सः न कदापि लिप्यते तादृशकर्मफलैः सक्तो न भवत्येव । यः कर्म करोति स एव कर्मफलैर्लिप्यते । निर्लिप्तस्यात्मारामस्य परमेश्वरस्य कर्माचरणकर्मफलसंबन्धयोरभावात् निर्विकारत्वं स्वाभाविकम् ॥ ३१ ॥
+</details>
 
 </details>
 
@@ -706,37 +848,48 @@ Just as Akasa present everywhere does not become affected by reason of its subtl
 
 <details><summary>शङ्करनारायणः</summary>
 
-13.32. Because This is beginningless, and because This has no alities,
-this Supreme Self is changeless and It neither acts, nor gets stained
-\[by actions\], even-though It dwells in the body, O son of Kunti !
+13.32. Because This is beginningless, and because This has no alities, this Supreme Self is changeless and It neither acts, nor gets stained \[by actions\], even-though It dwells in the body, O son of Kunti !
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-13.32 Being without beginning and being devoid of (any) alities, the Supreme Self, imperishable, though dwelling in the body, O Arjuna,
-neither acts nor is tainted.
+13.32 Being without beginning and being devoid of (any) alities, the Supreme Self, imperishable, though dwelling in the body, O Arjuna, neither acts nor is tainted.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.32 अनादित्वात् being without beginning; निर्गुणत्वात् being devoid of alities; परमात्मा the Supreme Self; अयम् this; अव्ययः imperishable;
-शरीरस्थः dwelling in this body; अपि though; कौन्तेय O son of Kunti
-(Arjuna); न not करोति acts; न not; लिप्यते is tainted.Commentary The Supreme Self is beyond Nature. Therefore It is without alities. It is Nirguna. The activity in Nature is really due to its own alities which inhere in it. The Supreme Self existed before the body came into being and will continue to be after its dissolution. It is eternally the same and imperishable.Avyaya That which is free from the changes of birth and death or appearance and destruction. That which has a beginning has birth. After the object is born it is subject to the changes of being
-(growth; decay; etc.). As the Self is birthless; It is free from the changes of state (existence; birth; growth; change; decay and death). As the Self is free from all sorts of functions; It is Avyaya. Even if the reflection of the sun in the water moves; the sun does not move a bit.
-Even so the Supreme Self is not touched by the fruits of action as It is not the doer; as It is without the alities of Nature; or limbs;
-indivisible; devoid of parts; without action; beginningless and unattached and causeless.This Supreme Self is free from the three kinds of differences; viz.; Sajatiyabheda; Vijatiyabheda and Svagatabheda. A mango tree is different from a fig tree. This is Sajatiyabheda. A mango tree is different from a stone. This is Vijatiyabheda. In the same mango tree there is difference between leaves; flowers and fruits. This is Svagatabheda. But the Supreme Self is one without a second. There is no other Brahman Which is eal to It. Therefore; there cannot be Sajatiyabheda in Brahman. This world is a mere appearance. It is a mere figment of our imagination. It is superimposed on the Absolute on account of ignorance. An imaginary object has no independent existence apart from its substratum; just as the snake in the rope has no independent existence apart from its substratum; the rope. Therefore;
-there cannot be Vijatiyabheda in Brahman. Brahman is indivisible;
-partless; without alities; without form and without any limbs. Therefore there cannot be Svagatabheda in Brahman.Brahman or the Supreme Self is beginningless. It is without a cause. It is selfexistent. It is without parts. It is without alities. Therefore Brahman is imperishable. As It is unattached; It is neither the doer nor the enjoyer. If Brahman also is the doer and enjoyer. It is no longer Brahman. It is in no way better than ourselves. This cannot be. Agency and enjoyment are attributed to the ego on account of ignorance. It is Nature that acts. (Cf.V.14XV.9)
+13.32 अनादित्वात् being without beginning; निर्गुणत्वात् being devoid of alities; परमात्मा the Supreme Self; अयम् this; अव्ययः imperishable; शरीरस्थः dwelling in this body; अपि though; कौन्तेय O son of Kunti (Arjuna); न not करोति acts; न not; लिप्यते is tainted.Commentary The Supreme Self is beyond Nature. Therefore It is without alities. It is Nirguna. The activity in Nature is really due to its own alities which inhere in it. The Supreme Self existed before the body came into being and will continue to be after its dissolution. It is eternally the same and imperishable.Avyaya That which is free from the changes of birth and death or appearance and destruction. That which has a beginning has birth. After the object is born it is subject to the changes of being (growth; decay; etc.). As the Self is birthless; It is free from the changes of state (existence; birth; growth; change; decay and death). As the Self is free from all sorts of functions; It is Avyaya. Even if the reflection of the sun in the water moves; the sun does not move a bit. Even so the Supreme Self is not touched by the fruits of action as It is not the doer; as It is without the alities of Nature; or limbs; indivisible; devoid of parts; without action; beginningless and unattached and causeless.This Supreme Self is free from the three kinds of differences; viz.; Sajatiyabheda; Vijatiyabheda and Svagatabheda. A mango tree is different from a fig tree. This is Sajatiyabheda. A mango tree is different from a stone. This is Vijatiyabheda. In the same mango tree there is difference between leaves; flowers and fruits. This is Svagatabheda. But the Supreme Self is one without a second. There is no other Brahman Which is eal to It. Therefore; there cannot be Sajatiyabheda in Brahman. This world is a mere appearance. It is a mere figment of our imagination. It is superimposed on the Absolute on account of ignorance. An imaginary object has no independent existence apart from its substratum; just as the snake in the rope has no independent existence apart from its substratum; the rope. Therefore; there cannot be Vijatiyabheda in Brahman. Brahman is indivisible; partless; without alities; without form and without any limbs. Therefore there cannot be Svagatabheda in Brahman.Brahman or the Supreme Self is beginningless. It is without a cause. It is selfexistent. It is without parts. It is without alities. Therefore Brahman is imperishable. As It is unattached; It is neither the doer nor the enjoyer. If Brahman also is the doer and enjoyer. It is no longer Brahman. It is in no way better than ourselves. This cannot be. Agency and enjoyment are attributed to the ego on account of ignorance. It is Nature that acts. (Cf.V.14XV.9)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Just as the all-pervading ether, being subtle, is not contaminated, so is the Self located in every body not contaminated.
+This supreme Self, being without a beginning and devoid of attributes, is immutable. Though residing in the body, O son of Kunti, It neither acts nor is It attached.
+
+Even then differentiation in the Self is inevitable owing to actions and their results, viz., happiness, misery, etc., arising from Its connection with the body during Its transmigratory existence (i.e., as an embodied being); so how can there be sameness? That is being answered: This supreme etc. What is created, alone changes or is destroyed. And a thing that has attributes is destroyed when those attributes are gone. But this supreme Self is without a beginning and devoid of attributes, hence immutable, changeless; therefore though residing in the body It neither acts, does anything, nor is It attached to the fruit of actions.
 </details>
 
 <details><summary>Telang</summary>
 
 This inexhaustible supreme self, being without beginning and without qualities, does not act, and is not tainted, O son of Kuntî! though stationed in the body.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Being without beginning and devoid of Gunas, this Supreme Self, immutable, O son of Kunti, though existing in the body neither acts nor is affected.
+
+> *Note:* Being without beginning—having no cause.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Being beginningless and without qualities[^277],the imperishable supreme SELF, though seated in the body, O Kaunteya, worketh not nor is affected. (32)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Being beginningless and without qualities, the imperishable supreme SELF, though seated in the body, O Kaunteya, worketh not nor is affected.(31)
+
+**अनादित्वात्** from beginninglessness; **निर्गुणत्वात्** from attributelessness; **परमात्मा** the supreme Self; **अयं** this; **अव्ययः** imperishable; **शरीरस्यः** body-seated; **अपि** also;**कौंतेय**OKaunteya; **न** not, **करोति** acts; **न** not; **लिप्यते** is affected.
 </details>
 </details>
 
@@ -747,94 +900,33 @@ This inexhaustible supreme self, being without beginning and without qualities, 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.32।। हे कुन्तीनन्दन ! यह पुरुष स्वयं अनादि और गुणोंसे रहित होनेसे
-अविनाशी परमात्मस्वरूप ही है। यह शरीरमें रहता हुआ भी न करता है और न लिप्त
-होता है।
+॥13.32॥ हे कुन्तीनन्दन ! यह पुरुष स्वयं अनादि और गुणोंसे रहित होनेसे अविनाशी परमात्मस्वरूप ही है। यह शरीरमें रहता हुआ भी न करता है और न लिप्त होता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.32।।***व्याख्या --***  **अनादित्वान्निर्गुणत्वात्परमात्मायमव्ययः
---** इसी अध्यायके उन्नीसवें श्लोकमें जिसको अनादि कहा है; उसीको यहाँ भी
-**अनादित्वात्** पदसे अनादि कहा है अर्थात् यह पुरुष आदि(आरम्भ) से रहित
-है। अब प्रश्न होता है कि वहाँ तो प्रकृतिको भी अनादि कहा है; इसलिये
-प्रकृति और पुरुष -- दोनोंमें,क्या फरक रहा इसके उत्तरमें भगवान् कहते हैं
--- **निर्गुणत्वात्** अर्थात् यह पुरुष गुणोंसे रहित है। प्रकृति अनादि तो
-है; पर वह गुणोंसे रहित नहीं है; प्रत्युत गुणों और विकारोंवाली है। उससे
-सात्त्विक; राजस और तामस -- ये तीनों गुण तथा विकार पैदा होते हैं। परन्तु
-पुरुष इन तीनों गुणोँ और विकारोंसे सर्वथा रहित (निर्गुण और निर्विकार) है।
-ऐसा यह पुरुष साक्षात् अविनाशी परमात्मस्वरूप ही है अर्थात् यह पुरुष
-विनाशरहित परम शुद्ध आत्मा है।**शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते
---** यह पुरुष शरीरमें रहता हुआ भी न कुछ करता है और न किसी कर्मसे लिप्त
-ही होता है। तात्पर्य है कि इस पुरुष(स्वयं) ने न तो पहले किसी भी
-अवस्थामें कुछ किया है; न वर्तमानमें कुछ करता है और न आगे ही कुछ कर सकता
-है अर्थात् यह पुरुष सदासे ही प्रकृतिसे निर्लिप्त; असङ्ग है तथा गुणोंसे
-रहित और अविनाशी है। इसमें कर्तृत्व और भोक्तृत्व है ही नहीं। यहाँ
-**शरीरस्थोऽपि** कहनेका तात्पर्य है कि यह पुरुष जिस समय अपनेको शरीरमें
-स्थित मानकर अपनेको कार्यका कर्ता और सुखदुःखका भोक्ता मानता है; उस समय भी
-वास्तवमें यह तटस्थ; प्रकाशमात्र ही रहता है। सुखदुःखका भान इसीसे होता है
-अतः इसको प्रकाशक कह सकते हैं; पर इसमें प्रकाशकधर्म नहीं है। यहाँ **अपि**
-पदसे ऐसा मालूम होता है कि अनादिकालसे अपनेको शरीरमें स्थित माननेवाला हरेक
-(चींटीसे ब्रह्मापर्यन्त) प्राणी स्वरूपसे सदा ही निर्लिप्त; असङ्ग है।
-उसकी शरीरके साथ एकता कभी हुई ही नहीं क्योंकि शरीर तो प्रकृतिका कार्य
-होनेसे सदा प्रकृतिमें ही स्थित रहता है और स्वयं परमात्माका अंश होनेसे
-सदा परमात्मामें ही स्थित रहता है। स्वयं परमात्मासे कभी अलग हो सकता ही
-नहीं। शरीरके साथ एकात्मता माननेपर भी; शरीरके साथ कितना ही घुलमिल जानेपर
-भी; शरीरको ही अपना स्वरूप माननेपर भी उसकी निर्लिप्तता कभी नष्ट नहीं
-होती; वह स्वरूपसे सदा ही निर्लिप्त रहता है। अपनी निर्लिप्तताका अनुभव न
-होनेपर भी उसके स्वरूपमें कुछ भी विकृति नहीं होती। अतः उसने अपने स्वरूपसे
-न कभी कुछ किया है और न करता ही है तथा वह स्वयं न कभी लिप्त हुआ है और न
-लिप्त होता ही है। यद्यपि पुरुष अपनेको शरीरमें स्थित माननेसे ही कर्ता और
-भोक्ता बनता है; तथापि इक्कीसवें श्लोकमें भगवान्ने कहा है कि प्रकृतिमें
-स्थित पुरुष ही भोक्ता बनता है और यहाँ कहते हैं कि शरीर में स्थित होनेपर
-भी पुरुष कर्ताभोक्ता नहीं है। ऐसा कहनेका तात्पर्य यह है कि प्रकृति और
-उसका कार्य शरीर -- दोनों एक ही हैं। अतः पुरुषको चाहे प्रकृतिमें स्थित
-कहो; चाहे शरीरमें स्थित कहो; एक ही बात है। एक शरीरके साथ सम्बन्ध होनेसे
-मात्र प्रकृतिके साथ; मात्र शरीरोंके साथ सम्बन्ध हो जाता है। वास्तवमें
-पुरुषका सम्बन्ध न तो व्यष्टि शरीरके साथ है और न समष्टि प्रकृतिके साथ ही
-है। अपना सम्बन्ध शरीरके साथ माननेसे ही वह अपनेको कर्ताभोक्ता मान लेता
-है। वास्तवमें वह न कर्ता है और न भोक्ता है।***सम्बन्ध --*** 
-पूर्वश्लोकमें कहा गया कि वह पुरुष न करता है और न लिप्त होता है; तो अब
-प्रश्न होता है कि वह कैसे लिप्त नहीं होता और कैसे नहीं करता इसका उत्तर
-आगेके श्लोकमें देते हैं।
+॥13.32॥***व्याख्या --***  **अनादित्वान्निर्गुणत्वात्परमात्मायमव्ययः --** इसी अध्यायके उन्नीसवें श्लोकमें जिसको अनादि कहा है; उसीको यहाँ भी **अनादित्वात्** पदसे अनादि कहा है अर्थात् यह पुरुष आदि(आरम्भ) से रहित है। अब प्रश्न होता है कि वहाँ तो प्रकृतिको भी अनादि कहा है; इसलिये प्रकृति और पुरुष -- दोनोंमें,क्या फरक रहा इसके उत्तरमें भगवान् कहते हैं -- **निर्गुणत्वात्** अर्थात् यह पुरुष गुणोंसे रहित है। प्रकृति अनादि तो है; पर वह गुणोंसे रहित नहीं है; प्रत्युत गुणों और विकारोंवाली है। उससे सात्त्विक; राजस और तामस -- ये तीनों गुण तथा विकार पैदा होते हैं। परन्तु पुरुष इन तीनों गुणोँ और विकारोंसे सर्वथा रहित (निर्गुण और निर्विकार) है। ऐसा यह पुरुष साक्षात् अविनाशी परमात्मस्वरूप ही है अर्थात् यह पुरुष विनाशरहित परम शुद्ध आत्मा है।**शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते --** यह पुरुष शरीरमें रहता हुआ भी न कुछ करता है और न किसी कर्मसे लिप्त ही होता है। तात्पर्य है कि इस पुरुष(स्वयं) ने न तो पहले किसी भी अवस्थामें कुछ किया है; न वर्तमानमें कुछ करता है और न आगे ही कुछ कर सकता है अर्थात् यह पुरुष सदासे ही प्रकृतिसे निर्लिप्त; असङ्ग है तथा गुणोंसे रहित और अविनाशी है। इसमें कर्तृत्व और भोक्तृत्व है ही नहीं। यहाँ **शरीरस्थोऽपि** कहनेका तात्पर्य है कि यह पुरुष जिस समय अपनेको शरीरमें स्थित मानकर अपनेको कार्यका कर्ता और सुखदुःखका भोक्ता मानता है; उस समय भी वास्तवमें यह तटस्थ; प्रकाशमात्र ही रहता है। सुखदुःखका भान इसीसे होता है अतः इसको प्रकाशक कह सकते हैं; पर इसमें प्रकाशकधर्म नहीं है। यहाँ **अपि** पदसे ऐसा मालूम होता है कि अनादिकालसे अपनेको शरीरमें स्थित माननेवाला हरेक (चींटीसे ब्रह्मापर्यन्त) प्राणी स्वरूपसे सदा ही निर्लिप्त; असङ्ग है। उसकी शरीरके साथ एकता कभी हुई ही नहीं क्योंकि शरीर तो प्रकृतिका कार्य होनेसे सदा प्रकृतिमें ही स्थित रहता है और स्वयं परमात्माका अंश होनेसे सदा परमात्मामें ही स्थित रहता है। स्वयं परमात्मासे कभी अलग हो सकता ही नहीं। शरीरके साथ एकात्मता माननेपर भी; शरीरके साथ कितना ही घुलमिल जानेपर भी; शरीरको ही अपना स्वरूप माननेपर भी उसकी निर्लिप्तता कभी नष्ट नहीं होती; वह स्वरूपसे सदा ही निर्लिप्त रहता है। अपनी निर्लिप्तताका अनुभव न होनेपर भी उसके स्वरूपमें कुछ भी विकृति नहीं होती। अतः उसने अपने स्वरूपसे न कभी कुछ किया है और न करता ही है तथा वह स्वयं न कभी लिप्त हुआ है और न लिप्त होता ही है। यद्यपि पुरुष अपनेको शरीरमें स्थित माननेसे ही कर्ता और भोक्ता बनता है; तथापि इक्कीसवें श्लोकमें भगवान्ने कहा है कि प्रकृतिमें स्थित पुरुष ही भोक्ता बनता है और यहाँ कहते हैं कि शरीर में स्थित होनेपर भी पुरुष कर्ताभोक्ता नहीं है। ऐसा कहनेका तात्पर्य यह है कि प्रकृति और उसका कार्य शरीर -- दोनों एक ही हैं। अतः पुरुषको चाहे प्रकृतिमें स्थित कहो; चाहे शरीरमें स्थित कहो; एक ही बात है। एक शरीरके साथ सम्बन्ध होनेसे मात्र प्रकृतिके साथ; मात्र शरीरोंके साथ सम्बन्ध हो जाता है। वास्तवमें पुरुषका सम्बन्ध न तो व्यष्टि शरीरके साथ है और न समष्टि प्रकृतिके साथ ही है। अपना सम्बन्ध शरीरके साथ माननेसे ही वह अपनेको कर्ताभोक्ता मान लेता है। वास्तवमें वह न कर्ता है और न भोक्ता है।***सम्बन्ध --*** पूर्वश्लोकमें कहा गया कि वह पुरुष न करता है और न लिप्त होता है; तो अब प्रश्न होता है कि वह कैसे लिप्त नहीं होता और कैसे नहीं करता इसका उत्तर आगेके श्लोकमें देते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.32।। यद्यपि चैतन्य आत्मा के सान्निध्य मात्र से देहेन्द्रियादि
-उपाधियाँ स्वक्रियाओं में प्रवृत्त होती हैं; तथापि आत्मा सदा अकर्त्ता ही
-रहता है। शास्त्रों के इस प्रतिपादन को समझना वेदान्त के प्रारम्भिक
-विद्यार्थियों को कठिन प्रतीत होता है। इसलिए; उपनिषदों के ऋषियों ने विशेष
-परिश्रमपूर्वक हमें यह समझाने का प्रयत्न किया है कि किस प्रकार एकमेव
-अद्वितीय; परिपूर्ण सर्वव्यापी परमात्मा अकर्ता है। पहले भीगीता में कहा जा
-चुका है कि आत्मा क्षेत्र के साथ तादात्म्य करके जीवरूपक्षेत्रज्ञ बन जाता
-है; जो कर्मों का कर्ता और फलों का भोक्ता है। शरीरों में स्थित होने पर भी
-आत्मा के दोषमुक्तत्व को सिद्ध करने के लिए यहाँ कुछ हेतु दिये गये हैं। जब
-एक न्यायाधीश श्रीगोपाल राव किसी हत्यारे अपराधी को मृत्युदण्ड सुनाते हैं;
-तब उसकी मृत्यु का पातक न्यायाधीश को प्रभावित नहीं कर सकता। श्रीगोपाल राव
-न्यायालय में न्यायाधीश के पद पर आसीन होकर निर्णय देते हैं; न कि अपनी
-व्यक्तिगत क्षमता में। अनादि जिस वस्तु का कारण होता है; उसी का प्रारम्भ भी
-हो सकता है। प्रारम्भ रहित का अर्थ कारणरहित होगा। परम सत्य वह है जिससे
-सम्पूर्ण जगत् उत्पन्न हुआ है। अत परमात्मा कारण रहित कारण होने से अनादि
-कहा गया है। इसी कारण से वह अव्यय; अविनाशी भी है। निर्गुण गुणवान् वस्तु ही
-विकारी होती है। हमने देखा कि जगत्कारण परमात्मा अविकारी है; अत उसका
-निर्गुण होना भी आवश्यक है। यह परमात्मा अव्यय है जगत्कारण; अनादि और
-निर्गुण होने से परमात्मा का अव्ययत्व सिद्ध हो जाता है। यह परमात्मा अपने
-सान्निध्य मात्र से जड़ उपाधियों को चेतनवत् व्यवहार करने में सक्षम करता
-है; परन्तु वह स्वयं किसी प्रकार की क्रिया नहीं,करता। उपर्युक्त सिद्धांत
-वेदान्त के कुछ सूक्ष्म सिद्धांतों में से एक है; और दुर्बल मति के
-विद्यार्थियों को प्राय इसे समझने में कठिनाई अनुभव होती है। यद्यपि यह
-वेदान्त साहित्य का कठिन भाग माना गया है; तथापि प्रयत्नपूर्वक इस पर मनन
-करने से सन्देह और कठिनाई दूर हो सकती हैं। उपाधियों के सभी निषिद्ध और
-आसुरी कर्मों में भी आत्मा के अकर्तृत्वऔर निर्गुणत्व को दर्शाने के लिए;
-भगवान् कुछ दृष्टान्त देते हैं
+॥13.32॥ यद्यपि चैतन्य आत्मा के सान्निध्य मात्र से देहेन्द्रियादि उपाधियाँ स्वक्रियाओं में प्रवृत्त होती हैं; तथापि आत्मा सदा अकर्त्ता ही रहता है। शास्त्रों के इस प्रतिपादन को समझना वेदान्त के प्रारम्भिक विद्यार्थियों को कठिन प्रतीत होता है। इसलिए; उपनिषदों के ऋषियों ने विशेष परिश्रमपूर्वक हमें यह समझाने का प्रयत्न किया है कि किस प्रकार एकमेव अद्वितीय; परिपूर्ण सर्वव्यापी परमात्मा अकर्ता है। पहले भीगीता में कहा जा चुका है कि आत्मा क्षेत्र के साथ तादात्म्य करके जीवरूपक्षेत्रज्ञ बन जाता है; जो कर्मों का कर्ता और फलों का भोक्ता है। शरीरों में स्थित होने पर भी आत्मा के दोषमुक्तत्व को सिद्ध करने के लिए यहाँ कुछ हेतु दिये गये हैं। जब एक न्यायाधीश श्रीगोपाल राव किसी हत्यारे अपराधी को मृत्युदण्ड सुनाते हैं; तब उसकी मृत्यु का पातक न्यायाधीश को प्रभावित नहीं कर सकता। श्रीगोपाल राव न्यायालय में न्यायाधीश के पद पर आसीन होकर निर्णय देते हैं; न कि अपनी व्यक्तिगत क्षमता में। अनादि जिस वस्तु का कारण होता है; उसी का प्रारम्भ भी हो सकता है। प्रारम्भ रहित का अर्थ कारणरहित होगा। परम सत्य वह है जिससे सम्पूर्ण जगत् उत्पन्न हुआ है। अत परमात्मा कारण रहित कारण होने से अनादि कहा गया है। इसी कारण से वह अव्यय; अविनाशी भी है। निर्गुण गुणवान् वस्तु ही विकारी होती है। हमने देखा कि जगत्कारण परमात्मा अविकारी है; अत उसका निर्गुण होना भी आवश्यक है। यह परमात्मा अव्यय है जगत्कारण; अनादि और निर्गुण होने से परमात्मा का अव्ययत्व सिद्ध हो जाता है। यह परमात्मा अपने सान्निध्य मात्र से जड़ उपाधियों को चेतनवत् व्यवहार करने में सक्षम करता है; परन्तु वह स्वयं किसी प्रकार की क्रिया नहीं,करता। उपर्युक्त सिद्धांत वेदान्त के कुछ सूक्ष्म सिद्धांतों में से एक है; और दुर्बल मति के विद्यार्थियों को प्राय इसे समझने में कठिनाई अनुभव होती है। यद्यपि यह वेदान्त साहित्य का कठिन भाग माना गया है; तथापि प्रयत्नपूर्वक इस पर मनन करने से सन्देह और कठिनाई दूर हो सकती हैं। उपाधियों के सभी निषिद्ध और आसुरी कर्मों में भी आत्मा के अकर्तृत्वऔर निर्गुणत्व को दर्शाने के लिए; भगवान् कुछ दृष्टान्त देते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.32।। हे कौन्तेय ! अनादि और निर्गुण होने से यह परमात्मा अव्यय है।
-शरीर में स्थित हुआ भी, वस्तुत:, वह न (कर्म) करता है और न (फलों से) लिप्त
-होता है।।
+॥13.32॥ हे कौन्तेय ! अनादि और निर्गुण होने से यह परमात्मा अव्यय है। शरीर में स्थित हुआ भी, वस्तुत:, वह न (कर्म) करता है और न (फलों से) लिप्त होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! अनादि होनेसे और निर्गुण होनेसे यह अविनाशी परमात्मा[३_३१] शरीरमें स्थित होनेपर भी वास्तवमें न तो कुछ करता है और न लिप्त ही होता है[४_३१]॥३१॥  
+सम्बन्ध—शरीरमें स्थित होनेपर भी आत्मा क्यों नहीं लिप्त होता? इसपर कहते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.32॥ हे कौन्तेय, जीवात्मा अनादि और निर्गुण होने के कारण विकारहीन (अव्यय) परमात्मा तत्व ही है । यह शरीर में स्थित होते हुये भी न कुछ करती है और न ही लिपती है ।
 </details>
 </details>
 

@@ -16,7 +16,7 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 रुद्राणां शङ्करश्चास्मि वित्तेशो यक्षरक्षसाम्।  
 वसूनां पावकश्चास्मि मेरुः शिखरिणामहम्॥10.23॥
@@ -33,6 +33,7 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 ॥10.23॥ **रुद्राणाम्** एकादशानां **शङ्करो** ऽहम् **अस्मि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 10.23 Of eleven Rudras I am Sankara.
@@ -47,6 +48,7 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 **यक्ष-रक्षसां** वैश्रवणो ऽहम्;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of Yaksas and Raksasas I am Kubera, son of Visravas.
@@ -63,6 +65,7 @@ Of Yaksas and Raksasas I am Kubera, son of Visravas.
 **वसूनाम्** अष्टानां **पावको** ऽहम्;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Among the eight Vasus I am Agni.
@@ -72,6 +75,7 @@ Among the eight Vasus I am Agni.
 **शिखरिणां** शिखर-शोभिनां पर्वतानां मध्ये **मेरुर् अहम्॥**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of mountains, namely, of those mountains which shine with peaks, I am Meru.
@@ -90,6 +94,16 @@ Of mountains, namely, of those mountains which shine with peaks, I am Meru.
 <details><summary>Govindacharya</summary>
 
 'Of the Rudras, I am Śaṅkara; of the Yakshas and Rakshas, I am Vitteṣa; of the Vasus, I am Pāvaka; of the mountains, I am Meru.'
+
+Of the eleven Rudras[^gov_10_23_1], I am Śaṅkara; of the Yakshas and Rakshas, I am Vitteṣa = (lit: the Lord of Riches) = Vaiśravaṇa = Kubera.
+
+[^gov_10_23_1]: Vāyu: Pur: (1) Ajaikapād, a (2) Ahvi-bradhna, (3) Hara, (4) Nir-ṛita, (5) Īśvara, (6) Bhuvana, (7) Aṅgarāka (8) Ardha-ketu, (9) Mṛityu, (10) Sarpa, (11) Kapālin.
+
+Of the eight Vasus[^gov_10_23_2], I am Pāvaka.
+
+[^gov_10_23_2]: (1) Āpa, (2) Dhruva, (3) Soma, (4) Dhava, (5) Anila, (6) Anala or Pāvaka, (7) Pratyūsha, (8) Prabhāsa. (See Vish: Pur:).
+
+Among the mountains crowned with peaks, I am Meru.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -221,6 +235,15 @@ Eight Vasus are mentioned as – आप:, ध्रुव:, सोम:, धर�
 
 is taken to mean mountains which shine with high peaks. And among them Meru is superior due to having Golden peaks etc.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Of the Eleven Rudhra-s, I am Sankara and among the Yaksha-s and Raakshasa-s, I am Kubera, the care-taker of Wealth of all gods (the Treasurer of gods - Kubera means the most ugliest looking person). Among the Eight Vasu-s, I am Agni (the god of Fire) and among the mountains, I am Mount Meru.
+
+(the 11 Rudhra-s are Hara, Bahuruupa, Thrayambaka, Aparaajitha, Vrushaakapi, Sambhu, Kapardhi, Raivatha, MrugavyaaDha, Sarva and Kapaali. There are some variations in the names of 11 Rudhra-s and 8 Vasus in different PuraaNa-s. The Eight Vasuus are Dhara, Dhruva, Soma, Ahaha, Anila, Agni, Prathyuusha and Prabhaasa).
+
+(Lord Sri-Krishna’s AmSa-s are Sankara, Kubera, Agni and Mount Meru)
+</details>
 </details>
 
 </div>
@@ -231,66 +254,83 @@ is taken to mean mountains which shine with high peaks. And among them Meru is s
 <details><summary>शङ्करः</summary>
 
 ॥10.23॥ --,**रुद्राणाम्** एकादशानां **शंकरश् च अस्मि।  
-वित्तेशः** कुबेरः **यक्ष-रक्षसां** यक्षाणां रक्षसां च।  
-**वसूनाम्** अष्टानां **पावकश् च अस्मि** अग्निः।  
-**मेरुः शिखरिणां** शिख-रवताम् **अहम्**॥
-</details>
+वित्तेशः** कुबेरः **यक्ष-रक्षसां** यक्षाणां रक्षसां च।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.23॥ --,**रुद्राणाम्** एकादशानां **शंकरश्च अस्मि। वित्तेशः** कुबेरः **यक्षरक्षसां** यक्षाणां रक्षसां च। **वसूनाम्** अष्टानां **पावकश्च अस्मि** अग्निः। **मेरुः शिखरिणां** शिखरवताम् **अहम्**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.23 Rudranam, among the eleven Rudras, I am Sankara; and
-yaksaraksasam, among the Yaksas and goblins; I am vittesah, Kubera.
-Vasunam, among the eight Vasus; I am pavakah, Fire; and sikharinam,
-among the peaked mountains, I am Meru.
+10.23 Rudranam, among the eleven Rudras, I am Sankara; and yaksaraksasam, among the Yaksas and goblins; I am vittesah, Kubera.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.23॥ एकादश रुद्रोंमें मैं शंकर हूँ। यक्ष और राक्षसोंमें मैं धनेश्वर
-कुबेर हूँ। आठ वसुओंमें मैं पावक -- अग्नि हूँ। शिखरवालोंमें ( पर्वतोंमें
-) मैं सुमेरु पर्वत हूँ।
+॥10.23॥ एकादश रुद्रोंमें मैं शंकर हूँ। यक्ष और राक्षसोंमें मैं धनेश्वर कुबेर हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.23॥ मन्त्र-ब्राह्मण-समुदायानामृगादीनां मध्ये साम-वेदो ऽस्मीति।
-ध्यानान्तरमुदाहरति -- **वेदानाम् इति।** संघाते  
-जीवाधिष्ठिते यावत्-पञ्चत्वं
-सर्वत्र व्यापिनी चैतन्याभिव्यञ्जिकेति शेषः।
+॥10.23॥ मन्त्र-ब्राह्मण-समुदायानामृगादीनां मध्ये साम-वेदो ऽस्मीति। ध्यानान्तरमुदाहरति -- **वेदानाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पदिऩोरु रुत्तिरर्गळुळ् नाऩ् सङ्गरऩाग इरुक्किऱेऩ्। यक्षर्गळ् राक्षसर्गळुळ् तऩेस्वरऩागिय कुबेरऩाग इरुक्किऱेऩ्। ऎट्टु वसुक्कळिल् अक्ऩियाग इरुक्किऱेऩ्। मलैगळुक्कुळ् (सिगरम् उडैयवैगळुळ्) मेरुमलैयाग इरुक्किऱेऩ्।
+
+</details>
+
+</details>
+
+  
+**वसूनाम्** अष्टानां **पावकश् च अस्मि** अग्निः।   
+**मेरुः शिखरिणां** शिख-रवताम् **अहम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vasunam, among the eight Vasus; I am pavakah, Fire; and sikharinam, among the peaked mountains, I am Meru.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आठ वसुओंमें मैं पावक -- अग्नि हूँ। शिखरवालोंमें ( पर्वतोंमें ) मैं सुमेरु पर्वत हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संघाते  
+जीवाधिष्ठिते यावत्-पञ्चत्वं सर्वत्र व्यापिनी चैतन्याभिव्यञ्जिकेति शेषः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.23॥ रुद्राणाम् एकादशानां; वसूनाम् अष्टानां; शिखराणि रत्न-विशेषास् तद्वतां
-मध्ये मेरुर् अहम्।
+॥10.23॥ रुद्राणाम् एकादशानां; वसूनाम् अष्टानां; शिखराणि रत्न-विशेषास् तद्वतां मध्ये मेरुर् अहम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥10.23॥ रुद्राणां
-वीर-भद्रशेभुगिरिशाजैकपादाहिर्बुन्धय-पिनाकि-भवानीशक-पालिदिक्पति-स्थाणु-रुद्र-संज्ञानामेकादशानां
-शं करोतीति शंकरः।  
+॥10.23॥ रुद्राणां वीर-भद्रशेभुगिरिशाजैकपादाहिर्बुन्धय-पिनाकि-भवानीशक-पालिदिक्पति-स्थाणु-रुद्र-संज्ञानामेकादशानां शं करोतीति शंकरः।  
 शुंभुश्चास्मि शं भवत्य् अस्माद् इति व्युत्पत्तेः।  
-वित्तेशः
-कुबेरः।  
-वसूनां
-ध्रुवाध्वरापसोभानला-निल–प्रत्यूष-प्रभास-संज्ञानामष्टानामग्मिरस्मि।
-शिख-रवतामत्य्-उच्छ्रितानां मेरुर् अहम्।
+वित्तेशः कुबेरः।  
+वसूनां ध्रुवाध्वरापसोभानला-निल–प्रत्यूष-प्रभास-संज्ञानामष्टानामग्मिरस्मि। शिख-रवतामत्य्-उच्छ्रितानां मेरुर् अहम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.23॥ रुद्राणाम् एकादशानां मध्ये शंकरः वित्तेशो धनाध्यक्षः कुबेरः।
-यक्ष-रक्षसां यक्षाणां राक्षसानां च।  
+॥10.23॥ रुद्राणाम् एकादशानां मध्ये शंकरः वित्तेशो धनाध्यक्षः कुबेरः। यक्ष-रक्षसां यक्षाणां राक्षसानां च।  
 वसूनाम् अष्टानां पावको ऽग्निः।  
-मेरुः
-सुमेरुः शिखरिणां शिख-रवतामत्य्-उच्छ्रितानां पर्वतानां च।
+मेरुः सुमेरुः शिखरिणां शिख-रवतामत्य्-उच्छ्रितानां पर्वतानां च।
 </details>
 
 <details><summary>रामरायः - २३</summary>
@@ -308,6 +348,8 @@ among the peaked mountains, I am Meru.
 <details><summary>Mahadeva Sastri</summary>
 
 And of the Rudras I am Śaṅkara, of the Yakshas and Râkshasas the Lord of wealth, and of the Vasus I am Agni, of the mountains I am the Meru.
+
+The Rudras are eleven in number, and the Vasus eight. The Lord of wealth: Kubera.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -333,6 +375,22 @@ And of the Rudras I am Śaṅkara, of the Yakshas and Râkshasas the Lord of wea
 लोक-त्रयाधारत्वात् ।  
 बृहस्-पतिस्कन्द-सागरा अपि मद्धिभूतित्वेनोपास्या इत्याह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+ऽच = किञ्च, रुद्राणाम् एकादशानां मध्ये शङ्करोऽस्मि । यक्षरक्षसां यक्षांसि रक्षांसि च तेषां मध्ये वित्तशः कुवेरोऽस्मि । रक्षसामपि क्रूरत्वादिसाम्याद् यक्षैः सह एकीकृत्य निर्देशः । वसूनाम् अष्टानां मध्ये पावकोऽग्निरस्मि । शिखरिणां शिखरवतां मध्ये च अहम् मेरुर्मेरुनामा शिखरवान् अस्मि ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+रुद्राणामिति । किं च रुद्राणां एकादशरुद्राणां मध्ये शंकरः शं कल्याणं करोतीति शंकरः नीलकंठः अहं अस्मि । यक्षरक्षसां यक्षाश्च रक्षांसि च यक्षरक्षांसि तेषां मध्ये वित्तेशः वित्तानां द्रव्याणां ईशः वित्तेशः कुबेरः अहं अस्मि । वसूनां अष्टानां मध्ये पावकः हविर्वहः अहं अस्मि । किं च शिखरिणां शिखराणि येषां संति ते शिखरिणः तेषां शिखरवतां पर्वतानां मध्ये मेरुः सुवर्णमयः पृथिवीमध्यभागस्थः अहं अस्मि ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+२५ ) त्वन्यान्थेवोक्तानि ऽप्राणोऽपानस्तथा व्यान उदानश्च समानकः । नागश्च कृकलः कूर्मो देवदत्तो धनञ्जयः ॥ प्रवहो विवहः शङ्कः संवहश्च परावहः । उद्वहश्चावहः शंकुः कालः श्वासोऽनिलोऽनलः ॥ प्रतिमः कुकुदः कान्तः शुचिः श्वेतोऽजितो गुरुः । संज्ञाप्रवर्तकः कालोऽर्दितः सौम्यः कपिञ्जलः ॥ मण्डूकः सन्ततः सिद्धो रक्तः कृष्णः पिकः शुकः । यतिर्भीमो हन्तुः पिङ्गोऽहः प्राणः कम्पनस्तथा । सप्तसप्तकसङ्ख्याता मरुतोऽमी प्रकीर्तिताःऽ ॥ इति ।
+
+रुद्राणामिति । रुद्राणामेकादशानां शङ्करश्चास्मि । वित्तेश्रो वैश्रवणः । वसूनां मध्ये पावकोऽस्मि ।
 </details>
 </details>
 
@@ -354,6 +412,16 @@ And of the Rudras I am Śaṅkara, of the Yakshas and Râkshasas the Lord of wea
 <details><summary>Subba Rau</summary>
 
 And of the Rudras I am Sankara; I am Kubera (the lord of wealth) of the Yakshas and Rakshasas; and of the Vasus I am Pâvaka; of mountains, Meru am I;
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+रुद्राणामिति ॥ रुद्राणाम् एकादशानां मध्ये शङ्कर उमापतिरस्मि । सजातीयश्रैष्ठ्यदत्वेन तत्रास्मि । वित्तेशः कुबेरोऽस्मि । वसूनाम् अष्टानां पावकः सजातीयश्रैष्ठ्यदस्तत्रास्मि । शिखरिणां पर्वतानां मेरुः कनकगिरिः पूर्ववत् ॥ २३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+रुद्राणाम् एकादशानाम्। वित्तेशः कुबेरः। वसूनाम् अष्टानां पावकः अग्निः। मेरुः सुमेरुः। शिखरिणां पर्वतानाम्।
 </details>
 </details>
 
@@ -400,18 +468,12 @@ And of the Rudras I am Sankara; I am Kubera (the lord of wealth) of the Yakshas 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.23॥ रुद्राणामिति। एकादशानां मध्ये वा मूलं शङ्करोऽस्मि वैषणवत्वेन
-माननीयः। वित्तेशो मम कोशाधिकारी। वसूनां मध्ये पावको
-भगवन्मुखभूतोऽग्निरहम्।
+॥10.23॥ रुद्राणामिति। एकादशानां मध्ये वा मूलं शङ्करोऽस्मि वैषणवत्वेन माननीयः। वित्तेशो मम कोशाधिकारी। वसूनां मध्ये पावको भगवन्मुखभूतोऽग्निरहम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.23॥ रुद्राणां तामसानामेकादशानां च मध्ये शङ्करः सुखकरः सर्वेषां
-भक्तिज्ञानोपदेशकोऽस्मि। यक्षरक्षसां वित्तेशः कुबेरोऽस्मि। वसूनां मध्ये
-मुख्यतया द्रोणोऽस्मि। अतएवद्रोणो वसूनां प्रवरः इति श्रीभागवते
-\[10।8।48\] उक्तम्। च पुनः पावकः अग्निरस्मि। शिखरिणां शिखरवतामुच्चानां
-मध्ये मेरुरहमस्मि।
+॥10.23॥ रुद्राणां तामसानामेकादशानां च मध्ये शङ्करः सुखकरः सर्वेषां भक्तिज्ञानोपदेशकोऽस्मि। यक्षरक्षसां वित्तेशः कुबेरोऽस्मि। वसूनां मध्ये मुख्यतया द्रोणोऽस्मि। अतएवद्रोणो वसूनां प्रवरः इति श्रीभागवते \[10।8।48\] उक्तम्। च पुनः पावकः अग्निरस्मि। शिखरिणां शिखरवतामुच्चानां मध्ये मेरुरहमस्मि।
 </details>
 </details>
 
@@ -421,9 +483,44 @@ And of the Rudras I am Sankara; I am Kubera (the lord of wealth) of the Yakshas 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.23॥**रुद्राणामिति।** यक्षरक्षसामिति। राक्षसानामपि
-क्रूरत्वादिसाम्याद्यक्षैः सहैकीकृत्य निर्देशः। तेषां मध्ये वित्तेशः
-कुबेरोऽस्मि। पावकोऽग्निः। शिखरिणां शिखरवतामुच्छ्रितानां मध्ये मेरुः।
+॥10.23॥**रुद्राणामिति।** यक्षरक्षसामिति। राक्षसानामपि क्रूरत्वादिसाम्याद्यक्षैः सहैकीकृत्य निर्देशः। तेषां मध्ये वित्तेशः कुबेरोऽस्मि। पावकोऽग्निः। शिखरिणां शिखरवतामुच्छ्रितानां मध्ये मेरुः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+वित्तेशः कुवेरः ॥२३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+रुद्राणाम् एकादशानां मध्ये शङ्कराख्यो रुद्रो ऽहम् । यक्ष-रक्षसाम् आधिपो वित्तेशः कुवेरो ऽहम् । वसूनाम् अष्टानां मध्ये पावको ऽग्निर् अहम् । शिखरिणाम् अत्युच्छ्रितानां मध्ये मेरुः स्वर्णाचलो ऽहम् ॥२३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+रुद्राणामिति । एकादशरुद्राणां मध्ये शंकरोऽहमस्मि । यक्षरक्षसां पतिर्यो वित्तेशः कुबेरः सोऽहं, वसूनामष्टानां मध्ये पावकोऽग्निश्चास्मि । शिखरिणां शिखरवतामत्युच्छ्रितो मेरुरहम् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+रुद्राणामेकादशरुद्राणां मध्ये शङ्करः कालरुद्रः अहमेव ।  
+यक्षरक्षसां मध्ये वित्तेशः कुबेरोऽहमेव । वसूनामष्टानां मध्ये पावकोऽग्निरहमेव । शिखरिणां शिखरवतां मध्ये मेरुः मेरुपर्वतः अहमेव ॥ २३ ॥
+</details>
 
 </details>
 
@@ -439,49 +536,67 @@ And of the Rudras I am Sankara; I am Kubera (the lord of wealth) of the Yakshas 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.23 Among the Rudras \[Aja, Ekapada, Ahirbudhnya, Pinaki, Aparajita,
-Tryam-baka, Mahesvara, Vrsakapi, Sambhu, Harana and Isvara. Different Puranas give different lists of eleven names.-Tr,\] I am Sankara, and among the Yaksas and goblins I am Kubera \[God of wealth. Yaksas are a class of demigods who attend on him and guard his wealth.\]. Among the Vasus \[According to the V.P. they are: Apa, dhruva, Soma, Dharma,
-Anila, Anala (Fire), Pratyusa and Prabhasa. The Mbh. and the Bh. given a different list.-Tr.\] I am Fire, and among the mountains I am Meru.
+10.23 Among the Rudras \[Aja, Ekapada, Ahirbudhnya, Pinaki, Aparajita, Tryam-baka, Mahesvara, Vrsakapi, Sambhu, Harana and Isvara. Different Puranas give different lists of eleven names.-Tr,\] I am Sankara, and among the Yaksas and goblins I am Kubera \[God of wealth. Yaksas are a class of demigods who attend on him and guard his wealth.\]. Among the Vasus \[According to the V.P. they are: Apa, dhruva, Soma, Dharma, Anila, Anala (Fire), Pratyusa and Prabhasa. The Mbh. and the Bh. given a different list.-Tr.\] I am Fire, and among the mountains I am Meru.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-10.23 Among Forces of Vitality I am the life, I am Mammon to the heathen and the godless; I am the Energy in fire, earth, wind, sky, heaven, sun,
-moon and planets; and among mountains am the Mount Meru.
+10.23 Among Forces of Vitality I am the life, I am Mammon to the heathen and the godless; I am the Energy in fire, earth, wind, sky, heaven, sun, moon and planets; and among mountains am the Mount Meru.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-10.23. And of the Rudras, I am Sankara; of the Yaksas and the Raksas,
-\[I am\] the Lord-of-Wealth (Kubera); of the Vasus, I am the Fire-god;
-of the mountains, I am the Meru.
+10.23. And of the Rudras, I am Sankara; of the Yaksas and the Raksas, \[I am\] the Lord-of-Wealth (Kubera); of the Vasus, I am the Fire-god; of the mountains, I am the Meru.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-10.23 And, among the Rudras I am Sankara; among the Yakshas and Rakshasas, the Lord of wealth (Kubera); among the Vasus I am Pavaka
-(fire); and among the (seven) mountains I am the Meru.
+10.23 And, among the Rudras I am Sankara; among the Yakshas and Rakshasas, the Lord of wealth (Kubera); among the Vasus I am Pavaka (fire); and among the (seven) mountains I am the Meru.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.23 रुद्राणाम् among the Rudras; शङ्करः Sankara; च and; अस्मि (I) am;
-वित्तेशः Kubera; यक्षरक्षसाम्,among celestial fairies and spirits;
-वसूनाम् among Vasus; पावकः Pavaka; च and; अस्मि (I) am; मेरुः Meru;
-शिखरिणाम् of mountains; अहम् I.Commentary Rudras are eleven in number.
-The ten vital airs (Pranas and the UpaPranas; which are five each) and the mind are the eleven Rudras. They are so called because they produce grief when they depart from the body. They have been symbolised in the Puranas as follows Virabhadra; Sankara; Girisa; Ajaikapati;
-Bhuvanadhisvara; Aherbhujya; Pinaki; Aparajita; Kapali; Sthanu and Bhaga. Among these Rudras; Sankara is regarded as the chief.Vasus are earth; water; fire; air; ether; sun; moon and stars. They are so called because they comprehend the whole universe within them. They have been symbolised in the Puranas as follows Apah; Dhruva; Soma; Dhara; Anila;
-Anala; Pratyusa and Prabhasa. Of these Anala or Pavaka (fire) is the chief.
+10.23 रुद्राणाम् among the Rudras; शङ्करः Sankara; च and; अस्मि (I) am; वित्तेशः Kubera; यक्षरक्षसाम्,among celestial fairies and spirits; वसूनाम् among Vasus; पावकः Pavaka; च and; अस्मि (I) am; मेरुः Meru; शिखरिणाम् of mountains; अहम् I.Commentary Rudras are eleven in number. The ten vital airs (Pranas and the UpaPranas; which are five each) and the mind are the eleven Rudras. They are so called because they produce grief when they depart from the body. They have been symbolised in the Puranas as follows Virabhadra; Sankara; Girisa; Ajaikapati; Bhuvanadhisvara; Aherbhujya; Pinaki; Aparajita; Kapali; Sthanu and Bhaga. Among these Rudras; Sankara is regarded as the chief.Vasus are earth; water; fire; air; ether; sun; moon and stars. They are so called because they comprehend the whole universe within them. They have been symbolised in the Puranas as follows Apah; Dhruva; Soma; Dhara; Anila; Anala; Pratyusa and Prabhasa. Of these Anala or Pavaka (fire) is the chief.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of the Rudras I am Sankara, of the Yakshas and Rakshasas I am the Kubera, of the Vasus I am Fire, and among mountains I am Meru.
+
+Of the Rudras etc. In the phrase, 'of the Yakshas and Rakshasas', Rakshasas are enumerated with the Yakshas, since the two are alike as regards cruelty, etc. Amongst them I am the lord of wealth—Kubera. Pāvaka, Fire. Of things possessing peaks—of lofty objects, i.e., of mountains, I am Meru.
 </details>
 
 <details><summary>Telang</summary>
 
 And I am Sankara among the Rudras, the lord of wealth among Yakshas and Rakshases. And I am fire among the Vasus, and Meru among the high-topped (mountains).
+</details>
+
+<details><summary>Ganguli</summary>
+
+I am Sankara among the Rudras, the Lord of treasures among the Yakshas and the Rakshasas; I am Pavaka among the Vasus, and Meru among the peaked (mountains).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And of the Rudras I am Sankara, of the Yakshas and Râkshasas the Lord of wealth (Kuvera), of the Vasus I am Pâvaka, and of mountains, Meru am I.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And of the Rudras[^226]Shankara am I; Vittesha of the Yakshas and Râkshasas[^227]and of the Vasus[^228]I am Pâvaka; Meru of high mountains am I. (23)
+
+[^226]: "† Celestial beings. "
+
+[^227]: " Semi human beings"
+
+[^228]: " Celestial beings"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And of the Rudras Shaṅkara am I; Vittesha of the Yakṣhas and Râkṣhasas; and of the Vasus I am Pâvaka; Meru of high mountains am I. (23)
+
+**रुद्राणाम्** of the Rudras; **शंकरः** Shaṅkara; **च** and; **अस्मि** (I) am; **वित्तेशः** Vittesha, or Kubera; **यक्षरक्षसाम्= यक्षाणां च रक्षसां च** of Yakshins, and of Ṛâk-hasas, and; **वसूनाम्** of Vasus; **पावकः** Pâvaka; **च** and; **अस्मि** (I) am; **मेरुः** Meru; **शिखरिणाम् = शिखराणि एषां संति इति तेषां** peaks of which, (there) are, thus, of them; **अहं** I.
 </details>
 </details>
 
@@ -492,67 +607,36 @@ And I am Sankara among the Rudras, the lord of wealth among Yakshas and Rakshase
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.23।। रुद्रोंमें शंकर और यक्ष-राक्षसोंमें कुबेर मैं हूँ। वसुओंमें
-पावक (अग्नि) और शिखरवाले पर्वतोंमें सुमेरु मैं हूँ।
+॥10.23॥ रुद्रोंमें शंकर और यक्ष-राक्षसोंमें कुबेर मैं हूँ। वसुओंमें पावक (अग्नि) और शिखरवाले पर्वतोंमें सुमेरु मैं हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.23।।***व्याख्या--*'रुद्राणां शंकरश्चास्मि'--** हर, बहुरूप,
-त्र्यम्बक आदि ग्यारह रुद्रोंमें शम्भु अर्थात् शंकर सबके अधिपति हैं। ये
-कल्याण प्रदान करनेवाले और कल्याणस्वरूप हैं। इसलिये भगवान्ने इनको अपनी
-विभूति बताया है।
+॥10.23॥***व्याख्या--*'रुद्राणां शंकरश्चास्मि'--** हर, बहुरूप, त्र्यम्बक आदि ग्यारह रुद्रोंमें शम्भु अर्थात् शंकर सबके अधिपति हैं। ये कल्याण प्रदान करनेवाले और कल्याणस्वरूप हैं। इसलिये भगवान्ने इनको अपनी विभूति बताया है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.23।। मैं रुद्रों में शंकर हूँ जीवन का अध्ययन करने वाले
-विद्यार्थियों को नाश के अधिष्ठाता देवता के रूप में रुद्र की कल्पना को
-भलीभाँति समझना चाहिये। प्रत्येक परवर्ती (आगामी) रचना के पूर्व नाश होना
-आवश्यक है। फल को स्थान देने के लिए फूल को नष्ट होना पड़ता है और बीज को
-प्राप्त करने के लिए फल का विनाश आवश्यक है। ये बीज पुन नष्ट होकर पौधे को
-जन्म देते हैं। इस प्रकार; प्रत्येक प्रगति और विकास के पूर्व रचनात्मक
-विनाश की एक अखण्ड शृंखला बनी रहती है। इस तथ्य को सूक्ष्मदर्शी
-तत्त्वचिन्तक ऋषियों ने पहचाना; और ज्ञान की परिपक्वता में निर्भय होकर
-उन्होंने रचनात्मक विनाश के सुखदायक देवता शंकर को सम्मान दिया और उनका
-पूजार्चन किया। मैं यक्ष और राक्षसों में कुबेर हूँ स्वर्ग के धन के
-कोषाध्यक्ष कुबेर कहे जाते हैं। कुबेर शब्द का अर्थ है कुत्सित शरीर वाला।
-पुराणों में इसका वर्णन इस प्रकार किया गया है कुबेर अत्यन्त कुत्सित
-राक्षसी प्राणी है; स्थूल एवं ह्रस्व काय; (त्रिपाद) तीन पैरों वाले; विशाल
-उदर के; लघु मस्तक वाले और जिसके आठ दांत बाहर निकले हुये हैं। स्वर्ग के
-इस कोषाध्यक्ष की सहायता के लिए उसी के समान कुरूप; भोगवादी और क्रूरचिन्तक
-यक्ष और राक्षसों की नियुक्ति होती है; जो कोष रक्षा में कुबेर की सहायता
-करते हैं। यह उल्लेखनीय है कि भारतीय ऋषिगण पूँजीवाद के कितने विरोधी थे कि
-उन्होंने धनपति कुबेर को अत्यन्त हास्यास्पद और विकृत आकृति वाला इतना
-कुरूप चित्रित किया है कि हमें हँसी भी नहीं आ सकती। मैं वसुओं में अग्नि
-हूँ वेदों में आठ वसुओं का वर्णन किया गया है; जो ऋतुओं के अधिष्ठाता देवता
-हैं। छान्दोग्य उपनिषद् में कहा गया है कि इन वसुओं का मुख अग्नि है। वहाँ;
-मुख से तात्पर्य अनुभव और भोग के साधन से है। अत; आत्मा ही वह स्रोत है;
-जहाँ से हमें समस्त ऋतुओं के अनुभव प्राप्त होते हैं। बाह्य प्रकृति में छ
-ऋतुएँ हैं; तथा दो ऋतुएँ मन की हैं सुख और दुख। इस प्रकार यहाँ आठ ऋतुओं का
-निर्देश है। बसन्त ऋतु में यदि वियोग के कारण हम दुखी हों; तो उस ऋतु के
-फूल भी हमारे लिए अश्रुधार बहाते हुए प्रतीत होते हैं जबकि मन में सफलता का
-पूर्ण आनन्द उमड़ रहा हो तो शरद ऋतु के पर्णहीन वृक्ष भी हमें आनन्द का
-नृत्य करते प्रतीत होते हैं इस कारण ये दो आन्तरिक ऋतुएँ हैं। इन सबका
-अनुभव आत्मचैतन्य की उपस्थिति में ही हो सकता है; अन्यथा नहीं। मैं समस्त
-पर्वतों में मेरु पर्वत हूँ मेरु एक पौराणिक पर्वत है; जिसका प्राचीन
-हिन्दू भूगोल शास्त्र में विश्व के मध्य बिन्दु के रूप में वर्णन किया गया
-है। इस पर्वत के ऊपर देवता वास करते हैं और इसके नीचे सप्तद्वीप फैले हुए
-हैं; जिनसे यह जगत् बना है। मेरु पर्वत की ऊँचाई सात से आठ हजार मील मानी
-गई है; जिसके शिखर से गंगा सभी दिशाओं में बहती है। इस वर्णन से अनेक
-विद्वानों का यह मत बना कि यह हिमालय का वर्णन है; जो; निसन्देह ही;
-अस्वीकार्य नहीं हो सकता। परन्तु हम उसे वस्तुत गूढ़ सांकेतिक भाषा में
-किया गया तत्त्व का वर्णन मानेंगे। मेरु पर्वत ऐसे प्रभावी स्थान का सूचक
-है जिसका आधार जम्बू द्वीप में है। जिसके उच्च शिखर से अध्यात्म ज्ञान की
-गंगा समस्त द्वीपों का कल्याण करने के लिए प्रवाहित होती है। परिचित जगत् की
-वस्तुओं में आत्मा की प्रतिष्ठा को बताते हुए आगे कहते हैं
+॥10.23॥ मैं रुद्रों में शंकर हूँ जीवन का अध्ययन करने वाले विद्यार्थियों को नाश के अधिष्ठाता देवता के रूप में रुद्र की कल्पना को भलीभाँति समझना चाहिये। प्रत्येक परवर्ती (आगामी) रचना के पूर्व नाश होना आवश्यक है। फल को स्थान देने के लिए फूल को नष्ट होना पड़ता है और बीज को प्राप्त करने के लिए फल का विनाश आवश्यक है। ये बीज पुन नष्ट होकर पौधे को जन्म देते हैं। इस प्रकार; प्रत्येक प्रगति और विकास के पूर्व रचनात्मक विनाश की एक अखण्ड शृंखला बनी रहती है। इस तथ्य को सूक्ष्मदर्शी तत्त्वचिन्तक ऋषियों ने पहचाना; और ज्ञान की परिपक्वता में निर्भय होकर उन्होंने रचनात्मक विनाश के सुखदायक देवता शंकर को सम्मान दिया और उनका पूजार्चन किया। मैं यक्ष और राक्षसों में कुबेर हूँ स्वर्ग के धन के कोषाध्यक्ष कुबेर कहे जाते हैं। कुबेर शब्द का अर्थ है कुत्सित शरीर वाला। पुराणों में इसका वर्णन इस प्रकार किया गया है कुबेर अत्यन्त कुत्सित राक्षसी प्राणी है; स्थूल एवं ह्रस्व काय; (त्रिपाद) तीन पैरों वाले; विशाल उदर के; लघु मस्तक वाले और जिसके आठ दांत बाहर निकले हुये हैं। स्वर्ग के इस कोषाध्यक्ष की सहायता के लिए उसी के समान कुरूप; भोगवादी और क्रूरचिन्तक यक्ष और राक्षसों की नियुक्ति होती है; जो कोष रक्षा में कुबेर की सहायता करते हैं। यह उल्लेखनीय है कि भारतीय ऋषिगण पूँजीवाद के कितने विरोधी थे कि उन्होंने धनपति कुबेर को अत्यन्त हास्यास्पद और विकृत आकृति वाला इतना कुरूप चित्रित किया है कि हमें हँसी भी नहीं आ सकती। मैं वसुओं में अग्नि हूँ वेदों में आठ वसुओं का वर्णन किया गया है; जो ऋतुओं के अधिष्ठाता देवता हैं। छान्दोग्य उपनिषद् में कहा गया है कि इन वसुओं का मुख अग्नि है। वहाँ; मुख से तात्पर्य अनुभव और भोग के साधन से है। अत; आत्मा ही वह स्रोत है; जहाँ से हमें समस्त ऋतुओं के अनुभव प्राप्त होते हैं। बाह्य प्रकृति में छ ऋतुएँ हैं; तथा दो ऋतुएँ मन की हैं सुख और दुख। इस प्रकार यहाँ आठ ऋतुओं का निर्देश है। बसन्त ऋतु में यदि वियोग के कारण हम दुखी हों; तो उस ऋतु के फूल भी हमारे लिए अश्रुधार बहाते हुए प्रतीत होते हैं जबकि मन में सफलता का पूर्ण आनन्द उमड़ रहा हो तो शरद ऋतु के पर्णहीन वृक्ष भी हमें आनन्द का नृत्य करते प्रतीत होते हैं इस कारण ये दो आन्तरिक ऋतुएँ हैं। इन सबका अनुभव आत्मचैतन्य की उपस्थिति में ही हो सकता है; अन्यथा नहीं। मैं समस्त पर्वतों में मेरु पर्वत हूँ मेरु एक पौराणिक पर्वत है; जिसका प्राचीन हिन्दू भूगोल शास्त्र में विश्व के मध्य बिन्दु के रूप में वर्णन किया गया है। इस पर्वत के ऊपर देवता वास करते हैं और इसके नीचे सप्तद्वीप फैले हुए हैं; जिनसे यह जगत् बना है। मेरु पर्वत की ऊँचाई सात से आठ हजार मील मानी गई है; जिसके शिखर से गंगा सभी दिशाओं में बहती है। इस वर्णन से अनेक विद्वानों का यह मत बना कि यह हिमालय का वर्णन है; जो; निसन्देह ही; अस्वीकार्य नहीं हो सकता। परन्तु हम उसे वस्तुत गूढ़ सांकेतिक भाषा में किया गया तत्त्व का वर्णन मानेंगे। मेरु पर्वत ऐसे प्रभावी स्थान का सूचक है जिसका आधार जम्बू द्वीप में है। जिसके उच्च शिखर से अध्यात्म ज्ञान की गंगा समस्त द्वीपों का कल्याण करने के लिए प्रवाहित होती है। परिचित जगत् की वस्तुओं में आत्मा की प्रतिष्ठा को बताते हुए आगे कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.23।। मैं (ग्यारह) रुद्रों में शंकर हूँ और यक्ष तथा राक्षसों में
-धनपति कुबेर (वित्तेश) हूँ; (आठ) वसुओं में अग्नि हूँ तथा शिखर वाले
-पर्वतों में मेरु हूँ।।
+॥10.23॥ मैं (ग्यारह) रुद्रों में शंकर हूँ और यक्ष तथा राक्षसों में धनपति कुबेर (वित्तेश) हूँ; (आठ) वसुओं में अग्नि हूँ तथा शिखर वाले पर्वतों में मेरु हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+मैं एकादश रुद्रोंमें शंकर हूँ[१] और यक्ष तथा राक्षसोंमें धनका स्वामी कुबेर हूँ। मैं आठ वसुओंमें अग्नि हूँ[२] और शिखरवाले पर्वतोंमें सुमेरु पर्वत हूँ[३]॥
+
+[१]:हर, बहुरूप, त्र्यम्बक, अपराजित, वृषाकपि, शम्भु, कपर्दी, रैवत, मृगव्याध, शर्व और कपाली—ये ग्यारह रुद्र कहलाते हैं—
+
+[३]:समस्त नक्षत्र सुमेरु पर्वतकी परिक्रमा करते हैं और सुमेरु पर्वत नक्षत्र और द्वीपोंका केन्द्र तथा सुवर्ण और रत्नोंका भण्डार माना जाता है तथा उसके शिखर अन्य पर्वतोंकी अपेक्षा ऊँचे हैं। इस प्रकार शिखरवाले पर्वतोंमें प्रधान होनेसे सुमेरुको भगवान्ने अपना स्वरूप बतलाया है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.23॥ रुद्रों में मैं शंकर (शिव जी) हूँ, और यक्ष एवं राक्षसों में कुबेर हूँ । वसुयों में मैं अग्नि (पावक) हूँ । और शिखर वाले पर्वतों में मैं मेरु हूँ ।
 </details>
 </details>
 

@@ -16,7 +16,7 @@ title = "07 रजो रागात्मकम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/07_rajo_rAgAtmakam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 रजो रागात्मकं विद्धि तृष्णासङ्गसमुद्भवम्।  
 तन्निबध्नाति कौन्तेय कर्मसङ्गेन देहिनम्॥14.7॥
@@ -33,6 +33,7 @@ title = "07 रजो रागात्मकम्"
 ॥14.7॥ **रजो रागात्मकं** राग-हेतु-भूतम्; रागो योषित्-पुरुषयोर् अन्योन्य-स्पृहा।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 14.7 Rajas is of the nature of passion, namely, it causes sexual desire. 'Passion' (Raga) is mutual yearning between a man and a woman.
@@ -54,6 +55,7 @@ title = "07 रजो रागात्मकम्"
 सङ्गः पुत्र-मित्रादिषु सम्बन्धिषु संश्लेष-स्पृहा।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Springing from thirst and attachment' means it is the source of sensuality and attachment. 'Trsna', (thirst, sensuality) is the longing for all sense-objects, such as sound etc. 'Sanga' (attachment) is the inordinate longing for union with one's sons, friends and such other relations.
@@ -73,6 +75,7 @@ title = "07 रजो रागात्मकम्"
 तथा **देहिनं** कर्मसु क्रियासु स्पृहा-जनन-द्वारेण निबध्नाति;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 By creating longing for actions, it binds the embodied self.
@@ -99,6 +102,7 @@ By creating longing for actions, it binds the embodied self.
 तद् एवं रजो राग-तृष्णा-सङ्ग-हेतुः कर्म-सङ्ग-हेतुश् चेत्य् उक्तं भवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Whatever actions have been begun by the self from longiing for sensual enjoyments, they become the cause of births in bodies that constitute the means for experiencing such enjoyments. Therefore Rajas binds the embodied self through attachment to actions. What is said is this: Rajas is the cause of sexuality, sensuality and attachment, and of constant engagement in actions.
@@ -118,6 +122,18 @@ Whatever actions have been begun by the self from longiing for sensual enjoyment
 <details><summary>Govindacharya</summary>
 
 'Rajas, know, Kaunteya! is lustful; it engenders desire and attachment; it ties the embodied to work.'
+
+Rajas is lustful or the cause of lust. Rāga = Lust, concupiscence or carnal desire between males and females.
+
+Rajas is the birth-place of tṛishṇā and saṅga.
+
+Tṛishṇa is desire or thirst for all sensual enjoyments, such as sound (= music) etc.
+
+Saṅga is attachment or desire to be united to, or to be in the company of, sons, friends etc.
+
+Thus Rajas, by engendering desires, ties one (or prompts one) to activity or active works. A pruriency for active engagements or undertakings; then performance of works of the kinds of merits and demerits—thus does Rajas become the reason for one being born in such places and such bodies as are peculiarly suited to enjoy the fruits of such (Rājasa-) labours.
+
+Hence by provoking an itching for works, Rajas confines a man. Hence Rajas is said to be the cause of lust, sensual desires and attachment.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -463,6 +479,13 @@ engage in acts which are the means to acquire them. That would lead to attachmen
 
 difference is explained thus – the quality of satva has happiness as the main objective and to attain that it leads to attachment in other things. While the quality of rajas has those respective substances and actions themselves as the main objects and is indifferent to small or excess happiness. Rajas makes one desire for even small happiness and engage in acts to achieve it is the bhaava.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son, Arjuna) The Rajas is of the nature of Passion arising out of deep desire and attachment. Rajas also binds the embodied Soul with attachment to work, work and more work.
+
+(Passion – raaga or anuraaga, also means excessive attachment to the spouse, or the opposite sex, with an insatiable desire for sense-gratification. This insatiable desire – thRushNa, can also be excessive longing for all kinds of sense-objects, which lead to sense-gratification - audio, visual, touch, aroma and taste. This Rajas of the nature of attachment leads to sexuality, sensuality, pleasure-seeking with an endless and unimaginable attachment to family, friends and possessions, that certainly leads the embodied Soul to innumerable and endless cycles of Births-&-Deaths).
+</details>
 </details>
 
 </div>
@@ -472,100 +495,98 @@ difference is explained thus – the quality of satva has happiness as the main 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥14.7॥ --,**रजः रागात्मकं** रञ्जनात् रागः गैरिकादिवद्रागात्मकं **विद्धि** जानीहि।  
+॥14.7॥ --,**रजः रागात्मकं** रञ्जनात् रागः गैरिकादिवद्रागात्मकं **विद्धि** जानीहि।   
 **तृष्णासङ्ग-समुद्भवं** तृष्णा अप्राप्ताभिलाषः;  
 आसङ्गः प्राप्ते विषये मनसः प्रीति-लक्षणः संश्लेषः;  
-तृष्णासङ्गयोः समुद्भवं तृष्णासङ्ग-समुद्भवम्।  
-तन्निबध्नाति **तत्** रजः **निबध्नाति कौन्तेय  
-कर्म-सङ्गेन;** दृष्टादृष्टार्थेषु कर्मसु सञ्जनं  
-तत्परता कर्म-सङ्गः; तेन निबध्नाति रजः **देहिनम्**॥
-</details>
+तृष्णासङ्गयोः समुद्भवं तृष्णासङ्ग-समुद्भवम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.7॥ --,**रजः रागात्मकं** रञ्जनात् रागः गैरिकादिवद्रागात्मकं **विद्धि** जानीहि। **तृष्णासङ्गसमुद्भवं** तृष्णा अप्राप्ताभिलाषः; आसङ्गः प्राप्ते विषये मनसः प्रीतिलक्षणः संश्लेषः; तृष्णासङ्गयोः समुद्भवं तृष्णासङ्गसमुद्भवम्। तन्निबध्नाति **तत्** रजः **निबध्नाति कौन्तेय कर्मसङ्गेन;** दृष्टादृष्टार्थेषु कर्मसु सञ्जनं तत्परता कर्मसङ्गः; तेन निबध्नाति रजः **देहिनम्**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.7 Viddhi, know; rajas to be ragatmakam, of the nature of passion
-(-raga is derived in the sense of that which colours-), having the
-property of colouring, like the ochre pigment etc.;
-trsna-asanga-samud-bhavam, born of hankering and attachment-hankering is
-the longing for things not acired; attachment is the clining-of the
-nature of fondness-of the mind to things in possession. O son of Kunti,
-tat, that, that rajas; nibadhnati, binds; dehinam, the embodied one;
-karma-sangena, through attachment to actions. Deep involvement in
-actions related to seen or unseen objects is karmasangah. Rajas binds
-through that.
+14.7 Viddhi, know; rajas to be ragatmakam, of the nature of passion (-raga is derived in the sense of that which colours-), having the property of colouring, like the ochre pigment etc.; trsna-asanga-samud-bhavam, born of hankering and attachment-hankering is the longing for things not acired; attachment is the clining-of the nature of fondness-of the mind to things in possession.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.7॥ अप्राप्त वस्तुकी अभिलाषाका नाम तृष्णा है और प्राप्त विषयोंमें
-मनकी प्रीतिरूप स्नेहका नाम आसक्ति है; इन तृष्णा और आसक्तिकी उत्पत्तिके
-कारणरूप रजोगुणको रागात्मक जान। अर्थात् गेरू आदि रंगोंकी भाँति ( पुरुषको
-विषयोंके साथ ) उनमें आसक्त करके तद्रूप करनेवाला होनेसे; इसको तू रागरूप
-समझ। हे कुन्तीपुत्र वह रजोगुण; इस शरीरधारी क्षेत्रज्ञको कर्मासक्तिसे
-बाँधता है। दृष्ट और अदृष्ट फल देनेवाले जो कर्म हैं उनमें आसक्ति --
-तत्परताका नाम कर्मासक्ति है; उसके द्वारा बाँधता है।
+॥14.7॥ अप्राप्त वस्तुकी अभिलाषाका नाम तृष्णा है और प्राप्त विषयोंमें मनकी प्रीतिरूप स्नेहका नाम आसक्ति है; इन तृष्णा और आसक्तिकी उत्पत्तिके कारणरूप रजोगुणको रागात्मक जान। अर्थात् गेरू आदि रंगोंकी भाँति ( पुरुषको विषयोंके साथ ) उनमें आसक्त करके तद्रूप करनेवाला होनेसे; इसको तू रागरूप समझ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.7॥ रजस्-तर्हि किं-लक्षणं कथं वा पुरुषं निबध्नातीत्याशङ्क्याह -- **रज
-इति।** रज्यते संसृज्यते ऽनेन पुरुषो दृश्यैर् इति रागोऽसावात्मास्येति
-रागात्मकं रजो जानीहीत्याह -- **रञ्जनाद् इति।** समुद्भवत्य् अस्माद् इति
-समुद्भवस्तृष्णा चासङ्गश् च तृष्णासङ्गौ तयोः समुद्भवस्तम् इति विग्रहं
-गृहीत्वा कार्य-द्वारा रजो विवक्षुस्तृष्णासङ्गयोर् अर्थ-भेदम् आह --
-**तृष्णेत्यादिना।** रजसो लक्षणम् उक्त्वा  
-निबन्धृत्वप्रकारम् आह -- **तद् रज
-इति।** कर्म-सङ्गं विभजते -- **दृष्टेति।** अकर्तारम् एव पुरुषं
-करोमीत्य्-अभिमानेन प्रवर्तयतीत्यर्थः।
+॥14.7॥ रजस्-तर्हि किं-लक्षणं कथं वा पुरुषं निबध्नातीत्याशङ्क्याह -- **रज इति।** रज्यते संसृज्यते ऽनेन पुरुषो दृश्यैर् इति रागोऽसावात्मास्येति रागात्मकं रजो जानीहीत्याह -- **रञ्जनाद् इति।** समुद्भवत्य् अस्माद् इति समुद्भवस्तृष्णा चासङ्गश् च तृष्णासङ्गौ तयोः समुद्भवस्तम् इति विग्रहं गृहीत्वा कार्य-द्वारा रजो विवक्षुस्तृष्णासङ्गयोर् अर्थ-भेदम् आह -- **तृष्णेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+रजोगुणमाऩदु रागात्मगमागुम्। ऎव्वाऱु ऎऩिल् कावि मुदलिय निऱङ्गळ् पोल् पुरुषर्गळै विषयङ्गळिल् पऱ्ऱडै यच् चॆय्दु अन्द रूबमागवे आवदाल् अदै रागरूबम् ऎऩ्ऱु अऱि। किडैक्काद वस्तुक्कळिल् उळ्ळ आसै तिरुष्णा ऎऩ वुम्, किडैत्त विषयङ्गळिल् आसै रूबमऱ्ऱु आसक्ति ऎऩप्पडुम्। इन्द तिरुष्णै, आसक्ति इवैगळुक्कुक् कारणम् रजो कुणत्तिऩुडैय रागरूबम् ऎऩ्ऱु अऱि।
+
+</details>
+
+</details>
+
+  
+तन्निबध्नाति **तत्** रजः **निबध्नाति कौन्तेय  
+कर्म-सङ्गेन;** दृष्टादृष्टार्थेषु कर्मसु सञ्जनं  
+तत्परता कर्म-सङ्गः; तेन निबध्नाति रजः **देहिनम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+O son of Kunti, tat, that, that rajas; nibadhnati, binds; dehinam, the embodied one; karma-sangena, through attachment to actions. Deep involvement in actions related to seen or unseen objects is karmasangah. Rajas binds through that.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे कुन्तीपुत्र वह रजोगुण; इस शरीरधारी क्षेत्रज्ञको कर्मासक्तिसे बाँधता है। दृष्ट और अदृष्ट फल देनेवाले जो कर्म हैं उनमें आसक्ति -- तत्परताका नाम कर्मासक्ति है; उसके द्वारा बाँधता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+रजसो लक्षणम् उक्त्वा  
+निबन्धृत्वप्रकारम् आह -- **तद् रज इति।** कर्म-सङ्गं विभजते -- **दृष्टेति।** अकर्तारम् एव पुरुषं करोमीत्य्-अभिमानेन प्रवर्तयतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे कौन्देय! अन्द रजोगुणमाऩदु सरीरत्तै उडैय क्षेत्तिरक्ञऩै कर्मत्तिल् पऱ्ऱुडैयदाय् पन्दप्पडुत्तुगिऱदु। तिरुष्ट्ट, अदिरुष्ट्ट (इगलोग, परलोग) पलऩ्गळैक् कॊडुक्कुम् कर्मङ्गळिल् आसक्ति एऱ्पट्टु अन्दर्मयमाग आवदे कर्मसङ्गम्। अदऩाल् रजोगुणम् तेहियैप् पन्दप् पडुत्तुगिऱदु।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥14.7॥ रजो-गुणो रागो रञ्जना तद् आत्मकं विद्धि।  
-तृष्णा
-प्राप्यमाणेष्व् अप्य् अर्थेष्व् अतृप्तिः।  
-सङ्गः प्राप्ते विषये मनसः प्रीति-लक्षणः
-संश्लेषस्तयोः समुद्भवं निदान-भूतं तद् रजो हे कौन्तेय; कर्म-सङ्गेन
-दृष्टादृष्टार्थेषु कर्मसु सङ्गस् तत्-परता तेन निबध्नाति देहिनं
-देहाभिमानिनम्।
+तृष्णा प्राप्यमाणेष्व् अप्य् अर्थेष्व् अतृप्तिः।  
+सङ्गः प्राप्ते विषये मनसः प्रीति-लक्षणः संश्लेषस्तयोः समुद्भवं निदान-भूतं तद् रजो हे कौन्तेय; कर्म-सङ्गेन दृष्टादृष्टार्थेषु कर्मसु सङ्गस् तत्-परता तेन निबध्नाति देहिनं देहाभिमानिनम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥14.7॥ रजः किं-लक्षणं कथं वा देहिनं बध्नातीत्यपेक्षायां तस्य लक्षणं
-बन्धकत्वं चाह -- रज इति।  
-रजः रागात्मकं रज्यते संसज्यते ऽनेन पुरुषो
-दृश्यैर् ईति रागो दृष्टादृष्ट-सुखं तत्-साधन-विषयकः कामः गंधः स एवात्मा यस्य
-तद् रागात्मकं विद्धि जानीहि।  
-अप्राप्तोभिलाषस्तृष्णा मनसः प्रीति-लक्षणः
-संश्लेष आसङ्गः समुद्भवत्य् अस्माद् इति समुद्भवः।  
-तृष्णासङ्गयोः समुद्भूवं
-निदानं एतादृशं तद् रजः।  
-कर्म-सङ्गेन दृष्टादृष्टार्थेषु सञ्जनं तत्परता
-कर्म-सङ्गेस् तेन देहिनं निबध्नाति।  
-अकर्तारम् एव करोमीत्य्-अभिमानेन
-प्रवर्तयतीत्यर्थः।  
-बध्वा च जननीजढरवासादिरुपां संसृतिं विस्तारयतीति
-ध्वनयन्नाह -- हे कौन्तेयेति।
+॥14.7॥ रजः किं-लक्षणं कथं वा देहिनं बध्नातीत्यपेक्षायां तस्य लक्षणं बन्धकत्वं चाह -- रज इति।  
+रजः रागात्मकं रज्यते संसज्यते ऽनेन पुरुषो दृश्यैर् ईति रागो दृष्टादृष्ट-सुखं तत्-साधन-विषयकः कामः गंधः स एवात्मा यस्य तद् रागात्मकं विद्धि जानीहि।  
+अप्राप्तोभिलाषस्तृष्णा मनसः प्रीति-लक्षणः संश्लेष आसङ्गः समुद्भवत्य् अस्माद् इति समुद्भवः।  
+तृष्णासङ्गयोः समुद्भूवं निदानं एतादृशं तद् रजः।  
+कर्म-सङ्गेन दृष्टादृष्टार्थेषु सञ्जनं तत्परता कर्म-सङ्गेस् तेन देहिनं निबध्नाति।  
+अकर्तारम् एव करोमीत्य्-अभिमानेन प्रवर्तयतीत्यर्थः।  
+बध्वा च जननीजढरवासादिरुपां संसृतिं विस्तारयतीति ध्वनयन्नाह -- हे कौन्तेयेति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.7॥ रज्यते विषयेषु पुरुषो ऽनेनेति रागः; कामो गर्धः स एवात्मा स्वरूपं
-यस्य धर्मधर्मिणोस्तादात्म्यात् तद् रागात्मकं रजो विद्धि।  
-अतएव
-अप्राप्ताभिलाषस्तृष्णा; प्राप्तस्योपस्थिते ऽपि विनाशे संरक्षणाभिलाष
-आसङ्गतयोस् तृष्णासङ्गयोः संभवो यस्मात् तद् रजो निबध्नाति हे कौन्तेय;
-कर्म-सङ्गेन कर्मसु दृष्टाद् ऋष्टार्थेषु अहम् इदं करोम्य् एतत् फलं भोक्ष्य
-इत्य् अभिनिवेश-विशेषेण देहिनं वस्तुतो ऽकर्तारम् एव कर्तृत्वाभिमानिनम्।  
-रजसः
-प्रवृत्ति-हेतुत्वात्।
+॥14.7॥ रज्यते विषयेषु पुरुषो ऽनेनेति रागः; कामो गर्धः स एवात्मा स्वरूपं यस्य धर्मधर्मिणोस्तादात्म्यात् तद् रागात्मकं रजो विद्धि।  
+अतएव अप्राप्ताभिलाषस्तृष्णा; प्राप्तस्योपस्थिते ऽपि विनाशे संरक्षणाभिलाष आसङ्गतयोस् तृष्णासङ्गयोः संभवो यस्मात् तद् रजो निबध्नाति हे कौन्तेय; कर्म-सङ्गेन कर्मसु दृष्टाद् ऋष्टार्थेषु अहम् इदं करोम्य् एतत् फलं भोक्ष्य इत्य् अभिनिवेश-विशेषेण देहिनं वस्तुतो ऽकर्तारम् एव कर्तृत्वाभिमानिनम्।  
+रजसः प्रवृत्ति-हेतुत्वात्।
 </details>
 
 <details><summary>रामरायः - ७</summary>
@@ -604,6 +625,10 @@ through that.
 <details><summary>Mahadeva Sastri</summary>
 
 Know thou Rajas (to be) of the nature of passion, the source of thirst and attachment; it binds fast, O son of Kuntî, the embodied one by attachment to action.
+
+Rajas is of the nature of passion, coloring (the soul) like a piece of red chalk, &c. Know it to be that from which arise thirst and attachment,—thirst after what has not been attained, attachment or mental adherence to what has been attained. It binds fast the embodied Self by attachment to action, by making Him attached to actions productive of visible and invisible results[^ms_14_7_1]
+
+[^ms_14_7_1]: Though the self is not the agent, the doer.'—A Rajas makes Him act with the idea 'I am
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -629,6 +654,33 @@ Know thou Rajas (to be) of the nature of passion, the source of thirst and attac
 दृष्टादृष्टार्थकमेसु सङ्ग आसक्तिस् तेन कर्म-सङ्गेन कर्मेदं करोमीत्य्-अभिमानेन निबध्नाति प्रवर्तयतीत्यर्थः ।  
 किं-लक्षणं तमः कथं पुरुषं बध्नाति ? तत्राह—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+७ ॥ उदूतमिति । स्वकार्यजननयोग्यमवस्थामापन्नम् तमःपूर्वावस्थया शक्त्याख्यया सूक्ष्मेण विशिष्टस्य तमप्तः कार्यमुच्यत इति भावः । अविवेक रूपत्वेनेति । शुक्नौ रजतभ्रमस्य विरोधी यो विवेको विपरीत निश्चयस्तद्विरोधी तत्प्रतिबन्धक आवरणमेव कार्यभूतमविवेक्तस्तदेव रूपं यस्य कार्यकारणयोरभेदात्तत्त्वेनेत्यर्थः । आवरणमप्यवस्थाविशेषविशिष्टं तमो बोध्यम् । भावरूपस्याज्ञानस्यैव तत्तदवस्थापन्नतया कार्यकारणभावेन प्रपञ्चनमिदम् ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+पाणां कारणान्तरस्य संभवाद् ? इति संभाव्यशङ्काया निराकरणेन ऽममयोनिर्महद्ब्रह्मऽ ऽति पूर्वोक्तमेव स्पष्टीकरोति-सर्व्वेति । व्याख्या-हे कौन्तेय सर्व्वयोनिषु देवपितृमनुष्यपशुमृगादिसर्व्वजातिषु या मूर्त्तयः शरीराकृतयः संभवन्ति तासां सर्व्वयोनिमूर्त्तीनाम्, महत् ब्रह्म तत्तत्सर्व्वाविस्थम् मदीया माया तत्तत्सर्व्वावस्था प्रकृतियोंनिरुपादानकारणम् अस्ति । अहम् ईशो बीजप्रदो गर्भाधानस्य कर्त्ता पिता अस्मि । मम माया सर्व्वभूतानां मातृस्थानीयाऽस्ति अहन्तु पितृस्थानीयोऽस्मीत्यभिप्रायः । तत्र तत्र हेत्वन्तरप्रतिभासेष्वपि अस्यैव तत्तद्रूपेण अवस्थानान्न हेत्वन्तरम्, अयमेव हेतुरिति भावः ।  
+अवतरणम्-एवं क्षेत्रक्षेत्रज्ञसंयोगाद् ब्रह्म व स्वाऽविद्यया संसरतीत्युक्तम् । इदानीं ? के गुणाः ? कथं वध्नन्ति ? इति प्रश्नद्वयम् अध्यायस्य अवतरणे उक्तं समुत्तरति-सत्त्वमिति । व्याख्या-“हे महाबाहो, महान्तौ समर्थतरौ आजानुप्रलम्बौ वाहू यस्य स महाबाहो" इति भाष्यम् । प्रकृतिसंभवाः-प्रकृतिर्भगवन्माया त्रिगुणात्मिका सत्त्वरजस्तमसां गुणानां परस्परसाम्यावस्था । संभवति अस्मादिति संभवः । प्रकृतिः संभवः परस्परवैषम्येण हेतुना परस्परं प्रति अङ्गाङ्गिभावं गतानां गुणानाम् आविर्भावस्य अवधिर्येषां ते प्रकृति-संभवाः । “सत्त्वं रजस्तम इतिएवं नामानः । गुणा इति पारिभाषिकः शब्दो न रूपादिद्वद् द्रव्याश्रिताः । न च गुणगुणिनोरन्यत्वम् अत्र विवक्षितम् । तस्माद् गुणा इव नित्यपरतन्त्राः क्षेत्रज्ञं प्रति अविद्यात्मकत्वात् । क्षेत्रज्ञं निबध्नन्तीव । तम् आस्पदीकृत्य आत्मानं प्रतिलभन्ते इति निबध्नन्तीत्युच्यते ।” इति भाष्यम् । अत्रानन्दगिरिः- “सत्त्वादिषु कथं गुणशब्दप्रवृत्ति रित्याशङ्क्य परतन्त्रत्वादित्याहगुणा इति । रूपादिष्विव गुणशब्दः सत्त्वादिषु द्रव्याश्रितत्वं निमित्तीकृत्य किं न स्याद् इत्याशङ्क्य प्रकृत्यात्मकानां तेषां सर्व्वाश्रयत्वाद् नैवम् इत्याहन रूपादिषदिति । गुणानां प्रकृतेश्च पृथगुक्तेरन्यत्वे कुतस्तेषां प्रकृत्यात्मकत्वम् ? इत्याशङ्क्य आह-न च गुणेति ।” इत्याह । पुनश्चानन्दगिरिः!"क्षेत्रज्ञं प्रति नित्यपारतन्त्र्ये हेतुमाह-अविद्येति ।” इत्याह । ततश्चाऽ-
+
+व्याख्या—हे कौन्तेय, रजः रजोगुणं रागात्मकं रज्यते संसृज्यते अनेन पुरुषो दृश्यैरिति रागोऽनुरागः स आत्मा स्वरूपं यस्य तद् विद्धि जानीहि । अत्र भाष्यम्—ऽरञ्जनाद् रागो गैरिकादिवत्ऽ इति । (तथा) तृष्णासङ्गसमुद्भवं तृष्णा अप्राप्तस्याऽभिलाषः । आसङ्गः प्राप्ते विषये मनसः प्रीतिलक्षणः संश्लेषः । तृष्णाऽऽसङ्गयोः समुद्भवं जनकं विद्धि जानीहि । तद् रागात्मकं रजो देहिनं कर्मसङ्गेन दृष्टाऽदृष्टार्थेषु कर्मसु सञ्जनं तत्परता कर्मसङ्ग स्तेन निबध्नातीव । तथा च रागात्मकत्वं रजसो लक्षणम् । तच्च कर्मसु प्रवर्तकम् तृष्णा सङ्गयो र्जनकं च भवतीत्यर्थः ।  
+अवतरणम्—अथ तमसो लक्षणं बन्धकत्वप्रकारं चाह—तम इति ।  
+व्याख्या—हे भारत, तमस्तु तमोगुणं तु अज्ञानजम् अज्ञानाज्जातम् सर्वदेहिनां सर्वेषां देहवतां मोहनं मोहकरम् अविवेककरम् विद्धि जानीहि । तत् तमोगुणः प्रमादालस्यनिद्राभिः प्रमादश्च आलस्यं च निद्रा च ताभिः, निबध्नाति निबध्नातीव । एतेन मोहकत्वं तस्य लक्षणं फलितम् । अज्ञानं तस्य कारणम् । प्रमादालस्यनिद्राश्च तमसः कार्याणि भवन्तीति बोध्यम् ।  
+अवतरणम्—पुनरपि संक्षेपेण गुणानां व्यापार उच्यते—सत्त्वमिति ।  
+व्याख्या—हे भारत, सत्त्वं सुखे सञ्जयति संश्लेषयति, रजः कर्मणि सञ्जयति इत्यनुवर्तते । तमस्तु ज्ञानं सत्त्वगुणकृतं विवेकम् आवृत्य आच्छाद्य स्वेन आवरणात्मना, प्रमादे प्रमादो नाम प्राप्तकर्त्तव्याऽकरणम्, तत्र, उत अपि, सञ्जयति देहिनमित्यनुवर्तते । अपि शब्दाद् तद्द्वारा निबध्नात्तीवेत्यस्य समुच्चयः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+रज्यते विषयेषु पुरुषोऽनेनेति रागः कामः, स एवात्मा स्वरूपं यस्य धर्मधर्मिणोस्तादात्म्यात्तद्रागात्मकं रजो विद्धि। अत एव तृष्णासङ्गसमुद्भवम्, अप्राताभिलाषस्तृष्णा, प्राप्ते विशेषप्रीतिरासङ्गः, तयोस्तृष्णासङ्गयोः संभवो यस्मात्तत्तथोक्तम्। तच्च रजः कर्मसङ्गेन कर्मसु दृष्टादृष्टार्थेषु ऽअहमिदं करोम्येतत्फलं भोक्ष्येऽ इत्यभिनिवेशः सङ्गः, तेन देहिनं वस्तुतोऽकर्तारमेव सन्तं निब-ध्नाति ।  
+तमसो लक्षणं बन्धकत्वं चाह—
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+रज इति । रजो रागात्मकमिच्छात्मकम् । तृष्णाऽप्राप्ताभिलाषः । आसङ्गः प्राप्तविषये मनसः प्रीतिः; तृष्णासङ्गसमुद्भवं तृष्णासङ्गकारणम् । कर्मसङ्गेन कर्मपरतया ।
 </details>
 </details>
 
@@ -644,16 +696,51 @@ Know thou Rajas (to be) of the nature of passion, the source of thirst and attac
 
 <details><summary>जयतीर्थः</summary>
 
-॥14.7॥ अत्ररजस्तृष्णासङ्गसमुद्भवं इत्यस्यतृष्णासङ्गाभ्यां समुद्भवो यस्य
-इत्यपव्याख्यानमिति भावेन विग्रहप्रदर्शनपूर्वकमर्थमाह -- **तृष्णे**ति।
-समुद्भवत्यस्मादिति समुद्भवं कारणम्। अन्यथाप्रकृतिसम्भवाः (14।5)
-इत्युक्तविरोधात् समुद्भवशब्देनाविर्भावो विवक्षित इति चेत् तथापि
-गुणकार्यकथनप्रकरणविरोधात्।
+॥14.7॥ अत्ररजस्तृष्णासङ्गसमुद्भवं इत्यस्यतृष्णासङ्गाभ्यां समुद्भवो यस्य इत्यपव्याख्यानमिति भावेन विग्रहप्रदर्शनपूर्वकमर्थमाह -- **तृष्णे**ति। समुद्भवत्यस्मादिति समुद्भवं कारणम्। अन्यथाप्रकृतिसम्भवाः (14।5) इत्युक्तविरोधात् समुद्भवशब्देनाविर्भावो विवक्षित इति चेत् तथापि गुणकार्यकथनप्रकरणविरोधात्।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Rajas, know thou, to be in the form of Râga or passion and the source of desire and attachment; O Kaunteya, it binds the dweller of the body with the attachment to action.
+
+V. Trishna: the desire or hope in the form 'May I possess this,' 'May this be mine.' Rajas: the matter and the deity Bhu. In the form of Râga: in the shape of arranging the things created. It: both the intelligent and the non-intelligent. The dweller, &c.: the human soul.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+रजो रागात्मकं विद्धि तृष्णासङ्गसमुद्भवम् । तन्निबध्नाति कौन्तेय कर्मसङ्गेन देहिनम् इत्यत्र कर्मसङ्गेन काम्यकर्मसङ्गेन ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ समुद्भवत्यस्मादिति ॥ नात्र घञ् । श्रिणी भुवोऽनुपसर्गे इत्युपसर्गे उपपदे तत्पर्युदासात् । किन्तु समुत्पूर्वाद्भवतेरपादाने ऋदोरबित्यप् । सार्वधातुकार्ध-धातुकयोरिति गुणोऽवादेशश्चेति भावः । नच पुंस्त्वापत्तिः पुमानित्यधिकृत्य घञबन्त इत्युक्ते-रिति वाच्यम् । भावार्थघञबन्तस्य पुंस्त्वेऽपि कर्माद्यर्थतदन्तस्य विशेष्यलिङ्गत्वात् । सम्बन्धमनुवर्तिष्यत इति महाभाष्यप्रयोगादिति । अन्यथेति ॥ अपव्याख्यान इत्यर्थः ॥७॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ अन्यथेति ॥ रजोगुणस्य तृष्णासङ्गाभ्यां समुद्भव-व्याख्यान इत्यर्थः । आविर्भाव इति ॥ तृष्णासङ्गाभ्यां रजोगुणस्याभिव्यक्तिमङ्गीकृत्य तत्परतया व्याख्यान इत्यर्थः । गुणकार्येति ॥ सत्त्वादिगुणकार्यकथनप्रकरणे तृष्णासङ्गकार्य-कथनं विरुद्धमित्यर्थः ॥ ७ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ अत्र गुणैर्बन्धकथनप्रकरणे । समुद्भवत्यस्मादिति ॥ संपूर्वाद् भवतेः ‘ॠदोरप्’ इति अप्प्रत्ययः । ‘सार्वधातुकार्धधातुकयोः’ इति गुणोऽवादेशश्च, न पुनर्घञ् प्रत्ययः । ‘श्रिणी भुवोऽनुपसर्गे’ इति उपसर्ग उपपदे भूधातोर् घञः पर्युदासात् । न चैवं सति भाष्ये ‘समुद्भवम् इति नपुंसकप्रयोगो न युक्तः । लिङ्गानुशासने पुंसि इत्यधिकृत्य ‘घञबन्ताः’ इति अप्प्रत्ययान्तस्य पुंस्त्वानुशासनात्, इति वाच्यम् । भावार्थकघञबन्तस्य पुंस्त्वेऽपि कर्माद्यर्थकतदन्तस्य तदभावेन विशेष्यनिघ्नत्वात् । अत एव ‘सम्बन्धमनुवर्तिष्यते’ इति भाष्यप्रयोगः कैयटोक्तरीत्यैव निर्व्यूढः । केचित्तु समुद्भवत्यस्माद् इति टीकोक्त-व्युत्पत्तिरुपलक्षणम् । ‘सम्यग् उद्भव उत्पत्तिर् यस्मात् समुद्भवम् इत्यपि द्रष्टव्यम् । तथा च भाष्ये नपुंसकलिङ्गप्रयोग उपपन्न इत्याहुः । अन्यथा तृष्णासङ्गाभ्यां समुद्भवो यस्य’ इति परव्याख्याने । इत्युक्तेति ॥ ‘सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः’ इत्युक्तत्वेन प्रकृतिकार्यस्य रजसस् तृष्णासङ्गकार्यत्वाभ्युपगमे स्वोक्तिविरोधापत्तेरित्यर्थः । प्रकृतिकार्यत्वा-विघातेनैव तृष्णासङ्गाभ्यां रजसः समुद्भवं घटयितुमाह– समुद्भवशब्देनेति ॥ गुणेति ॥ गुणानां कार्यबन्धो ह्यत्र कथ्यते । तत्प्रकरणे चाविर्भावकथनस्यानुचितत्वेन तत्कथनस्य प्रकरणविरोधित्वादित्यर्थः ॥
+
+**गीताक्षरार्थस्तु**– रजः रजोगुणं रागात्मकं रागः रञ्जनम्, आत्मा रूपं यस्य तत्तथा अनुरञ्जनरूपम् । ‘समुद्भवत्यस्माद् इति समुद्भवं कारणम् । तृष्णा नाम अप्राप्तार्थाभिलाषः, सङ्गस्तु प्राप्तार्थे ‘नाहमिमं त्यक्तुमुत्सहे इत्यासक्तिर् विषयसम्बन्धः, तयोः समुद्भवं तृष्णा-सङ्गसमुद्भवं विद्धि । तद् रजः स्वर्गादिसाधनकर्मसम्बन्धेन देहिनं जीवं बध्नाति । रजोगुणाभि-मानिनी भूदेवी रजोगुणकार्येण कर्मसङ्गेन मानुषी जीवबन्धिका इति विशेष उत्तरप्रस्थानाद् अवगन्तव्यः ॥ ७ ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ गुणकार्येति ॥ सत्त्वादित्रिगुणकार्यकथनप्रकरणे तृष्णा-सङ्गकार्यकथनं विरुद्धमित्यर्थः ॥ ७ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+तृष्णासङ्गाभ्यामुद्भवो यस्येति प्रतीतिनिरासायाह– तृष्णेति ॥ ६,७ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+रज्यते विषयेषु पुरुषोऽनेनेति रागः = कामः। स एवात्मा स्वरूपं यस्य, धर्मधर्मिणोरभेदात्, तत् रागात्मकं रजो विद्धि। अप्राप्ताभिलाषः तृष्णा। प्राप्तस्योपस्थितेऽपि विनाशे संरक्षणाभिलाषः आसङ्गः। तयोः सम्भवो यस्मात् तृष्णासङ्गसमुद्भवं तत् रजो निबध्नाति कर्मसङ्गेन कर्मसु दृष्टादृष्टार्थेषु 'अहमिदं करोमि' 'एतत्फलं भोक्ष्ये' इत्यभिनिवेशविशेषेण देहिनम् अभिनिवेशमुत्पाद्य बध्नातीत्यर्थः।
 </details>
 </details>
 
@@ -694,18 +781,12 @@ Rajas, know thou, to be in the form of Râga or passion and the source of desire
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥14.7॥ रजसोऽप्याह -- रज इति। अनुरागात्मकंरञ्ज रागे इति धातोः स्पष्टमेव।
-कर्मसु,रञ्जनाद्बन्धकम्।
+॥14.7॥ रजसोऽप्याह -- रज इति। अनुरागात्मकंरञ्ज रागे इति धातोः स्पष्टमेव। कर्मसु,रञ्जनाद्बन्धकम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥14.7॥ सत्त्वलक्षणमुक्त्वा रजोलक्षणमाह -- रजो रागात्मकमिति। रजः रजोगुणं
-रागात्मकं अनुरञ्जनात्मकं नानापदार्थोत्पादनेन भगवद्रञ्जनात्मकं विद्धि।
-तत् तृष्णासङ्गसमुद्भवं तृष्णा,भगवदर्थोत्पन्नवस्तुमात्राज्ञानेन
-स्वाभिलाषः; तत्सङ्गेन समुद्भव उत्पत्तिर्यस्य तादृशं देहिनं; न तु
-भगवदर्थकज्ञानात्मकम्। कर्मसङ्गेन तत्स्वाभिलषितप्राप्त्यर्थं क्रियासङ्गेन
-बध्नाति लौकिकासक्तिं जनयतीत्यर्थः।
+॥14.7॥ सत्त्वलक्षणमुक्त्वा रजोलक्षणमाह -- रजो रागात्मकमिति। रजः रजोगुणं रागात्मकं अनुरञ्जनात्मकं नानापदार्थोत्पादनेन भगवद्रञ्जनात्मकं विद्धि। तत् तृष्णासङ्गसमुद्भवं तृष्णा,भगवदर्थोत्पन्नवस्तुमात्राज्ञानेन स्वाभिलाषः; तत्सङ्गेन समुद्भव उत्पत्तिर्यस्य तादृशं देहिनं; न तु भगवदर्थकज्ञानात्मकम्। कर्मसङ्गेन तत्स्वाभिलषितप्राप्त्यर्थं क्रियासङ्गेन बध्नाति लौकिकासक्तिं जनयतीत्यर्थः।
 </details>
 </details>
 
@@ -715,12 +796,43 @@ Rajas, know thou, to be in the form of Râga or passion and the source of desire
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥14.7॥ रजसो लक्षणं बन्धकत्वं चाह **-- रजोरागेति**। रजःसंज्ञकं गुणं
-रागात्मकमनुरञ्जनरूपं विद्धि। अतएव तृष्णासङ्गसमुद्भवम्। तृष्णा
-अप्राप्तेऽर्थेऽभिलाषः; सङ्गः प्राप्तेऽर्थे
-प्रीतिर्विशषेणासक्तिस्तयोस्तृष्णासङ्गयोः समुद्भवो यस्मात्तद्रजो देहिनं
-दृष्टादृष्टार्थेषु कर्मसु सङ्गेनासात्तया नितरां बध्नाति।
-तृष्णासङ्गाभ्यां हि कर्मस्वासक्तिर्भवति।
+॥14.7॥ रजसो लक्षणं बन्धकत्वं चाह **-- रजोरागेति**। रजःसंज्ञकं गुणं रागात्मकमनुरञ्जनरूपं विद्धि। अतएव तृष्णासङ्गसमुद्भवम्। तृष्णा अप्राप्तेऽर्थेऽभिलाषः; सङ्गः प्राप्तेऽर्थे प्रीतिर्विशषेणासक्तिस्तयोस्तृष्णासङ्गयोः समुद्भवो यस्मात्तद्रजो देहिनं दृष्टादृष्टार्थेषु कर्मसु सङ्गेनासात्तया नितरां बध्नाति। तृष्णासङ्गाभ्यां हि कर्मस्वासक्तिर्भवति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/14_guNa-traya-vibhAga-y/07_rajo_rAgAtmakam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+रजो-गुणं रागात्मकम् अनुरञ्जन-रूपं विद्धि । तृष्णा अप्राप्ते ऽर्थे अभिलाषः । सङ्गः प्राप्ते ऽर्थे आसक्तिः । तयोः समुद्भवो यस्मात् तद् रजः देहिनं दृष्टादृष्टार्थेषु कर्मसु सङ्गेनासक्त्या बध्नाति तृष्णा-सङ्गाभ्यां कर्मस्व् आसक्तिर् भवति ॥७॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+रज इति रागः स्त्री-पुरुषयोर् मिथो ऽभिलासस् तद्-आत्मकं रजो-वृद्धि-हेतु-कार्ययोस् तादात्म्यात् । तच् च तृष्णादि-समुद्भवं शब्दादि-विषयाभिलाषस् तृष्णा । पुत्र-मित्रादि-संयोगो ऽभिलाषः सङ्गस् तयोः सम्भवो यस्मात् तत् । तथा च राग-तृष्णासङ्ग-कारणं रजः इति । तद् रजः स्त्री-विषय-पुत्रादि-प्रापकेषु कर्मसु सङ्गेनाभिलाषेण देहिनं पुरुषं निबध्नाति । स्त्र्य्-आदि-स्पृहया कर्माणि करोति । तानि तत्-फलानुभवोपाय-भूतान् स्त्र्य्-आदीन् प्रापयन्ति । पुनर् अप्य् एवम् इति रजसो न विमुक्तिः ॥७॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/14_guNa-traya-vibhAga-y/07_rajo_rAgAtmakam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+रजसो लक्षणं बन्धकत्वं चाह-रज इति । रागात्मकं रागो विषयेषु स्पृहा तदात्मकं चित्तस्य विषयाकारतापादकं विद्धि । तृष्णासङ्गसमुद्भवम् । तृष्णा प्राप्तेऽर्थेऽधिकाभिलाषः, सङ्गः प्राप्तेऽर्थे प्रीत्यतिशयेन तत्संश्लेषः, तयोः समुद्भवो यस्मात्तद्रजः हे कौन्तेय कर्मसङ्गेन कर्मसु दृष्टादृष्टार्थफलेषु अभिलाषविशेषेण तत्परता सङ्गस्तेन देहिनं बध्नाति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+रजः रजोगुणोऽपि रागात्मकं अनुरागकार्यस्य अभिमानस्य वर्धकत्वात् तादृशमेव बन्धकमेव । तच्च तृष्णासङ्गसमुद्भवं तृष्णाया विषयभोगाभिलाषाया यस्सङ्गस्तेन समुत्पन्नं विद्धि । अत एव तद्रजः हे कौन्तेय देहिनं जीवं कर्मसङ्गेन कर्मसु संबन्धोत्पादनेन सदा सर्वकालेष्वपि अर्थकामादिव्यापारोत्पादनेन बध्नाति बंधमुत्पादयति । तथा च रजोगुणः विषयभोगाभिलाषमुत्पाद्य तत्रैव जीवस्यासक्तिमभि-वर्ध्य अर्थकामार्जन एव तं विशेषतः संसक्तं करोति ॥ ७ ॥
+</details>
 
 </details>
 
@@ -751,26 +863,48 @@ Rajas, know thou, to be in the form of Râga or passion and the source of desire
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-14.7 Know thou Rajas to be of the nature of passion, the source of thirst (for sensual enjoyment) and attachment; it binds fast, O Arjuna,
-the embodied one by attachment to action.
+14.7 Know thou Rajas to be of the nature of passion, the source of thirst (for sensual enjoyment) and attachment; it binds fast, O Arjuna, the embodied one by attachment to action.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.7 रजः Rajas; रागात्मकम् of the nature of passion; विद्धि know;
-तृष्णासङ्गसमुद्भवम् the source of thirst and attachment; तत् that;
-निबध्नाति binds; कौन्तेय O son of Kunti (Arjuna); कर्मसङ्गेन by attachment to action; देहिनम् the embodied one.Commentary The ality of Rajas denotes activity and ambition. The Rajasic man is full of cravings and desires. The cravings force him to act for their fulfilment. He gets attached to those who help him in the fulfilment of his desire and hates those who stand in his way. He is attached to action. He enters on great undertakings. He performs various sorts of sacrifices and rituals and charitable activities. He runs after sensual pleasures and his desires become insatiable like a flame fed by oil. The Self is not the doer. It is the silent witness but Rajas creates in the man the idea; I am the doer.Rajas pleases the mind and keeps alive the passions.A Rajasic man is never contented. He is ever greedy and restless. The more he acires;
-the more passionate and greedy he becomes. Desires multiply. Nothing gives him satisfaction. If he is a millionaire; he tries to become a multimillionaire. It is like petrol poured into the fire; which inflames it further. A Rajasic man loses his understanding and power of discrimination. His understanding is clouded. He is under intoxication of the pride of wealth. His intellect is turbid. He has a perverted intellect. On account of perversion of intellect misery appears to him to be happiness pain appears to him to be pleasure sorrow appears to be joy. His goal is money and women. He worships mammon as his god.He runs after name; fame and comforts and involves himself in endless activities. Quickness has been associated with the fish; with the flash of lightning and with the glance of a woman. But Rajas is icker than these. A Rajasic man is more active than these. He thinks What will happen to me after my possessions are gone and thus worries himself unnecessarily and engages himself in endless activities. He has no peace of mind.He thirsts for what has not been attained and is attached to what has already been obtained. He wishes and tries to protect his possessions. This is Sanga. I will do such and such an action. I will get such and such a result. I will do this sacrifice. I will enjoy in heaven. This sort of clinging to action and its fruits is Karma Sanga.
+14.7 रजः Rajas; रागात्मकम् of the nature of passion; विद्धि know; तृष्णासङ्गसमुद्भवम् the source of thirst and attachment; तत् that; निबध्नाति binds; कौन्तेय O son of Kunti (Arjuna); कर्मसङ्गेन by attachment to action; देहिनम् the embodied one.Commentary The ality of Rajas denotes activity and ambition. The Rajasic man is full of cravings and desires. The cravings force him to act for their fulfilment. He gets attached to those who help him in the fulfilment of his desire and hates those who stand in his way. He is attached to action. He enters on great undertakings. He performs various sorts of sacrifices and rituals and charitable activities. He runs after sensual pleasures and his desires become insatiable like a flame fed by oil. The Self is not the doer. It is the silent witness but Rajas creates in the man the idea; I am the doer.Rajas pleases the mind and keeps alive the passions.A Rajasic man is never contented. He is ever greedy and restless. The more he acires; the more passionate and greedy he becomes. Desires multiply. Nothing gives him satisfaction. If he is a millionaire; he tries to become a multimillionaire. It is like petrol poured into the fire; which inflames it further. A Rajasic man loses his understanding and power of discrimination. His understanding is clouded. He is under intoxication of the pride of wealth. His intellect is turbid. He has a perverted intellect. On account of perversion of intellect misery appears to him to be happiness pain appears to him to be pleasure sorrow appears to be joy. His goal is money and women. He worships mammon as his god.He runs after name; fame and comforts and involves himself in endless activities. Quickness has been associated with the fish; with the flash of lightning and with the glance of a woman. But Rajas is icker than these. A Rajasic man is more active than these. He thinks What will happen to me after my possessions are gone and thus worries himself unnecessarily and engages himself in endless activities. He has no peace of mind.He thirsts for what has not been attained and is attached to what has already been obtained. He wishes and tries to protect his possessions. This is Sanga. I will do such and such an action. I will get such and such a result. I will do this sacrifice. I will enjoy in heaven. This sort of clinging to action and its fruits is Karma Sanga.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Know Rajas to be of the nature of passion, the source of desire and attachment; O son of Kunti, it binds fast the embodied self by attachment to action.
+
+The characteristic of Rajas and its binding nature are being stated: Know Rajas etc. Know the Guna called Rajas, to be of the nature of passion, of the nature of gratification (fondness); therefore (it is) the source of desire and attachment. Desire is hankering for things not attained, and attachment is love or great fondness for things already attained; hence Rajas is that from which desire and attachment arise. It binds fast by attachment to action for visible and invisible ends. Verily from desire and attachment comes attachment to action.
 </details>
 
 <details><summary>Telang</summary>
 
 Know that passion consists in being enamoured, and is produced from craving and attachment. That, O son of Kuntî! binds down the embodied (self) with the bond of action.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Know that passion, having desire for its essence, is born of thirst and attachment. That, O son of Kunti, bindeth the embodied (soul) by the attachment of work. Darkness, however, know, is born of ignorance, (and) bewilders all embodied [soul].
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Know Rajas to be of the nature of passion, giving rise to thirst and attachment; it binds fast, O son of Kunti, the embodied one, by attachment to action.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Motion, the passion nature, know thou, is the source of attachment and thirst for life, O Kaunteya, that bindeth the dweller in the body by the attachment to action.(7)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Mobility, the passion-nature, know thou, is the source of attachment and thirst for life, O Kaunteya, that bindeth the dweller in the body by the attachment to action.(7)
+
+**रजः** mobility; **रागात्मकं=रागः आत्मा यस्य तत्** desire, self, whore, it; **विद्धि** know; **तृष्णासंगसमुद्भवम्=तृष्णा च आसंगःच तयोः समुद्भवः यस्मात् तत्** thirst, and attachment, and, from them (two), the source, from which, that; **तत्** that; **निबध्नाति** binds;
+
+**कौंतेय** O Kaunteya; **कर्मसंगेन=कर्मणः संगेन** of action, by the attachment; **देहिनं** the embodied.
 </details>
 </details>
 
@@ -781,131 +915,36 @@ Know that passion consists in being enamoured, and is produced from craving and 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।14.7।। हे कुन्तीनन्दन ! तृष्णा और आसक्तिको पैदा करनेवाले रजोगुणको तुम
-रागस्वरूप समझो। वह कर्मोंकी आसक्तिसे शरीरधारीको बाँधता है।
+॥14.7॥ हे कुन्तीनन्दन ! तृष्णा और आसक्तिको पैदा करनेवाले रजोगुणको तुम रागस्वरूप समझो। वह कर्मोंकी आसक्तिसे शरीरधारीको बाँधता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।14.7।।***व्याख्या --***  **रजो रागात्ङ्कं विद्धि --** यह रजोगुण
-रागस्वरूप है अर्थात् किसी वस्तु; व्यक्ति; परिस्थिति; घटना; क्रिया आदिमें
-जो प्रियता पैदा होती है; वह प्रियता रजोगुणका स्वरूप है।**रागात्मकम्**
-कहनेका तात्पर्य है कि जैसे स्वर्णके आभूषण स्वर्णमय होते हैं; ऐसे ही
-रजोगुण रागमय है। पातञ्जलयोगदर्शनमें क्रिया को रजोगुणका स्वरूप कहा गया है
-**(टिप्पणी प₀ 717.1)**। परन्तु श्रीमद्भगवद्गीतामें भगवान् (क्रियामात्रको
-गौणरूपसे रजोगुण मानते हुए भी) मुख्यतः रागको ही रजोगुणका स्वरूप मानते हैं
-**(टिप्पणी प₀ 717.2)**। इसीलिये **योगस्थः कुरु कर्माणि सङ्ग त्यक्त्वा**
-( 2। 48) पदोंमें आसक्तिका त्याग करके कर्तव्यकर्मोंको करनेकी आज्ञा दी गयी
-है। निष्कामभावसे किये गये कर्म मुक्त करनेवाले होते हैं (3। 19)। इसी
-अध्यायके बाईसवें श्लोकमें भगवान् कहते हैं कि प्रवृत्ति अर्थात् क्रिया
-करनेका भाव उत्पन्न होनेपर भी गुणातीत पुरुषका उसमें राग नहीं होता।
-तात्पर्य यह हुआ कि गुणातीत पुरुषमें भी रजोगुणके प्रभावसे प्रवृत्ति तो
-होती है; पर वह रागपूर्वक नहीं होती। गुणातीत होनेमें सहायक होनेपर भी
-सत्त्वगुणको सुख और ज्ञानकी आसक्तिसे बाँधनेवाला कहा गया है। इससे सिद्ध
-होता है कि आसक्ति ही बन्धनकारक है; सत्त्वगुण स्वयं नहीं। अतः भगवान् यहाँ
-रागको ही रजोगुणका मुख्य स्वरूप जाननेके लिये कह रहे हैं। महासर्गके आदिमें
-परमात्माका **बहु स्यां प्रजायेय --** यह संकल्प होता है। यह संकल्प
-रजोगुणी है। इसको गीताने कर्म नामसे कहा है (8। 3)। जिस प्रकार दहीको
-बिलोनेसे मक्खन और छाछ अलगअलग हो जाते हैं; ऐसे ही सृष्टिरचनाके इस रजोगुणी
-संकल्पसे प्रकृतिमें क्षोभ पैदा होता है; जिससे सत्त्वगुणरूपी मक्खन और
-तमोगुणरूपी छाछ अलगअलग हो जाती है। सत्त्वगुणसे अन्तःकरण और
-ज्ञानेन्द्रियाँ; रजोगुणसे प्राण और कर्मेन्द्रियाँ तथा तमोगुणसे स्थूल
-पदार्थ; शरीर आदिका निर्माण होता है। तीनों गुणोंसे संसारके अन्य
-पदार्थोंकी उत्पत्ति होती है। इस प्रकार महासर्गके आदिमें भगवान्का
-सृष्टिरचनारूप कर्म भी सर्वथा रागरहित होता है (गीता 4।
-13)।**तृष्णासङ्गसमुद्भवम् --** प्राप्त वस्तु; व्यक्ति; पदार्थ;
-परिस्थिति; घटना आदि बने रहें तथा वे और भी मिलते रहें -- ऐसी **जिमि
-प्रतिलाभ लोभ अधिकाई** की तरह तृष्णा पैदा हो जाती है। इस तृष्णासे फिर
-वस्तु आदिमें आसक्ति पैदा हो जाती है। व्याकरणके अनुसार इस
-**तृष्णासङ्गसमुद्भवम्** पदके दो अर्थ होते हैं -- (1) जिससे तृष्णा और
-आसक्ति पैदा होती है **(टिप्पणी प₀ 718.1)** अर्थात् तृष्णा और आसक्तिको
-पैदा करनेवाला और (2) जो तृष्णा और आसक्तिसे पैदा होता है **(टिप्पणी प₀
-718.2)** अर्थात् तृष्णा और आसक्तिसे पैदा होनेवाला। जैसे बीच और वृक्ष
-अन्योन्य कारण हैं; अर्थात् बीजसे वृक्ष पैदा होता है और वृक्षसे फिर
-बहुतसे बीज पैदा होते हैं; ऐसे ही रागस्वरूप रजोगुणसे तृष्णा और आसक्ति
-बढ़ती है तथा तृष्णा और आसक्तिसे रजोगुण बहुत बढ़ जाता है। तात्पर्य है कि
-ये दोनों ही एकदूसरेको पुष्ट करनेवाले हैं। अतः उपर्युक्त दोनों ही अर्थ
-ठीक हैं।**तन्निबध्नाति कौन्तेय कर्मसङ्गेन देहिनम् --** रजोगुण कर्मोंकी
-आसक्तिसे शरीरधारीको बाँधता है अर्थात् रजोगुणके बढ़नेपर ज्योंज्यों तृष्णा
-और आसक्ति बढ़ती है; त्योंहीत्यों मनुष्यकी कर्म करनेकी प्रवृत्ति बढ़ती
-है। कर्म करनेकी प्रवृत्ति बढ़नेसे मनुष्य नयेनये कर्म करना शुरू कर देता
-है। फिर वह रातदिन इस प्रवृत्तिमें फँसा रहता है अर्थात् मनुष्यकी
-मनोवृत्तियाँ रातदिन नयेनये कर्म आरम्भ करनेके चिन्तनमें लगी रहती हैं। ऐसी
-अवस्थामें उसको अपना कल्याण; उद्धार करनेका अवसर ही प्राप्त नहीं होता। इस
-तरह रजोगुण कर्मोंकी सुखासक्तिसे शरीरधारीको बाँध देता है अर्थात्
-जन्ममरणमें ले जाता है। अतः साधकको प्राप्त परिस्थितिके अनुसार
-निष्कामभावसे कर्तव्य कर्म तो कर देना चाहिये; पर संग्रह और सुखभोगके लिये
-नयेनये कर्मोंका आरम्भ नहीं करना चाहिये।**देहिनम्** पदका तात्पर्य है कि
-देहसे अपना सम्बन्ध माननेवाले देहीको ही यह रजोगुण कर्मोंकी आसक्तिसे
-बाँधता है। सकामभावसे कर्मोंको करनेमें भी एक सुख होता है और कर्मोंका अमुक
-फल भोगेंगे इस फलासक्तिमें भी एक सुख होता है। इस कर्म और फलकी सुखासक्तिसे
-मनुष्य बँध जाता है। कर्मोंकी सुखासक्तिसे छूटनेके लिये साधक यह विचार करे
-कि ये पदार्थ; व्यक्ति; परिस्थिति; घटना आदि कितने दिन हमारे साथ रहेंगे।
-कारण कि सब दृश्य प्रतिक्षण अदृश्यतामें जा रहा है जीवन प्रतिक्षण
-मृत्युमें जा रहा है सर्ग प्रतिक्षण प्रलयमें जा रहा है महासर्ग प्रतिक्षण
-महाप्रलयमें जा रहा है। आज दिनतक जो बाल्य; युवा आदि अवस्थाएँ चली गयीं; वे
-फिर नहीं मिल सकतीं। जो समय चला गया; वह फिर नहीं मिल सकता। बड़ेबड़े
-राजामहाराजाओं और धनियोंकी अन्तिम दशाको याद करनेसे तथा बड़ेबड़े राजमहलों
-और मकानोंके खण्डहरोंको देखनेसे साधकको यह विचार आना चाहिये कि उनको जो दशा
-हुई है; वही दशा इस शरीर; धनसम्पत्ति; मकान आदिकी भी होगी। परन्तु मैंने
-इनके प्रलोभनमें पड़कर अपनी शक्ति; बुद्धि; समयको बरबाद कर दिया है। यह तो
-बड़ी भारी हानि हो गयी ऐसे विचारोंसे साधकके अन्तःकरणमें सात्त्विक
-वृत्तियाँ आयेंगी और वह कर्मसङ्गसे ऊँचा उठ जायगा। अगर मैं रातदिन नयेनये
-कर्मोंके करनेमें ही लगा रहूँगा; तो मेरा मनुष्यजन्म निरर्थक चला जायगा और
-उन कर्मोंकी आसक्तिसे मेरेको न जाने किनकिन योनियोंमें जाना पड़ेगा और
-कितनी बार जन्मनामरना पड़ेगा इसलिये मुझे संग्रह और सुखभोगके लिये नयेनये
-कर्मोंका आरम्भ नहीं करना है; प्रत्युत प्राप्त परिस्थितिके अनुसार
-अनासक्तभावसे कर्तव्यकर्म करना है ऐसे विचारोंसे भी साधक कर्मोंकी आसक्तिसे
-ऊँचा उठ जाता है।***सम्बन्ध --***  तमोगुणका स्वरूप और उसके बाँधनेका
-प्रकार क्या है -- इसको आगेके श्लोकमें बताते हैं।
+॥14.7॥***व्याख्या --***  **रजो रागात्ङ्कं विद्धि --** यह रजोगुण रागस्वरूप है अर्थात् किसी वस्तु; व्यक्ति; परिस्थिति; घटना; क्रिया आदिमें जो प्रियता पैदा होती है; वह प्रियता रजोगुणका स्वरूप है।**रागात्मकम्** कहनेका तात्पर्य है कि जैसे स्वर्णके आभूषण स्वर्णमय होते हैं; ऐसे ही रजोगुण रागमय है। पातञ्जलयोगदर्शनमें क्रिया को रजोगुणका स्वरूप कहा गया है **(टिप्पणी प॰ 717.1)**। परन्तु श्रीमद्भगवद्गीतामें भगवान् (क्रियामात्रको गौणरूपसे रजोगुण मानते हुए भी) मुख्यतः रागको ही रजोगुणका स्वरूप मानते हैं **(टिप्पणी प॰ 717.2)**। इसीलिये **योगस्थः कुरु कर्माणि सङ्ग त्यक्त्वा** ( 2। 48) पदोंमें आसक्तिका त्याग करके कर्तव्यकर्मोंको करनेकी आज्ञा दी गयी है। निष्कामभावसे किये गये कर्म मुक्त करनेवाले होते हैं (3। 19)। इसी अध्यायके बाईसवें श्लोकमें भगवान् कहते हैं कि प्रवृत्ति अर्थात् क्रिया करनेका भाव उत्पन्न होनेपर भी गुणातीत पुरुषका उसमें राग नहीं होता। तात्पर्य यह हुआ कि गुणातीत पुरुषमें भी रजोगुणके प्रभावसे प्रवृत्ति तो होती है; पर वह रागपूर्वक नहीं होती। गुणातीत होनेमें सहायक होनेपर भी सत्त्वगुणको सुख और ज्ञानकी आसक्तिसे बाँधनेवाला कहा गया है। इससे सिद्ध होता है कि आसक्ति ही बन्धनकारक है; सत्त्वगुण स्वयं नहीं। अतः भगवान् यहाँ रागको ही रजोगुणका मुख्य स्वरूप जाननेके लिये कह रहे हैं। महासर्गके आदिमें परमात्माका **बहु स्यां प्रजायेय --** यह संकल्प होता है। यह संकल्प रजोगुणी है। इसको गीताने कर्म नामसे कहा है (8। 3)। जिस प्रकार दहीको बिलोनेसे मक्खन और छाछ अलगअलग हो जाते हैं; ऐसे ही सृष्टिरचनाके इस रजोगुणी संकल्पसे प्रकृतिमें क्षोभ पैदा होता है; जिससे सत्त्वगुणरूपी मक्खन और तमोगुणरूपी छाछ अलगअलग हो जाती है। सत्त्वगुणसे अन्तःकरण और ज्ञानेन्द्रियाँ; रजोगुणसे प्राण और कर्मेन्द्रियाँ तथा तमोगुणसे स्थूल पदार्थ; शरीर आदिका निर्माण होता है। तीनों गुणोंसे संसारके अन्य पदार्थोंकी उत्पत्ति होती है। इस प्रकार महासर्गके आदिमें भगवान्का सृष्टिरचनारूप कर्म भी सर्वथा रागरहित होता है (गीता 4। 13)।**तृष्णासङ्गसमुद्भवम् --** प्राप्त वस्तु; व्यक्ति; पदार्थ; परिस्थिति; घटना आदि बने रहें तथा वे और भी मिलते रहें -- ऐसी **जिमि प्रतिलाभ लोभ अधिकाई** की तरह तृष्णा पैदा हो जाती है। इस तृष्णासे फिर वस्तु आदिमें आसक्ति पैदा हो जाती है। व्याकरणके अनुसार इस **तृष्णासङ्गसमुद्भवम्** पदके दो अर्थ होते हैं -- (1) जिससे तृष्णा और आसक्ति पैदा होती है **(टिप्पणी प॰ 718.1)** अर्थात् तृष्णा और आसक्तिको पैदा करनेवाला और (2) जो तृष्णा और आसक्तिसे पैदा होता है **(टिप्पणी प॰ 718.2)** अर्थात् तृष्णा और आसक्तिसे पैदा होनेवाला। जैसे बीच और वृक्ष अन्योन्य कारण हैं; अर्थात् बीजसे वृक्ष पैदा होता है और वृक्षसे फिर बहुतसे बीज पैदा होते हैं; ऐसे ही रागस्वरूप रजोगुणसे तृष्णा और आसक्ति बढ़ती है तथा तृष्णा और आसक्तिसे रजोगुण बहुत बढ़ जाता है। तात्पर्य है कि ये दोनों ही एकदूसरेको पुष्ट करनेवाले हैं। अतः उपर्युक्त दोनों ही अर्थ ठीक हैं।**तन्निबध्नाति कौन्तेय कर्मसङ्गेन देहिनम् --** रजोगुण कर्मोंकी आसक्तिसे शरीरधारीको बाँधता है अर्थात् रजोगुणके बढ़नेपर ज्योंज्यों तृष्णा और आसक्ति बढ़ती है; त्योंहीत्यों मनुष्यकी कर्म करनेकी प्रवृत्ति बढ़ती है। कर्म करनेकी प्रवृत्ति बढ़नेसे मनुष्य नयेनये कर्म करना शुरू कर देता है। फिर वह रातदिन इस प्रवृत्तिमें फँसा रहता है अर्थात् मनुष्यकी मनोवृत्तियाँ रातदिन नयेनये कर्म आरम्भ करनेके चिन्तनमें लगी रहती हैं। ऐसी अवस्थामें उसको अपना कल्याण; उद्धार करनेका अवसर ही प्राप्त नहीं होता। इस तरह रजोगुण कर्मोंकी सुखासक्तिसे शरीरधारीको बाँध देता है अर्थात् जन्ममरणमें ले जाता है। अतः साधकको प्राप्त परिस्थितिके अनुसार निष्कामभावसे कर्तव्य कर्म तो कर देना चाहिये; पर संग्रह और सुखभोगके लिये नयेनये कर्मोंका आरम्भ नहीं करना चाहिये।**देहिनम्** पदका तात्पर्य है कि देहसे अपना सम्बन्ध माननेवाले देहीको ही यह रजोगुण कर्मोंकी आसक्तिसे बाँधता है। सकामभावसे कर्मोंको करनेमें भी एक सुख होता है और कर्मोंका अमुक फल भोगेंगे इस फलासक्तिमें भी एक सुख होता है। इस कर्म और फलकी सुखासक्तिसे मनुष्य बँध जाता है। कर्मोंकी सुखासक्तिसे छूटनेके लिये साधक यह विचार करे कि ये पदार्थ; व्यक्ति; परिस्थिति; घटना आदि कितने दिन हमारे साथ रहेंगे। कारण कि सब दृश्य प्रतिक्षण अदृश्यतामें जा रहा है जीवन प्रतिक्षण मृत्युमें जा रहा है सर्ग प्रतिक्षण प्रलयमें जा रहा है महासर्ग प्रतिक्षण महाप्रलयमें जा रहा है। आज दिनतक जो बाल्य; युवा आदि अवस्थाएँ चली गयीं; वे फिर नहीं मिल सकतीं। जो समय चला गया; वह फिर नहीं मिल सकता। बड़ेबड़े राजामहाराजाओं और धनियोंकी अन्तिम दशाको याद करनेसे तथा बड़ेबड़े राजमहलों और मकानोंके खण्डहरोंको देखनेसे साधकको यह विचार आना चाहिये कि उनको जो दशा हुई है; वही दशा इस शरीर; धनसम्पत्ति; मकान आदिकी भी होगी। परन्तु मैंने इनके प्रलोभनमें पड़कर अपनी शक्ति; बुद्धि; समयको बरबाद कर दिया है। यह तो बड़ी भारी हानि हो गयी ऐसे विचारोंसे साधकके अन्तःकरणमें सात्त्विक वृत्तियाँ आयेंगी और वह कर्मसङ्गसे ऊँचा उठ जायगा। अगर मैं रातदिन नयेनये कर्मोंके करनेमें ही लगा रहूँगा; तो मेरा मनुष्यजन्म निरर्थक चला जायगा और उन कर्मोंकी आसक्तिसे मेरेको न जाने किनकिन योनियोंमें जाना पड़ेगा और कितनी बार जन्मनामरना पड़ेगा इसलिये मुझे संग्रह और सुखभोगके लिये नयेनये कर्मोंका आरम्भ नहीं करना है; प्रत्युत प्राप्त परिस्थितिके अनुसार अनासक्तभावसे कर्तव्यकर्म करना है ऐसे विचारोंसे भी साधक कर्मोंकी आसक्तिसे ऊँचा उठ जाता है।***सम्बन्ध --***  तमोगुणका स्वरूप और उसके बाँधनेका प्रकार क्या है -- इसको आगेके श्लोकमें बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।14.7।। अपने मन पर विजय प्राप्त करने के इच्छुक साधक को मन की उन समस्त
-सूक्ष्म प्रवृत्तियों एवं रुचियों का ज्ञान होना चाहिये; जिनके द्वारा वह
-बारम्बार उन्मत्त के समान विषयों की ओर भागता है। इस प्रकार; यह मन साधक के
-आन्तरिक व्यक्तित्व को नष्ट करने के षड्यन्त्र में ही लगा रहता है। रजोगुण
-को रागस्वरूप जानो जब अन्तकरण में रजोगुण के प्रभावों का घातक आक्रमण होता
-है तब वह मनुष्य के मन को असंख्य पीड़ादायक उद्वेगों से चूरचूर कर देता है।
-मन के स्तर पर उठने वाले ये उद्वेग ही रजोगुण के मुख्य लक्षण हैं। ये
-मनोवेग असंख्य प्रकार से व्यक्त होते हैं; जैसे हठ; कामना; भावना इत्यादि।
-तथापि इन सबका समावेश केवल दो वृत्तियों में किया जा सकता है तृष्णा और संग
-अर्थात् आसक्ति। यहाँ इन दोनों का ही समस्त उद्वेगों के मुख्य स्रोत के रूप
-में निर्देश किया गया है। तृष्णा और संग विषयोपभोग की इच्छा के लिये संस्कृत
-में शब्द है तृष्णा अर्थात् प्यास। एक प्यासे व्यक्ति के लिये उस समय जल से
-अधिक महत्व की और कोई शान्तिप्रद वस्तु प्रतीत ही नहीं होती है। वह तृष्णा
-के कारण छटपटाता है; और केवल किसी प्रकार किसी भी स्थान से जल प्राप्त करने
-के लिये प्रयत्न करता है। इसी प्रकार एक बार किसी विषय की कामना मन में
-उत्पन्न हो जाती है; तब उसकी सन्तुष्टि किये बिना मनुष्य को शान्ति अनुभव
-नहीं होती। यदि इष्ट वस्तु की प्राप्ति हो जाती है; तो उसके प्रति संग हो
-जाता है। संग एक ऐसा दुष्ट मनोवेग है; जो मन के सुख और शान्ति को भंग कर
-देता है। संक्षेपत; अप्राप्त वस्तु को पाने की काम्ाना तृष्णा कहलाती है;
-और प्राप्त वस्तु से आसक्ति को संग कहते हैं। विषयों के प्रति मन में
-उत्पन्न होने वाली तृष्णा और संग ही वे ज्वालामुखी पर्वत हैं; जो निरन्तर
-अपना पिघला लावा उगल कर जीवन के हंसते उपवन को झुलसाकर ध्वस्त कर देते हैं।
-इन आग्नेय पर्वतों से उगला गया तप्त लावा विविध प्रकार के मनोद्वेग हैं; जो
-मनुष्य के कामुक जीवन में असंख्य वस्तुओं को अर्जित करने; उन पर अधिकार
-जमाने और उन्हें सुरक्षित रखने के लिये संघर्ष और कलह को जन्म देते हैं। यह
-रजोगुण मनुष्य को कर्मासक्ति से बांधता है रजोगुण के वशीभूत पुरुष के मन
-में विभिन्न इच्छाएं उत्पन्न होती हैं; जिन्हें पूर्ण करने के लिये
-स्वाभाविक है कि वह दिनरात कर्म में ही व्यस्त और आसक्त हो जाता है। उसका
-सम्पूर्ण जीवन धन के आय और व्यय; वस्तुओं के अर्जन और रक्षण करने में ही
-व्यतीत होता है। इस प्रक्रिया में उसका शरीर तो वृद्ध होता जाता है परन्तु
-उसकी तृष्णा नवयौवन को प्राप्त होती जाती है अधिकाधिक भोग को प्राप्त करने
-की व्याकुलता और प्राप्त वस्तु के नष्ट होने के भय के कारण वह एक कर्म से
-दूसरे कर्म में प्रवृत्त रहता है। इस प्रकार अपने ही कर्मों से उत्पन्न हुए
-सुख दुख रूप फलों को भोगने के लिए य्ाह जीव देह से बंधा रहता है। यदि
-सत्त्वगुण के बन्धन में मनुष्य को यह अभिमान होता है कि मैं सुखी हूँ और
-मैं जानने वाला हूँ; तो रजोगुण में मैं कर्ता हूँ इस प्रकार कर्तृत्व का
-अभिमान होता है। इस तथ्य का हमें स्मरण रहे कि इन गुणों से उत्पन्न ये
-बन्धन प्रतीतिक ही हैं; वास्तविक नहीं।
+॥14.7॥ अपने मन पर विजय प्राप्त करने के इच्छुक साधक को मन की उन समस्त सूक्ष्म प्रवृत्तियों एवं रुचियों का ज्ञान होना चाहिये; जिनके द्वारा वह बारम्बार उन्मत्त के समान विषयों की ओर भागता है। इस प्रकार; यह मन साधक के आन्तरिक व्यक्तित्व को नष्ट करने के षड्यन्त्र में ही लगा रहता है। रजोगुण को रागस्वरूप जानो जब अन्तकरण में रजोगुण के प्रभावों का घातक आक्रमण होता है तब वह मनुष्य के मन को असंख्य पीड़ादायक उद्वेगों से चूरचूर कर देता है। मन के स्तर पर उठने वाले ये उद्वेग ही रजोगुण के मुख्य लक्षण हैं। ये मनोवेग असंख्य प्रकार से व्यक्त होते हैं; जैसे हठ; कामना; भावना इत्यादि। तथापि इन सबका समावेश केवल दो वृत्तियों में किया जा सकता है तृष्णा और संग अर्थात् आसक्ति। यहाँ इन दोनों का ही समस्त उद्वेगों के मुख्य स्रोत के रूप में निर्देश किया गया है। तृष्णा और संग विषयोपभोग की इच्छा के लिये संस्कृत में शब्द है तृष्णा अर्थात् प्यास। एक प्यासे व्यक्ति के लिये उस समय जल से अधिक महत्व की और कोई शान्तिप्रद वस्तु प्रतीत ही नहीं होती है। वह तृष्णा के कारण छटपटाता है; और केवल किसी प्रकार किसी भी स्थान से जल प्राप्त करने के लिये प्रयत्न करता है। इसी प्रकार एक बार किसी विषय की कामना मन में उत्पन्न हो जाती है; तब उसकी सन्तुष्टि किये बिना मनुष्य को शान्ति अनुभव नहीं होती। यदि इष्ट वस्तु की प्राप्ति हो जाती है; तो उसके प्रति संग हो जाता है। संग एक ऐसा दुष्ट मनोवेग है; जो मन के सुख और शान्ति को भंग कर देता है। संक्षेपत; अप्राप्त वस्तु को पाने की काम्ाना तृष्णा कहलाती है; और प्राप्त वस्तु से आसक्ति को संग कहते हैं। विषयों के प्रति मन में उत्पन्न होने वाली तृष्णा और संग ही वे ज्वालामुखी पर्वत हैं; जो निरन्तर अपना पिघला लावा उगल कर जीवन के हंसते उपवन को झुलसाकर ध्वस्त कर देते हैं। इन आग्नेय पर्वतों से उगला गया तप्त लावा विविध प्रकार के मनोद्वेग हैं; जो मनुष्य के कामुक जीवन में असंख्य वस्तुओं को अर्जित करने; उन पर अधिकार जमाने और उन्हें सुरक्षित रखने के लिये संघर्ष और कलह को जन्म देते हैं। यह रजोगुण मनुष्य को कर्मासक्ति से बांधता है रजोगुण के वशीभूत पुरुष के मन में विभिन्न इच्छाएं उत्पन्न होती हैं; जिन्हें पूर्ण करने के लिये स्वाभाविक है कि वह दिनरात कर्म में ही व्यस्त और आसक्त हो जाता है। उसका सम्पूर्ण जीवन धन के आय और व्यय; वस्तुओं के अर्जन और रक्षण करने में ही व्यतीत होता है। इस प्रक्रिया में उसका शरीर तो वृद्ध होता जाता है परन्तु उसकी तृष्णा नवयौवन को प्राप्त होती जाती है अधिकाधिक भोग को प्राप्त करने की व्याकुलता और प्राप्त वस्तु के नष्ट होने के भय के कारण वह एक कर्म से दूसरे कर्म में प्रवृत्त रहता है। इस प्रकार अपने ही कर्मों से उत्पन्न हुए सुख दुख रूप फलों को भोगने के लिए य्ाह जीव देह से बंधा रहता है। यदि सत्त्वगुण के बन्धन में मनुष्य को यह अभिमान होता है कि मैं सुखी हूँ और मैं जानने वाला हूँ; तो रजोगुण में मैं कर्ता हूँ इस प्रकार कर्तृत्व का अभिमान होता है। इस तथ्य का हमें स्मरण रहे कि इन गुणों से उत्पन्न ये बन्धन प्रतीतिक ही हैं; वास्तविक नहीं।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।14.7।। हे कौन्तेय ! रजोगुण को रागस्वरूप जानो, जिससे तृष्णा और आसक्ति
-उत्पन्न होती है। वह देही आत्मा को कर्मों की आसक्ति से बांधता है।।
+॥14.7॥ हे कौन्तेय ! रजोगुण को रागस्वरूप जानो, जिससे तृष्णा और आसक्ति उत्पन्न होती है। वह देही आत्मा को कर्मों की आसक्ति से बांधता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! रागरूप रजोगुणको कामना और आसक्तिसे उत्पन्न जान[७]। वह इस जीवात्माको कर्मोंके और उनके फलके सम्बन्धसे बाँधता है[८]॥७॥
+
+[७]:कामना और आसक्तिसे रजोगुण बढ़ता है तथा रजोगुणसे कामना और आसक्ति बढ़ती है। इनका परस्पर बीज और वृक्षकी भाँति अन्योन्याश्रय सम्बन्ध है। इनमें रजोगुण बीजस्थानीय और कामना, आसक्ति आदि वृक्षस्थानीय हैं। बीज वृक्षसे ही उत्पन्न होता है, तथापि वृक्षका कारण भी बीज ही है। इसी बातको स्पष्ट करनेके लिये कहीं रजोगुणसे कामनादिकी उत्पत्ति और कहीं कामनादिसे रजोगुणकी उत्पत्ति बतलायी गयी है।
+
+[८]:‘इन सब कर्मोंको मैं करता हूँ’ कर्मोंमें कर्तापनके इस अभिमानपूर्वक ‘मुझे इसका अमुक फल मिलेगा’ ऐसा मानकर कर्मोंके और उनके फलोंके साथ अपना सम्बन्ध स्थापित कर लेनेका नाम ‘कर्मसंग’ है; इसके द्वारा रजोगुणका जो इस जीवात्माको जन्म-मृत्युरूप संसारमें फँसाये रखना है, वही उसका कर्मसंगके द्वारा जीवात्माको बाँधना है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥14.7॥ तृष्णा (भूख, इच्छा) और आसक्ति से उत्पन्न रजो गुण को तुम रागात्मक जानो । यह देहि (आत्मा) को कर्म के प्रति आसक्ति से बाँधता है, हे कौन्तेय ।
 </details>
 </details>
 

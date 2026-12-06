@@ -16,7 +16,7 @@ title = "21 त्रिविधन् नरकस्येदम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/21_trividhan_narakas.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः।  
 कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत्॥16.21॥
@@ -35,6 +35,7 @@ title = "21 त्रिविधन् नरकस्येदम्"
 अस्यासुर-स्वभावस्यात्म-नाशस्य मूल-हेतुम् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥16.21॥ अवश्य-परिहरणीयं सङ्क्षिप्योच्यत इत्य् अभिप्रायेणानन्तर-ग्रन्थं सङ्गमयति -- **अस्येति**।  
@@ -46,6 +47,7 @@ title = "21 त्रिविधन् नरकस्येदम्"
 अस्यासुर-स्वभाव-रूपस्य **नरकस्यैतत् त्रिविधं द्वारं**, तच् **चात्मनो नाशनं कामः क्रोधो लोभ** इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Those three which constitute the 'gateway of this hell' in the shape of demoniac nature, and are destructive of the self (Atman) - are known as desire, wrath and greed.
@@ -63,6 +65,7 @@ Those three which constitute the 'gateway of this hell' in the shape of demoniac
 त्रयाणां स्वरूपं पूर्वम् एव व्याख्यातम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The nature of these has already been explained.
@@ -72,6 +75,7 @@ The nature of these has already been explained.
 **द्वारं** मार्गो हेतुर् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Gateway' (Dvara) means the path, the cause.
@@ -87,6 +91,7 @@ The nature of these has already been explained.
 **तस्माद्** एतत् त्रयं त्यजेत् -- तस्माद् अतिघोर-नरक-हेतुत्वात् काम-क्रोध-लोभानाम् एतत् त्रितयं दूरतः परित्यजेत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, one should renounce these three. Therefore, since they constitute the cause of the extremely dreadful Naraka, one should wholly renounce this triad - desire, wrath and greed.
@@ -104,6 +109,12 @@ Therefore, one should renounce these three. Therefore, since they constitute the
 <details><summary>Govindacharya</summary>
 
 'Triple is this door to Naraka, compassing souls' ruin: lust, wrath and greed. Hence shun this triad,'
+
+The Non-divine (=āsura) nature is itself the Infernum (naraka). The portal leading to it is triple which is souls' ruin; viz: lust, wrath and greed. The nature of these passions has already been described.
+
+Dvāra = Door = path = cause.
+
+Hence, fling to a distance, or completely eschew these three (enemies), called lust, wrath and greed, since they constitute the cause that leads to the most dreadful Naraka.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -340,6 +351,13 @@ why he created this work – सारासारविवेकज्ञा: �
 
 what is saara what is asaara one should know. And one should accept shastra as pramaana for everything – pramaana sharanaaha – else they will be like aasura svabhaavas. Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Shut the 3 gateways – Desire, Anger and Greed and avoid going to Hell)
+
+“Desires (that are forbidden by the Scriptures), Anger (due to those prohibited desires not being fulfilled) and Greed (not giving to any deserving people for charitable work and thinking that this hoarded wealth will fulfill their desires in the future), are the three gateways to Naraka (demoniac nature itself is a Hell), that will destroy the Self. Therefore, one should totally renounce those three (desires, anger and greed).
+</details>
 </details>
 
 </div>
@@ -350,59 +368,88 @@ what is saara what is asaara one should know. And one should accept shastra as p
 <details><summary>शङ्करः</summary>
 
 ॥16.21॥ --,**त्रिविधं** त्रि-प्रकारं **नरकस्य** प्राप्तौ **इदं द्वारं नाशनम् आत्मनः;** यत् द्वारं प्रविशन्नेव नश्यति आत्मा  
-कस्मैचित् पुरुषार्थाय योग्यो न भवति इत्य् एतत्; अतः उच्यते द्वारं नाशनम् आत्मनः इति।  
-किं तत् **कामः क्रोधः तथा लोभः।  
-तस्मात् एतत् त्रयं त्यजेत्।** यतः एतत् द्वारं नाशनम् आत्मनः  
-तस्मात् कामादि-त्रयम् एतत् त्यजेत्॥  
-त्याग-स्तुतिर् इयम्
---,
-</details>
+कस्मैचित् पुरुषार्थाय योग्यो न भवति इत्य् एतत्; अतः उच्यते द्वारं नाशनम् आत्मनः इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.21॥ --,**त्रिविधं** त्रिप्रकारं **नरकस्य** प्राप्तौ **इदं द्वारं नाशनम् आत्मनः;** यत् द्वारं प्रविशन्नेव नश्यति आत्मा कस्मैचित् पुरुषार्थाय योग्यो न भवति इत्येतत्; अतः उच्यते द्वारं नाशनमात्मनः इति। किं तत् **कामः क्रोधः तथा लोभः। तस्मात् एतत् त्रयं त्यजेत्।** यतः एतत् द्वारं नाशनम् आत्मनः तस्मात् कामादित्रयमेतत् त्यजेत्॥ त्यागस्तुतिरियम्
---,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-16.21 Idam, this; dvaram, door; narakasya, of hell-for entering it;
-which is the nasanam, destroyer; atmanah, of the soul; is trividham of
-three kinds. It is that by the mere entry into which the soul perishes,
-i.e., it ceases to be fit for attaining any human goal. hence it is said
-that it is the door which is the destroyer of the soul. Which is that;
-Kamah, passion; krodhah, anger; and also lobhah, greed. Tasmat,
-therefore; tyajet, one shoud forsake; etat trayam, these three. Since
-this door is the destroyer of the soul, therefore one should renounce
-this group of three-passion etc. This is a eulogy of renunciation.
+16.21 Idam, this; dvaram, door; narakasya, of hell-for entering it; which is the nasanam, destroyer; atmanah, of the soul; is trividham of three kinds. It is that by the mere entry into which the soul perishes, i.e., it ceases to be fit for attaining any human goal. hence it is said that it is the door which is the destroyer of the soul.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.21॥ अब यह समस्त आसुरी सम्पत्तिका संक्षेप कहा जाता है। जिन ( कामादि
-) तीन भेदोंमें; आसुरी सम्पत्तिके अनन्त भेद होनेपर भी सबका अन्तर्भाव हो
-जाता है; जिन तीनोंका नाश करनेसे सब दोषोंका नाश करना हो जाता है और जो सब
-अनर्थोंके मूल कारण हैं; उनका वर्णन किया जाता है --, आत्माका नाश
-करनेवाले; ये तीन प्रकारके दोष; नरकप्राप्तिके द्वार हैं। इनमें प्रवेश
-करनेमात्रसे ही आत्मा नष्ट हो जाता है; अर्थात् किसी पुरुषार्थके योग्य
-नहीं रहता। इसलिये ये तीनों आत्माका नाश करनेवाले द्वार कहलाते हैं। वे कौन
-हैं काम; क्रोध और लोभ। सुतरां इन तीनोंका त्याग कर देना चाहिये। क्योंकि
-ये काम आदि तीनों नरकद्वार आत्माका नाश करनेवाले हैं; इसलिये इनका त्याग कर
-देना चाहिये। यह त्यागकी स्तुति है।
+॥16.21॥ अब यह समस्त आसुरी सम्पत्तिका संक्षेप कहा जाता है। जिन ( कामादि ) तीन भेदोंमें; आसुरी सम्पत्तिके अनन्त भेद होनेपर भी सबका अन्तर्भाव हो जाता है; जिन तीनोंका नाश करनेसे सब दोषोंका नाश करना हो जाता है और जो सब अनर्थोंके मूल कारण हैं; उनका वर्णन किया जाता है --, आत्माका नाश करनेवाले; ये तीन प्रकारके दोष; नरकप्राप्तिके द्वार हैं। इनमें प्रवेश करनेमात्रसे ही आत्मा नष्ट हो जाता है; अर्थात् किसी पुरुषार्थके योग्य नहीं रहता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.21॥ कथमासुरीसंपदनन्तभेदवती पुरुषायुषेणापि परिहर्तुं
-शक्येतेत्याशङ्क्याह -- **सर्वस्या इति।** संक्षेपोक्तिफलमाह --
-**यस्मिन्निति।** कामादौ त्रिविधे सर्वस्यासुरसंपद्भेदस्यान्तर्भावेऽपि
-कथमसौ परिह्रियते तत्राह -- **यत्परिहारेणेति।**
-कामादिपरिहारेणासुरीसंपद्भेदपरिहारेऽपि कथं सर्वानर्थपरिवर्जनमित्याशङ्कयाह
--- **यन्मूलमिति।** कथमात्मनो नित्यस्य नाशशङ्केति तत्राह --
-**कस्मैचिदिति।** त्रिविधमपि सामान्यतो दर्शितमाकाङ्क्षाद्वारा विशेषतो
-दर्शयति -- **किं तदिति।** तस्मादिति व्याचष्टे -- **यत इति।**
-कामादित्यागे सत्यनर्थाचरणश्रेयःप्रतिबन्धानिवृत्ती स्यातामिति भावः।
+॥16.21॥ कथमासुरीसंपदनन्तभेदवती पुरुषायुषेणापि परिहर्तुं शक्येतेत्याशङ्क्याह -- **सर्वस्या इति।** संक्षेपोक्तिफलमाह -- **यस्मिन्निति।** कामादौ त्रिविधे सर्वस्यासुरसंपद्भेदस्यान्तर्भावेऽपि कथमसौ परिह्रियते तत्राह -- **यत्परिहारेणेति।** कामादिपरिहारेणासुरीसंपद्भेदपरिहारेऽपि कथं सर्वानर्थपरिवर्जनमित्याशङ्कयाह -- **यन्मूलमिति।** कथमात्मनो नित्यस्य नाशशङ्केति तत्राह -- **कस्मैचिदिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द मूऩ्ऱु (जीवा) आत्माविऩ् नासत्तिऱ्कुक् कारणमागुम्। अवै मूऩ्ऱुम् नरगत्तै अडैवदऱ्काऩ वायिलागुम्। इदिल् नुऴैन्द मात्तिरत्तिलेये आत्मा नसिन्दु विडुगिऱदु। इवै ऎन्द ऒरु पुरुषार्त्तत्तिऱ्कुम् योक्कियमऱ्ऱदु। आगैयाल् इवै मूऩ्ऱुम् (जीवा) आत्मावै नासम् सॆय्युम् वायिलागुम् ऎऩ्ऱु कूऱप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+किं तत् **कामः क्रोधः तथा लोभः।  
+तस्मात् एतत् त्रयं त्यजेत्।** यतः एतत् द्वारं नाशनम् आत्मनः  
+तस्मात् कामादि-त्रयम् एतत् त्यजेत्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Which is that; Kamah, passion; krodhah, anger; and also lobhah, greed. Tasmat, therefore; tyajet, one shoud forsake; etat trayam, these three. Since this door is the destroyer of the soul, therefore one should renounce this group of three-passion etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये ये तीनों आत्माका नाश करनेवाले द्वार कहलाते हैं। वे कौन हैं काम; क्रोध और लोभ। सुतरां इन तीनोंका त्याग कर देना चाहिये। क्योंकि ये काम आदि तीनों नरकद्वार आत्माका नाश करनेवाले हैं; इसलिये इनका त्याग कर देना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+त्रिविधमपि सामान्यतो दर्शितमाकाङ्क्षाद्वारा विशेषतो दर्शयति -- **किं तदिति।** तस्मादिति व्याचष्टे -- **यत इति।** कामादित्यागे सत्यनर्थाचरणश्रेयःप्रतिबन्धानिवृत्ती स्यातामिति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवै ऎवैयॆऩिल् कामम्, क्रोदम्, लोबमागुम्। आगै याल् इवै मूऩ्ऱैयुम् विट्टुविडु। ऎन्द इन्द वायिलाऩदु आत्मावै नासम् सॆय्वदाय् इरुक्किऱदो अदऩाल् इन्द कामम् मुदलिय इन्द मूऩ्ऱैयुम् विडवेण्डुम्। इदु त्यागत् तिऩ् स्तुदियागुम्।
+
+</details>
+
+</details>
+
+  
+त्याग-स्तुतिर् इयम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is a eulogy of renunciation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह त्यागकी स्तुति है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -412,31 +459,18 @@ this group of three-passion etc. This is a eulogy of renunciation.
 
 <details><summary>धनपतिः</summary>
 
-॥16.21॥ नन्व् अनन्त-भेदवतीयम् आसुरी संपत्-पुरुषायुणापि
-परिहर्तुमशक्येत्याशङ्क्य सर्व आसुरीसंपद्-भेदो ऽनन्तो ऽपि यस्मिन्नन्तर्भवति
-यत् परिहारेण परिहृतश् च भवति तत् सर्वानर्थमूलबूतं दर्शयति।  
-त्रिविधं
-त्रि-प्रकारम् इदं नरकस्य प्राप्तौ  
-द्वारमात्मनो नाशनं यद् द्वारं
-प्रविशन्नेवात्मा नश्यति न कस्मैचित्पुरुषार्थाय योग्यो भवति।  
-किं तत् कामः
-क्रोधस् तथा क्षोभः इति त्रिविधं नरकस्य द्वारं नाशनम् आत्मनः
-तस्माद् एतत् कामादि-त्रयं श्रेयोर्थी त्यजेत्।
+॥16.21॥ नन्व् अनन्त-भेदवतीयम् आसुरी संपत्-पुरुषायुणापि परिहर्तुमशक्येत्याशङ्क्य सर्व आसुरीसंपद्-भेदो ऽनन्तो ऽपि यस्मिन्नन्तर्भवति यत् परिहारेण परिहृतश् च भवति तत् सर्वानर्थमूलबूतं दर्शयति।  
+त्रिविधं त्रि-प्रकारम् इदं नरकस्य प्राप्तौ  
+द्वारमात्मनो नाशनं यद् द्वारं प्रविशन्नेवात्मा नश्यति न कस्मैचित्पुरुषार्थाय योग्यो भवति।  
+किं तत् कामः क्रोधस् तथा क्षोभः इति त्रिविधं नरकस्य द्वारं नाशनम् आत्मनः तस्माद् एतत् कामादि-त्रयं श्रेयोर्थी त्यजेत्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥16.21॥ नन्व्-आसुरी संपदनन्तभेदवती कथं पुरुषायुषेणापि परिहर्तुं
-शक्येतेत्याशङ्क्य तां संक्षिप्याह -- त्रिविधम् इति।  
-इदं त्रिविधं
-त्रि-प्रकारं नरकस्य प्राप्तौ द्वारं साधनं सर्वस्या आसुर्याः संपदो
-मूलभूतमात्मनो नाशनं सर्व-पुरुषार्थायोग्यतासंपादनेनात्यन्ताधमयोनिप्रापकं।
-किंतदित्यत आह।  
-कामक्रोधस् तथा लोभ इति प्राग्व्याख्यातम्।
-यस्माद् एतत् त्रयम् एव सर्वानर्थमूलं तस्माद् एतत् त्रयं त्यजेत्।
-एतत्त्रयत्यागेनैव सर्वाप्यासुरीसंपत्त्यक्ता भवति।  
-एतत् त्रय-त्यागश् च
-उत्पन्नस्य विवेकेन कार्य-प्रतिबन्धस्  
+॥16.21॥ नन्व्-आसुरी संपदनन्तभेदवती कथं पुरुषायुषेणापि परिहर्तुं शक्येतेत्याशङ्क्य तां संक्षिप्याह -- त्रिविधम् इति।  
+इदं त्रिविधं त्रि-प्रकारं नरकस्य प्राप्तौ द्वारं साधनं सर्वस्या आसुर्याः संपदो मूलभूतमात्मनो नाशनं सर्व-पुरुषार्थायोग्यतासंपादनेनात्यन्ताधमयोनिप्रापकं। किंतदित्यत आह।  
+कामक्रोधस् तथा लोभ इति प्राग्व्याख्यातम्। यस्माद् एतत् त्रयम् एव सर्वानर्थमूलं तस्माद् एतत् त्रयं त्यजेत्। एतत्त्रयत्यागेनैव सर्वाप्यासुरीसंपत्त्यक्ता भवति।  
+एतत् त्रय-त्यागश् च उत्पन्नस्य विवेकेन कार्य-प्रतिबन्धस्  
 ततः परं चानुत्पत्तिर् इति द्रष्टव्यम्।
 </details>
 
@@ -466,6 +500,12 @@ this group of three-passion etc. This is a eulogy of renunciation.
 <details><summary>Mahadeva Sastri</summary>
 
 Triple is this, the gate to hell, destructive of the self : LUST, WRATH, and GREED. Therefore, these three, one should abandon.
+
+Here follows a summary of the whole demoniac (âsuric) nature in which, in its three forms, the whole variety of âsuric nature, though endless, is comprehended; which being avoided, the whole âsuric nature becomes avoided, and which is the source of all evil.
+
+The gate to hell : the gate leading to hell (naraka). By merely entering at the gate, the self is ruined, i. e., is fit for no human end whatever. Since this gate is ruinous to the self, let every one abandon these three: lust, wrath and greed.
+
+Here follows the praise of this abandonment:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -505,6 +545,21 @@ Triple is this, the gate to hell, destructive of the self : LUST, WRATH, and GRE
 तस्मात् भागवत-सङ्ग-जनित-भगवद्भक्तिखड्गत एतत्-कामादि-त्रयं त्यजेदुन्मूलयेद् इत्य् अर्थः ।  
 एतत्-त्यागात् किं फलं स्यादित्यपेक्षायामाह-
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अस्ति । कामः क्रोध स्तथा लोभ इति । तस्माद् आत्मनो नाशकत्वाद् नरकस्य द्वारत्वाच्च एतत्त्रयं कामक्रोधलोभान् त्यजेत् श्रेयोऽर्थी ।  
+ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु वंशीव्याख्यायां वंशीधरमिश्रकृताग शाङ्करभाष्यानुसारिण्यां षोडशोऽध्यायः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+आसुरीसंपदः विस्तारं ब्रह्मायुषापि वक्तुं अशक्यमिति मत्वा उक्तानुक्तसंग्रहं त्रिधा राशौ सिद्धवत् कृत्वा आह । त्रिविधमिति . नरकस्य नरकप्राप्तेः इदं वक्ष्यमाणं त्रिविधं त्रिप्रकारं द्वारं प्रवेशमार्गः. अस्ति । कथंभूतं द्वारम् । आत्मनः स्वस्य नाशनं नाशयति तत् नाशनं नाशकारकं यथा वर्त्तमानस्य सूर्यप्रकाशस्य सर्वोपि त्रिविधः व्यवहारः नेत्रतिमिरं मेघावरणं नीहारः अदर्शनहेतुभूतः । तथा इदमपि त्रिविधं नरकद्वारं आविर्भूतप्रकाशस्य आत्मनः अदर्शनहेतुभूतमित्यर्थः । किं तत् त्रिविधम् ? । कामः विषयाभिलाषः चेत्यपरं क्रोधः प्रसिद्धः तथा लोभः अधिकतृष्णा तस्मात् कारणात् मुमुक्षुः एतत् प्रसिद्धं त्रयं कामक्रोधलोभात्मकं नरकद्वारं त्यजेत् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+एतत्त्रयत्यागे किं फलं ? इत्यत्राऽऽह— एतैरिति । एतैस्तमोद्वारैर्नर कद्वारैर्विमुक्त आचरति अनुतिष्ठत्यनुगच्छति ।
 </details>
 </details>
 
@@ -526,6 +581,25 @@ Triple is this, the gate to hell, destructive of the self : LUST, WRATH, and GRE
 <details><summary>Subba Rau</summary>
 
 Triple is this gate to hell, ruinous to the soul, viz., desire, wrath and covetousness; therefore this triple gate is to be avoided.
+
+A. Avoiding these three evils the man not only escapes falling into hell, but attains Moksha the highest purpose.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः । कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् इत्यत्र ‘तमोद्वारैस्त्रिभिर्नरः’ इति वक्ष्यमाणत्वात् कामो न यत्किञ्चित् काममात्रम्, किन्तु ‘अच्युतोऽहं शिवोऽहम्’ इत्यादि- भावनया जगन्मातृभूततत्पत्नीष्वेव कामः । क्रोधः विष्णुवैष्णवद्वेषः । लोभः निरवधिकभगवदानन्दज्ञानादिगुणेषु लोभः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु पुमर्थविरोधिषु दोषेषु सर्वथा परिवर्जनीयं दोषत्रयमुच्यते– त्रिविधमिति ॥ कामः क्रोधस्तथा लोभ इतीदं त्रिविधं नरकस्य प्राप्तौ द्वारमात्मनो नाशनं महानर्थरूपनित्यनिरयप्रापकं च । एवं सति आत्मा नष्ट इव शून्यतां नीत इवेति आत्मनाशनत्वं दोषत्रयस्य । तस्माद् अनर्थहेतुत्वाद् एतत् त्रयं कामादित्रिकं त्यजेत्
+
+॥ २१ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+इदं त्रिविधं त्रिप्रकारं नरकस्य द्वारं तत्प्राप्तौ साधनम्। सर्वस्या आसुर्याः सम्पदो मूलम्। आत्मनो नाशनं सर्वपुरुषार्थायोग्यतासम्पादनेनात्यन्ताधोगतिप्रापकम्। किं तत् ? इत्यत आह - काम क्रोधस्तथा लोभ इति॥ प्राग्व्याख्यातम्। यस्मादेतत् त्रयमेव सर्वानर्थमूलं तस्मादेतत् त्रयं त्यजेत्। एतत्त्रयत्यागेनैव सर्वाऽप्यासुरसम्पत् त्यक्ता भवति। एतत्त्रयत्यागश्च उत्पन्नस्य विवेकेन कार्यप्रतिबन्धः, ततः परं चानुत्पत्तिरिति। एतत् त्रयं त्यजतः किं स्यात् ? तत्राह - एतैरिति॥
 </details>
 </details>
 
@@ -552,21 +626,12 @@ Triple is this gate to hell, ruinous to the soul, viz., desire, wrath and coveto
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥16.21॥ एतदासुरभावत आत्मनाशे मूलं हेतुमाह -- त्रिविधमिति। अस्यासुरस्य
-भावस्य नारकस्य त्रिधा मतं द्वारं कामश्च लोभश्च क्रोधः; तस्मादेतत्त्रयं
-त्यजेदिति तन्त्रान्तरवाक्येनैकार्थयति कामः क्रोधस्तथा लोभ
-इतितस्मादेतत्त्रयं त्यजेत् इति हितोपदेशः।
+॥16.21॥ एतदासुरभावत आत्मनाशे मूलं हेतुमाह -- त्रिविधमिति। अस्यासुरस्य भावस्य नारकस्य त्रिधा मतं द्वारं कामश्च लोभश्च क्रोधः; तस्मादेतत्त्रयं त्यजेदिति तन्त्रान्तरवाक्येनैकार्थयति कामः क्रोधस्तथा लोभ इतितस्मादेतत्त्रयं त्यजेत् इति हितोपदेशः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥16.21॥ तेषु तदभावात्तथा उक्तासुरसङ्गात्तन्मुख्यधर्मत्रयोत्पत्तिः
-स्यात्तच्च नरकद्वारं तत्र गमनसाधनरूपमतस्तत्सङ्गत्यागमाह -- त्रिविधमिति।
-इदमग्रे वक्ष्यमाणं त्रिविधं नरकस्य द्वारं प्रवेशसाधनमित्यर्थः। कीदृशं
-द्वारम् आत्मनो जीवस्य नाशनं विनाशकर्तृ; संसारपातनात् तद्विवेचयतिकामः
-क्रोधस्तथा लोभः इति। कामः स्वरमणानन्देच्छारूपः; क्रोधः अकारणहृत्तापरूपः;
-लोभः सर्वगुणनाशकपरस्वप्राप्तीच्छारूपः; तस्मात् असुरात् () एतत् त्रितयं
-स्यादतस्त्यजेत् तत्सङ्गमिति शेषः।
+॥16.21॥ तेषु तदभावात्तथा उक्तासुरसङ्गात्तन्मुख्यधर्मत्रयोत्पत्तिः स्यात्तच्च नरकद्वारं तत्र गमनसाधनरूपमतस्तत्सङ्गत्यागमाह -- त्रिविधमिति। इदमग्रे वक्ष्यमाणं त्रिविधं नरकस्य द्वारं प्रवेशसाधनमित्यर्थः। कीदृशं द्वारम् आत्मनो जीवस्य नाशनं विनाशकर्तृ; संसारपातनात् तद्विवेचयतिकामः क्रोधस्तथा लोभः इति। कामः स्वरमणानन्देच्छारूपः; क्रोधः अकारणहृत्तापरूपः; लोभः सर्वगुणनाशकपरस्वप्राप्तीच्छारूपः; तस्मात् असुरात् () एतत् त्रितयं स्यादतस्त्यजेत् तत्सङ्गमिति शेषः।
 </details>
 </details>
 
@@ -576,10 +641,44 @@ Triple is this gate to hell, ruinous to the soul, viz., desire, wrath and coveto
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥16.21॥ उक्तानामासुरदोषाणां मध्ये सकलदोषमूलभूतं दोषत्रयं सर्वथा
-वर्जनीयमित्याह **-- त्रिविधमिति।** कामः क्रोधो लोभश्चेतीदं त्रिविधं
-नरकस्य द्वारम्। अतएवात्मनो नाशनं नीचयोनिप्रापकम्। तस्मादेतत्त्रयं
-सर्वात्मना त्यजेत्।
+॥16.21॥ उक्तानामासुरदोषाणां मध्ये सकलदोषमूलभूतं दोषत्रयं सर्वथा वर्जनीयमित्याह **-- त्रिविधमिति।** कामः क्रोधो लोभश्चेतीदं त्रिविधं नरकस्य द्वारम्। अतएवात्मनो नाशनं नीचयोनिप्रापकम्। तस्मादेतत्त्रयं सर्वात्मना त्यजेत्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/16_daivAsura-sampad-vib/21_trividhan_narakas.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तद् एवम् आसुरीः समप्त्तीर् विस्तार्य प्रोक्ता इतस् ततः साधूक्तम् मा शुचः सम्पदं दैवीम् अभिजातो ऽसि भारत इति । किं वासुराणाम् एतत् त्रिकम् एव स्वाभाविकम् इत्य् आह त्रिविधम् इति ॥२१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+नन्व् आसुरीं प्रकृतिं नरक-हेतुं श्रुत्वा ये मनुष्यास् तां परिहर्तुम् इच्छन्ति । तैः किम् अनुष्ठेयम् इति चेत् तत्राह त्रिविधम् इति । एतत्-त्रय-परिहारे तस्याः परिहारः स्याद् इत्य् अर्थः ॥२१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/16_daivAsura-sampad-vib/21_trividhan_narakas.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवमुक्तः सर्व आसुरभावः । इदानीं सर्वानर्थस्यासुरीसंपदश्च मूलं यत्परिहारेण सर्वानर्थः परिहृतो भवति, तत्रिविधं परित्यागार्थमाह-त्रिविधमिति । त्रिविधं त्रिप्रकारं नरकस्य नरकप्राप्तौ इदं द्वारमस्ति । किंभूतं ? आत्मनो नाशनं यद्द्वारं प्रविशन्नेव पुरुषो नश्यति सर्वपुरुषार्थरहितो भवति । किं तत्रिकं? कामः क्रोधस्तथा लोभ इति । यस्मादात्मनो नाशनं नरकस्य द्वारं तस्मादेतत्कामादित्रयं त्यजेत् यत्नतः परिवर्जयेत् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+आसुरीसंपदं सङ्गृह्याह । कामः क्रोधो लोभ इतीदं त्रिविधं नरकस्य द्वारं आत्मनो नाशनं विनाशकं च । इदं त्रयमेव सर्वानर्थमूलं ।  
+तस्मात् कारणात् एतत्त्रयं त्यजेत् दूरतो वर्जयेत् शिवध्यानपरायणो विवेकी अन्यथा सर्वनाश एव संभवेत् ॥ २१ ॥
+</details>
 
 </details>
 
@@ -590,8 +689,7 @@ Triple is this gate to hell, ruinous to the soul, viz., desire, wrath and coveto
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-16.21 Desire, wrath and greed - this is the triple gateway to Naraka,
-ruinous to the self. Therefore one should abandon these three.
+16.21 Desire, wrath and greed - this is the triple gateway to Naraka, ruinous to the self. Therefore one should abandon these three.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -611,27 +709,58 @@ ruinous to the self. Therefore one should abandon these three.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-16.21 Triple is the gate of this hell, destructive of the self lust,
-anger and greed; therefore one should abandon these three.
+16.21 Triple is the gate of this hell, destructive of the self lust, anger and greed; therefore one should abandon these three.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-16.21 त्रिविधम् triple; नरकस्य of hell; इदम् this; द्वारम् gate; नाशनम्
-destructive; आत्मनः of the self; कामः lust; क्रोधः anger; तथा also; लोभः
-greed; तस्मात् therefore; एतत् this; त्रयम् three; त्यजेत् (one) should abandon.Commentary Lust; anger and greed; -- these highway robbers will cause a man to fall into the dark abyss of hell; misery or grief. These are the three fountainheads of misery. These three constitute the gateway leading to the lowest of hells. These are the enemies of peace;
-devotion and knowledge. When these evil modifications of the mind arise in it; man loses his balance or poise and discrimination and commits various evil actions.Lust; anger and greed denote selfblindness and ignorance; for there are no Vasanas; wants; anger; or greed in Brahman or the pure immortal Self.Narakasya dvaram The gate to hell The gate leading to hell. The self is destroyed by merely entering at the gate;
-i.e.; it is not fit to do any right exertion to attain the goal of life.As this gate causes selfdestruction; let everyone renounce these three. (Cf.III.47)In the next verse the man who has abandoned these three evils is highyl eulogised.
+16.21 त्रिविधम् triple; नरकस्य of hell; इदम् this; द्वारम् gate; नाशनम् destructive; आत्मनः of the self; कामः lust; क्रोधः anger; तथा also; लोभः greed; तस्मात् therefore; एतत् this; त्रयम् three; त्यजेत् (one) should abandon.Commentary Lust; anger and greed; -- these highway robbers will cause a man to fall into the dark abyss of hell; misery or grief. These are the three fountainheads of misery. These three constitute the gateway leading to the lowest of hells. These are the enemies of peace; devotion and knowledge. When these evil modifications of the mind arise in it; man loses his balance or poise and discrimination and commits various evil actions.Lust; anger and greed denote selfblindness and ignorance; for there are no Vasanas; wants; anger; or greed in Brahman or the pure immortal Self.Narakasya dvaram The gate to hell The gate leading to hell. The self is destroyed by merely entering at the gate; i.e.; it is not fit to do any right exertion to attain the goal of life.As this gate causes selfdestruction; let everyone renounce these three. (Cf.III.47)In the next verse the man who has abandoned these three evils is highyl eulogised.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 There are three types of gates to hell destructive of the self—lust, anger and greed; therefore these three should be shunned.
+
+Of the demoniac vices described above, three that are the basis of all the rest should be shunned by all means. This is being stated: There are etc. Lust, anger and greed—these are the three types of gates to hell; hence they are destructive of the self i.e., leading to lower births. Therefore these three should be shunned by all means.
 </details>
 
 <details><summary>Telang</summary>
 
 Threefold is this way, to hell,-- ruinous to the self,--lust, anger, and likewise avarice; therefore one should abandon this triad.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Triple is this gate of hell, destructive of the self,—lust, anger and greed; therefore one should forsake these three.
+
+> *Note:* Destructive of the self: making the self fit for no human end whatever.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(16.21–24)*
+
+The Doors of Hell  
+Are threefold, whereby men to ruin pass,-  
+The door of Lust, the door of Wrath, the door  
+Of Avarice. Let a man shun those three!  
+He who shall turn aside from entering  
+All those three gates of Narak, wendeth straight  
+To find his peace, and comes to Swarga's gate.
+
+*HERE ENDETH CHAPTER XVI OF THE BHAGAVAD-GITA, Entitled "Daivasarasaupadwibhagayog," Or "The Book of the Separateness of the Divine and Undivine."*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Triple is the gate of this hell, destructive of the self—lust, wrath, and greed; therefore let man renounce these three, (21)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Triple is the gate of this hell, destructive of the self—lust, wrath and greed; therefore let man renounce these three.(21)
+
+**त्रिविधं** triple; **नरकस्य** of hell; **इदं** this; **द्वारं** gate; **नाशनं** destructive: **आत्मनः** of the self; **कामः** desire; **क्रोधः** wrath; **तथा** also; **लाभः** greed; **तस्मात्** therefore; **एतत्** this; **अयं** triplet; **त्यजेत्** let him throw away.
 </details>
 </details>
 
@@ -642,81 +771,38 @@ Threefold is this way, to hell,-- ruinous to the self,--lust, anger, and likewis
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।16.21।। काम, क्रोध और लोभ -- ये तीन प्रकारके नरकके दरवाजे जीवात्माका
-पतन करनेवाले हैं, इसलिये इन तीनोंका त्याग कर देना चाहिये।
+॥16.21॥ काम, क्रोध और लोभ -- ये तीन प्रकारके नरकके दरवाजे जीवात्माका पतन करनेवाले हैं, इसलिये इन तीनोंका त्याग कर देना चाहिये।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।16.21।।***व्याख्या --***  **कामः क्रोधस्तथा लोभस्त्रिविधं नरकस्येदं
-द्वारम् --** भगवान्ने पाँचवें श्लोकमें कहा था कि दैवीसम्पत्ति मोक्षके
-लिये और आसुरीसम्पत्ति बन्धनके लिये है। तो वह आसुरीसम्पत्ति आती कहाँसे है
-जहाँ संसारकी कामना होती है। संसारके भोगपदार्थोंका संग्रह; मान; बड़ाई;
-आराम आदि जो अच्छे दीखते हैं; उनमें जो महत्त्वबुद्धि या आकर्षण है; बस;
-वही मनुष्यको नरकोंकी तरफ ले जानेवाला है। इसलिये काम; क्रोध; लोभ; मोह; मद
-और मत्सर -- ये ष़ड्रिपु माने गये हैं। इनमेंसे कहींपर तीनका; कहींपर दोका
-और कहींपर एकका कथन किया जाता है; पर वे सब मिलेजुले हैं; एक ही धातुके
-हैं। इन सबमें काम ही मूल है क्योंकि कामनाके कारण ही आदमी बँधता है (गीता
-5। 12)। तीसरे अध्यायके छत्तीसवें श्लोकमें अर्जुनने पूछा था कि मनुष्य न
-चाहता हुआ भी पापका आचरण क्यों करता है उसके उत्तरमें भगवान्ने काम और
-क्रोध -- ये दो शत्रु बताये। परन्तु उन दोनोंमें भी **एष** शब्द देकर
-कामनाको ही मुख्य बताया क्योंकि कामनामें विघ्न पड़नेपर क्रोध आता है। यहाँ
-काम; क्रोध और लोभ -- ये तीन शत्रु बताते हैं। तात्पर्य है कि भोगोंकी तरफ
-वृत्तियोंका होना काम है और संग्रहकी तरफ वृत्तियोंका होना लोभ है। जहाँ
-काम शब्द अकेला आता है; वहाँ उसके अन्तर्गत ही भोग और संग्रहकी इच्छा आती
-है। परन्तु जहाँ काम और लोभ -- दोनों स्वतन्त्ररूपसे आते हैं; वहाँ भोगकी
-इच्छाको लेकर काम और संग्रहकी इच्छाको लेकर लोभ आता है और इन दोनोंमें बाधा
-पड़नेपर क्रोध आता है। जब काम; क्रोध और लोभ -- तीनों अधिक बढ़ जाते हैं;
-तब मोह होता है।  
+॥16.21॥***व्याख्या --***  **कामः क्रोधस्तथा लोभस्त्रिविधं नरकस्येदं द्वारम् --** भगवान्ने पाँचवें श्लोकमें कहा था कि दैवीसम्पत्ति मोक्षके लिये और आसुरीसम्पत्ति बन्धनके लिये है। तो वह आसुरीसम्पत्ति आती कहाँसे है जहाँ संसारकी कामना होती है। संसारके भोगपदार्थोंका संग्रह; मान; बड़ाई; आराम आदि जो अच्छे दीखते हैं; उनमें जो महत्त्वबुद्धि या आकर्षण है; बस; वही मनुष्यको नरकोंकी तरफ ले जानेवाला है। इसलिये काम; क्रोध; लोभ; मोह; मद और मत्सर -- ये ष़ड्रिपु माने गये हैं। इनमेंसे कहींपर तीनका; कहींपर दोका और कहींपर एकका कथन किया जाता है; पर वे सब मिलेजुले हैं; एक ही धातुके हैं। इन सबमें काम ही मूल है क्योंकि कामनाके कारण ही आदमी बँधता है (गीता 5। 12)। तीसरे अध्यायके छत्तीसवें श्लोकमें अर्जुनने पूछा था कि मनुष्य न चाहता हुआ भी पापका आचरण क्यों करता है उसके उत्तरमें भगवान्ने काम और क्रोध -- ये दो शत्रु बताये। परन्तु उन दोनोंमें भी **एष** शब्द देकर कामनाको ही मुख्य बताया क्योंकि कामनामें विघ्न पड़नेपर क्रोध आता है। यहाँ काम; क्रोध और लोभ -- ये तीन शत्रु बताते हैं। तात्पर्य है कि भोगोंकी तरफ वृत्तियोंका होना काम है और संग्रहकी तरफ वृत्तियोंका होना लोभ है। जहाँ काम शब्द अकेला आता है; वहाँ उसके अन्तर्गत ही भोग और संग्रहकी इच्छा आती है। परन्तु जहाँ काम और लोभ -- दोनों स्वतन्त्ररूपसे आते हैं; वहाँ भोगकी इच्छाको लेकर काम और संग्रहकी इच्छाको लेकर लोभ आता है और इन दोनोंमें बाधा पड़नेपर क्रोध आता है। जब काम; क्रोध और लोभ -- तीनों अधिक बढ़ जाते हैं; तब मोह होता है।  
   
-कामसे क्रोध पैदा होता है और क्रोधसे सम्मोह हो जाता है (गीता 2। 62 --
-63)। यदि कामनामें बाधा न पड़े; तो लोभ पैदा होता है और लोभसे सम्मोह हो
-जाता है। वास्तवमें यह काम ही क्रोध और लोभका रूप धारण कर लेता है। सम्मोह
-हो जानेपर तमोगुण आ जाता है। फिर तो पूरी आसुरी सम्पत्ति आ जाती
-है।**नाशनमात्मनः --** काम; क्रोध और लोभ -- ये तीनों मनुष्यका पतन
-करनेवाले हैं। जिनका उद्देश्य भोग भोगना और संग्रह करना होता है; वे लोग
-(अपनी समझसे) अपनी उन्नति करनेके लिये इन तीनों दोषोंको हितकारी मान लेते
-हैं। उनका यही भाव रहता है कि हम लोग काम आदिसे सुख पायेंगे; आरामसे
-रहेंगे; खूब भोग भोगेंगे। यह भाव ही उनका पतन कर देता है।**तस्मादेतत्त्रयं
-त्यजेत् --** ये काम; क्रोध आदि नरकोंके दरवाजे हैं। इसलिये मनुष्य इनका
-त्याग कर दे। इनका त्याग कैसे करे तीसरे अध्यायके चौंतीसवें श्लोकमें
-भगवान्ने बताया है कि प्रत्येक इन्द्रियके विषयमें अनुकूलता और
-प्रतिकूलताको लेकर राग (काम) और द्वेष (क्रोध) स्थित रहते हैं। साधकको
-चाहिये कि वह इनके वशीभूत न हो। वशीभूत न होनेका अर्थ है कि काम; क्रोध;
-लोभको लेकर अर्थात् इनके आश्रित होकर कोई कार्य न करे क्योंकि इनके वशीभूत
-होकर शास्त्र; धर्म और लोकमर्यादाके विरुद्ध कार्य करनेसे मनुष्यका पतन हो
-जाता है।  
+कामसे क्रोध पैदा होता है और क्रोधसे सम्मोह हो जाता है (गीता 2। 62 -- 63)। यदि कामनामें बाधा न पड़े; तो लोभ पैदा होता है और लोभसे सम्मोह हो जाता है। वास्तवमें यह काम ही क्रोध और लोभका रूप धारण कर लेता है। सम्मोह हो जानेपर तमोगुण आ जाता है। फिर तो पूरी आसुरी सम्पत्ति आ जाती है।**नाशनमात्मनः --** काम; क्रोध और लोभ -- ये तीनों मनुष्यका पतन करनेवाले हैं। जिनका उद्देश्य भोग भोगना और संग्रह करना होता है; वे लोग (अपनी समझसे) अपनी उन्नति करनेके लिये इन तीनों दोषोंको हितकारी मान लेते हैं। उनका यही भाव रहता है कि हम लोग काम आदिसे सुख पायेंगे; आरामसे रहेंगे; खूब भोग भोगेंगे। यह भाव ही उनका पतन कर देता है।**तस्मादेतत्त्रयं त्यजेत् --** ये काम; क्रोध आदि नरकोंके दरवाजे हैं। इसलिये मनुष्य इनका त्याग कर दे। इनका त्याग कैसे करे तीसरे अध्यायके चौंतीसवें श्लोकमें भगवान्ने बताया है कि प्रत्येक इन्द्रियके विषयमें अनुकूलता और प्रतिकूलताको लेकर राग (काम) और द्वेष (क्रोध) स्थित रहते हैं। साधकको चाहिये कि वह इनके वशीभूत न हो। वशीभूत न होनेका अर्थ है कि काम; क्रोध; लोभको लेकर अर्थात् इनके आश्रित होकर कोई कार्य न करे क्योंकि इनके वशीभूत होकर शास्त्र; धर्म और लोकमर्यादाके विरुद्ध कार्य करनेसे मनुष्यका पतन हो जाता है।  
   
-***सम्बन्ध --***  अब भगवान्; काम; क्रोध और लोभसे रहित होनेका माहात्म्य
-बताते हैं --
+***सम्बन्ध --***  अब भगवान्; काम; क्रोध और लोभसे रहित होनेका माहात्म्य बताते हैं --
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।16.21।। स्वर्ग सुखरूप है; तो नरक दुखरूप। अत इसी जीवन में भी मनुष्य
-अपनी मनस्थिति में स्वर्ग और नरक का अनुभव कर सकता है। शास्त्र प्रमाण से
-स्वर्ग और नरक के अस्तित्व का भी ज्ञान होता है। इस श्लोक में नरक के
-त्रिविध द्वार बताये गये हैं। इस सम्पूर्ण अध्याय का प्रय़ोजन मनुष्य का
-आसुरी अवस्था से उद्धार कर उसे निस्वार्थ सेवा तथा आत्मानन्द का अनुभव
-कराना है। काम; क्रोध और लोभ जहाँ काम है वहीं क्रोध का होना स्वाभाविक है।
-किसी विषय को सुख का साधन समझकर उसका निरन्तर चिन्तन करने से उस विषय की
-कामना उत्पन्न होती है। यदि इस कामनापूर्ति में कोई बाधा आती है; तो उससे
-क्रोध उत्पन्न होता है। यदि कामना तीव्र हो; तो क्रोध भी इतना उग्र रूप
-होता है कि वह जीवन की नौका को इतस्तत प्रक्षेपित कर; छिन्नभिन्न करके अन्त
-में उसे डुबो देता है। यदि कामना पूर्ण हो जाती है; तो मनुष्य का लोभ बढ़ता
-जाता है और इस प्रकार; उसकी शक्ति का ह्रास होता जाता है। असन्तुष्टि का वह
-भाव लोभ कहलाता है; जो हमारे वर्तमान सन्तुष्टि के भाव को विषाक्त करता है।
-लोभी पुरुष को कभी शान्ति और सुख प्राप्त नहीं होता; क्योंकि असन्तोष ही
-लोभ का स्वभाव है। काम; क्रोध और लोभ के इस क्रिया प्रतिक्रिया रूप संबंध को
-हम समझ लें; तो भगवान् का निष्कर्ष हमें स्वीकार करना ही पड़ेगा कि इसलिए
-इन तीनों को त्याग देना चाहिए। इन तीनों के त्याग की स्तुति करते हुए कहते
-हैं
+॥16.21॥ स्वर्ग सुखरूप है; तो नरक दुखरूप। अत इसी जीवन में भी मनुष्य अपनी मनस्थिति में स्वर्ग और नरक का अनुभव कर सकता है। शास्त्र प्रमाण से स्वर्ग और नरक के अस्तित्व का भी ज्ञान होता है। इस श्लोक में नरक के त्रिविध द्वार बताये गये हैं। इस सम्पूर्ण अध्याय का प्रय़ोजन मनुष्य का आसुरी अवस्था से उद्धार कर उसे निस्वार्थ सेवा तथा आत्मानन्द का अनुभव कराना है। काम; क्रोध और लोभ जहाँ काम है वहीं क्रोध का होना स्वाभाविक है। किसी विषय को सुख का साधन समझकर उसका निरन्तर चिन्तन करने से उस विषय की कामना उत्पन्न होती है। यदि इस कामनापूर्ति में कोई बाधा आती है; तो उससे क्रोध उत्पन्न होता है। यदि कामना तीव्र हो; तो क्रोध भी इतना उग्र रूप होता है कि वह जीवन की नौका को इतस्तत प्रक्षेपित कर; छिन्नभिन्न करके अन्त में उसे डुबो देता है। यदि कामना पूर्ण हो जाती है; तो मनुष्य का लोभ बढ़ता जाता है और इस प्रकार; उसकी शक्ति का ह्रास होता जाता है। असन्तुष्टि का वह भाव लोभ कहलाता है; जो हमारे वर्तमान सन्तुष्टि के भाव को विषाक्त करता है। लोभी पुरुष को कभी शान्ति और सुख प्राप्त नहीं होता; क्योंकि असन्तोष ही लोभ का स्वभाव है। काम; क्रोध और लोभ के इस क्रिया प्रतिक्रिया रूप संबंध को हम समझ लें; तो भगवान् का निष्कर्ष हमें स्वीकार करना ही पड़ेगा कि इसलिए इन तीनों को त्याग देना चाहिए। इन तीनों के त्याग की स्तुति करते हुए कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।16.21।। काम, क्रोध और लोभ ये आत्मनाश के त्रिविध द्वार हैं, इसलिए इन
-तीनों को त्याग देना चाहिए।।
+॥16.21॥ काम, क्रोध और लोभ ये आत्मनाश के त्रिविध द्वार हैं, इसलिए इन तीनों को त्याग देना चाहिए॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+काम, क्रोध तथा लोभ—ये तीन प्रकारके नरकके द्वार आत्माका नाश करनेवाले अर्थात् उसको अधोगतिमें ले जानेवाले हैं[२]। अतएव इन तीनोंको त्याग देना चाहिये॥२१॥
+
+[२]:स्त्री, पुत्र आदि समस्त भोगोंकी कामनाका नाम ‘काम’ है; इस कामनाके वशीभूत होकर ही मनुष्य चोरी, व्यभिचार और अभक्ष्य-भोजनादि नाना प्रकारके पाप करते हैं। मनके विपरीत होनेपर जो उत्तेजनामय वृत्ति उत्पन्न होती है, उसका नाम ‘क्रोध’ है; क्रोधके आवेशमें मनुष्य हिंसा-प्रतिहिंसा आदि भाँति-भाँतिके पाप करते हैं। धनादि विषयोंकी अत्यन्त बढ़ी हुई लालसाको ‘लोभ’ कहते हैं। लोभी मनुष्य उचित अवसरपर धनका त्याग नहीं करते एवं अनुचितरूपसे भी उपार्जन और संग्रह करनेमें लगे रहते हैं; इसके कारण उनके द्वारा झूठ, कपट, चोरी और विश्वासघात आदि बड़े-बड़े पाप बन जाते हैं। मनुष्य जबसे काम, क्रोध, लोभके वशमें होते हैं, तभीसे वे अपने विचार, आचरण और भावोंमें गिरने लगते हैं। काम, क्रोध और लोभके कारण उनसे ऐसे कर्म होते हैं, जिनसे उनका शारीरिक पतन हो जाता है, मन बुरे विचारोंसे भर जाता है, बुद्धि बिगड़ जाती है, क्रियाएँ सब दूषित हो जाती हैं और इसके फलस्वरूप उनका वर्तमान जीवन सुख, शान्ति और पवित्रतासे रहित होकर दुःखमय बन जाता है तथा मरनेके बाद उनको आसुरी योनियोंकी और नरकोंकी प्राप्ति होती है। इसीलिये इन त्रिविध दोषोंको ‘नरकके द्वार और आत्माका नाश करनेवाले’ बतलाया गया है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥16.21॥ नरक के तीन द्वार हैं जो आत्मा का नाश करते हैं - काम (इच्छा), क्रोध, तथा लोभ । इसलिये, इन तीनों का ही त्याग कर देना चाहिये ।
 </details>
 </details>
 

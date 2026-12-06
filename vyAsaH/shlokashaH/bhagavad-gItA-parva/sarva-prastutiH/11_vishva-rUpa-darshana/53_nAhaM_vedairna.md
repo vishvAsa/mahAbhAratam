@@ -16,7 +16,7 @@ title = "53 नाहं वेदैर्न"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/53_nAhaM_vedairna.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 नाहं वेदैर्न तपसा न दानेन न चेज्यया।  
 शक्य एवंविधो द्रष्टुं दृष्टवानसि मां यथा॥11.53॥
@@ -33,6 +33,7 @@ title = "53 नाहं वेदैर्न"
 ॥11.53॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 उत्तर-श्लोकस्यैतद्-उपपादकतया न पौनरुक्त्यम् इत्याशयेन तम् अवतारति -- **कुत इत्य् अत्राहेति**।
@@ -42,6 +43,7 @@ title = "53 नाहं वेदैर्न"
 वेदैर् अध्यापन-प्रवचनाध्ययन-श्रवण-जप-विषयैर् याग-दान-होम-तपोभिश् च मद्-भक्ति-रहितैः केवलैर् यथावद् अवस्थितो **ऽहं द्रष्टुं न शक्यः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna says By Vedas, i.e., by mere study, teaching etc., of these sacred texts, it is not possible to know Me truly. It is also not possible through meditation, sacrifices, gifts and austerities, destitute of devotion towards Me.
@@ -63,6 +65,7 @@ Sri Krsna says By Vedas, i.e., by mere study, teaching etc., of these sacred tex
 **अनन्यया तु भक्त्या** तत्त्वतः शास्त्रैर् **ज्ञातुं, तत्त्वतः साक्षात्कर्तुं**, तत्त्वतः **प्रवेष्टुं च शक्यः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 But by single-minded devotion i.e., by devotion characterised by extreme ardour and intensity, it is possible to know Me in reality through scriptures, to behold Me directly in reality, and enter into Me in reality.
@@ -132,11 +135,10 @@ But by single-minded devotion i.e., by devotion characterised by extreme ardour 
 **इति।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-So describes a Sruti passage:
-'This Self cannot be obtained by instruction, nor by intellect nor by much hearing. Whomsoever He chooses, by him alone is He obtained. To such a one He reveals His own form' (Ka. U., 2.2.23) and (Mun. U.,
-3.2.3).
+So describes a Sruti passage: 'This Self cannot be obtained by instruction, nor by intellect nor by much hearing. Whomsoever He chooses, by him alone is He obtained. To such a one He reveals His own form' (Ka. U., 2.2.23) and (Mun. U., 3.2.3).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -488,6 +490,11 @@ are ordained as means. The shruti यमेवैष वृणुते establis
 
 Bhagavan to choose one is Bhakti only.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I (the Supreme Lord Sri-Krishna, in the Cosmic form ) can not be seen like this as you have seen now, either by the study and teaching of the Vedha-s, or by practicing austerities, or by giving gifts of charity, or by performing any number of the prescribed Vedhic Sacrifices (Yaaga-s etc..,).
+</details>
 </details>
 
 </div>
@@ -499,68 +506,76 @@ Bhagavan to choose one is Bhakti only.
 
 ॥11.53॥ --,**न अहं वेदैः** ऋग्यजुः-सामाथर्व-वेदैः चतुर्भिरपि; **न तपसा** उग्रेण चान्द्रायणादिना; न **दानेन** गोभूहिरण्यादिना; **न च इज्यया**  
 यज्ञेन पूजया वा **शक्यः एवं-विधः** यथादर्शित-प्रकारः **  
-द्रष्टुं दृष्टवान् असि मां यथा** त्वम्॥  
-कथं पुनः शक्यः इति उच्यते --,
-</details>
+द्रष्टुं दृष्टवान् असि मां यथा** त्वम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.53॥ --,**न अहं वेदैः** ऋग्यजुःसामाथर्ववेदैः चतुर्भिरपि; **न तपसा** उग्रेण चान्द्रायणादिना; न **दानेन** गोभूहिरण्यादिना; **न च इज्यया** यज्ञेन पूजया वा **शक्यः एवंविधः** यथादर्शितप्रकारः **द्रष्टुं दृष्टवान् असि मां यथा** त्वम्॥ कथं पुनः शक्यः इति उच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.53 Na vedaih, not through the Vedas, not even through the four
-Vedas-Rk, Yajus, Sama and Atharvan; na tapasa, not by austerity, not by
-severe austerities like the Candrayana; not danena, by gifts, by gifts
-of cattle, land, gold, etc.; na ca, nor even; ijyaya, by sacrifices or
-worship; sakyah aham, can I; drastum, be seen evamvidhah, in this form,
-in the manner as was shown; yatha, as; drstavan asi, you have seen mam,
-Me. 'How again, can You be seen; This is being answered:
+11.53 Na vedaih, not through the Vedas, not even through the four Vedas-Rk, Yajus, Sama and Atharvan; na tapasa, not by austerity, not by severe austerities like the Candrayana; not danena, by gifts, by gifts of cattle, land, gold, etc.; na ca, nor even; ijyaya, by sacrifices or worship; sakyah aham, can I; drastum, be seen evamvidhah, in this form, in the manner as was shown; yatha, as; drstavan asi, you have seen mam, Me.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.53॥ किस लिये --, जिस प्रकार मुझे तूने देखा है ऐसे पहले दिखलाये हुए
-रूपवाला मैं न तो ऋक्; यजु; साम और अथर्व आदि चारों वेदोंसे; न चान्द्रायण
-आदि उग्र तपोंसे; न गौ; भूमि तथा सुवर्ण आदिके दानसे और न यजनसे ही देखा जा
-सकता हूँ अर्थात् यज्ञ या पूजासे भी मैं ( इस प्रकार ) नहीं देखा जा सकता।
+॥11.53॥ किस लिये --, जिस प्रकार मुझे तूने देखा है ऐसे पहले दिखलाये हुए रूपवाला मैं न तो ऋक्; यजु; साम और अथर्व आदि चारों वेदोंसे; न चान्द्रायण आदि उग्र तपोंसे; न गौ; भूमि तथा सुवर्ण आदिके दानसे और न यजनसे ही देखा जा सकता हूँ अर्थात् यज्ञ या पूजासे भी मैं ( इस प्रकार ) नहीं देखा जा सकता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.53॥ दर्शनोपायाभावाद्दुर्दर्शत्वमिति शङ्क्यते -- **कस्मादिति।**
-वेदादिषूपायेषु सत्स्वपि भगवानुक्तरूपो न शक्यो द्रष्टुमित्याह --
-**नाहमिति।** तर्हि दर्शनायोग्यत्वाद्द्रष्टुमशक्यत्वमित्याशङ्क्याह --
-**दृष्टवानिति।**
+॥11.53॥ दर्शनोपायाभावाद्दुर्दर्शत्वमिति शङ्क्यते -- **कस्मादिति।** वेदादिषूपायेषु सत्स्वपि भगवानुक्तरूपो न शक्यो द्रष्टुमित्याह -- **नाहमिति।** तर्हि दर्शनायोग्यत्वाद्द्रष्टुमशक्यत्वमित्याशङ्क्याह -- **दृष्टवानिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नी ऎव्वाऱु ऎऩ्ऩैप् पार्त्तायो अन्द ऎऩ्ऩुडैय रूबत्तै रिक्, यजुर्, सामम्, अदर्वणम् आगिय नाऩ्गु वेदङ्गळालुम्, सान्दिरायऩम् मुदलिय कडिऩमाऩ तबसालुम्, पसु, निलम्, तङ्गम् इवैगळै ताऩम् सॆय्वदालुम् यक्ञत्तिऩालो, (पूजैयालो) अऱियमुडियादु। पार्क्कमुडियादु।
+
+</details>
+
+</details>
+
+  
+कथं पुनः शक्यः इति उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+'How again, can You be seen; This is being answered:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎव्वाऱु मुडियुम् ऎऩ्बदैक् कूऱुगिऱार्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥11.53। नाहम् इति।  
-न वेदय-ज्ञाध्ययनैरित्य्-अनेनोक्त एवार्थः पुनरुच्यते
-विश्वरूप-दर्शनस्यातिदौर्लभ्य सूचनाय।  
+न वेदय-ज्ञाध्ययनैरित्य्-अनेनोक्त एवार्थः पुनरुच्यते विश्वरूप-दर्शनस्यातिदौर्लभ्य सूचनाय।  
 स्पष्टार्थश् च श्लोकः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥11.53॥ तत्र हेत्व्-आकाङ्क्षायाम् आह -- नेति।  
-यथा विश्वरुपं मां त्वं
-दृष्टवान् असि।  
-एवं-विधो ऽहं न वेदैः ऋगादिभिः न तपसोग्रेण चान्द्रायणादिना न
-दानेन गोदानादिना न चेज्यया जज्ञेन पूजया
-वाऽन्यैर्मद्-अत्यन्तानुग्रह-रहितैर्द्रष्टुं शक्यः।
+यथा विश्वरुपं मां त्वं दृष्टवान् असि।  
+एवं-विधो ऽहं न वेदैः ऋगादिभिः न तपसोग्रेण चान्द्रायणादिना न दानेन गोदानादिना न चेज्यया जज्ञेन पूजया वाऽन्यैर्मद्-अत्यन्तानुग्रह-रहितैर्द्रष्टुं शक्यः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.53॥ कस्माद् देवा एतद् रूपं न दृष्टवन्तो न वा द्रक्ष्यन्ति
-मद्-भक्ति-शून्यत्वाद् इत्य् आह -- नाहम् इति।  
+॥11.53॥ कस्माद् देवा एतद् रूपं न दृष्टवन्तो न वा द्रक्ष्यन्ति मद्-भक्ति-शून्यत्वाद् इत्य् आह -- नाहम् इति।  
 न वेद-यज्ञाध्ययनैरित्यादिना।  
-गतार्थः
-श्लोकः परम-दुर्लभत्व-ख्यापनायाभ्यस्तः।
+गतार्थः श्लोकः परम-दुर्लभत्व-ख्यापनायाभ्यस्तः।
 </details>
 
 <details><summary>रामरायः - ५३</summary>
@@ -589,6 +604,16 @@ Not by Vedas, nor by austerity, nor by gifts, nor by sacrifice, can I be seen in
 साक्षात् साधनत्वं कथंचिद् अपि न सिध्यतीति सम्यक् सूचितं भवति ।  
 ननु वेदादीनाम् असाधनत्वे तर्हि केन तव साक्षात्कार इत्याकाङ्क्षायामाह-
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र वेददानतपोयागानां भक्तिविरहितानामेव दर्शनसाधनत्वनिषेधः । तेन च ऽतमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसानाशकेनऽ इति श्रुत्या न विरोधः; ऽनायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना वा श्रुतेन । यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनू स्वाम्ऽ ऽयस्य देवे परा भक्तियथा देवे तथा गुरौ । तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः ॥ इत्यादिभिर्भगवद्रुक्ति विना वेदानुवचनादीनां दर्शनसाधनत्वनिषेधेन विविदिषाश्रुतेर्भक्तिसहितवेदानुवचनादीनामेव दर्शनसाधनत्वपरत्वात् । ननु त्वदीयं विश्वरूपं देवासुरादिभिः सर्वैरपि दृष्टतया मयोपलब्धम्; उक्तं हि तदैव — ऽगन्धर्वयक्षासुरसिद्धसंघा वीक्षन्ते त्वां विस्मिताश्चैव सर्वेऽ इति; तत्कथम् ऽनाहं वेदैःऽ ऽन वेदयज्ञाध्ययनैःऽ इत्यादिना च केनापि दुर्दर्शमित्युच्यत इत्याशङ्क्याह— एवंविध इति । एवंविधशब्दार्थमेव दर्शयन् ऽन वेद यज्ञाध्ययनैःऽ इति श्लोकेनैतस्य गतार्थत्वशङ्कां निराकरोति— दृष्टवानसि मां यथेति । येन प्रकारेण मां दृष्टवानसि, तेन प्रकारेण केनापि द्रष्टुं न शक्यः । तथा च देवानामापातदर्शित्वेऽपि तदेव मदीयतत्त्वदर्शित्वं नेति न विरोध इति भावः ।  
+एवं साधनान्तरं निषिध्य भक्तेरेव स्वरूपदर्शनसाधनत्वं वदन्नध्यायार्थमुपसंहरति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+भक्तिं विना अन्यैः साधनैः अहं दृग्गोचरो न भवामि इति अनुवदति द्वाभ्याम् । हे पार्थ ! यथा त्वं मां दृष्टवानसि अवलोकितवानसि तथा अहं वेदैः स्वाध्यायैः एवंविधः त्वद्दृष्टप्रकारः द्रष्टुं न शक्यः न समर्थः । तथा अहं तपसा कृच्छ्रचांद्रायणादिना द्रष्टुं न शक्यः । तथा दानेन सत्पात्रधनार्पणेन द्रष्टुं न शक्यः । तथा अहं इज्यया यागादिना द्रष्टुं न शक्यः न समर्थः ।
 </details>
 </details>
 
@@ -610,6 +635,18 @@ Not by Vedas, nor by austerity, nor by gifts, nor by sacrifice, can I be seen in
 <details><summary>Subba Rau</summary>
 
 Neither by the Vedas nor by austerity, nor by gift, nor by sacrificial eminence, I can be seen such as thou hast seen Me to be.
+
+A. By what means is this vision possible to gain?
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु ‘सुदुर्दर्शत्वं न वेदयज्ञाध्ययनैः’ इत्युक्तम् । तद्विविच्यते– नाहमिति ॥ मां यथा दृष्टवानसि तथाविधविश्वरूपवान् अहं वेदैस् तपआदिभिश्च न द्रष्टुं शक्यः ॥ ५३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+‘न वेदज्ञाध्ययनैः’¹ इत्यादिना गतार्थः श्लोकः। परमदुर्लभत्वख्यापनायाभ्यस्तः। वेदतपोदानेज्यादिभिर्द्रष्टुमशक्यस्त्वम्, तर्हि केनोपायेन द्रष्टुं शक्योऽसि ? इत्यत आह - भक्त्येति ॥
 </details>
 </details>
 
@@ -652,22 +689,12 @@ Neither by the Vedas nor by austerity, nor by gift, nor by sacrificial eminence,
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.53॥ एवं विश्वरूपस्य सुदुर्दर्शत्वं निरूप्य तदादिदृष्टस्य स्वस्यापि
-तदाह -- नाहं वेदैरिति। निरतिशयाक्षरैश्वर्योऽहमात्मा नायमात्मा प्रवचनेन
-लभ्यो न मेधया न बहुना श्रुतेन। यमेवैष वृणुत (सः) तेन लभ्यस्तस्यैष आत्मा
-(वि) वृणुते तनूं स्वाम् \[कठो.2।22मुंडको.3।2।2\] इति वरणेतरसाधनैरशक्यः
-श्रुतोऽस्मि। एवंविधं मां त्वं यत् वरणेन सत्प्रकारेण स्वरूपयोग्यो
-दृष्टवानसि तथा च प्रवचनादिसाधनानां केवलात्मसाक्षात्कारपरतया जीवे
-स्वरूपयोग्यतासम्पादकत्वं; न साक्षात्पुरुषोत्तमनिरोधकत्वमिति सिद्धम्।
+॥11.53॥ एवं विश्वरूपस्य सुदुर्दर्शत्वं निरूप्य तदादिदृष्टस्य स्वस्यापि तदाह -- नाहं वेदैरिति। निरतिशयाक्षरैश्वर्योऽहमात्मा नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन। यमेवैष वृणुत (सः) तेन लभ्यस्तस्यैष आत्मा (वि) वृणुते तनूं स्वाम् \[कठो.2।22मुंडको.3।2।2\] इति वरणेतरसाधनैरशक्यः श्रुतोऽस्मि। एवंविधं मां त्वं यत् वरणेन सत्प्रकारेण स्वरूपयोग्यो दृष्टवानसि तथा च प्रवचनादिसाधनानां केवलात्मसाक्षात्कारपरतया जीवे स्वरूपयोग्यतासम्पादकत्वं; न साक्षात्पुरुषोत्तमनिरोधकत्वमिति सिद्धम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.53॥ ननु ते वेदाद्युक्तसाधनैः कथं न पश्यन्ति इत्यत आह -- नाहमिति।
-यथा त्वं मां दृष्टवानसि एवंविधः पुरुषोत्तमोऽहं परिदृश्यमानवेदैः
-वेदोक्तसाधनैः वेदैरेव वा न अतएव यतो वाचो निवर्त्तन्ते अप्राप्य मनसा सह
-\[तै.उ.2।4।12।9।1\] इत्युक्तम्। तपसा क्लेशात्मकेनाऽपि न; दानेन
-सर्वस्वदक्षिणात्मकेन न; इज्यया यागेन न द्रष्टुं शक्यः।
+॥11.53॥ ननु ते वेदाद्युक्तसाधनैः कथं न पश्यन्ति इत्यत आह -- नाहमिति। यथा त्वं मां दृष्टवानसि एवंविधः पुरुषोत्तमोऽहं परिदृश्यमानवेदैः वेदोक्तसाधनैः वेदैरेव वा न अतएव यतो वाचो निवर्त्तन्ते अप्राप्य मनसा सह \[तै.उ.2।4।12।9।1\] इत्युक्तम्। तपसा क्लेशात्मकेनाऽपि न; दानेन सर्वस्वदक्षिणात्मकेन न; इज्यया यागेन न द्रष्टुं शक्यः।
 </details>
 </details>
 
@@ -683,13 +710,51 @@ Neither by the Vedas nor by austerity, nor by gift, nor by sacrificial eminence,
 
 </div>
 
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/53_nAhaM_vedairna.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+किं च युष्मद्-अस्पृहणीयम् अप्य् एतत् स्वरूपम् अन्ये पुरुषार्थ-सारत्वेन ये स्पृहयन्ति, तैर् वेदाध्ययनादिभिर् अपि साधनैर् एतज् ज्ञातुं द्रष्टुं चाशक्यम् एवेति प्रतीहीत्य् आह नाहम् इति ॥५३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+सुदुर्लभताम् आह नाहम् इति । एवंविधो देवकी-सूनुश् चतुर्भुजस् त्वत्-सखो ऽहं वेदादिभिर् अपि साधनैः केनापि पुंसा भक्ति-शून्येन द्रष्टुं न शक्यो यथा त्वं मां दृष्टवान् असि ॥५३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/53_nAhaM_vedairna.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एतत्कुतस्तत्राह-नाहमिति । वेदैर्ध्ययनाध्यापनश्रवणार्थमननादिविषयैरुपनिषद्ब्यतिरिक्तैः तपोदानेज्यादिभिश्च एवंविधोऽहं द्रष्टुं न शक्यः, यथा मां त्वं दृष्टवानसि ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+कथं विश्वरूपदर्शनं दुर्लभमित्यत्राह । यथा येन प्रकारेण मां त्वं दृष्टवानसि एवंविधोऽहं वेदैः ऋग्यजुरादिवेदाध्ययनेन तपसा उग्रेण तपसा वा दानेन वा इज्यया यज्ञादिना वा द्रष्टुं न शक्य एव । नायमात्मा
+
+प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यमेवैष वृणुते तेन लभ्यस्तस्यैष विवृणुते तनूं स्वाम् । इति श्वेताश्वतरश्रुतौ परमात्मनः केवलशास्त्रज्ञानगम्यत्वं निषिध्य सद्वर्तनैकगम्यत्वमुपदिष्टम् ।  
+सद्वर्तनं च सद्वस्तुनः परमात्मनः सेवैव । इयमेव सेवा भक्तिशब्देन व्यवह्रियते । महाकविः कालिदासः परमात्मानं स्थिरभक्तियोगलभ्यं निर्दिशति अतः कृष्णपरमात्मना भक्तेः प्राशस्त्यं यद्दीयते तत् शुभोदर्कं भाति । अस्यामपि भक्तौ फलकामनारहिता तु या भक्तिः स परमात्मनः प्रिया सती पराशब्देन व्यवह्रियते । अनया पराभक्त्या पराशक्तिं परमात्मानं च सन्तोष्य जन्मसार्थक्यं संपाद्यमेव मानवैः । अतः वेदाध्ययनतपः प्रभृतिभिः केवलमहं द्रष्टुं न शक्य इति भगवता यदुक्तमत्र तदन्वर्थं संपद्यते ॥ ५३ ॥
+</details>
+
+</details>
+
+</div>
+
 <div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/11_vishva-rUpa-darshana/53_nAhaM_vedairna.md">
 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.53 Sri Krsna says Not by the Vedas, nor by austerities, nor by gifts,
-nor by sacirifce, can I seen in such a form as You have seen Me.
+11.53 Sri Krsna says Not by the Vedas, nor by austerities, nor by gifts, nor by sacirifce, can I seen in such a form as You have seen Me.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -714,22 +779,36 @@ nor by sacirifce, can I seen in such a form as You have seen Me.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.53 न not; अहम् I; वेदैः by the Vedas; न not; तपसा by austerity; न
-not; दानेन by gift; न not; च and; इज्यया by sacrifice; शक्यः (am)
-possible; एवंविधः like this; द्रष्टुम् to be seen; दृष्टवानसि (thou)
-hast seen; माम् Me; यथा as.Commentary This Cosmic Form which thou hast seen so easily cannot be obtained either by the study of the Vedas and the six modes of philosophy; nor by the practice of manifold austerities
-(penances); nor by charity; nor by sacrifices of various kinds.Arjuna was indeed very fortunate in seeing the Cosmic Form.How can the Lord be seen Listen The heart must be overflowing with true devotion to Him.
-(Cf.XI.48)
+11.53 न not; अहम् I; वेदैः by the Vedas; न not; तपसा by austerity; न not; दानेन by gift; न not; च and; इज्यया by sacrifice; शक्यः (am) possible; एवंविधः like this; द्रष्टुम् to be seen; दृष्टवानसि (thou) hast seen; माम् Me; यथा as.Commentary This Cosmic Form which thou hast seen so easily cannot be obtained either by the study of the Vedas and the six modes of philosophy; nor by the practice of manifold austerities (penances); nor by charity; nor by sacrifices of various kinds.Arjuna was indeed very fortunate in seeing the Cosmic Form.How can the Lord be seen Listen The heart must be overflowing with true devotion to Him. (Cf.XI.48)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Neither by the Vedas, nor by austerities, nor by gifts, nor by sacrifices, am I visible in this form, as you have seen Me.
+
+The reason for it is: Neither etc. The meaning is clear.
 </details>
 
 <details><summary>Telang</summary>
 
 I cannot be seen, as you have seen me, by (means of) the Vedas, not by penance, not by gift, nor yet by sacrifice.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Neither by the Vedas, nor by austerity, nor by gifts, nor by sacrifice can I be seen as thou hast seen Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Nor can I be seen as thou hast seen Me by the Vedas, nor by austerities, nor by alms, or by offerings ;(53)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Nor can I be seen as thou hast seen Me by the Vedas, nor by austerities, nor by alms, nor by offerings; (53)
+
+**न** not; **अहं** I; **वेदैः** by the Vedas; **न** not; **तपसा** by austerity; **न** not; **दानेन** by gift; **न** not; **च** and; **इज्यया** by offering; **शक्यः** (am) possible; **एवंविधः** (of) this—kind **द्रष्टुम्** to see; **दृष्टवान्** (one who) has seen; **असि** (thou) art; **मां** me; **यथा** as.
 </details>
 </details>
 
@@ -740,39 +819,33 @@ I cannot be seen, as you have seen me, by (means of) the Vedas, not by penance, 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.53।। जिस प्रकार तुमने मुझे देखा है, इस प्रकारका (चतुर्भुजरूपवाला)
-मैं न तो वेदोंसे, न तपसे, न दानसे और न यज्ञसे ही देखा जा सकता हूँ।
+॥11.53॥ जिस प्रकार तुमने मुझे देखा है, इस प्रकारका (चतुर्भुजरूपवाला) मैं न तो वेदोंसे, न तपसे, न दानसे और न यज्ञसे ही देखा जा सकता हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.53।। **व्याख्या--'दृष्टवानसि मां यथा'--**तुमने मेरा चतुर्भुजरूप
-मेरी कृपासे ही देखा है। तात्पर्य है कि मेरे दर्शन मेरी कृपासे ही हो सकते
-हैं, किसी योग्यतासे नहीं।
+॥11.53॥ **व्याख्या--'दृष्टवानसि मां यथा'--**तुमने मेरा चतुर्भुजरूप मेरी कृपासे ही देखा है। तात्पर्य है कि मेरे दर्शन मेरी कृपासे ही हो सकते हैं, किसी योग्यतासे नहीं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.53।। भगवान् के इस विश्वरूप का दर्शन मिलना किसी के लिए भी सुलभ नहीं
-है। दर्शन का यह अनुभव न वेदाध्ययन से और न तप से; न दान से और न यज्ञ से
-ही प्राप्त हो सकता है। यहाँ तक कि स्वर्ग के निवासी देवतागण भी अपनी विशाल
-बुद्धि; दीर्घ जीवन और कठिन साधना के द्वारा भी इस रूप को नहीं देख पाते और
-सदा उसके लिए लालायित रहते हैं। ऐसा होने पर भी भगवान् श्रीकृष्ण ने अपने
-इस विराट् और आश्चर्यमय रूप को अपने मित्र अर्जुन को केवल अनुग्रह करके
-दर्शाया जैसा कि स्वयं उन्होंने ही स्वीकार किया था। हम इस बात पर आश्चर्य़
-करेंगे कि किस कारण से भगवान् अपनी कृपा की वर्षा किसी एक व्यक्ति पर तो
-करते हैं और अन्य पर नहीं निश्चय ही यह एक सर्वशक्तिमान् द्वारा किया गया
-आकस्मिक वितरण नहीं हो सकता; जो स्वच्छन्दतापूर्वक; निरंकुश होकर बिना किसी
-नियम या कारण के कार्य करता रहता हो क्योंकि उस स्थिति में भगवान् पक्षपात
-तथा निरंकुशता के दोषी कहे जायेंगे; जो कि उपयुक्त नहीं है। श्लोक में इसका
-युक्तियुक्त स्पष्टीकरण किया गया है कि किस कारण से बाध्य होकर भगवान् अपनी
-विशेष कृपा की वर्षा कभी किसी व्यक्ति पर करते हैं; और सदा सब के ऊपर नहीं
+॥11.53॥ भगवान् के इस विश्वरूप का दर्शन मिलना किसी के लिए भी सुलभ नहीं है। दर्शन का यह अनुभव न वेदाध्ययन से और न तप से; न दान से और न यज्ञ से ही प्राप्त हो सकता है। यहाँ तक कि स्वर्ग के निवासी देवतागण भी अपनी विशाल बुद्धि; दीर्घ जीवन और कठिन साधना के द्वारा भी इस रूप को नहीं देख पाते और सदा उसके लिए लालायित रहते हैं। ऐसा होने पर भी भगवान् श्रीकृष्ण ने अपने इस विराट् और आश्चर्यमय रूप को अपने मित्र अर्जुन को केवल अनुग्रह करके दर्शाया जैसा कि स्वयं उन्होंने ही स्वीकार किया था। हम इस बात पर आश्चर्य़ करेंगे कि किस कारण से भगवान् अपनी कृपा की वर्षा किसी एक व्यक्ति पर तो करते हैं और अन्य पर नहीं निश्चय ही यह एक सर्वशक्तिमान् द्वारा किया गया आकस्मिक वितरण नहीं हो सकता; जो स्वच्छन्दतापूर्वक; निरंकुश होकर बिना किसी नियम या कारण के कार्य करता रहता हो क्योंकि उस स्थिति में भगवान् पक्षपात तथा निरंकुशता के दोषी कहे जायेंगे; जो कि उपयुक्त नहीं है। श्लोक में इसका युक्तियुक्त स्पष्टीकरण किया गया है कि किस कारण से बाध्य होकर भगवान् अपनी विशेष कृपा की वर्षा कभी किसी व्यक्ति पर करते हैं; और सदा सब के ऊपर नहीं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.53।। न वेदों से, न तप से, न दान से और न यज्ञ से ही मैं इस प्रकार
-देखा जा सकता हूँ, जैसा कि तुमने मुझे देखा है।।
+॥11.53॥ न वेदों से, न तप से, न दान से और न यज्ञ से ही मैं इस प्रकार देखा जा सकता हूँ, जैसा कि तुमने मुझे देखा है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जिस प्रकार तुमने मुझको देखा है—इस प्रकार चतुर्भुजरूपवाला मैं न वेदोंसे, न तपसे, न दानसे और न यज्ञसे ही देखा जा सकता हूँ[३_५३]॥५३॥  
+सम्बन्ध—यदि उपर्युक्त उपायोंसे आपके दर्शन नहीं हो सकते तो किस उपायसे हो सकते हैं, ऐसी जिज्ञासा होनेपर भगवान् कहते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.53॥ न मुझे वेदों द्वारा, न तप द्वारा, न दान द्वारा और न ही यज्ञ द्वारा इस रूप में देखा जा सकता है, जिस रूप में मुझे तुमने देखा है हे अर्जुन ।
 </details>
 </details>
 

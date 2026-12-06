@@ -16,7 +16,7 @@ title = "18 अन्तवन्त इमे"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/18_antavanta_ime.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अन्तवन्त इमे देहा नित्यस्योक्ताः शरीरिणः।  
 अनाशिनोऽप्रमेयस्य तस्माद्युध्यस्व भारत॥2.18॥
@@ -28,6 +28,12 @@ title = "18 अन्तवन्त इमे"
 विनाशिनोऽप्रमेयस्य तस्माद्युध्यस्व भारत॥2.18॥
 
 (अभिनवगुप्तपाठे १९)
+</details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+अन्तवन्त इमे देहा नित्यस्योक्ताः शरीरिणः ।  
+अनाशिनोऽप्रमेयस्य तस्माद्युद्ध्यस्व भारत॥१८॥
 </details>
 </details>
 
@@ -41,6 +47,7 @@ title = "18 अन्तवन्त इमे"
 देहानां तु विनाशित्वम् एव स्वभाव इत्य् आह -- ॥2.18॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥2.18॥ **"नासतः"** इति प्रतिज्ञांशस्योपपादकतयोत्तर-श्लोकम् अवतारयति -- **देहानाम्** इति।  
@@ -52,6 +59,7 @@ title = "18 अन्तवन्त इमे"
 उपचयात्मका हि घटादयो ऽन्तवन्तो दृष्टाः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The root 'dih' means 'to grow.' Hence these bodies (Dehas) are characterised by complexity. They have an end - their nature is perishablity. For, jugs and such other things which are characterised by complexity are seen to have an end.
@@ -74,10 +82,10 @@ The root 'dih' means 'to grow.' Hence these bodies (Dehas) are characterised by 
 इत्यादि-शास्त्रैर् **उक्ताः** कर्मावसान-विनाशिनः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-The bodies of the embodied self, which are made of conglomerated elements, serve the purpose of experiencing the effects of Karmas, as stated in Brh. U. IV. 4.5,
-'Auspicious embodiments are got through good actions.' Such bodies perish when Karmas are exhausted.
+The bodies of the embodied self, which are made of conglomerated elements, serve the purpose of experiencing the effects of Karmas, as stated in Brh. U. IV. 4.5, 'Auspicious embodiments are got through good actions.' Such bodies perish when Karmas are exhausted.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -105,6 +113,7 @@ The bodies of the embodied self, which are made of conglomerated elements, serve
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Further the self is imperishable. Why; Because it is not measurable. Neither can It be conceived as the object of knowledge, but only as the subject (knower). It will be taught later on: 'He who knows It is called the knower of the Field by those who know this (13.1).
@@ -127,6 +136,7 @@ Further the self is imperishable. Why; Because it is not measurable. Neither can
 सर्वत्र देहे "अहम् इदं जानामि" इति देहाद् अन्यस्य +++(पा॰ देहस्य चान्यस्य च)+++ प्रमातृतयैकरूपेणोपलब्धेः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Besides, the self is not seen to be made up of many (elements). Because in the perception 'I am the knower' throughout the body, only something other than the body is understood as possessing an invariable form as the knower.
@@ -183,6 +193,7 @@ Besides, the self is not seen to be made up of many (elements). Because in the p
 न च देहादेर् इव प्रदेश-भेदे प्रमातुर् आकार-भेद उपलभ्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Further, this knower cannot be dismembered and seen in different places as is the case with the body.
@@ -205,6 +216,7 @@ Further, this knower cannot be dismembered and seen in different places as is th
 देहस् त्व् उपचयात्मकत्वात्, शरीरिणः कर्म-फल-भोगार्थत्वाद् अनेक-रूपत्वाद् व्याप्यत्वाच् च विनाशी।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore the self is eternal, for (1) It is not a complex being of a single form; (2) It is the knowing subject; and (3) It pervades all. On the contrary, the body is perishable, because (1) it is complex; (2) it serves the purpose of experiencing the fruits of Karma by the embodied self; (3) it has a plurality of parts and (4) it can be pervaded.
@@ -297,6 +309,7 @@ Therefore the self is eternal, for (1) It is not a complex being of a single for
 अमृतत्व-प्राप्तये अनभिसंहित-फलं युद्धाख्यं कर्मारभस्व॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, as the body is by nature perishable and the self by nature is eternal, both are not objects fit for grief. Hence, bearing with courage the inevitable strike of weapons, sharp or hard, liable to be received by you and others, begin the action called war without being attached to the fruits but for the sake of attaining immortality.
@@ -319,6 +332,33 @@ Therefore, as the body is by nature perishable and the self by nature is eternal
 <details><summary>Govindacharya</summary>
 
 These bodies are declared terminable with respect to the eternal, indestructible and undemonstrable (ātmās) indwelling the bodies. Therefore do thou, Bhārata! fight.
+
+The term deha (body) is derived from dih, to increase. And therefore those bodies which increase, have decrease, and therefore are of destructible nature, as in the example of a pot which comes to be a pot by increase, combination, aggregation (or growth), and is therefore subject to decline, or segregable. The elements combine and become bodies for the service of the eternal embodying (ātmā), to enable them to experience therein the fruits of karma (past deeds). Say the Ṣāstras:—
+
+‘By merit, (one becomes) meritorious &c’[^gov_2_18_1] ;
+
+[^gov_2_18_1]: ‘Puṇyaḥ puṇyena Karmaṇā bhavati, pāpaḥ pāpena &c., (Br : Up VI-4-5.)
+
+The bodies last as long as karma has to be exhausted, then they disappear.
+
+As for ātmā, it is indestructible. Why?
+
+Because it is not an object (of demonstration) (aprameya). For ātmā is to be known not as an object to be proved, but as the subject, the prover.[^gov_2_18_2] It is so declared further on.—“The versed (in soul-science) call him who knows this (kshetra), as the knower of kshetra (matter,—the extended) (Bh: Gī XIII-1).
+
+[^gov_2_18_2]: Ātma, the I, being the self-conscious entity is no object of consciousness. I is the Cognizer of all facts of consciousness, and no fact of consciousness can prove the cognizer.
+
+Ātmā is inconceivable as an aggregate of many (substances or elements), for everywhere in bodies it is apprehended in its uniform character of being different from body as prover or cognizer (pramātṛi), by such experience as ‘I know this’. Nor is ātmā apprehensible as of mutable nature as is the case with the various parts of a body. Hence, by reason of its uniform (or changeless) nature (everywhere), ātmā is not an entity which can increase by aggregation. By reason, moreover, of its being the prover (subject) and being the pervader, ātmā is eternal. As regards ‘body,’ because it is aggregable, because it is for the service of the embodied (ātmā) in its experiencing the fruits of karma; because it is multiform; and because it is penetrable; it is destructible.
+
+Hence, because ‘body’ is of perishable nature, and because ātmā is of eternal nature, neither of them can be just ground for regret. And therefore, with fortitude, bear the unavoidable sharp contacts of arrows &c., falling on thee, and bear it in others; and thus going to war &c., but without desire for fruit thereof, prepare thyself for reaching immortality.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, the descendent of Bharatha VamSa) These temporary bodies of the embodied Souls are going to have an end (death). But the Soul itself is eternal, cannot be destroyed and beyond any comprehension. Therefore, get up and fight.
+
+(body is dheham, and it also means that which is liable to grow, and anything that grows is also liable to shrink. So dheham grows and dies also. Likewise, Sariiram means that which is liable to perish. Perishability is a very important characteristic of the body. It is only the bodies that get destroyed, but not the Soul. So, the Soul, which is eternal, is: a) not a complex entity and is with a single form,
+
+b) It is of the form of Knowledge, and c) it pervades the whole body it occupies. Whereas, the body which is perishable, is: a) it is a complex entity of many aggregates, b) the only purpose it serves is for the Soul to experience Karma-Phalam, c) it has so many parts that make it a body and d) it allows itself to be pervaded by the Soul. These bodies will serve the only purpose of experiencing all the Karma-Phalam that the Souls have to go through, as stated in BRuhadhaaraNyaka Upanishat – 4-4-5 as: “…. साधु-कारी साधुर् भवति, पाप-कारी पापो भवति, पुण्यः पुण्येन कर्मणा भवति पापः पापेन । ….” )
 </details>
 </details>
 
@@ -329,539 +369,522 @@ These bodies are declared terminable with respect to the eternal, indestructible
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥2.18॥  
+॥2.18॥   
   
-अन्तः विनाशः विद्यते येषां ते **अन्तवन्तः**।  
+अन्तः विनाशः विद्यते येषां ते **अन्तवन्तः**।   
 यथा मृग-तृष्णिकादौ सद्-बुद्धिः अनुवृत्ता प्रमाण-निरूपणान्ते विच्छिद्यते  
-स तस्य अन्तः तथा **इमे देहाः** स्वप्न-मायादेहादिवच्च अन्तवन्तः **नित्यस्य शरीरिणः** शरीरवतः **अनाशिनः अप्रमेयस्य** आत्मनः अन्तवन्त इति **उक्ताः** विवेकिभिर् इत्यर्थः।  
-नित्यस्य अनाशिनः इति न पुनर् उक्तम् नित्यत्वस्य  
-द्वि-विधत्वात् लोके नाशस्य च।  
-यथा देहो भस्मी-भूतः अदर्शनं गतो नष्ट उच्यते।  
-विद्यमानो ऽपि यथा अन्यथा परिणतो व्याध्य्-आदि-युक्तो जातो नष्ट उच्यते।  
-तत्र नित्यस्य अनाशिनः इति द्विविधेनापि नाशेन असंबन्धः  
-अस्येत्यर्थः।  
-अन्यथा पृथिव्यादिवदपि नित्यत्वं स्यात् आत्मनः  
-तत् मा भूद् इति नित्यस्य अनाशिनः इत्य् आह।  
-अप्रमेयस्य न प्रमेयस्य प्रत्यक्षादिप्रमाणैः अपरिच्छेद्यस्येत्यर्थः॥  
-ननु आगमेन आत्मा परिच्छिद्यते प्रत्यक्षादिना च पूर्वम्।  
-न आत्मनः स्वतः-सिद्धत्वात्।  
-सिद्धे हि आत्मनि प्रमातरि प्रमित्सोः प्रमाणान् वेषणा भवति।  
-न हि पूर्वम् इत्थम् अहम् इति आत्मानम् अप्रमाय पश्चात् प्रमेय-परिच्छेदाय प्रवर्तते।  
-न हि आत्मा नाम कस्यचित् अप्रसिद्धो भवति।  
-शास्त्रं तु अन्त्यं प्रमाणम् अतद्-धर्माध्यारोपण-मात्र-निवर्तकत्वेन प्रमाणत्वम् आत्मनः प्रतिपद्यते  
-न तु अज्ञातार्थ-ज्ञापकत्वेन।  
-तथा च श्रुतिः यत्साक्षाद्-अपरोक्षाद् ब्रह्म य आत्मा सर्वान्तरः इति॥  
-यस्माद् एवं नित्यः अविक्रियश् च आत्मा  
-तस्मात् युध्यस्व युद्धात् उपरमं मा कार्षीः इत्य् अर्थः॥  
-न हि अत्र युद्ध-कर्तव्यता विधीयते युद्धे प्रवृत्त एव हि असौ शोक-मोह-प्रतिबद्धः तूष्णीमास् ते।  
-अतः तस्य प्रतिबन्धापनयन-मात्रं भगवता क्रियते।  
-तस्मात् युध्यस्व इति अनुवाद-मात्रम् न विधिः॥  
-शोक-मोहादि-संसार-कारण-निवृत्त्य्-अर्थं गीताशास्त्रम् न प्रवर्तकम् इत्येतस्यार्थस्य साक्षि-भूते ऋचौ आनिनाय भगवान्।  
-यत् तु मन्यसे युद्धे भीष्मादयो मया हन्यन्ते  
-अहम् एव तेषां हन्ता इति एषा बुद्धिः मृषैव ते।  
-कथम्
-</details>
+स तस्य अन्तः तथा **इमे देहाः** स्वप्न-मायादेहादिवच्च अन्तवन्तः **नित्यस्य शरीरिणः** शरीरवतः **अनाशिनः अप्रमेयस्य** आत्मनः अन्तवन्त इति **उक्ताः** विवेकिभिर् इत्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.18॥  
-  
-अन्तः विनाशः विद्यते येषां ते **अन्तवन्तः**। यथा मृगतृष्णिकादौ सद्बुद्धिः अनुवृत्ता प्रमाणनिरूपणान्ते विच्छिद्यते स तस्य अन्तः तथा **इमे देहाः** स्वप्नमायादेहादिवच्च अन्तवन्तः **नित्यस्य शरीरिणः** शरीरवतः **अनाशिनः अप्रमेयस्य** आत्मनः अन्तवन्त इति **उक्ताः** विवेकिभिरित्यर्थः। नित्यस्य अनाशिनः इति न पुनरुक्तम् नित्यत्वस्य  
-द्विविधत्वात् लोके नाशस्य च। यथा देहो भस्मीभूतः अदर्शनं गतो नष्ट उच्यते। विद्यमानोऽपि यथा अन्यथा परिणतो व्याध्यादियुक्तो जातो नष्ट उच्यते। तत्र नित्यस्य अनाशिनः इति द्विविधेनापि नाशेन असंबन्धः  
-अस्येत्यर्थः। अन्यथा पृथिव्यादिवदपि नित्यत्वं स्यात् आत्मनः तत् मा भूदिति नित्यस्य अनाशिनः इत्याह।  
-अप्रमेयस्य न प्रमेयस्य प्रत्यक्षादिप्रमाणैः अपरिच्छेद्यस्येत्यर्थः॥  
-ननु आगमेन आत्मा परिच्छिद्यते प्रत्यक्षादिना च पूर्वम्। न आत्मनः स्वतःसिद्धत्वात्। सिद्धे हि आत्मनि प्रमातरि प्रमित्सोः प्रमाणान्वेषणा भवति। न हि पूर्वम् इत्थमहम् इति आत्मानमप्रमाय पश्चात् प्रमेयपरिच्छेदाय प्रवर्तते। न हि आत्मा नाम कस्यचित् अप्रसिद्धो भवति। शास्त्रं तु अन्त्यं प्रमाणम् अतद्धर्माध्यारोपणमात्रनिवर्तकत्वेन प्रमाणत्वम् आत्मनः प्रतिपद्यते न तु अज्ञातार्थज्ञापकत्वेन। तथा च श्रुतिः यत्साक्षादपरोक्षाद्ब्रह्म य आत्मा सर्वान्तरः इति॥  
-यस्मादेवं नित्यः अविक्रियश्च आत्मा तस्मात् युध्यस्व युद्धात् उपरमं मा कार्षीः इत्यर्थः॥  
-न हि अत्र युद्धकर्तव्यता विधीयते युद्धे प्रवृत्त एव हि असौ शोकमोहप्रतिबद्धः तूष्णीमास्ते। अतः तस्य प्रतिबन्धापनयनमात्रं भगवता क्रियते। तस्मात् युध्यस्व इति अनुवादमात्रम् न विधिः॥  
-शोकमोहादिसंसारकारणनिवृत्त्यर्थं गीताशास्त्रम् न प्रवर्तकम् इत्येतस्यार्थस्य साक्षिभूते ऋचौ आनिनाय भगवान्।  
-यत्तु मन्यसे युद्धे भीष्मादयो मया हन्यन्ते अहमेव तेषां हन्ता इति एषा बुद्धिः मृषैव ते। कथम्
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.18 Ime, these; antavantah, destructible; dehah, bodies as the idea of
-reality which continues with regard to water in a mirage, etc. gets
-eliminated when examined with the means of knowledge, and that is its
-end, so are these bodies and they have an end like bodies etc. in dream
-and magic ; uktah, are said, by discriminating people; to belong
-nityasya, to the everlasting; anasinah, the indestructible; aprameyasya,
-the indeterminable; sarirnah, embodied One, the Self. This is the
-meaning. The two words 'everlasting' and 'indestructible' are not
-repetitive, because in common usage everlastingness and destructibility
-are of two kinds. As for instance, a body which is reduced to ashes and
-has disappeared is said to have been destoryed. (And) even while
-existing, when it becomes transfigured by being afflicted with diseases
-etc. it is said to be 'destroyed'. \[Here the A.A. adds 'tatha
-dhana-nase-apyevam, similar is the case even with regard to loss of
-wealth.'-Tr.\] That being so, by the two words 'everlasting' and
-'indestructible' it is meant that It is not subject to both kinds of
-distruction. Otherwise, the everlastingness of the Self would be like
-that of the earth etc. Therefore, in order that this contingency may not
-arise, it is said, 'Of the everlasting, indestructible'. Aprameyasya, of
-the indeterminable, means 'of that which cannot be determined by such
-means of knowledge as direct perception etc.' Objection: Is it not that
-the Self is determined by the scriptures, and before that through direct
-perception etc.; Vedantin: No, because the Self is self-evident. For,
-(only) when the Self stands predetermined as the knower, there is a
-search for a means of knolwedge by the knower. Indeed, it is not that
-without first determining oneself as, 'I am such', one takes up the task
-of determining an object of knowledge. For what is called the 'self'
-does not remain unknown to anyone. But the scripture is the final
-authority \[when the Vedic text establishes Brahman as the innermost
-Self, all the distinctions such as knower, known and the means of
-knowledge become sublated. Thus it is reasonable that the Vedic text
-should be the final authority. Besides, its authority is derived from
-its being faultless in as much as it has not originated from any human
-being.\]: By way of merely negating superimposition of alities that do
-not belong to the Self, it attains authoritativeness with regard to the
-Self, but not by virtue of making some unknown thing known. There is an
-Upanisadic text in support of this: '৷৷.the Brahman that is immediate
-and direct, the Self that is within all' (Br. 3.4.1). Since the Self is
-thus eternal and unchanging, tasmat, therefore; yudhyasva, you join the
-battle, i.e. do not desist from the war. Here there is no injunction to
-take up war as a duty, because be (Arjuna), though he was determined for
-war, remains silent as a result of being overpowered by sorrow and
-delusion. Therefore, all that is being done by the Lord is the removal
-of the obstruction to his duty. 'Therefore, join the battle' is only an
-approval, not an injunction. The scripture Gita is intended for
-eradicating sorrow, delusion, etc. which are the cases of the cycle of
-births and deaths; it is not intended to enjoin action. As evidences of
-this idea the Lord cites two Vedic verses: \[Ka. 1.2.19-20. There are
-slight verbal differences.-Tr.\]
+2.18 Ime, these; antavantah, destructible; dehah, bodies as the idea of reality which continues with regard to water in a mirage, etc. gets eliminated when examined with the means of knowledge, and that is its end, so are these bodies and they have an end like bodies etc. in dream and magic ; uktah, are said, by discriminating people; to belong nityasya, to the everlasting; anasinah, the indestructible; aprameyasya, the indeterminable; sarirnah, embodied One, the Self.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.18॥ तो फिर वह असत् पदार्थ क्या है जो अपनी सत्ताको छो़ड़ देता है (
-जिसकी स्थिति बदल जाती है ) इसपर कहते हैं  
+॥2.18॥ तो फिर वह असत् पदार्थ क्या है जो अपनी सत्ताको छो़ड़ देता है ( जिसकी स्थिति बदल जाती है ) इसपर कहते हैं  
   
-जिनका अन्त होता है विनाश होता है वे सब अन्तवाले हैं। जैसे मृगतृष्णादिमें
-रहनेवाली जलविषयक सत्बुद्धि प्रमाणद्वारा निरूपण की जानेके बाद विच्छिन्न
-हो जाती है वही उसका अन्त है वैसे ही ये सब शरीर अन्तवान् हैं तथा स्वप्न
-और मायाके शरीरादिकी भाँति भी ये सब शरीर अन्तवाले हैं।  
-इसलिये इस अविनाशी अप्रमेय शरीरधारी नित्य आत्माके ये सब शरीर विवेकी
-पुरुषोंद्वारा अन्तवाले कहे गये हैं। यह अभिप्राय है।  
-  
-  
-  
-नित्य और अविनाशी यह कहना पुनरुक्ति नहीं है क्योंकि संसारमें नित्यत्वके
-और नाशके दोदो भेद प्रसिद्ध हैं।  
-जैसे शरीर जलकर भस्मीभूत हुआ अदृश्य होकर भी नष्ट हो गया कहलाता है और
-रोगादिसे युक्त हुआ विपरीत परिणामको प्राप्त होकर विद्यमान रहता हुआ भी
-नष्ट हो गया कहलाता है।  
-अतः अविनाशी और नित्य इन दो विशेषणोंका यह अभिप्राय है कि इस आत्माका दोनों
-प्रकारके ही नाशसे सम्बन्ध नहीं है।  
-  
-  
-  
-ऐसे नहीं कहा जाता तो आत्माका नित्यत्व भी पृथ्वी आदि भूतोंके सदृश होता।
-परंतु ऐसा नहीं होना चाहिये इसलिये इसको अविनाशी और नित्य कहा है।  
-प्रत्यक्षादि प्रमाणोंसे जिसका स्वरूप निश्चित नहीं किया जा सके वह अप्रमेय
-है।  
-पू₀ जब कि शास्त्रद्वारा आत्माका स्वरूप निश्चित किया जाता है तब
-प्रत्यक्षादि प्रमाणोंसे उसका जान लेना तो पहले ही सिद्ध हो चुका ( फिर वह
-अप्रमेय कैसे है ) ।  
-उ₀ यह कहना ठीक नहीं क्योंकि आत्मा स्वतः सिद्ध है। प्रमातारूप आत्माके
-सिद्ध होनेके बाद ही जिज्ञासुकी प्रमाणविषयक खोज ( शुरू ) होती है।  
-क्योंकि मै अमुक हूँ इस प्रकार पहले अपनेको बिना जाने ही अन्य जाननेयोग्य
-पदार्थको जाननेके लिये कोई प्रवृत्त नहीं होता। तथा अपना आपा किसीसे भी
-अप्रत्यक्ष ( अज्ञात ) नहीं होता है।  
-शास्त्र जो कि अन्तिम प्रमाण है वह आत्मामें किये हुए अनात्मपदार्थोंके
-अध्यारोपको दूर करनेमात्रसे ही आत्माके विषयमें प्रमाणरूप होता है अज्ञात
-वस्तुका ज्ञान करवानेके निमित्तसे नहीं।  
-ऐसे ही श्रुति भी कहती है कि जो साक्षात् अपरोक्ष है वही ब्रह्म है जो
-आत्मा सबके हृदयमें व्याप्त है इत्यादि।  
-जिससे कि आत्मा इस प्रकार नित्य और निर्विकार सिद्ध हो चुका है इसलिये तू
-युद्ध कर अर्थात् युद्धसे उपराम न हो।  
-यहाँ ( उपर्युक्त कथनसे ) युद्धकी कर्तव्यताका विधान नहीं है क्योंकि
-युद्धमें प्रवृत्त हुआ ही वह ( अर्जुन ) शोकमोहसे प्रतिबद्ध होकर चुप हो
-गया था उसके कर्तव्यके प्रतिबन्धमात्रको भगवान् हटाते हैं। इसलिये युद्ध कर
-यह कहना अनुमोदनमात्र है विधि ( आज्ञा ) नहीं है।  
-गीताशास्त्र संसारके कारणरूप शोकमोह आदिको निवृत्त करनेवाला है प्रवर्तक
-नहीं है। इस अर्थकी साक्षिभूत दो ऋचाओंको भगवान् उद्धृत करते हैं।
+जिनका अन्त होता है विनाश होता है वे सब अन्तवाले हैं। जैसे मृगतृष्णादिमें रहनेवाली जलविषयक सत्बुद्धि प्रमाणद्वारा निरूपण की जानेके बाद विच्छिन्न हो जाती है वही उसका अन्त है वैसे ही ये सब शरीर अन्तवान् हैं तथा स्वप्न और मायाके शरीरादिकी भाँति भी ये सब शरीर अन्तवाले हैं। इसलिये इस अविनाशी अप्रमेय शरीरधारी नित्य आत्माके ये सब शरीर विवेकी पुरुषोंद्वारा अन्तवाले कहे गये हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.18॥ सदसतोर् अनन्तर-प्रकृतयोः स्वरूपाव्यभिचारित्वेन परमार्थतया
-सन्निर्धारितम्।  
-इदानीमसन्निर्दिधारय् इषया पृच्छति **किं पुनर् इति।**
-असद्-असद् एवेति निर्धारितत्वात् प्रश्नस्य  
-निरवकाशत्वम् आशङ्क्य शून्यं
-व्यावर्त्य विवक्षितमसन्निर्धारयितुं तस्य सावकाशत्वम् आह
-**यत् स्वात्मेति।** देहादेर् अनात्म-वर्गस्य प्रकृतासच्छब्दविषयतेत्याह
-**उच्यत इति।** तेषां स्वातन्त्र्यं व्युदस्यति **नित्यस्येति।**
-आकाशादि-व्यावृत्त्य्-अर्थं विशिनष्टि **शरीरिण इति।** परिणामि-नित्यत्वं
-व्यवच्छिनत्ति **अनाशिन इति।** तस्य प्रत्यक्षाद्य्–अविषयत्वम् आह
-**अप्रमेयस्येति।** देहादेर् अवस्तुत्वाद् आत्मनश्चैकरूपत्वाद् युद्धे
-स्व-धर्मे प्रवृत्तस्यापि तव न हिंसादि-दोषसंभावनेत्याह **तस्माद् इति।** ननु
-देहादिषु सद्-बुद्धेर् अनुवृत्तेस्तस्या विच्छेदाभावात् कथम् अन्तवत्त्वं
-तेषामिष्यते तत्राह **यथेति।** तथेमे देहाः सद्-बुद्धि-भाजो ऽपि प्रमाणतो
-निरूपणायामवसाने विच्छेदाद् अन्तवन्तो भवन्तीति शेषः।  
-देहत्वादिना च
-जाग्रद्देहादेरन्तवत्त्वं संप्रतिपन्नवद् अनुमातुं शक्यमित्याह 
-**स्वप्नेति।** शरीरादेरन्तवत्त्वेऽपि
-प्रवाह-रूपेणात्मनस्तत्-संबन्धस्यानन्तवत्त्वमाशङ्क्याह **नित्यस्येति।**
-प्रवाहस्य प्रवाहि-व्यतिरेकेणानिरूपणान्न तद् आत्मनः देहाद्य्-अभावे
-संबन्ध-सिद्धिर् इत्य् अभिसंधायोक्तं **विवेकिभिर् इति।**
-पद-द्वयस्यैकार्थत्वम् आशङ्क्य निरस्यति **नित्यस्येत्यादिना।** नित्यत्वस्य
-द्वैविध्य-सिद्ध्य्-अर्थं नाश-द्वैविध्यं प्रतिज्ञातं प्रकटयति
-**यथेत्यादिना।** नाशस्य निरवशेषत्वेन सावशेषत्वेन च सिद्धे द्वैविध्ये
-फलितम् आह **तत्रेति।** विशेषणाभ्यां कूटस्थ-नित्यत्वमात्मनो  
+॥2.18॥ सदसतोर् अनन्तर-प्रकृतयोः स्वरूपाव्यभिचारित्वेन परमार्थतया सन्निर्धारितम्। इदानीमसन्निर्दिधारय् इषया पृच्छति **किं पुनर् इति।** असद्-असद् एवेति निर्धारितत्वात् प्रश्नस्य  
+निरवकाशत्वम् आशङ्क्य शून्यं व्यावर्त्य विवक्षितमसन्निर्धारयितुं तस्य सावकाशत्वम् आह **यत् स्वात्मेति।** देहादेर् अनात्म-वर्गस्य प्रकृतासच्छब्दविषयतेत्याह **उच्यत इति।** तेषां स्वातन्त्र्यं व्युदस्यति **नित्यस्येति।** आकाशादि-व्यावृत्त्य्-अर्थं विशिनष्टि **शरीरिण इति।** परिणामि-नित्यत्वं व्यवच्छिनत्ति **अनाशिन इति।** तस्य प्रत्यक्षाद्य्–अविषयत्वम् आह **अप्रमेयस्येति।** देहादेर् अवस्तुत्वाद् आत्मनश्चैकरूपत्वाद् युद्धे स्व-धर्मे प्रवृत्तस्यापि तव न हिंसादि-दोषसंभावनेत्याह **तस्माद् इति।** ननु देहादिषु सद्-बुद्धेर् अनुवृत्तेस्तस्या विच्छेदाभावात् कथम् अन्तवत्त्वं तेषामिष्यते तत्राह **यथेति।** तथेमे देहाः सद्-बुद्धि-भाजो ऽपि प्रमाणतो निरूपणायामवसाने विच्छेदाद् अन्तवन्तो भवन्तीति शेषः। देहत्वादिना च जाग्रद्देहादेरन्तवत्त्वं संप्रतिपन्नवद् अनुमातुं शक्यमित्याह **स्वप्नेति।** शरीरादेरन्तवत्त्वेऽपि प्रवाह-रूपेणात्मनस्तत्-संबन्धस्यानन्तवत्त्वमाशङ्क्याह **नित्यस्येति।** प्रवाहस्य प्रवाहि-व्यतिरेकेणानिरूपणान्न तद् आत्मनः देहाद्य्-अभावे संबन्ध-सिद्धिर् इत्य् अभिसंधायोक्तं **विवेकिभिर् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(अन्द वन्द) ऎऩ्ऱाल् ऎवैगळुक्कु नासमाऩदु (मुडिवाऩदु) इरुक्किऱदो अवै। ऎव्वाऱु काऩल् नीर् मुदलियवैगळिल् उळ्ळ (जलविषयमाऩ) सत्पुत्तियाऩदु तॊडर्न्दु इरुन्दालुम् पिरमाणङ्गळिऩाल् निरूबणम् सॆय्युम् पॊऴुदु नीङ्गि विडुगिऱदु। अदु अदऩ् मुडिवु। अव्वाऱेइन्द तेगङ्गळ् स्वप्ऩमायादेगादिगळ् पोल् मुडिवुडऩ् कूडियवैगळ् आगुम्।
+
+नित्तियमायुम्, सरीरियायुम् नासमऱ्ऱदायुम् अप्रमेयमुमाऩ आत्माविऩुडैय (सरीरङ्गळ्) नासत्तुडऩ् (मुडिवुडऩ्) कूडियदु ऎऩ्ऱु विवेगि पुरुषर्गळाल् कूऱप्पट्टदु ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
   
-विवक्षितमित्यर्थः।  
-अन्यतर-विशेषणमात्रोपादाने परिणामि-नित्यत्वम् आत्मनः
-शङ्क्येतेत्यनिष्टापत्तिमाशङ्क्याह **अन्यथेति।**
-औपनिषदत्व-विशेषणम् आश्रित्या प्रमेयत्वमाक्षिपति **नन्व् इति।** इतश्चात्मनो
-नाप्रमेयत्वमित्याह **प्रत्यक्षादिनेति।** तेन चागम-प्रवृत्त्य्-अपेक्षया
-पूर्वावस्थायामात्मैव परिच्छिद्यते  
-तस्मिन्नेवाज्ञातत्व-संभवाद्
-अज्ञात-ज्ञापकं प्रमाणम् इति च प्रमाण-लक्षणादित्यर्थः।
-एतद् अप्रमेयमित्यादि-श्रुतिम् अनुसृत्य परिहरति **नेत्यादिना।** कथं
-मानम् अनपेक्ष्यात्मनः सिद्धत्वमित्याशङ्क्योक्तं विवृणोति **सिद्धे हीति।**
-प्रमित्सोः प्रमेयम् इति शेषः।  
+नित्यस्य अनाशिनः इति न पुनर् उक्तम् नित्यत्वस्य  
+द्वि-विधत्वात् लोके नाशस्य च।   
+यथा देहो भस्मी-भूतः अदर्शनं गतो नष्ट उच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the meaning. The two words 'everlasting' and 'indestructible' are not repetitive, because in common usage everlastingness and destructibility are of two kinds. As for instance, a body which is reduced to ashes and has disappeared is said to have been destoryed.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह अभिप्राय है। नित्य और अविनाशी यह कहना पुनरुक्ति नहीं है क्योंकि संसारमें नित्यत्वके और नाशके दोदो भेद प्रसिद्ध हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उलगत्तिल् नित्यत्तिऱ्कुम् नासत्तिऱ्कुम् इरुविद पेदङ्गळ् इरुप्पदाल्, नित्यम्, अनासि (नासमऱ्ऱदु) ऎऩ्ऱु कूऱुदल् पुऩरुक्ति तोषमागादु।
+
+</details>
+
+</details>
+
+  
+विद्यमानो ऽपि यथा अन्यथा परिणतो व्याध्य्-आदि-युक्तो जातो नष्ट उच्यते।   
+तत्र नित्यस्य अनाशिनः इति द्विविधेनापि नाशेन असंबन्धः  
+अस्येत्यर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(And) even while existing, when it becomes transfigured by being afflicted with diseases etc. it is said to be 'destroyed'. \[Here the A.A. adds 'tatha dhana-nase-apyevam, similar is the case even with regard to loss of wealth.'-Tr.\] That being so, by the two words 'everlasting' and 'indestructible' it is meant that It is not subject to both kinds of distruction.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे शरीर जलकर भस्मीभूत हुआ अदृश्य होकर भी नष्ट हो गया कहलाता है और रोगादिसे युक्त हुआ विपरीत परिणामको प्राप्त होकर विद्यमान रहता हुआ भी नष्ट हो गया कहलाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पद-द्वयस्यैकार्थत्वम् आशङ्क्य निरस्यति **नित्यस्येत्यादिना।** नित्यत्वस्य द्वैविध्य-सिद्ध्य्-अर्थं नाश-द्वैविध्यं प्रतिज्ञातं प्रकटयति **यथेत्यादिना।** नाशस्य निरवशेषत्वेन सावशेषत्वेन च सिद्धे द्वैविध्ये फलितम् आह **तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु तेहमाऩदु साम्बलागि पार्क्क मुडियाद पोदु नष्टमागि विट्टदु ऎऩ्ऱु कूऱप्पडुगिऱदु। अव्वाऱेसरीरम् इरुक्कुम् पॊऴुदे वियादियिऩाल् उडल् माऱुदल् अडैयुम् पॊऴुदुम् नष्ट मागि विट्टदु ऎऩ्ऱु कूऱप्पडुगिऱदु।
+
+(नासमऱ्ऱदु, नित्तियम्) ऎऩ्ऱइन्द इरण्डु विसेषणत्तिऩुडैय अबिप्पिरायमाऩदु इन्द आत्माविऱ्कु इव्विरु विद नासत्तु टऩ् सम्बन्दम् किडैयादु ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+अन्यथा पृथिव्यादिवदपि नित्यत्वं स्यात् आत्मनः  
+तत् मा भूद् इति नित्यस्य अनाशिनः इत्य् आह।   
+अप्रमेयस्य न प्रमेयस्य प्रत्यक्षादिप्रमाणैः अपरिच्छेद्यस्येत्यर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Otherwise, the everlastingness of the Self would be like that of the earth etc. Therefore, in order that this contingency may not arise, it is said, 'Of the everlasting, indestructible'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः अविनाशी और नित्य इन दो विशेषणोंका यह अभिप्राय है कि इस आत्माका दोनों प्रकारके ही नाशसे सम्बन्ध नहीं है। ऐसे नहीं कहा जाता तो आत्माका नित्यत्व भी पृथ्वी आदि भूतोंके सदृश होता। परंतु ऐसा नहीं होना चाहिये इसलिये इसको अविनाशी और नित्य कहा है। प्रत्यक्षादि प्रमाणोंसे जिसका स्वरूप निश्चित नहीं किया जा सके वह अप्रमेय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विशेषणाभ्यां कूटस्थ-नित्यत्वमात्मनो  
+  
+विवक्षितमित्यर्थः। अन्यतर-विशेषणमात्रोपादाने परिणामि-नित्यत्वम् आत्मनः शङ्क्येतेत्यनिष्टापत्तिमाशङ्क्याह **अन्यथेति।** औपनिषदत्व-विशेषणम् आश्रित्या प्रमेयत्वमाक्षिपति **नन्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु (नित्तियमाय्, अविनासि) ऎऩ्ऱु कूऱाविट्टाल् आत्मा विऱ्कु पिरुदिवी मुदलियवैगळ् पोल् नित्तियत्तुम् सम्बविक्कुम् अव्वाऱु सम्बविक्कक्कूडादु ऎऩ्बदाल् नित्यम् ऎऩ्ऱुम् नासमऱ्ऱदु ऎऩ्ऱुम् कूऱिऩार्।
+
+पिरत्यक्षादि पिरमाणङ्गळिऩाल् ऎदऩुडैय स्वरूबत्तै निच्चयिक्क मुडियादो अदु अप्रमेयम् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+ननु आगमेन आत्मा परिच्छिद्यते प्रत्यक्षादिना च पूर्वम्।   
+न आत्मनः स्वतः-सिद्धत्वात्।   
+सिद्धे हि आत्मनि प्रमातरि प्रमित्सोः प्रमाणान् वेषणा भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Aprameyasya, of the indeterminable, means 'of that which cannot be determined by such means of knowledge as direct perception etc.' Objection: Is it not that the Self is determined by the scriptures, and before that through direct perception etc.; Vedantin: No, because the Self is self-evident.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ जब कि शास्त्रद्वारा आत्माका स्वरूप निश्चित किया जाता है तब प्रत्यक्षादि प्रमाणोंसे उसका जान लेना तो पहले ही सिद्ध हो चुका ( फिर वह अप्रमेय कैसे है ) । उ॰ यह कहना ठीक नहीं क्योंकि आत्मा स्वतः सिद्ध है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इतश्चात्मनो नाप्रमेयत्वमित्याह **प्रत्यक्षादिनेति।** तेन चागम-प्रवृत्त्य्-अपेक्षया पूर्वावस्थायामात्मैव परिच्छिद्यते  
+तस्मिन्नेवाज्ञातत्व-संभवाद् अज्ञात-ज्ञापकं प्रमाणम् इति च प्रमाण-लक्षणादित्यर्थः। एतद् अप्रमेयमित्यादि-श्रुतिम् अनुसृत्य परिहरति **नेत्यादिना।** कथं मानम् अनपेक्ष्यात्मनः सिद्धत्वमित्याशङ्क्योक्तं विवृणोति **सिद्धे हीति।** प्रमित्सोः प्रमेयम् इति शेषः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मा सास्त्तिरत्तिऩालुम् (अदऱ्कु मुऩ्) पिरत्यक्षादि पिर माणङ्गळिऩालुम् सित्तमागि इरुक्किऱदऩ्ऱो (इव्वाऱु इरुक् कुम् पॊऴुदु अदु) ऎव्वाऱु अप्रमेयमागुम्
+
+अव्वाऱु अल्ल। आत्मा स्वदसित्तमायिरुप्पदाल्, प्रमादा रूबमाऩ आत्मावाऩदु निच्चयिक्कगप्पट्टबिऩ् अल्लवा जिक्ञासु वाऩवऩ् (आत्मावै अदै अऱिय पिरमाणङ्गळैत् तेड मुऱ्पडुवाऩ्)
+
+</details>
+
+</details>
+
+  
+न हि पूर्वम् इत्थम् अहम् इति आत्मानम् अप्रमाय पश्चात् प्रमेय-परिच्छेदाय प्रवर्तते।   
+न हि आत्मा नाम कस्यचित् अप्रसिद्धो भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रमातारूप आत्माके सिद्ध होनेके बाद ही जिज्ञासुकी प्रमाणविषयक खोज ( शुरू ) होती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 तद् एव व्यतिरेक-मुखेन विशदयति **नहीति।**
-आत्मनः सर्व-लोक-प्रसिद्धत्वाच् च तस्मिन् न प्रमाणम् अन्वेषणीयमित्याह
-**नह्यात्मेति।** प्रत्यक्षादेर् अनात्म-विषयत्वात्  
-तत्र चाज्ञातताया व्यवहारे
-संभवात् तत्-प्रामाण्यस्य च व्यावहारिकत्वाद् विशिष्टे तत्-प्रवृत्ताव् अपि केवले
-तद-प्रवृत्तेः यद्यपि नात्मनि तत्-प्रामाण्यं तथापि तद् धित-श्रुत्या
-शास्त्रस्य तत्र  
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मुदलिल् तऩ्ऩै (आत्मावै) इरुक्किऱेऩ् ऎऩ्ऱु अऱियामल् मऱ्ऱबदार्त्तङ्गळै अऱिवदऱ्कु मुऱ्पडुवदिल्लै। मेलुम् आत्माऩ्ऱाल् एदो ऒरु अप्पिरसित्तमाऩ पॊरुळल्ल। (ऎल्लोरुम् सामाऩियमाग अऱिन्ददे)
+
+</details>
+
+</details>
+
   
-प्रवृत्तिर् अवश्यं-भाविनीत्याशङ्क्याह **शास्त्रं त्विति।** शास्त्रेण
-प्रत्यग्-भूते ब्रह्मणि प्रतिपादिते प्रमात्रादि-विभागस्य  
+शास्त्रं तु अन्त्यं प्रमाणम् अतद्-धर्माध्यारोपण-मात्र-निवर्तकत्वेन प्रमाणत्वम् आत्मनः प्रतिपद्यते  
+न तु अज्ञातार्थ-ज्ञापकत्वेन।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For, (only) when the Self stands predetermined as the knower, there is a search for a means of knolwedge by the knower. Indeed, it is not that without first determining oneself as, 'I am such', one takes up the task of determining an object of knowledge. For what is called the 'self' does not remain unknown to anyone. But the scripture is the final authority \[when the Vedic text establishes Brahman as the innermost Self, all the distinctions such as knower, known and the means of knowledge become sublated. Thus it is reasonable that the Vedic text should be the final authority. Besides, its authority is derived from its being faultless in as much as it has not originated from any human being.\]: By way of merely negating superimposition of alities that do not belong to the Self, it attains authoritativeness with regard to the Self, but not by virtue of making some unknown thing known.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि मै अमुक हूँ इस प्रकार पहले अपनेको बिना जाने ही अन्य जाननेयोग्य पदार्थको जाननेके लिये कोई प्रवृत्त नहीं होता। तथा अपना आपा किसीसे भी अप्रत्यक्ष ( अज्ञात ) नहीं होता है। शास्त्र जो कि अन्तिम प्रमाण है वह आत्मामें किये हुए अनात्मपदार्थोंके अध्यारोपको दूर करनेमात्रसे ही आत्माके विषयमें प्रमाणरूप होता है अज्ञात वस्तुका ज्ञान करवानेके निमित्तसे नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मनः सर्व-लोक-प्रसिद्धत्वाच् च तस्मिन् न प्रमाणम् अन्वेषणीयमित्याह **नह्यात्मेति।** प्रत्यक्षादेर् अनात्म-विषयत्वात्  
+तत्र चाज्ञातताया व्यवहारे संभवात् तत्-प्रामाण्यस्य च व्यावहारिकत्वाद् विशिष्टे तत्-प्रवृत्ताव् अपि केवले तद-प्रवृत्तेः यद्यपि नात्मनि तत्-प्रामाण्यं तथापि तद् धित-श्रुत्या शास्त्रस्य तत्र  
   
-व्यावृत्तत्वाद् युक्तमस्यान्त्यत्वमपौरुषेयतया निर्दोषत्वाच्चास्य
-प्रामाण्यम् इत्यर्थः।  
-तथापि कथम् अस्य प्रत्यगात्मनि प्रामाण्यं तस्य
-स्वतः-सिद्धत्वेनाविषयत्वाद् अज्ञात-ज्ञापना-योगाद् इत्याशङक्य स्वतो भाने ऽपि
-प्रतीचो मनुष्यो ऽहं कर्ताहमित्यादिना
-मनुष्यत्व–कर्तृत्वादीनामतद्-धर्माणाम् अध्यारोपणेनात्मनि
-प्रतीयमानत्वात् तन्-मात्र-निवर्तकत्वेनात्मनो विषयत्वमनापद्यैव शास्त्रं
-प्रामाण्यं प्रतिपद्यते सिद्धं तु निवर्तकत्वाद् इति न्यायाद् इत्याह
-**अतद्-धर्मेति।** घटादाविव स्फुरणातिशय-जनकत्वेन किम् इत्यात्मनि
-शास्त्र-प्रामाण्यं नेष्टमित्याशङ्क्य  
-जडत्वा-जडत्वाभ्यां विशेषाद् इति मत्वाह
-**नत्विति।** ब्रह्मात्मनो मानापेक्षाम् अन्तरेण स्वतः स्फुरणे प्रमाणम् आह
-**तथाचेति।** साक्षाद् अन्यापेक्षामन्तरेणापरोक्षाद् अपरोक्ष-स्फुरणात्मकं
-यद् ब्रह्म न च तस्यात्मनो ऽर्थान्तरत्वं सर्वाभ्यन्तरत्वेन
-सर्ववस्तु-सारत्वात् तम् आत्मानं व्याचक्ष्वेति योजना।  
-अप्रमेयत्वेनाविनाशित्वं
-प्रतिपाद्य फलितं निगमयति **यस्माद् इति।** स्व-धर्म-निवृत्ति-हेतु-निषेधे
-तात्पर्यं दर्शयति **युद्धाद् इति।** आत्मनो नित्यत्वादि–स्वरूपम् उपपाद्य
-युद्ध-कर्तव्यत्व-विधानाज् ज्ञान-कर्म-समुच्चयो ऽत्र भातीत्याशङ्क्याह
-**नहीति।** युध्य स्वेति वचनात् तत्-कर्तव्यत्व-विधिरस्तीत्याशङ्क्याह
-**युद्ध इति।** कथं तर्हि कथं भीष्मम् अहमित्याद्य्-अर्जुनस्य युद्धोपरमपरं
-वचनम् इति तत्राह **शोकेति।** यदि स्वतो युद्धे प्रवृत्तिस् तर्हि
-भगवद्-वचनस्य का गतिर् इत्याशङ्क्याह **तस्येति।** भगवद्-वचनस्य
-प्रतिबन्ध-निवर्तकत्वे सत्य् अर्जुन-प्रवृत्तेः स्वाभाविकत्वे फलितम् आह
-**तस्माद् इति।  
+प्रवृत्तिर् अवश्यं-भाविनीत्याशङ्क्याह **शास्त्रं त्विति।** शास्त्रेण प्रत्यग्-भूते ब्रह्मणि प्रतिपादिते प्रमात्रादि-विभागस्य  
+  
+व्यावृत्तत्वाद् युक्तमस्यान्त्यत्वमपौरुषेयतया निर्दोषत्वाच्चास्य प्रामाण्यम् इत्यर्थः। तथापि कथम् अस्य प्रत्यगात्मनि प्रामाण्यं तस्य स्वतः-सिद्धत्वेनाविषयत्वाद् अज्ञात-ज्ञापना-योगाद् इत्याशङ्क्य स्वतो भाने ऽपि प्रतीचो मनुष्यो ऽहं कर्ताहमित्यादिना मनुष्यत्व–कर्तृत्वादीनामतद्-धर्माणाम् अध्यारोपणेनात्मनि प्रतीयमानत्वात् तन्-मात्र-निवर्तकत्वेनात्मनो विषयत्वमनापद्यैव शास्त्रं प्रामाण्यं प्रतिपद्यते सिद्धं तु निवर्तकत्वाद् इति न्यायाद् इत्याह **अतद्-धर्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सास्तिरमाऩदु मुडिवाऩ पिरमाणमागुम्। अन्द सास्त्तिरबिर माणमाऩदु तऩ्दर्ममऱ्ऱअनात्म पदार्त्तङ्गळै निविर्त्ति सॆय् वदिल् मात्तिरम् आत्माविडत्तिल् पिरमाणत्तुवम् पॆऱुगिऱदु, मुऱ्ऱि लुम् अऱियादबॊरुळै अऱिवित्तलिल् कारणमाग (प्रमाणत्वम् इल्लै)
+
+</details>
+
+</details>
+
+  
+तथा च श्रुतिः यत्साक्षाद्-अपरोक्षाद् ब्रह्म य आत्मा सर्वान्तरः इति॥   
+यस्माद् एवं नित्यः अविक्रियश् च आत्मा  
+तस्मात् युध्यस्व युद्धात् उपरमं मा कार्षीः इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+There is an Upanisadic text in support of this: '…the Brahman that is immediate and direct, the Self that is within all' (Br. 3.4.1). Since the Self is thus eternal and unchanging, tasmat, therefore; yudhyasva, you join the battle, i.e. do not desist from the war.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसे ही श्रुति भी कहती है कि जो साक्षात् अपरोक्ष है वही ब्रह्म है जो आत्मा सबके हृदयमें व्याप्त है इत्यादि।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+घटादाविव स्फुरणातिशय-जनकत्वेन किम् इत्यात्मनि शास्त्र-प्रामाण्यं नेष्टमित्याशङ्क्य  
+जडत्वा-जडत्वाभ्यां विशेषाद् इति मत्वाह **नत्विति।** ब्रह्मात्मनो मानापेक्षाम् अन्तरेण स्वतः स्फुरणे प्रमाणम् आह **तथाचेति।** साक्षाद् अन्यापेक्षामन्तरेणापरोक्षाद् अपरोक्ष-स्फुरणात्मकं यद् ब्रह्म न च तस्यात्मनो ऽर्थान्तरत्वं सर्वाभ्यन्तरत्वेन सर्ववस्तु-सारत्वात् तम् आत्मानं व्याचक्ष्वेति योजना। अप्रमेयत्वेनाविनाशित्वं प्रतिपाद्य फलितं निगमयति **यस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु च्रुदियुम् कूऱुगिऱदु। ऎदु साक्षात् अबरोक्षमो अदु प्रह्मम्। ऎन्द आत्मा ऎल्लोरुडैय इरुदयत्तिलुम् वियाबित्तिरुक्किऱदो ऎऩ्बऩ मुदलियवैगळाल्।
+
+ऎदऩाल् इन्द आत्मावाऩदु नित्यमायुम्, निर्विगारियायुम् इरुक्किऱदो अदऩाल् युत्तम् सॆय्। युत्तत्तिलिरुन्दु उबरमत्तै (निविर्त्तियै) सॆय्यादे ऎऩ्बदु पॊरुळ्
+
+</details>
+
+</details>
+
+  
+न हि अत्र युद्ध-कर्तव्यता विधीयते युद्धे प्रवृत्त एव हि असौ शोक-मोह-प्रतिबद्धः तूष्णीमास् ते।   
+अतः तस्य प्रतिबन्धापनयन-मात्रं भगवता क्रियते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Here there is no injunction to take up war as a duty, because be (Arjuna), though he was determined for war, remains silent as a result of being overpowered by sorrow and delusion. Therefore, all that is being done by the Lord is the removal of the obstruction to his duty. 'Therefore, join the battle' is only an approval, not an injunction.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिससे कि आत्मा इस प्रकार नित्य और निर्विकार सिद्ध हो चुका है इसलिये तू युद्ध कर अर्थात् युद्धसे उपराम न हो। यहाँ ( उपर्युक्त कथनसे ) युद्धकी कर्तव्यताका विधान नहीं है क्योंकि युद्धमें प्रवृत्त हुआ ही वह ( अर्जुन ) शोकमोहसे प्रतिबद्ध होकर चुप हो गया था उसके कर्तव्यके प्रतिबन्धमात्रको भगवान् हटाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्व-धर्म-निवृत्ति-हेतु-निषेधे तात्पर्यं दर्शयति **युद्धाद् इति।** आत्मनो नित्यत्वादि–स्वरूपम् उपपाद्य युद्ध-कर्तव्यत्व-विधानाज् ज्ञान-कर्म-समुच्चयो ऽत्र भातीत्याशङ्क्याह **नहीति।** युध्य स्वेति वचनात् तत्-कर्तव्यत्व-विधिरस्तीत्याशङ्क्याह **युद्ध इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु युत्तत्तै अवसियम् सॆय्य वेण्डुम् ऎऩ्ऱु विदिक्कप् पडविल्लै। आऩाल् युत्तत्तिल् पिरविर्त्तित्तु विट्टु सोग मोह पिरदिबन्दत्ताल् सुम्मा (ऒऩ्ऱुम् सॆय्यामल्) इरुप्पवऩुक्कु अवऩुडैय पिरदिबन्दत्तै नीक्कुदल् मात्तिरमे पगवाऩाल् सॆय्यप्पट्टदु। आगैयाल् युत्तम् सॆय् ऎऩ्ऱदु अऩुवाद मात्तिरमे अऩ्ऱि विदियल्ल।
+
+</details>
+
+</details>
+
+  
+तस्मात् युध्यस्व इति अनुवाद-मात्रम् न विधिः॥   
+शोक-मोहादि-संसार-कारण-निवृत्त्य्-अर्थं गीताशास्त्रम् न प्रवर्तकम् इत्येतस्यार्थस्य साक्षि-भूते ऋचौ आनिनाय भगवान्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The scripture Gita is intended for eradicating sorrow, delusion, etc. which are the cases of the cycle of births and deaths; it is not intended to enjoin action. As evidences of this idea the Lord cites two Vedic verses: \[Ka. 1.2.19-20. There are slight verbal differences.-Tr.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये युद्ध कर यह कहना अनुमोदनमात्र है विधि ( आज्ञा ) नहीं है। गीताशास्त्र संसारके कारणरूप शोकमोह आदिको निवृत्त करनेवाला है प्रवर्तक नहीं है। इस अर्थकी साक्षिभूत दो ऋचाओंको भगवान् उद्धृत करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं तर्हि कथं भीष्मम् अहमित्याद्य्-अर्जुनस्य युद्धोपरमपरं वचनम् इति तत्राह **शोकेति।** यदि स्वतो युद्धे प्रवृत्तिस् तर्हि भगवद्-वचनस्य का गतिर् इत्याशङ्क्याह **तस्येति।** भगवद्-वचनस्य प्रतिबन्ध-निवर्तकत्वे सत्य् अर्जुन-प्रवृत्तेः स्वाभाविकत्वे फलितम् आह **तस्माद् इति।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कीदा सास्त्तिरमाऩदु सोग मोहादि संसारगारणत्तै निविर्त्ति सॆय्वदऱ्के अऩ्ऱि विदिक्कविल्लै ऎऩ्ऱइन्द अर्त्तत् तिऱ्कु साक्षि पूदमाग इरण्डु (कडोबनिषत्) रिक्कुगळै पगवाऩ् ऎडुत्तुक्काट्टुगिऱार्।
+
+</details>
+
+</details>
+
+  
+यत् तु मन्यसे युद्धे भीष्मादयो मया हन्यन्ते  
+अहम् एव तेषां हन्ता इति एषा बुद्धिः मृषैव ते।   
+कथम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(अव) युत्तत्तिल् पीष्मर् मुदलियोर् ऎऩ्ऩाल् कॊल्लप्पडु किऩ् ऱऩर्। नाऩे अवर्गळैक् कॊल्गिऱवऩ् ऎऩ्ऱु नी निऩैत्ताल् अन्द पुत्ति पॊय्ये ऎव्वाऱु ऎऩिल्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.18॥ एवं सत आत्मनो नित्यत्वं असतो देहादेर् अनित्यत्वं चोक्तमुपसंहरन् एनं
-युद्धाभिमुखं करोति **अन्तवन्त इति।** यद्यपिनासतो विद्यते भावः इति
-असतां देहानां काल-त्रये ऽपि सत्त्वं नास्तीति परमार्थ-दृष्ट्या  
+॥2.18॥ एवं सत आत्मनो नित्यत्वं असतो देहादेर् अनित्यत्वं चोक्तमुपसंहरन् एनं युद्धाभिमुखं करोति **अन्तवन्त इति।** यद्यपिनासतो विद्यते भावः इति असतां देहानां काल-त्रये ऽपि सत्त्वं नास्तीति परमार्थ-दृष्ट्या  
   
-उक्तं तथापि तां दृष्टिमप्रतिपद्यमानस्य नरकादि-भयम् अनुरुध्यमानस्य
-व्यवहाराभिप्रायेण नित्यानित्य-विभागम् अभिप्रेत्य  
-देहानामन्तवत्त्वमुच्यत इति
-न दोषः नित्यत्वं कालापरिच्छेद्यत्वं तच् च व्यवहारे न भसोऽप्यस्तीत्यत उक्तं
-अनाशिन इति।  
-नाशः अदर्शनं तद्वान् हि आकाशःनभ आत्मनि लीयते इति स्मृतेः।
-अयं तु न तथेत्य-नाशी।  
+उक्तं तथापि तां दृष्टिमप्रतिपद्यमानस्य नरकादि-भयम् अनुरुध्यमानस्य व्यवहाराभिप्रायेण नित्यानित्य-विभागम् अभिप्रेत्य  
+देहानामन्तवत्त्वमुच्यत इति न दोषः नित्यत्वं कालापरिच्छेद्यत्वं तच् च व्यवहारे न भसोऽप्यस्तीत्यत उक्तं अनाशिन इति।  
+नाशः अदर्शनं तद्वान् हि आकाशःनभ आत्मनि लीयते इति स्मृतेः। अयं तु न तथेत्य-नाशी।  
 सर्वदैव प्रकाशमान इत्य् अर्थः।  
-एतद् अपि न
-घटादि-वद्दृश्यत्वेनेत्याह **अप्रमेयस्येति।** तथा च
-श्रुतिर् आत्मनो ऽप्रमेयत्वमाहए तद् अप्रमयं ध्रुवम् इति।
-अप्रमयमित्यस्याप्रमेयमित्य् अर्थः।  
+एतद् अपि न घटादि-वद्दृश्यत्वेनेत्याह **अप्रमेयस्येति।** तथा च श्रुतिर् आत्मनो ऽप्रमेयत्वमाहए तद् अप्रमयं ध्रुवम् इति। अप्रमयमित्यस्याप्रमेयमित्य् अर्थः।  
 एतच्चात्मनि प्रमाणाप्रसराज् ज्ञेयम्।  
-तथा
-च श्रुतिःयेनेदं सर्वं विजानाति तं केन विजानीयाद् विज्ञातारमरे केन
-विजानीयात् इति।  
-प्रसिद्धिस्त्वस्य
-प्रत्यग्-आत्मत्वाद् एव।  
-यत्-साक्षाद् अपरोक्षाद् ब्रह्म य आत्मा सर्वान्तरः इति
-श्रुतेः।  
-उक्तं च प्रमाणम् अप्रमाणं च प्रमाभासस् तथैव च।
-यत्-प्रसादात् प्रसिध्यन्ति तदसंभावना कुतः।  
+तथा च श्रुतिःयेनेदं सर्वं विजानाति तं केन विजानीयाद् विज्ञातारमरे केन विजानीयात् इति।  
+प्रसिद्धिस्त्वस्य प्रत्यग्-आत्मत्वाद् एव।  
+यत्-साक्षाद् अपरोक्षाद् ब्रह्म य आत्मा सर्वान्तरः इति श्रुतेः।  
+उक्तं च प्रमाणम् अप्रमाणं च प्रमाभासस् तथैव च। यत्-प्रसादात् प्रसिध्यन्ति तदसंभावना कुतः।  
 इति।  
-तस्माद् युध्यस्व भारत।
-भीष्मादि-देहानां मिथ्यात्वाद् अनित्यत्वाच् च स्वयम् एव नष्ट-प्रायतया
-हननान्निवृत्त्या त्वया स्व-धर्मो न नाशनीय इति भावः।
+तस्माद् युध्यस्व भारत। भीष्मादि-देहानां मिथ्यात्वाद् अनित्यत्वाच् च स्वयम् एव नष्ट-प्रायतया हननान्निवृत्त्या त्वया स्व-धर्मो न नाशनीय इति भावः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.18॥ किं-पुनस् तद् असद्-इत्याकाङ्क्षायाम् आह **अन्तवन्त इति।** ननु
-स्फुरणरुपस्य सतः कथम् अविनाशित्वं तस्य देह-धर्मत्वाद् देहस्य
-चानुक्षण-विनाशित्वाद् इति भूत-चैतन्य-वादिनस्तान्निराकुर्वन्नासतो विद्यते भावः
-इत्य् एतद् विवृणोति इति तु नत्वेत्यादिना
-देहात्म-विवेकस्योक्तत्वमभिप्रेत्य्-आचार्यैर् नावतारितम्।  
-अन्तस् तत्त्व-ज्ञाने
-बाधो येषां विद्यते ते ऽन्तवन्तः।  
-यथा शुत्त्यादि-ज्ञानेन शुक्तिरुप्यादयो
-बाध्यास् तथा इमे भ्रान्त्या प्रतीयमाना देहाः स्थूलादयो
-नित्यस्याबाध्यस्याध्यासिक-संबन्धेन कारणादि-शरीरवतः देहा इति सकारणस्य
-शीतादेर् अप्य् उपलक्षणम्।  
+॥2.18॥ किं-पुनस् तद् असद्-इत्याकाङ्क्षायाम् आह **अन्तवन्त इति।** ननु स्फुरणरुपस्य सतः कथम् अविनाशित्वं तस्य देह-धर्मत्वाद् देहस्य चानुक्षण-विनाशित्वाद् इति भूत-चैतन्य-वादिनस्तान्निराकुर्वन्नासतो विद्यते भावः इत्य् एतद् विवृणोति इति तु नत्वेत्यादिना देहात्म-विवेकस्योक्तत्वमभिप्रेत्य्-आचार्यैर् नावतारितम्।  
+अन्तस् तत्त्व-ज्ञाने बाधो येषां विद्यते ते ऽन्तवन्तः।  
+यथा शुत्त्यादि-ज्ञानेन शुक्तिरुप्यादयो बाध्यास् तथा इमे भ्रान्त्या प्रतीयमाना देहाः स्थूलादयो नित्यस्याबाध्यस्याध्यासिक-संबन्धेन कारणादि-शरीरवतः देहा इति सकारणस्य शीतादेर् अप्य् उपलक्षणम्।  
 देहान् एकत्वाद् बहु-वचनम्।  
-पृथिव्यादिवद्य्वाव
-हारिक-नित्यत्वमाशङ्क्याह **अनाशिन इति।** परमार्थ-नित्यस्य
-विद्वद्भिर् उक्ताः अप्रमेयस्य रुपादि-रहितत्वात् व्याप्ति-ग्रहाभावात्
-सदृशस्यान्यस्यानिरुपणात् प्रवृत्ति-निमित्ताभावात् तेन
-विनानुपपद्यमानस्याभावात् अभावत्वाभावात् प्रत्यक्षादिभिर् अपरिच्छेद्यस्य
-अथवाऽज्ञाते हि वस्तुनि प्रमाणान्वेषणा भवति ज्ञातश्चात्मा देहाद् भिन्नः
-सर्वैः प्राणिभिः योऽहं बाल्ये पितरावन्वभूवं स एव
-नप्तॄननुभवामीत्य्-अनुसंधान-दर्शनात्।  
-स्वप्ने देवादि-शरीरमास्थाय
-तद् उचितान् भोगान् भुक्त्वा प्रबुद्धो मनुष्य-देहं प्राप्य मनुष्य एवाहं न तु
-देव इति देव-शरीरे बाध्यमानेऽप्यहमास्पदस्यात्मनो ऽबाध्यमानत्वाच् च
-योग-माहात्म्येन सिंहादि-शरीरमेदेऽप्यात्मनो ऽभेदेन ज्ञातत्वाच् च।  
-तथा
-इन्द्रियेभ्यो ऽपि भिन्न आत्मा सर्वैर् ज्ञायते योऽहमद्राक्षं स एवेदानीं
-श्रृणोमीत्यहमालम्बनस्य प्रत्यभिज्ञानात्।  
-बुद्धि-मनोभ्याम् अपि भिन्नः तयोः
-करणत्वेन कर्तृत्वाश्रयत्वायोगात्।  
-अहं कृश इत्यादि-प्रत्ययस् तु प्रेमास्पदे
-पुत्रादौ विकले ऽहमेव विकल इत्यादि-प्रत्ययवद् उपपद्यते।
-तस्माद् आत्मनो ऽज्ञातत्वान्न प्रमाण-परिच्छेद्यता।  
-ननु कथं शास्त्रस्य
-प्रत्यगात्मनि प्रामाण्यम्।  
-तस्य स्वतः-सिद्धस्य
-ज्ञातत्वेनाविषयत्वाद् इति चेत् सत्यम्।  
-तथापि
-शास्त्रस्यात्माध्यस्त-समूल-कर्तृत्वाद्य्–अनात्म-धर्म-निरासकत्वेन
-प्रामाण्यम् उपपद्यते।  
-तथाच भाष्यम्नहि पूर्वम् इत्थमहमित्य् आत्मानं प्रमाय
-पश्चात् प्रमेय-परिच्छेदाय प्रवर्तते।  
-नह्य् आत्मा नाम कस्यचित् तद् अप्रसिद्धो
-भवति।  
+पृथिव्यादिवद्य्वाव हारिक-नित्यत्वमाशङ्क्याह **अनाशिन इति।** परमार्थ-नित्यस्य विद्वद्भिर् उक्ताः अप्रमेयस्य रुपादि-रहितत्वात् व्याप्ति-ग्रहाभावात् सदृशस्यान्यस्यानिरुपणात् प्रवृत्ति-निमित्ताभावात् तेन विनानुपपद्यमानस्याभावात् अभावत्वाभावात् प्रत्यक्षादिभिर् अपरिच्छेद्यस्य अथवाऽज्ञाते हि वस्तुनि प्रमाणान्वेषणा भवति ज्ञातश्चात्मा देहाद् भिन्नः सर्वैः प्राणिभिः योऽहं बाल्ये पितरावन्वभूवं स एव नप्तॄननुभवामीत्य्-अनुसंधान-दर्शनात्।  
+स्वप्ने देवादि-शरीरमास्थाय तद् उचितान् भोगान् भुक्त्वा प्रबुद्धो मनुष्य-देहं प्राप्य मनुष्य एवाहं न तु देव इति देव-शरीरे बाध्यमानेऽप्यहमास्पदस्यात्मनो ऽबाध्यमानत्वाच् च योग-माहात्म्येन सिंहादि-शरीरमेदेऽप्यात्मनो ऽभेदेन ज्ञातत्वाच् च।  
+तथा इन्द्रियेभ्यो ऽपि भिन्न आत्मा सर्वैर् ज्ञायते योऽहमद्राक्षं स एवेदानीं श्रृणोमीत्यहमालम्बनस्य प्रत्यभिज्ञानात्।  
+बुद्धि-मनोभ्याम् अपि भिन्नः तयोः करणत्वेन कर्तृत्वाश्रयत्वायोगात्।  
+अहं कृश इत्यादि-प्रत्ययस् तु प्रेमास्पदे पुत्रादौ विकले ऽहमेव विकल इत्यादि-प्रत्ययवद् उपपद्यते। तस्माद् आत्मनो ऽज्ञातत्वान्न प्रमाण-परिच्छेद्यता।  
+ननु कथं शास्त्रस्य प्रत्यगात्मनि प्रामाण्यम्।  
+तस्य स्वतः-सिद्धस्य ज्ञातत्वेनाविषयत्वाद् इति चेत् सत्यम्।  
+तथापि शास्त्रस्यात्माध्यस्त-समूल-कर्तृत्वाद्य्–अनात्म-धर्म-निरासकत्वेन प्रामाण्यम् उपपद्यते।  
+तथाच भाष्यम्नहि पूर्वम् इत्थमहमित्य् आत्मानं प्रमाय पश्चात् प्रमेय-परिच्छेदाय प्रवर्तते।  
+नह्य् आत्मा नाम कस्यचित् तद् अप्रसिद्धो भवति।  
 शास्त्रं त्वन्त्यं प्रमाणम्।  
-अतद्-धर्माध्यारोपणम् आत्र-निवर्तकत्वेन
-प्राणाण्यमात्मनः प्रतिपद्यते नत्व-ज्ञातार्थ-ज्ञापकत्वेन।  
-तथाच
-श्रुतिःयस् साक्षाद् अपरोक्षाद्ब्रह्य य आत्मा इति।  
-यस्माद् आत्मा नित्यः केनापि
-क्वचिद् अपि कदापि न नश्यति देहाश् च नित्यत्वान्नश्यन्त्य् एव तस्माद्धे भारत
-भर-तवंशोद्भव त्वं युध्यस्व स्व-धर्मं युद्धं मा त्याक्षीर् इत्य् अर्थः।
+अतद्-धर्माध्यारोपणम् आत्र-निवर्तकत्वेन प्राणाण्यमात्मनः प्रतिपद्यते नत्व-ज्ञातार्थ-ज्ञापकत्वेन।  
+तथाच श्रुतिःयस् साक्षाद् अपरोक्षाद्ब्रह्य य आत्मा इति।  
+यस्माद् आत्मा नित्यः केनापि क्वचिद् अपि कदापि न नश्यति देहाश् च नित्यत्वान्नश्यन्त्य् एव तस्माद्धे भारत भर-तवंशोद्भव त्वं युध्यस्व स्व-धर्मं युद्धं मा त्याक्षीर् इत्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥2.18॥ ननुस्फुरण-रूपस्य सतः कथम् अविनाशित्वं तस्य देह-धर्मत्वात् देहस्य
-चानुक्षण-विनाशात् इति भूत-चैतन्य-वादिनस्तान्निराकुर्वन्नासतो विद्यते भावः
-इत्य् एतद् विवृणोति।  
+॥2.18॥ ननुस्फुरण-रूपस्य सतः कथम् अविनाशित्वं तस्य देह-धर्मत्वात् देहस्य चानुक्षण-विनाशात् इति भूत-चैतन्य-वादिनस्तान्निराकुर्वन्नासतो विद्यते भावः इत्य् एतद् विवृणोति।  
 अन्तवन्तो विनाशिनः इमे परोक्षा देहाः  
   
 उपचितापचित-रूपत्वाच् छरीराणि।  
-बहु-वचनात् स्थूल-सूक्ष्म-कारण-रूपाः
-विराट्सूत्राव्याकृताख्याः समष्टि-व्यष्ट्य्-आत्मानः सर्वे नि  
+बहु-वचनात् स्थूल-सूक्ष्म-कारण-रूपाः विराट्सूत्राव्याकृताख्याः समष्टि-व्यष्ट्य्-आत्मानः सर्वे नि  
   
-त्यस्याविनाशिन एव शरीरिण आध्यासिक-संबन्धेन शरीरवत एकस्य आत्मनः
-स्व-प्रकाश-स्फुरण-रूपस्य संबन्धिनः दृश्यत्वेन  
+त्यस्याविनाशिन एव शरीरिण आध्यासिक-संबन्धेन शरीरवत एकस्य आत्मनः स्व-प्रकाश-स्फुरण-रूपस्य संबन्धिनः दृश्यत्वेन  
   
 भोग्यत्वेन चोक्ताः श्रुतिभिर् ब्रह्म-वादिभिश् च।  
-तथाच तैत्तिरीय
-केऽन्नमयाद्यानन्दमयान्तान् पञ्च कोशान् कल्पयित्वा
-तद् अधिष्ठानम् अकल्पितं-ब्रह्म-पुच्छं प्रतिष्ठा इति दर्शितम्।  
-तत्र
-पञ्ची-कृत-पञ्च-महा-भूत तत्-कार्यात्मको विराट् मूर्तराशिरन्नमय-कोशः
-स्थूल-समष्टिः  
+तथाच तैत्तिरीय केऽन्नमयाद्यानन्दमयान्तान् पञ्च कोशान् कल्पयित्वा तद् अधिष्ठानम् अकल्पितं-ब्रह्म-पुच्छं प्रतिष्ठा इति दर्शितम्।  
+तत्र पञ्ची-कृत-पञ्च-महा-भूत तत्-कार्यात्मको विराट् मूर्तराशिरन्नमय-कोशः स्थूल-समष्टिः  
   
-तत्-कारणीभूतोऽपञ्ची-कृत–पञ्च-महा-भूत तत्-कार्यात्मको हिरण्य-गर्भः
-सूत्रम् अमूर्तराशिः सूक्ष्म-समष्टिः  
-त्रयं वा इदं नाम-रूपं कर्म इति
-बृहद्-आरण्यकोक्तत्र्यन्नात्मकः सकर्मात्मकत्वेन क्रिया-शक्ति-मात्रम् आदाय
-प्राणमय-कोश उक्तः।  
-नामात्मकत्वेन ज्ञान-शक्ति-मात्रम् आदाय मनोमय-कोश उक्तः।
-रूपात्मकत्वेन तद् उभयाश्रयतया कर्तृत्वम् आदाय विज्ञानमय-कोश उक्तः।  
-ततः
-प्राणमय-मनोमय-विज्ञानमयात्मैक एव हिरण्यगर्भाख्यो लिङ्ग-शरीर-कोशः।
-तत्-कारणी-भूतस् तु मायोपहित-चैतन्यात्मा  
-सर्व-संस्कार-शेषो ऽव्याकृताख्य
-आनन्दमय-कोशः।  
-ते च सर्वे एकस्यैवात्मनः शरीराणीत्युक्तन्तस्यैष एव शरीर
-आत्मा यः पूर्वस्य इति।  
-तस्य प्राणमयस्यैष एव शरीरे भवः शारीर आत्मा यः
-सत्य-ज्ञानादि-लक्षणो गुहा-निहितत्वेनोक्तः पूर्वस्यान्नभयस्य।  
-एवं
-प्राणमय-मनोमय-विज्ञानमयानन्दमयेषु योज्यम्।  
-अथवा इमे सर्वे
-देहास् त्रै-लोक्य-वर्ति-सर्व-प्राणिसंबन्धिन एकस्यैवात्मन उक्ता इति योजना।
-तथाच श्रुतिःएको देवः सर्व-भूतेषु गूढः सर्व-व्यापी सर्वभूतान्तरात्मा।
-कर्माध्यक्षः सर्व-भूताधिवासः साक्षी चेता केवलो निर्गुणश् च॥  
-इति
-सर्व-शरीर-संबन्धिनम् एकम् आत्मानं नित्यं विभुं दर्शयति।  
-ननु नित्यत्वं
-यावत्-काल-स्थायित्वं तथाचाविद्यादिवत्-कालेन सह नाशे ऽपि तदुपपन्नमित्यत आह
-अनाशिन इति।  
-देशतः कालतो वस्तुतश् च परिच्छिन्नस्याविद्यादेः
-कल्पितत्वेनानित्यत्वे ऽपि यावत्-काल-स्थायित्व-रूपम् औपचारिकं नित्यत्वं
-व्यवह्नियते।  
+तत्-कारणीभूतोऽपञ्ची-कृत–पञ्च-महा-भूत तत्-कार्यात्मको हिरण्य-गर्भः सूत्रम् अमूर्तराशिः सूक्ष्म-समष्टिः  
+त्रयं वा इदं नाम-रूपं कर्म इति बृहद्-आरण्यकोक्तत्र्यन्नात्मकः सकर्मात्मकत्वेन क्रिया-शक्ति-मात्रम् आदाय प्राणमय-कोश उक्तः।  
+नामात्मकत्वेन ज्ञान-शक्ति-मात्रम् आदाय मनोमय-कोश उक्तः। रूपात्मकत्वेन तद् उभयाश्रयतया कर्तृत्वम् आदाय विज्ञानमय-कोश उक्तः।  
+ततः प्राणमय-मनोमय-विज्ञानमयात्मैक एव हिरण्यगर्भाख्यो लिङ्ग-शरीर-कोशः। तत्-कारणी-भूतस् तु मायोपहित-चैतन्यात्मा  
+सर्व-संस्कार-शेषो ऽव्याकृताख्य आनन्दमय-कोशः।  
+ते च सर्वे एकस्यैवात्मनः शरीराणीत्युक्तन्तस्यैष एव शरीर आत्मा यः पूर्वस्य इति।  
+तस्य प्राणमयस्यैष एव शरीरे भवः शारीर आत्मा यः सत्य-ज्ञानादि-लक्षणो गुहा-निहितत्वेनोक्तः पूर्वस्यान्नभयस्य।  
+एवं प्राणमय-मनोमय-विज्ञानमयानन्दमयेषु योज्यम्।  
+अथवा इमे सर्वे देहास् त्रै-लोक्य-वर्ति-सर्व-प्राणिसंबन्धिन एकस्यैवात्मन उक्ता इति योजना। तथाच श्रुतिःएको देवः सर्व-भूतेषु गूढः सर्व-व्यापी सर्वभूतान्तरात्मा। कर्माध्यक्षः सर्व-भूताधिवासः साक्षी चेता केवलो निर्गुणश् च॥  
+इति सर्व-शरीर-संबन्धिनम् एकम् आत्मानं नित्यं विभुं दर्शयति।  
+ननु नित्यत्वं यावत्-काल-स्थायित्वं तथाचाविद्यादिवत्-कालेन सह नाशे ऽपि तदुपपन्नमित्यत आह अनाशिन इति।  
+देशतः कालतो वस्तुतश् च परिच्छिन्नस्याविद्यादेः कल्पितत्वेनानित्यत्वे ऽपि यावत्-काल-स्थायित्व-रूपम् औपचारिकं नित्यत्वं व्यवह्नियते।  
 यावद् विकारं तु विभागो लोकवत् इति न्यायात्।  
-आत्मनस् तु
-परिच्छेद-त्रय-शून्यस्याकल्पितस्य विनाश-हेत्व्-अभावान् मुख्यम् एव कूटस्थ-नित्यत्वं
-न तु परिणामि-नित्यत्वं यावत्-काल-स्थायित्वं चेत्य्-अभिप्रायः।  
-नन्व् एतादृशे
-देहिनि  
+आत्मनस् तु परिच्छेद-त्रय-शून्यस्याकल्पितस्य विनाश-हेत्व्-अभावान् मुख्यम् एव कूटस्थ-नित्यत्वं न तु परिणामि-नित्यत्वं यावत्-काल-स्थायित्वं चेत्य्-अभिप्रायः।  
+नन्व् एतादृशे देहिनि  
   
-किंचित्प्रमाणम् अवश्यं वाच्यम् अन्यथा निष्प्रमाणस्य तस्यालीकत्वापत्तेः
-शास्त्रारम्भवैयर्थ्यापत्तेश् च।  
-तथाच वस्तु-परिच्छेदो
-दुष्परिहरः-शास्त्र-योनित्वात् इति न्यायाच्चात आह
-अप्रमेयस्येति।  
+किंचित्प्रमाणम् अवश्यं वाच्यम् अन्यथा निष्प्रमाणस्य तस्यालीकत्वापत्तेः शास्त्रारम्भवैयर्थ्यापत्तेश् च।  
+तथाच वस्तु-परिच्छेदो दुष्परिहरः-शास्त्र-योनित्वात् इति न्यायाच्चात आह अप्रमेयस्येति।  
 एकधैवानुद्रष्टव्यम् एतद् अप्रमयं ध्रुवम्।  
 अप्रमयमप्रमेयम्।  
-न
-तत्र सूर्यो भाति न चन्द्र-तारकं नेमा विद्युतो भान्ति कुतो ऽयमग्निः।  
-तम् एव
-भान्तम् अनु भाति सर्वं तस्य भासा सर्वम् इदं विभाति इति च श्रुतेः
-स्व-प्रकाश-चैतन्य-रूप एवात्मा अतस् तस्य सर्व-भासकस्य स्वभानार्थं न
-स्वभास्यापेक्षा किंतु कल्पिता-ज्ञान तत्-कार्य-निवृत्त्य्-अर्थं  
+न तत्र सूर्यो भाति न चन्द्र-तारकं नेमा विद्युतो भान्ति कुतो ऽयमग्निः।  
+तम् एव भान्तम् अनु भाति सर्वं तस्य भासा सर्वम् इदं विभाति इति च श्रुतेः स्व-प्रकाश-चैतन्य-रूप एवात्मा अतस् तस्य सर्व-भासकस्य स्वभानार्थं न स्वभास्यापेक्षा किंतु कल्पिता-ज्ञान तत्-कार्य-निवृत्त्य्-अर्थं  
   
 कल्पित-वृत्ति-विशेषापेक्षा।  
-कल्पितस्यैव कल्पित-विरोधित्वात् यक्षानुरूपो बलिः
-इति न्यायात्।  
+कल्पितस्यैव कल्पित-विरोधित्वात् यक्षानुरूपो बलिः इति न्यायात्।  
 तथाच  
   
-सर्व-कल्पित-निवर्तक-वृत्ति-विशेषोत्पत्त्य्-अर्थं शास्त्रारम्भः तस्य
-तत्त्वम् अस्यादि-वाक्य-मात्राधीनत्वात् स्वतः सर्वदा  
+सर्व-कल्पित-निवर्तक-वृत्ति-विशेषोत्पत्त्य्-अर्थं शास्त्रारम्भः तस्य तत्त्वम् अस्यादि-वाक्य-मात्राधीनत्वात् स्वतः सर्वदा  
   
-भासमानत्वात् सर्व-कल्पनाधिष्ठानत्वाद् दृश्य-मात्र-भासकत्वाच् च न तस्य
-तुच्छत्वापत्तिः।  
-तथाचएकमेवाद्वितीयं-सत्यं ज्ञानम् अनन्तं ब्रह्म
-इत्यादि-शास्त्रम् एव स्व-प्रमेयानुरोधेन  
+भासमानत्वात् सर्व-कल्पनाधिष्ठानत्वाद् दृश्य-मात्र-भासकत्वाच् च न तस्य तुच्छत्वापत्तिः।  
+तथाचएकमेवाद्वितीयं-सत्यं ज्ञानम् अनन्तं ब्रह्म इत्यादि-शास्त्रम् एव स्व-प्रमेयानुरोधेन  
 स्वस्यापि कल्पितत्वमापादयति।  
-अन्यथा
-स्व-प्रामाण्यानुपपत्तेः।  
+अन्यथा स्व-प्रामाण्यानुपपत्तेः।  
 कल्पितस्य  
   
 चाकल्पित-परिच्छेदकत्वं नास्तीति प्राक् प्रतिपादितम्।  
-आत्मनः स्व-प्रकाशत्वं
-च युक्तितो ऽपि भगवत्-पूज्य-पादैर् उपपादितम्।  
-तथाहि यत्र जिज्ञासोः
-संशय-विपर्यय-व्यतिरेक-प्रमाणानाम् अन्यतमम् अपि नास्ति तत्र तद्विरोधि ज्ञानम् इति
-सर्वत्र दृष्टम्।  
+आत्मनः स्व-प्रकाशत्वं च युक्तितो ऽपि भगवत्-पूज्य-पादैर् उपपादितम्।  
+तथाहि यत्र जिज्ञासोः संशय-विपर्यय-व्यतिरेक-प्रमाणानाम् अन्यतमम् अपि नास्ति तत्र तद्विरोधि ज्ञानम् इति सर्वत्र दृष्टम्।  
 अन्यथा  
   
-त्रितयान्यतरापत्तेः आत्मनि चाहं वा नाहं वेति न कस्यचित् संशयः नापि
-नाहम् इति विपर्यये व्यतिरेकः प्रमा वेति  
-तत्-स्वरूप-प्रमा सर्वदास्तीति
-वाच्यम्।  
+त्रितयान्यतरापत्तेः आत्मनि चाहं वा नाहं वेति न कस्यचित् संशयः नापि नाहम् इति विपर्यये व्यतिरेकः प्रमा वेति  
+तत्-स्वरूप-प्रमा सर्वदास्तीति वाच्यम्।  
 तस्य सर्व-संशय-विपर्यय-धर्मित्वात्  
-धर्म्य्-अंशे सर्वमभ्रान्तं प्रकारे
-तु विपर्ययः इति न्यायात्।  
-अतएवोक्तम् प्रमाणम् अप्रमाणं च प्रमाभासस् तथैव च।
-कुर्वन्त्य् एव प्रमां यत्र तदसंभावना कुतः॥  
+धर्म्य्-अंशे सर्वमभ्रान्तं प्रकारे तु विपर्ययः इति न्यायात्।  
+अतएवोक्तम् प्रमाणम् अप्रमाणं च प्रमाभासस् तथैव च। कुर्वन्त्य् एव प्रमां यत्र तदसंभावना कुतः॥  
 इति।  
-प्रमाभासः संशयः
-स्व-प्रकाशे सद्-रूपे धर्मिणि प्रमाणाप्रमाणयोर् विशेषो नास्तीत्यर्थः।  
-आत्मनो
-भासमानत्वे च घट-ज्ञानं मयि जातं न वेत्यादि-संशयः स्यात्।  
-न चान्तर-पदार्थे
-विषयस्यैव संशयादि-प्रतिबन्धकत्व-स्वभावः कल्प्यः बाह्य-पदार्थे कॢप्तेन
-विरोधिज्ञानेनैव संशयादि-प्रतिबन्ध-संभवे  
-आन्तर-पदार्थे स्वभाव-भेद-कल्पनाया
-अनौचित्यात्।  
+प्रमाभासः संशयः स्व-प्रकाशे सद्-रूपे धर्मिणि प्रमाणाप्रमाणयोर् विशेषो नास्तीत्यर्थः।  
+आत्मनो भासमानत्वे च घट-ज्ञानं मयि जातं न वेत्यादि-संशयः स्यात्।  
+न चान्तर-पदार्थे विषयस्यैव संशयादि-प्रतिबन्धकत्व-स्वभावः कल्प्यः बाह्य-पदार्थे कॢप्तेन विरोधिज्ञानेनैव संशयादि-प्रतिबन्ध-संभवे  
+आन्तर-पदार्थे स्वभाव-भेद-कल्पनाया अनौचित्यात्।  
 अन्यथा सर्व-विप्लबापत्तेः।  
-आत्म-मनो-योग-मात्रं
-चात्मसाक्षात्कारे हेतुः।  
-तस्य च ज्ञान-मात्रे हेतुत्वाद्
-घटादिभानेऽप्यात्म-भानं समूहालम्बन-न्यायेन तार्किकाणां प्रवरेणापि
-दुर्निवारम्।  
-न च चाक्षुषत्व-मान-सत्वादि-सङ्करः
-लौकिकत्वालौकिकत्व-वद्-अंशभेदेनोपपत्तेः
-सङ्करस्यादोषत्वाच्चाक्षुषत्वादेर् जातित्वानभ्युपगमाद् वा।  
-व्यवसाय-मात्र
-एवात्म-भान-सामग्र्या विद्यमानत्वाद् अनुव्यवसायोऽप्यपास्तः।  
-न च व्यवसाय-भानार्थं
-सः।  
+आत्म-मनो-योग-मात्रं चात्मसाक्षात्कारे हेतुः।  
+तस्य च ज्ञान-मात्रे हेतुत्वाद् घटादिभानेऽप्यात्म-भानं समूहालम्बन-न्यायेन तार्किकाणां प्रवरेणापि दुर्निवारम्।  
+न च चाक्षुषत्व-मान-सत्वादि-सङ्करः लौकिकत्वालौकिकत्व-वद्-अंशभेदेनोपपत्तेः सङ्करस्यादोषत्वाच्चाक्षुषत्वादेर् जातित्वानभ्युपगमाद् वा।  
+व्यवसाय-मात्र एवात्म-भान-सामग्र्या विद्यमानत्वाद् अनुव्यवसायोऽप्यपास्तः।  
+न च व्यवसाय-भानार्थं सः।  
 तस्य दीपवत्स्व-व्यवहारे सजातीयानपेक्षत्वात्।  
 नहि  
   
-घटतज्-ज्ञानयोर् इव व्यवसायानुव्यवसाययोर् अपि विषयत्व-विषयित्व-व्यवस्थापकं
-वैजात्यम् अस्ति व्यक्ति-भेदातिरिक्त-वैधर्म्यानभ्युपगमात्
-विषयत्वावच्छेदक-रूपेणैव विषयित्वाभ्युपगमे घटयोर् अपि तद् भावापत्तिरविशेषात्।
-ननु यथा घट-व्यवहारार्थं घट-ज्ञानम् अभ्युपेयते  
-तथा घट-ज्ञान-व्यवहारार्थं
-घट-ज्ञान-विषयं ज्ञानम् अभ्युपेयं व्यवहारस्य व्यवहर्तव्य-ज्ञानासाध्यत्वाद् इति
-चेत् कानुपपत्तिर् उद्भाविता  
+घटतज्-ज्ञानयोर् इव व्यवसायानुव्यवसाययोर् अपि विषयत्व-विषयित्व-व्यवस्थापकं वैजात्यम् अस्ति व्यक्ति-भेदातिरिक्त-वैधर्म्यानभ्युपगमात् विषयत्वावच्छेदक-रूपेणैव विषयित्वाभ्युपगमे घटयोर् अपि तद् भावापत्तिरविशेषात्। ननु यथा घट-व्यवहारार्थं घट-ज्ञानम् अभ्युपेयते  
+तथा घट-ज्ञान-व्यवहारार्थं घट-ज्ञान-विषयं ज्ञानम् अभ्युपेयं व्यवहारस्य व्यवहर्तव्य-ज्ञानासाध्यत्वाद् इति चेत् कानुपपत्तिर् उद्भाविता  
   
 देवानांप्रियेण स्व-प्रकाश-वादिनः।  
-नहि व्यवहर्तव्य-भिन्नत्वम् अपि ज्ञान-विशेषणं
-व्यवहार-हेतुतावच्छेदकं गौरवात्।  
+नहि व्यवहर्तव्य-भिन्नत्वम् अपि ज्ञान-विशेषणं व्यवहार-हेतुतावच्छेदकं गौरवात्।  
   
-तथा चेश्वर-ज्ञानवद् योगि-ज्ञानवत् प्रेयम् इति ज्ञानवच् च स्वेनैव
-स्व-व्यवहारोपपत्तौ न ज्ञानान्तर-कल्पनावकाशः।  
+तथा चेश्वर-ज्ञानवद् योगि-ज्ञानवत् प्रेयम् इति ज्ञानवच् च स्वेनैव स्व-व्यवहारोपपत्तौ न ज्ञानान्तर-कल्पनावकाशः।  
 अनुव्यवसायस्यापि  
   
-घट-ज्ञान-व्यवहार-हेतुत्वं किं घट-ज्ञान-ज्ञानत्वेन किंवा घट-ज्ञानत्वेनैवेति
-विवेचनीयम् उभयस्यापि तत्र सत्त्वात्।  
+घट-ज्ञान-व्यवहार-हेतुत्वं किं घट-ज्ञान-ज्ञानत्वेन किंवा घट-ज्ञानत्वेनैवेति विवेचनीयम् उभयस्यापि तत्र सत्त्वात्।  
 तत्र घट-व्यवहारे  
   
-घट-ज्ञानत्वेनैव हेतुतायाः कॢप्तत्वात्तेनैव रूपेण घट-ज्ञान-व्यवहारे ऽपि
-हेतुतोपपत्तौ न घट-ज्ञान-ज्ञानत्वं हेतुतावच्छेदकं  
+घट-ज्ञानत्वेनैव हेतुतायाः कॢप्तत्वात्तेनैव रूपेण घट-ज्ञान-व्यवहारे ऽपि हेतुतोपपत्तौ न घट-ज्ञान-ज्ञानत्वं हेतुतावच्छेदकं  
   
 गौरवान् मानाभावाच् च।  
-तथाच नानुव्यवसाय-सिद्धिर् एकस्यैव व्यवसायस्य व्यवसातरि
-व्यवसेये व्यवसाये च  
+तथाच नानुव्यवसाय-सिद्धिर् एकस्यैव व्यवसायस्य व्यवसातरि व्यवसेये व्यवसाये च  
   
 व्यवहार-जनकत्वोपपत्तेर् इति त्रिपुटी-प्रत्यक्ष-वादिनः प्राभाकराः।  
-औपनिषदास् तु
-मन्यन्ते स्व-प्रकाश-ज्ञान-रूप एवात्मा न  
+औपनिषदास् तु मन्यन्ते स्व-प्रकाश-ज्ञान-रूप एवात्मा न  
   
 स्व-प्रकाश-ज्ञानाश्रयः कर्तृ-कर्म-विरोधेन  
-तद् भानानुपपत्तेः ज्ञान-भिन्नत्वे
-घटादिवज्जडत्वेन कल्पितत्वापत्तेश् च  
+तद् भानानुपपत्तेः ज्ञान-भिन्नत्वे घटादिवज्जडत्वेन कल्पितत्वापत्तेश् च  
   
-स्व-प्रकाश-ज्ञान–मात्र–स्वरूपोऽप्यात्मा ऽविद्योपहितः सन् साक्षीत्युच्यते
-वृत्तिमद्-अन्तःकरणोपहितः प्रमातेत्युच्यते।  
+स्व-प्रकाश-ज्ञान–मात्र–स्वरूपोऽप्यात्मा ऽविद्योपहितः सन् साक्षीत्युच्यते वृत्तिमद्-अन्तःकरणोपहितः प्रमातेत्युच्यते।  
 तस्य चक्षुरादीनि  
   
 करणानि स चक्षुर्-आदि-द्वारान्तःकरण-परिणामेन  
-घटादीन् व्याप्य तद् आकारो भवति।
-एकस्मिंश्चान्तःकरण-परिणामे घटावच् छिन्न-चैतन्यं अन्तःकरणावच्छिन्न-चैतन्यं
-चैकलोलीभावापन्नं भवति।  
-ततो घटावच् छिन्न-चैतन्यं प्रमात्र-भेदात् स्वाज्ञानं
-नाशयद् अपरोक्षं भवति घटं च स्वावच्छेदकं स्वतादात्म्याध्यासाद् भासयति
-अन्तःकरण-परिणामश् च वृत्त्याख्यो ऽतिस्वच्छः स्वावच्छिन्नेनैव चैतन्येन
-भास्यत  
+घटादीन् व्याप्य तद् आकारो भवति। एकस्मिंश्चान्तःकरण-परिणामे घटावच् छिन्न-चैतन्यं अन्तःकरणावच्छिन्न-चैतन्यं चैकलोलीभावापन्नं भवति।  
+ततो घटावच् छिन्न-चैतन्यं प्रमात्र-भेदात् स्वाज्ञानं नाशयद् अपरोक्षं भवति घटं च स्वावच्छेदकं स्वतादात्म्याध्यासाद् भासयति अन्तःकरण-परिणामश् च वृत्त्याख्यो ऽतिस्वच्छः स्वावच्छिन्नेनैव चैतन्येन भास्यत  
   
 इत्य्-अन्तःकरण तद् वृत्ति-घटानाम् अपरोक्षता।  
-तद् एतद् आकार-त्रयम् अहं जानामि घटम् इति
-भासक-चैतन्यस्यैक-रूपत्वे ऽपि घंटप्रति  
+तद् एतद् आकार-त्रयम् अहं जानामि घटम् इति भासक-चैतन्यस्यैक-रूपत्वे ऽपि घंटप्रति  
   
-वृत्त्य्-अपेक्षत्वात् प्रमातृता अन्तःकरण तद् वृत्तीः-प्रति तु
-वृत्त्य्-अनपेक्षत्वात् साक्षितेति विवेकः।  
-अद्वैत-सिद्धौ सिद्धान्त-बिन्दौ च
-विस्तरः।  
+वृत्त्य्-अपेक्षत्वात् प्रमातृता अन्तःकरण तद् वृत्तीः-प्रति तु वृत्त्य्-अनपेक्षत्वात् साक्षितेति विवेकः।  
+अद्वैत-सिद्धौ सिद्धान्त-बिन्दौ च विस्तरः।  
   
-यस्माद् एवं प्राग्-उक्त-न्यायेन नित्यो विभुरसंसारी सर्वदैक-रूपश्चात्मा
-तस्मात् तन्-नाश-शङ्क्या स्व-धर्मे युद्धे प्राक्-प्रवृत्तस्य तव  
+यस्माद् एवं प्राग्-उक्त-न्यायेन नित्यो विभुरसंसारी सर्वदैक-रूपश्चात्मा तस्मात् तन्-नाश-शङ्क्या स्व-धर्मे युद्धे प्राक्-प्रवृत्तस्य तव  
   
 तस्माद् उपरतिर् न युक्तेति युद्धाभ्यनुज्ञया  
-भगवान् आह तस्माद् युध्यस्व
-भारतेति।  
-अर्जुनस्य स्व-धर्मे युद्धे प्रवृत्तस्य तत उपरति-कारणं शोकमोहौ तौ
-च विचार-जनितेन विज्ञानेन बाधिताव् इति अपवादापवादे उत्सर्गस्य स्थितिः इति
-न्यायेन युध्य स्वेत्य्-अनुवादो न विधिः।  
-यथा-कर्तृ-कर्मणोः कृति
-इत्य्-उत्सर्गःउभय-प्राप्तौ कर्मणि इत्य् अपवादःअ-काकारयोः स्त्री-प्रत्यययोः
-प्रयोगे नेति वक्तव्यम् इति तद् अपवादः।  
-तथाच मुमुक्षोर् ब्रह्मणो
-जिज्ञासेत्यत्रापवादापवादे पुनर् उत्सर्गस्थितेःकर्तृ-कर्मणोः कृति इन्यनेनैव
-षष्ठी।  
-तथाचकर्मणि च इति निषेधा-प्रसराद् बह्मजिज्ञासेति कर्मषष्ठी-समासः
-सिद्धो भवति।  
+भगवान् आह तस्माद् युध्यस्व भारतेति।  
+अर्जुनस्य स्व-धर्मे युद्धे प्रवृत्तस्य तत उपरति-कारणं शोकमोहौ तौ च विचार-जनितेन विज्ञानेन बाधिताव् इति अपवादापवादे उत्सर्गस्य स्थितिः इति न्यायेन युध्य स्वेत्य्-अनुवादो न विधिः।  
+यथा-कर्तृ-कर्मणोः कृति इत्य्-उत्सर्गःउभय-प्राप्तौ कर्मणि इत्य् अपवादःअ-काकारयोः स्त्री-प्रत्यययोः प्रयोगे नेति वक्तव्यम् इति तद् अपवादः।  
+तथाच मुमुक्षोर् ब्रह्मणो जिज्ञासेत्यत्रापवादापवादे पुनर् उत्सर्गस्थितेःकर्तृ-कर्मणोः कृति इन्यनेनैव षष्ठी।  
+तथाचकर्मणि च इति निषेधा-प्रसराद् बह्मजिज्ञासेति कर्मषष्ठी-समासः सिद्धो भवति।  
 कश्चित्त्वेतस्माद् एव विधेर् मोक्षे  
-ज्ञान-कर्मणोः समुच्चय इति
-प्रलपति।  
+ज्ञान-कर्मणोः समुच्चय इति प्रलपति।  
 तन् न।  
-युध्यस्वेत्यतो मोक्षस्य
-ज्ञान-कर्म-समुच्चय-साध्यत्वाप्रतीतेः।  
+युध्यस्वेत्यतो मोक्षस्य ज्ञान-कर्म-समुच्चय-साध्यत्वाप्रतीतेः।  
 विस्तरेण चैतद्-अग्रे  
   
 भगवद्-गीतावचनविरोधेनैव निराकरिष्यामः।
@@ -1002,6 +1025,7 @@ slight verbal differences.-Tr.\]
 न तु कस्मिंश्चित् कर्मणि प्रवर्तकमित्याह— न प्रवर्तकम् इति।  
 इति हेतोर्युद्ध्यस्वेति न विधिरित्यन्वयः। 
 
+
 [^१_७०]: अप्रमेयत्वेनार्थ-लभ्यमर्थमाहेत्याशयः।  
 अविक्रियत्वस्यार्थ-लभ्यत्वं दर्शयति—प्रमेयस्येत्यादिना। 
 
@@ -1040,6 +1064,27 @@ slight verbal differences.-Tr.\]
 <details><summary>Mahadeva Sastri</summary>
 
 These bodies of the embodied (Self) who is eternal, indestructible and unknowable, are said to have an end. Do fight, therefore, O descendant of Bharata.
+
+It is said by the enlightened that these bodies of the Self, who is eternal, indestructible and unknowable, have an end, like those seen in dreams or produced by a juggler.—The end of such objects as the mirage consists in the cessation—as the result of investigation into their nature by proper tests of truth—of the idea of reality which has been associated with them. So also these bodies have an end.
+
+[No tautology is involved in the use of both ‘eternal’ and ‘indestructible;’ for, two kinds of eternality and of destruction are met with in our experience. The physical body, for instance, entirely disappearing when reduced to ashes, is said to have been destroyed. The physical body, while existing as such, may be transformed owing to sickness or such other causes, and it is then said to have ceased to be (something) and to have become (something else). “Eternal” and ‘indestructible’ here imply that the Self is subject to neither sort of destruction. Otherwise, the eternality of Âtman, the Self, might perhaps be understood to be like that of clay or other material objects. It is the denial of this which is conveyed by the two epithets.]
+
+The Self is unknowable,—not determinable by the senses (pratyaksha) or any other means of knowledge.
+
+(Objection):—The Self is determined by the Âgama or Revelation, and by perception &c. prior to Revelation.
+
+(Answer):—The objection is untenable, for the Self is self-determind (svatas-siddha). When the Self, the knower (pramâtri), has been determined, then only is possible a search for proper authorities on the part of the knower with a view to obtain right knowledge. In fact, without determining the Self—'I am I'—none seeks to determine the knowable objects. Indeed the Self is unknown (aprasiddha) to nobody. And the Scripture (Sâstra) which is the final[^ms_2_18_1] authority obtains its authoritativeness regarding the Self, as serving only to eliminate the adhyâropana or superimposition (on the Self) of the attributes[^ms_2_18_2] alien to Him, but not as revealing what has been altogether unknown. The śruti also describes the Self thus:—
+
+[^ms_2_18_1]: i. e., the last. The Sruti teaches that the Self is the only real thing and that all others are illusory and non-existent. No pramâna or authority can survive the realisation of this truth taught by the sruti.—(A)
+[^ms_2_18_2]: Such as humanity and agency.
+
+“That which is the Immediate, the Unremote, the Brahman, which is the Self, which is within all.” (Bri. Up. ii. 4. 1).
+
+Because the Self is thus eternal (nitya) and immutable (avikriya), therefore, do thou fight,—do not abstain from fighting.
+
+Here the duty of fighting is not enjoined. Arjuna had already been engaged in fighting. But overpowered by grief and delusion he abstained from fighting. It is only the removal of obstructive causes (pratibandha, viz., grief and delusion) that is here attempted by the Lord. Wherefore in the words 'do thou fight' the Lord issues here no new command (vidhi); He only refers to what is commonly known already. [^ms_2_18_3]
+
+[^ms_2_18_3]: That is to say, the Lord does not here mean that fighting is absolutely necessary. He has simply shewn that Arjuna had no reason to desist from the fighting in which he had engaged of himself.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1145,6 +1190,55 @@ These bodies of the embodied (Self) who is eternal, indestructible and unknowabl
 
 > यच्चेदमखिलं शरीर-जातं तत्-स्वभावत एव ध्रुवं विनाश्यतस् त्वयाऽत्रार्जुन युद्धं कर्तव्यम् एव भवति॥१८॥
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+नच शरीरनाशक्षणे शरीरान्तरोत्पत्तिसंभवः पूर्वशरीरस्य प्रतिबन्धकत्वात् । अवच्छेदकनाशेन तत्पूर्वमेव संस्कारस्य नाशाच्च । आत्मनिष्ठत्वपक्षे च स्थायिनि तत्र संस्कारस्य कल्पनात्तत्र हस्ताद्यवच्छेदकस्य तत्कारणसुखानुभवोपाध्यन्तःकरणशरीरादिनिमित्तकत्वाभ्युपगमात्, उपादानोपादेयभावनिमित्तकत्वास्वीकारात्तादृशावच्छेदकवृत्तिजातीयगुणस्यैवावच्छेदकनाशेन नाशाभ्युपगमात्, तत्रापि समवायिनाशेनेव वा नाशात्, हस्तादिनाशेऽपि न संस्कारनाशः । हस्ताद्यवयवतदवयवपरम्परायां संस्कारमभ्युपगम्य तत्परम्पराप्रविष्टस्य कस्यचित्प्रवेशं च खण्डशरीरे कथंचिदभ्युपगम्य तत्परम्परया तदभ्युपगमे तच्छरीरप्रविष्टभूतैर्विलक्षणशरीरान्तरारम्भेऽपि संस्कारानुवृत्तिप्रसंग इत्यादिकमपि बोध्यम् । अत्यन्तविलक्षणदेहेति । शरीरत्वव्याप्यतद्विजातिशून्यदेहेत्यर्थः । सा च जातिश्चैत्रात्वादिः प्रायेणामिव्यक्तैकप्रारब्धलकाश्रयतावच्छरीरवृत्तिः न तादृशे शरीरान्तरेऽस्ति, द्रव्यात्वादिर्न शरीरत्वव्याप्या, खस्वापि खव्याप्यत्वे शरीरत्ववारणायान्यत्वान्तरत्वद्विलादिवारणाय जातीयतुपात्तम् । ब्रूयादित्यनेन यावत्प्रत्यभिज्ञादित्यादिन्यायस्य बाधकाविषयविषयकत्वेन द्रव्यभेद नियतस्य परिमाणभेदस्य बाधकस्य सत्त्वेन प्रत्यभिज्ञाया नैक्यसाधकत्वमिति वस्तुस्थितिरिति सूचितम् । एकभोक्तृका इति । नचान्तःकरणभेदस्याभ्युपगमात् भोक्तृत्वस्यान्तःकरणावच्छिन्नस्यैव भोगसांकर्यवारणाय वक्तव्यतया भेद एवेति साध्याप्रसिद्धिरप्रयोजकत्वं चेति वाच्यम् ।
+
+यद्युभयोः परस्परव्याप्यव्यापकभाव एकस्य वैयर्थ्यमिति परमाणौ कालपरिच्छेदव्याप्यताभङ्गप्रदर्शनेन तत्परिहारोऽभिप्रेतः तदा पाकजरूपरसादितत्प्रागभावानां समनियतानां वैयर्थ्यं स्यात् । नच प्रामाणिकत्वान्न स्यादिति वाच्यम्, साम्नैयेऽपि हि तयोरपि प्रामाणिकत्वेनावैयर्थ्यात् । एवं सर्वं प्रमेयमित्याकारकजन्यज्ञानविषयत्वस्य सर्वदेशवृत्तेः कालपरिच्छिन्नतया कालपरिच्छिन्नस्य देशपरिच्छिन्नत्वनियमासंभव इति चेन्न । यत्कालतो देशतो वस्तुतो वा परिच्छिन्नं तदस्रदिति प्राचां कालपरिच्छिन्नलमुक्त्वा देशपरिच्छिन्नलस्य योक्तिः सा कालपरिच्छिन्नलस्य परमाणावसङ्ग्राहकलात्तत्संग्रहाय यदि देशपरिच्छिन्नलमुक्त्वा कालपरिच्छिन्नलस्योक्तिः स्यात्स्याद्वैयर्थ्यं तदुक्तेः तच्च नास्त्येव । एवं देशपरिच्छिन्नलस्याकाशायसंग्राहकत्वाद्द्वस्तुपरिच्छिन्नलस्योक्तिः । यदीयमेकस्य देशपरिच्छिन्नलस्य प्रागुभयोर्वा प्राक्स्यात् एकस्य द्वयोर्वा वैयर्थ्यं स्यान्नास्त्येव तत् । तथैव किंनोक्तमिति तु नोद्देश्यम् । त्रयाणामप्यसत्त्वप्रयोजकत्वस्य समानतया पक्षविशेषे कालपरिच्छेदस्यापि साधकत्वसंभवेन तदनुक्तौ हि न्यूनता स्यादित्यभिप्रायात् । पूर्वोक्तज्ञानविषयत्वस्य हि ज्ञानासमानकाल आकाशवत्कालपरिच्छिन्नत्वं ज्ञानसमानकालीनत्वे ज्ञानाभावकाले सर्वदेशे तस्याप्यभावेन देशपरिच्छिन्नत्वमपि पृथगुक्त इत्यस्य देशपरिच्छेदस्य कालपरिच्छेदव्याप्यतया तदुक्त्या तत्संग्राह्यसंग्रहस्यार्संभवेन गतार्थयितुमशक्य इत्यर्थः । तेन तयोरेकरूपत्वाभावेनैवोक्त्यसंभवेऽपि न क्षतिः । स्वगत इति ।
+
+तदपीष्यत इतिचेदेकस्यैकनिरूपितकरणत्वकर्तृत्वयोः करणत्वकर्मत्वयोर्वा विरोधात्कपातं प्रति स्वस्य निमित्तत्वासंभवाद्गुरुत्वान्तराभ्युपगमेऽनवस्थापातादिष्टपत्तेरयोगात् । तस्मान्न गुरुत्वं नापि च रूपादिकं पततीति गुरुत्ववत्समवायस्य पातहेतुत्वे गुरुरूपयोभयपतनमनिष्टमापतेत् । यदि पतनहेतावपि न पतेत्केनचित्प्रतिरुद्धमिति मन्तव्यम् । तदा तथासति यथा संयुक्तयोरेकस्य पातेऽपि हस्तादिसंबन्धरूपप्रतिबन्धकादपरस्यापतनेन ततो विश्लिष्य तत्रैवावस्थानं तथा गुरुत्वाश्रयपातेऽपि रूपादिकमपतत् समानेऽपि कारणे प्रतिबन्धकविशेषमहिम्ना कारणाद्विश्लिष्टं तत्रैवावतिष्ठेदित्युपलभेत रूपादिहीनं कारणम् । यदि पतेद्रूपादिकं क्रियावत्स्यात् । न पतति न तिष्ठतीति युक्तिविरुद्धं तस्माद्गुरुत्ववत्समवायो न पातहेतुरपि तु गुरुत्वसमवायो गुरुत्ववत्संयोगश्चेति गुरुत्वं पतनार्थमवयविन्यावश्यकं न ह्यत्र रूपादिपतनप्रसङ्गः कारणविरहात् पतनवारणाय प्रतिबन्धककल्पनार्च्च न कारणत्तेन विश्लेष्य तत्रैवावस्थापनमपितु कारणे तिष्ठदेव यन्न कारणं तत्र तद्गततयोपलभ्यत इति । अत्रेदमवधेयम् — द्रव्यरूपसमवायिकारणसापेक्षस्यैव गुरुत्वस्योक्तप्रत्यासत्त्या हेतुत्वं पतनं प्रति वाच्यम् । तथाचोक्तप्रत्यासत्त्या रूपादिषु गुरुत्वसद्भावेऽपि द्रव्यरूपकारणविरहादेव रूपपतनवारणसंभवात् ।
+
+तस्माद्विशेषणस्यैव भेदः संसर्गतया भासत इत्यभ्युपेयः ।
+
+सच न स्वाभिन्ने स्वस्य स्वाभाविकः संभवतीत्यौपाधिक एव वाच्यः । औपाधिकस्य च तस्यातिरिक्तस्य कल्पनापेक्षया क्लृप्तयोपाधिप्रतियोग्यनुयोगिकस्योपहितप्रतियोग्यनुयोगिकतया कल्पनस्य लाघवेनौचित्यात् । उपाध्योर्विद्यमानभेदस्योपहितप्रतियोगिकत्वेन विशेषणसंसर्गत्वस्य नानुषपत्तिः । नीलो घट इत्यत्र नीलत्वघटत्वयोरुपाथ्योर्भेदस्य विद्यमानत्वात्तस्य नीलप्रतियोगिकतया नीलसंसर्गतया भानसंभवः । घटो घट इत्यत्र घटत्वस्य स्वस्माद्वेदासंभवेनोपाभ्योर्भेदस्यैवाभावेनोपहितप्रतियोगिकतया कस्य संसर्गतया भानं स्यादिति तस्य तथा भाने व्यावहारिकत्वस्यापि प्रमात्वस्य न संभव इति । यच्च घटलोपहितयोरस्ति व्यक्तयोर्भेदः सच तत्तद्व्यक्तित्वावच्छिन्नप्रतियोगिकः प्रागभावादिवदनवच्छिन्नप्रतियोगिको वा स्वाभाविक एव नौपाधिक उपाध्योर्भदाभावादिति न घटत्वादिविशिष्टस्य स भवति संसर्गो नापि हि तादृशव्यक्तियद्यथागृहीतसामानाधिकरण्यप्रत्ययस्य प्रमात्वसंभवो ह्यामेदस्य बाधात् । द्रव्यत्वत्वघटत्वत्वविशिष्टयोरिव शुद्धयोरपि तयोर्भेदेन भाव्यमित्यस्यानुभवः ।
+
+६। ) एवं शरीरमध्येऽपि शारीरस्योत्क्रान्तिगत्यागतीर्दर्शयति श्रुतिः । तथाहि ‘चक्षुषो वा मूर्ध्नो वाऽन्येभ्यो वा शरीरदेशेभ्य’ इति (बृ० ४ ।
+
+शरीरसमकालोत्पत्तिकः शरीरसमकालविनाशी स चाभ्युपगन्तव्य इत्यभिप्रेत्याह- देहातिरिक्तोऽपीति । ननु शारीरस्य देहसमकालत्वे जातमात्रस्य स्तनपानप्रवृत्तिहासरोदनाधीनां कथमुपपत्तिः । नच स्वभावात्तदुपपत्तिरिति वाच्यम् । नहि भावस्य स्वभावात्कदाचिदपि भवति प्रत्युतिः । तथात्वे स्वभावलाभुपपत्तेः । तद्व्रालस्योक्तप्रवृत्त्यादिक्षभावत्वे सततप्रवृत्त्याद्यापत्तिहिं स्यात् । नच कादाचित्कप्रवृत्तिस्वभावत्वमेव तस्येति वाच्यम् । कादाचित्कत्वप्रयोजकस्य वक्तव्यत्वापत्तेः । नहि कारणानियमस्य कादाचित्कत्वमुपपद्यते । तादृशश्च स्यादेव न स्यादेव वा नतु कदाचित्त्यात् । कारणे च कल्पयितव्येऽन्यत्र प्रवृत्तौ कृतमिसि साधनताज्ञानं भयदुःखसुखज्ञानादिकं च कल्प्यम् । तादृशं च ज्ञानं स्तनपानगोचरमनुमितिरूपं भयतद्धेतुसुखदुःखायनुस्मृतिरूपं वा जातमात्रस्यासंभवि व्याप्तिग्रहास्तजन्मम्यसंभवात् । भयतद्वेलादिज्ञानस्यापीति जन्मान्तरानुभवजनितसंस्कारादेव तद्वाच्यमित्यनेकमवानुवर्तिस्वरूपमात्मनो वाच्यं नतु तत्तद्देहोत्पादविनाशानुविधाय्युत्पादविनाशं रूपमात्मनोऽभ्युपेयमित्यभिप्रायेण कश्चिद्वा सर्गादा च प्रलयाद्धर्तमानसत्पत्तिविनाशिनमात्मानं मन्यते तन्मतेनाह-सर्गाद्यकाल एवेत्यादि । इदं च वेदान्तयथाश्रुतार्थग्राहिणः कस्यचिन्मतम् ।
+
+तस्माच्छिद्राया अभावप्रत्ययालम्बनवृत्तिविशेषादिरूपाया हानइरेव् भेरीशब्दाज्जायते एवमनुभूयमानप्रबोधविषयाविषयकतारातरवाक्यादपि निद्राहानिरेव । प्रबोधस्तु भेरीशब्दाद्यतिरिक्तसामग्रीसंपत्त्या विलम्बेनैवेत्युपैयम् । नचोक्तप्रबोधसमर्थवाक्यस्थलेऽप्येवमुचितम् । तादृशवाक्यस्य तादृशबोधे कॢप्ता या शक्तिस्तस्याः प्रागुक्तोपधायकत्वमात्रकल्पनातोऽननुभूयमानजाग्रत्स्थलीयोत्पत्तिविनाशवद्वाक्योपस्थिलादिघटितसामग्रीकल्पनाया गौरवपराहतत्वात् । मेरीशब्दादिस्थले त्वन्यतादृशघटायतिजन्यशक्तिकल्पनापेक्षया दृष्टोक्तसामग्रीकल्पनाया एवोचितत्वात् । असत्पक्षे चादृष्टशक्तिकल्पनाया एवाभावादित्युक्तप्रबोधजनकवाक्यस्यैव दृष्टान्ततयाऽभिमतत्वेन सर्वसामञ्जस्यम् । विद्वांस्तं मोहान्त इति । तं स्वप्रकाशज्ञानरूपपमात्मानमित्यर्थः । वेशीत्यस्य भ्रमावरणचित्तादात्म्याश्रयं इत्यर्थः । द्वितीयेयं क्रियाविशेषणेऽभेदस्तदर्थः । विषयलस्य शुद्धात्मन्यसंभवात् । तथाले तस्य दृश्यत्वेन मिथ्यात्वापत्तेः भ्रमावरणचित्तादात्म्यस्यैव दृश्यत्वरूपत्वे भेदगर्भस्य तस्य खस्मिन्सत्त्वेन मिथ्यात्वापत्त्योगात् वृत्तेराकाराख्यस्य विषयत्वस्य तत्राभ्युपगमसंभवेऽपि वेदनस्य तद्रूपलोतद्यसंभवात् । तत्तिलुप्रत्ययेनोक्तस्य मोहहानेरविद्यानिवृत्तेस्तत्प्रयोजकत्वस्यासंभवात् तस्या एव तत्प्रयोजकत्वात् । उक्तप्रयोजकत्वस्य ज्ञानाननाशेप्रति स्वरूपसंबन्धविशेषरूपत्वं तद्वृत्यधिकरणक्षणस्याविद्यातन्प्रयुक्ताधिकरणक्षणपूर्वत्वाभावनियमरूपत्वं वेत्यन्यदेतत् ।
+
+तत्रापि क्षणिकान्वशब्दस्य खनाशकत्वानुपगमात् । वृत्त्यविद्ययोः सह नाशे हृल्लेखादिनोक्तस्य रोगनाशोत्तरकालिकौषधनाशस्य दृष्टान्तत्वासङ्गतेश्च । तस्माद्विरोधिमृत्तिसामग्न्या अविद्यानाश उपादानभूताविद्यानाशाद्वृत्तिनाश इत्येवाभ्युपेयमित्यगत्याऽविद्यानाशवृत्तिनाशयोरेकमात्रक्षणेनाप्यव्यवहितयोस्तत्पत्त्योर्दुर्ग्राह्यक्रमतया समानकालत्वमुपचर्यतीतीक्षणेयं सूची यत्समं शतपत्रपत्रशतं भिनत्तीतिवत् साविद्यया सार्धनश्यतीति प्रयोगः कृत इत्यस्योपेयत्वात् । तादृशस्थलेऽन्यत्र सहभावस्यैककालोत्पत्तिकत्वरूपत्वेऽपि समानकालमात्रविवक्षया वा यथाकथंचिद्रत्र तस्योपपादत्वात् दृष्टान्तवाक्यस्य पक्षद्वयेऽपि सर्वथा सामञ्जस्यविरहात् । सहनाशपक्षे स्वस्य खनाशकत्वाभ्युपगमेन समानकर्तृकत्वसंभवेऽपि पौर्वापर्यस्यात्रापक्षे समानकर्तृकत्वस्यासंभवेनैकमात्रपरित्यागेन हृल्लेखस्यामुद्यता एवोपेयत्वात् । एवं चाविद्याघातिन इत्यस्याविद्यानाशनकादिति मुख्य एवार्थोऽभ्युपगतो भवत्युपक्रमबलेन तन्मुख्यघथैलस्यैव कदाचिद्घटादीनां भ्रमात्मकप्रत्ययेऽपि प्रमायास्तत्सिद्धिरूपायाः सत्त्वेन कल्पनयैव सिद्धत्वविरहेण नहि तेषां कल्पितत्वम् । नच न भ्रमादर्थसिद्धिरित्यस्य विरोध इति वाच्यम् । न भ्रमेणार्थपारमार्थिकसत्त्वस्य गोचरीकरणमित्यत्र तात्पर्येण विरोधाभावात् । नच प्रत्यक्षस्य सत्त्वावगाहित्वे स्वाभाविकतदवगाहित्वमेवास्तु बलवता तेन तद्विषयमिथ्यात्वग्राहकस्यागमस्यैव बाधः किं न स्यादिति वाच्यम् ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+मृगतृष्णिकोदकादौ सद्बुद्धिरनुवृत्ता प्रमाणनिरूपणान्ते विच्छिद्यते, स तस्याअन्तः । तथा अन्तवन्तः । स्वप्नमायादेहादिवच्च अन्तवन्तः (असन्तः) इत्युक्ताः । तत्त्वज्ञानिभिरितिशेषः । यस्मादेवं नित्योज्विक्रियश्चात्मा, ‘सन्’ इति न शोकस्थानम् । तस्य देहा असन्त इति तेऽपि न शोकस्थानम् । मात्रास्पर्शाश्च सोढव्या एवेति तेऽपि न शोकस्थानमिति । तस्माद् भारत हे भरतवंशोद्भवार्जुन, भरतवंशोद्भवत्वेनापि शोकमोहयोरनौचित्यं सूचितम् । युध्यस्व, युद्धादुपरमं मा कार्षीः । अत्र भाष्ये “नह्यत्र” युद्धकर्त्तव्यता विधीयते । युद्धे प्रवृत्त एव ह्यसौ शोकमोहप्रतिबद्धस्तूष्णीम् आस्ते । तस्य कर्त्तव्यप्रतिबन्धापनयनमात्रं भगवता क्रियते । तस्माद् ऽयुध्यस्वऽ इत्यनुवादमात्रं न विधिः” इत्युक्तम् । ‘एतेन आत्मनो नित्यत्वादिस्यरूपम् उपपाद्य युद्धकर्त्तव्यत्वविधानाद, मोक्षं प्रति ज्ञानकर्मसमुच्चयस्य साधकत्वं प्रतिभाति’ इत्यपास्तम् । केवलस्य ब्रह्मसाक्षात्कारमात्रस्यैव साक्षान्मोक्षसाधकत्वात् । ‘तमेव विदित्वाऽतिमृत्युमेति नान्यः पन्था विद्यतेऽयनाय’ (श्वे.) इत्यादिश्रुत्या ब्रह्मसाक्षात्कारमात्रस्य मोक्षं प्रति साधकत्वस्य निर्णयात् । ग्रन्थान्ते विस्तरेणैतद् निरूपयिष्यते । अस्य गीताशास्त्रस्य च तत्रैव तात्पर्यमिति तत्रैव वर्णयिष्यते विस्तरेणेत्यवधेयम् ।  
+अवतरणम् —उपनिषच्छास्त्रमिव शोकमोहादिसंसारकारणनिवृत्त्यर्थमिदं गीताशास्त्रमपि विद्यते । न कर्मकाण्डशास्त्रवत् प्रवर्त्तकमस्ति । इत्यस्यार्थस्यैकदेशानुमत्या साक्षिभूते कठोपनिषदन्तर्गते द्वे ऋचौ इह आनिनाय भगवान् । तत्र ‘अहमेषां भीष्मादीनां हन्ता’ ‘एते भीष्मादयो मया हन्यन्ते’ इत्यर्जुनस्य बुद्धेमृषात्वं बोधयितुं तावत् प्रथमाम् ऋचमुदाहरति भगवान्— एनमिति ।  
+व्याख्या—यः पुरुषः, एनं देहिनम् आत्मानम्, ‘देहिनः’ ‘शरीरिणः’ इत्येवं पूर्वत्र प्रकृतम्, हन्तारम् हननक्रियायाः कर्त्तारं ‘हन्ताऽहम्’ इति वेत्ति जानाति । यश्च अन्यो जनः, एनम् आत्मानम् हतम् देहहनने ‘हतोऽहम्’ इति हननक्रियायाः कर्मभूतम्, मन्यते जानाति । तौ आत्मनि हननकर्तृत्वकर्मत्वाऽऽरोपिणौ, उभौ द्वावपि, न विजानीतः न विवेकेन अहंप्रत्यय-, विषयम् आत्मानं जानीतः । देहे स्थूले सूक्ष्मे वा हन्तरि सति ‘हन्ताऽहम्’ इति,
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इमे देहा अन्तवन्त इति प्रथमं संबन्धः । इमेऽन्तवन्त इति प्रत्यक्षनिर्देशः । तथा च देहानां विनाशिस्वभावत्वं प्रत्यक्षेणैव सिद्धमिति न तन्नित्यत्वशङ्कावकाश इत्यर्थः । ननु देहानामिव देहिनोऽपि नाशः प्रत्यक्षेणैव सिद्धः देवदत्तो नष्ट इति प्रतीतेः, ततश्चात्मनोऽपि नित्यत्वं न स्यादित्याशङ्क्य, देहतादात्म्याध्यासापन्नस्यात्मनो देहात्पृथगनुपलब्ध्या देहनाशातिरेकेण देहिनाशस्य प्रत्यक्षत्वमसिद्धमिति नात्मनित्यत्वहानिः । तथा च श्रुतिः— ऽजीवापेतं वाव शरीरं म्रियते न जीवो म्रियतेऽ इतीयेतत् ऽदेहिनोऽस्मिन्यथा देहेऽ इत्यत्र प्रतिपादितं स्मारयति— नित्यस्येति । नित्यस्य देहिन आत्मनः संबन्धिन इमे देहा अन्तवन्त इति श्रुत्योक्ता इति योजना । श्रुत्यनुग्राहकं तर्कं दर्शयति— अनाश्रिनोऽप्रमेयस्येति । अधिष्ठानतत्त्वज्ञाननिवर्त्यस्य अपरिच्छिन्नस्य चेत्यर्थः । अनेन ऽयद्यनित्य आत्मा स्यादधिष्ठानतत्त्वज्ञाननिवर्त्यत्रिविधपरिच्छेदयोगी च स्यात्ऽ इति तर्को दर्शितः । अत्र च देहा इति बहुवचनात् शरीरेण इत्येकवचनाच्च प्रतिशरीरमात्मभेद इति मतं निरस्तम् । मधुसूदनस्तस्वत्यस्तु— ऽदेहा इति बहुवचनात्स्थूलसूक्ष्मकारणरूपाः पञ्चकोशात्मकाः सर्वेऽप्यत्र देहा गृह्यन्ते; ते च सर्वेऽप्येकस्यैव देहिनो देहाःऽ इति व्याचक्ष्युः । तच्चिन्त्यम् । भीष्मादिदेहनाशनिमित्तकार्जुनीयशोकनिरासार्थेऽस्मिञ्श्लोके अर्जुनविनाश्यत्वेन प्रसक्तानां भीष्मादिस्थूलदेहरूपान्नमयकोशानामेव ग्रहणमुचितम्;
+
+न तु यावन्मोक्षमनपायितया युद्धाविनाश्यानां तदीयसूक्ष्मदेहरूपाणां प्राणमयमनोमयविज्ञानमयकोशानां तदीयकारणदेहरूपस्यानन्दमयकोशस्य वा ग्रहणम्, तेषामविनाशित्वेनार्जुनस्य तन्नाशप्रयुक्तशोकाप्रसक्तेः । न चायं श्लोको न भीष्मादिदेहशोकनिरासार्थः किं तु ऽनासतो विद्यते भावःऽ इत्येतद्विवरणार्थं इति वाच्यम्; तथा सति ऽनासतःऽ इति श्लोकप्रथमपादविवरणरूपस्यास्य श्लोकस्य तच्छ्लोकीयद्वितीयपादविवरणरूपात् ऽअविनाशि तुऽ इति श्लोकात्पूर्वभावित्वौचित्येन तदनन्तरभावित्वानुपपत्तेः; कथंचित्तदुपपत्तावपि ऽनासतो विद्यते भावःऽ इत्यत्र ऽअसतः त्रिविधपरिच्छेदवतः कृत्स्नस्यापि प्रपञ्चस्य भावः सत्ता न विद्यतेऽ इत्येवं भवद्विर्व्याख्यातस्यार्थस्यास्मिञ्श्लोकेऽनुपलम्भेन अस्य तद्विवरणरूपत्वायोगाच्च । न चात्र अन्तवच्छन्दस्त्रिविधपरिच्छेदवद्वाचीत्यसच्छन्दविवरणरूपत्वं कल्पयितुं शक्यम्; नित्यस्य शरीरिणः अन्तवन्तो देहा इति नित्यशब्दप्रतिद्वन्द्विनः अन्तवच्छब्दस्य कालपरिच्छेदरूपनाशमात्रवाचित्वात्। न च नित्यशब्दोऽपि त्रिविधपरिच्छेदराहित्यवाचीति युक्तम्; अविनाशवाचित्वेनैव तस्य प्रसिद्धेः, ऽआकाशवत्सर्वगतश्च नित्यःऽ ऽनित्यं विभुं सर्वगतं सुसूक्ष्मम्ऽ इत्यादिषु सर्वगतपदवैयर्थ्यापाताच्च । भाष्याभिप्रायस्तु प्रागेवोक्त इत्यास्तां तावत्। एवं भीष्मादिदेहनिमित्तकः शोक इति पक्षे किं तेषां देहा इदानीमनिहन्यमाना नित्या एव स्युरित्याशयः किं वा स्वतो नश्वरा अपि ते मत्तो न नश्येयुरितीति विकल्प्य आद्यो निरस्तः । इदानीं द्वितीयं निराह— तस्माद्युध्यस्वेति ।
+
+हे भारत भरतवंशप्रसूत, तस्मात् भरतवंश्यत्वेन महाक्षत्रियत्वात् क्षत्रियं प्रति च युद्धस्य विहितत्वात् युध्यस्व अग्नीषोमीयालम्भमिव विहितं शत्रुविशसनरूपं युद्धं कुरुष्व । मन्निमित्तमेते नश्यन्तीति युद्धप्रतिबन्धकं मोहं शोकं च मा कार्षीरित्यर्थः । न ह्यत्र युद्धं विधीयते सामान्यशास्त्रादेव तस्य प्राप्तेरित्युपोद्घातप्रकरणे प्रपञ्चितत्वादिति । स्यादेतत् । यदि देहातिरिक्त आत्मा सिध्येत् तदेवेदं युज्यते देहनिमित्त आत्मनिमित्तो वा शोको न संभवतीति । तदेवासिद्धं मानाभावात् । तथा हि— न तावदेहातिरिक्त आत्मनि प्रत्यक्षं प्रमाणम् ; गौरोऽहं कृशोऽहं गच्छामीत्यादिप्रत्यक्षेण देहस्यैवाहमर्थात्मरूपत्वेनानुभूयमानतया तद्विन्नस्यात्मनः प्रत्यक्षत्वासिद्धेः । न चेदं प्रत्यक्षं देहात्मैक्याध्यासनिबन्धनमिति युक्तम् ; अध्यासत्वकल्पनस्य देहातिरिक्तात्मसिद्ध्यधीनत्वेनान्योन्याश्रयात् । न च मम देहो गौर इति देहात्मभेदप्रत्यक्षदर्शनाद्गौरोऽहमित्यस्य गौणात्मभेदविषयत्वमिति युक्तम् ; देहभिन्नास्मदर्थानुपलम्भेन कीदृशस्य तवेति प्रश्ने कृशस्य मम देहो गौर इत्यस्मदर्थविवरणदर्शनेन च मम देह इत्यस्यैव ममात्मेतिवद्गौणभेदविषयत्वौचित्यात् । नापि योऽहं बाल्ये पितरावन्वभूवं सोऽहं वार्धके प्रणष्टूननुभवामीति बालवृद्धदेहभेदेऽप्यात्मैक्यानुसंधानरूपं प्रत्यक्षं देहात्मभेदे मानम् ;
+
+ऽदेहिनोऽस्मिन्यथा देहेऽ इति श्लोके बाल्यजरास्थले तत्तदवस्थाभेदमात्रं न तु देहभेद इति प्रतिपादितत्वेन योऽहं बाल्ये पुष्टः पितरावन्वभूवं सोऽहं वार्धके कृशः प्रणप्तृनन्वभवामीति पुष्टत्वकृशत्वधर्मिनिष्ठतयैव पितृप्रणप्तृनुभवितृविषयाभेदप्रत्यभिज्ञानदर्शनेन च ततोऽपि देहात्मभेदासिद्धेः। नापि योऽहं स्वप्ने व्याघ्रदेहः सोऽहमिदानीं मनुष्यदेह इति व्याघ्रनरदेहभेदानुसंधानपूर्वकं स एवाहमिति प्रत्यभिज्ञाप्रत्यक्षं देहात्मभेदे मानम्; योऽहं स्वप्ने शुककात्मा भूत्वा मुक्त आसं सोऽहमिदानीं देवदत्तात्मा बद्धोऽस्मीति बन्धमोक्षान्वयिस्वरूपभेदानुसंधानपूर्वकं सोऽहमिति प्रत्यभिज्ञानेन बद्धमुक्तस्वरूपादप्यन्य एवाहमर्थ इत्यापातात्। अस्तु इष्टापत्तिः, सिद्धान्तेऽहमर्थस्यात्मातिरिक्तत्वादिति चेत्; एवं तर्हि योऽहं व्याघ्रदेह इति प्रत्यभिज्ञयापि देहाहमर्थभेद एव सिद्ध इति ततो देहात्मभेदासिद्धिप्रसङ्गः। यद्युच्येत समानसत्ताकयोरेव पदार्थयोर्व्यावृत्त्यनुसंधानस्थले यस्यानुवृत्तिप्रत्यभिज्ञा तस्य ताभ्यां भेदत्वया सिध्यति, स्वप्नानुभूतश्च शुकात्मा न देवदत्तात्मसमानसत्ताक इति न तद्वदोऽहमर्थस्येति; तर्हि स्वप्नदृष्टव्याघ्रदेहोऽपि न मनुष्यदेहसमसत्ताक इति न ताभ्यामप्यहमर्थभेद इति तुल्यम्। नापि योगिकृतकायव्यूहस्थले देहभेदानुसंधानपूर्वकं स एवाहमिति तदीयप्रत्यक्षं देहात्मभेदे मानम्;
+
+एकस्यैवैन्द्रजालिकस्य गजाश्वरथपदातिकायव्यूहेन युद्धप्रतियुद्धस्थले योधप्रतियोधस्वरूपभेदानुसंधानपूर्वकस्य स एवाहमिति तदीयप्रत्यक्षस्येव अस्यापि लीलामात्रविषयकतया वस्तुतत्त्वव्यवस्थापकत्वाभावात्, अन्यया तत्रापि विलक्षणज्ञानेनेच्छाप्रयत्नकयोधप्रतियोधस्वरूपदैन्द्रजालिकाहमर्थस्य भेदप्रसङ्गात् । तत्रैकस्यैवाहमर्थस्येन्द्रजालमहिम्ना विरुद्धस्वरूपप्रदर्शनमात्रमिति चेत्, योगिस्थलेऽप्येकस्यैव योगिशरीररूपस्यात्मनो योगमहिम्ना कायव्यूहप्रदर्शनमात्रमित्यस्तु । तस्मान्न प्रत्यक्षं देहात्मभेदे प्रमाणम् । नापि ऽदेहोऽनात्मा बाह्येन्द्रियग्राह्यत्वाज्जडत्वाद्वा घटवत्ऽ इत्यनुमानम्; ऽअहमर्थोऽनात्मा अन्तरिन्द्रियग्राह्यत्वाद्दुःखवत्ऽ इत्यनुमानस्येवाद्यस्याप्रयोजकत्वात्, ऽगौरोऽहं जानामिऽ इति देहस्यैव ज्ञातृत्वानुभवेन द्वितीयस्यासिद्धेश्च । नापि ऽजीवापेतं वाव शरीरं म्रियते न जीवो म्रियतेऽ इत्याद्या श्रुतिस्तद्भेदे मानम्; ऽब्राह्मणो न हन्तव्यःऽ इति ब्रह्महत्यानिषेधेन अश्वमेधादिरूपतत्प्रायश्चित्तविधानेन च श्रुत्यैवात्मनाशस्य प्रदर्शनेन ऽजीवापेतम्ऽ इति तदनाशश्रुतेरात्मविद्याप्रशंसार्थवादमात्ररूपत्वात् । न ह्यात्मनाशाभावे ऽन हन्तव्यःऽ इति तन्निषेधो हननिमित्तकप्रायश्चित्तविधिर्वा युज्यते, अप्रसक्तप्रतिषेधस्यानिमित्तकप्रायश्चित्तस्य चायोगात् । न च ऽन हन्तव्यःऽ इति श्रुतिर्देहात्मैक्याध्यासप्रसञ्जितात्मनाशनिषेधपरेति न दोष इति वाच्यम्; अद्यापि देहातिरिक्तात्मासिद्धेरन्योन्याश्रयात् । एवम् ऽयतो वा इमानि भूतानिऽ इत्यादिश्रुतिर्भूतशब्दवाच्यजीवबृन्दगतजन्मस्थितिनाशं ब्रह्मलक्षणत्वेन वदन्ती जीवानां नाशमेवावेदयति ।
+
+भूतशब्दो ह्यत्र जीववाची, ऽयेन जातानि जीवन्तिऽ इति वाक्यशेषात् ऽन हिंस्यात्सर्वा भूतानिऽ इत्यादिदर्शनाच्च । एवम् ऽवैश्वानरं द्वादशकपालं निर्वपेत्पुत्रे जातेऽ इत्यादिकं जीवोत्पत्तिश्रुतिवाक्यमप्युदाहार्यम् । न च जीवस्योत्पत्तिविनाशाभ्युपगमे कृतहानाकृताभ्यागमप्रसङ्ग इति वाच्यम्; सिद्धान्तेऽपि ब्राह्मणत्वक्षत्रियत्वादे देहधर्मत्वोपगमेन ऽब्राह्मणो बृहस्पतिसवेन यजेतऽ ऽराजा राजसूयेन यजेतऽ इत्यादिषु ब्राह्मण्याद्याश्रयाणां भूतानां जन्मविनाशिनां देह नामेव कर्तृत्वप्राप्त्या कृतहानाकृताभ्यागमप्रसङ्गस्यानिवार्यत्वात्। तत्र देहधर्मस्यापि ब्राह्मण्यादेरात्मन्यारोपेण कर्तृभोक्तृभेदाभोक्तृदोष इति चेत्; एवं तर्हि देहात्मवादेऽप्यन्यगतकर्तृत्वस्यान्यत्रारोपसंभवान्नोक्तदोष इति कुतो न समर्थनीयम्? न च आत्मनो जन्मनाशोपगमे जातमात्रस्य स्तन्यपानादौ प्रवृत्तिर्न स्यात्, तद्धेतोः ऽइदं स्तन्यपानमिष्टसाधनं स्तन्यपानत्वात् प्राग्भवीयस्तन्यपानवत्ऽ इत्यनुमितेर्जन्मान्तरीयस्तन्यपानगतेष्टसाधनत्वव्याप्तिस्मरणाधीनत्वेन पौर्वदैहिकात्मावस्थानं विना तदनुपपत्तेः इति वाच्यम्, एवमपि पक्षत्वेनाभिमतस्तन्यपानोपस्थितिरचिन्त्याद्भुतपरमेश्वरसंकल्पशक्तिमहिम्नावेत्यवश्यवाच्यत्वेन जातमात्रप्रवृत्तेरपि तत एवोपपत्त्या, इष्टसाधनत्वानुमितेरनपेक्षितत्वेन तद्धेतुव्याप्तिस्मरणार्थात्मावस्थानासिद्धेः। तत्राहैष्टमहिम्नैव पक्षोपस्थितिश्चेत्, तेनैव प्रवृत्तेरपि सिद्धेरनुमितिवैयर्थ्यतादवस्यम्। न चादृष्टाधारत्वेनैव जन्मान्तरीयात्मस्थितिरिति वाच्यम्;
+
+अदृष्टकारणत्ववादिनापि पारमेश्वरशक्तिकारणत्वस्योपेतत्वेन तत एव प्रवृत्तिसंभवे देहातिरिक्तनित्यात्मसिद्ध्यधीनस्यादृष्टस्यानुपेयत्वात्। तस्मान्नास्ति देहात्मभेदे प्रमाणम्। देहात्मवादे तु ऽगौरोऽहम्ऽ इत्यादिप्रत्यक्षं ब्रह्महत्यानिषेधतत्प्रायश्चित्तशास्त्रम् ऽयतो वा इमानिऽ इत्यादिपूर्वोदाहृतवाक्यजातं च प्रमाणम्। अतो देहातिरिक्तात्मासिद्धेः देहनिमित्त आत्मनिमित्तो वा शोक इति विकल्योऽनुपपन्न इति तामिमां चार्वाकस्य तच्छायापन्नवैदिकतटस्थस्य च शङ्कामाशङ्क्य तत्परिहाराय कठवल्ल्युपनिषद्गतं मन्त्रयुग्ममानिनाय भगवान्वासुदेवः॥
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+नित्यस्य सर्वदैकरूपस्य शरीरिणः शरीरं अस्यास्तीति शरीरी तस्य शरीरिणः देहाभिमानिनः जीवस्य इमे सुखदुःखादिधर्मकाः देहाः तत्त्वदर्शिभिः तत्त्वज्ञैः उक्ताः आत्मनः विनाशो नास्ति सुखदुःखादिसंबंधः नैव तस्मात् मोहजं शोकं त्यक्त्वा युध्यस्व धर्मं मा त्याक्षीः । कथंभूतस्य शरीरिणः । अनाशिनः नाशो यस्यास्तीति नाशी न नाशी अनाशी तस्य नाशरहितस्य । पुनः कथंभूतस्य शरीरिणः । अप्रमेयस्य अपरिच्छिन्नस्य । कथंभूताः देहाः । अंतवंतः अंतः नाशः विद्यते येषां ते अंतवंतः ।
 </details>
 </details>
 
@@ -1155,71 +1249,131 @@ These bodies of the embodied (Self) who is eternal, indestructible and unknowabl
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥2.18॥ भवतु देहस्यापि कस्यचिन्नित्यत्वमिति नेत्याह अन्तवन्त इति। अस्तु
-तर्हि दर्पणनाशात् प्रतिबिम्बनाशवदात्मनाश इत्यत आह नित्यस्य शरीरिण इति।
-ईश्वरव्यावृत्तये। न च नैमित्तिकनाश इत्याह अनाशिन इति। कुतः
-अप्रमेयेश्वरसरूपत्वात्। नह्युपाधिबिम्बसन्निध्यनासे प्रतिबिम्बनाशः सति च
-प्रदर्शके। स्वयमेवात्र प्रदर्शकः चित्त्वात् नित्यश्चोपाधिः
-कश्चिदस्ति। प्रतिपत्तौ विमोक्षस्य नित्योपाध्या स्वरूपया। चिद्रूपया युतो
-जीवः केशवप्रतिबिम्बकः इति भगवद्वचनात्।
+॥2.18॥ भवतु देहस्यापि कस्यचिन्नित्यत्वमिति नेत्याह अन्तवन्त इति। अस्तु तर्हि दर्पणनाशात् प्रतिबिम्बनाशवदात्मनाश इत्यत आह नित्यस्य शरीरिण इति। ईश्वरव्यावृत्तये। न च नैमित्तिकनाश इत्याह अनाशिन इति। कुतः अप्रमेयेश्वरसरूपत्वात्। नह्युपाधिबिम्बसन्निध्यनासे प्रतिबिम्बनाशः सति च प्रदर्शके। स्वयमेवात्र प्रदर्शकः चित्त्वात् नित्यश्चोपाधिः कश्चिदस्ति। प्रतिपत्तौ विमोक्षस्य नित्योपाध्या स्वरूपया। चिद्रूपया युतो जीवः केशवप्रतिबिम्बकः इति भगवद्वचनात्।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥2.18॥ देहानामन्तवत्त्वं प्रागुक्तं किमथमुच्यत इत्यत आह **भव**त्विति।
-आत्मनित्यत्वानुमानस्य प्रतिपक्षं वक्तुं स्वाभिप्रेतस्य हेतोः
-सिद्धान्तिनाप्यभ्युपगतत्वं दृढीकुर्वता पूर्वपक्षिणा देहस्यापि
-कस्यचिन्नित्यत्वं भवतु किमिति पृष्टे (सति) नेत्याहेत्यर्थः।
-सिद्धार्थतापरिहाराय **कस्यचि**दित्युक्तम्। नन्वतिप्रसङ्गोऽयं कस्मान्न
-भवतिकस्यचिदिति विशेषणवैयर्थ्यप्रसङ्गात्। नित्यस्येत्यात्मनित्यत्वं पुनः
-कस्मादुच्यत इत्यत आह **अस्त्वि**ति। एवं देहानित्यत्वं सिद्धान्तिनोऽपि
-सिद्धं कृत्वा तर्हि प्रतिबिम्बस्यात्मन उपाधेर्देहस्य नाशान्नाशोऽस्तु
-दर्पणनाशान्मुखप्रतिबिम्बस्येवेति पूर्वपक्षिणा प्रतिपक्षेऽभिहिते
-तत्प्रतिषेधायेदमाहेत्यर्थः। अनेन तथाऽप्यात्मा नित्य इति वाक्यवृत्तिः
-सूचिता। अनुवादे प्रयोजनाभावात् ये देहा अनित्या न तेषामुपाधित्वम्
-यस्योपाधित्वं नासावनित्य इति भावः। तदिदमुक्तं इमे इति। व्यक्तीकरिष्यते
-चैतत्। ननु शरीरिणो देहा इति व्यर्थम् अशरीरस्य देहाभावादित्यत आह
-**शरीरिण** इति। नित्यस्य देहा अन्तवन्त इत्युच्यमाने
-ईश्वरदेहस्याप्यन्तवत्त्वं प्रसज्यते तद्व्यावृत्त्यर्थं **शरीरिणः** इति
-विशेषणम्। जन्तुजन्युशरीरिणः अमरे 1।4।30  
+॥2.18॥ देहानामन्तवत्त्वं प्रागुक्तं किमथमुच्यत इत्यत आह **भव**त्विति। आत्मनित्यत्वानुमानस्य प्रतिपक्षं वक्तुं स्वाभिप्रेतस्य हेतोः सिद्धान्तिनाप्यभ्युपगतत्वं दृढीकुर्वता पूर्वपक्षिणा देहस्यापि कस्यचिन्नित्यत्वं भवतु किमिति पृष्टे (सति) नेत्याहेत्यर्थः। सिद्धार्थतापरिहाराय **कस्यचि**दित्युक्तम्। नन्वतिप्रसङ्गोऽयं कस्मान्न भवतिकस्यचिदिति विशेषणवैयर्थ्यप्रसङ्गात्। नित्यस्येत्यात्मनित्यत्वं पुनः कस्मादुच्यत इत्यत आह **अस्त्वि**ति। एवं देहानित्यत्वं सिद्धान्तिनोऽपि सिद्धं कृत्वा तर्हि प्रतिबिम्बस्यात्मन उपाधेर्देहस्य नाशान्नाशोऽस्तु दर्पणनाशान्मुखप्रतिबिम्बस्येवेति पूर्वपक्षिणा प्रतिपक्षेऽभिहिते तत्प्रतिषेधायेदमाहेत्यर्थः। अनेन तथाऽप्यात्मा नित्य इति वाक्यवृत्तिः सूचिता। अनुवादे प्रयोजनाभावात् ये देहा अनित्या न तेषामुपाधित्वम् यस्योपाधित्वं नासावनित्य इति भावः। तदिदमुक्तं इमे इति। व्यक्तीकरिष्यते चैतत्। ननु शरीरिणो देहा इति व्यर्थम् अशरीरस्य देहाभावादित्यत आह **शरीरिण** इति। नित्यस्य देहा अन्तवन्त इत्युच्यमाने ईश्वरदेहस्याप्यन्तवत्त्वं प्रसज्यते तद्व्यावृत्त्यर्थं **शरीरिणः** इति विशेषणम्। जन्तुजन्युशरीरिणः अमरे 1।4।30  
   
-इत्यभिधानाच्छरीरिशब्दस्य जीवे प्रसिद्धेः। तथापिअनाशिनः इति
-पुनरुक्तिरिति। अत्र केचित्तत्परिहारायविनाशिनः इति पाठान्तरं कुर्वन्ति
-तदसत्अन्तवन्तः इत्यनेन पुनरुक्तितादवस्थ्यात्। कथञ्चित्समाधानेऽन्यत्रापि
-तत्समम्। किमन्यथापाठेनेत्याशयवानाह **नचे**ति। उपाधिनाशेन नाशाभावेऽपि
-उपाधिबिम्बसन्निधिनाशान्निमित्तात्प्रतिबिम्बस्यात्मनो नाशो भविष्यति। न
-चासिद्धिः शङ्क्या। परिच्छिन्नस्यैव प्रतिबिम्बसम्भवेन
-सन्निधिनाशध्रौव्यादिति पुनः प्रतिपक्षिते तत्प्रतिषेधायेदमिति भावः।
-अप्रमेयस्येत्येतदसम्भवि विशेषणम्। व्यर्थं चेत्यतस्तन्निवर्त्यामाशङ्कां
-दर्शयित्वा व्याचष्टे  **कुत** इति। न हि प्रतिपक्षो वाङ्मात्रेण
-निषेद्धुं शक्यत इति भावः। अप्रमेयेत्यनेन प्रतिपक्षहेतोरसिद्धिमाचष्टे।
-नायमात्मा घटादेः कस्यचित्प्रतिबिम्बः किन्त्वीश्वरस्य। स चाप्रमेयः सर्वगत
-इति कथं तस्योपाधिसन्निधिनाश इति। ननु कथमिदं लभ्यते अतद्भावे
-सामानाधिकरण्यं सारूप्यं गमयतीति प्रसिद्धमेव न च सर्वगतस्य
-प्रतिबिम्बासम्भवः तदधीनसारूप्यस्य प्रतिबिम्बत्वात् तदिदमुक्तं
-सरूपत्वादिति।  
-ननु वक्तव्यं सर्वमुक्त्वोपसंहारः क्रियते तत्किमात्मनित्यत्वविषये
-सर्वशङ्कोद्धारो जातो येनतस्माद्युद्ध्यस्व इत्युपसंह्रियत इत्यतो जात
-इत्याह **नही**ति। उपाधिबिम्बसन्निध्यनाशे प्रदर्शके आदर्शे उपाधौ बिम्बे
-चाविनष्टे सति प्रतिबिम्बनाशो न ह्यस्ति उपपादितश्चात्र त्रयस्यानाश इति
-भावः। ननु विनाशिनां देहानामप्यनुपाधिकत्वात्कोऽत्रोपाधिरित्यत आह
-**स्वयमि**ति। उपाध्युपाधिमद्भावो विशेषबलेनेति भावः। लोकेऽदृष्टमिदं
-कथमङ्गीकार्यमित्यत आह **चित्त्वादि**ति।
-जडेष्वयावद्वस्तुभावित्वात्सर्वत्र भेदाभेदौ। चित्स्वरूपे तु
-यावद्वस्तुभावित्वादभेद एवेति भावः। स्वस्यैवोपाधित्वे
-मुक्तावात्मनिवृत्तिः स्यात्। उपाधिनिवृत्तिलक्षणत्वान्मुक्तेरित्यत आह
-**नित्य** इति। द्विविध उपाधिरात्मनः नित्योऽनित्यश्च तत्र
-नित्यस्यावस्थानं अन्यस्य निवृत्तिर्मुक्ताविति कुत एतदित्यत आह
-**प्रतिपत्ता**विति। प्राप्तौ सत्यां कुतस्तिष्ठतीति शेषः। ननूपाध्येति
-कथं किप्रत्ययान्तस्य पुल्लिङ्गतानियमात्। तर्हि इषुधिर्द्वयोः कथम्।
-प्रयोगदर्शनादपवादः। यथाहलिङ्गशेषविधिर्व्यापी विशेषैर्यद्यबाधितः इति। समं
-प्रकृतेऽपि। स्व आत्मा रूपं यस्याः सा स्वरूपा। चिद्रूपत्वात् स्वरूपत्वं
-स्वरूपत्वान्नित्यत्वम्।
+इत्यभिधानाच्छरीरिशब्दस्य जीवे प्रसिद्धेः। तथापिअनाशिनः इति पुनरुक्तिरिति। अत्र केचित्तत्परिहारायविनाशिनः इति पाठान्तरं कुर्वन्ति तदसत्अन्तवन्तः इत्यनेन पुनरुक्तितादवस्थ्यात्। कथञ्चित्समाधानेऽन्यत्रापि तत्समम्। किमन्यथापाठेनेत्याशयवानाह **नचे**ति। उपाधिनाशेन नाशाभावेऽपि उपाधिबिम्बसन्निधिनाशान्निमित्तात्प्रतिबिम्बस्यात्मनो नाशो भविष्यति। न चासिद्धिः शङ्क्या। परिच्छिन्नस्यैव प्रतिबिम्बसम्भवेन सन्निधिनाशध्रौव्यादिति पुनः प्रतिपक्षिते तत्प्रतिषेधायेदमिति भावः। अप्रमेयस्येत्येतदसम्भवि विशेषणम्। व्यर्थं चेत्यतस्तन्निवर्त्यामाशङ्कां दर्शयित्वा व्याचष्टे  **कुत** इति। न हि प्रतिपक्षो वाङ्मात्रेण निषेद्धुं शक्यत इति भावः। अप्रमेयेत्यनेन प्रतिपक्षहेतोरसिद्धिमाचष्टे। नायमात्मा घटादेः कस्यचित्प्रतिबिम्बः किन्त्वीश्वरस्य। स चाप्रमेयः सर्वगत इति कथं तस्योपाधिसन्निधिनाश इति। ननु कथमिदं लभ्यते अतद्भावे सामानाधिकरण्यं सारूप्यं गमयतीति प्रसिद्धमेव न च सर्वगतस्य प्रतिबिम्बासम्भवः तदधीनसारूप्यस्य प्रतिबिम्बत्वात् तदिदमुक्तं सरूपत्वादिति।  
+ननु वक्तव्यं सर्वमुक्त्वोपसंहारः क्रियते तत्किमात्मनित्यत्वविषये सर्वशङ्कोद्धारो जातो येनतस्माद्युद्ध्यस्व इत्युपसंह्रियत इत्यतो जात इत्याह **नही**ति। उपाधिबिम्बसन्निध्यनाशे प्रदर्शके आदर्शे उपाधौ बिम्बे चाविनष्टे सति प्रतिबिम्बनाशो न ह्यस्ति उपपादितश्चात्र त्रयस्यानाश इति भावः। ननु विनाशिनां देहानामप्यनुपाधिकत्वात्कोऽत्रोपाधिरित्यत आह **स्वयमि**ति। उपाध्युपाधिमद्भावो विशेषबलेनेति भावः। लोकेऽदृष्टमिदं कथमङ्गीकार्यमित्यत आह **चित्त्वादि**ति। जडेष्वयावद्वस्तुभावित्वात्सर्वत्र भेदाभेदौ। चित्स्वरूपे तु यावद्वस्तुभावित्वादभेद एवेति भावः। स्वस्यैवोपाधित्वे मुक्तावात्मनिवृत्तिः स्यात्। उपाधिनिवृत्तिलक्षणत्वान्मुक्तेरित्यत आह **नित्य** इति। द्विविध उपाधिरात्मनः नित्योऽनित्यश्च तत्र नित्यस्यावस्थानं अन्यस्य निवृत्तिर्मुक्ताविति कुत एतदित्यत आह **प्रतिपत्ता**विति। प्राप्तौ सत्यां कुतस्तिष्ठतीति शेषः। ननूपाध्येति कथं किप्रत्ययान्तस्य पुल्लिङ्गतानियमात्। तर्हि इषुधिर्द्वयोः कथम्। प्रयोगदर्शनादपवादः। यथाहलिङ्गशेषविधिर्व्यापी विशेषैर्यद्यबाधितः इति। समं प्रकृतेऽपि। स्व आत्मा रूपं यस्याः सा स्वरूपा। चिद्रूपत्वात् स्वरूपत्वं स्वरूपत्वान्नित्यत्वम्।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+न सार्वज्ञादिविशेषा असन्तो येन श्रुतेरप्रामाण्यं स्यात् । नापि शुद्धं लक्ष्यं ज्ञानस्वरूपं श्रुतिवेद्यमित्युच्यते । येनोक्तदोषः स्यात् । किं नामैकस्मिन्नेवात्मनि उपाधिभेदभिन्नेतन्निमित्तसार्वज्ञादिविशेषाश्च भवन्ति । तदुपाधिभेदभिन्नमौपाधिकविशेषविशिष्टस्वरूपं श्रुतिप्रतिपाद्यमिति चेत्, किमसावुपाधिः मिथ्या सत्यो वा ॥ आद्ये दोषमाह ॥ उपाधीति ॥ उपाधिकृत एवात्मनि भेदो विशेषाश्चेत्यङ्गीकृत्योपाधेर्मिथ्यात्वाङ्गीकारे तद्भिन्नस्वरूपस्य तन्निमित्तविशेषाणां च मिथ्यात्वं स्यात् । तथाच तदभिधायकश्रुतेरप्रामाण्यं स्यात् । नेह नानेत्यादौ निषेधाय मिथ्याभूतमपि तदुच्यते श्रुताविति चेत्तर्हि स्वयमेव मिथ्याभूतमुपाधिभेदभिन्नस्वरूपं तन्निमित्तविशेषांश्च विधाय पुनस्तन्निषेधे श्रुतेरुन्मत्तवाक्यत्वमेव स्यात् । निषेधाय तदनूद्यत इति चेन्न । उपाधिभेदभिन्नस्वरूपस्य तन्निमित्तविशेषाणां च प्रत्यक्षाद्यप्राप्तत्वेनानुवादानुपपत्तेरिति भावः । द्वितीयं दूषयति । सत्येति ॥ यद्यप्यत्रापसिद्धान्तो वक्तुं शक्यः । तथापि तस्यातिस्फुटत्वेन दोषान्तरमेवोक्तम् । ब्रह्मातिरिक्तस्य सत्यत्वमङ्गीकृत्यापि ब्रह्मण्युपाधिभेदमङ्गीकुर्वतां दूषणाय च । आदिपदेनोपाधेरप्येकदेशसम्बन्ध इत्यादिवक्ष्यमाणसङ्ग्रहः । सत्योपाधिपक्षेऽपि दोषाः समा इत्यनेन मिथ्योपाधिपक्षेऽप्येति भवन्तीति सूचयति । नन्वेकत्वेऽप्याकाशस्य तथा महानसाकाशगदधूमानुभवस्तस्यैव न सर्वाकाशस्योपाधिभेदात् । तथाऽत्रापि स्यादित्यत आह ॥ अचेतनानामिति ॥ किं महानसाकाशसम्बन्धवत्त्वेऽपि धूमस्य सर्वाकाशसम्बन्धाभाववद्दुःखाश्रयत्वाभावोऽस्त्वित्युच्यते उत तदनुभावभाववदनुभावभावः । नाद्यः । अस्माकमनिष्टाभावात् । न द्वितीयः । आकाशस्याचेतनत्वेन अनुभवप्राप्तेरेवाभावेन दृष्टान्तवैषम्यादिति भावः । अयं चाभ्युपगमवादः । आकाशस्यान्तर्भेदवत्त्वात् । उपसंहरति ॥ अत इति ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Destructible are these bodies of the eternal (souls) who are dwellers in body, who are indestructible and (like unto the) immeasurable; therefore do thou fight, Bhārata.
+
+V. The genitive singular in the original should be construed in the plural as denoting the class. By pointing out the destructible as "these bodies" it is indicated that there are other bodies which are not perishable. Hence it can be seen that this condition necessary for speaking of souls as reflections of the Lord, is not the perishable body, but it is a different and permanent one. Thus the first ground of objection in the counter-argument is refuted. Hence also the propriety of the attribute 'eternal', which is demonstrated thus: Souls are eternal since their condition or Upadhi is also eternal, unlike the reflection of the face in a mirror. If the clause 'dwellers in body' be omitted, the attribute 'the eternal' would imply that the Lord, too, is conditioned by the perishable body. The second ground of objection is set aside by the clause 'who are not destructible'. For this clause means the Saririn is not subject to destruction that might be supposed to arise from withdrawing or destroying the relation between the original and the condition or circumstance for reflection. That is to say, the Bimba and the Upadhi being both eternal and eternally associated, the destruction of the soul cannot be supposed to come about when the visible and perishable bodies are destroyed; whereas the image of the face is limited in of time, since the conditions are also limited.
+
+Even granting that the condition is a permanent one it should be admitted that the original or Bimba is of finite nature, since only finite things can be such. Thus the condition and the original being both finite or limited, their presence or relative position must as in the case of any reflection in a mirror be necessarily limited in time. Hence it is not possible to see how the soul spoken of as an image can be regarded eternal. To clear such a doubt is added the clause 'who are like unto the immeasurable.' 'The immeasurable' means unlimited, i.e., omnipresent. The soul is not of course omnipresent and so it figuratively conveys a common situation and similarity; that is, the soul is (in a certain respect) like unto the omnipresent Lord, i.e., His image. Thus it is possible to understand the eternal nature of the soul whose relation to the omnipresent Lord his original, cannot be limited in time. As to the question of the omnipresent being the Bimba of the image, it should be distinctly borne in mind that, in the case of the soul, the term image or reflection is used to imply certain similarity, or a reduced similarity to the Lord, but not in the ordinary sense. Accordingly Sri Badarayana's Sutra runs thus. "The contradiction affecting the authoritativeness of Scripture does not arise, since the soul has existed all along with the Supreme Being it being thus observed also in Scripture." (II. iii. 30).
+
+The last foot of the Sloka concludes the argument and states the result. Therefore, i.e, since the original, the condition and their relation are uninterrupted and consequently the soul cannot be supposed perishable, the counter-argument does not stand. The arguments advanced in verse 12 are unshaken and prove the soul to be eternal. When the old and worn out body is lost, there is the consolation of obtaining in its place a fresh one. The grief caused by the present loss of kinsmen's society, &c., can be overcome and cast off by abandoning Abhimana, which is the surest way to the highest good of man. Therefore, O, Bharata, do thou fight in worship of the glorious Lord.
+
+It might be asked why the Lord is to be worshipped by the soul, though both are equally eternal. This question also is answered in the verses 17 and 18. Now they may be translated as follows:
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+प्रागुक्तमिति ॥ तथा देहान्तरप्राप्तिरित्यत्रोक्तमित्यर्थः । सिद्धार्थतापरिहारायेति ॥ देहस्य नित्यत्वमनित्यत्वं वेति प्रश्नस्यानित्यत्वेन सम्मतेषु अस्मदादिदेहेषु सिद्धार्थत्वपरिहारायेत्यर्थः । अतिप्रसङ्गे इति ॥ आत्मनो नित्यत्वे देहस्यापि नित्यत्वं स्यादविशेषादिति प्रतिकूलतर्क इत्यर्थः । विशेषवैयर्थ्यादिति ॥ तर्के प्रमाणबाधस्यालङ्कारत्वेन नित्यत्वेन प्रमितदेहव्यावर्तकस्य कस्यचिदिति विशेषणस्य वैयर्थ्यप्रसङ्गादित्यर्थः ॥
+
+ननु उपाधेर्नित्यत्वे मोक्षो न स्यादुपाधिनिवृत्तिलक्षणत्वान् मुक्तेरित्यत आह– व्यक्ता-करिष्यत इति ॥ द्विविध उपाधिरात्मनो नित्योऽनित्यश्च । तत्र नित्यस्यावस्थानमनित्यस्य निवृत्तिर्मुक्ताविति नित्यश्चोपाधिः कश्चिदस्तीत्यादिना व्यक्ताकरिष्यत इत्यर्थः ।
+
+------------------------------------------------------------------------
+
+भाष्यम्
+
+कथञ्चिदिति ॥ स्वाभाविकनैमित्तिकनाशप्रतिपादकत्वेनेत्यर्थः । प्रसिद्धमेवेति ॥ सिंहो देवदत्त इत्यादाविति शेषः । प्रतिबिम्बत्वादिति ॥ प्रतिबिम्बशब्दार्थत्वादित्यर्थः ।
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+प्रतिपक्षं वक्तुमिति ॥ प्रतिबिम्बभूत आत्मा न नित्यः । अनित्यदेहाख्योपाधिमत्त्वाद् इति सत्प्रतिपक्षम्, ‘अस्तु तर्हि’ इत्यादिना वक्तुमित्यर्थः । ननु देहस्य नित्यत्वं भवत्वित्येव प्रश्नः क्रियतां कस्यचिदिति व्यर्थमित्यत आह– सिद्धार्थतेति ॥ प्रश्नस्येति शेषः ॥ तथा च देहो नित्यो भवत्वित्येव प्रश्नो न सम्भवति । प्रसिद्धदेहेष्वनित्यत्वस्य प्रमिततया एककोटिनिश्चयस्य विद्यमानत्वेन नित्यत्वानित्यत्वकोटिकसन्देहासम्भवात् । तदसम्भवे च तन्मूलकः प्रसिद्धदेह-नित्यत्वविषयकप्रश्नो न सम्भवति । अनित्यत्वेन सिद्धार्थो यो देहस्तद्विषयकत्वादित्यर्थतः कस्यचिदित्युक्तम् । प्रसिद्धदेहविलक्षणस्य कस्यचिद् देहस्य नित्यत्वं भवत्वित्यर्थ इति भावः । सिद्धार्थताया प्रश्नदोषत्वं च ‘प्रश्नदोषा हि चत्वारः स्वव्याहतिरसङ्गतिः । सिद्धार्थता च नैष्फल्यं ततः स्यात् तत्त्वनिर्णय’ इत्यनुव्याख्याने भगवत्पादैरेव प्रतिपादितमस्तीति द्रष्टव्यम् ॥
+
+ननु भवत्विति वाक्यस्योक्त एवाभिप्रायः कुत इत्याशङ्कते– अतिप्रसङ्ग इति ॥ यद्यात्मा नित्यः स्यात् तर्हि परिदृश्यमानो देहोऽपि नित्यः स्यात् । पदार्थत्वाविशेषादित्यतिप्रसङ्गरूपः प्रतिकूलतर्क एवास्तु । न च प्रसिद्धदेहेषु नाशस्यैव प्रमाणसिद्धत्वेन तदभावापादने प्रमाणबाधः स्यादिति वाच्यम् । आपादने तस्यालङ्कारत्वेन दोषत्वाभावादित्यर्थः ॥ वैयर्थ्यादिति ॥ अतिप्रसङ्गपक्षे कस्यचिदिति विशेषणवैयर्थ्यमित्यर्थः ॥ प्रतिपक्ष इति ॥ प्रतिबिम्बभूत आत्मा नित्यो न भवति । अनित्यदेहाख्योपाधिमत्त्वात् । दर्पणनाशेन नश्यमानमुखप्रतिबिम्बवदिति प्रतिपक्ष इत्यर्थः ॥ अनेनेति ॥ यद्यपीमे परिदृश्यमाना देहा अन्तवन्तस्तथाऽप्यात्मा नित्य इति वाक्यवृत्तिर्वाक्यव्याख्यानं सूचितमित्यर्थः । ननु नित्यस्याऽत्मनो देहा अन्तवन्त इत्यनुवादः कस्मान्न स्यादित्यत आह अनुवाद इति ॥
+
+ननु कथमनेन शङ्कापरिहार इत्यत आह– ये देहा इति ॥ देहाख्योपाधेरनित्यत्व-विशेषणमसिद्धमिति भावः । विशेषणासिद्धिर्गीतासूचितेत्याह तदिदमुक्तमिति ॥ इम इतीति ॥ तथा च इमे परिदृश्यमाना देहा अन्तवन्त इति तेषामन्तवत्त्वोक्त्या एतेषां प्रतिबिम्ब-घटकोपाधित्वं नास्तीत्युक्तमित्यर्थः । ननु यस्य चोपाधित्वं नासौ अनित्य इत्येतदयुक्तं तादृशोपाधेरभावादित्यत आह– व्यक्तीकरिष्यत इति ॥ ‘स्वयमेवात्र प्रदर्शक’ इत्यादि-नेत्यर्थः ॥ शरीरिणो देहा इति व्यर्थमिति ॥ इति वाक्यविन्यासे शरीरिण इति पदं व्यर्थम् । नित्यस्य देहा इति वचनेनैव शरीरवत्त्वसिद्धेरिति भावः ॥ ईश्वरस्यापीति ॥ नित्यस्येत्युक्त्या ईश्वरस्यापि प्राप्तिरिति भावः । ननु कथमनेनेश्वरव्यावृत्तिस्तस्यापि शरीरवत्त्वादित्यत आह– जन्तुजन्य्विति ॥ ‘प्राणी तु चेतनो जन्मी जन्तुजन्युशरीरिण’ इत्यभिधानात् शरीरिशब्दो जीवे रूढ इत्यर्थः ॥ पुनरुक्तिरिति ॥ नित्यस्येत्यनेनैव तल्लाभादिति भावः ।
+
+॥ विनाशिन इतीति ॥ प्रथमाबहुवचनान्तमेतत् । ननु देहा नान्तवन्त इत्यनेन स्वाभाविकनाशः प्रतिपाद्यते विनाशिन इत्यनेन तु नैमित्तिक इति न पुनरुक्तिरित्यत आह– कथञ्चिदिति ॥ तत्सममिति ॥ अनाशिन इति यथास्थितपाठेऽपि नित्यस्येत्यनेन न पुनरुक्तिः । स्वाभाविकनैमित्तिकनाशाभावप्रतिपादनार्थत्वादिति भावः ॥ नाशाभावेऽपीति ॥ एतद्देहानामुपाधित्वाभावादिति भावः ॥ नाशो भविष्यतीति ॥ तथा च प्रतिबिम्बभूत आत्मा न नित्य उपाधिबिम्बसन्निधिनाशप्रयुक्तनाशवत्त्वादित्येवमनुमास्यत इत्यर्थः ॥ असिद्धिरिति ॥ ईश्वरस्यापरिच्छिन्नत्वेन उपाधिबिम्बसन्निधिनाशस्यैवाभावेन तत्प्रयुक्तनाशस्य जीवेऽभावाद-सिद्धिरित्यर्थः ॥ प्रतिबिम्बसम्भवेनेति ॥ प्रतिफलनसम्भवेनेत्यर्थः । यदा जीवस्य प्रतिबिम्बत्व-मङ्गीकृतं तदा बिम्बस्य परिच्छिन्नत्वमेवाङ्गीकृतं स्यात् । परिच्छिन्नस्यैव प्रतिफलनसम्भवेना-परिच्छिन्नस्य तदसम्भवात् । परिच्छिन्नस्य क्रियावतः कुत्रचिद् गमने बिम्बोपाधिसन्निधिनाश-प्राप्त्या प्रतिबिम्बभूतजीवनाश आवश्यक इति नासिद्धिरिति भावः ॥
+
+तत्प्रतिषेधायेति ॥ एवं नैमित्तिकनाशप्रसक्तिपरिहारायानाशिन इति विशेषणमित्यर्थः ॥ असम्भवीति ॥ सर्वगतत्वरूपाप्रमेयत्वस्याणौ जीवेऽसम्भवादित्यर्थः ॥ घटादेरिति ॥ येन परिच्छिन्नस्य घटादेर्बिम्बस्योपाधिसन्निधिनाशेन प्रतिबिम्बात्मनाश शक्येतेति भावः ॥ इदमिति ॥ अप्रमेयस्येति पदात् सारूप्यमित्यर्थः । उत्तरमाह अतद्भाव इति ॥ तदात्मकत्वा-भावेऽपीत्यर्थः ॥ तत्सामानाधिकरण्यम् ॥ भिन्नप्रवृत्तिनिमित्तानां शब्दानामेकस्मिन्नर्थे वृत्तिरित्यर्थः ॥ प्रसिद्धमेवेति ॥ सिंहो देवदत्तोऽग्निर्माणवक इत्यादावित्यर्थः ॥ प्रतिबिम्बेति ॥ प्रतिफलनेत्यर्थः ॥ तदधीनसारूप्यस्येति ॥ तदधीनत्वे सति तत्सारूप्यस्येत्यर्थः । प्रतिबिम्ब-त्वात् प्रतिबिम्बशब्दार्थत्वात् । तथा च सर्वगतस्य प्रतिफलनरूपप्रतिबिम्बासम्भवेऽपि तद-धीनत्वे सति तत्सदृशत्वरूपप्रतिबिम्बसम्भवान्नोक्तदोष इति भावः ॥ तत्सरूपत्वादिति ॥ मूले तदधीनत्वे सति इति पूरणीयमिति भावः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+प्रागुक्तं ‘तथा देहान्तरप्राप्तिः’ इत्यत्र जीर्णादिदेहहानेन देहान्तरप्राप्तावपीति भाषणादुक्त-प्रायम् । प्रतिपक्षं वक्तुमिति ॥ ‘अस्तु तर्हि दर्पणनाशात् प्रतिबिम्बनाशवदात्मनाशः’ इत्यत्रेति शेषः । नाऽत्मा नित्यः । अनित्यस्वभावदेहरूपोपाधिकत्वात् । यस्यानित्योपाधिकत्वं तस्या-नित्यत्वम् । यथा दर्पणोपाधिकप्रतिबिम्बस्येति । प्रतिपक्षे हेतोरसिद्धिरिति न शङ्कनीयम् । कश्चिद् देहोऽपि नित्यः किं तव मते । न हि न हि । किन्तु सर्वोऽप्यनित्य एवेति तवापि मतमिति सिद्धान्तिनाऽपि हेतोरभ्युपगतत्वं द्रढयन् पूर्वपक्षी पृच्छति– भवत्विति ॥ ‘अन्त-वन्तः’ इत्यनेन नित्यत्वसम्मतमित्याह– भगवानिति शङ्कोत्तरभाष्याभ्यामुच्यत इति पुनरुक्ते-र्वैयर्थ्यशङ्केति भावः । ननु नायं प्रश्न उपपद्यते । सन्देहमूलत्वात् प्रश्नस्य न चात्र सन्देहो युक्तः । प्रसिद्धदेहेष्वनित्यत्वस्य निश्चितत्वेन तत्र नित्यत्वानित्यत्वकोटिकसन्देहस्योत्पत्त्यनुपपत्त्या प्रश्नस्य प्रसिद्धदेहेषु सिद्धार्थत्वलक्षणदोषप्रसङ्गात् । तदुक्तं ‘प्रश्नदोषा हि चत्वारः स्वव्याहतिर-सङ्गतिः । सिद्धार्थता च वैफल्यम्’ इतीत्याशङ्कयोक्तदोषं परिहर्तुं प्रसिद्धानित्यताकदेह-व्यावर्तकविशेषणमुपात्तं भाष्य इत्याह– सिद्धार्थतेति ॥
+
+ननु नासौ प्रश्नः । तत्सूचककिमादिपदाभावात् । किन्त्वात्मनित्यत्वानुमाने यद्यात्मा नित्यः स्यात् तर्हि देहोऽपि नित्यः स्यात् । अविशेषात् । भवति चानित्यो देहः । तस्मादात्माऽपि न नित्य इति प्रतिकूलतर्कोऽनेनाऽशङ्क्यत इति किमिति न भाष्यं योजितमिति शङ्कते– नन्विति ॥ तर्कत्वे तत्राऽपाद्ये प्रमाणबाधस्यालङ्कारत्वेन प्रमितानित्यताकदेहव्यावर्तकस्य कस्यचिदित्यस्य वैयर्थ्यापातात् प्रसङ्गो न भवतीत्याह– कस्यचिदिति विशेषणवैयर्थ्यादिति ॥ किंशब्दाभावेऽपि योग्यतया तस्याध्याहारः कर्तव्यो भाष्य इति हृदयम् । ‘न चैव न भविष्यामः’ इति प्रागुक्तत्वात्– पुनरिति ॥ कस्मा इति ॥ प्रयोजनायेति शेषः । तर्हि देहस्यानित्यत्वे । प्रतिबिम्बस्य ईश्वरप्रतिबिम्बस्य । प्रतिपक्षे अनित्योपाधिकत्वरूपसत्प्रतिपक्षे । नित्यस्येत्यनेन कथं प्रतिपक्षप्रतिक्षेप इत्यत आह– अनेनेति ॥
+
+यद्यपि परिदृश्यमाना देहा अनित्या इति ममापि सम्मतम् । तथाऽपि आत्मा नित्य इति वचनव्यक्तिः सूचितेत्यर्थः । प्रागुक्तत्वादनुवादः किं न स्यादित्यत आह– अनुवाद इति ॥ विधानपक्षे सत्प्रतिपक्षप्रतिक्षेपः प्रयोजनम् । न चैवं प्रयोजनमनुवादपक्ष इत्यर्थः । अतः सप्रयोजनत्वाय विधानमेवेदमिति भावः । ननु प्रतिपक्षो न वाङ्मात्रेण प्रतिक्षेप्तुं शक्य इत्यतो हेतुदोषं वक्तुमाह– ये देहा इति ॥ न तेषामुपाधित्वमिति ॥ जीवे प्रतिबिम्बनाश-प्रयोजकत्वमित्यर्थः । तेन द्विविध उपाधिरात्मन इति भाविग्रन्थाविरोधः । नन्वेवमात्मनः प्रतिबिम्बत्वमपि न स्यात् । प्रतिबिम्बत्वस्योपाधिमत्त्वव्याप्यत्वात् । देहस्य चोपाधित्वानभ्युप-गमादिति चेन्न । वक्ष्यमाणरीत्याऽन्योपाध्यङ्गीकारेण प्रतिबिम्बत्वोपपत्तेः । तस्याप्यनित्यत्वे पुनरात्मनाशानुमानमप्रत्यूहमिति चेन्न । प्रतिबिम्बताप्रयोजकोपाधेरनित्यत्वाभावादित्याह– यस्य चेति ॥ तथा च अनित्योपाधिकत्वादिति हेतोर् देहस्यानुपाधित्वाद् विशेष्यासिद्धिः, उपाधित्वेन सम्मतस्य चानित्यत्वाभावाद् विशेषणासिद्धिरिति दूषणाभावान्न तस्य प्रतिपक्षत्वमिति भावः । प्रतिबिम्बत्वघटक उपाधिरन्योऽस्ति, स च नित्य इत्येतद् गीताभिमतमित्याह– तदिदमिति ॥ अन्यनित्योपाध्यभावे इम इति विशेषणं व्यर्थमिति भावः ॥
+
+ननु कश्चिदुपाधिर्नित्योऽस्तीत्येतत् कुत इत्यतः, आत्मनो नित्योपाधिसद्भावे तस्य मोक्षो न स्यात् । उपाधिनिवृत्तिलक्षणत्वान्मोक्षस्येत्यतो वाऽह– व्यक्ताकरिष्यत इति ॥ द्विविध उपाधिरात्मनो नित्योऽनित्यश्च । तत्र नित्यस्यावस्थानमन्यस्य निवृत्तिर्मुक्ताविति ‘नित्य-श्चोपाधिः’ इति भाष्ये व्यक्ताकरिष्यत इत्यर्थः ॥
+
+ननु शरीरिण इति देहविशेषणं न युक्तम् । राज्ञः पुरुष इत्यादौ पुरुषस्येतरपुरुषव्यावर्तनाय राज्ञ इति विशेषणस्येवेह विशेषणस्य व्यभिचाराभावेनाव्यावर्तकत्वात् । ‘सम्भवव्यभिचाराभ्यां स्याद् विशेषणमर्थवत्’ इति वचनादिति भावेन शङ्कते– ननु शरीरिण इति ॥ नित्यस्येत्येतद् विधेयसमर्पकतया सार्थकमित्युक्तम् । सहश्रुतनिखिलपदानां च सम्भूयकारित्वस्य व्युत्पन्नतया नित्यस्य देहा अन्तवन्त इत्यन्वये ईश्वरदेहस्याऽप्यनित्यत्वापत्त्या व्यभिचारादस्ति विशेषणस्य सार्थकत्वमित्याह– नित्यस्येत्यादि ॥ ईश्वरस्यापि चिदानन्दशरीरशालित्वात् कथं तेन तद्व्यावृत्तिरित्यतो नात्र शरीरिशब्दो यौगिकः । येनेश्वरस्यापि समः स्यात् । किन्तु रूढ इति भवति तेन तद्व्युदास इत्याह– जन्तुजन्य्विति ॥ ‘प्राणी तु चेतनो जन्मी जन्तुजन्युशरीरिणः’ इत्यभिधानाद् जीवे रूढेरित्यर्थः । न ह्यबाधे प्रसिद्धस्त्यक्तव्य इति भावः ॥
+
+परिहारायेति ॥ प्रथमाबहुवचनान्तमेतद् विनाशिन इति पदमिति न पौनरुक्त्यमित्यभिमानः । तं खण्डयति– अन्तवन्त इतीति ॥ ननु ‘अन्तवन्तः’ इति स्वाभाविको नाशः । ‘विनाशिनः’ इति नैमित्तिको विवक्षित इति व्याख्याने न पौनरुक्त्यमित्यत आह– कथञ्चिदिति ॥ ‘अन्तवन्तः’ इति परिच्छेदवत्त्वं ‘विनाशिनः’ इति ध्वंसोऽभिधित्सित इति परिहारः सम्भवतीति कथञ्चिदित्युक्तमिति केचित् । अन्यत्रापि ‘अनाशिनः’ इति प्रसिद्धपाठेऽपि । नित्यस्येति स्वाभाविकनाशाभावः । ‘त्यब्नेर्ध्रुवे’ इति नित्यशब्दस्य ध्रुवेऽनुशासनात् । अनाशिन इति नैमित्तिकनाशशून्यत्वमभिसंहितमिति समाधानं सममित्यर्थः ॥
+
+नन्वेवं समाधानसम्भवेऽपि किमनाशिन इति पदप्रयोजनम् । येनास्यात्र निवेशः । उपाधिनाशनिमित्तकनाशोऽपि नित्यस्येत्यनेन प्रतिक्षिप्त इत्यत उक्तम्– उपाधीति ॥ यद्यप्युपाधिनाशनिमित्तनाशः प्रतिषिद्धस् तथाऽपि निमित्तान्तरनाशान्नाशः शङ्क्यत इत्युच्यते– उपाधिबिम्बेति ॥ प्रतिबिम्ब आत्मा नाशवान् । नश्यदुपाधिबिम्बसन्निधिकत्वात् । यथा दर्पणमुखसन्निधिनाशेन नश्यन्मुखप्रतिबिम्ब इति प्रयोगोऽत्राभिमतः । उपाधिबिम्बसन्निधिनाश एव नेति हेतोरसिद्धिमाशङ्क्य निषेधति– न चेति ॥ जीवस्य प्रतिबिम्बत्वं बिम्बाविना-भूतत्वम् । न ह्यपरिच्छिन्नस्य गगनादेः प्रतिबिम्बो नाम सम्भवतीति तद्बिम्बभूतस्य मूर्तत्वमेव वक्तव्यम् । मूर्तस्य च क्रियावतः क्वचिद् गमने बिम्बोपाधिसन्निधिनाशोऽवश्यम्भावीति नासिद्धिरिति भावेनाह– परिच्छिन्नस्यैवेति ॥ अपरिच्छेद्यत्वरूपाप्रमेयत्वस्याणौ जीवे सर्वथाऽसम्भवादाह– असम्भवीति ॥ ‘अप्रमेयेश्वरसरूपत्वात्’ इति व्याख्यानव्यावर्त्या-शङ्केयम् । व्यर्थं चेति ॥ इयं चाप्रमेयत्वरूपविशेषणलब्धहेत्वसिद्धिलक्षणप्रयोजनव्यावर्त्याशङ्का वेदितव्या । शङ्कितुर्हृदयमाह– न हीति ॥
+
+असिद्धिमुपपादयति– नायमिति ॥ घटादेरिति ॥ परिच्छिन्नस्येत्यर्थः । सर्वशास्त्रप्रमेय-स्येश्वरस्य कथमप्रमेयत्वमित्याशङ्क्य नात्र प्रमागोचरत्वाभावोऽप्रमेयत्वं, किन्त्वन्यदेवेत्याह– सर्वगत इति ॥ इदं सरूपत्वम् उत्तरम् अतद्भाव इति ॥ तदैक्याभाव इत्यर्थः । सामानाधि-करण्यं शरीरिणोऽप्रमेयस्येति समानविभक्तिकशब्दवाच्यत्वम् । प्रसिद्धमेव सिंहो माणवक इत्यादौ ‘परत्र परशब्दः प्रयुज्यमानोऽन्तरेणापि वतिं वत्यर्थं गमयति’ इति पण्डितपामर-साधारण्येन प्रसिद्धमित्यर्थः । प्रतिपक्षिणैतद्दोषपरिजिहीर्षया परिच्छिन्नस्यैव प्रतिबिम्बसम्भव इत्युक्तम् । तन्निषेधति– न चेति ॥ न ह्यत्र दर्पणालक्ष्यप्रतिमुखादाविव प्रतिबिम्बत्वं जीवे, किं नामान्यदेवेत्याह– तदधीनेति ॥ प्रतिबिम्बत्वात् प्रतिबिम्बशब्दार्थत्वात् । उक्तं प्रतिबिम्बत्वं भाष्यारूढमित्याह– तदिदमिति ॥ प्रस्तावादप्रमेयेश्वरप्रतिबिम्बत्वादिति वक्तव्येऽपि यद् गीतायां परत्र परशब्दं प्रायुङ्क्त भगवांस्तत्तात्पर्यं च सरूपत्वादिति भाषितं तदिदं तदधीनसा-रूप्यमेवात्र प्रतिबिम्बत्वमभिसंहितमिति वक्तुमिति भावः ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+प्रागुक्तमिति ॥ ‘देहिनोऽस्मिन्’ (२.१३) इत्यत्र ॥ प्रतिपक्षमिति ॥ प्रतिबिम्बात्मा न नित्यो ऽनित्योपाधिकत्वाद् दर्पणोपाधिकप्रतिबिम्बवद् इत्येवं प्रतिपक्षं वक्तुमित्यर्थः॥ सिद्धार्थ-तेति ॥ ‘अन्तवन्त इमे देहाः’ इत्युक्तेः सिद्धार्थत्वपरिहाराय कस्यचिदपि त्वया शङ्कितस्य नास्तीति वक्तुं प्रश्ने ‘कस्यचित्’ इति विशेषणोक्तिरित्यर्थः ॥ नन्वात्मनो नित्यत्वे तदुपाधि-भूतदेहानामपि नित्यत्वं स्यादित्यतिप्रसङ्गोक्तिपरमिदं वाक्यम् । अन्यथा प्रश्नार्थकत्वे ‘भवतु’ इति न स्यात्; ‘भवति’ इत्येव स्यादिति शङ्कते– नन्विति ॥ वाक्यवृत्तिर् गीतावाक्यस्य वृत्तिरित्यर्थः ॥ कुतो ‘नित्यस्य’ इत्यस्य विधेयपरता? इत्यत आह– अनुवाद इति ॥ व्यक्ताकरिष्यत इति ॥ ‘नित्यश्चोपाधिः’ इत्यादावेतदुपाधिद्वैविध्यमिति भावः ॥
+
+एतत्परिहारायेति ॥ पौनरुक्त्यपरिहारायेत्यर्थः ॥ कथञ्चिदिति ॥ स्वाभाविकनैमित्तिक-नाशभेदेनेत्यर्थः ॥ पुनः प्रतिपक्षित इति ॥ प्रतिबिम्बात्मा न नित्यो ऽनित्यबिम्बोपाधि-सन्निधिकत्वान् मुखप्रतिबिम्बवदिति प्रतिपक्षित इत्यर्थः ॥ इति भाव इति॥ कुत इति ‘शङ्कितुः’ इति योज्यम् । कथम्? इत्यतोऽसिद्धिं व्यनक्ति– नायमिति ॥ कथमिदमिति ॥ ‘अप्रमेयसरूपत्वात्’ इत्येतत् प्रमेयमित्यर्थः ॥ ‘अप्रमेयस्य’ ‘शरीरिणः’ इति सामानाधि-करण्यमित्यर्थः ॥ प्रसिद्धमेवेति ॥ ‘सिंहो माणवकः’ इत्यादावित्यर्थः ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+सिद्धार्थतापरिहारायेति । प्रश्नस्येति शेषस् तदुक्तम्– ‘प्रश्नदोषा हि चत्वारस्स्व-व्याहतिरसङ्गतिः । सिद्धार्थता च वैफल्यम्’ इति । प्रसिद्धदेहव्यावृत्त्यर्थं कस्यचिदित्यनुक्तौ तेषामनित्यत्वस्य प्रमितत्वान्नित्यत्वानित्यत्वकोटिकसन्देहासम्भवेन तन्मूलस्य देहानित्यत्वप्रश्नस्य सिद्धार्थतान् निश्चितानित्ववत्सु देहेषु तन्नित्यत्वप्रश्नस्यापि सिद्धार्थत्वादिति भावः ॥ अतिप्रसङ्ग इति ॥ आत्मनो नित्यत्वे देहस्यापि नित्यत्वं स्याद् अविशेषादिति प्रतिकूलतर्करूप इत्यर्थः ॥ विशेषणवैय्यर्थ्यमिति ॥ तर्के प्रमाणबाधस्यालङ्कारत्वेन प्रमितानित्यत्वदेहव्यावर्तकस्य कस्यचिदित्यस्य देहविशेषणस्य वैय्यर्थ्यादित्यर्थः ॥
+
+॥ अनेनेति ॥ यद्यपीमे परिदृश्यमाना देहा अन्तवन्त इति शेषः ॥ कथञ्चिदिति ॥ स्वाभाविकनैमित्तिकनाशप्रतिपादकत्वेनेत्यर्थः ॥ प्रसिद्धमेवेति ॥ सिंहो देवदत्त इत्यादावित्यर्थः ।
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+ननु प्रतिबिम्बत्वाज् जीवस्य, तन्नित्यत्वे तदुपाधेर्देहस्यापि कस्यचिन् नित्यत्वं स्यादित्या-शङ्कापरिहारायोत्तरश्लोकमवतारयति– भवत्विति ॥ नन्वादर्शाद्युपाधिनाशात् तदनतिभिन्न-प्रतिबिम्बनाशवद् देहाख्योपाधिनाशाज् जीवनाशोऽस्तीत्याशङ्कापरिहाराय अवान्तरपद-मवतारयति– अस्त्विति ॥ देहनाशेऽपि प्रतिबिम्बरूपात्मनित्यत्वमङ्गीकुर्वतां देहातिरिक्ता-त्मोपाधिरस्तीत्यभिप्रायः । नित्यस्यानित्यदेहत्वं जीवस्यैव नेश्वरस्येत्येतत् शरीरिण इति विशेषणाल्लब्धमित्याह– शरीरिण इति इति ॥
+
+ननु सत्यप्यादर्शाद्युपाधौ क्वचित् तद्गतप्रतिबिम्बस्य नैमित्तिकनाशवत्, जीवोपाधौ च सति नैमित्तिको जीवनाशः किं न स्यात्? इत्याशङ्कापरिहारायोत्तरं पदमवतारयति– न चेति ॥ प्रतिज्ञातो नैमित्तिकनाशाभावः कुत इति हेत्वाकाङ्क्षां कृत्वोत्तरपदं हेतुत्वेनावतारयति–अप्रमेयेश्वरसरूपत्वादिति ॥ सति चोपाधौ समाशङ्क्यमानो नैमित्तिकः प्रतिबिम्बनाशः, उपाधेर्बिम्बसन्निधिनाशनिमित्त एव । न चासौ नित्यसर्वगतेश्वरप्रतिबिम्बस्य जीवस्येति भावः ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+ननु हरिप्रतिबिम्बभूतजीवस्य नित्यत्वे तदुपाधेर्देहस्यापि नित्यत्वं स्यादित्याशङ्क्य, उत्तरश्लोकमवतारयति– भवत्विति ॥ उपाधेरनित्यत्वे जीवस्यापि नाशो लोकवदित्याशङ्क्य, उत्तरत्वेनावान्तरपदमवतारयति– अस्त्विति ॥ नायं देह उपाधिरिति भावः ॥
+
+ननूपाधिनाशेन जीवनाशाभावेऽप्युपाधिबिम्बसन्निधिनाशेन नाशः किं न स्याद् इत्या-शङ्क्याह– न चेति ॥ कुतो नायं नाशः? इत्याशङ्क्याह– कुत इति ॥ सर्वगतबिम्बस्योपाधि-सन्निधिरेव न नश्यतीत्यर्थः ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+शरीरिणां तु देहहान्यादिनाशो विद्यत एव । "येन सर्वमिदं ततम्" इति तस्यैव लक्षणकथनात् न जीवानां देशतो गुणतश्च पूर्णता । अनिच्छया देहहान्यादेतेव दुःखावाप्तिः सिद्धा । तस्मादनाशिनोऽप्रमेयस्य विष्णोः पूजार्थं युध्यस्व । तत्प्रसादाधीनत्वद्दुःखनिवृत्तेः सुखस्य च । "ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः । तेषामहं समुद्धर्ता" इत्यादेः । जीवपक्षे नित्यस्योक्ता इत्युत्वादनाशिन इति पुनरुक्तिः । "अविनाशि" "येन सर्वमिदं ततम्" इत्युक्तस्यैव "अनाशिनोऽप्रनेयस्य" इति प्रत्यभिज्ञानाच्च । "इमे देहाः" इति विशेषणान्नित्यश्चिदानन्दात्मकः स्वरूपभूतो देहो मुक्तानामपि विद्यत इति ज्ञायते । " न वर्तते यत्र रजस्तमस्तयोः सत्त्वं च मिश्रं न च कालविक्रमः । न यत्र माया किमुतापरे हतेरनुव्रता यत्र सुरासुरार्चिताः । श्यामावदाताः शतपत्रलोचनाः पिशङ्गवस्त्राः सुरुचः सुपेशसः । सर्वे चतुर्बाहव उन्मिषन्मणिप्रवेकनिष्काभरणाः सुवर्चसः" प्रवालवैदूर्यमृणालवर्चसां परिस्फुरत्कुण्डलमौसिमासिनाम् । भ्राजिष्णुभिर्यः परितो विराजते लसद्विमानावलिभिर्महात्मनाम् । विद्योतमानप्रमदोत्तमाभिः सविद्युदभ्रावलिभिर्यथा मभः ॥ इति हि भागवते । "चिदानन्दशरीरेण सर्वे मुक्ता यथा हरिः । भुञ्जते कामतो भोगांस्तदन्तर्बहिरेव च१ ॥ " इति परमश्रुतिः । न च जीवेश्वरैक्यं मुक्तावपि । "इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः । सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥ (गी.१४.३) "यो वेद निहितं गुहायां परमे व्योमन् । सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता ."
+
+"एतमानन्दमयमात्मानमुपसङ्क्रम्य । इमान् लोकान् कामान्नी कामरूप्यनुसञ्चरन् । एतत्साम गायन्नास्ते ." "सर्वे नन्दन्ति यशसाऽऽगतेन सभासाहेन सख्या सखायः । किल्बिषस्पृत् पितुषणिर्ह्येषामरं हितो भवति वाजिनाय ." "ऋचां त्वः पोषमास्ते पुपुष्वान् गायत्रं त्वो गायति शक्वरपषु । ब्रह्मा त्वो वदति जातविद्यां यज्ञस्य मात्रां विमिमीत उ त्वः" । "परं ज्योतिरूप सम्पद्य स्वेन रूपेणाभिनिष्पद्यते ." "स तत्र पर्येति जक्षन् क्रीडन् रममाणः"१ । तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति ." " मुक्ताः प्राप्य परं विष्णुं तद्देहं संश्रिता अपि । तारतम्येन तिष्ठन्ति गुणैरानन्दपूर्वकैः ॥ भूपा मनुष्यगन्धर्वा देवाः पितर एव च । आजानेयाः कर्मदेवास्तत्त्वरूपाः पुरन्दरः ॥ शिवो विरुञ्च इत्येते क्रमाच्छतगुणोत्तराः । मुक्तावपि तदन्ये ये भूपाच्छतगुणावराः ॥ न समो ब्रह्मणः कश्चिन्मुक्तावपि कथञ्चन । ततः सहस्रगुणिता श्रीस्ततः परमो हरिः ॥ अनन्तगुणितत्वेन तत्समः परमोऽपि न ." "अक्षण्वन्तः कर्णवन्तः सखायो मनोजवेष्वसमा बभूवुः१ ." "कामस्य यत्राऽप्ताः कामाः तत्र माममृतं कृधि२" इत्यादि मोक्षानन्तरमपि भेदवचनेभ्यः । न च " यत्र त्वस्य सर्वमात्मैवाभूत्तत्केन कं पश्येत् ." " यद्वै तन्न पश्यति पश्यन् वै तन्न पश्यति ." "न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यते । अविनाशित्वात् । न तु तद्‌द्वितीयमस्ति । ततोऽन्यद्विभक्तं यत्पश्येत् ." "परमं ब्रह्म वेद ब्रह्यैव भवति ." "तत्त्वमसि", "अहं ब्रह्मास्मि" इत्यादिश्रुति३विरोधः । संज्ञानाशो यदि भवेत् किं मुक्त्या नः प्रयोजनम् । मोहं मां प्रपयामास भवानत्रेति चोदितः ॥
+
+याज्ञवल्क्यः प्रियामाह नाहं मोहं ब्रवीमि ते । भूतजज्ञानलोपः स्यान्निजं ज्ञानं न लुप्यते ॥ न च ज्ञेयविनाशः स्यादात्मनाशः कुतः पुनः । स्वभावतः पराद्विष्णोर्विश्वं भिन्नमपि स्फुटम् ॥ अस्वातन्त्र्याद्भिन्नमिव स्थितमेव यदेदृशम् । तदा घ्राणादिभोगः स्यात् स्वरूपज्ञानशक्तितः ॥ तदाऽऽत्मानुभवोऽपि स्यादीश्वरज्ञानमेव च । यदान्यन्न विजानाति नात्मानं नेश्वरं तथा ॥ पुरुषार्थता कुतस्तु१ स्यात्तदभावाय को यतेत् । तस्मात्स्वभावज्ञानेन भिन्ना विष्णुसमीपगाः ॥ भुञ्जते सर्वभोगांश्च मुक्तिरेषा न चान्यथा । यन्न पश्येत् परो विष्णुर्द्वितीयत्वेन स स्वतः ॥ तद्द्वितीयं न भवति प्रादुर्भावात्मकं वपुः । प्रधानपुरुषाद्यन्यद्यत्तस्माद्भिन्नमीश्वरः ॥ विभक्तत्वेन नियतं यस्मात्पश्यति सर्वदा । पश्यन्नेव यतो विष्णुस्तदभेहं न पश्यति ॥ चेतनाचेतनस्यास्य नाभेदोऽस्ति ततोऽमुना । न हि ज्ञानविलोपोऽस्ति सर्वज्ञस्य परेशितुः ॥ ब्रह्माणि जीवाः सर्वेऽपि परब्रह्माणि मुक्तिगाः । प्रकृतिः परमं ब्रह्म परमं महदच्युतः ॥ नैव मुक्ता न प्रकृतिः क्वापि तद्विष्णुवैभवम् । प्राप्नुवन्त्यपि तज्ज्ञानान्निजं ब्रह्मित्वमाप्यते ॥ यद्यस्य परमेशत्वं१ तदा स्याद्दुःखिता कुतः । दुःखी चेत्कुत ईशत्वमनीशो ह्येव दुःखभाक् ॥ कुतः सर्वविदोऽज्ञत्वं क्व भ्रमोऽप्यज्ञतां विना । तस्मान्नैवेश्वरो जीवस्तत्प्रसादात्तु मुच्यते ॥ अहेयत्वादहंनामा भगवान् हुरिरव्ययः । ब्रह्माऽसौ गुणपूर्णत्वादस्म्यसावसनान्मितेः ॥ असनादसिनामाऽसौ तेजस्त्वात्त्वमितीरितः । सर्वैः क्रियापदैश्चैव सर्वैर्द्रव्यपदैरपि । सर्वैर्गुणपदैश्चैव वाच्य एको हरिः स्वयम् ।
+
+युष्मत्पदैः प्रातियोग्यात्तद्युतैश्च क्रियापदैः ॥ अस्मत्पदैरान्तरत्वात् क्रियार्थैश्च तदन्वयैः । परोक्षत्वात्तत्पदैश्च मुख्यवाच्यः स एव तु ॥ सर्वान् वेदानधित्यैव प्रज्ञाधिक्येन हेतुना । श्वेतकेतुरहङ्कारात्प्रायशो नास्मि मानुषः ॥ देवो वा केशवांशो वा नैषा प्रज्ञाऽन्यथा भवेत् । एवं महत्त्वबुद्ध्यैव दर्पपूर्णोऽभ्यगात्पितुः ॥ सकाशमाकृताचारं तं दृष्ट्वा स्तब्धमज्ञवत् । पितोवाच कुतः वपुत्र स्तब्धता त्वामुपागता ॥ प्रायो नारायणं देवं नैव त्वं पृष्टवानसि । यस्मिन् ज्ञाते त्वविज्ञातज्ञानादीकां फलं भवेत् ॥ प्राधान्यात्सदृशत्वाच्च तदधीनमिति स्फुटम् । तत्सृष्टं चेति विज्ञातं फलवद्धि भवेज्जगत् ॥ स्वातन्त्र्येणास्य विज्ञानं मिथ्याज्ञानमनर्थकृत् । यथा चैवैकमृत्पिण्डज्ञानादेः सदृश्त्वतः । मृण्मयं तदकार्यं च ज्ञातं मृदिति वै भवेत् ॥ यथैव मृत्तिकेत्यादिनित्यनामप्रवेदनात् । वाचारब्धमनित्यं तु ज्ञातं तन्मूलमित्यपि ॥ एवं कारणभूतोऽसौ भगवान् पुरुषोत्तमः । प्रधानश्च स्वतन्त्रश्च तन्मूलमखिलं जगत् ॥ तदाधारं विमुक्तौ च तदधीनं सदै स्थितम् । स सूक्ष्मो व्यापकः पूर्णस्तदीयमखिलं जगत् । तस्मात्तदीयस्त्वमसि नैव सोऽसि कथञ्चन ॥ यथा पक्षी च सूत्रं च नानावृक्षरसा अपि । यथा नद्यः समुद्रश्च यथा वृक्षपरावपि ॥ यथा धानाः परश्चैव यथैव लवणोदके । यथा पुरुषदेशौ च यथाऽज्ञज्ञानदावपि ॥ यथा स्तेनापहार्यो च तथा त्वं च परस्तथा । भिन्नौ स्वभावतो नित्यं नानयोरेकता क्वचित् ॥ एवं भेदोऽखिलस्यापि स्वतन्त्रात्परमेश्वरात् । परतन्त्रं स्वतन्त्रेण कथमैक्यमवाप्नुयात् ॥
+
+स जीवनामा भगवान् प्राणधारणहेतुतः । उपचारेण जीवाख्या संसारिणि विगद्यते ॥ तदधीनमिदं सर्वं नान्याधीनः स ईश्वरः । जीवेश्वरभिदा चैव जडेश्वरभिदा तथा । जीवभेदो मिथश्चैव जडजीवभिदा तथा ॥ जडभेदो मिथश्चेति प्रपञ्चो भेदपञ्चकः । स नित्य एव नोत्पाद्य उत्पाद्यश्चेन्नशेदपि ॥ तस्मादनादिमानेव प्रपञ्चो भेदपञ्चकः । विष्णोः प्रज्ञामितं यस्माद् द्वैतं न भ्रान्तिकल्पितम् ॥ अद्वैतः परमार्थोऽसौ भगवान् विष्णुरव्ययः । परमत्वं स्वतन्त्रत्वं सर्वशक्तित्वमेव च ॥ सर्वज्ञत्वं परानन्दः सर्वस्य तदधीनता । इत्यादयो गुणा विष्णोर्नैवान्यस्य कथञ्चन । अभावः परमद्वैते सन्त्येव ह्यपराणि तु ॥ " विकल्पो विनिवर्तेत कल्पितो यदि केनचित् । अद्वैतं ज्ञानिनां पक्षे न तस्माद्विद्यते क्वचित् ॥ " इत्यादिश्रुतिभ्योऽर्थान्तरस्यैवावगतत्वात् । एकपिण्डनामधेयेतिशब्दानां१ वैयर्थ्यं२ चान्यथा । न चैकविज्ञानेन सर्वविज्ञानं तत्पक्षे । न हि शुक्तिज्ञो रजतज्ञ इति व्यवहारः । नवकृत्वोऽपि भेद एव दृष्टान्तोक्तेश्च । तस्मादतत्त्वमसीत्येवोच्येत । ऐतदात्म्यमित्येदात्मसम्बन्धि, तत्स्वामिकम् । त्वमपि तदैतदात्म्यमेवासि न सोऽसीति वा । तदिति लिङ्गसाम्यं चात्र । अविद्यमानमेवेश्वरं सृष्ट्यादिकं चाप्राप्तमेवात्मनो भिन्नत्वेन प्रापयित्वा तन्निषेधे कथं श्रुतेरुन्मत्तवाक्यत्वं न स्यात् । अनुवादोऽपि यदिदं वदन्ति तन्न युज्यत इत्यादिवाक्यं परिहारे विशेषयुक्तिं च विना न दृष्टः । अतिप्रसङ्गश्चान्यथा । अभेदानुवादेन भेदोपदेशः किमिति न स्यात् ।
+
+सर्वशाखान्ते भेदोक्तेश्चैतदेव युक्तम् । "नासंवत्सरवासिने प्रब्रूयात्१ नाप्रवक्त्र इत्याचार्या आचार्याः ." "अहं विश्वं भुवनमभ्यभवाम् ." "अनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठतीति ब्रह्मविदो विदुः ." "नमो विष्णवे महते करोमि ." पश्यन्त्यात्मन्यवस्थितम् ." इत्यादि । न चेश्वरस्तद्भेदो वा प्रत्यक्षादिसिद्धः । तत्पक्षे त्वैक्यादेरपि मिथ्यात्वात् स्वरूपस्य च सिद्धत्वाद्व्यर्थैव श्रुतिः । लक्षितस्वरूपस्यापि न स्वरूपाद्विशेषः । निर्विशेषत्वोक्तेः । मिथ्याविशेषोक्तौ चाप्रामाण्यं श्रुतेः । मिथ्यात्वं च मिथ्यैव तेषाम् । अतः सत्यत्वं सत्यं स्यात् । उपाधिकृतभेदेऽप्युपाधेर्मिथ्यात्वे त्वप्रप्तमेवोपाधिभेदं प्रापयित्वा पुनर्निषिध्यत इति स एव दोषः । सत्योपाधिपक्षेऽपि हस्तपादाद्युपाधिभेदेऽपि भोक्तुरेकत्वदृष्टेरेकेनैवेश्वरेण सर्वोपाधिगतं सुखं दुःखं भुज्येते१त्येवमादयो दोषाः समा एव । अचेतनानामनुभवाभावान्न तत्साम्यम् । अतो जीवेश्वरयोर्भेद एवेति सिद्धम् ॥ १८ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
+
+मघवानावित्यस्यार्थो यशस्विनाविति । ’ यशो वा व मघम् ’ इति कर्मनिर्णये यशोऽर्थकत्वे मघशब्दस्य श्रुत्युक्तेः । अच्छेन्द्राब्रह्मणस्पती ’ इत्यत्र ब्रह्मणस्पतिशब्दर्थो बृहस्पतिरित्युपेत्याह ॥ इन्द्रबृहस्पती इति ॥ इन्द्राबृहस्पतीति भाव्यम् । ’ देवताद्वन्द्वे च ’ इति पूर्वपदस्या नङुक्तेः । ’ युवोरिदापश्चन प्रमिनन्ति व्रतं वाम् ’ इति शेषस्यार्थमाह ॥ युवयोरित्यादिना ॥ युवोः युवयोः । इदित्यस्यार्थ एवेति । व्रतमित्यस्यार्थसत्येत्यादि । आपश्चनेति पदद्वयार्थऋ सर्वदेवता अपीति ॥ प्रमिनन्ति जानन्ति । ’ तन्न मोघं वसु स्पार्हमुत जेतोत दाता ’ इति शेषत्यार्थोक्तिपूर्वमुपात्तपदानामर्थमाह ॥ सर्वज्ञ इति ॥ तत्कर्तव्यमिति ॥ तद्युद्धकर्म कर्तव्यम् । पूजात्वेन कार्यमित्यनुपदमेव ’ तस्माद्यध्यस्व ’ इत्यत्र वक्ष्यतीति वक्ष्यतिक्रिययोक्त्वेत्यस्यान्वयः ॥ उभयोः यीवेश्वरयोः ॥ अत्र जीवस्येति ॥ अत्र अविसाशि त्विति श्लोके जीवस्य प्रतिपाद्यतायाश्च निषेध्यतापरं भाष्यममुख्यार्थपरम् । जीवपरत्वेऽमुख्यत्वं कुत इत्यत आह ॥ तत्रेति । हरावित्यर्थः । तर्हि मुख्यार्थविष्णुपर एवायं श्लोकोऽस्त्वित्यत आह ॥ न त्वेवाहमिति ॥ आदिपदप्रक्षेपेणेति ॥ देहहान्यादीत्यादिपदेत्यर्थः ॥ कथञ्चिदिति ॥ स्वाभाविकानाशनैमित्तिकनाशभेदेनार्थभेदकल्पनमित्यर्थः ॥ अत्रोच्यत इति ॥ तात्पर्यनिर्णयाख्यैतद्वन्थ इत्यर्थः ॥ भाष्ये त्विति ॥ न च नैमित्तिकनाश इत्याहेत्यादिना जीवरूपार्थान्तरमुच्यत इत्यर्थः ॥ भगवतेति ॥ भाष्यकृतेत्यर्थः ॥ जडाभावमुक्त्वेति ॥ न वर्तत इत्यादिनेति भावः ॥ शरीरेति । ’ श्यामावदात्ताः ’ इत्यादिनेति ज्ञेयम् ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+नित्यस्य शरीरिणः जीवस्य इमे बाल्ययौवनाद्यवस्थाभेदेन भिन्नाः परिणामित्वेन प्रत्यक्षसिद्धाः देहा अन्तवन्तः नाशवन्तः। परिणामित्वाद्दीपकलिकावच्छुतिभिरुक्ता अस्य जीवसमूहस्य इमे प्रत्यक्षसिद्धाः देहा अन्तवन्तः इति वाऽर्थः। ‘नित्यस्य देहा अन्तवन्तः’ इत्युक्ते परमेश्वरदेहस्याप्यनित्यत्वं प्रसज्येत। अतः शरीरिणः शीर्यत इति शरीरम्, तदस्यास्तीति शरीरी। तस्येश्वरदेहस्य शीर्यमाणत्वाभावात्। नित्यत्वे हेतुः - अनाशिनः नाशशून्यस्य। तत्र हेतुः - अप्रमेयस्य। नह्यात्मा प्रमेय तयोपलभ्यते। अपि तु, ‘इदमहं जानामि’ इति प्रमातृतयैवानुभूयते। नवा देहदेहिप्रदेशभेदे प्रमातुराकारभेद उपलभ्यते। अत एकरूपत्वेनानुपचायात्मकत्वात् प्रमातृत्वादात्मा नित्यः। देहस्तूपचयात्मकत्वाच्छरीरेणोपभोगायतनत्वादनेकरूपत्वाच्चानित्यः। रूपं रूपं प्रति जीवं जीवं प्रत्यन्तर्यामितया मत्स्यादिवन्नित्यैर्नियामकतावद्रूपैर्हरिरभिव्यक्तो बभूव। स एकधा मूलरूपेण बहुधा नियामकरूपैर्दृश्यते। यथा पात्रादिस्थजलभेदेनैकश्चन्द्रो नाना दृश्यते तथैकोऽप्यनेकनियामकरूपैर्नित्यैश्चाभिव्यक्तो भवतीत्यर्थः। पत्त्या पर्यायत्वानिस्तारात्। नच लक्षणयाऽखण्डब्रह्मपरं वाक्यम्। क्वचिदशक्तस्य पदस्य लक्षणासम्भवात्। नच विशिष्टे शक्तस्य शक्तिजन्यबोधाविषयस्य स्वरूपभिन्नस्य लाक्षणिकबोधविषयत्वेऽद्वैतहानेः। अविषयत्वे लक्षणावैय्यर्थ्यात्। गङ्गापदलक्ष्यस्य तीरस्यागङ्गात्ववत् सत्यादिपदलक्ष्यस्यासत्यत्वाद्यापत्तेः। ननु बन्धुविच्छेदनिमित्तकशोकेऽपनीतेऽपि तद्वधकर्तृत्वनिमित्तकं पापं स्यादेव। शोकाभावात् पापाभावे, द्वेष्यब्राह्मणवधाच्छोकाविषयात् पापानापत्तेः, अतोऽहं वधकर्ताऽहं प्रेरक इति द्वयोरपि हिंसानिमित्तकपापापत्तेरित्याशङ्क्य काठकवाक्येन¹ परिहरति - य इति॥
 </details>
 </details>
 
@@ -1278,24 +1432,12 @@ Destructible are these bodies of the eternal (souls) who are dwellers in body, w
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥2.18॥ उक्तं सर्वं निगमयति अन्तवन्त इति। इमे देहा नित्यस्य
-शरीरिणोऽस्यान्तवन्तः अनित्याः कृतेऽप्यकृते शोकेऽस्थिरा उक्ताः। शास्त्रे
-अन्तश्चिदात्मा तु अविनाशी अप्रमेयत्वादग्राह्यत्वा देति युद्ध्यस्व।
+॥2.18॥ उक्तं सर्वं निगमयति अन्तवन्त इति। इमे देहा नित्यस्य शरीरिणोऽस्यान्तवन्तः अनित्याः कृतेऽप्यकृते शोकेऽस्थिरा उक्ताः। शास्त्रे अन्तश्चिदात्मा तु अविनाशी अप्रमेयत्वादग्राह्यत्वा देति युद्ध्यस्व।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥2.18॥ ननु देहादिनाशः प्रत्यक्षमनुभूयमानः किंरूप इत्याशङ्क्यामाह
-अन्तवन्त इति। नित्यस्य जन्ममरणशून्यस्य शरीरिणो जीवस्य
-जीवभावनाभिलाषप्राप्तमायासम्बन्धिन इमे देहा लौकिकाः परिदृश्यमानाः
-भीष्मादीनां सर्वेषां चान्तवन्तः अन्तयुक्ता उक्ता इत्यर्थः। अनाशिनो
-विनाशहीनस्याप्रमेयस्योपायसहस्रैरपि प्रमातुमयोग्यस्य भगवतः सम्बन्धिनः
-शरीरिणो जीवस्य भगवदीयस्य देहास्तु नान्तवन्त इत्यर्थः।
-सर्वेषामेवान्तवत्त्वकथने तु पूर्वोक्तवचनैर्विरोधः स्यात्। अत एव तेषु
-भिन्नत्वज्ञानार्थमेवइमे इत्युक्तवान्प्रभुः। तस्मादेतेषां मारणेन
-पापसम्भावना नास्तीति युद्ध्यस्व युद्धं कुर्वित्यर्थः। भारतेति
-सम्बोधनमुक्तवचनविश्वासार्थं यतः सत्कुलोत्पन्नस्यैवम्भूतभगवद्वाक्ये
-विश्वासो भवति।
+॥2.18॥ ननु देहादिनाशः प्रत्यक्षमनुभूयमानः किंरूप इत्याशङ्क्यामाह अन्तवन्त इति। नित्यस्य जन्ममरणशून्यस्य शरीरिणो जीवस्य जीवभावनाभिलाषप्राप्तमायासम्बन्धिन इमे देहा लौकिकाः परिदृश्यमानाः भीष्मादीनां सर्वेषां चान्तवन्तः अन्तयुक्ता उक्ता इत्यर्थः। अनाशिनो विनाशहीनस्याप्रमेयस्योपायसहस्रैरपि प्रमातुमयोग्यस्य भगवतः सम्बन्धिनः शरीरिणो जीवस्य भगवदीयस्य देहास्तु नान्तवन्त इत्यर्थः। सर्वेषामेवान्तवत्त्वकथने तु पूर्वोक्तवचनैर्विरोधः स्यात्। अत एव तेषु भिन्नत्वज्ञानार्थमेवइमे इत्युक्तवान्प्रभुः। तस्मादेतेषां मारणेन पापसम्भावना नास्तीति युद्ध्यस्व युद्धं कुर्वित्यर्थः। भारतेति सम्बोधनमुक्तवचनविश्वासार्थं यतः सत्कुलोत्पन्नस्यैवम्भूतभगवद्वाक्ये विश्वासो भवति।
 </details>
 </details>
 
@@ -1305,11 +1447,282 @@ Destructible are these bodies of the eternal (souls) who are dwellers in body, w
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥2.18॥ आगमापायधर्मकं संदर्शयति **अन्तवन्त इति।** अन्तो विनाशो विद्यते
-येषां तेऽन्तवन्तः। नित्यस्य सर्वदैकरुपस्य शरीरिणः शरीरवतः अतएव अनाशिनो
-विनाशरहितस्याप्रमेयस्यापरिच्छिन्नस्यात्मन इमे सुखदुःखादिधर्मका देहा
-उक्तास्तत्त्वदर्शिभिः। यस्मादेवमात्मनो न विनाशः नच सुखदुःखादिसंबन्धः
-तस्मान्मोहजं शोकं त्यक्त्वा युध्यस्व। स्वधर्मे मा त्याक्षीरित्यर्थः।  
+॥2.18॥ आगमापायधर्मकं संदर्शयति **अन्तवन्त इति।** अन्तो विनाशो विद्यते येषां तेऽन्तवन्तः। नित्यस्य सर्वदैकरुपस्य शरीरिणः शरीरवतः अतएव अनाशिनो विनाशरहितस्याप्रमेयस्यापरिच्छिन्नस्यात्मन इमे सुखदुःखादिधर्मका देहा उक्तास्तत्त्वदर्शिभिः। यस्मादेवमात्मनो न विनाशः नच सुखदुःखादिसंबन्धः तस्मान्मोहजं शोकं त्यक्त्वा युध्यस्व। स्वधर्मे मा त्याक्षीरित्यर्थः।  
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/02_sAnkhya-yogaH_sarva-/18_antavanta_ime.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+नासतो विद्यते भावः इत्य् अस्यार्थं स्पष्टयति अन्तवन्त इति । शरीरिणो जीवस्याप्रमेयस्याति-सूक्ष्मत्वाद् दुर्ज्ञेयस्य । तस्माद् युध्यस्व इति शास्त्र-विहितस्य स्वधर्मस्य त्यागो ऽनुचित इति भावः ॥१८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अन्तवन्तो विनाशि-स्वभावाः, शरीरिणो जीवात्मनः । अप्रमेयस्यातिसूक्ष्मत्वाद् विज्ञान-विज्ञातृ-स्वरूपत्वाच् च प्रमातुम् अशक्यस्येत्य् अर्थः । तथा चेदृश-स्वभावत्वाज् जीव-तद्-देहौ न शोक-स्थानम् इति जीवात्मनो देहो धर्मानुष्टानुष्ठान-द्वारा तस्य भोगाय मोक्षाय च परेशेन सृज्यते । स च स च धर्मेण भवेत् तस्माद् युध्यस्व भारत ॥१८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/02_sAnkhya-yogaH_sarva-/18_antavanta_ime.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+नन्वात्मनां विनाशानर्हत्वेन नित्यत्वमुक्तं तर्हि सर्वेषां मातृपित्रादयो नष्टा इत्यबाधितप्रतीतेः के विषया इत्याशङ्क्याह-अन्तवन्त इति । नित्यस्य शरीरिण इमे कर्मफलभोगायतनभूताः पञ्चमहाभूतावयवोपचिता देहा अन्तवन्तो विनाशिन उक्ता व्यासादिभिः । तथाहि-ऽ मातापितृसहस्राणि पुत्रदारशतानि च । संसारेष्वनुभूतानि याता यास्यन्ति यान्ति च ॥ हर्षस्थानसहस्राणि शोकस्थानशतानि च । दिवसे दिवसे मूढमाविशन्ति न पण्डितम् ॥ धर्मो नित्यः सुखदुःखे त्वनित्ये जीवो नित्यो हेतुरस्याप्यनित्यःऽ इति । हेतुः स्थूलसूक्ष्मशरीरम् । शरीरिणो नित्यत्वे हेतुगर्भितविशेषणमाह-अनाशिन इति । नाशाभाववतः अत एव नित्यस्य अनाशी परमार्थश्च प्राज्ञैरभ्युपगम्यते । ऽतत्तु नाशि न सन्देहो नाशिद्रव्योपपादितम्ऽइति वैष्णवे जडभरतवाक्यात् । ननु नित्योऽविनाशी चेदात्मा तर्हि देहे नष्टेऽपि तदुपलब्धिः किन्न स्यादित्याशङ्कानिरासाय हेतुगर्भितविशेषणमाह-अप्रमेयस्येति । भगवत्कृपां शास्त्रमन्तरेण प्रत्यक्षादिप्रमाणैरिदमित्थमिति प्रमातुमशक्यत्वात् । ऽ एनं विदुर्वे भगवत्प्रसादात् ऽ इत्याद्याचार्यपादोक्तेश्च । यद्देहादि इदमित्थमित्युपलभ्यते तन्नाशित्वेनाप्युपलभ्यते, आत्मा न तथा । किन्त्वहं जानाम्यनुभवामीति प्रतीत्या प्रमातृतयैवोपलभ्यते, यस्मादनाशित्वादात्मानो न शोच्याः, नाशित्वादन्तवन्तो देहा अपि न शोच्याः। तस्मान्मोहं विहाय हे भारत ! त्वं युद्धयस्व ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+अन्तवन्त इमे देहा नित्यस्योक्ताः शरीरिणः । विनाशिनो ऽप्रमेयस्य तस्माद् युद्धस्व भारत ॥
+
+१. वाधकप्रत्ययोस्तित्तिदृष्टान्तवैषम्यम् २. तदिदान्नीं ... आह^ ३. कमर्हत्तुति ४. ... शब्दोवधारणार्प्यः ५. अविनाश्यवतन्न विनष्टे शीलमस्येत्यविनासि ६. व्यासं ७. क्षेत्रज्ञौ ८. त्फस्मादेव ९. ^मकक्ष्मात् १०. वक्रव्यकस्मादविना^ ११. यदि तर्द्ययमविनाशं तत्किं कृमो त्र्यपदेशो विनष्टः पुरुष इति देकृत् इत्याह १८
+
+नित्यस्य शरी(रि)णो ऽप्रमेयस्यान्तवन्तो विनाशिनो देहा उक्ता नित्यानित्यविभागविद्भिः । अन्तवन्तो विनाशिन इति न पुनरुक्त(म्) । अन्तवन्त इत्य् अस्यार्थं स्वयम् एव भगवान् व्याचष्टे --विनाशिन इत्य् एके वर्णयन्ति ।
+
+अन्ये तु वदन्ति कस्यचिद् अन्तवत्त्वं (न) भवति । यथा पृथिव्या गन्धस् तिरोभूतो नात्यन्तं विनष्टो वृष्टिसंयोगाद् अभिव्यज्यते तथा देहस्यान्तो भवेद् नात्यन्तं विनाश इति । तन् मा भूद् इति विशिनष्टि --- विनाशिन इति । अस्मिन्न् अपि व्याख्याने ऽन्तवद्ग्रहणम् अतिरिक्तम् । तद् अकृत्वा विनाशिन इत्य् एव वक्तव्यम् अभिप्रेताविनाशसिद्धेः ।
+
+अपरे तु पाठान्तरं कुर्वन्ति --- अविनाशिनो ऽप्रमेयस्य इति । तेषाम् अपि नित्यस्याविनाशिन इति पुनरुक्तम् । न तु पृथिव्यादिवद् आपेक्षिकं नित्यत्वं गौणं गृह्यते । अत्यन्तनित्यस्य मुख्यस्य नित्यशब्दार्थस्यासम्भवाद् अविनाशिन इत्य् उक्ते ऽप्य् आपेक्षिकं किन् न गृह्यते । तस्य व्याख्यान्तरकरणं व्यर्थम् । का तर्हि गतिः । विनाशिनो देहा इति प्रतिज्ञातम् । तत्रान्तवन्त इति हेत्वभिधानार्थम् अन्तवद्ग्रहणं देशतः कालतश् च परिच्छिन्नत्वात् कूटादिवद् इति व्यतिरेकाद् धेतुवचनम् अप्रमेयस्येति । कस्माद् आत्मा नित्यः । अप्रमेयत्वाद् देशतः (कालतश् चेति) स स्वधर्मे प्रवर्त(ते) इति भगवान् (आह) ।
+
+१. ^विभागवद्भिः २. पुनरुक्त अन्तवत इत्यस्यार्थं ३. ^चिदन्तवन्त्त्वं ४. नास्यन्तं विनष्टो ५. विनाशित इति ६. ^र्नेतवद्भहणमति तदतद्^ ७. अविशिनत^ ८. ^भवादनाशित^ ९. व्यावान्तरकरणं १०. किं ११. विनाशो १२. तत्रान्तवत्वादिति १३. ... परिछिन्नत्वादूटादि^ १४. रस्वधर्मे प्रवर्त इति
+
+ननु शोकमोहादिसंसारकारणनिवृत्त्यर्थं गीताशास्त्रं न प्रवर्तकम् । अत्रोच्यते --- न साधु तात्पर्यं भवता परामृष्टम् । युद्धं प्रक्रम्य शोकमोहापनयस्येदम् एव प्रयोजनम् कथं नाम युद्धे प्रवर्तेतेति । इतरथा द्वारिकायां स्थित्वा गीताशास्त्रं प्रणयेत् स्वधर्मपरित्यागेन ज्ञानमात्राद् यदि मोक्षो ऽभिप्रेतो ऽभविष्यत् । इदानीं प्रणयनस्येदम् एव प्रयोजनम् अर्जुनस्यान्येषां च ज्ञानसहितात् स्वधर्मानुष्ठानान् निःश्रेयसम् उपदेक्ष्यामीति ॥ १९ ॥
+
+एवं तावद् अविनाशित्वम् आत्मनः (प्र)तिपाद्य स्वयं च मन्यसे हन्ताहम् एषाम् इमे मया हन्यन्त इति तच् च मृषा । कथम् ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+शरीरिणः-शरीरवतः
+
+इमेदेहाः-पञ्चभूतावयवउपचिताः
+
+अन्तवन्तः-अन्तः=विनाशःविद्यतेयेषांतेअन्तवन्तः
+
+उक्ताः-तत्त्वदर्शिभिःउक्ताः।
+
+भारत!-भरतवंशोद्भव!,हेक्षत्रिय!
+
+तस्मात्-यस्मात्एवंआत्मनःनविनाशः,यस्मात्देहाःअनित्याः
+
+युद्ध्यस्व-युद्धंकुरु,स्वधर्मंमात्याक्षीः।(निर्णीतार्थज्ञापकःशब्दःअनुवादः,नतु'विधिः' )
+
+These bodies are perishable- have an _end.__
+
+This perishability is like the perishability of articles in a dream.
+
+These bodies pertain to the eternal Self. The Self is imperishableअनाशिनःand indeterminableअप्रमेयाः.
+
+O scion of Bharatas, fighttherefore.
+
+(The word 'fight' is not an injunction (विधि) but a restatement of a given position (अनुवाद).अनुवादःis an explanatory repetition to what is already mentioned. )
+
+'ఆత్మ'ప్రత్యక్షముమొదలైనప్రమాణములకుఅతీతము,నాశరహితము,నిత్యము.
+
+అయితే,ఈఆత్మధరించేదేహాలునశ్వరాలు.
+
+కనుక,యుద్ధంచెయ్యు. (స్వధర్మాన్నివిడిచిపెట్టకు).
+
+1నిత్యస్య-నిత్యమైన,త్రికాలాబాధ్యమైన
+
+2అనాశినః-నశించని
+
+3అప్రమేయస్య-ప్రమాణాలకుఅతీతమైన,ప్రమాణములతోతెలుసుకోలేని
+
+(शास्त्रयोनित्वात्,वेदैश्चसर्वैःअहमेववेद्यःమొదలైనవాక్యాలు'తెలియగలుగుట'ను
+
+సూచిస్తున్నాయికదాఅంటే"ఆత్మస్వతస్సిద్ధముగాతెలిసినవస్తువే"అని
+
+यतूसाक्षादपरोक्षाद्ब्रह्मమొదలైనశ్రుతులు__ప్రమాణవ్యాపారాలులేకుండానే
+
+ఆత్మజ్ఞాతమని_తెలుపుతున్నాయి. )
+
+శరీరిణః-ఆత్మధరించునట్టి(దేహముధార్యము;ఆత్మధారకము)
+
+ఇమేదేహాః-ఈశరీరాలు
+
+అన్తవన్తః-నశించేవి(నాశముద్వివిధము- a)స్వరూపంనశించుట,ఉదాహరణకుదహించినతరువాతకనబడకపోవుట,దీని
+
+అభావసూచినిత్యత్వము,b)దేహంఉన్నాదేహవిధినిర్వహణశక్తితగ్గుట,
+
+ఉదాహరణకురోగాలతోకూడిsickఅగుట,ఇట్టిదానిఅభావాన్నిసూచించేదిఅనాశి.ఈరెండువిధాలనాశములూఆత్మకులేవనిచెప్పేందుకు'నిత్యత్వ' 'అవినాశిత్వ'పదాలప్రయోగము.)
+
+ఇతిఉక్తాః-అనిచెప్పబడినవి.
+
+భారత!-భరతవంశోద్భవా!(క్షత్రియా! )
+
+తస్మాత్-అందువలన
+
+యుద్ధ్యస్వ-యుద్ధముచెయ్యు.
+
+"యుధ్ధముచేయవలెను"అనేది
+
+అనువాదముఅంటే-వేరేప్రమాణంతో,చెప్పినఅర్థమునే,జ్ఞాపకముచేసేశబ్దము,అర్థవాదము. "విధి"కాదు.
+
+విధి=विधिः
+
+विधिरत्यन्तमप्राप्ते,नियमःपाक्षिकेसति,
+
+तत्रचान्यत्रचप्राप्तौपरिसंख्येतिगीयते।
+
+1.వేరేప్రమాణాలతోతెలియనిదాన్నితెలిపేదిఅపూర్వవిధి.ఉదాహరణకు
+
+यजेतस्वर्गकामः
+
+2.కార్యసిద్ధిరెండుసాధనాలతోఅయ్యేటప్పుడు-వాటిలోఏదోఒకదాన్నే ఆశ్రయించుమనిచెప్పేదినియమవిధి.ఉదాహరణకుव्रीहीनवहन्ति
+
+3.అనిష్టమైనసాధనాన్నినివర్తింపజేసేదిపరిసంఖ్యావిధి.ఉదాహరణకు
+
+पञ्चपञ्चनखाभक्ष्याःపఞ్చపఞ్చనఖాభక్ష్యాః.
+
+భగవంతుడు-యుద్ధంచెయ్యుమని__కొత్తగా_విధించలేదు.యుధ్ధంచేసేందుకే
+
+రణక్షేత్రానికి వచ్చిన,యుద్ధంచేయుటయేస్వధర్మమైనఅర్జునునికిఆవిషయం
+
+'జ్ఞాపకం'మాత్రమేచేసినాడు.ఈజ్ఞాపకముచేయుటనుశాస్త్రములో'అనువాదం'అనిపిలుస్తారు.అనువాదంఅంటే భాషాన్తరీకరణ( translation) కాదు!
+
+(మఱీవివరణవద్దు,अलमतिविस्तरेण) ,ఇతిభావః....mvr
+
+__Self_ is never born; _It_ never dies either.
+
+_Having been born, It __ never ceases to be again.
+
+Unborn, Eternal and Everlasting, this Ancient One is not killed when the body is killed.
+
+ఆత్మ,ఏకాలంలోఅయినాపుట్టుటాలేదు;గిట్టుటాలేదు.
+
+ఈఆత్మ"ఒకప్పుడుఉండి" "ఇకమీదటఉండబోదు"అనేదీలేదు.
+
+పుట్టుకలేనిదీ,నిత్యమూ,శాశ్వతమూ,సనాతనమూఐనఈఆత్మ_దేహం
+
+సంహరింపబడినా తానుసంహరింపబడుటలేదు.__
+
+అయమ్-ఈఆత్మ
+
+నకదాచిత్-ఒకప్పుడుకూడా
+
+జాయతే-పుట్టుటలేదు.
+
+నవామ్రియతే-మరణించుటకూడాలేదు.
+
+భూత్వా-ఒకప్పుడుఉండి
+
+భూయః-మళ్ళీ
+
+నఅభవితా-ఉండనిదీకాదు.
+
+(పైమూడులక్షణాలతోఆత్మకు_మృత్యువులేదు._)
+
+నభూత్వా-ఒకప్పుడుఉండక
+
+భూయఃభవితావా-మళ్ళీకలిగేదీ
+
+న-కాదు.
+
+(ఈకారణాలవల్లఆత్మకు_జన్మకూడాలేదు__)
+
+అయమ్-ఈఆత్మ
+
+అజః-జన్మలేనిది.
+
+శరీరేహన్యమానే-దేహంహతమౌతున్నా
+
+నహన్యతే-తాను"పరిణామాన్ని"చెందదు.
+
+1నిత్యః-మృత్యువులేనిది.
+
+2శాశ్వతః-నాశనంలేనిది.
+
+3పురాణః-వృద్ధిలేనిది.
+
+హననమనేక్రియకుఆత్మకర్తా,కర్మాకూడాకాదన్నావే,ఎలాకాదు?అంటేజన్మ
+
+మొదలైనషడ్భావవికారాలులేకపోవుటవల్లఅనిచెపుతున్నాడు-
+
+_షడ్భావవికారములు__
+
+వార్ష్యాయనివ్రాసినఈఅనాత్మపదార్థములు,నిరుక్తకారుడుయాస్కునిచే
+
+పేర్కొనబడినాయి.
+
+1జాయతే-పుట్టుట
+
+2అస్తి-ఉండుట
+
+3వర్ధతే-పెఱుగుట
+
+4విపరిణమతే-పరిణామాన్నిపొందుట
+
+5అపక్షీయతే-కృశించుట
+
+6నశ్యతి-కనబడకుండాపోవుట-అనేవి.
+
+ఈవికారాలుదేహానికే;ఆత్మఅవికారి.
+
+'నజాయతే'అనేవాక్యం'జన్మ'వికారాన్నిప్రతిషేధిస్తున్నది.
+
+'భూత్వాభూయఃనఅభవతి'వాక్యంఅస్తిత్వనిషేధకము.
+
+'నమ్రియతే'అనేది'నాశము'నునిషేధించింది.
+
+'నభూత్వాభూయఃఅభవితా'అనేవాక్యం"ఒకప్పుడులేకుండా,పుట్టి,కొంతకాలానికి కనిపించకుండాపోయేవి"గగనకుసుమ,వంధ్యాపుత్రాదులు.ఆత్మఅట్టిదికాదు.
+
+'అపక్షయము'అనేవికారముశాశ్వతశబ్దంతోనివారించబడేది.
+
+(అపక్షయముద్వివిధము-
+
+a)స్వరూపప్రయుక్తము,ఉదాహరణకుముసలితనం.నిరవయవత్వందీన్ని
+
+పరిహరిస్తుంది,
+
+b) గుణప్రయుక్తము,ఉదాహరణకుబట్టలరంగువెలసిపోవుట.నిర్గుణత్వందీన్నీ
+
+నిషేధించింది)
+
+పురాణఃपुराणः-पुरापिनवम्पुराणम्-
+
+కొత్తఅవయవాలుచేరినందునఉపచితినీ,తగ్గినందునఅపచితినీపొందేవాడు
+
+వృద్ధి/క్షీణతపొందినట్లు.నవశబ్దానికికొత్తఅనికదాఅర్థంఅంటారేమో?ఒకబాలుణ్ణిచిన్నతనంలోచూసి,చాలాయేళ్ళతరువాతయౌవనంలోచూసినప్పుడు
+
+గుర్తించలేక"కొత్తవాడు"అనబడుతున్నాడుకదా!కనుకఈఆత్మ-పూర్వంకూడా
+
+ఉన్నాకొత్తదే!
+
+ఉపచితిఉన్నకణజాలాలపరిమాణంపెరుగుటవల్ల(growth) కొత్తకణజాలాల
+
+కల్పనవల్ల( development)కూడాకలుగుతుంది.నూతనత్వంలేదుకనుక
+
+ఆత్మకువృద్ధిఅనేవికారములేదు;దీనిహేతువునిరవయవత్వమే.
+
+మొదటిపాదంలోనిनम्रियते,నాలుగవపాదంలోనిनहन्यतेసమానార్థకాలేకదా!
+
+అంటే,కాదు,
+
+నహన్యతేఅనగానవిపరిణమతే=పరిణమించడుఅనికర్త్రర్థకముచెప్పుట
+
+భగవంతుని ఆశయము.ఇతిభావః....mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+नित्यस्य सदातनस्य अत एवाविनाशिनः नाशरहितस्य अप्रमेयस्य प्रत्यक्षादिशरीरिणः शरीरस्वामिनः आत्मनः ये इमे देहा पञ्चभूतसमूहात्मकाः वर्तन्ते ते खलु अन्तवन्तः विनाशवन्तः । शरीरेऽस्मिन् व्यवहरन् चेतनः यद्यपि तत्प्रभुरेव । शरीरसंपर्कात् सः संस्पृष्टशरीरधर्मा दुःखी संवृत्तः शोचति । अयं च शोकः मोहाज्ञानमूल एव । चेतनः स्वीयमात्मवैशाल्यमधिगन्तुमेव देहं लब्धवान् । तथापि देहोऽहंएवं च सतः आत्मनः अभावो नास्ति । तस्य न कदापि विनाशः संभवेत् । तथा च असतो देहस्य भावो नास्तीत्युक्तं भवति । अत्र देहस्यापि सूक्ष्मरूपतया प्रलये परमात्मन्येव स्थित्वा सृष्टिकाले तदिच्छानुरोधेन बहिरागत्य तस्यैव विनोदनायोपयुक्तत्वात् देहेऽप्य
+
+नित्यतामारोपयितुं न शक्यते । तथापि देहस्य पञ्चत्वप्राप्त्या अन्तवद्सम्यगुपयुज्यते तदा तत्सहकारेणैव देहिनो याथार्थ्यं विज्ञायते । देहस्थो दोषः यदि निर्मूलं निष्कास्येत तदा स एव आत्मकल्याणसाधकः संपद्यते ।  
+शरणगीतायामयमंशः सम्यक् निरूप्यते । उत्पाट्यते यद्यहिदन्तपंक्तिः तदा च तेनैव रमेत मानवः । तथैव देहे विषपाप्मनश्च निष्कासने तत्र वरं हि वासः । मातैव चेद्राक्षसभावयुक्ता शिशुर्न रक्ष्येत तयैव लोके ।  
+तथैव काये विकृतिस्तु जाता जीवं न रक्षिष्यति सत्यमेतत् । य एव देहे गुरुमल्लि-कार्जुन त्वयानुगृह्येत स एव धन्यः ॥ एवं शरीरव्यामोहरूपदोषनिवृत्त्या आत्मा केवलः शुद्धो भवतीति भावः । अत एव शिवयोगिनश्शरणाः सार्वजनिकहितदृष्ट्या एवमुपदिशन्ति । यूयं किमर्थं जनवक्रदृष्टेर्-निवृत्तये सम्मिलिता यतध्वे । स्वं स्वं शरीरं प्रथमं विशोध्य मनस्समाधित्सत मा परस्य । दुःखाय शोचिष्यथ सत्यमेतत् देवो न विश्वासमियात्तु तेन ॥ इति । एवं देहशोधनेनात्मसंस्कारं प्राप्तुं न केवलं शिवशरणाः किन्तु महर्षयोऽपि मानवमुत्तेजयन्ति । एवं शरीरात्मनोः स्वभावस्य स्वरूपस्य च व्यवस्थितत्वात् हे भारत अर्जुन त्वया नूतनतया यत्किञ्चित्कर्तुं न शक्यते ।  
+धर्मसाधनार्थमेवेश्वरानुग्रहा-त्समागतस्यास्य देहस्य सहकारेणैव शत्रुहननरूपो धर्मः अवश्यं कर्तव्य एव । अतः त्वं युध्यस्व युद्धं कुरु । युद्धकरणे न दोषः । यदर्थमयं देह आगतः तत्कार्यमवश्यं करणीयमेव । नो चेत् महती विनष्टिः संभवेत् । देहे स्वांतर्लीनस्येश्वरस्याग्रहेण त्वं विनश्यसि । आत्मकल्याणाभिलाषिभिः सर्वैरपि देहो न कदापि निन्द्यो भवितुमर्हति । परंतु देहात्मविवेकस्तावदधिगम्यः । एतादृशविवेकाभावादेव त्वं दुःखी संवृत्तः इति अर्जुनव्याजेन जागतिकान् सर्वानपि बोधयति परमात्मा ॥ १८ ॥
+
+विषयस्वरूपे एवं स्थिते यः कश्चित् देहात्मविवेकरहितः अहं कंचित् हन्मि अहं तेन हतः इति वा जानीयाच्चेत्सः भ्रान्त एवेत्याह -
+</details>
 
 </details>
 
@@ -1320,20 +1733,17 @@ Destructible are these bodies of the eternal (souls) who are dwellers in body, w
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-2.18 These bodiesof the Jiva (the embodied self) are said to have an end while the Jiva itself is eternal, indestructible and incomprehensibel.
-Therefore, fight O Bharata (Arjuna).
+2.18 These bodiesof the Jiva (the embodied self) are said to have an end while the Jiva itself is eternal, indestructible and incomprehensibel. Therefore, fight O Bharata (Arjuna).
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.18 These destructible bodies are said to belong to the everlasting,
-indestructible, indeterminable, embodied One. Therefore, O descendant of Bharata, join the battle.
+2.18 These destructible bodies are said to belong to the everlasting, indestructible, indeterminable, embodied One. Therefore, O descendant of Bharata, join the battle.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-2.18 The material bodies which this Eternal, Indestructible,
-Immeasurable Spirit inhabits are all finite. Therefore fight, O Valiant Man!
+2.18 The material bodies which this Eternal, Indestructible, Immeasurable Spirit inhabits are all finite. Therefore fight, O Valiant Man!
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -1348,18 +1758,43 @@ Immeasurable Spirit inhabits are all finite. Therefore fight, O Valiant Man!
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.18 अन्तवन्तः having an end; इमे these; देहाः bodies; नित्यस्य of the everlasting; उक्ताः are said; शरीरिणः of the embodied; अनाशिनः of the indestructible; अप्रमेयस्य of the immesaurable; तस्मात् therefore;
-युध्यस्व fight; भारत O Bharata.Commentary -- Lord Krishna explains to Arjuna the nature of the allpervading; immortal Self in a variety of ways and thus induces him to fight by removing his delusion; grief and despondency which are born of ignorance.
+2.18 अन्तवन्तः having an end; इमे these; देहाः bodies; नित्यस्य of the everlasting; उक्ताः are said; शरीरिणः of the embodied; अनाशिनः of the indestructible; अप्रमेयस्य of the immesaurable; तस्मात् therefore; युध्यस्व fight; भारत O Bharata.Commentary -- Lord Krishna explains to Arjuna the nature of the allpervading; immortal Self in a variety of ways and thus induces him to fight by removing his delusion; grief and despondency which are born of ignorance.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 These bodies of the eternal, imperishable, immeasurable, embodied self are said to have an end; therefore, fight, O descendant of Bharata.
+
+That which is characterised by a beginning and an end is being pointed out to be unreal: These bodies etc. These bodies, characterised by pleasure, pain, etc., of the embodied self, that is, the self which possesses a body, which (self) is eternal, exists always in the same condition, and consequently imperishable, and which is immeasurable, unlimited, are said to have an end by men of realization. Inasmuch as the self is indestructible and has no connection with pleasure, pain, etc., therefore giving up this grief born of confusion, fight, i.e., don't give up your duty.
 </details>
 
 <details><summary>Telang</summary>
 
 These bodies appertaining to the embodied (self) which is eternal, indestructible, and indefinable, are said to be perishable; therefore do engage in battle, O descendant of Bharata!
+</details>
+
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, fight, O Bharata.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of this indwelling Self, the ever-changeless, the indestructible, the illimitable,—these bodies are said to have an end. Fight therefore, O descendant of Bharata.
+
+> *Note:* Arjuna's grief which deters him from his duty of fighting against the Kauravas is born of ignorance as to the true nature of the Soul. Hence Sri Bhagavân's strong and repeated attempts to illumine him on the subject.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+These bodies of the embodied One, who iseternal, indestructible and immeasurable, areknown as finite. Therefore fight, O Bhârata. (18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+These bodies of the embodied One, who is eternal,. indestructible and bo ind boundless, are known as finite.Therefore fight, O Bhârata.॥(18)
+
+**अंतवंतः** having end; **इमे** these; **देहाः** bodies; **नित्यस्य** of the everlasting; **उक्ताः** (are) said; **शरीरिणः** of the embodied; **अनाशिनः** of the indestructible; **अप्रमेयस्य** of the immeasurable; **तस्मात्** therefore; **युद्ध्यस्व** fight (thou); **भारत** O Bharata.
 </details>
 </details>
 
@@ -1370,132 +1805,56 @@ These bodies appertaining to the embodied (self) which is eternal, indestructibl
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।2.18।। अविनाशी, अप्रमेय और नित्य रहनेवाले इस शरीरी के ये देह अन्तवाले
-कहे गये हैं। इसलिये हे अर्जुन! तुम युद्ध करो।
+॥2.18॥ अविनाशी, अप्रमेय और नित्य रहनेवाले इस शरीरी के ये देह अन्तवाले कहे गये हैं। इसलिये हे अर्जुन! तुम युद्ध करो।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-2.18।।***व्याख्या --*****'अनाशिनः'--**किसी कालमें, किसी कारणसे कभी
-किञ्चिन्मात्र भी जिसमें परिवर्तन नहीं होता, जिसकी क्षति नहीं होती, जिसका
-अभाव नहीं होता, उसका नाम **'अनाशी'** अर्थात् अविनाशी है।  
-**'अप्रमेयस्य'--**जो प्रमा-(प्रमाण-)का विषय नहीं है अर्थात् जो
-अन्तःकरण और इन्द्रियोंका विषय नहीं है, उसको 'अप्रमेय' कहते हैं।  
-जिसमें अन्तःकरण और इन्द्रियाँ प्रमाण नहीं होतीं, उसमें शास्त्र और
-सन्त-महापुरुष ही प्रमाण होते हैं, शास्त्र और सन्त-महापुरुष उन्हींके लिये
-प्रमाण होते हैं, जो श्रद्धालु हैं। जिसकी जिस शास्त्र और सन्तमें श्रद्धा
-होती है, वह उसी शास्त्र और सन्तके वचनोंको मानता है। इसलिये यह तत्त्व
-केवल श्रद्धाका विषय है,**(टिप्पणी प₀ 58.1)** प्रमाणका विषय नहीं।  
-शास्त्र और सन्त किसीको बाध्य नहीं करते कि तुम हमारेमें श्रद्धा करो।
-श्रद्धा करने अथवा न करनेमें मनुष्य स्वतन्त्र है। अगर वह शास्त्र और
-सन्तके वचनोंमें श्रद्धा करेगा, तो यह तत्त्व उसकी श्रद्धाका विषय है; और
-अगर वह श्रद्धा नहीं करेगा, तो यह तत्त्व उसकी श्रद्धाका विषय नहीं है।  
-**'नित्यस्य'--** यह नित्य-निरन्तर रहनेवाला है। किसी कालमें यह न रहता
-हो--ऐसी बात नहीं है अर्थात् यह सब कालमें सदा ही रहता है।  
-**'अन्तवन्त इमे देहा उक्ताः शरीरिणः'--**इस अविनाशी, अप्रमेय और नित्य
-शरीरीके सम्पूर्ण संसारमें जितने भी शरीर हैं, वे सभी अन्तवाले कहे गये
-हैं। अन्तवाले कहनेका तात्पर्य है कि इनका प्रतिक्षण अन्त हो रहा है। इनमें
-अन्तके सिवाय और कुछ है ही नहीं, केवल अन्त-ही-अन्त है।  
-उपर्युक्त पदोंमें शरीरीके लिये तो एकवचन दिया है और शरीरोंके लिये बहुवचन
-दिया है। इसका एक कारण तो यह है कि प्रत्येक प्राणीके स्थूल, सूक्ष्म और
-कारण--ये तीन शरीर होते हैं। दूसरा कारण यह है कि संसारके सम्पूर्ण
-शरीरोंमें एक ही शरीरी व्याप्त है। आगे चौबीसवें श्लोकमें भी इसको
-**'सर्वगतः'**पदसे सबमें व्यापक बतायेंगे। यह शरीरी तो अविनाशी है और
-इसके कहे जानेवाले सम्पूर्ण शरीर नाशवान् हैं। जैसे अविनाशीका कोई विनाश
-नहीं कर सकता, ऐसे ही नाशवान्को कोई अविनाशी नहीं बना सकता। नाशवान्का तो
-विनाशीपना ही नित्य रहेगा अर्थात् उसका तो नाश ही होगा।  
+2.18॥***व्याख्या --*****'अनाशिनः'--**किसी कालमें, किसी कारणसे कभी किञ्चिन्मात्र भी जिसमें परिवर्तन नहीं होता, जिसकी क्षति नहीं होती, जिसका अभाव नहीं होता, उसका नाम **'अनाशी'** अर्थात् अविनाशी है।  
+**'अप्रमेयस्य'--**जो प्रमा-(प्रमाण-)का विषय नहीं है अर्थात् जो अन्तःकरण और इन्द्रियोंका विषय नहीं है, उसको 'अप्रमेय' कहते हैं।  
+जिसमें अन्तःकरण और इन्द्रियाँ प्रमाण नहीं होतीं, उसमें शास्त्र और सन्त-महापुरुष ही प्रमाण होते हैं, शास्त्र और सन्त-महापुरुष उन्हींके लिये प्रमाण होते हैं, जो श्रद्धालु हैं। जिसकी जिस शास्त्र और सन्तमें श्रद्धा होती है, वह उसी शास्त्र और सन्तके वचनोंको मानता है। इसलिये यह तत्त्व केवल श्रद्धाका विषय है,**(टिप्पणी प॰ 58.1)** प्रमाणका विषय नहीं।  
+शास्त्र और सन्त किसीको बाध्य नहीं करते कि तुम हमारेमें श्रद्धा करो। श्रद्धा करने अथवा न करनेमें मनुष्य स्वतन्त्र है। अगर वह शास्त्र और सन्तके वचनोंमें श्रद्धा करेगा, तो यह तत्त्व उसकी श्रद्धाका विषय है; और अगर वह श्रद्धा नहीं करेगा, तो यह तत्त्व उसकी श्रद्धाका विषय नहीं है।  
+**'नित्यस्य'--** यह नित्य-निरन्तर रहनेवाला है। किसी कालमें यह न रहता हो--ऐसी बात नहीं है अर्थात् यह सब कालमें सदा ही रहता है।  
+**'अन्तवन्त इमे देहा उक्ताः शरीरिणः'--**इस अविनाशी, अप्रमेय और नित्य शरीरीके सम्पूर्ण संसारमें जितने भी शरीर हैं, वे सभी अन्तवाले कहे गये हैं। अन्तवाले कहनेका तात्पर्य है कि इनका प्रतिक्षण अन्त हो रहा है। इनमें अन्तके सिवाय और कुछ है ही नहीं, केवल अन्त-ही-अन्त है।  
+उपर्युक्त पदोंमें शरीरीके लिये तो एकवचन दिया है और शरीरोंके लिये बहुवचन दिया है। इसका एक कारण तो यह है कि प्रत्येक प्राणीके स्थूल, सूक्ष्म और कारण--ये तीन शरीर होते हैं। दूसरा कारण यह है कि संसारके सम्पूर्ण शरीरोंमें एक ही शरीरी व्याप्त है। आगे चौबीसवें श्लोकमें भी इसको **'सर्वगतः'**पदसे सबमें व्यापक बतायेंगे। यह शरीरी तो अविनाशी है और इसके कहे जानेवाले सम्पूर्ण शरीर नाशवान् हैं। जैसे अविनाशीका कोई विनाश नहीं कर सकता, ऐसे ही नाशवान्को कोई अविनाशी नहीं बना सकता। नाशवान्का तो विनाशीपना ही नित्य रहेगा अर्थात् उसका तो नाश ही होगा।  
 **विशेष बात**  
-यहाँ **'अन्तवन्त इमे देहाः'**कहनेका तात्पर्य है कि ये जो देह देखनेमें
-आते हैं, ये सब-के-सब नाशवान् हैं। पर ये देह किसके हैं;**'नित्यस्य',
-'अनाशिनः'--**ये देह नित्यके हैं, अविनाशीके हैं। तात्पर्य है कि
-नित्य-तत्त्वने, जिसका कभी नाश नहीं होता, इनको अपना मान रखा है। अपना
-माननेका अर्थ है कि अपनेको शरीरमें रख दिया और शरीरको अपनेमें रख लिया।
-अपनेको शरीरमें रखनेसे 'अहंता' अर्थात् 'मैं'-पन पैदा हो गया और शरीरको
-अपनेमें रखनेसे ममता अर्थात् मेरापन पैदा हो गया।  
-यह स्वयं जिन-जिन चीजोंमें अपनेको रखता चला जाता है, उन-उन चीजोंमें
-'मैं'-पन होता ही चला जाता है; जैसे--अपनेको धनमें रख दिया तो 'मैं धनी
-हूँ'; अपनेको राज्यमें रख दिया तो 'मैं राजा हूँ'; अपनेको विद्यामें रख
-दिया तो 'मैं विद्वान् हूँ'; अपनेको बुद्धिमें रख दिया तो 'मैं बुद्धिमान्
-हूँ'; अपनेको सिद्धियों में ख दिया तो 'मैं सिद्ध हूँ'; अपनेको शरीरमें रख
-दिया तो 'मैं शरीर हूँ'; आदि-आदि।  
-यह स्वयं जिन-जिन चीजोंको अपनेमें रखता चला जाता है, उन-उन चीजोंमें
-'मेरा'-पन होता ही चला जाता है; जैसे--कुटुम्बको अपनेमें रख लिया तो
-'कुटुम्ब मेरा है'; धनको अपनेमें रख लिया तो 'धन मेरा है'; बुद्धिको
-अपनेमें रख लिया तो ;बुद्धि मेरी है'; शरीरको अपनेमें रख लिया तो 'शरीर
-मेरा है'; आदि-आदि।  
-जडताके साथ 'मैं' और 'मेरा'-पन होनेसे ही मात्र विकार पैदा होते हैं।
-तात्पर्य है कि शरीर और मैं (स्वयं)--दोनों अलग-अलग हैं, इस विवेकको
-महत्त्व न देनेसे ही मात्र विकार पैदा होते हैं। परन्तु जो इस विवेकको आदर
-देते हैं महत्व देते हैं वे पण्डित होते हैं। ऐसे पण्डितलोग कभी शोक नहीं
-करते; क्योंकि सत् सत् ही है और असत् असत् ही है--इसका उनको ठीक अनुभव हो
-जाता है।  
+यहाँ **'अन्तवन्त इमे देहाः'**कहनेका तात्पर्य है कि ये जो देह देखनेमें आते हैं, ये सब-के-सब नाशवान् हैं। पर ये देह किसके हैं;**'नित्यस्य', 'अनाशिनः'--**ये देह नित्यके हैं, अविनाशीके हैं। तात्पर्य है कि नित्य-तत्त्वने, जिसका कभी नाश नहीं होता, इनको अपना मान रखा है। अपना माननेका अर्थ है कि अपनेको शरीरमें रख दिया और शरीरको अपनेमें रख लिया। अपनेको शरीरमें रखनेसे 'अहंता' अर्थात् 'मैं'-पन पैदा हो गया और शरीरको अपनेमें रखनेसे ममता अर्थात् मेरापन पैदा हो गया।  
+यह स्वयं जिन-जिन चीजोंमें अपनेको रखता चला जाता है, उन-उन चीजोंमें 'मैं'-पन होता ही चला जाता है; जैसे--अपनेको धनमें रख दिया तो 'मैं धनी हूँ'; अपनेको राज्यमें रख दिया तो 'मैं राजा हूँ'; अपनेको विद्यामें रख दिया तो 'मैं विद्वान् हूँ'; अपनेको बुद्धिमें रख दिया तो 'मैं बुद्धिमान् हूँ'; अपनेको सिद्धियों में ख दिया तो 'मैं सिद्ध हूँ'; अपनेको शरीरमें रख दिया तो 'मैं शरीर हूँ'; आदि-आदि।  
+यह स्वयं जिन-जिन चीजोंको अपनेमें रखता चला जाता है, उन-उन चीजोंमें 'मेरा'-पन होता ही चला जाता है; जैसे--कुटुम्बको अपनेमें रख लिया तो 'कुटुम्ब मेरा है'; धनको अपनेमें रख लिया तो 'धन मेरा है'; बुद्धिको अपनेमें रख लिया तो ;बुद्धि मेरी है'; शरीरको अपनेमें रख लिया तो 'शरीर मेरा है'; आदि-आदि।  
+जडताके साथ 'मैं' और 'मेरा'-पन होनेसे ही मात्र विकार पैदा होते हैं। तात्पर्य है कि शरीर और मैं (स्वयं)--दोनों अलग-अलग हैं, इस विवेकको महत्त्व न देनेसे ही मात्र विकार पैदा होते हैं। परन्तु जो इस विवेकको आदर देते हैं महत्व देते हैं वे पण्डित होते हैं। ऐसे पण्डितलोग कभी शोक नहीं करते; क्योंकि सत् सत् ही है और असत् असत् ही है--इसका उनको ठीक अनुभव हो जाता है।  
   
-**'तस्मात् (टिप्पणी प₀ 58.2) युध्यस्व'--**भगवान् अर्जुनके लिये आज्ञा
-देते हैं कि सत्-असत् को ठीक समझकर तुम युद्ध करो अर्थात् प्राप्त
-कर्तव्यका पालन करो। तात्पर्य है कि शरीर तो अन्तवाला है और शरीरी अविनाशी
-है। इन दोनों--शरीर--शरीरीकी दृष्टिसे शोक बन ही नहीं सकता। अतः शोकका
-त्याग करके युद्ध करो।  
+**'तस्मात् (टिप्पणी प॰ 58.2) युध्यस्व'--**भगवान् अर्जुनके लिये आज्ञा देते हैं कि सत्-असत् को ठीक समझकर तुम युद्ध करो अर्थात् प्राप्त कर्तव्यका पालन करो। तात्पर्य है कि शरीर तो अन्तवाला है और शरीरी अविनाशी है। इन दोनों--शरीर--शरीरीकी दृष्टिसे शोक बन ही नहीं सकता। अतः शोकका त्याग करके युद्ध करो।  
 **विशेष बात**  
-यहाँ सत्रहवें और अठारहवें--इन दोनों श्लोकोंमें विशेषतासे सत्तत्त्वका ही
-विवेचन हुआ है। कारण कि इस पूरे प्रकरणमें भगवान्का लक्ष्य सत्का बोध
-करानेमें ही है। सत्का बोध हो जानेसे असत्की निवृत्ति स्वतः हो जाती है।
-फिर किसी प्रकारका किञ्चिन्मात्र भी सन्देह नहीं रहता। इस प्रकार सत्का
-अनुभव करके निःसंदिग्ध होकर कर्तव्यका पालन करना चाहिये। इस विवेचनसे यह
-बात सिद्ध होती है कि साङ्ख्ययोग एवं कर्मयोगमें किसी विशेष वर्ण और आश्रमकी
-आवश्यकता नहीं है। अपने कल्याणके लिये चाहे साङ्ख्ययोगका अनुष्ठान करे, चाहे
-कर्मयोगका अनुष्ठान करे, इसमें मनुष्यकी पूर्ण स्वतन्त्रता है। परन्तु
-व्यावहारिक काम करनेमें वर्ण और आश्रमके अनुसार शास्त्रीय विधानकी परम
-आवश्यकता है, तभी तो यहाँ साङ्ख्ययोगके अनुसार सत्-असत् को विवेचन करते हुए
-भगवान् युद्ध करनेकी अर्थात् कर्तव्य-कर्म करनेकी आज्ञा देते हैं।  
+यहाँ सत्रहवें और अठारहवें--इन दोनों श्लोकोंमें विशेषतासे सत्तत्त्वका ही विवेचन हुआ है। कारण कि इस पूरे प्रकरणमें भगवान्का लक्ष्य सत्का बोध करानेमें ही है। सत्का बोध हो जानेसे असत्की निवृत्ति स्वतः हो जाती है। फिर किसी प्रकारका किञ्चिन्मात्र भी सन्देह नहीं रहता। इस प्रकार सत्का अनुभव करके निःसंदिग्ध होकर कर्तव्यका पालन करना चाहिये। इस विवेचनसे यह बात सिद्ध होती है कि साङ्ख्ययोग एवं कर्मयोगमें किसी विशेष वर्ण और आश्रमकी आवश्यकता नहीं है। अपने कल्याणके लिये चाहे साङ्ख्ययोगका अनुष्ठान करे, चाहे कर्मयोगका अनुष्ठान करे, इसमें मनुष्यकी पूर्ण स्वतन्त्रता है। परन्तु व्यावहारिक काम करनेमें वर्ण और आश्रमके अनुसार शास्त्रीय विधानकी परम आवश्यकता है, तभी तो यहाँ साङ्ख्ययोगके अनुसार सत्-असत् को विवेचन करते हुए भगवान् युद्ध करनेकी अर्थात् कर्तव्य-कर्म करनेकी आज्ञा देते हैं।  
   
-आगे तेरहवें अध्यायमें जहाँ ज्ञानके साधनोंका वर्णन किया गया है, वहाँ भी
-**'असक्तिरनभिष्वङ्गः पुत्रदारगृहादिषु'--**(13। 9) कहकर पुत्र, स्त्री,
-घर आदिकी आसक्तिका निषेध किया है। अगर संन्यासी ही साङ्ख्य-योगके अधिकारी
-होते तो पुत्र, स्त्री, घर आदिमें आसक्ति-रहित होनेके लिये कहनेकी आवश्यकता
-ही नहीं थी; क्योंकि संन्यासीके पुत्र-स्त्री आदि होते ही नहीं।  
-इस तरह गीतापर विचार करनेसे साङ्ख्ययोग एवं कर्मयोग--दोनों
-परमात्मप्राप्तिके स्वतन्त्र साधन सिद्ध हो जाते हैं। ये किसी वर्ण और
-आश्रमपर किञ्चिन्मात्र भी अवलम्बित नहीं हैं।  
+आगे तेरहवें अध्यायमें जहाँ ज्ञानके साधनोंका वर्णन किया गया है, वहाँ भी **'असक्तिरनभिष्वङ्गः पुत्रदारगृहादिषु'--**(13। 9) कहकर पुत्र, स्त्री, घर आदिकी आसक्तिका निषेध किया है। अगर संन्यासी ही साङ्ख्य-योगके अधिकारी होते तो पुत्र, स्त्री, घर आदिमें आसक्ति-रहित होनेके लिये कहनेकी आवश्यकता ही नहीं थी; क्योंकि संन्यासीके पुत्र-स्त्री आदि होते ही नहीं।  
+इस तरह गीतापर विचार करनेसे साङ्ख्ययोग एवं कर्मयोग--दोनों परमात्मप्राप्तिके स्वतन्त्र साधन सिद्ध हो जाते हैं। ये किसी वर्ण और आश्रमपर किञ्चिन्मात्र भी अवलम्बित नहीं हैं।  
   
-***सम्बन्ध --***पूर्वश्लोकतक शरीरीको अविनाशी जाननेवालोंकी बात कही। अब
-उसी बातको अन्वय और व्यतिरेकरीतिसे दृढ़ करनेके लिये जो शरीरीको अविनाशी
-नहीं जानते उनकी बात आगेके श्लोकमें कहते हैं।
+***सम्बन्ध --***पूर्वश्लोकतक शरीरीको अविनाशी जाननेवालोंकी बात कही। अब उसी बातको अन्वय और व्यतिरेकरीतिसे दृढ़ करनेके लिये जो शरीरीको अविनाशी नहीं जानते उनकी बात आगेके श्लोकमें कहते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।2.18।। आत्मा द्वारा धारण किये हुये भौतिक शरीर नाशवान् हैं जबकि आत्मा
-नित्य अविनाशी और अप्रमेय अर्थात् बुद्धि के द्वारा जानी नहीं जा सकती।
-यहाँ आत्मा नित्य और अविनाशी है ऐसा कहने का अभिप्राय यह है कि आत्मा का न
-पूर्णत नाश होता है और न अंशत।  
-नित्य आत्मतत्त्व को अज्ञेय कहा है जिसका अर्थ यह नहीं कि वह अज्ञात है।
-इसका तात्पर्य यह है कि जिस प्रकार हम इन्द्रियों के द्वारा विषयों को
-जानते हैं उस प्रकार इस आत्मा को नहीं जाना जा सकता। इसका कारण यह है कि
-इन्द्रियाँ मन और बुद्धि आदि हमारे ज्ञान प्राप्ति के साधन हैं वे स्वत जड़
-हैं और चैतन्य आत्मा की उपस्थिति में ही वे अन्य वस्तुओं को प्रकाशित कर
-सकते हैं। अब जिस चैतन्य के कारण इन्द्रियाँ आदि उपकरण विषयों को ग्रहण
-करने में समर्थ होते हैं तब उसी चैतन्य को वे प्रत्यक्ष विषय के रूप में
-किस प्रकार जान सकते हैं यह सर्वथा असम्भव है और इसी दृष्टि से यहाँ आत्मा
-को अज्ञेय कहा गया है। आत्मा स्वत सिद्ध है।  
-इसलिये हे भारत तुम युद्ध करो वास्तव में इस वाक्य के द्वारा सबको युद्ध
-करने का आदेश नहीं दिया गया है। जिस धर्म की आधारशिला क्षमा और उदार
-सहिष्णुता है उसी धर्म के शास्त्रीय ग्रन्थों में इस प्रकार का युद्ध का
-नारा संभव नहीं हो सकता। कोई टीकाकार यदि ऐसा अर्थ करता है तो वह अनुचित है
-और वह गीता को महाभारत के सन्दर्भ में नहीं पढ़ रहा है। हे भारत तुम युद्ध
-करो ये शब्द धर्म का आह्वान है प्रत्येक व्यक्ति के लिये जिससे वह पराजय की
-प्रवृत्ति को छोड़कर जीवन में आने वाली प्रत्येक परिस्थिति का निष्ठापूर्वक
-और साहस के साथ सामना करे। अधर्म का सक्रिय प्रतिकार यह गीता में श्रीकृष्ण
-का मुख्य संदेश है।  
-अब आगे भगवान् उपनिषदों के दो मन्त्र सिद्ध करने के लिये उद्धृत करते हैं
-कि शास्त्र का मुख्य प्रयोजन संसार के मूल कारण मोह अविद्या की निवृत्ति
-करना है। भगवान् कहते हैं यह तुम्हारी मिथ्या धारणा है कि भीष्म और द्रोण
-मेरे द्वारा मारे जायेंगे और मैं उनका हत्यारा बनूँगा৷৷. कैसे
+॥2.18॥ आत्मा द्वारा धारण किये हुये भौतिक शरीर नाशवान् हैं जबकि आत्मा नित्य अविनाशी और अप्रमेय अर्थात् बुद्धि के द्वारा जानी नहीं जा सकती। यहाँ आत्मा नित्य और अविनाशी है ऐसा कहने का अभिप्राय यह है कि आत्मा का न पूर्णत नाश होता है और न अंशत।  
+नित्य आत्मतत्त्व को अज्ञेय कहा है जिसका अर्थ यह नहीं कि वह अज्ञात है। इसका तात्पर्य यह है कि जिस प्रकार हम इन्द्रियों के द्वारा विषयों को जानते हैं उस प्रकार इस आत्मा को नहीं जाना जा सकता। इसका कारण यह है कि इन्द्रियाँ मन और बुद्धि आदि हमारे ज्ञान प्राप्ति के साधन हैं वे स्वत जड़ हैं और चैतन्य आत्मा की उपस्थिति में ही वे अन्य वस्तुओं को प्रकाशित कर सकते हैं। अब जिस चैतन्य के कारण इन्द्रियाँ आदि उपकरण विषयों को ग्रहण करने में समर्थ होते हैं तब उसी चैतन्य को वे प्रत्यक्ष विषय के रूप में किस प्रकार जान सकते हैं यह सर्वथा असम्भव है और इसी दृष्टि से यहाँ आत्मा को अज्ञेय कहा गया है। आत्मा स्वत सिद्ध है।  
+इसलिये हे भारत तुम युद्ध करो वास्तव में इस वाक्य के द्वारा सबको युद्ध करने का आदेश नहीं दिया गया है। जिस धर्म की आधारशिला क्षमा और उदार सहिष्णुता है उसी धर्म के शास्त्रीय ग्रन्थों में इस प्रकार का युद्ध का नारा संभव नहीं हो सकता। कोई टीकाकार यदि ऐसा अर्थ करता है तो वह अनुचित है और वह गीता को महाभारत के सन्दर्भ में नहीं पढ़ रहा है। हे भारत तुम युद्ध करो ये शब्द धर्म का आह्वान है प्रत्येक व्यक्ति के लिये जिससे वह पराजय की प्रवृत्ति को छोड़कर जीवन में आने वाली प्रत्येक परिस्थिति का निष्ठापूर्वक और साहस के साथ सामना करे। अधर्म का सक्रिय प्रतिकार यह गीता में श्रीकृष्ण का मुख्य संदेश है।  
+अब आगे भगवान् उपनिषदों के दो मन्त्र सिद्ध करने के लिये उद्धृत करते हैं कि शास्त्र का मुख्य प्रयोजन संसार के मूल कारण मोह अविद्या की निवृत्ति करना है। भगवान् कहते हैं यह तुम्हारी मिथ्या धारणा है कि भीष्म और द्रोण मेरे द्वारा मारे जायेंगे और मैं उनका हत्यारा बनूँगा… कैसे
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।2.18।। इस नाशरहित अप्रमेय नित्य देही आत्मा के ये सब शरीर नाशवान् कहे
-गये हैं। इसलिये हे भारत ! तुम युद्ध करो।।
+॥2.18॥ इस नाशरहित अप्रमेय नित्य देही आत्मा के ये सब शरीर नाशवान् कहे गये हैं। इसलिये हे भारत ! तुम युद्ध करो॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+इस नाशरहित, अप्रमेय, नित्यस्वरूप जीवात्माके ये सब शरीर नाशवान् कहे गये हैं। इसलिये हे भरतवंशी अर्जुन! तू युद्ध कर॥१८॥  
+सम्बन्ध—अर्जुनने जो यह बात कही थी कि ‘मैं इनको मारना नहीं चाहता और यदि वे मुझे मार डालें तो वह मेरे लिये क्षेमतर होगा’ उसका समाधान करनेके लिये अगले श्लोकोंमें आत्माको मरने या मारनेवाला मानना अज्ञान है, यह कहते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥2.18॥ यह देह तो मरणशील है, लेकिन शरीर में बैठने वाला अन्तहीन कहा जाता है । इस आत्मा का न तो अन्त है और न ही इसका कोई मेल है, इसलिऐ युद्ध करो हे भारत ॥
 </details>
 </details>
 

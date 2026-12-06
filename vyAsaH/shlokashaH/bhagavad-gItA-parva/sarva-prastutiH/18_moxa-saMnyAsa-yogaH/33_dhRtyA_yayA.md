@@ -16,7 +16,7 @@ title = "33 धृत्या यया"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/33_dhRtyA_yayA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 धृत्या यया धारयते मनःप्राणेन्द्रियक्रियाः।  
 योगेनाव्यभिचारिण्या धृतिः सा पार्थ सात्त्विकी॥18.33॥
@@ -39,6 +39,7 @@ title = "33 धृत्या यया"
 ॥18.33॥ **यया धृत्या योगेनाव्यभिचारिण्या मनः-प्राणेन्द्रियाणां क्रियाः** पुरुषो **धारयते** --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That Dhrti by which one through unswerving Yoga sustains the activities of the mind and the vital force and the sense-organs is said to be of the nature of Sattva.
@@ -48,6 +49,7 @@ That Dhrti by which one through unswerving Yoga sustains the activities of the m
 योगो मोक्ष-साधन-भूतं भगवद्-उपासनम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Yoga is worship of the Lord which forms the means for release.
@@ -64,6 +66,7 @@ That Dhrti by which one through unswerving Yoga sustains the activities of the m
 योगेन प्रयोजन-भूतेनाव्यभिचारिण्या योगोद्देशेन प्रवृत्तास् तत्-साधन-भूता मनः-प्रभृतीनां क्रिया यया धृत्या धारयते, **सा सात्त्विकी**त्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The meaning is that the Dhrti or fortitude by means of which one sustains the activities of the mind and other organs in the practice of Yoga (worship) until one's object is accomplished, is of the nature of Sattva.
@@ -100,6 +103,10 @@ The meaning is that the Dhrti or fortitude by means of which one sustains the ac
 <details><summary>Govindacharya</summary>
 
 'That is Sātvikā-Purpose, Pārtha!,—that of unerring Yoga,—by which the energies of mind prāṇa and the senses are sustained.'
+
+'That Purpose of unerring Yoga (concentratedness), by the strength of which a person sustains all the energies of manas (mind), prāṇa (vitality), and the senses,' is the paraphrase. Yoga = The meditation on Bhagavān, which is the Means for release (moksha). This Yoga is the only efficacious one and should be done with singleness of purpose: (the efficacy consisting in the effecting of the highest beatific bliss for man, and singleness consisting in the discarding of all other fruits antagonistic to moksha, vide., Tātparya-chandrika).
+
+Now, the mind, the vitality (or the organic life of the body), the senses and all acts of a person, to, as means, be made to be engrossed in the achievement of such a Yoga, is the Sātvika-Purpose or Will.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -293,6 +300,13 @@ So the steadfastness which one has controlling the mind, senses etc to engage in
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) That persisting perseverance (DhRuthi, firmness) is Saathvik in nature, which maintains an unswerving activity of the mind, the vital forces (PraaNa) and the sense-organs, through a pure uncontaminated Yoga, like a Pathivratha.
+
+(Yoga is worship and that worship of the Supreme Lord Sriman-Narayana, who is also known as Bhagavaan Sri-Krishna, should be exclusive, not contaminated with any kind of vyabhichaaram in that Yoga. Then only that Yoga will become the means of attaining Punaraavruththi-Rahitha-SaaSwatha-Sri-VaikunTa-Praapthi. This is the Third time Bhagavaan Sri-Krishna is using the word vyabhichaaram in our holiest of the holiest Scripture – Bhagavad-Gita, the First time in 13-10, the Second time in 14-26 and the Third time now, in 18-33. We have taken Millions of births and failed to attain Salvation and that-is-why we are still here on this planet Earth, in this Material world, in this present human body. May we all be fortunate to make this life as our last life. We all can practice that kind of Pathivrathaa-Bhakthi, as told repeatedly by Bhagavaan Sri-Krishna, and attain the Lotus Feet of our Divine Parents - SriMahaa-Lakshmi and Lord Sriman-NaaraayaNa in Sri-VaikunTam, at the end of this life and never be born again. Let us practice Pathivrathaa-Bhakthi of the Gopika-s and our Salvation is guaranteed).
+</details>
 </details>
 
 </div>
@@ -302,94 +316,87 @@ Sloka
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥18.33॥ --,**धृत्या यया** -- अव्यभिचारिण्या इति व्यवहितेन संबन्धः; **धारयते** किम् **मनःप्राणेन्द्रियक्रियाः** मनश्च प्राणाश्च इन्द्रियाणि च मनःप्राणेन्द्रियाणि; तेषां क्रियाः चेष्टाः; ताः उच्छास्त्रमार्गप्रवृत्तेः धारयते धारयति -- धृत्या हि धार्यमाणाः उच्छास्त्रमार्गविषयाः न भवन्ति -- योगेन समाधिना; अव्यभिचारिण्या; नित्यसमाध्यनुगतया इत्यर्थः। एतत् उक्तं भवति -- अव्यभिचारिण्या धृत्या मनःप्राणेन्द्रियक्रियाः धार्यमाणाः योगेन धारयतीति। या एवंलक्षणा धृतिः; सा पार्थ; सात्त्विकी॥
-</details>
+॥18.33॥ --,**धृत्या यया** -- अव्यभिचारिण्या इति व्यवहितेन संबन्धः; **धारयते** किम् **मनःप्राणेन्द्रियक्रियाः** मनश्च प्राणाश्च इन्द्रियाणि च मनःप्राणेन्द्रियाणि; तेषां क्रियाः चेष्टाः; ताः उच्छास्त्रमार्गप्रवृत्तेः धारयते धारयति -- धृत्या हि धार्यमाणाः उच्छास्त्रमार्गविषयाः न भवन्ति -- योगेन समाधिना; अव्यभिचारिण्या; नित्यसमाध्यनुगतया इत्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.33॥ --,**धृत्या यया** -- अव्यभिचारिण्या इति व्यवहितेन संबन्धः; **धारयते** किम् **मनःप्राणेन्द्रियक्रियाः** मनश्च प्राणाश्च इन्द्रियाणि च मनःप्राणेन्द्रियाणि; तेषां क्रियाः चेष्टाः; ताः उच्छास्त्रमार्गप्रवृत्तेः धारयते धारयति -- धृत्या हि धार्यमाणाः उच्छास्त्रमार्गविषयाः न भवन्ति -- योगेन समाधिना; अव्यभिचारिण्या; नित्यसमाध्यनुगतया इत्यर्थः। एतत् उक्तं भवति -- अव्यभिचारिण्या धृत्या मनःप्राणेन्द्रियक्रियाः धार्यमाणाः योगेन धारयतीति। या एवंलक्षणा धृतिः; सा पार्थ; सात्त्विकी॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.33 O Partha, dhrtya, the firmness; (-is connected with the remote
-word) avyabhicarinya, that is unfailing; yogena, through concentration,
-i.e. (the firmness that is) ever associated with samadhi (absorption in
-Brahman); yaya, with which; dharayate, one
-restrains;-what;-manah-prana-indriya-kriyah, the functions of the mind,
-vital forces and organs-restrains them from tending towards the path
-opposed to the scriptures-. Indeed, when restrained with firmness, they
-do not incline towards objects prohibited by the scriptures. Sa, that;
-dhrtih, firmness, which is of this kind; is sattviki, born of sattva.
-What is mean is that when one restrains the functions of the mind, vital
-forces and organs with unfailing firmness, one does so through yoga,
-concentration.
+18.33 O Partha, dhrtya, the firmness; (-is connected with the remote word) avyabhicarinya, that is unfailing; yogena, through concentration, i.e. (the firmness that is) ever associated with samadhi (absorption in Brahman); yaya, with which; dharayate, one restrains;-what;-manah-prana-indriya-kriyah, the functions of the mind, vital forces and organs-restrains them from tending towards the path opposed to the scriptures-. Indeed, when restrained with firmness, they do not incline towards objects prohibited by the scriptures.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.33॥ धृति शब्दके साथ दूर पड़े हुए अव्यभिचारिणी शब्दका सम्बन्ध है।
-जिस अव्यभिचारिणी धृतिके द्वारा; अर्थात् सदा समाधिमें लगी हुईजिस धारणाके
-द्वारा; समाधियोगसे मन; प्राण और इन्द्रियोंकी सब क्रियाएँ धारण की जाती
-हैं; अर्थात् मन; प्राण और इन्द्रियोंकी सब चेष्टाएँ जिसके द्वारा
-शास्त्रविरुद्ध प्रवृत्तिसे रोकी जाती हैं; ( वह धृति सात्त्विकी है )। (
-सात्त्विकी ) धृतिद्वारा धारण की हुई ( इन्द्रियाँ ) ही शास्त्रविरुद्ध
-विषयमें प्रवृत्त नहीं होतीं। कहनेका तात्पर्य यह है कि धारण करनेवाला
-मनुष्य; जिस अव्यभिचारिणी धृतिके द्वारा समाधियोगसे मन; प्राण और
-इन्द्रियोंकी चेष्टाओंको धारण किया करता है; हे पार्थ वह इस प्रकारकी धृति
-सात्त्विकी है।
+॥18.33॥ धृति शब्दके साथ दूर पड़े हुए अव्यभिचारिणी शब्दका सम्बन्ध है। जिस अव्यभिचारिणी धृतिके द्वारा; अर्थात् सदा समाधिमें लगी हुईजिस धारणाके द्वारा; समाधियोगसे मन; प्राण और इन्द्रियोंकी सब क्रियाएँ धारण की जाती हैं; अर्थात् मन; प्राण और इन्द्रियोंकी सब चेष्टाएँ जिसके द्वारा शास्त्रविरुद्ध प्रवृत्तिसे रोकी जाती हैं; ( वह धृति सात्त्विकी है )। ( सात्त्विकी ) धृतिद्वारा धारण की हुई ( इन्द्रियाँ ) ही शास्त्रविरुद्ध विषयमें प्रवृत्त नहीं होतीं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.33॥ इदानीं धृति-त्रैविध्यं व्युत्पिपादयिषुरादौ सात्त्विकीं धृतिं
-व्युत्पादयति -- **धृत्येति।** निर्दिष्टानां चेष्टानां कथं धृत्या धारणं
-तत्राह -- **ता इति।** तद् एवानुभवेन साधयति -- **धृत्या हीति।**
-ध्रियते ऽनयेति धृतिर् यत्न-विशेषस्तया धृत्या  
-धार्यमाणा यथोपदिष्टाश्चेष्टाः
-शास्त्रम् अतिक्रम्य नार्थान्तरावगाहिन्यो भवन्तीत्यर्थः।  
-धृतिम् एव
-समाध्य-विनाभूतत्वेन विशिनष्टि -- **योगेनेति।** ननु धृतेर् नियमेन
-समाध्य्-अनुगतत्वं कथम् उक्त-क्रिया-धारणोपयोगीत्याशङ्क्याह -- **एतद् इति।**
-उक्त-क्रिया-धारयमाणो योगेन ब्रह्मणि
-समाधानेनैकाग्र्येणाव्यभिचारिण्याविनाभूतया धृत्या धारयत्यन्यथ
-तद् अविनाभावाभावे नियमेन तद् धारणा-सिद्धेर् इत्य् अर्थः।
+॥18.33॥ इदानीं धृति-त्रैविध्यं व्युत्पिपादयिषुरादौ सात्त्विकीं धृतिं व्युत्पादयति -- **धृत्येति।** निर्दिष्टानां चेष्टानां कथं धृत्या धारणं तत्राह -- **ता इति।** तद् एवानुभवेन साधयति -- **धृत्या हीति।** ध्रियते ऽनयेति धृतिर् यत्न-विशेषस्तया धृत्या  
+धार्यमाणा यथोपदिष्टाश्चेष्टाः शास्त्रम् अतिक्रम्य नार्थान्तरावगाहिन्यो भवन्तीत्यर्थः। धृतिम् एव समाध्य-विनाभूतत्वेन विशिनष्टि -- **योगेनेति।** ननु धृतेर् नियमेन समाध्य्-अनुगतत्वं कथम् उक्त-क्रिया-धारणोपयोगीत्याशङ्क्याह -- **एतद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उऱुदियाय् ऎऩ्बदुडऩ् तळ्ळि उळ्ळ अव्यबिसारिa = माऱु पडाददु ऎऩ्बदऱ्कु सम्बन्दम् इरुक्किऱदु। ऎदिल् उऱुदियाग (ताङ् गुगिऩ्ऱदु) इरुक्किऱदु ऎऩिल् मऩम्, पिराणऩ्, इन्दिरियङ्गळ् इवैगळिऩ् सॆयल्गळ् उऱुदियाग सास्तिरत्तिल् इल्लादवैगळिल् पिरविरुत्तिप्पदु इल्लै। योगत्तिऩाल् ऎऩ्ऱाल् समादि याल् ऎप्पॊऴुदुम् माऱुबडामल् तॊडर्वदु ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+एतत् उक्तं भवति -- अव्यभिचारिण्या धृत्या मनःप्राणेन्द्रियक्रियाः धार्यमाणाः योगेन धारयतीति। या एवंलक्षणा धृतिः; सा पार्थ; सात्त्विकी॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sa, that; dhrtih, firmness, which is of this kind; is sattviki, born of sattva. What is mean is that when one restrains the functions of the mind, vital forces and organs with unfailing firmness, one does so through yoga, concentration.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कहनेका तात्पर्य यह है कि धारण करनेवाला मनुष्य; जिस अव्यभिचारिणी धृतिके द्वारा समाधियोगसे मन; प्राण और इन्द्रियोंकी चेष्टाओंको धारण किया करता है; हे पार्थ वह इस प्रकारकी धृति सात्त्विकी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्त-क्रिया-धारयमाणो योगेन ब्रह्मणि समाधानेनैकाग्र्येणाव्यभिचारिण्याविनाभूतया धृत्या धारयत्यन्यथ तद् अविनाभावाभावे नियमेन तद् धारणा-सिद्धेर् इत्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+माऱुबडाद उऱुदियिऩाल् मऩ, पिराण इन्दिरियङ्गळिऩ् सॆयल्गळै अडक्कियदाल् ऒरुमुगप्पट्टु अदिलिरुन्दु नीङ्गाद उऱुदियुडऩ् योगत्तिल् इरुन्दु नीङ्गामल् इरुप्पदऱ्काग अवऱ्ऱै उऱुदियाग अडक्कि इरुत्तल् सात्वीग त्रुदियागुम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.33॥ यया धृत्या अव्यभिचारिण्या समाध्य्-अनुगतया मनः-प्राणेन्द्रियाणां
-क्रियाश् चेष्टाः संकल्पं श्वास-प्रश्वासौ शब्दादि-ग्रहणं च योगेन
-चित्त-वृत्ति-निरोधेन ऐकाग्र्येण वा संयत्तास् तास् तथैव
-निरोधावस्थायामैकाग्र्यावस्थायां वा धारयते चिरमवस्थापयति सा धृतिः पार्थ;
-सात्त्विकी।
+॥18.33॥ यया धृत्या अव्यभिचारिण्या समाध्य्-अनुगतया मनः-प्राणेन्द्रियाणां क्रियाश् चेष्टाः संकल्पं श्वास-प्रश्वासौ शब्दादि-ग्रहणं च योगेन चित्त-वृत्ति-निरोधेन ऐकाग्र्येण वा संयत्तास् तास् तथैव निरोधावस्थायामैकाग्र्यावस्थायां वा धारयते चिरमवस्थापयति सा धृतिः पार्थ; सात्त्विकी।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.33॥ एवं बुद्धेस् त्रै-विध्यं विभज्य धृतेस् त्रै-विध्यं विभजन्नादौ
-सात्त्विकीं धृतिम् आह-धृत्या यया योगेन समाधानेना-व्यभिचारिण्या
-नित्य-समाध्यनुगतया मनः-प्राणेन्द्रियाणां क्रियाश् चेष्टा
-उच्छास्त्र–मार्ग-प्रवृत्तीर् धारयति।  
-धृत्या हि धार्यमाणा उच्छास्त्र-विषया न
-भवन्ति।  
+॥18.33॥ एवं बुद्धेस् त्रै-विध्यं विभज्य धृतेस् त्रै-विध्यं विभजन्नादौ सात्त्विकीं धृतिम् आह-धृत्या यया योगेन समाधानेना-व्यभिचारिण्या नित्य-समाध्यनुगतया मनः-प्राणेन्द्रियाणां क्रियाश् चेष्टा उच्छास्त्र–मार्ग-प्रवृत्तीर् धारयति।  
+धृत्या हि धार्यमाणा उच्छास्त्र-विषया न भवन्ति।  
 एतद् उक्तं भवति।  
-उक्त-क्रिया धार्यमाणा योगेन ब्रह्मणि
-समाधानेनैकाग्र्येणाऽव्यभिचारिण्या धृत्या धारयतीत्येवं-लक्षणा या धृतिः सा
-पार्थ सात्त्विकी।
+उक्त-क्रिया धार्यमाणा योगेन ब्रह्मणि समाधानेनैकाग्र्येणाऽव्यभिचारिण्या धृत्या धारयतीत्येवं-लक्षणा या धृतिः सा पार्थ सात्त्विकी।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.33॥ इदानीं धृतेस् त्रै-विध्यम् आह त्रिभिः -- धृत्येत्यादिना।  
-योगेन
-समाधिना ऽव्यभिचारिण्या ऽविनाभूतया समाधि-व्याप्तया यया धृत्या प्रयत्नेन मनसः
-प्राणस्येन्द्रियाणां च क्रियाश् चेष्टा धारयते
-उच्छास्त्र-प्रवृत्तेर्निरुणद्धि यस्यां सत्याम् अवश्यं समाधिर् भवति यया च
-धार्यमाणा मनआदि-क्रियाः शास्त्रम् अतिक्रम्य  
-नार्थान्तरमवगहान्ते धृतिः सा
-पार्थ; सात्त्विकी।
+योगेन समाधिना ऽव्यभिचारिण्या ऽविनाभूतया समाधि-व्याप्तया यया धृत्या प्रयत्नेन मनसः प्राणस्येन्द्रियाणां च क्रियाश् चेष्टा धारयते उच्छास्त्र-प्रवृत्तेर्निरुणद्धि यस्यां सत्याम् अवश्यं समाधिर् भवति यया च धार्यमाणा मनआदि-क्रियाः शास्त्रम् अतिक्रम्य  
+नार्थान्तरमवगहान्ते धृतिः सा पार्थ; सात्त्विकी।
 </details>
 
 <details><summary>रामरायः - ३३</summary>
@@ -417,6 +424,10 @@ concentration.
 <details><summary>Mahadeva Sastri</summary>
 
 The firmness which is ever accompanied by Yoga, and by which the activities of thought, of life-breaths and sense-organs, O Pârtha, are held fast, such a firmness is Sâttvic.
+
+Yoga: samâdhi or concentration of mind. Held fast: restrained from rushing into ways which are opposed to the sástra. It is only when they are restrained by firmness (of the intellect) that they do not rush into ways which are opposed to the sástra. The meaning of the passage is this: He who, by unflinching firmness, restrains the activities of thought (manas), of life-breaths and sense-organs, restrains them by Yoga.[^ms_18_33_1]
+
+[^ms_18_33_1]: That is to say, one can restrain these activities by that firmness only which is ever accompanied by samàdhi, by concentration of mind in the Brahman. By mere firmness, which is not so accompanied by samàdhi, one cannot invariably restrain them.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -446,6 +457,28 @@ The firmness which is ever accompanied by Yoga, and by which the activities of t
 धार्यमाणा उच्छास्त्र-विषय-विमुखा भवन्ति, सा धृतिः सात्त्विकी ।  
 राजसीं धृतिमाह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्–इदानीं धृतित्रैविध्यं व्युत्पिपादयिषुउरादौ सात्त्विकीं धृतिमाह–धृत्या इति । व्याख्या—योगेन योगो ब्रह्मणि समाधानम् ऐकाग्रचम्, तेन । अव्यभिचारिण्या अविनाभूतया नित्यसमाध्यनुगतया यथा धृत्या ध्रियतेऽनयेति धृति-
+
+बुद्धेर्वृत्तिविशेषः प्रयत्नरूपः । तथा मनः प्राणेन्द्रियक्रियाः मनश्च प्राणश्चेन्द्रियाणि च तेषां क्रियाश्चेष्टाः संकल्पश्वासप्रश्वासशब्दादिग्रहणरूपाः धारयते उच्छास्त्रमार्गप्रवृत्तेर्वारयते । नित्यसमाध्यनुगतया यया धृत्या हि धार्यमाणाः मनःप्राणेन्द्रियक्रियाः उच्छास्त्रमार्गविषया न भवन्ति इत्यर्थः । हे पार्थ सा धृतिः सात्त्विकी सत्त्वगुणनिर्वृत्ता अस्तीतिशेषः । ननु धृतेर्नियमेन समाध्यनुगतत्वं कथं मनःप्राणेन्द्रियक्रियाणां धारणोपयोगि ? शृणु, उक्तक्रिया धारयमाणो नरो योगेन ब्रह्मणि समाधानेन ऐकाग्र्येण समाधिना अविनाभूतया (एव) धृत्या उक्तक्रिया उच्छास्त्रप्रवृत्तेर्वारयते । अन्यथा नित्यसमाध्यनुगतत्वाऽभावे तया नियमेन तद्धारणासिद्धेरिति ।  
+अवतरणम्—अथ राजसीं धृतिमाह— यया तु इति ।  
+व्याख्या—हे अर्जुन, यया तु धृत्या धर्मकामार्थान् धर्मश्च, कामश्च, अर्थश्च तान्, प्रसङ्गेन यस्य यस्य धर्मादिधारणप्रसङ्गस्तेन तेन प्रसङ्गेन फलाकाङ्क्षी तस्य तस्य धर्मादेः फलाभिलाषी पुरुषो धारयते मनसि नित्यकर्तव्यरूपम् अवधारयते सा धृतिः । हे पार्थ राजसी रजोगुणनिर्वृत्ता मतेतिशेषः ।  
+अवतरणम्—अथ तामसीं धृतिमाह - यया इति ।  
+व्याख्या—हे पार्थ यया धृत्या स्वप्नं निद्रां भयं, त्रासं, शोकं प्रियवियोगनिमित्तं संतापं, विषादम् अवसादम्, मदमेव च विषयसेवाम् एव च दुर्मेधाः कुत्सितबुद्धिः पुरुषो न विमुञ्चति स्वप्नादिमदान्तं सर्वमेव आत्मनो बहुमन्यमानो मनसि नित्यमेव कुर्वन् न त्यजति मत्त इव मदम्, किन्तु धारयत्येव सा धृतिस्तामसी तमोगुणनिर्वृत्ता मतेतिशेषः ।  
+अवतरणम् — एवं क्रियाणां कारकाणां च गुणभेदेन त्रिधा त्रिधा भेद उक्तः । अयेदानीं फलस्य च सुखस्य त्रिधा भेद उच्यते । तत्रादो मनः समाधानाय विधत्ते - सुखमिति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+प्राणेंद्रियक्रियाः धारयते धारणं करोति सा प्रसिद्धा धृतिः धारणा सात्त्विकी सत्त्वगुणात्मिका ज्ञेया । कथंभूतया धृत्या । योगेन चित्तवृत्तिनिरोधेन अव्यभिचारिण्या व्यभिचरति सा व्यभिचारिणी व्यभिचारिणी न भवति सा अव्यभिचारिणी तया अव्यभिचारिण्या रजस्तमःकार्यविषयैः अनाकृष्टरूपया ।  
+इदानीं तामसीं धृतिं आह । ययेति । हे पार्थ ! दुर्मेधाः दुष्टा निषिद्धाचरणनिष्ठा मेधा बुद्धिर्यस्य सः दुर्मेधाः पुरुषः यया धृत्या स्वप्नं निद्रां अथवा स्वप्नं मनोरथं चेत्यपरं भयं त्रासं चेत्यपरं शोकं गतस्यानुचिंतनं चेत्यपरं विषादं खेदं अन्येन अपकृते सति दुःखं चेत्यपरं मदं धनादितया उन्मादं एवं कदापि न विमुंचति न त्यजति सा प्रसिद्धा धृतिः धारणा तामसी तमोगुणस्य इयं तामसी तमो-
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+धृत्येति । धृत्या धैर्येण धारयति बिभर्ति । प्राणा असवः तेषां क्रिया व्यापारान् । योगेन समाधिना । अव्यभिचारिण्या नित्यया । सा धृतिः सात्त्विकी ।
 </details>
 </details>
 
@@ -467,6 +500,21 @@ The firmness which is ever accompanied by Yoga, and by which the activities of t
 <details><summary>Subba Rau</summary>
 
 That Dhriti (fortitude) is Sâtvika, O Partha, by which unswerving Dhriti joined to Yoga, he sustains the operations of the mind, of Prâna (Breath) and of the organs.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** इदानीं धृतेस् त्रैविध्यमुच्यते– धृत्येत्यादिभिस् त्रिभिः । योगेन वैष्णवभक्तियोगेन युक्तया अव्यभिचारिण्या यया धृत्या मनःप्राणेन्द्रियाणां क्रिया उच्छास्त्रमार्गप्रवृत्तेर् धारयते निवारयति पुमान् सा धृतिः सात्त्विकी। केचित्तु मनो ऽन्तरिन्द्रियम् प्राणा पञ्चप्राणान् इन्द्रियाणि दशेन्द्रियाणि, क्रियाः कर्माणि च, धारयते धरतीति व्याख्यातवन्तः ॥ ३३ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+'वैष्णवो भक्तियोगो यन्तद्युक्ता सात्त्विकी धृतिः .' इति च । विहितविषयैवेत्यव्यभिचारिणी ॥ ३३-३४ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+योगेन समाधिना अव्यभिचारिण्या अविनाभूतया समाधिव्याप्ततया यया धृत्या प्रयत्नेन मनसः प्राणस्येन्द्रियाणां च क्रियाः = चेष्टाः, धारयते यया अवधारयते यया च धार्यमाणा मनआदिक्रियाः शास्त्रमतिक्रम्य नार्थान्तरमवगाहन्ते धृतिः सा पार्थ सात्विकी ।
 </details>
 </details>
 
@@ -493,19 +541,12 @@ That Dhriti (fortitude) is Sâtvika, O Partha, by which unswerving Dhriti joined
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.33॥ धृतैस्त्रैविध्यमाह। धृतिर्नाम देहादेर्धारणक्रिया; तत्र
-सात्त्विकी धृतिः सा यया योगेनाव्यभिचारिण्या
-योगमार्गीयाङ्गत्रिदुःखसहनशीलया मोक्षोन्मुख्या।
+॥18.33॥ धृतैस्त्रैविध्यमाह। धृतिर्नाम देहादेर्धारणक्रिया; तत्र सात्त्विकी धृतिः सा यया योगेनाव्यभिचारिण्या योगमार्गीयाङ्गत्रिदुःखसहनशीलया मोक्षोन्मुख्या।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.33॥ अथ धृतेस्त्रैविध्यमाह -- धृत्येति। यया अव्यभिचारिण्या
-विषयान्तराभिलाषरहितया धृत्या; योगेन सर्वतो
-मनस्सङ्गनिवृत्तिपूर्वकभगवदेकपरचित्तेन मनःप्राणेन्द्रियक्रियाः
-मनसश्चाञ्चल्यरूपाः; प्राणस्य क्षुदुद्बोधरूपा इन्द्रियाणां
-विषयाभिलाषरूपाः; क्रियाः धारयते नियच्छति; हे पार्थ सा धृतिः सात्त्विकी
-उच्यत इत्यर्थः।
+॥18.33॥ अथ धृतेस्त्रैविध्यमाह -- धृत्येति। यया अव्यभिचारिण्या विषयान्तराभिलाषरहितया धृत्या; योगेन सर्वतो मनस्सङ्गनिवृत्तिपूर्वकभगवदेकपरचित्तेन मनःप्राणेन्द्रियक्रियाः मनसश्चाञ्चल्यरूपाः; प्राणस्य क्षुदुद्बोधरूपा इन्द्रियाणां विषयाभिलाषरूपाः; क्रियाः धारयते नियच्छति; हे पार्थ सा धृतिः सात्त्विकी उच्यत इत्यर्थः।
 </details>
 </details>
 
@@ -515,9 +556,43 @@ That Dhriti (fortitude) is Sâtvika, O Partha, by which unswerving Dhriti joined
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.33॥ इदानीं धृतेस्त्रैविध्यमाह **-- धृत्येति त्रिभिः।** योगेन
-चित्तैकाग्र्येण हेतुनाव्यभिचारिण्या विषयान्तरमधारयन्त्या यया धृत्या मनसः
-प्राणस्येन्द्रियाणां च क्रिया धारयते नियच्छति सा धृतिः सात्त्विकी।
+॥18.33॥ इदानीं धृतेस्त्रैविध्यमाह **-- धृत्येति त्रिभिः।** योगेन चित्तैकाग्र्येण हेतुनाव्यभिचारिण्या विषयान्तरमधारयन्त्या यया धृत्या मनसः प्राणस्येन्द्रियाणां च क्रिया धारयते नियच्छति सा धृतिः सात्त्विकी।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/33_dhRtyA_yayA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+धृतेस् त्रैविध्यम् आह धृत्येति ॥३३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+धृतेस् त्रैविध्यम् आह धृत्येति त्रिभिः । यया मनः-प्राणेन्द्रियाणां योगोपाय-भूताः क्रियाः पुरुषो धारयते, सा धृतिः सात्त्विकी । कीदृशेत्य् आह योगेनेति । योगः परात्म-चिन्तनं तेनाव्यभिचारिण्या तद् अन्यं विषयम् अगृह्णन्त्येत्य् अर्थः ॥३३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/33_dhRtyA_yayA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+इदानीं धृतेस्त्रैविध्ये प्रथमां सात्त्विकीं धृतिमाह-धृत्येति । अव्यभिचारिण्या नित्यसमाध्यनुगतया यया धृत्या योगेन सात्त्विकविषये चित्तैकाग्र्येण मनसः प्राणस्येन्द्रियाणां च क्रियाश्चेष्टाः पुमान् धारयते धृतिः सा पार्थ ! सात्त्विकी ज्ञेयेत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+धृतिभेदमाह । यया धृत्या मनःप्राणेन्द्रियक्रियास्सर्वाः मनसः प्राणस्य पञ्चविधस्य प्राणवायोः इन्द्रियाणां चक्षुरादीनां च सर्वाः क्रियाः तत्तद्व्यापारान् अव्यभिचारिण्या अविच्छिन्नया यया धृत्या योगेन योगबलेन धारयते व्यवस्थापयति सा धृतिः सात्विकी स्मृता ॥ ३३ ॥
+</details>
 
 </details>
 
@@ -533,8 +608,7 @@ That Dhriti (fortitude) is Sâtvika, O Partha, by which unswerving Dhriti joined
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.33 O Partha, the firmness that is unfailing through concentration,
-with which one restrains the functions of the mind, vital forces and the organs, that firmness is born of sattva.
+18.33 O Partha, the firmness that is unfailing through concentration, with which one restrains the functions of the mind, vital forces and the organs, that firmness is born of sattva.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -544,8 +618,7 @@ with which one restrains the functions of the mind, vital forces and the organs,
 
 <details><summary>शङ्करनारायणः</summary>
 
-18.33. The unfailing content because of which one restrains, with Yoga,
-the activities of mind, the living breath and the senses-that content is considered to be of the Sattva (Strand).
+18.33. The unfailing content because of which one restrains, with Yoga, the activities of mind, the living breath and the senses-that content is considered to be of the Sattva (Strand).
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -555,21 +628,57 @@ the activities of mind, the living breath and the senses-that content is conside
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.33 धृत्या by firmness; यया (by) which; धारयते holds;
-मनःप्राणेन्द्रियक्रियाः the functions of the mind; the Prana and the senses; योगेन by Yoga; अव्यभिचारिण्या unswerving; धृतिः firmness; सा
-that; पार्थ O Arjuna; सात्त्विकी Sattvic (pure).Commentary When firmness is awakened in the mind; the activities of the mind; the lifeforce and the senses are brought under control. The senses are withdrawn into the mind. The Prana and the Apana pass into the Sushumna Nadi.Yoga Samadhi or concentration of the mind. You cannot restrain the mind; the lifeforce and the senses by mere firmness. You can control them only by firmness which is ever accompanied by concentration of the mind.When the mind; the lifeforce and the senses are curbed by unwarvering firmness;
-they cannot run towards external sensual objects; they cannot do any mischief; they cannot move in ways which are opposed to the scriptures;
-they will be absorbed into their respective causes and their outgoing tendencies will be totally checked.This firmness is not repression or suppression; but an intelligent sublimation and inner transformation.
+18.33 धृत्या by firmness; यया (by) which; धारयते holds; मनःप्राणेन्द्रियक्रियाः the functions of the mind; the Prana and the senses; योगेन by Yoga; अव्यभिचारिण्या unswerving; धृतिः firmness; सा that; पार्थ O Arjuna; सात्त्विकी Sattvic (pure).Commentary When firmness is awakened in the mind; the activities of the mind; the lifeforce and the senses are brought under control. The senses are withdrawn into the mind. The Prana and the Apana pass into the Sushumna Nadi.Yoga Samadhi or concentration of the mind. You cannot restrain the mind; the lifeforce and the senses by mere firmness. You can control them only by firmness which is ever accompanied by concentration of the mind.When the mind; the lifeforce and the senses are curbed by unwarvering firmness; they cannot run towards external sensual objects; they cannot do any mischief; they cannot move in ways which are opposed to the scriptures; they will be absorbed into their respective causes and their outgoing tendencies will be totally checked.This firmness is not repression or suppression; but an intelligent sublimation and inner transformation.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That tenacity, unswerving through Yoga, by which one controls the functions of the mind, the breaths (Prāṇas) and the senses, is Sāttvika, O Pārtha.
+
+Now the threefold tenacity is being described in the three verses beginning with: That tenacity etc. That tenacity, which is unswerving, which does not think of anything else, through Yoga or the concentration of the mind, by which one controls, regulates, the functions of the mind, the breaths and the senses, is Sattvika.
 </details>
 
 <details><summary>Telang</summary>
 
 That courage, O son of Prithâ! is good courage, which is unswerving, and by which one controls the operations of the mind, breath, and senses, through abstraction.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The fortitude by which the functions of the mind, the Prâna and the senses, O Pârtha, are regulated, that fortitude, unswerving through Yoga, is Sâttvika.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.33–35)*
+
+Good is the steadfastness whereby a man  
+Masters his beats of heart, his very breath  
+Of life, the action of his senses; fixed  
+In never-shaken faith and piety:  
+That is of Sattwan, Prince! "soothfast" and fair!  
+Stained is the steadfastness whereby a man  
+Holds to his duty, purpose, effort, end,  
+For life's sake, and the love of goods to gain,  
+Arjuna! 'tis of Raias, passion-stamped!  
+Sad is the steadfastness wherewith the fool  
+Cleaves to his sloth, his sorrow, and his fears,  
+His folly and despair. This- Pritha's Son!-  
+Is born of Tamas, "dark" and miserable!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The unwavering firmness by which, through Yoga, one restraineth the activity of the mind,[^61]
+
+of the life breaths and of the sense-organs, that firmness, O Pârtha, is pure.(33)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The unwavering firmness by which, through yoga, one restraineth the activity of the mind, of the life-breaths and of the sense-organs, that firmness, O Pârtha, is pure. (33)
+
+** धृत्या** by firmness; **यया** (by) which **धारयते** holds; **मनःप्राणेंद्रियक्रियाः = मनसः च प्राणानाम् च इंद्रियाणाम् च कियाः** of the mind, and, of the life-breaths, and, of the sense-organs, and. actions; **योगेन** by yoga; **अव्यभिचारिण्या** (by) unwavering; **धृतिः** firmness; **सा** that; **पार्थ** O Pârtha **सात्विकी** sâtvic.
 </details>
 </details>
 
@@ -580,76 +689,36 @@ That courage, O son of Prithâ! is good courage, which is unswerving, and by whi
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.33।। हे पार्थ ! समतासे युक्त जिस अव्यभिचारिणी धृतिके द्वारा मनुष्य
-मन, प्राण और इन्द्रियोंकी क्रियाओंको धारण करता है, वह धृति सात्त्विकी
-है।
+॥18.33॥ हे पार्थ ! समतासे युक्त जिस अव्यभिचारिणी धृतिके द्वारा मनुष्य मन, प्राण और इन्द्रियोंकी क्रियाओंको धारण करता है, वह धृति सात्त्विकी है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.33।।***व्याख्या --***  **धृत्या यया धारयते ৷৷.
-योगेनाव्यभिचारिण्या --** सांसारिक लाभहानि; जयपराजय; सुखदुःख; आदरनिरादर;
-सिद्धिअसिद्धिमें सम रहनेका नाम योग (समता) है। परमात्माको चाहनेके साथसाथ
-इस लोकमें सिद्धि; असिद्धि; वस्तु; पदार्थ; सत्कार; पूजा आदि और परलोकमें
-सुखभोगको चाहना व्यभिचार है और इस लोक तथा परलोकके सुख; भोग; वस्तु; पदार्थ
-आदिकी किञ्चिन्मात्र भी इच्छा न रखकर केवल परमात्माको चाहना अव्यभिचार है।
-यह अव्यभिचार जिसमें होता है; वह धृति अव्यभिचारिणी कहलाती है। अपनी
-मान्यता; सिद्धान्त; लक्ष्य; भाव; क्रिया; वृत्ति; विचार आदिको दृढ़; अटल
-रखनेकी शक्तिका नाम धृति है। योग अर्थात् समतासे युक्त इस अव्यभिचारिणी
-धृतिके द्वारा मनुष्य मन; प्राण और इन्द्रियोंकी क्रियाओँको धारण करता
-है। मनमें रागद्वेषको लेकर होनेवाले चिन्तनसे रहित होना; मनको जहाँ लगाना
-चाहें; वहाँ लग जाना और जहाँसे हटाना चाहें; वहाँसे हट जाना आदि मनकी
-क्रियाओंको धृतिके द्वारा धारण करना है। प्राणायाम करते हुए रेचकमें पूरक न
-होना; पूरकमें रेचक न होना और बाह्य कुम्भकमें पूरक न होना तथा आभ्यन्तर
-कुम्भकमें रेचक न होना अर्थात् प्राणायामके नियमसे विरुद्ध
-श्वासप्रश्वासोंका न होना ही धृतिके द्वारा प्राणोंकी क्रियाओँको धारण करना
-है। शब्द; स्पर्श; रूप; रस और गन्ध -- इन विषयोंको लेकर इन्द्रियोंका
-उच्छृङ्खल न होना; जिस विषयमें जैसे प्रवृत्त होना चाहें; उसमें प्रवृत्त
-होना और जिस विषयसे निवृत्त होना चाहें; उसमें निवृत्त होना ही धृतिके
-द्वारा इन्द्रियोंकी क्रियाओंको धारण करना है।**धृतिः सा पार्थ सात्त्विकी
---** जिस धृतिसे मन; प्राण और इन्द्रियोंकी क्रियाओँपर आधिपत्य हो जाता है;
-हे पार्थ वह धृति सात्त्विकी है।  
+॥18.33॥***व्याख्या --***  **धृत्या यया धारयते … योगेनाव्यभिचारिण्या --** सांसारिक लाभहानि; जयपराजय; सुखदुःख; आदरनिरादर; सिद्धिअसिद्धिमें सम रहनेका नाम योग (समता) है। परमात्माको चाहनेके साथसाथ इस लोकमें सिद्धि; असिद्धि; वस्तु; पदार्थ; सत्कार; पूजा आदि और परलोकमें सुखभोगको चाहना व्यभिचार है और इस लोक तथा परलोकके सुख; भोग; वस्तु; पदार्थ आदिकी किञ्चिन्मात्र भी इच्छा न रखकर केवल परमात्माको चाहना अव्यभिचार है। यह अव्यभिचार जिसमें होता है; वह धृति अव्यभिचारिणी कहलाती है। अपनी मान्यता; सिद्धान्त; लक्ष्य; भाव; क्रिया; वृत्ति; विचार आदिको दृढ़; अटल रखनेकी शक्तिका नाम धृति है। योग अर्थात् समतासे युक्त इस अव्यभिचारिणी धृतिके द्वारा मनुष्य मन; प्राण और इन्द्रियोंकी क्रियाओँको धारण करता है। मनमें रागद्वेषको लेकर होनेवाले चिन्तनसे रहित होना; मनको जहाँ लगाना चाहें; वहाँ लग जाना और जहाँसे हटाना चाहें; वहाँसे हट जाना आदि मनकी क्रियाओंको धृतिके द्वारा धारण करना है। प्राणायाम करते हुए रेचकमें पूरक न होना; पूरकमें रेचक न होना और बाह्य कुम्भकमें पूरक न होना तथा आभ्यन्तर कुम्भकमें रेचक न होना अर्थात् प्राणायामके नियमसे विरुद्ध श्वासप्रश्वासोंका न होना ही धृतिके द्वारा प्राणोंकी क्रियाओँको धारण करना है। शब्द; स्पर्श; रूप; रस और गन्ध -- इन विषयोंको लेकर इन्द्रियोंका उच्छृङ्खल न होना; जिस विषयमें जैसे प्रवृत्त होना चाहें; उसमें प्रवृत्त होना और जिस विषयसे निवृत्त होना चाहें; उसमें निवृत्त होना ही धृतिके द्वारा इन्द्रियोंकी क्रियाओंको धारण करना है।**धृतिः सा पार्थ सात्त्विकी --** जिस धृतिसे मन; प्राण और इन्द्रियोंकी क्रियाओँपर आधिपत्य हो जाता है; हे पार्थ वह धृति सात्त्विकी है।  
   
 ***सम्बन्ध --***  अब राजसी धृतिके लक्षण बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.33।। ,विचाराधीन खण्ड में तीन प्रकार की धृतियों का वर्णन किया गया है।
-मनुष्य की वह क्षमता धृति कहलाती है; जिसके द्वारा वह अपने इच्छित और
-निर्धारित लक्ष्य को अपनी दृष्टि से ओझल नहीं होने देता। इसी धारणाशक्ति की
-सहायता से वह; लक्ष्य प्राप्ति के पथ पर पर्वताकार विघ्नों के आने पर भी
-अपने प्रयोजन का सातत्य बनाये रखता है। धृति हमारे लक्ष्य को चित्रित करती
-है; उसे दृष्टि से ओझल नहीं होने देती; हमें प्रयत्नशील बनाती है तथा
-बाधाओं के उत्पन्न होने पर हममें वह ऐसी गुप्त शक्तियों का संगठन करती है;
-जिससे कि हम साहस; शौर्य और दृढ़ता के साथ उन बाधाओं का सामना कर सकें।
-धृति शब्द के द्वारा उपर्युक्त समस्त आशयों को इंगित समझना चाहिए। मनुष्य को
-जीवन में; चेतना; गौरव और अभूतपूर्व सफलता प्रदान करने में समर्थ यह
-धारणाशक्ति (धृति) उन विलासी लोगों में नहीं पायी जाती; जो सदैव विषयोपभोग
-में रमते हैं और जिनमें आत्मसंयम का सर्वथा अभाव होता है। विपरीत विचार तथा
-मिथ्या जीवन जीने वाले विघटित व्यक्तित्व के पुरुषों में धृति संभव नहीं
-है। त्रिगुणों के भेद से यहाँ धृति का तीन भागों सात्विक; राजसिक और तामसिक
-में वर्गीकरण किया गया है। परन्तु सब में; ध्यान देने योग्य बात यह है कि
-धृति का अर्थ धारणा ही है; जिसके कारण विभिन्न व्यक्ति अपनी बुद्धि के
-द्वारा निश्चित किये गये लक्ष्य को दृढ़ता से धारण किये रहते हैं। जिस धृति
-द्वारा एक साधक अपने मन; इन्द्रियों तथा उनकी क्रियाओं को योगाभ्यास तथा एक
-लक्ष्यानुसंधान की सहायता से संयमित करता है; वह सात्त्विक धृति
-है। कर्मेन्द्रियाँ तथा ज्ञानेन्द्रियाँ स्वभावत विषयाभिमुखी होती हैं। केवल
-मन ही उनका संयमन कर सकता है। परन्तु संयमन के इस कार्य के लिए मन को
-आवश्यक शक्ति और उत्साह प्राप्त करने हेतु एक लक्ष्य का होना अनिवार्य हो
-जाता है। निम्नस्तरीय भोगों से निवृत्त होने के लिए लक्ष्य का उच्च और
-श्रेष्ठ होना भी आवश्यक है; अन्यथा इन्द्रियसंयम असंभव है। इसलिए; भगवान्
-श्रीकृष्ण यहाँ ध्यान योग की अपरिहार्यता पर विशेष बल देते हैं। अखण्ड
-आत्मानुसंधान की साधना से साधक को स्थिरता और संतुलन; शान्ति और सन्तोष
-प्राप्त होता है। इनकी सार्मथ्य से ही वह इन्द्रियसंयम में सफल हो सकता है।
-परन्तु इन समस्त उपलब्धियों का मूल है; धृति अर्थात् धारणा शक्ति या धैर्य।
-श्रेष्ठ लक्ष्य की प्राप्ति में सहायक होने वाली धृति सात्त्विकी कहलाती
-है।
+॥18.33॥ ,विचाराधीन खण्ड में तीन प्रकार की धृतियों का वर्णन किया गया है। मनुष्य की वह क्षमता धृति कहलाती है; जिसके द्वारा वह अपने इच्छित और निर्धारित लक्ष्य को अपनी दृष्टि से ओझल नहीं होने देता। इसी धारणाशक्ति की सहायता से वह; लक्ष्य प्राप्ति के पथ पर पर्वताकार विघ्नों के आने पर भी अपने प्रयोजन का सातत्य बनाये रखता है। धृति हमारे लक्ष्य को चित्रित करती है; उसे दृष्टि से ओझल नहीं होने देती; हमें प्रयत्नशील बनाती है तथा बाधाओं के उत्पन्न होने पर हममें वह ऐसी गुप्त शक्तियों का संगठन करती है; जिससे कि हम साहस; शौर्य और दृढ़ता के साथ उन बाधाओं का सामना कर सकें। धृति शब्द के द्वारा उपर्युक्त समस्त आशयों को इंगित समझना चाहिए। मनुष्य को जीवन में; चेतना; गौरव और अभूतपूर्व सफलता प्रदान करने में समर्थ यह धारणाशक्ति (धृति) उन विलासी लोगों में नहीं पायी जाती; जो सदैव विषयोपभोग में रमते हैं और जिनमें आत्मसंयम का सर्वथा अभाव होता है। विपरीत विचार तथा मिथ्या जीवन जीने वाले विघटित व्यक्तित्व के पुरुषों में धृति संभव नहीं है। त्रिगुणों के भेद से यहाँ धृति का तीन भागों सात्विक; राजसिक और तामसिक में वर्गीकरण किया गया है। परन्तु सब में; ध्यान देने योग्य बात यह है कि धृति का अर्थ धारणा ही है; जिसके कारण विभिन्न व्यक्ति अपनी बुद्धि के द्वारा निश्चित किये गये लक्ष्य को दृढ़ता से धारण किये रहते हैं। जिस धृति द्वारा एक साधक अपने मन; इन्द्रियों तथा उनकी क्रियाओं को योगाभ्यास तथा एक लक्ष्यानुसंधान की सहायता से संयमित करता है; वह सात्त्विक धृति है। कर्मेन्द्रियाँ तथा ज्ञानेन्द्रियाँ स्वभावत विषयाभिमुखी होती हैं। केवल मन ही उनका संयमन कर सकता है। परन्तु संयमन के इस कार्य के लिए मन को आवश्यक शक्ति और उत्साह प्राप्त करने हेतु एक लक्ष्य का होना अनिवार्य हो जाता है। निम्नस्तरीय भोगों से निवृत्त होने के लिए लक्ष्य का उच्च और श्रेष्ठ होना भी आवश्यक है; अन्यथा इन्द्रियसंयम असंभव है। इसलिए; भगवान् श्रीकृष्ण यहाँ ध्यान योग की अपरिहार्यता पर विशेष बल देते हैं। अखण्ड आत्मानुसंधान की साधना से साधक को स्थिरता और संतुलन; शान्ति और सन्तोष प्राप्त होता है। इनकी सार्मथ्य से ही वह इन्द्रियसंयम में सफल हो सकता है। परन्तु इन समस्त उपलब्धियों का मूल है; धृति अर्थात् धारणा शक्ति या धैर्य। श्रेष्ठ लक्ष्य की प्राप्ति में सहायक होने वाली धृति सात्त्विकी कहलाती है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.33।। सात्त्विकी है।।
+॥18.33॥ सात्त्विकी है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे पार्थ! जिस अव्यभिचारिणी धारणशक्तिसे मनुष्य ध्यानयोगके द्वारा मन, प्राण और इन्द्रियोंकी क्रियाओंको धारण करता है, वह धृति सात्त्विकी है[५]॥३३॥
+
+[५]:किसी भी क्रिया, भाव या वृत्तिको धारण करनेकी—उसे दृढ़तापूर्वक स्थिर रखनेकी जो शक्तिविशेष है, जिसके द्वारा धारण की हुई कोई भी क्रिया, भावना या वृत्ति विचलित नहीं होती, प्रत्युत चिरकालतक स्थिर रहती है, उस शक्तिका नाम ‘धृति’ है; परंतु इसके द्वारा मनुष्य जबतक भिन्न-भिन्न उद्देश्योंसे, नाना विषयोंको धारण करता रहता है, तबतक इसका व्यभिचारदोष नष्ट नहीं होता; जब इसके द्वारा मनुष्य अपना एक अटल उद्देश्य स्थिर कर लेता है, उस समय यह ‘अव्यभिचारिणी’ हो जाती है। सात्त्विक धृतिका एक ही उद्देश्य होता है—परमात्माको प्राप्त करना। इसी कारण उसे ‘अव्यभिचारिणी’ कहते हैं। ऐसी धारणशक्तिसे परमात्माको प्राप्त करनेके लिये ध्यानयोगद्वारा मन, प्राण और इन्द्रियोंकी क्रियाओंको अटलरूपसे परमात्मामें रोके रखना ही ‘सात्त्विक धृति’ है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.33॥ हे पार्थ, जिस धृति (मानसिक स्थिरता) द्वारा मनुष्य अपने प्राण और इन्द्रियों की क्रियाओं को नियमित करता है, तथा उन्हें नित्य योग साधना में प्रविष्ट करता है, ऐसी धृति सातविक है ।
 </details>
 </details>
 

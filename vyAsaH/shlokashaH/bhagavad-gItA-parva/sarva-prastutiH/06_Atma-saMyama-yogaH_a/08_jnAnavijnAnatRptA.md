@@ -16,10 +16,16 @@ title = "08 ज्ञानविज्ञानतृप्तात्मा"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/06_Atma-saMyama-yogaH_a/08_jnAnavijnAnatRptA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 ज्ञानविज्ञानतृप्तात्मा कूटस्थो विजितेन्द्रियः।  
 युक्त इत्युच्यते योगी समलोष्टाश्मकाञ्चनः॥6.8॥
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+ज्ञानविज्ञानतृप्तात्मा कूटस्थो विजितेन्द्रियः ।  
+युक्त इत्युच्यते योगी समलोष्ठाश्मकाञ्चनः ॥ ८ ॥
 </details>
 </details>
 
@@ -33,6 +39,7 @@ title = "08 ज्ञानविज्ञानतृप्तात्मा"
 ॥6.8॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥6.8॥ इन्द्रिय-विजयो द्वन्द्व-सहत्वं चोक्तम्;  
@@ -44,6 +51,7 @@ title = "08 ज्ञानविज्ञानतृप्तात्मा"
 तस्य च प्रकृति-विसजातीयाकार-विषयेण विज्ञानेन च तृप्त-मनाः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That Karma Yogin whose mind is content with the knowledge of the self and the knowledge of the difference, i.e., whose mind is content with the knowledge concerning the real nature of the self as well as with the knowledge of the difference of Its nature from Prakrti;
@@ -63,6 +71,7 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 तत एव **विजितेन्द्रियः**,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'who is established in the self' (Kutasthah), i.e., who remains as the self which is of the uniform nature of knowledge in all stages of evolution as men, gods etc. whose senses are therefore subdued;
@@ -88,6 +97,7 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 **सम-लोष्टाश्म-काञ्चनः** प्रकृति-विविक्त-स्वरूप-निष्ठतया प्राकृत-वस्तु-विशेषेषु भोग्यत्वाभावाल् लोष्टाश्म-काञ्चनेषु सम-प्रयोजनः,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 and to whom 'earth, stone and gold are of eal value' because of his lack of interest in any material objects of enjoyment on account of his intense earnestness to know the real nature of the self as different from Prakrti -
@@ -105,6 +115,7 @@ and to whom 'earth, stone and gold are of eal value' because of his lack of inte
 तथा च --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 he, that Karma Yogin, is called integrated i.e., fit for the practice of Yoga which is of the nature of the vision of the self. And also.
@@ -121,7 +132,21 @@ he, that Karma Yogin, is called integrated i.e., fit for the practice of Yoga wh
 
 <details><summary>Govindacharya</summary>
 
-'That (karma-)yogī is fit for yoga (yuktaḥ), whose mind is content with knowledge and higher knowledge; who is constant; who hath conquered the senses; and who looketh equally on a clod, a stone and on gold'.footnote{Cp. Bh: Gī: XIV-24.}
+'That (karma-)yogī is fit for yoga (yuktaḥ), whose mind is content with knowledge and higher knowledge; who is constant; who hath conquered the senses; and who looketh equally on a clod, a stone and on gold'.[^gov_v_6_8_1]
+
+[^gov_v_6_8_1]: Cp. Bh: Gī: XIV-24.
+
+Jñāna is knowledge or wisdom concerning the nature of ātma. Vijñāna is higher knowledge concerning ātma as contrasted with (the nature of) matter.
+
+Tṛipt-ātmā: is he whose sole contentment abides. in these two kinds of knowledge.
+
+Kūtasthaḥ=He who is constant, or who remains perpetually unchanging amidst the ever varying phenomenal conditions such as the conditioned form-existences as the being the devas, &c. (He who contemplates on such stable nature of ātma is kūtasthaḥ). Hence he is, vijitendriyaḥ, or he who has brought the senses under complete subjugation.
+
+Sama-loshṭ-āṣma-kāñchanaḥ=He to whom, a clod (of earth), (a piece of) stone, or (a bit of) gold are all of equal value, for when once ātma has been realised in its distinctive nature from matter, all material objects cease to have for him any pleasure-giving importance.
+
+That karma-yogī, to whom all material objects, clod, stone, gold etc., are of equal worth, is said to be yuktaḥ, meaning that he is fit to practise meditation leading to ātma-vision.
+
+Also:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -272,6 +297,13 @@ he does not find any joy in any of them, they are all of same use and treated ju
 
 here. One who is qualified for practicing Yoga or meditation.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That particular Yogi, who is content in his mind with the Jnaana (with a clear idea that the body is different from the Soul), who knows the difference between the Soul and the PrakRuthi, who is well established in the Soul (and the Super-Soul – Bhagavaan Sri-Krishna), who has strict control over all the senses and for whom a piece of dirt, a stone or gold are one and the same, is said to be well established in Yoga.
+
+(PRAKRUTHI - consists of Chit and Achit – Sentient and Nonsentient. The Soul, which is Chit, is eternal, is of the nature of Knowledge and Bliss and is always subservient to the Supreme-Lord Sriman-Narayana. This Soul is always of the nature of Knowledge, whether the Soul is in the body of a god or a human being or an animal or a plant. He alone can be the right Yogi who can treat a lump of dirt, a stone or gold as the same. JNAANA: Knowledge about the essential and determining attributes that must be known to realize Bhagavan Sri-Krishna - the Svaruupa-Niruupaka-Dharma-s – the Five determining characteristics: - 1:Sathyathva: no Change in His natural & essential Svaruupa & Svabhaava; 2:Jnaanathva: Self-Effulgence (knows past, present and future of all Souls); 3:Ananthathva - free from the three limitations of space, time and form; 4:Aanandhathva - an abode of unlimited bliss and 5:Amalathva - the only one without any imperfections: & VIJNAANA: Knowledge of the Supreme-Lord that distinguishes Him from all other animate and inanimate objects - Chith and Achith – Soul and PrakRuthi. After knowing the essential nature of Bhagavan Sriman-Narayana, based on Svaruupa-Niruupaka-Dharma-s like Sathyathva, Jnanathva, Ananthathva, Aanandhathva and Amalathva, the Niruupitha-Svaruupa-ViSeshaNa-s - Dhaya, Vaatsalya, KaaruNya, Audhaarya, Maardhava, SauSiilya, Gaambhiirya, MaaDhurya, Chaathurya, etc…, are to be understood by all aspiring Mumukshu-s – seekers of Salvation).
+</details>
 </details>
 
 </div>
@@ -283,105 +315,116 @@ here. One who is qualified for practicing Yoga or meditation.
 
 ॥6.8॥ **ज्ञान-विज्ञान-तृप्तात्मा** ज्ञानं शास्त्रोक्त-पदार्थानां परिज्ञानम् विज्ञानं तु शास्त्रतो ज्ञातानां तथैव स्वानुभव-करणम् ताभ्यां ज्ञान-विज्ञानाभ्यां तृप्तः संजातालं-प्रत्ययः  
 आत्मा अन्तःकरणं यस्य सः ज्ञान-विज्ञान-तृप्तात्मा **  
-कूटस्थः** अप्रकम्प्यः भवति इत्य् अर्थः **विजितेन्द्रिय**श्च।  
-य ईदृशः **युक्तः** समाहितः **इति स उच्यते** कथ्यते।  
-स **योगी समलोष्टाश्म-काञ्चनः** लोष्टाश्म-काञ्चनानि समानि यस्य सः समलोष्टाश्म-काञ्चनः॥  
-किञ्च
-</details>
+कूटस्थः** अप्रकम्प्यः भवति इत्य् अर्थः **विजितेन्द्रिय**श्च।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.8॥ **ज्ञानविज्ञानतृप्तात्मा** ज्ञानं शास्त्रोक्तपदार्थानां परिज्ञानम् विज्ञानं तु शास्त्रतो ज्ञातानां तथैव स्वानुभवकरणम् ताभ्यां ज्ञानविज्ञानाभ्यां तृप्तः संजातालंप्रत्ययः आत्मा अन्तःकरणं यस्य सः ज्ञानविज्ञानतृप्तात्मा **कूटस्थः** अप्रकम्प्यः भवति इत्यर्थः **विजितेन्द्रिय**श्च। य ईदृशः **युक्तः** समाहितः **इति स उच्यते** कथ्यते। स **योगी समलोष्टाश्मकाञ्चनः** लोष्टाश्मकाञ्चनानि समानि यस्य सः समलोष्टाश्मकाञ्चनः॥ किञ्च
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.8 A yogi, jnana-vijnana-trpta-atma, whose mind is satisfied with
-knowledge and realization-jnana is thorough knowledge of things
-presented by the scriptures, but vijnana is making those things known
-from the scriptures a subject of one's own realization just as they have
-been presented; he whose mind (atma) has become contented (trpta) with
-those jnana and vijnana is jnana-vijnana-trpta-atma-; kutasthah, who is
-unmoved, i.e. who becomes unshakable; and vijita-indriyah, who has his
-organs under control;- he who is of this kind, ucyate, is said to be;
-yuktah, Self-absorbed. That yogi sama-losta-asma-kancanah, treats eally
-a lump of earth, a stone and gold. Further,
+6.8 A yogi, jnana-vijnana-trpta-atma, whose mind is satisfied with knowledge and realization-jnana is thorough knowledge of things presented by the scriptures, but vijnana is making those things known from the scriptures a subject of one's own realization just as they have been presented; he whose mind (atma) has become contented (trpta) with those jnana and vijnana is jnana-vijnana-trpta-atma-; kutasthah, who is unmoved, i.e. who becomes unshakable; and vijita-indriyah, who has his organs under control;- he who is of this kind, ucyate, is said to be; yuktah, Self-absorbed.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.8॥ शास्त्रोक्त पदार्थोंको समझनेका नाम ज्ञान है और शास्त्रसे समझे हुए
-भावोंको वैसे ही अपने अन्तःकरणमें प्रत्यक्ष अनुभव करनेका नाम विज्ञान है
-ऐसे ज्ञान और विज्ञान से जिसका अन्तःकरण तृप्त है अर्थात् जिसके
-अन्तःकरणमें ऐसा विश्वास उत्पन्न हो गया है कि बस अब कुछ भी जानना बाकी
-नहीं है ऐसा जो ज्ञानविज्ञानसे तृप्त हुए अन्तःकरणवाला है तथा जो कूटस्थ
-यानी अविचल और जितेन्द्रिय हो जाता है वह युक्त यानी समाहित ( समाधिस्थ )
-कहा जाता है। वह योगी मिट्टी पत्थर और सुवर्णको समान समझनेवाला होता है
-अर्थात् उसकी दृष्टिमें मिट्टी पत्थर और सोना सब समान हैं ( एक ब्रह्मरूप
-है )।
+॥6.8॥ शास्त्रोक्त पदार्थोंको समझनेका नाम ज्ञान है और शास्त्रसे समझे हुए भावोंको वैसे ही अपने अन्तःकरणमें प्रत्यक्ष अनुभव करनेका नाम विज्ञान है ऐसे ज्ञान और विज्ञान से जिसका अन्तःकरण तृप्त है अर्थात् जिसके अन्तःकरणमें ऐसा विश्वास उत्पन्न हो गया है कि बस अब कुछ भी जानना बाकी नहीं है ऐसा जो ज्ञानविज्ञानसे तृप्त हुए अन्तःकरणवाला है तथा जो कूटस्थ यानी अविचल और जितेन्द्रिय हो जाता है वह युक्त यानी समाहित ( समाधिस्थ ) कहा जाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.8॥ चित्त-समाधानम् एव विशिष्ट-फलं चेदिष्टं तर्हि कथं-भूतः समाहितो
-व्यवह्रियते तत्राह **ज्ञानेति।** परोक्षापरोक्षाभ्यां ज्ञान-विज्ञानाभ्यां
-संजातालं-प्रत्ययो यस्मिन्नन्तःकरणे  
-सो ऽविक्रियो हर्ष-विषाद-काम-क्रोधादि-रहितो
-योगी युक्तः समाहित इति व्यवहारभागी भवतीति पाद-त्रय-व्याख्यानेन दर्शयति
-**ज्ञानमित्यादिना।** स च योगी परम-हंस-परिव्राजकः
-सर्वत्रोपेक्षा-बुद्धिर् अनतिशय–वैराग्यभागीति कथयति **स योगीति।**
+॥6.8॥ चित्त-समाधानम् एव विशिष्ट-फलं चेदिष्टं तर्हि कथं-भूतः समाहितो व्यवह्रियते तत्राह **ज्ञानेति।** परोक्षापरोक्षाभ्यां ज्ञान-विज्ञानाभ्यां संजातालं-प्रत्ययो यस्मिन्नन्तःकरणे  
+सो ऽविक्रियो हर्ष-विषाद-काम-क्रोधादि-रहितो योगी युक्तः समाहित इति व्यवहारभागी भवतीति पाद-त्रय-व्याख्यानेन दर्शयति **ज्ञानमित्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सास्तिरत्तिल् कूऱप्पट्ट पदत्तिऩ् अर्त्तङ्गळै अऱिन्दु कॊळ्ळुदल् ञाऩम् ऎऩप्पडुम्। मेलुम् सास्तिरत्तिल् अऱिन्ददै तऩ्ऩुडैय अन्दक्करणत्तिल् पिरत्यक्षमाग अऩुबवित्तल् विक्ञाऩम् ऎऩप्पडुम्। इव्वाऱु ञाऩ, विक्ञाऩङ्गळिऩाल् ऎवऩुडैय अन्दक्करणम् तिरुप्ति अडैगिऱदो ऎऩ्ऱाल् सास्तिर अऱिविऩालुम् अऩुबव अऱिविऩालुम् तिरुप्ति पॆऱ्ऱु अन्द ञाऩ विक्ञाऩङ्गळ् पोदुम् ऎऩ्ऱऎण्णम् वन्ददो अन्द मऩत्तिऩऩ् कूडस्त्तऩ् (सलऩम्-असैवु अऱ्ऱवऩ्) आगिऱाऩ् ऎऩ्बदु करुत्तु।
+
+</details>
+
+</details>
+
+  
+य ईदृशः **युक्तः** समाहितः **इति स उच्यते** कथ्यते।   
+स **योगी समलोष्टाश्म-काञ्चनः** लोष्टाश्म-काञ्चनानि समानि यस्य सः समलोष्टाश्म-काञ्चनः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That yogi sama-losta-asma-kancanah, treats eally a lump of earth, a stone and gold.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह योगी मिट्टी पत्थर और सुवर्णको समान समझनेवाला होता है अर्थात् उसकी दृष्टिमें मिट्टी पत्थर और सोना सब समान हैं ( एक ब्रह्मरूप है )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स च योगी परम-हंस-परिव्राजकः सर्वत्रोपेक्षा-बुद्धिर् अनतिशय–वैराग्यभागीति कथयति **स योगीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवऩे मऩदै जयित्तवऩ्। ऎवऩ् इव्वाऱु इरुक्किऱाऩो अवऩ् समाहिदऩ् (समादियिल् इरुप्पवऩ्) ऎऩ्ऱु कूऱप्पडुगिऱाऩ्।
+
+</details>
+
+</details>
+
+  
+किञ्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥6.8॥ समाधि-सिद्धेर् अपि किं फलम् अत आह **ज्ञानेति।** ज्ञानं शास्त्रोपदेशजा
-बुद्धिः।  
-विज्ञानं शास्त्रार्थ-ध्यानजः प्रमारूपो ऽनुभवस्ताभ्यां तृप्तः
-संजातालं-प्रत्यय आत्मा चित्तं यस्य स ज्ञान-विज्ञान-तृप्तात्मा।
-यतस्तृप्तात्माऽतः कूटस्थो ऽप्रकम्प्यः संसारतापानास्कन्दितो भवतीति
-समाधिफलम्।  
-अस्य लोक-प्रसिद्धं लक्षणम् आह **विजितेन्द्रिय इति।**
-समलोष्टाश्मकाञ्चन इति एवं-विधो योगी स युक्तः प्राप्त-योग इत्युच्यते
-विद्वद्भिः।
+॥6.8॥ समाधि-सिद्धेर् अपि किं फलम् अत आह **ज्ञानेति।** ज्ञानं शास्त्रोपदेशजा बुद्धिः।  
+विज्ञानं शास्त्रार्थ-ध्यानजः प्रमारूपो ऽनुभवस्ताभ्यां तृप्तः संजातालं-प्रत्यय आत्मा चित्तं यस्य स ज्ञान-विज्ञान-तृप्तात्मा। यतस्तृप्तात्माऽतः कूटस्थो ऽप्रकम्प्यः संसारतापानास्कन्दितो भवतीति समाधिफलम्।  
+अस्य लोक-प्रसिद्धं लक्षणम् आह **विजितेन्द्रिय इति।** समलोष्टाश्मकाञ्चन इति एवं-विधो योगी स युक्तः प्राप्त-योग इत्युच्यते विद्वद्भिः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥6.8॥ शीतादिषु समो भवतीत्युक्त तत्कुंत इत्य् अत आह **ज्ञानेति।** ज्ञानं
-शास्त्रोक्तानां धर्मादिर् उपाणां पदार्थानां तत्त्व-ज्ञानं विज्ञानं
-शास्त्रतो ज्ञातानां वेदोक्तो यादृशो धर्मादितादृश एव तथा तत्त्वम् असीति
-श्रुत्य्-अर्थानुसारेणाहं ब्रह्मास्मीत्य्-अनुभवस्ताभ्यां तृप्त आत्मान्तःकरणं
-यस्य सः।  
-अतः कुटस्थो ऽप्रकम्प्यः केनापि शीतादिना चालयितुमशक्यो
-भवतीत्यर्थः।  
-नन्व् अन्तःकरणस्य
-ज्ञान-विज्ञान-तृप्तेत्वना-प्रकम्प्यो ऽपीन्द्रियाणामतृप्तत्वाद् विषयैर् इन्द्रिय-द्वारा
-प्रकम्प्यो भविष्यतीति तत्राह विजितेन्द्रियः।  
-अन्तःकरणस्येन्द्रिय-स्वामिनो
-जयाद् इन्द्रियाणाम् अपि जय इति भावः।  
+॥6.8॥ शीतादिषु समो भवतीत्युक्त तत्कुंत इत्य् अत आह **ज्ञानेति।** ज्ञानं शास्त्रोक्तानां धर्मादिर् उपाणां पदार्थानां तत्त्व-ज्ञानं विज्ञानं शास्त्रतो ज्ञातानां वेदोक्तो यादृशो धर्मादितादृश एव तथा तत्त्वम् असीति श्रुत्य्-अर्थानुसारेणाहं ब्रह्मास्मीत्य्-अनुभवस्ताभ्यां तृप्त आत्मान्तःकरणं यस्य सः।  
+अतः कुटस्थो ऽप्रकम्प्यः केनापि शीतादिना चालयितुमशक्यो भवतीत्यर्थः।  
+नन्व् अन्तःकरणस्य ज्ञान-विज्ञान-तृप्तेत्वना-प्रकम्प्यो ऽपीन्द्रियाणामतृप्तत्वाद् विषयैर् इन्द्रिय-द्वारा प्रकम्प्यो भविष्यतीति तत्राह विजितेन्द्रियः।  
+अन्तःकरणस्येन्द्रिय-स्वामिनो जयाद् इन्द्रियाणाम् अपि जय इति भावः।  
 अतएव समलोष्टाश्मकाञ्चनः।  
-अत्राश्म-शब्देन
-पाषाण-सामान्य-वाचिना तद् विशेषा वज्रवैदूर्यादयो ऽपि गृह्यन्ते।  
-समानि
-लोष्टादीनि यस्य सः य ईदृशो योगी स युक्तः यथार्थ-योग-युक्तः योगारुढ
-इत्युच्यत इत्य् अर्थः।
+अत्राश्म-शब्देन पाषाण-सामान्य-वाचिना तद् विशेषा वज्रवैदूर्यादयो ऽपि गृह्यन्ते।  
+समानि लोष्टादीनि यस्य सः य ईदृशो योगी स युक्तः यथार्थ-योग-युक्तः योगारुढ इत्युच्यत इत्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥6.8॥ किंच ज्ञानं शास्त्रोक्तानां पदार्थानाम् औपदेशिकं ज्ञानं विज्ञानं
-तद् अप्रामाण्य-शङ्कानिराकरण-फलेन विचारेण  
-तथैव तेषां स्वानुभवेनापरोक्षी-करणं
-ताभ्यां तृप्तः संजातालं-प्रत्यय आत्मा चित्तं यस्य स तथा।  
-कूटस्थो
-विषय-संनिधाव् अपि विकार-शून्यः।  
-अतएव विजितानि
-राग-द्वेष-पूर्वकाद् विषय-ग्रहणाद् व्यावर्तिता-नीन्द्रियाणि येन सः।  
-अतएव
-हेयोपादेय-बुद्धि-शून्यत्वेन समानि मृत्-पिण्ड-पाषाण-काञ्चनानि यस्य सः।  
-योगी
-परमहंस-परिव्राजकः पर-वैराग्य-युक्तो योगारूढ इत्युच्यते।
+॥6.8॥ किंच ज्ञानं शास्त्रोक्तानां पदार्थानाम् औपदेशिकं ज्ञानं विज्ञानं तद् अप्रामाण्य-शङ्कानिराकरण-फलेन विचारेण  
+तथैव तेषां स्वानुभवेनापरोक्षी-करणं ताभ्यां तृप्तः संजातालं-प्रत्यय आत्मा चित्तं यस्य स तथा।  
+कूटस्थो विषय-संनिधाव् अपि विकार-शून्यः।  
+अतएव विजितानि राग-द्वेष-पूर्वकाद् विषय-ग्रहणाद् व्यावर्तिता-नीन्द्रियाणि येन सः।  
+अतएव हेयोपादेय-बुद्धि-शून्यत्वेन समानि मृत्-पिण्ड-पाषाण-काञ्चनानि यस्य सः।  
+योगी परमहंस-परिव्राजकः पर-वैराग्य-युक्तो योगारूढ इत्युच्यते।
 </details>
 
 <details><summary>रामरायः - ८</summary>
@@ -427,6 +470,10 @@ a lump of earth, a stone and gold. Further,
 <details><summary>Mahadeva Sastri</summary>
 
 The Yogin whose self is satisfied with knowledge and wisdom, who remains unshaken, who has conquered the senses, he is said to be a saint,—for whom a lump of earth, a stone and gold are equal.
+
+When the Yogin is satisfied with knowledge (jñāna) of things as taught in the scriptures, and with wisdom (vijñāna), i.e., with the realisation (in his own experience) of the things so taught,...then he is said to be saint (yukta), he is said to have attained samádhi or steadfastness of mind.
+
+Moreover,
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -452,6 +499,29 @@ The Yogin whose self is satisfied with knowledge and wisdom, who remains unshake
 तादृश-कौटस्थ्यसंभवाद् एवं विशेषण-विशिष्टो योगारूढ इत्य् अर्थः ।  
 पूर्वोक्तयोगारूढताप्राप्तावान्तरङ्गसाधनमुपदिशति-
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+८ ॥ स्वकृतापकारेति । यत्कार्यैः स स्वपदार्थः ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+(किञ्च) ज्ञानविज्ञानतृप्तात्मा- ज्ञानं शास्त्रोक्तपदार्थानां परिज्ञानम् । विज्ञानं शास्त्रतो ज्ञातानां तथैव स्वानुभवकरणम् । ताभ्यां तृप्तः संजातालम्प्रत्यय आत्मा अन्तःकरणं यस्य सः । कूटस्थोऽप्रकम्प्यः । विजितेन्द्रियः विशेषेण जितानि इन्द्रियाणि यस्य सः । एवं भूतो भवतीत्यर्थः । यद्यपि जितात्मन इत्येव विजितेन्द्रियत्वं बोध्यते तथापि द्विवर्द्धंसुबद्धमितिन्यायाद् अत्यावश्यकत्वद्योतनाय शब्दान्तरेण पुनरुपादानम् । (किञ्च) समलोष्टाश्मकाञ्चनः लोष्टाश्मकाञ्चनानि समानि यस्य सः, भवतीतिशेषः । (एवंभूतः) योगी ध्यानयोगी ऽयुक्तःऽ समाहितः, प्राप्तयोगः, योगारूढः इत्युच्यते ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ज्ञानमौपदेशिकम्, विज्ञानमपरोक्षानुभवः, ताभ्यां तृप्तः संजातालंप्रत्यय आत्मा चित्तं यस्य स तथोक्तः; ततः कूटस्थः विषयसंनिधावपि निर्विकारः; तत एव विजितानि रागद्वेषपूर्वकाद्विषयग्रहणाद्यावर्तितानीन्द्रियाणि येन सः; तत एव च हेयोपादेयबुद्धिशून्यत्वेन समानि लोष्टाश्मकाञ्चनानि मृत्खण्डपाषाणस्वर्णानि यस्य सः योगी युक्तो योगारूढ इत्युच्यते ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+आत्मैव भवति नान्यः कश्चित् शत्रुः हितकारी च ।  
+ज्ञानविज्ञानेति । योगी परमहंसपरिव्राजकः इति एवं प्रकारेण युक्तः योगारूढः विद्वद्भिः उच्यते कथ्यते । कथंभूतः योगी ।
+
+ज्ञानविज्ञानतृप्तात्मा ज्ञानं च शास्त्रीयं विज्ञानं च अनुभवः ज्ञानविज्ञाने ज्ञानविज्ञानाभ्यां तृप्तः ब्रह्मानंदानुभवेन संतुष्टः आत्मा अंतःकरणं यस्य सः । पुनः कथंभूतः योगी कूटस्थः कूटवत् निश्चल इव तिष्ठतीति कूटस्थः संसारविकाररहितः । ऽकूटं यंत्रे रते राशौ निश्चले लोहमुद्गरेऽ इति विश्वप्रकाशः । पुनः कथंभूतः योगी विजितेंद्रियः विशेषेण जितानि वशीकृतानि इंद्रियाणि येन सः । पुनःकथंभूतः योगी । समलोष्टाश्मकांचनः लोष्टं पांसुपिंडः च अश्मा पाषाणः च कांचनं सुवर्णं लोष्टाश्मकांचनानि समानि तुल्यानि लोष्टाश्मकांचनानि यस्य सः तथोक्तः ।  
+योगीति । योगी योगारूढः रहसि गुहादौ योगप्रतिबंधकदुर्जनांदिवर्जिते देशे स्थितः सन् उपविष्टः सन् सततं निरंतरं आत्मानं मनः
 </details>
 </details>
 
@@ -462,62 +532,37 @@ The Yogin whose self is satisfied with knowledge and wisdom, who remains unshake
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥6.7 6.8॥ जितात्मनः फलमाह जितात्मन इति। जितात्मा हि प्रशान्तो भवति। न
-तस्य मनः प्रायो विषयेषु गच्छति। तदा च परमात्मा सम्यगाहितः हृदि सन्निहितो
-भवति अपरोक्षज्ञानी भवतीत्यर्थः। अपरोक्षज्ञानिनो लक्षणं स्पष्टयति
-शीतोष्णेत्यादिना। शीतोष्णादिषु कूटस्थः ज्ञानविज्ञानतृप्तात्मा
-विजितेन्द्रिय इति कूटस्थत्वे हेतुः। विज्ञानं विशेषज्ञानं अपरोक्षज्ञानं
-वा। तच्चोक्तं सामान्यैर्ये त्वविज्ञेया विशेषा मम गोचराः। देवादीनां तु
-तज्ज्ञानं विज्ञानमिति कीर्तितम्। इति। श्रवणान्मननाच्चैव यज्ज्ञानमुपजायते।
-तज्ज्ञानं दर्शनं विष्णोर्विज्ञानं शम्भुरब्रवीत्। विज्ञानं
-ज्ञानमङ्गादेर्विशिष्टं दर्शनं तथा इत्यादि। कूटस्थो निर्विकारः
-कूटवत्स्थित इति व्युत्पत्तेः। कूटमाकाशःकूटं खं विदलं व्योम
-सन्धिराकाशउच्यते। इत्यभिधानात्। योगी योगं कुर्वन्। युक्तो योगसम्पूर्णः।
-एवम्भूतो योगानुष्ठाता योगसम्पूर्ण उच्यत इत्यर्थः।
+॥6.7 6.8॥ जितात्मनः फलमाह जितात्मन इति। जितात्मा हि प्रशान्तो भवति। न तस्य मनः प्रायो विषयेषु गच्छति। तदा च परमात्मा सम्यगाहितः हृदि सन्निहितो भवति अपरोक्षज्ञानी भवतीत्यर्थः। अपरोक्षज्ञानिनो लक्षणं स्पष्टयति शीतोष्णेत्यादिना। शीतोष्णादिषु कूटस्थः ज्ञानविज्ञानतृप्तात्मा विजितेन्द्रिय इति कूटस्थत्वे हेतुः। विज्ञानं विशेषज्ञानं अपरोक्षज्ञानं वा। तच्चोक्तं सामान्यैर्ये त्वविज्ञेया विशेषा मम गोचराः। देवादीनां तु तज्ज्ञानं विज्ञानमिति कीर्तितम्। इति। श्रवणान्मननाच्चैव यज्ज्ञानमुपजायते। तज्ज्ञानं दर्शनं विष्णोर्विज्ञानं शम्भुरब्रवीत्। विज्ञानं ज्ञानमङ्गादेर्विशिष्टं दर्शनं तथा इत्यादि। कूटस्थो निर्विकारः कूटवत्स्थित इति व्युत्पत्तेः। कूटमाकाशःकूटं खं विदलं व्योम सन्धिराकाशउच्यते। इत्यभिधानात्। योगी योगं कुर्वन्। युक्तो योगसम्पूर्णः। एवम्भूतो योगानुष्ठाता योगसम्पूर्ण उच्यत इत्यर्थः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥6.7 6.8॥ योगो विहितः तत्किं जितात्मन इत्यनेन इत्यत आह **जितात्मन**
-इति। उपकारी हि बन्धुरुच्यते। तत्र जितं मनः कमुपकारं करोति येन बन्धुः
-स्यात् आत्मोद्धारं करोतीति चेत् स एव च कः इत्याशङ्क्येति शेषः। जितात्मनः
-फले वक्तव्ये प्रशान्तस्येत्यनुवादः किमर्थः इत्यत आह **जितात्मा ही**ति।
-वाक्यभेदेनेदमेव फलकथनमिति भावः। ननु जितात्मत्वमेव प्रशान्तत्वं तत्कथं
-तत्फलं स्यात् इत्यत आह **ने**ति। तस्य जितात्मनः स्वत एवेति शेषः। तर्हि
-निराकाङ्क्षत्वादुत्तरं वाक्यं व्यर्थमित्यतः परमफलं दर्शयितुं तदिति भावेन
-न्यूनमध्याहारेण पूरयन्व्याचष्टे **तदा चे**ति। प्रशान्तत्वे सति परमात्मा
-सर्वेषां हृदि सन्निहित एव तत्कुतः प्रशान्तस्य विशेषः इत्यतः
-सम्यक्पदसूचितार्थं विवृणोति **अपरोक्षे**ति। योगारूढ इत्यर्थः। यदा हि 6।5
-इति योगारूढस्य लक्षणमुक्तं तत्किमर्थं पुनरुच्यते इत्यत आह
-**अपरोक्षे**ति। सार्धश्लोकद्वयग्रहणायादिपदं अत्र सप्तम्या अन्वयो न
-दृश्यतेऽत आह **शीते**ति। अत्र भास्करोऽन्वयमपश्यन्परमात्मा समाहितः इति
-सम्प्रदायागतं पाठं विसृज्यपरात्मसु समा मतिः इति पाठान्तरं प्रकल्प्यसमा
-मतिः इति तु आवर्त्य सप्तम्या अन्वयमुक्त्वा पूर्वपाठेऽन्वयाभाव इत्यवादीत्
-तदनेन नापहसितं भवति। कृत्रिमेऽपि पाठेसुहृत् इत्यादिकंआत्मौपम्येन 6।32
-इत्यादिकं च पुनरुक्तं स्यात्। ननु यः शीतोष्णादिषु कूटस्थः तस्य
-ज्ञानविज्ञानतृप्तमनस्त्वं विजितेन्द्रियत्वं चार्थात्सिद्धमेव तत्किमर्थं
-पुनरुच्यते इत्यत आह ज्ञाने**ति। प्रत्येकमन्वयादेकवचनम्। ननु
-शिल्पादिविषया बुद्धिर्विज्ञानम्मोक्षे धीर्ज्ञानमन्यत्र विज्ञानं
-शिल्पशास्त्रयोः अमरः1।5।6 इत्यभिधानात् तत्कथं विज्ञानेन तृप्तात्माऽयं
-स्यात् इत्यत आह** विज्ञानमि**ति। अनेन सामान्यज्ञानं परोक्षज्ञानं वा
-ज्ञानमिति सूचितम्। कुत एतत् इत्यत आह** तच्चे**ति।
-प्रसिद्धाभिधानार्थोऽप्यङ्गीक्रियत इति चशब्दः। सामान्यैः साधारणैः
-पुरुषैः। सामान्यविषयं तु ज्ञानमित्यपि द्रष्टव्यम्। तदेव ज्ञानमिति
-सम्बन्धः। अङ्गादेर्व्याकरणादेः शिल्पस्य च। विशिष्टं दर्शनं
-वैष्णवशास्त्रम्। कूटस्थशब्दो नित्यादिपर्यायः तेन कथमन्वयः सप्तम्याः
-इत्यत आह** कूटस्थ **इति। तत्कथं इत्यत आह** कूटवदि**ति। सुपि स्थः
-अष्टा.3।2।4 कूटशब्दोऽनृतवाद्यादिवाची तत्परिग्रहे निर्विकारत्वं न लभ्यत
-इत्यत आह** कूटमि**ति। एतैः शब्दैराकाश उच्यत इत्यर्थः। युक्तो योगी इति
-पुनरुक्तिरिति मन्दाशङ्कानिरासार्थमाह** योगी**ति। इनेरस्त्यर्थत्वात्
-कुर्वन्नित्युक्तम्। निष्ठाया भूतार्थत्वात् सम्पूर्ण इति।
-वक्ष्यमाणान्वयापेक्षया क्रमोल्लङ्घनम्। तर्हि विरुद्धार्थयोः कथं
-सामानाधिकरण्यं इत्यत आह** एवम्भूत **इति। धातुसम्बन्धे प्रत्ययाः इति
-ह्युक्तम्।**
+॥6.7 6.8॥ योगो विहितः तत्किं जितात्मन इत्यनेन इत्यत आह **जितात्मन** इति। उपकारी हि बन्धुरुच्यते। तत्र जितं मनः कमुपकारं करोति येन बन्धुः स्यात् आत्मोद्धारं करोतीति चेत् स एव च कः इत्याशङ्क्येति शेषः। जितात्मनः फले वक्तव्ये प्रशान्तस्येत्यनुवादः किमर्थः इत्यत आह **जितात्मा ही**ति। वाक्यभेदेनेदमेव फलकथनमिति भावः। ननु जितात्मत्वमेव प्रशान्तत्वं तत्कथं तत्फलं स्यात् इत्यत आह **ने**ति। तस्य जितात्मनः स्वत एवेति शेषः। तर्हि निराकाङ्क्षत्वादुत्तरं वाक्यं व्यर्थमित्यतः परमफलं दर्शयितुं तदिति भावेन न्यूनमध्याहारेण पूरयन्व्याचष्टे **तदा चे**ति। प्रशान्तत्वे सति परमात्मा सर्वेषां हृदि सन्निहित एव तत्कुतः प्रशान्तस्य विशेषः इत्यतः सम्यक्पदसूचितार्थं विवृणोति **अपरोक्षे**ति। योगारूढ इत्यर्थः। यदा हि 6।5 इति योगारूढस्य लक्षणमुक्तं तत्किमर्थं पुनरुच्यते इत्यत आह **अपरोक्षे**ति। सार्धश्लोकद्वयग्रहणायादिपदं अत्र सप्तम्या अन्वयो न दृश्यतेऽत आह **शीते**ति। अत्र भास्करोऽन्वयमपश्यन्परमात्मा समाहितः इति सम्प्रदायागतं पाठं विसृज्यपरात्मसु समा मतिः इति पाठान्तरं प्रकल्प्यसमा मतिः इति तु आवर्त्य सप्तम्या अन्वयमुक्त्वा पूर्वपाठेऽन्वयाभाव इत्यवादीत् तदनेन नापहसितं भवति। कृत्रिमेऽपि पाठेसुहृत् इत्यादिकंआत्मौपम्येन 6।32 इत्यादिकं च पुनरुक्तं स्यात्। ननु यः शीतोष्णादिषु कूटस्थः तस्य ज्ञानविज्ञानतृप्तमनस्त्वं विजितेन्द्रियत्वं चार्थात्सिद्धमेव तत्किमर्थं पुनरुच्यते इत्यत आह ज्ञाने**ति। प्रत्येकमन्वयादेकवचनम्। ननु शिल्पादिविषया बुद्धिर्विज्ञानम्मोक्षे धीर्ज्ञानमन्यत्र विज्ञानं शिल्पशास्त्रयोः अमरः1।5।6 इत्यभिधानात् तत्कथं विज्ञानेन तृप्तात्माऽयं स्यात् इत्यत आह** विज्ञानमि**ति। अनेन सामान्यज्ञानं परोक्षज्ञानं वा ज्ञानमिति सूचितम्। कुत एतत् इत्यत आह** तच्चे**ति। प्रसिद्धाभिधानार्थोऽप्यङ्गीक्रियत इति चशब्दः। सामान्यैः साधारणैः पुरुषैः। सामान्यविषयं तु ज्ञानमित्यपि द्रष्टव्यम्। तदेव ज्ञानमिति सम्बन्धः। अङ्गादेर्व्याकरणादेः शिल्पस्य च। विशिष्टं दर्शनं वैष्णवशास्त्रम्। कूटस्थशब्दो नित्यादिपर्यायः तेन कथमन्वयः सप्तम्याः इत्यत आह** कूटस्थ **इति। तत्कथं इत्यत आह** कूटवदि**ति। सुपि स्थः अष्टा.3।2।4 कूटशब्दोऽनृतवाद्यादिवाची तत्परिग्रहे निर्विकारत्वं न लभ्यत इत्यत आह** कूटमि**ति। एतैः शब्दैराकाश उच्यत इत्यर्थः। युक्तो योगी इति पुनरुक्तिरिति मन्दाशङ्कानिरासार्थमाह** योगी**ति। इनेरस्त्यर्थत्वात् कुर्वन्नित्युक्तम्। निष्ठाया भूतार्थत्वात् सम्पूर्ण इति। वक्ष्यमाणान्वयापेक्षया क्रमोल्लङ्घनम्। तर्हि विरुद्धार्थयोः कथं सामानाधिकरण्यं इत्यत आह** एवम्भूत **इति। धातुसम्बन्धे प्रत्ययाः इति ह्युक्तम्।**
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+योगारूढलणं प्रपञ्च्यते "शीतोष्ण "इति । तत्र ज्ञानविज्ञानशब्दयोरर्थभेदं स्मृत्यैवाह ॥ सर्वत्रेति ॥ सर्वत्र वेदादौ ॥ ७ ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Under cold or heat, pleasure or pain, honour or dishonour, he who is satisfied with the aid of knowledge and wisdom, who, having subdued the senses, unperturbed like the sky, regarding equal a lump of earth, stone and gold, practises Yoga—he is said to have attained Yoga.
+
+V. Kūṭastha: one who stands unchanged like Kūṭa or the sky; i.e., one who is not subject to the perturbation of exultation or depression of heart. Verse 8 shows how that state of tranquillity is obtained. Knowledge: of the absolute Supremacy of the Lord. By wisdom is meant a deeper insight into the glories of the Lord. Or by knowledge and wisdom are meant the knowledge derived from all external means and the direct realisation of the Lord. Who is satisfied: who by force of reason has turned away from the objects of sense. Of course thereafter the control of the organs of sense is complete. Then he is unagitated like the sky and looks upon a lump of earth, a piece of stone or gold to be equally futile and his observance of duties then becomes the perfect Yoga practice, for he does them not for any purpose of his own, but as things necessary for the fulfilment of the divine laws. (6 to 8.)
+
+V. In verse 9 the same Yogi is said to become a more meritorious and better seer of truth, when he sees the Lord, the one Lord in all, friend or foe, indifferent or inimical, righteous or unrighteous. Such a perception of the Lord and His working in all makes him perfect in the Yoga. It is also implied that the Lord does not differ from His countless manifestations, wherever they may be perceived to be.
+
+The good-hearted (Suhrid), &c., are severally such as the Lord makes them to be. The Lord Himself does not modify their character, but keeps them distinct; i.e., it is to be understood that the Lord may not only introduce laws, but He always maintains them with the utmost rigour. The friend or foe does not make himself as such. This understanding of the nature and condition of things as they are is the impartial judgment here spoken of. Further it is meant that the differences conveyed by the terms friend, foe, &c., do not necessarily point to any diversity in the nature of the intelligent Being but it is due to the environment of the gross senses or the mind. Whatever may be the characteristic differences or peculiarities between the several classes of souls, they are all to be seen equal in one respect, viz., that they are all intelligent beings. It is also meant the equal knowledge in respect of the good-hearted, &c., consists in realising each as he is and in behaving towards them as required by the laws of Ethics.
+
+Suhrid or the good-hearted is the benefactor that does not expect a return of service. The friend is he who draws his attention to the point of danger and guards him from it. The foe is he who slays or otherwise outrages one. The indifferent is the person who neither attends to any beneficial act which he may be bound to do nor is concerned in doing positive injury. He who does good as well as bad is said to stand in the middle, i.e., the middling. The hated is one who is bent upon doing something which is not liked by one. The relative is always one who is a permanent benefactor. (9.)
+
+A. The yoga of contemplation, the treatment of which has been commenced in verse 5, is again taken up here for adding a description of its course.
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+ज्ञानम् शास्त्रीयम्, विज्ञानम् ¹ श्रवणमनननिदिध्यासनाज्जातं भगवदापरोक्ष्यम्², ताभ्यां तृप्तः सञ्जातालम्प्रत्ययः आत्मा चित्तं यस्य सः। तथा कूटस्थः विषयसन्निधावपि विकारशून्यः। अत एव विजितानि रागद्वेषपूर्वकविषयग्रहणाद्व्यावर्तितानीन्द्रियाणि येन सः। अत एव हेयोपादेयधीशून्यत्वेन समाने मृत्पिण्डकाषाणकाञ्चनानि येन सः। योगी भवति निरुद्धचित्तः स युक्तः योगारूढ इत्युच्यते।
 </details>
 </details>
 
@@ -560,24 +605,12 @@ Under cold or heat, pleasure or pain, honour or dishonour, he who is satisfied w
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥6.8 6.9॥ योगारूढस्य स्वरूपं श्रैष्ठ्यं चोपपादयति द्वाभ्यां
-ज्ञानविज्ञानेति। ज्ञानमौपदेशिकं विज्ञानमपरोक्षानुभवः ताभ्यां तृप्त आत्मा
-यस्य कूटे स्थितोऽपि युक्त इत्युच्यते स योगी सुहृदादिषु तद्विपरीतेषु च
-समबुद्धिरधिकतरो भवतीति विशिष्यते।
+॥6.8 6.9॥ योगारूढस्य स्वरूपं श्रैष्ठ्यं चोपपादयति द्वाभ्यां ज्ञानविज्ञानेति। ज्ञानमौपदेशिकं विज्ञानमपरोक्षानुभवः ताभ्यां तृप्त आत्मा यस्य कूटे स्थितोऽपि युक्त इत्युच्यते स योगी सुहृदादिषु तद्विपरीतेषु च समबुद्धिरधिकतरो भवतीति विशिष्यते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥6.8॥ ननु परमात्मा हृदयस्थोऽस्तीति कथं ज्ञातव्यः इत्याकाङ्क्षायामाह
-ज्ञानविज्ञानतृप्तात्मेति। ज्ञाने शास्त्ररीत्या भगवत्स्वरूपज्ञाने
-विज्ञाने भावात्मकत्वरूपानुभवे तृप्तः संशयकोटिरहित आत्मा अन्तःकरणं यस्य
-कूटस्थः निर्विकारः भगवच्चरणस्वरूपैकनिष्टः विजितेन्द्रियः
-स्वभोगेच्छारहितः युक्तो योगारूढ इत्युच्यते। समलोष्टाश्मकाञ्चनः
-मृत्पाषाणसुवर्णेषु समो भगवदीयभावरूपवान् योगी मत्संयोगवानुच्यते मयेति
-शेषः। अत्रायं भावः मृत्तिकायां भगवदङ्गसौगन्ध्यस्मरणेन
-सेवौपायिकशरीराप्तितापभाववान् पाषाणे भगवद्विप्रयोगजडतास्मरणेन स्वस्य
-तदभावतापात्तत्र स्निग्धभाववान् सौवर्णे चालौकिककान्तिदर्शनेन
-रसभाववांस्तथोच्यत इति भावः।
+॥6.8॥ ननु परमात्मा हृदयस्थोऽस्तीति कथं ज्ञातव्यः इत्याकाङ्क्षायामाह ज्ञानविज्ञानतृप्तात्मेति। ज्ञाने शास्त्ररीत्या भगवत्स्वरूपज्ञाने विज्ञाने भावात्मकत्वरूपानुभवे तृप्तः संशयकोटिरहित आत्मा अन्तःकरणं यस्य कूटस्थः निर्विकारः भगवच्चरणस्वरूपैकनिष्टः विजितेन्द्रियः स्वभोगेच्छारहितः युक्तो योगारूढ इत्युच्यते। समलोष्टाश्मकाञ्चनः मृत्पाषाणसुवर्णेषु समो भगवदीयभावरूपवान् योगी मत्संयोगवानुच्यते मयेति शेषः। अत्रायं भावः मृत्तिकायां भगवदङ्गसौगन्ध्यस्मरणेन सेवौपायिकशरीराप्तितापभाववान् पाषाणे भगवद्विप्रयोगजडतास्मरणेन स्वस्य तदभावतापात्तत्र स्निग्धभाववान् सौवर्णे चालौकिककान्तिदर्शनेन रसभाववांस्तथोच्यत इति भावः।
 </details>
 </details>
 
@@ -600,19 +633,134 @@ Under cold or heat, pleasure or pain, honour or dishonour, he who is satisfied w
 
 </div>
 
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/06_Atma-saMyama-yogaH_a/08_jnAnavijnAnatRptA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+ज्ञानम् औपदेशिकं विज्ञानम् अपरोक्षानुभवस् ताभ्यां तृप्तो निराकाङ्क्ष आत्मा चित्तं यस्य सः । कूटस्थ एकेनैव स्वभावेन सर्व-कालं व्याप्य स्थितः सर्व-वस्तुष्व् अनासक्तत्वात् । समानि लोष्टादीनि यस्य सः । लोष्टं मृत्-पिण्डः ॥८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ज्ञानेति । ज्ञानम् शास्त्रजं विज्ञानम् विविक्तात्मानुभवस् ताभ्यां तृप्तात्मा पूर्ण-मनाः । कूटस्थ एक-स्वभावतया सर्व-कालं स्थितः । अतो विजितेन्द्रियः प्रकृति-विविक्तात्म-मात्र-निष्ठत्वात् । प्राकृतेषु लोष्ट्रादिषु । लोष्टं मृत्-पिण्डः । ईदृशो योगी निष्काम-कर्मी युक्त आत्म-दर्शन-रूप-योगाभ्यास-योग्य उच्यते ॥८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/06_Atma-saMyama-yogaH_a/08_jnAnavijnAnatRptA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+जितमनसः पुरुषस्य स्वबन्धुत्वं प्रतिपाद्य तत एव यैर्धर्मविशेषैर्योगाढता संपद्यते तद्वैशिष्ट्यं प्रतिपादयन्पूर्वोक्तं योगारूढत्वं स्मारयति-जितात्मन इति द्वाभ्याम् । प्रागुक्तेन्द्रियानासक्तस्य शीतोष्णसुखदुःखेषु मनस उद्वेगहेतुषु सत्स्वपि तथा हर्षक्षोभहेत्वोर्मानापमानयोः सतोरपि जितात्मनः विकारशून्यमनसः अत एव प्रशान्तस्य सुखदुःखादिहेतुषु पुरुषेषु रागद्वेषवर्जितस्य परमात्मा मनोबुद्ध्यादिभ्यः परमः स्वयंप्रकाशस्वरूप आत्मा सम्यगाहितः सुखरूपेणावस्थितो भवति । अथवा उक्तप्रकारेण प्रशान्तस्य परं केवलमात्मा समाहितो भवति नान्यस्य ।
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+(अपरोक्षज्ञानिलक्षणम्)
+
+योगारूढस्यलक्षणंश्रैष्ठ्यंचउपपादयति-
+
+ज्ञानं-परोक्षं,औपदेशिकम्( theory)
+
+विज्ञानं-अपरोक्षं,अनुभवपूर्वकम्(practical)
+
+ताभ्यां
+
+तृप्तः-बाह्यार्थनिराकाङ्क्षः
+
+आत्मा-चित्तंयस्यसः
+
+कूटस्थः-विषयसन्निधावपिविकारशून्यः
+
+अतएव
+
+विजितेन्द्रियः-विजितानिइन्द्रियाणियेन
+
+अतएव
+
+समलोष्टाश्मकाञ्चनः-समानिमृत्पिण्डपाषाणसुवर्णानियस्यसः
+
+योगी-युक्तः(योगारूढः,योगसंपूर्णः)इतिउच्यते=ईर्यते।
+
+**జ్ఞానవిజ్ఞానతృప్తాత్మాకూటస్థోవిజితేన్ద్రియః,**
+
+**యుక్తఇత్యుచ్యతేయోగీసమలోష్టాశ్మకాఞ్చనః.**
+
+_నన్దిని_
+
+వాచ్యార్థము-
+
+శాస్త్రజ్ఞానంచేతా,ఆజ్ఞానంయొక్కఅనుభవంచేతాతృప్తుడై,స్థిరుడై,ఇంద్రియాలనుజయించి,మట్టిబెడ్డనూ,బంగారాన్నీసమంగాచూడగలిగినయోగి-
+
+యుక్తుడుఅనబడుతాడు.
+
+In brief,
+
+Yogi who is content with the knowledge of shastras and realisation of that knowledge becomes immutable for he has subdued the senses. He is said to be integrated. A stone and
+
+a piece of gold are alike for him.
+
+లక్ష్యార్థము,చర్చ-
+
+ज्ञानंజ్ఞానం-శాస్త్రోపదేశజన్యము,ఔపదేశికము,పరోక్షము
+
+विज्ञानंవిజ్ఞానం-ఉపదిష్టార్థముఆత్మస్వరూపానుభవమగుట,అపరోక్షము
+
+పైజ్ఞానవిజ్ఞానములతో
+
+तृप्तःతృప్తః-బ్రహ్మార్థంతెలిసి,అలంబుద్ధికలవాడు,నిరాకాంక్షి
+
+కనుక
+
+कूटस्थःకూటస్థః-కూటం(పశువులపాకలోనిగూటము)వలెస్థిరుడు,శీతాదులతో
+
+చలించని వాడు,నిర్వికారి
+
+కనుకనే
+
+विजितेन्द्रियःవిజితేంద్రియః-దేహధారణకోసంలభించినఆహారంఎలావున్నా
+
+దానియందుప్రీతి/ద్వేషంలేనివాడు...
+
+ఉదాహరణకు...భాగవతంపఞ్చమస్కంధం( 5.9. 11)లోజడభరతుడుకణ(నూకలు),
+
+పిణ్యాక(तिलकल्काతెలికపిండి),ఫలీకరణ(విరిగినబియ్యంగింజలు),
+
+కుల్మాష(కుత్సితఃమాషః,ముక్కిపోయినమినుములుమొ॥),స్థాలీపురీష (అడుగంటినది)ఆదులను అమృతంగాభావించితినేవాడు,
+
+అందుకే
+
+समलोष्टाश्मकाञ्चनःసమలోష్టాశ్మకాంచనః-లోష్టం=మట్టిబెడ్డ,అశ్మ=అశ్మశబ్దం పాషాణసామాన్యవాచికనుకదానివిశేషాలైనవజ్రాదులూ,సమం=హేయం,ఉపాదేయంఅని వివేచించనివాడు,బ్రహ్మముగాచూచేవాడు
+
+युक्तःయుక్తః-యథార్థయోగయుక్తుడు,యోగారూఢుడు,ఇతిభావః...mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+ज्ञानविज्ञानतृप्तात्मा ज्ञानं शास्त्रजन्यं परमात्मज्ञानं तत्परिणामभूतस्य प्रपञ्चस्य च ज्ञानं विज्ञानं शास्त्रतः ज्ञातानां स्वानुभवगोचरीकरणं ताभ्यां तृप्त आत्मा अन्तःकरणं यस्य तादृशः । शिवज्ञानेन चिदचिदात्मकस्य प्रपञ्चस्य परिचयेन च लब्धविवेको मानवः । दुःखमग्नोऽपि सुखमयो वर्तते । अत एव विजितेन्द्रियः विजितसर्वेन्द्रियः । न तु इन्द्रियार्थान्वेषको भवतीत्यर्थः । अत एव कूटस्थ अप्रकम्प्यो निर्विकारो वसेत्सः । समलोष्टाश्मकाञ्चनः लोष्टाश्मकाञ्च-नानि समानानि भावयन् यः युक्तः समाहितो भवति स एव शिवयोगीत्युच्यते ॥ ८ ॥
+</details>
+
+</details>
+
+</div>
+
 <div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/08_jnAnavijnAnatRptA.md">
 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-6.8 The Yogin whose mind is content with knowledge of the self and also of knowledge of the difference of the self from Prakrti, who is established in the self, whose senses are subdued and to whom earth,
-stone and gold seem all alike, is called integrated.
+6.8 The Yogin whose mind is content with knowledge of the self and also of knowledge of the difference of the self from Prakrti, who is established in the self, whose senses are subdued and to whom earth, stone and gold seem all alike, is called integrated.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.8 One whose mind is satisfied with knowledge and realization, who is unmoved, who has his organs under control, is sadi to be Self-absorbed.
-The yogi treats eally a lump of earth, a stone and gold.
+6.8 One whose mind is satisfied with knowledge and realization, who is unmoved, who has his organs under control, is sadi to be Self-absorbed. The yogi treats eally a lump of earth, a stone and gold.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -638,11 +786,43 @@ The yogi treats eally a lump of earth, a stone and gold.
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Yogi whose self is satisfied through knowledge and realization, who is steady and has the senses under control, and to whom a clod of earth, a stone and gold are of equal value, is said to be steadfast.
+
+The characteristics and superiority of one who has attained to Yoga, which have already been mentioned are being concluded after substantiation: The Yogi etc. Knowledge (Jñāna) is that which is gained from instruction and Vijnāna is intuitive realization; he whose self, mind, is satisfied, bereft of craving, through these, and therefore who is steady, free from agitation, and consequently who has the senses under control, and therefore to whom a clod of earth and the rest are equal, i.e., who has no idea with respect to a clod of earth, a stone and gold, that they should be rejected or acquired, is said to be steadfast, to have attained to Yoga.
 </details>
 
 <details><summary>Telang</summary>
 
 The devotee whose self is contented with knowledge and experience, who is unmoved, who has restrained his senses, and to whom a sod, a stone, and gold are alike, is said to be devoted.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That ascetic is said to be devoted whose mind is satisfied with knowledge and experience, who hath no affection, who hath subjugated his senses, and to whom a sod, a stone and gold are alike.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whose heart is filled with satisfaction by wisdom and realisation, and is changeless, whose senses are conquered, and to whom a lump of earth, stone, and gold are the same: that Yogi is called steadfast.
+
+> *Note:* Wisdom—Jnâna: knowledge of Shâstras. Realisation—Vijnâna: one's own experience of the teachings of Shâstras.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Yogî[^130]who is satisfied with wisdom and knowledge, unwavering[^131]whose senses are sub-
+
+[^130]: "+ The word Yogi is used for any one who is practising yoga, as well as for the man who has attained union."
+
+[^131]: "+ Literally, rock-seated."
+
+dued, to whom a lump of earth, a stone and gold are the same, is said to be harmonised.(8)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The Yogîwho is satisfied with wisdom and knowledge, unwavering, whose senses are subdued, to whom a lump of earth, a stone and gold are the same, is said to be harmonised.(8)
+
+**ज्ञानविज्ञानतृप्तात्मा=ज्ञानेन च विज्ञानेन च तृप्तः आत्मा यस्य सः** with wisdom, and, with knowledge, and, satisfied, self, whose, he; **कूटस्थः** rock-seated; **विजितेंद्रियः=विजितानि इंद्रियाणि यस्य सः** conquered, senses, whose, he; **युक्तः** balanced; **इति** thus; **उच्यते** is called; **योगी** yogî; **समलोष्टाश्मकांचनः=समानि लोष्टं च अश्मा च कांचनं च यस्मै सः** equal, clod, and, rock, and, gold, and, for whom, he.
 </details>
 </details>
 
@@ -653,68 +833,34 @@ The devotee whose self is contented with knowledge and experience, who is unmove
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।6.8।। जिसका अन्तःकरण ज्ञान-विज्ञानसे तृप्त है, जो कूटकी तरह निर्विकार
-है, जितेन्द्रिय है और मिट्टीके ढेले, पत्थर तथा स्वर्णमें समबुद्धिवाला है
--- ऐसा योगी युक्त (योगारूढ़) कहा जाता है।
+॥6.8॥ जिसका अन्तःकरण ज्ञान-विज्ञानसे तृप्त है, जो कूटकी तरह निर्विकार है, जितेन्द्रिय है और मिट्टीके ढेले, पत्थर तथा स्वर्णमें समबुद्धिवाला है -- ऐसा योगी युक्त (योगारूढ़) कहा जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।6.8।।***व्याख्या--*'ज्ञानविज्ञानतृप्तात्मा'--**यहाँ कर्मयोगका प्रकरण
-है; अतः यहाँ कर्म करनेकी जानकारीका नाम 'ज्ञान' है और कर्मोंकी
-सिद्धि-असिद्धिमें सम रहनेका नाम 'विज्ञान' है। स्थूलशरीरसे होनेवाली
-क्रिया, सूक्ष्मशरीरसे होनेवाला चिन्तन और कारणशरीरसे होनेवाली समाधि--इन
-तीनोंको अपने लिये करना 'ज्ञान' नहीं है। कारण कि क्रिया, चिन्तन, समाधि
-आदि मात्र कर्मोंका आरम्भ और समाप्ति होती है तथा उन कर्मोंसे मिलनेवाले
-फलका भी आदि और अन्त होता है। परन्तु स्वयं परमात्माका अंश होनेसे नित्य
-रहता है। अतः अनित्य कर्म और फलसे इस नित्य रहनेवालेको क्या तृप्ति मिलेगी;
-जडके द्वारा चेतनको क्या तृप्ति मिलेगी; ऐसा ठीक अनुभव हो जाय कि कर्मोंके
-द्वारा मेरेको कुछ भी नहीं मिल सकता, तो यह कर्मोंको करनेका 'ज्ञान' है।
-ऐसा ज्ञान होनेपर वह कर्मोंकी पूर्ति-अपूर्तिमें और पदार्थोंकी
-प्राप्ति-अप्राप्तिमें सम रहेगा--यह 'विज्ञान' है। इस ज्ञान और विज्ञानसे
-वह स्वयं तृप्त हो जाता है। फिर उसके लिये करना, जानना और पाना कुछ भी बाकी
-नहीं रहता।  
+॥6.8॥***व्याख्या--*'ज्ञानविज्ञानतृप्तात्मा'--**यहाँ कर्मयोगका प्रकरण है; अतः यहाँ कर्म करनेकी जानकारीका नाम 'ज्ञान' है और कर्मोंकी सिद्धि-असिद्धिमें सम रहनेका नाम 'विज्ञान' है। स्थूलशरीरसे होनेवाली क्रिया, सूक्ष्मशरीरसे होनेवाला चिन्तन और कारणशरीरसे होनेवाली समाधि--इन तीनोंको अपने लिये करना 'ज्ञान' नहीं है। कारण कि क्रिया, चिन्तन, समाधि आदि मात्र कर्मोंका आरम्भ और समाप्ति होती है तथा उन कर्मोंसे मिलनेवाले फलका भी आदि और अन्त होता है। परन्तु स्वयं परमात्माका अंश होनेसे नित्य रहता है। अतः अनित्य कर्म और फलसे इस नित्य रहनेवालेको क्या तृप्ति मिलेगी; जडके द्वारा चेतनको क्या तृप्ति मिलेगी; ऐसा ठीक अनुभव हो जाय कि कर्मोंके द्वारा मेरेको कुछ भी नहीं मिल सकता, तो यह कर्मोंको करनेका 'ज्ञान' है। ऐसा ज्ञान होनेपर वह कर्मोंकी पूर्ति-अपूर्तिमें और पदार्थोंकी प्राप्ति-अप्राप्तिमें सम रहेगा--यह 'विज्ञान' है। इस ज्ञान और विज्ञानसे वह स्वयं तृप्त हो जाता है। फिर उसके लिये करना, जानना और पाना कुछ भी बाकी नहीं रहता।  
   
-**'कूटस्थः'(टिप्पणी प₀ 338)--**कूट (अहरन) एक लौह-पिण्ड होता है, जिसपर
-लोहा, सोना, चाँदी आदि अनेक रूपोंमें गढ़े जाते हैं, पर वह एकरूप ही रहता
-है। ऐसे ही सिद्ध महापुरुषके सामने तरह-तरहकी परिस्थितियाँ आती हैं, पर वह
-कूटकी तरह ज्यों-का-त्यों निर्विकार रहता है।
+**'कूटस्थः'(टिप्पणी प॰ 338)--**कूट (अहरन) एक लौह-पिण्ड होता है, जिसपर लोहा, सोना, चाँदी आदि अनेक रूपोंमें गढ़े जाते हैं, पर वह एकरूप ही रहता है। ऐसे ही सिद्ध महापुरुषके सामने तरह-तरहकी परिस्थितियाँ आती हैं, पर वह कूटकी तरह ज्यों-का-त्यों निर्विकार रहता है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।6.8।। शास्त्रोपदेश से ज्ञात आत्मा का जो निरन्तर ध्यान करता है ऐसा
-आत्मसंयमी पुरुष शीघ्र ही दिव्य तृप्ति और आनन्द का अनुभव पाकर पूर्णयोगी
-बन जाता है। उसकी तृप्ति शास्त्रों के पाण्डित्य की नहीं वरन् दिव्य
-आत्मानुभूति की होती है जो शास्त्राध्ययन के सन्तोष से कहीं अधिक उत्कृष्ट
-होती है। श्री शंकराचार्य के अनुसार ज्ञान का अर्थ है शास्त्रोक्त पदार्थों
-का परिज्ञान और विज्ञान शास्त्र से ज्ञात तत्त्व का स्वानुभवकरण है। ज्ञान
-और विज्ञान के प्राप्त होने पर पुरुष का हृदय अलौकिक तृप्ति का अनुभव करता
-है। अविचल (कूटस्थ) वेदान्त में आत्मा को कूटस्थ कहा गया है। कूट का अर्थ है
-निहाई। लुहार तप्त लौहखण्ड को निहाई पर रखकर हथौड़े से उस पर चोट करके
-लौहखण्ड को विभिन्न आकार देता है। हथौड़े की चोट का प्रभाव लौहखण्ड पर तो
-पड़ता है परन्तु निहाई पर नहीं। वह स्वयं अविचल रहते हुये लोहे को अनेक
-आकार देने के लिये आश्रय देती है। इस प्रकार कूटस्थ का अर्थ हुआ जो कूट के
-समान अविचल अविकारी रहता है। ज्ञानविज्ञान से सन्तुष्ट पुरुष कूटस्थ आत्मा
-को जानकर स्वयं भी सभी परिस्थितियों में कूटस्थ बनकर रहता है। वह समदर्शी
-बन जाता है। उसके लिए मिट्टी पाषाण और सुवर्ण सब समान होते हैं अर्थात् वह
-इन सबके प्रति समान भाव से रहता है। सामान्य जन इसमें रागद्वेषादि रखकर
-प्रियअप्रिय की प्राप्ति या हानि में सुखी या दुखी होते हैं। ज्ञान का
-मापदण्ड यही है कि इन वस्तुओं के प्राप्त होने पर पुरुष एक समान रहता
-है। स्वप्नावस्था में कोई पुरुष कितना ही धन अर्जित करे अथवा सम्पत्ति को खो
-दे परन्तु जाग्रत अवस्था में आने पर स्वप्न में देखे हुये धन के लाभ या
-हानि का कोई अर्थ नहीं रह जाता। इसी प्रकार उपाधियाँ के द्वारा अनुभूत जगत
-के परे परमपूर्ण स्वरूप में स्थित पुरुष के लिए मिट्टी पाषाण और स्वर्ण का
-कोई अर्थ नहीं रह जाता वे उसके आनन्द में न वृद्धि कर सकते हैं न क्षय। वह
-परमानन्द का एकमात्र स्वामी बन जाता है। स्वर्ग के कोषाधिपति कुबेर के लिए
-पृथ्वी का राज्य कोई बड़ी उपलब्धि नहीं कि वे हर्षोल्लास में झूम उठें।
+॥6.8॥ शास्त्रोपदेश से ज्ञात आत्मा का जो निरन्तर ध्यान करता है ऐसा आत्मसंयमी पुरुष शीघ्र ही दिव्य तृप्ति और आनन्द का अनुभव पाकर पूर्णयोगी बन जाता है। उसकी तृप्ति शास्त्रों के पाण्डित्य की नहीं वरन् दिव्य आत्मानुभूति की होती है जो शास्त्राध्ययन के सन्तोष से कहीं अधिक उत्कृष्ट होती है। श्री शंकराचार्य के अनुसार ज्ञान का अर्थ है शास्त्रोक्त पदार्थों का परिज्ञान और विज्ञान शास्त्र से ज्ञात तत्त्व का स्वानुभवकरण है। ज्ञान और विज्ञान के प्राप्त होने पर पुरुष का हृदय अलौकिक तृप्ति का अनुभव करता है। अविचल (कूटस्थ) वेदान्त में आत्मा को कूटस्थ कहा गया है। कूट का अर्थ है निहाई। लुहार तप्त लौहखण्ड को निहाई पर रखकर हथौड़े से उस पर चोट करके लौहखण्ड को विभिन्न आकार देता है। हथौड़े की चोट का प्रभाव लौहखण्ड पर तो पड़ता है परन्तु निहाई पर नहीं। वह स्वयं अविचल रहते हुये लोहे को अनेक आकार देने के लिये आश्रय देती है। इस प्रकार कूटस्थ का अर्थ हुआ जो कूट के समान अविचल अविकारी रहता है। ज्ञानविज्ञान से सन्तुष्ट पुरुष कूटस्थ आत्मा को जानकर स्वयं भी सभी परिस्थितियों में कूटस्थ बनकर रहता है। वह समदर्शी बन जाता है। उसके लिए मिट्टी पाषाण और सुवर्ण सब समान होते हैं अर्थात् वह इन सबके प्रति समान भाव से रहता है। सामान्य जन इसमें रागद्वेषादि रखकर प्रियअप्रिय की प्राप्ति या हानि में सुखी या दुखी होते हैं। ज्ञान का मापदण्ड यही है कि इन वस्तुओं के प्राप्त होने पर पुरुष एक समान रहता है। स्वप्नावस्था में कोई पुरुष कितना ही धन अर्जित करे अथवा सम्पत्ति को खो दे परन्तु जाग्रत अवस्था में आने पर स्वप्न में देखे हुये धन के लाभ या हानि का कोई अर्थ नहीं रह जाता। इसी प्रकार उपाधियाँ के द्वारा अनुभूत जगत के परे परमपूर्ण स्वरूप में स्थित पुरुष के लिए मिट्टी पाषाण और स्वर्ण का कोई अर्थ नहीं रह जाता वे उसके आनन्द में न वृद्धि कर सकते हैं न क्षय। वह परमानन्द का एकमात्र स्वामी बन जाता है। स्वर्ग के कोषाधिपति कुबेर के लिए पृथ्वी का राज्य कोई बड़ी उपलब्धि नहीं कि वे हर्षोल्लास में झूम उठें।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।6.8।। जो योगी ज्ञान और विज्ञान से तृप्त है, जो विकार रहित (कूटस्थ) और
-जितेन्द्रिय है, जिसको मिट्टी, पाषाण और कंचन समान है, वह (परमात्मा से)
-युक्त कहलाता है।।
+॥6.8॥ जो योगी ज्ञान और विज्ञान से तृप्त है, जो विकार रहित (कूटस्थ) और जितेन्द्रिय है, जिसको मिट्टी, पाषाण और कंचन समान है, वह (परमात्मा से) युक्त कहलाता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जिसका अन्तःकरण ज्ञान-विज्ञानसे तृप्त है, जिसकी स्थिति विकाररहित है, जिसकी इन्द्रियाँ भलीभाँति जीती हुई हैं और जिसके लिये मिट्टी, पत्थर और सुवर्ण समान हैं, वह योगी युक्त अर्थात् भगवत्प्राप्त है, ऐसे कहा जाता है॥८॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥6.8॥ ज्ञान और अनुभव से तृप्त हुई आत्मा, अ-हिल, अपनी इन्द्रीयों पर जीत प्राप्त कीये, इस प्रकार युक्त व्यक्ति को ही योगी कहा जाता है, जो लोहे, पत्थर और सोने को एक सा देखता है ।
 </details>
 </details>
 

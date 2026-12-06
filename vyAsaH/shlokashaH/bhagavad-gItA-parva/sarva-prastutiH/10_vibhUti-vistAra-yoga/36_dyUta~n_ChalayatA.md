@@ -16,7 +16,7 @@ title = "36 द्यूतञ् छलयतामस्मि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम्।  
 जयोऽस्मि व्यवसायोऽस्मि सत्त्वं सत्त्ववतामहम्॥10.36॥
@@ -33,6 +33,7 @@ title = "36 द्यूतञ् छलयतामस्मि"
 ॥10.36॥ छलं कुर्वतां छलास्पदेष्व् अक्षादि-लक्षणं **द्यूतम्** अहम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of those who practise fraud with a view to defeat each other, I am gambling such a dice-play etc.,
@@ -55,6 +56,7 @@ Of those who practise fraud with a view to defeat each other, I am gambling such
 जेतॄणां **जयो** ऽस्मि; व्यवसायिनां **व्यवसायो** ऽस्मि;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I am the victory of those who achieve victory. I am the effort of those who make effort.
@@ -69,6 +71,7 @@ I am the victory of those who achieve victory. I am the effort of those who make
 सत्त्ववतां सत्त्वं **महा-मनस्त्वम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I am the magnanimity of those who possess magnanimity of mind.
@@ -85,6 +88,12 @@ I am the magnanimity of those who possess magnanimity of mind.
 <details><summary>Govindacharya</summary>
 
 'Of dupes, I am the gambling; of the illuminated, I (am) the lustre; I am victory; I am effort; and the goodness of the good.'
+
+Of the dupes or those engaged in imposing on each other, I am the materials such as dice etc., used for gambling purposes.
+
+I am victory of the victorious; and the effort of those who labour.
+
+Satvam=goodness=magnanimity of mind.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -179,6 +188,13 @@ is told earlier, this is given the meaning महामनस्त्व.
 तेजस् – Is defined as पराभिभवन्सामर्थ्य. The very presence of one makes the enemy shiver with  
 fear. Example given is the way मारीच used to shiver at the very thought of श्रीराम.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among the fraudulent (those who practice fraud to grab others possessions), I am gambling (that is why religious people are forbidden from participating in any kind of gambling). I am the Splendour (theja: - brilliance) among the splendid (brilliant) and I am the Victory of the Victorious, I am the Resolve of the resolute (those who exert) and I am the Magnanimity among the magnanimous.
+
+(Gambling is one of the Seven prohibited sins to be avoided by everyone, as declared in the Vedic Scriptures: - “dhyuutha, maamsa, suraa, veSyaa, khetha, chaurya, paraanganaa:, mahaa-paapaani sapthaiva, vyasanaani thyajeth buDha:” - The seven great sins to be renounced by those who want to practice a good religious life are: dhyuutha = gambling, maamsa = eating non-vegetarian food, suraa = taking alcoholic drinks, veSyaa = prostitution, khetha = hunting for pleasure, chaurya = stealing and paraanganaa = having their heart on others’ spouse).
+</details>
 </details>
 
 </div>
@@ -191,40 +207,35 @@ fear. Example given is the way मारीच used to shiver at the very though
 ॥10.36॥ --,**द्यूतम्** अक्ष-देवनादि-लक्षणं **छलयतां** छलस्य कर्तॄणाम् **अस्मि।  
 तेजस्विनां तेजः अहम्।  
 जयः अस्मि** जेतॄणाम्; **व्यवसायः अस्मि** व्यवसायिनाम्; **सत्त्वं सत्त्ववतां** सात्त्विकानाम् **अहम्**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.36॥ --,**द्यूतम्** अक्षदेवनादिलक्षणं **छलयतां** छलस्य कर्तॄणाम् **अस्मि। तेजस्विनां तेजः अहम्। जयः अस्मि** जेतॄणाम्; **व्यवसायः अस्मि** व्यवसायिनाम्; **सत्त्वं सत्त्ववतां** सात्त्विकानाम् **अहम्**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.36 Chalayatam, of the fraudulent, of the deceitful; I am the dyutam,
-gambling, such as playing with dice. I am the tejah, irresistible ;nd;
-tejasvinam, of the mighty. \[Some translate this as 'the splendour of
-the splendid'.-Tr.\] I am the jayah, excellence of the excellent. \[Some
-translate this as 'the victory of the victorious'.-Tr.\] I am the
-vyavasayah, effort of the persevering. I am the sattvam, sattva ality;
-\[The result of sattva, viz virtue, knowledge, detachment, etc.\]
-sattvavatam, of those possessed of sattva.
+10.36 Chalayatam, of the fraudulent, of the deceitful; I am the dyutam, gambling, such as playing with dice. I am the tejah, irresistible ;nd; tejasvinam, of the mighty. \[Some translate this as 'the splendour of the splendid'.-Tr.\] I am the jayah, excellence of the excellent. \[Some translate this as 'the victory of the victorious'.-Tr.\] I am the vyavasayah, effort of the persevering. I am the sattvam, sattva ality; \[The result of sattva, viz virtue, knowledge, detachment, etc.\] sattvavatam, of those possessed of sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.36॥ छल करनेवालोंमें जो पासोंसे खेलना आदि द्यूत है वह मैं हूँ।
-तेजस्वियोंका मैं तेज हूँ। जीतनेवालोंका मैं विजय हूँ। निश्चय करनेवालोंका
-निश्चय ( अथवा उद्यमशीलोंका उद्यम ) हूँ और सत्त्वयुक्त पुरुषोंका अर्थात्
-सात्त्विक पुरुषोंका मैं सत्त्वगुण हूँ।
+॥10.36॥ छल करनेवालोंमें जो पासोंसे खेलना आदि द्यूत है वह मैं हूँ। तेजस्वियोंका मैं तेज हूँ। जीतनेवालोंका मैं विजय हूँ। निश्चय करनेवालोंका निश्चय ( अथवा उद्यमशीलोंका उद्यम ) हूँ और सत्त्वयुक्त पुरुषोंका अर्थात् सात्त्विक पुरुषोंका मैं सत्त्वगुण हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.36॥ द्यूतम् उक्त-लक्षणं सर्वस्वापहार-कारणम् अन्यापदेशेन पराभिप्रेतं
-निघ्नतां स्वाभिप्रेतं वा संपादयतामित्याह -- **छलस्येति।**
-तेजो ऽप्रतिहताज्ञा; उत्कर्षो जयः; व्यवसायः फल-हेतुर् उद्यमः;
-धर्म-ज्ञान–वैराग्यादि सत्त्व-कार्यं सत्त्वम्।
+॥10.36॥ द्यूतम् उक्त-लक्षणं सर्वस्वापहार-कारणम् अन्यापदेशेन पराभिप्रेतं निघ्नतां स्वाभिप्रेतं वा संपादयतामित्याह -- **छलस्येति।** तेजो ऽप्रतिहताज्ञा; उत्कर्षो जयः; व्यवसायः फल-हेतुर् उद्यमः; धर्म-ज्ञान–वैराग्यादि सत्त्व-कार्यं सत्त्वम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वञ्जऩै सॆय्बवर्गळुळ् सूदागवुम् इरुक्किऱेऩ्। तेजस् उळ्ळवर्गळिडम् उळ्ळ तेजसागवुम् नाऩ् इरुक्किऱेऩ्। वॆऱ्ऱि अडैबवर्गळुळ् वॆऱ्ऱियाग इरुक्किऱेऩ्। मुयऱ्सि सॆय्बवर्गळि टम् उळ्ळ मुयऱ्सियाग इरुक्किऱेऩ्। सात्वीग पुरुषर्गळिडम् उळ्ळ सत्व कुणमाग इरुक्किऱेऩ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -234,23 +245,17 @@ sattvavatam, of those possessed of sattva.
 
 <details><summary>धनपतिः</summary>
 
-॥10.36॥ छलस्य पर-वञ्चनस्य कर्तॄणां मध्ये द्यूतं अक्षदेवनादिरुपम्।
-जेतॄणां जयस्य कर्तॄणाम्।  
+॥10.36॥ छलस्य पर-वञ्चनस्य कर्तॄणां मध्ये द्यूतं अक्षदेवनादिरुपम्। जेतॄणां जयस्य कर्तॄणाम्।  
 व्यवसायो निश्चयः फल-हेतुर् उद्यमो वा।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.36॥ छलयतां छलस्य पर-वञ्चनस्य कर्तॄणां संबन्धि
-द्यूतम् अक्ष-देवनादि-लक्षणं सर्वस्वाप-हार-कारणम् अहम् अस्मि।
-तेजस्विनाम् अत्युग्र-प्रभावानां संबन्धि  
+॥10.36॥ छलयतां छलस्य पर-वञ्चनस्य कर्तॄणां संबन्धि द्यूतम् अक्ष-देवनादि-लक्षणं सर्वस्वाप-हार-कारणम् अहम् अस्मि। तेजस्विनाम् अत्युग्र-प्रभावानां संबन्धि  
 तेजो ऽप्रतिहताज्ञत्वम् अहम् अस्मि।  
-जेतॄणां
-पराजितापेक्षयोत्कर्ष-लक्षणो जयो ऽस्मि।  
-व्यवसायिनां व्यवसायः
-फला-व्यभिचार्य्-उद्यमो ऽहमस्मि।  
-सत्त्ववतां सात्त्विकानां
-धर्म-ज्ञान–वैराग्यैश्वर्य-लक्षणं सत्त्व-कार्यम् एवात्र सत्त्वम् अहम्।
+जेतॄणां पराजितापेक्षयोत्कर्ष-लक्षणो जयो ऽस्मि।  
+व्यवसायिनां व्यवसायः फला-व्यभिचार्य्-उद्यमो ऽहमस्मि।  
+सत्त्ववतां सात्त्विकानां धर्म-ज्ञान–वैराग्यैश्वर्य-लक्षणं सत्त्व-कार्यम् एवात्र सत्त्वम् अहम्।
 </details>
 
 <details><summary>रामरायः - ३६</summary>
@@ -288,6 +293,8 @@ sattvavatam, of those possessed of sattva.
 <details><summary>Mahadeva Sastri</summary>
 
 I am the gambling of the fraudulent, I am the splendour of the splendid, I am victory, I am effort, I am the goodness of the good.
+
+Gambling: such as dice-play. I am the victory of the victorious; I am the effort of those who make an effort.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -312,6 +319,15 @@ I am the gambling of the fraudulent, I am the splendour of the splendid, I am vi
 सत्त्ववतां धर्मज्ञानवैराग्यादिसत्त्वकार्यमहमहमित्याह-सत्त्वमिति ।  
 वासुदेव-धनं-जय-व्यासकवयो मद्भूतय इति ज्ञेया इत्याह-
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+किञ्च-छलयतां छलस्य कर्तॄणां, शेषे षष्ठीयम् । द्यूतम् अक्षदेवनादिलक्षणम् अस्मि । पापफलप्रदानकाले भगवान् द्यूतरूपं गृह्णातीति प्रतिभाति । तेजस्विनाम् अहं तेजोऽस्मि । शेषे षष्ठी । (जेतॄणाम् अहं) जयोऽस्मि । (व्यवसायिनाम् अहं) व्यवसायोऽस्मि । तथा सत्त्ववतां सात्त्विकानाम् अहं सत्त्वम् सत्त्वगुणोऽस्मि । सर्वत्रेह सम्बन्धसामान्ये (शेषे) षष्ठी ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+द्यूतमिति । किं च छलयतां छलयंति ते छलयंतः तेषां अन्योन्यवंचनपराणां संबंधि द्यूतं पणनिबंधेन पाशक्रीडा अहं अस्मि । तेजस्विनां प्रशस्तं तेजो येषां ते तेजस्विनः तेषां प्रागल्भ्यवतां अथवा प्रभावतां तेजः प्रागल्भ्यं अथवा प्रभा अहं अस्मि । जिगीषूणां संबंधि जयः अहं अस्मि । व्यवसायिनां संबंधि व्यवसायः अहं अस्मि । सत्त्ववतां सत्त्वगुणयुक्तानां सात्त्विकबलयुक्तानां सत्त्वं अहं अस्मि ।
 </details>
 </details>
 
@@ -333,6 +349,16 @@ I am the gambling of the fraudulent, I am the splendour of the splendid, I am vi
 <details><summary>Subba Rau</summary>
 
 Dyuta (gambling), of cheaters am I; I am the lustre of the lustrous; victory am I; determination I am; the strength of the strong I am;
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+द्यूतमिति ॥ छलयतां छद्म कुर्वताम् । अक्षदेवनादिलक्षणं द्यूतम् । तेजस्विनां तेजोऽहम् । जयः जेतॄणाम् । व्यवसायोऽस्मि व्यवसायिनाम् । सत्त्ववतां सत्त्वं सत्त्वलक्षणसारभूतधर्मोऽस्मीत्यर्थः ॥ ३६ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+छलयतां परवञ्चकानां सम्बन्धि द्यूतम् अक्षदेवनादिरूपं सर्वस्वापहारकमहम्। तेजस्विनाम् अत्युग्रप्रभावानां सम्बन्धि तेजोऽहम्। जेतॄणां पराजितापेक्षयोत्कर्षरूपो जयः अहम्। व्यवसायिनां व्यवसायफलोद्यमोऽहम्। सत्त्ववतां सात्विकानां धर्मज्ञानवैराग्यैश्वर्यरूपं सत्त्वकार्यमेवात्र सत्त्वमहम्।
 </details>
 </details>
 
@@ -365,21 +391,12 @@ Dyuta (gambling), of cheaters am I; I am the lustre of the lustrous; victory am 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.36॥ द्यूतमिति। छलयतां सम्बन्धि धर्मद्यूतं छलमहम् यथा युधिष्ठिरे
-भगवत्सेवोपयोगिक्रीडासाधनेष्वक्षलक्षणेषु द्यूतं वा भगवद्विभूतिः। तत्र च
-तेजस्विनां मध्येऽहङ्काररूपं तेजो मद्विभूतिः। दासोऽस्मीति वा भागवतं वा
-तत् तत्र जयोऽपि चाहं रुक्मीकालिङ्गप्रसङ्गेऽक्षगोष्ठ्यां \[भाग.10\]
-बलभद्रनिष्ठः सत्यवागुदितो जयो मे विभूतिः। अन्योऽपि तथा भावनीयः व्यवसाय
-इत्यादिः।
+॥10.36॥ द्यूतमिति। छलयतां सम्बन्धि धर्मद्यूतं छलमहम् यथा युधिष्ठिरे भगवत्सेवोपयोगिक्रीडासाधनेष्वक्षलक्षणेषु द्यूतं वा भगवद्विभूतिः। तत्र च तेजस्विनां मध्येऽहङ्काररूपं तेजो मद्विभूतिः। दासोऽस्मीति वा भागवतं वा तत् तत्र जयोऽपि चाहं रुक्मीकालिङ्गप्रसङ्गेऽक्षगोष्ठ्यां \[भाग.10\] बलभद्रनिष्ठः सत्यवागुदितो जयो मे विभूतिः। अन्योऽपि तथा भावनीयः व्यवसाय इत्यादिः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.36॥ द्यूतमिति। छलयतां वञ्चकानां मध्ये द्यूतमस्मि; येन
-क्रीडाक्षात्त्रादिधर्मज्ञानेन मोहितो जानन्नपि वञ्चति। तेजस्विनां
-प्रभावतां मध्ये तेजः प्रभा अहमस्मि। जयतां मध्ये जयोऽस्मि।
-व्यवसायिनामुद्यमवतां निश्चयवतां वा व्यवसायः उद्यमः निश्चयो वाऽस्मि।
-सत्त्ववतां सात्त्विकानां मध्ये सत्त्वमहम्।
+॥10.36॥ द्यूतमिति। छलयतां वञ्चकानां मध्ये द्यूतमस्मि; येन क्रीडाक्षात्त्रादिधर्मज्ञानेन मोहितो जानन्नपि वञ्चति। तेजस्विनां प्रभावतां मध्ये तेजः प्रभा अहमस्मि। जयतां मध्ये जयोऽस्मि। व्यवसायिनामुद्यमवतां निश्चयवतां वा व्यवसायः उद्यमः निश्चयो वाऽस्मि। सत्त्ववतां सात्त्विकानां मध्ये सत्त्वमहम्।
 </details>
 </details>
 
@@ -389,10 +406,45 @@ Dyuta (gambling), of cheaters am I; I am the lustre of the lustrous; victory am 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.36॥ **द्यूतमिति।** छलयतामन्योन्यवञ्चनपराणां संबन्धि द्यूतमस्मि।
-तेजस्विनां प्रभावतां तेजः प्रभावोऽस्मि। जेतॄणां जयोऽस्मि।
-व्यवसायिनामुद्यमवतां व्यवसाय उद्यमोऽस्मि। सत्त्ववतां सात्त्विकानां
-सत्त्वमहम्।
+॥10.36॥ **द्यूतमिति।** छलयतामन्योन्यवञ्चनपराणां संबन्धि द्यूतमस्मि। तेजस्विनां प्रभावतां तेजः प्रभावोऽस्मि। जेतॄणां जयोऽस्मि। व्यवसायिनामुद्यमवतां व्यवसाय उद्यमोऽस्मि। सत्त्ववतां सात्त्विकानां सत्त्वमहम्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+छलयताम् अन्यो ऽन्य-वञ्चन-पराणां सम्बन्धि द्यूतम् अस्मि । जेतॄणां जयो ऽस्मि । व्यवसायिनाम् उद्यमवतां व्यवसायो ऽस्मि । सत्त्ववताम् बलवतां सत्त्वं बलम् अस्मि ॥३६॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+छलतां मिथो वञ्चनां कुर्वतां सम्बन्धि द्यूतं सर्वस्व-हरम् अक्षदेवनाद्य् अहम् । तेजस्विनाम् प्रभावतां सम्बन्धि तेजः प्रभावो ऽहम् । अस्मि । जेतॄणां पराजितापेक्षयोत्कर्ष-लक्षणो जयो ऽस्मि । जेतॄणां सम्बन्धि जयो ऽहम् । व्यवसायिनाम् उद्यमिनां सम्बन्धी व्यवसायः । फलवान् उद्यमो ऽहम् । सत्त्ववताम् बलिनां सम्बन्धी सत्त्वं बलम् अहम् ॥३६॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+द्यूतमिति। छलयतां छलं परवञ्चनं कुर्वतां संबन्धि द्यूतमक्षदेवनादिलक्षणमहं, तेजस्विनां प्रतापिनां संबन्धि तेजः पराभिभवसामर्थ्यमहं, जेतॄणां जयोऽस्मि । व्यवसायिनामुद्यमवतां व्यवसाय उद्यमोऽस्मि । सत्त्ववतां सात्त्विकानां ज्ञानवैराग्यादिलक्षणं सत्कार्यरूपं सत्त्वमहमस्मि ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+छलयतां धलप्रयोक्तॄणां द्यूतं अक्षविद्या अहमेव । तेजस्विनो यत्तेजस्त-दहमेव । जेतॄणां विजयशीलैरधिगतो विजयः अहमेव ।  
+व्यावहारिकाः जनाः व्यवहारेषु यादृशं लाभं प्राप्नुवन्ति तं सर्वमपि भगवत्-स्वरूपमिति संभाव्यः यः पुरस्करोति स एव भगवदनुग्रहं लभते । एतत्तत्वं यो न जानाति स एव अन्यलाभाय मात्सर्यासूयादिकमनुभवति ।  
+अतो विवेकिनः समाहितेन मनसा परेषां वृद्धिं वीक्ष्य सन्तुष्यन्ति । एवमेव सत्त्ववतां सत्त्वं च अहमेव । एवं परसन्तोषणं परानुग्रहणं परोपकरणमित्येतत्सर्वं शिवाराधनमेवेति उपमन्युमहर्षिणा भगवते कृष्णाय यदुपदिष्टं तत्समञ्जसमेव भाति ॥
+</details>
 
 </details>
 
@@ -413,8 +465,7 @@ Dyuta (gambling), of cheaters am I; I am the lustre of the lustrous; victory am 
 
 <details><summary>पुरोहितस्वामी</summary>
 
-10.36 I am the Gambling of the cheat and the Splendour of the splendid;
-I am Victory; I am Effort; and I am the Purity of the pure.
+10.36 I am the Gambling of the cheat and the Splendour of the splendid; I am Victory; I am Effort; and I am the Purity of the pure.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -429,15 +480,40 @@ I am Victory; I am Effort; and I am the Purity of the pure.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.36 द्यूतम् the gambling; छलयताम् of the fraudulent; अस्मि (I) am;
-तेजः splendour; तेजस्विनाम् of the splendid; अहम् I; जयः victory; अस्मि
-(I) am; व्यवसायः determination; अस्मि (I) am; सत्त्वम् the goodness;
-सत्त्ववताम् of the good; अहम् I.Commentary Of the methods of defrauding others I am gambling such as diceplay. Gambling is My manifestation. I am the power of the powerful. I am the victoyr of the victorious. I am the effort of those who make that effort.I am Sattva which assumes the forms of Dharma (virtue); Jnana (knowledge); Vairagya (dispassion); and Aisvarya (wealth or lordship) in Sattvic persons.
+10.36 द्यूतम् the gambling; छलयताम् of the fraudulent; अस्मि (I) am; तेजः splendour; तेजस्विनाम् of the splendid; अहम् I; जयः victory; अस्मि (I) am; व्यवसायः determination; अस्मि (I) am; सत्त्वम् the goodness; सत्त्ववताम् of the good; अहम् I.Commentary Of the methods of defrauding others I am gambling such as diceplay. Gambling is My manifestation. I am the power of the powerful. I am the victoyr of the victorious. I am the effort of those who make that effort.I am Sattva which assumes the forms of Dharma (virtue); Jnana (knowledge); Vairagya (dispassion); and Aisvarya (wealth or lordship) in Sattvic persons.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of those who deceive I am gambling, I am the prowess of the powerful, I am victory, I am effort, and I am the goodness of the good.
+
+Of those etc. Of, relating to, those who deceive, defraud one another, I am gambling; of the powerful, valorous, I am the prowess; of the victorious, I am victory; Of the enterprising, the energetic, I am effort, enterprise; of the good, the Sāttvika people, I am the goodness.
+</details>
+
+<details><summary>Ganguli</summary>
+
+I am the game of dice of them that cheat, and the splendour of those that are splendid. I am Victory, I am Exertion, I am the goodness of the good.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I am the gambling of the fraudulent, I am the power of the powerful; I am victory, I am effort, I am Sattva of the Sâttvika.
+
+> *Note:* I am victory, I am effort: I am victory of the victorious, I am the effort of those who make an effort.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I am the gambling of the cheat, and the splendour of splendid things I; I am victory, I am determination, and the truth of the truthful I. (36)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I am the gambling of the cheat, and the splendour
+
+of splendid things I; I am victory, I am determination, and the truth of the truthful I. (36)
+
+**द्यूतं** the gambling; **छलयतां** of the cheating; **अस्मि** (I) am; **तेजः** the splendour; **तेजस्विनां** of splendours; **अहं** I; **जयः** victory; **अस्मि** (I) am; **व्यवसायः** determination; **अस्मि** (I) am; **सत्त्वं** the truth; **सत्त्ववतां** of the truthful; **अहं** I.
 </details>
 </details>
 
@@ -448,76 +524,36 @@ Of those who deceive I am gambling, I am the prowess of the powerful, I am victo
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.36।। छल करनेवालोंमें जूआ और तेजस्वियोंमें तेज मैं हूँ। जीतनेवालोंकी
-विजय, निश्चय करनेवालोंका निश्चय और सात्त्विक मनुष्योंका सात्त्विक भाव
-मैं हूँ।
+॥10.36॥ छल करनेवालोंमें जूआ और तेजस्वियोंमें तेज मैं हूँ। जीतनेवालोंकी विजय, निश्चय करनेवालोंका निश्चय और सात्त्विक मनुष्योंका सात्त्विक भाव मैं हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.36।।***व्याख्या--*'द्यूतं छलयतामस्मि'--**छल करके दूसरोंके राज्य,
-वैभव, धन, सम्पत्ति आदिका (सर्वस्वका) अपहरण करनेकी विशेष सामर्थ्य
-रखनेवाली जो विद्या है, उसको जूआ कहते हैं। इस जूएको भगवान्ने अपनी विभूति
-बताया है।  
+॥10.36॥***व्याख्या--*'द्यूतं छलयतामस्मि'--**छल करके दूसरोंके राज्य, वैभव, धन, सम्पत्ति आदिका (सर्वस्वका) अपहरण करनेकी विशेष सामर्थ्य रखनेवाली जो विद्या है, उसको जूआ कहते हैं। इस जूएको भगवान्ने अपनी विभूति बताया है।  
   
-***शङ्का--***यहाँ भगवान्ने छल करनेवालोंमें जूएको अपनी विभूति बताया है
-तो फिर इसके खेलनमें क्या दोष है; अगर दोष नहीं है तो फिर शास्त्रोंने इसका
-निषेध क्यों किया है।  
+***शङ्का--***यहाँ भगवान्ने छल करनेवालोंमें जूएको अपनी विभूति बताया है तो फिर इसके खेलनमें क्या दोष है; अगर दोष नहीं है तो फिर शास्त्रोंने इसका निषेध क्यों किया है।  
   
-***समाधान --'***ऐसा करो और ऐसा मत करो'-- यह शास्त्रोंका विधि-निषेध
-कहलाता है। ऐसे विधि-निषेधका वर्णन यहाँ नहीं है। यहाँ तो विभूतियोंका
-वर्णन है। मैं आपका चिन्तन कहाँ-कहाँ करूँ;' -- अर्जुनके इस प्रश्नके
-अनुसार भगवान्ने विभूतियोंके रूपमें अपने चिन्तनकी बात ही बतायी है अर्थात्
-भगवान्का चिन्तन सुगमतासे हो जाय, इसका उपाय विभूतियोंके रूपमें बताया है।
-अतः जिस समुदायमें मनुष्य रहता है, उस समुदायमें जहाँ दृष्टि पड़े, वहाँ
-संसारको न देखकर भगवान्को ही देखे; क्योंकि भगवान् कहते हैं कि यह सम्पूर्ण
-जगत् मेरेसे व्याप्त है अर्थात् इस जगत्में मैं ही व्याप्त हूँ, परिपूर्ण
-हूँ (गीता 9। 4)।
+***समाधान --'***ऐसा करो और ऐसा मत करो'-- यह शास्त्रोंका विधि-निषेध कहलाता है। ऐसे विधि-निषेधका वर्णन यहाँ नहीं है। यहाँ तो विभूतियोंका वर्णन है। मैं आपका चिन्तन कहाँ-कहाँ करूँ;' -- अर्जुनके इस प्रश्नके अनुसार भगवान्ने विभूतियोंके रूपमें अपने चिन्तनकी बात ही बतायी है अर्थात् भगवान्का चिन्तन सुगमतासे हो जाय, इसका उपाय विभूतियोंके रूपमें बताया है। अतः जिस समुदायमें मनुष्य रहता है, उस समुदायमें जहाँ दृष्टि पड़े, वहाँ संसारको न देखकर भगवान्को ही देखे; क्योंकि भगवान् कहते हैं कि यह सम्पूर्ण जगत् मेरेसे व्याप्त है अर्थात् इस जगत्में मैं ही व्याप्त हूँ, परिपूर्ण हूँ (गीता 9। 4)।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.36।। मैं द्यूत हूँ गीता का उपदेश अपने समय के एक क्षत्रिय राजा
-योद्धा अर्जुन को दिया गया था। इसका उपदेश भगवान् श्रीकृष्ण ने;
-धर्मप्रचारक के महान् उत्साह के साथ; अर्जुन को उसके अपने ही धर्म का बोध
-कराने के लिए किया था इसलिए गीता का प्रयत्न हिन्दुओं को ही हिन्दू बनाने
-का है; उन्हें स्वधर्म का पुनर्बोध कराने का है। यह पुनर्बोध का कार्य तब
-तक सफलतापूर्वक नहीं किया जा सकता जब तक हमारे धर्मशास्त्रों का मर्म
-सामान्य जनता को उसकी ही भाषा में समझाया नहीं जाता। यहाँ दिया हुआ उदाहरण
-अर्जुन को तत्क्षण ही समझ में आने जैसा है। कारण यह है कि उसका सम्पूर्ण
-जीवन दुखों की एक शृंखला थी; जिसे उसे सहन करना पड़ा था; केवल अपने ज्येष्ठ
-भ्राता युधिष्ठिर की द्यूत खेलने के व्यसन के कारण। कोई अन्य दृष्टान्त
-अर्जुन के लिए इतना सुबोध नहीं हो सकता था। आधुनिक पीढ़ी को सम्भवत यह
-उदाहरण इतना अधिक सुबोध न प्रतीत होता हो; क्योंकि अब द्यूत का खेल अधिक
-लोकप्रिय नहीं रहा है। किन्तु उसके स्थान पर अन्य उदाहरण सरलता से पहचाने
-जा सकते हैं। मैं तेजस्वियों का तेज हूँ विभूति के इस दृष्टान्त का उपयोग जो
-साधक ध्यानाभ्यास के लिए करना चाहेगा; उसे ज्ञात होगा कि यहाँ शास्त्र ने
-कुछ कहा ही नहीं है। तेजस्वी वस्तुओं का जो तेज है; उसमें उस वस्तु के गुण
-नहीं होते हैं। उस तेज में अपने स्वयं के गुण भी नहीं होते तेज केवल एक
-अनुभव है। इस अनुभव को सहज सुगम बनाने के लिए; मन उस वस्तु के परिमाण और
-वैभव को प्रकाशित करता है; परन्तु अनुभूति तेज में उस वस्तु के उपादान भूत
-पदार्थ के कुछ भी गुण नहीं होते। संक्षेप में जैसा कि श्रीरामकृष्ण परमहंस
-ने एक बार कहा था निसन्देह सत्य एक प्रकाश है; परन्तु वह गुणरहित प्रकाश
-है। मैं विजय हूँ उद्यमशीलता हूँ और मैं साधुओं की साधुता हूँ जैसा कि ऊपर
-वर्णन किया गया है; यहाँ भी ये गुण मन की उस स्थिति या दशा को बताते हैं;
-जो इस प्रकार के निरन्तर चिन्तन से निर्मित होती है। जब उद्यमशीलता और
-साधुता जैसे गुणों को बनाये रखा जाता है; तब मन अत्यन्त शान्त और स्थिर हो
-जाता है जिसमें चैतन्य आत्मा का प्रतिबिम्वित वैभव इतना स्पष्टऔर तेजस्वी
-होता है कि मानो वही स्वयं सत्य है। अत पूर्वकथित गुणों की प्रत्यारोपण की
-भाषा में भगवान् कहते हैं कि ये गुण ही मैं हूँ; जबकि वस्तुत ये अन्तकरण के
-धर्म हैं। हमें यह नहीं भूलना चाहिए कि यहाँ अनेकता में एक परमात्मा की
-विद्यमानता दर्शाने के लिए जो 54 उदाहरण दिये गये हैं; वे सब एक निष्ठावान
-साधक को ध्यान के लिए बताये हुए अभ्यास हैं। यह कोई दृश्य पदार्थ का वर्णन
-नहीं समझना चाहिए। इन श्लोकों के तात्पर्यार्थ को जब तक साधक अपने निज के
-अनुभव से नहीं समझता; तब तक उसकी शिक्षा पूर्ण नहीं कही जा सकती। भगवान् और
-भी दृष्टान्त देते हुए कहते हैं
+॥10.36॥ मैं द्यूत हूँ गीता का उपदेश अपने समय के एक क्षत्रिय राजा योद्धा अर्जुन को दिया गया था। इसका उपदेश भगवान् श्रीकृष्ण ने; धर्मप्रचारक के महान् उत्साह के साथ; अर्जुन को उसके अपने ही धर्म का बोध कराने के लिए किया था इसलिए गीता का प्रयत्न हिन्दुओं को ही हिन्दू बनाने का है; उन्हें स्वधर्म का पुनर्बोध कराने का है। यह पुनर्बोध का कार्य तब तक सफलतापूर्वक नहीं किया जा सकता जब तक हमारे धर्मशास्त्रों का मर्म सामान्य जनता को उसकी ही भाषा में समझाया नहीं जाता। यहाँ दिया हुआ उदाहरण अर्जुन को तत्क्षण ही समझ में आने जैसा है। कारण यह है कि उसका सम्पूर्ण जीवन दुखों की एक शृंखला थी; जिसे उसे सहन करना पड़ा था; केवल अपने ज्येष्ठ भ्राता युधिष्ठिर की द्यूत खेलने के व्यसन के कारण। कोई अन्य दृष्टान्त अर्जुन के लिए इतना सुबोध नहीं हो सकता था। आधुनिक पीढ़ी को सम्भवत यह उदाहरण इतना अधिक सुबोध न प्रतीत होता हो; क्योंकि अब द्यूत का खेल अधिक लोकप्रिय नहीं रहा है। किन्तु उसके स्थान पर अन्य उदाहरण सरलता से पहचाने जा सकते हैं। मैं तेजस्वियों का तेज हूँ विभूति के इस दृष्टान्त का उपयोग जो साधक ध्यानाभ्यास के लिए करना चाहेगा; उसे ज्ञात होगा कि यहाँ शास्त्र ने कुछ कहा ही नहीं है। तेजस्वी वस्तुओं का जो तेज है; उसमें उस वस्तु के गुण नहीं होते हैं। उस तेज में अपने स्वयं के गुण भी नहीं होते तेज केवल एक अनुभव है। इस अनुभव को सहज सुगम बनाने के लिए; मन उस वस्तु के परिमाण और वैभव को प्रकाशित करता है; परन्तु अनुभूति तेज में उस वस्तु के उपादान भूत पदार्थ के कुछ भी गुण नहीं होते। संक्षेप में जैसा कि श्रीरामकृष्ण परमहंस ने एक बार कहा था निसन्देह सत्य एक प्रकाश है; परन्तु वह गुणरहित प्रकाश है। मैं विजय हूँ उद्यमशीलता हूँ और मैं साधुओं की साधुता हूँ जैसा कि ऊपर वर्णन किया गया है; यहाँ भी ये गुण मन की उस स्थिति या दशा को बताते हैं; जो इस प्रकार के निरन्तर चिन्तन से निर्मित होती है। जब उद्यमशीलता और साधुता जैसे गुणों को बनाये रखा जाता है; तब मन अत्यन्त शान्त और स्थिर हो जाता है जिसमें चैतन्य आत्मा का प्रतिबिम्वित वैभव इतना स्पष्टऔर तेजस्वी होता है कि मानो वही स्वयं सत्य है। अत पूर्वकथित गुणों की प्रत्यारोपण की भाषा में भगवान् कहते हैं कि ये गुण ही मैं हूँ; जबकि वस्तुत ये अन्तकरण के धर्म हैं। हमें यह नहीं भूलना चाहिए कि यहाँ अनेकता में एक परमात्मा की विद्यमानता दर्शाने के लिए जो 54 उदाहरण दिये गये हैं; वे सब एक निष्ठावान साधक को ध्यान के लिए बताये हुए अभ्यास हैं। यह कोई दृश्य पदार्थ का वर्णन नहीं समझना चाहिए। इन श्लोकों के तात्पर्यार्थ को जब तक साधक अपने निज के अनुभव से नहीं समझता; तब तक उसकी शिक्षा पूर्ण नहीं कही जा सकती। भगवान् और भी दृष्टान्त देते हुए कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.36।। मैं छल करने वालों में द्यूत हूँ और तेजस्वियों में तेज हूँ, मैं
-विजय हूँ; मैं व्यवसाय (उद्यमशीलता) हूँ और सात्विक पुरुषों का सात्विक भाव
-हूँ।।
+॥10.36॥ मैं छल करने वालों में द्यूत हूँ और तेजस्वियों में तेज हूँ, मैं विजय हूँ; मैं व्यवसाय (उद्यमशीलता) हूँ और सात्विक पुरुषों का सात्विक भाव हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+मैं छल करनेवालोंमें जूआ[१] और प्रभावशाली पुरुषोंका प्रभाव हूँ। मैं जीतनेवालोंका विजय हूँ। निश्चय करनेवालोंका निश्चय और सात्त्विक पुरुषोंका सात्त्विकभाव[२_३६] हूँ॥३६॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.36॥ छल करने वालों का जुआ मैं हूँ और तेजस्वियों का तेज मैं हूँ । मैं ही विजय (जीत) हूँ, मैं ही सही निश्चय (सही मार्ग) हूँ । मैं ही सात्विकों का सत्त्व हूँ ।
 </details>
 </details>
 

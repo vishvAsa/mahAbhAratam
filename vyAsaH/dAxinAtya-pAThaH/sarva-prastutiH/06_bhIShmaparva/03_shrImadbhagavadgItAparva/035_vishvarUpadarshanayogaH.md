@@ -18,116 +18,151 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.1" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/01_madanugrahAya_par.md">
 
-अर्जुन उवाच  
-मद्-अनुग्रहाय परमं गुह्यमध्यात्म-सञ्ज्ञितम् ।  
-यत्त्वयोक्तं वचस् तेन मोहो ऽयं विगतो मम ॥ १ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.1 …{Loading}…</h2></summary>
+
++++(अर्जुन उवाच)+++
+
+मद्-अनुग्रहाय परमं  
+गुह्यम् अध्यात्म-संज्ञितम्।  
+यत् त्वयोक्तं वचस् तेन  
+**मोहोऽयं विगतो** मम॥11.1॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/01_madanugrahAya_par/)
 
-अर्जुन उवाच  
-मदनुग्रहाय परमं गुह्यमध्यात्मसञ्ज्ञितम् ।  
-यत्त्वयोक्तं वचस्तेन मोहोऽयं विगतो मम ॥ १ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/01_madanugrahAya_par.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.2" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/02_bhavApyayau_hi.md">
 
-भवाप्ययौ हि भूतानां श्रुतौ विस्तरशो मया ।  
-त्वत्तः कमल-पत्राक्ष माहात्म्यम् अपि चाव्ययम् ॥ २ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.2 …{Loading}…</h2></summary>
+
+**भवाप्ययौ** हि **भूतानां**  
+**श्रुतौ** विस्तरशो मया।  
+त्वत्तः कमल-पत्राक्ष  
+माहात्म्यम् अपि चाव्ययम्॥11.2॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/02_bhavApyayau_hi/)
 
-भवाप्ययौ हि भूतानां श्रुतौ विस्तरशो मया ।  
-त्वत्तः कमलपत्राक्ष माहात्म्यमपि चाव्ययम् ॥ २ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/02_bhavApyayau_hi.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.3" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/03_evametadyathAttha.md">
 
-एवम् एतद् यथात्थ त्वमात्मानं परमेश्वर ।  
-द्रष्टुम् इच्छामि ते रूपमैश्वरं पुरुषोत्तम ॥ ३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.3 …{Loading}…</h2></summary>
+
+एवम् एतद् यथात्थ त्वम्  
+आत्मानं परमेश्वर।  
+**द्रष्टुम् इच्छामि ते रूपम्**  
+ऐश्वरं पुरुषोत्तम॥11.3॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/03_evametadyathAttha/)
 
-एवमेतद्यथात्थ त्वमात्मानं परमेश्वर ।  
-द्रष्टुमिच्छामि ते रूपमैश्वरं पुरुषोत्तम ॥ ३ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/03_evametadyathAttha.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.4" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/04_manyase_yadi.md">
 
-मन्यसे यदि तच्छक्यं मया द्रष्टुम् इति प्रभो ।  
-योगेश्वर ततो मे त्वं दर्शयात्मानम् अव्ययम् ॥ ४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.4 …{Loading}…</h2></summary>
+
+मन्यसे यदि तच्-छक्यं  
+मया द्रष्टुमिति प्रभो।  
+योगेश्वर ततो मे त्वं  
+**दर्शयाऽत्मानम् अव्ययम्**॥11.4॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/04_manyase_yadi/)
 
-मन्यसे यदि तच्छक्यं मया द्रष्टुमिति प्रभो ।  
-योगेश्वर ततो मे त्वं दर्शयात्मानमव्ययम् ॥ ४ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/04_manyase_yadi.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.5" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/05_shrI_bhagavAnuvAc.md">
 
-श्री-भगवान् उवाच  
-पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः ।  
-नाना-विधानि दिव्यानि नाना-वर्णाकृतीनि च ॥ ५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.5 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+**पश्य** मे पार्थ रूपाणि  
+शतशोऽथ सहस्रशः।  
+नाना-विधानि दिव्यानि  
+नाना-वर्णाकृतीनि च॥11.5॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/05_shrI_bhagavAnuvAc/)
 
-श्रीभगवानुवाच  
-पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः ।  
-नानाविधानि दिव्यानि नानावर्णाकृतीनि च ॥ ५ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/05_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.6" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/06_pashyAdityAnvasUn.md">
 
-पश्याद् इत्यान्वसून् रुद्रानश्विनौ मरुतस् तथा ।  
-बहून्यदृष्ट-पूर्वाणि पश्याऽश्चर्याणि भारत ॥ ६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.6 …{Loading}…</h2></summary>
+
+पश्यादित्यान् वसून् रुद्रान्  
+अश्विनौ मरुतस् तथा।  
+बहून्य् अदृष्ट-पूर्वाणि  
+**पश्याऽश्चर्याणि** भारत॥11.6॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/06_pashyAdityAnvasUn/)
 
-पश्यादित्यान्वसून्रुद्रानश्विनौ मरुतस्तथा ।  
-बहून्यदृष्टपूर्वाणि पश्याऽश्चर्याणि भारत ॥ ६ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/06_pashyAdityAnvasUn.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.7" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/07_ihaikastha~n_jaga.md">
 
-इहैकस्थं जगत् कृत्स्नं पश्याद् य सचराचरम् ।  
-मम देहे गुडाकेश यच्चान्यद् द्रष्टुम् इच्छसि ॥ ७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.7 …{Loading}…</h2></summary>
+
+इहैकस्थं **जगत्** कृत्स्नं  
+**पश्याद्य** सचराचरम्।  
+मम देहे गुडाकेश  
+यच् चान्यद् द्रष्टुम् इच्छसि॥11.7॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/07_ihaikastha~n_jaga/)
 
-इहैकस्थं जगत्कृत्स्नं पश्याद्य सचराचरम् ।  
-मम देहे गुडाकेश यच्चान्यद्द्रष्टुमिच्छसि ॥ ७ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/07_ihaikastha~n_jaga.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 11.8</summary>
 
 न तु मां शक्ष्यसे द्रष्टुम् अनेनैव स्व-चक्षुषा ।  
 दिव्यं ददामि ते चक्षुः पश्य मे योगमैश्वरम् ॥ ८ ॥
@@ -135,20 +170,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/08_na_tu/)
 
-न तु मां शक्ष्यसे द्रष्टुमनेनैव स्वचक्षुषा ।  
-दिव्यं ददामि ते चक्षुः पश्य मे योगमैश्वरम् ॥ ८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/08_na_tu.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
-
-न तु मां शक्यसे द्रष्टुमनेनैव स्वचक्षुषा ।  
-दिव्यं ददामि ते चक्षुः पश्य मे योगमैश्वरम्॥८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 11.9</summary>
 
 सञ्जय उवाच  
 एवम् उक्त्वा ततो राजन् महा-योगेश्वरो हरिः ।  
@@ -157,186 +184,214 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/09_evamuktvA_tato/)
 
-सञ्जय उवाच  
-एवमुक्त्वा ततो राजन्महायोगेश्वरो हरिः ।  
-दर्शयामास पार्थाय मरमं रूपमैश्वरम् ॥ ९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/09_evamuktvA_tato.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.10" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/10_anekavaktranayana.md">
 
-सञ्जयः  
-एवमुक्त्वा ततो राजन् महायोगेश्वरो हरिः ।  
-दर्शयामास पार्थाय परमं रूपमैश्वरम् ॥९॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.10 …{Loading}…</h2></summary>
+
+**अनेक-वक्त्र-नयनम्**  
+अनेकाद्भुत-दर्शनम्।  
+अनेक-दिव्याभरणं  
+दिव्यानेकोद्यतायुधम्॥11.10॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अनेकवक्त्र्-अनयनमनेकाद्भुत-दर्शनम् ।  
-अनेक-दिव्याभरणं दिव्यानेकोद्यता-युधम् ॥ १० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/10_anekavaktranayana/)
 
-अनेकवक्त्रनयनमनेकाद्भुतदर्शनम् ।  
-अनेकदिव्याभरणं दिव्यानेकोद्यतायुधम् ॥ १० ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/10_anekavaktranayana.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.11" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/11_divyamAlyAmbaradh.md">
 
-दिव्य-माल्याम्बर-धरं दिव्य-गन्धानुलेपनम् ।  
-सर्वाश्चर्यम् अयं देवम् अनन्तं विश्वतो-मुखम् ॥ ११ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.11 …{Loading}…</h2></summary>
+
+दिव्य-माल्याम्बर-धरं  
+दिव्य-गन्धानुलेपनम्।  
+सर्वाश्चर्य-मयं देवम्  
+**अनन्तं विश्व-तोमुखम्**॥11.11॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/11_divyamAlyAmbaradh/)
 
-दिव्यमाल्याम्बरधरं दिव्यगन्धानुलेपनम् ।  
-सर्वाश्चर्यमयं देवमनन्तं विश्वतोमुखम् ॥ ११ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/11_divyamAlyAmbaradh.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.12" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/12_divi_sUryasahasra.md">
 
-दिवि सूर्य-सहस्रस्य भवेद् युगपद् उत्थिता ।  
-यदि भाः सदृशी सा स्याद् भासस् तस्य महात्मनः ॥ १२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.12 …{Loading}…</h2></summary>
+
+दिवि **सूर्य-सहस्रस्य**  
+भवेद् युगपद् उत्थिता।  
+यदि भाः सदृशी सा स्याद्  
+**भासस्** तस्य महात्मनः॥11.12॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/12_divi_sUryasahasra/)
 
-दिवि सूर्यसहस्रस्य भवेद्युगपदुत्थिता ।  
-यदि भाः सदृशी सा स्याद्भासस्तस्य महात्मनः ॥ १२ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/12_divi_sUryasahasra.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.13" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/13_tatraikastha~n.md">
 
-तत्रैकस्थं जगत् कृत्स्नं प्रविभक्तम् अनेकधा ।  
-अपश्यद् देव-देवस्य शरीरे पाण्डवस् तदा ॥ १३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.13 …{Loading}…</h2></summary>
+
+तत्रैकस्थं **जगत्** कृत्स्नं  
+प्रविभक्तम् अनेकधा।  
+**अपश्यद्** देवदेवस्य  
+शरीरे पाण्डवस् तदा॥11.13॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/13_tatraikastha~n/)
 
-तत्रैकस्थं जगत्कृत्स्नं प्रविभक्तमनेकधा ।  
-अपश्यद्देवदेवस्य शरीरे पाण्डवस्तदा ॥ १३ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/13_tatraikastha~n.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.14" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/14_tataH_sa.md">
 
-ततः स विस्मयाविष्टो हृष्टरोमा धनञ्जयः ।  
-प्रणम्य शिरसा देवं कृताञ्जलिरभाषत ॥ १४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.14 …{Loading}…</h2></summary>
+
+ततः स विस्मयाविष्टो  
+हृष्ट-रोमा धनञ्जयः।  
+प्रणम्य शिरसा देवं  
+**कृताञ्जलिर् अभाषत**॥11.14॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/14_tataH_sa/)
 
-ततः स विस्मयाविष्टो हृष्टरोमा धनञ्जयः ।  
-प्रणम्य शिरसा देवं कृताञ्जलिरभाषत ॥ १४ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/14_tataH_sa.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.15" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/15_pashyAmi_devAMsta.md">
 
-अर्जुन उवाच  
-पश्यामि देवांस् तव देव देहे सर्वांस् तथा भूत-विशेष-सङ्घान् ।  
-ब्रह्माणम् ईशं कमलासनस्थ-मृषींश्च सर्वानुरगांश्च दिव्यान् ॥ १५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.15 …{Loading}…</h2></summary>
+
++++(अर्जुन उवाच)+++
+
+**पश्यामि देवांस्** तव देव देहे  
+सर्वांस् तथा भूत-विशेष-सङ्घान्।  
+ब्रह्माणम् ईशं कमलासन-स्थम्  
+**ऋषींश्** च सर्वान् **उरगांश्** च दिव्यान्॥11.15॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/15_pashyAmi_devAMsta/)
 
-अर्जुन उवाच  
-पश्यामि देवांस्तव देव देहे सर्वांस्तथा भूतविशेषसङ्घान् ।  
-ब्रह्माणमीशं कमलासनस्थमृषींश्च सर्वानुरगांश्च दिव्यान् ॥ १५ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/15_pashyAmi_devAMsta.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.16" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/16_anekabAhUdaravakt.md">
 
-अनेक-बाहूदरवक्त्र्-अनेत्रं पश्यामि त्वां सर्वतो ऽनन्त-रूपम् ।  
-नान्तं न मध्यं न पुनस्तवादिं पश्यामि विश्वेश्वर विश्व-रूप ॥ १६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.16 …{Loading}…</h2></summary>
+
+अनेक-बाहूदर-वक्त्र-नेत्रं  
+**पश्यामि** त्वां सर्वतो ऽनन्त-रूपम्।  
+**नान्तं** न मध्यं न पुनस् तवादिं  
+**पश्यामि** विश्वेश्वर विश्वरूप॥11.16॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/16_anekabAhUdaravakt/)
 
-अनेकबाहूदरवक्त्रनेत्रं पश्यामि त्वां सर्वतोऽनन्तरूपम् ।  
-नान्तं न मध्यं न पुनस्तवादिं पश्यामि विश्वेश्वर विश्वरूप ॥ १६ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/16_anekabAhUdaravakt.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.17" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/17_kirITina~N_gadina.md">
 
-किरीटिनं गदिनं चक्रिणं च तेजोराशिं सर्वतो दीप्तिमन्तम् ।  
-पश्यामि त्वां दुर्निरीक्ष्यं समन्ताद्दीप्तानलार्क-द्युतिमप्रमेयम् ॥ १७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.17 …{Loading}…</h2></summary>
+
+किरीटिनं गदिनं चक्रिणं च  
+तेजो-राशिं सर्वतो दीप्तिमन्तम्।  
+**पश्यामि त्वां दुर्निरीक्ष्यं** समन्ताद्  
+दीप्तानलार्क-द्युतिम् अप्रमेयम्॥11.17॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/17_kirITina~N_gadina/)
 
-किरीटिनं गदिनं चक्रिणं च तेजोराशिं सर्वतो दीप्तिमन्तम् ।  
-पश्यामि त्वां दुर्निरीक्ष्यं समन्ताद्दीप्तानलार्कद्युतिमप्रमेयम् ॥ १७ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/17_kirITina~N_gadina.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.18" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/18_tvamaxaram_parama.md">
 
-त्वमक्षरं परमं वेदितव्यं त्वमस्य विश्वस्य परं निधानम् ।  
-त्वम् अव्ययः शाश्वत-धर्म-गोप्ता सना-तनस्त्वं पुरुषो मतो मे ॥ १८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.18 …{Loading}…</h2></summary>
+
+**त्वम् अक्षरं** परमं वेदितव्यं  
+त्वम् अस्य विश्वस्य परं निधानम्।  
+त्वम् अव्ययः शाश्वत-धर्म-गोप्ता  
+सनातनस् त्वं पुरुषो मतो मे॥11.18॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/18_tvamaxaram_parama/)
 
-त्वमक्षरं परमं वेदितव्यं त्वमस्य विश्वस्य परं निधानम् ।  
-त्वमव्ययः शाश्वतधर्मगोप्ता सनातनस्त्वं पुरुषो मतो मे ॥ १८ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/18_tvamaxaram_parama.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.19" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/19_anAdimadhyAntaman.md">
 
-अनादि-मध्यान्तम् अनन्त-वीर्यम् अनन्तबाहुं शशिसूर्य-नेत्रम् ।  
-पश्यामि त्वां दीप्त-हुताश-वक्त्रं स्व-तेजसा विश्वम् इदं तपन्तम् ॥ १९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.19 …{Loading}…</h2></summary>
+
+अनादि-मध्यान्तम् अनन्त-वीर्यम्  
+**अनन्त-बाहुं** शशि-सूर्य-नेत्रम्।  
+**पश्यामि** त्वां दीप्त-हुताश-वक्त्रम्  
+स्व-तेजसा विश्वम् इदं तपन्तम्॥11.19॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/19_anAdimadhyAntaman/)
 
-अनादिमध्यान्तमनन्तवीर्यमनन्तबाहुं शशिसूर्यनेत्रम् ।  
-पश्यामि त्वां दीप्तहुताशवक्त्रं स्वतेजसा विश्वमिदं तपन्तम् ॥ १९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/19_anAdimadhyAntaman.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
-
-अनादिमध्यान्तमनन्तवीर्य-  
-मनन्तबाहुं शशिसूर्यनेत्रम् ।  
-पश्यामि त्वां दीप्तहुताशवक्त्रं  
-स्वतेजसा विश्वमिदं तपन्तम्॥१९  
-द्यावापृथिव्योरिदमन्तरं हि  
-व्याप्तं त्वयैकेन दिशश्च सर्वाः ।  
-दृष्ट्वाऽद्भुतं रूपमुग्रं तवेदं  
-लोकत्रयं प्रव्यथितं महात्मन्॥२०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 11.20</summary>
 
 द्यावापृथिव्योर् इदम् अन्तरं हि व्याप्तं त्वयैकेन दिशश् च सर्वाः ।  
 दृष्ट्वाद्भुतं रूपमुग्रं तद् एवं लोक-त्रयं प्रव्यथितं महात्मन् ॥ २० ॥
@@ -344,14 +399,12 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/20_dyAvApRthivyorida/)
 
-द्यावापृथिव्योरिदमन्तरं हि व्याप्तं त्वयैकेन दिशश्च सर्वाः ।  
-दृष्ट्वाद्भुतं रूपमुग्रं तदेवं लोकत्रयं प्रव्यथितं महात्मन् ॥ २० ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/20_dyAvApRthivyorida.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 11.21</summary>
 
 अमी हि त्वा सुर-सङ्घा विशन्ति केचिद् भीताः प्राञ्जलयो गृणान्ति ।  
 स्वस्तीत्युक्त्वा महर्षिसिद्ध-सङ्घाः स्तुवन्ति त्वां स्तुतिभिः पुष्क-लाभिः ॥ २१ ॥
@@ -359,58 +412,52 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/21_amI_hi/)
 
-अमी हि त्वा सुरसङ्घा विशन्ति केचिद्भीताः प्राञ्जलयो गृणान्ति ।  
-स्वस्तीत्युक्त्वा महर्षिसिद्धसङ्घाः स्तुवन्ति त्वां स्तुतिभिः पुष्कलाभिः ॥ २१ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/21_amI_hi.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.22" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/22_rudrAdityA_vasavo.md">
 
-अमी हि त्वां सुरसङ्घा विशन्ति  
-केचिद् भीताः प्राञ्जलयो गृणन्ति ।  
-स्वस्तीत्युक्त्वा महर्षिसिद्धसङ्घाः  
-स्तुवन्ति त्वां स्तुतिभिः पुष्कलाभिः॥२१॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.22 …{Loading}…</h2></summary>
+
+रुद्रादित्या वसवो ये च साध्या  
+विश्वेऽश्विनौ मरुतश् चोष्म+++(अन्न)+++पाश्+++(=पितरः)+++ च।  
+गन्धर्व-यक्षासुर-सिद्ध-सङ्घा  
+**वीक्षन्ते** त्वां विस्मिताश् चैव सर्वे॥11.22॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-रुद्रादित्या वसवो ये च साध्या विश्वे ऽश्विनौ मरुतश्चोष्मपाश्च ।  
-गन्धर्व-यक्षा-सुर-सिद्ध-सङ्घा वीक्षन्ते त्वां विस्मिताश्चैव सर्वे ॥ २२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/22_rudrAdityA_vasavo/)
 
-रुद्रादित्या वसवो ये च साध्या विश्वेऽश्विनौ मरुतश्चोष्मपाश्च ।  
-गन्धर्वयक्षासुरसिद्धसङ्घा वीक्षन्ते त्वां विस्मिताश्चैव सर्वे ॥ २२ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/22_rudrAdityA_vasavo.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.23" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/23_rUpam_mahatte.md">
 
-रूपं महत्ते बहु-वक्त्रनेत्रं महा-बाहो बहु-बाहूर्-उपादम् ।  
-बहूदरं बहुदंष्ट्राकरालं दृष्ट्वा लोकाः प्रव्यथितास्तथाहम् ॥ २३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.23 …{Loading}…</h2></summary>
+
+रूपं महत्ते बहु-वक्त्र-नेत्रं  
+महा-बाहो बहु-बाहूरु-पादम्।  
+बहूदरं बहु-दंष्ट्रा-करालं  
+**दृष्ट्वा लोकाः प्रव्यथितास्** तथाऽहम्॥11.23॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/23_rUpam_mahatte/)
 
-रूपं महत्ते बहुवक्त्रनेत्रं महाबाहो बहुबाहूरुपादम् ।  
-बहूदरं बहुदंष्ट्राकरालं दृष्ट्वा लोकाः प्रव्यथितास्तथाहम् ॥ २३ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/23_rUpam_mahatte.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
-
-रूपं महत् ते बहुवक्त्रनेत्रं महाबाहो बहुबाहूरुपादम् ।  
-बहूदरं बहुदंष्ट्राकराळं दृष्ट्वा लोकाः प्रव्यथितास्तथाऽहम् ॥२३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 11.24</summary>
 
 नभःस्पृशं दीप्तम् अनेक-वर्णं व्यात्ताननं दीप्त-विशाल-नेत्रम् ।  
 दृष्ट्वा हि त्वा प्रव्यथितान्तरात्मा धृतिं न विन्दामि शमं च विष्णो ॥ २४ ॥
@@ -418,81 +465,72 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/24_nabhaHspRshan/)
 
-नभःस्पृशं दीप्तमनेकवर्णं व्यात्ताननं दीप्तविशालनेत्रम् ।  
-दृष्ट्वा हि त्वा प्रव्यथितान्तरात्मा धृतिं न विन्दामि शमं च विष्णो ॥ २४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/24_nabhaHspRshan.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.25" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/25_daMShTrAkarAlAni_.md">
 
-नभःस्पृशं दीप्तमनेकवर्णं  
-व्यात्ताननं दीप्तविशालनेत्रम् ।  
-दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा  
-धृतिं न विन्दामि शमं च विष्णो ॥२४॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.25 …{Loading}…</h2></summary>
+
+दंष्ट्रा-करालानि च ते मुखानि  
+दृष्ट्वैव कालानल-सन्निभानि।  
+**दिशो न जाने**, न लभे च शर्म  
+**प्रसीद** देवेश जगन्-निवास॥11.25॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-दंष्ट्रा-करालानि च ते मुखानि दृष्ट्वैव कालानल-सन्निभानि ।  
-दिशो न जाने न लभे च शर्म प्रसीद देवेश जगन्निवास ॥ २५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/25_daMShTrAkarAlAni_/)
 
-दंष्ट्राकरालानि च ते मुखानि दृष्ट्वैव कालानलसन्निभानि ।  
-दिशो न जाने न लभे च शर्म प्रसीद देवेश जगन्निवास ॥ २५ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/25_daMShTrAkarAlAni_.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.26" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/26_amI_cha.md">
 
-दंष्ट्राकराळानि च ते मुखानि दृष्ट्वैव कालानलसन्निभानि ।  
-दिशो न जाने न लभे च शर्म प्रसीद देवेश जगन्निवास॥२५॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.26 …{Loading}…</h2></summary>
+
+**अमी** च त्वां धृत-राष्ट्रस्य पुत्राः  
+**सर्वे** सहैवावनिपाल-सङ्घैः।  
+भीष्मो द्रोणः सूत-पुत्रस् तथाऽसौ  
+सहास्मदीयैर् अपि योधमुख्यैः …॥11.26॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अमी च त्वां धृतराष्ट्रस्य पुत्राः सर्वे सहैवावनिपाल-सङ्घैः ।  
-भीष्मो द्रोणः सूत-पुत्रस् तथासौ सहास्मदीयैर् अपि योध-मुख्यैः ॥ २६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/26_amI_cha/)
 
-अमी च त्वां धृतराष्ट्रस्य पुत्राः सर्वे सहैवावनिपालसङ्घैः ।  
-भीष्मो द्रोणः सूतपुत्रस्तथासौ सहास्मदीयैरपि योधमुख्यैः ॥ २६ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/26_amI_cha.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.27" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/27_vaktrANi_te.md">
 
-अमी च त्वा धृतराष्ट्रस्य पुत्राः सर्वे सहैवावनिपालसङ्घैः ।  
-भीष्मो द्रोणः सूतपुत्रस्तथाऽसौ सहास्मदीयैरपि योधमुख्यैः॥२६  
-वक्त्राणि ते त्वरमाणा विशन्ति दंष्ट्राकराळानि भयानकानि ।  
-केचिद् विलग्ना दशनान्तरेषु सन्दृश्यन्ते चूर्णितैरुत्तमाङ्गैः॥२७॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.27 …{Loading}…</h2></summary>
+
+**वक्त्राणि** ते त्वरमाणा **विशन्ति**  
+दंष्ट्रा-करालानि भयानकानि।  
+केचिद् **विलग्ना** दशनान्तरेषु  
+**संदृश्यन्ते** चूर्णितैर् उत्तमाङ्गैः॥11.27॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-वक्त्राणि ते त्वरमाणा विशन्ति दंष्ट्राकरालानि भयानकानि ।  
-केचिद्-विलग्ना दशनान्तरेषु सन्दृश्यन्ते चूर्णितैर् उत्तमाङ्गैः ॥ २७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/27_vaktrANi_te/)
 
-वक्त्राणि ते त्वरमाणा विशन्ति दंष्ट्राकरालानि भयानकानि ।  
-केचिद्विलग्ना दशनान्तरेषु सन्दृश्यन्ते चूर्णितैरुत्तमाङ्गैः ॥ २७ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/27_vaktrANi_te.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 11.28</summary>
 
 यथा नदीनां बहवो ऽम्बुवेगाः समुद्रम् एवाभिमुखा द्रवन्ति ।  
 तथा तवामी नर-लोक-वीरा विशन्ति वक्त्राण्य् अभिविज्वलन्ति ॥ २८ ॥
@@ -500,76 +538,72 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/28_yathA_nadInAm/)
 
-यथा नदीनां बहवोऽम्बुवेगाः समुद्रमेवाभिमुखा द्रवन्ति ।  
-तथा तवामी नरलोकवीरा विशन्ति वक्त्राण्यभिविज्वलन्ति ॥ २८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/28_yathA_nadInAm.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.29" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/29_yathA_pradIptam.md">
 
-यथा नदीनां बहवोऽम्बुवेगाः समुद्रमेवाभिमुखा द्रवन्ति ।  
-तथा तवामी नरलोकवीरा विशन्ति वक्त्राण्यभिविज्वलन्ति॥२८  
-यथा प्रदीप्तं ज्वलनं पतङ्गा विशन्ति नाशाय समृद्धवेगाः ।  
-तथैव नाशाय विशन्ति लोकास्तवापि वक्त्राणि समृद्धवेगाः ॥२९  
-लेलिह्यसे ग्रसमानः समन्तात् लोकान् समग्रान् वदनैर्ज्वलद्भिः ।  
-तेजोभिरापूर्य जगत् समग्रं भासस्तवोग्राः प्रतपन्ति विष्णो॥३०  
-आख्याहि मे को भवानुग्ररूपो नमोऽस्तु ते देववर प्रसीद ।  
-विज्ञातुमिच्छामि भवन्तमाद्यं न हि प्रजानामि तव प्रवृत्तिम् ॥  
-श्रीभगवान्  
-कालोऽस्मि लोकक्षयकृत् प्रवृद्धो  
-लोकान् समाहर्तुमिह प्रवृत्तः ।  
-ऋतेऽपि त्वां न भविष्यन्ति सर्वे  
-येऽवस्थिताः प्रत्यनीकेषु योधाः॥३२॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.29 …{Loading}…</h2></summary>
+
+यथा प्रदीप्तं ज्वलनं पतङ्गा  
+विशन्ति नाशाय समृद्धवेगाः।  
+तथैव **नाशाय विशन्ति लोकास्**  
+तवापि वक्त्राणि समृद्धवेगाः॥11.29॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यथा प्रदीप्तं ज्वलनं पतङ्गा विशन्ति नाशाय समृद्ध-वेगाः ।  
-तथैव नाशाय विशन्ति लोकास्तवापि वक्त्राणि समृद्ध-वेगाः ॥ २९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/29_yathA_pradIptam/)
 
-यथा प्रदीप्तं ज्वलनं पतङ्गा विशन्ति नाशाय समृद्धवेगाः ।  
-तथैव नाशाय विशन्ति लोकास्तवापि वक्त्राणि समृद्धवेगाः ॥ २९ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/29_yathA_pradIptam.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.30" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/30_lelihyase_grasamA.md">
 
-लेलिह्यसे ग्र-समानः समन्ताल्लोकान् समग्रान् वदनैर् ज्वलद्भिः ।  
-तेजोभिरापूर्य जगत्-समग्रं भासस्त-वोग्राः प्रतपन्ति विष्णो ॥ ३० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.30 …{Loading}…</h2></summary>
+
+**लेलिह्यसे**+++(←लिह् + यङ्)+++ ग्रसमानः समन्ताल्  
+**लोकान्** समग्रान् वदनैर् ज्वलद्भिः।  
+तेजोभिर् आपूर्य जगत् समग्रं,  
+**भासस्** तवोग्राः **प्रतपन्ति** विष्णो॥11.30॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/30_lelihyase_grasamA/)
 
-लेलिह्यसे ग्रसमानः समन्ताल्लोकान्समग्रान्वदनैर्ज्वलद्भिः ।  
-तेजोभिरापूर्य जगत्समग्रं भासस्तवोग्राः प्रतपन्ति विष्णो ॥ ३० ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/30_lelihyase_grasamA.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.31" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/31_AkhyAhi_me.md">
 
-आख्याहि मे को भवानुग्र-रूपो नमो ऽस्तु ते देव-वर प्रसीद ।  
-विज्ञातुम् इच्छामि भवन्तम् आद्यं न हि प्रजानामि तव प्रवृत्तिम् ॥ ३१ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.31 …{Loading}…</h2></summary>
+
+**आख्याहि** मे **को** भवान् उग्ररूपो  
+**नमोऽस्तु ते** देववर **प्रसीद**।  
+**विज्ञातुम् इच्छामि** भवन्तम् आद्यं  
+न हि प्रजानामि तव प्रवृत्तिम्॥11.31॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/31_AkhyAhi_me/)
 
-आख्याहि मे को भवानुग्ररूपो नमोऽस्तु ते देववर प्रसीद ।  
-विज्ञातुमिच्छामि भवन्तमाद्यं न हि प्रजानामि तव प्रवृत्तिम् ॥ ३१ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/31_AkhyAhi_me.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 11.32</summary>
 
 श्री-भगवान् उवाच  
 कालो ऽस्मि लोक-क्षय-कृत् प्रवृद्धो लोकान् समाहर्तुम् इह प्रवृत्तः ।  
@@ -578,30 +612,32 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/32_shrI_bhagavAnuvAc/)
 
-श्रीभगवानुवाच  
-कालोऽस्मि लोकक्षयकृत्प्रवृद्धो लोकान्समाहर्तुमिह प्रवृत्तः ।  
-ऋतेऽपि त्वा न भविष्यन्ति सर्वे येऽवस्थिताः प्रत्यनीकेषु योधाः ॥ ३२ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/32_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.33" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/33_tasmAttvamuttiShT.md">
 
-तस्मात्त्वमुत्तिष्ठ यशो लभस्व जित्वा शत्रून्भुङ्क्ष्व राज्यं समृद्धम् ।  
-मयैवैते निहताः पूर्वम् एव निमित्त-मात्रं भव सव्यसाचिन् ॥ ३३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.33 …{Loading}…</h2></summary>
+
+तस्मात् त्वम् **उत्तिष्ठ यशो लभस्व**  
+जित्वा शत्रून् **भुङ्क्ष्व राज्यं** समृद्धम्।  
+मयैवैते निहताः पूर्वम् एव  
+**निमित्त-मात्रं भव** सव्यसाचिन्॥11.33॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/33_tasmAttvamuttiShT/)
 
-तस्मात्त्वमुत्तिष्ठ यशो लभस्व जित्वा शत्रून्भुङ्क्ष्व राज्यं समृद्धम् ।  
-मयैवैते निहताः पूर्वमेव निमित्तमात्रं भव सव्यसाचिन् ॥ ३३ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/33_tasmAttvamuttiShT.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 11.34</summary>
 
 द्रोणं च भीष्मं च जयद्रथं च कर्णं तथान्यान् अपि योध-वीरान् ।  
 मया हतांस्त्वं जहि माव्यथिष्ठा युद्ध्यस्व जेतानि रणे सपत्नान् ॥ ३४ ॥
@@ -609,94 +645,96 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/34_droNa~n_cha/)
 
-द्रोणं च भीष्मं च जयद्रथं च कर्णं तथान्यानपि योधवीरान् ।  
-मया हतांस्त्वं जहि माव्यथिष्ठा युद्ध्यस्व जेतानि रणे सपत्नान् ॥ ३४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/34_droNa~n_cha.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.35" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/35_etachChrutvA_vach.md">
 
-द्रोणं च भीष्मं च जयद्रथं च  
-कर्णं तथाऽन्यानपि योधवीरान् ।  
-मया हतांस्त्वं जहि मा व्यथिष्ठा  
-युध्यस्व जेतासि रणे सपत्नान् ॥३४॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.35 …{Loading}…</h2></summary>
+
++++(सञ्जय उवाच)+++
+
+एतच् छ्रुत्वा वचनं केशवस्य  
+कृताञ्जलिर् वेपमानः किरीटी।  
+नमस् कृत्वा **भूय एवाह** कृष्णं  
+सगद्गदं भीत-भीतः प्रणम्य॥11.35॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सञ्जय उवाच  
-एतच्छ्रुत्वा वचनं केशवस्य कृताञ्जलिर्वेपमानः किरीटी ।  
-नमस्कृत्वा भूय एवाह कृष्णं सगद्गदं भीत-भीतः प्रणम्य ॥ ३५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/35_etachChrutvA_vach/)
 
-सञ्जय उवाच  
-एतच्छ्रुत्वा वचनं केशवस्य कृताञ्जलिर्वेपमानः किरीटी ।  
-नमस्कृत्वा भूय एवाह कृष्णं सगद्गदं भीतभीतः प्रणम्य ॥ ३५ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/35_etachChrutvA_vach.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.36" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/36_sthAne_hRShIkesha.md">
 
-अर्जुन उवाच  
-स्थाने हृषीकेश तव प्रकीर्त्या जगत्प्रहृष्यत्य्-अनुरज्यते च ।  
-रक्षांसि भीतानि दिशो द्रवन्ति सर्वे नमस्यन्ति च सिद्ध-सङ्घाः ॥ ३६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.36 …{Loading}…</h2></summary>
+
++++(अर्जुन उवाच)+++
+
+स्थाने हृषीकेश तव प्रकीर्त्या  
+**जगत् प्रहृष्यत्य् अनुरज्यते** च।  
+**रक्षांसि** भीतानि दिशो **द्रवन्ति**  
+सर्वे **नमस्यन्ति** च सिद्ध-सङ्घाः॥11.36॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/36_sthAne_hRShIkesha/)
 
-अर्जुन उवाच  
-स्थाने हृषीकेश तव प्रकीर्त्या जगत्प्रहृष्यत्यनुरज्यते च ।  
-रक्षांसि भीतानि दिशो द्रवन्ति सर्वे नमस्यन्ति च सिद्धसङ्घाः ॥ ३६ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/36_sthAne_hRShIkesha.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.37" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/37_kasmAchcha_te.md">
 
-कस्माच् च ते न नमेरन्-महात्मन्गरीयसे ब्रह्मणो ऽप्यादि-कर्त्रे ।  
-अनन्त देवेश जगन्-निवास त्वम् अक्षरं सदसत् तत्-परं यत् ॥ ३७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.37 …{Loading}…</h2></summary>
+
+कस्माच् च ते न नमेरन् महात्मन्  
+गरीयसे ब्रह्मणो ऽप्य् आदि-कर्त्रे।  
+अनन्त देवेश जगन्-निवास  
+**त्वम् अक्षरं सद् असत्**+++(=भूतं+भविष्यत्, अव्यक्तं वा)+++ **तत्-परं**+++(=henads)+++ यत्॥11.37॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/37_kasmAchcha_te/)
 
-कस्माच्च ते न नमेरन्महात्मन्गरीयसे ब्रह्मणोऽप्यादिकर्त्रे ।  
-अनन्त देवेश जगन्निवास त्वमक्षरं सदसत्तत्परं यत् ॥ ३७ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/37_kasmAchcha_te.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.38" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/38_tvamAdidevaH_puru.md">
 
-त्वम् आदि-देवः पुरुषः पुराणस्त्वम् अस्य विश्वस्य परं निधानम् ।  
-वेत्ताऽसि वेद्यं च परं च धाम त्वया ततं विश्वम् अनन्त-रूप ॥ ३८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.38 …{Loading}…</h2></summary>
+
+त्वम् आदि-देवः पुरुषः पुराणस्,  
+त्वम् अस्य विश्वस्य परं निधानम्।  
+**वेत्तासि वेद्यं च** परं च धाम  
+त्वया **ततं विश्वम्** अनन्त-रूप॥11.38॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/38_tvamAdidevaH_puru/)
 
-त्वमादिदेवः पुरुषः पुराणस्त्वमस्य विश्वस्य परं निधानम् ।  
-वेत्ताऽसि वेद्यं च परं च धाम त्वया ततं विश्वमनन्तरूप ॥ ३८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/38_tvamAdidevaH_puru.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
-
-त्वमादिदेवः पुरुषः पुराणः  
-त्वमस्य विश्वस्य परं निधानम् ।  
-वेत्ताऽसि वेद्यं च परं च धाम  
-त्वया ततं विश्वमनन्तरूप॥३८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 11.39</summary>
 
 वायुर् यमोऽग्निर् वरुणः शशाङ्कः प्रजापतिस्त्वं प्रपितामहश् च ।  
 नमो नमस् ते ऽतु सहस्रकृत्वः पुनश् च भूयो ऽपि नमो नमस् ते ॥ ३९ ॥
@@ -704,60 +742,54 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/39_vAyuryamo-gnirvar/)
 
-वायुर्यमोऽग्निर्वरुणः शशाङ्कः प्रजापतिस्त्वं प्रपितामहश्च ।  
-नमो नमस्तेऽतु सहस्रकृत्वः पुनश्च भूयोऽपि नमो नमस्ते ॥ ३९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/39_vAyuryamo-gnirvar.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.40" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/40_namaH_purastAdath.md">
 
-वायुर्यमोऽग्निर्वरुणः शशाङ्कः  
-प्रजापतिस्त्वं प्रपितामहश्च ।  
-नमो नमस्तेऽस्तु सहस्रकृत्वः  
-पुनश्च भूयोऽपि नमो नमस्ते ॥३९॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.40 …{Loading}…</h2></summary>
+
+नमः पुरस्ताद् अथ पृष्ठतस् ते  
+नमोऽस्तु ते सर्वत एव सर्व।  
+अनन्त-वीर्याऽमित-विक्रमस् त्वं  
+सर्वं समाप्नोषि ततो **ऽसि सर्वः**॥11.40॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नमः पुरस्ताद् अथ पृष्ठतस् ते नमो ऽस्तु ते सर्वत एव सर्व ।  
-अनन्त-वीर्यामित-विक्रमस्त्वं सर्वं समाप्नोषि ततो ऽसि सर्वः ॥ ४० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/40_namaH_purastAdath/)
 
-नमः पुरस्तादथ पृष्ठतस्ते नमोऽस्तु ते सर्वत एव सर्व ।  
-अनन्तवीर्यामितविक्रमस्त्वं सर्वं समाप्नोषि ततोऽसि सर्वः ॥ ४० ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/40_namaH_purastAdath.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/40_namaH_purastAdath.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.41" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/41_sakheti_matvA.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.41 …{Loading}…</h2></summary>
 
-‘नमोऽस्तु ते सर्वत एव सर्व’ इति स्वोक्तसम्बुद्धेः स्वयमेवार्थमाह – सर्वं समाप्नोषि ततोऽसि सर्व इति ।
-</details>
-</details>
+**सखेति मत्वा प्रसभं यद् उक्तं**  
+हे कृष्ण, हे यादव, हे सखेति।  
+अजानता महिमानं तवेदं  
+मया प्रमादात् प्रणयेन वापि …॥11.41॥+++(5)+++
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सखेति मत्वा प्रसभं यद् उक्तं हे कृष्ण हे यादव हे सखेति ।  
-अजानता महिमानं तवेदं मया प्रमादात् प्रणयेन वाऽपि ॥ ४१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/41_sakheti_matvA/)
 
-सखेति मत्वा प्रसभं यदुक्तं हे कृष्ण हे यादव हे सखेति ।  
-अजानता महिमानं तवेदं मया प्रमादात्प्रणयेन वाऽपि ॥ ४१ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/41_sakheti_matvA.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 11.42</summary>
 
 यच्चापहासार्थम् असत्-कृतो ऽसि विहार-शय्यासन-भोजनेषु ।  
 एको ऽथवाप्यच्युत तत्-समक्षं तत्क्षामये त्वामहमप्रमेयम् ॥ ४२ ॥
@@ -765,222 +797,242 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/42_yachchAvahAsArtha/)
 
-यच्चापहासार्थमसत्कृतोऽसि विहारशय्यासनभोजनेषु ।  
-एकोऽथवाप्यच्युत तत्समक्षं तत्क्षामये त्वामहमप्रमेयम् ॥ ४२ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/42_yachchAvahAsArtha.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.43" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/43_pitAsi_lokasya.md">
 
-यच्चावहासार्थमसत्कृतोऽसि  
-विहारशय्यासनभोजनेषु ।  
-एकोऽथ वाऽप्यच्युत तत् समक्षं  
-तत् क्षामये त्वामहमप्रमेयम्॥४२॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.43 …{Loading}…</h2></summary>
+
+**पितासि लोकस्य** चराचरस्य  
+त्वम् अस्य पूज्यश् च गुरुर् गरीयान्।  
+**न त्वत्-समोऽस्त्य्** अभ्यधिकः कुतो ऽन्यो  
+लोक-त्रयेऽप्य् अप्रतिम-प्रभाव॥11.43॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-पितासि लोकस्य चराचरस्य त्वमस्य पूज्यश् च गुरुर् गरीयान् ।  
-न त्वत्-समोऽस्त्य्-अभ्यधिकः कुतो ऽन्यो लोक-त्रयेऽप्यप्रतिम् अप्रभाव ॥ ४३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/43_pitAsi_lokasya/)
 
-पितासि लोकस्य चराचरस्य त्वमस्य पूज्यश्च गुरुर्गरीयान् ।  
-न त्वत्समोऽस्त्यभ्यधिकः कुतोऽन्यो लोकत्रयेऽप्यप्रतिमप्रभाव ॥ ४३ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/43_pitAsi_lokasya.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.44" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/44_tasmAtpraNamya_pr.md">
 
-तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामहमीशमीड्यम् ।  
-पितेव पुत्रस्य सखेव सख्युः प्रियः प्रियायार्हसि देव सोढुम् ॥ ४४ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामहमीशमीड्यम् ।  
-पितेव पुत्रस्य सखेव सख्युः प्रियः प्रियायार्हसि देव सोढुम् ॥ ४४ ॥
-</details>
-
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.44 …{Loading}…</h2></summary>
 
 तस्मात् प्रणम्य प्रणिधाय कायं  
-प्रसादये त्वामहमीशमीड्यम् ।  
-पितेव पुत्रस्य सखेव सख्युः  
-प्रियः प्रियायार्हसि देव सोढुम्॥४४  
-अदृष्टपूर्वं हृषितोऽस्मि दृष्ट्वा भयेन च प्रव्यथितं मनो मे ।  
-तदेव मे दर्शय देव रूपं प्रसीद देवेश जगन्निवास॥४५॥
-</details>
+**प्रसादये त्वाम्** अहम् ईशम् ईस्ड्यम्।  
+पितेव पुत्रस्य, सखेव सख्युः,  
+प्रियः प्रियायार्हसि देव सोढुम्॥11.44॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अदृष्ट-पूर्वं हृषितो ऽस्मि दृष्ट्वा भयेन च प्रव्यथितं मनो मे ।  
-तद् एव मे दर्शय देव रूपं प्रसीद देवेश जगन्निवास ॥ ४५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/44_tasmAtpraNamya_pr/)
 
-अदृष्टपूर्वं हृषितोऽस्मि दृष्ट्वा भयेन च प्रव्यथितं मनो मे ।  
-तदेव मे दर्शय देव रूपं प्रसीद देवेश जगन्निवास ॥ ४५ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/44_tasmAtpraNamya_pr.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.45" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/45_adRShTapUrvaM_hRS.md">
 
-किरीटिनं गदिनं चक्रहस्तम् इच्छामि त्वां द्रष्टुम् अहं तथैव ।  
-तेनैव रूपेण चतुर्-भुजेन सहस्र-बाहो भव विश्व-मूर्ते ॥ ४६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.45 …{Loading}…</h2></summary>
+
+अ-दृष्ट-पूर्वं **हृषितोऽस्मि दृष्ट्वा**  
+भयेन च **प्रव्यथितं मनो** मे।  
+**तद् एव मे दर्शय** देव रूपं  
+प्रसीद देवेश जगन्-निवास॥11.45॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/45_adRShTapUrvaM_hRS/)
 
-किरीटिनं गदिनं चक्रहस्तमिच्छामि त्वां द्रष्टुमहं तथैव ।  
-तेनैव रूपेण चतुर्भुजेन सहस्रबाहो भव विश्वमूर्ते ॥ ४६ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/45_adRShTapUrvaM_hRS.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.46" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/46_kirITina~N_gadina.md">
 
-श्री-भगवान् उवाच  
-मया प्रसन्नेन तवार्जुनेदं रूपं परं दर्शितम् आत्म-योगात् ।  
-तेजोमयं विश्वम् अनन्तमाद्यं यन् मे त्वद्-अन्येन न दृष्ट-पूर्वम् ॥ ४७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.46 …{Loading}…</h2></summary>
+
+किरीटिनं गदिनं चक्रहस्तम्  
+**इच्छामि** त्वां **द्रष्टुम्** अहं **तथैव**।  
+तेनैव रूपेण चतुर्-भुजेन  
+सहस्र-बाहो भव विश्वमूर्ते॥11.46॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/46_kirITina~N_gadina/)
 
-श्रीभगवानुवाच  
-मया प्रसन्नेन तवार्जुनेदं रूपं परं दर्शितमात्मयोगात् ।  
-तेजोमयं विश्वमनन्तमाद्यं यन्मे त्वदन्येन न दृष्टपूर्वम् ॥ ४७ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/46_kirITina~N_gadina.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.47" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/47_shrI_bhagavAnuvAc.md">
 
-न वेद यज्ञाध्ययनैर् न दानैर् न च क्रियाभिर् न तपोभिरुग्रैः ।  
-एवं-रूपः शक्य अहं नृलोके द्रष्टुं त्वद्-अन्येन कुरु-प्रवीर ॥ ४८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.47 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+मया प्रसन्नेन तवार्जुनेदं  
+**रूपं परं दर्शितम्** आत्मयोगात्।  
+तेजोमयं विश्वम् अनन्तम् आद्यं  
+यन् मे त्वद्-अन्येन न दृष्टपूर्वम्॥11.47॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/47_shrI_bhagavAnuvAc/)
 
-न वेद यज्ञाध्ययनैर्न दानैर्न च क्रियाभिर्न तपोभिरुग्रैः ।  
-एवंरूपः शक्य अहं नृलोके द्रष्टुं त्वदन्येन कुरुप्रवीर ॥ ४८ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/47_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.48" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/48_na_vedayajnAdhyay.md">
 
-मा ते व्यथा मा च विमूढ-भावो दृष्ट्वा रूपं घोरमीदृङ्ममेदम् ।  
-व्यपेतभीः प्रीतमनाः पुनस्त्वं तद् एव मे रूपम् इदं प्रपश्य ॥ ४९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.48 …{Loading}…</h2></summary>
+
+न वेद-यज्ञाध्ययनैर् न दानैर्  
+**न** च क्रियाभिर् न तपोभिर् उग्रैः।  
+**एवं-रूपः शक्य**+++(ः)+++ अहं नृ-लोके  
+**द्रष्टुं** त्वद्-अन्येन कुरु-प्रवीर॥11.48॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/48_na_vedayajnAdhyay/)
 
-मा ते व्यथा मा च विमूढभावो दृष्ट्वा रूपं घोरमीदृङ्ममेदम् ।  
-व्यपेतभीः प्रीतमनाः पुनस्त्वं तदेव मे रूपमिदं प्रपश्य ॥ ४९ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/48_na_vedayajnAdhyay.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.49" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/49_mA_te.md">
 
-सञ्जय उवाच  
-इत्य् अर्जुनं वासुदे वस्तथोक्त्वा स्वकं रूपं दर्शयाम् आस भूयः ।  
-आश्वासयाम् आस च भीतमेनं भूत्वा पुनः सौम्य-वपुर् महात्मा ॥ ५० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.49 …{Loading}…</h2></summary>
+
+मा ते व्यथा, मा च विमूढ-भावो  
+दृष्ट्वा रूपं घोरम् ईदृङ्-ममेदम्।  
+व्यपेत-भीः प्रीत-मनाः पुनस् त्वं  
+तद् एव मे **रूपम् इदं प्रपश्य**॥11.49॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/49_mA_te/)
 
-सञ्जय उवाच  
-इत्यर्जुनं वासुदेवस्तथोक्त्वा स्वकं रूपं दर्शयामास भूयः ।  
-आश्वासयामास च भीतमेनं भूत्वा पुनः सौम्यवपुर्महात्मा ॥ ५० ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/49_mA_te.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.50" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/50_ityarjunaM.md">
 
-सञ्जयः  
-इत्यर्जुनं वासुदेवस्तथोक्त्वा  
-स्वकं रूपं दर्शयमास भूयः ।  
-आश्वासयामास च भीतमेनं  
-भूत्वा पुनः सौम्यवपुर्महात्मा॥५०॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.50 …{Loading}…</h2></summary>
+
++++(सञ्जय उवाच)+++
+
+इत्य् अर्जुनं वासुदेवस् तथोक्त्वा  
+स्वकं **रूपं दर्शयाम् आस** भूयः।  
+आश्वासयाम् आस च भीतम् एनं  
+भूत्वा पुनः सौम्य-वपुर् महात्मा॥11.50॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अर्जुन उवाच  
-दृष्ट्वेदं मानुषं रूपं तव सौम्यं जनार्दन ।  
-इदानीम् अस्मि संवृत्तः सचेताः प्रकृतिं गतः ॥ ५१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/50_ityarjunaM/)
 
-अर्जुन उवाच  
-दृष्ट्वेदं मानुषं रूपं तव सौम्यं जनार्दन ।  
-इदानीमस्मि संवृत्तः सचेताः प्रकृतिं गतः ॥ ५१ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/50_ityarjunaM.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.51" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/51_dRShTvedam_mAnuSh.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.51 …{Loading}…</h2></summary>
 
-इदानीमस्मि संवृत्तः सचेताः प्रकृतिं गतः इत्यत्र संवृत्तः सम्यक् चित्तवृत्तिमान् ।
-</details>
-</details>
++++(अर्जुन उवाच)+++
+
+दृष्ट्वेदं मानुषं रूपं  
+तव सौम्यं जनार्दन।  
+इदानीम् **अस्मि** संवृत्तः  
+**सचेताः** प्रकृतिं गतः॥11.51॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-श्री-भगवान् उवाच  
-सुदुर्दर्शम् इदं रूपं दृष्टवानसि यन् मम ।  
-देवा अप्यस्य रूपस्य नित्यं दर्शन-काङ्क्षिणः ॥ ५२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/51_dRShTvedam_mAnuSh/)
 
-श्रीभगवानुवाच  
-सुदुर्दर्शमिदं रूपं दृष्टवानसि यन्मम ।  
-देवा अप्यस्य रूपस्य नित्यं दर्शनकाङ्क्षिणः ॥ ५२ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/51_dRShTvedam_mAnuSh.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/51_dRShTvedam_mAnuSh.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.52" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/52_shrI_bhagavAnuvAc.md">
 
-नाहं वेदैर् न तपसा न दानेन न चेज्यया ।  
-शक्य एवं-विधो द्रष्टुं दृष्टवानसि मां यथा ॥ ५३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.52 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+सुदुर्दर्शम् इदं रूपं  
+**दृष्टवान् असि** यन् मम।  
+देवा अप्य् अस्य रूपस्य  
+नित्यं दर्शन-काङ्क्षिणः॥11.52॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/52_shrI_bhagavAnuvAc/)
 
-नाहं वेदैर्न तपसा न दानेन न चेज्यया ।  
-शक्य एवंविधो द्रष्टुं दृष्टवानसि मां यथा ॥ ५३ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/52_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.53" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/53_nAhaM_vedairna.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.53 …{Loading}…</h2></summary>
+
+नाहं वेदैर् न तपसा  
+**न** दानेन न चेज्यया।  
+**शक्य एवंविधो द्रष्टुं**  
+दृष्टवानसि मां यथा॥11.53॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/53_nAhaM_vedairna/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/53_nAhaM_vedairna.md"></div>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - 11.54</summary>
 
 भक्त्या त्वनन्यया शक्य अहम् एवं-विधो ऽर्जुन ।  
 ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परन्तप ॥ ५४ ॥
@@ -988,28 +1040,30 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/54_bhaktyA_tvananyay/)
 
-भक्त्या त्वनन्यया शक्य अहमेवंविधोऽर्जुन ।  
-ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परन्तप ॥ ५४ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/54_bhaktyA_tvananyay.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 11.55" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/11_vishva-rUpa-darshana/55_matkarmakRnmatpar.md">
 
-मत्-कर्मकृन्मत्परमो मद्-भक्तः सङ्ग-वर्जितः ।  
-निर्वैरः सर्व-भूतेषु यः स मामेति पाण्डव ॥ ५५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 11.55 …{Loading}…</h2></summary>
+
+**मत्-कर्म-कृन्** मत्-परमो  
+मद्-भक्तः +++(फल-)+++सङ्ग-वर्जितः।  
+निर्वैरः सर्वभूतेषु  
+यः स **माम् एति** पाण्डव॥11.55॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/11_vishva-rUpa-darshana/55_matkarmakRnmatpar/)
 
-मत्कर्मकृन्मत्परमो मद्भक्तः सङ्गवर्जितः ।  
-निर्वैरः सर्वभूतेषु यः स मामेति पाण्डव ॥ ५५ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/55_matkarmakRnmatpar.md"></div>
 </details>
-</details>
-
 
 <details><summary>सर्वाष् टीकाः</summary>
 

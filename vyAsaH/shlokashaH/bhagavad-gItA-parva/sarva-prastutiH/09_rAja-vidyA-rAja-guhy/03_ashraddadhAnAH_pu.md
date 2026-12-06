@@ -16,10 +16,16 @@ title = "03 अश्रद्दधानाः पुरुषा"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/03_ashraddadhAnAH_pu.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अश्रद्दधानाः पुरुषा धर्मस्यास्य परन्तप।  
 अप्राप्य मां निवर्तन्ते मृत्युसंसारवर्त्मनि॥9.3॥
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+अश्रद्दधानां पुरुषा धर्मस्यास्य परन्तप ।  
+अप्राप्य मां निवर्तन्ते मृत्युसंसारवर्त्मनि ॥ ३ ॥
 </details>
 </details>
 
@@ -33,6 +39,7 @@ title = "03 अश्रद्दधानाः पुरुषा"
 ॥9.3॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 उक्त-प्रकार-श्रद्धेय-ज्ञानानुष्ठानाभावे मोक्षो न सिद्ध्यतीति दर्शयन्  
@@ -51,6 +58,7 @@ title = "03 अश्रद्दधानाः पुरुषा"
 **माम् अप्राप्य** मृत्यु-रूपे **संसार-वर्त्मनि** नितरां **वर्तन्ते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 9.3 Some men who even after attaining the state fit for the practice of this Dharma which is called Upasana (worship) - which is immensely dear inasmuch as it has for its goal Myself who am incomparably dear, and which is the means for the attainment of Myself forming the supreme good that does not perish - may still 'lack faith' in it. Such persons who lack faith which reires eagerness for realization, will not attain Me but remain in the mortal pathway of Samsara.
@@ -76,6 +84,7 @@ title = "03 अश्रद्दधानाः पुरुषा"
 अहो महद् इदम् आश्चर्यम् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 O how strange it is - this hindrance caused by evil Karma! Such is the meaning. \[It means, that to declare that one has faith in a spiritual doctrine and yet to take no steps to put it into practice, is pure hypocrisy.\]
@@ -96,6 +105,7 @@ O how strange it is - this hindrance caused by evil Karma! Such is the meaning. 
 शृणु तावत् प्राप्य-भूतस्य ममाचिन्त्य-महिमानम् --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Listen then to the inconceivable glory of Myself, who am the goal tobe attained:
@@ -105,7 +115,19 @@ Listen then to the inconceivable glory of Myself, who am the goal tobe attained:
 
 <details><summary>Govindacharya</summary>
 
-'People, heedless of this Dharma, Parantapa!footnote{Note 4, p. 27.} fail to reach Me, and revolve back into the mortal course of Saṃsāra.footnote{Note 1, p. 61.}
+'People, heedless of this Dharma, Parantapa![^gov_v_9_3_1] fail to reach Me, and revolve back into the mortal course of Saṃsāra.[^gov_v_9_3_2]
+
+[^gov_v_9_3_1]: Note 4, p. 27.
+
+[^gov_v_9_3_2]: Note 1, p. 61.
+
+Dharma is this holy Means known as Upāsana (God-love). It is a virtue that has the fond object, Myself, as its Aim; and the very practice of it is most pleasant and genial. It achieves for the practicer the highest of his ambition, Myself. Whoso, having arrived at the brink of practising this kind of devotion, are found lacking in attention, or fervour united with earnest longing, fall short of reaching Me, and allow themselves to be carried along the current of lethal Saṃsāra.[^gov_9_3_1]
+
+[^gov_9_3_1]: Note 1, p. 61.
+
+Oh! Is this not very strange!!
+
+Listen then to the Ineffable Glory of Me,—the Goal.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -231,6 +253,13 @@ now he has to also overcome inernal enemies which cause अश्रद्धा
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (paranthapa - a terror to his enemies) People do not have faith in this Dharma (this king of all knowledge – SaraNagathi - Upaasana). So, unable to attain Me (with no possibility to reach Sri-VaikunTam), they are always remaining here in this world and they are subjected to repeated deaths (repeated cycles of Births-&-Deaths).
+
+(Most of us say we have faith in the Scriptures, but we do not do anything to get out of this Samsaara and subject ourselves to repeated cycles of Births-&-Deaths. It is a great wonder that we allow ourselves to go from one body to another, in an endless way in this world, by not doing SaraNaagathi as advised by Bhagavaan Sri-Krishna).
+</details>
 </details>
 
 </div>
@@ -242,104 +271,107 @@ Sloka
 
 ॥9.3॥ --,**अश्रद्दधानाः** श्रद्धाविरहिताः आत्म-ज्ञानस्य **धर्मस्य अस्य**स्वरूपे तत्-फले च नास्तिकाः  
 पापकारिणः; असुराणाम् उपनिषदं देह-मात्रात्म-दर्शनम् एव प्रतिपन्नाः असुतृपः पापाः **पुरुषाः**  
-अश्रद्-दधानाः; **परं-तप; अप्राप्य मां** परमेश्वरम्; मत्-प्राप्तौ नैव आशङ्का इति मत्-प्राप्ति-मार्ग-साधन–भेद-भक्ति-मात्रम् अपि अप्राप्य इत्य् अर्थः।  
-**निवर्तन्ते** निश्चयेन वर्तन्ते क्व -- **मृत्यु-संसार-वर्त्मनि** मृत्यु-युक्तः संसारः मृत्यु-संसारः  
-तस्य वर्त्म नरक-तिर्यगादि-प्राप्ति-मार्गः;  
-तस्मिन्नेव वर्तन्ते इत्य् अर्थः॥  
-स्तुत्या अर्जुनम् अभिमुखी-कृत्य आह --,
-</details>
+अश्रद्-दधानाः; **परं-तप; अप्राप्य मां** परमेश्वरम्; मत्-प्राप्तौ नैव आशङ्का इति मत्-प्राप्ति-मार्ग-साधन–भेद-भक्ति-मात्रम् अपि अप्राप्य इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.3॥ --,**अश्रद्दधानाः** श्रद्धाविरहिताः आत्मज्ञानस्य **धर्मस्य अस्य**स्वरूपे तत्फले च नास्तिकाः पापकारिणः; असुराणाम् उपनिषदं देहमात्रात्मदर्शनमेव प्रतिपन्नाः असुतृपः पापाः **पुरुषाः** अश्रद्दधानाः; **परंतप; अप्राप्य मां** परमेश्वरम्; मत्प्राप्तौ नैव आशङ्का इति मत्प्राप्तिमार्गसाधनभेदभक्तिमात्रमपि अप्राप्य इत्यर्थः। **निवर्तन्ते** निश्चयेन वर्तन्ते क्व -- **मृत्युसंसारवर्त्मनि** मृत्युयुक्तः संसारः मृत्युसंसारः तस्य वर्त्म नरकतिर्यगादिप्राप्तिमार्गः; तस्मिन्नेव वर्तन्ते इत्यर्थः॥ स्तुत्या अर्जुनमभिमुखीकृत्य आह --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.3 Parantapa, O destroyer of foes; those purusah, persons, again; who
-are asraddadhanah, regardless of, devoid of faith in; asya dharmasya,
-this Dharma, this knowledge of the Self-those who are faithless as
-regards its true nature as well as its result, who are sinful, who have
-taken recourse to the 'upanisad' (mystical teaching) of demoniacal
-people, consisting in consideration the body alone as the Self, and who
-delight in life (sense enjoyments); nivartante, certainly go round and
-round;-where;-mrtyu-samsara-vartmani, along the path (vartma) of
-transmigration (samsara) fraught with death (mrtyu), the path leading to
-hell, birth as low creatures, etc., i.e., they go round and round along
-that very path; aprapya, without reaching; mam, Me, the supreme God.
-Certainly there is no estion of their attaining Me. Hence, the
-implication is that (they go round and round) without even aciring a
-little devotion, which is one of the disciplines \[Ast. omits the word
-sadhana, disciplines.-Tr.\] constituting the path for reaching Me.
-Having drawn Arjuna's attention through the (above) eulogy, the Lord
-says:
+9.3 Parantapa, O destroyer of foes; those purusah, persons, again; who are asraddadhanah, regardless of, devoid of faith in; asya dharmasya, this Dharma, this knowledge of the Self-those who are faithless as regards its true nature as well as its result, who are sinful, who have taken recourse to the 'upanisad' (mystical teaching) of demoniacal people, consisting in consideration the body alone as the Self, and who delight in life (sense enjoyments); nivartante, certainly go round and round;-where;-mrtyu-samsara-vartmani, along the path (vartma) of transmigration (samsara) fraught with death (mrtyu), the path leading to hell, birth as low creatures, etc., i.e., they go round and round along that very path; aprapya, without reaching; mam, Me, the supreme God.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.3॥ परंतु जो --, इस आत्मज्ञानरूप धर्मकी श्रद्धासे रहित हैं; अर्थात्
-इसके स्वरूपमें और फलमें आस्तिक भावसे रहित हैं -- नास्तिक हैं वे असुरोंके
-सिद्धान्तोंका अनुवर्तन करनेवाले देहमात्रको ही आत्मा समझनेवाले एवं
-पापकर्म करनेवाले इन्द्रियलोलुप मनुष्य; हे परंतप मुझ परमेश्वरको प्राप्त न
-होकर -- मेरी प्राप्तिकी तो उनके लिये आशङ्का भी नहीं हो सकती; मेरी
-प्राप्तिके मार्गकी साधनरूप भेदभक्तिको भी प्राप्त न होकर निश्चय ही घूमते
-रहते हैं। कहाँ घूमते रहते हैं मृत्युयुक्त संसारके मार्गमें; अर्थात् जो
-संसार मृत्युयुक्त है उस मृत्युसंसारके नरक और पशुपक्षी आदि योनियोंकी
-प्राप्तिरूप मार्गमें वे बारंबार घूमते रहते हैं।
+॥9.3॥ परंतु जो --, इस आत्मज्ञानरूप धर्मकी श्रद्धासे रहित हैं; अर्थात् इसके स्वरूपमें और फलमें आस्तिक भावसे रहित हैं -- नास्तिक हैं वे असुरोंके सिद्धान्तोंका अनुवर्तन करनेवाले देहमात्रको ही आत्मा समझनेवाले एवं पापकर्म करनेवाले इन्द्रियलोलुप मनुष्य; हे परंतप मुझ परमेश्वरको प्राप्त न होकर -- मेरी प्राप्तिकी तो उनके लिये आशङ्का भी नहीं हो सकती; मेरी प्राप्तिके मार्गकी साधनरूप भेदभक्तिको भी प्राप्त न होकर निश्चय ही घूमते रहते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.3॥ आत्म-ज्ञानाख्ये धर्मे श्रद्धावतां तन्-निष्ठानां
-परम-पद-प्राप्तिम् उक्त्वा ततो विमुखानां संसार-प्राप्तिम् आह -- **ये पुनर् इति।**
-आत्म-ज्ञान तत्-फलयोर् नास्तिकान् एव विशिनष्टि -- **पापेति।**
-उक्तानाम् आत्मंभरीणां भगवत्-प्राप्ति-संभावना-भावाद् अप्राप्य
-माम् इत्य-प्रसक्त-प्रतिषेधः स्याद् इत्य् आशङ्क्याह -- **मत्-प्राप्ताव् इति।**
+॥9.3॥ आत्म-ज्ञानाख्ये धर्मे श्रद्धावतां तन्-निष्ठानां परम-पद-प्राप्तिम् उक्त्वा ततो विमुखानां संसार-प्राप्तिम् आह -- **ये पुनर् इति।** आत्म-ज्ञान तत्-फलयोर् नास्तिकान् एव विशिनष्टि -- **पापेति।** उक्तानाम् आत्मंभरीणां भगवत्-प्राप्ति-संभावना-भावाद् अप्राप्य माम् इत्य-प्रसक्त-प्रतिषेधः स्याद् इत्य् आशङ्क्याह -- **मत्-प्राप्ताव् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मञाऩत्तिल् सिरत्तै अऱ्ऱवर्गळ्। स्वस्वरूबत्तिलुम्, पलत्तिलुम् आस्तिग पुत्ति (इरुक्किऱदु ऎऩ्ऱबुत्ति) अऱ्ऱवर्गळ्, पाबगर्मङ्गळ् सॆय्दवर्गळ्। अन्द नास्तिग पुरुषर्गळ् असुरर् कळिऩ् उबनिषत्तै (सित्तान्दत्तै) कडैबिडित्तु तेहत्तै मात्तिरमे आत्मावाग अऱिगिऱार्गळ्। अवर्गळ् इन्दिरियङ्गळै तिरुप्ति सॆय्वदिलेये कवऩम् सॆलुत्तुगिऱार्गळ्। हे पार्त्त! अन्द पुरुषर्गळ् परमेस्वरऩागिय ऎऩ्ऩै अडैयवे माट्टार् कळ्। ऎऩ्ऩै अडैवदिल् अवर्गळुक्कु आसङ्गै कूड किडैयादु। ऎऩ्ऱाल् ऎऩ्ऩै अडैवदऱ्काऩ मार्क्क सादऩ पेद पक्तियैक् कूड अडैयमाट्टार्गळ् ऎऩ्बदु पॊरुळ्। अवर्गळ् निच्चयमाग पवसक्करत्तिल् (पिऱप्पु, इऱप्पु ऎऩ्ऱसक्करत्तिल्) उऴल्वार्गळ्।
+
+</details>
+
+</details>
+
+  
+**निवर्तन्ते** निश्चयेन वर्तन्ते क्व -- **मृत्यु-संसार-वर्त्मनि** मृत्यु-युक्तः संसारः मृत्यु-संसारः  
+तस्य वर्त्म नरक-तिर्यगादि-प्राप्ति-मार्गः;  
+तस्मिन्नेव वर्तन्ते इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Certainly there is no estion of their attaining Me. Hence, the implication is that (they go round and round) without even aciring a little devotion, which is one of the disciplines \[Ast. omits the word sadhana, disciplines.-Tr.\] constituting the path for reaching Me.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कहाँ घूमते रहते हैं मृत्युयुक्त संसारके मार्गमें; अर्थात् जो संसार मृत्युयुक्त है उस मृत्युसंसारके नरक और पशुपक्षी आदि योनियोंकी प्राप्तिरूप मार्गमें वे बारंबार घूमते रहते हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎङ्गे ऎऩ्ऱाल्? मरणदर्मत्तुडऩ् कूडिय संसार मार्क्कत्तिल् सुऴल्गिऱार्गळ्। अन्द मार्क्कमाऩदु नरगम्, पसु, पक्षि मुदलिय योऩिगळै अडैविक्कुम् मार्क्कम्। अदिलेये मऱुबडियुम् मऱुबडि युम् पिऱन्दु पिऱन्दु इऱक्किऱार्गळ्।
+
+</details>
+
+</details>
+
+  
+स्तुत्या अर्जुनम् अभिमुखी-कृत्य आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Having drawn Arjuna's attention through the (above) eulogy, the Lord says:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु ञाऩत्तैप् पुगऴ्वदिऩ् मूलमाग अर्च्चुऩऩै ऒरु मुगप्पडुत्ति कूऱलाऩार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.3॥ तर्हि कुतएतज्ज्ञानं सर्वे न संपादयन्तीत्याह -- **अश्रद्दधाना
-इति।** स्पष्टार्थः श्लोकः।
+॥9.3॥ तर्हि कुतएतज्ज्ञानं सर्वे न संपादयन्तीत्याह -- **अश्रद्दधाना इति।** स्पष्टार्थः श्लोकः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.3॥ श्रद्धया ज्ञान-निष्ठानां ज्ञान-प्राप्त्या
-मोक्ष-प्राप्तिर् इत्य् अन्वय-मुखेन ज्ञानं स्तुत्वा व्यतिरेक-मुखेन तत्स्तौति --
-अश्रद्-दधाना इति।  
-ये पुनर् अस्य धर्मस्य ब्रह्म-ज्ञान-लक्षणस्य स्वरुपे फले वा
-श्रद्ध-हीना नास्तिकाः अनेक-जन्मार्जत-पापैः पाप एव प्रवर्तिता
-देह-मात्रात्म-दर्शनम् एव प्रतिपन्नाः केवलमसुर्तणनिष्ठाः।  
-केनचिद् उत्कटेन
-पुण्य-लवेन मनुष्येयोनिं प्राप्ताः पुरुषा माम-प्राप्य मृत्युक्ते
-संसार-वर्त्मनि नरक-तिर्यगादि-प्राप्ति-लक्षणे निवर्तन्ते।  
-निश्चयेन वर्तन्त
-इत्य् अर्थः।  
-माम-प्राप्येत्यस्य
-मत्-प्राप्ति-मार्ग-साधन-विशेष-भक्ति-मार्गमप्राप्येत्यर्थः।  
-अन्यथा तेषां
-परमेश्वर-प्राप्ति-संभावनाया अप्यभावादप्रसक्ति-प्रतिषेध आपद्येत।  
-परं-तपेति
-संबोधयन् परानश्रद्धादीन् शत्रून् तापयन् ब्रह्म-ज्ञाने श्रद्धां कर्तुं
-योग्यो ऽसि न त्वश्रद्धयाभिभूतः एतत्पङौ निवेष्टुम् इति सूचयति।
+॥9.3॥ श्रद्धया ज्ञान-निष्ठानां ज्ञान-प्राप्त्या मोक्ष-प्राप्तिर् इत्य् अन्वय-मुखेन ज्ञानं स्तुत्वा व्यतिरेक-मुखेन तत्स्तौति -- अश्रद्-दधाना इति।  
+ये पुनर् अस्य धर्मस्य ब्रह्म-ज्ञान-लक्षणस्य स्वरुपे फले वा श्रद्ध-हीना नास्तिकाः अनेक-जन्मार्जत-पापैः पाप एव प्रवर्तिता देह-मात्रात्म-दर्शनम् एव प्रतिपन्नाः केवलमसुर्तणनिष्ठाः।  
+केनचिद् उत्कटेन पुण्य-लवेन मनुष्येयोनिं प्राप्ताः पुरुषा माम-प्राप्य मृत्युक्ते संसार-वर्त्मनि नरक-तिर्यगादि-प्राप्ति-लक्षणे निवर्तन्ते।  
+निश्चयेन वर्तन्त इत्य् अर्थः।  
+माम-प्राप्येत्यस्य मत्-प्राप्ति-मार्ग-साधन-विशेष-भक्ति-मार्गमप्राप्येत्यर्थः।  
+अन्यथा तेषां परमेश्वर-प्राप्ति-संभावनाया अप्यभावादप्रसक्ति-प्रतिषेध आपद्येत।  
+परं-तपेति संबोधयन् परानश्रद्धादीन् शत्रून् तापयन् ब्रह्म-ज्ञाने श्रद्धां कर्तुं योग्यो ऽसि न त्वश्रद्धयाभिभूतः एतत्पङौ निवेष्टुम् इति सूचयति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.3॥ एवम् अप्य् अस्य सुकरत्वे सर्वोत्कृष्टत्वे च सर्वे ऽपि कुतो ऽत्र न
-प्रवर्तन्ते।  
-तथाच न को ऽपि संसारी स्यादित्यत आह -- अस्य्-आत्म-ज्ञानाख्यस्य
-धर्मस्य स्वरूपे साधने फले च शास्त्र-प्रतिपादिते ऽपि अश्रद्-दधानाः
-वेदविरोधिकुहेतु-दर्शन-दूषितान्तःकरणतया प्रामाण्यम् अमन्यमानाः
-पाप-कारिणोऽसुर-संपदमारूढाः स्वम् अतिकल्पितेनोपायेन कथंचिद् यतमाना अपि
-शास्त्रविहितोपायाभावाद् अप्राप्य मां मत्-प्राप्ति-साधनम् अप्य् अलब्ध्वा निवर्तन्ते
-निश्चयेन वर्तन्ते।  
+॥9.3॥ एवम् अप्य् अस्य सुकरत्वे सर्वोत्कृष्टत्वे च सर्वे ऽपि कुतो ऽत्र न प्रवर्तन्ते।  
+तथाच न को ऽपि संसारी स्यादित्यत आह -- अस्य्-आत्म-ज्ञानाख्यस्य धर्मस्य स्वरूपे साधने फले च शास्त्र-प्रतिपादिते ऽपि अश्रद्-दधानाः वेदविरोधिकुहेतु-दर्शन-दूषितान्तःकरणतया प्रामाण्यम् अमन्यमानाः पाप-कारिणोऽसुर-संपदमारूढाः स्वम् अतिकल्पितेनोपायेन कथंचिद् यतमाना अपि शास्त्रविहितोपायाभावाद् अप्राप्य मां मत्-प्राप्ति-साधनम् अप्य् अलब्ध्वा निवर्तन्ते निश्चयेन वर्तन्ते।  
 क्व।  
 मृत्यु-युक्ते संसार-वर्त्मनि।  
-सर्वदा
-जनन-मरण-प्रबन्धेन नारकितिर्यगादित्योनिष्वेव भ्रमन्तीत्यर्थः।
+सर्वदा जनन-मरण-प्रबन्धेन नारकितिर्यगादित्योनिष्वेव भ्रमन्तीत्यर्थः।
 </details>
 
 <details><summary>रामरायः - ३</summary>
@@ -398,6 +430,8 @@ says:
 <details><summary>Mahadeva Sastri</summary>
 
 Persons having no faith in this Dharma, O harasser of thy foes, without reaching Me, remain verily in the path of the mortal world.
+
+Those who have no faith in this Dharma (law, religion) viz., knowledge of the Self, those who do not believe in its existence or in its effects, the sinful who follow the doctrine of the Demons (Asuras), regarding the physical body itself as the Self,—these greedy and sinful persons do not attain to Me, the Supreme Lord.—The attaining of Me is certainly out of question; wherefore, the implication is that they do not attain even to devotion (Bhakti) which is one of the paths leading to Me; they are sure to remain in the path of the mortal world, in that path only which leads to hell (naraka) and to the lower kingdoms of animals, etc.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -435,6 +469,25 @@ Persons having no faith in this Dharma, O harasser of thy foes, without reaching
 वक्ष्यमाण-ज्ञान–श्रद्धाऽश्रद्धावस्तुति-निन्दाभ्यां श्रोतारम् अभिमुखी-कृत्य  
 यद् वक्तव्यं तज्-ज्ञानं विशिनष्टि—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+३ ॥ तत्कृतेनाभ्यस्तकृतेन । न तत्संबध्यते । नाधिष्ठानं संबध्यत इत्यर्थः
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+यस्माद् अतस्तस्य पावनत्वं किमु वक्तव्यम् ?ऽ इति भगवान् शङ्कराचार्यः (किञ्च) प्रत्यक्षावगमम् प्रत्यक्षेण सुखादेरिव अवगमो यस्य तत् । अनेकगुणवतोऽपि धर्मविरोधित्वं दृष्टं न तथा आत्मज्ञानं धर्मविरोधि किन्तु धर्म्यं धर्माद् अनपेतम् । एवमपि स्याद् दुःसंपाद्यम् इति ? अतआह-सुसुखं कर्तुम्कर्तुं प्राप्तुं सुसुखम् अतिसुखेन प्राप्यम् अस्ति । ऽयथारत्नविवेकविज्ञानम्ऽ इति भाष्यम् । तत्र अल्पायासानां कर्मणां सुखसंपाद्यानाम् अल्पफलत्वं दुष्कराणां च महाफलत्वं दृष्टम् इति । इदं तु सुखसंपाद्यत्वाद् व्येति इति प्राप्तम् अत आह-अव्ययम् न अस्य फलतः कर्मवद् व्ययोऽस्ति इति अव्ययम् अस्ति । अतः श्रद्धेयम् आत्मज्ञानम् इत्यर्थः ।  
+अवतरणम्-ये पुनरात्मज्ञाने श्रद्धाहीनास्ते बहुक्लेशभाजः, इत्याहअश्रद्दधाना इति ।  
+व्याख्या-हे परंतप, अस्य धर्मस्य आत्मज्ञानस्य, अश्रद्दधानाः श्रद्धाविरहिताः स्वरूपे फले च नास्तिकाः पापकारिणोऽसुराणाम् उपनिषदं देहमात्रात्मदर्शनमेव प्रतिपन्ना असुप्तृपः पुरुषा मां परमेश्वरम् अप्राप्य मत्प्राप्तिमार्गसाधनभूतं भेदभक्तिमात्रमपि अप्राप्येत्यर्थः सामर्थ्यात् । परमेश्वरप्राप्तेर्मार्गस्तुअभेदभक्तिरेव । तस्य साधनभूता भेदभक्तिरित्यर्थः । अन्यथा अप्रसक्तप्रतिषेधः स्यात् । स च अनिष्टः । प्राप्तौ सत्यां हि प्रतिषेधः सार्थको भवति । तदुक्तम् अत्र भाष्ये-ऽअप्राप्य मां परमेश्वरं मत्प्राप्तौ नैव आशङ्का इति मत्प्राप्तिमार्गसाधनभेदभक्तिमात्रमपि अप्राप्य इति मृत्युसंसारवर्त्मनि मृत्युयुक्तः संसारो मृत्युसंसारस्तस्य वर्त्म नरकतिर्यंगादियोनिप्राप्तिमार्गस्तस्मिन्, एव निवर्तन्ते निश्चयेन वर्तन्ते आवर्तन्ते इत्यर्थः ।  
+अवतरणम्--आत्मज्ञानस्य स्तुत्या आत्मज्ञानाय शिष्यम् अभिमुखीकृत्यात्मज्ञानं व्याख्यातुमारभते--मयेति ।  
+व्याख्या --अव्यक्तमूर्तिना न व्यक्ता प्रत्यक्षभूता मूत्तिः स्वरूपं यस्य सोऽहम् अव्यक्तमूत्तिस्तेन करणागोचरस्वरूपेण निरुपाधिकेन मया मम अवतरणम्--अत एव असंसर्गित्वात्परमात्मनः--न चेति । व्याख्या--भूतानि ब्रह्मादिस्तम्बपर्यन्तानि मत्स्थानि आधाराधेयभावेन मयि स्थितानि न च नैव सन्तीति शेषः । चकारोऽवधारणार्थ इहेत्यानन्दगिरिः । ईश्वरे भूतानां नैव स्थितिरिति ईश्वरस्य याथात्म्यम् । तदाह-पश्येति । मे मम वासुदेवस्य, ऐश्वरम् ईश्वरस्य इमम्, योगं युक्तिं घटनम्
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अस्य ज्ञानाख्यधर्मस्य स्वरूपे अश्रद्दधानाः श्रद्धारहिताः । यद्वा धर्मस्येति कर्मणि षष्ठी । इमं धर्ममश्रद्दधाना आस्तिक्येनास्वीकुर्वन्तः मामप्राप्य मृत्युरूपे मृत्युयुक्ते वा संसारमार्गे निवर्तन्ते नितरां वर्तन्ते तत्रैव परिभ्रमन्ति अहो आश्चर्यमित्यर्थः ।  
+तदेवमुपदेक्ष्यमाणस्य ज्ञानस्यान्वयव्यतिरेकमुक्तेन स्तुत्यार्जुनमभिमुखीकृत्य संप्रत्यद्वैतब्रह्मज्ञानमुपदिदिक्षुः प्रथमं दैवनरपशुमिथ्यात्वमुपपादयति सार्धेन—
 </details>
 </details>
 
@@ -456,6 +509,27 @@ Persons having no faith in this Dharma, O harasser of thy foes, without reaching
 <details><summary>Subba Rau</summary>
 
 Those that are without faith in this knowledge relating to Dharma (the supporter, the Lord), O slayer of foes, do not come to Me and only remain fixed in the path of birth and death.
+
+V. Without faith: having no belief that the knowledge inculcated here surely leads to the achievement of the highest purpose of man. (3.)
+
+A. By the term Pratyakshâvagama the direct realisation of Brahman is referred to. And by the term Dharmya the true knowledge of the Lord by means of the Sastras is conveyed. The latter is the step leading to the former. It is this knowledge that has been promised and extolled. The neglect of it has been condemned. This has been divided into Gnana and Vignana. Of these Gnana is expounded here below (4 to 15).
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+अश्रद्दधानाः पुरुषा धर्मस्यास्य परन्तप । अप्राप्य मां निवर्तन्ते मृत्युसंसारवर्त्मनि इत्यत्र अस्य वक्ष्यमाणस्य ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+उक्तज्ञानस्यातिसुकरत्वे न कोऽपि संसारी स्यात् ? इत्यत उच्यते– अश्रद्दधाना इति ॥ अस्य उपदिश्यमानस्य धर्मस्य जीवोद्धारकत्वेन धर्मशब्दार्थस्य ज्ञानस्य । ‘न लोक’ इति निषेधः कारकषष्ठीविषय इति, नेह सम्बन्धसामान्यषष्ठीविषये प्रवर्तते । अत एव ‘ब्राह्मणस्य कुर्वन्’ ‘नरकस्य जिष्णुः’ इत्यादिप्रयोगः । अश्रद्दधाना अविश्वसन्त इमं धर्ममास्तिक्येन अस्वीकुर्वन्त इत्यर्थः । धर्मस्य स्वरूपे फले च श्रद्धारहिता इत्यपि केचित् । मामप्राप्य मृत्युसंसारवर्त्मनि मृत्युरूपसंसारमार्गे निवर्तन्ते नितरां वर्तन्ते । अप्राप्य मां निवर्तन्ते । न तूर्ध्वं गच्छन्ति । निवर्तमानाश्च न क्वापि जोषमासते । किन्तु ‘मृत्यु...’ इत्युक्तसंसारमार्गे परिभ्रमन्तीत्यपि आहुः । तस्माज् ज्ञानं श्रद्धेयमिति विभावितमिति
+
+॥ ३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अस्य भगवदपरोक्षाख्यस्य धर्मस्य स्वरूपे साधने फले च शास्त्रप्रतिपादितेऽपि अश्रद्दधानाः वेदविरोधिकुतर्कदूषितान्तःकरणतया प्रामाण्यममन्यमानाः पापकारिणोऽसुरसम्पदमारूढाः स्वमतिकल्पितोपायेन विद्यमाना अपि शास्त्रविहितोपायाभावात् अप्राप्य मां मत्प्राप्त्युपायमलब्ध्वा, मृत्युयुक्ते संसारवर्त्मनि निवर्तन्ते निश्चयेन वर्तन्ते। सदा जननमरणवतीषु क्रिमिकीटादियोनिष्वेव भ्रमन्तीत्यर्थः। तदेवं वक्रगत्या प्रतिज्ञातं साधारणैश्वर्यज्ञानं स्तुत्वा श्रोतारमभिमुखीकृत्य तदेवाह - मयेत्यादिना॥
 </details>
 </details>
 
@@ -494,21 +568,12 @@ Those that are without faith in this knowledge relating to Dharma (the supporter
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥9.3॥ अस्य ज्ञानस्य मध्ये धर्मस्य भजनलक्षणस्य; पाठान्तरे तु धर्मस्य
-तत्सहितज्ञानस्य वा श्रद्धारहिताः पुरुषा ये ते मां पुरुषोत्तममप्राप्य
-मृत्युरूपे संसारे नितरां वर्तन्ते।
+॥9.3॥ अस्य ज्ञानस्य मध्ये धर्मस्य भजनलक्षणस्य; पाठान्तरे तु धर्मस्य तत्सहितज्ञानस्य वा श्रद्धारहिताः पुरुषा ये ते मां पुरुषोत्तममप्राप्य मृत्युरूपे संसारे नितरां वर्तन्ते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥9.3॥ एवं पूर्वंते प्रवक्ष्यामि \[9।1\] इत्यनेन श्रद्दधानाय तुभ्यं
-कथयामीति प्रतिज्ञाय एतदश्रद्दधानाः संसारं प्राप्नुवन्तीति
-कथनेनैतस्योत्तमत्वं प्रतिपादयति -- अश्रद्दधाना इति। हे परन्तप
-मत्प्रसादात्मकोत्कृष्टतपोयुक्त इदं ज्ञानं मद्वाक्यरूपमश्रद्दधानाः
-पुरुषाः योगज्ञा अपि अस्य धर्मस्य फलरूपं मां अप्राप्य मृत्युयुक्ते
-संसारमार्गे निवर्तन्ते परिभ्रमन्ति जायस्व म्रियस्व \[छां.उ.5।10।8\] इति
-तृतीयमार्गाभिनिविष्टा भवन्तीत्यर्थः। अश्रद्दधानाः इति कथनेन
-श्रद्धामात्रेणापि संसाराभावो व्यञ्जितः।
+॥9.3॥ एवं पूर्वंते प्रवक्ष्यामि \[9।1\] इत्यनेन श्रद्दधानाय तुभ्यं कथयामीति प्रतिज्ञाय एतदश्रद्दधानाः संसारं प्राप्नुवन्तीति कथनेनैतस्योत्तमत्वं प्रतिपादयति -- अश्रद्दधाना इति। हे परन्तप मत्प्रसादात्मकोत्कृष्टतपोयुक्त इदं ज्ञानं मद्वाक्यरूपमश्रद्दधानाः पुरुषाः योगज्ञा अपि अस्य धर्मस्य फलरूपं मां अप्राप्य मृत्युयुक्ते संसारमार्गे निवर्तन्ते परिभ्रमन्ति जायस्व म्रियस्व \[छां.उ.5।10।8\] इति तृतीयमार्गाभिनिविष्टा भवन्तीत्यर्थः। अश्रद्दधानाः इति कथनेन श्रद्धामात्रेणापि संसाराभावो व्यञ्जितः।
 </details>
 </details>
 
@@ -518,11 +583,52 @@ Those that are without faith in this knowledge relating to Dharma (the supporter
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥9.3॥ नन्वेवमस्वातिसुकरत्वे के नाम संसारिणः स्युस्तत्राह **--
-अश्रद्दधाना इति।** अस्य भक्तिलक्षणज्ञानसहितस्य धर्मस्येति कर्मणिषष्ठ्यौ।
-इमं धर्ममश्रद्दधाना आस्तिक्येनास्वीकुर्वन्तः; उपायान्तरेण मत्प्राप्तये
-कृतप्रयत्ना अपि मामप्राप्य मृत्युयुक्ते संसारवर्त्मनि निवर्तन्ते।
-मृत्युव्याप्ते संसारमार्गे परिभ्रमन्तीत्यर्थः।
+॥9.3॥ नन्वेवमस्वातिसुकरत्वे के नाम संसारिणः स्युस्तत्राह **-- अश्रद्दधाना इति।** अस्य भक्तिलक्षणज्ञानसहितस्य धर्मस्येति कर्मणिषष्ठ्यौ। इमं धर्ममश्रद्दधाना आस्तिक्येनास्वीकुर्वन्तः; उपायान्तरेण मत्प्राप्तये कृतप्रयत्ना अपि मामप्राप्य मृत्युयुक्ते संसारवर्त्मनि निवर्तन्ते। मृत्युव्याप्ते संसारमार्गे परिभ्रमन्तीत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/09_rAja-vidyA-rAja-guhy/03_ashraddadhAnAH_pu.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+नन्व् एवम् अस्यातिसुख-करत्वे सति को नाम संसारी स्यात् । तत्राह अश्रद्दधाना इति । अस्येति कर्मणि षष्ठी आर्षी । इमं धर्मम् अश्रद्दधानाः शास्त्र-वाक्यैः प्रतिपादितं भक्तेः सर्वोत्कर्षं स्तुत्य्-अर्थ-वादम् एव मन्यमाना आस्तिक्येन न स्वीकुर्वन्ति ये, त उपायान्तरैर् मत्-प्राप्तये कृत-प्रयत्ना अपि माम् अप्राप्य मृत्यु-व्याप्ते संसार-वर्त्मनि नितराम् अतिशयेन वर्तन्ते ॥३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+नन्व् एवं सुकरे धर्मे स्थिते न को ऽपि संसारेद् इति चेत् तत्राह अश्रद्दधाना इति । धर्मस्येति कर्मणि षष्ठी । इमं मद्-भक्ति-लक्षणं धर्मम् श्रुत्य्-आदि-प्रसिद्ध-प्रभावम् अप्य् अश्रद्दधाना दृढ-विश्वासेन तम् अगृह्णतः स्तुति-मात्रम् एवैतद् इति ये मन्यन्ते, ते मत्-प्राप्तये साधनान्तराण्य् अनुतिष्ठन्तो ऽपि भक्त्य्-अवहेलनान् माम् अप्राप्य मृत्यु-युक्ते संसार-वर्त्मनि नितराम् वर्तन्ते ॥३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/09_rAja-vidyA-rAja-guhy/03_ashraddadhAnAH_pu.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+ननु यदीदं परमश्रेयःसाधनत्वेन सुकरत्वेन च सर्वोत्कृष्टं चेत्तर्हि सर्वेऽपीदमेवानुष्ठाय कुतो न मुच्यन्ते, किमर्थं संसारिणो भवन्तीति चेत्तत्राह-अश्रद्दधाना इति । अस्य भक्तिसहितज्ञानलक्षणस्य परमधर्मस्येति कर्मणि षष्ठी, इमं धर्ममश्रद्दधानाः पुरुषाः पापबाहुल्येन दूषितान्तःकरणतया लघुत्वेन मन्यमाना मोक्षार्थमुपायान्तरेण कथंचिद्यतमाना अपि मद्वाक्ये विश्वासाभावान्मद्विमुखाः सन्तो मामप्राप्य मृत्युसंसारवर्त्मनि मृत्युयुक्ते संसारवर्त्मनि जन्ममरणात्मकस्य संसारस्य वर्त्मनि मार्गे मद्भक्तिहीने केवलकर्मादौ साधने निवर्तन्ते नितरां वर्तन्ते, सर्वदा परिभ्रमन्तीत्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(अश्रद्दधानाः पुरुषा धर्मस्यास्य परन्तप । अप्राप्य मां निर्वर्तन्ते मृत्युसंसारवर्त्मनि ॥ )
+
+अश्रद्दधेति । अश्रद्दधानाः पुरुषा धर्मस्यास्य वक्ष्यमाणस्य ज्ञानरूपस्य ते माम् अप्राप्य निवर्तन्ते मृत्युग्रस्ते संसारवर्त्मनि ॥ ३ ॥
+
+इदानीं तत्ज्ञानं कथयति ---
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एतादृशं सुलभसाध्यमपि ज्ञानं जना न शृण्वन्ति किलेति शोकादाह भगवान् । हे परन्तप अर्जुन अस्य धर्मस्य उक्तस्य परमधर्मस्य विषये अश्रद्दधाना श्रद्धाविरहिताः पुरुषाः जनाः मां परमात्मानं अप्राप्य अनवाप्य मृत्युसंसारवर्त्मनि मृत्युयुक्ते संसारमार्गे निवर्तन्ते पुनःपुनरावर्तन्ते नहि अपुनरावृत्तिं लभन्ते । हन्त जगद्व्यापके जगदाशिवैक्यसुखमलभमानाः मृत्युवशं गच्छन्ति । इहपरदुःखभागिनो भवन्ति तादृशो ज्ञानहीनाः पशुजीवाः ॥ ३ ॥
+</details>
 
 </details>
 
@@ -538,8 +644,7 @@ Those that are without faith in this knowledge relating to Dharma (the supporter
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.3 O destroyer of foes, persons who are regardless of this Dharma
-(knowledge of the Self) certainly go round and round, without reaching Me, along the path of transmigration which is fraught with death.
+9.3 O destroyer of foes, persons who are regardless of this Dharma (knowledge of the Self) certainly go round and round, without reaching Me, along the path of transmigration which is fraught with death.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -549,8 +654,7 @@ Those that are without faith in this knowledge relating to Dharma (the supporter
 
 <details><summary>शङ्करनारायणः</summary>
 
-9.3. O scorcher of foes ! Having no faith in this Dharma, persons do not attain Me and remain eternally in the circuit of mundane existence,
-wrought with death.
+9.3. O scorcher of foes ! Having no faith in this Dharma, persons do not attain Me and remain eternally in the circuit of mundane existence, wrought with death.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -560,20 +664,55 @@ wrought with death.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-9.3 अश्रद्दधानाः without faith; पुरुषाः men; धर्मस्य of duty; अस्य of this; परन्तप O scorcher of foes; अप्राप्य without attaining; माम् Me;
-निवर्तन्ते return; मृत्युसंसारवर्त्मनि in the path of this world of death.Commentary Arjuna asks; O Lord; why do people not attempt to attain this knowledge of the Self when it can be easily attained; when it is the highest of all things; and when it gives the greatest benefits All should certainly attain this knowledge. The Lord replies; O My beloved disciple; people have no faith in this Dhrama or knowledge and so return to the path of this world of death. Even if they strive with the help of the means of their own imagination they cannot attain Me as they are not endowed with the right means prescribed by the scriptures.Dharma means law; religion; knowledge of the Self.This faith is not mere intellectual belief in certain dogmas or principles. It is not merely belief in the statement of another. It is unshakable firm inner conviction that the knowledge of the Self alone can give one supreme peace; immortality and eternal bliss. It was this strong and unflinching faith of Sri Sankara that goaded him to leave his mother and take shelter under the kind protection of his Guru Sri Govindapada for attaining this knowledge which is the supreme purifier; intuitional;
-accordig to righteousness; very easy to perform; and imperishable. It was the strong faith of Lord Buddha that induced him to have that iron determination which he expressed in these words; I will not budge an inch from my seat till I get illumination. Faith goes hand in hand with fiery determination.The Lord has eulogies the knowledge of the Self in the first two verses by the positive method (Vidhi Mukhastuti). He has extolled it in the third verse by the negative method (Nishedha Mukhastuti). The benefits of obtaining knowledge of the Self are described in the first and the second verses. This is Vidhi Mukhastuti.
-The disastrous effects that result from not obtaining the knowledge of the Self are described in the third verse. This is Nishedha Mukhastuti.The greedy; lustful and sinful persons who are the followers of the philosophy of the flesh; who lead the life of the demons; who worship the body taking it to be the Self; and who have no faith in the knowledge of the Self; do not reach Me. They do not even possess an iota of devotion which is also one of the paths that lead men to Me. They remain in the path of the world of death which leads to hell and the lower births of animals; worms; etc.
+9.3 अश्रद्दधानाः without faith; पुरुषाः men; धर्मस्य of duty; अस्य of this; परन्तप O scorcher of foes; अप्राप्य without attaining; माम् Me; निवर्तन्ते return; मृत्युसंसारवर्त्मनि in the path of this world of death.Commentary Arjuna asks; O Lord; why do people not attempt to attain this knowledge of the Self when it can be easily attained; when it is the highest of all things; and when it gives the greatest benefits All should certainly attain this knowledge. The Lord replies; O My beloved disciple; people have no faith in this Dhrama or knowledge and so return to the path of this world of death. Even if they strive with the help of the means of their own imagination they cannot attain Me as they are not endowed with the right means prescribed by the scriptures.Dharma means law; religion; knowledge of the Self.This faith is not mere intellectual belief in certain dogmas or principles. It is not merely belief in the statement of another. It is unshakable firm inner conviction that the knowledge of the Self alone can give one supreme peace; immortality and eternal bliss. It was this strong and unflinching faith of Sri Sankara that goaded him to leave his mother and take shelter under the kind protection of his Guru Sri Govindapada for attaining this knowledge which is the supreme purifier; intuitional; accordig to righteousness; very easy to perform; and imperishable. It was the strong faith of Lord Buddha that induced him to have that iron determination which he expressed in these words; I will not budge an inch from my seat till I get illumination. Faith goes hand in hand with fiery determination.The Lord has eulogies the knowledge of the Self in the first two verses by the positive method (Vidhi Mukhastuti). He has extolled it in the third verse by the negative method (Nishedha Mukhastuti). The benefits of obtaining knowledge of the Self are described in the first and the second verses. This is Vidhi Mukhastuti. The disastrous effects that result from not obtaining the knowledge of the Self are described in the third verse. This is Nishedha Mukhastuti.The greedy; lustful and sinful persons who are the followers of the philosophy of the flesh; who lead the life of the demons; who worship the body taking it to be the Self; and who have no faith in the knowledge of the Self; do not reach Me. They do not even possess an iota of devotion which is also one of the paths that lead men to Me. They remain in the path of the world of death which leads to hell and the lower births of animals; worms; etc.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Persons wanting in faith in this teaching, O scorcher of foes, return to the path of this mortal world without attaining Me.
+
+If this were so very easy to attain, who would be subject to transmigration? It is being answered: Persons etc. Persons who are wanting in faith in this teaching, who do not accept it with faith, though they may have tried to attain Me by other means—they without attaining Me return to the path of this mortal world, i.e., they go round and round in this world where death stalks freely.
 </details>
 
 <details><summary>Telang</summary>
 
 O terror of your foes! those men who have no faith in this holy doctrine, return to the path of this mortal world, without attaining to me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Those persons, O chastiser of foes, who have no faith in this sacred doctrine, not attaining to me, return to the path of this world that is subject to destruction.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Persons without Shraddhâ for this Dharma, return, O scorcher of foes, without attaining Me, to the path of re-birth fraught with death.
+
+> *Note:* Without... Dharma: Who have no faith in this knowledge of the Self, regarding the physical body itself as the Self.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+They that receive not this, failing in faith  
+To grasp the greater wisdom, reach not Me,  
+Destroyer of thy foes! They sink anew  
+Into the realm of Flesh, where all things change!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Men without faith in this knowledge, \*[^196] 0
+
+[^196]: "Darmah,"
+
+Parantapa, not reaching Me, return to the paths of this world of death.(3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Men without faith in this knowledge, O Parantapa, not reaching Me, return to the paths of this world of death. (3)
+
+**अश्रद्दधानाः** unbelieving; **पुरुषाः** men; **घर्मस्य** of duty; **अस्य** (of) this; **परंतप**O Parantapa; **अप्राप्य** not having obtained; **मां** me; **निवर्तंते** return; **मृत्युसंसारवर्त्मनि = मृत्योः** **संसारस्य च वर्त्मनि** of death, (of) world, and, in the path.
 </details>
 </details>
 
@@ -584,81 +723,33 @@ O terror of your foes! those men who have no faith in this holy doctrine, return
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।9.3।। हे परंतप! इस धर्मकी महिमापर श्रद्धा न रखनेवाले मनुष्य मेरे
-प्राप्त न होकर मृत्युरूप संसारके मार्गमें लौटते रहते हैं अर्थात् बार-बार
-जन्मते-मरते रहते हैं।
+॥9.3॥ हे परंतप! इस धर्मकी महिमापर श्रद्धा न रखनेवाले मनुष्य मेरे प्राप्त न होकर मृत्युरूप संसारके मार्गमें लौटते रहते हैं अर्थात् बार-बार जन्मते-मरते रहते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।9.3।।***व्याख्या--*'अश्रद्दधानाः पुरुषा धर्मस्यास्य (टिप्पणी प₀ 486)
-परंतप'**--धर्म दो तरहका होता है--स्वधर्म और परधर्म। मनुष्यका जो अपना
-स्वतःसिद्ध स्वरूप है, वह उसके लिये स्वधर्म है और प्रकृति तथा प्रकृतिका
-कार्यमात्र उसके लिये परधर्म है--'**संसारधर्मैरविमुह्यमानः'**(श्रीमद्भा0
-11। 2। 49)। पीछेके दो श्लोकोंमें भगवान्ने जिस विज्ञानसहित ज्ञानको कहनेकी
-प्रतिज्ञा की और राजविद्या आदि आठ विशेषण देकर जिसका बड़ा माहात्म्य बताया,
-उसीको यहाँ 'धर्म' कहा गया है। इस धर्मके माहात्म्यपर श्रद्धा न रखनेवाले
-अर्थात् उत्पत्ति-विनाशशील पदार्थोंको सच्चा मानकर उन्हींमें रचे-पचे
-रहनेवाले मनुष्योंको यहाँ '**अश्रद्दधानाः'** कहा गया है। यह एक बड़े
-आश्चर्यकी बात है कि मनुष्य अपने शरीरको, कुटुम्बको, धन-सम्पत्ति-वैभवको
-निःसन्देह-रूपसे उत्पत्ति-विनाशशील और प्रतिक्षण परिवर्तनशील जानते हुए भी
-उनपर विश्वास करते हैं, श्रद्धा करते हैं, उनका आश्रय लेते हैं। वे ऐसा
-विचार नहीं करते कि इन शरीरादिके साथ हम कितने दिन रहेंगे और ये हमारे साथ
-कितने दिन रहेंगे श्रद्धा तो स्वधर्मपर होनी चाहिये थी, पर वह हो गयी
-परधर्मपर
+॥9.3॥***व्याख्या--*'अश्रद्दधानाः पुरुषा धर्मस्यास्य (टिप्पणी प॰ 486) परंतप'**--धर्म दो तरहका होता है--स्वधर्म और परधर्म। मनुष्यका जो अपना स्वतःसिद्ध स्वरूप है, वह उसके लिये स्वधर्म है और प्रकृति तथा प्रकृतिका कार्यमात्र उसके लिये परधर्म है--'**संसारधर्मैरविमुह्यमानः'**(श्रीमद्भा॰ 11। 2। 49)। पीछेके दो श्लोकोंमें भगवान्ने जिस विज्ञानसहित ज्ञानको कहनेकी प्रतिज्ञा की और राजविद्या आदि आठ विशेषण देकर जिसका बड़ा माहात्म्य बताया, उसीको यहाँ 'धर्म' कहा गया है। इस धर्मके माहात्म्यपर श्रद्धा न रखनेवाले अर्थात् उत्पत्ति-विनाशशील पदार्थोंको सच्चा मानकर उन्हींमें रचे-पचे रहनेवाले मनुष्योंको यहाँ '**अश्रद्दधानाः'** कहा गया है। यह एक बड़े आश्चर्यकी बात है कि मनुष्य अपने शरीरको, कुटुम्बको, धन-सम्पत्ति-वैभवको निःसन्देह-रूपसे उत्पत्ति-विनाशशील और प्रतिक्षण परिवर्तनशील जानते हुए भी उनपर विश्वास करते हैं, श्रद्धा करते हैं, उनका आश्रय लेते हैं। वे ऐसा विचार नहीं करते कि इन शरीरादिके साथ हम कितने दिन रहेंगे और ये हमारे साथ कितने दिन रहेंगे श्रद्धा तो स्वधर्मपर होनी चाहिये थी, पर वह हो गयी परधर्मपर
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।9.3।। नित्यसिद्ध आत्मा का अनादर करके जीने वाले लोग निश्चय ही
-नित्यस्वरूप मुझे प्राप्त न होकर संसार को लौटते हैं। बहिर्मुखी प्रवृत्ति
-के लोग सदैव विषयों का ही चिन्तन करके अपनी बौद्धिक क्षमता; मानसिक शक्ति
-और शारीरिक बल का अपव्यय करते हैं। विषयभोग के नित्य नवीन साधन खोजने में
-लगे हुए ये लोग मृत्युरूपी संसार में ही भ्रमण करते रहते हैं। जब मनुष्य
-विषयों का चिन्तन करके उन्हें प्राप्त करने का प्रयत्न करता है तब उसे भोग
-प्राप्त तो हो जाते हैं; परन्तु वे सब अनित्य होने के कारण उनका अन्तिम
-परिणाम दुख ही होता है। और विडम्बना यह है कि वह फिर भी उनमें ही और अधिक
-आसक्त हो जाता है परमात्मा की अपरा प्रकृति का वह पूजक बन जाता है। कितना
-ही विशाल समुद्र क्यों न हो; उसमें से किसी भी स्थान से लिया गया प्रत्येक
-बूँद स्वाद में खारा ही होता है। इसी प्रकार; विषय प्रेम के पीछे हमारा कोई
-भी उद्देश्य क्यों न हो; एक बार विषयलोलुप हो जाने पर हम निश्चय ही दुख के
-खारे अश्रु पीने को बाध्य हो जाते हैं; क्योंकि अनित्यता; नश्वरता तो हमारे
-प्रेम के विषय का स्वरूप ही है। नामरूपमय यह जगत् परिच्छिन्न और नित्य
-परिवर्तनशील है। यहाँ प्रतिक्षण प्रत्येक वस्तु परिवर्तन की प्रक्रिया से
-गुजर रही है; और प्रत्येक परिवर्तन वस्तु की पूर्व स्थिति की मृत्यु है। इस
-प्रकार; यहाँ भगवान् द्वारा प्रयुक्त मृत्यु शब्द को उसके व्यापक अर्थ में
-ग्रहण करना चाहिए। संक्षेप में; विषयलोलुप लोग सदैव दुखपूर्ण मृत्युलोक को
-प्राप्त होते हैं। यद्यपि वेदान्तशास्त्र में श्रद्धा शब्द गुरुदेव
-रवीन्द्रनाथ टैगोर के आशय को भी सूचित करता है; तथापि यह श्रद्धा भावुकता
-के कोहरे पर निर्मित नहीं; वरन् सिद्धांत की युक्तियुक्तता के ज्ञान के
-स्थित प्रकाश पर स्थिर है। श्रीशंकराचार्य श्रद्धा की परिभाषा इस प्रकार
-देते हैं; शास्त्र और आचार्य के उपदेश को सत्यबुद्धि से ग्रहण करना श्रद्धा
-है जिसके द्वारा परमार्थ सत्य वस्तु की प्राप्ति होती है। श्रद्धा वह दृढ़
-विश्वास है; जो हमें मन और बुद्धि से परे तत्त्व की ऊँचाई तक उठाता है; और
-र्मत्यपरिच्छिन्न जीव से अमृत स्वरूप अनन्त सत्य के गढ़ने में सहायक होता
-है। किसी वस्तु का धर्म वह कुछ होता है; जिसके बिना उस वस्तु का उस रूप में
-अस्तित्व ही सिद्ध नहीं हो सकता; जैसे अग्नि की उष्णता; बर्फ की शीतलता और
-सूर्य का प्रकाश। जिन लोगों को अपने दिव्य आत्मस्वरूप के अस्तित्व में
-श्रद्धा नहीं होती वे अपनी भावनाओं के कूजन; बुद्धि के गर्जन और देह की
-फुंकारों द्वारा बड़ी सरलता से आनन्दस्वरूप से अपहरण कर लिये जाते हैं। वे
-विकास की सीढ़ी से नीचे गिर कर द्विपाद पशुओं के समान जीवन जीते हैं। जैसे
-कोई विक्षिप्त (पागल) राजा अपने आप को भूलकर अपनी राजप्रतिष्ठा को धूल में
-मिला देता है; और फिर एक निराश्रित व्रात्य (आवारा) पुरुष के समान व्यवहार
-करता हुआ गलियों मे नग्नावस्था में घूम्ाता रहता है; वैसे ही यह जीव
-अज्ञानवश अपने आत्मस्वरूप की गरिमा को भूलकर विषयोपभोगांे की खुली नालियों
-में सुख को खोजता हुआ ऐसे घूमता है; मानो वह किसी नाली में रेंगने वाले
-काड़े से भी निकृष्ट हो। सरलता का आभास लिये हुए; यह श्लोक वास्तव में
-अत्यन्त सारगर्भित है। अत्यन्त स्पष्ट शब्दों में ज्ञान के मार्ग का अज्ञान
-के मार्ग से भेद दर्शाकर; भगवान् श्रीकृष्ण अर्जुन की बुद्धि में
-ज्ञानमार्ग की उपादेयता को बैठा देते हैं। ज्ञानमार्ग अक्षर पुरुष की
-स्वानुभूति का मार्ग है। अब भगवान् श्रीकृष्ण ज्ञान का उपदेश देना प्रारम्भ
-करते हैं --
+॥9.3॥ नित्यसिद्ध आत्मा का अनादर करके जीने वाले लोग निश्चय ही नित्यस्वरूप मुझे प्राप्त न होकर संसार को लौटते हैं। बहिर्मुखी प्रवृत्ति के लोग सदैव विषयों का ही चिन्तन करके अपनी बौद्धिक क्षमता; मानसिक शक्ति और शारीरिक बल का अपव्यय करते हैं। विषयभोग के नित्य नवीन साधन खोजने में लगे हुए ये लोग मृत्युरूपी संसार में ही भ्रमण करते रहते हैं। जब मनुष्य विषयों का चिन्तन करके उन्हें प्राप्त करने का प्रयत्न करता है तब उसे भोग प्राप्त तो हो जाते हैं; परन्तु वे सब अनित्य होने के कारण उनका अन्तिम परिणाम दुख ही होता है। और विडम्बना यह है कि वह फिर भी उनमें ही और अधिक आसक्त हो जाता है परमात्मा की अपरा प्रकृति का वह पूजक बन जाता है। कितना ही विशाल समुद्र क्यों न हो; उसमें से किसी भी स्थान से लिया गया प्रत्येक बूँद स्वाद में खारा ही होता है। इसी प्रकार; विषय प्रेम के पीछे हमारा कोई भी उद्देश्य क्यों न हो; एक बार विषयलोलुप हो जाने पर हम निश्चय ही दुख के खारे अश्रु पीने को बाध्य हो जाते हैं; क्योंकि अनित्यता; नश्वरता तो हमारे प्रेम के विषय का स्वरूप ही है। नामरूपमय यह जगत् परिच्छिन्न और नित्य परिवर्तनशील है। यहाँ प्रतिक्षण प्रत्येक वस्तु परिवर्तन की प्रक्रिया से गुजर रही है; और प्रत्येक परिवर्तन वस्तु की पूर्व स्थिति की मृत्यु है। इस प्रकार; यहाँ भगवान् द्वारा प्रयुक्त मृत्यु शब्द को उसके व्यापक अर्थ में ग्रहण करना चाहिए। संक्षेप में; विषयलोलुप लोग सदैव दुखपूर्ण मृत्युलोक को प्राप्त होते हैं। यद्यपि वेदान्तशास्त्र में श्रद्धा शब्द गुरुदेव रवीन्द्रनाथ टैगोर के आशय को भी सूचित करता है; तथापि यह श्रद्धा भावुकता के कोहरे पर निर्मित नहीं; वरन् सिद्धांत की युक्तियुक्तता के ज्ञान के स्थित प्रकाश पर स्थिर है। श्रीशंकराचार्य श्रद्धा की परिभाषा इस प्रकार देते हैं; शास्त्र और आचार्य के उपदेश को सत्यबुद्धि से ग्रहण करना श्रद्धा है जिसके द्वारा परमार्थ सत्य वस्तु की प्राप्ति होती है। श्रद्धा वह दृढ़ विश्वास है; जो हमें मन और बुद्धि से परे तत्त्व की ऊँचाई तक उठाता है; और र्मत्यपरिच्छिन्न जीव से अमृत स्वरूप अनन्त सत्य के गढ़ने में सहायक होता है। किसी वस्तु का धर्म वह कुछ होता है; जिसके बिना उस वस्तु का उस रूप में अस्तित्व ही सिद्ध नहीं हो सकता; जैसे अग्नि की उष्णता; बर्फ की शीतलता और सूर्य का प्रकाश। जिन लोगों को अपने दिव्य आत्मस्वरूप के अस्तित्व में श्रद्धा नहीं होती वे अपनी भावनाओं के कूजन; बुद्धि के गर्जन और देह की फुंकारों द्वारा बड़ी सरलता से आनन्दस्वरूप से अपहरण कर लिये जाते हैं। वे विकास की सीढ़ी से नीचे गिर कर द्विपाद पशुओं के समान जीवन जीते हैं। जैसे कोई विक्षिप्त (पागल) राजा अपने आप को भूलकर अपनी राजप्रतिष्ठा को धूल में मिला देता है; और फिर एक निराश्रित व्रात्य (आवारा) पुरुष के समान व्यवहार करता हुआ गलियों मे नग्नावस्था में घूम्ाता रहता है; वैसे ही यह जीव अज्ञानवश अपने आत्मस्वरूप की गरिमा को भूलकर विषयोपभोगांे की खुली नालियों में सुख को खोजता हुआ ऐसे घूमता है; मानो वह किसी नाली में रेंगने वाले काड़े से भी निकृष्ट हो। सरलता का आभास लिये हुए; यह श्लोक वास्तव में अत्यन्त सारगर्भित है। अत्यन्त स्पष्ट शब्दों में ज्ञान के मार्ग का अज्ञान के मार्ग से भेद दर्शाकर; भगवान् श्रीकृष्ण अर्जुन की बुद्धि में ज्ञानमार्ग की उपादेयता को बैठा देते हैं। ज्ञानमार्ग अक्षर पुरुष की स्वानुभूति का मार्ग है। अब भगवान् श्रीकृष्ण ज्ञान का उपदेश देना प्रारम्भ करते हैं --
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।9.3।। हे परन्तप ! इस धर्म में श्रद्धारहित पुरुष मुझे प्राप्त न होकर
-मृत्युरूपी संसार में रहते हैं (भ्रमण करते हैं)।।
+॥9.3॥ हे परन्तप ! इस धर्म में श्रद्धारहित पुरुष मुझे प्राप्त न होकर मृत्युरूपी संसार में रहते हैं (भ्रमण करते हैं)॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे परंतप! इस उपर्युक्त धर्ममें श्रद्धारहित पुरुष[८] मुझको न प्राप्त होकर मृत्युरूप संसारचक्रमें भ्रमण करते रहते हैं॥३॥  
+सम्बन्ध—पूर्वश्लोकमें भगवान्ने जिस विज्ञानसहित ज्ञानका उपदेश करनेकी प्रतिज्ञा की थी तथा जिसका माहात्म्य वर्णन किया था, अब उसका आरम्भ करते हुए वे सबसे पहले प्रभावके साथ अपने निराकारस्वरूपके तत्त्वका वर्णन करते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥9.3॥ हे परन्तप, इस धर्म में जिन पुरुषों की श्रद्धा नहीं होती, वे मुझे प्राप्त न कर, बार बार इस मृत्यु संसार में जन्म लेते हैं ।
 </details>
 </details>
 

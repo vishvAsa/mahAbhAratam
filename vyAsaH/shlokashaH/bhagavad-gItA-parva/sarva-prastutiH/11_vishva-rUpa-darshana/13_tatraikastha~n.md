@@ -16,7 +16,7 @@ title = "13 तत्रैकस्थञ्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/13_tatraikastha~n.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 तत्रैकस्थं जगत्कृत्स्नं प्रविभक्तमनेकधा।  
 अपश्यद्देवदेवस्य शरीरे पाण्डवस्तदा॥11.13॥
@@ -48,14 +48,10 @@ title = "13 तत्रैकस्थञ्"
 **एकस्थम्** एक-देश-स्थं **पाण्डवः** भगवत्-प्रसाद-लब्ध-तद्-दर्शनानुगुण-दिव्य-चक्षुर् **अपश्यत्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-'There', in that unie and divine body of the God of gods - infinite in length and breadth, with innumerable hands, stomachs, faces and eyes, of immeasurable splendour, eipped with innumerable divine weapons, adorned with innumerable divine ornaments appropriate to itself and with divine garlands and raiments, fragrant with celestial perfumes and full of wonders , there Arjuna beheld with the appropriate divine eyes granted by the grace of the Lord, the 'entire universe' consisting of Prakrti (material Nature) and the selves, all remaining in 'one single spot,' namely, at one single point. He beheld 'the whole universe' with all its sub-divisions, differentiated into varied and wonderful classes of experiencing beings like Brahma, gods, animals, men, immovables etc., and the places, objects and means of experiences such as earth, ether, Rasatala, Atala, Vitala, Sutala etc. He beheld thus the entire universe as depicted in such texts as those starting with 'I am the origin of all; from Me proceed everything' (10.8),
-'Indeed I shall tell you, O Arjuna, My glorious self-manifestations'
-(10.9), 'I am the Self, O Arjuna, dwelling in the hearts of all beings'
-(10.20), and 'Of Adityas, I am Visnu' (10.21), and ending with 'Nothing that moves or does not move exists without Me' (10.39), and 'I remain,
-with a single fraction of Myself sustaining this whole universe'
-(10.42).
+'There', in that unie and divine body of the God of gods - infinite in length and breadth, with innumerable hands, stomachs, faces and eyes, of immeasurable splendour, eipped with innumerable divine weapons, adorned with innumerable divine ornaments appropriate to itself and with divine garlands and raiments, fragrant with celestial perfumes and full of wonders , there Arjuna beheld with the appropriate divine eyes granted by the grace of the Lord, the 'entire universe' consisting of Prakrti (material Nature) and the selves, all remaining in 'one single spot,' namely, at one single point. He beheld 'the whole universe' with all its sub-divisions, differentiated into varied and wonderful classes of experiencing beings like Brahma, gods, animals, men, immovables etc., and the places, objects and means of experiences such as earth, ether, Rasatala, Atala, Vitala, Sutala etc. He beheld thus the entire universe as depicted in such texts as those starting with 'I am the origin of all; from Me proceed everything' (10.8), 'Indeed I shall tell you, O Arjuna, My glorious self-manifestations' (10.9), 'I am the Self, O Arjuna, dwelling in the hearts of all beings' (10.20), and 'Of Adityas, I am Visnu' (10.21), and ending with 'Nothing that moves or does not move exists without Me' (10.39), and 'I remain, with a single fraction of Myself sustaining this whole universe' (10.42).
 </details>
 </details>
 </details>
@@ -68,6 +64,20 @@ with a single fraction of Myself sustaining this whole universe'
 <details><summary>Govindacharya</summary>
 
 Then did Arjuna see there, lying in a spot of the body of the Deva of the Devas, all the Kosmos, divided out in various ways.
+
+In that Divine body of the Deva of the Devas, infinitely long and infinitely broad; of many hands and of many trunks; of many faces and of many eyes; of unlimited effulgence; of countless celestial weapons; of appropriate countless celestial embellishments; of divine garlands and of raiments; redolent with heavenly odours; and teeming with infinite marvels; Arjuna discovered lying in a spot, all the Universe in its multifarious wonderful details of what is Brahmā and others, what are the devas, and what the human, the animal the vegetable and the mineral, kingdoms are;—entities classed out as the enjoyers, diversities of things of enjoyments, the varied instruments of enjoyment are; what,—with Svarga, Pātāḷa, Ataḷa, Vitaḷa, Sutaḷa, etc.,—the localities of enjoyment are; in short, the Universe composed of Prakṛiti and Purusha,—(or composite of matter and spirit); or the universal glory as depicted in the verses :—
+
+'I am the Source of all, from Me moves all' (Gī: X-8);
+
+'So be it, Kuru-Chief! I will unfold to thee My blessed glories' (Gī: X-19);
+
+'I am Ātma, Guḍākeṣa! enthroned in the hearts of all beings' (Gī: X-20); 'Of the Ādityas, I am Vishṇu' (Gī: X-21) ;
+
+'Movable or immovable, nothing exists without Me but with Me' (Gī: X-49) ;
+
+'I with but a fraction (of Myself), uphold all this Kosmos abiding therein (Gī: X-42);
+
+Pāṇḍava = Arjuna, saw all this with the Divine Eye vouchsafed to him by the Blessed Lord's grace.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -485,6 +495,13 @@ as existing in one part of the body, पाण्डवः
 
 Arjuna beheld having been granted the divine eyes by Bhagavan with HIS divine grace.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“In that Unique and Supreme Cosmic form of Bhagavaan Sri-Krishna, the undisputed God of all gods (dheva-dheva – the Supreme Lord Sri-Krishna), Paandava (Arjuna, son of king Paandu) saw the Whole Universe, with all its multitudes of divisions, coming together as one Uniquely singular Viraat-Ruupa / ViSva-Ruupa.
+
+(The Whole Universe with all the multitude of divisions, consists of the Achethana PrakRuthi – the Material Nature, and all the Chethanas - all the individual Souls comprising the 330 Millions of gods headed by Brahma, Rudhra, Indhra etc.., and all the Billions of human beings and all the Trillions of animals including all reptiles and all birds and all the Gillions of plants and trees, within all the 14 worlds in this Brahmaanda – Bhuu-Loka, Bhuvar-Loka, Suvar-Loka, Mahar-Loka, Thapo-Loka, Jana-Loka, and Brahma-Loka as the UurDhva-Lokas and Athala, Vithala, Suthala, Thalaathala, Rasaathala, Mahaathala and PaathaaLa-Lokas as the ADho-Loka-s, and many such Millions of Brahmaanda-s, and much more. That is the Visva-Ruupam of the Supreme Lord Sriman-Narayana, who incarnated as Bhagavaan Sri-Krishna in Dhvaapara-Yuga, about 5000 years ago).
+</details>
 </details>
 
 </div>
@@ -495,87 +512,65 @@ Arjuna beheld having been granted the divine eyes by Bhagavan with HIS divine gr
 <details><summary>शङ्करः</summary>
 
 ॥11.13॥ --,**तत्र** तस्मिन् विश्वरूपे एकस्मिन् स्थितम् **एकस्थं जगत् कृत्स्नं प्रविभक्तम् अनेकधा** देव-पितृ-मनुष्यादि-भेदैः **अपश्यत्** दृष्टवान् **देवदेवस्य** हरेः **शरीरे पाण्डवः** अर्जुनः **तदा**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.13॥ --,**तत्र** तस्मिन् विश्वरूपे एकस्मिन् स्थितम् **एकस्थं जगत् कृत्स्नं प्रविभक्तम् अनेकधा** देवपितृमनुष्यादिभेदैः **अपश्यत्** दृष्टवान् **देवदेवस्य** हरेः **शरीरे पाण्डवः** अर्जुनः **तदा**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.13 Tada, at that time; pandavah, Pandava, Arjuna; apasyat, saw;
-tatra, there, in that Cosmic form; sarire, in the body; devadevasya, of
-the God of gods, of Hari; krtsnam, the whole; jagat, Universe; anekadha,
-deversely; pravibhaktam, differentiated-into groups of gods, manes,
-human beings, and others; ekastham, united in the one (Consmic form).
+11.13 Tada, at that time; pandavah, Pandava, Arjuna; apasyat, saw; tatra, there, in that Cosmic form; sarire, in the body; devadevasya, of the God of gods, of Hari; krtsnam, the whole; jagat, Universe; anekadha, deversely; pravibhaktam, differentiated-into groups of gods, manes, human beings, and others; ekastham, united in the one (Consmic form).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.13॥ तथा --, उस समय पाण्डुपुत्र अर्जुनने देव; पितृ और मनुष्यादि
-भेदसे अनेक प्रकार विभक्त हुए समस्त जगत्को उस विश्वरूप देवाधिदेव हरिके
-शरीरमें ही एकत्र स्थित देखा।
+॥11.13॥ तथा --, उस समय पाण्डुपुत्र अर्जुनने देव; पितृ और मनुष्यादि भेदसे अनेक प्रकार विभक्त हुए समस्त जगत्को उस विश्वरूप देवाधिदेव हरिके शरीरमें ही एकत्र स्थित देखा।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.13॥ न केवलम् उक्तमेवार्जुनो दृष्टवान् किंतु तत्रैव विश्वरूपे सर्वं
-जगद् एकस्मिन्नवस्थितमनुभूतवानित्याह -- **किञ्चेति।** तदा विश्वरूपस्य
-भगवद्-रूपस्य दर्शन-दशायामित्यर्थः।
+॥11.13॥ न केवलम् उक्तमेवार्जुनो दृष्टवान् किंतु तत्रैव विश्वरूपे सर्वं जगद् एकस्मिन्नवस्थितमनुभूतवानित्याह -- **किञ्चेति।** तदा विश्वरूपस्य भगवद्-रूपस्य दर्शन-दशायामित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द समयत्तिल् अर्जुऩऩ् तेव, पित्रु, मऩिदर्गळ् मुदलिय अनेग पेदङ्गळुडऩ् कूडिय इन्द जगत् मुऴुवदुम् इन्द तेवर्गळुक्कॆल्लाम् तेवऩागिय हरियिऩुडैय विष्वरूब सरीरत्तिल् ऒर् इडत्तिल् इरुप्पदै अर्जुऩऩ् पार्त्ताऩ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.13॥ इहैकस्थं जगत् कृत्स्नं पश्येति यत् प्राक् भगवतोक्तं
-तद् अप्य् अपश्यद् इत्य् आह -- **तत्रेति।** अनेकधा
-प्रविभक्तमित्य् एतद् वर्षा-सूत्थिततिंतिणी-बीजे  
-सूक्ष्म-रूपेण तरुर्दृश्यते
-तद्वन्माभूदिति दर्शयितुं सावकाशं अनेकधा विभाग-युक्तं विविक्तम् अपश्यत्।
-एक-स्थमेकावयवस्थम्।  
-अयम् अर्थः -- यदा भगवतश् चतुर्-भुजं रूपं चिन्त्यते तत्र च
-चेतसि लब्ध-पदे सति क्रमशस्तदीयावयवांस्त्यक्त्वा मुखे स्मिते वा पदनखे वा
-चित्तं ध्रियते।  
-तत्रापि लब्ध-पदे तस्मिंस्तदपि त्यक्त्वा विश्वरूपम् आरोहति।
-दिव्यं चक्षुर् अपि एवं सूक्ष्मतामापादितं मन एव।  
-मनो ऽस्य दैवं चक्षुः स एतेन
-दैवेन चक्षुषा मनसैतान् कामान् पश्यन् रमते इति श्रुतेः।  
-कामान् विषयान्
-एतान्हार्दाकाशाख्य–सगुण-ब्रह्म-गतान् इति श्रुति-पदयोर् अर्थः।  
-यथोक्तं
-श्री-भागवते तत्र लब्ध-पदं चित्तम् आकृष्यैकत्र धारयेत्।  
-नान्यानि चिन्तयेद् भूयः
-सुस्मितं भावयेन्मुखम्।  
+॥11.13॥ इहैकस्थं जगत् कृत्स्नं पश्येति यत् प्राक् भगवतोक्तं तद् अप्य् अपश्यद् इत्य् आह -- **तत्रेति।** अनेकधा प्रविभक्तमित्य् एतद् वर्षा-सूत्थिततिंतिणी-बीजे  
+सूक्ष्म-रूपेण तरुर्दृश्यते तद्वन्माभूदिति दर्शयितुं सावकाशं अनेकधा विभाग-युक्तं विविक्तम् अपश्यत्। एक-स्थमेकावयवस्थम्।  
+अयम् अर्थः -- यदा भगवतश् चतुर्-भुजं रूपं चिन्त्यते तत्र च चेतसि लब्ध-पदे सति क्रमशस्तदीयावयवांस्त्यक्त्वा मुखे स्मिते वा पदनखे वा चित्तं ध्रियते।  
+तत्रापि लब्ध-पदे तस्मिंस्तदपि त्यक्त्वा विश्वरूपम् आरोहति। दिव्यं चक्षुर् अपि एवं सूक्ष्मतामापादितं मन एव।  
+मनो ऽस्य दैवं चक्षुः स एतेन दैवेन चक्षुषा मनसैतान् कामान् पश्यन् रमते इति श्रुतेः।  
+कामान् विषयान् एतान्हार्दाकाशाख्य–सगुण-ब्रह्म-गतान् इति श्रुति-पदयोर् अर्थः।  
+यथोक्तं श्री-भागवते तत्र लब्ध-पदं चित्तम् आकृष्यैकत्र धारयेत्।  
+नान्यानि चिन्तयेद् भूयः सुस्मितं भावयेन्मुखम्।  
 तत्र लब्ध-पदं चित्तमाकृष्य व्योम्नि धारयेत्।  
-तच् च
-त्यक्त्वा मदारोहो न किञ्चिद् अपि चिन्तयेत् इति।  
-तत्र मूर्तौ एकत्र अङ्गे।
-व्योम्नि कारणे।  
+तच् च त्यक्त्वा मदारोहो न किञ्चिद् अपि चिन्तयेत् इति।  
+तत्र मूर्तौ एकत्र अङ्गे। व्योम्नि कारणे।  
 मदारोहो निर्विकल्पे ब्रह्मण्यारूढः।  
-तद् इदम् उक्तं देवदेवस्य
-शरीरे कृत्स्नं जगद्-एकस्थं पाण्डवो ऽपश्यदिति।
+तद् इदम् उक्तं देवदेवस्य शरीरे कृत्स्नं जगद्-एकस्थं पाण्डवो ऽपश्यदिति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.13॥ न केवलं विश्वरुपधरं देवमर्जुनो दृष्टवान् अपि तु देवस्य देहे एकस्थं
-सर्वं जगद्-देव-पितृ-मनुष्यादि-भेदैर् अनेक-प्रकारेण प्रकर्षेण विभाग-युक्तं
-पाण्डवो ऽर्जुनो दृष्ठवान्।  
-अहो भगवद्-भक्तस्यार्जुनस्य पुतः
-पाण्डोर् भाग्यातिशयः ईश्वविमुख्स्य  
-दुर्योधनस्य पितुस्तवाभाग्यातिशयश् चेति
-पाण्डव-पदेन ध्वनितम्।
+॥11.13॥ न केवलं विश्वरुपधरं देवमर्जुनो दृष्टवान् अपि तु देवस्य देहे एकस्थं सर्वं जगद्-देव-पितृ-मनुष्यादि-भेदैर् अनेक-प्रकारेण प्रकर्षेण विभाग-युक्तं पाण्डवो ऽर्जुनो दृष्ठवान्।  
+अहो भगवद्-भक्तस्यार्जुनस्य पुतः पाण्डोर् भाग्यातिशयः ईश्वविमुख्स्य  
+दुर्योधनस्य पितुस्तवाभाग्यातिशयश् चेति पाण्डव-पदेन ध्वनितम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.13॥ इहैकस्थं जगत् कृत्स्नं पश्याद् य सचराचरम् इति
-भगवद्-आज्ञप्तमप्यनुभूत-वानर्जुन इत्य् आह -- तत्रेति।  
-एक-स्थमेकत्र स्थितं
-जगत् कृत्स्नं प्रविभक्तम् अनेकधा देव-पितृ-मनुष्यादिनाना-प्रकारैः
-अपश्यद् देवदेवस्य भगवतः तत्र विश्वरूपे शरीरे पाण्डवो ऽर्जुनस्तदा
-विश्व-रूपाश्चर्य-दर्शन-दशायाम्।
+॥11.13॥ इहैकस्थं जगत् कृत्स्नं पश्याद् य सचराचरम् इति भगवद्-आज्ञप्तमप्यनुभूत-वानर्जुन इत्य् आह -- तत्रेति।  
+एक-स्थमेकत्र स्थितं जगत् कृत्स्नं प्रविभक्तम् अनेकधा देव-पितृ-मनुष्यादिनाना-प्रकारैः अपश्यद् देवदेवस्य भगवतः तत्र विश्वरूपे शरीरे पाण्डवो ऽर्जुनस्तदा विश्व-रूपाश्चर्य-दर्शन-दशायाम्।
 </details>
 
 <details><summary>रामरायः - १३</summary>
@@ -591,6 +586,8 @@ human beings, and others; ekastham, united in the one (Consmic form).
 <details><summary>Mahadeva Sastri</summary>
 
 There, in the body of the God of Gods, the son of Pâṇḍu then beheld the whole world established in one, and separated into many groups.
+
+There; in that Form. Many groups: Devas, Piṭris, men and other sorts of beings. The son of Pâṇḍu: Arjuna. God of Gods: Hari.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -605,6 +602,27 @@ There, in the body of the God of Gods, the son of Pâṇḍu then beheld the who
 पाण्डवो ऽर्जुनस् तदा विश्वरूप-दर्शन-समये देवदेवस्य विश्वरूप-धरस्य भगवतः शरीरे तत्र शरीरैकदेशे तिष्ठतीत्येक-स्थमनेकधा देवर्षिमनुष्यादिभेदतः प्रविभक्तं चेतनाचेतनात्मकं कृत्स्नं जगदपश्यत् सम्यग् अनुभूतवानित्यर्थः ।  
 तद् अपरोक्षानन्तरं किं कृतवानित्यपेक्षायामाह—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१३ ॥ आलम्बनविभावेनेति । उत्पादकोद्बोधकयोर्विभावशब्दो वर्तते । आलम्बनाश्रयो विषयश्च । निराश्रयस्य निर्विषयस्य च विस्मयादे श्वेतोवृत्तिविशेषस्य स्वरूपेण वासनारूपेण वा स्थायिन उत्पत्त्यसंभवादित्युत्पादकरूपो विस्मयस्यार्जुनाश्रितस्य स्थायिनो विषयो भगवानालम्बनविभावः । उद्दीन्यत उद्बोध्यते कार्यकरणाव्होवस्थां नीयतेऽनुबुद्धः स्थाप्यते न तदुद्दीपनविभावोऽत्र भगवतस्तादृशस्य मुहुर्दर्शनम् । सकृद्दर्शनेनोत्पादितोऽपि विस्मयो झगित्तेव वासनात्मकतां प्रातः कार्याक्षमो मुहुर्दर्शनेन रोभाञ्चादिकार्यकरणावस्थां. हि नीयते अनु पश्चाद्भवतील्यनुभावः कार्यम् । प्रकृते रोमाञ्चनमस्काराञ्जलिकरणाद्यनुभावाः । संचरत्यस्थिरीभवति स्थायिनि विद्यमान एव स संचारी स एव व्यभिचारीशब्देनोच्यते विविध्य विविध्य स्थायिनमभिचरतीति व्युत्पत्तेः । स च प्रकृते धृत्यादिस्तस्यापि स्थायिवद्व्यज्यमानस्रैव रसप्रकर्षंकत्वादाइ - अनुभावाश्चितेनेति । नहि धृत्यादिरहितस्य तादृशरूपावलोकने रोमाञ्चनमस्करादिसंभवोऽपितु मूर्च्छापलपानादिकमेवेत्यनुभावस्य तदाक्षेपकत्वं युज्यते । परिपोषाइत्यनेन सर्वेषां तृतीयान्तानामन्वयः । पञ्चम्यन्तस्य तस्य परिपोषं गत इत्यत्रान्वयः । आलम्बनगतस्यापरिपृष्टत्वे श्रोतुरालम्बनाद्धेदग्रहे च श्रोतृगतस्य स्थायिभावस्य परिपृष्टत्वासंभवावुभयोः परिपोषभेदानध्यवसाययोर्हेतुत्वेनोपन्यासः । विभावानुभावव्यभिचारिभिः परिपोषं गत एवानन्दात्मतयास्वादयितुमर्होऽतादृशस्य स्वरूपमात्रोपलम्भानर्हत्वादिति परिपोषं गत इत्युक्तम् । श्रोतॄणामेवालौकिकेन व्यञ्जनव्यापारेण स्थायिन उपस्थितेस्तादृशस्यैव च रसत्वाभ्युपगमादालम्बनस्य च तद्ग्रहणस्य लौकिकत्वात्तथा गृहीतस्य रसत्यानास्वादाच्छ्रोतॄणामित्युक्तम् । परमानन्दास्वादरूपेणेति । अभिधयोपस्थितैर्विभावानुभावादिभिरभिव्यञ्जितस्य स्थायिनः । साधारणीकरणव्यापारेण सहृदयतादोषोल्लासितेन भेदाग्रहसहकृतेन जायमानया विभावानुभावसंचारिसंभिन्नस्थायिगोचरवृत्त्या ह्यलौकिक्या स्थाय्यवच्छिन्नचैतन्यावरणभङ्गे परमानन्दांशेऽप्यावरणभङ्गोपगमादधिष्ठानोपादेययोरभेदादानन्दाभिन्नतया स्थायिगोचरा भग्नावरणा स्वप्रकाशचिदेवास्वादश्रवणेति चोच्यते । रसस्य स्थायी तु तत्तादात्म्यमाध्यासिकं विषयत्वलक्षणं गत आस्वादितश्चर्वित इत्युच्यते । निरुक्तकारणजनितवृत्तिप्रयोज्यभग्नावरणस्वप्रकाशास्वादानन्यपरमानन्दतादात्म्योपरागेण च रस इत्युच्यत इत्याह्लादरूपेण रसो भवतीति सुष्ठुक्तम्
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तत्र अनन्तायामविस्तारे अनन्तवाहूदरवक्त्रनेत्रे अपरिमिततेजस्के अपरिमितदिव्यायुधोपेते स्वोचितापरिमितदिव्यभूषणे दिव्यमाल्याम्बरधरे दिव्यगन्धानुलेपने अनन्താश्चर्यमये देवदेवस्य शरीरे अनेकधा प्रविभक्तं ब्रह्मादिविविधदेवतिर्यङ्मनुष्यस्थावरादिभोक्तृवर्गपृथिव्यन्तरिक्षस्वर्गपातालातलवितलसुतलादिभोगस्थानभोग्यभोगोपकरणभेदभिन्नं कृत्स्नं जगत् ऽअहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्ततेऽ ऽहन्त ते कथयिष्यामि विभूतीरात्मनः शुभाःऽ ऽअहमात्मा गुडाकेश सर्वभूताशयस्थितःऽ ऽआदित्यानामहं विष्णुःऽ इत्यादिना ऽन तदस्ति विना यत्स्यान्मया भूतं चराचरम्ऽ ऽविष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्ऽ इत्यन्तेनोदितम् एकस्थमेकदेशस्थं पाण्डवो भगवत्प्रसादलब्धतद्दर्शनानुगुणदिव्यचक्षुरपश्यत् ।  
+एवं दृष्ट्वातिसंत्रासमुकुलिताक्षः संभ्रमेणेतिकर्तव्यतामूढश्च कश्चित्पार्थो यभूवेति धृतराष्ट्रदुराशयनिरासायाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+नस्वभावानां देवः देवदेवः तस्य देवदेवस्य श्रीकृष्णस्य तत्र तस्मिन् प्रसिद्धे शरीरे लीलावियहे विश्वरूपे अनेकधा अनेकप्रकारं कृत्स्नं संपूर्ण जगत् सचराचरं अपश्यत् दृष्टवान् । कथंभूतं जगत् । एकस्थं एकस्मिन् ब्रह्मणि तिष्ठति तत् एकस्थं स्थितिकाले अनन्यत्वेन स्थितम् । पुनः कथंभूतं जगत् । अनेकधा नानाविभागेन प्रविभक्तं भेदेनावस्थितम् ।  
+तमेव भाषणप्रकारं दर्शयति सप्तदशभिः श्लोकैः । पश्यामीति हे देव ! नानारूपेण दीव्य-
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+७ हू. पै. भा.— तत्र देवस्य शरीरे कृत्स्नं जगदनेकधा प्रविभक्तमेकस्थमपश्यदिति व्यवहितेन सम्बन्धः ।
 </details>
 </details>
 
@@ -626,6 +644,16 @@ There, in the body of the God of Gods, the son of Pâṇḍu then beheld the who
 <details><summary>Subba Rau</summary>
 
 There the Pâṇḍava then beheld the whole world of distinct things standing together in the body of the Deity of deities.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताश्लोकद्वयार्थस्तु ततः किमासीद् इत्यत उच्यते– तत्रेति ॥ तस्मिन्् भगवता प्रदर्शिते देवदेवस्य शरीरे विश्वरूपे अनेकधा चेतनाचेतनभेदेन देवमानवादिभेदेन वा प्रविभक्तं कृत्स्नं जगद् एकस्थम् एकदेशस्थितमेव तदाऽपश्यत् ॥ १३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+एकस्थम् एकत्र स्थितं जगत् कृत्स्नं प्रविभक्तं सावकाशम् अनेकधा देवमानुषादिप्रकारैः अपश्यद्देवदेवस्य भगवतः तत्र विश्वरूपे शरीरे पाण्डवस्तदा विश्वरूपाश्चर्यदर्शनावस्थायाम्। एवमद्भुतदर्शनेऽप्यर्जुनो न बिभयाञ्चकार, नापि नेत्रे संववार, नापि सम्भ्रमात् कर्तव्यं विसस्मार, नापि तस्माद्देशादपससार। किन्तु भगवद्दत्तधैर्यातिधीरत्वात् तत्कालोचितमेव व्यवजहार महति चित्तक्षोभेऽपीत्याह - तत इति॥
 </details>
 </details>
 
@@ -668,25 +696,12 @@ There the Pâṇḍava then beheld the whole world of distinct things standing t
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.13॥ ततः किं वृत्तं इत्यपेक्षायामाह सञ्जयः -- तत्रेति। अनेकधा
-योनिबीजाशयेन्द्रियाकृतिभेदेन प्रविभक्तं चेतनाचेतनात्मकं चतुर्दशलोकसहितं
-सर्वं जगत् देवदेवस्याक्षरैश्वर्यस्य पुरुषोत्तमस्य शरीरभूते स्वरूपे
-मृत्स्नाभक्षणप्रसङ्गेश्रीयशोदावत्तदेकस्थं तदवयवैकदेशत्थं पाण्डवो ददर्श
-कश्चिद्धीरः प्रत्यगात्मानमैक्षत् \[कठो.4।1\] इति श्रुतेर्दर्शनं
-श्रुतिसिद्धम्। न हि माहात्म्यदर्शनं विना भक्त्या भगवदाश्रयणदार्ढ्यं
-भवतीति दर्शयामास हरिस्ततस्तदनुग्रहेणैव ददर्श पार्थ इत्यंशे पुष्टिः।
-श्रीयशोदायां तु दर्शितस्वैश्वर्यजन्यमाहात्म्यज्ञानस्य वैष्णव्या
-स्वशक्त्या तिरोधानमेव कृतं प्रेमभावदार्ढ्याय तत्र मोक्षाद्यनुपयोगाय चेति
-शुद्धपुष्टिमाहात्म्यम्। अत्र तु न तथा इति मर्यादापुष्ट्यधिकृताः पार्थाः
-इत्युक्तिः समञ्जसैव। विशेषस्तु भाष्ये द्रष्टव्यः।
+॥11.13॥ ततः किं वृत्तं इत्यपेक्षायामाह सञ्जयः -- तत्रेति। अनेकधा योनिबीजाशयेन्द्रियाकृतिभेदेन प्रविभक्तं चेतनाचेतनात्मकं चतुर्दशलोकसहितं सर्वं जगत् देवदेवस्याक्षरैश्वर्यस्य पुरुषोत्तमस्य शरीरभूते स्वरूपे मृत्स्नाभक्षणप्रसङ्गेश्रीयशोदावत्तदेकस्थं तदवयवैकदेशत्थं पाण्डवो ददर्श कश्चिद्धीरः प्रत्यगात्मानमैक्षत् \[कठो.4।1\] इति श्रुतेर्दर्शनं श्रुतिसिद्धम्। न हि माहात्म्यदर्शनं विना भक्त्या भगवदाश्रयणदार्ढ्यं भवतीति दर्शयामास हरिस्ततस्तदनुग्रहेणैव ददर्श पार्थ इत्यंशे पुष्टिः। श्रीयशोदायां तु दर्शितस्वैश्वर्यजन्यमाहात्म्यज्ञानस्य वैष्णव्या स्वशक्त्या तिरोधानमेव कृतं प्रेमभावदार्ढ्याय तत्र मोक्षाद्यनुपयोगाय चेति शुद्धपुष्टिमाहात्म्यम्। अत्र तु न तथा इति मर्यादापुष्ट्यधिकृताः पार्थाः इत्युक्तिः समञ्जसैव। विशेषस्तु भाष्ये द्रष्टव्यः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.13॥ तत्र तस्मिन्नेव रूपे; एकस्थमेकत्र स्थितं कृत्स्नं सम्पूर्णं
-जगत्; अनेकधा प्रविभक्तं नानाप्रकारविभागयुक्तं दर्शयामासेति
-पूर्वेणैवान्वयः। यदा दर्शितं तदा देवदेवस्य पूज्यानामपि पूज्यस्य शरीरे
-पूर्वप्रतीयमानसूक्ष्मरूप एव पाण्डवः अर्जुनः अपश्यत् दृष्टवान्।
+॥11.13॥ तत्र तस्मिन्नेव रूपे; एकस्थमेकत्र स्थितं कृत्स्नं सम्पूर्णं जगत्; अनेकधा प्रविभक्तं नानाप्रकारविभागयुक्तं दर्शयामासेति पूर्वेणैवान्वयः। यदा दर्शितं तदा देवदेवस्य पूज्यानामपि पूज्यस्य शरीरे पूर्वप्रतीयमानसूक्ष्मरूप एव पाण्डवः अर्जुनः अपश्यत् दृष्टवान्।
 </details>
 </details>
 
@@ -696,9 +711,45 @@ There the Pâṇḍava then beheld the whole world of distinct things standing t
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.13॥ ततः किं वृत्तमित्यपेक्षायामाह संजयः **-- तत्रेति।** अनेकधा
-प्रविभक्तं नानाविभागेनावस्थितं कृत्स्नं जगद्देवदेवस्य शरीरे
-तदवयवत्वेनैकत्रैव स्थितं तदा पाण्डवोऽर्जुनोऽपश्यत्।
+॥11.13॥ ततः किं वृत्तमित्यपेक्षायामाह संजयः **-- तत्रेति।** अनेकधा प्रविभक्तं नानाविभागेनावस्थितं कृत्स्नं जगद्देवदेवस्य शरीरे तदवयवत्वेनैकत्रैव स्थितं तदा पाण्डवोऽर्जुनोऽपश्यत्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/13_tatraikastha~n.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तत्र तस्मिन् युद्ध-भुमाव् एव देवदेवस्य शरीरे जगत् ब्रह्माण्डं कृत्स्नं सर्वम् एव गणयितुम् अशक्यम् इत्य् अर्थः । प्रविभक्तं पृथक् पृथक्तया स्थितम् एकस्थम् एकदेशस्थं प्रतिरोमकूपस्थं प्रतिकुक्षिस्थं वेत्य् अर्थः । अनेकधा मृन्मयं हिरण्मयं मणिमयं वा पञ्चाशत्-कोटि-योजन-प्रमाणं शत-कोटि-योजन-प्रमाणं लक्ष-कोट्य्-आदि-योजन-प्रमाणं वेत्य् अर्थः ॥१३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ततः किम् अभूद् इत्य् अपेक्षायाम् आह तत्रेति । तत्र युद्ध-भूमौ देवदेवस्य कृष्णस्य व्यञ्जित-सहस्र-शिरस्के शरीरे श्री-विग्रहे कृत्स्नं निखिलं जगद् ब्रह्माण्डं तदा पाण्डवो ऽपश्यत् । प्रविभक्तं पृथक्-पृथग्-भूतम् एकस्थम् इति प्राग्वत् । अनेकधेति मृण्मयं स्वर्ण-मयं रत्न-मयं वा लघु-मध्ये बृहद्-भूतं वेत्य् अर्थः ॥१३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/13_tatraikastha~n.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+ततो यथा भगवतोक्तं तथार्जुनस्तद्देहे दृष्टवानित्याह-तत्रेति । तत्र तस्मिन्ननुपमे देवदेवस्य विश्वरूपे शरीरे एकत्र स्थितमनेकधा प्रविभक्तं ब्रह्मादिविविधविचित्रदेवतिर्यङ्मनुष्यस्थावरादिपृथिव्यन्तरिक्षनदीपर्वतस्वर्गपातालादिभेदभिन्नं चेतनाचेतनात्मकं कृत्स्नं जगत् भगवत्प्रसादलब्धतॄपदर्शनाईदिव्यचक्षुः पाण्डवोऽर्जुनोऽपश्यत् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+तत्र देवदेवस्य श्रीकृष्णस्य शरीरे पाण्डवोऽर्जुनः अनेकधा अनेकप्रकारेण प्रविभक्तं कृत्स्नं जगत् एकस्थं एकत्र स्थितं तदा अपश्यत् ।  
+चराचरात्मकमिदं जगत् सर्वमपि श्रीकृष्णप्रदर्शिते विश्वरूपे विभिन्नजीवास्तदानीं अखण्डविश्वात्मके लिङ्गरूपिण्यपरिच्छिन्ने सर्वव्यापिनि दिव्यदेहे संदृष्टा ह्यर्जुनेन । जगति यादृशो व्यवहारः विभिन्नसंस्कारैर्जनैर्यथा निरुह्यते तथैव परमात्मनो दिव्यरूपं परिदृष्टमर्जुनेन । अर्जुनः प्राक् चर्मचक्षुषा प्रपञ्चस्य पाञ्चभौतिकं रूपं पश्यन्नासीत् अधुना भगवदनुगृहीतेन दिव्यचक्षुषा तमेव प्रपञ्चं दिव्यतेजोविशिष्टमपश्यत् । सर्वदेहान्तर्गतं दिव्यतेजः प्रागव्यक्तं सत् अर्जुनेन न दृष्टम् । अत एव तस्य व्यामोहदृष्टिर्व्यवर्धत ।  
+तत्प्रभावादेव तस्य मनः संशयग्रस्तं बभूव । अधुना सः दिव्यचक्षुषा प्रणष्टसर्वसंशयः तदीयकार्यनिर्वाहाय विराजमानस्य परमेश्वरस्य दिव्यदर्शनमलभत । अधुना प्रपञ्चे यथा परमेश्वरोऽदृश्यत तथा प्राक् तत्र विद्यमानोऽपि न दृष्टस्तेन । एवं चेश्वरः दृष्टोऽदृष्टो वा सर्वत्र कार्यव्यापृतो वर्तत एव । परं तु तद्दर्शनाय दिव्यदृष्टिस्तावत् साधकैर्योगमार्गेणाभ्यासात्साधनीया ॥ १३ ॥
+</details>
 
 </details>
 
@@ -714,14 +765,12 @@ There the Pâṇḍava then beheld the whole world of distinct things standing t
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.13 At that time, Pandava saw there, in the body of the God of gods,
-the whole diversely differentiated Universe united in the one (Cosmic form).
+11.13 At that time, Pandava saw there, in the body of the God of gods, the whole diversely differentiated Universe united in the one (Cosmic form).
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-11.13 In that vision Arjuna saw the universe, with its manifold shapes,
-all embraced in One, its Supreme Lord.
+11.13 In that vision Arjuna saw the universe, with its manifold shapes, all embraced in One, its Supreme Lord.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -736,20 +785,51 @@ all embraced in One, its Supreme Lord.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.13 तत्र there; एकस्थम् resting in one; जगत् the universe; कृत्स्नम्
-the whole; प्रविभक्तम् divided; अनेकधा in many groups; अपश्यत् saw;
-देवदेवस्य of the God of gods; शरीरे in the body; पाण्डवः son of Pandu;
-तदा then.Commentary Tatra There -- in the Cosmic Form.Anekadha Many groups -- gods; manes; men and other species of beings.Arjuna beheld all forms as the forms of the Lord; all heads as His heads; all eyes as His eyes; all hands as His hands; all feet as His feet; every part of every body as the limb of the Lords divine form. Wherever he looked he beheld nothing but the Lord. He got mystic divine knowledge.Sanjaya has given a truly graphic description of the Cosmic Form. Yet; it would be futile to grasp it with the finite mind. It is a transcendental vision; beyond the reach of the mind and senses. It has to be realised in Samadhi.
+11.13 तत्र there; एकस्थम् resting in one; जगत् the universe; कृत्स्नम् the whole; प्रविभक्तम् divided; अनेकधा in many groups; अपश्यत् saw; देवदेवस्य of the God of gods; शरीरे in the body; पाण्डवः son of Pandu; तदा then.Commentary Tatra There -- in the Cosmic Form.Anekadha Many groups -- gods; manes; men and other species of beings.Arjuna beheld all forms as the forms of the Lord; all heads as His heads; all eyes as His eyes; all hands as His hands; all feet as His feet; every part of every body as the limb of the Lords divine form. Wherever he looked he beheld nothing but the Lord. He got mystic divine knowledge.Sanjaya has given a truly graphic description of the Cosmic Form. Yet; it would be futile to grasp it with the finite mind. It is a transcendental vision; beyond the reach of the mind and senses. It has to be realised in Samadhi.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Then the son of Pāṇḍu saw the entire universe with its manifold divisions united there, in the body of the God of gods.
+
+What happened after that? In answer Sañjaya said: Then etc. Then the son of Pāṇḍu, Arjuna, saw in the body of the God of gods the entire universe with its manifold divisions, which exists in manifold divisions, co-ordinated in sections as different parts of that one body.
 </details>
 
 <details><summary>Telang</summary>
 
 There the son of Pându then observed in the body of the god of gods the whole universe (all) in one, and divided into numerous (divisions).
+</details>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu then beheld there in the body of that God of gods the entire universe divided and sub-divided into many parts, all collected together.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+There in the body of the God of gods, the son of Pându then saw the whole universe resting in one, with its manifold divisions.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Silver of moon and gold  
+Of sun are glories rolled  
+From Thy great eyes; Thy visage, beaming tender  
+Throughout the stars and skies,  
+Doth to warm life surprise  
+Thy Universe. The worlds are filled with wonder
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+There Pândava beheld the whole universe, divided into manifold parts, standing in one in the body of the Deity of Deities.(13)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+There Pâṇḍava beheld the whole universe, divided into manifold parts, standing in one in the body of the God of Gods. (13)
+
+**तत्र** there; **एकस्थं** standing-in-one; **जगत्** the world; **कृत्स्नं** the whole; **प्रविभक्तम्** divided; **अनेकधा** in various ways; **अपश्यत्** saw; **देवदेवस्य = देवानाम् देवस्य** of the Gods, of the God; **शरीरे** in the body; **पांडवः** the Pâṇḍava; **तदा** then.
 </details>
 </details>
 
@@ -760,54 +840,32 @@ There the son of Pându then observed in the body of the god of gods the whole u
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.13।। उस समय अर्जुनने देवोंके देव भगवान् के उस शरीरमें एक जगह स्थित
-अनेक प्रकारके विभागोंमें विभक्त सम्पूर्ण जगत् को देखा।
+॥11.13॥ उस समय अर्जुनने देवोंके देव भगवान् के उस शरीरमें एक जगह स्थित अनेक प्रकारके विभागोंमें विभक्त सम्पूर्ण जगत् को देखा।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.13।।***व्याख्या--*'तत्रैकस्थं जगत्कृत्स्नं
-प्रविभक्तमनेकधा'--**अनेक प्रकारके विभागोंमें विभक्त अर्थात् ये देवता
-हैं, ये मनुष्य हैं, ये पशु-पक्षी हैं, यह पृथ्वी है, ये समुद्र हैं, यह
-आकाश है, ये नक्षत्र हैं, आदि-आदि विभागोंके सहित (संकुचित नहीं, प्रत्युत
-विस्तारसहित) सम्पूर्ण चराचर जगत्को भगवान्के शरीरके भी एक देशमें अर्जुनने
-भगवान्के दिये हुए दिव्यचक्षुओंसे प्रत्यक्ष देखा। तात्पर्य यह हुआ कि
-भगवान् श्रीकृष्णके छोटे-से शरीरके भी एक अंशमें चर-अचर, स्थावर-जङ्गमसहित
-सम्पूर्ण संसार है। वह संसार भी अनेक ब्रह्माण्डोंके रूपमें, अनेक
-देवताओंके लोकोंके रूपमें, अनेक व्यक्तियों और पदार्थोंके रूपमें विभक्त और
-विस्तृत है -- इस प्रकार अर्जुनने स्पष्ट रूपसे देखा **(टिप्पणी प₀
-582)**।
+॥11.13॥***व्याख्या--*'तत्रैकस्थं जगत्कृत्स्नं प्रविभक्तमनेकधा'--**अनेक प्रकारके विभागोंमें विभक्त अर्थात् ये देवता हैं, ये मनुष्य हैं, ये पशु-पक्षी हैं, यह पृथ्वी है, ये समुद्र हैं, यह आकाश है, ये नक्षत्र हैं, आदि-आदि विभागोंके सहित (संकुचित नहीं, प्रत्युत विस्तारसहित) सम्पूर्ण चराचर जगत्को भगवान्के शरीरके भी एक देशमें अर्जुनने भगवान्के दिये हुए दिव्यचक्षुओंसे प्रत्यक्ष देखा। तात्पर्य यह हुआ कि भगवान् श्रीकृष्णके छोटे-से शरीरके भी एक अंशमें चर-अचर, स्थावर-जङ्गमसहित सम्पूर्ण संसार है। वह संसार भी अनेक ब्रह्माण्डोंके रूपमें, अनेक देवताओंके लोकोंके रूपमें, अनेक व्यक्तियों और पदार्थोंके रूपमें विभक्त और विस्तृत है -- इस प्रकार अर्जुनने स्पष्ट रूपसे देखा **(टिप्पणी प॰ 582)**।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.13।। अर्जुन ने भगवान के उस ईश्वरीय रूप में देखा कि किस प्रकार
-सम्पूर्ण जगत् अपनी विविधता के साथ लाकर एक स्थान पर स्थित कर दिया गया था।
-हम देख चुके हैं कि विराट् पुरुष की संकल्पना ऐसे मन के द्वारा देखा गया
-दृश्य है जो देश और काल के माध्यम में कार्य नहीं कर रहा है अर्थात् देश और
-काल की कल्पना लोप हो चुकी है। अनेक को एक में देखने का जो दृश्य है; वह
-उतना इन्द्रियगोचर नहीं है जितना कि बुद्धिग्राह्य है। यह नहीं कि सम्पूर्ण
-विश्व संकुचित होकर भगवान् श्रीकृष्ण के देह परिमाण का हो गया है। यदि
-अर्जुन को जगत् के एकत्व का अपेक्षित बोध हो और यदि वह उस ज्ञान की दृष्टि
-से विश्व को देख सके; तो यही पर्याप्त है। आधुनिक विज्ञान से भी इसके समान
-दृष्टांत उद्धृत किया जा सकता है। रसायनशास्त्र में द्रव्यों का वर्गीकरण
-करके उनका अध्ययन किया जाता है। जगत् की रसायन वस्तुओं का अध्ययन करने से
-ज्ञात होता है कि जगत् में लगभग एक सौ तीन तत्व है। और अधिक सूक्ष्म अध्ययन
-से वैज्ञानिक लोग परमाणु तक पहँचे; अब उसका भी विभाजन करके पाया गया कि
-परमाणु भी इलेक्ट्रॉन; प्रोटॉन और न्यूट्रॉन से बना है। परमाणु के इस
-स्वरूप से सुपरिचित वैज्ञानिक जब बहुविध जगत् की ओर देखता है; तब उसे यह
-जानना सरल होता है कि ये सभी पदार्थ परमाणुओं से बने हैं। इसी प्रकार; यहाँ
-जब अर्जुन को श्रीकृष्ण की अहैतुकी कृपाप्रसाद से यह विशेष ज्ञान्ा प्राप्त
-हुआ; तब वह भगवान् के शरीर में ही सम्पूर्ण विश्व को देखने में समर्थ हो
-गया। इस दृश्य को देखकर अर्जुन के शरीर और मन पर होने वाली प्रतिक्रियाओं को
-संजय ने ध्यानपूर्वक देखा और उनका विवरण सुनाते हुए वह कहता है
+॥11.13॥ अर्जुन ने भगवान के उस ईश्वरीय रूप में देखा कि किस प्रकार सम्पूर्ण जगत् अपनी विविधता के साथ लाकर एक स्थान पर स्थित कर दिया गया था। हम देख चुके हैं कि विराट् पुरुष की संकल्पना ऐसे मन के द्वारा देखा गया दृश्य है जो देश और काल के माध्यम में कार्य नहीं कर रहा है अर्थात् देश और काल की कल्पना लोप हो चुकी है। अनेक को एक में देखने का जो दृश्य है; वह उतना इन्द्रियगोचर नहीं है जितना कि बुद्धिग्राह्य है। यह नहीं कि सम्पूर्ण विश्व संकुचित होकर भगवान् श्रीकृष्ण के देह परिमाण का हो गया है। यदि अर्जुन को जगत् के एकत्व का अपेक्षित बोध हो और यदि वह उस ज्ञान की दृष्टि से विश्व को देख सके; तो यही पर्याप्त है। आधुनिक विज्ञान से भी इसके समान दृष्टांत उद्धृत किया जा सकता है। रसायनशास्त्र में द्रव्यों का वर्गीकरण करके उनका अध्ययन किया जाता है। जगत् की रसायन वस्तुओं का अध्ययन करने से ज्ञात होता है कि जगत् में लगभग एक सौ तीन तत्व है। और अधिक सूक्ष्म अध्ययन से वैज्ञानिक लोग परमाणु तक पहँचे; अब उसका भी विभाजन करके पाया गया कि परमाणु भी इलेक्ट्रॉन; प्रोटॉन और न्यूट्रॉन से बना है। परमाणु के इस स्वरूप से सुपरिचित वैज्ञानिक जब बहुविध जगत् की ओर देखता है; तब उसे यह जानना सरल होता है कि ये सभी पदार्थ परमाणुओं से बने हैं। इसी प्रकार; यहाँ जब अर्जुन को श्रीकृष्ण की अहैतुकी कृपाप्रसाद से यह विशेष ज्ञान्ा प्राप्त हुआ; तब वह भगवान् के शरीर में ही सम्पूर्ण विश्व को देखने में समर्थ हो गया। इस दृश्य को देखकर अर्जुन के शरीर और मन पर होने वाली प्रतिक्रियाओं को संजय ने ध्यानपूर्वक देखा और उनका विवरण सुनाते हुए वह कहता है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.13।। पाण्डुपुत्र अर्जुन ने उस समय अनेक प्रकार से विभक्त हुए
-सम्पूर्ण जगत् को देवों के देव श्रीकृष्ण के शरीर में एक स्थान पर स्थित
-देखा।।
+॥11.13॥ पाण्डुपुत्र अर्जुन ने उस समय अनेक प्रकार से विभक्त हुए सम्पूर्ण जगत् को देवों के देव श्रीकृष्ण के शरीर में एक स्थान पर स्थित देखा॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+पाण्डुपुत्र अर्जुनने उस समय अनेक प्रकारसे विभक्त अर्थात् पृथक्-पृथक् सम्पूर्ण जगत्को देवोंके देव श्रीकृष्ण भगवान्के उस शरीरमें एक जगह स्थित देखा[२_१३]॥१३॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.13॥ तब पाण्डव (अर्जुन) ने उन देवों के देव, भगवान् हरि के शरीर में एक स्थान पर स्थित, अनेक विभागों में बंटे संपूर्ण संसार (कृत्स्न जगत) को देखा ।
 </details>
 </details>
 

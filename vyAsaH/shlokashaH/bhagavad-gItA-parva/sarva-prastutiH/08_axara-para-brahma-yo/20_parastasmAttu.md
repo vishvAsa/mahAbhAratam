@@ -16,7 +16,7 @@ title = "20 परस्तस्मात्तु"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/20_parastasmAttu.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः।  
 यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति॥8.20॥
@@ -39,6 +39,7 @@ title = "20 परस्तस्मात्तु"
 ॥8.20॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥8.20॥ **पर** इत्यादि-श्लोक-द्वयस्यार्थम् आह -- **अथे**ति।  
@@ -57,6 +58,7 @@ title = "20 परस्तस्मात्तु"
 **तस्माद् अव्यक्ताद्** अचेतन-प्रकृति-रूपात् पुरुषार्थतया **पर** उत्कृष्टो **भावो ऽन्यो** ज्ञानैकाकारतया तस्माद् विसजातीयः,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 8.20 - 8.21 Superior, as an object of human end, to this unmanifest (Avyakta), which is inanimate Prakrti, there is another state of being, of a kind different from this, but also called Avyakta. It has only knowledge-form and is also unmanifest. It is the self, Atman.
@@ -76,6 +78,7 @@ title = "20 परस्तस्मात्तु"
 **अव्यक्तः** केनचित् प्रमाणेन न व्यज्यत इत्य् अव्यक्तः, स्व-संवेद्य-साधारणाकार इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is unmanifest because It cannot be apprehended by any means of knowledge (Pramanas). The meaning is that Its nature is unie and that It can be known only to Itself. That is, It can be understood only vaguely in the ordinary ways of knowing.
@@ -95,6 +98,7 @@ It is unmanifest because It cannot be apprehended by any means of knowledge (Pra
 **सनातनः** उत्पत्ति-विनाशानर्हतया नित्यः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is eternal, namely, ever-enduring, because It is not subject to origination and annihilation.
@@ -109,6 +113,7 @@ It is eternal, namely, ever-enduring, because It is not subject to origination a
 **यः सर्वेषु** वियद्-आदिषु **भूतेषु** स-कारणेषु स-कार्येषु **विनश्यत्सु** तत्र तत्र स्थितो ऽपि **न विनश्यति।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 when all material elements like ether, etc., with their causes and effects are annihilated, the self is not annihilated in spite of It being found alone with all the elements. \[The elements are what constitute the bodies of beings.\]
@@ -895,13 +900,13 @@ those elements, he does not get destroyed when they perish. So it is not like th
 
 सः अव्य  
 क्तः अक्षर इति उक्तः - 'ये त्वक्षरमनिर्देश्यमव्य  
-क्तं पर्युपासते ।' (12।3) 'कूटस्थोऽक्षर उच्यते ।।' (15।16) इत्यादिषु;  
+क्तं पर्युपासते ।' (12।3) 'कूटस्थोऽक्षर उच्यते ॥' (15।16) इत्यादिषु;  
 तं वेदविदः परमां गतिम् आहुः – In both these pramanas shows here the word अक्षर is about Jiva. It is  
 further made clear as उत्तम: पुरुषस्त्वन्य: by differentiating Paramatman from baddhas and muktas.  
 Because of that even in this chapter, the word अक्षर in अक्षरं ब्रह्मपरमम् and अव्य  
 क्तोऽक्षर इत्युक्त: is  
 taken to mean परिशुद्धजीव only.  
-अयम् एव 'यः प्रयाति त्यजन् देहं स याति परमां गतिम् ।। (8-13)' इत्यत्र परमगतिशब्दनिर्दिष्टः अक्षरः । प्रकृति संसर्ग  
+अयम् एव 'यः प्रयाति त्यजन् देहं स याति परमां गतिम् ॥ (8-13)' इत्यत्र परमगतिशब्दनिर्दिष्टः अक्षरः । प्रकृति संसर्ग  
 वियुक्त स्वरूपेण अवस्थित आत्मा इत्यर्थः – Jivatma is told as परमगति meaning he is eligible to be called  
 
 as superior goal.
@@ -932,6 +937,11 @@ baddhasthiti and due to that addressing it as परमं धाम.
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“However, there is another unmanifested being (Soul, which is ajada, not-inert - Chethana – Sentient), superior to this unmanifested entity (muula-prakruthi, which is jada and Achethana – Non-Sentient). That unmanifested being, Soul, is eternal and is not destroyed when all beings (the bodies made up of the 5 elements) are destroyed.
+</details>
 </details>
 
 </div>
@@ -941,169 +951,178 @@ Sloka
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥8.20॥ --,**परः** व्यतिरिक्तः भिन्नः कुतः **तस्मात्** पूर्वोक्तात्।  
-**तु**शब्दः अक्षरस्य विवक्षितस्य अव्यक्तात् वैल-क्षण्यविशेषणार्थः।  
-**भावः** अक्षराख्यं परं ब्रह्म।  
-व्यतिरिक्तत्वे सत्य् अपि सालक्षण्य-प्रसङ्गो ऽस्तीति  
-तद् विनिवृत्त्य्-अर्थम् आह -- **अन्यः** इति।  
-अन्यः विलक्षणः।  
-,स च **अव्यक्तः** अनिन्द्रिय-गोचरः।  
-परस् तस्मात् इत्य्-उक्तम् कस्मात् पुनः परः पूर्वोक्तात् भूत-ग्राम-बीज-भूतात् अविद्यालक्षणात् **अव्यक्तात्।** अन्यः  
-विलक्षणः भावः इत्य् अभिप्रायः।  
-**सनातनः** चिरन्तनः **यः सः** भावः **सर्वेषु भूतेषु** ब्रह्मादिषु **नश्यत्सु न विनश्यति**॥
-</details>
+॥8.20॥ --,**परः** व्यतिरिक्तः भिन्नः कुतः **तस्मात्** पूर्वोक्तात्।   
+**तु**शब्दः अक्षरस्य विवक्षितस्य अव्यक्तात् वैल-क्षण्यविशेषणार्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.20॥ --,**परः** व्यतिरिक्तः भिन्नः कुतः **तस्मात्** पूर्वोक्तात्। **तु**शब्दः अक्षरस्य विवक्षितस्य अव्यक्तात् वैलक्षण्यविशेषणार्थः। **भावः** अक्षराख्यं परं ब्रह्म। व्यतिरिक्तत्वे सत्यपि सालक्षण्यप्रसङ्गोऽस्तीति तद्विनिवृत्त्यर्थम् आह -- **अन्यः** इति। अन्यः विलक्षणः। ,स च **अव्यक्तः** अनिन्द्रियगोचरः। परस्तस्मात् इत्युक्तम् कस्मात् पुनः परः पूर्वोक्तात् भूतग्रामबीजभूतात् अविद्यालक्षणात् **अव्यक्तात्।** अन्यः विलक्षणः भावः इत्यभिप्रायः। **सनातनः** चिरन्तनः **यः सः** भावः **सर्वेषु भूतेषु** ब्रह्मादिषु **नश्यत्सु न विनश्यति**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-8.20 He is parah, distinct, different;-From what;-tasmat, from that
-aforesaid (Unmanifested). The word tu, but, is meant for showing the
-distinction of the Immutable that is going to be spoken of from the
-Unmanifested. He is bhavah, the Reality, the supreme Brahman called the
-Immutable. Even though different, there is the possibility of
-similarlity of characteristics. Hence, for obviating this the Lord says:
-anyah, the other, of a different characteristic, and He is the Immutable
-which is beyond the range of the organs. It has been said that He is
-distinct from that. From what, again is He distinct; Avyaktat, from the
-Unmaifested spoken of earlier, which is the seed of the multitude of
-beings, and which is characterized as ignorance (avidya) \[Ast. adds,
-'anyah vilaksanah, bhavah ityabhiprayah: The meaning is that the Reality
-is different and distinct (form that Unmanifested).-Tr.\] He is
-sanatnah, eternal. Bhavah, the Reality; yah sah, who is such; na, does
-not; vinasyati, get destroyed; when sarvesu bhutesu, all beings,
-beginning from Brahma; nasyatsu, get destroyed.
+8.20 He is parah, distinct, different;-From what;-tasmat, from that aforesaid (Unmanifested). The word tu, but, is meant for showing the distinction of the Immutable that is going to be spoken of from the Unmanifested.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.20॥ जिस अक्षरका पहले प्रतिपादन किया था उसकी प्राप्तिका उपाय
-ओमित्येकाक्षरं ब्रह्म इत्यादि कथनसे बतला दिया। अब उसी अक्षरके स्वरूपका
-निर्देश करनेकी इच्छासे यह बतलाया जाता है कि इस योगमार्गद्वारा अमुक वस्तु
-मिलती है --, तु शब्द यहाँ आगे वर्णन किये जानेवाले अक्षरकी उस पूर्वोक्त
-अव्यक्तसे विलक्षणता दिखलानेके लिये है। ( वह अव्यक्त ) भाव यानी अक्षरनामक
-परब्रह्म परमात्मा अत्यन्त भिन्न है। किससे उस पहले कहे हुए अव्यक्त से।
-भिन्न होनेपर भी किसी प्रकार समानता हो सकती है इस शंकाकी निवृत्तिके लिये
-कहते हैं कि वह इन्द्रियोंसे प्रत्यक्ष न होनेवाला अव्यक्तभाव अन्य --
-दूसरा है अर्थात् सर्वथा विलक्षण है। उससे पर है ऐसा कहा सो किससे पर है वह
-उस पूर्वोक्त भूतसमुदायके बीजभूत अविद्यारूप अव्यक्तसे परे है। ऐसा जो
-सनातन भाव अर्थात् सदासे होनेवाला भाव है वह ब्रह्मादि समस्त प्राणियोंका
-नाश होनेपर भी नष्ट नहीं होता।
+॥8.20॥ जिस अक्षरका पहले प्रतिपादन किया था उसकी प्राप्तिका उपाय ओमित्येकाक्षरं ब्रह्म इत्यादि कथनसे बतला दिया। अब उसी अक्षरके स्वरूपका निर्देश करनेकी इच्छासे यह बतलाया जाता है कि इस योगमार्गद्वारा अमुक वस्तु मिलती है --, तु शब्द यहाँ आगे वर्णन किये जानेवाले अक्षरकी उस पूर्वोक्त अव्यक्तसे विलक्षणता दिखलानेके लिये है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.20॥ अक्षरं ब्रह्म परममित्य् उपक्रम्य तद् अनुपयुक्तं
-किम् इदम् अन्यदुक्तमित्याशङ्क्य वृत्तम् अनूद्यानन्तर-ग्रन्थ-संगतिम् आह --
-**यद् उपन्यस्तम् इति।** अक्षर-स्वरूपे निर्दिदिक्षिते
-तस्मिन् पूर्वोक्त-योग-मार्गस्य कथम् उपयोगः स्याद् इत्य् आशङ्क्य
-तत्-प्राप्त्य्-उपायत्वेनेत्याह -- **अनेनेति।** गन्तव्यम् इति
-योग-मार्गोक्तिरुपयुक्तेति शेषः।  
-पूर्वोक्ताद् अव्यक्ताद् इति संबन्धः।  
-पर-शब्दस्य
-व्यतिरिक्त-विषयत्वे तुशब्देन वैलक्षण्यम् उक्त्वा
-पुनर् अन्य-शब्द-प्रयोगात्पौनरुक्त्यमित्याशङ्क्याह -- **व्यतिरिक्तत्व इति।**
-तुना द्योतितं वैलक्षण्यम् अन्य-शब्देन प्रकटितम्।  
-यतो भिन्नेष्व् अपि भाव-भेदेषु
-सालक्षण्यमालक्ष्यते ततश्चाव्यक्ताद् भिन्नत्वे ऽपि ब्रह्मणस् तेन
-सादृश्यम् आशङ्कते तन्-निवृत्त्य्-अर्थम् अन्य-पदम् इत्यर्थः।  
-यद् वा पर-शब्दस्य
-प्रकृष्ट-वाचिनो भाव-विशेषणार्थत्वे  
+॥8.20॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलाऩदु ऎऩ्ऱाल् (अव्यक्तत्तैक् काट्टिलुम् ) वेऱाऩदु। एऩॆऩिल् मुऩ्ऩाल् कूऱबट्टुळ्ळदाल् (तु) ऎऩ्ऱ सप्तमाऩदु विळक् कप्पट्ट अक्षरमाऩदु अव्यक्तत्तैक् काट्टिलुम् वेऱाऩदु ऎऩ्ऱ वेऱ्ऱुमैत् तऩ्मैयै विळक्कुवदऱ्काग कूऱप्पट्टदु। (पाव:) ऎऩ्ऱाल् अक्षरम् ऎऩप्पडुम् परप्रह्मम्।
+
+</details>
+
+</details>
+
+  
+**भावः** अक्षराख्यं परं ब्रह्म।   
+व्यतिरिक्तत्वे सत्य् अपि सालक्षण्य-प्रसङ्गो ऽस्तीति  
+तद् विनिवृत्त्य्-अर्थम् आह -- **अन्यः** इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+He is bhavah, the Reality, the supreme Brahman called the Immutable. Even though different, there is the possibility of similarlity of characteristics.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( वह अव्यक्त ) भाव यानी अक्षरनामक परब्रह्म परमात्मा अत्यन्त भिन्न है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अक्षरं ब्रह्म परममित्य् उपक्रम्य तद् अनुपयुक्तं किम् इदम् अन्यदुक्तमित्याशङ्क्य वृत्तम् अनूद्यानन्तर-ग्रन्थ-संगतिम् आह -- **यद् उपन्यस्तम् इति।** अक्षर-स्वरूपे निर्दिदिक्षिते तस्मिन् पूर्वोक्त-योग-मार्गस्य कथम् उपयोगः स्याद् इत्य् आशङ्क्य तत्-प्राप्त्य्-उपायत्वेनेत्याह -- **अनेनेति।** गन्तव्यम् इति योग-मार्गोक्तिरुपयुक्तेति शेषः। पूर्वोक्ताद् अव्यक्ताद् इति संबन्धः। पर-शब्दस्य व्यतिरिक्त-विषयत्वे तुशब्देन वैलक्षण्यम् उक्त्वा पुनर् अन्य-शब्द-प्रयोगात्पौनरुक्त्यमित्याशङ्क्याह -- **व्यतिरिक्तत्व इति।** तुना द्योतितं वैलक्षण्यम् अन्य-शब्देन प्रकटितम्। यतो भिन्नेष्व् अपि भाव-भेदेषु सालक्षण्यमालक्ष्यते ततश्चाव्यक्ताद् भिन्नत्वे ऽपि ब्रह्मणस् तेन सादृश्यम् आशङ्कते तन्-निवृत्त्य्-अर्थम् अन्य-पदम् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वेऱाय् इरुन्दालुम् ऒरे लक्षणमुडैयदु ऎऩ एऱ्पडलाम् ऎऩ्बदाल् अदै निविर्त्ति सॆय्वदऱ्काग (अऩ्य) ऎऩ्ऱु कूऱप्पट्टदु। अन्द वेऱाऩ अव्यक्तमाऩदु इन्दिरियङ्गळुक्कु ऎट्टाददु।
+
+</details>
+
+</details>
+
+  
+अन्यः विलक्षणः।   
+,स च **अव्यक्तः** अनिन्द्रिय-गोचरः।   
+परस् तस्मात् इत्य्-उक्तम् कस्मात् पुनः परः पूर्वोक्तात् भूत-ग्राम-बीज-भूतात् अविद्यालक्षणात् **अव्यक्तात्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, for obviating this the Lord says: anyah, the other, of a different characteristic, and He is the Immutable which is beyond the range of the organs. It has been said that He is distinct from that. From what, again is He distinct; Avyaktat, from the Unmaifested spoken of earlier, which is the seed of the multitude of beings, and which is characterized as ignorance (avidya) \[Ast. adds, 'anyah vilaksanah, bhavah ityabhiprayah: The meaning is that the Reality is different and distinct (form that Unmanifested).-Tr.\] He is sanatnah, eternal.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किससे उस पहले कहे हुए अव्यक्त से। भिन्न होनेपर भी किसी प्रकार समानता हो सकती है इस शंकाकी निवृत्तिके लिये कहते हैं कि वह इन्द्रियोंसे प्रत्यक्ष न होनेवाला अव्यक्तभाव अन्य -- दूसरा है अर्थात् सर्वथा विलक्षण है। उससे पर है ऐसा कहा सो किससे पर है वह उस पूर्वोक्त भूतसमुदायके बीजभूत अविद्यारूप अव्यक्तसे परे है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यद् वा पर-शब्दस्य प्रकृष्ट-वाचिनो भाव-विशेषणार्थत्वे  
 पुनर्-उक्ति-शङ्कैव नास्तीति द्रष्टव्यम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदैक्काट्टिलुम् मेलाऩदु ऎऩ्ऱु कूऱप्पट्टदु। अदु ऎदैविड मेलाऩदु?
+
+मुऩ्बु कूऱप्पट्ट पिराणिक्कूट्टङ्गळिऩ् कारणमाऩ अवित्तिया लक्षणमाऩ अव्यक्तत्तैक् काट्टिलुम् (पिरह्म् माऩदु मेलाऩदु) ऎप्पॊऴुदुम् इरुप्पदो अदु पिरह्मम्। अऴियक्कूडिय पिरह्म्मा मुदलिय ऎल्ला पूदङ्गळ् अऴिन्दालुम् अदु अऴिविल्लाददु।
+
+</details>
+
+</details>
+
+अन्यः  
+विलक्षणः भावः इत्य् अभिप्रायः।   
+**सनातनः** चिरन्तनः **यः सः** भावः **सर्वेषु भूतेषु** ब्रह्मादिषु **नश्यत्सु न विनश्यति**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Bhavah, the Reality; yah sah, who is such; na, does not; vinasyati, get destroyed; when sarvesu bhutesu, all beings, beginning from Brahma; nasyatsu, get destroyed.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा जो सनातन भाव अर्थात् सदासे होनेवाला भाव है वह ब्रह्मादि समस्त प्राणियोंका नाश होनेपर भी नष्ट नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 अनादि-भावस्याक्षरस्याविनाशित्वम्  
-अर्थ-सिद्धं समर्थयते -- **यः स भाव इति।**
-सर्वं हि विनश्यद् विकार-जातं पुरुषान्तं विनश्यति स तु
-विनाश-हेत्व्-अभावान्न,विन(नं)ष्टुमर्हतीत्यर्थः।
+अर्थ-सिद्धं समर्थयते -- **यः स भाव इति।** सर्वं हि विनश्यद् विकार-जातं पुरुषान्तं विनश्यति स तु विनाश-हेत्व्-अभावान्न,विन(नं)ष्टुमर्हतीत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥8.20॥ एवं ब्रह्म-भुवनान्तानामावृत्तिं व्याख्याय
-यत् प्राप्तानाम् आवृत्तिर् नास्ति तद् अक्षरं परमं ब्रह्मेत्युपक्रान्तं वस्तु
-लक्षयति -- **परस् तस्माद् इति** त्रिभिः।  
-पर इति।
-तस्माद् अव्यक्ताद् भूत-ग्राम-बीज-भूताद् अविद्या-लक्षणाद् अनृतात् अन्यो ऽत्यन्त-विलक्षणो
-भावः सत्ता।  
+॥8.20॥ एवं ब्रह्म-भुवनान्तानामावृत्तिं व्याख्याय यत् प्राप्तानाम् आवृत्तिर् नास्ति तद् अक्षरं परमं ब्रह्मेत्युपक्रान्तं वस्तु लक्षयति -- **परस् तस्माद् इति** त्रिभिः।  
+पर इति। तस्माद् अव्यक्ताद् भूत-ग्राम-बीज-भूताद् अविद्या-लक्षणाद् अनृतात् अन्यो ऽत्यन्त-विलक्षणो भावः सत्ता।  
 तुशब्दात् पराभिमतं सत्तासामान्यं वारयति।  
-तस्य सामान्यादिभ्यो
-व्यावृत्तत्वात्।  
+तस्य सामान्यादिभ्यो व्यावृत्तत्वात्।  
 अस्य च सर्वानुगतत्वात्।  
 सनातनो नित्यैकरूपः।  
-उपाधिमान्
-हि उपाधि-विक्रियया नित्यं विक्रियत इव भाति।  
-अयं त्वन्-उपाधित्वान्नित्यैक-रूप
-एव यः स भावः सर्वेषु भूतेषु वियदादिषु नश्यत्सु न विनश्यति
-केवल-सत्ता-रूपत्वात्।  
+उपाधिमान् हि उपाधि-विक्रियया नित्यं विक्रियत इव भाति।  
+अयं त्वन्-उपाधित्वान्नित्यैक-रूप एव यः स भावः सर्वेषु भूतेषु वियदादिषु नश्यत्सु न विनश्यति केवल-सत्ता-रूपत्वात्।  
 एतेन तस्य काल-त्रयाबाध्यत्वं नित्यत्वं चोक्तम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥8.20॥ अक्षरं ब्रह्म परममित्य् उपक्रम्योमित्य् एकाक्षरं ब्रह्मेत्यादिना
-तत्-प्राप्त्य्-उपाय उपदिष्टः अथेदानीमक्षरस्य प्राप्यस्य स्वरुपम् आह -- पर
-इत्य्-आदिना।  
-तस्मात्त्व-व्यक्ताद् भूत-ग्राम-बीज-भूताविद्या-लक्षणात् परो
-व्यक्तिरिक्तो भिन्नः।  
+॥8.20॥ अक्षरं ब्रह्म परममित्य् उपक्रम्योमित्य् एकाक्षरं ब्रह्मेत्यादिना तत्-प्राप्त्य्-उपाय उपदिष्टः अथेदानीमक्षरस्य प्राप्यस्य स्वरुपम् आह -- पर इत्य्-आदिना।  
+तस्मात्त्व-व्यक्ताद् भूत-ग्राम-बीज-भूताविद्या-लक्षणात् परो व्यक्तिरिक्तो भिन्नः।  
 अव्यक्तात् हिरण्य-गर्भाद् इति वा।  
-अस्मिन् पक्षेमहतः
-परम-व्यक्तम् अव्यक्तात् पुरुषः परः।  
-पुरुषान्न परं किंचित्सा काष्ठा सा परा
-गतिः इति श्रुत्या हरिण्यगर्भान् महानात्मेत्यनेन
-प्रतिपादितात्पत्वम् अव्यक्त-शब्द-प्रतिपादिताया मूल-प्रकृतेर् उक्तं
-तद् अनुरोधेनात्रापि हिरण्य-गर्भात् परस्य मूल-प्रकृति-बोधकस्याव्यक्त-शब्दस्य
-ग्रहणः प्राप्तोतीति।  
-इमं पक्षं विहायाचार्यैर् अव्यक्तात् पुरुषः परः इति
-श्रुतिर् अनुसृता।  
-तुशब्दः
-संसार-बीज-भूतान् मूल-प्रकृति-शब्दाव् आच्याद् अव्यक्तान् मोक्षाख्यस्य
-सकल-प्रपञ्च-शून्यस्य परमानन्दैक-घनस्य परमात्मनो ऽव्यक्तस्याक्षरस्य
-वैलक्षण्यद्योतनार्थः।  
+अस्मिन् पक्षेमहतः परम-व्यक्तम् अव्यक्तात् पुरुषः परः।  
+पुरुषान्न परं किंचित्सा काष्ठा सा परा गतिः इति श्रुत्या हरिण्यगर्भान् महानात्मेत्यनेन प्रतिपादितात्पत्वम् अव्यक्त-शब्द-प्रतिपादिताया मूल-प्रकृतेर् उक्तं तद् अनुरोधेनात्रापि हिरण्य-गर्भात् परस्य मूल-प्रकृति-बोधकस्याव्यक्त-शब्दस्य ग्रहणः प्राप्तोतीति।  
+इमं पक्षं विहायाचार्यैर् अव्यक्तात् पुरुषः परः इति श्रुतिर् अनुसृता।  
+तुशब्दः संसार-बीज-भूतान् मूल-प्रकृति-शब्दाव् आच्याद् अव्यक्तान् मोक्षाख्यस्य सकल-प्रपञ्च-शून्यस्य परमानन्दैक-घनस्य परमात्मनो ऽव्यक्तस्याक्षरस्य वैलक्षण्यद्योतनार्थः।  
 भावः सत्ता-स्वरुपः अक्षराख्यं परं ब्रह्म।  
-स्वरूपो
-व्यतिरिक्तत्वे ऽपि लक्षणैक्य-व्यावृत्त्य्-अर्थं तुना द्योतितम् अर्थं
-तद् वाचकेनाप्याहान्य इति।  
+स्वरूपो व्यतिरिक्तत्वे ऽपि लक्षणैक्य-व्यावृत्त्य्-अर्थं तुना द्योतितम् अर्थं तद् वाचकेनाप्याहान्य इति।  
 विलक्षण इत्य् अर्थः।  
-यद् वा पर-शब्दस्य
-प्रकृष्ट-वाचिनो भावे विशेषणार्थत्वेन  
-पुनर्-उक्तिशंङ्कैव नास्तीत्येके।
-आचार्यैस् तु निकृष्टात् प्रकृष्टस्य
-विलक्षणत्व-व्यतिरिक्तत्व–ध्रौव्याक्तु-शब्दयोर् उभयोर् अपि वैयथर्यम् अभिप्रेत्य
-सुगमत्वाद् वायं पक्षस्त्य्-अक्तः।  
+यद् वा पर-शब्दस्य प्रकृष्ट-वाचिनो भावे विशेषणार्थत्वेन  
+पुनर्-उक्तिशंङ्कैव नास्तीत्येके। आचार्यैस् तु निकृष्टात् प्रकृष्टस्य विलक्षणत्व-व्यतिरिक्तत्व–ध्रौव्याक्तु-शब्दयोर् उभयोर् अपि वैयथर्यम् अभिप्रेत्य सुगमत्वाद् वायं पक्षस्त्य्-अक्तः।  
 वैलक्षण्यं स्फुटयति।  
-सनातनः चिरंतनः यः
-सर्वेषु भूतेषु हिरण्य-गरभादिषु विनयश्यत्सु न विनश्यति स भावः
-परमात्मेत्यर्थः।  
-तथाच सना-तन्तवे सति अनश्वरत्वं परमात्म-लक्षणं नाव्यक्त
-इति भावः।
+सनातनः चिरंतनः यः सर्वेषु भूतेषु हिरण्य-गरभादिषु विनयश्यत्सु न विनश्यति स भावः परमात्मेत्यर्थः।  
+तथाच सना-तन्तवे सति अनश्वरत्वं परमात्म-लक्षणं नाव्यक्त इति भावः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥8.20॥ एवम् अवशानाम् उत्पत्ति-विनाश-प्रदर्शनेनआ ब्रह्म-भुवनाल् लोकाः पुनर्-आवर्तिनः
-इत्य् एतद् व्याख्यातं अधुनामाम् उपेत्य  
-पुनर् जन्म न विद्यते इत्य् एतद् व्यांचष्टे
-द्वाभ्याम् --
-तस्माच् चराचर-स्थूल-प्रपञ्च-कारणभूताद्धिरण्य-गर्भाख्याद् अव्यक्तात् परो
-व्यतिरिक्तः श्रेष्ठो वा,तस्यापि कारण-भूतः।  
-व्यतिरेके ऽपि सालक्षण्यं
-स्याद् इति नेत्याह -- अन्यो ऽत्यन्त-विलक्षणः।  
-न तस्य प्रतिमा अस्ति इति
-श्रुतेः।  
-अव्यक्तो रूपादि-हीनतया चक्षुराद्यगोचरो भावः कल्पितेषु सर्वेषु
-कार्येषु सद्-रूपेणानुगतः।  
+॥8.20॥ एवम् अवशानाम् उत्पत्ति-विनाश-प्रदर्शनेनआ ब्रह्म-भुवनाल् लोकाः पुनर्-आवर्तिनः इत्य् एतद् व्याख्यातं अधुनामाम् उपेत्य  
+पुनर् जन्म न विद्यते इत्य् एतद् व्यांचष्टे द्वाभ्याम् -- तस्माच् चराचर-स्थूल-प्रपञ्च-कारणभूताद्धिरण्य-गर्भाख्याद् अव्यक्तात् परो व्यतिरिक्तः श्रेष्ठो वा,तस्यापि कारण-भूतः।  
+व्यतिरेके ऽपि सालक्षण्यं स्याद् इति नेत्याह -- अन्यो ऽत्यन्त-विलक्षणः।  
+न तस्य प्रतिमा अस्ति इति श्रुतेः।  
+अव्यक्तो रूपादि-हीनतया चक्षुराद्यगोचरो भावः कल्पितेषु सर्वेषु कार्येषु सद्-रूपेणानुगतः।  
 अतएव सनातनो नित्यः।  
-तुशब्दो
-हेयाद् अनित्याद् अव्यक्ताद् उपादेयत्वं नित्यस्य  
-अव्यक्तस्य वैलक्षण्यं सूचयति।
-एतादृशो यो भावः हिरण्यगर्भ इव सर्वेषु भूतेषु न श्यत्स्वपि न विनश्यति
-उत्पद्यमानेष्व् अपि नोत्पद्यत इत्य् अर्थः।  
-हिरण्य-गर्भस्य तु कार्यस्य
-भूताभिमानित्वात् तद् उत्पत्ति-विनाशाभ्यां युक्ताव् एवोत्पत्ति-विनाशौ न तु
-तद् अनभिमानिनो ऽकार्यस्य परमेश्वरस्येति भावः।
+तुशब्दो हेयाद् अनित्याद् अव्यक्ताद् उपादेयत्वं नित्यस्य  
+अव्यक्तस्य वैलक्षण्यं सूचयति। एतादृशो यो भावः हिरण्यगर्भ इव सर्वेषु भूतेषु न श्यत्स्वपि न विनश्यति उत्पद्यमानेष्व् अपि नोत्पद्यत इत्य् अर्थः।  
+हिरण्य-गर्भस्य तु कार्यस्य भूताभिमानित्वात् तद् उत्पत्ति-विनाशाभ्यां युक्ताव् एवोत्पत्ति-विनाशौ न तु तद् अनभिमानिनो ऽकार्यस्य परमेश्वरस्येति भावः।
 </details>
 
 <details><summary>रामरायः - २०</summary>
@@ -1142,6 +1161,10 @@ beginning from Brahma; nasyatsu, get destroyed.
 <details><summary>Mahadeva Sastri</summary>
 
 But that other eternal Unmanifested Being, distinct from this Unmanifested (Avyakta),—He does not perish when all creatures perish.
+
+In viii. 13, etc., has been shown the way, by which to reach the Imperishable (Akshara) described above. Now, with a view to indicate the nature of the Akshara, with a view thus to specify that so and so is the thing to be reached by this path of Yoga, the Lord proceeds as follows:
+
+'But' indicates that the Akshara who is to be described now is distinct from the Avyakta. Being: the Supreme, the Para-Brahman, called the Akshara. Though distinct from the Avyakta, one may suppose that He is of the same nature as the Avyakta. To remove this impression, the Lord qualifies Him by 'other', meaning thereby that He is of a different nature from the Avyakta. He is unmanifested, imperceptible to the senses. He is distinct from the Avyakta mentioned above, which is Avidyâ itself, the seed of the whole multitude of created beings; that is to say, He is of quite a different nature from the Avyakta. He does not perish when all beings from Brahmâ downwards perish.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1178,6 +1201,23 @@ But that other eternal Unmanifested Being, distinct from this Unmanifested (Avya
 सो ऽयं मद्-भावो ब्रह्मादि-स्तम्बान्तेषु सर्वेषु भूतेषु नश्यत्स्वपि न विनश्यति, परमार्थ-सत्यत्वादित्यर्थः ।  
 पूर्वोक्तो यो ऽव्यक्तो भावः तस्याक्षरत्वं साधयति--
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+विलक्षणः परो व्यतिरिक्तः भिन्नः अन्यो विलक्षणः, तुना द्योतितमपि वैलक्षण्यं वाचकशब्दद्वारा स्फुटीकृतम् । सनातनश्चिरन्तनः, अव्यक्तोऽनिन्द्रियगोचरो भावोऽक्षराख्यं परं ब्रह्म योऽस्ति स भावः सर्वेषु भूतेषु ब्रह्मादिषु नश्यत्सु (अपि) न विनश्यति । ततश्च अविद्यातः परब्रह्मणोऽक्षराख्यस्य अत्यन्तमेव वैलक्षण्यं बोधितं भवति । ननु पूर्वत्र न अविद्यालक्षणोऽव्यक्त उक्तः । ब्रह्मणः स्वापावस्थालक्षण एवोक्त इति तस्मादित्यस्य कथं पूर्वोक्तादित्यर्थः स्यादिति ? नैष दोषः । आब्रह्मभुवनादित्यत्र (८।१६) हिरण्यगर्भस्य कालपरिच्छिन्नत्वम् उक्तम् । तत एव तन्नाशाधिकरणभूता अविद्याऽपि उक्तप्रायैवेति । अतस्तस्मादित्यस्य पूर्वोक्तादित्यर्थः । भिन्नत्वेऽपि सालक्षण्यं स्यात् तन्माभूदिति अन्यशब्दप्रयोगः ।  
+अवतरणम्-यथोक्ते अव्यक्ते अक्षरे भावे श्रुतेः सम्मतिमाहअव्यक्तेति । व्याख्या-तमाहुरिति तच्छब्देन प्रतिनिर्देशाद् यच्छब्दस्याऽध्याहारः । यो भावोऽव्यक्त इति अक्षर इति च उक्तः पूर्वत्र अस्मिन्प्रकरणे । यो भावः परब्रह्माख्य इत्यर्थः । तं भावं परब्रह्माख्यम्, श्रुतयः परमां गतिम् आहुः कथयन्ति -ऽपुरुषान्न परं किञ्चित् सा काष्ठा सा परा गतिः ॥ऽ (कठो.) इत्याद्याः । परमां प्रकृष्टां निरतिशयाम्, गतिं गन्तव्यमित्यर्थः । यं भावम् अक्षराऽव्यक्तशब्दितं, प्राप्य गत्वा, योगिनो न निवर्तन्ते न आवर्तन्ते संसाराय इति शेषः । तद् मम विष्णोः परमं निरतिशयं धाम पदं स्थानम् अस्तीति शेषः । अत्र विष्णोः परमधाम्नश्च भेदेऽपि राहोः शिर इतिवदुपचारात् षष्ठी । तथा च श्रुतिः-ऽतद् विष्णोः परमं पदम्ऽ (कठो.) इति ।  
+अवतरणम् -तस्य विष्णोः परमपदस्य लब्धेरुपायमाह - पुरुष इति । व्याख्या-हे पार्थ, सः अव्यक्तोऽक्षर इत्युक्तः परः प्रकृष्टो विरतिशयः यस्मात्परं न किंचिदस्ति सः पुरुषः पुरिशयत्वात् पूर्णत्वाद्वा पुरुषः परमात्मा, अनन्यया आत्मविषयया ज्ञानलक्षणया भक्त्या तु एव लभ्यः प्राप्यः । ऽतु शब्दोऽवधारणार्थःऽ इत्यानन्दगिरिः । ऽभक्तिर्भजनं सेवा प्रदक्षिणप्रणामादिस्तां
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तस्माद्भूतग्रामबीजाद्धिरण्यगर्भाख्यादव्यक्तात्पर उत्कृष्टः, स्वाध्यस्तहिरण्यगर्भादिमकल्पप्रपञ्चसत्तास्फूर्तिप्रदत्वेन तदधिष्ठानतया ततः श्रेष्ठ इति यावत् । तदधिष्ठानत्वादेव ततोऽन्यः अव्यक्तः अस्पष्टस्वरूपश्च, सर्वथा ज्ञातेऽज्ञाते वा वस्तुन्यध्यासयोगात् । एवं सर्वादिभूतहिरण्यगर्भाधिष्ठानत्वादेव सनातनश्चिरंतनः; एवंभूतो यो भावः पदार्थः सर्वेषु स्वाध्यस्तेषु हिरण्यगर्भादिभूतेषु नश्यत्स्वपि न विनश्यति ॥  
+नन्वस्त्वेवमव्यक्तभावस्याविनाशित्वम्; ऽमामुपेत्य पुनर्जन्म न विद्यतेऽ इति त्वां प्रास्यपुनरावृत्तिः किमायातम् ? अत आह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+परस्तस्मादिति । तस्मात् चराचरस्थूलप्रपंचकारणभूतात् अव्याकृतात् हिरण्यगर्भाख्यात् परः व्यतिरिक्तः वा श्रेष्ठः अन्यः विलक्षणः अव्यक्तः केनापि प्रकारेण व्यक्तः स्पष्टः न भवतीति अव्यक्तः रूपादिहीनतया चक्षुराद्यगोचरः अस्पष्टः भावः सद्बुफ़्फ़ेर्प‍ता सनातनः चिरंतनः एतादृशः यः भावः । अस्ति इति शेषः । सः भावः हिरण्यगर्भ इव सर्वेषु समग्रेषु भूतेषु चराचरभूतेषु नश्यत्सु सत्सु न विनश्यति उत्पद्यमानेष्वपि नोत्पद्यते हिरण्यगर्भस्य तु कार्यस्य भूताभिमानित्वात् उत्पत्तिविनाशाभ्यां युक्तत्वं उत्पत्तिविनाशौ न तु परमेश्वरस्य ।
 </details>
 </details>
 
@@ -1188,24 +1228,29 @@ But that other eternal Unmanifested Being, distinct from this Unmanifested (Avya
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥8.20 -- 8.21॥ अव्यक्तो भगवान्यं प्राप्य न निवर्तन्ते इतिमामुपेत्य
-\[8।15\] इत्यस्य परामर्शात्। अव्यक्तं परमं विष्णुं इति प्रयोगाच्च गारुडे।
-धाम स्वरूपं तेजस्स्वरूपंतेजस्स्वरूपं च गृहं प्राज्ञैर्धामेति गीयते
-इत्यभिधानात्।
+॥8.20 -- 8.21॥ अव्यक्तो भगवान्यं प्राप्य न निवर्तन्ते इतिमामुपेत्य \[8।15\] इत्यस्य परामर्शात्। अव्यक्तं परमं विष्णुं इति प्रयोगाच्च गारुडे। धाम स्वरूपं तेजस्स्वरूपंतेजस्स्वरूपं च गृहं प्राज्ञैर्धामेति गीयते इत्यभिधानात्।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥8.20 -- 8.21॥ इदानीमव्यक्ताख्यात्मेति यदुक्तं तत्साधयितुमाह --
-**अव्यक्त** इति। मामुपेत्य \[8।1516\] इत्युक्तार्थस्ययं प्राप्य न
-निवर्तन्ते इत्यव्यक्तविषयतया परामर्शात्। न केवलमव्यक्तशब्दो युक्तिबलात्
-भगवति नीयते। किन्तु वाचकस्य तस्येत्याह -- **अव्यक्तमि**ति। कथं तर्हि
-भगवता व्यक्तस्य स्वस्थानत्वमुच्यते इत्यत आह -- **धामे**ति।
+॥8.20 -- 8.21॥ इदानीमव्यक्ताख्यात्मेति यदुक्तं तत्साधयितुमाह -- **अव्यक्त** इति। मामुपेत्य \[8।1516\] इत्युक्तार्थस्ययं प्राप्य न निवर्तन्ते इत्यव्यक्तविषयतया परामर्शात्। न केवलमव्यक्तशब्दो युक्तिबलात् भगवति नीयते। किन्तु वाचकस्य तस्येत्याह -- **अव्यक्तमि**ति। कथं तर्हि भगवता व्यक्तस्य स्वस्थानत्वमुच्यते इत्यत आह -- **धामे**ति।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 But the Supreme, the Unmanifest, is a thing entirely different from the manifested, and He is eternal—He who does not perish when all the beings do perish.
+
+V. A thing entirely different: absolutely independent Being. (20.)
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात् सनातन इत्यत्र तस्मात् भूतग्रामात् अन्यः भिन्नः परः उत्तमः भावः परमात्माख्यः पदार्थः अव्यक्ता- दप्यव्यक्तः ।
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+तस्मात् स्थूलसूक्ष्मादिनानारूपात् व्यक्तात् चक्षुरादिगोचरात् अव्यक्तः चक्षुराद्यगोचरः भावः स्वतन्त्रः अन्यः भिन्नः परः उत्कृष्टो नियामकतया सनातनः सदैकाकारः। तुशब्दो हेयादनित्यादुपादेयत्वाव्यक्तत्वादिना वैलक्षण्यं सूचयति। सर्वेषु भूतेषु नश्यत्सु अवस्थन्तरं प्राप्नुवत्स्वपि न विनश्यति नावस्थान्तरं प्राप्नोति। ‘सदैकरूपरूपाय विष्णवे प्रभविष्णवे¹’² इति वैष्णवोक्तेः। तस्य तद्वैभवस्य चान्यथाभावरूपनाशोत्पत्त्याद्यभावात् तत्साम्यं गतानां न पुनरावृत्तिरिति भावः।
 </details>
 </details>
 
@@ -1238,19 +1283,12 @@ But the Supreme, the Unmanifest, is a thing entirely different from the manifest
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥8.20॥ व्यक्तिसम्बन्धाद्व्यक्तसंज्ञको जीव आब्रह्मपर्यन्त उक्तः।
-तस्मात्क्षरादन्योऽव्यक्तः व्यक्तिरहितः परो गुणातीतश्च सनानतः
-व्यक्तिमत्सु सर्वेषु नश्यत्सु न नश्यति अनुच्छित्तिधर्मत्वात्।
+॥8.20॥ व्यक्तिसम्बन्धाद्व्यक्तसंज्ञको जीव आब्रह्मपर्यन्त उक्तः। तस्मात्क्षरादन्योऽव्यक्तः व्यक्तिरहितः परो गुणातीतश्च सनानतः व्यक्तिमत्सु सर्वेषु नश्यत्सु न नश्यति अनुच्छित्तिधर्मत्वात्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥8.20॥ एवं तेषां पुनरुद्गममुक्त्वा स्वप्राप्तौ तदभावाय
-स्वस्थानस्वरूपमाह -- परस्तस्मादिति। तुशब्देन पूर्वस्य परत्वं
-व्यावर्त्तयति तस्मात्पूर्वोत्पत्तिकारणात्मकादन्यो भावः अव्यक्तः तस्यापि
-मूलभूत इत्यर्थः। अव्यक्तात्सनातनः अनादिसिद्धः परः सर्वोत्तम इत्यर्थः।
-तत्स्वरूपमाह -- यः सर्वेषु भूतेषु नश्यत्सु सत्सु न विनश्यति न
-विकारमाप्नोतीत्यर्थः।
+॥8.20॥ एवं तेषां पुनरुद्गममुक्त्वा स्वप्राप्तौ तदभावाय स्वस्थानस्वरूपमाह -- परस्तस्मादिति। तुशब्देन पूर्वस्य परत्वं व्यावर्त्तयति तस्मात्पूर्वोत्पत्तिकारणात्मकादन्यो भावः अव्यक्तः तस्यापि मूलभूत इत्यर्थः। अव्यक्तात्सनातनः अनादिसिद्धः परः सर्वोत्तम इत्यर्थः। तत्स्वरूपमाह -- यः सर्वेषु भूतेषु नश्यत्सु सत्सु न विनश्यति न विकारमाप्नोतीत्यर्थः।
 </details>
 </details>
 
@@ -1260,11 +1298,50 @@ But the Supreme, the Unmanifest, is a thing entirely different from the manifest
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥8.20॥ लोकानामनित्यत्वं प्रपञ्चय परमेश्वरस्वरूपस्य नित्यत्वं
-प्रपञ्चयति **-- पर इति द्वाभ्याम्।** तस्माच्चराचरकारणभूतादव्यक्तात्परः
-तस्यापि कारणभूतो योऽन्यस्तद्विलक्षणोऽव्यक्तश्चक्षुराद्यगोचरो भावः
-सनातनोऽनादिः स तु सर्वेषु कार्यकारणलक्षणेषु भूतेषु नश्यत्स्वपि न
-विनश्यति।
+॥8.20॥ लोकानामनित्यत्वं प्रपञ्चय परमेश्वरस्वरूपस्य नित्यत्वं प्रपञ्चयति **-- पर इति द्वाभ्याम्।** तस्माच्चराचरकारणभूतादव्यक्तात्परः तस्यापि कारणभूतो योऽन्यस्तद्विलक्षणोऽव्यक्तश्चक्षुराद्यगोचरो भावः सनातनोऽनादिः स तु सर्वेषु कार्यकारणलक्षणेषु भूतेषु नश्यत्स्वपि न विनश्यति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/08_axara-para-brahma-yo/20_parastasmAttu.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तस्माद् उक्त-लक्षणाद् अव्यक्तात् प्रजापतेर् हिरण्यगर्भात् सकाशात् परः श्रेष्टः । हिरण्यगर्भस्यापि कारणभूतो यो ऽन्यः खल्व् अव्यक्तो भावः सनातनो ऽनादिः ॥२०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+तद् एवं कर्म-तन्त्राणां जन्म-विनाश-दर्शनेन आब्रह्म-भुवनात् इत्य् एतद् विवृतम् । अथ माम् उपेत्यैतद् विवृणोति परस् तस्माद् इति । तस्माद् उत्क-रूपाद् अव्यक्ताद् ब्रह्मणो हिरण्यगर्भाद् अन्यो यो भावः पदार्थः परः श्रेष्ठस् ततो ऽत्यन्त-विलक्षणस् तस्योपास्य इत्य् अर्थः । अतिवैलक्षण्यम् आह अव्यक्त इति । आतम्-विग्रहत्वात् प्रत्यक् इत्य् अर्थः । प्रसादितस् तु प्रत्यक्षो ऽपि भवतीत्य् उक्तं प्राक् । सनातनो ऽनादिः । स खलु हिरण्यगर्भ-पर्यन्तेषु सर्वेषु भूतेषु न विनश्यति ॥२०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/08_axara-para-brahma-yo/20_parastasmAttu.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+प्रकृतिवियुक्तात्मस्वरूपं तु जन्ममरणादिभाववर्जितं हिरण्यगर्भादपि श्रेष्ठं तत्प्राप्तानामपि पुनरावृत्तिर्न भवतीत्याह-पर इति द्वाभ्याम् । तस्मात्पूर्वोक्ताच्चराचरभूतग्रामकारणाद्धिरण्यगर्भाख्यादव्यक्तात्प्रकृतिसंसृष्टात्परः प्रकृतिवियुक्ततयोत्कृष्टो भावोऽन्यो भिन्नः अव्यक्तः शास्त्रमन्तरेण केनचित्प्रमाणे न व्यज्यत इत्यव्यक्तः, सनातनः सदैकरूपतया नित्यः । नित्यत्वमेव साधयति-य इति । एतादृशो यो भावः स सर्वेषु भूतेषु स्थावरजङ्गमेषु नश्यत्सु अभावं गच्छत्सु न विनश्यति विनाशमभावं न प्राप्नोति ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(परस् तस्मात् तु भावो ऽन्यो व्यक्तो ऽव्यक्तात् सनातनः । यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ )
+
+पर इति । परस् तत्काष्ठा । सर्वज्ञो ऽव्यक्तः करणागोचरत्वात् । तस्माद् अव्यक्तात् पूर्वोक्ताद् अचेतनाद् अयं चेतनः परमात्मा सनातनो नित्यः (परः) । कथम् । यः स सर्वेषु नश्यत्सु न विनश्यति । सो ऽयम् ईश्वरः प्रतिपत्तव्यः ॥ २० ॥
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवं जीवानामपि उत्पत्तिप्रलयपरवशत्वेन क्षरत्वमेवेत्युक्त्वा तद्विलक्षणस्य परमात्मनः सदा अक्षररूपत्वमाह । तस्मादुक्तादव्यक्तात् प्रलयकालेऽव्यक्तभावमापन्नात् जीवादपि उत्कृष्टोऽन्यो यो भावः पदार्थः सनातनः सदैकरूपतया वर्तमानः अव्यक्तः सदैव चाव्यक्तरूपो ह्यमूर्तः परमात्मा अस्ति सः सर्वेषु भूतेषु नश्यत्स्वपि उक्तप्रलयकाले न विनश्यति ॥ २० ॥
+</details>
 
 </details>
 
@@ -1273,6 +1350,11 @@ But the Supreme, the Unmanifest, is a thing entirely different from the manifest
 <div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/20_parastasmAttu.md">
 
 <details open><summary><h2>English …{Loading}…</h2></summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+8.20 There is, however, another non-manifest being than this non-manifest entity, which is eternal; this is not destroyed when all entities are destroyed.
+</details>
+
 <details><summary>गम्भीरानन्दः</summary>
 
 8.20 But distinct from that Unmanifested is the other eternal unmainfest Reality, who does not get destroyed when all beings get destroyed.
@@ -1295,19 +1377,45 @@ But the Supreme, the Unmanifest, is a thing entirely different from the manifest
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-8.20 परः higher; तस्मात् than that; तु but; भावः existence; अन्यः
-another; अव्यक्तः unmanifested; अव्यक्तात् than the unmanifested; सनातनः
-Eternal; यः who; सः that; सर्वेषु all; भूतेषु beings; नश्यत्सु when destroyed; न not; विनश्यति is destroyed.Commentary Another unmanifested in the ancient or eternal Para Brahman Who is distinct from the Unmanifested (Avyakta or Primordial Nature); Who is of ite a different nature. It is superior to Hiranyagarbha (the Cosmic Creative Intelligence) and the Unmanifested Nature because It is their cause. It is not destroyed when all the beings from Brahma down to the ants or the blade of grass are destroyed. (Cf.XV.17)
+8.20 परः higher; तस्मात् than that; तु but; भावः existence; अन्यः another; अव्यक्तः unmanifested; अव्यक्तात् than the unmanifested; सनातनः Eternal; यः who; सः that; सर्वेषु all; भूतेषु beings; नश्यत्सु when destroyed; न not; विनश्यति is destroyed.Commentary Another unmanifested in the ancient or eternal Para Brahman Who is distinct from the Unmanifested (Avyakta or Primordial Nature); Who is of ite a different nature. It is superior to Hiranyagarbha (the Cosmic Creative Intelligence) and the Unmanifested Nature because It is their cause. It is not destroyed when all the beings from Brahma down to the ants or the blade of grass are destroyed. (Cf.XV.17)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Beyond this Unmanifest there is another unmanifest eternal Being that does not perish when all creatures perish.
+
+After elucidating the impermanence of the worlds, the eternity of the Lord's nature is being elucidated in the two verses beginning with: Beyond etc. Beyond this Unmanifest, existing as the cause even of this Unmanifest (Prakriti) which is the cause of the moving and unmoving universe, is another unmanifest eternal Being, which is different from the said Unmanifest (Prakriti), and which is beyond the perception of the senses and beginningless, that does not perish even when all creatures, which are but causes and effects, perish.
 </details>
 
 <details><summary>Telang</summary>
 
 But there is another entity, unperceived and eternal, and distinct from this unperceived (principle), which is not destroyed when all entities are destroyed.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(8.20–24)*
+
+There is, however, another entity, unmanifest and eternal, which is beyond that unmanifest, and which is not destroyed when all the entities are destroyed. It is said to be unmanifest and indestructible. They call it the highest goal, attaining which no one hath to come back. That is my Supreme seat. That Supreme Being, O son of Pritha, He within whom are all entities, and by whom all this is permeated, is to be attained by reverence undirected to any other object. I will tell thee the times, O bull of Bharata's race, in which devotees departing (from this life) go, never to return, or to return. The fire, the Light, the day, the lighted fortnight, the six months of the northern solstice, departing from here, the persons knowing Brahma go through this path to Brahma.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But beyond this unmanifested, there is that other Unmanifested, Eternal Existence—That which is not destroyed at the destruction of all beings.
+
+> *Note:* This unmanifested—which being the seed of the manifested, is Avidyâ itself.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Therefore verily there existeth, higher than that unmanifested, another unmanifested, eternal, which in the destroying of all beings, is not destroyed.(20)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Therefore verily there existeth, higher than that unmanifested, another unmanifested, eternal, which, in the destroying of all beings, is not destroyed.(20)
+
+**परः** higher; **तस्मात्** than that; **तु** indeed; **भावः** nature; **अन्यः** auother; **अव्यक्तः** unmanifested; **अव्यक्तात्** (than) the unmanifested; **सनातनः** ancient; **यः** who; **सः** that; **सर्वेषु** in all; **भूतेषु** (in) beings; **नश्यत्सु** (in) the being destroyed; **न** not; **विनश्यति** is destroyed.
 </details>
 </details>
 
@@ -1318,83 +1426,38 @@ But there is another entity, unperceived and eternal, and distinct from this unp
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।8.20।। परन्तु उस अव्यक्त- (ब्रह्माजीके सूक्ष्म-शरीर-) से अन्य अनादि
-सर्वश्रेष्ठ भावरूप जो अव्यक्त है, उसका सम्पूर्ण प्राणियोंके नष्ट होनेपर
-भी नाश नहीं होता।
+॥8.20॥ परन्तु उस अव्यक्त- (ब्रह्माजीके सूक्ष्म-शरीर-) से अन्य अनादि सर्वश्रेष्ठ भावरूप जो अव्यक्त है, उसका सम्पूर्ण प्राणियोंके नष्ट होनेपर भी नाश नहीं होता।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।8.20।।***व्याख्या--'*परस्तस्मात्तु
-भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः'--** सोलहवेंसे उन्नीसवें श्लोकतक
-ब्रह्मलोक तथा उससे नीचेके लोकोंको पुनरावर्ती कहा गया है। परन्तु
-परमात्मतत्त्व उनसे अत्यन्त विलक्षण है, -- यह बतानेके लिये यहाँ **'तु'**
-पद दिया गया है। यहाँ **'अव्यक्तात्'** पद ब्रह्माजीके सूक्ष्मशरीरका ही
-वाचक है। कारण कि इससे पहले अठारहवें-उन्नीसवें श्लोकोंमें सर्गके आदिमें
-ब्रह्माजीके सूक्ष्मशरीरसे प्राणियोंके पैदा होनेकी और प्रलयमें
-ब्रह्माजीके सूक्ष्मशरीरमें प्राणियोंके लीन होनेकी बात कही गयी है। इस
-श्लोकमें आया **'तस्मात्'** पद भी ब्रह्माजीके उस सूक्ष्मशरीरका द्योतन
-करता है। ऐसा होनेपर भी यहाँ ब्रह्माजीके सूक्ष्मशरीर-(समष्टि मन, बुद्धि
-और अहंकार-) से भी पर अर्थात् अत्यन्त विलक्षण जो भावरूप अव्यक्त कहा गया
-है, वह ब्रह्माजीके सूक्ष्म-शरीरके साथ-साथ ब्रह्माजीके कारण-शरीर- (मूल
-प्रकृति-) से भी अत्यन्त विलक्षण है। ब्रह्माजीके सूक्ष्मशरीरसे पर दो
-तत्त्व हैं--मूल प्रकृति और परमात्मा। यहाँ प्रसङ्ग मूल प्रकृतिका नहीं है,
-प्रत्युत परमात्माका है। अतः इस श्लोकमें परमात्माको ही पर और श्रेष्ठ कहा
-गया है, जो सम्पूर्ण प्राणियोंके नष्ट होनेपर भी नष्ट नहीं होता। आगेके
-श्लोकमें भी **'अव्यक्तोऽक्षर'** आदि पदोंसे उस परमात्माका ही वर्णन आया
-है।  
+॥8.20॥***व्याख्या--'*परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः'--** सोलहवेंसे उन्नीसवें श्लोकतक ब्रह्मलोक तथा उससे नीचेके लोकोंको पुनरावर्ती कहा गया है। परन्तु परमात्मतत्त्व उनसे अत्यन्त विलक्षण है, -- यह बतानेके लिये यहाँ **'तु'** पद दिया गया है। यहाँ **'अव्यक्तात्'** पद ब्रह्माजीके सूक्ष्मशरीरका ही वाचक है। कारण कि इससे पहले अठारहवें-उन्नीसवें श्लोकोंमें सर्गके आदिमें ब्रह्माजीके सूक्ष्मशरीरसे प्राणियोंके पैदा होनेकी और प्रलयमें ब्रह्माजीके सूक्ष्मशरीरमें प्राणियोंके लीन होनेकी बात कही गयी है। इस श्लोकमें आया **'तस्मात्'** पद भी ब्रह्माजीके उस सूक्ष्मशरीरका द्योतन करता है। ऐसा होनेपर भी यहाँ ब्रह्माजीके सूक्ष्मशरीर-(समष्टि मन, बुद्धि और अहंकार-) से भी पर अर्थात् अत्यन्त विलक्षण जो भावरूप अव्यक्त कहा गया है, वह ब्रह्माजीके सूक्ष्म-शरीरके साथ-साथ ब्रह्माजीके कारण-शरीर- (मूल प्रकृति-) से भी अत्यन्त विलक्षण है। ब्रह्माजीके सूक्ष्मशरीरसे पर दो तत्त्व हैं--मूल प्रकृति और परमात्मा। यहाँ प्रसङ्ग मूल प्रकृतिका नहीं है, प्रत्युत परमात्माका है। अतः इस श्लोकमें परमात्माको ही पर और श्रेष्ठ कहा गया है, जो सम्पूर्ण प्राणियोंके नष्ट होनेपर भी नष्ट नहीं होता। आगेके श्लोकमें भी **'अव्यक्तोऽक्षर'** आदि पदोंसे उस परमात्माका ही वर्णन आया है।  
   
-गीतामें प्राणियोंके अप्रकट होनेको अव्यक्त कहा गया है--**'अव्यक्तादीनि
-भूतानि'** (2। 28); ब्रह्माजीके सूक्ष्मशरीरको भी अव्यक्त कहा गया है (8।
-18) प्रकृतिको भी अव्यक्त कहा गया है --**'अव्यक्तमेव च'** (13। 5) आदि। उन
-सबसे परमात्माका स्वरूप विलक्षण, श्रेष्ठ है, चाहे वह स्वरूप व्यक्त हो,
-चाहे अव्यक्त हो। वह भावरूप है अर्थात् किसी भी कालमें उसका अभाव हुआ नहीं,
-होगा नहीं और हो सकता भी नहीं। कारण कि वह सनातन है अर्थात् वह सदासे है और
-सदा ही रहेगा। इसलिये वह पर अर्थात् सर्वश्रेष्ठ है। उससे श्रेष्ठ कोई हो
-ही नहीं सकता और होनेकी सम्भावना भी नहीं है।
+गीतामें प्राणियोंके अप्रकट होनेको अव्यक्त कहा गया है--**'अव्यक्तादीनि भूतानि'** (2। 28); ब्रह्माजीके सूक्ष्मशरीरको भी अव्यक्त कहा गया है (8।
+18) प्रकृतिको भी अव्यक्त कहा गया है --**'अव्यक्तमेव च'** (13। 5) आदि। उन सबसे परमात्माका स्वरूप विलक्षण, श्रेष्ठ है, चाहे वह स्वरूप व्यक्त हो, चाहे अव्यक्त हो। वह भावरूप है अर्थात् किसी भी कालमें उसका अभाव हुआ नहीं, होगा नहीं और हो सकता भी नहीं। कारण कि वह सनातन है अर्थात् वह सदासे है और सदा ही रहेगा। इसलिये वह पर अर्थात् सर्वश्रेष्ठ है। उससे श्रेष्ठ कोई हो ही नहीं सकता और होनेकी सम्भावना भी नहीं है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।8.20।। विद्यालय की कक्षा में एक श्यामपट लगा होता है जिसका उपयोग एक ही
-दिन में अनेक अध्यापक विभिन्न विषयों को समझाने के लिए करते हैं। प्रत्येक
-अध्यापक अपने पूर्व के अध्यापक द्वारा श्यामपट पर लिखे अक्षरों को मिटाकर
-अपना विषय समझाता है। इस प्रकार गणित का अध्यापक अंकगणित या रेखागणित की
-आकृतियाँ खींचता है तो भूगोल पढ़ाने वाले अध्यापक नक्शों को जिनमें नदी
-पर्वत आदि का ज्ञान कराया जाता है। रासायन शास्त्र के शिक्षक रासायनिक
-क्रियाएँ एवं सूत्र समझाते हैं और इतिहास के शिक्षक पूर्वजों की वंश
-परम्पराओं का ज्ञान कराते हैं। प्रत्येक अध्यापक विभिन्न प्रकार के अंक
-आकृति चिह्न आदि के द्वारा अपने ज्ञान को व्यक्त करता है। यद्यप्ा सबके
-विषय आकृतियाँ भिन्नभिन्न थीं परन्तु उन सबके लिए उपयोग किया गया श्यामपट
-एक ही था। इसी प्रकार इस परिवर्तनशील जगत् के लिए भी जो कि अव्यक्त का
-व्यक्त रूप है एक अपरिवर्तनशील अधिष्ठान की आवश्यकता है जो सब भूतों के
-नष्ट होने पर भी नष्ट नहीं होता। जब संध्याकाल में सब विद्यार्थी और शिक्षक
-अपने घर चले जाते हैं तब भी वह श्यामपट अपने स्थान पर ही स्थित रहता है। यह
-चैतन्य तत्त्व जो स्वयं इन्द्रिय मन और बुद्धि के द्वारा अग्राह्य होने के
-कारण अव्यक्त कहलाता है इस जगत् का अधिष्ठान है जिसे भगवान् श्रीकृष्ण के
-इस कथन में इंगित किया गया है परन्तु इस अव्यक्त से परे अन्य सनातन अव्यक्त
-भाव है। इस प्रकार हम देखते है कि यहाँ व्यक्त सृष्टि के कारण को तथा
-चैतन्य तत्त्व दोनों को ही अव्यक्त कहा गया है। परन्तु दोनों में भेद यह है
-कि चैतन्य तत्त्व कभी भी व्यक्त होकर प्रमाणों का विषय नहीं बनता जबकि
-सृष्टि की कारणावस्था जो अव्यक्त कहलाती है कल्प के प्रारम्भ में सूक्ष्म
-तथा स्थूल रूप में व्यक्त भी होती है। अव्यक्त (वासनाएँ) व्यक्त सृष्टि की
-बीजावस्था है जिसे वेदान्त में अविद्या भी कहते हैं। अविद्या या अज्ञान
-स्वयं कोई वस्तु नहीं है किन्तु अज्ञान किसी विद्यमान वस्तु का ही हो सकता
-है। किसी मनुष्य को अपनी पूँछ का अज्ञान नहीं हो सकता क्योंकि पूँछ अभावरूप
-है। इससे एक भावरूप परमार्थ सत्य का अस्तित्व सिद्ध होता है। जैसे कक्षा
-में पढ़ाये गये विषय ज्ञान के लिए श्यामपट अधिष्ठान है वैसे ही इस सृष्टि
-के लिए यह चैतन्य तत्त्व आधार है। इस सत्य को नहीं जानना ही अविद्या है जो
-इस परिवर्तनशील नामरूपमय सृष्टि को व्यक्त करती है। पुनः पुनः सर्ग स्थिति
-और लय को प्राप्त होने वाली इस अविद्याजनित सृष्टि से परे जो तत्त्व है उसी
-का संकेत यहाँ सन्ाातन अव्यय भाव इन शब्दों द्वारा किया गया है। क्या यह
-अव्यक्त ही परम तत्त्व है अथवा इस सनातन अव्यय से परे श्रेष्ठ कोई भाव जीवन
-का लक्ष्य बनने योग्य है
+॥8.20॥ विद्यालय की कक्षा में एक श्यामपट लगा होता है जिसका उपयोग एक ही दिन में अनेक अध्यापक विभिन्न विषयों को समझाने के लिए करते हैं। प्रत्येक अध्यापक अपने पूर्व के अध्यापक द्वारा श्यामपट पर लिखे अक्षरों को मिटाकर अपना विषय समझाता है। इस प्रकार गणित का अध्यापक अंकगणित या रेखागणित की आकृतियाँ खींचता है तो भूगोल पढ़ाने वाले अध्यापक नक्शों को जिनमें नदी पर्वत आदि का ज्ञान कराया जाता है। रासायन शास्त्र के शिक्षक रासायनिक क्रियाएँ एवं सूत्र समझाते हैं और इतिहास के शिक्षक पूर्वजों की वंश परम्पराओं का ज्ञान कराते हैं। प्रत्येक अध्यापक विभिन्न प्रकार के अंक आकृति चिह्न आदि के द्वारा अपने ज्ञान को व्यक्त करता है। यद्यप्ा सबके विषय आकृतियाँ भिन्नभिन्न थीं परन्तु उन सबके लिए उपयोग किया गया श्यामपट एक ही था। इसी प्रकार इस परिवर्तनशील जगत् के लिए भी जो कि अव्यक्त का व्यक्त रूप है एक अपरिवर्तनशील अधिष्ठान की आवश्यकता है जो सब भूतों के नष्ट होने पर भी नष्ट नहीं होता। जब संध्याकाल में सब विद्यार्थी और शिक्षक अपने घर चले जाते हैं तब भी वह श्यामपट अपने स्थान पर ही स्थित रहता है। यह चैतन्य तत्त्व जो स्वयं इन्द्रिय मन और बुद्धि के द्वारा अग्राह्य होने के कारण अव्यक्त कहलाता है इस जगत् का अधिष्ठान है जिसे भगवान् श्रीकृष्ण के इस कथन में इंगित किया गया है परन्तु इस अव्यक्त से परे अन्य सनातन अव्यक्त भाव है। इस प्रकार हम देखते है कि यहाँ व्यक्त सृष्टि के कारण को तथा चैतन्य तत्त्व दोनों को ही अव्यक्त कहा गया है। परन्तु दोनों में भेद यह है कि चैतन्य तत्त्व कभी भी व्यक्त होकर प्रमाणों का विषय नहीं बनता जबकि सृष्टि की कारणावस्था जो अव्यक्त कहलाती है कल्प के प्रारम्भ में सूक्ष्म तथा स्थूल रूप में व्यक्त भी होती है। अव्यक्त (वासनाएँ) व्यक्त सृष्टि की बीजावस्था है जिसे वेदान्त में अविद्या भी कहते हैं। अविद्या या अज्ञान स्वयं कोई वस्तु नहीं है किन्तु अज्ञान किसी विद्यमान वस्तु का ही हो सकता है। किसी मनुष्य को अपनी पूँछ का अज्ञान नहीं हो सकता क्योंकि पूँछ अभावरूप है। इससे एक भावरूप परमार्थ सत्य का अस्तित्व सिद्ध होता है। जैसे कक्षा में पढ़ाये गये विषय ज्ञान के लिए श्यामपट अधिष्ठान है वैसे ही इस सृष्टि के लिए यह चैतन्य तत्त्व आधार है। इस सत्य को नहीं जानना ही अविद्या है जो इस परिवर्तनशील नामरूपमय सृष्टि को व्यक्त करती है। पुनः पुनः सर्ग स्थिति और लय को प्राप्त होने वाली इस अविद्याजनित सृष्टि से परे जो तत्त्व है उसी का संकेत यहाँ सन्ाातन अव्यय भाव इन शब्दों द्वारा किया गया है। क्या यह अव्यक्त ही परम तत्त्व है अथवा इस सनातन अव्यय से परे श्रेष्ठ कोई भाव जीवन का लक्ष्य बनने योग्य है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।8.20।। परन्तु उस अव्यक्त से परे अन्य जो सनातन अव्यक्त भाव है, वह समस्त
-भूतों के नष्ट होने पर भी नष्ट नहीं होता।।
+॥8.20॥ परन्तु उस अव्यक्त से परे अन्य जो सनातन अव्यक्त भाव है, वह समस्त भूतों के नष्ट होने पर भी नष्ट नहीं होता॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+उस अव्यक्तसे भी अति परे दूसरा अर्थात् विलक्षण जो सनातन अव्यक्तभाव है, वह परम दिव्य पुरुष सब भूतोंके नष्ट होनेपर भी नष्ट नहीं होता[१]॥२०॥  
+सम्बन्ध—आठवें और दसवें श्लोकोंमें अधियज्ञकी उपासनाका फल परम दिव्य पुरुषकी प्राप्ति, तेरहवें श्लोकमें परम अक्षर निर्गुण ब्रह्मकी उपासनाका फल परमगतिकी प्राप्ति और चौदहवें श्लोकमें सगुण-साकार भगवान् श्रीकृष्णकी उपासनाका फल भगवान्की प्राप्ति बतलाया गया है। इससे तीनोंमें किसी प्रकारके भेदका भ्रम न हो जाय, इस उद्देश्यसे अब सबकी एकताका प्रतिपादन करते हुए उनकी प्राप्तिके बाद पुनर्जन्मका अभाव दिखलाते हैं—
+
+[१]:अठारहवें श्लोकमें जिस ‘अव्यक्त’ में समस्त व्यक्तियों (भूत-प्राणियों)-का लय होना बतलाया गया है, उसीका वाचक यहाँ ‘अव्यक्तात्’ पद है; उस पूर्वोक्त ‘अव्यक्त’ से इस ‘अव्यक्त’ को ‘पर’ और ‘अन्य’ बतलाकर उससे इसकी अत्यन्त श्रेष्ठता और विलक्षणता सिद्ध की गयी है। अभिप्राय यह है कि दोनोंका स्वरूप ‘अव्यक्त’ होनेपर भी दोनों एक जातिकी वस्तु नहीं हैं। वह पहला ‘अव्यक्त’ जड, नाशवान् और ज्ञेय है; परंतु यह दूसरा चेतन, अविनाशी और ज्ञाता है। साथ ही यह उसका स्वामी, संचालक और अधिष्ठाता है; अतएव यह उससे अत्यन्त श्रेष्ठ और विलक्षण है। अनादि और अनन्त होनेके कारण इसे ‘सनातन’ कहा गया है। इसलिये यह सबके नष्ट होनेपर भी नष्ट नहीं होता।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥8.20॥ इन व्यक्त और अव्यक्त जीवों से परे एक और अव्यक्त सनातन पुरुष है, जो सभी जीवों का अन्त होने पर भी नष्ट नहीं होता ।
 </details>
 </details>
 

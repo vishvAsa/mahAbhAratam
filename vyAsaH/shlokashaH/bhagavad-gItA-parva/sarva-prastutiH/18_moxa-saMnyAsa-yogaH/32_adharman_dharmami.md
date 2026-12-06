@@ -16,7 +16,7 @@ title = "32 अधर्मन् धर्ममिति"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/32_adharman_dharmami.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अधर्मं धर्ममिति या मन्यते तमसाऽऽवृता।  
 सर्वार्थान्विपरीतांश्च बुद्धिः सा पार्थ तामसी॥18.32॥
@@ -39,6 +39,7 @@ title = "32 अधर्मन् धर्ममिति"
 ॥18.32॥ **तामसी** तु बुद्धिस् **तमसाऽऽवृता** सती **सर्वार्थान् विपरीतान्** मन्यते।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That Buddhi is of the nature of Tamas which is 'enveloped in Tamas' and 'reverses every value.'
@@ -57,6 +58,7 @@ That Buddhi is of the nature of Tamas which is 'enveloped in Tamas' and 'reverse
 एवं सर्वं विपरीतं मन्यत इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The meaning is that it regards Adharma as Dharma and Dharma as Adharma, existent as non-existent, and non-existent as existent, and higher truth as the lower and the lower truth as the higher, and thus reverses every value.
@@ -90,6 +92,8 @@ The meaning is that it regards Adharma as Dharma and Dharma as Adharma, existent
 <details><summary>Govindacharya</summary>
 
 'That is Tāmasa-Reason, Pārtha! which enwrapped in gloom, understands all things pervertedly: Adharma as Dharma (etc).'
+
+As for the Tāmasa-Reason, enveloped as it is in Tamas, it perceives all things contrariwise, such as mistaking Adharma (wrong) for Dharma (right); Dharma for Adharma or a fact for a figment; a fancy for a fact; a superior ideal for a base one; a base one for a superior ideal; and so on.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -283,6 +287,11 @@ prakaari (object qualified by the mode). In both cases wrong attributes are supe
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (PRuTha’s son - Arjuna) That intellect, enveloped in darkness (ajnaana - ignorance), is Thaamasik in nature, which presents wrong as right (aDharma as Dharma) and which gives a perverse interpretation of every virtue (gives a diabolically opposite view – like aDharma as Dharma, asath as sath, false as truth etc…,).
+</details>
 </details>
 
 </div>
@@ -295,39 +304,35 @@ Sloka
 ॥18.32॥ --,**अधर्मं** प्रतिषिद्धं **धर्मं** विहितम् **इति या मन्यते** जानाति **  
 तमसा आवृता** सती; **सर्वार्थान्** सर्वान् एव  
 ज्ञेय-पदार्थान् **विपरीतांश् च** विपरीतान् एव विजानाति; **बुद्धिः सा पार्थ; तामसी**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.32॥ --,**अधर्मं** प्रतिषिद्धं **धर्मं** विहितम् **इति या मन्यते** जानाति **तमसा आवृता** सती; **सर्वार्थान्** सर्वानेव ज्ञेयपदार्थान् **विपरीतांश्च** विपरीतानेव विजानाति; **बुद्धिः सा पार्थ; तामसी**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.32 O Partha, sa, that; buddhih, intellect; tamasi, is born of tamas;
-ya, which; tamasavrta, being covered by darkness; manyate, considers,
-understands; adharmam, vice, what is prohibited; iti, as; dharmam,
-virtue, what is prescribed; and ca, verily; perceives sarvarthan, all
-things, all objects of knowledge without exception; viparitan, contrary
-to what they are.
+18.32 O Partha, sa, that; buddhih, intellect; tamasi, is born of tamas; ya, which; tamasavrta, being covered by darkness; manyate, considers, understands; adharmam, vice, what is prohibited; iti, as; dharmam, virtue, what is prescribed; and ca, verily; perceives sarvarthan, all things, all objects of knowledge without exception; viparitan, contrary to what they are.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.32॥ हे पार्थ जो तमोगुणसे आवृत हुई बुद्धि अधर्मको -- निषिद्ध
-कार्यको; धर्म मान लेती है; यानी शास्त्रविहित मान लेती है; तथा जाननेयोग्य
-अन्यान्य समस्त पदार्थोंको भी; जो विपरीत ही समझती है; वह तामसी है।
+॥18.32॥ हे पार्थ जो तमोगुणसे आवृत हुई बुद्धि अधर्मको -- निषिद्ध कार्यको; धर्म मान लेती है; यानी शास्त्रविहित मान लेती है; तथा जाननेयोग्य अन्यान्य समस्त पदार्थोंको भी; जो विपरीत ही समझती है; वह तामसी है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.32॥ धर्म-शब्दो नपुंसक-लिङ्गो ऽपीत्य्-अभिप्रेत्य धर्ममित्य् उक्तम्।  
-तमसावृता
-अविवेकेन वेष्टितेत्यर्थः।  
-कार्याकार्यादीनुक्तान् अनुक्तांश् च संग्रहीतुं
-सर्वार्थानित्युक्तं तद् व्याचष्टे -- **सर्वान् एवेति।** विपरीतांश् चेति
-च कारम् अवधारणे गृहीत्वा विपरीतानेवेत्य् उक्तम्।
+॥18.32॥ धर्म-शब्दो नपुंसक-लिङ्गो ऽपीत्य्-अभिप्रेत्य धर्ममित्य् उक्तम्। तमसावृता अविवेकेन वेष्टितेत्यर्थः। कार्याकार्यादीनुक्तान् अनुक्तांश् च संग्रहीतुं सर्वार्थानित्युक्तं तद् व्याचष्टे -- **सर्वान् एवेति।** विपरीतांश् चेति च कारम् अवधारणे गृहीत्वा विपरीतानेवेत्य् उक्तम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विलक्कप्पट्टदैयुम् विदित्तदैयुम् तमसिऩाल् मऱैक्कप् पट्टु ऎल्ला ञेयवस्तुक्कळैयुम् विबरीदमाग ऎन्द पुत्ति उणर्गिऱदो अदु तामसी पुत्तियागुम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -337,21 +342,15 @@ to what they are.
 
 <details><summary>धनपतिः</summary>
 
-॥18.32॥ राजसीं बुद्धि-मुक्त्वा तामसीं तामाह -- अधर्मं प्रतिषिद्धं धर्मं
-विहितम् इति या मन्यते जानाति तमसा ऽविवेकेनावृता वेष्टिता सती सर्वार्थान् एव
-ज्ञेय-पदार्थान् विपरीतांश् च विपरीतम् एव विजानाति साबद्धिस् तामसी।  
-पार्थ; तव
-नेयमुचितेति संबोध-नाशयः।
+॥18.32॥ राजसीं बुद्धि-मुक्त्वा तामसीं तामाह -- अधर्मं प्रतिषिद्धं धर्मं विहितम् इति या मन्यते जानाति तमसा ऽविवेकेनावृता वेष्टिता सती सर्वार्थान् एव ज्ञेय-पदार्थान् विपरीतांश् च विपरीतम् एव विजानाति साबद्धिस् तामसी।  
+पार्थ; तव नेयमुचितेति संबोध-नाशयः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.32॥ अधर्मम् इति।  
-तमसा विशेष-दर्शन-विरोधिना दोषेणावृता या बुद्धिरधर्मं
-धर्मम् इति मन्यते ऽदृष्टार्थे सर्वत्र विपर्य्-अस्यति तथा
-सर्वार्थान् सर्वान्दृष्ट-प्रयोजनान् अपि  
-ज्ञेय-पदार्थान् विपरीतान् एव मन्यते सा
-विपर्य्-अवती बुद्धिस् तामसी।
+तमसा विशेष-दर्शन-विरोधिना दोषेणावृता या बुद्धिरधर्मं धर्मम् इति मन्यते ऽदृष्टार्थे सर्वत्र विपर्य्-अस्यति तथा सर्वार्थान् सर्वान्दृष्ट-प्रयोजनान् अपि  
+ज्ञेय-पदार्थान् विपरीतान् एव मन्यते सा विपर्य्-अवती बुद्धिस् तामसी।
 </details>
 
 <details><summary>रामरायः - ३२</summary>
@@ -364,6 +363,8 @@ to what they are.
 <details><summary>Mahadeva Sastri</summary>
 
 That which, enveloped in darkness, sees adharma as dharma and all things perverted, that intellect, O Pârtha, is Tâmasic.
+
+It takes quite a perverted view of all things to be known.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -380,6 +381,20 @@ That which, enveloped in darkness, sees adharma as dharma and all things pervert
 हे पार्थ ! शास्त्रप्रतिषिद्धमधर्मं शास्त्र-विहितं धर्मम् इति सर्वानैव ज्ञेय-पदार्थान् विपरीतान् या बुद्धिस् तमसा ऽऽवृता सती मन्यते सा बुद्धिः तामसी ।  
 इदानीं धृतेस्त्रैविध्यमाचष्टे—धृत्येति त्रिभिः ।
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—अथ तामसीं बुद्धिमाह—अधर्ममिति । व्याख्या—अधर्मं शास्त्रप्रतिषिद्धं कर्म, धर्मं शास्त्रविहितं कर्म इति इत्येवं या बुद्धिस्तमसा अविवेकेन आवृता वेष्टिता सती मन्यते विजानाति (तथा) सर्वार्थान् सर्वनिव ज्ञेयपदार्थान् विपरीतांश्च विपरीतानेव मन्यते विजानति सा बुद्धिः हे पार्थ तामसी तमोगुणनिर्वृत्ता अस्तीतिशेषः । ‘चकारोऽवधारणार्थः चकारमवधारणे गृहीत्वा विपरीतानेवेत्युक्तम्’ इत्यानन्दगिरिः । विपरीतांश्चेत्यस्य विपरीतानेवेति भाष्ये विवरणात् । ‘धर्मशब्दो नपुंसकलिङ्गोऽपि इत्यभिप्रेत्य धर्ममितियुक्तम्’ इत्यानन्दगिरिः । ‘अधर्मं धर्मोयमस्तीति या मन्यते’ इत्येवं इतिशब्देन वाक्यार्थस्य परामर्शाद् धर्मशब्दस्य प्रथमान्ततया ‘धर्मम्’ इति नपुंसकत्वमावश्यकम् इति तद्भावः । अतएव ‘नारद इत्यबोधि सः’ इति माघकवेः प्रयोगः । स्पष्टंचेदं शब्देन्दुशेखरे कारकप्रकरणे ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तामसीं बुद्धिं आह । अधर्ममिति । हे पार्थ ! या बुद्धिः अधर्मं न धर्मः अधर्मः तं अधर्मं धर्मं मन्यते आत्मज्ञानं विना यथा गृहस्थाश्रमोचितं पंचाग्निधारासंपातसहनोदकवासादिकं स्वस्य धर्मं मन्यते किं च आत्मज्ञानं विना यथा संन्यासाश्रमोचितकाषायवस्त्रधारणं कौपीनपरिवर्तनभिक्षादिकं धर्मं मन्यते तद्वत् इत्यर्थः । चेत्यपरं या बुद्धिः सर्वार्थान् सर्वे समस्ताश्च ते अर्थाः पदार्थाः सर्वार्थाः तान् सर्वार्थान् लौकिकपदार्थान् निषिद्धान् विपरीतान् योग्यान् मन्यते । यद्वा ये योग्याः पदार्थाः संति ते पदार्थाः निषिद्धाः भवंति । हे पार्थ ! सा बुद्धिः तामसी तमोगुणात्मिका पंडितैः ज्ञेया । कथंभूता बुद्धिः । तमसा तमोगुणेन आवृता व्याप्ता ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+अधर्ममिति । अधर्ममश्रेयस्करं धर्ममिति धर्मस्वरूपेण । विपरीतान्विपर्यस्तान् । सा तामसी ।
 </details>
 </details>
 
@@ -401,6 +416,23 @@ That which, enveloped in darkness, sees adharma as dharma and all things pervert
 <details><summary>Subba Rau</summary>
 
 That Buddhi which, enveloped in Nescience, takes what is unrighteous to be righteous, and all things in the contrary light,—that Buddhi is Tâmasa, O Partha.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+सर्वार्थान् विपरीतांश्च इत्यत्र सर्वार्थान् विपरीतान् मिथ्याभूतान् ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** अधर्ममिति ॥ या बुद्धिर् अधर्मं वेदप्रतिषिद्धं धर्मं वेदविहितम् इति मन्यते इति । अत्र धर्मशब्दो नपुंसकलिङ्गः ‘स्याद्धर्ममस्त्रियाम्’ इत्यभि-धानात् । तथा च तत इतिशब्दो नानुचितः । किञ्च तमसाऽऽवृता सती सर्वार्थान् विपरीतान् स्वाकारविपरीताकारान् मन्यते सा बुद्धिस् तामसी । अत्र बुद्धिर् अन्तःकरणम् पूर्वोक्तज्ञानं तु तद्वृत्तिः । तेन मनआदीनाम् इन्द्रियाणामपि त्रैविध्यमुक्तप्रायमिति मन्तव्यमिति विवृतिकृतः
+
+॥ ३२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+तमसा विशेषदर्शनविरोधिना दोषेण आवृता या बुद्धिः अधर्मं धर्ममिति मन्यते , अदृष्टार्थे सर्वत्र विपर्यस्यति सर्वार्थान् सर्वानदृष्टप्रयोजनानपि ज्ञेयपदार्थान् विपरीतान् एव मन्यते सा विपर्ययवती बुद्धिस्तामसी । धृतेस्त्रैविध्यमाह - धृत्य्तेति॥
 </details>
 </details>
 
@@ -427,16 +459,12 @@ That Buddhi which, enveloped in Nescience, takes what is unrighteous to be right
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.32॥ अधर्ममिति। तमसा अज्ञानेनाऽऽवृता सर्वार्थान्विपरीतान्मन्यते सा
-तामसी।
+॥18.32॥ अधर्ममिति। तमसा अज्ञानेनाऽऽवृता सर्वार्थान्विपरीतान्मन्यते सा तामसी।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.32॥ तामसीमाह -- अधर्ममिति। या तमसा अज्ञानेनाऽऽवृता सती अधर्मं
-भगवदिच्छाननुरूपमकर्तव्यं धर्मं फलदातृ कर्तव्यमिति मन्यते; च पुनः
-सर्वार्थान् अकार्यकार्याभयभयादीन् विपरीतान् मन्यते; हे पार्थ सा
-बुद्धिस्तामसी मन्तव्येत्यर्थः।
+॥18.32॥ तामसीमाह -- अधर्ममिति। या तमसा अज्ञानेनाऽऽवृता सती अधर्मं भगवदिच्छाननुरूपमकर्तव्यं धर्मं फलदातृ कर्तव्यमिति मन्यते; च पुनः सर्वार्थान् अकार्यकार्याभयभयादीन् विपरीतान् मन्यते; हे पार्थ सा बुद्धिस्तामसी मन्तव्येत्यर्थः।
 </details>
 </details>
 
@@ -446,12 +474,43 @@ That Buddhi which, enveloped in Nescience, takes what is unrighteous to be right
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.32॥ तामसीं बुद्धिमाह **-- अधर्ममिति।** विपरीतग्राहिणी
-बुद्धिस्तामसीत्यर्थः। बुद्धिरन्तःकरणं पूर्वोक्तम्। ज्ञानं तु तद्वृत्तिः।
-धृतिरपि तद्वृत्तिरेव। यद्वा -- अन्तःकरणस्य धर्मिणो
-बुद्धिरप्यध्यवसायलक्षणाद्वृत्तिरेव। इच्छाद्वेषादीनां तद्वृत्तीनां
-बहुत्वेऽपि धर्माधर्मभयाभयसाधनत्वेन प्राधान्यादेतासां त्रैविध्यमुक्तम्।
-उपलक्षणं चैतदन्यासाम्।
+॥18.32॥ तामसीं बुद्धिमाह **-- अधर्ममिति।** विपरीतग्राहिणी बुद्धिस्तामसीत्यर्थः। बुद्धिरन्तःकरणं पूर्वोक्तम्। ज्ञानं तु तद्वृत्तिः। धृतिरपि तद्वृत्तिरेव। यद्वा -- अन्तःकरणस्य धर्मिणो बुद्धिरप्यध्यवसायलक्षणाद्वृत्तिरेव। इच्छाद्वेषादीनां तद्वृत्तीनां बहुत्वेऽपि धर्माधर्मभयाभयसाधनत्वेन प्राधान्यादेतासां त्रैविध्यमुक्तम्। उपलक्षणं चैतदन्यासाम्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/32_adharman_dharmami.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+या मन्यत इति । कुठारश् छिनत्तीतिवत् यया मन्यत इत्य् अर्थः ॥३२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+तामसीं बुद्धिम् आह अधर्मम् इति । विपरीत-ग्राहिणी बुद्धिस् तामसीत्य् अर्थः । सर्वार्थान् विपरीतानि साधुम् असाधुम् असाधुं च साधुम्, परं तत्त्वम् अपरम् अपरं च तत्त्वं परम् इत्य् एवं सर्वान् अर्थान् विपरीतान् मन्यत इत्य् अर्थः ॥३२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/32_adharman_dharmami.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तामसीं बुद्धिमाह-अधर्ममिति । या तमसाऽऽवृता तमोव्याप्ता सती अधर्मं धर्मं, धर्मं चाधर्ममिति मन्यते, सर्वार्थान् विपरीतांश्च मन्यते परतत्त्वमपरमपरतत्त्वं च परं, बद्धं जीवं मुक्तं, मुक्तं परमेश्वरं मायावच्छिन्नं परिच्छिन्नं प्रत्यगात्मानं विभुम्, अनन्तकल्याणगुणमीश्वरं निर्विशेषं, वेदान्तवेद्यं प्रमाणाविषयं, सत्यं विश्वमसत्यं, स्वभावतो जगद्भिन्नाभिन्नं ब्रह्म केवलभिन्नमभिन्नं चेत्येवं सर्वान्पदार्थान् विपरीतान्विपर्ययेण मन्यते सा तामसीत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे पार्थ या तु बुद्धिस्तमसा तमोगुणेन आवृत्ता आच्छादिता अधर्मं धर्ममिति अकार्यं कार्यमित्येवंरीत्या सर्वानप्यर्थान् विपरीततयैव जानाति सा बुद्धिस्तामसीति कथ्यते ॥ ३२ ॥
+</details>
 
 </details>
 
@@ -487,20 +546,38 @@ That Buddhi which, enveloped in Nescience, takes what is unrighteous to be right
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.32 अधर्मम् Adharma; धर्मम् Dharma; इति thus; या which; मन्यते thinks;
-तमसा by darkness; आवृता enveloped; सर्वार्थान् all things; विपरीतान्
-perverted; च and; बुद्धिः intellect; सा that; पार्थ O Partha; तामसी
-Tamasic (dark).Commentary That intellect which regards righteous acts as evil; and considers right things to be false; which treats everything in a contrary sense and looks upon virtues as if they were vices and takes everything that the scriptures declare to be good as being entirely wrong; is Tamasic. It views all things in a perverted light.Thus; O Arjuna; I have explained to thee the three aspects of the intellect. Now listen to the explanation of the characteristics of the three aspects of firmness.
+18.32 अधर्मम् Adharma; धर्मम् Dharma; इति thus; या which; मन्यते thinks; तमसा by darkness; आवृता enveloped; सर्वार्थान् all things; विपरीतान् perverted; च and; बुद्धिः intellect; सा that; पार्थ O Partha; तामसी Tamasic (dark).Commentary That intellect which regards righteous acts as evil; and considers right things to be false; which treats everything in a contrary sense and looks upon virtues as if they were vices and takes everything that the scriptures declare to be good as being entirely wrong; is Tamasic. It views all things in a perverted light.Thus; O Arjuna; I have explained to thee the three aspects of the intellect. Now listen to the explanation of the characteristics of the three aspects of firmness.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That understanding which, enveloped in ignorance, regards unrighteousness as righteousness and all things in an inverted way, is Tāmasika, O Pārtha.
+
+The Tāmasika understanding is being described. That understanding etc. That is to say, the understanding that grasps things in an inverted way is Tāmasika. Understanding, the inner organ (mind) already referred to. Knowledge is a function of that. Fortitude also is a function of it. Or it may mean: Understanding also is a determinative function of the entity that is the inner-organ. Though the inner-organ has many functions like desire and aversion, yet as understanding, tenacity and happiness, which lead to righteousness and unrighteousness, fear and absence of fear, are the chief ones, their threefold nature is stated. These are suggestive of the rest.
 </details>
 
 <details><summary>Telang</summary>
 
 That intelligence, O son of Prithâ! is dark, which shrouded by darkness, understands impiety (to be) piety, and all things incorrectly.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That which enveloped in darkness regards Adharma as Dharma and views all things in a perverted light, that intellect, O Pârtha, is Tâmasika.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That which, enwrapped in darkness, thinketh wrong[^336] to be right §[^23] and seeth all things subverted, that Reason +[^41], O Pártha, is of darkness.(32)
+
+[^336]: "Adharma."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That which, enwrapped in darkness, thinketh Wrong to be Right, and seeth all things subverted, that Reason O Pârtha, is of darkness. (32)
+
+** अधर्मं** wrong; **धर्मं** right; **इति** thus; **या** which **मन्यते** thinks; **तमसा** with darkness; **वृत्ता** covered; **सर्वार्थान् = सर्वान्** **अर्थान्** all, things; **विपरीतान्** perverted **बुद्धिः** reason **सा** that; **पार्य** 0 Pârtha; **तामसी** tâmasic.
 </details>
 </details>
 
@@ -511,62 +588,40 @@ That intelligence, O son of Prithâ! is dark, which shrouded by darkness, unders
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.32।। हे पृथानन्दन ! तमोगुणसे घिरी हुई जो बुद्धि अधर्मको धर्म और
-सम्पूर्ण चीजोंको उलटा मान लेती है, वह तामसी है।
+॥18.32॥ हे पृथानन्दन ! तमोगुणसे घिरी हुई जो बुद्धि अधर्मको धर्म और सम्पूर्ण चीजोंको उलटा मान लेती है, वह तामसी है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.32।।***व्याख्या --***  **अधर्मं धर्ममिति या मन्यते तमसावृता --**
-ईश्वरकी निन्दा करना शास्त्र; वर्ण; आश्रम और लोकमर्यादाके विपरीत काम करना
-मातापिताके साथ अच्छा बर्ताव न करना सन्तमहात्मा; गुरुआचार्य आदिका अपमान
-करना झूठ; कपट; बेईमानी; जालसाजी; अभक्ष्य भोजन; परस्त्रीगमन आदि
-शास्त्रनिषिद्ध पापकर्मोंको धर्म मानना -- यह सब अधर्मको धर्म मानना
-है। अपने शास्त्र; वर्ण; आश्रमकी मर्यादामें चलना मातापिताकी आज्ञाका पालन
-करना तथा उनकी तनमनधनसे सेवा करना संतमहात्माओंके उपदेशोंके अनुसार अपना
-जीवन बनाना धार्मिक ग्रन्थोंका पठनपाठन करना दूसरोंकी सेवाउपकार करना
-शुद्धपवित्र भोजन करना आदि शास्त्रविहित कर्मोंको उचित न मानना -- यह
-धर्मको अधर्म मानना है। तामसी बुद्धिवाले मनुष्योंके विचार होते हैं कि
-शास्त्रकारोंने; ब्राह्मणोंने अपनेको बड़ा बता दिया और,तरहतरहके नियम बनाकर
-लोगोंको बाँध दिया; जिससे भारत परतन्त्र हो गया जबतक ये शास्त्र रहेंगे; ये
-धार्मिक पुस्तकें रहेंगी; तबतक भारतका उत्थान नहीं होगा; भारत परतन्त्रताकी
-बेड़ीमें ही जकड़ा हुआ रहेगा; आदिआदि। इसलिये वे मर्यादाओंको तोड़नेमें ही
-धर्म मानते हैं।**सर्वार्थान्विपरीतांश्च --** आत्माको स्वरूप न मानकर
-शरीरको ही स्वरूप मानना ईश्वरको न मान करके दृश्य जगत्को ही सच्चा मानना
-दूसरोंको तुच्छ समझकर अपनेको ही सबसे बड़ा मानना दूसरोंको मूर्ख समझकर
-अपनेको ही पढ़ालिखा; विद्वान् समझना जितने संतमहात्मा हो गये हैं; उनकी
-मान्यताओंसे अपनी मान्यताको श्रेष्ठ मानना सच्चे सुखकी तरफ ध्यान न देकर
-वर्तमानमें मिलनेवाले संयोगजन्य सुखको ही सच्चा मानना न करनेयोग्य कार्यको
-ही अपना कर्तव्य समझना अपवित्र वस्तुओंको ही पवित्र मानना -- यह सम्पूर्ण
-चीजोंको उलटा मानना है।  
+॥18.32॥***व्याख्या --***  **अधर्मं धर्ममिति या मन्यते तमसावृता --** ईश्वरकी निन्दा करना शास्त्र; वर्ण; आश्रम और लोकमर्यादाके विपरीत काम करना मातापिताके साथ अच्छा बर्ताव न करना सन्तमहात्मा; गुरुआचार्य आदिका अपमान करना झूठ; कपट; बेईमानी; जालसाजी; अभक्ष्य भोजन; परस्त्रीगमन आदि शास्त्रनिषिद्ध पापकर्मोंको धर्म मानना -- यह सब अधर्मको धर्म मानना है। अपने शास्त्र; वर्ण; आश्रमकी मर्यादामें चलना मातापिताकी आज्ञाका पालन करना तथा उनकी तनमनधनसे सेवा करना संतमहात्माओंके उपदेशोंके अनुसार अपना जीवन बनाना धार्मिक ग्रन्थोंका पठनपाठन करना दूसरोंकी सेवाउपकार करना शुद्धपवित्र भोजन करना आदि शास्त्रविहित कर्मोंको उचित न मानना -- यह धर्मको अधर्म मानना है। तामसी बुद्धिवाले मनुष्योंके विचार होते हैं कि शास्त्रकारोंने; ब्राह्मणोंने अपनेको बड़ा बता दिया और,तरहतरहके नियम बनाकर लोगोंको बाँध दिया; जिससे भारत परतन्त्र हो गया जबतक ये शास्त्र रहेंगे; ये धार्मिक पुस्तकें रहेंगी; तबतक भारतका उत्थान नहीं होगा; भारत परतन्त्रताकी बेड़ीमें ही जकड़ा हुआ रहेगा; आदिआदि। इसलिये वे मर्यादाओंको तोड़नेमें ही धर्म मानते हैं।**सर्वार्थान्विपरीतांश्च --** आत्माको स्वरूप न मानकर शरीरको ही स्वरूप मानना ईश्वरको न मान करके दृश्य जगत्को ही सच्चा मानना दूसरोंको तुच्छ समझकर अपनेको ही सबसे बड़ा मानना दूसरोंको मूर्ख समझकर अपनेको ही पढ़ालिखा; विद्वान् समझना जितने संतमहात्मा हो गये हैं; उनकी मान्यताओंसे अपनी मान्यताको श्रेष्ठ मानना सच्चे सुखकी तरफ ध्यान न देकर वर्तमानमें मिलनेवाले संयोगजन्य सुखको ही सच्चा मानना न करनेयोग्य कार्यको ही अपना कर्तव्य समझना अपवित्र वस्तुओंको ही पवित्र मानना -- यह सम्पूर्ण चीजोंको उलटा मानना है।  
   
-**बुद्धिः सा पार्थ तामसी --** तमोगुणसे आवृत जो बुद्धि अधर्मको धर्म;
-धर्मको अधर्म और अच्छेको बुरा; सुलटेको उलटा मानती है; वह बुद्धि तामसी है।
-यह तामसी बुद्धि ही मनुष्यको अधोगतिमें ले जानेवाली है -- **अधो गच्छन्ति
-तामसाः** (गीता 14। 18)। इसलिये अपना उद्धार चाहनेवालेको इसका सर्वथा त्याग
-कर देना चाहिये।  
+**बुद्धिः सा पार्थ तामसी --** तमोगुणसे आवृत जो बुद्धि अधर्मको धर्म; धर्मको अधर्म और अच्छेको बुरा; सुलटेको उलटा मानती है; वह बुद्धि तामसी है। यह तामसी बुद्धि ही मनुष्यको अधोगतिमें ले जानेवाली है -- **अधो गच्छन्ति तामसाः** (गीता 14। 18)। इसलिये अपना उद्धार चाहनेवालेको इसका सर्वथा त्याग कर देना चाहिये।  
   
 ***सम्बन्ध --***  अब भगवान् सात्त्विकी धृतिके लक्षण बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.32।। सात्त्विक बुद्धि का पदार्थ ज्ञान यथार्थ होता है; तो राजसी
-बुद्धि का सन्देहात्मक किन्तु तामसी बुद्धि तो वस्तु को उसके मूलस्वरूप से
-सर्वथा विपरीत रूप में जानती है। धर्म को अधर्म और अधर्म को धर्म मानना इस
-बुद्धि का कार्य है। वस्तुत तामसी बुद्धि कोई बुद्धि ही नहीं कही जा सकती।
-वह तो विपरीत ज्ञानों की एक गठरी ही है। विपरीत निष्कर्षों पर पहुँचने की
-इसकी क्षमता अद्भुत है इसका कारण है; अज्ञानावरण का अन्धकार और अहंकार का
-अंधोन्माद। अगले श्लोक में त्रिविध धृति का वर्णन करते हैं हे पार्थ योग के
-द्वारा जिस अव्याभिचारिणी धृति (धारणा) से मनुष्य मन; प्राण और इन्द्रियों
-की क्रियाओं को धारण करता है; वह धृति,
+॥18.32॥ सात्त्विक बुद्धि का पदार्थ ज्ञान यथार्थ होता है; तो राजसी बुद्धि का सन्देहात्मक किन्तु तामसी बुद्धि तो वस्तु को उसके मूलस्वरूप से सर्वथा विपरीत रूप में जानती है। धर्म को अधर्म और अधर्म को धर्म मानना इस बुद्धि का कार्य है। वस्तुत तामसी बुद्धि कोई बुद्धि ही नहीं कही जा सकती। वह तो विपरीत ज्ञानों की एक गठरी ही है। विपरीत निष्कर्षों पर पहुँचने की इसकी क्षमता अद्भुत है इसका कारण है; अज्ञानावरण का अन्धकार और अहंकार का अंधोन्माद। अगले श्लोक में त्रिविध धृति का वर्णन करते हैं हे पार्थ योग के द्वारा जिस अव्याभिचारिणी धृति (धारणा) से मनुष्य मन; प्राण और इन्द्रियों की क्रियाओं को धारण करता है; वह धृति,
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.32।। हे पार्थ ! तमस् (अज्ञान अन्ध:कार) से आवृत जो बुद्धि अधर्म को
-ही धर्म मानती है और सभी पदार्थों को विपरीत रूप से जानती है, वह बुद्धि
-तामसी है।।
+॥18.32॥ हे पार्थ ! तमस् (अज्ञान अन्ध:कार) से आवृत जो बुद्धि अधर्म को ही धर्म मानती है और सभी पदार्थों को विपरीत रूप से जानती है, वह बुद्धि तामसी है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! जो तमोगुणसे घिरी हुई बुद्धि अधर्मको भी ‘यह धर्म है’ ऐसा मान लेती है[३] तथा इसी प्रकार अन्य सम्पूर्ण पदार्थोंको भी विपरीत मान लेती है,[४] वह बुद्धि तामसी है॥३२॥
+
+[३]:ईश्वरनिन्दा, देवनिन्दा, शास्त्रविरोध, माता-पिता-गुरु आदिका अपमान, वर्णाश्रमधर्मके प्रतिकूल आचरण, असंतोष, दम्भ, कपट, व्यभिचार, असत्यभाषण, परपीडन, अभक्ष्य भोजन, यथेच्छाचार और पर-सत्त्वापहरण आदि निषिद्ध पापकर्मोंको धर्म मान लेना और धृति, क्षमा, मनोनिग्रह, अस्तेय, शौच, इन्द्रियनिग्रह, धी, विद्या, सत्य, अक्रोध, ईश्वरपूजन, देवोपासना, शास्त्रसेवन, वर्णाश्रमधर्मानुसार आचरण, माता-पिता आदि गुरुजनोंकी आज्ञाका पालन, सरलता, ब्रह्मचर्य, सात्त्विक भोजन, अहिंसा और परोपकार आदि शास्त्रविहित पुण्यकर्मोंको अधर्म मानना—यही अधर्मको धर्म और धर्मको अधर्म मानना है।
+
+[४]:अधर्मको धर्म मान लेनेकी भाँति ही अकर्तव्यको कर्तव्य, दुःखको सुख, अनित्यको नित्य, अशुद्धको शुद्ध और हानिको लाभ मान लेना आदि जितनी भी विपरीत मान्यताएँ हैं, वे सब अन्य पदार्थोंको विपरीत मान लेनेके अन्तर्गत हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.32॥ हे पार्थ, जिस बुद्धि से मनुष्य अधर्म को ही धर्म मानता है, अंधकार से ठकी जिस बुद्धि द्वारा मनुष्य सभी हितकारी गुणों अथवा कर्तव्यों को विपरीत ही देखता है, वह बुद्धि तामसिक है ।
 </details>
 </details>
 

@@ -16,7 +16,7 @@ title = "28 समं सर्वेषु"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/28_samaM_sarveShu.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम्।  
 विनश्यत्स्वविनश्यन्तं यः पश्यति स पश्यति॥13.28॥
@@ -33,6 +33,7 @@ title = "28 समं सर्वेषु"
 ॥13.27॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.28॥ अथ समत्व-विषमत्व-नियन्तृत्व-नियाम्यत्व-नित्यत्वानित्यत्वैर् द्वयोर् विवेकानुसन्धानम् अभिधाय तद् एव तत्त्वाध्यवसाय-रूपत्वेन परम-पुरुषार्थ-हेतुतया प्रशंसति -- **समम्** इति श्लोकेन।
@@ -51,6 +52,7 @@ title = "28 समं सर्वेषु"
 एवम् इतरेतर-युक्तेषु **सर्वेषु भूतेषु** देवादि-विषमाकाराद् वियुक्तं तत्र तत्र तत्-तद्-देहेन्द्रिय-मनांसि प्रति परमेश्वरत्वेन स्थितम् आत्मानं ज्ञातृत्वेन समानाकारं तेषु देहादिषु **विनश्यत्सु** विनाशानर्ह-स्वभावेन **अविनश्यन्तं यः पश्यति, स पश्यति;** स आत्मानं यथावद् अवस्थितं पश्यति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He who sees the Atman as It really is - he is the one who sees the Atman as a distinct entity in all embodied beings that are composed of Prakrti and Purusa, even in bodies of diverse nature of gods, men etc. The true seer is one who sees the Atman as the supreme ruler in all these bodies as the imperishable self, though the bodies are subject to destruction.
@@ -88,6 +90,7 @@ He who sees the Atman as It really is - he is the one who sees the Atman as a di
 यस्तु देवादि-विषमाकारेणात्मानम् अपि विषमाकारं जन्म-विनाशादि-युक्तं च पश्यति स नित्यम् एव संसरतीत्य् अभिप्रायः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Conversely the purport is that he who sees the Atman, only as characterised by the uneal forms of the bodies as men, gods etc., and as possessed of birth, death etc. - such a person is perpetually caught up in transmigratory existence.
@@ -102,7 +105,24 @@ Conversely the purport is that he who sees the Atman, only as characterised by t
 
 <details><summary>Govindacharya</summary>
 
-'Verily, by seeing the lord (soul) abiding alike everywhere, one causes not to his self mental injury; thereby doth he pass to the highest goal.'footnote{I draw the attention of the readers to the excellent article: 'Theosophical Axioms illustrated,' No. II. Religious consciousness, by W. A. Mayers (Theosophist for Octr: 1898 p. 31, 32 where reference is made to the 'Spiritual Soul as the Basis of Unity' &c., much in accord with Rāmānuja's System.}
+'Whatsoever a thing, mobile or immobile springs up into existence, know that, O Best of Bharatas, (to be) from union of kshetrā-kshetrajña.
+
+Whatsoever thing—how so ever minute the mobile or immobile is seen springing up into existence, it is so from the mutual conjunction of (matter) and (soul). It is always a compound existence, never independent of each other.
+
+Seeing alike = seeing or discriminatingly knowing that ātma is distinguished as the 'knower'; is separate from the diversities of (material) forms such as deva and the rest, and that in whatever bodies it may happen to dwell, it is, with reference to those bodies and senses and minds thereof, the lord transcending (= parameśvara); in other words seeing the ātma-nature to be the same in every compound of soul-matter existence, by the common attribute of consciousness.
+
+Also discriminatingly seeing that whilst bodies etc., decay, the principle of ātma does not decay, because of its inherent imperishable nature.
+
+For him who distinguishes ātma thus, it is well enough; but he who takes it as a variable thing varying like the forms, deva etc., and therefore subject to birth and destruction, will ever remain in bondage (saṁsāra).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That devotee alone can realize the Self, who is having a clear knowledge that the Supreme Ruler of the body (the Soul) is residing in the same way in all bodies (the Soul which is in a human body now, can enter an animal body in the next life, if it’s Karma dictates that way), and that the Soul is never dead when the body is dead.
+
+(The Soul in the body of King Bharatha, entered a deer’s body in the next life)
+
+(embodied beings are a compound of the Soul and body – the Purusha and the PrakRuthi – the Sentient and the non-Sentient, the Sath and Asath. Just by residing in a body, the Soul does Not become the body and will Not have death and rebirth like the body, when the body is born and when the body is dead. Whether the Soul is in the body of a god or a human or an animal or a plant / tree, the Soul is always immortal).
 </details>
 </details>
 
@@ -114,211 +134,298 @@ Conversely the purport is that he who sees the Atman, only as characterised by t
 <details><summary>शङ्करः</summary>
 
 ॥13.28॥ --,**समं** निर्विशेषं **तिष्ठन्तं** स्थितिं कुर्व्-अन्तम् क्व **सर्वेषु** समस्तेषु **भूतेषु** ब्रह्मादि-स्थावरान्तेषु प्राणिषु कम् **परमेश्वरं** देहेन्द्रिय-मनो-बुद्ध्य्-अव्यक्तात्मनः अपेक्ष्य  
-परमेश्वरः; तं सर्वेषु भूतेषु समं तिष्ठन्तम्।  
-तानि विशिनष्टि विनश्यत्सु इति; तं च परमेश्वरम् **अविनश्यन्तम्** इति; भूतानां परमेश्वरस्य च अत्यन्त-वैलक्षण्य-प्रदर्शनार्थम्।  
-कथम् सर्वेषां हि भाव-विकाराणां जनि-लक्षणः भाव-विकारो मूलम् जन्मोत्तर-काल-भाविनः  
-अन्ये सर्वे भाव-विकाराः विनाशान्ताः विनाशात् परो न कश्चित् अस्ति भाव-विकारः; भावाभावात्।  
-सति हि धर्मिणि धर्माः भवन्ति।  
-अतः अन्त्य-भावविकाराभावानुवादेन पूर्व-भाविनः सर्वे भाव-विकाराः  
-प्रतिषिद्धाः भवन्ति सह कार्यैः।  
-तस्मात् सर्व-भूतैः वैलक्षण्यम् अत्यन्तम् एव परमेश्वरस्य सिद्धम्; निर्विशेषत्वम् एकत्वं च।  
-**यः** एवं यथोक्तं परमेश्वरं **पश्यति; सः पश्यति**॥  
-ननु सर्वो ऽपि लोकः पश्यति; किं विशेषणेन इति।  
-सत्यं पश्यति किं तु विपरीतं पश्यति।  
-अतः विशिनष्टि -- स एव पश्यतीति।  
-यथा तिमिर-दृष्टिः अनेकं चन्द्रं पश्यति; तम् अपेक्ष्य  
-एक-चन्द्रदर्शी विशिष्यते -- स एव पश्यतीति  
-तथा इहापि एकम् अविभक्तं यथोक्तं आत्मानं यः पश्यति; सः विभक्तानेकात्म-विपरीत-दर्शिभ्यः विशिष्यते -- स एव पश्यतीति।  
-इतरे पश्यन्तो ऽपि न पश्यन्ति; विपरीत-दर्शित्वात् अनेकचन्द्रदर्शिवत् इत्य् अर्थः॥  
-यथोक्तस्य सम्यग्-दर्शनस्य फल-वचनेन स्तुतिः कर्तव्या इति श्लोकः आरभ्यते --,
-</details>
+परमेश्वरः; तं सर्वेषु भूतेषु समं तिष्ठन्तम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.28॥ --,**समं** निर्विशेषं **तिष्ठन्तं** स्थितिं कुर्वन्तम् क्व **सर्वेषु** समस्तेषु **भूतेषु** ब्रह्मादिस्थावरान्तेषु प्राणिषु कम् **परमेश्वरं** देहेन्द्रियमनोबुद्ध्यव्यक्तात्मनः अपेक्ष्य परमेश्वरः; तं सर्वेषु भूतेषु समं तिष्ठन्तम्। तानि विशिनष्टि विनश्यत्सु इति; तं च परमेश्वरम् **अविनश्यन्तम्** इति; भूतानां परमेश्वरस्य च अत्यन्तवैलक्षण्यप्रदर्शनार्थम्। कथम् सर्वेषां हि भावविकाराणां जनिलक्षणः भावविकारो मूलम् जन्मोत्तरकालभाविनः अन्ये सर्वे भावविकाराः विनाशान्ताः विनाशात् परो न कश्चित् अस्ति भावविकारः; भावाभावात्। सति हि धर्मिणि धर्माः भवन्ति। अतः अन्त्यभावविकाराभावानुवादेन पूर्वभाविनः सर्वे भावविकाराः प्रतिषिद्धाः भवन्ति सह कार्यैः। तस्मात् सर्वभूतैः वैलक्षण्यम् अत्यन्तमेव परमेश्वरस्य सिद्धम्; निर्विशेषत्वम् एकत्वं च। **यः** एवं यथोक्तं परमेश्वरं **पश्यति; सः पश्यति**॥ ननु सर्वोऽपि लोकः पश्यति; किं विशेषणेन इति। सत्यं पश्यति किं तु विपरीतं पश्यति। अतः विशिनष्टि -- स एव पश्यतीति। यथा तिमिरदृष्टिः अनेकं चन्द्रं पश्यति; तमपेक्ष्य एकचन्द्रदर्शी विशिष्यते -- स एव पश्यतीति तथा इहापि एकम् अविभक्तं यथोक्तं आत्मानं यः पश्यति; सः विभक्तानेकात्मविपरीतदर्शिभ्यः विशिष्यते -- स एव पश्यतीति। इतरे पश्यन्तोऽपि न पश्यन्ति; विपरीतदर्शित्वात् अनेकचन्द्रदर्शिवत् इत्यर्थः॥ यथोक्तस्य सम्यग्दर्शनस्य फलवचनेन स्तुतिः कर्तव्या इति श्लोकः आरभ्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.28 Sah, he; pasyati, sees; yah, who; pasyati,
-sees;-whom;-parameswaram, the supreme Lord-the Lord who is supreme as
-compared with the body, organs, mind, intellect, the Unmanifest and the
-individual soul; as tisthantam, existing, having His presence; samam,
-eally, without distinction;-where;-sarvesu, in all; bhutesu, beings, all
-living things from Brahma to the non-moving;-he who sees Him existing
-eally in all living things. The Lord specifies them by the word
-vinasyatsu, among the perishable; and He also specifies Him, the supreme
-Lord, by the word avinasyantam, the Imperishable. This is meant for
-showing the absolute difference between the living things and God. How;
-For, all the modifications \[See note 3 on p.38.-Tr.\] of an existing
-thing have as their root that modification of an existing thing
-described as birth. All other modifications of existing things that
-follow birth end with destruction. After destruction there is no
-modification of an existing thing, because the object itself becomes
-nonexistent. Indeed, alities can exist so long as the thing alified
-exists. Therefore, by the reiteration of the absence of the last
-modification of an existing thing, all its preceding modifications
-become negated along with their effects. Hence it is established that
-the supreme Lord is very greatly different from all beings, and is also
-Unconditioned \[Free from all modifications that things are subject
-to.\] and One. He sees who thus sees the supreme Lord as described.
-Objection: Is it not that all poeple see; What is the need of
-specification; Reply: True, they see; but they see contrarily! Hence the
-Lord specifies, 'He alone sees'. As in comparison with one who,
-suffering from the (eye) disease called Timira, sees many moons, the
-person who sees one moon is distingusihed by saying, 'He alone sees,'
-similarly, here as well, the man who sees the one undivided Self as
-described above is distinguished from those who contrarily see many and
-differentiated selves, by saying 'He alone sees'. Others, though seeing,
-do not see because they see contrarily like the person who sees many
-moons. This is the meaning. The obove-described true knowledge has to be
-praised by stating its result. Hence the verse begins:
+13.28 Sah, he; pasyati, sees; yah, who; pasyati, sees;-whom;-parameswaram, the supreme Lord-the Lord who is supreme as compared with the body, organs, mind, intellect, the Unmanifest and the individual soul; as tisthantam, existing, having His presence; samam, eally, without distinction;-where;-sarvesu, in all; bhutesu, beings, all living things from Brahma to the non-moving;-he who sees Him existing eally in all living things.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.28॥ न स भूयोऽभिजायते इस कथनसे पूर्णज्ञानका फल; अविद्या आदि संसारके
-बीजोंकी निवृत्तिद्वारा पुनर्जन्मका अभाव बतलाया गया; तथा अविद्याजनित
-क्षेत्र और क्षेत्रज्ञके संयोगको जन्मका कारण बतलाया गया। इसलिये उस
-अविद्याको निवृत्ति करनेवाला पूर्ण ज्ञान; यद्यपि पहले कहा जा चुका है तो
-भी दूसरे शब्दोंमें फिर कहा जाता है --, ( जो पुरुष ) ब्रह्मासे लेकर
-स्थावरपर्यन्त समस्त प्राणियोंमें समभावसे स्थित -- ( व्याप्त ) हुए
-परमेश्वरको अर्थात् शरीर; इन्द्रिय; मन; बुद्धि अव्यक्त और आत्माकी अपेक्षा
-जो परम ईश्वर है; उस परमेश्वरको सब भूतोंमें समभावसे स्थित देखता है। यहाँ
-भूतोंसे परमेश्वरकी अत्यन्त विलक्षणता दिखलानेके निमित्त भूतोंके लिये
-विनाशशील और परमेश्वरके लिये अविनाशी विशेषण देते हैं। पू₀ -- इससे
-परमेश्वरकी विलक्षणता कैसे सिद्ध होती है उ₀ -- सभी भावविकारोंका जन्मरूप;
-भावविकार मूल है। अन्य सब भावविकार जन्मके पीछे होनेवाले और विनाशमें
-समाप्त होनेवाले हैं। भावका अभाव हो जानेके कारण विनाशके पश्चात् कोई भी
-भावविकार नहीं रहता क्योंकि धर्मीके रहते ही धर्म रहते हैं। इसलिये अन्तिम
-भावविकारके अभावका ( अविनश्यन्तम् इस पदके द्वारा ) अनुवाद करनेसे पहले
-होनेवाले; सभी भावविकारोंका कार्यके सहित प्रतिषेध हो जाता है। सुतरां (
-उपर्युक्त वर्णनसे ) परमेश्वरकी सब भूतोंसे अत्यन्त ही विलक्षणता तथा
-निर्विशेषता और एकता भी सिद्ध होती है। अतः जो इस प्रकार उपर्युक्त भावसे
-परमेश्वरको देखता है वही देखता है। पू₀ -- सभी लोग देखते हैं फिर वही देखता
-है इस विशेषणसे क्या प्रयोजन है उ₀ -- ठीक है; ( अन्य सब भी ) देखते हैं
-परंतु विपरीत देखते हैं; इसलिये वह विशेषण दिया गया है कि वही देखता है।
-जैसे कोई तिमिररोगसे दूषित हुई दृष्टिवाला अनेक चन्द्रमाओंको देखता है;
-उसकी अपेक्षा एक चन्द्र देखनेवालेकी यह विशेषता बतलायी जाती है कि वही ठीक
-देखता है। वैसे ही यहाँ भी जो आत्माको उपर्युक्त प्रकारसे विभागरहित एक
-देखता है; उसकी अलगअलग अनेक आत्मा देखनेवाले विपरीतदर्शियोंकी अपेक्षा यह
-विशेषता बतलायी जाती है कि वही ठीकठीक देखता है। अभिप्राय यह है कि दूसरे
-सब अनेक चन्द्र देखनेवालेकी भाँति विपरीत भावसे देखनेवाले होनेके कारण;
-देखते हुए भी वास्तवमें नहीं देखते।
+॥13.28॥ न स भूयोऽभिजायते इस कथनसे पूर्णज्ञानका फल; अविद्या आदि संसारके बीजोंकी निवृत्तिद्वारा पुनर्जन्मका अभाव बतलाया गया; तथा अविद्याजनित क्षेत्र और क्षेत्रज्ञके संयोगको जन्मका कारण बतलाया गया। इसलिये उस अविद्याको निवृत्ति करनेवाला पूर्ण ज्ञान; यद्यपि पहले कहा जा चुका है तो भी दूसरे शब्दोंमें फिर कहा जाता है --, ( जो पुरुष ) ब्रह्मासे लेकर स्थावरपर्यन्त समस्त प्राणियोंमें समभावसे स्थित -- ( व्याप्त ) हुए परमेश्वरको अर्थात् शरीर; इन्द्रिय; मन; बुद्धि अव्यक्त और आत्माकी अपेक्षा जो परम ईश्वर है; उस परमेश्वरको सब भूतोंमें समभावसे स्थित देखता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.27॥ उत्तर-ग्रन्थम् अवतारयितुं व्यवहितं वृत्तं कीर्तयति --
-**नेत्यादिना।** अविद्यानाद्य्–अनिर्वाच्यमज्ञानं मिथ्याज्ञानं
-तत्-संस्कारश्चादिशब्दार्थः।  
-व्यवहित-मनूद्याव्यवहितमनुवदति -- **जन्मेति।**
-व्यवधाना-व्यवधानाभ्यां सर्वानर्थ-मूलत्वाद् अज्ञानस्य  
-तन्-निवर्तकं सम्यग्-ज्ञानं
-वक्तव्यमित्याह -- **अत इति।**
-तस्यासकृद् उक्तत्वात् तद् उक्तार्थ-प्रवृत्तिर्वृथेत्याशङ्क्यातिसूक्ष्मार्थस्य
-शब्द-भेदेन पुनःपुनर्-वचनम् अधिकारिभेदानुग्रहायेति मत्वाह -- **उक्तम् इति।**
-सर्वत्र परस्यैकत्वान्नोत्कर्षापकर्षवत्त्वमित्याह -- **समम् इति।**
-परमत्वमीश्वरत्वं चोपपादयति -- **देहेति।** आत्मा
-जीवस्तमित्यादीनान्वयोक्तिः।  
-आश्रय-नाशाद् आश्रितस्यापि नाशम् आशङ्क्याह -- **तं
-चेति।** अविनश्यन्तम् इति विशिनष्टीति संबन्धः।  
-उभयत्र विशेषण-द्वयस्य
-तात्पर्यम् आह -- **भूतानाम् इति।** नाशानाशाभ्यां वैलक्षण्ये ऽपि
-कथम् अत्यन्त-वैलक्षण्यं सविशेषत्व-भिन्नत्वयोस्तुल्यत्वाद् इति शङ्कते --
-**कथम् इति।** भूतानां सविशेषत्वादिभावे ऽपि परस्य तद् अभावाद् अत्यन्त-वैलक्षण्यम् इति
-वक्तुं जन्मनो भावविकारेष्वादित्वम् आह -- **सर्वेषाम् इति।** तत्र हेतुम् आह --
-**जन्मेति।** नहि जन्मान्तरेणोत्तरे विकारा युज्यन्ते
-जन्मवतस् तद् उपलम्भादित्यर्थः।  
-विनाशानन्तर् अभाविनो ऽपि विकारस्य
-कस्यचिद् उपपत्तेर् न तस्यान्त्य-विकारत्वमित्याशङ्क्याह -- **विनाशाद् इति।**
-तस्यान्त्य-विकारत्वे सिद्धे फलितम् आह -- **अत इति।** तेषां जन्मादीनां
-कार्याणि कादाचित्क-सत्त्वानि तद् अधिकरणानि तैः सहेति यावत्।  
-परमेश्वरस्य
-भूतेभ्यो ऽत्यन्त-वैलक्षण्यमुक्तमुपसंहरति -- **तस्माद् इति।** निर्विशेषत्वं
-सर्व-भाव–विकार-विरहितत्वं कूट-स्थत्वमेकत्वमद्वितीयत्वम्।  
-यः पश्यतीत्यादि
-व्याचष्टे -- **य एवम् इति।** उक्त-विशेषणम् ईश्वरं पश्यन्नेव
-पश्यतीत्युक्तमाक्षिपति -- **नन्व् इति।** ईश्वर-पराङ्मुखस्यानात्मनिष्ठस्य
-तद् दर्शित्वेऽपि विपरीत-दर्शित्वादीश्वर-प्रवणस्यैव सम्यग्-दर्शित्वम् इति
-विवक्षित्वा विशेषणम् इति परिहरति -- **सत्यम् इति।** उक्तम् एव दृष्टान्तेन
-विवृणोति -- **यथेत्यादिना।** यः पश्यतीत्यादेरर्थमुपसंहरति -- **इतर
-इति।** परवस्तुनिष्ठेभ्यो व्यतिरिक्ता इत्य् अर्थः।
+॥13.27॥ उत्तर-ग्रन्थम् अवतारयितुं व्यवहितं वृत्तं कीर्तयति -- **नेत्यादिना।** अविद्यानाद्य्–अनिर्वाच्यमज्ञानं मिथ्याज्ञानं तत्-संस्कारश्चादिशब्दार्थः। व्यवहित-मनूद्याव्यवहितमनुवदति -- **जन्मेति।** व्यवधाना-व्यवधानाभ्यां सर्वानर्थ-मूलत्वाद् अज्ञानस्य  
+तन्-निवर्तकं सम्यग्-ज्ञानं वक्तव्यमित्याह -- **अत इति।** तस्यासकृद् उक्तत्वात् तद् उक्तार्थ-प्रवृत्तिर्वृथेत्याशङ्क्यातिसूक्ष्मार्थस्य शब्द-भेदेन पुनःपुनर्-वचनम् अधिकारिभेदानुग्रहायेति मत्वाह -- **उक्तम् इति।** सर्वत्र परस्यैकत्वान्नोत्कर्षापकर्षवत्त्वमित्याह -- **समम् इति।** परमत्वमीश्वरत्वं चोपपादयति -- **देहेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सममाग वेऱ्ऱुमै इल्लामल् निलैबॆऱ्ऱुळ्ळाऩ्। ऎदिल्? ऎल्ला पिरह्मा मुदल् स्तावरम् वरैयिलुम् उळ्ळ पिराणिगळिडत्तिल् ऎवर् निलैबॆऱ्ऱुळ्ळार् ऎऩिल् परमेच्वरऩ्। तेहम् इन्दिरियम् मऩम् पुत्ति अव्यक्तम् जीवात्मा इवर्गळैक् काट्टिलुम् परमेच्वरऩ्। (मेलाऩ ईस्वरऩ्) अन्द ऎल्ला पूदङ्गळिलुम् (पिराणिगळिलुम्) सममाग इरुप्पवऩ्।
+
+</details>
+
+</details>
+
+  
+तानि विशिनष्टि विनश्यत्सु इति; तं च परमेश्वरम् **अविनश्यन्तम्** इति; भूतानां परमेश्वरस्य च अत्यन्त-वैलक्षण्य-प्रदर्शनार्थम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The Lord specifies them by the word vinasyatsu, among the perishable; and He also specifies Him, the supreme Lord, by the word avinasyantam, the Imperishable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ भूतोंसे परमेश्वरकी अत्यन्त विलक्षणता दिखलानेके निमित्त भूतोंके लिये विनाशशील और परमेश्वरके लिये अविनाशी विशेषण देते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मा जीवस्तमित्यादीनान्वयोक्तिः। आश्रय-नाशाद् आश्रितस्यापि नाशम् आशङ्क्याह -- **तं चेति।** अविनश्यन्तम् इति विशिनष्टीति संबन्धः। उभयत्र विशेषण-द्वयस्य तात्पर्यम् आह -- **भूतानाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु पिराणिगळैक् काट्टिलुम् परमेच्वरऩुडैय विलक्षणत्तऩ्मैयै (वेऱ्ऱुमैयै) काट्टुवदऱ्काग पिराणिगळ् नासत्तऩ्मै उडैयवै ऎऩ्ऱुम्, परमेच्वरऩ् अविनासि नास मऱ्ऱत् तऩ्मैयऩ् ऎऩ्ऱुम् विसेषणम् कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+कथम् सर्वेषां हि भाव-विकाराणां जनि-लक्षणः भाव-विकारो मूलम् जन्मोत्तर-काल-भाविनः  
+अन्ये सर्वे भाव-विकाराः विनाशान्ताः विनाशात् परो न कश्चित् अस्ति भाव-विकारः; भावाभावात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is meant for showing the absolute difference between the living things and God. How; For, all the modifications \[See note 3 on p.38.-Tr.\] of an existing thing have as their root that modification of an existing thing described as birth. All other modifications of existing things that follow birth end with destruction. After destruction there is no modification of an existing thing, because the object itself becomes nonexistent.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- इससे परमेश्वरकी विलक्षणता कैसे सिद्ध होती है उ॰ -- सभी भावविकारोंका जन्मरूप; भावविकार मूल है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नाशानाशाभ्यां वैलक्षण्ये ऽपि कथम् अत्यन्त-वैलक्षण्यं सविशेषत्व-भिन्नत्वयोस्तुल्यत्वाद् इति शङ्कते -- **कथम् इति।** भूतानां सविशेषत्वादिभावे ऽपि परस्य तद् अभावाद् अत्यन्त-वैलक्षण्यम् इति वक्तुं जन्मनो भावविकारेष्वादित्वम् आह -- **सर्वेषाम् इति।** तत्र हेतुम् आह -- **जन्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु
+
+ऎल्ला पावविगारङ्गळुडैय पिऱप्पाऩदु पाव विगारत् तिऩ् मूल कारणमागुम्। पिऱप्पिऱ्कु पिऱगु उण्डागुम् मऱ्ऱ ऎल्ला पाव विगारङ्गळुम् नासत्तै मुडिवाग उडैयवै। पाव विगारङ्गळ् उण्मैयिल् पावम् इल्लाददाल् विनासत्तिऱ्कुप् पिऩ् ऒऩ्ऱुम् इरुप्पदिल्लै। एऩ् ऎऩिल् तर्मि इरुन्दाल् अल्लवा तर्मम् इरुक्कुम्।
+
+</details>
+
+</details>
+
+  
+सति हि धर्मिणि धर्माः भवन्ति।   
+अतः अन्त्य-भावविकाराभावानुवादेन पूर्व-भाविनः सर्वे भाव-विकाराः  
+प्रतिषिद्धाः भवन्ति सह कार्यैः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, alities can exist so long as the thing alified exists.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अन्य सब भावविकार जन्मके पीछे होनेवाले और विनाशमें समाप्त होनेवाले हैं। भावका अभाव हो जानेके कारण विनाशके पश्चात् कोई भी भावविकार नहीं रहता क्योंकि धर्मीके रहते ही धर्म रहते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नहि जन्मान्तरेणोत्तरे विकारा युज्यन्ते जन्मवतस् तद् उपलम्भादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगवे विनासम् ऎऩ्ऱ इऱुदियाऩ पावविगारमाऩदु इल्लै ऎऩ्ऱु अऩुवादित्तलाल् अदऱ्कु मुऩ् उण्डाऩ ऎल्ला पावविगारङ्गळुम् कारियङ्गळुडऩ् इल्लामल् पोगिऱदु।
+
+</details>
+
+</details>
+
+  
+तस्मात् सर्व-भूतैः वैलक्षण्यम् अत्यन्तम् एव परमेश्वरस्य सिद्धम्; निर्विशेषत्वम् एकत्वं च।   
+**यः** एवं यथोक्तं परमेश्वरं **पश्यति; सः पश्यति**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, by the reiteration of the absence of the last modification of an existing thing, all its preceding modifications become negated along with their effects. Hence it is established that the supreme Lord is very greatly different from all beings, and is also Unconditioned \[Free from all modifications that things are subject to.\] and One. He sees who thus sees the supreme Lord as described.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये अन्तिम भावविकारके अभावका ( अविनश्यन्तम् इस पदके द्वारा ) अनुवाद करनेसे पहले होनेवाले; सभी भावविकारोंका कार्यके सहित प्रतिषेध हो जाता है। सुतरां ( उपर्युक्त वर्णनसे ) परमेश्वरकी सब भूतोंसे अत्यन्त ही विलक्षणता तथा निर्विशेषता और एकता भी सिद्ध होती है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् ऎल्ला पूदङ्गळैक् काट्टिलुम् परमेच्वरऩ् मुऱ्ऱिलुम् वेऱुबट्टवऩ् आगैयाल् निर्विसेषत्तुवमुम्, एगत्तुवमुम् सित्तिक्किऱदु। ऎवऩ् ऒरुवऩ् इव्वाऱु कूऱप्पट्ट पडि परमेच्वरऩैप् पार्क्किऱाऩो अवऩे पार्क्किऱाऩ्।
+
+</details>
+
+</details>
+
+  
+ननु सर्वो ऽपि लोकः पश्यति; किं विशेषणेन इति।   
+सत्यं पश्यति किं तु विपरीतं पश्यति।   
+अतः विशिनष्टि -- स एव पश्यतीति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Is it not that all poeple see; What is the need of specification; Reply: True, they see; but they see contrarily! Hence the Lord specifies, 'He alone sees'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः जो इस प्रकार उपर्युक्त भावसे परमेश्वरको देखता है वही देखता है। पू॰ -- सभी लोग देखते हैं फिर वही देखता है इस विशेषणसे क्या प्रयोजन है उ॰ -- ठीक है; ( अन्य सब भी ) देखते हैं परंतु विपरीत देखते हैं; इसलिये वह विशेषण दिया गया है कि वही देखता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विनाशानन्तर् अभाविनो ऽपि विकारस्य कस्यचिद् उपपत्तेर् न तस्यान्त्य-विकारत्वमित्याशङ्क्याह -- **विनाशाद् इति।** तस्यान्त्य-विकारत्वे सिद्धे फलितम् आह -- **अत इति।** तेषां जन्मादीनां कार्याणि कादाचित्क-सत्त्वानि तद् अधिकरणानि तैः सहेति यावत्। परमेश्वरस्य भूतेभ्यो ऽत्यन्त-वैलक्षण्यमुक्तमुपसंहरति -- **तस्माद् इति।** निर्विशेषत्वं सर्व-भाव–विकार-विरहितत्वं कूट-स्थत्वमेकत्वमद्वितीयत्वम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अप्पडियॆऩ्ऱाल् उलगत्तोर् ऎल्लोरुमे काण्गिऱार् कळ् आऩाल् अवऩ् काण्गिऱाऩ् ऎऩ्ऱु विसेषित्तुक् कूऱियदु ऎदऩाल्? ऎऩ्ऱु।
+
+(अवऩ्-ञाऩि) सत्यत्तैप् पार्क्किऱाऩ्। आऩाल् (उलगत्तोर्) अदऱ्कु विबरीदमागप् पार्क्किऱार्गळ्। आगैयाल् स एव पच्यदि' = अवऩ् ताऩ् पार्क्किऱाऩ्) ऎऩ्ऱु विसेषित्तु कूऱुगिऱार्।
+
+</details>
+
+</details>
+
+  
+यथा तिमिर-दृष्टिः अनेकं चन्द्रं पश्यति; तम् अपेक्ष्य  
+एक-चन्द्रदर्शी विशिष्यते -- स एव पश्यतीति  
+तथा इहापि एकम् अविभक्तं यथोक्तं आत्मानं यः पश्यति; सः विभक्तानेकात्म-विपरीत-दर्शिभ्यः विशिष्यते -- स एव पश्यतीति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As in comparison with one who, suffering from the (eye) disease called Timira, sees many moons, the person who sees one moon is distingusihed by saying, 'He alone sees,' similarly, here as well, the man who sees the one undivided Self as described above is distinguished from those who contrarily see many and differentiated selves, by saying 'He alone sees'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे कोई तिमिररोगसे दूषित हुई दृष्टिवाला अनेक चन्द्रमाओंको देखता है; उसकी अपेक्षा एक चन्द्र देखनेवालेकी यह विशेषता बतलायी जाती है कि वही ठीक देखता है। वैसे ही यहाँ भी जो आत्माको उपर्युक्त प्रकारसे विभागरहित एक देखता है; उसकी अलगअलग अनेक आत्मा देखनेवाले विपरीतदर्शियोंकी अपेक्षा यह विशेषता बतलायी जाती है कि वही ठीकठीक देखता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यः पश्यतीत्यादि व्याचष्टे -- **य एवम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु कण्गळिल् तिमिर तोषमुडैयवर्गळ् अनेग सन् दिरऩ्गळैप् पार्क्किऩ्ऱार्गळो अवर्गळै नोक्क ऒरे सन्दिरऩैप् पार्प्पवऩ् विसेषमागप् पार्क्किऱवऩ्। अवऩे पार्प्पवऩ्। अव्वाऱे कूऱप्पट्ट एगमायुम्, पिरिक्कप्पडाद तायुम् उळ्ळ आत्मावै ऎवऩ् पार्क्किऱाऩो अवऩ् वॆव् वेऱाग पिरिक्कप्पट्ट अनेग आत्माक्कळाग विबरीदमागप् पार्क् कप्पट्टवऩैक् काट्टिलुम् विसेषित्तिरुक्किऱाऩ्। अवऩे पार्प्पवऩ्।
+
+</details>
+
+</details>
+
+  
+इतरे पश्यन्तो ऽपि न पश्यन्ति; विपरीत-दर्शित्वात् अनेकचन्द्रदर्शिवत् इत्य् अर्थः॥   
+यथोक्तस्य सम्यग्-दर्शनस्य फल-वचनेन स्तुतिः कर्तव्या इति श्लोकः आरभ्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Others, though seeing, do not see because they see contrarily like the person who sees many moons. This is the meaning. The obove-described true knowledge has to be praised by stating its result. Hence the verse begins:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह है कि दूसरे सब अनेक चन्द्र देखनेवालेकी भाँति विपरीत भावसे देखनेवाले होनेके कारण; देखते हुए भी वास्तवमें नहीं देखते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्त-विशेषणम् ईश्वरं पश्यन्नेव पश्यतीत्युक्तमाक्षिपति -- **नन्व् इति।** ईश्वर-पराङ्मुखस्यानात्मनिष्ठस्य तद् दर्शित्वेऽपि विपरीत-दर्शित्वादीश्वर-प्रवणस्यैव सम्यग्-दर्शित्वम् इति विवक्षित्वा विशेषणम् इति परिहरति -- **सत्यम् इति।** उक्तम् एव दृष्टान्तेन विवृणोति -- **यथेत्यादिना।** यः पश्यतीत्यादेरर्थमुपसंहरति -- **इतर इति।** परवस्तुनिष्ठेभ्यो व्यतिरिक्ता इत्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऱ्ऱवर्गळ् पार्त्तुक् कॊण्डिरुप्पवर्गळाग इरुन्दालुम् पार्प्पवर्गळ् अल्ल। एऩ् ऎऩिल् अनेग सन्दिरऩैप् पार्प्पवर् कळ् पोल् विबरीद तर्सऩमुडैयवर्गळादलाल्।
+
+कूऱप्पट्ट सम्यक्तर्सऩत्तिऩुडैय पलऩैक् कूऱुवदऩ् वायिलाग स्तुदि सॆय्य वेण्डुम् ऎऩ्ऱु इन्द स्लोगत्तै आरम्बिक्किऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.28॥ तन्-नाशोपायम् आह -- **समम् इति।** समम् अपरिणामिनं कूटस्थं नित्यं
-सर्वेषु भूतेषु देहाद्याकारेण परिणतेषु तिष्ठन्तम्।  
-एतेन देह एव
-तद् अधिगम् अस्थानमित्य् उक्तम्।  
-परमेश्वरमन्तर्यामिणं सर्ग-स्थित्य्-अन्तकर्तारम्।
-अतएवान्तर्-मुख-दृष्ट्या विनश्यत्सु तेषु भूतेषु
-रज्जूरगादिवत्कल्पितत्वाद् अदर्शनं गच्छत्सु
-विभुत्वाद् आत्मत्वान्नित्यदृग्-रूपत्वाच्चाविनश्यन्तं
-सर्वास्व् अप्य् अवस्थास्व-दर्शनम् अगच्छन्तं यः पश्यति स एव पश्यति अन्ये ऽन्धा
-इत्य् अर्थः।
+॥13.28॥ तन्-नाशोपायम् आह -- **समम् इति।** समम् अपरिणामिनं कूटस्थं नित्यं सर्वेषु भूतेषु देहाद्याकारेण परिणतेषु तिष्ठन्तम्।  
+एतेन देह एव तद् अधिगम् अस्थानमित्य् उक्तम्।  
+परमेश्वरमन्तर्यामिणं सर्ग-स्थित्य्-अन्तकर्तारम्। अतएवान्तर्-मुख-दृष्ट्या विनश्यत्सु तेषु भूतेषु रज्जूरगादिवत्कल्पितत्वाद् अदर्शनं गच्छत्सु विभुत्वाद् आत्मत्वान्नित्यदृग्-रूपत्वाच्चाविनश्यन्तं सर्वास्व् अप्य् अवस्थास्व-दर्शनम् अगच्छन्तं यः पश्यति स एव पश्यति अन्ये ऽन्धा इत्य् अर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥13.28॥ न स भूयोभिजायत इत्य्-अनेन
-सभ्यग्-दर्शन-फलम् अविद्यादि-संसार-बीज-निवृत्तिद्वारेण ज्माभाव उक्तो जन्म-कारणं
-चाविद्या-निमित्तक-क्षेत्र-क्षेत्र-संयोग उक्तः।  
-अतः सर्वथापि
-सर्वानर्थ-मूल-भूतस्याज्ञानस्य निवर्तकं
-सभ्यग्-दर्शनम् उक्तम् अप्य् अतिसूक्ष्मार्थस्य पुनः  
-पुनर्-वचनेनाधिकारि-भेदानुग्रहं
-मत्वा शब्दान्तरेण पुनर् आह -- समम् इति।  
-सर्वेषु ब्रह्मादि-स्थावरान्तेषु
-भूतेषु भवन-धर्मकेषु प्राणिषु परस्-परम्  
-अत्यन्त-विषमेष्व् अनेकेषु समं तिष्ठन्तं
-निर्विशेषम् एवं स्थितिं कुर्वन्तं परमेश्वरं देहेन्द्रियाद्य्-आत्मानम् अपेक्ष्य
-परमश्चासावीशनशीलश्च तं विनश्यत्सु सर्वेषां भाव-विकारणां
-जन्मोत्तर-भावित्वात् नाशेन षट्भाव-विकारा गृह्यन्ते।  
-सर्वभाविकारवत्सु
-अविनश्यन्तं सर्व-विकार-रहितं।  
-तथा च सर्व-भूतेब्योऽत्यन्त-विलक्षणं
-प्रत्यगभिन्नं परमेश्वरं यः पश्यति  
-स एव पश्यति न तु विपरीतदर्शी।
-यता ऽनेकचन्द्र-दर्श्यपेक्षया एक-चन्द्रदर्शी विशिष्यते तथा
-विभक्तान् एकात्म-विपरीत-दर्शिभ्यो  
+॥13.28॥ न स भूयोभिजायत इत्य्-अनेन सभ्यग्-दर्शन-फलम् अविद्यादि-संसार-बीज-निवृत्तिद्वारेण ज्माभाव उक्तो जन्म-कारणं चाविद्या-निमित्तक-क्षेत्र-क्षेत्र-संयोग उक्तः।  
+अतः सर्वथापि सर्वानर्थ-मूल-भूतस्याज्ञानस्य निवर्तकं सभ्यग्-दर्शनम् उक्तम् अप्य् अतिसूक्ष्मार्थस्य पुनः  
+पुनर्-वचनेनाधिकारि-भेदानुग्रहं मत्वा शब्दान्तरेण पुनर् आह -- समम् इति।  
+सर्वेषु ब्रह्मादि-स्थावरान्तेषु भूतेषु भवन-धर्मकेषु प्राणिषु परस्-परम्  
+अत्यन्त-विषमेष्व् अनेकेषु समं तिष्ठन्तं निर्विशेषम् एवं स्थितिं कुर्वन्तं परमेश्वरं देहेन्द्रियाद्य्-आत्मानम् अपेक्ष्य परमश्चासावीशनशीलश्च तं विनश्यत्सु सर्वेषां भाव-विकारणां जन्मोत्तर-भावित्वात् नाशेन षट्भाव-विकारा गृह्यन्ते।  
+सर्वभाविकारवत्सु अविनश्यन्तं सर्व-विकार-रहितं।  
+तथा च सर्व-भूतेब्योऽत्यन्त-विलक्षणं प्रत्यगभिन्नं परमेश्वरं यः पश्यति  
+स एव पश्यति न तु विपरीतदर्शी। यता ऽनेकचन्द्र-दर्श्यपेक्षया एक-चन्द्रदर्शी विशिष्यते तथा विभक्तान् एकात्म-विपरीत-दर्शिभ्यो  
 यथोक्तात्म-दर्श्य-पीत्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.28॥ एवं संसारमविद्यात्मकम् उक्त्वा तन्-निवर्तक-विद्या-कथनाय य एवं वेत्ति
-पुरुषम् इति प्राग्-उक्तं विवृणोति -- समं सर्वेष्व् इति।  
-सर्वेषु भूतेषु
-भवन-धर्मकेषु स्थावर-जङ्गमात्मकेषु प्राणिषु अनेक-विध-जन्मादि-परिणाम् अशीलतया
-गुण-प्रधान-भावापत्त्या च विषमेषु अतएव चञ्चलेषु।  
-प्रतिक्षण-परिणामिनो हि भावा
-नापरिणम्य क्षणम् अपि स्थातुम् ईशते।  
+॥13.28॥ एवं संसारमविद्यात्मकम् उक्त्वा तन्-निवर्तक-विद्या-कथनाय य एवं वेत्ति पुरुषम् इति प्राग्-उक्तं विवृणोति -- समं सर्वेष्व् इति।  
+सर्वेषु भूतेषु भवन-धर्मकेषु स्थावर-जङ्गमात्मकेषु प्राणिषु अनेक-विध-जन्मादि-परिणाम् अशीलतया गुण-प्रधान-भावापत्त्या च विषमेषु अतएव चञ्चलेषु।  
+प्रतिक्षण-परिणामिनो हि भावा नापरिणम्य क्षणम् अपि स्थातुम् ईशते।  
 अतएव परस्पर-बाध्य-बाधक-भावापन्नेषु।  
-एवम् अपि
-विनश्यत्सु दृष्ट-नष्ट-स्वभावेषु माया-गन्धर्वनगरादि-प्रायेषु समं
-सर्वत्रैक-रूपं प्रतिदेहम् एकं जन्मादि-परिणाम-शून्यतया च तिष्ठन्तम् अपरिणममानं
-परमेश्वरं सर्व-जड-वर्ग-सत्तास्फूर्ति-प्रदत्वेन बाध्य-बाधक-भाव-शून्यं
-सर्व-दोषानास्कन्दितं अविनश्यन्तं दृष्ट-नष्ट-प्राय-सर्व-द्वैत-बाधेऽप्यबाधितं
-एवं सर्व-प्रकारेण जड-प्रपञ्च-विलक्षणम् आत्मानं विवेकेन यः शास्त्र-चक्षुषा
-पश्यति,स एव पश्यत्यात्मानं जाग्रद्-बोधेन स्वप्न-भ्रमं बाधमान इव।  
-अज्ञस् तु
-स्वप्नदर्शीव भ्रान्त्या विपरीतं
-पश्यन्नपश्यत्येव।  
+एवम् अपि विनश्यत्सु दृष्ट-नष्ट-स्वभावेषु माया-गन्धर्वनगरादि-प्रायेषु समं सर्वत्रैक-रूपं प्रतिदेहम् एकं जन्मादि-परिणाम-शून्यतया च तिष्ठन्तम् अपरिणममानं परमेश्वरं सर्व-जड-वर्ग-सत्तास्फूर्ति-प्रदत्वेन बाध्य-बाधक-भाव-शून्यं सर्व-दोषानास्कन्दितं अविनश्यन्तं दृष्ट-नष्ट-प्राय-सर्व-द्वैत-बाधेऽप्यबाधितं एवं सर्व-प्रकारेण जड-प्रपञ्च-विलक्षणम् आत्मानं विवेकेन यः शास्त्र-चक्षुषा पश्यति,स एव पश्यत्यात्मानं जाग्रद्-बोधेन स्वप्न-भ्रमं बाधमान इव।  
+अज्ञस् तु स्वप्नदर्शीव भ्रान्त्या विपरीतं पश्यन्नपश्यत्येव।  
 ,अदर्शनात्मकत्वाद् भ्रमस्य।  
-नहि रज्जुं सर्पतया पश्यन्
-पश्यतीति व्यपदिश्यते रज्ज्वदर्शनात्मकत्वात् सर्प-दर्शनस्य।
-एवंभूतान्यानुपरक्त-शुद्धात्म-दर्शनात्  
-तद-दर्शनात्मिकाया अविद्याया
-निवृत्तिस्ततस् तत्-कार्य-संसार-निवृत्तिर् इत्य् अभिप्रायः।  
-अत्रात्मानम् इति
-विशेष्य-लाभो विशेषणमर्यादया परमेश्वरमित्य् एव वा।  
-विशेष्य-पदं
-विषमत्व-चञ्चलत्व–बाध्य-बाधक-रूपत्व-लक्षणं जड-गतं वैधर्म्यं
-समत्व–तिष्ठत्त्व-परमेश्वरत्व-रूपात्म-विशेषण-वशाद् अर्थात् प्राप्तम्।
-अन्यत् कण्ठोक्तम् इति विवेकः।
+नहि रज्जुं सर्पतया पश्यन् पश्यतीति व्यपदिश्यते रज्ज्वदर्शनात्मकत्वात् सर्प-दर्शनस्य। एवंभूतान्यानुपरक्त-शुद्धात्म-दर्शनात्  
+तद-दर्शनात्मिकाया अविद्याया निवृत्तिस्ततस् तत्-कार्य-संसार-निवृत्तिर् इत्य् अभिप्रायः।  
+अत्रात्मानम् इति विशेष्य-लाभो विशेषणमर्यादया परमेश्वरमित्य् एव वा।  
+विशेष्य-पदं विषमत्व-चञ्चलत्व–बाध्य-बाधक-रूपत्व-लक्षणं जड-गतं वैधर्म्यं समत्व–तिष्ठत्त्व-परमेश्वरत्व-रूपात्म-विशेषण-वशाद् अर्थात् प्राप्तम्। अन्यत् कण्ठोक्तम् इति विवेकः।
 </details>
 
 <details><summary>रामरायः - २८</summary>
@@ -633,7 +740,17 @@ praised by stating its result. Hence the verse begins:
 
 <details><summary>Mahadeva Sastri</summary>
 
-Because he who sees the Lord, seated the same everywhere, destroys not the self by the self, therefore he reaches the Supreme Goal.
+He sees, who sees the Supreme Lord, remaining the same in all beings, the undying in the dying.
+
+It has been said (xiii. 23) that the effect of right knowledge is the cessation of births through the removal of avidyā (nescience) and the like[^ms_13_28_1] which form the seed of saṃsāra. It has also been said that the cause of birth is the union of Kshetra and Kshetrajña caused by avidyā. Therefore, the right knowledge which alone can remove avidyā, though already described, will again be described in other words as follows:
+
+[^ms_13_28_1]: i. e., effects (saṃskāra) of avidyā—A.
+
+The Supreme Lord exists, without any difference, in all living beings, from Brahmá down to the unmoving object (sthávara). He is the Lord Supreme as compared with the body, senses, Manas, Buddhi, the Avyakta (the unmanifested, i. e., the causal body, the kâraṇa-śaríra, avidyà) and the individual soul (Átman, Jíva). All living beings are perishable while the Supreme Lord is imperishable. Thus there is a great disparity between the Supreme Lord and the created beings. For, of all changing states of a being (bhàva-vikàras), the change of state called birth is the root; all the other changes ending with destruction occur subsequently to birth. There can be no change of state subsequent to destruction, since the object itself does not exist. Attributes can exist only when the substance exists. Wherefore, the denial of the final change of state comprehends the denial of all the preceding changes as well as their effects. Thus it may be seen that the Supreme Lord is quite unlike all beings and that He is one and immutable in all. He sees (rightly) who sees the Supreme Lord as now described.
+
+(Objection) :—The whole world sees; why this one in particular?
+
+(Answer) :—True, the world sees; but it sees erroneously. Hence the particularisation ‘he alone sees.’ A man whose eye is affected with timira sees more moons than one; and with reference to him, he who sees one moon may be specified thus, ‘he alone sees.’ Similarly here, he who sees the one undivided Self as described above is distinguished—from those who erroneously see many distinct selfs—in the words 'he alone sees.' Others, though seeing, yet do not see, inasmuch as they see erroneously like those who see more moons than one.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -658,6 +775,16 @@ Because he who sees the Lord, seated the same everywhere, destroys not the self 
 यः पश्यति स पश्यतीति विशिष्यते, इतरो लोकस् तावत् पश्यन्नपि न पश्यति, स्वाज्ञानावृत-दृष्टित्वादित्यर्थः ।  
 सम्यग्-ज्ञान-साधन-श्रवणादौ पुरुषं प्रवर्तयितुं तत्फलं स्तौति—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+यमनोबुद्ध्यव्यक्तनामकान् आत्मनोऽपेक्ष्य परमं श्रेष्ठम् ईश्वरम् आत्मानम् । अविद्यया हि देहादीनि अव्यक्तान्तानि आत्मत्वेन कल्प्यन्ते कैश्चित् तदपेक्षया परमम् इति विशेषणं प्रयुज्यते-देहेन्द्रियाद्यव्यक्तान्तव्यावर्तनाय । विनश्यत्सु जन्मादिनाशान्तसर्वविकारयुक्तेषु (सर्वेषु भूतेषु) अविनश्यन्तं सकलविकारहीनं कूटस्थं यः पश्यति साक्षात्करोति स विद्वान् एव वस्तुतः पश्यति । अत्र विनश्यत्सु अविनश्यन्तम् इति विशेषणाभ्याम् भूतेभ्योऽत्यन्तवैलक्षण्यं परमेश्वरस्य सूचितम् विशेषणयोस्तयोरुपलक्षणार्थत्वात् । तथा च-भूतानि बहूनि, सविशेषाणि सविकाराणि, असत्यानि अनित्यानि जडानि च । परमेश्वरस्तुएकोऽद्वितीयो निर्विशेषो निर्विकारः सत्यः कूटस्थश्चेतनश्चेत्यर्थो लभ्यते । तथाभूतम् एकम् अविभक्तं परमेश्वरम् आत्मानं यः पश्यति सम्यग्दर्शी सः । स एव तु वस्तुतः पश्यति । इतरे तु अर्थात् एतद्विपरीतदर्शिनो विभक्ताऽनेकात्मदर्शिनश्च विमूढा अन्धा एव विद्यन्ते, यथाविशेषितपरमेश्वरस्य आत्मभूतस्य अतिसन्निहितस्यापि अदर्शनाद् इति भगवतोऽभिप्रायः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यः अविद्यापटेन अनावृतदृष्टिः यतिः सर्वेषु संपूर्णेषु भूतेषु स्थावरजंगमेषु समं समरूपेण तिष्ठंतं तिष्ठतीति तिष्ठन् तं विद्यमानं परमेश्वरं परमात्मानं पश्यति साक्षात् अवलोकयति सः पुरुषः सम्यक् स्वरूपदर्शनात् चक्षुष्मान् सन् पश्यति अन्यः न पश्यति । कथंभूतं परमेश्वरम् । सर्वेषु भूतेषु विनश्यत्सु सत्सु नाशं गतेषु सत्सु अविनश्यन्तं न विनश्यतीति अविनश्यन् तं नाशरहितम् ।  
+प्रकृत्यैवेति । एवं प्रकृतिपुरुषविवेके किं फलति इति आह द्वाभ्याम् । यः यतिः प्रकृत्यैव कार्यकारणरूपयैव न तु आत्मना । सर्वशः सर्वप्रकारेण कर्माणि कर्तुं योग्यानि कर्माणि । कर्तुः इष्टतमानि क्रियमा-
 </details>
 </details>
 
@@ -678,7 +805,20 @@ Because he who sees the Lord, seated the same everywhere, destroys not the self 
 
 <details><summary>Subba Rau</summary>
 
-Indeed, seeing the Lord well-seated everywhere to be the same, he does not ruin his own-self with his own Buddhi or thought ;. thence he attains the highest goal.
+Whatever being, moving or unmoving, is born, know thou, O Chief of Bharatas, it is from the combination of Kshetra and Kshetragna, (the intelligent Prakriti and the Supreme Lord).
+
+V. This is also an explanation of saying that the Lord is the independent and absolute cause of the soul's passing through different births. (27.)
+
+A. In verse 3 the Lord has declared Himself as being present in every body. But this is not acceptable ; for if He were, the bodies differing in several respects, there must be difference in the forms of Hari present in them, and dwelling together with the suffering soul He might also be subject to suffering. To refute this objection Sri Krishna says :
+
+V. In all beings : that are different from each other as lower and higher, inferior and superior. The Supreme Ruler : one who is of incomprehensible powers. To be the same : to be subject to no difference whatever ; to be everywhere the same Supreme Being, perfect in all excellent qualities. Within the perishing : within the beings subject to the evils of pleasure and pain, birth and death, &c. Unperishing : not subject to such evils. He who perceives Brahman to be such though present in all beings, is the one that has true perception or wisdom. (28).
+
+A. The importance of seeing Brahman equal in everything is pointed out thus :
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+जीवेषु दुःखयोगादिरूपेण विनश्यत्स्वप्यतथाभूतम् । "दुःखयोगादिरूपेण जीवेषु विनशत्स्वपि । दुःखयोगादिरहितः सर्वजीवेष्ववस्थितः ॥ गुणैः सर्वैः समो नित्यं न हीनो हीनगोऽपि सन् । इति पश्यति यो विष्णुं स एव न तमो व्रजेत् ॥ " इति पाद्मे ॥ २८-२९ ॥
 </details>
 </details>
 
@@ -737,21 +877,12 @@ Indeed, seeing the Lord well-seated everywhere to be the same, he does not ruin 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.28॥ अथ पुनरपि सुग्रहणायात्मदर्शनमाह -- तत्रात्मा त्रिविधोऽन्तर्यामी
-पुरुषोऽव्यक्तश्च। तत्र प्रथमस्य दर्शने फलमाह -- द्वाभ्यां सममिति। तत्र
-यः समं तिष्ठन्तं सर्वभूतेषु परमात्मानमन्तर्यामिणमीश्वरं पश्यति स
-सम्यग्दर्शनः; विनश्यदवस्थेषु सत्प्रकृतिकार्यशरीरेषु जातिवदविनश्यन्तं
-ज्ञातृत्वेन समानाकारं यः पश्यति स पश्यति।
+॥13.28॥ अथ पुनरपि सुग्रहणायात्मदर्शनमाह -- तत्रात्मा त्रिविधोऽन्तर्यामी पुरुषोऽव्यक्तश्च। तत्र प्रथमस्य दर्शने फलमाह -- द्वाभ्यां सममिति। तत्र यः समं तिष्ठन्तं सर्वभूतेषु परमात्मानमन्तर्यामिणमीश्वरं पश्यति स सम्यग्दर्शनः; विनश्यदवस्थेषु सत्प्रकृतिकार्यशरीरेषु जातिवदविनश्यन्तं ज्ञातृत्वेन समानाकारं यः पश्यति स पश्यति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.28॥ एतदेव फलरूपत्वेन विशदयति -- सममिति। सर्वेषु
-प्रपञ्चान्तःपातिस्थावरजङ्गमात्मकेषु भूतेषु लीलया अनेकविधरसभोगार्थं
-तिष्ठन्तं रसानुभवार्थं नीचोच्चादिधर्मरहितं समं; तेषु विनश्यत्सु च
-अविनश्यन्तं तादृग्लीलावबोधरहितत्वाद्विनाशं प्राप्तेषु अन्यथाभावेन
-क्रोधादिराहित्येन तथैव लीलानुभवं कुर्वन्तं यः पश्यति; स परमेश्वरं
-पश्यति। अत एवंदर्शनाभावे सापराधो भवत्येव।
+॥13.28॥ एतदेव फलरूपत्वेन विशदयति -- सममिति। सर्वेषु प्रपञ्चान्तःपातिस्थावरजङ्गमात्मकेषु भूतेषु लीलया अनेकविधरसभोगार्थं तिष्ठन्तं रसानुभवार्थं नीचोच्चादिधर्मरहितं समं; तेषु विनश्यत्सु च अविनश्यन्तं तादृग्लीलावबोधरहितत्वाद्विनाशं प्राप्तेषु अन्यथाभावेन क्रोधादिराहित्येन तथैव लीलानुभवं कुर्वन्तं यः पश्यति; स परमेश्वरं पश्यति। अत एवंदर्शनाभावे सापराधो भवत्येव।
 </details>
 </details>
 
@@ -761,10 +892,49 @@ Indeed, seeing the Lord well-seated everywhere to be the same, he does not ruin 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.28॥ अविवेककृतं संसारोद्भवमुक्त्वा तन्निवृत्तये विविक्तात्मविषयं
-सम्यग्दर्शनमाह **-- सममिति।** स्थावरजङ्गमात्मकेषु भूतेषु निर्विशेषं
-सद्रूपेण समं यथा भवत्येवं तिष्ठन्तं परमात्मानं यः पश्यति; अतएव तेषु
-विनश्यत्स्वप्यविनश्यन्तं यः पश्यति स एव सम्यवपश्यति नान्यः।
+॥13.28॥ अविवेककृतं संसारोद्भवमुक्त्वा तन्निवृत्तये विविक्तात्मविषयं सम्यग्दर्शनमाह **-- सममिति।** स्थावरजङ्गमात्मकेषु भूतेषु निर्विशेषं सद्रूपेण समं यथा भवत्येवं तिष्ठन्तं परमात्मानं यः पश्यति; अतएव तेषु विनश्यत्स्वप्यविनश्यन्तं यः पश्यति स एव सम्यवपश्यति नान्यः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/28_samaM_sarveShu.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+परमात्मानं त्व् एवं जानीयाद् इत्य् आह समम् इति । विनश्यत्स्व् अपि देहेषु यः पश्यति, स एव ज्ञानीत्य् अर्थः ॥२७॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ प्रकृतौ तत्-संयुक्तेषु च जीवेषु स्थितम् अपीश्वरं तेभ्यो विविक्तं पश्येद् इत्य् आह समम् इति । यस् त्व् अतत्त्ववित् प्रसङ्गी सर्वेषु स्थावर-जङ्गम-देहवत्सु भूतेषु जीवेषु समम् एकरसं यथा स्यात् तथा तिष्ठन्तं परमेश्वरं विनश्यत्सु तत्-तद्-देह-विमर्देन विनाशं गच्छत्सु तेष्व् अविनश्यन्तं तद्-वैक्षणं पश्यति स एव पश्यति तद्-याथात्म्य-दर्शी भवति । तथा च वैविध्य-विनाश-धर्मिभ्यः प्रकृति-संयोगिभ्यो जीवेभ्य ऐकरस्याविनाश-धर्मा परेशो विविक्त इति ॥२७॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/28_samaM_sarveShu.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+प्रकृतिपुरुषसंयोगोद्भवं संसारमुक्त्वा तन्निवृत्तये प्रकृतिवियुक्तात्मदर्शनमाह-सममिति । सर्वेषु स्थावरजङ्गमेषु भूतेषु समं देवतिर्यङ्मनुष्यादिविषमाकारवियुक्ततया ज्ञानैकस्वरूपतया च समं यथा भवति तथा तिष्ठन्तं देहेन्द्रियमनसां परमेश्वरं विषमाकारेषु देहेषु विनश्यत्सु अविनश्यन्तं विनाशायोग्यतया नित्यं यः पश्यति स यथाऽवस्थितमात्मानं पश्यति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अथ क्षेत्रज्ञं विविच्य दर्शयति । सर्वेषु भूतेषु कीटादारभ्य मनुष्यतु कर्मकृतमिति भावः । एवमेव दैहिकस्य तारतम्यस्य कर्मकृतत्वात् देहे स्थित्वापि स्वतः परमेश्वरं अमूर्तपरमात्मनो दिव्यांशभूतं विनश्यत्सु देहादिषु नाशं प्राप्तवत्स्वपि स्वयमविनश्यन्तं नाशमनापश्यति निरन्तरोपासनेन साक्षात्करोति स एव पश्यति प्रशस्तदर्शनवानिति ज्ञायते । इतरे तु अन्धा एव भाव्यन्ते द्रष्टव्यस्यादर्शनात् । अयमेव प्राणइत्यर्थः । जीवानां सर्वेष्वपि व्यवहारेषु साक्षिभूतः तदुद्धारायैवानेएव । एतदपरिज्ञानेन मानवः प्रणष्टसर्वशक्तिर्मुह्यमानः क्षणं शोचन्नपि इन्द्रियाणां दुष्प्रेरणानुरोधेन समनन्तरमेव भोगे ह्यनुरज्यते ।  
+एवमतिभोगासक्तो जीवः युक्तायुक्तविवेकरहितस्सन् अन्धः संपद्यते ।  
+एतादृशमविवेकिनं विवेकिना सह तोलनेनैवं निर्दिशति शरणगीता अन्या मदीया कृतिरेव पश्य
+
+वचस्तथान्यधृति नास्ति शुद्धिः । यद्यैकरूप्यं वचने कृतौ च तदान्तरे तिष्ठति संगमार्यः । इति । तत्रैव बसवार्यः आत्मशोधनावसरे स्वस्य भक्तिदारिद्र्यं पश्यन् तदर्थं परिशोचति । अयमस्य सत्यशोधनमार्गोभवेद्यदा तु समष्टिभावे मनसोर्द्वयोश्च । रोमोद्गमो नैव यदा स्फुरेत्तु स्मर्शान्मिथो वारि पतेन्न नेत्रयोः । उक्तौ न दृश्येत हि गद्गदस्वरः संगार्यभक्तेरिदमेव चिह्नम् । यतो न दृष्टं मयि सर्वमेतत् ततो ह्यहं डांभिकवेषधारी । इति । एवं देहे विराजमानं शिवं विज्ञाय तदर्थं देहं मन इन्द्रियादिकं यो विनियुङ्क्ते स एव शिवस्य कृपाप्रसादयोर्भाजनं भवति । स एव चक्षुष्मान् भूत्वा साधुषु पापिष्वपि शिवमेव पश्यन् सर्वत्र समभावनयैव व्यवहरन् शिवयोगी भवति । नो चेत् सः सर्वत्र विद्यमानस्य शिवस्य दर्शनाऽलाभेन अन्ध एव भवेत् ।  
+अयमाशयः श्वेताश्वतरश्रुतौ सम्यगाविष्क्रियते । अग्निर्यत्राभिमथ्यते वायुर्यत्राधिरुह्यते । सोमो यत्रातिरिच्यते तत्र सञ्जायते मनः ॥ इति ।  
+अत्राभिहितमग्निमथनमेव ज्ञानयोग उच्यते । वाय्वधिरोहणमेव कर्मयोग अभिधीयते । अनेन ज्ञानक्रियासमन्वयमार्गेण प्राप्यं सोमातिरेचनं नाम जीवशिव-संयोग एव । शिवस्य सान्निध्यं भावयित्वा तत्संयोगाय प्राणादिवायुं निरुध्य सुषुम्नामार्गेण यः प्रयाति सोऽवश्यं उमाशक्तिविशिष्टेन परमेश्वरेण संयुज्यत एव । तदानीं तदीयं मनः मानवीं प्रकृतिं विहाय दैवीं प्रकृतिमाप्नोति । एतादृशीं स्थितिमधिगतवानेव पुरुषः चक्षुष्मान् भूत्वा सर्वत्र शिवमेव पश्यति । अन्ये अन्धेनैव नीयमाना अन्धा इव व्यर्थं जीवन्तीत्यर्थः ॥ २७ ॥
+</details>
 
 </details>
 
@@ -780,8 +950,7 @@ Indeed, seeing the Lord well-seated everywhere to be the same, he does not ruin 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.28 He sees who sees the supreme Lord as existing eally in all beings,
-and as the Imperishable among the perishable.
+13.28 He sees who sees the supreme Lord as existing eally in all beings, and as the Imperishable among the perishable.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -796,25 +965,19 @@ and as the Imperishable among the perishable.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-13.28 He sees, who sees the Supreme Lord, existing eally in all beings,
-the unperishing within the perishing.
+13.28 He sees, who sees the Supreme Lord, existing eally in all beings, the unperishing within the perishing.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.28 समम् eally; सर्वेषु (in) all; भूतेषु in beings; तिष्ठन्तम्
-existing; परमेश्वरम् the Supreme Lord; विनश्यस्तु among the perishing;
-अविनश्यन्तम् the unperishing; यः who; पश्यति sees; सः he; पश्यति
-sees.Commentary He who beholds the Supreme Lord through the inner eye of wisdom; Him Who is seated in all beings from the Creator down to the unmoving objects and Who is not destroyed even when all beings are destroyed; he is said to have realised the Self.In different kinds of fire; the heat is the same. Gold is the same in different forms of ornaments. The light from many lamps is the same. So also in all living being;s the soul is the same. The soul or the Self is uniform everywhere. The Self is the same in ants; elephants; kings; beggars;
-saints and rogues.The Self is indestructible all living beings are perishable. It is the Supreme Lord when compared to the body; senses;
-mind; intellect; the Unmanifested Nature and the individual soul.Birth is the root cause of the BhavaVikaras or the modifications; viz.;
-change; growth; decay and death. The other changes of state manifest themselves after the birth of the body.The Supreme Lord is one and changeless as He is birthless; decayless and deathless. He is the one common consciousness in all beings. He sees rightly who sees the Supreme Lord as now described. He is a Jivanmukta. He has knowledge of the knower of the field or the immortal Self. He is the real seer or a liberated sage.The sage alone sees properly on account of knowledge. The whole world sees erroneously on account of ignorance. He who is suffering from defective vision beholds many moons. He sees erroneously.
-But he who sees one moon only sees in the proper manner; correctly. Even so he who beholds the one immortal indivisible Self in all beings really sees the Truth. He alone sees. He who sees many distinct selves erroneously does not really see though he sees. He is like the man who beholds many moons. (Cf.VIII.20
+13.28 समम् eally; सर्वेषु (in) all; भूतेषु in beings; तिष्ठन्तम् existing; परमेश्वरम् the Supreme Lord; विनश्यस्तु among the perishing; अविनश्यन्तम् the unperishing; यः who; पश्यति sees; सः he; पश्यति sees.Commentary He who beholds the Supreme Lord through the inner eye of wisdom; Him Who is seated in all beings from the Creator down to the unmoving objects and Who is not destroyed even when all beings are destroyed; he is said to have realised the Self.In different kinds of fire; the heat is the same. Gold is the same in different forms of ornaments. The light from many lamps is the same. So also in all living being;s the soul is the same. The soul or the Self is uniform everywhere. The Self is the same in ants; elephants; kings; beggars; saints and rogues.The Self is indestructible all living beings are perishable. It is the Supreme Lord when compared to the body; senses; mind; intellect; the Unmanifested Nature and the individual soul.Birth is the root cause of the BhavaVikaras or the modifications; viz.; change; growth; decay and death. The other changes of state manifest themselves after the birth of the body.The Supreme Lord is one and changeless as He is birthless; decayless and deathless. He is the one common consciousness in all beings. He sees rightly who sees the Supreme Lord as now described. He is a Jivanmukta. He has knowledge of the knower of the field or the immortal Self. He is the real seer or a liberated sage.The sage alone sees properly on account of knowledge. The whole world sees erroneously on account of ignorance. He who is suffering from defective vision beholds many moons. He sees erroneously. But he who sees one moon only sees in the proper manner; correctly. Even so he who beholds the one immortal indivisible Self in all beings really sees the Truth. He alone sees. He who sees many distinct selves erroneously does not really see though he sees. He is like the man who beholds many moons. (Cf.VIII.20
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-For, seeing the Lord abiding equally everywhere, he does not injure the Self by the self; therefore he attains the supreme goal.
+He who sees the supreme Lord abiding equally in all beings, the imperishable amidst the perishable—he sees indeed.
+
+Having declared the transmigratory existence which arises due to want of discrimination, now is being taught the realization of the Self as discriminated from Prakriti for the cessation of this transmigratory existence: He who etc. He who sees the supreme Lord abiding equally as mere Existence, without attributes, in all beings, animate and inanimate, and therefore who realizes that even when these beings perish. He does not perish—he alone sees rightly and none else.
 </details>
 
 <details><summary>Telang</summary>
@@ -855,7 +1018,7 @@ He sees (truly) [^telang_13_p1_n1] [^telang_13_p1_n2] [^telang_13_p1_n3] [^telan
 
 [^telang_13_p1_n17]: Cf. p. 88.
 
-[^telang_13_p1_n18]: Developments = body, senses, &c. Qualities = pleasure, pain, &c. altogether the expression means the body and feelings and so forth.
+[^telang_13_p1_n18]: Developments = body, senses, &c. Qualities = pleasure, pain, &c.; altogether the expression means the body and feelings and so forth.
 
 [^telang_13_p1_n19]: Srîdhara says that 'is said to be' means by Kapila and others. For the notion that activity is not a function of the soul, see inter alia, p. 55 supra. Enjoyment, however, is, according to this passage, the function of the soul, not of nature. See also Maitrî-upanishad, pp. 107, 108.
 
@@ -871,6 +1034,28 @@ He sees (truly) [^telang_13_p1_n1] [^telang_13_p1_n2] [^telang_13_p1_n3] [^telan
 
 who sees the supreme lord abiding alike in all entities, and not destroyed though they are destroyed.
 </details>
+
+<details><summary>Ganguli</summary>
+
+He seeth the Supreme Lord dwelling alike in all beings, the Imperishable in the Perishable.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He sees, who sees the Lord Supreme, existing equally in all beings, deathless in the dying.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Seated equally in all beings, the supreme Lord, unperishing within the perishing—he who thus seeth, he seeth.(28)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Seated equally in all beings, the supreme Lord, unperishing within the perishing—he who thus seeth, he seeth.(27)
+
+**समं** equal; **सर्वेषु** (in) all; **भूतेषु** in beings; **तिष्ठ॑तं** sented; **परमेश्वरम्** the highest Lord; **विनश्यत्सु** among the perishing; **अविनश्यतं** the unperishing; **यः** who; **पश्यति**sees; **सः** he; **पश्यति** sees.
+</details>
 </details>
 
 </div>
@@ -880,88 +1065,32 @@ who sees the supreme lord abiding alike in all entities, and not destroyed thoug
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.28।। जो नष्ट होते हुए सम्पूर्ण प्राणियोंमें परमात्माको नाशरहित और
-समरूपसे स्थित देखता है, वही वास्तवमें सही देखता है।
+॥13.28॥ जो नष्ट होते हुए सम्पूर्ण प्राणियोंमें परमात्माको नाशरहित और समरूपसे स्थित देखता है, वही वास्तवमें सही देखता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.28।।***व्याख्या --***  **समं सर्वेषु भूतेषु --** परमात्माको
-सम्पूर्ण प्राणियोंमें सम कहनेका तात्पर्य है कि सभी प्राणी विषम हैं
-अर्थात् स्थावरजङ्गम हैं; सात्त्विकराजसतामस हैं; आकृतिसे छोटेबड़े;
-लम्बेचौड़े हैं; नाना वर्णवाले हैं -- इस प्रकार तरहतरहके जितने भी प्राणी
-हैं; उन सब प्राणियोंमें परमात्मा समरूपसे स्थित हैं। वे परमात्मा किसीमें
-छोटेबड़े; कमज्यादा नहीं हैं। पहले इसी अध्यायके दूसरे श्लोकमें भगवान्ने
-क्षेत्रज्ञके साथ अपनी एकता बताते हुए कहा था कि तू सम्पूर्ण प्राणियोंमें
-क्षेत्रज्ञ मेरेको समझ; उसी बातको यहाँ कहते हैं कि सम्पूर्ण प्राणियोंमें
-परमात्मा समरूपसे स्थित हैं।**तिष्ठन्तम् --** सम्पूर्ण प्राणी उत्पत्ति;
-स्थिति और प्रलय -- इन तीन अवस्थाओंमें जाते हैं सर्गप्रलय;
-महासर्गमहाप्रलयमें जाते हैं ऊँचनीच गतियोंमें; योनियोंमें जाते हैं
-अर्थात् सभी प्राणी किसी भी क्षण स्थिर नहीं रहते। परन्तु परमात्मा उन सब
-अस्थिर प्राणियोंमें नित्यनिरन्तर एकरूपसे स्थित रहते हैं।**परमेश्वरम्
---** सभी प्राणी अपनेको किसीनकिसीका ईश्वर अर्थात् मालिक मानते ही रहते हैं
-परन्तु परमात्मा उन सभी प्राणियोंके तथा सम्पूर्ण जडचेतन संसारके परम ईश्वर
-हैं।**विनश्यत्स्वविनश्यन्तं यः पश्यति स पश्यति --** प्रतिक्षण विनाशकी
-तरफ जानेवाले प्राणियोंमें विनाशरहित; सदा एकरूप रहनेवाले परमात्माको जो
-निर्विकार देखता है; वही वास्तवमें सही देखता है। तात्पर्य है कि
-जो,परिवर्तनशील शरीरके साथ अपनेआपको देखता है; उसका देखना सही नहीं है
-किन्तु जो सदा ज्योंकेत्यों रहनेवाले परमात्माके साथ अपनेआपको अभिन्नरूपसे
-देखता है; उसका देखना ही सही है। पहले इसी अध्यायके दूसरे श्लोकमें भगवान्ने
-कहा था कि क्षेत्र और क्षेत्रज्ञका ज्ञान ही मेरे मतमें ज्ञान है; उसी
-बातको यहाँ कहते हैं कि जो नष्ट होनेवाले प्राणियोंमें परमात्माको नाशरहित
-और सम देखता है; उसका देखना (ज्ञान) ही सही है। तात्पर्य है कि जैसे
-क्षेत्र और क्षेत्रज्ञके संयोगमें क्षेत्रमें तो हरदम परिवर्तन होता है; पर
-क्षेत्रज्ञ ज्योंकात्यों ही रहता है; ऐसे ही सम्पूर्ण प्राणी उत्पन्न और
-नष्ट होते हैं; पर परमात्मा सब अवस्थाओंमें समानरूपसे स्थित रहते
-हैं। पीछेके (छब्बीसवें) श्लोकमें भगवान्ने यह बताया कि जितने भी प्राणी
-पैदा होते हैं; वे सभी क्षेत्र और क्षेत्रज्ञके संयोगसे ही पैदा होते हैं।
-परन्तु उन दोनोंमें क्षेत्र तो किसी भी क्षण स्थिर नहीं रहता और क्षेत्रज्ञ
-एक क्षण भी नहीं बदलता। अतः क्षेत्रज्ञसे क्षेत्रका जो निरन्तर वियोग हो
-रहा है; उसका अनुभव कर ले। इस (सत्ताईसवें) श्लोकमें भगवान् यह बताते हैं
-कि उत्पन्न और नष्ट होनेवाले सम्पूर्ण विषम प्राणियोंमें जो परमात्मा
-नाशरहित और समानरूपसे स्थित रहते हैं; उनके साथ अपनी एकताका अनुभव कर
-ले।***सम्बन्ध --***  अब भगवान् नष्ट होनेवाले सम्पूर्ण प्राणियोंमें
-अविनाशी परमात्माको देखनेका फल बताते हैं।
+॥13.28॥***व्याख्या --***  **समं सर्वेषु भूतेषु --** परमात्माको सम्पूर्ण प्राणियोंमें सम कहनेका तात्पर्य है कि सभी प्राणी विषम हैं अर्थात् स्थावरजङ्गम हैं; सात्त्विकराजसतामस हैं; आकृतिसे छोटेबड़े; लम्बेचौड़े हैं; नाना वर्णवाले हैं -- इस प्रकार तरहतरहके जितने भी प्राणी हैं; उन सब प्राणियोंमें परमात्मा समरूपसे स्थित हैं। वे परमात्मा किसीमें छोटेबड़े; कमज्यादा नहीं हैं। पहले इसी अध्यायके दूसरे श्लोकमें भगवान्ने क्षेत्रज्ञके साथ अपनी एकता बताते हुए कहा था कि तू सम्पूर्ण प्राणियोंमें क्षेत्रज्ञ मेरेको समझ; उसी बातको यहाँ कहते हैं कि सम्पूर्ण प्राणियोंमें परमात्मा समरूपसे स्थित हैं।**तिष्ठन्तम् --** सम्पूर्ण प्राणी उत्पत्ति; स्थिति और प्रलय -- इन तीन अवस्थाओंमें जाते हैं सर्गप्रलय; महासर्गमहाप्रलयमें जाते हैं ऊँचनीच गतियोंमें; योनियोंमें जाते हैं अर्थात् सभी प्राणी किसी भी क्षण स्थिर नहीं रहते। परन्तु परमात्मा उन सब अस्थिर प्राणियोंमें नित्यनिरन्तर एकरूपसे स्थित रहते हैं।**परमेश्वरम् --** सभी प्राणी अपनेको किसीनकिसीका ईश्वर अर्थात् मालिक मानते ही रहते हैं परन्तु परमात्मा उन सभी प्राणियोंके तथा सम्पूर्ण जडचेतन संसारके परम ईश्वर हैं।**विनश्यत्स्वविनश्यन्तं यः पश्यति स पश्यति --** प्रतिक्षण विनाशकी तरफ जानेवाले प्राणियोंमें विनाशरहित; सदा एकरूप रहनेवाले परमात्माको जो निर्विकार देखता है; वही वास्तवमें सही देखता है। तात्पर्य है कि जो,परिवर्तनशील शरीरके साथ अपनेआपको देखता है; उसका देखना सही नहीं है किन्तु जो सदा ज्योंकेत्यों रहनेवाले परमात्माके साथ अपनेआपको अभिन्नरूपसे देखता है; उसका देखना ही सही है। पहले इसी अध्यायके दूसरे श्लोकमें भगवान्ने कहा था कि क्षेत्र और क्षेत्रज्ञका ज्ञान ही मेरे मतमें ज्ञान है; उसी बातको यहाँ कहते हैं कि जो नष्ट होनेवाले प्राणियोंमें परमात्माको नाशरहित और सम देखता है; उसका देखना (ज्ञान) ही सही है। तात्पर्य है कि जैसे क्षेत्र और क्षेत्रज्ञके संयोगमें क्षेत्रमें तो हरदम परिवर्तन होता है; पर क्षेत्रज्ञ ज्योंकात्यों ही रहता है; ऐसे ही सम्पूर्ण प्राणी उत्पन्न और नष्ट होते हैं; पर परमात्मा सब अवस्थाओंमें समानरूपसे स्थित रहते हैं। पीछेके (छब्बीसवें) श्लोकमें भगवान्ने यह बताया कि जितने भी प्राणी पैदा होते हैं; वे सभी क्षेत्र और क्षेत्रज्ञके संयोगसे ही पैदा होते हैं। परन्तु उन दोनोंमें क्षेत्र तो किसी भी क्षण स्थिर नहीं रहता और क्षेत्रज्ञ एक क्षण भी नहीं बदलता। अतः क्षेत्रज्ञसे क्षेत्रका जो निरन्तर वियोग हो रहा है; उसका अनुभव कर ले। इस (सत्ताईसवें) श्लोकमें भगवान् यह बताते हैं कि उत्पन्न और नष्ट होनेवाले सम्पूर्ण विषम प्राणियोंमें जो परमात्मा नाशरहित और समानरूपसे स्थित रहते हैं; उनके साथ अपनी एकताका अनुभव कर ले।***सम्बन्ध --***  अब भगवान् नष्ट होनेवाले सम्पूर्ण प्राणियोंमें अविनाशी परमात्माको देखनेका फल बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.28।। जिस अधिष्ठान पर क्षेत्र और क्षेत्रज्ञ के परस्पर मिथ्या
-तादात्म्य की क्रीड़ा और परिणामत दुखपूर्ण संसार की प्रतीति होती है; वह एक
-परमेश्वर ही है; जो भूतमात्र में समभाव से स्थित है; जैसे समस्त तरंगों में
-जल होता है। नश्वर भूतों में अनश्वर केवल सतही दृष्टि से निरीक्षण करने वाले
-पुरुष को जगत् में निरन्तर परिवर्तन होता दिखाई देगा। वस्तुएं स्वभावत
-परिवर्तित होती रहती हैं और उनके परस्पर के सम्बन्ध भी। परिवर्तन होना यह
-वैषयिक और वैचारिक दोनों ही जगतों का स्थायी धर्म है। इस जगत् की तुलना से
-कहा गया है कि इन सबमें वह परमेश्वर नित्य और अविकारी अधिष्ठान है; जिसके
-कारण ये सब परिवर्तन जाने जाते हैं। जन्म; वृद्धि; व्याधि; क्षय और मृत्यु
-ये वे विकार हैं; जो प्रत्येक अनित्य वस्तु को प्राप्त होते हैं। जिसकी
-उत्पत्ति हुई हो; उसे ही आगे के विकारों से भी गुजरना पड़ेगा। यहाँ
-परमेश्वर को अविनाशी कहकर उसके पूर्व के विकारों का भी अभाव सूचित किया गया
-है। यह अविनाशी चैतन्य ही नाश का प्रकाशक और जगत् का आधार है; जैसे
-रूपान्तरित होने वाले आभूषणों का आधार स्वर्ण है। वह पुरुष जो इस सम और
-अविनाशी परमेश्वर को समस्त विषम और विनाशी भूतों में पहचानता है; वही पुरुष
-वास्तव में उसे देखता है जिसे देखना चाहिए। यहाँ देखने से तात्पर्य
-आत्मानुभव से है। भौतिक जगत् की वस्तुएं इन्द्रियगोचर होती हैं; जब कि
-भावनाओं और विचारों का ज्ञान क्रमश मन और बुद्धि से होता है। इसी प्रकार
-आत्मबोध भी आध्यात्मिक ज्ञानचक्षु से होता है; चर्मचक्षु से नहीं। जैसे
-हमारे नेत्र विचारों को नहीं देख सकते वैसे ही मन और बुद्धि आत्मा को नहीं
-देख सकते। स्थूल के द्वारा सूक्ष्म का दर्शन नहीं हो सकता। सूक्ष्मतम आत्मा
-समस्त उपाधियों से अतीत है। जो (इस समतत्त्व को) देखता है; वही (वास्तव में)
-देखता है यह कथन वेदान्त की विशेष वाक्यशैली है; जो अत्यन्त प्रभावपूर्ण
-है। सभी लोग देखते हैं; परन्तु पारमार्थिक सत्य को नहीं। उनके इस विपरीत
-दर्शन से ही उनके प्रमाणों (ज्ञान के कारणों) में दोष का अस्तित्व सिद्ध
-होता है। विभ्रम और वस्तु का अन्यथा दर्शन; मिथ्या कल्पनाएं और विक्षेप ये
-सब वस्तु के यथार्थ स्वरूप को आच्छादित कर देते हैं। इसलिए; योगेश्वर
-श्रीकृष्ण विशेष बल देकर कहते हैं कि जो पुरुष इस सम सत्य को देखता है वही
-वास्तव में देखता है। शेष लोग तो भ्रान्ति में पड़े रहते हैं। अब यथोक्त
-सम्यक् दर्शन श्रेष्ठ फल को दर्शाकर उसकी स्तुति करते हैं
+॥13.28॥ जिस अधिष्ठान पर क्षेत्र और क्षेत्रज्ञ के परस्पर मिथ्या तादात्म्य की क्रीड़ा और परिणामत दुखपूर्ण संसार की प्रतीति होती है; वह एक परमेश्वर ही है; जो भूतमात्र में समभाव से स्थित है; जैसे समस्त तरंगों में जल होता है। नश्वर भूतों में अनश्वर केवल सतही दृष्टि से निरीक्षण करने वाले पुरुष को जगत् में निरन्तर परिवर्तन होता दिखाई देगा। वस्तुएं स्वभावत परिवर्तित होती रहती हैं और उनके परस्पर के सम्बन्ध भी। परिवर्तन होना यह वैषयिक और वैचारिक दोनों ही जगतों का स्थायी धर्म है। इस जगत् की तुलना से कहा गया है कि इन सबमें वह परमेश्वर नित्य और अविकारी अधिष्ठान है; जिसके कारण ये सब परिवर्तन जाने जाते हैं। जन्म; वृद्धि; व्याधि; क्षय और मृत्यु ये वे विकार हैं; जो प्रत्येक अनित्य वस्तु को प्राप्त होते हैं। जिसकी उत्पत्ति हुई हो; उसे ही आगे के विकारों से भी गुजरना पड़ेगा। यहाँ परमेश्वर को अविनाशी कहकर उसके पूर्व के विकारों का भी अभाव सूचित किया गया है। यह अविनाशी चैतन्य ही नाश का प्रकाशक और जगत् का आधार है; जैसे रूपान्तरित होने वाले आभूषणों का आधार स्वर्ण है। वह पुरुष जो इस सम और अविनाशी परमेश्वर को समस्त विषम और विनाशी भूतों में पहचानता है; वही पुरुष वास्तव में उसे देखता है जिसे देखना चाहिए। यहाँ देखने से तात्पर्य आत्मानुभव से है। भौतिक जगत् की वस्तुएं इन्द्रियगोचर होती हैं; जब कि भावनाओं और विचारों का ज्ञान क्रमश मन और बुद्धि से होता है। इसी प्रकार आत्मबोध भी आध्यात्मिक ज्ञानचक्षु से होता है; चर्मचक्षु से नहीं। जैसे हमारे नेत्र विचारों को नहीं देख सकते वैसे ही मन और बुद्धि आत्मा को नहीं देख सकते। स्थूल के द्वारा सूक्ष्म का दर्शन नहीं हो सकता। सूक्ष्मतम आत्मा समस्त उपाधियों से अतीत है। जो (इस समतत्त्व को) देखता है; वही (वास्तव में) देखता है यह कथन वेदान्त की विशेष वाक्यशैली है; जो अत्यन्त प्रभावपूर्ण है। सभी लोग देखते हैं; परन्तु पारमार्थिक सत्य को नहीं। उनके इस विपरीत दर्शन से ही उनके प्रमाणों (ज्ञान के कारणों) में दोष का अस्तित्व सिद्ध होता है। विभ्रम और वस्तु का अन्यथा दर्शन; मिथ्या कल्पनाएं और विक्षेप ये सब वस्तु के यथार्थ स्वरूप को आच्छादित कर देते हैं। इसलिए; योगेश्वर श्रीकृष्ण विशेष बल देकर कहते हैं कि जो पुरुष इस सम सत्य को देखता है वही वास्तव में देखता है। शेष लोग तो भ्रान्ति में पड़े रहते हैं। अब यथोक्त सम्यक् दर्शन श्रेष्ठ फल को दर्शाकर उसकी स्तुति करते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.28।। जो पुरुष समस्त नश्वर भूतों में अनश्वर परमेश्वर को समभाव से
-स्थित देखता है, वही (वास्तव में) देखता है।।
+॥13.28॥ जो पुरुष समस्त नश्वर भूतों में अनश्वर परमेश्वर को समभाव से स्थित देखता है, वही (वास्तव में) देखता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जो पुरुष नष्ट होते हुए सब चराचर भूतोंमें परमेश्वरको नाशरहित और समभावसे स्थित देखता है, वही यथार्थ देखता है[२_२७]॥२७॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.28॥ परमात्मा सभी जीवों में एक से स्थित हैं । विनाश को प्राप्त होते इन जीवों में जो अविनाशी उन परमात्मा को देखता है, वही वास्तव में देखता है ।
 </details>
 </details>
 

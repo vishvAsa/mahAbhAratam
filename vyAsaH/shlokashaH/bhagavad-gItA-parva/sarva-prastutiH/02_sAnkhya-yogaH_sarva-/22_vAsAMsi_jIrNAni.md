@@ -17,7 +17,7 @@ title = "22 वासांसि जीर्णानि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/22_vAsAMsi_jIrNAni.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 वासांसि जीर्णानि यथा विहाय  
 नवानि गृह्णाति नरोऽपराणि।  
@@ -36,6 +36,7 @@ title = "22 वासांसि जीर्णानि"
 ॥2.22॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 शङ्का-पूर्वकं **वासांसि** इति श्लोकम् अवतारयति -- **यद्यपीति**।  
@@ -48,6 +49,7 @@ title = "22 वासांसि जीर्णानि"
 धर्म-युद्धे शरीरं त्यजतां त्यक्त-शरीराद् अधिकतर-कल्याण-शरीर-ग्रहणं शास्त्राद् अवगम्यत इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That those who give up their bodies in a righteous war get more beauteous bodies than before, is known through the scriptures.
@@ -62,6 +64,7 @@ That those who give up their bodies in a righteous war get more beauteous bodies
 **जीर्णानि वासांसि विहाय नवानि** कल्याणानि वासांसि गृह्णताम् इव हर्ष-निमित्तम् एवात्रोपलभ्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Casting off worn-out garments and taking new and beautiful ones, can be only a cause of joy, as seen here in the world in the case of new garments. Once again Sri Krsna emphasises for easy understanding the indestructibility of the self, taught before: 'Know that to be indestructible by which all this is pervaded' (II.17) and confirms it thus:
@@ -78,6 +81,17 @@ Casting off worn-out garments and taking new and beautiful ones, can be only a c
 <details><summary>Govindacharya</summary>
 
 'As, casting off worn out garments, man puts on other new ones, so doth the dweller of the body eschew worn out bodies and migrate to new ones.
+
+We learn from the Śāstras that those who drop their bodies in a righteous war, receive other bodies of a surpassingly more blessed character. Such an event, in our opinion, is certainly matter for unmixed rejoicing, as is the case of one who doffs worn out raiment and dons a new and more decent one.
+
+Again, now, the subject of the indestructibility (of ātmā) enounced in verse: "Know that that verily is indestructible, by which all this is pervaded" (II-17), is developed for better comprehension, and the subject is emphasized as follows :—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“As a person discards worn-out clothes and puts on new clothes, so also, the embodied Soul casts off a worn-out body (after that Soul had gone through all the Karma-Phalam with that particular body) and acquires another new body.
+
+(That new body will be compatible with the Karma-Phalam that the Soul has to go through, and that new body can be that of a celestial - god, a human, an animal (and a bird or a reptile), a plant or a tree – Sura-Nara-Thiryak-SThaavara. If the Soul leaves one body, it certainly enters another body that is appropriate to go through the Karma-Phalam that the Soul has to go through – Sanchitha Karma. Each time we get a new body of a celestial or a human, we can either add more Karma to the already existing Sanchitha-Karma or reduce that Sanchitha-Karma, and the process goes on and on, millions of times, taking birth-after-birth. As animals – reptiles and birds included, and as plants / trees, the Soul just goes through whatever Karma-Phalam it has to go through and will not acquire new Karma during those births. This process goes on and on until we attain Salvation - reach Sri-VaikunTam to serve the Dhivya-Dhampathis – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana in Parama-Padham).
 </details>
 </details>
 
@@ -88,152 +102,110 @@ Casting off worn-out garments and taking new and beautiful ones, can be only a c
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥2.22॥  
+॥2.22॥   
   
 वासांसि वस्त्राणि जीर्णानि दुर्बलतां गतानि यथा लोके विहाय परित्यज्य नवानि अभिनवानि गृह्णाति उपादत्ते नरः पुरुषः अपराणि अन्यानि तथा तद्वद् एव शरीराणि विहाय  
 जीर्णानि अन्यानि संयाति संगच्छति नवानि देही आत्मा  
-पुरुषवत् अविक्रिय एवेत्यर्थः॥  
-कस्मात् अविक्रिय एवेति आह
-</details>
+पुरुषवत् अविक्रिय एवेत्यर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.22॥  
-  
-वासांसि वस्त्राणि जीर्णानि दुर्बलतां गतानि यथा लोके विहाय परित्यज्य नवानि अभिनवानि गृह्णाति उपादत्ते नरः पुरुषः अपराणि अन्यानि तथा तद्वदेव शरीराणि विहाय जीर्णानि अन्यानि संयाति संगच्छति नवानि देही आत्मा पुरुषवत् अविक्रिय एवेत्यर्थः॥  
-कस्मात् अविक्रिय एवेति आह
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.22 Yatha, as in the world; vihaya, after rejecting jirnani, wornout;
-vasamsi, clothes; narah, a man grhnati, takes up; aparani, other;
-navani, new ones; tatha, likewise, in that very manner; vihaya, after
-rejecting; jirnani, wornout; sarirani, bodies; dehi, the embodied one,
-the Self which is surely unchanging like the man (in the example);
-samyati, unites with; anyani, other; navani, new ones. This is meaning.
+2.22 Yatha, as in the world; vihaya, after rejecting jirnani, wornout; vasamsi, clothes; narah, a man grhnati, takes up; aparani, other; navani, new ones; tatha, likewise, in that very manner; vihaya, after rejecting; jirnani, wornout; sarirani, bodies; dehi, the embodied one, the Self which is surely unchanging like the man (in the example); samyati, unites with; anyani, other; navani, new ones.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.22॥ अब हम प्रकृत विषय वर्णन करेंगे। यहाँ ( प्रकरणमें ) आत्माके
-अविनाशित्वकी प्रतिज्ञा की गयी है वह किसके सदृश है सो कहा जाता है  
+॥2.22॥ अब हम प्रकृत विषय वर्णन करेंगे। यहाँ ( प्रकरणमें ) आत्माके अविनाशित्वकी प्रतिज्ञा की गयी है वह किसके सदृश है सो कहा जाता है  
   
-जैसे जगत्में मनुष्य पुरानेजीर्ण वस्त्रोंको त्याग कर अन्य नवीन वस्त्रोंको
-ग्रहण करते हैं वैसे ही जीवात्मा पुराने शरीरको छोड़कर अन्यान्य नवीन
-शरीरोंको प्राप्त करता है। अभिप्राय यह कि ( पुराने वस्त्रोंको छोड़कर नये
-धारण करनेवाले ) पुरुषकी भाँति जीवात्मा सदा निर्विकार ही रहता है।
+जैसे जगत्में मनुष्य पुरानेजीर्ण वस्त्रोंको त्याग कर अन्य नवीन वस्त्रोंको ग्रहण करते हैं वैसे ही जीवात्मा पुराने शरीरको छोड़कर अन्यान्य नवीन शरीरोंको प्राप्त करता है। अभिप्राय यह कि ( पुराने वस्त्रोंको छोड़कर नये धारण करनेवाले ) पुरुषकी भाँति जीवात्मा सदा निर्विकार ही रहता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.22॥ आत्मनो ऽविक्रियत्वेन कर्मासंभवं
-प्रतिपाद्याविक्रियत्व–हेतु-समर्थनार्थमेवोत्तर-ग्रन्थम् अवतारयति  **प्रकृतं**
-**त्विति।** किं तत्-प्रकृतम् इति शङ्कमानं प्रत्याह **तत्रेति।**
-अविनाशित्वमित्य् उपलक्षणमविक्रियत्वमित्यर्थः।  
-तद् एव दृष्टान्तेन
-स्पष्टयितुम् उत्तर-श्लोकम् उत्थापयति **तद् इत्य्-आदिना।** आत्मनः स्वतो
-विक्रियाभावे ऽपि पुरातन-देह-त्यागे नूतन-देहोपादाने च
-विक्रियावत्त्व–ध्रौव्याद-विक्रियत्वम् असिद्धम् इति चेत्तत्राह **वासांसीति।**
-शरीराणि जीर्णानि वयोहानिं गतानि वली-पलितादि-संगतानीत्यर्थः।  
-वाससां
-पुरातनानां परित्यागे नवानां चोपादाने
-त्यागोपादान-कर्तृ-भूत-लौकिक-पुरुषस्याप्यविकारित्वेनैकरूपत्व-वद् आत्मनो
-देहत्यागोपादानयोरविरुद्धमविक्रियत्वम् इति वाक्यार्थम् आह **पुरुषवदिति।  
+॥2.22॥ आत्मनो ऽविक्रियत्वेन कर्मासंभवं प्रतिपाद्याविक्रियत्व–हेतु-समर्थनार्थमेवोत्तर-ग्रन्थम् अवतारयति  **प्रकृतं** **त्विति।** किं तत्-प्रकृतम् इति शङ्कमानं प्रत्याह **तत्रेति।** अविनाशित्वमित्य् उपलक्षणमविक्रियत्वमित्यर्थः। तद् एव दृष्टान्तेन स्पष्टयितुम् उत्तर-श्लोकम् उत्थापयति **तद् इत्य्-आदिना।** आत्मनः स्वतो विक्रियाभावे ऽपि पुरातन-देह-त्यागे नूतन-देहोपादाने च विक्रियावत्त्व–ध्रौव्याद-विक्रियत्वम् असिद्धम् इति चेत्तत्राह **वासांसीति।** शरीराणि जीर्णानि वयोहानिं गतानि वली-पलितादि-संगतानीत्यर्थः। वाससां पुरातनानां परित्यागे नवानां चोपादाने त्यागोपादान-कर्तृ-भूत-लौकिक-पुरुषस्याप्यविकारित्वेनैकरूपत्व-वद् आत्मनो देहत्यागोपादानयोरविरुद्धमविक्रियत्वम् इति वाक्यार्थम् आह **पुरुषवदिति।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु उलगिल् मऩिदऩ् नैन्द पऴैय वस्तिरङ्गळै नीक्कि विट्टु पुदियवैगळै स्वीगरिक्किऩ्ऱाऩो अव्वाऱे पऴैय सरी रङ्गळै विट्टुविट्टु पुदिय सरीरङ्गळै ऎडुक्किऱाऩ्। इदऩ् अबिप्पि रायम् ऎऩ्ऩवॆऩिल् (पऴैय वस्तिरङ्गळै विट्टु पुदियदै तरित्त) मऩिदऩ् पोल् (तेहि)याऩ आत्मा ऎप्पॊऴुदुम् निर्विगार माय् इरुक्किऱाऩ्।
+
+</details>
+
+</details>
+
+  
+कस्मात् अविक्रिय एवेति आह
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is meaning.
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् निर्विगारियाय् आत्मा इरुक्किऱदु ऎऩ्बदऱ्कु (पगवाऩ्) कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.22॥ ननुब्राह्मणो यजेत-जात-पुत्रः कृष्णकेशो ऽग्नीनाद् अधीत इति आत्मानं
-वयो-वर्णादि-विशेषणवन्तमेवाधिकृत्य  
-कर्म-विधयः प्रवर्तन्ते तेन नीलाद् उत्पलम् इव
-देहाद् अन्य आत्मावधारयितुं न शक्यत इत्य् आशङ्क्याह **वासांसीति।** दण्डी
-प्रैषानन्वाहेति दण्डस्य विशेषणत्वेऽपि  
-न प्रैषानुवक्तृ-स्वरूपान्तर्गतत्वम्
-एवं ब्राह्मणत्वादेर् अपि न स्वर्ग-काम–स्वरूपान्तर्गतत्वम् इति
-वस्त्र-देवदत्तयोर् इव जडा-जडयोर्देहात्मनोरत्यन्त-विलक्षणत्वमस्तीति
-वस्त्र-नाशेन देवदत्त-नाशं मन्वानस्येव तव देह-नाशाद् आत्म-नाशं
-मन्वानस्यात्य्-अन्त-मौढ्यं स्पष्टम् इति भावः।  
+॥2.22॥ ननुब्राह्मणो यजेत-जात-पुत्रः कृष्णकेशो ऽग्नीनाद् अधीत इति आत्मानं वयो-वर्णादि-विशेषणवन्तमेवाधिकृत्य  
+कर्म-विधयः प्रवर्तन्ते तेन नीलाद् उत्पलम् इव देहाद् अन्य आत्मावधारयितुं न शक्यत इत्य् आशङ्क्याह **वासांसीति।** दण्डी प्रैषानन्वाहेति दण्डस्य विशेषणत्वेऽपि  
+न प्रैषानुवक्तृ-स्वरूपान्तर्गतत्वम् एवं ब्राह्मणत्वादेर् अपि न स्वर्ग-काम–स्वरूपान्तर्गतत्वम् इति वस्त्र-देवदत्तयोर् इव जडा-जडयोर्देहात्मनोरत्यन्त-विलक्षणत्वमस्तीति वस्त्र-नाशेन देवदत्त-नाशं मन्वानस्येव तव देह-नाशाद् आत्म-नाशं मन्वानस्यात्य्-अन्त-मौढ्यं स्पष्टम् इति भावः।  
 स्पष्टार्थश् च श्लोकः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.22॥ नन्व् आत्मनः पुरातन-देह-त्यागे नवीनदेहोपादाने च सति
-विक्रियावत्त्व–ध्रौव्याद-विक्रियत्वमसिद्धमित्याशङ्कां दृष्टान्तेन परिहरति
-**वासांसीति।** यथा लोके जीर्णानि दुर्बलतां गतानि वस्त्राणि नरः पुरुषः
-परित्यज्यापराण्य-न्यानि नवान्युपादत्ते  
-तद्वद् एव देह्य्-आत्मा जीर्णानि
-शरीराणि विहायान्यानि नवानि संगच्छति।  
-जीर्णानीत्यादि-विशेषण-त्रयेण
-वस्त्राणां शरीराणां च जीर्णत्वादिमत्त्वे ऽपि तद् उपादान-त्याग-कर्त्रोः
-पुरुष-देहिनोस् तत्त्वाभाव-बोधकेन तयोर् अविक्रियत्वं कथितम्।  
-तथाच
-पुरुषवदविक्रिय एवात्मेत्यर्थः।  
-यत्तु केचित् नन्व् एवम् आत्मनो ऽविनाशित्वेऽपि
-देहानां विनाशित्वाद् युद्धस्य तन्-नाशकत्वात् कथं
-भीष्मादि-देहानाम् अनेक-सुकृत-साधकानां मया युद्धेन विनाशः कार्य इत्य् आशङ्कायां
-उत्तरं वासांसीति।  
-यथा निकृष्टानि वस्त्राणि विहाय नवान्य् उत्कृष्टानि जनो
-गृह्णाति तथा वयसा तपसा च कृशानि भीष्मादि-शरीराणि विहायान्यानि
-देवादि-शरीराणि सर्वोत्कृष्टानि संयाति देही प्रकृष्ट-धर्मानुष्ठाता
-देहवान्भीष्मादिर् इत्यर्थः।  
-तथाचात्यन्तमुपकारके युद्धे ऽपकारकत्व-भ्रमं मा
-कार्षीर् इति।  
+॥2.22॥ नन्व् आत्मनः पुरातन-देह-त्यागे नवीनदेहोपादाने च सति विक्रियावत्त्व–ध्रौव्याद-विक्रियत्वमसिद्धमित्याशङ्कां दृष्टान्तेन परिहरति **वासांसीति।** यथा लोके जीर्णानि दुर्बलतां गतानि वस्त्राणि नरः पुरुषः परित्यज्यापराण्य-न्यानि नवान्युपादत्ते  
+तद्वद् एव देह्य्-आत्मा जीर्णानि शरीराणि विहायान्यानि नवानि संगच्छति।  
+जीर्णानीत्यादि-विशेषण-त्रयेण वस्त्राणां शरीराणां च जीर्णत्वादिमत्त्वे ऽपि तद् उपादान-त्याग-कर्त्रोः पुरुष-देहिनोस् तत्त्वाभाव-बोधकेन तयोर् अविक्रियत्वं कथितम्।  
+तथाच पुरुषवदविक्रिय एवात्मेत्यर्थः।  
+यत्तु केचित् नन्व् एवम् आत्मनो ऽविनाशित्वेऽपि देहानां विनाशित्वाद् युद्धस्य तन्-नाशकत्वात् कथं भीष्मादि-देहानाम् अनेक-सुकृत-साधकानां मया युद्धेन विनाशः कार्य इत्य् आशङ्कायां उत्तरं वासांसीति।  
+यथा निकृष्टानि वस्त्राणि विहाय नवान्य् उत्कृष्टानि जनो गृह्णाति तथा वयसा तपसा च कृशानि भीष्मादि-शरीराणि विहायान्यानि देवादि-शरीराणि सर्वोत्कृष्टानि संयाति देही प्रकृष्ट-धर्मानुष्ठाता देहवान्भीष्मादिर् इत्यर्थः।  
+तथाचात्यन्तमुपकारके युद्धे ऽपकारकत्व-भ्रमं मा कार्षीर् इति।  
 तच्-चिन्त्यम्।  
-प्रकरण-विरोधस्य विशेष्याध्याहार-दोषस्य च
-स्पष्टत्वात् जीर्णान् इति विशेषणात् नवीनादि-साधारण-शरीर-नाश-निमित्तस्य
-युद्धस्यात्यन्तोपकारकताया मूलाद् असिद्धेश् च उक्त-रीत्या पराणीति पदस्य
-सार्थकत्वेन जीर्णानि विहाय नवानि गृह्णाति विक्रियाशून्य एव नरो
-यथेत्येतावतैव निर्वाहे अपराणीति विशेषणम्  
-उत्कर्षातिशय-ख्यापनार्थम् इति वर्णनं
-त्व-युक्तम् इति दिक्।  
-अतएवानेन दृष्टान्तेनाविकृत्व-प्रतिपादनम् आत्मनः क्रियत
-इति प्राचां व्याख्यानम् अतिस्पष्टम् इति कटाक्षो ऽपि परास्तः।
-आत्माविक्रियत्व-प्रतिपादक-पूर्वोत्तर-प्रकरणानुसारि-मूलाद् अतिस्पष्टतया
-प्रतीयमानस्य भाष्योक्त-व्याख्यानस्यैव सभ्यक्त्वात्।
+प्रकरण-विरोधस्य विशेष्याध्याहार-दोषस्य च स्पष्टत्वात् जीर्णान् इति विशेषणात् नवीनादि-साधारण-शरीर-नाश-निमित्तस्य युद्धस्यात्यन्तोपकारकताया मूलाद् असिद्धेश् च उक्त-रीत्या पराणीति पदस्य सार्थकत्वेन जीर्णानि विहाय नवानि गृह्णाति विक्रियाशून्य एव नरो यथेत्येतावतैव निर्वाहे अपराणीति विशेषणम्  
+उत्कर्षातिशय-ख्यापनार्थम् इति वर्णनं त्व-युक्तम् इति दिक्।  
+अतएवानेन दृष्टान्तेनाविकृत्व-प्रतिपादनम् आत्मनः क्रियत इति प्राचां व्याख्यानम् अतिस्पष्टम् इति कटाक्षो ऽपि परास्तः। आत्माविक्रियत्व-प्रतिपादक-पूर्वोत्तर-प्रकरणानुसारि-मूलाद् अतिस्पष्टतया प्रतीयमानस्य भाष्योक्त-व्याख्यानस्यैव सभ्यक्त्वात्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥2.22॥ नन्व् एवम् आत्मनो विनाशित्वाभावे ऽपि देहानां विनाशित्वाद् युद्धस्य च
-तन्-नाशकत्वात् कथं  
+॥2.22॥ नन्व् एवम् आत्मनो विनाशित्वाभावे ऽपि देहानां विनाशित्वाद् युद्धस्य च तन्-नाशकत्वात् कथं  
   
 भीष्मादि-देहानाम् अनेक-सुकृत-साधनानां मया  
-युद्धेन विनाशः कार्य इत्य् आशङ्काया
-उत्तरं जीर्णानि विहाय वस्त्राणि नवानि गृह्णाति विक्रियाशून्य एव नरो
-यथेत्येतावतैव निर्वाहे अपराणीति विशेषणम् उत्कर्षातिशय-ख्यापनार्थम्।  
-तेन तथा
-निकृष्टानि वस्त्राणि विहायोत्कृष्टानि जनो गृह्णातीत्यौचित्यायातम्।  
-तथा
-जीर्णानि वयसा तपसा च कृशानि भीष्मादि-शरीराणि विहाय अन्यानि देवादि-शरीराणि
-सर्वोत्कृष्टानि चिरोपार्जित-धर्म-फल-भोगाय संयाति सम्यक्
-गर्भ-वासादि-क्लेश-व्यतिरेकेण प्राप्नोति।  
+युद्धेन विनाशः कार्य इत्य् आशङ्काया उत्तरं जीर्णानि विहाय वस्त्राणि नवानि गृह्णाति विक्रियाशून्य एव नरो यथेत्येतावतैव निर्वाहे अपराणीति विशेषणम् उत्कर्षातिशय-ख्यापनार्थम्।  
+तेन तथा निकृष्टानि वस्त्राणि विहायोत्कृष्टानि जनो गृह्णातीत्यौचित्यायातम्।  
+तथा जीर्णानि वयसा तपसा च कृशानि भीष्मादि-शरीराणि विहाय अन्यानि देवादि-शरीराणि सर्वोत्कृष्टानि चिरोपार्जित-धर्म-फल-भोगाय संयाति सम्यक् गर्भ-वासादि-क्लेश-व्यतिरेकेण प्राप्नोति।  
 देही  
   
 प्रकृष्टधर्मानुष्ठातृदेहवान्भीष्मादिर् इत्यर्थः।  
-अन्यन्नवतरं कल्याणतरं रूपं
-कुरुते पित्र्यं वा गान्धर्वं वा दैवं वा प्राजापत्यं वा ब्राह्मं वा
-इत्यादि-श्रुतेः।  
-एतद् उक्तं भवति भीष्मादयो हि यावज्जीवं
-धर्मानुष्ठान-क्लेशेनैव जर्जर-शरीरा वर्तमान-शरीर-पातम् अन्तरेण  
+अन्यन्नवतरं कल्याणतरं रूपं कुरुते पित्र्यं वा गान्धर्वं वा दैवं वा प्राजापत्यं वा ब्राह्मं वा इत्यादि-श्रुतेः।  
+एतद् उक्तं भवति भीष्मादयो हि यावज्जीवं धर्मानुष्ठान-क्लेशेनैव जर्जर-शरीरा वर्तमान-शरीर-पातम् अन्तरेण  
   
-तत्-फलभोगायासमर्था यदि धर्म-युद्धेन स्वर्ग-प्रतिबन्धकानि जर्जर-शरीराणि
-पातयित्वा दिव्य-देह-संपादनेन स्वर्ग-भोग-योग्याः क्रियन्ते त्वया
-तदात्यन्तमुपकृता एव ते।  
-दुर्योधनादीनाम् अपि
-स्वर्ग-भोग–योग्य–देह-संपादनान् महानुपकार एव।  
+तत्-फलभोगायासमर्था यदि धर्म-युद्धेन स्वर्ग-प्रतिबन्धकानि जर्जर-शरीराणि पातयित्वा दिव्य-देह-संपादनेन स्वर्ग-भोग-योग्याः क्रियन्ते त्वया तदात्यन्तमुपकृता एव ते।  
+दुर्योधनादीनाम् अपि स्वर्ग-भोग–योग्य–देह-संपादनान् महानुपकार एव।  
 तथाचात्यन्तमुपकारके  
   
-युद्धे ऽपकारकत्व-भ्रमं मा कार्षीर् इति अपराणि अन्यानि संयाति इति
-पद-त्रय-वशाद् भगवद्-अभिप्राय एवम् अभ्यूहितः।  
+युद्धे ऽपकारकत्व-भ्रमं मा कार्षीर् इति अपराणि अन्यानि संयाति इति पद-त्रय-वशाद् भगवद्-अभिप्राय एवम् अभ्यूहितः।  
 अनेन  
   
 दृष्टान्तेनाविकृतत्वप्रतिपादनम्  
-आत्मनः क्रियत इति तु प्राचां
-व्याख्यानम् अतिस्पष्टम्।
+आत्मनः क्रियत इति तु प्राचां व्याख्यानम् अतिस्पष्टम्।
 </details>
 
 <details><summary>रामरायः - २२</summary>
@@ -255,6 +227,60 @@ samyati, unites with; anyani, other; navani, new ones. This is meaning.
 <details><summary>Mahadeva Sastri</summary>
 
 Just as a man casts off worn-out clothes and puts on others which are new, so the embodied (Self) casts off worn-out bodies and enters others which are new.
+
+(Objection):—Even knowledge is intended for the unenlightened only, as it would be useless—like grinding the flour over again—to impart knowledge to those who already possess it. Wherefore, it is hard to explain the distinction that works are meant for the unenlightened, and not for the enlightened.
+
+(Answer):—This objection does not apply. For, the distinction can be explained by the existence or non-existence of something to be performed in the two cases respectively. (To explain): There remains something for the unenlightened man to do, on understanding the meaning of the injunctions regarding the Agnihotra &c. He thinks that the Agnihotra and other sacrificial rites are to be performed, and that the many necessary accessories thereto should be acquired. He thinks further, "I am the agent, 'this is my duty.'" Nothing, on the contrary, remains to be performed subsequent to the realization of the truth of such teachings as are contained in ii. 20 etc., regarding the real nature of the Self. No other conviction arises except that the Self is one and non-agent. Wherefore, the distinction referred to can be accounted for.
+
+In the case of him who thinks that the Self is the doer of actions, there will necessarily arise the idea that he has this or that thing to do. A man who possesses this sort of knowledge is qualified for actions, and on him actions are enjoined. Such a man is unenlightened, for it is said that "both these know not aright" (ii. 19). In ii. 21, the enlightened man is specified, and with reference to him actions are denied in the words "how does such a man slay?" Therefore the enlightened man who has seen the immutable Self and the man who is eager for emancipation have only to renounce all works.[^ms_2_22_1] Hence it is that Lord Nârâyaṇa distinguishes the enlightened Sânkhyas from the unenlightened followers of works, and teaches to them respectively two distinct paths (iii. 3). Accordingly, Vyàsa said to his son, "Now there are two paths." (Mokshadharma, xxiv. 6). In the same connection, Vyasa said that the path of works is the first, and that renunciation comes next. Our Lord will refer to this distinction again and again in this work. (vide iii. 27, 28; v. 13, &c.)
+
+[^ms_2_22_1]: The latter, i. e., he who is eager for Moksha, but who does not yet possess Self-knowledge, has no doubt to perform the acts enjoined on him, these acts being not prejudicial to his devotion to knowledge.
+
+(Objection):—In this connection some conceited pedants say: To no man can arise the conviction 'I am the immutable Self, the One, the non-agent, devoid of the six changes, such as birth, to which all things in the world are subject;' which conviction arising, renunciation of all works is enjoined.
+
+(Answer):—This objection does not apply here. For, in vain then would be the Scriptural teaching, such as "the Self is not born," &c. (ii. 20). They (the objectors) may be asked why knowledge of the immutability, non-agency, unity, &c., of the Self cannot be produced by the Scripture in the same way as knowledge of the existence of dharma and a-dharma and of the doer passing through other births is produced by the teaching of the Scripture?
+
+(Opponent):—Because the Self is inaccessible to any of the senses.
+
+(Answer):—Not so. For, the Scripture says "It can be seen by the mind alone." (Bṛi. Up. iv, 4, 19). The mind, refined by Śama and Dama—i. e., by the subjugation of the body, the mind and the senses—and equipped with the teachings of the Scripture and the Teacher, constitutes the sense by which the Self may be seen. Thus, while the Scripture and inference[^ms_2_22_2] (anumâna) teach the immutability of the Self, it is mere temerity to hold that no such knowledge can arise.
+
+[^ms_2_22_2]: The inference may be thus stated: such changes as birth, death, agency and the like are not inherent in the Self, any more than infancy, youth and old age are inherent in Him.
+
+It must be granted that the knowledge which thus arises necessarily dispels ignorance, its opposite. This ignorance has been already indicated in ii. 19. It is there taught that the notion that the Self is the agent or the object of the action of slaying is a product of ignorance. That the agency, &c., of the Self is a product of ignorance holds good in the case of all actions alike, since the Self is immutable. It is only the agent, subject to variations of condition, that causes another person, who can be acted on by him, to do an action. This agency—direct and causative with respect to all actions alike—Lord Vâsudeva denies in ii. 21 in the case of an enlightened man, with a view to show that the enlightened man has nothing to do with any action whatsoever.
+
+(Question) :—What, then, has he to do?
+
+(Answer) :—This has been already answered in iii. 3, that the Sânkhyas should resort to Jñâna-Yoga or devotion to knowledge. So also, the Lord will teach renunciation of all works in the words, “Renouncing all actions by thought, the self-controlled man rests happily in the nine-gated city,—in the body—neither acting nor causing to act” (v. 13).
+
+(Objection) :—Here the word ‘thought’ implies that there is no renunciation of the acts of speech and body.
+
+(Answer) :—No, for there is the qualification, ‘all actions.’
+
+(Objection) :—The renunciation of all mental acts only is meant.
+
+(Answer) :—No. Since all acts of speech and body are preceded by mental activity, they cannot exist when the mind is inactive.
+
+(Objection):—Then, let him renounce all other acts of mind except such as are necessary for those acts of speech and body which are enjoined by the Scripture.
+
+(Answer):--No, for, there is the qualification, "neither acting nor causing to act."
+
+(Objection):—Then, the renunciation of all actions, here taught by the Lord, may be meant for the dying man, not for the living man.
+
+(Answer):—No; for, then, the qualification 'rests in the nine-gated city—in the body' would have no meaning. No man who is dying can by giving up all activity be said to rest in the body.
+
+(Objection):—Let us then construe the passage thus: Neither acting nor causing another to act, he, the disembodied soul of the enlightened man, deposits (sam + nyas) all activity in the body (i. e., knows that all activity belongs to the body, not to the Self) and rests happily. Let us not, on the contrary, construe, as you have done, 'he rests in the body,' &c.
+
+(Answer):--No. Everywhere (in the sruti and in the smṛiti) is emphatically asserted that the Self is immutable.[^ms_2_22_3] Moreover, the act of resting presupposes a place to rest in, whereas the act of renunciation does not presuppose it. And the Sanskrit verb 'sam + nyas' means 'to renounce,' not 'to deposit.'
+
+[^ms_2_22_3]: Wherefore the Self cannot be the agent of an action.
+
+Therefore, the Gîtâ-Sâstra teaches that he who has acquired a knowledge of the Self should resort to renunciation only, not to works. This we shall show here and there in the following sections, wherever they treat of the Self.
+
+To return to the immediate subject. It has been stated that the Self is indestructible. Like what is He indestructible? Here follows the answer:
+
+Just as, in this world, a man casts off the clothes that have been worn-out and puts on others which are new, in the same manner, like the man (of the world), the embodied Self abandons old bodies, and, without undergoing any change, enters others which are new.
+
+Why is the Self quite changeless? The Lord says:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -288,6 +314,31 @@ Just as a man casts off worn-out clothes and puts on others which are new, so th
 
 > यथा च जीर्णंवस्त्रं परित्यज्य नूतनं परिधत्ते मनुष्यस् तथा चेतन आत्मा नूतनं शरीरान्तरं स्वी करोति॥२२॥
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+विरुद्धोक्तधर्मपरिमाणादेर्व्यासात्म्यलक्षणस्य शरीरस्य भेदे सिद्धे आत्मनोऽभावे भेदे वा बाल्य इत्यादिप्रतीतेर्व्यावहारिकसकलपरीक्षकसाधारण्या अनुपपत्तेः । शरीरातिरिक्तस्यैकस्यात्मनः सिद्धिरिति भावः । अन्यनिष्ठसंस्कारस्येति । नच संस्कारसंक्रमादुपपत्तिः जन्यजनकयोरप्युपादानोपादेयभाव एव तथाभ्युपगमनेनातिप्रसंगासंभवात्प्रत्यभिज्ञायाश्च साजात्यविषयकत्वेनाप्युपपत्तेरिति वाच्यम् । संस्कारसंक्रमस्य संस्कारस्यामूर्तत्वेन यथाश्रुतस्यासंभवात् सजातीयोत्पत्तिरूपस्यैव वाच्यतयान्नन्ताप्रामाणिकसंस्कारकल्पनागौरवात् । आत्मैक्येऽनुपपत्तेरभावात् तस्य जातमात्रप्रवृत्त्यादितोऽवश्याभ्युपेयताया वक्ष्यमाणत्वाच्च गौरवस्यादोषातया वक्तुमशक्यत्वात् । एवं हस्ताद्यवच्छेदेनानुभूतस्य सुखादेः संस्कारस्यापि तदवच्छेदेनैव शरीरे स्वीकरणीयतयावच्छेदकहस्तापगमे संस्कारस्यापगमो वाच्यः, शाखापगमे तदवच्छिन्नसंयोगापगमवत् । नचावच्छेदकवृत्तिगुणसजातीयगुणस्यैव तथात्वमिति वाच्यम् । तस्य हस्तवृत्तिसंस्कारसजातीयत्वात् हस्तशरीरयोरुपादानोपादेयभावेनावयविवृत्तिविशेषगुणसजातीयगुणस्यावयवावयवे स्वीकर्तव्यत्वात्, ऽअतिरिक्तावयविपक्षेऽपि प्रत्युत प्रत्यक्षानुपपादकगुणस्यावयविन्वेव स्वीकर्तुमनर्हत्वात्, अवयविनोऽनतिरिक्तत्वे सुतरां तथात्वात् । एवंच निमित्तस्य संस्कारस्याभावेनोत्तरशरीरे पूर्वशरीरोपादानके संस्कारस्य नोत्पत्तिसंभवः । हस्तनाशेन शरीरनाशे संस्कारनाशे चावस्थिततच्छरीरावयवैः शरीरान्तरारम्भ इति पक्षे च नोत्तरशरीरे संस्कारेणोत्पत्तव्यं तत्पूर्वं संस्कारस्याभावात् ।
+
+२२ ॥ शस्त्रादीनामिति । शस्त्रपदेनात्राग्न्यादिभावमापन्ना पृथिवी ग्राह्या । तेन पृथिव्येत्यादेर्नासङ्गतिः । यद्यपि स्ततो युद्धे न प्रकृता अग्न्यादयस्तथाप्यामेयवारुणाद्यस्त्रभावमापन्ना भवन्ति प्रकृता इति पृथ्थिव्यादिषु चतुर्षु स्थूलेन तत्तद्भूतेन स्थूलस्य तस्य क्रमेणाविनाशेऽपि क्रमशः सूक्ष्मेण तत्तद्भूतेन भवेत्सूक्ष्मस्य तस्य विनाश इति शङ्का मा भूत् इति श्लोके क्रमरहिततयाभिधानं बोध्यम् । तथाच स्थूलत्वसूक्ष्मत्वयोरतन्त्रत्वं क्रमेण नाशकत्तायामिति सूचितमित्युक्तशङ्कानिरास इति भावः ।
+
+तथासत्युपाधिभेदस्योपहितप्रतियोगिकत्वादिकल्पन गौरवादेव हेयमिति वाच्यम् । सामानाधिकरण्यानुभवे हि नीलो घटो द्रव्यं घट इत्यादौ नीललोहितस्य तादात्म्यं शुद्धघटत्वोपहिते भासते तन्नामेदमात्रस्य संसर्गत्वे घटो घट इत्यादीनां प्रमात्वापत्तिः स्यादिति भेदस्य संसर्गतया भानमभ्युपेयम् । सच विशेषणतावच्छेदकनीलत्वमात्रप्रतियोगिको न नीलस्य संसर्गो भवितुमर्हति । अन्यप्रतियोगिकस्य संसर्गस्यान्यनिरूपितसंसर्गत्वासंभवात् । स्ववृत्तिनीलत्वभेदस्य संसर्गत्वसंभवेऽपि तस्य स्वातन्त्र्येण घटत्वे भानाभ्युपगमे गौरश्व इत्यादिः प्रमात्वधारणायामभेदेन विशेषणस्य तत्तद्धर्मोपहिते भानस्यावश्यमुपेयतया स्वतन्त्रमुख्यविशेष्यताद्वयापत्त्या समूहलम्बनवैलक्षण्यत्वानापत्तिः । अतो धर्मिपारतन्त्र्येण भानं वाच्यम् । तत्तत्त्वं धर्मिणि येन संबन्धेन विशेषणस्य भानं येन च संबन्धेन धर्मितावच्छेदकस्य तदुभयघटितसामानाधिकरण्येन भानत्वम् । अन्यादृशस्य तस्यानुभवविरुद्धत्वात् । तादृशस्य च घटो घट इत्यत्रापि घटस्य घटत्वेऽबाधात् प्रमात्वं स्यात् । विशेषणतावच्छेदकस्य विशेष्यतावच्छेदके भेदभानं तु न संभवत्वेव । विशेषणविशेषणतया भासमानस्य तस्य स्वातन्त्र्येणान्यविशेषणत्वासंभवात् । धर्मिपारतन्त्र्येण भानं तु स्वधर्मिसंबन्धिमात्रे स्यान्न तत्संबन्धिसंबद्धे नापि हि स्वधर्मिणि भासमानो यः स्वस्य संसर्गः स्वधर्मिणश्च यः संबन्धस्तद्घटितपरम्परान्यतरसंबन्धेन तस्य संसर्गतया अनुभवविरुद्धत्वादतिप्रसञ्जकत्वाच्च ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र जीर्णवस्त्रत्यागे नूतनवस्त्रपरिग्रहवत् जीर्णशरीरत्यागेऽपि निर्विकारस्यात्मनो नूतनशरीरस्वीकार इत्येतावानुत्तानदृष्टयार्थः प्रतीयते । स च ऽदेहिनोऽस्मिन्ऽ इति श्लोके कौमारावस्थात्यागेन यौवनावस्थेव निर्विकारस्यात्मनो देहादेहान्तरप्राप्त्यवस्थेति निरूपणात् प्रागेवोक्त. इति पुनस्तत्प्रतिपादनस्य नातिप्रयोजनत्वात्, जीर्णानि वस्त्राणि विहाय यथा नवानि गृह्णाति तथा जीर्णानि शरीराणि विहाय नवानि यातीत्येतावतैव निर्वाहे सति अपराणि अन्यानीति च संयातीति समुपसर्गे च प्रयुञ्जानेन भगवता अर्थविशेषस्य गर्भीकृतत्वाच्च तमेवार्थे दर्शयामः। यथा हि लोके नरो जीर्णानि वासांसि त्यक्त्वान्यानि नवानि वासांसि गृह्णाति, तथा अयं देही भीष्मद्रोणादिः जीर्णानि जरसा कृशानि शरीराणि त्यक्त्वा अन्यानि नवानि शरीराणि ऽअन्यन्नवतरं कल्याणं रूपं कुरुते पित्र्यं वा गान्धर्वं वा दैवं वाऽ इत्यादिश्रुतिप्रसिद्धानि दिव्यशरीराणि संयाति सम्यग्गर्भवासादिक्लेशं विनैव प्राप्नोति । दुर्योधनादियुवशरीराणां जीर्णत्वाभावेऽपि भाविदिव्यशरीरापेक्षया हेयत्वाज्जर्जराण्येव तानीत्यभिप्रायेण जीर्णत्वोक्तिः । एवं च कचरपटच्चराणि परिहाप्य दुकूलानि परिधापयन्निव कश्मलनरशरीराणि युद्धे परिहाप्य भीष्मादीनां दिव्यभोगार्हदेवताशरीरोपनेता त्वं तेषामुपकर्तैवासीति तदीयैतच्छरीरनाशे हर्ष एव तवोचितः, धर्मयुद्धे शरीरं त्यजतः स्वर्गभोगार्हदिव्यशरीरप्राप्तेः शास्त्रप्रसिद्धत्वादिति भावः ।  
+ननु यदि जीर्णनूतनवस्त्रन्यायेन देहादेहान्तरमात्मा गृह्णाति, तदा वस्त्रान्तःस्थितस्य देहस्य वस्त्रच्छेददाहादिनेव देहान्तःस्थितस्यात्मनोऽपि देहच्छेददाहादिना नाशप्राप्तेरात्मनाशनिमित्तमेव शोको जात इति घटकुटीप्रभातन्यायापात इत्याशङ्क्य ऽन हन्यते हन्यमाने शरीरेऽ ऽकथं स पुरुषः पार्थ हन्तिऽ इति पूर्वश्लोकोक्तमात्महननाभावमुपपादयन्नेव परिहरति नैनमित्यादिभिस्त्रिभिः:—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+त्यक्त्वा अपराणि अन्यानि नवानि नूतनानि गृह्णाति । तथा देही देहः अस्यास्तीति देही देहाभिमानी जीवः जीर्णानि वयसा तपसा वा कृशानि शरीराणि भीष्मादिशरीराणि विहाय त्यक्त्वा नवानि नूतनानि अन्यानि देवादिशरीराणि संयाति सम्यक् गर्भवासादिक्लेशव्यतिरेकेण प्राप्नोति ।  
+हे पार्थ ! तत्त्वज्ञैः अयं आत्मा अव्यक्तः न व्यक्तो स्पष्टः अव्यक्तः चक्षुरादीनां अस्पष्टः चेत्यपरं अचिंत्यः चिंतितुं योग्यः न भवतीति अचिंत्यः मनसोप्यगोचरः । किं च अविकार्यः कर्मेंद्रियाणामपि अगोचरः उच्यते कथ्यते । तस्मात् कारणात् त्वं एवं एनं आत्मानं विदित्वा ज्ञात्वा अनु अनुलक्षेण शोचितुं नार्हसि न योग्यो भवसि ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+आत्मनो नित्यत्वं प्रतिज्ञातं शरीरेषु तत्कथं नश्यत्स्वित्यत्राऽऽह- वासांसीति । यथा नरो जीर्णानि वासांसि विहाय नवानि वस्त्राणि गृह्णाति स्वयं विद्यमान एव; तथा जीर्णानि शरीराणि विहायान्यान्यपि नवानि संयाति देही स्वयं पूर्वदेहविनाशेऽप्यविक्रियो विनाशरहितः ।
 </details>
 </details>
 
@@ -303,17 +354,58 @@ Just as a man casts off worn-out clothes and puts on others which are new, so th
 
 <details><summary>जयतीर्थः</summary>
 
-॥2.22॥ देहानामुपगमापगमयोरप्येक एवायमात्मेत्येतत्देहिनोऽस्मिन् 2।13
-इत्यत्रैव सदृष्टान्तमुक्तं अतोवासांसि इति व्यर्थोऽयं श्लोक इत्यत आह
-**देहे**ति। कौमारादिदेहानामनतिभिन्नत्वान्न तेन देहात्मनो**र्विवेको**
-विनाशित्वाविनाशित्वलक्षणः स्पष्टमनुभवारूढो भवतीति भावः। **दृष्टान्तं**
-पूर्वोक्ताद्विलक्षणमिति शेषः। दृष्टान्तमित्युपलक्षणं दार्ष्टान्तिकस्यापि
-कथितत्वात्।
+॥2.22॥ देहानामुपगमापगमयोरप्येक एवायमात्मेत्येतत्देहिनोऽस्मिन् 2।13 इत्यत्रैव सदृष्टान्तमुक्तं अतोवासांसि इति व्यर्थोऽयं श्लोक इत्यत आह **देहे**ति। कौमारादिदेहानामनतिभिन्नत्वान्न तेन देहात्मनो**र्विवेको** विनाशित्वाविनाशित्वलक्षणः स्पष्टमनुभवारूढो भवतीति भावः। **दृष्टान्तं** पूर्वोक्ताद्विलक्षणमिति शेषः। दृष्टान्तमित्युपलक्षणं दार्ष्टान्तिकस्यापि कथितत्वात्।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+नन्वस्त्वीश्वरविषये शोकाभावो, जीवविषयो तु भविष्यति । जीवो नित्यस्तस्य देहयोगवियोगौ कौमारादिवदित्युक्तेऽपि सर्वलोकप्रसिद्धजनिमृतिसद्भावात् युद्धे च तत्प्राप्तेरियाशंकापरिहारत्वेन श्लोकमवतारयित ॥ जीवस्येति ॥ शरीरयोगवियोगयोः कौमरादिवच्छोककारणत्वाभावोऽङ्गीकृतश्चेत्तर्हि जनिमृती अपि न शोककारणं, यतः शरीरयोगवियोगावेव जनिमृती इत्यर्थः ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Just as a person having cast off the worn out clothes gets other and fresh ones, so also the dweller of the body casts off the worn out bodies and goes on to other and fresh ones.
+
+V. Personally and essentially the Lord is eternal; whereas the Jiva differs from the Lord in this respect and consequently becomes the subject of grief. Even admitting that the Jiva is immortal and the gain and loss of a body are but like the change of states, such as youth, manhood, &c., there are still the birth and death of every day experience, the cause of affliction. These are sure to be experienced in the battle and hence there is matter and reason for grief. To end such a doubt of Arjuna this verse proceeds:
+
+If it be admitted that the change of body is like the states of youth, &c., no occasion for regret or grief; birth and death, too cannot be a reason for grief, for these are nothing but the growing or the falling off of a body. Further, just as the wearing away of garments is not under one's control, so also old age and other changes of state, of body, &c., are not under the control of the Jiva, who should therefore see clearly his absolutely dependent condition.
+
+A. Though by mere force of time or by the interruption of any of the conditions that make the Jiva a Prati-Bimba (image) of the Lord, the spiritual existence the Jiva might not be extinguished, still from some extraordinary cause such as the use of miraculous weapons, a doubt arises, the Jiva's existence might be cut off, like the head of Daksha-Prajapati. To end such a doubt the Lord says:
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+अनतिभिन्नत्वादिति ॥ अवस्थितस्यैव द्रव्यस्यावयवोपचयापचयाभ्यां तत्तत्परिमाणतया विक्रियमाणत्वादिति भावः । एतच्च सौगतपरीक्षायामभेदेऽपि विशेषेणेत्यनुव्याख्यानसुधायां स्पष्टम् ॥ २२ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+अतिभिन्नत्वाभावादिति ॥ अभेदस्यापि सत्त्वादिति भावः ॥ पूर्वोक्ताद् विलिक्षण-मिति ॥ अत्यन्तभेदोपेतमित्यर्थः ॥ कथितत्वादिति ॥ उत्तरार्धेनेति शेषः ॥ २२ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+यथा कौमारमित्याद्युक्तेस्सदृष्टान्तमित्युक्तम् । प्रत्यभिज्ञानेनैकतया सिद्धस्य देहरूप-स्यावयवोपचयापचयाभ्यां तत्तत्परिणामतया विकारदर्शनादुक्तम्– अतिभिन्नत्वाभावादिति ॥ आविपालगोपालं देहात्मविवेक आजानसिद्ध इति न स दृष्टान्तेनोपपादनीय इत्याशङ्क्यात्र विवक्षितं विवेकशब्दार्थमाह– विनाशित्वाविनाशित्वलक्षण इति ॥ दुर्ग्रहमर्थं बुद्धिमारोहयितु-मवश्यं वक्तव्यस्य दृष्टान्तस्य यथा देह इत्युक्तत्वादाह पूर्वोक्ताद् विलक्षणमिति ॥ देहा-नामपगमोपगमयोरप्येक एवायमात्मेत्येतद् देहिनोऽस्मिन्नित्यत्रैव सदृष्टान्तमुक्तम् । तथाऽपि कौमारादिदेहानामतिभिन्नत्वाभावान्न तेन देहात्मनोर्विनाशित्वाविनाशित्वलक्षणो विवेकः स्पष्ट-मनुभवारूढो भवतीत्यतो दृष्टान्तान्तरेण पूर्वोक्ताद् विलक्षणेनैक एवायमात्मेत्येतत् प्रत्याय्यते– वासांसीति ॥ गीताक्षरार्थस्तु स्पष्टः ॥ २२ ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+आत्मनो देहे व्याप्तत्वात् प्रायः प्राणिनां व्यवहारापाटवाद् भेदज्ञानेऽपि तयोरङ्गारवह्निवद-विविक्तव्यवहारो भवतीति दृष्टान्तमुखेनापि तद्विवेकमनुभवरूपं दृढीकरोतीत्याह– देहेति ॥२२॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+देहात्मनोः प्राक्प्रतिपादितो विवेको नानुभवारूढोऽत्यभिमानित्वात् । तदर्थं दृष्टान्तमाहे-त्युत्तरश्लोकमवतारयति– देहेति ॥ २२ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+जीवस्यापि शरपरसंयोगवियोगावेव जनिमृती यतस्ततो न दुःखकारणमित्याह ॥ वासांसीति ॥ २२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यथा नरोऽनायासेन विक्रियारहित एव जीर्णानि वासांसि विहाय, अपराणि नवानि गृह्णाति। जीर्णानि इत्युपलक्षणम्। निकृष्टं नूतनमपि विहाय, उत्कृष्टं गृह्णाति। तथा जीर्णानि वयसा तपसा च¹ कृशानि उत्कृष्टभोगाक्षमानि भीष्मादिशरीरानि विहाय , अन्यानि देवादिशरीराणि सर्वोत्कृष्टानि चिरोपार्जितधर्मफलभोगाय संयाति सम्यक् गर्भवासक्लेशं विनैव प्राप्नोति। देही प्रकृष्टधर्मानुष्ठाता भीष्मादिरित्यर्थः। 'अन्यन्नवतरं कल्याणतरं रूपं कुरुते, पित्र्यं च गान्धर्वं वा ब्राह्मम्' इत्यादिश्रुतेः। ननु शरीरनाशे स कुतो न नश्यति? इत्याशङ्कामपाकर्तुं नाशसामग्र्यभावमाह - नैनमिति।
 </details>
 </details>
 
@@ -356,20 +448,12 @@ Just as a person having cast off the worn out clothes gets other and fresh ones,
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥2.22॥ नन्वात्मनोऽविनाशेऽपि तदीयभोगसाधनदेहानां विनाशं पर्यालोच्य
-शोचामीति चेत्तत्राह वासांसीति। यथेति दृष्टान्तः। नरो जीर्णानि वासांसि
-विहायापराणि नवानि गृह्णाति तथा देही जीव आत्मा जीर्णानि शरीराणि
-त्यक्त्वाऽन्यानि नवानि प्राप्नोति। कर्मनिबन्धनानां नूतनानां
-देहानामवश्यम्भावात् न जीर्णदेहनाशे शोकावकाश इति भावः।
+॥2.22॥ नन्वात्मनोऽविनाशेऽपि तदीयभोगसाधनदेहानां विनाशं पर्यालोच्य शोचामीति चेत्तत्राह वासांसीति। यथेति दृष्टान्तः। नरो जीर्णानि वासांसि विहायापराणि नवानि गृह्णाति तथा देही जीव आत्मा जीर्णानि शरीराणि त्यक्त्वाऽन्यानि नवानि प्राप्नोति। कर्मनिबन्धनानां नूतनानां देहानामवश्यम्भावात् न जीर्णदेहनाशे शोकावकाश इति भावः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥2.22॥ ननु भगवत्क्रीडार्थं सृष्टदेहादीनां मारणमपि दोषरूपं अतः शोचामीति
-चेत्तत्राह वासांसीति। यथा जीर्णानि कार्यानुपयुक्तानि वासांसि विहाय नवानि
-कार्योपयोगीनि अपराणि पूर्वविलक्षणानि नरो गृह्णाति तथा जीर्णानि
-मत्क्रीडानुपयुक्तानि शरीराणि विहाय नवानि अन्यानि मत्क्रीडार्थं
-विलक्षणरसोत्पादकानि देही संयाति मदिच्छया प्राप्नोती त्यर्थः।
+॥2.22॥ ननु भगवत्क्रीडार्थं सृष्टदेहादीनां मारणमपि दोषरूपं अतः शोचामीति चेत्तत्राह वासांसीति। यथा जीर्णानि कार्यानुपयुक्तानि वासांसि विहाय नवानि कार्योपयोगीनि अपराणि पूर्वविलक्षणानि नरो गृह्णाति तथा जीर्णानि मत्क्रीडानुपयुक्तानि शरीराणि विहाय नवानि अन्यानि मत्क्रीडार्थं विलक्षणरसोत्पादकानि देही संयाति मदिच्छया प्राप्नोती त्यर्थः।
 </details>
 </details>
 
@@ -379,9 +463,174 @@ Just as a person having cast off the worn out clothes gets other and fresh ones,
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥2.22॥ नन्वात्मनोऽविनाशित्वेऽपि तदीयशरीरनाशं पर्यालोच्य शोचामीति
-चेत्तत्राह **वासांसीति।** कर्मनिबन्धनभूतानां देहानामवश्यंभावित्वान्न
-जीर्णदेहनाशे शोकावकाश इत्यर्थः।  
+॥2.22॥ नन्वात्मनोऽविनाशित्वेऽपि तदीयशरीरनाशं पर्यालोच्य शोचामीति चेत्तत्राह **वासांसीति।** कर्मनिबन्धनभूतानां देहानामवश्यंभावित्वान्न जीर्णदेहनाशे शोकावकाश इत्यर्थः।  
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/02_sAnkhya-yogaH_sarva-/22_vAsAMsi_jIrNAni.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+ननु मदीय-युद्धाद् भीष्म-सञ्ज्ञकं शरीरं तु जीवात्मा त्यक्ष्यत्य् एव इत्य् अतस् त्वं चाहं च तत्र हेतु भवाव एव इत्य् अत आह वासांसीति । नवीनं वस्त्रं परिधापयितुं जीर्ण-वस्त्रस्य त्यजने कश्चित् किं दोषो भवतीति भावः । तथा शरीराणीति भीष्मो जीर्ण-शरीरं परित्यज्य दिव्यं नव्यं अन्यच् छरीरं प्राप्स्यतीति कस् तव वा मम वा दोषो भवतीति भावः ॥२२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ननु मा भूद् आत्मनां विनाशो भीष्मादि-सञ्ज्ञानां तच्-छरीराणां तत्-सुख-साधनानां युद्धेन विनाशे तत्-सुख-विच्छेद-हेतुको दोषः स्याद् एव । अन्यथा प्रायश्चित्त-शास्त्राणि निर्विषयाणि स्युर् इति चेत् तत्राह वासांसीति । स्थूल-जीर्ण-वासस्-त्यागेन नवीन-वासो-धारणम् इव वृद्ध-नृ-देह-त्यागेन युव-देव-देह-धारणं तेषाम् आत्मनाम् अतिसुखकरम् एव । तद् उभयं च युद्धेनैव क्षिप्रं भवेद् इत्य् उपकारकात् तस्मान् मा विरंसीर् इति भावः । संयातीति सम्यग्-गर्भ-वासादि-यातनां विनैव शीघ्रम् एव प्राप्नोतीत्य् अर्थः । प्रायश्चित्त-वाक्यानि तु यज्ञ-युद्ध-वधाद् अन्यस्मिन् वधे नेयानि ॥२२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/02_sAnkhya-yogaH_sarva-/22_vAsAMsi_jIrNAni.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+नन्वात्मनामाविनाशित्वेन शोकानर्हत्वेऽपि देहानां विनाशित्वात्तद्विनाशिनिमित्ते युद्धे प्रियभोगसाधनभूतेषु भीष्मादिप्रियदेहेषु नश्यत्सु तद्वियोगनिमित्तः शोकः स्यादेवेत्याशङ्कायामाह-वासांसीति। यथा नरो जीर्णानि वासांसि विहायाऽपराणि नवानि गृह्णाति न तत्त्यागे शोको भवति प्रत्युत हर्ष एव जायते । तथा देही जीर्णानि शरीराणि विहायाऽन्यानि नवानि शरीराणि संयाति प्राप्नोति । न तस्य पूर्वदेहत्यागे शोको भवति प्रत्युत हर्ष एवोपजायते । तस्मात्स्वधर्मे युद्धे पूर्वशरीरं त्यक्त्वाऽन्यत्कल्याणतरं शरीरं गृह्णतां भीष्मादीनां हर्षविशेष एवोत्पत्स्यते । अतस्त्वया तदुपकार एव कृतः स्यान्न द्रोहसम्भावना कर्तव्येति भावः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+वासांसि जीर्णानि यथा विहाय नवानि गृःणाति नरोपराणि । तथा शरीराणि विहाय जीर्णान्य् अन्यानि संयाति नवानि देही ॥
+
+यथा जीर्णानां कार्याक्षमाणां वस्त्राणां परित्यागस् तथा शरीराणाम् । अभिनवानां चोपादानम् । अन्यन् नवतरं कल्याणतरं रूपं कुरुते इति च ब्राह्मणम् ॥ २३ ॥
+
+यानि च विनाशकारणानि शस्त्रादीनि प्रसिद्धानि तान्य् अप्य् एनं (न) विनाशयन्तीत्य् आह ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+__आत्मनः_अविनाशित्वेअपिअविनाशित्वेअपितदीयशरीरनाशंआलोच्यशोचामि__इतिचेत्
+
+यथा
+
+नरः-पुरुषः
+
+जीर्णानिवस्त्राणि-निकृष्टानिवस्त्राणि,वयसातपसाचकृशानि
+
+विहाय-त्यक्त्वा
+
+नवानिवासांसि-उत्कृष्टानि,स्वयंअविक्रियःसन्
+
+गृह्णाति-स्वीकरोति
+
+तथाएव
+
+देही-जीवात्मा
+
+जीर्णानिशरीराणिविहाय
+
+अपराणि-सर्वउत्कृष्टानि,नामरूपलक्षणैःअपूर्वाणि
+
+अन्यानि-देवादिशरीराणि
+
+संयाति-
+
+सम्यक्=गर्भवासक्लेशंविनैव
+
+याति=प्राप्नोति(नतुस्वयंविक्रियते)।
+
+Just as a man puts on _fresh clothes__after discarding worn-out clothes....
+
+The embodied self proceeds to take up _new bodies_ discarding worn-out bodies.
+
+ఆత్మఅవినాశియేఐనాఆఆత్మధరించినశరీరంగుఱించియేనాదుఃఖముఅంటావా
+
+మనుష్యుడుచివికిచినిగినబట్టలనువిడిచిపెట్టి,
+
+గొప్పనూతనవస్త్రాలనుధరించేవిధంగా...జీవాత్మకూడావయసు,తపస్సులతో
+
+జీర్ణించిన దేహాలనువిడిచిపెట్టిగొప్పనైన,నూతనదేవగన్ధర్వాదిదేహాన్ని
+
+పొందుతున్నది!
+
+కర్మలనుభోగించేందుకునూతనదేహాలుప్రయోజనకరాలే,కనుకశోకించేపనిలేదు.
+
+నరః-మనుష్యుడు
+
+యథా-ఏవిధంగా
+
+జీర్ణానివాసాని-जीर्यतेजीर्णःచాలాపాతవైవయోహానికలిగినవస్త్రాలు
+
+విహాయ-విడిచిపెట్టి
+
+అపరాణి-గొప్పవైన
+
+నవాని-కొత్తవాటిని
+
+గృహ్ణాతి-గ్రహిస్తాడో
+
+తథా-అదేవిధంగా
+
+దేహీ-దేహముకలవాడు,జీవాత్మ
+
+జీర్ణానిశరీరాణి-జీర్ణాలైనశరీరాలను
+
+విహాయ-విడిచిపెట్టి
+
+అన్యాని-దేవతల,గంధర్వుల
+
+నవాని-అపూర్వమైనశరీరాలను
+
+సంయాతి-
+
+సమ్యక్యాతి-మాతృగర్భక్లేశంమొదలైనవిలేకుండానేపొందుతాడు,
+
+తానువికారానికిగురికాడు.
+
+స్వతఃప్రమాణమైనశ్రుతి- _अन्यन्नवतरंकल्याणतरंरूपंकुरुते,पित्र्यंवागान्धर्वंदैवंवाप्राजापत्यंवाब्राह्मंवा_
+
+అనిఇప్పుడుఉన్నదానికన్నాగొప్పరూపాన్నిపిత్ర్యమో,గాన్ధర్వమో,దైవమో,
+
+ప్రాజాపత్యమో,బ్రాహ్మమునేఅయినాపొందుతాడు-అనిచెప్పింది! (ఉత్తమలోకాలుకలుగవలెనంటేసమ్యక్,స్వకర్మాచరణముఆవశ్యకము.
+
+ఆకర్మనిత్య,నైమిత్తిక,కామ్య,నిషిద్ధములనిచతుర్విధము.
+
+నిత్యకర్మలు-
+
+1సంధ్య
+
+2స్నానం
+
+3జపం
+
+4హోమం
+
+5స్వాధ్యాయం
+
+6పితృతర్పణం
+
+7ఆతిథ్యం
+
+8వైశ్వదేవములసమాహారము.మిగతాఅన్నీప్రకృతముచర్చార్హములుకావు. )
+
+జీర్ణవస్త్రాలనువిడిచిపెట్టినా,నూత్నవస్త్రాలనుధరించినాదేహానికిరూపవికారమూ/వస్తువికారమూలేదు.
+
+అట్లే
+
+జీర్ణశరీరాన్నివిడిచిపెట్టినా,నూత్నశరీరాన్నిస్వీకరించినాఆత్మకుయేవికారమూఉండదు!,ఇతిభావః....mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+नरो मनुष्यः जीर्णानि दुर्बलतां गतानि प्राचीनानि वासांसि वस्त्राणि
+
+विहाय त्यक्त्वा अपराण्यन्यानि नवानि नूतनानि दृढानि वासांसि इत्यस्याजरया पीडितानि दुर्बलानि शरीराणि । शीर्यन्त इति शरीराणि । स्वयमेव नश्वराणि तादृंशि विहाय त्यक्त्वा अन्यानि नवानि नूतनानि सुदृढानि शरीराणि इत्यस्याप्यावृत्तिः । संयाति प्राप्नोति । तथा च प्राचीनवस्त्रत्यागदुःखितव्यमित्यर्थः । एतादृशस्य नश्वरस्य देहस्य संरक्षणाय अविवेकिनः महत्पापमाचरन्ति । मुत्युमुखसन्निहितोऽपि मानवः देहदुःखमौर्ख्यं सम्यगाविष्करोति शरणगीता । यथा च भेकः पवनाशनस्य मुखे विलग्नः सरघां समाक्षिपेत् । तथैव मृत्योर्मुखसक्त एषो जीवस्समासञ्जति भोगलेशे । शूलं समारोहति यश्च चोरः सर्पिः पयः प्राश्य बुभुक्षयैव ।  
+जीवेत्कियन्तं समयं स भूयः आचक्ष्व मह्यं शरणार्थिने त्वम् ।  
+विनश्वरं देहमिहावलंव्य मिथ्याप्रयोगं विनियुज्य देही । पुष्णाति चेत्स्वोदरमेव नित्यं तं सङ्गमार्यो नहि विश्वसेद्ध्रुवम् ॥ इति । एवं देहरक्षणार्थं यः असत्यं पन्थानमनुवर्तते सः ईश्वरानुग्रहं न लभत एव । परं तु शिवयोगिवर्याः नश्वरमपि देहं देवालयं बुध्वा तत्रैव स्वीयं शिवानन्दमनुभवन्ति । अल्लमार्यः स्वदेहसहकारेणैव परमात्मसस्यं श्रद्धया अवधानेन च संवर्ध्य तदीयं फलमानन्दरूपं गुरोः प्रसादात् यथा अन्वभवत् तथान्येऽपि साधकाः देहं नश्वरभावनया न दूषयेयुरिति तान् स्वदृष्टान्तेन बोधयति ।  
+स्वदेहमेवोपवनं विधाय मनःखनित्रेण च तं खनित्वा । भ्रान्ति समूलां परिहाय चित्ते संसारलोष्टं विनिभिद्य युक्त्या । स्वान्ते निखन्यां परमात्मबीजं वाप्यास्सहस्रारसमाह्वयायाः । प्राणाख्ययन्त्रादुदकं सुषुम्नया निषिच्य सम्यक् परिपोषितं मया । पञ्चैव गावो न हि कुर्युरत्र विनाशमित्येव विचिन्त्य भक्त्या । क्षमासमत्वाख्यवृतिं विधाय तत्रावधानेन तदेव सस्यम् । गुहेश्वर त्वत्कृपाया व्यवर्धयंस्ततो
+
+हि सर्वो भवतो विलासः । इति । एवं भगवत्प्रसादलब्धोऽयं देहः तदन्तर्साधनमिति विवेकिभिर्भाव्यम् । एतादृशयोगप्राप्तये समागतोऽयं देहो यदि भोगाय केवलमुपयुज्येत तदैव महती हानिरुत्पद्येत । अतो देहः यावत्पर्यन्तं बलिष्ठो वर्तेत तावदवधावेव तत्रत्यं सत्यवस्तु ज्ञातुमनुभवितुं च मानवाः यतेरन्निति भगवान्निरीक्षते । यः तादृशजीवस्य मरणं तावत् नूतनदेहस्वीकार एव । ज्ञानिनस्तु मरणं नित्यसुखात्मकस्य गृहस्योद्घाटनमेव । स्वदेहे अनुभूतः आनन्दः मरणानन्तरमपि नित्यतया अनुभूयते । एवं च मानवैराध्यात्म-
+
+एवं शरीराणामेवोत्पत्तिः क्षयश्च न त्वात्मन इत्याह -
+</details>
 
 </details>
 
@@ -397,8 +646,7 @@ Just as a person having cast off the worn out clothes gets other and fresh ones,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.22 As after rejecting wornout clothes a man takes up other new ones,
-likewise after rejecting wornout bodies the embodied one unites with other new ones.
+2.22 As after rejecting wornout clothes a man takes up other new ones, likewise after rejecting wornout bodies the embodied one unites with other new ones.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -408,8 +656,7 @@ likewise after rejecting wornout bodies the embodied one unites with other new o
 
 <details><summary>शङ्करनारायणः</summary>
 
-2.22. Just as rejecting the tattered garments, a man takes other new ones, in the same way, rejecting the decayed bodies, the embodied (Self)
-rightly proceeds to other new ones.
+2.22. Just as rejecting the tattered garments, a man takes other new ones, in the same way, rejecting the decayed bodies, the embodied (Self) rightly proceeds to other new ones.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -419,20 +666,52 @@ rightly proceeds to other new ones.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.22 वासांसि clothes; जीर्णानि worn out; यथा as; विहाय having cast away;
-नवानि new; गृह्णाति takes; नरः man; अपराणि others; तथा so; शरीराणि
-bodies; विहाय having cast away; जीर्णानि wornout; अन्यानि others; संयाति
-enters; नवानि new; देही the embodied (one).No commentary.
+2.22 वासांसि clothes; जीर्णानि worn out; यथा as; विहाय having cast away; नवानि new; गृह्णाति takes; नरः man; अपराणि others; तथा so; शरीराणि bodies; विहाय having cast away; जीर्णानि wornout; अन्यानि others; संयाति enters; नवानि new; देही the embodied (one).No commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Just as a person gives up worn out clothes and puts on other new ones, even so does the embodied self give up decrepit bodies and enter other new ones.
+
+It may be urged: "Though the self is not killed, yet reflecting on the destruction of its body I am grieving." This is being answered: Just as etc. As new bodies, which are dependent on actions, are sure to follow, there is no room for grief at the destruction of worn out bodies. This is the purport.
 </details>
 
 <details><summary>Telang</summary>
 
 As a man, casting off old clothes, puts on others and new ones, so the embodied (self) casting off old bodies, goes to others and new ones.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Even as a man casts off worn-out clothes, and puts on others which are new, so the embodied casts off worn-out bodies, and enters into others which are new.
+
+> *Note:* As one only puts off the old, when one already possesses the new garment, so the embodied is already entering a new body in the act of leaving this. The Upanishad compares this to the movement of a leech, which has already established a new foothold before leaving the old.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Nay, but as when one layeth  
+His worn-out robes away,  
+And, taking new ones, sayeth,  
+"These will I wear to-day!"  
+So putteth by the spirit  
+Lightly its garb of flesh,  
+And passeth to inherit  
+A residence afresh.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+As a man, casting off worn-out garments, takethnew ones, so the dweller in the body, casting offworn-out bodies, entereth into others that arenew.(22)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+As a man, casting off worn-out garments, taketh new
+
+ones, so the dweller in the body, casting off worn-out bodies, entereth into others that are new. (22)
+
+**वासांसि** garments; **जीर्णानि** worn-out; **यथा** as; **विहाय** having cast away; **नवानि** new; **गृह्णाति** takes; **नरः** a man; **अपराणि** others; **तथा** so; **शरीराणि** bodies; **विहाय** having castaway; **जीर्णानि** worn-out; **अन्यानि** to others; **संयाति** goes; **नवानि** (to) new; **देही** the embodied (one).
 </details>
 </details>
 
@@ -443,166 +722,59 @@ As a man, casting off old clothes, puts on others and new ones, so the embodied 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।2.22।। मनुष्य जैसे पुराने कपड़ोंको छोड़कर दूसरे नये कपड़े धारण कर लेता
-है, ऐसे ही देही पुराने शरीरोंको छोड़कर दूसरे नये शरीरोंमें चला जाता है।
+॥2.22॥ मनुष्य जैसे पुराने कपड़ोंको छोड़कर दूसरे नये कपड़े धारण कर लेता है, ऐसे ही देही पुराने शरीरोंको छोड़कर दूसरे नये शरीरोंमें चला जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-2.22।।***व्याख्या--*'वासांसि जीर्णानि ৷৷. संयाति नवानि देही'--**इसी
-अध्यायके तेरहवें श्लोकमें सूत्ररूपसे कहा गया था कि देहान्तरकी प्राप्तिके
-विषयमें धीर पुरुष शोक नहीं करते। अब उसी बातको उदाहरण देकर स्पष्टरूपसे कह
-रहे हैं कि जैसे पुराने कपड़ोंके परिवर्तनपर मनुष्यको शोक नहीं होता, ऐसे
-ही शरीरोंके परिवर्तनपर भी शोक नहीं होना चाहिये।  
-कपड़े मनुष्य ही बदलते हैं, पशु-पक्षी नहीं; अतः यहाँ कपड़े बदलनेके
-उदाहरणमें **'नरः'**पद दिया है। यह **'नरः'** पद मनुष्ययोनिका वाचक है
-और इसमें स्त्री-पुरुष, बालक-बालिकाएँ, जवान-बूढ़े आदि सभी आ जाते हैं।  
-जैसे मनुष्य पुराने कपड़ोंको छोड़कर दूसरे नये कपड़ोंको धारण करता है, ऐसे
-ही यह देही पुराने शरीरोंको छोड़कर दूसरे नये शरीरोंको धारण करता है।
-पुराना शरीर छोड़नेको 'मरना' कह देते हैं, और नया शरीर धारण करनेको
-'जन्मना' कह देते हैं। जबतक प्रकृतिके साथ सम्बन्ध रहता है, तबतक यह देही
-पुराने शरीरोंको छोड़कर कर्मोंके अनुसार या अन्तकालीन चिन्तनके अनुसार
-नये-नये शरीरोंको प्राप्त होता रहता है।  
-यहाँ **'शरीराणि'** पदमें बहुवचन देनेका तात्पर्य है कि जबतक शरीरीको
-अपने वास्तविक स्वरूपका यथार्थ बोध नहीं होता, तबतक यह शरीरी अनन्तकालतक
-शरीर धारण करता ही रहता है। आजतक इसने कितने शरीर धारण किये हैं, इसकी
-गिनती भी सम्भव नहीं है। इस बातको लक्ष्यमें रखकर **'शरीराणि'** पदमें
-बहुवचनका प्रयोग किया गया है तथा सम्पूर्ण जीवोंका लक्ष्य करानेके लिये
-यहाँ **'देही'** पद आया है।  
+2.22॥***व्याख्या--*'वासांसि जीर्णानि … संयाति नवानि देही'--**इसी अध्यायके तेरहवें श्लोकमें सूत्ररूपसे कहा गया था कि देहान्तरकी प्राप्तिके विषयमें धीर पुरुष शोक नहीं करते। अब उसी बातको उदाहरण देकर स्पष्टरूपसे कह रहे हैं कि जैसे पुराने कपड़ोंके परिवर्तनपर मनुष्यको शोक नहीं होता, ऐसे ही शरीरोंके परिवर्तनपर भी शोक नहीं होना चाहिये।  
+कपड़े मनुष्य ही बदलते हैं, पशु-पक्षी नहीं; अतः यहाँ कपड़े बदलनेके उदाहरणमें **'नरः'**पद दिया है। यह **'नरः'** पद मनुष्ययोनिका वाचक है और इसमें स्त्री-पुरुष, बालक-बालिकाएँ, जवान-बूढ़े आदि सभी आ जाते हैं।  
+जैसे मनुष्य पुराने कपड़ोंको छोड़कर दूसरे नये कपड़ोंको धारण करता है, ऐसे ही यह देही पुराने शरीरोंको छोड़कर दूसरे नये शरीरोंको धारण करता है। पुराना शरीर छोड़नेको 'मरना' कह देते हैं, और नया शरीर धारण करनेको 'जन्मना' कह देते हैं। जबतक प्रकृतिके साथ सम्बन्ध रहता है, तबतक यह देही पुराने शरीरोंको छोड़कर कर्मोंके अनुसार या अन्तकालीन चिन्तनके अनुसार नये-नये शरीरोंको प्राप्त होता रहता है।  
+यहाँ **'शरीराणि'** पदमें बहुवचन देनेका तात्पर्य है कि जबतक शरीरीको अपने वास्तविक स्वरूपका यथार्थ बोध नहीं होता, तबतक यह शरीरी अनन्तकालतक शरीर धारण करता ही रहता है। आजतक इसने कितने शरीर धारण किये हैं, इसकी गिनती भी सम्भव नहीं है। इस बातको लक्ष्यमें रखकर **'शरीराणि'** पदमें बहुवचनका प्रयोग किया गया है तथा सम्पूर्ण जीवोंका लक्ष्य करानेके लिये यहाँ **'देही'** पद आया है।  
   
   
-यहाँ श्लोकके पूर्वार्धमें तो जीर्ण कपड़ोंकी बात कही है और उत्तरार्धमें
-जीर्ण शरीरोंकी। जीर्ण कपड़ोंका दृष्टान्त शरीरोंमें कैसे लागू होगा; कारण
-कि शरीर तो बच्चों और जवानोंके भी मर जाते हैं। केवल बूढ़ोंके जीर्ण शरीर
-मर जाते हों, यह बात तो है नहीं! इसका उत्तर यह है कि शरीर तो आयु समाप्त
-होनेपर ही मरता है और आयु समाप्त होना ही शरीरका जीर्ण होना है **(टिप्पणी
-प₀ 62)**। शरीर चाहे बच्चोंका हो, चाहे जवानोंका हो, चाहे वृद्धोंका हो,
-आयु समाप्त होनेपर वे सभी जीर्ण ही कहलायेंगे।  
+यहाँ श्लोकके पूर्वार्धमें तो जीर्ण कपड़ोंकी बात कही है और उत्तरार्धमें जीर्ण शरीरोंकी। जीर्ण कपड़ोंका दृष्टान्त शरीरोंमें कैसे लागू होगा; कारण कि शरीर तो बच्चों और जवानोंके भी मर जाते हैं। केवल बूढ़ोंके जीर्ण शरीर मर जाते हों, यह बात तो है नहीं! इसका उत्तर यह है कि शरीर तो आयु समाप्त होनेपर ही मरता है और आयु समाप्त होना ही शरीरका जीर्ण होना है **(टिप्पणी प॰ 62)**। शरीर चाहे बच्चोंका हो, चाहे जवानोंका हो, चाहे वृद्धोंका हो, आयु समाप्त होनेपर वे सभी जीर्ण ही कहलायेंगे।  
   
-इस श्लोकमें भगवान्ने **'यथा'** और **'तथा'** पद देकर कहा है कि जैसे
-मनुष्य पुराने कपड़ोंको छोड़कर नये कपड़े धारण कर लेता है, वैसे ही यह देही
-पुराने शरीरोंको छोड़कर नये शरीरोंमें चला जाता है। यहाँ एक शंका होती है।
-जैसे कुमार, युवा और वृद्ध अवस्थाएँ अपने-आप होती हैं, वैसे ही देहान्तरकी
-प्राप्ति अपने-आप होती है (2। 13) यहाँ तो **'यथा'** (जैसे) और
-**'तथा'** (वैसे) घट जाते हैं। परन्तु (इस श्लोकमें) पुराने कपड़ोंको
-छोड़नेमें और नये कपड़े धारण करनेमें तो मनुष्यकी स्वतन्त्रता है, पर
-पुराने शरीरोंको छोड़नेमें और नये शरीर धारण करनेमें देहीकी स्वतन्त्रता
-नहीं है। इसलिये यहाँ **'यथा'** और **'तथा'**कैसे घटेंगे; इसका समाधान
-है कि यहाँ भगवान्का तात्पर्य स्वतन्त्रता-परतन्त्रताकी बात कहनेमें नहीं
-हैं, प्रत्युत शरीरके वियोगसे होनेवाले शोकको मिटानेमें है। जैसे पुराने
-कपड़ोंको छोड़कर नये कपडे धारण करनेपर भी धारण करनेवाला (मनुष्य) वही रहता
-है, वैसे ही पुराने शरीरोंको छोड़कर नये शरीरोंमें चले जानेपर भी देही
-ज्यों-का-त्यों निर्लिप्तरूपसे रहता है; अतः शोक करनेकी कोई बात है ही
-नहीं। इस दृष्टिसे यह दृष्टान्त ठीक ही है।  
-दूसरी शंका यह होती है कि पुराने कपड़े छोड़नेमें और नये कपड़े धारण
-करनेमें तो सुख होता है, पर पुराने शरीर छोड़नेमें और नये शरीर धारण
-करनेमें दुःख होता है। अतः यहाँ **'यथा'** और **'तथा'** कैसे घटेंगे;
-इसका समाधान .यह है कि शरीरोंके मरनेका जो दुःख होता है, वह मरनेसे नहीं
-होता, प्रत्युत जीनेकी इच्छासे होता है। 'मैं जीता रहूँ'--ऐसी जीनेकी इच्छा
-भीतरमें रहती है और मरना पड़ता है तब दुःख होता है। तात्पर्य यह हुआ कि जब
-मनुष्य शरीरके साथ एकात्मता कर लेता है, तब वह शरीरके मरनेसे अपना मरना मान
-लेता है और दुःखी होता है। परन्तु जो शरीरके साथ अपनी एकात्मता नहीं मानता,
-उसको मरनेमें दुःख नहीं होता, प्रत्युत आनन्द होता है! जैसे, मनुष्य
-कपड़ोंके साथ अपनी एकात्मता नहीं मानता, तो कपड़ोंको बदलनेमें उसको दुःख
-नहीं होता। कारण कि वहाँ उसका यह विवेक स्पष्टतया जाग्रत् रहता है कि कपड़े
-अलग है और मैं अलग हूँ। परन्तु वही कपड़ोंका बदलना अगर छोटे बच्चेका किया
-जाय, तो वह पुराने कपड़े उतारनेमें और नये कपड़े धारण करनेमें भी रोता है।
-उसका यह दुःख केवल मूर्खतासे, नासमझीसे होता है। इस मूर्खताको मिटानेके
-लिये ही भगवान्ने यहाँ **'यथा'** और **'तथा'** पद देकर कपड़ोंका
-दृष्टान्त दिया है।  
-यहाँ भगवान्ने कपड़ोंके धारण करनेमें तो **'गृह्णाति'** (धारण करता है)
-क्रिया दी, पर शरीरोंके धारण करनेमें संयाति (जाता है) क्रिया दी, ऐसा
-क्रियाभेद भगवान्ने क्यों किया; लौकिक दृष्टिसे बेसमझीके कारण ऐसा दीखता है
-कि मनुष्य अपनी जगह रहता हुआ ही कपड़ोंको धारण करता है और देहान्तरकी
-प्राप्तिमें देहीको उन-उन देहोंमें जाना पड़ता है। इस लौकिक दृष्टिको लेकर
-ही भगवान्ने क्रियाभेद किया है।  
+इस श्लोकमें भगवान्ने **'यथा'** और **'तथा'** पद देकर कहा है कि जैसे मनुष्य पुराने कपड़ोंको छोड़कर नये कपड़े धारण कर लेता है, वैसे ही यह देही पुराने शरीरोंको छोड़कर नये शरीरोंमें चला जाता है। यहाँ एक शंका होती है। जैसे कुमार, युवा और वृद्ध अवस्थाएँ अपने-आप होती हैं, वैसे ही देहान्तरकी प्राप्ति अपने-आप होती है (2। 13) यहाँ तो **'यथा'** (जैसे) और **'तथा'** (वैसे) घट जाते हैं। परन्तु (इस श्लोकमें) पुराने कपड़ोंको छोड़नेमें और नये कपड़े धारण करनेमें तो मनुष्यकी स्वतन्त्रता है, पर पुराने शरीरोंको छोड़नेमें और नये शरीर धारण करनेमें देहीकी स्वतन्त्रता नहीं है। इसलिये यहाँ **'यथा'** और **'तथा'**कैसे घटेंगे; इसका समाधान है कि यहाँ भगवान्का तात्पर्य स्वतन्त्रता-परतन्त्रताकी बात कहनेमें नहीं हैं, प्रत्युत शरीरके वियोगसे होनेवाले शोकको मिटानेमें है। जैसे पुराने कपड़ोंको छोड़कर नये कपडे धारण करनेपर भी धारण करनेवाला (मनुष्य) वही रहता है, वैसे ही पुराने शरीरोंको छोड़कर नये शरीरोंमें चले जानेपर भी देही ज्यों-का-त्यों निर्लिप्तरूपसे रहता है; अतः शोक करनेकी कोई बात है ही नहीं। इस दृष्टिसे यह दृष्टान्त ठीक ही है।  
+दूसरी शंका यह होती है कि पुराने कपड़े छोड़नेमें और नये कपड़े धारण करनेमें तो सुख होता है, पर पुराने शरीर छोड़नेमें और नये शरीर धारण करनेमें दुःख होता है। अतः यहाँ **'यथा'** और **'तथा'** कैसे घटेंगे; इसका समाधान .यह है कि शरीरोंके मरनेका जो दुःख होता है, वह मरनेसे नहीं होता, प्रत्युत जीनेकी इच्छासे होता है। 'मैं जीता रहूँ'--ऐसी जीनेकी इच्छा भीतरमें रहती है और मरना पड़ता है तब दुःख होता है। तात्पर्य यह हुआ कि जब मनुष्य शरीरके साथ एकात्मता कर लेता है, तब वह शरीरके मरनेसे अपना मरना मान लेता है और दुःखी होता है। परन्तु जो शरीरके साथ अपनी एकात्मता नहीं मानता, उसको मरनेमें दुःख नहीं होता, प्रत्युत आनन्द होता है! जैसे, मनुष्य कपड़ोंके साथ अपनी एकात्मता नहीं मानता, तो कपड़ोंको बदलनेमें उसको दुःख नहीं होता। कारण कि वहाँ उसका यह विवेक स्पष्टतया जाग्रत् रहता है कि कपड़े अलग है और मैं अलग हूँ। परन्तु वही कपड़ोंका बदलना अगर छोटे बच्चेका किया जाय, तो वह पुराने कपड़े उतारनेमें और नये कपड़े धारण करनेमें भी रोता है। उसका यह दुःख केवल मूर्खतासे, नासमझीसे होता है। इस मूर्खताको मिटानेके लिये ही भगवान्ने यहाँ **'यथा'** और **'तथा'** पद देकर कपड़ोंका दृष्टान्त दिया है।  
+यहाँ भगवान्ने कपड़ोंके धारण करनेमें तो **'गृह्णाति'** (धारण करता है) क्रिया दी, पर शरीरोंके धारण करनेमें संयाति (जाता है) क्रिया दी, ऐसा क्रियाभेद भगवान्ने क्यों किया; लौकिक दृष्टिसे बेसमझीके कारण ऐसा दीखता है कि मनुष्य अपनी जगह रहता हुआ ही कपड़ोंको धारण करता है और देहान्तरकी प्राप्तिमें देहीको उन-उन देहोंमें जाना पड़ता है। इस लौकिक दृष्टिको लेकर ही भगवान्ने क्रियाभेद किया है।  
 **'विशेष बात'**  
   
-गीतामें **'येन सर्वमिदं ततम्'** (2। 17),**'नित्यः सर्वगतः
-स्थाणुः'** (2। 24) आदि पदोंसे देहीको सर्वत्र व्याप्त, नित्य, सर्वगत और
-स्थिर स्वभाववाला बताया तथा **'संयाति नवानि देही'** (2। 22) **'शरीरं
-यदवाप्नोति'**(15। 8) आदि पदोंसे देहीको दूसरे शरीरोंमें जानेकी बात कही
-गयी है। अतः जो सर्वगत है, सर्वत्र व्याप्त है, उसका जाना-आना कैसे;
-क्योंकि जो जिस देशमें न हो, उस देशमें चला जाय, तो इसको 'जाना' कहते हैं;
-और जो दूसरे देशमें है, वह इस देशमें आ जाय, तो इसको 'आना' कहते हैं।
-परन्तु देहीके विषयमें तो ये दोनों ही बातें नहीं घटतीं! इसका समाधान यह है
-कि जैसे किसीकी बाल्यावस्थासे युवावस्था हो जाती है तो वह कहता है कि 'मैं
-जवान हो गया हूँ'। परन्तु वास्तवमें वह स्वयं जवान नहीं हुआ है, प्रत्युत
-उसका शरीर जवान हुआ है। इसलिये बाल्यावस्थामें जो वह था, युवावस्थामें भी
-वह था ,युवावस्थामें भी वह वही है। परन्तु शरीरसे तादात्म्य माननेके कारण
-वह शरीरके परिवर्तनको अपनेमें आरोपित कर लेता है। ऐसे ही आना-जाना
-वास्तवमें शरीरका धर्म है, पर शरीरके साथ तादात्म्य होनेसे वह अपनेमें
-आना-जाना मान लेता है। अतः वास्तवमें देहीका कहीं भी आना-जाना नहीं होता
-केवल शरीरोंके तादात्म्यके कारण उसका आना-जाना प्रतीत होता है।  
+गीतामें **'येन सर्वमिदं ततम्'** (2। 17),**'नित्यः सर्वगतः स्थाणुः'** (2। 24) आदि पदोंसे देहीको सर्वत्र व्याप्त, नित्य, सर्वगत और स्थिर स्वभाववाला बताया तथा **'संयाति नवानि देही'** (2। 22) **'शरीरं यदवाप्नोति'**(15। 8) आदि पदोंसे देहीको दूसरे शरीरोंमें जानेकी बात कही गयी है। अतः जो सर्वगत है, सर्वत्र व्याप्त है, उसका जाना-आना कैसे; क्योंकि जो जिस देशमें न हो, उस देशमें चला जाय, तो इसको 'जाना' कहते हैं; और जो दूसरे देशमें है, वह इस देशमें आ जाय, तो इसको 'आना' कहते हैं। परन्तु देहीके विषयमें तो ये दोनों ही बातें नहीं घटतीं! इसका समाधान यह है कि जैसे किसीकी बाल्यावस्थासे युवावस्था हो जाती है तो वह कहता है कि 'मैं जवान हो गया हूँ'। परन्तु वास्तवमें वह स्वयं जवान नहीं हुआ है, प्रत्युत उसका शरीर जवान हुआ है। इसलिये बाल्यावस्थामें जो वह था, युवावस्थामें भी वह था ,युवावस्थामें भी वह वही है। परन्तु शरीरसे तादात्म्य माननेके कारण वह शरीरके परिवर्तनको अपनेमें आरोपित कर लेता है। ऐसे ही आना-जाना वास्तवमें शरीरका धर्म है, पर शरीरके साथ तादात्म्य होनेसे वह अपनेमें आना-जाना मान लेता है। अतः वास्तवमें देहीका कहीं भी आना-जाना नहीं होता केवल शरीरोंके तादात्म्यके कारण उसका आना-जाना प्रतीत होता है।  
   
-अब यह प्रश्न होता है कि अनादिकालसे जो जन्म-मरण चला आ रहा है, उसमें कारण
-क्या है; कर्मोंकी दृष्टिसे तो शुभाशुभ कर्मोंका फल भोगनेके लिये जन्म-मरण
-होता है, ज्ञानकी दृष्टिसे अज्ञानके कारण जन्म-मरण होता है और भक्तिकी
-दृष्टिसे भगवान्की विमुखताके कारण जन्म-मरण होता है। इन तीनोंमें भी मुख्य
-कारण है कि भगवान्ने जीवको जो स्वतन्त्रता दी है, उसका दुरुपयोग करनेसे ही
-जन्म-मरण हो रहा है। अब वह जन्म-मरण मिटे कैसे; मिली हुई स्वतन्त्रताका
-सदुपयोग करनेसे जन्म-मरण मिट जायगा। तात्पर्य है कि अपने स्वार्थके लिये
-कर्म करनेसे जन्म-मरण हुआ है; अतः अपने स्वार्थका त्याग करके दूसरोंके
-हितके लिये कर्म करनेसे जन्म-मरण मिट जायगा। अपनी जानकारीका अनादर करनेसे
-**(टिप्पणी प₀ 63)** जन्म-मरण हुआ है; अतः अपनी जानकारीका आदर करनेसे
-जन्म-मरण मिट जायगा। भगवान्से विमुख होनेसे जन्म-मरण हुआ है; अतः भगवान्के
-सम्मुख होनेसे जन्म-मरण मिट जायगा।  
+अब यह प्रश्न होता है कि अनादिकालसे जो जन्म-मरण चला आ रहा है, उसमें कारण क्या है; कर्मोंकी दृष्टिसे तो शुभाशुभ कर्मोंका फल भोगनेके लिये जन्म-मरण होता है, ज्ञानकी दृष्टिसे अज्ञानके कारण जन्म-मरण होता है और भक्तिकी दृष्टिसे भगवान्की विमुखताके कारण जन्म-मरण होता है। इन तीनोंमें भी मुख्य कारण है कि भगवान्ने जीवको जो स्वतन्त्रता दी है, उसका दुरुपयोग करनेसे ही जन्म-मरण हो रहा है। अब वह जन्म-मरण मिटे कैसे; मिली हुई स्वतन्त्रताका सदुपयोग करनेसे जन्म-मरण मिट जायगा। तात्पर्य है कि अपने स्वार्थके लिये कर्म करनेसे जन्म-मरण हुआ है; अतः अपने स्वार्थका त्याग करके दूसरोंके हितके लिये कर्म करनेसे जन्म-मरण मिट जायगा। अपनी जानकारीका अनादर करनेसे **(टिप्पणी प॰ 63)** जन्म-मरण हुआ है; अतः अपनी जानकारीका आदर करनेसे जन्म-मरण मिट जायगा। भगवान्से विमुख होनेसे जन्म-मरण हुआ है; अतः भगवान्के सम्मुख होनेसे जन्म-मरण मिट जायगा।  
   
-***सम्बन्ध--***पहले दृष्टान्तरूपसे शरीरीकी निर्विकारताका वर्णन करके अब
-आगेके तीन श्लोकोंमें उसीका प्रकारान्तरसे वर्णन करते हैं।
+***सम्बन्ध--***पहले दृष्टान्तरूपसे शरीरीकी निर्विकारताका वर्णन करके अब आगेके तीन श्लोकोंमें उसीका प्रकारान्तरसे वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।2.22।। गीता के प्राय उद्धृत किये जाने वाले अनेक प्रसिद्ध श्लोकों में
-यह एक श्लोक है जिसमें एक अत्यन्त व्यावहारिक दृष्टांत के द्वारा यह स्पष्ट
-किया गया है कि किस प्रकार जीवात्मा एक देह को छोड़कर अन्य देह के साथ
-तादात्म्य करके नई परिस्थितियों में नए अनुभव प्राप्त करता है। व्यास जी
-द्वारा प्रयुक्त यह दृष्टान्त अत्यन्त सुपरिचित है।  
-जैसे मनुष्य व्यावहारिक जीवन में भिन्नभिन्न अवसरों पर समयोचित वस्त्रों को
-धारण करता है वैसे ही जीवात्मा एक देह को त्यागकर अन्य प्रकार के अनुभव
-प्राप्त करने के लिये किसी अन्य देह को धारण करता है। कोई भी व्यक्ति
-रात्रिपरिधान (नाईट गाउन) पहने अपने कार्यालय नहीं जाता और न ही कार्यालय
-के वस्त्र पहनकर टेनिस खेलता है। वह अवसर और कार्य के अनुकूल वस्त्र पहनता
-है। यही बात मृत्यु के विषय में भी है।  
-यह दृष्टांत इतना सरल और बुद्धिग्राह्य है कि इसके द्वारा न केवल अर्जुन
-वरन् दीर्घ कालावधि के पश्चात भी गीता का कोई भी अध्येता या श्रोता देह
-त्याग के विषय को स्पष्ट रूप से समझ सकता है।  
-अनुपयोगी वस्त्रों को बदलना किसी के लिये भी पीड़ा की बात नहीं होती और
-विशेषकर जब पुराने वस्त्र त्यागकर नए वस्त्र धारण करने हों तब तो कष्ट का
-कोई कारण ही नहीं होता। इसी प्रकार जब जीव यह पाता है कि उसका वर्तमान शरीर
-उसके लिये अब कोई प्रयोजन नहीं रखता तब वह उस जीर्ण शरीर का त्याग कर देता
-है। शरीर के इस जीर्णत्व का निश्चय इसको धारण करने वाला ही कर सकता है
-क्योंकि जीर्णत्व का सम्बन्ध न धारणकर्त्ता की आयु से है और न उसकी शारीरिक
-अवस्था से है।  
-जीर्ण शब्द के तात्पर्य को न समझकर अनेक आलोचक इस श्लोक का विरोध करते हैं।
-उनकी मुख्य युक्ति यह है कि जगत् में अनेक बालक और युवक मरते देखे जाते हैं
-जिनका शरीर जीर्ण नहीं था। शारीरिक दृष्टि से यह कथन सही होने पर भी जीव की
-विकास की दृष्टि से देखें तो यदि जीव के लिये वह शरीर अनुपयोगी हुआ तो उस
-शरीर को जीर्ण ही माना जायेगा। कोई धनी व्यक्ति प्रतिवर्ष अपना भवन या वाहन
-बदलना चाहता है और हर बार उसे कोई न कोई क्रय करने वाला भी मिल जाता है। उस
-धनी व्यक्ति की दृष्टि से वह भवन या वाहन पुराना या अनुपयोगी हो चुका है
-परन्तु ग्राहक की दृष्टि से वही घर नये के समान उपयोगी है। इसी प्रकार शरीर
-जीर्ण हुआ या नहीं इसका निश्चय उसको धारण करने वाला जीव ही कर सकता है।  
-यह श्लोक पुनर्जन्म के सिद्धान्त को दृढ़ करता है जिसकी विवेचना हम 12वें
-श्लोक में पहले ही कर चुके हैं।  
-इस दृष्टांत के द्वारा अर्जुन को यह बात निश्चय ही समझ में आ गयी होगी कि
-मृत्यु केवल उन्हीं को भयभीत करती है जिन्हें उसका ज्ञान नहीं होता है।
-परन्तु मृत्यु के रहस्य एवं संकेतार्थ को समझने वाले व्यक्ति को कोई पीड़ा
-या शोक नहीं होता जैसे वस्त्र बदलने से शरीर को कोई कष्ट नहीं होता और न ही
-एक वस्त्र के त्याग के बाद हम सदैव विवस्त्र अवस्था में ही रहते हैं। इसी
-प्रकार विकास की दृष्टि से जीव का भी देह का त्याग होता है और वह नये
-अनुभवों की प्राप्ति के लिये उपयुक्त नवीन देह को धारण करता है। उसमें कोई
-कष्ट नहीं है। यह विकास और परिवर्तन जीव के लिये है न कि चैतन्य स्वरूप
-आत्मा के लिये। आत्मा सदा परिपूर्ण है उसे विकास की आवश्यकता नहीं।  
+॥2.22॥ गीता के प्राय उद्धृत किये जाने वाले अनेक प्रसिद्ध श्लोकों में यह एक श्लोक है जिसमें एक अत्यन्त व्यावहारिक दृष्टांत के द्वारा यह स्पष्ट किया गया है कि किस प्रकार जीवात्मा एक देह को छोड़कर अन्य देह के साथ तादात्म्य करके नई परिस्थितियों में नए अनुभव प्राप्त करता है। व्यास जी द्वारा प्रयुक्त यह दृष्टान्त अत्यन्त सुपरिचित है।  
+जैसे मनुष्य व्यावहारिक जीवन में भिन्नभिन्न अवसरों पर समयोचित वस्त्रों को धारण करता है वैसे ही जीवात्मा एक देह को त्यागकर अन्य प्रकार के अनुभव प्राप्त करने के लिये किसी अन्य देह को धारण करता है। कोई भी व्यक्ति रात्रिपरिधान (नाईट गाउन) पहने अपने कार्यालय नहीं जाता और न ही कार्यालय के वस्त्र पहनकर टेनिस खेलता है। वह अवसर और कार्य के अनुकूल वस्त्र पहनता है। यही बात मृत्यु के विषय में भी है।  
+यह दृष्टांत इतना सरल और बुद्धिग्राह्य है कि इसके द्वारा न केवल अर्जुन वरन् दीर्घ कालावधि के पश्चात भी गीता का कोई भी अध्येता या श्रोता देह त्याग के विषय को स्पष्ट रूप से समझ सकता है।  
+अनुपयोगी वस्त्रों को बदलना किसी के लिये भी पीड़ा की बात नहीं होती और विशेषकर जब पुराने वस्त्र त्यागकर नए वस्त्र धारण करने हों तब तो कष्ट का कोई कारण ही नहीं होता। इसी प्रकार जब जीव यह पाता है कि उसका वर्तमान शरीर उसके लिये अब कोई प्रयोजन नहीं रखता तब वह उस जीर्ण शरीर का त्याग कर देता है। शरीर के इस जीर्णत्व का निश्चय इसको धारण करने वाला ही कर सकता है क्योंकि जीर्णत्व का सम्बन्ध न धारणकर्त्ता की आयु से है और न उसकी शारीरिक अवस्था से है।  
+जीर्ण शब्द के तात्पर्य को न समझकर अनेक आलोचक इस श्लोक का विरोध करते हैं। उनकी मुख्य युक्ति यह है कि जगत् में अनेक बालक और युवक मरते देखे जाते हैं जिनका शरीर जीर्ण नहीं था। शारीरिक दृष्टि से यह कथन सही होने पर भी जीव की विकास की दृष्टि से देखें तो यदि जीव के लिये वह शरीर अनुपयोगी हुआ तो उस शरीर को जीर्ण ही माना जायेगा। कोई धनी व्यक्ति प्रतिवर्ष अपना भवन या वाहन बदलना चाहता है और हर बार उसे कोई न कोई क्रय करने वाला भी मिल जाता है। उस धनी व्यक्ति की दृष्टि से वह भवन या वाहन पुराना या अनुपयोगी हो चुका है परन्तु ग्राहक की दृष्टि से वही घर नये के समान उपयोगी है। इसी प्रकार शरीर जीर्ण हुआ या नहीं इसका निश्चय उसको धारण करने वाला जीव ही कर सकता है।  
+यह श्लोक पुनर्जन्म के सिद्धान्त को दृढ़ करता है जिसकी विवेचना हम 12वें श्लोक में पहले ही कर चुके हैं।  
+इस दृष्टांत के द्वारा अर्जुन को यह बात निश्चय ही समझ में आ गयी होगी कि मृत्यु केवल उन्हीं को भयभीत करती है जिन्हें उसका ज्ञान नहीं होता है। परन्तु मृत्यु के रहस्य एवं संकेतार्थ को समझने वाले व्यक्ति को कोई पीड़ा या शोक नहीं होता जैसे वस्त्र बदलने से शरीर को कोई कष्ट नहीं होता और न ही एक वस्त्र के त्याग के बाद हम सदैव विवस्त्र अवस्था में ही रहते हैं। इसी प्रकार विकास की दृष्टि से जीव का भी देह का त्याग होता है और वह नये अनुभवों की प्राप्ति के लिये उपयुक्त नवीन देह को धारण करता है। उसमें कोई कष्ट नहीं है। यह विकास और परिवर्तन जीव के लिये है न कि चैतन्य स्वरूप आत्मा के लिये। आत्मा सदा परिपूर्ण है उसे विकास की आवश्यकता नहीं।  
 आत्मा अविकारी अपरिवर्तनशील क्यों है भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।2.22।। जैसे मनुष्य जीर्ण वस्त्रों को त्यागकर दूसरे नये वस्त्रों को
-धारण करता है, वैसे ही देही जीवात्मा पुराने शरीरों को त्याग कर दूसरे नए
-शरीरों को प्राप्त होता है।।
+॥2.22॥ जैसे मनुष्य जीर्ण वस्त्रों को त्यागकर दूसरे नये वस्त्रों को धारण करता है, वैसे ही देही जीवात्मा पुराने शरीरों को त्याग कर दूसरे नए शरीरों को प्राप्त होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जैसे मनुष्य पुराने वस्त्रोंको त्यागकर दूसरे नये वस्त्रोंको ग्रहण करता है, वैसे ही जीवात्मा पुराने शरीरोंको त्यागकर दूसरे नये शरीरोंको प्राप्त होता है[१]॥२२॥  
+सम्बन्ध—आत्माका स्वरूप दुर्विज्ञेय होनेके कारण पुनः तीन श्लोकोंद्वारा प्रकारान्तरसे उसकी नित्यता, निराकारता और निर्विकारताका प्रतिपादन करते हुए उसके विनाशकी आशंकासे शोक करना अनुचित सिद्ध करते हैं—
+
+[१]:वास्तवमें अचल और अक्रिय होनेके कारण आत्माका किसी भी हालतमें गमनागमन नहीं होता; पर जैसे घड़ेको एक मकानसे दूसरे मकानमें ले जानेके समय उसके भीतरके आकाशका अर्थात् घटाकाशका भी घटके सम्बन्धसे गमनागमन-सा प्रतीत होता है, वैसे ही सूक्ष्म शरीरका गमनागमन होनेसे उसके सम्बन्धसे आत्मामें भी गमनागमनकी प्रतीति होती है। अतएव लोगोंको समझानेके लिये आत्मामें गमनागमनकी औपचारिक कल्पना की जाती है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥2.22॥ जैसे कोई व्यक्ती पुराने कपड़े उतार कर नऐ कपड़े पहनता है, वैसे ही शरीर धारण की हुई आत्मा पुराना शरीर त्याग कर नया शरीर प्राप्त करती है ॥
 </details>
 </details>
 

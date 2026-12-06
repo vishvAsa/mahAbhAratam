@@ -19,7 +19,7 @@ title = "06 तत्र सत्त्वम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/06_tatra_sattvam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 तत्र सत्त्वं निर्मलत्वात्प्रकाशकमनामयम्।  
 सुखसङ्गेन बध्नाति ज्ञानसङ्गेन चानघ॥14.6॥
@@ -39,6 +39,7 @@ title = "06 तत्र सत्त्वम्"
 प्रकाश-सुख-जननैकान्त-स्वभावतया प्रकाश-सुख-हेतु-भूतम् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 14.6 Of 'these', i.e., of Sattva, Rajas and Tamas, the characteristic nature of the Sattva is this: it illuminates on account of its being pure. What is called purity is to be bereft of alities which veil light and happiness. Because its nature is solely the generation of light and happiness, it constitutes the cause of light and happiness.
@@ -62,6 +63,7 @@ title = "06 तत्र सत्त्वम्"
 **अनामयम्** आमयाख्य-कार्यं न विद्यते इत्य् अनामयम्; अरोगता-हेतुर् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Light' or illumination is enlightenment about a thing as it is. It is 'not morbid,' i.e., an effect called morbidity (disease) does not exist in its presence. The meaning is, that Sattva is the cause of health.
@@ -82,6 +84,7 @@ title = "06 तत्र सत्त्वम्"
 पुरुषस्य सुख-सङ्गं ज्ञान-सङ्गं च जनयतीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Guna, called Sattva, however, binds the self by attachment to happiness and knowledge. The meaning is that it causes attachment to happiness and knowledge.
@@ -102,6 +105,7 @@ The Guna, called Sattva, however, binds the self by attachment to happiness and 
 ज्ञान-सुख-जननं पुनर् अपि तयोः सङ्ग-जननं च सत्त्वम् इत्य् उक्तं भवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 When attachment to knowledge and happiness is born, one engages oneself in secular and Vedic means for securing them. Conseently, one is born in such bodies which constitute the means for realising such fruits. Hence the Sattva binds the self through attachment to happiness and knowledge. What is said is this: Sattva generates knowledge and happiness; again it generates attachment to them.
@@ -125,6 +129,16 @@ When attachment to knowledge and happiness is born, one engages oneself in secul
 <details><summary>Govindacharya</summary>
 
 'Of them, O Sinless! Satvam, luminous and painless from (its) purity, links (souls) to blessedness and wisdom.'
+
+The characteristic nature amid Satvam, amid the three qualities of Satvam, Rajas and Tamas is thus:
+
+Being pure or lucid, it is bright. Purity or clearness is that which is the negation of obscuration; or brightness and happiness. As only brightness and gladness result from Satvam, it is said to be their cause.
+
+Prakāśa=luminosity, means true enlightenment, or exact knowledge of things accruing.
+
+Anāmayam=That in which inhere not causes for producing pain (sickness) etc., and therefore Satvam is the cause of health.
+
+This Satva-quality produces in the embodied creature a predisposition for happiness and knowledge. And when such leanings for happiness and knowledge arise, then one embarks on such worldly and spiritual pursuits as conform with his leanings. Thence he is propelled to be born in such wombs (i.e., made to be born in such bodies as are favourably fitted for the enjoyment of the fruits of his (sātvik-) labours. So born, his inclinations fostered by satva again tend towards happiness and knowledge. Happiness and knowledge do thus result which in turn produce a desire for more of them.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -551,6 +565,13 @@ How to increase satva without getting bound is going to be tod later – नि�
 
 these gunas bind one is being told.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O sinless Arjuna! Of these three GuNa-s, Saththva is Pure, without any kind of impurity, is illuminating. It is free from all kinds of morbidity (will not cause disease). Still, the Saththva GuNa binds the Soul with attachment to pleasure and knowledge.
+
+(Purity means 100 % pure and must be with NO contamination of any kind of impurity from Rajas and Thamas. Illuminating means enlightening about things as they are. Morbidity means any kind of unhealthiness – ill-health, does not exist. Attachment to Happiness and Knowledge means, attachment to such Vedhic Knowledge of Karma-Kaanda, that leads a person to more and more material Happiness and sense-gratification, which certainly leads to repeated cycles of Births-&-Deaths. One such example of attachment to Knowledge is - Sage Bharadhwaaja, who prayed repeatedly, for multiple extensions of life, so that he can learn all the Vedha-s completely).
+</details>
 </details>
 
 </div>
@@ -560,174 +581,218 @@ these gunas bind one is being told.
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥14.6॥ --,**निर्मलत्वात्** स्फटिक-मणिर् इव **प्रकाशकम् अनामयं** निरुपद्रवं **सत्त्वं** तन्निबध्नाति।  
-कथम् **सुख-सङ्गेन** सुखी अहम् इति विषय-भूतस्य सुखस्य विषयिणि आत्मनि संश्लेषापादनं मृषैव सुखे सञ्जनम् इति।  
-सैषा अविद्या।  
-न हि विषय-धर्मः विषयिणः भवति।  
-इच्छादि च धृत्य्-अन्तं क्षेत्रस्यैव विषयस्य धर्मः इति उक्तं भगवता।  
-अतः अविद्ययैव स्वकीय-धर्म-भूतया विषय-विषय्यविवेक-लक्षणया अस्वात्म-भूते सुखे सञ्जयति इव; आसक्तम् इव करोति; असङ्गं सक्तम् इव करोति; असुखिनं सुखिनम् इव।  
-तथा **ज्ञान-सङ्गेन च;** ज्ञानम् इति सुख-साहचर्यात् क्षेत्रस्यैव विषयस्य अन्तःकरणस्य धर्मः; न आत्मनः  
-आत्म-धर्मत्वे सङ्गानुपपत्तेः; बन्धानुपपत्तेश् च।  
-सुखे इव ज्ञानादौ सङ्गः मन्तव्यः।  
-हे **अनघ** अव्यसन॥
-</details>
+॥14.6॥ --,**निर्मलत्वात्** स्फटिक-मणिर् इव **प्रकाशकम् अनामयं** निरुपद्रवं **सत्त्वं** तन्निबध्नाति।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.6॥ --,**निर्मलत्वात्** स्फटिकमणिरिव **प्रकाशकम् अनामयं** निरुपद्रवं **सत्त्वं** तन्निबध्नाति। कथम् **सुखसङ्गेन** सुखी अहम् इति विषयभूतस्य सुखस्य विषयिणि आत्मनि संश्लेषापादनं मृषैव सुखे सञ्जनम् इति। सैषा अविद्या। न हि विषयधर्मः विषयिणः भवति। इच्छादि च धृत्यन्तं क्षेत्रस्यैव विषयस्य धर्मः इति उक्तं भगवता। अतः अविद्ययैव स्वकीयधर्मभूतया विषयविषय्यविवेकलक्षणया अस्वात्मभूते सुखे सञ्जयति इव; आसक्तमिव करोति; असङ्गं सक्तमिव करोति; असुखिनं सुखिनमिव। तथा **ज्ञानसङ्गेन च;** ज्ञानमिति सुखसाहचर्यात् क्षेत्रस्यैव विषयस्य अन्तःकरणस्य धर्मः; न आत्मनः आत्मधर्मत्वे सङ्गानुपपत्तेः; बन्धानुपपत्तेश्च। सुखे इव ज्ञानादौ सङ्गः मन्तव्यः। हे **अनघ** अव्यसन॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.6 Tatra, among them, among sattva etc.;-the characteristics of sattva
-itself is being stated first-sattva, nirmalatvat, being pure like a
-crystal stone;is prakasakam, an illuminator; and anamayam, harmless.
-Anagha, O sinless one; badhnati, it binds. How; Sukhasangena, through
-attachment to happiness. Bringing about the association of happiness,
-which is the object, with the Self, which is the subject, in the form of
-the idea, 'I am happy', is certainly an unreal contact with happiness.
-This as such is nescience, for the ality of an object cannot belong to a
-subject. And it has been said by the Lord that all the alities, from
-'desire' to 'fortitude' (see 13.6), are, indeed, of the field, which is
-the object. Therefore, it is certainly through nescience, which is an
-attribute \[In reality, though nescience has no connection with the
-Self, yet, since there is none other with which it can become associated
-and since it has no independence, therefore the Commentator imagines it
-as an attribute of the Self.\] of the Self and has the characteristics
-of non-discrimination between object and subject, that sattva apparently
-brings about the association with happiness, which is not the Self. It
-makes (the Self) attached, as it were; \[Here Ast. adds 'asangam saktam
-iva, (makes) the Unattached attached, as it were'.-Tr.\] makes one not
-possessed of happiness as though possessed of it! Similarly, it binds
-also jnana-sangena, through attachment to knowledge. \[Jnana, derived in
-the sense of 'that through which one knows,' means an instrument of
-knowledge, and not Consciousness. (S.: Knowledge arising from the study
-of the import of various scriptures; or, jnanam, means the scriptures,
-through which the supreme God is known and which leads to devotional
-practices, but not to steadfastness in (the absolute) Brahman.\] Because
-of its concomitance with happiness, knowledge here is an attribute of
-the internal organ, the field, but not of the Self. Were it an attribute
-\[If knowledge were a natural attribute of the Self, then there can be
-no estion of the latter again becoming bound through association with
-the former.\] of the Self, there could be no contact (between it and the
-Self), and 'bondage' would become illogical. Association with knowledge
-etc. should be understood in the same sense as with happiness.
+14.6 Tatra, among them, among sattva etc.;-the characteristics of sattva itself is being stated first-sattva, nirmalatvat, being pure like a crystal stone;is prakasakam, an illuminator; and anamayam, harmless. Anagha, O sinless one; badhnati, it binds.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.6॥ उन सत्त्व आदि तीन गुणोंमेंसे पहले; सत्त्वगुणका लक्षण बतलाया जाता
-है -- सत्त्वगुण स्फटिकमणिकी भाँति निर्मल होनेके कारण; प्रकाशशील और
-उपद्रवरहित है ( तो भी ) वह बाँधता है। कैसे बाँधता है सुखकी आसक्तिसे।
-(वास्तवमें ) विषयरूप सुखका विषयी आत्माके साथ मैं सुखी हूँ इस प्रकार
-सम्बन्ध जो़ड़ देना यह आत्माको मिथ्या ही सुखमें नियुक्त कर देना है। यही
-अविद्या है। क्योंकि विषयके धर्म विषयीके ( कभी ) नहीं होते और इच्छासे
-लेकर धृतिपर्यन्त सब धर्म विषयरूप क्षेत्रके ही हैं -- ऐसा भगवान्ने कहा
-है। सुतरां यह सिद्ध हुआ कि जो आरोपितभावसे आत्माकी स्वकीय धर्मरूपा हो रही
-है और विषयविषयीका अज्ञान ही जिसका स्वरूप है; ऐसी अविद्याद्वारा ही
-सत्त्वगुण अनात्मस्वरूप सुखमें ( आत्माको ) मानो,नियुक्त -- आसक्त कर देता
-है; यानी जो ( वास्तवमें ) सुखके सम्बन्धसे रहित है; उसे सुखीसा कर देता
-है। इसी प्रकार ( यह सत्त्वगुण उसे ) ज्ञानके सङ्गसे भी ( बाँधता है )।
-ज्ञान भी सुखका साथी होनेके कारण; क्षेत्र अर्थात् अन्तःकरणका ही धर्म है;
-आत्माका नहीं -- क्योंकि आत्माका धर्म मान लेनेपर उसमें आसक्त होना और उसका
-बाँधना नहीं बन सकता। इसलिये हे निष्पाप अर्थात् व्यसनदोष -- रहित अर्जुन
-सुखकी भाँति ही ज्ञान आदिके सङ्ग को भी ( बन्धन करनेवाला ) समझना चाहिये।
+॥14.6॥ उन सत्त्व आदि तीन गुणोंमेंसे पहले; सत्त्वगुणका लक्षण बतलाया जाता है -- सत्त्वगुण स्फटिकमणिकी भाँति निर्मल होनेके कारण; प्रकाशशील और उपद्रवरहित है ( तो भी ) वह बाँधता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.6॥ किंलक्षणो गुणः केन बध्नातीत्यपेक्षायामाह -- **तत्रेति।**
-निर्धारणार्थतया सप्तमीं व्याचष्टे -- **तत्र सत्त्वादीनामिति।**
-पुनस्तत्रेत्यनुवादमात्रं; निर्मलत्वं स्वच्छत्वमावरणवारणक्षमत्वं;
-तस्मात्प्रकाशकं; चैतन्याभिव्यञ्जकं; निरुपद्रवमिति निर्मलं
-सत्सुखस्याभिव्यञ्जकमित्यर्थः। केन द्वारेण तदात्मानं निबध्नातीति पृच्छति
--- **कथमिति।** सुखसङ्गेन बध्नातीत्युत्तरं तदेव विवृणोति --
-**सुख्यहमित्यादिना।** मुख्यसुखस्याभिव्यञ्जकसत्त्वपरिणामोऽत्र विषयसंभूतं
-सुखमुच्यते -- संश्लेषापादनमेव विशदयति -- **मृषैवेति।** किमिति मृषैवेति
-विशेषणं सङ्गस्य वस्तुत्वसंभवादित्याशङ्क्याह -- **सैषेति।** नन्विच्छा
-सङ्गोऽभिनिवेशश्चेत्येकोऽर्थस्तत्रेच्छादेरात्मधर्मत्वात्किमविद्ययेत्याशङ्क्य
-मनोधर्मत्वादिच्छादेर्नात्मधर्मतेत्याह -- **नहीति।**
-इच्छादेरनात्मधर्मत्वे किं प्रमाणमित्याशङ्क्याह -- **इच्छादि चेति।**
-तस्यात्मधर्मत्वासंभवे फलितमाह -- **अत इति।** संजयतीव सत्त्वमिति शेषः।
-इवकारप्रयोगे हेतुमाह -- **अविद्ययेति।** तस्या वस्तुतो नात्मसंबन्धस्तथापि
-संबन्ध्यन्तराभावादस्वातन्त्र्याच्चात्मधर्मत्वमापाद्य दृष्टत्वमाचष्टे --
-**स्वकीयेति।** वृत्तिमदन्तःकरणस्य विषयत्वादात्मनः साधकत्वेन
-तद्विषयत्वेऽपि तदविवेकरूपाविद्येति तत्स्वरूपमाह -- **विषयेति।**
-यथोक्ताविद्यामाहात्म्यमिदं यदस्वरूपेऽतद्धर्मे च सक्तिसंपादनमित्याह --
-**अस्वेति।** तदेव स्फुटयति -- **सक्तमिवेति।** प्रकारान्तरेण सत्त्वस्य
-निबन्धनत्वमाह -- **तथेति।** ज्ञायतेऽनेनेति सत्त्वपरिणामो ज्ञानं तेन
-ज्ञान्यहमिति विपरीताभिमानेन सत्त्वमात्मानं निबध्नातीत्याह --
-**ज्ञानमित्यादिना।** विपक्षे दोषमाह -- **आत्मेति।** स्वाभाविकत्वेन
-प्राप्तत्वात्तत्र स्वतः संयोगात्तद्द्वारा बन्धे च
-तन्निवृत्त्यनुपपत्तेर्नात्मधर्मत्वमित्यर्थः। ज्ञानैश्वर्यादावपि
-क्षेत्रधर्मे सङ्गस्य पूर्ववदाविद्यकत्वं सूचयति -- **सुख इवेति।**
+॥14.6॥ किंलक्षणो गुणः केन बध्नातीत्यपेक्षायामाह -- **तत्रेति।** निर्धारणार्थतया सप्तमीं व्याचष्टे -- **तत्र सत्त्वादीनामिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सत्तुवगुणम् स्पडिगमणिबोल् निर्मलमाय् इरुप्पदाल् प्र कासम् सॆय्वदायुम्, उबत्तिरवम् (तॊन्दरवु) अऱ्ऱदायुम् इरुक् कुम् अदु (आत्मावै) पन्दप्पडुत्तुगिऱदु।
+
+</details>
+
+</details>
+
+  
+कथम् **सुख-सङ्गेन** सुखी अहम् इति विषय-भूतस्य सुखस्य विषयिणि आत्मनि संश्लेषापादनं मृषैव सुखे सञ्जनम् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How; Sukhasangena, through attachment to happiness. Bringing about the association of happiness, which is the object, with the Self, which is the subject, in the form of the idea, 'I am happy', is certainly an unreal contact with happiness.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कैसे बाँधता है सुखकी आसक्तिसे। (वास्तवमें ) विषयरूप सुखका विषयी आत्माके साथ मैं सुखी हूँ इस प्रकार सम्बन्ध जो़ड़ देना यह आत्माको मिथ्या ही सुखमें नियुक्त कर देना है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पुनस्तत्रेत्यनुवादमात्रं; निर्मलत्वं स्वच्छत्वमावरणवारणक्षमत्वं; तस्मात्प्रकाशकं; चैतन्याभिव्यञ्जकं; निरुपद्रवमिति निर्मलं सत्सुखस्याभिव्यञ्जकमित्यर्थः। केन द्वारेण तदात्मानं निबध्नातीति पृच्छति -- **कथमिति।** सुखसङ्गेन बध्नातीत्युत्तरं तदेव विवृणोति -- **सुख्यहमित्यादिना।** मुख्यसुखस्याभिव्यञ्जकसत्त्वपरिणामोऽत्र विषयसंभूतं सुखमुच्यते -- संश्लेषापादनमेव विशदयति -- **मृषैवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु ऎऩिल् सुगम् एऱ्पडुम्बॊऴुदु नाऩ् सुगियायिरुक्किऱेऩ् ऎऩ्ऱु विषय सुगत्तै विषयी आगिय आत्माविडत्तिल् सम्बन्दप्पडुत्ति सुगत्तिल् पऱ्ऱु अडैदल् मित्यैये। अदु इन्द अवित्यै।
+
+</details>
+
+</details>
+
+  
+सैषा अविद्या।   
+न हि विषय-धर्मः विषयिणः भवति।   
+इच्छादि च धृत्य्-अन्तं क्षेत्रस्यैव विषयस्य धर्मः इति उक्तं भगवता।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This as such is nescience, for the ality of an object cannot belong to a subject. And it has been said by the Lord that all the alities, from 'desire' to 'fortitude' (see 13.6), are, indeed, of the field, which is the object.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यही अविद्या है। क्योंकि विषयके धर्म विषयीके ( कभी ) नहीं होते और इच्छासे लेकर धृतिपर्यन्त सब धर्म विषयरूप क्षेत्रके ही हैं -- ऐसा भगवान्ने कहा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किमिति मृषैवेति विशेषणं सङ्गस्य वस्तुत्वसंभवादित्याशङ्क्याह -- **सैषेति।** नन्विच्छा सङ्गोऽभिनिवेशश्चेत्येकोऽर्थस्तत्रेच्छादेरात्मधर्मत्वात्किमविद्ययेत्याशङ्क्य मनोधर्मत्वादिच्छादेर्नात्मधर्मतेत्याह -- **नहीति।** इच्छादेरनात्मधर्मत्वे किं प्रमाणमित्याशङ्क्याह -- **इच्छादि चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विषय तर्ममाऩदु विषयीऩिडत्तिल् एऱ्पडादु। इच्चै मुदल् त्रुदिवरैयिलुम् विषयमागिय क्षेत्तिरऩुडैयदे इन्द तर्मम् ऎऩ्ऱु पगवाऩाल् कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+अतः अविद्ययैव स्वकीय-धर्म-भूतया विषय-विषय्यविवेक-लक्षणया अस्वात्म-भूते सुखे सञ्जयति इव; आसक्तम् इव करोति; असङ्गं सक्तम् इव करोति; असुखिनं सुखिनम् इव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, it is certainly through nescience, which is an attribute \[In reality, though nescience has no connection with the Self, yet, since there is none other with which it can become associated and since it has no independence, therefore the Commentator imagines it as an attribute of the Self.\] of the Self and has the characteristics of non-discrimination between object and subject, that sattva apparently brings about the association with happiness, which is not the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां यह सिद्ध हुआ कि जो आरोपितभावसे आत्माकी स्वकीय धर्मरूपा हो रही है और विषयविषयीका अज्ञान ही जिसका स्वरूप है; ऐसी अविद्याद्वारा ही सत्त्वगुण अनात्मस्वरूप सुखमें ( आत्माको ) मानो,नियुक्त -- आसक्त कर देता है; यानी जो ( वास्तवमें ) सुखके सम्बन्धसे रहित है; उसे सुखीसा कर देता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्यात्मधर्मत्वासंभवे फलितमाह -- **अत इति।** संजयतीव सत्त्वमिति शेषः। इवकारप्रयोगे हेतुमाह -- **अविद्ययेति।** तस्या वस्तुतो नात्मसंबन्धस्तथापि संबन्ध्यन्तराभावादस्वातन्त्र्याच्चात्मधर्मत्वमापाद्य दृष्टत्वमाचष्टे -- **स्वकीयेति।** वृत्तिमदन्तःकरणस्य विषयत्वादात्मनः साधकत्वेन तद्विषयत्वेऽपि तदविवेकरूपाविद्येति तत्स्वरूपमाह -- **विषयेति।** यथोक्ताविद्यामाहात्म्यमिदं यदस्वरूपेऽतद्धर्मे च सक्तिसंपादनमित्याह -- **अस्वेति।** तदेव स्फुटयति -- **सक्तमिवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् तऩ्ऩुडैय तर्मत्तैप् पोऩ्ऱदाय् (आत्मा विऩ् तर्मत्तैप् पोऩ्ऱदाय् विषयम्, विषयी इवैगळैप् पगुत्तऱियुम् तऩ्मै (विवेगम्) अऱ्ऱदाऩ अवित्यैयिऩाल् अनात्मरूबमाऩ सुगत्तिल् (आत्मावै) पऱ्ऱच् चॆय्गिऱदु पोल् इरुक्किऱदु। सुगम् अल्लाददिल् सुगम् इरुप्पदु पोल् सॆय्गिऱदु। अव्वाऱे(विषय) ञाऩत्तिलुम् पन्दत्तैच् चॆय्गिऱदु।
+
+</details>
+
+</details>
+
+  
+तथा **ज्ञान-सङ्गेन च;** ज्ञानम् इति सुख-साहचर्यात् क्षेत्रस्यैव विषयस्य अन्तःकरणस्य धर्मः; न आत्मनः  
+आत्म-धर्मत्वे सङ्गानुपपत्तेः; बन्धानुपपत्तेश् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It makes (the Self) attached, as it were; \[Here Ast. adds 'asangam saktam iva, (makes) the Unattached attached, as it were'.-Tr.\] makes one not possessed of happiness as though possessed of it! Similarly, it binds also jnana-sangena, through attachment to knowledge. \[Jnana, derived in the sense of 'that through which one knows,' means an instrument of knowledge, and not Consciousness. (S.: Knowledge arising from the study of the import of various scriptures; or, jnanam, means the scriptures, through which the supreme God is known and which leads to devotional practices, but not to steadfastness in (the absolute) Brahman.\] Because of its concomitance with happiness, knowledge here is an attribute of the internal organ, the field, but not of the Self. Were it an attribute \[If knowledge were a natural attribute of the Self, then there can be no estion of the latter again becoming bound through association with the former.\] of the Self, there could be no contact (between it and the Self), and 'bondage' would become illogical. Association with knowledge etc. should be understood in the same sense as with happiness.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसी प्रकार ( यह सत्त्वगुण उसे ) ज्ञानके सङ्गसे भी ( बाँधता है )। ज्ञान भी सुखका साथी होनेके कारण; क्षेत्र अर्थात् अन्तःकरणका ही धर्म है; आत्माका नहीं -- क्योंकि आत्माका धर्म मान लेनेपर उसमें आसक्त होना और उसका बाँधना नहीं बन सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रकारान्तरेण सत्त्वस्य निबन्धनत्वमाह -- **तथेति।** ज्ञायतेऽनेनेति सत्त्वपरिणामो ज्ञानं तेन ज्ञान्यहमिति विपरीताभिमानेन सत्त्वमात्मानं निबध्नातीत्याह -- **ज्ञानमित्यादिना।** विपक्षे दोषमाह -- **आत्मेति।** स्वाभाविकत्वेन प्राप्तत्वात्तत्र स्वतः संयोगात्तद्द्वारा बन्धे च तन्निवृत्त्यनुपपत्तेर्नात्मधर्मत्वमित्यर्थः। ज्ञानैश्वर्यादावपि क्षेत्रधर्मे सङ्गस्य पूर्ववदाविद्यकत्वं सूचयति -- **सुख इवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩमाऩदु सुगत्तुडऩ् सेर्न्दे इरुप्पदाल् क्षेत्तिरत्तिऩुडैय अन्दक्करण तर्ममेयागुम्। आत्माविऩ् तर्ममल्ल। आत्माविऱ्कु तर्मत्तऩ्मैयै इरुप्पदागक् कॊण्डु अदिल् पऱ्ऱुम्, पन्दमुम् इरुप्पदागक् कूऱुवदु पॊरुन्दादु। हे! कुऱ्ऱ मऱ्ऱवऩे! सुगत्तिल् उळ्ळदु पोल् ञाऩ मुदलियवैगळिलुम् पऱ्ऱु इरुक्किऱदु ऎऩ्बदै अऱिन्दु कॊळ्ळवेण्डुम्।
+
+</details>
+
+</details>
+
+  
+सुखे इव ज्ञानादौ सङ्गः मन्तव्यः।   
+हे **अनघ** अव्यसन॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये हे निष्पाप अर्थात् व्यसनदोष -- रहित अर्जुन सुखकी भाँति ही ज्ञान आदिके सङ्ग को भी ( बन्धन करनेवाला ) समझना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 पापादिदोषहीनस्यैवात्र शास्त्रेऽधिकार इति द्योतयति -- **अनघेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥14.6॥ तत्र कः केन सङ्गेन बध्नातीत्युच्यते -- **तत्रेति।** तत्र तेषु
-गुणेषु सत्त्वं निर्मलत्वाद् दुःख-मोहाख्यमल-राहित्यात् प्रकाशकं
-आलोक-वत् सर्वार्थावद्योतकम्।  
+॥14.6॥ तत्र कः केन सङ्गेन बध्नातीत्युच्यते -- **तत्रेति।** तत्र तेषु गुणेषु सत्त्वं निर्मलत्वाद् दुःख-मोहाख्यमल-राहित्यात् प्रकाशकं आलोक-वत् सर्वार्थावद्योतकम्।  
 यतो ऽनामयं रजस्-तमोभ्यामनभिभूतम्।  
-तत्-सुख-सङ्गेन
-ज्ञान-सङ्गेन च नरं अविद्यया तिरोहित-स्वरूप-ज्ञानानन्दं अहं सुखी अहं
-ज्ञानीत्य् अभिमानेन अन्तःकरण-वृत्ति-धर्मयोः सुख-ज्ञानयोरात्मनि आरोपेण बध्नाति।
-हे अनघ अव्यसनिन्।
+तत्-सुख-सङ्गेन ज्ञान-सङ्गेन च नरं अविद्यया तिरोहित-स्वरूप-ज्ञानानन्दं अहं सुखी अहं ज्ञानीत्य् अभिमानेन अन्तःकरण-वृत्ति-धर्मयोः सुख-ज्ञानयोरात्मनि आरोपेण बध्नाति। हे अनघ अव्यसनिन्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥14.6॥ किं-लक्षणो गुणः केन सङ्गेन बध्नातीत्यपेक्षायाम् आह -- तत्रेति।  
-तेषु
-सत्त्वादि-गुणेषु सत्त्वं निर्मलत्वास्फटिक-वत् सच्छत्वात् प्रकाशकं
-चैतन्याभिव्यञ्जकमनामयं निरुपद्रवम्।  
-एतादृशं सत्त्वं सुख्यहम् इति
-विषय-भूतस्य सुखस्य विषयिणि प्रत्यगात्मनि मृषैव संश्लेषापादनेन सुख-सङ्गेन
-बध्नाति अविद्ययैव ह्यन्य-धर्मो ऽन्यस्मिन्नारोप्यते इच्छादिकं धृत्य्-अन्तं
-क्षेत्रस्य धर्म इत्य् उक्तं भगवतातो ऽविद्ययैव स्वकीय-धर्म-भूतया
-विषय-विषय्यविवेक-लक्षणया ऽस्वात्म-भूते सुखे संजयती वासङ्गं सक्तम् इव करोति।
-असुखिनं सुखिनम् इव।  
-तथाच यथोक्ताविद्या-माहात्म्यम् इदं यदस्वरुपेऽतद्-धर्मे च
-सक्ति-संपादनम्।  
-प्रकारन्तरेण सत्त्वस्य निबन्धन-हेतुत्वम् आह --
-ज्ञान-सङ्गेन चेति।  
-ज्ञायते ऽनेनेति सत्त्व-परिणामो ज्ञानं तेन ज्ञान्यहम् इति
-विपरीताभिमानेन सत्त्वम् आत्मानं निबध्नाति ज्ञानम् इति।  
-सुखा-साहचर्यात्।
-क्षेत्रस्यैवान्तःकरणस्य धर्मो नात्मनः आत्म-धर्मत्वे
-सङ्गानुपपत्तर्बन्धानुपपतेश् च सुखइव ज्ञानादौ सङ्गो मन्तव्यो
-हे ऽनघाघश-न्याव्यसन; अनघेति संबोधयन् सुखादि-व्यसनाभाव-संपत्त्या
-सत्त्व-प्रयुक्तं बन्धनं नार्हसीति सूचयति।  
-पापादि-दोष-हीनस्यैवात्र
-शास्त्रे ऽधिकार इति द्योतयतीत्येके।
+तेषु सत्त्वादि-गुणेषु सत्त्वं निर्मलत्वास्फटिक-वत् सच्छत्वात् प्रकाशकं चैतन्याभिव्यञ्जकमनामयं निरुपद्रवम्।  
+एतादृशं सत्त्वं सुख्यहम् इति विषय-भूतस्य सुखस्य विषयिणि प्रत्यगात्मनि मृषैव संश्लेषापादनेन सुख-सङ्गेन बध्नाति अविद्ययैव ह्यन्य-धर्मो ऽन्यस्मिन्नारोप्यते इच्छादिकं धृत्य्-अन्तं क्षेत्रस्य धर्म इत्य् उक्तं भगवतातो ऽविद्ययैव स्वकीय-धर्म-भूतया विषय-विषय्यविवेक-लक्षणया ऽस्वात्म-भूते सुखे संजयती वासङ्गं सक्तम् इव करोति। असुखिनं सुखिनम् इव।  
+तथाच यथोक्ताविद्या-माहात्म्यम् इदं यदस्वरुपेऽतद्-धर्मे च सक्ति-संपादनम्।  
+प्रकारन्तरेण सत्त्वस्य निबन्धन-हेतुत्वम् आह -- ज्ञान-सङ्गेन चेति।  
+ज्ञायते ऽनेनेति सत्त्व-परिणामो ज्ञानं तेन ज्ञान्यहम् इति विपरीताभिमानेन सत्त्वम् आत्मानं निबध्नाति ज्ञानम् इति।  
+सुखा-साहचर्यात्। क्षेत्रस्यैवान्तःकरणस्य धर्मो नात्मनः आत्म-धर्मत्वे सङ्गानुपपत्तर्बन्धानुपपतेश् च सुखइव ज्ञानादौ सङ्गो मन्तव्यो हे ऽनघाघश-न्याव्यसन; अनघेति संबोधयन् सुखादि-व्यसनाभाव-संपत्त्या सत्त्व-प्रयुक्तं बन्धनं नार्हसीति सूचयति।  
+पापादि-दोष-हीनस्यैवात्र शास्त्रे ऽधिकार इति द्योतयतीत्येके।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥14.6॥ तत्र को गुणः केन सङ्गेन बध्नातीत्युच्यते -- तत्रेति।  
-तत्र तेषु
-गुणेषु मध्ये सत्त्वं प्रकाशकं,चैतन्यस्य तमो-गुण-कृतावरण-तिरोधायकं
-निर्मलत्वात् स्वच्छत्वात्।  
+तत्र तेषु गुणेषु मध्ये सत्त्वं प्रकाशकं,चैतन्यस्य तमो-गुण-कृतावरण-तिरोधायकं निर्मलत्वात् स्वच्छत्वात्।  
 चिद्-बिम्ब-ग्रहण-योग्यत्वाद् इति यावत्।  
-न केवलं
-चैतन्याभिव्यञ्जकं किंत्व-नामयम्।  
-आमयो दुःखं तद्विरोधिसुखस्यापि
-व्यञ्जकमित्यर्थः।  
-तत् बध्नाति सुख-सङ्गेन ज्ञान-सङ्गेन च देहिनम् हे
-अनघाव्यसन।  
+न केवलं चैतन्याभिव्यञ्जकं किंत्व-नामयम्।  
+आमयो दुःखं तद्विरोधिसुखस्यापि व्यञ्जकमित्यर्थः।  
+तत् बध्नाति सुख-सङ्गेन ज्ञान-सङ्गेन च देहिनम् हे अनघाव्यसन।  
 सर्वत्र संबोधनानाम् अभिप्रायः प्राग्-उक्तः स्मर्तव्यः।  
-अत्र
-सुख-ज्ञान-शब्दाभ्याम् अन्तःकरण-परिणामौ तद् व्यञ्जकावुच्येते।  
-इच्छा द्वेषः सुखं
-दुःखं संघातश् चेतना धृतिः इति सुख-चेतनयोर् अपीच्छादिवत्क्षेत्रधर्मत्वेन
-पाठात्।  
-तत्रान्तःकरण-धर्मस्य सुखस्य ज्ञानस्य चात्मन्यध्यासः सङ्गः अहं
-सुखी अहं जान इति च।  
+अत्र सुख-ज्ञान-शब्दाभ्याम् अन्तःकरण-परिणामौ तद् व्यञ्जकावुच्येते।  
+इच्छा द्वेषः सुखं दुःखं संघातश् चेतना धृतिः इति सुख-चेतनयोर् अपीच्छादिवत्क्षेत्रधर्मत्वेन पाठात्।  
+तत्रान्तःकरण-धर्मस्य सुखस्य ज्ञानस्य चात्मन्यध्यासः सङ्गः अहं सुखी अहं जान इति च।  
 नहि विषय-धर्मो विषयिणो भवति।  
-तस्माद् अविद्या-मात्रम् एतद् इति
-शतश उक्तं प्राक्।
+तस्माद् अविद्या-मात्रम् एतद् इति शतश उक्तं प्राक्।
 </details>
 
 <details><summary>रामरायः - ६</summary>
@@ -835,6 +900,15 @@ etc. should be understood in the same sense as with happiness.
 <details><summary>Mahadeva Sastri</summary>
 
 Of these, Sattva, which, from its stainlessness, is lucid and healthy, binds by attachment to happiness and by attachment to knowledge, O sinless one.
+
+Of these three guṇas, Sattva is thus defined:
+
+It is stainless like a pebble-stone, and therefore lucid and healthy.‡ Sattva binds the Self by making Him think 'I am happy;'—it binds Him by causing in Him attachment to happiness §, by bringing about a union of the subject, (the Self,) with the object, (happiness). It makes Him think, "Happiness has accrued to me." This attachment to happiness is an illusion; it is avidyā. An attribute of the object cannot indeed belong to the subject; and it has [^ms_14_6_1] [^ms_14_6_2] [^ms_14_6_3] [^ms_14_6_4] been said by the Lord that all the qualities from 'desire' to 'courage' (xiii. 6) are all attributes of Kshetra (matter), the object. Thus it is through avidyâ alone—which forms an attribute (dharma) of the Self as the non-discrimination. between the object and the subject,—that Sattva causes the Self to be attached as it were to happiness which is not His own, causes Him, who is free from all attachment, to be engrossed as it were in happiness; causes to feel happy as it were Him who does not possess the happiness. Similarly, Sattva binds the Self by attachment to knowledge. From its mention here along with 'happiness,' 'knowledge' meant here must be an attribute of the antah-karana—of the Kshetra (matter), of the Object,—not of the Self; for if it were an attribute of the Self, it cannot be an attachment and cannot be a bondage. Attachment to knowledge arises in the same way that attachment to happiness arises.
+
+[^ms_14_6_1]: Him who identifies himself with the body—A.
+[^ms_14_6_2]: They make it appear that the Self undergoes all the changes that take place in them.—A.
+[^ms_14_6_3]: It is stainless, because it is able to ward off all veiling; lucid, as able to reflect Consciousness; healthy, because it is so pure as to perfectly mirror the Spiritual Bliss.—A.
+[^ms_14_6_4]: The happiness and knowledge here spoken of are those modifications of the Sattva in which Ātman's inherent happiness and consciousness are manifested.-A
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -851,6 +925,16 @@ Of these, Sattva, which, from its stainlessness, is lucid and healthy, binds by 
 तत्रेति । हे अनघ ! गुणानां मध्ये स्फटिकमणिवत् निर्मलत्वात् स्वेतरगुणप्रकाशकमनामयं निरुपद्रवं यथा भवति तथा देहे देहिनं बध्नाति । कथम् ? स्वकार्येण गुणेन सुख्यहमिति यः सङ्गस्तेन गुणसङ्गेन, सत्त्वपरिणामो ज्ञानमहं ज्ञानीति ज्ञानसङ्गेन च निबध्नातीत्यर्थः । क्षेत्रधर्मत्वेन विषयभूतयोः सुखज्ञानयोः विषयिणि क्षेत्रज्ञात्मनि संश्लेषभ्रमादेव सुखं ज्ञानं च मे संजातमिति या धीः सैषा क्षेत्रक्षेत्रज्ञाविवेककरी मृषैव । न हि विषयभूतक्षेत्रधर्मो विषयिणं क्षेत्रज्ञं स्प्रष्टुं पारयति । येनाहं सुखी दुःखीत्यभिमन्यते तत्सर्वं मृषेत्यर्थः ।  
 रजोलक्षणं किम् ? तत्कथं वा बध्नातीत्यत आह--
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+६॥ रागस्तेच्छारूपतया प्रसिद्धस्नेह ग्रहणे तृष्णेत्यादेः पौनरुक्त्यादसङ्गतिरतो व्याचष्टे-रज्यत इत्यादिना । कामः स्थूलावस्थतया व्यक्तिमापन्नस्य रागपदार्थतया प्रसिद्धस्याभिलाषस्य हेतुः सूक्ष्मावस्था । गर्योऽहंकारस्तद्रहितस्यापि रागोयजनननात्सोऽपि रागहेतुः । रज्यत इत्यत्र धात्वर्थरागाश्रयत्व लक्षणकर्तृत्वमुच्यते । अनेनेत्यनेन यो रागहेतुः कामादी रागात्मकमित्यत्र रागपदेन स एवोच्यत इत्यर्थः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तत्र तेषां गुणानां मध्ये सत्त्वं प्रकाशकं चैतन्यस्यावरणाभिभवरूपप्रकाशजनकम् । कुतः? निर्मलत्वात्स्फटिकस्येव स्वच्छत्वात्, चिद्विम्बग्रहणयोग्यत्वादिति यावत् । तथा अनामयम् आमयस्य दुःखस्य विरोधि, सुखाभिव्यञ्जकमित्यर्थः । एतादृशं सत्त्वं सुखसङ्गेन ज्ञानसङ्गेन च स्वकार्यभूतसुखज्ञानाभ्यां यः सङ्गस्तेन क्षेत्रज्ञं बध्नाति ऽअहं सुखी ज्ञानी चऽ इति मनोधर्मास्तदभिमानिनि क्षेत्रज्ञे संयोजयतीत्यर्थः ।  
+अथ रजसो लक्षणं बन्धकत्वप्रकारं चाह—
 </details>
 </details>
 
@@ -872,6 +956,25 @@ Of these, Sattva, which, from its stainlessness, is lucid and healthy, binds by 
 <details><summary>Subba Rau</summary>
 
 Of these, Satva, being pure, enlightening, and the absence of disease, binds (the soul) with the attachment to happiness and with the attachment to wisdom, O sinless one.
+
+V. Satva: the Satva principle of matter and Sri its ruler. The absence of disease: that from which disease and other sufferings flee. Enlightening: giving the knowledge of truth. (6.)
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+तत्र सत्वं निर्मलत्वात् प्रकाशकमनामयम् । सुखसङ्गेन बध्नाति ज्ञानसङ्गेन चानघ इत्यत्र सत्त्वं सत्त्वगुणः सुखसङ्गेन प्राकृतसुखसङ्गेन । ज्ञानसङ्गेन प्राकृतज्ञानसङ्गेन ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु**– त्रयाणां गुणानां बन्धकत्वं विविच्य प्रदर्श्यते– तत्रेति श्लोकत्रयेण ॥ हे अनघ श्रोतृदोषविधुर इत्यर्जुनसम्बद्धिः । तत्र गुणानां मध्ये सत्त्वं गुणः निर्मलत्वात् स्वच्छत्वाद् अनामयं न विद्यते आमयः ज्वराद्युपद्रवो यस्मात् ततश्च प्रकाशकं ज्ञानोत्पादकम् । तत्र सूक्ष्मं सत्त्वं परमेश्वरविषयज्ञानकारणम् । स्थूलं तु लौकिकप्रकाशकारणमिति ज्ञातव्यम् । स्वकार्यभूतेन सुखस्य यः सङ्गः सम्बन्धस् तेन, ज्ञानसङ्गेन च । अनेन ‘प्रकाशकम् इत्यत्र प्रकाशशब्देन ज्ञानं ग्राह्यमिति भावितम् । बध्नाति । अत्र सत्त्वगुणाभिमानिनी श्रीदेवी देवानां ज्ञानस्य सुखस्य कारणं भवतीति विशेष उत्तरप्रस्थानोक्तः
+
+॥ ६ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+तत्र तेषु गुणेषु मध्ये सत्त्वं प्रकाशकं स्फटिकमणिरिव भास्वरं। निर्मलत्वात् स्वच्छत्वात्। अनामयम् आमयो दुःखं, तद्विरोधि। सुखैकहेतुरित्यर्थः। शान्तत्वात् स्वकार्येण सुखेन मनोवृत्तिरूपेण, तथा प्रकाशकत्वात् स्वकार्येण तादृशेन च ज्ञानेन यो जीवस्य सङ्गः, तेन बध्नान्ति। ज्ञानसुखादीन् मनोधर्मान् सत्वगुणः 'अहं ज्ञानी सुखी' इत्याद्यभिमानोत्पादकद्वारा जीवं संयोजयतीत्यर्थः।
 </details>
 </details>
 
@@ -918,25 +1021,12 @@ Of these, Satva, being pure, enlightening, and the absence of disease, binds (th
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥14.6॥ तत्र क्रमतो लक्षणं गुणानां बन्धनप्रकारं च वदन् पूर्वं सत्त्वस्य
-तदाह -- तत्रेति। सत्त्वं प्राकृतत्वात् सुखसङ्गेन ज्ञानसङ्गेन च लौकिकेन
-बध्नाति; पुरुषस्य सुखे ज्ञाने च सङ्गं जनयतीत्यर्थः। ज्ञानसुखयोः सङ्गे
-जाते तत्साधनेषु लौकिकवैदिकेषु पुरुषप्रवृत्तिः; ततश्च
-तत्फलानुभवसाधनभूतासु योनिषु जायते इति सत्त्वं मर्यादया तद्द्वारेण पुरुषं
-बध्नाति। एवमेवान्यत्र। लक्षणं तु निर्मलत्वादिति मूले उक्तमेव;
-एवमन्ययोरपि लक्षणं स्पष्टमेव मूले। तथा च सत्त्वं प्राकृतं सोऽहं सुखी
-शब्दादिज्ञानी चेति ज्ञानसुखसङ्गजनेन () बन्धकमित्युक्तं भवति।
+॥14.6॥ तत्र क्रमतो लक्षणं गुणानां बन्धनप्रकारं च वदन् पूर्वं सत्त्वस्य तदाह -- तत्रेति। सत्त्वं प्राकृतत्वात् सुखसङ्गेन ज्ञानसङ्गेन च लौकिकेन बध्नाति; पुरुषस्य सुखे ज्ञाने च सङ्गं जनयतीत्यर्थः। ज्ञानसुखयोः सङ्गे जाते तत्साधनेषु लौकिकवैदिकेषु पुरुषप्रवृत्तिः; ततश्च तत्फलानुभवसाधनभूतासु योनिषु जायते इति सत्त्वं मर्यादया तद्द्वारेण पुरुषं बध्नाति। एवमेवान्यत्र। लक्षणं तु निर्मलत्वादिति मूले उक्तमेव; एवमन्ययोरपि लक्षणं स्पष्टमेव मूले। तथा च सत्त्वं प्राकृतं सोऽहं सुखी शब्दादिज्ञानी चेति ज्ञानसुखसङ्गजनेन () बन्धकमित्युक्तं भवति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥14.6॥ अथ त्रयाणां बन्धनरीतिं सलक्षणामाह -- तत्रेति। तत्र गुणत्रये
-सत्त्वं निर्मलत्वाद्भगवदिच्छात्मकपदार्थस्थितिहेतुत्वेन शुद्धत्वात्
-प्रकाशकं भगवद्रमणात्मकसर्वस्वरूपप्रकटीकरणसमर्थम् अनामयं
-भगवत्सेवाप्रतिबन्धात्मकरागादिदोषरहितम्; अतः सुखसङ्गेन भगवतः
-साधनात्मकसेवनसुखजनकदेहाद्युत्तमत्वसङ्गेन बध्नाति। च पुनः ज्ञानसङ्गेन
-ज्ञानोत्पत्तिसाधकत्वेन बध्नाति। अनघ इतिसम्बोधनेन मत्कृपाविशिष्टत्वात्तव
-बन्धाभाव इति ज्ञापितम्।
+॥14.6॥ अथ त्रयाणां बन्धनरीतिं सलक्षणामाह -- तत्रेति। तत्र गुणत्रये सत्त्वं निर्मलत्वाद्भगवदिच्छात्मकपदार्थस्थितिहेतुत्वेन शुद्धत्वात् प्रकाशकं भगवद्रमणात्मकसर्वस्वरूपप्रकटीकरणसमर्थम् अनामयं भगवत्सेवाप्रतिबन्धात्मकरागादिदोषरहितम्; अतः सुखसङ्गेन भगवतः साधनात्मकसेवनसुखजनकदेहाद्युत्तमत्वसङ्गेन बध्नाति। च पुनः ज्ञानसङ्गेन ज्ञानोत्पत्तिसाधकत्वेन बध्नाति। अनघ इतिसम्बोधनेन मत्कृपाविशिष्टत्वात्तव बन्धाभाव इति ज्ञापितम्।
 </details>
 </details>
 
@@ -946,12 +1036,43 @@ Of these, Satva, being pure, enlightening, and the absence of disease, binds (th
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥14.6॥ तत्र सत्त्वस्य लक्षणं बन्धकत्वप्रकारं चाह **-- तत्रेति**। तत्र
-तेषां गुणानां मध्ये सत्त्वं निर्मलत्वात्स्वच्छत्वात् स्फटिकवत् प्रकाशकं
-भास्वरम्; अनामयं च निरुपद्रवम्। शान्तमित्यर्थः। अतः
-शान्तत्वात्स्वकार्येण सुखेन यः सङ्गस्तेन बध्नाति। प्रकाशकत्वाच्च
-स्वकार्येण ज्ञानेन यः सङगस्तेन च बध्नाति। हे अनघ निष्पाप; अहं सुखी
-ज्ञानी चेति मनोधर्मास्तदभिमानिनि क्षेत्रज्ञे संयोजयतीत्यर्थः।
+॥14.6॥ तत्र सत्त्वस्य लक्षणं बन्धकत्वप्रकारं चाह **-- तत्रेति**। तत्र तेषां गुणानां मध्ये सत्त्वं निर्मलत्वात्स्वच्छत्वात् स्फटिकवत् प्रकाशकं भास्वरम्; अनामयं च निरुपद्रवम्। शान्तमित्यर्थः। अतः शान्तत्वात्स्वकार्येण सुखेन यः सङ्गस्तेन बध्नाति। प्रकाशकत्वाच्च स्वकार्येण ज्ञानेन यः सङगस्तेन च बध्नाति। हे अनघ निष्पाप; अहं सुखी ज्ञानी चेति मनोधर्मास्तदभिमानिनि क्षेत्रज्ञे संयोजयतीत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/14_guNa-traya-vibhAga-y/06_tatra_sattvam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तत्र सत्त्वस्य लक्षणं बन्धकत्व-प्रकारं चाह तत्रेति । अनामयं निरुपद्रवं शान्तम् इत्य् अर्थः । । शान्तत्वात् स्वकार्येण सुखेन यः सङ्गः प्रकाशकत्वात् स्वकार्येण ज्ञानेन च यः सङ्गः अहं सुखी ज्ञानी चेत्य् उपाधि-धर्मयोर् अविद्ययैव जीवस्याभिमानस् तेन तं बध्नाति । हे अनघेति त्वं तु अहं सुखी अहं ज्ञानीत्य् अभिमान-लक्षणम् अघं मा स्वीकुर् इति भावः ॥६॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ सत्त्वादीनां त्रयाणां लक्षणानि बन्धकत्व-प्रकारांश् चाह तत्रेति त्रिभिः । तत्र तेषु त्रिषु मध्ये प्रकाशकं ज्ञान-व्यञ्जकम् अनामयम् अरोगं दुःख-विरोधि-सुख-व्यञ्जकम् इति यावत् । कुतः । निर्मलत्वात् स्वच्छत्वात् । तथा च प्रकाश-सुख-कारणं सत्त्वम् इति । तच् च सत्त्वं स्व-कार्ये ज्ञाने सुखे च यः संयोगो ज्ञान्य् अहं सुख्य् अहम् इत्य् अभिमानस् तेन पुरुषं निबध्नाति । ज्ञानं चेदं लौकिक-वस्तु -याथात्म्य-विषयं सुखं च देहेन्द्रिय-प्रसद-रूपं बोध्यम् । तत्र तत्र सङ्गे सति तद्-उपायेषु कर्मसु प्रवृत्तिस् तत्-फलानुभवोपायेषु देहेषूत्पत्तिः । पुनश् च तत्र तत्र सङ्ग इति न सत्त्वाद् विमुक्तिः ॥६॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/14_guNa-traya-vibhAga-y/06_tatra_sattvam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+त्रयाणां गुणानां लक्षणं बन्धकत्वप्रकारं चाह त्रिभिः । तत्र तावत्सत्त्वस्याह-तत्रेति । तत्र तेषु त्रिषु गुणेषु मध्ये सत्त्वं निर्मलत्वात्स्वच्छत्वात्स्फाटिकपात्रमिव प्रकाशकं सुखज्ञानावरणस्वभावरहितम् अनामयं निरुपद्रवं शान्तमित्यर्थः । स सत्त्वगुणः सुखसङ्गेन ज्ञानसङ्गेन च बध्नाति सुखेन ज्ञानेन च यः सङ्गः अहं सुखी ज्ञानी चेति ज्ञानसुखाभ्यां क्षेत्रज्ञं संयोजयति । पुनस्तत्साधने तत्फलानुभवे च प्रवर्तयति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+तत्र त्रिगुणमध्ये सत्त्वं सत्त्वगुणो निर्मलत्वात् स्वच्छत्वात् अनामयं निरुपद्रव्यं प्रकाशकं प्रकाशहेतुर्भवति । आत्मस्वरूपप्रकाशकं संपद्यत इत्यर्थः । हे अनघ अर्जुन तत्सत्त्वं सुखसङ्गेन सुखे सङ्गोत्सङ्गोत्पादनेन च बध्नाति सुखासक्तिमुत्पाद्य तद्द्वारा जीवं चेतनं बंधयति । सुखमपि मोक्षप्रतिबंधकत्वात् बंध एवेति भाव्यते ज्ञानिभिः । तथा च सत्त्वं आत्मज्ञानसाधकमपि तादृशे ज्ञाने जीवस्यासक्त्युत्पादनद्वारा बन्धकमेव भवेत् ॥ ६ ॥
+</details>
 
 </details>
 
@@ -967,9 +1088,7 @@ Of these, Satva, being pure, enlightening, and the absence of disease, binds (th
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.6 Among them, sattva, being pure, \[Nirmala, pure-transparent, i.e.,
-capable of resisting any form of ignorance, and hence as illuminator,
-i.e.a revealer of Consciousness.\] is an illuminator and is harmless. O sinless one, it binds through attachment to happiness and attachment to knowledge.
+14.6 Among them, sattva, being pure, \[Nirmala, pure-transparent, i.e., capable of resisting any form of ignorance, and hence as illuminator, i.e.a revealer of Consciousness.\] is an illuminator and is harmless. O sinless one, it binds through attachment to happiness and attachment to knowledge.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -989,18 +1108,54 @@ i.e.a revealer of Consciousness.\] is an illuminator and is harmless. O sinless 
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.6 तत्र of these; सत्त्वम् purity; निर्मलत्वात् from its stainlessness; प्रकाशकम् luminous; अनामयम् healthy; सुखसङ्गेन by attachment to happiness; बध्नाति binds; ज्ञानसङ्गेन by attachment to knowledge; च and; अनग O sinless one.Commentary Sattva is stainless like the crystal. It lays for one the trap of happiness and knowledge. It is a golden fetter. A Sattvic man compares himself with others and rejoices in his excellence. He is puffed up with his knowledge. His heart is filled with pride when he thinks that he,has more comforts or more pleasant experiences. He thinks; I am happy I am wise; and so he is bound as it were. These ideas really belong to the field but they are transferred through superimposition to the Self on account of the force of SattvaGuna.Rajas and Tamas are pitfalls on the path of knowledge.This attachment to happiness is an illusion. This is ignorance. An attribute of the object cannot belong to the subject. All the alities from desire to firmness (Cf.XIII.6) belong to the field. From ignorance;
-nondiscrimination is born and so the individual self is not able to discriminate between the permanent and the impermanent; the subject and the object.Knowledge is an attribute of the Antahkarana (inner instrument; viz.; mind; intellect; the unconscious and the ego) but not of the Self. It if were an attribute of the Self; it could not produce attachment and bondage. Sattva binds the soul to knowledge through attachment.
+14.6 तत्र of these; सत्त्वम् purity; निर्मलत्वात् from its stainlessness; प्रकाशकम् luminous; अनामयम् healthy; सुखसङ्गेन by attachment to happiness; बध्नाति binds; ज्ञानसङ्गेन by attachment to knowledge; च and; अनग O sinless one.Commentary Sattva is stainless like the crystal. It lays for one the trap of happiness and knowledge. It is a golden fetter. A Sattvic man compares himself with others and rejoices in his excellence. He is puffed up with his knowledge. His heart is filled with pride when he thinks that he,has more comforts or more pleasant experiences. He thinks; I am happy I am wise; and so he is bound as it were. These ideas really belong to the field but they are transferred through superimposition to the Self on account of the force of SattvaGuna.Rajas and Tamas are pitfalls on the path of knowledge.This attachment to happiness is an illusion. This is ignorance. An attribute of the object cannot belong to the subject. All the alities from desire to firmness (Cf.XIII.6) belong to the field. From ignorance; nondiscrimination is born and so the individual self is not able to discriminate between the permanent and the impermanent; the subject and the object.Knowledge is an attribute of the Antahkarana (inner instrument; viz.; mind; intellect; the unconscious and the ego) but not of the Self. It if were an attribute of the Self; it could not produce attachment and bondage. Sattva binds the soul to knowledge through attachment.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of these, Sattva on account of its stainlessness is luminous and free from evil; it binds (the embodied self) by attachment to happiness and by attachment to knowledge, O sinless one (Arjuna).
+
+Of these the characteristics of Sattva and the manner in which it binds are being stated: Of these, etc. Of these Gunas, Sattva on account of its stainlessness, transparency, is luminous, bright like a crystal, and free from evil, troubles, i.e., is serene. Hence, being serene, it binds by attachment to its product, happiness, and being luminous it binds by attachment to its product, knowledge, O sinless one. That is to say, it connects the mental states like, ‘I am happy’, ‘I am wise’, with the Kshetrajna (soul), which identifies itself with these states.
 </details>
 
 <details><summary>Telang</summary>
 
 Of these, goodness, which, in consequence of being untainted, is enlightening and free from (all) misery, binds the soul, O sinless one! with the bond of pleasure and the bond of knowledge.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of these Sattva, from its stainlessness luminous and free from evil, binds, O sinless one, by attachment to happiness, and by attachment to knowledge.
+
+> *Note:* Binds by attachment to happiness &c.: Binds the Self by the consciousness of happiness and knowledge in the shape of 'I am happy,' 'I am wise,' which belongs properly to the Kshetra, but which is associated with the Self, the Absolute Intelligence and Bliss, through Avidyâ.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(14.6–15)*
+
+Moreover, when a soul departeth, fixed  
+In Soothfastness, it goeth to the place-  
+Perfect and pure- of those that know all Truth.  
+If it departeth in set habitude  
+Of Impulse, it shall pass into the world  
+Of spirits tied to works; and, if it dies  
+In hardened Ignorance, that blinded soul  
+Is born anew in some unlighted womb.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of these Harmonyfrom its stainlessness,
+
+luminous and healthy, bindeth by the attachment to bliss and the attachment to wisdom, O sinless one.(6)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of these Harmony, from its stainlessness, luminous and healthy, bindeth by the attachment to bliss and the attachment to wisdom, O sinless one.(6)
+
+** तत्र** there; **सत्वं** harmony; **निर्मलत्वात्** from stainlessness; **प्रकाशकं** illuminating; **अनामयं** healthy; **सुखसंगेन=सुखस्य संगेन** pleasure, by the attachment; **बध्नाति** binds; **ज्ञानसंगेन=ज्ञानस्य संगेन** of wisdom, by the attachment; **च** and; **अनघ**Osinless one.
 </details>
 </details>
 
@@ -1011,134 +1166,36 @@ Of these, goodness, which, in consequence of being untainted, is enlightening an
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।14.6।। हे पापरहित अर्जुन ! उन गुणोंमें सत्त्वगुण निर्मल (स्वच्छ) होनेके
-कारण प्रकाशक और निर्विकार है। वह सुख और ज्ञानकी आसक्तिसे (देहीको) बाँधता
-है।
+॥14.6॥ हे पापरहित अर्जुन ! उन गुणोंमें सत्त्वगुण निर्मल (स्वच्छ) होनेके कारण प्रकाशक और निर्विकार है। वह सुख और ज्ञानकी आसक्तिसे (देहीको) बाँधता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।14.6।।***व्याख्या --***  **तत्र सत्त्वं निर्मलत्वात् --**
-पूर्वश्लोकमें सत्त्व; रज और तम -- इन तीनों गुणोंकी बात कही। इन तीनों
-गुणोंमें सत्त्वगुण निर्मल (मलरहित) है। तात्पर्य है कि रजोगुण और तमोगुणकी
-तरह सत्त्वगुणमें मलिनता नहीं है; प्रत्युत यह रजोगुण और तमोगुणकी अपेक्षा
-निर्मल; स्वच्छ है। निर्मल होनेके कारण यह परमात्मतत्त्वका ज्ञान करानेमें
-सहायक है।**प्रकाशकम् --** सत्त्वगुण; निर्मल; स्वच्छ होनेके कारण प्रकाश
-करनेवाला है। जैसे प्रकाशके अन्तर्गत वस्तुएँ साफसाफ दीखती हैं; ऐसे ही
-सत्त्वगुणकी अधिकता होनेसे रजोगुण और तमोगुणकी वृत्तियाँ साफसाफ दीखती हैं।
-रजोगुण और तमोगुणसे उत्पन्न होनेवाले काम; क्रोध; लोभ; मद; मात्सर्य आदि
-दोष भी साफसाफ दीखते हैं अर्थात् इन सब विकारोंका साफसाफ ज्ञान होता
-है। सत्त्वगुणकी वृद्धि होनेपर इन्द्रियोंमें प्रकाश; चेतना और हलकापन
-विशेषतासे प्रतीत होता है; जिससे प्रत्येक पारमार्थिक अथवा लौकिक विषयको
-अच्छी तरह समझनेमें बुद्धि पूरी तरह कार्य करती है और कार्य करनेमें बड़ा
-उत्साह रहता है। सत्त्वगुणके दो रूप हैं -- (1) शुद्ध सत्त्व; जिसमें
-उद्देश्य परमात्माका होता है; और (2) मलिन सत्त्व; जिसमें उद्देश्य
-सांसारिक भोग और संग्रहका होता है **(टिप्पणी प₀ 716)**। शुद्ध
-सत्त्वगुणमें परमात्माका उद्देश्य होनेसे परमात्माकी तरफ चलनेमें स्वाभाविक
-रुचि होती है। मलिन सत्त्वगुणमें पदार्थोंके संग्रह और सुखभोगका उद्देश्य
-होनेसे सांसारिक प्रवृत्तियोंमें रुचि होती है; जिससे मनुष्य बँध जाता
-है। मलिन सत्त्वगुणमें भी बुद्धि सांसारिक विषयको अच्छी तरह समझनेमें समर्थ
-होती है। जैसे; सत्त्वगुणकी वृद्धिमें ही वैज्ञानिक नयेनये आविष्कार करता
-है किन्तु उसका उद्देश्य परमात्माकी प्राप्ति न होनेसे वह अंहकार;
-मानबड़ाई; धन आदिसे संसारमें बँधा रहता है।**अनामयम् --** सत्त्वगुण रज और
-तमकी अपेक्षा विकाररहित है। वास्तवमें प्रकृतिका कार्य होनेसे यह सर्वथा
-निर्विकार नहीं है। सर्वथा निर्विकार तो अपना स्वरूप अथवा परमात्मतत्त्व ही
-है; जो कि गुणातीत है। परमात्मतत्त्वकी प्राप्तिमें सहायक होनेसे भगवान्ने
-सत्त्वगुणको भी विकाररहित कह दिया है।**सुखसङ्गेन बध्नाति ज्ञानसङ्गेन चानघ
---** जब अन्तःकरणमें सात्त्विक वृत्ति होती है; कोई विकार नहीं होता है; तब
-एक सुख मिलता है; शान्ति मिलती है। उस समय साधकके मनमें यह विचार आता है कि
-ऐसा सुख हरदम बना रहे; ऐसी शान्ति हरदम बनी रहे; ऐसी निर्विकारता हरदम बनी
-रहे। परन्तु जब ऐसा सुख; शान्ति; निर्विकारता नहीं रहती; तब साधकको अच्छा
-नहीं लगता। यह अच्छा लगना और अच्छा न लगना ही सत्त्वगुणके सुखमें आसक्ति
-है; जो बाँधनेवाली है। जब सत्त्व; रज और तम -- इन तीनों गुणोंका; इनकी
-वृत्तियोंका; विकारोंका साफसाफ ज्ञान होता है और साधकको ऐसी बहुतसी
-आश्चर्यजनक बातोंकी जानकारी होती है; जो पहले कभी जानी हुई नहीं होती; तब
-साधकके मनमें आता है कि यह ज्ञान हरदम बना रहे। यह ज्ञानमें आसक्ति है; जो
-बाँधनेवाली है। मैं दूसरोंकी अपेक्षा अधिक (विशेष) जानता हूँ -- यह अभिमान
-भी बाँधनेवाला होता है। इस तरह सत्त्वगुण सुख और ज्ञानके सङ्ग(आसक्ति) से
-साधकको बाँध देता है अर्थात् उसको गुणातीत नहीं होने देता। यह सङ्ग ही
-रजोगुण है जो बाँधनेवाला है (गीता 13। 21)। यदि साधक सुख और ज्ञानका सङ्ग न
-करे तो सत्त्वगुण उसको बाँधता नहीं; प्रत्युत उसको गुणातीत कर देता है।
-तात्पर्य है कि यदि सङ्ग न हो तो साधक सत्त्वगुणसे भी ऊँचा उठ जाता है और
-अपने गुणातीत स्वरूपका अनुभव कर लेता है। सत्त्वगुणसे सुख और ज्ञान होनेपर
-साधकको यह सावधानी रखनी चाहिये कि यह सुख और ज्ञान मेरा लक्ष्य नहीं है। ये
-मेरे भाग्य नहीं हैं। ये तो लक्ष्यकी प्राप्तिमें कारण हैं। मेरेको तो उस
-लक्ष्यको प्राप्त करना है; जो,इस सुख और ज्ञानको भी प्रकाशित करनेवाला
-है। सुख; ज्ञान आदि सभी सत्त्वगुणकी वृत्तियाँ हैं। ये कभी घटती हैं; कभी
-बढ़ती हैं कभी आती हैं; कभी जाती हैं। परन्तु अपना स्वरूप निरन्तर एकरस
-रहता है। उसमें कभी घटबढ़ नहीं होती। अतः साधकको सत्त्वगुणकी वृत्तियोंसे
-सदा तटस्थ; उदासीन रहना चाहिये। उनका उपभोग नहीं करना चाहिये। इससे वह सुख
-और ज्ञानकी आसक्तिमें फँसेगा नहीं। अगर साधक सत्त्वगुणसे होनेवाले सुख और
-ज्ञानका सङ्ग न करे; तो उसको शीघ्र ही परमात्मप्राप्ति हो जाती है। परन्तु
-अगर वह इनके सङ्गका त्याग न करे तो (परमात्मप्राप्तिका लक्ष्य होनेसे) समय
-पाकर उसकी इस सुख और ज्ञानसे स्वतः अरुचि हो जाती है और वह परमात्मप्राप्ति
-कर लेता है।***सम्बन्ध --***  रजोगुणका स्वरूप और उसके बाँधनेका प्रकार
-क्या है -- इसको आगेके श्लोकमें बताते हैं।
+॥14.6॥***व्याख्या --***  **तत्र सत्त्वं निर्मलत्वात् --** पूर्वश्लोकमें सत्त्व; रज और तम -- इन तीनों गुणोंकी बात कही। इन तीनों गुणोंमें सत्त्वगुण निर्मल (मलरहित) है। तात्पर्य है कि रजोगुण और तमोगुणकी तरह सत्त्वगुणमें मलिनता नहीं है; प्रत्युत यह रजोगुण और तमोगुणकी अपेक्षा निर्मल; स्वच्छ है। निर्मल होनेके कारण यह परमात्मतत्त्वका ज्ञान करानेमें सहायक है।**प्रकाशकम् --** सत्त्वगुण; निर्मल; स्वच्छ होनेके कारण प्रकाश करनेवाला है। जैसे प्रकाशके अन्तर्गत वस्तुएँ साफसाफ दीखती हैं; ऐसे ही सत्त्वगुणकी अधिकता होनेसे रजोगुण और तमोगुणकी वृत्तियाँ साफसाफ दीखती हैं। रजोगुण और तमोगुणसे उत्पन्न होनेवाले काम; क्रोध; लोभ; मद; मात्सर्य आदि दोष भी साफसाफ दीखते हैं अर्थात् इन सब विकारोंका साफसाफ ज्ञान होता है। सत्त्वगुणकी वृद्धि होनेपर इन्द्रियोंमें प्रकाश; चेतना और हलकापन विशेषतासे प्रतीत होता है; जिससे प्रत्येक पारमार्थिक अथवा लौकिक विषयको अच्छी तरह समझनेमें बुद्धि पूरी तरह कार्य करती है और कार्य करनेमें बड़ा उत्साह रहता है। सत्त्वगुणके दो रूप हैं -- (1) शुद्ध सत्त्व; जिसमें उद्देश्य परमात्माका होता है; और (2) मलिन सत्त्व; जिसमें उद्देश्य सांसारिक भोग और संग्रहका होता है **(टिप्पणी प॰ 716)**। शुद्ध सत्त्वगुणमें परमात्माका उद्देश्य होनेसे परमात्माकी तरफ चलनेमें स्वाभाविक रुचि होती है। मलिन सत्त्वगुणमें पदार्थोंके संग्रह और सुखभोगका उद्देश्य होनेसे सांसारिक प्रवृत्तियोंमें रुचि होती है; जिससे मनुष्य बँध जाता है। मलिन सत्त्वगुणमें भी बुद्धि सांसारिक विषयको अच्छी तरह समझनेमें समर्थ होती है। जैसे; सत्त्वगुणकी वृद्धिमें ही वैज्ञानिक नयेनये आविष्कार करता है किन्तु उसका उद्देश्य परमात्माकी प्राप्ति न होनेसे वह अंहकार; मानबड़ाई; धन आदिसे संसारमें बँधा रहता है।**अनामयम् --** सत्त्वगुण रज और तमकी अपेक्षा विकाररहित है। वास्तवमें प्रकृतिका कार्य होनेसे यह सर्वथा निर्विकार नहीं है। सर्वथा निर्विकार तो अपना स्वरूप अथवा परमात्मतत्त्व ही है; जो कि गुणातीत है। परमात्मतत्त्वकी प्राप्तिमें सहायक होनेसे भगवान्ने सत्त्वगुणको भी विकाररहित कह दिया है।**सुखसङ्गेन बध्नाति ज्ञानसङ्गेन चानघ --** जब अन्तःकरणमें सात्त्विक वृत्ति होती है; कोई विकार नहीं होता है; तब एक सुख मिलता है; शान्ति मिलती है। उस समय साधकके मनमें यह विचार आता है कि ऐसा सुख हरदम बना रहे; ऐसी शान्ति हरदम बनी रहे; ऐसी निर्विकारता हरदम बनी रहे। परन्तु जब ऐसा सुख; शान्ति; निर्विकारता नहीं रहती; तब साधकको अच्छा नहीं लगता। यह अच्छा लगना और अच्छा न लगना ही सत्त्वगुणके सुखमें आसक्ति है; जो बाँधनेवाली है। जब सत्त्व; रज और तम -- इन तीनों गुणोंका; इनकी वृत्तियोंका; विकारोंका साफसाफ ज्ञान होता है और साधकको ऐसी बहुतसी आश्चर्यजनक बातोंकी जानकारी होती है; जो पहले कभी जानी हुई नहीं होती; तब साधकके मनमें आता है कि यह ज्ञान हरदम बना रहे। यह ज्ञानमें आसक्ति है; जो बाँधनेवाली है। मैं दूसरोंकी अपेक्षा अधिक (विशेष) जानता हूँ -- यह अभिमान भी बाँधनेवाला होता है। इस तरह सत्त्वगुण सुख और ज्ञानके सङ्ग(आसक्ति) से साधकको बाँध देता है अर्थात् उसको गुणातीत नहीं होने देता। यह सङ्ग ही रजोगुण है जो बाँधनेवाला है (गीता 13। 21)। यदि साधक सुख और ज्ञानका सङ्ग न करे तो सत्त्वगुण उसको बाँधता नहीं; प्रत्युत उसको गुणातीत कर देता है। तात्पर्य है कि यदि सङ्ग न हो तो साधक सत्त्वगुणसे भी ऊँचा उठ जाता है और अपने गुणातीत स्वरूपका अनुभव कर लेता है। सत्त्वगुणसे सुख और ज्ञान होनेपर साधकको यह सावधानी रखनी चाहिये कि यह सुख और ज्ञान मेरा लक्ष्य नहीं है। ये मेरे भाग्य नहीं हैं। ये तो लक्ष्यकी प्राप्तिमें कारण हैं। मेरेको तो उस लक्ष्यको प्राप्त करना है; जो,इस सुख और ज्ञानको भी प्रकाशित करनेवाला है। सुख; ज्ञान आदि सभी सत्त्वगुणकी वृत्तियाँ हैं। ये कभी घटती हैं; कभी बढ़ती हैं कभी आती हैं; कभी जाती हैं। परन्तु अपना स्वरूप निरन्तर एकरस रहता है। उसमें कभी घटबढ़ नहीं होती। अतः साधकको सत्त्वगुणकी वृत्तियोंसे सदा तटस्थ; उदासीन रहना चाहिये। उनका उपभोग नहीं करना चाहिये। इससे वह सुख और ज्ञानकी आसक्तिमें फँसेगा नहीं। अगर साधक सत्त्वगुणसे होनेवाले सुख और ज्ञानका सङ्ग न करे; तो उसको शीघ्र ही परमात्मप्राप्ति हो जाती है। परन्तु अगर वह इनके सङ्गका त्याग न करे तो (परमात्मप्राप्तिका लक्ष्य होनेसे) समय पाकर उसकी इस सुख और ज्ञानसे स्वतः अरुचि हो जाती है और वह परमात्मप्राप्ति कर लेता है।***सम्बन्ध --***  रजोगुणका स्वरूप और उसके बाँधनेका प्रकार क्या है -- इसको आगेके श्लोकमें बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।14.6।। विज्ञान की सभी शाखाओं में इस तथ्य को स्वीकार किया गया है कि
-किसी वस्तु के लक्षणों का वर्णन किये बिना उसे परिभाषित नहीं किया जा सकता
-है। किसी रोग या किसी भावना के विषय में भी यही बात सत्य है। इसी प्रकार इन
-गुणों की भी अपने आप में कोई परिभाषा नहीं दी जा सकती। आगे के श्लोकों में
-यह वर्णन किया गया है कि इन गुणों के लक्षण क्या हैं तथा जब कभी कोई गुण
-अधिक प्रबल हो जाता है; तब उससे प्रभावित व्यक्ति का व्यवहार किस प्रकार
-होता है। निसन्देह; यह लक्षणात्मक वर्णन हम साधकों के लिए अधिक सहायक होगा;
-क्योंकि हम अपने मन में उठने वाले विचारों एवं भावनाओं का निरीक्षण और
-विश्लेषण कर यह निश्चित कर सकेंगे कि किसी क्षण विशेष में हम कौन से गुण के
-वश में हैं। इस प्रकार; उस प्रभाव के बन्धन से मुक्त होने का प्रयत्न भी हम
-कर सकेंगे। निर्मल होने से सत्त्वगुण प्रकाशमय है जिस प्रकार जल स्वत शुद्ध
-होता है; परन्तु अन्य मिश्रणों से अशुद्ध बन जाता है। उसी प्रकार सत्त्वगुण
-भी स्वत निर्मल होने से प्रकाशक अर्थात् आत्मचैतन्य को स्पष्ट प्रतिबिम्बित
-करने वाला है। उसमें न रजोगुण का विक्षेप है न तमोगुण का घोर अज्ञान। अनामय
-इस शब्द का अर्थ है उपद्रवरहित अर्थात् दोषरहित। आत्मस्वरूप का अज्ञान तथा
-उससे उत्पन्न अहंकार और स्वार्थ ही मूल दोष हैं; जिनसे अन्य अनर्थों की
-उत्पत्ति होती है। ये दोष रजोगुण और तमोगुण से ही उत्पन्न होते हैं। इसलिये
-यहाँ कहा गया है कि सत्त्वगुण स्वत इन दोषों से रहित है। यद्यपि सत्त्वगुण
-निर्मल है तथापि वह भी बन्धनकारक होता है। उससे उत्पन्न होने वाले बंधनों
-का निर्देश यहाँ किया गया है। सत्त्वगुण सुख और ज्ञान की आसक्ति से जीव को
-बांधता है अपने आनन्दस्वरूप को न जानकर जीव सदैव विषयों में ही सुख की खोज
-करता रहता है। यह अज्ञान तमोगुण का लक्षण है तथा विषयों में सुख की कल्पना
-और विक्षेप रजोगुण का लक्षण है। प्रयत्नों के फलस्वरूप जब कभी इष्ट विषय की
-प्राप्ति होती है; तब क्षणभर के लिये विक्षेपों की शान्ति हो जाती है। उस
-शान्त स्थिति में आत्मा का आनन्द अभिव्यक्त होता है। परन्तु जीव यही समझता
-है कि वह सुख उसे विषय से प्राप्त हुआ है और मन की उस सुख वृत्ति के साथ
-तादात्म्य करके कहता है; मैं सुखी हूँ। इस प्रकार; विषयोपभोग से उत्पन्न यह
-सुखवृत्ति क्षेत्र का धर्म होने पर भी उसे अपना धर्म समझ कर उसमें आसक्त
-होना ही सत्त्वगुण से उत्पन्न हुआ बंधन है। सत्त्वगुण प्रधान बुद्धि स्वभावत
-स्थिर होती है। इसलिये उसमें चैतन्य का प्रकाश स्पष्टरूप से प्रतिबिम्बित
-होता है। इस प्रतिबिम्बित प्रकाश को ही हम बुद्धि का प्रकाश कहते हैं;
-जिसके द्वारा हमें विषयों का ज्ञान होता है। यही कारण है कि इस गुण के
-न्यूनाधिक्य के कारण ही सभी व्यक्तियों की बौद्धिक क्षमता एक समान नहीं
-होती। इस प्रकार; बुद्धि के इस प्रकाश से प्रकाशित होकर विषय के ज्ञान की
-वृत्ति अन्तकरण में उदित होती है मनुष्य इसी वृत्ति के साथ तादात्म्य करके
-अभिमानपूर्वक कहता है; मैं इस वस्तु का ज्ञाता हूँ। यहाँ भी क्षेत्र के
-धर्म के साथ तादात्म्य है और यही ज्ञान से आसक्ति का बन्धन है। इन दोनों का
-सरल अर्थ यह भी है कि जब मनुष्य को सूक्ष्मतर सुख या ज्ञान का अनुभव हो
-जाता है; तब उसका मन उसी में इतना अधिक आसक्त होकर रमता है कि उसका ध्यान
-सूक्ष्मतम वस्तु की ओर सहसा आकर्षित ही नहीं होता। यह सत्त्वगुण का बन्धन
-है। यह स्वर्ण की शृंखला है; परन्तु है तो शृंखला हीभगवान् कहते हैं कि
-सत्त्वगुण सुख संग और ज्ञान के साथ आसक्ति से बांध देता है। एक बार जब कोई
-व्यक्ति रचनात्मक चिन्तन तथा सदाचार और ज्ञान के अनुप्राणित जीवन के
-सात्त्विक आनन्द का अनुभव कर लेता है; तब उसमें वह इतना आसक्त हो जाता है
-कि फिर उसके लिये वह अपने सर्वस्व का भी त्याग करने के लिये तत्पर रहता है।
-विज्ञान को अपना जीवन समर्पित किये हुये प्रयोगशाला में कार्यरत एक सच्चा
-वैज्ञानिक क्षुधा और व्याधि से दुर्बल अपनी चित्रशाला में चित्रांकन कर रहा
-चित्रकार समाज द्वारा बहिष्कृत सार्वजनिक उद्यानों में रहकर अपनी कल्पनाओं;
-भावों और शब्दों के ही आनन्द में निमग्न एक कवि क्रूर उत्पीड़न को सहने
-वाले देशभक्त दीर्घकाल तक देश निष्कासन का जीवन जीने वाले राजनीतिज्ञ
-मृत्यु का आलिंगन करने वाले पर्वतारोही ये सब उदाहरण ऐसे पुरुषों के हैं;
-जिन्हें सात्त्विक आनन्द का अनुभव होता है और जो उसी में आसक्त हो जाते
-हैं; जैसे स्थूल बुद्धि के लोग धन तथा अन्य भौतिक वस्तुओं के परिग्रह में
-आसक्त रहते हैं। रजोगुण का बन्धन निम्न प्रकार से होता है
+॥14.6॥ विज्ञान की सभी शाखाओं में इस तथ्य को स्वीकार किया गया है कि किसी वस्तु के लक्षणों का वर्णन किये बिना उसे परिभाषित नहीं किया जा सकता है। किसी रोग या किसी भावना के विषय में भी यही बात सत्य है। इसी प्रकार इन गुणों की भी अपने आप में कोई परिभाषा नहीं दी जा सकती। आगे के श्लोकों में यह वर्णन किया गया है कि इन गुणों के लक्षण क्या हैं तथा जब कभी कोई गुण अधिक प्रबल हो जाता है; तब उससे प्रभावित व्यक्ति का व्यवहार किस प्रकार होता है। निसन्देह; यह लक्षणात्मक वर्णन हम साधकों के लिए अधिक सहायक होगा; क्योंकि हम अपने मन में उठने वाले विचारों एवं भावनाओं का निरीक्षण और विश्लेषण कर यह निश्चित कर सकेंगे कि किसी क्षण विशेष में हम कौन से गुण के वश में हैं। इस प्रकार; उस प्रभाव के बन्धन से मुक्त होने का प्रयत्न भी हम कर सकेंगे। निर्मल होने से सत्त्वगुण प्रकाशमय है जिस प्रकार जल स्वत शुद्ध होता है; परन्तु अन्य मिश्रणों से अशुद्ध बन जाता है। उसी प्रकार सत्त्वगुण भी स्वत निर्मल होने से प्रकाशक अर्थात् आत्मचैतन्य को स्पष्ट प्रतिबिम्बित करने वाला है। उसमें न रजोगुण का विक्षेप है न तमोगुण का घोर अज्ञान। अनामय इस शब्द का अर्थ है उपद्रवरहित अर्थात् दोषरहित। आत्मस्वरूप का अज्ञान तथा उससे उत्पन्न अहंकार और स्वार्थ ही मूल दोष हैं; जिनसे अन्य अनर्थों की उत्पत्ति होती है। ये दोष रजोगुण और तमोगुण से ही उत्पन्न होते हैं। इसलिये यहाँ कहा गया है कि सत्त्वगुण स्वत इन दोषों से रहित है। यद्यपि सत्त्वगुण निर्मल है तथापि वह भी बन्धनकारक होता है। उससे उत्पन्न होने वाले बंधनों का निर्देश यहाँ किया गया है। सत्त्वगुण सुख और ज्ञान की आसक्ति से जीव को बांधता है अपने आनन्दस्वरूप को न जानकर जीव सदैव विषयों में ही सुख की खोज करता रहता है। यह अज्ञान तमोगुण का लक्षण है तथा विषयों में सुख की कल्पना और विक्षेप रजोगुण का लक्षण है। प्रयत्नों के फलस्वरूप जब कभी इष्ट विषय की प्राप्ति होती है; तब क्षणभर के लिये विक्षेपों की शान्ति हो जाती है। उस शान्त स्थिति में आत्मा का आनन्द अभिव्यक्त होता है। परन्तु जीव यही समझता है कि वह सुख उसे विषय से प्राप्त हुआ है और मन की उस सुख वृत्ति के साथ तादात्म्य करके कहता है; मैं सुखी हूँ। इस प्रकार; विषयोपभोग से उत्पन्न यह सुखवृत्ति क्षेत्र का धर्म होने पर भी उसे अपना धर्म समझ कर उसमें आसक्त होना ही सत्त्वगुण से उत्पन्न हुआ बंधन है। सत्त्वगुण प्रधान बुद्धि स्वभावत स्थिर होती है। इसलिये उसमें चैतन्य का प्रकाश स्पष्टरूप से प्रतिबिम्बित होता है। इस प्रतिबिम्बित प्रकाश को ही हम बुद्धि का प्रकाश कहते हैं; जिसके द्वारा हमें विषयों का ज्ञान होता है। यही कारण है कि इस गुण के न्यूनाधिक्य के कारण ही सभी व्यक्तियों की बौद्धिक क्षमता एक समान नहीं होती। इस प्रकार; बुद्धि के इस प्रकाश से प्रकाशित होकर विषय के ज्ञान की वृत्ति अन्तकरण में उदित होती है मनुष्य इसी वृत्ति के साथ तादात्म्य करके अभिमानपूर्वक कहता है; मैं इस वस्तु का ज्ञाता हूँ। यहाँ भी क्षेत्र के धर्म के साथ तादात्म्य है और यही ज्ञान से आसक्ति का बन्धन है। इन दोनों का सरल अर्थ यह भी है कि जब मनुष्य को सूक्ष्मतर सुख या ज्ञान का अनुभव हो जाता है; तब उसका मन उसी में इतना अधिक आसक्त होकर रमता है कि उसका ध्यान सूक्ष्मतम वस्तु की ओर सहसा आकर्षित ही नहीं होता। यह सत्त्वगुण का बन्धन है। यह स्वर्ण की शृंखला है; परन्तु है तो शृंखला हीभगवान् कहते हैं कि सत्त्वगुण सुख संग और ज्ञान के साथ आसक्ति से बांध देता है। एक बार जब कोई व्यक्ति रचनात्मक चिन्तन तथा सदाचार और ज्ञान के अनुप्राणित जीवन के सात्त्विक आनन्द का अनुभव कर लेता है; तब उसमें वह इतना आसक्त हो जाता है कि फिर उसके लिये वह अपने सर्वस्व का भी त्याग करने के लिये तत्पर रहता है। विज्ञान को अपना जीवन समर्पित किये हुये प्रयोगशाला में कार्यरत एक सच्चा वैज्ञानिक क्षुधा और व्याधि से दुर्बल अपनी चित्रशाला में चित्रांकन कर रहा चित्रकार समाज द्वारा बहिष्कृत सार्वजनिक उद्यानों में रहकर अपनी कल्पनाओं; भावों और शब्दों के ही आनन्द में निमग्न एक कवि क्रूर उत्पीड़न को सहने वाले देशभक्त दीर्घकाल तक देश निष्कासन का जीवन जीने वाले राजनीतिज्ञ मृत्यु का आलिंगन करने वाले पर्वतारोही ये सब उदाहरण ऐसे पुरुषों के हैं; जिन्हें सात्त्विक आनन्द का अनुभव होता है और जो उसी में आसक्त हो जाते हैं; जैसे स्थूल बुद्धि के लोग धन तथा अन्य भौतिक वस्तुओं के परिग्रह में आसक्त रहते हैं। रजोगुण का बन्धन निम्न प्रकार से होता है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।14.6।। हे निष्पाप अर्जुन ! इन (तीनों) में, सत्त्वगुण निर्मल होने से
-प्रकाशक और अनामय (निरुपद्रव, निर्विकार या निरोग) है; (वह जीव को) सुख की
-आसक्ति से और ज्ञान की आसक्ति से बांध देता है।।
+॥14.6॥ हे निष्पाप अर्जुन ! इन (तीनों) में, सत्त्वगुण निर्मल होने से प्रकाशक और अनामय (निरुपद्रव, निर्विकार या निरोग) है; (वह जीव को) सुख की आसक्ति से और ज्ञान की आसक्ति से बांध देता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे निष्पाप! उन तीनों गुणोंमें सत्त्वगुण तो निर्मल होनेके कारण प्रकाश करनेवाला और विकाररहित है[५], वह सुखके सम्बन्धसे और ज्ञानके सम्बन्धसे अर्थात् उसके अभिमानसे बाँधता है[६]॥६॥
+
+[५]:सत्त्वगुणका स्वरूप सर्वथा निर्मल है, उसमें किसी भी प्रकारका कोई दोष नहीं है; इसी कारण वह प्रकाशक और अनामय है। उससे अन्तःकरण और इन्द्रियोंमें प्रकाशकी वृद्धि होती है; एवं दुःख, विक्षेप, दुर्गुण और दुराचारोंका नाश होकर शान्तिकी प्राप्ति होती है।
+
+[६]:‘सुख’ शब्द यहाँ गीताके अठारहवें अध्यायके छत्तीसवें और सैंतीसवें श्लोकोंमें जिसकेन लक्षण बतलाये गये हैं, उस ‘सात्त्विक सुख’ का वाचक है। उस सुखकी प्राप्तिके समय जो ‘मैं सुखी हूँ’ इस प्रकार अभिमान हो जाता है तथा ‘ज्ञान’ बोधशक्तिका नाम है; उसके प्रकट होनेपर जो उसमें ‘मैं ज्ञानी हूँ’, ऐसा अभिमान हो जाता है; वह उसे गुणातीत अवस्थासे वंचित रख देता है, अतः यही सत्त्वगुणका जीवात्माको सुख और ज्ञानके संगसे बाँधना है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥14.6॥ हे आनघ (पापरहित), उन में से सत्त्व निर्मल और प्रकाशमयी, पीडा रहित होने के कारण सुख के संग और ज्ञान द्वारा आत्मा को बाँधता है ।
 </details>
 </details>
 

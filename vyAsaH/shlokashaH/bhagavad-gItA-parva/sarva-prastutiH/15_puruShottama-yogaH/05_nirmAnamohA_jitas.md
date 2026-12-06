@@ -16,7 +16,7 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/05_nirmAnamohA_jitas.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 निर्मानमोहा जितसङ्गदोषा  
 अध्यात्मनित्या विनिवृत्तकामाः।  
@@ -35,6 +35,7 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 ॥15.5॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-शेष-व्याख्या (15.4)</summary>
 
 \[15.5\] इत्यादि-समनन्तर-ग्रन्थानुसन्धानेनाह -- **अज्ञानादि-निवृत्तय** इति।  
@@ -61,6 +62,7 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 एवं मां शरणम् उपगम्य
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥15.5॥ अस्मिन्न् अर्थे "**निर्मानमोहाः**" इत्याद्य् अनन्तर-वाक्यम् अपि "**यतः**" \[15।4\] इत्य् उक्तस्य विवरणतया सुसङ्गतम् इत्य् अभिप्रायेणाह -- **एवम्** इति।
@@ -70,6 +72,7 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 **निर्मानमोहाः** -- निर्गतानात्मात्माभिमान-रूप-मोहाः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, when they have taken refute in Me, become free from 'perverse notions conerning the self', namely, become free from the delusion in the form of misconceiving the non-self (body) as the self;
@@ -85,6 +88,7 @@ Thus, when they have taken refute in Me, become free from 'perverse notions cone
 **जितसङ्गदोषाः** -- जित-गुण-मय-भोग-सङ्गाख्य-दोषाः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'victorious over the evil of attachment', namely, victorious over the evil known as attachment to sense-objects consisting of the Gunas;
@@ -99,6 +103,7 @@ Thus, when they have taken refute in Me, become free from 'perverse notions cone
 **अध्यात्मनित्याः** -- आत्मनि यज् ज्ञानं तद् अध्यात्मम्, आत्म-ध्यान-निरताः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'ever devoted to self', namely completely absorbed in the knowledge of the self which is called Adhyatma or knowledge about the self;
@@ -116,6 +121,7 @@ Thus, when they have taken refute in Me, become free from 'perverse notions cone
 **विनिवृत्त**-तद्-इतर-कामाः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 when they have 'turned away from desires' other than this self-knowledge;
@@ -133,6 +139,7 @@ when they have 'turned away from desires' other than this self-knowledge;
 **सुखदुःखसञ्ज्ञैर् द्वन्द्वैश्** च **विमुक्ता**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 when they are liberated from 'dualities called pleasure and pain' -
@@ -148,6 +155,7 @@ when they are liberated from 'dualities called pleasure and pain' -
 **अमूढा** आत्मानात्म-स्वभाव-ज्ञास्
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 such 'undeluded souls', namely, those who are able to discern the natures of self and non-self,
@@ -168,6 +176,7 @@ such 'undeluded souls', namely, those who are able to discern the natures of sel
 **तद् अव्ययं पदं गच्छन्ति** -- अनवच्छिन्न-ज्ञानाकारम् आत्मानं यथावस्थितं प्राप्नुवन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 attain to that 'imperishable status'. They attain the self as It is, in the form of infinite knowledge.
@@ -195,6 +204,7 @@ attain to that 'imperishable status'. They attain the self as It is, in the form
 **मां शरणम्** उपागतानां मत्-प्रसादाद् एव ताः सर्वाः प्रवृत्तयः सुशक्याः सिद्धि-पर्यन्ता भवन्तीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Conseently for those who seek refuge in Me, all actions become easy of performance till perfection is attained by My grace.
@@ -210,6 +220,22 @@ Conseently for those who seek refuge in Me, all actions become easy of performan
 <details><summary>Govindacharya</summary>
 
 'That enduring state, only those enlightened reach, who are rid of love for non-self;—those victors over the evils of attachment;—the soul-absorbed;—the weaned from lusts;—the freed from the 'pairs' of joys and griefs;'—
+
+Attaining to Me as their Shelter or Saviour, they become rid of such illusions as the love of non-self (or non-soul).
+
+The evils of attachment are those of attachment to Guṇa-impregnate enjoyments. They conquer this.
+
+Adhyātma-nityāḥ: adhyātma is soul-knowledge; who-so are engrossed in that knowledge are the soul-absorbed.
+
+Lust-weaned = Those from whom all other appetites save the one for soul alone, have departed.
+
+And they become delivered from the 'pairs of opposites' characterized as joys and griefs.
+
+Enlightened = Ripe in the wisdom discriminating between soul-nature and non-soul nature.
+
+Avyayam padam = Enduring state: is the realization of the true nature of ātma, in its unbounded-intelligence-characterized state (or infinitely expanded consciousness).
+
+To those who claim Me as their Saviour (or Protector), all the several stages of the aforesaid (spiritual) character forming are effected through My sole agency. Those states are easily traversed through till perfection (or the goal) is reached.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -527,6 +553,11 @@ denoting Jivatma svarupa is inline with what is going to be told next as मम 
 
 etc.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“One has to get out of the delusion of all perverted notions (identifying the Self with the body and Who that Supreme-Lord – Bhagavaan is, who can grant Salvation to all the imprisoned-Souls), win over the evil of all attachments (to sense-objects), be ever devoted to the Self (established in the knowledge of the Self and the Super-Self – Bhagavaan Sri-Krishna), turn away from all desires (which are prohibited by the Scriptures and which lead to further bondage) and get liberated from the dualities like pleasure-pain etc.., Only that person who is completely undeluded, will attain that imperishable state (attain the Supreme Self, Bhagavaan Sri-Krishna in Sri-VaikunTam).
+</details>
 </details>
 
 </div>
@@ -537,134 +568,131 @@ etc.
 <details><summary>शङ्करः</summary>
 
 ॥15.5॥ --,**निर्मान-मोहाः** मानश् च मोहश् च मानमोहौ; तौ निर्गतौ येभ्यः  
-ते निर्मान-मोहाः मान-मोह-वर्जिताः।  
-**जित-सङ्ग-दोषाः** सङ्ग एव दोषः सङ्ग-दोषः; जितः सङ्ग-दोषः यैः ते जित-सङ्ग-दोषाः।  
-**अध्यात्म-नित्याः** परमात्म-स्वरूपालोचन-नित्याः तत्-पराः।  
-**विनिवृत्त-कामाः** विशेषतो निर्लेपेन निवृत्ताः कामाः येषां ते विनिवृत्त-कामाः यतयः संन्यासिनः **द्वन्द्वैः** प्रियाप्रियादिभिः **विमुक्ताः सुख-दुःख-संज्ञैः** परित्यक्ताः **गच्छन्ति अमूढाः**  
-मोह-वर्जिताः **पदम् अव्ययं तत्** यथोक्तम्॥  
-तद् एव पदं पुनः विशेष्यते --,
-</details>
+ते निर्मान-मोहाः मान-मोह-वर्जिताः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.5॥ --,**निर्मानमोहाः** मानश्च मोहश्च मानमोहौ; तौ निर्गतौ येभ्यः ते निर्मानमोहाः मानमोहवर्जिताः। **जितसङ्गदोषाः** सङ्ग एव दोषः सङ्गदोषः; जितः सङ्गदोषः यैः ते जितसङ्गदोषाः। **अध्यात्मनित्याः** परमात्मस्वरूपालोचननित्याः तत्पराः। **विनिवृत्तकामाः** विशेषतो निर्लेपेन निवृत्ताः कामाः येषां ते विनिवृत्तकामाः यतयः संन्यासिनः **द्वन्द्वैः** प्रियाप्रियादिभिः **विमुक्ताः सुखदुःखसंज्ञैः** परित्यक्ताः **गच्छन्ति अमूढाः** मोहवर्जिताः **पदम् अव्ययं तत्** यथोक्तम्॥ तदेव पदं पुनः विशेष्यते --,
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-15.5 Amudhah, the wise ones, who are devoid of delusion; who are
-nirmana-mohah, free from (nir) pride (mana) and non-discrimination
-(moha); jita-sanga-dosah, who have conered (jita) the evil (dosa) of
-association (sanga)-association itself being the evil; those who have
-conered that; adhyatma-nityah, who are ever devoted to spirituality,
-ever engaged in reflecting on the nature of the supreme Self; engrossed
-in that; \[Engrossed in hearing, reflecting and meditating on the
-Self.\] vinivrtta-kamah, who are completely (vi) free from (nivrtta)
-desires (kamah), whose desires have completely gone away without trace
-(ni), the men of self-control, the monks; vimuktah, who are free from,
-have got rid of; dvandvaih, the dualities-likes, dislikes, etc.;
-sukha-duhkha-sanjnaih, called happiness and sorrow; gacchanti, reach;
-tat, that; avyayam, undecaying; padam, State, as has been described
-above. The very State is being elaborated again:
-</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.5॥ उस परमपदको कैसे पुरुष प्राप्त करते हैं सो कहते हैं --, जो
-मानमोहसे मुक्त हैं -- जिनका अभिमान और अज्ञान नष्ट हो गया है; ऐसे जो
-मानमोह से रहित हैं; जो,जितसङ्गदोष हैं -- जिन्होंने आसक्तिरूप दोषको जीत
-लिया है; जो नित्य अध्यात्मविचारमें लगे हुए हैं -- सदा परमात्माके
-स्वरूपकी आलोचना करनेमें तत्पर हैं; जो कामनासे रहित हैं -- जिनकी समस्त
-कामनाएँ निर्लेपभावसे ( मूलसहित ) निवृत्त हो गयी हैं; ऐसे यति -- संन्यासी
-जो कि सुखदुःख नामक प्रिय और अप्रिय आदि द्वन्द्वोंसे छूटे हुए हैं; वे
-मोहरहित ज्ञानी; उस उपर्युक्त अविनाशी पदको पाते हैं।
+॥15.5॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.5॥ परिमार्गण-पूर्वकं वैष्णवं पदं गच्छताम् अङ्गान्तराण्याकाङ्क्षा-पूर्वकं
-कथयति -- **कथम् इत्य्-आदिना।** मानो ऽहंकारः;  
-मोहस्त्वविवेकः; जित-सङ्ग-दोषाः
-शत्रु-मित्र-संनिधाव् अपि द्वेष-प्रीति-वर्जिता इत्य् अर्थः।  
-तत्-परत्वं
-श्रवणादि-निष्ठत्वं; संन्यासिनो वैराग्य-द्वारा त्यक्त-सर्व-कर्माण इत्य् अर्थः।
-आदि-शब्देन तद्धेतुग्रहः।  
-मोह-वर्जितत्वम् उक्त-हेतुतः संजात-सम्यग्धीत्वम्।
+॥15.5॥ परिमार्गण-पूर्वकं वैष्णवं पदं गच्छताम् अङ्गान्तराण्याकाङ्क्षा-पूर्वकं कथयति -- **कथम् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+माऩम्, मोहत्तिलिरुन्दु विडुबट्टवर्गळ् ऎऩ्ऱाल् अबिमाऩमुम् अक्ञाऩमुम् ऎवर्गळुक्कु नष्टमागिविट्टदो अवर्गळ्। = निर्माऩमोहा: ऎवर्गळ् पऱ्ऱु अऱ्ऱु इरुक्किऱार् कळो अवर्गळ् पऱ्ऱैजॆयित्तवर्गळ् = जिदसङ्गदोषा:, पर मात्म स्वरूबत्तैप् पऱ्ऱिये ऎप्पॊऴुदुम् अन्द परमागवे इरुप्पवर्गळ् अत्यात्मनित्या:, ऎवर्गळुक्कु ऎल्लाक्कामऩैगळुम् मूलत्तुडऩ् निविर्त्ति आगिविट्टदो अवर्गळ् निविर्त्त कामा:, सन्नियासिगळ् पिरियम्, अप्रियम् इवैगळिलिरुन्दु विडु पट्टवर्गळ्। सुगदुक्कम् ऎऩ्बवैगळिलिरुन्दुम् विडुबट्टु मोह मऱ्ऱवर्गळागि नासमऱ्ऱबदत्तै मुऩ्बु कूऱियवाऱु अडैगिऱार्गळ्।
+
+</details>
+
+</details>
+
+  
+**जित-सङ्ग-दोषाः** सङ्ग एव दोषः सङ्ग-दोषः; जितः सङ्ग-दोषः यैः ते जित-सङ्ग-दोषाः।   
+**अध्यात्म-नित्याः** परमात्म-स्वरूपालोचन-नित्याः तत्-पराः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उस परमपदको कैसे पुरुष प्राप्त करते हैं सो कहते हैं --, जो मानमोहसे मुक्त हैं -- जिनका अभिमान और अज्ञान नष्ट हो गया है; ऐसे जो मानमोह से रहित हैं; जो,जितसङ्गदोष हैं -- जिन्होंने आसक्तिरूप दोषको जीत लिया है; जो नित्य अध्यात्मविचारमें लगे हुए हैं -- सदा परमात्माके स्वरूपकी आलोचना करनेमें तत्पर हैं; जो कामनासे रहित हैं -- जिनकी समस्त कामनाएँ निर्लेपभावसे ( मूलसहित ) निवृत्त हो गयी हैं; ऐसे यति -- संन्यासी जो कि सुखदुःख नामक प्रिय और अप्रिय आदि द्वन्द्वोंसे छूटे हुए हैं; वे मोहरहित ज्ञानी; उस उपर्युक्त अविनाशी पदको पाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मानो ऽहंकारः;  
+मोहस्त्वविवेकः; जित-सङ्ग-दोषाः शत्रु-मित्र-संनिधाव् अपि द्वेष-प्रीति-वर्जिता इत्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+**विनिवृत्त-कामाः** विशेषतो निर्लेपेन निवृत्ताः कामाः येषां ते विनिवृत्त-कामाः यतयः संन्यासिनः **द्वन्द्वैः** प्रियाप्रियादिभिः **विमुक्ताः सुख-दुःख-संज्ञैः** परित्यक्ताः **गच्छन्ति अमूढाः**  
+मोह-वर्जिताः **पदम् अव्ययं तत्** यथोक्तम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+15.5 Amudhah, the wise ones, who are devoid of delusion; who are nirmana-mohah, free from (nir) pride (mana) and non-discrimination (moha); jita-sanga-dosah, who have conered (jita) the evil (dosa) of association (sanga)-association itself being the evil; those who have conered that; adhyatma-nityah, who are ever devoted to spirituality, ever engaged in reflecting on the nature of the supreme Self; engrossed in that; \[Engrossed in hearing, reflecting and meditating on the Self.\] vinivrtta-kamah, who are completely (vi) free from (nivrtta) desires (kamah), whose desires have completely gone away without trace (ni), the men of self-control, the monks; vimuktah, who are free from, have got rid of; dvandvaih, the dualities-likes, dislikes, etc.; sukha-duhkha-sanjnaih, called happiness and sorrow; gacchanti, reach; tat, that; avyayam, undecaying; padam, State, as has been described above.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्-परत्वं श्रवणादि-निष्ठत्वं; संन्यासिनो वैराग्य-द्वारा त्यक्त-सर्व-कर्माण इत्य् अर्थः। आदि-शब्देन तद्धेतुग्रहः। मोह-वर्जितत्वम् उक्त-हेतुतः संजात-सम्यग्धीत्वम्।
+
+</details>
+
+</details>
+
+  
+तद् एव पदं पुनः विशेष्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The very State is being elaborated again:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऱुबडियुम् अन्दप् पदत्तैच् चिऱप्पित्तुक् कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥15.5॥ एवम् ऐकान्तिकस्य सुखस्याच्छादकं संसाराश्वत्थं तच्-छेदकम् असङ्ग-शस्त्रं
-चोक्त्वा तस्य सुखस्य प्राप्ताव् अधिकारिणं तस्य स्वरूपं चाह द्वाभ्याम् --
-**निर्मानेति।** मानो दर्पः।  
+॥15.5॥ एवम् ऐकान्तिकस्य सुखस्याच्छादकं संसाराश्वत्थं तच्-छेदकम् असङ्ग-शस्त्रं चोक्त्वा तस्य सुखस्य प्राप्ताव् अधिकारिणं तस्य स्वरूपं चाह द्वाभ्याम् -- **निर्मानेति।** मानो दर्पः।  
 मोहो विपर्ययस् तद् रहिताः निर्मान-मोहाः।  
-जितः
-सङ्गः कर्ताहमित्य् अभिमानः दोषो रागादिश् च यैस्ते जित-सङ्ग-दोषाः।  
-अध्यात्मं
-आत्मनि नित्याः निष्ठावन्तः आत्म-ध्यान-परा इति यावत्।  
-विनिवृत्त-कामाः
-त्यक्त-सर्व-परिग्रहाः।  
-द्वन्द्वैः सुख-दुःखेत्युपलक्षणं शीतोष्णादीनाम् अपि।
-तैर्विमुक्तास्तिति-क्षावन्त इत्य् अर्थः।  
-अमूढाः विद्यया ऽविद्या-नाशं कृतवन्तः।
-तत्-पदं अव्ययं अपुनर्-आवृत्ति गच्छन्ति।
+जितः सङ्गः कर्ताहमित्य् अभिमानः दोषो रागादिश् च यैस्ते जित-सङ्ग-दोषाः।  
+अध्यात्मं आत्मनि नित्याः निष्ठावन्तः आत्म-ध्यान-परा इति यावत्।  
+विनिवृत्त-कामाः त्यक्त-सर्व-परिग्रहाः।  
+द्वन्द्वैः सुख-दुःखेत्युपलक्षणं शीतोष्णादीनाम् अपि। तैर्विमुक्तास्तिति-क्षावन्त इत्य् अर्थः।  
+अमूढाः विद्यया ऽविद्या-नाशं कृतवन्तः। तत्-पदं अव्ययं अपुनर्-आवृत्ति गच्छन्ति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥15.5॥ कथं-भूतास् तत्-पदं गच्छन्तीत्याकाङ्क्षायां परिमार्गगपूर्वकं
-तद् वैष्णवं पदं गच्छतां लक्षणान्याह -- निर्मान-मोहा इति।  
-अमूढाः
-मोहेनानाद्यज्ञानेन रहिताः सभ्यग्-ज्ञानवन्तः तद् यथोक्तम् आवृत्तिर् अहितं
-वैष्णवं पदं मोक्षाख्यं गच्छन्ति मुक्ता भवन्ति।  
-मानो-ऽहंकारो मोहो ऽविवेकः
-तौ निर्गतौ येभ्यः।  
+॥15.5॥ कथं-भूतास् तत्-पदं गच्छन्तीत्याकाङ्क्षायां परिमार्गगपूर्वकं तद् वैष्णवं पदं गच्छतां लक्षणान्याह -- निर्मान-मोहा इति।  
+अमूढाः मोहेनानाद्यज्ञानेन रहिताः सभ्यग्-ज्ञानवन्तः तद् यथोक्तम् आवृत्तिर् अहितं वैष्णवं पदं मोक्षाख्यं गच्छन्ति मुक्ता भवन्ति।  
+मानो-ऽहंकारो मोहो ऽविवेकः तौ निर्गतौ येभ्यः।  
 अतए जित-सङ्ग-दोषाः जितः पुत्रादि-सङ्गएव दोषो यैः।  
-यत इति
-वा।  
+यत इति वा।  
 शत्रु-मित्रादि-सन्निधाव् अपि द्वेष-प्रीति-वर्जिता इति भाष्यटीकाकृतः।  
-अतएव
-यतो वाध्यात्म-नित्याः अध्यात्मनि परमात्म-स्वरुपालो चने
-नित्यास् तत्-पराः-ब्रह्म-संस्थो ऽभृतत्वम् एति तन्-निष्ठस्य मोक्षोपदेशात् इति
-श्रुति-सूत्राभ्याम्।  
-अतए यतो वा विनिवृत्त-कामा विशेषतो वा सनारहिताः
-निवृत्ताः कामा विषयाभिलाषा येषां ते।  
-विनिवृत्त-कामानां
-परत्व-वेद्य-लक्षणम् आह।  
-द्वन्द्वैः प्रियाप्रियादि-भूः सुख-दुःख-संज्ञैः
-विमुक्ताः स्वयमेवानायासेनैव परित्यक्ता येषां ते।  
-विनिवृत्त-कामानां
-परत्व-वेद्य-लक्षणम् आह।  
-द्वन्द्वैः प्रियाप्रियादिभि सुख-दुःख-संज्ञैः विमुक्ताः
-स्वयमेवानायासेनैव परित्यक्ता एतादृशैर् लक्षणऐः संपन्ना अमूढा वैष्णवं पदं
-गच्छन्ति।  
-अतः तत्-पद-प्राप्तिम् इच्छताम् एतानि तत्-प्राप्त्य्-अङ्गानि
-यत्नेनाभ्य-सनीयानीति भावः।
+अतएव यतो वाध्यात्म-नित्याः अध्यात्मनि परमात्म-स्वरुपालो चने नित्यास् तत्-पराः-ब्रह्म-संस्थो ऽभृतत्वम् एति तन्-निष्ठस्य मोक्षोपदेशात् इति श्रुति-सूत्राभ्याम्।  
+अतए यतो वा विनिवृत्त-कामा विशेषतो वा सनारहिताः निवृत्ताः कामा विषयाभिलाषा येषां ते।  
+विनिवृत्त-कामानां परत्व-वेद्य-लक्षणम् आह।  
+द्वन्द्वैः प्रियाप्रियादि-भूः सुख-दुःख-संज्ञैः विमुक्ताः स्वयमेवानायासेनैव परित्यक्ता येषां ते।  
+विनिवृत्त-कामानां परत्व-वेद्य-लक्षणम् आह।  
+द्वन्द्वैः प्रियाप्रियादिभि सुख-दुःख-संज्ञैः विमुक्ताः स्वयमेवानायासेनैव परित्यक्ता एतादृशैर् लक्षणऐः संपन्ना अमूढा वैष्णवं पदं गच्छन्ति।  
+अतः तत्-पद-प्राप्तिम् इच्छताम् एतानि तत्-प्राप्त्य्-अङ्गानि यत्नेनाभ्य-सनीयानीति भावः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥15.5॥ परिमार्गण-पूर्वकं वैष्णवं पदं गच्छताम् अङ्गान्तराण्याह --
-निर्मानेति।  
-मानो ऽहंकारो गर्वो मोहस्त्व् अविवेको विपर्ययो वा ताभ्यां
-निष्क्रान्ता निर्मान-मोहास्तौ निर्गतौ येभ्यस् ते वा।  
-तथाहंकाराविवेकाभ्यां
-रहिता इति यावत्।  
-जित-सङ्ग-दोषाः प्रियाप्रिय-संनिधाव् अपि राग-द्वेष-वर्जिता इति
-यावत्।  
+॥15.5॥ परिमार्गण-पूर्वकं वैष्णवं पदं गच्छताम् अङ्गान्तराण्याह -- निर्मानेति।  
+मानो ऽहंकारो गर्वो मोहस्त्व् अविवेको विपर्ययो वा ताभ्यां निष्क्रान्ता निर्मान-मोहास्तौ निर्गतौ येभ्यस् ते वा।  
+तथाहंकाराविवेकाभ्यां रहिता इति यावत्।  
+जित-सङ्ग-दोषाः प्रियाप्रिय-संनिधाव् अपि राग-द्वेष-वर्जिता इति यावत्।  
 अध्यात्म-नित्याः परमात्म-स्वरूपालोचन तत्-पराः।  
-विनिवृत्त-कामाः विशेषतो
-निरवशेषेण निवृत्ताः कामा विषय-भोगा येषां ते।  
-विवेक-वैराग्य-द्वारा
-त्यक्त-सर्व-कर्माण इत्य् अर्थः।  
-द्वन्द्वैः शीतोष्ण-क्षुत्-पिपासादिभिः
-सुख-दुःख-संज्ञैः सुख-दुःख-हेतुत्वात् सुख-दुःख-नामकैः।  
-सुख-दुःख-सङ्गैः इति
-पाठान्तरे सुख-दुःखाभ्यां सङ्गः संबन्धो येषां तैः
-सुख-दुःख-सङ्गैर् द्वन्द्वैर् विमुक्ताः परित्यक्ता अमूढा
-वेदान्त-प्रमाण-संजात-सम्यग्-ज्ञान-निवारितात्म-ज्ञानाः तद् अव्ययं यथोक्तं पदं
-गच्छन्ति।
+विनिवृत्त-कामाः विशेषतो निरवशेषेण निवृत्ताः कामा विषय-भोगा येषां ते।  
+विवेक-वैराग्य-द्वारा त्यक्त-सर्व-कर्माण इत्य् अर्थः।  
+द्वन्द्वैः शीतोष्ण-क्षुत्-पिपासादिभिः सुख-दुःख-संज्ञैः सुख-दुःख-हेतुत्वात् सुख-दुःख-नामकैः।  
+सुख-दुःख-सङ्गैः इति पाठान्तरे सुख-दुःखाभ्यां सङ्गः संबन्धो येषां तैः सुख-दुःख-सङ्गैर् द्वन्द्वैर् विमुक्ताः परित्यक्ता अमूढा वेदान्त-प्रमाण-संजात-सम्यग्-ज्ञान-निवारितात्म-ज्ञानाः तद् अव्ययं यथोक्तं पदं गच्छन्ति।
 </details>
 
 <details><summary>रामरायः - ५</summary>
@@ -696,6 +724,10 @@ above. The very State is being elaborated again:
 <details><summary>Mahadeva Sastri</summary>
 
 Free from pride and delusion, with the evil of attachment conquered, ever dwelling in the Self, their desires having completely turned away, liberated from the pairs of opposites known as pleasure and pain, the undeluded reach that Goal Eternal.
+
+What sort of persons reach that Goal?—Listen:
+
+Dwelling, etc.: constantly engaged in the contemplation of the nature of the Supreme Self. Their desires, etc: they become saṃnyâsins, all desires having fled without leaving any taint behind. That: described above.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -723,6 +755,17 @@ Free from pride and delusion, with the evil of attachment conquered, ever dwelli
 शीतोष्ण-सुख-दुःख-प्रियाप्रियादिद्वंद्वैर्विमुक्तत्वात् तेषामकामित्वं निरङ्कुशम् इत्यर्थः ।  
 एवं-विशेषण-विशिष्टैः सूरिभिः यत् पदं प्राप्यते तद् एव पुनर्विशिनष्टि—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+निर्गतौ मानमोहावहंकाराविवेकौ येभ्यस्ते, अत एव जितः पुत्रवित्तादिसङ्गरूपो दोषो यैः, अत एव च प्रतिबन्धकाभावाद्ध्यात्म आत्मज्ञाने नित्याः, अत एव ऽरसोऽप्यस्य परं दृष्ट्वा निवर्ततेऽ इति प्रागुक्तेर्विषयतो निरवशेषेण निवृत्ताः कामा विषया येभ्यस्ते, तत एव सुखदुःखसंज्ञैर्द्वन्द्वैर्विमुक्ताः, अत एवंविधा अमूढा निवृत्ताज्ञानाः तदव्ययं त्रिविधपरिच्छेदशून्यं पदं गच्छन्ति ॥  
+तदेव गन्तव्यं पदं विशिनष्टि—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सुखदुःखानि सुखदुःखानि संज्ञा नाम येषां तानि सुखदुःखसंज्ञानि तैः सुखदुःखसंज्ञैः शीतोष्णादिभिः द्वंद्वैः युगलैः विमुक्ताः विशेषेण मुक्ताः विमुक्ताः रहिताः । अत एव अमूढाः ज्ञानिनः भूत्वा अव्ययं विनाशरहितं पदं सर्वाधिष्ठानं प्रत्यग् अंतर्गतं ब्रह्म गच्छंति तादात्म्येन प्राप्नुवंति । अनुभवंतीति भावः ।  
+पराग्दृष्टित्वेन बहिर्दृष्टित्वेन सूर्यादीनां अधिकारितया वर्त्तमानानां अध्यात्मसंबंधेन संसारांतःपातित्वं भवति । मनुष्याणां संसारांतःपातित्वं भवति इति किमुवक्तव्यम् ? इत्याशयेनाह । ममैवांश इति । जीवलोके जीवानां लोकः
 </details>
 </details>
 
@@ -738,13 +781,49 @@ Free from pride and delusion, with the evil of attachment conquered, ever dwelli
 
 <details><summary>जयतीर्थः</summary>
 
-॥15.5॥ तर्हि ब्रह्मज्ञानसाधनं विश्वविमर्शस्तत्र साधनं च
-तत्प्रतिपत्तिरिति समस्तमुक्तं किमुत्तरेण इत्यत आह -- **साधनान्तरमि**ति।
+॥15.5॥ तर्हि ब्रह्मज्ञानसाधनं विश्वविमर्शस्तत्र साधनं च तत्प्रतिपत्तिरिति समस्तमुक्तं किमुत्तरेण इत्यत आह -- **साधनान्तरमि**ति।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Those who are free from pride and delusion, who have subdued the evil of attachment (to the objects of sense), who are ever devoted to the knowledge of Paramâtman, who have especially turned away from desires and have got themselves freed from the pairs of opposites known as pleasure and pain and have got over delusion—those go to that unchanging goal.
+
+A. Known as pleasure and pain: since they are the source of pleasure and pain. The pairs of opposites are: profit and loss, victory and defeat, &c. Got over delusion: got over the influence of Rajas and Tamas. Unchanging goal: the glorious Lord Himself. (5.)
+
+A. Of what description is that goal the attainment of which constitutes the highest purpose of man?
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+निर्मानमोहा जितसङ्गदोषा इत्यत्र निर्गतौ मानमोहौ येभ्यस्ते निर्मानमोहाः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+उत्तरभाष्यमवतारयन् वृत्तनिर्गलितमनुवदति– तर्हीति ॥ ‘प्रपत्तेर्विश्वविमर्शोपायत्वे’ इत्यर्थः । समस्तम् आकाङ्क्षितं सर्वम् । साधनान्तरमितीति ॥ ‘ब्रह्मज्ञाने’ इति शेषः ॥
+
+**गीताक्षरार्थस्तु**– ‘एवम् ‘अश्वत्थमेनम्’ इत्यत्र ‘एनमश्वत्थं छित्वा कार्यत्वपरतन्त्र-त्वादिना विमृश्य, परं तत् परिमार्गितव्यम् इति विश्वावमर्शस्य ब्रह्मज्ञानं प्रत्युपायत्वमुक्तम् । ब्रह्मज्ञानस्य किं फलम् इत्याकाङ्खायाम् ‘यस्मिन् गता न निवर्तन्ति भूयः’ इति प्राप्तपरब्रह्म-स्वरूपाणाम् अपुनरावृत्तिलक्षणं फलं चोक्तम् । इदानीं विश्वविमर्शादन्यच्च ब्रह्मज्ञानसाधनं तज्ज्ञानफलं चाव्ययमित्युच्यते– निर्मानेति ॥ निर्गतौ मानमोहौ अहङ्कारमिथ्याप्रत्ययौ येभ्यस्ते निर्मानमोहाः, जितः सङ्गदोषः दुर्जनसङ्गलक्षणदोषो यैस्ते जितसङ्गदोषाः,
+
+‘मृतौ वाऽपि न चाप्येकत्ववादिभिः ।
+
+समत्ववादिभिश्चाहं सङ्गच्छेयं कथञ्चन’
+
+इत्यादेः । अध्यात्मनित्या अध्यात्मे श्रवणादिना परमात्मस्वरूपालोचने नित्या ध्रुवाः परिनिष्ठिताः, विनिवृत्तकामा विशेषतो निवृत्तकाम्यकर्मनिषिद्धविषयाभिलाषाः, सुखदुःखसंज्ञैः सुखदुःखहेतुत्वाद् लक्षणया ‘सुखं दुःखम्’ इति संज्ञा शब्दो येषां तानि तैर् द्वन्द्वैः शीतोष्ण-लाभालाभजयापजयादिरूपैर् विमुक्ता अत एव विमूढा निवृत्ताविद्या रजस्तमस्स्वभावशून्या वा, अव्ययं तत्पदं भगवत्स्वरूपं गच्छन्ति अवगच्छन्ति, ततः प्राप्नुवन्ति च इति, ‘गच्छन्ति’ इत्यस्यार्थद्वयं द्रष्टव्यम् । ‘इदं च साधनान्तरमाह’ इति भाष्येण ‘कीदृशं तत्पदं यत्प्राप्तिः पुरुषार्थः’ इति टीकया च गम्यते । साधनान्तरम् इत्यत्र विश्वविमर्शादन्यद् ब्रह्मज्ञाने साधनं निर्मानत्वादि इत्यर्थस्य प्राप्तिः पुरुषार्थ इत्यस्य स्फुटमवगमादिति ॥ ५ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+तमेव इत्यनेनैवोपायकथने निर्मानम् इति किमर्थम् ? इत्यत आह– साधनान्तरमिति ॥ ५ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+किञ्चित्सादृश्यमात्रेण भिन्नोऽप्यंश इवोच्यते । ईश्वरस्तु यदा त्वस्य शरीरं विशति प्रभुः । मनःषष्ठानीन्द्रियाणि प्रकृतिस्थानि कर्षति ॥ ५-७ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+मानः = अहङ्कारः, गर्वः। मोहस्त्वविवेको विपर्ययो वा। ताभ्यां निर्गताः निर्मानमोहाः। तौ निर्गतौ येभ्यस्ते वा। तथा जितसङ्गदोषाः प्रियाप्रियसन्निधावपि रागद्वेषवर्जिताः। अध्यात्मनित्याः परमात्मस्वरूपालोचनतत्पराः। विनिवृत्तकामाः विशेषतो निवृत्ताः कामा भोगाभिलाषा येषां ते। द्वन्द्वैः शीतोष्णक्षुत्पिपासादिभिः सुखदुःखसञ्ज्ञैः सुखदुःखहेतुत्वात् सुखदुःखनामकैः विमुक्ताः इति। अमूढाः रजस्तमोजन्याज्ञानशून्याः वैचित्यरहिता इत्यर्थः। एतादृशाः तदव्ययं पदं गच्छन्ति । तदेव पदं विशिनष्टि - न तदिति॥
 </details>
 </details>
 
@@ -760,7 +839,7 @@ Those who are free from pride and delusion, who have subdued the evil of attachm
 
 <details><summary>शङ्करनारायणः</summary>
 
-15.3-5 Na rupam., upto avyayam tat. Cutting this \[tree\] etc. Here the action \[of cutting\] mentioned with regard to the alified one \[viz৷৷ the tree\] appropriates for itself, the place (or word) of alification \[viz. the root below\], just as in the case of the injunction : 'Let the man-with-stick recite the Praisa hymns. By this way \[we get the meaning\] : 'Let him cut off the roots tha are grown below. That Abode : The absolutely Tranil One. The changeless Abode is nothing but That.
+15.3-5 Na rupam., upto avyayam tat. Cutting this \[tree\] etc. Here the action \[of cutting\] mentioned with regard to the alified one \[viz. the tree\] appropriates for itself, the place (or word) of alification \[viz. the root below\], just as in the case of the injunction : 'Let the man-with-stick recite the Praisa hymns. By this way \[we get the meaning\] : 'Let him cut off the roots tha are grown below. That Abode : The absolutely Tranil One. The changeless Abode is nothing but That.
 </details>
 </details>
 
@@ -771,25 +850,12 @@ Those who are free from pride and delusion, who have subdued the evil of attachm
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥15.5॥ अन्यान्यपि साधनानि चाह -- निर्मानेति। मानमोहराहित्यं
-सङ्गदोषराहित्यं अध्यात्मज्ञाननित्यत्वं निवृत्तकामत्वं
-सुखदुःखादिद्वन्द्वरहितत्वं चेति। साधनसम्पन्नास्तद्विष्णोः परमं पदं
-सर्वदोषरहितं व्यापि वैकुण्ठात्मकमक्षरं ब्रह्माख्यं यान्तीत्यर्थः।
+॥15.5॥ अन्यान्यपि साधनानि चाह -- निर्मानेति। मानमोहराहित्यं सङ्गदोषराहित्यं अध्यात्मज्ञाननित्यत्वं निवृत्तकामत्वं सुखदुःखादिद्वन्द्वरहितत्वं चेति। साधनसम्पन्नास्तद्विष्णोः परमं पदं सर्वदोषरहितं व्यापि वैकुण्ठात्मकमक्षरं ब्रह्माख्यं यान्तीत्यर्थः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥15.5॥ शरणागतिं विना दोषानिवृत्तौ तत्प्राप्तिर्न भवेदिति शरणागतौ च
-स्यादेवेत्यन्यथा अनिवृत्तित्वाद्दोषनिरूपणपूर्वकं तद्रहितानां
-तत्पदप्राप्तिरुच्यते -- निर्मानमोहा इति। निर्गतौ मानमोहौ येषां ते।
-मानस्तु भगवत्सम्बन्धजः; मोहः स्वरूपाज्ञानात्मकः। तथा जितः सङ्गदोषः
-अवैष्णवादिसङ्गदोषो यैः। अध्यात्मनित्याः
-भगवत्स्वरूपतत्त्वविचारपरिनिष्ठिताः। विनिवृत्तकामाः विशेषेण मनसा
-विचारराहित्येन विनिवृत्तः कामो येभ्यः। सुखदुःखसंज्ञैः
-सांसारिकैर्द्वन्द्वैर्विमुक्ताः। अमूढाः भगवत्परिचिन्तनेन मोहरहिताः;
-तदव्ययं नित्यं पदं गच्छन्ति। यत एतद्दोषरहिता उक्तगुणवन्तश्च गच्छन्ति
-तद्द्वयमपि शरणातिरिक्तसाधनासाध्यं तस्मात् शरणं प्रपद्य इति
-शरणगमनमन्वेषणप्रकार इत्यर्थः।
+॥15.5॥ शरणागतिं विना दोषानिवृत्तौ तत्प्राप्तिर्न भवेदिति शरणागतौ च स्यादेवेत्यन्यथा अनिवृत्तित्वाद्दोषनिरूपणपूर्वकं तद्रहितानां तत्पदप्राप्तिरुच्यते -- निर्मानमोहा इति। निर्गतौ मानमोहौ येषां ते। मानस्तु भगवत्सम्बन्धजः; मोहः स्वरूपाज्ञानात्मकः। तथा जितः सङ्गदोषः अवैष्णवादिसङ्गदोषो यैः। अध्यात्मनित्याः भगवत्स्वरूपतत्त्वविचारपरिनिष्ठिताः। विनिवृत्तकामाः विशेषेण मनसा विचारराहित्येन विनिवृत्तः कामो येभ्यः। सुखदुःखसंज्ञैः सांसारिकैर्द्वन्द्वैर्विमुक्ताः। अमूढाः भगवत्परिचिन्तनेन मोहरहिताः; तदव्ययं नित्यं पदं गच्छन्ति। यत एतद्दोषरहिता उक्तगुणवन्तश्च गच्छन्ति तद्द्वयमपि शरणातिरिक्तसाधनासाध्यं तस्मात् शरणं प्रपद्य इति शरणगमनमन्वेषणप्रकार इत्यर्थः।
 </details>
 </details>
 
@@ -799,12 +865,53 @@ Those who are free from pride and delusion, who have subdued the evil of attachm
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥15.5॥ तत्प्राप्तौ साधनान्तराणि दर्शयन्नाह **-- निर्मानेति।** निर्गतौ
-मानमोहावहंकारमिथ्याभिनिवेशौ येभ्यस्ते; जितः पुत्रादिसङ्गरूपो दोषो
-यैस्ते; अध्यात्मे आत्मज्ञाने नित्याः परिनिष्ठिताः; विशेषेण निवृत्तः कामो
-येभ्यस्ते; सुखदुःखहेतुत्वात् सुखदुःखसंज्ञानि शीतोष्णादीनि द्वन्द्वानि
-तैर्विमुक्ताः; अतएवामूढाः निवृत्ताविद्याः सन्तस्तदव्ययं पदं वैष्णवं
-गच्छन्ति।
+॥15.5॥ तत्प्राप्तौ साधनान्तराणि दर्शयन्नाह **-- निर्मानेति।** निर्गतौ मानमोहावहंकारमिथ्याभिनिवेशौ येभ्यस्ते; जितः पुत्रादिसङ्गरूपो दोषो यैस्ते; अध्यात्मे आत्मज्ञाने नित्याः परिनिष्ठिताः; विशेषेण निवृत्तः कामो येभ्यस्ते; सुखदुःखहेतुत्वात् सुखदुःखसंज्ञानि शीतोष्णादीनि द्वन्द्वानि तैर्विमुक्ताः; अतएवामूढाः निवृत्ताविद्याः सन्तस्तदव्ययं पदं वैष्णवं गच्छन्ति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/15_puruShottama-yogaH/05_nirmAnamohA_jitas.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तत् पदम् एव कीदृशम् इत्य् अपेक्षायाम् आह न तद् इति । औष्ण्य-शैत्यादि-दुःख-रहितं तत् स्व-प्रकाशम् इति भावः । तन् मम परमं धाम सर्वोत्कृष्टम् अजडम् अतीन्द्रियं तेजः सर्व-प्रकाशकम् । यद् उक्तं हरि-वंशे --
+
+तत् परं परमं ब्रह्म सर्वं विभजते जगत् ।  
+ममैव तद् घनं तेजो ज्ञातुम् अर्हसि भारत ॥ [ह्व् २।११४।१२] इति ।
+
+न तत्र सूर्यो भाति न चन्द्र-तारकं नेमा विद्युतो भान्ति कुतो ऽयम् अग्निः । तम् एव भान्तम् अनुभाति सर्वं तस्य भासा सर्वम् इदं विभाति ॥ इति [कठु २।२।१५] श्रुतिभ्यश् च ॥६॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+गन्तव्यं पदं विशिष्यन् परिचाययति न तद् इति । प्रपन्ना यद् गत्वा यतो न निवर्तन्ते । तन् ममैव धाम स्वरूपं परमं श्रीमत् । सर्वावभासका अपि सूर्यादयस् तन् न भासयन्ति प्रकाशयन्ति । न तत्र सूर्यो भाति इत्य् आदि-श्रुतेश् च । सूर्यादिभिर् अप्रकाश्यस् तेषां प्रकाशकः स्व-प्रकाशक-चिद्-विग्रहो लक्ष्मीपतिर् अहम् एव पद-शब्द-बोध्यः प्रपन्नैर् लभ्य इत्य् अर्थः ॥६॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/15_puruShottama-yogaH/05_nirmAnamohA_jitas.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+पुनः कथंभूतास्तत्पदं गच्छन्तीति तान्विशिनष्टि-निर्मानमोहा इति । मानः गर्वपर्यायोऽहंकारः, मोहोऽनात्मन्यात्माभिमानः, निर्गतौ मानमोहौ येभ्यस्ते निर्मानमोहाः । जितौ सङ्गदोषौ रागद्वेषौ यैस्ते जितसङ्गदोषाः । अध्यात्मनित्याः आत्मनि यज्ज्ञानं तदध्यात्मं तस्मिन्नित्यरताः, विनिवृत्तान्यकामाः, सुखदुःखसंज्ञैः सुखदुःखकारणत्वात्सुखदुःखनामकैः शीतोष्णादिभिर्द्वन्द्वैर्विमुक्ताः, अत एवामूढा आत्मानात्माविवेकरहितास्तदव्ययं पदं गच्छन्ति । पूर्वाध्याये उक्तं ब्रह्मभावाख्यं पदं प्राप्यं निरावरणज्ञानमात्मस्वरूपं गच्छन्ति प्राप्नुवन्तीत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+निर्मानमोहाः मानो गर्वः मोह अज्ञानं तद्रहिताः । जितसङ्गदोषाः जितः सङ्गो विषयसम्बन्धस्तदधीनो यो दोषो यैस्ते जितसङ्गदोषाः ।  
+अध्यात्मनित्याः नित्यं सदा अध्यात्मासक्तचित्ताः देहेन्द्रियसहाकारेणेष्टलिङ्गमष्टविधोपचारैरर्चयन्तस्तदानीमेव हृदयस्थं प्राणलिङ्गमपि ध्यानयोगेन निर्मले मनसि अनुभवन्तः । एवं बहिरन्तश्च परमात्माभियुक्ताः । अत एव विनिवृत्तकामाः संपूर्णतया निवृत्तविषयाभिलाषाः । सुखदुःखसंज्ञैः सुखदुःखलाभालाभजयापजयादिरूपैः द्वन्द्वैर्विमुक्ताः परित्यक्ताः । अत एव अमूढाः विवेकिनः । एतादृशा एव अव्ययं शाश्वतं तत्पदं स्थानं शिवयोगप्राप्यमनामयमृतमयं ब्रह्मस्थानं गच्छन्ति ।  
+जगत्येकैकवस्तुदर्शनेनापि तदन्तर्गतस्य सद्रूपस्य परमात्मनः स्फूर्त्या साधकः सुषुम्नामार्गेण ब्रह्मस्थानापन्नं शिरः प्रविश्य तत्रत्ये भावरूपे महालिङ्गे समरसतया व्यवहरति सः न कदापि दुःखहृदयद्वारा अमृतस्थाने शिरसि निविष्टास्सन्तः शिवभावेन यदि व्यवहरेयुस्तदा संपत्स-मृद्धिवैभवमत्रैवाधिकतया संशोभेत ।  
+तादृश एव अमृतानुभविनः
+
+देहावसानेऽपि तदेव दिव्यामृतं शास्वतिकतया अनुभवेयुः ॥ ५ ॥
+</details>
 
 </details>
 
@@ -815,9 +922,7 @@ Those who are free from pride and delusion, who have subdued the evil of attachm
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-15.5 Without the delusion of perverse notions (concerning the self),
-victorious over the evil of attachment, ever devoted to the self, turned away from desires and liberated from dualities called pleasure and pain,
-the undeluded go to that imperishable status.
+15.5 Without the delusion of perverse notions (concerning the self), victorious over the evil of attachment, ever devoted to the self, turned away from desires and liberated from dualities called pleasure and pain, the undeluded go to that imperishable status.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -842,20 +947,44 @@ the undeluded go to that imperishable status.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-15.5 निर्मानमोहाः free from pride and delusion; जितसङ्गदोषाः victorious over the evil of attachment; अध्यात्मनित्याः dwelling constantly in the Self; विनिवृत्तकामाः (their) desires having completely turned away;
-द्वन्द्वैः from the pairs of opposites; विमुक्ताः freed; सुखदुःखसंज्ञैः
-known as pleasure and pain; गच्छन्ति reach; अमूढाः the undeluded; पदम्
-goal; अव्ययम् eternal; तत् That.Commentary Wherever there is pride there is stiff egoism. Absence of discrimination between the Real and the unreal is Moha. Perversion is Moha. Infatuation is Moha. Those who are free from likes and dislikes even when they attain pleasant or unpleasant objects have triumphed over the,evil of attachment. Kartritva Abhimana or the idea I am the doer is Sanga. Likes and dislikes are the Doshas or the evils. Heat and cold; pleasure and pain; honour and dishonour; censure and praise; etc.; are the pairs of opposites. Only those who have destroyed ignorance and who have attained the knowledge of the Self reach the eternal goal.Adhyatmanityah Ever engaged in the contemplation of the nature of Brahman or the Supreme Being.Vinivrittakamah All the desires vanish in toto without leaving any trace or taint behind. They who have reached this stage become Yatis or Sannyasins. In the fire of wisdom all desires are burnt. As the birds fly away from a tree which has caught fire; so do desires go away from him.Tat That (the goal) described above.
+15.5 निर्मानमोहाः free from pride and delusion; जितसङ्गदोषाः victorious over the evil of attachment; अध्यात्मनित्याः dwelling constantly in the Self; विनिवृत्तकामाः (their) desires having completely turned away; द्वन्द्वैः from the pairs of opposites; विमुक्ताः freed; सुखदुःखसंज्ञैः known as pleasure and pain; गच्छन्ति reach; अमूढाः the undeluded; पदम् goal; अव्ययम् eternal; तत् That.Commentary Wherever there is pride there is stiff egoism. Absence of discrimination between the Real and the unreal is Moha. Perversion is Moha. Infatuation is Moha. Those who are free from likes and dislikes even when they attain pleasant or unpleasant objects have triumphed over the,evil of attachment. Kartritva Abhimana or the idea I am the doer is Sanga. Likes and dislikes are the Doshas or the evils. Heat and cold; pleasure and pain; honour and dishonour; censure and praise; etc.; are the pairs of opposites. Only those who have destroyed ignorance and who have attained the knowledge of the Self reach the eternal goal.Adhyatmanityah Ever engaged in the contemplation of the nature of Brahman or the Supreme Being.Vinivrittakamah All the desires vanish in toto without leaving any trace or taint behind. They who have reached this stage become Yatis or Sannyasins. In the fire of wisdom all desires are burnt. As the birds fly away from a tree which has caught fire; so do desires go away from him.Tat That (the goal) described above.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Free from pride and delusion, overcoming the evil of attachment, ever devoted to spiritual pursuits, rid of desires and the dual throng named pleasure and pain, the wise go to that immutable goal.
+
+Describing other means for attaining that goal the text says : Free from etc. From whom pride and delusion, egoism and false identifications have departed; by whom the evil of attachment to sons etc., has been overcome; who are ever devoted to spiritual pursuits, the knowledge of the Self; from whom desires have completely receded; rid of the dual throng named pleasure and pain, freed from the pairs of opposites such as heat and cold designated as pleasure and pain, because they are the cause of them, and therefore being wise, i.e., bereft of ignorance, they go to that immutable goal, the state of Vishnu.
 </details>
 
 <details><summary>Telang</summary>
 
 Those who are free from pride and delusion, who have overcome the evils of attachment, who are constant in (contemplating) the relation of the supreme and individual self, from whom desire has departed, who are free from the pairs (of opposites) called pleasure and pain, go undeluded to that imperishable seat.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Free from pride and delusion, with the evil of attachment conquered, ever dwelling in the Self, with desires completely receded, liberated from the pairs of opposites known as pleasure and pain, the undeluded reach that Goal Eternal.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+New growths upspringing to that happier sky,-  
+Which they who reach shall have no day to die,  
+Nor fade away, nor fall- to Him, I mean,  
+FATHER and FIRST, Who made the mystery
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Without pride and delusion, victorious over the vice of attachment, dwelling constantly in the SELF, desire pacified, liberated from the pairs of opposites known as pleasure and pain, they tread, undeluded, that indestructible path.(5)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Without pride and delusion, victorious over the vice of attachment, dwelling constantly in the SELF, desire pacified, liberated from the pairs of opposites known as pleasure and pain, they tread, undeluded, that indestructible path.(5)
+
+**निर्मानमोहाः = मानः च मोहः च निर्गतौ येभ्यः ते** pride, and, delusion, and, gone, from whom, they; **जितसंगदोषाः = जिताः संगस्य दोषाः यैः ते** conquered, of attachment, the faults, by whom, they; **अध्यात्मनित्याः = अध्यात्मनि नित्याः** in the inner self, permanently established; **विनिवृत्तकामाः = विनिवृत्ताः कामाः येषां ते** departed, desires, whose, they; **द्वंद्वैः** by (from) the pairs **विमुक्ताः** freed; **सुखदुःखसंज्ञैः = सुखं च दुःखं च संज्ञा येषां तैः** pleasure, and, pain, and, name, whose, by (from) them; **गच्छंति** go; **अमूढाः** un-deluded; **पदं** to the goal, **अव्ययं** indestructible; **तत्**that,
 </details>
 </details>
 
@@ -866,255 +995,62 @@ Those who are free from pride and delusion, who have overcome the evils of attac
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।15.5।। जो मान और मोहसे रहित हो गये हैं, जिन्होंने आसक्तिसे होनेवाले
-दोषोंको जीत लिया है, जो नित्य-निरन्तर परमात्मामें ही लगे हुए हैं, जो
-(अपनी दृष्टिसे) सम्पूर्ण कामनाओंसे रहित हो गये हैं, जो सुख-दुःखरूप
-द्वन्द्वोंसे मुक्त हो गये हैं, ऐसे (ऊँची स्थितिवाले) मोहरहित साधक भक्त
-उस अविनाशी परमपद-(परमात्मा-) को प्राप्त होते हैं।
+॥15.5॥ जो मान और मोहसे रहित हो गये हैं, जिन्होंने आसक्तिसे होनेवाले दोषोंको जीत लिया है, जो नित्य-निरन्तर परमात्मामें ही लगे हुए हैं, जो (अपनी दृष्टिसे) सम्पूर्ण कामनाओंसे रहित हो गये हैं, जो सुख-दुःखरूप द्वन्द्वोंसे मुक्त हो गये हैं, ऐसे (ऊँची स्थितिवाले) मोहरहित साधक भक्त उस अविनाशी परमपद-(परमात्मा-) को प्राप्त होते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।15.5।।***व्याख्या --***  **निर्मानमोहाः --** शरीरमें मैंमेरापन
-होनेसे ही मान; आदरसत्कारकी इच्छा होती है। शरीरसे अपना सम्बन्ध माननेके
-कारण ही मनुष्य शरीरके मानआदरको भूलसे स्वयंका मानआदर मान लेता है और फँस
-जाता है। जिन भक्तोंका केवल भगवान्में ही अपनापन होता है; उनका शरीरमें
-मैंमेरापन नहीं रहता अतः वे शरीरके मानआदरसे प्रसन्न नहीं होते। एकमात्र
-भगवान्के शरण होनेपर उनका शरीरसे मोह नहीं रहता; फिर मानआदरकी इच्छा उनमें
-हो ही कैसे सकती हैकेवल भगवान्का ही उद्देश्य; ध्येय होनेसे और केवल
-भगवान्के ही शरण; परायण रहनेसे वे भक्त संसारसे विमुख हो जाते हैं। अतः
-उनमें संसारका मोह नहीं रहता।**जितसङ्गदोषाः --** भगवान्में आकर्षण होना
-प्रेम और संसारमें आकर्षण होना आसक्ति कहलाती है। ममता; स्पृहा; वासना; आशा
-आदि दोष आसक्तिके कारण ही होते हैं। केवल भगवान्के ही परायण होनेके कारण
-भक्तोंकी सांसारिक भोगोंमें आसक्ति नहीं रहती। आसक्ति न रहनेके कारण भक्त
-आसक्तिसे होनेवाले ममता आदि दोषोंको जीत लेते हैं। आसक्ति प्राप्त और
-अप्राप्त -- दोनोंकी होती है किन्तु कामना अप्राप्तकी ही होती है। इसलिये
-इस श्लोकमें,**विनिवृत्तकामाः** पद अलगसे आया है।  
+॥15.5॥***व्याख्या --***  **निर्मानमोहाः --** शरीरमें मैंमेरापन होनेसे ही मान; आदरसत्कारकी इच्छा होती है। शरीरसे अपना सम्बन्ध माननेके कारण ही मनुष्य शरीरके मानआदरको भूलसे स्वयंका मानआदर मान लेता है और फँस जाता है। जिन भक्तोंका केवल भगवान्में ही अपनापन होता है; उनका शरीरमें मैंमेरापन नहीं रहता अतः वे शरीरके मानआदरसे प्रसन्न नहीं होते। एकमात्र भगवान्के शरण होनेपर उनका शरीरसे मोह नहीं रहता; फिर मानआदरकी इच्छा उनमें हो ही कैसे सकती हैकेवल भगवान्का ही उद्देश्य; ध्येय होनेसे और केवल भगवान्के ही शरण; परायण रहनेसे वे भक्त संसारसे विमुख हो जाते हैं। अतः उनमें संसारका मोह नहीं रहता।**जितसङ्गदोषाः --** भगवान्में आकर्षण होना प्रेम और संसारमें आकर्षण होना आसक्ति कहलाती है। ममता; स्पृहा; वासना; आशा आदि दोष आसक्तिके कारण ही होते हैं। केवल भगवान्के ही परायण होनेके कारण भक्तोंकी सांसारिक भोगोंमें आसक्ति नहीं रहती। आसक्ति न रहनेके कारण भक्त आसक्तिसे होनेवाले ममता आदि दोषोंको जीत लेते हैं। आसक्ति प्राप्त और अप्राप्त -- दोनोंकी होती है किन्तु कामना अप्राप्तकी ही होती है। इसलिये इस श्लोकमें,**विनिवृत्तकामाः** पद अलगसे आया है।  
   
-**अध्यात्मनित्याः --** केवल भगवान्के ही शरण रहनेसे भक्तोंकी अहंता बदल
-जाती है। मैं भगवान्का हूँ और भगवान् मेरे हैं; मैं संसारका नहीं हूँ और
-संसार मेरा नहीं है -- इस प्रकार अहंता बदलनेसे उनकी स्थिति निरन्तर
-भगवान्में ही रहती है **(टिप्पणी प₀ 754)**। कारण कि मनुष्यकी जैसी अहंता
-होती है; उसकी स्थिति वहाँ ही होती है। जैसे मनुष्य जन्मके अनुसार अपनेको
-ब्राह्मण मानता है; तो उसकी ब्राह्मणपनकी मान्यता नित्यनिरन्तर रहती है
-अर्थात् वह नित्यनिरन्तर ब्राह्मणपनमें स्थित रहता है; चाहे याद करे या न
-करे। ऐसे ही जो भक्त अपन सम्बन्ध केवल भगवान्के साथ ही मानते हैं; वे
-नित्यनिरन्तर भगवान्में ही स्थित रहते हैं।**विनिवृत्तकामाः --** संसारका
-ध्येय; लक्ष्य रहनेसे ही संसारकी वस्तु; परिस्थिति आदिकी कामना होती है
-अर्थात् अमुक वस्तु; व्यक्ति आदि मुझे मिल जाय -- इस तरह अप्राप्तकी कामना
-होती है। परन्तु जिन भक्तोंका सांसारिक वस्तु आदिको प्राप्त करनेका
-उद्देश्य है ही नहीं; वे कामनाओंसे सर्वथा रहित हो जाते हैं। शरीरमें ममता
-होनेसे कामना पैदा हो जाती है कि मेरा शरीर स्वस्थ्य रहे; बीमार न हो जाय
-शरीर हृष्टपुष्ट रहे; कमजोर न हो जाय। इसीसे सांसारिक धन; पदार्थ; मकान
-आदिकी अनके कामनाएँ पैदा होती हैं। शरीर आदिमें ममता न रहनेसे भक्तोंकी
-कामनाएँ मिट जाती हैं। भक्तोंका यह अनुभव होता है कि शरीर; इन्द्रियाँ; मन;
-बुद्धि और अहम् (मैंपन) -- ये सभी भगवान्के ही हैं। भगवान्के सिवाय उनका
-अपना कुछ होता ही नहीं। ऐसे भक्तोंकी सम्पूर्ण कामनाएँ विशेष और
-निःशेषरूपसे नष्ट हो जाती हैं। इसलिये उन्हें यहाँ **विनिवृत्तकामाः** कहा
-गया है।  
+**अध्यात्मनित्याः --** केवल भगवान्के ही शरण रहनेसे भक्तोंकी अहंता बदल जाती है। मैं भगवान्का हूँ और भगवान् मेरे हैं; मैं संसारका नहीं हूँ और संसार मेरा नहीं है -- इस प्रकार अहंता बदलनेसे उनकी स्थिति निरन्तर भगवान्में ही रहती है **(टिप्पणी प॰ 754)**। कारण कि मनुष्यकी जैसी अहंता होती है; उसकी स्थिति वहाँ ही होती है। जैसे मनुष्य जन्मके अनुसार अपनेको ब्राह्मण मानता है; तो उसकी ब्राह्मणपनकी मान्यता नित्यनिरन्तर रहती है अर्थात् वह नित्यनिरन्तर ब्राह्मणपनमें स्थित रहता है; चाहे याद करे या न करे। ऐसे ही जो भक्त अपन सम्बन्ध केवल भगवान्के साथ ही मानते हैं; वे नित्यनिरन्तर भगवान्में ही स्थित रहते हैं।**विनिवृत्तकामाः --** संसारका ध्येय; लक्ष्य रहनेसे ही संसारकी वस्तु; परिस्थिति आदिकी कामना होती है अर्थात् अमुक वस्तु; व्यक्ति आदि मुझे मिल जाय -- इस तरह अप्राप्तकी कामना होती है। परन्तु जिन भक्तोंका सांसारिक वस्तु आदिको प्राप्त करनेका उद्देश्य है ही नहीं; वे कामनाओंसे सर्वथा रहित हो जाते हैं। शरीरमें ममता होनेसे कामना पैदा हो जाती है कि मेरा शरीर स्वस्थ्य रहे; बीमार न हो जाय शरीर हृष्टपुष्ट रहे; कमजोर न हो जाय। इसीसे सांसारिक धन; पदार्थ; मकान आदिकी अनके कामनाएँ पैदा होती हैं। शरीर आदिमें ममता न रहनेसे भक्तोंकी कामनाएँ मिट जाती हैं। भक्तोंका यह अनुभव होता है कि शरीर; इन्द्रियाँ; मन; बुद्धि और अहम् (मैंपन) -- ये सभी भगवान्के ही हैं। भगवान्के सिवाय उनका अपना कुछ होता ही नहीं। ऐसे भक्तोंकी सम्पूर्ण कामनाएँ विशेष और निःशेषरूपसे नष्ट हो जाती हैं। इसलिये उन्हें यहाँ **विनिवृत्तकामाः** कहा गया है।  
   
 **विशेष बात**  
   
-वास्तवमें शरीर आदिका वियोग तो प्रतिक्षण हो ही रहा है। साधकको प्रतिक्षण
-होनेवाले इस वियोगको स्वीकारमात्र करना है। इन वियुक्त होनेवाले पदार्थोंसे
-संयोग माननेसे ही कामनाएँ पैदा होती हैं। जन्मसे लेकर आजतक निरन्तर हमारी
-प्राणशक्ति नष्ट हो रही है और शरीरसे प्रतिक्षण वियोग हो रहा है। जब एक दिन
-शरीर मर जायगा; तब लोग कहेंगे कि आज यह मर गया। वास्तवमें देखा जाय तो शरीर
-आज नहीं मरा है; प्रत्युत प्रतिक्षण मरनेवाले शरीरका मरना आज समाप्त हुआ है
-अतः कामनाओंसे निवृत्त होनेके लिये साधकको चाहिये कि वह प्रतिक्षण वियुक्त
-होनेवाले शरीरादि पदार्थोंको स्थिर मानकर उनसे कभी अपना सम्बन्ध न माने।  
+वास्तवमें शरीर आदिका वियोग तो प्रतिक्षण हो ही रहा है। साधकको प्रतिक्षण होनेवाले इस वियोगको स्वीकारमात्र करना है। इन वियुक्त होनेवाले पदार्थोंसे संयोग माननेसे ही कामनाएँ पैदा होती हैं। जन्मसे लेकर आजतक निरन्तर हमारी प्राणशक्ति नष्ट हो रही है और शरीरसे प्रतिक्षण वियोग हो रहा है। जब एक दिन शरीर मर जायगा; तब लोग कहेंगे कि आज यह मर गया। वास्तवमें देखा जाय तो शरीर आज नहीं मरा है; प्रत्युत प्रतिक्षण मरनेवाले शरीरका मरना आज समाप्त हुआ है अतः कामनाओंसे निवृत्त होनेके लिये साधकको चाहिये कि वह प्रतिक्षण वियुक्त होनेवाले शरीरादि पदार्थोंको स्थिर मानकर उनसे कभी अपना सम्बन्ध न माने।  
   
-वास्तवमें कामनाओंकी पूर्ति कभी होती ही नहीं। जबतक एक कामना पूरी होती हुई
-दीखती है; तबतक दूसरी अनेक कामनाएँ उत्पन्न हो जाती हैं। उन कामनाओंसे जब
-किसी एक कामनाकी पूर्ति होनेपर मनुष्यको सुख प्रतीत होता है; तब वह दूसरी
-कामनाओंकी पूर्तिके लिये चेष्टा करने लग जाता है। परन्तु यह नियम है कि
-चाहे कितने ही भोगपदार्थ मिल जायँ; पर कामनाओँकी पूर्ति कभी हो ही नहीं
-सकती। कामनाओंकी पूर्तिके सुखभोगसे नयीनयी कामनाएँ पैदा होती रहती हैं --
-**जिमि प्रतिलाभ लोभ अधिकाई।** संसारके सम्पूर्ण व्यक्ति; पदार्थ एक साथ
-मिलकर एक व्यक्तिकी भी कामनाओंकी पूर्ति नहीं कर सकते; फिर सीमित
-पदार्थोंकी कामना करके सुखकी आशा रखना महान् भूल ही है। कामनाओंके रहते हुए
-कभी शान्ति नहीं मिल सकती -- **स शान्तिमाप्नोति न कामकामी** (गीता 2। 70)।
-अतः कामनाओंकी निवृत्ति ही परमशान्तिका उपाय है। इसलिये कामनाओंकी निवृत्ति
-ही करना चाहिये; न कि पूर्तिकी चेष्टा। सांसारिक भोगपदार्थोंके मिलनेसे सुख
-होता है -- यह मान्यता कर लेनसे ही कामना पैदा होती है। यह कामना जितनी तेज
-होगी; उस पदार्थके मिलनेमें उतना ही सुख होगा। वास्तवमें कामनाकी पूर्तिसे
-सुख नहीं,होता। जब मनुष्य किसी पदार्थके अभावका दुःख मानकर कामना करके उस
-पदार्थका मनसे सम्बन्ध जोड़ लेता है; तब उस पदार्थके मिलनेपर अर्थात् उस
-पदार्थका मनसे सम्बन्धविच्छेद होनेपर (अभावकी मान्यताका दुःख मिट जानेपर)
-सुख प्रतीत होता है। यदि वह पहलेसे ही कामना न करे तो पदार्थके मिलनेपर सुख
-और न मिलनेपर दुःख होगा ही नहीं। मूलमें कामनाकी सत्ता है ही नहीं क्योंकि
-जब काम्यपदार्थकी ही स्वतन्त्र सत्ता नहीं है; तब उसकी कामना कैसे रह सकती
-है इसलिये सभी साधक निष्काम होनेमें समर्थ हैं।**द्वन्द्वैर्विमुक्ताः
-सुखदुःखसंज्ञैः --** वे भक्त सुखदुःख; हर्षशोक; रागद्वेष आदि द्वन्द्वोंसे
-रहित हो जाते हैं। कारण कि उनके सामने अनुकूलप्रतिकूल जो भी परिस्थिति आती
-है; उसको वे भगवान्का ही दिया हुआ प्रसाद मानते हैं। उनकी दृष्टि केवल
-भगवत्कृपापर ही रहती है; अनुकूलप्रतिकूल परिस्थितिपर नहीं। अतः जो कुछ होता
-है; वह हमारे प्यारे प्रभुका ही मंगलमय विधान है -- ऐसा भाव होनेसे उनके
-द्वन्द्व सुगमतापूर्वक मिट जाते हैं।  
+वास्तवमें कामनाओंकी पूर्ति कभी होती ही नहीं। जबतक एक कामना पूरी होती हुई दीखती है; तबतक दूसरी अनेक कामनाएँ उत्पन्न हो जाती हैं। उन कामनाओंसे जब किसी एक कामनाकी पूर्ति होनेपर मनुष्यको सुख प्रतीत होता है; तब वह दूसरी कामनाओंकी पूर्तिके लिये चेष्टा करने लग जाता है। परन्तु यह नियम है कि चाहे कितने ही भोगपदार्थ मिल जायँ; पर कामनाओँकी पूर्ति कभी हो ही नहीं सकती। कामनाओंकी पूर्तिके सुखभोगसे नयीनयी कामनाएँ पैदा होती रहती हैं -- **जिमि प्रतिलाभ लोभ अधिकाई।** संसारके सम्पूर्ण व्यक्ति; पदार्थ एक साथ मिलकर एक व्यक्तिकी भी कामनाओंकी पूर्ति नहीं कर सकते; फिर सीमित पदार्थोंकी कामना करके सुखकी आशा रखना महान् भूल ही है। कामनाओंके रहते हुए कभी शान्ति नहीं मिल सकती -- **स शान्तिमाप्नोति न कामकामी** (गीता 2। 70)। अतः कामनाओंकी निवृत्ति ही परमशान्तिका उपाय है। इसलिये कामनाओंकी निवृत्ति ही करना चाहिये; न कि पूर्तिकी चेष्टा। सांसारिक भोगपदार्थोंके मिलनेसे सुख होता है -- यह मान्यता कर लेनसे ही कामना पैदा होती है। यह कामना जितनी तेज होगी; उस पदार्थके मिलनेमें उतना ही सुख होगा। वास्तवमें कामनाकी पूर्तिसे सुख नहीं,होता। जब मनुष्य किसी पदार्थके अभावका दुःख मानकर कामना करके उस पदार्थका मनसे सम्बन्ध जोड़ लेता है; तब उस पदार्थके मिलनेपर अर्थात् उस पदार्थका मनसे सम्बन्धविच्छेद होनेपर (अभावकी मान्यताका दुःख मिट जानेपर) सुख प्रतीत होता है। यदि वह पहलेसे ही कामना न करे तो पदार्थके मिलनेपर सुख और न मिलनेपर दुःख होगा ही नहीं। मूलमें कामनाकी सत्ता है ही नहीं क्योंकि जब काम्यपदार्थकी ही स्वतन्त्र सत्ता नहीं है; तब उसकी कामना कैसे रह सकती है इसलिये सभी साधक निष्काम होनेमें समर्थ हैं।**द्वन्द्वैर्विमुक्ताः सुखदुःखसंज्ञैः --** वे भक्त सुखदुःख; हर्षशोक; रागद्वेष आदि द्वन्द्वोंसे रहित हो जाते हैं। कारण कि उनके सामने अनुकूलप्रतिकूल जो भी परिस्थिति आती है; उसको वे भगवान्का ही दिया हुआ प्रसाद मानते हैं। उनकी दृष्टि केवल भगवत्कृपापर ही रहती है; अनुकूलप्रतिकूल परिस्थितिपर नहीं। अतः जो कुछ होता है; वह हमारे प्यारे प्रभुका ही मंगलमय विधान है -- ऐसा भाव होनेसे उनके द्वन्द्व सुगमतापूर्वक मिट जाते हैं।  
   
-भगवान् सबके सुहृद् हैं -- **सुहृदं सर्वभूतानाम्** (गीता 5। 29)। उनके
-द्वारा अपने अंश(जीवात्मा) का कभी अहित हो ही नहीं सकता। उनके मंगलमय
-विधानसे जो भी परिस्थिति हमारे सामने आती है; वह हमारे परमहितके लिये ही
-होती है। इसलिये भक्त भगवान्के विधानमें परम प्रसन्न रहते हैं। शरीर;
-इन्द्रियाँ; मन; बुद्धिको अनुकूलप्रतिकूल परिस्थितिका ज्ञान होनेपर भी ऐसी
-परिस्थिति क्यों आ गयी ऐसी परिस्थिति आती रहे आदि विकार; द्वन्द्व उनमें
-नहीं होते।  
+भगवान् सबके सुहृद् हैं -- **सुहृदं सर्वभूतानाम्** (गीता 5। 29)। उनके द्वारा अपने अंश(जीवात्मा) का कभी अहित हो ही नहीं सकता। उनके मंगलमय विधानसे जो भी परिस्थिति हमारे सामने आती है; वह हमारे परमहितके लिये ही होती है। इसलिये भक्त भगवान्के विधानमें परम प्रसन्न रहते हैं। शरीर; इन्द्रियाँ; मन; बुद्धिको अनुकूलप्रतिकूल परिस्थितिका ज्ञान होनेपर भी ऐसी परिस्थिति क्यों आ गयी ऐसी परिस्थिति आती रहे आदि विकार; द्वन्द्व उनमें नहीं होते।  
   
 **विशेष बात**  
   
-द्वन्द्व (रागद्वेषादि) ही विषमता है; जिनसे सब प्रकारके पाप पैदा होते
-हैं। अतः विषमताका त्याग करनेके लिये साधकको नाशवान् पदार्थोंके माने हुए
-महत्त्वको अन्तःकरणसे निकाल देना चाहिये। द्वन्द्वके दो भेद हैं --  
+द्वन्द्व (रागद्वेषादि) ही विषमता है; जिनसे सब प्रकारके पाप पैदा होते हैं। अतः विषमताका त्याग करनेके लिये साधकको नाशवान् पदार्थोंके माने हुए महत्त्वको अन्तःकरणसे निकाल देना चाहिये। द्वन्द्वके दो भेद हैं --  
   
-(1) **स्थूल (व्यावहारिक) द्वन्द्व --** सुखदुःख; अनुकूलताप्रतिकूलता आदि
-स्थूल द्वन्द्व हैं। प्राणी सुख; अनुकूलता आदिकी इच्छा तो करते हैं; पर
-दुःख; प्रतिकूलता आदिकी इच्छा नहीं करते। यह स्थूल द्वन्द्व मनुष्य; पशु;
-पक्षी; वृक्ष आदि सभीमें देखनेमें आता है।  
+(1) **स्थूल (व्यावहारिक) द्वन्द्व --** सुखदुःख; अनुकूलताप्रतिकूलता आदि स्थूल द्वन्द्व हैं। प्राणी सुख; अनुकूलता आदिकी इच्छा तो करते हैं; पर दुःख; प्रतिकूलता आदिकी इच्छा नहीं करते। यह स्थूल द्वन्द्व मनुष्य; पशु; पक्षी; वृक्ष आदि सभीमें देखनेमें आता है।  
   
-(2) **सूक्ष्म (आध्यात्मिक) द्वन्द्व --** यद्यपि अपनी उपासना और उपास्यको
-सर्वश्रेष्ठ मानकर उसको आदर (महत्त्व) देना आवश्यक एवं लाभप्रद है; तथापि
-दूसरोंकी उपासना और उपास्यको नीचा बताकर उसका खण्डन; निन्दा आदि करना
-सूक्ष्म द्वन्द्व है जो साधकके लिये हानिकारक है। वास्तवमें सभी उपासनाओंका
-एकमात्र उद्देश्य संसार(जडता) से सर्वथा सम्बन्धविच्छेद करना है। साधकोंकी
-रुचि; श्रद्धाविश्वास और योग्यताके अनुसार उपासनाओंमें भिन्नता होती है;
-जिसका होना उचित भी है। अतः साधकको उपासनाओंकी भिन्नतापर दृष्टि न रखकर
-उद्देश्यकी अभिन्नतापर ही दृष्टि रखनी चाहिये। दूसरेकी उपासनाको न देखकर
-अपनी उपासनामें तत्परतापूर्वक लगे रहनेसे उपासनासम्बन्धी सूक्ष्म द्वन्द्व
-स्वतः मिट जाता है।  
+(2) **सूक्ष्म (आध्यात्मिक) द्वन्द्व --** यद्यपि अपनी उपासना और उपास्यको सर्वश्रेष्ठ मानकर उसको आदर (महत्त्व) देना आवश्यक एवं लाभप्रद है; तथापि दूसरोंकी उपासना और उपास्यको नीचा बताकर उसका खण्डन; निन्दा आदि करना सूक्ष्म द्वन्द्व है जो साधकके लिये हानिकारक है। वास्तवमें सभी उपासनाओंका एकमात्र उद्देश्य संसार(जडता) से सर्वथा सम्बन्धविच्छेद करना है। साधकोंकी रुचि; श्रद्धाविश्वास और योग्यताके अनुसार उपासनाओंमें भिन्नता होती है; जिसका होना उचित भी है। अतः साधकको उपासनाओंकी भिन्नतापर दृष्टि न रखकर उद्देश्यकी अभिन्नतापर ही दृष्टि रखनी चाहिये। दूसरेकी उपासनाको न देखकर अपनी उपासनामें तत्परतापूर्वक लगे रहनेसे उपासनासम्बन्धी सूक्ष्म द्वन्द्व स्वतः मिट जाता है।  
   
-गीतामें स्थूल द्वन्द्व को **मोहकलिलम्** (2। 52) और सूक्ष्म द्वन्द्व को
-**श्रुतिविप्रतिपन्ना (टिप्पणी प₀ 755)** (2। 53) पदोंसे कहा गया है।
-साधकके अन्तःकरणमें जबतक संसार(जडता) का सम्बन्ध या महत्त्व रहता है; तभीतक
-ये द्वन्द्व रहते हैं। स्थूल द्वन्द्व संसारको विशेषरूपसे सत्ता और महत्ता
-देता है। अतः स्थूल,द्वन्द्व को मिटाना बहुत जरूरी है। जबतक मूढ़ता रहती
-है; तभीतक द्वन्द्व रहते हैं। वास्तवमें देखा जाय तो अपनेमें द्वन्द्व
-मानना ही मूढ़ता है। रागद्वेष; सुखदुःख; हर्षशोक आदि द्वन्द्व अन्तःकरणमें
-होते हैं; स्वयं(अपने स्वरूप) में नहीं। अन्तःकरण जड है; और स्वयं चेतन एवं
-जडका प्रकाशक है। अतः अन्तःकरणसे स्वयं का सम्बन्ध है ही नहीं। केवल
-मान्यतासे ही यह सम्बन्ध प्रतीत होता है। यह सभीका अनुभव है कि सुखदुःखादि
-द्वन्द्वोंके आनेपर हम तो वही रहते हैं। ऐसा नहीं होता कि सुख आनेपर हम और
-होते हैं तथा दुःख आनेपर और। परन्तु मूढ़तावश इन सुखदुःखादिसे मिलकर सुखी
-और दुःखी होने लगते हैं। यदि हम इन आनेजानेवालोंसे न मिलकर अपने स्वरूपमें
-स्थित (स्वस्थ) रहें; तो सुखदुःखादि द्वन्द्वोंसे स्वतः रहित हो जायँगे।
-इसलिये साधकको बदलनेवाली अर्थात् आनेजानेवाली अवस्थाओँ(सुखदुःख;
-हर्षशोकादि) पर दृष्टि न रखकर कभी न बदलनेवाले अपने स्वरूपपर ही दृष्टि
-रखनी चाहिये; जो सब अवस्थाओंसे अतीत है।  
+गीतामें स्थूल द्वन्द्व को **मोहकलिलम्** (2। 52) और सूक्ष्म द्वन्द्व को **श्रुतिविप्रतिपन्ना (टिप्पणी प॰ 755)** (2। 53) पदोंसे कहा गया है। साधकके अन्तःकरणमें जबतक संसार(जडता) का सम्बन्ध या महत्त्व रहता है; तभीतक ये द्वन्द्व रहते हैं। स्थूल द्वन्द्व संसारको विशेषरूपसे सत्ता और महत्ता देता है। अतः स्थूल,द्वन्द्व को मिटाना बहुत जरूरी है। जबतक मूढ़ता रहती है; तभीतक द्वन्द्व रहते हैं। वास्तवमें देखा जाय तो अपनेमें द्वन्द्व मानना ही मूढ़ता है। रागद्वेष; सुखदुःख; हर्षशोक आदि द्वन्द्व अन्तःकरणमें होते हैं; स्वयं(अपने स्वरूप) में नहीं। अन्तःकरण जड है; और स्वयं चेतन एवं जडका प्रकाशक है। अतः अन्तःकरणसे स्वयं का सम्बन्ध है ही नहीं। केवल मान्यतासे ही यह सम्बन्ध प्रतीत होता है। यह सभीका अनुभव है कि सुखदुःखादि द्वन्द्वोंके आनेपर हम तो वही रहते हैं। ऐसा नहीं होता कि सुख आनेपर हम और होते हैं तथा दुःख आनेपर और। परन्तु मूढ़तावश इन सुखदुःखादिसे मिलकर सुखी और दुःखी होने लगते हैं। यदि हम इन आनेजानेवालोंसे न मिलकर अपने स्वरूपमें स्थित (स्वस्थ) रहें; तो सुखदुःखादि द्वन्द्वोंसे स्वतः रहित हो जायँगे। इसलिये साधकको बदलनेवाली अर्थात् आनेजानेवाली अवस्थाओँ(सुखदुःख; हर्षशोकादि) पर दृष्टि न रखकर कभी न बदलनेवाले अपने स्वरूपपर ही दृष्टि रखनी चाहिये; जो सब अवस्थाओंसे अतीत है।  
   
-गीतामें भगवान्ने रागद्वेष आदि द्वन्द्वोंसे मुक्त होनेका बड़ा सुगम उपाय
-बताया है कि अनुकूलताप्रतिकूलतामें रागद्वेष छिपे हुए हैं। उनसे बचनेके
-लिये साधकको केवल इतनी सावधानी रखनी है कि वह इनके वशमें न हो (गीता 3।
-34)। तात्पर्य यह है कि रागद्वेष दीखनेपर भी साधक इनके वशीभूत होकर तदनुसार
-क्रिया न करे क्योंकि क्रिया करनेसे ही ये पुष्ट होते हैं।**गच्छन्त्यमूढाः
-पदमव्ययं तत् --** आनेजानेवाले पदार्थोंको प्राप्त करनेकी इच्छा या चेष्टा
-करना तथा उनसे सुखीदुःखी होना मूढ़ता है। वास्तवमें संसार निरन्तर
-परिवर्तनशील है और परमात्मा नित्य रहनेवाला है। परमात्माकी सत्तासे ही
-संसारकी सत्ता दीखती है। परन्तु अविनाशी परमात्मा और विनाशी संसारकी
-सत्ताको मिलाकर संसार है ऐसा मान लेना मूढ़ता है।  
+गीतामें भगवान्ने रागद्वेष आदि द्वन्द्वोंसे मुक्त होनेका बड़ा सुगम उपाय बताया है कि अनुकूलताप्रतिकूलतामें रागद्वेष छिपे हुए हैं। उनसे बचनेके लिये साधकको केवल इतनी सावधानी रखनी है कि वह इनके वशमें न हो (गीता 3। 34)। तात्पर्य यह है कि रागद्वेष दीखनेपर भी साधक इनके वशीभूत होकर तदनुसार क्रिया न करे क्योंकि क्रिया करनेसे ही ये पुष्ट होते हैं।**गच्छन्त्यमूढाः पदमव्ययं तत् --** आनेजानेवाले पदार्थोंको प्राप्त करनेकी इच्छा या चेष्टा करना तथा उनसे सुखीदुःखी होना मूढ़ता है। वास्तवमें संसार निरन्तर परिवर्तनशील है और परमात्मा नित्य रहनेवाला है। परमात्माकी सत्तासे ही संसारकी सत्ता दीखती है। परन्तु अविनाशी परमात्मा और विनाशी संसारकी सत्ताको मिलाकर संसार है ऐसा मान लेना मूढ़ता है।  
   
-जिस प्रकार मूढ़ (अज्ञानी) मनुष्योंको संसार है ऐसा स्पष्ट दिखायी देता है;
-उसी प्रकार अमूढ़ (मोहरहित) भक्तोंको परमात्मा है ऐसा स्पष्ट अनुभव होता
-है। संसार जैसा दिखायी देता है; वैसा ही है -- इस प्रकार संसारको स्थायी
-मान लेना मूढ़ता (मोह) है। जिनकी यह मूढ़ता चली गयी; उन भक्तोंको यहाँ
-अमूढाः कहा गया है। मूढ़ता चले जानेके बाद सुखदुःखका असर नहीं पड़ता। जिसपर
-सुखदुःख आदि द्वन्द्वोंका असर नहीं पड़ता; वह मुक्तिका पात्र होता है (गीता
-2। 15)। इसीलिये इस श्लोकमें भगवान्ने दो बार मूढ़ताके त्यागकी बात
-**(निर्मानमोहाः** और **अमूढाः)** कहकर मूढ़ताके त्यागपर विशेष जोर दिया
-है।  
+जिस प्रकार मूढ़ (अज्ञानी) मनुष्योंको संसार है ऐसा स्पष्ट दिखायी देता है; उसी प्रकार अमूढ़ (मोहरहित) भक्तोंको परमात्मा है ऐसा स्पष्ट अनुभव होता है। संसार जैसा दिखायी देता है; वैसा ही है -- इस प्रकार संसारको स्थायी मान लेना मूढ़ता (मोह) है। जिनकी यह मूढ़ता चली गयी; उन भक्तोंको यहाँ अमूढाः कहा गया है। मूढ़ता चले जानेके बाद सुखदुःखका असर नहीं पड़ता। जिसपर सुखदुःख आदि द्वन्द्वोंका असर नहीं पड़ता; वह मुक्तिका पात्र होता है (गीता 2। 15)। इसीलिये इस श्लोकमें भगवान्ने दो बार मूढ़ताके त्यागकी बात **(निर्मानमोहाः** और **अमूढाः)** कहकर मूढ़ताके त्यागपर विशेष जोर दिया है।  
   
-मूढ़ता अर्थात् मोह दो प्रकारका होता है -- (1) परमात्माकी ओर न लगकर
-संसारमें ही लग जाना और (2) परमात्माको ठीक तरहसे न जानना। इस श्लोकमें
-पहले **निर्मानमोहाः** पदसे संसारका मोह चले जानेकी बात कही है और यहाँ
-**अमूढाः (टिप्पणी प₀ 756)** पदसे परमात्माको ठीक तरहसे जान लेनेकी बात कही
-है। जिस परमात्माको इसी अध्यायके पहले श्लोकमें **ऊर्ध्वमूलम्** पदसे कहा
-गया तथा जिस परमपदरूप परमात्माकी खोज करनेके लिये चौथे श्लोकमें प्रेरणा की
-गयी और आगे छठे श्लोकमें जिसकी महिमाका वर्णन किया गया है; उसी परमात्मरूप
-परमपदको यहाँ **अव्ययम् पदम्** कहा है। जो ऊँची स्थितिके साधक भक्त मान;
-मोह; ममता आदि दोषोंसे सर्वथा रहित हो जाते हैं; वे उस अविनाशी परमपदको
-अवश्य प्राप्त होते हैं; जिसको प्राप्त कर लेनेपर मनुष्य लौटकर नाशवान्
-संसारमें नहीं आता। वास्तवमें तो मनुष्यमात्र उस पदको स्वतः प्राप्त है; पर
-उधर दृष्टि न रहनेसे उसको वैसा अनुभव नहीं होता। ,इसे एक उदाहरणसे समझना
-चाहिये। हम रेलगाड़ीसे यात्रा कर रहे हैं। हमारी गाड़ी एक स्टेशनपर रुक
-जाती है। हमारी गाड़ीके पास (दूसरी पटरीपर) खड़ी हुई दूसरी गाड़ी सहसा चलने
-लगती है। उस समय (उस चलती हुई गाड़ीपर दृष्टि रहनेसे) भ्रमसे हमें अपनी
-गाड़ी चलती हुई दीखने लगती है। परन्तु जब हम वहाँसे अपनी दृष्टि हटाकर
-स्टेशनकी तरफ देखते हैं; तब पता लगता है कि हमारी गाड़ी तो ज्योंकीत्यों
-(अपने स्थानपर) खड़ी हुई है। इसी प्रकार संसारसे सम्बन्ध होनेपर मनुष्य
-अपनेको संसारकी तरह क्रियाशील (आनेजानेवाला) देखने लगता है। पर जब वह
-संसारसे दृष्टि हटाकर अपने स्वरूपको देखता है; तो उसको पता लगता है कि मैं
-स्वयं तो ज्योंकात्यों ही हूँ।  
+मूढ़ता अर्थात् मोह दो प्रकारका होता है -- (1) परमात्माकी ओर न लगकर संसारमें ही लग जाना और (2) परमात्माको ठीक तरहसे न जानना। इस श्लोकमें पहले **निर्मानमोहाः** पदसे संसारका मोह चले जानेकी बात कही है और यहाँ **अमूढाः (टिप्पणी प॰ 756)** पदसे परमात्माको ठीक तरहसे जान लेनेकी बात कही है। जिस परमात्माको इसी अध्यायके पहले श्लोकमें **ऊर्ध्वमूलम्** पदसे कहा गया तथा जिस परमपदरूप परमात्माकी खोज करनेके लिये चौथे श्लोकमें प्रेरणा की गयी और आगे छठे श्लोकमें जिसकी महिमाका वर्णन किया गया है; उसी परमात्मरूप परमपदको यहाँ **अव्ययम् पदम्** कहा है। जो ऊँची स्थितिके साधक भक्त मान; मोह; ममता आदि दोषोंसे सर्वथा रहित हो जाते हैं; वे उस अविनाशी परमपदको अवश्य प्राप्त होते हैं; जिसको प्राप्त कर लेनेपर मनुष्य लौटकर नाशवान् संसारमें नहीं आता। वास्तवमें तो मनुष्यमात्र उस पदको स्वतः प्राप्त है; पर उधर दृष्टि न रहनेसे उसको वैसा अनुभव नहीं होता। ,इसे एक उदाहरणसे समझना चाहिये। हम रेलगाड़ीसे यात्रा कर रहे हैं। हमारी गाड़ी एक स्टेशनपर रुक जाती है। हमारी गाड़ीके पास (दूसरी पटरीपर) खड़ी हुई दूसरी गाड़ी सहसा चलने लगती है। उस समय (उस चलती हुई गाड़ीपर दृष्टि रहनेसे) भ्रमसे हमें अपनी गाड़ी चलती हुई दीखने लगती है। परन्तु जब हम वहाँसे अपनी दृष्टि हटाकर स्टेशनकी तरफ देखते हैं; तब पता लगता है कि हमारी गाड़ी तो ज्योंकीत्यों (अपने स्थानपर) खड़ी हुई है। इसी प्रकार संसारसे सम्बन्ध होनेपर मनुष्य अपनेको संसारकी तरह क्रियाशील (आनेजानेवाला) देखने लगता है। पर जब वह संसारसे दृष्टि हटाकर अपने स्वरूपको देखता है; तो उसको पता लगता है कि मैं स्वयं तो ज्योंकात्यों ही हूँ।  
   
-***सम्बन्ध --***  पूर्वश्लोकमें वर्णित जिस अविनाशी पदको भक्तलोग
-प्राप्त होते हैं; वह अविनाशी पद कैसा है -- इसका भगवान् विवेचन करते हैं।
+***सम्बन्ध --***  पूर्वश्लोकमें वर्णित जिस अविनाशी पदको भक्तलोग प्राप्त होते हैं; वह अविनाशी पद कैसा है -- इसका भगवान् विवेचन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।15.5।। भारत में दर्शनशास्त्र आचार के लिये है; प्रचारमात्र के लिए नहीं।
-इस ज्ञान की पूर्णता साक्षात् अनुभव करने में है। यही कारण है कि हमारे
-धर्मशास्त्रों तथा अध्यात्म के प्रकरण ग्रन्थों में जीवन के लक्ष्य का तथा
-उसकी प्राप्ति के उपायों का अत्यन्त विस्तृत विवेचन मिलता है। किसी भी
-लक्ष्य को पाने के लिए कुछ आवश्यक योग्यताएं होती हैं; जिनके बिना मनुष्य
-उस लक्ष्य को प्राप्त नहीं कर सकता है। अत आत्मज्ञान भी कुछ विशिष्ट गुणों
-के से सम्पन्न अधिकारी को ही पूर्णत प्राप्त हो सकता है। उन गुणों का
-निर्देश इस श्लोक में किया गया है। उत्साही और साहसी साधकों को इन गुणों का
-सम्पादन करना चाहिये। भगवान् श्रीकृष्ण आश्वासन देते हैं कि साधन सम्पन्न
-साधकों को अव्यय पद की प्राप्ति अवश्य होगी। वही कृत्कृत्यता और वही परम
-पुरुषार्थ है। जो मान और मोह से रहित है मान का अर्थ है स्वयं को पूजनीय
-व्यक्ति मानना। अपने महत्व का त्रुटिपूर्ण मूल्यांकन मान अथवा गर्व कहलाता
-है। ऐसा मानी व्यक्ति अपने ऊपर मान को बनाये रखने का अनावश्यक भार या
-उत्तरदायित्व ले लेता है। तत्पश्चात् उसके पास कभी समय ही नहीं होता कि वह
-वास्तविक ज्ञान प्राप्त कर सके और अपने अवगुणों का त्याग कर सुसंस्कृत बन
-सके। इसी प्रकार मोह का अर्थ है अविवेक। बाह्य जगत् की वस्तुओं;
-व्यक्तियों; घटनाओं आदि को यथार्थत न समझ पाना मोह है। इसके कारण हम
-वास्तविक जीवन की तात्कालिक समस्याओं का सामना करने के स्थान पर अपने ही
-काल्पनिक जगत् में विचरण करते रहते हैं। अत आत्म्ाज्ञान के जिज्ञासुओं को
-इन अवगुणों का सर्वथा त्याग करना चाहिये। जिन्होंने संग दोष को जीत लिया है
-देह के साथ तादात्म्य कर केवल इन्द्रियों के विषयोपभोग में रमने का अर्थ;
-स्वयं को जीवन की श्रेष्ठतर संभावनाओं से वंचित रखकर अपनी ही प्रवंचना करना
-है। ऐसा मूढ़ व्यक्ति अत्यन्त विषयासक्त होता है। यह आसक्ति जितनी अधिक
-होगी उतनी ही अधिक उसकी अनियंत्रित विषयाभिमुख प्रवृत्ति भी होगी। वह
-विषयों का दास बनकर उनके परिवर्तनों और विनाश की लय पर नृत्य करता हुआ अपनी
-शक्तियों का अपव्यय करता रहता है। ; फिर उसे आत्मानुभव की प्राप्ति कैसे हो
-सकती है इसलिये जिन्होंने इस संग नामक दोष को जीत लिया है; वे ही पुरुष
-मोक्ष के अधिकारी होते हैं। अध्यात्मनित्या मन का स्वभाव है किसी न किसी
-वस्तु में आसक्त रहना। अत मन को बाह्य जगत् से विरत करने के लिये उसे
-श्रेष्ठ और दिव्य आत्मस्वरूप में स्थित करने का प्रयत्न करना चाहिये।
-मनुष्य का मन विधेयात्मक उपदेश का पालन कर सकता है; परन्तु शून्य में नहीं
-रह सकता। सरल शब्दों में; तात्पर्य यह है कि उसे कुछ करने को कहा जा सकता
-है; परन्तु यह नहीं कहा जा सकता कि कुछ मत करो। उदाहरणार्थ; यदि किसी
-व्यक्ति से कहा जाये कि प्रातकाल जागने के साथ उसे अण्डे का स्मरण नहीं
-करना चाहिये तो दूसरे दिन सर्वप्रथम उसे अण्डे का स्मरण होगा। परन्तु; इसके
-स्थान पर उसे भगवान् नारायण का स्मरण करने को कहा जाये; तो अण्डे का स्मरण
-होने का अवसर ही नहीं रह जाता। इसी प्रकार विषयासक्ति को जीतने के लिये सतत
-आत्मानुसंधान करते रहना चाहिये। जिनकी कामनाएं पूर्णत निवृत्त हो चुकी हैं
-जब तक बाह्य जगत् के सम्बन्ध में यह धारणा बनी रहेगी कि वह सत्य है और
-उसमें सुख है; तब तक कामनाओं का त्याग होना संभव ही नहीं है। अत हमें
-विचारपूर्वक जगत् के मिथ्यात्व का निश्चय करना चाहिये और यह भी जानना
-चाहिये कि सुख तो आत्मा का स्वरूप है; विषयों का धर्म नहीं। ऐसे दृढ़
-निश्चय से कामनायें निवृत्त हो सकती हैं। इच्छाओं के अभाव में मन स्वत
-शान्त हो जाता है। जो पुरुष सुखदुख नामक द्वन्द्वों से विमुक्त हो गये हैं
-मनुष्य कभी भी जगत् का वस्तुनिष्ठ दर्शन नहीं करता है। वह जगत् की वस्तुओं
-को प्रिय और अप्रिय दो भागों में विभाजित कर देता है। इस द्वन्द्व से
-उत्पन्न होती है प्रिय की ओर प्रवृत्ति और अप्रिय से निवृत्ति। तत्पश्चात्;
-यदि प्रिय की प्राप्ति हो तो सुख; अन्यथा दुख होता है। दुर्भाग्य से मनुष्य
-के राग और द्वेष भी सदैव परिवर्तित होते रहते हैं। इस कारण कल जिस वस्तु को
-वह सुख का साधन समझता था; आज उसी वस्तु को वह दुखदायी समझता है। इस प्रकार;
-मन की तरंगों में जो व्यक्ति फँसा रहता है; वह इन द्वन्द्वों से कभी मुक्त
-नहीं हो सकता। इसलिये साधक को अपने व्यक्तिगत राग और द्वेष को सर्वथा
-समाप्त कर देना चाहिये। इस श्लोक के अन्त में भगवान् श्रीकृष्ण की यह
-निश्चयात्मक और आशावादी घोषणा है कि ऐसे सम्मोहरहित योग्य अधिकारी साधक
-अव्यय पद को प्राप्त होते हैं। इस घोषणा की शैली में एक आदेश की दृढ़ता है।
-उपाधियों से अवच्छिन्न आत्मा यह संसारी दुर्भाग्यशाली मनुष्य है और
-उपाधिविवर्जित मनुष्य ही सच्चिदानन्दस्वरूप आत्मा है। यही अपरोक्षानुभूति
-है। उस अव्यय पद की ही विशेषता अगले श्लोक में वर्णित है।
+॥15.5॥ भारत में दर्शनशास्त्र आचार के लिये है; प्रचारमात्र के लिए नहीं। इस ज्ञान की पूर्णता साक्षात् अनुभव करने में है। यही कारण है कि हमारे धर्मशास्त्रों तथा अध्यात्म के प्रकरण ग्रन्थों में जीवन के लक्ष्य का तथा उसकी प्राप्ति के उपायों का अत्यन्त विस्तृत विवेचन मिलता है। किसी भी लक्ष्य को पाने के लिए कुछ आवश्यक योग्यताएं होती हैं; जिनके बिना मनुष्य उस लक्ष्य को प्राप्त नहीं कर सकता है। अत आत्मज्ञान भी कुछ विशिष्ट गुणों के से सम्पन्न अधिकारी को ही पूर्णत प्राप्त हो सकता है। उन गुणों का निर्देश इस श्लोक में किया गया है। उत्साही और साहसी साधकों को इन गुणों का सम्पादन करना चाहिये। भगवान् श्रीकृष्ण आश्वासन देते हैं कि साधन सम्पन्न साधकों को अव्यय पद की प्राप्ति अवश्य होगी। वही कृत्कृत्यता और वही परम पुरुषार्थ है। जो मान और मोह से रहित है मान का अर्थ है स्वयं को पूजनीय व्यक्ति मानना। अपने महत्व का त्रुटिपूर्ण मूल्यांकन मान अथवा गर्व कहलाता है। ऐसा मानी व्यक्ति अपने ऊपर मान को बनाये रखने का अनावश्यक भार या उत्तरदायित्व ले लेता है। तत्पश्चात् उसके पास कभी समय ही नहीं होता कि वह वास्तविक ज्ञान प्राप्त कर सके और अपने अवगुणों का त्याग कर सुसंस्कृत बन सके। इसी प्रकार मोह का अर्थ है अविवेक। बाह्य जगत् की वस्तुओं; व्यक्तियों; घटनाओं आदि को यथार्थत न समझ पाना मोह है। इसके कारण हम वास्तविक जीवन की तात्कालिक समस्याओं का सामना करने के स्थान पर अपने ही काल्पनिक जगत् में विचरण करते रहते हैं। अत आत्म्ाज्ञान के जिज्ञासुओं को इन अवगुणों का सर्वथा त्याग करना चाहिये। जिन्होंने संग दोष को जीत लिया है देह के साथ तादात्म्य कर केवल इन्द्रियों के विषयोपभोग में रमने का अर्थ; स्वयं को जीवन की श्रेष्ठतर संभावनाओं से वंचित रखकर अपनी ही प्रवंचना करना है। ऐसा मूढ़ व्यक्ति अत्यन्त विषयासक्त होता है। यह आसक्ति जितनी अधिक होगी उतनी ही अधिक उसकी अनियंत्रित विषयाभिमुख प्रवृत्ति भी होगी। वह विषयों का दास बनकर उनके परिवर्तनों और विनाश की लय पर नृत्य करता हुआ अपनी शक्तियों का अपव्यय करता रहता है। ; फिर उसे आत्मानुभव की प्राप्ति कैसे हो सकती है इसलिये जिन्होंने इस संग नामक दोष को जीत लिया है; वे ही पुरुष मोक्ष के अधिकारी होते हैं। अध्यात्मनित्या मन का स्वभाव है किसी न किसी वस्तु में आसक्त रहना। अत मन को बाह्य जगत् से विरत करने के लिये उसे श्रेष्ठ और दिव्य आत्मस्वरूप में स्थित करने का प्रयत्न करना चाहिये। मनुष्य का मन विधेयात्मक उपदेश का पालन कर सकता है; परन्तु शून्य में नहीं रह सकता। सरल शब्दों में; तात्पर्य यह है कि उसे कुछ करने को कहा जा सकता है; परन्तु यह नहीं कहा जा सकता कि कुछ मत करो। उदाहरणार्थ; यदि किसी व्यक्ति से कहा जाये कि प्रातकाल जागने के साथ उसे अण्डे का स्मरण नहीं करना चाहिये तो दूसरे दिन सर्वप्रथम उसे अण्डे का स्मरण होगा। परन्तु; इसके स्थान पर उसे भगवान् नारायण का स्मरण करने को कहा जाये; तो अण्डे का स्मरण होने का अवसर ही नहीं रह जाता। इसी प्रकार विषयासक्ति को जीतने के लिये सतत आत्मानुसंधान करते रहना चाहिये। जिनकी कामनाएं पूर्णत निवृत्त हो चुकी हैं जब तक बाह्य जगत् के सम्बन्ध में यह धारणा बनी रहेगी कि वह सत्य है और उसमें सुख है; तब तक कामनाओं का त्याग होना संभव ही नहीं है। अत हमें विचारपूर्वक जगत् के मिथ्यात्व का निश्चय करना चाहिये और यह भी जानना चाहिये कि सुख तो आत्मा का स्वरूप है; विषयों का धर्म नहीं। ऐसे दृढ़ निश्चय से कामनायें निवृत्त हो सकती हैं। इच्छाओं के अभाव में मन स्वत शान्त हो जाता है। जो पुरुष सुखदुख नामक द्वन्द्वों से विमुक्त हो गये हैं मनुष्य कभी भी जगत् का वस्तुनिष्ठ दर्शन नहीं करता है। वह जगत् की वस्तुओं को प्रिय और अप्रिय दो भागों में विभाजित कर देता है। इस द्वन्द्व से उत्पन्न होती है प्रिय की ओर प्रवृत्ति और अप्रिय से निवृत्ति। तत्पश्चात्; यदि प्रिय की प्राप्ति हो तो सुख; अन्यथा दुख होता है। दुर्भाग्य से मनुष्य के राग और द्वेष भी सदैव परिवर्तित होते रहते हैं। इस कारण कल जिस वस्तु को वह सुख का साधन समझता था; आज उसी वस्तु को वह दुखदायी समझता है। इस प्रकार; मन की तरंगों में जो व्यक्ति फँसा रहता है; वह इन द्वन्द्वों से कभी मुक्त नहीं हो सकता। इसलिये साधक को अपने व्यक्तिगत राग और द्वेष को सर्वथा समाप्त कर देना चाहिये। इस श्लोक के अन्त में भगवान् श्रीकृष्ण की यह निश्चयात्मक और आशावादी घोषणा है कि ऐसे सम्मोहरहित योग्य अधिकारी साधक अव्यय पद को प्राप्त होते हैं। इस घोषणा की शैली में एक आदेश की दृढ़ता है। उपाधियों से अवच्छिन्न आत्मा यह संसारी दुर्भाग्यशाली मनुष्य है और उपाधिविवर्जित मनुष्य ही सच्चिदानन्दस्वरूप आत्मा है। यही अपरोक्षानुभूति है। उस अव्यय पद की ही विशेषता अगले श्लोक में वर्णित है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।15.5।। जिनका मान और मोह निवृत्त हो गया है, जिन्होंने संगदोष को जीत
-लिया है, जो अध्यात्म में स्थित हैं जिनकी कामनाएं निवृत्त हो चुकी हैं और
-जो सुख-दु:ख नामक द्वन्द्वों से विमुक्त हो गये हैं, ऐसे सम्मोह रहित
-ज्ञानीजन उस अव्यय पद को प्राप्त होते हैं।।
+॥15.5॥ जिनका मान और मोह निवृत्त हो गया है, जिन्होंने संगदोष को जीत लिया है, जो अध्यात्म में स्थित हैं जिनकी कामनाएं निवृत्त हो चुकी हैं और जो सुख-दु:ख नामक द्वन्द्वों से विमुक्त हो गये हैं, ऐसे सम्मोह रहित ज्ञानीजन उस अव्यय पद को प्राप्त होते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जिनका मान और मोह नष्ट हो गया है, जिन्होंने आसक्तिरूप दोषको जीत लिया है, जिनकी परमात्माके स्वरूपमें नित्य स्थिति है और जिनकी कामनाएँ पूर्णरूपसे नष्ट हो गयी हैं, वे सुख-दुःख नामक द्वन्द्वोंसे विमुक्त[५] ज्ञानीजन उस अविनाशी परमपदको प्राप्त होते हैं॥५॥
+
+[५]:शीत-उष्ण, प्रिय-अप्रिय, मान-अपमान, स्तुति-निन्दा—इत्यादि द्वन्द्वोंको सुख और दुःखमें हेतु होनेसे सुख-दुःखसंज्ञक कहा गया है। इन सबसे किंचिन्मात्र भी सम्बन्ध न रखना अर्थात् किसी भी द्वन्द्वके संयोग-वियोगमें जरा भी राग-द्वेष, हर्ष-शोकादि विकारका न होना ही उन द्वन्द्वोंसे सर्वथा मुक्त होना है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥15.5॥ मान और मोह से मुक्त, संग रूपी दोष पर जीत प्राप्त किये, नित्य अध्यात्म में लगे, कामनाओं को शान्त किये, सुख दुख जिसे कहा जाता है उस द्वन्द्व से मुक्त हुये, ऐसे मूर्खता हीन महात्मा जन उस परम अव्यय पद को प्राप्त करते हैं ।
 </details>
 </details>
 

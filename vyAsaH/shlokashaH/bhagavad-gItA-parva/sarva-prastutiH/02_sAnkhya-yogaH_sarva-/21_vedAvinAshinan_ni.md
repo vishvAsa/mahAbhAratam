@@ -16,7 +16,7 @@ title = "21 वेदाविनाशिनन् नित्यम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/21_vedAvinAshinan_ni.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 वेदाविनाशिनं नित्यं य एनमजमव्ययम्।  
 कथं स पुरुषः पार्थ कं घातयति हन्ति कम्॥2.21॥
@@ -41,6 +41,7 @@ title = "21 वेदाविनाशिनन् नित्यम्"
 ॥2.21॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **य एनम्** (2।19) इत्य् उक्त-विपर्यय-परे **वेद** इत्यादि-श्लोके  
@@ -52,6 +53,7 @@ title = "21 वेदाविनाशिनन् नित्यम्"
 एवम् अविनाशित्वेनाजत्वेन व्ययानर्हत्वेन च **नित्यम् एनम्** आत्मानं **यः** पुरुषो **वेद, स पुरुषो** देव-मनुष्य-तिर्यक्-स्थावर-शरीरावस्थितेष्व् आत्मसु **कम्** अप्य् आत्मानं **कथं घातयति, कं** वा कथं **हन्ति** -- कथं नाशयति, कथं वा तत्-प्रयोजको भवतीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He who knows the self to be eternal, as It is indestructible, unborn and changeless - how can that person be said to cause the death of the self, be it of the self existing in the bodies of gods or animals or immovables; Whom does he kill; The meaning is - how can he destroy any one or cause anyone to slay; How does he become an instrument for slaying;
@@ -69,6 +71,7 @@ He who knows the self to be eternal, as It is indestructible, unborn and changel
 एतान् आत्मनो घातयामि हन्मीत्य् अनुशोचनम् आत्म-स्वरूप-याथात्म्याज्ञान-मूलम् एवेत्य् अभिप्रायः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The meaning is this: the feeling of sorrow: 'I cause the slaying of these selves, I slay these,' has its basis solely in ignorance about the true nature of the self.
@@ -87,6 +90,7 @@ The meaning is this: the feeling of sorrow: 'I cause the slaying of these selves
 यद्यपि नित्यानाम् आत्मनां शरीर-विश्लेष-मात्रं क्रियते, तथापि रमणीय-भोग-साधनेषु शरीरेषु नश्यत्सु तद्-वियोग-रूपं शोक-निमित्तम् अस्त्य् एवेत्य् अत आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Let it be granted that what is done is only separation of the bodies from the eternal selves. Even then, when the bodies, which are instruments for the experience of agreeable pleasures, perish, there still exists reason for sorrow in their separation from the bodies. To this (Sri Krsna) replies:
@@ -97,6 +101,17 @@ Let it be granted that what is done is only separation of the bodies from the et
 <details><summary>Govindacharya</summary>
 
 'Knowing this ātmā to be indestructible, eternal and birthless, which person, Pārtha! can, any, kill or cause to be killed?'
+
+Thus, how can any person, knowing ātmā to be eternal by reason of its birthlessness and deathlessness and its inexhaustible nature, destroy any ātmā which dwells in the numerous bodies of celestial, human, animal and vegetable kingdoms? Whom can he kill? How can he kill? How can one cause killing?
+
+Hence ignorance of the true nature of ātmā is the cause of grief that is born by thinking: 'I cause these ātmās to be killed or I kill them.'
+
+Admitting that what happens to the eternal ātmās is but disjunction from bodies, yet it may form good ground for regret that bodies, serving as they do as instruments for enjoying, or for securing enjoyment of, pleasures, should so separate away! Reply (to this objection) :—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (PruTha’s son Arjuna) The wise person (can discriminate between the body and the Soul) knows that the Self as indestructible, never born, unchanging and eternal. How can anyone be the one to kill any Self and which Self is being killed ??
 </details>
 </details>
 
@@ -107,823 +122,1081 @@ Let it be granted that what is done is only separation of the bodies from the et
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥2.21॥  
+॥2.21॥   
   
 वेद विजानाति अविनाशिनम् अन्त्य-भाव-विकार-रहितं नित्यं  
-विपरिणाम-रहितं यो वेद इति संबन्धः।  
-एनं पूर्वेण  
-मन्त्रेणोक्त-लक्षणम् अजं जन्म-रहितम् अव्ययम् अपक्षय-रहितं कथं  
-केन प्रकारेण सः विद्वान् पुरुषः अधिकृतः हन्ति हनन-क्रिया करोति  
-कथं वा घातयति हन्तारं प्रयोजयति।  
-न कथञ्चित् कञ्चित् हन्ति न कथञ्चित् कञ्चित् घातयति  
-इति उभयत्र आक्षेप एवार्थः प्रश्नार्था-संभवात्।  
-हेत्वर्थस्य च अविक्रियत्वस्य तुल्यत्वात् विदुषः  
-सर्व-कर्म-प्रतिषेध एव प्रकरणार्थः अभिप्रेतो भगवता।  
-हन्तेस् तु आक्षेपः उदाहरणार्थत्वेन कथितः॥  
-विदुषः कं कर्मासंभव-हेतु-विशेषं पश्यन् कर्माण्याक्षिपति भगवान् कथं स पुरुषः इति।  
-ननु उक्त एवात्मनः अविक्रियत्वं सर्व-कर्मासंभव-कारण-विशेषः।  
-सत्यम् उक्तः।  
-न तु सः कारण-विशेषः अन्यत्वात् विदुषः अविक्रियाद् आत्मनः।  
-न हि अविक्रियं स्थाणुं विदितवतः कर्म न संभवति इति चेत् न विदुषः आत्मत्वात्।  
-न देहादि-संघातस्य विद्वत्ता।  
-अतः पारिशेष्यात् असंहतः आत्मा विद्वान् अविक्रियः  
-इति तस्य विदुषः कर्मासंभवात् आक्षेपो युक्तः कथं स पुरुषः इति।  
-यथा बुद्ध्या द्याहृतस्य शब्दाद्य्-अर्थस्य अविक्रिय एव सन् बुद्धि-वृत्त्य्-अविवेक-विज्ञानेन अविद्यया उपलब्धा आत्मा कल्प्यते  
-एवम् एव आत्मानात्म-विवेक-ज्ञानेन बुद्धि-वृत्त्या विद्यया  
-असत्य-रूपयैव परमार्थतः अविक्रिय एव आत्मा विद्वानुच्यते।  
-विदुषः कर्मासंभव-वचनात् यानि कर्माणि शास्त्रेण विधीयन्ते  
-तानि अविदुषो विहितानि इति भगवतो निश्चयो ऽवगम्यते॥  
-ननु विद्यापि अविदुष एव विधीयते विदित-विद्यस्य  
-पिष्ट-पेषणवत् विद्या-विधानानर्थक्यात्।  
-तत्र अविदुषः कर्माणि विधीयन्ते न विदुषः  
-इति विशेषो नोपपद्यते इति चेत् न अनुष्ठेयस्य भावाभाव-विशेषोपपत्तेः।  
-अग्निहोत्रादि-विध्य्–अर्थ-ज्ञानोत्तर-कालम् अग्निहोत्रादि-कर्म अनेक-साधनोपसंहार-पूर्वकम् अनुष्ठेयम् कर्ता अहम् मम कर्तव्यम् इत्य्-एवं-प्रकार-विज्ञानवतः अविदुषः यथा अनुष्ठेयं भवति  
-न तु तथा न जायते इत्याद्य्-आत्म-स्वरूप–विध्य्–अर्थ-ज्ञानोत्तर-कालभावि किञ्चिद् अनुष्ठेयं भवति किं तु नाहं कर्ता नाहं भोक्ता  
-इत्याद्य्-आत्मैकत्वा-कर्तृत्वादि-विषय-ज्ञानात् नान्यद् उत्पद्यते इति एष विशेष उपपद्यते।  
-यः पुनः कर्ता अहम् इति वेत्ति आत्मानम् तस्य मम इदं कर्तव्यम् इति अवश्यं-भाविनी बुद्धिः स्यात् तद् अपेक्षया  
-सः अधिक्रियते इति तं प्रति कर्माणि संभवन्ति।  
-स च अविद्वान् उभौ तौ न विजानीतः इति वचनात् विशेषितस्य च विदुषः कर्माक्षेप-वचनाच् च कथं स पुरुषः इति।  
-तस्मात् विशेषितस्य अविक्रियात्म-दर्शिनः विदुषः मुमुक्षोश् च सर्व-कर्म-संन्यासे एव अधिकारः।  
-अत एव भगवान् नारायणः साङ्ख्यान् विदुषः अविदुषश् च कर्मिणः प्रविभज्य  
-द्वे निष्ठे ग्राहयति ज्ञान-योगेन साङ्ख्यानां कर्मयोगेन योगिनाम् इति।  
-तथा च पुत्राय आह भगवान् व्यासः द्वाविमावथ पन्थानौ इत्यादि।  
-तथा च क्रिया-पथश्चैव पुरस्तात् पश्चात् संन्यासश् चेति।  
-एतम् एव विभागं पुनः पुनर्दर्शयिष्यति भगवान् अतत्त्व-वित् अहंकार-विमूढात्मा कर्ताहम् इति मन्यते तत्त्ववित्तु नाहं करोमि इति।  
-तथा च सर्व-कर्माणि मनसा संन्यस्यास् ते इत्यादि॥  
-तत्र केचित् पण्डितंमन्या वदन्ति जन्मादिषड्भाव-विक्रिया-रहितः अविक्रियः अकर्ता एकः अहम् आत्मा इति न कस्यचित् ज्ञानम् उत्पद्यते यस्मिन् सति  
-सर्व-कर्म-संन्यासः उपदिश्यते इति।  
-तन् न न जायते इत्यादि-शास्त्रोपदेशानर्थक्य-प्रसङ्गात्।  
-यथा च शास्त्रोपदेश-सामर्थ्यात् धर्माधर्मास्तित्व-विज्ञानं कर्तुश् च देहान्तर-संबन्ध-विज्ञानम् उत्पद्यते  
-तथा शास्त्रात् तस्यैव आत्मनः अविक्रियत्वाकर्तृत्वैकत्वादिविज्ञानं कस्मात् नोत्पद्यते इति प्रष्टव्याः ते।  
-करणागोचरत्वात् इति चेत् न मनसैवानुद्रष्टव्यम् इति श्रुतेः।  
-शास्त्राचार्योपदेश-शम-दमादि-संस्कृतं मनः आत्म-दर्शने करणम्।  
-तथा च तद् अधिगमाय अनुमाने आगमे च सति ज्ञानं नोत्पद्यत इति साहसमात्रम् एतत्।  
-ज्ञानं च उत्पद्यमानं तद् विपरीतम् अज्ञानम् अवश्यं बाधते इत्य् अभ्युपगन्तव्यम्।  
-तच् च अज्ञानं दर्शितम् हन्ता अहम् हतः अस्मि इति उभौ तौ न विजानीतः इति।  
-अत्र च आत्मनः हनन-क्रियायाः कर्तृत्वं कर्मत्वं हेतु-कर्तृत्वं च अज्ञान-कृतं दर्शितम्।  
-तच् च सर्व-क्रियास्वपि समानं कर्तृत्वादेः अविद्याकृतत्वम् अविक्रियत्वात् आत्मनः।  
-विक्रियावान् हि कर्ता आत्मनः कर्म-भूतमन्यं प्रयोजयति कुरु इति।  
-तद् एतत् अविशेषेण विदुषः  
-सर्व-क्रियासु कर्तृत्वं हेतु-कर्तृत्वं च प्रतिषेधति भगवान् वासुदेवः विदुषः कर्माधिकाराभाव-प्रदर्शनार्थम् वेदाविनाशिनं৷৷. कथं स पुरुषः इत्य्-आदिना।  
-क्व पुनः विदुषः अधिकार इति एतद् उक्तं पूर्वम् एव  
-ज्ञान-योगेन साङ्ख्यानाम् इति।  
-तथा च सर्व-कर्म-संन्यासं वक्ष्यति सर्व-कर्माणि मनसा इत्य्-आदिना॥  
-ननु मनसा इति वचनात् न वाचिकानां कायिकाना च संन्यासः इति चेत् न सर्व-कर्माणि इति विशेषितत्वात्।  
-मानसानाम् एव सर्व-कर्मणाम् इति चेत् न मनो-व्यापार-पूर्वकत्वाद्वाक्काय-व्यापाराणां मनो-व्यापाराभावे तद् अनुपपत्तेः।  
-शास्त्रीयाणां वाक्-काय-कर्मणां कारणानि मानसानि कर्माणि वर्जयित्वा  
-अन्यानि सर्व-कर्माणि मनसा संन्यस्येद् इति चेत् न नैव कुर्वन्न कारयन् इति विशेषणात्।  
-सर्व-कर्म-संन्यासः अयं भगवता उक्तः मरिष्यतः न जीवतः इति चेत् न नवद्वारे पुरे देही आस् ते इति विशेणानुपपत्तेः।  
-न हि सर्व-कर्म-संन्यासेन मृतस्य तद् देहे आसनं संभवति।  
-अकुर्वतः अकारयतश् च देहे संन्य् अस्य इति संबन्धः  
-न देहे आस् ते इति चेत् न सर्वत्र आत्मनः अविक्रियत्वावधारणात् आसन-क्रियायाश् च अधिकरणापेक्षत्वात् तद् अनपेक्षत्वाच् च संन्यासस्य।  
-संपूर्वस्तु न्यास-शब्दः अत्र त्यागार्थः न निक्षेपार्थः।  
-तस्मात् गीताशास्त्रे आत्म-ज्ञानवतः संन्यासे एव अधिकारः न कर्मणि इति तत्र तत्र उपरिष्टात् आत्मज्ञान-प्रकरणे दर्शयिष्यामः॥  
-प्रकृतं तु वक्ष्यामः।  
-तत्र आत्मनः अविनाशित्वं प्रतिज्ञातम्।  
-तत्-किमिवेति उच्यते
-</details>
+विपरिणाम-रहितं यो वेद इति संबन्धः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.21॥  
-  
-वेद विजानाति अविनाशिनम् अन्त्यभावविकाररहितं नित्यं विपरिणामरहितं यो वेद इति संबन्धः। एनं पूर्वेण  
-मन्त्रेणोक्तलक्षणम् अजं जन्मरहितम् अव्ययम् अपक्षयरहितं कथं केन प्रकारेण सः विद्वान् पुरुषः अधिकृतः हन्ति हननक्रिया करोति कथं वा घातयति हन्तारं प्रयोजयति। न कथञ्चित् कञ्चित् हन्ति न कथञ्चित् कञ्चित् घातयति इति उभयत्र आक्षेप एवार्थः प्रश्नार्थासंभवात्। हेत्वर्थस्य च अविक्रियत्वस्य तुल्यत्वात् विदुषः सर्वकर्मप्रतिषेध एव प्रकरणार्थः अभिप्रेतो भगवता। हन्तेस्तु आक्षेपः उदाहरणार्थत्वेन कथितः॥  
-विदुषः कं कर्मासंभवहेतुविशेषं पश्यन् कर्माण्याक्षिपति भगवान् कथं स पुरुषः इति। ननु उक्त एवात्मनः अविक्रियत्वं सर्वकर्मासंभवकारणविशेषः। सत्यमुक्तः। न तु सः कारणविशेषः अन्यत्वात् विदुषः अविक्रियादात्मनः। न हि अविक्रियं स्थाणुं विदितवतः कर्म न संभवति इति चेत् न विदुषः आत्मत्वात्। न देहादिसंघातस्य विद्वत्ता। अतः पारिशेष्यात् असंहतः आत्मा विद्वान् अविक्रियः इति तस्य विदुषः कर्मासंभवात् आक्षेपो युक्तः कथं स पुरुषः इति। यथा बुद्ध्याद्याहृतस्य शब्दाद्यर्थस्य अविक्रिय एव सन् बुद्धिवृत्त्यविवेकविज्ञानेन अविद्यया उपलब्धा आत्मा कल्प्यते एवमेव आत्मानात्मविवेकज्ञानेन बुद्धिवृत्त्या विद्यया असत्यरूपयैव परमार्थतः अविक्रिय एव आत्मा विद्वानुच्यते। विदुषः कर्मासंभववचनात् यानि कर्माणि शास्त्रेण विधीयन्ते तानि अविदुषो विहितानि इति भगवतो निश्चयोऽवगम्यते॥  
-ननु विद्यापि अविदुष एव विधीयते विदितविद्यस्य पिष्टपेषणवत् विद्याविधानानर्थक्यात्। तत्र अविदुषः कर्माणि विधीयन्ते न विदुषः इति विशेषो नोपपद्यते इति चेत् न अनुष्ठेयस्य भावाभावविशेषोपपत्तेः। अग्निहोत्रादिविध्यर्थज्ञानोत्तरकालम् अग्निहोत्रादिकर्म अनेकसाधनोपसंहारपूर्वकमनुष्ठेयम् कर्ता अहम् मम कर्तव्यम् इत्येवंप्रकारविज्ञानवतः अविदुषः यथा अनुष्ठेयं भवति न तु तथा न जायते इत्याद्यात्मस्वरूपविध्यर्थज्ञानोत्तरकालभावि किञ्चिदनुष्ठेयं भवति किं तु नाहं कर्ता नाहं भोक्ता इत्याद्यात्मैकत्वाकर्तृत्वादिविषयज्ञानात् नान्यदुत्पद्यते इति एष विशेष उपपद्यते। यः पुनः कर्ता अहम् इति वेत्ति आत्मानम् तस्य मम इदं कर्तव्यम् इति अवश्यंभाविनी बुद्धिः स्यात् तदपेक्षया सः अधिक्रियते इति तं प्रति कर्माणि संभवन्ति। स च अविद्वान् उभौ तौ न विजानीतः इति वचनात् विशेषितस्य च विदुषः कर्माक्षेपवचनाच्च कथं स पुरुषः इति। तस्मात् विशेषितस्य अविक्रियात्मदर्शिनः विदुषः मुमुक्षोश्च सर्वकर्मसंन्यासे एव अधिकारः। अत एव भगवान् नारायणः साङ्ख्यान् विदुषः अविदुषश्च कर्मिणः प्रविभज्य द्वे निष्ठे ग्राहयति ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम् इति। तथा च पुत्राय आह भगवान् व्यासः द्वाविमावथ पन्थानौ इत्यादि। तथा च क्रियापथश्चैव पुरस्तात् पश्चात्संन्यासश्चेति। एतमेव विभागं पुनः पुनर्दर्शयिष्यति भगवान् अतत्त्ववित् अहंकारविमूढात्मा कर्ताहमिति मन्यते तत्त्ववित्तु नाहं करोमि इति। तथा च सर्वकर्माणि मनसा संन्यस्यास्ते इत्यादि॥  
-तत्र केचित्पण्डितंमन्या वदन्ति जन्मादिषड्भावविक्रियारहितः अविक्रियः अकर्ता एकः अहमात्मा इति न कस्यचित् ज्ञानम् उत्पद्यते यस्मिन् सति सर्वकर्मसंन्यासः उपदिश्यते इति। तन्न न जायते इत्यादिशास्त्रोपदेशानर्थक्यप्रसङ्गात्। यथा च शास्त्रोपदेशसामर्थ्यात् धर्माधर्मास्तित्वविज्ञानं कर्तुश्च देहान्तरसंबन्धविज्ञानमुत्पद्यते तथा शास्त्रात् तस्यैव आत्मनः अविक्रियत्वाकर्तृत्वैकत्वादिविज्ञानं कस्मात् नोत्पद्यते इति प्रष्टव्याः ते। करणागोचरत्वात् इति चेत् न मनसैवानुद्रष्टव्यम् इति श्रुतेः। शास्त्राचार्योपदेशशमदमादिसंस्कृतं मनः आत्मदर्शने करणम्। तथा च तदधिगमाय अनुमाने आगमे च सति ज्ञानं नोत्पद्यत इति साहसमात्रमेतत्। ज्ञानं च उत्पद्यमानं तद्विपरीतमज्ञानम् अवश्यं बाधते इत्यभ्युपगन्तव्यम्। तच्च अज्ञानं दर्शितम् हन्ता अहम् हतः अस्मि इति उभौ तौ न विजानीतः इति। अत्र च आत्मनः हननक्रियायाः कर्तृत्वं कर्मत्वं हेतुकर्तृत्वं च अज्ञानकृतं दर्शितम्। तच्च सर्वक्रियास्वपि समानं कर्तृत्वादेः अविद्याकृतत्वम् अविक्रियत्वात् आत्मनः। विक्रियावान् हि कर्ता आत्मनः कर्मभूतमन्यं प्रयोजयति कुरु इति। तदेतत् अविशेषेण विदुषः  
-सर्वक्रियासु कर्तृत्वं हेतुकर्तृत्वं च प्रतिषेधति भगवान्वासुदेवः विदुषः कर्माधिकाराभावप्रदर्शनार्थम् वेदाविनाशिनं৷৷. कथं स पुरुषः इत्यादिना। क्व पुनः विदुषः अधिकार इति एतदुक्तं पूर्वमेव ज्ञानयोगेन साङ्ख्यानाम् इति। तथा च सर्वकर्मसंन्यासं वक्ष्यति सर्वकर्माणि मनसा इत्यादिना॥  
-ननु मनसा इति वचनात् न वाचिकानां कायिकाना च संन्यासः इति चेत् न सर्वकर्माणि इति विशेषितत्वात्।  
-मानसानामेव सर्वकर्मणामिति चेत् न मनोव्यापारपूर्वकत्वाद्वाक्कायव्यापाराणां मनोव्यापाराभावे तदनुपपत्तेः। शास्त्रीयाणां वाक्कायकर्मणां कारणानि मानसानि कर्माणि वर्जयित्वा अन्यानि सर्वकर्माणि मनसा संन्यस्येदिति चेत् न नैव कुर्वन्न कारयन् इति विशेषणात्। सर्वकर्मसंन्यासः अयं भगवता उक्तः मरिष्यतः न जीवतः इति चेत् न नवद्वारे पुरे देही आस्ते इति विशेणानुपपत्तेः। न हि सर्वकर्मसंन्यासेन मृतस्य तद्देहे आसनं संभवति। अकुर्वतः अकारयतश्च देहे संन्यस्य इति संबन्धः न देहे आस्ते इति चेत् न सर्वत्र आत्मनः अविक्रियत्वावधारणात् आसनक्रियायाश्च अधिकरणापेक्षत्वात् तदनपेक्षत्वाच्च संन्यासस्य। संपूर्वस्तु न्यासशब्दः अत्र त्यागार्थः न निक्षेपार्थः। तस्मात् गीताशास्त्रे आत्मज्ञानवतः संन्यासे एव अधिकारः न कर्मणि इति तत्र तत्र उपरिष्टात् आत्मज्ञानप्रकरणे दर्शयिष्यामः॥  
-प्रकृतं तु वक्ष्यामः। तत्र आत्मनः अविनाशित्वं प्रतिज्ञातम्। तत्किमिवेति उच्यते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.21 In the mantra, 'He who thinks of this One as the killer,' having
-declared that (the Self) does not become the agent or the object of the
-actof killing, and then in the mantra, 'Never is this One born,' etc.,
-having stated the reasons for (Its) changelessness, the Lord sums up the
-purport of what was declared above: He who knows this One as
-indestructible, etc. Yah, he who; veda, knows yah is to be thus
-connected with Veda ; enam, this One, possessing the characteristics
-stated in the earlier mantra; as avinasinam, indestructible, devoid of
-the final change of state; nityam, eternal, devoid of transformation;
-ajam, birthless; and avyayam, undecaying; katham, how, in what way; (and
-kam, whom;) does sah, that man of realization; purusah, the person who
-is himself an authority \[i.e. above all injunctions and prohibitions.
-See 18.16.17.-Tr.\]; hanti, kill, undertake the act of killing; or how
-ghatayati, does he cause (others) to be killed, (how does he) instigate
-a killer! The intention is to deny both (the acts) by saying, 'In no way
-does he kill any one, nor does he cause anyone to be killed', because an
-interrogative sense is absurd (here). Since the implication of the
-reason \[The reason for the denial of killing etc. is the changelessness
-of the Self, and this reason holds good with regard to all actions of
-the man of realization.-Tr.\], viz the immutability of the Self, \[The
-A.A. omits 'viz the immutability of the Self'.-Tr.\] is common (with
-regard to all actions), therefore the negation of all kinds of actions
-in the case of a man of realization is what the Lord conveys as the only
-purport of this context. But the denial of (the act of) killing has been
-cited by way of an example. Objection: By noticing what special reason
-for the impossibility of actions in the case of the man of realization
-does the Lord deny all actions (in his case) by saying, 'How can that
-person,' etc.; Vedantin: Has not the immutability of the Self been
-already stated as the reason \[Some readings omit this word.-Tr.\] , the
-specific ground for the impossibility of all actions; Objection: It is
-true that it has been stated; but that is not a specific ground, for the
-man of realization is different from the immutable Self. Indeed, may it
-not be argued that action does not become impossible for one who has
-known as unchanging stump of a tree;! Vedantin: No, because of man of
-Knowledge is one with the Self. Enlightenment does not belong to the
-aggregate of body and senses. Therefore, as the last laternative, the
-knower is the Immutable and is the Self which is not a part of the
-aggregate. Thus, action being impossible for that man of Knowledge, the
-denial in, 'How can that person৷৷.,' etc. is reasonable. As on account
-of the lack of knowledge of the distinction between the Self and the
-modifications of the intellect, the Self, though verily immutable, is
-imagined through ignorance to be the perceiver of objects like sound
-etc. presented by the intellect etc., in this very way, the Self, which
-in reality is immutable, is said to be the 'knower' because of Its
-association with the knowledge of the distinction between the Self and
-non-Self, which (knowledge) is a modification of the intellect \[By
-buddhi-vrtti, modification of the intellect, is meant the transformation
-of the internal organ into the form of an extension upto an object,
-along with its past impressions, the senses concerned, etc., like the
-extension of the light of a lamp illuminating an object. Consciousness
-reflected on this transformation and remaining indistinguishable from
-that transformation revealing the object, is called objective knowledge.
-Thery, due to ignorance, the Self is imagined to be the perceiver
-because of Its connection with the vrtti, modification. (-A.G.) The
-process is elsewhere described as follows: The vrtti goes out through
-the sense-organ concerned, like the flash of a torchlight, and along
-with it goes the reflection of Consciousness. Both of them envelop the
-object, a pot for instance. The vrtti destroys the ignorance about the
-pot; and the reflection of Consciousness, becoming unified with only
-that portion of it which has been delimited by the pot, reveals the pot.
-In the case of knowledge of Brahman, it is admitted that the vrtti in
-the form, 'I am Brahman', does reach Brahman and destroys ignorance
-about Brahman, but it is not admitted that Brahman is revealed like a
-'pot', for Brahman is self-effulgent.-Tr.\] and is unreal by nature.
-From the statement that action is impossible for man of realization it
-is understood that the conclusion of the Lord is that, actions enjoined
-by the scriptures are prescribed for the unenlightened. Objection: Is
-not elightenment too enjoined for the ignorant; For, the injunction
-about enlightenment to one who has already achieved realization is
-useless, like grinding something that has already been ground! This
-being so, the distinction that rites and duties are enjoined for the
-unenlightened, and not for the enlightened one, does not stand to
-reason. Vedantin: No. There can reasonable be a distinction between the
-existence or nonexistence of a thing to be performed. As after the
-knowledge of the meaning of the injunction for rites like Agnihotra etc.
-their performance becomes bligatory on the unenlightened one who thinks,
-'Agnihotra etc. has to be performed by collecting various accessories; I
-am the agent, and this is my duty', unlike this, nothing remains later
-on to be performed as a duty after knowing the meaning of the injunction
-about the nature of the Self from such texts as, 'Never is this One
-born,' etc. But apart from the rise of knowledge regarding the unity of
-the Self, his non-agency, etc., in the form, 'I am not the agent, I am
-not the enjoyer', etc., no other idea arises. Thus, this distinction can
-be maintained. Again, for anyone who knows himself as, 'I am the agent',
-there will necessarily arise the idea, 'This is my duty.' In relation to
-that he becomes eligible. In this way duties are (enjoined) \[Ast. adds
-'sambhavanti, become possible'.-Tr.\] for him. And according to the
-text, 'both of them do not know' (19), he is an unenlightened man. And
-the text, 'How can that person,' etc. concerns the enlightened person
-distinguished above, becuase of the negation of action (in this text).
-Therefore, the enlightened person distinguished above, who has realized
-the immutable Self, and the seeker of Liberation are alified only for
-renunciation of all rites and duties. Therefore, indeed, the Lord
-Narayana, making a distinction between the enlightened man of Knowledge
-and the unenlightened man of rites and duties, makes them take up the
-two kinds of adherences in the text, 'through the Yoga of Knowledge for
-the men of realization; through the Yoga of Action for the yogis' (3.3).
-Similarly also, Vyasa said to his son, 'Now, there are these two paths,'
-etc. \['Now, there are these two paths on which the Vedas are based.
-They are thought of as the dharma characterized by engagement in duties,
-and that by renunciation of them' (Mbh. Sa. 241.6).-Tr.\] So also (there
-is a Vedic text meaning): 'The path of rites and duties, indeed, is the
-earlier, and renunciation comes after that.' \[Ast. says that this is
-not a otation, but only gives the purport of Tai, Ar. 10.62.12.-Tr.\]
-The Lord will show again and again this very division: 'The
-unenlightened man who is deluded by egoism thinks thus: "I am the doer";
-but the one who is a knower of the facts (about the varieties of the
-gunas) thinks, "I do not act"' (cf. 3.27,28). So also there is the text,
-'(The embodied man of selfcontrol,) having given up all actions
-mentally, continues (happily in the town of nine gates)' (5.13) etc.
-With regard to this some wiseacres say: In no person does arise the
-idea, 'I am the changeless, actionless Self, which is One and devoid of
-the six kinds of changes beginning with birth to which all things are
-subject', on the occurrence of which (idea alone) can renunciation of
-all actions be enjoined. That is not correct, because it will lead to
-the needlessness of such scriptural instructions as, 'Never is this One
-born,' etc. (20). They should be asked: As on the authority of scripural
-instructions there arises the knowledge of the existence of virtue and
-vice and the knowledge regarding an agent who gets associated with
-successive bodies, similarly, why should not there arise from the
-scriptures the knowledge of unchangeability, non-agentship, oneness,
-etc. of that very Self; Objection: If it be said that this is due to Its
-being beyond the scope of any means (of knowledge); Vedantin: No,
-because the Sruti says, 'It is to be realized through the mind alone,
-(following the instruction of the teacher)' (Br. 4.4.19). The mind that
-is purified by the instructions of the scriptures and the teacher,
-control of the body and organs, etc. becomes the instrument for
-realizing the Self. Again, since there exist inference and scriptures
-for Its realization, it is mere bravado to say that Knowledge does not
-arise. And it has to be granted that when knowledge arises, it surely
-eliminates ignorance, its opposite. And that ignorance has been shown
-in, 'I am the killer', 'I am killed', and 'both of them do not know'
-(see 2.19). And here also it is shown that the idea of the Self being an
-agent, the object of an action, or an indirect agent, is the result of
-ignorance. Also, the Self being changeless, the fact that such agentship
-etc. are cuased by ignorance is a common factor in all actions without
-exception, because only that agent who is subject to change instigates
-someone else who is different from himself and can be acted on, saying,
-'Do this.' Thus, with a view to pointing out the absence of fitness for
-rites and duties in the case of an enlightened person, the Lord \[Ast,
-adds vasudeva after 'Lord'.-Tr.\] says, 'He who knows this One as
-indestructible,' 'how can that person,' etc. thery denying this direct
-and indirect agentship of an enlightened person in respect of all
-actions without exception. As regards the estion, 'For what, again, is
-the man of enlightenment alified;', the answer has already been give
-earlier in, 'through the Yoga of Knowledge for the men of realization'
-(3.3). Similarly, the Lord will also speak of renunication of all
-actions in, 'having given up all actions mentally,' etc.(5.13).
-Objection: May it not be argued that from the expression, 'mentally',
-(it follows that) oral and bodily actions are not to be renounced;
-Vedantin: No, because of the categoric expression, 'all actions'.
-Objection: May it not be argued that 'all actions' relates only to those
-of the mind; Vedantin: No, because all oral and bodily actions are
-preceded by those of the mind, for those actions are impossible in the
-absence of mental activity. Objection: May it not be said that one has
-to mentally renounce all other activities except the mental functions
-which are the causes of scriptural rites and duties performed through
-speech and body; Vedantin: No, because it has been specifically
-expressed: 'without doing or causing (others) to do anything at all'
-(5.13). Objection: May it not be that this renunciation of all actions,
-as stated by the Lord, is with regard to a dying man, not one living;
-Vedantin: No, because (in that case) the specific statement, 'The
-embodied man৷৷.continues happily in the town of nine gates' (ibid.) will
-become illogical since it is not possible for a dead person, who neither
-acts nor makes others act, \[The words 'akurvatah akarayatah, (of him)
-who neither acts nor makes others act', have been taken as a part of the
-Commentator's arguement. But A.G. points out that they can also form a
-part of the next Objection. In that, case, the translation of the
-Objection will be this: Can it not be that the construction of the
-sentence (under discussion) is Neither doing nor making others do, he
-rest by depositing (sannyasya, by renouncing) in the body', but not 'he
-rests in the body by renouncing৷৷.';\] to rest in that body after
-renouncing all actions. Objection: Can it not be that the construction
-of the sentence (under discussion) is, '(he rests) by depositing
-(sannyasya, by renouncing) in the body', (but) not 'he rests in the body
-by renouncing৷৷.'; Vedantin: No, because everywhere it is categorically
-asserted that the Self is changeless. Besides, the action of 'resting'
-reires a location, whereas renunciation is independent of this. The word
-nyasa preceded by sam here means 'renunciation', not 'depositing'.
-Therefore, according to this Scripture, viz the Gita, the man of
-realization is eligible for renunciation, alone, not for rites and
-duties. This we shall show in the relevant texts later on in the cotext
-of the knowledge of the Self. And now we shall speak of the matter on
-hand: As to that, the indestructibility \[Indestructibility suggests
-unchangeability as well.\] of the Self, has been postulated. What is it
-like; That is being said in, 'As after rejecting wornout clothes,' etc.
+2.21 In the mantra, 'He who thinks of this One as the killer,' having declared that (the Self) does not become the agent or the object of the actof killing, and then in the mantra, 'Never is this One born,' etc., having stated the reasons for (Its) changelessness, the Lord sums up the purport of what was declared above: He who knows this One as indestructible, etc.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.21॥ य एनं वेत्ति हन्तारम् इस मन्त्रसे आत्मा हननक्रियाका कर्ता और
-कर्म नहीं है यह प्रतिज्ञा करके तथा न जायते इस मन्त्रसे आत्माकी
-निर्विकारताके हेतुको बतलाकर अब प्रतिज्ञापूर्वक कहे हुए अर्थका उपसंहार
-करते हैं  
-  
-पूर्व मन्त्रमें कहे हुए लक्षणोंसे युक्त इस आत्माको जो अविनाशी अन्तिम
-भावविकाररूप मरणसे रहित नित्य रोगादिजनित दुर्बलता क्षीणता आदि विकारोंसे
-रहित अज जन्मरहित और अव्यय अपक्षयरूप विकारसे रहित जानता है।  
-वह आत्मतत्त्वका ज्ञाताअधिकारी पुरुष कैसे ( किसको ) मारता है और कैसे (
-किसको ) मरवाता है अर्थात् वह कैसे तो हननरूप क्रिया कर सकता और कैसे किसी
-मारनेवालेको नियुक्त कर सकता है  
-अभिप्राय यह कि वह न किसीको किसी प्रकार भी मारता है और न किसीको किसी
-प्रकार भी मरवाता है। इन दोनों बातोंमे किम् और कथम् शब्द आक्षेपके बोधक
-हैं क्योंकि प्रश्नके अर्थमें यहाँ इनका प्रयोग सम्भव नहीं।  
-निर्विकारतारूप हेतुका तात्पर्य सभी कर्मोंका प्रतिषेध करनेमें समान है
-इससे इस प्रकरणका अर्थ भगवान्को यही इष्ट है कि आत्मवेत्ता किसी भी कर्मका
-करने करवानेवाला नहीं होता।  
-अकेली हननक्रियाके विषयमें आक्षेप करना उदाहरणके रूपमें है।  
-पू₀ कर्म न हो सकनेमें कौनसे खास हेतुको देखकर ज्ञानीके लिये भगवान् कथं स
-पुरुषः इस कथनसे कर्मविषयक आक्षेप करते हैं  
-उ₀ पहले ही कह आये हैं कि आत्माकी निर्विकारता ही ( ज्ञानीकर्तृक )
-सम्पूर्ण कर्मोंके न होनेका खास हेतु है।  
-पू₀ कहा है सही परंतु अविक्रिय आत्मासे उसको जाननेवाला भिन्न है इसलिये (
-यह ऊपर बतलाया हुआ ) खास कारण उपयुक्त नहीं है क्योंकि स्थाणुको अविक्रिय
-जाननेवालेसे कर्म नहीं होते ऐसा नहीं ऐसी शङ्का करें तो  
-उ₀ यह कहना ठीक नहीं क्योंकि आत्मा स्वयं ही जाननेवाला है। देह आदि
-संघातमें ( जड होनेके कारण ) ज्ञातापन नहीं हो सकता इसलिये अन्तमें देहादि
-संघातसे भिन्न आत्मा ही अविक्रिय ठहरता है और वही जाननेवाला है। ऐसे उस
-ज्ञानीसे कर्म होना असम्भव है अतः कथं स पुरुष यह आक्षेप उचित ही  
-  
-है।  
-जैसे ( वास्तवमें ) निर्विकार होनेपर भी आत्मा बुद्धिवृत्ति और आत्माका
-भेदज्ञान न रहनेके कारण अविद्याके सम्बन्धसे बुद्धि आदि इन्द्रियोंद्वारा
-ग्रहण किये हुए शब्दादि विषयोंका ग्रहण करनेवाला मान लिया जाता है।  
-ऐसे ही आत्मअनात्मविषयक विवेकज्ञानरूप जो बुद्धिवृत्ति है जिसे विद्या कहते
-हैं वह यद्यपि असत्रूप है तो भी उसके सम्बन्धसे वास्तव में जो अविकारी है
-ऐसा आत्मा ही विद्वान् कहा जाता है।  
-ज्ञानीके लिये सभी कर्म असम्भव बतलाये हैं इस कारण भगवान्का यह निश्चय समझा
-जाता है कि शास्त्रद्वारा जिन कर्मोंका विधान किया गया है वे सब
-अज्ञानियोंके लिये ही विहित हैं।  
-पू₀ विद्या भी अज्ञानीके लिये ही विहित है क्योंकि जिसने विद्याको जान लिया
-उसके लिये पिसेको पीसनेकी भाँति विद्याका विधान व्यर्थ है। अतः अज्ञानीके
-लिये कर्म कहे गये हैं ज्ञानीके लिये नहीं इस प्रकार विभाग करना नहीं बन
-सकता।  
-उ₀ यह कहना ठीक नहीं क्योंकि कर्तव्यके भाव और अभावसे भिन्नता सिद्ध होती
-है अभिप्राय यह कि अग्निहोत्रादि कर्मोंका विधान करनेवाले विधिवाक्योंके
-अर्थको जान लेनेके बाद अनेक साधन और उपसंहारके सहित अमुक अग्निहोत्रादि
-कर्म अनुष्ठान करनेके योग्य है मैं कर्ता हूँ मेरा अमुक कर्तव्य है इस
-प्रकार जाननेवाले अज्ञानीके लिये जैसे कर्तव्य बना रहता है वैसे न जायते
-इत्यादि आत्मस्वरूपका विधान करनेवाले वाक्योंके अर्थको जान लेनेके बाद उस
-ज्ञानीके लिये कुछ कर्तव्य शेष नहीं रहता।  
-क्योंकि ( ज्ञानीको ) मैं न कर्ता हूँ न भोक्ता हूँ इत्यादि जो आत्माके
-एकत्व और अकर्तृत्व आदिविषयक ज्ञान है इससे अतिरिक्त अन्य किसी प्रकारका भी
-ज्ञान नहीं होता। इस प्रकार यह ( ज्ञानी और अज्ञानीके कर्तव्यका ) विभाग
-सिद्ध होता है।  
-जो अपनेको ऐसा समझता है कि मैं कर्ता हूँ उसकी यह बुद्धि अवश्य ही होगी कि
-मेरा अमुक कर्तव्य है उस बुद्धिकी अपेक्षासे वह कर्मोंका अधिकारी होता है
-इसीसे उसके लिये कर्म हैं। और उभौ तौ न विजानीतः इस वचनके अनुसार वही
-अज्ञानी है।  
-क्योंकि पूर्वोक्त विशेषणोंद्वारा वर्णित ज्ञानीके लिये तो कथं स पुरुषः इस
-प्रकार कर्मोंका निषेध करनेवाले वचन हैं।  
-सुतरां ( यह सिद्ध हुआ कि ) आत्माको निर्विकार जाननेवाले विशिष्ट
-विद्वान्का और मुमुक्षुका भी सर्वकर्मसंन्यासमें ही अधिकार है।  
-इसीलिये भगवान् नारायण ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम् इस कथनसे
-साङ्ख्ययोगी ज्ञानियों और कर्मी अज्ञानियोंका विभाग करके अलगअलग दो निष्ठा
-ग्रहण करवाते हैं।  
-ऐसे ही अपने पुत्रसे भगवान् वेदव्यासजी कहते हैं कि ये दो मार्ग हैं
-इत्यादि तथा यह भी कहते हैं कि पहले क्रियामार्ग और पीछे संन्यास।  
-इसी विभागको बारंबार भगवान् दिखलायेंगे। जैसे अहंकारसे मोहित हुआ अज्ञानी
-मैं कर्ता हूँ ऐसे मानता है तत्त्ववेत्ता मैं नहीं करता ऐसे मानता है तथा
-सब कर्मोंका मनसे त्यागकर रहता है इत्यादि।  
-इस विषयमें कितने ही अपनेको पण्डित समझनेवाले कहते हैं कि जन्मादि छः
-भावविकारोंसे रहित निर्विकार अकर्ता एक आत्मा मैं ही हूँ ऐसा ज्ञान किसीको
-होता ही नहीं कि जिसके होनेसे सर्वकर्मोंके संन्यासका उपदेश किया जा सके।  
-यह कहना ठीक नहीं। क्योंकि ( ऐसा मान लेनेसे ) न जायते इत्यादि शास्त्रका
-उपदेश व्यर्थ होगा।  
-उनसे यह पूछना चाहिये कि जैसे शास्त्रोपदेशकी सामर्थ्यसे कर्म करनेवाले
-मनुष्यको धर्मके अस्तित्वका ज्ञान और देहान्तरकी प्राप्तिका ज्ञान होता है
-उसी तरह उसी पुरुषको शास्त्रसे आत्माकी विर्विकारता अकर्तृत्व और एकत्व
-आदिका विज्ञान क्यों नहीं हो सकता  
-यदि वे कहें कि ( मनबुद्धि आदि ) करणोंसे आत्मा अगोचर है इस कारण ( उसका
-ज्ञान नहीं हो  
-  
-सकता )।  
-तो यह कहना ठीक नहीं। क्योंकि मनके द्वारा उस आत्माको देखना चाहिये यह
-श्रुति है अतः शास्त्र और आचार्यके उपदेशद्वारा एवं शम दम आदि साधनोंद्वारा
-शुद्ध किया हुआ मन आत्मदर्शनमें करण ( साधन ) है।  
-इस प्रकार उस ज्ञानप्राप्तिके विषयमें अनुमान और आगमप्रमाणोंके रहते हुए भी
-यह कहना कि ज्ञान नहीं होता साहसमात्र है।  
-यह तो मान ही लेना चाहिये कि उत्पन्न हुआ ज्ञान अपनेसे विपरीत अज्ञानको
-अवश्य नष्ट कर देता है।  
-वह अज्ञान मैं मारनेवाला हूँ मैं मारा गया हूँ ऐसे मारनेवाले दोनों नहीं
-जानते इन वचनोंद्वारा पहले दिखलाया ही था फिर यहाँ भी यह बात दिखायी गयी है
-कि आत्मामें हननक्रियाका कर्तृत्व कर्मत्व और हेतुकर्तृत्व अज्ञानजनति
-है।  
-आत्मा निर्विकार होनेके कारण कर्तृत्व आदि भावोंका अविद्यामूलक होना सभी
-क्रियाओंमे समान है। क्योंकि विकारवान् ही ( स्वयं ) कर्ता ( बनकर ) अपने
-कर्मरूप दूसरेको कर्ममें नियुक्त करता है कि तू अमुक कर्म कर।  
-सुतरां ज्ञानीका कर्मोंमें अधिकार नहीं है यह दिखानेके लिये भगवान्
-वेदाविनाशिनम् कथं स पुरुषः इत्यादि वाक्योंसे सभी क्रियाओंमें समान भावसे
-विद्वान्के कर्ता और प्रयोजक कर्ता होनेका प्रतिषेध करते हैं।  
-ज्ञानीका अधिकार किसमें है यह तो ज्ञानयोगेन साङ्ख्यानाम् इत्यादि
-वचनोंद्वारा पहले ही बतलाया जा चुका है वैसे ही फिर भी सर्वकर्माणि मनसा
-इत्यादि वाक्योंसे सर्व कर्मोंका संन्यास ( भगवान् ) कहेंगे।  
-पू₀ ( उक्त श्लोकमें ) मनसा यह शब्द है इसलिये मानसिक कर्मोंका ही त्याग
-बतलाया है शरीर और वाणीसम्बन्धी कर्मोंका नहीं।  
-उ₀ यह कहना ठीक नहीं। क्योंकि सर्व कर्मोंको छोड़कर इस प्रकार कर्मोंके साथ
-सर्व विशेषण  
-  
-है।  
-पू₀ यदि मनसम्बन्धी सर्व कर्मोंका त्याग मान लिया जाय तो  
-उ₀ ठीक नहीं। क्योंकि वाणी और शरीरकी क्रिया मनोव्यापारपूर्वक ही होती है।
-मनोव्यापारके अभावमें उनकी क्रिया बन नहीं सकती।  
-पू₀ शास्त्रविहित कायिकवाचिक कर्मोंके कारणरूप मानसिक कर्मोंके सिवा अन्य
-सब कर्मोंका मनसे संन्यास करना चाहिये यह मान लिया जाय तो  
-उ₀ ठीक नहीं। क्योंकि न करता हुआ और न करवाता हुआ यह विशेषण साथमें है (
-इसलिये तीनों तरह कर्मोंका संन्यास सिद्ध होता है। )  
-पू₀ यह भगवान्द्वारा कहा हुआ सर्व कर्मोंका संन्यास तो मुमूर्षु के लिये है
-जीते हुएके लिये नहीं यह माना जाय तो  
-उ₀ ठीक नहीं। क्योंकि ऐसा मान लेनेसे नौ द्वारवाले शरीररूप पुरमें आत्मा
-रहता है इस विशेषणकी उपयोगिता नहीं रहती।  
-कारण जो सर्वकर्मसंन्यास करके मर चुका है उसका न करते हुए और न करवाते हुए
-उस शरीरमें रहना सम्भव नहीं।  
-पू₀ उक्त वाक्यमें शरीरमें कर्मोंको रखकर इस तरह सम्बन्ध है शरीरमें रहता
-है इस प्रकार सम्बन्ध नहीं है ऐसा मानें तो  
-उ₀ ठीक नहीं है। क्योंकि सभी जगह आत्माको निर्विकार माना गया है। तथा आसन
-क्रियाको आधारकी अपेक्षा है और संन्यास को उसकी अपेक्षा नहीं है एवं स
-पूर्वक न्यास शब्दका अर्थ यहाँ त्यागना। है निक्षेप ( रख देना ) नहीं।  
-सुतरां गीताशास्त्रमें आत्मज्ञानीका संन्यासमें ही अधिकार है कर्मोंमें
-नहीं। यही बात आगे चलकर आत्मज्ञानके प्रकरणमें हम जगहजगह दिखलायेंगे।
+॥2.21॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.21॥ पूर्वश्लोकार्थस्यैवोत्तरत्रापि प्रतिभानात् पौनरुक्त्यमाशङक्य
-वृत्तानुवादपूर्वकमुत्तरश्लोकमवतारयति **य एनमित्यादिना।**
-कर्तृत्वाद्यभिमानविरोधादद्वैतकूटस्थात्मनिश्चयसामर्थ्यात्प्राप्तं विदुषः
-संन्यासं विद्यापरिपाकार्थमभ्यनुजानाति **वेदेति।** पदद्वयस्य पूर्वमेव
-पौनरुक्त्यपरिहारेऽपि प्रकारान्तरेणापौनरुक्त्यमाह
-**अविनाशिनमित्यादिना।** प्रश्नेऽपि संभवति किमिति नञुल्लेखेन
-व्याख्यायते तत्राह **उभयत्रेति।** उत्तरत्र प्रतिवचनादर्शनान्नात्र
-प्रश्नः संभवतीत्यर्थः। विवक्षितं प्रकरणार्थं निगमयति
-**हेत्वर्थस्येति।** अविक्रियत्वं हेत्वर्थस्तस्य विदुषः सर्वकर्मनिषेधे
-समानत्वादिति यावत्। यदि विदुषः सर्वकर्मनिषेधोऽभिमतस्तर्हि किमिति
-हन्त्यर्थ एवाक्षिप्यते तत्राह **हन्तेरिति।** उक्तं हेतुमाक्षेप्तुं
-पृच्छति **विदुष इति।** अभिप्रायमप्रतिपद्यमानो हेतुविशेषं पूर्वोक्तं
-स्मारयति **नन्विति।** उक्तमङ्गीकृत्याक्षिपति **सत्यमिति।** विदुषो
-विज्ञानात्मनो ब्रह्मणश्च वेद्यस्य विरुद्धधर्मत्वेन
-दहनतुहिनवद्भिन्नत्वाद्विदुषः सर्वकर्मत्यागेनासौ कारणविशेषः स्यादित्याह
-**अन्यत्वादिति।** अविक्रियत्वादिति च्छेदः। तथापि कूटस्थमविक्रियं
-ब्रह्म प्रतिपद्यमानस्य कुतो विक्रिया
-संभवेद्ब्रह्मप्रतिपत्तिविरोधादित्याशङ्क्याह **नहीति।**अयमात्मा ब्रह्म
-इत्यादिश्रुत्या समाधत्ते **न विदुष** **इति।** किञ्च विद्वत्ता
-विशिष्टस्य वा केवलस्य वा। नाद्यः। विशिष्टस्य विद्वत्तायां विशेषणस्यापि
-तत्प्रसङ्गान्न च विशेषणीभूतसंघातस्याचेतनत्वाद्विद्वत्ता युक्तेत्याह **न
-देहादीति।** द्वितीये तु जीवब्रह्मविभागासिद्धिरित्याह **असंहत इति।**
-किञ्च प्रामाणिकविरुद्धधर्मवत्त्वस्यासिद्धत्वात्प्रातिभासिकस्य च
-बिम्बप्रतिबिम्बयोरनैकान्त्याद्भेदानुमानायोगाज्जीवब्रह्मणोरभेदसिद्धिरित्यभिप्रेत्य
-फलितमाह **इति तस्येति।** नन्वविक्रियस्य ब्रह्मस्वरूपतया सर्वकर्मासंभवे
-विदुषो विद्वत्तापि कथं संभवति नहि ब्रह्मणोऽविक्रियस्य विद्यालक्षणा
-विक्रिया स्वक्रिया भवितुमर्हति तत्राह **यथेति।**
-अदृष्टेन्द्रियादिसहकृतमन्तःकरणं प्रदीपप्रभावद्विषयपर्यन्तं परिणतं
-बुद्धिवृत्तिरुच्यते। तत्र प्रतिबिम्बितं
-चैतन्यमभिव्यञ्जकबुद्धिवृत्त्यविवेकाद्विषयज्ञानमिति व्यवह्रियते।
-तेनात्मोपलब्धा कल्प्यते। तच्चाविद्याप्रयुक्तमिथ्यासंबन्धनिबन्धनं
-तथैवाध्यासिकसंबन्धेन ब्रह्मात्मैक्याभिव्यञ्जकवाक्योत्थबुद्धिवृत्तिद्वारा
-विद्वानात्मा व्यपदिश्यते नच मिथ्यासंबन्धेन
-पारमार्थिकाविक्रियत्वविहतिरस्तीत्यर्थः। अहं ब्रह्मेति
-बुद्धिवृत्तेर्मोक्षावस्थायामपि भावादात्मनः सविशेषत्वमाशङ्क्य तस्या
-यावदुपाधिसत्त्वमेवेत्याह **असत्येति।** ननु कूटस्थस्यात्मनो
-मिथ्याविद्यावत्त्वेऽपि तस्य कर्माधिकारनिवृत्तौ कस्य कर्माणि विधीयन्ते
-नहि निरधिकाराणां तेषां विधिरित्याशङ्क्याह **विदुष इति।**
-कर्माण्यविदुषो विहितानीति विशेषमाक्षिपति **नन्विति।** कर्मविधानमविदुषो
-विदुषश्च विद्याविधानमिति विभागे का हानिरित्याशङ्क्याह **विदितेति।**
-विद्याया विदितत्वं लब्धत्वम्। कर्मविधिरविदुषो विदुषो विद्याविधिरिति
-विभागासंभवे फलितमाह **तत्रेति।** धर्मज्ञानानन्तरमनुष्ठेयस्य भावात्
-ब्रह्मज्ञानोत्तरकालं च तदभावाद् ब्रह्मज्ञानहीनस्यैव कर्मविधिरिति
-समाधत्ते **नानुष्ठेयस्येति।** विशेषोपपत्तिमेव प्रपञ्चयति
-**अग्निहोत्रादीति।** ननु देहादिव्यतिरिक्तात्मज्ञानं विना पारलौकिकेषु
-कर्मसु प्रवृत्तेरनुपपत्तेस्तथाविधज्ञानवता कर्मानुष्ठेयमिति चेत्तत्राह
-**कर्ताहमिति।** आत्मनि कर्ता भोक्तेत्येवं विज्ञानवत्त्वेऽपि
-ब्रह्मज्ञानविहीनत्वेनाविदुषोऽनुष्ठेयं कर्मेत्यर्थः।
-देहादिव्यतिरेकज्ञानवद्ब्रह्मज्ञानमपि ज्ञानत्वाविशेषात्
-कर्मप्रवृत्तावुपकरिष्यतीत्याशङ्क्याह **नत्विति।**
-अनुष्ठेयविरोधित्वादविक्रियात्मज्ञानस्येति शेषः। ननु
-ब्रह्मात्मैकत्वज्ञानादुत्तरकालमपि कर्ताहमित्यादिज्ञानोत्पत्तौ कर्मविधिः
-सावकाशः स्यादिति नेत्याह **नाहमिति।** कारणाभावादिति शेषः।
-कर्तृत्वादिज्ञानमन्यदित्युक्तम्।
-अनुष्ठानाननुष्ठानयोरुक्तविशेषादविदुषोऽनुष्ठानं विदुषो नेत्युपसंहरति
-**इत्येष इति।** नन्वात्मविदो न चेदनुष्ठेयं किंचिदस्ति कथं तर्हि
-विद्वान्यजेतेत्यादिशास्त्रात्तं प्रति कर्माणि विधीयन्ते तत्राह **यः
-पुनरिति।** आत्मनि कर्तृत्वादिज्ञानापेक्षया कर्मस्वधिकृतत्वज्ञाने
-तथाविधं पुरुषं प्रति कर्माणि विधीयन्ते। स च प्राचीनवचनादविद्वानेवेति
-निश्चीयते। न खल्वकर्तृत्वादिज्ञानवतस्तद्विपरीतकर्तृत्वादिज्ञानद्वारा
-कर्मसु प्रवृत्तिरित्यर्थः। कर्मासंभवे ब्रह्मविदो हेत्वन्तरमाह
-**विशेषितस्येति।**वेदाविनाशिनम् इत्यादिनेति शेषः। यद्यपि विदुषो नास्ति
-कर्म तथापि विविदिषोः स्यादित्याशङ्क्याह **तस्मादिति।** विद्यया  
+॥2.21॥ पूर्वश्लोकार्थस्यैवोत्तरत्रापि प्रतिभानात् पौनरुक्त्यमाशङ्क्य वृत्तानुवादपूर्वकमुत्तरश्लोकमवतारयति **य एनमित्यादिना।** कर्तृत्वाद्यभिमानविरोधादद्वैतकूटस्थात्मनिश्चयसामर्थ्यात्प्राप्तं विदुषः संन्यासं विद्यापरिपाकार्थमभ्यनुजानाति **वेदेति।** पदद्वयस्य पूर्वमेव पौनरुक्त्यपरिहारेऽपि प्रकारान्तरेणापौनरुक्त्यमाह **अविनाशिनमित्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मुऩ् मन्दिरत्तिल् कूऱिय लक्षणङ्गळोडु कूडिय आत्मा विऱ्कु अविनासि ऎऩ्ऱदाल् अन्दिम पाव विगारमाऩ मरणमऱ्ऱदुम् नित्तियम् ऎऩ्ऱदाल् (नोय् मुदलिय वैगळाल् उण्डागुम् पलहीऩम् मऱ्ऱुम्) उडल् मॆलिदल् मुदलिय माऱुबाडु (विगारम्) अऱ्ऱदु। अजम् जऩ्ममऱ्ऱदु ऎऩ्ऱुम् अव्ययम् कुऱैदल् आऩ विगारम् अऱ्ऱदु ऎऩ्ऱु अऱिय वेण्डुम्।
+
+</details>
+
+</details>
+
   
-विरुद्धत्वादिष्यमाणमोक्षप्रतिपक्षत्वाच्च कर्मणामित्यर्थः। यद्यपि
-मुमुक्षोराश्रमकर्माण्यपेक्षितानि तथापि विद्यातत्फलाभ्यामविरुद्धान्येव
-तान्यभ्युपगतान्यन्यथा विविदिषासंन्यासविधिविरोधादित्यभिप्रेत्योक्तेऽर्थे
-भगवतोऽनुमतिमाह **अतएवेति।** विदुषो विविदिषोश्च
-संन्यासेऽधिकारोऽविदुषस्तु कर्मणीति विभागस्येष्टत्वादित्यर्थः।
-अधिकारिभेदेन निष्ठाद्वयं भगवता वेदव्यासेनापि दर्शितमित्याह
-**तथाचेति।** अध्ययनविधिना स्वाध्यायपाठे त्रैवर्णिकस्य प्रवृत्त्यनन्तरं
-तत्र क्रियामार्गो ज्ञानमार्गश्चेति द्वौ
-मार्गावधिकारिभेदेनावेदितावित्यर्थः। आदिशब्दाद्यत्र वेदाः प्रतिष्ठिताः
-इत्यादि गृह्यते। उक्तयोर्मार्गयोस्तुल्यतां परिहर्तुमुदाहरणान्तरमाह
-**तथेति।** बुद्धिशुद्धिद्वारा कर्मतत्फलयोर्वैराग्योदयात्पूर्वं
-कर्ममार्गो विहितो विरक्तस्य पुनः संन्यासपूर्वको ज्ञानमार्गो दर्शितः। स
-चेतरस्मादतिशयशालीति श्रुतिमित्यर्थः। उक्ते विभागे पुनरपि
-वाक्यशेषानुकूल्यमादर्शयति **एवमेवेति।** अहंकारविमूढात्मेत्यस्य
-व्याख्यानं **अतत्त्वविदिति।** तत्त्ववित्त्विति श्लोकमवतार्य
-तात्पर्यार्थं संगृह्णाति **नाहमिति।** पूर्वेण क्रियापदेनेतिशब्दः
-संबध्यते। विरक्तमधिकृत्य वाक्यान्तरं पठति **तथाचेति।** आदिशब्दस्तस्यैव
-श्लोकस्य शेषसंग्रहार्थः। अविक्रियात्मज्ञानात्कर्मसंन्यासे दर्शिते
-मीमांसकमतमुत्थापयति **तत्रेति।** आत्मनो
-ज्ञानक्रियाशक्त्याधारत्वेनाविक्रियत्वाभावादविक्रियात्मज्ञानं
-संन्यासकारणीभूतं न संभवतीत्यर्थः। यथोक्तज्ञानाभावो विषयाभावाद्वा
-मानाभावाद्वेति विकल्प्याद्यं दूषयति **नेत्यादिना।** न
-तावदविक्रियात्माभावो न जायते म्रियते वेत्यादिशास्त्रस्याप्तवाक्यतया
-प्रमाणस्यान्तरेण कारणमानर्थक्यायोगादित्यर्थः। द्वितीयं प्रत्याह
-**यथाचेति।** पारलौकिककर्मविधिसामर्थ्यसिद्धं विज्ञानमुदाहरति
-**कर्तुश्चेति।** कर्मकाण्डादज्ञाते धर्मादौ
-विज्ञानोत्पत्तिवज्ज्ञानकाण्डादज्ञाते ब्रह्मात्मनि
-विज्ञानोत्पत्तिरविरुद्धा प्रमाणत्वाविशेषादित्यर्थः। ज्ञानस्य
-मनःसंयोगजन्यत्वादात्मनश्च श्रुत्या मनोगोचरत्वनिरासान्नात्मज्ञाने
-साधनमस्तीति शङ्कते **करणेति।** श्रुतिमाश्रित्य परिहरति **न। मनसेति।
-***तत्त्वमस्यादिवाक्योत्थमनोवृत्त्यैव शास्त्राचार्योपदेशमनुसृत्य
-द्रष्टव्यं तत्त्वमिति श्रूयते स्वरूपेण स्वप्रकाशमपि ब्रह्मात्मवस्तु
-वाक्योत्थबुद्धिवृत्त्यभिव्यक्तं सविकल्पकव्यवहारालम्बनं भवतीति
-मनोगोचरत्वोपचारादसिद्धं करणागोचरत्वमित्यर्थः। कथं तर्हि ब्रह्मात्मनो
-मनोविषयत्वनिषेधश्रुतिरित्याशङ्क्यासंस्कृतमनोवृत्त्यविषयत्वविषया सेति
-मन्वानः सन्नाह*** शास्त्रेति। **सत्यपि श्रुत्यादौ**
-**तदनुग्राहकाभावान्नास्माकमविक्रियात्मकज्ञानमुत्पत्तुमर्हतीत्याशङ्क्याह**
-तथेति। **तस्याविक्रियस्यात्मनोऽधिगत्यर्थं विमतो विकारो नात्मधर्मो
-विकारत्वादुभयाभिमतविकारवदित्यनुमाने पूर्वोक्तश्रुतिस्मृतिरूपागमे च
-सत्येव तस्मिन्नोत्पद्यते ज्ञानमिति वचः साहसमात्रं सत्येव माने मेयं न
-भातीतिवदित्यर्थः। ननु यथोक्तं ज्ञानमुत्पन्नमपि हानायोपादानाय वा न भवतीति
-कुतोऽस्य फलवत्त्वं तत्राह** ज्ञानं चेति। अवश्यमिति।
-**प्रकाशप्रवृत्तेस्तमोनिवृत्तिव्यतिरेकेणानुपपत्तिवदात्माज्ञाननिवृत्तिमन्तरेणात्मज्ञानोत्पत्तेरनुपपत्तेरित्यर्थः।
-नन्वज्ञानस्य ज्ञानप्रागभावत्वात्तन्निवृत्तिरेव ज्ञानं नतु तन्निवर्तकमिति
-तत्राह** तच्चेति। **कथं पुनर्भगवतापि ज्ञानाभावातिरिक्तमज्ञानं
-दर्शितमित्याशङ्क्याह** अत्रचेति। **विमतं ज्ञानाभावो न
-भवत्युपादानत्वान्मृदादिवदिति भावः। ननु हननक्रियाया न हिंस्यादिति
-निषिद्धत्वात् तत्कर्तृत्वादेरज्ञानकृतत्वेऽपि विहितक्रियाकर्तृत्वादेर्न
-तथात्वमिति नेत्याह** तच्चेति। **न तावदात्मनि कर्तृत्वादि नित्यम्
-अमुक्तिप्रसङ्गान्न चानित्यमपि निरुपादानं भावकार्यस्योपादाननियमान्न
-चानात्मा तदुपादानमात्मनि तत्प्रतिभानान्न चात्मैव तदुपादानं कूटस्थस्य
-तस्याविद्यां विना तदयोगादित्याह** अविक्रियत्वादिति। **कर्तृत्वाभावेऽपि
-कारयितृत्वं स्यादित्याशङ्क्याह** विक्रियावानिति। **आत्मनि
-कर्तृत्वादिप्रतिभानस्यानाद्यनिर्वाच्यमज्ञानमुपादानं तन्निवृत्तिश्च
-तत्त्वज्ञानादित्युक्तम् इदानीं कर्तृत्वकारयितृत्वयोरविद्याकृतत्वे
-भगवतोऽनुमतिं दर्शयति** तदेतदिति। **विदुषो यदि कर्माधिकाराभावो
-भगवतोऽभिमतस्तर्हि कुत्र तस्य जीवतोऽधिकारः स्यादिति पृच्छति** क्व
-पुनरिति। **ज्ञाननिष्ठायामित्युक्तं स्मारयति** उक्तमिति। **तदङ्गभूते
-सर्वकर्मसंन्यासे च तस्याधिकारोऽस्तीत्याह** तथेति। **वक्ष्यमाणे वाक्ये
-सर्वकर्मसंन्यासो न प्रतिभाति मानसानामेव कर्मणां
-विशेषणवशात्त्यागावगमादिति शङ्कते** नन्विति। **विशेषणान्तरमाश्रित्य
-दूषयति** न सर्वेति। **मनसेतिविशेषणान्मानसेष्वेव कर्मसु सर्वशब्दः
-संकुचितः स्यादिति शङ्कते** मानसानामिति। **सर्वात्मना मनोव्यापारत्यागे
-व्यापारान्तराणामनुपपत्तेः सर्वकर्मसंन्यासः सिध्यतीति परिहरति**
-नेत्यादिना। **मानसेष्वपि कर्मसु संन्यासे संकोचान्न
-वागादिव्यापारानुपपत्तिरिति शङ्कते** शास्त्रीयाणामिति। अन्यानीति।
-**अशास्त्रीयवाक्कायकर्मकारणान्यशास्त्रीयाणि मानसानि तानि च सर्वाणि  
+एनं पूर्वेण  
+मन्त्रेणोक्त-लक्षणम् अजं जन्म-रहितम् अव्ययम् अपक्षय-रहितं कथं  
+केन प्रकारेण सः विद्वान् पुरुषः अधिकृतः हन्ति हनन-क्रिया करोति  
+कथं वा घातयति हन्तारं प्रयोजयति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Yah, he who; veda, knows yah is to be thus connected with Veda ; enam, this One, possessing the characteristics stated in the earlier mantra; as avinasinam, indestructible, devoid of the final change of state; nityam, eternal, devoid of transformation; ajam, birthless; and avyayam, undecaying; katham, how, in what way; (and kam, whom;) does sah, that man of realization; purusah, the person who is himself an authority \[i.e. above all injunctions and prohibitions. See 18.16.17.-Tr.\]; hanti, kill, undertake the act of killing; or how ghatayati, does he cause (others) to be killed, (how does he) instigate a killer!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+य एनं वेत्ति हन्तारम् इस मन्त्रसे आत्मा हननक्रियाका कर्ता और कर्म नहीं है यह प्रतिज्ञा करके तथा न जायते इस मन्त्रसे आत्माकी निर्विकारताके हेतुको बतलाकर अब प्रतिज्ञापूर्वक कहे हुए अर्थका उपसंहार करते हैं  
   
-कर्माणीत्यर्थः। वाक्यशेषमादाय दूषयति** न। नैवेति।** नहि विवेकबुद्ध्या
-सर्वाणि कर्माण्यशास्त्रीयाणि संन्यस्य तिष्ठतीति युक्तं नैव
-कुर्वन्नित्यादिविशेषणस्य विवेकबुद्धेश्च त्यागहेतोस्तुल्यत्वादित्यर्थः।
-भगवदभिमतसर्वकर्मसंन्यासस्यावस्थाविशेषे संकोचं दर्शयन्नाशङ्कते **मरिष्यत
-इति।** संन्यासो जीवदवस्थायामेवात्र विवक्षित इत्यत्र लिङ्गं
-दर्शयन्नुत्तरमाह **न। नवेति।** अनुपपत्तिमेव स्फोरयति **नहीति।**
-अन्वयविशेषान्वाख्यानेन लिङ्गासिद्धिं चोदयति **अकुर्वत इति।**
-विवेकवशादशेषाण्यपि धर्माणि देहे यथोक्ते निक्षिप्याकुर्वन्नकारयंश्च
-विद्वानवतिष्ठते। तथाच देहे कर्माणि संन्यस्याकुर्वतोऽकारयतश्च सुखमासनमिति
-संबन्धसंभवाद् विशेषणस्य सति देहे कर्मत्यागविषयत्वाभावाज्जीवतः
-सर्वकर्मत्यागो नास्तीत्यर्थः। अथवा कुर्वत इत्यादि पूर्वत्रैव संबन्धनीयम्
-लिङ्गासिद्धिचोद्यं तु देहे संन्यस्येत्यारभ्योन्नेयम्। आत्मनः
-सर्वत्राविक्रियत्वनिर्धारणाद्देहसंबन्धमन्तरेण
-कर्तृत्वकारयितृत्वाप्राप्तेरप्राप्तप्रतिषेधप्रसङ्गपरिहारार्थमस्मदुक्त एव
-संबन्धः साधीयानिति समाधत्ते **न सर्वत्रेति।** श्रुतिषु स्मृतिषु
-चेत्यर्थः। किञ्च
-संबन्धस्याकाङ्क्षासंनिधियोग्यताधीनत्वादाकाङ्क्षावशादस्मदभिमतसंबन्धसिद्धिरित्याह
-**आसनेति।** भवदिष्टस्तु संबन्धो न सिध्यत्याकाङ्क्षाभावादित्याह
-**तदनपेक्षत्वाच्चेति।** संन्यासशब्दस्य निक्षेपार्थत्वात्तस्य
-चाधिकरणसापेक्षत्वादस्मदिष्टसंबन्धसिद्धिरित्याशङ्क्याह
-**संपूर्वस्त्विति।** अन्यथोपसर्गवैयर्थ्यादित्यर्थः। मनसा
-विवेकविज्ञानेन सर्वकर्माणि परित्यज्यास्ते देहे विद्वानित्यस्यैव
-संबन्धस्य साधुत्वं मत्वोपसंहरति **तस्मादिति।** सर्वव्यापारोपरमात्मनः
-संन्यासस्याविक्रियात्मज्ञानाविरोधित्वात् प्रयोजकज्ञानवतो वैधे
-संन्यासेऽधिकारः सम्यग्ज्ञानवतस्त्ववैधे स्वाभाविके फलात्मनीति
-विभागमभ्युपेत्योक्तेऽर्थे वाक्यशेषानुगुण्यं दर्शयति **इति तत्र**
-**तत्रेति।  
+पूर्व मन्त्रमें कहे हुए लक्षणोंसे युक्त इस आत्माको जो अविनाशी अन्तिम भावविकाररूप मरणसे रहित नित्य रोगादिजनित दुर्बलता क्षीणता आदि विकारोंसे रहित अज जन्मरहित और अव्यय अपक्षयरूप विकारसे रहित जानता है। वह आत्मतत्त्वका ज्ञाताअधिकारी पुरुष कैसे ( किसको ) मारता है और कैसे ( किसको ) मरवाता है अर्थात् वह कैसे तो हननरूप क्रिया कर सकता और कैसे किसी मारनेवालेको नियुक्त कर सकता है  
+अभिप्राय यह कि वह न किसीको किसी प्रकार भी मारता है और न किसीको किसी प्रकार भी मरवाता है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्म तत्तुवत्तै अऱिन्द अदिगारि पुरुषऩ् ऎव्वाऱु कॊल् लुदल् ऎऩ्ऱ सॆयलै सॆय्वाऩ्। मऱ्ऱुम् ऎव्वाऱु ऒरुवऩै कॊल्लत् तूण्डुवाऩ्
+
+</details>
+
+</details>
+
+  
+न कथञ्चित् कञ्चित् हन्ति न कथञ्चित् कञ्चित् घातयति  
+इति उभयत्र आक्षेप एवार्थः प्रश्नार्था-संभवात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इन दोनों बातोंमे किम् और कथम् शब्द आक्षेपके बोधक हैं क्योंकि प्रश्नके अर्थमें यहाँ इनका प्रयोग सम्भव नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रश्नेऽपि संभवति किमिति नञुल्लेखेन व्याख्यायते तत्राह **उभयत्रेति।** उत्तरत्र प्रतिवचनादर्शनान्नात्र प्रश्नः संभवतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द मुऱैयिलावदु, ऎवऩॊरुवऩैयावदु कॊल्लुवदिल् लै। अव्वाऱेऎव्विदमागवावदु, ऎवऩॊरुवऩै यावदु कॊल् लच्चॆय्वदुमिल्लै (ऎव्विदम्, ऎवऩै) (कदम् सित्, कंसित्) इन्द इरण्डु सप्तङ्गळुम् अल्ल ऎऩ्ऱ अर्त्तत्तिल् वन्दुळ्ळदे अऩ्ऱि केळ्वि अर्त्तत्तिल् अल्ल आक्षेबार्त्तमागुम्।
+
+</details>
+
+</details>
+
+  
+हेत्वर्थस्य च अविक्रियत्वस्य तुल्यत्वात् विदुषः  
+सर्व-कर्म-प्रतिषेध एव प्रकरणार्थः अभिप्रेतो भगवता।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The intention is to deny both (the acts) by saying, 'In no way does he kill any one, nor does he cause anyone to be killed', because an interrogative sense is absurd (here). Since the implication of the reason \[The reason for the denial of killing etc. is the changelessness of the Self, and this reason holds good with regard to all actions of the man of realization.-Tr.\], viz the immutability of the Self, \[The A.A. omits 'viz the immutability of the Self'.-Tr.\] is common (with regard to all actions), therefore the negation of all kinds of actions in the case of a man of realization is what the Lord conveys as the only purport of this context.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+निर्विकारतारूप हेतुका तात्पर्य सभी कर्मोंका प्रतिषेध करनेमें समान है इससे इस प्रकरणका अर्थ भगवान्को यही इष्ट है कि आत्मवेत्ता किसी भी कर्मका करने करवानेवाला नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विवक्षितं प्रकरणार्थं निगमयति **हेत्वर्थस्येति।** अविक्रियत्वं हेत्वर्थस्तस्य विदुषः सर्वकर्मनिषेधे समानत्वादिति यावत्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(कॊल्लुदल् ऎऩ्ऱ सॆयलै मऱुत्तऱ्कुरिय) कारणमाऩदु (आत्मा निर्विगारि ऎऩ्बदाल्) मऱ्ऱऎल्ला सॆयल्गळैयुम् (किरियै कळैयुम्) मऱुप्पदऱ्कु ऒप्पागुम्। एऩॆऩिल् कर्मङ्गळ् निषेदिक्कप्पडुदले पगवाऩुक्कु इन्दप्पिरगरणत्तिऩ् अबिप्पिरायमागुम्।
+
+</details>
+
+</details>
+
+  
+हन्तेस् तु आक्षेपः उदाहरणार्थत्वेन कथितः॥   
+विदुषः कं कर्मासंभव-हेतु-विशेषं पश्यन् कर्माण्याक्षिपति भगवान् कथं स पुरुषः इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But the denial of (the act of) killing has been cited by way of an example.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अकेली हननक्रियाके विषयमें आक्षेप करना उदाहरणके रूपमें है। पू॰ कर्म न हो सकनेमें कौनसे खास हेतुको देखकर ज्ञानीके लिये भगवान् कथं स पुरुषः इस कथनसे कर्मविषयक आक्षेप करते हैं  
+उ॰ पहले ही कह आये हैं कि आत्माकी निर्विकारता ही ( ज्ञानीकर्तृक ) सम्पूर्ण कर्मोंके न होनेका खास हेतु है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यदि विदुषः सर्वकर्मनिषेधोऽभिमतस्तर्हि किमिति हन्त्यर्थ एवाक्षिप्यते तत्राह **हन्तेरिति।** उक्तं हेतुमाक्षेप्तुं पृच्छति **विदुष इति।** अभिप्रायमप्रतिपद्यमानो हेतुविशेषं पूर्वोक्तं स्मारयति **नन्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हऩऩ किरियैयिऩ् (कॊल्लुदल् ऎऩ्ऩुम् सॆयलिऩ्) निषेदमाऩदु मऱ्ऱगिरियैगळिऩ् उदारणमाग कूऱप्पट्टदु।
+
+ञाऩिक्कु कर्मा ऎऩ्बदु सम्बविक्कामल् इरुप्पदऱ्कु पगवाऩ् ऎन्दक्कारणत्तैक् कॊण्डु (कदम् सबुरुष) ऎप्पडिक्कॊल्वाऩ् ऎऩ्ऱु कर्मङ्गळै मऱुक्किऱार्।
+
+</details>
+
+</details>
+
+  
+ननु उक्त एवात्मनः अविक्रियत्वं सर्व-कर्मासंभव-कारण-विशेषः।   
+सत्यम् उक्तः।   
+न तु सः कारण-विशेषः अन्यत्वात् विदुषः अविक्रियाद् आत्मनः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तमङ्गीकृत्याक्षिपति **सत्यमिति।** विदुषो विज्ञानात्मनो ब्रह्मणश्च वेद्यस्य विरुद्धधर्मत्वेन दहनतुहिनवद्भिन्नत्वाद्विदुषः सर्वकर्मत्यागेनासौ कारणविशेषः स्यादित्याह **अन्यत्वादिति।** अविक्रियत्वादिति च्छेदः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मा निर्विगारियाय् इरुत्तले ऎल्लागर्मङ्गळुम् नीक्कप्पट् टदऱ्कु मुक्किय कारणम् ऎऩ्ऱु मुऩ्बे कूऱप्पट्टुळ्ळदे।
+
+कूऱप्पट्टदु उण्मैदाऩ्। आऩाल् अदु विसेषमाऩ कारणमागादु। निर्विगार आत्मावैगक् काट्टिलुम् ञाऩि वेऱाऩवऩ् ऎऩ्बदाल्। एऩ् ऎऩिल् ऒरु तूणै असैदल् मुदलिय विगारमऱ्ऱ ताय् अऱिन्दवऩ् कर्मङ्गळिल् इरुन्दु विडुबडुवदिल्लैये!.
+
+</details>
+
+</details>
+
+  
+न हि अविक्रियं स्थाणुं विदितवतः कर्म न संभवति इति चेत् न विदुषः आत्मत्वात्।   
+न देहादि-संघातस्य विद्वत्ता।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: By noticing what special reason for the impossibility of actions in the case of the man of realization does the Lord deny all actions (in his case) by saying, 'How can that person,' etc.; Vedantin: Has not the immutability of the Self been already stated as the reason \[Some readings omit this word.-Tr.\] , the specific ground for the impossibility of all actions; Objection: It is true that it has been stated; but that is not a specific ground, for the man of realization is different from the immutable Self. Indeed, may it not be argued that action does not become impossible for one who has known as unchanging stump of a tree;! Vedantin: No, because of man of Knowledge is one with the Self. Enlightenment does not belong to the aggregate of body and senses.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि कूटस्थमविक्रियं ब्रह्म प्रतिपद्यमानस्य कुतो विक्रिया संभवेद्ब्रह्मप्रतिपत्तिविरोधादित्याशङ्क्याह **नहीति।**अयमात्मा ब्रह्म इत्यादिश्रुत्या समाधत्ते **न विदुष** **इति।** किञ्च विद्वत्ता विशिष्टस्य वा केवलस्य वा। नाद्यः। विशिष्टस्य विद्वत्तायां विशेषणस्यापि तत्प्रसङ्गान्न च विशेषणीभूतसंघातस्याचेतनत्वाद्विद्वत्ता युक्तेत्याह **न देहादीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु अल्ल। ञाऩि (विगारमऱ्ऱ) आत्मावाय् इरुप्पदाल्, ञाऩियाय् इरुत्तल् तेहम् मुदलियवैगळिऩ् सेर्क्कै अऩ्ऱु। आगैयाल् पारिसेष नियायत्ताल् ञाऩियाऩवऩ् सेर्क्कै अऱ्ऱनिर्विगारियाऩ आत्मा ऎऩ्ऱदाल् अन्द ञाऩिक्कु कर्मङ्गळ् तुळियुम् अऱ्ऱदाल् (कथं स पुरुषः कदम् स पुरुष:) अवऩ् ऎप्पडिक् कॊल्वाऩ् ऎऩ्ऱ आक्षेबणैयाऩदु पॊरुन्दुगिऱदु।
+
+</details>
+
+</details>
+
+  
+अतः पारिशेष्यात् असंहतः आत्मा विद्वान् अविक्रियः  
+इति तस्य विदुषः कर्मासंभवात् आक्षेपो युक्तः कथं स पुरुषः इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, as the last laternative, the knower is the Immutable and is the Self which is not a part of the aggregate.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ कहा है सही परंतु अविक्रिय आत्मासे उसको जाननेवाला भिन्न है इसलिये ( यह ऊपर बतलाया हुआ ) खास कारण उपयुक्त नहीं है क्योंकि स्थाणुको अविक्रिय जाननेवालेसे कर्म नहीं होते ऐसा नहीं ऐसी शङ्का करें तो  
+उ॰ यह कहना ठीक नहीं क्योंकि आत्मा स्वयं ही जाननेवाला है। देह आदि संघातमें ( जड होनेके कारण ) ज्ञातापन नहीं हो सकता इसलिये अन्तमें देहादि संघातसे भिन्न आत्मा ही अविक्रिय ठहरता है और वही जाननेवाला है। ऐसे उस ज्ञानीसे कर्म होना असम्भव है अतः कथं स पुरुष यह आक्षेप उचित ही  
+  
+है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+द्वितीये तु जीवब्रह्मविभागासिद्धिरित्याह **असंहत इति।** किञ्च प्रामाणिकविरुद्धधर्मवत्त्वस्यासिद्धत्वात्प्रातिभासिकस्य च बिम्बप्रतिबिम्बयोरनैकान्त्याद्भेदानुमानायोगाज्जीवब्रह्मणोरभेदसिद्धिरित्यभिप्रेत्य फलितमाह **इति तस्येति।** नन्वविक्रियस्य ब्रह्मस्वरूपतया सर्वकर्मासंभवे विदुषो विद्वत्तापि कथं संभवति नहि ब्रह्मणोऽविक्रियस्य विद्यालक्षणा विक्रिया स्वक्रिया भवितुमर्हति तत्राह **यथेति।**
+
+</details>
+
+</details>
+
+  
+यथा बुद्ध्या द्याहृतस्य शब्दाद्य्-अर्थस्य अविक्रिय एव सन् बुद्धि-वृत्त्य्-अविवेक-विज्ञानेन अविद्यया उपलब्धा आत्मा कल्प्यते  
+एवम् एव आत्मानात्म-विवेक-ज्ञानेन बुद्धि-वृत्त्या विद्यया  
+असत्य-रूपयैव परमार्थतः अविक्रिय एव आत्मा विद्वानुच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, action being impossible for that man of Knowledge, the denial in, 'How can that person…,' etc. is reasonable. As on account of the lack of knowledge of the distinction between the Self and the modifications of the intellect, the Self, though verily immutable, is imagined through ignorance to be the perceiver of objects like sound etc. presented by the intellect etc., in this very way, the Self, which in reality is immutable, is said to be the 'knower' because of Its association with the knowledge of the distinction between the Self and non-Self, which (knowledge) is a modification of the intellect \[By buddhi-vrtti, modification of the intellect, is meant the transformation of the internal organ into the form of an extension upto an object, along with its past impressions, the senses concerned, etc., like the extension of the light of a lamp illuminating an object. Consciousness reflected on this transformation and remaining indistinguishable from that transformation revealing the object, is called objective knowledge. Thery, due to ignorance, the Self is imagined to be the perceiver because of Its connection with the vrtti, modification. (-A.G.) The process is elsewhere described as follows: The vrtti goes out through the sense-organ concerned, like the flash of a torchlight, and along with it goes the reflection of Consciousness. Both of them envelop the object, a pot for instance. The vrtti destroys the ignorance about the pot; and the reflection of Consciousness, becoming unified with only that portion of it which has been delimited by the pot, reveals the pot. In the case of knowledge of Brahman, it is admitted that the vrtti in the form, 'I am Brahman', does reach Brahman and destroys ignorance about Brahman, but it is not admitted that Brahman is revealed like a 'pot', for Brahman is self-effulgent.-Tr.\] and is unreal by nature.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे ( वास्तवमें ) निर्विकार होनेपर भी आत्मा बुद्धिवृत्ति और आत्माका भेदज्ञान न रहनेके कारण अविद्याके सम्बन्धसे बुद्धि आदि इन्द्रियोंद्वारा ग्रहण किये हुए शब्दादि विषयोंका ग्रहण करनेवाला मान लिया जाता है। ऐसे ही आत्मअनात्मविषयक विवेकज्ञानरूप जो बुद्धिवृत्ति है जिसे विद्या कहते हैं वह यद्यपि असत्रूप है तो भी उसके सम्बन्धसे वास्तव में जो अविकारी है ऐसा आत्मा ही विद्वान् कहा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अदृष्टेन्द्रियादिसहकृतमन्तःकरणं प्रदीपप्रभावद्विषयपर्यन्तं परिणतं बुद्धिवृत्तिरुच्यते। तत्र प्रतिबिम्बितं चैतन्यमभिव्यञ्जकबुद्धिवृत्त्यविवेकाद्विषयज्ञानमिति व्यवह्रियते। तेनात्मोपलब्धा कल्प्यते। तच्चाविद्याप्रयुक्तमिथ्यासंबन्धनिबन्धनं तथैवाध्यासिकसंबन्धेन ब्रह्मात्मैक्याभिव्यञ्जकवाक्योत्थबुद्धिवृत्तिद्वारा विद्वानात्मा व्यपदिश्यते नच मिथ्यासंबन्धेन पारमार्थिकाविक्रियत्वविहतिरस्तीत्यर्थः। अहं ब्रह्मेति बुद्धिवृत्तेर्मोक्षावस्थायामपि भावादात्मनः सविशेषत्वमाशङ्क्य तस्या यावदुपाधिसत्त्वमेवेत्याह **असत्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु आत्मा, निर्विगारायिरुन्ददुम् पुत्तिविरुत्तियै पिरित्तु अऱियाद अक्ञाऩत्तिऩाल् अवित्तैयै अडैन्दु पुत्ति विरुत्तियिऩाल् कॊण्डु वरप्पट्ट सप्तमुदलिय विषयङ्गळै अऱिगिऱाऩ् ऎऩ्ऱु कल्बिक्कप्पडुगिऱदु।
+
+अव्वाऱे, आत्मा, अनात्मावैप् पिरित्तु अऱियुम् ञाऩरूबमाऩदु पुत्तिविरुत्तियागिय वित्यैयिऩाल् अदु अप्पडिप् पॊय्याग इरुन्दालुम् अन्द वित्तैयिऩाल् (अन्द ञाऩत्तिऩाल्) उण्मैयिल् आत्मा निर्विगारियादलाल् वित्वाऩ् ऎऩ्ऱु कूऱप्पडुगिऱार्।
+
+</details>
+
+</details>
+
+  
+विदुषः कर्मासंभव-वचनात् यानि कर्माणि शास्त्रेण विधीयन्ते  
+तानि अविदुषो विहितानि इति भगवतो निश्चयो ऽवगम्यते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+From the statement that action is impossible for man of realization it is understood that the conclusion of the Lord is that, actions enjoined by the scriptures are prescribed for the unenlightened.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ज्ञानीके लिये सभी कर्म असम्भव बतलाये हैं इस कारण भगवान्का यह निश्चय समझा जाता है कि शास्त्रद्वारा जिन कर्मोंका विधान किया गया है वे सब अज्ञानियोंके लिये ही विहित हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩिक्कु कर्मङ्गळ् निषेदिक्कप्पट्टदाल् सास्तिरत्तिल् ऎन्द कर्मङ्गळ् विदिक्कप्पट्टुळ्ळऩवो अवैगळ् अक्ञाऩिक्कु विदिक् कबट्टवैगळ् ऎदुवाऩदु निर्णयम् ऎऩ्ऱु अऱियप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+ननु विद्यापि अविदुष एव विधीयते विदित-विद्यस्य  
+पिष्ट-पेषणवत् विद्या-विधानानर्थक्यात्।   
+तत्र अविदुषः कर्माणि विधीयन्ते न विदुषः  
+इति विशेषो नोपपद्यते इति चेत् न अनुष्ठेयस्य भावाभाव-विशेषोपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Is not elightenment too enjoined for the ignorant; For, the injunction about enlightenment to one who has already achieved realization is useless, like grinding something that has already been ground!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ विद्या भी अज्ञानीके लिये ही विहित है क्योंकि जिसने विद्याको जान लिया उसके लिये पिसेको पीसनेकी भाँति विद्याका विधान व्यर्थ है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु कूटस्थस्यात्मनो मिथ्याविद्यावत्त्वेऽपि तस्य कर्माधिकारनिवृत्तौ कस्य कर्माणि विधीयन्ते नहि निरधिकाराणां तेषां विधिरित्याशङ्क्याह **विदुष इति।** कर्माण्यविदुषो विहितानीति विशेषमाक्षिपति **नन्विति।** कर्मविधानमविदुषो विदुषश्च विद्याविधानमिति विभागे का हानिरित्याशङ्क्याह **विदितेति।** विद्याया विदितत्वं लब्धत्वम्। कर्मविधिरविदुषो विदुषो विद्याविधिरिति विभागासंभवे फलितमाह **तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अप्पडियाऩाल्, वित्यै (ञाऩमाऩदु) याऩदु अक्ञाऩिगळुक्के विदिक्कप्पट्टुळ्ळदु। अऱिन्द ञाऩिगळुक्कु पिसैन्द मावै पिसैवदु पोल् वित्यै अर्त्तमऱ्ऱदागिविडुम्। आगैयाल् इङ्गु अक्ञाऩिक्कुत्ताऩ् कर्ममाऩदु विदिक्कप् पट्टदु। ञाऩिक्कु अल्ल ऎऩ्बदु पॊरुत्तमुडैयदु अऩ्ऱु।
+
+</details>
+
+</details>
+
+  
+अग्निहोत्रादि-विध्य्–अर्थ-ज्ञानोत्तर-कालम् अग्निहोत्रादि-कर्म अनेक-साधनोपसंहार-पूर्वकम् अनुष्ठेयम् कर्ता अहम् मम कर्तव्यम् इत्य्-एवं-प्रकार-विज्ञानवतः अविदुषः यथा अनुष्ठेयं भवति  
+न तु तथा न जायते इत्याद्य्-आत्म-स्वरूप–विध्य्–अर्थ-ज्ञानोत्तर-कालभावि किञ्चिद् अनुष्ठेयं भवति किं तु नाहं कर्ता नाहं भोक्ता  
+इत्याद्य्-आत्मैकत्वा-कर्तृत्वादि-विषय-ज्ञानात् नान्यद् उत्पद्यते इति एष विशेष उपपद्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This being so, the distinction that rites and duties are enjoined for the unenlightened, and not for the enlightened one, does not stand to reason. Vedantin: No. There can reasonable be a distinction between the existence or nonexistence of a thing to be performed. As after the knowledge of the meaning of the injunction for rites like Agnihotra etc. their performance becomes bligatory on the unenlightened one who thinks, 'Agnihotra etc. has to be performed by collecting various accessories; I am the agent, and this is my duty', unlike this, nothing remains later on to be performed as a duty after knowing the meaning of the injunction about the nature of the Self from such texts as, 'Never is this One born,' etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः अज्ञानीके लिये कर्म कहे गये हैं ज्ञानीके लिये नहीं इस प्रकार विभाग करना नहीं बन सकता। उ॰ यह कहना ठीक नहीं क्योंकि कर्तव्यके भाव और अभावसे भिन्नता सिद्ध होती है अभिप्राय यह कि अग्निहोत्रादि कर्मोंका विधान करनेवाले विधिवाक्योंके अर्थको जान लेनेके बाद अनेक साधन और उपसंहारके सहित अमुक अग्निहोत्रादि कर्म अनुष्ठान करनेके योग्य है मैं कर्ता हूँ मेरा अमुक कर्तव्य है इस प्रकार जाननेवाले अज्ञानीके लिये जैसे कर्तव्य बना रहता है वैसे न जायते इत्यादि आत्मस्वरूपका विधान करनेवाले वाक्योंके अर्थको जान लेनेके बाद उस ज्ञानीके लिये कुछ कर्तव्य शेष नहीं रहता। क्योंकि ( ज्ञानीको ) मैं न कर्ता हूँ न भोक्ता हूँ इत्यादि जो आत्माके एकत्व और अकर्तृत्व आदिविषयक ज्ञान है इससे अतिरिक्त अन्य किसी प्रकारका भी ज्ञान नहीं होता। इस प्रकार यह ( ज्ञानी और अज्ञानीके कर्तव्यका ) विभाग सिद्ध होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+धर्मज्ञानानन्तरमनुष्ठेयस्य भावात् ब्रह्मज्ञानोत्तरकालं च तदभावाद् ब्रह्मज्ञानहीनस्यैव कर्मविधिरिति समाधत्ते **नानुष्ठेयस्येति।** विशेषोपपत्तिमेव प्रपञ्चयति **अग्निहोत्रादीति।** ननु देहादिव्यतिरिक्तात्मज्ञानं विना पारलौकिकेषु कर्मसु प्रवृत्तेरनुपपत्तेस्तथाविधज्ञानवता कर्मानुष्ठेयमिति चेत्तत्राह **कर्ताहमिति।** आत्मनि कर्ता भोक्तेत्येवं विज्ञानवत्त्वेऽपि ब्रह्मज्ञानविहीनत्वेनाविदुषोऽनुष्ठेयं कर्मेत्यर्थः। देहादिव्यतिरेकज्ञानवद्ब्रह्मज्ञानमपि ज्ञानत्वाविशेषात् कर्मप्रवृत्तावुपकरिष्यतीत्याशङ्क्याह **नत्विति।** अनुष्ठेयविरोधित्वादविक्रियात्मज्ञानस्येति शेषः। ननु ब्रह्मात्मैकत्वज्ञानादुत्तरकालमपि कर्ताहमित्यादिज्ञानोत्पत्तौ कर्मविधिः सावकाशः स्यादिति नेत्याह **नाहमिति।** कारणाभावादिति शेषः। कर्तृत्वादिज्ञानमन्यदित्युक्तम्। अनुष्ठानाननुष्ठानयोरुक्तविशेषादविदुषोऽनुष्ठानं विदुषो नेत्युपसंहरति **इत्येष इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु कूऱुवदु सरियल्ल, एऩ् ऎऩिल् (सॆय्यवेण्डियदऱ्कु) सॆय्यवेण्डुम्, सॆय्यवेण्डियदिल्लै ऎऩ्बदिल् वेऱुबाडु इरुक्किऱदु। नाऩ् कर्त्ता, ऎऩ्ऩाल् सॆय्यप्पड वेण्डुम् ऎऩ्ऱु इव्वाऱु अऱिन्दवऩाऩ अक्ञाऩि अक्ऩि होत्तिरादि विदि वाक् कियत्तिऩ् अर्त्तत्तैत् तॆरिन्दु कॊण्डबिऩ् अनेग सादऩङ् गळै सेगरित्तु अक्ऩि होत्तिरादि कर्मङ्गळै अऩुष्टिक्किऱाऩो अव्वाऱु ञाऩि अऩुष्टिक्क वेण्डियदिल्लै। एऩॆऩिल्, (न जायदे = पिऱप्पदिल्लै) मुदलिय आत्मस्वरूब वाक्कियत् तिऩ् अर्त्त ञाऩत्तिऱ्कुप् पिऩ् अऩुष्टिक्कवेण्डियदु ऒऩ्ऱुम् इल्लै (ऎऩ्ऱु तॆळिवुबडुत्तुगिऱदु।)
+
+एऩॆऩिल् नाऩ् कर्त्ता अल्ल, पोक्ता अल्ल, ऎऩ्बऩ मुदलियवैगळाल् आत्मा एगत्तुव अगर्त्तिरुत्तुव मुदलिय ञाऩत्तैत् तविर मऱ्ऱवेऱुविदमाऩ ऎदुवुम् एऱ्पडादु। इन्दप्पिर कारमाग (ञाऩि, अक्ञाऩिगळुडैय) विबागमाऩदु (पिरिवाऩदु) एऱ्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+यः पुनः कर्ता अहम् इति वेत्ति आत्मानम् तस्य मम इदं कर्तव्यम् इति अवश्यं-भाविनी बुद्धिः स्यात् तद् अपेक्षया  
+सः अधिक्रियते इति तं प्रति कर्माणि संभवन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But apart from the rise of knowledge regarding the unity of the Self, his non-agency, etc., in the form, 'I am not the agent, I am not the enjoyer', etc., no other idea arises. Thus, this distinction can be maintained. Again, for anyone who knows himself as, 'I am the agent', there will necessarily arise the idea, 'This is my duty.' In relation to that he becomes eligible.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो अपनेको ऐसा समझता है कि मैं कर्ता हूँ उसकी यह बुद्धि अवश्य ही होगी कि मेरा अमुक कर्तव्य है उस बुद्धिकी अपेक्षासे वह कर्मोंका अधिकारी होता है इसीसे उसके लिये कर्म हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नन्वात्मविदो न चेदनुष्ठेयं किंचिदस्ति कथं तर्हि विद्वान्यजेतेत्यादिशास्त्रात्तं प्रति कर्माणि विधीयन्ते तत्राह **यः पुनरिति।** आत्मनि कर्तृत्वादिज्ञानापेक्षया कर्मस्वधिकृतत्वज्ञाने तथाविधं पुरुषं प्रति कर्माणि विधीयन्ते। स च प्राचीनवचनादविद्वानेवेति निश्चीयते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎवऩॊरुवऩ्, (कर्त्ता अहम् = नाऩ् कर्त्ता) ऎऩ्ऱु तऩ्ऩै अऱिगिऱाऩो अवऩुक्कु (मम इदम् कर्त्तव्यम् = ऎऩ्ऩाल् इदु सॆय्यप्पडवेण्डुम्) ऎऩ्ऱबुत्तियाऩदु अवसियम् एऱ्पडुम्। अन्द पुत्तियै अबेक्षित्तु अवऩ् कर्मत्तिऱ्कु अदिगारियागिऱाऩ्। (उबौ तौन विजाऩीद: अव् इरुवरुम् सरियाग अऱिबवरागार्) ऎऩ्ऱवसऩत्तिऩाल् अवऩ्दाऩ् अक्ञाऩि (अवित्वाऩ्).
+
+</details>
+
+</details>
+
+  
+स च अविद्वान् उभौ तौ न विजानीतः इति वचनात् विशेषितस्य च विदुषः कर्माक्षेप-वचनाच् च कथं स पुरुषः इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In this way duties are (enjoined) \[Ast. adds 'sambhavanti, become possible'.-Tr.\] for him. And according to the text, 'both of them do not know' (19), he is an unenlightened man. And the text, 'How can that person,' etc. concerns the enlightened person distinguished above, becuase of the negation of action (in this text).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+और उभौ तौ न विजानीतः इस वचनके अनुसार वही अज्ञानी है। क्योंकि पूर्वोक्त विशेषणोंद्वारा वर्णित ज्ञानीके लिये तो कथं स पुरुषः इस प्रकार कर्मोंका निषेध करनेवाले वचन हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(कदम् स पुरुष: अवऩ् ऎप्पडि सॆय्गिऱाऩ्) ऎऩ्ऱु पार्त्तु कूऱप्पट्ट ञाऩिक्कु कर्ममाऩदु आक्षेबिक्कप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+तस्मात् विशेषितस्य अविक्रियात्म-दर्शिनः विदुषः मुमुक्षोश् च सर्व-कर्म-संन्यासे एव अधिकारः।   
+अत एव भगवान् नारायणः साङ्ख्यान् विदुषः अविदुषश् च कर्मिणः प्रविभज्य  
+द्वे निष्ठे ग्राहयति ज्ञान-योगेन साङ्ख्यानां कर्मयोगेन योगिनाम् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, the enlightened person distinguished above, who has realized the immutable Self, and the seeker of Liberation are alified only for renunciation of all rites and duties. Therefore, indeed, the Lord Narayana, making a distinction between the enlightened man of Knowledge and the unenlightened man of rites and duties, makes them take up the two kinds of adherences in the text, 'through the Yoga of Knowledge for the men of realization; through the Yoga of Action for the yogis' (3.3).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां ( यह सिद्ध हुआ कि ) आत्माको निर्विकार जाननेवाले विशिष्ट विद्वान्का और मुमुक्षुका भी सर्वकर्मसंन्यासमें ही अधिकार है। इसीलिये भगवान् नारायण ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम् इस कथनसे साङ्ख्ययोगी ज्ञानियों और कर्मी अज्ञानियोंका विभाग करके अलगअलग दो निष्ठा ग्रहण करवाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न खल्वकर्तृत्वादिज्ञानवतस्तद्विपरीतकर्तृत्वादिज्ञानद्वारा कर्मसु प्रवृत्तिरित्यर्थः। कर्मासंभवे ब्रह्मविदो हेत्वन्तरमाह **विशेषितस्येति।**वेदाविनाशिनम् इत्यादिनेति शेषः। यद्यपि विदुषो नास्ति कर्म तथापि विविदिषोः स्यादित्याशङ्क्याह **तस्मादिति।** विद्यया  
+  
+विरुद्धत्वादिष्यमाणमोक्षप्रतिपक्षत्वाच्च कर्मणामित्यर्थः। यद्यपि मुमुक्षोराश्रमकर्माण्यपेक्षितानि तथापि विद्यातत्फलाभ्यामविरुद्धान्येव तान्यभ्युपगतान्यन्यथा विविदिषासंन्यासविधिविरोधादित्यभिप्रेत्योक्तेऽर्थे भगवतोऽनुमतिमाह **अतएवेति।** विदुषो विविदिषोश्च संन्यासेऽधिकारोऽविदुषस्तु कर्मणीति विभागस्येष्टत्वादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् आत्मावैक् काण्गिऩ्ऱञाऩिक्कुम्, मोक्षत् तै अडैय विरुम्बुवोऩुक्कुम् सर्वगर्म सन्नियासत्तिल्दाऩ् अदिगारम्।
+
+आगैयाल्दाऩ् पगवाऩ् नारायणऩ् ञाऩिगळुक्कु (साङ्गि यर्गळुक्कु) साङ्गिय योगम् ऎऩ्ऱुम्, अक्ञाऩिगळुक्कु (कर्मयो कि) कर्म योगम् ऎऩ्ऱुम् इरुवगै निष्ट्टैगळै पिरित्तु किरहिक् कुम् पडि सॆय्दार् ऎऩ्ऱु ज्ञानोयोगेन सांख्यानां कर्मयोगेन योगिनाम् इति (ञाऩ योगेऩ साङ्गियाऩाम् कर्मयोगेऩ योगिऩाम्) ञाऩ योगत्ताल् साङ्ग्यर्गळुक्कुम् कर्मयोगत्ताल् योगिगळुक्कुम् ऎऩ्ऱु
+
+</details>
+
+</details>
+
+  
+तथा च पुत्राय आह भगवान् व्यासः द्वाविमावथ पन्थानौ इत्यादि।   
+तथा च क्रिया-पथश्चैव पुरस्तात् पश्चात् संन्यासश् चेति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Similarly also, Vyasa said to his son, 'Now, there are these two paths,' etc. \['Now, there are these two paths on which the Vedas are based. They are thought of as the dharma characterized by engagement in duties, and that by renunciation of them' (Mbh. Sa. 241.6).-Tr.\] So also (there is a Vedic text meaning): 'The path of rites and duties, indeed, is the earlier, and renunciation comes after that.' \[Ast. says that this is not a otation, but only gives the purport of Tai, Ar. 10.62.12.-Tr.\] The Lord will show again and again this very division: 'The unenlightened man who is deluded by egoism thinks thus: "I am the doer"; but the one who is a knower of the facts (about the varieties of the gunas) thinks, "I do not act"' (cf. 3.27,28).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसे ही अपने पुत्रसे भगवान् वेदव्यासजी कहते हैं कि ये दो मार्ग हैं इत्यादि तथा यह भी कहते हैं कि पहले क्रियामार्ग और पीछे संन्यास।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अधिकारिभेदेन निष्ठाद्वयं भगवता वेदव्यासेनापि दर्शितमित्याह **तथाचेति।** अध्ययनविधिना स्वाध्यायपाठे त्रैवर्णिकस्य प्रवृत्त्यनन्तरं तत्र क्रियामार्गो ज्ञानमार्गश्चेति द्वौ मार्गावधिकारिभेदेनावेदितावित्यर्थः। आदिशब्दाद्यत्र वेदाः प्रतिष्ठिताः इत्यादि गृह्यते। उक्तयोर्मार्गयोस्तुल्यतां परिहर्तुमुदाहरणान्तरमाह **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेव्यासबगवाऩ् तऩ्ऩुडैय पुत्तिररिऩ् पॊरुट्टु इव्वाऱु ९ऱिऩाा् ( द्वाविमावथ पन्थानौ त्वाविमावद पन्दाऩॆळ = इरु विद मार्क्कङ्गळ्) ऎऩ्ऱ मुदलियवैगळाल् मेलुम्,
+
+क्रियाबदच्चैव पुरस्तात् पच्चात् सन्नियासच्च) मुदलिल् कर्म मार्क्कमुम् पिऩ् सन्नियास मार्क्कम् ऎऩ्ऱु।
+
+</details>
+
+</details>
+
+  
+एतम् एव विभागं पुनः पुनर्दर्शयिष्यति भगवान् अतत्त्व-वित् अहंकार-विमूढात्मा कर्ताहम् इति मन्यते तत्त्ववित्तु नाहं करोमि इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसी विभागको बारंबार भगवान् दिखलायेंगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+बुद्धिशुद्धिद्वारा कर्मतत्फलयोर्वैराग्योदयात्पूर्वं कर्ममार्गो विहितो विरक्तस्य पुनः संन्यासपूर्वको ज्ञानमार्गो दर्शितः। स चेतरस्मादतिशयशालीति श्रुतिमित्यर्थः। उक्ते विभागे पुनरपि वाक्यशेषानुकूल्यमादर्शयति **एवमेवेति।** अहंकारविमूढात्मेत्यस्य व्याख्यानं **अतत्त्वविदिति।** तत्त्ववित्त्विति श्लोकमवतार्य तात्पर्यार्थं संगृह्णाति **नाहमिति।** पूर्वेण क्रियापदेनेतिशब्दः संबध्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु पगवाऩ् विबागत्तै मऱुबडियुम् मऱुबडियुम् काण्बिक् कप्पोगिऱार्। अदत्व वित्तु अहङ्गार विमूडात्मा कर्त्ता अहम् इदि मऩ्यदे, तत्तुववित्तु न अहम् करोमि इदि) अदत्ववित्तु नाऩ् अहङ्गारत्तिऩाल् मोहमडैन्दु मूडऩाय् इरुप्पवऩ् नाऩ् कर्त्ता ऎऩ्ऱु ऎण्णुगिऱाऩ्। तत्तुववित्ताऩ वऩ् नाऩ् ऒऩ्ऱुम् सॆय्यविल्लै ऎऩ्ऱु निऩैक्किऱाऩ्। अव् वाऱे(सर्वगर्माणि मऩसा सन्नियस्यास्ते = ऎल्ला कर्मङ्गळैयुम् मऩदिऩाल् तियागम् सॆय्दु इरुक्किऱाऩ्) ऎऩ्बऩ मुदलिय वैगळाल्।
+
+</details>
+
+</details>
+
+  
+तथा च सर्व-कर्माणि मनसा संन्यस्यास् ते इत्यादि॥   
+तत्र केचित् पण्डितंमन्या वदन्ति जन्मादिषड्भाव-विक्रिया-रहितः अविक्रियः अकर्ता एकः अहम् आत्मा इति न कस्यचित् ज्ञानम् उत्पद्यते यस्मिन् सति  
+सर्व-कर्म-संन्यासः उपदिश्यते इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So also there is the text, '(The embodied man of selfcontrol,) having given up all actions mentally, continues (happily in the town of nine gates)' (5.13) etc. With regard to this some wiseacres say: In no person does arise the idea, 'I am the changeless, actionless Self, which is One and devoid of the six kinds of changes beginning with birth to which all things are subject', on the occurrence of which (idea alone) can renunciation of all actions be enjoined.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे अहंकारसे मोहित हुआ अज्ञानी मैं कर्ता हूँ ऐसे मानता है तत्त्ववेत्ता मैं नहीं करता ऐसे मानता है तथा सब कर्मोंका मनसे त्यागकर रहता है इत्यादि। इस विषयमें कितने ही अपनेको पण्डित समझनेवाले कहते हैं कि जन्मादि छः भावविकारोंसे रहित निर्विकार अकर्ता एक आत्मा मैं ही हूँ ऐसा ज्ञान किसीको होता ही नहीं कि जिसके होनेसे सर्वकर्मोंके संन्यासका उपदेश किया जा सके।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विरक्तमधिकृत्य वाक्यान्तरं पठति **तथाचेति।** आदिशब्दस्तस्यैव श्लोकस्य शेषसंग्रहार्थः। अविक्रियात्मज्ञानात्कर्मसंन्यासे दर्शिते मीमांसकमतमुत्थापयति **तत्रेति।** आत्मनो ज्ञानक्रियाशक्त्याधारत्वेनाविक्रियत्वाभावादविक्रियात्मज्ञानं संन्यासकारणीभूतं न संभवतीत्यर्थः। यथोक्तज्ञानाभावो विषयाभावाद्वा मानाभावाद्वेति विकल्प्याद्यं दूषयति **नेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इऩि तङ्गळै पण्डिदर्गळ् ऎऩ्ऱु निऩैक्किऩ्ऱ सिलर् जऩ् मादि षट्पाव विगारमऱ्ऱदाय्, किरियै अऱ्ऱदाय्, अगर्त् तावाय्, ऒऩ्ऱेयाय् उळ्ळ आत्मा नाऩ् ऎऩ्ऱञाऩम् ऒरुवरुक्कुम् उण् डावदिल्लै। इव्वाऱु इरुक्कुम्बॊऴुदु यारुक्काग सर्वगर्म सन्नियासमाऩदु उबदेसिक्कप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+तन् न न जायते इत्यादि-शास्त्रोपदेशानर्थक्य-प्रसङ्गात्।   
+यथा च शास्त्रोपदेश-सामर्थ्यात् धर्माधर्मास्तित्व-विज्ञानं कर्तुश् च देहान्तर-संबन्ध-विज्ञानम् उत्पद्यते  
+तथा शास्त्रात् तस्यैव आत्मनः अविक्रियत्वाकर्तृत्वैकत्वादिविज्ञानं कस्मात् नोत्पद्यते इति प्रष्टव्याः ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That is not correct, because it will lead to the needlessness of such scriptural instructions as, 'Never is this One born,' etc. (20).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह कहना ठीक नहीं। क्योंकि ( ऐसा मान लेनेसे ) न जायते इत्यादि शास्त्रका उपदेश व्यर्थ होगा। उनसे यह पूछना चाहिये कि जैसे शास्त्रोपदेशकी सामर्थ्यसे कर्म करनेवाले मनुष्यको धर्मके अस्तित्वका ज्ञान और देहान्तरकी प्राप्तिका ज्ञान होता है उसी तरह उसी पुरुषको शास्त्रसे आत्माकी विर्विकारता अकर्तृत्व और एकत्व आदिका विज्ञान क्यों नहीं हो सकता  
+यदि वे कहें कि ( मनबुद्धि आदि ) करणोंसे आत्मा अगोचर है इस कारण ( उसका ज्ञान नहीं हो  
+  
+सकता )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न तावदविक्रियात्माभावो न जायते म्रियते वेत्यादिशास्त्रस्याप्तवाक्यतया प्रमाणस्यान्तरेण कारणमानर्थक्यायोगादित्यर्थः। द्वितीयं प्रत्याह **यथाचेति।** पारलौकिककर्मविधिसामर्थ्यसिद्धं विज्ञानमुदाहरति **कर्तुश्चेति।** कर्मकाण्डादज्ञाते धर्मादौ विज्ञानोत्पत्तिवज्ज्ञानकाण्डादज्ञाते ब्रह्मात्मनि विज्ञानोत्पत्तिरविरुद्धा प्रमाणत्वाविशेषादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु अल्ल। एऩॆऩिल् (न जायदे=पिऱक्कविल्लै) ऎऩ् पदु मुदलिय सास्तिर उबदेसमाऩदु अर्त्तमऱ्ऱदागिविडुम्।
+
+मेलुम् ऎव्वाऱु सास्तिर उबदेस सामर्त्तियत्ताल् तर्मम् ऎऩ् पदुम्, अदर्मम् ऎऩ्बदुम् उण्डु ऎऩ्ऱञाऩमुम्, कर्त्ताविऱ्कु (कर्माऩुसारमाग) वेऱु तेह सम्मन्द ञाऩमुम् उण्डागिऩ्ऱदो अव्वाऱेसास्तिरत्तिऩाल् अन्द पुरुषऩुक्कु आत्माविऩुडैय निर्विगारित्तुवम्, अगर्त्तिरुत्तुवम्, एगत्तुवम् मुदलिय ञाऩम् एऩ् उण्डागादु ऎऩ्ऱु (अवर्गळ्) केट्कप्पडवेण्डुम्।
+
+</details>
+
+</details>
+
+  
+करणागोचरत्वात् इति चेत् न मनसैवानुद्रष्टव्यम् इति श्रुतेः।   
+शास्त्राचार्योपदेश-शम-दमादि-संस्कृतं मनः आत्म-दर्शने करणम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+They should be asked: As on the authority of scripural instructions there arises the knowledge of the existence of virtue and vice and the knowledge regarding an agent who gets associated with successive bodies, similarly, why should not there arise from the scriptures the knowledge of unchangeability, non-agentship, oneness, etc. of that very Self; Objection: If it be said that this is due to Its being beyond the scope of any means (of knowledge); Vedantin: No, because the Sruti says, 'It is to be realized through the mind alone, (following the instruction of the teacher)' (Br. 4.4.19). The mind that is purified by the instructions of the scriptures and the teacher, control of the body and organs, etc. becomes the instrument for realizing the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तो यह कहना ठीक नहीं। क्योंकि मनके द्वारा उस आत्माको देखना चाहिये यह श्रुति है अतः शास्त्र और आचार्यके उपदेशद्वारा एवं शम दम आदि साधनोंद्वारा शुद्ध किया हुआ मन आत्मदर्शनमें करण ( साधन ) है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानस्य मनःसंयोगजन्यत्वादात्मनश्च श्रुत्या मनोगोचरत्वनिरासान्नात्मज्ञाने साधनमस्तीति शङ्कते **करणेति।** श्रुतिमाश्रित्य परिहरति **न। मनसेति। ***तत्त्वमस्यादिवाक्योत्थमनोवृत्त्यैव शास्त्राचार्योपदेशमनुसृत्य द्रष्टव्यं तत्त्वमिति श्रूयते स्वरूपेण स्वप्रकाशमपि ब्रह्मात्मवस्तु वाक्योत्थबुद्धिवृत्त्यभिव्यक्तं सविकल्पकव्यवहारालम्बनं भवतीति मनोगोचरत्वोपचारादसिद्धं करणागोचरत्वमित्यर्थः। कथं तर्हि ब्रह्मात्मनो मनोविषयत्वनिषेधश्रुतिरित्याशङ्क्यासंस्कृतमनोवृत्त्यविषयत्वविषया सेति मन्वानः सन्नाह*** शास्त्रेति। **सत्यपि श्रुत्यादौ** **तदनुग्राहकाभावान्नास्माकमविक्रियात्मकज्ञानमुत्पत्तुमर्हतीत्याशङ्क्याह** तथेति। **तस्याविक्रियस्यात्मनोऽधिगत्यर्थं विमतो विकारो नात्मधर्मो विकारत्वादुभयाभिमतविकारवदित्यनुमाने पूर्वोक्तश्रुतिस्मृतिरूपागमे च सत्येव तस्मिन्नोत्पद्यते ज्ञानमिति वचः साहसमात्रं सत्येव माने मेयं न भातीतिवदित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(मऩ, पुत्तियादि) करणङ्गळुक्कु आत्मा अगोसरमाय् (पुलप्पडादवराग) इरुप्पदाल् ( आत्मञाऩम् एऱ्पडादु ऎऩिल्)
+
+(मऩसै वाऩुत्रष्ट्टव्यम् = मऩदिऩाल् अऱियप्पडवेण् डुम्) ऎऩ्ऱसुरुदि इरुप्पदिऩाल् सास्तिर, कुरु उबदेसत्तालुम्, समद मादिगळालुम् नऩ्ऱाग पण्बडुत्तप्पट्ट मऩमे आत्मदरिसऩत्तिऱ् कुक् कारणम्।
+
+</details>
+
+</details>
+
+  
+तथा च तद् अधिगमाय अनुमाने आगमे च सति ज्ञानं नोत्पद्यत इति साहसमात्रम् एतत्।   
+ज्ञानं च उत्पद्यमानं तद् विपरीतम् अज्ञानम् अवश्यं बाधते इत्य् अभ्युपगन्तव्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, since there exist inference and scriptures for Its realization, it is mere bravado to say that Knowledge does not arise.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार उस ज्ञानप्राप्तिके विषयमें अनुमान और आगमप्रमाणोंके रहते हुए भी यह कहना कि ज्ञान नहीं होता साहसमात्र है। यह तो मान ही लेना चाहिये कि उत्पन्न हुआ ज्ञान अपनेसे विपरीत अज्ञानको अवश्य नष्ट कर देता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु यथोक्तं ज्ञानमुत्पन्नमपि हानायोपादानाय वा न भवतीति कुतोऽस्य फलवत्त्वं तत्राह** ज्ञानं चेति। अवश्यमिति। **प्रकाशप्रवृत्तेस्तमोनिवृत्तिव्यतिरेकेणानुपपत्तिवदात्माज्ञाननिवृत्तिमन्तरेणात्मज्ञानोत्पत्तेरनुपपत्तेरित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु अन्द ञाऩत्तै अडैवदऱ्कु अऩुमाऩम्, आगमप्रमाणम् इरुन्दुम् ञाऩम् उण्डावदिल्लै ऎऩ्बदु तुणिच्चलाऩ पेच्चु।
+
+ञाऩम् उण्डाऩ उडऩ् अदऱ्कु विबरीदमाऩ अक्ञाऩत्तै अवसियम् पादिक्कुम् ऎऩ्बदै ऒप्पुक्कॊळ्ळ वेण्डुम्।
+
+</details>
+
+</details>
+
+  
+तच् च अज्ञानं दर्शितम् हन्ता अहम् हतः अस्मि इति उभौ तौ न विजानीतः इति।   
+अत्र च आत्मनः हनन-क्रियायाः कर्तृत्वं कर्मत्वं हेतु-कर्तृत्वं च अज्ञान-कृतं दर्शितम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And it has to be granted that when knowledge arises, it surely eliminates ignorance, its opposite. And that ignorance has been shown in, 'I am the killer', 'I am killed', and 'both of them do not know' (see 2.19).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह अज्ञान मैं मारनेवाला हूँ मैं मारा गया हूँ ऐसे मारनेवाले दोनों नहीं जानते इन वचनोंद्वारा पहले दिखलाया ही था फिर यहाँ भी यह बात दिखायी गयी है कि आत्मामें हननक्रियाका कर्तृत्व कर्मत्व और हेतुकर्तृत्व अज्ञानजनति है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नन्वज्ञानस्य ज्ञानप्रागभावत्वात्तन्निवृत्तिरेव ज्ञानं नतु तन्निवर्तकमिति तत्राह** तच्चेति। **कथं पुनर्भगवतापि ज्ञानाभावातिरिक्तमज्ञानं दर्शितमित्याशङ्क्याह** अत्रचेति। **विमतं ज्ञानाभावो न भवत्युपादानत्वान्मृदादिवदिति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नाऩ् कॊल्लुगिऱेऩ्, नाऩ् कॊल्लप्पट्टेऩ् ऎऩ्ऱु अन्द अक्ञाऩमाऩदु काट्टप्पट्टदु। (उभौ तौ न विजानित: उलॊ तॆळ न विजानीद:) ऎऩ्ऱु इङ्गु आत्माविऩुडैय हऩऩगिरियैयिऩुडैय कर्त्तिरुत्तुवम्, कर्मत्तुवमुम्, हेदु कर्त्तिरुत्तुवमुम् (एवुदल् ऎऩ्ऱ कर्त्तिरुत्तुवमुम्) अक्ञाऩत्तिऩाल् ऎऩ्ऱु काण्बिक्कप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+तच् च सर्व-क्रियास्वपि समानं कर्तृत्वादेः अविद्याकृतत्वम् अविक्रियत्वात् आत्मनः।   
+विक्रियावान् हि कर्ता आत्मनः कर्म-भूतमन्यं प्रयोजयति कुरु इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And here also it is shown that the idea of the Self being an agent, the object of an action, or an indirect agent, is the result of ignorance. Also, the Self being changeless, the fact that such agentship etc. are cuased by ignorance is a common factor in all actions without exception, because only that agent who is subject to change instigates someone else who is different from himself and can be acted on, saying, 'Do this.' Thus, with a view to pointing out the absence of fitness for rites and duties in the case of an enlightened person, the Lord \[Ast, adds vasudeva after 'Lord'.-Tr.\] says, 'He who knows this One as indestructible,' 'how can that person,' etc. thery denying this direct and indirect agentship of an enlightened person in respect of all actions without exception.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आत्मा निर्विकार होनेके कारण कर्तृत्व आदि भावोंका अविद्यामूलक होना सभी क्रियाओंमे समान है। क्योंकि विकारवान् ही ( स्वयं ) कर्ता ( बनकर ) अपने कर्मरूप दूसरेको कर्ममें नियुक्त करता है कि तू अमुक कर्म कर।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मा निर्विगारि आदलाल् कर्त्तिरुत्तुवादिगळुक्कु अवित्यैयाल् एऱ्पट्टदु ऎऩ्बदु ऎल्ला किरियैगळुक्कुम् सममाम्। एऩॆऩिल् विगारियाऩवऩ् तऩ्ऩै कर्त्तावाक्कि तऩ्ऩुडैय कर्मरूबमाऩ मऱ्ऱवऩै कर्मत्तैच् चॆय् ऎऩ्ऱु कूऱि ईडुबडुत्तुगिऱाऩ्
+
+</details>
+
+</details>
+
+  
+तद् एतत् अविशेषेण विदुषः  
+सर्व-क्रियासु कर्तृत्वं हेतु-कर्तृत्वं च प्रतिषेधति भगवान् वासुदेवः विदुषः कर्माधिकाराभाव-प्रदर्शनार्थम् वेदाविनाशिनं… कथं स पुरुषः इत्य्-आदिना।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां ज्ञानीका कर्मोंमें अधिकार नहीं है यह दिखानेके लिये भगवान् वेदाविनाशिनम् कथं स पुरुषः इत्यादि वाक्योंसे सभी क्रियाओंमें समान भावसे विद्वान्के कर्ता और प्रयोजक कर्ता होनेका प्रतिषेध करते हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् ञाऩिक्कु ऒरुबोदुम् कर्मत्तिल् अदिगारम् इल्लै ऎऩ्बदैक् काण्बिप्पदऩ् पॊरुट्टु (वेदाविनाशिनम् वेदा विनासिऩम्) (कथं स पुरुष: कदम् स पुरुष:) मुदलिय वाक्कियङ्गळिऩाल् ऎल्लाक् किरियैगळैयुम् सम पावऩैयिऩाल् ञाऩिक्कु कर्त्तादऩ्मैयैयुम्, मऱ्ऱॊरुवरैत् तूण्डुम् कर्त्ता तऩ्मै यैयुम् पगवाऩ् निषेदम् सॆय्गिऱार्।
+
+</details>
+
+</details>
+
+  
+क्व पुनः विदुषः अधिकार इति एतद् उक्तं पूर्वम् एव  
+ज्ञान-योगेन साङ्ख्यानाम् इति।   
+तथा च सर्व-कर्म-संन्यासं वक्ष्यति सर्व-कर्माणि मनसा इत्य्-आदिना॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As regards the estion, 'For what, again, is the man of enlightenment alified;', the answer has already been give earlier in, 'through the Yoga of Knowledge for the men of realization' (3.3). Similarly, the Lord will also speak of renunication of all actions in, 'having given up all actions mentally,' etc.(5.13).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ज्ञानीका अधिकार किसमें है यह तो ज्ञानयोगेन साङ्ख्यानाम् इत्यादि वचनोंद्वारा पहले ही बतलाया जा चुका है वैसे ही फिर भी सर्वकर्माणि मनसा इत्यादि वाक्योंसे सर्व कर्मोंका संन्यास ( भगवान् ) कहेंगे। पू॰ ( उक्त श्लोकमें ) मनसा यह शब्द है इसलिये मानसिक कर्मोंका ही त्याग बतलाया है शरीर और वाणीसम्बन्धी कर्मोंका नहीं। उ॰ यह कहना ठीक नहीं। क्योंकि सर्व कर्मोंको छोड़कर इस प्रकार कर्मोंके साथ सर्व विशेषण  
+  
+है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩिक्कु ऎदिल् अदिगारम्? ऎऩिल् मुऩ्बॆ (ज्ञानयोगेन सांख्यानाम् ञाऩ योगेऩ साङ्ग्याऩाम्) ऎऩ्ऱु कूऱप्पट्टुळ्ळदु। अव्वाऱेसर्वगाम् सन्नियासत्तैक् कूऱप्पोगिऱार्। (सर्वकर्माणि मनसा सर्व कर्माणि मऩसा) ऎऩ्बऩ मुदलिय वैगळाल्।
+
+</details>
+
+</details>
+
+  
+ननु मनसा इति वचनात् न वाचिकानां कायिकाना च संन्यासः इति चेत् न सर्व-कर्माणि इति विशेषितत्वात्।   
+मानसानाम् एव सर्व-कर्मणाम् इति चेत् न मनो-व्यापार-पूर्वकत्वाद्वाक्काय-व्यापाराणां मनो-व्यापाराभावे तद् अनुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: May it not be argued that from the expression, 'mentally', (it follows that) oral and bodily actions are not to be renounced; Vedantin: No, because of the categoric expression, 'all actions'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ यदि मनसम्बन्धी सर्व कर्मोंका त्याग मान लिया जाय तो  
+उ॰ ठीक नहीं। क्योंकि वाणी और शरीरकी क्रिया मनोव्यापारपूर्वक ही होती है। मनोव्यापारके अभावमें उनकी क्रिया बन नहीं सकती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु हननक्रियाया न हिंस्यादिति निषिद्धत्वात् तत्कर्तृत्वादेरज्ञानकृतत्वेऽपि विहितक्रियाकर्तृत्वादेर्न तथात्वमिति नेत्याह** तच्चेति। **न तावदात्मनि कर्तृत्वादि नित्यम् अमुक्तिप्रसङ्गान्न चानित्यमपि निरुपादानं भावकार्यस्योपादाननियमान्न चानात्मा तदुपादानमात्मनि तत्प्रतिभानान्न चात्मैव तदुपादानं कूटस्थस्य तस्याविद्यां विना तदयोगादित्याह** अविक्रियत्वादिति। **कर्तृत्वाभावेऽपि कारयितृत्वं स्यादित्याशङ्क्याह** विक्रियावानिति। **आत्मनि कर्तृत्वादिप्रतिभानस्यानाद्यनिर्वाच्यमज्ञानमुपादानं तन्निवृत्तिश्च तत्त्वज्ञानादित्युक्तम् इदानीं कर्तृत्वकारयितृत्वयोरविद्याकृतत्वे भगवतोऽनुमतिं दर्शयति** तदेतदिति। **विदुषो यदि कर्माधिकाराभावो भगवतोऽभिमतस्तर्हि कुत्र तस्य जीवतोऽधिकारः स्यादिति पृच्छति** क्व पुनरिति। **ज्ञाननिष्ठायामित्युक्तं स्मारयति** उक्तमिति। **तदङ्गभूते सर्वकर्मसंन्यासे च तस्याधिकारोऽस्तीत्याह** तथेति। **वक्ष्यमाणे वाक्ये सर्वकर्मसंन्यासो न प्रतिभाति मानसानामेव कर्मणां विशेषणवशात्त्यागावगमादिति शङ्कते** नन्विति। **विशेषणान्तरमाश्रित्य दूषयति** न सर्वेति। **मनसेतिविशेषणान्मानसेष्वेव कर्मसु सर्वशब्दः संकुचितः स्यादिति शङ्कते** मानसानामिति। **सर्वात्मना मनोव्यापारत्यागे व्यापारान्तराणामनुपपत्तेः सर्वकर्मसंन्यासः सिध्यतीति परिहरति** नेत्यादिना। **मानसेष्वपि कर्मसु संन्यासे संकोचान्न वागादिव्यापारानुपपत्तिरिति शङ्कते** शास्त्रीयाणामिति। अन्यानीति। **अशास्त्रीयवाक्कायकर्मकारणान्यशास्त्रीयाणि मानसानि तानि च सर्वाणि  
+  
+कर्माणीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऩदिऩाल् ऎऩ्ऱदाल् माऩसिग कर्मङ्गळुक्के सन्नियासम्। वाक्कु, कायत्तिऩाल् सॆय्यप्पट्ट कर्माक्कळुक्कु सन्नियासम् किडैयादु ऎऩ्ऱाल्
+
+अव्वाऱु कूऱुदल् सरियल्ल। एऩॆऩिल् ऎल्लागर्मङ्गळैयुम् विट्टु ऎऩ्ऱदाल् ऎल्लाक् कर्मङ्गळैयुम् कॊळ्ळवेण्डुम्।
+
+ऎल्ला कर्मङ्गळैयुम् ऎऩ्ऱदाल् माऩसीगमाऩ ऎल्ला कर्मङ् गळैये कुऱिक्किऱदु ऎऩ्ऱाल्
+
+अव्वाऱु अल्ल। एऩॆऩिल् मऩोवियाबारत्तैक् कॊण्डु ताऩ् वाक्कु, कायङ्गळुक्कु सॆयल् एऱ्पडुगिऱदु। मऩोवियाबारम् इल्लैयॆऩिल् वाक्कु, काय सॆयल् सम्बविक्कादु।
+
+</details>
+
+</details>
+
+  
+शास्त्रीयाणां वाक्-काय-कर्मणां कारणानि मानसानि कर्माणि वर्जयित्वा  
+अन्यानि सर्व-कर्माणि मनसा संन्यस्येद् इति चेत् न नैव कुर्वन्न कारयन् इति विशेषणात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: May it not be argued that 'all actions' relates only to those of the mind; Vedantin: No, because all oral and bodily actions are preceded by those of the mind, for those actions are impossible in the absence of mental activity. Objection: May it not be said that one has to mentally renounce all other activities except the mental functions which are the causes of scriptural rites and duties performed through speech and body; Vedantin: No, because it has been specifically expressed: 'without doing or causing (others) to do anything at all' (5.13).
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वाक्यशेषमादाय दूषयति** न। नैवेति।** नहि विवेकबुद्ध्या सर्वाणि कर्माण्यशास्त्रीयाणि संन्यस्य तिष्ठतीति युक्तं नैव कुर्वन्नित्यादिविशेषणस्य विवेकबुद्धेश्च त्यागहेतोस्तुल्यत्वादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सास्तिरत्तिल् विदिक्कप्पट्ट वाक्, काय कर्मङ्गळिऩ् कारण माऩ माऩस वियाबारङ्गळैत् तविर मऱ्ऱऎल्ला कर्मङ्गळैयुम् मऩदाल् सन्नियासम् सॆय् ऎऩ्ऱाल्
+
+अदु पॊरुन्दादु। एऩॆऩिल् (ऎदैयुम्) सॆय्वदिल्लै, सॆय् विप्पदुम् इल्लै ऎऩ्ऱु कूऱियिरुप्पदाल्।
+
+</details>
+
+</details>
+
+  
+सर्व-कर्म-संन्यासः अयं भगवता उक्तः मरिष्यतः न जीवतः इति चेत् न नवद्वारे पुरे देही आस् ते इति विशेणानुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: May it not be that this renunciation of all actions, as stated by the Lord, is with regard to a dying man, not one living; Vedantin: No, because (in that case) the specific statement, 'The embodied man…continues happily in the town of nine gates' (ibid.) will become illogical since it is not possible for a dead person, who neither acts nor makes others act, \[The words 'akurvatah akarayatah, (of him) who neither acts nor makes others act', have been taken as a part of the Commentator's arguement. But A.G. points out that they can also form a part of the next Objection. In that, case, the translation of the Objection will be this: Can it not be that the construction of the sentence (under discussion) is Neither doing nor making others do, he rest by depositing (sannyasya, by renouncing) in the body', but not 'he rests in the body by renouncing…';\] to rest in that body after renouncing all actions.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ शास्त्रविहित कायिकवाचिक कर्मोंके कारणरूप मानसिक कर्मोंके सिवा अन्य सब कर्मोंका मनसे संन्यास करना चाहिये यह मान लिया जाय तो  
+उ॰ ठीक नहीं। क्योंकि न करता हुआ और न करवाता हुआ यह विशेषण साथमें है ( इसलिये तीनों तरह कर्मोंका संन्यास सिद्ध होता है। )  
+पू॰ यह भगवान्द्वारा कहा हुआ सर्व कर्मोंका संन्यास तो मुमूर्षु के लिये है जीते हुएके लिये नहीं यह माना जाय तो  
+उ॰ ठीक नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवदभिमतसर्वकर्मसंन्यासस्यावस्थाविशेषे संकोचं दर्शयन्नाशङ्कते **मरिष्यत इति।** संन्यासो जीवदवस्थायामेवात्र विवक्षित इत्यत्र लिङ्गं दर्शयन्नुत्तरमाह **न। नवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पगवाऩ् कूऱियदाऩ इन्द सर्वगर्म सन्नियासमाऩदु मरणमडैयप्पोगुम् तरुणत्तिल् उळ्ळवर्गळुक्कुत्ताऩ् जीवित्तुक् कॊण्डिरुप्पवर्गळुक्कल्ल ऎऩ्ऱाल्
+
+अव्वाऱु कूऱुवदु सरियल्ल, नवत्तुवारम् उळ्ळ सरीरत्तिल् इरुक्कुम् पॊऴुदु ऎऩ्ऱविसेषणत्ताल् मुऩ् कूऱियदु पॊरुन्दादु।
+
+</details>
+
+</details>
+
+  
+न हि सर्व-कर्म-संन्यासेन मृतस्य तद् देहे आसनं संभवति।   
+अकुर्वतः अकारयतश् च देहे संन्य् अस्य इति संबन्धः  
+न देहे आस् ते इति चेत् न सर्वत्र आत्मनः अविक्रियत्वावधारणात् आसन-क्रियायाश् च अधिकरणापेक्षत्वात् तद् अनपेक्षत्वाच् च संन्यासस्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Can it not be that the construction of the sentence (under discussion) is, '(he rests) by depositing (sannyasya, by renouncing) in the body', (but) not 'he rests in the body by renouncing…'; Vedantin: No, because everywhere it is categorically asserted that the Self is changeless.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि ऐसा मान लेनेसे नौ द्वारवाले शरीररूप पुरमें आत्मा रहता है इस विशेषणकी उपयोगिता नहीं रहती। कारण जो सर्वकर्मसंन्यास करके मर चुका है उसका न करते हुए और न करवाते हुए उस शरीरमें रहना सम्भव नहीं। पू॰ उक्त वाक्यमें शरीरमें कर्मोंको रखकर इस तरह सम्बन्ध है शरीरमें रहता है इस प्रकार सम्बन्ध नहीं है ऐसा मानें तो  
+उ॰ ठीक नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनुपपत्तिमेव स्फोरयति **नहीति।** अन्वयविशेषान्वाख्यानेन लिङ्गासिद्धिं चोदयति **अकुर्वत इति।** विवेकवशादशेषाण्यपि धर्माणि देहे यथोक्ते निक्षिप्याकुर्वन्नकारयंश्च विद्वानवतिष्ठते। तथाच देहे कर्माणि संन्यस्याकुर्वतोऽकारयतश्च सुखमासनमिति संबन्धसंभवाद् विशेषणस्य सति देहे कर्मत्यागविषयत्वाभावाज्जीवतः सर्वकर्मत्यागो नास्तीत्यर्थः। अथवा कुर्वत इत्यादि पूर्वत्रैव संबन्धनीयम् लिङ्गासिद्धिचोद्यं तु देहे संन्यस्येत्यारभ्योन्नेयम्। आत्मनः सर्वत्राविक्रियत्वनिर्धारणाद्देहसंबन्धमन्तरेण कर्तृत्वकारयितृत्वाप्राप्तेरप्राप्तप्रतिषेधप्रसङ्गपरिहारार्थमस्मदुक्त एव संबन्धः साधीयानिति समाधत्ते **न सर्वत्रेति।** श्रुतिषु स्मृतिषु चेत्यर्थः। किञ्च संबन्धस्याकाङ्क्षासंनिधियोग्यताधीनत्वादाकाङ्क्षावशादस्मदभिमतसंबन्धसिद्धिरित्याह **आसनेति।** भवदिष्टस्तु संबन्धो न सिध्यत्याकाङ्क्षाभावादित्याह **तदनपेक्षत्वाच्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इऱन्दवऩ् सऩ्यासत्तैप् पॆऱ्ऱु सर्वगर्मङ्गळैयुम् तुऱन्दु सरीरत्तिल् तङ्गि इरुत्तल् सम्बविक्कादु। अव्वाऱेसॆय्द लुम्, सॆय्वित्तलुम् इऱन्द सरीरत्तिल् पॊरुन्दादु।
+
+(सर्वगर्मङ्गळैयुम्) तेहत्तिल् सन्नियसित्तु सम्बन्दम् सॆय्यवेण्डुमेयऩ्ऱि तेहत्तिले तङ्गि इरुक्किऱाऩ् ऎऩ्ऱु सम्बन्दम् सॆय्यक्कूडादु ऎऩिल्
+
+अव्वाऱु अल्ल। ऎङ्गुम् (सास्तिरङ्गळिल्) आत्मा निर्विगारि ऎऩ्ऱु अवदारणम् सॆय्यप्पट्टुळ्ळदु। तङ्गि इरुत्तल् ऎऩ्ऱगिरि यैक्कु अदिगरणम् ऎङ्गु तङ्गि ऎऩ्ऱु इरुप्पिडम् अबेक्षिक्कप्पडुगिऱदु। (तेवैप्पडुवदाल्) आऩाल् सन्नियासमाऩदु अदिगरण अबेक्षैयऱ्ऱदु। सम्मै (सं) मुऩ्ऩुडैय नियास सप्तत्तिऱ्कु इङ्गु तियाग अर्त्तमे तविर वैत्तल् ऎऩ्ऱ अर्त्तम् अल्ल।
+
+</details>
+
+</details>
+
+  
+संपूर्वस्तु न्यास-शब्दः अत्र त्यागार्थः न निक्षेपार्थः।   
+तस्मात् गीताशास्त्रे आत्म-ज्ञानवतः संन्यासे एव अधिकारः न कर्मणि इति तत्र तत्र उपरिष्टात् आत्मज्ञान-प्रकरणे दर्शयिष्यामः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, the action of 'resting' reires a location, whereas renunciation is independent of this. The word nyasa preceded by sam here means 'renunciation', not 'depositing'. Therefore, according to this Scripture, viz the Gita, the man of realization is eligible for renunciation, alone, not for rites and duties. This we shall show in the relevant texts later on in the cotext of the knowledge of the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि सभी जगह आत्माको निर्विकार माना गया है। तथा आसन क्रियाको आधारकी अपेक्षा है और संन्यास को उसकी अपेक्षा नहीं है एवं स पूर्वक न्यास शब्दका अर्थ यहाँ त्यागना। है निक्षेप ( रख देना ) नहीं। सुतरां गीताशास्त्रमें आत्मज्ञानीका संन्यासमें ही अधिकार है कर्मोंमें नहीं। यही बात आगे चलकर आत्मज्ञानके प्रकरणमें हम जगहजगह दिखलायेंगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संन्यासशब्दस्य निक्षेपार्थत्वात्तस्य चाधिकरणसापेक्षत्वादस्मदिष्टसंबन्धसिद्धिरित्याशङ्क्याह **संपूर्वस्त्विति।** अन्यथोपसर्गवैयर्थ्यादित्यर्थः। मनसा विवेकविज्ञानेन सर्वकर्माणि परित्यज्यास्ते देहे विद्वानित्यस्यैव संबन्धस्य साधुत्वं मत्वोपसंहरति **तस्मादिति।** सर्वव्यापारोपरमात्मनः संन्यासस्याविक्रियात्मज्ञानाविरोधित्वात् प्रयोजकज्ञानवतो वैधे संन्यासेऽधिकारः सम्यग्ज्ञानवतस्त्ववैधे स्वाभाविके फलात्मनीति विभागमभ्युपेत्योक्तेऽर्थे वाक्यशेषानुगुण्यं दर्शयति **इति तत्र** **तत्रेति।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् कीदा सास्तिरत्तिल् आत्मञाऩमुडैयवऩुक्कु सन्नियासत्तिल्दाऩ् अदिगारम्, कर्मत्तिल् अल्ल ऎऩ्ऱु मेले आत् मक्ञाऩ पिरगरणत्तिल् अङ्गङ्गे ऎडुत्तुक् काट्टुवोम्।
+
+</details>
+
+</details>
+
+  
+प्रकृतं तु वक्ष्यामः।   
+तत्र आत्मनः अविनाशित्वं प्रतिज्ञातम्।   
+तत्-किमिवेति उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And now we shall speak of the matter on hand: As to that, the indestructibility \[Indestructibility suggests unchangeability as well.\] of the Self, has been postulated. What is it like; That is being said in, 'As after rejecting wornout clothes,' etc.
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इप्पॊऴुदु ऎडुत्तुक्कॊण्ड विषयत्तैप् पऱ्ऱि कूऱुवोम्। इप्पडियिरुक्क आत्माविऱ्कु अविनासित्तुवमाऩदु पिरदिक्ञै सॆय्यप्पट्टदु। अदु ऎदैप्पोल ऎऩिल् कूऱुगिऱोम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.21॥ नायं हन्तीत्येतद्-उपपादयति **वेदेति।** विनष्टुं अदर्शनं गन्तुं
-शीलमस्येति विनाशि रज्जूरगतुल्यम् उपाधि-त्रयं स्थूल-सूक्ष्म-कारण-शरीराख्यं
-ततो ऽन्यं अविनाशिनम्।  
+॥2.21॥ नायं हन्तीत्येतद्-उपपादयति **वेदेति।** विनष्टुं अदर्शनं गन्तुं शीलमस्येति विनाशि रज्जूरगतुल्यम् उपाधि-त्रयं स्थूल-सूक्ष्म-कारण-शरीराख्यं ततो ऽन्यं अविनाशिनम्।  
 अतएव नित्यं नाश-हीनम्।  
 तत्र हेतुः अजम्।  
-जन्मवान् हि
-अनित्यः अयं तु अजत्वान्नित्यश्चेत्यर्थः।  
-ननु विनाशिनः स्व-कार्यापेक्षया
-नित्यत्वं च साङ्ख्याभिमते प्रधाने तार्किकाभिमते नभसि चास्त्यत उक्तं
-अव्ययम् इति।  
+जन्मवान् हि अनित्यः अयं तु अजत्वान्नित्यश्चेत्यर्थः।  
+ननु विनाशिनः स्व-कार्यापेक्षया नित्यत्वं च साङ्ख्याभिमते प्रधाने तार्किकाभिमते नभसि चास्त्यत उक्तं अव्ययम् इति।  
 न व्येति पूर्वावस्थां त्यजतीत्यव्ययमपरिणामि।  
-प्रधानं तु चलं
-गुण-वृत्तम् इति न्यायेन गुण-साम्यावस्थायाम् अपि  
-परिणममाणम् एव सर्वदास्तीति
-तेषामभ्युपगमात्।  
-आकाशस्यापितस्माद् वा एतस्मादात्मन आकाशः संभूतः इति
-उत्पत्ति-श्रवणाद् अजत्वाभावाद् एव नाव्ययत्वम्।  
-तादृशं आत्मानं यो वेद
-अपरोक्षीकरोति स पुमान् कथं केन प्रकारेण कम् अन्यं घातयति हनन-क्रियायां
-प्रवर्तयति।  
+प्रधानं तु चलं गुण-वृत्तम् इति न्यायेन गुण-साम्यावस्थायाम् अपि  
+परिणममाणम् एव सर्वदास्तीति तेषामभ्युपगमात्।  
+आकाशस्यापितस्माद् वा एतस्मादात्मन आकाशः संभूतः इति उत्पत्ति-श्रवणाद् अजत्वाभावाद् एव नाव्ययत्वम्।  
+तादृशं आत्मानं यो वेद अपरोक्षीकरोति स पुमान् कथं केन प्रकारेण कम् अन्यं घातयति हनन-क्रियायां प्रवर्तयति।  
 कं वा हन्ति।  
-न केनचित् प्रकारेण कम् अपि घातयति न वा
-हन्तीत्यर्थः।  
+न केनचित् प्रकारेण कम् अपि घातयति न वा हन्तीत्यर्थः।  
 द्वैताभावात्।  
-तथाहि श्रुतिर् विद्यावस्थायां
-सर्व-कारक-व्यापारं निषेधति।  
-यत्र त्वस्य सर्वमात्मैवाभूत्तत्केन कं पश्येत्
-इत्यादि।  
+तथाहि श्रुतिर् विद्यावस्थायां सर्व-कारक-व्यापारं निषेधति।  
+यत्र त्वस्य सर्वमात्मैवाभूत्तत्केन कं पश्येत् इत्यादि।  
 अविद्यावस्थायाम् एव च सर्व-कारक-व्यवहारं दर्शयति।  
-यत्र हि द्वैतम् इव
-भवति तद् इतर इतरं पश्यति इत्यादि।  
-एतेन सर्व-कारकोपमर्दिन्या विद्यायाः
-सर्व-कारक-सापेक्षैः कर्मभिः सह समुच्चयो निरस्तः।  
-परस्पर-विरुद्ध-स्वभावत्वेन
-शीतोष्णयोर् इव द्वयोर् एककार्य-कारित्वस्य रथाश्वन्यायेनासंभवाद् इत्य् अन्यत्र
-विस्तरः।  
-मादृशानां ज्ञानिनां व्युत्थान-काले अविद्यालेशानुवृत्त्या
-घातयितृत्वादेः प्रसक्ताव् अपि विद्यया तस्य बाधितत्वाद् आगामिकर्मणामश्लेषाच् च
-न दोषः।  
+यत्र हि द्वैतम् इव भवति तद् इतर इतरं पश्यति इत्यादि।  
+एतेन सर्व-कारकोपमर्दिन्या विद्यायाः सर्व-कारक-सापेक्षैः कर्मभिः सह समुच्चयो निरस्तः।  
+परस्पर-विरुद्ध-स्वभावत्वेन शीतोष्णयोर् इव द्वयोर् एककार्य-कारित्वस्य रथाश्वन्यायेनासंभवाद् इत्य् अन्यत्र विस्तरः।  
+मादृशानां ज्ञानिनां व्युत्थान-काले अविद्यालेशानुवृत्त्या घातयितृत्वादेः प्रसक्ताव् अपि विद्यया तस्य बाधितत्वाद् आगामिकर्मणामश्लेषाच् च न दोषः।  
 तथा च वक्ष्यते हत्वापि स इमाल्ँ लोकान् न हन्ति न निबध्यते इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.21॥ नायं हन्ति न हन्ति न हन्यते इति मन्त्र-कृतां प्रतिज्ञां न जायत
-इति मन्त्रेणात्मनो विक्रियत्व–कथन-परेणोपपाद्य स्वयमुपसंहरति **वेदेति।**
-एतेन न हन्ति न हन्यत इति प्रतिज्ञाय न हन्यत इत्य् उपपादितम्।  
-इदानीं न
-हन्तीत्युपपादयतीति परास्तम्।  
-कस्माद् अयम् आत्मा हनन-क्रियायाः कर्ता कर्म च न
-भवति अविक्रियत्वाद् इत्याह द्वितीयेन मन्त्रेणेति
-स्व-पूर्व-ग्रन्थ-विरोधाद् अन्यथा मन्त्रे न्यूनतापत्तेश् च।  
-एतेन नायं हन्ति न
-हन्यत इत्य् उक्तं तत्र न हन्यत इत्य् एतद् उपपादयति न जायत इति न
-हन्तीत्येतद्-उपपादयति वेदेतीत्यपि परास्तम्।  
-एनं
-पूर्वमन्त्रेणोक्त-स्वरुपविनाशिनम् अन्त्य-विकार-रहितं नित्यमविपरिणामिनम्।
-अव्ययम् अपक्षय-रहितं तत्र हेतुर् अजं जन्म-रहितत्वात् सर्व-विकार-शून्यं यो वेद
-जानाति सो ऽविक्रियः स्वात्मदर्शी विद्वान् कं कथं घातयति हन्तारं प्रयोजयति
-तथा कं हन्ति न कथंचित्कंचिदपीत्यर्थः।  
-तथा त्वम् अपि विद्वान् भूत्वा स्वयं
-हननकर्ता शिखण्ड्यादि-प्रयोजकश् चेति कर्तृत्व-कारयितृत्वे
-स्वस्मिन्माऽध्यारोपयेत्याशयः।  
-ननु न विनष्टुं शीलम् अस्य
-तम-विनाशिनम् अन्त्य-विकार-रहितं तत्र हेतुर् अव्ययं न विद्यते व्ययो ऽवयवापचयो
-गुणापचयो वा यस्य तमव्ययं अवय-वापचयेन गुणापचयेन वा
-विनाश-दर्शनात् तद् उभय-रहितस्य न विनाश संभवतीत्यर्थः।  
-ननु जन्यत्वे
-विनाशित्वमनुमास्याम् अहे नेत्य् आह **अजम् इति।** न जायत इत्यजमाद्य्–अविकार-रहितं
-तत्र हेतुर् नित्यं सर्वदा विद्यामानं प्रागविद्यमानस्य हि जन्म दृष्टं न तु
-सर्वदा रत इत्य् अभिप्रायः।  
+॥2.21॥ नायं हन्ति न हन्ति न हन्यते इति मन्त्र-कृतां प्रतिज्ञां न जायत इति मन्त्रेणात्मनो विक्रियत्व–कथन-परेणोपपाद्य स्वयमुपसंहरति **वेदेति।** एतेन न हन्ति न हन्यत इति प्रतिज्ञाय न हन्यत इत्य् उपपादितम्।  
+इदानीं न हन्तीत्युपपादयतीति परास्तम्।  
+कस्माद् अयम् आत्मा हनन-क्रियायाः कर्ता कर्म च न भवति अविक्रियत्वाद् इत्याह द्वितीयेन मन्त्रेणेति स्व-पूर्व-ग्रन्थ-विरोधाद् अन्यथा मन्त्रे न्यूनतापत्तेश् च।  
+एतेन नायं हन्ति न हन्यत इत्य् उक्तं तत्र न हन्यत इत्य् एतद् उपपादयति न जायत इति न हन्तीत्येतद्-उपपादयति वेदेतीत्यपि परास्तम्।  
+एनं पूर्वमन्त्रेणोक्त-स्वरुपविनाशिनम् अन्त्य-विकार-रहितं नित्यमविपरिणामिनम्। अव्ययम् अपक्षय-रहितं तत्र हेतुर् अजं जन्म-रहितत्वात् सर्व-विकार-शून्यं यो वेद जानाति सो ऽविक्रियः स्वात्मदर्शी विद्वान् कं कथं घातयति हन्तारं प्रयोजयति तथा कं हन्ति न कथंचित्कंचिदपीत्यर्थः।  
+तथा त्वम् अपि विद्वान् भूत्वा स्वयं हननकर्ता शिखण्ड्यादि-प्रयोजकश् चेति कर्तृत्व-कारयितृत्वे स्वस्मिन्माऽध्यारोपयेत्याशयः।  
+ननु न विनष्टुं शीलम् अस्य तम-विनाशिनम् अन्त्य-विकार-रहितं तत्र हेतुर् अव्ययं न विद्यते व्ययो ऽवयवापचयो गुणापचयो वा यस्य तमव्ययं अवय-वापचयेन गुणापचयेन वा विनाश-दर्शनात् तद् उभय-रहितस्य न विनाश संभवतीत्यर्थः।  
+ननु जन्यत्वे विनाशित्वमनुमास्याम् अहे नेत्य् आह **अजम् इति।** न जायत इत्यजमाद्य्–अविकार-रहितं तत्र हेतुर् नित्यं सर्वदा विद्यामानं प्रागविद्यमानस्य हि जन्म दृष्टं न तु सर्वदा रत इत्य् अभिप्रायः।  
 अथवा ऽविनाशिनमबाध्यं सत्यम् इति यावत्।  
-नित्यं
-सर्व-व्यापकं तत्र हेतुरजमव्ययं जन्म-विनाश-शून्यं जायमानस्य विनश्यतश् च
-सर्व-व्यापकत्व-सत्यत्वयोर् अयोगात्।  
-यद् वा विनष्टुम-दर्शनं गन्तुं शीलमस्येति
-विनाशि रज्जूरगतुल्यम् उपाधि-त्रयं स्थूल-सूक्ष्म-कारण-शरीराख्यं
-ततोऽन्यम-विनाशिनम्।  
+नित्यं सर्व-व्यापकं तत्र हेतुरजमव्ययं जन्म-विनाश-शून्यं जायमानस्य विनश्यतश् च सर्व-व्यापकत्व-सत्यत्वयोर् अयोगात्।  
+यद् वा विनष्टुम-दर्शनं गन्तुं शीलमस्येति विनाशि रज्जूरगतुल्यम् उपाधि-त्रयं स्थूल-सूक्ष्म-कारण-शरीराख्यं ततोऽन्यम-विनाशिनम्।  
 अतएव नित्यं नाश-हीनं।  
 तत्र हेतुः अजं।  
-जन्मवान् हि
-अनित्यः अयं त्वजत्वान्नित्यश् चेत्यर्थः।  
-ननु विनाशिनः
-स्व-कार्यापेक्षयान्यत्वमजत्वं नित्यत्वं च साङ्ख्याभिमते प्रधाने
-तार्किकाभिमते नभसि चास्त्यत उक्तम् अव्ययम् इति।  
-न व्येति पूर्वावस्थां न
-त्यजतीत्यव्ययम्।  
-परिणामि प्रधानं तु चलं गुण-वृत्तम् इति न्यायेन
-गुणसाभ्यावस्थायाम् अपि परिणममानम् एव सर्वदास्तीति तेषामभ्युपगमात्।
-आकाशस्यापितस्माद् वा एतस्मादात्मन आकाशः संभूतः
-इत्य् उत्पत्ति-श्रवणाद् अन्तवत्त्व-भावाद् एव नाव्ययत्वमित्य्-एवम् आचार्यैः कुतो न
-व्याख्यातम् इति चेत् सर्व-विक्रिया-शून्यमेनं यो वेदेति
-प्रकृतानुसारि-वाक्यार्थस्यर्जुमार्गेण सभ्यक्-संभवे क्लिष्ट-कल्पनाया
-अन्याय्यत्वमभिप्रत्येति गृहाण।  
-तथाच एनं नित्यम् अविनाशिनं सदैव नाश-रहितं
-नत्वाकाशादिवद्य्व्-अवहार-दशायां नाश-रहितं अतए वाजं जन्म-रहितं नित्यम्।
-अविनाशिनो जन्यत्वायोगात् एतएवाव्ययं सदैकरसं यो वेदेत्यर्थः।  
-यद् वा एनं
-नित्यं तत्र हेतु-विनाशिनम्।  
+जन्मवान् हि अनित्यः अयं त्वजत्वान्नित्यश् चेत्यर्थः।  
+ननु विनाशिनः स्व-कार्यापेक्षयान्यत्वमजत्वं नित्यत्वं च साङ्ख्याभिमते प्रधाने तार्किकाभिमते नभसि चास्त्यत उक्तम् अव्ययम् इति।  
+न व्येति पूर्वावस्थां न त्यजतीत्यव्ययम्।  
+परिणामि प्रधानं तु चलं गुण-वृत्तम् इति न्यायेन गुणसाभ्यावस्थायाम् अपि परिणममानम् एव सर्वदास्तीति तेषामभ्युपगमात्। आकाशस्यापितस्माद् वा एतस्मादात्मन आकाशः संभूतः इत्य् उत्पत्ति-श्रवणाद् अन्तवत्त्व-भावाद् एव नाव्ययत्वमित्य्-एवम् आचार्यैः कुतो न व्याख्यातम् इति चेत् सर्व-विक्रिया-शून्यमेनं यो वेदेति प्रकृतानुसारि-वाक्यार्थस्यर्जुमार्गेण सभ्यक्-संभवे क्लिष्ट-कल्पनाया अन्याय्यत्वमभिप्रत्येति गृहाण।  
+तथाच एनं नित्यम् अविनाशिनं सदैव नाश-रहितं नत्वाकाशादिवद्य्व्-अवहार-दशायां नाश-रहितं अतए वाजं जन्म-रहितं नित्यम्। अविनाशिनो जन्यत्वायोगात् एतएवाव्ययं सदैकरसं यो वेदेत्यर्थः।  
+यद् वा एनं नित्यं तत्र हेतु-विनाशिनम्।  
 अविनाशित्वे हेतुरजमव्ययम् अपक्षय-रहितम्।  
-यद् वा
-एनम् अविनाशिनमजम् अव्ययं यो नित्यं सदैव वेदेत्यर्थः।  
-अथवा वेद आ विनाशिनम् इति
-छेदः।  
+यद् वा एनम् अविनाशिनमजम् अव्ययं यो नित्यं सदैव वेदेत्यर्थः।  
+अथवा वेद आ विनाशिनम् इति छेदः।  
   
-अज्ञानेंनावृतत्वाद् आसमन्ताददर्शनं गतमेनं यो नित्यं सच्चिद् आनन्दात्मना सदैव
-सन्तं अज्ञानावृतत्वाद् रज्जु-शकलवत्तस्यासत्त्वाभावात्।  
-तथा ज्ञानेन जातः
-क्षीण इति प्रतीयमानमप्यजं अवययं यो वेदेत्यादि यत्किंचित्कल्पनस्य
-बालैप्यस्मद्-आदिभिः सुकरत्वेन मार्ग-प्रदर्शकानां सर्व-ज्ञानां
-भाष्य-कृताम् उक्त-कल्पनाकरण-प्रयुक्ता न्यूनता न प्रदर्शनीयेति ध्येयम्।
-यत्त्वर्जुनो हि स्वस्मिन् कर्तृत्वं भगवति च कारयितृत्वमध्यस्य
-हिंसानिमित्तं दोषम् उभयत्राप्याश-शङ्के भगवान् अपि विदिताभिप्रायो हन्ति
-घातयतीति तद् उभयम् आचिक्षेप।  
-आत्मनि कर्तृत्वं मयि च कारयितृत्वाम् आरोप्य
-प्रत्यवाय-शङ्कां मा कार्षीर् इत्य् अभिप्राय इति कैश्चिदुक्तं तन्न।
-आत्म-ज्ञान-रहितस्य हिंसानि-बन्धन-पाप-भयात्
-स्व-धर्माद् युद्धान्निवृत्तस्यार्जुनस्यात्मस्वरुपतद्-उपाय-भूत-धर्म-बोधन-परेण
-गीताशास्त्रेण सर्वेणापि बोधनं भगवता क्रियत इति स्पष्ट-प्रतिपत्त्या
-आशशङ्के।  
-शङ्का मा कार्षीर् इत्यस्य निरर्थकत्वात् य इति मन्त्रोत्थापकाया
-अस्याः शङ्काया असंभवस्य तत्रैवोक्तत्वाच् च।  
-हनन-क्रिया-निषेधः
-क्रिया-मात्र-निषेधस्योपलक्षणार्थः।  
-असंहतस्यात्म-स्वरुपस्य विदुषः
-कर्मासंभवात् प्रबल-प्रारब्ध-वशाद् वाधितानुवृत्त्या।  
-कर्म-संभवे ऽपि तस्य
-कर्तृत्वाभिमानाभावेन कर्मणां फलाजनकत्वाद् वस्तु-गत्या तेषासंभवस्य
-सुवचत्वात्।  
-तस्मात् फलाभिसंधि-कर्तृत्वाभिमान-पूर्वको ज्ञस्य कर्मणि
-मुख्यो ऽधिकारः।  
+अज्ञानेंनावृतत्वाद् आसमन्ताददर्शनं गतमेनं यो नित्यं सच्चिद् आनन्दात्मना सदैव सन्तं अज्ञानावृतत्वाद् रज्जु-शकलवत्तस्यासत्त्वाभावात्।  
+तथा ज्ञानेन जातः क्षीण इति प्रतीयमानमप्यजं अवययं यो वेदेत्यादि यत्किंचित्कल्पनस्य बालैप्यस्मद्-आदिभिः सुकरत्वेन मार्ग-प्रदर्शकानां सर्व-ज्ञानां भाष्य-कृताम् उक्त-कल्पनाकरण-प्रयुक्ता न्यूनता न प्रदर्शनीयेति ध्येयम्। यत्त्वर्जुनो हि स्वस्मिन् कर्तृत्वं भगवति च कारयितृत्वमध्यस्य हिंसानिमित्तं दोषम् उभयत्राप्याश-शङ्के भगवान् अपि विदिताभिप्रायो हन्ति घातयतीति तद् उभयम् आचिक्षेप।  
+आत्मनि कर्तृत्वं मयि च कारयितृत्वाम् आरोप्य प्रत्यवाय-शङ्कां मा कार्षीर् इत्य् अभिप्राय इति कैश्चिदुक्तं तन्न। आत्म-ज्ञान-रहितस्य हिंसानि-बन्धन-पाप-भयात् स्व-धर्माद् युद्धान्निवृत्तस्यार्जुनस्यात्मस्वरुपतद्-उपाय-भूत-धर्म-बोधन-परेण गीताशास्त्रेण सर्वेणापि बोधनं भगवता क्रियत इति स्पष्ट-प्रतिपत्त्या आशशङ्के।  
+शङ्का मा कार्षीर् इत्यस्य निरर्थकत्वात् य इति मन्त्रोत्थापकाया अस्याः शङ्काया असंभवस्य तत्रैवोक्तत्वाच् च।  
+हनन-क्रिया-निषेधः क्रिया-मात्र-निषेधस्योपलक्षणार्थः।  
+असंहतस्यात्म-स्वरुपस्य विदुषः कर्मासंभवात् प्रबल-प्रारब्ध-वशाद् वाधितानुवृत्त्या।  
+कर्म-संभवे ऽपि तस्य कर्तृत्वाभिमानाभावेन कर्मणां फलाजनकत्वाद् वस्तु-गत्या तेषासंभवस्य सुवचत्वात्।  
+तस्मात् फलाभिसंधि-कर्तृत्वाभिमान-पूर्वको ज्ञस्य कर्मणि मुख्यो ऽधिकारः।  
 ननु विद्यायामप्यविदुष एवाधिकारः।  
-तथाच
-भाष्यंतमेतमविद्याख्यमात्मानात् मनोर् इतरेतराध्यासं पुरस्-कृत्य सर्वे
-प्रमाणप्रेमय-व्यवहारा लौकिका वैदिकाश् च प्रवृत्ताः सर्वाणि च शास्त्राणि
-विधि-प्रतिषेध-मोक्ष-पराणि कथं पुनरविद्यावद् विषयाणि प्रत्यक्षादीनि प्रमाणानि
-शास्त्राणि चेति।  
-उच्यते देहेन्द्रियादिष्वहं-ममाभिमान-हीनस्य
-प्रमातृत्वानुपपत्तौ प्रमाण-प्रवृत्त्य्-अनुपपत्तेर् इत्यादि।  
-अयम् अर्थः
-प्रमातृत्वं हि प्रमां प्रति कर्तृत्वं  
-तच् च स्वातन्त्रयं स्वातन्त्रयं च
-इतर-कारकाप्रयोज्यस्य प्रमातुः समस्त-कारक-प्रयोक्तृत्वं तद् अनेन प्रमाणं
-प्रयोजनीयं न च स्व-व्यापारम् अन्तरेण करणं प्रयोक्तुं शक्यते इति।  
-नहि
-कूटस्थ-नित्यश्चिदात्मा परिणामी स्वतो व्यापारवान्भवितुम् अर्हति तस्माद्य्वा
-पारवद्वुद्य्धादितादात्म्याध्यासाद्य्वापारवत्तया प्रमाणमधिष्कतुमर्हितीति
-भवत्यविद्यावत् पुरुष-विषयत्वमविद्यावत् पुरुषाश्रयत्वं प्रमाणानाम् इति
-चेत् सत्यम्।  
-तथापि कर्म-नियोगार्थ-बोधानन्तरम् अहं कर्ता ममेदं
-कर्तव्यमित्य्-एवं-प्रकार-ज्ञानवतो ऽनेकसाधनोपसंहार-पूर्वकं यथाकर्मानुष्ठेयं न
-तथा न जायत इत्य्-आदावात्मस्वरुप–विध्य्-अर्थ-ज्ञानान्तरं किंचिद् अनुष्ठेयं भवति
-किंतु नाहं कर्ता न
-भोक्तेत्यादि-ज्ञान-द्वयात्मैकत्वाकर्तृत्वाभोक्तृत्व-ज्ञानाद् अन्यत् किंचिद् अनुष्ठेयं
-भवतीत्येष विशेष इति स्पष्टं चेदं भाष्ये।
+तथाच भाष्यंतमेतमविद्याख्यमात्मानात् मनोर् इतरेतराध्यासं पुरस्-कृत्य सर्वे प्रमाणप्रेमय-व्यवहारा लौकिका वैदिकाश् च प्रवृत्ताः सर्वाणि च शास्त्राणि विधि-प्रतिषेध-मोक्ष-पराणि कथं पुनरविद्यावद् विषयाणि प्रत्यक्षादीनि प्रमाणानि शास्त्राणि चेति।  
+उच्यते देहेन्द्रियादिष्वहं-ममाभिमान-हीनस्य प्रमातृत्वानुपपत्तौ प्रमाण-प्रवृत्त्य्-अनुपपत्तेर् इत्यादि।  
+अयम् अर्थः प्रमातृत्वं हि प्रमां प्रति कर्तृत्वं  
+तच् च स्वातन्त्रयं स्वातन्त्रयं च इतर-कारकाप्रयोज्यस्य प्रमातुः समस्त-कारक-प्रयोक्तृत्वं तद् अनेन प्रमाणं प्रयोजनीयं न च स्व-व्यापारम् अन्तरेण करणं प्रयोक्तुं शक्यते इति।  
+नहि कूटस्थ-नित्यश्चिदात्मा परिणामी स्वतो व्यापारवान्भवितुम् अर्हति तस्माद्य्वा पारवद्वुद्य्धादितादात्म्याध्यासाद्य्वापारवत्तया प्रमाणमधिष्कतुमर्हितीति भवत्यविद्यावत् पुरुष-विषयत्वमविद्यावत् पुरुषाश्रयत्वं प्रमाणानाम् इति चेत् सत्यम्।  
+तथापि कर्म-नियोगार्थ-बोधानन्तरम् अहं कर्ता ममेदं कर्तव्यमित्य्-एवं-प्रकार-ज्ञानवतो ऽनेकसाधनोपसंहार-पूर्वकं यथाकर्मानुष्ठेयं न तथा न जायत इत्य्-आदावात्मस्वरुप–विध्य्-अर्थ-ज्ञानान्तरं किंचिद् अनुष्ठेयं भवति किंतु नाहं कर्ता न भोक्तेत्यादि-ज्ञान-द्वयात्मैकत्वाकर्तृत्वाभोक्तृत्व-ज्ञानाद् अन्यत् किंचिद् अनुष्ठेयं भवतीत्येष विशेष इति स्पष्टं चेदं भाष्ये।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥2.21॥ नायं हन्ति न हन्यते इति प्रतिज्ञाय  
-न हन्यत इत्य् उपपादितं इदानीं न
-हन्तीत्युपपादयन्नुपसंहरति न विनष्टुं शीलं यस्य
-तम-विनाशिनम् अन्त्य-विकार-रहितम्।  
-तत्र हेतुः अव्ययं न विद्यते व्ययो ऽवयवापचयो
-गुणापचयो वा यस्य तमव्ययम्।  
-अवय-वापचयेन गुणापचयेन वा
-विनाश-दर्शनात् तद् उभय-रहितस्य न विनाशः संभवतीत्यर्थः।  
-ननु जन्यत्वेन
-विनाशित्वमनुमास्याम् अहे नेत्य् आह अजम् इति।  
+न हन्यत इत्य् उपपादितं इदानीं न हन्तीत्युपपादयन्नुपसंहरति न विनष्टुं शीलं यस्य तम-विनाशिनम् अन्त्य-विकार-रहितम्।  
+तत्र हेतुः अव्ययं न विद्यते व्ययो ऽवयवापचयो गुणापचयो वा यस्य तमव्ययम्।  
+अवय-वापचयेन गुणापचयेन वा विनाश-दर्शनात् तद् उभय-रहितस्य न विनाशः संभवतीत्यर्थः।  
+ननु जन्यत्वेन विनाशित्वमनुमास्याम् अहे नेत्य् आह अजम् इति।  
 न जायत इत्यजमाद्य्–अविकार-रहितम्।  
-तत्र
-हेतुः नित्यं सर्वदा विद्यमानम्।  
-प्राग् अविद्यमानस्य हि जन्म दृष्टं न तु
-सर्वदा सत इत्य् अभिप्रायः।  
+तत्र हेतुः नित्यं सर्वदा विद्यमानम्।  
+प्राग् अविद्यमानस्य हि जन्म दृष्टं न तु सर्वदा सत इत्य् अभिप्रायः।  
 अथवा अविनाशिनमबाध्यं सत्यम् इति यावत्।  
-नित्यं
-सर्व-व्यापकम्।  
+नित्यं सर्व-व्यापकम्।  
 तत्र हेतुः।  
-अजम् अव्ययं जन्म-विनाश-शून्यं जायमानस्य विनश्यतश् च
-सर्व-व्यापकत्व-सत्यत्वयोर् अयोगात्।  
-एवं सर्व-विक्रिया-शून्यं प्रकृतमेनं देहिनं
-स्वम् आत्मानं यो वेद विजानाति शास्त्राचार्योपदेशाभ्यां साक्षात्करोति अहं
-सर्व-विक्रिया-शून्यः सर्व-भासकः सर्व-द्वैत-रहितः परम् आनन्द-बोध-रूप इति स एवं
-विद्वान् पुरुषः पूर्ण-रूपः कं हन्ति कथं हन्ति।  
+अजम् अव्ययं जन्म-विनाश-शून्यं जायमानस्य विनश्यतश् च सर्व-व्यापकत्व-सत्यत्वयोर् अयोगात्।  
+एवं सर्व-विक्रिया-शून्यं प्रकृतमेनं देहिनं स्वम् आत्मानं यो वेद विजानाति शास्त्राचार्योपदेशाभ्यां साक्षात्करोति अहं सर्व-विक्रिया-शून्यः सर्व-भासकः सर्व-द्वैत-रहितः परम् आनन्द-बोध-रूप इति स एवं विद्वान् पुरुषः पूर्ण-रूपः कं हन्ति कथं हन्ति।  
 किं-शब्द आक्षेपे।  
-न कम् अपि
-हन्ति न कथम् अपि हन्तीत्यर्थः।  
+न कम् अपि हन्ति न कथम् अपि हन्तीत्यर्थः।  
 तथा कं घातयति।  
 कथं घातयति।  
-कम् अपि न घातयति
-कथम् अपि न घातयतीत्यर्थः।  
-नहि सर्व-विकार-शून्यस्याकर्तुर् हनन-क्रियायां
-कर्तृत्वं संभवति।  
-तथाच श्रुतिःआत्मानं चेद्विजानीयाद् अयम् अस्मीति पूरुषः।
-किमिच्छन्कस्य कामाय शरीरम् अनुसंज्वरेत् इति।  
-शुद्धम् आत्मानं
-विदुषस् तद् अज्ञान-निबन्धनाध्यास-निवृत्तौ
-तन्मूलराग-द्वेषाद्य्-अभावात् कर्तृत्व-भोक्तृत्वाद्यभावं दर्शयति।
-अयमत्राभिप्रायो भगवतः  
+कम् अपि न घातयति कथम् अपि न घातयतीत्यर्थः।  
+नहि सर्व-विकार-शून्यस्याकर्तुर् हनन-क्रियायां कर्तृत्वं संभवति।  
+तथाच श्रुतिःआत्मानं चेद्विजानीयाद् अयम् अस्मीति पूरुषः। किमिच्छन्कस्य कामाय शरीरम् अनुसंज्वरेत् इति।  
+शुद्धम् आत्मानं विदुषस् तद् अज्ञान-निबन्धनाध्यास-निवृत्तौ तन्मूलराग-द्वेषाद्य्-अभावात् कर्तृत्व-भोक्तृत्वाद्यभावं दर्शयति। अयमत्राभिप्रायो भगवतः  
   
-वस्तुगत्या को ऽपि न करोति न कारयति च किंचित्
-सर्व-विक्रिया-शून्य-स्वभावत्वात् परं तु स्वप्न इवाविद्यया  
+वस्तुगत्या को ऽपि न करोति न कारयति च किंचित् सर्व-विक्रिया-शून्य-स्वभावत्वात् परं तु स्वप्न इवाविद्यया  
   
 कर्तृत्वादिकमात्मन्यभिमन्यते मूढः।  
-तद् उक्तंउभौ तौ न विजानीतः इति।
-श्रुतिश्चध्यायतीव लेलायतीव इत्यादि।  
-अतएव सर्वाणि
-शास्त्राण्य-विद्वद् अधिकारिकाणि।  
-विद्वांस् तु समूलाध्यास-बाधान्नात्मनि
-कर्तृत्वादिकम् अभिमन्यते स्थाणु–स्वरूपं विद्वान् इव  
+तद् उक्तंउभौ तौ न विजानीतः इति। श्रुतिश्चध्यायतीव लेलायतीव इत्यादि।  
+अतएव सर्वाणि शास्त्राण्य-विद्वद् अधिकारिकाणि।  
+विद्वांस् तु समूलाध्यास-बाधान्नात्मनि कर्तृत्वादिकम् अभिमन्यते स्थाणु–स्वरूपं विद्वान् इव  
   
 चोरत्वम्।  
-अतो विक्रिया-रहितत्वाद् अद्वितीयत्वाच् च विद्वान् न करोति कारयति
-चेत्युच्यते।  
+अतो विक्रिया-रहितत्वाद् अद्वितीयत्वाच् च विद्वान् न करोति कारयति चेत्युच्यते।  
 तथाच श्रुतिः विद्वान् न बिभेति कुतश् चन इति।  
-अर्जुनो हि
-स्वस्मिन् कर्तृत्वं भगवति च कारयितृत्वमध्यस्य हिंसानिमित्तं
-दोषम् उभयत्राप्याशशंङ्के।  
-भगवान् अपि विदिताभिप्रायो हन्ति घातयतीति
-तद् उभयमाचिक्षेप।  
-आत्मनि कर्तृव्यं मयि च कारयितृत्वम् आरोप्य प्रत्यवाय-शङ्कां
-मा कार्षीर् इत्य् अभिप्रायः।  
+अर्जुनो हि स्वस्मिन् कर्तृत्वं भगवति च कारयितृत्वमध्यस्य हिंसानिमित्तं दोषम् उभयत्राप्याशशंङ्के।  
+भगवान् अपि विदिताभिप्रायो हन्ति घातयतीति तद् उभयमाचिक्षेप।  
+आत्मनि कर्तृव्यं मयि च कारयितृत्वम् आरोप्य प्रत्यवाय-शङ्कां मा कार्षीर् इत्य् अभिप्रायः।  
   
-अविक्रियत्व-प्रदर्शनेनात्मनः कर्तृत्व-प्रतिषेधात् सर्व-कर्माक्षेपे
-भगवद्-अभिप्रेते हन्तिरुपलक्षणार्थः।  
+अविक्रियत्व-प्रदर्शनेनात्मनः कर्तृत्व-प्रतिषेधात् सर्व-कर्माक्षेपे भगवद्-अभिप्रेते हन्तिरुपलक्षणार्थः।  
 पुरःस्फूर्तिकत्वात्  
   
 प्रतिषेध-हेतोस् तुल्यत्वात् कर्मान्तराभ्यनुज्ञानुपपत्तेः।  
-तथाच वक्ष्यतितस्य
-कार्यं न विद्यते इति।  
-अतो ऽत्र हनन-मात्राक्षेपेण कर्मान्तर
-भगवताभ्यनुज्ञायत इति मूढ-जन-जल्पितम् अपास्तम्।  
-तस्माद् युध्य स्वेत्य्-अत्र हननस्य
-भगवताभ्यनुज्ञानात् वास्तव-कर्तृत्वाद्य्-अभावस्य कर्म-मात्रे समत्वाद् इति
-दिक्।
+तथाच वक्ष्यतितस्य कार्यं न विद्यते इति।  
+अतो ऽत्र हनन-मात्राक्षेपेण कर्मान्तर भगवताभ्यनुज्ञायत इति मूढ-जन-जल्पितम् अपास्तम्।  
+तस्माद् युध्य स्वेत्य्-अत्र हननस्य भगवताभ्यनुज्ञानात् वास्तव-कर्तृत्वाद्य्-अभावस्य कर्म-मात्रे समत्वाद् इति दिक्।
 </details>
 
 <details><summary>रामरायः - २१</summary>
@@ -1003,7 +1276,24 @@ like; That is being said in, 'As after rejecting wornout clothes,' etc.
 
 <details><summary>Mahadeva Sastri</summary>
 
-Whoso knows Him as indestructible, eternal, unborn and inexhaustible,—How, O son of Prithâ, and whom, does such a man cause to slay, and whom does he slay? footnote{Such as birth, existence, growth, transformation, decline, and destruction.}
+Whoso knows Him as indestructible, eternal, unborn and inexhaustible,—How, O son of Prithâ, and whom, does such a man cause to slay, and whom does he slay? [^ms_2_21_v_1]
+
+[^ms_2_21_v_1]: Such as birth, existence, growth, transformation, decline, and destruction.
+
+Having started (in ii. 19) the proposition that the Self is neither the agent nor the object of the action of slaying, and having stated in the next verse the immutability of the Self as the reason for that statement, the Lord concludes the proposition as follows:—
+
+He who knows the Self (described in the last verse) as indestructible, i.e., devoid of the final change called death, as eternal, i.e., devoid of change called transformation, as unborn and inexhaustible, i.e., devoid of birth and decline,—how does an enlightened man of this description do the act of slaying, or how does he cause another to slay? He slays nobody at all, nor does he at all cause another to slay.—In both the places, denial is meant, since no question can have been asked.[^ms_2_21_1] The reason[^ms_2_21_2] for the denial of slaying applying to all actions alike, what the Lord means to teach in this section appears to be the denial of all action whatsoever in the case of the enlightened; the denial, however, of the specific act of slaying being only meant as an example.
+
+[^ms_2_21_1]: Because no reply follows.
+[^ms_2_21_2]: viz., the immutability of the Self.
+
+(Objection) :— What special reason for the absence of action in the case of an enlightened man does the Lord see when denying actions in the words "how does such a man slay?"
+
+(Answer) :—The immutability of the Self has already been given as the reason for the absence of all actions.
+
+(Objection) :—True, it has been given; but that cannot be a sufficient reason, since the enlightened man is distinct from the immutable Self. We cannot indeed say that a man who has known an immovable pillar can have no action to do.
+
+(Answer) :—This objection does not apply. For, the enlightened man is identical with the Self. Enlightenment (vidvatta) does not pertain to the aggregate of the body, etc. Therefore, as the only other alternative, the enlightened man should be identical with the Self, who is not included in the aggregate and is immutable. No action being possible in the case of an enlightened man, it is but just to deny all action in the words "how does such a man slay?" Now, for instance, the Self, while remaining immutable, is, by reason of His not being distinguished from intellectual states (buddhi-vrittis), imagined, through ignorance, to be the percipient of objects, such as sound, perceived by the intellect and other means. Similarly, the Self is imagined to be enlightened, merely because of avidya associating Him with that intellectual perception—which is unreal—which takes the form of discrimination between the Self and the not-Self, while in reality the Self has undergone no change whatever. From this assertion of impossibility of action in the case of an enlightened man, the conclusion of the Lord is evident, that those acts which are enjoined by the scripture are intended for the unenlightened.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1034,6 +1324,26 @@ Whoso knows Him as indestructible, eternal, unborn and inexhaustible,—How, O s
 आत्मनो ऽविक्रियत्वे विविदिषोर् विदुषश् च सर्व-कर्म-संन्यासाधिकारः स्याद् एव ;  
 तद् अभावात् पुरातन-देह-हाने नूतन-देहोपादाने च सविक्रियत्वस्य ध्रौव्यात्तेन विद्वत्ताऽऽद्यसिद्धौ सर्व-कर्म-संन्यासा-सिद्धिर् इति तत्राह —
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२१ ॥ अपराणीतिविशेषणमुत्कर्षेत्यादि । न विद्यते परो यस्मात् तदपरमनुत्तमवत् परशब्दश्चोत्कृष्टवचनः । तथाचापरशब्दादलन्तोत्कृष्टार्थप्रत्ययो युक्त इति । अन्यानि देवा दिशरीराणीति । यद्यप्यन्यशब्दस्य ह्मानकर्मशरीरापेक्षयोत्कृष्टशरीरबोधकत्वं पदमर्यादयाऽपरशब्दवन्न संभवति तथापि हानप्रयोजकस्य जीर्णत्वस्योक्ततयोपादानप्रयोजकमपि वक्तुमुचितम् एवं दृष्टान्ते तस्योक्तत्वात् दार्शन्तिकेऽपि तत्प्रतिपादयितुमुचितमिति लक्षणयाप्यन्यशब्दोऽप्यतिशयोत्कृष्टपरो वाच्यः सचोत्कर्षो मनुष्यशरीरापेक्षया देवशरीरादिकमेवेति तथोक्तम् । नच दृष्टान्तदार्शन्तिकयोर्नवानीत्युक्तमेव नवत्वमुपादानप्रयोजकमिति वाच्यम् । उत्कृष्टत्वेन ज्ञायमानमेव हि नवत्वं भवति तथात्नुक्तस्यापि नवस्य संभवादित्यपरपदान्यपदयोर्मिथ्यार्थकत्वं विहायोत्कृष्टार्थकताया एव वाच्यत्वात् ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-ननु किं पुनरसदिति ? यत् सर्वदा असदेवेति ? इत्यत आह-अन्तवन्त इति । व्याख्या नित्यस्य कूटस्थस्य । अनाशिनः, नाशरहितस्य । नित्यस्य अनाशिन इति न पुनरुक्तम् नित्यत्वस्य नाशस्य च प्रत्येकं द्विविधत्वाद्, मुख्यनित्यत्वबोधस्य द्विविधनाशराहित्यबोधस्य च स्फुटीकरणाय तदोभयावश्यकत्वात् । तथाहि नित्यत्वं द्विविधं मुख्यं, गौणं च । तत्राद्यं कूटस्थत्वरूपम् । यथा ब्रह्मणः । अन्त्यन्तु कल्पादिप्रभृतिकल्पान्तपर्यन्त स्थायित्वरूपं यथा पृथिव्यादीनाम् । तत्र अनाशिन इति वलात् कूटस्थत्वरूपमेव मुख्यं नित्यत्वं स्फुटतया गृह्यते । एवं नाशोऽपि द्विविधो मुख्यो गौणश्च । तत्राऽऽद्योऽदर्शनरूपः । अन्त्यस्तु अन्यथा परिणामरूपः । यथा देहो भस्मीभूतोऽदर्शनं गतो नष्ट इत्युच्यते । विद्यमानोऽपि देहो व्याध्यादिना अन्यथा परिणतो नष्ट इत्युच्यते तथा च नित्यस्येति विशेषणबलाद् द्विविधेनापि नाशेन असंबन्धोऽस्य शरीरिणः स्फुटतया गृह्यते । अप्रमेयस्य, प्रत्यक्षादिप्रमाणैरपरिच्छेद्यस्य । रूपादिरहित्यात् आत्मा तावन्न चक्षुरादिप्रत्यक्षः । नापि अनुमेयो व्याप्तिग्रहाऽभावात् । नाप्युपमेयः तत्सदृशस्याऽन्यस्याऽभावात् । ननु आगमेन आत्मा परिच्छिद्यते ? न, आत्मनः स्वप्रकाशत्वेन स्वत एव (प्रमाणानपेक्षयैव) । ज्ञातत्वात् । ज्ञाते हि आत्मनि प्रमातरि सति प्रमेयं घटादिकं प्रमित्सोः पुरुषस्य प्रत्यक्षादीनां प्रमाणानाम् अन्वेषणा भवति न हि आत्मा नाम कस्यचिद् अप्रसिद्धो भवति । नहि पूर्वम् ऽइत्थमहम्ऽ इत्यात्मानम् अप्रमाय पश्चात् प्रमेयघटादिपरिच्छेदाय प्रवर्तते लोकः । तस्माद् आत्मनः स्वप्रकाशचैतन्यरुपतया स्वत एव ज्ञातत्वाद् न प्रमाणपरिच्छेद्यता । शास्त्रन्तु ऽमनुष्योऽहम्ऽ कर्ताऽहम्ऽ ऽभोक्ताऽहम्ऽ इत्याऽचनात्मधर्माध्यारोपनिवर्तकत्वमात्रेण प्रमाणत्वम् आत्मनि प्रतिपद्यते । नतु अज्ञातार्थज्ञापकत्वेन । तथा च श्रुतिः-ऽयत्साक्षादपरोक्षाद्ब्रह्म य आत्मा सर्वान्तरःऽ (बृह० ३।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र षड्भावविकारराहित्येनात्मा विशेष्यते । जायते अस्ति वर्धते परिणमते अपक्षीयते नश्यति चेति षड् भावविकाराः । अत्र अजमिति जन्मप्रतिषेधः, तेनैव जन्मोत्तरकालीनसत्तारूपद्वितीयविकारोऽपि जन्मान्तर्भूतः प्रतिषिद्धः । नित्यमेकरूपम्, तेन वृद्धिपरिणामरूपतृतीयचतुर्थविकारप्रतिषेधः । अव्ययं न विद्यते व्ययोऽवयवापचयरूपो गुणापचयरूपो वा यस्य निरवयवस्य निर्गुणस्य च तमव्ययमित्यपक्षय्याख्यपञ्चमविकारप्रतिषेधः । अविनाशिनं न विनष्टुं शीलं यस्य तमित्यन्त्यविकारनिषेधः । एवंभूतमेनम् ऽअविनाशि तु तद्विद्धिऽ इत्याद्येतत्पर्यन्तश्लोकोक्तलक्षणं त्रिविधपरिच्छेदशून्यमकर्तृभोक्तृस्वरूपमखिलजगदध्यासाधिष्ठानभूतमात्मानं यो वेद जानाति, स विद्वान्पुरुषः पूर्णः कं हन्ति? न कंचिदपि, अद्वितीयात्मदर्शित्वेन तस्य हन्तव्याद्वितीयपदार्थस्यैवाभावात् । तथा कथं हन्ति? न कथंचिदपि, हन्तव्यत्वेनाभिमतस्यात्मनो निर्विकारत्वेन तत्र च्छेददाहादेर्ध्ननप्रकारस्य कस्याप्यनवतारात् । एतदेव ऽनैनं छिन्दन्ति शस्त्राणिऽ इत्यादिना प्रपञ्चयिष्यते । एवं कं घातयति कथं घातयतीत्यपि व्याख्येयम् । अत्र कथं घातयति हन्तीति न घातयितृत्वहन्तृत्वाक्षेपः, किं तु तत्कार्यप्रत्यवायाक्षेपः । अतः ऽमयैवैते निहताः पूर्वमेवऽ ऽमया हतांस्त्वं जहिऽ इत्यादिना भगवतैव स्वस्मिन्हन्तृत्वघातयितृत्वप्रदर्शनं न विरुध्यते । तदेतद्भगवानेव वक्ष्यति— ऽततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसिऽ इति । न च वास्तवहन्तृत्वघातयितृत्वाभावोऽत्र विवक्षितः ऽमयैवऽ इत्याद्युक्तं तु हन्तृत्वादिकं न वास्तवमित्यविरोध इति वाच्यम्; वास्तवहन्तृत्वाभावस्य विद्वद्विद्वत्साधारण्येन कथं स पुरुष इति विशिष्य विदुषस्तत्प्रतिषेधोक्त्ययोगात् । अतो भृत्यकर्म कुर्वति कथं भृत्य इत्याक्षेप इव कं घातयतीत्याक्षेपोऽपि ज्ञानिनि तत्कार्यप्रतिषेधपर इति त्वमप्येतादृशात्मज्ञानेन निवृत्ताधासो भूत्वा तन्निबन्धनप्रत्यवायशङ्कां मा कार्षीरिति भावः । अत्र कथं स हन्तीति हननाक्षेपोक्तिर्विदुषः सर्वकर्माक्षेपपरा, विद्वत्त्वहेतोरविशेषात् । हेतुसाधारण्येन हेतुमति सर्वत्रार्थाद्विधेयलाभ इति हि मीमांसकमर्यादा । अत एव ऽचतुर्गृहीतान्याज्यानि भवन्ति, न ह्यत्रानूयाजा इज्यन्तेऽ इति वचनस्य प्रकरण्यातिथ्येष्टिमात्रविषयत्वेऽपि ऽन ह्यत्रानूयाजा इज्यन्तेऽ इति हेतुसाधारण्याच्चेष्टावनूयाजानामभावस्तत्र सर्वत्रापि चतुर्गृहीतमेव नाष्टगृहीतमिति सिद्धिरिष्यते । एवं च विद्वत्त्वसंबन्धरूपहेतुसाधारण्यात्कर्ममात्रनिषेधरूपविधेयलाभ इति स्थिते सति, यानि शास्त्रविहितकर्माणि तान्यविद्वद्विषयाण्येवेति भगवतो निश्चयोऽवगम्यते । तथा च वक्ष्यति— ऽतस्य कार्यं न विद्यतेऽ इति । भाष्ये चास्य विस्तारः ।  
+ननु मास्त्वात्मनिमित्तकः शोकः, शरीरनिमित्तकस्तु स्यादेव; यद्यपि शरीराणि स्वतो नश्वराणि तद्धर्मश्च युद्धे विहित इति न तानि शोकस्थानमित्युक्तम्, तथापि रमणीयभोगसाधनेषु तेषु नश्यत्सु तन्निमित्तः शोकोऽपरिहार्य एवेत्याशङ्क्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+हे पार्थ ! पृथायाः कुंतेः अपत्यं पुमान् पार्थः तत्संबुद्धौ हे पार्थ हे अर्जुन ! यः पुरुषः एनं आत्मानं वेद जानाति सः पुरुषः कं हंति वा कथं हंति । एवंभूतस्य आत्मनः वधे साधनाभावात् साधनस्य अभावः साधनाभावः तस्मात् । तथा स्वयं प्रयोजको भूत्वा अन्येन पुरुषेण कं घातयति वा कथं घातयति । कथंभूतं एनम् । अविनाशिनं नाशरहितम् । पुनः कथंभूतम् । नित्यं वृद्धिशून्यम् । पुनः कथंभूतम् । अजं जन्ममरणशून्यम् । पुनः कथंभूतम् । अव्ययं न विद्यते व्ययो क्षयः यस्य सः अव्ययः तं क्षयशून्यम् ।
 </details>
 </details>
 
@@ -1044,30 +1354,97 @@ Whoso knows Him as indestructible, eternal, unborn and inexhaustible,—How, O s
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥2.21॥ अतो य एवं वेद स कथं घातयति हन्ति वा अविनाशिनं
-नैमित्तिकविनाशरहितम्। नित्यं स्वाभाविकनाशरहितम्। अथवाऽविनाशिनं
-दोषयोगरहितम्। नित्यं सदाभाविनमिति सर्वत्र विवेकः दोषयुक्तपुरुषादिषु
-नष्टशब्दप्रयोगात्।
+॥2.21॥ अतो य एवं वेद स कथं घातयति हन्ति वा अविनाशिनं नैमित्तिकविनाशरहितम्। नित्यं स्वाभाविकनाशरहितम्। अथवाऽविनाशिनं दोषयोगरहितम्। नित्यं सदाभाविनमिति सर्वत्र विवेकः दोषयुक्तपुरुषादिषु नष्टशब्दप्रयोगात्।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥2.21॥**वेदाविनाशिन**मिति। पुनरात्मनोऽविनाशित्वादिकं किमर्थमुच्यते
-इत्यतोऽस्य तात्पर्यमाह **अत** इति। उक्तैः प्रमाणैरेवमविनाशित्वादिरूपं
-कं कथं घातयति हन्ति वेत्येवंभावं करोतीत्यर्थः। जीवस्यानित्यत्वादिकं
-मन्यमानो न जानातीत्युक्तम् इदानीं तु ज्ञानी नैवं मन्यत इत्युच्यत इति।
-अविनाशिनं नित्यमिति पुनरुक्तिमाशङ्क्य द्वेधार्थभेदमाह
-**अविनाशिन**मिति। **नैमित्तिको** बिम्बनाशादिनिमित्तकः। स्वाभाविकः
-कालकृतः। दोषयोगरहितमित्यनेन मात्रास्पर्शा इत्यत्र
-यदुक्तमाभिमानिकमेवात्मनो दुःखादिकं न तु स्वगतमिति तस्यानुवादः क्रियते।
-एवं व्याख्यानप्रकारमन्यत्राप्यतिदिशति **इती**ति। विवेकः शब्दार्थयोः।
-अविनाशिनं दोषयोगरहितमिति कुतो लभ्यमित्यत आह **दोषे**ति।
-अनेकार्थत्वाद्धातूनामिति भावः।
+॥2.21॥**वेदाविनाशिन**मिति। पुनरात्मनोऽविनाशित्वादिकं किमर्थमुच्यते इत्यतोऽस्य तात्पर्यमाह **अत** इति। उक्तैः प्रमाणैरेवमविनाशित्वादिरूपं कं कथं घातयति हन्ति वेत्येवंभावं करोतीत्यर्थः। जीवस्यानित्यत्वादिकं मन्यमानो न जानातीत्युक्तम् इदानीं तु ज्ञानी नैवं मन्यत इत्युच्यत इति। अविनाशिनं नित्यमिति पुनरुक्तिमाशङ्क्य द्वेधार्थभेदमाह **अविनाशिन**मिति। **नैमित्तिको** बिम्बनाशादिनिमित्तकः। स्वाभाविकः कालकृतः। दोषयोगरहितमित्यनेन मात्रास्पर्शा इत्यत्र यदुक्तमाभिमानिकमेवात्मनो दुःखादिकं न तु स्वगतमिति तस्यानुवादः क्रियते। एवं व्याख्यानप्रकारमन्यत्राप्यतिदिशति **इती**ति। विवेकः शब्दार्थयोः। अविनाशिनं दोषयोगरहितमिति कुतो लभ्यमित्यत आह **दोषे**ति। अनेकार्थत्वाद्धातूनामिति भावः।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+यदुक्तं "जीवे स्वातन्त्र्यं मन्यमानो न जानाति"इति तत्र "नायं हन्ति" इति हेतुरुक्तः । अथ ज्ञानिनां तादृशाभिमानाभावश्च तत्र हेतुरुच्यते "वेदेति"। तत्राविनाशिनित्यपदयोः पौनरुक्त्यपरिहारायार्थभेदमाह ॥ अविनाशिनमिति ॥ जीवस्य समीपोक्तत्वादेनमित्यस्य जीवविषयत्वप्रतीतिनिरासायाह ॥ एनमिति ॥ समस्तश्लोकं श्रुत्यैव व्याचष्टे ॥ कर्तृत्वमिति ॥ जानन् अविनाशित्वादिहेतुनेति शेषः । कर्ता कर्तृत्वाभिमानी । जीवस्य समीपोक्तत्वात्तद्विषयोऽयं श्लोकः किं न स्यादित्यत आह ॥ अन्यश्चेति ॥ ईश्वरस्य शरीरापायरहितत्वात् तत्परत्वे शक्यते पुनरुक्तिपरिहारः । न तु जीवपरत्वे । तस्य देहनाशसद्भावात् । अतः पुनरुक्तिविरोधाते समीपोक्तमपि जीवं विहायेश्वरग्रहणं युक्तमिति भावः ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 He who knows this (person) to be incapable of being lost, destroyed, to be unborn and unmodified,—how can he, such a person, think of himself as killing or causing another to kill or to be killed.
+
+V. Incapable of being lost: (1) The soul is not lost since the Bimba, Upadhi, and their relation are never lost. (2) The loss may mean being immersed in evil qualities. In verse (14) it has been pointed out that only on account of Abhimana the evil qualities of love, hate, pleasure, &c. assail the Jiva and they are not his essential attributes and so it may be said he is not lost in evil qualities. The term 'lost' is used to convey what is beset with evil or what is wicked, and so the loss here means evil. By the term 'incapable of being destroyed' is meant that by nature he does not come under destructible things.
+
+The verse also means: He who knows this imperishable and essentially indestructible, unborn and unmodified Lord (to be the one absolute Ruler),—he, such a (wise) person, cannot think of himself becoming the destroyer of anything or causing any other to bring about destruction. (21)
+
+A. In verse (20) by the term 'wanderer through bodies' the passage of Jiva from body to body is spoken of. This seems possible only when the body and Jiva are both perishable. The distinction which in verse (13) is attempted to be demonstrated between the body and Jiva is not convincing inasmuch as youth and other states of a body cannot be perceived as change of bodies. In order to clear this lingering doubt as to the distinction of the eternal soul and the perishable body, another illustration is afforded in the following:
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+कं घातयति हन्ति कम् इत्यत्र घातयति शस्त्रघातवन्तं करोति ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+ननु गीतायां वेदाविनाशिनमित्यादिना विनाशित्वादिविशेषदर्शनवन्तमनूद्य कथं स पुरुष इत्यनेन तस्यैव हननकर्तृत्वाद्यभाव उक्तः । न चासौ युक्तः । जीवमात्रे स्वातन्त्र्येण कर्तृत्वादि-निषेधस्य प्रकृतत्वेन प्रकरणविरोधात् । अविनाशित्वादिज्ञानस्य स्वातन्त्र्येण कर्तृत्वाद्यभावे हेतुत्वाभावेन यो वेद स कथं हन्तीत्याद्ययोगाच्चेत्यतोऽभिप्रायमाह– एवं भावमिति ॥ जीवस्वातन्त्र्यानित्यत्वादि भावनां न करोतीत्यर्थः । भ्रान्तो न भवतीति यावत् ॥
+
+नन्वेवं स्वातन्त्र्यादिभावनां न करोतीति व्याख्यानान्नित्यत्वाद्युक्त्या पुनरुक्तिर्माभूत् । तथाप्युभौ तौ न विजानीत इत्यनेन स्यादेव । उभयत्र तथा ज्ञाननिषेधप्रतीतेरित्याशङ्क्य तत्तात्पर्यमनुवदन्नेतत्तात्पर्यमाह– जीवस्येति ॥ तथा चोभयत्र पूर्वोक्तविशेषणभेदान्निषेध्यभेदाच्च न पुनरुक्तिरिति भावः । ननु यच्छब्दश्रवणाद्वेदाविनाशिनमित्यर्थोऽनुवादः । तथा च दोषयोग-रहितत्वस्य प्रागनुक्तत्वात् कथमविनाशिनमित्यनेन तदनुवाद इत्यत आह– दोषयोगेति ॥ अनुवाद इति ॥ न चैवमप्यनुक्तानुवाददोष एव । अव्ययत्वस्य प्रागनुत्तेरिति वाच्यम् । नाश-सामान्याभावरूपस्य तस्य नत्वेवाहमित्यादावेवोक्तत्वादित्याशयात् ॥ २१ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+अविनाशित्त्वादिनाऽऽत्मानं यो वेद स कं कथं घातयति । न कथमपीत्यन्यथाप्रतीतिं वारयितुमाह– एवं भावमिति ॥ अविनाशित्त्वादिनैनं यो वेद स पुरुषोऽयमन्येन कमेनं घातयति स्वयं कं हन्तीत्येवं भावं कथं कुय•न् न करोति जीवानित्यत्त्वास्वातन्त्र्यविषये भ्रान्त्यभावादित्यर्थः । असंगतमेतत् किमर्थमुच्यते, ‘य एनम्’ इति पुनरुक्तं चेत्यत आह– जीवस्येति ॥ इत्युक्तं य एनम् इति श्लोकेन ॥ इत्युच्यत इति ॥ तथा च न तेनास्य पुनरुक्तिरिति भावः । दोषयोगरहितमिति व्याख्यानमयुक्तम् । अत्राविनाशिनं वेदेत्यादिना पूर्वोक्तस्यैवानुवादः क्रियते । तत्र दोषयोगराहित्यस्य पूर्वमनुक्तत्त्वेनानुवादायोगादित्यत आह– दोषयोगरहितमित्यनेनेत्यादिना ॥ इत्यनेन एतदर्थकेनाविनाशिनमिति पदेनेत्यर्थः ॥ इतीति ॥ तथा चाभिमानपरित्यागः कार्य इति यदुक्तं तस्याभमिानादिदोषयोगरहितत्त्वस्य पूर्वमुक्तस्यानु-वादः क्रियत इत्यर्थः । ननु नष्टशब्दाद् दोषयुक्तत्वप्रतीतिः कथम् । ‘णश अदर्शने’ इति धातोः कर्मणि क्तप्रत्यये निष्पन्नस्य नष्टशब्दस्यादृष्ट इत्यर्थकत्वात् । दोषस्य णशधात्वर्थत्वाभावादित्यत आह– अनेकार्थत्वादिति ॥ नष्टशब्दस्य दुष्टशब्दसमानार्थकत्वादित्याशयः । ‘क्रियावाचित्वा-माख्यातुमेकैकोऽर्थः प्रदर्श्यते । प्रयोगतोऽनुगन्तव्या अनेकार्था हि धातवः’ इति वचनाददर्शन-वद् दोषयोगोऽपि णशधात्वर्थ इति भावः ॥ २१ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+पुनरिति ॥ ‘अनाशिनः’ इत्यविनाशित्वस्य ‘नित्यस्योक्ताः’ इति नित्यत्वस्य ‘न त्वेवाहम्’ इत्यादिना अजत्वस्य ‘अव्ययस्यास्य’ इत्यव्ययत्वस्य चोक्तत्वादिह पुनस्तद्वचनं न प्रयोजनवदित्यर्थः । ‘अतः’ इति भाष्यस्यार्थः– उक्तैरिति ॥ अनादिभावत्वनित्यबिम्ब-कत्वादिरूपैः प्रमाणैरित्यर्थः । ‘एवम्’ इति भाष्यपदार्थो ऽविनाशित्वादिरूपमिति ॥ ‘कथं कं घातयति हन्ति वा’ इति भाष्यतात्पर्यमाह– घातयति हन्ति वेत्येवं भावं करोतीत्यर्थ इति ॥ कथं करोतीति भाष्येणान्वयः । न करोतीति पाठे त्वयमर्थः । ननु गीतायां यो ऽविनाशित्वादि रूपम् आत्मानं वेद स वेदिता पुरुषः कथं घातयति हन्ति वा? न कथं घातयति हन्ति वा, न कथञ्चित् कमपि वेति ज्ञानिन एव स्वातन्त्र्याक्षेपप्रतीत्या अज्ञानिनः स्वातन्त्र्यमस्तीति विज्ञायते । न चैतद् युक्तम् । ज्ञान्यज्ञानिसाधारणजीवमात्रे स्वातन्त्र्येण कर्तृत्वादिनिषेधस्य प्रकृतत्वेन प्रकरणविरोधादित्यतो भाष्यभावमाह– एवं भावं न करोतीति ॥ जीवस्वातन्त्र्या-नित्यत्वादिभावनां न करोति । तद्विषये भ्रान्तिमान्न भवतीत्यर्थ इति ॥ ननु स्वातन्त्र्यादि-भावनां न करोतीत्यत्र ‘वेदाविनाशिनम्’ इत्यस्य तात्पर्यमिति व्याख्यानान्नित्यत्वाद्युक्त्या पुनरुक्त्यभावेऽपि ‘उभौ तौ न विजानीतः’ इत्युक्त्या अस्त्येव सा, उभयत्र तथा ज्ञान-निषेधप्रतीतेरित्याशङ्क्य तद्वाक्यतात्पर्यं वदन्नेतद्वाक्यतात्पर्यमाह– जीवस्येति ॥ इत्युक्तम् ॥ ‘य एनम्’ इति श्लोकेन । इत्युच्यत इत्यनन्तरं तात्पर्यमिति शेष इत्याहुः ॥
+
+नैमित्तिकश्चासौ नाशश्चेत्यादिरूपेण विग्राह्यत्वान्नैमित्तिकः स्वाभाविक इति विच्छिद्य व्याख्याति– नैमित्तिक इत्यादि ॥ ‘बिम्बनाशादि’ इत्यत्र आदिशब्देनोपाधिनाशतत्सन्निधि-नाशौ गृह्येते । ‘य एनम्’ इति यच्छब्दश्रवणादनुवादो ज्ञायते । अनुवादश्चोक्तस्यैव । न च दोषयोगराहित्यं प्रागुक्तम् । येनाविनाशिनमिति तदनुवाद इत्यत आह– दोषयोगेति ॥ मात्रास्पर्शा अभिमानसहिता एव दुःखादिप्रदा इति व्याख्यातत्वादुक्तम्– आभिमानिक-मेवेति ॥ स्वगतम् अनागन्तुकम् ॥
+
+अनुवाद इति ॥ न चाव्ययत्वस्येतः पूर्वमात्मन्यनुक्तेः कथं तस्यानुवाद इति वाच्यम् । स्वाभाविकनैमित्तिकनाशनिषेधस्योक्तत्वेन नाशसामान्याभावरूपस्याव्ययत्वस्याप्युक्तिलाभेनानु-वादोपपत्तेः । ‘नत्वेवाहम्’ इत्यादावुक्तरूपाव्ययत्वस्योक्तत्वाद् युक्तोऽनुवाद इत्यप्याहुः । शब्दार्थयोर् अविनाशिशब्दार्थस्य नित्यशब्दार्थस्य च । तेन, शब्दश्चार्थश्चेति विग्रहे अविनाशि-शब्दनित्यशब्दयोर्द्वित्वात् तदर्थानां चातुर्विध्याद् द्विवचनानुपपत्तिरिति दूषणमलग्नकम् । शब्दयोः शब्दत्वेनार्थयोरर्थत्वेनैक्यं विवक्षित्वा द्विवचनं प्रायुङ्क्तेति केचित् । विनाशिशब्देन दोषयोगी न प्रत्येतुं युक्तः । नश्यतेरदर्शनार्थत्वेन दोषोपस्थापनाशक्तेरित्यत आह– अनेकेति ॥ नश्यतेरदर्शनमिवेह दोषयोगोऽप्यर्थो ग्राह्य इत्यर्थः ॥ २१ ॥
+
+गीताक्षरार्थस्तु– जीवस्यानित्यत्वादिकं मन्यमानो न जानातीत्युक्तम् । इदानीं ज्ञानी नैवं मन्यत इत्युच्यते वेदाविनाशिनमिति ॥ यः पुमान् एनम् अन्वादेशे एनादेशः । प्रकृतं जीवम् अविनाशिनं बिम्बनाशादिनिमित्तकनाशरहितं नित्यं कालकृतनाशहीनं, यद्वा ‘मात्रास्पर्शाः’ इत्यत्रोक्ताभिमानादिदोषयोगरहितं नित्यं सदाभाविनमित्यर्थः । अजम् उत्पत्तिवर्जितम्, अव्ययं स्वरूपविकारशून्यम् उक्तैः प्रमाणैर् वेद जानाति । स पुरुषः कं पुरुषं कथं घातयति कथं कं वा हन्ति? घातयतीति हन्तीत्येवं भावं करोतीत्यर्थ इति ॥ २१ ॥
+</details>
+
+<details><summary>पाण्डुरङ्गिकेशवाचार्यः - वाक्यार्थप्रदीपः</summary>
+
+अनेकार्र्थत्वादिति ॥ कुर्र्द–खुर्र्द–क्राडायामेवेत्येवकारमूलकम् ।
+
+‘क्रियावाचित्वमाख्यातुम् एकैकोऽर्थः प्रदृश्यते ।
+
+प्रयोगतोऽनुगन्तव्या अनेकार्था हि धातवः’(वोपदेवः)
+
+इत्युक्तेरदर्शनवद्दोषयोगोऽपि णशधात्वर्थ एवेति भावः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+‘अतः’ इत्यस्यार्थ उक्तैः प्रमाणैरिति ॥ ‘एवम्’ इत्यस्यार्थो ऽविनाशित्वादिरूप-मिति ॥ गीतोक्तनित्यत्वाजत्वादिरादिपदार्थः । भाष्यानुवादपूर्वं शेषमाह– कं घातयति हन्ति वेत्येवं भावं न करोतीत्यर्थ इति ॥ ‘कम्’ इत्याक्षेपे । ‘एनमयं घातयति एनमयं हन्तीति भावं न करोति’ इति फलितार्थः ॥ श्लोकतात्पर्यं निष्कृष्य दर्र्शयति– जीवस्येत्यादिना ॥ प्राग-प्रकृतस्य कथमनुवादः? इत्यत आह– दोषयोगरहितमित्यनेनेति ॥ आभिमानिकम् अभिमानकृतम् ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+ननु ‘कथं स पुरुषः’ इति गीतायां स वेत्ता पुरुषः कथं कं घातयति, हन्ति कं न कथञ्चिदिति ज्ञानिन एव स्वातन्त्र्याक्षेपः । अज्ञानिनः स्वातन्त्र्यमस्तीति प्रतीत्या प्रकृत-स्वातन्त्र्यनिषेधविरोधः स्यादित्यतस्तदनुकारि ‘स कथम्’ इति भाष्याभिप्रायमाह– एवं भावमिति ॥ जीवानित्यत्वस्वातन्त्र्यादिविषये भ्रान्तो न भवतीत्यर्थः । न जानातीत्युक्तमिति ॥ ‘य एनम्’ इति श्लोकेनेत्यर्थः । इत्युच्यत इति ॥ तथा च न तेनास्य पुनरुक्तिरिति भावः । अनेकार्थत्वाद्धातूनामिति ॥ तथा चादर्शनवद् दोषयोगोऽपि नञ् धात्वर्थ इत्यर्थः ॥ २१ ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+यस्यात्मनित्यत्वं नित्येश्वरप्रतिबिम्बरूपत्वं निश्चितं न तस्यात्मनि वध्यघातकभ्रम इति भावेनोत्तरं श्लोकं व्याचष्टे– अत इति ॥ नित्येशप्रतिबिम्बत्वान्न हन्यते । अत एव पारतन्त्र्या-न्नाहमस्मीति भावस्तस्येति भावः । दोषयोगराहित्याभिधानस्यायं प्रकृतोपयोगः । यथा भीष्म-द्रोणादिचैतन्यानां नित्यत्वान्न त्वया हननं घातनं वा । तद्वत् तेषामदोषयोगित्वान् न त्वया दोषयोगः क्रियते कार्यते वेति ॥ २१ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+पुरविनाशित्वादि किमित्युच्यते? इत्यत आह– अत इति ॥ अत इति प्रतिबिम्बत्वादितः । घातयति हन्ति वा इति घातयामि हन्मि वेति भावं करोतीत्यर्थः । अविनाशिनित्यपदयोरर्थ-भेदमाह– अविनाशिनमिति ॥ दोषाश् छेदादयः ॥ २१ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+अविनाशिनं शरीरापायादिवर्जितम् । नित्यं स्वरूपतः । एनं परनेश्वरम् । "कर्तृत्वं तु स्वतन्त्रत्वं तदेकस्य हतेर्भवेत् । तच्चाव्ययं तस्य जानन् कथं कर्तै स्वयं भवेत् ॥ " इति परमश्रुतिः । अन्यथाऽविनाशिनं नित्यमिति पुनरुक्तिः ॥ २१ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+य एनमविनाशिनं षड्विकाररहितं विकृतजडदेहादिविलक्षणं सच्चिदानन्दस्वरूपं वेद , स पुरुषः देवमनुष्यपश्वादिदेहेष्वनाद्यविद्याहेतुकाहंममेत्यभिमाननिबन्धनं कर्मफलभोगार्थं वर्तमानेष्वात्मसु कम् अप्यात्मानं कथं घातयति कथं वा हन्ति कथं नाशयति कथं वा तत्प्रयोजको भवतीत्यर्थः। अविनाशिनं नैमित्तिकनाशशून्यम्। अजम् उत्पत्तिशून्यम्। यद्वा, अविनाशिनं शरीरापायादिशून्यम्, नित्यं स्वरूपतः¹, अजं षड्विकारशून्यम्, अव्ययं नित्यगुणकम्, स्वतन्त्रं च एनं श्रीहरिं यो वेद साक्षात्करोति, सः तत्प्रसादान्निवृत्ताविद्यो निवृत्ततद्धेतुकाभिमानः, अतो निवृत्तसर्वकर्माधिकारः, आविर्भूतचिदानन्दसन्दोहस्वरूपः कं घातयति कं वा हन्ति कथं वेत्यर्थः। ननु जीवो नित्यः, तस्य देहयोगवियोगौ देहे कौमारादिवदित्युकतम्। तत्र कौमारादेः देहाद्यनतिभिन्नत्वान्न तेन देहात्मनोर्विवेकः स्फुटतरं भवतीत्यतो देहात्मनोर्विवेकं वस्त्रदृष्टान्तेनोपपादयति² - वासांसीति॥
 </details>
 </details>
 
@@ -1113,18 +1490,12 @@ He who knows this (person) to be incapable of being lost, destroyed, to be unbor
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥2.21॥ निर्विकारात्मज्ञानोत्पन्नं फलमाह वेदाविनाशिनमिति। कथमिति
-प्रकारनिषेधः। कं हन्तीति कर्मकर्तृत्वम् घातयतीति प्रयोजकत्वं च
-निषिध्यते।
+॥2.21॥ निर्विकारात्मज्ञानोत्पन्नं फलमाह वेदाविनाशिनमिति। कथमिति प्रकारनिषेधः। कं हन्तीति कर्मकर्तृत्वम् घातयतीति प्रयोजकत्वं च निषिध्यते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥2.21॥ किञ्च अस्य मारणादिदोषबुद्धावज्ञानमेव कारणमित्याह
-वेदाविनाशिनमिति। अविनाशिनं विशेषविकाररहितं नित्यं सदैकरूपं अजं
-जन्मादिरहितं मयैव लीलार्थं तथाकृतम् अव्ययं नाशादिशून्यं य एवं वेद स
-पुरुषः कथं केन साधनेन कं स्वयं प्रेरको भूत्वाऽन्येन घातयति न
-कमपीत्यर्थः। स्वयं च कं हन्ति न कञ्चिदित्यर्थः।
+॥2.21॥ किञ्च अस्य मारणादिदोषबुद्धावज्ञानमेव कारणमित्याह वेदाविनाशिनमिति। अविनाशिनं विशेषविकाररहितं नित्यं सदैकरूपं अजं जन्मादिरहितं मयैव लीलार्थं तथाकृतम् अव्ययं नाशादिशून्यं य एवं वेद स पुरुषः कथं केन साधनेन कं स्वयं प्रेरको भूत्वाऽन्येन घातयति न कमपीत्यर्थः। स्वयं च कं हन्ति न कञ्चिदित्यर्थः।
 </details>
 </details>
 
@@ -1134,11 +1505,125 @@ He who knows this (person) to be incapable of being lost, destroyed, to be unbor
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥2.21॥ अतएव हन्तृत्वाभावोऽपि पूर्वोक्तः प्रसिद्ध इत्याह **वेदेति।**
-नित्यं वृद्धिशून्यम् अव्ययमपक्षयशून्यम् अजमविनाशिनं च यो वेद स पुरुषः कं
-हन्ति कथं वा हन्ति। एवंभूतस्य वधे साधनाभावात्। तथा स्वयं प्रयोजको
-भूत्वाऽन्येन कं घातयति। न कंचिदपि कथंचिदपीत्यर्थः। अनेन मय्यपि
-प्रयोजकत्वाद्दोषदृष्टिं मा कार्षीरित्युक्तं भवति।  
+॥2.21॥ अतएव हन्तृत्वाभावोऽपि पूर्वोक्तः प्रसिद्ध इत्याह **वेदेति।** नित्यं वृद्धिशून्यम् अव्ययमपक्षयशून्यम् अजमविनाशिनं च यो वेद स पुरुषः कं हन्ति कथं वा हन्ति। एवंभूतस्य वधे साधनाभावात्। तथा स्वयं प्रयोजको भूत्वाऽन्येन कं घातयति। न कंचिदपि कथंचिदपीत्यर्थः। अनेन मय्यपि प्रयोजकत्वाद्दोषदृष्टिं मा कार्षीरित्युक्तं भवति।  
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/02_sAnkhya-yogaH_sarva-/21_vedAvinAshinan_ni.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+अत एवम्भूत-ज्ञाने सति त्वं युध्यमानो ऽपि अहं युद्धे प्रेरयन्न् अपि दोष-भाजौ नैव भवाव इत्य् आह वेदेति । नित्यम् इति क्रिया-विशेषणम् । अविनाशिनम् इति, अजम् इति, अव्ययम् इत्य् एतैर् विनाश-जन्या अपेक्षया निषिद्धाः । स पुरुषो मल्-लक्षणः कं घातयति, कथं वा घातयति, स पुरुषस् त्वल्-लक्षणः कं हन्ति ? कथं वा हन्ति ? ॥२१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं तत्त्व-ज्ञानवान् यो धर्म-बुद्ध्या युद्धे प्रवर्तते यश् च प्रवर्तयति, तस्य तस्य च को ऽपि न दोष-गन्ध इत्य् आह वेदेति । एनं प्रकृतम् आत्मानम् अविनाशिनम् अजम् अव्ययम् अपक्षय-शून्यं च यो वेद शास्त्र-युक्तिभ्यां जानाति, स पुरुषो युद्धे प्रवृत्तो ऽपि कं हन्ति कथं वा हन्ति ? तत्र प्रवर्तयन्न् अपि कं घातयति कथं वा घातयति ? किम् आक्षेपे - न कम् अपि न कथम् अपीत्य् अर्थः । न्तियम् इति वेदन-क्रिया-विशेषणम् ॥२१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/02_sAnkhya-yogaH_sarva-/21_vedAvinAshinan_ni.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+कथं तर्हि “ ब्राह्मणो न हन्तव्यः” इत्यादि निषेधशास्त्रस्य गोघ्नब्रह्मघ्नादेर्नरकादिप्राप्तिविधायकशास्त्रस्य च सार्थक्यमित्याशङ्कापरिहारार्थमाह-वेदेति । अविनाशिनं विनाशाभाववन्तमत एव नित्यं यतोऽजमव्ययं जन्मपरिणामादिरहितमेनं प्रतिशरीरभिन्नमात्मानं यः पुरुषो वेद जानाति हे पार्थ ! स कथं हन्ति कं घातयति । बहुष्वेव किंशब्दप्रयोगो लोके शास्त्रे च दृष्टः । तथा च ब्राह्मणादि श्वपचपशुकृम्यन्तशरीरेषु विनाशानर्हस्वभावतया वर्तमानेष्वात्मसु कं कतमं हन्ति हननक्रियायाः कर्ता भवति कं वा घातयति तां क्रियां प्रति प्रयोजको भवति न कश्चिदपीत्यर्थः । एतेन त्वं प्रयोजको भूत्वा घातयसि अहं त्वन्नियुक्तो हन्मीत्यत उभयोः पापं स्यादिति न शङ्कितव्यमिति ध्वनितम् । एवञ्च ब्राह्मणादिहनननिषेधशास्त्रस्य हननजन्यपापफलाभिधायकस्य च उक्तात्मस्वरूपस्वभावयाथात्म्यज्ञानाभाववद्विषयकत्वेन सार्थक्यम् ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+वेदाविनाशिनं नित्यं य एनम् अजम् अव्ययम् । कथं स पुरुषः पार्थ कं घातयति हन्ति कम् ॥
+
+१. मविता वेति २. तिषिद्ध्यते ३. ब्रह्मरायोपाधिको न पारर्थिक ४. श्रद्धामात्रैण ५. मुछोकम्छोषणमिन्द्रियाणामिति पटनात् ६. पनोपरं ७. पर्यवसति ८. अज्ञानम् एव तावदिदानीं निरसनीय ९. हे १०. सदेष ११. निषिर्द्ध १२. कुर्वतोर्थोन्तर १३. वर्णमन्त्रो १४. व्याख्यातारोमित्युक्तौश्चरन्तैरुक्तं ... गृहन्तं १५. कुर्वन्तीति ^मर्थवि ... प्रत्याध्योपसंहरति २१ १६. परानमज^ १७. कथ स पुरुः
+
+वेद जानाति । य एनम् उक्तप्रकारकम् आत्मानम् अविनाशिनम् । कथं केन प्रकारेण । स पुरुषः । तं क्षेत्रज्ञं कं घातयति । उपायविशेषो हेतुः कर्तृत्वं च निषिद्ध्यते । कथं वा हन्तीति स्वयं कर्तृत्वमपि पश्चान् निषिध्यते । न ह्य् अविनाशी च यो भावो ऽव्यभिचारादिना (स) स्वयम् उद्यमेन (परकर्तृक)निपातनेन वा विनाशयितुं शक्यो गगन(व)द् इति ।
+
+अत्र क्लेशभीरवः केचित् स्वमतं भगवत्यारोप्य वर्णयन्ति विदुषः सर्वकर्मप्रतिषेध एव प्रकरणार्थो ऽभिप्रेतो भगवतः (इति) । हन्तिग्रहणम् उदाहरणार्थम् । यानि कर्माणि शास्त्रे विधीयन्ते तान्य् अविदुषो विहितानीति भगवतो निश्चयो निश्चय इत्य् अत्राभिधीयते ।
+
+न हीदं पूर्वपदानुसन्धानरहितम् अभिप्रायवर्णनं लक्ष्यते । कथं युद्धे प्रवृत्त्यर्थम् आत्म(न)ः सत्त्वोपवर्णनम् अत्र क्रियते । तस्माद् युद्धस्व भारत इति तम् अभिधाय तत्सिद्ध्यर्थम् एव जायत इति । आरम्भाद् यदि च सर्वकर्मत्याग एवाभिप्रेतः स्याद् अयं श्लोको ऽर्जुनाय न वक्तव्यः स्यात् । भगवतोक्तश् च षड्भावविकाररहित आत्मा । यदि विदुषः कर्मासम्भवं चेद् अस्तु । तस्यापि तत्समानम् इत्य् अप्रवृत्तिर् एव स्यात् । उत्तराश् च गीताः सर्वा न सङ्गच्छेरन् । अतो नेयं मृषाशा कर्तव्या ।
+
+१. ज्ञानाति २. परानुमुक्त^ ३. प्रकारण ४. पुरुषस्तं ५. र्क ६. हतीति स्वयं कर्तृत्वमया पश्चातिषिध्यतेनन्द्यविनश्चये भावोभिचारादिना स्वहोद्यमनतिपातनेन वा विनाशयितु शक्यः ७. केधित्^ ८. हन्तिग्रहणानुदाहरणाथम् ९. विधीयते १०. तान्याविवदुष्येहितानीति ११. निश्चित १२. तहिदं पूर्वापदानुसङ्घातरहित^ १३. ... प्रवृत्त्यर्थमात्मसतत्त्वोपवर्णनमत्र १४. श्लोकेर्जुनाय न वव्यस्याद्भगवतोक्तश्च ... रहितात्माविदो विदुषः कर्मासम्भवश्चेदर्तु १५. स्यादत्तराश्च १६. सङ्गच्छेरन् १७. सृष्टाशा
+
+स्वधर्मत्यागेनाकृष्टचेतसः सुखम् आसीना मोक्षं लोभेमहीति । उत्तरत्र च ज्ञानकर्मसमुच्चयं न्यायतो निपुणतरम् उपपादयिष्यामः ॥ २२ ॥
+
+हननासम्भवाद् अविनाशित्वम् उक्तं तत् क(थ)म् इवेत्य् आह ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+अजम्-नजायतइतिअजम्(आद्यविकाररहितम्)
+
+अत्रहेतुमाह
+
+नित्यम्-त्रिषुकालेषुविद्यमानम्(वृद्धिशून्यम्)
+
+यःपुरुषःवेद(जानाति)
+
+पार्थ-अर्जुन!
+
+सःकथंहन्ति? -नकञ्चिदपिइत्यर्थे
+
+कंघातयति?-नकथञ्चिदपिइत्यर्थे
+
+O Arjuna!
+
+How can one who knows the soul to be imperishable, eternal, unborn and Immutable _kill or cause any one to kill ? __
+
+జీవుడుషడ్భావవికారరహితుడనితెలిసినవాడుతానుఎలాచంపుతాడు;ఎలా
+
+చంపేందుకు ప్రేరేపించుతాడు? (జన్మ,ఉనికి,వృద్ధి,పరిణామం,క్షీణత,
+
+కనబడకుండాపోవుటఅనేఆరువికారాలుజడపదార్థానికే,చైతన్యానికిలేవు. )
+
+అవినాశినమ్-బింబనాశంలేని(మాత్రాస్పర్శలవల్లదోషంవస్తుందేమోకానీ
+
+స్వతః దోషహీనమనిఅర్థము)
+
+నిత్యమ్-స్వాభావికనాశహీనము
+
+అజమ్-ఉత్పత్తి(జన్మ)హీనము
+
+అవ్యయమ్-స్వరూపవికారశూన్యము(నిర్వికారము)
+
+(పైలక్షణాలుకలజీవుణ్ణి)
+
+యఃవేద-ఎవడుతెలుసుకున్నాడో
+
+సఃపురుషః-అట్టిజ్ఞాని
+
+కంఘాతయతి? -చంపించేవాడెవడు? (ప్రేరేపించేవాడుఉండడు),ప్రేరకత్వాభావాన్నిసూచిస్తున్నాడు.
+
+కంహన్తి? -చంపేవాడెవడు(చంపేవాడూఉండడు) ,కర్తృత్వాభావాన్నీసూచిస్తున్నాడు.
+
+ఈశ్లోకంలో
+
+1అవినాశి, 2నిత్య,3అజ, 4అవ్యయశబ్దాలతో
+
+1నాశ,2విపరిణామ,3జన్మ,4అపక్షయాలునిషేధింపబడుతున్నవి.
+
+దీనితోజన్మవల్లకలిగేఅస్తిత్వవికారమూ,
+
+నాశమేఫలితమైనవృద్ధివికారమూకూడానిషేధించినట్లయింది,
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे पार्थ शरीरात्मविवेकी एनमात्मानं अजमुत्पत्तिरहितं अत एवविनाशिनं विनाशरहितं अत एव नित्यं सदा वर्तमानं ततश्चाव्ययं विकाररहितं यः वेद ज्ञातवान् सः पुरुषः कं कश्चित्पुरुषं कथं घातयति ? कः कं वा पुरुषं कथं हन्ति । तादृशविवेकी अहमस्य हन्ता इति वा अयं मया हतः इति वा कथमात्मानं जानीयात् ? यस्तु देहात्मब्रह्मादिभिः अहंङ्कारादिविमूढः स एव अहं हन्ता अयं हतः इति जानीयात् । अत एव वक्ष्यति यस्य नाहंकृतो भावः बुद्धिर्यस्य न लिप्यते । हत्वापि स इमान् लोकान् न हन्ति न निबध्यते ॥ इति । देहे विद्यमानस्येश्वरस्य सेवनार्थं यः देहेन्द्रियादिकमुपयुङ्के सो नित्यसुखी भवत्येव । देहदृष्ट्या यो व्यवहरति स एव दुःखं समश्नुते । महात्मा बसावार्यः स्वदृष्टान्तेन देहोपयोग-विधानं निर्दिशति । देहस्य दुःखं प्रसमीक्ष्य मीतः रक्षेति देवं न कदापि याचे ।
+
+शरीररक्षार्थमुपायमेकं अन्वेषयन्भीत इहैव भृत्यः । देहीति देवं न कदापि याचे यद्भाव्यमेवेह तदस्तु नित्यम् । निन्दा तु स्तोत्रं ह्यनुयातु भृत्यं तस्योभयं साधु भवेद्धि सत्यम् । सुखं च दुःखं च न चैव याचे नवा निराकर्तुमपि प्रवृत्तः । तथा भवन्तं गुरुसङ्गमेश तथैव चान्यान् न कदापि याचे ॥ इति । एवं च शरणाः देहदुःखं सन्तोषेण सहमानाः सत्कार्यसाधनायैव देहं युक्तया रीत्या उपयुञ्जते । एवमेव महर्षयः देहमात्मकल्याणायैव रक्षन्तः देहविषयकं भ्रमं परित्यज्य नित्यसुखिन आसन्नेव । ते तावत् देहविषये सद्भावना एव आसन् । भद्रं कर्णेभिः शृणुयाम देवाः भद्रं पश्येमाक्षभिर्यजत्राः ।  
+स्थिरैङ्गैस्तुष्टुवांसस्तनूभिर्व्यशेम देवहितं यदायुः ॥ इति दृढकायेन दीर्घायुष्मन्तस्ते देवहितं साधयन्त आसन्निति सम्यक् विज्ञायते । तथैव महर्षयोऽन्येष्वपि देहारोग्यं हृत्पूर्वकं प्रशंसन्ते । पश्येम शरदश्शतम् । जीवेम शरदश्शतम् । नन्दाम शरदश्शतम् । मोदाम शरदश्शतम् । अजीतास्स्याम शरदश्शतम् । इत्यादिना देहमहत्त्वं सम्यक् प्रतिपादयन्ति ते । एवं च देहेन निर्वर्त्यमानं सर्वमपि कार्यं विवेकी निस्स्वार्थतया कुर्वन् निर्लिप्त एव वर्तेत । तादृशो विवेकः देहवतोऽर्जुनस्य आवश्यक आसीत् । तदेव सर्वेषामपि व्यवहारसमयेऽपेक्ष्यत इति भगवानुवाच ॥  
+२१ ॥
+
+ननु आत्मनां नित्यत्वेऽपि शरीरसंबन्ध एवोत्पत्तिः शरीरवियोग एव मरणम् इति शरीरत्यागादिकं दुःखहेतुतया लोके दृश्यत एवेति तादृशावस्तुतः सन्तोषहेतुत्वमेव । अतो नित्यानन्ददायकस्य तस्य मरणस्य दुःख-
+</details>
 
 </details>
 
@@ -1149,26 +1634,22 @@ He who knows this (person) to be incapable of being lost, destroyed, to be unbor
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-2.21 He who knows this (self) to be indestructible, unborn, unchanging and hence eternal - how and whom, O Arjuna, does he cause to be killed,
-and whom he kill;
+2.21 He who knows this (self) to be indestructible, unborn, unchanging and hence eternal - how and whom, O Arjuna, does he cause to be killed, and whom he kill;
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.21 O Partha, he who knows this One as indestructible, eternal,
-birthless and undecaying, how and whom does that person kill, or whom does he cause to be killed! \[This is not a estion but only an emphatic denial.-Tr.\]
+2.21 O Partha, he who knows this One as indestructible, eternal, birthless and undecaying, how and whom does that person kill, or whom does he cause to be killed! \[This is not a estion but only an emphatic denial.-Tr.\]
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-2.21 He who knows the Spirit as Indestructible, Immortal, Unborn,
-Always-the-Same, how should he kill or cause to be killed;
+2.21 He who knows the Spirit as Indestructible, Immortal, Unborn, Always-the-Same, how should he kill or cause to be killed;
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-2.21. Whosever realises This to be changeless, destructionless, unborn and immutable, how can that person be slain; how can he either slay
-\[any one\] ; O son of Prtha !
+2.21. Whosever realises This to be changeless, destructionless, unborn and immutable, how can that person be slain; how can he either slay \[any one\] ; O son of Prtha !
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -1178,19 +1659,45 @@ Always-the-Same, how should he kill or cause to be killed;
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.21 वेद knows; अविनाशिनम् indestructible; नित्यम् eternal; यः who; एनम्
-this (Self); अजम् unborn; अव्ययम् inexhaustible; कथम् how; सः he (that);
-पुरुषः man; पार्थ O Partha (son of Pritha); कम् whom; घातयति causes to be slain; हन्ति kills; कम् whom.Commentary The enlightened sage who knows the immutable and indestructible Self through direct cognition or spiritual Anubhava (experience) cannot do the act of slaying. He cannot cause another to slay also.
+2.21 वेद knows; अविनाशिनम् indestructible; नित्यम् eternal; यः who; एनम् this (Self); अजम् unborn; अव्ययम् inexhaustible; कथम् how; सः he (that); पुरुषः man; पार्थ O Partha (son of Pritha); कम् whom; घातयति causes to be slain; हन्ति kills; कम् whom.Commentary The enlightened sage who knows the immutable and indestructible Self through direct cognition or spiritual Anubhava (experience) cannot do the act of slaying. He cannot cause another to slay also.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Whom, O Partha, can that person who knows this (self) to be imperishable, constant, birthless and immutable, slay or cause to be slain, and how?
+
+Therefore the denial of agency in the act of slaying referred to before is established. This is being stated: Whom etc. Whom can that person who knows this constant, i.e., free from any increase, immutable, i.e., free from decay, birthless and imperishable one slay, and how? For there is no means to slay one who is like this. So also whom can he cause to be slain through another, himself being the instigator? That is, none and by no means. This is the meaning. By this it is also said, "Do not accuse Me also of instigating (you to kill)."
 </details>
 
 <details><summary>Telang</summary>
 
 O son of Prithâ! how can that man who knows it thus to be indestructible, everlasting, unborn, and inexhaustible, how and whom can he kill, whom can he cause to be killed?
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(2.21–24)*
+
+Unborn, unchangeable, eternal, and ancient, it is not slain upon the body being perished. That man who knoweth it to be indestructible, unchangeable, without decay, how and whom can he slay or cause to be slain? As a man, casting off robes that are worn out, putteth on others that are new, so the Embodied (soul), casting off bodies that are worn out, entereth other bodies that are new. Weapons cleave it not, fire consumeth it not; the waters do not drench it, nor doth the wind waste it. It is incapable of being cut, burnt, drenched, or dried up. It is unchangeable, all-pervading, stable, firm, and eternal. It is said to be imperceivable, inconceivable and unchangeable.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He that knows This to be indestructible, changeless, without birth, and immutable, how is he, O son of Prithâ, to slay or cause another to slay?
+
+> *Note:* How is he to slay?—referring to Arjuna. To cause another to slay—referring to Krishna's own part.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Who knoweth him indestructible, perpetual,unborn, undiminishing, how can that man slay,O Pârtha, or cause to be slain? (21)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Who knoweth him indestructible, perpetual, unborn, undiminishing, how can that man slay, O Pârtha, or cause to be slain? (21)
+
+**वेद** knows; **अविनाशिनं** indestructible; **नित्यं** perpetual; **यः** who; **एनं** this; **अजं** unborn; **अव्ययम्** undiminishing; **कथं** how; **सः** he (that); **पुरुषः**man; **पार्थ** O Pârtha; **कं** whom; **घातयति** causes to be slain; **हंति** kills; **कम्** whom.
 </details>
 </details>
 
@@ -1201,52 +1708,37 @@ O son of Prithâ! how can that man who knows it thus to be indestructible, everl
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।2.21।। हे पृथानन्दन! जो मनुष्य इस शरीरीको अविनाशी, नित्य, जन्मरहित और
-अव्यय जानता है, वह कैसे किसको मारे और कैसे किसको मरवाये;
+॥2.21॥ हे पृथानन्दन! जो मनुष्य इस शरीरीको अविनाशी, नित्य, जन्मरहित और अव्यय जानता है, वह कैसे किसको मारे और कैसे किसको मरवाये;
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-2.21।।***व्याख्या--*वेदाविनाशिनम् ৷৷. घातयति हन्ति कम्--**इस शरीरीका
-कभी नाश नहीं होता  इसमें कभी कोई परिवर्तन नहीं होता इसका कभी जन्म नहीं
-होता और इसमें कभी किसी तरहकी कोई कमी नहीं आती ऐसा जो ठीक अनुभव कर लेता
-है वह पुरुष कैसे किसको मारे और कैसे किसको मरवाये अर्थात् दूसरोंको मारने
-और मरवानेमें उस पुरुषकी प्रवृत्ति नहीं हो सकती। वह किसी क्रियाका न तो
-कर्ता बन सकता है और न कारयिता बन सकता है।  
-यहाँ भगवान्ने शरीरीको अविनाशी नित्य अज और अव्यय कहकर उसमें छहों
-विकारोंका निषेध किया है जैसे **अविनाशी** कहकर मृत्युरूप विकारका
-**नित्य** कहकर अवस्थान्तर होना और बढ़नारूप विकारका **अज** कहकर जन्म
-होना और जन्मके बाद होनेवाली सत्तारूप विकारका तथा **अव्यय** कहकर
-क्षयरूप विकारका निषेध किया गया है। शरीरीमें किसी भी क्रियासे
-किञ्चिन्मात्र भी कोई विकार नहीं होता।  
-अगर भगवान्को **न हन्यते हन्यमाने शरीरे** और **कं घातयति हन्ति कम्**
-इन पदोंमें शरीरीके कर्ता और कर्म बननेका ही निषेध करना था तो फिर यहाँ
-करनेनकरनेकी बात न कहकर मरनेमारनेकी बात क्यों कही इसका उत्तर है कि
-युद्धका प्रसङ्ग होनेसे यहाँ यह कहना जरूरी है कि शरीरी युद्धमें मारनेवाला
-नहीं बनता क्योंकि इसमें
+2.21॥***व्याख्या--*वेदाविनाशिनम् … घातयति हन्ति कम्--**इस शरीरीका कभी नाश नहीं होता  इसमें कभी कोई परिवर्तन नहीं होता इसका कभी जन्म नहीं होता और इसमें कभी किसी तरहकी कोई कमी नहीं आती ऐसा जो ठीक अनुभव कर लेता है वह पुरुष कैसे किसको मारे और कैसे किसको मरवाये अर्थात् दूसरोंको मारने और मरवानेमें उस पुरुषकी प्रवृत्ति नहीं हो सकती। वह किसी क्रियाका न तो कर्ता बन सकता है और न कारयिता बन सकता है।  
+यहाँ भगवान्ने शरीरीको अविनाशी नित्य अज और अव्यय कहकर उसमें छहों विकारोंका निषेध किया है जैसे **अविनाशी** कहकर मृत्युरूप विकारका **नित्य** कहकर अवस्थान्तर होना और बढ़नारूप विकारका **अज** कहकर जन्म होना और जन्मके बाद होनेवाली सत्तारूप विकारका तथा **अव्यय** कहकर क्षयरूप विकारका निषेध किया गया है। शरीरीमें किसी भी क्रियासे किञ्चिन्मात्र भी कोई विकार नहीं होता।  
+अगर भगवान्को **न हन्यते हन्यमाने शरीरे** और **कं घातयति हन्ति कम्** इन पदोंमें शरीरीके कर्ता और कर्म बननेका ही निषेध करना था तो फिर यहाँ करनेनकरनेकी बात न कहकर मरनेमारनेकी बात क्यों कही इसका उत्तर है कि युद्धका प्रसङ्ग होनेसे यहाँ यह कहना जरूरी है कि शरीरी युद्धमें मारनेवाला नहीं बनता क्योंकि इसमें
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।2.21।। आत्मा की वर्णनात्मक परिभाषा नहीं दी जा सकती परन्तु उसका संकेत
-नित्य अविनाशी आदि शब्दों के द्वारा किया जा सकता है। यहाँ इस श्लोक में
-प्रश्नार्थक वाक्य के द्वारा पूर्व श्लोकों में प्रतिपादित सिद्धान्त की ही
-पुष्टि करते हैं कि जो पुरुष अविनाशी आत्मा को जानता है वह कभी जीवन की
-वास्तविकताओं का सामना करने में शोकाकुल नहीं होता।  
-आत्मा के अव्ययअविनाशी अजन्मा और शाश्वत स्वरूप को जान लेने पर कौन पुरुष
-स्वयं पर कर्तृत्व का आरोप कर लेगा भगवान् कहते हैं कि ऐसा पुरुष न किसी को
-मारता है और न किसी के मरने का कारण बनता है। यहाँ ध्यान देने की बात यह है
-कि इस वाक्य का सम्बन्ध स्वयं भगवान् तथा अर्जुन दोनों से ही है। यदि
-अर्जुन इस तथ्य को स्वयं समझ लेता है तो उसे स्वयं को अजन्मा आत्मा का
-हत्यारा मानने का कोई प्रश्न नहीं रह जाता है।  
-किस प्रकार आत्मा अविनाशी है अगले श्लोक में एक दृष्टांत के द्वारा इसे
-स्पष्ट करते हैं
+॥2.21॥ आत्मा की वर्णनात्मक परिभाषा नहीं दी जा सकती परन्तु उसका संकेत नित्य अविनाशी आदि शब्दों के द्वारा किया जा सकता है। यहाँ इस श्लोक में प्रश्नार्थक वाक्य के द्वारा पूर्व श्लोकों में प्रतिपादित सिद्धान्त की ही पुष्टि करते हैं कि जो पुरुष अविनाशी आत्मा को जानता है वह कभी जीवन की वास्तविकताओं का सामना करने में शोकाकुल नहीं होता।  
+आत्मा के अव्ययअविनाशी अजन्मा और शाश्वत स्वरूप को जान लेने पर कौन पुरुष स्वयं पर कर्तृत्व का आरोप कर लेगा भगवान् कहते हैं कि ऐसा पुरुष न किसी को मारता है और न किसी के मरने का कारण बनता है। यहाँ ध्यान देने की बात यह है कि इस वाक्य का सम्बन्ध स्वयं भगवान् तथा अर्जुन दोनों से ही है। यदि अर्जुन इस तथ्य को स्वयं समझ लेता है तो उसे स्वयं को अजन्मा आत्मा का हत्यारा मानने का कोई प्रश्न नहीं रह जाता है।  
+किस प्रकार आत्मा अविनाशी है अगले श्लोक में एक दृष्टांत के द्वारा इसे स्पष्ट करते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।2.21।। हे पार्थ ! जो पुरुष इस आत्मा को अविनाशी, नित्य और अव्ययस्वरूप
-जानता है, वह कैसे किसको मरवायेगा और कैसे किसको मारेगा;
+॥2.21॥ हे पार्थ ! जो पुरुष इस आत्मा को अविनाशी, नित्य और अव्ययस्वरूप जानता है, वह कैसे किसको मरवायेगा और कैसे किसको मारेगा;
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे पृथापुत्र अर्जुन! जो पुरुष इस आत्माको नाशरहित, नित्य, अजन्मा और अव्यय जानता है, वह पुरुष कैसे किसको मरवाता है और कैसे किसको मारता है?॥२१॥  
+सम्बन्ध—यहाँ यह शंका होती है कि आत्माका जो एक शरीरसे सम्बन्ध छूटकर दूसरे शरीरसे सम्बन्ध होता है, उसमें उसे अत्यन्त कष्ट होता है; अतः उसके लिये शोक करना कैसे अनुचित है? इसपर कहते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥2.21॥ हे पार्थ, जो पुरुष इसे अविनाशी, अमर और जन्महीन, विकारहीन जानता है, वह किसी को कैसे मार सकता है यां खुद भी कैसे मर सकता है ॥
 </details>
 </details>
 

@@ -16,7 +16,7 @@ title = "62 तमेव शरणम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/62_tameva_sharaNam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 तमेव शरणं गच्छ सर्वभावेन भारत।  
 तत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम्॥18.62॥
@@ -39,6 +39,7 @@ title = "62 तमेव शरणम्"
 ॥18.62॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 > स्वतन्त्रे स्व-मायया प्रेरयति, परतन्त्रस् तां कथं निस्तरेत्  
@@ -53,12 +54,10 @@ title = "62 तमेव शरणम्"
 अतो मद्-उक्त-प्रकारेण युद्धादिकं कुर्व् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Such being the case, take refuge with all your heart
-(Sarvabhavena), by every disposition of your body, senses and mind
-(Sarvatmana) in Him - Him, the ruler of all, who has become your charioteer out of compassion for dependents, and who orders you, 'Act thus' and so on. Even if you do not do so now, fighting in battle etc.,
-is inevitable for you who are ignorant and actuated by His Maya, but then you will get ruined. Therefore, fight etc., in the manner which has been explained by Him. Such is the meaning.
+Such being the case, take refuge with all your heart (Sarvabhavena), by every disposition of your body, senses and mind (Sarvatmana) in Him - Him, the ruler of all, who has become your charioteer out of compassion for dependents, and who orders you, 'Act thus' and so on. Even if you do not do so now, fighting in battle etc., is inevitable for you who are ignorant and actuated by His Maya, but then you will get ruined. Therefore, fight etc., in the manner which has been explained by Him. Such is the meaning.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -80,6 +79,7 @@ is inevitable for you who are ignorant and actuated by His Maya, but then you wi
 एवं कुर्वाणस् **तत्प्रसादात् परां शान्तिं** सर्व-कर्म-बन्धोपशमनं **शाश्वतं** च **स्थानं प्राप्स्यसि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Acting in this way, you will attain supreme peace, release from all bondage, and the eternal abode.
@@ -110,11 +110,10 @@ Acting in this way, you will attain supreme peace, release from all bondage, and
 इत्यादिभिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Hundreds of Srutis declare it: 'That supreme place of Visnu which the sages see' (Rg. S., 1.2.6.5); 'They become meritorious and reach this heaven where Devas and Sadhyas dwell' (Tai. A., 3.12); 'Where dwell the ancient sages, the first-born' (Tai.Sam., 4.7.13.1); 'The supreme place above the paradise in the heart of the Supreme Heaven' (Ma. Na., 8.14);
-'He who is in the Supreme Heaven and presides over this' (Rg. S.,
-8.7.17.7); 'Now that light which shines above this Supreme Heaven' (Cha. U., 3.13.7); and 'He reaches the end of the journey, the Highest abode of Visnu' (Ka. U., 3.9).
+Hundreds of Srutis declare it: 'That supreme place of Visnu which the sages see' (Rg. S., 1.2.6.5); 'They become meritorious and reach this heaven where Devas and Sadhyas dwell' (Tai. A., 3.12); 'Where dwell the ancient sages, the first-born' (Tai.Sam., 4.7.13.1); 'The supreme place above the paradise in the heart of the Supreme Heaven' (Ma. Na., 8.14); 'He who is in the Supreme Heaven and presides over this' (Rg. S., 8.7.17.7); 'Now that light which shines above this Supreme Heaven' (Cha. U., 3.13.7); and 'He reaches the end of the journey, the Highest abode of Visnu' (Ka. U., 3.9).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -145,6 +144,51 @@ Hundreds of Srutis declare it: 'That supreme place of Visnu which the sages see'
 <details><summary>Govindacharya</summary>
 
 ‘With all the soul, Bhārata! seek Him as (thy) Refuge. By his Grace shalt thou attain to supreme peace, and eternal state.’
+
+The way to get rid of this māyā is explained:
+
+Such being the case (referring to Stanza 61 ante), with all thy soul (or being), fly for Refuge to Him,—Him the Governor of all,—Him Who governs thee by saying: ‘Do thus etc,’—Him, indeed who out of love for his creatures has condescended even to become thy Charioteer.
+
+Seek Him as Refuge = Follow Him or His directions in every way; i. e., carry out all His injunctions such as prosecuting the (impending) war etc., as, even when thou willest otherwise, thou will find thyself unable to carry out thy mind prompted as thou wilt be,—ignorant as thou art, —by his māyā; and that will lead to thy perishment. Obedience to Him, on the other hand, shall by His grace, procure for thee supreme peace, or cessation of all karma-bonds, and also Eternal State or the Immortal Empyrean.
+
+Śrutis by the hundred declare thus :
+
+‘That is Vishṇu's exalted Empyrean, which Saints ever see’[^gov_18_62_1]
+
+[^gov_18_62_1]: Tait: Sāmh: I-3-6 and IV-2-9: ‘Tad Vishṇoḥ &c.,’
+
+‘Verily do they, become meritorious, reach Heaven, where the Devas Sādhyas dwell.’[^gov_18_62_2]
+
+[^gov_18_62_2]: Tait: Arāṇ: III-12: ‘Teha nakam.’
+
+‘Where the archaic first-born Ṛishis (are).’[^gov_18_62_3]
+
+[^gov_18_62_3]: Tait: Samh: IV-7-13: ‘Yatra ṛishayaḥ.’
+
+‘Which is hidden away beyond the material heaven.’[^gov_18_62_4]
+
+[^gov_18_62_4]: Tait; Nārā: Upº: X-21: Parena nakam &c.,’
+
+‘Who, in the Supreme Heaven, is the Lord of Kosmos’[^gov_18_62_5]
+
+[^gov_18_62_5]: Tait: Brāh: II-8-9: ‘Yoasya &c.,’
+
+‘Now, that Divine Light which shines above this’[^gov_18_62_6]
+
+[^gov_18_62_6]: Chh: Upº: III-13-7: ‘Atha yad ataḥ &.,’
+
+‘He reaches the End of the journey (viz;) Vishṇu's Superb Empyrean’[^gov_18_62_7] etc.
+
+[^gov_18_62_7]: Kaṭh: Upº: I-3-9: ‘So adhavanah &c.,’
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna) Completely Surrender to Me only (Bhagavaan Sri-Krishna, also addressed as Para-Brahma / Sriman-Narayana), in all matters. By My grace, you will find Supreme Peace and will reach the eternal abode.
+
+(we will never return to this material world, when we attain Sri-VaikunTam).
+
+(May we all be fortunate to totally surrender to that Para-Vaasudheva – Bhagavaan Sri-Krishna – Sriman-Narayana and attain that Sri-VaikunTam, which is glorified in many Vedhic texts from SRuthi-s, SmRuthi-s and Upanishath-s: KaTa-Upanishat in 1-3-9: “विज्ञान-सारथिर् यस् तु मनः-प्रग्रहवान् नरः । सो ऽध्वनः पारम् आप्नोति तद् विष्णोः परमं पदम् ॥” and Chandhogya Upanishat in 3-13-7 – “अथ यद् अतः परो दिवो ज्योतिर् दीप्यते विश्वतः पृष्ठेषु सर्वतः पृष्ठेष्व् अनुत्तमेषूत्तमेषु लोकेष्व् इदं वाव तद् यद् इदम् अस्मिन्न् अन्तः पुरुषे ज्योतिः ॥”. And Mahaa-NaaraayaNa-Upanishat in 8-14: “परेण नाकं निहितं गुहायां बिभ्राजते यद् यतयो विशन्ति ॥”, and Yajurveda-Samhitha in 31-16 - “ते ह॒ नाकं॑ महि॒मानः॑ सचन्ते । यत्र॒ पूर्वे॑ सा॒ध्यास् सन्ति॑ दे॒वाः ॥”).
 </details>
 </details>
 
@@ -156,80 +200,83 @@ Hundreds of Srutis declare it: 'That supreme place of Visnu which the sages see'
 <details><summary>शङ्करः</summary>
 
 ॥18.62॥ --,**तम् एव** ईश्वरं **शरणम्** आश्रयं संसारार्तिहरणार्थं **गच्छ** आश्रय **  
-सर्वभावेन** सर्वात्मना हे **भारत।** ततः **तत्-प्रसादात्** ईश्वरानुग्रहात् **परां**  
-प्रकृष्टां **शान्तिम्** उपरतिं **स्थानं** च मम विष्णोः परमं पदं  
-प्राप्स्यसि **शाश्वतं** नित्यम्॥
-</details>
+सर्वभावेन** सर्वात्मना हे **भारत।**
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.62॥ --,**तमेव** ईश्वरं **शरणम्** आश्रयं संसारार्तिहरणार्थं **गच्छ** आश्रय **सर्वभावेन** सर्वात्मना हे **भारत।** ततः **तत्प्रसादात्** ईश्वरानुग्रहात् **परां** प्रकृष्टां **शान्तिम्** उपरतिं **स्थानं** च मम विष्णोः परमं पदं प्राप्स्यसि **शाश्वतं** नित्यम्॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.62 Gaccha saranam, take refuge; tam eva, in Him, the Lord alone;
-sarva-bhavena, with your whole being, for getting rid of your mundane
-sufferings, O scion of the Bharata dynasty. Tat-prasadat, through His
-grace, through God's grace; prapsyasi, you will attain; param, the
-supreme; santim, Peace, the highest Tranillity; and the sasvatam,
-eternal; sthanam, Abode, the supreme State of Mine who am Visnu.
+18.62 Gaccha saranam, take refuge; tam eva, in Him, the Lord alone; sarva-bhavena, with your whole being, for getting rid of your mundane sufferings, O scion of the Bharata dynasty.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.62॥ हे भारत तू सर्वभावसे उस ईश्वरकी ही शरणमें जा अर्थात् संसारके
-समस्त क्लेशोंका नाश करनेके लिये मन; वाणी और शरीरद्वारा सब प्रकारसे उस
-ईश्वरका ही आश्रय ग्रहण कर। फिर उस ईश्वरके अनुग्रहसे परम -- उत्तम
-शान्तिको; अर्थात् उपरतिको और शाश्वत स्थानको अर्थात् मुझ विष्णुके परम
-नित्यधामको प्राप्त करेगा।
+॥18.62॥ हे भारत तू सर्वभावसे उस ईश्वरकी ही शरणमें जा अर्थात् संसारके समस्त क्लेशोंका नाश करनेके लिये मन; वाणी और शरीरद्वारा सब प्रकारसे उस ईश्वरका ही आश्रय ग्रहण कर।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.62॥ ईश्वरः सर्वाणि भूतानि प्रेरयति चेत् प्राप्त-कैवल्यस्यापि
-पुरुष-कारस्यानर्थक्यमित्याशङ्क्याह -- **तम् एवेति।** सर्वात्मना मनो-वृत्त्या
-वाचा कर्मणा चेत्य्-अर्थः।  
-ईश्वरस्यानुग्रहात् तत्त्व-ज्ञानोत्पत्ति-पर्यन्ताद् इति
-शेषः।  
-मुक्तास्तिष्ठन्त्यस्मिन्निति स्थानम्।
+॥18.62॥ ईश्वरः सर्वाणि भूतानि प्रेरयति चेत् प्राप्त-कैवल्यस्यापि पुरुष-कारस्यानर्थक्यमित्याशङ्क्याह -- **तम् एवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+संसारमागिय कष्ट्टत्तै नीक्क अन्द ईस्वरऩैच् चरणम् अडैवाय्। हे पारद! सर्वात्म पावऩैयिऩाल् आच्रयत्तै अडैन्दु अदऩाल् ईस्वर अऩुक्रहत्ताल् विष्णुवागिय ऎऩ्ऩुडैय मेलाऩ स्ताऩत्तै अदावदु सान्दि ऎऩ्गिऩ्ऱ उबरदियै ऎप्पॊऴुदुम् अडैवाय्।
+
+</details>
+
+</details>
+
+ततः **तत्-प्रसादात्** ईश्वरानुग्रहात् **परां**  
+प्रकृष्टां **शान्तिम्** उपरतिं **स्थानं** च मम विष्णोः परमं पदं  
+प्राप्स्यसि **शाश्वतं** नित्यम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tat-prasadat, through His grace, through God's grace; prapsyasi, you will attain; param, the supreme; santim, Peace, the highest Tranillity; and the sasvatam, eternal; sthanam, Abode, the supreme State of Mine who am Visnu.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर उस ईश्वरके अनुग्रहसे परम -- उत्तम शान्तिको; अर्थात् उपरतिको और शाश्वत स्थानको अर्थात् मुझ विष्णुके परम नित्यधामको प्राप्त करेगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्वात्मना मनो-वृत्त्या वाचा कर्मणा चेत्य्-अर्थः। ईश्वरस्यानुग्रहात् तत्त्व-ज्ञानोत्पत्ति-पर्यन्ताद् इति शेषः। मुक्तास्तिष्ठन्त्यस्मिन्निति स्थानम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.62॥ तम् एव ईश्वरं सर्वभावेन सर्वात्मना शरणम् आश्रयं गच्छ श्रयस्व।
-तत्प्रसादात् तद् अनुग्रहात् परां शान्तिमुपरतिं समाधिम् इति यावत्।  
-तथा च
-सूत्रंसमाधि-सिद्धिर् ईश्वर-प्रणिधानात् इति।  
-स्थानं च परं विष्णोः पदं मोक्षं
-शाश्वतं नित्यं प्राप्स्यसि।
+॥18.62॥ तम् एव ईश्वरं सर्वभावेन सर्वात्मना शरणम् आश्रयं गच्छ श्रयस्व। तत्प्रसादात् तद् अनुग्रहात् परां शान्तिमुपरतिं समाधिम् इति यावत्।  
+तथा च सूत्रंसमाधि-सिद्धिर् ईश्वर-प्रणिधानात् इति।  
+स्थानं च परं विष्णोः पदं मोक्षं शाश्वतं नित्यं प्राप्स्यसि।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.62॥ यस्मीदश्वर एव तत् तत्-कर्म-फल-प्रदाता भ्रामयति तस्मात् तम् एव ईश्वरं
-शरणं आश्रयं संसारार्ति हरणार्थं सर्व-भावेन सर्वात्मना मनसा वाचा कर्मणा च
-गच्छ आश्रय।  
-हेभारतेति संबोधयन् उत्तम् अवंशोद्भवस्त्वं योग्यो ऽसीति द्योतयति।
-तत्-प्रसादा-तात्तस्य सभ्यग्-आराधितस्येश्वरस्य प्रसादाद् अनुग्रहात्परां
-प्रकृष्टां शान्तिं अविद्योपशमरुपां सर्वानार्थ-निवृत्ति-स्थानं च
-मुक्तास् तिष्ठन्ति यस्मिन्निति स्थानं मम विष्णोः परम पदं शाश्वतं
-सदैक-रसमवाप्य् अस्यसि।
+॥18.62॥ यस्मीदश्वर एव तत् तत्-कर्म-फल-प्रदाता भ्रामयति तस्मात् तम् एव ईश्वरं शरणं आश्रयं संसारार्ति हरणार्थं सर्व-भावेन सर्वात्मना मनसा वाचा कर्मणा च गच्छ आश्रय।  
+हेभारतेति संबोधयन् उत्तम् अवंशोद्भवस्त्वं योग्यो ऽसीति द्योतयति। तत्-प्रसादा-तात्तस्य सभ्यग्-आराधितस्येश्वरस्य प्रसादाद् अनुग्रहात्परां प्रकृष्टां शान्तिं अविद्योपशमरुपां सर्वानार्थ-निवृत्ति-स्थानं च मुक्तास् तिष्ठन्ति यस्मिन्निति स्थानं मम विष्णोः परम पदं शाश्वतं सदैक-रसमवाप्य् अस्यसि।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.62॥ ईश्वरः सर्व-भूतानि पर-तन्त्राणि प्रेरयति चेत् प्राप्तं
-विधि-प्रतिषेध-शास्त्रस्य सर्वस्य पुरुष-कारस्य चानर्थक्यमित्य् अत्राह --
-तम् एवेति।  
-तम् एवेश्वरं शरणं-नामाश्रयं संसार-समुद्रोत्तरणार्थं गच्छ आश्रय।
-सर्व-भावेन सर्वात्मना मनसा वाचा कर्मणा च।  
-हे भारत;
-तत्-प्रसादात्तस्यैवेश्वरस्यानुग्रहात्  
-तत्त्व-ज्ञानोत्पत्तिपर्यन्तात्परां
-शान्तिं सकार्याविद्यानिवृत्तिं
-स्थानम् अद्वितीयस्व-प्रकाश-परम् आनन्द-रूपेणावस्थानं शाश्वतं नित्यं प्राप्स्यसि।
+॥18.62॥ ईश्वरः सर्व-भूतानि पर-तन्त्राणि प्रेरयति चेत् प्राप्तं विधि-प्रतिषेध-शास्त्रस्य सर्वस्य पुरुष-कारस्य चानर्थक्यमित्य् अत्राह -- तम् एवेति।  
+तम् एवेश्वरं शरणं-नामाश्रयं संसार-समुद्रोत्तरणार्थं गच्छ आश्रय। सर्व-भावेन सर्वात्मना मनसा वाचा कर्मणा च।  
+हे भारत; तत्-प्रसादात्तस्यैवेश्वरस्यानुग्रहात्  
+तत्त्व-ज्ञानोत्पत्तिपर्यन्तात्परां शान्तिं सकार्याविद्यानिवृत्तिं स्थानम् अद्वितीयस्व-प्रकाश-परम् आनन्द-रूपेणावस्थानं शाश्वतं नित्यं प्राप्स्यसि।
 </details>
 
 <details><summary>रामरायः - ६२</summary>
@@ -257,6 +304,8 @@ eternal; sthanam, Abode, the supreme State of Mine who am Visnu.
 <details><summary>Mahadeva Sastri</summary>
 
 Fly unto Him for refuge with all thy being, O Bhârata; by His Grace shalt thou obtain supreme peace (and) the eternal resting place.
+
+Seek thou that Lord as thy sole Refuge with thy whole being for relief from the distress of samsâra. Then, by His Grace, thou shalt obtain supreme peace and attain to My—i. e., Vishnu's—Supreme Eternal Abode.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -281,6 +330,33 @@ Fly unto Him for refuge with all thy being, O Bhârata; by His Grace shalt thou 
 तत्-प्रसादात् परां सर्वोत्कृष्टामविद्या-द्वय तत्-कार्य-लक्षण-संसारशान्तिं नित्यं पारमेश्वरं स्थानं मम विष्णोः परम-पदं पाप्त्स्यसि ।  
 सर्वगीताऽर्थमुपसंहरति—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+अनुदासीने तु नियोगे तादृशदुःखावगमाभिभवेन बलवदनिष्टाननुबन्धित्वबोधजननद्वारा स्वर्गसाधनतावगमादप्युत्कटरोगसंभवेन प्रवृत्त्युपपत्तिः । श्येनफलस्य त्विष्टानुभूतस्योत्कटरागगोचरत्वेन तत्साधने श्येनेऽपि नान्तरीयकदुःखावगमाभिभवेनोत्कटरागसंभवात्प्रवृत्त्युपपत्तेरुचितमेव विधेरौदासीन्यमिति भावः । फलसाधनत्वाभावेनेति । विधित्वाक्यतः फलसाधनत्वानवगमेनेत्यर्थः । व्यावत्र्त्यत्वेनाधर्मत्वमिति । श्येनस्य बलवदनिष्टानुबन्धित्वेनाधर्मस्य चोदनालक्षणत्वेन धर्मत्वापत्त्या तद्व्यावृत्त्यर्थं बलवदनिष्टाननुबन्धित्वविशिष्टसाधनलार्थकमर्थपदोपादानमिति भावः । निषिद्धस्यैवेतीति । द्विविधा हि चोदना प्रवर्तिका निवर्तिका च । तत्र प्रवर्तकचोदनार्थप्रवर्तनागोचरस्य चोदनालक्षणस्य धर्मत्वमेव निवर्तकचोदनार्थनिवर्तनागोचरस्य कलञ्जभक्षणादेश्चोदनालक्षणस्याप्यधर्मत्वमेव तद्व्यावृत्त्यर्थमुक्तार्थकधर्मपदमिति भावः ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अत्यन्तं प्रसिद्धं सुखादिवदेवेति अभ्युपगन्तव्यम् । जिज्ञासाऽनुपपत्तेश्च । अप्रसिद्धं चेद् ज्ञानं ज्ञेयवद् जिज्ञास्येत । यथा ज्ञेयं घटादि लक्षणं ज्ञानेन ज्ञाता व्याप्तुम् इच्छति तथा ज्ञानम् अपि ज्ञानान्तरेण ज्ञाता व्याप्तुम् इच्छेत् । न च एतद् अस्ति । अतः अत्यन्त प्रसिद्धं ज्ञानं ज्ञाता अपि अत एव प्रसिद्ध इति । तस्माद् ज्ञाने यत्नो न कर्तव्यः किन्तु अनात्मबुद्धिनिवृत्तौ एव । तस्माद् ज्ञाननिष्ठा सुसंपाद्या ॥" इत्यलम् ।  
+अवतरणम्—सेयं ज्ञानस्य परा निष्ठा कथं संपाद्या इत्युच्यते चतुर्भिः बुद्ध्या इत्यादिभिः ।  
+व्याख्या—बुद्ध्या अध्यवसायात्मिकया, विशुद्धया मायारहितया, युक्तः सम्पन्नः, धृत्या धैर्येण आत्मानं कार्यकारणसंघातं, नियम्य च नियमनं कृत्वा वशीकृत्य, शब्दादीन् शब्द आदिर्येषां तान् शब्दस्पर्शरूपरसगन्धान्, विषयान्, विषयाख्यान् त्यक्त्वा परित्यज्य सामर्थ्याच्छरीरस्थितिमात्रहेतून् केवलान् अपरित्यज्य ततोऽधिकान् सुखार्थान् शब्दादीन् परित्यज्येत्यर्थः । रागद्वेषौ शरीरस्थितिहेतुत्वेन प्राप्तेष्वपि शब्दादिषु रागद्वेषौ व्युदस्य परित्यज्य ।  
+विविक्तसेवी विविक्तान् देशान् अरण्यनदीपुलिनगिरिगुहादीन् जनसंमर्दरहितान् पवित्रांश्च सेवितुं शीलमस्य सः, लघ्वाशी लघु परिमितं हितं मेध्यं च अशितुं शीलमस्य सः, लध्वशनशीलः, यतवाक्कायमानसः वाक् च कायश्च मानसं च यतानि संयतानि यस्य सः । ऽविविक्तदेशसेवित्वलध्वशनयोर्निद्रादिदोषनिवर्तकत्वेन चित्तप्रसादहेतुत्वाद् ग्रहणम् इति भाष्यम् । निद्रादि इत्यादिशब्दाद् आलस्यप्रमादादयो बुद्धिविक्षेपका विवक्षिता इत्यानन्दगिरिः । नित्यं सर्वदा, ध्यानयोगपरः—ध्यानम् आत्मस्वरूपचिन्तनम्, योगो मनस आत्मविषये एव एकाग्रीकरणम्, तौ परत्वेन कर्तव्यौ यस्य सः । ऽनित्यमिति नित्यग्रहणं मन्त्र जपाद्यन्यकर्तव्याऽभाव प्रदर्शनार्थम्ऽ इति भाष्यम् वैराग्यं विरागभावम्, दृष्टाऽदृष्टेषु विषयेषु वैतृष्ण्यम् समुपाश्रितः सम्यगुपाश्रितो नित्यमेव वैराग्ययुक्त इत्यर्थः ।
+
+मदुक्तं न ग्रहीष्यसि ततस्त्वं विनङ्क्ष्यसि विनाशं गमिष्यसि पुरुषार्थाद् भ्रष्टो भविष्यसि । ऽभीत्याऽपि प्रवर्त्तेतेति मन्वानो विपर्यये दोषमाह ऽअथचेदितिऽ इत्यानन्द गिरिः ।  
+अवतरणम्-इदं च त्वया न मन्तव्यं स्वतन्त्रोऽहं किमर्थं परोक्तं करिष्यामीति । स्वातन्त्र्ये सति भीतेरवकाशो नास्तीति चेति यस्माद् - यदिदि ।  
+व्याख्या-यद् यदि (चेत्) त्वम् अहङ्कारमाश्रित्य स्वतन्त्रोऽहं किमर्थं परोक्तं करिष्यामीति मिथ्याऽभिमानमाश्रित्य न योत्स्ये युद्धं न करिष्यामीति मन्यसे चिन्तयसि निश्चयं करोषि (तर्हि) एष ते तव व्यवसायो निश्चयो मिथ्या मिथ्यैव (सर्वं वाक्यं सावधारणम् इति न्यायान्) (यस्मात्) प्रकृतिः, क्षात्रस्वभावस्त्वां क्षत्रियम् अर्जुनं नियोक्ष्यति बलाद् युद्धे योजयिष्यति ।  
+अवतरणम्-तदेव प्रकृतिपारतन्त्र्यं विवृणोति-स्वभावजेनेति ।  
+व्याख्या-हे कौन्तेय, यत् कर्म मोहाद् अविवेकात् त्वं कर्तुं नेच्छसि तत् कर्म त्वं स्वभावजेन स्वभावः क्षत्रियत्वे हेतुः पूर्वजन्मकर्मसंस्कारस्तस्माज्जातेन शौर्यादिना (ऽशौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाऽप्यपलायनम्ऽ (१८।४३) इत्यादिना) यथोक्तेन स्वेन आत्मीयेन क्षात्रेण कर्मणा निबद्धो निश्चयेन बद्धो यन्त्रितः सन् अवशोऽपि अवश एव परवश एव करिष्यसि ।  
+अवतरणम्-अन्तर्यामीश्वरपारतन्त्र्याच्च त्वया स्वकर्म कर्तव्यमेवेत्याह--ईश्वर इति ।  
+व्याख्या-(यस्माद्) ईश्वरः ईशनशीलो नारायणः सर्वभूतानां सर्वप्राणिनाम् हृद्देशे हृदयदेशे तिष्ठति स्थितिं लभते हे अर्जुन शुक्लान्तरात्मस्वभाव विशुद्धान्तःकरण, ऽअहश्च कृष्णम् अहरर्जुनञ्चऽ (ऋ. सं. ६।
+
+इति भाष्ये विवरणम् । ऽवासुदेवेऽ एव समर्पितसर्वसाध्यसाधन प्रयोजनः इति च (ऽभगवच्छरणैक परायणो भवेदिति च भाष्ये विवरणं कृतम् । अनेन श्लोकेन कर्मयोगनिष्ठा तस्याः परमरहस्यभूतां भक्तियोगाख्यामीश्वरशरणताम् उपसंहृतवान् । अवतरणम्—अनन्तरोक्तरलोकेन कर्मयोगनिष्ठायाः परमरहस्यम् ईश्वरशरणताम् उपसंहृत्य अयेदानीं कर्मयोगनिष्ठाफलं सम्यग्दर्शनं सर्ववेदान्तसारविहितं ज्ञानयोगनिष्ठायाः परमरहस्यम्, ज्ञानयोगनिष्ठाम् उपसंहरता वक्तव्यम् इत्याह-सर्वधर्मान् इति । व्याख्या-अत्र भाष्यम्-""सर्वधर्मान्ऽ सर्वे च ते धर्माश्च सर्वधर्मास्तान् । धर्मशब्देन अत्र अधर्मोऽपि गृह्यते नैष्कर्म्यस्य विवक्षितत्वात् ऽनाविरतो दुश्चरिताद्ऽ (कठो. १। अवतरणम्-अस्मिन् हि गीताशास्त्रे यद्यपि ऽकर्मण्येवाधिकारस्तेऽ ऽकुरु कर्मैवऽ इत्येवमादीनि वाक्यानि कर्मणाम् अवश्यकर्तव्यतां दर्शयन्ति तथापि ऽयज्ज्ञात्वाऽमृतमश्नुतेऽ ऽततो मां तत्त्वतो ज्ञात्वा विशते तदन्तरम्ऽ इत्यादीनि वाक्यानि केवलाज्ज्ञानान्निःश्रेयसप्राप्तिं दर्शयन्ति । तस्माद् आत्मज्ञानस्य तु केवलस्य निःश्रेयसहेतुत्वम् अवधार्यते । कर्मणां विनियोगस्तु ऽयोगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वात्मशुद्धयेऽ इत्युक्तेः, आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते योगारूढस्य तस्यैव शमः कारणमुच्यतेऽ इत्युक्तेः, ऽसंन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः । इत्युक्तेः, ऽविविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेनऽ इति श्रुतेः ऽयज्ञो दानं तपश्चैव पावनानि मनीषिणाम्ऽ इत्युक्तेश्च अन्तःकरणशुद्धिहेतुकज्ञानोत्पत्तौ एव । मोक्षस्तु केवलाद् आत्मज्ञानादेव आविर्भवति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+एवं सति तेनैव ईश्वरेणैव स्वधर्माख्यं युद्धं स्वभावजं कर्म प्रापितं तत् न करिष्यामि इति तव संकल्पः नष्टो भविष्यति इति कृत्वा तमेव ईश्वरमेव प्रसाद्य कृतार्थो भव इत्याशयेनाह । तमेवेति । हे भारत ! हे भरतवंशोद्भव ! त्वं ईश्वराधीनः सन् सर्वभावेन सर्वप्रकारेण तमेव कार्यकारणनियंतारमेव शरणं गच्छ स्वरक्षणाय संनिधिं कुरु । ततः किं स्यात् ? इत्याशंक्य तत्प्रसादात् कृतकृत्यो भवसीत्याशयेनाह । त्वं तत्प्रसादात् तस्य ईश्वरस्य प्रसादः अनुग्रहः तत्प्रसादः तस्मात् तत्प्रसादात् परां सर्वोत्कृष्टां शांतिं संसारोपरतिं प्राप्य शाश्वतं शश्वत् निरंतरं भवं शाश्वतं स्थानं सर्वाधिष्ठानं ब्रह्म प्राप्स्यसि ।
 </details>
 </details>
 
@@ -296,15 +372,70 @@ Fly unto Him for refuge with all thy being, O Bhârata; by His Grace shalt thou 
 
 <details><summary>जयतीर्थः</summary>
 
-॥18.62॥ ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति \[18।61\]तमेव शरणं
-गच्छ तत्प्रसादात् इत्यादिरूपात्परोक्षवचनात्कृष्णस्यानीश्वरत्वं प्रतीयते।
-तन्निराकर्तुमाह -- **परोक्षे**ति।
-निश्चितार्थत्वाभिप्रायेणान्यथासिद्धमिति शेषः।
+॥18.62॥ ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति \[18।61\]तमेव शरणं गच्छ तत्प्रसादात् इत्यादिरूपात्परोक्षवचनात्कृष्णस्यानीश्वरत्वं प्रतीयते। तन्निराकर्तुमाह -- **परोक्षे**ति। निश्चितार्थत्वाभिप्रायेणान्यथासिद्धमिति शेषः।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 To him alone (do thou) resort as thy refuge in every way; through His grace thou shalt attain supreme devotion to Him and the eternal place.
+
+V. Supply the word 'therefore,' which means for the reasons given above, that the Lord is Svatantra and that the Jivas are under His control. Instead of saying 'resort to Me,' 'resort to Him' the statement in the third person is meant to confirm that Sri Krishna is the Supreme Lord. This is a matter of common observation when the speaker refers to himself in the third person. Eternal place: Vaikuntha and other eternal abodes which are essentially the intelligent Prakriti; hence they are eternal. (62.)
+
+A. Having thus imparted to Arjuna instruction, or knowledge of the greatest truth, the most hidden truth, Sri Krishna puts to test the inclination of Arjuna who stood quiet after listening to everything.
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ इत्यादिरूपादिति ॥ आदिपदात् ‘तत्प्रसादात्परां शान्तिम्’ इत्यस्य सङ्ग्रहः । भाष्ये द्रोणं प्रति भीमवचनवदिति ॥ ‘यदि शत्रुं त्वमात्मानं मन्यसे तथाऽस्त्वित्याह । एष ते सदृशं कर्म शत्रो भीमः करिष्यति’ इति द्रोणपर्वणि द्रोणं प्रति भीमवाक्यवदित्यर्थः । निश्चितार्थत्वेति ॥ ‘निश्चितार्थः स तु ज्ञेयो यत्रात्मैव परोक्षतः । उच्यते विष्णुना यद्वत्तद्ब्रह्म’ इत्यादि कथ्यत इत्युक्तेरिति भावः ॥ ६२ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+‘निश्चितार्थः स तु ज्ञेयो यत्रात्मैव परोक्षतः । उच्यते’ इति तात्पर्योदाहृतवचनमनुसन्धायाह– निश्चितार्थत्वाभिप्रायेणेति ॥ ‘द्रोणं प्रति भीमवचनवत्’ इति **भाष्यम्** । तथा हि महाभारते द्रोणपर्वणि शकटचक्रव्यूहप्रवेशकाले आदौ द्रोणेन भीमसेनं प्रत्युक्तम् ।
+
+‘शिष्यत्वादर्जुनो मुक्तस्तत्स्नेहेनैव सात्यकिः ।
+
+कथं त्वां मोचयिष्येऽहं पश्याद्य मम पौरुषम् ॥’ इत्यादि ।
+
+अनन्तरं द्रोणं प्रति भीमसेनेनोक्तम् –
+
+‘द्रोणो भीमेन पितृवन्मानितोऽहर्निशं सदा ।
+
+अद्यारिं मन्यते द्रोणो भीमं तद्वत् करिष्यति ॥
+
+भीम उक्त्वैतावदेव निधाय शिर अग्रतः ।
+
+युक्तान् शरानगणयन् रथं जग्राह सत्वरः ॥’ इति ।
+
+तथा च अरिवत्करणरूपभीमसेनोक्तार्थस्य निश्चितत्वेन द्रोणं प्रति ‘तद्वत्करिष्यति भीमः’ इति परोक्षवचनं निश्चितार्थत्वाभिप्रायेणान्यथासिद्धम्, न स्वभिन्नस्य भीमत्वादिज्ञापकम्, एवं स्वस्मिन्नीश्वरत्वस्य निश्चितत्वात् तदभिप्रायेण ‘ईश्वरः’ इत्यादिपरोक्षवचनम् अन्यथासिद्धं न कृष्णस्यानीश्वरत्वज्ञापकमित्यर्थ इति सम्प्रदायविदः ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+भाष्ये ‘भीमवचनवद् इत्यत्र–
+
+‘यदि त्वं शत्रुमात्मानं मन्यसे तत्तथाऽस्त्विह ।
+
+एष ते सदृशं कर्म शत्रौ भीमः करिष्यति ॥’
+
+इति द्रोणपर्वणि द्रोणं प्रति भीमवचनवदित्यर्थः । ‘भीमवचनवत्’ इत्यनन्तरं शेषमाह– निश्चितेति ॥ ‘निश्चितार्थः स तु ज्ञेयो यत्रात्मैव परोक्षतः । उच्यते....’ इति तात्पर्य-निर्णयोदाहृतवचनान् निश्चितार्थाभिप्रायेण परोक्षवचनम् अन्यथासिद्धमिति न तत् कृष्णस्या-नीश्वरत्वं प्रत्याययितुं शममिति भावः ॥
+
+**गीताक्षरार्थस्तु**- यस्मादेवम् ईश्वर एव स्वतन्त्रः, त्वदादिजीवाश्च तदधीनाः, तस्मान् मिथ्याध्यवसायं परित्यज्य तमेवाश्रय इत्युच्यत– तमेवेति ॥ सर्वभावेन सर्वप्रकारेण तम् ईश्वरमेव शरणं गच्छ । तत्प्रसादात् तस्य ईश्वरस्यानुग्रहात् पराम् उत्तमां शान्तिं बुद्धेर्भगवति निष्ठां प्राप्स्यसि, ततश्च शाश्वतस्थानं वैकुण्ठादि प्राप्स्यसि । ‘ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति’, ‘तमेव शरणं गच्छ तत्प्रसादात् ’ इत्यादिरूपात् परोक्षवचनाद् भगवतः श्रीकृष्णस्य ईश्वरादन्यत्वमिति शङ्का ‘परोक्षवचनं तु द्रोणं प्रति भीमवचनमिव निश्चितार्थत्वाभिप्रायेणा-न्यथासिद्धम्’ इत्यादिनाऽऽकरे एव परिहृता ॥ ६२ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+उत्तरश्लोकसन्दर्भमवतारयति– पुनरिति ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+शाश्वतं स्थानं वैकुण्टादि- 'श्रीरेव लोकरूपेण विष्णोस्तिष्ठिति सर्वदा । अतो हि वैष्णवा लोके नित्यास्ते चेतना अपि ॥ ' इत्याग्नेये । 'न वर्तते यत्र रजस्तमस्तयोः सत्त्वं च' इतद्याद्युक्तम् ॥ ६२-६३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+तमेव ईश्वरं सर्वनियामकं शरणं आश्रयं भवसमुद्रोत्तरणार्थं गच्छ सर्वभावेन मनसा वाचा कर्मणा साधनान्तरमनादृत्येश्वरमेवाश्रयेत्यर्थः। तत्प्रसादात् तस्यैवेश्वरस्या战नुग्रहात् परां शान्तिं बुद्धेस्तदेकनिष्ठताम्, अविद्यानिवृत्तिं च। ततः शाश्वतं उत्पत्तिनाशादिशून्यं स्थानं वैकुण्ठाख्यं लोकं निर्मुक्ताविद्य आविर्भूतपूर्णानन्दस्वस्वरूपः प्राप्स्यसि¹ । सर्वगीतार्थमुपसंहरन्नाह - इतीति॥
 </details>
 </details>
 
@@ -331,20 +462,12 @@ To him alone (do thou) resort as thy refuge in every way; through His grace thou
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.62॥ अतस्तमेव सर्वनियन्तारं सर्वेश्वरं शरण्यं गच्छ सर्वात्मना।
-अन्यथा मत्प्रकृतिप्रेरितेन तु त्वया युद्धकरणमनिवार्यं भविष्यत्येवेति वरं
-मदुक्तकरणम्। मत्प्रसादादेव परां शान्तिं शाश्वतं स्थानं च प्राप्स्यसि।
-अतो भगवदाज्ञातः स्वधर्मकरणं मतं तथा सति न बन्धः स्यात्तदीयस्येति
-निर्णयः।
+॥18.62॥ अतस्तमेव सर्वनियन्तारं सर्वेश्वरं शरण्यं गच्छ सर्वात्मना। अन्यथा मत्प्रकृतिप्रेरितेन तु त्वया युद्धकरणमनिवार्यं भविष्यत्येवेति वरं मदुक्तकरणम्। मत्प्रसादादेव परां शान्तिं शाश्वतं स्थानं च प्राप्स्यसि। अतो भगवदाज्ञातः स्वधर्मकरणं मतं तथा सति न बन्धः स्यात्तदीयस्येति निर्णयः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.62॥ मामज्ञात्वा मदाज्ञां चेन्न करोषि तदा हृदयस्थितेश्वरस्यैव शरणं
-गच्छेत्याह -- तमेवेति। हे भारत सत्कुलोत्पन्नत्वादहङ्काररहित तं
-पूर्वोक्तं हृदयस्थितमेव ईश्वरं सर्वभावेन सङ्कल्पविकल्पान् परित्यज्य
-सर्वात्मना शरणं गच्छ; ततस्तत्प्रसादात् परां शान्तिं शाश्वतं नित्यं
-स्थानं पूर्वश्लोकोक्तमक्षरात्मकं प्राप्स्यसि।
+॥18.62॥ मामज्ञात्वा मदाज्ञां चेन्न करोषि तदा हृदयस्थितेश्वरस्यैव शरणं गच्छेत्याह -- तमेवेति। हे भारत सत्कुलोत्पन्नत्वादहङ्काररहित तं पूर्वोक्तं हृदयस्थितमेव ईश्वरं सर्वभावेन सङ्कल्पविकल्पान् परित्यज्य सर्वात्मना शरणं गच्छ; ततस्तत्प्रसादात् परां शान्तिं शाश्वतं नित्यं स्थानं पूर्वश्लोकोक्तमक्षरात्मकं प्राप्स्यसि।
 </details>
 </details>
 
@@ -354,10 +477,48 @@ To him alone (do thou) resort as thy refuge in every way; through His grace thou
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.62॥**तमिति।** यस्मादेवं सर्वे जीवाः
-परमेश्वरपरतन्त्रास्तस्मादहंकारं परित्यज्य सर्वभावेन सर्वात्मना
-तमीश्वरमेव शरणं गच्छ। ततस्तस्यैव प्रसादात्परमामुपशान्तिं स्थानं च
-पारमेश्वरं शाश्वतं नित्यं प्राप्स्यसि।
+॥18.62॥**तमिति।** यस्मादेवं सर्वे जीवाः परमेश्वरपरतन्त्रास्तस्मादहंकारं परित्यज्य सर्वभावेन सर्वात्मना तमीश्वरमेव शरणं गच्छ। ततस्तस्यैव प्रसादात्परमामुपशान्तिं स्थानं च पारमेश्वरं शाश्वतं नित्यं प्राप्स्यसि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/62_tameva_sharaNam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+एतज्-ज्ञापन-प्रयोजनम् आह तम् एवेति । पराम् अविद्याविद्ययोर् निवृत्तिम् । ततश् च शाश्वतं स्थानं वैकुण्ठम् । इयम् अन्तर्यामि-शरणापत्तिः अन्तर्याम्य्-उपासकानाम् एव । भगवद्-उपासकानां तु भगवच्-छरणापत्तिः । अग्रे वक्ष्यत एवेति केचिद् आहुः । अन्यस् तु यो मद्-इष्ट-देवः श्री-कृष्णः स एव मद्-गुरुर् मां भक्ति-योगम् अनुकूलं हितं चोपदेशम् उपदिशति च । तम् अहं शरणं प्रपद्ये इत्य् अनिशं भावयेति । यद् उक्तम् उद्धवेन -
+
+नैवोपयन्त्य् अपचितिं कवयस् तवेश ब्रह्मयुसापि कृतम् ऋद्ध-मुदः स्मरन्तः ।  
+यो ऽन्तर्-बहिस् तनु-भृताम् अशुभं विधुन्वन् आचार्य-चैत्त्य-वपुषा स्व-गतिं व्यनक्ति ॥ (भ्प् ११.२९.६) इति ॥६२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+तर्हि तम् एवेश्वरं सर्व-भावेन कायादि-व्यापारेण शरणं गच्छ । ततः किम् इति चेत् तत्राह तद् इति । परां शान्तिं निखिल-क्लेश-विश्लेष-लक्षणां । शाश्वतं नित्यं स्थानं च, तद् विष्णोः परमं पदम् इत्य् आदि श्रुति-गीतं तद् धाम प्राप्स्यसि । स चेश्वरो ऽहम् एव त्वत्-सखः सर्वस्य चाहं हृदि सन्निविष्टः इत्य् (गीता १५.१५) आदि मत्-पूर्वोक्तेर् देव-र्ष्य्-आदि-सम्मति-ग्राहिणा त्वयापि परं ब्रह्म परं धाम (गीता १०.१२) इत्य्-आदिना स्वीकृतत्वाच् च । विश्व-रूप-दर्शने प्रत्यक्षितत्वाच् च । तस्मान् मद्-उपदेशे तिष्ठेति ॥६२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/62_tameva_sharaNam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+नन्वेवं चेत्तर्हिं मायायास्तत्प्रयोजकस्य च नित्यत्वात्कस्यापि कदाऽपि संसारनिवृत्तिर्न स्यात्कथं मोक्षाशेति चेत्तत्राह-तमेवेति । सर्वभूतानां भ्रामको मायाया अपि नियन्ता वात्सल्यकारुण्यसौहार्दादिगुणपारवश्येन त्वत्सारथ्यमङ्गीकृत्य त्वद्धितं चिकीर्षुस्त्वत्प्रशासिता, तमेव सर्वभावेन सर्वात्मना शरणं गच्छ, तदुक्तं सर्वं निर्यायिकत्वेन कुरुष्व । हे भारतेति संबोधनेन भरतवंशयेन त्वया सर्वशत्रुनिग्रहेण स्वकीर्तिख्यापनमुचितमिति सूचितम् । तस्मान्मदुक्तप्रकारेण युद्धाख्यं स्वधर्मं कुर्वन् तत्प्रसादात्तस्य ममानुग्रहात् परां शान्तिं निःशेषाऽविद्यानिवृत्तिपूर्वकपरमानन्दरूपां भगवद्भावापत्तिं शाश्वतं प्रकृतिकाऌअकर्मसंबन्धशून्यं नित्यैकरसं स्थानं परमपदविष्णुपदादिशब्दाभिधेयं धाम प्राप्स्यसि ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अतस्त्वमपि तमेव परमात्मानं शरणं गच्छेत्याह । हे भारत अर्जुन तमेव तव हृदये वर्तमानं तव प्रेरकं परमात्मानं सर्वभावेन सर्वात्मना न केवलं बाह्यदृष्ट्या परन्त्वात्मना च शरणं गच्छ ।  
+तत्प्रसादादेव त्वं परां शान्तिं शाश्वतं स्थानं च प्राप्स्यसि ।  
+शान्तेर्नान्या गतिस्तव वर्तत इत्यर्थः ॥
+</details>
 
 </details>
 
@@ -368,8 +529,7 @@ To him alone (do thou) resort as thy refuge in every way; through His grace thou
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.62 Seek refuge in Him alone, O Arjuna, with the whole of your being.
-By His grace, you shall find supreme peace and eternal abode.
+18.62 Seek refuge in Him alone, O Arjuna, with the whole of your being. By His grace, you shall find supreme peace and eternal abode.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -384,8 +544,7 @@ By His grace, you shall find supreme peace and eternal abode.
 
 <details><summary>शङ्करनारायणः</summary>
 
-18.62. To Him alone you must go for refuge with all your thought, O descendant of Bharata ! Through My Grace you will attain the success,
-the eternal abode.
+18.62. To Him alone you must go for refuge with all your thought, O descendant of Bharata ! Through My Grace you will attain the success, the eternal abode.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -395,20 +554,43 @@ the eternal abode.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.62 तम् to Him; एव even; शरणम् गच्छ take refuge; सर्वभावेन with all thy being; भारत O Bharata; तत्प्रसादात् by His grace; पराम् supreme;
-शान्तिम् peace; स्थानम् the abode; प्राप्स्यसि (thou) shalt obtain;
-शाश्वतम् eternal.Commentary Do total and perfect surrender to the Lord.
-Do not keep any secret desires for silent gratification. Desire and egoism are the two chief obstacles that stand in the way of selfsurrender. Kill them ruthlessly.Run to the Lord for shelter with all thy being for freeing thyself from the troubles; afflictions and sorrows of Samsara. Take the Lord as the sole refuge. Then by His grace; thou shalt obtain supreme peace and attain to the supreme; eternal Abode.
+18.62 तम् to Him; एव even; शरणम् गच्छ take refuge; सर्वभावेन with all thy being; भारत O Bharata; तत्प्रसादात् by His grace; पराम् supreme; शान्तिम् peace; स्थानम् the abode; प्राप्स्यसि (thou) shalt obtain; शाश्वतम् eternal.Commentary Do total and perfect surrender to the Lord. Do not keep any secret desires for silent gratification. Desire and egoism are the two chief obstacles that stand in the way of selfsurrender. Kill them ruthlessly.Run to the Lord for shelter with all thy being for freeing thyself from the troubles; afflictions and sorrows of Samsara. Take the Lord as the sole refuge. Then by His grace; thou shalt obtain supreme peace and attain to the supreme; eternal Abode.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Take refuge in Him alone with all your heart, O descendent of Bharata (Arjuna); by His grace you shall attain supreme peace and the eternal abode.
+
+Take refuge etc. Since all individual souls are thus dependent on the Lord, therefore giving up self-conceit, take refuge in Him, the Lord, along with all your heart, with your whole soul. Then it is by His grace that you shall attain supreme peace as also the eternal, everlasting, abode of the Lord.
 </details>
 
 <details><summary>Telang</summary>
 
 With him, O descendant of Bharata! seek shelter in every way; by his favour you will obtain the highest tranquillity, the eternal seat.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(18.62–64)*
+
+Through his grace thou wilt obtain supreme tranquillity, the eternal seat. Thus hath been declared to thee by Me the knowledge that is more mysterious than any (other) matter. Reflecting on it fully, act as thou likest. Once more, listen to my supernal words, the most mysterious of all.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Take refuge in Him with all thy heart, O Bhârata; by His grace shalt thou attain supreme peace (and) the eternal abode.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Flee unto Him for shelter with all thy being, O Bhârata; by His grace thou shalt obtain supreme peace, the everlasting dwelling place.(62)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Flee unto Him for shelter with all thy being, OBhârata; by His grace thou shalt obtain supreme peace, the everlasting dwelling-place.(62)
+
+**तम्** to Him; **एव** even; **शरणं** shelter; **गच्छ** go; **सर्वभावेन सर्वेण भावेन** (with) all, with nature; **भारत** O Bhârata; **तत्प्रसादात् = तस्य प्रसादात्** his, by grace; **परां** highest; **शांति** peace ; **स्थानं** place; **प्राप्स्यसि** (thou) shalt obtain; **शाश्वतम्** everlasting
 </details>
 </details>
 
@@ -419,127 +601,48 @@ With him, O descendant of Bharata! seek shelter in every way; by his favour you 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.62।। हे भरतवंशोद्भव अर्जुन ! तू सर्वभावसे उस ईश्वरकी ही शरणमें चला
-जा। उसकी कृपासे तू परमशान्ति-(संसारसे सर्वथा उपरति-) को और अविनाशी
-परमपदको प्राप्त हो जायगा।
+॥18.62॥ हे भरतवंशोद्भव अर्जुन ! तू सर्वभावसे उस ईश्वरकी ही शरणमें चला जा। उसकी कृपासे तू परमशान्ति-(संसारसे सर्वथा उपरति-) को और अविनाशी परमपदको प्राप्त हो जायगा।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.62।।***व्याख्या --***  \[मनुष्यमें प्रायः यह एक कमजोरी रहती है कि
-जब उसके सामने संतमहापुरुष विद्यमान रहते हैं; तब उसका उनपर श्रद्धाविश्वास
-एवं महत्त्वबुद्धि नहीं होती **(टिप्पणी प₀ 963)** परन्तु जब वे चले जाते
-हैं; तब पीछे वह रोता है; पश्चात्ताप करता है। ऐसे ही भगवान् अर्जुनके रथके
-घोड़े हाँकते हैं और उनकी आज्ञाका पालन करते हैं। वे ही भगवान् जब अर्जुनसे
-कहते हैं कि शरणागत भक्त मेरी कृपासे शाश्वत पदको प्राप्त हो जाता है और तू
-भी मेरेमें चित्तवाला होकर मेरी कृपासे सम्पूर्ण विघ्नोंको तर जायगा; तब
-अर्जुन कुछ बोले ही नहीं। इससे यह सम्भावना भी हो सकती है कि भगवान्के
-वचनोंपर अर्जुनको पूरा विश्वास न हुआ हो। इसी दृष्टिसे भगवान्को यहाँ
-अर्जुनके लिये अन्तर्यामी ईश्वरकी शरणमें जानेकी बात कहनी पड़ी। \]**तमेव
-शरणं गच्छ --** भगवान् कहते हैं कि जो सर्वव्यापक ईश्वर सबके हृदयमें
-विराजमान है और सबका संचालक है; तू उसीकी शरणमें चला जा। तात्पर्य है कि
-सांसारिक उत्पत्तिविनाशशील पदार्थ; वस्तु; व्यक्ति; घटना परिस्थिति आदि
-किसीका किञ्चिन्मात्र भी आश्रय न लेकर केवल अविनाशी परमात्माका ही आश्रय ले
-ले। पूर्वश्लोकमें यह कहा गया कि मनुष्य जबतक शरीररूपी यन्त्रके साथ
-मैंमेरापनका सम्बन्ध रखता है तबतक ईश्वर अपनी मायासे उसको घुमाता रहता है।
-अब यहाँ **एव** पदसे उसका निषेध करते हुए भगवान् अर्जुनसे कहते हैं कि
-शरीररूपी यन्त्रके साथ किञ्चिन्मात्र भी मैंमेरापनका सम्बन्ध न रखकर तू
-केवल उस ईश्वरकी शरणमें चला जा।**सर्वभावेन --** सर्वभावसे शरणमें जानेका
-तात्पर्य यह हुआ कि मनसे उसी परमात्माका चिन्तन हो; शारीरिक क्रियाओंसे
-उसीका पूजन हो; उसीका प्रेमपूर्वक भजन हो और उसके प्रत्येक विधानमें परम
-प्रसन्नता हो। वह विधान चाहे शरीर; इन्द्रियाँ; मन आदिके अनुकूल हो; चाहे
-प्रतिकूल हो; उसे भगवान्का ही किया हुआ मानकर खूब प्रसन्न हो जाय कि अहो
-भगवान्की मेरेपर कितनी कृपा है कि मेरेसे बिना पूछे ही; मेरे मन; बुद्धि
-आदिके विपरीत जानते हुए भी केवल मेरे हितकी भावनासे; मेरा परम कल्याण
-करनेके लिये उन्होंने ऐसा विधान किया है  
+॥18.62॥***व्याख्या --***  \[मनुष्यमें प्रायः यह एक कमजोरी रहती है कि जब उसके सामने संतमहापुरुष विद्यमान रहते हैं; तब उसका उनपर श्रद्धाविश्वास एवं महत्त्वबुद्धि नहीं होती **(टिप्पणी प॰ 963)** परन्तु जब वे चले जाते हैं; तब पीछे वह रोता है; पश्चात्ताप करता है। ऐसे ही भगवान् अर्जुनके रथके घोड़े हाँकते हैं और उनकी आज्ञाका पालन करते हैं। वे ही भगवान् जब अर्जुनसे कहते हैं कि शरणागत भक्त मेरी कृपासे शाश्वत पदको प्राप्त हो जाता है और तू भी मेरेमें चित्तवाला होकर मेरी कृपासे सम्पूर्ण विघ्नोंको तर जायगा; तब अर्जुन कुछ बोले ही नहीं। इससे यह सम्भावना भी हो सकती है कि भगवान्के वचनोंपर अर्जुनको पूरा विश्वास न हुआ हो। इसी दृष्टिसे भगवान्को यहाँ अर्जुनके लिये अन्तर्यामी ईश्वरकी शरणमें जानेकी बात कहनी पड़ी। \]**तमेव शरणं गच्छ --** भगवान् कहते हैं कि जो सर्वव्यापक ईश्वर सबके हृदयमें विराजमान है और सबका संचालक है; तू उसीकी शरणमें चला जा। तात्पर्य है कि सांसारिक उत्पत्तिविनाशशील पदार्थ; वस्तु; व्यक्ति; घटना परिस्थिति आदि किसीका किञ्चिन्मात्र भी आश्रय न लेकर केवल अविनाशी परमात्माका ही आश्रय ले ले। पूर्वश्लोकमें यह कहा गया कि मनुष्य जबतक शरीररूपी यन्त्रके साथ मैंमेरापनका सम्बन्ध रखता है तबतक ईश्वर अपनी मायासे उसको घुमाता रहता है। अब यहाँ **एव** पदसे उसका निषेध करते हुए भगवान् अर्जुनसे कहते हैं कि शरीररूपी यन्त्रके साथ किञ्चिन्मात्र भी मैंमेरापनका सम्बन्ध न रखकर तू केवल उस ईश्वरकी शरणमें चला जा।**सर्वभावेन --** सर्वभावसे शरणमें जानेका तात्पर्य यह हुआ कि मनसे उसी परमात्माका चिन्तन हो; शारीरिक क्रियाओंसे उसीका पूजन हो; उसीका प्रेमपूर्वक भजन हो और उसके प्रत्येक विधानमें परम प्रसन्नता हो। वह विधान चाहे शरीर; इन्द्रियाँ; मन आदिके अनुकूल हो; चाहे प्रतिकूल हो; उसे भगवान्का ही किया हुआ मानकर खूब प्रसन्न हो जाय कि अहो भगवान्की मेरेपर कितनी कृपा है कि मेरेसे बिना पूछे ही; मेरे मन; बुद्धि आदिके विपरीत जानते हुए भी केवल मेरे हितकी भावनासे; मेरा परम कल्याण करनेके लिये उन्होंने ऐसा विधान किया है  
   
-**तत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम् --** भगवान्ने
-पहले यह कह दिया था कि मेरी कृपासे शाश्वत पदकी प्राप्ति हो जाती है (18।
-56) और मेरी कृपासे तू सम्पूर्ण विघ्नोंसे तर जायगा (18। 58)। वही बात यहाँ
-कहते हैं कि उस अन्तर्यामी परमात्माकी कृपासे तू परमशान्ति और शाश्वत
-स्थान(पद)को प्राप्त कर लेगा। गीतामें अविनाशी परमपदको हीपरा शान्ति नामसे
-कहा गया है। परन्तु यहाँ भवगान्नेपरा शान्ति औरशाश्वत स्थान (परमपद) --
-दोनोंका प्रयोग एक साथ किया है। अतः यहाँपरा शान्ति का अर्थ संसारसे सर्वथा
-उपरति औरशाश्वत स्थान का अर्थ परमपद लेना चाहिये। भगवान्ने **तमेव शरणं
-गच्छ** पदोंसे अर्जुनको सर्वव्यापी ईश्वरकी शरणमें जानेके लिये कहा है।
-इससे यह शङ्का हो सकती है कि क्या भगवान् श्रीकृष्ण ईश्वर नहीं हैं क्योंकि
-अगर भगवान् श्रीकृष्ण ईश्वर होते; तो अर्जुनकोउसीकी शरणमें जा -- ऐसा
-(परोक्ष रीतिसे) नहीं कहते।  
+**तत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम् --** भगवान्ने पहले यह कह दिया था कि मेरी कृपासे शाश्वत पदकी प्राप्ति हो जाती है (18।
+56) और मेरी कृपासे तू सम्पूर्ण विघ्नोंसे तर जायगा (18। 58)। वही बात यहाँ कहते हैं कि उस अन्तर्यामी परमात्माकी कृपासे तू परमशान्ति और शाश्वत स्थान(पद)को प्राप्त कर लेगा। गीतामें अविनाशी परमपदको हीपरा शान्ति नामसे कहा गया है। परन्तु यहाँ भवगान्नेपरा शान्ति औरशाश्वत स्थान (परमपद) -- दोनोंका प्रयोग एक साथ किया है। अतः यहाँपरा शान्ति का अर्थ संसारसे सर्वथा उपरति औरशाश्वत स्थान का अर्थ परमपद लेना चाहिये। भगवान्ने **तमेव शरणं गच्छ** पदोंसे अर्जुनको सर्वव्यापी ईश्वरकी शरणमें जानेके लिये कहा है। इससे यह शङ्का हो सकती है कि क्या भगवान् श्रीकृष्ण ईश्वर नहीं हैं क्योंकि अगर भगवान् श्रीकृष्ण ईश्वर होते; तो अर्जुनकोउसीकी शरणमें जा -- ऐसा (परोक्ष रीतिसे) नहीं कहते।  
   
-इसका समाधान यह है कि भगवान्ने सर्वव्यापक ईश्वरकी शरणागतिको तो
-**गुह्याद्गुह्यतरम्** (18। 63) अर्थात् गुह्यसे गुह्यतर कहा है; पर अपनी
-शरणागतिको **सर्वगुह्यतमम्** (18। 64) अर्थात् सबसे गुह्यतम कहा है। इससे
-सर्वव्यापक ईश्वरकी अपेक्षा भगवान् श्रीकृष्ण बड़े ही सिद्ध हुए।  
+इसका समाधान यह है कि भगवान्ने सर्वव्यापक ईश्वरकी शरणागतिको तो **गुह्याद्गुह्यतरम्** (18। 63) अर्थात् गुह्यसे गुह्यतर कहा है; पर अपनी शरणागतिको **सर्वगुह्यतमम्** (18। 64) अर्थात् सबसे गुह्यतम कहा है। इससे सर्वव्यापक ईश्वरकी अपेक्षा भगवान् श्रीकृष्ण बड़े ही सिद्ध हुए।  
   
-भगवान्ने पहले कहा है कि मैं अजन्मा; अविनाशी और सम्पूर्ण प्राणियोंका
-ईश्वर होते हुए भी अपनी प्रकृतिको अधीन करके अपनी योगमायासे प्रकट होता हूँ
-(4। 6) मैं सम्पूर्ण यज्ञों और तपोंका भोक्ता हूँ; सम्पूर्ण लोकोंका महान्
-ईश्वर हूँ और सम्पूर्ण प्राणियोंका सुहृद हूँ -- ऐसा मुझे माननेसे शान्तिकी
-प्राप्ति होती है (5। 29) परन्तु जो मुझे सम्पूर्ण यज्ञोंका भोक्ता और सबका
-मालिक नहीं मानते; उनका पतन होता है (9। 24)। इस प्रकार अन्वयव्यतिरेकसे भी
-भगवान् श्रीकृष्णका ईश्वरत्व सिद्धि हो जाता है।  
+भगवान्ने पहले कहा है कि मैं अजन्मा; अविनाशी और सम्पूर्ण प्राणियोंका ईश्वर होते हुए भी अपनी प्रकृतिको अधीन करके अपनी योगमायासे प्रकट होता हूँ (4। 6) मैं सम्पूर्ण यज्ञों और तपोंका भोक्ता हूँ; सम्पूर्ण लोकोंका महान् ईश्वर हूँ और सम्पूर्ण प्राणियोंका सुहृद हूँ -- ऐसा मुझे माननेसे शान्तिकी प्राप्ति होती है (5। 29) परन्तु जो मुझे सम्पूर्ण यज्ञोंका भोक्ता और सबका मालिक नहीं मानते; उनका पतन होता है (9। 24)। इस प्रकार अन्वयव्यतिरेकसे भी भगवान् श्रीकृष्णका ईश्वरत्व सिद्धि हो जाता है।  
   
-इस अध्यायमें **ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति** (18। 61)
-पदोंसे अन्तर्यामी ईश्वरको सब प्राणियोंके हृदयमें स्थित बताया है और
-पंद्रहवें अध्यायमें **सर्वस्य चाहं हृदि संनिविष्टः** (15। 15) पदोंसे
-अपनेको सबके हृदयमें स्थित बताया है। इसका तात्पर्य यह हुआ कि अन्तर्यामी
-परमात्मा और भगवान् श्रीकृष्ण दो नहीं हैं;,एक ही हैं। जब अन्तर्यामी
-परमात्मा और भगवान् श्रीकृष्ण एक ही हैं; तो फिर भगवान् श्रीकृष्णने
-अर्जुनको **तमेंव शरणं गच्छ** क्यों कहा इसका कारण यह है कि पहले छप्पनवें
-श्लोकमें भगवान्ने अपनी कृपासे शाश्वत अविनाशी पदकी प्राप्ति होनेकी बात
-कही और सत्तावनवेंअट्ठावनवें श्लोकोंमें अर्जुनको अपने परायण होनेकी आज्ञा
-देकरमेरी कृपासे सम्पूर्ण विघ्नोंको तर जायगा -- यह बात कही। परन्तु अर्जुन
-कुछ बोले नहीं अर्थात् उन्होंने कुछ भी स्वीकार नहीं किया। इसपर भगवान्ने
-अर्जुनको धमकाया कि यदि अहंकारके कारण तू मेरी बात नहीं सुनेगा तो तेरा पतन
-हो जायगा। उनसठवें और साठवें श्लोकमें कहा कि मैं युद्ध नहीं करूँगा -- इस
-प्रकार अहंकारका आश्रय लेकर किया हुआ तेरा निश्चय भी नहीं टिकेगा और तुझे
-स्वभावज कर्मोंके परवश होकर युद्ध करना ही पड़ेगा। भगवान्के इतना कहनेपर भी
-अर्जुन कुछ बोले नहीं। अतः अन्तमें भगवान्को यह कहना पड़ा कि यदि तू मेरी
-शरणमें नहीं आना चाहता तो सबके हृदयमें स्थित जो अन्तर्यामी परमात्मा हैं;
-उसीकी शरणमें तू चला जा। वास्तवमें अन्तर्यामी ईश्वर और भगवान् श्रीकृष्ण
-सर्वथा अभिन्न हैं अर्थात् सबके हृदयमें अन्तर्यामीरूपसे विराजमान ईश्वर ही
-भगवान् श्रीकृष्ण हैं और भगवान् श्रीकृष्ण ही सबके हृदयमें अन्तर्यामीरूपसे
-विराजमान ईश्वर हैं।  
+इस अध्यायमें **ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति** (18। 61) पदोंसे अन्तर्यामी ईश्वरको सब प्राणियोंके हृदयमें स्थित बताया है और पंद्रहवें अध्यायमें **सर्वस्य चाहं हृदि संनिविष्टः** (15। 15) पदोंसे अपनेको सबके हृदयमें स्थित बताया है। इसका तात्पर्य यह हुआ कि अन्तर्यामी परमात्मा और भगवान् श्रीकृष्ण दो नहीं हैं;,एक ही हैं। जब अन्तर्यामी परमात्मा और भगवान् श्रीकृष्ण एक ही हैं; तो फिर भगवान् श्रीकृष्णने अर्जुनको **तमेंव शरणं गच्छ** क्यों कहा इसका कारण यह है कि पहले छप्पनवें श्लोकमें भगवान्ने अपनी कृपासे शाश्वत अविनाशी पदकी प्राप्ति होनेकी बात कही और सत्तावनवेंअट्ठावनवें श्लोकोंमें अर्जुनको अपने परायण होनेकी आज्ञा देकरमेरी कृपासे सम्पूर्ण विघ्नोंको तर जायगा -- यह बात कही। परन्तु अर्जुन कुछ बोले नहीं अर्थात् उन्होंने कुछ भी स्वीकार नहीं किया। इसपर भगवान्ने अर्जुनको धमकाया कि यदि अहंकारके कारण तू मेरी बात नहीं सुनेगा तो तेरा पतन हो जायगा। उनसठवें और साठवें श्लोकमें कहा कि मैं युद्ध नहीं करूँगा -- इस प्रकार अहंकारका आश्रय लेकर किया हुआ तेरा निश्चय भी नहीं टिकेगा और तुझे स्वभावज कर्मोंके परवश होकर युद्ध करना ही पड़ेगा। भगवान्के इतना कहनेपर भी अर्जुन कुछ बोले नहीं। अतः अन्तमें भगवान्को यह कहना पड़ा कि यदि तू मेरी शरणमें नहीं आना चाहता तो सबके हृदयमें स्थित जो अन्तर्यामी परमात्मा हैं; उसीकी शरणमें तू चला जा। वास्तवमें अन्तर्यामी ईश्वर और भगवान् श्रीकृष्ण सर्वथा अभिन्न हैं अर्थात् सबके हृदयमें अन्तर्यामीरूपसे विराजमान ईश्वर ही भगवान् श्रीकृष्ण हैं और भगवान् श्रीकृष्ण ही सबके हृदयमें अन्तर्यामीरूपसे विराजमान ईश्वर हैं।  
   
-***सम्बन्ध --***  पूर्वश्लोकमें भगवान्ने अर्जुनसे कहा कि तू उस
-अन्तर्यामी ईश्वरकी शरणमें चला जा। ऐसा कहनेपर भी अर्जुन कुछ नहीं बोले।
-इसलिये भगवान् आगेके श्लोकमें अर्जुनको चेतानेके लिये उन्हें स्वतन्त्रता
-प्रदान करते हैं।
+***सम्बन्ध --***  पूर्वश्लोकमें भगवान्ने अर्जुनसे कहा कि तू उस अन्तर्यामी ईश्वरकी शरणमें चला जा। ऐसा कहनेपर भी अर्जुन कुछ नहीं बोले। इसलिये भगवान् आगेके श्लोकमें अर्जुनको चेतानेके लिये उन्हें स्वतन्त्रता प्रदान करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.62।। ईशावास्योपनिषद् के प्रथम मन्त्र का भावार्थ यह है कि यह
-सम्पूर्ण जगत् ईश्वर से व्याप्त है। इसलिए; नामरूपों के भेद से दृष्टि
-हटाकर अनन्त परमात्मा का आनन्दानुभव करो किसी के धन का लोभ मत करो।
-गीतादर्शन का सारतत्त्व भी यही है। अहंकार का त्याग करके अपने कर्त्तव्य
-करो यह तो मानो गीता का मूल मंत्र ही है। आत्मा और अनात्मा के मिथ्या
-सम्बन्ध से ही कर्तृत्वाभिमानी जीव की उत्पत्ति होती है। यह जीव ही संसार
-के दुखों को भोगता रहता है। अत; इससे अपनी मुक्ति के लिए अहंकार का
-परित्याग करना चाहिए। यहाँ प्रश्न उपस्थित हो सकता है कि अहंकार का त्याग
-कैसे करें इसके उत्तर में ईश्वरार्पण की भावना का वर्णन किया गया है।
-पूर्वश्लोक में ही ईश्वर के स्वरूप को दर्शाया गया है। इसलिए; अब; भगवान्
-श्रीकृष्ण अर्जुन से कहते हैं; तुम उसी हृदयस्थ ईश्वर की शरण में जाओ। शरण
-में जाने का अर्थ है अभिमान एवं फलासक्ति का त्याग करके;
-कर्माध्यक्षकर्मफलदाता ईश्वर का सतत स्मरण करते हुए कर्म करना। इसके
-फलस्वरूप चित्त की शुद्धि प्राप्त होगी; जो आत्मज्ञान में सहायक होगी।
-आत्मज्ञान की दृष्टि से शरण का अर्थ होगा समस्त अनात्म उपाधियों के
-तादात्म्य को त्यागकर आत्मस्वरूप ईश्वर के साथ एकत्व का अनुभव करना। यह
-शरणागति अपने सम्पूर्ण व्यक्तित्व के साथ ही हो सकती है (सर्वभावेन); अधूरे
-हृदय से नहीं। राधा; हनुमान और प्रह्लाद जैसे भक्त इसके उदाहरण हैं। चित्त
-की शुद्धि और आत्मानुभूति ही ईश्वर की कृपा अथवा प्रसाद है। जिस मात्रा
-में; अनात्मा के साथ हमारा तादात्म्य निवृत्त होगा; उसी मात्रा में हमें
-ईश्वर का यह प्रसाद प्राप्त होगा। भारत भरतवंश में जन्म लेने के कारण अर्जुन
-का नाम भारत था। शब्द व्युत्पत्ति के अनुसार इसका अर्थ है वह पुरुष जो भा
-अर्थात् प्रकाश (ज्ञान) में रत है। आध्यात्मिक ज्ञान के प्रकाश में रमने
-वाले ऋषियों के कारण ही यह देश भारत कहा गया है। प्रकरण का उपसंहार करते हुए
-भगवान् कहते हैं
+॥18.62॥ ईशावास्योपनिषद् के प्रथम मन्त्र का भावार्थ यह है कि यह सम्पूर्ण जगत् ईश्वर से व्याप्त है। इसलिए; नामरूपों के भेद से दृष्टि हटाकर अनन्त परमात्मा का आनन्दानुभव करो किसी के धन का लोभ मत करो। गीतादर्शन का सारतत्त्व भी यही है। अहंकार का त्याग करके अपने कर्त्तव्य करो यह तो मानो गीता का मूल मंत्र ही है। आत्मा और अनात्मा के मिथ्या सम्बन्ध से ही कर्तृत्वाभिमानी जीव की उत्पत्ति होती है। यह जीव ही संसार के दुखों को भोगता रहता है। अत; इससे अपनी मुक्ति के लिए अहंकार का परित्याग करना चाहिए। यहाँ प्रश्न उपस्थित हो सकता है कि अहंकार का त्याग कैसे करें इसके उत्तर में ईश्वरार्पण की भावना का वर्णन किया गया है। पूर्वश्लोक में ही ईश्वर के स्वरूप को दर्शाया गया है। इसलिए; अब; भगवान् श्रीकृष्ण अर्जुन से कहते हैं; तुम उसी हृदयस्थ ईश्वर की शरण में जाओ। शरण में जाने का अर्थ है अभिमान एवं फलासक्ति का त्याग करके; कर्माध्यक्षकर्मफलदाता ईश्वर का सतत स्मरण करते हुए कर्म करना। इसके फलस्वरूप चित्त की शुद्धि प्राप्त होगी; जो आत्मज्ञान में सहायक होगी। आत्मज्ञान की दृष्टि से शरण का अर्थ होगा समस्त अनात्म उपाधियों के तादात्म्य को त्यागकर आत्मस्वरूप ईश्वर के साथ एकत्व का अनुभव करना। यह शरणागति अपने सम्पूर्ण व्यक्तित्व के साथ ही हो सकती है (सर्वभावेन); अधूरे हृदय से नहीं। राधा; हनुमान और प्रह्लाद जैसे भक्त इसके उदाहरण हैं। चित्त की शुद्धि और आत्मानुभूति ही ईश्वर की कृपा अथवा प्रसाद है। जिस मात्रा में; अनात्मा के साथ हमारा तादात्म्य निवृत्त होगा; उसी मात्रा में हमें ईश्वर का यह प्रसाद प्राप्त होगा। भारत भरतवंश में जन्म लेने के कारण अर्जुन का नाम भारत था। शब्द व्युत्पत्ति के अनुसार इसका अर्थ है वह पुरुष जो भा अर्थात् प्रकाश (ज्ञान) में रत है। आध्यात्मिक ज्ञान के प्रकाश में रमने वाले ऋषियों के कारण ही यह देश भारत कहा गया है। प्रकरण का उपसंहार करते हुए भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.62।। हे भारत ! तुम सम्पूर्ण भाव से उसी (ईश्वर) की शरण में जाओ। उसके
-प्रसाद से तुम परम शान्ति और शाश्वत स्थान को प्राप्त करोगे।।
+॥18.62॥ हे भारत ! तुम सम्पूर्ण भाव से उसी (ईश्वर) की शरण में जाओ। उसके प्रसाद से तुम परम शान्ति और शाश्वत स्थान को प्राप्त करोगे॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे भारत! तू सब प्रकारसे उस परमेश्वरकी ही शरणमें जा[३]। उस परमात्माकी कृपासे ही तू परम शान्तिको तथा सनातन परम धामको प्राप्त होगा[१]॥  
+सम्बन्ध—इस प्रकार अर्जुनको अन्तर्यामी परमेश्वरकी शरण ग्रहण करनेके लिये आज्ञा देकर अब भगवान् उक्त उपदेशका उपसंहार करते हुए कहते हैं—
+
+[१]:उपर्युक्त प्रकारसे भगवान्की शरण ग्रहण करनेवाले भक्तपर परम दयालु, परम सुहृद्, सर्वशक्तिमान् परमेश्वरकी अपार दयाका स्रोत बहने लगता है—जो उसके समस्त दुःखों और बन्धनोंको सदाके लिये बहा ले जाता है। इस प्रकार भक्तका जो समस्त दुःखोंसे और समस्त बन्धनोंसे छूटकर सदाके लिये परमानन्दसे युक्त हो जाना और सच्चिदानन्दघन पूर्णब्रह्म सनातन परमेश्वरको प्राप्त हो जाना है, यही परमेश्वरकी कृपासे परम शान्तिको और सनातन परम धामको प्राप्त हो जाना है।
+
+[३]:भगवान्के गुण, प्रभाव, तत्त्व और स्वरूपका श्रद्धापूर्वक निश्चय करके भगवान्को ही परम प्राप्य, परम गति, परम आश्रय और सर्वस्व समझना तथा उनको अपना स्वामी, भर्ता, प्रेरक, रक्षक और परम हितैषी समझकर सब प्रकारसे उनपर निर्भर और निर्भय हो जाना एवं सब कुछ भगवान्का समझकर और भगवान्को सर्वव्यापी जानकर समस्त कर्मोंमें ममता, अभिमान, आसक्ति और कामनाका त्याग करके भगवान्के आज्ञानुसार अपने कर्मोंद्वारा समस्त प्राणियोंके हृदयमें स्थित परमेश्वरकी सेवा करना; जो कुछ भी दुःख-सुखके भोग प्राप्त हों, उनको भगवान्का भेजा हुआ पुरस्कार समझकर सदा ही संतुष्ट रहना; भगवान्के किसी भी विधानमें कभी किंचिन्मात्र भी असंतुष्ट न होना; मान, बड़ाई और प्रतिष्ठाका त्याग करके भगवान्के सिवा किसी भी सांसारिक वस्तुमें ममता और आसक्ति न रखना; अतिशय श्रद्धा और अनन्यप्रेमपूर्वक भगवान्के नाम, गुण, प्रभाव, लीला, तत्त्व और स्वरूपका नित्य-निरन्तर श्रवण, चिन्तन और कथन करते रहना—ये सभी भाव तथा क्रियाएँ सब प्रकारसे परमेश्वरकी शरण ग्रहण करनेके अन्तर्गत हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.62॥ उन्हीं की शरण में तुम संपूर्ण भावना से जाओ, हे भारत । उन्हीं की कृपा से तुम्हें परम शान्ति और शाश्वत स्थान प्राप्त होगा ।
 </details>
 </details>
 

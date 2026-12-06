@@ -16,7 +16,7 @@ title = "22 यत्तु"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/22_yattu.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यत्तु कृत्स्नवदेकस्मिन्कार्ये सक्तमहैतुकम्।  
 अतत्त्वार्थवदल्पं च तत्तामसमुदाहृतम्॥18.22॥
@@ -26,6 +26,12 @@ title = "22 यत्तु"
 
 यत्तु कृत्स्नवदेकस्मिन् कार्ये सक्तमहेतुकम्।  
 अतत्त्वार्थवदल्पं च तत्तामसमुदाहृतम्॥18.22॥
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+यत्तु कृत्स्नवदेकस्मिन्कार्ये सक्तमहैतुकम् ।  
+अतत्त्वार्थवदल्पं च तत्तासममुदाहृतम् ॥ २२ ॥
 </details>
 </details>
 
@@ -42,6 +48,7 @@ title = "22 यत्तु"
 अत्यल्प-फलं च प्रेत-भूताद्याराधन-रूप-विषयत्वाद् **अल्पं च; तद्** ज्ञानं **तामसम् उदाहृतम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 But that knowledge which clings to a 'single type of act' as what ought to be done, viz., act in the form of the worship of ghosts or evil spirits yielding very small fruits, as if it yielded all fruits; that work 'not founded on any reason for having attachment,' because it is not a source of all fruits; 'untrue' because it is based on a false view of things such as seeing differentiation in the nature of the Atman; 'insignificant', because the worship of ghosts and evil spirits yields poor results - for such reasons knowledge of this kind is declared to be Tamasika.
@@ -73,6 +80,7 @@ But that knowledge which clings to a 'single type of act' as what ought to be do
 अनुष्ठेयस्य कर्मणो गुणतस् त्रैविध्यम् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 After having thus classified the threefold division of knowledge relating to work according to Gunas in respect of a person who is alified for work, Sri Krsna explains the triple division of the acts that ought to be done, according to Gunas.
@@ -83,6 +91,16 @@ After having thus classified the threefold division of knowledge relating to wor
 <details><summary>Govindacharya</summary>
 
 'But that (Knowledge) is called Tāmasa, which clings to one act as if it were all, without reason, without grasping the reality, and narrow.'
+
+Any one act, such as constitutes the worship of the hordes of Pretas, Bhutās etc., and considering this one act, which by nature carries but small fruit, as if it were all, or as that which would bestow any and every fruit desired.
+
+Without reason (ahetukam) = Blindly thinking that that which is productive of but small result is pregnant with all results.
+
+Without reality (atatvārthavat) = the notion of separateness in substance, quality etc., of ātmā-nature referred to previously (in Stanzas 20, 21).
+
+Narrow (alpam), since it relates to such trivial acts as those of worshipping ghosts etc.
+
+After thus showing the Guṇa-formed threefold character of Knowledge as abiding in one in the capacity of Performer of an act, the Guṇa-formed threefold character of the performed Act itself is now explained:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -274,6 +292,13 @@ compared to saatvika. That was also told as अध्यात्मज्ञा
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+That Knowledge is said to be Thaamasik, which sticks to one single action as if that act alone is everything (as the whole). That kind of Knowledge is not based on any Scriptural reasoning, not true and is very insignificant.
+
+(Thaamasik acts like the worship of ghosts and evil spirits, will only yield very insignificant results; never permanent; will lead to inferior births in the future and can never be helpful in attaining Salvation, even after a long time, undergoing many births).
+</details>
 </details>
 
 </div>
@@ -283,108 +308,89 @@ Sloka
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥18.22॥ --,**यत्** (तु गी0 में) ज्ञानं **कृत्स्नवत्** समस्तवत् सर्व-विषयम् इव **एकस्मिन् कार्ये** देहे  
+॥18.22॥ --,**यत्** (तु गी॰ में) ज्ञानं **कृत्स्नवत्** समस्तवत् सर्व-विषयम् इव **एकस्मिन् कार्ये** देहे  
 बहिर् वा प्रतिमादौ **सक्तम्** एतावानेव आत्मा  
-ईश्वरो वा; न अतः परम् अस्ति इति; यथा नग्न-क्षपणकादीनां शरीरान्तर्-वर्ती देह-परिमाणो जीवः; ईश्वरो वा पाषाण-दार्वादि-मात्रम्; इत्य्-एवम् एकस्मिन् कार्ये सक्तम्; **अहैतुकं** हेतु-वर्जितं निर्युक्तिकम्; **अतत्त्वार्थवत्** अयथा-भूतार्थवत्; यथाभूतः अर्थः तत्त्वार्थः; सः अस्य ज्ञेय-भूतः अस्तीति तत्त्वार्थवत्; न तत्त्वार्थवत् अतत्त्वार्थवत् अहैतुकत्वाद् एव **अल्पं च;** अल्प-विषयत्वात् अल्प-फलत्वाद् वा।  
-**तत् तामसम् उदाहृतम्।** तामसानां हि प्राणिनाम् अविवेकिनाम् ईदृशं ज्ञानं दृश्यते॥  
-अथ इदानीं कर्मणः त्रैविध्यम् उच्यते --,
-</details>
+ईश्वरो वा; न अतः परम् अस्ति इति; यथा नग्न-क्षपणकादीनां शरीरान्तर्-वर्ती देह-परिमाणो जीवः; ईश्वरो वा पाषाण-दार्वादि-मात्रम्; इत्य्-एवम् एकस्मिन् कार्ये सक्तम्; **अहैतुकं** हेतु-वर्जितं निर्युक्तिकम्; **अतत्त्वार्थवत्** अयथा-भूतार्थवत्; यथाभूतः अर्थः तत्त्वार्थः; सः अस्य ज्ञेय-भूतः अस्तीति तत्त्वार्थवत्; न तत्त्वार्थवत् अतत्त्वार्थवत् अहैतुकत्वाद् एव **अल्पं च;** अल्प-विषयत्वात् अल्प-फलत्वाद् वा।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.22॥ --,**यत्** (तु गी0 में) ज्ञानं **कृत्स्नवत्** समस्तवत् सर्वविषयमिव **एकस्मिन् कार्ये** देहे बहिर्वा प्रतिमादौ **सक्तम्** एतावानेव आत्मा ईश्वरो वा; न अतः परम् अस्ति इति; यथा नग्नक्षपणकादीनां शरीरान्तर्वर्ती देहपरिमाणो जीवः; ईश्वरो वा पाषाणदार्वादिमात्रम्; इत्येवम् एकस्मिन् कार्ये सक्तम्; **अहैतुकं** हेतुवर्जितं निर्युक्तिकम्; **अतत्त्वार्थवत्** अयथाभूतार्थवत्; यथाभूतः अर्थः तत्त्वार्थः; सः अस्य ज्ञेयभूतः अस्तीति तत्त्वार्थवत्; न तत्त्वार्थवत् अतत्त्वार्थवत् अहैतुकत्वादेव **अल्पं च;** अल्पविषयत्वात् अल्पफलत्वाद्वा। **तत् तामसम् उदाहृतम्।** तामसानां हि प्राणिनाम् अविवेकिनाम् ईदृशं ज्ञानं दृश्यते॥ अथ इदानीं कर्मणः त्रैविध्यम् उच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.22 But tat, that knowledge; is udahrtam, said to be; tamasam, born of
-tamas; yat, which is; saktam, confined; ekasmin, to one; karye, from, to
-one body or to an external image etc., krtsnavat, as though it were all,
-as though it comprehended everything, thinking, 'The Self, or God, is
-only this much; there is nothing beyond it,'-as the naked Jainas hold
-that the soul conforms to and has the size of the body, or (as others
-hold) that God is merely a stone or wood-, remaining confined thus to
-one form; ahaitukam, which is irrational, bereft of logic;
-a-tattvarthavat, not concerned with truth-tattvartha, truth, means
-some-thing just as it is; that (knowledge) which has this (truth) as its
-object of comprehension is tattvarthavat; that without this is ;
-a-tattvarthavat-; and which, on account of the very fact of its being
-irrational, is alpam, trivial, because it is concerned with trifles or
-is productive of little result. This kind of knowledge is indeed found
-in non-discriminating creatures in whom tamas predominates. Now is being
-stated the threehold division of action:
+18.22 But tat, that knowledge; is udahrtam, said to be; tamasam, born of tamas; yat, which is; saktam, confined; ekasmin, to one; karye, from, to one body or to an external image etc., krtsnavat, as though it were all, as though it comprehended everything, thinking, 'The Self, or God, is only this much; there is nothing beyond it,'-as the naked Jainas hold that the soul conforms to and has the size of the body, or (as others hold) that God is merely a stone or wood-, remaining confined thus to one form; ahaitukam, which is irrational, bereft of logic; a-tattvarthavat, not concerned with truth-tattvartha, truth, means some-thing just as it is; that (knowledge) which has this (truth) as its object of comprehension is tattvarthavat; that without this is ; a-tattvarthavat-; and which, on account of the very fact of its being irrational, is alpam, trivial, because it is concerned with trifles or is productive of little result.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.22॥ जो ज्ञान; किसी एक कार्यमें; शरीरमें या शरीरसे बाहर
-प्रतिमादिमें; सर्ववस्तुविषयक सम्पूर्ण ज्ञानकी भाँति आसक्त है; अर्थात् (
-यह समझता है कि ) यह आत्मा या ईश्वर इतना ही है इससे परे और कुछ भी नहीं
-है; जैसे दिगम्बर जैनियोंका ( माना हुआ ) आत्मा शरीरमें रहनेवाला और शरीरके
-बराबर है और पत्थर या काष्ठ ( की प्रतिमा ) मात्र ही ईश्वर है; इसी प्रकार
-जो ज्ञान किसी एक कार्यमें ही आसक्त है। तता जो हेतुरहित -- युक्तिरहित और
-तत्त्वार्थसे भी रहित है। यथार्थ अर्थका नाम तत्त्वार्थ है; ऐसा तत्त्वार्थ
-जिस ज्ञानका ज्ञेय हो; वह ज्ञान तत्त्वार्थयुक्त होता है और जो
-तत्त्वार्थयुक्त न हो वह अतत्त्वार्थवत् अर्थात् तत्त्वार्थसे रहित होता
-है। एवं जो हेतुरहित होनेके कारण ही अल्प है अथवा अल्पविषयक होनेसे या अल्प
-फलवाला होनेसे अल्प है; वह ज्ञान तामस कहा गया है क्योंकि अविवेकी तामसी
-प्राणियोंमें ही ऐसा ज्ञान देखा जाता है॥
+॥18.22॥ जो ज्ञान; किसी एक कार्यमें; शरीरमें या शरीरसे बाहर प्रतिमादिमें; सर्ववस्तुविषयक सम्पूर्ण ज्ञानकी भाँति आसक्त है; अर्थात् ( यह समझता है कि ) यह आत्मा या ईश्वर इतना ही है इससे परे और कुछ भी नहीं है; जैसे दिगम्बर जैनियोंका ( माना हुआ ) आत्मा शरीरमें रहनेवाला और शरीरके बराबर है और पत्थर या काष्ठ ( की प्रतिमा ) मात्र ही ईश्वर है; इसी प्रकार जो ज्ञान किसी एक कार्यमें ही आसक्त है। तता जो हेतुरहित -- युक्तिरहित और तत्त्वार्थसे भी रहित है। यथार्थ अर्थका नाम तत्त्वार्थ है; ऐसा तत्त्वार्थ जिस ज्ञानका ज्ञेय हो; वह ज्ञान तत्त्वार्थयुक्त होता है और जो तत्त्वार्थयुक्त न हो वह अतत्त्वार्थवत् अर्थात् तत्त्वार्थसे रहित होता है। एवं जो हेतुरहित होनेके कारण ही अल्प है अथवा अल्पविषयक होनेसे या अल्प फलवाला होनेसे अल्प है; वह ज्ञान तामस कहा गया है क्योंकि अविवेकी तामसी प्राणियोंमें ही ऐसा ज्ञान देखा जाता है॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.22॥ सक्तत्वमेव व्यनक्ति -- **एतावानिति।** एकस्मिन्कार्ये ज्ञानस्य
-सक्तत्वमेव दृष्टान्तेन साधयति -- **यथेत्यादिना।** यन्निर्युक्तिकत्वं
-तदेव ज्ञानस्याभासत्वे कारणमित्याह -- **अहैतुकत्वादिति।** स्वरूपतो
-विषयतश्चाभासत्वं फलतो वेत्याह -- **अल्पेमिति।** तामसं
-ज्ञानमुक्तलक्षणमित्यत्रानुभवं प्रमाणयति -- **तामसानां हीति।**
+॥18.22॥ सक्तत्वमेव व्यनक्ति -- **एतावानिति।** एकस्मिन्कार्ये ज्ञानस्य सक्तत्वमेव दृष्टान्तेन साधयति -- **यथेत्यादिना।** यन्निर्युक्तिकत्वं तदेव ज्ञानस्याभासत्वे कारणमित्याह -- **अहैतुकत्वादिति।** स्वरूपतो विषयतश्चाभासत्वं फलतो वेत्याह -- **अल्पेमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पूदविगारङ्गळ् पलवायिरुक्क ऒरे कारियमाऩ तेहत् तिलो अल्लदु वॆळियिल् विक्रहङ्गळिल् इव्वळवुदाऩ् आत्मा अल्लदु ईस्वरऩ् इदऱ्कुमेल् इल्लै ऎऩ्ऱु करुदियदिऩाल् आत्मा परम्(मेलाऩदु अल्ल ऎऩ्ऱु ऎव्वाऱु तिगम्बर जैऩर्गळ् आत्मा सरीरम् ऎन्द अळवु इरुक्किऱदो अन्द अळवु परिणामम् अडैन्द जीवऩ् ईस्वरऩ् ऎऩ्ऱुम् अल्लदु कल्, कट्टै मुदलियैवगळाल् ऎव्वळवु अळवो अव्वळवे आत्मा अल्लदु ईस्वरऩ् ऎऩ्ऱु ऒरे कारियत्तिल् पऱ्ऱु कॊळ्गिऱाऩ्।
+
+इदु युक्तिक्कुप् पॊरुन्दादु। ऎव्वाऱु उळ्ळदो अव्वाऱु अऱिवदु तत्तुवार्त्तमागुम्। अव्वाऱु अल्लाददु अदत्तुवार्त् तमागुम्। अवऩुक्कु अदु अऱियप्पडवेण्डियदु। अदु ञेयमा कुम्, अदुवे तत्तुवार्त्तमागुम्। अन्द तत्तुवार्त्तमिल्ला विडिल् अदु अदत्तुवार्त्तमागुम्। अदऱ्कु हेदु (कारणम्) इल्लाददाल् अदु अल्बमागुम्। एऩ् ऎऩिल् अदु अल्ब विषयमुम्, अल्ब पलऩुम् उडैयदु। आगैयाल् अन्द ञाऩम् तामसम् ऎऩप्पडुम्। तामस कुणमुडैय जीवर्गळागिय अविवेगिगळुक्कु इव्वाऱाऩ ञाऩम् काणप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+**तत् तामसम् उदाहृतम्।** तामसानां हि प्राणिनाम् अविवेकिनाम् ईदृशं ज्ञानं दृश्यते॥   
+अथ इदानीं कर्मणः त्रैविध्यम् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This kind of knowledge is indeed found in non-discriminating creatures in whom tamas predominates. Now is being stated the threehold division of action:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तामसं ज्ञानमुक्तलक्षणमित्यत्रानुभवं प्रमाणयति -- **तामसानां हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इप्पॊऴुदु कर्मत्तिऩुडैय मूऩ्ऱुविद पेदमाऩदु कूऱप् पडुगिऱदु-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.22। यत् तु ज्ञानमेकस्मिन् कार्ये देहे प्रतिमादौ वा
-कृत्स्नवत् परी-पूर्णवद् एतावानेवात्मा  
-ईश्वरो वेति सक्तम् अभिनिवेश-युक्तम्।
-अहैतुकं निरुपपत्तिकम्।  
+॥18.22। यत् तु ज्ञानमेकस्मिन् कार्ये देहे प्रतिमादौ वा कृत्स्नवत् परी-पूर्णवद् एतावानेवात्मा  
+ईश्वरो वेति सक्तम् अभिनिवेश-युक्तम्। अहैतुकं निरुपपत्तिकम्।  
 अतत्त्वार्थवत् परमार्थावलम्बन-शून्यम्।  
-अल्पं
-तुच्छ-विषयत्वाद् अल्प-फलत्वाच् च।  
+अल्पं तुच्छ-विषयत्वाद् अल्प-फलत्वाच् च।  
 यद् एवं-भूतं ज्ञानं तत्तामसमुदाहृतम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥18.22॥ राजसं ज्ञानम् उदाहृत्य तामसं तद् आह -- यत्त्विति।  
-तुशब्दो
-राजसाद्वैलक्षण्यद्योतानार्थः।  
-यत् तु ज्ञानमेकस्मिन् कार्ये देहे बहिर् वा
-प्रतिमादौ कृत्स्त्रवत् समस्तवत् परिपूर्णवत् एतावान् एवात्मा ईश्वरो नातः
-परमस्तीति यथा चार्वाकादीनां शरीरानुर्तिदेहत-परिमाणो जीव ईश्वरो वा
-पाषाण-दार्वादि-मात्र इत्य्-एवम् अभिनिवेश-युक्तं
-यतो ऽहेतुकमुपपत्तिशून्यमहेतुकत्वाद् अतत्त्वादतत्त्वार्थवत्
-यथा-भूतो ऽर्थस्तत्त्वार्थः सो ऽस्य ज्ञेय-भूतो ऽस्तीति तत्त्वार्थवत् न
-तत्त्वार्थवद् अतत्त्वार्थवत्।  
-तत एवाल्पं चाल्पविषयत्वाद् अल्प-फलत्वाद् वा
-तत्तामसानां प्राणिनां अविवेकिनां परिदृश्यमानमीदृशं ज्ञां हेयं
-तत्तामसमुदाहृतम्।
+तुशब्दो राजसाद्वैलक्षण्यद्योतानार्थः।  
+यत् तु ज्ञानमेकस्मिन् कार्ये देहे बहिर् वा प्रतिमादौ कृत्स्त्रवत् समस्तवत् परिपूर्णवत् एतावान् एवात्मा ईश्वरो नातः परमस्तीति यथा चार्वाकादीनां शरीरानुर्तिदेहत-परिमाणो जीव ईश्वरो वा पाषाण-दार्वादि-मात्र इत्य्-एवम् अभिनिवेश-युक्तं यतो ऽहेतुकमुपपत्तिशून्यमहेतुकत्वाद् अतत्त्वादतत्त्वार्थवत् यथा-भूतो ऽर्थस्तत्त्वार्थः सो ऽस्य ज्ञेय-भूतो ऽस्तीति तत्त्वार्थवत् न तत्त्वार्थवद् अतत्त्वार्थवत्।  
+तत एवाल्पं चाल्पविषयत्वाद् अल्प-फलत्वाद् वा तत्तामसानां प्राणिनां अविवेकिनां परिदृश्यमानमीदृशं ज्ञां हेयं तत्तामसमुदाहृतम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.22॥ यत्त्विति।  
-तुशब्दो राजसाद् भिनत्ति बहुषु भूत-कार्येषु विद्यमाने
-एकस्मिन् कार्ये विकारे भूत-देहे प्रतिमादौ वा अहैतुकं
-हेतुर् उपपत्तिस् तद् रहितम् अन्येषां भूत-कार्याणाम् आत्मत्वाभावे कथम् एकस्य
-तादृशस्यात्मत्वमित्य् अनुसंधान-शून्यं कृत्स्नवत् परिपूर्णवत् सक्तं
-एतावान् एवात्मा ईश्वरो वा नातः परमस्तीत्यभिनिवेशेन लग्नं यथा दिगम्बराणां
-सावयवो देह-परिमाण आत्मेति; यथा चार्वाकाणां देह एवात्मेति एवं
-पाषाण-दार्वादि-मात्र ईश्वर इत्येकस्मिन् कार्ये
-सक्तमहेतुकत्वादेवातत्त्वार्थवन्न तत्त्वार्थालम्बनं अल्पंच
-नित्यत्व-विभुत्वाग्रहात् ईदृशं
-नित्य-विभुदेहातिरिक्तात्म तद् व्यतिरिक्तेश्वर-ग्राहितार्किक-ज्ञान-विलक्षणम् अनित्य-परिच्छिन्न-देहाद्य्-आत्माभिमान-रूपं
-चार्वाकादीनां यज्-ज्ञानं तत्तामसमुदाहृतं तामसानां
-प्राकृत-जनानाम् ईदृश-ज्ञान-दर्शिभिः।
+तुशब्दो राजसाद् भिनत्ति बहुषु भूत-कार्येषु विद्यमाने एकस्मिन् कार्ये विकारे भूत-देहे प्रतिमादौ वा अहैतुकं हेतुर् उपपत्तिस् तद् रहितम् अन्येषां भूत-कार्याणाम् आत्मत्वाभावे कथम् एकस्य तादृशस्यात्मत्वमित्य् अनुसंधान-शून्यं कृत्स्नवत् परिपूर्णवत् सक्तं एतावान् एवात्मा ईश्वरो वा नातः परमस्तीत्यभिनिवेशेन लग्नं यथा दिगम्बराणां सावयवो देह-परिमाण आत्मेति; यथा चार्वाकाणां देह एवात्मेति एवं पाषाण-दार्वादि-मात्र ईश्वर इत्येकस्मिन् कार्ये सक्तमहेतुकत्वादेवातत्त्वार्थवन्न तत्त्वार्थालम्बनं अल्पंच नित्यत्व-विभुत्वाग्रहात् ईदृशं नित्य-विभुदेहातिरिक्तात्म तद् व्यतिरिक्तेश्वर-ग्राहितार्किक-ज्ञान-विलक्षणम् अनित्य-परिच्छिन्न-देहाद्य्-आत्माभिमान-रूपं चार्वाकादीनां यज्-ज्ञानं तत्तामसमुदाहृतं तामसानां प्राकृत-जनानाम् ईदृश-ज्ञान-दर्शिभिः।
 </details>
 
 <details><summary>रामरायः - २२</summary>
@@ -476,6 +482,11 @@ stated the threehold division of action:
 <details><summary>Mahadeva Sastri</summary>
 
 But that which clings to one single effect as if it were all, without reason, having no real object, and narrow, that is declared to be Tâmasic.
+
+Tâmasic knowledge is engrossed in one single effect,—such as the body or an external idol—as though it is all-comprehensive, thinking 'this body is the Self' or 'that is God', and that there is nothing higher than that. Jîva (soul), for example, dwelling in the body is regarded by the naked Sramaṇakas[^ms_18_22_1], etc., as being of the size of that body; and the Îsvara is regarded (by some) to be the mere stone or piece of wood[^ms_18_22_2]. This knowledge is not founded on reason and does not perceive things as they are. Because it is not founded on reason, it is narrow, as extending over a limited area, or as producing very small results. This knowledge is said to be Tâmasic, because it is found only in Tâmasic beings possessing no faculty of discrimination.
+
+[^ms_18_22_1]: The Jains. Some MSS. read Kshapaṇakas.
+[^ms_18_22_2]: The material of which the image is made.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -513,6 +524,21 @@ But that which clings to one single effect as if it were all, without reason, ha
 ज्ञानस्य त्रैविध्यम् उक्त्वा कर्मणस्  
 त्रै-विध्यम् आह —नियमिति त्रिभिः ।
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+एकस्मिन्कार्ये देहे प्रतिमादौ वा कृत्स्नवत्परिपूर्णवत्सक्तम् एतावा-नेवात्मा ईश्वरो वा इत्यभिनिवेशयुक्तम्, अहेतुकमुपपत्तिशून्यम्, अत एवातत्त्वार्थवत् परमार्थालम्बनशून्यम्, अत एव चाल्पं तुच्छ-मल्पविषयत्वादल्पफलत्वाच्च, इष्टशं देहाद्यात्माभिमानरूपं चार्वा-कादीनां यज्ज्ञानम्, तत्तामसमुदाहृतम् ।  
+एवमद्वैतात्मज्ञानं सात्त्विकं द्वैतात्मज्ञानं राजसं देहाद्यात्मज्ञानं तु तामसमिति ज्ञानत्रैविध्यमुक्तम् । इदानीं कर्मत्रैविध्यमाह त्रिभिः —
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तामसं ज्ञानमाह । यत्त्विति । हे पार्थ ! यत् ज्ञानं एकस्मिन् कार्ये एकस्यां पार्थिवप्रतिमादौ कृत्स्नवत् कृत्स्नेन संपूर्शेन तुल्यं कृत्स्नवत् । यथा वेदांतिनां ब्रह्मैव एकं परिपूर्णं तथा प्रतिमादिकं परिपूर्णं अस्ति नान्यत्किंचिद्देववतांतरमित्यर्थः । कथंभूतं ज्ञानम् । असक्तं अभिनिवेशयुक्तम् । पुनः कथंभूतम् । अहैतुकं हेतुकं न भवति तत् अहैतुकं युक्तिरहितम् । पुनः कथंभूतम् । अतत्वार्थवत् तत्त्वानां अर्थः तत्त्वार्थः तत्त्वार्थेन तुल्यं तत्त्वार्थवत् तत्त्वार्थवत् न भवति तत् अतत्त्वार्थवत् परमार्थगंधशून्यम् । पुनः कथंभूतम् । अल्पं क्षुद्रविषयनिष्ठं तुच्छम् । पंडितैः इति शेषः । तत् ज्ञानं तामसं तमसः तमोगुणस्य इदं तामसं तमोगुणसंबंधि उदाहृतं उच्चारितम् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+यज्ज्ञानं कृत्स्नवत्सर्वेष्विवैकस्मिन्कार्ये देहे प्रतिमादौ वा सक्तं निविष्टं नातः परमस्तीति। अहेतुकमयुक्तिनिर्मितमतत्त्वार्थवदल्पं चापरमार्थविषयमल्पं चाल्पत्वादल्पविषयत्वादल्पफलं वा तज्ज्ञानं तामसं तमःप्रभवमुदाहृतमुक्तम् । तामसानां हि प्राणिनामविवेकिनामीदृशं ज्ञानं दृश्यते ।
 </details>
 </details>
 
@@ -531,9 +557,35 @@ But that which clings to one single effect as if it were all, without reason, ha
 ॥18.22॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+कृत्स्नपदमखिलजगद्विषयमङ्गीकृत्य अर्तान्तरमुक्तं भवति । एकेत्यनेन एकस्मिन् कार्ये कृत्स्नवत्सक्तमित्युक्ततात्पर्यं भवति । युक्तीत्वनेनाहैतुकमित्यस्य युक्तिराहित्यच्च तथा मन्यत इत्यर्थः । अल्पेत्यनेनाल्पमित्युक्तार्थं भवति । अल्पसम्यग्ज्ञानं इत्यर्थः । भ्रान्तस्याप्यधिष्ठानादि विषयसम्बग्ज्ञानवत्त्वात् । अतत्त्वार्थमित्यनेनातत्त्वार्थवदित्युक्तार्थं भवति । यथावस्थिताकाराद् विपरीताकारमित्यर्थः । तत्त्वार्थज्ञानवर्जनादिति ॥ यथास्थिताकारज्ञानाभावादित्यर्थः । ननु सर्वेषु भूतेषु पृथक्तेवेन यज्ज्ञानमित्येतदेव नानाभावान् पृथग्विधानित्युच्यते । अतः पुनरुक्तिदेष इत्यत आह ॥ पृथक्त्वेनेति ॥ व्याख्यानव्याख्येयभावात् न पुनरुक्तिदेष इति भावः । ननु सर्वेषु भूतेषु पृथक्त्वाज्ञानविषयस्य सात्त्विकत्वेनोक्तत्वात् कथं राजसत्वमत्रोच्यत इत्यत आह ॥ सर्वेति ॥ न केवलं सर्वेषु भूतेषु पृथक्त्वविषयं सात्त्विकज्ञानमुक्तम् । किन्तु तद्गतेश्वरमपृथक्त्वेन सर्वोत्तमत्वेन च विषयीकुर्वत् । तदभावाद्भूतेषु पृथक्त्वविषयत्वेऽप्यस्य राज्ञसत्वं युक्तमिति भावः । अनेन यदीति स्मृतिर्विवृता भवति । ’यत्तु कृत्स्नवदेकस्मिन् कार्ये सक्तं ज्ञानं तदहैतुकं, अतत्त्वार्थवदल्पसज्ज्ञानयुक्तम्’ इति नियतमेवातः तदुक्तौ पुनरुक्तिरित्यत उक्तं विवृण्वन्नाह ॥ एकस्येति ॥ यस्य कस्यचिदेकस्य नास्तीत्यन्तमुक्तार्थःविवरणम् । न पूर्वोक्तस्यैवाहैतुकत्वादिविशेषणानि विधीयन्ते, येन पुनरुक्तिः स्यात् । किन्त्वहैतुकत्वादीनां स्वयमेव तामसानामुक्तविशेषणयोगितया अतितामसत्वज्ञापनाय उक्तविशेषणान्युच्यन्त इति भावः । सदसद्वैलक्षण्याद्यविद्यमानाकारकल्पनायुक्तमित्यर्थः । एवमेषां पदानां सामानाधिकरण्यमङ्गीकृत्यैव पुनरुक्तिं परिहृत्यानेकाधिकरण तयाऽपि तां परिहरति ॥ एकस्मिन्निति ॥ कार्ये सर्वं जगदिति, सक्तमेकस्मिन् कार्ये सर्वं जगदिति चैतानि पदानि योज्यानीति वा न पुनरुक्तिरिति सम्यद्ध्यते । नन्वेवंविधज्ञानस्य क्वाप्यभावात् तस्य तामसत्वकथनं कथंमित्यत आह ॥ मायेति ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 On the other hand, that is declared Támasa knowledge which clings to the one Effect as it does to the Whole, which is destitute of reason, which refers to unreality and is very little.
+
+V. The Effect, Kârya is used to denote the Jiva who being a Samsârin is to become a released soul. For this reason he is called the Effect. Kritsna, the Whole denotes both Brahman and the world. The idea is as follows: The knowledge which clings to or apprehends the self (Jiva) to be the same as the Whole, i.e., Brahman. To put it more plainly. The knowledge which sees that the soul is Brahman just as Brahman regards Himself, i.e., the knowledge which identifies Jiva with Brahman. Similarly the knowledge which regards the Jiva as the whole, i.e., the world, i.e., identifies Jiva with the world. Again the knowledge which regards the one Jiva or Effect as the whole, i.e., the knowledge which makes the whole world the effect of one Jiva's illusion. This knowledge of threefold variety is Tâmasa. It is unsupported by reasoning. Realities are the object of that knowledge. For whatever is presented in cognition is said to be neither existent nor non-existent. It is little; owing to the great preponderance of Nescience and ignorance, the Tâmasa knowledge is spoken of as being little.
+
+Instead of Brahmavat, Kritsnavat is used to denote the world as well. Hereby it is shown that with Brahman who is no Effect, who is perfect in all excellence and hence called the Whole, the Jîva who is effected in respect of his condition and state and is therefore under the control of Brahman cannot be one or identical. How it is asked such knowledge could be other than Tâmasa. To indicate this relation Kârya or the Effect is used to denote Jiva. The adjective 'one' is intended to comprehend the theory of some that hold there is only one Jiva whose ideas or fancies make the world. (22.)
+
+A. The threefold variety of action is given as follows:
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+यत् तु कृत्स्नवदेकस्मिन् कार्ये सक्तमहैतुकम् । अतत्त्वार्थवदल्पं च तत् तामसमुदाहृतम् इत्यत्र अहैतुकं नित्यमुक्तत्वात् संसारहेतुभूता- विद्याकामकर्मादिरहितं परम्ब्रह्म यत् येन कृत्स्नवत् कृत्स्नाः अविद्याकामकर्मादि- सकलदोषाः अस्य वर्तन्त इति कृत्स्नवत्, अतत्त्वार्थवत् मिथ्याभूत- करचरणादिमत्, एकस्मिन् कार्ये जगदारोपाख्ये कार्ये सक्तम् आसक्तम्, अल्पं तुच्छजीवाभिन्नत्वेन अल्पीभूतञ्च पश्यसि, यत् ज्ञानं पश्यतीति वा, तज्ज्ञानं तामसमित्युदाहृतम् ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** यत्त्विति ॥ अत्र कार्यशब्दो जीवपरः । स्वरूपतः शुद्धस्य जीवस्य संसारित्वेन, संसारिणो मुक्तत्वेन, मुक्तियोग्यत्वेन नित्यसंसारित्वेन तमोयोग्यत्वेन चेत्यादिनानाप्रकारेण कर्तुं योग्यत्वात् । कृत्स्नशब्दश्चाकार्यत्वादिनानाप्रकार-गुणपूर्णब्रह्मवचनः, अखिलजगत्परश्च । एकस्मिन् कार्ये जीवे कृत्स्नवद् ब्रह्मणीव सक्तम्, ब्रह्म यथा स्वात्मानं ‘ब्रह्म’ इति विषयीकरोति तथा विषयीकुर्वत्, जीवे ब्रह्माभेदमवगाहमानमिति यावत् । तथा एकस्मिन् कार्ये जीवे कृत्स्नवद् अखिले जगतीव सक्तं जीवं जगदात्मकत्वेन विपयीकुर्वदिति यावत् । तथा एकस्मिन् कार्ये जीवे कृत्स्नवद् अखिले जगतीव सक्तम् एकजीवकल्पितम् अखिलं जगद् इति विषयीकुर्वदिति यावत् । यज् ज्ञानम् इति त्रेधाऽर्थः । औतुकं स्वगोचरेऽर्थे वेदाद्यनुकूलयुक्तिरहितम् अतत्त्वार्थवन् न तत्त्वम् अनारोपितं रूपं यस्य स अतत्त्वः, स चासौ अर्थश्च, तद्वत् । यथा स्थिताकराद् विपरीताकारावगाहि सदसद्वैलक्षण्याद्य-विद्यमानाकारकल्पनायुक्तमिति यावत् । अल्पम् अधिष्ठानादिमात्रविषयकाल्पसम्यग्ज्ञानयुक्तं तद् ज्ञानं तामसम् । अत्र विशेष उत्तरप्रस्थानतोऽवगन्तव्यः ॥ २२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+बहुषु भूतकार्येषु एकस्मिन् कार्ये भूतविकारे देहे अहैतुकं हेतुर्युक्तिः, तद्रहितम्। 'अन्येषां भूतकार्याणामात्मत्वाभावे कथमेकस्य तादृशस्यात्मत्वम् ?' इत्याद्यनुसन्धानशून्यम्। कृत्स्नवत् परिपूर्णवत्। सक्तं एतावानेवात्मा, नातः परमस्तीत्यभिनिवेशनलग्नम्। यथा दिगम्बराणां सावयवो देहपरिमाण आत्मेति। यथा चार्वाकाणां देह एवात्मेति। अहैतुकत्वादेव अतत्त्वार्थवत् न तत्त्वार्थालम्बनम्। अल्पं च नित्यत्वाग्रहात्¹। कर्मत्रैविध्यमाह - नियतमिति त्रिभिः॥
 </details>
 </details>
 
@@ -560,9 +612,7 @@ On the other hand, that is declared Támasa knowledge which clings to the one Ef
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.22॥ यत्त्विति। एकस्मिन्कार्ये कर्त्तव्ये कर्मणि
-प्रेतभूतगणाद्याराधनरूपेऽत्यल्पफले निषप्रयोजनं कृत्स्नफलवत्सक्तं
-तत्तामसम्।
+॥18.22॥ यत्त्विति। एकस्मिन्कार्ये कर्त्तव्ये कर्मणि प्रेतभूतगणाद्याराधनरूपेऽत्यल्पफले निषप्रयोजनं कृत्स्नफलवत्सक्तं तत्तामसम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -585,10 +635,43 @@ On the other hand, that is declared Támasa knowledge which clings to the one Ef
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.22॥ तामसं ज्ञानमाह **-- यत्त्विति।** एकस्मिन्कार्ये देहे प्रतिमादौ
-वा कृत्स्नवत्परिपूर्णवत्सक्तमेतावानेवात्मा ईश्वरो वेत्यभिनिवेशयुक्तम्;
-अहैतुकं निरुपपत्तिकम्; अतत्त्वार्थवत्परमार्थावलम्बनशून्यम्; अतएवाल्पं
-तुच्छम् अल्पविषयत्वादल्पफलत्वाच्च। यदेवंभूतं ज्ञानं तत्तामसमुदाहृतम्।
+॥18.22॥ तामसं ज्ञानमाह **-- यत्त्विति।** एकस्मिन्कार्ये देहे प्रतिमादौ वा कृत्स्नवत्परिपूर्णवत्सक्तमेतावानेवात्मा ईश्वरो वेत्यभिनिवेशयुक्तम्; अहैतुकं निरुपपत्तिकम्; अतत्त्वार्थवत्परमार्थावलम्बनशून्यम्; अतएवाल्पं तुच्छम् अल्पविषयत्वादल्पफलत्वाच्च। यदेवंभूतं ज्ञानं तत्तामसमुदाहृतम्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/22_yattu.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तामसं ज्ञानम् आह यत् तु ज्ञानम् अहैतुकम् औत्पत्तिकम् एव अतएव एकस्मिन् कार्ये लौकिक एव स्नान-भोजन-पान-स्त्री-सम्भोगे तत्-साधने च कर्मणि सक्तम् । न तु वैदिके कर्मणि यज्ञ-दानादौ । अतएवातत्त्वार्थवत् तत्र तत्त्व-रूपो ऽर्थः को ऽपि नास्तीत्य् अर्थः । अल्पं पशूनाम् इव यत् क्षुद्रं तत् तामसं ज्ञानम् । देहाद्य्-अतिरिक्तत्वेन तत्-पदार्थ-ज्ञानं सात्त्विकम् । नानावाद-प्रतिपादकं न्यायादि-शास्त्र-ज्ञानं राजसम् । स्नान-भोजनादि-व्यवहारिक-ज्ञानं तामसम् इति सङ्क्षेपः ॥२२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+तामसं ज्ञानम् आह यत् त्व् इति । यत् तु ज्ञानम् अहैतुकं स्वाभाविकं न तु शास्त्राद् धेतोर् ज्ञानम् । अतएवैकस्मिन् लौकिके स्नानअ-भोजन-योषित-प्रसङ्गादौ कार्ये । न तु वैदिके याग-दानादौ सक्तं कृत्स्नवत् पूर्णं नातो ऽधिकम् अस्तीत्य् अर्थः । अतएवातत्त्वार्थवद् यत्र तत्त्व-रूपो ऽर्थो नास्ति । अल्पं पश्व्-आदि-साधारण्यात् तुच्छं तल् लौकिक-स्नान-भोजनादि-ज्ञानं तामसम् ॥२२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/22_yattu.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तामसं ज्ञानमाह-यत्त्विति । तुशब्दस्तस्मादप्यतिनिकृष्टं द्योतयति । यज्ज्ञानमेकस्मिन्कार्ये एकस्मिन्नान्यस्मिन् । क्षुद्रदेवताप्रेतभूतगणाद्याराधनरूपे कर्मणि अतितुच्छेऽपि कृत्स्नफलवत्सक्तमेतदेव मम सर्वाभीष्टप्रदमिति अहैतुकं हेतुरहितं निर्युक्तिकं यतोऽतत्त्वार्थवत् शास्त्रसिद्धतत्त्वार्थशून्यम्, अत एवाल्पं च अल्पविषयत्वादल्पफलकं तज्ज्ञानं तामसमुदाहृतम् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+यत्तु ज्ञानं कृत्स्नवत् समस्तमप्येकस्मिन्नेव कार्ये सक्तं न त्वन्यं लेशतोऽपि स्पृशति तत्रैव परिसमाप्यते अहेतुकं समीचीनकारणं विनैव यदृच्छया च जायते । अत एवाल्पमेकस्मिन्नेव परिसमाप्तत्वात् । अतत्त्वार्थवत् अतत्त्वार्थविषयकं च तत् ज्ञानं तामसमुदाहृतम् ॥ २२ ॥
+</details>
 
 </details>
 
@@ -609,8 +692,7 @@ On the other hand, that is declared Támasa knowledge which clings to the one Ef
 
 <details><summary>पुरोहितस्वामी</summary>
 
-18.22 But that which clings blindly to one idea as if it were all,
-without logic, truth or insight, that has its origin in Darkness.
+18.22 But that which clings blindly to one idea as if it were all, without logic, truth or insight, that has its origin in Darkness.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -625,20 +707,43 @@ without logic, truth or insight, that has its origin in Darkness.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.22 यत् which; तु but; कृत्स्नवत् as if it were the whole; एकस्मिन्
-one single; कार्ये to effect; सक्तम् attached; अहैतुकम् without reason;
-अतत्त्वार्थवत् without foundation in Truth; अल्पम् trivial; च and; तत्
-that;,तामसम् Tamasic (dark); उदाहृतम् is declared.Commentary The knowledge which regards that each and every object or being exists by itself and is perfect by itself; is Tamasic.One single effect Such as the body; thinking it to be the Self; or an idol; taking it for God; and thinking that there is nothing higher than that.The naked Jains consider that the soul which dwells in the body is of the same size as that of the body. Some regard that Isvara is a mere piece of stone or wood. Such knowledge is really not based on reason. It does not see things in their true light. It is narrow (Alpam) as it is not founded on reason. It produces very small results too. It extends over a limited area and is not allcomprehensive. This knowledge is said to be Tamasic; as it is found in Tamasic persons who are devoid of the power of discrimination.
+18.22 यत् which; तु but; कृत्स्नवत् as if it were the whole; एकस्मिन् one single; कार्ये to effect; सक्तम् attached; अहैतुकम् without reason; अतत्त्वार्थवत् without foundation in Truth; अल्पम् trivial; च and; तत् that;,तामसम् Tamasic (dark); उदाहृतम् is declared.Commentary The knowledge which regards that each and every object or being exists by itself and is perfect by itself; is Tamasic.One single effect Such as the body; thinking it to be the Self; or an idol; taking it for God; and thinking that there is nothing higher than that.The naked Jains consider that the soul which dwells in the body is of the same size as that of the body. Some regard that Isvara is a mere piece of stone or wood. Such knowledge is really not based on reason. It does not see things in their true light. It is narrow (Alpam) as it is not founded on reason. It produces very small results too. It extends over a limited area and is not allcomprehensive. This knowledge is said to be Tamasic; as it is found in Tamasic persons who are devoid of the power of discrimination.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Whilst that knowledge which is confined to a single product as if it were the whole, which is irrational, not founded upon truth, and trivial, is declared to be Tāmasika.
+
+Tāmasika knowledge is being stated: Whilst etc. Knowledge which is attached to a single product, the body or an image, for instance, as if it were the whole, the all, believing that this much is the Self or the Lord, which is irrational, not based on reason, not founded upon truth, without any support in reality, and therefore petty, trivial, because it concerns very limited things and produces meagre results—knowledge that is of this kind is declared to be Tāmasika.
 </details>
 
 <details><summary>Telang</summary>
 
 And that is described as dark, which clings to one created (thing) only as everything, which is devoid of reason, devoid of real principle, and insignificant.
+</details>
+
+<details><summary>Ganguli</summary>
+
+But that which is attached to (each) single object as if it were the whole, which is without reason, without truth, and mean, that knowledge hath been said to be of the quality of darkness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whilst that which is confined to one single effect as if it were the whole, without reason, without foundation in truth, and trivial,—that is declared to be Tâmasika.
+
+> *Note:* One single effect: such as the body,—thinking it to be the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+While that which clingeth to each one thing as if it were the whole, without reason, without grasping the reality, narrow, that is declared to be dark.(22)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+While that which clingeth to each one thing as if it were the whole, without reason, without grasping the reality, narrow, that is declared to be dark. (22)
+
+**यत्** which; **तु** indeed;**कृत्स्नवत्** like the whole;**एकस्मिन्** in one; **कार्ये** in action; **सक्तं** attached;**अहैतुकं** without cause; **अतत्त्वार्थवत्** without essential significance; **अल्पं** small; **च** and; **तत्** that; **तामसं** tâmasic; **उदाहृतम्** is called.
 </details>
 </details>
 
@@ -649,69 +754,36 @@ And that is described as dark, which clings to one created (thing) only as every
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.22।। किंतु जो (ज्ञान) एक कार्यरूप शरीरमें ही सम्पूर्णके तरह आसक्त है
-तथा जो युक्तिरहित, वास्तविक ज्ञानसे रहित और तुच्छ है, वह तामस कहा गया
-है।
+॥18.22॥ किंतु जो (ज्ञान) एक कार्यरूप शरीरमें ही सम्पूर्णके तरह आसक्त है तथा जो युक्तिरहित, वास्तविक ज्ञानसे रहित और तुच्छ है, वह तामस कहा गया है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.22।।***व्याख्या --***  **यत्तु** **(टिप्पणी प₀ 904.2)**
-**कृत्स्नवदेकस्मिन्कार्ये सक्तम् --** तामस मनुष्य एक ही शरीरमें
-सम्पूर्णकी तरह आसक्त रहता है अर्थात् उत्पन्न और नष्ट होनेवाले इस
-पाञ्चभौतिक शरीरको ही अपना स्वरूप मानता है। वह मानता है कि मैं ही छोटा
-बच्चा था; मैं ही जवान हूँ और मैं ही बूढ़ा हो जाऊँगा मैं भोगी; बलवान् और
-सुखी हूँ मैं धनी और बड़े कुटुम्बवाला हूँ मेरे समान दूसरा कौन है इत्यादि।
-ऐसी मान्यता मूढ़ताके कारण ही होती है -- **इत्यज्ञानविमोहिताः** (16।
-15)।**अहैतुकम् --** तामस मनुष्यकी मान्यता युक्ति और शास्त्रप्रमाणसे
-विरुद्ध होती है। यह शरीर हरदम बदल रहा है; शरीरादि वस्तुमात्र अभावमें
-परिवर्तित हो रही है; दृश्यमात्र अदृश्य हो रहा है और इनमें तू सदा
-ज्योंकात्यों रहता है अतः यह शरीर और तू एक कैसे हो सकते हैं -- इस
-प्रकारकी युक्तियोंको वह स्वीकार नहीं करता।**अतत्त्वार्थवदल्पं च --** यह
-शरीर और मैं दोनों अलगअलग हैं -- इस वास्तविक ज्ञान(विवेक) से वह रहित है।
-उसकी समझ अत्यन्त तुच्छ है अर्थात् तुच्छताकी प्राप्ति करानेवाली है।
-इसलिये इसको ज्ञान कहनेमें भगवान्को संकोच हुआ है। कारण कि तामस पुरुषमें
-मूढ़ताकी प्रधानता होती है। मूढ़ता और ज्ञानका आपसमें विरोध है. अतः
-भगवान्ने ज्ञान पद न देकर **यत्** और **तत्** पदसे ही काम चलाया
-है।**तत्तामसमुदाहृतम् --** युक्तिरहित; अल्प और अत्यन्त तुच्छ समझको ही
-महत्त्व देना तामस कहा गया है। जब तामस समझ ज्ञान है ही नहीं और भगवान्को भी
-इसको ज्ञान कहनेमें संकोच हुआ है; तो फिर इसका वर्णन ही क्यों किया गया
-कारण कि भगवान्ने उन्नीसवें श्लोकमें ज्ञानके त्रिविध भेद कहनेका उपक्रम
-किया है; इसलिये सात्त्विक और राजसज्ञानका वर्णन करनेके बाद तामस समझको भी
-कहनेकी आवश्यकता थी।  
+॥18.22॥***व्याख्या --***  **यत्तु** **(टिप्पणी प॰ 904.2)** **कृत्स्नवदेकस्मिन्कार्ये सक्तम् --** तामस मनुष्य एक ही शरीरमें सम्पूर्णकी तरह आसक्त रहता है अर्थात् उत्पन्न और नष्ट होनेवाले इस पाञ्चभौतिक शरीरको ही अपना स्वरूप मानता है। वह मानता है कि मैं ही छोटा बच्चा था; मैं ही जवान हूँ और मैं ही बूढ़ा हो जाऊँगा मैं भोगी; बलवान् और सुखी हूँ मैं धनी और बड़े कुटुम्बवाला हूँ मेरे समान दूसरा कौन है इत्यादि। ऐसी मान्यता मूढ़ताके कारण ही होती है -- **इत्यज्ञानविमोहिताः** (16। 15)।**अहैतुकम् --** तामस मनुष्यकी मान्यता युक्ति और शास्त्रप्रमाणसे विरुद्ध होती है। यह शरीर हरदम बदल रहा है; शरीरादि वस्तुमात्र अभावमें परिवर्तित हो रही है; दृश्यमात्र अदृश्य हो रहा है और इनमें तू सदा ज्योंकात्यों रहता है अतः यह शरीर और तू एक कैसे हो सकते हैं -- इस प्रकारकी युक्तियोंको वह स्वीकार नहीं करता।**अतत्त्वार्थवदल्पं च --** यह शरीर और मैं दोनों अलगअलग हैं -- इस वास्तविक ज्ञान(विवेक) से वह रहित है। उसकी समझ अत्यन्त तुच्छ है अर्थात् तुच्छताकी प्राप्ति करानेवाली है। इसलिये इसको ज्ञान कहनेमें भगवान्को संकोच हुआ है। कारण कि तामस पुरुषमें मूढ़ताकी प्रधानता होती है। मूढ़ता और ज्ञानका आपसमें विरोध है. अतः भगवान्ने ज्ञान पद न देकर **यत्** और **तत्** पदसे ही काम चलाया है।**तत्तामसमुदाहृतम् --** युक्तिरहित; अल्प और अत्यन्त तुच्छ समझको ही महत्त्व देना तामस कहा गया है। जब तामस समझ ज्ञान है ही नहीं और भगवान्को भी इसको ज्ञान कहनेमें संकोच हुआ है; तो फिर इसका वर्णन ही क्यों किया गया कारण कि भगवान्ने उन्नीसवें श्लोकमें ज्ञानके त्रिविध भेद कहनेका उपक्रम किया है; इसलिये सात्त्विक और राजसज्ञानका वर्णन करनेके बाद तामस समझको भी कहनेकी आवश्यकता थी।  
   
 ***सम्बन्ध --***  अब भगवान् सात्त्विक कर्मका वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.22।। तमोगुण के आधिक्य से अभिभूत बुद्धि किसी एक परिच्छिन्न कार्य में
-इस प्रकार आसक्त होती है मानो वह कार्य ही सम्पूर्ण सत्य हो। वह कभी कारण
-का विचार ही नहीं करती। तामसिक लोगों का यह ज्ञान अत्यन्त निम्नस्तरीय है।
-प्राय ऐसे लोग कट्टरवादी तथा अपने धर्म; भक्ति; जीवन के दृष्टिकोण और
-मूल्यों के विषय में अत्यन्त हठवादी होते हैं। वे जगत् का तथा अन्य घटनाओं
-के कारण का कभी अन्वेषण नहीं करते हैं। श्री शंकराचार्य कहते हैं कि इनका
-ज्ञान निर्युक्तिक होता है अर्थात् किसी प्रामाणिक युक्ति पर आश्रित नहीं
-होता। ऐसी भ्रमित कट्टरवादी और पूर्वाग्रहों से युक्त बुद्धि के द्वारा
-अवलोकन करते हुए तामसी लोग जगत् को कभी यथार्थ रूप में नहीं देख पाते। इतना
-ही नहीं; वरन् वे अपनी कल्पनाओं को जगत् पर थोपकर उसे सर्वथा विपरीत रूप
-में भी देखते हैं। वास्तव में; तमोगुणी लोग जगत् को मात्र अपने भोग का विषय
-ही मानते हैं। वे विश्व के अधिष्ठान परमात्मा की सर्वथा उपेक्षा करते हैं।
-मान और दम्भ के कारण उनका ज्ञान संकुचित होता है। सारांशत; द्वैतप्रपंच को
-देखते हुए उसके अद्वैत स्वरूप को पहचानना सात्त्विक ज्ञान है नामरूपमय
-सृष्टि के भेदों को ही देखना और उन्हें सत्य मानना राजस ज्ञान है और अपूर्ण
-को ही पूर्ण मानना तामस ज्ञान है। हमें इसका विस्मरण नहीं होना चाहिए कि
-पूर्वोक्त तथा आगे भी कथनीय त्रिविध वर्गीकरण का प्रयोजन अन्य लोगों के
-विश्लेषण के लिए न होकर; आत्मनिरीक्षण के लिए हैं। साधक को समयसमय पर स्वयं
-का मूल्यांकन करते रहना चाहिए। अब; कर्म की त्रिविधता का वर्णन करते हैं
+॥18.22॥ तमोगुण के आधिक्य से अभिभूत बुद्धि किसी एक परिच्छिन्न कार्य में इस प्रकार आसक्त होती है मानो वह कार्य ही सम्पूर्ण सत्य हो। वह कभी कारण का विचार ही नहीं करती। तामसिक लोगों का यह ज्ञान अत्यन्त निम्नस्तरीय है। प्राय ऐसे लोग कट्टरवादी तथा अपने धर्म; भक्ति; जीवन के दृष्टिकोण और मूल्यों के विषय में अत्यन्त हठवादी होते हैं। वे जगत् का तथा अन्य घटनाओं के कारण का कभी अन्वेषण नहीं करते हैं। श्री शंकराचार्य कहते हैं कि इनका ज्ञान निर्युक्तिक होता है अर्थात् किसी प्रामाणिक युक्ति पर आश्रित नहीं होता। ऐसी भ्रमित कट्टरवादी और पूर्वाग्रहों से युक्त बुद्धि के द्वारा अवलोकन करते हुए तामसी लोग जगत् को कभी यथार्थ रूप में नहीं देख पाते। इतना ही नहीं; वरन् वे अपनी कल्पनाओं को जगत् पर थोपकर उसे सर्वथा विपरीत रूप में भी देखते हैं। वास्तव में; तमोगुणी लोग जगत् को मात्र अपने भोग का विषय ही मानते हैं। वे विश्व के अधिष्ठान परमात्मा की सर्वथा उपेक्षा करते हैं। मान और दम्भ के कारण उनका ज्ञान संकुचित होता है। सारांशत; द्वैतप्रपंच को देखते हुए उसके अद्वैत स्वरूप को पहचानना सात्त्विक ज्ञान है नामरूपमय सृष्टि के भेदों को ही देखना और उन्हें सत्य मानना राजस ज्ञान है और अपूर्ण को ही पूर्ण मानना तामस ज्ञान है। हमें इसका विस्मरण नहीं होना चाहिए कि पूर्वोक्त तथा आगे भी कथनीय त्रिविध वर्गीकरण का प्रयोजन अन्य लोगों के विश्लेषण के लिए न होकर; आत्मनिरीक्षण के लिए हैं। साधक को समयसमय पर स्वयं का मूल्यांकन करते रहना चाहिए। अब; कर्म की त्रिविधता का वर्णन करते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.22।। और जिस ज्ञान के द्वारा मनुष्य एक कार्य (शरीर) में ही आसक्त हो
-जाता है, मानो वह (कार्य ही) पूर्ण वस्तु हो तथा जो (ज्ञान) हेतुरहित
-(अयुक्तिक), तत्त्वार्थ से रहित तथा संकुचित (अल्प) है, वह (ज्ञान) तामस
-है।।
+॥18.22॥ और जिस ज्ञान के द्वारा मनुष्य एक कार्य (शरीर) में ही आसक्त हो जाता है, मानो वह (कार्य ही) पूर्ण वस्तु हो तथा जो (ज्ञान) हेतुरहित (अयुक्तिक), तत्त्वार्थ से रहित तथा संकुचित (अल्प) है, वह (ज्ञान) तामस है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+परंतु जो ज्ञान एक कार्यरूप शरीरमें ही सम्पूर्णके सदृश आसक्त है तथा जो बिना युक्तिवाला, तात्त्विक अर्थसे रहित और तुच्छ है, वह तामस कहा गया है[३]॥
+
+[३]:जिस विपरीत ज्ञानके द्वारा मनुष्य प्रकृतिके कार्यरूप शरीरको ही अपना स्वरूप समझ लेता है और ऐसा समझकर उस क्षणभंगुर नाशवान् शरीरमें सर्वस्वकी भाँति आसक्त रहता है—अर्थात् उसके सुखसे सुखी एवं उसके दुःखसे दुःखी होता है तथा उसके नाशसे ही सर्वनाश मानता है, आत्माको उससे भिन्न या सर्वव्यापी नहीं समझता—वह ज्ञान वास्तवमें ज्ञान नहीं है। इसलिये भगवान्ने इस श्लोकमें ‘ज्ञान’ पदका प्रयोग भी नहीं किया है; क्योंकि यह विपरीत ज्ञान वास्तवमें अज्ञान ही है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.22॥ और जिस ज्ञान से मनुष्य एक ही व्यर्थ कार्य से जुड जाता है मानो वही सब कुछ हो, वह तत्वहीन, अल्प (छोटे) ज्ञान को तुम तामसिक जानो ।
 </details>
 </details>
 

@@ -16,10 +16,15 @@ title = "41 प्राप्य पुण्यकृताम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/06_Atma-saMyama-yogaH_a/41_prApya_puNyakRtAm.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 प्राप्य पुण्यकृतां लोकानुषित्वा शाश्वतीः समाः।  
 शुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते॥6.41॥
+</details>
+
+<details><summary>कुम्भकोण-पाठ-टिप्पनी</summary>
+
+6-30-41 पुण्यकृताल्ँलोकान् इति माध्वपाठः ॥
 </details>
 </details>
 
@@ -33,6 +38,7 @@ title = "41 प्राप्य पुण्यकृताम्"
 ॥6.41॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥6.41॥ अथवेति। उभय-भ्रष्टता-परिहारायोक्तम् उभयान्वयं प्रपञ्चयति "**प्राप्य**" इत्यादिना "**परां गतिम्**" \[6।45\] इत्य् अन्तेन।  
@@ -44,6 +50,7 @@ title = "41 प्राप्य पुण्यकृताम्"
 तज्-जातीयान् अतिकल्याण-भोगान् ज्ञानोपाय-योग-माहात्म्याद् एव भुञ्जानो यावत् तद्-भोग-तृष्णावसानं **शाश्वतीः समाः** तत्रो**षित्वा**,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This person, who had wandered away from Yoga because of desire for whatever kind of enjoyments, he will gain those very enjoyments through the excellence of Yoga alone. Having attained to the worlds of those who do meritorious acts, he will dwell there for a long time, i.e., till his desire for such enjoyments gets exhausted.
@@ -64,6 +71,7 @@ This person, who had wandered away from Yoga because of desire for whatever kind
 तस्मिन् भोगे वितृष्णः **शुचीनां श्रीमतां योगोप**क्रम-योग्यानां कुले योगोपक्रमे **भ्रष्टो** योग-माहात्म्याज् **जायते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Then, devoid of desire for these enjoyment, this person who has swerved from Yoga at the very beginning of Yoga, is born, by virtue of the excellence of Yoga, in a family of those who are competent to practise Yoga.
@@ -81,6 +89,14 @@ Then, devoid of desire for these enjoyment, this person who has swerved from Yog
 <details><summary>Govindacharya</summary>
 
 'The yoga-fallen, on attaining to the realms of the meritorious, and having dwelt there for long years, is well-born again in a family of well-to-do people (śrīmatām).'
+
+Whatever was the desire which diverted one from pursuing to the very end the Path of Yoga, that desire will find its fulfilment,—and exquisitely enhanced manifold,—in the regions of those men who did most virtuous deeds: He enjoys there to the utmost limit of his capacity to enjoy;—that enjoyment extending over a considerable period. This, by virtue of the yoga, which he trod and left (unfinished).
+
+After enjoying there to his utmost, his capacity for more pleasure comes to an end. And then he is again reincarnated in a family of pure and prosperous souls, qualified for prosecuting Yoga.
+
+To be thus born in favorable environments, is also due to the efficacy of the Yoga which the disciple began to tread but swerved therefrom.[^gov_6_41_1]
+
+[^gov_6_41_1]: Cp. Bh: Gī: IX. -20-21.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -260,6 +276,13 @@ Atman itself is a पुण्यकार्य and one who does it is very ver
 
 who had discontinued Yoga during starting itself is told here.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That devotee who fell away from Karma-Yoga (unable to realize perfection), will enjoy all the happiness for many many years in those worlds (heavens) of the doers of good deeds. After enjoying all those pleasures, that person is born in the house of either very pious people or very prosperous people (who will help him to continue his Yoga).
+
+(The impediments for attaining perfection in Yoga are the other desires for enjoyment and sense-gratification. Such Yogi-s will enjoy all those unfulfilled desires for enjoyment in the other worlds like Swarga-loka etc.., for a long time, until all those desires for enjoyment are over. Then they will take birth in the family of pure and / or very prosperous devotees, who are qualified and fit to practice Yoga, in a better way).
+</details>
 </details>
 
 </div>
@@ -272,102 +295,61 @@ who had discontinued Yoga during starting itself is told here.
 ॥6.41॥ योग-मार्गे प्रवृत्तः संन्यासी सामर्थ्यात् **प्राप्य** गत्वा **  
 पुण्य-कृताम्** अश्व-मेधादि-याजिनां **लोकान्** तत्र च **उषित्वा**  
 वासम् अनुभूय **शाश्वतीः** नित्याः **समाः** संवत्सरान् तद् भोग-क्षये **शुचीनां** यथोक्तकारिणां **श्रीमतां** विभूति-मतां **गेहे** गृहे **योग-भ्रष्टः अभिजायते**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.41॥ योगमार्गे प्रवृत्तः संन्यासी सामर्थ्यात् **प्राप्य** गत्वा **पुण्यकृताम्** अश्वमेधादियाजिनां **लोकान्** तत्र च **उषित्वा** वासमनुभूय **शाश्वतीः** नित्याः **समाः** संवत्सरान् तद्भोगक्षये **शुचीनां** यथोक्तकारिणां **श्रीमतां** विभूतिमतां **गेहे** गृहे **योगभ्रष्टः अभिजायते**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.41 Prapya, attaining, reaching, lokan, the worlds; punya-krtam, of the
-righteous, of the performers of the Horse-sacrifice, etc.; and usitva,
-residing there, enjoying the stay; for sasvatih, eternal; samah, years;
-(then,) when the period of enjoyment is over, the yoga-bhrastah, man
-fallen from Yoga, the one who had set out on the path Yoga, i.e. a
-monk-as understood from the force of the context \[From Arjuna's estion
-it minght appear that he was asking about the fate of people who fall
-from both the paths, viz that of Karma and of Meditation. But the
-possibility of getting ruined by performing actios (rites and duties)
-according to Vedic instructions does not arise, since their results are
-inevitable. However, the estion of ruin is relevant in the case of a
-monk, for on the one hand he has renounced actions, and on the other he
-may fail to attain perfection in Yoga in the present life. Hence, the
-Lord's answer relates to the fall and ruin of a monk alone.\];
-abhijayate, is born; gehe, in the house; sucinam, of the pious, who
-perform actions according to scriptural instructions; and srimatam, who
-are prosperous.
+6.41 Prapya, attaining, reaching, lokan, the worlds; punya-krtam, of the righteous, of the performers of the Horse-sacrifice, etc.; and usitva, residing there, enjoying the stay; for sasvatih, eternal; samah, years; (then,) when the period of enjoyment is over, the yoga-bhrastah, man fallen from Yoga, the one who had set out on the path Yoga, i.e. a monk-as understood from the force of the context \[From Arjuna's estion it minght appear that he was asking about the fate of people who fall from both the paths, viz that of Karma and of Meditation. But the possibility of getting ruined by performing actios (rites and duties) according to Vedic instructions does not arise, since their results are inevitable. However, the estion of ruin is relevant in the case of a monk, for on the one hand he has renounced actions, and on the other he may fail to attain perfection in Yoga in the present life. Hence, the Lord's answer relates to the fall and ruin of a monk alone.\]; abhijayate, is born; gehe, in the house; sucinam, of the pious, who perform actions according to scriptural instructions; and srimatam, who are prosperous.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.41॥ तो फिर इस योगभ्रष्टका क्या होता है योगमार्गमें लगा हुआ योगभ्रष्ट
-संन्यासी पुण्यकर्म करनेवालोंके अर्थात् अश्वमेध आदि यज्ञ करनेवालोंके
-लोकोंमें जाकर वहाँ बहुत कालतक अर्थात् अनन्त वर्षोंतक वास करके उनके भोगका
-क्षय होनेपर शास्त्रोक्त कर्म करनेवाले शुद्ध और श्रीमान् पुरुषोंके घरमें
-जन्म लेता है। प्रकरणकी सामर्थ्यसे यहाँ योगभ्रष्टका अर्थ संन्यासी लिया
-गया है।
+॥6.41॥ तो फिर इस योगभ्रष्टका क्या होता है योगमार्गमें लगा हुआ योगभ्रष्ट संन्यासी पुण्यकर्म करनेवालोंके अर्थात् अश्वमेध आदि यज्ञ करनेवालोंके लोकोंमें जाकर वहाँ बहुत कालतक अर्थात् अनन्त वर्षोंतक वास करके उनके भोगका क्षय होनेपर शास्त्रोक्त कर्म करनेवाले शुद्ध और श्रीमान् पुरुषोंके घरमें जन्म लेता है। प्रकरणकी सामर्थ्यसे यहाँ योगभ्रष्टका अर्थ संन्यासी लिया गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.41॥ योग-भ्रष्टस्य लोक-द्वये ऽपि नाशाभावे किं भवतीति पृच्छति
-**किंत्व् इति।** तत्र श्लोकेनोत्तरम् आह **प्राप्येति।** कथं संन्यासीति
-विशेष्यते तत्राह **सामर्थ्याद् इति।** कर्मणि व्यापृतस्य कर्मिणो
-योग-मार्ग-प्रवृत्त्य्-अनुपपत्तेस् तत्-प्रवृत्ताव् अपि फलाभिलाष-विकलस्येश्वरे
-समर्पितसर्वकर्मणस् तद् भ्रंशाशङ्कानवकाशादित्यर्थः।  
-समानां नित्यत्वं
-मानुष-समाविलक्षणत्वम्।  
-वैराग्य-भाव-विवक्षया विभूतिमतां गृहे जन्मेति
-विशेष्यते।
+॥6.41॥ योग-भ्रष्टस्य लोक-द्वये ऽपि नाशाभावे किं भवतीति पृच्छति **किंत्व् इति।** तत्र श्लोकेनोत्तरम् आह **प्राप्येति।** कथं संन्यासीति विशेष्यते तत्राह **सामर्थ्याद् इति।** कर्मणि व्यापृतस्य कर्मिणो योग-मार्ग-प्रवृत्त्य्-अनुपपत्तेस् तत्-प्रवृत्ताव् अपि फलाभिलाष-विकलस्येश्वरे समर्पितसर्वकर्मणस् तद् भ्रंशाशङ्कानवकाशादित्यर्थः। समानां नित्यत्वं मानुष-समाविलक्षणत्वम्। वैराग्य-भाव-विवक्षया विभूतिमतां गृहे जन्मेति विशेष्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+योगमार्क्कत्तिल् पिरविर्त्तित्त योगबिरष्ट्ट सन्नियासि अच्वमेदम् मुदलिय यागङ्गळैसच् चॆय्द पुण्यवाऩ्गळुडैय लोगत्तै अडैन्दु अवर्गळुडऩ् वासम् सॆय्दु अङ्गु वॆगुगालम् इरुन्दु अऩुबवित्तु पिऩ् पोगङ्गळ् नसित्तदुम् सास्तिरत्तिल् कूऱि उळ्ळबडि कर्मङ्गळैच् चॆय्युम् नऩ्ऩडत्तै उडैयवर्गळायुम्, श्रीमाऩायुम् उळ्ळवर्गळुडैय वीट्टिल् पिऱप्पाऩ्। इन्द इडत्तिल् योगबिरष्ट्टऩै सन्नियासि ऎऩ्ऱु कूऱप्पट्टुळ्ळदु।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥6.41॥ इहामुत्र च तस्य महत्त्वमेवास्तीत्याह **प्राप्येति।** उषित्वा
-वासं कृत्वा।  
-शाश्वतीः समाः नित्यान्वत्सरान् योग-भ्रष्टो रागी
-चेद् अल्प-कालाभ्यस्त-योगश् चेत् श्रीमतां गेहे जायते।  
-तत्रापि श्रीमानधो
-गच्छतीत्याशङ्क्य शुचीनाम् इत्य् उक्तम्।  
-शुचयो हि सत्कार्येष्व् एव
-श्रियम् उपयुञ्जानाः पूर्वापेक्षया महत्तरं स्थानमासादयन्तीत्यर्थः।
+॥6.41॥ इहामुत्र च तस्य महत्त्वमेवास्तीत्याह **प्राप्येति।** उषित्वा वासं कृत्वा।  
+शाश्वतीः समाः नित्यान्वत्सरान् योग-भ्रष्टो रागी चेद् अल्प-कालाभ्यस्त-योगश् चेत् श्रीमतां गेहे जायते।  
+तत्रापि श्रीमानधो गच्छतीत्याशङ्क्य शुचीनाम् इत्य् उक्तम्।  
+शुचयो हि सत्कार्येष्व् एव श्रियम् उपयुञ्जानाः पूर्वापेक्षया महत्तरं स्थानमासादयन्तीत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥6.41॥ दुर्गत्य्-अभावम् उक्त्वा सुगतिमाह प्राप्येति।  
-योग-भ्रष्टो योग-मार्गे
-प्रवृत्तस्यत्य् अक्त-सर्व-कर्मा तत्त्व-ज्ञानम् अलब्ध्वैव मृतः
-पुण्य-कृतामश्वमैधादिया जिनां लोकांस्तैः प्राप्यान् ब्रह्म-लोकादीन् प्राप्य
-तत्र च शास्वती समाः असंख्या-तान्त-संवत्सरानुषित्वा वासम् अनुभूय तद् भोग-क्षये
-श्रीमतान्।  
+योग-भ्रष्टो योग-मार्गे प्रवृत्तस्यत्य् अक्त-सर्व-कर्मा तत्त्व-ज्ञानम् अलब्ध्वैव मृतः पुण्य-कृतामश्वमैधादिया जिनां लोकांस्तैः प्राप्यान् ब्रह्म-लोकादीन् प्राप्य तत्र च शास्वती समाः असंख्या-तान्त-संवत्सरानुषित्वा वासम् अनुभूय तद् भोग-क्षये श्रीमतान्।  
 धन-दुर्मदान्धरां तेषां वारयति।  
-शुचीनां यथोक्तेन स्वधर्माचरणएन
-पवित्राणआं गेहे कुले जायत उत्पद्यते।
+शुचीनां यथोक्तेन स्वधर्माचरणएन पवित्राणआं गेहे कुले जायत उत्पद्यते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥6.41॥ तद् एवं योग-भ्रष्टस्य शुभ-कृत्त्वेन लोक-द्वये ऽपि नाशाभावे किं
-भवतीत्युच्यते योग-मार्ग-प्रवृत्तः सर्व-कर्म-संन्यासी वेदान्त-श्रवणादि
-कुर्वन्नन्तराले म्रियमाणः
-कश्चित् पूर्वोपचित-भोग-वासना-प्रादुर्भावाद् विषयेभ्यः स्पृहयति।  
-कश्चित् तु
-वैराग्य-भावान् आदार्ढ्यान्न स्पृहयति।  
-तयोः प्रथमः प्राप्य
-पुण्य-कृताम् अश्वमेध-याजिनां लोकानर्चिर् आदि-मार्गेण ब्रह्म-लोकान्।  
-एकस्मिन्नपि
-भोग-भूमि-भेदापेक्षया बहु-वचनम्।  
-तत्र चोषित्वा वासम् अनुभूय
-शाश्वतीर् ब्रह्म-परिमाणेनाक्षयाः समाः संवत्सरान् तदन्ते शुचीनां शुद्धानां
-श्रीमतां विभूतिमतां महा-राज-चक्र-वर्तिनां गेहे कुले
-भोग-वासनाशेष–सद्-भावादजात-शत्रुजनकादिवद्योग-भ्रष्टो ऽभिजायते।
-भोग-वासना-प्राबल्याद् ब्रह्म-लोकान्ते  
-सर्व-कर्म-संन्यासा-योग्यो महाराजो
-भवतीत्यर्थः।
+॥6.41॥ तद् एवं योग-भ्रष्टस्य शुभ-कृत्त्वेन लोक-द्वये ऽपि नाशाभावे किं भवतीत्युच्यते योग-मार्ग-प्रवृत्तः सर्व-कर्म-संन्यासी वेदान्त-श्रवणादि कुर्वन्नन्तराले म्रियमाणः कश्चित् पूर्वोपचित-भोग-वासना-प्रादुर्भावाद् विषयेभ्यः स्पृहयति।  
+कश्चित् तु वैराग्य-भावान् आदार्ढ्यान्न स्पृहयति।  
+तयोः प्रथमः प्राप्य पुण्य-कृताम् अश्वमेध-याजिनां लोकानर्चिर् आदि-मार्गेण ब्रह्म-लोकान्।  
+एकस्मिन्नपि भोग-भूमि-भेदापेक्षया बहु-वचनम्।  
+तत्र चोषित्वा वासम् अनुभूय शाश्वतीर् ब्रह्म-परिमाणेनाक्षयाः समाः संवत्सरान् तदन्ते शुचीनां शुद्धानां श्रीमतां विभूतिमतां महा-राज-चक्र-वर्तिनां गेहे कुले भोग-वासनाशेष–सद्-भावादजात-शत्रुजनकादिवद्योग-भ्रष्टो ऽभिजायते। भोग-वासना-प्राबल्याद् ब्रह्म-लोकान्ते  
+सर्व-कर्म-संन्यासा-योग्यो महाराजो भवतीत्यर्थः।
 </details>
 
 <details><summary>रामरायः - ४१</summary>
@@ -430,6 +412,21 @@ are prosperous.
 सर्वैः श्लाघनीयं जन्म प्राप्नोतीत्यर्थः ।  
 चिर-कालाभ्यस्त-योग-भ्रष्टस्यैतो ऽप्याधिक्यद्योतनार्थं पक्षान्तरमाह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+(किन्तु योगमार्गे प्रवृत्तः सर्वकर्मसंन्यासी योगभ्रष्टो भूतपूर्वयोगप्रवृत्तिबलात्) पुण्यकृताम् अश्वमेधादियाजिनां लोकान् स्वर्गादीन् प्राप्य (तत्र च) शाश्वतीः समाः बहून् वत्सरान् उषित्वा वासम् अनुभूय तद्भोगक्षये शुचीनां शास्त्रविहितकर्मकारिणाम् श्रीमतां विभूतिमत्तां गेहे गृहे अभिजायते ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+द्विविधो योगभ्रष्टः — एकः प्रारब्धोपचितभोगवासनः, एकस्तु दृढवैराग्यः । तत्राद्यः पुण्यकृतामश्वमेधादिकारिणां लोकान्स्वर्गविशेषान्प्राप्य भोगान्भुञ्जानः यावत्तद्योगतृष्णावसानं शाश्वतीः समाः ब्रह्मणा मानेन ब्रह्मसंवत्सरान् तत्र उषित्वा ततः शुचीनां परिशुद्धानां ज्ञानयोग्यानां श्रीमतां धनिनां महाराजचक्रवर्तिनां गेहे कुले भोगवासनाशेषसद्भावात् जनकादिवत् योगभ्रष्टोऽभिजायते ।  
+एवं प्रारब्धोपचितभोगवासनस्य योगभ्रष्टमृतस्य गतिमुक्त्व । दृढवैराग्यस्य तस्य गतिमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+प्राप्येति । योगभ्रष्टोपि द्विविधः एकः मंदाभ्यासवान् मृतः द्वितीयः चिरकालाभ्यस्तयोगः आसन्नफलकाले मृतः द्वयोर्मध्ये प्रथमः योगभ्रष्टः मंदाभ्यासवान् मृतः सन् पुण्यकृतां पुण्यं कुर्वंति ते पुण्यकृतः तेषां पुण्यकृतां अश्वमेधयाजिनां लोकान् ब्रह्मलोकान् प्राप्य गत्वा तेषु ब्रह्मलोकेषु शाश्वतीः ब्रह्मपरिमाणेण अक्षयाः समाः संवत्सरान् उषित्वा वासं कृत्वा दिव्यान् भोगान् अनुभूय भोगावसाने शुचीनां सदाचाराणां श्रीमतां लक्ष्मीवतां महाराजचक्रवर्तिनां गेहे कुले अजातशत्रुजनकादिवत् अभिजायते जन्म प्राप्नोति भोगवासनाप्राबल्यात् ब्रह्मलोकांते सर्वकर्मसंन्यासायोग्यो महाराजो भवतीत्यर्थः ।
 </details>
 </details>
 
@@ -451,6 +448,18 @@ are prosperous.
 <details><summary>Subba Rau</summary>
 
 He who has fallen from Yoga attains to the worlds of righteousness and having for long years dwelt therein is again born in the house of such as are pious and wealthy.
+
+V. Worlds of righteousness: worlds which are reached as a result of righteousness.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+किं तर्हि तस्य भवति ? पुण्यकृताम् अश्वमेधादियाजिनाम्, । ‘पुण्यकृतान्’ इत्यपि पठन्ति । लोकान् प्राप्य तत्र लोकेषु शाश्वतीर् नित्याः, बह्वीः, समाः संवत्सरान्, ‘कालाध्वनोरत्यन्तसंयोगे’ इति द्वितीया, बहुषु संवत्सरेषु उषित्वा वसनमनुभूय शुचीनां यथोक्तकारिणां श्रीमतां भूतिमतां गेहे योगभ्रष्टोऽभिजायते ॥ ४१ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+योगभ्रष्टः कश्चित् पूर्वोपचितयोगवासनाप्रादुर्भावाद्विषयेभ्यः स्पृहयति। कश्चित् तु वैराग्यभावनावार्द्धान्न स्पृहयति। तयोः प्रथमः पुण्यकृताम् अश्वमेधादिकृतामर्चिमार्गेण ब्रह्मलोकादीन् प्राप्य तत्र उषित्वा शाश्वतीः समाः ब्रह्मपरिमाणेन क्षयाः(?) संवत्सरान् तदन्ते शुचीनां सिद्धानां श्रीमतां राज्ञां गेहे भोगवासनाशेषसद्भावात् जनकादिवत् योगभ्रष्टोऽभिजायते। योगवासनाप्राबल्याद्ब्रह्मलोकान्ते सर्वकर्मसन्न्यासायोग्यो महाराजश्चक्रवर्ती भवतीत्यर्थः। द्वितीयं प्रति पक्षान्तरमाह - अथवेति॥
 </details>
 </details>
 
@@ -485,23 +494,12 @@ He who has fallen from Yoga attains to the worlds of righteousness and having fo
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥6.41॥ किन्तु पुण्यकृताल्ँ लोकान् प्राप्य यावत् कल्याणकर्मफलभोगेन
-शाश्वतीः समा वर्षानुषित्वा मध्ये भ्रंशात्पूर्वकृतादेव हेतोरिह
-योगभ्रष्टोऽभिजायते परं श्रीमतां शुचीनां सदाचाराणां गेहे जन्मवान् भवति
-अशुभस्याकृतत्वात्तत्फलभाक् न भवति इति भावः।
+॥6.41॥ किन्तु पुण्यकृताल्ँ लोकान् प्राप्य यावत् कल्याणकर्मफलभोगेन शाश्वतीः समा वर्षानुषित्वा मध्ये भ्रंशात्पूर्वकृतादेव हेतोरिह योगभ्रष्टोऽभिजायते परं श्रीमतां शुचीनां सदाचाराणां गेहे जन्मवान् भवति अशुभस्याकृतत्वात्तत्फलभाक् न भवति इति भावः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥6.41॥ एवं नाशाभावमुक्त्वा तस्य गतिस्वरूपमाह प्राप्येति। स योगभ्रष्टः
-स्वरूपाज्ञानादभ्यासवैराग्याभावादभ्यस्यमानमार्गाद्भ्रष्टः पुण्यकृतां
-यज्ञादिकारिणां लोकान् श्रद्धामात्रप्रवृत्तिसाधनेन
-तत्फलभोगविचिकित्साजनितपूर्वप्रवृत्तमार्गस्वरूपज्ञानार्थं प्राप्य तत्र
-शाश्वतीः समाः बहून् संवत्सरान् उषित्वा स्थित्वा तत्फलभोगं कृत्वा तत्र
-विचिकित्सयाऽभावकेन मनसा पूर्वश्रद्धासाधनेनैव भवति। जन्मप्रार्थनया
-शुचीनां कापट्यादिदोषरहितानां श्रीमतां भगवच्छोभायुक्तानां भक्तानां
-गृहेऽभिजायते जन्म प्राप्नोति। उपसर्गेण सरतिपूर्वकं
-प्राप्तिर्ज्ञापिता।
+॥6.41॥ एवं नाशाभावमुक्त्वा तस्य गतिस्वरूपमाह प्राप्येति। स योगभ्रष्टः स्वरूपाज्ञानादभ्यासवैराग्याभावादभ्यस्यमानमार्गाद्भ्रष्टः पुण्यकृतां यज्ञादिकारिणां लोकान् श्रद्धामात्रप्रवृत्तिसाधनेन तत्फलभोगविचिकित्साजनितपूर्वप्रवृत्तमार्गस्वरूपज्ञानार्थं प्राप्य तत्र शाश्वतीः समाः बहून् संवत्सरान् उषित्वा स्थित्वा तत्फलभोगं कृत्वा तत्र विचिकित्सयाऽभावकेन मनसा पूर्वश्रद्धासाधनेनैव भवति। जन्मप्रार्थनया शुचीनां कापट्यादिदोषरहितानां श्रीमतां भगवच्छोभायुक्तानां भक्तानां गृहेऽभिजायते जन्म प्राप्नोति। उपसर्गेण सरतिपूर्वकं प्राप्तिर्ज्ञापिता।
 </details>
 </details>
 
@@ -511,10 +509,155 @@ He who has fallen from Yoga attains to the worlds of righteousness and having fo
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥6.41॥ तर्हि किमसा प्राप्नोतीत्यपेक्षायामाह **प्राप्येति।**
-पुण्यकारिणामश्वमेधादियाजिनां लोकान्प्राप्य तत्र शाश्वतीः समाः
-बहून्संवत्सरानुषित्वा वाससुखमनुभूय शुचीनां सदाचाराणां श्रीमतां धनिनां
-गेहे स योगभ्रष्टो जन्म प्राप्नोति।
+॥6.41॥ तर्हि किमसा प्राप्नोतीत्यपेक्षायामाह **प्राप्येति।** पुण्यकारिणामश्वमेधादियाजिनां लोकान्प्राप्य तत्र शाश्वतीः समाः बहून्संवत्सरानुषित्वा वाससुखमनुभूय शुचीनां सदाचाराणां श्रीमतां धनिनां गेहे स योगभ्रष्टो जन्म प्राप्नोति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/06_Atma-saMyama-yogaH_a/41_prApya_puNyakRtAm.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तर्हि कां गतिम् असौ प्राप्नोतीत्य् अत आह प्राप्येति । पुण्य-कृताम् अश्वमेधादि-याजिनां लोकान् इति योगस्य फलं मोक्षो भोगश् च भवति । तत्रापक्व-योगिनो भोगेच्छायां सत्यां योग-भ्रंशे सति भोग एव । परिपक्व-योगिनस् तु भोगेच्छाया असम्भवान् मोक्ष एव । केचित् तु परिपक्व-योगिनो ऽपि दैवाद् भोगेच्छायां सत्यां कर्दम-सौभर्यादि-दृष्ट्या भोअगम् अप्य् आहुर् इति । शुचीनां सद्-आचाराणां श्रीमतां धनिक-वणिग्-आदीनां राज्ञां वा ॥४१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ऐहिकीं सुख-सम्पत्तिं तावद् आह प्राप्येति । यादृश-विषय-स्पृहया स्व-धर्मे शिथिलो योगाच् च विच्युतो ऽयं तादृशान् विषयान् आत्मोद्देश्यक-निष्काम-स्वधर्म-योगारम्भ-माहात्म्येन पुण्य-कृताम् अश्वमेधादि-याजिनां लोकान् पाप्य भुङ्क्ते तान् भुञ्जानो यावतीभिस् तद्-भोग-तृष्णा-विनिवृत्तिस् तावतीः शाश्वतीः बह्वीः समाः संवत्सरांस् तेषु लोकेषूषित्वा स्थित्वा तद्-भोग-वितृष्णस् तेभ्यो लोकेभ्यः शुचीनां सद्-धर्म-निरतानां योगार्हाणां श्रीमतां धनिनां गेहे पूर्वारब्ध-योग-माहात्म्यात् स योग-श्रेष्ठो ऽभिजायत इत्य् अल्प-कालारब्ध-योगाद् भ्रष्टस्य गतिर् इयं दर्शिता ॥४१॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/06_Atma-saMyama-yogaH_a/41_prApya_puNyakRtAm.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+यदि योगभ्रष्टो मृतो दुर्गतिं न गच्छति तर्हि कां गतिं गच्छतीत्यपेक्षायामाह-प्राप्येति । श्रद्धया योगे प्रवृत्तः केनचिददृष्टेन यादृशभोगाकाङ्क्षया योगाद्भ्रष्टो मृतो योगी सोऽल्पकालाभ्यस्तस्यापि योगस्य प्रभावात्पुण्यकृतामतिपुण्यकारिणां लोकान्प्राप्य तत्र तद्योग्यान्कल्याणतमान्भोगान्यथेष्टं भोक्तुं शाश्वतीः समाः बहून्संवत्सरानुषित्वा वासं कृत्वा तत्सुखभोगे तृप्तस्ततः शुचीनां सदाचारयुक्तानां श्रीमतां धनाढ्यानां गेहे जायते जन्म प्राप्नोति ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(प्राप्य पुण्यकृतां लोकान् उषित्वा शाश्वतीः समाः । शुचीनां श्रीमतां गेहे योगभ्रष्टो ऽभिजायते ॥
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+తత్ర తం బుద్ధిసంయోగం లభతే పౌర్వదైహికమ్,
+
+యతతే చ తతో భూయః సంసిద్ధౌ కురునన్దన.
+
+तत्र तं बुद्धिसंयोगं लभते पौर्वदेहिकम्
+
+यतते च ततो भूयः संसिद्धौ कुरुनन्दन
+
+_नन्दिनी_
+
+भोगाकाङ्क्षा योगात् भ्रष्ठः चेत् शुचीनां श्रीमताः गेहे जन्म;
+
+वैराग्याधिक्ये सति योगिनामेव कुले संभवः, अतः द्विविधेपि जन्मनि
+
+पौर्वदैहिकं- पूर्वदेहे भवम्
+
+बुद्धिसंयोगं-ब्रह्मात्मैक्यविषयया बुद्ध्या संयोगम्
+
+लभते- प्राप्नोति।
+
+तल्लाभानन्तरं
+
+भूयः- अधिकं लब्धाया, अधिक संसिद्धौ
+
+संसिद्धिः- मोक्षः,
+
+संसिद्धौ- तन्निमित्तम्
+
+यतते-प्रयत्नं करोति।
+
+कुरुनन्दन !- क्षात्रधर्मे कुशलस्य , कुरोर्वंशे जातस्य तवापि शुचीनां श्रीमतां कुले जन्म इति/ अनायासानैवज्ञानलाभो भविष्यतीति सूचयितुं कुरोः कीर्तनम्।
+
+In brief,
+
+O' the scion of the great King Kuru!
+
+He acquires memory of the ideas relating to his previous body here , in the family of Yogis , and he strives harder due to earlier impressions,पूर्वकृतसंस्कार,for winning perfection.
+
+_నన్దిని_
+
+హే కురునన్దన !- కౌరవవంశంలో పుట్టిన వాడా,అని బాహ్యార్థం లో సంబోధన. క్షాత్రధర్మంలో అతికుశలుడైన కురుమహారాజవంశంలో పుట్టిన నీకు కూడా స్వవంశోచిత ధర్మసంబంధం ఆవశ్యకమని సూచన, మహాప్రభావవంతుడైన కురు సద్వంశంలో పుట్టినందున అనాయాసంగానే జ్ఞానలాభం కలుగుతుందని కురురాజ కీర్తనము
+
+తత్ర-అక్కడ ( ఆ యోగుల వంశంలో)
+
+పౌర్వదేహికమ్ -వెనుకటి జన్మకు చెందిన
+
+తమ్ బుద్దిసంయోగమ్-ఆ బుద్ధితో సంబంధాన్ని
+
+లభతే-పొందుతాడు.
+
+....
+
+తతః-దానితో
+
+సంసిద్ధౌ- సంపూర్ణ సిద్ధికోసం
+
+భూయః- మళ్ళీ
+
+యతతే చ- ప్రయత్నిస్తాడు కూడా.
+
+చర్చ-
+
+ఇంతవరకూ చెప్పిన జన్మద్వయం యొక్క దుర్లభత్వాన్ని వివరిస్తున్నాడు-
+
+పై రెండు విధాల జన్మలలోనూ బుద్ధిసంయోగం సమానమే- బుద్ధిసంయోగం అంటే "ఆత్మ పరమాత్మ ధ్యానవిషయం".నిద్రించినవాడు మేలుకున్న తరుణంలో అతనికి- తన పేరూ,ఊరూ,బాల్యం మొదలుకొని నిద్రలోకి జారుకునేవరకూ జరిగినవిషయాలన్నీ స్ఫురించినట్లే, అష్టావధానం చేసే అవధానిముక్తపదగ్రస్తాలంకారయుత పద్యం లోఏకదేశం మాత్రమే చెప్పి, కిఞ్చిత్ వ్యవధితోపద్యపూరణ వంతు వచ్చినప్పుడు ఏ పదంతో ముగించాడో, అదే పదంతో పునః ప్రారంభించిపద్యం పూరించిన ఫక్కీలో -యోగి మళ్ళీ తన అభ్యాసాన్ని కొనసాగిస్తాడు.
+
+పౌర్వదేహికం ( పౌర్వదైహికం) అంటే ఇతఃపూర్వ జన్మలో బ్రహ్మాత్మైక్యవిషయ బుద్ధితో యోగం ఎంతవరకూ అనుష్ఠించి ఉన్నాడో అంతవరకూ అప్రయత్నంగానే పొందుతాడు.
+
+పూర్వజన్మ సంస్కారలాభం పొందుట మాత్రమే కాదు; ఆ తరువాత ఉండే జ్ఞానభూమికను చేరే ప్రయత్నం కూడా చేస్తాడు , చేయగలడు, చేయవలెను .
+
+దుర్లభమూ, సుదుర్లభమూ ఐన సద్వంశంలో పుట్టీ , తుచ్ఛమైన - ఆతతాయి చేసే పనులు చేస్తూ, పరద్రవ్యాన్ని ఆశిస్తూ, జ్ఞానులను అవమానిస్తూ, స్వవర్ణధర్మములను పాటించకుండా( ఉదాహరణకు బ్రాహ్మణుడువేదాధ్యయనం చేయకుండా , క్షత్రియుడు ధర్మపరిపాలన చేయకుండా)జీవించుట మరణము కంటే కూడాహీనము . దొరికిన సదవకాశాన్ని చేజార్చుకొనుట- అని దుర్యోధనుణ్ణి దృష్టిలో పెట్టుకొనివిరోధముఖంతో చెప్పుట కూడా శ్లోకభావము.
+
+_________________   ________
+
+జ్ఞానభూమికలు
+
+1 శుభేచ్ఛ , సాధన చతుష్టయ సంపత్తి
+
+2విచారణ,వేదాంత వాక్య విచారణాత్మికవిచారణ , ఇది శ్రవణమనన సంపద
+
+3 తనుమానస,తత్త్వజ్ఞాన నిర్విచికిత్స , నిస్సంగత్వప్రధానము ఇది నిదిధ్యాసనయుతము
+
+4 సత్త్వాపత్తి, తత్త్వసాక్షాత్కారమేఇది కలవాడు ब्रह्मवित्. ఇక్కడ,జీవన్ముక్తి లేకపోయినప్పటికీ మరణానంతరం విదేహకైవల్యం నిశ్చితమే.
+
+( 5,6,7 వ భూమికలు జీవన్ముక్తుని అవాంతరభేదాలే , చివరి భూమికాచతుష్టయంలో విదేహకైవల్యం గూర్చి సందేహమే అక్కర లేదు.)
+
+మొదటి మూడు భూమికలలో,యోగపరిపుష్టి లేకపోవుటతో ఆసన్నమృత్యువైనప్పుడు భోగస్పృహ కలిగినవాడు शुचीनां 'श्रीमतां ' గేహంలో జన్మిస్తాడు.
+
+ప్రాణోత్క్రమణసమయంలో పరమేశ్వర ప్రసాదంతో భోగస్పృహ కలుగనివాడు अथ वा योगिनामेव అన్నట్లు పేదరికం ఉన్న పవిత్రవంశంలోనే పుట్టి,సర్వప్రమాదకారణశూన్యమైన పరిస్థితులు సహకారులు కాగా మోక్షాన్ని పొందుతాడు అని వసిష్ఠుడు శ్రీరామునికి చెప్పిన వైనము,
+
+5 అసంసక్తి,ఇది ఉన్నవాడు ब्रह्मविद्वरःజీవించి ఉన్నా, ముక్తుడే
+
+6 తురీయ,ఇది కలవాడుब्रह्मविद्वरीयः  "
+
+"
+
+7 తురీయాతీతుడు/ తురీయగుడు. ఇతణ్ణిब्रह्मविद्वरिष्ठः అంటారు   "         ".
+
+ఇతిభావః...mvr
+
+02 Dec 2023
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+तर्हि योगभ्रष्टस्य किं भविष्यति इत्यत्राह । योगभ्रष्टः शिवयोगाच्चलितः पुण्यकृतां अश्वमेधादिमहापुण्यकृतां महापुरुषाणां लोकान् स्वर्गादीन् प्राप्य तत्र शाश्वतीः बह्व्यः समाः संवत्सरान् उषित्वा वासं कृत्वा अनन्तरमपि
+
+शुचीनां परिशुद्धात्मनां श्रीमतां निरतिशयैश्वर्यविशिष्टानां गेहे गृहे । वंश इत्यर्थः । अभिजायते पुनर्जन्म लभते । तथा च तस्य ऐहिके आमुष्मिके वा सुखे प्राप्तव्ये उत्कर्ष एव दृश्यते । उत्कृष्टफलप्राप्तिरेव तस्य संभवेदित्युक्तं भवति ॥ ४१ ॥
+</details>
 
 </details>
 
@@ -540,9 +683,7 @@ He who has fallen from Yoga attains to the worlds of righteousness and having fo
 
 <details><summary>शङ्करनारायणः</summary>
 
-6.41. Having attained the worlds of performers of pious acts, \[and\]
-having resided there for years of Sasvata, the fallen-from-Yoga is born
-\[again\] in the house of the pure persons, who are rich.
+6.41. Having attained the worlds of performers of pious acts, \[and\] having resided there for years of Sasvata, the fallen-from-Yoga is born \[again\] in the house of the pure persons, who are rich.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -552,20 +693,38 @@ having resided there for years of Sasvata, the fallen-from-Yoga is born
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-6.41 प्राप्य having attained; पुण्यकृताम् of the righteous; लोकान्
-worlds; उषित्वा having dwelt; शाश्वतीः everlasting; समाः years; शुचीनाम्
-of the pure; श्रीमताम् of the wealty; गेहे in the house; योगभ्रष्टः one fallen from Yoga; अभिजायते is born.Commentary Yogabhrashta one who has fallen from Yoga; i.e.; one who was not able to attain perfection in Yoga; or one who climbed a certain height on the ladder of Yoga but fell down on account of lack of dispassion or slackness in the practice (by becoming a victim to Maya or his turbulent senses).The righteous Those who tread the path of truth; who do virtuous actions such as charity;
-Yajna; rituals; worship of the Lord; and who act in accordance with the prescribed rules of the scriptures.Everlasting years means only a considerably long period but not absolutely everlasting.The pure those who lead a pure; moral life those who have a pure heart (free from jealousy; hatred; pride; greed; etc.). (Cf.IX.20;21)
+6.41 प्राप्य having attained; पुण्यकृताम् of the righteous; लोकान् worlds; उषित्वा having dwelt; शाश्वतीः everlasting; समाः years; शुचीनाम् of the pure; श्रीमताम् of the wealty; गेहे in the house; योगभ्रष्टः one fallen from Yoga; अभिजायते is born.Commentary Yogabhrashta one who has fallen from Yoga; i.e.; one who was not able to attain perfection in Yoga; or one who climbed a certain height on the ladder of Yoga but fell down on account of lack of dispassion or slackness in the practice (by becoming a victim to Maya or his turbulent senses).The righteous Those who tread the path of truth; who do virtuous actions such as charity; Yajna; rituals; worship of the Lord; and who act in accordance with the prescribed rules of the scriptures.Everlasting years means only a considerably long period but not absolutely everlasting.The pure those who lead a pure; moral life those who have a pure heart (free from jealousy; hatred; pride; greed; etc.). (Cf.IX.20;21)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Having attained the worlds of the righteous and lived there for many, many years, one who has fallen from Yoga is born again in the house of the pure and prosperous.
+
+In that case what goal does he attain? This is being stated: Having etc. Having attained the worlds of the righteous, worlds attained by the performers of Ashwamedha and others sacrifices, and lived there, i.e., having experienced the pleasure of living there, for eternal or many, many years, one who has fallen from Yoga is born again, attains a birth, in the house of the pure, virtuous, and prosperous, wealthy.
 </details>
 
 <details><summary>Telang</summary>
 
 He who is fallen from devotion attains the worlds of those who perform meritorious acts, dwells (there) for many a year, and is afterwards born into a family of holy and illustrious men.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Having attained to the worlds of the righteous, and dwelling there for everlasting years, one fallen from Yoga reincarnates in the home of the pure and the prosperous.
+
+> *Note:* Everlasting years—not absolutely, meaning a very long period.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Having attained to the worlds of the pure-doing, and having dwelt there for immemorial years, he who fell from yoga is reborn in a pure and blessed house;(41)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Having attained to the worlds of the pure-doing, and having dwelt there for immemorial years, he who fell from yoga is reborn in a pure and blessed house.(41)
+
+**प्राप्य** having obtained; **पुण्यकृताम्** of the right-doers; **लोकान्** worlds; **उषित्वा** having dwelt; **शाश्वतीः** everlasting; **समाः** years; **शुचीनां** of the pure; **श्रीमतां** of the prosperous; **गेहे** in the house; **योगभ्रष्टः=योगात् भ्रष्टः** from yoga, fallen; **अभिजायते** is born.
 </details>
 </details>
 
@@ -576,63 +735,35 @@ He who is fallen from devotion attains the worlds of those who perform meritorio
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।6.41।। वह योगभ्रष्ट पुण्यकर्म करनेवालोंके लोकोंको प्राप्त होकर और वहाँ
-बहुत वर्षोंतक रहकर फिर यहाँ शुद्ध श्रीमानोंके घरमें जन्म लेता है।
+॥6.41॥ वह योगभ्रष्ट पुण्यकर्म करनेवालोंके लोकोंको प्राप्त होकर और वहाँ बहुत वर्षोंतक रहकर फिर यहाँ शुद्ध श्रीमानोंके घरमें जन्म लेता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।6.41।।***व्याख्या--*'प्राप्य पुण्यकृतां लोकान्'--**जो लोग शास्त्रीय
-विधि-विधानसे यज्ञ आदि कर्मोंको साङ्गोपाङ्ग करते हैं, उन लोगोंका
-स्वर्गादि लोकोंपर अधिकार है, इसलिये उन लोगोंको यहाँ 'पुण्यकर्म
-करनेवालोंके लोक' कहा गया है। तात्पर्य है कि उन लोकोंमें पुण्यकर्म
-करनेवाले ही जाते हैं, पापकर्म करनेवाले नहीं। परन्तु जिन साधकोंको
-पुण्य-कर्मोंके फलरूप सुख भोगनेकी इच्छा नहीं है, उनको वे स्वर्गादि लोक
-विघ्नरूपमें और मुफ्तमें मिलते हैं! तात्पर्य है कि यज्ञादि शुभ कर्म
-करनेवालोंको परिश्रम करना पड़ता है, उन लोकोंकी याचना--प्रार्थना करनी
-पड़ती है, यज्ञादि कर्मोंको विधि-विधानसे और साङ्गोपाङ्ग करना पड़ता है, तब
-कहीं उनको स्वर्गादि लोकोंकी प्राप्ति होती है। वहाँ भी उनकी भोगोंकी वासना
-बनी रहती है; क्योंकि उनका उद्देश्य ही भोग भोगनेका था। परन्तु जो किसी
-कारणवश अन्तसमयमें साधनसे विचलितमना हो जाते हैं, उनको स्वर्गादि लोकोंकी
-प्राप्तिके लिये न तो परिश्रम करना पड़ता है, न उनकी याचना करनी पड़ती है
-और न उनकी प्राप्तिके लिये यज्ञादि शुभ कर्म ही करने पड़ते हैं। फिर भी
-उनको स्वर्गादि लोकोंकी प्राप्ति हो जाती है। वहाँ रहनेपर भी उनकी वहाँके
-भोगोंसे अरुचि हो जाती है; क्योंकि उनका उद्देश्य भोग भोगनेका था ही नहीं।
-वे तो केवल सांसारिक सूक्ष्म वासनाके कारण उन लोकोंमें जाते हैं। परन्तु
-उनकी वह वासना भोगी पुरुषोंकी वासनाके समान नहीं होती। जो केवल भोग भोगनेके
-लिये स्वर्गमें जाते हैं, वे जैसे भोगोंमें तल्लीन होते हैं, वैसे
-योगभ्रष्ट तल्लीन नहीं हो सकता। कारण कि भोगोंकी इच्छावाले पुरुष
-भोगबुद्धिसे भोगोंको स्वीकार करते हैं और योगभ्रष्टको विघ्नरूपसे भोगोंमें
-जाना पड़ता है।
+॥6.41॥***व्याख्या--*'प्राप्य पुण्यकृतां लोकान्'--**जो लोग शास्त्रीय विधि-विधानसे यज्ञ आदि कर्मोंको साङ्गोपाङ्ग करते हैं, उन लोगोंका स्वर्गादि लोकोंपर अधिकार है, इसलिये उन लोगोंको यहाँ 'पुण्यकर्म करनेवालोंके लोक' कहा गया है। तात्पर्य है कि उन लोकोंमें पुण्यकर्म करनेवाले ही जाते हैं, पापकर्म करनेवाले नहीं। परन्तु जिन साधकोंको पुण्य-कर्मोंके फलरूप सुख भोगनेकी इच्छा नहीं है, उनको वे स्वर्गादि लोक विघ्नरूपमें और मुफ्तमें मिलते हैं! तात्पर्य है कि यज्ञादि शुभ कर्म करनेवालोंको परिश्रम करना पड़ता है, उन लोकोंकी याचना--प्रार्थना करनी पड़ती है, यज्ञादि कर्मोंको विधि-विधानसे और साङ्गोपाङ्ग करना पड़ता है, तब कहीं उनको स्वर्गादि लोकोंकी प्राप्ति होती है। वहाँ भी उनकी भोगोंकी वासना बनी रहती है; क्योंकि उनका उद्देश्य ही भोग भोगनेका था। परन्तु जो किसी कारणवश अन्तसमयमें साधनसे विचलितमना हो जाते हैं, उनको स्वर्गादि लोकोंकी प्राप्तिके लिये न तो परिश्रम करना पड़ता है, न उनकी याचना करनी पड़ती है और न उनकी प्राप्तिके लिये यज्ञादि शुभ कर्म ही करने पड़ते हैं। फिर भी उनको स्वर्गादि लोकोंकी प्राप्ति हो जाती है। वहाँ रहनेपर भी उनकी वहाँके भोगोंसे अरुचि हो जाती है; क्योंकि उनका उद्देश्य भोग भोगनेका था ही नहीं। वे तो केवल सांसारिक सूक्ष्म वासनाके कारण उन लोकोंमें जाते हैं। परन्तु उनकी वह वासना भोगी पुरुषोंकी वासनाके समान नहीं होती। जो केवल भोग भोगनेके लिये स्वर्गमें जाते हैं, वे जैसे भोगोंमें तल्लीन होते हैं, वैसे योगभ्रष्ट तल्लीन नहीं हो सकता। कारण कि भोगोंकी इच्छावाले पुरुष भोगबुद्धिसे भोगोंको स्वीकार करते हैं और योगभ्रष्टको विघ्नरूपसे भोगोंमें जाना पड़ता है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।6.41।। परलोक की गति इहलोक में किये गये कर्मों तथा उनके प्रेरक
-उद्देश्यों पर निर्भर करती है। कर्म मुख्यत दो प्रकार के होते हैं पाप और
-पुण्य। पापकर्म का आचरण करने वालों की अधोगति होती है केवल पुण्यकर्म का
-आश्रय लेने वाले ही आध्यात्मिक उन्नति करते हैं। हमारे शास्त्रों में इन
-पुण्यकर्मों को भी दो वर्गों में विभाजित किया गया है (क) सकाम कर्म
-अर्थात् इच्छा से प्रेरित कर्म और (ख) निष्काम कर्म अर्थात् समर्पण की
-भावना से ईश्वर की पूजा समझकर किया गया कर्म। कर्म का फल कर्ता के उद्देश्य
-के अनुरूप ही होता है इसलिए सकाम और निष्काम कर्मों के फल निश्चय ही भिन्न
-होते हैं। स्वाभाविक है पूर्णत्व के चरम लक्ष्य तक पहुँचने के इन
-पुण्यकर्मियों के मार्ग भी भिन्नभिन्न होगें। इस प्रकरण में उन्हीं मार्गों
-को दर्शाया गया है। जो लोग स्वर्गादि लोकों को प्राप्त करने की इच्छा से
-ईश्वर की आराधना यज्ञयागादि तथा अन्य पुण्य कर्म करते हैं उन्हें देहत्याग
-के पश्चात ऐसे ही लोकों की प्राप्ति होती है जो उनकी इच्छाओं को पूर्ण करने
-के लिए अनुकूल हों। उस लोक में वास करके वे पुन इस लोक में शुद्ध आचरण करने
-वाले धनवान पुरुषों के घर जन्म लेते हैं। संक्षेप में यदि दृढ़ इच्छा तथा
-समुचित प्रयत्न किये गये हों तो मनुष्य की कोई भी इच्छा हो वह यथासमय पूर्ण
-होती ही है। परन्तु निष्काम भाव से पुण्य कर्म करने वालों की क्या गति होती
-है भगवान् कहते हैं
+॥6.41॥ परलोक की गति इहलोक में किये गये कर्मों तथा उनके प्रेरक उद्देश्यों पर निर्भर करती है। कर्म मुख्यत दो प्रकार के होते हैं पाप और पुण्य। पापकर्म का आचरण करने वालों की अधोगति होती है केवल पुण्यकर्म का आश्रय लेने वाले ही आध्यात्मिक उन्नति करते हैं। हमारे शास्त्रों में इन पुण्यकर्मों को भी दो वर्गों में विभाजित किया गया है (क) सकाम कर्म अर्थात् इच्छा से प्रेरित कर्म और (ख) निष्काम कर्म अर्थात् समर्पण की भावना से ईश्वर की पूजा समझकर किया गया कर्म। कर्म का फल कर्ता के उद्देश्य के अनुरूप ही होता है इसलिए सकाम और निष्काम कर्मों के फल निश्चय ही भिन्न होते हैं। स्वाभाविक है पूर्णत्व के चरम लक्ष्य तक पहुँचने के इन पुण्यकर्मियों के मार्ग भी भिन्नभिन्न होगें। इस प्रकरण में उन्हीं मार्गों को दर्शाया गया है। जो लोग स्वर्गादि लोकों को प्राप्त करने की इच्छा से ईश्वर की आराधना यज्ञयागादि तथा अन्य पुण्य कर्म करते हैं उन्हें देहत्याग के पश्चात ऐसे ही लोकों की प्राप्ति होती है जो उनकी इच्छाओं को पूर्ण करने के लिए अनुकूल हों। उस लोक में वास करके वे पुन इस लोक में शुद्ध आचरण करने वाले धनवान पुरुषों के घर जन्म लेते हैं। संक्षेप में यदि दृढ़ इच्छा तथा समुचित प्रयत्न किये गये हों तो मनुष्य की कोई भी इच्छा हो वह यथासमय पूर्ण होती ही है। परन्तु निष्काम भाव से पुण्य कर्म करने वालों की क्या गति होती है भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।6.41।। योगभ्रष्ट पुरुष पुण्यवानों के लोकों को प्राप्त होकर वहाँ
-दीर्घकाल तक वास करके शुद्ध आचरण वाले श्रीमन्त (धनवान) पुरुषों के घर में
-जन्म लेता है।।
+॥6.41॥ योगभ्रष्ट पुरुष पुण्यवानों के लोकों को प्राप्त होकर वहाँ दीर्घकाल तक वास करके शुद्ध आचरण वाले श्रीमन्त (धनवान) पुरुषों के घर में जन्म लेता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+योगभ्रष्ट पुरुष[७] पुण्यवानोंके लोकोंको अर्थात् स्वर्गादि उत्तम लोकोंको प्राप्त होकर, उनमें बहुत वर्षोंतक निवास करके फिर शुद्ध आचरणवाले श्रीमान् पुरुषोंके घरमें जन्म लेता है॥४१॥  
+सम्बन्ध—साधारण योगभ्रष्ट पुरुषोंकी गति बतलाकर अब आसक्तिरहित उच्च श्रेणीके योगभ्रष्ट पुरुषोंकी विशेष गतिका वर्णन करते हैं—
+
+[७]:ज्ञानयोग, भक्तियोग, ध्यानयोग और कर्मयोग आदिका साधन करनेवाले जिस पुरुषका मन विक्षेप आदि दोषोंसे या विषयासक्ति अथवा रोगादिके कारण अन्तकालमें लक्ष्यसे विचलित हो जाता है, उसे ‘योगभ्रष्ट’ कहते हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥6.41॥ योग पथ में भ्रष्ट हुआ मनुष्य, पुन्यवान लोगों के लोकों को प्राप्त कर, वहाँ बहुत समय तक रहता है और फिर पवित्र और श्रीमान घर में जन्म लेता है ।
 </details>
 </details>
 

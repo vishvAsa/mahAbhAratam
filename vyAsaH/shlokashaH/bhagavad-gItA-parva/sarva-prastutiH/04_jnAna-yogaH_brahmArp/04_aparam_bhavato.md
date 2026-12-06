@@ -18,7 +18,7 @@ title = "04 अपरम् भवतो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/04_jnAna-yogaH_brahmArp/04_aparam_bhavato.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अर्जुन उवाच  
 अपरं भवतो जन्म परं जन्म विवस्वतः।  
@@ -43,6 +43,7 @@ title = "04 अपरम् भवतो"
 ॥4.4॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥4.4॥ "प्रसङ्गात् स्व-स्वभावोक्तिः" (गी॰सं॰ 8) इति सङ्ग्रह-श्लोकानुसारेणाह -- **अस्मिन् प्रसङ्ग** इति।  
@@ -56,6 +57,7 @@ title = "04 अपरम् भवतो"
 काल-सङ्ख्यया **अपरम्** अस्मज्-जन्म-सम-कालं हि **भवतो जन्म, विवस्वतश् च** काल-सङ्ख्यया परम् अष्टाविंशति-चतुर्युग-सङ्ख्यातं **त्वम् एवादौ प्रोक्तवान् इति कथम् एतद्** असम्भावनीयं विशेषण यथार्थं **जानीयाम्**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 4.4 Arjuna said According to the calculation of time, your birth was indeed later, contemporaneous with our births. And the birth of Vivasvan was at an earlier time, reckoned as twenty-eight cycles of units of four Yugas each. How can I understand as true that you taught it in the beginning;
@@ -75,9 +77,11 @@ title = "04 अपरम् भवतो"
 </details>
 </details>
 
+
 ननु जन्मान्तरेणापि वक्तुं शक्यं, जन्मान्तर-कृतस्य महतां स्मृतिश् च युज्यते। इत्य् अत्र न कश्चिद् विरोधः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, there is no contradiction here, for it was ite possible that He had taught Vivasvan in a former birth. The memory of what was done in former births is ite natural for great men.
@@ -99,6 +103,7 @@ Now, there is no contradiction here, for it was ite possible that He had taught 
 </details>
 </details>
 
+
 न चासौ वक्तारम् एनं वसुदेव-तनयं सर्वेश्वरं न जानाति, यत एवं वक्ष्यति --
 
 > परं ब्रह्म परं धाम पवित्रं परमं भवान्।  
@@ -109,6 +114,7 @@ Now, there is no contradiction here, for it was ite possible that He had taught 
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This should not be taken to mean that Arjuna does not know the son of Vasudeva, the speaker, as the Lord of all. Because he (Arjuna) says later on: 'You are the Supreme Brahman, the Supreme Light and the Supreme Purifier. All the seers proclaim You as the eternal Divine Purusa, the Primal Lord, unborn and all-pervading. So also proclaim the divine sage Narada, Asita, Devala and Vyasa. You Yourself also are saying this to me' (10.12-13.)
@@ -127,6 +133,7 @@ This should not be taken to mean that Arjuna does not know the son of Vasudeva, 
 </details>
 </details>
 
+
 युधिष्ठिर-राजसूयादिषु भीष्मादिभ्यश् चासकृच् छ्रुतं --
 
 > कृष्ण एव हि लोकानाम् उत्पत्ति-प्रभवाप्ययः।  
@@ -135,10 +142,10 @@ This should not be taken to mean that Arjuna does not know the son of Vasudeva, 
 इत्य् एवम्-आदिषु। **कृष्णस्य हि कृते** इति कृष्णस्य शेष-भूतम् इदं कृत्स्नं जगद् इत्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Arjuna had heard repeatedly from Bhisma and others during the Rajasuya sacrifice of Yudhisthira, 'Krsna alone is the cause of creation and submergence of all the worlds. This universe, consisting of things both animate and inanimate, was created for the sake of Krsna' (Ma. Bha., 2.38.23) 'The entire universe is subservient to Krsna' is the meaning of
-'For the sake of Krnsa'.
+Arjuna had heard repeatedly from Bhisma and others during the Rajasuya sacrifice of Yudhisthira, 'Krsna alone is the cause of creation and submergence of all the worlds. This universe, consisting of things both animate and inanimate, was created for the sake of Krsna' (Ma. Bha., 2.38.23) 'The entire universe is subservient to Krsna' is the meaning of 'For the sake of Krnsa'.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -169,9 +176,11 @@ Arjuna had heard repeatedly from Bhisma and others during the Rajasuya sacrifice
 </details>
 </details>
 
+
 अत्रोच्यते -- जानात्य् एवायं भगवन्तं वसुदेव-तनयं पार्थः। जानतो ऽप्य् अजानत इव पृच्छतो ऽयम् आशयः --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This apparent contradiction may be explained as follows: Arjuna surely knows the son of Vasudeva as the Bhagavan. Though knowing Him as such, he estions as if he did not know Him. This is his intention.
@@ -192,13 +201,14 @@ This apparent contradiction may be explained as follows: Arjuna surely knows the
 </details>
 </details>
 
+
 निखिल-हेय-प्रत्यनीक-कल्याणैकतानस्य सर्वेश्वरस्य सर्वज्ञस्य सत्य-सङ्कल्पस्य चावाप्त-समस्त-कामस्य कर्म-परवश-देव-मनुष्यादि-सजातीयं जन्म किम् इन्द्रजालादिवन् मिथ्या, किं वा सत्यं? सत्यत्वे च कथं जन्म-प्रकारः? किम्-आत्मको ऽयं देहः? कश् च जन्म-हेतुः? कदा च जन्म? किम्-अर्थं वा जन्मेति?
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Can the birth of the Lord of all, who is antagonistic to all that is evil and wholly auspicious, omniscient, whose will is always true and whose desires are fulfilled - can the birth of such a Person be of the same nature as that of the gods, men etc., who are subject to Karma; Or can it be false like the illusions of a magical show; Or could it be real; In other words, is the birth of the Supreme Being as the incarnate a real fact or a mere illusory phenomenon produced by a magician's art; If His birth is real, what is the mode of His birth;
-What is the nature of His body; What is the manner of His birth; What is the nature of this body of His; What is the casue of His birth; To what end is He born;
+Can the birth of the Lord of all, who is antagonistic to all that is evil and wholly auspicious, omniscient, whose will is always true and whose desires are fulfilled - can the birth of such a Person be of the same nature as that of the gods, men etc., who are subject to Karma; Or can it be false like the illusions of a magical show; Or could it be real; In other words, is the birth of the Supreme Being as the incarnate a real fact or a mere illusory phenomenon produced by a magician's art; If His birth is real, what is the mode of His birth; What is the nature of His body; What is the manner of His birth; What is the nature of this body of His; What is the casue of His birth; To what end is He born;
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -237,9 +247,11 @@ What is the nature of His body; What is the manner of His birth; What is the nat
 </details>
 </details>
 
+
 परिहार-प्रकारेण प्रश्नार्थो विज्ञायते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The way in which Sri Krsna answers Arjuna's estion, justifies the construing of his estion in this way.
@@ -258,6 +270,58 @@ The way in which Sri Krsna answers Arjuna's estion, justifies the construing of 
 <details><summary>Govindacharya</summary>
 
 'Thy birth is recent; but the birth of Vivasvān is prior; (then) how Thou wert the Teacher in the beginning, is what I desire to know.'
+
+(Arjuna):—Judged by the march of time, Thy birth is recent. Thou art verily our contemporary, on this earth. According to time-calculation, Vivasvān is old by twenty-eight cycles of four Yugas each.[^gov_4_4_1] The explanation of this anomalous anachronism that Thou wert the First Speaker, is what I wish to know.
+
+[^gov_4_4_1]: A Mahā-kalpa is the life-period of Brahmā, which is one hundred (Brahmā) years. Each day of the year is called a Kalpa. A Kalpa consists of fourteen Manvantaras. Each Manvantara is equal to 71 3/7 Mahāyugās, a Mahāyuga being a group composed of the four Yugas, amounting to 4,320,000 human years. Fifty years of Brahmā have now passed away. We are in his fifty-first year, seventh Manvantara (presided by Vaivasvata-Manu = Manu the Son of Vivasvat). Of the 71 3/7 Mahāyugas, the present Mahāyuga is the twenty-eighth, of which the present Yuga is Kali, the first quarter of which is now closing (5000 years). The discourse between Krishna and Arjuna, was in Dvāpara, the preceding Yuga to Kali, or more than 5000 years ago.
+
+A question here arises, as to why a doubt of this kind should be expressed by Arjuna, inasmuch as it must have been easy for him to have known the possibility for Kṛishṇa to have been the First Speaker (or Teacher), by the fact of previous Incarnations; because it is said that noble souls remember the events of past incarnations[^gov_4_4_2]. That, besides, Arjuna knew perfectly well that the Son of Vasudeva (Kṛishṇa) was no other than the universal Lord Himself, goes without saying, as there is such evidence of that knowledge, as:—
+
+[^gov_4_4_2]: Cp. Manu:—'Jāti-smaraṇa-vṛittāntaḥ jātiṃ smarati paurvikī.'
+
+"Thou art the Supreme Brahm, the Sublime Glory, the Superbly Holy, The Spirit (purusha) Eternal and Divine, the First Lord, the Birthless, the Omnipresent. So declared Thee, all the Rishis, Devarshi[^gov_4_4_3] Nārada, Asita, Devala, Vyāsa. And Thou Thyself hast declared to me (so)." (Bh: Gī. x-12, 13).
+
+[^gov_4_4_3]: For notes on Devarshi Nārada &c, see Gītā. X-12-13.
+
+Not unfrequently, were Bhīshma and others also heard to say, during the Rājasūya[^gov_4_4_4] and other Yāgas performed by Yudhisṭhira,[^gov_4_4_5] thus:—
+
+[^gov_4_4_4]: A great sacrificial ceremony performed at the time of the coronation of emperors. This is described in the Sabhā-parva, Mahā-bhārata.
+
+[^gov_4_4_5]: The eldest brother of the five Pāṇḍus, Arjuna being the 3rd younger. See also note 1, p. 14.
+
+'Kṛishṇa alone is the Origin and the End of the Universe. All this Universe composed of the movable and of the immovable (things), is verily for Kṛishṇa's sake.'[^gov_4_4_6]
+
+[^gov_4_4_6]: 'Kṛishṇa eva hi lokānām utpattir api ch-āvyayaḥ, Kṛishṇasya hi kṛite bhūtam idam viṣvam charācharam'. Mahābhārata, Sabhāparva. 38-23.
+
+In this verse, the expression 'for Kṛishṇa's sake' (Kṛishṇasya hi kṛite) is to connote that all the Universe is subordinate (or disposable property=ṣesha) to Him.
+
+What then is to be understood by Arjuna's question?
+
+Arjuna certainly knew that the son of Vasudeva (Kṛishṇa) was no other than the Blesssed Lord (God) Himself. And his question was put purposely in order to have an exposition (from Kṛishṇa, for the information of all,) of the meaning of Avatāras, viz.
+
+(1). Whether the Avatāras of Him, Who is, (a). The Antidote to all evil, (Heya-pratyanīka),[^gov_4_4_7] (b). The Abode of all perfections (Kalyāṇaikatāna),[^gov_4_4_8] (c). The Lord of all, (Sarveśvara),[^gov_4_4_9] (d). The Omniscient, (Sarvajña),[^gov_4_4_10] (e). The Infallible-willed, (Satya-saṅkalpa),[^gov_4_4_11] and (f). The Fulfilled of all desires (Avāpta-samasta-kāma),[^gov_4_4_12] are like the karma-determined births of devas, men etc.,?
+
+[^gov_4_4_7]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+[^gov_4_4_8]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+[^gov_4_4_9]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+[^gov_4_4_10]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+[^gov_4_4_11]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+[^gov_4_4_12]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+(2). Whether the Avatāras are real, or illusory like magic (indrajāla)?
+
+(3). Under what circumstances do the Avatāras take place?
+
+(4). What is the nature of the body that is assumed? and,[^gov_4_4_13] (5). At what times do they take place?
+
+[^gov_4_4_13]: Cp. 'Devatve deva-deheyam manushyatve cha mānushī.' Vishṇu Purāṇa, I-9-145.
+
+Śrī Bhagavān (Lord Kṛishṇa) replied:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -963,6 +1027,11 @@ four shlokas जन्मसत्यत्व, जन्मप्रकार, 
 
 questions have to be understood as regarding these aspects only.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna asked: “Your (Lord Sri-Krishna’s) birth is much later (almost at the same time as my birth) and quite earlier is the birth of Sun God, Vivasvaan and Ikshvaaku. How am I to understand it as true that You taught this Yoga in the beginning to Sun God?”
+</details>
 </details>
 
 </div>
@@ -972,116 +1041,131 @@ questions have to be understood as regarding these aspects only.
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥4.4॥ **अपरम्** अर्वाक् वसुदेव-गृहे **भवतो जन्म**।  
-परं पूर्वं सर्गादौ **जन्म** उत्पत्तिः **विवस्वतः** आदित्यस्य।  
-तत् **कथम् एतत् विजानीयाम्** अविरुद्धार्थतया यः **त्व**मेव **आदौ प्रोक्तवान्** इमं योगं  
-स **एव** इदानीं मह्यं प्रोक्तवान् असि **इति**॥  
-या वासुदेवे अनीश्वरा सर्व-ज्ञाशङ्का मूर्खाणाम् तां परिहरन् **श्री-भगवान् उवाच**  
-यद् अर्थो ह्यर्जुनस्य प्रश्नः श्री-भगवानुवाच
-</details>
+॥4.4॥ **अपरम्** अर्वाक् वसुदेव-गृहे **भवतो जन्म**।   
+परं पूर्वं सर्गादौ **जन्म** उत्पत्तिः **विवस्वतः** आदित्यस्य।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.4॥ **अपरम्** अर्वाक् वसुदेवगृहे **भवतो जन्म**। परं पूर्वं सर्गादौ **जन्म** उत्पत्तिः **विवस्वतः** आदित्यस्य। तत् **कथम् एतत् विजानीयाम्** अविरुद्धार्थतया यः **त्व**मेव **आदौ प्रोक्तवान्** इमं योगं स **एव** इदानीं मह्यं प्रोक्तवानसि **इति**॥ या वासुदेवे अनीश्वरासर्वज्ञाशङ्का मूर्खाणाम् तां परिहरन् **श्रीभगवानुवाच** यदर्थो ह्यर्जुनस्य प्रश्नः श्रीभगवानुवाच
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.4 Bhavatah, Your; janma, was aparam, later, in the abode of Vasudeva;
-(whereas) the birth vivasvatah, of Visvasvan, the Sun; was param,
-earlier, in the beginning of creation. Therefore, katham, how; vijanyam,
-am I to understand; etat, this, as not inconsistent; iti, that; tvam,
-You, yourself; who proktavan, insturcted this Yoga; adau, in the
-beginning, are the same person who are now teaching me; By way of
-demolishing the doubt of fools with regard to Vasudeva, that He has no
-God-hood and omniscience-to which very purpose was Arjuna's estion-
+4.4 Bhavatah, Your; janma, was aparam, later, in the abode of Vasudeva; (whereas) the birth vivasvatah, of Visvasvan, the Sun; was param, earlier, in the beginning of creation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.4॥ भगवान्ने असङ्गत कहा ऐसी धारणा किसीकी न हो जाय अतः उसको दूर करनेके
-लिये शङ्का करता हुआसा अर्जुन बोला आपका जन्म तो अर्वाचीन है अर्थात् अभी
-वसुदेवके घरमें हुआ है और सूर्यकी उत्पत्ति पहले सृष्टिके आदिमें हुई थी।
-तब मैं इस बातको अविरुद्धार्थयुक्त ( सुसङ्गत ) कैसे समझूँ कि जिन आपने इस
-योगको आदिकालमें कहा था वही आप मुझसे कह रहे हैं।
+॥4.4॥ भगवान्ने असङ्गत कहा ऐसी धारणा किसीकी न हो जाय अतः उसको दूर करनेके लिये शङ्का करता हुआसा अर्जुन बोला आपका जन्म तो अर्वाचीन है अर्थात् अभी वसुदेवके घरमें हुआ है और सूर्यकी उत्पत्ति पहले सृष्टिके आदिमें हुई थी।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.4॥ भगवति लोकस्यानीश्वरत्वशङ्कां निवर्तयितुं चोद्यम् उद्भावयति
-**भगवतेति।** परिहारार्थं भगवतो मनुष्यवद् अवस्थितस्यानीश्वरत्वम् उपेत्य
-तद् वचने शङ्कित-विप्रतिषेधस्येतिशेषः।  
-भगवतो निज-रूपम् उपेत्य नेदं चोद्यं-किंतु
-लीलाविग्रहं गृहीत्वेति वक्तुं चोद्यम् इवेत्युक्तम्।  
-एतच्छब्दार्थम् एव
-स्फुटयति **यस्त्वम् इति।**
+॥4.4॥ भगवति लोकस्यानीश्वरत्वशङ्कां निवर्तयितुं चोद्यम् उद्भावयति **भगवतेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उङ्गळुडैय जऩ्ममाऩदु वसुदेवरुडैय क्रुहत्तिल् पिऩ्ऩाल् उण्डाऩदु, आऩाल् सूरियऩुडैय जऩ्ममो सिरुष्ट्टियिऩ् आदिगालत्तिलेये उण्डाऩदु।
+
+</details>
+
+</details>
+
+  
+तत् **कथम् एतत् विजानीयाम्** अविरुद्धार्थतया यः **त्व**मेव **आदौ प्रोक्तवान्** इमं योगं  
+स **एव** इदानीं मह्यं प्रोक्तवान् असि **इति**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, katham, how; vijanyam, am I to understand; etat, this, as not inconsistent; iti, that; tvam, You, yourself; who proktavan, insturcted this Yoga; adau, in the beginning, are the same person who are now teaching me; By way of demolishing the doubt of fools with regard to Vasudeva, that He has no God-hood and omniscience-to which very purpose was Arjuna's estion-
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परिहारार्थं भगवतो मनुष्यवद् अवस्थितस्यानीश्वरत्वम् उपेत्य तद् वचने शङ्कित-विप्रतिषेधस्येतिशेषः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नीङ्गळे मुदलिल् इन्द ञाऩयोगत्तै कूऱिऩीर्गळ् अदैये नीङ्गळ् ऎऩ् पॊरुट्टु कूऱिक्कॊण्डिरुक्किऱीर्गळ् ऎऩ्बदै विरुत्त मऱ्ऱदाग माऱुबाडु अऱ्ऱदाग ऎव्वाऱु अऱिवेऩ्? ऎऩ्ऱु।
+
+</details>
+
+</details>
+
+  
+या वासुदेवे अनीश्वरा सर्व-ज्ञाशङ्का मूर्खाणाम् तां परिहरन् **श्री-भगवान् उवाच**  
+यद् अर्थो ह्यर्जुनस्य प्रश्नः श्री-भगवानुवाच
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तब मैं इस बातको अविरुद्धार्थयुक्त ( सुसङ्गत ) कैसे समझूँ कि जिन आपने इस योगको आदिकालमें कहा था वही आप मुझसे कह रहे हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवतो निज-रूपम् उपेत्य नेदं चोद्यं-किंतु लीलाविग्रहं गृहीत्वेति वक्तुं चोद्यम् इवेत्युक्तम्। एतच्छब्दार्थम् एव स्फुटयति **यस्त्वम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पगवाऩागिय वासुदेवरुडैय विषयत्तिल् मूडर्गळुक्कु एऱ् पडुम् कडवुळ् इल्लै, अवर् सर्वक्ञर् इल्लै ऎऩ्ऱु एऱ्पडुम् सङ् गैयै नीक्कुवदऱ्काग अर्जुऩऩुडैय विऩा अमैन्ददु। अन्द सन्देहत्तै नीक्कुवदऱ्काग पगवाऩ् कूऱुगिऱार्।
+
+श्रीबगवाऩुवास
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥4.4॥ भगवद्-देहस्य वसुदेवादुत्पत्तिं मन्वानो ऽर्जुन उवाच **अपरम् इति।**
-अपरमर्वाक्कालिकं परं बहु-कालिकं विजानीयाम्।  
-यद्यपि शब्दाद् अयम् अर्थो
-ज्ञातस् तथापि विरुद्धस्य वाक्यस्याबोधकत्वात्  
-कथम् एतद् विजानीयामित्युक्तम्।
-पद-योजना स्पष्टा।
+॥4.4॥ भगवद्-देहस्य वसुदेवादुत्पत्तिं मन्वानो ऽर्जुन उवाच **अपरम् इति।** अपरमर्वाक्कालिकं परं बहु-कालिकं विजानीयाम्।  
+यद्यपि शब्दाद् अयम् अर्थो ज्ञातस् तथापि विरुद्धस्य वाक्यस्याबोधकत्वात्  
+कथम् एतद् विजानीयामित्युक्तम्। पद-योजना स्पष्टा।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥4.4॥ भगवति वासुदेवे मनुष्यवत् स्थिते याऽनीश्वरत्वा सर्व-ज्ञत्वशङ्का
-मूर्खाणां तत्-परिहाराय चोद्यम् इव कुर्वन्नर्जुन उवाच।  
-भवतो जन्मापरं
-अर्वाचीनं वसुदेव-ग्रहे।  
-विवस्वतो जन्म परं पूर्वं सर्गादौ।
-तत् तस्माद् एतज्ज्ञानं त्वमेवादौ प्रोक्तवान् इति कथं विजानीयाम्।  
-यत्तु
-अपरमतिहीनं न मनुष्यत्वात् परम् उत्कृष्टं च देवत्वात् इति तत्तु त्वम् आदौ
-प्रोक्तवान् इति वाक्य-शेष-विरोधाद् उपेक्ष्यम्।  
-भाष्यस्योपलक्षण-परत्वेन
-तद् अविरोधेन वा ग्राह्यम्।  
-आदित्यं प्रत्य्-उपदेष्टा सर्वज्ञ ईश्वरस्त्वं तु
-तद् अन्यत्वाद् अनीश्वरः।  
-तत एवासर्वज्ञश् चेत्य् एवं तस्माद् विरुद्धम् इदम् अहम् आदौ
-प्रोक्तवान् इति।
+॥4.4॥ भगवति वासुदेवे मनुष्यवत् स्थिते याऽनीश्वरत्वा सर्व-ज्ञत्वशङ्का मूर्खाणां तत्-परिहाराय चोद्यम् इव कुर्वन्नर्जुन उवाच।  
+भवतो जन्मापरं अर्वाचीनं वसुदेव-ग्रहे।  
+विवस्वतो जन्म परं पूर्वं सर्गादौ। तत् तस्माद् एतज्ज्ञानं त्वमेवादौ प्रोक्तवान् इति कथं विजानीयाम्।  
+यत्तु अपरमतिहीनं न मनुष्यत्वात् परम् उत्कृष्टं च देवत्वात् इति तत्तु त्वम् आदौ प्रोक्तवान् इति वाक्य-शेष-विरोधाद् उपेक्ष्यम्।  
+भाष्यस्योपलक्षण-परत्वेन तद् अविरोधेन वा ग्राह्यम्।  
+आदित्यं प्रत्य्-उपदेष्टा सर्वज्ञ ईश्वरस्त्वं तु तद् अन्यत्वाद् अनीश्वरः।  
+तत एवासर्वज्ञश् चेत्य् एवं तस्माद् विरुद्धम् इदम् अहम् आदौ प्रोक्तवान् इति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥4.4॥ या भगवति वासुदेवे मनुष्यत्वेनासर्वज्ञत्वानित्यत्वाशङ्का मूर्खाणां
-तामपनेतुमनुवदन्नर्जुन आशङ्कते  
-अपरमल्प-कालीनमिदानींतनं वसुदेव-गृहे भवतो
-जन्म शरीर-ग्रहणं विहीनं च मनुष्यत्वात् परं बहु-कालीनं सर्गादि-भवं उत्कृष्टं
-च देवत्वात् विवस्वतो जन्म।  
-अत्रात्मनो जन्माभावस्य
-प्राग्व्युत्पादितत्वाद्देहाभिप्रायेणैवार्जुनस्य प्रश्नः।  
-अतः
-कथम् एतद् विजानीयामतिविरुद्धार्थतया।  
-एतच्छब्दार्थम् एव विवृणोति त्वम् आदौ
-प्रोक्तवान् इति।  
-त्वमिदानींतनो मनुष्यो ऽसर्वज्ञः सर्गादौ पूर्वतनाय
-सर्व-ज्ञायाद् इत्याय प्रोक्तवान् इति विरुद्धार्थम् एतद् इति भावः।  
-अत्रायं
-निर्गलितो ऽर्थः एतद् देहावच्छिन्नस्य  
-तव देहान्तरावच्छेदेन वा आदित्यं
-प्रत्य्-उपदेष्टृत्वं एतद् देहेन वा।  
+॥4.4॥ या भगवति वासुदेवे मनुष्यत्वेनासर्वज्ञत्वानित्यत्वाशङ्का मूर्खाणां तामपनेतुमनुवदन्नर्जुन आशङ्कते  
+अपरमल्प-कालीनमिदानींतनं वसुदेव-गृहे भवतो जन्म शरीर-ग्रहणं विहीनं च मनुष्यत्वात् परं बहु-कालीनं सर्गादि-भवं उत्कृष्टं च देवत्वात् विवस्वतो जन्म।  
+अत्रात्मनो जन्माभावस्य प्राग्व्युत्पादितत्वाद्देहाभिप्रायेणैवार्जुनस्य प्रश्नः।  
+अतः कथम् एतद् विजानीयामतिविरुद्धार्थतया।  
+एतच्छब्दार्थम् एव विवृणोति त्वम् आदौ प्रोक्तवान् इति।  
+त्वमिदानींतनो मनुष्यो ऽसर्वज्ञः सर्गादौ पूर्वतनाय सर्व-ज्ञायाद् इत्याय प्रोक्तवान् इति विरुद्धार्थम् एतद् इति भावः।  
+अत्रायं निर्गलितो ऽर्थः एतद् देहावच्छिन्नस्य  
+तव देहान्तरावच्छेदेन वा आदित्यं प्रत्य्-उपदेष्टृत्वं एतद् देहेन वा।  
 नाद्यः।  
-जन्मान्तरानुभूतस्यासर्वज्ञेन
-स्मर्तुमशक्यत्वात्।  
+जन्मान्तरानुभूतस्यासर्वज्ञेन स्मर्तुमशक्यत्वात्।  
 अन्यथा ममापि जन्मान्तरानुभूत-स्मरण-प्रसङ्गः।  
-तव मम च
-मनुष्यत्वेनासर्व-ज्ञत्वाविशेषात्।  
-तद् उक्तम् अभियुक्तैःजन्मान्तरानुभूतं च न
-स्मर्यते इति।  
+तव मम च मनुष्यत्वेनासर्व-ज्ञत्वाविशेषात्।  
+तद् उक्तम् अभियुक्तैःजन्मान्तरानुभूतं च न स्मर्यते इति।  
 नापि द्वितीयः।  
 सर्गादाविदानींतनस्य देहस्यासद्भावात्।  
-तद् एवं
-देहान्तरेण सर्गादौ सद्-भाव-संभवे ऽपीदानीं तत्-स्मरणानुपपत्तिः।  
-अनेन देहेन
-स्मरणोपपत्तावपि सर्गादौ सद्-भावानुपपत्तिर्  
-इत्य-सर्व-ज्ञत्वानित्यत्यत्वाभ्यां
-द्वावर्जुनस्य पूर्व-पक्षौ।
+तद् एवं देहान्तरेण सर्गादौ सद्-भाव-संभवे ऽपीदानीं तत्-स्मरणानुपपत्तिः।  
+अनेन देहेन स्मरणोपपत्तावपि सर्गादौ सद्-भावानुपपत्तिर्  
+इत्य-सर्व-ज्ञत्वानित्यत्यत्वाभ्यां द्वावर्जुनस्य पूर्व-पक्षौ।
 </details>
 
 <details><summary>रामरायः - ४</summary>
@@ -1105,6 +1189,12 @@ God-hood and omniscience-to which very purpose was Arjuna's estion-
 <details><summary>Mahadeva Sastri</summary>
 
 Later is Thy birth, and prior the birth of Vivasvat; how am I to understand that Thou taughtest this Yoga in the beginning?
+
+In order not to leave in anybody's mind an impression that an inconsistent statement has been made by the Lord, and with a view to avoid that impression, Arjuna asks as though he were to raise an objection:
+
+Thy birth is later, in the house of Vasudeva; Vivasvat's (Âditya's) birth is prior, in the beginning of evolution; how, then, am I to reconcile the statements that Thou taughtest this Yoga in the beginning (to Vivasvat), and that Thou, the self-same person, hast now taught it to me?
+
+To remove—as was the aim of Arjuna's question—from the ignorant the impression that Vâsudeva was not the Omnipotent and the Omniscient, the Blessed Lord says:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1135,6 +1225,24 @@ Later is Thy birth, and prior the birth of Vivasvat; how am I to understand that
 ’ इति स्मृति-प्रकटित-महिमा सर्वेश्वरः श्री-भगवान् स्वस्मिन्ननीश्वरत्वासर्वज्ञत्वशङ्कामुन्मूलयन्  
 तद् एतन्निष्ठाद्वयं विवस्वते रूपान्तरेणोपदिश्टवानित्युवाच--
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+४ ॥ सर्वं हि वाक्यं सावधारणमिति तवेत्युक्तौ तवैवेति प्रतीयते तच्चासङ्गतमन्येषामपि जीवाना जन्मनामतीतत्वादत आह - तव चेत्युपेत्यादि । जीवैक्याभिप्रायेण वेति । तथाच तवेत्युक्त्यैव सर्वप्रतीतेरुपलक्षणाभावेऽपि न क्षतिरिति भावः । संबोधनद्वयेनेति । अर्जुनेत्यनेनावरणशक्तिः । परंतपेत्यनेन शत्रुहननतत्प्रवृत्त्यादेः कार्यस्यावगमात्तदनुकूलविक्षेपशक्तिं विना तदसंभवात् विक्षेपशक्तिरर्जुनोपाध्यज्ञानगता दर्शितेत्यर्थः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+किमेतद्देहेन तवादित्यं प्रत्युपदेशः, किं वा देहान्तरेण ? अत्र आह— अपरमिति । भवतो वसुदेवस्य गृहे जन्म शरीरग्रहणमपरमर्वाचीनम्, इदानींतनमिति यावत् । विवस्वतस्तु जन्म परं पूर्वकालीनम् । अतस्त्वमादौ प्रोक्तवानित्येतत्कथमविरुद्धं विजानीयाम्? इदानंतनस्य तव पूर्वतनमादित्यं प्रत्येतद्देहेनोपदेष्टृत्वं विरुद्धमित्यर्थः । देहान्तरेणोपदेश इति पक्षेऽप्येतदेवोत्तरमावर्तनीयम्— कथमेतद्विजानीयां त्वमादौ प्रोक्तवानितीति । देहान्तरीयवृत्तान्तस्यैतद्देहे स्मरणमयुक्तम्, अन्यथा ममापि तत्प्रसङ्गात्; अतो देहान्तरेण प्रोक्तवानिति विरुद्धमित्यभिप्रायः । ननु देहान्तरवृत्तान्तस्मरणं महतामस्तीति प्रसिद्धम्; अहं च महान्दिव्यः पुरुष इति बाल्यप्रभृत्यमानुषमदीयचरित्रदर्शिनस्तव स्फुटमेवेति कथमेवं प्रश्नः? क्रियत इति शङ्कायामप्येतदेवोत्तरम्— कथमेतद्विजानीयां त्वमादौ प्रोक्तवानीति । अयमर्थः— सत्यमेव दिव्यपुरुषाणां जन्मान्तरीयस्मृतिरस्तीति । त्वमपि किं ताद्दश एव कश्चिद्दिव्यपुरुषः, किं वा साक्षात्परमेव ब्रह्म? नाद्यः; आदित्यस्यापि दिव्यपुरुषत्वेन माहानुभाव्यस्य श्रुतिपुराणादिप्रसिद्धया तं प्रति ततोऽधिकस्य परमेश्वरस्यैवोपदेष्ट्त्वौचित्येन तत्समानमहिमस्वभावस्य तव तदनुपपत्तेः । नान्त्यः; परमेश्वरत्वे तव कर्मपरवशमनुष्यजन्माद्ययोगादिति । सोऽयमर्थः सर्वोऽपि कथं त्वं प्रोक्तवानित्यनेन गर्भीकृत इत्यवगन्तव्यम्, अग्रेगतभगवदुत्तरानुसारेण प्रश्नार्थनिश्चयौचित्यादिति । यत्त्वत्र रामानुजेनोक्तम्— ऽनैवमिह प्रश्नार्थः संभवति । तथा हि— अर्जुनः किल भगवन्तं परब्रह्मत्वेन जानात्येव;
+
+ऽपरं ब्रह्म परं धाम पवित्रं परमं भवान्ऽ इति तेनैव वक्ष्यमाणत्वात्, युधिष्ठिरराजसूयादिषु भीष्माद्यैवेदितभगवत्पारम्यत्वाच्च । न ह्येतादृशस्यार्जुनस्य भगवति ऽअपरं भवतो जन्मऽ इत्यादिप्रश्नो युक्तः। किं तु परब्रह्मणस्तव किमिन्द्रजालवन्मिथ्याभूतमेव जन्म, किं वा सत्यमिति प्रश्नार्थःऽ इति, तदसत्; ऽसखेति मत्वा प्रसभं यदुक्तं हे कृष्ण हे यादव हे सखेति। अजानता महिमानं तवेदं मया प्रमादात्प्रणयेन वापि ॥ यच्चावहासार्थमसत्कृतोऽसि विहारशय्यासनभोजनेषु। एकोऽथवाप्यच्युत तत्समक्षं तत्क्षामये त्वामहमप्रमेयम्ऽ इत्यादिभिर्जुनवचनैस्तस्य विश्वरूपदर्शनात्प्राग्भगवत्यपरिमितबलपराक्रमशाली योगादिलब्धदिव्यशक्तिः कश्चिदयं महान्पुरुषस्तैस्तैरीश्वरत्वेन स्तूयत इत्येव निश्चयः, विश्वरूपदर्शनानन्तरं तु परब्रह्मत्वनिश्चय इत्यस्यार्थस्य द्वितीयाध्याये ऽन त्वेवाहं जातु नासम्ऽ इत्यत्र प्रतिपादितत्वेन ऽपरं ब्रह्म परं धामऽ इत्यस्यापि ऽपुरुषं शाश्वतं दिव्यमादिदेवमजं विभुम्। आहुस्त्वामृषयः सर्वे देवर्षिर्नारदस्तथाऽ इत्युत्तरवाक्यानुसारेण नारदायुक्तपरब्रह्मत्वानुवादमात्ररूपतया ताद्दशस्यार्जुनस्य भगवन्तं प्रति ऽअपरं भवतो जन्मऽ इति यथोक्तप्रश्नविरोधात्, आदित आरभ्यैवार्जुनस्य भगवति ब्रह्मत्वनिश्चये परब्रह्मैव स्वसाह्यार्थं निजरथमधितिष्ठतीति निश्चयवतस्तस्य ऽयद्वा जयेम यदि वा नो जयेयुःऽ इति संदेहायोगाच्च। किं च तिष्ठत्विदमस्मदीयप्रश्नव्याख्यानम्। त्वदीयं तु विचारणीयम्। त्वया हि सर्वेश्वरस्य मानुष्यं जन्म किं मिथ्याभूतं किं वा सत्यमिति प्रश्नार्थो वर्णितः।
+
+तत्र न तावदयमर्थः प्रश्नश्लोकाक्षरैरवगम्यते, ऽभगवतो जन्मापरं विवस्वतस्तु जन्म परम्, तत्कथं त्वमादौ प्रोक्तवान्?ऽ इत्युक्त्या जन्म मिथ्या सत्यं वेत्यस्यार्थस्याप्रतीतेः । नाप्युत्तरश्लोकाक्षरारूढोऽयमर्थः, ऽबहूनि मम तव च जन्मान्यतीतानि, तान्यहं वेद्मि, न तु त्वम्ऽ इत्युक्त्या तत्राप्यस्यार्थस्याप्रतीतेः । न च प्रश्नोत्तरयोः शब्दतोऽनवगतोऽप्ययमर्थोऽभिप्रायतोऽवगम्यत इति युक्तम्, अभिप्रायस्यापि शब्दानुसारित्वात् । न च ऽबहूनि जन्मानि व्यतीतानिऽ इत्युक्त्या जन्मसत्यत्वं प्रतीयत इति युक्तम्, ऐन्द्रजालिकेन पुनः पुनः सृष्ट्वोपसंहियमाणेषु गजादिषु बहवो जाता गजा इत्यादिव्यवहारात् ऽअजोऽपि सन्नात्ममायया संभवामिऽ इत्युत्तरश्लोके जन्मनो मायिकत्वप्रदर्शनेन मिथ्यात्वस्यैवोक्तेश्च, जन्मनः सत्यत्वे तद्विरोध्यजन्मनो मिथ्यात्वेन तत्सत्यत्वप्रतिपादकानाम् ऽअजो नित्यःऽ इत्यादीनामप्रामाण्यप्रसङ्गाच्च जन्मवन्मरणस्यापि सत्यत्वापाताच्चेति धिगेतदमङ्गल्यमशब्दार्थव्याख्यानम् । अतो भगवत्पादभाष्यनिष्कर्षरूपो यथोक्त एव प्रश्नश्लोकार्थ इत्यास्तां तावत्प्रस्तुतमनुसरामः । यदुक्तम्—सर्गादावादित्यं प्रति नैतदेहेनोपदेशः संभवति तदानीमेतद्देहाभावात्, नापि देहान्तरेण इदानीं तत्स्मरणायोगादिति; तत्र देहान्तरेणैवोपदेशः; न चेदानीं तत्स्मरणायोगः, अविद्यावृत्तस्य तव जन्मान्तरीयस्मरणासंभवेऽप्यखण्डसार्वज्ञ्यनिषेधः परमेश्वरस्य मम तत्संभवादिति
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अपरमिति । हे कृष्ण ! भवतः तव जन्म वसुदेवगृहे शरीरग्रहणं अपरं अल्पकालीनं अस्ति । विवस्वतः सूर्यस्य जन्म परं बहुकालीनं अस्ति । त्वं आदौ प्रथमं विवस्वते सूर्याय योगं प्रोक्तवान् इति एवं अहं एतत् त्वद्वाक्यं कथं विजानीयाम् कथं ज्ञातुं शक्नुयाम् ? ।
 </details>
 </details>
 
@@ -1145,24 +1253,47 @@ Later is Thy birth, and prior the birth of Vivasvat; how am I to understand that
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥4.4॥ मयि सर्वाणि 3।30 इत्युक्तम्। तन्माहात्म्यमादितो ज्ञातुं पृच्छति
-अपरमिति।
+॥4.4॥ मयि सर्वाणि 3।30 इत्युक्तम्। तन्माहात्म्यमादितो ज्ञातुं पृच्छति अपरमिति।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥4.4॥ ननुनत्वेवाहं 2।12 इत्यादिना
-सर्वप्रकारेणोत्पत्तिविनाशराहित्यमुक्तं भगवतः तच्छ्रुत्वा कथंअपरं इति
-पृच्छति इत्यत आह **मयी**ति। **तन्माहात्म्य**मित्युपलक्षणम्। आदितः
-प्रमितिकारणतः। मयि सर्वाणि 3।30 इत्यत्र परमेश्वरस्य माहात्म्यं
-पूज्यत्वादिलक्षणमुक्तम्। अर्जुनस्य पूजकत्वादिकम्। तमिममीश्वरजीवयोः
-पूज्यपूजकत्वादिना भगवताऽङ्गीकृतं भेदं प्रमाणेन ज्ञातुमेवं
-पृच्छतीत्यर्थः।
+॥4.4॥ ननुनत्वेवाहं 2।12 इत्यादिना सर्वप्रकारेणोत्पत्तिविनाशराहित्यमुक्तं भगवतः तच्छ्रुत्वा कथंअपरं इति पृच्छति इत्यत आह **मयी**ति। **तन्माहात्म्य**मित्युपलक्षणम्। आदितः प्रमितिकारणतः। मयि सर्वाणि 3।30 इत्यत्र परमेश्वरस्य माहात्म्यं पूज्यत्वादिलक्षणमुक्तम्। अर्जुनस्य पूजकत्वादिकम्। तमिममीश्वरजीवयोः पूज्यपूजकत्वादिना भगवताऽङ्गीकृतं भेदं प्रमाणेन ज्ञातुमेवं पृच्छतीत्यर्थः।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+इदानीन्तनत्वाद्भगवतो विवस्वतः प्राचीनत्वात् कथं तदुपदेष्ट्रत्वमिति पृच्छति "अपरमिति "। तत्रार्जुनस्य भगवदज्ञानित्वप्रतीतेः प्रागुक्तानुपपत्तिरित्यत आह ॥ जानन्तोऽपीति ॥ नैवं प्रश्नेनार्जुनो भगवन्तमनादिनित्यं न जानातीति कल्प्यम् । जानन्तोऽपीति वचनात् प्रश्नस्य विशेषज्ञानाद्यर्थत्वोपपत्तेरिति भावः । स्थापनाय ज्ञातस्य दृढीकरणाय ॥
+
+५ ॥
+
+जन्मान्यतीतानि चेत्तर्हि न जननमरणराहित्यं भवतः । तथाच "अविनाशि तु "इत्युक्तविरोध इत्यत उच्यते "अजोऽपि "इति । तत्र "आत्ममायया "इत्येतदज्ञानवशादित्यन्यथाप्रतीतिनिरासाय व्याचष्टे ॥ आत्मेति ॥ नात्रात्ममाययेत्यज्ञानवशादित्युच्यते । सर्वमानविरोधात् । अपि तु अवतारे परप्रेरणानिवारणाय महामायेत्यादिना मायापदोदितस्वेच्छानिबन्धनत्वमेवोच्यत इत्यर्थः । "प्रकृतिं स्वामधिष्ठाय "इत्येतत् प्राकृतशरीरलाभेनेत्यन्यथाप्रतीतिनिरासायानुद्य प्रकृतिपदं व्याचष्टे ॥ प्रकृतिमिति ॥ नात्र प्राकृतशरीरलाभोऽभिधीयते । श्रुत्यादिविरोधस्योक्तत्वात् । किन्तु "अवतरसि चेत् प्रयोजनेन भाव्यम् । तथाच नानवाप्तमित्युक्तविरोधः "त्यिआशंकापरिहाराय प्रयोजनाभावेऽप्यवतारादिकं तादृशस्वभावत्वाद्युज्यत इत्येवोच्यत इति भावः । भवेदयमर्थो यदि हरेरवतारादि प्रयोजनं विना स्वभावादेवेति सिद्धं स्यात्तदेव कुत इत्यत आह ॥ देवस्येति ॥ स स्वभावश्च अयं देव एव न तु ततो भिन्न इत्यर्थः ।
+
+अस्तु विष्णोः स्वभावादेव व्यापारः । तथाप्यत्र प्रकृतिपदं कुतः स्वभाववाचीत्यत आह ॥ अत एवेति ॥ यतोऽत्र प्रकृतिपदं सावभाववाच्यत एव स्वामिति विशेषणं प्रयुक्तम् । केवलमन्यार्थत्वे स्वाधीनत्वस्य ममेत्यसाधारणशब्देनाभिधानं विनोभयसाधारणमेतन्न स्यादित्यर्थः । एतमेव न्यायमस्यत्राप्यतिदिशति ॥ प्रकृतिमिति ॥ इत्यादिषु च स्वशब्देन विशेषणमत एवेत्यर्थः । यदि प्रकृतिपदं स्वभाववाचि तर्हि "मयाऽध्यक्षेण प्रकृतिः ", "प्रकृतिं विद्धि "इत्यत्रापि किं स्वभाववाचीत्यपेक्षायामाह ॥ मयेति ॥ अतः स्वभावादन्यैव तत्र प्रकृतिरिति शेषः । अन्यत्वे हेत्वन्तरं चाह ॥ प्रकृतिमिति
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Arjuna said: Later was Thy birth; earlier the birth of Vivasvân; how should I then understand this that Thou didst teach (it) to him in the beginning (in times past.).
+
+V. How: on what authority; the question here as shown in the Avatarika is about the authority or proof for the fact that the Lord and the soul are separate. Hence it is easy to see that the question is sensible: otherwise, Arjuna should be taken to have forgotten all that has been told him from the very beginning about the eternal and indestructible nature of the Lord.
+
+A. Accordingly, the Lord who perceives the intent of the question points out that he knows every thing and the other is ignorant. Otherwise, it would have been a sufficient answer to say, "Many are the births of Mine in the past," and it would be useless to say "as well as those of thine, &c."
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+अपरं भवतो जन्म परं जन्म विवस्वत इत्यत्र अपरम् अल्प- कालीनम्, त(त्व?)दवतारस्य इदानीं जातत्वात् । परं बहुकालीनम्, सूर्यस्यादौ सृष्टत्वात् ।
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+"जानन्तोऽपि विशेषार्थज्ञानाय स्थापनाय वा । पृच्छन्ति साधवो यस्मात्तेन पृच्छसि पार्थव ॥ " इत्याग्नेयवचनान्नार्जुनो भगवन्तं न जानाति ॥ ४ ॥ ५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अल्पकालिकमिदानीमेव वसुदेवगेहे भवतो जन्म। परं बहुकालिकं सृष्ट्यादौ विवस्वतो जन्म। अतः कथमेतद् विजानीयाम् ? अविरुद्धार्थकत्या। एतच्छब्दार्थमाह - त्वमिति ॥ इदानीन्तनः त्वं सृष्ट्यादौ कथं प्रोक्तवान्। विरुद्धमेतद्भातीति भावः । स्वस्य सर्वज्ञत्वं सर्वज्ञप्रमाविषयत्वेन जन्मनां सत्यत्वं प्राच्यामिन्दोरिवाविर्भावमात्रत्वं चाह - बहूनीति ॥ ज्ञानकर्माधिकारं हि सम्यङ्निर्णाय माधवः। सन्न्यासं कर्मणां ब्रूते पञ्चमे करुणानिधिः॥ तत्र तृतीये ज्ञानानधिकृतस्य कर्मावश्यकृतान्तरुचिकृतस्य लोकसङ्ग्रहाद्यर्थं कर्मानुष्ठानं भवेत्। नत्वावश्यकत्वेनेत्युक्तम्। ज्ञानिनः कर्माधिकारे निश्चिते प्रारब्धवशात् कर्मानुष्ठानं सन्न्यासो वेति चतुर्थे निर्णीतम्। ‘तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसा नाशकेन’¹ इत्यादिश्रुतेः, ‘सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते’² इति भगवदुक्तेश्च ज्ञानार्थानि सर्वकर्माणि। तथा कर्मसन्न्यासोऽपि ज्ञानार्थं श्रूयते ‘एतमेव³ प्रव्राजिनो लोकमिच्छन्तः प्रव्रजन्ति’ ‘शान्तो दान्त उपरतस्तितिक्षुः समाहितो भूत्वाऽऽत्मन्येवात्मानं पश्येत्’⁴ ‘त्यजतैव हितं ज्ञेयं त्यक्तुः ⁵ प्रत्यक् परं पदम्’ ‘सत्यानृते सुखदुःखे वेदानिमं लोकममुञ्च परित्यज्यात्मानमन्विच्छेत्’ इत्यादौ। तत्रैकमेवाज्ञं जिज्ञासुं प्रति ज्ञानार्थत्वेन कर्मतत्यागयोर्विधानात्, तयोश्च युगपदनुष्ठानासम्भवात् मम किमिदानीमनुष्ठेयम् ? इति सन्दिहानोऽर्जुनः पृच्छति - सङ्ख्या सम्यगात्मबुद्धिः, तां निष्पादयतीति साङ्ख्यः = सन्न्यासः, योगः = कर्मानुष्ठानम्, तौ पृथक्फलौ बालाः शास्त्रार्थविवेकज्ञानशून्याः प्रवदन्ति न पण्डिताः। एकमपि सन्न्यासकर्मणोर्मध्ये सम्यक् अवस्थितः स्वाधिकारानुरूपेण सम्यक् यथाशास्त्रं कृतवान् सन् उभयोः फलं ज्ञानाद्युत्पत्तिद्वारा² विन्दते । कथम् ? तत्राह - यदिति॥
 </details>
 </details>
 
@@ -1200,18 +1331,14 @@ Arjuna said: Later was Thy birth; earlier the birth of Vivasvân; how should I t
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥4.4॥ अत्र भगवदवतारयाथात्म्यगर्भितं प्रश्नं चिकीर्षुर्विवस्वन्तं प्रति
-त्वदुपदेशो न सम्भवतीति मिषेणार्जुन उवाच अपरमिति। अर्वाचीनं परमं कालीनं
-सूर्यस्य जन्म। अत एतत्सम्भावनारूपं कथं विजानीयामिति।
+॥4.4॥ अत्र भगवदवतारयाथात्म्यगर्भितं प्रश्नं चिकीर्षुर्विवस्वन्तं प्रति त्वदुपदेशो न सम्भवतीति मिषेणार्जुन उवाच अपरमिति। अर्वाचीनं परमं कालीनं सूर्यस्य जन्म। अत एतत्सम्भावनारूपं कथं विजानीयामिति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥4.4॥ एवं श्रुत्वा ऽर्जुनो भगवतो ऽलौकिक-स्वरूपत्वाद् विवस्वतो लौकिकत्वात् - किमर्थं भक्तिं विहाय कर्म-योगं भगवान् उक्तवानिति जिज्ञासया पृच्छति अपरम् इति।
 
-मवतो जन्म प्राकट्यमपरं न विद्मते परमुत्कृष्टं पूर्वं वा यस्मात्तादृशम्
-विवस्वतो जन्म परमुत्कृष्टं पश्चाज्जातं वा इति हेतोस्त्वमादौ तस्मै योगं
-कथं किमभिप्रायेण प्नोक्तवानेतदहं विजानीयां जानामि तथा वदेति भावः।
+मवतो जन्म प्राकट्यमपरं न विद्मते परमुत्कृष्टं पूर्वं वा यस्मात्तादृशम् विवस्वतो जन्म परमुत्कृष्टं पश्चाज्जातं वा इति हेतोस्त्वमादौ तस्मै योगं कथं किमभिप्रायेण प्नोक्तवानेतदहं विजानीयां जानामि तथा वदेति भावः।
 </details>
 </details>
 
@@ -1221,10 +1348,233 @@ Arjuna said: Later was Thy birth; earlier the birth of Vivasvân; how should I t
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥4.4॥ भगवतो विवस्वन्तं प्रति योगोपदेशासंभवं पश्यन्नर्जुन उवाच
-**अपरमिति।** अपरमर्वाचीनं तव जन्म परं प्राक्कालीनं विवस्वतो जन्म
-तस्मात्तवाधुनिकत्वाच्चिरंतनाय विवस्वते त्वमादौ योगं
-प्रोक्तवानित्येतत्कथमहं विजानीयां ज्ञातुं शक्नुयाम्।
+॥4.4॥ भगवतो विवस्वन्तं प्रति योगोपदेशासंभवं पश्यन्नर्जुन उवाच **अपरमिति।** अपरमर्वाचीनं तव जन्म परं प्राक्कालीनं विवस्वतो जन्म तस्मात्तवाधुनिकत्वाच्चिरंतनाय विवस्वते त्वमादौ योगं प्रोक्तवानित्येतत्कथमहं विजानीयां ज्ञातुं शक्नुयाम्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/04_jnAna-yogaH_brahmArp/04_aparam_bhavato.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+उक्तम् अर्थम् असम्भवं पृच्छति अपरम् इदानीन्तनम् । परं पुरातनम् अतः कथम् एतत् प्रत्येमीति भावः ॥४॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+कृष्णस्य सनातनत्वे सार्वज्ञे च शङ्कमानान् अनभिज्ञान् निराकर्तुम् अर्जुन उवाच अपरम् इति । अपरम् अर्वाचीनं परं पराचीनं तस्माद् आधुनिकस् त्वं प्राचीनाय विवस्वते योगम् उक्तवान् इत्य् एतत् कथम् अहं विजानीयां प्रतीयाम् । अयम् अर्थः -  न खलु सर्वेश्वरत्वेन कृष्णम् अर्जुनो न वेत्ति तस्य नराख्य-तद्-अवतारत्वेन ताद्रूप्यात्, परं धाम परं धाम इत्य् आदि तद्-उक्तेश् च । न त्व् अतत्-सर्वज्ञ-विषयाम् अज्ञ-शङ्काम् अपाकर्तुम् अपरम् इत्य् आदि पृच्छति । सर्वेश्वरः स यथा स्व-तत्त्वं वेत्ति न तथान्यः । ततस् तन्-मुखाम्बुजाद् एव तद्-रूप-तज्-जन्मादि पर्काशनीयं लोक-मङ्गलाय । तद्-अर्थं स्व-महिमानं प्रवदन् विकत्थनतया स नाक्षेप्यः, किन्तु स्तवनीय एव कृपालुतया । तच् च मनुषाकृति-पर-ब्रह्मणस् तव रूपं जन्मादि च लोक-विलक्षणं किं-विधं किम्-अर्थकं किं-कालम् इति विज्ञस्याप्य् आज्ञवत् प्रश्नो ऽयम् अज्ञ-शङ्का-निरासक-प्रतिवचनार्थः ॥४॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/04_jnAna-yogaH_brahmArp/04_aparam_bhavato.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+इमं विवस्वते योगं प्रोक्तवानहमिति भगवतो वचः सर्वेश्वरत्वेन ( सर्वकारणत्वेन ) प्रकृतिकालकर्मादिनियन्तृत्वेनावस्थितस्य परस्य ब्रह्मणः स्वेच्छया वसुदेवगृहेऽवतीर्णस्य जीवेष्वसंभाविताश्चर्यरूपानेकचरितैर्ज्ञातानुभावोऽर्जुनः संभावितं जानन्नपि अनादिपापवासनादूषितमतीनां भगवति वासुदेवे विपरीतभावनावतां तन्नेतरसजातीयजन्मकर्म्मबुद्धिमपाकरणाय भगवज्जन्मकर्म्मयाथात्म्यं भगवन्मुखेनैव निर्णाययितुमुक्तमसंभावितमिव मन्वानोऽर्जुन उवाच-अपरमिति । अपरमर्वाचीनमस्मज्जन्मसमकालं वसुदेवगृहे भवतो जन्म प्रसिद्धं, परं प्राक्कालिकं मन्वादौ विवस्वतो जन्म, तस्मात्तवार्वाचीनत्वान्मनुष्यत्वाच्च प्राचीनाय देवाय विवस्वते त्वमादौ प्रोक्तवानेतत्कथमहं विजानीयां कथं संभावयेयमित्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(अपरं भवतो जन्म परं जन्म विवस्वतः । कथम् एतद् विजानीयां त्वम् आदौ प्रोक्तवान् इति ॥ )
+
+अपरम् इति । भवतो जन्मापरम् इदानीन्तनम् । परम् आदित्यस्य सर्गादौ । कथम् एतद् विजानीयां ज्ञातुं शक्नुयाम् । त्वम् आदौ प्रोक्तवान् इति । यथाविरोधस् तथा मां प्रतिपादयेः ॥ ४ ॥
+
+अमरजीवव्यतिरिक्तेश्वरप्रतिपादनद्वारेणोत्तरं दीयते ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+अर्जुनउवाच ...
+
+भगवतोविवस्वतंप्रतियोगोपदेश-असंभवंपश्यन्निव,
+
+भगवति...
+
+असर्वज्ञ
+
+अनित्यत्वआशङ्कांअपनेतुं -अर्जुनउवाच।
+
+अपरं -इदानींतनं,अल्पकालीनं,मनुष्यत्वात्हीनं,पूजकत्वम्
+
+भवतोजन्म -मनुष्यइवशरीरग्रहणंवसुदेव-गृहे(कारागारे)।
+
+जन्म -देहस्यजननंइतिअर्थः
+
+परं -सर्गादिभवं( "चक्षोःसूर्योअजायत" ),बहुकालीनं,उत्कृष्टं,पूज्यत्वंच
+
+विवस्वतःजन्म-सूर्यस्यप्रादुर्भावः।
+
+कथं-एतत्-विजानीयां ...
+
+विरुद्धार्थंइतिभावः।कथंवैरुद्ध्यमितिचेत्,
+
+1भवान्असर्वज्ञः।सर्वज्ञंसूर्यंप्रतिउपदेष्टृत्वंअसंभवः।
+
+2सर्गादौइदानीन्तनस्यदेहस्यअसद्भावात्एतत्असंभवः।
+
+3पूर्वेजन्मनिइत्युक्ते,जन्मान्तरानुभूतंचनस्मर्यते!
+
+कथं? -
+
+सःपरमेश्वरःत्वमेवइतिकथंविजानीयाम्?
+
+त्वंतदेवज्ञानंमह्यंउक्तवानितिकथंविजानीयाम् ?
+
+आदौ -सृष्ट्यादौ
+
+अथवा
+
+अपरं -आधुनिकं,जीवस्य
+
+परं -प्राचीनं,ईश्वरस्य
+
+(जीवेश्वरभेदंज्ञातुमिच्छामिइत्यभिप्रायः)।
+
+_నన్దిని_
+
+భగవంతుడుచెప్పిందివిరుద్ధంగాకనబడుతున్నదేఅనిఎవరికీఅభిప్రాయం
+
+కలుగగూడదనే ఉద్దేశ్యంతో-ఆక్షేపంగాప్రశ్నిస్తున్నాడాఅన్నట్లు-అర్జునుడు
+
+యీవిధంగాఅంటున్నాడు-
+
+అర్జునఉవాచ-
+
+అపరంభవతోజన్మపరంజన్మవివస్వతః,
+
+కథమేతద్విజానీయాంత్వమాదౌప్రోక్తవానితి.
+
+.................................................
+
+స్థూలార్థము-
+
+సూర్యుడేమోచాలాకాలంక్రిందపుట్టినవాడు;నువ్వాయీమధ్యనేపుట్టినావు.
+
+ఆదిలో-సృష్టిమొదట్లో,నీవుఅతనికిబోధించినావనిఎట్లానమ్మేది?
+
+The Sun was born in the beginning of this creation .
+
+Your birth took place later in the then home of Vasudeva ie a jail !
+
+How can I understand this statement of yours that 'you imparted this yoga to Sun at the beginning of creation' as free from contradiction ?
+
+भवतःYour
+
+जन्मbirth was
+
+अपरम्later ( in the house of Vasudeva , a jail then ) ;
+
+Whereas the birth
+
+विवस्वतःofVivasvaan, sun
+
+परम्was earlier.
+
+Therefore
+
+कथम्how
+
+विजानीयात्am I to understand
+
+एतत्this( as not inconsistent) ;
+
+इतिthat
+
+त्वम्You , who
+
+प्रोक्तवान्instructedthis Yoga
+
+आदौin the beginning.
+
+Your birth was later whereas the birth of Vivasvaan was earlier.
+
+How am Iunderstand this that You instructed him in the beginning?
+
+వివస్వతఃజన్మ-సూర్యునిపుట్టుక
+
+పరమ్-పూర్వమెప్పుడోజరిగింది.
+
+భవతఃజన్మ-నీపుట్టుక
+
+అపరమ్-తరువాతజరిగింది.
+
+ఆదౌ-సృష్టిప్రారంభంలో
+
+త్వమ్-నీవు
+
+ప్రోక్తవాన్ఇతి-చెప్పినావుఅని
+
+కథమ్-ఏవిధంగా
+
+ఏతత్-ఈవిషయాన్ని
+
+విజానీయామ్-గ్రహించవలెను
+
+చర్చ-
+
+"కృష్ణుడాసాధారణరాజు-మనవసుదేవపుత్రుడేకదా!ఆకృష్ణుడుచెప్పిందిఅప్రమాణం"అనిగీతలలోఅవిశ్వాసంఏర్పడుతుంది.ఆగీతాచార్యుడైనభగవంతునియందుఈశ్వరబుద్ధియేర్పడితేనేగీతలలోశ్రద్ధ,భక్తి,ప్రవృత్తీఏర్పడిఅందరూకృతార్థులవుతారు.కావునశ్రీకృష్ణునిపరమేశ్వరత్వం,ఆయనముఖంనుంచేవినిర్గతమయి-ప్రసిద్ధముకావలెననేఆశయంతో"అపరంభవతోజన్మ..."అనిఅర్జునుడుఅంటున్నాడు.
+
+శ్రీకృష్ణనామధేయంపెట్టుకున్ననీజన్మఅర్వాచీనము=ఆధునికము(परंचअर्वाक्च
+
+परार्वाचीపారఅవారశబ్దాలుఅవతలిఒడ్డు,ఇవతలిఒడ్డులపేళ్ళు).
+
+ఎందుకుఅర్వాచీనము? 85సంవత్సరాలక్రితమేకదావసుదేవపుత్రుడుగానీవు
+
+పుట్టినట్లుమేమువిన్నది!
+
+వివస్వతఃజన్మ-विवस्ते-प्रभयाआच्छादयतिइतिविवस्वान्-प्रकाशवान्సర్వజగత్ప్రకాశక తేజస్సుకలవాడు,కనుకవివస్వంతుడంటేసూర్యుడు.ఆయనజన్మప్రాచీనము–
+
+పరమ్-సృష్ట్యాదిలోజరిగింది.ఈవిషయంఎలాతెలిసింది?అంటే,అనాదియైనశ్రుతిचक्षोःसूर्योअजायतవిరాట్పురుషునికంటినుండిసూర్యుడుపుట్టాడుఅంటున్నది.
+
+కనుక,మీయిద్దరిజన్మలలోవ్యత్యాసంఉండుటవల్ల-సృష్ట్యాదిలోనీవుసూర్యునికియీవచనాన్నిచెప్పినావనుట-నేనుగానీ,యితరులుగానీఎలాసత్యమనిఅనుకోగలరు?
+
+"एषवन्ध्यापुत्रोयातिఈవంధ్యాపుత్రుడువెళ్ళుతున్నాడు"అనేవాక్యంవలెనీవుచెప్పే
+
+శాస్త్రంలోఎవరికీవిశ్వాసంకలుగదు.
+
+సూర్యునికినీవుచేసినఉపదేశం
+
+a)యీదేహంతోనేచేసినావా?
+
+b)జన్మాంతరంలోచేసివున్నావా?
+
+అనిప్రశ్న.
+
+ఈజన్మలోనేఉపదేశించానుఅంటే-నువ్వుమనుష్యునివి-అసర్వజ్ఞునివి.నీకుజన్మాన్తరస్ఫురణ ఉన్నదిఅంటావేమో.అప్పుడునాకూజన్మాన్తరస్ఫురణఉండవలెకదా!
+
+వేరేజన్మలోచేసినానుఅంటివా,ఆస్మరణఇప్పుడుఅసంభవము,అనిప్రశ్నలోనిరహస్యము,ఇతిభావః... mvr
+
+A
+
+పరిణామం/వివర్తం
+
+పరిణామంఅంటేమార్పు.ఉదాహరణకుపాలు,పెరుగుగామారుట.మృత్పరిణామం
+
+ఘటము,అనగా-మట్టికిఒకఆకారాన్నికల్పించితేఅదికుండఅనబడుతుంది.
+
+మట్టికివున్న'సత్',కుండకువున్న'సత్'కుభిన్నంకాదు.
+
+మట్టికారణం;కుండకార్యం.
+
+కారణంలోవున్నసత్త=కారణంలోవున్నసత్త. ...mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+भवतः कृष्णरूपस्य ते जन्मोत्पत्तिरपरमर्वाचीनम् । त्वं हि समीप एव काले वसुदेवगृहे जातः । विवस्वतस्सुर्यस्य तु जन्मोत्पत्तिः परमतिप्राचीनम् ।
+
+जगत्सृष्ट्यादावेव किल सूर्यस्योत्पत्तिः । अत इदानीमुत्पन्नस्त्वं आदौ सर्गारंभे सूर्यायेदं प्रोक्तवानित्येतत् कथमहं विजानीयाम् ? कथमिदं घटताम् ? तयोः परस्परं संघटनैव न विद्यते ॥ ४ ॥
+
+एवं श्रीकृष्णं सामान्यमनुष्यं मत्वा पृष्टवन्तमर्जनं प्रति कृष्णस्स्वस्य वास्तविकं रूपमुपदेष्टुमारभते -
+</details>
 
 </details>
 
@@ -1235,8 +1585,7 @@ Arjuna said: Later was Thy birth; earlier the birth of Vivasvân; how should I t
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-4.4 Arjuna said Later was your birth, and earlier the birth of Vivasvan.
-How then am I to understand that you taught it in the beginning;
+4.4 Arjuna said Later was your birth, and earlier the birth of Vivasvan. How then am I to understand that you taught it in the beginning;
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -1261,20 +1610,45 @@ How then am I to understand that you taught it in the beginning;
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.4 अपरम् later; भवतः Thy; जन्म birth; परम् prior; जन्म birth; विवस्वतः
-of Vivasvan; कथम् how; एतत् this; विजानीयाम् am I to understand; त्वम्
-Thou; आदौ in the beginning; प्रोक्तवान् taughtest; इत thus.Commentary Thy birth took place later in the hourse of Vasudeva Vivasvan or Vivasvat (the Sun) was born earlier in the beginning of evolution. How am I to believe that Thou taughtest this Yoga in the beginning to Vivasvan; and that Thou; the selfsame person; hast now taught it to me I am not able to reconcile this. Be kind enought to enlighten me; O my Lord.
+4.4 अपरम् later; भवतः Thy; जन्म birth; परम् prior; जन्म birth; विवस्वतः of Vivasvan; कथम् how; एतत् this; विजानीयाम् am I to understand; त्वम् Thou; आदौ in the beginning; प्रोक्तवान् taughtest; इत thus.Commentary Thy birth took place later in the hourse of Vasudeva Vivasvan or Vivasvat (the Sun) was born earlier in the beginning of evolution. How am I to believe that Thou taughtest this Yoga in the beginning to Vivasvan; and that Thou; the selfsame person; hast now taught it to me I am not able to reconcile this. Be kind enought to enlighten me; O my Lord.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Arjuna said: Later is Your birth and Vivaswat's birth earlier; how am I to understand this, that You taught this (to him) at the beginning?
+
+Seeing the impossibility of the Lord's having taught the Yoga to Vivaswat, Arjuna said: Later etc. Later, posterior, is Your birth; earlier, prior was Vivaswat's birth. Therefore how am I to understand, how can I possibly know, that You of this age taught this Yoga at the beginning to Vivaswat, who belonged to ancient times?
 </details>
 
 <details><summary>Telang</summary>
 
-Arguna said:
-Later is your birth the birth of the sun is prior. How then shall I understand that you declared (this) first?
+Arguna said: Later is your birth the birth of the sun is prior. How then shall I understand that you declared (this) first?
+</details>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said,--'Thy birth is posterior; Vivaswat's birth is prior. How shall I understand then that thou hadst first declared (it)?'
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Arjuna said: Later was Thy birth, and that of Vivasvat prior; how then should I understand that Thou toldest this in the beginning?
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Arjuna said :
+
+Later was Thy birth, earlier the birth of Vivasvân; how then am I to understand that Thou declaredst it in the beginning?(4)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said;**
+
+Later was thy birth, earlier the birth of Vivasvân; how then am I to understand that Thou declaredst it in the beginning ? (4)
+
+**अपरं** later; **भवतः** of thee; **जन्म** the birth; **परं** earlier; **जन्म** the birth; **विवस्वतः** of Vivasvân; **कथं** how; **एतत्** this; **विजानीयाम्** may (1) understand; **स्वं** thou; **आदौ** in the beginning; **प्रोक्तवान्** declaredst; **इति** thns.
 </details>
 </details>
 
@@ -1285,40 +1659,32 @@ Later is your birth the birth of the sun is prior. How then shall I understand t
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।4.4।। अर्जुन बोले - आपका जन्म तो अभीका है और सूर्यका जन्म बहुत पुराना
-है; अतः आपने ही सृष्टिके आदिमें सूर्यसे यह योग कहा था - यह बात मैं कैसे
-समझूँ;
+॥4.4॥ अर्जुन बोले - आपका जन्म तो अभीका है और सूर्यका जन्म बहुत पुराना है; अतः आपने ही सृष्टिके आदिमें सूर्यसे यह योग कहा था - यह बात मैं कैसे समझूँ;
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-4.4।।***व्याख्या--*'अपरं भवतो जन्म परं जन्म विवस्वतः'--**आपका जन्म तो
-अभी कुछ वर्ष पूर्व श्रीवसुदेवजीके घर हुआ है, पर सूर्यका जन्म सृष्टिके
-आरम्भमें हुआ था। अतः आपने सूर्यको कर्मयोग कैसे कहा था; अर्जुनके इस
-प्रश्नमें तर्क या आक्षेप नहीं है, प्रत्युत जिज्ञासा है। वे भगवान्के
-जन्म-सम्बन्धी रहस्यको सुगमतापूर्वक समझनेकी दृष्टिसे ही प्रश्न करते हैं;
-क्योंकि अपने जन्म-सम्बन्धी रहस्यको प्रकट करनेमें भगवान् ही सर्वथा समर्थ
-हैं।
+4.4॥***व्याख्या--*'अपरं भवतो जन्म परं जन्म विवस्वतः'--**आपका जन्म तो अभी कुछ वर्ष पूर्व श्रीवसुदेवजीके घर हुआ है, पर सूर्यका जन्म सृष्टिके आरम्भमें हुआ था। अतः आपने सूर्यको कर्मयोग कैसे कहा था; अर्जुनके इस प्रश्नमें तर्क या आक्षेप नहीं है, प्रत्युत जिज्ञासा है। वे भगवान्के जन्म-सम्बन्धी रहस्यको सुगमतापूर्वक समझनेकी दृष्टिसे ही प्रश्न करते हैं; क्योंकि अपने जन्म-सम्बन्धी रहस्यको प्रकट करनेमें भगवान् ही सर्वथा समर्थ हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।4.4।। इस अध्याय के प्रारम्भिक श्लोक में घटनाओं के काल के विषयों में
-स्पष्ट विरोधाभास है। श्रीकृष्ण ने कहा कि उन्होंने सृष्टि के प्रारम्भ में
-इस योग को विवस्वान् को सिखाया। अर्जुन के लिये स्वाभाविक था कि वह
-श्रीकृष्ण को देवकी के पुत्र और गोकुल के मुरलीधर कृष्ण के रूप में ही
-जाने। श्रीकृष्ण की निश्चित जन्म तिथि थी और वे अर्जुन के ही समकालीन थे।
-इस दृष्टि से उनका सूर्य के प्रति उपदेश करना असंभव था क्योंकि सम्पूर्ण
-ग्रहों की सृष्टि के पूर्व सूर्य का अस्तित्व सिद्ध है। गीतोपदेष्टा भगवान्
-श्रीकृष्ण को कोई मनुष्य न समझ ले इसलिये व्यासजी भगवान् के ही मुख से
-घोषणा करवाते हैं कि
+॥4.4॥ इस अध्याय के प्रारम्भिक श्लोक में घटनाओं के काल के विषयों में स्पष्ट विरोधाभास है। श्रीकृष्ण ने कहा कि उन्होंने सृष्टि के प्रारम्भ में इस योग को विवस्वान् को सिखाया। अर्जुन के लिये स्वाभाविक था कि वह श्रीकृष्ण को देवकी के पुत्र और गोकुल के मुरलीधर कृष्ण के रूप में ही जाने। श्रीकृष्ण की निश्चित जन्म तिथि थी और वे अर्जुन के ही समकालीन थे। इस दृष्टि से उनका सूर्य के प्रति उपदेश करना असंभव था क्योंकि सम्पूर्ण ग्रहों की सृष्टि के पूर्व सूर्य का अस्तित्व सिद्ध है। गीतोपदेष्टा भगवान् श्रीकृष्ण को कोई मनुष्य न समझ ले इसलिये व्यासजी भगवान् के ही मुख से घोषणा करवाते हैं कि
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।4.4।। अर्जुन ने कहा -- आपका जन्म अपर अर्थात् पश्चात का है और विवस्वान्
-का जन्म (आपके) पूर्व का है, इसलिये यह मैं कैसे जानूँ कि (सृष्टि के) आदि
-में आपने (इस योग को) कहा था;
+॥4.4॥ अर्जुन ने कहा -- आपका जन्म अपर अर्थात् पश्चात का है और विवस्वान् का जन्म (आपके) पूर्व का है, इसलिये यह मैं कैसे जानूँ कि (सृष्टि के) आदि में आपने (इस योग को) कहा था;
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+_अर्जुन बोले—_ आपका जन्म तो अर्वाचीन—अभी हालका है और सूर्यका जन्म बहुत पुराना है अर्थात् कल्पके आदिमें हो चुका था; तब मैं इस बातको कैसे समझूँ कि आपहीने कल्पके आदिमें सूर्यसे यह योग कहा था?॥४॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥4.4॥ आपका जन्म तो अभी हुआ है, विवस्वान तो बहुत पहले हुऐ हैं । कैसे मैं यह समझूँ कि आप ने इसे शुरू मे बताया था ॥
 </details>
 </details>
 

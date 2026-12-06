@@ -16,7 +16,7 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/12_bhakti-yogaH/16_anapexaH_shuchird.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अनपेक्षः शुचिर्दक्ष उदासीनो गतव्यथः।  
 सर्वारम्भपरित्यागी यो मद्भक्तः स मे प्रियः॥12.16॥
@@ -39,6 +39,7 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 ॥12.16॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥12.16॥ आत्म-मात्रापेक्षत्वेन शास्त्रीय-मात्र-जागरूकत्वं तद्-व्यतिरिक्तेष्व् अत्यन्त-निरीहत्वं चाह -- **अनपेक्षः** इति श्लोकेन।
@@ -48,6 +49,7 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 **अनपेक्षः** -- आत्म-व्यतिरिक्ते कृत्स्ने वस्तुन्य् अनपेक्षः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He who is free from 'desires', i.e., who has no longing for anything except the self;
@@ -63,6 +65,7 @@ He who is free from 'desires', i.e., who has no longing for anything except the 
 **शुचिः** -- शास्त्र-विहित-द्रव्य-वर्धित-कायः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who is 'pure', namely, whose body is nourished on the food prescribed by the Sastras;
@@ -77,6 +80,7 @@ who is 'pure', namely, whose body is nourished on the food prescribed by the Sas
 **दक्षः** -- शास्त्रीय-क्रियोपादान-समर्थः,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who is an 'expert' namely, who is an expert in performing actions prescribed by the Sastras;
@@ -91,6 +95,7 @@ who is an 'expert' namely, who is an expert in performing actions prescribed by 
 अन्यत्र **उदासीनः;**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who is 'indifferent', i.e., not interested in matters other than those enjoined by the Sastras;
@@ -107,6 +112,7 @@ who is 'indifferent', i.e., not interested in matters other than those enjoined 
 **गत-व्यथः** -- शास्त्रीय-क्रिया-निर्वृत्ताव् अवर्जनीय-शीतोष्ण-परुष-स्पर्शादि-दुःखेषु व्यथा-रहितः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who is free from 'agony', i.e., of pain caused by heat, cold, contact with coarse things etc., which are inevitably associated with the performance of rites prescribed by the Sastras;
@@ -121,6 +127,7 @@ who is free from 'agony', i.e., of pain caused by heat, cold, contact with coars
 **सर्वारम्भ-परित्यागी** -- शास्त्रीय-व्यतिरिक्त-सर्व-कर्मारम्भ-परित्यागी;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 who renounces all 'undertakings,' i.e., who renounces all undertakings except those demanded by the Sastras -
@@ -140,6 +147,7 @@ who renounces all 'undertakings,' i.e., who renounces all undertakings except th
 य एवम्-भूतो **मद्-भक्तः, स मे प्रियः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 the devotee who is like this is dear to Me.
@@ -155,6 +163,18 @@ the devotee who is like this is dear to Me.
 <details><summary>Govindacharya</summary>
 
 ‘Desireless, pure, proficient, unconcerned, unafflicted, surceasing from all undertakings,—that Bhakta is dear to Me.’
+
+An-apekshaḥ = Having no love or desire for any thing else save ātma (= desireless).
+
+Śuchiḥ = To be pure: is to sustain the body by Śāstra-prescribed articles (= food).
+
+Dakshaḥ = Proficient or expert in carrying out Śāstra-enjoined works. And,
+
+Udāsīnaḥ = unconcerned in other matters.
+
+Gata-vyathaḥ = Unmoved or unafflicted by the necessary experiences of heat, cold, hardness etc., contingential to the successful carrying out of Śāstra-enjoined duties. And,
+
+Who gives up every other undertaking than that demanded by Śāstra; such a Bhakta is dear to Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -340,6 +360,13 @@ And what is important is य एवंभूतो मद्भक्त: - all 
 
 Bhagavan’s grace.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”That devotee who is free from all desires, who is pure, who is an expert (in performing all Nithya and Naimiththika karmas, as ordained in the Scriptures), indifferent to all other actions not ordained by Scriptures, free from all anxiety and who has renounced every undertaking (like all the kaamya-karma-s – desire-motivated actions and any action that is not prescribed by Scriptures), is very dear to Me, Bhagavaan Sri-Krishna.
+
+(Pure means, pure in thought, speech and all bodily actions – Thri-KaraNa-SuDhdhi. Nourishing the body should ONLY be with Prasaadham - sanctified food offered to the Supreme Lord Sriman-Narayana and His Incarnations. That Prasadham should be prepared in a pure condition, by pure devotees who surrendered to Bhagavaan Sri-Krishna, and only with such permitted materials that are given in the Scriptures, that are not jaathi-dhushta-s and with no guNa-dhosha-s).
+</details>
 </details>
 
 </div>
@@ -349,118 +376,123 @@ Bhagavan’s grace.
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥12.16॥ --,देहेन्द्रिय-विषय-संबन्धादिषु अपेक्षाविषयेषु **अनपेक्षः** निःस्पृहः।  
-**शुचिः** बाह्येन आभ्यन्तरेण च शौचेन संपन्नः।  
-**दक्षः** प्रत्युत्पन्नेषु कार्येषु सद्यः यथावत् प्रतिपत्तुं समर्थः।  
-**उदासीनः** न कस्यचित् मित्रादेः पक्षं भजते यः; सः उदासीनः यतिः।  
-**गत-व्यथः** गत-भयः।  
-**सर्वारम्भ-परित्यागी** आरभ्यन्त इति आरम्भाः  
-इहामुत्र-फलभोगार्थानि कामहेतूनि कर्माणि सर्वारम्भाः;  
-तान् परित्यक्तुं शीलम् अस्येति सर्वारम्भ-परित्यागी **यः मद्-भक्तः सः मे प्रियः**॥  
-किञ्च --,
-</details>
+॥12.16॥ --,देहेन्द्रिय-विषय-संबन्धादिषु अपेक्षाविषयेषु **अनपेक्षः** निःस्पृहः।   
+**शुचिः** बाह्येन आभ्यन्तरेण च शौचेन संपन्नः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.16॥ --,देहेन्द्रियविषयसंबन्धादिषु अपेक्षाविषयेषु **अनपेक्षः** निःस्पृहः। **शुचिः** बाह्येन आभ्यन्तरेण च शौचेन संपन्नः। **दक्षः** प्रत्युत्पन्नेषु कार्येषु सद्यः यथावत् प्रतिपत्तुं समर्थः। **उदासीनः** न कस्यचित् मित्रादेः पक्षं भजते यः; सः उदासीनः यतिः। **गतव्यथः** गतभयः। **सर्वारम्भपरित्यागी** आरभ्यन्त इति आरम्भाः इहामुत्रफलभोगार्थानि कामहेतूनि कर्माणि सर्वारम्भाः; तान् परित्यक्तुं शीलम् अस्येति सर्वारम्भपरित्यागी **यः मद्भक्तः सः मे प्रियः**॥ किञ्च --,
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-12.16 Anapeksah, he who has no desires with regard to covetable things
-like body, organs, objects, (their inter-) relationship, etc.; sucih,
-who is pure, endowed with external and internal purity; daksah, who is
-dextrous, who is able to promptly understand in the right way the duties
-that present themselves; udasinah, who is impartial, the monk who does
-not side with anybody-friends and others; gatavyathah, who is free from
-fear; sarva-arambha-parityagi, who has renounced every undertaking-works
-under-taken are arambhah; sarva-arambhah means works undertaken out of
-desire for results to be enjoyed here or hereafter; he who is apt to
-give them up (pari-tyaga) is sarva-arambha-parityahi; he who is such a
-madbhaktah, devotee of Mine; he is priyah, dear; me, to Me. Further,
-</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.16॥ जो शरीर; इन्द्रिय; विषय और उनके सम्बन्ध आदि स्पृहाके विषयोंमें
-अपेक्षारहित -- निःस्पृह है; बाहरभीतरकी शुद्धिसे सम्पन्न है; और चतुर
-अर्थात् अनेक कर्त्तव्योंके प्राप्त होनेपर उनमेंसे तुरंत ही यथार्थ
-कर्त्तव्यको निश्चित करनेमें समर्थ है। तथा जो उदासीन अर्थात् किसी मित्र
-आदिका पक्षपात न करनेवाला संन्यासी है और गतव्यथ यानी निर्भय है। तथा जो
-समस्त आरम्भोंका त्याग करनेवाला है -- जो आरम्भ किये जायँ उनका नाम आरम्भ
-है; इसके अनुसार इस लोक और परलोकके फलभोगके लिये किये जानेवाले समस्त
-कामनाहेतुक कर्मोंका नाम सर्वारम्भ है; उन्हें त्यागनेका जिसका स्वभाव है
-ऐसा जो मेरा भक्त है वह मेरा प्यारा है।
+॥12.16॥ जो शरीर; इन्द्रिय; विषय और उनके सम्बन्ध आदि स्पृहाके विषयोंमें अपेक्षारहित -- निःस्पृह है; बाहरभीतरकी शुद्धिसे सम्पन्न है; और चतुर अर्थात् अनेक कर्त्तव्योंके प्राप्त होनेपर उनमेंसे तुरंत ही यथार्थ कर्त्तव्यको निश्चित करनेमें समर्थ है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥12.16॥ निरपेक्षत्वादिकम् अपि ज्ञानिनो विशेषणमित्याह -- **अनपेक्ष इति।**
-आदि-पदम् अपेक्षणीय-सर्व-संग्रहार्थं; प्रतिपत्तव्येषु प्रतिपत्तुं कर्तव्येषु
-कर्तुं चेत्य्-अर्थः।  
-परैस्ताडितस्यापि गता व्यथा भयम् अस्येति
-व्युत्पत्तिमाश्रित्याह -- **गतेति।** न च क्षमीत्य्-अनेन पौनरुक्त्यं
-प्रत्युत्पन्नायाम् अपि व्यथायामपकर्तृष्व् अनप-कर्तृत्वं
-क्षमित्वमित्य् अभ्युपगमात्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेहम्, इन्दिरियम्, विषयम् मेलुम् सम्बन्दम् मुदलिय अवा उळ्ळ विषयङ्गळिल् अवा अऱ्ऱिरुप्पवर्। वॆळियिलुम्, उळ्ळे युम् सुत्तमाग इरुप्पवर्। सॆय्यवेण्डिय अनेग कारियङ्गळिल् अदिल् ऎदु यदार्त्तमाग सॆय्यवेण्डुमो अदै निच्चयम् सॆय्व तिल् सामर्त्तियम्। (तक्ष:)
+
+</details>
+
+</details>
+
+  
+**दक्षः** प्रत्युत्पन्नेषु कार्येषु सद्यः यथावत् प्रतिपत्तुं समर्थः।   
+**उदासीनः** न कस्यचित् मित्रादेः पक्षं भजते यः; सः उदासीनः यतिः।
+
+  
+**गत-व्यथः** गत-भयः।   
+**सर्वारम्भ-परित्यागी** आरभ्यन्त इति आरम्भाः  
+इहामुत्र-फलभोगार्थानि कामहेतूनि कर्माणि सर्वारम्भाः;  
+तान् परित्यक्तुं शीलम् अस्येति सर्वारम्भ-परित्यागी **यः मद्-भक्तः सः मे प्रियः**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+12.16 Anapeksah, he who has no desires with regard to covetable things like body, organs, objects, (their inter-) relationship, etc.; sucih, who is pure, endowed with external and internal purity; daksah, who is dextrous, who is able to promptly understand in the right way the duties that present themselves; udasinah, who is impartial, the monk who does not side with anybody-friends and others; gatavyathah, who is free from fear; sarva-arambha-parityagi, who has renounced every undertaking-works under-taken are arambhah; sarva-arambhah means works undertaken out of desire for results to be enjoyed here or hereafter; he who is apt to give them up (pari-tyaga) is sarva-arambha-parityahi; he who is such a madbhaktah, devotee of Mine; he is priyah, dear; me, to Me.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जो उदासीन अर्थात् किसी मित्र आदिका पक्षपात न करनेवाला संन्यासी है और गतव्यथ यानी निर्भय है। तथा जो समस्त आरम्भोंका त्याग करनेवाला है -- जो आरम्भ किये जायँ उनका नाम आरम्भ है; इसके अनुसार इस लोक और परलोकके फलभोगके लिये किये जानेवाले समस्त कामनाहेतुक कर्मोंका नाम सर्वारम्भ है; उन्हें त्यागनेका जिसका स्वभाव है ऐसा जो मेरा भक्त है वह मेरा प्यारा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आदि-पदम् अपेक्षणीय-सर्व-संग्रहार्थं; प्रतिपत्तव्येषु प्रतिपत्तुं कर्तव्येषु कर्तुं चेत्य्-अर्थः। परैस्ताडितस्यापि गता व्यथा भयम् अस्येति व्युत्पत्तिमाश्रित्याह -- **गतेति।** न च क्षमीत्य्-अनेन पौनरुक्त्यं प्रत्युत्पन्नायाम् अपि व्यथायामपकर्तृष्व् अनप-कर्तृत्वं क्षमित्वमित्य् अभ्युपगमात्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उदासीऩ: ऎऩ्ऱाल् सिनेगिदऩ् मुदलियवर्गळिडत्तु पक्षबादम् इल्लाद सन्नियासि। कदव्यद: ऎऩ्ऱाल् पयम् अऱ्ऱवऩ्।
+
+इगलोग, परलोग पोगम् वेण्डुबवर्गळ् कामऩैगळै अडैवदऱ्कु कारणमागिय कर्मङ्गळै आरम्बिक्कामल् इरुप्पदे (सर्वारम्ब परित्यागि) इव्वाऱुळ्ळवऩ् ऎवऩो अन्द पक्तऩ् ऎऩक्कु पिरियमाऩवऩ्।
+
+</details>
+
+</details>
+
+  
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥12.16॥ अस्यैव व्युत्थानावस्थाम् आह -- **अनपेक्ष इति।** सुख-प्राप्तौ
-दुःख-हाने वा तत्-साधने वा लिप्सा-शून्यो ऽनपेक्षः।  
-शुचिः बाह्याभ्यन्तरशौचवान्
-पुण्यापुण्याभ्यामलिप्तो वा।  
+॥12.16॥ अस्यैव व्युत्थानावस्थाम् आह -- **अनपेक्ष इति।** सुख-प्राप्तौ दुःख-हाने वा तत्-साधने वा लिप्सा-शून्यो ऽनपेक्षः।  
+शुचिः बाह्याभ्यन्तरशौचवान् पुण्यापुण्याभ्यामलिप्तो वा।  
 दक्षः भगवद्-भजनादावनलसः।  
-उदासीनो मानापमानादौ
-सम-वृत्तिः।  
+उदासीनो मानापमानादौ सम-वृत्तिः।  
 अतएव गता व्यथा चेतः-पीडा यस्य स गतव्यथः।  
-सर्वारम्भ-परित्यागी
-संन्यासित्वाद् एव।  
+सर्वारम्भ-परित्यागी संन्यासित्वाद् एव।  
 यो मद्-भक्तः स मे प्रियः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥12.16॥ निरपेक्षत्वादिकम् अपि ज्ञानिनो विशेषणमित्याशयेनाह।  
-अनपेक्षः
-देहेन्द्रिय-विषय-संबन्धेषु सर्वेष्व् अपेक्षणीयेषु
-यद् ऋच्छायोपलब्धेष्व् अपेक्षा-शून्यो निस्पृहः।  
-शुचिः मृदम्ब्वादि-निमित्तेन
-बाह्येन दयादि-नाभ्यन्तरेण च शौचने संपन्नः पुण्यापुण्याभ्यामलिप्य इति वा।
-अस्मिन् पक्षे प्रकरणाविरोधः।  
-पुण्यापुण्ये न करोत्य् अस्ताभ्यामलिप्त इत्य् अर्थे
-तु शूभाशुभ-परित्यागीत्येन पौनरुक्त्यं बोध्यम्।  
-दक्षः प्रत्युत्पन्नेषु
-कर्तव्येषु यथावज्ज्ञातु कर्तुं न कुशलो न त्वलसः।  
-कस्यचिन्मित्रादेः
-पक्ष-पातं न भजत इत्य् उदासीनः।  
-यत् तु मानापमानादौ सम-वृत्तिर् उदासीन इति तन् न।
-तथा मानापमानयोर् इत्यादिना पौनरुक्त्यापत्तेः।  
-ताडितुमुद्यताद् अपि
-व्यथानिमित्तं गतं भयं यस्मात्।  
-न च क्षमीत्यनेन पौनरुक्त्यं परैस्ताडितस्य
-प्रत्युत्पन्नायाम् आपि पीडायां तन्-निमित्तं  
-ताडनकर्तृषु ताडनाद्य-कर्तुत्वं
-क्षमित्वमित्य् अभ्युपगमात्।
-अतएवैहिकामुष्मक-दुःख-निवृत्ति तत्-सुख-प्राप्त्य्-अर्थानि कर्माणि आरभ्यन्त
-इत्य् आरम्भास्तान् परियक्तुं शीलम् अस्य स सर्वारम्भ-परित्यागी।  
-यतो
-भय-हेतु-भूत-सर्वारम्भ-परित्यागी अतो गत-व्यथ इति वा।  
+अनपेक्षः देहेन्द्रिय-विषय-संबन्धेषु सर्वेष्व् अपेक्षणीयेषु यद् ऋच्छायोपलब्धेष्व् अपेक्षा-शून्यो निस्पृहः।  
+शुचिः मृदम्ब्वादि-निमित्तेन बाह्येन दयादि-नाभ्यन्तरेण च शौचने संपन्नः पुण्यापुण्याभ्यामलिप्य इति वा। अस्मिन् पक्षे प्रकरणाविरोधः।  
+पुण्यापुण्ये न करोत्य् अस्ताभ्यामलिप्त इत्य् अर्थे तु शूभाशुभ-परित्यागीत्येन पौनरुक्त्यं बोध्यम्।  
+दक्षः प्रत्युत्पन्नेषु कर्तव्येषु यथावज्ज्ञातु कर्तुं न कुशलो न त्वलसः।  
+कस्यचिन्मित्रादेः पक्ष-पातं न भजत इत्य् उदासीनः।  
+यत् तु मानापमानादौ सम-वृत्तिर् उदासीन इति तन् न। तथा मानापमानयोर् इत्यादिना पौनरुक्त्यापत्तेः।  
+ताडितुमुद्यताद् अपि व्यथानिमित्तं गतं भयं यस्मात्।  
+न च क्षमीत्यनेन पौनरुक्त्यं परैस्ताडितस्य प्रत्युत्पन्नायाम् आपि पीडायां तन्-निमित्तं  
+ताडनकर्तृषु ताडनाद्य-कर्तुत्वं क्षमित्वमित्य् अभ्युपगमात्। अतएवैहिकामुष्मक-दुःख-निवृत्ति तत्-सुख-प्राप्त्य्-अर्थानि कर्माणि आरभ्यन्त इत्य् आरम्भास्तान् परियक्तुं शीलम् अस्य स सर्वारम्भ-परित्यागी।  
+यतो भय-हेतु-भूत-सर्वारम्भ-परित्यागी अतो गत-व्यथ इति वा।  
 यो मद्-भक्तः स मे प्रियः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥12.16॥ अनपेक्ष इति।  
-किंच निरपेक्षः सर्वेषु भोगोपकरणेषु
-यद् ऋच्छोपनीतेष्व् अपि निःस्पृहः; शुचिर् बाह्याभ्यन्तर-शौच-संपन्नः; दक्ष
-उपस्थितेषु ज्ञातव्येषु कर्तव्येषु च सद्य एव ज्ञातुं कर्तुं च समर्थः;
-उदासीनो न कस्यचिन्मित्रादेः पक्षं भजते; यो गत-व्यथः परैस्ताड्यमानस्यापि
-गता नोत्पन्ना व्यथा पीडा यस्य सः; उत्पन्नायाम् अपि व्यथायामनपकर्तृत्वं
-क्षमित्वं; व्यथाकारणेषु सत्स्वप्य् अनुत्पन्न व्यथत्वं गत-व्यथत्वम् इति भेदः।
-ऐहिकामुष्मिक-फलानि सर्वाणि कर्माणि सर्वारम्भास्तान्परित्युक्तं शीलं यस्य
-स सर्वारम्भ-परित्यागी संन्यासी यो मद्-भक्तः स मे प्रियः।
+किंच निरपेक्षः सर्वेषु भोगोपकरणेषु यद् ऋच्छोपनीतेष्व् अपि निःस्पृहः; शुचिर् बाह्याभ्यन्तर-शौच-संपन्नः; दक्ष उपस्थितेषु ज्ञातव्येषु कर्तव्येषु च सद्य एव ज्ञातुं कर्तुं च समर्थः; उदासीनो न कस्यचिन्मित्रादेः पक्षं भजते; यो गत-व्यथः परैस्ताड्यमानस्यापि गता नोत्पन्ना व्यथा पीडा यस्य सः; उत्पन्नायाम् अपि व्यथायामनपकर्तृत्वं क्षमित्वं; व्यथाकारणेषु सत्स्वप्य् अनुत्पन्न व्यथत्वं गत-व्यथत्वम् इति भेदः। ऐहिकामुष्मिक-फलानि सर्वाणि कर्माणि सर्वारम्भास्तान्परित्युक्तं शीलं यस्य स सर्वारम्भ-परित्यागी संन्यासी यो मद्-भक्तः स मे प्रियः।
 </details>
 
 <details><summary>रामरायः - १६</summary>
@@ -513,6 +545,10 @@ madbhaktah, devotee of Mine; he is priyah, dear; me, to Me. Further,
 <details><summary>Mahadeva Sastri</summary>
 
 He who is free from wants, who is pure, clever, unconcerned, untroubled, renouncing all undertakings, he who is (thus) devoted to Me is dear to Me.
+
+He is indifferent to the body, the senses, the sense-objects and their mutual connections. He is possessed of purity both internal and external. He is able to decide rightly on the spot in matters demanding prompt attention. He does not take the side of a friend and the like. He habitually renounces all actions calculated to secure objects of desire, whether of this world or of the next.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -557,6 +593,26 @@ He who is free from wants, who is pure, clever, unconcerned, untroubled, renounc
 एवं-विशेषण-संपन्नो यो मद्-भक्तः स मे प्रियः ।  
 द्वेष-हर्षादि-राहित्यम् अपि ज्ञानिलक्षणमित्याह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+रम्भाः इहामुत्रफलभोगार्थानि कामहेतुकानि कर्माणि, तान् परित्यक्तुं शीलम् अस्येति, सर्वकर्मपरित्यागशीलः। ईदृशो यो भद्भक्तः परमार्थज्ञानलक्षणां भक्तिमाश्रितः स मे मम प्रियः प्रीतिविषयः ।  
+अवतरणम्-द्वेषहर्षशोकाकाङ्क्षादिराहित्यमपि ज्ञानिनो लक्षणम् इत्याह-यो नेति ।  
+व्याख्या--(किञ्च) यो मद्भक्तिमान् न हृष्यति इष्टप्राप्तौ, न द्वेष्टि अनिष्टप्राप्तौ, न शोचति प्रियवियोगे, न काङ्क्षति न च अप्राप्तं किञ्चित् प्राप्तुमिच्छति । (तथा) शुभाशुभपरित्यागी शुभाशुभे पुण्यपापे कर्मणी परित्यक्तुं शीलमस्येति शुभाशुभपरित्यागी । एवं भूतो यो मद्भक्तिमान् परमार्थज्ञानी स मे मम प्रियः ॥ "अद्वेष्टा सर्वभूतानां" इत्यत्र सर्वभूतेषु सामान्यद्वेषाऽभावः स्वाभाविक उक्तः अत्र तु अनिष्टप्राप्तौ तत्प्रयुक्तद्वेषविशेषाऽभाव इति अपौनरुक्त्यम् । ऽसर्वारम्भपरित्यागीत्यनेन वेदान्ते नित्यनैमित्तिककाम्यकर्माऽतिरिक्तसर्वारम्भपरित्यागीति सर्वपदसंकोचो माभूदित्यत उक्तं शुभाशुभपरित्यागीतिऽ धनपतिः ।  
+अवतरणम्--शत्रुमित्रमानापमानशीतोष्णसुखदुःखेषु समत्वरूपम् अविकृतचित्तत्वं सर्वत्र सङ्गविवर्जितत्वं च तत्त्वविदो विशेषणमित्याह-सम इति ।  
+व्याख्या - शत्रौ घातनकर्तरि च मित्रे प्रीतिकर्तरि च सम एकरूपः । तथा मानापमानयोः पूजापरिभवयोः समो हर्षविषादरहितः, (तथा) शीतोष्णसुखदुःखेषु नियताऽनियतसुखदुःखयोजकेषु समो निर्विकारः । (तथा) सङ्गविवर्जितः सर्वत्र चेतने स्त्र्यादौ अचेतने चन्दनादौ च सङ्गेन आसक्त्या विवर्जितो रहितः ।  
+वाग्यतत्वादिहविशेषणमपि ज्ञाननिष्ठस्य-अस्तीत्याह-तुल्येति । (किञ्च) तुल्यनिन्दास्तुतिः निन्दा च स्तुतिश्च तुल्ये यस्य सः । निन्दा दोषसंकीर्तनम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र हेतुः— अनपेक्षः कर्मफलेच्छाशून्यः । तथापि प्रत्यवायपरिहारार्थं कर्मानुष्ठेयम्; नेत्याह— शुचिः । ऽन हि ज्ञानेन सदृशं पवित्रम्ऽ इति परमपावनज्ञानसंपन्नतया नित्यशुद्धः । ततो न तस्य प्रत्यवायशङ्केति भावः । तर्हि कर्मफलैः स्वर्गाद्यानन्दैर्वञ्चितः स्यात्; नेत्याह— दक्षः समर्थः । ऽएतस्यैव दस्यान्यानि भूतानि मात्रामुपजीवन्तिऽ इति श्रुत्यवगतस्वर्गादिसर्वानन्दसंभृतनिरतिशयब्रह्मानन्दास्वादचतुर इति यावत् । नन्वेवमपि भिक्षाटनादिकर्मकर्तृत्वदर्शनात्सर्वारम्भपरित्यागित्वमसिद्धम्; तत्राह— उदासीनः कर्तृत्वशून्यः, अत एव गतव्ययः तत्कर्मफलभूतान्नपानाद्यलाभनिमित्तव्यथारहितः ।  
+एतदेवोदासीनत्वं विवृण्वन्नाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अनपेक्ष इति । किं च । कथंभूतः यः । अनपेक्षः न विद्यते कल्पितस्य अपेक्षा यस्य सः अनपेक्षः यदृच्छोपस्थिते अर्थेपि निस्पृहः । पुनः कथंभूतः । शुचिः बाह्याभ्यंतरशौचसंपन्नः । पुनः कथंभूतः । दक्षः स्वात्मानुसंधाननिपुणः । अनलस इत्यर्थः । पुनः कथंभूतः । उदासीनः देहद्वयोपेक्षकः । पक्षपातरहित इत्यर्थः । पुनः कथंभूतः । गतव्यथः गता व्यथा दुःखं यस्य सः गतव्यथः त्रिविधतापशून्यः यः प्रसिद्धः मद्भक्तः मां अंतर्यामिणं भजतीति मद्भक्तः सर्वारंभपरित्यागी सन् सर्वे च ते आरंभाश्च सर्वारंभाः सर्वारंभान् लौकिकवैदिकारंभोपक्रमान् परित्यक्तुं शीलं स्वभावः यस्य सः सर्वारंभपरित्यागी मां भजते सः भक्तः मे मम प्रियः अस्ति ।
 </details>
 </details>
 
@@ -567,34 +623,31 @@ He who is free from wants, who is pure, clever, unconcerned, untroubled, renounc
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥12.16॥ सर्वारम्भपरित्यागी इत्यादेः
-सामान्यविशेषव्याख्यानव्याख्येयभावेनापुनरुक्तिः। हर्षादिभिर्मुक्त
-इत्युक्ते कादाचित्कमपि भवतीतियो न हृष्यति \[12।17\] इत्युक्तम्।
-उपचारपरिहारार्थं पूर्वम् आधिक्यज्ञानार्थं भक्त्यभ्यासः। ये तु सर्वाणि
-कर्माणि \[12।6\] इत्यादेः प्रपञ्च एषः।
+॥12.16॥ सर्वारम्भपरित्यागी इत्यादेः सामान्यविशेषव्याख्यानव्याख्येयभावेनापुनरुक्तिः। हर्षादिभिर्मुक्त इत्युक्ते कादाचित्कमपि भवतीतियो न हृष्यति \[12।17\] इत्युक्तम्। उपचारपरिहारार्थं पूर्वम् आधिक्यज्ञानार्थं भक्त्यभ्यासः। ये तु सर्वाणि कर्माणि \[12।6\] इत्यादेः प्रपञ्च एषः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥12.16॥ पुनरुक्तिदोषमाशङ्क्य परिहरति --
-**सर्वे**ति। सर्वारम्भपरितयागीशुभाशुभपरित्यागी \[12।17\],इत्यादौ
-सामान्यविशेषभावेनसन्तुष्टः सततं योगी \[12।14\]सन्तुष्टो येन केनचित्
-\[12।19\] इत्यादौ व्याख्यानव्याख्येयभावेनहर्षामर्षभयोद्वेगैर्मुक्तः
-\[12।15\]यो न हृष्यति \[12।17\] इत्यत्र नोक्तं प्रकारद्वयं सम्भवतीत्यत
-आह -- **हर्षादिभिरि**ति। निष्ठाप्रत्ययेनातीतत्वप्रतीत्या कालान्तरे
-हर्षादिकं भवतीत्याशङ्क्य क्रियाप्रबन्धे विहितेन लटा प्रतिपादयतीत्यर्थः।
-तर्हीदमेवास्तु; किं तेन इत्यत आह -- **उपचारे**ति। सिद्धेऽर्थे वचनमुपचारं
-तात्पर्यद्योतनेन परिहरतीत्यर्थः। यो मद्भक्तः इति भक्तिः पुनःपुनरुच्यते;
-तत्प्रयोजनमाह -- **आधिक्ये**ति। अद्वेष्टा \[12।13\] इत्यादिनोक्तेषु
-सर्वधर्मेषु भक्तेरिति शेषः। अद्वेष्टा इत्यादेः सङ्गत्यदर्शनात्तामाह --
-**ये त्वे**ति। प्रपञ्चस्तदुपलक्षितस्याभिधानम्।
-अक्षरोपासकानधिकृत्यैतदुच्यते इत्यसत्। सन्निहितसम्बन्धे सति
-व्यवहितसम्बन्धप्रहणायोगात्योमद्भक्तः स मे प्रियः इत्यादिवचनाच्च।
+॥12.16॥ पुनरुक्तिदोषमाशङ्क्य परिहरति -- **सर्वे**ति। सर्वारम्भपरितयागीशुभाशुभपरित्यागी \[12।17\],इत्यादौ सामान्यविशेषभावेनसन्तुष्टः सततं योगी \[12।14\]सन्तुष्टो येन केनचित् \[12।19\] इत्यादौ व्याख्यानव्याख्येयभावेनहर्षामर्षभयोद्वेगैर्मुक्तः \[12।15\]यो न हृष्यति \[12।17\] इत्यत्र नोक्तं प्रकारद्वयं सम्भवतीत्यत आह -- **हर्षादिभिरि**ति। निष्ठाप्रत्ययेनातीतत्वप्रतीत्या कालान्तरे हर्षादिकं भवतीत्याशङ्क्य क्रियाप्रबन्धे विहितेन लटा प्रतिपादयतीत्यर्थः। तर्हीदमेवास्तु; किं तेन इत्यत आह -- **उपचारे**ति। सिद्धेऽर्थे वचनमुपचारं तात्पर्यद्योतनेन परिहरतीत्यर्थः। यो मद्भक्तः इति भक्तिः पुनःपुनरुच्यते; तत्प्रयोजनमाह -- **आधिक्ये**ति। अद्वेष्टा \[12।13\] इत्यादिनोक्तेषु सर्वधर्मेषु भक्तेरिति शेषः। अद्वेष्टा इत्यादेः सङ्गत्यदर्शनात्तामाह -- **ये त्वे**ति। प्रपञ्चस्तदुपलक्षितस्याभिधानम्। अक्षरोपासकानधिकृत्यैतदुच्यते इत्यसत्। सन्निहितसम्बन्धे सति व्यवहितसम्बन्धप्रहणायोगात्योमद्भक्तः स मे प्रियः इत्यादिवचनाच्च।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 He who wants nothing, is pure, capable, indifferent, untroubled, renouncing every undertaking becomes My devotee,—he is beloved of Me.
+
+V. Who wants nothing:—Except the grace of the Almighty God. Pure: in and out. Capable (Daksha): able to discharge the godly duties well. Indifferent: overlooking good or evil that another may do. Untroubled: without feeling any pain at the malignity of others. Renouncing every undertaking: (1) renouncing every undertaking which may not please the Almighty Lord Vishnu; (2) renouncing Abhimana or his own agentship in every undertaking; (3) renouncing the fruit of every undertaking; (4) offering every undertaking for the acceptance of the Lord. (16.)
+
+A. In the previous stanzas the use of the participial adjectives might be mistaken as referring to the Bhaktas in the past only. So Sri Krishna explains the same more plainly in the following.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+उदासीनो गतव्यथ इत्यत्र उदासीनः विषयेष्वासक्तिरहितः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु–** अपि च अनपेक्षः काम्यकर्मफलाभि-लाषरहितः शुचिर् बाह्याभ्यन्तरशुद्धिमान्, उदासीनः कर्तव्य उपकारे अपकारे वा उपेक्षाबुद्धिमान््, गतव्यथः परकृतापकारैरनवाप्तमनःपीडः, सर्वारम्भपरित्यागी सर्वेषां कर्मणाम् आरम्भं परित्यक्तुं शीलमस्यास्तीति तथा ॥ १६ ॥
 </details>
 </details>
 
@@ -627,24 +680,12 @@ He who wants nothing, is pure, capable, indifferent, untroubled, renouncing ever
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥12.16॥ अनपेक्ष इति। मत्सेवातिरिक्तं सालोक्यादिकमपि नापेक्षते।
-तथासालोक्यसार्ष्टिसारूप्यसामीप्यैकत्वमप्युत। दीयमानं न गृह्णन्ति विना
-मत्सेवनं जनाः \[3।29।13\] इति भागवतवचनात्। शुचिराचारवान्आचारप्रभवो
-धर्मस्तेनैव च सुखी भवेत् इति वाक्यात्। तथा भगवत्सेवायां
-तत्तच्छृङ्गारयोजने दक्षः चतुरः। तत्प्रतिकूले गृहादावुदासीनः। तत्रापि
-गतव्यथःभार्यादीनां तथाऽन्येषामसतश्चाक्रमं सहेत् तथा कलत्रादिकं प्रतिकूलं
-दृष्ट्वा तदीयसर्वविषयारम्भपरित्यागी च। सेवायां हिउद्वेगः प्रतिबन्धो वा
-भोगो वा स्यात्तु बाधकः इति श्रीमदाचार्यैरप्युच्यते; अतः
-सर्वारम्भभोगोऽनुचितः घातकत्वात्। य एवम्भूतो भक्तः स मे प्रियः।
+॥12.16॥ अनपेक्ष इति। मत्सेवातिरिक्तं सालोक्यादिकमपि नापेक्षते। तथासालोक्यसार्ष्टिसारूप्यसामीप्यैकत्वमप्युत। दीयमानं न गृह्णन्ति विना मत्सेवनं जनाः \[3।29।13\] इति भागवतवचनात्। शुचिराचारवान्आचारप्रभवो धर्मस्तेनैव च सुखी भवेत् इति वाक्यात्। तथा भगवत्सेवायां तत्तच्छृङ्गारयोजने दक्षः चतुरः। तत्प्रतिकूले गृहादावुदासीनः। तत्रापि गतव्यथःभार्यादीनां तथाऽन्येषामसतश्चाक्रमं सहेत् तथा कलत्रादिकं प्रतिकूलं दृष्ट्वा तदीयसर्वविषयारम्भपरित्यागी च। सेवायां हिउद्वेगः प्रतिबन्धो वा भोगो वा स्यात्तु बाधकः इति श्रीमदाचार्यैरप्युच्यते; अतः सर्वारम्भभोगोऽनुचितः घातकत्वात्। य एवम्भूतो भक्तः स मे प्रियः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥12.16॥ किञ्च। अनपेक्षः सेवादौ स्वमनोऽतिरिक्तापेक्षारहितः समर्थ इति
-यावत्। शुचिः मत्स्मरणवान्; दक्षः भजनस्वरूपज्ञानवान्; उदासीनः लोकेषु;
-गतव्यथः मानसिकक्लेशरहितः; सर्वारम्भपरित्यागी
-दृष्टश्रुतफलककर्माऽनुद्यमानस्वभावः। एतादृशो मद्भक्तः मद्भजनकर्त्ता स मे
-प्रियः।
+॥12.16॥ किञ्च। अनपेक्षः सेवादौ स्वमनोऽतिरिक्तापेक्षारहितः समर्थ इति यावत्। शुचिः मत्स्मरणवान्; दक्षः भजनस्वरूपज्ञानवान्; उदासीनः लोकेषु; गतव्यथः मानसिकक्लेशरहितः; सर्वारम्भपरित्यागी दृष्टश्रुतफलककर्माऽनुद्यमानस्वभावः। एतादृशो मद्भक्तः मद्भजनकर्त्ता स मे प्रियः।
 </details>
 </details>
 
@@ -654,11 +695,43 @@ He who wants nothing, is pure, capable, indifferent, untroubled, renouncing ever
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥12.16॥ किंच **-- अनपेक्ष इति।** अनपेक्षो यदृच्छोपस्थितेऽप्यर्थे
-निस्पृहः; शुचिर्बाह्याभ्यन्तरशौचसंपन्नः; तक्षोऽनलसः; उदासीनः
-पक्षपातरहितः; गतव्यथ आधिशून्यः
-सर्वान्दृष्टादृष्टार्थानारम्भानुद्यमान्परित्यक्तुं शीलं यस्य स एवंभूतः
-सन् यो मद्भक्तः स मे प्रियः।
+॥12.16॥ किंच **-- अनपेक्ष इति।** अनपेक्षो यदृच्छोपस्थितेऽप्यर्थे निस्पृहः; शुचिर्बाह्याभ्यन्तरशौचसंपन्नः; तक्षोऽनलसः; उदासीनः पक्षपातरहितः; गतव्यथ आधिशून्यः सर्वान्दृष्टादृष्टार्थानारम्भानुद्यमान्परित्यक्तुं शीलं यस्य स एवंभूतः सन् यो मद्भक्तः स मे प्रियः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/12_bhakti-yogaH/16_anapexaH_shuchird.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+अनपेक्षो व्यवहारिक-कार्यापेक्षा-रहित उदासीनो व्यवहारिक-लोकेष्व् अनासक्तः । सर्वान् व्यवहारिकान् दृष्टादृष्टार्थांस् तथा पारमार्थिकान् अपि कांश्चित् शास्त्राध्यापनादीन् आरम्भान् उद्यमान् परिहर्तुं शीलं यस्य सः ॥१६॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अनपेक्षः स्वयम् आगते ऽपि भोग्ये निस्पृहः । शुचिर् बाह्याभ्यन्तर-पावित्र्यवान् । दक्षः स्व-शास्त्रार्थ-विमर्श-समर्थः । उदासीनम्उ पर-पक्षाग्राही । गत-व्यथो ऽपकृतो ऽप्य् आधि-शून्यः । सर्वारम्भ-परित्यागी स्व-भक्ति-प्रतीपाखिलोद्यम-रहितः ॥१६॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/12_bhakti-yogaH/16_anapexaH_shuchird.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किंच-अनपेक्ष इति । अनपेक्षः यदृच्छाप्राप्तेष्वपि लौकिकपदार्थेषु स्पृहारहितः, शुचिर्बाह्याभ्यन्तरशुद्धियुक्तः, दक्षः ज्ञातव्येषु शास्त्रीयेषु कर्तव्येषु च ज्ञातुं कर्तुं च समर्थः, उदासीनः मित्राद्युद्देशेन पक्षपातविवर्जितः, गतव्यथः कुत्रचिदसमानोपेक्षणादिना या मानसी व्यथा तया शून्यः, परमार्थानुपयुक्तान्सर्वान्कर्भारम्भान् परित्यक्तुं शीलं यस्य एवंभूतो यो मद्भक्तः स मे प्रियः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अनपेक्षः देहेन्द्रियादिविशयेषु अपेक्षारहितः अत एव शुचिः सदा परिशुद्धः दक्षः समर्थः । उदासीनश्शत्रुमित्रभावादिरहितः गतव्यथः विगतक्लेशः सर्वारंभपरित्यागी । आरभ्यन्त इत्यारंभाः ऐहिकामुष्मिकफलदायकानि कर्माणि । तानि सर्वाण्यपि परित्यजन् यो मद्भक्तोऽस्ति स च मे प्रियः ॥ १६ ॥
+</details>
 
 </details>
 
@@ -679,38 +752,53 @@ He who wants nothing, is pure, capable, indifferent, untroubled, renouncing ever
 
 <details><summary>पुरोहितस्वामी</summary>
 
-12.16 He who expects nothing, who is pure, watchful, indifferent,
-unruffled, and who renounces all initiative, such a one is My beloved.
+12.16 He who expects nothing, who is pure, watchful, indifferent, unruffled, and who renounces all initiative, such a one is My beloved.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-12.16. He, who does not expect \[anything\]; who is pure, dexterous,
-unconcerned, untroubled; and who has renonced all his undertakings all around-that devotee of Mine is dear to Me.
+12.16. He, who does not expect \[anything\]; who is pure, dexterous, unconcerned, untroubled; and who has renonced all his undertakings all around-that devotee of Mine is dear to Me.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-12.16 He who is free from wants, pure, expert, unconcerned, and free from pain, renouncing all undertakings or commencements he who is (thus)
-devoted to Me, is dear to Me.
+12.16 He who is free from wants, pure, expert, unconcerned, and free from pain, renouncing all undertakings or commencements he who is (thus) devoted to Me, is dear to Me.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-12.16 अनपेक्षः (he who is) free from wants; शुचिः pure; दक्षः expert;
-उदासीनः unconcerned; गतव्यथः free from pain; सर्वारम्भपरित्यागी
-renouncing all undertakings or commencements; यः who; मद्भक्तः
-My,devotee; सः he; मे to Me; प्रियः dear.CommentarY He is free from dependence. He is indifferent to the body; the senses; the objects of the senses and their mutual connections. He has external and internal purity. External purity is attained through earth and water (washing and bathing). Inner purity is attained by the eradication of likes and dislikes; lust; anger; jealousy; etc.; and through the cultivation of the virtues -- friendship (towards eals); compassion (towards those who are inferior) and complacency (towards superiors).Daksha Prompt; swift and skilful in all actions expert. He is able to decide rightly and immediately in matters that demand prompt attention and action.Udasina He who does not take up the side of a friend and the like (in a controversy) he who is indifferent to whatever happens.Gatavyathah He who is free from pain. He is not troubled even if he is beaten by a wicked man. He is not pained or afflicted by any result of any action or any happening.Sarvarambhaparityagi He habitually renounces all actions calculated to secure the objects of enjoyment; whether of this world or of the next. He has abandoned all egoistic; personal and mental initiative in all actions; mental and physical. He has merged his will in the cosmic will. He allows the divine will to work through him. He has neither preference nor personal desire and so he is swift; prompt and skilful in all actions. The divine will works through him in a dynamic manner.Such a devotee is My own Self and so he is very dear to Me.
+12.16 अनपेक्षः (he who is) free from wants; शुचिः pure; दक्षः expert; उदासीनः unconcerned; गतव्यथः free from pain; सर्वारम्भपरित्यागी renouncing all undertakings or commencements; यः who; मद्भक्तः My,devotee; सः he; मे to Me; प्रियः dear.CommentarY He is free from dependence. He is indifferent to the body; the senses; the objects of the senses and their mutual connections. He has external and internal purity. External purity is attained through earth and water (washing and bathing). Inner purity is attained by the eradication of likes and dislikes; lust; anger; jealousy; etc.; and through the cultivation of the virtues -- friendship (towards eals); compassion (towards those who are inferior) and complacency (towards superiors).Daksha Prompt; swift and skilful in all actions expert. He is able to decide rightly and immediately in matters that demand prompt attention and action.Udasina He who does not take up the side of a friend and the like (in a controversy) he who is indifferent to whatever happens.Gatavyathah He who is free from pain. He is not troubled even if he is beaten by a wicked man. He is not pained or afflicted by any result of any action or any happening.Sarvarambhaparityagi He habitually renounces all actions calculated to secure the objects of enjoyment; whether of this world or of the next. He has abandoned all egoistic; personal and mental initiative in all actions; mental and physical. He has merged his will in the cosmic will. He allows the divine will to work through him. He has neither preference nor personal desire and so he is swift; prompt and skilful in all actions. The divine will works through him in a dynamic manner.Such a devotee is My own Self and so he is very dear to Me.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Independent, clean, dexterous, indifferent, untroubled, and discarding all endeavours—such a devotee of Mine is dear to Me.
+
+Further: Independent etc. Independent, indifferent even to objects that have come of themselves; clean, having external and internal purity; dexterous, not lazy; indifferent, not taking sides; untroubled, free from anguish; and discarding, habitually giving up all endeavours, undertakings bearing visible or invisible results—such a devotee of Mine is dear to Me.
 </details>
 
 <details><summary>Telang</summary>
 
 That devotee of mine, who is unconcerned, pure, assiduous, impartial, free from distress, who abandons all actions (for fruit), he is dear to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who is free from dependence, who is pure, prompt, unconcerned, untroubled, renouncing every undertaking,—he who is thus devoted to Me, is dear to Me.
+
+> *Note:* Free from dependence—on the body, the senses, the sense-objects, and their mutual connections.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who wants nothing, is pure, expert, passionless, untroubled, renouncing every under-taking, he, My devotee, is dear to Me.(16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who wants nothing, is pure, expert, passionless, untroubled, renouncing every undertaking, he, My devotee, is dear to Me.(16)
+
+**अनपेक्षः** not looking to (anything) **शुचिः** pure; **दक्षः** skilful; **उदासीनः**unconcerned; **गतव्यथः=गता व्यथा यस्य सः** gave, pain, whose, he; **सर्वारंभपरित्यागी=सर्वेषाम् आरम्भाणाम् परित्यागी** all, (of) undertakings, renouncer; **सः** who; **मम** my; **भक्तः** devotee; **सः** he; **मे** to me; **प्रियः** dear.
 </details>
 </details>
 
@@ -721,245 +809,62 @@ That devotee of mine, who is unconcerned, pure, assiduous, impartial, free from 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।12.16।। जो आकाङ्क्षासे रहित, बाहर-भीतरसे पवित्र, दक्ष, उदासीन, व्यथासे
-रहित और सभी आरम्भोंका अर्थात् नये-नये कर्मोंके आरम्भका सर्वथा त्यागी है,
-वह मेरा भक्त मुझे प्रिय है।
+॥12.16॥ जो आकाङ्क्षासे रहित, बाहर-भीतरसे पवित्र, दक्ष, उदासीन, व्यथासे रहित और सभी आरम्भोंका अर्थात् नये-नये कर्मोंके आरम्भका सर्वथा त्यागी है, वह मेरा भक्त मुझे प्रिय है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।12.16।।***व्याख्या--*'अनपेक्षः'--**भक्त भगवान्को ही सर्वश्रेष्ठ मानता
-है। उसकी दृष्टिमें भगवत्प्राप्तिसे बढ़कर दूसरा कोई लाभ नहीं होता। अतः
-संसारकी किसी भी वस्तुमें उसका किञ्चिन्मात्र भी खिंचाव नहीं होता। इतना ही
-नहीं; अपने कहलानेवाले शरीर, इन्द्रियों, मन, बुद्धिमें भी उसका अपनापन
-नहीं रहता, प्रत्युत वह उनको भी भगवान्का ही मानता है, जो कि वास्तवमें
-भगवान्के ही हैं। अतः उसको शरीर-निर्वाहकी भी चिन्ता नहीं होती। फिर वह और
-किस बातकी अपेक्षा करे; अर्थात् फिर उसे किसी भी वस्तुकी
-इच्छा-वासना-स्पृहा नहीं रहती।  
+॥12.16॥***व्याख्या--*'अनपेक्षः'--**भक्त भगवान्को ही सर्वश्रेष्ठ मानता है। उसकी दृष्टिमें भगवत्प्राप्तिसे बढ़कर दूसरा कोई लाभ नहीं होता। अतः संसारकी किसी भी वस्तुमें उसका किञ्चिन्मात्र भी खिंचाव नहीं होता। इतना ही नहीं; अपने कहलानेवाले शरीर, इन्द्रियों, मन, बुद्धिमें भी उसका अपनापन नहीं रहता, प्रत्युत वह उनको भी भगवान्का ही मानता है, जो कि वास्तवमें भगवान्के ही हैं। अतः उसको शरीर-निर्वाहकी भी चिन्ता नहीं होती। फिर वह और किस बातकी अपेक्षा करे; अर्थात् फिर उसे किसी भी वस्तुकी इच्छा-वासना-स्पृहा नहीं रहती।  
   
-भक्तपर चाहे कितनी ही बड़ी आपत्ति आ जाय, आपत्तिका ज्ञान होनेपर भी उसके
-चित्तपर प्रतिकूल प्रभाव नहीं होता। भयंकर-से-भयंकर परिस्थितिमें भी वह
-भगवान्की लीलाका अनुभव करके मस्त रहता है। इसलिये वह किसी प्रकारकी
-अनुकूलताकी कामना नहीं करता।  
+भक्तपर चाहे कितनी ही बड़ी आपत्ति आ जाय, आपत्तिका ज्ञान होनेपर भी उसके चित्तपर प्रतिकूल प्रभाव नहीं होता। भयंकर-से-भयंकर परिस्थितिमें भी वह भगवान्की लीलाका अनुभव करके मस्त रहता है। इसलिये वह किसी प्रकारकी अनुकूलताकी कामना नहीं करता।  
   
-नाशवान् पदार्थ तो रहते नहीं, उनका वियोग अवश्यम्भावी है और अविनाशी
-परमात्मासे कभी वियोग होता ही नहीं --इस वास्तविकताको जाननेके कारण भक्तमें
-स्वाभाविक ही नाशवान् पदार्थोंकी इच्छा पैदा नहीं होती।  
-यह बात खास ध्यान देनेकी है कि केवल इच्छा करनेसे शरीर-निर्वाहके पदार्थ
-मिलते हों तथा इच्छा न करनेसे न मिलते हों--ऐसा कोई नियम नहीं है।
-वास्तवमें शरीर-निर्वाहकी आवश्यक सामग्री स्वतः प्राप्त होती है; क्योंकि
-जीवमात्रके शरीर-निर्वाहकी आवश्यक सामग्रीका प्रबन्ध भगवान्की ओरसे पहले ही
-हुआ रहता है। इच्छा करनेसे तो आवश्यक वस्तुओंकी प्राप्तिमें बाधा ही आती
-है। अगर मनुष्य किसी वस्तुको अपने लिये अत्यन्त आवश्यक समझकर वह वस्तु कैसे
-मिले; कहाँ मिले; कब मिले;' -- ऐसी प्रबल इच्छाको अपने अन्तःकरणमें पकड़े
-रहता है, तो उसकी उस इच्छाका विस्तार नहीं हो पाता अर्थात् उसकी वह इच्छा
-दूसरे लोगोंके अन्तःकरणतक नहीं पहुँच पाती। इस कारण दूसरे लोगोंके
-अन्तःकरणमें उस आवश्यक वस्तुको देनेकी इच्छा या प्रेरणा नहीं होती। प्रायः
-देखा जाता है कि लेनेकी प्रबल इच्छा रखनेवाले-(चोर आदि) को कोई देना नहीं
-चाहता। इसके विपरीत किसी वस्तुकी इच्छा न रखनेवाले विरक्त त्यागी और बालककी
-आवश्यकताओंका अनुभव अपने-आप दूसरोंको होता है, और दूसरे उनके
-शरीर-निर्वाहका अपने-आप प्रसन्नतापूर्वक प्रबन्ध करते हैं। इससे यह सिद्ध
-हुआ कि इच्छा न करनेसे जीवन-निर्वाहकी आवश्यक वस्तुएँ बिना माँगे स्वतः
-मिलती हैं। अतः वस्तुओंकी इच्छा करना केवल मूर्खता और अकारण दुःख पाना ही
-है। सिद्ध भक्तको तो अपने कहे जानेवाले शरीरकी भी अपेक्षा नहीं होती;
-इसलिये वह सर्वथा निरपेक्ष होता है।  
-किसी-किसी भक्तको तो इसकी भी अपेक्षा नहीं होती कि भगवान् दर्शन दें!
-भगवान् दर्शन दें तो आनन्द, न दें तो आनन्द! वह तो सदा भगवान्की प्रसन्नता
-और कृपाको देखकर मस्त रहता है। ऐसे निरपेक्ष भक्तके पीछे-पीछे भगवान् भी
-घूमा करते हैं! भगवान् स्वयं कहते हैं --  
+नाशवान् पदार्थ तो रहते नहीं, उनका वियोग अवश्यम्भावी है और अविनाशी परमात्मासे कभी वियोग होता ही नहीं --इस वास्तविकताको जाननेके कारण भक्तमें स्वाभाविक ही नाशवान् पदार्थोंकी इच्छा पैदा नहीं होती।  
+यह बात खास ध्यान देनेकी है कि केवल इच्छा करनेसे शरीर-निर्वाहके पदार्थ मिलते हों तथा इच्छा न करनेसे न मिलते हों--ऐसा कोई नियम नहीं है। वास्तवमें शरीर-निर्वाहकी आवश्यक सामग्री स्वतः प्राप्त होती है; क्योंकि जीवमात्रके शरीर-निर्वाहकी आवश्यक सामग्रीका प्रबन्ध भगवान्की ओरसे पहले ही हुआ रहता है। इच्छा करनेसे तो आवश्यक वस्तुओंकी प्राप्तिमें बाधा ही आती है। अगर मनुष्य किसी वस्तुको अपने लिये अत्यन्त आवश्यक समझकर वह वस्तु कैसे मिले; कहाँ मिले; कब मिले;' -- ऐसी प्रबल इच्छाको अपने अन्तःकरणमें पकड़े रहता है, तो उसकी उस इच्छाका विस्तार नहीं हो पाता अर्थात् उसकी वह इच्छा दूसरे लोगोंके अन्तःकरणतक नहीं पहुँच पाती। इस कारण दूसरे लोगोंके अन्तःकरणमें उस आवश्यक वस्तुको देनेकी इच्छा या प्रेरणा नहीं होती। प्रायः देखा जाता है कि लेनेकी प्रबल इच्छा रखनेवाले-(चोर आदि) को कोई देना नहीं चाहता। इसके विपरीत किसी वस्तुकी इच्छा न रखनेवाले विरक्त त्यागी और बालककी आवश्यकताओंका अनुभव अपने-आप दूसरोंको होता है, और दूसरे उनके शरीर-निर्वाहका अपने-आप प्रसन्नतापूर्वक प्रबन्ध करते हैं। इससे यह सिद्ध हुआ कि इच्छा न करनेसे जीवन-निर्वाहकी आवश्यक वस्तुएँ बिना माँगे स्वतः मिलती हैं। अतः वस्तुओंकी इच्छा करना केवल मूर्खता और अकारण दुःख पाना ही है। सिद्ध भक्तको तो अपने कहे जानेवाले शरीरकी भी अपेक्षा नहीं होती; इसलिये वह सर्वथा निरपेक्ष होता है।  
+किसी-किसी भक्तको तो इसकी भी अपेक्षा नहीं होती कि भगवान् दर्शन दें! भगवान् दर्शन दें तो आनन्द, न दें तो आनन्द! वह तो सदा भगवान्की प्रसन्नता और कृपाको देखकर मस्त रहता है। ऐसे निरपेक्ष भक्तके पीछे-पीछे भगवान् भी घूमा करते हैं! भगवान् स्वयं कहते हैं --  
     **निरेपक्षं मुनिं शान्तं निर्वैरं समदर्शनम्।**  
   
-**    अनुव्रजाम्यहं नित्यं पूयेयेत्यङ्घ्रिरेणुभिः।।**  
+**    अनुव्रजाम्यहं नित्यं पूयेयेत्यङ्घ्रिरेणुभिः॥**  
                                 
-(श्रीमद्भा0 11। 14। 16)  
-'जो निरपेक्ष (किसीकी अपेक्षा न रखनेवाला), निरन्तर मेरा मनन करनेवाला,
-शान्त, द्वेष-रहित और सबके प्रति समान दृष्टि रखनेवाला है, उस महात्माके
-पीछे-पीछे मैं सदा यह सोचकर घूमा करता हूँ कि उसकी चरण-रज मेरे ऊपर पड़ जाय
-और मैं पवित्र हो जाऊँ। '  
-किसी वस्तुकी इच्छाको लेकर भगवान्की भक्ति करनेवाला मनुष्य वस्तुतः उस
-इच्छित वस्तुका ही भक्त होता है; क्योंकि (वस्तुकी ओर लक्ष्य रहनेसे) वह
-वस्तुके लिये ही भगवान्की भक्ति करता है, न कि भगवान्के लिये। परन्तु
-भगवान्की यह उदारता है कि उसको भी अपना भक्त मानते हैं (गीता 7। 16);
-क्योंकि वह इच्छित वस्तुके लिये किसी दूसरेपर भरोसा न रखकर अर्थात् केवल
-भगवान्पर भरोसा रखकर ही भजन करता है। इतना ही नहीं, भगवान् भक्त ध्रुवकी
-तरह उस (अर्थार्थी भक्त) की इच्छा पूरी करके उसको सर्वथा निःस्पृह भी बना
-देते हैं।  
+(श्रीमद्भा॰ 11। 14। 16)  
+'जो निरपेक्ष (किसीकी अपेक्षा न रखनेवाला), निरन्तर मेरा मनन करनेवाला, शान्त, द्वेष-रहित और सबके प्रति समान दृष्टि रखनेवाला है, उस महात्माके पीछे-पीछे मैं सदा यह सोचकर घूमा करता हूँ कि उसकी चरण-रज मेरे ऊपर पड़ जाय और मैं पवित्र हो जाऊँ। '  
+किसी वस्तुकी इच्छाको लेकर भगवान्की भक्ति करनेवाला मनुष्य वस्तुतः उस इच्छित वस्तुका ही भक्त होता है; क्योंकि (वस्तुकी ओर लक्ष्य रहनेसे) वह वस्तुके लिये ही भगवान्की भक्ति करता है, न कि भगवान्के लिये। परन्तु भगवान्की यह उदारता है कि उसको भी अपना भक्त मानते हैं (गीता 7। 16); क्योंकि वह इच्छित वस्तुके लिये किसी दूसरेपर भरोसा न रखकर अर्थात् केवल भगवान्पर भरोसा रखकर ही भजन करता है। इतना ही नहीं, भगवान् भक्त ध्रुवकी तरह उस (अर्थार्थी भक्त) की इच्छा पूरी करके उसको सर्वथा निःस्पृह भी बना देते हैं।  
   
-**'शुचिः'--**शरीरमें अहंता-ममता (मैं-मेरापन) न रहनेसे भक्तका शरीर
-अत्यन्त पवित्र होता है। अन्तःकरणमें राग-द्वेष, हर्ष-शोक, काम-क्रोधादि
-विकारोंके न रहनेसे उसका अन्तःकरण भी अत्यन्त पवित्र होता है। ऐसे
-(बाहर-भीतरसे अत्यन्त पवित्र) भक्तके दर्शन, स्पर्श, वार्तालाप और चिन्तनसे
-दूसरे लोग भी पवित्र हो जाते हैं। तीर्थ सब लोगोंको पवित्र करते हैं;
-किन्तु ऐसे भक्त तीर्थोंको भी तीर्थत्व प्रदान करते हैं अर्थात् तीर्थ भी
-उनके चरण-स्पर्शसे पवित्र हो जाते हैं (पर भक्तोंके मनमें ऐसा अहंकार नहीं
-होता)। ऐसे भक्त अपने हृदयमें विराजित **'पवित्राणां पवित्रम्'**
-(पवित्रोंको भी पवित्र करनेवाले) भगवान्के प्रभावसे तीर्थोंको भी महातीर्थ
-बनाते हुए विचरण करते हैं -- **तीर्थीकुर्वन्ति तीर्थानि स्वान्तःस्थेन
-गदाभृता**।। (श्रीमद्भा0 1। 13। 10)महाराज भगीरथ गङ्गाजीसे कहते हैं --
-**साधवो न्यासिनः शान्ता ब्रह्मिष्ठा लोकपावनाः।**  
+**'शुचिः'--**शरीरमें अहंता-ममता (मैं-मेरापन) न रहनेसे भक्तका शरीर अत्यन्त पवित्र होता है। अन्तःकरणमें राग-द्वेष, हर्ष-शोक, काम-क्रोधादि विकारोंके न रहनेसे उसका अन्तःकरण भी अत्यन्त पवित्र होता है। ऐसे (बाहर-भीतरसे अत्यन्त पवित्र) भक्तके दर्शन, स्पर्श, वार्तालाप और चिन्तनसे दूसरे लोग भी पवित्र हो जाते हैं। तीर्थ सब लोगोंको पवित्र करते हैं; किन्तु ऐसे भक्त तीर्थोंको भी तीर्थत्व प्रदान करते हैं अर्थात् तीर्थ भी उनके चरण-स्पर्शसे पवित्र हो जाते हैं (पर भक्तोंके मनमें ऐसा अहंकार नहीं होता)। ऐसे भक्त अपने हृदयमें विराजित **'पवित्राणां पवित्रम्'** (पवित्रोंको भी पवित्र करनेवाले) भगवान्के प्रभावसे तीर्थोंको भी महातीर्थ बनाते हुए विचरण करते हैं -- **तीर्थीकुर्वन्ति तीर्थानि स्वान्तःस्थेन गदाभृता**॥ (श्रीमद्भा॰ 1। 13। 10)महाराज भगीरथ गङ्गाजीसे कहते हैं -- **साधवो न्यासिनः शान्ता ब्रह्मिष्ठा लोकपावनाः।**  
   
-**हरन्त्यघं तेऽङ्गसङ्गात् तेष्वास्ते ह्यघभिद्धरिः।।**(श्रीमद्भा0 9। 9।
-6)'माता! जिन्होंने लोक-परलोककी समस्त कामनाओंका त्याग कर दिया है, जो
-संसारसे उपरत होकर अपने-आपमें शान्त हैं, जो ब्रह्मनिष्ठ और लोकोंको पवित्र
-करनेवाले परोपकारी साधु पुरुष हैं, वे अपने अङ्गस्पर्शसे तुम्हारे
-(पापियोंके अङ्ग-स्पर्शसे आये) समस्त पापोंको नष्ट कर देंगे; क्योंकि उनके
-हृदयमें समस्त पापोंका नाश करनेवाले भगवान् सर्वदा निवास करते
-हैं। '**'दक्षः'--**जिसने करनेयोग्य काम कर लिया है, वही दक्ष है।
-मानव-जीवनका उद्देश्य भगवत्प्राप्ति ही है। इसीके लिये मनुष्यशरीर मिला है।
-अतः जिसने अपना उद्देश्य पूरा कर लिया अर्थात् भगवान्को प्राप्त कर लिया,
-वही वास्तवमें दक्ष अर्थात् चतुर है। भगवान् कहते हैं -- **एषा बुद्धिमतां
-बुद्धिर्मनीषा च मनीषिणाम्।**  
+**हरन्त्यघं तेऽङ्गसङ्गात् तेष्वास्ते ह्यघभिद्धरिः॥**(श्रीमद्भा॰ 9। 9। 6)'माता! जिन्होंने लोक-परलोककी समस्त कामनाओंका त्याग कर दिया है, जो संसारसे उपरत होकर अपने-आपमें शान्त हैं, जो ब्रह्मनिष्ठ और लोकोंको पवित्र करनेवाले परोपकारी साधु पुरुष हैं, वे अपने अङ्गस्पर्शसे तुम्हारे (पापियोंके अङ्ग-स्पर्शसे आये) समस्त पापोंको नष्ट कर देंगे; क्योंकि उनके हृदयमें समस्त पापोंका नाश करनेवाले भगवान् सर्वदा निवास करते हैं। '**'दक्षः'--**जिसने करनेयोग्य काम कर लिया है, वही दक्ष है। मानव-जीवनका उद्देश्य भगवत्प्राप्ति ही है। इसीके लिये मनुष्यशरीर मिला है। अतः जिसने अपना उद्देश्य पूरा कर लिया अर्थात् भगवान्को प्राप्त कर लिया, वही वास्तवमें दक्ष अर्थात् चतुर है। भगवान् कहते हैं -- **एषा बुद्धिमतां बुद्धिर्मनीषा च मनीषिणाम्।**  
   
-**यत्सत्यमनृतेनेह मर्त्येनाप्नोति मामृतम्।।**(श्रीमद्भा0 11। 29।
-22)'विवेकियोंके विवेक और चतुरोंकी चतुराईकी पराकाष्ठा इसीमें है कि वे इस
-विनाशी और असत्य शरीरके द्वारा मुझ अविनाशी एवं सत्य तत्त्वको प्राप्त कर
-लें। ' सांसारिक दक्षता (चतुराई) वास्तवमें दक्षता नहीं है। एक दृष्टिसे तो
-व्यवहारमें अधिक दक्षता होना कलङ्क ही है; क्योंकि इससे अन्तःकरणमें जड
-पदार्थोंका आदर बढ़ता है, जो मनुष्यके पतनका कारण होता है। सिद्ध भक्तमें
-व्यावहारिक (सांसारिक) दक्षता भी होती है। परन्तु व्यावहारिक दक्षताको
-पारमार्थिक स्थितिकी कसौटी मानना वस्तुतः सिद्ध भक्तका अपमान ही करना
-है।**'उदासीनः'--**उदासीन शब्दका अर्थ है -- उत्आसीन अर्थात् ऊपर बैठा हुआ,
-तटस्थ, पक्षपातसे रहित। विवाद करनेवाले दो व्यक्तियोंके प्रति जिसका सर्वथा
-तटस्थ भाव रहता है, उसको उदासीन कहा जाता है। उदासीन शब्द निर्लिप्तताका
-द्योतक है। जैसे ऊँचे पर्वतपर खड़े हुए पुरुषपर नीचे पृथ्वीपर लगी हुई आग
-या बाढ़ आदिका कोई असर नहीं पड़ता, ऐसे ही किसी भी अवस्था, घटना, परिस्थिति
-आदिका भक्तपर कोई असर नहीं पड़ता, वह सदा निर्लिप्त रहता है। जो मनुष्य
-भक्तका हित चाहता है तथा उसके अनुकूल आचरण करता है, वह उसका मित्र समझा
-जाता है और जो मनुष्य भक्तका अहित चाहता है तथा उसके प्रतिकूल आचरण करता
-है; वह उसका शत्रु समझा जाता है। इस प्रकार मित्र और शत्रु समझे जानेवाले
-व्यक्तिके साथ भक्तके बाहरी व्यवहारमें फरक मालूम दे सकता है; परन्तु
-भक्तके अन्तःकरणमें दोनों मनुष्योंके प्रति किञ्चिन्मात्र भी भेदभाव नहीं
-होता। वह दोनों स्थितियोंमें सर्वथा उदासीन अर्थात् निर्लिप्त रहता
-है। भक्तके अन्तःकरणमें अपनी स्वतन्त्र सत्ता नहीं रहती। वह शरीरसहित
-सम्पूर्ण संसारको परमात्माका ही मानता है। इसलिये उसका व्यवहार पक्षपातसे
-रहित होता है।**'गतव्यथः'--**कुछ मिले या न मिले, कुछ भी आये या चला जाय,
-जिसके चित्तमें दुःख-चिन्ता-शोकरूप हलचल कभी होती ही नहीं, उस भक्तको यहाँ
-**'गतव्यथः'** कहा गया है। यहाँ 'व्यथा' शब्द केवल दुःखका वाचक नहीं है।
-अनुकूलताकी प्राप्ति होनेपर चित्तमें प्रसन्नता तथा प्रतिकूलताकी प्राप्ति
-होनेपर चित्तमें खिन्नताकी जो हलचल होती है, वह भी 'व्यथा' ही है। अतः
-अनुकूलता तथा प्रतिकूलतासे अन्तःकरणमें होनेवाले राग-द्वेष, हर्ष-शोक आदि
-विकारोंके सर्वथा अभावको ही यहाँ **'गतव्यथः'** पदसे कहा गया है।  
+**यत्सत्यमनृतेनेह मर्त्येनाप्नोति मामृतम्॥**(श्रीमद्भा॰ 11। 29। 22)'विवेकियोंके विवेक और चतुरोंकी चतुराईकी पराकाष्ठा इसीमें है कि वे इस विनाशी और असत्य शरीरके द्वारा मुझ अविनाशी एवं सत्य तत्त्वको प्राप्त कर लें। ' सांसारिक दक्षता (चतुराई) वास्तवमें दक्षता नहीं है। एक दृष्टिसे तो व्यवहारमें अधिक दक्षता होना कलङ्क ही है; क्योंकि इससे अन्तःकरणमें जड पदार्थोंका आदर बढ़ता है, जो मनुष्यके पतनका कारण होता है। सिद्ध भक्तमें व्यावहारिक (सांसारिक) दक्षता भी होती है। परन्तु व्यावहारिक दक्षताको पारमार्थिक स्थितिकी कसौटी मानना वस्तुतः सिद्ध भक्तका अपमान ही करना है।**'उदासीनः'--**उदासीन शब्दका अर्थ है -- उत्आसीन अर्थात् ऊपर बैठा हुआ, तटस्थ, पक्षपातसे रहित। विवाद करनेवाले दो व्यक्तियोंके प्रति जिसका सर्वथा तटस्थ भाव रहता है, उसको उदासीन कहा जाता है। उदासीन शब्द निर्लिप्तताका द्योतक है। जैसे ऊँचे पर्वतपर खड़े हुए पुरुषपर नीचे पृथ्वीपर लगी हुई आग या बाढ़ आदिका कोई असर नहीं पड़ता, ऐसे ही किसी भी अवस्था, घटना, परिस्थिति आदिका भक्तपर कोई असर नहीं पड़ता, वह सदा निर्लिप्त रहता है। जो मनुष्य भक्तका हित चाहता है तथा उसके अनुकूल आचरण करता है, वह उसका मित्र समझा जाता है और जो मनुष्य भक्तका अहित चाहता है तथा उसके प्रतिकूल आचरण करता है; वह उसका शत्रु समझा जाता है। इस प्रकार मित्र और शत्रु समझे जानेवाले व्यक्तिके साथ भक्तके बाहरी व्यवहारमें फरक मालूम दे सकता है; परन्तु भक्तके अन्तःकरणमें दोनों मनुष्योंके प्रति किञ्चिन्मात्र भी भेदभाव नहीं होता। वह दोनों स्थितियोंमें सर्वथा उदासीन अर्थात् निर्लिप्त रहता है। भक्तके अन्तःकरणमें अपनी स्वतन्त्र सत्ता नहीं रहती। वह शरीरसहित सम्पूर्ण संसारको परमात्माका ही मानता है। इसलिये उसका व्यवहार पक्षपातसे रहित होता है।**'गतव्यथः'--**कुछ मिले या न मिले, कुछ भी आये या चला जाय, जिसके चित्तमें दुःख-चिन्ता-शोकरूप हलचल कभी होती ही नहीं, उस भक्तको यहाँ **'गतव्यथः'** कहा गया है। यहाँ 'व्यथा' शब्द केवल दुःखका वाचक नहीं है। अनुकूलताकी प्राप्ति होनेपर चित्तमें प्रसन्नता तथा प्रतिकूलताकी प्राप्ति होनेपर चित्तमें खिन्नताकी जो हलचल होती है, वह भी 'व्यथा' ही है। अतः अनुकूलता तथा प्रतिकूलतासे अन्तःकरणमें होनेवाले राग-द्वेष, हर्ष-शोक आदि विकारोंके सर्वथा अभावको ही यहाँ **'गतव्यथः'** पदसे कहा गया है।  
   
-**'सर्वारम्भपरित्यागी'--**भोग और संग्रहके उद्देश्यसे नयेनये कर्म करनेको
-'आरम्भ' कहते हैं; जैसे -- सुखभोगके उद्देश्यसे घरमें नयी-नयी चीजें इकट्ठी
-करना, वस्त्र खरीदना; रुपये बढ़ानेके उद्देश्यसे नयीनयी दूकानें खोलना, नया
-व्यापार शुरू करना आदि। भक्त भोग और संग्रहके लिये किये जानेवाले मात्र
-कर्मोंका सर्वथा त्यागी होता है **(टिप्पणी प₀ 656.1)**। जिसका उद्देश्य
-संसारका है और जो वर्ण, आश्रम, विद्या, बुद्धि, योग्यता, पद, अधिकार आदिको
-लेकर,अपनेमें विशेषता देखता है, वह भक्त नहीं होता। भक्त भगवन्निष्ठ होता
-है। अतः उसके कहलानेवाले शरीर, इन्द्रि, मन, बुद्धि, क्रिया फल आदि सब
-भगवान्के अर्पित होते हैं। वास्तवमें इन शरीरादिके मालिक भगवान् ही हैं।
-प्रकृति और प्रकृतिका कार्यमात्र भगवान्का है। अतः भक्त एक भगवान्के सिवाय
-किसीको भी अपना नहीं मानता। वह अपने लिये कभी कुछ नहीं करता। उसके द्वारा
-होनेवाले मात्र कर्म भगवान्की प्रसन्नताके लिये ही होते हैं। धन-सम्पत्ति,
-सुख-आराम, मान-बड़ाई आदिके लिये किये जानेवाले कर्म उसके द्वारा कभी होते
-ही नहीं। जिसके भीतर परमात्मतत्त्वकी प्राप्तिकी ही सच्ची लगन लगी है, वह
-साधक चाहे किसी भी मार्गका क्यों न हो, भोग भोगने और संग्रह करनेके
-उद्देश्यसे वह कभी कोई नया कर्म आरम्भ नहीं करता।**'यो मद्भक्तः स मे
-प्रियः' --** भगवान्में स्वाभाविक ही इतना महान् आकर्षण है कि भक्त स्वतः
-उनकी ओर खिंच जाता है, उनका प्रेमी हो जाता है।**आत्मारामाश्च मुनयो
-निर्ग्रन्था अप्युरुक्रमे।**  
+**'सर्वारम्भपरित्यागी'--**भोग और संग्रहके उद्देश्यसे नयेनये कर्म करनेको 'आरम्भ' कहते हैं; जैसे -- सुखभोगके उद्देश्यसे घरमें नयी-नयी चीजें इकट्ठी करना, वस्त्र खरीदना; रुपये बढ़ानेके उद्देश्यसे नयीनयी दूकानें खोलना, नया व्यापार शुरू करना आदि। भक्त भोग और संग्रहके लिये किये जानेवाले मात्र कर्मोंका सर्वथा त्यागी होता है **(टिप्पणी प॰ 656.1)**। जिसका उद्देश्य संसारका है और जो वर्ण, आश्रम, विद्या, बुद्धि, योग्यता, पद, अधिकार आदिको लेकर,अपनेमें विशेषता देखता है, वह भक्त नहीं होता। भक्त भगवन्निष्ठ होता है। अतः उसके कहलानेवाले शरीर, इन्द्रि, मन, बुद्धि, क्रिया फल आदि सब भगवान्के अर्पित होते हैं। वास्तवमें इन शरीरादिके मालिक भगवान् ही हैं। प्रकृति और प्रकृतिका कार्यमात्र भगवान्का है। अतः भक्त एक भगवान्के सिवाय किसीको भी अपना नहीं मानता। वह अपने लिये कभी कुछ नहीं करता। उसके द्वारा होनेवाले मात्र कर्म भगवान्की प्रसन्नताके लिये ही होते हैं। धन-सम्पत्ति, सुख-आराम, मान-बड़ाई आदिके लिये किये जानेवाले कर्म उसके द्वारा कभी होते ही नहीं। जिसके भीतर परमात्मतत्त्वकी प्राप्तिकी ही सच्ची लगन लगी है, वह साधक चाहे किसी भी मार्गका क्यों न हो, भोग भोगने और संग्रह करनेके उद्देश्यसे वह कभी कोई नया कर्म आरम्भ नहीं करता।**'यो मद्भक्तः स मे प्रियः' --** भगवान्में स्वाभाविक ही इतना महान् आकर्षण है कि भक्त स्वतः उनकी ओर खिंच जाता है, उनका प्रेमी हो जाता है।**आत्मारामाश्च मुनयो निर्ग्रन्था अप्युरुक्रमे।**  
   
-कुर्वन्त्यहैतुकीं भक्तिमित्थम्भूतगुणो हरिः।। (श्रीमद्भा0 1। 7।
-10)'ज्ञानके द्वारा जिनकी चित्-जड-ग्रन्थि कट गयी है, ऐसे आत्माराम मुनिगण
-भी भगवान्की हेतुरहित (निष्काम) भक्ति किया करते हैं; क्योंकि भगवान्के गुण
-ही ऐसे हैं कि वे प्राणियोंको अपनी ओर खींच लेते हैं। यहाँ प्रश्न हो सकता
-है कि अगर भगवान्में इतना महान् आकर्षण है, तो सभी मनुष्य भगवान्की ओर
-क्यों नहीं खिंच जाते, उनके प्रेमी क्यों नहीं हो जाते; वास्तवमें देखा जाय
-तो जीव भगवान्का ही अंश है। अतः उसका भगवान्की ओर स्वतः-स्वाभाविक आकर्षण
-होता है। परन्तु जो भगवान् वास्तवमें अपने हैं, उनको तो मनुष्यने अपना माना
-नहीं और जो मन-बुद्धि-इन्द्रियाँ शरीर-कुटुम्बादि अपने नहीं हैं, उनको उसने
-अपना मान लिया। इसीलिये वह शारीरिक निर्वाह और सुखकी कामनासे सांसारिक
-भोगोंकी ओर आकृष्ट हो गया तथा अपने अंशी भगवान्से दूर (विमुख) हो गया। फिर
-भी उसकी यह दूरी वास्तविक नहीं माननी चाहिये। कारण कि नाशवान् भोगोंकी ओर
-आकृष्ट होनेसे उसकी भगवान्से दूरी दिखायी तो देती है, पर वास्तवमें दूरी है
-नहीं; क्योंकि उन भोगोंमें भी तो सर्वव्यापी भगवान् परिपूर्ण हैं। परन्तु
-इन्द्रियोंके विषयोंमें अर्थात् भोगोंमें ही आसक्ति होनेके कारण उसको उनमें
-छिपे भगवान् दिखायी नहीं देते। जब इन नाशवान् भोगोंकी ओर उसका आकर्षण नहीं
-रहता, तब वह स्वतः ही भगवान्की ओर खिंच जाता है। संसारमें किञ्चिन्मात्र भी
-आसक्ति न रहनेसे भक्तका एकमात्र भगवान्में स्वतः प्रेम होता है। ऐसे
-अनन्यप्रेमी भक्तको भगवान् **'मद्भक्तः'** कहते हैं। जिस भक्तका भगवान्में
-अनन्य प्रेम है, वह भगवान्को प्रिय होता है।  
+कुर्वन्त्यहैतुकीं भक्तिमित्थम्भूतगुणो हरिः॥ (श्रीमद्भा॰ 1। 7। 10)'ज्ञानके द्वारा जिनकी चित्-जड-ग्रन्थि कट गयी है, ऐसे आत्माराम मुनिगण भी भगवान्की हेतुरहित (निष्काम) भक्ति किया करते हैं; क्योंकि भगवान्के गुण ही ऐसे हैं कि वे प्राणियोंको अपनी ओर खींच लेते हैं। यहाँ प्रश्न हो सकता है कि अगर भगवान्में इतना महान् आकर्षण है, तो सभी मनुष्य भगवान्की ओर क्यों नहीं खिंच जाते, उनके प्रेमी क्यों नहीं हो जाते; वास्तवमें देखा जाय तो जीव भगवान्का ही अंश है। अतः उसका भगवान्की ओर स्वतः-स्वाभाविक आकर्षण होता है। परन्तु जो भगवान् वास्तवमें अपने हैं, उनको तो मनुष्यने अपना माना नहीं और जो मन-बुद्धि-इन्द्रियाँ शरीर-कुटुम्बादि अपने नहीं हैं, उनको उसने अपना मान लिया। इसीलिये वह शारीरिक निर्वाह और सुखकी कामनासे सांसारिक भोगोंकी ओर आकृष्ट हो गया तथा अपने अंशी भगवान्से दूर (विमुख) हो गया। फिर भी उसकी यह दूरी वास्तविक नहीं माननी चाहिये। कारण कि नाशवान् भोगोंकी ओर आकृष्ट होनेसे उसकी भगवान्से दूरी दिखायी तो देती है, पर वास्तवमें दूरी है नहीं; क्योंकि उन भोगोंमें भी तो सर्वव्यापी भगवान् परिपूर्ण हैं। परन्तु इन्द्रियोंके विषयोंमें अर्थात् भोगोंमें ही आसक्ति होनेके कारण उसको उनमें छिपे भगवान् दिखायी नहीं देते। जब इन नाशवान् भोगोंकी ओर उसका आकर्षण नहीं रहता, तब वह स्वतः ही भगवान्की ओर खिंच जाता है। संसारमें किञ्चिन्मात्र भी आसक्ति न रहनेसे भक्तका एकमात्र भगवान्में स्वतः प्रेम होता है। ऐसे अनन्यप्रेमी भक्तको भगवान् **'मद्भक्तः'** कहते हैं। जिस भक्तका भगवान्में अनन्य प्रेम है, वह भगवान्को प्रिय होता है।  
   
-***सम्बन्ध--***सिद्ध भक्तके पाँच लक्षणोंवाला चौथा प्रकरण आगेके श्लोकमें
-आया है।
+***सम्बन्ध--***सिद्ध भक्तके पाँच लक्षणोंवाला चौथा प्रकरण आगेके श्लोकमें आया है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।12.16।। यह तीसरा भाग है। ज्ञानी भक्त के चरित्र पर यह श्लोक और अधिक
-प्रकाश डालता है। पूर्व के दो भागों में उसके चौदह लक्षण बताये जा चुके
-हैं; और अब इन छ गुणों को बताकर भक्त के चित्र को और अधिक स्पष्ट किया जा
-रहा है। जो अनपेक्ष (अपेक्षारहित) है सामान्य पुरुष अपने सुख और शान्ति के
-लिए बाह्य देश; काल; वस्तु ; व्यक्ति और परिस्थितियों पर आश्रित होता है।
-इनमें से प्रिय की प्राप्ति होने पर वह क्षण भर रोमांचित कर देने वाले
-हर्षोल्लास का अनुभव करता है। परन्तु एक सच्चा भक्त अपने सुख के लिए बाह्य
-जगत् की अपेक्षा नहीं रखता; क्योंकि उसकी प्रेरणा; समता और प्रसन्नता का
-स्रोत हृदयस्थ आत्मा ही होता है। जो शुचि अर्थात् शुद्ध है एक सच्चा भक्त
-शारीरिक शुद्धि तथा उसी प्रकार आन्तरिक शुद्धि से भी सम्पन्न होता है। जो
-भक्त साधक की स्थिति में भी शरीर मन और जगत् के साथ अपने सम्बन्धों में
-शुद्धि रखने के प्रति जागरूक रहता है वही फिर सिद्ध भक्त शुचि को प्राप्त
-होता है। यह एक सुविदित तथ्य है कि कोई पुरुष जिस वातावरण में रहता है; उसे
-देखकर तथा उसकी वस्तुओं; वस्त्रों आदि की दशा देखकर उस पुरुष के स्वभाव;
-अनुशासन तथा संस्कृति का अनुमान किया जा सकता है। शारीरिक शुचिता तथा
-व्यवहार में भी पवित्रता रखने पर भारत में अत्यधिक बल दिया गया है। बाह्य
-शुद्धि के बिना आन्तरिक शुद्धि मात्र दिवास्वप्न; या व्यर्थ की आशा ही
-सिद्ध होगी। दक्ष (कुशल) सदा सजगता तो सुगठित पुरुष का स्वभाव ही बन जाता
-है। किसी भी कार्य़ की सफलता की कुंजी उत्साह है। कुशल और समर्थ व्यक्ति वह
-नहीं है जो अपने व्यवहार और कार्य में त्रुटियां करता रहता है। दक्ष भक्त
-मन से सजग और बुद्धि से समर्थ होता है। उसमें मन की शक्ति का अपव्यय नहीं
-होता अत एक बार किसी कार्य का उत्तरदायित्व अपने कन्धों पर लेने के पश्चात्
-वह उस कार्य का सिद्धि के लिए सदा तत्पर रहता है। जैसा कि हम देख रहे हैं;
-यदि धार्मिक कहे जाने वाले लोग अपने कार्य में आलसी; असावधान और अशिष्ट हो
-गये हैं; तो हम समझ सकते हैं कि हिन्दू धर्म अपने प्राचीन वैभव से कितना
-दूर भटक गया है। उदासीन समाज में ऐसे अनेक भक्त कहे जाने वाले लोगों का
-मिलना कठिन नहीं हैं; जिन्होंने अपने आप को एक अनभिव्यक्त दुखपूर्ण स्थिति
-में समर्पित कर दिया है और उसका कारण केवल यह है कि किसी ने उसके साथ
-विश्वासघात अथवा दुर्व्यवहार किया था। ऐसे मूढ़ भक्त सोचते हैं कि समाज के
-इन अपराधों के प्रति वे उदासीन रहेंगे। बाद में उनकी भक्ति ही उन्हें एक
-दुर्भाग्यपूर्ण दायित्व प्रतीत होने लगती है; न कि एक वास्तविक लाभ
-दर्शनशास्त्र को विपरीत समझने पर उसकी समाप्ति समाज के आत्मघात में ही होती
-है। उदासीन भाव का प्रयोजन केवल अपने मन की शक्तियों का अपव्यय रोकने के लिए
-ही है। मनुष्य के जीवन में; छोटीछोटी कठिनाइयाँ; सामान्य बीमारियां
-सुखसुविधा का अभाव आदि का होना तो स्वाभाविक और सामान्य बात है। उनको ही
-अत्यधिक महत्व देना और उनकी निवृत्ति के लिए दिन रात प्रयत्न करते रहने का
-अर्थ जीवन भर परिस्थितियों को अनुकूल बनाने के संघर्ष में ही डूबे रहना है।
-यहाँ साधक को यह उपदेश दिया गया है कि जीवन की इन साधारण परिस्थितियों में
-वह अपनी मानसिक शक्ति को व्यर्थ ही नहीं खोने दे; बल्कि इन घटनाओं में
-उदासीन भाव से रहकर शक्ति का संचय करे। छोटेमोटे दुख और कष्ट अनित्य होने
-के कारण स्व्ात ही निवृत्त हो जाते हैं; अत उनके लिए चिन्ता और संघर्ष करने
-की कोई आवश्यकता नहीं है। व्यथारहित (भयरहित) जब मनुष्य किसी वस्तु विशेष की
-कामना से अभिभूत हो जाता है; तब उसे मन में यह भय लगा रहता है कि कहीं उसकी
-इच्छा अतृप्त ही न रह जाये। परन्तु ज्ञानी भक्त सब कामनाओं से मुक्त होने
-के कारण निर्भय होता है। सर्वारम्भ परित्यागी संस्कृत में आरम्भ शब्द का
-अर्थ कर्म भी होता है। अत सर्वारम्भ परित्यागी शब्द का अर्थ कोई यह नहीं
-समझे कि भक्त वह है; जो सब कर्मों का त्याग कर देता है इस प्रकार के
-शाब्दिक अर्थ के कारण बहुसंख्यक हिन्दू लोग कर्म करने में अकुशल और आलसी हो
-गये हैं। इन लोगों को देखकर ही अन्य लोग हमारी आलोचना करते हुए कहते हैं कि
-हिन्दू धर्म में आलस्य को ही दैवी आदर्श के रूप में गौरवान्वित किया गया है
-परन्तु यह अनुचित है; क्योंकि इस शब्द के आशय की सर्वथा उपेक्षा की गयी है।
-यदि कोई व्यक्ति किसी कर्म में निश्चित प्रारम्भ देखता है; तो इसका अर्थ यह
-हुआ कि वह स्वयं को उस कर्म का आरम्भकर्ता मानता है। उसके मन में यह भाव
-दृढ़ होना चाहिए कि उसने ही यह कर्म विशेष किसी विशेष फल को प्राप्त करने
-के लिए प्रारम्भ किया है; जिसे प्राप्त कर वह कोई निश्चित लाभ या सुख
-प्राप्त करेगा। जो पुरुष भगवान् का भक्त है; और सांस्कृतिक पूर्णत्व को
-प्राप्त करना चाहता है; उसको इस प्रकार के मान और कर्तृत्व के अभिमान को
-सर्वथा त्याग कर निरहंकार भाव से जगत् में कर्म करने चाहिए। वास्तविकता यह
-है कि हमारे जीवन में कोई भी कर्म नया नहीं है; जिसका अपना स्वतन्त्र
-प्रारम्भ और समाप्ति हो। सम्पूर्ण जगत् के सनातन कर्म व्यापार में ही सभी
-कर्मों का समावेश हो जाता है। यदि भलीभांति विचार किया जाये तो ज्ञात होगा
-कि हमारे सभी कर्म जगत् में उपलब्ध वस्तुओं और स्थितियों से नियन्त्रित;
-नियमित; शासित और प्रेरित होते हैं। ईश्वर के भक्त को विश्व की इस एकता का
-सदैव भान बना रहता है; और इसलिए; वह जगत् में सदा ईश्वर के हाथों में एक
-करण या निमित्त के रूप में कर्म करता है; न कि किसी कर्म के स्वतन्त्र
-कर्ता के रूप में। उपर्युक्त सद्गुणों से सम्पन्न भक्त मुझे प्रिय है। भक्त
-के कुछ और लक्षण बताते हुए भगवान् कहते हैं
+॥12.16॥ यह तीसरा भाग है। ज्ञानी भक्त के चरित्र पर यह श्लोक और अधिक प्रकाश डालता है। पूर्व के दो भागों में उसके चौदह लक्षण बताये जा चुके हैं; और अब इन छ गुणों को बताकर भक्त के चित्र को और अधिक स्पष्ट किया जा रहा है। जो अनपेक्ष (अपेक्षारहित) है सामान्य पुरुष अपने सुख और शान्ति के लिए बाह्य देश; काल; वस्तु ; व्यक्ति और परिस्थितियों पर आश्रित होता है। इनमें से प्रिय की प्राप्ति होने पर वह क्षण भर रोमांचित कर देने वाले हर्षोल्लास का अनुभव करता है। परन्तु एक सच्चा भक्त अपने सुख के लिए बाह्य जगत् की अपेक्षा नहीं रखता; क्योंकि उसकी प्रेरणा; समता और प्रसन्नता का स्रोत हृदयस्थ आत्मा ही होता है। जो शुचि अर्थात् शुद्ध है एक सच्चा भक्त शारीरिक शुद्धि तथा उसी प्रकार आन्तरिक शुद्धि से भी सम्पन्न होता है। जो भक्त साधक की स्थिति में भी शरीर मन और जगत् के साथ अपने सम्बन्धों में शुद्धि रखने के प्रति जागरूक रहता है वही फिर सिद्ध भक्त शुचि को प्राप्त होता है। यह एक सुविदित तथ्य है कि कोई पुरुष जिस वातावरण में रहता है; उसे देखकर तथा उसकी वस्तुओं; वस्त्रों आदि की दशा देखकर उस पुरुष के स्वभाव; अनुशासन तथा संस्कृति का अनुमान किया जा सकता है। शारीरिक शुचिता तथा व्यवहार में भी पवित्रता रखने पर भारत में अत्यधिक बल दिया गया है। बाह्य शुद्धि के बिना आन्तरिक शुद्धि मात्र दिवास्वप्न; या व्यर्थ की आशा ही सिद्ध होगी। दक्ष (कुशल) सदा सजगता तो सुगठित पुरुष का स्वभाव ही बन जाता है। किसी भी कार्य़ की सफलता की कुंजी उत्साह है। कुशल और समर्थ व्यक्ति वह नहीं है जो अपने व्यवहार और कार्य में त्रुटियां करता रहता है। दक्ष भक्त मन से सजग और बुद्धि से समर्थ होता है। उसमें मन की शक्ति का अपव्यय नहीं होता अत एक बार किसी कार्य का उत्तरदायित्व अपने कन्धों पर लेने के पश्चात् वह उस कार्य का सिद्धि के लिए सदा तत्पर रहता है। जैसा कि हम देख रहे हैं; यदि धार्मिक कहे जाने वाले लोग अपने कार्य में आलसी; असावधान और अशिष्ट हो गये हैं; तो हम समझ सकते हैं कि हिन्दू धर्म अपने प्राचीन वैभव से कितना दूर भटक गया है। उदासीन समाज में ऐसे अनेक भक्त कहे जाने वाले लोगों का मिलना कठिन नहीं हैं; जिन्होंने अपने आप को एक अनभिव्यक्त दुखपूर्ण स्थिति में समर्पित कर दिया है और उसका कारण केवल यह है कि किसी ने उसके साथ विश्वासघात अथवा दुर्व्यवहार किया था। ऐसे मूढ़ भक्त सोचते हैं कि समाज के इन अपराधों के प्रति वे उदासीन रहेंगे। बाद में उनकी भक्ति ही उन्हें एक दुर्भाग्यपूर्ण दायित्व प्रतीत होने लगती है; न कि एक वास्तविक लाभ दर्शनशास्त्र को विपरीत समझने पर उसकी समाप्ति समाज के आत्मघात में ही होती है। उदासीन भाव का प्रयोजन केवल अपने मन की शक्तियों का अपव्यय रोकने के लिए ही है। मनुष्य के जीवन में; छोटीछोटी कठिनाइयाँ; सामान्य बीमारियां सुखसुविधा का अभाव आदि का होना तो स्वाभाविक और सामान्य बात है। उनको ही अत्यधिक महत्व देना और उनकी निवृत्ति के लिए दिन रात प्रयत्न करते रहने का अर्थ जीवन भर परिस्थितियों को अनुकूल बनाने के संघर्ष में ही डूबे रहना है। यहाँ साधक को यह उपदेश दिया गया है कि जीवन की इन साधारण परिस्थितियों में वह अपनी मानसिक शक्ति को व्यर्थ ही नहीं खोने दे; बल्कि इन घटनाओं में उदासीन भाव से रहकर शक्ति का संचय करे। छोटेमोटे दुख और कष्ट अनित्य होने के कारण स्व्ात ही निवृत्त हो जाते हैं; अत उनके लिए चिन्ता और संघर्ष करने की कोई आवश्यकता नहीं है। व्यथारहित (भयरहित) जब मनुष्य किसी वस्तु विशेष की कामना से अभिभूत हो जाता है; तब उसे मन में यह भय लगा रहता है कि कहीं उसकी इच्छा अतृप्त ही न रह जाये। परन्तु ज्ञानी भक्त सब कामनाओं से मुक्त होने के कारण निर्भय होता है। सर्वारम्भ परित्यागी संस्कृत में आरम्भ शब्द का अर्थ कर्म भी होता है। अत सर्वारम्भ परित्यागी शब्द का अर्थ कोई यह नहीं समझे कि भक्त वह है; जो सब कर्मों का त्याग कर देता है इस प्रकार के शाब्दिक अर्थ के कारण बहुसंख्यक हिन्दू लोग कर्म करने में अकुशल और आलसी हो गये हैं। इन लोगों को देखकर ही अन्य लोग हमारी आलोचना करते हुए कहते हैं कि हिन्दू धर्म में आलस्य को ही दैवी आदर्श के रूप में गौरवान्वित किया गया है परन्तु यह अनुचित है; क्योंकि इस शब्द के आशय की सर्वथा उपेक्षा की गयी है। यदि कोई व्यक्ति किसी कर्म में निश्चित प्रारम्भ देखता है; तो इसका अर्थ यह हुआ कि वह स्वयं को उस कर्म का आरम्भकर्ता मानता है। उसके मन में यह भाव दृढ़ होना चाहिए कि उसने ही यह कर्म विशेष किसी विशेष फल को प्राप्त करने के लिए प्रारम्भ किया है; जिसे प्राप्त कर वह कोई निश्चित लाभ या सुख प्राप्त करेगा। जो पुरुष भगवान् का भक्त है; और सांस्कृतिक पूर्णत्व को प्राप्त करना चाहता है; उसको इस प्रकार के मान और कर्तृत्व के अभिमान को सर्वथा त्याग कर निरहंकार भाव से जगत् में कर्म करने चाहिए। वास्तविकता यह है कि हमारे जीवन में कोई भी कर्म नया नहीं है; जिसका अपना स्वतन्त्र प्रारम्भ और समाप्ति हो। सम्पूर्ण जगत् के सनातन कर्म व्यापार में ही सभी कर्मों का समावेश हो जाता है। यदि भलीभांति विचार किया जाये तो ज्ञात होगा कि हमारे सभी कर्म जगत् में उपलब्ध वस्तुओं और स्थितियों से नियन्त्रित; नियमित; शासित और प्रेरित होते हैं। ईश्वर के भक्त को विश्व की इस एकता का सदैव भान बना रहता है; और इसलिए; वह जगत् में सदा ईश्वर के हाथों में एक करण या निमित्त के रूप में कर्म करता है; न कि किसी कर्म के स्वतन्त्र कर्ता के रूप में। उपर्युक्त सद्गुणों से सम्पन्न भक्त मुझे प्रिय है। भक्त के कुछ और लक्षण बताते हुए भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।12.16।। जो अपेक्षारहित, शुद्ध, दक्ष, उदासीन, व्यथारहित और सर्वकर्मों
-का संन्यास करने वाला मेरा भक्त है, वह मुझे प्रिय है।।
+॥12.16॥ जो अपेक्षारहित, शुद्ध, दक्ष, उदासीन, व्यथारहित और सर्वकर्मों का संन्यास करने वाला मेरा भक्त है, वह मुझे प्रिय है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जो पुरुष आकांक्षासे रहित,[३] बाहर-भीतरसे शुद्ध,[४] चतुर,[५] पक्षपातसे रहित और दुःखोंसे छूटा हुआ है,[६] वह सब आरम्भोंका त्यागी[७] मेरा भक्त मुझको प्रिय है॥१६॥
+
+[३]:परमात्माको प्राप्त भक्तका किसी भी वस्तुसे किंचित् भी प्रयोजन नहीं रहता; अतएव उसे किसी तरहकी किंचिन्मात्र भी इच्छा, स्पृहा अथवा वासना नहीं रहती। वह पूर्णकाम हो जाता है। यह भाव दिखलानेके लिये उसे आकांक्षासे रहित कहा है।
+
+[४]:भगवान्के भक्तमें पवित्रताकी पराकाष्ठा होती है। उसके मन, बुद्धि, इन्द्रिय, उसके आचरण और शरीर आदि इतने पवित्र हो जाते हैं कि उसके साथ वार्तालाप होनेपर तो कहना ही क्या है—उसके दर्शन और स्पर्शमात्रसे ही दूसरे लोग पवित्र हो जाते हैं। ऐसा भक्त जहाँ निवास करता है, वह स्थान पवित्र हो जाता है और उसके संगसे वहाँका वायुमण्डल, जल, स्थल आदि सब पवित्र हो जाते हैं।
+
+[५]:जिस उद्देश्यकी सफलताके लिये मनुष्यशरीरकी प्राप्ति हुई है, उस उद्देश्यको पूरा कर लेना ही यथार्थ चतुरता है।
+
+[६]:शरीरमें रोग आदिका होना, स्त्री-पुत्र आदिका वियोग होना और धन-गृह आदिकी हानि होना—इत्यादि दुःखके हेतु तो प्रारब्धके अनुसार उसे प्राप्त होते हैं, परंतु इन सबके होते हुए भी उसके अन्तःकरणमें किसी प्रकारका शोक नहीं होता।
+
+[७]:संसारमें जो कुछ भी हो रहा है—सब भगवान्की लीला है, सब उनकी मायाशक्तिका खेल है; वे जिससे जब जैसा करवाना चाहते हैं, वैसा ही करवा लेते हैं। मनुष्य मिथ्या ही ऐसा अभिमान कर लेता है कि अमुक कर्म मैं करता हूँ, मेरी ऐसी सामर्थ्य है, इत्यादि। पर भगवान्का भक्त इस रहस्यको भलीभाँति समझ लेता है, इससे वह सदा भगवान्के हाथकी कठपुतली बना रहता है। भगवान् उसको जब जैसा नचाते हैं, वह प्रसन्नतापूर्वक वैसे ही नाचता है। अपना तनिक भी अभिमान नहीं रखता और अपनी ओरसे कुछ भी नहीं करता, इसलिये वह लोकदृष्टिमें सब कुछ करता हुआ भी वास्तवमें कर्तापनके अभिमानसे रहित होनेके कारण ‘सब आरम्भोंका त्यागी’ ही है।
 </details>
 </details>
 

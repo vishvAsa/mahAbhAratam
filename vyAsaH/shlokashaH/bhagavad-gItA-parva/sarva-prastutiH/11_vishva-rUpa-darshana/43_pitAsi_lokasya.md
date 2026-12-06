@@ -16,7 +16,7 @@ title = "43 पितासि लोकस्य"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/43_pitAsi_lokasya.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 पितासि लोकस्य चराचरस्य  
 त्वमस्य पूज्यश्च गुरुर्गरीयान्।  
@@ -46,6 +46,7 @@ title = "43 पितासि लोकस्य"
 अतस् त्वम् अस्य चराचरस्य लोकस्य **गरीयान्** पूज्यतमः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 O Being of matchless greatness! You are the father of this world, of all that moves and does not move. You are the teacher of this world. Therefore You are the one most worthy of reverence in this world of mobile and immobile entities.
@@ -65,6 +66,7 @@ O Being of matchless greatness! You are the father of this world, of all that mo
 **न त्वत्-समो ऽस्त्य् अभ्यधिकः कुतो ऽन्यः लोक-त्रये ऽपि** त्वद्-अन्यः कारुण्यादिना केनापि गुणेन न त्वत्-समो ऽस्ति कुतो ऽभ्यधिकः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 There is none eal to You. How then could there be in the three worlds another greater than You; No other being is eal to You in point of any attribute like compassion etc. How could there be any one greater;
@@ -108,6 +110,7 @@ There is none eal to You. How then could there be in the three worlds another gr
 यस्मात् त्वं सर्वस्य पिता पूज्यतमो गुरुश् च कारुण्यादि-गुणैश् च सर्वाधिको ऽसि --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Inasmuch as You are the father of all, the most worthy of reverence, teacher and exalted over all by virtue of attributes like compassion etc.,
@@ -117,7 +120,11 @@ Inasmuch as You are the father of all, the most worthy of reverence, teacher and
 
 <details><summary>Govindacharya</summary>
 
-'O matchless Glory! Father art Thou of the world,—mobile and immobile; its Adorable art Thou; and Teacher Venerable; none is there equal to Thee, nor superior, in all the three worlds.'footnote{Cp. Bh: Gī IX-17, and Śvet: Up: 'Na tat-samaśch-ābhyadhikaścha dṛiśyate,'}
+'O matchless Glory! Father art Thou of the world,—mobile and immobile; its Adorable art Thou; and Teacher Venerable; none is there equal to Thee, nor superior, in all the three worlds.'[^gov_v_11_43_1]
+
+[^gov_v_11_43_1]: Cp. Bh: Gī IX-17, and Śvet: Up: 'Na tat-samaśch-ābhyadhikaścha dṛiśyate,'
+
+O Incomparable Glory! Of all this world of moving and stable things, Thou art Father; also art Thou its Preceptor; hence its Adorable Worshipful. None is equal to Thee in point of any virtue such as mercy etc. How could there be any one, in all the three worlds, above Thee!.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -394,6 +401,13 @@ of equality in respect of other qualities such as जगत्कारणत्
 
 superior or some one other than the trinity is Brahman and so on are all set aside. Page 71 of 89
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Supreme-Lord of matchless greatness! (Bhagavaan Sri-Krishna) You are the father of all these worlds and also of all the moving and the non-moving beings. You are their teacher and the worthiest of their worship. When there is none even equal to You, how can there be someone who is superior to You, in any and all the three Worlds.
+
+(You alone are Your Equal and No One Else can ever be Your Equal, based on the Sruthi vaakya-s – “ekohavai NaaraayaNa aasiith, na Brahma na iiSaana: ….” .The three worlds referred to, are known as Kruthakam – created, the Bhuu-Loka, Bhuvar-Loka and Suvar-Loka also called Swarga-Loka. They will get destroyed at the end of the day of Brahma - the 12 hours of the day-time of Brahma, equal to 4,320,000,000 years on Earth and these three worlds are created again – Kruthakam - created, at the beginning of the next day of Brahma - after another 12 hours of night time of Brahma, equal to our 4,320,000,000 years on Earth. Whereas, the other three worlds, known as Akruthakam – not-created - the Jana-Loka, the Thapo-Loka, and the Sathya-Loka (Brahma-Loka) do NOT get destroyed, akruthakam - not-created, at the daily Pralayam (at the end of the daytime) of Brahma, and the inhabitants of these three Lokaas continue to be as before. The Mahar-Loka, called Kruthaka-Akruthakam, situated in between these two sets of worlds, also continues to exist during the daily-Pralaya at the end of the day of Brahma, BUT there will be no occupants during that time of Daily PralaYa. They will move upwards, to the next Loka-s during that daily PraLayam of four-faced Brahma).
+</details>
 </details>
 
 </div>
@@ -403,114 +417,147 @@ superior or some one other than the trinity is Brahman and so on are all set asi
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥11.43॥ --,**पिता असि** जनयिता असि **लोकस्य** प्राणि-जातस्य **चराचरस्य** स्थावर-जङ्गमस्य।  
-न केवलं **त्वम् अस्य** जगतः पिता; **पूज्यश् च** पूजार्हः; यतः **गुरुः गरीयान्** गुरुतरः।  
-कस्मात् गुरुतरः त्वम् इति आह -- न **त्वत्समः** त्वत्तुल्यः **अस्ति।** न हि ईश्वर-द्वयं संभवति; अनेकेश्वरत्वे व्यवहारानुपपत्तेः।  
-त्वत्सम एव तावत् अन्यः न संभवति **कुतः** एव **अन्यः अभ्यधिकः** स्यात् **लोकत्रये ऽपि** सर्वस्मिन् अप्रतिम-प्रभाव प्रतिमीयते  
-यया सा प्रतिमा; न विद्यते प्रतिमा यस्य तव प्रभावस्य सः त्वम् अप्रतिम-प्रभावः; हे **अप्रतिम-प्रभाव** निरतिशय-प्रभाव इत्य् अर्थः॥  
-यतः एवम् --,
-</details>
+॥11.43॥ --,**पिता असि** जनयिता असि **लोकस्य** प्राणि-जातस्य **चराचरस्य** स्थावर-जङ्गमस्य।   
+न केवलं **त्वम् अस्य** जगतः पिता; **पूज्यश् च** पूजार्हः; यतः **गुरुः गरीयान्** गुरुतरः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.43॥ --,**पिता असि** जनयिता असि **लोकस्य** प्राणिजातस्य **चराचरस्य** स्थावरजङ्गमस्य। न केवलं **त्वम् अस्य** जगतः पिता; **पूज्यश्च** पूजार्हः; यतः **गुरुः गरीयान्** गुरुतरः। कस्मात् गुरुतरः त्वम् इति आह -- न **त्वत्समः** त्वत्तुल्यः **अस्ति।** न हि ईश्वरद्वयं संभवति; अनेकेश्वरत्वे व्यवहारानुपपत्तेः। त्वत्सम एव तावत् अन्यः न संभवति **कुतः** एव **अन्यः अभ्यधिकः** स्यात् **लोकत्रयेऽपि** सर्वस्मिन् अप्रतिमप्रभाव प्रतिमीयते यया सा प्रतिमा; न विद्यते प्रतिमा यस्य तव प्रभावस्य सः त्वम् अप्रतिमप्रभावः; हे **अप्रतिमप्रभाव** निरतिशयप्रभाव इत्यर्थः॥ यतः एवम् --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.43 Asi, You are; pita, the Father, the Progenitor; lokasya, off all
-beings; cara-acarasya, moving and nonmoving. Not only are Yur are Father
-of this world, You are also pujyah, worthy of worship; since You are the
-guruh, Teacher; \[He is the Teacher since He introduce the line of
-teachers of what is virtue and vice, and of the knowledge of the Self.
-And He is greater than a teacher because He is the teacher even of
-Hiranyagarbha and others.\] gariyan, greater (than a teacher). How are
-You greater; In answer he says: Asti, there is; na, none other;
-tvat-samah, eal to You; for there is no possibility of two Gods. Because
-all dealings will come to naught if there be many Gods! When there is no
-possibility of another being eal toYou, kutah eva, how at all; can there
-be anyah, anyone; abhyadhikah, greater; api, even; loka-traye, in all
-the three worlds; apratima-prabhavah, O you of unrivalled power; That by
-which something is measured is pratima. You who have no measure for Your
-power (prabhava) are a pratima-prabhavah. Apratima-prabhava means 'O You
-of limitless power!' Since this is so,
+11.43 Asi, You are; pita, the Father, the Progenitor; lokasya, off all beings; cara-acarasya, moving and nonmoving. Not only are Yur are Father of this world, You are also pujyah, worthy of worship; since You are the guruh, Teacher; \[He is the Teacher since He introduce the line of teachers of what is virtue and vice, and of the knowledge of the Self. And He is greater than a teacher because He is the teacher even of Hiranyagarbha and others.\] gariyan, greater (than a teacher).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.43॥ क्योंकि आप --, इस स्थावरजंगमरूप समस्त जगत्के यानी प्राणिमात्रके
-उत्पन्न करनेवाले पिता हैं। केवल पिता ही नहीं; आप पूजनीय भी हैं; क्योंकि
-आप बड़ेसेबड़े गुरु हैं। आप कैसे गुरुतर हैं सो ( अर्जुन ) बतलाता है -- हे
-अप्रतिमप्रभाव सारी त्रिलोकीमें आपके समान दूसरा कोई नहीं है क्योंकि अनेक
-ईश्वर मान लेनेपर व्यवहार सिद्ध नहीं हो सकता। इसलिये ईश्वर दो नहीं हो
-सकते। जब कि सारे त्रिभुवनमें आपके समान ही दूसरा कोई नहीं है; फिर अधिक तो
-कोई हो ही कैसे सकता है जिससे किसी वस्तुकी समानता की जाय उसका नाम प्रतिमा
-है; जिन आपके प्रभावकी कोई प्रतिमा नहीं है; वह आप अप्रतिमप्रभाव हैं। इस
-प्रकार हे अप्रतिमप्रभाव अर्थात् हे निरतिशयप्रभाव ।  
-  
-,
+॥11.43॥ क्योंकि आप --, इस स्थावरजंगमरूप समस्त जगत्के यानी प्राणिमात्रके उत्पन्न करनेवाले पिता हैं। केवल पिता ही नहीं; आप पूजनीय भी हैं; क्योंकि आप बड़ेसेबड़े गुरु हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.43॥ वाचनिकं मदीयम् अपराध-जातं त्वया क्षन्तव्यमित्युक्तम् इदानीं
-मदीयो ऽपराधो न त्वया गृहीतव्यो गृहतो ऽपि सोढव्य इत्य् आह -- **यत इति।**
-गुणाधिक्यात् पूजार्हत्वं धर्मात्म-ज्ञान-संप्रदाय-प्रवर्तकत्वेन
-शिक्षयितृत्वाद्गुरुत्वं गुरूणामपि सूत्रादीनां गुरुत्वाद् गरीयस्त्वं तद् एव
-प्रश्नद्वारा साधयति -- **कस्माद् इति।** ईश्वरान्तरं तुल्यं
-भविष्यतीत्याशङ्क्याह -- **नहीति।** ईश्वर-भेदे प्रत्येकं
-स्वातन्त्र्यात्तदैकमत्ये हेत्व्-अभावान्नानामतित्वे चैकस्य सिसृक्षायाम् अन्यस्य
-संजिहीर्षासंभवाद् व्यवहार-लोपाद-युक्तम् ईश्वर-नानात्वमित्यर्थः।
-अभ्यधिकासत्त्वं कैमुतिक-न्यायेन दर्शयति -- **त्वत्-सम इति।** तत्र
-हेतुम् अवतार्य व्याकरोति -- **अप्रतिमेत्यादिना।**
+॥11.43॥ वाचनिकं मदीयम् अपराध-जातं त्वया क्षन्तव्यमित्युक्तम् इदानीं मदीयो ऽपराधो न त्वया गृहीतव्यो गृहतो ऽपि सोढव्य इत्य् आह -- **यत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नी इन्द स्तावर जङ्गमङ्गळागिय पिराणिवर्क्कत्तिऱ्कु पिदावाग इरुक्किऱीर्। पिदा मट्टुमल्ल। पूजिक्कत्तक्कवराय् इरुक्किऱीर्। एऩ् ऎऩिल् नीङ्गळ् मिगप्पॆरिय कुरु।
+
+</details>
+
+</details>
+
+  
+कस्मात् गुरुतरः त्वम् इति आह -- न **त्वत्समः** त्वत्तुल्यः **अस्ति।** न हि ईश्वर-द्वयं संभवति; अनेकेश्वरत्वे व्यवहारानुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How are You greater; In answer he says: Asti, there is; na, none other; tvat-samah, eal to You; for there is no possibility of two Gods. Because all dealings will come to naught if there be many Gods!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आप कैसे गुरुतर हैं सो ( अर्जुन ) बतलाता है -- हे अप्रतिमप्रभाव सारी त्रिलोकीमें आपके समान दूसरा कोई नहीं है क्योंकि अनेक ईश्वर मान लेनेपर व्यवहार सिद्ध नहीं हो सकता। इसलिये ईश्वर दो नहीं हो सकते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+गुणाधिक्यात् पूजार्हत्वं धर्मात्म-ज्ञान-संप्रदाय-प्रवर्तकत्वेन शिक्षयितृत्वाद्गुरुत्वं गुरूणामपि सूत्रादीनां गुरुत्वाद् गरीयस्त्वं तद् एव प्रश्नद्वारा साधयति -- **कस्माद् इति।** ईश्वरान्तरं तुल्यं भविष्यतीत्याशङ्क्याह -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ताङ्गळ् ऎव्वाऱु मिगप्पॆरिय कुरु ऎऩ्बदै (अर्जुऩऩ्) कूऱुगिऱार्-
+
+हे ऒप्पऱ्ऱबिरबावमुडैयवरे! उङ्गळुक्कॊप्पाऩ वेऱु ऒरुवरिल्लै। ऎङ्गुम् इरण्डु ईस्वरर्गळ् इल्लै। एऩ् ऎऩिल् अनेग ईस्वरर्गळ् इरुन्दाल् वियवहारम् नडक्कादु। ऎप्पॊऴुदु मूवुलगत्तिलुम् उङ्गळुक्कु समाऩमाग वेऱु ऒरुवर् इल्लैयो अव्वाऱु इरुक्कुम्बॊऴुदु उङ्गळैक् काट्टिलुम् मेलाऩवर् ऎव् वाऱु इरुक्कमुडियुम्? ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+त्वत्सम एव तावत् अन्यः न संभवति **कुतः** एव **अन्यः अभ्यधिकः** स्यात् **लोकत्रये ऽपि** सर्वस्मिन् अप्रतिम-प्रभाव प्रतिमीयते  
+यया सा प्रतिमा; न विद्यते प्रतिमा यस्य तव प्रभावस्य सः त्वम् अप्रतिम-प्रभावः; हे **अप्रतिम-प्रभाव** निरतिशय-प्रभाव इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+When there is no possibility of another being eal toYou, kutah eva, how at all; can there be anyah, anyone; abhyadhikah, greater; api, even; loka-traye, in all the three worlds; apratima-prabhavah, O you of unrivalled power; That by which something is measured is pratima. You who have no measure for Your power (prabhava) are a pratima-prabhavah. Apratima-prabhava means 'O You of limitless power!' Since this is so,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जब कि सारे त्रिभुवनमें आपके समान ही दूसरा कोई नहीं है; फिर अधिक तो कोई हो ही कैसे सकता है जिससे किसी वस्तुकी समानता की जाय उसका नाम प्रतिमा है; जिन आपके प्रभावकी कोई प्रतिमा नहीं है; वह आप अप्रतिमप्रभाव हैं। इस प्रकार हे अप्रतिमप्रभाव अर्थात् हे निरतिशयप्रभाव ।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ईश्वर-भेदे प्रत्येकं स्वातन्त्र्यात्तदैकमत्ये हेत्व्-अभावान्नानामतित्वे चैकस्य सिसृक्षायाम् अन्यस्य संजिहीर्षासंभवाद् व्यवहार-लोपाद-युक्तम् ईश्वर-नानात्वमित्यर्थः। अभ्यधिकासत्त्वं कैमुतिक-न्यायेन दर्शयति -- **त्वत्-सम इति।** तत्र हेतुम् अवतार्य व्याकरोति -- **अप्रतिमेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् अऩुमाऩिक्कप्पडुगिऱदो अदु प्रदिमा। ऎदऩाल् पिर तिमा इल्लैयो अदऩाल् अप्रदिमाबावम् ऎऩप्पडुम्। अप्पिरदि माबावम् ऎऩ्ऱाल् निरदिसय पावम्।
+
+</details>
+
+</details>
+
+  
+यतः एवम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इव्वाऱु
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.43॥ अप्रमेयत्वमेवाह -- **पितासीति।** यतस्त्वमस्माकं पितासि
-अतो ऽस्माभिः शिशुभिः कृता अपराधास् त्वया क्षन्तव्या एवेति भावः।
+॥11.43॥ अप्रमेयत्वमेवाह -- **पितासीति।** यतस्त्वमस्माकं पितासि अतो ऽस्माभिः शिशुभिः कृता अपराधास् त्वया क्षन्तव्या एवेति भावः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.43॥ मयातीवानुचितम् एव कुतं क्षमापनं च कर्तव्यम् एव त्वया च
-क्षन्तव्यम् एव।  
-यतस्त्वं प्राणि-निकायस्य स्थावर-जं-गमस्य पिता जनको ऽसि पूज्यः
-पूजार्हश्चासि।  
+॥11.43॥ मयातीवानुचितम् एव कुतं क्षमापनं च कर्तव्यम् एव त्वया च क्षन्तव्यम् एव।  
+यतस्त्वं प्राणि-निकायस्य स्थावर-जं-गमस्य पिता जनको ऽसि पूज्यः पूजार्हश्चासि।  
 यतो गुरुर् धर्म-ब्रह्मोपदेष्टा गरीयान् गुरुतरोसि।  
-भगवतो
-गुरुतरत्वे हेतुम् आह।  
-न त्वत्-समस्तुल्यो ऽस्ति द्वितीयस्ये स्वरस्याभावात्
-ईश्वर-सत्वे प्रत्य्-एकम् ऐकमत्ये कारणाभावात् नानामतित्वे चैकस्य
-संजिहीर्षायामपरस्य सिसृक्षासंभवात् अपरस्य पालनेच्छायाम् एकस्य
-संजिहीर्षासंभवात् व्यवहार-लोप-प्रसङ्गापत्त्यानेकेश्वर-वादस्यायुक्तत्वाद् इति
-भावः।  
+भगवतो गुरुतरत्वे हेतुम् आह।  
+न त्वत्-समस्तुल्यो ऽस्ति द्वितीयस्ये स्वरस्याभावात् ईश्वर-सत्वे प्रत्य्-एकम् ऐकमत्ये कारणाभावात् नानामतित्वे चैकस्य संजिहीर्षायामपरस्य सिसृक्षासंभवात् अपरस्य पालनेच्छायाम् एकस्य संजिहीर्षासंभवात् व्यवहार-लोप-प्रसङ्गापत्त्यानेकेश्वर-वादस्यायुक्तत्वाद् इति भावः।  
 त्वत्-तुल्य एवान्यो न संभवति।  
-कुतएव लोक-त्रये ऽपि
-सर्वस्मिन् लोकेऽन्योऽभ्यधिकः कुतो ऽन्यो लोक-त्रये ऽपीति वा हेतु-हेतुमद्भावः।
-भाष्यस्योपलक्षणार्थत्वाद् अविरोधः।  
-हे ऽप्रतिप्रभाव; प्रतिमीयते यया सा
-प्रतिमा उपमा न विद्यते उपमा यस्य स चौसौ प्रभावो यस्य स तथा।  
-असस्त्वम् एव
-सर्वेषां पित्रादिर् इति भावः।
+कुतएव लोक-त्रये ऽपि सर्वस्मिन् लोकेऽन्योऽभ्यधिकः कुतो ऽन्यो लोक-त्रये ऽपीति वा हेतु-हेतुमद्भावः। भाष्यस्योपलक्षणार्थत्वाद् अविरोधः।  
+हे ऽप्रतिप्रभाव; प्रतिमीयते यया सा प्रतिमा उपमा न विद्यते उपमा यस्य स चौसौ प्रभावो यस्य स तथा।  
+असस्त्वम् एव सर्वेषां पित्रादिर् इति भावः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥11.43॥ अचिन्त्य-प्रभावताम् एव प्रपञ्चयति -- पितासीति।  
-अस्य चराचरस्य
-लोकस्य पिता जनकस्त्वम् असि।  
+अस्य चराचरस्य लोकस्य पिता जनकस्त्वम् असि।  
 पूज्यश्चासि सर्वेश्वरत्वात्।  
-गुरुश्चासि
-शास्त्रोपदेष्टा।  
+गुरुश्चासि शास्त्रोपदेष्टा।  
 अतः सर्वैः प्रकारैर् गरीयान् गुरुतरो ऽसि।  
-अतएव न
-त्वत्-समोऽस्त्यभ्यधिकः कुतो ऽन्यो लोक-त्रये ऽपि।  
-हे अमित-प्रभाव; यस्य समो ऽपि
-नास्ति द्वितीयस्य परमेश्वरस्याभावात्तस्याधिको ऽन्यः कुतः स्यात्।  
-सर्वथा न
-संभाव्यत एवेत्यर्थः।
+अतएव न त्वत्-समोऽस्त्यभ्यधिकः कुतो ऽन्यो लोक-त्रये ऽपि।  
+हे अमित-प्रभाव; यस्य समो ऽपि नास्ति द्वितीयस्य परमेश्वरस्याभावात्तस्याधिको ऽन्यः कुतः स्यात्।  
+सर्वथा न संभाव्यत एवेत्यर्थः।
 </details>
 
 <details><summary>रामरायः - ४३</summary>
@@ -560,7 +607,23 @@ of limitless power!' Since this is so,
 <details><summary>Mahadeva Sastri</summary>
 
 Thou art the Father of this world, moving and unmoving. Thou art to be adored by this (world), Thou the Greatest Guru; (for) Thy equal exists not; whence another, superior to Thee, in the three worlds, O Being of unequalled greatness?
+
+Thy equal exists not: for there cannot be two Ísvaras or Lords; if there were more than one Ísvara, the world could not get on as it now does.[^ms_11_43_1] When even Thy equal exists not, how can there exist a being superior to Thee?
+
+[^ms_11_43_1]: When one Isvara desires to create, another may desire to destroy. There is no guarantee that all the different Isvaras would be of one mind; and as they would all be independent of each other, the effort of one Isvara in one direction would be neutralised by that of another in the opposite direction. The world could not exist as it exists now.—(A.)
+
+Because it is so,
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अस्य चराचरस्य लोकस्य पिता त्वमसि; तथा अस्य लोकस्य पूज्यश्चासि; तथा गुरुः शास्त्रोपदेष्टा; तथा गुणैः स्वरूपतः कर्मणा च गरीयान् श्रेष्ठतरोऽसि । अत्र च पितृत्वादिषु चतुर्वेकैकमेव सभक्तिविश्वासप्रणामार्हताप्रयोजकम्; किमुत चत्वार्यप्येकत्र . स्थितानि ! तादृशे त्वयि परिहासममत्कारं च कुर्वन्मोद्दतो हा हतोऽहमित्यर्थः । किं च परिहासगोष्ठी समानयोरेव लोके भवति; न हि निःसमाभ्यधिकस्य परमेश्वरस्य तवाहं वराकः समान इत्यभिप्रेत्याह- न त्वत्सम इति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ख्ये त्वत्समः त्वया समः त्वत्समः त्वत्तुल्यः अन्यः पुरुषः नास्ति । त्वत्तः अभ्यधिकः अधिकपराक्रमः कुतः कस्मात् हेतोः भवति ? अपि तु न भवतीत्यर्थः ।  
+एवं क्षमापयित्वा प्रार्थनां कुरुते अदृष्टपूर्वमिति । अहं अदृष्टपूर्वं केनापि
 </details>
 </details>
 
@@ -582,6 +645,16 @@ Thou art the Father of this world, moving and unmoving. Thou art to be adored by
 <details><summary>Subba Rau</summary>
 
 Father Thou art of the world that moves and stands; Thou art the worshipful and supreme Preceptor of this world, there is none equal to Thee. Whence could there be another that surpasseth Thee? O Thou of matchless glory in all the three worlds.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु असत्कारानर्हत्वादौ हेत्वन्तरोक्त्याऽपि विविच्योच्यते– पितेति ॥ अस्य लोकस्य पूज्यश्च । अतो गरीयान् गुरुतरो गुरुः, अत्युत्तमो गुरुः । कस्माद्गरीयान् गुरुर् इत्येतदुच्यते– न त्वत्समोऽस्तीति ॥ त्वत्समस् तव तुल्यो नास्ति, त्वत्सम एव तावदन्यो नास्ति, कुत एव अन्योऽभ्यधिकः स्यात् । न विद्यते प्रतिमा उपमा यस्य सोऽप्रतिमः, तादृशः प्रभावः महिमा यस्य तस्य सम्बुद्धिः । निरतिशयमहिमन् इत्यर्थः ॥ ४३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अस्य चराचरस्य लोकस्य पिता जनकः त्वमसि। पूज्यश्च असि, सर्वेश्वरत्वात्। गुरुः चासि शास्त्रोपदेष्टा। अतः सर्वप्रकारैः गरीयान् गुरुतमोऽसि। अत एव न त्वत्समोऽस्त्यभ्यधिकः कुतो लोकत्रयेऽपि हे अप्रतिमप्रभाव नास्ति प्रतिमा तुल्योऽन्यः प्रभावो यस्य सोऽप्रतिमः, प्रभावो¹ यस्य स त्वम्। तव समोऽन्यः द्वितीयपरमेश्वराभावात्। तस्याधिकः अन्यः कुतः स्यात् ? सर्वथा न सम्भाव्यत एवेत्यर्थः।
 </details>
 </details>
 
@@ -616,18 +689,12 @@ Father Thou art of the world that moves and stands; Thou art the worshipful and 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.43॥ पिताऽसीति। पूज्यो गुरुश्चेति सात्त्विकोऽश्वमेधे राजसूये च
-विदितस्त्वं सात्त्विकधर्माणां त्वयि निरूपितत्वात्तथाभूतं त्वां जानन्
-क्षमापयेऽहं प्राकृतः।
+॥11.43॥ पिताऽसीति। पूज्यो गुरुश्चेति सात्त्विकोऽश्वमेधे राजसूये च विदितस्त्वं सात्त्विकधर्माणां त्वयि निरूपितत्वात्तथाभूतं त्वां जानन् क्षमापयेऽहं प्राकृतः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.43॥ क्षमापने सन्बन्धस्यावश्यकत्वायाह -- पितेति। अस्य चराचरस्य
-स्थावरजङ्गमात्मकस्य ब्राह्मणक्षत्रिययोर्वापिता उत्पादकः; च पुनः गरीयान्
-पूज्यः देवोत्तमः तद्द्रष्टा गुरुः त्वमसि। तर्हि त्वत्समो भविष्यतीति
-नेत्याह। हे अप्रतिमप्रभाव उपमारहितानुभाव लोकत्रये अन्यस्त्वत्समोऽपि
-नास्ति कुतोऽभ्यधिको भवेत् येन त्वं तत्समः स्याः।
+॥11.43॥ क्षमापने सन्बन्धस्यावश्यकत्वायाह -- पितेति। अस्य चराचरस्य स्थावरजङ्गमात्मकस्य ब्राह्मणक्षत्रिययोर्वापिता उत्पादकः; च पुनः गरीयान् पूज्यः देवोत्तमः तद्द्रष्टा गुरुः त्वमसि। तर्हि त्वत्समो भविष्यतीति नेत्याह। हे अप्रतिमप्रभाव उपमारहितानुभाव लोकत्रये अन्यस्त्वत्समोऽपि नास्ति कुतोऽभ्यधिको भवेत् येन त्वं तत्समः स्याः।
 </details>
 </details>
 
@@ -637,11 +704,40 @@ Father Thou art of the world that moves and stands; Thou art the worshipful and 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.43॥ अचिन्त्यप्रभावमेवाह **-- पितेति।** न विद्यते उपमा यस्य
-सोऽप्रतिमः तथाविधः प्रभावो यस्य तव हे अप्रतिमप्रभाव; त्वमस्य चराचरस्य
-लोकस्य पिता जनकोऽसि। अतएव पूज्यश्च गुरुश्च गुरोरपि गरीयान् गुरुतरः अतो
-लोकत्रयेऽपि त्वत्सम एव तावदन्यो नास्ति परमेश्वरस्यान्यस्याभावात्;
-त्वत्तोऽभ्यधिकः पुनः कुतः स्यात्।
+॥11.43॥ अचिन्त्यप्रभावमेवाह **-- पितेति।** न विद्यते उपमा यस्य सोऽप्रतिमः तथाविधः प्रभावो यस्य तव हे अप्रतिमप्रभाव; त्वमस्य चराचरस्य लोकस्य पिता जनकोऽसि। अतएव पूज्यश्च गुरुश्च गुरोरपि गरीयान् गुरुतरः अतो लोकत्रयेऽपि त्वत्सम एव तावदन्यो नास्ति परमेश्वरस्यान्यस्याभावात्; त्वत्तोऽभ्यधिकः पुनः कुतः स्यात्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/43_pitAsi_lokasya.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अप्रमेयताम् आह पितासीति । अस्य लोकस्य पिता पूज्यो गुरुः शास्त्रोपदेष्टा च त्वम् असि । अतः सर्वैः प्रकारैर् गरीयान् गुरुतरस् त्वम् । हे ऽप्रतिम-प्रभाव ! अतो ऽस्मिन् लोक-त्रये निखिले ऽपि जगति त्वत्-सम एव नास्ति । द्वितीयस्य परेशस्याभावाद् एव त्वद्-अधिको ऽन्यः कुतः स्यात् ? श्रुतिश् चैवम् आह न तत्-समश् चाभ्यधिकश् च दृश्यते इति ॥४३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/43_pitAsi_lokasya.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+अप्रमेयत्वमेवोपपादयति-पितेति । अस्य चराचरस्य लोकस्य पिता जनकस्त्वमसि पूज्यश्चासि गुरुश्च शास्त्रोपदेष्टा अतो गरीयान् गुरोरपि गुरुत्वेन पूज्यतमः । हे अमितप्रभाव यत एवंभूतस्त्वं तस्मात्त्वत्समो लोकत्रये नास्ति । यदि त्वत्सम एव नास्ति तर्हि अभ्यधिकः कुतोऽन्यः, त्वदधिकः कुतः स्यात् , नास्ति नासीन्न भविष्यत्येवेत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+किमर्थं क्षमां प्रार्थयत इत्यत्राह । हे अप्रतिमप्रभाव न तत्समश्चाभ्यधिकश्च दृश्यते इति श्रुत्युक्तरीत्या विस्मयवैभवविशिष्ट महादेव त्वं हि चराचरस्य स्थावरजङ्गमरूपस्य लोकस्य पितासि जनकोऽसि परब्रह्मण एव जगदुत्पत्तिहेतुत्वात् । एवमस्य लोकस्य पूज्यः पूजार्हो गरीयान् सर्वश्रेष्ठो गुरुश्च त्वमेवासि । त्वमेव सर्वजगद्गुरुरित्यर्थः । किं बहुना ।  
+लोकत्रयेऽपि त्वत्समः त्वत्तुल्य एव कश्चिन्नास्ति ।  
+त्वदन्योऽभ्यधिकस्त्वदपेक्षयाप्युत्तमः कुतः स्यात् ? सर्वेऽपि भवदपेक्षया निकृष्टा एव । अतस्त्वां क्षमां प्रार्थयेऽहम् ॥ ४३ ॥
+</details>
 
 </details>
 
@@ -652,14 +748,12 @@ Father Thou art of the world that moves and stands; Thou art the worshipful and 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.43 You are the father of this world, of all that moves and that does not move. You are its teacher and the one most worthy of reverence.
-There is none eal to You. How then could there be in the three worlds another greater than You, O Being of matchless greatness;
+11.43 You are the father of this world, of all that moves and that does not move. You are its teacher and the one most worthy of reverence. There is none eal to You. How then could there be in the three worlds another greater than You, O Being of matchless greatness;
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.43 You are the Father of all beings moving and non-moving; to this
-(world) You are worthy of worship, the Teacher, and greater (than a teacher). There is none eal to You; how at all can there be anyone greater even in all the three worlds, O You or unrivalled power;
+11.43 You are the Father of all beings moving and non-moving; to this (world) You are worthy of worship, the Teacher, and greater (than a teacher). There is none eal to You; how at all can there be anyone greater even in all the three worlds, O You or unrivalled power;
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -679,20 +773,57 @@ There is none eal to You. How then could there be in the three worlds another gr
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.43 पिता Father; असि (Thou) art; लोकस्य of the world; चराचरस्य of the moving and unmoving; त्वम् Thou; अस्य of this; पूज्यः to be reserved; च
-and; गुरुः the Guru; गरीयान् weightier; न not; त्वत्समः eal to Thee;
-अस्ति is; अभ्यधिकः surpassing; कुतः whence; अन्यः other; लोकत्रये in the three worlds; अपि also; अप्रतिमप्रभाव O Being of unealled power.Commentary There exists none who is eal to Thee There cannot be two or more Isvaras. If there were; the world will not get on as it does now. All the Isvaras may not be of one mind; as they would all be independent of one another. What one wishes to create; another may wish to destroyWhen there does not exist one who is eal to Thee; how could there be one superior to TheeFather Creator. As the Lord is the creator of this world He is fit to be adored. He is the greatest Guru also.
-Therefore there is no one who is eal to the Lord.
+11.43 पिता Father; असि (Thou) art; लोकस्य of the world; चराचरस्य of the moving and unmoving; त्वम् Thou; अस्य of this; पूज्यः to be reserved; च and; गुरुः the Guru; गरीयान् weightier; न not; त्वत्समः eal to Thee; अस्ति is; अभ्यधिकः surpassing; कुतः whence; अन्यः other; लोकत्रये in the three worlds; अपि also; अप्रतिमप्रभाव O Being of unealled power.Commentary There exists none who is eal to Thee There cannot be two or more Isvaras. If there were; the world will not get on as it does now. All the Isvaras may not be of one mind; as they would all be independent of one another. What one wishes to create; another may wish to destroyWhen there does not exist one who is eal to Thee; how could there be one superior to TheeFather Creator. As the Lord is the creator of this world He is fit to be adored. He is the greatest Guru also. Therefore there is no one who is eal to the Lord.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 You are the father of this world of moving and unmoving things, adorable and the teacher, greater than any superior, there is none indeed equal to You in all the three worlds, how then could there be one greater than Kou, O You of unrivalled power?
+
+His inconceivable glory is being stated: You are etc. Unrivalled, which has no comparison; You whose power is of this kind, O You of unrivalled power, You are the father, progenitor, of this universe of moving and unmoving things, therefore adorable and the teacher, greater than any superior. Therefore there is none else indeed even equal to You in all the three worlds, there being none else than the Lord. How then could there be one greater than You?
 </details>
 
 <details><summary>Telang</summary>
 
 You are the father of the world-movable and immovable,--you its great and venerable master; there is none equal to you, whence can there be one greater, O you whose power is unparalleled in all the three worlds?
+</details>
+
+<details><summary>Ganguli</summary>
+
+There is none equal to thee, how can there be one greater?
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thou art the Father of the world, moving and unmoving; the object of its worship; greater than the great. None there exists who is equal to Thee in the three worlds; who then can excel Thee, O. Thou of power incomparable?
+
+> *Note:* None... to Thee—There cannot be two or more Ishvaras; if there were, the world could not get on as it does. When one Ishvara desires to create, another may desire to destroy. Who knows that all the different Ishvaras would be of one mind, as they would all be independent of each other?
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Guru of Gurus; more  
+To reverence and adore  
+Than all which is adorable and high!  
+How, in the wide worlds three  
+Should any equal be?  
+Should any other share Thy Majesty?
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Father of worlds, of all that moves and stands, Worthier of reverence than the Guru's self,
+
+There is none like to Thee. Who passeth Thee ? Pre-eminent Thy power in all the worlds.(43)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Father of worlds, of all that moves and stands, Worthier of reverence than the Guru's self, There is none like to Thee. Who passeth Thee? Pre-eminent Thy power in all the worlds. (43)
+
+**पिता** father; **असि** (thou) art; **लोकस्य** of the world; **चराचरस्य** of moving and unmoving; **त्वं** thou; **अस्य** of this; **पूज्य** to be reverenced; **च** and; **गुरुः** the guru; **गरीयान्** weightier; **न** not; **त्वत्समः = तव समः** of the equal; **अस्ति** is;
+
+**अभ्यधिकः** surpassing; **कुतः** whence; **अन्यः** other; **लोकत्रये** in the world triplet; **अपि** also; **अप्रतिमप्रभावः= अप्रतिमः प्रभावः यस्य सः** unrivalled, might, whose, he.
 </details>
 </details>
 
@@ -703,38 +834,32 @@ You are the father of the world-movable and immovable,--you its great and venera
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.43।। आप ही इस चराचर संसारके पिता हैं, आप ही पूजनीय हैं और आप ही
-गुरुओंके महान् गुरु हैं। हे अनन्त प्रभावशाली भगवन् ! इस त्रिलोकीमें आपके
-समान भी दूसरा कोई नहीं है, फिर अधिक तो हो ही कैसे सकता है !
+॥11.43॥ आप ही इस चराचर संसारके पिता हैं, आप ही पूजनीय हैं और आप ही गुरुओंके महान् गुरु हैं। हे अनन्त प्रभावशाली भगवन् ! इस त्रिलोकीमें आपके समान भी दूसरा कोई नहीं है, फिर अधिक तो हो ही कैसे सकता है !
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.43।।***व्याख्या--'*पितासी लोकस्य चराचरस्य'--**अनन्त
-ब्रह्माण्डोंमें मनुष्य, शरीर, पशु, पक्षी आदि जितने जङ्गम प्राणी हैं, और
-वृक्ष, लता आदि जितने स्थावर प्राणी हैं, उन सबको उत्पन्न करनेवाले और उनका
-पालन करनेवाले पिता भी आप हैं, उनके पूजनीय भी आप हैं तथा उनको शिक्षा
-देनेवाले महान् गुरु भी आप ही हैं -- '**त्वमस्य पूज्यश्च
-गुरुर्गरीयान्। '**
+॥11.43॥***व्याख्या--'*पितासी लोकस्य चराचरस्य'--**अनन्त ब्रह्माण्डोंमें मनुष्य, शरीर, पशु, पक्षी आदि जितने जङ्गम प्राणी हैं, और वृक्ष, लता आदि जितने स्थावर प्राणी हैं, उन सबको उत्पन्न करनेवाले और उनका पालन करनेवाले पिता भी आप हैं, उनके पूजनीय भी आप हैं तथा उनको शिक्षा देनेवाले महान् गुरु भी आप ही हैं -- '**त्वमस्य पूज्यश्च गुरुर्गरीयान्। '**
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.43।। हम यहाँ देखते हैं कि भावावेश के कारण अवरुद्ध कण्ठ से अर्जुन
-श्रीकृष्ण के प्रति अत्यादर के साथ कहता है कि आप इस चराचर जगत् के पिता
-हैं। निसन्देह ही; जाग्रत् स्वप्न; और सुषुप्ति अवस्थाओं के अनुभव लोक भी;
-आत्मतत्त्व की स्थूल; सूक्ष्म और कारण उपाधियों के द्वारा अभिव्यक्ति से ही
-विद्यमान प्रतीत होते हैं। उन सबका प्रकाशक आत्मचैतन्य सर्वत्र एक ही
-है। स्वाभाविक है कि अर्जुन के कथन के अनुसार भगवान् अप्रतिम प्रभाव से
-सम्पन्न हैं और उनके समान भी जब कोई नहीं है; तो उनसे अधिक श्रेष्ठ कौन हो
-सकता हैक्योंकि वास्तविकता ऐसी है
+॥11.43॥ हम यहाँ देखते हैं कि भावावेश के कारण अवरुद्ध कण्ठ से अर्जुन श्रीकृष्ण के प्रति अत्यादर के साथ कहता है कि आप इस चराचर जगत् के पिता हैं। निसन्देह ही; जाग्रत् स्वप्न; और सुषुप्ति अवस्थाओं के अनुभव लोक भी; आत्मतत्त्व की स्थूल; सूक्ष्म और कारण उपाधियों के द्वारा अभिव्यक्ति से ही विद्यमान प्रतीत होते हैं। उन सबका प्रकाशक आत्मचैतन्य सर्वत्र एक ही है। स्वाभाविक है कि अर्जुन के कथन के अनुसार भगवान् अप्रतिम प्रभाव से सम्पन्न हैं और उनके समान भी जब कोई नहीं है; तो उनसे अधिक श्रेष्ठ कौन हो सकता हैक्योंकि वास्तविकता ऐसी है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.43।। आप इस चराचर जगत् के पिता, पूजनीय और सर्वश्रेष्ठ गुरु हैं। हे
-अप्रितम प्रभाव वाले भगवन्! तीनों लोकों में आपके समान भी कोई नहीं हैं, तो
-फिर आपसे अधिक श्रेष्ठ कैसे होगा;।।
+॥11.43॥ आप इस चराचर जगत् के पिता, पूजनीय और सर्वश्रेष्ठ गुरु हैं। हे अप्रितम प्रभाव वाले भगवन्! तीनों लोकों में आपके समान भी कोई नहीं हैं, तो फिर आपसे अधिक श्रेष्ठ कैसे होगा;॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+आप इस चराचर जगत्के पिता और सबसे बड़े गुरु एवं अति पूजनीय हैं,[३_४३] हे अनुपम प्रभाव-वाले! तीनों लोकोंमें आपके समान भी दूसरा कोई नहीं है, फिर अधिक तो कैसे हो सकता है॥४३॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.43॥ आप इस चर-अचर लोक के पिता हैं, आप ही पूजनीय हैं, परम् गुरू हैं । हे अप्रतिम प्रभाव, इन तीनो लोकों में आप के बराबर (समान) ही कोई नहीं है, आप से बढकर तो कौन होगा भला ।
 </details>
 </details>
 

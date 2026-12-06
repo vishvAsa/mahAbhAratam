@@ -16,7 +16,7 @@ title = "10 योगी युञ्जीत"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/06_Atma-saMyama-yogaH_a/10_yogI_yunjIta.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 योगी युञ्जीत सततमात्मानं रहसि स्थितः।  
 एकाकी यतचित्तात्मा निराशीरपरिग्रहः॥6.10॥
@@ -25,6 +25,12 @@ title = "10 योगी युञ्जीत"
 <details><summary>मूलम् - अभिनवगुप्तः</summary>
 
 This verse is the same as Ch. V, verse 19 of the Vulgate. See above.
+</details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+योगी युञ्जीत सततमात्मानं रहसि स्थितः ।  
+एकाकी जितचित्तात्मा निराशीरपरिग्रहः॥१०॥
 </details>
 </details>
 
@@ -38,6 +44,7 @@ This verse is the same as Ch. V, verse 19 of the Vulgate. See above.
 ॥6.10॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥6.10॥ अथाध्याय-प्रधानार्थ-भूत-योगाभ्यास-विधिर् उच्यते -- **योगी युञ्जीत** इत्यादिना।
@@ -47,6 +54,7 @@ This verse is the same as Ch. V, verse 19 of the Vulgate. See above.
 **योगी** उक्त-प्रकार-कर्म-योग-निष्ठः **सततम्** अहरहर् योग-काले आत्मानं **युञ्जीत** -- **आत्मानं** युक्तं कुर्वीत, स्व-दर्शन-निष्ठं कुर्वीतेत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Yogin who is steady in the practice of Karma Yoga, should 'constantly', i.e., daily when practising Yoga, fix his mind to the practice of Yoga, i.e., make himself engaged in the vision of the self.
@@ -67,6 +75,7 @@ The Yogin who is steady in the practice of Karma Yoga, should 'constantly', i.e.
 **रहसि** जन-वर्जिते निःशब्दे देशे **स्थित एकाकी** तत्रापि न स-द्वितीयः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He must remain in a 'solitary place,' i.e., a place devoid of crowd and noise. And even there he must be 'all alone,' i.e., must not have a second person with him.
@@ -87,6 +96,7 @@ He must remain in a 'solitary place,' i.e., a place devoid of crowd and noise. A
 तत्रापि **यत-चित्तात्मा** यत-चित्त-मनस्कः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He should 'control his thought and mind,' i.e., he should control the activities of thinking.
@@ -101,6 +111,7 @@ He should 'control his thought and mind,' i.e., he should control the activities
 **निराशीः** आत्म-व्यतिरिक्ते कृत्स्ने वस्तुनि निरपेक्षः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He must be free from 'desire', i.e., he should not depend on anything except the self
@@ -115,6 +126,7 @@ He must be free from 'desire', i.e., he should not depend on anything except the
 **अपरिग्रहः** तद्-व्यतिरिक्ते कस्मिंश्चिद् अपि ममतारहितः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 and be without the 'sense of possession,' without the idea of mineness with regard to anything other than the self.
@@ -129,7 +141,25 @@ and be without the 'sense of possession,' without the idea of mineness with rega
 
 <details><summary>Govindacharya</summary>
 
-'Let the (karma)-yogī, alone and in secret,—checking the thoughts of the mind,—rid of desires and belongings,—constantly practise ātma-concentration.'footnote{Cp. Bh: Gi: XIII-10.}
+'Let the (karma)-yogī, alone and in secret,—checking the thoughts of the mind,—rid of desires and belongings,—constantly practise ātma-concentration.'[^gov_v_6_10_1]
+
+[^gov_v_6_10_1]: Cp. Bh: Gi: XIII-10.
+
+Yogī is he who walks the path of Karma-yoga as explained already.
+
+Satatam, constantly, means: daily, at fixed times set apart for meditative practice.
+
+Ātmānaṁ yuñjīta means: let concentration on ātma be attempted, i. e., let attention be closely directed so as to clear the way for ātma-vision.
+
+Rahasi = sequestered or in secret, i. e., in a retired place, free from men and sounds.
+
+Ekākī = solitary or alone, without a companion (or a disciple).
+
+Yata-chitt-ātma; ātma = mind, chitta stands for the thought-changes which rapidly occur in the mind. Hence the term means: 'checking the capricious stream of thought,' or 'restraining the fugitive nature of the mind.'
+
+Nirāṣī = to be weaned from every other desire save that for ātma.
+
+Aparigrahaḥ = to be quit of every possession or property save ātma.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -271,6 +301,13 @@ applicable here is that which is to be given up and so निरपेक्ष:
 द् अपि ममतारहितः – The word परिग्रह means स्वीकार – accepting  
 knowingly. So that is to be given up is told as ममतारहित: not having the idea of ‘mine’.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi (Karma-Yogi) must always keep his mind focused on Yoga, remain alone, control his mind and thoughts (not to wander after sense-objects), free from any and all desires (for material acquisitions & posessions) and avoid any and all possessions, and should meditate with a pure mind, on the nature of the Soul and the Super-Soul.
+
+(A Yogi should always remain alone, in a solitary place, devoid of noise and crowd and control the mind and thoughts and focus them only on Bhagavaan Sri-Krishna. That Yogi must not crave for any material possessions and must depend on the Supreme Lord Sriman-Narayana, only for the bare minimum basic day-to-day needs, just to live).
+</details>
 </details>
 
 </div>
@@ -280,134 +317,155 @@ knowingly. So that is to be given up is told as ममतारहित: not ha
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥6.10॥ **योगी** ध्यायी **युञ्जीत** समादध्यात् **सततं** सर्वदा **आत्मानम्** अन्तःकरणं **रहसि** एकान्ते गिरि-गुहादौ **स्थितः** सन् **एकाकी** असहायः।  
-रहसि स्थितः एकाकी च इति विशेषणात् संन्यासं कृत्वा इत्यर्थः।  
-यत-चित्तात्मा चित्तम् अन्तःकरणम् आत्मा  
-देहश् च संयतौ यस्य सः **यत-चित्तात्मा** **निराशीः** वीत-तृष्णः **अपरिग्रहः** परिग्रह-रहितश्चेत्यर्थः।  
-संन्यासित्वेऽपि त्यक्त-सर्व-परिग्रहः सन् युञ्जीत इत्यर्थः॥  
-अथेदानीं योगं युञ्जतः आसनाहार-विहारादीनां योग-साधनत्वेन नियमो वक्तव्यः  
-प्राप्त-योगस्य लक्षणं तत्-फलादि च इत्यत आरभ्यते।  
-तत्र आसनम् एव तावत् प्रथममुच्यते
-</details>
+॥6.10॥ **योगी** ध्यायी **युञ्जीत** समादध्यात् **सततं** सर्वदा **आत्मानम्** अन्तःकरणं **रहसि** एकान्ते गिरि-गुहादौ **स्थितः** सन् **एकाकी** असहायः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.10॥ **योगी** ध्यायी **युञ्जीत** समादध्यात् **सततं** सर्वदा **आत्मानम्** अन्तःकरणं **रहसि** एकान्ते गिरिगुहादौ **स्थितः** सन् **एकाकी** असहायः। रहसि स्थितः एकाकी च इति विशेषणात् संन्यासं कृत्वा इत्यर्थः। यतचित्तात्मा चित्तम् अन्तःकरणम् आत्मा देहश्च संयतौ यस्य सः **यतचित्तात्मा** **निराशीः** वीततृष्णः **अपरिग्रहः** परिग्रहरहितश्चेत्यर्थः। संन्यासित्वेऽपि त्यक्तसर्वपरिग्रहः सन् युञ्जीत इत्यर्थः॥ अथेदानीं योगं युञ्जतः आसनाहारविहारादीनां योगसाधनत्वेन नियमो वक्तव्यः प्राप्तयोगस्य लक्षणं तत्फलादि च इत्यत आरभ्यते। तत्र आसनमेव तावत् प्रथममुच्यते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.10 A yogi, a man of meditation; satatam yunjita, should constantly
-concentrate; atmanam, his mind; sthitah, by staying; rahasi, in a
-solitary place, in mountain caves etc.; ekaki, alone, without any
-companion; yata-citta-atma, with mind and body controlled; nirasih,
-without expectations, free from hankering; and aparigrahah, free from
-acisition. From the uise of the alifying words, 'in a solitary place'
-and 'alone', it follows that (he has to undertake all these) after
-espousing monasticism. And even after renunciation, he should
-concentrate his mind by desisting from all acisition. This is the
-meaning. Now then have to be stated the rules regarding seat, food,
-movements, etc. as disciplines for yoga in the case of one practising
-concentration; as also the signs of one who has succeeded in Yoga, and
-the conseent result etc. Hence this is begun. Among these, the seat is
-being first spoken of:
+6.10 A yogi, a man of meditation; satatam yunjita, should constantly concentrate; atmanam, his mind; sthitah, by staying; rahasi, in a solitary place, in mountain caves etc.; ekaki, alone, without any companion; yata-citta-atma, with mind and body controlled; nirasih, without expectations, free from hankering; and aparigrahah, free from acisition.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.10॥ अतः ऐसे उत्तम फलकी प्राप्तिके लिये ध्यान करनेवाला योगी अकेला
-किसीको साथ न लेकर पहाड़की गुफा आदि एकान्त स्थानमें स्थित हुआ निरन्तर
-अपने अन्तःकरणको ध्यानमें स्थिर किया करे। एकान्त स्थानमें स्थित हुआ और
-अकेला इन विशेषणोंसे यह भाव पाया जाता है कि संन्यास ग्रहण करके योगका साधन
-करे। जिसका चित्त अन्तःकरण और आत्मा शरीर ( दोनों ) जीते हुए हैं ऐसा
-यतचित्तात्मा निराशी तृष्णाहीन और संग्रहरहित होकर अर्थात् संन्यासी होनेपर
-भी सब संग्रहका त्याग करके योगका अभ्यास करे।
+॥6.10॥ अतः ऐसे उत्तम फलकी प्राप्तिके लिये ध्यान करनेवाला योगी अकेला किसीको साथ न लेकर पहाड़की गुफा आदि एकान्त स्थानमें स्थित हुआ निरन्तर अपने अन्तःकरणको ध्यानमें स्थिर किया करे।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.10॥ यथोक्त-विशेषणवतो योगारूढेषूत्तमत्वे योगानुष्ठाने
-प्रयतितव्यमित्य् अङ्गाभिधानानन्तरं प्रधानम् अभिदधाति **अत एवम् इति।**
-आदरनैर् अन्तर्य-दीर्घ-कालत्वं विशेषण-त्रयं योगस्य सूचयति **सततम् इति।** तस्यैव
-पञ्चाङ्गान्य् उपन्यस्यति **रहसीत्यादिना।**
-सर्वदेत्यादर-दीर्घ-कालयोर् उपलक्षणम्।  
-प्रत्यगात्मानं व्यावर्तयति
-**अन्तःकरणम् इति।** गिरि-गुहादावित्यादि-शब्देन योग-प्रतिबन्धक-दुर्जनादि-विधुरो
-देशो गृह्यते।  
-विशेषण-द्वयस्य तात्पर्यम् आह **रहसीति।** योगं युञ्जानस्य
-संन्यासिनो विशेषणान्तराणि दर्शशति **यतेति।** सति संन्यासित्वे
-किम् इत्य् अपरिग्रह-ग्रहणम् अर्थ-पुनर्-उक्तेर्  
-इत्य् आशङ्क्य कौपीनाच्छादनादिष्वपि
-शक्ति-निवृत्त्यर्थमित्याह **संन्यासित्वेऽपीति।**
+॥6.10॥ यथोक्त-विशेषणवतो योगारूढेषूत्तमत्वे योगानुष्ठाने प्रयतितव्यमित्य् अङ्गाभिधानानन्तरं प्रधानम् अभिदधाति **अत एवम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तियाऩम् सॆय्बवऩ् ऒरुवरुडैय तुणैयुम् इल्लामल् तऩिमैयाय् मलैयिऩ् कुगै मुदलियवैगळिल् एगान्दमाऩ इडत्तिल् इरुन्दुगॊण्डु ऎप्पॊऴुदुम् तऩ्ऩुडैय अन्दक् करणत्तै तियाऩत्तिल् ईडुबडुत्तवेण्डुम्।
+
+</details>
+
+</details>
+
+  
+रहसि स्थितः एकाकी च इति विशेषणात् संन्यासं कृत्वा इत्यर्थः।   
+यत-चित्तात्मा चित्तम् अन्तःकरणम् आत्मा  
+देहश् च संयतौ यस्य सः **यत-चित्तात्मा** **निराशीः** वीत-तृष्णः **अपरिग्रहः** परिग्रह-रहितश्चेत्यर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+From the uise of the alifying words, 'in a solitary place' and 'alone', it follows that (he has to undertake all these) after espousing monasticism. And even after renunciation, he should concentrate his mind by desisting from all acisition.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+एकान्त स्थानमें स्थित हुआ और अकेला इन विशेषणोंसे यह भाव पाया जाता है कि संन्यास ग्रहण करके योगका साधन करे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आदरनैर् अन्तर्य-दीर्घ-कालत्वं विशेषण-त्रयं योगस्य सूचयति **सततम् इति।** तस्यैव पञ्चाङ्गान्य् उपन्यस्यति **रहसीत्यादिना।** सर्वदेत्यादर-दीर्घ-कालयोर् उपलक्षणम्। प्रत्यगात्मानं व्यावर्तयति **अन्तःकरणम् इति।** गिरि-गुहादावित्यादि-शब्देन योग-प्रतिबन्धक-दुर्जनादि-विधुरो देशो गृह्यते। विशेषण-द्वयस्य तात्पर्यम् आह **रहसीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एगान्दत्तिल् तऩिमैयाग इरुन्दुगॊण्डु ऎऩ्ऱ विसेषणङ् गळाल् सन्नियासम् सॆय्दु (योगत्तै सॆय्) ऎऩ्बदु करुत्तु।
+
+सित्तम् ऎऩ्ऱाल् अन्दक्करणम् आत्मा ऎऩ्ऱाल् सरीरम्, इव्वि रण्डैयुम् वसम् सॆय्दवऩ् यदसित्तात्मा, आसैयऱ्ऱवऩ्। निरासी ऒऩ्ऱैयुम् तऩक्कॆऩ्ऱु एऱ्ऱुक्कॊळ्ळादवऩ्। अबरिक्रह: ऎऩ्ऱाल् सन्नियासियाय् इरुन्दालुम् उडमैगळ् ऎल्लावऱ्ऱैयुम् तुऱन्दु योगत्तै अप्पियासम् सॆय्य वेण्डुम् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+संन्यासित्वेऽपि त्यक्त-सर्व-परिग्रहः सन् युञ्जीत इत्यर्थः॥   
+अथेदानीं योगं युञ्जतः आसनाहार-विहारादीनां योग-साधनत्वेन नियमो वक्तव्यः  
+प्राप्त-योगस्य लक्षणं तत्-फलादि च इत्यत आरभ्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the meaning. Now then have to be stated the rules regarding seat, food, movements, etc. as disciplines for yoga in the case of one practising concentration; as also the signs of one who has succeeded in Yoga, and the conseent result etc. Hence this is begun.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिसका चित्त अन्तःकरण और आत्मा शरीर ( दोनों ) जीते हुए हैं ऐसा यतचित्तात्मा निराशी तृष्णाहीन और संग्रहरहित होकर अर्थात् संन्यासी होनेपर भी सब संग्रहका त्याग करके योगका अभ्यास करे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+योगं युञ्जानस्य संन्यासिनो विशेषणान्तराणि दर्शशति **यतेति।** सति संन्यासित्वे किम् इत्य् अपरिग्रह-ग्रहणम् अर्थ-पुनर्-उक्तेर्  
+इत्य् आशङ्क्य कौपीनाच्छादनादिष्वपि शक्ति-निवृत्त्यर्थमित्याह **संन्यासित्वेऽपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिऱगु, इप्पॊऴुदु योगाप्पियासम् सॆय्वदऱ्कु वेण्डिय योगत्तिऩ् सादऩङ्गळाऩ आसऩम्, आगारम्, अवर्गळुडैय नडवडिक्कै मुदलियवऱ्ऱिऩ् नियमत्तैक् कूऱुदल् वेण्डुम्। अव्वाऱे योगत्तै अडैन्द योगत्तिऩ् लक्षणम् अदऩ् पलऩ् मुदलियवऱ्ऱै कूऱमुऱ्पडुगैयिल् मुदऩ्मैयाऩ आसऩत्तै मुदलिल् कूऱुगिऱार्।
+
+</details>
+
+</details>
+
+  
+तत्र आसनम् एव तावत् प्रथममुच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Among these, the seat is being first spoken of:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥6.10॥**योगीति।** योगी योगाभ्यास-परः रहसि एकान्ते स्थितः सन् आत्मानं
-बुद्धिं युञ्जीत समादध्यात्।  
-सततम् इति नैरन्तर्यम् उक्तम्।
-निराशीर् योग-सिद्धेर् अन्यदप्रार्थयानः तेदक-निष्ठ इति यावत्।  
-तेन सत्कार उक्तः।
-एकाकीअसहायः संन्यासीत्यर्थः।  
-यतौ स्थिरीकृतौ चित्तं मनः आत्मा सेन्द्रियं
-शरीरं येन स यत-चित्तात्मा।  
-तथा अपरिग्रह एकाकित्वेऽपि
-कन्थापुस्तकादि-बहु-परिग्रह-शून्यः।
+॥6.10॥**योगीति।** योगी योगाभ्यास-परः रहसि एकान्ते स्थितः सन् आत्मानं बुद्धिं युञ्जीत समादध्यात्।  
+सततम् इति नैरन्तर्यम् उक्तम्। निराशीर् योग-सिद्धेर् अन्यदप्रार्थयानः तेदक-निष्ठ इति यावत्।  
+तेन सत्कार उक्तः। एकाकीअसहायः संन्यासीत्यर्थः।  
+यतौ स्थिरीकृतौ चित्तं मनः आत्मा सेन्द्रियं शरीरं येन स यत-चित्तात्मा।  
+तथा अपरिग्रह एकाकित्वेऽपि कन्थापुस्तकादि-बहु-परिग्रह-शून्यः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥6.10॥ एवं योगारुढस्य लक्षणं फलं च प्रदर्शितम्।  
-अत उत्तम-फल-प्राप्तये
-योगारुढतां संपादयेद् इत्य् आह **योगीति।** योगी ध्यानी रहसि एकान्ते
-गिरि-गुहादौ स्थितः सन् एकाकी सहाय-वर्जितः।  
-रहसि स्थित एकाकीति
-विशेषणात् संन्यासं कृत्वेत्य् अर्थः।  
-एकाकीत्यस्य शिष्यादि-सहाय-रहित इत्य् अपि
-बोध्यम्।  
-यतौ वशीकृतौ चित्तात्मानौ चित्तदेहौ यस्य स चित्तस्य
-चिन्तनात्मनो ऽन्तःकरण-परिणामस्य यतत्वमनुभूतार्थ-चिन्ता-व्यावृत्तत्वं देहस्य
-च यतत्वं मक्षिकाद् अंश–पि पीलिकादि-बाधयाप्यकम्पितत्वे सति
-चिरकालासन-प्रयुक्त-दुःख-शून्यत्वम्।  
+अत उत्तम-फल-प्राप्तये योगारुढतां संपादयेद् इत्य् आह **योगीति।** योगी ध्यानी रहसि एकान्ते गिरि-गुहादौ स्थितः सन् एकाकी सहाय-वर्जितः।  
+रहसि स्थित एकाकीति विशेषणात् संन्यासं कृत्वेत्य् अर्थः।  
+एकाकीत्यस्य शिष्यादि-सहाय-रहित इत्य् अपि बोध्यम्।  
+यतौ वशीकृतौ चित्तात्मानौ चित्तदेहौ यस्य स चित्तस्य चिन्तनात्मनो ऽन्तःकरण-परिणामस्य यतत्वमनुभूतार्थ-चिन्ता-व्यावृत्तत्वं देहस्य च यतत्वं मक्षिकाद् अंश–पि पीलिकादि-बाधयाप्यकम्पितत्वे सति चिरकालासन-प्रयुक्त-दुःख-शून्यत्वम्।  
 निराशीः फल-तृष्णाशून्यः।  
-अनेन
-वैराग्यादि-साधन-संपन्नो मुमुक्षुः कथितः।  
-अपरिग्रहः संन्यासित्वेऽपि
-चोर-भय-जनक-पुस्तकादि-सर्व-परिग्रह-शून्यः एतादृशः सन् सततं सर्वदा
-आत्मानम् अन्तःकरणं युञ्जीत समादध्यात् वृत्ति-निरोधेन निरुन्ध्यात्।  
-वृत्तयश् च
-पञ्चविधाः प्रमाण-विपर्यय-विकल्प-निद्रास्मृतय इति।  
-तत्र
-प्रत्यक्षानुमानागमाख्यानि त्रीणि प्रमाणानीति साङ्ख्यादयः।
-उपमानम् अप्य् अङ्गीकृत्य चत्वारीति गौतमाः।  
-अर्थापत्तिमनुपलब्धिं चाश्रित्य
-षडिति वेदान्तिनो याज्ञिकाश् च।  
-संभवमैतिह्यं चाश्रित्याष्टाविति पौराणिकाः।
-विपर्ययो मिथ्या-ज्ञानमतस्मिंस्तद्वुद्धिः शुक्तिर् वा रजतः वेत्य्-एवम्-आदिरुपः।
-प्रमा भ्रम-विलक्षणो विकल्पः।  
+अनेन वैराग्यादि-साधन-संपन्नो मुमुक्षुः कथितः।  
+अपरिग्रहः संन्यासित्वेऽपि चोर-भय-जनक-पुस्तकादि-सर्व-परिग्रह-शून्यः एतादृशः सन् सततं सर्वदा आत्मानम् अन्तःकरणं युञ्जीत समादध्यात् वृत्ति-निरोधेन निरुन्ध्यात्।  
+वृत्तयश् च पञ्चविधाः प्रमाण-विपर्यय-विकल्प-निद्रास्मृतय इति।  
+तत्र प्रत्यक्षानुमानागमाख्यानि त्रीणि प्रमाणानीति साङ्ख्यादयः। उपमानम् अप्य् अङ्गीकृत्य चत्वारीति गौतमाः।  
+अर्थापत्तिमनुपलब्धिं चाश्रित्य षडिति वेदान्तिनो याज्ञिकाश् च।  
+संभवमैतिह्यं चाश्रित्याष्टाविति पौराणिकाः। विपर्ययो मिथ्या-ज्ञानमतस्मिंस्तद्वुद्धिः शुक्तिर् वा रजतः वेत्य्-एवम्-आदिरुपः। प्रमा भ्रम-विलक्षणो विकल्पः।  
 निद्रास्मृती लोक-प्रसिद्धे।  
-अन्यासाम् अपि
-वृत्तीनाम् एतास्व् अन्तर्भावो द्रष्टव्यः।  
-तथाचैतदृत्तिनिरोधेनान्तःकरणं चित्तं
-समादध्यादिति।
+अन्यासाम् अपि वृत्तीनाम् एतास्व् अन्तर्भावो द्रष्टव्यः।  
+तथाचैतदृत्तिनिरोधेनान्तःकरणं चित्तं समादध्यादिति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥6.10॥ एवं योगारूढस्य लक्षणं फलं चोक्त्वा तस्य साङ्गं योगं विधत्ते
-योगीत्यादिभिः स योगी परमो मत इत्यन्तैस् त्रयोविंशत्या श्लोकैः।
-तत्रैवम् उत्तम-फल-प्राप्तये योगी  
-योगारूढ आत्मानं चित्तं सततं निरन्तरं
-युञ्जीत क्षिप्त-मूढ-विक्षिप्त-भूमि-परित्यागेनैकाग्र-निरोध-भूम्यां समाहितं
-कुर्यात्।  
-रहसि गिरि-गुहादौ योग-प्रतिबन्धक-दुर्जनादि-वर्जिते देशे स्थितः
-एकाकी त्यक्त–सर्व-परिग्रह-जनः संन्यासी चित्तम् अन्तःकरणम् आत्मा देहश् च संयतौ
-योग-प्रतिबन्धक-व्यापार-शून्यौ यस्य स यत-चित्तात्मा।  
-यतो
-निराशीर् वैराग्य-दार्ढ्येन विगत-तृष्णः।  
-अतएव वापरिग्रहः
-शास्त्राभ्यनुज्ञातेनापि योग-प्रतिबन्धकेन परिग्रहेण शून्यः।
+॥6.10॥ एवं योगारूढस्य लक्षणं फलं चोक्त्वा तस्य साङ्गं योगं विधत्ते योगीत्यादिभिः स योगी परमो मत इत्यन्तैस् त्रयोविंशत्या श्लोकैः। तत्रैवम् उत्तम-फल-प्राप्तये योगी  
+योगारूढ आत्मानं चित्तं सततं निरन्तरं युञ्जीत क्षिप्त-मूढ-विक्षिप्त-भूमि-परित्यागेनैकाग्र-निरोध-भूम्यां समाहितं कुर्यात्।  
+रहसि गिरि-गुहादौ योग-प्रतिबन्धक-दुर्जनादि-वर्जिते देशे स्थितः एकाकी त्यक्त–सर्व-परिग्रह-जनः संन्यासी चित्तम् अन्तःकरणम् आत्मा देहश् च संयतौ योग-प्रतिबन्धक-व्यापार-शून्यौ यस्य स यत-चित्तात्मा।  
+यतो निराशीर् वैराग्य-दार्ढ्येन विगत-तृष्णः।  
+अतएव वापरिग्रहः शास्त्राभ्यनुज्ञातेनापि योग-प्रतिबन्धकेन परिग्रहेण शून्यः।
 </details>
 
 <details><summary>रामरायः - १०</summary>
@@ -458,6 +516,12 @@ being first spoken of:
 <details><summary>Mahadeva Sastri</summary>
 
 Let the Yogin try constantly to keep the mind steady, remaining in seclusion, alone, with the mind and body controlled, free from desire, and having no possessions.
+
+Wherefore, to attain the highest results,
+
+Yogin: he who meditates. In seclusion; in a mountain-cave, or the like. The words 'in seclusion' and 'alone' evidently show that he should resort to renunciation (saṁnyâsa). Not only should he renounce the world when he practises Yoga, but he should also abandon all possessions.
+
+Now, in the sequel, the Lord proceeds to prescribe for him who practises Yoga particular modes of sitting, eating, recreation and the like as aids to Yoga, as also to define the characteristic marks of the man who has attained Yoga, and to describe the effects of Yoga and other particulars in connection with it. First of all, He prescribes a particular mode of sitting as follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -499,6 +563,24 @@ Let the Yogin try constantly to keep the mind steady, remaining in seclusion, al
 एकाकीत्यादि-विशेषण-सामर्थ्यात् सर्व-कर्म-संन्यासिन एवोक्त-लक्षण-ध्यानाधिकारो द्योत्यत इत्य् अर्थः ।  
 आदावासननियममाह—शुचाविति द्वाभ्याम् ।
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१० ॥ परेच्छा नियम्याभावेनेति । परासनेऽवस्थितेः परेच्छाधीनत्वेन नियमाभावेनास्मिन्नेव काले तत्रस्थेन योगो विधेय इति नियमाभावेनेत्यर्थः । परस्य तत्र तत्काले तदनवस्थानेच्छायां तत्रावस्थानासंभवेन नियमासंभवात् । आसीनः संभवादिति । आसीन इत्यनन्तरं योगमभ्यसेदिति शेषः । तत्र हेतुः संभवादिति । शयानस्य तमस्सस्तिष्ठतो रजःप्रभावतोऽभिबुद्धेरात्नुभवविकलात्तदवस्थस्य योगासंभवादुपविष्टस्यैव संभवादित्यर्थः । इति न्यायादित्यत्रोक्तयुक्त्येरित्यर्थः ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+कौपीनाच्छादनादिष्वपि सक्तिरहितः सन् सततं सर्वदा । ऽसर्वदेऽति भाष्यम् ऽआदरदीर्घकालयोरुपलक्षणम्ऽ इत्यानन्दगिरिः । आत्मानम् अन्तःकरणं ऽप्रत्यगात्मानं व्यावर्तयति अन्तःकरणमितिऽ इतिचानन्दगिरिः । युञ्जीत समादध्यात् ।  
+अवतरणम्-अथेदानीं योगं युञ्जत आसनाहारविहारादीनां योगसाधनत्वेन नियमो वक्तव्यः, प्राप्तयोगलक्षणं तत्फलादि च, इत्यत आरभ्यते । तत्र आसनमेव तावत्प्रथममुच्यते--शुचाविति ।  
+व्याख्या -शुचौ शुद्धे स्वभावतः संस्कारतो वा विविक्ते, देशे स्थाने, स्थिरम् अचलम्, नात्युच्छ्रितम् न अतीव उन्नतम्, नातिनीचम् नापि अतीव नीचम्, चैलाजिनकुशोत्तरम् चेलम्, अजिनं कुशाश्च उत्तरे उपरिवर्तिनो यस्मिन् तत् । ऽपाठक्रमाद् विपरीतोऽत्र क्रमश्चैलादीनाम्ऽ इति भाष्यम् । स्थण्डिलस्योपरि कुशाः, कुशानामुपरि अजिनं मृगचर्म, अजिनस्योपरि चेलं वस्त्रं कम्बलादिकम् इति क्रमोऽत्र विवक्षितः । आत्मनः स्वस्य, आसनम्, आस्यतेऽस्मिन् इति आसनम् प्रतिष्ठाप्य प्रतिष्ठितं कृत्वा, तत्र तस्मिन् आसने उपविश्य आसीनो भूत्वा, मनः एकाग्रं कृत्वा सर्वविषयेभ्य उपसंहृत्य एकस्मिन् ध्येये परमात्मनि समाधाय, यतचित्तेन्द्रियक्रियः यताः संयताः चित्तं च इन्द्रियाणि च तेषां क्रिया यस्य सः । (एवं भूतः सन्) आत्मविशुद्धये अन्तःकरणस्य विशुद्धयर्थम् योगं ध्यानं युञ्ज्यात् अभ्यसेत् ॥११-१२॥  
+अवतरणम्--बाह्यम् आसनम् उक्तम्, अधुना शरीरधारणं कथं भवेद् ? इत्याह-सममिति ।  
+व्याख्या--स्थिरः स्थिरो भूत्वा समं सरलम् । अचन्नम् (च), कायशिरोग्रीवम् कायश्च शिरश्च ग्रीवा च तत् । कायशब्देन शरीरमध्यभागो विवक्षितः । कट्यधोभागस्योपवेशने सरलत्वाऽयोगात् । मूलाधारादारभ्य शिरःपर्यन्तं सरलम् अचञ्चलञ्च धारयन् इत्यर्थः । सरलत्वेऽपि चलनं संभाव्यते तद्वारणायह-
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+युंजीत एकाग्रं कुर्यात् । कथंभूतः योगी । एकाकी त्यक्तसर्वगृहपरिजनः। पुनः कथंभूतः योगी। यतचित्तात्मा चित्तं अंतःकरणं च आत्मा देहः चित्तात्मानौ यतौ संयतौ चित्तात्मानौ यस्य सः यतचित्तात्मा। पुनः कथंभूतः योगी । निराशीः वैराग्यदार्ढ्येन विगततृष्णः । पुनः कथंभूतः योगी । अपरिग्रहः न विद्यते परिग्रहो चित्तविक्षेपकरः यस्य सः अपरिग्रहः ।
 </details>
 </details>
 
@@ -509,22 +591,58 @@ Let the Yogin try constantly to keep the mind steady, remaining in seclusion, al
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥6.10 6.11॥ समाधियोगप्रकारमाह योगं युञ्जीतेत्यादिना इति। युञ्जीत
-समाधियोगयुक्तं कुर्यात्। आत्मानं मनः।
+॥6.10 6.11॥ समाधियोगप्रकारमाह योगं युञ्जीतेत्यादिना इति। युञ्जीत समाधियोगयुक्तं कुर्यात्। आत्मानं मनः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥6.10 6.11॥ ननुउद्धरेत् 6।5 इत्यनेनैव योगो विहितः तत्किं पुनर्विधीयते
-इत्यत आह **समाधी**ति। प्रकारकथनाय विध्यनुवाद इत्यर्थः। युञ्जीत इति
-योगमात्रमुच्यते तत्कथं समाधीत्युक्तं इत्यत आह **युञ्जीते**ति।
-सामान्यशब्दोऽपि प्रकरणाद्विशेषेऽवतिष्ठते इत्यर्थः। आत्मशब्दस्यात्र
-विवक्षितमर्थमाह **आत्मानमि**ति।
+॥6.10 6.11॥ ननुउद्धरेत् 6।5 इत्यनेनैव योगो विहितः तत्किं पुनर्विधीयते इत्यत आह **समाधी**ति। प्रकारकथनाय विध्यनुवाद इत्यर्थः। युञ्जीत इति योगमात्रमुच्यते तत्कथं समाधीत्युक्तं इत्यत आह **युञ्जीते**ति। सामान्यशब्दोऽपि प्रकरणाद्विशेषेऽवतिष्ठते इत्यर्थः। आत्मशब्दस्यात्र विवक्षितमर्थमाह **आत्मानमि**ति।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 The yogin betaking himself to a secluded place, remaining single and having controlled the mind and body, eschewed desires, and refused the charity of others, should incessantly fix the mind (on the Lord).
+
+V. The yogin : he who is practising the means of wisdom. Should……Lord: should keep the mind in the state of Samâdhi, i.e., dead to all external things and alive only to the glories of the Lord within the self. Betaking……single : remaining in a place remote from the resort of other people and avoiding the company of a second person. Atman in the first half means the mind ; in the second half the body. Parigraha means to receive what another may give, to receive the help that may be rendered by others for the necessaries of his life. The last attribute therefore signifies the importance of overcoming the passion to acquire. Nothing gives the mind or the body so much rest as the eschewing of hope and desire for gain. (10).
+
+A. In the following verses are given several conditions favourable to securing the serenity of mind indispensable for intense meditation.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+एकाकी जितचित्तात्मा निराशीरपरिग्रहः इत्यत्र जितचित्तात्मा जितचित्तप्रयत्नवान् ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ प्रकारकथनायेति । आसनाद्यङ्गकथनायेत्यर्थः । प्रकरणा-दिति । समाधिप्रकरणादित्यर्थः ॥ १० ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+ननु प्रकारे वक्तव्ये विध्यनुवादो व्यर्थ इत्यत आह– प्रकारेति ॥ ‘युञ्जीत’ इति यत् तत् ‘एकाकी’ इत्यादिप्रकारेणेति प्रकारकथनाय विध्यनुवाद इत्यर्थः । सामान्यशब्दोऽपीति ॥ ‘युञ्जीत’ इति सामान्यतो योगोक्तिपरोऽपीत्यर्थः । प्रकरणेति ॥ समाधियोगप्रकरणेत्यर्थः ॥ १० ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ कथनायेति ॥ रहःस्थित्याद्यङ्गकलापकथनायेत्यर्थः । प्रकरणादिति । समाधियोगप्रकरणादित्यर्थः ॥ अत एव ‘समाधियोगमाह’ इत्यध्यायगम-निकाभाष्यमिति भावः ॥
+
+आ – अध्यायपरिसमाप्तेर्योगप्रघट्टकस्यायमक्षरार्थः ‘उद्धेरत्’ इति विहित एव योग इत्थम्भावकथनाय पुनरनूद्यते– योगी युञ्जीतेति ॥ ज्ञानोपायमनुतिष्ठन् आत्मानं मनो युञ्जीत समादध्याद् इति यत् तत् सततं निरन्तरं रहसि एकान्ते स्थित एकाकी ‘एकादाकिनच् असहाये’ इत्याकिनच्प्रत्ययः । असहायः सङ्गशून्यः, यतचित्तात्मा यतौ नियमरूपेण तपआदिना संयतौ चित्तात्मानौ अन्तःकरणदेहौ यस्य स तथोक्तः, निराशीर् वीततृष्णो ऽपरिग्रहो ऽपरिग्रहशब्दोप-लक्षित-अहिंसा-असत्य-अस्तेय-ब्रह्मचर्यादिशास्त्रोक्तधर्मवान्, समादध्यादिति विध्यनुवादेन प्रकारकथनं द्रष्टव्यम् ॥ १० ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+अत्यन्तं सुखमश्नुते इत्येतदन्तं प्रघट्टकमवतारयति– समाधीति । प्राधान्यत एतेषु श्लोकेषु योगप्रकार एवोच्यते । तत्फलादि चान्यत् तदर्थमेव ॥ १० ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+उत्तरप्रघट्टकमवतारयति– समाधीति । योगी युञ्जीत इति व्याचष्टे– युञ्जीतेति ॥ १० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+योगी योगारूढः आत्मानं चित्तं सततं निरन्तरं युञ्जीत क्षिप्तमूढविक्षिप्तभूमित्रयपरित्यागेनैकाग्रनिरोधभूमिभ्यां परमानन्दे भगवति समाहितं कुर्यात्। 'क्षिप्तं मूढं विक्षिप्तमेकाग्रं निरुद्धमिति चित्तभूमयः' इति योगभाष्यम्। अस्यार्थः। क्षिप्तं रजसा विषयेष्वेव बुद्धिमत्। मूढं तमसा निद्रादिवृत्तिमत्। क्षिप्ताद्विशिष्टं विक्षिप्तम्, सत्त्वाधिक्येन समं दधदपि चित्तं रजोमात्रयान्तराविषयान्तरवृत्तिमत्। एकस्मिन्नेव विषये अग्रं शिखा यस्य चित्तदीपस्येत्येकाग्रम्, सम्प्रज्ञातसमाधिप्राप्तम्। निरुद्धं निरुद्धसकलवृत्तिकं संस्कारमात्रशेषमसम्प्रज्ञातसमाधिप्राप्तमित्यर्थः। रहसि गिरिगुहादौ योगप्रतिबन्धकदुर्जनादिवर्जितदेशे स्थितः, एकाकी , त्यक्तसर्वग्रहपरिजनः¹ चित्तम् अन्तःकरणं आत्मा देहश्च संयतौ योगविरोधिव्यापारशून्यौ यस्य सः। निराशीः वैराग्यदार्थ्येन विगततृष्णः। अत एव अपरिग्रहः शास्त्राभ्यानुज्ञातेनापि योगविरोधिपरिग्रहेण शून्यः। तत्रासननियममाह - शुचाविति द्वाभ्याम्॥
 </details>
 </details>
 
@@ -557,9 +675,7 @@ The yogin betaking himself to a secluded place, remaining single and having cont
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥6.10 6.13॥ एवं योगारूढस्य स्वरूपमुक्त्वाऽऽरुरुक्षोः साङ्गं योगं विदधतः
-सिद्धिमाह योगी इत्यादिनामत्संस्थामधिगच्छति 15 इत्यन्तेन। योगी युञ्जानो
-रहसि स्थितः आत्मानं सततं युञ्जीत।
+॥6.10 6.13॥ एवं योगारूढस्य स्वरूपमुक्त्वाऽऽरुरुक्षोः साङ्गं योगं विदधतः सिद्धिमाह योगी इत्यादिनामत्संस्थामधिगच्छति 15 इत्यन्तेन। योगी युञ्जानो रहसि स्थितः आत्मानं सततं युञ्जीत।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -584,11 +700,150 @@ The yogin betaking himself to a secluded place, remaining single and having cont
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥6.10॥ एवं योगारूढस्य लक्षणमुक्त्वेदानीं तस्य साङ्गं योगं विधत्ते
-**योगीत्यादिना।** स योगी परमो मत इत्यन्तेन ग्रन्थेन। योगीति। योगी
-योगारूढः आत्मानं मनो युञ्जीत समाहितं कुर्यात्। सततं निरन्तरं
-रहस्येकान्ते स्थितः सन्नेकाकी सङ्गशून्यः यतं संयतं चित्तमात्मा देहश्च
-यस्य निराशीर्निराकाङ्क्षो निराहारो वा अपरिग्रहः परिग्रहशून्यश्च।
+॥6.10॥ एवं योगारूढस्य लक्षणमुक्त्वेदानीं तस्य साङ्गं योगं विधत्ते **योगीत्यादिना।** स योगी परमो मत इत्यन्तेन ग्रन्थेन। योगीति। योगी योगारूढः आत्मानं मनो युञ्जीत समाहितं कुर्यात्। सततं निरन्तरं रहस्येकान्ते स्थितः सन्नेकाकी सङ्गशून्यः यतं संयतं चित्तमात्मा देहश्च यस्य निराशीर्निराकाङ्क्षो निराहारो वा अपरिग्रहः परिग्रहशून्यश्च।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/06_Atma-saMyama-yogaH_a/10_yogI_yunjIta.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+अथ साङ्गं योगं विधत्ते योगीत्य् आदिना स योगी परमो मत इत्य् अतस् तेन । योगी योगारूढ आत्मानं मनो युञ्जीत समाधि-युक्तं कुर्यात् ॥१०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ तस्य साङ्गं योगम् उपदिशति योगीत्य् आदि त्रयोविंशत्या । योगी निष्काम-कर्मी । आत्मानं मनः सततम् अहरहर् युञ्जीत समाधि-युक्तं कुर्यात् । रहसि निर्जने निःशब्दे देशे स्थितः । तत्राप्य् एकाकी द्वितीय-शून्यस् तत्रापि यत-चित्तात्मा यतौ योग-प्रतिकूल-व्यापार-वर्जितौ चित्त-देहौ यस्य सः । यतो निराशीर् दृढ-वैराग्यतयेतरत्र निस्पृहः । अपरिग्रहो निराहारः ॥१०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/06_Atma-saMyama-yogaH_a/10_yogI_yunjIta.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं योगारूढस्य लक्षणमुक्तमिदानीं तस्य साङ्गं योगं विधत्ते-योगी युञ्जीतेत्यारभ्य स योगी परमो मत इत्यन्तेन ग्रन्थेन । योगी योगारूढः सततमहरहर्योगसमये आत्मानं मनो युञ्जीत युक्तं कुर्वीत स्वस्वरूपानुभवार्थं समाहितं कुर्यादित्यर्थः । रहसि विक्षेपहेतुजनवर्जिते गिरिगुहादौ देशे स्थितः एकाकी जनान्तरवर्जितः यतचित्तात्मा यतं चित्तमात्मा देहश्च येन निराशीर्वस्त्वन्तरमात्रे निस्पृहः अत एवापरिग्रहः संग्रहशून्यः ।
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+_నన్దిని_
+
+_ధర్మస్యజయోఽస్తు;అధర్మస్యనాశోఽస్తు_
+
+-ధ్యానంచేసేపద్ధతి.
+
+**యోగీయుఞ్జీతసతతమాత్మానంరహసిస్థితః,**
+
+**ఏకాకీయతచిత్తాత్మానిరాశీరపరిగ్రహః.**
+
+వాచ్యార్థము-
+
+యోగిఏకాంతంగాఉంటూ,దేహాన్నీమనస్సునూతనవశంలోఉంచుకొని,కోరికలు
+
+లేకుండా,ఇంటిపట్టునఉండక-చిత్తైకాగ్రానికియత్నించాలి
+
+In brief,
+
+May the meditator continue to concentrate on the self,stationing him self in undisturbed areas,keeping the body and mind under control,in solitude,away from home.
+
+Let him be without psychological clingings and possessions.
+
+లక్ష్యార్థము,చర్చ-
+
+___ఇంతవరకూయోగారూఢునిలక్షణాలుచెప్పిపదవశ్లోకంనుండిముప్పైమూడోశ్లోకంవరకూ ధ్యానయోగాన్నిభగవంతుడుసాంగంగావిధిస్తున్నాడు-
+
+योगीయోగీ-ఉత్తమఫలప్రాప్తికైయోగారూఢుడుకావలెననిఆకాంక్ష,
+
+संन्यासयोगात्यतयश्शुद्धसत्त्वाःఅనియజురారణ్యకంలోస్తుతించుటవల్లసంన్యాసి
+
+అనికూడాఅర్థం
+
+सततंసతతం-అహరహం,నిరంతరం
+
+आत्मानंఆత్మానం-మనస్సును
+
+युञ्जीतస్వస్వరూపానుభవానికైసమాహితంచేసిన,చిత్తవృత్తినిరోధంతోఉన్న
+
+చిత్తవృత్తులుఐదువిధాలు
+
+1ప్రమాణం
+
+2విపర్యయం
+
+3వికల్పం
+
+4నిద్ర
+
+5స్మృతి.
+
+సాంఖ్యులు
+
+1 .ప్రత్యక్షం,
+
+2 .అనుమానం, 3.ఆగమం.
+
+గౌతములు4.ఉపమానాన్నికూడాఅంగీకరించారు
+
+వేదాంతులూ,యాజ్ఞికులూ5అర్థాపత్తి,6.అనుపలబ్ధిఅనేవాటినీ
+
+పౌరాణికులు7.సంభవం,8.ఐతిహ్యంఅనేవాటినికూడాఒప్పుకుంటారు.
+
+.................  ................
+
+విపర్యయం-మిథ్యాజ్ఞానరూపం
+
+వికల్పం-భ్రమవిలక్షణం,ఇదిముత్యపుచిప్పనా,వెండియాఅనితికమకపడుట
+
+నిద్ర,స్మృతిఇదివరకేవివరించాను.
+
+ఇటువంటిచిత్తవృత్తులనిరోధంసంపాదించవలెననిఆశయము.
+
+........... ............  ........
+
+रहसिరహసి-విక్షేపహేతువైనజనాన్నివీడి,ఏకాంతంగా
+
+एकाकीఏకాకీ-సంగశూన్యుడై,एकस्तपोद्विरध्यायीఅంటారుకనుకతపస్సుఏకాకిగా,
+
+అధ్యయనంఇద్దరుకలిసిచేయవలెననినానుడి
+
+यतचित्तात्माయతచిత్తాత్మా-చిత్తమూ,దేహమూనియమించి,వశీకృతచిత్త,
+
+దేహములు కలవాడు
+
+............    ...........   ...
+
+చిత్తం-అంతఃకరణపరిణామం
+
+యతత్వం-అనుభూతార్థచింతావ్యావృత్తత్వము
+
+निराशीःనిరాశీః-ఆకాంక్షలులేకుండా/ఇంద్రియాలఆహారంఅంటేభోగాలుతగ్గించి,
+
+నిస్పృహుడై-
+
+నిస్పృహుడుకనుకअपरिग्रहःఅపరిగ్రహః-వస్తుసంగ్రహంలేకుండా,
+
+ఎవరిదగ్గరినుండీఏదీతీసుకోకుండా(శిష్టులుభిక్షాటనకుబయలుదేరి,దైవనామస్మరణచేస్తూవెళ్లుతూఉంటే, గృహస్థులువారిఅశ్వఅనబడేజోలెలోఅవసరానుగుణంగా
+
+భిక్షాప్రదానము/భిక్షాస్వీకరణలకుఅభ్యనుజ్ఞకలదు;పరంపరగా వస్తున్నదికూడా).
+
+భార్యనుండిదూరంగా ఉండిఅనిసంప్రదాయవివిదిశా/విద్వత్సంన్యాసుల విషయంలోఅర్థం,ఇతిభావః...mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवं योगारूढस्य प्रशंसां कृत्वा योगप्रकारमधुना विस्तरेण निवेदयति । योगी ध्यानयोगं कुर्वन् रहसि एकान्तप्रदेशे स्थितः तत्रापि एकाकी असहायः नेतरेषां साहाय्यमपेक्षमाणः यतचित्तात्मा यतः संयमितः चित्तं अन्तःकरणं आत्मा देहश्च येन तादृशः । देहेन्द्रियादिकं व्यवस्थया उपयुञ्जन् इत्यर्थः । निराशीः बाह्यविषयकतृष्णाविरहितः अपरिग्रहः शय्यासनादिसुखपरिकररहितः नाधिकसुखापेक्षी यदृच्छाभूत्वा आत्मानं सततं युञ्जीत अन्तरङ्गस्थेश्वरस्य चिन्तनरूपे ध्याने प्रवर्तयेत् । हृदये परमात्मनोऽवस्थानं विश्वस्य तत्रैव मतिं
+
+निधाय तत्साक्षिकतया यो व्यवहरेत् तस्य मनः अस्थाने न प्रवर्तेत । हृदयं यदि कलुषितं भवेत् तदा प्राणपतिस्तत्र विद्यमानोऽपि नानुभूयेतैव । अतः हृदयशुद्धिस्सर्वदाऽवश्यं संरक्षणईयेत्यनुभविनो वदन्ति । हृदा मनिषा मनसाभिकॢप्तः इति श्रुतिरपि परमात्मनः निर्मलहृदयवेद्यत्वं उपदिशति । अत एवात्र भगवानेवं वर्धिष्णूनां सर्वेषामपि सार्वजनिक-
+</details>
 
 </details>
 
@@ -624,27 +879,66 @@ The yogin betaking himself to a secluded place, remaining single and having cont
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-6.10 योगी the Yogi; युञ्जीत let him keep the mind steady; सततम्
-constantly; आत्मानम् self; रहसि in solitude; स्थितः remaining; एकाकी
-alone; यतचित्तात्मा one with the mind and the body controlled; निराशीः
-free from hope; अपरिग्रहः noncovetousness.Commentary The Yogi who treads the path of renunciation (NivrittiMarga) can practise meditation in a solitary cave in the mountains. He should renounce all possessions.A householder with Yogic tendencies and spiritual inclination; can practise meditation in a solitary and iet room in his own house or any solitary place on the banks of any holy river (during the holidays or throughout the year if he is a wholetime aspirant or if he has retired from service).The practice must be constant. Only then can one attain Selfrealisation surely and ickly. He who practises meditation by fits and starts and for a few minutes daily will not be able to achieve any tangible results in Yoga. The Yogic aspirant should be free from hope;
-desire and greed. Only then will he have a steady mind. Hope; desire and greed make the mind ever restless and turbulent. They are the enemies of peace and Selfknowledge. The aspirant should not have many possessions either. He can only keep those articles which are absolutely necessary for the maintenance of his body. If there are many possessions; the mind will be ever thinking of them and attempting to protect them.It you are well established in the practice of Pratyahara; Sama and Dama
-(withdrawal of the senses; control of mind and the body respectively);
-if you have the senses under your full control; you can find perfect solitude and peace even in the most crowded and noisy place of a big city. If the senses are turbulent; if you have not got the power to withdraw them; you will have no peace of mind even in a solitary cave of the Himalayas. A disciplined Yogi who has controlled the senses and the mind can enjoy peace of mind in a solitary cave. A passionate man who has not controlled the senses and the mind will only be building castles in the air if he lives in a solitary cave in a mountain.He who has reduced his wants; who has not a bit of attraction for the world; who has,discrimination and burning aspiration for liberation; and who has observed Mauna (the vow of silence) for months together will be able to live in a cave.You should have perfect control over the body through the regular practice of Yoga Asanas before you take to serious and constant meditation.Aparigraha means noncovetousness; freedom from possessions.The spiritual aspirant need not bother himself about his bodily needs. Everything is provided by God. Everything is prearranged by Mother Nature. She looks after the bodily needs of all very carefully in a more efficient manner than they themselves would do. She knows beter what the reirements are and provides them then and there.
-Understand the mysterious ways of Mother Nature and become wise. Be grateful to Her for Her unie kindness; grace and mercy.If you want to retire into solitue for the practice of meditation; and if you are a householder with a thirst for intense spiritual Sadhana; you cannot all of a sudden sever your connection with your family. Sudden severance of worldly ties may produce intense mental agony in you and shock in them.
-You will have to break the ties gradually. Stay for a week or a month in seclusion to begin with. Then gradually prolong the period. They will not feel the pangs of separation from you.As your will has become very weak; as you had no religious discipline or training in schools and colleges when you were young; and as you are under the sway of materialistic influences; it is necessary for you to go in for seclusion for some days or weeks (during the Chritstmas; Easter or other holidays)
-to practise rigorous Japa and meditation and to develop your willpower.Those who have fixed up their sons in life and who have retired from service; and who have discharged their duties as householders can remain in seclusion for four or five years and practise intense meditation and Tapas (penance) for selfpurification and Selfrealisation. This is like entering a university for higher studies or postgraduate course of study. When the Tapas is over; and when they have attained to Selfknowledge; they should come out and share their knowledge of the Self with others through lectures; conversations;
-discourses or hearttoheart talks according to their capacity and disposition.How can sensecontrol be tested in a lonely forest where there are no temptations The Yogic student living in a cave should test himself after he has sufficiently advanced; by coming into the society of people. But he should not test himself every now and then like the man who removed the young plant daily after watering it to see whether it had struck deep root or not.
+6.10 योगी the Yogi; युञ्जीत let him keep the mind steady; सततम् constantly; आत्मानम् self; रहसि in solitude; स्थितः remaining; एकाकी alone; यतचित्तात्मा one with the mind and the body controlled; निराशीः free from hope; अपरिग्रहः noncovetousness.Commentary The Yogi who treads the path of renunciation (NivrittiMarga) can practise meditation in a solitary cave in the mountains. He should renounce all possessions.A householder with Yogic tendencies and spiritual inclination; can practise meditation in a solitary and iet room in his own house or any solitary place on the banks of any holy river (during the holidays or throughout the year if he is a wholetime aspirant or if he has retired from service).The practice must be constant. Only then can one attain Selfrealisation surely and ickly. He who practises meditation by fits and starts and for a few minutes daily will not be able to achieve any tangible results in Yoga. The Yogic aspirant should be free from hope; desire and greed. Only then will he have a steady mind. Hope; desire and greed make the mind ever restless and turbulent. They are the enemies of peace and Selfknowledge. The aspirant should not have many possessions either. He can only keep those articles which are absolutely necessary for the maintenance of his body. If there are many possessions; the mind will be ever thinking of them and attempting to protect them.It you are well established in the practice of Pratyahara; Sama and Dama (withdrawal of the senses; control of mind and the body respectively); if you have the senses under your full control; you can find perfect solitude and peace even in the most crowded and noisy place of a big city. If the senses are turbulent; if you have not got the power to withdraw them; you will have no peace of mind even in a solitary cave of the Himalayas. A disciplined Yogi who has controlled the senses and the mind can enjoy peace of mind in a solitary cave. A passionate man who has not controlled the senses and the mind will only be building castles in the air if he lives in a solitary cave in a mountain.He who has reduced his wants; who has not a bit of attraction for the world; who has,discrimination and burning aspiration for liberation; and who has observed Mauna (the vow of silence) for months together will be able to live in a cave.You should have perfect control over the body through the regular practice of Yoga Asanas before you take to serious and constant meditation.Aparigraha means noncovetousness; freedom from possessions.The spiritual aspirant need not bother himself about his bodily needs. Everything is provided by God. Everything is prearranged by Mother Nature. She looks after the bodily needs of all very carefully in a more efficient manner than they themselves would do. She knows beter what the reirements are and provides them then and there. Understand the mysterious ways of Mother Nature and become wise. Be grateful to Her for Her unie kindness; grace and mercy.If you want to retire into solitue for the practice of meditation; and if you are a householder with a thirst for intense spiritual Sadhana; you cannot all of a sudden sever your connection with your family. Sudden severance of worldly ties may produce intense mental agony in you and shock in them. You will have to break the ties gradually. Stay for a week or a month in seclusion to begin with. Then gradually prolong the period. They will not feel the pangs of separation from you.As your will has become very weak; as you had no religious discipline or training in schools and colleges when you were young; and as you are under the sway of materialistic influences; it is necessary for you to go in for seclusion for some days or weeks (during the Chritstmas; Easter or other holidays) to practise rigorous Japa and meditation and to develop your willpower.Those who have fixed up their sons in life and who have retired from service; and who have discharged their duties as householders can remain in seclusion for four or five years and practise intense meditation and Tapas (penance) for selfpurification and Selfrealisation. This is like entering a university for higher studies or postgraduate course of study. When the Tapas is over; and when they have attained to Selfknowledge; they should come out and share their knowledge of the Self with others through lectures; conversations; discourses or hearttoheart talks according to their capacity and disposition.How can sensecontrol be tested in a lonely forest where there are no temptations The Yogic student living in a cave should test himself after he has sufficiently advanced; by coming into the society of people. But he should not test himself every now and then like the man who removed the young plant daily after watering it to see whether it had struck deep root or not.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Yogi, with his mind and self (body) subjugated, free from desire, destitute, and living alone in solitude, should constantly concentrate his mind.
+
+Having thus stated the characteristics of one who has attained to Yoga, the text now goes on to describe the Yoga with its parts with reference to him, in the verses beginning with, "The Yogi" etc. and ending with, "That Yogi is considered as the best" (32). The Yogi, or one who has attained to Yoga, should constantly, always, concentrate his self or mind, living in solitude, in a sequestered place, alone, free from company, with his mind and self, body, subjugated, free from desire, craving or taking no food, and destitute, free from possessions.
 </details>
 
 <details><summary>Telang</summary>
 
 A devotee should constantly devote his self to abstraction, remaining in a secret place, alone, with his mind and self restrained, without expectations, and without belongings.
+</details>
+
+<details><summary>Ganguli</summary>
+
+A devotee should always fix his mind on contemplation, remaining in a secluded place alone, restraining both mind and body, without expectations (of any kind), and without concern (with anything).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Yogi should constantly practise concentration of the heart, retiring into solitude, alone, with the mind and body subdued, and free from hope and possession.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(6.10–15)*
+
+Sequestered should he sit,  
+Steadfastly meditating, solitary,  
+His thoughts controlled, his passions laid away,  
+Quit of belongings. In a fair, still spot  
+Having his fixed abode,- not too much raised,  
+Nor yet too low,- let him abide, his goods  
+A cloth, a deerskin, and the Kusa-grass.  
+There, setting hard his mind upon The One,  
+Restraining heart and senses, silent, calm,  
+Let him accomplish Yoga, and achieve  
+Pureness of soul, holding immovable  
+Body and neck and head, his gaze absorbed  
+Upon his nose-end, rapt from all around,  
+Tranquil in spirit, free of fear, intent  
+Upon his Brahmacharya vow, devout,  
+Musing on Me, lost in the thought of Me.  
+That Yogin, so devoted, so controlled,  
+Comes to the peace beyond,- My peace, the peace  
+Of high Nirvana!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Let the Yogî constantly engage himself in yoga, remaining in a secret place by himself, with thought and self subdued, free from hope and greed.(10)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Let the Yogîconstantly engage himself in yoga, remaining in a secret place by himself, with thought and self subdued, free from hope and greed.(10)
+
+**योगी** the yogî; **युंजीत** let (him) balance; **सततं** always; **आत्मानं** (him) self (his mind); **रहसि** in secret;**स्थितः** seated; **एकाकी** alone; **यतचित्तात्मा=यतं चित्तं च आत्मा च यस्य सः** controlled, mind, and, self, and, whose, he;**निराशीः** without-wish; **अपरिग्रहः** withont-taking.
 </details>
 </details>
 
@@ -655,60 +949,33 @@ A devotee should constantly devote his self to abstraction, remaining in a secre
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।6.10।। भोगबुद्धिसे संग्रह न करनेवाला, इच्छारहित और अन्तःकरण तथा शरीरको
-वशमें रखनेवाला योगी अकेला एकान्तमें स्थित होकर मनको निरन्तर परमात्मामें
-लगाये।
+॥6.10॥ भोगबुद्धिसे संग्रह न करनेवाला, इच्छारहित और अन्तःकरण तथा शरीरको वशमें रखनेवाला योगी अकेला एकान्तमें स्थित होकर मनको निरन्तर परमात्मामें लगाये।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।6.10।।***व्याख्या--***\[पाँचवें अध्यायके सत्ताईसवें-अट्ठाईसवें
-श्लोकोंमें जिस ध्यानयोगका संक्षेपसे वर्णन किया था, अब यहाँ उसीका
-विस्तारसे वर्णन कर रहे हैं।  
-**'युज् समाधौ'**धातुसे जो 'योग' शब्द बनता है, जिसका अर्थ
-चित्तवृत्तियोंका निरोध करना है **(टिप्पणी प₀ 341.1),**उस योगका वर्णन
-यहाँ दसवें श्लोकसे आरम्भ करते हैं। \]
+॥6.10॥***व्याख्या--***\[पाँचवें अध्यायके सत्ताईसवें-अट्ठाईसवें श्लोकोंमें जिस ध्यानयोगका संक्षेपसे वर्णन किया था, अब यहाँ उसीका विस्तारसे वर्णन कर रहे हैं।  
+**'युज् समाधौ'**धातुसे जो 'योग' शब्द बनता है, जिसका अर्थ चित्तवृत्तियोंका निरोध करना है **(टिप्पणी प॰ 341.1),**उस योगका वर्णन यहाँ दसवें श्लोकसे आरम्भ करते हैं। \]
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।6.10।। महाभारत में स्पष्ट कहा गया है कि श्रीकृष्ण सर्वज्ञ ईश्वर के
-अवतार थे इसीलिए उन्हें श्रीकृष्ण परमात्मा कहा गया है। वे यहाँ अर्जुन को
-आत्मोन्नति के साधन का उपदेश दे रहे हैं। अर्जुन उनका परम मित्र था। स्वयं
-भगवान् की मित्रता प्राप्त होने पर भी महाभारत में किसी भी स्थान पर यह
-नहीं कहा गया है कि अर्जुन को स्वयं संघर्ष किये बिना आत्मविकास की
-प्राप्ति के लिए भगवान् कोई गुप्त साधन बतलायेंगे जिसका सम्पूर्ण
-उत्तरदायित्व श्रीकृष्ण के ऊपर होगा। इस श्लोक की प्रथम पंक्ति ही किसी ऐसी
-मिथ्या आशा को साधक के मन से दूर कर देती है। यहाँ स्पष्ट कहा गया है कि
-योगी को निरन्तर मन को आत्मा में स्थिर करने का प्रयत्न करना चाहिए।
-ध्यानाभ्यास के द्वारा ही मनुष्य अपने दोषों से मुक्त होकर पूर्णत्व को
-प्राप्त हो सकता है। ध्यानविधि की विस्तृत जानकारी यहाँ दी गयी है। ध्यान का
-अभ्यास एकांत में करने को कहा गया हैं। कुछ समय पहले भारत में एकान्त शब्द
-पर इतना अधिक बल दिया गया कि ध्यान शब्द से ही लोगों के मन में उसके प्रति
-एक प्रकार का भय व्याप्त हो गया। एकान्त का अर्थ केवल जंगल या गुफा नहीं
-वरन् बाह्य विषयों से मन को विमुख करना है। अपने ही घर में शान्त समय में
-एक आसन में बैठकर ध्यान का अभ्यास किया जा सकता है। वास्तविक एकान्त तो तभी
-प्राप्त होगा जब मन की विषयाभिमुखी प्रवृत्ति क्षीण होगी। मन इच्छाओं से
-परिपूर्ण होने पर निर्जन वन अथवा गुफा में जाने से भी मनुष्य विषयों का ही
-चिन्तन करता रहेगा और उसे एकान्त की प्राप्ति नहीं होगी। रहसि अर्थात्
-एकान्त इस शब्द के द्वारा यह सूचित करते हैं कि धर्म आत्म प्रचार का कोई
-साधन नहीं वरन् जीवन में उच्च मूल्यों को जीने का सतत् प्रयत्न है जिनका
-गोपन शैली में अभ्यास करना चाहिए। साधक को चाहिए कि वह पूरी लगन से विचारों
-को सही दिशा प्रदान कर लक्ष्य की ओर अग्रसर होने का प्रयत्न करे। दैनिक जीवन
-में ध्यानाभ्यास की सफलता साधक के आत्मसंयम पर निर्भर करती है। जब तक हम
-वस्तुओं की प्राप्ति की आशा तथा वस्तुओं का संग्रह (परिग्रह) करने की
-प्रवृत्ति से स्वयं को मुक्त करना नहीं सीखते तब तक वास्तविक अर्थ में
-आत्मसंयम संभव नहीं होता। अत साधक को निराशी अर्थात् झूठी आशाओं से रहित
-तथा अपरिग्रह होना चाहिए। उक्त गुणों से युक्त होकर जो साधक ध्यान का अभ्यास
-करता है वह जीवन के सर्वोच्च लक्ष्य को प्राप्त करने के लिए सही दिशा में
-आगे बढ़ता है। अब योगाभ्यास करने वाले साधक के लिए उपयोगी आसन आहार विहार
-आदि के नियम बताते हैं। सर्वप्रथम आसन का वर्णन करते हैं
+॥6.10॥ महाभारत में स्पष्ट कहा गया है कि श्रीकृष्ण सर्वज्ञ ईश्वर के अवतार थे इसीलिए उन्हें श्रीकृष्ण परमात्मा कहा गया है। वे यहाँ अर्जुन को आत्मोन्नति के साधन का उपदेश दे रहे हैं। अर्जुन उनका परम मित्र था। स्वयं भगवान् की मित्रता प्राप्त होने पर भी महाभारत में किसी भी स्थान पर यह नहीं कहा गया है कि अर्जुन को स्वयं संघर्ष किये बिना आत्मविकास की प्राप्ति के लिए भगवान् कोई गुप्त साधन बतलायेंगे जिसका सम्पूर्ण उत्तरदायित्व श्रीकृष्ण के ऊपर होगा। इस श्लोक की प्रथम पंक्ति ही किसी ऐसी मिथ्या आशा को साधक के मन से दूर कर देती है। यहाँ स्पष्ट कहा गया है कि योगी को निरन्तर मन को आत्मा में स्थिर करने का प्रयत्न करना चाहिए। ध्यानाभ्यास के द्वारा ही मनुष्य अपने दोषों से मुक्त होकर पूर्णत्व को प्राप्त हो सकता है। ध्यानविधि की विस्तृत जानकारी यहाँ दी गयी है। ध्यान का अभ्यास एकांत में करने को कहा गया हैं। कुछ समय पहले भारत में एकान्त शब्द पर इतना अधिक बल दिया गया कि ध्यान शब्द से ही लोगों के मन में उसके प्रति एक प्रकार का भय व्याप्त हो गया। एकान्त का अर्थ केवल जंगल या गुफा नहीं वरन् बाह्य विषयों से मन को विमुख करना है। अपने ही घर में शान्त समय में एक आसन में बैठकर ध्यान का अभ्यास किया जा सकता है। वास्तविक एकान्त तो तभी प्राप्त होगा जब मन की विषयाभिमुखी प्रवृत्ति क्षीण होगी। मन इच्छाओं से परिपूर्ण होने पर निर्जन वन अथवा गुफा में जाने से भी मनुष्य विषयों का ही चिन्तन करता रहेगा और उसे एकान्त की प्राप्ति नहीं होगी। रहसि अर्थात् एकान्त इस शब्द के द्वारा यह सूचित करते हैं कि धर्म आत्म प्रचार का कोई साधन नहीं वरन् जीवन में उच्च मूल्यों को जीने का सतत् प्रयत्न है जिनका गोपन शैली में अभ्यास करना चाहिए। साधक को चाहिए कि वह पूरी लगन से विचारों को सही दिशा प्रदान कर लक्ष्य की ओर अग्रसर होने का प्रयत्न करे। दैनिक जीवन में ध्यानाभ्यास की सफलता साधक के आत्मसंयम पर निर्भर करती है। जब तक हम वस्तुओं की प्राप्ति की आशा तथा वस्तुओं का संग्रह (परिग्रह) करने की प्रवृत्ति से स्वयं को मुक्त करना नहीं सीखते तब तक वास्तविक अर्थ में आत्मसंयम संभव नहीं होता। अत साधक को निराशी अर्थात् झूठी आशाओं से रहित तथा अपरिग्रह होना चाहिए। उक्त गुणों से युक्त होकर जो साधक ध्यान का अभ्यास करता है वह जीवन के सर्वोच्च लक्ष्य को प्राप्त करने के लिए सही दिशा में आगे बढ़ता है। अब योगाभ्यास करने वाले साधक के लिए उपयोगी आसन आहार विहार आदि के नियम बताते हैं। सर्वप्रथम आसन का वर्णन करते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।6.10।। शरीर और मन को संयमित किया हुआ योगी एकान्त स्थान पर अकेला रहता
-हुआ आशा और परिग्रह से मुक्त होकर निरन्तर मन को आत्मा में स्थिर करे।।
+॥6.10॥ शरीर और मन को संयमित किया हुआ योगी एकान्त स्थान पर अकेला रहता हुआ आशा और परिग्रह से मुक्त होकर निरन्तर मन को आत्मा में स्थिर करे॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+मन और इन्द्रियोंसहित शरीरको वशमें रखनेवाला, आशारहित और संग्रहरहित योगी अकेला ही एकान्त स्थानमें स्थित होकर आत्माको निरन्तर परमात्मामें लगावे॥१०॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥6.10॥ योगी को एकान्त स्थान पर स्थित होकर सदा अपनी आत्मा को नियमित करना चाहिये । एकान्त मे इच्छाओं और घर, धन आदि मान्सिक परिग्रहों से रहित हो अपने चित और आत्मा को नियमित करता हुआ ।
 </details>
 </details>
 

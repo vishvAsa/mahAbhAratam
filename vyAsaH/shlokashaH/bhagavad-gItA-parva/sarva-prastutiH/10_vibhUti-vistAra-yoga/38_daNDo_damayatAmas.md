@@ -16,7 +16,7 @@ title = "38 दण्डो दमयतामस्मि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 दण्डो दमयतामस्मि नीतिरस्मि जिगीषताम्।  
 मौनं चैवास्मि गुह्यानां ज्ञानं ज्ञानवतामहम्॥10.38॥
@@ -33,6 +33,7 @@ title = "38 दण्डो दमयतामस्मि"
 ॥10.38॥ नियमातिक्रमणे दण्डं कुर्वतां **दण्डो** ऽहम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I am the power of punishment of those who punish, if law is transgressed.
@@ -45,9 +46,11 @@ I am the power of punishment of those who punish, if law is transgressed.
 </details>
 </details>
 
+
 विजिगीषूणां जयोपाय-भूता **नीतिर् अस्मि।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In regard to those who seek victory I am policy which is the means of getting victory.
@@ -61,9 +64,11 @@ In regard to those who seek victory I am policy which is the means of getting vi
 </details>
 </details>
 
+
 **गुह्यानां** सम्बन्धिषु गोपनेषु **मौनम् अस्मि;**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of factors associated with secrecy. I am silence.
@@ -82,9 +87,11 @@ Of factors associated with secrecy. I am silence.
 </details>
 </details>
 
+
 **ज्ञानवतां ज्ञानं चाहम्।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I am the wisdon of those who are wise.
@@ -102,6 +109,10 @@ I am the wisdon of those who are wise.
 <details><summary>Govindacharya</summary>
 
 'Of punishers, I am the Punishment (or the Rod); of aspirants for success, I am Polity; and of secrets, I am Taciturnity; and of the wise, Wisdom.'
+
+I am the Punishment of those who punish infringement of law. Of those who seek to succeed (in debate or conflict) I am the means of success, viz: Polity.
+
+Of matters connected with secrecy, I am Silence; and also I am the Wisdom of the wise.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -235,6 +246,13 @@ Purana, संज्ञायते येन तदस्तदोषं शु
 
 Page 71 of 77
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among those who inflict punishment, I am the very principle of punishment. Among those who are after victory, I am the right means to victory. Of all the secrets, I am the practice of Silence and among those who are wise, I am the Wisdom.
+
+(The wise are those who seek liberation by knowing the reality of the three thathva-s – Thaththva-thrayam - Sentient, Non-sentient and the Supreme-Lord – Chith, Achith and IiSwara. That IiSwara – Master, is the Supreme Lord Sriman-NaaraayaNa, also known as Para-Brahma, Para-Vaasudheva and Antharyaami and His Pari-Puurna-Avathaara is Bhagavaan Sri-Krishna, who is glorified in Srimath-Bhaagavatham 1-3-28 as “.. Krishnasthu Bhagavaan svayam ..” that Lord Sriman-NarayaNa Himself is Sri-Krishna).
+</details>
 </details>
 
 </div>
@@ -244,75 +262,87 @@ Page 71 of 77
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥10.38॥ --,**दण्डः दमयतां** दमयितॄणाम् **अस्मि** अदान्तानां दम्-अनकारण्।  
-**नीतिः अस्मि जिगीषतां** जेतुम् इच्छताम्।  
-**मौनं चैव अस्मि गुह्यानां** गोप्यानाम्।  
-**ज्ञानं ज्ञानवताम् अहम्**॥
-</details>
+॥10.38॥ --,**दण्डः दमयतां** दमयितॄणाम् **अस्मि** अदान्तानां दम्-अनकारण्।   
+**नीतिः अस्मि जिगीषतां** जेतुम् इच्छताम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.38॥ --,**दण्डः दमयतां** दमयितॄणाम् **अस्मि** अदान्तानां दमनकारण्। **नीतिः अस्मि जिगीषतां** जेतुमिच्छताम्। **मौनं चैव अस्मि गुह्यानां** गोप्यानाम्। **ज्ञानं ज्ञानवताम् अहम्**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.38 Damayatam, of the punishers; I am dandah, the rod, which is the
-means of controlling the lawless. I am the nitih, righteous policy;
-jagisatam, of those who desire to coner. And guhyanam, of things secret;
-I am verily maunam, silence. I am jnanam, knowledge; jnanavatam, of the
-men of knowledge.
+10.38 Damayatam, of the punishers; I am dandah, the rod, which is the means of controlling the lawless. I am the nitih, righteous policy; jagisatam, of those who desire to coner.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.38॥ दमन करनेवालोंका दण्ड अर्थात् उन्मार्गमें चलनेवालोंको दमन करनेकी
-शक्ति मैं हूँ। विजय चाहनेवालोंका न्याय मैं हूँ। गुप्त रखने योग्य
-भावोंमें मौन मैं हूँ। ज्ञानवानोंका ज्ञान मैं हूँ।
+॥10.38॥ दमन करनेवालोंका दण्ड अर्थात् उन्मार्गमें चलनेवालोंको दमन करनेकी शक्ति मैं हूँ। विजय चाहनेवालोंका न्याय मैं हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.38॥ अदान्तानुत्पथान् पथि प्रवर्तयतां दण्डो ऽहमुत्पथ-प्रवृत्तौ
-निग्रह-हेतुर् इत्यर्थः।  
-नीतिर् न्यायो धर्मस्य जयोपायस्य प्रकाशकः।  
-मौनं
-वाचंयमत्वम् उत्तमा वा चतुर्थाश्रम् अप्रवृत्तिः।  
-श्रवणादि-द्वारा
-परिपक्व-समाधिजन्यं,सम्यग्-ज्ञानं ज्ञानम्।
+॥10.38॥ अदान्तानुत्पथान् पथि प्रवर्तयतां दण्डो ऽहमुत्पथ-प्रवृत्तौ निग्रह-हेतुर् इत्यर्थः। नीतिर् न्यायो धर्मस्य जयोपायस्य प्रकाशकः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तण्डऩै कॊडुप्पवर्गळुळ् कीऴाऩ वऴिगळिल् सॆल्बवर् कळै तण्डिक्कुम् सक्तियाग (कारणमाग) इरुक्किऱेऩ्। वॆऱ्ऱि अडैवदिल् विरुप्पम् उळ्ळवर्गळिडत्तिल् नीदियाग इरुक्किऱेऩ्। रहस्यमाग इरुक्कवेण्डियवऱ्ऱिल् मौऩमाग इरुक्किऱेऩ्। ञाऩम् उडैयवर्गळुळ् ञाऩमाग इरुक्किऱेऩ्।
+
+</details>
+
+</details>
+
+  
+**मौनं चैव अस्मि गुह्यानां** गोप्यानाम्।   
+**ज्ञानं ज्ञानवताम् अहम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And guhyanam, of things secret; I am verily maunam, silence. I am jnanam, knowledge; jnanavatam, of the men of knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+गुप्त रखने योग्य भावोंमें मौन मैं हूँ। ज्ञानवानोंका ज्ञान मैं हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मौनं वाचंयमत्वम् उत्तमा वा चतुर्थाश्रम् अप्रवृत्तिः। श्रवणादि-द्वारा परिपक्व-समाधिजन्यं,सम्यग्-ज्ञानं ज्ञानम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥10.38॥ दमयतां राजादीनां दमन-साधनं दण्डो ऽहमस्मि।  
-जिगीषतां जेतुम् इच्छतां
-जय-साधनं नीतिर् अस्मि।  
+जिगीषतां जेतुम् इच्छतां जय-साधनं नीतिर् अस्मि।  
 मौनं वाचोनिग्रहः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥10.38॥ दण्डो ऽदान्त-दमन-कारणं दमयतां दम्-अनकर्तॄणाम्।  
-जिगीषतां चेतुम् इच्छतां
-जय-हेतुर् नीतिर् अहम्।  
+जिगीषतां चेतुम् इच्छतां जय-हेतुर् नीतिर् अहम्।  
 गुह्यानां गोप्यानां मौनं तूष्णींभावो ऽहम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.38॥ दमयता-मदान्तानुत्पथान् पथि प्रवर्तयताम् उत्पथ-प्रवृत्तौ
-निग्रह-हेतुर्दण्डो ऽहमस्मि।  
-जिगीषतां जेतुम् इच्छतां नीतिर् न्यायो जयोपायस्य
-प्रकाशको ऽहमस्मि।  
-गुह्यानां गोप्यानां गोपन-हेतुर् मौनं वाचंयमत्वम् अहम् अस्मि।
-नहि तूष्णींस्थितस्याभिप्रायो ज्ञायते।  
-गुह्यानां गोप्यानां मध्ये
-संन्यास-श्रवणम् अनन-पूर्वकम् आत्मनो  
+॥10.38॥ दमयता-मदान्तानुत्पथान् पथि प्रवर्तयताम् उत्पथ-प्रवृत्तौ निग्रह-हेतुर्दण्डो ऽहमस्मि।  
+जिगीषतां जेतुम् इच्छतां नीतिर् न्यायो जयोपायस्य प्रकाशको ऽहमस्मि।  
+गुह्यानां गोप्यानां गोपन-हेतुर् मौनं वाचंयमत्वम् अहम् अस्मि। नहि तूष्णींस्थितस्याभिप्रायो ज्ञायते।  
+गुह्यानां गोप्यानां मध्ये संन्यास-श्रवणम् अनन-पूर्वकम् आत्मनो  
 निदिध्यासन-लक्षणं मौनं वाहम् अस्मि।  
-ज्ञानवतां
-ज्ञानिनां यच्छ्रवणम् अनन-निदिध्यासन-परिपाक-प्रभवमद्वितीयात्म-साक्षात्-कार-रूपं
-सर्वाज्ञानविरोधि ज्ञानं तद् अहम् अस्मि।
+ज्ञानवतां ज्ञानिनां यच्छ्रवणम् अनन-निदिध्यासन-परिपाक-प्रभवमद्वितीयात्म-साक्षात्-कार-रूपं सर्वाज्ञानविरोधि ज्ञानं तद् अहम् अस्मि।
 </details>
 
 <details><summary>रामरायः - ३८</summary>
@@ -370,6 +400,15 @@ Of punishers I am the sceptre, of those who seek to conquer I am the polity, and
 तत्-प्रतिफलित-प्रत्यक् चैतन्यं वा ऽहमस्मीत्याह—ज्ञानमिति ।  
 सर्व-भूत-कारणं न मत्तो ऽन्यदित्याचष्टे—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या-किञ्च-दमयतां दमयितॄणाम् अहं दण्डोऽस्मि अदान्तानां दमने साधनम् । (तथा) जिगीषताम् जेतुमिच्छताम् जनानाम् नीतिर्जयसाधनमस्मि । किञ्च गुह्यानां गोप्यानां गोपनहेतुर्मौनं वाचोनिग्रहोऽस्मि । न हि तूष्णीं स्थितानाम् अभिप्रायो गम्यते । यद्वा गुह्यानां गोप्यानां मध्ये मौनं मुनिभावः सर्वकर्मसंन्यासश्रवणमननपूर्वकंनिदिध्यासनलक्षणं मौनमस्मि । पूर्वत सम्बन्धसामान्ये षष्ठी । उत्तरत्र निर्धारणे । (तथा) ज्ञानवतां सम्यग्दर्शिनाम् अहं ज्ञानम् सम्यग्दर्शनम् अस्मि । ऽश्रवणादिद्वारा परिपक्वसमाधिजन्यं सम्यग्दर्शनं ज्ञानम्ऽ इत्यानन्दगिरिः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+दंड इति । किं च दमयतां दमयंति ते दमयंतः तेषां दंडकर्तॄणां संबंधी दंडः अहं अस्मि । मविभूतिमत्वात् । येन दंडेने असंयता अपि संयताः भ वंति । जिगीषतां जेतुमिच्छंति ते जिगीषंतः तेषां जयाकांक्षिणां संबंधिनी नीतिः सामाद्युपायरूपा अहं अस्मि । गुह्यानां गोप्य़ानां गोपनहेतु मौनं अहं अस्मि । मौनेन स्थितस्यापि अभिप्रायः केनापि न ज्ञायते मविभूतिमत्त्वात् । हि निश्चयेन । ज्ञानवतां ज्ञानं विद्यते येषां ते ज्ञानवंतः तेषां अध्यात्मज्ञाननिष्ठानां यत् ज्ञानं अस्ति तत् ज्ञानं अहमेव अस्मि ।
 </details>
 </details>
 
@@ -391,6 +430,18 @@ Of punishers I am the sceptre, of those who seek to conquer I am the polity, and
 <details><summary>Subba Rau</summary>
 
 I am the punishment of the rulers; statesmanship am I of those that seek victory; I am also the silence of secrets; wisdom of the wise am I.
+
+V. Here the Lord's Vibhutirupa in the moon, &c., has been stated as giving them their distinctive excellence; for, the stars, &c., with which they are compared are of a different class. The Strength of the strong, etc.: In these cases the Vibhutirupa spoken of is one that exalts a characteristic in those that have several qualities or characteristics. Of the Rudras I am Sankara, &c. In such instances the Vibhutirupa confers excellence on one of the class. In the case of Vasava, Usana Dhananjaya, Yagna, Vajra, Samaveda, the Vibhutirupa causes them to partially excel the other individuals of their class and so on. (33, 38.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ दण्ड इति ॥ दमयतां दमयितॄणाम्, दण्डं कुर्वतां दण्डोऽस्मि । येनासंयता अपि संयता भवन्ति स दण्डो मद्विभूतिः । जिगीषतां जेतुमिच्छताम्, नीतिरस्मि सामाद्युपायभूतसारधर्मप्रदोऽस्मि । गुह्यानां गोपनीयानां मध्ये मौनं मौनलक्षण-सारधर्मोऽस्मि । ज्ञानवतां ज्ञानलक्षणसारधर्मोऽहम् ॥ ३८ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+दमयताम् अदान्तानूत्पथान्यपि प्रवर्तयतामुत्पथप्रवृत्तौ हेतुः दण्डः अहम्। जिगीषतां जेतुमिच्छताम्। नीतिः न्यायोऽहम्। गुह्यानां गोप्यानां गोपनहेतुः मौनम् अहम्। न हि तूष्णीं स्थितस्याशयो ज्ञायते। गोप्यानां मध्ये श्रवणमनननिदिध्यासनपूर्वकमात्मनो निदिध्यासनरूपं मौनं चाहम्। ज्ञानवतां श्रवणमनननिदिध्यासनपरिपाकप्रभवं सर्वेश्वरस्य मम साक्षात्काररूपमविद्यानिवर्तकम् अहम्।
 </details>
 </details>
 
@@ -423,15 +474,12 @@ I am the punishment of the rulers; statesmanship am I of those that seek victory
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.38॥ दण्ड इति। कालीयेन्द्रादिषु कृतो दण्डो भगवद्रूप उक्तः।
-स्पष्टमन्यत्।
+॥10.38॥ दण्ड इति। कालीयेन्द्रादिषु कृतो दण्डो भगवद्रूप उक्तः। स्पष्टमन्यत्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.38॥ दण्ड इति। दमयतां दमकारिणां मध्ये दण्डोऽस्मि; सर्वदोषहरत्वेनेति
-भावः। जिगीषतां जेतुमिच्छतां नीतिरस्मि। गुह्यानां गोप्यानां मध्ये
-मौनमवचनमस्मि। ज्ञानवतां ज्ञानिनां मध्ये ज्ञानमहमस्मि।
+॥10.38॥ दण्ड इति। दमयतां दमकारिणां मध्ये दण्डोऽस्मि; सर्वदोषहरत्वेनेति भावः। जिगीषतां जेतुमिच्छतां नीतिरस्मि। गुह्यानां गोप्यानां मध्ये मौनमवचनमस्मि। ज्ञानवतां ज्ञानिनां मध्ये ज्ञानमहमस्मि।
 </details>
 </details>
 
@@ -441,11 +489,44 @@ I am the punishment of the rulers; statesmanship am I of those that seek victory
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.38॥ **दण्ड इति।** दमयतां दमनकर्तॄणां संबन्धी दण्डोऽस्मि येनासंयता
-अपि संयता भवन्ति स दण्डो मद्विभूतिः। जेतुमिच्छतां संबन्धिनी
-सामाद्युपायरूपा नीतिरस्मि। गुह्यानां गोप्यानां गोपनहेतुर्मौनमवचनमहमस्मि;
-नहि तूष्णींस्थितस्याभिप्रायो ज्ञायते। ज्ञानवतां तत्त्वज्ञानिनां
-यज्ज्ञानं तदहम्।
+॥10.38॥ **दण्ड इति।** दमयतां दमनकर्तॄणां संबन्धी दण्डोऽस्मि येनासंयता अपि संयता भवन्ति स दण्डो मद्विभूतिः। जेतुमिच्छतां संबन्धिनी सामाद्युपायरूपा नीतिरस्मि। गुह्यानां गोप्यानां गोपनहेतुर्मौनमवचनमहमस्मि; नहि तूष्णींस्थितस्याभिप्रायो ज्ञायते। ज्ञानवतां तत्त्वज्ञानिनां यज्ज्ञानं तदहम्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+दमन-कर्तॄणां सम्बन्धी दण्डो ऽहम् ॥३८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+दमयतां दण्ड-कर्तॄणां सम्बन्धी दण्डो ऽहम् । येनोत्पथगाः सत्-पथे चरन्ति स दण्डो मद्-विभूतिर् इत्य् अर्थः । जिगीषतां जेतुम् इच्छतां सम्बन्धिनी नीतिर् न्यायो ऽहम् । गुह्यानां श्रवणादिभ्यां तस्य श्रैष्ठ्यात् । ज्ञानवतां परावरत्-तत्त्व-विदां सम्बन्धी तत्-तद्-विषयक-ज्ञानम् अहम् ॥३८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+दण्ड इति। दमयतां उत्पथवर्तिनो जनान् पथि प्रवर्तनार्थं दण्डं कुर्वतां निग्रहहेतुर्दण्डोऽहमस्मि । जिगीषतां जेतुमिच्छतां जयोपायो नीतिरहमस्मि । गुह्यानां गोप्य़ानां गोपनहेतुर्मौनं वाचो यमोऽहमस्मि । ज्ञानवतां तत्त्वज्ञानिनां यज्ज्ञानं तदहम् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+दमयतां दमनं कुर्वतां तत्साधनभूतो दण्डः अहमेवास्मि । जिगीषतां जेतुमिच्छतामनुसरणीया नीतिर्न्यायः अहमेव । गुह्यानां गोप्यानां योगिनामादर्शभूतं मौनमप्यहमेव । ज्ञानवतां ज्ञानं च अहमेव ॥  
+३८ ॥
+</details>
 
 </details>
 
@@ -461,7 +542,7 @@ I am the punishment of the rulers; statesmanship am I of those that seek victory
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.38 Of the punishers I am the rod; I am the righteous policy of those who desire to coner. And of things secret, I am verily silence; I am knowledge of the men of knowledge৷৷
+10.38 Of the punishers I am the rod; I am the righteous policy of those who desire to coner. And of things secret, I am verily silence; I am knowledge of the men of knowledge.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -476,26 +557,48 @@ I am the punishment of the rulers; statesmanship am I of those that seek victory
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-10.38 Of those who punish, I am the sceptre; among those who seek victory, I am statesmanship; and also among secrets, I am silence;
-knowledge among knowers I am.
+10.38 Of those who punish, I am the sceptre; among those who seek victory, I am statesmanship; and also among secrets, I am silence; knowledge among knowers I am.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.38 दण्डः the sceptre; दमयताम् among punishers; अस्मि (I) am; नीतिः
-statesmanship; अस्मि (I) am; जिगीषताम् among thoese who seek victory;
-मौनम् silence; च and; एव also; अस्मि (I) am; गुह्यानाम् among secrets;
-ज्ञानम् the knowledge; ज्ञानवताम् among the knowers; अहम् I.Commentary Niti Diplomacy; polity.Maunam The silence produced by constant meditation on Brahman or the Self.Jnanam Knowledge of the Self.
+10.38 दण्डः the sceptre; दमयताम् among punishers; अस्मि (I) am; नीतिः statesmanship; अस्मि (I) am; जिगीषताम् among thoese who seek victory; मौनम् silence; च and; एव also; अस्मि (I) am; गुह्यानाम् among secrets; ज्ञानम् the knowledge; ज्ञानवताम् among the knowers; अहम् I.Commentary Niti Diplomacy; polity.Maunam The silence produced by constant meditation on Brahman or the Self.Jnanam Knowledge of the Self.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of punishers I am the rod, of those desirous of victory I am policy, of secrets also I am silence, I am the knowledge of the wise.
+
+Of punishers etc. Of punishers, regarding those that chastise, I am the rod; that rod; by which the unruly become controlled is My glory. Of those desirous of victory I am policy consisting of reconciliation[^sr1], etc. Of secrets, with regard to mysteries, I am silence or absence of speech, which keeps a secret. Verily the intention of one who keeps silent is not known. I am the knowledge of the wise, that belongs to men of realization.
+
+[^sr1]: Reconciliation, bribery, dissension and punishment are four methods adopted by kings against enemies.
 </details>
 
 <details><summary>Telang</summary>
 
 I am the rod of those that restrain, and the policy of those that desire victory. I am silence respecting secrets. I am the knowledge of those that have knowledge And, O Arguna!
+</details>
+
+<details><summary>Ganguli</summary>
+
+I am the Rod of those that chastise, I am the Policy of those that seek victory. I am silence among those that are secret. I am the Knowledge of those that are possessed of Knowledge. That which is the Seed of all things, I am that, O Arjuna. There is nothing mobile or immobile, which can exist without me. There is no end, O chastiser of foes, of my divine perfections.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of punishers I am the sceptre; of those who seek to conquer, I am statesmanship; and also of things secret I am silence, and the knowledge of knowers am I.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of rulers I am the sceptre; of those that seek victory I am statesmanship; and of secrets I am also silence ; the knowledge of knowers am I. (38)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of rulers I am the sceptre; of those that seek victory I am statesmanship; and of secrets I am also silence; the knowledge of knowers am I. (38)
+
+**दंडः** the sceptre; **दमयतां** of rulers; **अस्मि** (I) am; **नीतिः** policy; **अस्मि** (I) am; **जिगीषतां** of the victory-seekers; **मौनं** silence; **च** and; **एव** even; **अस्मि** (I) am; **गुह्यानां** of secrets; **ज्ञानं** the knowledge; **ज्ञानवतां** of knowers; **अहं** I.
 </details>
 </details>
 
@@ -506,74 +609,32 @@ I am the rod of those that restrain, and the policy of those that desire victory
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.38।। दमन करनेवालोंमें दण्डनीति और विजय चाहनेवालोंमें नीति मैं हूँ।
-गोपनीय भावोंमें मौन और ज्ञानवानोंमें ज्ञान मैं हूँ।
+॥10.38॥ दमन करनेवालोंमें दण्डनीति और विजय चाहनेवालोंमें नीति मैं हूँ। गोपनीय भावोंमें मौन और ज्ञानवानोंमें ज्ञान मैं हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.38।।***व्याख्या--*'दण्डो दमयतामस्मि'--**दुष्टोंको दुष्टतासे बचाकर
-सन्मार्गपर लानेके लिये दण्डनीति मुख्य है। इसलिये भगवान्ने इसको अपनी
-विभूति बताया है।
+॥10.38॥***व्याख्या--*'दण्डो दमयतामस्मि'--**दुष्टोंको दुष्टतासे बचाकर सन्मार्गपर लानेके लिये दण्डनीति मुख्य है। इसलिये भगवान्ने इसको अपनी विभूति बताया है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.38।। मैं दमन करने वालों का दण्ड हूँ शासक राजा और शासित प्रजा इन
-दोनों को ही अपने राज्य के विभिन्न जन समुदायों के रहनसहन के स्तर को ऊंचा
-उठाने के लिए साथसाथ परिश्रम करना होता है। शासक को यह देखना चाहिए कि वह
-विधिनियमों को लागू करके उनके द्वारा शासन करे। इस प्रकार के शासन के कार्य
-में उन असामाजिक तत्त्वों को दण्डित करना भी आवश्यक होता हैं; जो अपने
-स्वार्थ के वश में समाज के विद्यमान नियमों की अवहेलना करते हैं। सामान्य
-प्रजा शासन के प्रति आदर और निष्ठा होने के कारण शासकों के नियमों और दण्ड
-के अधीन द्मरहती है। परन्तु प्रश्न यह है कि वह कौन है; जो दुराचारियों को
-दण्डित करने का अधिकार राजा अथवा राष्ट्रपति को प्रदान करता है आधुनिक शासन
-प्रणालियों में व्यक्तियों को अपने हाथों में कानून लेने का कोई अधिकार
-नहीं है। राजा राजदण्ड को धारण करता है; जो उसकी सत्ता और दमन के अधिकार का
-चिह्न है। प्रजातान्त्रीय शासन प्रणाली में राष्ट्रपति या प्रधानमन्त्री को
-यह अधिकार जनता का बहुमत प्राप्त होने से मिलता है। मार्ग में खड़े हुए
-आरक्षी (पुलिसमेन) का गणवेश अपराधियों को गिरफ्तार करने के उसके अधिकार का
-सूचक होता है। राजदण्ड से रहित राजा; जनमत के बिना राष्ट्रपति और एक
-निलम्बित आरक्षी अपने पूर्व के अधिकारों से वंचित हो जाते हैं। अत यहाँ
-भगवान् कहते हैं कि मैं दमन करने वालों का दण्ड हूँ। समाज अनुमति सूचक
-चिह्न के बिना किसी भी एक व्यक्ति का समाज पर कोई अधिकार नहीं होता।
-क्योंकि; आखिर; राजा या राष्ट्रपति; पुलिस य्ाा न्यायाधीश ये सभी वस्तुत
-समाज के ही सदस्य होते हैं; परन्तु वे समाज के संरक्षक के रूप में जो कार्य
-करते हैं; वह विशेष अधिकार उन्हें अपने पद के कारण प्राप्त होता है। मैं
-विजयेच्छुओं की नीति हूँ यहाँ नीति शब्द का अर्थ राजनीति से है । इतिहास के
-ग्रन्थों में यह तथ्य बारम्बार दोहराया गया है कि केवल शारीरिक शक्ति से
-शत्रु पर प्राप्त की गई विजय वास्तविक विजय कदापि नहीं होती। वस्तुत किसी
-भी राष्ट्र; समाज; समुदाय या व्यक्ति को केवल इसलिए विजयी नहीं मानना चाहिए
-कि उसने अपनी सैनिक तथा शारीरिक शक्ति से शत्रुओं को परास्त कर दिया है।
-वास्तविक व पूर्ण विजय वही है जिसमें विजेता पक्ष बुद्धिमत्तापूर्वक लागू
-की गई शासन की नीतियों के द्वारा पराजित पक्ष को अपनी संस्कृति एवं
-विचारधारा में परिवर्तित कर देता है। यदि विजेता; पराजित लोगों का
-सांस्कृतिक परिवर्तन कराने में अथवा स्वयं उनकी संस्कृति को ग्रहण करने में
-समर्थ नहीं है; तो उसकी विजय कदापि पूर्ण नहीं कही जा सकती। इतिहास के
-प्रत्येक विद्यार्थी के लिए यह एक खुला रहस्य है। सैनिक विजय के पश्चात्
-कुशल राजनीति के द्वारा ही पराजित पक्ष का वास्तविक धर्मान्तरण हो सकता है;
-और केवल तभी पराजित पक्ष पूर्णत विजेता के वश में हुआ कहा जा सकता है। अत
-यहाँ कहा गया है कि; विजयेच्छुओं की नीति मैं हूँ। मैं गोपनीय में मौन हूँ
-किसी तथ्य की गोपनीयता बनाये रखने का एकमात्र उपाय है मौन। किसी तथ्य के
-विषय में खुली चर्चा करने पर उसकी गोपनीयता ही समाप्त हो जाती है। इस
-प्रकार; किसी रहस्य का सारतत्त्व ही मौन है। यह भी ध्यान देने योग्य बात है
-कि अध्यात्मशास्त्र में आत्मज्ञान का वर्णन भी गुह्यतम अथवा राजगुह्य के
-रूप में किया गया है; क्योंकि सामान्यत यह ज्ञात नहीं है। इस महान् सत्य की
-अनुभूति की निरन्तरता बनाये रखने का उपाय भी आन्तरिक मौन ही है। सब गुह्यों
-में; भगवान् गहन गम्भीर और अखण्ड मौन हैंज्ञानवान का ज्ञान मैं हूँ
-बुद्धिमानों में बुद्धिमत्ता ही स्वयं बुद्धिमान् नहीं हैं; किन्तु वह उससे
-भिन्न भी नहीं है। आत्मा यह देह नहीं; परन्तु हम यह भी नहीं कह सकते हैं कि
-देह सर्वव्यापी आत्मा से कोई भिन्न वस्तु है। जड़ उपाधियां और उसके अनुभव
-ये सब विभूति की आभा हैं; जो आत्मा के आसपास आलोकवलय में चमकती रहती हैं।
-ज्ञाता का ज्ञान या बुद्धिमान् की बुद्धिमत्ता परमात्मा की विभूति की
-अभिव्यक्ति है; जो उन पुरुषों के संस्कारों का परिणाम है। अब तक विवेचन किये
-गये विषय का अत्यन्त सुन्दर उपसंहार करते हुए भगवान् कहते हैं
+॥10.38॥ मैं दमन करने वालों का दण्ड हूँ शासक राजा और शासित प्रजा इन दोनों को ही अपने राज्य के विभिन्न जन समुदायों के रहनसहन के स्तर को ऊंचा उठाने के लिए साथसाथ परिश्रम करना होता है। शासक को यह देखना चाहिए कि वह विधिनियमों को लागू करके उनके द्वारा शासन करे। इस प्रकार के शासन के कार्य में उन असामाजिक तत्त्वों को दण्डित करना भी आवश्यक होता हैं; जो अपने स्वार्थ के वश में समाज के विद्यमान नियमों की अवहेलना करते हैं। सामान्य प्रजा शासन के प्रति आदर और निष्ठा होने के कारण शासकों के नियमों और दण्ड के अधीन द्मरहती है। परन्तु प्रश्न यह है कि वह कौन है; जो दुराचारियों को दण्डित करने का अधिकार राजा अथवा राष्ट्रपति को प्रदान करता है आधुनिक शासन प्रणालियों में व्यक्तियों को अपने हाथों में कानून लेने का कोई अधिकार नहीं है। राजा राजदण्ड को धारण करता है; जो उसकी सत्ता और दमन के अधिकार का चिह्न है। प्रजातान्त्रीय शासन प्रणाली में राष्ट्रपति या प्रधानमन्त्री को यह अधिकार जनता का बहुमत प्राप्त होने से मिलता है। मार्ग में खड़े हुए आरक्षी (पुलिसमेन) का गणवेश अपराधियों को गिरफ्तार करने के उसके अधिकार का सूचक होता है। राजदण्ड से रहित राजा; जनमत के बिना राष्ट्रपति और एक निलम्बित आरक्षी अपने पूर्व के अधिकारों से वंचित हो जाते हैं। अत यहाँ भगवान् कहते हैं कि मैं दमन करने वालों का दण्ड हूँ। समाज अनुमति सूचक चिह्न के बिना किसी भी एक व्यक्ति का समाज पर कोई अधिकार नहीं होता। क्योंकि; आखिर; राजा या राष्ट्रपति; पुलिस य्ाा न्यायाधीश ये सभी वस्तुत समाज के ही सदस्य होते हैं; परन्तु वे समाज के संरक्षक के रूप में जो कार्य करते हैं; वह विशेष अधिकार उन्हें अपने पद के कारण प्राप्त होता है। मैं विजयेच्छुओं की नीति हूँ यहाँ नीति शब्द का अर्थ राजनीति से है । इतिहास के ग्रन्थों में यह तथ्य बारम्बार दोहराया गया है कि केवल शारीरिक शक्ति से शत्रु पर प्राप्त की गई विजय वास्तविक विजय कदापि नहीं होती। वस्तुत किसी भी राष्ट्र; समाज; समुदाय या व्यक्ति को केवल इसलिए विजयी नहीं मानना चाहिए कि उसने अपनी सैनिक तथा शारीरिक शक्ति से शत्रुओं को परास्त कर दिया है। वास्तविक व पूर्ण विजय वही है जिसमें विजेता पक्ष बुद्धिमत्तापूर्वक लागू की गई शासन की नीतियों के द्वारा पराजित पक्ष को अपनी संस्कृति एवं विचारधारा में परिवर्तित कर देता है। यदि विजेता; पराजित लोगों का सांस्कृतिक परिवर्तन कराने में अथवा स्वयं उनकी संस्कृति को ग्रहण करने में समर्थ नहीं है; तो उसकी विजय कदापि पूर्ण नहीं कही जा सकती। इतिहास के प्रत्येक विद्यार्थी के लिए यह एक खुला रहस्य है। सैनिक विजय के पश्चात् कुशल राजनीति के द्वारा ही पराजित पक्ष का वास्तविक धर्मान्तरण हो सकता है; और केवल तभी पराजित पक्ष पूर्णत विजेता के वश में हुआ कहा जा सकता है। अत यहाँ कहा गया है कि; विजयेच्छुओं की नीति मैं हूँ। मैं गोपनीय में मौन हूँ किसी तथ्य की गोपनीयता बनाये रखने का एकमात्र उपाय है मौन। किसी तथ्य के विषय में खुली चर्चा करने पर उसकी गोपनीयता ही समाप्त हो जाती है। इस प्रकार; किसी रहस्य का सारतत्त्व ही मौन है। यह भी ध्यान देने योग्य बात है कि अध्यात्मशास्त्र में आत्मज्ञान का वर्णन भी गुह्यतम अथवा राजगुह्य के रूप में किया गया है; क्योंकि सामान्यत यह ज्ञात नहीं है। इस महान् सत्य की अनुभूति की निरन्तरता बनाये रखने का उपाय भी आन्तरिक मौन ही है। सब गुह्यों में; भगवान् गहन गम्भीर और अखण्ड मौन हैंज्ञानवान का ज्ञान मैं हूँ बुद्धिमानों में बुद्धिमत्ता ही स्वयं बुद्धिमान् नहीं हैं; किन्तु वह उससे भिन्न भी नहीं है। आत्मा यह देह नहीं; परन्तु हम यह भी नहीं कह सकते हैं कि देह सर्वव्यापी आत्मा से कोई भिन्न वस्तु है। जड़ उपाधियां और उसके अनुभव ये सब विभूति की आभा हैं; जो आत्मा के आसपास आलोकवलय में चमकती रहती हैं। ज्ञाता का ज्ञान या बुद्धिमान् की बुद्धिमत्ता परमात्मा की विभूति की अभिव्यक्ति है; जो उन पुरुषों के संस्कारों का परिणाम है। अब तक विवेचन किये गये विषय का अत्यन्त सुन्दर उपसंहार करते हुए भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.38।। मैं दमन करने वालों का दण्ड हूँ और विजयेच्छुओं की नीति हूँ; मैं
-गुह्यों में मौन हूँ और ज्ञानवानों का ज्ञान हूँ।।
+॥10.38॥ मैं दमन करने वालों का दण्ड हूँ और विजयेच्छुओं की नीति हूँ; मैं गुह्यों में मौन हूँ और ज्ञानवानों का ज्ञान हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+मैं दमन करनेवालोंका दण्ड[८] अर्थात् दमन करनेकी शक्ति हूँ, जीतनेकी इच्छावालोंकी नीति[१] हूँ, गुप्त रखनेयोग्य भावोंका रक्षक मौन[२] हूँ और ज्ञानवानोंका तत्त्वज्ञान मैं ही हूँ॥३८॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.38॥ दमन (लागू) करने वालों में दण्ड नीति मैं हूँ और विजय की इच्छा रखने वालों में न्याय (नीति) मैं हूँ । गोपनीय बातों में मौनता मैं हूँ और ज्ञानियों का ज्ञान मैं हूँ ।
 </details>
 </details>
 

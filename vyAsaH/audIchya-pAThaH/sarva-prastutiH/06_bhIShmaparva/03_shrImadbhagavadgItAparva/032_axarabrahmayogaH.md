@@ -27,66 +27,58 @@ title_full = "032 (श्रीमद्भगवद्\u200cगीताया�
 अर्जुन उवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.1" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/01_kin_tadbrahma.md">
 
-किं तद् ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम।  
-अधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते ॥ १ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.1 …{Loading}…</h2></summary>
+
++++(अर्जुन उवाच)+++
+
+**किं** तद् **ब्रह्म** किम् **अध्यात्मं**  
+किं **कर्म** पुरुषोत्तम।  
+**अधिभूतं** च किं प्रोक्तम्  
+**अधिदैवं** किमुच्यते॥8.1॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/01_kin_tadbrahma/)
 
-"Arjuna said, 'What is that Brahman, what is Adhyatma, what is action, O best of male beings? What also has been said to be Adhibhuta, and what is called Adhidaiva?
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/01_kin_tadbrahma.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/01_kin_tadbrahma.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/01_kin_tadbrahma.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/01_kin_tadbrahma.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.2" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/02_adhiyajnaH_katham.md">
 
-किं तद् ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम।  
-अधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते ॥ १ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.2 …{Loading}…</h2></summary>
+
+**अधियज्ञः कथं**, **कोऽत्र**  
+देहेऽस्मिन् मधुसूदन।  
+प्रयाण-काले च **कथं**  
+**ज्ञेयोऽसि** नियतात्मभिः॥8.2॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_अर्जुनने कहा—_ हे पुरुषोत्तम! वह ब्रह्म क्या है? अध्यात्म क्या है? कर्म क्या है? अधिभूत नामसे क्या कहा गया है और अधिदैव किसको कहते हैं?॥१॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-पूर्वस्मिन्नध्याये मायोपहितं ब्रह्म जगत्कारणमुक्तम् ॥१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अधियज्ञः कथं कोऽत्र देहेऽस्मिन् मधुसूदन।  
-प्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः ॥ २ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/02_adhiyajnaH_katham/)
 
-Who is here Adhiyajna, and how, in this body, O slayer of Madhu? And how at the time of departure art thou to be known by those that have restrained their self'?--
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/02_adhiyajnaH_katham.md"></div>
 
-"The Holy One said, 'Brahman is the Supreme and indestructible.
-</details>
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/02_adhiyajnaH_katham.md"></div>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/02_adhiyajnaH_katham.md"></div>
 
-अधियज्ञः कथं कोऽत्र देहेऽस्मिन् मधुसूदन।  
-प्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः ॥ २ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे मधुसूदन! यहाँ अधियज्ञ कौन है? और वह इस शरीरमें कैसे है? तथा युक्तचित्तवाले पुरुषोंद्वारा अन्त समयमें आप किस प्रकार जाननेमें आते हैं?॥२॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अधियज्ञः कथं कोऽत्र। क इति स्वरूपप्रश्नः। कथं ज्ञेय इति पदापकर्षेण तत्तदुपासनाप्रकारप्रश्नश्चेति द्वयं मिलित्वा एक एव प्रश्नः। शेषं स्पष्टम् ॥२॥
-</details>
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/02_adhiyajnaH_katham.md"></div>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -94,953 +86,685 @@ Who is here Adhiyajna, and how, in this body, O slayer of Madhu? And how at the 
 श्रीभगवानुवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.3" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/03_shrI_bhagavAnuvAc.md">
 
-अक्षरं ब्रह्म परमं स्व-भावो ऽध्यात्ममुच्यते।  
-भूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः ॥ ३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.3 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+**अक्षरं ब्रह्म** परमं,  
+**स्व-भावो ऽध्यात्मम्** उच्यते।  
++++(मनुष्यादि-)+++भूत-भावोद्भवकरो  
+**विसर्गः कर्म**-संज्ञितः॥8.3॥
+
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Adhyatma is said to be its own manifestation.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-अक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते।  
-भूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः ॥ ३ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_श्रीभगवान्‌ने कहा—_ परम अक्षर ‘ब्रह्म’ है,[२] अपना स्वरूप अर्थात् जीवात्मा ‘अध्यात्म’[१] नामसे कहा जाता है तथा भूतोंके भावको उत्पन्न करनेवाला जो त्याग है,[२] वह ‘कर्म’ नामसे कहा गया है॥३॥
-
-[१]:‘स्वो भावः स्वभावः’ इस व्युत्पत्तिके अनुसार अपने ही भावका नाम स्वभाव है। जीवरूपा भगवान्‌की चेतन परा प्रकृतिरूप आत्मतत्त्व ही जब आत्म-शब्दवाच्य शरीर, इन्द्रिय, मन-बुद्ध्यादिरूप अपरा प्रकृतिका अधिष्ठाता हो जाता है, तब उसे ‘अध्यात्म’ कहते हैं। अतएव गीताके सातवें अध्यायके उनतीसवें श्लोकमें भगवान्‌ने ‘कृत्स्न’ विशेषणके साथ जो ‘अध्यात्म’ शब्दका प्रयोग किया है, उसका अर्थ ‘चेतन जीवसमुदाय’ समझना चाहिये।
-
-[२]:अक्षरके साथ ‘परम’ विशेषण देकर भगवान् यह बतलाते हैं कि गीताके सातवें अध्यायके उनतीसवें श्लोकमें प्रयुक्त ‘ब्रह्म’ शब्द निर्गुण-निराकार सच्चिदानन्दघन परमात्माका वाचक है; वेद, ब्रह्मा और प्रकृति आदिका नहीं।
-
-[२]:‘भूत’ शब्द चराचर प्राणियोंका वाचक है। इन भूतोंके भावका उद्भव और अभ्युदय जिस त्यागसे होता है, जो सृष्टि-स्थितिका आधार है, उस ‘त्याग’ का नाम ही कर्म है। महाप्रलयमें विश्वके समस्त प्राणी अपने-अपने कर्म-संस्कारोंके साथ भगवान्‌में विलीन हो जाते हैं। फिर सृष्टिके आदिमें भगवान् जब यह संकल्प करते हैं कि ‘मैं एक ही बहुत हो जाऊँ’, तब पुनः उनकी उत्पत्ति होती है। भगवान्‌का यह ‘आदि संकल्प’ ही अचेतन प्रकृतिरूप योनिमें चेतनरूप बीचकी स्थापना करना है। यही महान् विसर्जन है और इसी विसर्जन (त्याग)-का नाम ‘विसर्ग’ है।
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_अधिभूतं क्षरो भावः_ ३_ पुरुषश्चाधिदैवतम्।_
-
-[३]:अपरा प्रकृति और उसके परिणामसे उत्पन्न जो विनाशशील तत्त्व है, जिसका प्रतिक्षण क्षय होता है, उसका नाम ‘क्षरभाव’ है। इसीको गीताके तेरहवें अध्यायमें ‘क्षेत्र’ (शरीर) के नामसे और पंद्रहवें अध्यायमें ‘क्षर’ पुरुषके नामसे कहा गया है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-क्रमेणैषां प्रश्नानामुत्तरमाह -- अक्षरमित्यादिभिस्त्रिभिः। तत्र किं तद्ब्रह्मेत्यस्योत्तरम् - अक्षरं परमं ब्रह्मेति। यत्परमक्षरं तद्ब्रह्मेति योजना। अक्षरशब्दस्य वर्णेषु रूढत्वात् “ओमित्येतदक्षरम्” इत्यादिश्रुतौ “ओमित्येकाक्षरं ब्रह्म” इति स्मृतौ च दर्शनेनात्रापि प्रणवस्याक्षरशब्देन ग्रहणे (प्रसक्ते) परममिति विशेषणं प्रणवस्य परब्रह्मत्वासम्भवात्। अतश्च “एतद्वै तदक्षरं गार्गि ब्राह्मणा अभिवदन्त्यस्थूलमनण्वह्रस्वमदीर्घम्” इति श्रुतिप्रसिद्धमखण्डैकरसं वस्तु अक्षरशब्दितं तद्ब्रह्मेति प्राञ्चः। यद्वा अक्षरशब्देन जीवः ‘कूटस्थोऽक्षर उच्यते। उत्तमः पुरुषस्त्वन्यः’ इति गीतासु “क्षरं प्रधानममृताक्षरं हरः क्षरात्मानावीशते देव एकः” इति श्रुतौ च कूटस्थपदेनामृतपदेन च विशेषितस्याक्षरपदस्य जीववाचित्वदर्शनात्। अमृतोक्षरमित्यपेक्षिते उत्वाभावश्छान्दसः। त(य)थाचाक्षरं जीवाख्यं परमं ब्रह्म। परममिति विशेषणेन सोपाधिकस्य पूर्वाध्यायोक्तस्य व्यावृत्तिः। नहि जीवस्य सोपाधिकस्य ब्रह्मभावः सम्भवति। व्यावर्तकोपाधौ मायादर्पणे जाग्रति तयोरभेदायोगात्। “किं तद्ब्रह्म” इति प्रश्ने परममिति विशेषणाभावेऽपि “ते ब्रह्म तद्विदुः कृत्स्नम्” इति प्रश्नोत्थापके सूत्रे परमत्ववाचिना कृत्स्नपदेन ब्रह्मणो विशेषितत्वादुत्तरेऽपि ब्रह्मण एव परममिति विशेषं युज्यत एव। प्रश्नेऽपि तच्छब्देन कृत्स्नत्वस्यैव ग्रहात्। ततश्च किं तत्कृत्स्नं ब्रह्मेति प्रश्ने यदक्षरं जीवाख्यं तदेवापेतोपाधिसम्बन्धं सत् कृत्स्नं ब्रह्मेति तत्त्वमसीति महावाक्यार्थः प्रतीचो ब्रह्मभावः प्रतिपादितो भवतीति ह्यद्यम्। तथा स्वोऽनागन्तुको भावः स्वरूपं स्वभावः शुद्धस्त्वम्पदार्थः सोऽध्यात्ममुच्यते। भाष्ये तु तस्यैव पर(द)स्य ब्रह्मणः प्रतिदेहं प्रत्यगात्मभावः स्वो भावः स्वभावोऽध्यात्ममुच्यते अध्यात्मशब्देनाभिधीयत इति। विसर्गो देवतोद्देशेन द्रव्यत्यागात्मको यागः स कर्मसञ्ज्ञितः। तमेव विशिनष्टि -- भूतेति। भूतानां भावः सात्विकादिः स्वभावः उद्भवश्च तयोः करणात् भूतभावोद्भवकरः। तथाहि “बुद्धिः कर्मानुसारिणी” इति कर्मानुसारित्वं भावस्य स्मर्यते। तथा उद्भवोऽपि कर्मत एव स्मर्यते। “अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते। आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः” इति ॥३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अधियज्ञोऽहमेवात्र देहे देहभृतां वर ॥ ४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/03_shrI_bhagavAnuvAc/)
 
-अधियज्ञोऽहमेवात्र देहे देहभृतां वर ॥ ४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/03_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/03_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/03_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/03_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.4" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/04_adhibhUta~N_xaro.md">
 
-उत्पत्ति-विनाशधर्मवाले सब पदार्थ अधिभूत हैं, हिरण्यमय पुरुष अधिदेव[४] है और हे देहधारियोंमें श्रेष्ठ अर्जुन! इस शरीरमें मैं वासुदेव ही अन्तर्यामीरूपसे अधियज्ञ हूँ[५]॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.4 …{Loading}…</h2></summary>
 
-[४]:‘पुरुष’ शब्द यहाँ ‘प्रथम पुरुष’ का वाचक है; इसीको सूत्रात्मा, हिरण्यगर्भ, प्रजापति या ब्रह्मा कहते हैं। जड-चेतनात्मक सम्पूर्ण विश्वका यही प्राणपुरुष है, समस्त देवता इसीके अंग हैं, यही सबका अधिष्ठाता, अधिपति और उत्पादक है; इसीसे इसका नाम ‘अधिदैव’ है।
+**अधि-भूतं** क्षरो भावः +++(सूक्ष्मशरीरम् इन्द्रियादियुक्तं)+++,  
++++(सर्व-व्यापि-चेतः)+++ पुरुषश् **चाधिदैवतम्**।  
+**अधियज्ञो** ऽहम् +++(वासुदेव)+++ एवात्र  
+देहे +++(शरीर-भरण-यज्ञे ऽपि)+++ देह-भृतां वर॥8.4॥
 
-[५]:अर्जुनने दो बातें पूछी थीं—‘अधियज्ञ’ कौन है? और वह इस शरीरमें कैसे है? दोनों प्रश्नोंका भगवान्‌ने एक ही साथ उत्तर दे दिया है। भगवान् ही सब यज्ञोंके भोक्ता और प्रभु हैं (गीता ५।२९; ९।२४) और समस्त फलोंका विधान वे ही करते हैं (गीता ७।२२) तथा वे ही अन्तर्यामीरूपसे सबके अंदर व्यापक हैं; इसलिये वे कहते हैं कि ‘इस शरीरमें अन्तर्यामीरूपसे अधियज्ञ मैं स्वयं ही हूँ।’
 </details>
 
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अधिभूतं क्षरो भावः पुरुषश्चाधिदैवतम्।  
-अधियज्ञोऽहमेवात्र देहे देहभृतां वर ॥४॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-क्षरो भावो जनिमद्वस्तु कर्मफलभूतं तत्साधनभूतं च तदधिभूतमित्युच्यते। अधिदैवतं पुरुषः सर्वासु पूर्षु वसतीति सर्वकरणानुग्राहकः सकलदेवतात्मा हिरण्यगर्भः। अधियज्ञो यज्ञाभिमानी विष्णुरन्तर्यामी सोऽहमेव देह्यस्मि। अत्रास्मिन्देहे देहभृतां वर ॥४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अन्तकाले च मामेव स्मरन् मुक्त्वा कलेवरम्।  
-यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ॥ ५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/04_adhibhUta~N_xaro/)
 
-The offering (to any godhead in a sacrifice) which causeth the production and development of all--this is called action.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/04_adhibhUta~N_xaro.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/04_adhibhUta~N_xaro.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/04_adhibhUta~N_xaro.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/04_adhibhUta~N_xaro.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.5" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/05_antakAle_cha.md">
 
-अन्तकाले च मामेव स्मरन् मुक्त्वा कलेवरम्।  
-यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ॥ ५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.5 …{Loading}…</h2></summary>
+
+**अन्तकाले** च माम् एव  
+**स्मरन्** मुक्त्वा कलेवरम्।  
+यः प्रयाति स **मद्-भावं**  
+**याति**, नास्त्य् अत्र संशयः॥8.5॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो पुरुष अन्तकालमें भी मुझको ही स्मरण करता हुआ शरीरको त्यागकर जाता है, वह मेरे साक्षात् स्वरूपको प्राप्त होता है[६]—इसमें कुछ भी संशय नहीं है[७]॥५॥  
-सम्बन्ध—यहाँ यह बात कही गयी कि भगवान्‌का स्मरण करते हुए मरनेवाला भगवान्‌को ही प्राप्त होता है। इसपर यह जिज्ञासा होती है कि केवल भगवान्‌के स्मरणके सम्बन्धमें ही यह विशेष नियम है या सभीके सम्बन्धमें है; इसपर कहते हैं—
-
-[६]:यहाँ अन्तकालका विशेष महत्त्व प्रकट किया गया है, अतः भगवान्‌के कहनेका यहाँ यह भाव है कि जो सदा-सर्वदा मेरा अनन्यचिन्तन करते हैं उनकी तो बात ही क्या है, जो इस मनुष्य-जन्मके अन्तिम क्षणतक भी मेरा चिन्तन करते हुए शरीर त्यागकर जाते हैं, उनको भी मेरी प्राप्ति हो जाती है।
-
-[७]:अन्तकालमें भगवान्‌का स्मरण करनेवाला मनुष्य किसी भी देश और किसी भी कालमें क्यों न मरे एवं पहलेके उसके आचरण चाहे जैसे भी क्यों न रहे हों, उसे भगवान्‌की प्राप्ति निःसंदेह हो जाती है। इसमें जरा भी शंका नहीं है।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अन्तकाले च मामेव स्मरन्मुक्त्वा कलेबरम्।  
-यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ॥५॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अत्र षट्प्रश्नोत्तरेषु प्रथमे जीवस्य ब्रह्मभाव उक्तः। तं जानतां प्रयाणमेव नास्ति। “न तस्य प्राणा उत्क्रामन्त्यत्रैव समवलीयन्ते ब्रह्मैव सन्ब्रह्माप्येति” इति श्रुतेः। द्वितीये शुद्धस्त्वम्पदार्थ उक्तस्तज्ज्ञानस्यापि वस्तुतत्त्वविषयत्वान्न तत्र भावनापेक्षास्तीति न भावनाफलभूतकाले तत्प्रत्ययोऽपेक्ष्यते। तृतीयचतुर्थयोस्तु कर्मतत्साधनभूतं च जन्यं वस्तूक्तम्। तत्रापि न भावनापेक्षास्ति। अन्तकाले प्रबलेनैव कर्मणा चित्तस्यावरोधात्तत्साधनफलभूतस्यैव स्मरणावश्यम्भावेन तत्र भावनाया वैयर्थ्यात् परिशेषादन्त्ययोरेव कार्यकारणब्रह्मणोः सोपाधिकनिरुपाधिकयोरन्यतरस्य भावना सुदृढा चेदन्तकाले तत्प्रत्ययोऽवश्यम्भावीति तयोरन्यतरं रूपं परमात्मानं स्मरन् यः कलेवरं मुक्त्वार्चिरादिमार्गेण प्रयाति स ब्रह्मलोकप्राप्तिद्वारा क्रमेण मद्भावं मोक्षं यातीत्याह -- अन्तकाले चेति। स्पष्टा योजना। नास्त्यत्र संशय इति। सोपाधिकब्रह्मोपास्तिं प्रकृत्य “शतं चैका च हृदयस्य नाड्यस्तासां मूर्धानमभिनिःसृतैका। तयोर्ध्वमायन्नमृतत्वमेति विष्वगन्या उत्क्रमणे भवन्ति” इति तदुपासकस्य गतिपूर्वकस्यामृतत्वस्य श्रवणात्। यस्तु शुद्धत्वम्पदार्थरूपमध्यात्मवस्तुमात्रं वेद असौ ब्रह्मात्मैक्यज्ञानाभावात् “न तस्य प्राणा उत्क्रामन्ति” इत्येतद्वाक्यविषयो न भवति किन्तु शतं चैकाचेत्येतस्यैव,विषयः। ननु तस्यानुपासकत्वात्कथमेतदिति चेन्न। ‘न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति’ इति न्यायेन तस्योभयभ्रष्टत्वासम्भवात्। कठवल्लीषु निष्कलप्रत्यगात्मविदं केवलयोगिनं प्रकृत्य शतं चैकाचेत्याम्नानाच्च। “वेदान्तविज्ञानसुनिश्चितार्थाः सन्न्यासयोगाद्यतयः शुद्धसत्वाः। ते ब्रह्मलोके तु परान्तकाले परामृतात्परिमुच्यन्ति सर्वे” इति श्रुतेर्निश्चितार्थानां शोधितत्वम्पदार्थानामेव क्रममुक्तिरवगम्यते। नचात्र सुनिश्चितार्था इत्यनेन ब्रह्मात्मैक्यनिश्चयवन्तो ग्रहीतुं शक्याः। तेषां गत्यभावस्य प्रोक्तत्वात्। नाप्युपासकाः, असम्भवात्। उपासना हि नाम अतस्मिंस्तद्बुद्धिः। यथा शालग्रामे विष्णुबुद्धिरेवं सूत्रविराडन्तर्यामिष्वात्मबुद्धिरिति न तद्वन्तः सुनिश्चितार्था इति वक्तुं शक्यम्। तस्मादध्यात्मविदां ब्रह्मात्मैक्यानवगमादनुपासकत्वेनान्त्यप्रत्ययाभावेऽप्यर्चिरादिगतिप्राप्तिरस्तीति सर्वमनवद्यम् ॥५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यं यं वापि स्मरन् भावं त्यजत्यन्ते कलेवरम्।  
-तं तमेवैति कौन्तेय सदा तद्भावभावितः ॥ ६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/05_antakAle_cha/)
 
-यं यं वापि स्मरन् भावं त्यजत्यन्ते कलेवरम्।  
-तं तमेवैति कौन्तेय सदा तद्भावभावितः ॥ ६ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/05_antakAle_cha.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/05_antakAle_cha.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/05_antakAle_cha.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/05_antakAle_cha.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.6" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/06_yaM_yam.md">
 
-हे कुन्तीपुत्र अर्जुन! यह मनुष्य अन्तकालमें जिस-जिस भी भावको[८] स्मरण करता हुआ शरीरका त्याग करता है, उस-उसको ही प्राप्त होता है; क्योंकि वह सदा उसी भावसे भावित रहा है[९]॥६॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.6 …{Loading}…</h2></summary>
 
-[८]:ईश्वर, देवता, मनुष्य, पशु, पक्षी, कीट, पतंग, वृक्ष, मकान, जमीन आदि जितने भी चेतन और जड पदार्थ हैं, उन सबका नाम ‘भाव’ है। अन्तकालमें किसी भी पदार्थका चिन्तन करना, उस भावका स्मरण करना है।
+यं **यं** वापि **स्मरन्** भावं  
+त्यजत्य् अन्ते कलेवरम्।  
+तं **तम् एवैति** कौन्तेय  
+सदा तद्-भाव-भावितः॥8.6॥
 
-[९]:अन्तकालमें प्रायः उसी भावका स्मरण होता है जिस भावसे चित्त सदा भावित होता है। पूर्वसंस्कार, संग, वातावरण, आसक्ति, कामना, भय और अध्ययन आदिके प्रभावसे मनुष्य जिस भावका बार-बार चिन्तन करता है, वह उसीसे भावित हो जाता है तथा मरनेके बाद सूक्ष्मरूपसे अन्तःकरणमें अंकित हुए उस भावसे भावित होता-होता समयपर उस भावको पूर्णतया प्राप्त हो जाता है। किसी मनुष्यका छायाचित्र (फोटो) लेते समय जिस क्षण फोटो (चित्र) खींचा जाता है, उस क्षणमें वह मनुष्य जिस प्रकारसे स्थित होता है, उसका वैसा ही चित्र उतर जाता है; उसी प्रकार अन्तकालमें मनुष्य जैसा चिन्तन करता है, वैसे ही रूपका फोटो उसके अन्तःकरणमें अंकित हो जाता है। उसके बाद फोटोकी भाँति अन्य सहकारी पदार्थोंकी सहायता पाकर उस भावसे भावित होता हुआ वह समयपर स्थूलरूपको प्राप्त हो जाता है।
-
-यहाँ अन्तःकरण ही कैमरेका प्लेट है, उसमें होनेवाला स्मरण ही प्रतिबिम्ब है और अन्य सूक्ष्म शरीरकी प्राप्ति ही चित्र खिंचना है; अतएव जैसे चित्र लेनेवाला सबको सावधान करता है और उसकी बात न मानकर इधर-उधर हिलने-डुलनेसे चित्र बिगड़ जाता है, वैसे ही सम्पूर्ण प्राणियोंका चित्र उतारनेवाले भगवान् मनुष्यको सावधान करते हैं कि ‘तुम्हारा फोटो उतरनेका समय अत्यन्त समीप है, पता नहीं वह अन्तिम क्षण कब आ जाय; इसलिये तुम सावधान हो जाओ, नहीं तो चित्र बिगड़ जायगा।’ यहाँ निरन्तर परमात्माके स्वरूपका चिन्तन करना ही सावधान होना है और परमात्माको छोड़कर अन्य किसीका चिन्तन करना ही अपने चित्रको बिगाड़ना है।
 </details>
 
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेबरम्।  
-तं तमेवैति कौन्तेय सदा तद्भावभावितः ॥६॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-न केवलं कार्यकारणब्रह्मणोरेव भावनान्त्यप्रत्ययवशात्तद्भावप्राप्तिहेतुरपि तु कीटस्य जीवत एव भावनाबलाद्भाव्यवस्तुभावप्राप्तिर्दृश्यते। नन्दिकेश्वरस्य च स्मर्यते “स हि महादेवं भावयंस्तत्सारूप्यं देहान्तरं विनैव प्राप्तः” इति। योगशास्त्रेऽपि प्रसिद्धम्। तत्र किमु वक्तव्यमन्तप्रत्ययवशाद्देहान्तरे भाव्यभावप्राप्तिरस्तीति मत्वा तमेवार्थमन्यत्रापि दर्शयति -- यं यमिति। तद्भावभावितः भाव्याकारवासनया रञ्जित इत्यर्थः ॥६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तस्मात् सर्वेषु कालेषु मामनुस्मर युध्य च।  
-मय्यर्पितमनो-बुद्धिर् माम् एवैष्यस्य संशयम् ॥ ७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/06_yaM_yam/)
 
-तस्मात् सर्वेषु कालेषु मामनुस्मर युध्य च।  
-मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम् ॥ ७ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/06_yaM_yam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/06_yaM_yam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/06_yaM_yam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/06_yaM_yam.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.7" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/07_tasmAtsarveShu_kA.md">
 
-इसलिये हे अर्जुन! तू सब समयमें निरन्तर मेरा स्मरण कर और युद्ध भी कर।[१] इस प्रकार मुझमें अर्पण किये हुए मन-बुद्धिसे युक्त होकर[२] तू निःसंदेह मुझको ही प्राप्त होगा॥७॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.7 …{Loading}…</h2></summary>
 
-[१]:जो भगवान्‌के गुण और प्रभावको भलीभाँति जाननेवाला अनन्यप्रेमी भक्त है, जो सम्पूर्ण जगत्‌को भगवान्‌के द्वारा ही रचित और वास्तवमें भगवान्‌से अभिन्न तथा भगवान्‌की क्रीड़ास्थली समझता है, उसे प्रह्लाद और गोपियोंकी भाँति प्रत्येक परमाणुमें भगवान्‌के दर्शन प्रत्यक्षकी भाँति होते रहते हैं; अतएव उसके लिये तो निरन्तर भगवत्स्मरणके साथ-साथ अन्यान्य कर्म करते रहना बहुत आसान बात है तथा जिसका विषयभोगोंमें वैराग्य होकर भगवान्‌में मुख्य प्रेम हो गया है, जो निष्कामभावसे केवल भगवान्‌की आज्ञा समझकर भगवान्‌के लिये ही वर्णधर्मके अनुसार कर्म करता है, वह भी निरन्तर भगवान्‌का स्मरण करता हुआ अन्यान्य कर्म कर सकता है। जैसे अपने पैरोंका ध्यान रखती हुई नटी बाँसपर चढ़कर अनेक प्रकारके खेल दिखलाती है अथवा जैसे हैंडलपर पूरा ध्यान रखता हुआ मोटर-ड्राइवर दूसरोंसे बातचीत करता है और विपत्तिसे बचनेके लिये रास्तेकी ओर भी देखता रहता है, उसी प्रकार निरन्तर भगवान्‌का स्मरण करते हुए वर्णाश्रमके सब काम सुचारुरूपसे हो सकते हैं।
+तस्मात् सर्वेषु कालेषु  
+**माम् अनुस्मर युध्य** च।  
+मय्य् अर्पित-मनो-बुद्धिर्  
+**माम् एवैष्यस्य्** असंशयम्॥8.7॥
 
-[२]:बुद्धिसे भगवान्‌के गुण, प्रभाव, स्वरूप, रहस्य और तत्त्वको समझकर परमश्रद्धाके साथ अटल निश्चय कर लेना और मनसे अनन्य श्रद्धा-प्रेमपूर्वक गुण, प्रभावके सहित भगवान्‌का निरन्तर चिन्तन करते रहना—यही मन-बुद्धिको भगवान्‌में समर्पित कर देना है।
 </details>
 
-<details><summary>Misc Detail</summary>
-
-_अभ्यासयोगयुक्तेन_ ३_ चेतसा नान्यगामिना ।_
-
-[३]:यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा और ध्यानके अभ्यासका नाम ‘अभ्यासयोग’ है। ऐसे अभ्यासयोगके द्वारा जो चित्त भलीभाँति वशमें होकर निरन्तर अभ्यासमें ही लगा रहता है, उसे ‘अभ्यासयोगयुक्त’ कहते हैं।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च।  
-मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयः ॥७॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-यस्मादेवं तस्मात्सर्वेषु कालेषु मामनुस्मर अन्तकाले मत्स्मृत्या मद्भावप्राप्त्यर्थम्। युध्य चेति चकारात्कर्मोपास्त्योः समुच्चयोऽवगम्यते। ज्ञानकर्मसमुच्चयकर्तरीव तदुभयानुष्ठातर्येकस्मिन्नेवाधिकारिणि कर्तृत्वाकर्तृत्वप्रत्ययकृतविरोधाभावात्। मयि अर्पिते मदेकनिष्ठतां नीते मनोबुद्धी येन स मय्यर्पितमनोबुद्धिस्त्वम् असंशयं मामेवैष्यसि प्राप्स्यसि। अन्तकाले स्मरणेनेति शेषः ॥७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-परमं पुरुषं दिव्यं याति पार्थानुचिन्तयन् ॥ ८ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/07_tasmAtsarveShu_kA/)
 
-Remembering me alone in (his) last moments, he that, casting off his body, departeth (hence), cometh into my essence.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/07_tasmAtsarveShu_kA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/07_tasmAtsarveShu_kA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/07_tasmAtsarveShu_kA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/07_tasmAtsarveShu_kA.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.8" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/08_abhyAsayogayukten.md">
 
-परमं पुरुषं दिव्यं याति पार्थानुचिन्तयन् ॥ ८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.8 …{Loading}…</h2></summary>
+
+**अभ्यास-योग-युक्तेन**  
+**चेतसा** नान्य-गामिना।  
+परमं **पुरुषं** दिव्यं  
+**याति** पार्थानुचिन्तयन्॥8.8॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे पार्थ! यह नियम है कि परमेश्वरके ध्यानके अभ्यासरूप योगसे युक्त, दूसरी ओर न जानेवाले चित्तसे निरन्तर चिन्तन करता हुआ मनुष्य परम प्रकाश-स्वरूप दिव्य पुरुषको अर्थात् परमेश्वरको ही प्राप्त होता है[४]॥८॥
-
-[४]:इसी अध्यायके चौथे श्लोकमें जिसको ‘अधियज्ञ’ कहा है और बाईसवें श्लोकमें जिसको ‘परम पुरुष’ बतलाया है, भगवान्‌के उस सृष्टि, स्थिति और संहार करनेवाले सगुण निराकार सर्वव्यापी अव्यक्त ज्ञानस्वरूपको यहाँ ‘दिव्य परम पुरुष’ कहा गया है। उसका चिन्तन करते-करते उसे यथार्थरूपमें जानकर उसके साथ तद्रूप हो जाना ही उसको प्राप्त होना है।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अभ्यासयोगयुक्तेन चेतसा नान्यगामिना।  
-परमं पुरुषं दिव्यं याति पार्थानुचिन्तयन् ॥८॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एतदेव श्लोकत्रयेण विवृणोति -- अभ्यासेति। अभ्यासयोगयुक्तेन “तत्र स्थितौ यत्नोऽभ्यासः” इति सूत्रितोभ्यासः तत्र ध्येये वस्तुनि चित्तस्य स्थिरीकरणार्थो यत्नः। स च विजातीयप्रत्ययानन्तरितसजातीयप्रत्ययप्रवाहीकरणरूपः सोऽत्राभ्यासः। तत्र भाव्यो विषयः सिद्धः विष्णुप्रतिमादिर्विराडादिर्वा। असिद्धस्तु मानसप्रतिमादिः। तत्रासिद्धे मनसः प्रतिमाकारतासम्पादने तत्र स्थैर्यसम्पादने चेति विषयभेदाद्विगुणो यत्नः कर्तव्यो भवति। सिद्धे तु चित्तस्थिरीकरणार्थ एक एव यत्नः। तत्र यथा स्वतः स्वच्छः स्फटिको जपाकुसुमोपरागाल्लोहितः स्फटिक इति तत्र लौहित्याध्यासः, तत्प्राबल्यात्तत्रैव स्फटिकधीप्रमोषे पद्मरागत्वाध्यासः, पद्मरागेऽपि चन्द्रिकायामिन्द्रनीलत्वाध्यासस्तत्रैव तदानीमेव किञ्चिद्दूरस्थे निहीनोपलत्वाध्यास - इत्युत्तरोत्तराध्यासक्रमेण शुद्ध एक एव स्फटिकः पञ्चविधो भवति। एवं स्वतःशुद्धं चैतन्यं मायोपरागात्तदेवेश्वरः मायाप्राबल्ये तस्यैवेश्वरत्वांशप्रमोषे तत्रैव सूत्रात्माध्यासः, सूत्रेऽप्यज्ञानदार्ढ्याद्विराडध्यासः तत एव विराडेकदेशेषु शरीरादिषु आत्मत्वभ्रमः । तत्र यथा घटान्तर्गतः प्रदीपो घटमात्रं भासयति घटच्छिद्राद्बहिर्गतः किञ्चित्स्वप्रभया संसृष्टं विषयमवभासयति सर्वात्मना घटाद्बहिर्गतस्तु कृत्स्नं भवनोदरवर्ति पदार्थजातं प्रकाशयति तद्वद्देहान्तर्गता चितिर्देहमात्रं भासयति देहच्छिद्राच्चक्षुरादेर्बहिर्गता सती तत्सन्निकृष्टं कञ्चिद्विषयं रूपादिकमवभासयति सर्वात्मना गुरूक्तयुक्त्या देहकृतपरिच्छेदाभिमाने त्यक्ते त्वपरिच्छिन्ना सती कृत्स्नं विराडात्मानमवभासयति। यथोक्तं बाह्यग्रन्थेष्वपि “मणिहुतवहतारासोमसूर्यादयोऽपि क्षितिविषयमिहाल्पं बाह्यमुद्योतयन्ति। सहजलयसमुत्थं द्योतयेज्ज्योतिरन्तस्त्रिभुवनमपि सूक्ष्मस्थूलभेदक्रमेण।” इति। सहजलयसमुत्थं सहजः स्वाभाविको देहकृतपरिच्छेदाभिमानस्तस्य लयमात्रादेव उत्थितं क्रमेण सङ्कल्पक्रमेण सदीक्षणमात्राभिनिर्वृत्तत्वात्सर्वस्य प्राक्सङ्कल्पादसत्त्वात्। तथा च श्रुतिः “स यदि पितृलोककामो भवति सङ्कल्पादेवास्य पितरः समुत्तिष्ठन्ति” इति। “दोषनिमित्तं रूपादयो विषयाः सङ्कल्पकृताः” इत्यक्षपादसूत्राच्च। दोषा रागादयः। तदेवं प्रकाशमाने विराजि “अहमेवेदं सर्वोऽस्मीति मन्यते सोऽस्य परमो लोकः” इति शास्त्रप्रामाण्यादुपासकेन गृहीतोऽहङ्ग्रहो यद्यपि वस्तुतत्त्वापेक्षया भ्रान्तिरूपस्तथापि स्वाभाविकाद्देहाहङ्ग्रहात्सत्यरूपः । यथा स्फटिके हीनोपलत्वग्रहापेक्षया इन्द्रनीलत्वग्रहस्तद्वत्। यथाच स्फटिके प्रणिधीयमानं चक्षुरुत्तरोत्तरपाटवविवृद्धान्विद्रनीलत्वं बाधित्वा पद्मरागत्वं, तद्बाधेन लोहितस्फटिकत्वं, तद्बाधेन शुद्धत्वं चावगच्छति । एवं गुरूक्तयुक्त्या प्रत्यगात्मनि प्रणिधीयमानं मनोऽस्य बाह्यं बाह्यं रूपमपोह्य आन्तरे आन्तरे अवतिष्ठते। चरमं विशुद्धं रूपं प्राप्य तु स्वयमेव विलीयते। यथोक्तं “येन त्यजसि तत्त्यज” इति। येन,मनसा त्यजसि विराडादिभावं तदपि मनस्त्यजेत्यर्थः। तदेवं व्यवहारापेक्षया सिद्धेषु विराट्सूत्रान्तर्यामिषु मनसः स्थिरीकरणार्थो यत्नोऽभ्यासस्तत्फलभूतो योगः समाधिर्ध्येयवस्तुन्येव चेतसः स्थैर्यं तेन गुणेन युक्तं यच्चेतस्तेन। नान्यगामिना अनन्यगामिना। नैकधेतिवत्समासः। तेन चेतसा परमं सर्वोत्कृष्टं पुरुषं निरस्ताशेषदोषम्। “यत्सर्वेषां पुरस्तात्सर्वान्पाप्मन औषत्तस्मात्पुरुषः” इति निर्वचनात्। दिव्यं द्योतमानमनुचिन्तयन्नहमेव भगवान्सर्वात्मा वासुदेव इति सततमाचार्योपदेशमनुध्यायन् तमेव नदीसमुद्रन्यायेन याति हे पार्थ। तथा च श्रुतिः “यथा नद्यः स्यन्दमानाः समुद्रेऽस्तं गच्छन्ति नामरूपे विहाय। तथा विद्वान्पुण्यपापे विधूय परात्परं पुरुषमुपैति दिव्यम्” इति। परात्सूत्रात् परमन्तर्यामिणम् ॥८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-कविं पुराणमनुशासितार  
-मणोर् अणीयांसमनुस्मरेद् यः ।  
-सर्वस्य धातारमचिन्त्यरूपम्  
-आदित्यवर्णं तमसः परस्तात् ॥ ९ ॥  
-प्रयाणकाले मनसाचलेन  
-भक्त्या युक्तो योगबलेन चैव।  
-भ्रुवोर्मध्ये प्राणमावेश्य सम्यक्  
-स तं परं पुरुषमुपैति दिव्यम् ॥ १० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/08_abhyAsayogayukten/)
 
-There is no doubt in this.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/08_abhyAsayogayukten.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/08_abhyAsayogayukten.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/08_abhyAsayogayukten.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/08_abhyAsayogayukten.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.9" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/09_kavim_purANamanus.md">
 
-कविं पुराणमनुशासितार  
-मणोरणीयांसमनुस्मरेद् यः ।  
-सर्वस्य धातारमचिन्त्यरूपम्  
-आदित्यवर्णं तमसः परस्तात् ॥ ९ ॥  
-प्रयाणकाले मनसाचलेन  
-भक्त्या युक्तो योगबलेन चैव।  
-भ्रुवोर्मध्ये प्राणमावेश्य सम्यक्  
-स तं परं पुरुषमुपैति दिव्यम् ॥ १० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.9 …{Loading}…</h2></summary>
+
+**कविं** पुराणम् अनुशासितारम्  
+अणोर् अणीयांसम् **अनुस्मरेद्** यः।  
+सर्वस्य धातारम् अचिन्त्य् अरूपम्  
+आदित्य-वर्णं, तमसः परस्तात् …॥8.9॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो पुरुष सर्वज्ञ, अनादि, सबके नियन्ता,[५] सूक्ष्मसे भी अति सूक्ष्म, सबके धारण-पोषण करनेवाले, अचिन्त्यस्वरूप, सूर्यके सदृश नित्य चेतन प्रकाशरूप और अविद्यासे अति परे, शुद्ध सच्चिदानन्दघन परमेश्वरका स्मरण करता है, वह भक्तियुक्त पुरुष अन्तकालमें भी योगबलसे भृकुटीके मध्यमें प्राणको अच्छी प्रकार स्थापित करके फिर निश्चल मनसे स्मरण करता हुआ उस दिव्यस्वरूप परम पुरुष परमात्माको ही प्राप्त होता है॥  
-सम्बन्ध—पाँचवें श्लोकमें भगवान्‌का चिन्तन करते-करते मरनेवाले साधारण मनुष्यकी गतिका संक्षेपमें वर्णन किया गया, फिर आठवेंसे दसवें श्लोकतक भगवान्‌के ‘अधियज्ञ’ नामक सगुण निराकार दिव्य अव्यक्त स्वरूपका चिन्तन करनेवाले योगियोंकी अन्तकालीन गतिके सम्बन्धमें बतलाया, अब ग्यारहवें श्लोकसे तेरहवेंतक परम अक्षर निर्गुण निराकार परब्रह्मकी उपासना करनेवाले योगियोंकी अन्तकालीन गतिका वर्णन करनेके लिये पहले उस अक्षर ब्रह्मकी प्रशंसा करके उसे बतलाते हैं—
-
-[५]:परमेश्वर अन्तर्यामीरूपसे सब प्राणियोंके शुभ और अशुभ कर्मके अनुसार शासन करनेवाले होनेसे ‘सबके नियन्ता’ हैं।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-तदेवमुपासनायाः स्वरूपमुक्त्वोपास्यस्य स्वरूपमाह -- कविमिति। कविं क्रान्तदर्शिनं सर्वज्ञम्। पुराणं चिरन्तनम्। अनुशासितारं जगतोन्तर्यामिणम्। अणोः सूक्ष्मादप्याकाशादेरणीयांसं सूक्ष्मतरं योऽनुस्मरेदनुचिन्तयेत्। सर्वस्य कर्मफलस्य धातारं विभागेन प्रदातारम्। अचिन्त्यरूपं नास्य रूपं विद्यमानमपि केनचिच्चिन्तयितुं शक्यम्। आदित्यवर्णम् आदित्यस्येव नित्यप्रकाशरूपो वर्णो दीप्यमानता यस्य तम् आदित्यवर्णम्। सर्वजगदवभासकमित्यर्थः। तमसः देहेन्द्रियादावनात्मनि आत्माभिमानरूपाऽविद्यातः परस्तात्पराचीनम्। सति देहाभिमाने न प्रकाशते योगयुक्त्या त्यक्ते तु तस्मिन् स्वयमेव प्रकाशत इत्यर्थः ॥९॥
-
-उपासनायाः फलमाह -- प्रयाणेति। प्रयाणकाले मनसाऽचलेन वृत्त्यन्तरवर्जितेन भक्त्या भगवति वासुदेवे आराध्यत्वबुद्ध्या युक्तो योगबलेन योगो मनःप्राणेन्द्रियक्रियानिरोधो हृदयपुण्डरीके तेषां वशीकरणमित्यर्थः। तस्यैव बलेन च युक्तो भूमिकाजयक्रमेण प्रागेव मूलाधारादिब्रह्मरन्ध्रान्तस्थानेषु आरोहावरोहक्रमेण सञ्चारितपवनोऽन्तकाले भ्रुवोर्मध्ये आज्ञाचक्रे प्राणमावेश्य सुषुम्नया नाड्या मूलाधारादुत्थापनपूर्वकं सम्यक् निवेश्य स्थापयित्वा। स्थापनप्रयोजनं तु अन्यविस्मरणपूर्वकं दिव्यपुरुषचिन्तनम्। तच्च भ्रूमध्यादुपर्युन्नीयमाने वायौ मनो मूर्च्छामापद्यत इति तस्यामवस्थायां न भवतीत्यन्त्यप्रत्ययस्तत्रैव सम्पाद्यस्ततोऽर्चिरादिमार्गपर्वणा अमानवस्य पुरुषस्य स्थानविशेषप्रापकस्य प्राप्यस्थानस्य च तस्मिन्नेव स्मरणं कर्तव्यम्। तद्वासनावासितं मनो भ्रूमध्याद्योगिना ऊर्ध्वया नाड्या उत्क्षिप्ते प्राणे मुक्तेषुवद्ब्रह्माण्डखर्परं भित्त्वा प्रचलिते सति लब्धवृत्तिकं भूत्वा पूर्वसंस्कारप्राबल्याद्योगमाहात्म्याच्च दिव्योपाध्युपेतमर्चिरादिपर्वदेवताभिरभिपूज्यमानमुत्तरोत्तरं स्थानं प्रत्यतिवाह्यमानममानवेन च पुरुषेण सङ्गच्छमानं तेन च यथाभिलषितं स्थानं प्रापितमात्मानं पश्यति। तदिदमुक्तं - भ्रुवोर्मध्ये सम्यक् प्राणमावेश्येति। स एवं कृत्वा योगी कविं पुराणमित्युक्तलक्षणं परं पुरुषं हिरण्यगर्भाख्यं सर्वस्य भूतजातस्य जनयितारं नारायणादिशब्दप्रतिपाद्यमुपैति समीपे प्राप्नोति। तल्लोकं प्राप्नोतीत्यर्थः। नहि पौराणिकानामिव वैदिकानां मते ब्रह्मविष्णुरुद्रलोकानामुपर्युपरि कल्पनास्ति किन्तर्हि सर्वे हिरण्यगर्भलोकाख्ये सत्यलोके एवान्तर्भवन्ति। “पराहि सोपासनकर्मोर्जितिर्हिरण्यगर्भप्राप्यता(प्राप्त्यन्ता)” इति बृहदारण्यके तद्भाष्यादौ च स्पष्टम् ॥१०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यदक्षरं वेदविदो वदन्ति विशन्ति यद्यतयो वीतरागाः।  
-यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण प्रवक्ष्ये ॥ ११ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/09_kavim_purANamanus/)
 
-Whichever form (of godhead) one remembereth when one casteth off, at the end, (his) body, unto that one he goeth, O son of Kunti, having habitually meditated on it always. Therefore, think of me at all times, and engage in battle. Fixing thy mind and understanding on me, thou wilt, without doubt, come even to me. Thinking (of the Supreme) with a mind not running to other objects and endued with abstraction in the form of uninterrupted application, one goeth, O son of Pritha, unto the Divine and Supreme male Being.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/09_kavim_purANamanus.md"></div>
 
-He who at the time of his departure, with a steady mind, endued with reverence, with power of abstraction, and directing the life-breath called Prana between the eye-brows, thinketh of that ancient seer, who is the ruler (of all), who is minuter than the minutest atom, who is the ordainer of all, who is inconceivable in form, and who is beyond all darkness, cometh unto that Divine and Supreme Male Being, I will tell thee in brief about that seat which persons conversant with the Vedas declare to be indestructible, which is entered by ascetics freed from all longings, and in expectation of which (people) practise the vows of Brahmacharins.
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/09_kavim_purANamanus.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/09_kavim_purANamanus.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/09_kavim_purANamanus.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.10" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/10_prayANakAle_manas.md">
 
-यदक्षरं वेदविदो वदन्ति विशन्ति यद्यतयो वीतरागाः।  
-यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण प्रवक्ष्ये ॥ ११ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.10 …{Loading}…</h2></summary>
+
+प्रयाण-काले मनसा ऽचलेन  
+भक्त्या युक्तो योग-बलेन चैव।  
+भ्रुवोर् मध्ये प्राणम् आवेश्य सम्यक्  
+स तं परं **पुरुषम् उपैति** दिव्यम्॥8.10॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वेदके जाननेवाले विद्वान् जिस सच्चिदानन्दघनरूप परमपदको अविनाशी कहते हैं,[१] आसक्तिरहित यत्नशील संन्यासी महात्माजन जिसमें प्रवेश करते हैं और जिस परमपदको चाहनेवाले ब्रह्मचारीलोग ब्रह्मचर्यका आचरण करते हैं, उस परमपदको मैं तेरे लिये संक्षेपसे कहूँगा[२]॥
-
-[१]:वेदके जाननेवाले ज्ञानी महात्मा पुरुष कहते हैं कि यह ‘अक्षर’ है अर्थात् यह एक ऐसा महान् तत्त्व है, जिसका किसी भी अवस्थामें कभी भी किसी भी रूपमें क्षय नहीं होता; यह सदा अविनश्वर, एकरस और एकरूप रहता है। गीताके बारहवें अध्यायके तीसरे श्लोकमें जिस अव्यक्त अक्षरकी उपासनाका वर्णन है, यहाँ भी यह उसीका प्रसंग है।
-
-[२]:‘ब्रह्मचर्य’ का वास्तविक अर्थ है, ब्रह्ममें अथवा ब्रह्मके मार्गमें संचरण करना—जिन साधनोंसे ब्रह्मप्राप्तिके मार्गमें अग्रसर हुआ जा सकता है, उनका आचरण करना। ऐसे साधन ही ब्रह्मचारीके व्रत कहलाते हैं, सब प्रकारसे वीर्यकी रक्षा करना भी इन्हींके अन्तर्गत है। ये ब्रह्मचर्य-आश्रममें आश्रमधर्मके रूपमें अवश्य पालनीय हैं और साधारणतया तो अवस्थाभेदके अनुसार सभी साधकोंको यथाशक्ति उनका अवश्य पालन करना चाहिये।
-
-यहाँ भगवान्‌ने यह प्रतिज्ञा की है कि उपर्युक्त वाक्योंमें जिस परब्रह्म परमात्माका निर्देश किया गया है, वह ब्रह्म कौन है और अन्तकालमें किस प्रकार साधन करनेवाला मनुष्य उसको प्राप्त होता है—यह बात मैं तुम्हें संक्षेपसे कहूँगा।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-भ्रुवोर्मध्ये प्राणमावेश्येत्युक्तं तत्किं कृत्वा कर्तव्यं तत्कृत्वा च किं कर्तव्यमित्येतद्वयं वदिष्यंस्तत्र प्रतीकत्वेन चिन्त्यं प्रणवं तावद्वाच्यवाचकयोरभेदविवक्षया स्तौति -- यदक्षरं प्रणवाख्यं वाचकं वेदविदो वेदादौ वदन्ति। यद्वा यदक्षरं ब्रह्म तद्वाच्यं “एतद्वै तदक्षरं गार्गि ब्राह्मणा अभिवदन्त्यस्थूलमनण्वह्रस्वमदीर्घम्” इत्येवंलक्षणं वा वेदविद उपनिषद्विदो वदन्ति, यच्च यतयो विशन्ति ब्रह्मप्रतीकत्वेन शरणीकुर्वन्ति पक्षे सम्यग्दर्शने सति सरित्सागरन्यायेन यत्प्रविशन्ति यतयः। यत् अक्षरमिच्छन्तो ब्रह्मचर्यं चरन्तीति पक्षद्वयेऽपि समानम्। तत्ते पदं वर्णत्रयात्मकं पदनीयं वा स्थानं विष्णोः परमं पदं सङ्ग्रहेण प्रवक्ष्ये। अयं च वाच्यवाचकयोरभेदः श्रुतिच्छायया गम्यते। “अन्यत्र धर्मादन्यत्राधर्मात्” इति सर्वधर्मातीतं ब्रह्म प्रकृत्य “सर्वे वेदा यत्पदमामनन्ति तपांसि सर्वाणि च यद्वदन्ति। यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीम्योमित्येतत्।” इत्योङ्कारेणोपसंहारात्। तत्फलं च प्रतीकभावात्। ओङ्कारं प्रतीकत्वेन प्रकल्प्य तद्वारा शुद्धं शबलं वा ब्रह्म प्रतिपत्तव्यम्। तथा च श्रुत्यन्तरे “एतद्वै सत्यकाम परं चापरं च ब्रह्म यदोङ्कारः” इत्युपक्रम्य “तस्मादेवंविद्वानेतेनैवायतनेनैकतरमन्वेति” इति दृष्टम्। आयतनं शालग्रामवत्प्रतीकं तेन ॥११॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च।  
-मूर्ध्न्याधायात्मनः प्राणमास्थितो योगधारणाम् ॥ १२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/10_prayANakAle_manas/)
 
-सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च।  
-मूर्ध्न्याधायात्मनः प्राणमास्थितो योगधारणाम् ॥ १२ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/10_prayANakAle_manas.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/10_prayANakAle_manas.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/10_prayANakAle_manas.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/10_prayANakAle_manas.md"></div>
 </details>
 
-<details><summary>Misc Detail</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.11" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/11_yadaxaraM_vedavid.md">
 
-_ओमित्येकाक्षरं ब्रह्म व्याहरन् मामनुस्मरन्_ ३_।_
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.11 …{Loading}…</h2></summary>
 
-[३]:यहाँ ज्ञानयोगीके अन्तकालका प्रसंग होनेसे ‘माम्’ पद सच्चिदानन्दघन निर्गुण-निराकार ब्रह्मका वाचक है।
+यद् **अक्षरं** वेदविदो **वदन्ति**  
+**विशन्ति** यद् यतयो **वीतरागाः**।  
+यद् **इच्छन्तो ब्रह्मचर्यं चरन्ति**  
+तत् ते पदं संग्रहेण प्रवक्ष्ये॥8.11॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-भ्रुवोर्मध्ये कथं प्राणमावेशयेदित्यत आह -- सर्वेति। सर्वाणि शब्दादिविषयग्रहणद्वाराणीन्द्रियाणि संयम्य निगृह्य तथा हृदि मनोऽपि निरुध्य तेषां कञ्चुकभूतं प्राणं मूर्धन्यनाड्या सुषुम्नाख्यया मूर्ध्नि भ्रुवोर्मध्ये आधाय कथं योगधारणां योगशास्त्रोक्तां धारणां मनसो देशविशेषनिबन्धिनीम् आस्थितः अनुतिष्ठन्सन् ॥१२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यः प्रयाति त्यजन् देहं स याति परमां गतिम्॥१३॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Casting off (this) body, he who departeth, stopping up all the doors, confining the mind within the heart, placing his own life-breath called Prana between the eye-brows, resting on continued meditation, uttering this one syllable Om which is Brahman, and thinking of me, attaineth to the highest goal.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-यः प्रयाति त्यजन् देहं स याति परमां गतिम्॥१३॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-सब इन्द्रियोंके द्वारोंको रोककर[४] तथा मनको हृद्देशमें स्थिर करके,[५] फिर उस जीते हुए मनके द्वारा प्राणको मस्तकमें स्थापित करके, परमात्मासम्बन्धी योगधारणामें स्थित होकर जो पुरुष ‘ॐ’ इस एक अक्षररूप ब्रह्मको उच्चारण करता हुआ और उसके अर्थस्वरूप मुझ निर्गुण ब्रह्मका चिन्तन करता हुआ शरीरको त्यागकर जाता है, वह पुरुष परम गतिको प्राप्त होता है[६]॥१२-१३॥
-
-[४]:श्रोत्रादि पाँच ज्ञानेन्द्रिय और वाणी आदि पाँच कर्मेन्द्रिय—इन दसों इन्द्रियोंके द्वारा विषयोंका ग्रहण होता है, इसलिये इनको ‘द्वार’ कहते हैं। इसके अतिरिक्त इनके रहनेके स्थानों (गोलकों)-को भी ‘द्वार’ कहते हैं। इन इन्द्रियोंको बाह्य विषयोंसे हटाकर अर्थात् देखने-सुनने आदिकी समस्त क्रियाओंको बंद करके, साथ ही इन्द्रियोंके गोलकोंको भी रोककर इन्द्रियोंकी वृत्तिको अन्तर्मुख कर लेना ही सब द्वारोंका संयम करना है। इसीको योगशास्त्रमें ‘प्रत्याहार’ कहते हैं।
-
-[५]:नाभि और कण्ठ—इन दोनों स्थानोंके बीचका स्थान, जिसे हृदयकमल भी कहते हैं और जो मन तथा प्राणोंका निवासस्थान माना गया है, हृद्देश है और इधर-उधर भटकनेवाले मनको संकल्प-विकल्पोंसे रहित करके हृदयमें निरुद्ध कर देना ही उसको हृद्देशमें स्थिर करना है।
-
-[६]:निर्गुण-निराकार ब्रह्मको अभेदभावसे प्राप्त हो जाना, परम गतिको प्राप्त होना है। इसीको सदाके लिये आवागमनसे मुक्त होना, मुक्तिलाभ कर लेना, मोक्षको प्राप्त होना अथवा निर्वाण ब्रह्मको प्राप्त होना कहते हैं।
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_अनन्यचेताः_ ७_ सततं यो मां_ ८_ स्मरति नित्यशः।_
-
-[७]:जिसका चित्त अन्य किसी भी वस्तुमें न लगकर निरन्तर अनन्य प्रेमके साथ केवल परम प्रेमी परमेश्वरमें ही लगा रहता हो, उसे ‘अनन्यचेताः’ कहते हैं।
-
-[८]:यहाँ ‘माम्’ पद सगुण-साकार पुरुषोत्तम भगवान् श्रीकृष्णका वाचक है; परंतु जो श्रीविष्णु और श्रीराम या भगवान्‌के दूसरे रूपको इष्ट माननेवाले हैं, उनके लिये वह रूप भी ‘माम्’ का ही वाच्य है तथा परम प्रेम और श्रद्धाके साथ निरन्तर भगवान्‌के स्वरूपका अथवा उनके नाम, गुण, प्रभाव और लीला आदिका चिन्तन करते रहना ही उनका स्मरण करना है।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन्।  
-यः प्रयाति त्यजन्देहं स याति परमां गतिम् ॥१३॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-मूर्ध्नि प्राणमाधाय किं कुर्यादत आह -- ओङ्काररूपम् एकाक्षरम् एकं च तदक्षरं च वर्णो ब्रह्म च तद्व्याहरन्नुच्चरन् मां च ब्रह्मभूतमनुस्मरन् यो हि देवदत्तं स्मृत्वा तन्नाम व्याहरति तस्मै देवदत्तोऽभिमुखो भवत्येवं ब्रह्मणो नामोच्चारणेन सन्निहिततरं व्यापकं ब्रह्म साधकस्य सन्निधीयते। सन्निहिते च ब्रह्मणि यो देहं त्यजन् म्रियमाणः प्रयाति ऊर्ध्वनाड्या उत्क्रामति स परमां गतिं सन्निकृष्टब्रह्मरूपां याति। ब्रह्मैव प्रकृत्य श्रूयते “एषास्य परमा गतिरेषास्य परमा सम्पदेषोऽस्य परम आनन्दः” इति। तामेव गतिं शुद्धं ब्रह्मैव प्राप्नोति ब्रह्मलोकप्राप्तिद्वारा ॥१३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः ॥ १४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/11_yadaxaraM_vedavid/)
 
-He who always thinketh of me with mind ever withdrawn from all other objects, unto that devotee always engaged on meditation, I am, O Partha, easy of access.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/11_yadaxaraM_vedavid.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/11_yadaxaraM_vedavid.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/11_yadaxaraM_vedavid.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/11_yadaxaraM_vedavid.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.12" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/12_sarvadvArANi_saMy.md">
 
-तस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः ॥ १४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.12 …{Loading}…</h2></summary>
+
+सर्व-द्वाराणि +++(इन्द्रियरूपाणि)+++ संयम्य  
+**मनो हृदि निरुध्य** च।  
+मूर्ध्न्य् आधायात्मनः प्राणम्  
+आस्थितो योग-धारणाम्॥8.12॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! जो पुरुष मुझमें अनन्यचित्त होकर सदा ही निरन्तर मुझ पुरुषोत्तमको स्मरण करता है, उस नित्य-निरन्तर मुझमें युक्त हुए योगीके लिये मैं सुलभ हूँ, अर्थात् उसे सहज ही प्राप्त हो जाता हूँ[१]॥१४॥
-
-[१]:अनन्यभावसे भगवान्‌का चिन्तन करनेवाला प्रेमी भक्त जब भगवान्‌के वियोगको नहीं सह सकता तब ‘ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्’ (गीता ४।११) के अनुसार भगवान्‌को भी उसका वियोग असह्य हो जाता है और जब भगवान् स्वयं मिलनेकी इच्छा करते हैं, तब कठिनताके लिये कोई स्थान ही नहीं रह जाता। इसी हेतुसे ऐसे भक्तके लिये भगवान्‌को सुलभ बतलाया गया है।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अनन्यचेताः सततं यो मां स्मरति नित्यशः।  
-तस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः ॥१४॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-इयं मतिरतीव दुर्लभेति मामंस्था इत्याह -- अनन्येति। नास्ति अन्यत्र चेतो यस्यासौ अनन्यचेता इत्यनेन स्मरणे आदर उच्यते। सततमिति नैरन्तर्यम्। यो मां स्मरति नित्यश इति दीर्घकालत्वम्। यावज्जीवं स्मरतीत्यर्थः। तस्याहं सुलभः पार्थ नित्ययुक्तस्य नित्ये योगिनामावश्यके युक्ताहारविहारादौ यमनियमादौ च युक्तस्यावहितस्य योगिनः। योगमनुतिष्ठतः ॥१४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।  
-नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥ १५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/12_sarvadvArANi_saMy/)
 
-मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।  
-नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥ १५ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/12_sarvadvArANi_saMy.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/12_sarvadvArANi_saMy.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/12_sarvadvArANi_saMy.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/12_sarvadvArANi_saMy.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.13" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/13_omityekAxaram_bra.md">
 
-परम सिद्धिको प्राप्त महात्माजन[२] मुझको प्राप्त होकर दुःखोंके घर एवं क्षणभंगुर पुनर्जन्मको नहीं प्राप्त होते[३]॥  
-सम्बन्ध—भगवत्प्राप्त महात्मा पुरुषोंका पुनर्जन्म नहीं होता—इस कथनसे यह प्रकट होता है कि दूसरे जीवोंका पुनर्जन्म होता है। अतः यहाँ यह जाननेकी इच्छा होती है कि किस लोकतक पहुँचे हुए जीवोंको वापस लौटना पड़ता है। इसपर भगवान् कहते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.13 …{Loading}…</h2></summary>
 
-[२]:अतिशय श्रद्धा और प्रेमके साथ नित्य-निरन्तर भजन-ध्यानका साधन करते-करते जब साधनकी वह पराकाष्ठारूप स्थिति प्राप्त हो जाती है, जिसके प्राप्त होनेके बाद फिर कुछ भी साधन करना शेष नहीं रह जाता और तत्काल ही उसे भगवान्‌का प्रत्यक्ष साक्षात्कार हो जाता है—उस पराकाष्ठाकी स्थितिको ‘परम सिद्धि’ कहते हैं और भगवान्‌के जो भक्त इस परम सिद्धिको प्राप्त हैं, उन ज्ञानी भक्तोंके लिये ‘महात्मा’ शब्दका प्रयोग किया गया है।
+**ओम्** इत्य् एकाक्षरं ब्रह्म+++(=मन्त्रं)+++  
+**व्याहरन्** माम् +++(वासुदेवं)+++ **अनुस्मरन्**।  
+यः प्रयाति त्यजन् देहं स  
+**याति परमां गतिम्**॥8.13॥
 
-[३]:मरनेके बाद कर्मपरवश होकर देवता, मनुष्य, पशु, पक्षी आदि योनियोंमेंसे किसी भी योनिमें जन्म लेना ही पुनर्जन्म कहलाता है और ऐसी कोई भी योनि नहीं है, जो दुःखपूर्ण और अनित्य न हो। अतः पुनर्जन्ममें गर्भसे लेकर मृत्युपर्यन्त दुःख-ही-दुःख होनेके कारण उसे दुःखोंका घर कहा गया है और किसी भी योनिका तथा उस योनिमें प्राप्त भोगोंका संयोग सदा न रहनेवाला होनेसे उसे अशाश्वत (क्षणभंगुर) बतलाया गया है।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-त्वल्लाभेऽपि किं स्यादत आह -- मामिति। मामुपेत्य पुनर्द्वितीयवारं जन्म नाप्नुवन्ति। यज्जन्म दुःखानामालयभूतं मूढदृष्ट्या किञ्चित्सुखालयत्वेऽप्यशाश्वतं नश्वरम्। तुच्छमित्यर्थः। के नाप्नुवन्ति। महात्मानो योगेन जितचित्ताः। अतएव परमां संसिद्धिं मोक्षं गताः। अगता अपि प्रत्यासन्नत्वाद्गता एव। तथा ब्रह्मलोकगतान्प्रकृत्य स्मर्यते “ब्रह्मणा सह ते सर्वे सम्प्राप्ते प्रतिसञ्चरे। परस्यान्ते कृतात्मानः प्रविशन्ति परं पदम्” इति। प्रतिसञ्चरे ब्राह्मे प्रलये। परस्य चतुर्मुखस्य अन्ते नाशे ॥१५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।  
-मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥ १६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/13_omityekAxaram_bra/)
 
-High-souled persons who have achieved the highest perfection, attaining to me, do not incur re-birth which is the abode of sorrow and which is transient, All the worlds, O Arjuna, from the abode of Brahman downwards have to go through a round of births, on attaining to me, however, O son of Kunti, there is no re-birth.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/13_omityekAxaram_bra.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/13_omityekAxaram_bra.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/13_omityekAxaram_bra.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/13_omityekAxaram_bra.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.14" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/14_ananyachetAH_sata.md">
 
-आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।  
-मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥ १६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.14 …{Loading}…</h2></summary>
+
+अनन्य-चेताः सततं  
+यो मां **स्मरति नित्यशः**।  
+**तस्याहं सुलभः** पार्थ  
+नित्य-युक्तस्य योगिनः॥8.14॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! ब्रह्मलोकपर्यन्त[४] सब लोक पुनरावर्ती[५] हैं, परंतु हे कुन्तीपुत्र! मुझको प्राप्त होकर पुनर्जन्म नहीं होता; क्योंकि मैं कालातीत हूँ और ये सब ब्रह्मादिके लोक कालके द्वारा सीमित होनेसे अनित्य हैं॥१६॥
-
-[४]:जो चतुर्मुख ब्रह्मा सृष्टिके आदिमें भगवान्‌के नाभिकमलसे उत्पन्न होकर सारी सृष्टिकी रचना करते हैं, जिनको प्रजापति, हिरण्यगर्भ और सूत्रात्मा भी कहते हैं तथा इसी अध्यायमें जिनको ‘अधिदैव’ कहा गया है (गीता ८।४), वे जिस ऊर्ध्वलोकमें निवास करते हैं, उस लोकविशेषका नाम ‘ब्रह्मलोक’ है। उपर्युक्त ब्रह्मलोकके सहित उससे नीचेके जितने भी विभिन्न लोक हैं, उन सबको पुनरावर्ती समझना चाहिये।
-
-[५]:बार-बार नष्ट होना और उत्पन्न होना जिनका स्वभाव हो, उन लोकोंको ‘पुनरावर्ती’ कहते हैं।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-त्वदलाभेऽपि किं स्यादत आह -- आब्रह्मेति। आब्रह्मभुवनाद्ब्रह्मलोकमभिव्याप्य। ब्रह्मलोकेन सहैवेत्यर्थः। लोकाः पुनरावर्तिनः पुनरावृत्तिस्वभावाः। हे अर्जुन शेषं स्पष्टम्। अत्रेयं व्यवस्था। ये क्रममुक्तिफलाभिर्दहरादिविद्याभिर्ब्रह्मलोकं गतास्ते तत्रैव ज्ञानं प्राप्य ब्रह्मणा सह मुच्यन्ते। ये तु पञ्चाग्निविद्याभिर्ब्रह्मलोकं गतास्तेऽनुपासितपरमेश्वराः पुनरावर्तन्त इति ॥१६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सहस्र-युग-पर्यन्त-महर् यद् ब्रह्मणो विदुः ।  
-रात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः ॥ १७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/14_ananyachetAH_sata/)
 
-They who know a day of Brahman to end after a thousand Yugas, and a night (of his) to terminate after a thousand Yugas are persons that know day and night.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/14_ananyachetAH_sata.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/14_ananyachetAH_sata.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/14_ananyachetAH_sata.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/14_ananyachetAH_sata.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.15" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/15_mAmupetya_punarja.md">
 
-सहस्रयुगपर्यन्तमहर्यद् ब्रह्मणो विदुः ।  
-रात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः ॥ १७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.15 …{Loading}…</h2></summary>
+
+माम् उपेत्य **पुनर्-जन्म**  
+दुःखालयम् अशाश्वतम्।  
+**नाप्नुवन्ति** महात्मानः  
+संसिद्धिं परमां गताः॥8.15॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-ब्रह्माका जो एक दिन है, उसको एक हजार चतुर्युगीतककी अवधिवाला और रात्रिको भी एक हजार चतुर्युगीतककी अवधिवाली जो पुरुष तत्त्वसे जानते हैं,[६] वे योगीजन कालके तत्त्वको जाननेवाले हैं॥१७॥
-
-[६]:यहाँ ‘युग’ शब्द ‘दिव्य युग’ का वाचक है—जो सत्ययुग, त्रेता, द्वापर और कलियुग चारों युगोंके समयको मिलानेपर होता है। यह देवताओंका युग है, इसलिये इसको ‘दिव्य युग’ कहते हैं। इस देवताओंके समयका परिमाण हमारे समयके परिमाणसे तीन सौ साठ गुना अधिक माना जाता है। अर्थात् हमारा एक वर्ष देवताओंका एक दिन-रात, हमारे तीस वर्ष देवताओंका एक महीना और हमारे तीन सौ साठ वर्ष उनका एक दिव्य वर्ष होता है। ऐसे बारह हजार दिव्य वर्षोंका एक ‘दिव्य युग’ होता है। इसे ‘महायुग’ और ‘चतुर्युगी’ भी कहते हैं। इस संख्याके जोड़नेपर हमारे ४३,२०,००० वर्ष होते हैं। दिव्य वर्षोंके हिसाबसे बारह सौ दिव्य वर्षोंका हमारा कलियुग, चौबीस सौका द्वापर, छत्तीस सौका त्रेता और अड़तालीस सौ वर्षोंका सत्ययुग होता है। कुल मिलाकर १२,००० वर्ष होते हैं।
-
-इसे दूसरी तरह समझिये। हमारे युगोंके समयका परिमाण इस प्रकार है—
-
-कलियुग—४,३२,००० वर्ष
-
-द्वापरयुग—८,६४,००० वर्ष (कलियुगसे दुगुना)
-
-त्रेतायुग—१२,९६,००० वर्ष (कलियुगसे तिगुना)
-
-सत्ययुग—१७,२८,००० वर्ष (कलियुगसे चौगुना)
-
-कुल जोड़—४३,२०,००० वर्ष
-
-यह एक दिव्य युग हुआ। ऐसे हजार दिव्य युगोंका अर्थात् हमारे ४,३२,००,००,००० (चार अरब बत्तीस करोड़) वर्षका ब्रह्माका एक दिन होता है और इतनी ही बड़ी उनकी रात्रि होती है।
-
-मनुस्मृतिके प्रथम अध्यायमें चौंसठवेंसे तिहत्तरवें श्लोकतक इस विषयका विशद वर्णन है। ब्रह्माके दिनको ‘कल्प’ या ‘सर्ग’ और रात्रिको प्रलय कहते हैं। ऐसे तीस दिन-रातका ब्रह्माका एक महीना, ऐसे बारह महीनोंका एक वर्ष और ऐसे सौ वर्षोंकी ब्रह्माकी पूर्णायु होती है। ब्रह्माके दिन-रात्रिका परिमाण बतलाकर भगवान्‌ने यह भाव दिखलाया है कि इस प्रकार ब्रह्माका जीवन और उनका लोक भी सीमित तथा कालकी अवधिवाला है, इसलिये वह भी अनित्य ही है और जब वही अनित्य है, तब उसके नीचेके लोक और उनमें रहनेवाले प्राणियोंके शरीर अनित्य हों, इसमें तो कहना ही क्या है?
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-आवृत्तिभाजां कालपरिच्छेदमाह -- सहस्रेति। युगशब्दोऽत्र चतुर्युगपर्यायः। “चतुर्युगसहस्रं तु ब्रह्मणो दिनमुच्यते” इति पुराणान्तरदर्शनात् सहस्रं चतुर्युगानि पर्यन्तोऽवसानं यस्य। चतुर्युगसहस्रं ब्रह्मणो दिनं रात्रिरपि तावतीत्याह -- रात्रिमिति। अत्रापि चतुर्युगसहस्राणाम् अन्ते भवति तां चतुर्युगसहस्रान्ताम्। ते प्रसिद्धा अहोरात्रविदो जना विदुः ॥१७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अव्यक्ताद् व्यक्तयः सर्वाः प्रभवन्त्यहरागमे।  
-रात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्त-संज्ञके ॥ १८ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/15_mAmupetya_punarja/)
 
-अव्यक्ताद् व्यक्तयः सर्वाः प्रभवन्त्यहरागमे।  
-रात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्तसंज्ञके ॥ १८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/15_mAmupetya_punarja.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/15_mAmupetya_punarja.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/15_mAmupetya_punarja.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/15_mAmupetya_punarja.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.16" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/16_AbrahmabhuvanAllo.md">
 
-सम्पूर्ण चराचर भूतगण ब्रह्माके दिनके प्रवेशकालमें अव्यक्तसे अर्थात् ब्रह्माके सूक्ष्म शरीरसे उत्पन्न होते हैं[१] और ब्रह्माकी रात्रिके प्रवेशकालमें उस अव्यक्त नामक ब्रह्माके सूक्ष्म शरीरमें ही लीन हो जाते हैं[२]॥१८॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.16 …{Loading}…</h2></summary>
 
-[१]:देव, मनुष्य, पितर, पशु, पक्षी आदि योनियोंमें जितने भी व्यक्तरूपमें स्थित देहधारी चराचर प्राणी हैं, उन सबको ‘व्यक्ति’ कहा है।
+आब्रह्म-भुवनाल् **लोकाः**  
+पुनर् **आवर्तिनो** ऽर्जुन।  
+**माम् उपेत्य** तु कौन्तेय  
+पुनर्जन्म **न** विद्यते॥8.16॥
 
-प्रकृतिका जो सूक्ष्म परिणाम है, जिसको ब्रह्माका सूक्ष्म शरीर भी कहते हैं, स्थूल पंचमहाभूतोंके उत्पन्न होनेसे पूर्वकी जो स्थिति है, उस सूक्ष्म अपरा प्रकृतिका नाम यहाँ ‘अव्यक्त’ है।
-
-ब्रह्माके दिनके आगममें अर्थात् जब ब्रह्मा अपनी सुषुप्ति-अवस्थाका त्याग करके जाग्रत्-अवस्थाको स्वीकार करते हैं, तब उस सूक्ष्म प्रकृतिमें विकार उत्पन्न होता है और वह स्थूलरूपमें परिणत हो जाती है एवं उस स्थूलरूपमें परिणत प्रकृतिके साथ सब प्राणी अपने-अपने कर्मानुसार विभिन्न रूपोंमें सम्बद्ध हो जाते हैं। यही अव्यक्तसे व्यक्तियोंका उत्पन्न होना है।
-
-[२]:एक हजार दिव्य युगोंके बीत जानेपर जिस क्षणमें ब्रह्मा जाग्रत्-अवस्थाका त्याग करके सुषुप्ति-अवस्थाको स्वीकार करते हैं, उस प्रथम क्षणका नाम ब्रह्माकी रात्रिका आगम प्रवेश-काल है।
-
-उस समय स्थूलरूपमें परिणत प्रकृति सूक्ष्म अवस्थाको प्राप्त हो जाती है और समस्त देहधारी प्राणी भिन्न-भिन्न स्थूल शरीरोंसे रहित होकर प्रकृतिकी सूक्ष्म अवस्थामें स्थित हो जाते हैं। यही उस अव्यक्तमें समस्त व्यक्तियोंका लय होना है।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-किं ब्रह्मणोऽह्नि जायते किंवा रात्रावित्यत आह -- अव्यक्तादिति। अत्र दैनन्दिनसृष्टिप्रलययोः प्रकृतत्वादव्यक्तशब्देन नाव्याकृतं वियदादिकारणमिह ग्राह्यम्। तदा आकाशादीनां सत्त्वात्। किं तर्हि प्रजापतेः स्वापावस्थैवेहाव्यक्तशब्दार्थः। अयं भावः -- प्रजापतेः स्वापकाले तत्कल्पितः स्थावरजगम्मप्रपञ्चः सर्वोऽपि तदीयेऽज्ञानेऽव्याकृताख्ये लीयते रात्र्यागमे। तथा दिवसागमे पुनस्तत एव यथापूर्वमाविर्भवति। एवं दृष्टिसृष्टिन्यायेनास्मत्कल्पितोऽप्ययं वियदादिप्रपञ्चोऽस्मत्सुषुप्तौ लीयते अस्मत्प्रबोधे यथापूर्वं प्रादुर्भवतीति ॥१८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते।  
-रात्र्यागमेऽवशः पार्थ प्रभवत्यहरागमे ॥ १९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/16_AbrahmabhuvanAllo/)
 
-On the advent of (Brahman's) day everything that is manifest springeth from the unmanifest; and when (his) night cometh, into that same which is called unmanifest all things disappear.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/16_AbrahmabhuvanAllo.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/16_AbrahmabhuvanAllo.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/16_AbrahmabhuvanAllo.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/16_AbrahmabhuvanAllo.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.17" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/17_sahasrayugaparyan.md">
 
-भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते।  
-रात्र्यागमेऽवशः पार्थ प्रभवत्यहरागमे ॥ १९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.17 …{Loading}…</h2></summary>
+
+सहस्र-युग-पर्यन्तम्  
+**अहर्** यद् **ब्रह्मणो** विदुः।  
+**रात्रिं** युगसहस्रान्तां  
+ते ऽहोरात्र-विदो जनाः॥8.17॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे पार्थ! वही यह भूतसमुदाय उत्पन्न हो-होकर प्रकृतिके वशमें हुआ रात्रिके प्रवेशकालमें लीन होता है और दिनके प्रवेशकालमें फिर उत्पन्न होता है[३]॥१९॥  
-सम्बन्ध—ब्रह्माकी रात्रिके आरम्भमें जिस अव्यक्तमें समस्त भूत लीन होते हैं और दिनका आरम्भ होते ही जिससे उत्पन्न होते हैं; वही अव्यक्त सर्वश्रेष्ठ है या उससे बढ़कर कोई दूसरा और है? इस जिज्ञासापर कहते हैं—
-
-[३]:अव्यक्तमें लीन हो जानेसे भूतप्राणी न तो मुक्त होते हैं और न उनकी भिन्न सत्ता ही मिटती है। इसीलिये ब्रह्माकी रात्रिका समय समाप्त होते ही वे सब पुनः अपने-अपने गुण और कर्मोंके अनुसार यथायोग्य स्थूल शरीरोंको प्राप्त करके प्रकट हो जाते हैं।
-
-इस प्रकार यह भूतसमुदाय अनादिकालसे उत्पन्न हो-होकर लीन होता चला आ रहा है। ब्रह्माकी आयुके सौ वर्ष पूर्ण होनेपर जब ब्रह्माका शरीर भी मूल प्रकृतिमें लीन हो जाता है और उसके साथ-साथ सब भूतसमुदाय भी उसीमें लीन हो जाते हैं (गीता ९।७), तब भी इनके इस चक्करका अन्त नहीं आता। ये उसके बाद भी उसी तरह पुनः-पुनः उत्पन्न होते रहते हैं (गीता ९।८)। जबतक प्राणीको परमात्माकी प्राप्ति नहीं हो जाती, तबतक वह बार-बार इसी प्रकार उत्पन्न हो-होकर प्रकृतिमें लीन होता रहेगा।
-
-यहाँ ब्रह्माके दिन-रातका प्रसंग होनेसे यही समझना चाहिये कि ब्रह्मा ही समस्त प्राणियोंको उनके गुण-कर्मानुसार शरीरोंसे सम्बद्ध करके बार-बार उत्पन्न करते हैं। महाप्रलयके बाद जिस समय ब्रह्माकी उत्पत्ति नहीं होती, उस समय तो सृष्टिकी रचना स्वयं भगवान् करते हैं; परंतु ब्रह्माके उत्पन्न होनेके बाद सबकी रचना ब्रह्मा ही करते हैं।
-
-गीताके नवें अध्यायमें (श्लोक ७ से १०) और चौदहवें अध्यायमें (श्लोक ३, ४) जो सृष्टिरचनाका प्रसंग है, वह महाप्रलयके बाद महासर्गके आदिकालका है और यहाँका वर्णन ब्रह्माकी रात्रिके (प्रलयके) बाद ब्रह्माके दिनके (सर्गके) आरम्भ-समयका है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-कृतहानाकृताभ्यागमदोषापनित्तये बन्धमोक्षशास्त्रप्रवृत्तिसाफल्याय च अविद्यादिवशादवशोऽयं भूतग्रामः पुनःपुनर्भूत्वा पुनः पुनः प्रलीयत इत्याह वैराग्योत्पादनार्थम् -- भूतग्राम इति। अहरागमे भूत्वा भूत्वा रात्र्यागमे प्रलीयत इति योजना। स एव भूत्वा प्रलीयते नान्योऽभिनवो भवतीत्यर्थः। कुतः यतोऽवशः अविद्याकामकर्माधीनस्तस्मात्सर्वानर्थबीजभूताया अविद्याया विद्यया उच्छेदे जन्ममरणप्रवाहविच्छेदायावश्यं यतितव्यमित्यर्थः ॥१९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-परस्तस्मात्तु भावोऽन्योऽव्यक्तो ऽव्यक्तात्‌ सनातनः ।  
-यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ २० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/17_sahasrayugaparyan/)
 
-परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात्‌ सनातनः ।  
-यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ २० ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/17_sahasrayugaparyan.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/17_sahasrayugaparyan.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/17_sahasrayugaparyan.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/17_sahasrayugaparyan.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.18" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/18_avyaktAdvyaktayaH.md">
 
-उस अव्यक्तसे भी अति परे दूसरा अर्थात् विलक्षण जो सनातन अव्यक्तभाव है, वह परम दिव्य पुरुष सब भूतोंके नष्ट होनेपर भी नष्ट नहीं होता[१]॥२०॥  
-सम्बन्ध—आठवें और दसवें श्लोकोंमें अधियज्ञकी उपासनाका फल परम दिव्य पुरुषकी प्राप्ति, तेरहवें श्लोकमें परम अक्षर निर्गुण ब्रह्मकी उपासनाका फल परमगतिकी प्राप्ति और चौदहवें श्लोकमें सगुण-साकार भगवान् श्रीकृष्णकी उपासनाका फल भगवान्‌की प्राप्ति बतलाया गया है। इससे तीनोंमें किसी प्रकारके भेदका भ्रम न हो जाय, इस उद्देश्यसे अब सबकी एकताका प्रतिपादन करते हुए उनकी प्राप्तिके बाद पुनर्जन्मका अभाव दिखलाते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.18 …{Loading}…</h2></summary>
 
-[१]:अठारहवें श्लोकमें जिस ‘अव्यक्त’ में समस्त व्यक्तियों (भूत-प्राणियों)-का लय होना बतलाया गया है, उसीका वाचक यहाँ ‘अव्यक्तात्’ पद है; उस पूर्वोक्त ‘अव्यक्त’ से इस ‘अव्यक्त’ को ‘पर’ और ‘अन्य’ बतलाकर उससे इसकी अत्यन्त श्रेष्ठता और विलक्षणता सिद्ध की गयी है। अभिप्राय यह है कि दोनोंका स्वरूप ‘अव्यक्त’ होनेपर भी दोनों एक जातिकी वस्तु नहीं हैं। वह पहला ‘अव्यक्त’ जड, नाशवान् और ज्ञेय है; परंतु यह दूसरा चेतन, अविनाशी और ज्ञाता है। साथ ही यह उसका स्वामी, संचालक और अधिष्ठाता है; अतएव यह उससे अत्यन्त श्रेष्ठ और विलक्षण है। अनादि और अनन्त होनेके कारण इसे ‘सनातन’ कहा गया है। इसलिये यह सबके नष्ट होनेपर भी नष्ट नहीं होता।
+**अव्यक्ताद् व्यक्तयः** सर्वाः  
+**प्रभवन्त्य्** अहर्-आगमे।  
+रात्र्य्-आगमे **प्रलीयन्ते**  
+तत्रैवाव्यक्त-संज्ञके॥8.18॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवं ब्रह्मभुवनान्तानामावृत्तिं व्याख्याय यत्प्राप्तानामावृत्तिर्नास्ति तदक्षरं परमं ब्रह्मेत्युपक्रान्तं वस्तु लक्षयति -- परस्तस्मादिति त्रिभिः। पर इति। तस्मादव्यक्ताद्भूतग्रामबीजभूतादविद्यालक्षणादनृतात् अन्योऽत्यन्तविलक्षणो भावः सत्ता। तुशब्दात्पराभिमतं सत्तासामान्यं वारयति। तस्य सामान्यादिभ्यो व्यावृत्तत्वात्। अस्य च सर्वानुगतत्वात्। सनातनो नित्यैकरूपः। उपाधिमान् हि उपाधिविक्रियया नित्यं विक्रियत इव भाति। अयं त्वनुपाधित्वान्नित्यैकरूप एव यः स भावः सर्वेषु भूतेषु वियदादिषु नश्यत्सु न विनश्यति केवलसत्तारूपत्वात्। एतेन तस्य कालत्रयाबाध्यत्वं नित्यत्वं चोक्तम् ॥२०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम्।  
-यं प्राप्य न निवर्तन्ते तद्धाम परमं मम ॥ २१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/18_avyaktAdvyaktayaH/)
 
-That same assemblage of creatures, springing forth again and again, dissolveth on the advent of night, and springeth forth (again), O son of Pritha, when day cometh, constrained (by the force of action, etc.).
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/18_avyaktAdvyaktayaH.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/18_avyaktAdvyaktayaH.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/18_avyaktAdvyaktayaH.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/18_avyaktAdvyaktayaH.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.19" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/19_bhUtagrAmaH_sa.md">
 
-अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम्।  
-यं प्राप्य न निवर्तन्ते तद्धाम परमं मम ॥ २१ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.19 …{Loading}…</h2></summary>
+
+भूत-ग्रामः स एवायं  
+भूत्वा **भूत्वा प्रलीयते**।  
+रात्र्य्-आगमे, ऽवशः पार्थ  
+**प्रभवत्य्** अहर्-आगमे॥8.19॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो अव्यक्त ‘अक्षर’[२] इस नामसे कहा गया है, उसी अक्षर नामक अव्यक्तभावको परम गति[३] कहते हैं तथा जिस सनातन अव्यक्तभावको प्राप्त होकर मनुष्य वापस नहीं आते, वह मेरा परम धाम है[४]॥२१॥
-
-[२]:जिसे पूर्वश्लोकमें ‘सनातन अव्यक्तभाव’ के नामसे और आठवें तथा दसवें श्लोकोंमें ‘परम दिव्य पुरुष’ के नामसे कहा है, उसी अधियज्ञ पुरुषको यहाँ ‘अव्यक्त’ और ‘अक्षर’ कहा है।
-
-[३]:जो मुक्ति सर्वोत्तम प्राप्य वस्तु है, जिसे प्राप्त कर लेनेके बाद और कुछ भी प्राप्त करना शेष नहीं रह जाता, उसका नाम ‘परम गति’ है। इसलिये जिस निर्गुण-निराकार परमात्माको ‘परम अक्षर’ और ‘ब्रह्म’ कहते हैं, उसी सच्चिदानन्दघन ब्रह्मको ‘परम गति’ कहा गया है (गीता ८।१३)।
-
-[४]:अभिप्राय यह है कि भगवान्‌के नित्य धामकी, भगवद्भावकी और भगवान्‌के स्वरूपकी प्राप्तिमें कोई वास्तविक भेद नहीं है। इसी तरह अव्यक्त अक्षरकी प्राप्तिमें तथा परमगतिकी प्राप्तिमें और भगवान्‌की प्राप्तिमें भी वस्तुतः कोई भेद नहीं है। साधनाके भेदसे साधकोंकी दृष्टिमें फलका भेद है। इसी कारण उसका भिन्न-भिन्न नामोंसे वर्णन किया गया है। यथार्थमें वस्तुगत कुछ भी भेद न होनेके कारण यहाँ उन सबकी एकता दिखलायी गयी है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अव्यक्तो न व्यज्यत इति दृश्यत्वं निरस्तम्। अक्षरोऽश्नुते व्याप्नोतीति त्रिविधपरिच्छेदशून्यत्वमुक्तम्। तं भावं परमां गतिम्। ब्रह्मलोकान्ता गतिरपरमा। कार्यत्वात्। इयं तु परमा। कार्यकराणातीतत्वात्। आहुः “एषास्य परमा गतिः” इत्यादयः श्रुतयः। यं भावं प्राप्य न निवर्तन्ते पुनः संसारे न पतन्ति तदिति विधेयापेक्षं क्लीबत्वम्। स एव मम विष्णोः परममुपाध्यस्पृष्टं धाम प्रकाशः “तद्विष्णोः परमं पदम्” इति श्रुतिप्रसिद्धं निष्कलं ब्रह्म ॥२१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया।  
-यस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम् ॥ २२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/19_bhUtagrAmaH_sa/)
 
-पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया।  
-यस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम् ॥ २२ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/19_bhUtagrAmaH_sa.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/19_bhUtagrAmaH_sa.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/19_bhUtagrAmaH_sa.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/19_bhUtagrAmaH_sa.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.20" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/20_parastasmAttu.md">
 
-हे पार्थ! जिस परमात्माके अन्तर्गत सर्वभूत हैं और जिस सच्चिदानन्दघन परमात्मासे यह सब जगत् परिपूर्ण है,[५] वह सनातन अव्यक्त परम पुरुष तो अनन्यभक्तिसे ही प्राप्त होनेयोग्य है[६]॥२२॥  
-सम्बन्ध—अर्जुनके सातवें प्रश्नका उत्तर देते हुए भगवान्‌ने अन्तकालमें किस प्रकार मनुष्य परमात्माको प्राप्त होता है, यह बात भलीभाँति समझायी। प्रसंगवश यह बात भी कही कि भगवत्प्राप्ति न होनेपर ब्रह्मलोकतक पहुँचकर भी जीव आवागमनके चक्करसे नहीं छूटता; परंतु वहाँ यह बात नहीं कही गयी कि जो वापस न लौटनेवाले स्थानको प्राप्त होते हैं, वे किस रास्तेसे और कैसे जाते हैं तथा इसी प्रकार जो वापस लौटनेवाले स्थानोंको प्राप्त होते हैं, वे किस रास्तेसे जाते हैं। अतः उन दोनों मार्गोंका वर्णन करनेके लिये भगवान् प्रस्तावना करते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.20 …{Loading}…</h2></summary>
 
-[५]:जैसे वायु, तेज, जल और पृथ्वी—चारों भूत आकाशके अन्तर्गत हैं, आकाश ही उनका एकमात्र कारण और आधार है, उसी प्रकार समस्त चराचर प्राणी अर्थात् सारा जगत् परमेश्वरके ही अन्तर्गत है, परमेश्वरसे ही उत्पन्न है और परमेश्वरके ही आधारपर स्थित है तथा जिस प्रकार वायु, तेज, जल, पृथ्वी—इन सबमें आकाश व्याप्त है, उसी प्रकार यह सारा जगत् अव्यक्त परमेश्वरसे व्याप्त है, यही बात गीताके नवम अध्यायके चौथे, पाँचवें और छठे श्लोकोंमें विस्तारपूर्वक दिखलायी गयी है।
+**परस्** तस्मात् तु भावोऽन्यो  
+**ऽव्यक्तो, ऽव्यक्तात् सनातनः**।  
+यः स सर्वेषु भूतेषु  
+नश्यत्सु न विनश्यति॥8.20॥
 
-[६]:सर्वाधार, सर्वान्तर्यामी, सर्वशक्तिमान्, परम पुरुष परमेश्वरमें ही सब कुछ समर्पण करके उनके विधानमें सदा परम संतुष्ट रहना और सब प्रकारसे अनन्य प्रेमपूर्वक नित्य-निरन्तर उनका स्मरण करना ही अनन्यभक्ति है। इस अनन्य-भक्तिके द्वारा साधक अपने उपास्यदेव परमेश्वरके गुण, स्वभाव और तत्त्वको भलीभाँति जानकर उनमें तन्मय हो जाता है और शीघ्र ही उनका साक्षात्कार करके कृतकृत्य हो जाता है। यही साधकका उन परमेश्वरको प्राप्त कर लेना है।
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवं ज्ञेयं प्रत्यगभिन्नं ब्रह्मोक्त्वा जगत्कारणमुपासनीयमितोऽन्यदित्याह -- पुरुष इति। तुशब्दः पूर्ववैलक्षण्यद्योतनार्थः। हे पार्थ योयं भक्त्या आराधनेन। उपासनेनेतियावत्। कीदृश्या। अनन्यया नास्त्यन्यो यस्यां सा तया उपास्योपासकभेदमन्तरेणाहङ्ग्रहरूपयेत्यर्थः। तया भक्त्या यो लभ्यः स परः पूर्वोक्तादव्यावृत्ताननुगतादक्षरादन्यः कारणात्मेति यावत्। लभ्यत्वादेवास्यान्यत्वमपि। नह्यात्मा च लभ्यश्चेति युज्यते। अस्य कारणत्वमेवाह -- यस्येति। यस्य पुरुषस्यान्तःस्थानि बीजे द्रुम इव सर्वाणि वियदादीनि स्थावरजङ्गमानि च येन च इदं सर्वं ततं व्याप्तमुपादानत्वात् स भक्त्या लभ्यत इति योजना ॥२२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः।  
-प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ ॥ २३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/20_parastasmAttu/)
 
-There is, however, another entity, unmanifest and eternal, which is beyond that unmanifest, and which is not destroyed when all the entities are destroyed. It is said to be unmanifest and indestructible. They call it the highest goal, attaining which no one hath to come back. That is my Supreme seat. That Supreme Being, O son of Pritha, He within whom are all entities, and by whom all this is permeated, is to be attained by reverence undirected to any other object. I will tell thee the times, O bull of Bharata's race, in which devotees departing (from this life) go, never to return, or to return. The fire, the Light, the day, the lighted fortnight, the six months of the northern solstice, departing from here, the persons knowing Brahma go through this path to Brahma.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/20_parastasmAttu.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/20_parastasmAttu.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/20_parastasmAttu.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/20_parastasmAttu.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.21" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/21_avyakto-xara.md">
 
-यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः।  
-प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ ॥ २३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.21 …{Loading}…</h2></summary>
+
+अव्यक्तो **ऽक्षर** इत्य् उक्तस्  
+तमाहुः परमां गतिम्।  
+यं प्राप्य न निवर्तन्ते  
+तद् धाम परमं मम॥8.21॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! जिस कालमें[१] शरीर त्यागकर गये हुए योगीजन[२] तो वापस न लौटनेवाली गतिको और जिस कालमें गये हुए वापस लौटनेवाली गतिको ही प्राप्त होते हैं, उस कालको अर्थात् दोनों मार्गोंको कहूँगा॥२३॥
-
-[१]:यहाँ ‘काल’ शब्द उस मार्गका वाचक है, जिसमें कालाभिमानी भिन्न-भिन्न देवताओंका अपनी-अपनी सीमातक अधिकार है; क्योंकि इस अध्यायके छब्बीसवें श्लोकमें इसीको ‘शुक्ल’ और ‘कृष्ण’ दो प्रकारकी ‘गति’के नामसे और सत्ताईसवें श्लोकमें ‘सृति’ के नामसे कहा है। वे दोनों ही शब्द मार्गवाचक हैं। इसके सिवा ‘अग्निः’, ‘ज्योतिः’ और ‘धूमः’ पद भी समयवाचक नहीं हैं। अतएव चौबीसवें और पचीसवें श्लोकोंमें आये हुए ‘तत्र’ पदका अर्थ ‘समय’ मानना उचित नहीं होगा। इसीलिये यहाँ ‘काल’ शब्दका अर्थ कालाभिमानी देवताओंसे सम्बन्ध रखनेवाला ‘मार्ग’ मानना ही ठीक है। संसारमें लोग जो दिन, शुक्लपक्ष और उत्तरायणके समय मरना अच्छा समझते हैं, यह समझना भी एक प्रकारसे ठीक ही है; क्योंकि उस समय उस-उस कालाभिमानी देवताओंके साथ तत्काल सम्बन्ध हो जाता है। अतः उस समय मरनेवाला योगी गन्तव्य स्थानतक शीघ्र और सुगमतासे पहुँच जाता है। पर इससे यह नहीं समझ लेना चाहिये कि रात्रिके समय मरनेवाला तथा कृष्णपक्षमें और दक्षिणायनके छः महीनोंमें मरनेवाला अर्चिमार्गसे नहीं जाता; बल्कि यह समझना चाहिये कि चाहे जिस समय मरनेपर भी, वह जिस मार्गसे जानेका अधिकारी होगा, उसी मार्गसे जायगा।
-
-[२]:‘योगीजन’ से यह बात समझनी चाहिये कि जो साधारण मनुष्य इसी लोकमें एक योनिसे दूसरी योनिमें बदलनेवाले हैं या जो नरकादिमें जानेवाले हैं, उनकी गतिका यहाँ वर्णन नहीं है।
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_अग्निर्ज्योतिरहः_ ३ ४_ शुक्लः_ ५_ षण्मासा उत्तरायणम्_ ६_।_
-
-[३]:यहाँ ‘ज्योतिः’ पद ‘अग्निः’ का विशेषण है और ‘अग्निः’ पद अग्नि-अभिमानी देवताका वाचक है। उपनिषदोंमें इसी देवताको ‘अर्चिः’ कहा गया है। इसका स्वरूप दिव्य प्रकाशमय है, पृथ्वीके ऊपर समुद्रसहित सब देशमें इसका अधिकार है तथा उत्तरायण-मार्गमें जानेवाले अधिकारीका दिनके अभिमानी देवतासे सम्बन्ध करा देना ही इसका काम है। उत्तरायण मार्गसे जानेवाला जो उपासक रात्रिमें शरीर त्याग करता है, उसे यह रातभर अपने अधिकारमें रखकर दिनके उदय होनेपर दिनके अभिमानी देवताके अधीन कर देता है और जो दिनमें मरता है, उसे तुरंत ही दिनके अभिमानी देवताको सौंप देता है।
-
-[४]:‘अहः’ पद दिनके अभिमानी देवताका वाचक है, इसका स्वरूप अग्नि-अभिमानी देवताकी अपेक्षा बहुत अधिक दिव्य प्रकाशमय है। जहाँतक पृथ्वी-लोककी सीमा है अर्थात् जितनी दूरतक आकाशमें पृथ्वीके वायुमण्डलका सम्बन्ध है, वहाँतक इसका अधिकार है और उत्तरायणमार्गमें जानेवाले उपासकको शुक्लपक्षके अभिमानी देवतासे सम्बन्ध करा देना ही इसका काम है। अभिप्राय यह है कि उपासक यदि कृष्णपक्षमें मरता है तो शुक्लपक्ष आनेतक उसे यह अपने अधिकारमें रखकर और यदि शुक्लपक्षमें मरता है तो तुरंत ही अपनी सीमातक ले जाकर उसे शुक्लपक्षके अभिमानी देवतासे अधीन कर देता है।
-
-[५]:‘शुक्लः’ पद शुक्लपक्षाभिमानी देवताका वाचक है। इसका स्वरूप दिनके अभिमानी देवतासे भी अधिक दिव्य प्रकाशमय है। भूलोककी सीमासे बाहर अन्तरिक्षलोकमें—जिन पितृ-लोकोंमें पंद्रह दिनके दिन और उतने ही समयकी रात्रि होती है, वहाँतक इसका अधिकार है और उत्तरायणमार्गसे जानेवाले अधिकारीको अपनी सीमासे पार करके उत्तरायणके अभिमानी देवताके अधीन कर देना इसका काम है। यह भी पहलेवालोंकी भाँति यदि साधक दक्षिणायनमें इसके अधिकारमें आता है तो उत्तरायणका समय आनेतक उसे अपने अधिकारमें रखकर और यदि उत्तरायणमें आता है तो तुरंत ही अपनी सीमासे पार करके उत्तरायण-अभिमानी देवताके अधिकारमें सौंप देता है।
-
-[६]:जिन छः महीनोंमें सूर्य उत्तर दिशाकी ओर चलते रहते हैं, उस छमाहीको उत्तरायण कहते हैं। उस उत्तरायण-कालाभिमानी देवताका वाचक यहाँ ‘षण्मासा उत्तरायणम्’ पद है। इसका स्वरूप शुक्लपक्षाभिमानी देवतासे भी बढ़कर दिव्य प्रकाशमय है। अन्तरिक्षलोकके ऊपर जिन देवताओंके लोकोंमें छः महीनोंके दिन एवं उतने ही समयकी रात्रि होती है, वहाँतक इसका अधिकार है और उत्तरायणमार्गसे परमधामको जानेवाले अधिकारीको अपनी सीमासे पार करके, उपनिषदोंमें वर्णित—(छान्दोग्य उप० ४।१५।५ तथा ५।१०।१, २; बृहदारण्यक उप० ६।२।१५) संवत्सरके अभिमानी देवताके पास पहुँचा देना इसका काम है। वहाँसे आगे संवत्सरका अभिमानी देवता उसे सूर्यलोकमें पहुँचाता है। वहाँसे क्रमशः आदित्याभिमानी देवता चन्द्राभिमानी देवताके अधिकारमें और वह विद्युत्-अभिमानी देवताके अधिकारमें पहुँचा देता है। फिर वहाँपर भगवान्‌के परमधामसे भगवान्‌के पार्षद आकर उसे परमधाममें ले जाते हैं और तब उसका भगवान्‌से मिलन हो जाता है।
-
-ध्यान रहे कि इस वर्णनमें आया हुआ ‘चन्द्र’ शब्द हमें दीखनेवाले चन्द्रलोकका और उसके अभिमानी देवताका वाचक नहीं है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-पूर्वोक्तानामोङ्कारद्वारा सगुणब्रह्मविदां क्रममुक्तिभाजां ब्रह्मप्रतिपत्तये उत्तरो मार्गो वक्तव्य इत्यत आह -- यत्रेति। आवृत्तिमार्गोपन्यासोऽनावृत्तिमार्गस्तुत्यर्थः। योगिन इति। योगिनः कर्मिणश्चोच्यन्ते तेषां यथायोगं मार्गद्वयविभागः। शेषं स्पष्टम् ॥२३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः ॥ २४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/21_avyakto-xara/)
 
-तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः ॥ २४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/21_avyakto-xara.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/21_avyakto-xara.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/21_avyakto-xara.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/21_avyakto-xara.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.22" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/22_puruShaH_sa.md">
 
-जिस मार्गमें ज्योतिर्मय अग्नि अभिमानी देवता है, दिनका अभिमानी देवता है, शुक्लपक्षका अभिमानी देवता है और उत्तरायणके छः महीनोंका अभिमानी देवता है, उस मार्गमें मरकर गये हुए ब्रह्मवेत्ता[१] योगीजन उपर्युक्त देवताओंद्वारा क्रमसे ले जाये जाकर ब्रह्मको[२] प्राप्त होते हैं॥२४॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.22 …{Loading}…</h2></summary>
 
-[१]:इस श्लोकमें ‘ब्रह्मविदः’ पद निर्गुण ब्रह्मके तत्त्वको या सगुण परमेश्वरके गुण, प्रभाव, तत्त्व और स्वरूपको शास्त्र और आचार्योंके उपदेशानुसार श्रद्धापूर्वक परोक्षभावसे जाननेवाले उपासकोंका तथा निष्कामभावसे कर्म करनेवाले कर्मयोगियोंका वाचक है। यहाँका ‘ब्रह्मविदः’ पद परब्रह्म परमात्माको प्राप्त ज्ञानी महात्माओंका वाचक नहीं है; क्योंकि उनके लिये एक स्थानसे दूसरे स्थानमें गमनका वर्णन उपयुक्त नहीं है। श्रुतिमें भी कहा है—‘न तस्य प्राणा ह्युत्क्रामन्ति’ (बृहदारण्यक उप० ४।४।६), ‘अत्रैव समवलीयन्ते’ (बृहदारण्यक उप० ३।२।११), ‘ब्रह्मैव सन् ब्रह्माप्येति’ (बृहदारण्यक उप० ४।४।६) अर्थात् ‘क्योंकि उसके प्राण उत्क्रान्तिको नहीं प्राप्त होते—शरीरसे निकलकर अन्यत्र नहीं जाते’, ‘यहींपर लीन हो जाते हैं’, ‘वह ब्रह्म हुआ ही ब्रह्मको प्राप्त कर लेता है।’
+**पुरुषः स परः** पार्थ  
+भक्त्या लभ्यस् त्व् अनन्यया।  
+यस्यान्तःस्थानि भूतानि,  
+येन सर्वम् इदं ततम्॥8.22॥
 
-[२]:यहाँ ‘ब्रह्म’ शब्द सगुण परमेश्वरका वाचक है। उनके कभी नाश न होनेवाले नित्य धाममें, जिसे सत्यलोक, परमधाम, साकेतलोक, गोलोक, वैकुण्ठलोक आदि नामोंसे कहा है, पहुँचकर भगवान्‌को प्रत्यक्ष कर लेना ही उनको प्राप्त होना है।
 </details>
 
-<details><summary>Misc Detail</summary>
-
-_धूमो_ ३_ रात्रिस्तथा_ ४_ कृष्णः_ ५_ षण्मासा दक्षिणायनम्_ ६_।_
-
-[३]:यहाँ ‘धूमः’ पद धूमाभिमानी देवताका अर्थात् अन्धकारके अभिमानी देवताका वाचक है। उसका स्वरूप अन्धकारमय होता है। अग्नि-अभिमानी देवताकी भाँति पृथ्वीके ऊपर समुद्रसहित समस्त देशमें इसका भी अधिकार है तथा दक्षिणायन-मार्गसे जानेवाले साधकोंको रात्रि-अभिमानी देवताके पास पहुँचा देना इसका काम है। दक्षिणायन-मार्गसे जानेवाला जो साधक दिनमें मर जाता है उसे यह दिनभर अपने अधिकारमें रखकर रात्रिका आरम्भ होते ही रात्रि-अभिमानी देवताको सौंप देता है और जो रात्रिमें मरता है, उसे तुरंत ही रात्रि-अभिमानी देवताके अधीन कर देता है।
-
-[४]:यहाँ ‘रात्रिः’ पदको भी रात्रिके अभिमानी देवताका ही वाचक समझना चाहिये। इसका स्वरूप अन्धकारमय होता है। दिनके अभिमानी देवताकी भाँति इसका अधिकार भी जहाँतक पृथ्वीलोककी सीमा है, वहाँतक है। भेद इतना ही है कि पृथ्वीलोकमें जिस समय जहाँ दिन रहता है, वहाँ दिनके अभिमानी देवताका अधिकार रहता है और जिस समय जहाँ रात्रि रहती है, वहाँ रात्रि-अभिमानी देवताका अधिकार रहता है। दक्षिणायन-मार्गसे जानेवाले साधकको पृथ्वीलोककी सीमासे पार करके अन्तरिक्षमें कृष्णपक्षके अभिमानी देवताके अधीन कर देना इसका काम है। यदि वह साधक शुक्लपक्षमें मरता है, तब तो उसे कृष्णपक्षके आनेतक अपने अधिकारमें रखकर और यदि कृष्णपक्षमें मरता है तो तुरंत ही अपने अधिकारसे पार करके कृष्णपक्षाभिमानी देवताके अधीन कर देता है।
-
-[५]:कृष्णपक्षाभिमानी देवताका वाचक यहाँ ‘कृष्णः’ पद है। इसका स्वरूप भी अन्धकारमय होता है। पृथ्वी-मण्डलकी सीमाके बाहर अन्तरिक्षलोकमें, जिन पितृलोकोंमें पंद्रह दिनका दिन और उतने ही समयकी रात्रि होती है, वहाँतक इसका भी अधिकार है। भेद इतना ही है कि जिस समय जहाँ उस लोकमें शुक्लपक्ष रहता है, वहाँ शुक्लपक्षाभिमानी देवताका अधिकार रहता है और जहाँ कृष्णपक्ष रहता है, वहाँ कृष्णपक्षाभिमानी देवताका अधिकार रहता है। दक्षिणायन-मार्गसे स्वर्गमें जानेवाले साधकोंको दक्षिणायनाभिमानी देवताके अधीन कर देना इसका काम है। जो दक्षिणायन-मार्गका अधिकारी साधक उत्तरायणके समय इसके अधिकारमें आता है, उसे दक्षिणायनका समय आनेतक अपने अधिकारमें रखकर और जो दक्षिणायनके समय आता है, उसे तुरंत ही यह अपने अधिकारसे पार करके दक्षिणायनाभिमानी देवताके पास पहुँचा देता है।
-
-[६]:जिन छः महीनोंमें सूर्य दक्षिण दिशाकी ओर चलते रहते हैं, उस छमाहीको दक्षिणायन कहते हैं। उसके अभिमानी देवताका वाचक यहाँ ‘दक्षिणायनम्’ पद है। इसका स्वरूप भी अन्धकारमय होता है। अन्तरिक्षलोकके ऊपर जिन देवताओंके लोकोंमें छः महीनोंका दिन और छः महीनोंकी रात्रि होती है, वहाँतक इसका भी अधिकार है। भेद इतना ही है कि उत्तरायणके छः महीनोंमें उसके अभिमानी देवताका वहाँ अधिकार रहता है और दक्षिणायनके छः महीनोंमें इसका अधिकार रहता है। दक्षिणायन-मार्गसे स्वर्गमें जानेवाले साधकोंको अपने अधिकारसे पार करके उपनिषदोंमें वर्णित पितृलोकाभिमानी देवताके अधिकारमें पहुँचा देना इसका काम है। वहाँसे पितृलोकाभिमानी देवता साधकको आकाशाभिमानी देवताके पास और वह आकाशाभिमानी देवता चन्द्रमाके लोकमें पहुँचा देता है (छान्दोग्य उप० ५।१०।४ बृहदारण्यक उप० ६।२।१६)। यहाँ चन्द्रमाका लोक उपलक्षणमात्र है; अतः ब्रह्माके लोकतक जितने भी पुनरागमनशील लोक हैं, चन्द्रलोकसे उन सभीको समझ लेना चाहिये।
-
-ध्यान रहे कि उपनिषदोंमें वर्णित यह पितृलोक वह पितृलोक नहीं है, जो अन्तरिक्षके अन्तर्गत है और जहाँ पंद्रह दिनका दिन और उतने ही समयकी रात्रि होती है।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम्।  
-तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः ॥२४॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-तत्रोपासकानां देवयानं पन्थानमाह -- अग्निरिति। अग्निर्ज्योतिरित्यर्चिरभिमानिनी देवता लक्ष्यते। एवमहरित्यहरभिमानिनी। एवं शुक्लपक्षस्य षष्ठमाससम्मितोत्तरायणस्य चाभिमानिन्यौ देवते एव। एतच्चान्यासामप्युपलक्षणम्। तत्र प्रयाता उत्क्रान्ता ब्रह्मकार्यं ब्रह्मतद्वारा परं च गच्छन्ति। ब्रह्मविदो ब्रह्मोपासका जनाः ॥२४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते ॥ २५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/22_puruShaH_sa/)
 
-Smoke, night, also the dark-fortnight (and) the six months of the southern solstice, (departing) through this path, devotee, attaining to the lunar light, returneth.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/22_puruShaH_sa.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/22_puruShaH_sa.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/22_puruShaH_sa.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/22_puruShaH_sa.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.23" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/23_yatra_kAle.md">
 
-तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते ॥ २५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.23 …{Loading}…</h2></summary>
+
+यत्र काले त्व् **अनावृत्तिम्  
+आवृत्तिं** चैव योगिनः।  
+प्रयाता **यान्ति** तं **कालं**  
+**वक्ष्यामि** भरतर्षभ॥8.23॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जिस मार्गमें धूमाभिमानी देवता है, रात्रि-अभिमानी देवता है तथा कृष्णपक्षका अभिमानी देवता है और दक्षिणायनके छः महीनोंका अभिमानी देवता है, उस मार्गमें मरकर गया हुआ सकाम कर्म करनेवाला योगी[१] उपर्युक्त देवताओंद्वारा क्रमसे ले गया हुआ चन्द्रमाकी ज्योतिको[२] प्राप्त होकर स्वर्गमें अपने शुभकर्मोंका फल भोगकर वापस आता है[३]॥२५॥
-
-[१]:स्वर्गादिके लिये पुण्यकर्म करनेवाला पुरुष भी अपनी ऐहिक भोगोंकी प्रवृत्तिका निरोध करता है, इस दृष्टिसे उसे भी ‘योगी’ कहना उचित है। इसके सिवा योगभ्रष्ट पुरुष भी इस मार्गसे स्वर्गमें जाकर वहाँ कुछ कालतक निवास करके वापस लौटते हैं। वे भी इसी मार्गसे जानेवालोंमें हैं। अतः उनको ‘योगी’ कहना उचित ही है। यहाँ ‘योगी’ शब्दका प्रयोग करके यह बात भी दिखलायी गयी है कि यह मार्ग पापकर्म करनेवाले तामस मनुष्योंके लिये नहीं है, उच्च लोकोंकी प्राप्तिके अधिकारी शास्त्रीय कर्म करनेवाले पुरुषोंके लिये ही है (गीता २।४२, ४३, ४४ तथा ९।२०, २१ आदि)।
-
-[२]:चन्द्रमाके लोकमें उसके अभिमानी देवताका स्वरूप शीतल प्रकाशमय है। उसीके-जैसे प्रकाशमय स्वरूपका नाम ‘ज्योति’ है और वैसे ही स्वरूपको प्राप्त हो जाना—चन्द्रमाकी ज्योतिको प्राप्त होना है। वहाँ जानेवाला साधक उस लोकमें शीतल प्रकाशमय दिव्य देवशरीर पाकर अपने पुण्यकर्मोंके फलस्वरूप दिव्य भोगोंको भोगता है।
-
-[३]:चन्द्रमाकी ज्योतिको प्राप्त होकर वहाँ रहनेका नियत समय समाप्त हो जानेपर इस मृत्युलोकमें वापस आ जाना ही वहाँसे लौटना है। जिन कर्मोंके फलस्वरूप स्वर्ग और वहाँके भोग प्राप्त होते हैं, उनका भोग समाप्त हो जानेसे जब वे क्षीण हो जाते हैं, तब प्राणीको बाध्य होकर वहाँसे वापस लौटना पड़ता है। वह चन्द्रलोकसे आकाशमें आता है, वहाँसे वायुरूप हो जाता है, फिर धूमके आकारमें परिणत हो जाता है, धूमसे बादलमें आता है, बादलसे मेघ बनता है, इसके अनन्तर जलके रूपमें पृथ्वीपर बरसता है, वहाँ गेहूँ, जौ, तिल, उड़द आदि बीजोंमें या वनस्पतियोंमें प्रविष्ट होता है। उनके द्वारा पुरुषके वीर्यमें प्रविष्ट होकर स्त्रीकी योनिमें सींचा जाता है और अपने कर्मानुसार योनिको पाकर जन्म ग्रहण करता है। (छान्दोग्य उप० ५।१०।५, ६, ७; बृहदारण्यक उप० ६।२।१६)।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम्।  
-तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते ॥२५॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एतेन च धूमो रात्रिरित्येषोऽपि धूमादिमार्गः कर्मिणामपक्वयोगिनां चोचित आवृत्तिफलश्च व्याख्यातः ॥२५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते।  
-एकया यात्य्-अनावृत्तिमन्ययाऽऽवर्तते पुनः ॥ २६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/23_yatra_kAle/)
 
-The bright and the dark, these two paths, are regarded to be the eternal (two paths) of the universe. By the one, (one) goeth never to return; by the other, one (going) cometh back. Knowing these two paths, O son of Pritha, no devotee is deluded.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/23_yatra_kAle.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/23_yatra_kAle.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/23_yatra_kAle.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/23_yatra_kAle.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.24" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/24_agnirjyotirahaH_s.md">
 
-शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते।  
-एकया यात्यनावृत्तिमन्ययाऽऽवर्तते पुनः ॥ २६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.24 …{Loading}…</h2></summary>
+
+अग्निर्+++(→तापयुक्तः)+++ ज्योतिर् अहः शुक्लः,  
+षण्-मासा उत्तरायणम्।  
+तत्र प्रयाता **गच्छन्ति**  
+**ब्रह्म** ब्रह्मविदो जनाः॥8.24॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-क्योंकि जगत्‌के ये दो प्रकारके—शुक्ल और कृष्ण अर्थात् देवयान और पितृयान मार्ग सनातन माने गये हैं।[४] इनमें एकके द्वारा गया हुआ[५]—जिससे वापस नहीं लौटना पड़ता, उस परम गतिको प्राप्त होता है और दूसरेके द्वारा गया हुआ[६] फिर वापस आता है अर्थात् जन्म-मृत्युको प्राप्त होता है॥२६॥
-
-[४]:चौरासी लाख योनियोंमें भटकते-भटकते कभी-न-कभी भगवान् दया करके जीवमात्रको मनुष्यशरीर देकर अपने तथा देवताओंके लोकोंमें जानेका सुअवसर देते हैं। उस समय यदि वह जीवनका सदुपयोग करे तो दोनोंमेंसे किसी एक मार्गके द्वारा गन्तव्य स्थानको अवश्य प्राप्त कर सकता है। अतएव प्रकारान्तरसे प्राणिमात्रके साथ इन दोनों मार्गोंका सम्बन्ध है। ये मार्ग सदासे ही समस्त प्राणियोंके लिये हैं और सदैव रहेंगे। इसीलिये इनको शाश्वत कहा है। यद्यपि महाप्रलयमें जब समस्त लोक भगवान्‌में लीन हो जाते हैं, उस समय ये मार्ग और इनके देवता भी लीन हो जाते हैं, तथापि जब पुनः सृष्टि होती है, तब पूर्वकी भाँति ही इनका पुनः निर्माण हो जाता है। अतः इनको ‘शाश्वत’ कहनेमें कोई दोष नहीं है।
-
-[५]:अर्थात् इसी अध्यायके २४वें श्लोकके अनुसार अर्चिमार्गसे गया हुआ योगी।
-
-[६]:अर्थात् इसी अध्यायके २५वें श्लोकके अनुसार धूममार्गसे गया हुआ सकाम कर्मी।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-उक्तौ मार्गावुपसंहरति -- शुक्लेति। शुक्ला ज्ञानहेतुत्वादर्चिरादिगतिः तदभावात्कृष्णा धूमादिगतिः। एकया शुक्लया। अन्यया कृष्णया ॥२६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नैते सृती पार्थ जानन् योगी मुह्यति कश्चन।  
-तस्मात् सर्वेषु कालेषु योगयुक्तो भवार्जुन ॥ २७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/24_agnirjyotirahaH_s/)
 
-Therefore, at all times, be endued with devotion, O Arjuna.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/24_agnirjyotirahaH_s.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/24_agnirjyotirahaH_s.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/24_agnirjyotirahaH_s.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/24_agnirjyotirahaH_s.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.25" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/25_dhUmo_rAtristathA.md">
 
-नैते सृती पार्थ जानन् योगी मुह्यति कश्चन।  
-तस्मात् सर्वेषु कालेषु योगयुक्तो भवार्जुन ॥ २७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.25 …{Loading}…</h2></summary>
+
+धूमो रात्रिस्, तथा कृष्णः,  
+षण्मासा दक्षिणायनम्।  
+तत्र **चान्द्रमसं ज्योतिर्**  
+योगी प्राप्य **निवर्तते**॥8.25॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+</div>
 
-हे पार्थ! इस प्रकार इन दोनों मार्गोंको तत्त्वसे जानकर कोई भी योगी मोहित नहीं होता।[७] इस कारण हे अर्जुन! तू सब कालमें समबुद्धिरूप योगसे युक्त हो[८] अर्थात् निरन्तर मेरी प्राप्तिके लिये साधन करनेवाला हो॥२७॥
+<details><summary>सर्वाष् टीकाः</summary>
 
-[७]:योगसाधनामें लगा हुआ भी मनुष्य इन मार्गोंका तत्त्व न जाननेके कारण स्वभाववश इस लोक या परलोकके भोगोंमें आसक्त होकर साधनसे भ्रष्ट हो जाता है, यही उसका मोहित होना है; किंतु जो इन दोनों मार्गोंको तत्त्वसे जानता है, वह फिर ब्रह्मलोकपर्यन्त समस्त लोकोंके भोगोंको नाशवान् और तुच्छ समझ लेनेके कारण किसी भी प्रकारके भोगोंमें आसक्त नहीं होता एवं निरन्तर परमेश्वरकी प्राप्तिके ही साधनमें लगा रहता है। यही उसका मोहित न होना है।
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/25_dhUmo_rAtristathA/)
 
-[८]:यहाँ भगवान्‌ने जो अर्जुनको सब कालमें योगयुक्त होनेके लिये कहा है, इसका यह भाव है कि मनुष्य-जीवन बहुत थोड़े ही दिनोंका है, मृत्युका कुछ भी पता नहीं है कि कब आ जाय। यदि अपने जीवनके प्रत्येक क्षणको साधनमें लगाये रखनेका प्रयत्न नहीं किया जायगा तो साधन बीच-बीचमें छूटता रहेगा और यदि कहीं साधनहीन अवस्थामें मृत्यु हो जायगी तो योगभ्रष्ट होकर पुनः जन्म ग्रहण करना पड़ेगा। अतएव मनुष्यको भगवत्प्राप्तिके साधनमें नित्य-निरन्तर लगे ही रहना चाहिये।
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/25_dhUmo_rAtristathA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/25_dhUmo_rAtristathA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/25_dhUmo_rAtristathA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/25_dhUmo_rAtristathA.md"></div>
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.26" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/26_shuklakRShNe_gatI.md">
 
-एते सृती मार्गौ आवृत्त्यनावृत्तिफले जानन् योगी न मुह्यति। योगभ्रष्टोऽयतिरल्पप्रयत्नश्च योगी न भवति कश्चन कोऽपि। यस्मादेवं तस्मात्सर्वेष्वित्यादि स्पष्टम् ॥२७॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.26 …{Loading}…</h2></summary>
+
+शुक्ल-कृष्णे **गती** ह्येते  
+जगतः **शाश्वते मते**।  
+एकया यात्य् अनावृत्तिम्  
+अन्ययाऽऽवर्तते पुनः॥8.26॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/26_shuklakRShNe_gatI/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/26_shuklakRShNe_gatI.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/26_shuklakRShNe_gatI.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/26_shuklakRShNe_gatI.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/26_shuklakRShNe_gatI.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.27" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/27_naite_sRtI.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.27 …{Loading}…</h2></summary>
+
+नैते **सृती** पार्थ **जानन्**  
+**योगी मुह्यति** कश्चन।  
+तस्मात् सर्वेषु कालेषु  
+**योग-युक्तो भवार्जुन**॥8.27॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/27_naite_sRtI/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/27_naite_sRtI.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/27_naite_sRtI.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/27_naite_sRtI.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/27_naite_sRtI.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 8.28" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/08_axara-para-brahma-yo/28_vedeShu_yajneShu.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 8.28 …{Loading}…</h2></summary>
 
 वेदेषु यज्ञेषु तपःसु चैव  
-दानेषु यत् पुण्यफलं प्रदिष्टम्।  
-अत्येति तत्सर्वमिदं विदित्वा  
-योगी परं स्थानमुपैति चाद्यम् ॥ २८ ॥
+दानेषु यत् **पुण्य-फलं** प्रदिष्टम्।  
+**अत्येति** तत्-सर्वम् **इदं विदित्वा**  
+योगी **परं स्थानम् उपैति** चाद्यम्॥8.28॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/08_axara-para-brahma-yo/28_vedeShu_yajneShu/)
 
-The meritorious fruit that is prescribed for the (study of the) Vedas, for sacrifices, for ascetic austerities and for gifts, a devotee knowing all this (that hath been said here), attaineth to it all, and (also) attaineth the Supreme and Primeval seat.'
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/28_vedeShu_yajneShu.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/28_vedeShu_yajneShu.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/28_vedeShu_yajneShu.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/28_vedeShu_yajneShu.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-वेदेषु यज्ञेषु तपःसु चैव  
-दानेषु यत् पुण्यफलं प्रदिष्टम्।  
-अत्येति तत्सर्वमिदं विदित्वा  
-योगी परं स्थानमुपैति चाद्यम् ॥ २८ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-योगी पुरुष इस रहस्यको तत्त्वसे जानकर[१] वेदोंके पढ़नेमें तथा यज्ञ, तप और दानादिके करनेमें जो पुण्यफल कहा है, उस सबको निःसंदेह उल्लंघन कर जाता है[२] और सनातन परम पदको प्राप्त होता है॥२८॥
-
-[१]:इस अध्यायमें वर्णित शिक्षाको अर्थात् भगवान्‌के सगुण-निर्गुण और साकार-निराकार स्वरूपकी उपासनाको, भगवान्‌के गुण, प्रभाव और माहात्म्यको एवं किस प्रकार साधन करनेसे मनुष्य परमात्माको प्राप्त कर सकता है, कहाँ जाकर मनुष्यको लौटना पड़ता है और कहाँ पहुँच जानेके बाद पुनर्जन्म नहीं होता, इत्यादि जितनी बातें इस अध्यायमें बतलायी गयी हैं, उन सबको भलीभाँति समझ लेना ही उसे तत्त्वसे जानना है।
-
-[२]:यहाँ ‘वेद’ शब्द अंगोंसहित चारों वेदोंका और उनके अनुकूल समस्त शास्त्रोंका, ‘यज्ञ’ शास्त्रविहित पूजन, हवन आदि सब प्रकारके यज्ञोंका, ‘तप’ व्रत, उपवास, इन्द्रियसंयम, स्वधर्मपालन आदि सभी प्रकारके शास्त्रविहित तपोंका और ‘दान’ अन्नदान, विद्यादान, क्षेत्रदान आदि सब प्रकारके शास्त्रविहित दान एवं परोपकारका वाचक है। श्रद्धा-भक्तिपूर्वक सकामभावसे वेद-शास्त्रोंका स्वाध्याय तथा यज्ञ, दान और तप आदि शुभ कर्मोंका अनुष्ठान करनेसे जो पुण्यसंचय होता है, उस पुण्यका जो ब्रह्मलोकपर्यन्त भिन्न-भिन्न देवलोकोंकी और वहाँके भोगोंकी प्राप्तिरूप फल वेद-शास्त्रोंमें बतलाया गया है, वही पुण्यफल है। एवं जो उन सब लोकोंको और उनके भोगोंको क्षणभंगुर तथा अनित्य समझकर उनमें आसक्त न होना और उनसे सर्वथा उपरत हो जाना है, यही उनको उल्लंघन कर जाना है।
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 
@@ -1051,12 +775,9 @@ The meritorious fruit that is prescribed for the (study of the) Vedas, for sacri
 
 इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्भगवद्‌गीतापर्वके अन्तर्गत ब्रह्मविद्या एवं योगशास्त्ररूप श्रीमद्भगवद्‌गीतोपनिषद्, श्रीकृष्णार्जुनसंवादमें अक्षरब्रह्मयोग नामक आठवाँ अध्याय पूरा हुआ॥८॥ भीष्मपर्वमें बत्तीसवाँ अध्याय पूरा हुआ॥३२॥
 </details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-पुनः श्रद्धाभिवृद्धये योगं स्तौति -- वेदेष्विति। वेदेषु सम्यगधीतेषु यज्ञेषु तपःसु च सम्यगनुष्ठितेषु दानेषु च सम्यग्दत्तेषु यत्पुण्यं तत्फलं चेति पुण्यफलं सर्वेषु समुच्चितेषु यत्प्रदिष्टं शास्त्रेषु तत्सर्वं योगी अत्येत्यतिक्रामति कार्यब्रह्मलोकं प्राप्नोतीत्यर्थः। किङ्कृत्वा इदं पूर्वोक्तमुपासनं विदित्वा ज्ञात्वानुष्ठाय च। ततश्च किमित्यत आह -- यत्स्थानं निर्विशेषं ब्रह्मोपैति प्राप्नोति च क्रमेणेत्यर्थः। आद्यं न तु केनचिन्निर्मितम्। तदनेनाध्यायेन ध्येयस्तत्पदार्थो व्याख्यातः। अग्रिमेऽध्याये ज्ञेयं ब्रह्म व्याख्यास्यति॥२८॥
 </details>
-</details>
+
+<details><summary>गोरक्षपुर-टिप्पनी (परिशिष्टम्)</summary>
 
 [१]:उनतीसवें श्लोकमें वर्णित ‘ब्रह्म’, जीवसमुदायरूप ‘अध्यात्म’, भगवान्‌का आदि संकल्परूप ‘कर्म’ तथा उपर्युक्त जडवर्गरूप ‘अधिभूत’, हिरण्यगर्भरूप ‘अधिदैव’ और अन्तर्यामीरूप ‘अधियज्ञ’—सब एक भगवान्‌के ही स्वरूप हैं। यही भगवान्‌का समग्ररूप है। अध्यायके आरम्भमें भगवान्‌ने इसी समग्ररूपको बतलानेकी प्रतिज्ञा की थी। फिर सातवें श्लोकमें ‘मुझसे भिन्न दूसरा कोई भी परम कारण नहीं है’, बारहवेंमें ‘सात्त्विक, राजस और तामसभाव सब मुझसे ही होते हैं’ और उन्नीसवेंमें ‘सब कुछ वासुदेव ही है’ कहकर इसी समग्रका वर्णन किया है तथा यहाँ भी उपर्युक्त शब्दोंसे इसीका वर्णन करके अध्यायका उपसंहार किया गया है। इस समग्रको जान लेना अर्थात् जैसे जलके परमाणु, भाप, बादल, धूम, जल और बर्फ सभी जलस्वरूप ही हैं, वैसे ही ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव और अधियज्ञ—सब कुछ वासुदेव ही हैं—इस प्रकार यथार्थरूपसे अनुभव कर लेना ही समग्र ब्रह्मको या भगवान्‌को जानना है।
-
+</details>

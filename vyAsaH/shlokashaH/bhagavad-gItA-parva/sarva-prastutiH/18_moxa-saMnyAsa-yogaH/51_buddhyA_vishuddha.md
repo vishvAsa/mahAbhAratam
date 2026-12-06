@@ -16,7 +16,7 @@ title = "51 बुद्ध्या विशुद्धया"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/51_buddhyA_vishuddha.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 बुद्ध्या विशुद्धया युक्तो धृत्याऽऽत्मानं नियम्य च।  
 शब्दादीन् विषयांस्त्यक्त्वा रागद्वेषौ व्युदस्य च॥18.51॥
@@ -33,6 +33,7 @@ title = "51 बुद्ध्या विशुद्धया"
 ॥18.51॥ **बुद्ध्या विशुद्धया** यथावस्थितात्म-तत्त्व-विषयया **युक्तः;**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Endowed with a purified understanding' means endowed with the Buddhi capable of understanding the self as it is in reality;
@@ -48,6 +49,7 @@ title = "51 बुद्ध्या विशुद्धया"
 **धृत्यात्मानं नियम्य च**, विषय-विमुखीकरणेन योग-योग्यं मनः कृत्वा;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'subduing the mind by steadiness' means making the mind fit for meditation by turning away from external and internal objects;
@@ -63,6 +65,7 @@ title = "51 बुद्ध्या विशुद्धया"
 **शब्दादीन् विषयान् त्यक्त्वा** असन्निहितान् कृत्वा;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'relinishing sound and other objects of senses' means keeping them far away,
@@ -78,6 +81,7 @@ title = "51 बुद्ध्या विशुद्धया"
 तन्-निमित्तौ **च** राग-द्वेषौ व्युदस्य;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 casting aside love and hate occasioned by them (i.e., the sense objects).
@@ -94,6 +98,7 @@ casting aside love and hate occasioned by them (i.e., the sense objects).
 **विविक्त-सेवी** सर्वैर् ध्यान-विरोधिभिर् विविक्ते देशे वर्तमानः,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Resorting to solitude' means living in a lonely place free from hindrances to meditation;
@@ -108,6 +113,7 @@ casting aside love and hate occasioned by them (i.e., the sense objects).
 **लघ्वाशी** अत्यशनानशन-रहितः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'eat but little' means eating neither too much nor too little;
@@ -122,6 +128,7 @@ casting aside love and hate occasioned by them (i.e., the sense objects).
 **यत-वाक्-काय-मानसः** ध्यानाभिमुखीकृत-काय-वाङ्-मनो-वृत्तिः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'restraining speech, body and mind' means directing the operations of body, speech and mind to meditation;
@@ -139,6 +146,7 @@ casting aside love and hate occasioned by them (i.e., the sense objects).
 **ध्यान-योग-परो नित्यम्** एवं-भूतः सन्न् आप्रयाणाद् अहरहर् ध्यान-योग-परः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'ever engaged in the Yoga of meditation' means being like this, i.e., constantly engaged in the Yoga of meditation day after day until death;
@@ -154,6 +162,7 @@ casting aside love and hate occasioned by them (i.e., the sense objects).
 **वैराग्यं समुपाश्रितः** ध्येय-तत्त्व-व्यतिरिक्त-विषय-दोषावमर्शेन तत्र विरागतां वर्धयन्,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'taking refuge in dispassion' means developing aversion to all objects except the one entity to be meditated upon, by considering the imperfections of all objects and thus cultivating detachment to everything.
@@ -170,6 +179,7 @@ casting aside love and hate occasioned by them (i.e., the sense objects).
 **अहङ्कारम्** अनात्मन्य् आत्माभिमानं, **बलं** तद्-विवृद्धि-हेतु-भूतं वासना-बलं, तन्-निमित्तं **दर्पं कामं क्रोधं परिग्रहं विमुच्य;**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Forsaking 'egoism' means abandoning the tendency to consider what is other than the self, as well as neutralising the power of forcible Vasnas (tendencies) which nourish (egoism), and the resulting pride, desire, wrath and possessiveness.
@@ -190,6 +200,7 @@ Forsaking 'egoism' means abandoning the tendency to consider what is other than 
 **निर्ममः** सर्वेष्व् अनात्मीयेष्व् आत्मीय-बुद्धि-रहितः,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'With no feeling of mine' means free from the notion that what does not belong to oneself belongs to oneself;
@@ -199,6 +210,7 @@ Forsaking 'egoism' means abandoning the tendency to consider what is other than 
 **शान्तः** आत्मानुभवैक-सुखः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Who is tranil' means, who finds sole happiness in experiencing the self.
@@ -215,6 +227,7 @@ Forsaking 'egoism' means abandoning the tendency to consider what is other than 
 एवम्-भूतो ध्यान-योगं कुर्वन् **ब्रह्म-भूयाय कल्पते** -- ब्रह्म-भावाय कल्पते, सर्व-बन्ध-विनिर्मुक्तो यथावस्थितम् आत्मानम् अनुभवतीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 One who has become like this and performs the Yoga of meditation becomes worthy for the state of Brahman. The meaning is that, freed from all bonds, he experiences the self as It really is.
@@ -233,6 +246,11 @@ One who has become like this and performs the Yoga of meditation becomes worthy 
 
 'With Buddhi made holy, with Manas firmly reined in; with (sense) objects such as sound, resigned; and with loves and hates rejected.;
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“With a pure and clear understanding, controlling the mind with firmness, abandoning sound and other sense-objects and eliminating both love and hatred (a person will be worthy of experiencing Bhagavaan Sri-Krishna / the Supreme Lord Sriman-Narayana).
+</details>
 </details>
 
 </div>
@@ -245,120 +263,89 @@ One who has become like this and performs the Yoga of meditation becomes worthy 
 ॥18.51॥ --,**बुद्ध्या** अध्यवसाय-लक्षणया **विशुद्धया** मायारहितया **युक्तः** संपन्नः; **धृत्या**  
 धैर्येण **आत्मानं** कार्य-करण-संघातं **नियम्य च** नियमनं कृत्वा  
 वशीकृत्य; **शब्दादीन्** शब्दः आदिः येषां तान् **विषयान् त्यक्त्वा;** सामर्थ्यात् शरीर-स्थिति-मात्र-हेतु-भूतान् केवलान् मुक्त्वा  
-ततः अधिकान् सुखार्थान् त्यक्त्वा इत्य् अर्थः; शरीर-स्थित्य्-अर्थत्वेन प्राप्तेषु **राग-द्वेषौ व्युदस्य** च परित्यज्य च॥  
-ततः --,
-</details>
+ततः अधिकान् सुखार्थान् त्यक्त्वा इत्य् अर्थः; शरीर-स्थित्य्-अर्थत्वेन प्राप्तेषु **राग-द्वेषौ व्युदस्य** च परित्यज्य च॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.51॥ --,**बुद्ध्या** अध्यवसायलक्षणया **विशुद्धया** मायारहितया **युक्तः** संपन्नः; **धृत्या** धैर्येण **आत्मानं** कार्यकरणसंघातं **नियम्य च** नियमनं कृत्वा वशीकृत्य; **शब्दादीन्** शब्दः आदिः येषां तान् **विषयान् त्यक्त्वा;** सामर्थ्यात् शरीरस्थितिमात्रहेतुभूतान् केवलान् मुक्त्वा ततः अधिकान् सुखार्थान् त्यक्त्वा इत्यर्थः; शरीरस्थित्यर्थत्वेन प्राप्तेषु **रागद्वेषौ व्युदस्य** च परित्यज्य च॥ ततः --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.51 Yuktah, being endowed; buddhya, with an intellect-which is
-identical with the faculty of determination; visuddhaya, pure, free from
-maya (delusion); and niyamya, controlling, subduing; atmanam, oneself,
-the aggregate of body and organs; dhrtya, with fortitude, with
-steadlines; tyaktva, rejecting; visayan, the objects; sabdadin,
-beginning from sound -from the context it follows that 'rejecting the
-objects' means rejecting all things which are meant for pleasure and are
-in excess of those meant only for the mere maintenance of the body; and
-vyudasya, eliminating; raga-dvesau, attachment and hatred with regard to
-things which come to hand for the maintenance of the body-. Therefore,
+18.51 Yuktah, being endowed; buddhya, with an intellect-which is identical with the faculty of determination; visuddhaya, pure, free from maya (delusion); and niyamya, controlling, subduing; atmanam, oneself, the aggregate of body and organs; dhrtya, with fortitude, with steadlines; tyaktva, rejecting; visayan, the objects; sabdadin, beginning from sound -from the context it follows that 'rejecting the objects' means rejecting all things which are meant for pleasure and are in excess of those meant only for the mere maintenance of the body; and vyudasya, eliminating; raga-dvesau, attachment and hatred with regard to things which come to hand for the maintenance of the body-.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.51॥ वह ज्ञानकी परा निष्ठा किस प्रकार करनी चाहिये सो कहते हैं --,
-विशुद्ध -- कपटरहित निश्चयात्मिका बुद्धिसे संपन्न पुरुष; धैर्यसे
-कार्यकरणके संघातरूप आत्माको,( शरीरको ) संयम करके -- वशमें करके शब्दादि
-विषयोंको; अर्थात् शब्द जिनका आदि है ऐसे सभी विषयोंको छोड़कर; प्रकरणके
-अनुसार यहाँ यह अभिप्राय है कि केवल शरीरस्थितिमात्रके लिये जिन विषयोंकी
-आवश्यकता है; उनसे अतिरिक्त सुखभोगके लिये जो अधिक विषय हैं; उन सबको
-छोड़कर तथा शरीरस्थितिके निमित्त प्राप्त हुए विषयोंमें भी; रागद्वेषका
-अभाव करकेत्याग करके।
+॥18.51॥ वह ज्ञानकी परा निष्ठा किस प्रकार करनी चाहिये सो कहते हैं --, विशुद्ध -- कपटरहित निश्चयात्मिका बुद्धिसे संपन्न पुरुष; धैर्यसे कार्यकरणके संघातरूप आत्माको,( शरीरको ) संयम करके -- वशमें करके शब्दादि विषयोंको; अर्थात् शब्द जिनका आदि है ऐसे सभी विषयोंको छोड़कर; प्रकरणके अनुसार यहाँ यह अभिप्राय है कि केवल शरीरस्थितिमात्रके लिये जिन विषयोंकी आवश्यकता है; उनसे अतिरिक्त सुखभोगके लिये जो अधिक विषय हैं; उन सबको छोड़कर तथा शरीरस्थितिके निमित्त प्राप्त हुए विषयोंमें भी; रागद्वेषका अभाव करकेत्याग करके।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.51॥ ब्रह्म-ज्ञानस्य परां निष्ठां प्रतिष्ठापिताम् अनूद्य
-श्लोकान्तरमवतारयितुं पृच्छति -- **सेयम् इति।** येयं ब्रह्म-ज्ञानस्य परा
-निष्ठा समारोपिता तद् धर्म-निवृत्तिद्वारा ब्रह्मणि
-परिसमाप्तिर् ज्ञान-संतान-रूपोच्यते  
-सा कार्या सुसंपाद्येति यद् उक्तं तत् कथं
-केनोपायेनेति प्रश्नार्थः।  
-पृष्टम् उपाय-भेदमुदाहरति -- **बुद्ध्येति।**
-अध्यवसायो ब्रह्मात्मत्व-निश्चयः;  
-मायारहितत्वं संशय-विपर्यय-शून्यत्वम्।
-शब्दादि-समस्त-विषय-त्यागे देह-स्थितिर् अपि दुःस्था स्याद् इत्याशङ्क्याह --
-**सामर्थ्याद् इति।** विषय-मात्र-त्यागे
-देह-स्थित्य्-अनुपपत्तेर् ज्ञान-निष्ठासिद्धि-प्रसङ्गादित्यर्थः।
-देह-स्थित्य्-अर्थत्वेनानुज्ञातेष्व् अर्थेषु प्राप्तं रागादि
-ज्ञान-निष्ठाप्रतिबन्धकं व्युदस्यति -- **शरीरेति।** परित्यज्य विविक्तसेवी
-स्याद् इति संबन्धः।  
-बुद्धेर् वैशारद्यं यत्नेन कार्यं करण-नियमनम्।
+॥18.51॥ ब्रह्म-ज्ञानस्य परां निष्ठां प्रतिष्ठापिताम् अनूद्य श्लोकान्तरमवतारयितुं पृच्छति -- **सेयम् इति।** येयं ब्रह्म-ज्ञानस्य परा निष्ठा समारोपिता तद् धर्म-निवृत्तिद्वारा ब्रह्मणि परिसमाप्तिर् ज्ञान-संतान-रूपोच्यते  
+सा कार्या सुसंपाद्येति यद् उक्तं तत् कथं केनोपायेनेति प्रश्नार्थः। पृष्टम् उपाय-भेदमुदाहरति -- **बुद्ध्येति।** अध्यवसायो ब्रह्मात्मत्व-निश्चयः;  
+मायारहितत्वं संशय-विपर्यय-शून्यत्वम्। शब्दादि-समस्त-विषय-त्यागे देह-स्थितिर् अपि दुःस्था स्याद् इत्याशङ्क्याह -- **सामर्थ्याद् इति।** विषय-मात्र-त्यागे देह-स्थित्य्-अनुपपत्तेर् ज्ञान-निष्ठासिद्धि-प्रसङ्गादित्यर्थः। देह-स्थित्य्-अर्थत्वेनानुज्ञातेष्व् अर्थेषु प्राप्तं रागादि ज्ञान-निष्ठाप्रतिबन्धकं व्युदस्यति -- **शरीरेति।** परित्यज्य विविक्तसेवी स्याद् इति संबन्धः। बुद्धेर् वैशारद्यं यत्नेन कार्यं करण-नियमनम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कबडमऱ्ऱनऩ्गु पण्बडुत्तप्पट्ट पुत्तियै उडैयवऩ् तैरियत्तुडऩ् इन्द कारियगरण सङ्गादमागिय सरीरम् इन्दिरियङ् गळै वसम् सॆय्दु सप्तम् मुदलिय वॆळिविषयङ्गळै तियागम् सॆय्दु तऩ् सामर्त्तियत्ताल् सरीर निलैत्तलुक्कु वेण्डियवैगळैत् तविर अदऱ्कु अदिगमाऩ सुगबोगङ्गळै विडवेण्डुम् ऎऩ्बदु पॊरुळ्। सरीर निलैत्तलुक्कु तेवैयाऩवै ऎदु किडैत् तालुम् अदिल् विरुप्पु, वॆऱुप्पऱ्ऱु एऱ्ऱुक्कॊळ्ळवेण्डुम्।
+
+</details>
+
+</details>
+
+  
+ततः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदऩ्बिऩ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.51॥ तम् एव ब्रह्म-प्राप्ति-प्रकारम् आह त्रिभिः -- **बुद्ध्येति।**
-बुद्ध्या वेदान्त-श्रवणम् अनन-परिपाकोत्थया ऽहं ब्रह्मास्मीति परोक्ष-निश्चय-रूपया
-विशुद्धया सर्व-भूतेषु मैत्र्यादि-भावनया सम्यग्-विशोधितया।  
-धृत्या धैर्येण
-योग-क्षेमादि-निमित्त-वैयग्र्य-राहित्येन।  
-आत्मानं देहेन्द्रिय-संघातं नियम्य।
-दृढासनो भूत्वेत्य् अर्थः।  
+॥18.51॥ तम् एव ब्रह्म-प्राप्ति-प्रकारम् आह त्रिभिः -- **बुद्ध्येति।** बुद्ध्या वेदान्त-श्रवणम् अनन-परिपाकोत्थया ऽहं ब्रह्मास्मीति परोक्ष-निश्चय-रूपया विशुद्धया सर्व-भूतेषु मैत्र्यादि-भावनया सम्यग्-विशोधितया।  
+धृत्या धैर्येण योग-क्षेमादि-निमित्त-वैयग्र्य-राहित्येन।  
+आत्मानं देहेन्द्रिय-संघातं नियम्य। दृढासनो भूत्वेत्य् अर्थः।  
 चकारात् प्राणं च नियम्य।  
-शब्दादीन्
-विषयांस् त्यक्त्वा।  
-तत इन्द्रियाणि प्रत्याहृत्येत्यर्थः।
-प्रत्याहृत-करणोऽप्यन्तर्मनसैव विषयान् स्मरति  
-तत्-परित्यागम् आह -- **राग-द्वेषौ
-व्युदस्य चेति।** संकल्पं त्यक्त्वेत्य् अर्थः।  
-स हि विषयं परिकल्प्य तत्र
-रागं जनयतीति प्रसिद्धम्।  
-यथा चाक्षपाद् आचार्य-सूत्रं-दोष-निमित्तं रूपादयो
-विषयाः संकल्प-कृताः इति।  
+शब्दादीन् विषयांस् त्यक्त्वा।  
+तत इन्द्रियाणि प्रत्याहृत्येत्यर्थः। प्रत्याहृत-करणोऽप्यन्तर्मनसैव विषयान् स्मरति  
+तत्-परित्यागम् आह -- **राग-द्वेषौ व्युदस्य चेति।** संकल्पं त्यक्त्वेत्य् अर्थः।  
+स हि विषयं परिकल्प्य तत्र रागं जनयतीति प्रसिद्धम्।  
+यथा चाक्षपाद् आचार्य-सूत्रं-दोष-निमित्तं रूपादयो विषयाः संकल्प-कृताः इति।  
 दोषो रागादिः।  
-चकाराद् अयम् अहमस्मीत्येतम् अपि भावं
-व्युदस्येति ज्ञेयम्।  
-ततो ब्रह्म-भूयाय ब्रह्म-भावाय तं प्राप्तुं कल्पते
-योग्यो भवतीति तृतीयेन संबन्धः।
+चकाराद् अयम् अहमस्मीत्येतम् अपि भावं व्युदस्येति ज्ञेयम्।  
+ततो ब्रह्म-भूयाय ब्रह्म-भावाय तं प्राप्तुं कल्पते योग्यो भवतीति तृतीयेन संबन्धः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.51॥ ब्रह्म-प्राप्तेः ब्रह्म-ज्ञानस्य परस्याः निष्ठायाः
-समापोपिताऽतद्-धर्म-निवृत्ति-द्वारा ब्रह्मणि परिसमाप्तेः सुसंपाद्यायाः
-प्रतिज्ञातं क्रमं दर्शयति।  
-बुद्य्धा व्यवसायात्मिकया व्यवसायश् च
-ब्रह्मात्म-ज्ञानाद् एव मोक्षः सचावश्यं संपादनीय इति निश्चयः।  
-विशुद्धया
-मायारहितया युक्तः संपन्नः धृत्या धैर्यणात्मानं कार्य-करण-संघातं नियम्य
-वशीकृत्य षष्ठाध्यायादावुक्तानामनुक्तानां
-ततो ऽधिकान् सुखार्थास्त्यक्त्वेत्य् अर्थः।  
-विषय-मात्रे त्यागे
-देह-स्थित्य्-अनुपपत्त्या ज्ञान-निष्ठाया असिद्धि-प्रसङ्गात्।  
-स्याद् इत्य् अध्याहृतेन
-ब्रह्म-भूयाय कल्पत इत्य्-अनेन वा संबन्धः।
+॥18.51॥ ब्रह्म-प्राप्तेः ब्रह्म-ज्ञानस्य परस्याः निष्ठायाः समापोपिताऽतद्-धर्म-निवृत्ति-द्वारा ब्रह्मणि परिसमाप्तेः सुसंपाद्यायाः प्रतिज्ञातं क्रमं दर्शयति।  
+बुद्य्धा व्यवसायात्मिकया व्यवसायश् च ब्रह्मात्म-ज्ञानाद् एव मोक्षः सचावश्यं संपादनीय इति निश्चयः।  
+विशुद्धया मायारहितया युक्तः संपन्नः धृत्या धैर्यणात्मानं कार्य-करण-संघातं नियम्य वशीकृत्य षष्ठाध्यायादावुक्तानामनुक्तानां ततो ऽधिकान् सुखार्थास्त्यक्त्वेत्य् अर्थः।  
+विषय-मात्रे त्यागे देह-स्थित्य्-अनुपपत्त्या ज्ञान-निष्ठाया असिद्धि-प्रसङ्गात्।  
+स्याद् इत्य् अध्याहृतेन ब्रह्म-भूयाय कल्पत इत्य्-अनेन वा संबन्धः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.51॥ सेयं ज्ञान-निष्ठा सप्रकारोच्यते -- बुद्ध्येति।  
-विशुद्धया
-सर्व-संशय-विपर्यय-शून्यया बुद्ध्या ऽहं ब्रह्मास्मीति वेदान्त-वाक्य-जन्यया
-बुद्धि-वृत्त्या युक्तः सदा तद् अन्वितो धृत्या धैर्येणात्मानं
-शरीरेन्द्रिय-सङ्घातं नियम्योन्मार्ग-प्रवृत्तेर् निवार्यात्म-प्रवणं कृत्वा।
-चशब्देन योग-शास्त्रोक्तं साधनान्तरं समुच्चीयते।
-शब्दादीञ्शब्द-स्पर्श-रूप-रस-गन्धात् विषयान् भोगेन बन्ध-हेतून्
-सामर्थ्याज्ज्ञान-निष्ठार्थ-शरीर-स्थिति-मात्र-प्रयोजनानुपयुक्ताननिषिद्धानपि
-त्यक्त्वा शरीर-स्थिति-मात्रार्थेषु च तेषु राग-द्वेषौ व्युदस्य परित्यज्य
-चकाराद् अन्यद् अपि ज्ञान-विक्षेपकं परित्यज्य।  
-विविक्त-सेवीत्यत्र
-स्याद् इत्यध्याहृतेन ब्रह्म-भूयाय कल्पत इत्यन्तेनान्वयः।
+विशुद्धया सर्व-संशय-विपर्यय-शून्यया बुद्ध्या ऽहं ब्रह्मास्मीति वेदान्त-वाक्य-जन्यया बुद्धि-वृत्त्या युक्तः सदा तद् अन्वितो धृत्या धैर्येणात्मानं शरीरेन्द्रिय-सङ्घातं नियम्योन्मार्ग-प्रवृत्तेर् निवार्यात्म-प्रवणं कृत्वा। चशब्देन योग-शास्त्रोक्तं साधनान्तरं समुच्चीयते। शब्दादीञ्शब्द-स्पर्श-रूप-रस-गन्धात् विषयान् भोगेन बन्ध-हेतून् सामर्थ्याज्ज्ञान-निष्ठार्थ-शरीर-स्थिति-मात्र-प्रयोजनानुपयुक्ताननिषिद्धानपि त्यक्त्वा शरीर-स्थिति-मात्रार्थेषु च तेषु राग-द्वेषौ व्युदस्य परित्यज्य चकाराद् अन्यद् अपि ज्ञान-विक्षेपकं परित्यज्य।  
+विविक्त-सेवीत्यत्र स्याद् इत्यध्याहृतेन ब्रह्म-भूयाय कल्पत इत्यन्तेनान्वयः।
 </details>
 
 <details><summary>रामरायः - ५१</summary>
@@ -394,6 +381,62 @@ things which come to hand for the maintenance of the body-. Therefore,
 <details><summary>Mahadeva Sastri</summary>
 
 Endued with a pure reason, controlling the self with firmness, abandoning sound and other objects, and laying aside love and hatred ;
+
+What the attainment of Brahman—referred to in the words "how he reaches Brahman," is, the Lord proceeds to specify in the words "that supreme consummation of knowledge." Consummation (nishthá) means perfection, the final or highest stage.
+
+[^ms_18_51_1](../../../../06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/Question) :—Consummation of what?
+
+[^ms_18_51_1]: The following discussion in the form of questions and answers is intended to show that the consummation of knowledge is a well-defined end as spoken of here. It is the consummation of Brahma-jnâna (knowledge of Brahman). Brahma-jnâna is not different from Self-knowledge, and the nature of the Self is defined here in ii. 20 and in the Upanishads; and it can also be ascertained by reasoning upon scriptural texts, which describe him as "devoid of attachment and immutable".—A.
+
+(Answer) :—Of Brahma-jñâna or knowledge of Brahman.
+
+(Question) :— Of what nature is the consummation of Brahma-jñána?
+
+(Answer) :— Of the same nature as Átmajñána or Self-knowledge.
+
+(Question) :— Of what nature is the Self-knowledge?
+
+(Answer) :— Of the same nature as the Self.
+
+(Question) :— Of what nature is the Self?
+
+(Answer) :— Of the nature described by the Lord and in the passages of the Upanishads, and (ascertainable) by nyáya or reasoning (upon the scriptural texts).
+
+(Objection) :— Knowledge or cognition (jñâna) is of the form of its object. But it is nowhere admitted that the Self is an object of cognition or has a form.
+
+(Answer):— The Self has a form, as taught in the scriptural passages, ‘In colour like the sun’ (Sve. Up. 3-8); ‘Luminous in form’ (Chhâ. Up. 3-14-2); ‘Self-luminous’ (Bṛi. Up. 4-3-9).
+
+(Objection):— No; those passages are intended to remove the idea that the Self is of the nature of darkness (Tamas).—When the Self is said to be neither of the form of a substance nor of an attribute, it would follow that the Self is of the nature of darkness: and the preventing of this idea is the aim of the descriptions such as ‘In colour like the sun.’ Form is specifically denied, the Self being described as ‘formless’ (Kaṭha-Up. 3-15). Neither is the Self an object of cognition, as taught in passages like the following: “His form stands not in (our) ken, nor can any one see Him with the eye” (Sve. Up. 4-20); “Without sound and touch” (Kaṭha-Up. 3-15). Wherefore it is wrong to speak of a cognition of the form of the Self.
+
+Such being the case, how can there be a cognition of the Self? Indeed, all cognition, whatever be its object, is of the form of that object. And it has been said that the Self is formless. If both the Self and the cognition thereof be formless, how is the constant meditation of Self-knowledge or the consummation thereof to be attained?
+
+(Answer):— Do not think so; for, it can be shown that the Self is extremely pure, extremely clear, and extremely subtle. And Buddhi (reason) being as pure, etc., as the Self, it can put on the semblance of that aspect of the Self which is manifested as consciousness. Manas puts on a semblance of Buddhi, the sense-organs put on a semblance of Manas, and the physical body again puts on a semblance of the sense-organs. Wherefore common people look upon the mere physical body as the Self. And the Lokáyatikas (materialists) who argue that consciousness is a property of the physical body declare that the Purusha or Soul is identical with the physical body endued with consciousness. Similarly, others argue that consciousness is a property of the senses; others again argue that consciousness is a property of Buddhi. There are a few who hold that there is something within even beyond the Buddhi, viz., the Avyakta (the Unmanifested) also called the Avyákrita (the Undifferentiated), in the form of Avidyâ; and they say that the Avyàkrita is the Self.[^ms_18_51_2] Everywhere, from Buddhi down to the physical body, the cause of illusory identification of each with the Self is its wearing a semblance of the consciousness of the Self; and it is therefore unnecessary to impart directly a knowledge of the Self.—What then is necessary?—What is necessary is the mere elimination of the not-Self associated with the Self,—names, forms and the like; but it is unnecessary to try and teach what the consciousness of the Self is like, inasmuch as it is invariably comprehended in association with all objects of perception which are set up by avidyá. Accordingly, the Vijñánavàdins, the Buddhistic Idealists, hold that there is nothing real except ideas, and that these ideas require no external evidence(to prove their existence), inasmuch as it is admitted that they are self-cognized. Therefore we have only to eliminate what is falsely ascribed to Brahman by avidyâ; we have to make no more effort to acquire a knowledge of Brahman as He is quite self-evident. Though thus quite self-evident, easily knowable, quite near, and forming the very Self, Brahman appears—to the unenlightened, to those whose reason (Buddhi) is carried away by the differentiated phenomena of names and forms created by avidyâ—as unknown, difficult to know, very remote, as though He were a separate thing. But to those whose reason (Buddhi) has turned away from external phenomena, who have secured the grace of the Guru and attained the serenity of the self (manas), there is nothing, nothing else so blissful, so well-known, so easily knowable, and quite so near as Brahman. Accordingly, the knowledge of Brahman is said to be immediately comprehended and unopposed to dharma. (ix. 2.)
+
+[^ms_18_51_2]: Those who study and contemplate upon the Cause of the universe regard the Antaryâmin, the Avyàkṛita endued with cousciousness as the Self.—A.
+
+Some conceited philosophers hold that reason (Buddhi) cannot grasp the Self, as He is formless, and that therefore the Devotion of Right Knowledge is impossible of attainment.
+
+True, it is unattainable to those who have not been properly initiated into the traditional knowledge by the Gurus (the Great Ones), who have not learned and studied the (teachings of the) Vedànta, whose intellect is quite engrossed in the external objects of senses, and who have not been trained in the right sources of knowledge. But, for those who are differently situated, (i. e., who have been duly initiated, etc.,), it is quite impossible to believe in the reality of the dual—the perceiver and the perceived—of our external perception, because they perceive no reality other than the consciousness of the Self. And we have shewn in the preceding sections that this—not the reverse—is the truth, and the Lord also has declared the same in ii.
+
+69. Wherefore it is only a cessation of the perception of the differentiated forms of the external world that can lead to a firm grasp of the real nature of the Self. For, the Self is not a thing unknown to anybody at any time, is not a thing to be reached or got rid of or acquired. If the Self be quite unknown, all undertakings intended for the benefit of oneself would have no meaning. It is not, indeed, possible to imagine that they are for the benefit of the physical body or the like which has no consciousness; nor is it possible to imagine that pleasure is for pleasure's sake and pain is for pain's sake. It is, moreover, the Self-knowledge which is the aim of all endeavour.[^ms_18_51_3] Wherefore, just as there is no need for an external evidence by which to know one's own body, so there is no need for an external evidence by which to know the Self who is even nearer than the body. Thus it is clear that, to those who can discriminate, the Âtma-jñâna-nishthâ (devotion to Self knowledge) is easy of attainment.
+
+[^ms_18_51_3]: All action enjoined in the sruti is intended only as a means to Self-knowledge. Vide, Vedânta-Sûtras III. iv 26-27—A.
+
+Those also who hold that cognition (jñâna) is formless and is not known by immediate perception must admit that, since an object of knowledge is apprehended through cognition, cognition is quite as immediately known as pleasure or the like.
+
+Moreover, it cannot be maintained that cognition is a thing which one seeks to know.—If cognition were unknown, it would be a thing which has to be sought after just as an object of cognition is sought after. Just as, for example, a man seeks to reach by cognition the cognisable object such as a pot, so also would he have to seek to reach cognition by means of another cognition. But the fact is otherwise. Wherefore cognition is self-revealed, and therefore, also, is the cogniser self-revealed.
+
+Therefore it is not for the knowledge (of Brahman or the Self) that any effort[^ms_18_51_4] is needed ; it is needed only to prevent us from regarding the not-Self as the Self. Therefore, Devotion to Knowledge (jñāna-nishṭhā) is easily attainable.
+
+[^ms_18_51_4]: With a view to bring into existence something that does not already exist by means of an act enjoined in the Śruti. —A.
+
+How is this consummation of knowledge[^ms_18_51_5] to be attained? Listen :
+
+[^ms_18_51_5]: A continuous current of the knowledge of Brahman ; the reason merging in Brahman through the elimination of all alien attributes ascribed to Him.—A.
+
+Pure : free from illusion (mâyâ), from doubt and misconception. Reason (buddhi) : the determining faculty. The Self : the aggregate of the body and the senses. Abandoning &c. : (as we should understand from the context) all superfluous luxuries, all objects except those only which are necessary for the bare maintenance of the body, and
+
+Then,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -429,6 +472,11 @@ Endued with a pure reason, controlling the self with firmness, abandoning sound 
 ब्रह्म-भूयाय कल्पत इत्य्-उत्तरेणान्वयः ।  
 ततः किमित्यत आह—
 </details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+आह । बुद्ध्या इति । हे कौंतेय ! मुमुक्षुः इति शेषः । मोक्तुमिच्छतीति मुमुक्षुः विशुद्धया पूर्वं स्वधर्मानुष्ठानेन रागादिमलरहितया बुद्ध्या निश्चयात्मिकया युक्तः सन् चेत्यपरं धृत्या आत्मावष्टंभेन आत्मानं स्थूलं शरीरं नियम्य नियुज्य चेत्यपरं शब्दादीन् शब्दः आदिर्येषां ते शब्दादयः तान् शब्दादीन् विषयान् विषिंचंति निबध्नंति ते विषयाः तान् विषयान् त्यक्त्वा त्वंपदं शोधयित्वा चेत्यपरं रागद्वेषौ रागः विषयप्रीतिः च द्वेषः अमर्षः रागद्वेषौ अंतःकरणवृत्तिविशेषौ व्युदस्य निरस्य ब्रह्मभूयाय ब्रह्मभावाय कल्पते योग्यो भवति इति तृतीयश्लोकस्य चरमपादेन संबंधः ।  
+एवं च स्थूलसूक्ष्मधर्मपरित्यागेन त्वंपदशोधने कृते सति लक्ष्यं अधिकृत्य वर्तमानेन कथं भाव्यं इत्यपेक्षायां आह । विविक्तेति । कथंभूतः मुमुक्षुः । विविक्तसेवी विविक्तं पवित्रं परमात्मस्वरूपं सेवितुं शीलं यस्य सः विविक्तसेवी अत एव लघ्वाशी लघु स्वल्पं यथेष्टं विना भिक्षान्नमात्रं अशितुं भक्षितुं शीलं स्वभावः यस्य सः लघ्वाशी अत एव यतवाक्कायमानसः वाक् वाणी च कायः देहः च मानसं . अंतःकरणं वाक्कायमानांसि यतानि नियमितानि वाक्कायमानांसि यस्य सः यतवाक्कायमानसः अत एव नित्यं सर्वदा ध्यानयोगपरः ध्यानं दृश्यतिरस्कारः अनुभवप्रत्ययः च योगः जीवब्रह्मणोः ऐक्यं ध्यानयोगौ ध्यानयोगावेव परः पुरुषार्थो यस्य सः ध्यानयोगपरः । पुनः कथंभूतः मुमुक्षुः । नित्यं निरंतरं वैराग्यं विगतः
 </details>
 </details>
 
@@ -450,6 +498,16 @@ Endued with a pure reason, controlling the self with firmness, abandoning sound 
 <details><summary>Subba Rau</summary>
 
 Possessed of entirely pure mind (Buddhi), restraining the mind through fortitude, having eschewed Sabda and other objects of sense and cast off affection and disaffection.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु**- प्रतिज्ञातमुच्यते– बुद्ध्येति ॥ विशुद्धया विषयसङ्गादिदोषपरिहृतया बुद्ध्या युक्तः धृत्या धैर्येण आत्मानं मनो नियम्य विषयेभ्यो विनिवर्त्य च शब्दादीन् इन्द्रियविषयान् त्यक्त्वा तदनुभवेच्छां विहाय तदनुषङ्गिणौ रागद्वेषौ व्युदस्य च ॥ ५१ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+विशुद्धया संशयविपर्यशून्यया सात्त्विक्या¹ धृत्या सात्त्विक्या आत्मानं देहेन्द्रियसङ्घातं नियम्य उन्मार्गप्रवृत्तिं निवार्य, ईश्वरप्रवणतां च कृत्वा शब्दादीन् विषयांस्त्यक्त्वा भोगेन बन्धहेतून् ज्ञाननिष्ठार्थदेहस्थितिमात्रप्रयोजनानुपयुक्ताननिषिद्धानपि त्यक्त्वा देहस्थितिमात्रे च रागद्वेषौ व्युदस्य परित्यज्य, चकारादन्यदपि विक्षेपकं परित्यज्य 'विविक्तसेवी' इत्यत्राध्याहृतेन 'ब्रह्मभूयाय कल्पते' इत्यनेनान्वयः।
 </details>
 </details>
 
@@ -476,24 +534,12 @@ Possessed of entirely pure mind (Buddhi), restraining the mind through fortitude
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.51 -- 18.53॥ तथा हि बुद्ध्येति त्रिभिः। बुद्ध्या
-यथोक्तकर्मफलादित्यागाद्विशुद्धया साङ्ख्यमार्गीयया युक्तः
-योगेनाव्यभिचारिण्या धृत्याऽऽत्मानं नियम्य च स्वान्तर्यामिध्यानैकनिष्ठः
-सर्वत्रानात्मत्वदृष्ट्या वैराग्यं समुपाश्रितः कर्मस्वहम्ममत्वरहितः शान्त
-इति पूर्वसूत्रितस्य भाष्यं फलितं तथाभूत आनन्दांशाविर्भूतो ब्रह्मभूयाय
-अक्षरब्रह्मात्मभावाय कल्पते; स्वात्मानंब्रह्माहमस्मि इति
-यथावदनुभवतीत्यर्थः। इतीयं स्वज्ञानस्य परा निष्ठा
-भगवद्गुणसाराविर्भावात्तद्व्यपदेशः प्राज्ञवदिति।
+॥18.51 -- 18.53॥ तथा हि बुद्ध्येति त्रिभिः। बुद्ध्या यथोक्तकर्मफलादित्यागाद्विशुद्धया साङ्ख्यमार्गीयया युक्तः योगेनाव्यभिचारिण्या धृत्याऽऽत्मानं नियम्य च स्वान्तर्यामिध्यानैकनिष्ठः सर्वत्रानात्मत्वदृष्ट्या वैराग्यं समुपाश्रितः कर्मस्वहम्ममत्वरहितः शान्त इति पूर्वसूत्रितस्य भाष्यं फलितं तथाभूत आनन्दांशाविर्भूतो ब्रह्मभूयाय अक्षरब्रह्मात्मभावाय कल्पते; स्वात्मानंब्रह्माहमस्मि इति यथावदनुभवतीत्यर्थः। इतीयं स्वज्ञानस्य परा निष्ठा भगवद्गुणसाराविर्भावात्तद्व्यपदेशः प्राज्ञवदिति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.51॥ तदेवाऽऽह -- बुद्ध्येति। विशुद्धया सर्वसङ्गरहितमदेकनिष्ठया
-बुद्ध्या युक्तो धृत्या मदिच्छाज्ञाने दुःखाद्याभासेऽपि
-मल्लीलाज्ञानात्मकधैर्येण आत्मानं जीवं नियम्य वशीकृत्य -- चकारेणाऽचलं
-कृत्वा -- शब्दादीन् विषयान् इन्द्रियेभ्यस्त्यक्त्वा च पुनः रागद्वेषौ
-मित्रशत्रुज्ञानरूपौ व्युदस्य दूरीकृत्य ब्रह्मभूयाय कल्पत इति
-तृतीयश्लोकेनान्वयः।
+॥18.51॥ तदेवाऽऽह -- बुद्ध्येति। विशुद्धया सर्वसङ्गरहितमदेकनिष्ठया बुद्ध्या युक्तो धृत्या मदिच्छाज्ञाने दुःखाद्याभासेऽपि मल्लीलाज्ञानात्मकधैर्येण आत्मानं जीवं नियम्य वशीकृत्य -- चकारेणाऽचलं कृत्वा -- शब्दादीन् विषयान् इन्द्रियेभ्यस्त्यक्त्वा च पुनः रागद्वेषौ मित्रशत्रुज्ञानरूपौ व्युदस्य दूरीकृत्य ब्रह्मभूयाय कल्पत इति तृतीयश्लोकेनान्वयः।
 </details>
 </details>
 
@@ -503,11 +549,38 @@ Possessed of entirely pure mind (Buddhi), restraining the mind through fortitude
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.51॥ तदेवाह **-- बुद्ध्येति।** उक्तेन प्रकारेण विशुद्धया पूर्वोक्तया
-सात्त्विक्या बुद्ध्या युक्तः; धृत्या सात्त्विक्या आत्मानं तामेव बुद्धिं
-नियम्य निश्चलां कृत्वा; शब्दादीन्विषयांस्त्यक्त्वा तद्विषयौ रागद्वेषौ च
-व्युदस्यबुद्ध्या विशुद्धया युक्तः इत्यादीनांब्रह्मभूयाय कल्पते इति
-तृतीयेनान्वयः।
+॥18.51॥ तदेवाह **-- बुद्ध्येति।** उक्तेन प्रकारेण विशुद्धया पूर्वोक्तया सात्त्विक्या बुद्ध्या युक्तः; धृत्या सात्त्विक्या आत्मानं तामेव बुद्धिं नियम्य निश्चलां कृत्वा; शब्दादीन्विषयांस्त्यक्त्वा तद्विषयौ रागद्वेषौ च व्युदस्यबुद्ध्या विशुद्धया युक्तः इत्यादीनांब्रह्मभूयाय कल्पते इति तृतीयेनान्वयः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/51_buddhyA_vishuddha.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+बुद्ध्या विशुद्धया सात्त्विक्या धृत्यापि सात्त्विक्यात्मानं मनो नियम्य । ध्यानेन भगवच्-चिन्तनेनैव यः परो योगस् तत्-परायणः । बलं काम-राग-युक्तं न तु सामर्थ्यम् । अहङ्कारादीन् विमुच्येत्य् अविद्योपरमः । शान्तः सत्त्व-गुणस्याप्य् उपशान्तिमान् इति कृत-ज्ञान-सन्न्यास इत्य् अर्थः । ज्ञानं च मयि सन्न्यसेत् (भ्प् ११।१९।१) इत्य् एकादशोक्तेः । अज्ञान-ज्ञानयोर् उपरमं विना ब्रह्मानुभवानुपत्तिर् इति भावः । ब्रह्म-भूयाय ब्रह्मानुभवाय कल्पते समर्थो भवति ॥५१-५३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+तं प्रकारम् आह बुद्ध्येति । विशुद्धया सात्त्विक्या बुद्ध्या युक्तस् तादृश्या धृत्या चात्मानं मनो नियम्य समाधि-योग्यं कृत्वा शब्दादीन् विषयांस् त्यक्त्वा तान् सन्निहितान् विधाय राग-द्वेषौ च तद्-धेतुकौ व्युदस्य दूरतः परिहृत्य । विविक्त-सेवी निर्जन-स्थः लघ्वाशी मित-भुक् यतानि ध्येयाभिमुखीकृतानि वागादीनि येन सः । नित्यं ध्यान-योग-परो हरि-चिन्तन-निरतः । वैराग्यम् आत्मेतर-वस्तु-मात्र-विषयकम् । अहम् इति । अहङ्कारो देहात्माभिमानः । बलं तद्-वर्धकं वासना-रूपम् । दर्पस् तद्-धेतुकः प्रारब्ध-शेष-वशाद् उपागतेषु भोग्येषु कामो ऽभिलाषः, तेष्व् अन्यैर् अपहृतेषु क्रोधः । परिग्रहश् च तत्-कर्मकः । तन् एतान् अहङ्कारादीन् विमुच्य निर्ममः सन् ब्रह्म-भूयाय गुणाष्टक-विशिष्ट-स्वात्म-रूपत्वाय कल्पते तद् अनुभवति । शान्तो निस्तरङ्ग-सिन्धुर् इव स्थितः ॥५१-५३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/51_buddhyA_vishuddha.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+प्रतिज्ञातं प्राप्तिप्रकारमेवाह-बुद्ध्येत्यादिपञ्चभिः । विशुद्धया यथाऽवस्थितपरावरतत्त्वविषयया सात्त्विक्या बुद्ध्या युक्तो धृत्या सात्त्विक्या आत्मानं मनो नियम्य अनात्मनः प्रत्याहारेणात्मप्रवणीकृत्य च शब्दादीन् विषयांत्यक्त्वा तत्संसर्गं विहाय तद्विषयौ रागद्वेषौ च व्युदस्य तत्रेष्टानिष्टबुद्धिमकृत्वेत्यर्थः । इत्यादीनाम् " ब्रह्मभूयाय कल्पते " इति तृतीयश्लोकेनान्वयः ।
+</details>
 
 </details>
 
@@ -523,14 +596,12 @@ Possessed of entirely pure mind (Buddhi), restraining the mind through fortitude
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.51 Being endowed with a pure intellect, and controlling oneself with fortitude, rejecting the objects-beginning from sound \[Sound, touch,
-form and colour, taste and smell.-Tr.\], and eliminating attachment and hatred;
+18.51 Being endowed with a pure intellect, and controlling oneself with fortitude, rejecting the objects-beginning from sound \[Sound, touch, form and colour, taste and smell.-Tr.\], and eliminating attachment and hatred;
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-18.51 Guided always by pure reason, bravely restraining himself,
-renouncing the objects of sense and giving up attachment and hatred;
+18.51 Guided always by pure reason, bravely restraining himself, renouncing the objects of sense and giving up attachment and hatred;
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -540,24 +611,95 @@ renouncing the objects of sense and giving up attachment and hatred;
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-18.51 Endowed with a pure intellect, controlling the self by firmness,
-relinishing sound and other objects and abandoning attraction and hatred.
+18.51 Endowed with a pure intellect, controlling the self by firmness, relinishing sound and other objects and abandoning attraction and hatred.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.51 बुद्ध्या with an intellect; विशुद्धया pure; युक्तः endowed; धृत्या
-by firmness; आत्मानम् the self; नियम्य controlling; च and; शब्दादीन्
-sound and other; विषयान् senseobjects; त्यक्त्वा relinishing; रागद्वेषौ
-attraction and hatred; व्युदस्य abandoning; च and.Commentary The lower self should be controlled with firmness by the Self of pure intellect.
-The turbulent senses and the mind should be subdued with the help of the pure intellect or reason. Pure reason is a great power. Whenever the senses raise their heads and hiss; they should be hammered by the powerful rod of pure intellect or reason. Reason is the faculty of determination.Pure intellect The intellect that is free from lust;
-anger; greed; pride; doubt; misconception; etc. It is like a clear mirror. A pure intellect is Brahman Itself. It can be easily merged in Brahman. When the pure intellect is merged in Brahman; the reflected intelligence; Chidabhasa or Jiva; is also absorbed in Brahman. The Jiva becomes identical with Brahman; just as the ether in the pot becomes one with the universal ether when the pot is broken.The self The aggregate of the body and the senses.The aspirant withdraws the senses from their respective objects again and again through the repeated practice of Pratyahara (abstraction) and Dama (selfrestraint). Gradually the senses are fixed in the Self. Their outgoing tendencies are totally curbed. The aspirant attains supreme control of the senses by constant meditation;
-by the practice of dispassion he coners Raga (attachment); and through the practice of pure love or cosmic love or divine Preme he coners hatred.He abandons all luxuries. He keeps only those objects which are necessary for the bare maintenance of the body. He has neither attachment nor hatred even for those objects which are necessary for that purpose.
+18.51 बुद्ध्या with an intellect; विशुद्धया pure; युक्तः endowed; धृत्या by firmness; आत्मानम् the self; नियम्य controlling; च and; शब्दादीन् sound and other; विषयान् senseobjects; त्यक्त्वा relinishing; रागद्वेषौ attraction and hatred; व्युदस्य abandoning; च and.Commentary The lower self should be controlled with firmness by the Self of pure intellect. The turbulent senses and the mind should be subdued with the help of the pure intellect or reason. Pure reason is a great power. Whenever the senses raise their heads and hiss; they should be hammered by the powerful rod of pure intellect or reason. Reason is the faculty of determination.Pure intellect The intellect that is free from lust; anger; greed; pride; doubt; misconception; etc. It is like a clear mirror. A pure intellect is Brahman Itself. It can be easily merged in Brahman. When the pure intellect is merged in Brahman; the reflected intelligence; Chidabhasa or Jiva; is also absorbed in Brahman. The Jiva becomes identical with Brahman; just as the ether in the pot becomes one with the universal ether when the pot is broken.The self The aggregate of the body and the senses.The aspirant withdraws the senses from their respective objects again and again through the repeated practice of Pratyahara (abstraction) and Dama (selfrestraint). Gradually the senses are fixed in the Self. Their outgoing tendencies are totally curbed. The aspirant attains supreme control of the senses by constant meditation; by the practice of dispassion he coners Raga (attachment); and through the practice of pure love or cosmic love or divine Preme he coners hatred.He abandons all luxuries. He keeps only those objects which are necessary for the bare maintenance of the body. He has neither attachment nor hatred even for those objects which are necessary for that purpose.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Endued with a pure understanding, controlling the mind with tenacity, relinquishing sense-objects such as sound, and laying aside likes and dislikes,
+
+That is being stated: Endued etc. Endued with a pure understanding, with the Sāttvika understanding, already referred to, purified in the manner described above, controlling the mind, making that very understanding steady, with Sāttvika tenacity, relinquishing sense-objects such as sound, and laying aside likes and dislikes with repect to them—these words are to be construed with, 'He is fit for becoming Brahman' in the third verse (of this quarter).
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(18.51–53)*
+
+Endued with a pure mind, and restraining his self by constancy, renouncing sound and other objects of sense, and casting off affection and aversion, he who resideth in a lonely place, eateth little, and restraineth speech, body, and mind, who is ever intent on meditation and abstraction, who hath recourse to indifference, who, abandoning egoism, violence, pride, lust, wrath, and (all) surroundings, hath been freed from selfishness and is tranquil (in mind), becometh fit for assimilation with Brahma.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Endued with a pure intellect, subduing the body and the senses with fortitude, relinquishing sound and such other sense-objects, abandoning attraction and hatred;
+
+> *Note:* Pure: free from doubt and misconception, being merged in Brahman through the elimination of all alien attributes ascribed to It.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.51–63)*
+
+Devoted- with a heart grown pure, restrained  
+In lordly self-control, forgoing wiles  
+Of song and senses, freed from love and hate,  
+Dwelling 'mid solitudes, in diet spare,  
+With body, speech, and will tamed to obey,  
+Ever to holy meditation vowed,  
+From passions liberate, quit of the Self,  
+Of arrogance, impatience, anger, pride;  
+Freed from surroundings, quiet, lacking nought-  
+Such an one grows to oneness with the BRAHM;  
+Such an one, growing one with BRAHM, serene,  
+Sorrows no more, desires no more; his soul,  
+Equally loving all that lives, loves well  
+Me, Who have made them, and attains to Me.  
+By this same love and worship doth he know  
+Me as I am, how high and wonderful,  
+And knowing, straightway enters into Me.  
+And whatsoever deeds he doeth- fixed  
+In Me, as in his refuge- he hath won  
+For ever and for ever by My grace  
+Th' Eternal Rest! So win thou! In thy thoughts  
+Do all thou dost for Me! Renounce for Me!  
+Sacrifice heart and mind and will to Me!  
+Live in the faith of Me! In faith of Me  
+All dangers thou shalt vanquish, by My grace;  
+But, trusting to thyself and heeding not,  
+Thou can'st but perish! If this day thou say'st,  
+Relying on thyself, "I will not fight!"  
+Vain will the purpose prove! thy qualities  
+Would spur thee to the war. What thou dost shun,  
+Misled by fair illusions, thou wouldst seek  
+Against thy will, when the task comes to thee  
+Waking the promptings in thy nature set.  
+There lives a Master in the hearts of men  
+Maketh their deeds, by subtle pulling-strings,  
+Dance to what tune HE will. With all thy soul  
+Trust Him, and take Him for thy succour, Prince!  
+So- only so, Arjuna!- shalt thou gain-  
+By grace of Him- the uttermost repose,  
+The Eternal Place!  
+Thus hath been opened thee  
+This Truth of Truths, the Mystery more hid  
+Than any secret mystery. Meditate!  
+And- as thou wilt- then act!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+United to thisReason,[^44]purified, controlling the self by firmness, having abandoned sound and the other objects of the senses, having laid aside passion and malice,(51)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+United to the Reason purified, controlling the self by firmness, having abandoned sound and the other objects of the senses, having laid aside passion and malice,(51)
+
+**बुद्ध्या**by reason; **विशुद्धया** (by) purified; **युक्तः** united; **धृत्या** by firmness; **आत्मानं** the self; **नियम्य** having controlled; **च** and; **शब्दादीन् = शब्दः आदिः येषाम् तान्** hearing, beginning, whose, they; **विषयान्** objects (of the senses); **त्यक्ता** having abandoned; **रागद्वेषै = रागः च द्वेषः च** passion, and, hatred, and; **व्युदस्य** having thrown off; **च** and.
 </details>
 </details>
 
@@ -568,142 +710,66 @@ Endued with a pure understanding, controlling the mind with tenacity, relinquish
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.51।। जो विशुद्ध (सात्त्विकी) बुद्धिसे युक्त, वैराग्यके आश्रित,
-एकान्तका सेवन करनेवाला और नियमित भोजन करनेवाला साधक धैर्यपूर्वक
-इन्द्रियोंका नियमन करके, शरीर-वाणी-मनको वशमें करके, शब्दादि विषयोंका
-त्याग करके और राग-द्वेषको छोड़कर निरन्तर ध्यानयोगके परायण हो जाता है, वह
-अहंकार, बल, दर्प, काम, क्रोध और परिग्रहका त्याग करके एवं निर्मम तथा
-शान्त होकर ब्रह्मप्राप्तिका पात्र हो जाता है।
+॥18.51॥ जो विशुद्ध (सात्त्विकी) बुद्धिसे युक्त, वैराग्यके आश्रित, एकान्तका सेवन करनेवाला और नियमित भोजन करनेवाला साधक धैर्यपूर्वक इन्द्रियोंका नियमन करके, शरीर-वाणी-मनको वशमें करके, शब्दादि विषयोंका त्याग करके और राग-द्वेषको छोड़कर निरन्तर ध्यानयोगके परायण हो जाता है, वह अहंकार, बल, दर्प, काम, क्रोध और परिग्रहका त्याग करके एवं निर्मम तथा शान्त होकर ब्रह्मप्राप्तिका पात्र हो जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.51।।***व्याख्या --***  **बुद्ध्या विशुद्धया युक्तः --** जो
-साङ्ख्ययोगी साधक परमात्मतत्त्वको प्राप्त करना चाहता है; उसकी बुद्धि
-विशुद्ध अर्थात् सात्त्विकी (गीता 18। 30) हो। उसकी बुद्धिका विवेक साफसाफ
-हो; उसमें किञ्चिन्मात्र भी सन्देह न हो। इस साङ्ख्ययोगके प्रकरणमें सबसे
-पहले बुद्धिका नाम आया है। इसका तात्पर्य है कि साङ्ख्ययोगीके लिये जिस
-विवेककी आवश्यकता है; वह विवेक बुद्धिमें ही प्रकट होता है। उस विवेकसे वह
-जडताका त्याग करता है।**वैराग्यं समुपाश्रितः --** जैसे संसारी लोग
-रागपूर्वक वस्तु; व्यक्ति आदिके आश्रित रहते हैं; उनको अपना आश्रय; सहारा
-मानते हैं; ऐसे ही साङ्ख्ययोगका साधक वैराग्यके आश्रित रहता है अर्थात्
-जनसमुदाय; स्थान आदिसे उसकी स्वाभाविक ही निर्लिप्तता बनी रहती है। लौकिक
-और पारलौकिक सम्पूर्ण भोगोंसे उसका दृढ़ वैराग्य होता है।**विविक्तसेवी
---** साङ्ख्ययोगके साधकका स्वभाव; उसकी रुचि स्वतःस्वाभाविक एकान्तमें
-रहनेकी होती है। एकान्तसेवनकी रुचि होनी तो बढ़िया है; पर उसका आग्रह नहीं
-होना चाहिये अर्थात् एकान्त न मिलनेपर मनमें विक्षेप; हलचल नहीं होनी
-चाहिये। आग्रह न होनेसे रुचि होनेपर भी एकान्त न मिले; प्रत्युत समुदाय
-मिले; खूब हल्लागुल्ला हो; तो भी साधक उकतायेगा नहीं अर्थात्
-सिद्धिअसिद्धिमें सम रहेगा। परन्तु आग्रह होगा तो वह उकता जायगा; उससे
-समुदाय सहा नहीं जायगा। अतः साधकका स्वभाव तो एकान्तमें रहनेका ही होना
-चाहिये; पर एकान्त न मिले तो उसके अन्तःकरणमें हलचल नहीं होनी चाहिये। कारण
-कि हलचल होनेसे अन्तःकरणमें संसारकी महत्ता आती है और संसारकी महत्ता आनेपर
-हलचल होती है; जो कि ध्यानयोगमें बाधक है। एकान्तमें रहनेसे साधन अधिक होगा;
-मन भगवान्में अच्छी तरह लगेगा अन्तःकरण निर्मल बनेगा -- इन बातोंको लेकर
-मनमें जो प्रसन्नता होती है; वह साधनमें सहायक होती है। परन्तु एकान्तमें
-हल्लागुल्ला करनेवाला कोई नहीं होगा अतः वहाँ नींद अच्छी आयेगी; वहाँ किसी
-भी प्रकारसे बैठ जायँ तो कोई देखनेवाला नहीं होगा; वहाँ सब प्रकारसे आराम
-रहेगा; एकान्तमें रहनेसे लोग भी ज्यादा मानबड़ाई; आदर करेंगे -- इन बातोंको
-लेकर मनमें जो प्रसन्नता होती है; वह साधनमें बाधक होती है क्योंकि यह सब
-भोग है। साधकको इन सुखसुविधाओंमें फँसना नहीं चाहिये; प्रत्युत इनसे सदा
-सावधान रहना चाहिये।  
+॥18.51॥***व्याख्या --***  **बुद्ध्या विशुद्धया युक्तः --** जो साङ्ख्ययोगी साधक परमात्मतत्त्वको प्राप्त करना चाहता है; उसकी बुद्धि विशुद्ध अर्थात् सात्त्विकी (गीता 18। 30) हो। उसकी बुद्धिका विवेक साफसाफ हो; उसमें किञ्चिन्मात्र भी सन्देह न हो। इस साङ्ख्ययोगके प्रकरणमें सबसे पहले बुद्धिका नाम आया है। इसका तात्पर्य है कि साङ्ख्ययोगीके लिये जिस विवेककी आवश्यकता है; वह विवेक बुद्धिमें ही प्रकट होता है। उस विवेकसे वह जडताका त्याग करता है।**वैराग्यं समुपाश्रितः --** जैसे संसारी लोग रागपूर्वक वस्तु; व्यक्ति आदिके आश्रित रहते हैं; उनको अपना आश्रय; सहारा मानते हैं; ऐसे ही साङ्ख्ययोगका साधक वैराग्यके आश्रित रहता है अर्थात् जनसमुदाय; स्थान आदिसे उसकी स्वाभाविक ही निर्लिप्तता बनी रहती है। लौकिक और पारलौकिक सम्पूर्ण भोगोंसे उसका दृढ़ वैराग्य होता है।**विविक्तसेवी --** साङ्ख्ययोगके साधकका स्वभाव; उसकी रुचि स्वतःस्वाभाविक एकान्तमें रहनेकी होती है। एकान्तसेवनकी रुचि होनी तो बढ़िया है; पर उसका आग्रह नहीं होना चाहिये अर्थात् एकान्त न मिलनेपर मनमें विक्षेप; हलचल नहीं होनी चाहिये। आग्रह न होनेसे रुचि होनेपर भी एकान्त न मिले; प्रत्युत समुदाय मिले; खूब हल्लागुल्ला हो; तो भी साधक उकतायेगा नहीं अर्थात् सिद्धिअसिद्धिमें सम रहेगा। परन्तु आग्रह होगा तो वह उकता जायगा; उससे समुदाय सहा नहीं जायगा। अतः साधकका स्वभाव तो एकान्तमें रहनेका ही होना चाहिये; पर एकान्त न मिले तो उसके अन्तःकरणमें हलचल नहीं होनी चाहिये। कारण कि हलचल होनेसे अन्तःकरणमें संसारकी महत्ता आती है और संसारकी महत्ता आनेपर हलचल होती है; जो कि ध्यानयोगमें बाधक है। एकान्तमें रहनेसे साधन अधिक होगा; मन भगवान्में अच्छी तरह लगेगा अन्तःकरण निर्मल बनेगा -- इन बातोंको लेकर मनमें जो प्रसन्नता होती है; वह साधनमें सहायक होती है। परन्तु एकान्तमें हल्लागुल्ला करनेवाला कोई नहीं होगा अतः वहाँ नींद अच्छी आयेगी; वहाँ किसी भी प्रकारसे बैठ जायँ तो कोई देखनेवाला नहीं होगा; वहाँ सब प्रकारसे आराम रहेगा; एकान्तमें रहनेसे लोग भी ज्यादा मानबड़ाई; आदर करेंगे -- इन बातोंको लेकर मनमें जो प्रसन्नता होती है; वह साधनमें बाधक होती है क्योंकि यह सब भोग है। साधकको इन सुखसुविधाओंमें फँसना नहीं चाहिये; प्रत्युत इनसे सदा सावधान रहना चाहिये।  
   
-**लघ्वाशी --** साधकका स्वभाव स्वल्प अर्थात् नियमित और सात्त्विक भोजन
-करनेका हो। भोजनके विषयमें हित; मित और मेध्य -- ये तीन बातें बतायी गयी
-हैं। हित का तात्पर्य है -- भोजन शरीरके अनुकूल हो। मितका तात्पर्य है --
-भोजन न तो अधिक करे और न कम करे; प्रत्युत जितने भोजनसे शरीरनिर्वाह की
-जाय; उतना भोजन करे (गीता 6। 16)। भोजनसे शरीर पुष्ट हो जायगा -- ऐसे भावसे
-भोजन न करे; प्रत्युत केवल औषधकी तरह क्षुधानिवृत्तिके लिये ही भोजन करे;
-जिससे साधनमें विघ्न न पड़े। मेध्यका तात्पर्य है -- भोजन पवित्र हो।  
+**लघ्वाशी --** साधकका स्वभाव स्वल्प अर्थात् नियमित और सात्त्विक भोजन करनेका हो। भोजनके विषयमें हित; मित और मेध्य -- ये तीन बातें बतायी गयी हैं। हित का तात्पर्य है -- भोजन शरीरके अनुकूल हो। मितका तात्पर्य है -- भोजन न तो अधिक करे और न कम करे; प्रत्युत जितने भोजनसे शरीरनिर्वाह की जाय; उतना भोजन करे (गीता 6। 16)। भोजनसे शरीर पुष्ट हो जायगा -- ऐसे भावसे भोजन न करे; प्रत्युत केवल औषधकी तरह क्षुधानिवृत्तिके लिये ही भोजन करे; जिससे साधनमें विघ्न न पड़े। मेध्यका तात्पर्य है -- भोजन पवित्र हो।  
   
-**धृत्यात्मानं नियम्य च --** सांसारिक कितने ही प्रलोभन सामने आनेपर भी
-बुद्धिको अपने ध्येय परमात्मतत्त्वसे विचलित न होने देना -- ऐसी दृढ़
-सात्त्विकी धृति (गीता 18। 33) के द्वारा इन्द्रियोंका नियमन करे अर्थात्
-उनको मर्यादामें रखे। आठों पहर यह जागृति रहे कि इन्द्रियोंके द्वारा
-साधनके विरुद्ध कोई भी चेष्टा न हो।  
+**धृत्यात्मानं नियम्य च --** सांसारिक कितने ही प्रलोभन सामने आनेपर भी बुद्धिको अपने ध्येय परमात्मतत्त्वसे विचलित न होने देना -- ऐसी दृढ़ सात्त्विकी धृति (गीता 18। 33) के द्वारा इन्द्रियोंका नियमन करे अर्थात् उनको मर्यादामें रखे। आठों पहर यह जागृति रहे कि इन्द्रियोंके द्वारा साधनके विरुद्ध कोई भी चेष्टा न हो।  
   
-**यतवाक्कायमानसः --** शरीर; वाणी और मनको संयत (वशमें) करना भी साधकके
-लिये बहुत जरूरी है (गीता 17। 14 -- 16)। अतः वह शरीरसे वृथा न घूमे;
-देखनेसुननेके शौकसे कोई यात्रा न करे। वाणीसे वृथा बातचीत न करे; आवश्यक
-होनेपर ही बोले; असत्य न बोले; निन्दाचुगली न करे। मनसे रागपूर्वक संसारका
-चिन्तन न करे; प्रत्युत परमात्माका चिन्तन
-करे।**शब्दादीन्विषयांस्त्यक्त्वा --** ध्यानके समय बाहरके जितने सम्बन्ध
-हैं; जो कि विषयरूपसे आते हैं और जिनसे संयोगजन्य सुख होता है; उन शब्द;
-स्पर्श; रूप; रस और गन्ध -- पाँचों विषयोंका स्वरूपसे ही त्याग कर देना
-चाहिये। कारण कि विषयोंका रागपूर्वक सेवन करनेवाला ध्यानयोगका साधन नहीं कर
-सकता। अगर विषयोंका रागपूर्वक सेवन करेगा तो ध्यानमें वृत्तियाँ (बहिर्मुख
-होनेसे) नहीं लगेंगी और विषयोंका चिन्तन होगा।**रागद्वेषौ व्युदस्य च --**
-सांसारिक वस्तु महत्त्वशाली है; अपने काममें आनेवाली है; उपयोगी है -- ऐसा
-जो भाव है; उसका नाम राग है। तात्पर्य है कि अन्तःकरणमें असत् वस्तुका जो
-रंग चढ़ा हुआ है; वह राग है। असत् वस्तु आदिमें राग रहते हुए कोई उनकी
-प्राप्तिमें बाधा डालता है; उसके प्रति द्वेष हो जाता है। असत् संसारके किसी
-अंशमें राग हो जाय तो दूसरे अंशमें द्वेष हो जाता है -- यह नियम है। जैसे;
-शरीरमें राग हो जाय तो शरीरके अनुकूल वस्तुमात्रमें राग हो जाता है और
-प्रतिकूल वस्तुमात्रमें द्वेष हो जाता है। संसारके साथ रागसे भी सम्बन्ध
-जुड़ता है और द्वेषसे भी सम्बन्ध जुड़ता है। रागवाली बातका भी चिन्तन होता
-है और द्वेषवाली बातका भी चिन्तन होता है। इसलिये साधक न राग करे और न
-द्वेष करे।  
+**यतवाक्कायमानसः --** शरीर; वाणी और मनको संयत (वशमें) करना भी साधकके लिये बहुत जरूरी है (गीता 17। 14 -- 16)। अतः वह शरीरसे वृथा न घूमे; देखनेसुननेके शौकसे कोई यात्रा न करे। वाणीसे वृथा बातचीत न करे; आवश्यक होनेपर ही बोले; असत्य न बोले; निन्दाचुगली न करे। मनसे रागपूर्वक संसारका चिन्तन न करे; प्रत्युत परमात्माका चिन्तन करे।**शब्दादीन्विषयांस्त्यक्त्वा --** ध्यानके समय बाहरके जितने सम्बन्ध हैं; जो कि विषयरूपसे आते हैं और जिनसे संयोगजन्य सुख होता है; उन शब्द; स्पर्श; रूप; रस और गन्ध -- पाँचों विषयोंका स्वरूपसे ही त्याग कर देना चाहिये। कारण कि विषयोंका रागपूर्वक सेवन करनेवाला ध्यानयोगका साधन नहीं कर सकता। अगर विषयोंका रागपूर्वक सेवन करेगा तो ध्यानमें वृत्तियाँ (बहिर्मुख होनेसे) नहीं लगेंगी और विषयोंका चिन्तन होगा।**रागद्वेषौ व्युदस्य च --** सांसारिक वस्तु महत्त्वशाली है; अपने काममें आनेवाली है; उपयोगी है -- ऐसा जो भाव है; उसका नाम राग है। तात्पर्य है कि अन्तःकरणमें असत् वस्तुका जो रंग चढ़ा हुआ है; वह राग है। असत् वस्तु आदिमें राग रहते हुए कोई उनकी प्राप्तिमें बाधा डालता है; उसके प्रति द्वेष हो जाता है। असत् संसारके किसी अंशमें राग हो जाय तो दूसरे अंशमें द्वेष हो जाता है -- यह नियम है। जैसे; शरीरमें राग हो जाय तो शरीरके अनुकूल वस्तुमात्रमें राग हो जाता है और प्रतिकूल वस्तुमात्रमें द्वेष हो जाता है। संसारके साथ रागसे भी सम्बन्ध जुड़ता है और द्वेषसे भी सम्बन्ध जुड़ता है। रागवाली बातका भी चिन्तन होता है और द्वेषवाली बातका भी चिन्तन होता है। इसलिये साधक न राग करे और न द्वेष करे।  
   
-**ध्यानयोगपरो नित्यम् --** साधक नित्य ही ध्यानयोगके परायण रहे अर्थात्
-ध्यानके सिवाय दूसरा कोई साधन न करे। ध्यानके समय तो ध्यान करे ही;
-व्यवहारके समय अर्थात् चलतेफिरते; खातेपीते; कामधंधा करते समय भी यह ध्यान
-(भाव) सदा बना रहे कि वास्तवमें एक परमात्माके सिवाय संसारकी स्वतन्त्र
-सत्ता है ही नहीं (गीता 18। 20)।  
+**ध्यानयोगपरो नित्यम् --** साधक नित्य ही ध्यानयोगके परायण रहे अर्थात् ध्यानके सिवाय दूसरा कोई साधन न करे। ध्यानके समय तो ध्यान करे ही; व्यवहारके समय अर्थात् चलतेफिरते; खातेपीते; कामधंधा करते समय भी यह ध्यान (भाव) सदा बना रहे कि वास्तवमें एक परमात्माके सिवाय संसारकी स्वतन्त्र सत्ता है ही नहीं (गीता 18। 20)।  
   
-**अहंकारं बलं दर्पं ৷৷. विमुच्य --** गुणोंको लेकर अपनेमें जो एक विशेषता
-दीखती है; उसे अहंकार कहते हैं। जबर्दस्ती करके; विशेषतासे मनमानी करनेका
-जो आग्रह (हठ) होता है; उसे बल कहते हैं। जमीनजायदाद आदि बाह्य चीजोंकी
-विशेषताको लेकर जो घमंड होता है; उसे दर्प कहते हैं। भोग; पदार्थ तथा
-अनुकूल परिस्थिति मिल जाय; इस इच्छाका नाम काम है। अपने स्वार्थ और
-अभिमानमें ठेस लगनेपर दूसरोंका अनिष्ट करनेके लिये जो जलनात्मक वृत्ति पैदा
-होती है; उसको क्रोध कहते हैं। भोगबुद्धिसे; सुखआरामबुद्धिसे चीजोंका जो
-संग्रह किया जाता है; उसे परिग्रह **(टिप्पणी प₀ 947.1)** कहते हैं। साधक
-उपर्युक्त अहंकार; बल; दर्प; काम; क्रोध और परिग्रह -- इन सबका त्याग कर
-देता है।  
+**अहंकारं बलं दर्पं … विमुच्य --** गुणोंको लेकर अपनेमें जो एक विशेषता दीखती है; उसे अहंकार कहते हैं। जबर्दस्ती करके; विशेषतासे मनमानी करनेका जो आग्रह (हठ) होता है; उसे बल कहते हैं। जमीनजायदाद आदि बाह्य चीजोंकी विशेषताको लेकर जो घमंड होता है; उसे दर्प कहते हैं। भोग; पदार्थ तथा अनुकूल परिस्थिति मिल जाय; इस इच्छाका नाम काम है। अपने स्वार्थ और अभिमानमें ठेस लगनेपर दूसरोंका अनिष्ट करनेके लिये जो जलनात्मक वृत्ति पैदा होती है; उसको क्रोध कहते हैं। भोगबुद्धिसे; सुखआरामबुद्धिसे चीजोंका जो संग्रह किया जाता है; उसे परिग्रह **(टिप्पणी प॰ 947.1)** कहते हैं। साधक उपर्युक्त अहंकार; बल; दर्प; काम; क्रोध और परिग्रह -- इन सबका त्याग कर देता है।  
   
-**निर्ममः --** अपने पास निर्वाहमात्रकी जो वस्तुएँ हैं और कर्म करनेके
-शरीर; इन्द्रियाँ आदि जो साधन हैं; उनमें ममता अर्थात् अपनापन न हो
-**(टिप्पणी प₀ 947.2)**। अपना शरीर; वस्तु आदि जो हमें प्रिय लगते हैं;
-उनके बने रहनेकी इच्छा न होना निर्मम होना है। जिन व्यक्तियों और वस्तुओंको
-हम अपनी मानते हैं; वे आजसे सौ वर्ष पहले भी अपनी नहीं थीं और सौ वर्षके
-बाद भी अपनी नहीं रहेंगी। अतः जो अपनी नहीं रहेंगी; उनका उपयोग या सेवा तो
-कर सकते हैं; पर उनको,अपनी मानकर अपने पास नहीं रख सकते। अगर उनको अपने पास
-नहीं रख सकते तो वे अपने नहीं हैं ऐसा माननेमें क्या बाधा है उनको अपनी न
-माननेसे अधिक निर्मम हो जाता है।**शान्तः --** असत् संसारके साथ सम्बन्ध
-रखनेसे ही अन्तःकरणमें अशान्ति; हलचल आदि पैदा होते हैं। जडतासे सर्वथा
-सम्बन्धविच्छेद होनेपर अशान्ति कभी पासमें आती ही नहीं। फिर रागद्वेष न
-रहनेसे साधक हरदम शान्त रहता है।**ब्रह्मभूयाय कल्पते --** ममतारहित और
-शान्त मनुष्य (साङ्ख्ययोगका साधक) परमात्मप्राप्तिका अधिकारी बन जाता है
-अर्थात् असत्का सर्वथा सम्बन्ध छूटते ही उसमें ब्रह्मप्राप्तिकी योग्यता;
-सामर्थ्य आ जाती है। कारण कि जबतक असत् पदार्थोंके साथ सम्बन्ध रहता है;
-तबतक परमात्मप्राप्तिकी सामर्थ्य नहीं आती।  
+**निर्ममः --** अपने पास निर्वाहमात्रकी जो वस्तुएँ हैं और कर्म करनेके शरीर; इन्द्रियाँ आदि जो साधन हैं; उनमें ममता अर्थात् अपनापन न हो **(टिप्पणी प॰ 947.2)**। अपना शरीर; वस्तु आदि जो हमें प्रिय लगते हैं; उनके बने रहनेकी इच्छा न होना निर्मम होना है। जिन व्यक्तियों और वस्तुओंको हम अपनी मानते हैं; वे आजसे सौ वर्ष पहले भी अपनी नहीं थीं और सौ वर्षके बाद भी अपनी नहीं रहेंगी। अतः जो अपनी नहीं रहेंगी; उनका उपयोग या सेवा तो कर सकते हैं; पर उनको,अपनी मानकर अपने पास नहीं रख सकते। अगर उनको अपने पास नहीं रख सकते तो वे अपने नहीं हैं ऐसा माननेमें क्या बाधा है उनको अपनी न माननेसे अधिक निर्मम हो जाता है।**शान्तः --** असत् संसारके साथ सम्बन्ध रखनेसे ही अन्तःकरणमें अशान्ति; हलचल आदि पैदा होते हैं। जडतासे सर्वथा सम्बन्धविच्छेद होनेपर अशान्ति कभी पासमें आती ही नहीं। फिर रागद्वेष न रहनेसे साधक हरदम शान्त रहता है।**ब्रह्मभूयाय कल्पते --** ममतारहित और शान्त मनुष्य (साङ्ख्ययोगका साधक) परमात्मप्राप्तिका अधिकारी बन जाता है अर्थात् असत्का सर्वथा सम्बन्ध छूटते ही उसमें ब्रह्मप्राप्तिकी योग्यता; सामर्थ्य आ जाती है। कारण कि जबतक असत् पदार्थोंके साथ सम्बन्ध रहता है; तबतक परमात्मप्राप्तिकी सामर्थ्य नहीं आती।  
   
-***सम्बन्ध --***  उपर्युक्त साधनसामग्रीसे निष्ठा प्राप्त हो जानेपर
-क्या होता है -- इसको आगेके श्लोकमें बताते हैं।
+***सम्बन्ध --***  उपर्युक्त साधनसामग्रीसे निष्ठा प्राप्त हो जानेपर क्या होता है -- इसको आगेके श्लोकमें बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.51।। विशुद्ध बुद्धि से युक्त अर्थात् जिसका अन्तकरण शुद्ध है।
-विषयार्जन और विषयोपभोग की वासनाओं से मुक्त अन्तकरण ही शुद्ध कहलाता है।
-विशुद्ध बुद्धि से तात्पर्य सात्त्विकी बुद्धि से भी है। ध्यानाभ्यास के समय
-साधक का आन्तरिक सामञ्जस्य और शान्ति दो कारणों से नष्ट हो सकती है। (1)
-इन्द्रियों द्वारा विषय ग्रहण से; अथवा (2) मन द्वारा पूर्वानुभूत भोगों के
-स्मरण अर्थात् भोगस्मृति से। साधक को सात्त्विकी धृति से मन को संयमित करना
-चाहिए अर्थात् ध्यान के समय विषयभोगों का स्मरण नहीं करना चाहिए। इसी
-प्रकार; शब्दस्पर्शरूपरसगन्ध इन विषयों को त्यागने का अर्थ यह है कि यदि
-इन्द्रिय द्वारा कोई विषय ग्रहण किया भी जाता है; तो उसका चिन्तन प्रारम्भ
-नहीं करना चाहिए। यह तभी संभव होगा; जब साधक अपने व्यक्तिगत रागद्वेषों से
-मुक्त होगा। इन सबको सम्पादित करने के लिए मन के चारों ओर ज्ञान की प्राचीर
-(दीवार) निर्म्ात करनी चाहिए। ज्ञान से ही मन को अपने वश में किया जा सकता
-है। मनसंयम और इन्द्रियसंयम को क्रमश शम और दम भी कहते हैं। ध्यानाभ्यास के
-साधक के विषय में; और आगे कहते हैं
+॥18.51॥ विशुद्ध बुद्धि से युक्त अर्थात् जिसका अन्तकरण शुद्ध है। विषयार्जन और विषयोपभोग की वासनाओं से मुक्त अन्तकरण ही शुद्ध कहलाता है। विशुद्ध बुद्धि से तात्पर्य सात्त्विकी बुद्धि से भी है। ध्यानाभ्यास के समय साधक का आन्तरिक सामञ्जस्य और शान्ति दो कारणों से नष्ट हो सकती है। (1) इन्द्रियों द्वारा विषय ग्रहण से; अथवा (2) मन द्वारा पूर्वानुभूत भोगों के स्मरण अर्थात् भोगस्मृति से। साधक को सात्त्विकी धृति से मन को संयमित करना चाहिए अर्थात् ध्यान के समय विषयभोगों का स्मरण नहीं करना चाहिए। इसी प्रकार; शब्दस्पर्शरूपरसगन्ध इन विषयों को त्यागने का अर्थ यह है कि यदि इन्द्रिय द्वारा कोई विषय ग्रहण किया भी जाता है; तो उसका चिन्तन प्रारम्भ नहीं करना चाहिए। यह तभी संभव होगा; जब साधक अपने व्यक्तिगत रागद्वेषों से मुक्त होगा। इन सबको सम्पादित करने के लिए मन के चारों ओर ज्ञान की प्राचीर (दीवार) निर्म्ात करनी चाहिए। ज्ञान से ही मन को अपने वश में किया जा सकता है। मनसंयम और इन्द्रियसंयम को क्रमश शम और दम भी कहते हैं। ध्यानाभ्यास के साधक के विषय में; और आगे कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.51।। विशुद्ध बुद्धि से युक्त, धृति से आत्मसंयम कर, शब्दादि विषयों
-को त्याग कर और राग-द्वेष का परित्याग कर....৷৷৷৷।।
+॥18.51॥ विशुद्ध बुद्धि से युक्त, धृति से आत्मसंयम कर, शब्दादि विषयों को त्याग कर और राग-द्वेष का परित्याग कर....…॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+॥18.51–53॥
+
+विशुद्ध बुद्धिसे युक्त[६] तथा हलका, सात्त्विक और नियमित भोजन करनेवाला, शब्दादि विषयोंका त्याग करके एकान्त और शुद्ध देशका सेवन करने-वाला,[७] सात्त्विक धारणशक्तिके द्वारा अन्तःकरण और इन्द्रियोंका संयम करके[८] मन, वाणी और शरीरको वशमें कर लेनेवाला,[९] राग-द्वेषको सर्वथा नष्ट करके[१०] भलीभाँति दृढ़ वैराग्यका आश्रय लेनेवाला तथा अहंकार, बल, घमंड, काम, क्रोध और परिग्रहका त्याग करके निरन्तर ध्यानयोगके परायण रहनेवाला[१] ममता-रहित[२] और शान्तियुक्त पुरुष[३] सच्चिदानन्दघन ब्रह्ममें अभिन्नभावसे स्थित होनेका पात्र होता है॥५१—५३॥
+
+[१]:शरीर, इन्द्रियों और अन्तःकरणमें जो आत्मबुद्धि है, जिसके कारण मनुष्य मन, बुद्धि और शरीरद्वारा किये जानेवाले कर्मोंमें अपनेको कर्ता मान लेता है, उसका नाम ‘अहंकार’ है। अन्यायपूर्वक बलात् जो दूसरोंपर प्रभुत्व जमानेका साहस है, उसका नाम ‘बल’ है। धन, जन, विद्या, जाति और शारीरिक शक्ति आदिके कारण होनेवाला जो गर्व है, उसका नाम ‘दर्प’ यानी घमंड है। इस लोक और परलोकके भोगोंको प्राप्त करनेकी इच्छाका नाम ‘काम’ है। अपने मनके प्रतिकूल आचरण करनेवालेपर और नीतिविरुद्ध व्यवहार करनेवालेपर जो अन्तःकरणमें उत्तेजनाका भाव उत्पन्न होता है—जिसके कारण मनुष्यके नेत्र लाल हो जाते हैं, होंठ फड़कने लगते हैं, हृदयमें जलन होने लगती है और मुख विकृत हो जाता है—उसका नाम ‘क्रोध’ है। भोग्यबुद्धिसे सांसारिक भोग-सामग्रियोंके संग्रहका नाम ‘परिग्रह’ है, अतएव इन सबका त्याग करके पूर्वोक्त प्रकारसे सात्त्विक धृतिके द्वारा मन-इन्द्रियोंकी क्रियाओंको रोककर समस्त स्फुरणाओंका सर्वथा अभाव करके, नित्य-निरन्तर सच्चिदानन्दघन ब्रह्मका अभिन्नभावसे चिन्तन करना (गीता ६।२५) तथा उठते-बैठते, सोते-जागते एवं शौच-स्नान, खान-पान आदि आवश्यक क्रिया करते समय भी नित्य-निरन्तर परमात्माके स्वरूपका चिन्तन करते रहना एवं उसीको सबसे बढ़कर परम कर्तव्य समझना ‘ध्यानयोगके परायण रहना’ है।
+
+[१०]:इस लोक या परलोकके किसी भी भोगमें, किसी भी प्राणीमें तथा किसी भी पदार्थ, क्रिया अथवा घटनामें किंचिन्मात्र भी आसक्ति या द्वेष न रहने देना ‘राग-द्वेषका सर्वथा नाश कर देना’ है।
+
+[२]:मन और इन्द्रियोंके सहित शरीरमें, समस्त प्राणियोंमें, कर्मोंमें, समस्त भोगोंमें एवं जाति, कुल, देश, वर्ण और आश्रममें ममताका सर्वथा त्याग कर देना ही ‘ममतासे रहित होना’ है।
+
+[३]:जिसके अन्तःकरणमें विक्षेपका सर्वथा अभाव हो गया है और जिसका अन्तःकरण अटल शान्ति और शुद्ध सात्त्विक प्रसन्नतासे व्याप्त रहता है, वह उपरत पुरुष ‘शान्तियुक्त’ कहा जाता है।
+
+[६]:पूर्वार्जित पापके संस्कारोंसे रहित अन्तःकरणवाला ही ‘विशुद्ध बुद्धिसे युक्त’ कहलाता है।
+
+[७]:जहाँका वायुमण्डल पवित्र हो, जहाँ बहुत लोगोंका आना-जाना न हो, जो स्वभावसे ही एकान्त और स्वच्छ हो या झाड़-बुहारकर और धोकर जिसे स्वच्छ बना लिया गया हो—ऐसे नदीतट, देवालय, वन और पहाड़की गुफा आदि स्थानोंमें निवास करना ही ‘एकान्त और शुद्ध देशका सेवन करना’ है।
+
+[८]:इन्द्रियों और अन्तःकरणका समस्त विषयोंसे सम्बन्ध-विच्छेद कर देना ही उनका संयम करना है।
+
+[९]:मन, वाणी और शरीरमें इच्छाचारिताका तथा बुद्धिके विचलित करनेकी शक्तिका अभाव कर देना ही उनको वशमें कर लेना है।
+
+[५]:जो साधनके उपयुक्त अनायास हजम हो जानेवाले सात्त्विक पदार्थोंका (गीता १७।८) अपनी प्रकृति, आवश्यकता और शक्तिके अनुरूप नियमित और परिमित भोजन करता है—ऐसे युक्त आहारके करनेवाले (गीता ६।१७) पुरुषको ‘लघ्वाशी’ कहते हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.51–53॥ पवित्र बुद्धि से युक्त, अपने आत्म को स्थिरता से नियमित कर, शब्द आदि विषयों को त्याग कर, तथा राग-द्वेष आदि को छोड कर, एकेले स्थान पर निवास करते हुये, नियमित आहार करते हुये, अपने शरीर, वाणी और मन को योग में प्रविष्ट करते हुये वह योगी नित्य ध्यान योग में लगा, वैराग्य पर आश्रित रहता है । तथा अहंकार, बल, घमन्ड, इच्छा, क्रोध और घर संपत्ति आदि को मन से त्याग कर, 'मैं' भाव से मुक्त हो शान्ति को प्राप्त करता है और ब्रह्म प्राप्ति का पात्र बनता है ।
 </details>
 </details>
 

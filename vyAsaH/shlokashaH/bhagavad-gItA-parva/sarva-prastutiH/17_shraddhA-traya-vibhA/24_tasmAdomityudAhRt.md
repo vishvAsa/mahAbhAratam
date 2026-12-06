@@ -16,7 +16,7 @@ title = "24 तस्मादोमित्युदाहृत्य"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/24_tasmAdomityudAhRt.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 तस्मादोमित्युदाहृत्य यज्ञदानतपःक्रियाः।  
 प्रवर्तन्ते विधानोक्ताः सततं ब्रह्मवादिनाम्॥17.24॥
@@ -33,6 +33,7 @@ title = "24 तस्मादोमित्युदाहृत्य"
 ॥17.24॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्वश्लोक-शेषः</summary>
 
 \[17.24\] इति ह्य् अनन्तरम् उच्यते।  
@@ -70,6 +71,7 @@ title = "24 तस्मादोमित्युदाहृत्य"
 आदाव् **ओम् इत्य् उदाहृत्य सततं** सर्वदा **प्रवर्तन्ते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **तस्माद्** इति -- सर्व-स्रष्ट्रा मया तदैव तदन्वितत्वेन विहितत्वाद् इत्य् अर्थः।  
@@ -100,6 +102,7 @@ title = "24 तस्मादोमित्युदाहृत्य"
 वेदाश् चोम् इत्य् उदाहृत्यारभ्यन्ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 After pronouncing Om, the Vedas are recited.
@@ -126,6 +129,7 @@ After pronouncing Om, the Vedas are recited.
 एवं वेदानां वैदिकानां च यज्ञादीनां कर्मणाम् ओम् इति शब्दान्वयो वर्णितः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus the connection of the syllable Om with the Vedas and the rituals enjoined in the Vedas such as sacrifices has been described.
@@ -142,6 +146,7 @@ Thus the connection of the syllable Om with the Vedas and the rituals enjoined i
 ब्राह्मण-शब्द-निर्दिष्टानां त्रैवर्णिकानाम् अप्य् ओम् इति शब्दान्वयो वर्णितः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 As the Vedas are connected with the word Om, all belonging to the three stations of life who memorise the Vedas and perform the rituals inculcated in them, are included in the expression, 'expounders of the Vedas.'
@@ -158,6 +163,7 @@ As the Vedas are connected with the word Om, all belonging to the three stations
 अथैतेषां तद् इति शब्दान्वय-प्रकारम् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, He describes the manner by which the word Tat is connected with them:
@@ -168,6 +174,14 @@ Now, He describes the manner by which the word Tat is connected with them:
 <details><summary>Govindacharya</summary>
 
 'With Brahmavādis, therefore, all Veda-enjoined acts, Sacrifice (yajña), Gift (dāna) and Austerity (tapas) always begin with the repetition of OM.'
+
+The manner how these three Symbols are connected (or applied) is now explained. How, first, OM is connected is explained:
+
+Brahmavādis=Veda-vādis, or those who follow the Vedas or the Three Castes.
+
+Yajña, Dāna, and Tapas are Veda-prescribed performances. They always begin by the recital of the holy Syllable OM. Vedas also begin thus. Thus the connection of the symbol OM with Vedas and Veda-bid Yajñās etc., has been shown. Since in conjunction with OM, Vedas are repeated, and Yajñās etc., are performed by the Three Castes, the connection of OM with the Three Castes indicated by the word Brāhmaṇas, has also been shown.
+
+How the symbol TAT is connected with these is now shown:--
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -441,6 +455,13 @@ Page 41 of 48 [[P42]] a capsule having Brahman inside. All the ritviks start the
 
 ओमिति ब्रह्मा प्रसौति, ओमित्यध्वर्यु: प्रतिगरं प्रतिगृणाति, ओमित्यग्निहोत्रमनुजानाति and so on.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore (as ordained by Bhagavaan Sri-Krishna), all the Vedhic Yajna-s - Sacrificial rites, gifts of charity - dhaana and Meditations – thapasya, are always done at all times, only after chanting OM at the very beginning, by all those who are the custodians and propagators of Vedha-s.
+
+(Maanduukya-Upanishat glorifies PraNavam – OM in verse - 1 that: “ॐ इत्य् एतद् अक्षरम् इदꣳ सर्वं तस्योपव्याख्यानं भूतं भवद् भविष्यद् इति सर्वम् ओङ्कार एव यच् चान्यत् त्रिकालातीतं तद् अप्य् ओङ्कार एव ॥“ Also, KaTa-Upanishat-1-2-15, 16 glorifies the PraNava – OM, as: “ सर्वे वेदा यत् पदम् आमनन्ति तपाꣳसि सर्वाणि च यद् वदन्ति । यद् इच्छन्तो ब्रह्मचर्यं चरन्ति तत् ते पदꣳ सङ्ग्रहेण ब्रवीम्य् ओम् इत्य् एतत् ॥ एतद् ध्य् एवाक्षरं ब्रह्म एतद् ध्य् एवाक्षरं परम् । एतद् ध्य् एवाक्षरं ज्ञात्वा यो यद् इच्छति तस्य तत् ॥ “).
+</details>
 </details>
 
 </div>
@@ -452,70 +473,54 @@ Page 41 of 48 [[P42]] a capsule having Brahman inside. All the ritviks start the
 
 ॥17.24॥ --,**तस्मात् ओम् इति उदाहृत्य** उच्चार्य **  
 यज्ञ-दान-तपः-क्रियाः** यज्ञादि-स्वरूपाः क्रियाः **प्रवर्तन्ते विधानोक्ताः** शास्त्र-चोदिताः **सततं** सर्वदा **ब्रह्म-वादिनां** ब्रह्मवद् अनशीलानाम्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.24॥ --,**तस्मात् ओम् इति उदाहृत्य** उच्चार्य **यज्ञदानतपःक्रियाः** यज्ञादिस्वरूपाः क्रियाः **प्रवर्तन्ते विधानोक्ताः** शास्त्रचोदिताः **सततं** सर्वदा **ब्रह्मवादिनां** ब्रह्मवदनशीलानाम्॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-17.24 Tasmat, therefore; yajna-dana-tapah, kriyah, acts of sacrifice,
-charity and austerity-acts in the form of sacrifice etc.; vidhana-uktah,
-as prescribed through injunctions, as ordained by the scriptures;
-brahma-vadinam, of those who study and expound the Vedas; satatam,
-always; pravartante, commence; udahrtya, after uttering; om iti, the
-syllable Om.
+17.24 Tasmat, therefore; yajna-dana-tapah, kriyah, acts of sacrifice, charity and austerity-acts in the form of sacrifice etc.; vidhana-uktah, as prescribed through injunctions, as ordained by the scriptures; brahma-vadinam, of those who study and expound the Vedas; satatam, always; pravartante, commence; udahrtya, after uttering; om iti, the syllable Om.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.24॥ इसलिये वेदका प्रवचन -- पाठ करनेवाले ब्राह्मणोंकी शास्त्रविधिसे
-कही हुई यज्ञ; दान और तपरूप क्रियाएँ ब्रह्मके ओम् इस नामका उच्चारण करके
-ही सर्वदा आरम्भ की जाती हैं।
+॥17.24॥ इसलिये वेदका प्रवचन -- पाठ करनेवाले ब्राह्मणोंकी शास्त्रविधिसे कही हुई यज्ञ; दान और तपरूप क्रियाएँ ब्रह्मके ओम् इस नामका उच्चारण करके ही सर्वदा आरम्भ की जाती हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.24॥ यस्माद्ब्राह्मणादीनां कारणं यस्माच्च ब्रह्मणो
-निर्देशस्तस्मादित्युपसंहरति -- **तस्माद् इति।** ब्रह्म-वादिनामित्यत्र
-ब्रह्म वेदः।
+॥17.24॥ यस्माद्ब्राह्मणादीनां कारणं यस्माच्च ब्रह्मणो निर्देशस्तस्मादित्युपसंहरति -- **तस्माद् इति।** ब्रह्म-वादिनामित्यत्र ब्रह्म वेदः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वेदत्तैक् कूऱुवदिल् वल्लवर्गळ् आगिय पिराह्मणर् कळ् सास्त्तिर विदिप्पडि कूऱप्पट्ट यक्ञम्, ताऩम् अव् वाऱेदबस् ऎऩ्ऩुम् कर्मङ्गळै ओम् ऎऩ्ऱबिरह्मत्तिऩ् पॆयरै उच्चरित्ते ऎप्पॊऴुदुम् आरम्बिक्किऱार्गळ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.24॥ यस्माद् एतन्नाम-त्रय-पूर्वकं एतेषां विधानं सर्गादौ दृष्टं
-तस्मात्ति्रष्वेतेषु नामसु ओम् इत्य्-एकम् एव नाम उदाहृत्य ब्रह्म-वादिनां
-वैदिकानां विधानोक्ताः वेदोक्ताः यज्ञादयः क्रियाः सततं प्रवर्तन्ते।  
-तथा च
-श्रुतिःमिति ब्रह्मा प्रसौति मिति शास्त्राणि शंसन्ति मित्य् अध्वर्युः
-प्रतिगरं प्रतिगृणाति मिति सामानि गायन्ति इति यज्ञे सर्वेषा मृत्विजां
-क्रिया कार-पूर्विक इत्य् एतद्दर्शयति।
+॥17.24॥ यस्माद् एतन्नाम-त्रय-पूर्वकं एतेषां विधानं सर्गादौ दृष्टं तस्मात्ति्रष्वेतेषु नामसु ओम् इत्य्-एकम् एव नाम उदाहृत्य ब्रह्म-वादिनां वैदिकानां विधानोक्ताः वेदोक्ताः यज्ञादयः क्रियाः सततं प्रवर्तन्ते।  
+तथा च श्रुतिःमिति ब्रह्मा प्रसौति मिति शास्त्राणि शंसन्ति मित्य् अध्वर्युः प्रतिगरं प्रतिगृणाति मिति सामानि गायन्ति इति यज्ञे सर्वेषा मृत्विजां क्रिया कार-पूर्विक इत्य् एतद्दर्शयति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.24॥ यस्मार्देतस्सदिति ब्रह्मणो निर्देशो यस्माच् च ब्राह्णादीनां
-कारणं तस्मादोमित्युदाहृत्योच्चार्य ब्रह्म-वादिनां वेदवादिनां
-यज्ञ-दानतपः-क्रियाः विधानोक्ताः शास्त्र-चोदिताः सततं सर्वदा प्रवर्तन्ते।
+॥17.24॥ यस्मार्देतस्सदिति ब्रह्मणो निर्देशो यस्माच् च ब्राह्णादीनां कारणं तस्मादोमित्युदाहृत्योच्चार्य ब्रह्म-वादिनां वेदवादिनां यज्ञ-दानतपः-क्रियाः विधानोक्ताः शास्त्र-चोदिताः सततं सर्वदा प्रवर्तन्ते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.24॥ इदानीमकारोकारम् अकार-व्याख्यानेन
-तत्-समुदायोंकार-व्याख्यानवदोंकारतच्छब्दसच्छब्दव्याख्यानेन तत्-समुदाय-रूपं
-ब्रह्मणो निर्देशं स्तुत्य्-अतिशयाय व्याख्यातुमारभते चतुर्भिः।  
-तत्र
-प्रथममोंकारं व्याचष्टे -- तस्माद् इति।  
-यस्मादोमिति ब्रह्मेत्यादिषु
-श्रुतिष्वोमिति ब्रह्मणो नाम प्रसिद्धं तस्मादोमित्य्-उदाहृत्य
-ओंकारोच्चारणानन्तरं विधानोक्ता विधि-शास्त्र-बोधिताः ब्रह्म-वादिनां
-वेद-वादिनां यज्ञ-दान-तपः-क्रियाः सततं प्रवर्तन्ते प्रकृष्टतया
-वैगुण्य-राहित्येन वर्तन्ते।  
-यस्यैकावयवोच्चारणाद् अप्यवैगुण्यं किं पुनस् तस्य
-सर्वस्योच्चारणाद् इति स्तुत्य्-अतिशयः।
+॥17.24॥ इदानीमकारोकारम् अकार-व्याख्यानेन तत्-समुदायोंकार-व्याख्यानवदोंकारतच्छब्दसच्छब्दव्याख्यानेन तत्-समुदाय-रूपं ब्रह्मणो निर्देशं स्तुत्य्-अतिशयाय व्याख्यातुमारभते चतुर्भिः।  
+तत्र प्रथममोंकारं व्याचष्टे -- तस्माद् इति।  
+यस्मादोमिति ब्रह्मेत्यादिषु श्रुतिष्वोमिति ब्रह्मणो नाम प्रसिद्धं तस्मादोमित्य्-उदाहृत्य ओंकारोच्चारणानन्तरं विधानोक्ता विधि-शास्त्र-बोधिताः ब्रह्म-वादिनां वेद-वादिनां यज्ञ-दान-तपः-क्रियाः सततं प्रवर्तन्ते प्रकृष्टतया वैगुण्य-राहित्येन वर्तन्ते।  
+यस्यैकावयवोच्चारणाद् अप्यवैगुण्यं किं पुनस् तस्य सर्वस्योच्चारणाद् इति स्तुत्य्-अतिशयः।
 </details>
 
 <details><summary>रामरायः - २४</summary>
@@ -540,7 +545,11 @@ syllable Om.
 
 <details><summary>Mahadeva Sastri</summary>
 
-Therefore, with the utterance of 'Om,' are the acts of sacrifice, gift and austerity, as enjoined in the scriptures, always begun by the students of Brahmanfootnote{'Brahman' here means 'Veda.'—A.}.
+Therefore, with the utterance of 'Om,' are the acts of sacrifice, gift and austerity, as enjoined in the scriptures, always begun by the students of Brahman[^ms_17_24_v_1].
+
+[^ms_17_24_v_1]: 'Brahman' here means 'Veda.'—A.
+
+Acts of sacrifice: acts in the form of sacrifice, &c.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -563,6 +572,32 @@ Therefore, with the utterance of 'Om,' are the acts of sacrifice, gift and auste
 यज्ञ-दानतपसां क्रियाः सततं प्रवर्तन्ते अङ्गलोपे ऽपि साङ्गा भवन्तीत्यर्थः ।  
 ब्रह्मणः प्रथम-निर्देशम् उक्त्वा द्वितीयनिर्देशमाह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+ऽओम्ऽ इति शब्दम् उदाहृत्य उच्चार्य यज्ञदानतपःक्रिया यज्ञादिस्वरूपाः क्रियाः विधानोक्ताः शास्त्रविहिताः ब्रह्मवादिनाम् ब्रह्मवदनशीलानाम् सततं सर्वदा प्रवर्तन्ते । ऽवेदवदनशीलानाम्ऽ इत्यानन्दगिरिः । प्रवर्तन्ते यत्किञ्चिदङ्गवैकल्येऽपि प्रकर्षेण वर्तन्ते सद्गुणा भवन्तीत्यर्थः । आरभ्यन्ते इत्यर्थो वा ।  
+अवतरणम्—ओमित्यस्य विनियोगमुक्त्वा तदित्यस्य विनियोगमाह—तदिति ।  
+व्याख्या—तद् इति ब्रह्माऽभिधानम्, उदाहृत्येति पूर्वस्मादनुवर्तते । उदाहृत्य उच्चार्य, फलम् अनभिसंधाय कर्मणः फलं स्वर्गादि अनपेक्ष्य (च), मोक्षकाङ्क्षिभिर्मोक्षार्थिभिर्मुमुक्षुभिः, यज्ञतपःक्रियाः यज्ञक्रियास्तपःक्रियाश्च, विविधा दानक्रियाश्च क्षेत्रहिरण्यप्रदानादिलक्षणाः क्रियन्ते निर्वर्त्यन्ते । अत्र अन्तःकरणशुद्धयर्थम् इति वाक्यशेषः ।  
+अवतरणम्—ॐ तच्छब्दयोर्विनियोग उक्तः । अथेदानीं सच्छब्दस्य विनियोगः कथ्यते—सद्भाव इति ।  
+व्याख्या--सद्भावे असतः सद्भावे यथा अविद्यमानस्य पुत्रस्य जन्मनि तथा साधुभावे च असद्वृत्तस्य असाधोः सद्वृत्तता साधुभावस् तस्मिन् साधुभावे च सद् इति एतदभिधानं ब्रह्मणः प्रयुज्यते तत्र उच्यते अभिधीयते । प्रशस्ते कर्मणि विवाहादौ च तथा सच्छब्दः पार्थ युज्यते प्रयुज्यते इत्येतद् । यथा देवदत्तादेः पुत्रादिकम् सद् इति । ऽसत्पुरुषोऽयं सम्प्रति संवृत्तःऽ इति । सत्कर्म विवाहादिकं (च) भवतीत्यादि च ।  
+अवतरणम्—प्रकारान्तरेणापि सच्छब्दस्य विनियोगमाह—यज्ञैति । व्याख्या—यज्ञे यज्ञकर्मणि, तपसि तपःकर्मणि दाने च दानकर्मणि च (या) स्थितिः (सा) च ऽसद्ऽ इत्युच्यते विद्वद्भिः । तदर्थीयं यज्ञतपोदान-
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यस्मादोंकारो ब्रह्मनिर्देशावयवभूतस्तस्मात् विधानोक्ताः शास्त्रविहिताः ब्रह्मवादिनां वेदवादिनां यज्ञदानतपःक्रियाः सततमोमित्युदाहृत्य ओंकारोच्चारणानन्तरमेव प्रवर्तन्ते प्रकृष्टतया वैगुण्यराहित्येन वर्तन्ते । तथा च यस्यैकावयवोच्चारणादप्यवैगुण्यम्, किं पुनस्तस्य सर्वावयवोच्चारणादिति स्तुत्यतिशयः ।  
+द्वितीयावयवं तच्छन्दं व्याचष्टे— उदाहृत्येति पूर्वस्मादनुषज्गः । मुमुक्षुभिः पुरुषैः, अत एव स्वर्गादिफलमनभिसंधाय यज्ञाद्याः क्रियास्तदित्युच्चारणानन्तरं क्रियन्ते ।  
+तृतीयावयवं सच्छब्दं द्वाभ्यां व्याचष्टे—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इदानीं प्रत्येकं ओंकारादीनां प्राशस्त्यं दर्शयिष्यन् सन् ओंकारस्य साकल्येनार्थमाह । तस्मादिति । यस्मात् ओंकारः ब्रह्मणः निर्देशः प्रशस्तः तस्मात् कारणात् ॐ इति एवं प्रकारेण उदाहृत्य उच्चार्य ब्रह्मवादिनां ब्रह्म वेदं वदंति ते ब्रह्मवादिनः तेषां ब्रह्मवादिनां वैदिकानां यज्ञदानतपःक्रियाः यज्ञाः अश्वमेधादयः च दानानि अन्नदानादीनि च तपांसि कृच्छ्रचांद्रायणादीनि यज्ञदानतपांसि यज्ञदानतपस्तु क्रियाः कर्माणि यज्ञदानतपःक्रियाः सततं सार्वकालं प्रवर्त्तंते प्रतिमंत्रं चेत्यपरं मंत्रावसानं ओंकारमुच्चार्य कर्माणि भवंति । कथंभूताः यज्ञदानतपःक्रियाः । विधानोक्ताः विधानेन यथाशास्त्रविधिना उक्ताः उच्चारिताः विधानोक्ताः ओंकाररूपेण सर्वत्र ब्रह्मणः व्याप्तिः दर्शिता ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+तस्मादिति । तस्मादोमित्युदाहृत्य प्रवर्तन्त इत्यस्योदाहृत्य प्रवर्तयितव्याः, कर्तव्या इत्यर्थः । विधानोक्ताः शास्त्रोक्ताः सततं ब्रह्मवादिनां ब्रह्मवादिभिरित्यर्थः ।
 </details>
 </details>
 
@@ -584,6 +619,18 @@ Therefore, with the utterance of 'Om,' are the acts of sacrifice, gift and auste
 <details><summary>Subba Rau</summary>
 
 Therefore, with the utterance of the syllable Aum commence the acts of sacrifice, charity and austerity of Brahmavadins, as described in Sastra.
+
+V. Brahmavadins: (1) those that expound Brahma or the Vedas, (2) those that are always imparting instruction in the Vedas and explain the nature of Brahman, the Supreme Being. Vidhâna: rule or sastra. (24.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** तस्मादिति ॥ तस्माद् ओङ्कारस्य भगव-न्नामत्वाद् ओमित्युदाहृत्य ओङ्कारार्थभगवद्ध्यानपूर्वकं तमुच्चार्य ब्रह्मवादिना तृतीयार्थे षष्ठी, वेदवदनशीलैर् ब्राह्मणैः क्रियमाणा विधानोक्ताः शास्त्रचोदिता यज्ञदानतपःक्रियाः सततं सर्वदा प्रवर्तन्ते । केचित्तु ‘प्रवर्तन्ते’ इत्येतत् ‘प्रवर्त्यन्ते’ इति व्याख्येयम्, तेन ‘उदाहृत्य’ इति ल्यबुपपत्तिः । पूर्वव्याख्याने ‘यष्टृभिः’ इत्यध्याहर्तव्यमित्याहुः । अत्र ‘ब्राह्मणाः’ इत्यादिसार्ध-श्लोकेन ब्राह्मणेषु वेदानां वेदेषु यज्ञादीनाम् ओतत्वाद् यज्ञदानतपःक्रिया अपि ब्रह्मवेदशब्दार्थ इत्यावेदितम् । तथा च **भाष्यम्** ‘ओं यज्ञाद्याः’ इति । वेदाद्योतत्वात् ‘यज्ञाद्या ओंशब्दवाच्याः’ इति । ‘ओं तत्सदित्यनेन ब्रह्मणो यन् नामत्रयं तद् यज्ञादेरपि वाचकम्’ इति टीकावाक्यमपि यज्ञादेराशब्दार्थमाहेति बोद्धव्यम् ॥ २४ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यस्मात् ‘ओमिति ब्रह्म’² इत्यादिश्रुतिष्वोमिति ब्रह्मणो नाम प्रसिद्धम्, तस्मादोमित्युदाहृत्य ओङ्कारोच्चारणानन्तरं विधानोक्ताः विविधशास्त्रबोधिताः ब्रह्मवादिनां वेदवादिनां यज्ञदानतपःक्रियाः सततं प्रवर्तन्ते प्रकृष्टतया वैगुण्यराहित्येन वर्तन्ते। यस्यैकावयवोच्चारणादप्यवैगुण्यम्, किम्पुनस्तस्य सर्वस्योच्चारणादिति स्तुत्यतिशयः। तच्छब्दं व्याचष्टे - तदिति॥
 </details>
 </details>
 
@@ -610,17 +657,12 @@ Therefore, with the utterance of the syllable Aum commence the acts of sacrifice
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥17.24॥ त्रयाणामन्वयप्रकारं वदन्प्रथमंओं इत्यस्यान्वयप्रकारमाह --
-तस्मादिति। स्पष्टम्।
+॥17.24॥ त्रयाणामन्वयप्रकारं वदन्प्रथमंओं इत्यस्यान्वयप्रकारमाह -- तस्मादिति। स्पष्टम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥17.24॥ यत एतदुदाहरणेन सर्वं सम्पद्यते तत्तस्मात् त्रिगुणानां भक्तानां
-मुमुक्षूणां च लौकिके सतां चैतन्नामत्रितयं साधकमित्याह -- तस्मादिति।
-तस्मात्कारणाद्ब्रह्मवादिनां भगवद्भक्तानां यज्ञदानतपःक्रियाः
-भगवदर्थिकाःओम् इत्युदाहृत्य ताः सततं निरन्तरं विधानोक्ताः
-भगवत्प्रीत्यर्थं प्रवर्त्तन्ते प्रकर्षेण वर्त्तन्ते भवन्तीत्यर्थः।
+॥17.24॥ यत एतदुदाहरणेन सर्वं सम्पद्यते तत्तस्मात् त्रिगुणानां भक्तानां मुमुक्षूणां च लौकिके सतां चैतन्नामत्रितयं साधकमित्याह -- तस्मादिति। तस्मात्कारणाद्ब्रह्मवादिनां भगवद्भक्तानां यज्ञदानतपःक्रियाः भगवदर्थिकाःओम् इत्युदाहृत्य ताः सततं निरन्तरं विधानोक्ताः भगवत्प्रीत्यर्थं प्रवर्त्तन्ते प्रकर्षेण वर्त्तन्ते भवन्तीत्यर्थः।
 </details>
 </details>
 
@@ -630,11 +672,46 @@ Therefore, with the utterance of the syllable Aum commence the acts of sacrifice
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥17.24॥ इदानीं प्रत्येकमोंकारादीनां प्राशस्त्यं दर्शयिष्यन्नोंकारस्य
-तदेवाह **--** **तस्मादिति।** यस्मादेवं ब्रह्मणो निर्देशः
-प्रशस्तस्तस्मादोमित्युदाहृत्य उच्चार्य कृता वेदवादीनां यज्ञाद्याः
-शास्त्रोक्ताः क्रियाः सततं सर्वदा अङ्गवैकल्येऽपि प्रकर्षेण वर्तन्ते।
-सगुणा भवन्तीत्यर्थः।
+॥17.24॥ इदानीं प्रत्येकमोंकारादीनां प्राशस्त्यं दर्शयिष्यन्नोंकारस्य तदेवाह **--** **तस्मादिति।** यस्मादेवं ब्रह्मणो निर्देशः प्रशस्तस्तस्मादोमित्युदाहृत्य उच्चार्य कृता वेदवादीनां यज्ञाद्याः शास्त्रोक्ताः क्रियाः सततं सर्वदा अङ्गवैकल्येऽपि प्रकर्षेण वर्तन्ते। सगुणा भवन्तीत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/17_shraddhA-traya-vibhA/24_tasmAdomityudAhRt.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तद् एवं तपो-यज्ञादीनां त्रैविध्यं सामान्यतो मनुष्य-मात्रम् अधिकृत्योक्तम् । तत्र ये सात्त्विकेष्व् अपि मध्ये ब्रह्म-वादिनस् तेषां तु ब्रह्म-निर्देश-पूर्वका एव यज्ञादयो भवन्तीत्य् आह ॐ तत् सद् इत्य् एवं ब्रह्मणो निर्देशो नाम्ना व्यपदेशः स्मृतः । शिष्टैर् देशितः । तत्र ॐ इति सर्व-श्रुतिषु प्रसिद्धम् एव ब्रह्मणो नाम । जगत्-कारणत्वेनातिप्रसिद्धेर् अतन्-निरसनेन च प्रसिद्धेस् तद् इति च । सद् एव सौम्येदम् अग्र आसीत् इति श्रुतेः सद् इति च । यस्मात् ॐ तत् सत् शब्द-वाच्येन ब्रह्मणैव ब्राह्मणा वेदा यज्ञाश् च विहिताः कृतास् तस्मात् ॐ इति ब्रह्मणो नामोदाहृत्योच्चार्य वर्तमानानां ब्रह्म-वादिनां यज्ञादयः प्रवर्तन्ते ॥२३-२४॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+तद् एवं तपो-यज्ञ-तपो-दानानां त्रैविध्य-कथनेन सात्त्विकानां तेषाम् उपदेयत्वम्, राजसादीनां हेयत्वं च दर्शितम् । अथ सात्त्विकाधिकारिणां यज्ञादीनि विष्णु-नाम-पूर्वकाण्य् एवभवन्तीत्य् उच्यते ॐ इति । ॐ इत्य् आदिकस् त्रिविधो ब्रह्मणो विष्णोर् निर्देशो नाम-धेयं शिष्टैः स्मृतः । ॐ इत्य् एतद् ब्रह्मणो नेदिष्टं नाम इति श्रुतेः । ॐ इत्य् एकं नाम । तत् त्वम् असि इति श्रुतेः तद् इति द्वितीयं नाम । सद् एव सौम्य इति श्रुतेः सद् इति तृतीयं नाम । उपलक्षणम् इदम् । विष्ण्व्-आदि-नाम्नां तेन त्रिविधेन निर्देशेन ब्राह्मणा वेदा यज्ञाश् च पुरा चतुर्मुखेन विहिताः प्रकटितास् तस्मान् महा-प्रभावो ऽयं निर्देशस् तत्-पूर्वकाणां यज्ञादीनां नाङ्ग-वैगुण्यम् । तेन फल-वैगुण्यं च नेति ॥२३॥
+
+यस्माद् एवं तस्माद् ॐ इति निर्देशम् उदाहृत्योच्चार्यानुष्ठिता ब्रह्म-वादिनां सात्त्विकानां त्रै-वर्णिकानां यज्ञाद्याः क्रियाः प्रवर्तन्ते । अङ्ग-वैकल्ये ऽपि साङ्गतां भजन्तीति ॥२४॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/17_shraddhA-traya-vibhA/24_tasmAdomityudAhRt.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं ब्राह्मणाद्युत्तमसृष्टौ तच्छ्रेयोहेतुतया समुदितस्य त्रिविधस्य ब्रह्मनाम्नः समन्वय उक्तः । इदानीमभीष्टसिद्ध्यर्थं कार्येषु त्रयाणामोङ्काराद्यवयवानां समन्वयप्रकार उच्यते । तत्रादावोंकारस्यान्वयमाह-तस्मादिति । यस्मादयं सर्ववेदादिभूतः परब्रह्मवाचकस्तस्मादोमित्युदाहृत्योच्चार्य ब्रह्मवादिनां त्रैवर्णिकानामामोंकारोच्चारणानन्तरं विधानोक्ता विधिना दर्शिता यज्ञदानतपःक्रियाः सततं सर्वदा प्रवर्तन्ते प्रकर्षेण दोषाभावेन संपद्यन्ते ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+उक्तस्यार्थस्य प्रकृते प्रयोजनकथनम् । तस्मात् ॐ तत्सदितिशब्दस्य परमात्मनिर्देशरूपत्वादेव ब्रह्मवादिनां ब्रह्मवदनशीलानां ब्राह्मणानां विधानोक्ताश्शास्त्रोक्तास्सर्वा अपि यज्ञदानतपःक्रिया यज्ञो यागः दानं तपश्चेत्येताः क्रियास्सततं सर्वदा प्रवर्तन्ते आचार्यन्ते ।  
+उक्तशब्दत्रयोच्चारणपूर्वमेव सर्ववैदिककर्मसु ज्ञानिनां प्रवृत्तिर्दृश्यत इत्यर्थः ॥ २४ ॥
+</details>
 
 </details>
 
@@ -660,32 +737,51 @@ Therefore, with the utterance of the syllable Aum commence the acts of sacrifice
 
 <details><summary>शङ्करनारायणः</summary>
 
-17.24. Therefore, the scripture-prescribed acts of sacrifice, gift and austerity of those who are habituated to have Brahman-discourses,
-commence (or take place) invariably, with the utterance of OM.
+17.24. Therefore, the scripture-prescribed acts of sacrifice, gift and austerity of those who are habituated to have Brahman-discourses, commence (or take place) invariably, with the utterance of OM.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-17.24 Therefore, with the utterance of "Om" are the acts of sacrifice,
-gift and austerity as enjoined in the scriptures, always begun by the students of Brahman.
+17.24 Therefore, with the utterance of "Om" are the acts of sacrifice, gift and austerity as enjoined in the scriptures, always begun by the students of Brahman.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-17.24 तस्मात् therefore; Om; इति thus; उदाहृत्य uttering;
-यज्ञदानतपःक्रियाः the acts of sacrifice; gift and austerity; प्रवर्तन्ते
-begin; विधानोक्ताः as enjoined in the scriptures; सततम् always;
-ब्रह्मवादिनाम् of the students of Brahman. Commentary Those who are knowers of the scriptures have a vivid impression of Om in their minds by means of meditation and then they will utter the Pranava with the proper attitude and feeling. Then meditating on Om and uttering it; they perform the sacrifices. Just as a hillstick is very useful in climbing a hill; just as a boat is very useful in crossing a river; so also Om is very useful and important at the commencement of an action or sacrifice.It is not desirable to renounce actions or sacrifices to attain union with the Lord. What is wanted is total and perfect surrender of all actions to God. Sacrifice; charity and austerity are not hindrances to the attainment of Selfrealisation on the contrary the attainment of liberation is rendered easy by their performance without any selfish desires or egoism.
+17.24 तस्मात् therefore; Om; इति thus; उदाहृत्य uttering; यज्ञदानतपःक्रियाः the acts of sacrifice; gift and austerity; प्रवर्तन्ते begin; विधानोक्ताः as enjoined in the scriptures; सततम् always; ब्रह्मवादिनाम् of the students of Brahman. Commentary Those who are knowers of the scriptures have a vivid impression of Om in their minds by means of meditation and then they will utter the Pranava with the proper attitude and feeling. Then meditating on Om and uttering it; they perform the sacrifices. Just as a hillstick is very useful in climbing a hill; just as a boat is very useful in crossing a river; so also Om is very useful and important at the commencement of an action or sacrifice.It is not desirable to renounce actions or sacrifices to attain union with the Lord. What is wanted is total and perfect surrender of all actions to God. Sacrifice; charity and austerity are not hindrances to the attainment of Selfrealisation on the contrary the attainment of liberation is rendered easy by their performance without any selfish desires or egoism.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Therefore the acts of sacrifice, gift and austerity enjoined by the ordinance, on the part of the followers of the Vedas, by uttering the word 'Om', are always begun well.
+
+Now in order to show the auspiciousness of very one of these three, 'Om' etc., that of the 'Om' is being stated first: Therefore etc. Since this designation of Brahman is auspicious, therefore the acts of sacrifices etc., enjoined by the ordinance, on the part of the followers of the Vedas, done by uttering the word 'Om', are always begun well, i.e., although they may be defective, they are made efficacious.
 </details>
 
 <details><summary>Telang</summary>
 
 Hence, the performance by those who study the Brahman, of sacrifices, gifts, and penances, prescribed by the ordinances (of scripture), always commence after saying 'Om.'
+</details>
+
+<details><summary>Ganguli</summary>
+
+By that (Brahma), the Brahmanas and the Vedas, and the Sacrifices, were ordained of old.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Therefore, uttering 'Om,' are the acts of sacrifice, gift and austerity as enjoined in the ordinances, always begun by the followers of the Vedas.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Therefore with the pronunciation of "AUM" the acts of sacrifice, gift and austerity as laid down in the ordinances are always commenced by the knowers of the ETERNAL.(24)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Therefore with the pronunciation of “AUM” the acts of sacrifice, gift and austerity, as laid down in the ordinances, are always commenced by the knowers of the ETERNAL.(24)
+
+**तस्मात्** therefore; **ओं** Aum; **इति** thus; **उदाहृत्य** having said; **यज्ञदानतपः क्रियाः = यज्ञस्व च दानस्य च तपसः च क्रियाः** of sacrifice, and, of gift, and, of austerity, and, acts; **प्रवर्तंते** ge forth; **विधानोक्ताः = विधानेन उक्ताः** by the rule, said; **सततं** always; **ब्रह्मवादिनाम्** of Brahman-declarers.
 </details>
 </details>
 
@@ -696,40 +792,34 @@ Hence, the performance by those who study the Brahman, of sacrifices, gifts, and
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।17.24।। इसलिये वैदिक सिद्धान्तोंको माननेवाले पुरुषोंकी शास्त्रविधिसे
-नियत यज्ञ, दान और तपरूप क्रियाएँ सदा 'ऊँ' इस परमात्माके नामका उच्चारण
-करके ही आरम्भ होती हैं।
+॥17.24॥ इसलिये वैदिक सिद्धान्तोंको माननेवाले पुरुषोंकी शास्त्रविधिसे नियत यज्ञ, दान और तपरूप क्रियाएँ सदा 'ऊँ' इस परमात्माके नामका उच्चारण करके ही आरम्भ होती हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।17.24।।***व्याख्या --***  **तस्मादोमित्युदाहृत्य ৷৷. ब्रह्मवादिनाम्
---** वेदवादीके लिये अर्थात् वेदोंको मुख्य माननेवाला जो वैदिक सम्प्रदाय
-है; उसके लिये का उच्चारण करना खास बताया है। वे का उच्चारण करके ही
-वेदपाठ; यज्ञ; दान; तप आदि शास्त्रविहित क्रियाओंमें प्रवृत्त होते हैं
-क्योंकि जैसे गायें साँड़के बिना फलवती नहीं होतीं; ऐसे ही वेदकी जितनी
-ऋचाएँ हैं; श्रुतियाँ हैं; वे सब का उच्चारण किये बिना फलवती नहीं होतीं
-अर्थात् फल नहीं देतीं। का सबसे पहले उच्चारण क्यों किया जाता है कारण कि
-सबसे पहले -- प्रणव प्रकट हुआ है। उस प्रणवकी तीन मात्राएँ हैं। उन
-मात्राओंसे त्रिपदा गायत्री प्रकट हुई है और त्रिपदा गायत्रीसे ऋक; साम और
-यजुः -- यह वेदत्रयी प्रकट हुई है। इस दृष्टिसे सबका मूल है और इसीके
-अन्तर्गत गायत्री भी है तथा सबकेसब वेद भी हैं। अतः जितनी वैदिक क्रियाएँ
-की जाती हैं; वे सब का उच्चारण करके ही की जाती हैं।
+॥17.24॥***व्याख्या --***  **तस्मादोमित्युदाहृत्य … ब्रह्मवादिनाम् --** वेदवादीके लिये अर्थात् वेदोंको मुख्य माननेवाला जो वैदिक सम्प्रदाय है; उसके लिये का उच्चारण करना खास बताया है। वे का उच्चारण करके ही वेदपाठ; यज्ञ; दान; तप आदि शास्त्रविहित क्रियाओंमें प्रवृत्त होते हैं क्योंकि जैसे गायें साँड़के बिना फलवती नहीं होतीं; ऐसे ही वेदकी जितनी ऋचाएँ हैं; श्रुतियाँ हैं; वे सब का उच्चारण किये बिना फलवती नहीं होतीं अर्थात् फल नहीं देतीं। का सबसे पहले उच्चारण क्यों किया जाता है कारण कि सबसे पहले -- प्रणव प्रकट हुआ है। उस प्रणवकी तीन मात्राएँ हैं। उन मात्राओंसे त्रिपदा गायत्री प्रकट हुई है और त्रिपदा गायत्रीसे ऋक; साम और यजुः -- यह वेदत्रयी प्रकट हुई है। इस दृष्टिसे सबका मूल है और इसीके अन्तर्गत गायत्री भी है तथा सबकेसब वेद भी हैं। अतः जितनी वैदिक क्रियाएँ की जाती हैं; वे सब का उच्चारण करके ही की जाती हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।17.24।। ब्रह्मवादियों से तात्पर्य सात्त्विक; जिज्ञासु साधकों से है।
-अपने सभी कर्मों में परमात्मा का स्मरण रखने से उन्हें श्रेष्ठता; शुद्धता
-और दिव्यता प्राप्त होती है। परमात्मा के स्मरण में ही अहंकार और उसके
-बन्धनों का विस्मरण है। अहंकार के अभाव में; साधक अपने तपाचरण में अधिक
-कुशल; यज्ञ कर्मों में निस्वार्थ और दान में अधिक उदार बन जाता है।
+॥17.24॥ ब्रह्मवादियों से तात्पर्य सात्त्विक; जिज्ञासु साधकों से है। अपने सभी कर्मों में परमात्मा का स्मरण रखने से उन्हें श्रेष्ठता; शुद्धता और दिव्यता प्राप्त होती है। परमात्मा के स्मरण में ही अहंकार और उसके बन्धनों का विस्मरण है। अहंकार के अभाव में; साधक अपने तपाचरण में अधिक कुशल; यज्ञ कर्मों में निस्वार्थ और दान में अधिक उदार बन जाता है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।17.24।। इसलिए, ब्रह्मवादियों की शास्त्र प्रतिपादित यज्ञ, दान और तप की
-क्रियायें सदैव ओंकार के उच्चारण के साथ प्रारम्भ होती हैं।।
+॥17.24॥ इसलिए, ब्रह्मवादियों की शास्त्र प्रतिपादित यज्ञ, दान और तप की क्रियायें सदैव ओंकार के उच्चारण के साथ प्रारम्भ होती हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+इसलिये वेदमन्त्रोंका उच्चारण करनेवाले श्रेष्ठ पुरुषोंकी शास्त्रविधिसे नियत यज्ञ, दान और तपरूप क्रियाएँ सदा ‘ॐ’ इस परमात्माके नामको उच्चारण करके ही आरम्भ होती हैं[२]॥२४॥
+
+[२]:जिस परमेश्वरसे इन यज्ञादि कर्मोंकी उत्पत्ति हुई है, उसका नाम होनेके कारण ओंकारके उच्चारणसे समस्त कर्मोंका अंगवैगुण्य दूर हो जाता है तथा वे पवित्र और कल्याणप्रद हो जाते हैं। यह भगवान्के नामकी अपार महिमा है।'''इसीलिये वेदोक्त मन्त्रोंके उच्चारणपूर्वक यज्ञादि कर्म करनेके अधिकारी विद्वान् ब्राह्मण, क्षत्रिय और वैश्योंके यज्ञ, दान, तप आदि समस्त शास्त्रविहित शुभ कर्म सदा ओंकारके उच्चारणपूर्वक ही होते हैं।'''
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥17.24॥ इसलिये ब्रह्मवादि शास्त्रों में बताई विधि द्वारा सदा ॐ के उच्चारण द्वारा यज्ञ, दान और तप क्रियायें आरम्भ करते हैं ।
 </details>
 </details>
 

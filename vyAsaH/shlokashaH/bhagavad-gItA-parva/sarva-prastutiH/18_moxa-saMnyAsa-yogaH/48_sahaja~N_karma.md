@@ -16,7 +16,7 @@ title = "48 सहजङ् कर्म"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/48_sahaja~N_karma.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सहजं कर्म कौन्तेय सदोषमपि न त्यजेत्।  
 सर्वारम्भा हि दोषेण धूमेनाग्निरिवावृताः॥18.48॥
@@ -33,6 +33,7 @@ title = "48 सहजङ् कर्म"
 ॥18.48॥ अतः सहजत्वेन सुकरम् अप्रमादं च **कर्म सदोषं** सदुःखम् **अपि न त्यजेत्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 So, one should not relinish one's works, understanding that they are natural, are easy to perform and not liable to negligence. Such thoughts coupled with the idea that there are imperfections in them should not lead you to abandon them.
@@ -53,6 +54,7 @@ So, one should not relinish one's works, understanding that they are natural, ar
 ज्ञान-योग-योग्यो ऽपि कर्म-योगम् एव कुर्वीतेत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The meaning is that though one is fit for Jnana Yoga, one should perform Karma Yoga only.
@@ -71,6 +73,7 @@ The meaning is that though one is fit for Jnana Yoga, one should perform Karma Y
 **सर्वारम्भाः** कर्मारम्भा ज्ञानारम्भाश् च **हि दोषेण** दुःखेन **धूमेनाग्निर् इवावृताः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 All enterprises, be they of Karma or Jnana, are indeed enveloped by imperfections, by pain, as fire by smoke.
@@ -86,6 +89,7 @@ All enterprises, be they of Karma or Jnana, are indeed enveloped by imperfection
 इयांस् तु विशेषः -- कर्म-योगः सुकरो ऽप्रमादश् च, ज्ञान-योगस् तद्-विपरीत इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 But still there is this difference: Karma Yoga is easy and does not involve negligence, but Jnana Yoga is contrary to this.
@@ -103,6 +107,17 @@ But still there is this difference: Karma Yoga is easy and does not involve negl
 <details><summary>Govindacharya</summary>
 
 'Let natural duty, Kaunteya!, though faulty, be not forsaken. Verily all endeavours are in faults svathed, like fire in smoke.'
+
+By showing that thus Karma-Path is better, the doctrine promulgated in the Third Lecture is now (corroboratively) noticed :
+
+Hence as act comes natural, easy of execution, and is beset with no dangers, let it be done though it be faulty and painful. The import is: 'Let even he who is competent for Jñāna-Yoga, follow the Path of Karma-Yoga. Endeavours, be they of Karma-Yoga or of Jñāna-Yoga, are all indeed surrounded with faults and pain. The difference however consists in that Karma-Yoga is easy and not beset with dangers, and Jñāna-Yoga is the reverse (in these respects).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Arjuna, Kunthi’s son) One should never relinquish (abandon) one’s own duties, even if they are not so perfect. Because, in the beginning, all endeavors are enveloped by mistakes, just as fire is enveloped by smoke.
+
+(Karma-Yoga is still advisable for everyone to practice, even if some people are capable of practicing Jnaana-Yoga, because imperfections like pain and negligence are normal to everyone, be it in Karma-Yoga or Jnaana-Yoga. Mahaathma-s like King Janaka practiced Karma-Yoga, even though they were well qualified to practice Jnaana-Yoga).
 </details>
 </details>
 
@@ -113,547 +128,971 @@ But still there is this difference: Karma Yoga is easy and does not involve negl
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥18.48॥ --,**सहजं** सह जन्मनैव उत्पन्नम्।  
+॥18.48॥ --,**सहजं** सह जन्मनैव उत्पन्नम्।   
 किं तत् **कर्म कौन्तेय सदोषम् अपि** त्रिगुणात्मकत्वात् **न त्यजेत्।  
-सर्वारम्भाः** आरभ्यन्त इति आरम्भाः; सर्व-कर्माणि इत्य् एतत् प्रकरणात् ये केचित् आरम्भाः स्वधर्माः पर-धर्माश् च; ते सर्वे **हि** यस्मात् -- त्रिगुणात्मकत्वम् अत्र हेतुः -- त्रिगुणात्मकत्वात् **दोषेण धूमेन** सहजेन **अग्निर् इव; आवृताः।** सहजस्य कर्मणः स्वधर्माख्यस्य परित्यागेन पर-धर्मानुष्ठाने ऽपि दोषात् नैव मुच्यते भयावहश् च पर-धर्मः।  
-न च शक्यते अशेषतः त्यक्तुम् अज्ञेन कर्म यतः; तस्मात् न त्यजेत् इत्य् अर्थः॥  
-किम् अशेषतः त्यक्तुम् अशक्यं कर्म इति न त्यजेत् किं वा सहजस्य कर्मणः त्यागे दोषो भवतीति किं च अतः यदि तावत् अशेषतः त्यक्तुम् अशक्यम् इति न त्याज्यं सहजं कर्म; एवं तर्हि अशेषतः त्यागे गुण एव स्याद् इति सिद्धं भवति।  
-सत्यम् एवम् अशेषतः त्याग एव न उपपद्यते  
-इति चेत्; किं नित्य-प्रचलितात्मकः पुरुषः; यथा साङ्ख्यानां गुणाः किं वा क्रियैव कारकम्; यथा बौद्धानां स्कन्धाः क्षण-प्रध्वंसिनः उभयथापि कर्मणः अशेषतः त्यागः न संभवति।  
-अथ तृतीयो ऽपि पक्षः -- यदा करोति तदा सक्रियं वस्तु।  
-यदा न करोति; तदा निष्क्रियं तद् एव।  
-तत्र एवं सति शक्यं कर्म अशेषतः त्यक्तुम्।  
-अयं तु अस्मिन् तृतीये पक्षे विशेषः -- न नित्य-प्रचलितं वस्तु; नापि क्रियैव कारकम्।  
-किं तर्हि व्यवस्थिते द्रव्ये अविद्यमाना क्रिया उत्पद्यते; विद्यमाना च विनश्यति।  
-शुद्धं तत् द्रव्यं शक्तिमत् अवतिष्ठते।  
-इति एवम् आहुः काणादाः।  
-तद् एव च कारकम् इति।  
-अस्मिन् पक्षे को दोषः इति।  
-अयम् एव तु दोषः -- यतस् तु अभागवतं मतम् इदम्।  
-कथं ज्ञायते यतः आह भगवान् नासतो विद्यते भावः (गीता 2।16) इत्यादि।  
-काणादानां हि असतः भावः; सतश् च अभावः; इति इदं मतम् अभागवतम्।  
-अभागवतम् अपि न्यायवच्चेत् को दोषः  
-इति चेत्; उच्यते -- दोषवत् तु इदम्; सर्व-प्रमाण-विरोधात्।  
-कथम् यदि तावत् द्व्यणुकादि द्रव्यं प्राक् उत्पत्तेः  
-अत्यन्तम् एव असत्; उत्पन्नं च स्थितं कञ्चित् कालं पुनः अत्यन्तम् एव असत्त्वम् आपद्यते; तथा च सति असद् एव सत् जायते; सद् एव असत्त्वम्; आपद्यते; अभावः भावो भवति; भावश् च अभावो भवति  
-तत्र अभावः जायमानः प्राक् उत्पत्तेः शश-विषाण-कल्पः समवाय्य-समवायिनिमित्ताख्यं कारणम् अपेक्ष्य जायते इति।  
-न च एवम्; अभावः उत्पद्यते; कारणं च अपेक्षते  
-इति शक्यं वक्तुम्; असतां शश-विषाणादीनाम् अदर्शनात्।  
-भावात्मकाश् चेत् घटादयः उत्पद्यमानाः; किञ्चित् अभिव्यक्ति-मात्रे कारणम् अपेक्ष्य उत्पद्यन्ते इति शक्यं प्रतिपत्तुम्।  
-किं च; असतश् च सतश् च सद्-भावे असद्-भावे  
-न क्वचित् प्रमाण-प्रमेय-व्यवहारेषु विश्वासः कस्यचित् स्यात्; सत् सद् एव असत् असद् एव इति निश्चयानुपपत्तेः।  
-किं च; उत्पद्यते इति द्व्यणुकादेः द्रव्यस्य स्व-कारण-सत्ता-संबन्धम् आहुः।  
-प्राक् उत्पत्तेश् च असत्; पश्चात् कारण-व्यापारम् अपेक्ष्य  
-स्व-कारणैः परमाणुभिः सत्तया च समवाय-लक्षणेन संबन्धेन संबध्यते।  
-संबद्धं सत् कारण-समवेतं सत् भवति।  
-तत्र वक्तव्यं कथम् असतः स्वं कारणं भवेत् संबन्धो वा केनचित् स्यात् न हि वन्ध्यापुत्रस्य स्वं कारणं संबन्धो वा केनचित् प्रमाणतः कल्पयितुं शक्यते॥  
-ननु नैवं वैशेषिकैः अभावस्य संबन्धः कल्प्यते।  
-द्व्यणुकादीनां हि द्रव्याणां स्व-कारण-समवाय-लक्षणः संबन्धः सताम् एव उच्यते इति।  
-न संबन्धात् प्राक् सत्त्वानभ्युपगमात्।  
-न हि वैशेषिकैः कुलाल-दण्ड-चक्रादि-व्यापारात् प्राक् घटादीनाम् अस्तित्वम् इष्यते।  
-न च मृद एव घटाद्याकार-प्राप्तिम् इच्छन्ति।  
-ततश् च असत एव संबन्धः पारिशेष्यात् इष्टो भवति॥  
-ननु असतो ऽपि समवाय-लक्षणः संबन्धः न विरुद्धः।  
-न वन्ध्यापुत्रादीनाम् अदर्शनात्।  
-घटादेर् एव प्राग्-अभावस्य स्व-कारण-संबन्धो भवति  
-न वन्ध्यापुत्रादेः; अभावस्य तुल्यत्वे ऽपि इति विशेषः अभावस्य वक्तव्यः।  
-एकस्य अभावः; द्वयोः अभावः; सर्वस्य अभावः;  
-प्राग्-अभावः; प्रध्वंसाभावः; इतरेतराभावः;  
-अत्यन्ताभावः इति लक्षणतो न केनचित् विशेषो दर्शयितुं शक्यः।  
-असति च विशेषे घटस्य प्राग्-अभावः एव कुलालदिभिः घट-भावम् आपद्यते संबध्यते च भावेन कपालाख्येन; संबद्धश् च सर्व-व्यवहार-योग्यश् च भवति;  
-न तु घटस्यैव प्रध्वंसाभावः अभावत्वे सत्य् अपि;  
-इति प्रध्वंसाद्य्-अभावानां न क्वचित् व्यवहार-योग्यत्वम्; प्राग्-अभावस्यैव द्व्यणुकादि-द्रव्याख्यस्य उत्पत्त्यादि-व्यवहारार्हत्वम्; इत्य् एतत् असमञ्जसम् अभावत्वाविशेषात् अत्यन्त-प्रध्वंसाभावयोर् इव॥  
-ननु नैव अस्माभिः प्राग्-अभावस्य भावापत्तिः उच्यते।  
-भावस्यैव तर्हि भावापत्तिः यथा घटस्य घटापत्तिः; पटस्य वा पटापत्तिः।  
-एतद् अपि अभावस्य भावापत्तिवदेव प्रमाण-विरुद्धम्।  
-साङ्ख्यस्यापि यः परिणाम-पक्षः सो ऽपि अपूर्व-धर्मोत्पत्ति-विनाशाङ्गीकरणात् वैशेषिक-पक्षात् न विशिष्यते।  
-अभिव्यक्ति-तिरो भावाङ्गीकरणे ऽपि अभिव्यक्ति-तिरो भावयोः विद्यमानत्वाविद्यमानत्व-निरूपणे पूर्ववद् एव प्रमाण-विरोधः।  
-एतेन कारणस्यैव संस्थानम् उत्पत्त्यादि इत्य् एतद् अपि प्रत्युक्तम्॥  
-  
-पारिशेष्यात् सत् एकम् एव वस्तु अविद्यया उत्पत्ति-विनाशादि-धर्मैः अनेकधा नटवत् विकल्प्यते इति।  
-इदं भागवतं मतम् उक्तम् नासतो विद्यते भावः (गीता 3।16) इत्य् अस्मिन् श्लोके; सत्-प्रत्ययस्य अव्यभिचारात्; व्यभिचाराच् च इतरेषाम् इति॥  
-  
-कथं तर्हि आत्मनः अविक्रियत्वे अशेषतः कर्मणः त्यागः न उपपद्यते  
-इति यदि वस्तुभूताः गुणाः; यदि वा अविद्याकल्पिताः; तद् धर्मः कर्म;  
-तदा आत्मनि अविद्याध्यारोपितम् एव इति अविद्वान् न हि कश्चित् क्षणम् अपि अशेषतः त्यक्तुं शक्नोति इति उक्तम्।  
-विद्वांस् तु पुनः विद्यया अविद्यायां निवृत्तायां शक्नोत्येव अशेषतः कर्म परित्यक्तुम्; अविद्याध्यारोपितस्य शेषानुपपत्तेः।  
-न हि तैमिरिक-दृष्ट्या अध्यारोपितस्य द्वि-चन्द्रादेः  
-तिमिरापगमे ऽपि शेषः अवतिष्ठते।  
-एवं च सति इदं वचनम् उपपन्नम् सर्व-कर्माणि मनसा (गीता 5।13) इत्यादि; स्वे स्वे कर्मण्य् अभिरतः संसिद्धिं लभते नरः (गीता 18।45) स्व-कर्मणा तम् अभ्यर्च्य सिद्धिं विन्दति मानवः (गीता 18।46) इति च॥  
-या कर्म-जा सिद्धिः उक्ता ज्ञान-निष्ठा-योग्यता-लक्षणा; तस्याः फल-भूता नैष्कर्म्य-सिद्धिः ज्ञान-निष्ठालक्षणा च वक्तव्येति श्लोकः आरभ्यते --,
-</details>
+सर्वारम्भाः** आरभ्यन्त इति आरम्भाः; सर्व-कर्माणि इत्य् एतत् प्रकरणात् ये केचित् आरम्भाः स्वधर्माः पर-धर्माश् च; ते सर्वे **हि** यस्मात् -- त्रिगुणात्मकत्वम् अत्र हेतुः -- त्रिगुणात्मकत्वात् **दोषेण धूमेन** सहजेन **अग्निर् इव; आवृताः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.48॥ --,**सहजं** सह जन्मनैव उत्पन्नम्। किं तत् **कर्म कौन्तेय सदोषमपि** त्रिगुणात्मकत्वात् **न त्यजेत्। सर्वारम्भाः** आरभ्यन्त इति आरम्भाः; सर्वकर्माणि इत्येतत् प्रकरणात् ये केचित् आरम्भाः स्वधर्माः परधर्माश्च; ते सर्वे **हि** यस्मात् -- त्रिगुणात्मकत्वम् अत्र हेतुः -- त्रिगुणात्मकत्वात् **दोषेण धूमेन** सहजेन **अग्निरिव; आवृताः।** सहजस्य कर्मणः स्वधर्माख्यस्य परित्यागेन परधर्मानुष्ठानेऽपि दोषात् नैव मुच्यते भयावहश्च परधर्मः। न च शक्यते अशेषतः त्यक्तुम् अज्ञेन कर्म यतः; तस्मात् न त्यजेत् इत्यर्थः॥ किम् अशेषतः त्यक्तुम् अशक्यं कर्म इति न त्यजेत् किं वा सहजस्य कर्मणः त्यागे दोषो भवतीति किं च अतः यदि तावत् अशेषतः त्यक्तुम् अशक्यम् इति न त्याज्यं सहजं कर्म; एवं तर्हि अशेषतः त्यागे गुण एव स्यादिति सिद्धं भवति। सत्यम् एवम् अशेषतः त्याग एव न उपपद्यते इति चेत्; किं नित्यप्रचलितात्मकः पुरुषः; यथा साङ्ख्यानां गुणाः किं वा क्रियैव कारकम्; यथा बौद्धानां स्कन्धाः क्षणप्रध्वंसिनः उभयथापि कर्मणः अशेषतः त्यागः न संभवति। अथ तृतीयोऽपि पक्षः -- यदा करोति तदा सक्रियं वस्तु। यदा न करोति; तदा निष्क्रियं तदेव। तत्र एवं सति शक्यं कर्म अशेषतः त्यक्तुम्। अयं तु अस्मिन् तृतीये पक्षे विशेषः -- न नित्यप्रचलितं वस्तु; नापि क्रियैव कारकम्। किं तर्हि व्यवस्थिते द्रव्ये अविद्यमाना क्रिया उत्पद्यते; विद्यमाना च विनश्यति। शुद्धं तत् द्रव्यं शक्तिमत् अवतिष्ठते। इति एवम् आहुः काणादाः। तदेव च कारकम् इति। अस्मिन् पक्षे को दोषः इति। अयमेव तु दोषः -- यतस्तु अभागवतं मतम् इदम्। कथं ज्ञायते यतः आह भगवान् नासतो विद्यते भावः (गीता 2।16) इत्यादि। काणादानां हि असतः भावः; सतश्च अभावः; इति इदं मतम् अभागवतम्। अभागवतमपि न्यायवच्चेत् को दोषः इति चेत्; उच्यते -- दोषवत्तु इदम्; सर्वप्रमाणविरोधात्। कथम् यदि तावत् द्व्यणुकादि द्रव्यं प्राक् उत्पत्तेः अत्यन्तमेव असत्; उत्पन्नं च स्थितं कञ्चित् कालं पुनः अत्यन्तमेव असत्त्वम् आपद्यते; तथा च सति असदेव सत् जायते; सदेव असत्त्वम्; आपद्यते; अभावः भावो भवति; भावश्च अभावो भवति तत्र अभावः जायमानः प्राक् उत्पत्तेः शशविषाणकल्पः समवाय्यसमवायिनिमित्ताख्यं कारणम् अपेक्ष्य जायते इति। न च एवम्; अभावः उत्पद्यते; कारणं च अपेक्षते इति शक्यं वक्तुम्; असतां शशविषाणादीनाम् अदर्शनात्। भावात्मकाश्चेत् घटादयः उत्पद्यमानाः; किञ्चित् अभिव्यक्तिमात्रेकारणम् अपेक्ष्य उत्पद्यन्ते इति शक्यं प्रतिपत्तुम्। किं च; असतश्च सतश्च सद्भावे असद्भावे न क्वचित् प्रमाणप्रमेयव्यवहारेषु विश्वासः कस्यचित् स्यात्; सत् सदेव असत् असदेव इति निश्चयानुपपत्तेः। किं च; उत्पद्यते इति द्व्यणुकादेः द्रव्यस्य स्वकारणसत्तासंबन्धम् आहुः। प्राक् उत्पत्तेश्च असत्; पश्चात् कारणव्यापारम् अपेक्ष्य स्वकारणैः परमाणुभिः सत्तया च समवायलक्षणेन संबन्धेन संबध्यते। संबद्धं सत् कारणसमवेतं सत् भवति। तत्र वक्तव्यं कथम् असतः स्वं कारणं भवेत् संबन्धो वा केनचित् स्यात् न हि वन्ध्यापुत्रस्य स्वं कारणं संबन्धो वा केनचित् प्रमाणतः कल्पयितुं शक्यते॥ ननु नैवं वैशेषिकैः अभावस्य संबन्धः कल्प्यते। द्व्यणुकादीनां हि द्रव्याणां स्वकारणसमवायलक्षणः संबन्धः सतामेव उच्यते इति। न संबन्धात् प्राक् सत्त्वानभ्युपगमात्। न हि वैशेषिकैः कुलालदण्डचक्रादिव्यापारात् प्राक् घटादीनाम् अस्तित्वम् इष्यते। न च मृद एव घटाद्याकारप्राप्तिम् इच्छन्ति। ततश्च असत एव संबन्धः पारिशेष्यात् इष्टो भवति॥ ननु असतोऽपि समवायलक्षणः संबन्धः न विरुद्धः। न वन्ध्यापुत्रादीनाम् अदर्शनात्। घटादेरेव प्रागभावस्य स्वकारणसंबन्धो भवति न वन्ध्यापुत्रादेः; अभावस्य तुल्यत्वेऽपि इति विशेषः अभावस्य वक्तव्यः। एकस्य अभावः; द्वयोः अभावः; सर्वस्य अभावः; प्रागभावः; प्रध्वंसाभावः; इतरेतराभावः; अत्यन्ताभावः इति लक्षणतो न केनचित् विशेषो दर्शयितुं शक्यः। असति च विशेषे घटस्य प्रागभावः एव कुलालदिभिः घटभावम् आपद्यते संबध्यते च भावेन कपालाख्येन; संबद्धश्च सर्वव्यवहारयोग्यश्च भवति; न तु घटस्यैव प्रध्वंसाभावः अभावत्वे सत्यपि; इति प्रध्वंसाद्यभावानां न क्वचित् व्यवहारयोग्यत्वम्; प्रागभावस्यैव द्व्यणुकादिद्रव्याख्यस्य उत्पत्त्यादिव्यवहारार्हत्वम्; इत्येतत् असमञ्जसम् अभावत्वाविशेषात् अत्यन्तप्रध्वंसाभावयोरिव॥ ननु नैव अस्माभिः प्रागभावस्य भावापत्तिः उच्यते। भावस्यैव तर्हि भावापत्तिः यथा घटस्य घटापत्तिः; पटस्य वा पटापत्तिः। एतदपि अभावस्य भावापत्तिवदेव प्रमाणविरुद्धम्। साङ्ख्यस्यापि यः परिणामपक्षः सोऽपि अपूर्वधर्मोत्पत्तिविनाशाङ्गीकरणात् वैशेषिकपक्षात् न विशिष्यते। अभिव्यक्तितिरोभावाङ्गीकरणेऽपि अभिव्यक्तितिरोभावयोः विद्यमानत्वाविद्यमानत्वनिरूपणे पूर्ववदेव प्रमाणविरोधः। एतेन कारणस्यैव संस्थानम् उत्पत्त्यादि इत्येतदपि प्रत्युक्तम्॥  
-  
-पारिशेष्यात् सत् एकमेव वस्तु अविद्यया उत्पत्तिविनाशादिधर्मैः अनेकधा नटवत् विकल्प्यते इति। इदं भागवतं मतम् उक्तम् नासतो विद्यते भावः (गीता 3।16) इत्यस्मिन् श्लोके; सत्प्रत्ययस्य अव्यभिचारात्; व्यभिचाराच्च इतरेषामिति॥  
-  
-कथं तर्हि आत्मनः अविक्रियत्वे अशेषतः कर्मणः त्यागः न उपपद्यते इति यदि वस्तुभूताः गुणाः; यदि वा अविद्याकल्पिताः; तद्धर्मः कर्म; तदा आत्मनि अविद्याध्यारोपितमेव इति अविद्वान् न हि कश्चित् क्षणमपि अशेषतः त्यक्तुं शक्नोति इति उक्तम्। विद्वांस्तु पुनः विद्यया अविद्यायां निवृत्तायां शक्नोत्येव अशेषतः कर्म परित्यक्तुम्; अविद्याध्यारोपितस्य शेषानुपपत्तेः। न हि तैमिरिकदृष्ट्या अध्यारोपितस्य द्विचन्द्रादेः तिमिरापगमेऽपि शेषः अवतिष्ठते। एवं च सति इदं वचनम् उपपन्नम् सर्वकर्माणि मनसा (गीता 5।13) इत्यादि; स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः (गीता 18।45) स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः (गीता 18।46) इति च॥ या कर्मजा सिद्धिः उक्ता ज्ञाननिष्ठायोग्यतालक्षणा; तस्याः फलभूता नैष्कर्म्यसिद्धिः ज्ञाननिष्ठालक्षणा च वक्तव्येति श्लोकः आरभ्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.48 Kaunteya, O son of Kunti; na tyajet, one should not give
-up;-what;-the karma, duty; sahajam, to which one is born, which devolves
-from the very birth; api, even though; it be sadosam, faulty, consisting
-as it is of the three gunas. Hi, for; sarva-arambhah, all undertakings
-(-whatever are begun are arambhah, i.e. 'all actions', according to the
-context-), being constituted by the three gunas (-here, the fact of
-being constituted by the three gunas is the cause-); are avrtah,
-surrounded; dosena, with evil; iva, as;; agnih, fire; is dhumena, with
-smoke, which comes into being concurrently. One does not get freed from
-evil by giving up the duty to which one is born-called one's own duty-,
-even though (he may be) fulfilling somody else's duty. Another's duty,
-too, is fraught with fear. The meaning is: Since action cannot be
-totally given up by an unelightened person, therefore he should not
-relinish it. Opponent: Well, is it that one should not abandon action
-because it cannot be given up completely, or is it because evil \[Evil
-resulting from discarding daily obligatory duties.\] follows from the
-giving up of the duty to which one is born; Counter-objection: What
-follows from this; Opponent: If it be that the duty to which one is born
-should not be renounced because it is impossible to relinish it totally,
-then the conclusion that can be arrived at is that complete renunciation
-(of duty) is surely meritorious! Counter-objection: Truly so. But, may
-it not be that total relinishment is itself an impossibility; Is a
-person ever-changeful like the gunas of the Sankhyas, or is it that
-action itself is the agent, as it is in the case of the momentary five
-\[Rupa (from), vedana (feeling), vijnana (momentary consciousness),
-sanjna (notion), samskara (mental impressions)-these have only momentary
-existence. In their case there can be no distinction between action and
-agent, simply due to the fact of their being momentary.\] forms of
-mundane consciousness propounded by the Buddhists; In either case there
-can be no complete renunciation of action. Then there is also a third
-standpoint (as held by the Vaisesikas): When a thing acts it is active,
-and inactive when that very thing does not act. If this be the case
-here, it is possible to entirely give up actions. But the speciality of
-the third point of view is that a thing is not ever-changing, nor is
-action itself the agent. What then; A nonexistent action originates in
-an existing thing, and an existing action gets destroyed. The
-thing-in-itself continues to exist along with its power (to act), and
-that itself is the agent. This is what the followers of Kanada say.
-\[Their view is that agentship consists in 'possessing the power to
-act', not in being the substratum of action.\] What is wrong with this
-point of view. Vedantin: The defect indeed lies in this that, this veiw
-is not in accord with the Lord's view. Objection: How is this known;
-Vedantin: Since the Lord as said, 'Of the unreal there is no being৷৷.,'
-etc. (2.16). The view of the followers of Kanada is, indeed, this that
-the non-existent becomes existent, and the existent becomes nonexistent.
-Objection: What defect can there be if it be that this view, even though
-not the view of the Lord, yet conforms to reason; Vedantin: The answer
-is: This is surely faulty since it contradicts all valid evidence.
-Objection: How; Vedantin: As to this, if things like a dvyanuka (dyad of
-two anus, atoms) be absolutely nonexistent before origination, and after
-origination continue for a little while, and again become absolutely
-non-existent, then, in that acase, the existent which was verily
-nonexistent comes into being, \[Here Ast. adds, 'sadeva asattvam
-apadyate, that which is verily existent becomes nonexistent'.-Tr.\] a
-non-entity becomes an entity, and an entity becomes a non-entity! If
-this be the view, then the non-enity that is to take birth is comparable
-to the horns of a hare before it is born, and it comes into being with
-the help of what are called material (inherent), non-mateial
-(non-inherent) and efficient causes. But it cannot be said that
-nonexistence has origination in this way, or that it depends on some
-cause, since this is not seen in the case of nonexistent things like
-horns of a hare, etc. If such things as pot etc. which are being
-produced be of the nature of (potentially) existing things, then it can
-be accepted that they originate by depending on some cause which merely
-manifests them. \[According to Vedanta, before origination a thing, e.g.
-a pot, remains latent in its material cause, clay for instance, with its
-name and form unexpressed, and it depends on other causes for the
-manifestation of name and form.\] Moreover, if the nonexistent becomes
-existent, and the existent becomes non-existent, then nobody will have
-any faith while dealing with any of the means of valid knowledge objects
-of such knowledge, because the conviction will be lacking that the
-existent is existent and the nonexistent is nonexistent! Further, when
-they speak of origination, they (the Viasesikas) hold that such a thing
-as a dvyanuka (dyad) comes to have relationship with its own (material)
-causes (the two atoms) and existence, and that it is nonexistent before
-origination; but later on, depending on the operation of its own causes,
-it becomes connected with its own causes, viz the atoms, as also with
-existence, through the inherent (or inseparable) relationship called
-samavaya. After becoming connected, it becomes an existent thing by its
-inherent relationship with its causes. \[The effect (dyad) has inherent
-relationship with existence after its material causes (the two atoms)
-come into association.\] It has to be stated in this regard as to how
-the nonexistent can have an existent as its cuase, or have relationship
-with anything. For nobody can establish through any valid means of
-knowledge that a son of a barren woman can have any existence or
-relationship or cause. Vaisesika: Is it not that relationship of a
-non-existent thing is not at all established by the Vaisesikas; Indeed,
-what is said by them is that only existent entities like dvyanuka etc.
-have the relationship in the form of samavaya with their own causes.
-Vedantin: No, for it is not admitted (by them) that anything has
-existence before the (samavaya) relationship (occurs). It is surely not
-held by the Vaisesikas that a pot etc. have any existence before the
-potter, (his) stick, wheel, etc. start functioning. Nor do they admit
-that clay itself takes the shape of a pot etc. As a result, it has to be
-admitted (by them) as the last aternative that nonexistence itself has
-some relationship! Vaisesika: Well, it is not contradictory even for a
-nonexistent thing to have the relationship in the form of inherence.
-Vedantin: No, because this is not seen in the case of a son of a barren
-woman etc. If the antecedent nonexistence (prag-abhava) of the pot etc.
-alone comes into a relationship with its own (material) cause, but not
-so the nonexistence of the son of a barren woman etc. though as
-nonexistence both are the same, then the distinction between the (two)
-nonexistences has to be explained. Through such descriptions ( of
-abhava, nonexistence) as nonexistence of one, nonexistence of two,
-nonexistence of all, antecedent nonexistence, nonexistence after
-destruction, mutual nonexistence and absolute non-existence, nobody can
-show any distinction (as regards nonexistence itself)! There being no
-distinction, (therefore, to say that:) 'it is only the "antecedent
-nonexistence" of the pot which takes the form of the pot through the
-(action of) the potter and others, and comes into a relationship with
-the existing pot-halves which are its own (material) causes and becomes
-fit for all empirical processes \[Such as production, destruction,
-etc.\] but the "nonexistence after destruction" of that very pot does
-not do so, though it, too, is nonexistence. Hence, the "nonexistence
-after destruction", etc. \[Etc. stands for 'mutual nonexistence
-(anyonya-abhava)' and 'absolute nonexistence (atyanta-abhava)'.\] are
-not fit for any empirical processes, whereas only the "antecedent
-nonexistence" of things called dvyanuka etc. is fit for such empirical
-processes as origination etc.'-all this is incongruous, since as
-nonexistence it is indistinguishable, as are 'absolute nonexistence' and
-'nonexistence after destruction'. Vaisesika: Well, it is not at all said
-by us that the 'antecedent nonexistence' becomes existent. Vedantin: In
-that case, the existent itself becomes existent , as for instance, a
-pot's becoming a pot, or a cloth's becoming a cloth. This, too, like
-nonexistence becoming existent, goes against valid evidence. Even the
-theory of transformation held by the Sankhyas does not differ from the
-standpoint of the Vaisesikas, since they believe in the origination of
-some new attribute \[i.e. in the origination of a transformation that
-did not exist before.\] and its destruction. Even if manifestation and
-disappearance of anything be accepted, yet there will be contradiction
-with valid means of knowledge as before in the explanation of existence
-or nonexistence of manifestation and disappearance. Hery is also refuted
-the idea that origination etc. (of an effect) are merely particular
-states of its cuase. As thelast alternative, it is only the one entity
-called Existence that is imagined variously through ignorance to be
-possessed of the states of origination, destruction, etc. like an actor
-(on a stage). This veiw of the Lord has been stated in the verse, 'Of
-the unreal there is no being৷৷.' (2.16). For, the idea of existence is
-constant, while the others are inconstant. Objection: If the Self be
-immutable, then how does the 'renunciation of all actions' become
-illogical; Vedantin: If the adjuncts (i.e. body and organs) be real or
-imagined through ignorance, in either case, action, which is their
-attribute, is surely superimposed on the Self through ignorance. From
-this point of view it has been said that an unenlightened person is
-incapable of totally renouncing actions even for a moment (cf. 3.5). The
-enlightened person, on the other hand, can indeed totally renounce
-actions when ignorance has been dispelled through Illumination; for it
-is illogical that there can (then) remain any trace of what has been
-superimposed through ignorance. Indeed, no trace remains of the two
-moons, etc. superimposed by the vision affected by (the disease called)
-Timira when the desease is cured. This being so, the utterance, 'having
-given up all actions mentally' (5.13), etc. as also, 'Being devoted to
-his own duty' (45) and 'A human being achieves 'success by adoring Him
-through his own duties (46), becomes justifiable. What was verily spoken
-of as the success arising from Karma (-yoga), characterized as the
-fitness for steadfastness in Knowledge,-the fruit of that (fitness),
-characterized as 'steadfastness in Knowledge' consisting in the
-perfection in the form of the state of one (i.e. a monk) free from
-duties, has to be stated. Hence the (following) verse is begun:
+18.48 Kaunteya, O son of Kunti; na tyajet, one should not give up;-what;-the karma, duty; sahajam, to which one is born, which devolves from the very birth; api, even though; it be sadosam, faulty, consisting as it is of the three gunas. Hi, for; sarva-arambhah, all undertakings (-whatever are begun are arambhah, i.e. 'all actions', according to the context-), being constituted by the three gunas (-here, the fact of being constituted by the three gunas is the cause-); are avrtah, surrounded; dosena, with evil; iva, as;; agnih, fire; is dhumena, with smoke, which comes into being concurrently.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.48॥ उपर्युक्त श्लोकमें यह बात कही कि स्वभावनियत कर्मोंको करनेवाला
-मनुष्य; विषमें जन्मे हुए कीड़ेकी भाँति पापको प्राप्त नहीं होता; तथा (
-तीसरे अध्यायमें ) यह भी कहा है कि दूसरेका धर्म भयावह है और कोई भी
-अज्ञानी बिना कर्म किये क्षणभर भी नहीं रह सकता। इसलिये --, जो जन्मके साथ
-उत्पन्न हो उसका नाम सहज है। वह क्या है कर्म। हे कौन्तेय त्रिगुणमय होनेके
-कारण जो दोषयुक्त है; ऐसे दोषयुक्त भी अपने सहजकर्मको नहीं छोड़ना चाहिये।
-क्योंकि सभी आरम्भजो आरम्भ किये जाते हैं उनका नाम आरम्भ है; अतः यहाँ
-प्रकरणके अनुसार सर्वारम्भका तात्पर्य समस्त कर्म है। सा स्वधर्म या
-परधर्मरूप जो कुछ भी कर्म है; वे सभी तीनों गुणोंके कार्य हैं। अतः
-त्रिगुणात्मक होनेके कारण; साथ जन्मे हुए धुएँसे अग्निकी भाँति दोषसे आवृत
-हैं। अभिप्राय यह है कि स्वधर्म नामक सहजकर्मका परित्याग करनेसे और
-परधर्मका ग्रहण करनेसे भी; दोषसे छुटकारा नहीं हो सकता और परधर्म भयावह भी
-है तथा अज्ञानीद्वारा सम्पूर्ण कर्मोंका पूर्णतया त्याग होना सम्भव भी नहीं
-है सुतरां सहजकर्मको नहीं छोड़ना चाहिये। ( यहाँ यह विचार करना चाहिये कि )
-क्या कर्मोंका अशेषतः त्याग होना असम्भव है; इसलिये उनका त्याग नहीं करना
-चाहिये; अथवा सहज कर्मका त्याग करनेमें दोष है इसलिये पू₀ -- इसमें क्या
-सिद्ध होगा उ₀ -- यदि यह बात हो कि अशेषतः त्याग होना अशक्य है; इसलिये
-सहजकर्मोंका त्याग नहीं करना चाहिये; तब तो यही सिद्ध होगा कि कर्मोंका
-अशेषतः त्याग करनेमें गुण ही है। पू₀ -- यह ठीक है; परंतु यदि कर्मोंका
-पूर्णतया त्याग हो ही नहीं सकता ( तो फिर गुणदोषकी बात ही क्या है ) उ₀ --
-तो क्या साङ्ख्यवादियोंके गुणोंकी भाँति आत्मा सदा चलनस्वभाववाला है अथवा
-बौद्धमतावलम्बियोंके प्रतिक्षणमें नष्ट होनेवाले ( रूप; वेदना; विज्ञान;
-संज्ञा और संस्काररूप ) पञ्च स्कन्धोंकी भाँति क्रिया ही कारक है इन दोनों
-ही प्रकारोंसे कर्मोंका अशेषतः त्याग नहीं हो सकता। हाँ; तीसरा एक पक्ष और
-भी है कि जब आत्मा कर्म करता है तब तो वह सक्रिय होता है और जब कर्म नहीं
-करता; तब वही निष्क्रिय होता है; ऐसा मान लेनेसे कर्मोंका अशेषतः त्याग भी
-हो सकता है। इस तीसरे पक्षमें यह विशेषता है; कि न तो आत्मा नित्य
-चलनस्वभाववाला माना गया है; और न क्रियाको ही कारक माना गया है; तो फिर
-क्या है; कि अपने स्वरूपमें स्थित द्रव्यमें ही अविद्यमान क्रिया उत्पन्न
-हो जाती है और विद्यमान क्रियाका नाश हो जाता है शुद्ध द्रव्य; क्रियाकी
-शक्तिसे युक्त होकर स्थित रहता है और वही कारक है। इस प्रकार
-वैशेषिकमतावलम्बी कहते हैं। पू₀ -- इस पक्षमें क्या दोष है उ₀ -- इसमें
-प्रधान दोष तो यही है कि यह मत भगवान्को मान्य नहीं है। पू₀ -- यह कैसे
-जाना जाता है। उ₀ -- इसीलिये कि भगवान् तो असत् वस्तुका कभी भाव नहीं होता
-इत्यादि वचन कहते हैं और वैशेषिकमतवादी असत्का भाव और सत्का अभाव मानते
-हैं। पू₀ -- भगवान्का मत न होनेपर भी यदि न्याययुक्त हो तो इसमें क्या दोष
-है उ₀ -- बतलाते हैं ( सुनो ) सब प्रमाणोंसे इस मतका विरोध होनेके कारण भी
-यह मत दोषयुक्त है। पू₀ -- किस प्रकार उ₀ -- यदि यह माना जाय कि द्व्यणुक
-आदि द्रव्य उत्पत्तिसे पहले अत्यन्त असत् हुए ही उत्पन्न हो जाते हैं और
-किञ्चित् काल स्थित रहकर फिर अत्यन्त ही असत् भावको प्राप्त हो जाते हैं;
-तब तो यही मानना हुआ कि असत् ही सत् हो जाता है अर्थात् अभाव भाव हो जाता
-है और भाव अभाव हो जाता है। अर्थात् ( यह मानना हुआ कि ) उत्पन्न होनेवाला
-अभाव; उत्पत्तिसे पहले शश -- श्रृङ्गकी भाँति सर्वथा असत् होता हुआ ही;
-समवायि; असमवायि और निमित्त नामक तीन कारणोंकी सहायतासे उत्पन्न होता है।
-परंतु अभाव इस प्रकार उत्पन्न होता है अथवा कारणकी अपेक्षा रखता है -- यह
-कहना नहीं बनता क्योंकि खरगोशके सींग आदि असत् वस्तुओंमें ऐसा नहीं देखा
-जाता। हाँ; यदि यह माना जाय कि उत्पन्न होनेवाले घटादि भावरूप हैं और वे
-अभिव्यक्तिके किसी कारणकी सहायतासे उत्पन्न होते हैं; तो यह माना जा सकता
-है। तथा असत्का सत् और सत्का असत् होना मान लेनेपर तो किसीका
-प्रमाणप्रमेयव्यवहारमें कहीं विश्वास ही नहीं रहेगा क्योंकि ऐसा मान लेनेसे
-फिर यह निश्चय नहीं होगा कि सत् सत् ही है और असत् असत् ही है। इसके सिवा
-वे उत्पन्न होता है इस वाक्यसे द्व्यणुक आदि द्रव्यका अपने कारण और सत्तासे
-सम्बन्ध होना बतलाते हैं अर्थात् उत्पत्तिसे पहले कार्य असत् होता है; फिर
-अपने कारणके व्यापारकी अपेक्षासे,( सहायतासे ) अपने कारणरूप परमाणुओंसे और
-सत्तासे समवायरूप सम्बन्धके द्वारा संगठित हो जाता है और संगठित होकर
-कारणसे मिलकर सत् हो जाता है। इसपर उनको बतलाना चाहिये कि असत्का कारण सत्
-कैसे हो सकता है और असत्का किसीके साथ सम्बन्ध भी कैसे हो सकता है क्योंकि
-वन्ध्यापुत्रकी सत्ता; उसका किसी सत् पदार्थके साथ सम्बन्ध अथवा उसका कारण;
-किसीके भी द्वारा प्रमाणपूर्वक सिद्ध नहीं किया जा सकता। पू₀ --
-वैशेषिकमतवादी अभावका सम्बन्ध नहीं मानते। वे तो भावरूप द्व्यणुक आदि
-द्रव्योंका ही अपने कारणके साथ समवायरूप सम्बन्ध बतलाते हैं। उ₀ -- यह बात
-नहीं है क्योंकि ( उनके मतमें ) कार्यकारणका सम्बन्ध होनेसे पहले कार्यकी
-सत्ता नहीं मानी गयी। अर्थात् वैशेषिकमतावलम्बी कुम्हार और दण्डचक्र आदिकी
-क्रिया आरम्भ होनेसे पहले घट आदिका अस्तित्व नहीं मानते और यह भी नहीं
-मानते कि मिट्टीको ही घटादिके आकारकी प्राप्ति हुई है। इसलिये अन्तमें
-असत्का ही सम्बन्ध मानना सिद्ध होता है। पू₀ -- असत्का भी समवायरूप सम्बन्ध
-होना विरुद्ध नहीं है। उ₀ -- यह कहना ठीक नहीं क्योंकि वन्ध्यापुत्र आदिका
-किसीके साथ सम्बन्ध नहीं देखा जाता। अभावकी समानता होनेपर भी यदि कहो कि
-घटादिके प्रागभावका ही अपने कारणके साथ सम्बन्ध होता है; वन्ध्यापुत्रादिके
-अभावका नहीं; तो इनके अभावोंका भेद बतलाना चाहिये। एकका अभाव; दोका अभाव;
-सबका अभाव; प्रागभाव; प्रध्वंसाभाव; अन्योन्याभाव; अत्यन्ताभाव इन
-लक्षणोंसे कोई भी अभावकी विशेषता नहीं दिखला सकता। फिर किसी प्रकारकी
-विशेषता न होते हुए भी यह कहना कि घटका प्रागभाव ही कुम्हार आदिके द्वारा
-घटभावको प्राप्त होता है तथा उसका कपालनामक अपने कारणरूप भावसे सम्बन्ध
-होता है और वह सब व्यवहारके योग्य भी होता है। परंतु उसी घटका जो
-प्रध्वंसाभाव है; वह अभावत्वमें समान होनेपर भी सम्बन्धित नहीं होता। इस
-तरह प्रध्वंसादि अभावोंको किसी भी अवस्थामें व्यवहारके योग्य न मानना और
-केवल द्व्यणुक आदि द्रव्यनामक प्रागभावको ही उत्पत्ति आदि व्यवहारके योग्य
-मानना; असमञ्जसरूप ही है क्योंकि अत्यन्ताभाव और प्रध्वंसाभावके समान ही
-प्रागभावका भी अभावत्व है; उसमें कोई विशेषता नहीं है। पू₀ -- हमने
-प्रागभावका भावरूप होना नहीं बतलाया है। उ₀ -- तब तो तुमने भावका ही भावरूप
-हो जाना कहा है; जैसे घटका घटरूप हो जाना वस्त्रका वस्त्ररूप हो जाना परंतु
-यह भी अभावके भावरूप होनेकी भाँति ही प्रमाणविरुद्ध है।
-साङ्ख्यमतावलम्बियोंका जो परिणामवाद है; उसमें अपूर्व धर्मकी उत्पत्ति और
-विनाश स्वीकार किया जानेके कारण; वह भी ( इस विषयमें ) वैशेषिकमतसे कुछ
-विशेषता नहीं रखता। अभिव्यक्ति ( प्रकट होना ) और तिरोभाव ( छिप जाना )
-स्वीकार करनेसे भी; अभिव्यक्ति और तिरोभावकी विद्यमानता और अविद्यमानताका
-निरूपण करनेमें; पहलेकी भाँति ही प्रमाणसे विरोध होगा। इस विवेचनसे कारणका
-कार्यरूपमें स्थित होना ही उत्पत्ति आदि हैं ऐसा निरूपण करनेवाले मतका भी
-खण्डन हो जाता है। इन सब मतोंका खण्डन हो जानेपर अन्तमें यही सिद्ध होता है
-कि एक ही सत्य तत्त्व ( आत्मा ) अविद्याद्वारा नटकी भाँति उत्पत्ति; विनाश
-आदि धर्मोंसे अनेक रूपमें कल्पित होता है। यही भगवान्का अभिप्राय नासतो
-विद्यते भावः इस श्लोकमें बतलाया गया है क्योंकि सत्प्रत्ययका व्यभिचार
-नहीं होता और अन्य ( असत् ) प्रत्ययोंका व्यभिचार होता है ( अतः सत् ही
-एकमात्र तत्त्व है )। पू₀ -- यदि ( भगवान्के मतमें ) आत्मा निर्विकार है तो
-( वे ) यह कैसे कहते हैं कि अशेषतः कर्मोंका त्याग नहीं हो सकता उ₀ --
-शरीरइन्द्रियादिरूप गुण चाहे सत्य वस्तु हों; चाहे अविद्याकल्पित हों; जब
-कर्म उन्हींका धर्म है; तब आत्मामें तो वह अविद्याध्यारोपित ही है। इस कारण
-कोई भी अज्ञानी अशेषतः कर्मोंका त्याग क्षणभर भी नहीं कर सकता यह कहा गया
-है। परंतु विद्याद्वारा अविद्या निवृत्त हो जानेपर ज्ञानी तो कर्मोंका
-अशेषतः त्याग कर ही सकता है क्योंकि अविद्या नष्ट होनेके उपरान्त;
-अविद्यासे अध्यारोपित वस्तुका अंश बाकी नहीं रह सकता। ( यह प्रत्यक्ष ही है
-कि ) तिमिररोगसे विकृत हुई दृष्टिद्वारा अध्यारोपित दो चन्द्रमा आदिका कुछ
-भी अंश; तिमिररोग नष्ट हो जानेपर; शेष नहीं रहता। सुतरां सब कर्मोंको मनसे
-छोड़कर इत्यादि कथन ठीक ही हैं। तथा अपनेअपने कर्मोंमें लगे हुए मनुष्य
-संसिद्धिको प्राप्त होते हैं मनुष्य अपने कर्मोंसे उसकी पूजा करके सिद्धि
-प्राप्त करता है -- ये कथन भी ठीक हैं।
+॥18.48॥ उपर्युक्त श्लोकमें यह बात कही कि स्वभावनियत कर्मोंको करनेवाला मनुष्य; विषमें जन्मे हुए कीड़ेकी भाँति पापको प्राप्त नहीं होता; तथा ( तीसरे अध्यायमें ) यह भी कहा है कि दूसरेका धर्म भयावह है और कोई भी अज्ञानी बिना कर्म किये क्षणभर भी नहीं रह सकता। इसलिये --, जो जन्मके साथ उत्पन्न हो उसका नाम सहज है। वह क्या है कर्म। हे कौन्तेय त्रिगुणमय होनेके कारण जो दोषयुक्त है; ऐसे दोषयुक्त भी अपने सहजकर्मको नहीं छोड़ना चाहिये।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.48॥ इतश्च विहितं कर्म दोषवदपि कर्तव्यं
-प्रकारान्तरासंभवादित्युक्तानुवादपूर्वकं कथयति -- **स्वभावेत्यादिना।**
-नहि कृमिर्विषजो विषनिमित्तं मरणं प्रतिपद्यते तथायऽमधिकृतः पुरुषो दोषवदपि
-विहितं कर्म कुर्वन्पापं नाप्नोतीत्युक्तमित्यर्थः। तर्हि दोषरहितमेव
-भिक्षाटनादि सर्वैरनुष्ठीयतामतो न पापप्राप्त्याशङ्केत्याशङ्क्याह --
-**परेति।** उक्तमित्यनुवर्तते। तर्हि पापप्राप्तिशङ्कां
-परिहर्तुमकर्मनिष्ठत्वमेव सर्वेषां स्यादित्याशङ्क्य
-ज्ञानाभावान्नैवमित्याह -- **अनात्मज्ञ इति।** पूर्ववदत्रापि संबन्धः।
-प्रकारान्तरासंभवकृतं फलमाह -- **अतइति।** सह जायत इति सहजं स्वभावनियतं
-नित्यं कर्म तद्विहितत्वान्निर्दोषमपि हिंसात्मकतया सदोषमित्यत्र हेतुमाह
--- **त्रिगुणेति।** सत्त्वादिगुणत्रयारब्धतया हिंसादिदोषवदपि कर्म
-विहितमत्याज्यमित्यर्थः। कर्मणां दोषवत्त्वं प्रपञ्चयति -- **सर्वेति।**
-आरम्भशब्दस्य कर्मव्युत्पत्त्या स्वपरसर्वकर्मार्थत्वे कर्मणां प्रकृतत्वं
-हेतुमाह -- **प्रकरणादिति।** दोषेणेत्यादि व्याचष्टे -- **ये केचिदिति।**
-ते सर्वे दोषेणावृता इति संबन्धः। सर्वकर्मणां दोषावृतत्वे हिशब्दोपात्तं
-यस्मादित्युक्तं हेतुमेवाभिनयति -- **त्रिगुणात्मकत्वमिति।** स्वभावनियतस्य
-कर्मणो दोषवत्त्वात्तत्त्यागद्वारा परधर्ममातिष्ठमानस्यापि नैव
-दोषाद्विमोकः संभवति। न च परधर्मोऽनुष्ठातुं शक्यते भयावहत्वान्नच तर्हि
-कर्मणोऽशेषतोऽननुष्ठानमेवाज्ञस्याशेषकर्मत्यागायोगादतः सहजं कर्म सदोषमपि न
-त्याज्यमिति वाक्यार्थमाह -- **सहजस्येति।** सहजं कर्म सदोषमपि न
-त्यजेदित्यत्र विचारमवतारयति -- **किमिति।** नहि कश्चिदिति न्यायादिति
-शेषः। दोषो विहितनित्यत्यागे प्रत्यवायः। संदिग्धस्य प्रयोजनस्य
-विचार्यत्वादुक्ते संदेहे प्रयोजनं पृच्छति -- **किञ्चात इति।**
-तत्राद्यमनूद्य फलं दर्शयति -- **यदीति।** अशक्यार्थानुष्ठानस्य गुणत्वेन
-प्रसिद्धत्वात्प्रसिद्धं हि महोदधिमगस्त्यस्य चुलुकीकृत्य पिबतो गुणवत्त्वं
-तदाह -- **एवं तर्हीति।** अशेषकर्मत्यागस्य गुणवत्त्वेऽपि प्रागुक्तन्यायेन
-तदयोगात्तस्याशक्यानुष्ठानतेति शङ्कते -- **सत्यमिति।** चोद्यमेव
-विवृण्वन्नाद्यं,विभजते -- **किमिति।** सत्त्वादिगुणवदात्मनो
-नित्यप्रचलितत्वेनाशेषतस्तेन न कर्म त्यक्तुं शक्यं नापि
-रूपविज्ञानवेदनासंज्ञासंस्कारसंज्ञानां क्षणध्वंसिनां स्कन्धानामिव
-क्रियाकारकभेदाभावात्कारकस्यैवात्मनः क्रियात्वमित्युक्ते
-कर्माशेषतस्त्यक्तुं शक्यमुभयत्रापि स्वभावभङ्गादित्याह -- **उभयथेति।**
-पक्षद्वयानुरोधेनाशेषकर्मत्यागायोगे वैशेषिकश्चोदयति -- **अथेति।**
-कदाचिदात्मा सक्रियो निष्क्रियश्च कदाचिदिति स्थिते फलितमाह --
-**तत्रेति।** उक्तमेव पक्षं पूर्वोक्तपक्षद्वयाद्विशेषदर्शनेन विशदयति --
-**अयं त्विति।** आगमापायित्वे क्रियायास्तद्वतो द्रव्यस्य कथं
-स्थायितेत्याशङ्क्याह -- **शुद्धमिति।** क्रियाशक्तिमत्त्वेऽपि
-क्रियावत्त्वाभावे कथं कारकत्वं क्रियां कुर्वत् कारणं
-कारकमित्यभ्युपगमादित्याशङ्क्याह -- **तदेवेति।** क्रियाशक्तिमदेव कारकं न
-क्रियाधिकरणं परस्पराश्रयादित्यर्थः। वैशेषिकपक्षे दोषाभावादस्ति सर्वैः
-स्वीकार्यतेत्युपसंहरति -- **इत्यस्मिन्निति।** भगवन्मतानुसारित्वाभावादस्य
-पक्षस्य त्याज्यतेति दूषयति -- **अयमेवेति।**
-भगवन्मताननुसारित्वमस्याप्रामाणिकमिति शङ्कते -- **कथमिति।**
-भगवद्वचनमुदाहरन् परपक्षस्य तदनुगुणत्वाभावमाह -- **यत इति।** परेषामपि
-मतमेतदनुगुणमेव किं न स्यादित्याशङ्क्याह -- **काणादानां हीति।**
-भगवन्मतानुगुणत्वाभावेऽपि न्यायानुगुणत्वेन दोषरहितं काणादानां
-मतमुपादेयमेव तर्हि काणादमतविरोधादुपेक्ष्यते भगवन्मतमिति शङ्कते --
-**अभागवतत्वेऽपीति।** न्यायवत्त्वमसिद्धमिति दूषयति -- **उच्यत इति।**
-सर्वप्रमाणानुसारिणो मतस्य न तद्विरोधितेत्याक्षिपति -- **कथमिति।**
-वैशेषिकमतस्य सर्वप्रमाणविरोधं प्रकटयन्नादौ तन्मतमनुवदति -- **यदीति।**
-असतो जन्म सतश्च नाश इति स्थिते फलितमाह -- **तथाचेति।** उक्तमेव वाक्यं
-व्याकरोति -- **अभाव इति।** सदेवासत्त्वमापद्यत इत्युक्तं व्याचष्टे --
-**भावश्चेति।** इति मतमिति शेषः। तत्रैवाभ्युपगमान्तरमाह -- **तत्रेति।**
-प्रकृतं मतं सप्तम्यर्थः। इत्यभ्युपगम्यत इति शेषः। परकीयमभ्युपगमं दूषयति
--- **नचेति।** एवमिति परपरिभाषानुसारेणेत्यर्थः।
-अदर्शनादुत्पत्तेरपेक्षायाश्चेति शेषः। कथं तर्हि त्वन्मतेऽपि घटादीनां
-कारणापेक्षाणामुत्पत्तिर्न हि भावानां कारणापेक्षोत्पत्तिर्वा युक्तेति
-तत्राह -- **भावेति।** घटादीनामस्मत्पक्षे प्रागपि कारणात्मना
-सतामेवाव्यक्तनामरूपाणामभिव्यक्तिसामग्रीमपेक्ष्य पृथगभिव्यक्तिसंभवान्न
-किंचिदनवद्यमित्यर्थः। असत्कार्यवादे दोषान्तरमाह -- **किञ्चेति।** परमते
-मानमेयव्यवहारे क्वचिदपि विश्वासो न कस्यचिदित्यत्र हेतुमाह --
-**सत्सदेवेति।** नहि सत्तथैवेति निश्चितं तस्यैव
-पुनरसत्त्वप्राप्तेरिष्टत्वान्न चासत्तथैवेति निश्चयस्तस्यैव
-सत्त्वप्राप्तेरुपगमादतो यन्मानेन सदसद्वा निर्णीतं तत्तथेति
-विश्वासाभावान्मानवैफल्यमित्यर्थः। इतश्चासत्कार्यवादो न युक्तिमानित्याह
--- **किञ्चेति।** तदेव हेत्वन्तरं स्फोरयितुं परमतमनुवदति -- **उत्पद्यत**
-**इतीति।** परकीयं वचनमेव व्याचष्टे -- **प्रागिति।** संबद्धं सदित्यनेन
-कारणसंबन्धे सति कार्यस्य सत्तासंबन्धो भवतीत्युक्तं तदेव स्फुटयति --
-**कारणेति।** परमतमेवमनुभाष्य दूषयति -- **तत्रेति।** कार्यस्यासतोऽपि
-कारणं संभवति तस्य च कार्येण संबन्धः सिध्यतीत्याशङ्क्याह -- **नहीति।**
-असत्त्वादेवासतः संबन्धाभावे कारणस्य सतोऽपि न तेन संबन्धोऽनुमातुं शक्यते
-सदसतोः संबन्धासंभवादित्यर्थः।
-कार्यस्यात्यन्तासत्त्वानभ्युपगमात्कारणसंबन्धः स्यादिति शङ्कते --
-**नन्विति।** सतामेव द्व्यणुकादीनां कारणसंबन्धं शङ्कितं दूषयति -- **न
-संबन्धादिति।** अनभ्युपगममेव विशदयति -- **नहीति।** सदेव कारणं
-कार्याकारमापद्य कार्यव्यवहारं निर्वहतीत्यभ्युपगमान्नास्ति
-संबन्धानुपपत्तिरित्याशङ्क्यापराद्धान्तान्मैवमित्याह -- **नचेति।**
-कार्यस्य कारणसंबन्धात्पूर्वं सत्त्वाभावे परिशेषसिद्धमर्थं दर्शयति --
-**ततश्चेति।** तत्र चानुपपत्तिरुक्तेति शेषः। संबन्धिनोः
-सदसतोरेवासंयोगेऽपि समवायः सदसतोः संभवेदिति तस्य
-नित्यत्वादन्यतरसंबन्धाभावेऽपि स्थितेरावश्यकत्वादिति शङ्कते --
-**नन्विति।** सदसतोर्मिथः संबन्धस्यादृष्टत्वान्नेति निराचष्टे -- **न
-वन्ध्येति।**
-घटादिप्रागभावस्यात्यन्ताभावत्वाभावाद्वन्ध्यापुत्रादिविलक्षणतया
-स्वकारणसंबन्धः सिध्यतीत्याशङ्क्याह -- **घटादेरिति।**
-उभयत्राभावस्वभावाविशेषेऽपि कस्यचित्कारणसंबन्धो नेतरस्येति विशेषे
-हेत्वभावान्न प्रागभावस्य कारणसंबन्धः संभवतीत्यर्थः। घटादिप्रागभावस्य
-सप्रतियोगिकत्वं वन्ध्यापुत्रादेर्नैवमिति विशेषमाशङ्क्य दूषयति --
-**एकस्येति।** प्रागभावस्यैवप्रध्वंसाभावादेरपि सप्रतियोगिकत्वाविशेषे
-स्वकारणेन संबन्धाविशेषः स्यादित्यर्थः।
-प्रागभावप्रध्वंसाभावयोर्विशेषाभावे फलितमाह -- **असति चेति।** कपालशब्दो
-घटकारणीभूतमृदवयवविषयः; सर्वो व्यवहारो घटाश्रितो जन्मनाशादिव्यवहारः।
-प्रध्वंसाभावस्तु घटस्यैवाभावत्वे सत्यपि न घटत्वमापद्यते नापि कारणेन
-संबध्यते न चोत्पत्त्यादिव्यवहारयोग्यो भवतीत्येतदयुक्तं प्रागभावेनास्य
-विशेषाभावादित्याह -- **नत्विति।** असमञ्जसमित्यनेनेतिशब्दः संबध्यते।
-असमञ्जसान्तरमाह -- **प्रध्वंसादीति।**
-अन्योन्याभावात्यन्ताभावावादिपदार्थौ। क्वचिदिति देशकालयोर्ग्रहणं;
-व्यवहारो जन्मादिरेव;
-प्रागभावो,नोत्पत्त्यादिव्यवहारयोग्योऽभावत्वात्प्रध्वंसादिवदित्यर्थः।
-प्रागभावस्य घटाभावानभ्युपगमादनुमानं सिद्धसाधनमिति शङ्कते -- **नन्विति।**
-अभावस्य भावापत्त्यनभ्युपगमे भावस्यैव भावापत्तिरित्यनिष्टं स्यादिति
-दूषयति -- **भावस्यैवेति।** तस्य तदापत्तेरयोग्यत्वे दृष्टान्तमाह --
-**यथेति।** अभावस्य भावापत्तिरनिष्टेति दार्ष्टान्तिकं स्पष्टयति --
-**एतदपीति।** आरम्भवादोक्तं दोषं परिणामवादेऽपि संचारयति --
-**साङ्ख्यस्येति।** धर्मः परिणामः। असतोऽपूर्वपरिणामस्योत्पत्तेः सतश्च
-पूर्वपरिणामस्य नाशादसदसदेव सच्च सदेवेति व्यवस्थात्रापि दुर्घटेत्यर्थः।
-ननु कार्यं कारणात्मना प्रागपि सदेवाव्यक्तं कारकव्यापाराद्व्यज्यते तेन
-व्यक्त्यव्यक्त्योर्जन्मनाशव्यवहारान्मतान्तराद्विशेषसिद्धिस्तत्राह --
-**अभिव्यक्तीति।** कारकव्यापारात्प्रागनभिव्यक्तिवदभिव्यक्तेः
-सत्त्वमसत्त्वं वा सत्त्वे कारकव्यापारवैयर्थ्यात्तद्विषयप्रमाणविरोधो
-द्वितीये पक्षान्तरवदत्यन्तासतस्तन्निर्वर्त्यत्वायोगे स एव दोषः
-कारकव्यापारादूर्ध्वं व्यक्तिवदव्यक्तेरपि सत्त्वे स एव दोषोऽसत्त्वेपि
-सतोऽसत्त्वानङ्गीकारान्मानमेयव्यवहारे न क्वापि विश्वासः
-सत्सदेवासदसदेवेत्यनिर्धारणादित्यर्थः। साङ्ख्यपक्षप्रतिक्षेपन्यायेन
-पक्षान्तरमपि प्रतिक्षिप्तमित्याह -- **एतेनेति।** कारणस्यैव
-कार्यरूपापत्तिरुत्पत्तिस्तस्यैव तद्रूपत्यागेन स्वरूपापत्तिर्नाश
-इत्येतदपि न पूर्वरूपे स्थिते नष्टे च परस्य पररूपापत्तेरनुपपत्तेः; न च
-प्राप्तं रूपं स्थितेन नष्टेन वा त्यक्तुं शक्यमित्यर्थः। आरम्भवादे
-परिणामवादेषु चोत्पत्त्यादिव्यवहारानुपपत्तौ परिशेषायातं दर्शयति --
-**पारिशैष्यादिति।** एकस्यानेकविधविकल्पानुपपत्तिमाशङ्क्याह --
-**अविद्ययेति।** अस्यापि मतस्य भगवन्मतानुरोधित्वाभावादविशिष्टा
-त्याज्यतेत्याशङ्क्याह -- **इतीदमिति।** उक्तमेव भगवन्मतं विशदयति --
-**सत्प्रत्ययस्येति।** सदेकमेव वस्तु स्यादिति शेषः। इतरेषां
-विकारप्रत्ययानां रजतादिधीवदर्थव्यभिचारादविद्यया तदेव सद्वस्त्वनेकधा
-विकल्प्यत इत्याह -- **व्यभिचाराच्चेति।** इति मतं श्लोके दर्शितमिति
-संबन्धः। आत्मनश्चेदविक्रियत्वं भगवतेष्टं तर्हि सर्वकर्मपरित्यागोपपत्तेः
-सहजस्यापि कर्मणस्त्यागसिद्धिरिति शङ्कते -- **कथमिति।** किं
-कार्यकारणात्मनां गुणानामकल्पितानां कल्पितानां वा कर्म धर्मत्वेनेष्टं
-द्विधापि निःशेषकर्मत्यागो विदुषोऽविदुषो वा नाद्य इत्याह --
-**यदीत्यादिना।** अविद्यारोपितमेव गुणशब्दितकार्यकारणारोपद्वारा कर्मेति
-शेषः। द्वितीयं प्रत्याह -- **विद्वांस्त्विति।** आरोपशेषवशाद्विदुषोऽपि
-नाशेषकर्मत्यागसिद्धिरित्याशङ्क्याह -- **अविद्येति।** तामेवानुपपत्तिं
-दृष्टान्तेन स्पष्टयति -- **नहीति।** विदुषोऽशेषकर्मत्यागे पाञ्चमिकमपि
-वचोऽनुकूलमित्याह -- **एवंचेति।** अविदुषः सर्वकर्मत्यागायोगे च
-प्रकृताध्यायस्थमेव वाक्यमनुगुणमित्याह -- **स्वे स्व इति।** वाक्यान्तरमपि
-तत्रैवार्थे युक्तार्थमित्याह -- **स्वकर्मणेति।**
+॥18.48॥ इतश्च विहितं कर्म दोषवदपि कर्तव्यं प्रकारान्तरासंभवादित्युक्तानुवादपूर्वकं कथयति -- **स्वभावेत्यादिना।** नहि कृमिर्विषजो विषनिमित्तं मरणं प्रतिपद्यते तथाऽयमधिकृतः पुरुषो दोषवदपि विहितं कर्म कुर्वन्पापं नाप्नोतीत्युक्तमित्यर्थः। तर्हि दोषरहितमेव भिक्षाटनादि सर्वैरनुष्ठीयतामतो न पापप्राप्त्याशङ्केत्याशङ्क्याह -- **परेति।** उक्तमित्यनुवर्तते। तर्हि पापप्राप्तिशङ्कां परिहर्तुमकर्मनिष्ठत्वमेव सर्वेषां स्यादित्याशङ्क्य ज्ञानाभावान्नैवमित्याह -- **अनात्मज्ञ इति।** पूर्ववदत्रापि संबन्धः। प्रकारान्तरासंभवकृतं फलमाह -- **अत इति।** सह जायत इति सहजं स्वभावनियतं नित्यं कर्म तद्विहितत्वान्निर्दोषमपि हिंसात्मकतया सदोषमित्यत्र हेतुमाह -- **त्रिगुणेति।** सत्त्वादिगुणत्रयारब्धतया हिंसादिदोषवदपि कर्म विहितमत्याज्यमित्यर्थः। कर्मणां दोषवत्त्वं प्रपञ्चयति -- **सर्वेति।** आरम्भशब्दस्य कर्मव्युत्पत्त्या स्वपरसर्वकर्मार्थत्वे कर्मणां प्रकृतत्वं हेतुमाह -- **प्रकरणादिति।** दोषेणेत्यादि व्याचष्टे -- **ये केचिदिति।** ते सर्वे दोषेणावृता इति संबन्धः। सर्वकर्मणां दोषावृतत्वे हिशब्दोपात्तं यस्मादित्युक्तं हेतुमेवाभिनयति -- **त्रिगुणात्मकत्वमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिऱवि ऎडुक्कुम्बोदु इयऱ्कैयागवे उण्डावदु कर्मा। अदु यादु? हे कौन्देय! अदु मुक्कुणङ्गळाल् आऩदाल् तोषमुडैयदाय् इरुन्दालुम् अदै विडक्कूडादु
+
+ऎवै आरम्बिक्किऩ्ऱऩवो अवै आरम्बङ्गळ् ऎऩप्पडु किऱदु। अदु ऎदु ऎऩिल् इन्दप् पिरगरणप्पडि ऎल्लाक् कर्मङ्गळुम् आगुम्। अवैगळ् ऎवै ऎऩिल् तऩ्ऩुडैय तर्मङ्गळ्, पिऱरुडैय तर्मङ्गळ् इवै ऎल्लाम् मुक्कुणङ्गळिऩ् वडिवमाय् इरुप्पदाल् तोषमुडैयदाय् इरुक्किऩ्ऱऩ। ऎव्वाऱु इयऱ्कै यागवे अक्ऩियै पुगैयाऩदु मऱैप्पदु पोल् आगुम्।
+
+</details>
+
+</details>
+
+सहजस्य कर्मणः स्वधर्माख्यस्य परित्यागेन पर-धर्मानुष्ठाने ऽपि दोषात् नैव मुच्यते भयावहश् च पर-धर्मः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+One does not get freed from evil by giving up the duty to which one is born-called one's own duty-, even though (he may be) fulfilling somody else's duty. Another's duty, too, is fraught with fear.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्वभावनियतस्य कर्मणो दोषवत्त्वात्तत्त्यागद्वारा परधर्ममातिष्ठमानस्यापि नैव दोषाद्विमोकः संभवति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इयऱ्कैयाऩ तऩ्ऩुडैय तर्मत्तै विट्टु मऱ्ऱवर्गळुडैय तर्मत्तै अऩुष्ट्टाऩम् सॆय्दालुम् तोषमाऩदु विल कादु। परदर्ममाऩदु पयत्तै अळिक्क वल्लदु। अक्ञाऩियिऩाल् मिच्चमिल्लामल् कर्मम् मुऴुवदैयुम् विडमुडियादु, आगैयाल् इयऱ्कैयाऩ तऩ्ऩुडैय कर्मत्तै विट्टुविडक्कूडादु।
+
+</details>
+
+</details>
+
+  
+न च शक्यते अशेषतः त्यक्तुम् अज्ञेन कर्म यतः; तस्मात् न त्यजेत् इत्य् अर्थः॥   
+किम् अशेषतः त्यक्तुम् अशक्यं कर्म इति न त्यजेत् किं वा सहजस्य कर्मणः त्यागे दोषो भवतीति किं च अतः यदि तावत् अशेषतः त्यक्तुम् अशक्यम् इति न त्याज्यं सहजं कर्म; एवं तर्हि अशेषतः त्यागे गुण एव स्याद् इति सिद्धं भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The meaning is: Since action cannot be totally given up by an unelightened person, therefore he should not relinish it.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि सभी आरम्भजो आरम्भ किये जाते हैं उनका नाम आरम्भ है; अतः यहाँ प्रकरणके अनुसार सर्वारम्भका तात्पर्य समस्त कर्म है। सा स्वधर्म या परधर्मरूप जो कुछ भी कर्म है; वे सभी तीनों गुणोंके कार्य हैं। अतः त्रिगुणात्मक होनेके कारण; साथ जन्मे हुए धुएँसे अग्निकी भाँति दोषसे आवृत हैं। अभिप्राय यह है कि स्वधर्म नामक सहजकर्मका परित्याग करनेसे और परधर्मका ग्रहण करनेसे भी; दोषसे छुटकारा नहीं हो सकता और परधर्म भयावह भी है तथा अज्ञानीद्वारा सम्पूर्ण कर्मोंका पूर्णतया त्याग होना सम्भव भी नहीं है सुतरां सहजकर्मको नहीं छोड़ना चाहिये। ( यहाँ यह विचार करना चाहिये कि ) क्या कर्मोंका अशेषतः त्याग होना असम्भव है; इसलिये उनका त्याग नहीं करना चाहिये; अथवा सहज कर्मका त्याग करनेमें दोष है इसलिये पू॰ -- इसमें क्या सिद्ध होगा उ॰ -- यदि यह बात हो कि अशेषतः त्याग होना अशक्य है; इसलिये सहजकर्मोंका त्याग नहीं करना चाहिये; तब तो यही सिद्ध होगा कि कर्मोंका अशेषतः त्याग करनेमें गुण ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न च परधर्मोऽनुष्ठातुं शक्यते भयावहत्वान्नच तर्हि कर्मणोऽशेषतोऽननुष्ठानमेवाज्ञस्याशेषकर्मत्यागायोगादतः सहजं कर्म सदोषमपि न त्याज्यमिति वाक्यार्थमाह -- **सहजस्येति।** सहजं कर्म सदोषमपि न त्यजेदित्यत्र विचारमवतारयति -- **किमिति।** नहि कश्चिदिति न्यायादिति शेषः। दोषो विहितनित्यत्यागे प्रत्यवायः। संदिग्धस्य प्रयोजनस्य विचार्यत्वादुक्ते संदेहे प्रयोजनं पृच्छति -- **किञ्चात इति।** तत्राद्यमनूद्य फलं दर्शयति -- **यदीति।** अशक्यार्थानुष्ठानस्य गुणत्वेन प्रसिद्धत्वात्प्रसिद्धं हि महोदधिमगस्त्यस्य चुलुकीकृत्य पिबतो गुणवत्त्वं तदाह -- **एवं तर्हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मम् मुऴुवदैयुम् विडमुडियाददिऩाल् कर्मत्तै विडादे ऎऩ्ऱु कूऱप्पट्टदा? अल्लदु इयऱ्कैयाऩ तऩ्ऩुडैय तर्मत्तै विडुवदाल् तोषम् उण्डागुम् ऎऩ्बदाला?
+
+अदऩाल् ऎऩ्ऩ उण्डागुम्?
+
+कर्मम् मुऴुवदुम् विडुदल् मुडियाददाल् तऩ्ऩुडैय इयऱ् कैयाऩ कर्मत्तै विड वेण्डियदिल्लै ऎऩ्ऱु आवदाल् कर् मम् मुऴुवदैयुम् विडुवदिल् नऩ्मैये एऱ्पडुगिऱदु ऎऩ्ऱु आगिऱदु।
+
+</details>
+
+</details>
+
+  
+सत्यम् एवम् अशेषतः त्याग एव न उपपद्यते  
+इति चेत्; किं नित्य-प्रचलितात्मकः पुरुषः; यथा साङ्ख्यानां गुणाः किं वा क्रियैव कारकम्; यथा बौद्धानां स्कन्धाः क्षण-प्रध्वंसिनः उभयथापि कर्मणः अशेषतः त्यागः न संभवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Opponent: Well, is it that one should not abandon action because it cannot be given up completely, or is it because evil \[Evil resulting from discarding daily obligatory duties.\] follows from the giving up of the duty to which one is born; Counter-objection: What follows from this; Opponent: If it be that the duty to which one is born should not be renounced because it is impossible to relinish it totally, then the conclusion that can be arrived at is that complete renunciation (of duty) is surely meritorious! Counter-objection: Truly so. But, may it not be that total relinishment is itself an impossibility; Is a person ever-changeful like the gunas of the Sankhyas, or is it that action itself is the agent, as it is in the case of the momentary five \[Rupa (from), vedana (feeling), vijnana (momentary consciousness), sanjna (notion), samskara (mental impressions)-these have only momentary existence. In their case there can be no distinction between action and agent, simply due to the fact of their being momentary.\] forms of mundane consciousness propounded by the Buddhists; In either case there can be no complete renunciation of action.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- यह ठीक है; परंतु यदि कर्मोंका पूर्णतया त्याग हो ही नहीं सकता ( तो फिर गुणदोषकी बात ही क्या है ) उ॰ -- तो क्या साङ्ख्यवादियोंके गुणोंकी भाँति आत्मा सदा चलनस्वभाववाला है अथवा बौद्धमतावलम्बियोंके प्रतिक्षणमें नष्ट होनेवाले ( रूप; वेदना; विज्ञान; संज्ञा और संस्काररूप ) पञ्च स्कन्धोंकी भाँति क्रिया ही कारक है इन दोनों ही प्रकारोंसे कर्मोंका अशेषतः त्याग नहीं हो सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अशेषकर्मत्यागस्य गुणवत्त्वेऽपि प्रागुक्तन्यायेन तदयोगात्तस्याशक्यानुष्ठानतेति शङ्कते -- **सत्यमिति।** चोद्यमेव विवृण्वन्नाद्यं,विभजते -- **किमिति।** सत्त्वादिगुणवदात्मनो नित्यप्रचलितत्वेनाशेषतस्तेन न कर्म त्यक्तुं शक्यं नापि रूपविज्ञानवेदनासंज्ञासंस्कारसंज्ञानां क्षणध्वंसिनां स्कन्धानामिव क्रियाकारकभेदाभावात्कारकस्यैवात्मनः क्रियात्वमित्युक्ते कर्माशेषतस्त्यक्तुं शक्यमुभयत्रापि स्वभावभङ्गादित्याह -- **उभयथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उण्मैदाऩ्। कर्मम् मुऴुवदैयुम् विडुवदु इयलादु ऎऩिल्।
+
+साङ्गियवादिगळिऩुडैय कुणङ्गळैप् पोल् आत्मावाऩदु ऎप्पॊऴुदुम् सलऩ स्वबावमुडैयदाय् इरुक्किऱदा? अल्लदु पौत्त मदत्तैप् पिऩ्बऱ्ऱुवर्गळुक्कु ऒव्वॊरु क्षणमुम् अऴिक्किऩ्ऱ रूबम्, वेदऩै, विक्ञाऩम्, सम्ग्ञा मऱ्ऱुम् संस्कारम् आगिय ऐन्दु स्कन्दङ्गळैप् पोल सॆय्गै यैये सॆय्युम् पॊरुळाग आत्मा इरुक्किऱदा? इव्विरुव कैयागवुम् कर्मत्तै मुऴुवदुमाग विडमुडियादु।
+
+</details>
+
+</details>
+
+  
+अथ तृतीयो ऽपि पक्षः -- यदा करोति तदा सक्रियं वस्तु।   
+यदा न करोति; तदा निष्क्रियं तद् एव।   
+तत्र एवं सति शक्यं कर्म अशेषतः त्यक्तुम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Then there is also a third standpoint (as held by the Vaisesikas): When a thing acts it is active, and inactive when that very thing does not act. If this be the case here, it is possible to entirely give up actions.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हाँ; तीसरा एक पक्ष और भी है कि जब आत्मा कर्म करता है तब तो वह सक्रिय होता है और जब कर्म नहीं करता; तब वही निष्क्रिय होता है; ऐसा मान लेनेसे कर्मोंका अशेषतः त्याग भी हो सकता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पक्षद्वयानुरोधेनाशेषकर्मत्यागायोगे वैशेषिकश्चोदयति -- **अथेति।** कदाचिदात्मा सक्रियो निष्क्रियश्च कदाचिदिति स्थिते फलितमाह -- **तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मूऩ्ऱावदु पक्षत्तिल् अन्द पॊरुळ्(आत्मा) ऎप्पॊऴुदु सॆयल्बडुगिऱदो अप्पॊऴुदु सॆयल् उडैयदागिऱदु। सॆयल् अऱ्ऱबॊऴुदु सॆयल् अऱ्ऱदागिऱदु। इव्वाऱु इरुक्कुम्बॊऴुदु कर्मङ्गळ् मुऴुवदैयुम् विडमुडियुम्।
+
+</details>
+
+</details>
+
+  
+अयं तु अस्मिन् तृतीये पक्षे विशेषः -- न नित्य-प्रचलितं वस्तु; नापि क्रियैव कारकम्।   
+किं तर्हि व्यवस्थिते द्रव्ये अविद्यमाना क्रिया उत्पद्यते; विद्यमाना च विनश्यति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But the speciality of the third point of view is that a thing is not ever-changing, nor is action itself the agent. What then; A nonexistent action originates in an existing thing, and an existing action gets destroyed.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस तीसरे पक्षमें यह विशेषता है; कि न तो आत्मा नित्य चलनस्वभाववाला माना गया है; और न क्रियाको ही कारक माना गया है; तो फिर क्या है; कि अपने स्वरूपमें स्थित द्रव्यमें ही अविद्यमान क्रिया उत्पन्न हो जाती है और विद्यमान क्रियाका नाश हो जाता है शुद्ध द्रव्य; क्रियाकी शक्तिसे युक्त होकर स्थित रहता है और वही कारक है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तमेव पक्षं पूर्वोक्तपक्षद्वयाद्विशेषदर्शनेन विशदयति -- **अयं त्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द मूऩ्ऱावदु पक्षत्तिल् वित्तियासम् ऎऩ्ऩवॆऩिल् इदिल् आत्मवस्तु ऎप्पॊऴुदुम् सलिक्किऱदिल्लै। लुम् सॆय्गैये सॆय्युम् पॊरुळागवुम् इल्लै। पिऩ् ऎव्वाऱु इरुक्किऱदु ऎऩिल् तऩ् स्वरूबत्तिलेये निलैत्तिरुक्कुम् पॊरुळिल् इल्लाद सॆयल् उण्डागि, उण्डावदाल् अदु नासमा किऱदु। सुत्तत् तिरवियम् (सुत्तप् पॊरुळाऩदु) सॆय्गैक्कुक् कारणमाऩ सक्ति उडैयदाय् इरुक्किऱदु ऎऩ्ऱुम् अदुवे सॆय्युम् पॊरुळॆऩ्ऱुम् काणादर्गळ् कूऱुवर्।
+
+</details>
+
+</details>
+
+  
+शुद्धं तत् द्रव्यं शक्तिमत् अवतिष्ठते।   
+इति एवम् आहुः काणादाः।   
+तद् एव च कारकम् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The thing-in-itself continues to exist along with its power (to act), and that itself is the agent. This is what the followers of Kanada say. \[Their view is that agentship consists in 'possessing the power to act', not in being the substratum of action.\] What is wrong with this point of view.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आगमापायित्वे क्रियायास्तद्वतो द्रव्यस्य कथं स्थायितेत्याशङ्क्याह -- **शुद्धमिति।** क्रियाशक्तिमत्त्वेऽपि क्रियावत्त्वाभावे कथं कारकत्वं क्रियां कुर्वत् कारणं कारकमित्यभ्युपगमादित्याशङ्क्याह -- **तदेवेति।**
+
+</details>
+
+</details>
+
+  
+अस्मिन् पक्षे को दोषः इति।   
+अयम् एव तु दोषः -- यतस् तु अभागवतं मतम् इदम्।   
+कथं ज्ञायते यतः आह भगवान् नासतो विद्यते भावः (गीता 2।16) इत्यादि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vedantin: The defect indeed lies in this that, this veiw is not in accord with the Lord's view. Objection: How is this known; Vedantin: Since the Lord as said, 'Of the unreal there is no being…,' etc. (2.16).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार वैशेषिकमतावलम्बी कहते हैं। पू॰ -- इस पक्षमें क्या दोष है उ॰ -- इसमें प्रधान दोष तो यही है कि यह मत भगवान्को मान्य नहीं है। पू॰ -- यह कैसे जाना जाता है। उ॰ -- इसीलिये कि भगवान् तो असत् वस्तुका कभी भाव नहीं होता इत्यादि वचन कहते हैं और वैशेषिकमतवादी असत्का भाव और सत्का अभाव मानते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+क्रियाशक्तिमदेव कारकं न क्रियाधिकरणं परस्पराश्रयादित्यर्थः। वैशेषिकपक्षे दोषाभावादस्ति सर्वैः स्वीकार्यतेत्युपसंहरति -- **इत्यस्मिन्निति।** भगवन्मतानुसारित्वाभावादस्य पक्षस्य त्याज्यतेति दूषयति -- **अयमेवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इक्कोट्पाट्टिल् (इन्दबक्षत्तिल्) ऎऩ्ऩदोषम्? ऎऩ्ऱु
+
+पगवाऩुडैय कॊळ्गैक्कु माऱाय् इरुप्पदाल् इदुवे इन्द मदत्तिऱ्कु तोषमागुम्।
+
+अदै ऎव्वाऱु अऱिवदु?
+
+ऎदऩाल् पगवाऩ् नासदो वित्यदे पाव: = असत्तिलिरुन्दु पावम् उण्डागादु, इवै मुदलियवैगळाल् कूऱियुळ्ळारो अदऩाल्। असत्तिलिरुन्दु पावमुम्, सत्तिलिरुन्दु अबावमुम् तोऩ्ऱुम् ऎऩ्बदु कणादर्गळुडैय कॊळ्गै। आगैयाल् इदु अबागवदम्। (पगवाऩदु उबदेसत्तिऱ्कु माऱाऩदु)
+
+</details>
+
+</details>
+
+  
+काणादानां हि असतः भावः; सतश् च अभावः; इति इदं मतम् अभागवतम्।   
+अभागवतम् अपि न्यायवच्चेत् को दोषः  
+इति चेत्; उच्यते -- दोषवत् तु इदम्; सर्व-प्रमाण-विरोधात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The view of the followers of Kanada is, indeed, this that the non-existent becomes existent, and the existent becomes nonexistent. Objection: What defect can there be if it be that this view, even though not the view of the Lord, yet conforms to reason; Vedantin: The answer is: This is surely faulty since it contradicts all valid evidence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- भगवान्का मत न होनेपर भी यदि न्याययुक्त हो तो इसमें क्या दोष है उ॰ -- बतलाते हैं ( सुनो ) सब प्रमाणोंसे इस मतका विरोध होनेके कारण भी यह मत दोषयुक्त है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवन्मताननुसारित्वमस्याप्रामाणिकमिति शङ्कते -- **कथमिति।** भगवद्वचनमुदाहरन् परपक्षस्य तदनुगुणत्वाभावमाह -- **यत इति।** परेषामपि मतमेतदनुगुणमेव किं न स्यादित्याशङ्क्याह -- **काणादानां हीति।** भगवन्मतानुगुणत्वाभावेऽपि न्यायानुगुणत्वेन दोषरहितं काणादानां मतमुपादेयमेव तर्हि काणादमतविरोधादुपेक्ष्यते भगवन्मतमिति शङ्कते -- **अभागवतत्वेऽपीति।** न्यायवत्त्वमसिद्धमिति दूषयति -- **उच्यत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पगवाऩुडैय कॊळ्गैक्कु माऱाय् इरुन्दालुम् युक्तिक्कुप् पॊरुत्तमाय् इरुप्पदाल् ऎऩ्ऩ तोषम्? ऎऩिल्
+
+कूऱुगिऱेऩ्। इदु सुरुदिप् पिरमाणत्तिऱ्कु विरोदमाय् इरुप् पदाल् तोषमुडैयदु।
+
+</details>
+
+</details>
+
+  
+कथम् यदि तावत् द्व्यणुकादि द्रव्यं प्राक् उत्पत्तेः  
+अत्यन्तम् एव असत्; उत्पन्नं च स्थितं कञ्चित् कालं पुनः अत्यन्तम् एव असत्त्वम् आपद्यते; तथा च सति असद् एव सत् जायते; सद् एव असत्त्वम्; आपद्यते; अभावः भावो भवति; भावश् च अभावो भवति  
+तत्र अभावः जायमानः प्राक् उत्पत्तेः शश-विषाण-कल्पः समवाय्य-समवायिनिमित्ताख्यं कारणम् अपेक्ष्य जायते इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: How; Vedantin: As to this, if things like a dvyanuka (dyad of two anus, atoms) be absolutely nonexistent before origination, and after origination continue for a little while, and again become absolutely non-existent, then, in that acase, the existent which was verily nonexistent comes into being, \[Here Ast. adds, 'sadeva asattvam apadyate, that which is verily existent becomes nonexistent'.-Tr.\] a non-entity becomes an entity, and an entity becomes a non-entity!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- किस प्रकार उ॰ -- यदि यह माना जाय कि द्व्यणुक आदि द्रव्य उत्पत्तिसे पहले अत्यन्त असत् हुए ही उत्पन्न हो जाते हैं और किञ्चित् काल स्थित रहकर फिर अत्यन्त ही असत् भावको प्राप्त हो जाते हैं; तब तो यही मानना हुआ कि असत् ही सत् हो जाता है अर्थात् अभाव भाव हो जाता है और भाव अभाव हो जाता है। अर्थात् ( यह मानना हुआ कि ) उत्पन्न होनेवाला अभाव; उत्पत्तिसे पहले शश -- श्रृङ्गकी भाँति सर्वथा असत् होता हुआ ही; समवायि; असमवायि और निमित्त नामक तीन कारणोंकी सहायतासे उत्पन्न होता है। परंतु अभाव इस प्रकार उत्पन्न होता है अथवा कारणकी अपेक्षा रखता है -- यह कहना नहीं बनता क्योंकि खरगोशके सींग आदि असत् वस्तुओंमें ऐसा नहीं देखा जाता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्वप्रमाणानुसारिणो मतस्य न तद्विरोधितेत्याक्षिपति -- **कथमिति।** वैशेषिकमतस्य सर्वप्रमाणविरोधं प्रकटयन्नादौ तन्मतमनुवदति -- **यदीति।** असतो जन्म सतश्च नाश इति स्थिते फलितमाह -- **तथाचेति।** उक्तमेव वाक्यं व्याकरोति -- **अभाव इति।** सदेवासत्त्वमापद्यत इत्युक्तं व्याचष्टे -- **भावश्चेति।** इति मतमिति शेषः। तत्रैवाभ्युपगमान्तरमाह -- **तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु?
+
+अणुक्कळ् मुदलिय तिरवियम् (पॊरुळ्) उत्पत्तिक्कु मुऩ्बे मुऱ्ऱिलुम् असत्ताय् इरुन्दाल् सिऱिदुगालम् इरुन्दु पिऩ् मुऱ्ऱिलुम् असत्तागवे आगिऱदु। अव्वाऱु इरुक्कुम्बॊऴुदु असत्ते सत्तागिऱदु। अबावमाऩदु पावमागिऱदु। पावमाऩदु अबावमागिऱदु ऎऩ्ऱाल्
+
+अङ्गु उत्पत्तियाऩ अबावम्, उत्पत्ति आवदऱ्कु मुऩ् मुयल्गॊम्बु पोल् मुऱ्ऱिलुम् असत्ताय् इरुन्ददु। समवायि, असमवायि, निमित्तम् ऎऩप्पडुम् मूऩ्ऱु कारणङ्गळै अबेक्षित्तु उत्पत्ति आगिऱदु ऎऩ्ऱु
+
+</details>
+
+</details>
+
+  
+न च एवम्; अभावः उत्पद्यते; कारणं च अपेक्षते  
+इति शक्यं वक्तुम्; असतां शश-विषाणादीनाम् अदर्शनात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+If this be the view, then the non-enity that is to take birth is comparable to the horns of a hare before it is born, and it comes into being with the help of what are called material (inherent), non-mateial (non-inherent) and efficient causes. But it cannot be said that nonexistence has origination in this way, or that it depends on some cause, since this is not seen in the case of nonexistent things like horns of a hare, etc.
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् अबावम् इव्वाऱु उण्डाऩदु अल्लदु कारणत्तै अबेक्षिक्किऱदु ऎऩ्ऱु कूऱुवदु पॊरुन्दादु। एऩ्ऎऩिल् मुयल् कॊम्बु मुदलियवैगळिल् अव्वाऱु काणप् पडविल्लै।
+
+</details>
+
+</details>
+
+  
+भावात्मकाश् चेत् घटादयः उत्पद्यमानाः; किञ्चित् अभिव्यक्ति-मात्रे कारणम् अपेक्ष्य उत्पद्यन्ते इति शक्यं प्रतिपत्तुम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+If such things as pot etc. which are being produced be of the nature of (potentially) existing things, then it can be accepted that they originate by depending on some cause which merely manifests them.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हाँ; यदि यह माना जाय कि उत्पन्न होनेवाले घटादि भावरूप हैं और वे अभिव्यक्तिके किसी कारणकी सहायतासे उत्पन्न होते हैं; तो यह माना जा सकता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रकृतं मतं सप्तम्यर्थः। इत्यभ्युपगम्यत इति शेषः। परकीयमभ्युपगमं दूषयति -- **नचेति।** एवमिति परपरिभाषानुसारेणेत्यर्थः। अदर्शनादुत्पत्तेरपेक्षायाश्चेति शेषः। कथं तर्हि त्वन्मतेऽपि घटादीनां कारणापेक्षाणामुत्पत्तिर्न हि भावानां कारणापेक्षोत्पत्तिर्वा युक्तेति तत्राह -- **भावेति।** घटादीनामस्मत्पक्षे प्रागपि कारणात्मना सतामेवाव्यक्तनामरूपाणामभिव्यक्तिसामग्रीमपेक्ष्य पृथगभिव्यक्तिसंभवान्न किंचिदनवद्यमित्यर्थः। असत्कार्यवादे दोषान्तरमाह -- **किञ्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उत्पत्तियै उडैय कडम् मुदलियवैगळ् पावरूबम् ऎऩ्ऱु ऎडुत्तुक्कॊण्डाल् वॆळिप्पडुदल् एदावदु कारणत्तै अबेक्षित्तु उत्पत्ति आगिऱदु ऎऩ्ऱु अऱिन्दुगॊळ्ळ मुडियुम्।
+
+</details>
+
+</details>
+
+  
+किं च; असतश् च सतश् च सद्-भावे असद्-भावे  
+न क्वचित् प्रमाण-प्रमेय-व्यवहारेषु विश्वासः कस्यचित् स्यात्; सत् सद् एव असत् असद् एव इति निश्चयानुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+\[According to Vedanta, before origination a thing, e.g. a pot, remains latent in its material cause, clay for instance, with its name and form unexpressed, and it depends on other causes for the manifestation of name and form.\] Moreover, if the nonexistent becomes existent, and the existent becomes non-existent, then nobody will have any faith while dealing with any of the means of valid knowledge objects of such knowledge, because the conviction will be lacking that the existent is existent and the nonexistent is nonexistent!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा असत्का सत् और सत्का असत् होना मान लेनेपर तो किसीका प्रमाणप्रमेयव्यवहारमें कहीं विश्वास ही नहीं रहेगा क्योंकि ऐसा मान लेनेसे फिर यह निश्चय नहीं होगा कि सत् सत् ही है और असत् असत् ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परमते मानमेयव्यवहारे क्वचिदपि विश्वासो न कस्यचिदित्यत्र हेतुमाह -- **सत्सदेवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् असत्तिलिरुन्दु सत्पावमुम्, सत्तिलिरुन्दु असत् पावमुम् पिरमाण पिरमेय वियवहारत्तिल् ऒरुवरुक्कुम् नम्बिक्कै उण्डागादु। इव्वाऱु पुरिन्दु कॊण्डाल् असत् असत्ते। सत् सत्ते ऎऩ्ऱ निच्चयम् उण्डागादु।
+
+</details>
+
+</details>
+
+  
+किं च; उत्पद्यते इति द्व्यणुकादेः द्रव्यस्य स्व-कारण-सत्ता-संबन्धम् आहुः।   
+प्राक् उत्पत्तेश् च असत्; पश्चात् कारण-व्यापारम् अपेक्ष्य  
+स्व-कारणैः परमाणुभिः सत्तया च समवाय-लक्षणेन संबन्धेन संबध्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further, when they speak of origination, they (the Viasesikas) hold that such a thing as a dvyanuka (dyad) comes to have relationship with its own (material) causes (the two atoms) and existence, and that it is nonexistent before origination; but later on, depending on the operation of its own causes, it becomes connected with its own causes, viz the atoms, as also with existence, through the inherent (or inseparable) relationship called samavaya. After becoming connected, it becomes an existent thing by its inherent relationship with its causes. \[The effect (dyad) has inherent relationship with existence after its material causes (the two atoms) come into association.\] It has to be stated in this regard as to how the nonexistent can have an existent as its cuase, or have relationship with anything.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके सिवा वे उत्पन्न होता है इस वाक्यसे द्व्यणुक आदि द्रव्यका अपने कारण और सत्तासे सम्बन्ध होना बतलाते हैं अर्थात् उत्पत्तिसे पहले कार्य असत् होता है; फिर अपने कारणके व्यापारकी अपेक्षासे,( सहायतासे ) अपने कारणरूप परमाणुओंसे और सत्तासे समवायरूप सम्बन्धके द्वारा संगठित हो जाता है और संगठित होकर कारणसे मिलकर सत् हो जाता है। इसपर उनको बतलाना चाहिये कि असत्का कारण सत् कैसे हो सकता है और असत्का किसीके साथ सम्बन्ध भी कैसे हो सकता है क्योंकि वन्ध्यापुत्रकी सत्ता; उसका किसी सत् पदार्थके साथ सम्बन्ध अथवा उसका कारण; किसीके भी द्वारा प्रमाणपूर्वक सिद्ध नहीं किया जा सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नहि सत्तथैवेति निश्चितं तस्यैव पुनरसत्त्वप्राप्तेरिष्टत्वान्न चासत्तथैवेति निश्चयस्तस्यैव सत्त्वप्राप्तेरुपगमादतो यन्मानेन सदसद्वा निर्णीतं तत्तथेति विश्वासाभावान्मानवैफल्यमित्यर्थः। इतश्चासत्कार्यवादो न युक्तिमानित्याह -- **किञ्चेति।** तदेव हेत्वन्तरं स्फोरयितुं परमतमनुवदति -- **उत्पद्यत** **इतीति।** परकीयं वचनमेव व्याचष्टे -- **प्रागिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् उऱ्पत्तियागिऱदु ऎऩ्बदाल् इरु अणुक्कळ् मुदलिय तिरवियम् तऩ्ऩुडैय कारणमुम्, सत्ता सम्बन्दमुम् ऎऩ्ऱु कूऱुवार्गळ्। उत्पत्तिक्कु मुऩ् असत्ताय् इरुन्दु पिऱगु तऩ्ऩुडैय कारणरूबमाऩ परमाणुविऩालुम् सत्तैयिऩालुम् समवायरूब सम्बन्दत्तिऩाल् उण्डागिऱदु। उण्डागि कारणत्तु टऩ् सेर्न्दु सत् आगिऱदु।
+
+</details>
+
+</details>
+
+  
+संबद्धं सत् कारण-समवेतं सत् भवति।   
+तत्र वक्तव्यं कथम् असतः स्वं कारणं भवेत् संबन्धो वा केनचित् स्यात् न हि वन्ध्यापुत्रस्य स्वं कारणं संबन्धो वा केनचित् प्रमाणतः कल्पयितुं शक्यते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For nobody can establish through any valid means of knowledge that a son of a barren woman can have any existence or relationship or cause.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संबद्धं सदित्यनेन कारणसंबन्धे सति कार्यस्य सत्तासंबन्धो भवतीत्युक्तं तदेव स्फुटयति -- **कारणेति।** परमतमेवमनुभाष्य दूषयति -- **तत्रेति।** कार्यस्यासतोऽपि कारणं संभवति तस्य च कार्येण संबन्धः सिध्यतीत्याशङ्क्याह -- **नहीति।** असत्त्वादेवासतः संबन्धाभावे कारणस्य सतोऽपि न तेन संबन्धोऽनुमातुं शक्यते सदसतोः संबन्धासंभवादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु ऎव्वाऱु असत्तिऱ्कु सत्कारणमो, सम्बन्दमो अल् लदु वेऱु ऒऩ्ऱाले उण्डागुम् ऎऩ्ऱु कूऱप्पडवेण्डुम्। मलडि मगऩिडत्तिल् सत्ता सम्बन्दमो, कारणमो ऒरुवरालुम् पिरमाण मूलमाग कल्बिक्कमुडियादु।
+
+</details>
+
+</details>
+
+  
+ननु नैवं वैशेषिकैः अभावस्य संबन्धः कल्प्यते।   
+द्व्यणुकादीनां हि द्रव्याणां स्व-कारण-समवाय-लक्षणः संबन्धः सताम् एव उच्यते इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vaisesika: Is it not that relationship of a non-existent thing is not at all established by the Vaisesikas; Indeed, what is said by them is that only existent entities like dvyanuka etc. have the relationship in the form of samavaya with their own causes. Vedantin: No, for it is not admitted (by them) that anything has existence before the (samavaya) relationship (occurs).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- वैशेषिकमतवादी अभावका सम्बन्ध नहीं मानते। वे तो भावरूप द्व्यणुक आदि द्रव्योंका ही अपने कारणके साथ समवायरूप सम्बन्ध बतलाते हैं। उ॰ -- यह बात नहीं है क्योंकि ( उनके मतमें ) कार्यकारणका सम्बन्ध होनेसे पहले कार्यकी सत्ता नहीं मानी गयी।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वैसेषिग मदवादिगळाल् अबाव (इल्लाद) पॊरुळुक्कुच् चम्बन्दम् एऱ्ऱुक्कॊळ्ळप्पडविल्लै। तम्गारणत्तोडु समवायमागिय सम्बन्दाऩदु इरु अणुक्कळ् मुदलिय तिरवियप् पॊरुट्कळाऩ पाव (उळ्ळ) पॊरुळ्गट्केयल्लवा कूऱप्पडु किऩ्ऱदु ऎऩ्बदाम्।
+
+</details>
+
+</details>
+
+  
+न संबन्धात् प्राक् सत्त्वानभ्युपगमात्।   
+न हि वैशेषिकैः कुलाल-दण्ड-चक्रादि-व्यापारात् प्राक् घटादीनाम् अस्तित्वम् इष्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is surely not held by the Vaisesikas that a pot etc. have any existence before the potter, (his) stick, wheel, etc. start functioning.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अर्थात् वैशेषिकमतावलम्बी कुम्हार और दण्डचक्र आदिकी क्रिया आरम्भ होनेसे पहले घट आदिका अस्तित्व नहीं मानते और यह भी नहीं मानते कि मिट्टीको ही घटादिके आकारकी प्राप्ति हुई है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कार्यस्यात्यन्तासत्त्वानभ्युपगमात्कारणसंबन्धः स्यादिति शङ्कते -- **नन्विति।** सतामेव द्व्यणुकादीनां कारणसंबन्धं शङ्कितं दूषयति -- **न संबन्धादिति।** अनभ्युपगममेव विशदयति -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱल्ल, सम्बन्दत्तिऱ्कु मुऩ्ऩर् उळ्ळऩवागक् कॊळ्ळाददाल्, वैसेषिगर्गळाल् कुयवऩ्, तडि, सक्किरम् मुदलियवऱ्ऱिऩ् सॆय्गैक्कु मुऩ् कुडम् मुदलियऩ उळ्ळऩवाग (अस्तित्वम्) एऱ्ऱुक्कॊळ्ळप्पडविल्लै मेलुम् मण्णे कुडम् मुदलिय उरुवत्तैयडैदलैयुम् एऱ्कविल्लै। आगवे पारिसेषनियायत्ताल् इल्लाद पॊरुळुक्केदाऩ् सम्बन्दम् एऱ्पडुगिऩ्ऱदु।
+
+</details>
+
+</details>
+
+  
+न च मृद एव घटाद्याकार-प्राप्तिम् इच्छन्ति।   
+ततश् च असत एव संबन्धः पारिशेष्यात् इष्टो भवति॥   
+ननु असतो ऽपि समवाय-लक्षणः संबन्धः न विरुद्धः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Nor do they admit that clay itself takes the shape of a pot etc. As a result, it has to be admitted (by them) as the last aternative that nonexistence itself has some relationship! Vaisesika: Well, it is not contradictory even for a nonexistent thing to have the relationship in the form of inherence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये अन्तमें असत्का ही सम्बन्ध मानना सिद्ध होता है। पू॰ -- असत्का भी समवायरूप सम्बन्ध होना विरुद्ध नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सदेव कारणं कार्याकारमापद्य कार्यव्यवहारं निर्वहतीत्यभ्युपगमान्नास्ति संबन्धानुपपत्तिरित्याशङ्क्यापराद्धान्तान्मैवमित्याह -- **नचेति।** कार्यस्य कारणसंबन्धात्पूर्वं सत्त्वाभावे परिशेषसिद्धमर्थं दर्शयति -- **ततश्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱायिऩ् इल्लाद पॊरुळुक्कुम् समवायमागिय सम्बन्दम् विरोदप्पडादु।
+
+</details>
+
+</details>
+
+  
+न वन्ध्यापुत्रादीनाम् अदर्शनात्।   
+घटादेर् एव प्राग्-अभावस्य स्व-कारण-संबन्धो भवति  
+न वन्ध्यापुत्रादेः; अभावस्य तुल्यत्वे ऽपि इति विशेषः अभावस्य वक्तव्यः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vedantin: No, because this is not seen in the case of a son of a barren woman etc. If the antecedent nonexistence (prag-abhava) of the pot etc. alone comes into a relationship with its own (material) cause, but not so the nonexistence of the son of a barren woman etc. though as nonexistence both are the same, then the distinction between the (two) nonexistences has to be explained.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- यह कहना ठीक नहीं क्योंकि वन्ध्यापुत्र आदिका किसीके साथ सम्बन्ध नहीं देखा जाता। अभावकी समानता होनेपर भी यदि कहो कि घटादिके प्रागभावका ही अपने कारणके साथ सम्बन्ध होता है; वन्ध्यापुत्रादिके अभावका नहीं; तो इनके अभावोंका भेद बतलाना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र चानुपपत्तिरुक्तेति शेषः। संबन्धिनोः सदसतोरेवासंयोगेऽपि समवायः सदसतोः संभवेदिति तस्य नित्यत्वादन्यतरसंबन्धाभावेऽपि स्थितेरावश्यकत्वादिति शङ्कते -- **नन्विति।** सदसतोर्मिथः संबन्धस्यादृष्टत्वान्नेति निराचष्टे -- **न वन्ध्येति।** घटादिप्रागभावस्यात्यन्ताभावत्वाभावाद्वन्ध्यापुत्रादिविलक्षणतया स्वकारणसंबन्धः सिध्यतीत्याशङ्क्याह -- **घटादेरिति।** उभयत्राभावस्वभावाविशेषेऽपि कस्यचित्कारणसंबन्धो नेतरस्येति विशेषे हेत्वभावान्न प्रागभावस्य कारणसंबन्धः संभवतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु कूऱुवदु सरियिल्लै। एऩॆऩ्ऱाल् मलडिमगऩ् मुद लियवैगळिऩ् सम्बन्दम् वेऱु ऎवरिडमुम् काणप्पडाददाल्
+
+कुडम् मुदलियवऱ्ऱिऩदु मुऩ्ऩिऩ्मैक्कुत्ताऩ् (प्रगबा वम्) तऩ् कारणत्तोडु सम्बन्दमागिऩ्ऱदु। मलडिमगऩ् मुदलिय वऱ्ऱिऱ्कु इल्लै आगवे अबावमॆऩ्बदु सममायिरुन्दालुम् ऒरु अबावदिऩिऩ्ऱुम् मऱ्ऱोर् अबावत्तिऱ्कु वेऱ्ऱुमै कूऱ वेण्डुम्।
+
+</details>
+
+</details>
+
+  
+एकस्य अभावः; द्वयोः अभावः; सर्वस्य अभावः;  
+प्राग्-अभावः; प्रध्वंसाभावः; इतरेतराभावः;  
+अत्यन्ताभावः इति लक्षणतो न केनचित् विशेषो दर्शयितुं शक्यः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Through such descriptions ( of abhava, nonexistence) as nonexistence of one, nonexistence of two, nonexistence of all, antecedent nonexistence, nonexistence after destruction, mutual nonexistence and absolute non-existence, nobody can show any distinction (as regards nonexistence itself)!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+एकका अभाव; दोका अभाव; सबका अभाव; प्रागभाव; प्रध्वंसाभाव; अन्योन्याभाव; अत्यन्ताभाव इन लक्षणोंसे कोई भी अभावकी विशेषता नहीं दिखला सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+घटादिप्रागभावस्य सप्रतियोगिकत्वं वन्ध्यापुत्रादेर्नैवमिति विशेषमाशङ्क्य दूषयति -- **एकस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऒऩ्ऱिऩ्मै, इरण्डिऩ्मै, ऎल्लामिऩ्मै ,मुऩ्ऩिऩ्मै पिऩ्ऩिऩ्मै, ऒऩ्ऱिलॊऩ्ऱिऩ्मै,मुऱ्ऱिलुमिऩ्मै ऎऩ्ऱ लक्षणङ्गळुक्कु वेऱ्ऱुमैयैक् काट्ट ऒरुवरालुम् इयलादु।
+
+</details>
+
+</details>
+
+  
+असति च विशेषे घटस्य प्राग्-अभावः एव कुलालदिभिः घट-भावम् आपद्यते संबध्यते च भावेन कपालाख्येन; संबद्धश् च सर्व-व्यवहार-योग्यश् च भवति;  
+न तु घटस्यैव प्रध्वंसाभावः अभावत्वे सत्य् अपि;  
+इति प्रध्वंसाद्य्-अभावानां न क्वचित् व्यवहार-योग्यत्वम्; प्राग्-अभावस्यैव द्व्यणुकादि-द्रव्याख्यस्य उत्पत्त्यादि-व्यवहारार्हत्वम्; इत्य् एतत् असमञ्जसम् अभावत्वाविशेषात् अत्यन्त-प्रध्वंसाभावयोर् इव॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+There being no distinction, (therefore, to say that:) 'it is only the "antecedent nonexistence" of the pot which takes the form of the pot through the (action of) the potter and others, and comes into a relationship with the existing pot-halves which are its own (material) causes and becomes fit for all empirical processes \[Such as production, destruction, etc.\] but the "nonexistence after destruction" of that very pot does not do so, though it, too, is nonexistence. Hence, the "nonexistence after destruction", etc. \[Etc. stands for 'mutual nonexistence (anyonya-abhava)' and 'absolute nonexistence (atyanta-abhava)'.\] are not fit for any empirical processes, whereas only the "antecedent nonexistence" of things called dvyanuka etc. is fit for such empirical processes as origination etc.'-all this is incongruous, since as nonexistence it is indistinguishable, as are 'absolute nonexistence' and 'nonexistence after destruction'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर किसी प्रकारकी विशेषता न होते हुए भी यह कहना कि घटका प्रागभाव ही कुम्हार आदिके द्वारा घटभावको प्राप्त होता है तथा उसका कपालनामक अपने कारणरूप भावसे सम्बन्ध होता है और वह सब व्यवहारके योग्य भी होता है। परंतु उसी घटका जो प्रध्वंसाभाव है; वह अभावत्वमें समान होनेपर भी सम्बन्धित नहीं होता। इस तरह प्रध्वंसादि अभावोंको किसी भी अवस्थामें व्यवहारके योग्य न मानना और केवल द्व्यणुक आदि द्रव्यनामक प्रागभावको ही उत्पत्ति आदि व्यवहारके योग्य मानना; असमञ्जसरूप ही है क्योंकि अत्यन्ताभाव और प्रध्वंसाभावके समान ही प्रागभावका भी अभावत्व है; उसमें कोई विशेषता नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रागभावस्यैवप्रध्वंसाभावादेरपि सप्रतियोगिकत्वाविशेषे स्वकारणेन संबन्धाविशेषः स्यादित्यर्थः। प्रागभावप्रध्वंसाभावयोर्विशेषाभावे फलितमाह -- **असति चेति।** कपालशब्दो घटकारणीभूतमृदवयवविषयः; सर्वो व्यवहारो घटाश्रितो जन्मनाशादिव्यवहारः। प्रध्वंसाभावस्तु घटस्यैवाभावत्वे सत्यपि न घटत्वमापद्यते नापि कारणेन संबध्यते न चोत्पत्त्यादिव्यवहारयोग्यो भवतीत्येतदयुक्तं प्रागभावेनास्य विशेषाभावादित्याह -- **नत्विति।** असमञ्जसमित्यनेनेतिशब्दः संबध्यते। असमञ्जसान्तरमाह -- **प्रध्वंसादीति।** अन्योन्याभावात्यन्ताभावावादिपदार्थौ। क्वचिदिति देशकालयोर्ग्रहणं; व्यवहारो जन्मादिरेव; प्रागभावो,नोत्पत्त्यादिव्यवहारयोग्योऽभावत्वात्प्रध्वंसादिवदित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎव्विदत्तिलुम् वेऱ्ऱुमै इल्लाददाल्, कुडत्तिऩुडैय (मुऩ् अबावम्) मुऩ्ऩिऩ्मैदाऩ् कुयवऩ् मुदलिय पॊरुळ्गळाल् कुडमुण्डादलागिऩ्ऱदु। कबालमॆऩ्ऩुम् पॆयरुडैय तऩ् कारणमाऩ पावप् पॊरुळोडु सेर्न्दु (उऱ्पत्ति मुदलिय) ऎल्ला वियवगारङ्गळुक्कु योक्यदैयागिऩ्ऱदु। आऩाल् कुडत्तिऩुडैय ऎन्द प्रत्वंसाबावमो अदु अबा वत्तुवत्तिल् समाऩमायिरुन्दालुम् सम्बन्दमागादु। इदुबोल प्रत्वंसाबाव मुदलिय अबावङ्गळ् वियवगारङ्गळुक्कु ऎव्विडत्तिलुम् योक्यदैयिल्लै।इरु अणुक्कळ् मुदलाग कूऱप्पडुम् पॊरुळ्गळिऩुडैय प्रागबावमेदाऩ्, उऱ्पत्ति मुदलिय वियवगारङ्गळुक्कु उरियदु ऎऩ्बदु पॊरुन्दाददु। अबावमायिरुत्तऱ्कु वेऱ्ऱुमैयिल्लाददाल् अत्यन्दा पाव मुम् प्रत्वंसाबावमुम् पोल (प्रागबावमाऩदु प्रत्वंसा पाव मुदलियवैगळैप् पोल ताऩुम् अबावमायुळ्ळदाल् उऱ्पत्ति मुदलिय वियवगारङ्गळुक्कु उरियदागादु ऎऩ्बदे।)
+
+</details>
+
+</details>
+
+  
+ननु नैव अस्माभिः प्राग्-अभावस्य भावापत्तिः उच्यते।   
+भावस्यैव तर्हि भावापत्तिः यथा घटस्य घटापत्तिः; पटस्य वा पटापत्तिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vaisesika: Well, it is not at all said by us that the 'antecedent nonexistence' becomes existent. Vedantin: In that case, the existent itself becomes existent , as for instance, a pot's becoming a pot, or a cloth's becoming a cloth.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- हमने प्रागभावका भावरूप होना नहीं बतलाया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रागभावस्य घटाभावानभ्युपगमादनुमानं सिद्धसाधनमिति शङ्कते -- **नन्विति।** अभावस्य भावापत्त्यनभ्युपगमे भावस्यैव भावापत्तिरित्यनिष्टं स्यादिति दूषयति -- **भावस्यैवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् ऎङ्गळाल् पिरागबावत्तिऱ्कु पावम् उऱ्पत्ति आगिऱदु ऎऩ्ऱु कूऱविल्लै।
+
+अव्वाऱाऩाल् पावत्तिऱ्के पावत्तिऩ् उऱ्पत्ति। ऎव्वाऱु ऎऩिल् कडम् कडरूबमावदु पोलुम्, वस्तिरम् वस्तिररूबमावदु पोलुम्, आऩाल् अबावम् पावरूबमावदु ऎव्वाऱु पिरमाणत् तिऱ्कु विरुत्तमो अव्वाऱे इदुवुम् विरुत्तमागुम्।
+
+</details>
+
+</details>
+
+  
+एतद् अपि अभावस्य भावापत्तिवदेव प्रमाण-विरुद्धम्।   
+साङ्ख्यस्यापि यः परिणाम-पक्षः सो ऽपि अपूर्व-धर्मोत्पत्ति-विनाशाङ्गीकरणात् वैशेषिक-पक्षात् न विशिष्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This, too, like nonexistence becoming existent, goes against valid evidence. Even the theory of transformation held by the Sankhyas does not differ from the standpoint of the Vaisesikas, since they believe in the origination of some new attribute \[i.e. in the origination of a transformation that did not exist before.\] and its destruction.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- तब तो तुमने भावका ही भावरूप हो जाना कहा है; जैसे घटका घटरूप हो जाना वस्त्रका वस्त्ररूप हो जाना परंतु यह भी अभावके भावरूप होनेकी भाँति ही प्रमाणविरुद्ध है। साङ्ख्यमतावलम्बियोंका जो परिणामवाद है; उसमें अपूर्व धर्मकी उत्पत्ति और विनाश स्वीकार किया जानेके कारण; वह भी ( इस विषयमें ) वैशेषिकमतसे कुछ विशेषता नहीं रखता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्य तदापत्तेरयोग्यत्वे दृष्टान्तमाह -- **यथेति।** अभावस्य भावापत्तिरनिष्टेति दार्ष्टान्तिकं स्पष्टयति -- **एतदपीति।** आरम्भवादोक्तं दोषं परिणामवादेऽपि संचारयति -- **साङ्ख्यस्येति।** धर्मः परिणामः। असतोऽपूर्वपरिणामस्योत्पत्तेः सतश्च पूर्वपरिणामस्य नाशादसदसदेव सच्च सदेवेति व्यवस्थात्रापि दुर्घटेत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+साङ्गियर्गळुडैय मदत्तिलुम् ऎन्द परिणामवादमुळ् ळदो अदिलुम् अबूर्व तर्मत्तिऩ् उऱ्पत्तियुम् विनासमुम् अङ् गीगरिक्कप्पट्टुळ्ळदाल् वैसेषगर्गळैक् काट्टिलुम् वेऱुबड विल्लै।
+
+</details>
+
+</details>
+
+  
+अभिव्यक्ति-तिरो भावाङ्गीकरणे ऽपि अभिव्यक्ति-तिरो भावयोः विद्यमानत्वाविद्यमानत्व-निरूपणे पूर्ववद् एव प्रमाण-विरोधः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Even if manifestation and disappearance of anything be accepted, yet there will be contradiction with valid means of knowledge as before in the explanation of existence or nonexistence of manifestation and disappearance.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिव्यक्ति ( प्रकट होना ) और तिरोभाव ( छिप जाना ) स्वीकार करनेसे भी; अभिव्यक्ति और तिरोभावकी विद्यमानता और अविद्यमानताका निरूपण करनेमें; पहलेकी भाँति ही प्रमाणसे विरोध होगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु कार्यं कारणात्मना प्रागपि सदेवाव्यक्तं कारकव्यापाराद्व्यज्यते तेन व्यक्त्यव्यक्त्योर्जन्मनाशव्यवहारान्मतान्तराद्विशेषसिद्धिस्तत्राह -- **अभिव्यक्तीति।** कारकव्यापारात्प्रागनभिव्यक्तिवदभिव्यक्तेः सत्त्वमसत्त्वं वा सत्त्वे कारकव्यापारवैयर्थ्यात्तद्विषयप्रमाणविरोधो द्वितीये पक्षान्तरवदत्यन्तासतस्तन्निर्वर्त्यत्वायोगे स एव दोषः कारकव्यापारादूर्ध्वं व्यक्तिवदव्यक्तेरपि सत्त्वे स एव दोषोऽसत्त्वेपि सतोऽसत्त्वानङ्गीकारान्मानमेयव्यवहारे न क्वापि विश्वासः सत्सदेवासदसदेवेत्यनिर्धारणादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वॆळिप्पडुदल्, मऱैदल् ऎऩ्बदै अङ्गीगरित्तलिलुम् वॆळिप्पडुदल्, मऱैदल् ऎऩ्बवैक्कु इरुत्तल्, इल्लामै ऎऩ् पदै निरुबित्तलिल् मुऩ्बु पोलवे पिरमाण विरोदमेऱ्पडुम्।
+
+</details>
+
+</details>
+
+  
+एतेन कारणस्यैव संस्थानम् उत्पत्त्यादि इत्य् एतद् अपि प्रत्युक्तम्॥   
+  
+पारिशेष्यात् सत् एकम् एव वस्तु अविद्यया उत्पत्ति-विनाशादि-धर्मैः अनेकधा नटवत् विकल्प्यते इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hery is also refuted the idea that origination etc. (of an effect) are merely particular states of its cuase. As thelast alternative, it is only the one entity called Existence that is imagined variously through ignorance to be possessed of the states of origination, destruction, etc. like an actor (on a stage).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस विवेचनसे कारणका कार्यरूपमें स्थित होना ही उत्पत्ति आदि हैं ऐसा निरूपण करनेवाले मतका भी खण्डन हो जाता है। इन सब मतोंका खण्डन हो जानेपर अन्तमें यही सिद्ध होता है कि एक ही सत्य तत्त्व ( आत्मा ) अविद्याद्वारा नटकी भाँति उत्पत्ति; विनाश आदि धर्मोंसे अनेक रूपमें कल्पित होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+साङ्ख्यपक्षप्रतिक्षेपन्यायेन पक्षान्तरमपि प्रतिक्षिप्तमित्याह -- **एतेनेति।** कारणस्यैव कार्यरूपापत्तिरुत्पत्तिस्तस्यैव तद्रूपत्यागेन स्वरूपापत्तिर्नाश इत्येतदपि न पूर्वरूपे स्थिते नष्टे च परस्य पररूपापत्तेरनुपपत्तेः; न च प्राप्तं रूपं स्थितेन नष्टेन वा त्यक्तुं शक्यमित्यर्थः। आरम्भवादे परिणामवादेषु चोत्पत्त्यादिव्यवहारानुपपत्तौ परिशेषायातं दर्शयति -- **पारिशैष्यादिति।** एकस्यानेकविधविकल्पानुपपत्तिमाशङ्क्याह -- **अविद्ययेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उत्पत्ति मुदलियवैगळिऩ् इरुप्पु कारणत्तिऱ्कुत्ताऩ् ऎऩ्ऱमदमुम् इदऩाल् कण्डऩम् सॆय्यप्पडुगिऱदु।
+
+न असदो वित्यदे पाव: ऎऩ्ऱ इन्द स्लोगत्तिऩ् पारि सेष पिरमाणत्ताल् सत् ऒऩ्ऱे उण्मैयाऩ वस्तु(पॊरुळ्) अवित्यैयिऩाल् नाडगम् पोल् उत्पत्ति, विनासम् मुदलिय तर् मङ्गळ् अनेगविदमाग कल्बऩै सॆय्यप्पडुगिऱदु ऎऩ्ऱु पगवाऩाल् अरुळिच् चॆय्यप्पट्टदु। उळ्ळदु ऎऩ्ऱ अऱिवु ऒरुनाळुम् माऱादु। मऱ्ऱ ञाऩमे माऱुदलुडैयदु।
+
+</details>
+
+</details>
+
+  
+इदं भागवतं मतम् उक्तम् नासतो विद्यते भावः (गीता 3।16) इत्य् अस्मिन् श्लोके; सत्-प्रत्ययस्य अव्यभिचारात्; व्यभिचाराच् च इतरेषाम् इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This veiw of the Lord has been stated in the verse, 'Of the unreal there is no being…' (2.16). For, the idea of existence is constant, while the others are inconstant.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यही भगवान्का अभिप्राय नासतो विद्यते भावः इस श्लोकमें बतलाया गया है क्योंकि सत्प्रत्ययका व्यभिचार नहीं होता और अन्य ( असत् ) प्रत्ययोंका व्यभिचार होता है ( अतः सत् ही एकमात्र तत्त्व है )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अस्यापि मतस्य भगवन्मतानुरोधित्वाभावादविशिष्टा त्याज्यतेत्याशङ्क्याह -- **इतीदमिति।** उक्तमेव भगवन्मतं विशदयति -- **सत्प्रत्ययस्येति।** सदेकमेव वस्तु स्यादिति शेषः। इतरेषां विकारप्रत्ययानां रजतादिधीवदर्थव्यभिचारादविद्यया तदेव सद्वस्त्वनेकधा विकल्प्यत इत्याह -- **व्यभिचाराच्चेति।** इति मतं श्लोके दर्शितमिति संबन्धः।
+
+</details>
+
+</details>
+
+  
+  
+कथं तर्हि आत्मनः अविक्रियत्वे अशेषतः कर्मणः त्यागः न उपपद्यते  
+इति यदि वस्तुभूताः गुणाः; यदि वा अविद्याकल्पिताः; तद् धर्मः कर्म;  
+तदा आत्मनि अविद्याध्यारोपितम् एव इति अविद्वान् न हि कश्चित् क्षणम् अपि अशेषतः त्यक्तुं शक्नोति इति उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: If the Self be immutable, then how does the 'renunciation of all actions' become illogical; Vedantin: If the adjuncts (i.e. body and organs) be real or imagined through ignorance, in either case, action, which is their attribute, is surely superimposed on the Self through ignorance. From this point of view it has been said that an unenlightened person is incapable of totally renouncing actions even for a moment (cf. 3.5). The enlightened person, on the other hand, can indeed totally renounce actions when ignorance has been dispelled through Illumination; for it is illogical that there can (then) remain any trace of what has been superimposed through ignorance.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- यदि ( भगवान्के मतमें ) आत्मा निर्विकार है तो ( वे ) यह कैसे कहते हैं कि अशेषतः कर्मोंका त्याग नहीं हो सकता उ॰ -- शरीरइन्द्रियादिरूप गुण चाहे सत्य वस्तु हों; चाहे अविद्याकल्पित हों; जब कर्म उन्हींका धर्म है; तब आत्मामें तो वह अविद्याध्यारोपित ही है। इस कारण कोई भी अज्ञानी अशेषतः कर्मोंका त्याग क्षणभर भी नहीं कर सकता यह कहा गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मनश्चेदविक्रियत्वं भगवतेष्टं तर्हि सर्वकर्मपरित्यागोपपत्तेः सहजस्यापि कर्मणस्त्यागसिद्धिरिति शङ्कते -- **कथमिति।** किं कार्यकारणात्मनां गुणानामकल्पितानां कल्पितानां वा कर्म धर्मत्वेनेष्टं द्विधापि निःशेषकर्मत्यागो विदुषोऽविदुषो वा नाद्य इत्याह -- **यदीत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मा निर्विगारमाय् इरुक्कैयिल् ऎव्वाऱु कर्मत्तै मुऱ्ऱिलुम् तुऱप्पदु ऎऩ्बदु मुडियादु ऎऩ्ऱु कूऱप्पट्टदु।
+
+कुणङ्गळ् उण्मैयाऩ वस्तुवाय् इरुन्दालुम् सरि, अवित्यैयिऩाल् कल्बिक्कप्पट्टिरुन्दालुम् सरि। अन्द तर्ममा किय कर्मम् अवित्यैयिऩाल् आत्माविल् आरोबिक्कप्पट्टदे ताऩ्। आगवे अक्ञाऩि ऒरु क्षणमुम् कर्मम् मुऴुवदैयुम् विडुवदऱ्कु मुडियादु ऎऩ्ऱु कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+विद्वांस् तु पुनः विद्यया अविद्यायां निवृत्तायां शक्नोत्येव अशेषतः कर्म परित्यक्तुम्; अविद्याध्यारोपितस्य शेषानुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु विद्याद्वारा अविद्या निवृत्त हो जानेपर ज्ञानी तो कर्मोंका अशेषतः त्याग कर ही सकता है क्योंकि अविद्या नष्ट होनेके उपरान्त; अविद्यासे अध्यारोपित वस्तुका अंश बाकी नहीं रह सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अविद्यारोपितमेव गुणशब्दितकार्यकारणारोपद्वारा कर्मेति शेषः। द्वितीयं प्रत्याह -- **विद्वांस्त्विति।** आरोपशेषवशाद्विदुषोऽपि नाशेषकर्मत्यागसिद्धिरित्याशङ्क्याह -- **अविद्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩिक्कु वित्यैयिऩाल् अवित्यानासम् आऩबॊऴुदु कर्मम् मुऴुवदैयुम् विट्टुविड मुडियुम्। एऩ् ऎऩिल् अवित्यै यिऩाल् एऱ्पट्ट आरोबम् सॆय्यप्पट्ट वस्तुविऩ् मिच्चम् इल्लाददाल् आगुम्।
+
+</details>
+
+</details>
+
+  
+न हि तैमिरिक-दृष्ट्या अध्यारोपितस्य द्वि-चन्द्रादेः  
+तिमिरापगमे ऽपि शेषः अवतिष्ठते।   
+एवं च सति इदं वचनम् उपपन्नम् सर्व-कर्माणि मनसा (गीता 5।13) इत्यादि; स्वे स्वे कर्मण्य् अभिरतः संसिद्धिं लभते नरः (गीता 18।45) स्व-कर्मणा तम् अभ्यर्च्य सिद्धिं विन्दति मानवः (गीता 18।46) इति च॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, no trace remains of the two moons, etc. superimposed by the vision affected by (the disease called) Timira when the desease is cured. This being so, the utterance, 'having given up all actions mentally' (5.13), etc. as also, 'Being devoted to his own duty' (45) and 'A human being achieves 'success by adoring Him through his own duties (46), becomes justifiable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( यह प्रत्यक्ष ही है कि ) तिमिररोगसे विकृत हुई दृष्टिद्वारा अध्यारोपित दो चन्द्रमा आदिका कुछ भी अंश; तिमिररोग नष्ट हो जानेपर; शेष नहीं रहता। सुतरां सब कर्मोंको मनसे छोड़कर इत्यादि कथन ठीक ही हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तामेवानुपपत्तिं दृष्टान्तेन स्पष्टयति -- **नहीति।** विदुषोऽशेषकर्मत्यागे पाञ्चमिकमपि वचोऽनुकूलमित्याह -- **एवंचेति।** अविदुषः सर्वकर्मत्यागायोगे च प्रकृताध्यायस्थमेव वाक्यमनुगुणमित्याह -- **स्वे स्व इति।** वाक्यान्तरमपि तत्रैवार्थे युक्तार्थमित्याह -- **स्वकर्मणेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तिमिरदोषमुळ्ळ कण्गळिऩ् पार्वैयाल् आरोबम् सॆय्यप्पट्ट इरु सन्दिरर्गळ् मुदलियवैगळ् कण्गळिऩ् तिमिर तोषम् नीङ्गिय उडऩ् मिच्चमिल्लामल् नीङ्गि विडुगिऱदु।
+
+सर्वगर्माणि मऩसा ऎऩ्बवै मुदलियवैगळालुम् अव्वाऱे स्वे स्वे कर्मण्यबिरद: संसित्तिम् लबदे नर: स्वगर्मणा तमप्यच्र्य सित्तिम् विन्ददि माऩव ऎऩ्बवैगळालुम् कूऱियवै पॊरुत्तमाऩदे
+
+</details>
+
+</details>
+
+  
+या कर्म-जा सिद्धिः उक्ता ज्ञान-निष्ठा-योग्यता-लक्षणा; तस्याः फल-भूता नैष्कर्म्य-सिद्धिः ज्ञान-निष्ठालक्षणा च वक्तव्येति श्लोकः आरभ्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What was verily spoken of as the success arising from Karma (-yoga), characterized as the fitness for steadfastness in Knowledge,-the fruit of that (fitness), characterized as 'steadfastness in Knowledge' consisting in the perfection in the form of the state of one (i.e. a monk) free from duties, has to be stated. Hence the (following) verse is begun:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा अपनेअपने कर्मोंमें लगे हुए मनुष्य संसिद्धिको प्राप्त होते हैं मनुष्य अपने कर्मोंसे उसकी पूजा करके सिद्धि प्राप्त करता है -- ये कथन भी ठीक हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मत्तिऩाल् सित्तियाऩ ञाऩनिष्ट्टैक्काऩ योक्य तैक् कूऱप्पट्टदो अदऩ् पलऩागिय ञाऩनिष्ट्टै रूबमाऩ नैष्कर्म्य सित्तियै कूऱुवदऱ्काग इन्द च्लोगम् आरम्बिक् कप्पडुगिऱदु।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.48॥ किं च सहजं स्वाभाविकं क्षात्रं कर्म सदोषं हिंसामिश्रम् अपि न
-त्यजेत्।  
-हि यस्मात् सर्वारम्भाः सर्वाणि कर्माणि दोषेण हिंसादिना आवृता एव।
-यस्माच् च पर-धर्मो भयावहस् तस्मात् स्वकर्म न त्यजेद् इत्यर्थः।
+॥18.48॥ किं च सहजं स्वाभाविकं क्षात्रं कर्म सदोषं हिंसामिश्रम् अपि न त्यजेत्।  
+हि यस्मात् सर्वारम्भाः सर्वाणि कर्माणि दोषेण हिंसादिना आवृता एव। यस्माच् च पर-धर्मो भयावहस् तस्मात् स्वकर्म न त्यजेद् इत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥18.48॥ अतः सहजं जन्मनैवोत्पन्नं स्वभाव-जं कर्म न त्यजेत्।  
-कुन्तीपुत्रेण
-क्षत्रिय-वरेण त्वया युद्धे अपलायनादि सहजं कर्म न त्याज्यम् इति संबोध-नाशयः।
-दोषवत् सहजम् अपि कर्म परित्यज्य  
-निर्दोषमन्यदीयं कर्म कुतो
-नाश्रयणीयमित्याशङ्क्य दोष-रहितस्य  
-कर्मणएवाभावद् इत्य् आह -- सर्वारम्भा हि
-यस्माद् आरभ्यन्त इत्य् आरम्भाः सर्व-कर्माणि त्रिगुणात्मकत्वात् सहजेन
-धूमेनाग्निर् इवावृताः व्याप्ताः सदोषा इत्य् अर्थः।  
-तथाच सहजस्य स्वधर्माख्यस्य
-कर्मणः परित्यागेन पर-धर्मानुष्ठाने ऽपि सर्व-कर्मणां
-दोषवत्त्वाद्दोषान्नैवमुच्यते।  
+कुन्तीपुत्रेण क्षत्रिय-वरेण त्वया युद्धे अपलायनादि सहजं कर्म न त्याज्यम् इति संबोध-नाशयः। दोषवत् सहजम् अपि कर्म परित्यज्य  
+निर्दोषमन्यदीयं कर्म कुतो नाश्रयणीयमित्याशङ्क्य दोष-रहितस्य  
+कर्मणएवाभावद् इत्य् आह -- सर्वारम्भा हि यस्माद् आरभ्यन्त इत्य् आरम्भाः सर्व-कर्माणि त्रिगुणात्मकत्वात् सहजेन धूमेनाग्निर् इवावृताः व्याप्ताः सदोषा इत्य् अर्थः।  
+तथाच सहजस्य स्वधर्माख्यस्य कर्मणः परित्यागेन पर-धर्मानुष्ठाने ऽपि सर्व-कर्मणां दोषवत्त्वाद्दोषान्नैवमुच्यते।  
 भयावहश् च पर-धर्मः।  
-न च शक्यतेऽज्ञेनाशेषतः
-कर्म त्युक्तं यतस्तस्मान्न त्यजेद् इत्यर्थः।
+न च शक्यतेऽज्ञेनाशेषतः कर्म त्युक्तं यतस्तस्मान्न त्यजेद् इत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.48॥ यस्माद् एवं विहित-हिंसादेर् न प्रत्यवाय-हेतुत्वं पर-धर्मश् च भयावहः
-सामान्य-दोषेण च सर्व-कर्माणि दुष्टानि तस्माद् अज्ञो वर्णाश्रमाभिमानी --
-सहजम् इति।  
-हे कौन्तेय; सहजं स्व-भाव-जं कर्म सदोषम् अपि विहित-हिंसायुक्तम् अपि
-ज्योतिष्टोमयुद्धादि न त्यजेद् अन्तःकरण-शुद्धेः प्राग्भवानन्यो वा।
-नह्य् अनात्मज्ञः कश्चित् क्षणम् अपि कर्माण्यकृत्वा स्थातुं शक्नोति।  
-न च
-परधर्माननुतिष्ठन्नपि दोषान् मुच्यते।  
-सर्वारम्भाः स्वधर्माः पर-धर्माश् च
-सर्वे हि यस्माद् दोषेण त्रिगुणात्मकत्वेन सामान्येनावृता व्याप्ताः सदोषा
-एव।  
-तथाच प्राग्-व्याख्यातं-परिणाम-ताप-संस्कारैर् गुण-वृत्ति-विरोधाच् च दुःखम् एव
-सर्वं विवेकिनः इति।  
-तस्माद् अगत्यानात्मज्ञः कर्माणि कुर्वन्विषज-कृमिर् इव विषं
-सहजं कर्म युद्धादि त्रिगुणात्मकत्वेन सामान्येन बन्धुवधादि-निमित्तत्वेन
-विशेषेण च सदोषम् अपि न त्यजेत्।  
-सर्व-कर्म-त्यागा-समर्थत्वात्
-सर्व-कर्म-त्याग-समर्थस् तु शुद्धान्तःकरणस्त्यजेदेवेत्यभिप्रायः।
+॥18.48॥ यस्माद् एवं विहित-हिंसादेर् न प्रत्यवाय-हेतुत्वं पर-धर्मश् च भयावहः सामान्य-दोषेण च सर्व-कर्माणि दुष्टानि तस्माद् अज्ञो वर्णाश्रमाभिमानी -- सहजम् इति।  
+हे कौन्तेय; सहजं स्व-भाव-जं कर्म सदोषम् अपि विहित-हिंसायुक्तम् अपि ज्योतिष्टोमयुद्धादि न त्यजेद् अन्तःकरण-शुद्धेः प्राग्भवानन्यो वा। नह्य् अनात्मज्ञः कश्चित् क्षणम् अपि कर्माण्यकृत्वा स्थातुं शक्नोति।  
+न च परधर्माननुतिष्ठन्नपि दोषान् मुच्यते।  
+सर्वारम्भाः स्वधर्माः पर-धर्माश् च सर्वे हि यस्माद् दोषेण त्रिगुणात्मकत्वेन सामान्येनावृता व्याप्ताः सदोषा एव।  
+तथाच प्राग्-व्याख्यातं-परिणाम-ताप-संस्कारैर् गुण-वृत्ति-विरोधाच् च दुःखम् एव सर्वं विवेकिनः इति।  
+तस्माद् अगत्यानात्मज्ञः कर्माणि कुर्वन्विषज-कृमिर् इव विषं सहजं कर्म युद्धादि त्रिगुणात्मकत्वेन सामान्येन बन्धुवधादि-निमित्तत्वेन विशेषेण च सदोषम् अपि न त्यजेत्।  
+सर्व-कर्म-त्यागा-समर्थत्वात् सर्व-कर्म-त्याग-समर्थस् तु शुद्धान्तःकरणस्त्यजेदेवेत्यभिप्रायः।
 </details>
 
 <details><summary>रामरायः - ४८</summary>
@@ -746,6 +1185,14 @@ duties, has to be stated. Hence the (following) verse is begun:
 <details><summary>Mahadeva Sastri</summary>
 
 The duty born with oneself, O son of Kuntî, though faulty, one ought not to abandon; for, all undertakings are surrounded with evil, as fire with smoke.
+
+It has been said that he who does the duty ordained according to his nature incurs no sin like a worm born in poison, that the duty of another brings on fear, and that he who does not know the Self cannot indeed remain even for a moment without doing action. Wherefore,
+
+Born with oneself: born with the very birth of man. Faulty: as everything is composed of the three guṇas. All undertakings: whatever the duties are; by context, one's own as well as other's duties; for, the reason here assigned is that they are all made up of the three guṇas.
+
+Though a man may perform another's duty, abandoning what is called his own duty, the duty born with himself, he is not free from fault; and another's duty brings on fear.[^ms_18_48_1] And since it is not possible for any man who does not know the Self to give up action entirely, therefore he ought not to abandon action (karma).
+
+[^ms_18_48_1]: Therefore, it is not right to do another's duty.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -766,6 +1213,16 @@ The duty born with oneself, O son of Kuntî, though faulty, one ought not to aba
 गुणांशं सहजं कर्म चित्त-शुद्धये सेव्यं न त्याज्यम् इति भावः ।  
 क्रियमाणे कर्मणि दोषांश-परित्यागतो गुणांशः कथं संपद्यत इति तत्राह—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सहजं स्वभावजं कर्म सदोषमपि न त्यजेत् । अपि-शब्दात्—दोष एवोक्तरीत्या नास्ति; सत्यपि दोषे न त्यजेदित्येतद्दर्शितम् । अन्यच्च सहजं कर्म सदोषमपीत्यनेन प्रदर्श्यते— स्वभावसिद्धं हि कर्म दुष्टमपि यस्य स्वभावसिद्धं तस्य दोषाय न भवति, यथा विषजातस्य क्रिमेः सहजं विषं न मरणाय भवतीति । यद्येवं स्थितेऽपि स्वधर्मे दोषं मत्वा परधर्ममेव बहुमन्यसे, तदा परधर्मेऽपि दोषतुल्य इत्याह— सर्वारम्भा इति । हि यस्मात् सर्वारम्भाः सर्वकर्माणि दृष्टादृष्टार्थरूपाणि धूमेनाग्निरिव दोषेण केनचिदावृता व्याताः । न हि त्रिगुणात्मके वस्तुन्यदुष्टं किंचिदस्तीति भावः ।  
+इत्थं गौणसंन्यासं निरूप्य ऽन द्वेष्ट्यकुशलं कर्मऽ इति प्रागुक्तं तत्फलभूतं विद्वत्संन्यासमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यदि पुनः सांख्यदृष्ट्या स्वधर्मे हिंसालक्षणदोषं मत्वा परधर्मं श्रेष्ठं मन्यते तर्हि सदोषत्वं परधर्मेपि तुल्यं इत्याशयेनाह । सहजमिति । स्वधर्मकारी इति शेषः । सहजं ब्राह्मणादियोनिजन्मना सह जातं सहजं सदोषमपि हिंसादिदोषेण सहवर्तमानमपि कर्म न त्यजेत् । हे कौंतेय ! हि यस्मात् कारणात् सर्वारंभाः आरभ्यंत इति आरंभाः सर्वे संपूर्णाश्च ते आरंभाः कर्माणि सर्वारंभाः दोषेण आवृताः व्याप्ताः संति । तत्र दृष्टांतमाह । सहजेन धूमेन अग्निरिवेति । प्रवृत्तिः अथवा निवृत्तिः साधनतया दोषं विना न सिद्ध्यति ।
 </details>
 </details>
 
@@ -784,9 +1241,26 @@ The duty born with oneself, O son of Kuntî, though faulty, one ought not to aba
 ॥18.48॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+प्रसङ्गाद्विप्रादीनाम् आपद्धक्मान् स्मृत्या दर्शयति ॥ आपत्स्विति ॥ क्षात्रियस्य विप्रधर्माचरणे विशेषमाह ॥ क्षत्रिय इति ॥ भिक्षेतरहिरण्यादिप्रतिग्राही स्यादित्यर्थः । शौद्रं तु धर्ममाचरेदिति सम्बद्ध्यते । न शूद्रस्तु विप्रक्षत्रिययोर्धर्ममाचरेदित्युक्तम् । तर्ह्यापत्सु तेन को धर्म आश्रयणीय इत्यत आह ॥ शूद्र इति ॥ शूद्रस्य वैश्यधर्मत्वे विशेषमाह ॥ शूद्र इति ॥ वेदाक्षरादिश्रवणादिमान् न भवेद्त्यर्थः । क्षत्रियो ब्राह्ममापत्सु, तदापत्सु विशां धर्ममाचरेदित्युक्तम् । ततोऽप्यापदि किं कार्यमित्यत आह ॥ अत्यापदीति ॥ विप्रक्षत्रियेषु शूद्रधर्मं शुश्रूषणं चरन्नित्यर्थः । न केवलं क्षत्रियः शूद्रधर्मं चरन् न दुप्यतीत्येव, किं तर्हीत्यत आह ॥ येष्विति ॥ यदि क्षत्रियस्य स्वधर्मकृतावापदो भवन्ति तर्हि तस्य सानुबन्धात् स्वमिनो बलाधिक्येऽपि धर्मार्थं तमनभिभूय येषु कर्मसु नियुक्तः स्वमिनाऽपि याच्यः स्यान्न तु स्वयं याचिता । तानि शौद्राण्यपि कर्माण्यर्थाद्यर्थं सेवमानस्य विप्रादिधर्मोपजीवनादिपि वरो धर्मो भवतीत्यर्थः । तत्र स्वाम्यनभिभवादपि स्वामिना याच्यत्वं विशेषेण धर्मकारणमित्याह ॥ प्रभुणेति ॥ विप्रधर्माद्याश्रयणे परोपजीवनाभावात् शूद्रधर्मे दद्भावात् कथं सानुबन्धात् प्रभोर्बलाधिक्यादौ सत्यपि ततोऽस्य वरत्वमित्यत आह ॥ बाह्वोरिति ॥ सर्वस्य तदीयत्वान्न परोपजीवनमिति भावः ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 The duty with which he is born, O Kaunteya, be it defective, he should not abandon; for, all undertakings are beset with some defect, even as fire is with smoke.
+
+A. What are the other virtues necessary to be found in him who adheres to his own duty, so that he may become accomplished of his purpose?
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** वैगुण्यशङ्कया स्वविहितकर्मत्यागो न शङ्कनीयः । वैगुण्यस्य सर्वथाऽवर्जनीयत्वादित्युच्यते– सहजमिति ॥ सहजं स्वभावनियतं कर्म सदोषं किञ्चिद्वैगुण्यादिदोषसहितमपि न त्यजेत् । हि यस्मात् सर्वारम्भाः सर्वाण्यपि कर्माणि दोषेण केनचिद् आवृता व्याप्ता एव, धूमेन सहजेन अग्निरिव ॥ ४८ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सहजं स्वभावजं धर्मं सदोषमपि विहितहिंसादियुक्तमपि युद्धादि न त्यजेत्। चित्तशुद्धेः^२ प्राग् भवानन्यो वा समाधिस्थः क्षणमपि कर्माण्यकृत्वा स्थातुं न शक्नोति। न वा परधर्माननुतिष्ठन्नपि दोषान्मुच्यते। सर्वारम्भाः स्वधर्माः परधर्माश्च हि यतः दोषेण त्रिगुणात्मकत्वेन रागद्वेषादिदोषेण आवृताः व्याप्ताः। अतो मुमुक्षुः कर्माधिकारी सहजं कर्म युद्धादि त्रिगुणात्मकत्वेन सामान्येन हिंसादिविशेषेण सदोषमपि न त्यजेत्। सर्वकर्मत्यागासमर्थत्वात्। शुद्धचित्तः सम्यग्विदितभगवत्तत्वो मनसा क्षणमपि भगवच्चरणारविन्दं त्यक्तुमशक्तः सर्वकर्माणि विद्वेषकराणि मन्वानः शमदमादिसम्पन्नः विद्यया भवतीत्याशयेनाह - असक्तेति ॥
 </details>
 </details>
 
@@ -813,29 +1287,12 @@ The duty with which he is born, O Kaunteya, be it defective, he should not aband
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.48॥ यदि पुनः साङ्ख्यदृष्ट्या स्वधर्मे हिंसालक्षणं दोषं मत्वा
-परधर्मं श्रेयांसं मन्यसे तर्हि परधर्मेऽपि सदोषत्वं तुल्यमेव भवतीत्यतः
-कर्मनिष्ठैव ज्यायसीति पूर्वोक्तं स्मारयति -- सहजमिति। भगवता वर्णोद्भावेन
-सहैव सृष्टम्मुखबाहूरुपादेभ्यः पुरुषस्याश्रमैः सह इति भागवतात् \[11।5।2\]
-सहजं कर्म सदोषमपि न त्यजेत्। ज्ञानित्वेऽपि कर्मकरणं श्रेयः लोकसङ्ग्रहस्य
-सिद्धत्वात्। यद्वा दोषपदं दुःखवचनम्; तथा च सर्वस्य ज्ञानस्य कर्मणो
-वाऽऽरम्भाः पूर्वं दुःखेनावृताः हीत्युक्तम्। यतःयत्तदग्रे विषमिव
-परिणामेऽमृतोपोमं \[18।37\] इति। तत्र दृष्टान्तः -- धूमेनावृतः
-पूर्वमग्निरिवान्ते प्रकाश एवेति तथेति।
+॥18.48॥ यदि पुनः साङ्ख्यदृष्ट्या स्वधर्मे हिंसालक्षणं दोषं मत्वा परधर्मं श्रेयांसं मन्यसे तर्हि परधर्मेऽपि सदोषत्वं तुल्यमेव भवतीत्यतः कर्मनिष्ठैव ज्यायसीति पूर्वोक्तं स्मारयति -- सहजमिति। भगवता वर्णोद्भावेन सहैव सृष्टम्मुखबाहूरुपादेभ्यः पुरुषस्याश्रमैः सह इति भागवतात् \[11।5।2\] सहजं कर्म सदोषमपि न त्यजेत्। ज्ञानित्वेऽपि कर्मकरणं श्रेयः लोकसङ्ग्रहस्य सिद्धत्वात्। यद्वा दोषपदं दुःखवचनम्; तथा च सर्वस्य ज्ञानस्य कर्मणो वाऽऽरम्भाः पूर्वं दुःखेनावृताः हीत्युक्तम्। यतःयत्तदग्रे विषमिव परिणामेऽमृतोपोमं \[18।37\] इति। तत्र दृष्टान्तः -- धूमेनावृतः पूर्वमग्निरिवान्ते प्रकाश एवेति तथेति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.48॥ यतो विगुणोऽपि भगवद्धर्मः श्रेष्ठः; अतो भगवत्कर्म न
-त्याज्यमित्याह -- सहजमिति। हे कौन्तेय स्त्रीत्वदोषसाहित्येऽपि
-भक्तगुणानुगृहीत सहजं स्वाभाविकं भगवत्क्रीडेच्छया सह जातं कर्म सदोषमपि
-लौकिकमपि पुरुषं स्वस्मिन् प्रवृत्तिं न त्यजेत्। अतः सर्वथा सिद्धिप्रापकं
-कुर्यादेवेत्यर्थः। कुतो न त्यजेदित्यत आह -- सर्वेति। हि निश्चयेन
-सर्वारम्भाः धूमेन अग्निरिव दोषेण मत्सम्बन्धाभावरूपेण आवृताः; अतस्तानि
-स्वदोषेणैव त्यागं कारयन्ति यथा धूमावृतोऽग्निरार्द्रेन्धनं नाग्नितां
-सम्पादयति; धूमावृतत्वान्न सुखसेव्यो भवति; निर्धूमस्तु
-तद्विपरीतत्वात्तथात्वं करोति; एवं मत्कर्माऽपि निर्दोषत्वान्न त्यजेदिति
-भावः।
+॥18.48॥ यतो विगुणोऽपि भगवद्धर्मः श्रेष्ठः; अतो भगवत्कर्म न त्याज्यमित्याह -- सहजमिति। हे कौन्तेय स्त्रीत्वदोषसाहित्येऽपि भक्तगुणानुगृहीत सहजं स्वाभाविकं भगवत्क्रीडेच्छया सह जातं कर्म सदोषमपि लौकिकमपि पुरुषं स्वस्मिन् प्रवृत्तिं न त्यजेत्। अतः सर्वथा सिद्धिप्रापकं कुर्यादेवेत्यर्थः। कुतो न त्यजेदित्यत आह -- सर्वेति। हि निश्चयेन सर्वारम्भाः धूमेन अग्निरिव दोषेण मत्सम्बन्धाभावरूपेण आवृताः; अतस्तानि स्वदोषेणैव त्यागं कारयन्ति यथा धूमावृतोऽग्निरार्द्रेन्धनं नाग्नितां सम्पादयति; धूमावृतत्वान्न सुखसेव्यो भवति; निर्धूमस्तु तद्विपरीतत्वात्तथात्वं करोति; एवं मत्कर्माऽपि निर्दोषत्वान्न त्यजेदिति भावः।
 </details>
 </details>
 
@@ -845,13 +1302,46 @@ The duty with which he is born, O Kaunteya, be it defective, he should not aband
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.48॥ यदि पुनः साङ्ख्यदृष्ट्या स्वधर्मे हिंसालक्षणं दोषं मत्वा परधर्मं
-श्रेष्ठं मन्यसे तर्हि सदोषत्वं परधर्मेऽपि तुल्यमित्याशयेनाह **--
-सहजमिति।** सहजं स्वभावविहितं कर्म सदोषमपि न त्यजेत्। हि यस्मात्
-सर्वेऽप्यारम्भा दृष्टादृष्टार्थानि सर्वाण्यपि कर्माणि दोषेण केनचिदावृता
-व्याप्ता एव। यथा सहजेन धूमेनाग्निरावृतस्तद्वत्। अतो यथाग्नेर्धूमरूपं
-दोषमपाकृत्य प्रताप एव तमःशीतादिनिवृत्तये सेव्यते तथा कर्मणोऽपि दोषांशं
-विहाय गुणांश एव सत्त्वशुद्धये सेव्यत इत्यर्थः।
+॥18.48॥ यदि पुनः साङ्ख्यदृष्ट्या स्वधर्मे हिंसालक्षणं दोषं मत्वा परधर्मं श्रेष्ठं मन्यसे तर्हि सदोषत्वं परधर्मेऽपि तुल्यमित्याशयेनाह **-- सहजमिति।** सहजं स्वभावविहितं कर्म सदोषमपि न त्यजेत्। हि यस्मात् सर्वेऽप्यारम्भा दृष्टादृष्टार्थानि सर्वाण्यपि कर्माणि दोषेण केनचिदावृता व्याप्ता एव। यथा सहजेन धूमेनाग्निरावृतस्तद्वत्। अतो यथाग्नेर्धूमरूपं दोषमपाकृत्य प्रताप एव तमःशीतादिनिवृत्तये सेव्यते तथा कर्मणोऽपि दोषांशं विहाय गुणांश एव सत्त्वशुद्धये सेव्यत इत्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/48_sahaja~N_karma.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+न च स्व-धर्मे एव केवलं दोषो ऽस्तीति मन्तव्यम्, यतः पर-धर्मेष्व् अपि दोषः कश्चिद् अस्त्य् एवेत्य् आह सहजम् इति । सहजं स्वभाव-विहितं हि यतः सर्वे ऽप्य् आरम्भाः दृष्टादृष्ट-साधनानि कर्माणि दोषेणावृता एव । यथा धूमेन दोषेणावृत एव वह्निर् दृश्यते । अतो धूम-रूपं दोषम् अपाकृत्य तस्य ताप एव तमः-शीतादि-निवृत्तये यथा सेव्यते तथा कर्मणो ऽपि दोषांशं विहाय गुणाम्श एव सत्त्व-शुद्धये सेव्य इत्य् भावः ॥४८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+न खलु क्षत्रियादि-धर्मा एव युद्धादयः स-दोषाः । ब्रह्म-धर्माश् च तथेत्य् आह सहजम् इति । सहजं स्वभाव-प्राप्तं कर्म सदोषम् अपि हिंसादि-मिश्रम् अपि न त्यजेद् अपि तु विहितत्वात् कुर्याद् एव । निर्दोषत्व-बुद्ध्या ब्रह्म-कर्मणा चरेद् इत्य् अर्थः यतः सर्वेति । सर्वेषां ब्राह्मणादि-वर्णानाम् आरम्भाः कर्माणि त्रिगुणात्मकत्वाद् द्रव्य-साध्यत्वाच् च सामान्यतः केनचिद् दोषेणावृता व्याप्ता एव भवन्ति । धूमेनेवाग्निर् इति यथाग्नेर् धूमांशम् अपाकृत्य शीतादि-निवृत्तये तापः सेव्यते । तथा कर्मणां भगवद्-अर्पणेन दोषांशं निर्धूयात्म-दर्शनाय ज्ञान-जनकत्वांशः सेव्य इति भावः ॥४८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/48_sahaja~N_karma.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+ननु यदि कर्मणो ज्ञानोत्पत्तिरेवान्ततः फलं चेत्तर्हि हिंसादिदोषयुक्तं कर्म परित्यज्य ज्ञानाभ्यास एव यत्नः कर्तव्यः, किमनेन हेयेन कर्मणेति चेत्तत्राह-सहजमिति । हे कौन्तेय ! सहजं स्वभावविहितं कर्म सदोषमपि न त्यजेत् । हि यस्मात् सर्वारम्भाः सर्वे परमेश्वराराधनव्यतिरिक्ता आरम्भाः कर्मज्ञानयोगाद्युपाया दोषेणावृताः । कथम् ? धूमेनाग्निरिव । यथा शीततमोनाशकोऽपि अग्निरार्द्रेन्धनसंयोगजन्यधूमावृतो न सम्यग्ज्वलति प्रकाशते च, तथा कर्मानुष्ठानमन्तरेण सत्त्वशुद्ध्यभावेन यथार्थतत्त्वज्ञानं न स्यात् । असंभावनाविपरीतभावनादोषानिवृत्तेः । तस्मात्स्वभावविहितं कर्म फलकर्तृत्वत्यागेन यथाशक्ति अनुष्ठाय निर्मलेऽन्तःकरणे सति निखिलप्रमादं विहाय तत्त्वज्ञाननिष्ठा स्वयमेव संपद्येत । " अविद्यया मृत्युं तीर्त्वा विद्ययाऽमृतमश्नुते" इति श्रुतेः । तस्मात्स्वाधिकारयोग्यकर्मणा परमात्मानमभ्यर्च्य ज्ञाननिष्ठालक्षणां सिद्धिं प्राप्नोतीति सिद्धम् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एतदेव विवृणोति । हे कौन्तेय अर्जुन स्वस्वभावसिद्धं कर्म सदोषमपि किञ्चिद्विगुणत्वेन भासमानमपि न त्यजेन् तावता न परित्यजेत् । हि यस्मात्किंचिंत्किंचिंन्मलदोषेण आवृता युक्ता एव । सर्वस्य वस्तुनस्त्रिगुण-
+
+सत्त्वरजस्तमसां त्रयाणामपि सत्त्वगुणस्य रजस्तमोभागकृततया सर्वत्रापि किंचित्किंचित् न्यूनता तु सृष्टिसहजैव । अतस्तावन्मात्रेण स्वधर्मं नरो न कदापि त्यजेदिति भावः । तत्र दृष्टान्तो धूमेनाग्निरिवेति ।  
+प्रकाशस्वरूप-स्याप्यग्नेः धूमस्सहज एव गुणस्तमोऽधीनो दृश्यत एवेत्यर्थः ॥ ४८ ॥
+</details>
 
 </details>
 
@@ -877,30 +1367,50 @@ The duty with which he is born, O Kaunteya, be it defective, he should not aband
 
 <details><summary>शङ्करनारायणः</summary>
 
-18.48. O son of Kunti ! One should not give up the nature-born duty,
-even if it is (appears to be) defective. For, all beginnings are enveloped by harm just as the fire by smoke.
+18.48. O son of Kunti ! One should not give up the nature-born duty, even if it is (appears to be) defective. For, all beginnings are enveloped by harm just as the fire by smoke.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-18.48 One should not abandon, O Arjuna, the duty to which one is born,
-though faulty; for, all undertakings are enveloped by evil, as fire by smoke.
+18.48 One should not abandon, O Arjuna, the duty to which one is born, though faulty; for, all undertakings are enveloped by evil, as fire by smoke.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.48 सहजम् which is born; कर्म action; कौन्तेय O Kaunteya; सदोषम् with fault; अपि even; न not; त्यजेत् (one) should abandon; सर्वारम्भाः all undertakings; हि for; दोषेण by evil; धूमेन by smoke; अग्निः fire; इव
-like; आवृताः are enveloped.Commentary Sahajam Born with oneself born with the birth of man.Sadosham Faculty for everything is constituted of the three Gunas.All undertakings Ones own as well as others duties.If a Vaisya or a Kshatriya does the duties of a Brahmana he will not in any way be benefited. Anothers duty brings in fear. Therefore it is not proper to perform anothers duty. It is not possible for any man who has no knowledge of the Self to relinish action totally therefore he should not abandon action.
+18.48 सहजम् which is born; कर्म action; कौन्तेय O Kaunteya; सदोषम् with fault; अपि even; न not; त्यजेत् (one) should abandon; सर्वारम्भाः all undertakings; हि for; दोषेण by evil; धूमेन by smoke; अग्निः fire; इव like; आवृताः are enveloped.Commentary Sahajam Born with oneself born with the birth of man.Sadosham Faculty for everything is constituted of the three Gunas.All undertakings Ones own as well as others duties.If a Vaisya or a Kshatriya does the duties of a Brahmana he will not in any way be benefited. Anothers duty brings in fear. Therefore it is not proper to perform anothers duty. It is not possible for any man who has no knowledge of the Self to relinish action totally therefore he should not abandon action.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 One should not, O son of Kunti, relinquish the duty to which one is born, although it may be attended with evil; for all undertakings are covered by defect, as fire by smoke.
+
+If, however, according to the Sāṅkya viewpoint, you think the duty of another to be superior, considering the evil of killing etc., in your own duty, then you should know that the duty of another is also equally attended with evil. Having this in view the Lord says: One should not etc. One should not relinquish the duty to which one is born, which is ordained by one's nature, although it may be attended with evil; for all undertakings, all actions, yielding visible or invisible results, are indeed covered by some defect or other, even as fire is enveloped by its concomitant smoke. Hence, just as discarding the evil—smoke—the heat of the fire is used to remove darkness, cold, etc., even so rejecting the evil part in work, the good part alone is accepted for the purification of the mind. This is the sense.
 </details>
 
 <details><summary>Telang</summary>
 
 O son of Kuntî! one should not abandon a natural duty though tainted with evil; for all actions are enveloped by evil, as fire by smoke.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+One should not relinquish, O son of Kunti, the duty to which one is born, though it is attended with evil; for, all undertakings are enveloped by evil, as fire by smoke.
+
+> *Note:* Duty etc.—this need not mean caste duty.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+** **Congenital duty[^178], O son of Kunti, though defective, ought not to be abandoned. All undertakings indeed are clouded by defects as fire by smoke.(48)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Congenital duty, O son of Kuntî, though defective, ought not to be abandoned. All undertakings indeed are clouded by defects as fire by smoke.(48)
+
+** सहजं** congenital; **कर्म** action; **कौतेंय** O Kaunteya; **सदोषम्** with fault; **अपि** even; **न** not; **त्यजेत्** let (him) abandon;
+
+**सर्वारंभाः = सर्वे आरंभाः** all, undertakings; **हि** indeed; **दोषेण** by fault; **घूमेन** by smoke; **अग्निः** fire; **इव** like; **आवृताः** enwrapped.
 </details>
 </details>
 
@@ -911,129 +1421,47 @@ O son of Kuntî! one should not abandon a natural duty though tainted with evil;
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.48।। हे कुन्तीनन्दन ! दोषयुक्त होनेपर भी सहज कर्मका त्याग नहीं करना
-चाहिये; क्योंकि सम्पूर्ण कर्म धुएँसे अग्निकी तरह किसी-न-किसी दोषसे युक्त
-हैं।
+॥18.48॥ हे कुन्तीनन्दन ! दोषयुक्त होनेपर भी सहज कर्मका त्याग नहीं करना चाहिये; क्योंकि सम्पूर्ण कर्म धुएँसे अग्निकी तरह किसी-न-किसी दोषसे युक्त हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.48।।***व्याख्या --***  \[पूर्वश्लोकमें यह कहा गया कि स्वभावके
-अनुसार शास्त्रोंने जो कर्म नियत किये हैं; उन कर्मोंको करता हुआ मनुष्य
-पापको प्राप्त नहीं होता। इससे सिद्ध होता है कि स्वभावनियत कर्मोंमें भी
-पापक्रिया होती है। अगर पापक्रिया न होती तो पापको प्राप्त नहीं होता यह
-कहना नहीं बनता। अतः यहाँ भगवान् कहते हैं कि जो सहज कर्म हैं; उनमें कोई
-दोष भी आ जाय तो भी उनका त्याग नहीं करना चाहिये क्योंकि सबकेसब कर्म
-धुएँसे अग्निकी तरह दोषसे आवृत हैं। \]**सहजं कर्म कौन्तेय सदोषमपि न
-त्यजेत् --** स्वभावनियतकर्म सहजकर्म कहलाते हैं जैसे -- ब्राह्मणके शम; दम
-आदि क्षत्रियके शौर्य; तेज आदि वैश्यके कृषि; गौरक्ष्य आदि और शूद्रके
-सेवाकर्म -- ये सभी सहजकर्म हैं। जन्मके बाद शास्त्रोंने पूर्वके गुण और
-कर्मोंके अनुसार जिस वर्णके लिये जिन कर्मोंकी आज्ञा दी है; वे शास्त्रनियत
-कर्म भी सहजकर्म कहलाते हैं जैसे ब्राह्मणके लिये यज्ञ करना और कराना;
-पढ़ना और पढ़ाना आदि क्षत्रियके लिये यज्ञ करना; दान करना आदि वैश्यके लिये
-यज्ञ करना आदि और शूद्रके लिये सेवा। सहज कर्ममें ये दोष हैं --,(1)
-परमात्मा और परमात्माका अंश -- ये दोनों ही स्व हैं तथा प्रकृति और
-प्रकृतिका कार्य शरीर आदि -- ये दोनों ही पर हैं। परन्तु परमात्माका अंश
-स्वयं प्रकृतिके वश होकर परतन्त्र हो जाता है अर्थात् क्रियामात्र
-प्रकृतिमें होती है और उस क्रियाको यह अपनेमें मान लेता है तो परतन्त्र हो
-जाता है। यह प्रकृतिके परतन्त्र होना ही महान् दोष है।  
+॥18.48॥***व्याख्या --***  \[पूर्वश्लोकमें यह कहा गया कि स्वभावके अनुसार शास्त्रोंने जो कर्म नियत किये हैं; उन कर्मोंको करता हुआ मनुष्य पापको प्राप्त नहीं होता। इससे सिद्ध होता है कि स्वभावनियत कर्मोंमें भी पापक्रिया होती है। अगर पापक्रिया न होती तो पापको प्राप्त नहीं होता यह कहना नहीं बनता। अतः यहाँ भगवान् कहते हैं कि जो सहज कर्म हैं; उनमें कोई दोष भी आ जाय तो भी उनका त्याग नहीं करना चाहिये क्योंकि सबकेसब कर्म धुएँसे अग्निकी तरह दोषसे आवृत हैं। \]**सहजं कर्म कौन्तेय सदोषमपि न त्यजेत् --** स्वभावनियतकर्म सहजकर्म कहलाते हैं जैसे -- ब्राह्मणके शम; दम आदि क्षत्रियके शौर्य; तेज आदि वैश्यके कृषि; गौरक्ष्य आदि और शूद्रके सेवाकर्म -- ये सभी सहजकर्म हैं। जन्मके बाद शास्त्रोंने पूर्वके गुण और कर्मोंके अनुसार जिस वर्णके लिये जिन कर्मोंकी आज्ञा दी है; वे शास्त्रनियत कर्म भी सहजकर्म कहलाते हैं जैसे ब्राह्मणके लिये यज्ञ करना और कराना; पढ़ना और पढ़ाना आदि क्षत्रियके लिये यज्ञ करना; दान करना आदि वैश्यके लिये यज्ञ करना आदि और शूद्रके लिये सेवा। सहज कर्ममें ये दोष हैं --,(1) परमात्मा और परमात्माका अंश -- ये दोनों ही स्व हैं तथा प्रकृति और प्रकृतिका कार्य शरीर आदि -- ये दोनों ही पर हैं। परन्तु परमात्माका अंश स्वयं प्रकृतिके वश होकर परतन्त्र हो जाता है अर्थात् क्रियामात्र प्रकृतिमें होती है और उस क्रियाको यह अपनेमें मान लेता है तो परतन्त्र हो जाता है। यह प्रकृतिके परतन्त्र होना ही महान् दोष है।  
   
-(2) प्रत्येक कर्ममें कुछनकुछ आनुषङ्गिक अनिवार्य हिंसा आदि दोष होते ही
-हैं।  
+(2) प्रत्येक कर्ममें कुछनकुछ आनुषङ्गिक अनिवार्य हिंसा आदि दोष होते ही हैं।  
   
-(3) कोई भी कर्म किया जाय; वह कर्म किसीके अनुकूल और किसीके प्रतिकूल होता
-ही है। किसीके प्रतिकूल होना भी दोष है।  
+(3) कोई भी कर्म किया जाय; वह कर्म किसीके अनुकूल और किसीके प्रतिकूल होता ही है। किसीके प्रतिकूल होना भी दोष है।  
   
-(4) प्रमाद आदि दोषोंके कारण कर्मके करनेमें कमी रह जाना अथवा करनेकी
-विधिमें भूल हो जाना भी दोष है। अपने सहजकर्ममें दोष भी हो; तो भी उसको नहीं
-छोड़ना चाहिये। इसका तात्पर्य है कि जैसे ब्राह्मणके कर्म जितने सौम्य हैं;
-उतने ब्राह्मणेतर वर्णोंके कर्म सौम्य नहीं हैं। परन्तु सौम्य न होनेपर भी
-वे कर्म दोषी नहीं,माने जाते अर्थात् ब्राह्मणके सहज कर्मोंकी अपेक्षा
-क्षत्रिय; वैश्य आदिके सहज कर्मोंमें गुणोंकी कमी होनेपर भी उस कमीका दोष
-नहीं लगता और अनिवार्य हिंसा आदि भी नहीं लगते; प्रत्युत उनका पालन करनेसे
-लाभ होता है। कारण कि वे कर्म उनके स्वभावके अनुकूल होनेसे करनेमें सुगम
-हैं और शास्त्रविहित हैं। ब्राह्मणके लिये भिक्षा बतायी गयी है। देखनेमें
-भिक्षा निर्दोष दीखती है; पर उसमें भी दोष आ जाते हैं। जैसे किसी गृहस्थके
-घरपर कोई भिक्षुक खड़ा है और उसी समय दूसरा भिक्षुक वहाँ आ जाता है तो
-गृहस्थको भार लगता है। भिक्षुकोंमें परस्पर ईर्ष्या होनेकी सम्भावना रहती
-है। भिक्षा देनेवालेके घरमें पूरी तैयारी नहीं है तो उसको भी दुःख होता है।
-यदि कोई गृहस्थ भिक्षा देना नहीं चाहता और उसके घरपर भिक्षुक चला जाय तो
-उसको बड़ा कष्ट होता है। अगर वह भिक्षा देता है तो खर्चा होता है और नहीं
-देता है तो भिक्षुक निराश होकर चला जाता है। इससे उस गृहस्थको पाप लगता है
-और बेचारा उसमें फँस जाता है। इस प्रकार यद्यपि भिक्षामें भी दोष होते हैं;
-तथापि ब्राह्मणको उसे छोड़ना नहीं चाहिये। क्षत्रियके लिये न्याययुक्त युद्ध
-प्राप्त हो जाय तो उसको करनेसे क्षत्रियको पाप नहीं लगता। यद्यपि युद्धरूप
-कर्ममें दोष हैं क्योंकि उसमें मनुष्योंको मारना पड़ता है; तथापि
-क्षत्रियके लिये सहज और शास्त्रविहित होनेसे दोष नहीं लगता। ऐसे ही वैश्यके
-लिये खेती करना बताया गया है। खेती करनेमें बहुतसे जन्तुओंकी हिंसा होती
-है। परन्तु वैश्यके लिये सहज और शास्त्रविहित होनेसे हिंसाका इतना दोष नहीं
-लगता। इसलिये सहज कर्मोंको छोड़ना नहीं चाहिये। सहज कर्मोंको करनेमें दोष
-(पाप) नहीं लगता -- यह बात ठीक है परन्तु इन साधारण सहज कर्मोंसे मुक्ति
-कैसे हो जायगी वास्तवमें मुक्ति होनेमें सहज कर्म बाधक नहीं हैं। कामना;
-आसक्ति; स्वार्थ; अभिमान आदिसे ही बन्धन होता है और पाप भी इन कामना आदिके
-कारणसे ही होते हैं। इसलिये मनुष्यको निष्कामभावपूर्वक भगवत्प्रीत्यर्थ सहज
-कर्मोंको करना चाहिये; तभी बन्धन छूटेगा।  
+(4) प्रमाद आदि दोषोंके कारण कर्मके करनेमें कमी रह जाना अथवा करनेकी विधिमें भूल हो जाना भी दोष है। अपने सहजकर्ममें दोष भी हो; तो भी उसको नहीं छोड़ना चाहिये। इसका तात्पर्य है कि जैसे ब्राह्मणके कर्म जितने सौम्य हैं; उतने ब्राह्मणेतर वर्णोंके कर्म सौम्य नहीं हैं। परन्तु सौम्य न होनेपर भी वे कर्म दोषी नहीं,माने जाते अर्थात् ब्राह्मणके सहज कर्मोंकी अपेक्षा क्षत्रिय; वैश्य आदिके सहज कर्मोंमें गुणोंकी कमी होनेपर भी उस कमीका दोष नहीं लगता और अनिवार्य हिंसा आदि भी नहीं लगते; प्रत्युत उनका पालन करनेसे लाभ होता है। कारण कि वे कर्म उनके स्वभावके अनुकूल होनेसे करनेमें सुगम हैं और शास्त्रविहित हैं। ब्राह्मणके लिये भिक्षा बतायी गयी है। देखनेमें भिक्षा निर्दोष दीखती है; पर उसमें भी दोष आ जाते हैं। जैसे किसी गृहस्थके घरपर कोई भिक्षुक खड़ा है और उसी समय दूसरा भिक्षुक वहाँ आ जाता है तो गृहस्थको भार लगता है। भिक्षुकोंमें परस्पर ईर्ष्या होनेकी सम्भावना रहती है। भिक्षा देनेवालेके घरमें पूरी तैयारी नहीं है तो उसको भी दुःख होता है। यदि कोई गृहस्थ भिक्षा देना नहीं चाहता और उसके घरपर भिक्षुक चला जाय तो उसको बड़ा कष्ट होता है। अगर वह भिक्षा देता है तो खर्चा होता है और नहीं देता है तो भिक्षुक निराश होकर चला जाता है। इससे उस गृहस्थको पाप लगता है और बेचारा उसमें फँस जाता है। इस प्रकार यद्यपि भिक्षामें भी दोष होते हैं; तथापि ब्राह्मणको उसे छोड़ना नहीं चाहिये। क्षत्रियके लिये न्याययुक्त युद्ध प्राप्त हो जाय तो उसको करनेसे क्षत्रियको पाप नहीं लगता। यद्यपि युद्धरूप कर्ममें दोष हैं क्योंकि उसमें मनुष्योंको मारना पड़ता है; तथापि क्षत्रियके लिये सहज और शास्त्रविहित होनेसे दोष नहीं लगता। ऐसे ही वैश्यके लिये खेती करना बताया गया है। खेती करनेमें बहुतसे जन्तुओंकी हिंसा होती है। परन्तु वैश्यके लिये सहज और शास्त्रविहित होनेसे हिंसाका इतना दोष नहीं लगता। इसलिये सहज कर्मोंको छोड़ना नहीं चाहिये। सहज कर्मोंको करनेमें दोष (पाप) नहीं लगता -- यह बात ठीक है परन्तु इन साधारण सहज कर्मोंसे मुक्ति कैसे हो जायगी वास्तवमें मुक्ति होनेमें सहज कर्म बाधक नहीं हैं। कामना; आसक्ति; स्वार्थ; अभिमान आदिसे ही बन्धन होता है और पाप भी इन कामना आदिके कारणसे ही होते हैं। इसलिये मनुष्यको निष्कामभावपूर्वक भगवत्प्रीत्यर्थ सहज कर्मोंको करना चाहिये; तभी बन्धन छूटेगा।  
   
-**सर्वारम्भा हि दोषेण धूमेनाग्निरिवावृताः --** जितने भी कर्म हैं; वे
-सबकेसब सदोष ही हैं जैसे -- आग सुलगायी जाय तो आरम्भमें धुआँ होता ही है।
-कर्म करनेमें देश; काल; घटना; परिस्थिति आदिकी परतन्त्रता और दूसरोंकी
-प्रतिकूलता भी दोष है; परन्तु स्वभावके अनुसार शास्त्रोंने आज्ञा दी है। उस
-आज्ञाके अनुसार निष्कामभावपूर्वक कर्म करता हुआ मनुष्य पापका भागी नहीं
-होता। इसीसे भगवान् अर्जुनसे मानो यह कह रहे हैं कि भैया तू जिस युद्धरूप
-क्रियाको घोर कर्म मान रहा है; वह तेरा धर्म है क्योंकि न्यायसे प्राप्त
-हुए युद्धको करना क्षत्रियोंका धर्म है; इसके सिवाय क्षत्रियके लिये दूसरा
-कोई श्रेयका साधन नहीं है (गीता 2। 31)।  
+**सर्वारम्भा हि दोषेण धूमेनाग्निरिवावृताः --** जितने भी कर्म हैं; वे सबकेसब सदोष ही हैं जैसे -- आग सुलगायी जाय तो आरम्भमें धुआँ होता ही है। कर्म करनेमें देश; काल; घटना; परिस्थिति आदिकी परतन्त्रता और दूसरोंकी प्रतिकूलता भी दोष है; परन्तु स्वभावके अनुसार शास्त्रोंने आज्ञा दी है। उस आज्ञाके अनुसार निष्कामभावपूर्वक कर्म करता हुआ मनुष्य पापका भागी नहीं होता। इसीसे भगवान् अर्जुनसे मानो यह कह रहे हैं कि भैया तू जिस युद्धरूप क्रियाको घोर कर्म मान रहा है; वह तेरा धर्म है क्योंकि न्यायसे प्राप्त हुए युद्धको करना क्षत्रियोंका धर्म है; इसके सिवाय क्षत्रियके लिये दूसरा कोई श्रेयका साधन नहीं है (गीता 2। 31)।  
   
-***सम्बन्ध --***  अब भगवान् साङ्ख्ययोगका प्रकरण आरम्भ करते हुए पहले
-साङ्ख्ययोगके अधिकारीका वर्णन करते हैं।
+***सम्बन्ध --***  अब भगवान् साङ्ख्ययोगका प्रकरण आरम्भ करते हुए पहले साङ्ख्ययोगके अधिकारीका वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.48।। स्वभाव (वर्ण) और स्वधर्म (आश्रम) का इतना वर्णन करने के पश्चात्
-भगवान् श्रीकृष्ण विचाराधीन सिद्धांत के एक अत्यन्त सूक्ष्म पक्ष का विवेचन
-करते हैं। उनका उपदेश सामान्य है; जिसकी उपादेयता सार्वभौमिक एवं
-सार्वकालिक है। भगवान् का यह उपदेश है कि सहज कर्म के सदोष होने पर भी उसका
-त्याग नहीं करना चाहिए। शीघ्रता में केवल सतही दृष्टि से इस श्लोक का अध्ययन
-करने पर कोई भी पाठक इसे आध्यात्मिकता नहीं मानेगा। परन्तु ध्यानपूर्वक
-अध्ययन करने पर; सहज शब्द से इस श्लोक की गुत्थी सुलझ जाती है। सहज शब्द का
-अर्थ है जन्म के साथ। प्रत्येक व्यक्ति का जन्म अपनी पूर्वार्जित वासनाओं
-के साथ ही होता है। अत सहज कर्म से तात्पर्य उन वासनाओं से है जिनके साथ
-मनुष्य का जन्म होता है। भगवान् श्रीकृष्ण का यह कथन है कि उन कर्मों को
-नहीं त्यागना चाहिए; जो मनुष्य की सहज अर्थात् स्वाभाविक वासनाओं से
-प्रेरित होते हैं; परन्तु उन्होंने यह नहीं कहा कि जिस दूषित वातावरण में
-मनुष्य का जन्म होता है उस वातावरण के दोषयुक्त कमर्ों को उसे करना
-चाहिए। दो प्रकार की शक्तियां हमारे कर्मों को प्रेरित और नियमित; सीमित और
-निश्चित करती हैं (1) आन्तरिक मानसिक स्वभाविक से उत्पन्न होने वाली
-प्रवृत्तियाँ; तथा (2) बाह्य वातावरण तथा विषयों से उत्पन्न होने वाली
-नयेनये प्रलोभन। मनुष्य को अपनी स्वाभाविक वासनाओं के सदोष होने पर भी उनका
-अनुसरण करना चाहिए; परन्तु उसी समय; उसमें बाह्य प्रलोभनों का त्याग करने
-का साहस और क्षमता होनी चाहिए। जिन संस्कारों के साथ हमारा जन्म हुआ है;
-उसके अनुसार हमको कर्म करने चाहिए। परन्तु स्मरण रहे कि ये कर्म निरहंकार
-और निस्वार्थ भाव से ही किये जाने चाहिए। बाह्य जगत् के प्रलोभन हमारे
-प्रलोभन को दूषित नहीं कर सकें; इसकी हमें सावधानी रखनी चाहिए। इस तथ्य पर
-भगवान् श्रीकृष्ण विशेष बल देते हैं। गीता के अनुसार; मनुष्य परिस्थितियों
-का स्वामी है; दास नहीं। जिस मात्रा में मनुष्य अपने स्वामित्व को
-दृढ़तापूर्वक व्यक्त कर पायेगा; उसी मात्रा में उसका विकास संभव होगा। क्या
-सभी कर्म दोष से आवृत नहीं हैं भगवान् श्रीकृष्ण का युक्तिवाद यह है कि जब
-सभी कर्म दोषयुक्त हैं; तो स्वकर्म का त्याग कर परधर्म का आचरण क्यों करना
-चाहिए यह सर्वथा अनुपयुक्त है। दूसरी बात यह है कि अहंकारपूर्वक कर्म करने
-पर ही वे बन्धन कारक होते हैं; अन्यथा नहीं। अत साधक को निरहंकार भाव से
-सहज कर्म का पालन करना चाहिए। इस तथ्य को यहाँ आरम्भ शब्द से इंगित किया
-गया है। इसके पूर्व; हम आरम्भ शब्द का वास्तविक अर्थ देख चुके हैं कि
-कर्तृत्वाभिमान रहितकर्म। कर्तृत्व का अभिमान ही वासनाओं को उत्पन्न करके
-कर्म को दोषयुक्त बना देता है। अज्ञान अवस्था में यह दोष अपरिहार्य है; जैसे
-अग्नि के साथ धूम्र। परन्तु यदि चूल्हे को बाहर खुले वातावरण में रखा जाये;
-तो धुंआ नष्ट हो जाता है और अग्नि प्रज्वलित हो उठती है। इसी प्रकार; ईश्वर
-का स्मरण करके निरहंकार भाव से जगत् कर्म करने पर अहंकार के अभाव में
-वासनाओं का आवरण नष्ट होकर स्वयं का शुद्ध चैतन्य स्वरूप स्पष्ट अनुभव होता
-है। सहज कर्म के पालन का फल क्या है सुनो
+॥18.48॥ स्वभाव (वर्ण) और स्वधर्म (आश्रम) का इतना वर्णन करने के पश्चात् भगवान् श्रीकृष्ण विचाराधीन सिद्धांत के एक अत्यन्त सूक्ष्म पक्ष का विवेचन करते हैं। उनका उपदेश सामान्य है; जिसकी उपादेयता सार्वभौमिक एवं सार्वकालिक है। भगवान् का यह उपदेश है कि सहज कर्म के सदोष होने पर भी उसका त्याग नहीं करना चाहिए। शीघ्रता में केवल सतही दृष्टि से इस श्लोक का अध्ययन करने पर कोई भी पाठक इसे आध्यात्मिकता नहीं मानेगा। परन्तु ध्यानपूर्वक अध्ययन करने पर; सहज शब्द से इस श्लोक की गुत्थी सुलझ जाती है। सहज शब्द का अर्थ है जन्म के साथ। प्रत्येक व्यक्ति का जन्म अपनी पूर्वार्जित वासनाओं के साथ ही होता है। अत सहज कर्म से तात्पर्य उन वासनाओं से है जिनके साथ मनुष्य का जन्म होता है। भगवान् श्रीकृष्ण का यह कथन है कि उन कर्मों को नहीं त्यागना चाहिए; जो मनुष्य की सहज अर्थात् स्वाभाविक वासनाओं से प्रेरित होते हैं; परन्तु उन्होंने यह नहीं कहा कि जिस दूषित वातावरण में मनुष्य का जन्म होता है उस वातावरण के दोषयुक्त कमर्ों को उसे करना चाहिए। दो प्रकार की शक्तियां हमारे कर्मों को प्रेरित और नियमित; सीमित और निश्चित करती हैं (1) आन्तरिक मानसिक स्वभाविक से उत्पन्न होने वाली प्रवृत्तियाँ; तथा (2) बाह्य वातावरण तथा विषयों से उत्पन्न होने वाली नयेनये प्रलोभन। मनुष्य को अपनी स्वाभाविक वासनाओं के सदोष होने पर भी उनका अनुसरण करना चाहिए; परन्तु उसी समय; उसमें बाह्य प्रलोभनों का त्याग करने का साहस और क्षमता होनी चाहिए। जिन संस्कारों के साथ हमारा जन्म हुआ है; उसके अनुसार हमको कर्म करने चाहिए। परन्तु स्मरण रहे कि ये कर्म निरहंकार और निस्वार्थ भाव से ही किये जाने चाहिए। बाह्य जगत् के प्रलोभन हमारे प्रलोभन को दूषित नहीं कर सकें; इसकी हमें सावधानी रखनी चाहिए। इस तथ्य पर भगवान् श्रीकृष्ण विशेष बल देते हैं। गीता के अनुसार; मनुष्य परिस्थितियों का स्वामी है; दास नहीं। जिस मात्रा में मनुष्य अपने स्वामित्व को दृढ़तापूर्वक व्यक्त कर पायेगा; उसी मात्रा में उसका विकास संभव होगा। क्या सभी कर्म दोष से आवृत नहीं हैं भगवान् श्रीकृष्ण का युक्तिवाद यह है कि जब सभी कर्म दोषयुक्त हैं; तो स्वकर्म का त्याग कर परधर्म का आचरण क्यों करना चाहिए यह सर्वथा अनुपयुक्त है। दूसरी बात यह है कि अहंकारपूर्वक कर्म करने पर ही वे बन्धन कारक होते हैं; अन्यथा नहीं। अत साधक को निरहंकार भाव से सहज कर्म का पालन करना चाहिए। इस तथ्य को यहाँ आरम्भ शब्द से इंगित किया गया है। इसके पूर्व; हम आरम्भ शब्द का वास्तविक अर्थ देख चुके हैं कि कर्तृत्वाभिमान रहितकर्म। कर्तृत्व का अभिमान ही वासनाओं को उत्पन्न करके कर्म को दोषयुक्त बना देता है। अज्ञान अवस्था में यह दोष अपरिहार्य है; जैसे अग्नि के साथ धूम्र। परन्तु यदि चूल्हे को बाहर खुले वातावरण में रखा जाये; तो धुंआ नष्ट हो जाता है और अग्नि प्रज्वलित हो उठती है। इसी प्रकार; ईश्वर का स्मरण करके निरहंकार भाव से जगत् कर्म करने पर अहंकार के अभाव में वासनाओं का आवरण नष्ट होकर स्वयं का शुद्ध चैतन्य स्वरूप स्पष्ट अनुभव होता है। सहज कर्म के पालन का फल क्या है सुनो
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.48।। हे कौन्तेय ! दोषयुक्त होने पर भी सहज कर्म को नहीं त्यागना
-चाहिए; क्योंकि सभी कर्म दोष से आवृत होते है, जैसे धुयें से अग्नि।।
+॥18.48॥ हे कौन्तेय ! दोषयुक्त होने पर भी सहज कर्म को नहीं त्यागना चाहिए; क्योंकि सभी कर्म दोष से आवृत होते है, जैसे धुयें से अग्नि॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+अतएव हे कुन्तीपुत्र! दोषयुक्त होनेपर भी सहज कर्मको[५] नहीं त्यागना चाहिये; क्योंकि धूएँसे अग्निकी भाँति सभी कर्म किसी-न-किसी दोषसे युक्त हैं[६]॥  
+सम्बन्ध—भगवान्ने तेरहवेंसे चालीसवें श्लोकतक संन्यास यानी सांख्यका निरूपण किया। फिर इकतालीसवें श्लोकसे यहाँतक कर्मयोगरूप त्यागका तत्त्व समझानेके लिये स्वाभाविक कर्मोंका स्वरूप और उनकी अवश्यकर्तव्यताका निर्देश करके तथा कर्मयोगमें भक्तिका सहयोग दिखलाकर उसका फल भगवत्प्राप्ति बतलाया; किंतु वहाँ संन्यासके प्रकरणमें यह बात नहीं कही गयी कि संन्यासका क्या फल होता है और कर्मोंमें कर्तापनका अभिमान त्याग कर उपासनाके सहित सांख्ययोगका किस प्रकार साधन करना चाहिये। अतः यहाँ उपासनाके सहित विवेक और वैराग्यपूर्वक एकान्तमें रहकर साधन करनेकी विधि और उसका फल बतलानेके लिये पुनः सांख्ययोगका प्रकरण आरम्भ करते हैं—
+
+[५]:जो स्वाभाविक कर्म श्रेष्ठ गुणोंसे युक्त हों, उनका त्याग नहीं करना चाहिये—इसमें तो कहना ही क्या है; पर जिनमें साधारणतः हिंसादि दोषोंका मिश्रण दीखता हो, वे भी शास्त्रविहित एवं न्यायोचित होनेके कारण दोषयुक्त दीखनेपर भी वास्तवमें दोषयुक्त नहीं हैं। इसलिये उन कर्मोंका भी त्याग नहीं करना चाहिये।
+
+[६]:जिस प्रकार धूएँसे अग्नि ओतप्रोत रहती है, धूआँ अग्निसे सर्वथा अलग नहीं हो सकता—उसी प्रकार आरम्भमात्र दोषसे ओतप्रोत हैं, क्रियामात्रमें किसी-न-किसी प्रकारसे किसी-न-किसी प्राणीकी हिंसा हो जाती है; क्योंकि संन्यास-आश्रममें भी शौच, स्नान और भिक्षाटनादि कर्मद्वारा किसी-न-किसी अंशमें प्राणियोंकी हिंसा होती ही है और ब्राह्मणके यज्ञादि कर्मोंमें भी आरम्भकी बहुलता होनेसे क्षुद्र प्राणियोंकी हिंसा होती है। इसलिये किसी भी वर्ण-आश्रमके कर्म साधारण दृष्टिसे सर्वथा दोषरहित नहीं हैं और कर्म किये बिना कोई रह नहीं सकता (गीता ३।५); इस कारण स्वधर्मका त्याग कर देनेपर भी कुछ-न-कुछ कर्म तो मनुष्यको करना ही पड़ेगा तथा वह जो कुछ करेगा, वही दोषयुक्त होगा। इसीलिये अमुक कर्म नीचा है या दोषयुक्त है—ऐसा समझकर मनुष्यको स्वधर्मका त्याग नहीं करना चाहिये; बल्कि उसमें ममता, आसक्ति और फलेच्छारूप दोषोंका त्याग करके उनका न्याययुक्त आचरण करना चाहिये। ऐसा करनेसे मनुष्यका अन्तःकरण शुद्ध होकर उसे शीघ्र ही परमात्माकी प्राप्ति हो जाती है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.48॥ हे कौन्तेय, अपने जन्म से उत्पन्न (स्वभाविक) कर्म को उसमें दोष होने पर भी नहीं त्यागना चाहिये, क्योंकि सभी आरम्भों में (कर्मों में) ही कोई न कोई दोष होता है, जैसे अग्नि धूँयें से ठकी होती है ।
 </details>
 </details>
 

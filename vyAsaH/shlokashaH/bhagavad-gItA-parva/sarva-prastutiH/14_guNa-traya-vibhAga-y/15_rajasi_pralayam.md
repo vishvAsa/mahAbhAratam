@@ -16,7 +16,7 @@ title = "15 रजसि प्रलयम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/15_rajasi_pralayam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते।  
 तथा प्रलीनस्तमसि मूढयोनिषु जायते॥14.15॥
@@ -33,6 +33,7 @@ title = "15 रजसि प्रलयम्"
 ॥14.15॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥14.15॥ **यदे**ति।
@@ -43,6 +44,7 @@ title = "15 रजसि प्रलयम्"
 तत्र जनित्वा स्वर्गादि-फल-साधन-कर्मस्व् अधिकरोतीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 (a) Meeting with death when Rajas is preponderant, one is rorn in the families of those who act for the sake of fruits for themselves. Being rorn in such families, he becomes alified to perform auspicious acts which constitute the way for attaining heaven and the like.
@@ -53,6 +55,7 @@ title = "15 रजसि प्रलयम्"
 सकल-पुरुषार्थारम्भानर्हो जायत इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 (b) Similarly, one who dies when Tamas is preponderant is born in the wombs of beings lacking in intelligence, namely, in the wombs of dogs, pigs etc. The meaning is that he is rorn as one incapable of realising any human end.
@@ -63,6 +66,10 @@ title = "15 रजसि प्रलयम्"
 <details><summary>Govindacharya</summary>
 
 'Dying when Rajas is regnant, one is born among those who are attached to works. Likewise, dying when Tamas is regnant, one is born in the wombs of the witless'.
+
+If one breathes his last when Rajas holds sway, he comes to be born among those who perform works for the sake of reward. And having been so born, he will prevail on himself to launch on such works as would procure for him Svarga and similar material fruit.
+
+Similarly, if one departs when under the influence of Tamas, he comes to be born in such wombs as those of dogs, swine etc., where he would be utterly incapacitated for the performance of such works as would lead to the acquisition of any of the usual ambitions of men (riches etc.,)
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -228,6 +235,13 @@ That means he will take on births in which he will not be qualified to start kar
 
 possibility of performing karmas to attain any of the purusharthas dharma, artha, kaama or moksha. That also means one should put effort to avoid being born in such births with increased tamas. Having been born as human due to some great good deeds, one should put all efforts to make the best use of it. So one should put efforts to increase the quality of satva and acquire knowledge and perform means to liberation is the teaching in these slokas.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“If the Soul leaves the body when Rajo-GuNa is prevailing, one is born in a family that is attached to doing desire-motivated-works. Similarly, if the Soul leaves the body when Thamo-GuNa is predominant, that Soul is sure to be born in the wombs of those beings who do not have Jnaana (like, animals, snakes, birds, plants, trees etc..,).
+
+(Those beings who lack intelligence are the thiryak-s – animals whose vertebral column is horizontal, like dogs, pigs, snakes, birds etc…, and sThaavara-s who can not move – like plants, trees etc.., . Taking birth as animals and trees, one is not capable of realizing any of the four PurushaarThaas – Dharma, ArTha, Kaama and Moksha. To a very great extent, it is the food that we eat, which produces the Saathvik, Raajasik and Thaamasik GuNa-s. Rajo-GuNa motivates a person to do desire-motivated works, including enjoying in Heavens and Thamo-Guna will send the Souls to births in animal and plant species, as Bhagavaan Sri-Krishna said).
+</details>
 </details>
 
 </div>
@@ -239,67 +253,75 @@ possibility of performing karmas to attain any of the purusharthas dharma, artha
 
 ॥14.15॥ --,**रजसि** गुणे विवृद्धे **प्रलयं** मरणं **गत्वा**  
 प्राप्य **कर्मसङ्गिषु** कर्मासक्ति-युक्तेषु मनुष्येषु **जायते।  
-तथा** तद्वद् एव **प्रलीनः** मृतः **तमसि** विवृद्धे **मूढयोनिषु** पश्वादियोनिषु **जायते**॥  
-अतीत-श्लोकार्थस्यैव संक्षेपः उच्यते --,
-</details>
+तथा** तद्वद् एव **प्रलीनः** मृतः **तमसि** विवृद्धे **मूढयोनिषु** पश्वादियोनिषु **जायते**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.15॥ --,**रजसि** गुणे विवृद्धे **प्रलयं** मरणं **गत्वा** प्राप्य **कर्मसङ्गिषु** कर्मासक्तियुक्तेषु मनुष्येषु **जायते। तथा** तद्वदेव **प्रलीनः** मृतः **तमसि** विवृद्धे **मूढयोनिषु** पश्वादियोनिषु **जायते**॥ अतीतश्लोकार्थस्यैव संक्षेपः उच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.15 Pralayam gatva, when one does; rajasi, while the ality of rajas
-predominates; jayate, he is born; karma-sangisu, among people attached
-to activity, among human beings having attachment to work. Tatha,
-similarly, in that very way; pralinah, when one dies; tamasi, while
-tamas predominates; jayate, he takes birth; mudha-yonisu, among the
-stupid species, such as animals etc. A summary of the idea of the
-preceding (three) verses is being stated:
+14.15 Pralayam gatva, when one does; rajasi, while the ality of rajas predominates; jayate, he is born; karma-sangisu, among people attached to activity, among human beings having attachment to work. Tatha, similarly, in that very way; pralinah, when one dies; tamasi, while tamas predominates; jayate, he takes birth; mudha-yonisu, among the stupid species, such as animals etc.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.15॥ रजोगुणकी वृद्धिके समय मरनेपर कर्मसंगियोंमें अर्थात् कर्मोंमें
-आसक्त हुए मनुष्योंमें उत्पन्न होता है और वैसे ही तमोगुणके बढ़नेपर मरा
-हुआ मनुष्य मूढ़योनिमें अर्थात् पशु आदि योनियोंमें उत्पन्न होता है।
+॥14.15॥ रजोगुणकी वृद्धिके समय मरनेपर कर्मसंगियोंमें अर्थात् कर्मोंमें आसक्त हुए मनुष्योंमें उत्पन्न होता है और वैसे ही तमोगुणके बढ़नेपर मरा हुआ मनुष्य मूढ़योनिमें अर्थात् पशु आदि योनियोंमें उत्पन्न होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.15॥ रजः-समुद्रेके मृतस्य फल-विशेषं दर्शयति -- **रजसीति।** जायते शरीरं
-गृह्णातीत्यर्थः।  
-यथा सत्त्वे रजसि च प्रवृद्धे मृतो ब्रह्म-लोकादिषु
-मनुष्य-लोके च देवादिषु मनुष्येषु च जायते तथैवेत्याह -- **तद्वद् इति।**
+॥14.15॥ रजः-समुद्रेके मृतस्य फल-विशेषं दर्शयति -- **रजसीति।** जायते शरीरं गृह्णातीत्यर्थः। यथा सत्त्वे रजसि च प्रवृद्धे मृतो ब्रह्म-लोकादिषु मनुष्य-लोके च देवादिषु मनुष्येषु च जायते तथैवेत्याह -- **तद्वद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+रजोगुणम् मेल् ऎऴुम्बि इरुक्कुम्बॊऴुदु मरणमडैन् दवऩ् कर्मत्तिल् मिगुन्द पऱ्ऱु उडैय मऩिद कुलत्तिल् पिऱप्पाऩ्। अव्वाऱे तमसाऩदु मेल् ओङ्गि इरुक्कुम्बॊऴुदु मरणम् टैन्दवऩ् मूडजऩ्मङ्गळाऩ पसु मुदलियवैगळिल् पिऱप्पाऩ्।
+
+</details>
+
+</details>
+
+  
+अतीत-श्लोकार्थस्यैव संक्षेपः उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+A summary of the idea of the preceding (three) verses is being stated:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कडन्द स्लोगङ्गळिल् कूऱप्पट्ट अर्त्तत्तैये सुरुक्क मागक् कूऱुगिऱार्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥14.15॥ कर्मसङ्गिषु श्रौत-स्मार्त-कर्मानुष्ठातृषु मनुष्येषु।  
-मूढयोनिषु
-तिर्यक्-स्थावरचाण्डालादिषु।
+मूढयोनिषु तिर्यक्-स्थावरचाण्डालादिषु।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥14.15॥ रजः-प्रवृद्धिकृतं फल-विशेषम् आह।  
-रजसि प्रवृद्धे प्रलयं मरणं गत्वा
-प्राप्य देहभृत् कर्मसङ्गिषु कर्मासक्ति-युक्तेषु मनुष्येषु जायते।  
-यथा
-सत्त्वे रजसि च प्रवृद्धे मृतो देहभृत् ब्रह्म-लोकादिषु मनुष्य-लोके च
-देवादिषु मनुष्येषु च जायते।  
-तथा तमसि प्रवृद्धे देही मूढानां पश्चादीनां
-योनिषु जायते उत्पद्यत इत्यर्थः।
+रजसि प्रवृद्धे प्रलयं मरणं गत्वा प्राप्य देहभृत् कर्मसङ्गिषु कर्मासक्ति-युक्तेषु मनुष्येषु जायते।  
+यथा सत्त्वे रजसि च प्रवृद्धे मृतो देहभृत् ब्रह्म-लोकादिषु मनुष्य-लोके च देवादिषु मनुष्येषु च जायते।  
+तथा तमसि प्रवृद्धे देही मूढानां पश्चादीनां योनिषु जायते उत्पद्यत इत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.15॥ रजसि प्रवृद्धे सति प्रलयं मृत्युं गत्वा प्राप्य कर्मसङ्गिषु
-श्रुति-स्मृति-विहित-प्रतिषिद्ध-कर्म-फलाधिकारिषु मनुष्येषु जायते।  
-तथा तद्वद् एव
-तमसि प्रवृद्धे प्रलीनो मृतो मूढयोनिषु पश्वादिषु जायते।
+॥14.15॥ रजसि प्रवृद्धे सति प्रलयं मृत्युं गत्वा प्राप्य कर्मसङ्गिषु श्रुति-स्मृति-विहित-प्रतिषिद्ध-कर्म-फलाधिकारिषु मनुष्येषु जायते।  
+तथा तद्वद् एव तमसि प्रवृद्धे प्रलीनो मृतो मूढयोनिषु पश्वादिषु जायते।
 </details>
 
 <details><summary>रामरायः - १५</summary>
@@ -328,6 +350,10 @@ preceding (three) verses is being stated:
 <details><summary>Mahadeva Sastri</summary>
 
 Meeting death in Rajas, he is born among those attached to action; and, dying in Tamas, he is born in the wombs of the irrational.
+
+If he meets death when Rajas is predominant, he is born among men, who are attached to action. The irrational: cattle and the like.
+
+Here follows a summary of what has been taught in the preceding verses:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -349,6 +375,26 @@ Meeting death in Rajas, he is born among those attached to action; and, dying in
 इदानीं सत्त्वादीनां स्वानुरूप-कर्म-द्वारतो  
 विचित्र-फल-हेतुत्वं प्रकटयति—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+इति । मल रहितान् रजस्तमसोरन्यतरस्योद्भवो मलम् तद्रहितान् । लोकान् ब्रह्मलोकादीन् इत्यर्थः । कैवल्यं तु सम्यग्दर्शिनामेव गुणातीतानाम् इति द्रष्टव्यम् ।  
+रजसि रजो गुणे तु प्रवृद्धे सति प्रलयं मरणं गत्वा प्राप्य देहभृद् देहवान् आत्मा ‘कर्मसङ्गिषु कर्माऽऽसक्तियुक्तेषु मनुष्येषु जायते’ इति भाष्यम् । तथा तद्वदेव तमसि तमोगुणे प्रवृद्धे सति मरणं प्राप्य देहभृद् मूढयोनिषु पश्चादियोनिषु जायते पुनर्जन्म लभते ।  
+अवतरणम्-अतीतश्लोकार्थस्यैव संक्षेप उच्यते-कर्मण इति ।  
+व्याख्या-कर्मणः सुकृतस्य सात्त्विकस्येत्यर्थः । सात्त्विकम् एव निर्मलं फलम् भवतीति शिष्टा आहुः, कथयन्ति । रजसस्तु राजसस्य तु कर्मणः फलं दुःखमेव । कारणानुरूप्याद् राजसमेव शिष्टा आहुः । (तथा) तमसस्तामसस्य कर्मणस्तु अधर्मस्य फलम् अज्ञानम् आहुः कथयन्ति शिष्टा इति शेषः । सात्त्विकादिकर्माणि अष्टादशे ‘नियतं सङ्गरहितम्’ इत्यादिना वक्ष्यति ।  
+अवतरणम् -- कस्माद् गुणात् किं जायते इति संक्षिप्य दर्शयतिसत्त्वादिति ।  
+व्याख्या-सत्त्वात् लब्धात्मकात्, ज्ञानं संजायते समुत्पद्यते सर्वकरणद्वारकमित्यानन्दगिरिः । रजसो लब्धात्मकात्, लोभ एव च न तु कदापि लोभस्याऽभावः । तमसो लब्धात्मकात् प्रमादमोहौ भवतः । अज्ञानम् एव च भवति संजायते न तु कदाचिदपि अज्ञानस्याऽभावो भवति । प्रमादः प्राप्तकर्तव्याऽकरणम् । मोहो वेदितव्यस्यान्यथा वेदनम् । अज्ञानम् अविवेकः विवेकस्याऽभावः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सत्त्वे प्रवृद्धे सति यदा देही मृत्युं याति, तदा उत्तमा हिरण्यगर्भाद्यः, तद्विदां तदुपासकानां ये अमलाः प्रकाशमया लोका भोगस्थानविशेषाः; तान्प्राप्नोति । रजसि प्रवृद्धे तु मृत्युं गत्वा कर्मसङ्गिषु कर्माधिकारिषु मनुष्येषु जायते । तमसि प्रवृद्धे सति तु प्रलीनो मृतः मूढयोनिषु पश्वादिषु जायते ॥ १४—१५ ॥ अथ सत्त्वादीनां स्वानुरूपकर्मद्वारेण विचित्रफलहेतुत्वं दर्शयति-
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+संगो येषामास्ति ते कर्मसंगिनः तेषु कर्मसंगिषु कर्माभिनिविष्टचेतस्सु जायते उत्पन्नो भवति । तथा देहभृत् जीवः विवृद्धे तमसि तमोगुणे प्रलीनः सन् प्रकर्षेण लीनः प्रलीनः मृतः सन् मूढयोनिषु मूढा अज्ञानाथ ताः योनयश्च मूढयोनयः तासु मूढयोनिषु पश्चादिषु जायते उत्पन्नो भवति ।  
+सत्त्वादीनां निर्मलादिफलत्वे हेतुमाह । सत्त्वादीति । सत्त्वात् सत्त्वगुणात् ज्ञानं सारासारविवेकनैपुण्यं संजायते उत्पन्नं भवति तस्मात् ज्ञानात् निर्मलं
 </details>
 </details>
 
@@ -370,6 +416,20 @@ Meeting death in Rajas, he is born among those attached to action; and, dying in
 <details><summary>Subba Rau</summary>
 
 Going to dissolution when Rajas prevails, he is born among those attached to action; and dissolved during the increase of Tamas, he is born among the classes of deluded beings.
+
+V. Attached to action: i.e., to Kamya Karma or acts meant to yield some desires. The classes of, &c.: the races of Daityas. (15).
+
+A. The results of the action of the Sâtvika, &c., are given in the following:
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु**– रजसि ‘प्रवृद्धे’ इति च वर्तते । प्रलयं गत्वा मृत्वा कर्मसङ्गिषु काम्यकर्मसङ्गवत्सु स्वर्गाद्युद्देश्यककर्मानुष्ठातृकुले जायते । तथाशब्दः समुच्चये । तमसि प्रवृद्धे प्रलीनः मृतः मूढयोनिषु मिथ्याज्ञानिकुले जायते ॥ १५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+रजसि प्रवृद्धे सति प्रलयं गत्वा मृत्युं प्राप्य, कर्मसङ्गिषु श्रुत्यादिविहितप्रतिषिद्धकर्मफलाधिकारिषु मनुष्येषु जायते। तथा तद्वदेव तमसि प्रवृद्धे प्रलीनः मृतः मूढयोनिषु पश्चादिषु जायते । इदानीं स्वानुरूपकर्मद्वारा सत्त्वादीनां विचित्रफलतां सङ्क्षिप्याह - कर्मण इति॥
 </details>
 </details>
 
@@ -411,15 +471,12 @@ Going to dissolution when Rajas prevails, he is born among those attached to act
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥14.15॥ रजसीति कर्मसङ्गिषु मध्यमलोकेषु जायते। तमसीति अधोयोनिषु
-नीचलोकेषु जायते।
+॥14.15॥ रजसीति कर्मसङ्गिषु मध्यमलोकेषु जायते। तमसीति अधोयोनिषु नीचलोकेषु जायते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥14.15॥ किञ्चैवमेव रजसि प्रवृद्धे प्रलयं गत्वा मृत्युमवाप्य कर्मसङ्गिषु
-कर्मासक्तेषु तेषु नरेषु पुनस्तदाचरणेन तत्फलभोगार्थं जायते। तथा तमसि
-प्रवृद्धे प्रलीनो मृतो मूढयोनिष्वासुरेषु जायते।
+॥14.15॥ किञ्चैवमेव रजसि प्रवृद्धे प्रलयं गत्वा मृत्युमवाप्य कर्मसङ्गिषु कर्मासक्तेषु तेषु नरेषु पुनस्तदाचरणेन तत्फलभोगार्थं जायते। तथा तमसि प्रवृद्धे प्रलीनो मृतो मूढयोनिष्वासुरेषु जायते।
 </details>
 </details>
 
@@ -429,9 +486,44 @@ Going to dissolution when Rajas prevails, he is born among those attached to act
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥14.15॥ किंच **-- रजसीति**। रजसि प्रवृद्धे सति मृत्युं प्राप्य
-कर्मासक्तेषु मनुष्येषु जायते। तथा तमसि प्रवृद्धे सति प्रलीनो मृतो
-मूढयोनिषु पश्वादिषु जायते।
+॥14.15॥ किंच **-- रजसीति**। रजसि प्रवृद्धे सति मृत्युं प्राप्य कर्मासक्तेषु मनुष्येषु जायते। तथा तमसि प्रवृद्धे सति प्रलीनो मृतो मूढयोनिषु पश्वादिषु जायते।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/14_guNa-traya-vibhAga-y/15_rajasi_pralayam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+कर्म-सङ्गिषु कर्मासक्त-मनुष्येषु ॥१५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+रजसि प्रवृद्धे प्रलय्ं मरणं गत्वा जनः कर्म-सङ्गिषु काम्य-कर्मासक्तेषु नृषु मध्ये जायते । तथा तमसि प्रवृद्धे प्रलीनो मृतो जनो मूढ-योनिषु पश्व्-आदिषु ॥१५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/14_guNa-traya-vibhAga-y/15_rajasi_pralayam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+त० दी०-रजसीति । रजसि प्रवृद्धे प्रलयं मृत्युं गत्वा प्राप्य कर्मसङ्गिषु फलाभिसंधियुक्तकर्मस्वासक्तेषु मनुष्येषु जायते । तथा तमसि प्रवृद्धे प्रलीनो मृतो मूढयोनिषु पश्वादिषु जायते ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+रजसि रजोगुणे प्रवृद्धे सति देहभृत् प्रलयं मरणं गत्वा प्राप्य कर्म-सङ्गिषु कामासक्तियुक्तेषु लोकेषु जायते उत्पद्यते । कर्मिणो यत्र निवसन्ति तादृशं कर्मलोकं मर्त्यलोकं भूलोकं पुनः प्राप्नुवंति ते ये रजो-गुणविकासकाले म्रियन्ते । एवमेव तमसि तमोगुणे प्रवृद्धे प्रलयं गत्वा देहभृत् जीवः मूढयोनिषु पश्वादियोनिषु जायते जन्म प्राप्नोति ।  
+तमःप्रचुरे काले यो देहं त्यजति सः पश्वादीनां जन्म प्राप्नोति ॥ १५ ॥
+</details>
 
 </details>
 
@@ -442,13 +534,12 @@ Going to dissolution when Rajas prevails, he is born among those attached to act
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-14.15 (a) Meeting with dissolution when Rajas is prevalent, one is born among those attached to work৷৷. (b) Similarly, one who has met with dissolution when Tamas prevails, is born in the womb of beings lacking in intelligence.
+14.15 (a) Meeting with dissolution when Rajas is prevalent, one is born among those attached to work… (b) Similarly, one who has met with dissolution when Tamas prevails, is born in the womb of beings lacking in intelligence.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.15 When one dies while rajas predominates, he is born among people attached to activity. Similarly, when one dies while tamas predominates,
-he takes birth among the stupid species.
+14.15 When one dies while rajas predominates, he is born among people attached to activity. Similarly, when one dies while tamas predominates, he takes birth among the stupid species.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -468,18 +559,43 @@ he takes birth among the stupid species.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.15 रजसि in Rajas; प्रलयम् death; गत्वा meeting; कर्मसङ्गिषु among those attached to action; जायते (he) is born; तथा so; प्रलीनः dying;
-तमसि in inertia; मूढयोनिषु in the wombs of the senseless; जायते (he) is born.Commentary Meeting with death in Rajas If he dies when Rajas is predominant in him; he is born among men who are attached to action. If he dies when Tamas is fully predominant in him; he takes birth in ignorant species such as cattle; birds; beasts or insects.He may take his birth amongst the dull and the stupid or the lowest grades of human beings. He need not take the body of an animal. This is the view of some persons.
+14.15 रजसि in Rajas; प्रलयम् death; गत्वा meeting; कर्मसङ्गिषु among those attached to action; जायते (he) is born; तथा so; प्रलीनः dying; तमसि in inertia; मूढयोनिषु in the wombs of the senseless; जायते (he) is born.Commentary Meeting with death in Rajas If he dies when Rajas is predominant in him; he is born among men who are attached to action. If he dies when Tamas is fully predominant in him; he takes birth in ignorant species such as cattle; birds; beasts or insects.He may take his birth amongst the dull and the stupid or the lowest grades of human beings. He need not take the body of an animal. This is the view of some persons.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 If it meets with death when Rajas is predominant, then it is born amongst those who are attached to work; likewise if it meets with death when Tamas is predominant, then it is born in the wombs of irrational species.
+
+Further: If it meets etc. Meeting with death when Rajas is predominant, it is born amongst men attached to work; likewise if it meets with death when Tamas is predominant, then it is born in the wombs of irrational species like the animals.
 </details>
 
 <details><summary>Telang</summary>
 
 Encountering death during (the prevalence of) passion, he is born among those attached to action. Likewise, dying during (the prevalence of) darkness, he is born in the wombs of the ignorant.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Going to dissolution when passion prevails, one is born among those that are attached to work.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Meeting death in Rajas he is born among those attached to action; so dying in Tamas, he is born in the wombs of the irrational.
+
+> *Note:* Meeting... Rajas: If he dies when Rajas is predominant in him.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Having gone to dissolution in Motion, he is born among those attached to action; if dissolved in Inertia, he is born in the wombs of the sense-less.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Having gone to dissolution in Mobility, he is born among those attached to action; if dissolved in Inertia, he is born in the wombs of the senseless. (15)
+
+**रजसि** in mobility; **प्रलयं** to dissolution; **गत्वा** having gone; **कर्मसंगिषु**=**कर्मणि** **संगः येषां तेषु** in action, attachment, whose, amongst them; **जायते** is born; **तथा**so;**प्रलीनः** dissolved; **तमसि** in inertia; **मूढयोनिषु = मूढानाम् योनिषु** of the senseless, in the wombs; **जायते** is born.
 </details>
 </details>
 
@@ -490,89 +606,37 @@ Encountering death during (the prevalence of) passion, he is born among those at
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।14.15।। रजोगुणके बढ़नेपर मरनेवाला प्राणी मनुष्ययोनिमें जन्म लेता है तथा
-तमोगुणके बढ़नेपर मरनेवाला मूढ़योनियोंमें जन्म लेता है।
+॥14.15॥ रजोगुणके बढ़नेपर मरनेवाला प्राणी मनुष्ययोनिमें जन्म लेता है तथा तमोगुणके बढ़नेपर मरनेवाला मूढ़योनियोंमें जन्म लेता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।14.15।।***व्याख्या --***  **रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते --**
-अन्तसमयमें जिसकिसी भी मनुष्यमें जिसकिसी कारणसे रजोगुणकी लोभ; प्रवृत्ति;
-अशान्ति; स्पृहा आदि वृत्तियाँ बढ़ जाती हैं और उसी वृत्तिके चिन्तनमें
-उसका शरीर छूट जाता है; तो वह मृतात्मा प्राणी कर्मोंमें आसक्ति रखनेवाले
-मनुष्योंमें जन्म लेता है। जिसने उम्रभर अच्छे काम; आचरण किये हैं; जिसके
-अच्छे भाव रहे हैं; वह यदि अन्तकालमें रजोगुणके बढ़नेपर मर जाता है; तो
-मरनेके बाद मनुष्ययोनिमें जन्म लेनेपर भी उसके आचरण; भाव अच्छे ही रहेंगे;
-वह शुभकर्म करनेवाला ही होगा। जिसका साधारण जीवन रहा है; वह यदि अन्तसमयमें
-रजोगुणकी लोभ आदि वृत्तियोंके बढ़नेपर मर जाता है; तो वह मनुष्ययोनिमें आकर
-पदार्थ; व्यक्ति; क्रिया आदिमें आसक्तिवाला ही होगा। जिसके जीवनमें काम;
-क्रोध आदिकी ही मुख्यता रही है; वह यदि रजोगुणके बढ़नेपर मर जाता है; तो वह
-मनुष्ययोनिमें जन्म लेनेपर भी विशेषरूपसे आसुरी सम्पत्तिवाला ही होगा।
-तात्पर्य यह हुआ कि मनुष्यलोकमें जन्म लेनेपर भी गुणोंके तारतम्यसे
-मनुष्योंके तीन प्रकार हो जाते हैं अर्थात् तीन प्रकारके स्वभाववाले मनुष्य
-हो जाते हैं। परन्तु इसमें एक विशेष ध्यान देनेकी बात है कि रजोगुणकी
-वृद्धिपर मरकर मनुष्य बननेवाले प्राणी कैसे ही आचरणोंवाले क्यों न हों; उन
-सबमें भगवत्प्रदत्त विवेक रहता ही है। अतः प्रत्येक मनुष्य इस विवेकको
-महत्त्व देकर सत्सङ्ग; स्वाध्याय आदिसे इस विवेकको स्वच्छ करके ऊँचे उठ
-सकते हैं; परमात्माको प्राप्त कर सकते हैं। इस भगवत्प्रदत्त विवेकके कारण
-सबकेसब मनुष्य भगवत्प्राप्तिके अधिकारी हो जाते हैं।**तथा प्रलीनस्तमसि
-मूढयोनिषु जायते --** अन्तकालमें; जिसकिसी भी मनुष्यमें; जिसकिसी कारणसे
-तात्कालिक तमोगुण बढ़ जाता है अर्थात् तमोगुणकी प्रमाद; मोह; अप्रकाश आदि
-वृत्तियाँ बढ़ जाती हैं और उन वृत्तियोंका चिन्तन करते हुए ही वह मरता है;
-तो वह मनुष्य पशु; पक्षी; कीट; पतंग; वृक्ष; लता आदि मूढ़योनियोंमें जन्म
-लेता है। इन मूढ़योनियोंमें मूढ़ता तो सबमें रहती है; पर वह न्यूनाधिकरूपसे
-रहती है जैसे -- वृक्ष; लता आदि योनियोंमें जितनी अधिक मूढ़ता होती है;
-उतनी मूढ़ता पशु; पक्षी आदि योनियोंमें नहीं होती। अच्छे काम करनेवाला
-मनुष्य यदि अन्तसमयमें तमोगुणकी तात्कालिक वृत्तिके बढ़नेपर मरकर
-मूढ़योनियोंमें,भी चला जाय; तो वहाँ भी उसके गुण; आचरण अच्छे ही होंगे;
-उसका स्वभाव अच्छे काम करनेका ही होगा। जैसे; भरत मुनिका अन्तसमयमें
-तमोगुणकी वृत्तिमें अर्थात् हरिणके चिन्तनमें शरीर छूटा; तो वे
-मूढ़योनिवाले हरिण बन गये। परन्तु उनका मनुष्यजन्ममें किया हुआ त्याग; तप
-हरिणके जन्ममें भी वैसा ही बना रहा। वे हरिणयोनिमें भी अपनी माताके साथ
-नहीं रहे; हरे पत्ते न खाकर सूखे पत्ते ही खाते रहे; आदि। ऐसी सावधानी
-मनुष्योंमें भी बहुत कम होती है; जो कि भरत मुनिकी हरिणजन्ममें
-थी।***सम्बन्ध --***  अन्तकालमें गुणोंके तात्कालिक बढ़नेपर मरनेवाले
-मनुष्योंकी ऐसी गतियाँ क्यों होती हैं -- इसे आगेके श्लोकमें बताते हैं।
+॥14.15॥***व्याख्या --***  **रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते --** अन्तसमयमें जिसकिसी भी मनुष्यमें जिसकिसी कारणसे रजोगुणकी लोभ; प्रवृत्ति; अशान्ति; स्पृहा आदि वृत्तियाँ बढ़ जाती हैं और उसी वृत्तिके चिन्तनमें उसका शरीर छूट जाता है; तो वह मृतात्मा प्राणी कर्मोंमें आसक्ति रखनेवाले मनुष्योंमें जन्म लेता है। जिसने उम्रभर अच्छे काम; आचरण किये हैं; जिसके अच्छे भाव रहे हैं; वह यदि अन्तकालमें रजोगुणके बढ़नेपर मर जाता है; तो मरनेके बाद मनुष्ययोनिमें जन्म लेनेपर भी उसके आचरण; भाव अच्छे ही रहेंगे; वह शुभकर्म करनेवाला ही होगा। जिसका साधारण जीवन रहा है; वह यदि अन्तसमयमें रजोगुणकी लोभ आदि वृत्तियोंके बढ़नेपर मर जाता है; तो वह मनुष्ययोनिमें आकर पदार्थ; व्यक्ति; क्रिया आदिमें आसक्तिवाला ही होगा। जिसके जीवनमें काम; क्रोध आदिकी ही मुख्यता रही है; वह यदि रजोगुणके बढ़नेपर मर जाता है; तो वह मनुष्ययोनिमें जन्म लेनेपर भी विशेषरूपसे आसुरी सम्पत्तिवाला ही होगा। तात्पर्य यह हुआ कि मनुष्यलोकमें जन्म लेनेपर भी गुणोंके तारतम्यसे मनुष्योंके तीन प्रकार हो जाते हैं अर्थात् तीन प्रकारके स्वभाववाले मनुष्य हो जाते हैं। परन्तु इसमें एक विशेष ध्यान देनेकी बात है कि रजोगुणकी वृद्धिपर मरकर मनुष्य बननेवाले प्राणी कैसे ही आचरणोंवाले क्यों न हों; उन सबमें भगवत्प्रदत्त विवेक रहता ही है। अतः प्रत्येक मनुष्य इस विवेकको महत्त्व देकर सत्सङ्ग; स्वाध्याय आदिसे इस विवेकको स्वच्छ करके ऊँचे उठ सकते हैं; परमात्माको प्राप्त कर सकते हैं। इस भगवत्प्रदत्त विवेकके कारण सबकेसब मनुष्य भगवत्प्राप्तिके अधिकारी हो जाते हैं।**तथा प्रलीनस्तमसि मूढयोनिषु जायते --** अन्तकालमें; जिसकिसी भी मनुष्यमें; जिसकिसी कारणसे तात्कालिक तमोगुण बढ़ जाता है अर्थात् तमोगुणकी प्रमाद; मोह; अप्रकाश आदि वृत्तियाँ बढ़ जाती हैं और उन वृत्तियोंका चिन्तन करते हुए ही वह मरता है; तो वह मनुष्य पशु; पक्षी; कीट; पतंग; वृक्ष; लता आदि मूढ़योनियोंमें जन्म लेता है। इन मूढ़योनियोंमें मूढ़ता तो सबमें रहती है; पर वह न्यूनाधिकरूपसे रहती है जैसे -- वृक्ष; लता आदि योनियोंमें जितनी अधिक मूढ़ता होती है; उतनी मूढ़ता पशु; पक्षी आदि योनियोंमें नहीं होती। अच्छे काम करनेवाला मनुष्य यदि अन्तसमयमें तमोगुणकी तात्कालिक वृत्तिके बढ़नेपर मरकर मूढ़योनियोंमें,भी चला जाय; तो वहाँ भी उसके गुण; आचरण अच्छे ही होंगे; उसका स्वभाव अच्छे काम करनेका ही होगा। जैसे; भरत मुनिका अन्तसमयमें तमोगुणकी वृत्तिमें अर्थात् हरिणके चिन्तनमें शरीर छूटा; तो वे मूढ़योनिवाले हरिण बन गये। परन्तु उनका मनुष्यजन्ममें किया हुआ त्याग; तप हरिणके जन्ममें भी वैसा ही बना रहा। वे हरिणयोनिमें भी अपनी माताके साथ नहीं रहे; हरे पत्ते न खाकर सूखे पत्ते ही खाते रहे; आदि। ऐसी सावधानी मनुष्योंमें भी बहुत कम होती है; जो कि भरत मुनिकी हरिणजन्ममें थी।***सम्बन्ध --***  अन्तकालमें गुणोंके तात्कालिक बढ़नेपर मरनेवाले मनुष्योंकी ऐसी गतियाँ क्यों होती हैं -- इसे आगेके श्लोकमें बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।14.15।। पूर्वोक्त सिद्धांत के अनुसार ही मरणकाल में रजोगुण के आधिक्य के
-प्रभाव से जीव कर्मासक्त मनुष्य लोक में जन्म लेता है। उसके लिए कर्म करने
-और फल भोगने के लिए यही अत्यन्त उपयुक्त क्षेत्र है। इसके विपरीत यदि तमोगुण
-के प्रवृद्ध हुए काल में जीव देह का त्याग करता है; तो उसके फलस्वरूप वह
-मूढ़योनि अर्थात् पशुपक्षी या वनस्पति जीवन को प्राप्त होता है। कुछ
-दार्शनिकों का यह मत है कि एक बार विकास के सोपान पर मनुष्यत्व को प्राप्त
-कर लेने के पश्चात् हमारा निम्न स्तर की योनियों में पतन नहीं होता।
-निसन्देह; यह सान्त्वना प्रदान करने वाला मत है परन्तु अनुभूत उपलब्ध
-तथ्यों के विरुद्ध होने से ग्राह्य नहीं हो सकता। वास्तविकता यह है कि
-प्रगति के लिए सर्वोत्तम परिस्थिति और वातावरण को उपलब्ध कराने के पश्चात्
-भी सभी मनुष्य समान रूप से उनका उपयोग करके गौरवमयी सांस्कृतिक प्रतिष्ठा
-को प्राप्त नहीं होते। एक धनी मनुष्य का सामान्य बुद्धि का पुत्र; जीवन के
-प्रारम्भ से ही अनुकूल स्थिति को प्राप्त करता है तथापि प्राय यह देखा जाता
-है कि वह अपनी स्थिति का उचित उपयोग करने के स्थान पर प्रमाद और विलास का
-जीवन जीकर अपना सर्वनाश ही कर लेता है। बुद्धि से सम्पन्न होने पर भी हम में
-से कितने लोग विवेकपूर्ण आचरण करते हैं समाज के कुछ लोग तो पशुओं की ओर
-ईर्ष्या की दृष्टि से देखते हुए घोषणा भी करते हैं कि उनका जीवन श्रेष्ठतर
-और सुखी है कहने का तात्पर्य यह हुआ कि कुछ अल्पसंख्यक द्विपादों की दृष्टि
-से चतुष्पादों का जीवन उच्चतर विकास का है यदि किसी व्यक्ति का यही विचार
-हो; तो उसके लिए पशुजीवन निन्दनीय न होकर वरणीय होता है; जिसकी वह कामना
-करता है। मद्यपान न करने वाला एक संयमी पुरुष मधुशाला को दुखालय समझता है
-किन्तु एक मद्यपायी को वही स्थान सुख और शान्ति का विश्रामालय प्रतीत होता
-है। तामसिक प्रवृत्ति के लोगों के लिए पशुयोनि में जन्म लेना माने आनन्द
-प्राप्ति का अद्भुत अवसर है; जहाँ वे अपनी रुचि और प्रवृत्ति को पूर्णतया
-व्यक्त कर सकते हैं। इस प्रकार दर्शनशास्त्र की दृष्टि से देखने पर हमें
-बिना किसी सन्देह या संकोच के यह स्वीकार करना पड़ेगा कि तमोगुणी लोगों को
-पशु देह में ही पूर्ण सन्तोष का अनुभव होगा। अत यहाँ कहा गया है; तमोगुण के
-प्रवृद्ध हुए काल में मरण होने पर जीव मूढ़योनि में जन्म लेता है। प्रस्तुत
-प्रकरण का सारांश यही है कि
+॥14.15॥ पूर्वोक्त सिद्धांत के अनुसार ही मरणकाल में रजोगुण के आधिक्य के प्रभाव से जीव कर्मासक्त मनुष्य लोक में जन्म लेता है। उसके लिए कर्म करने और फल भोगने के लिए यही अत्यन्त उपयुक्त क्षेत्र है। इसके विपरीत यदि तमोगुण के प्रवृद्ध हुए काल में जीव देह का त्याग करता है; तो उसके फलस्वरूप वह मूढ़योनि अर्थात् पशुपक्षी या वनस्पति जीवन को प्राप्त होता है। कुछ दार्शनिकों का यह मत है कि एक बार विकास के सोपान पर मनुष्यत्व को प्राप्त कर लेने के पश्चात् हमारा निम्न स्तर की योनियों में पतन नहीं होता। निसन्देह; यह सान्त्वना प्रदान करने वाला मत है परन्तु अनुभूत उपलब्ध तथ्यों के विरुद्ध होने से ग्राह्य नहीं हो सकता। वास्तविकता यह है कि प्रगति के लिए सर्वोत्तम परिस्थिति और वातावरण को उपलब्ध कराने के पश्चात् भी सभी मनुष्य समान रूप से उनका उपयोग करके गौरवमयी सांस्कृतिक प्रतिष्ठा को प्राप्त नहीं होते। एक धनी मनुष्य का सामान्य बुद्धि का पुत्र; जीवन के प्रारम्भ से ही अनुकूल स्थिति को प्राप्त करता है तथापि प्राय यह देखा जाता है कि वह अपनी स्थिति का उचित उपयोग करने के स्थान पर प्रमाद और विलास का जीवन जीकर अपना सर्वनाश ही कर लेता है। बुद्धि से सम्पन्न होने पर भी हम में से कितने लोग विवेकपूर्ण आचरण करते हैं समाज के कुछ लोग तो पशुओं की ओर ईर्ष्या की दृष्टि से देखते हुए घोषणा भी करते हैं कि उनका जीवन श्रेष्ठतर और सुखी है कहने का तात्पर्य यह हुआ कि कुछ अल्पसंख्यक द्विपादों की दृष्टि से चतुष्पादों का जीवन उच्चतर विकास का है यदि किसी व्यक्ति का यही विचार हो; तो उसके लिए पशुजीवन निन्दनीय न होकर वरणीय होता है; जिसकी वह कामना करता है। मद्यपान न करने वाला एक संयमी पुरुष मधुशाला को दुखालय समझता है किन्तु एक मद्यपायी को वही स्थान सुख और शान्ति का विश्रामालय प्रतीत होता है। तामसिक प्रवृत्ति के लोगों के लिए पशुयोनि में जन्म लेना माने आनन्द प्राप्ति का अद्भुत अवसर है; जहाँ वे अपनी रुचि और प्रवृत्ति को पूर्णतया व्यक्त कर सकते हैं। इस प्रकार दर्शनशास्त्र की दृष्टि से देखने पर हमें बिना किसी सन्देह या संकोच के यह स्वीकार करना पड़ेगा कि तमोगुणी लोगों को पशु देह में ही पूर्ण सन्तोष का अनुभव होगा। अत यहाँ कहा गया है; तमोगुण के प्रवृद्ध हुए काल में मरण होने पर जीव मूढ़योनि में जन्म लेता है। प्रस्तुत प्रकरण का सारांश यही है कि
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।14.15।। रजोगुण के प्रवृद्ध काल में मृत्यु को प्राप्त होकर कर्मासक्ति
-वाले (मनुष्य) लोक में वह जन्म लेता है तथा तमोगुण के प्रवृद्धकाल में (मरण
-होने पर) मूढ़योनि में जन्म लेता है।।
+॥14.15॥ रजोगुण के प्रवृद्ध काल में मृत्यु को प्राप्त होकर कर्मासक्ति वाले (मनुष्य) लोक में वह जन्म लेता है तथा तमोगुण के प्रवृद्धकाल में (मरण होने पर) मूढ़योनि में जन्म लेता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+रजोगुणके बढ़नेपर मृत्युको प्राप्त होकर[३] कर्मोंकी आसक्तिवाले मनुष्योंमें उत्पन्न होता है तथा तमोगुणके बढ़नेपर मरा हुआ[४] मनुष्य कीट, पशु आदि मूढ़योनियोंमें उत्पन्न होता है॥१५॥  
+सम्बन्ध—सत्त्व, रज और तम—इन तीनों गुणोंकी वृद्धिमें मरनेके भिन्न-भिन्न फल बतलाये गये; इससे यह जाननेकी इच्छा होती है कि इस प्रकार कभी किसी गुणकी और कभी किसी गुणकी वृद्धि क्यों होती है; इसपर कहते हैं—
+
+[३]:सात्त्विक और तामस पुरुषके भी हृदयमें जिस समय बारहवें श्लोकके अनुसार लोभ, प्रवृत्ति आदि राजसभाव बढ़े हुए होते हैं, उस समय जो स्थूल शरीरसे मन, इन्द्रियों और प्राणोंके सहित जीवात्माका सम्बन्ध-विच्छेद हो जाना है—वही रजोगुणकी वृद्धिमें मृत्युको प्राप्त होना है।
+
+[४]:जिस समय सात्त्विक और राजस पुरुषके भी हृदयमें तेरहवें श्लोकके अनुसार ‘अप्रकाश’, ‘अप्रवृत्ति’ और ‘प्रमाद’ आदि तामसभाव बढ़े हुए हों, उस समय जो स्थूल शरीरसे मन, इन्द्रियों और प्राणोंके सहित जीवात्माका सम्बन्ध-विच्छेद हो जाना है, वही तमोगुणकी वृद्धिमें मृत्युको प्राप्त होना है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥14.15॥ रजो गुण की बढोती में जब जीव मृत्यु को प्राप्त होता है, तो वह कर्मों से आसक्त जीवों के बीच जन्म लेता है । तथा तमो गुण की वृद्धि में जब मनुष्य मृत्यु को प्राप्त होता है तो वह मूढ योनियों में जन्म लेता है ।
 </details>
 </details>
 

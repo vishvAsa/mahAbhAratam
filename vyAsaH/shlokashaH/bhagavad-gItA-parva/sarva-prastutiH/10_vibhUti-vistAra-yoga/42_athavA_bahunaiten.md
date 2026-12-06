@@ -16,7 +16,7 @@ title = "42 अथवा बहुनैतेन"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अथवा बहुनैतेन किं ज्ञातेन तवार्जुन।  
 विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्॥10.42॥
@@ -39,6 +39,7 @@ title = "42 अथवा बहुनैतेन"
 ॥10.42॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "प्राधान्यतः" \[10।19\] इत्य् उपक्रान्तम् उपसंहृतम्;  
@@ -46,9 +47,11 @@ title = "42 अथवा बहुनैतेन"
 </details>
 </details>
 
+
 **बहुनैतेन** उच्यमानेन **ज्ञानेन किं** प्रयोजनम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 What is the use to you of this detailed knowledge taught by Me;
@@ -61,9 +64,11 @@ What is the use to you of this detailed knowledge taught by Me;
 </details>
 </details>
 
+
 **इदं** चिद्-अचिद्-आत्मकं **कृत्स्नं जगत्** कार्यावस्थं कारणावस्थं स्थूलं सूक्ष्मं च स्वरूप-सद्-भावे स्थितौ प्रवृत्ति-भेदे च यथा मत्-सङ्कल्पं नातिवर्तेत, तथा मम महिम्नो ऽयुतायुतांशेन **विष्टभ्याहम् अवस्थितः।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I sustain this universe with an infinitesimal fraction of My power - this universe consisting of sentient and non-sentient entities, whether in effect or causal condition, whether gross or subtle - in such a manner that it does not violate My will in preserving its proper form, existence and various activities.
@@ -87,6 +92,7 @@ I sustain this universe with an infinitesimal fraction of My power - this univer
 </details>
 </details>
 
+
 यथोक्तं भगवता पराशरेण --  
 
 > यस्यायुतायुतांशांशे विश्वशक्तिर् इयं स्थिता। (वि॰ पु॰ 1।9।53)  
@@ -94,6 +100,7 @@ I sustain this universe with an infinitesimal fraction of My power - this univer
 इति।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 As said by Bhagavan Parasara: 'On an infinitesimal fraction of this energy, this universe rests' (V. P., 1.9.53).
@@ -113,6 +120,14 @@ As said by Bhagavan Parasara: 'On an infinitesimal fraction of this energy, this
 <details><summary>Govindacharya</summary>
 
 'But, what use is to thee, Arjuna! all this vast knowledge. Abiding therein, I am in the Kosmos with but a fraction (of Me).'
+
+What all that may be given to thee as knowledge on this subject is to no account. In whatever condition this Universe may be,—whether in the subtle unmanifest state or gross manifest state[^gov_10_42_1]—whether as regards its essentiality or its perpetuity, or as regards its ramifying out into various activities--this Universe, the compound of chit (conscious) and achit (unconscious) substances, is all planned out in such a manner as never to overstep the workings of My will. It is upheld but by an iota—a ten thousandth part of a ten-thousandth part (say)—of my Transcendent Power. Says the Blessed Parāśara :
+
+[^gov_10_42_1]: In the modern language of philosophy, the subtle state, is the 'Absolute Reality' and the gross state, the 'Relative Reality.' Herbert Spencer may be considered the modern oracle of Rāmānuja, when he says: 'Noumenon and Phenomenon are here presented in their primordial relation as two sides of the same change, of which we are obliged to regard the last as no less real than the first.' First Principles, p: 170. In other words the 'Unknowable' is necessarily correlated to the knowable.
+
+‘This Kosmic force is but the ten-thousandth of a ten-thousandth part.’[^gov_10_42_2]
+
+[^gov_10_42_2]: Vish: Pur: I-9-63. ‘Yasyāyutāyutāṁśāṁśe viṣva-śaktir mayi sthitā.’ Also vide, Stotra-Ratna, by Āḻavandār, Śl : 12.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -394,6 +409,22 @@ subservient to HIM. यथा उक्तं भगवता पराशरे
 
 Page 77 of 77
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! What use will it be for you, of all these manifestations and their extensive knowledge? Just one sentence will summarize everything that I (Bhagavaan Sri-Krishna) sustain all these Universes (with all the Sentient beings and Non-sentient entities, in their causal, subtle and gross states) with just one fragment of My power (for their Creation, Sustenance and Dissolution).
+
+(Maharsi ParaaSara said in the Vishnu PuraaNa: “yasya-ayutha-ayutha-amSa-amSe viSwa Sakthi:-iyam sThithaa“ – this whole Universe with all its Sentient and Non-sentient entities, rests on just a hundred-Millionth part, of the Power of the Supreme Lord Sriman-Narayana, who incarnated as pari-puurNa-avathaara, as Bhagavaan Sri-Krishna. Aayutha-Aayutha is 10,000th part of a 10,000th part, equal to a Hundred-Millionth part – i.e., 10 power minus 8 of a fragment of the Power of Lord Sri-Krishna).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे विभूति-योगो नाम दशमो ऽध्यायः ॥१०॥
+
+ithi Srimath Bhagavath Giithaasu Upanisathsu Brahma-vidhyaayaam Yoga Saasthre Sri  
+Krishna-Arjuna samvaadhe, Vibhuuthi Yogo naama dhaSama:-aDhyaaya: - 10
+
+Thus ends the Tenth Chapter named Vibhuuthi Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Lord Sri-Krishna and Arjuna.
+
+***
+</details>
 </details>
 
 </div>
@@ -403,119 +434,75 @@ Page 77 of 77
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥10.42॥ --,**अथवा बहुना एतेन** एवमादिना **किं ज्ञातेन तव अर्जुन** स्यात् सावशेषेण।  
+॥10.42॥ --,**अथवा बहुना एतेन** एवमादिना **किं ज्ञातेन तव अर्जुन** स्यात् सावशेषेण।   
 अशेषतः त्वम् उच्यमानम् अर्थं श्रृणु -- **विष्टभ्य**  
 विशेषतः स्तम्भनं दृढं कृत्वा **इदं कृत्स्नं जगत् एकांशेन** एकावयवेन  
-एकपादेन; सर्व-भूत-स्वरूपेण इत्य् एतत् तथा च मन्त्र-वर्णः -- पादो ऽस्य विश्वा भूतानि (तै0 आर0 3।12) **इति स्थितः** अहम् इति॥  
-इति श्रीमत्-परम् अहंसपरिव्राजकाचार्यस्य श्री-गो-विन्द-भगवत्पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
-  
-दशमो ऽध्यायः॥ ,
-</details>
+एकपादेन; सर्व-भूत-स्वरूपेण इत्य् एतत् तथा च मन्त्र-वर्णः -- पादो ऽस्य विश्वा भूतानि (तै॰ आर॰ 3।12) **इति स्थितः** अहम् इति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.42॥ --,**अथवा बहुना एतेन** एवमादिना **किं ज्ञातेन तव अर्जुन** स्यात् सावशेषेण। अशेषतः त्वम् उच्यमानम् अर्थं श्रृणु -- **विष्टभ्य** विशेषतः स्तम्भनं दृढं कृत्वा **इदं कृत्स्नं जगत् एकांशेन** एकावयवेन एकपादेन; सर्वभूतस्वरूपेण इत्येतत् तथा च मन्त्रवर्णः -- पादोऽस्य विश्वा भूतानि (तै0 आर0 3।12) **इति स्थितः** अहम् इति॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य,श्रीमच्छंकरभगवतः कृतौ श्रीमद्भगवद्गीताभाष्ये  
-  
-दशमोऽध्यायः॥ ,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.42 Athava, or, on the other hand; kim, what is the need; of tava
-jnatena, your knowing; etena bahuna, this extensively-but
-imcompletely-in the above manner, O Arjuna; You listen to this subject
-that is going to be stated in its fullness: Aham, I; sthitah, remain;
-vistabhya, sustaining, supporting, holding firmly, in a special way;
-idam, this; krtsnam, whole; jagat, creation; ekamsena, by a part, by a
-foot \[The Universe is called a foot of His by virtue of His having the
-limiting adjunct of being its efficient and material cause.\] (of
-Myself), i.e. as the Self of all things \[As the material and the
-efficient cause of all things\]. The Vedic text, 'All beings form a foot
-of His' (Rg., Pu. Su. 10.90.3; Tai. Ar. 3.12.3) support this. \[A Form
-constituted by the whole of creation has been presented in this chapter
-for meditation. Thery the unalified transcendental Reality, implied by
-the word tat (in tattva-masi) and referred to by the latter portion of
-the Commentator's otation (viz tripadasyamrtam divi: The immortal
-three-footed One is established in His own effulgence), becomes
-established.\]
+10.42 Athava, or, on the other hand; kim, what is the need; of tava jnatena, your knowing; etena bahuna, this extensively-but imcompletely-in the above manner, O Arjuna; You listen to this subject that is going to be stated in its fullness: Aham, I; sthitah, remain; vistabhya, sustaining, supporting, holding firmly, in a special way; idam, this; krtsnam, whole; jagat, creation; ekamsena, by a part, by a foot \[The Universe is called a foot of His by virtue of His having the limiting adjunct of being its efficient and material cause.\] (of Myself), i.e. as the Self of all things \[As the material and the efficient cause of all things\]. The Vedic text, 'All beings form a foot of His' (Rg., Pu. Su. 10.90.3; Tai. Ar. 3.12.3) support this. \[A Form constituted by the whole of creation has been presented in this chapter for meditation. Thery the unalified transcendental Reality, implied by the word tat (in tattva-masi) and referred to by the latter portion of the Commentator's otation (viz tripadasyamrtam divi: The immortal three-footed One is established in His own effulgence), becomes established.\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.42॥ अथवा हे अर्जुन इस उपर्युक्त प्रकारसे वर्णन किये हुए अधूरे
-विभूतिविस्तारके जाननेसे तेरा क्या ( प्रयोजन सिद्ध ) होगा; ( तू तो बस; )
-यह सम्पूर्णतासे कहा जानेवाला अभिप्राय ही सुन ले -- मैं एक अंशसे अर्थात्
-सर्व भूतोंका आत्मरूप जो मेरा एक अवयव है उससे; इस सारे जगत्को विशेष रूपसे
-दृढ़तापूर्वक धारण करके स्थित हो रहा हूँ। ऐसा ही वेदमन्त्र भी कहते हैं कि
-समस्त भूत इस परमेश्वरका एक पाद है। इत्यादि।
+॥10.42॥ अथवा हे अर्जुन इस उपर्युक्त प्रकारसे वर्णन किये हुए अधूरे विभूतिविस्तारके जाननेसे तेरा क्या ( प्रयोजन सिद्ध ) होगा; ( तू तो बस; ) यह सम्पूर्णतासे कहा जानेवाला अभिप्राय ही सुन ले -- मैं एक अंशसे अर्थात् सर्व भूतोंका आत्मरूप जो मेरा एक अवयव है उससे; इस सारे जगत्को विशेष रूपसे दृढ़तापूर्वक धारण करके स्थित हो रहा हूँ। ऐसा ही वेदमन्त्र भी कहते हैं कि समस्त भूत इस परमेश्वरका एक पाद है। इत्यादि।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.42॥ सर्वेषां सुगमत्वायावयवशो विभूतिम् उक्त्वा भक्तानुग्रहार्थं
-साकल्येन तामाह -- **अथवेति।** पक्षान्तर-परिग्रहार्थमथवेत्य् उक्तम्।  
-बहुधा
-विस्तीर्णेनैतेन संज्ञातेन सावशेषेण तव शक्तस्य न किंचित्फलं स्याद् इत्य् आह
--- **बहुनेति।** नहि विभूतिषूक्तासु ज्ञातासु सर्वं ज्ञायते कासांचिदेव
-विभूतीनाम् उक्तत्वादित्यर्थः।  
-तर्हि केनोपदेशेनाल्पाक्षरेण सर्वो ऽर्थो
-ज्ञातुं शक्यते तत्राह -- **अशेषत इति।** विशेषतः स्तं-भनं विधरणं
-सर्वभूतस्व-रूपेण सर्व-प्रपञ्चोपादान-शक्त्य्-उपाधिकेनैकेन पादेन कृत्स्नं
-जगद्विधृत्य स्थितो ऽस्मीति संबन्धः।  
-तत्रैव श्रुतिं प्रमाणयति --
-**तथाचेति।** तद् अनेन भगवतो नानाविधा विभूतीर् ध्येयत्वेन ज्ञेयत्वेन
-चोपदिश्यन्ते।  
-सर्व-प्रपञ्चात्मकं ध्येयं रूपं दर्शयित्वात्रिपाद्-अस्यामृतं
-दिवि इति प्रपञ्चाधिकं निरुपाधिकं तत्त्वम् उपदिशता
-परिपूर्णसच्चिद्-आनन्दैकतानस् तत्-पद-लक्ष्यो ऽर्थो निर्धारितः।  
-इति
-श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ
-दशमो ऽध्यायः॥10॥
+॥10.42॥ सर्वेषां सुगमत्वायावयवशो विभूतिम् उक्त्वा भक्तानुग्रहार्थं साकल्येन तामाह -- **अथवेति।** पक्षान्तर-परिग्रहार्थमथवेत्य् उक्तम्। बहुधा विस्तीर्णेनैतेन संज्ञातेन सावशेषेण तव शक्तस्य न किंचित्फलं स्याद् इत्य् आह -- **बहुनेति।** नहि विभूतिषूक्तासु ज्ञातासु सर्वं ज्ञायते कासांचिदेव विभूतीनाम् उक्तत्वादित्यर्थः। तर्हि केनोपदेशेनाल्पाक्षरेण सर्वो ऽर्थो ज्ञातुं शक्यते तत्राह -- **अशेषत इति।** विशेषतः स्तं-भनं विधरणं सर्वभूतस्व-रूपेण सर्व-प्रपञ्चोपादान-शक्त्य्-उपाधिकेनैकेन पादेन कृत्स्नं जगद्विधृत्य स्थितो ऽस्मीति संबन्धः। तत्रैव श्रुतिं प्रमाणयति -- **तथाचेति।** तद् अनेन भगवतो नानाविधा विभूतीर् ध्येयत्वेन ज्ञेयत्वेन चोपदिश्यन्ते।
+
+</details>
+
+</details>
+
+  
+इति श्रीमत्-परम् अहंसपरिव्राजकाचार्यस्य श्री-गो-विन्द-भगवत्पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
+  
+दशमो ऽध्यायः॥  ,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्व-प्रपञ्चात्मकं ध्येयं रूपं दर्शयित्वात्रिपाद्-अस्यामृतं दिवि इति प्रपञ्चाधिकं निरुपाधिकं तत्त्वम् उपदिशता परिपूर्णसच्चिद्-आनन्दैकतानस् तत्-पद-लक्ष्यो ऽर्थो निर्धारितः। इति श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ दशमो ऽध्यायः॥10॥
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.42॥ उत्तमाधिकारिणमुद्दिश्याह -- **अथवेति।** मूढान् प्रत्येतद् उक्तं;
-त्वं तु एतावद् एव विद्धि।  
-एकांशेन एकदेशेनाहम् इदं विष्टभ्य व्याप्य
-स्थितो ऽस्मि।  
+॥10.42॥ उत्तमाधिकारिणमुद्दिश्याह -- **अथवेति।** मूढान् प्रत्येतद् उक्तं; त्वं तु एतावद् एव विद्धि।  
+एकांशेन एकदेशेनाहम् इदं विष्टभ्य व्याप्य स्थितो ऽस्मि।  
 पादो ऽस्य विश्वा भूतानि इति श्रुतेः।  
-तस्मात् परिच्छिन्नं
-दर्शनं त्यक्त्वा सर्वत्र ब्रह्म-बुद्धिम् एव कुर्वित्याशयः।
+तस्मात् परिच्छिन्नं दर्शनं त्यक्त्वा सर्वत्र ब्रह्म-बुद्धिम् एव कुर्वित्याशयः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥10.42॥ एवं संक्षेप-विस्तराभ्यां विभूतीर् उक्त्वा ऽशक्तं प्रत्याह --
-अथवेति।  
-एतेन बहु न ज्ञातेन तव किं चित्त-शोधकस्यैतज्ज्ञानस्य शुद्ध-चित्ते
-शक्ते त्वयि प्रयोजनाभावाद् इति ध्वनयन्त्-संबोधयति -- हे अर्जुनेति।  
-तर्हि
-मया किं चिन्तनीयम् इत्य् अपेक्षायाम् आह।  
-इदं सर्व जगत् एकांशेनावष्टभ्य स्तम्भनं
-कृत्वाहं स्थितः।  
+॥10.42॥ एवं संक्षेप-विस्तराभ्यां विभूतीर् उक्त्वा ऽशक्तं प्रत्याह -- अथवेति।  
+एतेन बहु न ज्ञातेन तव किं चित्त-शोधकस्यैतज्ज्ञानस्य शुद्ध-चित्ते शक्ते त्वयि प्रयोजनाभावाद् इति ध्वनयन्त्-संबोधयति -- हे अर्जुनेति।  
+तर्हि मया किं चिन्तनीयम् इत्य् अपेक्षायाम् आह।  
+इदं सर्व जगत् एकांशेनावष्टभ्य स्तम्भनं कृत्वाहं स्थितः।  
 तथाच श्रुतिःपादो ऽस्य विश्वा भूतानीति।  
-अथवाऽनेन
-श्लोकेनार्जन-पृष्टो योग उक्तः।  
-एवं दशमाध्यायेन ज्ञेयं ज्ञानोपाय-भूतं
-योग-विभूतिमत् ध्येय-ज्ञानं प्रदर्शयता तत्-पदार्थो निरुपितः।  
-इति
-श्री-परमहंस-परिव्राजकाचार्य-श्री-बाल–स्वामिश्री-पाद-शिष्यदत्तवंशावतंसरामकुमार-सूनुधन–पतिविदुषा
-विरचित्तायां श्रीगीता-भाष्योत्कर्षदीपिकायां दशमो ऽध्यायः॥10॥
+अथवाऽनेन श्लोकेनार्जन-पृष्टो योग उक्तः।  
+एवं दशमाध्यायेन ज्ञेयं ज्ञानोपाय-भूतं योग-विभूतिमत् ध्येय-ज्ञानं प्रदर्शयता तत्-पदार्थो निरुपितः।  
+इति श्री-परमहंस-परिव्राजकाचार्य-श्री-बाल–स्वामिश्री-पाद-शिष्यदत्तवंशावतंसरामकुमार-सूनुधन–पतिविदुषा विरचित्तायां श्रीगीता-भाष्योत्कर्षदीपिकायां दशमो ऽध्यायः॥10॥
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.42॥ एवम् अवयवशो विभूतिम् उक्त्वा साकल्येन तामाह -- अथवेति पक्षान्तरे।
-बहु-नैतेन सावशेषेण ज्ञातेन किं,तव स्यात् हे अर्जुन्; इदं कृत्स्नं सर्वं
-जगद्-एकांशेन एक-देश-मात्रेण विष्टभ्य विधृत्य व्याप्य वाहम् एव स्थितो
-न,मद्-व्यतिरिक्तं किंचिद् अस्तिपादो ऽस्य विश्वा भूतानि त्रिपाद्-अस्यामृतं दिवि
-इति श्रुतेः।  
-तस्मात् किम् अनेन परिच्छिन्न-दर्शनेन सर्वत्र मद्-दृष्टिम् एव
-कुर्वित्य् अभिप्रायः।  
-कुर्वन्ति केऽपि कृतिनः क्वचिद् अप्य् अनन्ते स्वान्तं विधाय
-विषयान्तर-शान्तिम् एव।  
+॥10.42॥ एवम् अवयवशो विभूतिम् उक्त्वा साकल्येन तामाह -- अथवेति पक्षान्तरे। बहु-नैतेन सावशेषेण ज्ञातेन किं,तव स्यात् हे अर्जुन्; इदं कृत्स्नं सर्वं जगद्-एकांशेन एक-देश-मात्रेण विष्टभ्य विधृत्य व्याप्य वाहम् एव स्थितो न,मद्-व्यतिरिक्तं किंचिद् अस्तिपादो ऽस्य विश्वा भूतानि त्रिपाद्-अस्यामृतं दिवि इति श्रुतेः।  
+तस्मात् किम् अनेन परिच्छिन्न-दर्शनेन सर्वत्र मद्-दृष्टिम् एव कुर्वित्य् अभिप्रायः।  
+कुर्वन्ति केऽपि कृतिनः क्वचिद् अप्य् अनन्ते स्वान्तं विधाय विषयान्तर-शान्तिम् एव।  
   
 त्वत्-पादपद्मविगलन्मकरन्दबिन्दुम् आस्वाद्य माद्यति मुहुर्-मधुभिन्मनो मे॥
 </details>
@@ -583,6 +570,12 @@ established.\]
 Whatever being is glorious, prosperous, or strong, that know thou to be a manifestation of a part of My Splendour.
 
 But, of what avail to thee is this vast thing being known, O Arjuna? I stand sustaining this whole world by one part (of Myself).
+
+My: the Îsvara's.
+
+Of what avail to you can be this knowledge of vast but imperfect details? Listen, I will tell you completely of it. I stand sustaining firmly this whole world by one part, by one limb, by one foot; i.e., one part of Myself constitutes all beings. So says the chant:
+
+‘All beings form His foot.’—(Taittirîya Âraṇyaka, 3-12).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -634,6 +627,17 @@ But, of what avail to thee is this vast thing being known, O Arjuna? I stand sus
 पूर्वाध्यायान्ते ‘विष्टभ्याहम् इदं कृत्स्नम्’ इत्यादिनोक्तं भागवतं सोपाधिक-भावं श्रुत्वा  
 ऽथ तत्-साक्षात्कर्तुमिच्छन् भगवन्तं प्रत्यर्जुन उवाच— मद्-अनुग्रहायेति चतुर्भिः ।
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अथ वेति पक्षान्तरे । बहुना पृथक्पृथग्ज्ञातेन तव किं कार्यम् ? यस्मात् इदं सर्वं जगत् एकांशेन एकदेशमात्रेण विष्टभ्याधिष्ठाय व्याप्येति वा, अहमेव स्थितः । न मद्व्यतिरिक्तं किंचिदस्ति, ऽपादोऽस्य विश्वा भूतानिऽ इति श्रुतेः ।  
+इति श्रीमत्परमहंसपरिव्राजकाचार्यसार्वभौमश्रीमद्द्वैतविद्याप्रतिष्ठापनाभिनवशंकराचार्यसर्वतन्त्रस्वतन्त्रश्रीमद्रामब्रह्मानन्दतीर्थभगवत्पूज्यपादानां शिष्येण श्रीवेङ्कटनायेन कृते ब्रह्मानन्दगिर्याख्याने भगवद्गीताव्याख्याने दशमोऽध्यायः ॥ एवं दशमेऽध्याये भगवतो विभूतय उपदिष्टाः । एकादशे तदीयं विश्वरूपप्रदर्शनमनुवर्ण्यते । तत्र तावत् ऽअशोच्यानन्वशोचस्त्वंऽ इत्यादि ऽविष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्ऽ इत्यन्तं भगवदुपदेशमाकर्ण्य विगतमोहः स्वकीयं कृतार्थभावमावेदयन्नर्जुन उवाच—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+॥ इति श्रीमद्भगवद्गीतासूपनिषत्सु० विभूतियोगो नाम दशमोऽध्यायः ॥ च्छिन्नं त्वां कथं जानीयां इति आह । अहं सच्चिदानंदरूपः इदं दृष्टश्रुतं कृत्स्नं संपूर्ण जगत् चराचरं एकांशेन एकश्चासौ अंशश्च एकांशः तेन विष्टभ्य धृत्वा अथवा व्याप्य अवस्थितः परिपूर्णरूपेण स्थितः अस्मि । ऽपादोस्य विश्वाभूतानिऽ इति श्रुतेः ।  
+इंद्रियद्वारतश्चित्ते बहिर्धावति सत्यपि । ईशदृष्टिविधानाय विभूतीर्दशमेऽब्रवीत् ।
 </details>
 </details>
 
@@ -644,44 +648,63 @@ But, of what avail to thee is this vast thing being known, O Arjuna? I stand sus
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥10.42॥ किमिति वक्ष्यमाणप्राधान्यज्ञापनार्थं; न तूक्तनिष्फलत्वज्ञानाय।
-तथा सति नोच्येत। अज्ञात्वैनं सविशेषयुक्तं देवं वरं को विमुच्येत बन्धात्
-इत्यृग्वेदखिलेषु। त्वं तु बहुफलप्राप्तियोग्य इति तवेति विशेषणम्।
-अन्यस्तुत्यर्थत्वेन प्रसिद्धश्चैवात्र किंशब्दः। रागद्वेषौ यदि स्यातां
-तपसा किं प्रयोजनम्। तावुभौ यदि न स्यातां तपसा किं प्रयोजनम् इत्यादौ।
-प्राधान्यं च सिद्धमेकत्र दर्शनात्सर्वत्र भगवद्दर्शनस्य। यो मां पश्यति
-सर्वत्र \[6।30\] इत्यादौ।
+॥10.42॥ किमिति वक्ष्यमाणप्राधान्यज्ञापनार्थं; न तूक्तनिष्फलत्वज्ञानाय। तथा सति नोच्येत। अज्ञात्वैनं सविशेषयुक्तं देवं वरं को विमुच्येत बन्धात् इत्यृग्वेदखिलेषु। त्वं तु बहुफलप्राप्तियोग्य इति तवेति विशेषणम्। अन्यस्तुत्यर्थत्वेन प्रसिद्धश्चैवात्र किंशब्दः। रागद्वेषौ यदि स्यातां तपसा किं प्रयोजनम्। तावुभौ यदि न स्यातां तपसा किं प्रयोजनम् इत्यादौ। प्राधान्यं च सिद्धमेकत्र दर्शनात्सर्वत्र भगवद्दर्शनस्य। यो मां पश्यति सर्वत्र \[6।30\] इत्यादौ।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥10.42॥ अथवा बहुनैतेन किं ज्ञातेन इति पूर्वोक्तव्यस्तज्ञानाक्षेपात्
-तस्य निष्फलत्वमिति प्रतीतिनिरासार्थमाह -- **किमि**ति। किमित्ययमाक्षेपो
-वक्ष्यमाणसर्वव्याप्तरूपज्ञानस्योक्तरविप्रभृतिपरिच्छिन्नवस्तुस्वरूपज्ञानापेक्षया
-प्राधान्यज्ञापनार्थमेव; न तूक्तविशेषज्ञानस्य निष्फलत्वज्ञापनार्थम्।
-निष्फलत्वे तदुक्तिवैयर्थ्यापत्तिरित्यर्थः। ननु व्याप्तिज्ञानेनैव
-मुक्तिसम्भवाद्विशेषज्ञानं व्यर्थमेव किं न स्यात् इत्यत आह --
-**अज्ञात्वे**ति। प्रियशिरस्त्वाद्यप्राप्तिः इत्यादिकं ध्यानापेक्षयोक्तं
-ज्ञानापेक्षया तु श्रुतिरित्यविरोधः; अथवा विशिष्टाधिकारिविषयेयं श्रुतिः।
-ननु व्याप्तज्ञानयोग्यानां विशेषज्ञानं निष्फलमेव;अन्यान्प्रति तु तदुक्तिः
-इति व्यवस्थाऽस्तु; तवेति विशेषणसामर्थ्यादित्यत आह -- **त्वं त्वि**ति।
-अतो न तव विशेषज्ञानमात्रेणालमिति ज्ञापयितुमिति शेषः।
-विशेषणस्यान्यथासिद्धत्वान्नोक्तव्यवस्थाकल्पकत्वमिति भावः। ननु किं
-ज्ञातेन न किमपीति शब्दादुक्तस्य नैष्फल्ये,प्रतीते
-तदुक्तिवैयर्थ्यप्रसङ्गात्
-बाधकान्निष्फलाल्पफलयोर्महाफलत्वाभावसादृश्याद्गौण्या
-वृत्त्योक्तस्याप्राधान्यप्रतीतावर्थाद्वक्ष्यमाणस्य
-प्राधान्यप्रतीतिरित्युक्तम्; तत्र गौणप्रयोगे प्रयोजनं वाच्यमिति चेत्; न
-रूढोपचारत्वादिति भावेनाह -- **अन्ये**ति। स्तुतिः प्रशस्तताज्ञापनम्।
-अर्थः प्रयोजनम्। स्यादिदं व्याख्यानं यदि
-परिच्छिन्नज्ञानाद्व्याप्तिज्ञानस्य प्राधान्यं प्रमितं स्यात्। तदेव कुतः
-इत्यत आह -- **प्राधान्यं चे**ति। यो मां इति विशिष्टफलकथनात्।
-न्यायसिद्धोऽप्यर्थो वाक्यसम्मत्या दृढो भवतीत्येतदुक्तम्।
+॥10.42॥ अथवा बहुनैतेन किं ज्ञातेन इति पूर्वोक्तव्यस्तज्ञानाक्षेपात् तस्य निष्फलत्वमिति प्रतीतिनिरासार्थमाह -- **किमि**ति। किमित्ययमाक्षेपो वक्ष्यमाणसर्वव्याप्तरूपज्ञानस्योक्तरविप्रभृतिपरिच्छिन्नवस्तुस्वरूपज्ञानापेक्षया प्राधान्यज्ञापनार्थमेव; न तूक्तविशेषज्ञानस्य निष्फलत्वज्ञापनार्थम्। निष्फलत्वे तदुक्तिवैयर्थ्यापत्तिरित्यर्थः। ननु व्याप्तिज्ञानेनैव मुक्तिसम्भवाद्विशेषज्ञानं व्यर्थमेव किं न स्यात् इत्यत आह -- **अज्ञात्वे**ति। प्रियशिरस्त्वाद्यप्राप्तिः इत्यादिकं ध्यानापेक्षयोक्तं ज्ञानापेक्षया तु श्रुतिरित्यविरोधः; अथवा विशिष्टाधिकारिविषयेयं श्रुतिः। ननु व्याप्तज्ञानयोग्यानां विशेषज्ञानं निष्फलमेव;अन्यान्प्रति तु तदुक्तिः इति व्यवस्थाऽस्तु; तवेति विशेषणसामर्थ्यादित्यत आह -- **त्वं त्वि**ति। अतो न तव विशेषज्ञानमात्रेणालमिति ज्ञापयितुमिति शेषः। विशेषणस्यान्यथासिद्धत्वान्नोक्तव्यवस्थाकल्पकत्वमिति भावः। ननु किं ज्ञातेन न किमपीति शब्दादुक्तस्य नैष्फल्ये,प्रतीते तदुक्तिवैयर्थ्यप्रसङ्गात् बाधकान्निष्फलाल्पफलयोर्महाफलत्वाभावसादृश्याद्गौण्या वृत्त्योक्तस्याप्राधान्यप्रतीतावर्थाद्वक्ष्यमाणस्य प्राधान्यप्रतीतिरित्युक्तम्; तत्र गौणप्रयोगे प्रयोजनं वाच्यमिति चेत्; न रूढोपचारत्वादिति भावेनाह -- **अन्ये**ति। स्तुतिः प्रशस्तताज्ञापनम्। अर्थः प्रयोजनम्। स्यादिदं व्याख्यानं यदि परिच्छिन्नज्ञानाद्व्याप्तिज्ञानस्य प्राधान्यं प्रमितं स्यात्। तदेव कुतः इत्यत आह -- **प्राधान्यं चे**ति। यो मां इति विशिष्टफलकथनात्। न्यायसिद्धोऽप्यर्थो वाक्यसम्मत्या दृढो भवतीत्येतदुक्तम्।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+ततोऽपि विभूतिविस्तर उच्यते "अथवा "इति । तत्रोक्तेन बहुना ज्ञातेन किमपि फलं नास्तीत्यन्यथाप्रतीतिनिरासायाह ॥ किमिति ॥ किं ज्ञातेनेति वचनमुक्तज्ञानादपि वक्ष्यमाणज्ञानस्याधिकफलत्वज्ञापनार्थमेव न तूक्तज्ञानस्य निष्फलत्वज्ञापकमित्यर्थः । उक्तज्ञानस्य निष्फलत्वज्ञापकमेव किं न स्यादित्यत आह ॥ अन्यथेति ॥ ननु पूर्वोक्तविज्ञानस्यापि साफल्ये ततोऽपि वक्ष्यमाणज्ञानमधिकफलमित्येव वक्तव्यम् । किं ज्ञानेनेत्युक्ताक्षेपो न युक्त इत्यतो वक्ष्यमाणस्याधिक्यज्ञापनेऽप्युक्तशुभाक्षेपसम्भवनियामिकां स्मृतिमाह ॥ अन्येति ॥ निन्द्यत्वनं हेयत्वं ज्ञेयमिति शेषः । किं त्वस्मादन्यस्य वरिष्ठतैव ज्ञेयेत्यर्थः । यद्यन्यद्वरिष्ठं तर्ह्याक्षिप्तं हेयमेव । वरिष्ठलाभेऽल्पस्याप्रयोजकत्वादित्यत आह ॥ उभयमिति ॥ न वरिष्ठलाभेऽल्पस्य हेयत्वम् । उभयलाभे अधिकशोभनप्राप्तेरित्यर्थः ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Or of what advantage is it to thee to know this detail, O Arjuna; but by a single ray I remain pervading all this world.
+
+V. The knowledge of the details already given is not useless; but the use of this compared with that of what follows is not considerable. But, &c. : a million of universes cannot contain Me. Of such unlimited pervasion am I. As the Sruti says "No body can hope of release without knowing the Lord of such powers and excellent attributes." It is therefore necessary to acquire all this knowledge. Being endowed with high eligibility thou shouldst understand both these things.
+
+Thus ends the Tenth Adhyaya of the Upanishads of the Bhagavad Gita entitled 'the Vibhuti Yoga.'
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+ननु सर्वस्य ज्ञेयत्वे प्रियशिरस्त्वाद्यप्राप्तिरिति सूत्रविरोध इत्यत आह– प्रियशिरस्त्वादीति ॥ फलभेदार्थमुपचयापचययोर् भावान्न सर्वेषां प्रियशिरस्त्वादि-गुणोपासा प्राप्तिः । नैव सर्वे गुणाः सर्वैरुपास्या मुक्तिभेदतः । विरिञ्चस्यैव यन्मुक्तावानन्दस्य सुपूर्णतेति वाराहोक्तेरिति सूत्रार्थः । विशिष्टाधिकारीति ॥ सूत्रं त्वल्पाधिकारिविषयमिति भावः । ननु गुणोत्कर्षपरं वाक्यं स्तुतिः । तद्वाचित्वं च किमो नास्तीति स्तुत्यर्थत्वेनेत्य-युक्तमित्यत आह– प्रशस्तता ज्ञापनमिति ॥ गुणोत्कर्षज्ञापनमित्यर्थः ।
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ व्यस्तज्ञानेति ॥ परिच्छिन्नज्ञानेत्यर्थः । ननु यदि सर्वेषां सर्वविशेषयुक्ततया भगवज्ज्ञानाभावे मुक्त्यभावः, तर्हि ‘प्रियशिरस्त्वाद्यप्राप्तिर् उपचयापचयौ हि भेदे’ इति सूत्रे मोक्षार्थं सर्वेषां प्रियशिरस्त्वादिगुणविशेषयुक्ततया भगवदुपासनाभावस्योक्तत्वेन तद्विरोधः स्यात् ? इत्यत आह– प्रियेति ॥ अज्ञात्वेति ॥ श्रुत्या यथाशक्ति सर्वविषयक-ज्ञानं सम्पाद्यमित्युच्यते । सूत्रेण सर्वविशेषविषयध्यानं निषिध्यत इति न विरोध इति भावः । विशिष्टाधिकारीति ॥ ‘ब्रह्मणा त्वखिलैर्गुणैः, उपास्यः सर्ववेदैश्च’ इति भगवत्पादीयवचनाद् ब्रह्माद्युत्तमाधिकारिविषया श्रुतिः, सूत्रं त्वल्पाधिकारिविषयम् । ‘सच्चिदानन्द आत्मेति मानुषैस्तु’ इति वचनादिति भावः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ व्यत्यस्तज्ञानाक्षेपाद् विस्तरेणोक्तविभूतिज्ञानस्य ‘किं ज्ञातेन’ इति किंशब्देनाक्षेपादित्यर्थः । तस्य विस्तृत्योक्तविभूतिज्ञानस्य । रविप्रभृतीति ॥ ‘ज्योतिषां रविरंशुमान्’ इत्यादिनोक्तरविप्रभृतीत्यर्थः । ननु भगवद्गतसर्वधर्माणां ज्ञेयत्वे ‘प्रियशिरस्त्वाद्यप्राप्तिरुपचयापचयौ हि’ भेदे ‘वेधाद्यर्थभेदात्’ इत्यादि ब्रह्मसूत्रविरोधः । तत्र ‘तस्य प्रियमेव शिरः’ इत्यादिशास्त्रोक्तप्रियशिरस्त्वादिगुणोपासना न सर्वेषाम्, यतो मोक्षाख्य-फलतारतम्यार्थम् उपासनाया उपचयापचयौ वृद्धिह्रासौ, तारतम्यमिति यावत््, उपेयाविति भागवतगुणानामपि सर्वाधिकार्युपास्यत्वाभावस्य प्रियशिरस्त्वाद्यधिकरणे स्थितेर् इत्यत आह– प्रियशिरस्त्वादीति ॥ ध्यानापेक्षयेति ॥ एतत्सूत्रस्य उपासनापादगतत्वादिति भावः । ‘अज्ञात्वैनम्’ इति भाष्ये श्रवणादाह– ज्ञानापेक्षया त्विति ॥ विशिष्टेति ॥ उत्तमेत्यर्थः । सूत्रं तु मन्दाधिकारिविषयमिति हृदयम् । विशेषज्ञानं रविप्रभृतिपरिच्छिन्नवस्तुस्वरूपज्ञानम् । अन्यान् व्याप्तिज्ञानायोग्यान् अन्यथासिद्धत्वाद् बहुफलयोग्यत्वज्ञापनार्थत्वात््् ।
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ व्यस्तेति ॥ व्यासो विस्तारः विस्तरेणोक्तविभूतिज्ञाना-क्षेपादित्यर्थः ॥ ‘आदित्यानामहं विष्णुः’ इत्यादिनोक्तविष्ण्वादिज्ञानापेक्षयेति भ्रमनिरासायाऽह– उक्तरविप्रभृतीति ॥ ननु ‘तस्य प्रियमेव शिरः’ इत्याद्युक्तप्रियशिरस्त्वसम्भृतिद्युव्याप्त्यादेर-सर्वाधिकारिकत्वस्य सूत्रकृदुक्तेः कथम् ‘अज्ञात्वैनं’ इति श्रुतिः? इत्यत आह– प्रियशिर-स्त्वादीति ॥ विशिष्टाधिकारीति ॥ उत्तमेत्यर्थः ॥ ‘यो माम्’ इत्युक्तसर्वत्रहरिदर्शनस्य कथं प्राधान्यलाभः? इत्यत आह– विशिष्टेति ॥ ‘यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति । तस्याहं न प्रणश्यामि’ इति षष्ठे व्याप्तिज्ञानस्य योगक्षेमादिविशिष्टफलोक्तेरित्यर्थः ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+ननु सर्वस्य ज्ञेयत्वे ‘प्रियशिरस्त्वाद्यप्राप्तिः’ इति सूत्रविरोध इत्यत आह– प्रियेति ॥ विशिष्टाधिकारीति ॥ सूत्रं त्वल्पाधिकारिविषयमिति भावः ॥ ४२ ॥
+
+॥ इति श्रीरघूत्तमतीर्थप्रणीता गीताभाष्यटीकाभावबोधे दशमोऽध्यायः ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" किं ज्ञातेन " इति वक्ष्यमाणस्याधिकफलत्वज्ञापकमेव । अन्यथोक्तेरेव वैय्यर्थ्यात् । " अन्याधिक्यज्ञापनार्थं शुभं चाक्षिप्यते क्वच्चित् । न तावताऽस्य निन्द्यत्वं ज्ञेयैवान्यवरिष्ठता । उभयं मिलितं चैव ततोऽप्यधिकशोभनम् ॥ " इति च ॥ ४२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे विभूतियोगो नाम दशमोऽध्यायः। अथवा इति पक्षान्तरे। बहुनैतेन सावशेषेण ज्ञातेन किं तव स्यात्। इदं कृत्स्नं जगदेकांशेन ममानन्ताशेषसामर्थ्यविशेषेष्वेकेनेदं सर्वं जगत् विष्टभ्य व्याप्य, अहं स्थितः परिच्छिन्नज्ञानादपरिच्छिन्नज्ञानं प्रधानमिति ज्ञापयितुं किम् इत्याक्षेपः। न तु तस्य निष्फलत्वज्ञापनाय। तदुक्तवैय्यर्थ्यापत्तेः।^१ त्वं तूत्तमाधिकारी व्यापकमनन्तगुणालयं मां ज्ञातुं योग्य इति ज्ञापयितुं तव इति किम् इति चोक्तम्। 'पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिविऽ^२ इति श्रुतेः।^३ तस्मात् त्वमुत्तमाधिकारी सर्वभूतेषु मां द्रष्टुमर्हसीत्यभिप्रायः। ॥ इति श्रीवैष्णवागमपारङ्गमवनमालिब्रह्मचारिविरचितटीकायां दशमः॥ यदवदद्धरी रूपमैश्वरं भक्तवत्सलः। कृपया दर्शयामासेह पार्थायेति वर्ण्यते॥ पूर्वाध्याये नानाविभूतीरुक्त्वा 'विष्टभ्याहमिदं कृत्स्नम्' इत्यादिना सर्वव्यापकमैश्वररूपमुक्तं श्रुत्वा परमोत्कण्ठितस्तत्साक्षात्कर्तुकामोऽर्जुनः पृच्छति
 </details>
 </details>
 
@@ -729,24 +752,12 @@ Or of what advantage is it to thee to know this detail, O Arjuna; but by a singl
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.42॥ एवं विभूतिप्रक्रियां योगे निपात्योसंहरति -- अथवेति। अथवा
-बहुनैतेनोच्यमानेनेह ज्ञातेन विशेषेण तव किं अहं पुरुषोत्तमोऽधिदेव
-एकांशेनाक्षरमहिम्नाऽध्यात्मरूपेण कृत्स्नमिदं चेतनाचेतनात्मकं जगदधिभूतं
-कार्यशरीरावस्थं सूक्ष्मं च विष्टभ्य विधृत्य व्याप्य नियम्य च
-स्थितोऽस्मीति योगं ममैश्वर्यं जानीहि। एतेन स्वस्यैकांशेन
-जगद्विष्टम्भकथनात् कृत्स्नप्रसक्तिरपि वारिता। तेन माहात्म्यं सूचितम्।
+॥10.42॥ एवं विभूतिप्रक्रियां योगे निपात्योसंहरति -- अथवेति। अथवा बहुनैतेनोच्यमानेनेह ज्ञातेन विशेषेण तव किं अहं पुरुषोत्तमोऽधिदेव एकांशेनाक्षरमहिम्नाऽध्यात्मरूपेण कृत्स्नमिदं चेतनाचेतनात्मकं जगदधिभूतं कार्यशरीरावस्थं सूक्ष्मं च विष्टभ्य विधृत्य व्याप्य नियम्य च स्थितोऽस्मीति योगं ममैश्वर्यं जानीहि। एतेन स्वस्यैकांशेन जगद्विष्टम्भकथनात् कृत्स्नप्रसक्तिरपि वारिता। तेन माहात्म्यं सूचितम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.42॥ एवं विभूत्यादिमत्सु भगवदंशज्ञानेनान्यत्र हेयत्वादिबुद्धौ
-सर्वस्य भगवदात्मकत्वं भज्येतेत्यन्यं प्रकारमाह -- अथवेति। अथवा
-पक्षान्तरेण। हे अर्जुन तव बहुना नानाविधेन ज्ञातेन किं कार्यम् न
-किमपीत्यर्थः। यत एतेन नानाज्ञानेन न किञ्चित् कार्यम्; अतः
-कार्योपयोगिस्वरूपमाह -- इदं परिदृश्यमानं जगत् कृत्स्नं सम्पूर्णं एकांशेन
-क्रीडात्मकेन विष्टभ्य धृत्वा स्थितोऽस्म्यहमेवेत्यर्थः। अनेन सर्वं
-मत्क्रीडारूपमेव चिन्तयेति भावो बोधितः। प्रतीयते जगन्नानाविधं
-स्वाज्ञानभावतः। विभूतिरूपं श्रीकृष्णस्तन्नाशायाऽब्रवीन्नरम्॥10॥  
+॥10.42॥ एवं विभूत्यादिमत्सु भगवदंशज्ञानेनान्यत्र हेयत्वादिबुद्धौ सर्वस्य भगवदात्मकत्वं भज्येतेत्यन्यं प्रकारमाह -- अथवेति। अथवा पक्षान्तरेण। हे अर्जुन तव बहुना नानाविधेन ज्ञातेन किं कार्यम् न किमपीत्यर्थः। यत एतेन नानाज्ञानेन न किञ्चित् कार्यम्; अतः कार्योपयोगिस्वरूपमाह -- इदं परिदृश्यमानं जगत् कृत्स्नं सम्पूर्णं एकांशेन क्रीडात्मकेन विष्टभ्य धृत्वा स्थितोऽस्म्यहमेवेत्यर्थः। अनेन सर्वं मत्क्रीडारूपमेव चिन्तयेति भावो बोधितः। प्रतीयते जगन्नानाविधं स्वाज्ञानभावतः। विभूतिरूपं श्रीकृष्णस्तन्नाशायाऽब्रवीन्नरम्॥10॥  
   
 इति श्रीभगवद्गीतामृततरङ्गिण्यां दशमोऽध्यायः॥10॥
 </details>
@@ -758,10 +769,58 @@ Or of what advantage is it to thee to know this detail, O Arjuna; but by a singl
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.42॥ अथवा किमनेन परिच्छिन्नज्ञानेन सर्वत्र समदृष्टिमेव कुर्वित्याह
-**-- अथवेति।** बहुना पृथग्ज्ञातेन किं तव कार्यं। यदिदं सर्वं
-जगदेकांशेनैकदेशमात्रेण विष्टभ्य धृत्वा व्याप्येति वाहमेव स्थितः न
-मद्व्यतिरिक्तं किंचिदस्तिपादोऽस्य विश्वा भूतानि इति श्रुतेः।
+॥10.42॥ अथवा किमनेन परिच्छिन्नज्ञानेन सर्वत्र समदृष्टिमेव कुर्वित्याह **-- अथवेति।** बहुना पृथग्ज्ञातेन किं तव कार्यं। यदिदं सर्वं जगदेकांशेनैकदेशमात्रेण विष्टभ्य धृत्वा व्याप्येति वाहमेव स्थितः न मद्व्यतिरिक्तं किंचिदस्तिपादोऽस्य विश्वा भूतानि इति श्रुतेः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+बहुना पृथक्-पृथग्-ज्ञातेन किं फलं समुदितम् एव जानीहीत्य् आह विष्टभ्येति । एकांशेनैकेनैवांशेन प्रकृत्य्-अन्तर्यामिना पुरुष-रूपेणैवेदं सृष्टं जगद् विष्टभ्याधिष्ठानत्वाद् विधृत्याधिष्ठातृत्वाद् अधिष्ठाय । नियन्तृत्वान् नियम्य व्यापकत्वाद् व्याप्य कारणत्वात् सृष्ट्वा स्थितो ऽस्मि ॥४२॥
+
+विश्वं श्री-कृष्ण एवातः सेवस् तद्-दत्तया धिया ।  
+स एवास्वाद्य-माधुर्य इत्य् अध्यायार्थ ईरितः ॥  
+इति सारार्थ-वर्षिण्यां हर्षिण्यां भक्त-चेतसाम् ।  
+गीतासु दशमो ऽध्यायः सङ्गतः सङ्गतः सताम् ॥१०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवम् अवयवशो विभूतीर् अपवर्ण्य साम्सत्येन ताः प्राह अथवेति । बहुना पृथक्-पृथग्-उपदिश्यमानेन विभूति-विषयकेण ज्ञानेन तव किं प्रयोजनम् । हे अर्जुन ! चिद्-अचिद्-आत्मकं हर-विरिञ्चि-प्रमुखं कृत्स्नं जगद् अहम् एकेनैव प्रकृत्याद्य्-अन्तर्यामिणा पुरुषाख्येनांशेन विष्टभ्य स्रष्टृत्वात् स्रष्टा धारकत्वाद् धृत्वा व्यापकत्वाद् व्याप्य पालकत्वात् पालयित्वा च स्थितो ऽस्मीति सर्जनादीनि मद्-विभूतयो मद्-व्याप्तेषु सर्वेष्व् ऐश्वर्यादि-सर्वाणि वस्तूनि मद्-विभूतितया बोध्यानीति ॥४२॥
+
+यच् छक्ति-लेशात् सूर्याद्या भवन्त्य् अत्युग्र-तेजसः ।  
+यद्-अंशेन धृतं विश्वं स कृष्णो दशमे ऽर्चयेत् ॥
+
+इति श्रीमद्-भगवद्-गीतोपनिषद्-भाष्ये दशमो ऽध्यायः ॥१०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/42_athavA_bahunaiten.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे विभूतियोगो नाम दशमोऽध्यायः ।  
+विभूतिज्ञानतो यस्य नृणां भक्तिर्भवेदिति ॥ विभूतिः कृपया प्रोक्ता तं श्रीमाधवमाश्रये ॥ इति श्रीभगवद्गीताटीकायां तत्त्वप्रकाशिकायां जगद्विजयिश्रीकेशवकाश्मीरिभट्टाचार्यविरचितायां दशमोऽध्यायः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+शक्तिवैभववर्णनमुपसंहरन्नाह भगवान् । हे अर्जुन बहूक्त्वा किं फलम् । अधिकमुच्यते चेत् त्वया न ज्ञायते । अथवा मदीयं अनन्तं तेजोवैभवं बहुधा ज्ञात्वापि तव किं फलं स्यात् । यावत् ज्ञायेत चेदपि तत् अल्पं सावशेषमेव स्यात् । सारतः कथ्यते चेत् अहमिदं कृत्स्नं जगदपि एकांशेनैव मच्छक्त्येकदेशेनैव विष्टभ्य व्याप्य स्थितः । पादोऽस्य विश्वा भूतानि । त्रिपादस्या अमृतं दिवि इति पुरुषसूक्ते परमात्मन एकांशेनैव विश्वव्याप्तिरुपवर्ण्यते । अतस्तद्वैभवस्य इयत्ता न केनापि ज्ञातुं शक्यते ।  
+एवं भगवान् तदीयं विभूतियोगं संक्षेपतो लोककल्याणायोपदिशति ॥ ४२ ॥  
+एकादशोऽध्यायः
+
+एवं भगवता स्ववैभवे कथिते तेन अभिवृद्धभक्तिस्तादृशं भगवन्तं साक्षात्कर्तुमिच्छत् अर्जुन उवाच -
+</details>
 
 </details>
 
@@ -792,16 +851,12 @@ Or of what advantage is it to thee to know this detail, O Arjuna; but by a singl
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-10.42 But, of what avail to thee is the knowledge of all these details,
-O Arjuna; I exist, supporting this whole world by one part of Myself.
+10.42 But, of what avail to thee is the knowledge of all these details, O Arjuna; I exist, supporting this whole world by one part of Myself.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.42 अथवा or; बहुना (by) many; एतेन (by) this; किम् what; ज्ञातेन
-known; तव to thee; अर्जुन O Arjuna; विष्टभ्य supporting; अहम् I; इदम्
-this; कृत्स्नम् all; एकांशेन by one part; स्थितः exist; जगत् the world.Commentary The Lord concludes Having established or pervaded this whole world with one fragment of Myself; I remain.This verse is based on the declaration in the Purusha Sukta (RigVeda10.90.3) that One arter of Him is all the cosmos the three arters are the divine transcendent Reality.I exist supporting this whole world by one part; by one limit;
-or by one foot. One part of Myself constitutes all beings.All beings form His foot (Taittiriya Aranyaka 3.12). The whole world is one Pada or foot of the Lord. Amsa (part) or Pada (foot) is mere Kalpana or imagination or account of our own ignorance,or limiting adjunct. In reality Brahman is without any such parts or limbs and is formless.Arjuna has now a knowledge of the glories of the Lord. He is fit to behold the magnificent cosmic form of the Lord. Lord Krishna prepares Arjuna for this grand vision by giving him a description of His glories.Arjuna says O Lord; I now realise that the whole world is filled by Thee. I now wish to behold the whole universe in Thee with my eye of intuition.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the tenth discourse entitledThe Yoga of the Divine Glories.  
+10.42 अथवा or; बहुना (by) many; एतेन (by) this; किम् what; ज्ञातेन known; तव to thee; अर्जुन O Arjuna; विष्टभ्य supporting; अहम् I; इदम् this; कृत्स्नम् all; एकांशेन by one part; स्थितः exist; जगत् the world.Commentary The Lord concludes Having established or pervaded this whole world with one fragment of Myself; I remain.This verse is based on the declaration in the Purusha Sukta (RigVeda10.90.3) that One arter of Him is all the cosmos the three arters are the divine transcendent Reality.I exist supporting this whole world by one part; by one limit; or by one foot. One part of Myself constitutes all beings.All beings form His foot (Taittiriya Aranyaka 3.12). The whole world is one Pada or foot of the Lord. Amsa (part) or Pada (foot) is mere Kalpana or imagination or account of our own ignorance,or limiting adjunct. In reality Brahman is without any such parts or limbs and is formless.Arjuna has now a knowledge of the glories of the Lord. He is fit to behold the magnificent cosmic form of the Lord. Lord Krishna prepares Arjuna for this grand vision by giving him a description of His glories.Arjuna says O Lord; I now realise that the whole world is filled by Thee. I now wish to behold the whole universe in Thee with my eye of intuition.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the tenth discourse entitledThe Yoga of the Divine Glories.  
   
 ,
 </details>
@@ -809,6 +864,10 @@ or by one foot. One part of Myself constitutes all beings.All beings form His fo
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But of what avail is it to you to know all these details; I exist pervading this entire universe by a portion of Myself.
+
+But of what avail is this limited vision of Myself? Better see Me in everything. This is being stated: But of what etc. Of what avail is it to you to know all (these details), to know all this separately, when I alone exist, supporting or pervading, this entire universe by a portion, only a fraction, of Myself? There is nothing else besides Me. For the Śruti says: "All creatures are but a quarter of this Being" (Rig. V. 10. 90. 3).
+
+Even though the mind runs after external objects through the gates of the senses, to enjoin seeing God in everything, the Lord has stated His glories in the tenth chapter.
 </details>
 
 <details><summary>Telang</summary>
@@ -853,7 +912,7 @@ I stand supporting all this by (but) a single portion (of myself). [^telang_10_p
 
 [^telang_10_p3_n19]: Yama is death, and Pralhâda the virtuous demon for whom Vishnu became incarnate as the man-lion. As to manes, see Goldstücker's Remains, I, 133.
 
-[^telang_10_p3_n20]: 'Counts the number of men's sins,' Râmânuga; Srîdhara says this refers to 'time, with its divisions into years, months,' &c. while a little further on it means 'time eternal.'
+[^telang_10_p3_n20]: 'Counts the number of men's sins,' Râmânuga; Srîdhara says this refers to 'time, with its divisions into years, months,' &c.; while a little further on it means 'time eternal.'
 
 [^telang_10_p3_n21]: I. e. the Garuda or eagle, who is the vehicle of Vishnu in Hindu mythology.
 
@@ -887,6 +946,54 @@ I stand supporting all this by (but) a single portion (of myself). [^telang_10_p
 
 [^telang_10_p3_n36]: Cf. Purusha-sûkta (Muir, Sanskrit Texts, vol. i, p, 9).
 </details>
+
+<details><summary>Ganguli</summary>
+
+Supporting this entire universe with only a portion (of myself), I stand. " [^g6_6_34_3_n1] [^g6_6_34_3_n2] [^g6_6_34_3_n3] [^g6_6_34_3_n4] [^g6_6_34_3_n5] [^g6_6_34_3_n6] [^g6_6_34_3_n7] [^g6_6_34_3_n8] [^g6_6_34_3_n9] [^g6_6_34_3_n10] [^g6_6_34_3_n11]
+
+[^g6_6_34_3_n1]: Vistarasya evidently refers (as explained by all the commentators) to Vibhutinam. it is a question of grammar and not of doctrine that there can be any difference of opinion. Mr. Davies, however, renders it "of (my) greatness." This is inaccurate.
+
+[^g6_6_34_3_n2]: The Adityas are the solar deities, twelve in number, corresponding to the twelve months of the year. The Maruts are the wind-gods, whose chief is Marichi.
+
+[^g6_6_34_3_n3]: The Rudras are a class of destructive gods, eleven in number. The Vasus are an inferior class of deities, eight in number. The lord of treasures is Kuvera.
+
+[^g6_6_34_3_n4]: The Japa-sacrifice is the sacrifice by meditation which is superior to all sacrifices.
+
+[^g6_6_34_3_n5]: Kamadhuk, the wish-giving cow called Surabhi. The cause of re-production, i.e., I am not the mere carnal passion, but that passion which procreates or is crowned with fruit.
+
+[^g6_6_34_3_n6]: In 28, Vasuki is called the chief of the Sarpas (serpents); in 29 Ananta is spoken of as the chief of the Nagas. The latter are Sarpas as well, Sreedhara says that the distinction lies in the fact of the Nagas being without poison. This is hardly correct.
+
+[^g6_6_34_3_n7]: Pavatam may also mean "of those that have motion." Rama is Dasaratha's son, the hero of Valmiki's poem. Ganga is called Jahnavi because she was, after having been drunk up, let out by the ascetic Jahnu through his knee.
+
+[^g6_6_34_3_n8]: Mr. Davies renders Vedas 'Pravadatam' as "the speech of those that speak." K. T. Telang renders it "the argument of controversialists."
+
+[^g6_6_34_3_n9]: A, or rather the sound of A as in full, is the initial letter of the Sanskrit alphabet. Of compounds, the Dwanda, or the copulative compound, is enumerated first. In other respects again, the Dwanda is the best kind of compound for the words forming it are co-ordinate, without one being dependent on the other or others.
+
+[^g6_6_34_3_n10]: The Vrihat-saman is said to be the best, because it leads to emancipation at once. Thus Sankara. The Margasirsha is the month from the middle of February to the middle of March. Productive of flowers, i.e., the Spring.
+
+[^g6_6_34_3_n11]: Mr. Davies renders the last line of this verse as "I have established in continuance all this universe by one part myself." This is both obscure and inaccurate.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Or what avails thee to know all this diversity, O Arjuna? (Know thou this,. that) I exist, supporting this whole world by a portion of Myself.
+
+*The end of the tenth chapter, designated Glimpses of the Divine Glory.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But what is the knowledge of all these details to thee, O Arjuna? Having pervaded this whole universe with one fragment of Myself, I remain. (42)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But what is the knowledge of all these details to thee, O Arjuna? Having pervaded this whole universe with one fragment of Myself, I remain. (42)
+
+**अथ** now; **वा** or; **बहुना** (by) many; **एतेन** (by) this; **किं** what; **ज्ञातेन** by (with being) known; **तव** of (by) thee; **अर्जुन** O Arjuna; **विष्टभ्य** having established; **अहं** I; **इदं** this; **कृत्स्नं** all; **एकांशेन** by one portion; **स्थितः** (am) seated; **जगत्** the world.
+
+**
+</details>
 </details>
 
 </div>
@@ -896,54 +1003,34 @@ I stand supporting all this by (but) a single portion (of myself). [^telang_10_p
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.42।। अथवा हे अर्जुन ! तुम्हें इस प्रकार बहुत-सी बातें जाननेकी क्या
-आवश्यकता है; मैं अपने किसी एक अंशसे सम्पूर्ण जगत् को व्याप्त करके
-स्थित हूँ।
+॥10.42॥ अथवा हे अर्जुन ! तुम्हें इस प्रकार बहुत-सी बातें जाननेकी क्या आवश्यकता है; मैं अपने किसी एक अंशसे सम्पूर्ण जगत् को व्याप्त करके स्थित हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.42।।***व्याख्या --*'अथवा'--**यह अव्यय-पद देकर भगवान् अर्जुनसे मानो
-यह कह रहे हैं कि तुमने जो प्रश्न किया था, उसके अनुसार मैंने उत्तर दिया
-ही है; अब मैं अपनी तरफसे तेरे लिये एक विशेष महत्त्वकी सार बात बताता हूँ।
+॥10.42॥***व्याख्या --*'अथवा'--**यह अव्यय-पद देकर भगवान् अर्जुनसे मानो यह कह रहे हैं कि तुमने जो प्रश्न किया था, उसके अनुसार मैंने उत्तर दिया ही है; अब मैं अपनी तरफसे तेरे लिये एक विशेष महत्त्वकी सार बात बताता हूँ।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.42।। यद्यपि मित्रता और स्नेह के उत्स्फूर्त भावावेश में श्रीकृष्ण ने
-अर्जुन को अपनी विभूति (समष्टि रूप) और योग ( व्यष्टि रूप) को वर्णन करने
-का वचन दिया था; परन्तु एकएक उदाहरण देते समय उन्होंने अपने को इस कार्य के
-लिए सर्वथा असमर्थ पाया। अनन्त तत्त्व के अनन्त विस्तार का वर्णन कैसे संभव
-हो सकता है असमर्थता के कारण उन्हें विषाद है किन्तु पुन अपने शिष्य के
-प्रति अत्यन्त प्रेम के कारण; भगवान् श्रीकृष्ण सम्पूर्ण अध्याय का सार इस
-अन्तिम श्लोक में बताते हैं। इस बहुत जानने से तुम्हारा क्या प्रयोजन है
-वास्तव मे देखा जाय; तो अनन्त तत्त्व को प्रत्येक परिच्छिन्न रूप में
-दर्शाने का प्रयत्न व्यर्थ ही है; क्योंकि वह असंभव है। मिट्टी को समस्त
-विद्यमान घटों में तथा जल को सम्पूर्ण तरंगों में एकएक करके दिखाना असंभव
-है। केवल इतना ही किया जा सकता है कि कुछ उदाहरणों के द्वारा विद्यार्थियों
-को तत्त्व का दर्शन करने की कला को सिखाया जाय। गणित के अध्यापन में इसी
-पद्धति का उपयोग किया जाता है। मैं इस सम्पूर्ण जगत् को अपने एक अंश मात्र
-से धारण करके स्थित हूँ वेदान्त में जगत् शब्द में वे समस्त अनुभव समाविष्ट
-है; जो हम अपनी इन्द्रियों; मन और बुद्धि के द्वारा प्राप्त करते हैं।
-संक्षेप में जिन वस्तुओं को हम दृश्य रूप में जानते हैं; वे सभी जगत् शब्द
-की परिभाषा में आते हैं। इसमें दृश्य पदार्थ; भावनाएं; विचार और उनको ग्रहण
-करने वाली इन्द्रियादि उपाधियाँ भी सम्मिलित हैं। इस श्लोक की दूसरी पंक्ति
-में भगवान् श्रीकृष्ण आत्मस्वरूप की दृष्टि से कहते हैं कि यह सम्पूर्ण
-जगत् उनके एक अंश मात्र में धारण किया हुआ है। इस कथन का एक और दार्शनिक
-अभिप्राय यह है कि सत्य का अधिकांश भाग इस जगत् तथा उसके विकारों से सर्वथा
-निर्लिप्त है यद्यपि सर्वत्र समान रूप से व्याप्त अखण्ड सत्य में इस प्रकार
-अंशों का भेद नहीं किया जा सकता; तथापि लौकिक परिच्छिन्न भाषा के शब्दों
-द्वारा पारमार्थिक सत्य को निर्देशित करने की यह एक औपनिषदीय पद्धति
-है। conclusion तत्सदिति श्रीमद्भगवद्गीतासूपनिषस्तु ब्रह्मविद्यायां
-योगशास्त्रे,श्रीकृष्णार्जुनसंवादे विभूतियोगो नाम दशमोऽध्याय।। इस प्रकार
-श्रीकृष्णार्जुनसंवाद के रूप में ब्रह्मविद्या और योगशास्त्र स्वरूप
-श्रीमद्भगवद्गीतोपनिषद् का विभूतियोग नामक दंसवा अध्याय समाप्त होता है।
+॥10.42॥ यद्यपि मित्रता और स्नेह के उत्स्फूर्त भावावेश में श्रीकृष्ण ने अर्जुन को अपनी विभूति (समष्टि रूप) और योग ( व्यष्टि रूप) को वर्णन करने का वचन दिया था; परन्तु एकएक उदाहरण देते समय उन्होंने अपने को इस कार्य के लिए सर्वथा असमर्थ पाया। अनन्त तत्त्व के अनन्त विस्तार का वर्णन कैसे संभव हो सकता है असमर्थता के कारण उन्हें विषाद है किन्तु पुन अपने शिष्य के प्रति अत्यन्त प्रेम के कारण; भगवान् श्रीकृष्ण सम्पूर्ण अध्याय का सार इस अन्तिम श्लोक में बताते हैं। इस बहुत जानने से तुम्हारा क्या प्रयोजन है वास्तव मे देखा जाय; तो अनन्त तत्त्व को प्रत्येक परिच्छिन्न रूप में दर्शाने का प्रयत्न व्यर्थ ही है; क्योंकि वह असंभव है। मिट्टी को समस्त विद्यमान घटों में तथा जल को सम्पूर्ण तरंगों में एकएक करके दिखाना असंभव है। केवल इतना ही किया जा सकता है कि कुछ उदाहरणों के द्वारा विद्यार्थियों को तत्त्व का दर्शन करने की कला को सिखाया जाय। गणित के अध्यापन में इसी पद्धति का उपयोग किया जाता है। मैं इस सम्पूर्ण जगत् को अपने एक अंश मात्र से धारण करके स्थित हूँ वेदान्त में जगत् शब्द में वे समस्त अनुभव समाविष्ट है; जो हम अपनी इन्द्रियों; मन और बुद्धि के द्वारा प्राप्त करते हैं। संक्षेप में जिन वस्तुओं को हम दृश्य रूप में जानते हैं; वे सभी जगत् शब्द की परिभाषा में आते हैं। इसमें दृश्य पदार्थ; भावनाएं; विचार और उनको ग्रहण करने वाली इन्द्रियादि उपाधियाँ भी सम्मिलित हैं। इस श्लोक की दूसरी पंक्ति में भगवान् श्रीकृष्ण आत्मस्वरूप की दृष्टि से कहते हैं कि यह सम्पूर्ण जगत् उनके एक अंश मात्र में धारण किया हुआ है। इस कथन का एक और दार्शनिक अभिप्राय यह है कि सत्य का अधिकांश भाग इस जगत् तथा उसके विकारों से सर्वथा निर्लिप्त है यद्यपि सर्वत्र समान रूप से व्याप्त अखण्ड सत्य में इस प्रकार अंशों का भेद नहीं किया जा सकता; तथापि लौकिक परिच्छिन्न भाषा के शब्दों द्वारा पारमार्थिक सत्य को निर्देशित करने की यह एक औपनिषदीय पद्धति है। conclusion तत्सदिति श्रीमद्भगवद्गीतासूपनिषस्तु ब्रह्मविद्यायां योगशास्त्रे,श्रीकृष्णार्जुनसंवादे विभूतियोगो नाम दशमोऽध्याय॥ इस प्रकार श्रीकृष्णार्जुनसंवाद के रूप में ब्रह्मविद्या और योगशास्त्र स्वरूप श्रीमद्भगवद्गीतोपनिषद् का विभूतियोग नामक दंसवा अध्याय समाप्त होता है।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.42।। अथवा हे अर्जुन ! बहुत जानने से तुम्हारा क्या प्रयोजन है; मैं
-इस सम्पूर्ण जगत् को अपने एक अंश मात्र से धारण करके स्थित हूँ।।
+॥10.42॥ अथवा हे अर्जुन ! बहुत जानने से तुम्हारा क्या प्रयोजन है; मैं इस सम्पूर्ण जगत् को अपने एक अंश मात्र से धारण करके स्थित हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+अथवा हे अर्जुन! इस बहुत जाननेसे तेरा क्या प्रयोजन है?[१_४२] मैं इस सम्पूर्ण जगत्को अपनी योगशक्तिके[२_४२] एक अंशमात्रसे धारण करके स्थित हूँ॥४२॥
+
+इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्भगवद्गीतापर्वके अन्तर्गत ब्रह्मविद्या एवं योगशास्त्ररूप श्रीमद्भगवद्गीतोपनिषद्, श्रीकृष्णार्जुनसंवादमें विभूतियोग नामक दसवाँ अध्याय पूरा हुआ॥१०॥ भीष्मपर्वमें चौंतीसवाँ अध्याय पूरा हुआ॥३४॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.42॥ और इस के अतिरिक्त बहुत कुछ जानने की तुम्हें क्या आवश्यकता है हे अर्जुन । मैंने इस संपूर्ण जगत को अपने एक अंश मात्र से प्रवेश करके स्थित कर रखा है ।
 </details>
 </details>
 

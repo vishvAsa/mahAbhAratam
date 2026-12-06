@@ -16,7 +16,7 @@ title = "45 अदृष्टपूर्वं हृषितोऽस्म�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/45_adRShTapUrvaM_hRS.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अदृष्टपूर्वं हृषितोऽस्मि दृष्ट्वा  
 भयेन च प्रव्यथितं मनो मे।  
@@ -36,6 +36,7 @@ title = "45 अदृष्टपूर्वं हृषितोऽस्म�
 **भयेन प्रव्यथितं च मे मनः;**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Seeing Your form, never seen before, extremely marvellous and awe-inspiring, I am delighted, transported with love. But my mind is also troubled with awe.
@@ -58,6 +59,7 @@ Seeing Your form, never seen before, extremely marvellous and awe-inspiring, I a
 अतस् **तद् एव** तव सुप्रसन्नं **रूपं मे दर्शय।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Hence reveal to me only Your most gracious form.
@@ -75,6 +77,7 @@ Hence reveal to me only Your most gracious form.
 प्रसीद देवेश जगन्निवास **मयि प्रसादं कुरु, देवानां ब्रह्मादीनाम् अपीश, निखिल-जगद्-आश्रय-भूत।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Be gracious, O Lord of all gods! O Abode of the universe! Show me that form, O gracious Lord of all the gods headed by Brahma, and the foundation of the entire universe!
@@ -100,6 +103,8 @@ Be gracious, O Lord of all gods! O Abode of the universe! Show me that form, O g
 <details><summary>Govindacharya</summary>
 
 'Sighting what never before was sighted, I am glad (in heart), but troubled in mind. Thy other Form, show Me, Lord!; O Lord of lords! have mercy, O world's Asylum!.'
+
+Beholding Thy Most Marvellous and Awful Form, I am satisfied, but my mind is filled with fear. Deign therefore to transform Thyself into Thine other benign Presence. O God of gods,—viz: of even Brahmā! O Abode of the Kosmos! show me grace.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -301,6 +306,11 @@ surrendered unto you and so please withdraw this fierce form and reveal your ear
 जगन्निवास – Arjuna was seeing that the whole world was resting in Bhagavan’s form as he said  
 तत्रैकस्थं जगत् कृत्स्नम् (11-13).
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhagavaan Sri-Krishna! Having seen this Never-Before-Seen Cosmic form of Yours, (never seen by anyone else, as the Lord Himself says at a later stage), I am delighted. But my mind is also afflicted with a lot of fear (trembling with fear to see this dreadful form of the Lord). O Lord of all the Gods! O Supreme Abode of all the Universes! Please be kind to me and show me Your other form (the pleasant form, with four hands, with Sankham, Chakram, Gadha etc..,).
+</details>
 </details>
 
 </div>
@@ -311,85 +321,94 @@ surrendered unto you and so please withdraw this fierce form and reveal your ear
 <details><summary>शङ्करः</summary>
 
 ॥11.45॥ --,**अदृष्ट-पूर्वं** न कदाचिद् अपि दृष्ट-पूर्वम् इदं विश्वरूपं तव मया अन्यैर् वा; तत् अहं **दृष्ट्वा हृषितः अस्मि।  
-भयेन च प्रव्यथितं मनः मे।** अतः **तद् एव मे** मम **दर्शय** हे **देव रूपं** यत् मत्-सखम्।  
-**प्रसीद देवेश; जगन्निवास** जगतो निवासो जगन्निवासः; हे जगन्निवास॥
-</details>
+भयेन च प्रव्यथितं मनः मे।**
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.45॥ --,**अदृष्टपूर्वं** न कदाचिदपि दृष्टपूर्वम् इदं विश्वरूपं तव मया अन्यैर्वा; तत् अहं **दृष्ट्वा हृषितः अस्मि। भयेन च प्रव्यथितं मनः मे।** अतः **तदेव मे** मम **दर्शय** हे **देव रूपं** यत् मत्सखम्। **प्रसीद देवेश; जगन्निवास** जगतो निवासो जगन्निवासः; हे जगन्निवास॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.45 Asmi, I am; hrsitah, delighted; drstva, by seeing; adrsta-purvam,
-something not seen heretofore-by seeing this Cosmic form of Yours which
-has never been seen before by me or others. And me, my; manah, mind; is
-pravyathitam, stricken; bhayena, with fear. Therefore, deva, O Lord;
-darsaya, show; me, to me; tat eva, that very; rupam, form, which is of
-my friend. Devesa, O supreme God; jagan-nivasa, Abode of the Universe;
-prasida, be gracious!
+11.45 Asmi, I am; hrsitah, delighted; drstva, by seeing; adrsta-purvam, something not seen heretofore-by seeing this Cosmic form of Yours which has never been seen before by me or others. And me, my; manah, mind; is pravyathitam, stricken; bhayena, with fear.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.45॥ आपके जिस विश्वरूपको मैंने या अन्य किसीने पहले कभी नहीं देखा;
-ऐसे पहले न देखे हुए इस रूपको देखकर मैं हर्षित हो रहा हूँ। तथा साथ ही
-मेरा मन भयसे व्याकुल भी हो रहा है। इसलिये हे देव मुझे अपना वही रूप
-दिखलाइये जो मेरा मित्ररूप है। हे देवेश हे जगन्निवास आप प्रसन्न होइये।
-जगत्के निवासस्थानका नाम जगन्निवास है।
+॥11.45॥ आपके जिस विश्वरूपको मैंने या अन्य किसीने पहले कभी नहीं देखा; ऐसे पहले न देखे हुए इस रूपको देखकर मैं हर्षित हो रहा हूँ। तथा साथ ही मेरा मन भयसे व्याकुल भी हो रहा है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥11.45॥ हेतूक्ति-पूर्वकं विश्वरूपोपसंहारं प्रार्थयते -- **अदृष्टेति।**
-हृषितो हृष्टस् तुष्ट इति यावत्।  
-भयेन तद्धेतुविकृत-दर्शनेनेत्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदऱ्कु मुऩ् ऒरुबॊऴुदुम् उङ्गळुडैय इन्द विच्वरूबत्तै ऎऩ्ऩालो, मऱ्ऱवर्गळालो पार्क्कप्पडविल्लै। अव्वाऱे पयत् तिऩाल् ऎऩ् मऩदु वियागूलमडैगिऱदु।
+
+</details>
+
+</details>
+
+अतः **तद् एव मे** मम **दर्शय** हे **देव रूपं** यत् मत्-सखम्।   
+**प्रसीद देवेश; जगन्निवास** जगतो निवासो जगन्निवासः; हे जगन्निवास॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, deva, O Lord; darsaya, show; me, to me; tat eva, that very; rupam, form, which is of my friend. Devesa, O supreme God; jagan-nivasa, Abode of the Universe; prasida, be gracious!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये हे देव मुझे अपना वही रूप दिखलाइये जो मेरा मित्ररूप है। हे देवेश हे जगन्निवास आप प्रसन्न होइये। जगत्के निवासस्थानका नाम जगन्निवास है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+हृषितो हृष्टस् तुष्ट इति यावत्। भयेन तद्धेतुविकृत-दर्शनेनेत्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् हे तेवऩे! हे तेवेसऩे! हे जगन्निवा सऩे! ऎऩ्ऩुडैय नण्बऩागिय ऎन्द वडिवमुळ्ळदो अन्द वडि वत्तै ऎऩक्कुक् काट्टुम्बडि वेण्डुगिऱेऩ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.45॥ एवं स्तुत्वा स्वेष्टं प्रार्थयते -- **अदृष्ट-पूर्वम् इति।** हे
-देव; कदाचिद् अपि पूर्वं न दृष्टं तादृशम् अदृष्ट-पूर्वं तव रूपं दृष्ट्वा हृषित
-उत्फुल्लो ऽस्मि।  
-तथा विकराल-रूप-दर्शनजेन भयेन च मे मम मनः प्रव्यथितम्।
-अतस् तद् एव धारणाविषय-भूतं रूपं मे मह्यं दर्शय।
+॥11.45॥ एवं स्तुत्वा स्वेष्टं प्रार्थयते -- **अदृष्ट-पूर्वम् इति।** हे देव; कदाचिद् अपि पूर्वं न दृष्टं तादृशम् अदृष्ट-पूर्वं तव रूपं दृष्ट्वा हृषित उत्फुल्लो ऽस्मि।  
+तथा विकराल-रूप-दर्शनजेन भयेन च मे मम मनः प्रव्यथितम्। अतस् तद् एव धारणाविषय-भूतं रूपं मे मह्यं दर्शय।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.45॥ एवम् अपराध-क्षमां प्रार्थ्याभिलषितं प्रार्थयते -- अदृष्टेति
-द्वाभ्याम्।  
-मयान्यैवी कदाचिद् अपि न दृष्ट-पूर्वं इदं तव विश्वरुपं दृष्ट्वा
-हृषितोस्मि हर्षं प्राप्तोस्मि।  
-अदृष्ट-पूर्वत्वाद् एव भयेन च व्यथितं दुःखितं
-मे मनः।  
-अतो यस्मिन्निदं विश्वरुपं त्वया प्रदर्शितं तद् एव मुख्यरुपं मम
-प्रदर्शय।  
-प्रदर्शनं चैतद्-रूपाधिष्ठानत्वेन स्थितस्यैव प्रद्योतन-मात्रं
-त्वया कर्तव्यम् अस्ति न तत्पाद्य  
-प्रदर्शयितव्यम् इति देवेति संबोधनस्य
-गूढाभिसंधिः।  
+॥11.45॥ एवम् अपराध-क्षमां प्रार्थ्याभिलषितं प्रार्थयते -- अदृष्टेति द्वाभ्याम्।  
+मयान्यैवी कदाचिद् अपि न दृष्ट-पूर्वं इदं तव विश्वरुपं दृष्ट्वा हृषितोस्मि हर्षं प्राप्तोस्मि।  
+अदृष्ट-पूर्वत्वाद् एव भयेन च व्यथितं दुःखितं मे मनः।  
+अतो यस्मिन्निदं विश्वरुपं त्वया प्रदर्शितं तद् एव मुख्यरुपं मम प्रदर्शय।  
+प्रदर्शनं चैतद्-रूपाधिष्ठानत्वेन स्थितस्यैव प्रद्योतन-मात्रं त्वया कर्तव्यम् अस्ति न तत्पाद्य  
+प्रदर्शयितव्यम् इति देवेति संबोधनस्य गूढाभिसंधिः।  
 देवरुपं द्योतनात्मकं रुपमित्य्-एकं वा पदं।  
-तव देवेश त्वं
-जगन्निवास त्वं च मया प्रत्यक्षी-कृतमतो मज्-जिज्ञासा-समाप्त्या
-मद्-अर्थस्यैतद् रूपस्य तिरोधानम् एवोचितम् इति द्योतनार्थं संबोधन-द्वयं हे देवेश
-हे जगन्निवासेति।
+तव देवेश त्वं जगन्निवास त्वं च मया प्रत्यक्षी-कृतमतो मज्-जिज्ञासा-समाप्त्या मद्-अर्थस्यैतद् रूपस्य तिरोधानम् एवोचितम् इति द्योतनार्थं संबोधन-द्वयं हे देवेश हे जगन्निवासेति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.45॥ एवम् अपराध-क्षमां प्रार्थ्य पुनः प्राग्-रूप-दर्शनं विश्व-रूपोपसंहारेण
-प्रार्थयते द्वाभ्यां -- अदृष्टेत्यादिना।  
-कदाप्य् अदृष्ट-पूर्वं पूर्वम् अदृष्टं
-विश्वरूपं दृष्ट्वा हृषितो हृष्टो ऽस्मि।  
-तद् विकृत-रूप-दर्शनजेन भयेन च
-प्रव्यथितं व्याकुली-कृतं मनो मे।  
-अतस् तद् एव प्राचीनम् एव मम प्राणापेक्षयापि
-प्रियं रूपं मे दर्शय।  
-हे देव हे देवेश; हे जगन्निवास; प्रसीद
-प्राग्-रूप-दर्शन-रूपं प्रसादं मे कुरु।
+॥11.45॥ एवम् अपराध-क्षमां प्रार्थ्य पुनः प्राग्-रूप-दर्शनं विश्व-रूपोपसंहारेण प्रार्थयते द्वाभ्यां -- अदृष्टेत्यादिना।  
+कदाप्य् अदृष्ट-पूर्वं पूर्वम् अदृष्टं विश्वरूपं दृष्ट्वा हृषितो हृष्टो ऽस्मि।  
+तद् विकृत-रूप-दर्शनजेन भयेन च प्रव्यथितं व्याकुली-कृतं मनो मे।  
+अतस् तद् एव प्राचीनम् एव मम प्राणापेक्षयापि प्रियं रूपं मे दर्शय।  
+हे देव हे देवेश; हे जगन्निवास; प्रसीद प्राग्-रूप-दर्शन-रूपं प्रसादं मे कुरु।
 </details>
 
 <details><summary>रामरायः - ४५</summary>
@@ -401,6 +420,8 @@ prasida, be gracious!
 <details><summary>Mahadeva Sastri</summary>
 
 I am delighted, having seen what was unseen before; and (yet) my mind is confounded with fear. Show me that form only, O God; have mercy, O God of Gods, O Abode of the Universe.
+
+What was unseen before: the Universal Form never before seen by me or anybody else. Therefore show me only that form (which Thou wearest) as my friend.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -423,6 +444,17 @@ I am delighted, having seen what was unseen before; and (yet) my mind is confoun
 इतः त्वद्-विश्वरूपं द्रष्टुं न शक्नोमि, क्षिप्रं प्रसीद ।  
 किं तन्मे रूपमित्य् अपेक्षायाम् आह —
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+पूर्वमदृष्टमदृष्टपूर्वमत्यद्भुतमत्युग्रं च तव रूपं दृष्ट्वा हृषितो हृष्टरोमास्मि, संतुष्टोऽस्मीति वा । तथा भयेन च मे मनः प्रव्यथितं व्याकुलीकृतम् । अतः तदेव प्राचीनमेव रूपं मे दर्शय, इदं तूपसंहर । एवमुक्त्या नियोजनप्राप्तेः पुनरपराधमाशङ्क्य क्षमापयितुमाह— प्रसीदेति । विश्वरूपोपसंहारेण प्राचीनरूपप्रदर्शनरूपं प्रसादं कुरु । देवेश जगन्निवासेत्यनेन नियोजनोक्त्ययोग्यत्वं दर्शितम् ।  
+ऽतदेव रूपम्ऽ इत्युक्तमेव विवृणोति--
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+पूर्वं दृष्टं न भवति तत् अदृष्टपूर्वं रूपं विश्वरूपं दृष्ट्वा अवलोक्य अलभ्यलाभेन हृषितः हर्षितः सन्तोषं गतः अस्मि । किं च भयेन भीत्या मे मम मनः अंतःकरणं प्रव्यथितं प्रकर्षेण व्यथा संजाता यस्य तत् प्रव्यथितं दुःखितं जातम् । ततः किं इत्यपेक्षायामाह । हे देव! हे स्वयंप्रकाश! त्वं तदेव पूर्वमेव रूपं स्वरूपं मे मह्यं दर्शय । हे देवेश ! हे देवनियंतः ! हे जगन्निवास ! हे विश्वाधार ! त्वं प्रसीद प्रसन्नो भव । दासेषु उपेक्षा नोचिता भवति इत्यर्थः ।  
+इति अर्जुनेन
 </details>
 </details>
 
@@ -441,9 +473,26 @@ I am delighted, having seen what was unseen before; and (yet) my mind is confoun
 ॥11.45॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+"असत्कृतोऽसि विहारशय्यासनभोजनेषु ।एकोऽथवाऽपि "इत्यत्र यद्यप्यहं त्वमेक एव । तथापि लोकव्यवहारानुसारेण क्षामय इत्यन्यथाप्रतीतिनिरासायाह ॥ एक इति ॥ तर्ह्यन्वयो नोपपद्यत इत्यतस्तं दर्शयति ॥ अपीति ॥ सर्वोत्तमत्वेनासत्कारायोग्योऽप्यसत्कृतोऽसीत्येवोच्यते । नान्यत् । अर्जुनस्य भगवदैक्ये मानाभावादिति भावः । एकशब्दः कथं सर्वोत्तमवाचीत्यत आह ॥एक इति ॥ एकत्वाद् एः, करोतीति क इत्यर्थः । अन्यनिरपेक्षतया हि कर्ता सर्वोत्तमः ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 I am rejoiced at having seen what was never seen before and my heart too shakes with fear, the very same form of Thine, O sportful Lord, show unto me; be pleased with me, O God of gods, the support of the universe.
+
+V. The very same form: the familiar form of Krishna as will be explained in the next verse. (45.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु एवं क्षमामाप्य अभिमतं प्रार्थ्यते– अदृष्टपूर्वमिति ॥ इन्द्ररूपेण पूर्वं दृष्टत्वेऽपि, अर्जुनेन तदधमैर्वा पूर्वमदृष्टं तव रूपं दृष्ट्वा हृषितोऽस्मि । प्रव्यथितं प्रचलितम् । ततो मम व्यथानिवृत्तये तदेव रूपं दर्शय । तद्दर्शयितुं प्रसीद च ॥ ४५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+कदाऽपि अदृष्टपूर्वं पूर्वमदृष्टं विश्वरूपं दृष्ट्वा हृषितः हृष्टः अस्मि। तद्रूपदर्शनजेन भयेन मे मनः व्यथितं = व्याकुलीकृतम्। अतः तदेव सदा मयाऽभ्यस्तं मम प्राणसहस्रापेक्षयाऽपि प्रियं त्वत्प्रसादं विना योगीश्वराणामपि मनसाऽप्यगम्यं रूपं मम दर्शय चक्षुर्गोचरं कुरु। हे देवेश हे जगन्निवास प्रसीद सदतिवल्लभरूपदर्शनरूपं प्रसादं मे कुरु।
 </details>
 </details>
 
@@ -478,27 +527,12 @@ I am rejoiced at having seen what was never seen before and my heart too shakes 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.45॥ एवं क्षमापयित्वा गुणातिगं प्रति प्रार्थयते -- अदृष्टेति।
-वस्तुतस्तु त्वं गुणातीत इति भक्ताय तदेव गुणातीतं रूपं प्रदर्शय। इदं
-चादृष्टपूर्वं ते रूपं दृष्ट्वा; पूर्वं दृष्टः पश्चाल्लोकान् ग्रसमानं
-ज्ञात्वा मनो मे प्रव्यथितं यतः; अतस्तदेव चतुर्भुजं वा दृष्टपूर्वं रूपं
-मे प्रदर्शय। अस्माकं तु चतुर्भुजं मर्यादामयं शुद्धसत्त्वात्मकं ते रूपं
-श्रेष्ठं शान्तत्वादित्याशयेनाह तद्दर्शने प्रसीदेति।
-अनेनाक्षरब्रह्मोपासकेभ्यः शुद्धसत्त्वमयचतुर्भुजोपासकामर्यादया गुणज्ञाः
-उत्तमा इति लभ्यते।
+॥11.45॥ एवं क्षमापयित्वा गुणातिगं प्रति प्रार्थयते -- अदृष्टेति। वस्तुतस्तु त्वं गुणातीत इति भक्ताय तदेव गुणातीतं रूपं प्रदर्शय। इदं चादृष्टपूर्वं ते रूपं दृष्ट्वा; पूर्वं दृष्टः पश्चाल्लोकान् ग्रसमानं ज्ञात्वा मनो मे प्रव्यथितं यतः; अतस्तदेव चतुर्भुजं वा दृष्टपूर्वं रूपं मे प्रदर्शय। अस्माकं तु चतुर्भुजं मर्यादामयं शुद्धसत्त्वात्मकं ते रूपं श्रेष्ठं शान्तत्वादित्याशयेनाह तद्दर्शने प्रसीदेति। अनेनाक्षरब्रह्मोपासकेभ्यः शुद्धसत्त्वमयचतुर्भुजोपासकामर्यादया गुणज्ञाः उत्तमा इति लभ्यते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.45॥ एवं क्षमाप्य विज्ञापयति -- अदृष्टपूर्वमिति द्वयेन। अदृष्टपूर्वं
-तव रूपं विश्वात्मकं अनेकलीलायुतं दृष्ट्वा हृषितोऽस्मि हर्षं
-प्राप्तोऽस्मि। च पुनः मे मनः भयेन प्रव्यथितं प्रकर्षेण व्यथां प्राप्तम्।
-अयं भावः -- द्रष्टुकामस्य तादृशं रूपं दर्शयित्वा
-पुरुषोत्तमदर्शनवतोऽन्यरूपदर्शनाभिलाषापराधिनः पुनः पुरुषोत्तमरूपं
-दर्शयिष्यति न वेति भयमभूत्; अतः प्रसादं प्रार्थयित्वा तद्दर्शनं
-प्रार्थयति। देवेश देवानामपीन्द्रादीनामीश नियामक जगन्निवास प्रसीद
-प्रसन्नो भव। प्रसन्नो भूत्वा हे देव सेवनार्थं तदेव पुरुषोत्तमरूपं
-दर्शय।
+॥11.45॥ एवं क्षमाप्य विज्ञापयति -- अदृष्टपूर्वमिति द्वयेन। अदृष्टपूर्वं तव रूपं विश्वात्मकं अनेकलीलायुतं दृष्ट्वा हृषितोऽस्मि हर्षं प्राप्तोऽस्मि। च पुनः मे मनः भयेन प्रव्यथितं प्रकर्षेण व्यथां प्राप्तम्। अयं भावः -- द्रष्टुकामस्य तादृशं रूपं दर्शयित्वा पुरुषोत्तमदर्शनवतोऽन्यरूपदर्शनाभिलाषापराधिनः पुनः पुरुषोत्तमरूपं दर्शयिष्यति न वेति भयमभूत्; अतः प्रसादं प्रार्थयित्वा तद्दर्शनं प्रार्थयति। देवेश देवानामपीन्द्रादीनामीश नियामक जगन्निवास प्रसीद प्रसन्नो भव। प्रसन्नो भूत्वा हे देव सेवनार्थं तदेव पुरुषोत्तमरूपं दर्शय।
 </details>
 </details>
 
@@ -508,10 +542,43 @@ I am rejoiced at having seen what was never seen before and my heart too shakes 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.45॥ एवं क्षमापयित्वा प्रार्थयते **-- अदृष्टपूर्वमिति द्वाभ्याम्।**
-हे देव; पूर्वमदृष्टं तव रूपं दृष्ट्वा हृषितो हृष्टोऽस्मि। तथा भयेन च मे
-मनः प्रव्यथितं प्रचलितं। तस्मान्मम व्यथानिवृत्तये तदेव रूपं दर्शय। हे
-देवेश; हे जगन्निवास; प्रसन्नो भव।
+॥11.45॥ एवं क्षमापयित्वा प्रार्थयते **-- अदृष्टपूर्वमिति द्वाभ्याम्।** हे देव; पूर्वमदृष्टं तव रूपं दृष्ट्वा हृषितो हृष्टोऽस्मि। तथा भयेन च मे मनः प्रव्यथितं प्रचलितं। तस्मान्मम व्यथानिवृत्तये तदेव रूपं दर्शय। हे देवेश; हे जगन्निवास; प्रसन्नो भव।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/45_adRShTapUrvaM_hRS.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+यद्यप्य् अदृष्ट-पूर्वम् इदं ते विश्व-रूपात्मकं वपुर् दृष्ट्वा हृषितो ऽस्मि तद् अप्य् अस्य घोरत्वाद् भयेन मनः प्रव्यथितम् अभूत् । तस्मात् तद् एव मानुषं रूपं मत्-प्राण-कोट्य्-अधिक-प्रियं माधुर्य-पारावारं वसुदेव-नन्दनाकारं मे दर्शय प्रसीदेत्य् अलं तवैतादृशैश्वर्यस्य दर्शनायेति भावः । देवेशेति त्वं सर्वेद्वानाम् ईश्वरः सर्व-जगन्-निवासो भवस्य् एवेति मया प्रतीतम् इति भावः । अत्र विश्व-रूप-दर्शन-काले सर्व-स्वरूप-मूल-भूतं नराकारं कृष्ण-वपुस् तत्रैव स्थितम् अपि योगमायाच्छादितत्वाद् अर्जुनेन न दृष्टम् इति गम्यते ॥४५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथ किं वक्षि किं चेच्छसीति चेत् तत्राह अदृष्टेति । त्वयि कृष्णे सत्त्वेन ज्ञातम् अपीदम् ऐश्वरं रूपं दृष्ट्वाहं हर्षितो ऽस्मि मत्-सखस्येदम् असाधारणं रूपम् इति मुदितो ऽस्मि मनश् च मम तद्-घोरत्व-दर्शन-जेन भयेन प्रव्यथितं भवति । अत इदं प्रार्थयेद् एवेत्य् आदि सर्व-देव-नियन्ता तत्-सर्वाधारः परेशस् त्वम् असीति मया प्रत्यक्षीकृतम् अतःपरं तद्-अन्तर्भाव्य तद् एव मद्-अभीष्टं कृष्ण-रूपं दर्शय प्रादुर्भावयेत्य् अर्थः ॥४५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/45_adRShTapUrvaM_hRS.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तद्रूपमेवानुवदति-किरीटिनमिति । तथैव पूर्ववदेव किरीटिनं गदिनं चक्रहस्तं च त्वां द्रष्टुमिच्छामि । अतो हे सहस्रबाहो विश्वमूर्ते इदं रूपमुपसंहृत्य तेनैव पूर्वेण किरीटादियुक्तेन चतुर्भुजेन रूपेणैव भव प्रकटो भवेत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवं विश्वरूपं भगवन्तं पश्यन्नर्जुनः इतोऽपि तं द्रष्टुमशक्नुवन् विश्वरूपमुपसंहर्तुं विनयेन प्रार्थयते । अदृष्टपूर्वं कदापि कुत्रापि पूर्वमदृष्टं ते दिव्यं रूपमिदं दृष्ट्वा हृषितोऽस्मि अत्यन्तं सन्तुष्टोऽस्मि । किञ्च मे मनः भयेन एतादृशभयङ्कररूपदर्शनजन्यभीत्या च प्रकर्षेण व्यथितं कम्पितं वर्तते । हे देवेश देवानामपीश । जगन्निवास जगदाधारभूत स्वामिन् हे देव तदेव प्राक्तनं साधारणं मानुषं रूपं मे मह्यं दर्शय । प्रसन्नो भव । प्रसन्नो भूत्वा विश्वरूपमुपसंहरेत्यर्थः ॥ ४५ ॥
+</details>
 
 </details>
 
@@ -532,8 +599,7 @@ I am rejoiced at having seen what was never seen before and my heart too shakes 
 
 <details><summary>पुरोहितस्वामी</summary>
 
-11.45 I rejoice that I have seen what never man saw before; yet, O Lord!
-I am overwhelmed with fear. Please take again the Form I know. Be merciful, O Lord! thou Who are the Home of the whole universe.
+11.45 I rejoice that I have seen what never man saw before; yet, O Lord! I am overwhelmed with fear. Please take again the Form I know. Be merciful, O Lord! thou Who are the Home of the whole universe.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -543,26 +609,51 @@ I am overwhelmed with fear. Please take again the Form I know. Be merciful, O Lo
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.45 I am delighted, having seen what has never been seen before; and yet my mind is distressed with fear. Show me that (previous) form only,
-O God; have mercy, O God of gods, O Abode of the universe.
+11.45 I am delighted, having seen what has never been seen before; and yet my mind is distressed with fear. Show me that (previous) form only, O God; have mercy, O God of gods, O Abode of the universe.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.45 अदृष्टपूर्वम् what was never seen before; हृषितः delighted; अस्मि
-(I) am; दृष्ट्वा having seen; भयेन with fear; च and; प्रव्यथितम् is distressed; मनः mind; मे my; तत् that; एव only; मे to me; दर्शय show;
-देव O God; रूपम् form; प्रसीद have mercy; देवेश O Lord of the gods;
-जगन्निवास O Aboe of the universe.Commentary For an ordinary man the Cosmic Form (Vision) is overwhelming and terrifying but for a Yogi it is encouraging; strengthening and soulelevating.Arjuna says The Cosmic Form was never before seen by me. Show me only that form which Thou wearest as my friend.
+11.45 अदृष्टपूर्वम् what was never seen before; हृषितः delighted; अस्मि (I) am; दृष्ट्वा having seen; भयेन with fear; च and; प्रव्यथितम् is distressed; मनः mind; मे my; तत् that; एव only; मे to me; दर्शय show; देव O God; रूपम् form; प्रसीद have mercy; देवेश O Lord of the gods; जगन्निवास O Aboe of the universe.Commentary For an ordinary man the Cosmic Form (Vision) is overwhelming and terrifying but for a Yogi it is encouraging; strengthening and soulelevating.Arjuna says The Cosmic Form was never before seen by me. Show me only that form which Thou wearest as my friend.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O Lord, seeing what has never been seen before I am overjoyed, but my mind is extremely agitated through fear; show me that very (old) form; O God of gods, O abode of the universe, be gracious.
+
+Having craved forgiveness Arjuna now entreats (the Lord) in the two verses beginning with: O Lord, etc. O Lord, seeing Your form, which has never been seen before, I am overjoyed; likewise, my mind is extremely agitated, perturbed, through fear. Therefore, in order to remove my agitation show me that very (old) form; O God of gods, O abode of the universe, be gracious.
 </details>
 
 <details><summary>Telang</summary>
 
 I am delighted at seeing what I had never seen before, and my heart is also alarmed by fear. Show me that same form, O god! Be gracious, O lord of gods! O you pervading the universe!
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Overjoyed am I to have seen what I saw never before; yet my mind is distracted with terror. Show me, O Deva, only that Form of Thine. Have mercy, O Lord of Devas, O Abode of the universe.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+In gentleness on me!  
+Good is it I did see  
+This unknown marvel of Thy Form! But fear  
+Mingles with joy! Retake,  
+Dear Lord! for pity's sake  
+Thine earthly shape, which earthly eyes may bear!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I have seen that which none hath seen before, My heart is glad, yet faileth me for fear ; Show ms, O God, Thine other Form again—Mercy, O God of Gods, home of all worlds—( 45 )
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I have seen That which none hath seen before, My heart is glad, yet faileth me for fear; Show me, O God, Thine other Form again, Mercy, O God of Gods, home of all worlds. (45)
+
+**अदृष्टपूर्वं = पूर्वं न दृष्टं** before, not, seen; **हृषितः** glad; **अस्मि** (I) am; **दृष्ट्वा** having seen; **भयेन** with fear; **च** and; **प्रव्यथितं** distressed; **मनः** mind; **मे** my; **तत्** that; **एव** even; **मे** to me; **दर्शय** show; **देव** O God; **रूपम्** form; **प्रसीद** be pleased; **देवेश** O Lord of Gods; **जगन्निवास** O world-dwelling.
 </details>
 </details>
 
@@ -573,51 +664,32 @@ I am delighted at seeing what I had never seen before, and my heart is also alar
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.45।। मैंने ऐसा रुप पहले कभी नहीं देखा। इस रूपको देखकर मैं हर्षित हो
-रहा हूँ और (साथ-ही-साथ) भयसे मेरा मन अत्यन्त व्यथित हो रहा है। अतः आप
-मुझे अपने उसी देवरूपको (सौम्य विष्णुरूपको) दिखाइये। हे देवेश ! हे
-जगन्निवास ! आप प्रसन्न होइये।
+॥11.45॥ मैंने ऐसा रुप पहले कभी नहीं देखा। इस रूपको देखकर मैं हर्षित हो रहा हूँ और (साथ-ही-साथ) भयसे मेरा मन अत्यन्त व्यथित हो रहा है। अतः आप मुझे अपने उसी देवरूपको (सौम्य विष्णुरूपको) दिखाइये। हे देवेश ! हे जगन्निवास ! आप प्रसन्न होइये।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.45।।***व्याख्या--***\[जैसे विराट्रूप दिखानेके लिये मैंने भगवान्से
-प्रार्थना की तो भगवान्ने मुझे विराट्रूप दिखा दिया, ऐसे ही देवरूप
-दिखानेके लिये प्रार्थना करनेपर भगवान् देवरूप दिखायेंगे ही -- ऐसी आशा
-होनेसे अर्जुन भगवान्से देवरूप दिखानेके लिये प्रार्थना करते हैं। \]
+॥11.45॥***व्याख्या--***\[जैसे विराट्रूप दिखानेके लिये मैंने भगवान्से प्रार्थना की तो भगवान्ने मुझे विराट्रूप दिखा दिया, ऐसे ही देवरूप दिखानेके लिये प्रार्थना करनेपर भगवान् देवरूप दिखायेंगे ही -- ऐसी आशा होनेसे अर्जुन भगवान्से देवरूप दिखानेके लिये प्रार्थना करते हैं। \]
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.45।। प्रत्येक भक्त अपने इष्ट देवता के रूप में भगवान् से प्रेम करता
-है। जब उस आकार के द्वारा वह भगवान् के अनन्त; परात्पर; निराकार स्वरूप का
-साक्षात्कार करता है; तब निसन्देह वह परमानन्द का अनुभव करता है; किन्तु
-उसी क्षण वह भय से भी अभिभूत हो जाता है। अध्यात्म साधना करने वाले साधकों
-का प्रारम्भिक अवस्था में यही अनुभव होता है। इसमें कोई सन्देह नहीं कि;
-साधना के फलस्वरूप प्राप्त आन्तरिक शान्ति परमानन्द दायक होती है; परन्तु
-अचानक साधक के मन में विचित्र भय समा जाता है; जो उसे पुन देहभाव को
-प्राप्त कराकर मन के विक्षेपों का कारण बनता है। आत्मानुभव के उदय पर यह
-परिच्छिन्न जीव अपने बन्धनों से मुक्त होकर; अदृष्टपूर्व आनन्दलोक में
-प्रवेश करता है; जहाँ वह अपनी ही विशालता और प्रभाव का अनुभव कर प्रसन्न हो
-जाता है। इसी बात को अर्जुन दर्शाता है कि ऐसे रूप को देखकर; जो मैंने
-पूर्व कभी देखा नहीं था; मैं हर्षित हो रहा हूँ। परन्तु प्रारम्भिक
-प्रयत्नों में एक साधक में यह सार्मथ्य नहीं होती कि वह अपने मन को
-दीर्घकाल तक वृत्तिशून्य स्थिति में रख सके। ध्यान में निश्चल प्रतीत हो
-रहा उसका मन पुन जाग्रत होकर क्रियाशील हो जाता है। साधकों का यह अनुभव है
-कि ऐसे समय मन में सर्वप्रथम जो वृत्ति उठती है वह भय की ही होती है।
-निराकार अनुभव से भयभ्ाीत होकर मन पुन शरीर भाव में स्थित हो जाता है। ऐसे
-अवसरों पर भक्तजन प्रेम और भक्ति के साथ अपने साकार इष्टदेव को अपने चंचल
-मन्दस्मित के रूप में व्यक्त होने के लिए प्रार्थना करते हैं। वे अपने
-इष्टदेव को पुन सस्मित और कोमल तथा प्रेमपूर्ण दृष्टि और संगीतमय शब्दों के
-साथ देखना चाहते हैं। अर्जुन श्रीकृष्ण को जिस रूप में देखना चाहता था; उसका
-वर्णन अगले श्लोक में करता है
+॥11.45॥ प्रत्येक भक्त अपने इष्ट देवता के रूप में भगवान् से प्रेम करता है। जब उस आकार के द्वारा वह भगवान् के अनन्त; परात्पर; निराकार स्वरूप का साक्षात्कार करता है; तब निसन्देह वह परमानन्द का अनुभव करता है; किन्तु उसी क्षण वह भय से भी अभिभूत हो जाता है। अध्यात्म साधना करने वाले साधकों का प्रारम्भिक अवस्था में यही अनुभव होता है। इसमें कोई सन्देह नहीं कि; साधना के फलस्वरूप प्राप्त आन्तरिक शान्ति परमानन्द दायक होती है; परन्तु अचानक साधक के मन में विचित्र भय समा जाता है; जो उसे पुन देहभाव को प्राप्त कराकर मन के विक्षेपों का कारण बनता है। आत्मानुभव के उदय पर यह परिच्छिन्न जीव अपने बन्धनों से मुक्त होकर; अदृष्टपूर्व आनन्दलोक में प्रवेश करता है; जहाँ वह अपनी ही विशालता और प्रभाव का अनुभव कर प्रसन्न हो जाता है। इसी बात को अर्जुन दर्शाता है कि ऐसे रूप को देखकर; जो मैंने पूर्व कभी देखा नहीं था; मैं हर्षित हो रहा हूँ। परन्तु प्रारम्भिक प्रयत्नों में एक साधक में यह सार्मथ्य नहीं होती कि वह अपने मन को दीर्घकाल तक वृत्तिशून्य स्थिति में रख सके। ध्यान में निश्चल प्रतीत हो रहा उसका मन पुन जाग्रत होकर क्रियाशील हो जाता है। साधकों का यह अनुभव है कि ऐसे समय मन में सर्वप्रथम जो वृत्ति उठती है वह भय की ही होती है। निराकार अनुभव से भयभ्ाीत होकर मन पुन शरीर भाव में स्थित हो जाता है। ऐसे अवसरों पर भक्तजन प्रेम और भक्ति के साथ अपने साकार इष्टदेव को अपने चंचल मन्दस्मित के रूप में व्यक्त होने के लिए प्रार्थना करते हैं। वे अपने इष्टदेव को पुन सस्मित और कोमल तथा प्रेमपूर्ण दृष्टि और संगीतमय शब्दों के साथ देखना चाहते हैं। अर्जुन श्रीकृष्ण को जिस रूप में देखना चाहता था; उसका वर्णन अगले श्लोक में करता है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.45।। मैं आपके इस अदृष्टपूर्व रूप को देखकर हर्षित हो रहा हूँ और मेरा
-मन भय से अतिव्याकुल भी हो रहा हैं। इसलिए हे देव! आप उस पूर्वकाल को ही
-मुझे दिखाइये। हे देवेश! हे जगन्निवास! आप प्रसन्न होइये।।
+॥11.45॥ मैं आपके इस अदृष्टपूर्व रूप को देखकर हर्षित हो रहा हूँ और मेरा मन भय से अतिव्याकुल भी हो रहा हैं। इसलिए हे देव! आप उस पूर्वकाल को ही मुझे दिखाइये। हे देवेश! हे जगन्निवास! आप प्रसन्न होइये॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+मैं पहले न देखे हुए आपके इस आश्चर्यमय रूपको देखकर हर्षित हो रहा हूँ और मेरा मन भयसे अति व्याकुल भी हो रहा है,[३_४५] इसलिये आप उस अपने चतुर्भुज विष्णुरूपको ही मुझे दिखलाइये। हे देवेश! हे जगन्निवास! प्रसन्न होइये॥४५॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.45॥ जो मैंने पहले कभी नहीं देखा, आप के इस रुप को देख लेने पर मैं अति प्रसन्न हो रहा हूँ, और साथ ही साथ मेरा मन भय से प्रव्यथित (व्याकुल) भी हो रहा है । हे भगवन्, आप कृप्या कर मुझे अपना सौम्य देव रुप (चार बाहों वाला रुप) ही दिखाईये । प्रसन्न होईये, हे देवेश, हे जगन्निवास (इस जगत के निवास स्थान) ।
 </details>
 </details>
 

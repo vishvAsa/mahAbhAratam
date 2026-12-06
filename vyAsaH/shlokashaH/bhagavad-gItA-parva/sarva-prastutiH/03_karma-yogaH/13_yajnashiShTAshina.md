@@ -16,7 +16,7 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/13_yajnashiShTAshina.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः।  
 भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात्॥3.13॥
@@ -35,6 +35,7 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 ॥3.13॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.13॥ पुनरुक्ति-परिहारायार्थान्तर-परत्व-व्युदासाय चाह -- **तद् एव विवृणोतीति**।  
@@ -50,6 +51,7 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 तच्-छिष्टाशनेन ये शरीर-यात्रां कुर्वते
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 यज्ञाकृष्ट-यष्टव्याद्याकार-विशेष-कथनम् -- **इन्द्राद्यात्मनेत्यादि**।  
@@ -72,6 +74,7 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 आत्म-याथात्म्यावलोकन-विरोधिभिः सर्वैर् विमुच्यन्ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 3.13 Those persons who acire food materials solely for propitiating the Supreme Person abiding as the Self of Indra and other deities, and who, after cooking them, propitiate, through them, the Supreme Person as He is, and then sustain themselves on the remnants of oblations (made for such propitiation), they alone will be free of impurities which have resulted from beginningless evil and which are inimical to the vision of the self.
@@ -103,6 +106,7 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 ते पापात्मानो **ऽघम्** एव भुञ्जते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 But they are evil-minded, who acire for selfish use the things which the Supreme Being, abiding as the Self of Indra and other deities, has granted them for worshipping Him with, and use it all on the other hand for feeding themselves - they eat only sin.
@@ -121,6 +125,7 @@ But they are evil-minded, who acire for selfish use the things which the Supreme
 आत्मावलोकन-विमुखा नरकायैव पच्यन्ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Turning away from the vision of the self, they cook only for being led to Naraka (for the expiation of the sin incurred thery).
@@ -146,6 +151,20 @@ Sri Krsna says that, from the standpoint of the world as well as that of the scr
 <details><summary>Govindacharya</summary>
 
 'The partakers of Yajña-consecrated food are delivered from all evils. But those who cook for self-enjoyment,—sinners,—incur sin.'
+
+Those who prepare food from money earned, with the sole object of worshipping the Supreme Spirit,—Who ensouls Indra[^gov_3_13_1] etc., (the lower gods),—and who only partake of such consecrated residual food, become absolved from the æonic accumulation of iniquity, impeding the fulfilment, viz., of the cognition of true ātmā-nature.
+
+[^gov_3_13_1]: The ruler of Svarga, the material Elysium.
+
+But they, the sinful souls, who fancy that what the Supreme Spirit, as the Indwelling Spirit in Indra etc., grants, with the view that it may be used for His worship, is for themselves, and prepare and eat of food with this notion, eat of sin itself.
+
+Agha=sin: is here used to denote the consequences or fruits of sin.
+
+Adverse to achieving ātma-perception, such people prepare food, eat etc., paving for them the way to infernal regions.
+
+Again it is shown that everything is traceable to Yajña whether it be viewed from the stand-point of the world, or from the stand-point of Śāstra[^gov_3_13_2] ; and it is shown that the observance of Yajña is a necessity, and that its omission is attended with evil consequences :—
+
+[^gov_3_13_2]: See note 2, p. 37.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -528,7 +547,7 @@ The offering made in Agni according to the Shastras reaches the Sun. From that S
 
 ' (' (
 
-' (मुमुमुमु0  
+' (मु॰  
 
 0
 
@@ -813,7 +832,7 @@ Though from wordly point of view, it is not possible to show that everything is 
 beings live on food and food is obtained from rains which are the effect of clouds.
 
 यज्ञात् पर्जन्य इति च शास्त्रेण अवगम्यते - 'अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते । आदित्याज्जायतेवृष्टिर्वृष्टेरन्नं ततः  
-प्रजाः ।।' (ब्र. पु.29-4, मनु) इत्यादिना – But the clouds which give rains are formed from sacrifices is  
+प्रजाः ॥' (ब्र. पु.29-4, मनु) इत्यादिना – But the clouds which give rains are formed from sacrifices is  
 
 know only from shastras. The offering made in Agni reaches Aditya (Sun) properly. From Sun, rains are caused and from that food and from food people – as told in manu smruti. The fact of food being grown from rains and from food people are living is also well known and hence not specifically mentioned in Bhashya.
 
@@ -847,7 +866,7 @@ may mean in the primary sense Paramatman, here according to context it should be
 
 having a body and the word अक्षर indicates the Individual Self, the body which is the effect of  
 matter is the meaning of the word ब्रह्म here.  
-'तस्मादेतद् ब्रह्म नाम रूपमन्नं च जायते' (मु0 1।1।9) इति हि ब्रह्मशब्देन प्रकृतिः निर्दिष्टा – Since the word Brahma  
+'तस्मादेतद् ब्रह्म नाम रूपमन्नं च जायते' (मु॰ 1।1।9) इति हि ब्रह्मशब्देन प्रकृतिः निर्दिष्टा – Since the word Brahma  
 is given the meaning of body which is the effect of matter (प्रकृति), it would be a dravya – object.  
 So the relevant pramana is selected here. The meaning of this shruti vakya is that this ब्रह्म  
 called प्रधान or matter is transformed as an effect (कार्य) as the object of enjoyment for Individual  
@@ -958,6 +977,13 @@ to one who is trying to start ज्ञानयोग also and such a person wi
 
 means and his life will be wasted as his efforts will be wasted.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Religious people, who eat the leftovers of sacrifices (Yajna-s) are relieved of all sins. But those sinners who cook for their own eating only, are certainly eating sin only.
+
+(If we are cooking only to eat, without performing the sacrifices and without offering the prepared food items to gods, and in turn to the Supreme Lord Sriman-Narayana, who is the Antharyaami of all those gods, it is turning us into Sinners, and leads us to punishment in Naraka-loka, for the expiation of all those sins, and to future births. That is why, all religious people will only use those items that are fit to be offered and will eat only the Prasaadh – the mercy of the Lord, after offering all those prepared food items to the Supreme Lord Sriman-Narayana, everyday and every food item).
+</details>
 </details>
 
 </div>
@@ -967,158 +993,135 @@ means and his life will be wasted as his efforts will be wasted.
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥3.13॥ देवयज्ञादीन् निर्वर्त्य तच्छिष्टम् अशनम् अमृताख्यम् अशितुं शीलं येषां ते **यज्ञ-शिष्टाशिनः सन्तः मुच्यन्ते सर्व-किल्बिषैः** सर्वपापैः चुल्ल्यादि-पञ्चसूना-कृतैः प्रमाद-कृत-हिंसादि-जनितैश् च अन्यैः।  
-ये तु आत्मंभरयः **भुञ्जते ते तु अघं** पापं  
-स्वयम् अपि **पापाः** **ये पचन्ति** पाकं निर्वर्तयन्ति **आत्म-कारणात्** आत्म-हेतोः॥  
-इतश् च अधिकृतेन कर्म कर्तव्यम् जगच्-चक्र-प्रवृत्ति-हेतुर् हि कर्म।  
-कथम् इति उच्यते
-</details>
+॥3.13॥ देवयज्ञादीन् निर्वर्त्य तच्छिष्टम् अशनम् अमृताख्यम् अशितुं शीलं येषां ते **यज्ञ-शिष्टाशिनः सन्तः मुच्यन्ते सर्व-किल्बिषैः** सर्वपापैः चुल्ल्यादि-पञ्चसूना-कृतैः प्रमाद-कृत-हिंसादि-जनितैश् च अन्यैः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.13॥ देवयज्ञादीन् निर्वर्त्य तच्छिष्टम् अशनम् अमृताख्यम् अशितुं शीलं येषां ते **यज्ञशिष्टाशिनः सन्तः मुच्यन्ते सर्वकिल्बिषैः** सर्वपापैः चुल्ल्यादिपञ्चसूनाकृतैः प्रमादकृतहिंसादिजनितैश्च अन्यैः। ये तु आत्मंभरयः **भुञ्जते ते तु अघं** पापं स्वयमपि **पापाः** **ये पचन्ति** पाकं निर्वर्तयन्ति **आत्मकारणात्** आत्महेतोः॥ इतश्च अधिकृतेन कर्म कर्तव्यम् जगच्चक्रप्रवृत्तिहेतुर्हि कर्म। कथमिति उच्यते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.13 Those again, who are yajna-sista-asinah, partakers of the remnants
-of sacrifices, who, after making offering to the gods and others, \[The
-panca-maha-yajnas, five great offerings, which have to be made by every
-householder are offerings to gods, manes, humans, creatures and rsis
-(sages).\] are habituated to eat the remnants (of those offerings),
-called nectar; they, santah, by being (so); mucyante, become freed;
-sarva-kilbisaih, from all sins-from those sins incurred through the five
-things \[the five things are; oven, water-pot, cutting instruments,
-grinding machines and broom. A householder incurs sin by killing insects
-etc. with these things, knowingly or unknowingly. It is atoned by making
-the aforesaid five offerings.\], viz oven etc., and also from those
-others incurred owing to injury etc. caused inadvertently. Tu, but; the
-papah, unholy persons, who are selfish; ye, who; pacanti, cook;
-atma-karanat, for themselves; te, they, being themselves sinful;
-bhunjate, incur; agham, sin. For the following reasons also actions
-should be undertaken by an eligible person. Action is definitely the
-cause of the movement of the wheel of the world. How; This is being
-answered:
+3.13 Those again, who are yajna-sista-asinah, partakers of the remnants of sacrifices, who, after making offering to the gods and others, \[The panca-maha-yajnas, five great offerings, which have to be made by every householder are offerings to gods, manes, humans, creatures and rsis (sages).\] are habituated to eat the remnants (of those offerings), called nectar; they, santah, by being (so); mucyante, become freed; sarva-kilbisaih, from all sins-from those sins incurred through the five things \[the five things are; oven, water-pot, cutting instruments, grinding machines and broom. A householder incurs sin by killing insects etc. with these things, knowingly or unknowingly. It is atoned by making the aforesaid five offerings.\], viz oven etc., and also from those others incurred owing to injury etc. caused inadvertently.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.13॥ परंतु जो यज्ञशिष्ट अन्नका भोजन करनेवाले श्रेष्ठ पुरुष हैं
-अर्थात् देवयज्ञादि करके उससे बचे हुए अमृत नामक अन्नको भक्षण करना जिनका
-स्वभाव है वे सब पापोंसे अर्थात् गृहस्थमें होनेवाले चक्की चूल्हे आदिके
-पाँच पापोंसे और प्रमादसे होनेवाले हिंसादिजनित अन्य पापोंसे भी छूट जाते
-हैं। तथा जो उदरपरायण लोग केवल अपने लिये ही अन्न पकाते हैं वै स्वयं पापी
-हैं और पाप ही खाते हैं।
+॥3.13॥ परंतु जो यज्ञशिष्ट अन्नका भोजन करनेवाले श्रेष्ठ पुरुष हैं अर्थात् देवयज्ञादि करके उससे बचे हुए अमृत नामक अन्नको भक्षण करना जिनका स्वभाव है वे सब पापोंसे अर्थात् गृहस्थमें होनेवाले चक्की चूल्हे आदिके पाँच पापोंसे और प्रमादसे होनेवाले हिंसादिजनित अन्य पापोंसे भी छूट जाते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.13॥ देवादिभ्यः संविभागम् अकृत्वा भुञ्जानानां प्रत्यवायित्वम् उक्त्वा
-तद् अन्येषां सर्व-दोष-राहित्यं दर्शयति **ये** **पुनर् इति।** यज्ञ-शिष्टाशिनो ये
-पुनस् ते तादृशाः सन्तः सर्व-किल्बिषैर्मुच्यन्त इति योजना।
-तैर्दत्तानित्यादिनोक्तं निगमयति **भुञ्जत इति।** देव-यज्ञादीन् इत्यादि-शब्देन
-पितृ-यज्ञो मनुष्य-यज्ञो भूत-यज्ञो ब्रह्म-यज्ञश् चेति चत्वारो यज्ञा गृह्यन्ते
-चुल्ली-शब्देन पिठर-धारणाद्य्-अर्थ-क्रियां कुर्वन्तो विन्यास-विशेष-वन्तस्त्रयो
-ग्रावाणो विवक्ष्यन्ते।  
-आदि-शब्देन कण्डनी पेषणी मार्जन्य्-उदक-कुम्भश् चेत्येते
-हिंसाहेतवो गृहीतास्तान्येतानि पञ्च प्राणिनां सूना-स्थानानि हिंसाकारणानि
-तत्-प्रयुक्तैः सर्वैर् अपि बुद्ध्य-बुद्धि-पूर्वकैर्दुरितैर्मुच्यन्त इति
-संबन्धः।  
-प्रमादो विचार-व्यतिरेकेणाबुद्धि-पूर्वकम् उपनतं पाद-पातादि-कर्म तेन
-प्राणिनां हिंसा संभाव्यते।  
-आदि-शब्देनाशुचि-संस्पर्शादि गृहीतं तदुत्थैश्च
-पापैर् महा-यज्ञकारिणो मुच्यन्ते।  
-उक्तंहिकण्डनं पेषणं चुल्ली उदकुम्भश् च
-मार्जनी।  
-पञ्च सूना गृहस्थस्य पञ्च यज्ञात् प्रणश्यति इति।  
-पञ्च सूना
-गृहस्थस्य चुल्ली पेषण्य्-अवस्करः।  
-कण्डनी चैव कुम्भश् च बध्यन्ते यांस्तु
-वाहयन् इति च।  
-अस्यायम् अर्थः या यथोक्ताः पञ्च-संख्याका गृहस्थस्य सूनास्ता यो
-वाहयन्नापादयन् वर्तते तेन प्राणिनो बुद्धि-पूर्वकम् अबुद्धि-पूर्वकं च बध्यन्ते
-तत्-प्रयुक्तं सर्वम् अपि पापं महा-यज्ञानुष्ठानात् प्रणश्यतीति
-महा-यज्ञानुष्ठानस्तुत्य्-अर्थम्।  
-तद् अनुष्ठान-विमुखान् निन्दति **ये त्विति।**
-आत्मंभरित्वम् एव स्फोरयति **ये पचन्तीति।** स्वदेहेन्द्रिय-पोषणार्थम् एव पाकं
-कुर्वतां देव-यज्ञादि-पराङ्मुखानां पाप-भूयस्त्वं दर्शयति **भुञ्जत इति।**
+॥3.13॥ देवादिभ्यः संविभागम् अकृत्वा भुञ्जानानां प्रत्यवायित्वम् उक्त्वा तद् अन्येषां सर्व-दोष-राहित्यं दर्शयति **ये** **पुनर् इति।** यज्ञ-शिष्टाशिनो ये पुनस् ते तादृशाः सन्तः सर्व-किल्बिषैर्मुच्यन्त इति योजना। तैर्दत्तानित्यादिनोक्तं निगमयति **भुञ्जत इति।** देव-यज्ञादीन् इत्यादि-शब्देन पितृ-यज्ञो मनुष्य-यज्ञो भूत-यज्ञो ब्रह्म-यज्ञश् चेति चत्वारो यज्ञा गृह्यन्ते चुल्ली-शब्देन पिठर-धारणाद्य्-अर्थ-क्रियां कुर्वन्तो विन्यास-विशेष-वन्तस्त्रयो ग्रावाणो विवक्ष्यन्ते। आदि-शब्देन कण्डनी पेषणी मार्जन्य्-उदक-कुम्भश् चेत्येते हिंसाहेतवो गृहीतास्तान्येतानि पञ्च प्राणिनां सूना-स्थानानि हिंसाकारणानि तत्-प्रयुक्तैः सर्वैर् अपि बुद्ध्य-बुद्धि-पूर्वकैर्दुरितैर्मुच्यन्त इति संबन्धः। प्रमादो विचार-व्यतिरेकेणाबुद्धि-पूर्वकम् उपनतं पाद-पातादि-कर्म तेन प्राणिनां हिंसा संभाव्यते। आदि-शब्देनाशुचि-संस्पर्शादि गृहीतं तदुत्थैश्च पापैर् महा-यज्ञकारिणो मुच्यन्ते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेवयक्ञादिगळै सॆय्दबिऩ् अदिल् मीदमाऩ (सेषमाऩ) अमिर्दमागिय अऩ्ऩत्तै पोजऩम् सॆय्युम् यक्ञसिरेष्टर्गळ् (मेलाऩोर्) अडुप्पु मुदलिय इडङ्गळिल् पिराणिगळुक्कु नम्मै अऱियामले उण्डागुम् ऎल्ला पाबङ्गळिल् (५ विदमाऩ) पाबङ्गळि लिरुन्दुम् मऱ्ऱुम् पिरमादत्तिऩाल् मऱ्ऱवर्गळुक्कु एऱ्पडुम् हिंसै मुदलाऩ पाबङ्गळिलिरुन्दुम् विडुबडुगिऱाऩ्।
+
+</details>
+
+</details>
+
+  
+ये तु आत्मंभरयः **भुञ्जते ते तु अघं** पापं  
+स्वयम् अपि **पापाः** **ये पचन्ति** पाकं निर्वर्तयन्ति **आत्म-कारणात्** आत्म-हेतोः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tu, but; the papah, unholy persons, who are selfish; ye, who; pacanti, cook; atma-karanat, for themselves; te, they, being themselves sinful; bhunjate, incur; agham, sin.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तंहिकण्डनं पेषणं चुल्ली उदकुम्भश् च मार्जनी। पञ्च सूना गृहस्थस्य पञ्च यज्ञात् प्रणश्यति इति। पञ्च सूना गृहस्थस्य चुल्ली पेषण्य्-अवस्करः। कण्डनी चैव कुम्भश् च बध्यन्ते यांस्तु वाहयन् इति च। अस्यायम् अर्थः या यथोक्ताः पञ्च-संख्याका गृहस्थस्य सूनास्ता यो वाहयन्नापादयन् वर्तते तेन प्राणिनो बुद्धि-पूर्वकम् अबुद्धि-पूर्वकं च बध्यन्ते तत्-प्रयुक्तं सर्वम् अपि पापं महा-यज्ञानुष्ठानात् प्रणश्यतीति महा-यज्ञानुष्ठानस्तुत्य्-अर्थम्। तद् अनुष्ठान-विमुखान् निन्दति **ये त्विति।** आत्मंभरित्वम् एव स्फोरयति **ये पचन्तीति।** स्वदेहेन्द्रिय-पोषणार्थम् एव पाकं कुर्वतां देव-यज्ञादि-पराङ्मुखानां पाप-भूयस्त्वं दर्शयति **भुञ्जत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् तङ्गळिऩ् उडलैप् पेणुवदिऩ् पॊरुट्टु तङ्गळुक् कागवे समैयल् सॆय्दु कॊळ्गिऱार्गळो अवर्गळ् पाबिगळागि पाबत्तैये पुजिक्किऱार्गळ्।
+
+</details>
+
+</details>
+
+  
+इतश् च अधिकृतेन कर्म कर्तव्यम् जगच्-चक्र-प्रवृत्ति-हेतुर् हि कर्म।   
+कथम् इति उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For the following reasons also actions should be undertaken by an eligible person. Action is definitely the cause of the movement of the wheel of the world. How; This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जो उदरपरायण लोग केवल अपने लिये ही अन्न पकाते हैं वै स्वयं पापी हैं और पाप ही खाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 पाठक्रमस्त्व्-अर्थ-क्रमादपबाधनीयः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् विदिदगर्मावै अवसियम् सॆय्यवेण्डुम् जगत्तागिय सक्करत्तै पिरविरुत्तिप्पदऱ्कुक् कारणम् कर्मा, अदु ऎव्वाऱु ऎऩ्ऱु कूऱप्पडुगिऱदु:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.13॥ ये तु यज्ञ-शिष्टाशिनः वैश्वदेवाविशेषान्नभो-जन-शीलाः सन्तः
-ऋणापाकरणात् ते मुच्यन्ते सर्व-किल्बिषैः प्रमाद-कृतैर् विहिताकरण-निमित्तैः
-पञ्चसूनानिमित्तैर् वा।  
-ये त्वात्म-कारणात् स्वार्थम् एव पचन्ति न तु
-पञ्च-महा-यज्ञार्थं ते पापाः स्वयं पाप-रूपा एव सन्तः पापम् एव भुञ्जते।  
-तथा च
-स्मृतिः-कण्डनी पेषणी चुल्ली उदकुम्भी च मार्जनी।  
-पञ्च सूना गृहस्थस्य ताभिः
-स्वर्गं न विन्दति।  
-इति पञ्च-सूनाकृतं पापं पञ्चयज्ञैर् व्यपोहति इति च।
-श्रुतिश् च इदम् एवास्य तत्-साधारणम् अन्नं यद् इदमद्यते स य एतद् उपासते न स पाप्मनो
-व्यावर्तते मिश्रं ह्येतत् इति।  
-मन्त्र-वर्णो ऽपिमोघम् अन्नं विन्दते अप्रचेताः
-सत्यं ब्रवीमि वध इत् स तस्य।  
-नार्यमणं पुष्यति नो सखायं केवलाघो भवति
-केवलादी इति।
+॥3.13॥ ये तु यज्ञ-शिष्टाशिनः वैश्वदेवाविशेषान्नभो-जन-शीलाः सन्तः ऋणापाकरणात् ते मुच्यन्ते सर्व-किल्बिषैः प्रमाद-कृतैर् विहिताकरण-निमित्तैः पञ्चसूनानिमित्तैर् वा।  
+ये त्वात्म-कारणात् स्वार्थम् एव पचन्ति न तु पञ्च-महा-यज्ञार्थं ते पापाः स्वयं पाप-रूपा एव सन्तः पापम् एव भुञ्जते।  
+तथा च स्मृतिः-कण्डनी पेषणी चुल्ली उदकुम्भी च मार्जनी।  
+पञ्च सूना गृहस्थस्य ताभिः स्वर्गं न विन्दति।  
+इति पञ्च-सूनाकृतं पापं पञ्चयज्ञैर् व्यपोहति इति च। श्रुतिश् च इदम् एवास्य तत्-साधारणम् अन्नं यद् इदमद्यते स य एतद् उपासते न स पाप्मनो व्यावर्तते मिश्रं ह्येतत् इति।  
+मन्त्र-वर्णो ऽपिमोघम् अन्नं विन्दते अप्रचेताः सत्यं ब्रवीमि वध इत् स तस्य।  
+नार्यमणं पुष्यति नो सखायं केवलाघो भवति केवलादी इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥3.13॥ ये पुनर् यज्ञान् ब्रह्म-यज्ञो देव-यज्ञः पितृ-यज्ञस् तथैव च।  
-भूत-यज्ञो
-नृयज्ञश् च पञ्च यज्ञाः प्रकीर्तिताः॥  
-अध्यापनम् अध्ययनं चाद्यः होमो द्वितीयः
-तर्पणं श्राद्धं च तृतीयः भूतेभ्यो बलिप्रदानं चतुर्थः अतिथि-पूजनं पञ्चमः
-इत्य् उक्तान् कृत्वा तच्छिष्टममृतमशितुं शीलं येषां ते सन्तः सर्वपापैःकण्डणी
-पेषणी चुल्ली उदकुम्भी च मार्जनी।  
-पञ्चसूना गृहस्थस्य वर्तन्ते ऽहरहः सदा
-इति स्मृत्युक्तैः पञ्चसूना-कृतैरन्यैश्च मुच्यन्ते।  
-ये त्वन्ये
-आत्म-कारणात् स्वोदर-पूरर्णार्थे न तु वैश्वदेवाद्य्-अर्थं पाकं कुर्वन्ति ते तु
-पापं भुञ्जते।  
+भूत-यज्ञो नृयज्ञश् च पञ्च यज्ञाः प्रकीर्तिताः॥  
+अध्यापनम् अध्ययनं चाद्यः होमो द्वितीयः तर्पणं श्राद्धं च तृतीयः भूतेभ्यो बलिप्रदानं चतुर्थः अतिथि-पूजनं पञ्चमः इत्य् उक्तान् कृत्वा तच्छिष्टममृतमशितुं शीलं येषां ते सन्तः सर्वपापैःकण्डणी पेषणी चुल्ली उदकुम्भी च मार्जनी।  
+पञ्चसूना गृहस्थस्य वर्तन्ते ऽहरहः सदा इति स्मृत्युक्तैः पञ्चसूना-कृतैरन्यैश्च मुच्यन्ते।  
+ये त्वन्ये आत्म-कारणात् स्वोदर-पूरर्णार्थे न तु वैश्वदेवाद्य्-अर्थं पाकं कुर्वन्ति ते तु पापं भुञ्जते।  
 तुशब्दः पूर्वेभ्यो वैलक्षण्यार्थः।  
-अवधारणां तु सर्वं वाक्यं
-सावधारणम् इति न्याय-लब्धम्।  
-एतेन तुशब्दो ऽवधारण इत्य् आचार्य-विरुद्धोक्तिः
-प्रत्युक्ता।
+अवधारणां तु सर्वं वाक्यं सावधारणम् इति न्याय-लब्धम्।  
+एतेन तुशब्दो ऽवधारण इत्य् आचार्य-विरुद्धोक्तिः प्रत्युक्ता।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.13॥ ये तु वैश्वदेवादि-यज्ञावशिष्टम् अमृतं ये ऽश्नन्ति ते सन्तः शिष्टा
-वेदोक्त-कारित्वेन देवाद्यृणापाकरणात्।  
-अतस् ते मुच्यन्ते।
-सर्वैर्विहिताकरण-निमित्तैः पूर्व-कृतैश् च पञ्च-सूना-निमित्तैः किल्बिषैः।
-भूतभाविपातका-संसर्गिणस्ते भवन्तीत्यर्थः।  
-एवम् अन्वये भूतभाविपापाभावम् उक्त्वा
-व्यतिरेके दोषम् आह भुञ्जते इति।  
-ते वैश्वदेवाद्य-कारिणोऽघं पापम् एव।
-तुशब्दो ऽवधारणे।  
-ये पापाः पञ्च-सूना-निमित्तं प्रमाद-कृत-हिंसा-निमित्तं च
-कृत-पापाः सन्तः आत्म-कारणाद् एव पचन्ति न तु वैश्वदेवाद्य्-अर्थम्।  
-तथाच
-पञ्चसूनादि-कृत-पापे विद्यमानएव वैश्वदेवादि-नित्य-कर्माकरण-निमित्तम् अपरं
-पापम् आप्नुवन्तीति भुञ्जते ते त्वघं पापा इत्य् उक्तम्।  
-तथाच स्मृतिः-कण्डणी
-पेषणी चुल्ली उदकुम्भी च मार्जनी।  
-पञ्च सूना गृहस्थस्य ताभिः स्वर्गं न
-विन्दति इति।  
+॥3.13॥ ये तु वैश्वदेवादि-यज्ञावशिष्टम् अमृतं ये ऽश्नन्ति ते सन्तः शिष्टा वेदोक्त-कारित्वेन देवाद्यृणापाकरणात्।  
+अतस् ते मुच्यन्ते। सर्वैर्विहिताकरण-निमित्तैः पूर्व-कृतैश् च पञ्च-सूना-निमित्तैः किल्बिषैः। भूतभाविपातका-संसर्गिणस्ते भवन्तीत्यर्थः।  
+एवम् अन्वये भूतभाविपापाभावम् उक्त्वा व्यतिरेके दोषम् आह भुञ्जते इति।  
+ते वैश्वदेवाद्य-कारिणोऽघं पापम् एव। तुशब्दो ऽवधारणे।  
+ये पापाः पञ्च-सूना-निमित्तं प्रमाद-कृत-हिंसा-निमित्तं च कृत-पापाः सन्तः आत्म-कारणाद् एव पचन्ति न तु वैश्वदेवाद्य्-अर्थम्।  
+तथाच पञ्चसूनादि-कृत-पापे विद्यमानएव वैश्वदेवादि-नित्य-कर्माकरण-निमित्तम् अपरं पापम् आप्नुवन्तीति भुञ्जते ते त्वघं पापा इत्य् उक्तम्।  
+तथाच स्मृतिः-कण्डणी पेषणी चुल्ली उदकुम्भी च मार्जनी।  
+पञ्च सूना गृहस्थस्य ताभिः स्वर्गं न विन्दति इति।  
 पञ्चसूनाकृतं पापं पञ्चयज्ञैर् व्यपोहति।  
-इति च।
-श्रुतिश् च इदम् एवास्य तत्-साधारणम् अन्नं यद् इदमद्यते स य एतद् उपास्ते न स पाप्मनो
-व्यावर्तते मिश्रं ह्येतत् इति।  
-मन्त्र-वर्णो ऽपिमोघम् अन्नं विन्दते अप्रचेताः
-सत्यं ब्रवीमि वध इत्स तस्य।  
-नार्यमणं पुष्यति नो सखायं केवलाघो भवति
-केवलादी इति।  
-इदं चोपलक्षणं पञ्च-महा-यज्ञानां स्मार्तानां श्रौतानां च
-नित्य-कर्मणाम्।  
-अधिकृतेन नित्यानि कर्माण्य् अवश्यम् अनुष्ठेयानीति
-प्रजापतिवनार्थः।
+इति च। श्रुतिश् च इदम् एवास्य तत्-साधारणम् अन्नं यद् इदमद्यते स य एतद् उपास्ते न स पाप्मनो व्यावर्तते मिश्रं ह्येतत् इति।  
+मन्त्र-वर्णो ऽपिमोघम् अन्नं विन्दते अप्रचेताः सत्यं ब्रवीमि वध इत्स तस्य।  
+नार्यमणं पुष्यति नो सखायं केवलाघो भवति केवलादी इति।  
+इदं चोपलक्षणं पञ्च-महा-यज्ञानां स्मार्तानां श्रौतानां च नित्य-कर्मणाम्।  
+अधिकृतेन नित्यानि कर्माण्य् अवश्यम् अनुष्ठेयानीति प्रजापतिवनार्थः।
 </details>
 
 <details><summary>रामरायः - १३</summary>
@@ -1177,6 +1180,10 @@ answered:
 <details><summary>Mahadeva Sastri</summary>
 
 The righteous, who eat the remnant of the sacrifice, are freed from all sins; but sin do the impious eat who cook for their own sakes.
+
+Those who, after performing sacrifices to the Gods, &c., eat the remains of the food—which is called amṛita, ambrosia—are freed from all sins committed at the five[^ms_3_13_1] places of animal-slaughter (such as the fire-place), as well as from those sins which result from involuntary acts of injury and other causes. But as to the others, who are selfish and cook food for their own sakes, what they eat is sin itself, while they themselves are sinners.
+
+[^ms_3_13_1]: The five places referred to are the fire-place, the water-pot, the cutting, grinding and sweeping apparatus. These are the five places where injury to life is daily committed. The sins committed here are said to be washed away by the five mahà-yajnas or great sacrifices which every dvija ought to perform, and which are intended to satisfy the Bhùtas, the Rishis, men, the Gods, and the Pitris. Vide Manu, iii, 67—73.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1216,6 +1223,17 @@ The righteous, who eat the remnant of the sacrifice, are freed from all sins; bu
 इतश् च कर्मणो जगच्-चक्र-प्रवृत्ति-हेतुत्वाद् अप्य् अधिकृतेन  
 कर्मैव कर्तव्यमित्याह--अन्नादिति त्रिभिः ।
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१३ ॥ यज्ञपदस्याग्निहोत्रादिकर्मपरत्वे तस्य कर्मसमुद्भवत्वोक्तिरसङ्गता स्यादित्यत आह-अपर्वोख्याद्धर्मादिति ।
+
+तेषामभावस्य कारणतदवच्छेदकत्वयोरनुपगमात् आवश्यक्रे चावस्थारूपनानाऽज्ञाने सति यथा निद्राजाग्रत्प्रपञ्चजीवावावृत्य स्वाप्नप्रपञ्चजीवौ विक्षिपन्त्यज्ञानावस्थारूपा तत्तज्जीवप्रतिनियता सादिस्तथा तत्तज्जीवंप्रत्यावरणामिका तत्तद्विषयविषयिणी तत्तद्विषयवृत्तौ निवृत्ता वृत्त्यपगमे पुनरुद्भवन्त्यज्ञानावस्थापि सादिरुपेयते । न तन्न काचिदप्यनुपपत्तिः । अज्ञानावस्थाप्यज्ञानत्वादिरेव । यद्यपि विषयो घटादिरुत्तरकालिकस्तथापि सूक्ष्मरूपेण प्रागपि तदस्तीति घटाद्यवच्छिन्नस्य चितोनाश्रयत्वायमुपपत्तिः । यद्वा जातिरिवोत्पन्नव्यक्तिं शुद्धाश्रितैव पूर्वं घटाद्युत्पत्तौ तदवच्छिन्नचितमाश्रयतीति पक्षे च । घटाद्येकैकविषयविषयिणी तत्तदवच्छिन्नचिदुपादानकभ्रमतद्विषयोपादानतया तदवच्छिन्नचिदाश्रयावश्यकी चाभानापादिका तत्तदाकारा परोक्षवृत्तिनिवर्त्या, परोक्षवृत्तिनिवर्त्या चासत्त्वापादिका प्रमातृगता चानन्तोपेयते । अथैकया तत्तद्विषयाकारवृत्त्या तत्तद्विषयकाशेषाज्ञाननिवृत्तौ वृत्त्यन्तरस्य वैयर्थ्यमनिवृत्तौ चापरस्यावरकाज्ञानस्य सत्त्वाद्विषयप्रकाशायोगात्तद्वृत्तिवैयर्थ्यमेवमेकान्तःकरणपरिणामवृत्त्याज्ञाननाशे सर्वान्तःकरणावच्छेदेन जीवस्य विषयावभासप्रसङ्ग इति चेदन्न तत्तदन्तःकरणावच्छेदेन ज्ञातृत्वविरहप्रयोजकावरणकारकमज्ञानं भिन्नभिन्नमुपेयम् । तत्तदन्तःकरणवृत्त्या तदवच्छिन्नाज्ञातृत्वप्रयोजकावरणकारिणो ज्ञानस्यैव नाशो नान्यस्य ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यज्ञशिष्टेति । यज्ञशिष्टाशिनः ऽयज्ञशिष्टं अभ्रंति ते यज्ञशिष्टाशिनः वैश्वदेवादिंयज्ञावशिष्टभक्षिणः संतः शिष्टाः सर्वकिल्बिषैः सर्वाणि च तानि किल्बिषाणि पंचसूनाजनितपातकानि च सर्वकिल्बिषाणि तैः मुच्यंते मुक्ताः भवंति । ये पुरुषाः आत्मकारणात् आत्मनः कारणं आत्मकारणं तस्मात् पचंति स्वभोजनार्थमेव अन्नं पचंति न तु वैश्वदेवार्थं ते तु पुरुषाः पापाः संतः पापरूपिणः संतः अघं पंचसूनाजनितपापं भुंजते, भक्षणं कुर्वंति । ऽकंडणी पेषणी चुल्ली उदकुंभी च मार्जनी । पंचसूना गृहस्थस्य.ताभिः स्वर्गं न विंदतिऽ इति ।
 </details>
 </details>
 
@@ -1237,6 +1255,18 @@ The righteous, who eat the remnant of the sacrifice, are freed from all sins; bu
 <details><summary>Subba Rau</summary>
 
 “The righteous who eat what is left after sacrifice are freed from all sins; but those impious (beings) only eat sin who dress food for their own sakes.”
+
+A. The Lord next points out another reason for observing one's appointed duties in that it is necessary to the perfect working of the wheel of the world and how their omission is attended with evil results.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात् इत्यत्र आत्मनः स्वस्य कारणात् उदरभरणाख्यकारणात् ।
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+श्रीविष्णुनैवेद्यशेषेण यज्ञे वैश्वदेवादौ च विष्णूद्देशेन तद्भ्रक्रीडन्(?) देवपित्रादीन् विप्रादींश्चेष्ट्वा तदुच्छिष्टाशिनः संसारबीजैः सर्वकिल्बिषैः पञ्चसूनादिपापैश्च मुच्यन्ते। ‘कण्डणी पेषणी चुल्ली उदकुम्भी च मार्जनी। पञ्चसूना गृहस्थस्य तेभ्यः स्वर्गं न विन्दति॥’ इति स्मृतेः।¹ ये तु आत्मनो भोजनार्थमेव पचन्ति, नतु विष्णुवैष्णवपूजार्थं² ते पापाः दुराचाराः अघं तन्निमित्तमेव भुञ्जते। पुनरपि कर्मकर्तव्यतामाह - अन्नादिति त्रिभिः॥
 </details>
 </details>
 
@@ -1279,20 +1309,12 @@ The righteous, who eat the remnant of the sacrifice, are freed from all sins; bu
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥3.13॥ यज्ञशिष्टाशिन इति। पञ्चविधयज्ञो भगवत्स्वरूपस्तच्छिष्टाशिनः
-सर्वेऽपि मुच्यन्ते गृहिणः।
+॥3.13॥ यज्ञशिष्टाशिन इति। पञ्चविधयज्ञो भगवत्स्वरूपस्तच्छिष्टाशिनः सर्वेऽपि मुच्यन्ते गृहिणः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥3.13॥ ननु पूर्वं यजनव्यतिरेकेण यथा दत्तं तथैवाऽग्रेऽपि दास्यन्त एव अतः
-किं यजनेन इत्यत आह यज्ञशिष्टाशिन इति। सन्तः पूर्वदत्तस्वरूपाभिज्ञाः
-यज्ञशिष्टाशिनो भूत्वा सर्वकिल्बिषैर्मुच्यन्ते। अत्रायं भावः वृष्ट्यादिना
-पूर्वमन्नादिरसोत्पत्तिस्तु भगवद्भोगार्थं तेन स्वभोगकरणं पापरूपम्। अतो ये
-सन्तो भक्तास्तदुत्पत्तिप्रयोजनज्ञातारो भगवदर्थं पाकादिकं कृत्वा भगवते
-तत्सर्वं समर्प्य तदुपभुक्तावशिष्टभोजिनस्तेसर्वपापैः
-सेवाप्रतिबन्धरूपैर्मुच्यन्ते। ये तु पापाः पापरूपा आत्मकारणात् पचन्ति
-पाकादिक्रियां कुर्वन्ति ते तु अघं पापमेव भुञ्जते।
+॥3.13॥ ननु पूर्वं यजनव्यतिरेकेण यथा दत्तं तथैवाऽग्रेऽपि दास्यन्त एव अतः किं यजनेन इत्यत आह यज्ञशिष्टाशिन इति। सन्तः पूर्वदत्तस्वरूपाभिज्ञाः यज्ञशिष्टाशिनो भूत्वा सर्वकिल्बिषैर्मुच्यन्ते। अत्रायं भावः वृष्ट्यादिना पूर्वमन्नादिरसोत्पत्तिस्तु भगवद्भोगार्थं तेन स्वभोगकरणं पापरूपम्। अतो ये सन्तो भक्तास्तदुत्पत्तिप्रयोजनज्ञातारो भगवदर्थं पाकादिकं कृत्वा भगवते तत्सर्वं समर्प्य तदुपभुक्तावशिष्टभोजिनस्तेसर्वपापैः सेवाप्रतिबन्धरूपैर्मुच्यन्ते। ये तु पापाः पापरूपा आत्मकारणात् पचन्ति पाकादिक्रियां कुर्वन्ति ते तु अघं पापमेव भुञ्जते।
 </details>
 </details>
 
@@ -1302,12 +1324,289 @@ The righteous, who eat the remnant of the sacrifice, are freed from all sins; bu
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥3.13॥ अतश्च यजन्त एव श्रेष्ठा नेतरा इत्याह **यज्ञशिष्टाशिन इति।**
-वैश्वदेवादियज्ञावशिष्टं येऽश्नन्ति ते पञ्चसूनाकृतैः सर्वैः
-किल्बिषैर्मुच्यन्ते। पञ्चसूनाश्च समृतावुक्ताः कण्डनी पेषणी चुल्ली
-उदकुम्भी च मार्जनी। पञ्चसूना गृहस्थस्य ताभिः स्वर्गं न विन्दति इति। ये
-त्वात्मनो भोजनार्थमेवान्नं पचन्ति न तु वैश्वदेवाद्यर्थ ते पापा दुराचारा
-अघमेव भुञ्जते।
+॥3.13॥ अतश्च यजन्त एव श्रेष्ठा नेतरा इत्याह **यज्ञशिष्टाशिन इति।** वैश्वदेवादियज्ञावशिष्टं येऽश्नन्ति ते पञ्चसूनाकृतैः सर्वैः किल्बिषैर्मुच्यन्ते। पञ्चसूनाश्च समृतावुक्ताः कण्डनी पेषणी चुल्ली उदकुम्भी च मार्जनी। पञ्चसूना गृहस्थस्य ताभिः स्वर्गं न विन्दति इति। ये त्वात्मनो भोजनार्थमेवान्नं पचन्ति न तु वैश्वदेवाद्यर्थ ते पापा दुराचारा अघमेव भुञ्जते।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/03_karma-yogaH/13_yajnashiShTAshina.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+वैश्वदेवादि-यज्ञावशिष्टम् अन्नं ये ऽश्नन्ति ते पञ्च-सूनाकृतैः सर्वैः पापैर् मुच्यन्ते । पञ्च-सूनाश् च स्मृत्य्-उक्ताः -
+
+कण्डनी पेषणी चुल्ली उदकुम्भी च मार्जनी ।  
+पञ्च-सूना गृहस्थस्य ताभिः स्वर्गं न विन्दति ॥ इति ॥१३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ये इन्द्राद्य्-अङ्गतयावस्थितं यज्ञं सर्वेश्वरं विष्णुम् अभ्यर्च्य तच्-छेषम् अश्नन्ति तेन तद्-देह-यात्रां सम्पादयन्ति ते सन्तः सर्वेश्वरस्य यज्ञ-पुरुषस्य भक्ताः सर्व-किल्बिषैर् अनादि-काल-विवृद्धैर् आत्मानुभव-प्रतिबन्धकैर् निखिलैः पापैर् विमुच्यन्ते । ते तु पापाः पाप-ग्रस्ताः अघम् एव भुञ्जते । ये तत्-तद्-देवताङ्गतयावस्थितेन यज्ञ-पुरुषेण स्वार्चनाय दत्तं व्रीह्य्-आद्य्-आत्म-कारणात् पचन्ति तद् विपच्यात्म-पोषणं कुर्वन्तीत्य् अर्थः । पक्वस्य व्रीह्य्-आदेर् अघ-रूपेण परिणामाद् अघत्वम् उक्तम् ॥१३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/03_karma-yogaH/13_yajnashiShTAshina.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तस्मादेवाच्चानुभोजिनो निर्दोषा इत्याह-यज्ञशिष्टाशिन इति । यज्ञशिष्टं देवर्षिभूताद्यर्चनाख्यपञ्चमहायज्ञावाशिष्टमन्नं येऽश्नन्ति, ते सन्तः सदाचाराः सर्वकिल्बिषैर्विहिताकरणाविहितकरणजैः स्वर्गमतिबन्धकैः पञ्चसूनोद्भवैर्मुच्यन्ते । पञ्च यज्ञास्तु ऽ पाठोहोमश्चातिथीनां सपर्या तर्पणं बलिः । अमी पञ्च महायज्ञा ब्रह्मयज्ञादिनामकाः ऽ इत्युक्ताः । पञ्च सूनाश्च ऽ कण्डनी पेषणी चुल्ली उदकुम्भी च मार्जनी । पञ्च सूना गृहस्थस्य ताभिः स्वर्गं न विदन्ति ॥ पञ्चसूनाकृतं पापं पञ्चयज्ञैर्व्यपोहति ऽ इति स्मृत्युक्ताः । ये त्वात्मकारणाद् आत्मनः स्वस्य भोजनार्थं पचन्ति, नतु देवाद्यर्थं, ते पापाः पापाचारा अघं पञ्चसूनानिमित्तं विध्युपेक्षादिनिमित्तं च पापं भुञ्जते प्राप्नुवन्ति ॥
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः । भुञ्जते ते त्व् अघं पापा ये पचन्त्य् आत्मकारणात् ॥
+
+यज्ञार्थं निरुप्तं द्रव्यम् । तेन यज्ञे निर्वर्तिते यद्
+
+अवशिष्टं (द्रव्यं) तद् अशितुं शीलं येषां ते यज्ञशिष्टाशिनः (सन्तो सर्वकिल्बिषैर् मुच्यते) । ये पुनर् आत्मार्थं केवलं पचन्ति ते ऽघं पापम् एव भुञ्जते ॥ १३ ॥
+
+जगच्चक्रवृत्तिहेतुत्वाच् चावश्यं कर्म कर्तव्यम् इत्य् आह ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+__नन्दिनी_
+
+एवम्अयज्ञतोविनिन्द्य,
+
+यज्ञतःस्तौति।
+
+यज्ञः-इतिउपलक्षणंनित्यकर्मणाम्
+
+केसन्तः?येयज्ञअवशिष्टंअन्नंअश्नन्तितेसन्तः,शिष्टाःशासनंकर्तुमर्हाः।शिष्टत्वं=अनुशासनयोग्यत्वम्।
+
+मुच्यन्तेप्रतिबन्धकैःमुक्ताभवन्ति
+
+सर्वकिल्बिषैः-
+
+सर्वैःपापैः
+
+विहितअकरणact of omission
+
+अविहितकरणact of commission
+
+पञ्चसूनप्राप्तानि/अवशेनप्राप्तानि
+
+किल्बिषम्-किल्यतेअनेनलोकःइति
+
+ते-अकारिणः
+
+अघम्-
+
+aकर्तारमघंतिइतिin the case of Commission
+
+bनजहातिदुःखंइतिin the case of omission
+
+भुञ्जते-आप्नुवन्ति
+
+ते-येपापाचाराः
+
+तु-केवलस्वोदरपूरणार्थंयेपचन्तितेतु
+
+पचन्ति-पाकंकुर्वन्ति
+
+आत्मकारणात्-स्वस्यभोजनार्थम्
+
+पापम्-पिबतिपापिष्ठंइतिपापम्
+
+_నన్దిని_
+
+యజ్ఞశిష్టాశినఃयज्ञशिष्टाशिनः=దేవ,పితృ,ఋషిఋణాలు-యజ్ఞ,సత్సంతాన,వేదాధ్యయనాలతోనిర్వర్తించి-భుక్తశేషాన్నిమాత్రమేస్వీకరించేవాడు
+
+'యజ్ఞ శిష్టాశి'
+
+సంతఃसन्तः=సత్పురుషులు
+
+సర్వకిల్బిషైఃसर्वकिल्बिषैः=ఐదురకాలపాపాలనుండీ
+
+(खण्डनीपेषणीचुल्लीउदकुंभीचमार्जनी,
+
+पञ्चसूनागृहस्थस्यवर्तन्तेहरहस्सदा
+
+కత్తి,రోలు,పొయ్యి,నీళ్లబిందె,చీపురు-ఇలాంటివాటితోప్రతిరోజూహింస
+
+గృహంలో తారసపడుతూనేఉంటాయి).
+
+ముచ్యంతేमुच्यन्ते=విముక్తులౌతారు.
+
+.............
+
+తుतु=కానీ
+
+యేపాపాఃयेपापाः=ఏపాపులు
+
+ఆత్మకారణాత్आत्मकारणात्=తమపొట్టపోసుకునేందుకే
+
+పచంతిपचन्ति=వండుకుంటారో
+
+తేతుतेतु=అటువంటివాళ్ళుమాత్రం
+
+అఘంభుంజతేअघंभुंजते=పాపాన్నితిన్నట్లే!
+
+Liberation from sins is possible if one partakes what remains after offering sacrifices.
+
+Those cooking food for their ownsake are like eaters of their own sins !...
+
+यज्ञशिष्टाशिनःpartakers of the remnants of sacrifices ( habituated to eat the remnants of the offerings, addressed as Amrita with respect)
+
+सन्तःthey
+
+मुच्यन्तेget freed
+
+सर्वकिल्बिषैःfrom sins incurred through
+
+Oven
+
+Water pot
+
+Cutting instruments
+
+Grinding and
+
+Broom
+
+तुbut
+
+पापाःare unholy due to selfishness
+
+येwho
+
+पचन्तिcook
+
+आत्मकारणात्for themselves
+
+तेthey, being sinful
+
+भुञ्जतेincur
+
+अघम्sin.
+
+_నన్దిని_
+
+చర్చ-
+
+యజ్ఞంఅంటేఏమిటి?కర్మఅనగాయేమి?यज्ञःदेवतामुद्दिश्यद्रव्यपरित्यागः,कर्मइतरक्रिया।ఇదిసాధారణజ్ఞానము.కర్మయజ్ఞముగాఎలామారుతున్నదోఇక్కడ
+
+సూచ్యము.
+
+_కర్మఠులలోనిసాధువర్గాన్నియీఅర్థంతోప్రథమార్ధంలోస్తుతిస్తున్నాడు._
+
+యజ్ఞంచేయగామిగిలిన( remnant after partaking with other Jivas)ఆహారాన్నితినేవాడుసంపూర్ణంగాపాపాలనుండివిముక్తుడౌతాడు.
+
+తనకోసమనియేవంటచేసుకునేవాడు-అన్నంతిన్నట్లుకాదు,పాపాన్నే
+
+తిన్నట్లు!
+
+పంచమహాయజ్ఞాలుచేసి,చేయగామిగిలినభోజ్యవస్తువులనుభోగించేవాడు పాపవిముక్తుడౌతాడు;
+
+దేవతలనూ,అతిథులనూఉద్దేశించికాకతనకోసమనియేవంటచేసుకునేవాడుపాపాన్నితిన్నవాడేనని-
+
+పంచమహాయజ్ఞాలుచేసేవారి/చేయనివారిఫలాలనుభగవంతుడు
+
+ప్రతిపాదిస్తున్నాడు.
+
+ఎందుకీప్రతిపాదన?
+
+దైనందినకర్మలుఅవశ్యకర్తవ్యములుకనుకఆకర్తవ్యత్వందృఢపరిచేందుకు.
+
+జ్ఞానియజ్ఞశిష్టాశియైఅనగాశ్రుతిలోచెప్పినఐదుయజ్ఞాలు:
+
+1)బ్రహ్మయజ్ఞం/ఋషియజ్ఞం-వేదం,శాస్త్రంచదువుకొనుట-ప్రతిదినమూ
+
+ఒక్కకొత్తమంత్రమైనానేర్చుకొనుట,ఇతరులకుచెప్పుట,
+
+2)దేవయజ్ఞం-పంచభూతాలకు.దివాసమయంవైశ్వదేవం,రాత్రిభాగంఅగ్నినితృప్తంచేయుట, नार्यमणंपुष्यतिनोसखायं(నార్యమణం=సూర్యుణ్ణి,పుష్యతి=సంతర్పయతి;సఖాయం=ఉపకారకంఅగ్నింరాత్రౌచ)
+
+3)పితృయజ్ఞం-తలిదండ్రులఆశయమునుపాటించుటకుఅధికప్రాధాన్యంఇచ్చిందిసంప్రదాయం.
+
+जीवतोर्वाक्यकरणात्प्रत्यब्दंभूरिभोजनात्,
+
+गयायांपिण्डदानाच्चततःपुत्रस्यपुत्रताఅనిగరుడపురాణం.
+
+4)భూతయజ్ఞం-అన్నార్తమైనకుక్కలు,చీమలుమొదలైనజంతుజాలానికీ
+
+ఆహారం అందజేయుట
+
+5)మనుష్యయజ్ఞము-బీదసాదలకుఆహార,వస్త్రాదిప్రదానములనుచేసిఅనివివరణ.
+
+స్మృతిలోచెప్పినపంచపాతకాలూయీపంచమహాయజ్ఞాలతోపోతాయి.
+
+ఆఐదుపాపాలూఏవి?
+
+खण्डनीपेषणीचुल्लीउदकुम्भीचमार्जनी,
+
+पञ्चसूनाकृतंपापंपञ्चयज्ञैर्व्यपोहति।
+
+కూరగాయలనుఇలపీటతోతఱిగేటప్పుడు(ఖణ్డని),
+
+అర్ధఘనఆహారాన్ని(paste)తయారుచేసేరోలు(పేషణి) ,వంటకువాడేపొయ్యిచుల్లి,
+
+నీటికుండమొదలైనదిఉదకుంభి,
+
+చీపురుమార్జని.వీటివల్లకలిగేజీవులహింసలుఐదుపాపాలు.
+
+ఆఐదుపాపాలకూపరిహారంఏమిటి?
+
+पाठोहोमश्चातिथीनांसपर्यातर्पणंबलिः,
+
+अमीपञ्चमहायज्ञाब्रह्मयज्ञादिनामकाः।
+
+కొన్నిపాపాలుబుద్ధిపూర్వకంగాచేసేవి(ज्ञातदोषाः) ,మఱికొన్నికాళ్ళు,చేతులవంటిఅవయవాలకదలికలవల్లకలిగేవి,ఇంకాకొన్నిబుద్ధిపారవశ్యంవల్లచేసేవి(अज्ञातदोषाः) -ఇవన్నీదూరమౌతాయి.
+
+పాపంపోతేచిత్తశుద్ధి,చిత్తశుద్ధితోజ్ఞానం,జ్ఞానంతోముక్తీకలుగుతాయి.
+
+పంచమహాయజ్ఞాలూచేయనిపాపి-స్వోదరపోషణకైవంటచేసుకునేవాడు,
+
+దేవతలకూ,పితరులకూ,జీవులకూపెట్టకుండాతినేవాడు- 'పాపరూపఅన్నాన్ని'తినేవాడు.ఆపాపికిఆహారంఅన్నంవలెభాసించవచ్చునుకానీ,శాస్త్రదృష్టిలో,దేవదృష్టిలోఅదిపాపమే.అలాభోగాన్నిఅనుభవించేవాడుపాపిష్ఠతముడు.
+
+వేదం-
+
+1)मोघमन्नंविन्दतेअप्रचेताःయజ్ఞంచేయనివాడువ్యర్థంగాతింటున్నాడు.
+
+2)केवलाघोभवतिकेवलादीఇతరులకుపెట్టకుండా,ఒక్కడేతినేవాడుపాపిఅనీ
+
+చెపుతున్నది.
+
+3)नार्यमणंपुष्यतिनोसखायనార్యమణం=సూర్యమ్.పగటిపూటసూర్యుణ్ణీ,
+
+రాత్రులలోఅగ్నినీ తృప్తిపఱుచనివాడుఅప్రచేతుడు,మూర్ఖుడు.కేవలాది=
+
+పిణ్డపోషణకైమాత్రమేతినేవాడు,వాడుకేవలాఘుడగును,కేవలంపాపియే
+
+అగును,ఏదోవైశ్వదేవంలోఅర్థవాదంకోసమైచెప్పుటలేదుసుమా,सत्यंब्रवीमि
+
+యథార్థంచెపుతున్నాను!అంటున్నదిశ్రుతి.
+
+శాతపథంకూడాनसपाप्मनोव्यावर्ततेఅనిఈఅంశాన్నేచెప్పింది.
+
+............
+
+एकाक्रियाद्व्यर्थकरीबभूवఒకేక్రియరెండుఅర్థాలనుసాధించేదిఅవుతుంది-అనేన్యాయంచేత,కర్మ-
+
+-అటుసత్త్వశుద్ధిద్వారామోక్షహేతువూ,
+
+-ఇటువృష్ట్యాదిద్వారాజగత్స్థితిహేతువూఅవుతుంది.
+
+కనుకకర్మరెండువిధాలాకర్తవ్యమే!ఇతిభావః...mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अतो यज्ञशिष्टाशिनः । यज्ञो देवतापूजनम् । तत्कृत्वा तत्र शिष्टं यत् तत्प्रसादरूपत अधिगतं स्त्रीपशुपुत्रान्नादिकं तदाशिनः तदेवोपयुञ्जन्तो जनास्सर्वकिल्बिषैः सर्वविधपापेभ्यो मुच्यन्ते देवप्रसादभावनयैव सर्वस्योपभोगात् पापं न भवेदित्यर्थः । यज्ञशिष्टरूपे प्रसादेऽपि व्यवस्थितः क्रम आदराणीयः । स्वकीयोपास्यदेवाय यदेव भोज्यं वस्तु समर्प्यते तदेव तेन भुक्तं सत् स्वस्मै प्रसादरूपेणानुगृह्यते । स्वदेवे स्वीय प्रसादे च यो न विश्वसिति सः न कुत्रापि विश्वसेत् । अस्मिन्विषये शरणा निर्दाक्षिण्यतया वदन्त्याशयं स्वीयम् । उपास्यदेवं परिहाय भिन्नं समर्चयेच्चेत्पतितो भवेन्ना । अनेकदेवोज्झितभक्षितारं शिष्टाः किमाहुः कथय प्रभो स्वयम् । इति ते भक्तंमन्यान् निष्पक्षपातं वारयन्ति । एवं दृढविश्वासेन यः प्रसादं भुङ्क्ते स
+
+सर्वविधैः प्रापैर्विमुच्यत इत्याश्वासयति भगवान् सर्वेभ्यस्साधकेभ्यः ।  
+ये मूढा आत्मकारणात् केवलस्वदेहेन्द्रियादितृप्त्यर्थमेव पचन्ति पाकादिकं कर्म सर्व कुर्वन्ति ते तु पापाः पापात्मान एव भवन्ति । पापमेव भुञ्जते पापै संपादयन्ति ते ॥ १३ ॥
+
+कर्मणो जगच्चक्रप्रवृत्तिहेतुत्वात् तदवश्यं कर्तव्यमेवेत्याह -
+</details>
 
 </details>
 
@@ -1323,8 +1622,7 @@ The righteous, who eat the remnant of the sacrifice, are freed from all sins; bu
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.13 By becoming partakers of the remembers of sacrifices, they become freed from all sins. But the unholy persons who cook for themselves,
-they incur sin.
+3.13 By becoming partakers of the remembers of sacrifices, they become freed from all sins. But the unholy persons who cook for themselves, they incur sin.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -1344,10 +1642,7 @@ they incur sin.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-3.13 यज्ञशिष्टाशिनः who eat the remnants of the sacrifice; सन्तः the righteous; मुच्यन्ते are freed; सर्वकिल्बिषैः from all sins; भुञ्जते
-eat; ते those; तु indeed; अघम् sin; पापाः sinful ones; ये who; पचन्ति
-cook; आत्मकारणात् for their own sake.Commentary Those who; after performing the five great sacrifices; eat the remnants of the food are freed from all the sins committed by these five agents of insect slaughter; viz.; (1) the pestle and mortar; (2) the grinding stone; (3)
-the fireplace; (4) the place where the waterpot is kept; and (5) the broom. These are the five places where injury to life is daily committed. The sins are washed away by the performance of the five MahaYajnas or great sacrifices which every Dvija  
+3.13 यज्ञशिष्टाशिनः who eat the remnants of the sacrifice; सन्तः the righteous; मुच्यन्ते are freed; सर्वकिल्बिषैः from all sins; भुञ्जते eat; ते those; तु indeed; अघम् sin; पापाः sinful ones; ये who; पचन्ति cook; आत्मकारणात् for their own sake.Commentary Those who; after performing the five great sacrifices; eat the remnants of the food are freed from all the sins committed by these five agents of insect slaughter; viz.; (1) the pestle and mortar; (2) the grinding stone; (3) the fireplace; (4) the place where the waterpot is kept; and (5) the broom. These are the five places where injury to life is daily committed. The sins are washed away by the performance of the five MahaYajnas or great sacrifices which every Dvija  
   
 (twicorn or the people belonging to the first three castes in Hindu society; especially the Brahmin) ought to perform1. DevaYajna Offering sacrifices to the gods which will satisfy them;2. BrahmaYajna or RishiYajna Teaching and reciting the scriptures which will satisfy Brahman and the Rishis;3. PitriYajna Offering libations of water to ones ancestors which will satisfy the manes;4. NriYajna The feeding of the hungry and the guests; and;5. BhutaYajna The feeding of the subhuman species; such as animals; birds; etc.
 </details>
@@ -1355,11 +1650,82 @@ the fireplace; (4) the place where the waterpot is kept; and (5) the broom. Thes
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 "The good who partake of the remnants of a sacrifice are freed from all sins; but those sinful persons who cook for their own sake, partake of sin."
+
+Therefore those who perform sacrifices are alone pre-eminent and not others; This is being stated: The good etc. Those who partake of the remnants of the Vaishwadeva[^sr1] and other sacrifices, are freed from all sins committed through the five destructive agencies etc. These five destructive agencies are mentioned in the Smritis as follows: "The mortar and pestle, the grindstone, the fireplace, the water-pot and the broom—these are the fivefold destructive agency of the householder. On account of them he does not attain heaven" (Manu 3. 67). But those sinful, wicked, persons who cook for their own consumption and not for the Vaishwadeva sacrifice etc., partake of sin indeed.
+
+[^sr1]: A sacrifice in which oblations are offered daily in the fire to all the gods before one takes his meal.
 </details>
 
 <details><summary>Telang</summary>
 
 The good, who eat the leavings of a sacrifice, are released from all sins. But the unrighteous ones, who prepare food for themselves only, incur sin.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(3.13–15)*
+
+Those unrighteous ones incur sin who dress food for their own sake.--From food are all creatures; and sacrifice is the outcome of work. Know that work proceeds from the Vedas; Vedas have proceeded from Him who hath no decay. Therefore, the all-pervading Supreme Being is installed in sacrifice.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The good, eating the remnants of Yajna, are freed from all sins: but who cook food (only) for themselves, those sinful ones eat sin.
+
+> *Note:* Deva-Yajna: offering sacrifices to the gods, Brahma-Yajna: teaching and reciting the Scriptures, Pitri-Yajna: offering libations of water to one's ancestors, Nri-Yajna: the feeding of the hungry, and Bhuta-Yajna: the feeding of the lower animals;—are the five daily duties enjoined on householders. The performance of these duties frees them from the fivefold sin, inevitable to a householder's life, due to the killing of life, from the use of, (1) the pestle and mortar, (2) the grinding-stone, (3) the oven, (4) the water-jar, and (5) the broom.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(3.13–25)*
+
+Who eat of food after their sacrifice  
+Are quit of fault, but they that spread a feast  
+All for themselves, eat sin and drink of sin.  
+By food the living live; food comes of rain,  
+And rain comes by the pious sacrifice,  
+And sacrifice is paid with tithes of toil;  
+Thus action is of Brahma, who is One,  
+The Only, All-pervading; at all times  
+Present in sacrifice. He that abstains  
+To help the rolling wheels of this great world,  
+Glutting his idle sense, lives a lost life,  
+Shameful and vain. Existing for himself,  
+Self-concentrated, serving self alone,  
+No part hath he in aught; nothing achieved,  
+Nought wrought or unwrought toucheth him; no hope  
+Of help for all the living things of earth  
+Depends from him. Therefore, thy task prescribed  
+With spirit unattached gladly perform,  
+Since in performance of plain duty man  
+Mounts to his highest bliss. By works alone  
+Janak and ancient saints reached blessedness!  
+Moreover, for the upholding of thy kind,  
+Action thou should'st embrace. What the wise choose  
+The unwise people take; what best men do  
+The multitude will follow. Look on me,  
+Thou Son of Pritha! in the three wide worlds  
+I am not bound to any toil, no height  
+Awaits to scale, no gift remains to gain,  
+Yet I act here! and, if I acted not --  
+Earnest and watchful -- those that look to me  
+For guidance, sinking back to sloth again  
+Because I slumbered, would decline from good,  
+And I should break earth's order and commit  
+Her offspring unto ruin, Bharata!  
+Even as the unknowing toil, wedded to sense,
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The righteous, who eat the remains of the sacrifice, are freed from all sins; but the impious, who dress food for their own sakes, they verily eat sin.(13)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The righteous, who eat the remains of the sacrifice, are freed from all sins; but the impious, who dress food for their own sakes, they verily eat sin. (13)
+
+**यज्ञशिष्टाशिनः = यज्ञस्य शिष्टं अश्नंतिते** of the sacrifice, remains, (who) eat, they; **संतः** the good; **मुच्यंते** are freed; **सर्वकिल्बिषैः = सर्वैः किल्बिषैः** by ( from) all, by (from) sins; **भुंजते** enjoy; **ते** those; **तु** indeed; **अघं** evil **पापाः** sinners; **ये** who : **पचंति** cook; **आत्मकारणात् = आत्मनः कारणात्** of the self, from for the) cause (sake).
 </details>
 </details>
 
@@ -1370,83 +1736,39 @@ The good, who eat the leavings of a sacrifice, are released from all sins. But t
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।3.13।। यज्ञशेष- (योग-) का अनुभव करनेवाले श्रेष्ठ मनुष्य सम्पूर्ण
-पापोंसे मुक्त हो जाते हैं। परन्तु जो केवल अपने लिये ही पकाते अर्थात् सब
-कर्म करते हैं, वे पापीलोग तो पापका ही भक्षण करते हैं।
+॥3.13॥ यज्ञशेष- (योग-) का अनुभव करनेवाले श्रेष्ठ मनुष्य सम्पूर्ण पापोंसे मुक्त हो जाते हैं। परन्तु जो केवल अपने लिये ही पकाते अर्थात् सब कर्म करते हैं, वे पापीलोग तो पापका ही भक्षण करते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-3.13।।***व्याख्या--*'यज्ञशिष्टाशिनः सन्तः'--**कर्तव्यकर्मोंका
-निष्कामभावसे विधिपूर्वक पालन करनेपर (यज्ञशेषके रूपमें) योग अथवा समता ही
-शेष रहती है। कर्मयोगमें यह खास बात है कि संसारसे प्राप्त सामग्रीके
-द्वारा ही कर्म होता है। अतः संसारकी सेवामें लगा देनेपर ही वह कर्म
-**'यज्ञ'** सिद्ध होता है। यज्ञकी सिद्धिके बाद स्वतः अवशिष्ट रहनेवाला
-**'योग'** अपने लिये होता है। यह योग (समता) ही यज्ञशेष है, जिसको भगवान्ने
-चौथे अध्यायमें **'अमृत'** कहा है **'यज्ञशिष्टामृतभुजः'** (4। 31)।  
+3.13॥***व्याख्या--*'यज्ञशिष्टाशिनः सन्तः'--**कर्तव्यकर्मोंका निष्कामभावसे विधिपूर्वक पालन करनेपर (यज्ञशेषके रूपमें) योग अथवा समता ही शेष रहती है। कर्मयोगमें यह खास बात है कि संसारसे प्राप्त सामग्रीके द्वारा ही कर्म होता है। अतः संसारकी सेवामें लगा देनेपर ही वह कर्म **'यज्ञ'** सिद्ध होता है। यज्ञकी सिद्धिके बाद स्वतः अवशिष्ट रहनेवाला **'योग'** अपने लिये होता है। यह योग (समता) ही यज्ञशेष है, जिसको भगवान्ने चौथे अध्यायमें **'अमृत'** कहा है **'यज्ञशिष्टामृतभुजः'** (4। 31)।  
   
-**'मुच्यन्ते सर्वकिल्बिषैः'--**यहाँ**'किल्बिषैः'**पद बहुवचनान्त है,
-जिसका अर्थ है--सम्पूर्ण पापोंसे अर्थात् बन्धनोंसे। परन्तु भगवान्ने इस
-पदके साथ **'सर्व'** पद भी दिया है ,जिसका विशेष तात्पर्य यह हो जाता है कि
-यज्ञशेषका अनुभव करनेपर मनुष्यमें किसी भी प्रकारका बन्धन नहीं रहता। उसके
-सम्पूर्ण (सञ्चित, प्रारब्ध और क्रियमाण) कर्म विलीन हो जाते हैं
-**(टिप्पणी प₀ 135)** (गीता 4। 23)। सम्पूर्ण कर्मोंके विलीन हो जानेपर उसे
-सनातन ब्रह्मकी प्राप्ति हो जाती है (गीता 4। 31)।  
+**'मुच्यन्ते सर्वकिल्बिषैः'--**यहाँ**'किल्बिषैः'**पद बहुवचनान्त है, जिसका अर्थ है--सम्पूर्ण पापोंसे अर्थात् बन्धनोंसे। परन्तु भगवान्ने इस पदके साथ **'सर्व'** पद भी दिया है ,जिसका विशेष तात्पर्य यह हो जाता है कि यज्ञशेषका अनुभव करनेपर मनुष्यमें किसी भी प्रकारका बन्धन नहीं रहता। उसके सम्पूर्ण (सञ्चित, प्रारब्ध और क्रियमाण) कर्म विलीन हो जाते हैं **(टिप्पणी प॰ 135)** (गीता 4। 23)। सम्पूर्ण कर्मोंके विलीन हो जानेपर उसे सनातन ब्रह्मकी प्राप्ति हो जाती है (गीता 4। 31)।  
   
-इसी अध्यायके नवें श्लोकमें भगवान्ने यज्ञार्थ कर्मसे अन्यत्र कर्मको
-बन्धनकारक बताया और चौथे अध्यायके तेईसवें श्लोकमें यज्ञार्थ कर्म करनेवाले
-मनुष्यके सम्पूर्ण कर्म विलीन होनेकी बात कही। इन दोनों श्लोकों (3। 9 तथा
-4। 23) में जो बात आयी है, वही बात यहाँ **'सर्वकिल्बिषैः'** पदसे कही गयी
-है। तात्पर्य है कि यज्ञशेषका अनुभव करनेवाले मनुष्य सम्पूर्ण बन्धनरूप
-कर्मोंसे मुक्त हो जाते हैं। पाप-कर्म तो बन्धनकारक होते ही हैं, सकामभावसे
-किये गये पुण्यकर्म भी (फलजनक होनेसे) बन्धनकारक होते हैं। यज्ञशेष-(समता-)
-का अनुभव करनेपर पाप और पुण्य--दोनों ही नहीं रहते--**'बुद्धियुक्तो जहातीह
-उभे सुकृतदुष्कृते'** (गीता 2। 50)।  
+इसी अध्यायके नवें श्लोकमें भगवान्ने यज्ञार्थ कर्मसे अन्यत्र कर्मको बन्धनकारक बताया और चौथे अध्यायके तेईसवें श्लोकमें यज्ञार्थ कर्म करनेवाले मनुष्यके सम्पूर्ण कर्म विलीन होनेकी बात कही। इन दोनों श्लोकों (3। 9 तथा 4। 23) में जो बात आयी है, वही बात यहाँ **'सर्वकिल्बिषैः'** पदसे कही गयी है। तात्पर्य है कि यज्ञशेषका अनुभव करनेवाले मनुष्य सम्पूर्ण बन्धनरूप कर्मोंसे मुक्त हो जाते हैं। पाप-कर्म तो बन्धनकारक होते ही हैं, सकामभावसे किये गये पुण्यकर्म भी (फलजनक होनेसे) बन्धनकारक होते हैं। यज्ञशेष-(समता-) का अनुभव करनेपर पाप और पुण्य--दोनों ही नहीं रहते--**'बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते'** (गीता 2। 50)।  
   
-अब विचार करें कि बन्धनका वास्तविक कारण क्या है; ऐसा होना चाहिये और ऐसा
-नहीं होना चाहिये--इस कामनासे ही बन्धन होता है। यह कामना सम्पूर्ण पापोंकी
-जड़ है (गीता 3। 37)। अतः कामनाका त्याग करना अत्यन्त आवश्यक है। वास्तवमें
-कामनाकी कोई स्वतन्त्र सत्ता नहीं है। कामना अभावसे उत्पन्न होती है और
-'स्वयं' (सत्स्वरूप) में किसी प्रकारका अभाव है ही नहीं और हो सकता भी
-नहीं। इसलिये 'स्वयं' में कामना है ही नहीं। केवल भूलसे शरीरादि असत्
-पदार्थोंके साथ अपनी एकता मानकर मनुष्य असत् पदार्थोंके अभावसे अपनेमें
-अभाव मानने लगता है और उस अभावकी पूर्तिके लिये असत् पदार्थोंकी कामना करने
-लगता है। साधकको इस बातकी तरफ खयाल करना चाहिये कि आरम्भ और समाप्त
-होनेवाली क्रियाओंसे उत्पन्न और नष्ट होनेवाले पदार्थ ही तो मिलेंगे। ऐसे
-उत्पत्ति-विनाशशील पदार्थोंसे मनुष्यके अभावकी पूर्ति कभी हो ही नहीं सकती।
-जब इन पदार्थोंसे अभावकी पूर्ति होनेका प्रश्न ही नहीं है, तो फिर इन
-पदार्थोंकी कामना करना भी भूल ही है। ऐसा ठीक-ठीक विचार करनेसे कामनाकी
-निवृत्ति सहज हो सकती है। हाँ, अपने कहलानेवाले शरीरादि पदार्थोंको कभी भी
-अपना तथा अपने लिये न मानकर दूसरोंकी सेवामें लगानेसे इन पदार्थोंसे स्वतः
-सम्बन्ध-विच्छेद हो जाता है, जिससे तत्काल अपने सत्स्वरूपका बोध हो जाता
-है। फिर कोई अभाव शेष नहीं रहता। जिसके मनमें किसी प्रकारके अभावकी मान्यता
-(कामना) नहीं रहती, वह मनुष्य जीते-जी ही संसारसे मुक्त है।
+अब विचार करें कि बन्धनका वास्तविक कारण क्या है; ऐसा होना चाहिये और ऐसा नहीं होना चाहिये--इस कामनासे ही बन्धन होता है। यह कामना सम्पूर्ण पापोंकी जड़ है (गीता 3। 37)। अतः कामनाका त्याग करना अत्यन्त आवश्यक है। वास्तवमें कामनाकी कोई स्वतन्त्र सत्ता नहीं है। कामना अभावसे उत्पन्न होती है और 'स्वयं' (सत्स्वरूप) में किसी प्रकारका अभाव है ही नहीं और हो सकता भी नहीं। इसलिये 'स्वयं' में कामना है ही नहीं। केवल भूलसे शरीरादि असत् पदार्थोंके साथ अपनी एकता मानकर मनुष्य असत् पदार्थोंके अभावसे अपनेमें अभाव मानने लगता है और उस अभावकी पूर्तिके लिये असत् पदार्थोंकी कामना करने लगता है। साधकको इस बातकी तरफ खयाल करना चाहिये कि आरम्भ और समाप्त होनेवाली क्रियाओंसे उत्पन्न और नष्ट होनेवाले पदार्थ ही तो मिलेंगे। ऐसे उत्पत्ति-विनाशशील पदार्थोंसे मनुष्यके अभावकी पूर्ति कभी हो ही नहीं सकती। जब इन पदार्थोंसे अभावकी पूर्ति होनेका प्रश्न ही नहीं है, तो फिर इन पदार्थोंकी कामना करना भी भूल ही है। ऐसा ठीक-ठीक विचार करनेसे कामनाकी निवृत्ति सहज हो सकती है। हाँ, अपने कहलानेवाले शरीरादि पदार्थोंको कभी भी अपना तथा अपने लिये न मानकर दूसरोंकी सेवामें लगानेसे इन पदार्थोंसे स्वतः सम्बन्ध-विच्छेद हो जाता है, जिससे तत्काल अपने सत्स्वरूपका बोध हो जाता है। फिर कोई अभाव शेष नहीं रहता। जिसके मनमें किसी प्रकारके अभावकी मान्यता (कामना) नहीं रहती, वह मनुष्य जीते-जी ही संसारसे मुक्त है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।3.13।। उत्पादन किये बिना समाज के धन पर जीने वाले अपराधी व्यक्तियों स
-सर्वथा भिन्न लोगों के विषय में इस श्लोक में वर्णन है। श्रेष्ठ पुरुष यज्ञ
-भावना से कर्म करने के पश्चात् प्राप्त फल में अपने भाग को ही ग्रहण करते
-हैं और इस प्रकार सब पापों से मुक्त हो जाते हैं। पूर्व काल में किये गये
-पाप वर्तमान में पीड़ा के कारण हैं तो वर्तमान के पाप भविष्य में दुखों के
-कारण बनेंगे। अत समाज में दुखों को समाप्त करने का एक मात्र उपाय है समाज
-के जागरूक पुरुषों का यज्ञभावना से सामूहिक कर्म करके अवशिष्ट फल को ग्रहण
-कर सन्तुष्ट रहना। इसके विपरीत जो केवल अपने लिये ही पकाते हैं वे पाप को ही
-खाते हैं। इस श्लोक से प्रतीत होता है कि श्रीकृष्ण वैयक्तिक सम्पत्ति के
-सर्वथा विरुद्ध हैं परन्तु एक साम्यवादी व्यक्ति के अर्थ में नहीं। समाज के
-धन को अपना ही समझ कर उसके परिग्रह के सिद्धांत का भगवान् विरोध करते हैं।
-जो मनुष्य धन के लोभ से केवल अपने भोग के लिए समाज के दरिद्र और अभागे
-लोगों के कष्ट की ओर ध्यान दिये बिना धन संग्रह करता है उसे ही यहाँ पाप को
-खाने वाला कहा गया है। निम्नलिखित कारणों से भी मनुष्य को कर्म करने चाहिये
-क्योंकि कर्म से ही विश्वचक्र चलता है। कैसे इसका उत्तर है
+॥3.13॥ उत्पादन किये बिना समाज के धन पर जीने वाले अपराधी व्यक्तियों स सर्वथा भिन्न लोगों के विषय में इस श्लोक में वर्णन है। श्रेष्ठ पुरुष यज्ञ भावना से कर्म करने के पश्चात् प्राप्त फल में अपने भाग को ही ग्रहण करते हैं और इस प्रकार सब पापों से मुक्त हो जाते हैं। पूर्व काल में किये गये पाप वर्तमान में पीड़ा के कारण हैं तो वर्तमान के पाप भविष्य में दुखों के कारण बनेंगे। अत समाज में दुखों को समाप्त करने का एक मात्र उपाय है समाज के जागरूक पुरुषों का यज्ञभावना से सामूहिक कर्म करके अवशिष्ट फल को ग्रहण कर सन्तुष्ट रहना। इसके विपरीत जो केवल अपने लिये ही पकाते हैं वे पाप को ही खाते हैं। इस श्लोक से प्रतीत होता है कि श्रीकृष्ण वैयक्तिक सम्पत्ति के सर्वथा विरुद्ध हैं परन्तु एक साम्यवादी व्यक्ति के अर्थ में नहीं। समाज के धन को अपना ही समझ कर उसके परिग्रह के सिद्धांत का भगवान् विरोध करते हैं। जो मनुष्य धन के लोभ से केवल अपने भोग के लिए समाज के दरिद्र और अभागे लोगों के कष्ट की ओर ध्यान दिये बिना धन संग्रह करता है उसे ही यहाँ पाप को खाने वाला कहा गया है। निम्नलिखित कारणों से भी मनुष्य को कर्म करने चाहिये क्योंकि कर्म से ही विश्वचक्र चलता है। कैसे इसका उत्तर है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।3.13।। यज्ञ के अवशिष्ट अन्न को खाने वाले श्रेष्ठ पुरुष सब पापों से
-मुक्त हो जाते हैं किन्तु जो लोग केवल स्वयं के लिये ही पकाते हैं वे तो
-पापों को ही खाते हैं।।
+॥3.13॥ यज्ञ के अवशिष्ट अन्न को खाने वाले श्रेष्ठ पुरुष सब पापों से मुक्त हो जाते हैं किन्तु जो लोग केवल स्वयं के लिये ही पकाते हैं वे तो पापों को ही खाते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+यज्ञसे बचे हुए अन्नको खानेवाले श्रेष्ठ पुरुष सब पापोंसे मुक्त हो जाते हैं और जो पापीलोग अपना शरीरपोषण करनेके लिये ही अन्न पकाते हैं, वे तो पापको ही खाते हैं॥१३॥  
+सम्बन्ध—यहाँ यह जिज्ञासा होती है कि यज्ञ न करनेसे क्या हानि है; इसपर सृष्टिचक्रको सुरक्षित रखनेके लिये यज्ञकी आवश्यकताका प्रतिपादन करते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥3.13॥ जो यज्ञ से निकले फल का आनंद लेते हैं वह सब पापों से मुक्त हो जाते हैं लेकिन जो पापी खुद पचाने को लिये ही पकाते हैं वे पाप के भागीदार बनते हैं ॥
 </details>
 </details>
 

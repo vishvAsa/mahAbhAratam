@@ -16,7 +16,7 @@ title = "19 नान्यङ् गुणेभ्यः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/19_nAnya~N_guNebhyaH.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 नान्यं गुणेभ्यः कर्तारं यदा द्रष्टानुपश्यति।  
 गुणेभ्यश्च परं वेत्ति मद्भावं सोऽधिगच्छति॥14.19॥
@@ -33,6 +33,7 @@ title = "19 नान्यङ् गुणेभ्यः"
 ॥14.19॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥14.19॥ ननु
@@ -54,6 +55,7 @@ title = "19 नान्यङ् गुणेभ्यः"
 गुणा एव स्वानुगुण-प्रवृत्तिषु कर्तार इति पश्यति;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The seer has in the first place to totally subdue his Rajas and Tamas and stay in pure Sattva. This is accomplished through nourishment by Sattvika food and the performance of disinterested actions for the propitiation of the Lord. He then perceives 'no agent of action other than the Gunas' i.e., sees that the Gunas are themselves the agents according to their nature.
@@ -78,6 +80,7 @@ The seer has in the first place to totally subdue his Rajas and Tamas and stay i
 स **मद्-भावम् अधिगच्छति;** मम यो भावस् तम् अधिगच्छति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Further he perceives what is 'other than the Gunas,' i.e., perceives the Gunas which are agents and the self who is not an agent of action. Such a seer attains to 'My state,' i.e., gains likeness with Me in transcending the three Gunas etc.
@@ -100,6 +103,7 @@ Further he perceives what is 'other than the Gunas,' i.e., perceives the Gunas w
 तदा मद्-भावम् अधिगच्छतीति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The purport is this: The self, pure in nature by Itself, gains agency through varius actions by contact with the Gunas springing from past Karmas. When one perceives the self in this way, namely, that the self by Itself is no agent of actions and is of the nature of infinite knowledge, then It attains to My likeness.
@@ -142,6 +146,7 @@ The purport is this: The self, pure in nature by Itself, gains agency through va
 स भगवद्-भावः कीदृश इत्य् अत्राह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is stated that one attains to the likeness of the Lord after perceiving the self as a non-agent and as other than the Gunas. What is meant by the state of likeness to the Lord; Sri Krsna now describes it:
@@ -152,6 +157,12 @@ It is stated that one attains to the likeness of the Lord after perceiving the s
 <details><summary>Govindacharya</summary>
 
 'When the Seer cognizes no agent other than the qualities and knows what is beyond the qualities, then doth he reach to My state.'
+
+Thus by eating food of Satva-description, and performing works without regard to fruit but solely intended as worship to the Blessed Lord, the Rajas and Tamas qualities must be completely suppressed; and one should become thoroughly established in the pure Satva-quality.—When this Seer (conversant with the ways of the qualities) perceives that thus there is no actor or agent beyond the qualities themselves, in other words that the qualities themselves are the actors according to their respective natures; when the Seer also perceives that there is ātma, the actionless,-beyond the qualities, he reaches My state, or state like unto Mine.
+
+The purport is that ātma per se is perfectly pure, that agency in performing various acts comes to it derived or as a result of the union with the qualities as may be predetermined by the past Karmas; that ātma by itself is no actor, and is essentially of the nature of infinitely expanding intelligence. When ātma-nature is thus realized, then is reached a state equal to My State.
+
+It is stated that after cognizing the actionless nature of ātma, which is beyond or other than, the action-full qualities, the state of the Blessed Lord is gained. What is this state like is now described:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -541,6 +552,13 @@ Page 38 of 53
 
 does not denote Paramatman is clear.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That sentient being (Chethana) who is able to see that it is the GuNa-s that are the agents of all actions, and that the Self is different from the GuNa-s, will transcend the GuNa-s, and will certainly attain My state (will get Salvation and attain Sri-VaikunTam).
+
+(Such people will ever remain in Pure-Saththva state – SuDhdha-Saththva, which is way beyond the three GuNa-s, and will totally conquer the Rajasic and Thamasic states. To accomplish that state, they ONLY accept Saththvic Food, and, that too offered to Bhagavaan Sri-Krishna and His other forms like Sri-Raama, Sri-Nara-Simha etc.., and only as His blessing – Prasaadh. Just as a good person does prohibited actions due to association with bad people, the Soul which is Pure, engages in evil actions due to the association with PrakRuthi, consisting of the three GuNa-s. They realize that the Guna-s are the agents of all actions and that the Self is pure, of infinite Knowledge, and they attain Bhagavaan Sri-Krishna’s state i.e., the Liberated state. The Liberated-Self – Muktha-Aathma, has a lot of similarities with Bhagavaan Sri-Krishna, in some specific aspects like Jnaanam, Aanandham etc.., ).
+</details>
 </details>
 
 </div>
@@ -553,109 +571,78 @@ does not denote Paramatman is clear.
 ॥14.19॥ --,**न अन्यं** कार्य-करण-विषयाकार-परिणतेभ्यः **  
 गुणेभ्यः कर्तारम्** अन्यं **यदा द्रष्टा** विद्वान् सन् न **अनुपश्यति;** गुणा एव सर्वावस्थाः सर्व-कर्मणां कर्तारः  
 इत्य्-एवं पश्यति; **गुणेभ्यश् च परं** गुण-व्यापार-साक्षि-भूतं **वेत्ति;  
-मद्-भावं** मम भावं सः द्रष्टा **अधिगच्छति**॥  
-कथम् अधिगच्छति इति; उच्यते --,
-</details>
+मद्-भावं** मम भावं सः द्रष्टा **अधिगच्छति**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.19॥ --,**न अन्यं** कार्यकरणविषयाकारपरिणतेभ्यः **गुणेभ्यः कर्तारम्** अन्यं **यदा द्रष्टा** विद्वान् सन् न **अनुपश्यति;** गुणा एव सर्वावस्थाः सर्वकर्मणां कर्तारः इत्येवं पश्यति; **गुणेभ्यश्च परं** गुणव्यापारसाक्षिभूतं **वेत्ति; मद्भावं** मम भावं सः द्रष्टा **अधिगच्छति**॥ कथम् अधिगच्छति इति; उच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.19 Yada, when; drasta, the witness, after becoming illumined;
-anupasyati, sees; na anyam, none other; gunhyah, than the alities that
-have transformed into the shape of body, orgnas and objects; kartaram,as
-the agent-(i.e.) he sees thus that the alities themselves, in all their
-modes, are the agents of all activities; ca, and; vetti, knows; that
-which, standing as the witness of the activities of the alities, is
-param, superior; gunhyah, to the alities; sah, he, the witness;
-adhigacchati, attains; madbhavam, My nature. How does he attain; That is
-being stated:
+14.19 Yada, when; drasta, the witness, after becoming illumined; anupasyati, sees; na anyam, none other; gunhyah, than the alities that have transformed into the shape of body, orgnas and objects; kartaram,as the agent-(i.e.) he sees thus that the alities themselves, in all their modes, are the agents of all activities; ca, and; vetti, knows; that which, standing as the witness of the activities of the alities, is param, superior; gunhyah, to the alities; sah, he, the witness; adhigacchati, attains; madbhavam, My nature.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.19॥ प्रकृतिमें स्थित होनारूप मिथ्याज्ञानसे युक्त पुरुषका
-सुखदुःखमोहात्मक भोगरूप गुणोंमें मैं सुखी; दुखी अथवा मूढ हूँ इस प्रकारका
-जो सङ्ग है; वह सङ्ग ही इस पुरुषकी अच्छीबुरी योनियोंमें जन्मप्राप्तिरूप
-संसारका कारण है। यह बात जो पहले तेरहवें अध्यायमें संक्षेपसे कही थी;
-उसीको यहाँ सत्त्वं रजस्तम इति गुणाः प्रकृतिसंभवाः इस श्लोकसे लेकर (
-उपर्युक्त श्लोकतक ) गुणोंका स्वरूप; गुणोंका कार्य; अपने कार्यद्वारा
-गुणोंका बन्धकत्व तथा गुणोंके कार्यद्वारा बँधे हुए पुरुषकी जो गति होती
-है; इन सब मिथ्याज्ञानरूप अज्ञानमूलक बन्धनके कारणोंको; विस्तारपूर्वक
-बतलाकर; अब यथार्थ ज्ञानसे मोक्ष ( कैसे होता है सो ) बतलाना चाहिये;
-इसलिये भगवान् बोले --, जिस समय द्रष्टा पुरुष ज्ञानी होकर; कार्य; करण और
-विषयोंके आकारमें परिणत हुए गुणोंसे अतिरिक्त अन्य किसीको ( भी ) कर्ता
-नहीं देखता है; अर्थात् यही देखता है कि समस्त अवस्थाओंमें स्थित हुए गुण
-ही,समस्त कर्मोंके कर्ता हैं तथा गुणोंके व्यापारके साक्षीरूप आत्माको
-गुणोंसे पर जानता है; तब वह द्रष्टा मेरे भावको प्राप्त होता है।
+॥14.19॥ प्रकृतिमें स्थित होनारूप मिथ्याज्ञानसे युक्त पुरुषका सुखदुःखमोहात्मक भोगरूप गुणोंमें मैं सुखी; दुखी अथवा मूढ हूँ इस प्रकारका जो सङ्ग है; वह सङ्ग ही इस पुरुषकी अच्छीबुरी योनियोंमें जन्मप्राप्तिरूप संसारका कारण है। यह बात जो पहले तेरहवें अध्यायमें संक्षेपसे कही थी; उसीको यहाँ सत्त्वं रजस्तम इति गुणाः प्रकृतिसंभवाः इस श्लोकसे लेकर ( उपर्युक्त श्लोकतक ) गुणोंका स्वरूप; गुणोंका कार्य; अपने कार्यद्वारा गुणोंका बन्धकत्व तथा गुणोंके कार्यद्वारा बँधे हुए पुरुषकी जो गति होती है; इन सब मिथ्याज्ञानरूप अज्ञानमूलक बन्धनके कारणोंको; विस्तारपूर्वक बतलाकर; अब यथार्थ ज्ञानसे मोक्ष ( कैसे होता है सो ) बतलाना चाहिये; इसलिये भगवान् बोले --, जिस समय द्रष्टा पुरुष ज्ञानी होकर; कार्य; करण और विषयोंके आकारमें परिणत हुए गुणोंसे अतिरिक्त अन्य किसीको ( भी ) कर्ता नहीं देखता है; अर्थात् यही देखता है कि समस्त अवस्थाओंमें स्थित हुए गुण ही,समस्त कर्मोंके कर्ता हैं तथा गुणोंके व्यापारके साक्षीरूप आत्माको गुणोंसे पर जानता है; तब वह द्रष्टा मेरे भावको प्राप्त होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.19॥ कस्मिन् गुणे कथम् इत्यादि-प्रश्नान् प्रत्याख्याय गुणेभ्यो मोक्षणं
-कथम् इति प्रत्याख्यानार्थं वृत्तानुवाद-पूर्वकं मिथ्याज्ञान-निवर्तकं
-सम्यग्-ज्ञानं प्रस्तौति -- **पुरुषस्येत्यादिना।** पुरुषस्य या गतिः सा
-चेति शेषः।  
-मोक्षो गुणेभ्यो विश्लेष-पूर्वको ब्रह्म-भावः।
-सम्यग्-ज्ञानोक्तिपरं श्लोकं व्याख्यातुं प्रतीकम् आदत्ते -- **नान्यम् इति।**
-सत्त्वादि-कार्य-विषयस्य गुण-शब्दस्य विवक्षितम् अर्थम् आह -- **कार्येति।**
-विद्यानन्तर्यमनुशब्दार्थः।  
-अक्षरार्थम् उक्त्वा पूर्वार्धस्यार्थिकम् अर्थम् आह
--- **गुणा एवेति।** सर्वावस्थास् तत् तत्-कार्य-करणाकार-परिणता इति यावत्।
-सर्व-कर्मणां कायिक-वाचिक-मानसानां विहित-प्रतिषिद्धानामित्यर्थः।  
-परं
-व्यतिरिक्तम्।  
-व्यतिरेकम् एव स्फोरयति -- **गुणेति।**
-निर्गुण-ब्रह्मात्मानमित्य् अर्थः।  
-मद्-भावं ब्रह्मात्मताम् असौ प्राप्नोति।
-ब्रह्मभावोऽस्याभिव्यज्यत इत्य् अर्थः।
+॥14.19॥ कस्मिन् गुणे कथम् इत्यादि-प्रश्नान् प्रत्याख्याय गुणेभ्यो मोक्षणं कथम् इति प्रत्याख्यानार्थं वृत्तानुवाद-पूर्वकं मिथ्याज्ञान-निवर्तकं सम्यग्-ज्ञानं प्रस्तौति -- **पुरुषस्येत्यादिना।** पुरुषस्य या गतिः सा चेति शेषः। मोक्षो गुणेभ्यो विश्लेष-पूर्वको ब्रह्म-भावः। सम्यग्-ज्ञानोक्तिपरं श्लोकं व्याख्यातुं प्रतीकम् आदत्ते -- **नान्यम् इति।** सत्त्वादि-कार्य-विषयस्य गुण-शब्दस्य विवक्षितम् अर्थम् आह -- **कार्येति।** विद्यानन्तर्यमनुशब्दार्थः। अक्षरार्थम् उक्त्वा पूर्वार्धस्यार्थिकम् अर्थम् आह -- **गुणा एवेति।** सर्वावस्थास् तत् तत्-कार्य-करणाकार-परिणता इति यावत्। सर्व-कर्मणां कायिक-वाचिक-मानसानां विहित-प्रतिषिद्धानामित्यर्थः। परं व्यतिरिक्तम्। व्यतिरेकम् एव स्फोरयति -- **गुणेति।** निर्गुण-ब्रह्मात्मानमित्य् अर्थः। मद्-भावं ब्रह्मात्मताम् असौ प्राप्नोति। ब्रह्मभावोऽस्याभिव्यज्यत इत्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदु तिरुष्ट्टा ञाऩियाग इरुन्दुगॊण्डु इन्द कारिय, करण, विषयङ्गळिऩ् (सरीर, इन्दिरिय, इन्दिरियविषयङ् गळ्) आगारमाग परिणामम् अडैन्द कुणङ्गळैक् काट्टिलुम् वेऱाऩ कर्त्तावैप् पार्प्पदिल्लै। कुणङ्गळे ऎल्ला अवस् तैगळुक्कुम्, ऎल्ला कर्मङ्गळुक्कुम् कर्त्ता ऎऩ्ऱु अऱिगिऱाऩ्। ऎवऩ् इन्द कुणङ्गळैक् काट्टिलुम् कुणवियाबगङ्गळुक्कु साक्षियाय् इरुप्पदै अऱिगिऱाऩो अन्द त्रष्टा ऎऩदु पावत्तै अडैगिऱाऩ्।
+
+</details>
+
+</details>
+
+  
+कथम् अधिगच्छति इति; उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How does he attain; That is being stated:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु अडैगिऱाऩ् ऎऩ्बदैक् कूऱुगिऱार्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥14.19॥ कथं प्रकृतिः पुरुषं बध्नातीत्यस्योत्तरम् उक्तम्।  
-कथं वा ततो ऽस्य
-मुक्तिर् इत्यस्योत्तरम् आह -- **नान्यम् इति।** गुणेभ्यः
-कार्य-कारण-विषयाकार-परिणतेभ्यो ऽन्यं दृशिमात्रं आत्मानं द्रष्टा जीवः कर्तारं
-नानुपश्यति विवेकम् अनु न पश्यति।  
-किंतु गुणा एव कर्तार इत्य् एव पश्यति न त्वहं
-कर्तेति।  
-तथा गुणेभ्यः परं गुण-व्यापार-साक्षि-भूतं मां यदि वेत्ति तदा स
-वेदिता मद्भावं ब्रह्मभावं गच्छति।  
+कथं वा ततो ऽस्य मुक्तिर् इत्यस्योत्तरम् आह -- **नान्यम् इति।** गुणेभ्यः कार्य-कारण-विषयाकार-परिणतेभ्यो ऽन्यं दृशिमात्रं आत्मानं द्रष्टा जीवः कर्तारं नानुपश्यति विवेकम् अनु न पश्यति।  
+किंतु गुणा एव कर्तार इत्य् एव पश्यति न त्वहं कर्तेति।  
+तथा गुणेभ्यः परं गुण-व्यापार-साक्षि-भूतं मां यदि वेत्ति तदा स वेदिता मद्भावं ब्रह्मभावं गच्छति।  
 अन्यथा तु गुण-भावं गतो भवति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥14.19॥ प्रकृति-स्थस्वरुपेण मिथ्याज्ञानेन युक्तस्य पुरुषस्य भोग्येषु
-गुणेषु सुख-दुःख-मोहात्मकेषु सुखी दुःखी मूढो ऽहमस्मीत्य्-एवं-रुपः सङ्गः
-पुरुषस्य सद्-असद्यो निजन्मप्राप्ति-लक्षणस्य संसारस्य कारणम् इति पुरुषः
-प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान्गुणान्।  
-कारणं गुण-सङ्गे ऽस्य
-सदसद्-योनिजन्मसु इति पूर्वोध्याये संक्षेपेण यद् उक्तं
-तद् अस्मिन्नध्याये सत्त्वं रजस्तम् इति गुणाः
+॥14.19॥ प्रकृति-स्थस्वरुपेण मिथ्याज्ञानेन युक्तस्य पुरुषस्य भोग्येषु गुणेषु सुख-दुःख-मोहात्मकेषु सुखी दुःखी मूढो ऽहमस्मीत्य्-एवं-रुपः सङ्गः पुरुषस्य सद्-असद्यो निजन्मप्राप्ति-लक्षणस्य संसारस्य कारणम् इति पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान्गुणान्।  
+कारणं गुण-सङ्गे ऽस्य सदसद्-योनिजन्मसु इति पूर्वोध्याये संक्षेपेण यद् उक्तं तद् अस्मिन्नध्याये सत्त्वं रजस्तम् इति गुणाः
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥14.19॥ अस्मिन्नध्याये वक्तव्यत्वेन प्रस्तुतम् अर्थ-त्रयं।  
-तत्र
-क्षेत्र-क्षेत्रज्ञ-संयोगस्येश्वराधीनत्वं के वा गुणाः कथं वा ते
-बध्नन्तीत्यर्थ-द्वयम् उक्तम्।  
-अधुना तु गुणेभ्यः कथं मोक्षणं; मुक्तस्य च किं
-लक्षणम् इति वक्तव्यम् अवशिष्यते।  
-तत्र मिथ्या-ज्ञानात्मकत्वाद् गुणानां
-सम्यग्-ज्ञानात्तेभ्यो मोक्षणम् इत्याह -- गुणेभ्यः
-कार्य-करण-विषयाकार-परिणतेभ्यो ऽन्यं कर्तारं यदा द्रष्टा विचार-कुशलः
-सन्नानुपश्यति विचारम् अनु न पश्यति गुणा
-एवान्तःकरण-बहिष्-करण-शरीर-विषय-भावापन्नाः सर्व-कर्मणां कर्तार इति पश्यति।
-गुणेभ्यश् च तत् तद् अवस्था-विशेषेण परिणतेभ्यः परं गुण तत्-कार्यासंस्पृष्टं
-तद्भासकम् आदित्यम् इव जल तत्-कम्पाद्यसंस्पृष्टं निर्विकारं सर्व-साक्षिणं
-सर्वत्र समं क्षेत्रज्ञमेकं वेत्ति  
+तत्र क्षेत्र-क्षेत्रज्ञ-संयोगस्येश्वराधीनत्वं के वा गुणाः कथं वा ते बध्नन्तीत्यर्थ-द्वयम् उक्तम्।  
+अधुना तु गुणेभ्यः कथं मोक्षणं; मुक्तस्य च किं लक्षणम् इति वक्तव्यम् अवशिष्यते।  
+तत्र मिथ्या-ज्ञानात्मकत्वाद् गुणानां सम्यग्-ज्ञानात्तेभ्यो मोक्षणम् इत्याह -- गुणेभ्यः कार्य-करण-विषयाकार-परिणतेभ्यो ऽन्यं कर्तारं यदा द्रष्टा विचार-कुशलः सन्नानुपश्यति विचारम् अनु न पश्यति गुणा एवान्तःकरण-बहिष्-करण-शरीर-विषय-भावापन्नाः सर्व-कर्मणां कर्तार इति पश्यति। गुणेभ्यश् च तत् तद् अवस्था-विशेषेण परिणतेभ्यः परं गुण तत्-कार्यासंस्पृष्टं तद्भासकम् आदित्यम् इव जल तत्-कम्पाद्यसंस्पृष्टं निर्विकारं सर्व-साक्षिणं सर्वत्र समं क्षेत्रज्ञमेकं वेत्ति  
 मद्भावं मद्रूपतां स द्रष्टाधिगच्छति।
 </details>
 
@@ -687,6 +674,14 @@ being stated:
 <details><summary>Mahadeva Sastri</summary>
 
 When the seer beholds not an agent other than the guṇas and knows Him who is higher than the guṇas, he attains to My being.
+
+It has been briefly taught in the preceding discourse that the cause of saṃsāra—of the Purusha's birth in the wombs of high and low creatures—is the attachment which the Purusha, when under the influence of the illusory knowledge that leads him to identify himself with Prakṛiti, has for objects of experience, i.e., for the guṇas which assume the forms of pleasure, pain and delusion,—the attachment which makes him feel "I am happy, miserable, deluded." The same thing has been described at length here (xiv. 5, et. seq.): the nature of the guṇas, their functions, how they bind by their functions, the destination of the persons enslaved by the functions of the guṇas; all about the cause of bondage rooted in illusion. Now, with a view to teach that moksha accrues from right knowledge, the Lord says:
+
+When a man is enlightened and realises that there is no agent other than the guṇas which transform themselves into the bodies, senses and sense-objects, when he sees that it is the guṇas that in all their modifications constitute the agent in all actions; when he sees Him who is distinct from the guṇas, who is the Witness of the guṇas and of their functions, then he attains to My being: i. e., seeing that All is Vâsudeva, he becomes Vâsudeva.[^ms_14_19_1]
+
+[^ms_14_19_1]: Then his identity with Brahman becomes manifest.—A.
+
+Now the Lord proceeds to teach how he attains to it.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -727,6 +722,16 @@ When the seer beholds not an agent other than the guṇas and knows Him who is h
 कथं पुनर्-गुण-तत्कार्य-विजृम्भितद्वैत-भ्रान्तिमुन्मूल्य  
 तद् विपरीतम् अद्वैत–ब्रह्मात्मभावमुपैतीत्यत आह—
 </details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+पश्यतीति द्रष्टा विवेकी यदा विद्याविद्यावस्थायां गुणेभ्यः सत्त्वादिगुणेभ्यः सकाशात् अन्यं अपरं कर्त्तारं करोतीति कर्त्ता तं कर्त्तारं नानुपश्यति नावलोकयति । अपि तु गुणा एव कर्माणि कुर्वन्ति आत्मा न करोति इति विचारेण आलोचयति । चेत्यपरं गुणेभ्यः सत्त्वादिगुणेभ्यः परं आत्मानं विलक्षणं अकर्त्तारं वेत्ति जानाति । गुणसाक्षिणं जानातीति भावः । सः आत्मानात्मदर्शी मद्भावं मम भावः मद्धर्मः मद्भावः तं मद्भावं मद्रूपतां प्रत्यग्ब्रह्मैक्यलक्षणां अधिगच्छति प्राप्नोति । मामेव प्रविशतीति भावः ।  
+गुणातीतः स्वरूपं भजते
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+नान्यमिति । द्रष्टा विद्वान् । गुणेभ्यः परं गुणव्यापारसाक्षिभूतम् । मद्भावमीश्वरभावम् ।
 </details>
 </details>
 
@@ -737,24 +742,52 @@ When the seer beholds not an agent other than the guṇas and knows Him who is h
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥14.19 -- 14.20॥ परिणामिकर्त्तारं गुणेभ्योऽन्यं न पश्यति। अन्यथा यदा
-पश्यः पश्यते रुक्मवर्णं कर्तारमीशं पुरुषं ब्रह्मयोनिम् \[मुण्ड.3।1।3\]
-इति श्रुतिविरोधः। नाहं कर्त्ता न कर्त्ता त्वं कर्त्ता यस्तु सदा प्रभुः
-इति मोक्षधर्मे।
+॥14.19 -- 14.20॥ परिणामिकर्त्तारं गुणेभ्योऽन्यं न पश्यति। अन्यथा यदा पश्यः पश्यते रुक्मवर्णं कर्तारमीशं पुरुषं ब्रह्मयोनिम् \[मुण्ड.3।1।3\] इति श्रुतिविरोधः। नाहं कर्त्ता न कर्त्ता त्वं कर्त्ता यस्तु सदा प्रभुः इति मोक्षधर्मे।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥14.19 -- 14.20॥ नान्यं गुणेभ्यः कर्तारं इति स्वतन्त्रकर्तृत्वं
-गुणानामेव; नान्यस्येत्युच्यत इत्यपव्याख्याननिरासार्थमाह --
-**परिणामी**ति। कुत एतत् इत्यत आह -- **अन्यथे**ति गुणेभ्योऽन्यस्य
-कर्तृत्वाभावे। मोक्षधर्मे परमेश्वरस्य कर्तृत्वमुक्तं तद्विरोधश्चेति
-वाक्यशेषः।
+॥14.19 -- 14.20॥ नान्यं गुणेभ्यः कर्तारं इति स्वतन्त्रकर्तृत्वं गुणानामेव; नान्यस्येत्युच्यत इत्यपव्याख्याननिरासार्थमाह -- **परिणामी**ति। कुत एतत् इत्यत आह -- **अन्यथे**ति गुणेभ्योऽन्यस्य कर्तृत्वाभावे। मोक्षधर्मे परमेश्वरस्य कर्तृत्वमुक्तं तद्विरोधश्चेति वाक्यशेषः।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+त्रैगुण्ये विविच्योक्ते सति तर्हि गुणा एव सर्वोत्तमाः, न तु ततोऽन्यः सर्वोत्तम इति शंका स्यात् । सा निराक्रियते-नान्यमिति । अत्र गुणानानमेव कर्तृत्वं, नेश्वरस्यैत्यन्यथाप्रतीतिनिरसायाह ॥ एतभ्य इति ॥ अज्ञस्यापि पुरुषत्वात् को विशेषो ज्ञानिन इत्यत आह ॥ अन्थेति ॥ एवं योजनायां "मद्भावं सोऽधिगच्छति "इति व्यर्थं स्यात् । वाक्यस्य तद्विनैव समाप्तत्वादित्यतः तत्सार्थक्यं दर्शयति ॥ कथमिति ॥ भगवति भावप्राप्तियोग्यस्यैव पुरुषत्वं "पुरुषत्वे वा विस्तरादात्मा "इत्यादिश्रुतिसिद्धम् । प्रतीत एवार्थः किं न स्यादित्यतो "मम योनिः "इत्यादि स्मृत्यैव व्याचष्टे ॥ महालक्ष्मीरिति ॥ परा षड्भ्योऽधिका । द्गुणत्वात् सत्, त्विष दीप्ताविति धातोः प्रभारूपत्वात् त्वमिति सत्त्वमित्यर्थः । सृष्ट्या हि रञ्जनं भवति । किमियं प्रसिद्धा पृथिवीदेवताऽसावित्यत आह ॥ यदिति ॥ तमु ग्लपन इति धतुः । ग्लपनं संसारेण ग्लानिदानम् । अमुक्तिगा इत्यनेन "देहे देहिनं "इत्यस्यार्थ उक्तो भवति । केषां को बन्धिकेत्यत आह ॥ सर्वानिति ॥ अनेन तत्र सत्त्वमित्यादिना तारतम्येनोक्तबन्धत्रैविध्यस्य विषयः प्रदर्शितो भवति । एवमेतासां सर्वबन्धकत्वेनातिसामर्थ्यात् सर्वोत्तमत्वमिति न मन्तव्यमित्याह ॥ एताभ्य इति ॥ विष्णुं सर्वोत्तमत्वेन जानन्नेव यतो विमुच्यतेऽतः स एव पुरुषः । अतो नैताभ्यो विद्यते परः इति जानन् नृपशुरित्यर्थः ॥
+
+"रजसस्तु फलं दुःखम् "इत्यत्र दुःखशब्दः केवलदुःखार्थ इत्यन्यथाप्रतीतिनिरासायाह ॥ रजस इति ॥ दुःखशब्दः कथं दुःखमिश्रसुखवाचीत्यत आह ॥ दुःखमिति ॥ अत्र केवलदुःखवाची किं न स्यादित्यतो रजसो मिश्रफलत्वे स्मृतिमाह ॥ कर्मण
 </details>
 
 <details><summary>Subba Rau</summary>
 
 When the seer (Jiva) clearly perceives that nothing else than the Trigunas is the modifying cause and also that (i.e., Myself) which is the cause higher than the Trigunas, he attains to the state of being in Me.
+
+V. The cause higher: the independent and efficient cause. The state of being in Me: the blissful state of resting in Me.
+
+Another interpretation. Now the first word in the verse is Nâ = man. To translate again: When Jiva the seer perceives the Maker to be different from the Gunas, then he is man; (otherwise he is a beast). (This is not enough, but he should know more). He who knows the Maker to be for higher than the qualities,—he attains to the state of being in Me: (19.)
+
+A. Thus the mundane bondage, a mingling of pleasure and pain, is the effect of the Trigunas. Only when they are rooted out, the bondage also will go—which the following verse declares.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+नान्यं गुणेभ्यः कर्तारं यदा द्रष्टाऽनुपश्यति । गुणेभ्यश्च परं वेत्ति मद्भावं सोऽधिगच्छति इत्यत्र गुणेभ्यः अन्यं उक्तविधया सत्त्वादिगुणेभ्यो भिन्नं नारायणं कर्तारं स्वस्य सुखदुःखकर्तारं द्रष्टा जीवः यदा नानुपश्यति, जीवस्वभावभूतसत्त्वादिगुणा एव जीवान् सुखयन्ति दुःखयन्ति च, तस्मा- ज्जीवस्यैवायमपराधो न हरेरिति यः पश्यतीत्यर्थः । तं नारायणं गुणेभ्यः परं उत्तमं, सत्त्वादिगुणविधुरमित्यर्थः । मद्भावं मयि भक्तिम् ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘अन्यथा’ इत्यस्यार्थमाह– गुणेभ्योऽन्यस्य कर्तृत्वाभाव इति ॥ भाष्यपदमनूद्यानन्तरं शेषमाह– मोक्षधर्म इति ॥ ‘विरोधः’ इति भाष्यपदं ‘मोक्षधर्मे’ इत्यनेनान्वितम् इत्यनुवर्तितम् ॥ १९ ॥
+
+**गीताक्षरार्थस्तु** ‘नान्यं गुणेभ्यः’ इत्यादि **गीताक्षरार्थस्तु**– एवं ‘कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः’ इत्यत्र सङ्क्षेपेणोक्तानां त्रयाणां गुणानां बन्धकत्वं तत्तज्जन्यफलदातृत्वेन विविच्योक्तम् । तत्र शङ्का एवं त्रैगुण्ये विविच्योक्ते तर्हि ‘गुणा एव स्वतन्त्राः, न ततोऽन्यः स्वतन्त्रः कश्चित्’ इति । सा निरस्यते– नान्यमिति ॥ द्रष्टा जीवः यदा गुणेभ्यः सत्त्वादिभ्यो ऽन्यं कर्तारं परिणामिकर्तारं नानुपश्यति; गुणेभ्यश्च परम् उत्तमं स्वतन्त्रं कर्तारं परमात्मानं वेत्ति च, स ज्ञानी मद्भावं मयि सत्तां निर्दुःखानन्दात्मिकां स्थितिम् अधिगच्छति प्राप्नोति ॥ १९ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+‘नान्यं गुणेभ्यः’ इत्यत्रानीश्वरकर्तृवादो निराक्रियते श्रुत्यादि विरोधादित्याह– परिणामीति ॥ १९ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यदा द्रष्टा विवेकी गुणेभ्यः कार्यकारणविषयाकारपरिणतेभ्यः अन्यं कर्तारं कृत्यादिमन्तं न वेत्ति। गुणेभ्यः परं गुणतत्कार्यास्पृष्टं गुणनियन्तारं सदनन्तगुणालयं सर्वेश्वरम्, चशब्दात् कदाचिद्गुणस्पृष्टं स्वभावतो गुणादिविविक्तं चिदानन्दस्वरूपं जीवम्। स मद्भावम् आविर्भूतज्ञानानन्दत्वनिर्मुक्तत्वादिरूपां साधर्म्याख्यां मुक्तिम् अधिगच्छति। ननु 'कर्ता शास्त्रार्थवत्त्वात्' इत्यादिशास्त्रोक्तं जीवस्यापि कर्तृत्वमस्तीति कथमुच्यते नान्यं गुणेभ्यः कर्तारम् इति? इति चेत्। जीवस्य प्रवाहानादिः कर्मादृष्टादौ मदीयमित्यभिनिवेशः। स्वस्वामित्वसम्बन्धेन कर्मादृष्टादिकं जीवे सम्बद्धम्। तादृशस्वजनकादृष्टवत्त्वेन सम्बन्धेन बुद्धावुत्पन्नमपि कृतिसुखदुःखादिकं वास्तवं जीवे वर्तते। कर्मादौ ममेत्यभिमाननिवृत्तौ चान्तःकरण उत्पन्नमपि सम्बन्धाभावाज्जीवे न वर्तते। अतोऽभिनिवेशराहित्येन जीवस्य स्वतोऽकर्तृत्वमित्यभिप्रायेणोक्तम् गुणेभ्योऽन्यम् इत्यादिकम्। अभिमानस्य वास्तवकर्तृत्ववाभिप्रायेण 'कर्ता शास्त्रार्थवत्त्वात्' इत्यादिकमिति भावः।
 </details>
 </details>
 
@@ -787,28 +820,12 @@ When the seer (Jiva) clearly perceives that nothing else than the Trigunas is th
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥14.19 -- 14.20॥ एवं गुणसर्गभेदोक्तौ पुरुषस्य सर्वस्य
-बन्धलीलामुपपाद्येदानीं तद्विवेकतो गुणात्ययद्वारा मोक्षलीलामाहू
-द्वाभ्याम् -- नान्यमिति। यदा गुणेभ्योऽन्यं कर्त्तारं नानुपश्यति गुणा एव
-स्वानुगुणप्रवृत्तिषु कर्त्तार,इति पश्यति गुणेभ्यश्च परमात्मानं वेत्ति
-तदा द्रष्टा मद्भावं ब्रह्माक्षरभावं प्राप्नोति ब्रह्मवित् (ब्रह्म वेद)
-ब्रह्मैव भवति \[मुं.उ.3।2।9\] इति श्रुतेः। निर्गुणं हि ब्रह्म स्वयमव्ययं
-तदा गुणांस्त्रीनेतानतीत्यामृतमश्नुते प्राप्नुते ब्रह्मसुखं वा भुङ्क्ते।
+॥14.19 -- 14.20॥ एवं गुणसर्गभेदोक्तौ पुरुषस्य सर्वस्य बन्धलीलामुपपाद्येदानीं तद्विवेकतो गुणात्ययद्वारा मोक्षलीलामाहू द्वाभ्याम् -- नान्यमिति। यदा गुणेभ्योऽन्यं कर्त्तारं नानुपश्यति गुणा एव स्वानुगुणप्रवृत्तिषु कर्त्तार,इति पश्यति गुणेभ्यश्च परमात्मानं वेत्ति तदा द्रष्टा मद्भावं ब्रह्माक्षरभावं प्राप्नोति ब्रह्मवित् (ब्रह्म वेद) ब्रह्मैव भवति \[मुं.उ.3।2।9\] इति श्रुतेः। निर्गुणं हि ब्रह्म स्वयमव्ययं तदा गुणांस्त्रीनेतानतीत्यामृतमश्नुते प्राप्नुते ब्रह्मसुखं वा भुङ्क्ते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥14.19॥ एवं स्वेच्छया स्वक्रीडार्थोत्पादितगुणादिरूपमुक्त्वा
-कृतोच्चमध्यनीचादिधर्मेषूच्चत्वादिबुद्धिरहितो
-मत्क्रीडाज्ञानवांस्तत्सङ्गरहितो यः स
-मद्भक्तिमाप्नोतीत्येतदर्थमेतन्निरूपितमित्याह -- नान्यमिति। यदा
-मत्कृपाविशिष्टकाले द्रष्टा विवेकवान् गुणेभ्यः स्वक्रीडार्थप्रकटरूपेभ्यः
-कृत्वा कर्तारं सर्वमूलभूतमनुपश्यति; नान्यम् च पुनः गुणेभ्यो
-विचित्ररूपेभ्यः परं पुरुषोत्तमं वेत्ति स मद्भावं मद्भक्तिमधिगच्छति;
-प्राप्नोतीत्यर्थः। अत्रायं भावः -- गुणकृतनानावैचित्र्यदर्शनेन
-पुरुषोत्तममाहात्म्यज्ञानेन सर्वत्र तद्वैचित्र्यं पश्यन्तं तत्कर्तारं
-तद्रूपेणाऽऽविर्भूतम् अनु तद्वदेव यथा भगवान् स्वात्मकमेव पश्यति तथा
-पश्यति; नान्यं कञ्चन पश्यति स मद्भावं प्राप्नोति।
+॥14.19॥ एवं स्वेच्छया स्वक्रीडार्थोत्पादितगुणादिरूपमुक्त्वा कृतोच्चमध्यनीचादिधर्मेषूच्चत्वादिबुद्धिरहितो मत्क्रीडाज्ञानवांस्तत्सङ्गरहितो यः स मद्भक्तिमाप्नोतीत्येतदर्थमेतन्निरूपितमित्याह -- नान्यमिति। यदा मत्कृपाविशिष्टकाले द्रष्टा विवेकवान् गुणेभ्यः स्वक्रीडार्थप्रकटरूपेभ्यः कृत्वा कर्तारं सर्वमूलभूतमनुपश्यति; नान्यम् च पुनः गुणेभ्यो विचित्ररूपेभ्यः परं पुरुषोत्तमं वेत्ति स मद्भावं मद्भक्तिमधिगच्छति; प्राप्नोतीत्यर्थः। अत्रायं भावः -- गुणकृतनानावैचित्र्यदर्शनेन पुरुषोत्तममाहात्म्यज्ञानेन सर्वत्र तद्वैचित्र्यं पश्यन्तं तत्कर्तारं तद्रूपेणाऽऽविर्भूतम् अनु तद्वदेव यथा भगवान् स्वात्मकमेव पश्यति तथा पश्यति; नान्यं कञ्चन पश्यति स मद्भावं प्राप्नोति।
 </details>
 </details>
 
@@ -818,11 +835,46 @@ When the seer (Jiva) clearly perceives that nothing else than the Trigunas is th
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥14.19॥ तदेवं प्रकृतिगुणसङ्गकृतं संसारं प्रपञ्चमुक्त्वा इदानीं
-तद्विवेकतो मोक्षं दर्शयति **-- नान्यमिति**। यदा तु द्रष्टा विवेकी
-भूत्वां बुद्ध्याद्याकारपरिणतेभ्यो गुणेभ्योऽन्यं कर्तारं नानुपश्यति;
-अपितु गुणा एव कर्माणि कुर्वन्तीति पश्यति; गुणेभ्यश्च परं व्यतिरिक्तं
-तत्साक्षिणमात्मानं वेत्ति स तु मद्भावं ब्रह्मत्वमधिगच्छति प्राप्नोति।
+॥14.19॥ तदेवं प्रकृतिगुणसङ्गकृतं संसारं प्रपञ्चमुक्त्वा इदानीं तद्विवेकतो मोक्षं दर्शयति **-- नान्यमिति**। यदा तु द्रष्टा विवेकी भूत्वां बुद्ध्याद्याकारपरिणतेभ्यो गुणेभ्योऽन्यं कर्तारं नानुपश्यति; अपितु गुणा एव कर्माणि कुर्वन्तीति पश्यति; गुणेभ्यश्च परं व्यतिरिक्तं तत्साक्षिणमात्मानं वेत्ति स तु मद्भावं ब्रह्मत्वमधिगच्छति प्राप्नोति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/14_guNa-traya-vibhAga-y/19_nAnya~N_guNebhyaH.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+गुण-कृतं संसारं दर्शयित्वा गुणातीतं मोक्षं दर्शयति नान्यम् इति द्वाभ्याम् । गुणेभ्यः कर्तृ-करण्-विषयाकारेण परिणतेभ्यो ऽन्यं कर्तारं द्रष्टा जीवो यदा नानुपश्यति, किन्तु गुणा एव सदैव कर्तार इत्य् एवम् अनुपश्यति अनुभवतीत्य् अर्थः । गुणेभ्यः परं व्यतिरिकम् एवात्मानं वेत्ति तदा स द्रष्टा मद्-भावं मयि सायुज्यम् अधिगच्छति प्राप्नोति । तत्र तादृश-ज्ञानानन्तरम् अपि मयि परां भक्तिं कृत्वैव इत्य् उपान्त-श्लोकार्थ-दृष्ट्या ज्ञेयम् ॥१९॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं गुण-विवेकात् संसारम् उक्त्वा तद्-विवेकान् मोक्षम् आह नान्यम् इति द्वाभ्याम् । द्रष्टा तत्त्व-याथात्म्य-दर्शी जीवो यदा देहेन्द्रियात्मना परिणतेभ्यो गुणेभ्यो ऽन्यं कर्तारं नानुपश्यति गुणान् कर्तीन् पश्यत्य् आत्मानं गुणेभ्यः परम-कर्तारं वेत्ति । तदा स मद्-भावम् अधिगच्छति । अयम् आशयः -- न खलु विज्ञानानन्दो विशुद्धो जीवो युद्ध-यज्ञादि-दुःखमय-कर्मणां कर्ता, किन्तु गुणमय-देहेन्द्रियवान् एव संस्तथेति गुण-हेतुकत्वाद् गुण-निष्ठं तत्-कर्म-कर्तृत्वं न तु विशुद्धात्म-निष्ठम् इति यदानुपश्यति, तदा मद्-भावम् असंसारित्वं मत्-पर-भक्तिं वा । लभत इति पुराप्य् एतद् अभाषि । इह गुण-हेतुकं कर्तृत्वं शुद्धस्य निषिद्धम्, न तु शुद्ध-निष्ठम् इति । तस्य द्रष्टा इत्य् आदिनोक्तम् ॥१९॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/14_guNa-traya-vibhAga-y/19_nAnya~N_guNebhyaH.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवमेतावता कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मस्विति पूर्वाध्यायोदितस्य क्षेत्रज्ञबन्धहेतोर्गुणत्रयस्य लक्षणस्वभावबन्धनप्रकारा उक्ताः । इदानीमुक्तज्ञानस्य इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागता इत्युक्तस्वसाधर्म्यलक्षणपरमफलस्य प्राप्तिप्रकारमाह-नान्यमिति । अयं भावः, प्रथमं सात्त्विकाहारादिसेवया ज्ञानावरणहेतुरजस्तमोवृत्त्यभिभवेनोद्रिक्तसत्त्वनिष्ठो द्रष्टा यदा गुणेभ्योऽन्यं कर्तारं नानुपश्यति । किंतु गुणा एवानादिकर्मानुबन्धिनं जीवं स्वस्वकार्येषु प्रवर्त्तका इति वेत्ति, गुणेभ्यश्च परं विलक्षणमात्मानं च वेत्ति । बद्धावस्थायां गुणाधीनकर्तृत्वात् । गुणाश्च नात्मस्वरूपानुबन्धिनः, किंतु यावत्कर्मभाविनः सत्त्ववृद्ध्याऽमलान्तःकरणे सति आत्मयाथात्म्यज्ञानोपलब्ध्योपशमादिना सत्त्वस्यापि निवृत्त्या गुणकर्मनाशात् केवलात्माऽवतिष्ठते, अतो गुणेभ्यश्च परं वेत्तीत्युक्तम् । तदा स द्रष्टा मद्भावमधिगच्छति, मम यो भावो जन्मजरामरणादिविकारराहित्येन नित्यानन्दानुभवरूपस्तं प्राप्नोति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+द्रष्टा जीवः यदा यस्मिन् काले गुणेभ्यस्त्रिगुणेभ्योऽन्यं कर्तारं नानुपश्यति । गुणा एव सर्वत्र सर्वकर्मणां कर्तार इति पश्यतीत्यर्थः । एवमात्मानं गुणेभ्यस्त्रिगुणेभ्यः परं भिन्नमुत्तमं च वेत्ति सः मद्भावं परशिवब्रह्मभावरूपमुक्तिमेव अधिगच्छति प्राप्नोति । आत्मनः परमात्मनस्तदशंस्य स्वस्य च अकर्तृत्वं यो जानाति सः मुक्तो भवति ।  
+आत्मन आसुप्तेरामृतेः कालं प्रकृतेर्गुणाः सर्वत्र व्यापृताः सर्वान् व्यवहारान् निर्वहन्ति । परमात्मन एव सान्निध्येन
+
+अयमिन्द्रियव्यवहारः प्राकृतिकतया निरुह्यते । परमात्मस्समीपे तदीयो बन्धुस्तदंशो जीवोऽपि वर्तत एव । तयोः सान्निध्यमेव कार्यनिर्वाहोपयोगि भवेदिति यो जानाति तस्मिन् कर्तृत्वाद्यहङ्कारो न प्रवर्तेत । कर्तृत्वबुद्धिं विना यः इन्द्रियव्यवहारयोः साक्षी भवेत् तस्य जन्मान्तरावाप्तेः बीजमेव विहन्येत । सः जीवितसमये दग्धपटवत् अनासक्त्यैव वर्तमानः सर्वमपि व्यवहारं लोककल्याणदृष्टया निर्वहति । स एव अमृतः आनन्दमय इति च व्यवह्रियते ॥ १९ ॥
+</details>
 
 </details>
 
@@ -838,8 +890,7 @@ When the seer (Jiva) clearly perceives that nothing else than the Trigunas is th
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.19 When the witness sees none other than the alities as the agent,
-and knows that which is superior \[i.e. different from.\] to the alities, he attains My nature.
+14.19 When the witness sees none other than the alities as the agent, and knows that which is superior \[i.e. different from.\] to the alities, he attains My nature.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -859,22 +910,81 @@ and knows that which is superior \[i.e. different from.\] to the alities, he att
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.19 न not; अन्यम् other; गुणेभ्यः than the Gunas; कर्तारम् agent; यदा
-when; द्रष्टा the seer; अनुपश्यति beholds; गुणेभ्यः than the alities; च
-and; परम् higher; वेत्ति knows; मद्भावम् My Being; सः he;
-अधिगच्छति,attains to.Commentary The Supreme Self is in no way contaminated by the alities. The liberated sage exclaims I am the witness of the alities. I am neither the enjoyer nor the doer. The alities form the motive power of all actions. I am beyond the Gunas. The Gunas alone are responsible for all actions. I am entirely distinct from the alities. I am pure consciousness. I cannot be touched by the alities. I am like the ether.When a man gets illumination or attains knowledge of the Self; when he realises that there is no agent except the Gunas which are themselves modified as the bodies; the senses and their objects; when he knows that it is the Gunas only that become the agent in all transformations; in all states and in all actions; and when he realises the Supreme Self Who is distinct from the Gunas; Who is the silent witness of the Gunas and their functions; he attains to My state
-(liberation); i.e.; becomes identical with Me. He becomes a Gunatita;
-i.e.; one who has transcended the three Gunas.
+14.19 न not; अन्यम् other; गुणेभ्यः than the Gunas; कर्तारम् agent; यदा when; द्रष्टा the seer; अनुपश्यति beholds; गुणेभ्यः than the alities; च and; परम् higher; वेत्ति knows; मद्भावम् My Being; सः he; अधिगच्छति,attains to.Commentary The Supreme Self is in no way contaminated by the alities. The liberated sage exclaims I am the witness of the alities. I am neither the enjoyer nor the doer. The alities form the motive power of all actions. I am beyond the Gunas. The Gunas alone are responsible for all actions. I am entirely distinct from the alities. I am pure consciousness. I cannot be touched by the alities. I am like the ether.When a man gets illumination or attains knowledge of the Self; when he realises that there is no agent except the Gunas which are themselves modified as the bodies; the senses and their objects; when he knows that it is the Gunas only that become the agent in all transformations; in all states and in all actions; and when he realises the Supreme Self Who is distinct from the Gunas; Who is the silent witness of the Gunas and their functions; he attains to My state (liberation); i.e.; becomes identical with Me. He becomes a Gunatita; i.e.; one who has transcended the three Gunas.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 When the seer beholds no (active) agent other then Gunas, and knows that which is beyond the Gunas, he attains My being.
+
+Having thus described the mundane world with its manifoldness, which results from the conjunction with the Gunas of Prakriti, the Lord now points out how Liberation comes through discriminating it: When the seer etc. When the seer, becoming discriminative, beholds no agent other than the Gunas, which have transformed themselves into the intellect etc., rather realizes that the Gunas alone are performing actions, and know that Self which is beyond the Gunas, different from them and their witness, he indeed attains My being, i.e., Brahmanness.
 </details>
 
 <details><summary>Telang</summary>
 
 When a right-seeing person sees none but the qualities (to be) the doers (of all action), and knows what is above the qualities, he enters into my essence.
+</details>
+
+<details><summary>Ganguli</summary>
+
+When an observer recognises none else to be an agent save the qualities, and knows that which is beyond (the qualities), he attaineth to my nature.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+When the seer beholds no agent other than the Gunas and knows That which is higher than the Gunas, he attains to My being.
+
+> *Note:* The Gunas—which transform themselves into the bodies, senses and sense-objects, and which in all their modifications constitute the agent in all actions.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(14.19–25)*
+
+When, watching life, the living man perceives  
+The only actors are the Qualities,  
+And knows what rules beyond the Qualities,  
+Then is he come nigh unto Me!  
+The Soul,  
+Thus passing forth from the Three Qualities-  
+Whereby arise all bodies- overcomes  
+Birth, Death, Sorrow, and Age; and drinketh deep  
+The undying wine of Amrit.  
+Arjuna. Oh, my Lord!  
+Which be the signs to know him that hath gone  
+Past the Three Modes? How liveth he? What way  
+Leadeth him safe beyond the threefold Modes?  
+Krishna. He who with equanimity surveys  
+Lustre of goodness, strife of passion, sloth  
+Of ignorance, not angry if they are,  
+Not wishful when they are not: he who sits  
+A sojourner and stranger in their midst  
+Unruffled, standing off, saying- serene-  
+When troubles break, "These be the Qualities!  
+He unto whom- self-centred- grief and joy  
+Sound as one word; to whose deep-seeing eyes  
+The clod, the marble, and the gold are one;  
+Whose equal heart holds the same gentleness  
+For lovely and unlovely things, firm-set,  
+Well-pleased in praise and dispraise; satisfied  
+With honour or dishonour; unto friends  
+And unto foes alike in tolerance;  
+Detached from undertakings,- he is named  
+Surmounter of the Qualities!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+!**
+
+When the Seer perceiveth no agent other than the qualities[^277], and knoweth THAT which is higher than the qualities,[^277] he entereth into My Nature;(19)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+When the Seer perceiveth no agent other than the qualities, and knoweth THAT which is higher than the qualities, he entereth into My nature.
+
+**न** not ; **अन्यं** other; **गुणेभ्यः** than the qualities; **कर्तारं** the doer; **या** when; **द्रष्टा** the Sear; **अनुपश्यति** sees; **गुणेभ्यः** than the qualities; **च** and; **परं** the highest; **वोत्त** knows; **मद्भावं = मम भावं** my, to being: **सः** he; **अधिगच्छति** goes.
 </details>
 </details>
 
@@ -885,93 +995,38 @@ When a right-seeing person sees none but the qualities (to be) the doers (of all
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।14.19।। जब विवेकी (विचारकुशल) मनुष्य तीनों गुणोंके सिवाय अन्य किसीको
-कर्ता नहीं देखता और अपनेको गुणोंसे पर अनुभव करता है, तब वह मेरे स्वरूपको
-प्राप्त हो जाता है।
+॥14.19॥ जब विवेकी (विचारकुशल) मनुष्य तीनों गुणोंके सिवाय अन्य किसीको कर्ता नहीं देखता और अपनेको गुणोंसे पर अनुभव करता है, तब वह मेरे स्वरूपको प्राप्त हो जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।14.19।।***व्याख्या --***  **नान्यं गुणेभ्यः ৷৷. मद्भावं सोऽधिगच्छति
---** गुणोंके सिवाय अन्य कोई कर्ता है ही नहीं अर्थात् सम्पूर्ण क्रियाएँ
-गुणोंसे ही हो रही हैं; सम्पूर्ण परिवर्तन गुणोंमें ही हो रहा है। तात्पर्य
-है कि सम्पूर्ण क्रियाओं और परिवर्तनोंमें गुण ही कारण हैं; और कोई कारण
-नहीं है। वे गुण जिससे प्रकाशित होते हैं; वह तत्त्व गुणोंसे पर है।
-गुणोंसे पर होनेसे वह कभी गुणोंसे लिप्त नहीं होता अर्थात् गुणों और
-क्रियाओँका उसपर कोई असर नहीं पड़ता। ऐसे उस तत्त्वको जो विचारकुशल साधक
-जान लेता है अर्थात् विवेकके द्वारा अपनेआपको गुणोंसे पर; असम्बद्ध;
-निर्लिप्त अनुभव कर लेता है कि गुणोंके साथ अपना सम्बन्ध न कभी,हुआ है; न
-है; न होगा और न हो ही सकता है। कारण कि गुण परिवर्तनशील हैं और स्वयंमें
-कभी परिवर्तन होता ही नहीं। वह फिर मेरे भावको; मेरे स्वरूपको प्राप्त हो
-जाता है। तात्पर्य है कि वह जो भूलसे गुणोंके साथ अपना सम्बन्ध मानता था;
-वह मान्यता मिट जाती है और मेरे साथ उसका जो स्वतःसिद्ध सम्बन्ध है; वह
-ज्योंकात्यों रह जाता है।
+॥14.19॥***व्याख्या --***  **नान्यं गुणेभ्यः … मद्भावं सोऽधिगच्छति --** गुणोंके सिवाय अन्य कोई कर्ता है ही नहीं अर्थात् सम्पूर्ण क्रियाएँ गुणोंसे ही हो रही हैं; सम्पूर्ण परिवर्तन गुणोंमें ही हो रहा है। तात्पर्य है कि सम्पूर्ण क्रियाओं और परिवर्तनोंमें गुण ही कारण हैं; और कोई कारण नहीं है। वे गुण जिससे प्रकाशित होते हैं; वह तत्त्व गुणोंसे पर है। गुणोंसे पर होनेसे वह कभी गुणोंसे लिप्त नहीं होता अर्थात् गुणों और क्रियाओँका उसपर कोई असर नहीं पड़ता। ऐसे उस तत्त्वको जो विचारकुशल साधक जान लेता है अर्थात् विवेकके द्वारा अपनेआपको गुणोंसे पर; असम्बद्ध; निर्लिप्त अनुभव कर लेता है कि गुणोंके साथ अपना सम्बन्ध न कभी,हुआ है; न है; न होगा और न हो ही सकता है। कारण कि गुण परिवर्तनशील हैं और स्वयंमें कभी परिवर्तन होता ही नहीं। वह फिर मेरे भावको; मेरे स्वरूपको प्राप्त हो जाता है। तात्पर्य है कि वह जो भूलसे गुणोंके साथ अपना सम्बन्ध मानता था; वह मान्यता मिट जाती है और मेरे साथ उसका जो स्वतःसिद्ध सम्बन्ध है; वह ज्योंकात्यों रह जाता है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।14.19।। अब तक किये गये वर्णन से तो आत्मा का ऐसा दुर्भाग्यपूर्ण चित्र
-सामने उभरकर आता है कि मानों वह कभी इन गुणों के बन्धन से मुक्त ही नहीं हो
-सकता। गीता के अध्येता को इस स्थल पर निराशा का अनुभव हो सकता है। जब तक हम
-रेलगाड़ी में आसीन रहेंगे; तब तक रेल की गति हमारी गति होगी। परन्तु जैसे
-ही हम गन्तव्य स्थान पर उतर जाते हैं; तब हम स्थिर हो जाते हैं हैं; केवल
-रेल गतिमान रहती है। इसी प्रकार; देहादि उपाधियों को ही अपना स्वरूप समझकर
-उनसे तादात्म्य करने पर उनके विकारों को हम अपने ही विकार मानकर दुख; कष्ट
-और बन्धन का अनुभव करते हैं। तात्पर्य यह हुआ कि आत्मा के अनुभव में आने
-वाला बन्धन अविद्याजनित (मिथ्या) है; वास्तविक नहीं। अत उपाधियों में स्थित
-अहंभाव को त्यागकर उसके साक्षीस्वरूप आत्मा में स्थिति प्राप्त करना ही
-तीनगुणों से मुक्ति है। निदिध्यासन की साधना में इस तादात्म्य की निवृत्ति
-और स्वस्वरूप में स्थिति प्राप्त करने का अभ्यास किया जाता है। जिस साधक
-में ध्यान की योग्यता है; वह आत्मा को देखेगा अर्थात् साक्षात् आत्मरूप से
-अनुभव करेगा। यह आत्मा समस्त दोषों से सर्वथा मुक्त है परन्तु यह देखना
-घटपटादि दृश्य वस्तु को देखने के समान नहीं है आत्मा इन्द्रिय; मन और
-बुद्धि का भी द्रष्टा है; उनका दृश्य नहीं। दर्शन से तात्पर्य ऐसे
-निश्चयात्मक ज्ञान से है; जिसको प्राप्त कर लेने के पश्चात् तत्त्व के विषय
-में संकल्पविकल्प करने का कोई अवसर ही नहीं रह जाता। गुणों के अतिरिक्त किसी
-अन्य को कर्ता नहीं देखता आत्मानुभवी पुरुष न केवल अपने अनन्तस्वरूप को
-पहचानता है; वरन् यह भी जानता है कि अब तक जिस अहंकार को कर्तृत्व का
-अभिमान था वह इन गुणों के अतिरिक्त कोई वस्तु नहीं है; अर्थात् अहंकार उन
-गुणों का ही कार्य है। ये गुण ही हमारे विचारों पर शासन करके उनकी दिशा को
-निर्धारित करते हैं। अत कर्तृत्वभोक्तृत्वादि अभिमान जिसमें स्थित है; वह
-सूक्ष्म शरीर यहाँ गुण शब्द से सूचित किया गया है। और गुणों से परे तत्त्व
-को जो जानता है मन स्वयं जड़ होने के कारण न कुछ कार्य कर सकता है और न
-स्वयं अपनी वृत्तियों को देख सकता है। अत जो चेतन तत्त्व उसे चेतनता प्रदान
-कर कार्यक्षम बनाता है; वह उस मन से भिन्न ही होगा। यदि किसी पात्र में रखा
-जल पिघले हुये रजत के समान चमक रहा हो; तो इसका अर्थ यह हुआ कि उसने वह
-प्रभा सूर्य से प्राप्त की होगी। जल में अपनी स्वयं की कोई चमक नहीं होती।
-अब यदि उस जल में स्थित सूर्य का प्रतिबिम्ब छिन्नभिन्न होता है; तो उसका
-कारण पात्र में स्थित जल का स्वभाव होगा; न कि स्वयं सूर्य ही आकाश में
-नृत्य कर रहा होगा मन की उपाधि में व्यक्त हुआ चैतन्य ही व्यष्टि जीव
-कहलाता है; जिसे उपाधि के परिच्छेदों का कष्ट अनुभव होता है। जो पुरुष
-जीवभाव को त्यागकर उसके बिम्बभूत सच्चिदानन्द आत्मा को अपने स्वरूप से
-पहचान लेता है; वही पुरुष सभी परिच्छेदों के बन्धनों; दुख के अश्रुओं और
-निराशाओं के निश्वासों से सदा के लिये मुक्त हो जाता है। वह मेरे स्वरूप को
-प्राप्त होता है उपनिषद् की घोषणा के अनुसार आत्मवित् पुरुष स्वयं ही आत्मा
-बन जाता है। मेरे स्वरूप से तात्पर्य आत्मस्वरूप से ही है। भगवान्
-श्रीकृष्ण को देवकीपुत्र या वृन्दावन के मुरली मनोहर कृष्ण ही नहीं समझना
-चाहिये। यहाँ श्रीकृष्ण भूतमात्र की आत्मा के रूप में उपदेश दे रहे हैं और
-गीता के प्रत्येक अध्येता को यह समझना चाहिये कि उसकी आत्मा ही जीव को
-उपदेश दे रही है। जाग्रतपुरुष स्वप्न में ऐसी स्थिति को उत्पन्न करता है कि
-वहाँ स्वप्नद्रष्टा के रूप में वह वस्तुओं को प्राप्त कर या खोकर सुखी और
-दुखी होता है। ये समस्त सुखदुख स्वयं में ही निहित स्वप्नद्रष्टा को होते
-हैं। जब वह स्वप्न से जागता है; तो स्वप्न जगत् और उसके बन्धन समाप्त हो
-जाते हैं और स्वयं स्वप्नद्रष्टा ही जाग्रतपुरुष बन जाता है। कल्पना कीजिये
-कि स्वप्नवस्था में उस दुखी स्वप्न द्रष्टा को उसकी जाग्रत अवस्था की चेतना
-आकर उपदेश देती है; तो वह यही श्लोक कहेगी कि जब स्वप्नद्रष्टा तुम स्वप्न
-देखने वाले मन के अतिरिक्त किसी कर्ता को नहीं देखोगे; और अपने में ही उस
-तत्त्व को जानोगे; जो इस मन से परे हैं तब तुम मेरे इस स्वरूप को अर्थात्
-जाग्रत की चेतना को प्राप्त होगे। इसी प्रकार; यहाँ चैतन्य की दृष्टि से
-उपदेश देते हैं कि जो मनुष्य अपने जाग्रतस्वप्नसुषुप्ति के व्यक्तित्व को
-त्यागकर उससे परे स्थित आत्मस्वरूप को पहचानता है; वही वास्तव में परम सत्य
-का जाग्रत पुरुष कहा जा सकता है। वह स्वयं आत्मस्वरूप (मद्भाव) बन जाता
-है। इस ज्ञान के फल को और अधिक स्पष्ट करते हुये भगवान् कहते है
+॥14.19॥ अब तक किये गये वर्णन से तो आत्मा का ऐसा दुर्भाग्यपूर्ण चित्र सामने उभरकर आता है कि मानों वह कभी इन गुणों के बन्धन से मुक्त ही नहीं हो सकता। गीता के अध्येता को इस स्थल पर निराशा का अनुभव हो सकता है। जब तक हम रेलगाड़ी में आसीन रहेंगे; तब तक रेल की गति हमारी गति होगी। परन्तु जैसे ही हम गन्तव्य स्थान पर उतर जाते हैं; तब हम स्थिर हो जाते हैं हैं; केवल रेल गतिमान रहती है। इसी प्रकार; देहादि उपाधियों को ही अपना स्वरूप समझकर उनसे तादात्म्य करने पर उनके विकारों को हम अपने ही विकार मानकर दुख; कष्ट और बन्धन का अनुभव करते हैं। तात्पर्य यह हुआ कि आत्मा के अनुभव में आने वाला बन्धन अविद्याजनित (मिथ्या) है; वास्तविक नहीं। अत उपाधियों में स्थित अहंभाव को त्यागकर उसके साक्षीस्वरूप आत्मा में स्थिति प्राप्त करना ही तीनगुणों से मुक्ति है। निदिध्यासन की साधना में इस तादात्म्य की निवृत्ति और स्वस्वरूप में स्थिति प्राप्त करने का अभ्यास किया जाता है। जिस साधक में ध्यान की योग्यता है; वह आत्मा को देखेगा अर्थात् साक्षात् आत्मरूप से अनुभव करेगा। यह आत्मा समस्त दोषों से सर्वथा मुक्त है परन्तु यह देखना घटपटादि दृश्य वस्तु को देखने के समान नहीं है आत्मा इन्द्रिय; मन और बुद्धि का भी द्रष्टा है; उनका दृश्य नहीं। दर्शन से तात्पर्य ऐसे निश्चयात्मक ज्ञान से है; जिसको प्राप्त कर लेने के पश्चात् तत्त्व के विषय में संकल्पविकल्प करने का कोई अवसर ही नहीं रह जाता। गुणों के अतिरिक्त किसी अन्य को कर्ता नहीं देखता आत्मानुभवी पुरुष न केवल अपने अनन्तस्वरूप को पहचानता है; वरन् यह भी जानता है कि अब तक जिस अहंकार को कर्तृत्व का अभिमान था वह इन गुणों के अतिरिक्त कोई वस्तु नहीं है; अर्थात् अहंकार उन गुणों का ही कार्य है। ये गुण ही हमारे विचारों पर शासन करके उनकी दिशा को निर्धारित करते हैं। अत कर्तृत्वभोक्तृत्वादि अभिमान जिसमें स्थित है; वह सूक्ष्म शरीर यहाँ गुण शब्द से सूचित किया गया है। और गुणों से परे तत्त्व को जो जानता है मन स्वयं जड़ होने के कारण न कुछ कार्य कर सकता है और न स्वयं अपनी वृत्तियों को देख सकता है। अत जो चेतन तत्त्व उसे चेतनता प्रदान कर कार्यक्षम बनाता है; वह उस मन से भिन्न ही होगा। यदि किसी पात्र में रखा जल पिघले हुये रजत के समान चमक रहा हो; तो इसका अर्थ यह हुआ कि उसने वह प्रभा सूर्य से प्राप्त की होगी। जल में अपनी स्वयं की कोई चमक नहीं होती। अब यदि उस जल में स्थित सूर्य का प्रतिबिम्ब छिन्नभिन्न होता है; तो उसका कारण पात्र में स्थित जल का स्वभाव होगा; न कि स्वयं सूर्य ही आकाश में नृत्य कर रहा होगा मन की उपाधि में व्यक्त हुआ चैतन्य ही व्यष्टि जीव कहलाता है; जिसे उपाधि के परिच्छेदों का कष्ट अनुभव होता है। जो पुरुष जीवभाव को त्यागकर उसके बिम्बभूत सच्चिदानन्द आत्मा को अपने स्वरूप से पहचान लेता है; वही पुरुष सभी परिच्छेदों के बन्धनों; दुख के अश्रुओं और निराशाओं के निश्वासों से सदा के लिये मुक्त हो जाता है। वह मेरे स्वरूप को प्राप्त होता है उपनिषद् की घोषणा के अनुसार आत्मवित् पुरुष स्वयं ही आत्मा बन जाता है। मेरे स्वरूप से तात्पर्य आत्मस्वरूप से ही है। भगवान् श्रीकृष्ण को देवकीपुत्र या वृन्दावन के मुरली मनोहर कृष्ण ही नहीं समझना चाहिये। यहाँ श्रीकृष्ण भूतमात्र की आत्मा के रूप में उपदेश दे रहे हैं और गीता के प्रत्येक अध्येता को यह समझना चाहिये कि उसकी आत्मा ही जीव को उपदेश दे रही है। जाग्रतपुरुष स्वप्न में ऐसी स्थिति को उत्पन्न करता है कि वहाँ स्वप्नद्रष्टा के रूप में वह वस्तुओं को प्राप्त कर या खोकर सुखी और दुखी होता है। ये समस्त सुखदुख स्वयं में ही निहित स्वप्नद्रष्टा को होते हैं। जब वह स्वप्न से जागता है; तो स्वप्न जगत् और उसके बन्धन समाप्त हो जाते हैं और स्वयं स्वप्नद्रष्टा ही जाग्रतपुरुष बन जाता है। कल्पना कीजिये कि स्वप्नवस्था में उस दुखी स्वप्न द्रष्टा को उसकी जाग्रत अवस्था की चेतना आकर उपदेश देती है; तो वह यही श्लोक कहेगी कि जब स्वप्नद्रष्टा तुम स्वप्न देखने वाले मन के अतिरिक्त किसी कर्ता को नहीं देखोगे; और अपने में ही उस तत्त्व को जानोगे; जो इस मन से परे हैं तब तुम मेरे इस स्वरूप को अर्थात् जाग्रत की चेतना को प्राप्त होगे। इसी प्रकार; यहाँ चैतन्य की दृष्टि से उपदेश देते हैं कि जो मनुष्य अपने जाग्रतस्वप्नसुषुप्ति के व्यक्तित्व को त्यागकर उससे परे स्थित आत्मस्वरूप को पहचानता है; वही वास्तव में परम सत्य का जाग्रत पुरुष कहा जा सकता है। वह स्वयं आत्मस्वरूप (मद्भाव) बन जाता है। इस ज्ञान के फल को और अधिक स्पष्ट करते हुये भगवान् कहते है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।14.19।। जब द्रष्टा (साधक) पुरुष तीनों गुणों के अतिरिक्त किसी अन्य को
-कर्ता नहीं देखता, अर्थात् नहीं समझता है और तीनों गुणों से परे मेरे तत्व
-को जानता है, तब वह मेरे स्वरूप को प्राप्त होता है।।
+॥14.19॥ जब द्रष्टा (साधक) पुरुष तीनों गुणों के अतिरिक्त किसी अन्य को कर्ता नहीं देखता, अर्थात् नहीं समझता है और तीनों गुणों से परे मेरे तत्व को जानता है, तब वह मेरे स्वरूप को प्राप्त होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जिस समय द्रष्टा[५] तीनों गुणोंके अतिरिक्त अन्य किसीको कर्ता नहीं देखता[६] और तीनों गुणोंसे अत्यन्त परे सच्चिदानन्दघनस्वरूप मुझ परमात्माको तत्त्वसे जानता है, उस समय वह मेरे स्वरूपको प्राप्त होता है[७]॥१९॥
+
+[५]:मनुष्य स्वाभाविक तो अपनेको शरीरधारी समझकर कर्ता और भोक्ता बना रहता है, परंतु जिस समय शास्त्र और आचार्यके उपदेशद्वारा विवेक प्राप्त करके वह अपनेको द्रष्टा समझने लग जाता है, उस समयका वर्णन यहाँ किया जाता है।
+
+[६]:इन्द्रिय, अन्तःकरण और प्राण आदिकी श्रवण, दर्शन, खान-पान, चिन्तन-मनन, शयन-आसन और व्यवहार आदि सभी स्वाभाविक चेष्टाओंके होते समय सदा-सर्वदा अपनेको निर्गुण-निराकार सच्चिदानन्दघन ब्रह्ममें अभिन्नभावसे स्थित देखते हुए जो ऐसे समझना है कि गुणोंके अतिरिक्त अन्य कोई कर्ता नहीं है; गुणोंके कार्य इन्द्रिय, मन, बुद्धि और प्राण आदि ही गुणोंके कार्यरूप इन्द्रियादिके विषयोंमें बरत रहे हैं (गीता ५।८, ९); अतः गुण ही गुणोंमें बरत रहे हैं (गीता ३।२८); मेरा इनसे कुछ भी सम्बन्ध नहीं है—यही गुणोंसे अतिरिक्त अन्य किसीको कर्ता न देखना है।
+
+[७]:अपनेको निर्गुण-निराकार ब्रह्मसे अभिन्न समझ लेनेपर जो उस एकमात्र सच्चिदानन्दघन ब्रह्मसे भिन्न किसी भी सत्ताका न रहना और सर्वत्र एवं सदा-सर्वदा केवल परमात्माका प्रत्यक्ष हो जाना ही उसे तत्त्वसे जानना है। ऐसी स्थितिके बाद जो सच्चिदानन्दघन ब्रह्मकी अभिन्नभावसे साक्षात् प्राप्ति हो जाती है, वही भगवद्भाव यानी भगवान्के स्वरूपको प्राप्त होना है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥14.19॥ जब मनुष्य गुणों के अतिरिक्त और किसी को भी कर्ता नहीं देखता समझता (स्वयं और दूसरों को भी अकर्ता देखता है), केवल गुणों को ही गर्ता देखता है, और स्वयं को गुणों से ऊपर (परे) जानता है, तब वह मेरे भाव को प्राप्त करता है ।
 </details>
 </details>
 

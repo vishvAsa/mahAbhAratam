@@ -16,7 +16,7 @@ title = "03 क्षेत्रज्ञञ् चापि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/03_xetrajna~n_chApi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत।  
 क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम॥13.3॥
@@ -33,6 +33,7 @@ title = "03 क्षेत्रज्ञञ् चापि"
 ॥13.2॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.3॥ अथैवम् अन्योन्य-व्यावर्तकाकारवत्तया निर्दिष्टयोः क्षेत्र-क्षेत्रज्ञयोर् द्वयोर् अपि  
@@ -48,6 +49,7 @@ title = "03 क्षेत्रज्ञञ् चापि"
 **क्षेत्रज्ञं च मां विद्धि** -- मद्-आत्मकं विद्धि।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Know as Myself the Field-knower also who is the only form of the Knower in all the bodies like divinities, men etc., i.e., know them as ensouled by Me.
@@ -67,6 +69,7 @@ Know as Myself the Field-knower also who is the only form of the Knower in all t
 इत्य् उक्तम् इत्य् अवगम्यते।+++(5)+++
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 By the expression 'also' (Api) in, 'Know Me also (Api) as the Field-Knower,' it is inferable that 'Know Me as the Field-Knower in all Fields' has also been taught by implication.
@@ -85,6 +88,7 @@ By the expression 'also' (Api) in, 'Know Me also (Api) as the Field-Knower,' it 
 मत्-सामानाधिकरण्येनैव निर्देश्यौ विद्धि।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Just as the body, on account of its being the attribute of the knower, cannot exist separately, and is conseently denoted by way of co-ordinate predication (Samanadhikarnya) with it, in the same manner both the Field and the Field-Knower, on account of their being My attributes, cannot exist as entities separate from Me, and hence can be denoted as 'one with Me' by way of co-ordinate predication.
@@ -132,6 +136,7 @@ Just as the body, on account of its being the attribute of the knower, cannot ex
 इत्याद्याः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Both the Ksetra (Field) which is an aggregate of earth etc., and the Ksetrajna (the Jiva) have the Lord for their Self, because of their being of the nature of the body of the Lord. Such is the teaching of the Sruti passages beginning from 'He who dwelling in the earth, is within the earth, whom the earth does not know, whose body is the earth, who controls the earth from within - He is your inner Controller and immortal Self' (Br. U., 3.7.3), and ending with 'He who, dwelling in the individual self as the self within, whom the self does not know, whose body the self is, who controls the self from within - He is your inner Controller and immortal Self' (Br. U. Madh., 3.7.22).
@@ -168,6 +173,7 @@ Both the Ksetra (Field) which is an aggregate of earth etc., and the Ksetrajna (
 मध्ये सामानाधिकरण्येन व्यपदिशति -- "आदित्यानाम् अहं विष्णुः" (गीता 10।21) इत्यादिना।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is the dwelling in of the Lord as the Self of all the knowers of the bodies (Field-Knowers or the Jivas) on account of His being the inner Controller, that is the justification for describing Him as in co-ordinate predication (Samanadhikaranya) with them. In the beginning and later on, it was taught to the effect, 'I am the self, O Arjuna, dwelling in the hearts of all beings' (10.20), and 'Nothing that moves or does not move exists without Me' (10.39) and 'I, with a single aspect of Myself, am sustaining the whole universe' (10.42). In the middle He describes Himself by way of co-ordinate predication as, 'Of Adityas, I am Visnu' etc.
@@ -187,6 +193,7 @@ It is the dwelling in of the Lord as the Self of all the knowers of the bodies (
 **तद्** एवोपादेयं **ज्ञानम्** इति **मम मतम्**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In the teachings concerning the difference between the body and its knower and concerning both of them as having Me for their Self - this knowledge of unity by co-ordinate predication alone is taught as 'My view.'
@@ -221,6 +228,7 @@ In the teachings concerning the difference between the body and its knower and c
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Some (the followers of Advaita and Bhedabheda) say: The sentence 'And know Me as the Knower' should be understood as co-ordinate predication expressing identity between the individual self and the Supreme Self. Thus according to their view, the Lord (Isvara), who is Existence-Knowledge-Bliss Absolute must be admitted to have become the individual self, as it were, through nescience (Ajnana). According to their docrine the teaching of identity given here in the Text seeks to sublate that nescience. Just as teaching by a reliable person to the effect, 'This is a rope, and not a snake,' sublates the erroneous notion of a snake, the teaching of the Lord, who is most reliable, sublates the erroneous notion of the individual self (Ksetrjna) being different from Him.
@@ -271,6 +279,7 @@ Some (the followers of Advaita and Bhedabheda) say: The sentence 'And know Me as
 किम् आत्म-याथात्म्य-साक्षात्कारेण निवृत्ताज्ञानः, उत नेति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Such interpreters are to be estioned thus: Is this Teacher, Bhagavan Vasudeva, the Supreme Ruler, one whose nescience has been sublated by the exact knowledge of the Self or not;
@@ -318,6 +327,7 @@ Such interpreters are to be estioned thus: Is this Teacher, Bhagavan Vasudeva, t
 कौन्तेयादि-भेद-दर्शनं तान् प्रत्य् उपदेशादि-व्यापारश् च न सम्भवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 If His nescience has been sublated, then the perception of duality like Arjuna as the taught, and of actions like teaching, becomes impossible, because of the impossibility of superimposing a flase form on the Self which is in reality mere undifferentiated Consciousness.
@@ -341,6 +351,7 @@ If His nescience has been sublated, then the perception of duality like Arjuna a
 "उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस् तत्त्व-दर्शिनः" (गीता 4।34) इति ह्य् उक्तम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 If, however, His nescience has not been sublated on account of His not having realised the Self, then, because of His ignorance, it is utterly impossible for Him to teach the knowledge of the Self. Elsewhere it has been stated: 'The wise, who have realised the truth, will instruct you in knowledge' (4.34).
@@ -360,6 +371,7 @@ If, however, His nescience has not been sublated on account of His not having re
 स्व-वचः-स्थापन-दुराग्रहैर् अज्ञानिभिर् जगन्-मोहनाय प्रवर्तिता इत्य् अनादरणीयाः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, the polemics of this nature are to be ignored as having been set forth to misguide the world by these ignorant daters whose arguments are contradicted by all Vedas, Smrtis, Itihasas, the Puranas, logic and their own words.
@@ -401,6 +413,7 @@ Thus, the polemics of this nature are to be ignored as having been set forth to 
 अचिद्-वस्तुनश् चिद्-वस्तुनः परस्य ब्रह्मणो भोग्यत्वेन भोक्तृत्वेन ईशितृत्वेन च स्वरूप-विवेकम् आहुः काश्चन श्रुतयः --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The truth is this: Some of the Sruti texts declare that non-conscient matter, the conscient entity (the individual self) and the Supreme Brahman are different in nature from one another in the relation of object of enjoyment, the enjoyer (subject) and the Supreme Ruler as follows:
@@ -449,6 +462,7 @@ The truth is this: Some of the Sruti texts declare that non-conscient matter, th
 "अमृताक्षरं हर" इति भोक्ता निर्दिश्यते; प्रधानं भोग्यत्वेन हरतीति हरः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'From Prakrti, the Possessor of Maya projects this world, in which another (i.e. the individual self) is confined by Maya (Sve. U., 4.9); 'Know then Maya to be the Prakrti and the Possessor of Maya to be the Great Lord' (Sve. U., 4.10); 'The perishable is Prakrti; the immortal and imperishable is Hara (the individual self); and the Lord alone rules over both the perishable Prakrti and the imperishable individual self' (Sve. U., 1.10). Here, the expression, 'The immortal and the imperishable is Hara,' points out the enjoyer (i.e., individual self); It is called Hara because the individual self siezes matter as an object of It own experience.
@@ -500,9 +514,10 @@ The truth is this: Some of the Sruti texts declare that non-conscient matter, th
 इत्याद्याः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Again, 'He is the cause, the Lord of the lord of senses' (Ibid., 6.9); 'He has no progenitor and no Lord' (Ibid., 6.9); 'He is the ruler of Prakrti, of the individual self, and the Lord of alities' (Ibid., 6.16); 'He is the Lord of the Universe, the Ruler of individual selves, the eternal, the auspicious and the unchanging' (Ma. Na., 13.3); 'The two unborn - the knowing Lord and the unknowing individual self, the omnipotent and the impotent' (Sve. U.,1.9); 'The Constant among inconstants, the Intelligent among the intelligents, the one who grants the desires of the many' (Ibid., 6.13. & Ka. U., 5.13); 'When one knows the enjoyer, the object of enjoyment and Actuater ৷৷.' (Sve. U., 1.12); 'Regarding the individual self and the Actuater to be different, and blessed by Him, It attains immortality' (Ibid., 1.6), and 'Ot these two, the one eats the sweet Pippala fruit, the other shines in his splendour without eating' (Ibid., 4.6 and Mun. U., 3.1.1). Further, 'There is one unborn female, red, white and black, who produces many creatures like herself; there is another unborn being who loves her and is close to her; there is yet another male unborn who after having enjoyed here, gives her up' (Ibid., 4.5); 'The cow (i.e. Prakrti) that has no beginning or end, is the mother and source of all beings' (Cha. U., 4.5) and 'On the self-same tree, the individual self sits sunken in grief, and being ignorant and impotent, It grieves. When It sees the other, the gracious Lord and His glory, It attains freedom from grief (Sve. U., 4.7).
+Again, 'He is the cause, the Lord of the lord of senses' (Ibid., 6.9); 'He has no progenitor and no Lord' (Ibid., 6.9); 'He is the ruler of Prakrti, of the individual self, and the Lord of alities' (Ibid., 6.16); 'He is the Lord of the Universe, the Ruler of individual selves, the eternal, the auspicious and the unchanging' (Ma. Na., 13.3); 'The two unborn - the knowing Lord and the unknowing individual self, the omnipotent and the impotent' (Sve. U.,1.9); 'The Constant among inconstants, the Intelligent among the intelligents, the one who grants the desires of the many' (Ibid., 6.13. & Ka. U., 5.13); 'When one knows the enjoyer, the object of enjoyment and Actuater …' (Sve. U., 1.12); 'Regarding the individual self and the Actuater to be different, and blessed by Him, It attains immortality' (Ibid., 1.6), and 'Ot these two, the one eats the sweet Pippala fruit, the other shines in his splendour without eating' (Ibid., 4.6 and Mun. U., 3.1.1). Further, 'There is one unborn female, red, white and black, who produces many creatures like herself; there is another unborn being who loves her and is close to her; there is yet another male unborn who after having enjoyed here, gives her up' (Ibid., 4.5); 'The cow (i.e. Prakrti) that has no beginning or end, is the mother and source of all beings' (Cha. U., 4.5) and 'On the self-same tree, the individual self sits sunken in grief, and being ignorant and impotent, It grieves. When It sees the other, the gracious Lord and His glory, It attains freedom from grief (Sve. U., 4.7).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -559,6 +574,7 @@ Again, 'He is the cause, the Lord of the lord of senses' (Ibid., 6.9); 'He has n
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The following passages of the Gita are alos to the point: 'This Prakrti, thus divided eightfold, composed of Ahankara etc., is Mine.' 'This is My lower Prakrti. Know My higher Prakrti to be distinct from this - the Life Principle, by which the universe is sustained (7.4-5); 'All beings, O Arjuna, enter into My Nature at the end of a cycle. These I send forth again at the beginning of a cycle. Resorting to Prakrti, which is My own, I send forth again and again all this multitude of beings, helpless under the sway of Prakrti' (9.7-8); 'Under my control, Prakrti gives birth to all that moves, and that which does not move. And because of this, O Arjuna, does the world spin' (9.10); 'Know that Prakrti and the individual self are without beginning' (13.19) 'The great Brahman (or Prakrti) is My womb; in that I lay the germ; from it, O Arjuna, is the birth of all beings' (14.3). The great Brahman of Mine, which is the womb of this world, called Prakti, non-conscient matter, consisting of elements in a subtle state - in it I lay the germ called conscient entity. From that, namely, from the compound between conscient and unconscient entities, which is willed by Me, are born all these beings beginning with the gods and ending with the immobile things mixed up with the unconscient matter. Such is the meaning. In the Sruti also, the subtle original state of material elements is signified as Brahman: 'From Him are produced Brahman as also the world of matter and soul (Anna) having name and form' (Mun. U., 1.1.9).
@@ -612,6 +628,7 @@ The following passages of the Gita are alos to the point: 'This Prakrti, thus di
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Likewise, Sruti Texts declare that the Supreme Person constitutes the Self of all, and the conscient and non-conscient entities are inseparable from Him; for, those conscient and unconscient entities, which abide in the form of the experiencer and the experienced abiding in all states, form the body of the Supreme Person; conseently they are under His control. These Texts are as follows: 'He who, dwelling in the earth, is within the earth, whom the earth does not know, whose body the earth is, who is the Inner Ruler of the earth' and ending with, 'He who, dwelling in the self, is within the self, whom the self does not know, whose body the self is and who is the Inner Controller of the self' (Br. U. Madh., 3.7.3-22).
@@ -656,9 +673,10 @@ Likewise, Sruti Texts declare that the Supreme Person constitutes the Self of al
 इति च।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Likewise another passage declares: 'He who is moving withing the earth, to whom the earth is the body, whom the earth does not know ৷৷. he who is moving within the Mrtyu (Nature), to whom Mrtyu is the body, whom Mrtyu does not know ৷৷. He is the Inner Self of all beings, sinless; He is the divine Lord, He is of the one Narayana' (Sub. U., 7). Here the term Mrtyu denotes the subtle state of non-conscient entity which is expressed by the term Tamas, because in the same Upanisad, it is declared, 'The unmanifest (Avyakta) merges into Aksara (the imperishable), and the Aksara merges into Tamas (Ibid., 2). Elsewhere it is stated thus: 'Entering within, is the Ruler of all creatures, the self of all (Tai. A., 3.21).
+Likewise another passage declares: 'He who is moving withing the earth, to whom the earth is the body, whom the earth does not know … he who is moving within the Mrtyu (Nature), to whom Mrtyu is the body, whom Mrtyu does not know … He is the Inner Self of all beings, sinless; He is the divine Lord, He is of the one Narayana' (Sub. U., 7). Here the term Mrtyu denotes the subtle state of non-conscient entity which is expressed by the term Tamas, because in the same Upanisad, it is declared, 'The unmanifest (Avyakta) merges into Aksara (the imperishable), and the Aksara merges into Tamas (Ibid., 2). Elsewhere it is stated thus: 'Entering within, is the Ruler of all creatures, the self of all (Tai. A., 3.21).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -693,9 +711,10 @@ Likewise another passage declares: 'He who is moving withing the earth, to whom 
 इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Therefore, the Supreme Person, who posseses conscient and non-conscient entities abiding in all states as His body, is in the form of the world, whether in the state of cause or of effect. So, with the purpose of making this explicit, some Srutis declare that the world in its states as cause and effect, is He Himself. They begin with, 'This Existence (Sat) alone was in the beginning, one only without a second ৷৷. It thought, "May I become many, may I multiply". It creates Tejas' (Cha. U., 6.2.1.2), and ends with 'All creatures here, my dear, have their root in the Sat (Being), have their home in the Sat, have Sat as their support. All this has Sat for its self. That is Existence. He is the Self. That you are, O Svetaketu' (Cha. U., 6.8.4.6-7).
+Therefore, the Supreme Person, who posseses conscient and non-conscient entities abiding in all states as His body, is in the form of the world, whether in the state of cause or of effect. So, with the purpose of making this explicit, some Srutis declare that the world in its states as cause and effect, is He Himself. They begin with, 'This Existence (Sat) alone was in the beginning, one only without a second … It thought, "May I become many, may I multiply". It creates Tejas' (Cha. U., 6.2.1.2), and ends with 'All creatures here, my dear, have their root in the Sat (Being), have their home in the Sat, have Sat as their support. All this has Sat for its self. That is Existence. He is the Self. That you are, O Svetaketu' (Cha. U., 6.8.4.6-7).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -718,6 +737,7 @@ Therefore, the Supreme Person, who posseses conscient and non-conscient entities
 इत्याद्याः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Elsewhere is the following text beginning with, 'He desired, "May I become many"; He performed austerity; having performed austerity, He created all this,' and concluding with, 'He became both the Satya (individual self) and Anrta (matter), He has remained true to His nature' (Tai. U., 2.6.1).
@@ -752,9 +772,10 @@ Elsewhere is the following text beginning with, 'He desired, "May I become many"
 इत्य् अत्राप्य् उक्तम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-The difference in nature between conscient and unconscient entities and the Supreme Person, established in the other Sruti passages, is asserted here also: 'Lo! Entering into these three divinities (i.e. the Tejas, water and earth) in the form of living self (individual self), which is Myself, I distinguish name and form; (Cha. U., 6.3.2) and also in the text, 'Having created it, He entered into it. Having entered it, He became Sat and Tyat ৷৷. He became both conscious and unconscious, both the Satya (individual self) and Anrta (matter). He has remained true to His own nature' (Tai. U., 2.6.1). It is in this way that all the distinctions of names and forms are brought about: The Sruti also declares, 'Then, this was undifferentiated. Now, it has been differentiated by names and forms' (Br. U., 1.4.7).
+The difference in nature between conscient and unconscient entities and the Supreme Person, established in the other Sruti passages, is asserted here also: 'Lo! Entering into these three divinities (i.e. the Tejas, water and earth) in the form of living self (individual self), which is Myself, I distinguish name and form; (Cha. U., 6.3.2) and also in the text, 'Having created it, He entered into it. Having entered it, He became Sat and Tyat … He became both conscious and unconscious, both the Satya (individual self) and Anrta (matter). He has remained true to His own nature' (Tai. U., 2.6.1). It is in this way that all the distinctions of names and forms are brought about: The Sruti also declares, 'Then, this was undifferentiated. Now, it has been differentiated by names and forms' (Br. U., 1.4.7).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -785,6 +806,7 @@ The difference in nature between conscient and unconscient entities and the Supr
 एक-विज्ञानेन सर्व-विज्ञानं समीहितम् उपपन्नतरम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, He who exists in the states of effect and cause, and who has the conscient and unconscient entities in their gross and subtle states as His body, is the Supreme Person. Because the effect is not other than the cause, the effect becomes known when the cause is known, when the One becomes known, everything is known - thus what is posited by the Srutis stands explained.
@@ -816,6 +838,7 @@ Therefore, He who exists in the states of effect and cause, and who has the cons
 कारणावस्थ-परमात्म-वाचिना शब्देन कार्य-वाचिनः शब्दस्य सामानाधिकरण्यं मुख्य-वृत्तम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In the text, 'Entering into these three divinities by way of living self (individual self) which is My self, I distinguish name and form' (Cha. U., 6.3.2) - all the non-conscient entities are pointed out by the expression, 'the three divinities', and then the distinguishing of names and forms arises on account of the individual selves having Him for Their Self, entering into those entities. Thus all expressive terms signify the Supreme Self who is alified by the individual selves and non-conscient matter. Therefore, co-ordinate predication (Samanadhikaranya) of a term denoting an effect with a term denoting the Supreme Self as cause, is ite appropriate.
@@ -833,6 +856,7 @@ In the text, 'Entering into these three divinities by way of living self (indivi
 अतः स्थूल-सूक्ष्म-चिद्-अचित्-प्रकारं ब्रह्मैव कार्यं कारणं चेति ब्रह्मोपादानं जगत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus the Supreme Brahman, who has conscient and non-conscient entities in their gross and subtle conditions as His modes, is Himself the effect and the cause; so Brahman is the material cause of the world.
@@ -851,6 +875,7 @@ Thus the Supreme Brahman, who has conscient and non-conscient entities in their 
 सङ्घातस्योपादानत्वेन चिद्-अचितोर् ब्रह्मणश् च स्वभावासङ्करो ऽप्य् उपपन्नतरः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Brahman Himself constitutes the material cause of the world, because Brahman, who has the conscient and unconscient entities in their subtle state as His body, forms the cause of all. Still as that material cause is a composite entity (i.e., of individual selves, Prakrti aand Isvara), there is no mixing up of the natures of Brahman, conscient entities and non-conscient entities. This is perfectly tenable.
@@ -877,6 +902,7 @@ Brahman Himself constitutes the material cause of the world, because Brahman, wh
 स्वभाव-भेदस् तद्-असङ्करश् च तत्र चात्र च तुल्यः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, for example, although the material cause of a multi-coloured cloth is a combination of white, black and red threads, the connection of whiteness etc., with the cloth is to be found only in the place where a particular kind of thread is woven in it; in the state of effect also, there is no mixing up of the colours everywhere. Similarly, although the world has for its material cause a combination of the Lord, conscient and non-conscient entities, still in its condition as an effect also, there is no mixing up of the respective alities of experiencer (subject), the experienced (object) and the Controller (God). Though these threads can exist separately they are brought together at a time by man's will and acire the character and effect as a conseence. But in the case of the world manifestation, there is a unieness. It consists in that the intelligent and insentient entities in both causal and effect conditions derive their existential nature only from, and as, modes of the Supreme Person, by forming His body. Thus the Supreme Person having those entities as His body, is always signified by all these terms indicating them. As for the differences in nature, their respective speciality of character holds good here (i.e., in the production of world as of the coloured cloth).
@@ -904,6 +930,7 @@ Thus, for example, although the material cause of a multi-coloured cloth is a co
 अवस्थान्तरापत्तिर् एव हि कार्यता।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Such being the case, though the Supreme Brahman enters the effect, owing to absence of transformation of His nature, the unchangeability is well established. To signify Brahman as effect is also very appropriate, because He is the Self sustaining the conscient and non-conscient entities from within their gross condition when they are differentiated by name and form: What is called effect is nothing other than the cause passing into another state of existence.
@@ -939,6 +966,7 @@ Such being the case, though the Supreme Brahman enters the effect, owing to abse
 अन्यत्र सामान्येनावगतं गुण-निषेधं हेय-गुण-विषयं व्यवस्थापयति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The various scriptural statements that the Supreme Brahman is without attributes are also tenable in the sense that He is not associated with evil attributes, as the Sruti text, 'He is free from evil, ageless, deathless, sorrowless, hungerless, thirstless' eliminates all evil attributes, and then says that He is full of auspicious attributes: 'Whose desire is real, whose will is real' (Cha. U., 8.7.1). This Sruti text itself settles here what was generally declared elsewhere that negation of attributes (Guna-nisedha) pertains to evil attributes in Brahman.
@@ -967,6 +995,7 @@ The various scriptural statements that the Supreme Brahman is without attributes
 इत्यादिकाश् च ज्ञानैक-निरूपणीयतया स्व-प्रकाशतया च ज्ञान-स्वरूपत्वम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The doctrine that Brahman is of the nature of knowledge is also ite appropriate, because it amounts to saying that the true nature of Brahman, who is omniscient and omnipotent, who is antagonistic to all that is evil, and who is the mine of all auspicious attributes, can be adeately defined only as Knowledge, as one whose nature is Knowledge, since He possesses self-luminosity. The following texts teach that Brahman is the Knower: 'He who is all-knowing, all wise' (Mun. U., 1.1.9); 'His high power is revealed, indeed, as various and natural, as consisting of knowledge, strength and activity' (Sve.U., 6.8); 'My dear, by what means has one to understand the Knower;' (Br. U., 2.4.14); and the text, 'Brahman is Existence, Knowledge and Infinity' (Tai. U., 2.1.1). All these teach that Brahman is of the nature of Knowledge in as much as He can be defined only as Knowledge, and because also He is self-luminous.
@@ -1003,7 +1032,7 @@ The doctrine that Brahman is of the nature of knowledge is also ite appropriate,
 
 > मृत्योः स मृत्युम् आप्नोति य इह नानेव पश्यति। (बृ॰ उ॰ 4।4।19)  
 > नेह नानास्ति किञ्चन। (क॰ उ॰ 2।1।11)  
-> यत्र हि द्वैतम् इव भवति। ৷৷. तद् इतर इतरं पश्यति। ৷৷. यत्र त्व् अस्य सर्वम् आत्मैवाभूत् तत् केन किं जिघ्रेत् तत् केन कं पश्येत् (बृ॰ उ॰ 2।4।14)
+> यत्र हि द्वैतम् इव भवति। … तद् इतर इतरं पश्यति। … यत्र त्व् अस्य सर्वम् आत्मैवाभूत् तत् केन किं जिघ्रेत् तत् केन कं पश्येत् (बृ॰ उ॰ 2।4।14)
 
 इत्यादिना।
 
@@ -1017,9 +1046,10 @@ The doctrine that Brahman is of the nature of knowledge is also ite appropriate,
 इत्यादिना।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-In the texts 'He desired, "May I become many" ' (Tai. U., 2.6.1), 'It thought, "May I become many" ' (Cha. U., 6.2.3), 'It became differentiated by names and forms' - it is affirmed that Brahman thus exists of His own Will in a wonderful plurality of modes on account of His having the immovable and movable entities as His body. Conseently it is false to affirm the opposite view that the manifold entities do not have Brahman as their self in a real sense. Thus, it is the unreality of manifold existence (i.e., of entities without Brahman for the Self) that is denied in the following texts: 'He obtains death after death who sees difference here' (Ka. U., 2.4.10), 'There is nothing here that is manifold' (Ka. U., 2.4.11), 'But where there is duality, as it were, there one sees another ৷৷. but where everything has become the self ৷৷. there, by what can one see what ৷৷. who shall know which by what;' (Br. U., 4.5.15). There is also no denial of the manifoldness of modes of the Brahman resulting from His assumption of various names and forms by His will. This is established in Sruti texts such as, 'May I become manifold' (Tai. U., 2.6.1 and Cha. U., 6.2.3) etc. This manifold modality is proved to be existent in the commencement of even that passage which negates multiplicity by asserting. 'But where everything has become the self' (Br. U., 4.5.15). 'Everything deserts Him who knows everything to be apart from Him' (Br. U., 4.5.7), and 'Lo, verily, from this great Being has been breathed forth that which is Rg veda' (Ibid., 2.4.10).
+In the texts 'He desired, "May I become many" ' (Tai. U., 2.6.1), 'It thought, "May I become many" ' (Cha. U., 6.2.3), 'It became differentiated by names and forms' - it is affirmed that Brahman thus exists of His own Will in a wonderful plurality of modes on account of His having the immovable and movable entities as His body. Conseently it is false to affirm the opposite view that the manifold entities do not have Brahman as their self in a real sense. Thus, it is the unreality of manifold existence (i.e., of entities without Brahman for the Self) that is denied in the following texts: 'He obtains death after death who sees difference here' (Ka. U., 2.4.10), 'There is nothing here that is manifold' (Ka. U., 2.4.11), 'But where there is duality, as it were, there one sees another … but where everything has become the self … there, by what can one see what … who shall know which by what;' (Br. U., 4.5.15). There is also no denial of the manifoldness of modes of the Brahman resulting from His assumption of various names and forms by His will. This is established in Sruti texts such as, 'May I become manifold' (Tai. U., 2.6.1 and Cha. U., 6.2.3) etc. This manifold modality is proved to be existent in the commencement of even that passage which negates multiplicity by asserting. 'But where everything has become the self' (Br. U., 4.5.15). 'Everything deserts Him who knows everything to be apart from Him' (Br. U., 4.5.7), and 'Lo, verily, from this great Being has been breathed forth that which is Rg veda' (Ibid., 2.4.10).
 </details>
 
 <details><summary>वेङ्कटनाथः - नानात्व-निषेध-श्रुति-तात्पर्यम्</summary>
@@ -1044,6 +1074,7 @@ In the texts 'He desired, "May I become many" ' (Tai. U., 2.6.1), 'It thought, "
 न कथञ्चिद् अप्य् अवकाशो विद्यत इत्य् अलम् अति-विस्तरेण।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus there is no contradiction whatsoever among the Srutis which assert difference in essence and in nature between the conscient self, non-conscient matter and the Lord, whose body the former entities are. There is no contradiction also in the scriptural statement that they are identical. The relation of the body and the self exists at all times between the Lord and the conscient and non-conscient entities. The Sruti texts themselves establish that those entities, which constitute the body (of the Lord), acire in causal condition, a subtle state, in which they cannot be differentiated. In the effect condition they are in a gross state with names and forms, and are capable of differentiation into a multiplicity of entities as modes of the Supreme. Thus there is no room whatsoever for entertaining such doctrines which ascribe nescience to Brahman (as in Advaita), for describing the differences in Brahman as due to limiting adjuncts (as in Bhedabheda) and other tenets (Yadavaprakasa's). All these proceed from unsound logic and are in viloation of all Srutis. Let this over-long polemic be terminated here.
@@ -1064,7 +1095,360 @@ The object of this long polemical passage is to refute the Advaitic interpretati
 
 <details><summary>Govindacharya</summary>
 
-‘Listen from Me briefly, what that Kshetra is, its purpose, its mutations, its origin, its nature; and what he (Kshetrajña) is, and his powers.
+'This, the body, Kaunteya! is designated as Kshetra,[^gov_v_13_2_1] and he who knows it, as the Kshetrajña ;[^gov_v_13_2_2] so say the savants versed (in spiritual lore.)
+
+[^gov_v_13_2_1]: Kshetra = matter, body, habitat, field, place or that which is enjoyed. = Capacity, the container.
+
+[^gov_v_13_2_2]: Kshetrajñā is the soul, the knower, the conscious dweller or he who enjoys the field (Kshetra) = Informer, the contained.
+
+The Blessed Lord continued:
+
+This, the body: That, in correlated connection with which, the experiencer,-soul,-thinks, 'I am Deva,' 'I am man', 'I am corpulent', 'I am slender' etc; that which is distinct from the experiencing soul; and that which the wise who know what bodies are, assert as the field (kshetra)[^gov_13_2_1] for soul's enjoyment.
+
+[^gov_13_2_1]: Kshetra = matter, body, habitat, field, place or that which is enjoyed. = Capacity, the container.
+
+And him—who knows it (body) as composed of members (or parts i. e., divisible), or it, as an aggregated whole; who knows it in the manner of the statement: 'I know this (the body)'; who is thus the cognizer as contradistinguished from the cognized (or cognoscible) which he cognizes—the wise who know what soul is, assert as the 'knower of the field' (kshetra-jña.)[^gov_13_2_2]
+
+[^gov_13_2_2]: Kshetrajñā is the soul, the knower, the conscious dweller or he who enjoys the field (Kshetra) = Informer, the contained.
+
+It may be said that when cognition arises of objects like a pot etc, external to (ones' own) body, the cognition is of the form 'I who am Deva, or I who am man, cognize the pot etc.' implying that the cognizer is the cognizer, the soul, as correlated to an inseparable body (not I, the soul, independently of body). Admitted, but still when the soul has experience of its own body, the experience of the body itself is similar to the cognition of a pot, for, 'I cognize the pot' is equivalent to 'I cognize the body'; hence like the pot, does the body exactly stand in the place of cognized objects, external to a cognizing soul. Hence, as from a cognized pot, so from the cognized body also, the cognizer—the kshetra-jña,— is a distinct entity.
+
+To assert, however, the indiscerptible attributive character of the body to the soul, in accordance with the Law of Co-existence of Subject and Attribute (sāmānādhīkaraṇya) stands to reason in the same manner that a class—like cattle, a generic term—is an inseparable attribute (or common term) of every particular individual, say a cow or bull, falling under that generic term viz: the class, cattle.
+
+Inasmuch as the singularly unique nature of the cognizer (soul) precludes perceivability by any of the senses, the eye etc; and is only conceivable by the mind after the latter's subjection to the process of Yoga (or the practice of introspection developing the sense of intuition in the mind), the ignorant—ignorant by reason of the mere propinquity of matter—misconceive that the mere bodily configuration is itself the cognizer (soul). Thus declares a future stanza:
+
+‘The unenlightened perceive not (him) the guṇa-linked, the quitter, the dweller, the enjoyer; but they perceive, —the wisdom-eyed.’ (Gī: XV-10)
+
+Know that the Kshetrajña (soul) who in the capacity of cognizer abides in (or vivifies) all the tenements, such as those of deva, man etc, is Mine, or is that which is ensouled by Me (mad-ātmakam).
+
+From the adverb ‘also’ (api) in the expression, ‘know me also the Kshetrajña’, it is justly inferable that ‘Kshetra also is Mine’. The purport is that in the same manner as Kshetra (body) is apprehended solely as the inseparable adjunct of Kshetra-jña (soul),—by the Law of the Correlation of Subject and Predicate—so are both Kshetra and Kshetrajña to be understood as inseparably adjectival to Me as relates, according to the same Law of subject-predicate co-inherence.
+
+It will be pointed out further on that Para-brahm—Vāsudeva—is a distinct Postulate of existence, from Kshetrajña—whether the latter belong to the condition of bondage or emancipation—or Postulate defined by the terms Kshara (the perishable=matter-bound souls) and akshara (the imperishable=matter-freed souls); for it is stated:
+
+'Two-fold are the Purushas (=souls) in the world, the Kshara and the Akshara; Kshara is the sum of all existences; the constant (kūtastha) is called the Akshara.' (Gī: XV-16).
+
+'But the Best Purusha (Soul) is Another, Who is proclaimed as the Great Soul, Who, being Infinite and Sovereign, entering the triad of existences, sustains (it)' (Gī: XV-17).
+
+'Since I surpass the Kshara, and even excel the Akshara, I am reputed as Purushottama both in the world and in the Veda' (Gī: XV-18) etc.
+
+That Kshetra, the composite of (the elements) earth etc., and Kshetrajña (souls) do qualitatively constitute the body of the Blessed Lord—the Blessed Lord being their Soul—the Śrutis such as the following declare:
+
+'Who seated in the earth; Who is the Interior of the earth; Whom earth knows not; to Whom earth is body; Who in the inside of the earth rules—, He is thy Soul, Inner Ruler, Immortal'.[^gov_13_3_1]
+
+[^gov_13_3_1]: Bṛi Upº: V-7-3: 'Yaḥ pṛithivyāṃ tishṭhan &c'.
+
+'Who seated in the soul; Who is the Interior of the soul; Whom the soul knows not; to Whom the soul is body; Who in the inside of the soul rules; He is thy Soul, Inner Ruler, Immortal'.[^gov_13_3_2]
+
+[^gov_13_3_2]: Bṛi: Upº: V-7-22: 'Ya ātmani tishṭhan &c.'
+
+The reference to the Lord by the terms Kshetrajña and so on is justified in accordance with the Law of correlation of subject and predicate signifying the abidance of the Lord as the Soul of all Kshetrajñas, internally ruling them.
+
+This Law of correlated reference was seen illustrated in all the stanzas, such as:—
+
+‘Of the Ādityas, I am Vishṇu’ etc., (Gī: X-21), intervening between the general statement to that effect made in the commencement in the stanza:
+
+‘I am Ātma, Guḍākeśa! enshrined in the hearts of all beings.’ (Gī: X-20), and closing up as in such stanzas as:
+
+‘Mutable or immutable, nothing exists that without Me can exist’ (Gī: X-39);
+
+‘Abiding therein, I am in the Kosmos with but a fraction (of Me).’ (Gī: X-42).
+
+I esteem that knowledge, then, as worth knowing viz, the knowledge concerning the distinction between Kshetra and Kshetrajña; and the knowledge that I am their Soul.
+
+Now, some interpret the passage: ‘know the Kshetrajña also as Me,’ to establish unity (or identity) by the Rule of Common Reference. In that case, then, of having to postulate a unic existence, viz: Īśvara, the fact that through, ignorance, He is in the position of a Kshetrajña(=cognizer, implying duality, viz: cognizer and cognized), has to be acknowledged; and that the inculcation of identity is to dispel this ignorance. (The explanation is that) the ignorance due to the imagined (dual) condition as Kshetrajña is dispelled by the precepts of such highly trusty elders as the Blessed Lord, just as by the precept of a trusty elder, teaching ‘this is rope, not snake’, the fancied notion of snake disappears.
+
+Such (interpreters) have to be questioned thus:
+
+(1). Is this Teacher, the Blessed Lord Vāsudeva, the Supreme Īṣvara, One whose ignorance has disappeared by the realization effected of soul-reality?, or is He not such an One?
+
+(2). If He be One Whose ignorance has disappeared on the dawning of soul-illumination, then to imagine that which is adjunct-less (nirviśesha), and which is purely essentially chit (=consciousness) is to imagine a contrary reflection (i.e., imagining a duality in an essential monity) which is objectionable, such as the existence of a duality like Kaunteya (=Arjuna) etc. In that case where too, is there any occasion for such a procedure as the imparting of instruction to them (Arjuna and so on)?
+
+(3). If He is not admitted as such an One (read 2), then no soul-illumination has dawned on him, and therefore ignorance remains undispelled! Then because He is Himself ignorant, whence his fitness to impart soul-knowledge?
+
+Is it not indeed stated elsewhere that:—
+
+'The wise (jñānis)—the seers of truth—shall teach thee wisdom., etc (an explicit declaration of the truth of duality)? (Gī: IV-34).
+
+Hence, all polemics of this nature, opposed as they are to all Śrutis and Smṛitis, Itihāsas and Purāṇas, logic and their own averments,—so rife in order to impose on the world—deserve not to be entertained.
+
+The real philosophy of existence lies in the assertions which the Śrutis make of the distinctive characteristics of (1) 'the experienced,' inherent in the nature of inert matter-stuff (achit), of (2) 'the experiencer,' inherent in the nature of soul-stuff (chit) and of (3) 'the Dictator, inherent in the nature of Para-brahm (or the Supreme Spirit.) Some of the Śrutis which so declare are:—
+
+'From this (matter), the Charmer (Māyi) creates this Kosmos; in which another (soul) is by (His) magic power confined’.[^gov_13_3_3]
+
+[^gov_13_3_3]: Śvet: Up: IV-9: Asmān Māyī sṛijate viṣvam etat tasmīmṣ-ch-ānyo māyayā sanniruddhaḥ’.
+
+‘Know the magic power (māyā) to be verily matter (prakṛiti); as for the Charmer, He is the Great Lord’[^gov_13_3_4].
+
+[^gov_13_3_4]: Śvet: Up: IV-10 ‘Māyāntu prakṛitim vidyān Māyinam tu Maheṣvaram’.
+
+‘The perishable (kshara) is matter (pradhāna), the imperishable (akshara) is the immortal enjoyer (the soul) and the Lord (God) alone rules (both) matter and soul’.[^gov_13_3_5]
+
+[^gov_13_3_5]: Śvet: Up: I-10: ‘Ksharam pradhānam amṛitāksharam haraḥ, ksharātmānāv īṣāte Deva Ekaḥ’.
+
+(Here, amṛit-āksharam haraḥ, stands for the enjoyer viz: the soul. The soul is called haraḥ, because it is he who is capable of seizing (=harati) on matter—the enjoyed—as enjoyer thereof).
+
+‘He (God) is the Cause, is the Lord of the lord of the (bodily) organs (=Lord of the soul); to Him there is no other Lord Progenitor above[^gov_13_3_6];—He is the Master of matter (pradhāna) and soul (kshetrajña); He is the Lord of qualities.[^gov_13_3_7]
+
+[^gov_13_3_6]: Śvet: Up: VI-2: Sa kāraṇam karaṇādhipādhipo, na ch-āsya kaṣchit janitā, na ch-ādhipaḥ’.
+
+[^gov_13_3_7]: Śvet: Up: ‘Pradhāna-kshetrajña-patir guṇeṣaḥ’.
+
+‘The Master of the Kosmos, the Lord of the soul, the Eternal, the Blessed, the Unfailing’.[^gov_13_3_8]
+
+[^gov_13_3_8]: Tait: Nāra: Up: XI-1; Patim viṣvasy-ātmeṣvaram sāṣvatam ṣivam achyutam.’
+
+‘The Knower (God), the not-Knower (soul) are two; both are unborn; the One is Lord, the other is non-lord.’[^gov_13_3_9]
+
+[^gov_13_3_9]: Śvet: Up: I-9; ‘Jñājñau dvāv-ajāv-īṣanīṣau.’
+
+‘The eternal (God) of the eternals (souls), the Intelligent of the intelligents, the One above the many,—Who grants desires’.[^gov_13_3_10] 'Knowing the experiencer (soul), the experienced (matter) and the Dictator (God) etc.'[^gov_13_3_11]
+
+[^gov_13_3_10]: Śvet: Up: VI-13; and Kaṭh Up: V-13; ‘nityonityānām etc.’
+
+[^gov_13_3_11]: Śvet: Up°: i-12; 'Bhoktā bhogyam Preritāram etc.'
+
+'Knowing the soul and the Guide as distinct, and then by serving Him, he (the soul) reaps immortality from Him.'[^gov_13_3_12]
+
+[^gov_13_3_12]: Śvet: Up°: i-6; Pṛithag ātmānam Preitāram etc.'
+
+'Of them, the other (soul) eats of the ripe fruit of karma (svādu pippalam), but the other (God) eats not and shines everywhere.'[^gov_13_3_13]
+
+[^gov_13_3_13]: Śvet: Up°: iv-6, and Muṇḍ Up°: iii-1-1; 'Tayor anyaḥ pippalam svādv atti etc.'
+
+'Verily one unborn (bound soul) lovingly tastes of the one unborn (matter)—red (=light=fluids), white(=water=liquids) and black (=food=solids),—and the latter (matter) begets, in answer to his wishes (sarūpām), manifold progeny; and one unborn (freed soul), discards her (matter) after tasting of her delights.'[^gov_13_3_14]
+
+[^gov_13_3_14]: Śvet: Up°; Tait: Nārā: x-5. 'Ajām ekām lohita-śukla-kṛishṇām etc.'
+
+'This earth (=matter=gauḥ) is beginningless, endless, is the mother having all creatures in its womb'[^gov_13_3_15]
+
+[^gov_13_3_15]: Mantra or Māntrika: Up°: I 'Gaur anādyantavatī sā etc.'
+
+'Dwelling on the same tree (with the Supreme Soul) the deluded soul (the individual soul), immersed (in the relations of the world) is grieved without having a Lord; but when it sees the other, the Lord—the Lovingly Worshippable, the Different (from all wordly relations)—and His glory, then does its (soul's) grief cease'[^gov_13_3_16] etc., ad libitum. Also Stanzas in the Gītā itself, such as those that follow, are ad rem. For example:—
+
+[^gov_13_3_16]: Śvet: Up°: iv-7; Muṇḍ: Up°: 'Samāne vṛikshe purusho nimagno etc.'
+
+‘But this is inferior; know My other Nature, superior—the Jīva (=soul)’ (Gī: VII-5).
+
+‘All creatures, Kaunteya! go into My Nature (=matter), at the end of a Kalpa. Again do I emit them at the beginning of a Kalpa.’ (Gī: IX-7).
+
+‘Again and again do I, resorting to My Nature, emit all this sum of beings, lying helpless in the power of Nature.’ (Gī: IX-8).
+
+‘By Me, the Superintendent, (it)begets all mutables and immutables. Indeed is this the reason, Kaunteya! that the Kosmos turns.’ (Gī: IX-10).
+
+‘Nature as well as Spirit, know, are both beginningless.’ (Gī: XIII-19).
+
+‘The vast brahm (=matter) is My womb, into which I sow the germ (=soul). Thence comes, Bhārata! the birth of all beings.’ (Gī: XIV-3); and so on.
+
+The meaning of the last quoted verse is:
+
+‘The womb (or source or cause) of the Kosmos, this vast extended (=matter-stuff) is Mine, called prakṛiti (=substance), the subtle of the elements, the inert thing (achit.) Into this, I unite the embryonic germ called the chetana (or chit=the conscious entity). Thereafter, from this compound alone of animate and inanimate substances—created by My will—all creatures, from deva down to a tree, confined in matter (achit), are produced.
+
+The term brahma as signifying this primal rudiment of elements (=root-matter) is evident from the Śruti:
+
+‘From Him (His will), this brahma (=unmanifested Kosmos) and the ‘name-form-food’ (=manifested Kosmos), are born.’[^gov_13_3_17]
+
+[^gov_13_3_17]: Muṇḍ: Up°: I-1-9: ‘Tasmād etat brahma’ etc.,
+
+Similarly, Śrutis asseverate that the Intelligents (chit) and non-Intelligents (achit), in all conditions and existing in the relation of ‘experiencer’ and ‘the experienced,’ constitute the body of the Supreme Spirit, and subject to His Will stand to him in indissoluble attributive relation ; and that the Supreme Spirit is their Soul. (In other words, God is the Subject of the matter-and-soul Predicates). Some of the Śrutis are quoted below for reference:
+
+'Who seated in the earth, Who is the Interior of the earth; Whom earth knows not; to Whom earth is body; Who in the inside of the earth rules; He is thy Soul, Inner Ruler, Immortal.'[^gov_13_3_18] Commencing thus, the Śruti closes by saying:
+
+[^gov_13_3_18]: Bṛi: Up°: V-7-3. 'Yaḥ pṛithivyām tishṭhan etc.'
+
+'Who seated in the soul; Who is the Interior of the soul; Whom the soul knows not; to Whom the soul is body; Who in the inside of the soul rules; He is thy Soul, Inner Ruler, Immortal.'[^gov_13_3_19]
+
+[^gov_13_3_19]: Bṛi: Up°: V-7-22. 'Ya ātmani tishṭhan etc.'
+
+Another Upanishat, also commencing by declaring:
+
+'Who, moving in the interior of the earth; to Whom earth is body; Whom the earth knows not,'[^gov_13_3_20]
+
+[^gov_13_3_20]: Subā: Up°: vii. 'Yaḥ pṛithivīm antare sañcharan etc.'
+
+'Who, moving in the interior of akshara (=soul), to Whom, akshara is body; whom akshara knows not,'[^gov_13_3_21]
+
+[^gov_13_3_21]: Subā; Up°: vii. 'Yo'ksharam antare sañcharan etc.,
+
+'Who, moving in the interior of mṛityu (=root-matter) to whom mṛityu is body; whom mṛityu knows not,'[^gov_13_3_22] etc., finishes up by saying:
+
+[^gov_13_3_22]: Subā: Up°: 'Yo mṛityum antare sañcharan etc.'
+
+'He is the Inner Soul of all beings, the Sinless, the Divine, the only Lord, Nārāyaṇa.'[^gov_13_3_23]
+
+[^gov_13_3_23]: Subā: Up°: vii. 'Esha sarvabhūt-āntar-ātma Divyo Deva Eko Nārāyaṇaḥ.'
+
+(The term mṛityu in the above quoted Upanishat, connotes the subtle state of the inanimate (achit) substance, known by the appellation of tamas).
+
+In the same Upanishat again, it is further stated: 'The unmanifest (avyakta) merges into the imperishable (akshara) and akshara into tamas'[^gov_13_3_24] and so on.
+
+[^gov_13_3_24]: Sub.t: Up°: ii. 'Avyaktam akshara etc.'
+
+Elsewhere also it is asserted thus:—
+
+'Penetrating within, the Ruler of creatures, the all-Soul.'[^gov_13_3_25]
+
+[^gov_13_3_25]: Tait: Āraṇ: iii-10. 'Antaḥ pravishṭas śāstā janānām etc.'
+
+Similarly, there are Śrutis which undertake to explicitly impress the truth that the Supreme Spirit alone is the Subject, predicated by the compound body of sentient and insentient elements existing in all conditions; and that He alone is existent as the potential as well as the actual Kosmos. Some of them are cited here:
+
+'This Sat (=existence=God) alone, O Somya (=amiable disciple), was in the beginning, the One Only, the Secondless.[^gov_13_3_26] . . . . . ' That willed: "May I be many!" "May I multiply." It created light (=tejas).[^gov_13_3_27] So begins one Śruti, and closes thus:—
+
+[^gov_13_3_26]: Chh: Up°: vi-2-1. 'Sad eva Somya etc.'
+
+[^gov_13_3_27]: Chh: Up°: vi 2-3. 'Tad aikshata bahu syām etc.'
+
+'In Sat (=Existence) O Somya! has all this offspring (creation) its Root, Sat is its Support, and Sat is its Rest.'[^gov_13_3_28]
+
+[^gov_13_3_28]: Chh: Up°: vi-8-6. 'San-mūlās Somy emās sarvāḥ etc.'
+
+'All this (=the real Kosmos) is ensouled by It (Sat): That is true; That is the Soul; That, O Śvetaketu! thou art.'[^gov_13_3_29]
+
+[^gov_13_3_29]: Chh: Up°: vi-8-7. 'Aitad ātmyam idam sarvam etc.'
+
+In another place, similarly, beginning with:
+
+"He willed: 'May I be manifold!', 'May I procreate' etc." So did He meditate; meditating, He created all this,[^gov_13_3_30] closes by stating:
+
+[^gov_13_3_30]: Tait: Āraṇ: ii-6-2. 'So2kāmayata bahusyām etc.'
+
+'Both the constant (=satyam=soul) and the variant (=anṛitam=matter) became the Truth (=Satyam=God).[^gov_13_3_31]
+
+[^gov_13_3_31]: Tait: Āraṇ: ii-6-3. 'Satyañ chānṛitañ cha.'
+
+The above passage confirms what, in another Upanishat (Chhāndogya), is sung in the same strain viz:—
+
+'Hanta! with this life-soul (=jīvena ātmanā=jīvātmanā), do I interpenetrate these three devatas (=material principles: fire-water-earth), and manufacture names and forms;'[^gov_13_3_32] showing the distinction in essence subsisting between the three substantia, viz: chit (=soul), achit (=matter) and Īṣvara (=God).
+
+[^gov_13_3_32]: Chh: Up°: vi-3-2. 'Hanta2 ham tvā etc' imās tisro devatâ etc.'
+
+The Taittirīya-Upanishat itself declares likewise:
+
+'After creating it (=the composite Kosmos of chit and achit), He (God) entered into it; and entering it, became both the non-mutatory (=Soul) and the mutatory (=matter) ..........., the (one) conscious, the (other) unconscious; the (one) constant, the (other) variable—became the Truth (=God).'[^gov_13_3_33]
+
+[^gov_13_3_33]: Tait: Up°: II-6-2. 'Tat sṛishṭarhi etc,'
+
+From the agreement in sense between the Chhāndogya-text viz:
+
+'With this life-soul (=jīvātma) do I enter into (these three devatas)'[^gov_13_3_34] etc. and the Taittirīya-text: viz.,
+
+[^gov_13_3_34]: Chh: Up°: vi-3-2. 'Hanta2 ham tvā etc' imās tisro devatâ etc.'
+
+'(He), entering it, became both the changeless (=soul) and the changeful (=matter) ...........the conscious and the unconscious'[^gov_13_3_35] etc; as proving the ensoulment of jīva (soul) by Brahm (God), it is seen that the principle intended to be established throughout is the principle of Immanent Co-existence as in the relation of soul and body.
+
+[^gov_13_3_35]: Tait: Up°: II-6-2. 'Tat sṛishṭarhi etc,'
+
+The manufacturing of names and forms is of this (the aforesaid) description; which is further confirmed by another Upanishat also:
+
+'Whereas this verily was (before) unfashioned (avyākṛitam), and which(He now) fashioned into names and forms'[^gov_13_3_36]
+
+[^gov_13_3_36]: Bṛi: Up°: iii-4-7 'Taddhedam
+
+Hence, since the Supreme Spirit alone, with chit and achit correlated to Him as body, is the One Principle, the Cause,—when chit and achit are in subtle condition,—and the Effect,—when chit and achit are in manifested condition. Hence, admitting the identity of Cause and Effect, our position 'that knowledge of Cause is knowledge of Effect ergo, 'that knowledge of the One is the knowledge of all,' is tenable.
+
+In the text: 'Hanta! with this life-soul (=jīvātma), do I enter into these three devatas, and make names and forms,'[^gov_13_3_37] the expression 'three devats' indicate all achit-substance en masse, and that fashioning 'names and forms' is by the medium of life (jīva=soul), the soul of the latter being God Himself. From this it is evident that all names which are sound-symbols do all have reference to the 'Supreme-Soul, adjectivated by matter and soul. Hence the Rule of the identity of substance with its adjuncts finds its primary application in that terms signifying the Supreme Spirit in His causal mode, have reference to terms signifying his mode as effect.
+
+[^gov_13_3_37]: Chh Up⁰: vi-3-2. 'Hantāham imās tisro devatā etc'
+
+Hence since Brahm Itself is the Cause, with soul and matter as Its modes in subtle state, and Brahm Itself the Effect with soul and matter as Its modes in gross state, Brahm may be said to be the Material Cause of the Kosmos. Though Brahm is the Material Cause, that Cause is the Compound (Brahm), and hence no intermingling in their essences, of the triune elements: soul, matter and Brahm, need be supposed. Our assertion therefore that Brahm is the Material Cause of the Kosmos is most tenable.
+
+As in the case of a colored cloth, the material cause of which, say, is the combination of white, black and red threads,—though the cloth is a single substance considered as a whole, yet the qualities, whiteness etc., are confined to just those parts of the whole, where white threads etc., may happen to occur, so, when the compound of matter, soul and God is declared to be the Material Cause, yet in the Effect of that Cause, viz : the Kosmos, there is no confusion of the distinctive characteristics of 'the experiencer,' 'the experienced' and 'Director' which severally pertain to the three distinctive principles,—combining to produce a kosmic effect—of matter, soul and God. But there is a difference, that in the case of the cloth—cited as analogy—the several (colored) threads are capable of being separated, whereas since matter and soul in every and any condition, ever constitute the body of the Supreme Spirit, it is a case where with the indiscerptible attributive character of matter and soul and substantive character of God, it is a Compound Unity. Hence the Supreme Purusha alone so adjectivated by matter and soul, is both the Cause and the Effect; and Supreme Purusha alone is thus He, Whom every verbal symbol ultimately connotes.
+
+As for the differences in the components of this compound, and their non-interchangeable character, the analogy (of the cloth) holds good.
+
+When the case stands thus, it is evident that though Parabrahm enters into the effect,—since there is no transformation of his essential nature therein, there is no transmutation of his substantial character.
+
+That He is Effect is tenable by reason of His being the Soul of the effect, for what is effect but a change of mode?
+
+The contention of 'Brahm devoid of qualities' (= nirguṇa-vāda), is justified. when it is taken to mean that Brahm is devoid of sinful qualities. (It means that when for example Brahm is said to be sin-less it does not necessarily follow that He has no virtues or no attributes whatever). For, certain Śruti passages declare :— '(He is) destitute of sin, of decrepitude, of death, of affliction, of hunger, of thirst'.[^gov_13_3_38] After thus oppugning imperfections (or sinful qualities) to Brahm, the Śruti immediately next declares:—
+
+[^gov_13_3_38]: Chh: Up°: VIII-1-5. 'Apa.. hata-pāpmā etc.'
+
+'(He is) the Fulfilled of desires (= All-sufficient or Self-sufficient), the Possessed of Infallible will'[^gov_13_3_39] etc., thus ascribing virtues (or good qualities) to Brahm; and establishes affirmatively here what elsewhere (in the Śrutis) was generally negatively established that 'devoid of qualities' means the 'negation of evil qualities.'
+
+[^gov_13_3_39]: Chh: Up°: VIII-1-5. 'Satya kāmas satya-saṅkalpaḥ etc.'
+
+Next, the controversy 'that Brahm's nature is mere consciousness (not conscious entity)' becomes intelligible on the ground that Brahm Who is Omniscient, Omnipotent, Opposed to vices and Endowed with Virtues etc., can be aptly defined by the fact of his being endowed with the primary attribute of consciousness, chiefly characterizing Him, the Self-Illuminated.
+
+Śrutis such as: 'Who is Omniscient and All-wise'[^gov_13_3_40];
+
+[^gov_13_3_40]: Mund: Up°: II-2-7. Yas sarvajñas etc.'
+
+'It is heard that His Transcendant Power is manifold, and His natural (attributes of) Wisdom, Energy, Work etc.'[^gov_13_3_41] 'Oh (disciple)! By what is the All Knower to be Known?'[^gov_13_3_42] etc., proclaim Him as the Wise or the Conscious (Being); etc.
+
+[^gov_13_3_41]: Śvet: Up°: IV-8. 'Parās.sya śaktiḥ etc.'
+
+[^gov_13_3_42]: Bri: Up°: IV-4-14. 'Vijñātāram are etc.'
+
+Śrutis such as:
+
+'(He is) Truth, Wisdom,' etc.[^gov_13_3_43], proclaim His being essentially Wise (etc), inasmuch as He is definable as permeated by Wisdom (or Knowledge or Consciousness), and as being essentially Self-Effulgent.
+
+[^gov_13_3_43]: Tait: Up°: II-1-1. 'Satyam jñānam etc.'
+
+Śrutis such as:
+
+“He willed: ‘May I be manifold,”[^gov_13_3_44]
+
+[^gov_13_3_44]: Tait: Upᵒ: II-6-2. ‘So2 kāmayata etc:’
+
+“He contemplated: ‘May I be many,”[^gov_13_3_45]
+
+[^gov_13_3_45]: Chh: Upᵒ: VI-2-3. ‘Tad-aikshata etc.’
+
+‘He fashioned it into names and forms;’[^gov_13_3_46]
+
+[^gov_13_3_46]: Bṛi: Upᵒ: III-4-7. ‘Tan-nāma-rūpābhyām etc.’
+
+‘Oh (disciple)! When, indeed, the Spirit is seen, is heard, is meditated, is understood, all this becomes known;’[^gov_13_3_47]
+
+[^gov_13_3_47]: Bṛi: Upᵒ: VI-5-6. ‘Ātmani khalv-are etc.,
+
+‘All that is to be rejected where all is seen save Ātma;’[^gov_13_3_48]
+
+[^gov_13_3_48]: Bṛi: Upᵒ: VI-5-7. ‘Sarvam tam parādāt etc.’
+
+‘What is Rig-veda but verily the breathings of this Great Being;’[^gov_13_3_49] show that Brahm alone is, by His Self-will, existent in the forms of movable and inmovable (Objects).
+
+[^gov_13_3_49]: Bṛi: Upᵒ: VI-5-11 ‘Tasya ha ā etc.’
+
+Again, that manifold existence without Brahm as Soul is an unreality,—(i, e. in other words, any Multeity that could be supposed to exist without the Unity (Brahm) is a non-entity, or that anything could have a self-existence independent of Brahm),—is the declaration of such Śrutis as:
+
+‘Who perceives Here (in Brahm) the least diversity, deserves the death of death (=doom of saṃsāra)’;[^gov_13_3_50]
+
+[^gov_13_3_50]: Bṛi: Upᵒ: IV-4-19. and Kaṭh Upᵒ: IV-10-11. ‘Mṛityos sa mṛityum etc.’
+
+‘Not Here (in Brahm) is the least diversity,’[^gov_13_3_51]
+
+[^gov_13_3_51]: Bṛi: Upᵒ: VI-4-19. and Kaṭh Upᵒ: IV-10-11. ‘Neha nānā2 sti etc.’
+
+‘Where it may appear to be duality;’[^gov_13_3_52]
+
+[^gov_13_3_52]: Bṛi: Upᵒ: VI-5-15. ‘Yatra hi dvaitam etc.’
+
+‘That as other, the other sees; but where to him all is Soul, who (else) is by what (else) seen?’[^gov_13_3_53]; etc.
+
+[^gov_13_3_53]: Bṛi: Upᵒ: VI-5-15. ‘Tad itara itaram etc.’
+
+Nor is the multiplicity of modes of Brahm, asserted by such Śrutis, as: ‘May I be many!, may I procreate!’[^gov_13_3_54]—showing the assumption by Brahm, by His own will of many names and forms,—denied; for that such is the case has been established at the commencement itself of the Śruti passages, in the midst of which occurs the apparent contrary statement: ‘But where to him all is Soul,’ etc,[^gov_13_3_55] those passages being: ‘All that is to be rejected where all is seen save Ātma’[^gov_13_3_56] ‘What is Ṛig-Veda but verily the breathings of this Great Being’,[^gov_13_3_57] etc. Thus by the Śrutis themselves we see established (1) the essential (or substantial) differences amongst the Categories of chit, achit and Īśvara (or the soul, matter and God); (2) the attributive (or qualitative) differences amongst them; (3) the Law of Cause and Effect; (4) the Relativity of Cause and Effect, etc, and thus a harmony is established amongst all the Śrutis by the Śrutis themselves. Hence there is not the least room for entertaining such doctrines as those of ‘Brahm-nescience’[^gov_13_3_58] (Brahm-ajñāna-vāda) ‘Brahm-difference due to limitations’,[^gov_13_3_59] (Aupādhika-brahma-bheda-vāda) and other similar tenets based on fallacy and opposed to the spirit of the Śrutis; and hence let us take leave of further controversy.
+
+[^gov_13_3_54]: Chh: Upᵒ: VI-2-3. ‘Bahu syām prajāyoga etc.’
+
+[^gov_13_3_55]: Bṛi: Up°: vi-5-15. ‘Yatra tv-asya etc.’
+
+[^gov_13_3_56]: Bṛi: Up°: vi-5-7. ‘Sarvam tam, parādāt etc.’
+
+[^gov_13_3_57]: Bṛi: Up°: vi-5-11. ‘Tasya ha vā etasya etc.’
+
+[^gov_13_3_58]: This is what is called the Brahm-ājñāna-vāda; or Brahm seeming dual through ignorance. (Vide commty: II. 12. Bh: Gi.)
+
+[^gov_13_3_59]: This is what is called Aupā-dhika-Brahma-bheda-vādā; or Brahm become dual on account of limiting conditions. 3. This is Śankara's doctrine, 4. This is Yādava-bhāskara doctrine (vide commentary to II. 12).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, born in the Bharatha VamSa), also know that I (Bhagavaan Sri-Krishna) is the Kshethrajna (knower of the Field) in all the Fields (as Antharyaami). In My view, that knowledge of the Field and the about the actual knower of the Field is the Real-Knowledge (Jnaana).
+
+(Also that, in all bodies, the Self who is the Knower is also Me, Bhagavaan Sri-Krishna . All Sruthi texts are repeatedly saying the same: BRuhadhaaraNyaka-Upanishat 3-7-3 says: He who is in the Earth and the Earth does not know, is the Inner-Controller – यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद यस्य पृथिवी शरीरं यः पृथिवीम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥. BRuhadhaaraNyaka-Upanishat 3-7-22 also states: He who is residing in the Self as the Super-Self within, whose Body is the Self, is the Inner-Controller and the Immortal-Self – यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानꣳ शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥. SwethaaSwathaara-Upanishat 4-9 and 4-10 also declares that the Possessor of Maaya – Bhagavaan Sri-Krishna, projects this world in which the individual Self is encircled by that Maaya. That Maaya is the PrakRuthi and the Possessor of this Maaya is the Supreme Lord Sriman-Narayana – छन्दांसि यज्ञाः क्रतवो व्रतानि भूतं भव्यं यच् च वेदा वदन्ति । अस्मान् मायी सृजते विश्वम् एतत् तस्मिंश् चान्यो मायया सन्निरुद्धः ॥4-9॥ मायां तु प्रकृतिं विद्यान् मायिनं च महेश्वरम् । तस्यावयव-भूतैस् तु व्याप्तं सर्वम् इदं जगत् ॥4-10॥. SwethaaSwathaara-Upanishat 1-10 also declares that the Supreme Lord Sriman-Narayana is the Supreme Ruler of the perishable PrakRuthi and the imperishable Self - क्षरं प्रधानम् अमृताक्षरं हरः क्षरात्मानाव् ईशते देव एकः । तस्याभिध्यानाद् योजनात् तत्त्व-भावाद् भूयश् चान्ते विश्व-माया-निवृत्तिः ॥. SwethaaSwathaara-Upanishat 6-9 also declares: the Supreme Lord Sriman-Narayana is the Cause, the Supreme Lord and the Lord of all the Senses and He has No creator and No other lord to control Him – न तस्य कश्चित् पतिर् अस्ति लोके न चेशिता नैव च तस्य लिङ्गम् । स कारणं करणाधिपाधिपो न चास्य कश्चिच् जनिता न चाधिपः ॥. SwethaaSwathaara-Upanishat 6-16 also declares that the Supreme Lord Sriman-Narayana is the Lord of PrakRuthi, the Individual Self and the Lord of all GuNa-s – स विश्व-कृद् विश्व-विद् आत्म-योनिर् ज्ञः काल-कालो गुणी सर्व-विद् यः । प्रधान-क्षेत्र-ज्ञ-पतिर् गुणेशः संसार-मोक्ष-स्थिति-बन्ध-हेतुः ॥. SwethaaSwathaara-Upanishat 1-9 also declares that the Supreme Lord Sriman-Narayana is the all-knowing Lord who is Omnipotent and the unknowing individual Self is Not Omnipotent and both are Unborn - ज्ञाज्ञौ द्वाव् अजाव् ईशानीशाव् अजा ह्य् एका भोक्तृ-भोग्यार्थ-युक्ता । अनन्तश् चात्मा विश्व-रूपो ह्य् अकर्ता त्रयं यदा विन्दते ब्रह्मम् एतत् ॥. SwethaaSwathaara-Upanishat 6-13 also declares that the Supreme Lord Sriman-Narayana is the unchanging among the changing, the Intelligent among the intelligents and the Only One who grants the desires of all – नित्यो ऽनित्यानां चेतनश् चेतनानाम् एको बहूनां यो विदधाति कामान् । तत्-कारणं साङ्ख्य-योगाधिगम्यं ज्ञात्वा देवं मुच्यते सर्व-पाशैः ॥. Mundaka-Upanishat,3-1-1,and SwethaaSwathaara-Upanishat 4-6 says that there are two birds on the same tree. Of these two, one eats the sweet Pippala fruits and the other shines in all His Splendour, without eating those fruits…., - द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते । तयोर् अन्यः पिप्पलं स्वाद्व् अत्त्य् अनश्नन्न् अन्यो अभिचाकशीति ॥ Also Mundaka-Upanishat,1-1-9 states that: From Him are produced Brahma, as also the world of matter – PrakRuthi, Soul – Chethana-s having name, form etc.., - तपसा चीयते ब्रह्म ततो ऽन्नम् अभिजायते । अन्नात् प्राणो मनः सत्यं लोकाः कर्मसु चामृतम् ॥ In Thaiththiriiya Upanishat, 2-6-1, it is said that He created it, He entered into it, He became Sat, Thyath, he became Chethana and Achethana, both Sathya and Anrutha … तत् सृष्ट्वा । तद् एवानुप्राविशत् । तद् अनुप्रविश्य । सच् च त्यच् चाभवत् । निरुक्तं चानिरुक्तं च । निलयनं चानिलयनं च । विज्ञानं चाविज्ञानं च । सत्यं चानृतं च सत्यम् अभवत् । यद् इदं किञ्च । तत् सत्यम् इत्य् आचक्षते । तद् अप्य् एष श्लोको भवति ॥).
 </details>
 </details>
 
@@ -1075,2726 +1459,3631 @@ The object of this long polemical passage is to refute the Advaitic interpretati
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥13.3॥ --,**क्षेत्र-ज्ञं** यथोक्त-लक्षणं **चापि मां** परमेश्वरम् असंसारिणं **विद्धि** जानीहि।  
+॥13.3॥ --,**क्षेत्र-ज्ञं** यथोक्त-लक्षणं **चापि मां** परमेश्वरम् असंसारिणं **विद्धि** जानीहि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+13.3 Ca api, and; viddhi, understand; mam, Me, the supreme God who is transcendental; to be the ksetrajnam, 'Knower of the field' with the characterisitics noted above; sarva-ksetresu, in all the fields.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+॥13.3॥ इस प्रकार कहे हुए क्षेत्र और क्षेत्रज्ञ क्या इतने ज्ञानसे ही जाने जा सकते हैं इसपर कहते हैं कि नहीं --, तू समस्त क्षेत्रोंमें उपर्युक्त लक्षणोंसे युक्त क्षेत्रज्ञ भी मुझ असंसारी परमेश्वरको ही जान।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥13.2॥ दृश्यानां दुःखादीनां भेदकानां यावद्-देह-भाविनामनात्म-धर्मत्व-सिद्धये द्रष्टारं देहाद् अन्यम् उक्त्वा साङ्ख्यानाम् इव  
+तन्-मात्रेण मुक्ति-निवृत्तये तस्य सर्व-देहेष्व् ऐक्योक्ति-पूर्वकं स्वेन परमार्थेनाक्षरेणैक्यं वृत्तम् अनूद्य प्रश्नद्वारा दर्शयति -- **एवम् इत्य्-आदिना।** यथोक्त-लक्षणं दृश्याद् देहान् निष्कृष्टं द्रष्टारमित्यर्थः। चापीति निपातौ जीवस्याक्षरत्व-ज्ञानस्य देहाद् अन्यत्व-ज्ञानेन समुच्चयार्थौ भिन्नक्रर्मौ न क्षेत्रज्ञं साङ्ख्य-वद् दृश्याद् अन्यम् एव विद्धि किंतु मां चापि विद्धीति संबध्येते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मुऩ्बु कूऱप्पट्ट लक्षणङ्गळुडऩ् कूडिय क्षेत्रक्ञऩा किय ऎऩ्ऩै संसारमऱ्ऱ परमेच्वरऩाग अऱि। ऎन्द क्षेत्तिरक् ञऩ् पिरह्मा मुदल् स्तम्बम् वरैयिलुम् उळ्ळ ऎल्ला सरीरङ्गळिलुम् (क्षेत्तिरङ्गळिलुम्) उबादिगळाल् वेऱुबट्टु इरुक्कुम् अन्द पुरुषऩ् (क्षेत्तिरक्ञऩ्) उबादिबेद मऱ्ऱवऩ्, सत्, असत् मुदलिय सप्तङ्गळुक्कुम् मऩदिल् उळ्ळ ऎण्णङ्गळुक् कुम् ऎट्टादवऩ् ऎऩ्बदु अबिप्पिरायम्।
+
+</details>
+
+</details>
+
 **सर्व-क्षेत्रेषु** यः क्षेत्र-ज्ञः ब्रह्मादिस्तम्बपर्यन्तानेक-क्षेत्रोपाधि-प्रविभक्तः;  
-तं निरस्त-सर्वोपाधि-भेदं सद्-असद्-आदि-शब्द-प्रत्ययागोचरं विद्धि इति अभिप्रायः।  
+तं निरस्त-सर्वोपाधि-भेदं सद्-असद्-आदि-शब्द-प्रत्ययागोचरं विद्धि इति अभिप्रायः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea is this: Know the 'Knower of the field'- who has become diversified by limiting adjuncts in the form of numerous 'fields' ranging from Brahma to a clump of grass-as free from differentiations resulting from all the limiting adjuncts, and as beyond the range of such words and ideas as existece, nonexistence, etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अर्थात् समस्त शरीरोंमें जो ब्रह्मासे लेकर स्तम्बपर्यन्त अनेक शरीररूप उपाधियोंसे विभक्त हुआ क्षेत्रज्ञ है; उसको समस्त उपाधिभेदसे रहित एवं सत् और असत् आदि शब्दप्रतीतिसे जाननेमें न आनेवाला ही समझ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यः सर्व-क्षेत्रेष्व् एकः क्षेत्रज्ञस्तं माम् एव विद्धीति संबन्धं सूचयति -- **सर्वेति।** तत् तत्-क्षेत्रोपाधिक-भेद-भाजस्तत्तच्छब्दधीगोचरस्य कथं तद् विपरीत-ब्रह्मत्वधीरित्याशङ्क्याह -- **ब्रह्मादीति।**
+
+</details>
+
+</details>
 
 हे **भारत;** यस्मात् क्षेत्र-क्षेत्रज्ञेश्वर–याथात्म्य-व्यतिरेकेण न ज्ञान-गोचरम् अन्यत् अवशिष्टम् अस्ति;  
 तस्मात् **क्षेत्र-क्षेत्र-ज्ञयोः** ज्ञेय-भूतयोः **यत् ज्ञानं**  
 क्षेत्र-क्षेत्रज्ञौ येन ज्ञानेन विषयी-क्रियेते; **  
-तत् ज्ञानं** सम्यग्-ज्ञानम् इति **मतम्** अभिप्रायः **मम** ईश्वरस्य विष्णोः॥ 
+तत् ज्ञानं** सम्यग्-ज्ञानम् इति **मतम्** अभिप्रायः **मम** ईश्वरस्य विष्णोः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+O scion of the Bharata dynasty, since there remains nothing to be known apart from the true nature of the field, the knower of the field and God, therefore; tat, that; is jnanam, Knowledge, right knowledge; yat, which; is the jnanam, knowledge; ksetra-ksetrajnayoh, of the field and the knower of the field-which are the two knowables-, and by which Knowledge the field and the knower of the field are made objects of knowledge.  This is mama, My, God Vishu's; matam, opinion.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे भारत जब कि क्षेत्र; क्षेत्रज्ञ और ईश्वरइनके यथार्थ स्वरूपसे अतिरिक्त अन्य कोई ज्ञानका विषय शेष नहीं रहता; इसलिये ज्ञेयस्वरूप क्षेत्र और क्षेत्रज्ञका जो ज्ञान है -- जिस ज्ञानसे क्षेत्र और क्षेत्रज्ञ प्रत्यक्ष किये,जाते हैं; वही ज्ञान यथार्थ ज्ञान है। मुझ ईश्वर -- विष्णुका यही मत -- अभिप्राय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उत्तरार्धं विभजते -- **यस्माद् इति।** तद् एव विशिनष्टि -- **क्षेत्रेति।** न च भेद-विषयत्वान्न सम्यग्-ज्ञानं तद् इति युक्तं; तस्य विवेक-ज्ञानस्य वाक्यार्थ-ज्ञान-द्वारा मोक्षौपयिकत्वेन सम्यक्त्व-सिद्धेर् इति भावः। जीवेश्वरयोर् एकत्वम् उक्तम् आक्षिपति -- **नन्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पारद! ऎदऩाल् क्षेत्तिरम्, क्षेत्रक्ञऩ्, ईस्वरऩ् इवर् कळुडैय यदार्त्त स्वरूबत्तैक् काट्टिलुम् अऱियप्पडवेण्डि यदु वेऱु ऒऩ्ऱुम् मिञ्जि इरुप्पदिल्लैयो आऩाल् ञेय स्व रूबमागिय क्षेत्रम्, क्षेत्रक्ञऩ् इवैगळिऩ् ऎन्द ञाऩम् उळ् ळदो ऎन्द ञाऩत्तिऩाल् क्षेत्रम्, क्षेत्रक्ञऩ् इवर्गळ् अऱि यप्पडुगिऱार्गळो अन्द ञाऩमे सम्यक् ञाऩम् ऎऩ्बदु विष्णु वागिय ईस्वरऩागिय ऎऩ्ऩुडैय अबिप्पिरायम्।
+
+</details>
+
+</details>
 
 ननु सर्व-क्षेत्रेषु एक एव ईश्वरः; न अन्यः  
 तद् व्यतिरिक्तः भोक्ता विद्यते चेत्; ततः ईश्वरस्य संसारित्वं  
-प्राप्तम् ईश्वर-व्यतिरेकेण वा संसारिणः अन्यस्य अभावात् संसाराभाव-प्रसङ्गः।  
-तच् च उभयम् अनिष्टम्; बन्ध-मोक्ष–तद्धेतुशास्त्रानर्थक्य-प्रसङ्गात्; प्रत्यक्षादि-प्रमाण-विरोधाच् च।  
-प्रत्यक्षेण तावत् सुख-दुःख–तद्धेतुलक्षणः संसारः उपलभ्यते  
-जगद्वैचित्र्योपलब्धेश् च धर्माधर्म-निमित्तः संसारः अनुमीयते।  
-सर्वम् एतत् अनुपपन्नमात्मेश्वरैकत्वे॥  
-न ज्ञानाज्ञानयोः अन्यत्वेनोपपत्तेः -- दूरम् एते विपरीते विषूची अविद्या या च विद्येति ज्ञाता (क0 उ₀ 1।2।4)।  
-तथा च तयोः विद्या-विद्या-विषययोः फल-भेदो ऽपि विरुद्धः निर्दिष्टः -- श्रेयश् च प्रेयश् च इति विद्याविषयः श्रेयः; प्रेयस् तु अविद्याकार्यम् इति।  
-तथा च व्यासः -- द्वाविमावथ पन्थानौ (महा0 शान्ति0 241।6) इत्यादि; इमौ द्वावेव पन्थानौ इत्यादि च।  
-इह च द्वे निष्ठे उक्ते।  
-अविद्या च सह कार्येण हातव्या इति श्रुति-स्मृति-न्यायेभ्यः अवगम्यते।  
-श्रुतयः तावत् -- इह चेदवेदीदथ सत्यम् अस्ति  
-न चेदिहा वेदीन् महती विनष्टिः (के0 उ₀ 2।5) तम् एवं विद्वान् अमृत इह भवति (नृ0 पू₀ उ₀ 6)।  
-नान्यः पन्था विद्यते ऽयनाय (श्वे0 उ₀ 3।8) विद्वान् न बिभेति कुतश्चन (तै0 उ₀ 2।4)।  
-अविदुषस्तु -- अथ तस्य भयं भवति (तै0 उ₀ 2।7); अविद्यायाम् अन्तरे वर्तमानाः (क0 उ₀ 1।2।5) ब्रह्म वेद ब्रह्मैव भवति (मु0 उ₀ 3।2।9) अन्योऽसावन्यो ऽहमस्मीति  
-न स वेद यथा पशुर् एवं स देवानाम् आत्मवित् यः स इदं सर्वं भवति (बृह0 उ₀ 1।4।10) यदा चर्मवत् (श्वे0 उ₀ 6।20) इत्य्-आद्याः सहस्रशः।  
-स्मृतयश् च -- अज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः (गीता 5।15) इहैव तैर्जितः सर्गो येषां साम्ये स्थितं मनः (गीता 5।19) समं पश्यन् हि सर्वत्र (गीता 13।28) इत्य्-आद्याः। 
+प्राप्तम् ईश्वर-व्यतिरेकेण वा संसारिणः अन्यस्य अभावात् संसाराभाव-प्रसङ्गः।
 
-न्यायतश् च -- सर्पान्कुशाग्राणि तथोदपानं ज्ञात्वा मनुष्याः परिवर्जयन्ति।  
-अज्ञानतस्तत्र पतन्ति केचिज्ज्ञाने फलं पश्य तथाविशिष्टम् (महा0 शा0 201।16)।  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Well, if it be that in all the field there exists God alone, and none else other than Him, as the enjoyer, then God will become a mundane being; or, due to the absence of any mundane creature other than God, there will arise the contingency of the negation of mundance existence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- यदि समस्त शरीरोंमें एक ही ईश्वर है; उससे अतिरिक्त अन्य कोई भोक्ता नहीं है; ऐसा मानें; तो ईश्वरको संसारी मानना हुआ नहीं तो ईश्वरसे अतिरिक्त अन्य संसारीका अभाव होनेसे संसारके अभावका प्रसङ्ग आ जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+जीवेश्वरयोर् एकत्वे जीवस्येश्वरे वा तस्य जीवे वान्तर्भावः। नाद्यः। जीवस्य परस्माद् अन्यत्वाभावे संसारस्य निरालम्बनत्वानुपपत्त्या परस्यैव तद् आश्रयत्व-प्रसङ्गादित्यर्थः। अनश्नन्नन्यो अभिचाकशीति इति श्रुतेर् न,तस्य संसारितेत्याशङ्क्य द्वितीयं दूषयति -- **ईश्वरेति।** जीवे चेदीश्वरो ऽन्तर्भवति तदापि ततो ऽन्यसंसार्य-भावात् तस्य च संसारो ऽनिष्ट इति संसारो जगत्य्-अस्तं गच्छेद् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला सरीरङ्गळिलुम् ऒरे ईस्वरऩ्दाऩ्। अवरैत् तविर वेऱु ऒरु पोक्ता इल्लै ऎऩिल् ईस्वरऩुक्कु संसारित्वम् एऱ्पडुम्। ईस्वरऩैक् काट्टिलुम् वेऱु ऒरु संसारि इल्लाददाल् संसा रम् इल्लैयॆऩ्ऱु आगिविडुम्। अवै इरण्डुम् एऱ्कत्तक्कदल्ल। पन्द मोक्षत्तिऱ्कु हेदुवाऩ सास्तिरम् अर्त्तमऱ्ऱदागि विडुम्, पिरत्यक्षम् मुदलिय प्रमाणङ्गळुक्कु विरोदमागुम्।
+
+</details>
+
+</details>
+
+तच् च उभयम् अनिष्टम्; बन्ध-मोक्ष–तद्धेतुशास्त्रानर्थक्य-प्रसङ्गात्; प्रत्यक्षादि-प्रमाण-विरोधाच् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And both these are undesirable, since the scriptures dealing with bondage, Liberation and their causes will become useless, and also becuase they contradict such valid means of knowledge as direct perception.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह दोनों ही अनिष्ट हैं क्योंकि ऐसा मान लेनेपर बन्ध; मोक्ष और उनके कारणका प्रतिपादन करनेवाले शास्त्र व्यर्थ हो जाते हैं और प्रत्यक्षादि प्रमाणोंसे भी इस मान्यताका विरोध है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रसङ्गद्वयस्येष्टत्वं निराचष्टे -- **तच् चेति।** संसाराभावेतयोर् अन्यः पिप्पलं स्वाद्व् अत्ति इत्यादि-बन्ध-शास्त्रस्य तद्धेतुकर्म-विषय-कर्म-काण्डस्य चानर्थक्यमीश्वराश्रिते च संसारे तदभोक्तृत्व-श्रुतेर् ज्ञान-काण्डस्य मोक्ष-तद्धेतुज्ञानार्थस्यानर्थक्यमतो न प्रसङ्गयोर् इष्टतेत्यर्थः। संसाराभाव-प्रसङ्गस्यानिष्टत्वे हेत्वन्तरम् आह -- **प्रत्यक्षादीति।**
+
+</details>
+
+</details>
+
+प्रत्यक्षेण तावत् सुख-दुःख–तद्धेतुलक्षणः संसारः उपलभ्यते  
+जगद्वैचित्र्योपलब्धेश् च धर्माधर्म-निमित्तः संसारः अनुमीयते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In the first place, mundane existence which is characterized by happiness, sorrow and their cause is apprehended through direct perception.  Besides, from the perception of variety in the world it can be inferred that mundane existence results from virtue and vice.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रत्यक्ष प्रमाणसे तो सुखदुःख और उनका कारणरूप यह संसार दीख ही रहा है। इसके सिवा जगत्की विचित्रताको देखकर पुण्यपापहेतुक संसारका होना अनुमानसे भी सिद्ध होता है;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र प्रत्यक्ष-विरोधं प्रकटयति -- **प्रत्यक्षेणेति**। आदि-शब्दोपात्तम् अनुमान-विरोधम् आह -- **जगद् इति।** विमतं विचित्र-हेतुकं विचित्र-कार्यत्वात् प्रासादादिवदित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरत्यक्षमाग सुगम्, तुक्कम् अवैगळिऩ् कारण रूबमाऩ संसारमुम् काणप्पडुगिऱदु। जगत्तिऩुडैय विसित्रङ्गळैप् पार्त्तु पुण्य पाबङ्गळिऩ् कारणम् संसारम् ऎऩ्ऱु अऩुमाऩिक् कप्पडुगिऱदु। आऩाल् आत्मावुम्, ईस्वरऩुम् ऒऩ्ऱे ऎऩ्बदाल् इवै ऎल्लाम् पॊरुन्दामल् पोय्विडुगिऱदु।
+
+</details>
+
+</details>
+
+सर्वम् एतत् अनुपपन्नमात्मेश्वरैकत्वे॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+All this becomes illogical if God and the individual soul be one.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु आत्मा और ईश्वरकी एकता मान लेनेपर ये सबकेसब अयुक्त ठहरते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रत्यक्षानुमानागमविरोधाद् अयुक्तम् ऐक्यमित्युपसंहरति -- **सर्वम् इति।** ऐक्ये ऽपि संसारित्वमविद्यातो विद्यातो ऽसंसारित्वम् इति विभागान्नानुपपत्तिर् इत्य् उत्तरम् आह -- **नेत्यादिना।**
+
+</details>
+
+</details>
+
+न ज्ञानाज्ञानयोः अन्यत्वेनोपपत्तेः -- दूरम् एते विपरीते विषूची अविद्या या च विद्येति ज्ञाता (क॰ उ॰ 1।2।4)।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: No, because this becomes justifiable owing to the difference between Knowledge and ignorance. 'These two, viz that which is know as Knowledge and that which is known as ignorance are widely contradictory, and they follow divergent courses' (Ka. 1.2.4.); and similarly, the different results, viz Liberation and enjoyment, belonging (respectively) to those Knowledge and ignorance, have also been pointed out to be contrary by saying that Liberation is the goal of Knowledge, and enjoyment is the result of ignorance (see Ka. 1.2.2).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- यह कहना ठीक नहीं क्योंकि ज्ञान और अज्ञानका भेद होनेसे यह सब सम्भव है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तयोः स्व-रूपतो,विलक्षणत्वे श्रुतिम् आह -- **दूरम् इति।** (अविद्या या च विद्येति प्रसिद्धे एते विद्याविद्ये दूरं विपरीते।  
+अत्यन्त-विरुद्धे इत्य् अर्थः। विषूची नाना-गती भिन्न-फले इत्य् अर्थः।  
+) स्व-रूपतो विरोधवत् फलतो ऽपि सोऽस्तीत्याह -- **तथेति।** फल-भेदोक्तिम् एव व्यनक्ति -- **विद्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कूऱुवदु सरियल्ल। एऩॆऩिल् ञाऩम्, अक्ञाऩम् ऎऩ्ऱ पेदम् इरुप्पदाल् इवैयॆल्लाम् पॊरुन्दुम्।
+
+"तूरमेदे विबरीदे विषूसी अवित्या या स वित्येदि ञादा" वित्यैयुम्, अवित्यैयुम् मिगवुम् माऱुबट्टवै, विरोद पलऩ्गळैत् तरुबवै। अव्वाऱे वित्या, अवित्या इवै इरण्डिऩ् विरुत्तमाऩ च्रेयस्, प्रेयस् ऎऩ्ऱबल पेदमुम् काण्बिक्कप्पट्टुळ्ळदु। वित्या विषयम् च्रेयस्, अवित्या कार्यम् प्रेयस् ऎऩ्ऱु।
+
+</details>
+
+</details>
+
+तथा च तयोः विद्या-विद्या-विषययोः फल-भेदो ऽपि विरुद्धः निर्दिष्टः -- श्रेयश् च प्रेयश् च इति विद्याविषयः श्रेयः; प्रेयस् तु अविद्याकार्यम् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( श्रुतिमें भी कहा है कि ) प्रसिद्ध जो अविद्या और विद्या हैं वे अत्यन्त विपरीत और भिन्न समझी गयी हैं तथा ( उसी जगह ) उन विद्या और अविद्याका फल भी श्रेय और प्रेय इस प्रकार परस्परविरुद्ध दिखलाया गया है; इनमें विद्याका फल श्रेय ( मोक्ष ) और अविद्याका प्रेय ( इष्ट भोगोंकी प्राप्ति ) है।
+
+</details>
+
+</details>
+
+तथा च व्यासः -- द्वाविमावथ पन्थानौ (महा॰ शान्ति॰ 241।6) इत्यादि; इमौ द्वावेव पन्थानौ इत्यादि च।
+
+इह च द्वे निष्ठे उक्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vyasa, also has said so: 'Now, there are these two paths' (Mbh Sa. 241.6) etc. and, 'There are only these two paths,' etc. Here (in the Gita) also, two kinds of steadfastness have been stated.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वैसे ही श्रीव्यासजीने भी कहा है कि यह दोनों ही मार्ग है इत्यादि तथा यह दो ही मार्ग हैं इत्यादि और यहाँ गीताशास्त्रमें भी दो निष्ठाएँ बतलायी गयी हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तयोर् द्विधा-विलक्षणत्वे वेद-व्यासस्यापि संमतिम् आह -- **तथा चेति।** उक्ते ऽर्थे भगवतो ऽपि संमतिमुदाहरति -- **इह चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे वियासरुम् "त्वाविमावद पन्दानौ" = इरण्डु मार्क्कङ्गळ् ऎऩ्बवै मुदलियवैगळाल् कूऱि इरुक्किऩ्ऱार्। "इमौ त्वावेव पन्दानौ") मुदलियवैगळालुम् इङ्गु इरण्डु निष्टैगळ् कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+अविद्या च सह कार्येण हातव्या इति श्रुति-स्मृति-न्यायेभ्यः अवगम्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And it is understood from the Vedas, the Smrtis and reason that ignorance together with its effects has to be destroyed by Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके सिवा श्रुति; स्मृति और न्यायसे भी यही सिद्ध होता है कि विद्याके द्वारा कार्यसहित अविद्याका नाश करना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+द्वयोर् अपि निष्ठयोस् तुल्यमुपादेयत्वम् इति शङ्कां शातयति -- **अविद्या** **चेति।** अविद्या सकार्या हातव्येत्य्-अत्र श्रुतीरुदाहरति -- **श्रुतयस्तावदिति।** इहेति जीवद्-अवस्थोच्यते; चेच् छब्दो विद्योदय-दौर्लभ्यद्योती; अवेदीदहं ब्रह्मेति विदितवानित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वित्यैयिऩाल् कारियत्तुडऩ् अवित्यैयाऩदु नासम् सॆय्यप्पडवेण्डुम् ऎऩ्ऱु स्रुदि, स्म्रुदि नियायङ्गळिऩाल् अऱियप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+श्रुतयः तावत् -- इह चेदवेदीदथ सत्यम् अस्ति  
+न चेदिहा वेदीन् महती विनष्टिः (के॰ उ॰ 2।5) तम् एवं विद्वान् अमृत इह भवति (नृ॰ पू॰ उ॰ 6)।
+
+नान्यः पन्था विद्यते ऽयनाय (श्वे॰ उ॰ 3।8) विद्वान् न बिभेति कुतश्चन (तै॰ उ॰ 2।4)।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As for the Vedic texts, they are: ' If one has realized here, then there is truth; if he has not realized here, then there is great destruction' (Ke. 2.5); ' Knowing Him in this way, one becomes Immortal here' (Nr. Pu. 6); ' There is no other path to go by' (Sv. 3.8); ' The enlightened man is not afraid of anything' (Tai. 2.9.1).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस विषयमें ये श्रुतियाँ यहाँ यदि जान लिया तो बहुत ठीक है और यदि यहाँ नहीं जाना तो बड़ी भारी हानि है उसको इस प्रकार जाननेवाला यहाँ अमृत हो जाता है परमपदकी प्राप्तिके लिये ( विद्याके सिवा ) अन्य मार्ग नहीं है विद्वान् किसीसे भी भयभीत नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अथ विद्या-नन्तरम् एव सत्यम् अवितथं पुनर्-आवृत्ति-वर्जितं कैवल्यं स्याद् इत्य् आह -- **अथेति।** अविद्या-विषये ऽपि श्रुतिम् आह -- **न चेद् इति।** जन्म-मरणादि-रूपा संसृतिर् विनष्टिस् तस्य महत्त्वं सम्यग्-ज्ञानं विना निवर्तयितुमशक्यत्वम्। विद्याविषये श्रुत्य्-अन्तरम् आह -- **तम् एवम् इति।** परमात्मानं प्रत्यक्त्वेन  
+यः साक्षात्कृतवान् स देही जीवन्नेव मुक्तो भवतीत्यर्थः। विद्यां विनापि हेत्व्-अन्तरतो मुक्तिमाशङ्क्याह -- **नेति।** भय-हेतुमविद्यां निराकुर्वती तज्जं भयम् अपि निरस्यति -- **विद्येति।** अत्र वाक्यान्तरम् आह -- **विद्वान् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(सुरुदिगळ् वरुमाऱु)
+
+("इह सेदवेदीदद सत्यमस्ति न सेदिहावेदीन्महदी विनष्टि।”) इङ्गेये अऱिन्दु कॊण्डाल् नऩ्मै एऱ्पडुम्। अव्वाऱु अऱियविल्लै ऎऩिल् मिगवुम् नष्ट्टमेऱ्पडुम्।
+
+(तमेवम् वित्वानम्रुद इह पवदि) अन्द वित्वाऩे अम् रुदत्तै अडैगिऱाऩ्।
+
+(नाऩ्य: पन्दा वित्यदे अयऩाय) मोक्षत्तिऩ् पॊरुट्टु वेऱु वऴियिल्लै।
+
+(वित्वाऩ्ऩ पिबेदि कुदच्चऩ) वित्वाऩ् ऒऩ्ऱिऱ्कुम् पयप्प टमाट्टाऩ्।
+
+</details>
+
+</details>
+
+अविदुषस्तु -- अथ तस्य भयं भवति (तै॰ उ॰ 2।7); अविद्यायाम् अन्तरे वर्तमानाः (क॰ उ॰ 1।2।5) ब्रह्म वेद ब्रह्मैव भवति (मु॰ उ॰ 3।2।9) अन्योऽसावन्यो ऽहमस्मीति  
+न स वेद यथा पशुर् एवं स देवानाम् आत्मवित् यः स इदं सर्वं भवति (बृह॰ उ॰ 1।4।10) यदा चर्मवत् (श्वे॰ उ॰ 6।20) इत्य्-आद्याः सहस्रशः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+On the other hand, (the texts) with regard to the unenlightened person are: ' Then, he is smitten with fear' (Tai. 2.7.1); ' Living in the midst of ognorance' (Ka. 1.2.5);  One who knows Brahman becomes Brahman indeed.  In his line is not born anyone who does not know Brahman' (Mu. 3.2.9); '( While he who worships another god thinking,) "He is one, and I am another," does not know.  He is like an animal to the gods' (Br. 1.4.10).  He who is a knower of the Self, 'He becomes all this (Universe)' (Br. 1.4.10); 'When men will fold up space like (folding) leather, (then) there will be cessation of sorrow, without knowing the Deity' (Sv. 6.9).  There are thousands of texts like these.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किन्तु अज्ञानीके विषयमें ( कहा है कि ) उसको भय होता है जो कि अविद्याके बीचमें ही प़ड़े हुए हैं जो ब्रह्मको जानता है वह ब्रह्म ही हो जाता है यह देव अन्य है और मैं अन्य हूँ इस प्रकार जो समझता है वह आत्मतत्त्वको नहीं जानता जैसे मनुष्योंका पशु होता है वैसे ही वह देवताओंका पशु है किन्तु जो आत्मज्ञानी है ( उसविषयमें ) वह यह सब कुछ हो जाता है यदि आकाशको चमक समान लपेटा जा सके इत्यादि सहस्रों श्रुतियाँ हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अविद्याविषये वाक्यान्तरम् आह -- **अविदुष इति।** प्रतीच्येक-रसे  
+स्वल्पम् अपि भेदं मन्यमानस्य भेद-दृष्ट्य्-अनन्तरम् एव संसार-ध्रौव्यम् इत्यर्थः। तत्रैव श्रुत्य्-अन्तरम् आह -- **अविद्यायाम् इति।** तन्-मध्ये तत्-पर-वशतया स्थितास् तत्त्वम् अजानन्तो देहाद्य्-अभिमानवन्तो मूढाः संसरन्तीत्यर्थः। विद्याविषये श्रुत्य्-अन्तरम् आह -- **ब्रह्मेति।** अविद्याविषये श्रुत्य्-अन्तरम् आह -- **अन्योऽसाविति।** भेद-दृष्टिम् अनूद्य तन्-निदानमविद्येत्याह -- **नेति।** स च मनुष्याणां पशुवद्देवादीनां प्रेष्यतां प्राप्नोतीत्याह -- **यथेति।** विद्याविषये वाक्यान्तरम् आह -- **आत्मविद् इति।** इदं सर्वं प्रत्यग्-भूतं पूर्णं ब्रह्मेत्यर्थः। ज्ञानाद् एव तु कैवल्यमित्यत्र श्रुत्य्-अन्तरम् आह -- **यद् एति।** न खल्वाकाशं चर्मवन्मानवो वेष्टयितुम् ईष्टे तथा परमात्मानं प्रत्यक्त्वेनानुभूय न मुच्यत इत्य् अर्थः। आदि-शब्देनानुक्ता विद्या-विद्या-फल-भेदार्थाः श्रुतयो गृह्यन्ते। तासां भूयस्त्वेन प्रामाण्यं सूचयति -- **सहस्रश इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(अविदुषस्तु- अद तस्य पयम् पवदि) अक्ञाऩियोवॆऩिल्- अवऩुक्कुप् पयम् उण्डागिऱदु।
+
+(अवित्यायामन्दरे वर्दमाऩा:) अवित्यैयिल् इरुप्पवर्गळ्
+
+(प्रह्म वेद प्रह्मैव पवदि) पिरह्मत्तै अऱिन्दवऩ् पिरह्ममागवे अऱिगिऱाऩ्।
+
+(अऩ्योअसावऩ्योअहमस्मीदि न स वेद यदा पसुरेवम् स तेवाऩाम्) इन्द तेवऩ् वेऱु, नाऩ् वेऱु ऎऩ्ऱु ऎवऩ् अऱिगिऱाऩो अवऩ् आत्म तत्तुवत्तै अऱिन्दवऩ् अल्ल। अवऩ् (मऩिदर्गळुक्कु) ऎव्वाऱु पसुवो अव्वाऱु अवऩ् तेवर्गळुक्कु पसुवागिऱाऩ्। आऩाल् आत्मविद्या आत्मवित्यावो ऎऩिल्।
+
+(स इदम् सर्वम् पवदि) अवऩ् इदॆल्लाम् आगिऱाऩ्।
+
+(यदा सर्मवत्) ऎप्पॊऴुदु आगायमाऩदु तोल् पोल् सुरुट्टप्पडुमो- इव्वाऱु सुरुदियिल् आयिरक्कणक्काऩ वाक्कि यङ्गळ् उळ्ळऩ।
+
+</details>
+
+</details>
+
+स्मृतयश् च -- अज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः (गीता 5।15) इहैव तैर्जितः सर्गो येषां साम्ये स्थितं मनः (गीता 5।19) समं पश्यन् हि सर्वत्र (गीता 13।28) इत्य्-आद्याः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And the Smrti texts (from the Gita) are: ' Knowledge remains covered by ignorance.  Thery the creatures become deluded' (5.15); ' Here itself is rirth conered by them whose minds are established on sameness' (5.19); 'Since by seeing eally the God who is present alike everywhere (he does not injure the Self by the Self, therefore he attains the supreme Goal)' (13.28), etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा ये स्मृतियाँ भी हैं -- ज्ञान अज्ञानसे ढका हुआ है; इसलिये जीव मोहित हो रहे हैं जिनका चित्त समतामें स्थित है उन्होंने यहीं संसारको जीत लिया है सर्वत्र समानभावसे देखता हुआ इत्यादि।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विद्या-विद्या-विषये स्मृतीरुदाहरति -- **स्मृतयश् चेति।** तत्राविद्या-विषयं वाक्यम् आह -- **अज्ञानेनेति।** विद्याविषयं वाक्य-द्वयं दर्शयति -- **इहेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+स्म्रुदियिलुम् इव्वाऱु
+
+(अक्ञाऩेऩाव्रुदम् ञाऩम् तेऩ मुह्यन्दि जन्दव:) अक्ञाऩत्तिऩाल् ञाऩम् मऱैक्कप्पट्टुळ्ळदाल् जीवर्गळ् मोहत्तै अडैगिऱार्गळ्।
+
+(इहैव तैर्जिद: सर्गो येषाम् साम्ये स्तिदम् मन:) ऎवर्गळदु मऩदु वसप्पडुत्तप्पट्टदो (समनिलैप्पडुत्तप्पट् टदो) अवर्गळ् पिऱप्पै (संसारत्तै) इङ्गेये जॆयित्तवर् कळागिऱार्गळ्।
+
+(समम् पच्यन्हि सर्वत्र इत्यात्या:) ऎङ्गुम् समबावऩै युडऩ् पार्क्किऱार्गळ् ऎऩ्बदु मुदलियवैगळ्।
+
+</details>
+
+</details>
+
+न्यायतश् च -- सर्पान्कुशाग्राणि तथोदपानं ज्ञात्वा मनुष्याः परिवर्जयन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And as for reason, there is the text, 'Men avoid snakes, tips of kusa-grass as also well when they are aware of them. Some fall into them owing to ignorance. Thus, see the special result arising from knowledge' (Mbh. Sa. 201.17).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+युक्तिसे भी यह बात सिद्ध है। जैसे कहा है कि सर्प; कुशकंण्टक और तालाबको जान लेनेपर मनुष्य उनसे बच जाते हैं;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विद्या-फलम् अनर्थ-ध्वस्तिरविद्या-फलम् अनर्थाप्तिर् इत्य् एतद् अन्वय-व्यतिरेकाख्य-न्यायाद् अपि सिध्यतीत्याह -- **न्यायतश् चेति।** तत्रैव पुराण-संमतिम् आह -- **सर्पान् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इऩि युक्तियिऩालुम्
+
+(सर्बाऩ्गुसाक्राणि तदोदबाऩम् ञात्वा मऩुष्या: परि वर्जयन्दि, अक्ञाऩदस्तत्र पदन्दि केसिज्क्ञाऩे पलम् पच्यददा विसिष्टम्) पाम्बु मुट्कळ्, किणऱु इवैगळै अऱिन्दु मऩिदर्गळ् विलगि सॆल्गिऱार्गळ्। आऩाल् अऱियामैयिल् अदिल् सिलर् विऴुगिऱार्गळ्। इन्द युक्तियिऩाल् ञाऩत्तिऩुडैय विसेषमाऩ (सिऱप्पाऩ) पलत्तै अऱिन्दु कॊळ्।
+
+</details>
+
+</details>
+
+अज्ञानतस्तत्र पतन्ति केचिज्ज्ञाने फलं पश्य तथाविशिष्टम् (महा॰ शा॰ 201।16)।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किन्तु बिना जाने कई एक उनमें गिर जाते हैं; इस न्यायसे ज्ञानका जो विशेष फल है उसको समझ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उदपानं कूपम्; यथात्म-ज्ञाने विशिष्टं फलं स्यात् तथा पश्येति योजना।
+
+</details>
+
+</details>
+
 तथा च -- देहादिषु आत्म-बुद्धिः अविद्वान् राग-द्वेषादि-प्रयुक्तः धर्माधर्मानुष्ठान-कृत् जायते म्रियते च इति अवगम्यते  
 देहादि-व्यतिरिक्तात्म-दर्शिनः राग-द्वेषादि-प्रहाणापेक्ष-धर्माधर्म-प्रवृत्त्य्-उपशमात् मुच्यन्ते  
-इति न केनचित् प्रत्याख्यातुं शक्यं न्यायतः।  
-तत्र एवं सति; क्षेत्रज्ञस्य ईश्वरस्यैव सतः अविद्या-कृतोपाधिभेदतः संसारित्वम् इव भवति; यथा देहाद्य्-आत्मत्वम् आत्मनः।  
+इति न केनचित् प्रत्याख्यातुं शक्यं न्यायतः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Similarly, it is known that an unelightened person, who identifies himself with the body etc. and who practises righteousness and unrighteousness under the impulsion of attachment and aversion, takes birth and dies.  It cannot be reasonably denied by anyone that, those who see the Self as different from the body etc. become liberated as a result of the cessation of righteous and unrighteous conduct, which depends on the destruction of attachment and aversion.  The
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार उपर्युक्त प्रमाणोंसे यह ज्ञान होता है कि देहादिमें आत्मबुद्धि करनेवाला अज्ञानी रागद्वेषादि दोषोंसे प्रेरित होकर धर्मअधर्मरूप कर्मोंका अनुष्ठान करता हुआ जन्मता और मरता रहता है; किंतु देहादिसे अतिरिक्त आत्माका साक्षात् करनेवाले पुरुषोंके रागद्वेषादि दोष निवृत्त हो जाते हैं; इससे उनकी धर्माधर्मविषयक प्रवृत्ति शान्त हो जानेसे वे मुक्त हो जाते हैं। इस बातका कोई भी न्यायानुसार विरोध नहीं कर सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न्यायतश् चेत्य् अन्वय-व्यतिरेकाख्यं न्यायमुक्तं विवृणोति -- **तथा चेति।** तत्रादावन्वयमाचष्टे -- **देहादिष्विति।** अनाद्यनिर्वाच्याविद्या-वृतश् चिद् आत्मा  
+देहादावनात्मन्यात्म-बुद्धिमाद् अधाति तद् युक्तो रागादिना प्रेर्यते तत्-प्रयुक्तश् च कर्मानुतिष्ठति तत्-कर्ता च यथाकर्म नूतनं देहमादत्ते पुरातनं त्यजतीत्येवमविद्यावत्त्वे संसारित्वं सिद्धमित्य् अर्थः। व्यतिरेकम् इदानीं दर्शयति -- **देहादीति।** श्रुति-युक्तिभ्यां भेदे ज्ञाते रागादि-ध्वस्त्या कर्मोपरमादशेष–संसारा-सिद्धिर् इत्य् अविद्या-राहित्ये बन्ध-ध्वस्तिर् इत्यर्थः। उक्तान्वयादेर् अन्यथासिद्धिं शिथिलयति -- **इति** **नेति।** उक्तम् अन्वयादि-वादिना केनचिद् अपि न्यायतो न शक्यं प्रत्याख्यातुं तद् अन्यथा-सिद्धि-साधकाभावादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे तेहम् मुदलियवैगळिल् आत्म पुत्ति उडैय अक्ञाऩिगळ् रागम्, तुवेषम् मुदलियवैगळाल् तूण्डप् पट्टु तर्मम्, अदर्मम् आगिय कर्माक्कळै सॆय्दवर्गळाय् पिऱप्पिऱप्पै अडैगिऱार्गळ् ऎऩ्ऱु तॆरिगिऱदु। आऩाल् तेहम् मुदलियवैगळैक् काट्टिलुम् आत्मा वेऱु ऎऩ्ऱु अऱिन्द आत्मदर्सिगळुक्कु रागम्, तुवेषम् इवैगळ् नीङ्गिविडुगिऩ्ऱऩ। आगैयाल् तर्म, अदर्म रूब कर्मङ्गळिल् निवर्त्ति एऱ्पडुवदाल् मुक्तियै अडैगिऱार्गळ्। आगैयाल् ऎन्द ऒरु युक्तियिऩालुम् इन्द विषयत्तै मऱुक्कमुडियादु।
+
+</details>
+
+</details>
+
+तत्र एवं सति; क्षेत्रज्ञस्य ईश्वरस्यैव सतः अविद्या-कृतोपाधिभेदतः संसारित्वम् इव भवति; यथा देहाद्य्-आत्मत्वम् आत्मनः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+being so, the Knower of the field, who is reality is God Himself, appears to have become a mundane soul owing to the various adjuncts which are products of ignorance; as for instance the individual soul becomes identified with the body etc. For it is a well-known fact in the case of all creatures that their self-identify with the body etc. which are not-Self is definitely caused by ignorance. Just as, when a stump, of a tree is firmly regarded as a man, the alities of a man do not thery come to exist in the stump, nor do the alities of the stump come to the person, similarly the property ofconsciousness does not come to the body, nor those of the body to consciousness.  It is not proper that the Self should be identified with happiness, sorrow, delusion, etc., since they, like decrepitude and death, are eally the products of ignorance.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः यह सिद्ध हुआ कि जो वास्तवमें ईश्वर ही है उस क्षेत्रज्ञको अविद्याद्वारा आरोपित उपाधिके भेदसे संसारित्व प्राप्तसा हो जाता है;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अन्वयादेरनन्यथा-सिद्धत्वे चोद्यम् अपि प्राचीनं प्रतिनीतमित्याह -- **तत्रेति।** ज्ञानाज्ञानयोर् उक्त-न्यायेन स्वरूप-भेदे कार्य-भेदे च स्वारस्येन परापरयोर् ऐक्ये ऽपि बुद्ध्याद्य्-उपाधि-भेदाद् आविद्यकम् आत्मनः संसारित्वम् आभास-रूपं प्रातिभासिकं सिध्य्-अतीत्यर्थः। आत्मनो ब्रह्मता स्वतश् चेदहमित्य् आत्मभावेन ब्रह्मतापि मायादित्याशङ्क्याह -- **यथेति।** देहाद्य्-अतिरिक्तस्यात्मनो वैदिक-पक्षे स्वतस्त्वे ऽपि तस्मिन्नहम् इति भात्येव तद् अतिरिक्तत्वं न भाति किं त्वविद्यातो देहाद्य्-आत्मत्वम् एव विपरीतं भासते  
+तथात्मनो ब्रह्मत्वे स्वाभाविके ऽपि तस्मिन्भात्येव ब्रह्मत्वं न भात्य्–अविद्यातो ऽब्रह्मत्वम् एव त्वस्य भास्यतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गु इव्वाऱु उळ्ळबॊऴुदु क्षेत्रक्ञऩागिय ईस्वरऩुक्के अवित्यैयिऩाल् उण्डाऩ उबादि पेदङ्गळाल् संसारित् तुवम् पोल् तोऩ्ऱुगिऱदु। अदऩाल् आत्माविऱ्कु (जीवऩुक्कु) तेहम् मुदलियवैगळिल् आत्म पुत्ति एऱ्पडुगिऱदु। एऩ् ऎऩिल् ऎल्ला जीवर्गळुक्कुम् तेहम् मुदलिय अऩात्म पदार्त्तङ्गळिडत् तिल् आत्मबावम् (पुत्ति) पिरसित्तमाय् इरुक्किऱदु। सन्देहमिल्ला मल् (निच्चयमाग) इदु अवित्यैयिऩाल् उण्डाऩदे।
+
+</details>
+
+</details>
+
 सर्व-जन्तूनां हि प्रसिद्धः देहादिषु अनात्मसु आत्मभावः निश्चितः  
 अविद्याकृतः; यथा स्थाणौ पुरुष-निश्चयः;  
 न च एतावता पुरुष-धर्मः स्थाणोः भवति; स्थाणुधर्मो वा पुरुषस्य; तथा न चैतन्य-धर्मो देहस्य; देह-धर्मो वा चेतनस्य सुख-दुःख-मोहात्मकत्वादिः  
-आत्मनः न युक्तः अविद्या-कृतत्वाविशेषात्; जरामृत्युवत्॥  
+आत्मनः न युक्तः अविद्या-कृतत्वाविशेषात्; जरामृत्युवत्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: May it not be said that this is not so, becuase of dissimilarity; The stump and the man, which are verily objects of perception, are superimposed on each other through ignorance by their perceiver.  On the other hand, in the case of the body and the Self,, the mutual superimposition occurs verily between a knower and an object of perception.  Thus, the illustration is not eally applicable.  Therefore, may it not be that the properties of the body, though objects of knowledge, belong to the Self which is the knower;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे कि जीवको देहादिमें आत्मबुद्धि हो जाती है क्योंकि समस्त जीवोंका जो देहादि अनात्मपदार्थोंमें आत्मभाव प्रसिद्ध है; वह निःसंदेह अविद्याकृत ही है। जैसे स्तम्भमें मनुष्यबुद्धि हो जाती है; परंतु इतनेहीसे मनुष्यके धर्म स्तम्भमें और स्तम्भके धर्म मनुष्यमें नहीं आ जाते; वैसे ही चेतनके धर्म देहमें और देहके धर्म चेतनमें नहीं आ सकते। जरा और मृत्युके समान ही अविद्याके कार्य होनेसे सुखदुःख और अज्ञान आदि भी उन्हींकी भाँति आत्माके धर्म नहीं हो सकते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मनो देहाद्य्-आत्मत्वमाविद्यं भातीत्युक्तमनुभवेन स्पष्टयति -- **सर्वेति।** अतस्मिंस्तद्-बुद्धिर् अविद्या-कृतेत्य्-अत्र दृष्टान्तम् आह -- **यथेति।** पुरः-स्थिते वस्तुनि स्थाणावविद्यया पुमान् इति निश्चयो जायते तथा देहादावनात्मन्यात्म-धीर-विद्यातो निश्चितेत्यर्थः। देहात्मनोरैक्य-ज्ञाने देह-धर्मस्य जरादेर् आत्मन्यात्म-धर्मस्य च चैतन्यस्य देहे विनियमः स्याद् इत्याशङ्क्याह -- **न चेति।** स्थाणौ पुरुषत्वं भ्रान्त्या  
+  
+भातीत्येतावता पुरुष-धर्मः शिरःपाण्यादिर् न स्थाणोर् भवति तद् धर्मो वा वक्रत्वादिर् न पुंसो दृश्यते मिथ्याध्यस्ततादात्म्याद् वस्तुतो धर्माव्यतिकराद् इति। दृष्टान्तम् उक्त्वा दार्ष्टान्तिकम् आह -- **तथेति**। जरादेर् अनात्म-धर्मत्वे ऽपि सुखादेर् आत्म-धर्मत्वम् इति केचित्तान्प्रत्याह -- **सुखेति।** काम-संकल्पादि-श्रुतेर् अनात्म-धर्मत्व-ज्ञानादित्यर्थः। किञ्च विमतो नात्मधर्मो ऽविद्या-कृतत्वाज्जरादिवन्न च हेत्वसिद्धिरतस्मिंस्तद्-बुद्धि-विषयत्वेन स्थाणौ पुरुषत्व-वदविद्या-कृतत्वस्योक्तत्वाद् इति मत्वाह -- **अविद्येति।** स्थाणौ पुरुषत्व-वदाविद्यत्वं देहादेर् अयुक्तं दृष्टान्त-दार्ष्टान्तिकयोर् वैषम्याद् इति शङ्कते -- **नेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु कम्बत्तिल् (स्ताणुविल्) मऩिदऩ् ऎऩ्ऱ पुत्ति एऱ् पट्टालुम् मऩिदत्तऩ्मैयाऩदु कम्बत्तिलुम् कम्बत्तिऩ् तऩ्मै मऩिदऩिडत्तुम् एऱ्पडादो अव्वाऱु सैदऩ्यत्तिऩ् तऩ्मैयाऩदु तेहत्तिलुम्, तेहत्तिऩ् तऩ्मैयाऩदु सैदऩ् यत्तिलुम् एऱ्पडादु।
+
+सुगम्, तुक्कम्, मोहम् मुदलिय तेहत्तऩ्मैगळ् आत्मा विऱ्कुप् पॊरुन्दादु। एऩ् ऎऩिल् अवित्यैयिऩाल् उण्डाऩ मूप्पु, मरणम् पोल् (इदुवुम् अवित्यैयिऩाल् आऩदिऩाल्).
+
+</details>
+
+</details>
+
 न; अतुल्यत्वात् इति चेत् -- स्थाणुपुरुषौ  
 ज्ञेयावेव सन्तौ ज्ञात्रा अन्योन्यस्मिन् अध्यस्तौ अविद्यया  
-देहात्मनोस् तु ज्ञेयज्ञात्रोरेव इतरेतराध्यासः; इति न समः दृष्टान्तः।  
-अतः देह-धर्मः ज्ञेयो ऽपि ज्ञातुर् आत्मनः भवतीति चेत्; न अचैतन्यादि-प्रसङ्गात्।  
+देहात्मनोस् तु ज्ञेयज्ञात्रोरेव इतरेतराध्यासः; इति न समः दृष्टान्तः।   
+अतः देह-धर्मः ज्ञेयो ऽपि ज्ञातुर् आत्मनः भवतीति चेत्; न अचैतन्यादि-प्रसङ्गात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: No, since there arises the contingency of (the Self) becoming devoid of consciousness!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- यदि ऐसा मानें कि विषम होनेके कारण यह दृष्टान्त ठीक नहीं है अर्थात् स्तम्भ और पुरुष दोनों ज्ञेय वस्तु हैं; उनमें अविद्यावश ज्ञाताद्वारा एकमें एकका अध्यास किया गया है परंतु देह और आत्मामें तो ज्ञेय और ज्ञाताका ही एक दूसरेमें अध्यास होता है; इसलिये यह दृष्टान्त सम नहीं है; अतः यह सिद्ध होता है कि देहका ज्ञेयरूप ( सुखदुःखादि ) धर्म भी ज्ञाता -- आत्मामें होता है। उ॰ -- इसमें आत्माको जड़ मानने आदिका प्रसङ्ग आ जाता है;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् एव प्रपञ्चयति -- **स्थाण्वित्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु ऎडुत्तुक्कॊण्डाल् इरण्डुम् विरोदमाय् इरुप् पदाल् पॊरुन्दादु ऎऩिल्, कट्टै, मऩिदऩ् इरुवरुम् अऱियप्पडुम् पॊरुळ्(ञेय वस्तु) आगुम्। अवित्यैयिऩाल् एऱ्पडुम् ऒऩ्ऱिल् ऒऩ्ऱऩ् अत्तियासम् एऱ्पडुम्। आऩाल् तेहम्, अऱिबडुम् पॊरुळ् आत्मावो, अऱिबवऩ्(ञादा). ऎऩ्ऱु ऒऩ्ऱिल् मऱ् ऱॊऩ्ऱिऩ् अत्यासम् एऱ्पडुगिऱदु। आगैयाल् इन्द तिरुष्ट्टान् दम् ऒप्पक्कूडियदु अल्ल। आगैयाल् अऱिबडुम् पॊरुळिऩ् (ञे यत्तिऩ्) तर्मङ्गळ् (सुग तुक्क मुदलियवैगळ्) अऱिबवऩिडत्तिल् ञादाविल् अदावदु आत्माविल् एऱ्पडुम् ऎऩ्ऱाल्।
+
+</details>
+
+</details>
+
 यदि हि ज्ञेयस्य देहादेः क्षेत्रस्य धर्माः सुख-दुःखमोहेच्छादयः ज्ञातुः भवन्ति; तर्हि; ज्ञेयस्य क्षेत्रस्य धर्माः केचित् आत्मनः भवन्ति अविद्याध्यारोपिताः;  
-जरामरणाद् अयस् तु न भवन्ति इति विशेष-हेतुः वक्तव्यः।  
-न भवन्ति इति अस्ति अनुमानम् -- अविद्याध्यारोपितत्वात् जरामरणादिवत् इति; हेयत्वात्; उपादेयत्वाच् च इत्यादि।  
+जरामरणाद् अयस् तु न भवन्ति इति विशेष-हेतुः वक्तव्यः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+If alities such as happiness, sorrow, delusion, desire, etc. of the body etc., which are the field and are objects of knowledge, indeed belong to the knower, then it will be necessary to explain the particular reason why some of the alities of the object of knowledge-the field-superimposed through ignorance belong to the Self, while decrepitude, death, etc. do not.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये ऐसा मानना ठीक नहीं है क्योंकि यदि ज्ञेयरूप शरीरादि -- क्षेत्रक सुख; दुःख; मोह और इच्छादि धर्म ज्ञाता ( आत्मा ) के भी होते हैं; तो यह बतलाना चाहिये कि ज्ञेयरूप क्षेत्रके अविद्याद्वारा आरोपित कुछ धर्म तो आत्मामें होते हैं और कुछ -- जरामरणादि नहीं होते; इस विशेषताका कारण क्या है बल्कि;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञेयस्य ज्ञेयान्तरे ऽध्यासाद् अत्र चोभयोर्ज्ञेयत्वं व्यापक-व्यावृत्त्या व्याप्याध्यासस्यापि,व्यावृत्तिर् इत्यर्थः। देहात्म-बुद्धेर् भ्रमत्वाभावे फलितम् आह -- **अत इति।** उपाधि-धर्माणां सुखादीनाम् उपहिते जीवे वस्तुत्वमयुक्तमतिप्रसङ्गाद् इति परिहरति -- **नेत्यादिना।** अतिप्रसङ्गम् एव प्रकटयति -- **यद् ईति।** सुखादीनाम् आत्म-धर्मत्वं चेद् उपाधि-धर्मत्वाद् अचैतन्यं जरादिकं चात्मनो दुर्वारं स्याद् इत्यर्थः। सुखादिर् आत्म-धर्मो नेति पक्षे ऽपि नास्ति विशेष-हेतुर् इत्य् आशङ्क्याह -- **नेति।** तद् एवानुमानं साधयति -- **अविद्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु एऱ्पडादु। एऩ् ऎऩिल् (आत्माविऱ्कु) जडत् तऩ्मै मुदलियवै एऱ्ऱुक्कॊळ्ळ वेण्डिवरुम्। अऱियप्पडुम् पॊरुळागिय तेहम् मुदलिय क्षेत्तिरत्तिऩ् सुगम्, तुक्कम्, मोहम्, इच्चै मुदलिय तर्मङ्गळ् अऱिबवऩुक्कु इरुन्दाल् अप्पॊऴुदु अऱियप्पडुम् पॊरुळागिय क्षेत्तिरत्तिऩुडैय सिल तर्मङ्गळ् ताऩ् अवित्यैयिऩाल् आत्माविल् एऱ्ऱप्पट् टुळ्ळऩ। आऩाल् मूप्पु मरणम् मुदलियवैगळ् इल्लै ऎऩ्ऱ इन्द विरोदमाऩ विषयत्तिऱ्कु कारणम् कूऱवेण्डुम्।
+
+</details>
+
+</details>
+
+न भवन्ति इति अस्ति अनुमानम् -- अविद्याध्यारोपितत्वात् जरामरणादिवत् इति; हेयत्वात्; उपादेयत्वाच् च इत्यादि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(On the contrary) it is possible to infer that they (happiness etc.) do not pertain to the Self, since, like decrepitude etc., they are superimposed on the Self through ignorance, and because they are either avoidable or acceptable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा अनुमान तो किया जा सकता है कि जरा आदिके समान अविद्याद्वारा आरोपित और त्याज्य तथा ग्राह्य होनेके कारण ये सुखदुःखादि ( आत्माके धर्म ) नहीं हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विमतं नात्मधर्मः आगमापायित्वात्  
+संसारवद् इत्य् अनुमानान्तरम् आह -- **हेयत्वाद् इति।** आदि-शब्दाद् दृश्यत्व-जडत्वाद् इति गृह्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+क्षेत्तिरत्तिऩ् तर्मङ्गळ् आत्माविऱ्कु इल्लै ऎऩ्बदिऩ् अऩुमाऩम् ऎऩ्ऩवॆऩिल् अवित्यैयिऩाल् मूप्पु, मरणम् इवैगळैप् पोल आरोबम् सॆय्यप्पट्टदालुम् विडुवदा युम्, एऱ्ऱुक्कॊळ्वदायुम्, मऱ्ऱुम् इवै पोऩ्ऱवैयायुम् इरुक्किऩ्ऱऩ।
+
+</details>
+
+</details>
+
 तत्र एवं सति; कर्तृत्व-भोक्तृत्व-लक्षणः संसारः ज्ञेयस्थः ज्ञातरि अविद्यया अध्यारोपितः  
-इति; न तेन ज्ञातुः किञ्चित् दुष्यति; यथा बालैः अध्यारोपितेन आकाशस्य तल-मलिनत्वादिना॥  
-एवं च सति; सर्व-क्षेत्रेष्व् अपि सतः भगवतः क्षेत्रज्ञस्य ईश्वरस्य संसारित्व-गन्ध-मात्रम् अपि नाशङ्क्यम्।  
-न हि क्वचिद् अपि लोके अविद्याध्यस् तेन धर्मेण कस्यचित् उपकारः अपकारो वा दृष्टः॥  
-यत् तु उक्तम् -- न समः दृष्टान्तः इति; तत् असत्।  
-कथम् अविद्याध्यास-मात्रं हि दृष्टान्त-दार्ष्टान्तिकयोः साधर्म्यं विवक्षितम्।  
-तत् न व्यभिचरति।  
-यत् तु ज्ञातरि व्यभिचरति इति मन्यसे; तस्यापि अनैकान्तिकत्वं दर्शितं जरादिभिः॥  
-अविद्यावत्त्वात् क्षेत्रज्ञस्य संसारित्वम् इति चेत्; न अविद्यायाः तामसत्वात्।  
+इति; न तेन ज्ञातुः किञ्चित् दुष्यति; यथा बालैः अध्यारोपितेन आकाशस्य तल-मलिनत्वादिना॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This being so, the mundane state, consisting of agentship and enjoyership pertaining to the objects of knowledge, is superimposed on the knower through ignorance.  Hence, nothing of the knower is affected thery-in the same way as nothing of the sky is affected by the superimposition of surface, diret, etc. (on it) by fools.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा होनेसे यह सिद्ध हुआ कि कर्तृत्वभोक्तृत्वरूप यह संसार ज्ञेय वस्तुमें स्थित हुआ ही अविद्याद्वारा ज्ञातामें अध्यारोपित है; अतः उससे ज्ञाताका कुछ भी नहीं बिगड़ता; जैसे कि मूर्खोंद्वारा अध्यारोपित तलमलिनतादिसे आकाशका ( कुछ भी नहीं बिगड़ता )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सुखादीनां जरादिवदात्म-धर्मत्वाभावे तस्य वस्तुतो ऽसंसारितेति फलितम् आह -- **तत्रेति।** आरोपितेनाधिष्ठानस्य वस्तुतो ऽस्पर्शे दृष्टान्तम् आह -- **यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुक्कुम्बॊऴुदु अऱिबडुम्बॊरुळिलिरुक्कुम् (ञेय वस्तुविल् इरुक्कुम्) कर्त्रुत्तुव, पोक्त्तिरुत्तुव लक्षणमागिय संसारमाऩदु अवित्यैयिऩाल् अऱिबवऩिडत्तिल् (ञादाविल्) आरोबिक्कप्पट्टदु ऎऩ्बदाल् अऱिबवऩुक्कु (ञा ताविऱ्कु) कॊञ्जमुम् केडु उण्डागादु। ऎव्वाऱु ऎऩिल् अऱि विल्लादवर्गळ् आगायत्तिल् असुत्तम् मुदलियवैगळै आरोबम् सॆय्वदऩाल् (आगायत्तिऱ्कु ऒट्टाददु पोल्).
+
+</details>
+
+</details>
+
+एवं च सति; सर्व-क्षेत्रेष्व् अपि सतः भगवतः क्षेत्रज्ञस्य ईश्वरस्य संसारित्व-गन्ध-मात्रम् अपि नाशङ्क्यम्।
+
+न हि क्वचिद् अपि लोके अविद्याध्यस् तेन धर्मेण कस्यचित् उपकारः अपकारो वा दृष्टः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Such being the case, not the least touch of the mundane state is to be apprehended with regard to the almighty \[see footnote on p.5, and p.168.\] God, the Knower of the field, even though He exists in all the fields.  For it is nowhere seen in the world that anybody is benefitted or harmed by a ality attributed to him through ignorance.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः सब शरीरोंमें रहते हुए भी भगवान्क्षेत्रज्ञ ईश्वरमें संसारीपनके गन्धमात्रकी भी शङ्का नहीं करनी चाहिये क्योंकि संसारमें कहीं भी अविद्याद्वारा आरोपित धर्मसे किसीका भी उपकार या अपकार होता नहीं देखा जाता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पराभिन्नस्यात्मनः संसारित्वमध्यस्तम् इति स्थिते यत् परस्य संसारित्वापादनं तदयुक्तमित्याह -- **एवंचेति।** आत्मनि संसारस्यारोपितत्वात् तद् अभिन्ने परस्मिन्नाशङ्कैव तस्यायुक्तेत्येतद्-उपपादयति -- **नहीति।** स्थाणौ पुरुष-निश्चयवद् आत्मनो देहाद्य्-आत्मत्व-निश्चयस्याध्यस्ततेत्ययुक्तम्। दृष्टान्तस्य ज्ञेय-मात्र-विषयत्वाद् इतरस्य ज्ञेय-ज्ञातृ-विषयत्वाद् इत्य् उक्तम् अनुवदति -- **यत्त्विति।** वैषम्यं दूषयति -- **तद् असद् इति।** तर्हि केन साधर्म्यम् इति पृच्छति -- **कथम् इति।** अभीष्टं साधर्म्यं दर्शयति -- **अविद्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुप्पदाल् ऎल्ला क्षेत्तिरङ्गळिलुम् क्षेत्तिरक् ञऩायुम् ईस्वरऩायुम् उळ्ळ पगवाऩिडत्तिल् संसार तर्ममाऩदु (संसारत् तऩ्मैयाऩदु) वासऩैक्कुक् कूड सन्दे हम् कॊळ्ळवेण्डाम्। अव्वाऱे उलगत्तिल् अवित्यैयि ऩाल् आरोबम् सॆय्यप्पट्ट तर्मत्तिऩाल् (तऩ्मैयिऩाल्) ऒरुवरुक्कुम् नऩ्मैयो तीमैयो कण्डदिल्लै।
+
+</details>
+
+</details>
+
+यत् तु उक्तम् -- न समः दृष्टान्तः इति; तत् असत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As for the statement that the illustration is not eally applicable-that is wrong.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तुमने जो यह कहा था कि ( स्तम्भमें मनुष्यके भ्रमका ) दृष्टान्त सम नहीं है सो ( यह कहना ) भूल है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्योभयत्रानुगतिम् आह -- **तन्नेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(स्ताऩुविल् पुरुषऩ् ऎऩ्ऱ) ऎन्द तिरुष्टान्दम्, ताष्ट्टान् दत्तिऱ्कु पॊरुत्तमिल्लै ऎऩ्ऱु कूऱप्पट्टदो अदु सरियऩ्ऱु।
+
+</details>
+
+</details>
+
+कथम् अविद्याध्यास-मात्रं हि दृष्टान्त-दार्ष्टान्तिकयोः साधर्म्यं विवक्षितम्।   
+तत् न व्यभिचरति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: How; Reply: Because what is intended as common between the illustration and the thing illustrated is merely the superimposition through ignorance. There is no disagreement as to that.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- कैसे उ॰अविद्याजन्य अध्यासमात्रमें ही दृष्टान्त और दार्ष्टान्तकी समानता विवक्षित है। उसमें कोई दोष नहीं आता।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु
+
+अवित्यैयिऩाल् उण्डाऩ अत्तियासत्तिऱ्कु मात्तिरमे तिरुष्ट्टान्दम्, ताष्ट्टान्दत्तिल् पॊरुन्दुमॆऩ (इवैगळिऩ् पॊदुवाऩ तऩ्मै) कूऱप्पट्टदु, अदु माऱुबडादु। आऩाल् नी अऱिबवऩिडत्तिल् (ञादाविऩिडत्तिल्) माऱुबडुगिऱदु ऎऩ्ऱु नी करुदिऩाल् अदऱ्कुम् मूप्पु, मरणम् मुदलियवैयुम् माऱक्कूडियदु ऎऩ्ऱु काट्टप्पट्टदु।
+
+</details>
+
+</details>
+
+यत् तु ज्ञातरि व्यभिचरति इति मन्यसे; तस्यापि अनैकान्तिकत्वं दर्शितं जरादिभिः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+However, as for your contention that the illustration fails with regard to the Knower, that too has been shown to be inapt by citing the example of decrepitude etc. \[If it be held that objects of experience may be superimposed on one another, but they cannot be superimposed on the experiencer, the answer is that this cannot be a universal proposition. For decrepitude and death, which are matters of experience, are superimposed on the Self, the experiencer.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु तुम जो यह मानते हो कि ज्ञातामें दृष्टान्त और दार्ष्टान्तकी विषमताका दोष आता है; तो उसका भी अपवाद; जरामृत्यु आदिके दृष्टान्तसे दिखला दिया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञेयान्तरे ज्ञेयस्यारोपनियमाज्ज्ञातरि नारोपः स्याद् इत्य् आशङ्क्याह -- **यत्त्विति।** नायं नियमो ज्ञातरि जराद्यारोपस्योक्तत्वाद् इत्य् आह -- **तस्यापीति।** ज्ञेयस्यैव ज्ञेयान्तरे ऽध्यास-नियमस्येति यावत्। अतो ज्ञातरि नारोपव्यभिचार-शङ्केत्यर्थः।
+
+</details>
+
+</details>
+
+अविद्यावत्त्वात् क्षेत्रज्ञस्य संसारित्वम् इति चेत्; न अविद्यायाः तामसत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: May it not be that the Knower of the field becomes a mundane being owing to his having ignorance;  Reply: No, because ignorance is of the nature of tamas.  Since ignorance has the nature of covering, it is indeed a notion born of tamas; it makes one perceive contrarily, or it arouses doubt, or it leads to non-perception.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- यदि ऐसा कहें कि अविद्यायुक्त होनेसे क्षेत्रज्ञको ही संसारित्व प्राप्त हुआ;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मन्य-विद्या-ध्यासे तत्राविद्यायाः स्वाभाविकत्वात् तद् अधीनत्वं संसारित्वम् अपि तथा स्याद् इति शङ्कते -- **अविद्यावत्त्वाद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+क्षेत्तिरक्ञऩ् अवित्यैयुडऩ् कूडियिरुप्पदाल् (क्षेत्ति रक्ञऩुक्कु अवित्यै इरुप्पदाल्) क्षेत्तिरक्ञऩुक्कु संसारित् तुवम् इरुक्किऱदु ऎऩ्ऱाल्?
+
+</details>
+
+</details>
+
 तामसो हि प्रत्ययः; आवरणात्मकत्वात् अविद्या विपरीत-ग्राहकः; संशयोपस्थापको वा; अग्रहणात्मको वा विवेक-प्रकाश-भावे तद् अभावात्; तामसे च आवरणात्मके तिमिरादि-दोषे सति  
-अग्रहणादेः अविद्या-त्रयस्य उपलब्धेः॥  
-  
-अत्र आह -- एवं तर्हि ज्ञातृ-धर्मः अविद्या।  
-न करणे चक्षुषि तैमिरिकत्वादि-दोषोपलब्धेः।  
-यत्तु मन्यसे -- ज्ञातृ-धर्मः अविद्या; तद् एव च अविद्या-धर्मवत्त्वं क्षेत्रज्ञस्य संसारित्वम् तत्र यद् उक्तम् ईश्वर एव क्षेत्रज्ञः; न संसारी इत्य् एतत् अयुक्तम् इति -- तत् न यथा करणे चक्षुषि विपरीत-ग्राहकादि-दोषस्य दर्शनात्।  
+अग्रहणादेः अविद्या-त्रयस्य उपलब्धेः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For it disappears with the dawn of discrimination.  And the three kind of ignorance, viz non-perception etc. \[Etc: false perception and doubt.\], are experienced when there are such defects as blindness etc. which are forms of tamas and have the nature of veiling. \[It is known through the process of agreement and difference that false perception etc. arise from some defects,and they are not the alities of the Self.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तो उ॰ -- यह कहना ठीक नहीं क्योंकि अविद्या; तामस प्रत्यय है। तामस प्रत्यय; चाहे विपरीत ग्रहण करनेवाला,( विपर्यय ) हो; चाहे संशय उत्पन्न करनेवाला ( संशय ) हो और चाहे कुछ भी ग्रहण न करनेवाला हो; आवरणरूप होनेके कारण वह अविद्या ही है; क्योंकि विवेकरूप प्रकाशके होनेपर वह दूर हो जाता है तथा आवरणरूप तमोमय तिमिरादि दोषोंके रहते हुए ही अग्रहण आदिरूप तीन प्रकारकी अविद्याका अस्तित्व उपलब्ध होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+काऽविद्या विपरीत-ग्रहादिर्वाऽनाद्य्–अनिर्वाच्याज्ञानं वा; नाद्यो विपरीत-ग्रहादेस्तमः-शब्दितानिर्वाच्याज्ञान-कार्यत्वात्  
+तन्-निष्ठस्यात्म-धर्मत्वायोगाद् इत्याह -- **नेत्यादिना।** तद् एव प्रपञ्चयति -- **तामसो हीति।** आवरणात्मकत्वं वस्तुनि सम्यक्-प्रकाश-प्रतिबन्धकत्वम्। विपरीत-ग्रहणादेर् अविद्या-कार्यत्वं विद्यापोहत्वेन साधयति -- **विवेकेति।** न च कारणाविद्याऽनाद्य्–अनिर्वाच्यात्म-धर्मः स्याद् इति युक्तम् अनिर्वाच्यत्वाद् एव तस्यास् तद् धर्मत्वस्य दुर्वचत्वाद् इति भावः। किञ्च विपरीत-ग्रहादेर् अन्वय-व्यतिरेकाभ्यां  
+दोष-जन्यत्वावगमाद् अपि नात्मधर्मतेत्याह -- **तामसे चेति।** तमः-शब्दिताज्ञानोत्थ-वस्तु-प्रकाश-प्रतिबन्धक-स्तिमिरकाचादि-दोषस्तस्मिन् सत्य-ज्ञानं मिथ्याधीः संशयश् चेति त्रयस्योपलम्भाद् असति तस्मिन्नप्रतीतेर् अन्वय-व्यतिरेकाभ्यां विपरीत-ज्ञानादेर्दोषाधीनत्वाधिगमान्न केवलात्म-धर्मतेत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(संसारित्तुवम्) इल्लै। एऩ् ऎऩिल् अवित्यैयाऩदु ताम् समाऩदादलिऩ् तामसमागिय पिरत्ययमाऩदु(ऎण्णमाऩदु) मऱैक्कुम् तऩ्मै उडैमैयाल् अवित्या ऎऩप्पडुगिऱदु। अदुवे विबरीदमाग किरहिप्पदु(उणर्गिऱदु). सन्देहत्तै उण्डाक्कुवदु, अल्लदु ऒऩ्ऱैयुम् किरहिक्कादु (उणरादु) विवेगरूबमाऩ पिरगासम् इरुक्कुम्बॊऴुदु तामसमाऩदु इरुक्कादु। आवरण रूब तामस मयमाऩ तिमिरम् मुदलिय तोषङ्गळ् इरुक्कुम्बॊऴुदु उणरामल् इरुत्तल् मुदलिय मूऩ्ऱु अवित्या तोषङ्गळ् काणप्पडुगिऩ्ऱऩ।
+
+</details>
+
+</details>
+
+अत्र आह -- एवं तर्हि ज्ञातृ-धर्मः अविद्या।   
+न करणे चक्षुषि तैमिरिकत्वादि-दोषोपलब्धेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Here it is asserted that if this be the case, then ignorance is a ality of the knower;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- यदि यह बात है तब तो अविद्या ज्ञाताका धर्म हुआ उ॰ -- यह कहना ठीक नहीं क्योंकि तिमिररोगादिजन्य दोष चक्षु आदि करणोंमें ही देखे जाते हैं ( ज्ञाता आत्मामें नहीं )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दोषस्य निमित्तत्वाद् भाव-कार्यस्योपादान-नियमादनिर्वाच्याविद्यायाश् चासंमतेस्तस्यैव विपर्ययादेर् उपादानम् इति चोदयति -- **अत्राहेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु कूऱुगिऱाऩ्- इव्वाऱाऩाल् अवित्यैक्कु अऱिबवऩिऩ् तऩ्मै (ञादाविऩ् तऩ्मै) याम् ऎऩिल्।
+
+अव्वाऱु कूऱुदल् सरियल्ल, एऩ् ऎऩिल् तिमिर मुदलियवैगळाल् उण्डागुम् तोषङ्गळ् करणङ्गळागिय कण् मुदलियवैगळिल् पार्क्कप्पडुगिऱदु।(ञादा आत्माविल् इल्लै) ऎऩ्ऱु इव् वाऱु करुदिऩाय् आगिल् क्षेत्तिरक्ञऩुक्कु (ञादाविऱ्कु) अवित् यैयागिय तर्मत्तुवम् इरुप्पदाल् अदऱ्कु संसारित्तुवम् एऱ्पडु किऱदु। आगैयाल् अव्वाऱु कूऱुवदु सरियल्ल। इव्वाऱु इरुन् दाल् ईस्वरऩे क्षेत्रक्ञऩ्। संसारि अल्ल ऎऩ्ऱु कूऱिऩदु पॊरुन्दाददागुम्। अव्वाऱु अल्ल एऩॆऩिल् करणमागिय कण्गळिऩाल् विबरीदमागक् किरहिक्कप्पडुदल् मुदलिय तोषङ्गळैप् पार्क्किऱोम्। आऩालुम् विबरीदमाग किरहित्तल् मुदलिय तोषङ्गळुक्कुक् कारणमागिय तिमिरम् मुदलिय तोषङ्गळ् किर हिप्पवऩिडत्तिल् काण्बदिल्लै। (अव्वाऱेदेहत्तिऩुडैय तर्ममुम् आत्माविऩिडत्तिल् काणप्पडुवदिल्लै)
+
+</details>
+
+</details>
+
+यत्तु मन्यसे -- ज्ञातृ-धर्मः अविद्या; तद् एव च अविद्या-धर्मवत्त्वं क्षेत्रज्ञस्य संसारित्वम् तत्र यद् उक्तम् ईश्वर एव क्षेत्रज्ञः; न संसारी इत्य् एतत् अयुक्तम् इति -- तत् न यथा करणे चक्षुषि विपरीत-ग्राहकादि-दोषस्य दर्शनात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: No, for the defects such as blindness are seen to belong to the eye which is an organ.  As for your notion that 'ignorance is a ality of the experiencer, and the very fact of being possessed of the ality of ignorance is what constitutes the mundane state of the Knower of the field; the assertion which was made (by the Vedantin) in that connection, "that the Knower of th field is God Himself and not a mundane being, " is improper,'-this is not so.  As for example: Since such defects as false perception etc. are seen to belong to the organ eye, therefore false perception etc. or their causes, viz defects like blindness etc., do not belong to the perceiver.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो तुम ऐसा मानते हो कि अविद्या ज्ञाताका धर्म है और अविद्यारूप धर्मसे युक्त होना ही उसका संसारित्व है; इसलिये यह कहना ठीक नहीं है कि ईश्वर ही क्षेत्रज्ञ है और वह संसारी नहीं है सो तुम्हारा ऐसा मानना युक्तियुक्त नहीं है क्योंकि नेत्ररूप करणमें विपरीत ग्राहकता आदि दोष देखे जाते हैं तो भी वे विपरीतादि ग्रहण या उनके कारणरूप तिमिरादि दोष ज्ञाताके नहीं हो जाते ( उसी प्रकार देहके धर्म भी आत्माके नहीं हो सकते )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विपरीत-ग्रहादेर् दोषोत्थत्वं सप्तम्य्-अर्थः। अग्रहादि-त्रितयमविद्या। विपर्ययादेः सत्योपादानत्वे सत्यत्व-प्रसङ्गान्नात्मा तद् उपादानं किंतु दोषस्य चक्षुर्-आदि-धर्मकत्व-ग्रहणाद् अग्रहणादेर् अपि दोषत्वात् करण-धर्मत्वे करणमविद्योत्थमन्तःकरणं न च तद्धेतुर-विद्याऽसिद्धेति वाच्यमज्ञोऽहमित्य्-अनुभवात् स्वापे चाज्ञान-परामर्शात् तद् अवगमात् कार्य-लिङ्गकानुमानाद् आगमाच् च तत्-प्रसिद्धेर् इति परिहरति -- **नेत्यादिना।** संगृहीत-चोद्य-परिहारयोश् चोद्यं विवृणोति -- **यत्त्विति।** अविद्यावत्त्वेऽपि ज्ञातुर् असंसारित्वादुत्खा-तदंष्ट्रोरगवद-विद्या किं करिष्यतीत्याशङ्क्याह -- **तद् एवेति।** मिथ्या-ज्ञानादिमत्त्वमेवात्मनः संसारित्वम् इति स्थिते फलितम् आह -- **तत्रेति।**
+
+</details>
+
+</details>
+
 न विपरीतादि-ग्रहणं तन्-निमित्तं वा तैमिरिकत्वादि-दोषः ग्रहीतुः; चक्षुषः संस्कारेण तिमिरे अपनीते ग्रहीतुः अदर्शनात् न ग्रहीतुर्धर्मः यथा तथा सर्वत्रैव अग्रहण-विपरीत-संशय-प्रत्ययाः  
-तन्-निमित्ताः करणस्यैव कस्यचित् भवितुम् अर्हन्ति; न ज्ञातुः क्षेत्रज्ञस्य।  
+तन्-निमित्ताः करणस्यैव कस्यचित् भवितुम् अर्हन्ति; न ज्ञातुः क्षेत्रज्ञस्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Just as blindness of the eyes does not pertain to the perceiver since on being curved through treatment it is not seen in the perceiver, similarly notions like non-perception, false perception, doubt, and their causes should, in all cases, pertain to some organ; not to the perceiver, the Knower of the field.  And since they are objects of perception, they are not alities of the Knower in the same way that light is of a lamp.  Just because they are objects of perception, they are cognized as different from one's own Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जैसे आँखका संस्कार करके तिमिरादि प्रतिबन्धको हटा देनेपर ग्रहीता पुरुषमें वे दोष नहीं देखे जाते; इसलिये वे ग्रहीता पुरुषके धर्म नहीं हैं; वैसे ही अग्रहण; विपरीतग्रहण और संशय आदि प्रत्यय तथा उनके कारणरूप तिमिरादि दोष भी सर्वत्र किसीनकिसी करणके ही हो सकते हैं -- ज्ञाता पुरुषके अर्थात् क्षेत्रज्ञके नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न कारणे चक्षुषीत्यादिनोक्तमेव परिहारं प्रपञ्चयति -- **तन्नेत्यादिना।** तिमिरादि-दोषस् तत्-कृतो विपरीत-ग्रहादिश् च न ग्रहीतुर् आत्मनो ऽस्तीत्य्-अत्र हेतुम् आह -- **चक्षुष इति।** तद्गतेनाञ्जनादि-संस्कारेण तिमिरादौ पराकृते देवदत्तस्य ग्रहीतुर्दोषाद्य्-अनुपलम्भान्न तस्य तद् धर्मत्वम् अतो विमतं तत्त्वतो नात्मधर्मो दोषत्वात् तत्-कार्यत्वाद् वा संमतवद् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु कण्गळै सरिसॆय्वदिऩाल् तोषमाऩदु नीङ्गु वदु किरहिप्पवऩिडत्तिल् इल्लाददिऩाल् किरहिप्पवऩुडैय तर् ममल्ल (तऩ्मै अल्ल) वा अव्वाऱे ऎङ्गुम् किरहिक्काददुम् विबरीदम्, सन्देहङ्गळ् मुदलियवै ऒरुवऩुक्कु पिरत्तिययङ्गळ् (ऎण्णङ्गळ्) अदऩ् निमित्तमागिय करणत्तिऩुडैयदागुम्। आऩाल् ञादावागिय क्षेत्रक्ञऩुडैय तर्मङ्गळ् आगादु।
+
+</details>
+
+</details>
+
 संवेद्यत्वाच् च तेषां प्रदीप-प्रकाशवत् न ज्ञातृ-धर्मत्वम् -- संवेद्यत्वाद् एव स्वात्म-व्यतिरिक्त-संवेद्यत्वम् सर्व-करण-वियोगे च कैवल्ये  
-सर्व-वादिभिः अविद्यादि-दोषवत्त्वानभ्युपगमात्।  
-आत्मनः यदि क्षेत्रज्ञस्य अग्न्युष्णवत् स्वः धर्मः; ततः न कदाचिद् अपि तेन वियोगः स्यात्।  
-अविक्रियस्य च व्योमवत् सर्व-गतस्य अमूर्तस्य आत्मनः केन चित् संयोग-वियोगानुपपत्तेः; सिद्धं क्षेत्रज्ञस्य नित्यम् एव ईश्वरत्वम् अनादित्वान् निर्गुणत्वात् (गीता 13।31) इत्याद् ईश्वर-वचनाच् च॥ 
+सर्व-वादिभिः अविद्यादि-दोषवत्त्वानभ्युपगमात्।
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, it is denied by all schools of thought that in Liberation, when all the organs depart, there is any association with such defects as ignorance etc. If they (the defects) be the alities of the Self Itself, the Knower of the field, as heat is of fire, then there can never be a dissociation from them.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके सिवा वे जाननेमें आनेवाले ( ज्ञानके विषय ) होनेसे भी दीपकके प्रकाशकी भाँति ज्ञाताके धर्म नहीं हो सकते क्योंकि वे ज्ञेय हैं; इसलिये अपनेसे अतिरिक्त किसी अन्यद्वारा जाननेमें आनेवाले हैं। सभी आत्मवादी समस्त करणोंसे आत्माका वियोग होनेके उपरान्त कैवल्य अवस्थामें आत्माको अविद्यादि दोषोंसे रहित मानते हैं;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किञ्च विपरीत-ग्रहादिस्तत्त्वतो नात्मधर्मो वेद्यत्वात्संप्रतिपन्नवद् इत्याह -- **संवेद्यत्वाच् चेति।** किञ्च यद् वेद्यं तत् स्वातिरिक्त-वेद्यं यथा दीपादीति व्याप्तेर् विपरीत-ग्रहादीनाम् अपि वेद्यत्वाद् अतिरिक्त-वेद्यत्वे संवेदिता न संवेद्य-धर्मवान् वेदितृत्वाद् यथा देवदत्तो न स्व-संवेद्य-रूपादिमान् इत्य् अनुमानान्तरम् आह -- **संवेद्यत्वाद् एवेति।** किञ्च विपरीत-ग्रहादयस्तत्त्वतो नात्मधर्मा व्यभिचारित्वात् कृशत्वादिवदित्याह -- **सर्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(ञाऩ विषयङ्गळ्) नऩ्ऱाग अऱियप्पडुवदाल् अवैगळुक्कु विळक्किऩ् पिरगासम् (मऱ्ऱविषयङ्गळै विळक्कुवदु) पोल् अदऱ्कु अऱिबवऩिऩ् तर्मम् इल्लै। अऱियप्पडुवदिऩा लेये स्व (तऩ्) आत्मावैत् तविर अऱियप्पडुम् पॊरुळ् वेऱागिऱदु।
+
+ऎल्ला आत्मवादिगळुम् ऎल्ला इन्दिरियङ्गळुम् (करणङ्गळुम्) अडङ्गिय (नीङ्गिय) कैवल्यत्तिल् अवित्या तोषमाऩदु नासम् अडैन्दु विट्टदु ऎऩ्ऱु कूऱुगिऱार्गळ्। आत्माविऱ्कु अदा वदु क्षेत्रक्ञऩुक्कु अक्ऩियिल् सूडु पोल तऩ्ऩुडैय सॊन्द तर्ममाग इरुन्दाल् ऒरु पॊऴुदुम् अदऱ्कु नासम् उण्डागादु।
+
+</details>
+
+</details>
+
+आत्मनः यदि क्षेत्रज्ञस्य अग्न्युष्णवत् स्वः धर्मः; ततः न कदाचिद् अपि तेन वियोगः स्यात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, since there can be no association with or dissociation from anything for the immutable, formless Self which is all-pervading like space, therefore it is established that the Knower of the field is ever identical with God.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इससे भी ( उपर्युक्त सिद्धान्त ही सिद्ध होता है ) क्योंकि यदि अग्निकी उष्णताके समान ये ( सुखदुःखादि दोष ) क्षेत्रज्ञ आत्माके अपने धर्म हों तो उनसे उसका कभी वियोग नहीं हो सकेगा।
+
+</details>
+
+</details>
+
+अविक्रियस्य च व्योमवत् सर्व-गतस्य अमूर्तस्य आत्मनः केन चित् संयोग-वियोगानुपपत्तेः; सिद्धं क्षेत्रज्ञस्य नित्यम् एव ईश्वरत्वम् अनादित्वान् निर्गुणत्वात् (गीता 13।31) इत्याद् ईश्वर-वचनाच् च॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This follows alos from the utternance of the Lord, 'Being without beginning and without alities' (31), etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके सिवा आकाशकी भाँति सर्वव्यापक; मूर्तिरहित; निर्विकार आत्माका किसीके साथ संयोगवियोग होना सम्भव नहीं है; इससे भी क्षेत्रज्ञकी नित्य ईश्वरता ही सिद्ध होती है। तथा अनादित्वान्निर्गुणत्वात् इत्यादि भगवान्के वचनोंसे भी क्षेत्रज्ञका नित्य ईश्वरत्व हि सिद्ध होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तम् एव विवृण्वन्नात्मनो विपरीत-ग्रहादिः स्वाभाविको वागन्तुको वेति विकल्प्याद्यं दूषयति -- **आत्मन इति।** अतो  
+  
+निर्मोक्षो ऽविद्यातज्जध्वस्तेरसद्-भावाद् इति भावः। आगन्तुको ऽपि स्वतश् चेदम् उक्तिः परतश् चेत्तत्राह -- **अविक्रियस्येति।** विभुत्वाद् अविक्रियत्वाद् अमूर्तत्वाच्चात्मा व्योमवन्न केन चित् संयोग-विभागाव् अनुभवति नहि विक्रियाभावे व्योम्नि वस्तुतः संयोग-विभागावसङ्गत्वाच्चात्मनस् तद् असंयोगान्न परतो ऽपि तस्मिन् विपरीत-ग्रहादित्यर्थः। तस्यात्म-धर्मत्वाभावे फलितम् आह -- **सिद्धम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् आगायत्तैप् पोल् ऎङ्गुम् वियाबित्तु, रूबमऱ् ऱुम् निर्विगारमायुम् उळ्ळ आत्माविऱ्कु ऎदऩुडऩुम् सेर्क्कै यो, सेर्क्कै इऩ्मैयो सम्बविक्कादु। इदऩालुम् क्षेत्ति रक्ञऩुक्कु ईस्वरत्तुवमाऩदु नित्तियम् ऎऩ्ऱु सित्तिक्किऱदु।
+
+"(अऩादित्वान्निर्गुणत्वात् = अनादियायुम्, निर्गुणमायुमि रुप्पदाल्)” ऎऩ्बदु मुदलिय ईस्वररुडैय वसऩङ्गळिऩालुम्
+
+</details>
+
+</details>
 
 > ननु एवं सति  
-संसार-संसारित्वाभावे शास्त्रानर्थक्यादि-दोषः स्याद् 
+संसार-संसारित्वाभावे शास्त्रानर्थक्यादि-दोषः स्याद्
 
 इति चेत्;  
-न - सर्वैर् अभ्युपगतत्वात्।  
+न - सर्वैर् अभ्युपगतत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Well, if this be so, then, owing to the nonexistence of the world and the mundane creatures, there will arise the defect of the uselessness of the scriptures, etc.  Reply: No, since this (defect) is admitted by all.
 
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-पू₀ -- ऐसा मान लेनेपर तो संसार और संसारित्वका अभाव हो जानेके कारण शास्त्रकी व्यर्थता आदि दोष उपस्थित होंगे  
-
-उ₀ -- नहीं क्योंकि यह दोष तो सभीने स्वीकार किया है।  
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-> ननु एवं सति  
-संसार-संसारित्वाभावे शास्त्रानर्थक्यादि-दोषः स्याद् 
-
-इति चेत्;  
-न - सर्वैर् अभ्युपगतत्वात्।  
+पू॰ -- ऐसा मान लेनेपर तो संसार और संसारित्वका अभाव हो जानेके कारण शास्त्रकी व्यर्थता आदि दोष उपस्थित होंगे  
+ उ॰ -- नहीं क्योंकि यह दोष तो सभीने स्वीकार किया है।
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मनो निर्धर्मकत्वे  
+भगवद्-अनुमतिमाह -- **अनादित्वाद् इति।** ईश्वरत्वे सत्यात्मनो ऽसंसारित्वे विधि-शास्त्रस्याध्यक्षादेश्चानर्थक्यात्तात्त्विकम् एव तस्य संसारित्वम् इति शङ्कते -- **नन्व् इति।** विद्यावस्थायामविद्यावस्थयां वा शास्त्रानर्थक्यम् इति विकल्प्याद्यं प्रत्याह -- **न सर्वैर् इति।** विदुषो मुक्तस्य,संसार तद् आधारत्वयोर् अभावस्य सर्व-वादि-संमतत्वात् तत्र शास्त्रानर्थक्यादि चोद्यं मयैव न प्रतिविधेयमित्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱाऩाल् संसारमुम्, संसारित्तुवमुम् इल्लाविडिल् सास्तिरत्तिऱ्कु अर्त्तमऱ्ऱदु ऎऩ्बदु मुदलिय तोषङ्गळ् एऱ्पडुमे ऎऩिल्
+
+</details>
+
+</details>
 
 सर्वैर् हि आत्म-वादिभिर् अभ्युपगतः दोषः  
-न +एकेन परिहर्तव्यः भवति।  
+न +एकेन परिहर्तव्यः भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+A defect that is admitted by all who believe in the Self is not to be explained by one alone!
 
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-सभी आत्म-वादियों द्वारा स्वीकार किये हुए दोषका किसी एकके लिये ही परिहार करना आवश्यक नहीं है।  
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-सर्वैर् हि आत्म-वादिभिर् अभ्युपगतः दोषः  
-न +एकेन परिहर्तव्यः भवति।  
+सभी आत्म-वादियों द्वारा स्वीकार किये हुए दोषका किसी एकके लिये ही परिहार करना आवश्यक नहीं है।
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऱ्पडादु, एऩ् ऎऩिल् ऎल्लोरुम् अन्द तोषत्तै ऒप्पुक् कॊळ्गिऱार्गळ्। ऎल्ला आत्मवादिगळालुम् ऒप्पुक्कॊळ्ळप् पट्ट तोषमाऩदु ऒरुवराल् नीक्कमुडियाददागुम्।
+
+</details>
+
+</details>
 
 कथम् अभ्युपगतः इति?  
+ मुक्तात्मनां हि संसार-संसारित्व-व्यवहाराभावः  
+सर्वैर् एव आत्म-वादिभिः इष्यते।
 
-मुक्तात्मनां हि संसार-संसारित्व-व्यवहाराभावः  
-सर्वैर् एव आत्म-वादिभिः इष्यते।  
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हिन्दी</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-पू₀ -- इसे सबने कैसे स्वीकार किया है 
-
-उ₀ -- सभी आत्मवादियोंने मुक्त आत्मामें संसार  
-और संसारीपनके व्यवहारका अभाव माना है;  
+Objection: How has this been admitted by all; Reply: People of all schools of thought who believe in the Self admit that there is no worldly behaviour or the behaviour of a worldling in the liberated ones.
 
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-कथम् अभ्युपगतः इति?  
+पू॰ -- इसे सबने कैसे स्वीकार किया है
 
-मुक्तात्मनां हि संसार-संसारित्व-व्यवहाराभावः  
-सर्वैर् एव आत्म-वादिभिः इष्यते।  
+उ॰ -- सभी आत्मवादियोंने मुक्त आत्मामें संसार और संसारीपनके व्यवहारका अभाव माना है;
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-न च तेषां शास्त्रानर्थक्य्-आदि-दोष-प्राप्तिः अभ्युपगता।  
+संग्रह-वाक्यं विवृणोति -- **सर्वैर् इति।** अभिप्रायाज्ञानात् प्रश्ने स्वाभिप्रायम् आह -- **कथम् इत्य्-आदिना।** तर्हि मुक्तान् प्रति विधि-शास्त्रस्याध्यक्षादेश्चानर्थक्यमित्याशङ्क्याह -- **न चेति।**
+
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-परंतु ( इससे ) उनके मतमें शास्त्रकी अनर्थकता आदि दोषोंकी प्राप्ति नहीं मानी गयी। 
+इदै ऎव्वाऱु (ऎल्लोरुम्) ऒप्पुक्कॊण्डार्गळ्?
+
+ऎल्ला आत्मवादिगळाल् मुक्तात्माक्कळुक्कु संसारत्तिऩ तुम्, संसारत्तुवत्तिऩदुम् आगिय वियवहारङ्गळ् इल्लै ऎऩ्ऱु एऱ्ऱुक्कॊळ्ळप्पडुगिऱदु। सास्तिरङ्गळुक्कु अर्त्तमऱ्ऱदु ऎऩ्बदु मुदलिय तोषङ्गळ् अवर्गळुक्कु एऱ्पडादु।
+
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-न च तेषां शास्त्रानर्थक्य्-आदि-दोष-प्राप्तिः अभ्युपगता।  
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+न च तेषां शास्त्रानर्थक्य्-आदि-दोष-प्राप्तिः अभ्युपगता।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Yet, in their case (i.e. in those various schools), it is not admitted that there is any possibility of such a defect as the scriptures becoming useless, etc. Similarly, in our case let the scriptures be useless when the knowers of the field become identified with God; and purposeful within the sphere of ignorance.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु ( इससे ) उनके मतमें शास्त्रकी अनर्थकता आदि दोषोंकी प्राप्ति नहीं मानी गयी।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नहि व्यवहारातीतेषु तेषु गुण-दोषाशङ्केत्यर्थः।
+
+</details>
+
+</details>
 
 तथा नः क्षेत्र-ज्ञानाम् ईश्वरैकत्वे सति;  
 शास्त्रानर्थक्यं भवतु - अविद्याविषये च अर्थवत्त्वम् --  
 यथा द्वैतिनां सर्वेषां बन्धावस्थायाम् एव शास्त्राद्य्-अर्थवत्त्वम्;  
-न मुक्तावस्थायाम्; एवम्॥+++(5)+++  
+न मुक्तावस्थायाम्; एवम्॥+++(5)+++
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is just as in the case of all the dualists, where it is admitted that the scriptures etc. become useful in the state of bondage, not in the state of Liberation.
 
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-परंतु ( इससे ) उनके मतमें शास्त्रकी अनर्थकता आदि दोषोंकी प्राप्ति नहीं मानी गयी।  
-जैसे समस्त द्वैत-वादियोंके मतसे बन्धावस्थामें ही शास्त्र आदिकी सार्थकता है  
-मुक्त अवस्थामें नहीं;  
+जैसे समस्त द्वैतवादियोंके मतसे बन्धावस्थामें ही शास्त्र आदिकी सार्थकता है  
+मुक्तअवस्थामें नहीं;
+
+  
 वैसे ही हमारे मतमें भी  
-जीवोंकी ईश्वरके साथ एकता हो जाने पर  
-यदि शास्त्रकी व्यर्थता होती हो तो हो; अविद्यावस्थामें तो उसकी सार्थकता है ही। 
-</details>
+जीवोंकी ईश्वरके साथ एकता हो जानेपर  
+यदि शास्त्रकी व्यर्थता होती हो तो हो;
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-तथा नः क्षेत्रज्ञानामीश्वरैकत्वे सति;  
-शास्त्रानर्थक्यं भवतु  अविद्याविषये च अर्थवत्त्वम्यथा द्वैतिनां सर्वेषां बन्धावस्थायाम् एव शास्त्राद्य्-अर्थवत्त्वम्;  
-न मुक्तावस्थायाम्; एवम्।
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-> ननु आत्मनः बन्ध-मुक्तावस्थे परमार्थत एव वस्तुभूते द्वैतिनां सर्वेषाम्।  
-</details>
-
-<details><summary>हिन्दी</summary>
-
-पू₀ -- हम सब द्वैत-वादियोंके सिद्धान्तसे तो आत्माकी बन्धावस्था और मुक्तावस्था वास्तवमें ही सच्ची है।  
+अविद्यावस्थामें तो उसकी सार्थकता है ही।
 
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-> ननु आत्मनः बन्ध-मुक्तावस्थे परमार्थत एव वस्तुभूते द्वैतिनां सर्वेषाम्।  
+द्वैतिनां मते मुक्तात्मस्विवास्मत्-पक्षे ऽपि क्षेत्र-ज्ञस्येश्वरत्वे तं-प्रति च शास्त्राद्य्-आनर्थक्यं विद्यावस्थायामास्थितम् इति फलितम् आह -- **तथेति।** द्वितीयं दूषयति -- **अविद्येति।** तद् एव दृष्टान्तेन विवृणोति -- **यथेति।** एवमद्वैतिनाम् अपि विद्योदयात्  
+प्राग्-अर्थवत्त्वं शास्त्रादेर् इति शेषः। द्वैतिभिरद्वैतिनां न साम्यम् इति शङ्कते -- **नन्व् इति।** अवस्थयोर् वस्तुत्वे तन्-मते शास्त्राद्य्-अर्थवत्त्वं फलितम् आह -- **अत इति।** सिद्धान्ते तु नावस्थयोर् वस्तुतेति वैषम्यम् आह -- **अद्वैतिनाम् इति।** व्यावहारिकं द्वैतं तन्-मते ऽपि स्वीकृतमित्याशङ्क्याह -- **अविद्येति।**
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-> अतः हेयोपादेय--तत्-साधन--सद्-भावे शास्त्राद्य्-अर्थवत्त्वं स्यात्।  
+अव्वाऱु क्षेत्तिरक्ञर्गळागिय ऎङ्गळुक्कु ईस्वर ऐक्यत्तिल् सास्तिरत्तिऩ् विषयत्तिल् अर्त्तमऱ्ऱ तऩ्मै एऱ्प टलाम्। आऩाल् अवित्या विषयत्तिल् अर्त्तमुडैयदागिऱदु। ऎव्वाऱु ऎल्ला तुवैदिगळुक्कुम् पन्द अवस्तैयिऩाल् ताऩ् सास्तिरत्तिऩ् पयऩ् (अर्त्वत्तुवम्) उडैयदागिऱदु। मुक्तावस् तैयिल् अव्वाऱु अल्ल।
+
 </details>
 
-<details><summary>हिन्दी</summary>
+</details>
 
-अतः वे हेय; उपादेय हैं और उनके सब साधन भी सत्य हैं। 
+> ननु आत्मनः बन्ध-मुक्तावस्थे परमार्थत एव वस्तुभूते द्वैतिनां सर्वेषाम्।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Well, for us all dualists, bondage and Liberation of the Self are real in the truest sense.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- हम सब द्वैतवादियोंके सिद्धान्तसे तो आत्माकी बन्धावस्था और मुक्तावस्था वास्तवमें ही सच्ची है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला तुवैदिगळुडैय सित्तान्दत्तिलुम् आत्माविऩुडैय पन्दम्, मुक्तियागिय अवस्तैगळ् उण्मैये। आगै याल् तळ्ळप्पडवेण्डिय, मऱ्ऱुम् कडैबिडिक्कवेण्डिय सादऩङ्गळ् उण्मैयाग इरुप्पदाल् सास्तिरमाऩदु अर्त्तमुळ्ळ वैगळागिऩ्ऱऩ। आऩाल् अत्वैदिगळुक्कु तुवैदिगळुडैय अवित्तैयिऩाल् उण्डाऩ पन्दा अवस्तैयाऩदु उण्मै अल्लाददिऩाल् आत्माविऩिडत्तिल् अवैगळुक्कु उण्मैयऱ् ऱदायुम्, विषयमऱ्ऱदायुम् इरुप्पदाल् सास्तिरमाऩदु वीण् ऎऩिल्।
+
+</details>
+
+</details>
+
+> अतः हेयोपादेय--तत्-साधन--सद्-भावे शास्त्राद्य्-अर्थवत्त्वं स्यात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So, when things to be renounced or accepted as also the means thereto are real, the scriptures etc. become meaningful.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः वे हेय;
+
+उपादेय हैं और उनके सब साधन भी सत्य हैं।
+
+  
 इस कारण शास्त्रकी सार्थकता हो सकती है।
+
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-> अतः हेयोपादेय--तत्-साधन--सद्-भावे शास्त्राद्य्-अर्थवत्त्वं स्यात्।  
 </details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अद्वैतिनां पुनः; द्वैतस्य अपरमार्थत्वात्; अविद्या-कृतत्वात्,  
 बन्धावस्थायाश् च आत्मनः अपरमार्थत्वे +++(सति)+++ निर्विषयत्वात्;  
-शास्त्राद्य्-आनर्थक्यम् 
+शास्त्राद्य्-आनर्थक्यम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+On the other hand, may it not be that for the non-dualists, since duality deos not exist in truest sense, it being the creation of ignorance, therefore the state of bondage of the Self is not ultimately real, and hence the scriptures etc. become purposeless as they remain shorn of a subject-matter;
+
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-परंतु अद्वैतवादियोंके सिद्धान्तसे तो  
-द्वैत-भाव अविद्याजन्य और मिथ्या है;  
-अतः आत्मामें बन्धावस्था भी  
-वास्तवमें नहीं है;  
-इसलिये शास्त्रका कोई विषय न रहनेके कारण  
-शास्त्र आदिकी व्यर्थताका दोष आता है। 
+परंतु अद्वैतवादियोंके सिद्धान्तसे तो द्वैतभाव अविद्याजन्य और मिथ्या है;
+
+अतः आत्मामें बन्धावस्था भी वास्तवमें नहीं है;
+
+इसलिये शास्त्रका कोई विषय न रहनेके कारण शास्त्र आदिकी व्यर्थताका दोष आता है।
+
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-अद्वैतिनां पुनः; द्वैतस्य अपरमार्थत्वात्; अविद्या-कृतत्वात्,  
-बन्धावस्थायाश् च आत्मनः अपरमार्थत्वे +++(सति)+++ निर्विषयत्वात्;  
-शास्त्राद्य्-आनर्थक्यम् 
+कल्पित-द्वैतेन व्यवहारान्न तस्य वस्तुतेत्यर्थः।
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+</details>
 
 इति चेत्; न -  
 आत्मनः अवस्था-भेदानुपपत्तेः -  
-यदि तावत् आत्मनः बन्ध-मुक्तावस्थे युगपत् स्याताम्; क्रमेण वा।  
+यदि तावत् आत्मनः बन्ध-मुक्तावस्थे युगपत् स्याताम्; क्रमेण वा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: No, since it is not logical that the Self should have different states.
 
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-उ₀ -- यह कहना ठीक नहीं क्योंकि आत्माके अवस्थाभेद सिद्ध नहीं हो सकते;  
+उ॰ -- यह कहना ठीक नहीं क्योंकि आत्माके अवस्थाभेद सिद्ध नहीं हो सकते;
+
+  
 यदि ( आत्मामें इनका होना ) मान भी लें  
-तो आत्माकी ये बन्ध और मुक्त दोनों अवस्थाएँ एक साथ होनी चाहिये या क्रमसे
+तो आत्माकी ये बन्ध और मुक्त दोनों अवस्थाएँ एक साथ होनी चाहिये या क्रमसे।
+
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-इति चेत्; न -  
-आत्मनः अवस्था-भेदानुपपत्तेः -  
-यदि तावत् आत्मनः बन्ध-मुक्तावस्थे युगपत् स्याताम्; क्रमेण वा।  
+बन्धावस्थाया वस्तुत्वाभावे दोषान्तरम् आह -- **बन्धेति।** आत्मनस्तत्त्वतो ऽवस्था-भेदो द्वैतिनाम् अपि नास्तीति परिहरति -- **नेति।** अनुपपत्तिं दर्शयितुं विकल्पयति -- **यदीति।** तत्राद्यं दूषयति -- **युगपद् इति।**
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु कूऱुदल् सरियल्ल। एऩ् ऎऩिल् आत्माविऱ्कु अवस्ता पेदम् किडैयादु। आत्माविऱ्कु पन्द, मुक्ता अवस् तैयाऩदु सेर्न्दो अल्लदु किरममागवो इरुन्दाल्-
+
+</details>
+
+</details>
 
 युगपत् तावत् विरोधात् न संभवतः -  
-स्थिति-गती इव एकस्मिन्।  
-</details>
+स्थिति-गती इव एकस्मिन्।
 
-<details><summary>हिन्दी</summary>
+<details><summary>सर्वाष् टीकाः</summary>
 
-स्थिति और गतिकी भाँति परस्पर-विरोध  
-होनेके कारण दोनों अवस्थाएँ एक साथ तो एकमें हो नहीं सकतीं। 
-</details>
+<details><summary>गम्भीरानन्दः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-युगपत् तावत् विरोधात् न संभवतः -  
-स्थिति-गती इव एकस्मिन्।  
+If this were possible at all, then the states of bondage and freedom of the Self should be simultaneous, or successive.  As to that, they cannot occur simultaneously, since they are contradictory-like rest and motion in the same object.
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-क्रम-भावित्वे च - 
+स्थिति और गतिकी भाँति परस्परविरोध होनेके कारण दोनों अवस्थाएँ एक साथ तो एकमें हो नहीं सकतीं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इरुप्पदुम् सॆल्वदुम् पोल विरोदमाग इरुप्पदाल् पन्द मुम् मुक्तियुम् ऒरे समयत्तिल् (निगऴादु) इरुक्क मुडियादु। किरम माग निगऴुम् ऎऩिल् कारणम् इऩ्ऱि निगऴ्न्दाल् अदु मोक्षमिल् लैयॆऩ्ऱागुम्। कारणत्तोडायिऩ् ताऩाग इल्लाददाल् उण्मै इल्लै ऎऩ्ऱु आगिविडुम्। इव्वाऱाऩाल् सित्तान्दमाऩदु विरोदमागिविडुम्।
+
+</details>
+
+</details>
+
+क्रम-भावित्वे च -
 
 - निर्निमित्तत्वे अनिर्मोक्ष-प्रसङ्गः।  
 - अन्य-निमित्तत्वे च स्वतः अभावात् अपरमार्थत्व-प्रसङ्गः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Should they occur successively and without being caused, then there will arise the contingency of there being no Liberation; if they occur through some cause, then, since they do not exist inherently, there arises the contingency of their being ultimately unreal.
+
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
 यदि क्रमसे होना मानें  
 तो बिना निमित्तके बन्धावस्थाका होना माननेसे  
-तो उससे कभी छुट-कारा न होनेका प्रसङ्ग आ जायगा  
-
-और किसी निमित्तसे उसका होना मानें तो  
-स्वतः न होनेके कारण वह मिथ्या ठहरती है।  
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-क्रम-भावित्वे च - 
-
-- निर्निमित्तत्वे अनिर्मोक्ष-प्रसङ्गः।  
-- अन्य-निमित्तत्वे च स्वतः अभावात् अपरमार्थत्व-प्रसङ्गः।
+तो उससे कभी छुटकारा न होनेका प्रसङ्ग आ जायगा  
+ और किसी निमित्तसे उसका होना मानें तो  
+स्वतः न होनेके कारण वह मिथ्या ठहरती है।
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-तथा च सति अभ्युपगम-हानिः। 
+द्वितीये ऽपि क्रम-भाविन्योर् अवस्थयोर् निर्निमित्तत्वं सनिमित्तत्वं वेति विकल्प्याद्ये सदा प्रसङ्गाद् बन्ध-मोक्षयोर् अव्यवस्था स्याद् इत्याह -- **क्रमेति।** कल्पान्तरं निरस्यति -- **अन्येति।**
+
 </details>
 
-<details><summary>हिन्दी</summary>
-
-ऐसा होनेपर स्वीकार किया हुआ सिद्धान्त कट जाता है।  
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+तथा च सति अभ्युपगम-हानिः।
 
-तथा च सति अभ्युपगम-हानिः। 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In this case also the assumption becomes falsified.
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा होनेपर स्वीकार किया हुआ सिद्धान्त कट जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+बन्ध-मोक्षावस्थे न परमार्थे अस्वाभाविकत्वात् स्फटिक-लौहित्यवदिति स्थिते फलितम् आह -- **तथाचेति।** वस्तुत्वम्-इच्छतावस्थयोर् वस्तुत्वोपगमादित्यर्थः।
+
+</details>
+
+</details>
 
 किञ्च; बन्ध-मुक्तावस्थयोः पौर्वापर्य-निरूपणायां  
 बन्धावस्था पूर्वं प्रकल्प्या;  
 अनादिमती अन्तवती च तच् च प्रमाण-विरुद्धम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover, when ascertaining the precedence and succession of the states of bondage and Liberation, the state of bondage will have to be considered as being the earlier and having no beginning, but an end.
+
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-इसके सिवा बन्धावस्था और मुक्तावस्थाका आगापीछा?? निरूपण किया जाने पर  
+इसके सिवा बन्धावस्था और मुक्तावस्थाका आगापीछा? ?
+
+निरूपण किया जानेपर  
 पहले बन्धावस्थाका होना माना जायगा  
-तथा उसे आदि-रहित और अन्त-युक्त मानना पड़ेगा  
-सो यह प्रमाण-विरुद्ध है; 
+तथा उसे आदिरहित और अन्तयुक्त मानना पड़ेगा  
+सो यह प्रमाणविरुद्ध है;
 
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-किञ्च; बन्ध-मुक्तावस्थयोः पौर्वापर्य-निरूपणायां  
-बन्धावस्था पूर्वं प्रकल्प्या;  
-अनादिमती अन्तवती च तच् च प्रमाण-विरुद्धम्।
+इतश्चावस्थयोर् न वस्तुत्वमित्याह -- **किञ्चेति।** अवस्थयोर् वस्तुत्वम् इच्छता तयोर् यौगपद्यायोगाद् वाच्ये क्रमे बन्धस्य पूर्वत्वं मुक्तेश् च पाश्चात्यम् इति स्थिते बन्धस्यादित्व-कृतं दोषम् आह -- **बन्धेति।** तस्याश्चाकृताभ्यागम् अकृत-विनाश-निवृत्तये ऽनादित्वम् एष्टव्यम् अन्तवत्त्वं च मुक्त्य्-अर्थमास्थेयं तच् च यद् अनादि-भाव-रूपं तन्-नित्यं यथात्मेति व्याप्तिविरुद्धमित्यर्थः। मोक्षस्य पाश्चात्त्य-कृतं दोषम् आह -- **तथेति।** सा हि ज्ञानादि-साध्यत्वादादिमती पुनर्-आवृत्त्य्-अनङ्गीकाराद् अनन्ता च। तच् च यत् सादि-भाव-रूपं तद् अन्तवद् यथा पटादीतिव्याप्त्य्-अन्तरविरुद्धमित्यर्थः। किञ्च क्रम् अभाविनीभ्यामवस्थाभ्याम् आत्मा संबध्यते न वा; प्रथमे पूर्वावस्थया सहैवोत्तरावस्थां गच्छति चेद् उत्तरावस्थायाम् अपि पूर्वावस्थावस्थानादनिर्मोक्षः; यदि पूर्वावस्थां त्यक्त्वोत्तरावस्थां गच्छति तदा पूर्वत्यागोत्तराप्त्योरात्मनः सातिशयत्वान्नित्यत्वानुपपत्तिर् इत्य् आह -- **न चेति।** आत्मनो ऽवस्था-द्वय-संबन्धो नास्तीति द्वितीयम् अनूद्य दूषयति -- **अथेत्यादिना।**
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-तथा मोक्षावस्था आदिमती अनन्ता च प्रमाण-विरुद्धैव अभ्युपगम्यते। 
+मेलुम् पन्दावस्तै, मुक्तावस्तै मुऩ्ऩुम् पिऩ्ऩुमाग आराय्न्दोमेयाऩाल् पन्दा अवस्तैयाऩदु अनादियायुम् अन्दत्तुडऩ् (मुडिवुडैयदागवुम्) कूडियदागवुम्, मुक्ता अवस्त्तैयाऩदु आदियायुम्, अनन्दमायुम् (मुडिवु अऱ्ऱदा युम्) आगुम्। अदाऩदु पिरमाणत्तिऱ्कु विरुत्तमागुम्।
+
 </details>
 
-<details><summary>हिन्दी</summary>
-
-ऐसे ही मुक्तावस्थाको भी आदि-युक्त और अन्तरहित प्रमाण-विरुद्ध ही मानना पड़ेगा। 
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+तथा मोक्षावस्था आदिमती अनन्ता च प्रमाण-विरुद्धैव अभ्युपगम्यते।
 
-तथा मोक्षावस्था आदिमती अनन्ता च प्रमाण-विरुद्धैव अभ्युपगम्यते। 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And that is contrary to valid means of knowledge.
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसे ही मुक्तावस्थाको भी आदियुक्त और अन्तरहित प्रमाणविरुद्ध ही मानना पड़ेगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तर्हि पक्ष-द्वये ऽपि दोषा-विशेषान्नाद्वैत-मतानुरागे हेतुर् इत्य् आशङ्क्याविद्या-विषये चेत्य् उक्तं विवृणोति -- **न चेति।**
+
+</details>
+
+</details>
 
 न च अवस्थावतः अवस्थान्तरं गच्छतः  
-नित्यत्वम् उपपादयितुं शक्यम्।  
+नित्यत्वम् उपपादयितुं शक्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Similarly it will have to be admitted that the state of Liberation has a beginning, but no end- which is certainly opposed to valid means of knowledge.  And it is not possible to established eternality for something that has states nd undergoes a change from one state to another.
+
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-तथा आत्माकी अवस्थावाला और एक अवस्थासे दूसरी अवस्थामें जानेवाला  
-मानकर उसका नित्यत्व सिद्ध करना भी सम्भव नहीं है।
+तथा आत्माकी अवस्थावाला और एक अवस्थासे दूसरी अवस्थामें जानेवाला मानकर उसका नित्यत्व सिद्ध करना भी सम्भव नहीं है।
+
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-न च अवस्थावतः अवस्थान्तरं गच्छतः  
-नित्यत्वम् उपपादयितुं शक्यम्।  
+अव्वाऱे (आत्मा) अवस्तै उडैयदु। ऒरु अवस्तैयि लिरुन्दु मऱ्ऱॊरु अवस्तैयै अडैगिऱदु ऎऩ्ऱाल् अदऱ्कु नित्यत्तुवम् कूऱमुडियादु।
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+</details>
 
 अथ अनित्यत्व-दोष-परिहाराय  
-बन्ध-मुक्तावस्था-भेदो न कल्प्यते।  
+बन्ध-मुक्तावस्था-भेदो न कल्प्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+On the other hand, if for avoiding the defect of non-eternality the different states of bondage and Liberation be not assumed, then, even for the dualists such defects as the purposelessness of the scriptures become certainly unavoidable.
+
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-जब कि आत्मामें अनित्यत्वके दोषका परिहार  
-करनेके लिये बन्धावस्था और मुक्तावस्थाके भेदकी कल्पना नहीं की जा सकती। 
+जब कि आत्मामें अनित्यत्वके दोषका परिहार करनेके लिये बन्धावस्था और मुक्तावस्थाके भेदकी कल्पना नहीं की जा सकती।
 
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-अथ अनित्यत्व-दोष-परिहाराय  
-बन्ध-मुक्तावस्था-भेदो न कल्प्यते।  
+इप्पॊऴुदु(आत्माविऱ्कु) अनित्तियम् ऎऩ्ऩुम् तोषम् निवर्त्ति सॆय्वदऱ्काग पन्दम्, मुक्ति ऎऩ्ऱ अवस्ता पेदमाऩदु कल्बिक्कप्पडविल्लै आगैयाल् अत्वैदिगळुडैय कॊळ् कैयिलुम् सास्तिरत्तिल् पिरयोजऩमऱ्ऱदऩ्मै(वीण् ऎऩ्ऱदऩ् मै) ऎऩ्बदु मुदलिय तोषङ्गळ् नीक्क मुडियादु ताऩ्। आगै याल् कुऱ्ऱमाऩदु (त्वैद, अत्वैद कॊळ्गैगळिल्) सममाग इरुप्पदाल् अत्वैदिगळालुम् नीक्कप्पडवेण्डियदागादु।
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+</details>
 
 अतः द्वैतिनाम् अपि शास्त्रानर्थक्यादि-दोषः अ-परिहार्य एव  
 इति समानत्वात्  
-न अद्वैत-वादिना परिहर्तव्यः दोषः॥ 
+न अद्वैत-वादिना परिहर्तव्यः दोषः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, the situation being similar (for both), it is not for the Advaitin (alone) to refute the objection.
 
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-इसलिये द्वैत-वादियोंके मतसे भी शास्त्रकी व्यर्थता आदि दोष अबाध्य ही हैं। 
+इसलिये द्वैतवादियोंके मतसे भी शास्त्रकी व्यर्थता आदि दोष अबाध्य ही हैं।
 
-इस प्रकार दोनोंके लिये समान होनेके कारण  
-इस दोषका परिहार केवल अद्वैत-वादि-योंद्वारा ही किया जाना आवश्यक नहीं है। 
 
-</details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+इस प्रकार दोनोंके लिये समान होनेके कारण इस दोषका परिहार केवल अद्वैतवादियोंद्वारा ही किया जाना आवश्यक नहीं है।
 
-अतः द्वैतिनाम् अपि शास्त्रानर्थक्यादि-दोषः अ-परिहार्य एव  
-इति समानत्वात्  
-न अद्वैत-वादिना परिहर्तव्यः दोषः॥ 
+
+
+(
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+</details>
 
 न च शास्त्रानर्थक्यम्;  
-यथा-प्रसिद्धाविद्वत्-पुरुष-विषयत्वात् शास्त्रस्य।  
+यथा-प्रसिद्धाविद्वत्-पुरुष-विषयत्वात् शास्त्रस्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Nor do the scriptures become purposeless, because the scriptures are applicable to the commonly known unenlightened person.
+
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-( हमारे मतानुसार तो वास्तवमें ) शास्त्रकी व्यर्थता है भी नहीं  
-क्योंकि शास्त्र लोक-प्रसिद्ध अज्ञानीका ही विषय है।  
+हमारे मतानुसार तो वास्तवमें ) शास्त्रकी व्यर्थता है भी नहीं  
+क्योंकि शास्त्र लोकप्रसिद्ध अज्ञानीका ही विषय है।
 
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-न च शास्त्रानर्थक्यम्;  
-यथा-प्रसिद्धाविद्वत्-पुरुष-विषयत्वात् शास्त्रस्य।  
+(अत्वैदिगळुडैय कॊळ्गैप्पडियुम् उण्मैयिल्) सास् तिरमाऩदु वीण् आगादु एऩ् ऎऩिल् सास्तिरमाऩदु अक्ञाऩिगळुक्कुत्ताऩ् ऎऩ्बदु उलगप् पिरसित्तमागुम्। अक्ञाऩिगळुक् कॆऩ्ऱो पलमुम्, अदऱ्कुक् कारणमागिय अनात्माक्कळिडत्तिल् आत्मावैप् पार्क्किऱार्गळ्। ञाऩिगळ् अव्वाऱल्ल।
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+</details>
 
 अविदुषां हि फल-हेत्वोः अनात्मनोः आत्म-दर्शनम्;  
 न विदुषाम् - विदुषां हि फल-हेतुभ्याम् आत्मनः अन्यत्व-दर्शने सति;  
-तयोः अहम् इति आत्म-दर्शनानुपपत्तेः।  
+तयोः अहम् इति आत्म-दर्शनानुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is indeed in the case of the ignorant person-not in the case of the enlightened one-that there occurs the perception of identity of the Self with the effect (i.e. enjoyership) and the cause (i.e. agentship) which are not-Self.  For, in the case of the enlightened persons, it is impossible that, after the dawn of the realization of non-identity of the Self with effect and cause, they can have Self identification with these as 'I'.
 
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-अज्ञानियोंका ही फल और हेतु-रूप अनात्मवस्तुओंमें आत्मभाव होता है;  
-विद्वानोंका नहीं।  
+अज्ञानियोंका ही फल और हेतुरूप अनात्मवस्तुओंमें आत्मभाव होता है;
+
+  
+विद्वानोंका नहीं।
+
+  
 क्योंकि विद्वान्की बुद्धिमें फल और हेतुसे  
-आत्माका पृथक्त्व प्रत्यक्ष है;  
-इसलिये उसका उन (अनात्म-पदार्थों ) में यह मैं हूँ ऐसा आत्मभाव नहीं हो सकता।
+आत्माका पृथक्त्व प्रत्यक्ष है;
+
+  
+इसलिये उसका उन (अनात्मपदार्थों ) में यह मैं हूँ ऐसा आत्मभाव नहीं हो सकता।
 
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-अविदुषां हि फल-हेत्वोः अनात्मनोः आत्म-दर्शनम्;  
-न विदुषाम् - विदुषां हि फल-हेतुभ्याम् आत्मनः अन्यत्व-दर्शने सति;  
-तयोः अहम् इति आत्म-दर्शनानुपपत्तेः।  
+तद् एव स्फुटयति -- **अविदुषां हीति।** फलं भोक्तृत्वं कर्तृत्वं हेतुः; यद् वा फलं देह-विशेषो हेतुर् अदृष्टं तयोर् अनात्मनोर् भोक्ताहं कर्ताहं मनुष्योऽहमित्याद्य्-आत्म-दर्शनम्  
+अधिकार-कारकं तेनाविद्वद्-विषयं विधि-निषेध-शास्त्रम् इत्यर्थः। विदुषाम् अपि मनुष्योऽहमित्यादि-व्यवहारात् तद् विषयं शास्त्रं किं न स्याद् इत्याशङ्क्याह -- **नेति।** भोक्तृत्व-कर्तृत्वाभ्यां ब्राह्मण्यादि-मतो देहाद् धर्माधर्माभ्यां चात्मनो ऽन्यत्वं पश्यतो न विधि-निषेधाधिकारित्वम् उक्त-फलादावात्मीयाभिमानासंभवादित्यर्थः।
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩिगळुक्कल्लवा पलत्तिलुम्, अन्दक्करणत्तिलुम् आत् माविऱ्कु वेऱाऩदु ऎऩ्ऱ ञाऩम् इरुप्पदिऩाल् अवैगळिल् नाऩ् ऎऩ्ऱ आत्म ञाऩमाऩदु एऱ्पडादु।
+
+</details>
+
+</details>
 
 न हि अत्यन्त-मूढः उन्मत्तादिर् अपि जलाग्न्योः छाया-प्रकाशयोर् वा ऐकात्म्यं पश्यति  
 किमुत विवेकी।+++(5)+++
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Surely, not even a downright fool, or a lunatic and such others, see water and fire or shade and light as identical; what to speak of a discriminating person!
+
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-अत्यन्त मूढ़ और उन्मत्त आदि भी जल और अग्निकी;  
-या छाया और प्रकाशकी एकता नहीं मानते;  
+अत्यन्त मूढ़ और उन्मत्त आदि भी जल और अग्निकी;
+
+  
+या छाया और प्रकाशकी एकता नहीं मानते;
 
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-न हि अत्यन्त-मूढः उन्मत्तादिर् अपि जलाग्न्योः छाया-प्रकाशयोर् वा ऐकात्म्यं पश्यति  
-किमुत विवेकी।
+आत्मनो देहादेर् अन्यत्व-दर्शिनो न देहादावात्मधीर् इत्य् एतद् उपपादयति -- **नहीति।**
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मिगुन्द मूडत्तऩ्मै उडैयवऩ्, पित्तु पिडित्तवऩ् मुदलि योरुम् कूड नीरुम्, नॆरुप्पुम् अव्वाऱे निऴल्, वॆळिच्चम् इवैगळै ऒऩ्ऱॆऩ्ऱु पार्क्कमाट्टार्गळ्। अव्वाऱु ऎऩिल् विवेगिगळैप् पऱ्ऱि केट्कवुम् वेण्डुमो?
+
+</details>
+
+</details>
 
 तस्मात् न विधि-प्रतिषेध-शास्त्रं तावत्  
-फल-हेतुभ्याम् आत्मनः अन्यत्व-दर्शिनः भवति।  
-</details>
+फल-हेतुभ्याम् आत्मनः अन्यत्व-दर्शिनः भवति।
 
-<details><summary>हिन्दी</summary>
+<details><summary>सर्वाष् टीकाः</summary>
 
-फिर विवेकीकी तो बात ही क्या है सुतरां फल और हेतुसे आत्माको भिन्न समझ  
-लेनेवाले ज्ञानीके लिये विधि-निषेध-विषयक शास्त्र नहीं है। 
+<details><summary>गम्भीरानन्दः</summary>
 
-</details>
-
-<details><summary>हिन्दी</summary>
-
-फिर विवेकीकी तो बात ही क्या है सुतरां फल और हेतुसे आत्माको भिन्न समझ  
-लेनेवाले ज्ञानीके लिये विधि-निषेध-विषयक शास्त्र नहीं है। 
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-तस्मात् न विधि-प्रतिषेध-शास्त्रं तावत्  
-फल-हेतुभ्याम् आत्मनः अन्यत्व-दर्शिनः भवति।  
+Therefore, such being the case, the scriptures dealing with injunction and prohibition do not concern a person who sees the distinction of the Self from effect and cause.
 
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर विवेकीकी तो बात ही क्या है सुतरां फल और हेतुसे आत्माको भिन्न समझ लेनेवाले ज्ञानीके लिये विधिनिषेधविषयक शास्त्र नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विदुषो न विधि-निषेधाधिकारितेत्युक्तमुपसंहरति -- **तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् पलम्, अदऩ् कारणम् इवै इरण्डुम् आत्मा वैत् तविरवेऱु ऎऩ्ऱु अऱिन्द ञाऩिक्कु विदि, निषेदङ्गळै विषयमाग उडैय सास्तिरङ्गळ् तेवैयिल्लै।
+
+</details>
+
+</details>
 
 न हि "देवदत्त; त्वम् इदं कुरु" इति कस्मिंश्चित् कर्मणि नियुक्ते;  
 विष्णुमित्रः "अहं नियुक्तः" इति तत्रस्थः  
 नियोगं श्रृण्वन्न् अपि प्रतिपद्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For, when Devadatta is ordered to do som work with the words, 'You do this,' Visnumitra who happens to be there does not, even on hearing the ;nd, conclude, 'I have been ordered.' But this conclusion is reasonable when the person for whom the order is meant is not understood.
+
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-जैसे हे देवदत्त तू अमुक कार्य कर इस प्रकार किसी कर्ममें ( देवदत्तके ) नियुक्त  
-किये जाने पर वहीं खड़ा हुआ विष्णुमित्र उस नियुक्तिको सुनकर भी; यह नहीं समझता कि मैं नियुक्त किया गया हूँ। 
+जैसे हे देवदत्त तू अमुक कार्य कर इस प्रकार किसी कर्ममें ( देवदत्तके ) नियुक्त किये जानेपर वहीं खड़ा हुआ विष्णुमित्र उस नियुक्तिको सुनकर भी;
+
+यह नहीं समझता कि मैं नियुक्त किया गया हूँ।
+
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-न हि "देवदत्त; त्वम् इदं कुरु" इति कस्मिंश्चित् कर्मणि नियुक्ते;  
-विष्णुमित्रः "अहं नियुक्तः" इति तत्रस्थः  
-नियोगं श्रृण्वन्न् अपि प्रतिपद्यते।
+शास्त्रस्याविद्वद्-विषयत्वम् इव  
+विद्वद्-विषयत्वम् अपि मन्तव्यम् उभयोर् अपि शास्त्र-श्रवणाविशेषाद् इत्य् आशङ्क्याह -- **नहीति।** तत्रस्थो यस्मिन् देशे देवदत्तः स्थितस्तत्रैव वर्तमानः सन्नित्यर्थः। ननु देवदत्ते नियुक्ते विष्णु-मित्रो ऽपि कदाचिन्नियुक्तो ऽस्मीति प्रतिपद्यते; सत्यं नियोग-विषयान् नियोज्याद् आत्मनो विवेकाग्रहणान् नियोज्यत्व-भ्रान्तेर् इत्य् आह -- **नियोगेति।** अविवेकिनो नियोगधीर् भवतीति दृष्टान्तम् उक्त्वा फले हेतौ चात्मदृष्टि-विशिष्टस्याविदुषः संभवत्य् एव विधि-निषेधाधिकारित्वम् इति दार्ष्टान्तिकम् आह -- **तथेति।**
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेवदत्तऩैक् कुऱित्तु हे तेवदत्तऩे! नी इन्द कारियत् तैच् चॆय् ऎऩ्ऱु कर्मत्तिल् ईडुबडुत्तिऩालुम् अदैक् केट्टुक् कॊण्डिरुन्द विष्णुमित्तिरऩ् नाऩुम् इदिल् ईडुबडत्तक्कवऩ् ऎऩ्ऱु अदिल् ईडुबडुवदिल्लै। आऩाल् कट्टळै इडप्पट्ट वऩ् वेऱु ऎऩ्ऱु पिरित्तु अऱियादवऩायिऩ् कर्मत्तिल् ईडुबडु वाऩ्। अव्वाऱे पलत्तिलुम् कारणत्तिलुम् कॊळ्ळवेण्डुम्।
+
+</details>
+
+</details>
 
 वियोग-विषय-विवेकाग्रहणात् तु  
-उपपद्यते प्रतिपत्तिः - तथा फल-हेत्वोर् अपि॥  
+उपपद्यते प्रतिपत्तिः - तथा फल-हेत्वोर् अपि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So also with regard to cause and effect.
+
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-हाँ; नियुक्ति-विषयक विवेकका स्पष्ट ग्रहण  
-न होनेसे तो ऐसा समझना ठीक हो सकता है; इसी प्रकार फल और,हेतुमें भी ( अज्ञानियोंकी आत्म-बुद्धि हो सकती है )
+हाँ;
+
+नियुक्तिविषयक विवेकका स्पष्ट ग्रहण न होनेसे तो ऐसा समझना ठीक हो सकता है;
+
+इसी प्रकार फल और,हेतुमें भी ( अज्ञानियोंकी आत्मबुद्धि हो सकती है )।
+
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-वियोग-विषय-विवेकाग्रहणात् तु उपपद्यते  
-प्रतिपत्तिः तथा फल-हेत्वोर् अपि॥  
+विधि-निषेध-शास्त्रमविद्वद्विषयम् इति वदता शास्त्रानर्थक्यं समाहितं; संप्रति शास्त्रस्य विद्वद्विषयत्वेनैवार्थवत्त्वं शक्य-समर्थनम् इति शङ्कते -- **नन्व् इति।**
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+</details>
 
 ननु प्राकृत-संबन्धापेक्षया युक्तैव प्रतिपत्तिः शास्त्रार्थ-विषया --  
 फल-हेतुभ्याम् अन्यात्म-विषय-दर्शनेऽपि सति --  
 इष्ट-फल-हेतौ प्रवर्तितः अस्मि;  
-अनिष्ट-फल-हेतोश् च निवर्तितः अस्मीति    
+अनिष्ट-फल-हेतोश् च निवर्तितः अस्मीति  
 यथा पितृ-पुत्रादीनाम् इतरेतरात्मान्यत्व-दर्शने सत्य् अपि  
-अन्योन्य-नियोग-प्रतिषेधार्थ-प्रतिपत्तिः।  
+अन्योन्य-नियोग-प्रतिषेधार्थ-प्रतिपत्तिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Can it not be that, even after having realized the Self as different from effect and cuase, it is ite reasonable from the standpoint of natural relationship, \[Natural relationship-Self-identification with the body through ignorance.\] that with regard to the scriptures one should have the understanding, 'I am enjoined to adotp the means that yields a desired result, and am porhibited from adopting the means that leads to an undesirable result'; As for instance, in the case of a father and son, or between others, even though there exists the awareness of the distinction between each other, still there is the comprehension of the implication of the injunctions and prohibitions meant for one as being also meant for the other. \[In the (Br. (1.5.17) we read, 'Now therefore the entrusting: When a man thinks he will die, he says to his son, "You are Brahman, you are the sacrifice, and you are the world,"' etc. It has been enjoined here in this manner that the son should accept as his own all the duties thus entrusted to him by the father. Similarly, it is understood that when a son in unable to perform his own duties, the father has to accept them. So also in the case of brothers and others. Thus, in the case of the enlightened person also, though there is a comprehension of his own distinction from effect and cause, still, owing to his earlier relationship with ignorance, body, etc., there is no contradiction in his understanding that the injunctions and prohibitions are meant for him.\]
 
 </details>
 
-<details><summary>हिन्दी</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-पू₀ -- फल और हेतुसे आत्माके पृथक्त्वका ज्ञान हो जाने पर भी;  
+पू॰ -- फल और हेतुसे आत्माके पृथक्त्वका ज्ञान हो जानेपर भी;
+
+  
 स्वाभाविक सम्बन्धकी अपेक्षासे  
-शास्त्र-विषयक इतना बोध होना तो युक्ति-युक्त ही है कि  
-मैं शास्त्र-द्वारा अनुकूल फल  
+शास्त्रविषयक इतना बोध होना तो युक्तियुक्त ही है कि  
+मैं शास्त्रद्वारा अनुकूल फल  
 और उसके हेतुमें तो प्रवृत्त किया गया हूँ  
-और प्रतिकूल फल और उसके हेतुसे निवृत्त किया गया हूँ;  
+और प्रतिकूल फल और उसके हेतुसे निवृत्त किया गया हूँ;
+
+  
 जैसे कि पितापुत्र आदिका आपसमें एक दूसरेको भिन्न समझते हुए भी  
 एक दूसरेके लिये किये हुए नियोग और प्रतिषेधको  
-अपने लिये समझना देखा जाता है। 
+अपने लिये समझना देखा जाता है।
 
 </details>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-ननु प्राकृत-संबन्धापेक्षया युक्तैव प्रतिपत्तिः शास्त्रार्थ-विषया --  
-फल-हेतुभ्याम् अन्यात्म-विषय-दर्शनेऽपि सति --  
-इष्ट-फल-हेतौ प्रवर्तितः अस्मि;  
-अनिष्ट-फल-हेतोश् च निवर्तितः अस्मीति    
-यथा पितृ-पुत्रादीनाम् इतरेतरात्मान्यत्व-दर्शने सत्य् अपि  
-अन्योन्य-नियोग-प्रतिषेधार्थ-प्रतिपत्तिः।  
+प्रकृतिर् अविद्या ततो जातो यो देहादावभिमानात्मा संबन्धो विद्योदयात् प्राग्-अनुभूतस् तद् अपेक्षया विधिना प्रवर्तितो ऽस्मि निषेधेन निवर्तितो ऽस्मीति विधि-निषेध-विषया सत्याम् अपि विद्यायां धीर्-युक्तैवेत्यर्थः। विदुषो ऽपि पूर्वमाविद्यं संबन्धम् अपेक्ष्य  
+  
+विधि-निषेध-विषयां धियम् उक्ताम् एव व्यक्तीकरोति -- **इष्टेति।** नन्वविदुषो मिथ्याभिमानवन्न विदुषः सो ऽनुवर्तते  
+तथा चाविद्या-संबन्धापेक्षया न युक्ता विदुषो यथोक्ता धीर् इति तत्राह -- **यथेति।** पिता पुत्रो भ्रातेत्यादीनां मिथो ऽन्यत्व-दृष्टाव् अप्य् अन्योन्य-नियोगार्थस्य निषेधार्थस्य च धीर् दृष्टा पितरम् अधिकृत्य विधौ निषेधे वा तस्य तद् अनुष्ठानाशक्तौ पुत्रस्य तद् विषया धीर्-इष्टा अथातः संप्रत्तिर् यदा प्रैषन्मन्यते ऽथ पुत्रम् आह त्वं ब्रह्म त्वं यज्ञस्त्वं,लोकः इत्यादि-संप्रत्ति-श्रुत्याशेषानुष्ठानस्य पुत्र-कार्यता-प्रतिपादनात्। पुत्रं चाधिकृत्य विधि-निषेध-प्रवृत्तौ तस्य तदशक्तौ पितुस् तद् अर्था धीर् उपगता  
+तथा भ्रात्रादिष्वपि द्रष्टव्यम्।
+
 </details>
 
-न व्यतिरिक्तात्म-दर्शन-प्रतिपत्तेः प्राग् एव फल-हेत्वोः आत्माभिमानस्य सिद्धत्वात्।  
-प्रतिपन्न-नियोग-प्रतिषेधार्थो हि फल-हेतुभ्याम् आत्मनः अन्यत्वं प्रतिपद्यते; न पूर्वम्।  
-तस्मात् विधि-प्रतिषेध-शास्त्रम् अविद्वद् विषयम् इति सिद्धम्॥  
-ननु स्वर्ग-कामो यजेत न कलञ्जं भक्षयेत् इत्यादौ आत्म-व्यतिरेक-दर्शिनाम् अप्रवृत्तौ; केवल-देहाद्य्-आत्म-दृष्टीनां च अतः कर्तुः अभावात् शास्त्रानर्थक्यम् इति चेत्; न यथाप्रसिद्धित एव प्रवृत्ति-निवृत्त्य्-उपपत्तेः।  
-ईश्वर-क्षेत्रज्ञैकत्वदर्शी ब्रह्म-वित् तावत् न प्रवर्तते।  
-तथा नैरात्म्य-वाद्य् अपि नास्ति पर-लोकः इति न प्रवर्तते।  
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पलऩ्, अदऩ् कारणम् इवैगळैक् काट्टिलुम् आत्मा वेऱु ऎऩ्ऱ ञाऩम्(अऱिवु) इरुन्दबोदिलुम्,स्वाबिगमाऩ अक् ञाऩत्तिऩ् सेर्क्कैयाल् वेण्डप्पट्ट पलऩ् किडैप्पदऱ्काग कर्मत्तिल् ईडुबडुगिऱेऩ्, वेण्डाद पलऩुक्काग कर्मत्तिलिरुन्दु विलगुगिऱेऩ् ऎऩ्ऱ सास्त्तिरत्तिऩ् विषयत्तिल् ईडुबडुगिऱाऩ् ऎऩ्बदु पॊरुत्तमे। ऎव्वाऱु तन्दै, मगऩ् मुदलियवैगळिल् वॆव्वेऱाग अऱिन्दबोदिलुम् कूड ऒरुवरुक्कुळ्ळ विदि, निषे तङ्गळै मऱ्ऱॊरुवर् कॊळ्ळुवदु पोल् अऱियवेण्डुम्।
+
+</details>
+
+</details>
+
+न व्यतिरिक्तात्म-दर्शन-प्रतिपत्तेः प्राग् एव फल-हेत्वोः आत्माभिमानस्य सिद्धत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: No, since identification of the Self with effect and cause is possible only before attaining the knowledge of the Self as distinct (from them).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- यह कहना ठीक नहीं क्योंकि आत्माके पृथक्त्वका ज्ञान होनेसे पहलेपहले ही  
+फल और हेतुमें आत्माभिमान होना सिद्ध है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु अल्ल। पलऩ्, कारणम् इवैगळ् आत्मावै विड वेऱु ऎऩ्ऱ ञाऩम् एऱ्पडुवदऱ्कु मुऩ्बल्लवा पलऩ्, अदऩ् कारणत्तिडत्तिल् अबिमाऩम् इरुन्ददु। विदि, निषेदङ्गळै नऩ्ऱाग अऩुष्ट्टित्तु अदऩ् अबिप्पिरायङ्गळै नऩ्गु अऱिन्दवऩ् अल्लवा पलऩ्, अदऩ् अदऩ् कारणत्तैक् काट्टि लुम् आत्मा वेऱु ऎऩ्ऱु अऱिगिऱाऩ्। अदऱ्कु मुऩ्बल्ल। आगै याल् विदि, निषेद सास्तिरमाऩदु अक्ञाऩिगळुक्कु ऎऩ्ऱे सित्तिक्किऱदु।
+
+</details>
+
+</details>
+
+प्रतिपन्न-नियोग-प्रतिषेधार्थो हि फल-हेतुभ्याम् आत्मनः अन्यत्वं प्रतिपद्यते; न पूर्वम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+नियोग और प्रतिषेधके अभिप्रायको भली प्रकार जानकर ही मनुष्य फल और हेतुसे आत्माके पृथक्त्वको जान सकता है; उससे पहले नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एवं विदुषो हेतु-फलाभ्याम् अन्यत्व-दर्शने ऽपि प्राक्-कालीनाविद्य-देहादि-संबन्धादविरुद्धा विधि-निषेधा धीर् इत्यर्थः। पुत्रादीनां मिथ्याभिमानान् मिथो नियोगधीर्-युक्ता,तत्त्व-दर्शिनस्तु तद् अभावान्न देहादि-संबन्धाधीना नियोगधीर् इति परिहरति -- **नेत्यादिना।** किञ्चसर्वापेक्षया यज्ञादि-श्रुतेर् अश्ववत् इति सर्वापेक्षाधिकरणे सम्यग्-ज्ञानस्यादृष्ट-साध्यत्वोक्तेर्विधि-निषेधार्थानुष्ठानं सम्यग्-ज्ञानात् पूर्वम् इति कुतो विदुषस् तद् अनुष्ठानमित्याह -- **प्रतिपन्नेति।** सत्य-दृष्टे सम्यग्धीदृष्टेर् असति चाशुद्ध-बुद्धेस् तद् अभावाद् अन्वय-व्यतिरेकाभ्यां विविदिषावाक्याच् च विधि-निषेधानुष्ठानात् पूर्वं न सम्यग्धीरित्याह -- **न** **पूर्वम् इति।**
+
+</details>
+
+</details>
+
+तस्मात् विधि-प्रतिषेध-शास्त्रम् अविद्वद् विषयम् इति सिद्धम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is only after one has followed (or eschewed) what is enjoined or prohibited by the scriptures that he comprehends his own distinction from the effect and cause; not before. \[In B.S. (3.4.26-7) it is said that the merit earned by the performance of scriptural duties helps to generate knowledge of Brahman. Therefore these duties are not meant for the enlightened. (By following what is enjoined, and avoiding what is prohibited, one's mind becomes purified, and then only one understands he is different from cause and effect-agentship and enjoyership.-Tr.)\] Therefore it is established that the scriptures dealing with injunctions and prohibitions are meant for the ignorant.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इससे सिद्ध हुआ कि विधिनिषेधरूप शास्त्रकेवल अज्ञानीके लिये ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विधि-निषेधयोर् विद्वद्-विषयत्वायोगे फलितम् आह -- **तस्माद् इति।** शास्त्रस्याविद्वद्-विषयत्वेनोक्तमर्थवत्त्वम् आक्षेप-समाधिभ्यां प्रपञ्चयितुमाक्षिपति -- **नन्व् इति।**
+
+</details>
+
+</details>
+
+ननु स्वर्ग-कामो यजेत न कलञ्जं भक्षयेत् इत्यादौ आत्म-व्यतिरेक-दर्शिनाम् अप्रवृत्तौ; केवल-देहाद्य्-आत्म-दृष्टीनां च अतः कर्तुः अभावात् शास्त्रानर्थक्यम् इति चेत्; न यथाप्रसिद्धित एव प्रवृत्ति-निवृत्त्य्-उपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Well, if (injunctions and prohibitions) such as, 'One who desires heaven shall perform sacrifices', 'One should not eat poisoned meat,' etc. be not observed by those who have realized the Self as distinct and by those who view only the body as the Self, then, from the absence of any observer of those (injunctions etc.) there would follow the uselessness of the scriptures.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- (इस सिद्धान्तके अनुसार ) स्वर्गकी कामनावाला यज्ञ करे मांस भक्षण न करे इत्यादि विधिनिषेधबोधक शास्त्रवचनोंमें आत्माका पृथक्तव जाननेवालोंकी और केवल देहात्मवादियोंकी भी प्रवृत्ति न होनेसे कर्ताका अभाव हो जानेके कारण शास्त्रके व्यर्थ होनेका प्रसङ्ग आ जायगा उ॰ -- यह कहना ठीक नहीं है क्योंकि प्रवृत्ति और निवृत्तिका होना लोकप्रसिद्धिसे ही प्रत्यक्ष है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+चकाराद् ऊर्ध्वमप्रवृत्तिर् इति संबध्यते। आत्मनो देहाद् व्यतिरेकं पश्यतां देहाद्य्-अभिमान-रूपाधिकार-हेत्व्-अभावाद् विधितो यागादावप्रवृत्तिर् निषेधाच्चाभक्ष्य-भक्षणादेर् न निवृत्तिर् अतस् तेषां प्रवृत्ति-निवृत्त्योर् अभावे देहादावात्मत्वमनुभवताम् अपि न ते युक्ते तेषां पार-लौकिक-भोक्तृ-प्रतिपत्त्यभावादित्यर्थः। विदुषामविदुषां च प्रवृत्ति-निवृत्त्य्-अभावे फलितम् आह -- **अत इति।** आत्मनो देहाद्यतिरेकं परोक्षम् अपरोक्षं च देहाद्य्-आत्मत्वं पश्यतः शास्त्रानुरोधाद् एव प्रवृत्ति-निवृत्त्य्-उपपत्तेर् न शास्त्रानर्थक्यमित्य् उत्तरम् आह -- **नेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् "(स्वर्क्कामो यजेद”=स्वर्क्कत्तिल् इच्चै उळ्ळवऩ् यागम् सॆय्ग, "कलञ्जम् न पक्षयेत्"= मामिसम् साप्पिडादे) ऎऩ्बदु मुदलिय विदि निषेदङ्गळैत् तॆरिविक् कुम् सुरुदि वसऩङ्गळिल् आत्मा वेऱु ऎऩ्ऱु अऱिन्द ञाऩिगळुम् सरीरमे आत्मा ऎऩ्बवर्गळुम्, ईडुबडाददिऩाल् कर्त्ता इल्लै। आगैयाल् सास्त्तिरमाऩदु वीणागिविडुम् ऎऩ्ऱाल्।
+
+(नीर् कूऱुवदु) सरियल्ल। एऩ् ऎऩिल् उलगत्तिल् पिरविर्त् तित्तलुम् निवर्त्तित्तलुम् पिरसित्तमाग इरुक्किऱदु।
+
+</details>
+
+</details>
+
+ईश्वर-क्षेत्रज्ञैकत्वदर्शी ब्रह्म-वित् तावत् न प्रवर्तते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: No, because engagement in or abstention from actions follows from what is ordained by the scriptures.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ईश्वर और जीवात्माकी एकता देखनेवाला ब्रह्मवेत्ता कर्मोंमें प्रवृत्त नहीं होता
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रसिद्धिर् अत्र शास्त्रीयाभिमता। एतद् एव विवृण्वन्ब्रह्म-विदो वा नैरात्म्य-वादिनो वा परोक्ष-ज्ञानवतो वा प्रवृत्तिनिवृत्ती विवक्षसीति विकल्प्याद्यं दूषयति -- **ईश्वरेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ईस्वरऩैयुम् क्षेत्रक्ञऩैयुम् ऒऩ्ऱागवे पार्क्कुम् पिरह्मवित् (पिरह्मत्तै अऱिन्दवऩ्) अव्वाऱु पिरविर्त्तिप् पदु इल्लै। अव्वाऱे आत्मा इल्लै ऎऩ्गिऩ्ऱ वादियुम् परलोगम् इल्लै ऎऩ्ऱु करुदि पिरविर्त्तिप्पदु इल्लै पिरसित्तमाऩ सास्तिरत्तिल् उळ्ळबडि विदि, निषेदङ्गळै अऩुष्ट्टिप्पवऩ् सास्तिरत्तिल् कूऱप्पट्टदु वेऱु वगैयाय् पॊरुन्दामैयाल् आत्मा उळ्ळदु ऎऩ्ऱु अऩुमाऩित्तु सिरत्तैयुडऩ् पिरविर्त्तिक्किऱाऩ् ऎऩ्बदु नाम् ऎल्लोरुक्कुम् पिरत्यक्षमाग अऱिगिऱोम्।
+
+</details>
+
+</details>
+
+तथा नैरात्म्य-वाद्य् अपि नास्ति पर-लोकः इति न प्रवर्तते।   
 यथाप्रसिद्धितस्तु विधि-प्रतिषेध-शास्त्र-श्रवणान्यथानुपपत्त्या अनुमितात्मास्तित्वः  
-आत्म-विशेषानभिज्ञः कर्म-फल-संजात-तृष्णः श्रद्-दधानतया च प्रवर्तते।  
-इति सर्वेषां न प्रत्यक्षम्।  
-अतः न शास्त्रानर्थक्यम्॥  
-  
-विवेकिनाम् अप्रवृत्ति-दर्शनात् तद् अनुगामिनाम् अप्रवृत्तौ शास्त्रानर्थक्यम् इति चेत्; न कस्यचिद् एव विवेकोपपत्तेः।  
-अनेकेषु हि प्राणिषु कश्चिद् एव विवेकी स्यात्; यथेदानीम्।  
-न च विवेकिनम् अनुवर्तन्ते मूढाः; रागादि-दोष-तन्त्रत्वात् प्रवृत्तेः; अभिचरणादौ च प्रवृत्ति-दर्शनात्; स्वाभाव्याच् च प्रवृत्तेः -- स्वभावस् तु प्रवर्तते (गीता 5।14) इति हि उक्तम्॥  
-  
-तस्मात् अविद्यामात्रं संसारः यथादृष्ट-विषयः एव।  
-न क्षेत्रज्ञस्य केवलस्य अविद्या तत्कार्यं च।  
-न च मिथ्याज्ञानं परमार्थ-वस्तु दूषयितुं समर्थम्।  
-न हि ऊषर-देशं स्नेहेन पङ्कीकर्तुं शक्नोति मरीच्य्-उदकम्।  
-तथा अविद्या क्षेत्रज्ञस्य न किञ्चित् कर्तुं शक्नोति।  
-अतश्चेदम् उक्तम् -- क्षेत्रज्ञं चापि मां विद्धि (गीता 13।2) ; अज्ञानेनावृतं ज्ञानम् (गीता 5।15) इति च॥  
-अथ किम् इदं संसारिणाम् इव अहम् एवम् ममैवेदम् इति पण्डितानाम् अपि श्रृणु इदं तत् पाण्डित्यम्; यत् क्षेत्रे एव आत्म-दर्शनम्।  
-यदि पुनः क्षेत्रज्ञम् अविक्रियं पश्येयुः; ततः न भोगं कर्म वा आकाङ्क्षेयुः मम स्यात् इति।  
-विक्रियैव भोग-कर्मणी।  
-अथ एवं सति; फलार्थित्वात् अविद्वान् प्रवर्तते।  
+आत्म-विशेषानभिज्ञः कर्म-फल-संजात-तृष्णः श्रद्-दधानतया च प्रवर्तते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As for one who has realized the identity of the Lord and the knower of the field, one who has realized Brahman-he does not engage in action. Similarly, even the person who does not believe in the Self does not engage in action, under the idea that the other world does not exist.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा आत्मसत्ताको न माननेवाला देहात्मवादी भी परलोक नहीं है ऐसा समझकर शास्त्रानुसार नहीं बर्तता यह ठीक है परंतु लोकप्रसिद्धिसे यह तो हम सबको प्रत्यक्ष है ही कि विधिनिषेधबोधक शास्त्रश्रवणकी दूसरी तरह उपपत्ति न होनेके कारण जिसने आत्माके अस्तित्वका अनुमान कर लिया है; एवं जो आत्माके असली तत्त्वका ज्ञाता नहीं है जिसकी कर्मोंके फलमें तृष्णा है; ऐसा मनुष्य श्रद्धालुताके कारण ( शास्त्रानुसार कर्मोंमें ) प्रवृत्त होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न निवर्तते चेत्य् अपि द्रष्टव्यम्। द्वितीयं निरस्यति -- **तथेति।** पूर्ववद् अत्रापि संबन्धः। तृतीयम् अङ्गीकरोति -- **यथेति।** विधि-निषेधाधीनां प्रसिद्धमनुरुन्धानः सन्निति यावत्। च कारान्निवर्तते चेत्य् अनुकृष्यते। ब्रह्म-विदं नैरात्म्य-वादिनं च त्यक्त्वा देहाद्य्-अतिरिक्तम् आत्मानं परोक्षम् अपरोक्षं च देहाद्य्-आत्मत्वं पश्यतो विधि-निषेधाधिकारित्वे सिद्धे फलम् आह -- **अत** **इति।**
+
+</details>
+
+</details>
+
+इति सर्वेषां न प्रत्यक्षम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+However, one who has inferred the existence of the Self on the ground of the wellknown fact that study of the scriptures dealing with injunctions and prohibitions becomes otherwise purposeless, who has no knowledge of the essential nature of the Self, and in whom has arisen hankering for the results of actions-he faithfully engages in action.  This is a matter of direct perception to all to us.
+
+</details>
+
+</details>
+
+अतः न शास्त्रानर्थक्यम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, the scriptures are not purposeless.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः शास्त्रकी व्यर्थता नहीं है।
+
+</details>
+
+</details>
+
+विवेकिनाम् अप्रवृत्ति-दर्शनात् तद् अनुगामिनाम् अप्रवृत्तौ शास्त्रानर्थक्यम् इति चेत्; न कस्यचिद् एव विवेकोपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: May it not be that the scriptures will become meaningless when, by noticing abstention from action in the case of men with discrimination, their followers too will abstain;  Reply: No, because discrimination arises in some rare person only.  For, as at present, some rare one among many people comes to possess discrimination.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- विवेकशील पुरुषोंकी प्रवृत्ति न देखनेसे उनका अनुकरण करनेवालोंकी भी ( शास्त्रविहित कर्मोंमें ) प्रवृत्ति नहीं होगी; अतः शास्त्रव्यर्थ हो जायगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विधान्तरेण शास्त्रार्थानर्थक्यं चोदयति -- **विवेकिनाम् इति।** दृष्टा हि तेषां विधि-निषेधयोरप्रवृत्तिर् न हि देहादिभ्यो निकृष्टमात्मानं दृष्टवतां तयोर् अधिकारस् तेन तान्प्रति शास्त्रं नार्थवन्न च देहाद्य्-आत्मत्व-दृश-स्तत्राधिक्रियन्ते तेषां यद् यद् आचरतीति न्यायेन विवेकिनो ऽनुगच्छतां विध्यादावप्रवृत्तेरतो ऽधिकार्य-भावाद् विध्यादि-शास्त्रस्य तदनुसारि-शिष्टाचारस्य चानर्थक्यमित्यर्थः। किं सर्वेषां विवेकित्वाद् अधिकार्य-भावादानर्थक्यं शास्त्रस्योच्यते किंवा कस्यचिद् एव विवेकित्वे ऽपि तद् अनुवर्तित्वाद् अन्येषाम् अप्रवृत्तेर् आनर्थक्यं चोद्यते तत्र प्रथमं प्रत्याह -- **न कस्यचिद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विवेगिगळिडत्तिल् पिरविरुत्ति इल्लाददिऩाल्, अवर्गळै अऩुसरिप्पवर्गळ् अदिल् पिरवर्त्तिक्काददिऩाल् सास्तिरमाऩदु वीणागुमे ऎऩिल्।
+
+</details>
+
+</details>
+
+अनेकेषु हि प्राणिषु कश्चिद् एव विवेकी स्यात्; यथेदानीम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, fools do not follow one who has discrimination, because (their) engagement in action is impelled by defects such as attachment etc. And they are seen to get engaged in such acts as black magic.  Moreover, engagement in action is natural.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- यह कहना ठीक नहीं क्योंकि किसी एकको ही विवेकज्ञान प्राप्त होता है। अर्थात् अनेक प्राणियोंमेंसे कोई एक ही विवेकी होता है जैसा कि आजकल ( देखा जाता है )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मनुष्याणां सहस्रेष्व् इति न्यायेनोक्तमेव स्फुटयति -- **अनेकेष्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु कूऱुवदु सरियल्ल। एदो ऒरुवऩुक्कुत् ताऩ् विवेगम् उण्डागुम्। अनेग जीवर्गळुळ् एदो ऒरुवऩ् ताऩ् इप्पॊऴुदु उळ्ळदु पोल् विवेगियाय् इरुप्पाऩ्।
+
+</details>
+
+</details>
+
+न च विवेकिनम् अनुवर्तन्ते मूढाः; रागादि-दोष-तन्त्रत्वात् प्रवृत्तेः; अभिचरणादौ च प्रवृत्ति-दर्शनात्; स्वाभाव्याच् च प्रवृत्तेः -- स्वभावस् तु प्रवर्तते (गीता 5।14) इति हि उक्तम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Verily has it been said (by the Lord), 'But it is Nature that acts' (5.14).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके सिवा मूढ़लोग विवेकियोंका अनुकरण भी नहीं करते क्योंकि प्रवृत्ति रागादि दोषोंके अधीन हुआ करती है। ( प्रतिहिंसाके उद्देश्यसे किये जानेवाले जारणमारण आदि ) अभिचारोंमें भी लोगोंकी प्रवृत्ति देखी जाती है तथा प्रवृत्ति स्वाभाविक है। यह कहा भी है कि स्वभाव ही बर्तता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्रानुभवानुरोधेन दृष्टान्तम् आह -- **यथेति।** द्वितीयं दूषयति -- **न चेति।** किञ्च विवेकिनाम् अप्रवृत्ताव् अन्येषामप्यप्रवृत्तिर्  
+इत्य् आशङ्कां निरसितुं श्येनादौ तदप्रवृत्तावपीतर-प्रवृत्तेर् इत्य् आह -- **अभिचरणादौ चेति।** अविवेकिनां रागादि-द्वारा प्रवृत्त्यास्पदं सर्वं संग्रहीतुमादिपम्। इतश् च विवेकिनां प्रवृत्त्य्-अभावे ऽपि नाज्ञस्याप्रवृत्तिर् इत्य् आह -- **स्वाभाव्याच् चेति।** प्रवृत्तेः स्वभावाख्याज्ञान-कार्यत्वे भगवद्-वाक्यम् अनुकूलयति -- **स्वभावस्त्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् रागम् मुदलिय तोषङ्गळिऩाल् कट्टुप्पट्टु पिरविर्त्तिक्कुम् मूडर्गळ् विवेगिगळै अऩुसरित्तु नडप्प तिल्लै। अबिसारादिगळिलुम् (सूऩ्यम् मुदलियवैगळिलुम्) अवर्गळ् पिरविर्त्तिप्पदु काणप्पडुगिऱदु। इयऱ्कैयागवे पिरविरुत्ति ऎऩप्पडुगिऱदु।
+
+"स्वबाव: तु प्रवर्ददे"-स्वबावमागवे पिरविर्त्तिक्किऱार्गळ्) ऎऩ्ऱु कूऱप्पट्टुळ्ळदु।
+
+</details>
+
+</details>
+
+तस्मात् अविद्यामात्रं संसारः यथादृष्ट-विषयः एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, the mundane state consists of nothing but ignorance, and is an object of perception (to the ignorant man who sees it) just as it appears to him.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां यह सिद्ध हुआ कि संसार अविद्यामात्र ही है और वह अज्ञानियोंका ही विषय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रवृत्तेर् अज्ञानजत्वे विधि-निषेधाधीन-प्रवृत्ति-निवृत्त्य्-आत्मक-बन्धस्याविद्या-मात्रत्वादविद्वद्-विषयत्वं शास्त्रस्य सिद्धम् इति फलितम् आह -- **तस्माद् इति।** दृष्टमेवानुसरन्न-विद्वान् यथा दृष्टस्तद्विषयस्तद्-आश्रयः संसारस् तथा च प्रवृत्ति-निवृत्त्य्-आत्मक-संसारस्याविद्वद्-विषयत्वात्तद्धेतुविधि-शास्त्रस्यापि तद्विषयत्वमित्य् अर्थः। नन्व् अविद्या क्षेत्रज्ञमाश्रयन्ती स्वकार्यं संसारम् अपि तस्मिन्नाधत्ते तेन तस्यैव शास्त्राधिकारित्वं नेत्य् आह -- **नेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् संसारमाऩदु अवित्या मात्तिरमे ऎऩ्बदु ऎव् वाऱु पार्क्कप्पट्ट विषयमो अव्वाऱे, तऩिप्पॊरुळागिय क्षेत्तिरक्ञऩुक्कु अवित्यैयुम् अदऩ् कारियमुम् किडैयादु।
+
+</details>
+
+</details>
+
+न क्षेत्रज्ञस्य केवलस्य अविद्या तत्कार्यं च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Ignorance and its effects do not belong to the Knower of the feild, the Absolute.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+केवलशुद्ध क्षेत्रज्ञमें अविद्या और उसके कार्य दोनों ही नहीं हैं।
+
+</details>
+
+</details>
+
+न च मिथ्याज्ञानं परमार्थ-वस्तु दूषयितुं समर्थम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover, false knowledge cannot taint the supreme Reality. For, water in a mirage cannot taint the supreme Reality.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा मिथ्याज्ञान परमार्थवस्तुको दूषित करनेमें समर्थ भी नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अविद्यादेः शुद्धे क्षेत्रज्ञे वस्तुतो ऽसंबन्धे ऽपि तस्मिन्नारोपितं तम् एव दुःखीकरोतीत्य्-अत्राह -- **न चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+परमार्त्त वस्तुवै मित्या ञाऩमाऩदु तूऱ्ऱमुडियादु। ऊषर पूमियै काऩल् नीराऩदु ऎव्वाऱु कलङ्गप्पडुत्त मुडियादो अव्वाऱे अवित्यैयाऩदु क्षेत्रक्ञऩै ऒऩ्ऱुम् सॆय्य मुडियादु। आगैयाल् इव्वाऱु कूऱप्पट्टदु। ("क्षेत्रक्ञम् साबि माम् वित्ति” = क्षेत्तिरक्ञऩ् ऎऩ्ऱु ऎऩ्ऩै अऱि, “अक्ञाऩेऩ आव्रुदम् ञाऩम्” = अक्ञाऩत्तिऩाल् ञाऩम् मऱैक्कप्पट्टुळ्ळदु।)
+
+</details>
+
+</details>
+
+न हि ऊषर-देशं स्नेहेन पङ्कीकर्तुं शक्नोति मरीच्य्-उदकम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For, water in a mirage cannot make a desert muddy with its moisture.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि जैसे ऊसर भूमिको मृगतृष्णिकाका जल अपनी आर्द्रतासे कीचड़युक्त नहीं कर सकता;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् एव दृष्टान्तेन स्पष्टयति -- **नहीति।**
+
+</details>
+
+</details>
+
+तथा अविद्या क्षेत्रज्ञस्य न किञ्चित् कर्तुं शक्नोति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Similarly, ignorance cannot act in any way on the Knower of the field.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वैसे ही अविद्या भी क्षेत्रज्ञका कुछ भी ( उपकार या अपकार ) करनेमें समर्थ नहीं है;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+क्षेत्रज्ञस्य वस्तुतो ऽविद्या-संबन्धे भगवद्-वचो ऽपि द्योतकमित्याह -- **अत इति।**
+
+</details>
+
+</details>
+
+अतश्चेदम् उक्तम् -- क्षेत्रज्ञं चापि मां विद्धि (गीता 13।2) ; अज्ञानेनावृतं ज्ञानम् (गीता 5।15) इति च॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence has this been said, 'And understand Me to be knower of the field,' as also, 'Knowledge remains covered by ignorance' (5.15).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसीलिये क्षेत्रज्ञं चापि मां विद्धि और अज्ञानेनावृतं ज्ञानम् यह कहा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+क्षेत्रज्ञेश्वरयोर् ऐक्ये किम् इत्यसावात्मानम् अहम् इति बुध्यमानो ऽपि स्वस्येश्वरत्वमीश्वरो ऽस्मीति न बुध्यते तत्राह -- **अज्ञानेनेति।**
+
+</details>
+
+</details>
+
+अथ किम् इदं संसारिणाम् इव अहम् एवम् ममैवेदम् इति पण्डितानाम् अपि श्रृणु इदं तत् पाण्डित्यम्; यत् क्षेत्रे एव आत्म-दर्शनम्।   
+यदि पुनः क्षेत्रज्ञम् अविक्रियं पश्येयुः; ततः न भोगं कर्म वा आकाङ्क्षेयुः मम स्यात् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Then, what is this that even the learned say like the worldly people, 'Thus \[Possessed of aristorcracy etc.\] am I,' 'This \[Body, wife, etc.\] verily belongs to Me';  Reply: Listen.  This is that learnedness which consists in seeing the field as the Self!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- तो फिर यह क्या बात है कि संसारी पुरुषोंकी भाँति पण्डितोंको भी मैं ऐसा हूँ यह वस्तु मेरी ही है ऐसी प्रतीत होती है। उ॰ -- सुनो; यह पाण्डित्य बस इतना ही है जो कि क्षेत्रमें ही आत्माको देखना है परंतु यदि मनुष्य क्षेत्रज्ञको निर्विकारी समझ ले तो फिर मुझे अमुक भोग मिले या मैं अमुक कर्म करूँ ऐसी आकाङ्क्षा नहीं कर सकता;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मनो वस्तुतः संसारासंस्पर्शे विद्वद्-अनुभव-विरोधः स्याद् इति चोदयति -- **अथेति।** एवम् इत्याभिजात्यादि-वैशिष्ट्यम् उक्तम्; इदमा क्षेत्र-कलत्रादि; पण्डितानाम् अपि प्रतीतं संसारित्वम् इति शेषः। किं पाण्डित्यं देहादावात्म-दर्शनं किंवा कूट-स्थात्म-दृष्टिर् आहो संसारित्वादिधीर् इति विकल्प्याद्यं निराकुर्वन्नाह -- **शृण्व् इति।** तच् च वस्तुतो संसारित्वविरोधि प्रातिभासिकं तु संसारित्वम् इष्टम् इति शेषः। द्वितीयं दूषयति -- **यदीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् ऎदऱ्काग इव्वाऱु संसारिगळैप् पोल नाऩ् इव् वाऱु ऎऩ्ऱुम् इदु ऎऩदु ऎऩ्ऱुम् पण्डिदर्गळिडत्तिलुम् तोऩ्ऱुगिऱदे ऎऩिल्।
+
+केळ्। इन्द पाण्डित्तियम् ऎदुवो अदु क्षेत्तिरत्तिल् (सरी रत्तिल्) आत्मावैप् पार्प्पदाले आगुम्। ऎप्पॊऴुदु मऱुबडि। युम् किरियै अऱ्ऱक्षेत्तिरक्ञऩै पार्क्किऱाऩो अप्पॊऴुदु पोगत्तैयो कर्मत्तैयो ऎऩक्कु वेण्डुम् ऎऩ्ऱु विरुम्ब माट्टाऩ्। पोगम्, कर्मङ्गळ् विगारम् कॊण्डवैगळे।
+
+</details>
+
+</details>
+
+विक्रियैव भोग-कर्मणी।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+On the contrary, should they realize the unchanging Knower of the field, then they will not crave for enjoyment or action with the idea, 'May this be mine.' Enjoyment and action are mere perversions.  This being so, the ignorant man engages in action owing to his desire for results.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि भोग और कर्म दोनों विकार ही तो हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नहि कूट-स्थात्म-विषयं संसारित्वं प्रतीयते येन वस्तुतो ऽसंसारित्वं विरुध्येत कूट-स्थात्मधीविरुद्धायाः संसारित्व-बुद्धेर् अनवकाशित्वादित्यर्थः। आत्मानम् अक्रियं पश्यतो ऽपि कुतो भोग-कर्मणी न स्याताम् इत्य् आशङ्क्याह -- **विक्रियेति।** अविक्रियात्म-बुद्धेर् भोग-कर्माकाङ्क्षयोर् अभावे कस्य शास्त्रे प्रवृत्तिर् इत्य् आशङ्क्याह -- **अथेति।**
+
+</details>
+
+</details>
+
+अथ एवं सति; फलार्थित्वात् अविद्वान् प्रवर्तते।
+
 विदुषः पुनः अविक्रियात्म-दर्शिनः फलार्थित्वाभावात् प्रवृत्त्य्-अनुपपत्तौ  
-कार्य-करण-संघात-व्यापारोपरमे निवृत्तिः उपचर्यते॥ 
+कार्य-करण-संघात-व्यापारोपरमे निवृत्तिः उपचर्यते॥
 
-इदं चान्यत् पाण्डित्यं केषाञ्चिद् अस्तु -- 
+<details><summary>सर्वाष् टीकाः</summary>
 
-> क्षेत्र-ज्ञ ईश्वर एव।  
-> क्षेत्रं चान्यत् क्षेत्रज्ञस्यैव विषयः।  
-> अहं तु संसारी सुखी दुःखी च।  
+<details><summary>गम्भीरानन्दः</summary>
+
+On the other hand, in the case of an enlightened person who has realized the changeless Self, engagement in aciton in impossible because of the absence of desire for results.  Hence, when the activities of the aggregate of body and organs cease, his withdrawal from action is spoken of in a figurative sense.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां यह सिद्ध हुआ कि फलेच्छुक होनेके कारण अज्ञानी कर्मोंमें प्रवृत्त होता है परंतु विकाररहित आत्माका साक्षात् कर लेनेवाले ज्ञानीमें फलेच्छाका अभाव होनेके कारण; उसकी प्रवृत्ति सम्भव नहीं; अतः कार्यकरणसंघातके व्यापारकी निवृत्ति होनेपर उस ( ज्ञानी ) में निवृत्तिका उपचार किया जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+फलार्थित्वाभावाद् विदुषो न कर्मणि प्रवृत्तिर् इत्य्-एवं स्थिते सत्य् अनन्तरमविद्वान् फलार्थित्वात् तद् उपाये कर्मणि प्रवर्तते शास्त्राधिकारीत्यर्थः। विदुषो वैध-प्रवृत्त्य्-अभावे ऽपि निषेधाधीन-निवृत्तेर् अपि दुर्वचत्वात् तस्य निवृत्ति-निष्ठत्वासिद्धिर् इत्य् आशङ्क्याह -- **विदुष इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुप्पदाल् अक्ञाऩि पलत्तै विरुम्बि पिरविर्त् तिक्किऱाऩ्।मेलुम् किरियै अऱ्ऱ आत्मदर्सियाऩ ञाऩि पलत्तिल् विरुप्पम् इऩ्मैयाल् पिरविरुत्ति एऱ्पडाददिऩाल् कारिय करण सङ्गादत्तिऩ् वियाबारमाऩदु (तॊऴिलाऩदु) ओय्न्द निलैयै निविर्त्ति ऎऩ्ऱु उबसारमाग कूऱप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+इदं चान्यत् पाण्डित्यं केषाञ्चिद् अस्तु --
+
+> क्षेत्र-ज्ञ ईश्वर एव।
+
+> क्षेत्रं चान्यत् क्षेत्रज्ञस्यैव विषयः।
+  
+> अहं तु संसारी सुखी दुःखी च।   
 > संसारोपरमश् च मम कर्तव्यः क्षेत्र-क्षेत्रज्ञ-विज्ञानेन;  
 > ध्यानेन च ईश्वरं क्षेत्रज्ञं साक्षात्कृत्वा  
 > तत्-स्वरूपावस्थानेन
 
-इति।  
+इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Some may have this other kind of learnedness:
+
+> 'The Knower of the field is God Himself; and the field is something different and an object of knowledge to the Knower of the field.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किसीकिसीके मतमें यह एक प्रकारकी विद्वत्ता और भी हो सकती है कि; क्षेत्रज्ञ तो ईश्वर ही है और उस क्षेत्रज्ञके ज्ञानका विषय क्षेत्र उससे अलग है तथा मैं तो ( उन दोनोंसे भिन्न ) संसारी और सुखीदुःखी भी हूँ। मुझे क्षेत्रक्षेत्रज्ञके ज्ञान और ध्यानद्वारा ईश्वररूप क्षेत्रज्ञका साक्षात् करके उसके स्वरूपमें स्थित होनारूप साधनसे संसारकी निवृत्ति करनी चाहिये। जो ऐसा समझता है या दूसरेको ऐसा समझाता है कि वह ( जीव ) क्षेत्रज्ञ ( ब्रह्म ) नहीं है तथा जो यह मानता है कि मैं ( इस प्रकारके सिद्धान्तसे ) संसार;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तृतीयम् उत्थापयति -- **इदं चेति।** सिद्धान्तादविशेषम् आशङ्क्य क्षेत्रस्य क्षेत्रज्ञाद् वस्तुतो भिन्नत्वेन तद् विषयत्वाङ्गीकारान्मैवमित्याह -- **क्षेत्रं** **चेति।** अहंधी-वेद्यस्यात्मनो वस्तुतः संसारित्व-स्वीकाराच् च सिद्धान्ताद्भेदोऽस्तीत्याह -- **अहंत्विति।** संसारित्वम् एव,स्फोरयति -- **सुखीति।** संसारित्वस्य वस्तुत्वे तद् अनिवृत्त्या पुम्-अर्था-सिद्धिर् इत्य् आशङ्क्याह -- **संसारेति।** कथं तद् उपरमस्य हेतुं विना कर्तव्यत्वमित्याशङ्क्याह -- **क्षेत्रेति।** क्षेत्रं ज्ञात्वा ततो निष्कृष्टस्य क्षेत्रज्ञस्य ज्ञानं कथं संसारोपरतिमुत्पादयेदित्याशङ्क्याह -- **ध्यानेनेति।** संसारित्वमात्मनो बुध्यमानस्य तद् रहिताद् ईश्वराद् अन्यत्वम् इति वक्तुम् इति-शब्दः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदु मऱ्ऱबाण्डित्तियम् उडैयवर्गळुक्कु इरुक्कट्टुम्। क्षेत्तिरक्ञऩागिय ईस्वरऩ् वेऱु क्षेत्तिरम् वेऱु ऎऩ्ऱुम् क्षेत्तिरमाऩदु क्षेत्तिरक्ञऩुडैय विषयम् ऎऩ्ऱु। नाऩ् सम् सारि, सुगि, तुक्कि। क्षेत्र क्षेत्रक्ञऩै अऱिन्दु तियाऩत्तिऩाल् ईस्वरऩागिय क्षेत्तिरक्ञऩै साक्षात्कारम् सॆय्दु अन्द स्वरूबत्तिल् निलैत्तलिऩाल् संसारत्तैप् पोक्कुवदु (नीक्कु वदु) ऎऩदु कर्त्तव्यमागुम्। (कडमैयागुम्)
+
+</details>
+
+</details>
+
 यश् चैवं बुध्यते; यश् च बोधयति; "+++(बोधितः→)+++ नासौ क्षेत्र-ज्ञः" इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But I am a mundane being, happy and sorrowful.  And it is my duty to bring about the cessation of worldly existence through the knowledge of the field and the Knower of the field, and by continuing to dwell in His true nature after directly perceiving through meditation God, the Knower of the field,'
+
+and he who, understands thus, and he who teaches that
+
+> 'he (the taught) is not the Knower of the field,'  
+
+and he who, being under such an idea, thinks, 'I shall render meaningful the scriptures dealing with the worldly state and Liberation'-is the meanest among the learned.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तदेवान्यत्वमुपपादयति -- **यश् चेति।** मम संसारिणोऽसंसारीश्वरत्वं कर्तव्यम् इत्येवं यो बुध्यते यो वा तथाविधं ज्ञानं तव कर्तव्यमित्य् उपदिशति  
+स क्षेत्रज्ञाद् ईश्वराद् अन्यो ज्ञेयो ऽन्यथोपदेशानर्थक्यादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् इव्वाऱु अऱिगिऱाऩो, अवऩ् क्षेत्तिरक्ञऩ् अल् लऩ्। इव्वाऱु करुदुगिऩ्ऱवऩाय् ऎवऩ् संसारम्, मोक्षम्, सास्तिरम्, इवैगळुक्कु पयऩुडैयदाय् आक्कुगिऱेऩ् ऎऩ्ऱु कूऱुगिऱवऩ् कीऴाऩ (अदममाऩ) पण्डिदऩावाऩ्।
+
+</details>
+
+</details>
 
 एवं मन्वानः यः सः पण्डितापसदः;  
 संसार-मोक्षयोः शास्त्रस्य चार्थवत्त्वं करोमीत्य् आत्महा  
 स्वयं मूढः  
 अन्यांश् च **व्यामोहयति**  
 शास्त्रार्थ-संप्रदाय-रहितत्वात्;  
-श्रुत-हानिम् अश्रुत-कल्पनां च कुर्वन्।  
-तस्मात् असंप्रदाय-वित् सर्व-शास्त्रविद् अपि मूर्खवद् एवोपेक्षणीयः॥ 
-
-यत्तूक्तम् ईश्वरस्य क्षेत्रज्ञैकत्वे संसारित्वं प्राप्नोति;  
-क्षेत्र-ज्ञानां च ईश्वरैकत्वे संसारिणः अभावात् संसाराभाव-प्रसङ्गः इति;,एतौ दोषौ प्रत्युक्तौ विद्याविद्ययोः वैलक्षण्याभ्युपगमात् इति।  
-कथम् अविद्या-परिकल्पित-दोषेण तद् विषयं वस्तु पारमार्थिकं न दुष्यतीति।  
-तथा च दृष्टान्तः दर्शितः -- मरीच्यम्भसा ऊषर-देशो न पङ्कीक्रियते इति।  
-संसारिणः अभावात् संसाराभाव-प्रसङ्ग-दोषो ऽपि संसार-संसारिणोः अविद्या-कल्पितत्वोपपत्त्या प्रत्युक्तः॥  
-ननु अविद्यावत्त्वम् एव क्षेत्रज्ञस्य संसारित्व-दोषः।  
-तत्-कृतं च सुखित्व-दुःखित्वादि प्रत्यक्षम् उपलभ्यते  
-इति चेत्; न ज्ञेयस्य क्षेत्र-धर्मत्वात्; ज्ञातुः  
-क्षेत्रज्ञस्य तत्-कृत-दोषानुपपत्तेः।  
-यावत् किञ्चित् क्षेत्रज्ञस्य दोष-जातम् अविद्यमानम् आसञ्जयसि; तस्य ज्ञेयत्वोपपत्तेः  
-क्षेत्र-धर्मत्वम् एव; न क्षेत्रज्ञ-धर्मत्वम्।  
-न च तेन क्षेत्रज्ञः दुष्यति; ज्ञेयेन ज्ञातुः संसर्गानुपपत्तेः।  
-यदि हि संसर्गः स्यात्; ज्ञेयत्वम् एव नोपपद्येत।  
-यदि आत्मनः धर्मः अविद्यावत्त्वं दुःखित्वादि च कथं भोः प्रत्यक्षम् उपलभ्यते; कथं वा क्षेत्रज्ञ-धर्मः।  
-ज्ञेयं च सर्वं क्षेत्रं ज्ञातैव क्षेत्रज्ञः इति अवधारिते; अविद्या-दुःखित्वादेः क्षेत्रज्ञ-विशेषणत्वं क्षेत्रज्ञ-धर्मत्वं  
-तस्य च प्रत्यक्षोपलभ्यत्वम् इति विरुद्धम् उच्यते अविद्या-मात्रावष्टम्भात् केवलम्॥  
-अत्र आह -- सा अविद्या कस्य इति।  
-यस्य दृश्यते तस्य एव।  
-कस्य दृश्यते इति।  
-अत्र उच्यते -- अविद्या कस्य दृश्यते इति प्रश्नः निरर्थकः।  
-कथम् दृश्यते चेत् अविद्या तद्वन्तम् अपि पश्यसि।  
-न च तद्वति उपलभ्यमाने सा कस्य इति प्रश्नो युक्तः।  
-न हि गोमति उपलभ्यमाने गावः कस्य इति प्रश्नः अर्थवान् भवति।  
-ननु विषमो दृष्टान्तः।  
-गवां तद्वतश् च प्रत्यक्षत्वात् तत्-संबन्धो ऽपि प्रत्यक्ष प्रश्नो निरर्थकः।  
-न तथा अविद्या तद्वांश्च प्रत्यक्षौ; यतः प्रश्नः निरर्थकः स्यात्।  
-अप्रत्यक्षेण अविद्यावता अविद्यासंबन्धे ज्ञाते; किं तव स्यात् अविद्यायाः अनर्थ-हेतुत्वात् परिहर्तव्या स्यात्।  
-यस्य अविद्या; सः तां परिहरिष्यति।  
-ननु ममैव अविद्या।  
-जानासि तर्हि अविद्यां तद्वन्तं च आत्मानम्।  
-जानामि; न तु प्रत्यक्षेण।  
-अनुमानेन चेत् जानासि; कथं संबन्ध-ग्रहणम् न हि तव ज्ञातुः ज्ञेय-भूतया अविद्यया तत्-काले संबन्धः  
-ग्रहीतुं शक्यते; अविद्याया विषयत्वेनैव ज्ञातुः उपयुक्तत्वात्।  
-न च ज्ञातुः अविद्यायाश् च संबन्धस्य यः ग्रहीता; ज्ञानं च अन्यत् तद् विषयं संभवति अनवस्थाप्राप्तेः।  
-यदि ज्ञात्रापि ज्ञेय-संबन्धो ज्ञायते; अन्यः ज्ञाता कल्प्यः स्यात्; तस्यापि अन्यः;  
-तस्यापि अन्यः इति अनवस्था अपरिहार्या।  
-यदि पुनः अविद्या ज्ञेया; अन्यद् वा ज्ञेयं ज्ञेयम् एव।  
-तथा ज्ञातापि ज्ञातैव; न ज्ञेयं भवति।  
-यदा च एवम्; अविद्या-दुःखित्वाद्यैः न ज्ञातुः  
-क्षेत्रज्ञस्य किञ्चित् दुष्यति॥  
-  
-ननु अयम् एव दोषः; यत् दोषवत् क्षेत्र-विज्ञातृत्वम् न च विज्ञान-स्वरूपस्यैव अविक्रियस्य विज्ञातृत्वोपचारात् यथा उष्णतामात्रेण अग्नेः तप्ति-क्रियोपचारः; तद्वत्।  
-यथा अत्र भगवता क्रिया-कारक-फलात्मत्वाभावः आत्मनि स्वत एव दर्शितः -- अविद्याध्यारोपितैः एव क्रिया-कारकादिः आत्मनि उपचर्यते  
-तथा तत्र तत्र य एनं वेत्ति हन्तारम् (गीता 2।19) प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः (गीता 3।27) नादत्ते कस्यचित् पापम् (गीता 5।15) इत्यादि-प्रकरणेषु दर्शितः।  
-तथैव च व्याख्यातम् अस्माभिः।  
-उत्तरेषु च प्रकरणेषु दर्शयिष्यामः॥  
-  
-हन्त तर्हि आत्मनि क्रिया-कारक-फलात्मतायाः स्वतः अभावे; अविद्यया च अध्यारोपितत्वे; कर्माणि अविद्वत्-कर्तव्यान्य् एव; न विदुषाम् इति प्राप्तम्।  
-सत्यम् एवं प्राप्तम्; एतद् एव च न हि देह-भृता शक्यम् (गीता 18।11) इत्य्-अत्र दर्शयिष्यामः।  
-सर्व-शास्त्रार्थोपसंहार-प्रकरणे च समासेनैव कौन्तेय निष्ठा ज्ञानस्य या परा (गीता 18।50) इत्य्-अत्र विशेषतः दर्शयिष्यामः।  
-अलम् इह बहु-प्रपञ्चनेन; इति उपसंह्रियते॥  
-  
-इदं शरीरम् (गीता13।1) इत्यादि-श्लोकोपदिष्टस्य क्षेत्राध्यायार्थस्य संग्रहश्लोकः अयम् उपन्यस्य ते तत् क्षेत्रं यच् च (गीता 13।3) इत्यादि; व्याचिख्यासितस्य हि अर्थस्य संग्रहोपन्यासः न्याय्यः इति --,
-</details>
+श्रुत-हानिम् अश्रुत-कल्पनां च कुर्वन्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.3॥ --,**क्षेत्रज्ञं** यथोक्तलक्षणं **चापि मां** परमेश्वरम् असंसारिणं **विद्धि** जानीहि। **सर्वक्षेत्रेषु** यः क्षेत्रज्ञः ब्रह्मादिस्तम्बपर्यन्तानेक-क्षेत्रोपाधि-प्रविभक्तः;  
-तं निरस्तसर्वोपाधिभेदं सद्-असद्-आदि-शब्द-प्रत्ययागोचरं विद्धि इति अभिप्रायः।  
-
-हे **भारत;** यस्मात् क्षेत्रक्षेत्रज्ञेश्वरयाथात्म्यव्यतिरेकेण न ज्ञानगोचरम् अन्यत् अवशिष्टम् अस्ति; तस्मात् **क्षेत्रक्षेत्रज्ञयोः** ज्ञेयभूतयोः **यत् ज्ञानं** क्षेत्रक्षेत्रज्ञौ येन ज्ञानेन विषयीक्रियेते; **तत् ज्ञानं** सम्यग्ज्ञानम् इति **मतम्** अभिप्रायः **मम** ईश्वरस्य विष्णोः॥ 
-
-ननु सर्वक्षेत्रेषु एक एव ईश्वरः; न अन्यः तद्व्यतिरिक्तः भोक्ता विद्यते चेत्; ततः ईश्वरस्य संसारित्वं प्राप्तम् ईश्वरव्यतिरेकेण वा संसारिणः अन्यस्य अभावात् संसाराभावप्रसङ्गः। तच्च उभयमनिष्टम्; बन्धमोक्षतद्धेतुशास्त्रानर्थक्यप्रसङ्गात्; प्रत्यक्षादिप्रमाणविरोधाच्च। प्रत्यक्षेण तावत् सुखदुःखतद्धेतुलक्षणः संसारः उपलभ्यते जगद्वैचित्र्योपलब्धेश्च धर्माधर्मनिमित्तः संसारः अनुमीयते। सर्वमेतत् अनुपपन्नमात्मेश्वरैकत्वे॥ न ज्ञानाज्ञानयोः अन्यत्वेनोपपत्तेः -- दूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाता (क0 उ₀ 1।2।4)। तथा च तयोः विद्याविद्याविषययोः फलभेदोऽपि विरुद्धः निर्दिष्टः -- श्रेयश्च प्रेयश्च इति विद्याविषयः श्रेयः; प्रेयस्तु अविद्याकार्यम् इति। तथा च व्यासः -- द्वाविमावथ पन्थानौ (महा0 शान्ति0 241।6) इत्यादि; इमौ द्वावेव पन्थानौ इत्यादि च। इह च द्वे निष्ठे उक्ते। अविद्या च सह कार्येण हातव्या इति श्रुतिस्मृतिन्यायेभ्यः अवगम्यते। श्रुतयः तावत् -- इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः (के0 उ₀ 2।5) तमेवं विद्वानमृत इह भवति (नृ0 पू₀ उ₀ 6)। नान्यः पन्था विद्यतेऽयनाय (श्वे0 उ₀ 3।8) विद्वान्न बिभेति कुतश्चन (तै0 उ₀ 2।4)। अविदुषस्तु -- अथ तस्य भयं भवति (तै0 उ₀ 2।7); अविद्यायामन्तरे वर्तमानाः (क0 उ₀ 1।2।5) ब्रह्म वेद ब्रह्मैव भवति (मु0 उ₀ 3।2।9) अन्योऽसावन्योऽहमस्मीति न स वेद यथा पशुरेवं स देवानाम् आत्मवित् यः स इदं सर्वं भवति (बृह0 उ₀ 1।4।10) यदा चर्मवत् (श्वे0 उ₀ 6।20) इत्याद्याः सहस्रशः। स्मृतयश्च -- अज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः (गीता 5।15) इहैव तैर्जितः सर्गो येषां साम्ये स्थितं मनः (गीता 5।19) समं पश्यन् हि सर्वत्र (गीता 13।28) इत्याद्याः। 
-
-न्यायतश्च -- सर्पान्कुशाग्राणि तथोदपानं ज्ञात्वा मनुष्याः परिवर्जयन्ति। अज्ञानतस्तत्र पतन्ति केचिज्ज्ञाने फलं पश्य तथाविशिष्टम् (महा0 शा0 201।16)। तथा च -- देहादिषु आत्मबुद्धिः अविद्वान् रागद्वेषादिप्रयुक्तः धर्माधर्मानुष्ठानकृत् जायते म्रियते च इति अवगम्यते देहादिव्यतिरिक्तात्मदर्शिनः रागद्वेषादिप्रहाणापेक्षधर्माधर्मप्रवृत्त्युपशमात् मुच्यन्ते इति न केनचित् प्रत्याख्यातुं शक्यं न्यायतः। तत्र एवं सति; क्षेत्रज्ञस्य ईश्वरस्यैव सतः अविद्याकृतोपाधिभेदतः संसारित्वमिव भवति; यथा देहाद्यात्मत्वमात्मनः। सर्वजन्तूनां हि प्रसिद्धः देहादिषु अनात्मसु आत्मभावः निश्चितः अविद्याकृतः; यथा स्थाणौ पुरुषनिश्चयः; न च एतावता पुरुषधर्मः स्थाणोः भवति; स्थाणुधर्मो वा पुरुषस्य; तथा न चैतन्यधर्मो देहस्य; देहधर्मो वा चेतनस्य सुखदुःखमोहात्मकत्वादिः आत्मनः न युक्तः अविद्याकृतत्वाविशेषात्; जरामृत्युवत्॥ न; अतुल्यत्वात् इति चेत् -- स्थाणुपुरुषौ ज्ञेयावेव सन्तौ ज्ञात्रा अन्योन्यस्मिन् अध्यस्तौ अविद्यया देहात्मनोस्तु ज्ञेयज्ञात्रोरेव इतरेतराध्यासः; इति न समः दृष्टान्तः। अतः देहधर्मः ज्ञेयोऽपि ज्ञातुरात्मनः भवतीति चेत्; न अचैतन्यादिप्रसङ्गात्। यदि हि ज्ञेयस्य देहादेः क्षेत्रस्य धर्माः सुखदुःखमोहेच्छादयः ज्ञातुः भवन्ति; तर्हि; ज्ञेयस्य क्षेत्रस्य धर्माः केचित् आत्मनः भवन्ति अविद्याध्यारोपिताः; जरामरणादयस्तु न भवन्ति इति विशेषहेतुः वक्तव्यः। न भवन्ति इति अस्ति अनुमानम् -- अविद्याध्यारोपितत्वात् जरामरणादिवत् इति; हेयत्वात्; उपादेयत्वाच्च इत्यादि। तत्र एवं सति; कर्तृत्वभोक्तृत्वलक्षणः संसारः ज्ञेयस्थः ज्ञातरि अविद्यया अध्यारोपितः इति; न तेन ज्ञातुः किञ्चित् दुष्यति; यथा बालैः अध्यारोपितेन आकाशस्य तलमलिनत्वादिना॥ एवं च सति; सर्वक्षेत्रेष्वपि सतः भगवतः क्षेत्रज्ञस्य ईश्वरस्य संसारित्वगन्धमात्रमपि नाशङ्क्यम्। न हि क्वचिदपि लोके अविद्याध्यस्तेन धर्मेण कस्यचित् उपकारः अपकारो वा दृष्टः॥ यत्तु उक्तम् -- न समः दृष्टान्तः इति; तत् असत्। कथम् अविद्याध्यासमात्रं हि दृष्टान्तदार्ष्टान्तिकयोः साधर्म्यं विवक्षितम्। तत् न व्यभिचरति। यत्तु ज्ञातरि व्यभिचरति इति मन्यसे; तस्यापि अनैकान्तिकत्वं दर्शितं जरादिभिः॥ अविद्यावत्त्वात् क्षेत्रज्ञस्य संसारित्वम् इति चेत्; न अविद्यायाः तामसत्वात्। तामसो हि प्रत्ययः; आवरणात्मकत्वात् अविद्या विपरीतग्राहकः; संशयोपस्थापको वा; अग्रहणात्मको वा विवेकप्रकाशभावे तदभावात्; तामसे च आवरणात्मके तिमिरादिदोषे सति अग्रहणादेः अविद्यात्रयस्य उपलब्धेः॥  
-  
-अत्र आह -- एवं तर्हि ज्ञातृधर्मः अविद्या। न करणे चक्षुषि तैमिरिकत्वादिदोषोपलब्धेः। यत्तु मन्यसे -- ज्ञातृधर्मः अविद्या; तदेव च अविद्याधर्मवत्त्वं क्षेत्रज्ञस्य संसारित्वम् तत्र यदुक्तम् ईश्वर एव क्षेत्रज्ञः; न संसारी इत्येतत् अयुक्तमिति -- तत् न यथा करणे चक्षुषि विपरीतग्राहकादिदोषस्य दर्शनात्। न विपरीतादिग्रहणं तन्निमित्तं वा तैमिरिकत्वादिदोषः ग्रहीतुः; चक्षुषः संस्कारेण तिमिरे अपनीते ग्रहीतुः अदर्शनात् न ग्रहीतुर्धर्मः यथा तथा सर्वत्रैव अग्रहणविपरीतसंशयप्रत्ययास्तन्निमित्ताः करणस्यैव कस्यचित् भवितुमर्हन्ति; न ज्ञातुः क्षेत्रज्ञस्य। संवेद्यत्वाच्च तेषां प्रदीपप्रकाशवत् न ज्ञातृधर्मत्वम् -- संवेद्यत्वादेव स्वात्मव्यतिरिक्तसंवेद्यत्वम् सर्वकरणवियोगे च कैवल्ये सर्ववादिभिः अविद्यादिदोषवत्त्वानभ्युपगमात्। आत्मनः यदि क्षेत्रज्ञस्य अग्न्युष्णवत् स्वः धर्मः; ततः न कदाचिदपि तेन वियोगः स्यात्। अविक्रियस्य च व्योमवत् सर्वगतस्य अमूर्तस्य आत्मनः केनचित् संयोगवियोगानुपपत्तेः; सिद्धं क्षेत्रज्ञस्य नित्यमेव ईश्वरत्वम् अनादित्वान्निर्गुणत्वात् (गीता 13।31) इत्यादीश्वरवचनाच्च॥ 
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-> ननु एवं सति  
-संसार-संसारित्वाभावे शास्त्रानर्थक्यादि-दोषः स्याद् 
-
-इति चेत्;  
-न - सर्वैर् अभ्युपगतत्वात्।  
-
-</details>
-
-<details><summary>हिन्दी</summary>
-
-पू₀ -- ऐसा मान लेनेपर तो संसार और संसारित्वका अभाव हो जानेके कारण शास्त्रकी व्यर्थता आदि दोष उपस्थित होंगे  
-
-उ₀ -- नहीं क्योंकि यह दोष तो सभीने स्वीकार किया है।  
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-> ननु एवं सति  
-संसार-संसारित्वाभावे शास्त्रानर्थक्यादि-दोषः स्याद् 
-
-इति चेत्;  
-न - सर्वैर् अभ्युपगतत्वात्।  
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्वैर् हि आत्मवादिभिर् अभ्युपगतः दोषः  
-न +एकेन परिहर्तव्यः भवति।  
-
-</details>
-
-<details><summary>हिन्दी</summary>
-
-सभी आत्म-वादियों द्वारा स्वीकार किये हुए दोषका किसी एकके लिये ही परिहार करना आवश्यक नहीं है।  
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-सर्वैर् हि आत्मवादिभिर् अभ्युपगतः दोषः  
-न +एकेन परिहर्तव्यः भवति।  
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-कथम् अभ्युपगतः इति?  
-
-मुक्तात्मनां हि संसार-संसारित्व-व्यवहाराभावः  
-सर्वैर् एव आत्मवादिभिः इष्यते।  
-</details>
-
-<details><summary>हिन्दी</summary>
-
-पू₀ -- इसे सबने कैसे स्वीकार किया है 
-
-उ₀ -- सभी आत्मवादियोंने मुक्त आत्मामें संसार और संसारीपनके व्यवहारका अभाव माना है;  
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-कथम् अभ्युपगतः इति?  
-
-मुक्तात्मनां हि संसार-संसारित्व-व्यवहाराभावः  
-सर्वैर् एव आत्मवादिभिः इष्यते।  
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न च तेषां शास्त्रानर्थक्य्-आदि-दोष-प्राप्तिः अभ्युपगता।  
-</details>
-
-<details><summary>हिन्दी</summary>
-
-परंतु ( इससे ) उनके मतमें शास्त्रकी अनर्थकता आदि दोषोंकी प्राप्ति नहीं मानी गयी। 
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-न च तेषां शास्त्रानर्थक्य्-आदि-दोष-प्राप्तिः अभ्युपगता।  
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तथा नः क्षेत्रज्ञानाम् ईश्वरैकत्वे सति;  
-शास्त्रानर्थक्यं भवतु - अविद्याविषये च अर्थवत्त्वम् --  
-यथा द्वैतिनां सर्वेषां बन्धावस्थायाम् एव शास्त्राद्य्-अर्थवत्त्वम्;  
-न मुक्तावस्थायाम्; एवम्॥+++(5)+++  
-
-</details>
-
-<details><summary>हिन्दी</summary>
-
-परंतु ( इससे ) उनके मतमें शास्त्रकी अनर्थकता आदि दोषोंकी प्राप्ति नहीं मानी गयी।  
-जैसे समस्त द्वैतवादियोंके मतसे बन्धावस्थामें ही शास्त्र आदिकी सार्थकता है  
-मुक्तअवस्थामें नहीं;  
-वैसे ही हमारे मतमें भी  
-जीवोंकी ईश्वरके साथ एकता हो जानेपर  
-यदि शास्त्रकी व्यर्थता होती हो तो हो; अविद्यावस्थामें तो उसकी सार्थकता है ही। 
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-तथा नः क्षेत्रज्ञानामीश्वरैकत्वे सति;  
-शास्त्रानर्थक्यं भवतु  अविद्याविषये च अर्थवत्त्वम्यथा द्वैतिनां सर्वेषां बन्धावस्थायामेव शास्त्राद्यर्थवत्त्वम्;  
-न मुक्तावस्थायाम्; एवम्।
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-> ननु आत्मनः बन्ध-मुक्तावस्थे परमार्थत एव वस्तुभूते द्वैतिनां सर्वेषाम्।  
-</details>
-
-<details><summary>हिन्दी</summary>
-
-पू₀ -- हम सब द्वैतवादियोंके सिद्धान्तसे तो आत्माकी बन्धावस्था और मुक्तावस्था वास्तवमें ही सच्ची है।  
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-> ननु आत्मनः बन्ध-मुक्तावस्थे परमार्थत एव वस्तुभूते द्वैतिनां सर्वेषाम्।  
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-> अतः हेयोपादेय--तत्-साधन--सद्-भावे शास्त्राद्य्-अर्थवत्त्वं स्यात्।  
-</details>
-
-<details><summary>हिन्दी</summary>
-
-अतः वे हेय; उपादेय हैं और उनके सब साधन भी सत्य हैं। 
-
-इस कारण शास्त्रकी सार्थकता हो सकती है।
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-> अतः हेयोपादेय--तत्-साधन--सद्-भावे शास्त्राद्य्-अर्थवत्त्वं स्यात्।  
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-> अद्वैतिनां पुनः; द्वैतस्य अपरमार्थत्वात्; अविद्या-कृतत्वात्,  
-बन्धावस्थायाश् च आत्मनः अपरमार्थत्वे +++(सति)+++ निर्विषयत्वात्;  
-शास्त्राद्य्-आनर्थक्यम् 
-</details>
-
-<details><summary>हिन्दी</summary>
-
-परंतु अद्वैतवादियोंके सिद्धान्तसे तो  
-द्वैतभाव अविद्याजन्य और मिथ्या है;  
-अतः आत्मामें बन्धावस्था भी  
-वास्तवमें नहीं है;  
-इसलिये शास्त्रका कोई विषय न रहनेके कारण  
-शास्त्र आदिकी व्यर्थताका दोष आता है। 
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-अद्वैतिनां पुनः; द्वैतस्य अपरमार्थत्वात्; अविद्या-कृतत्वात्,  
-बन्धावस्थायाश् च आत्मनः अपरमार्थत्वे +++(सति)+++ निर्विषयत्वात्;  
-शास्त्राद्य्-आनर्थक्यम् 
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इति चेत्; न -  
-आत्मनः अवस्था-भेदानुपपत्तेः -  
-यदि तावत् आत्मनः बन्धमुक्तावस्थे युगपत् स्याताम्; क्रमेण वा।  
-
-</details>
-
-<details><summary>हिन्दी</summary>
-
-उ₀ -- यह कहना ठीक नहीं क्योंकि आत्माके अवस्थाभेद सिद्ध नहीं हो सकते;  
-यदि ( आत्मामें इनका होना ) मान भी लें  
-तो आत्माकी ये बन्ध और मुक्त दोनों अवस्थाएँ एक साथ होनी चाहिये या क्रमसे
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-इति चेत्; न -  
-आत्मनः अवस्था-भेदानुपपत्तेः -  
-यदि तावत् आत्मनः बन्धमुक्तावस्थे युगपत् स्याताम्; क्रमेण वा।  
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-युगपत् तावत् विरोधात् न संभवतः -  
-स्थितिगती इव एकस्मिन्।  
-</details>
-
-<details><summary>हिन्दी</summary>
-
-स्थिति और गतिकी भाँति परस्परविरोध होनेके कारण दोनों अवस्थाएँ एक साथ तो एकमें हो नहीं सकतीं। 
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-युगपत् तावत् विरोधात् न संभवतः -  
-स्थितिगती इव एकस्मिन्।  
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-क्रमभावित्वे च - 
-
-- निर्निमित्तत्वे अनिर्मोक्षप्रसङ्गः।  
-- अन्यनिमित्तत्वे च स्वतः अभावात् अपरमार्थत्वप्रसङ्गः।
-
-</details>
-
-<details><summary>हिन्दी</summary>
-
-यदि क्रमसे होना मानें  
-तो बिना निमित्तके बन्धावस्थाका होना माननेसे  
-तो उससे कभी छुटकारा न होनेका प्रसङ्ग आ जायगा  
-
-और किसी निमित्तसे उसका होना मानें तो  
-स्वतः न होनेके कारण वह मिथ्या ठहरती है।  
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-क्रमभावित्वे च - 
-
-- निर्निमित्तत्वे अनिर्मोक्षप्रसङ्गः।  
-- अन्यनिमित्तत्वे च स्वतः अभावात् अपरमार्थत्वप्रसङ्गः।
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तथा च सति अभ्युपगम-हानिः। 
-</details>
-
-<details><summary>हिन्दी</summary>
-
-ऐसा होनेपर स्वीकार किया हुआ सिद्धान्त कट जाता है।  
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-तथा च सति अभ्युपगम-हानिः। 
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-किञ्च; बन्ध-मुक्तावस्थयोः पौर्वापर्य-निरूपणायां  
-बन्धावस्था पूर्वं प्रकल्प्या;  
-अनादिमती अन्तवती च तच् च प्रमाणविरुद्धम्।
-</details>
-
-<details><summary>हिन्दी</summary>
-
-इसके सिवा बन्धावस्था और मुक्तावस्थाका आगापीछा?? निरूपण किया जानेपर  
-पहले बन्धावस्थाका होना माना जायगा  
-तथा उसे आदिरहित और अन्तयुक्त मानना पड़ेगा  
-सो यह प्रमाणविरुद्ध है; 
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-किञ्च; बन्ध-मुक्तावस्थयोः पौर्वापर्य-निरूपणायां  
-बन्धावस्था पूर्वं प्रकल्प्या;  
-अनादिमती अन्तवती च तच् च प्रमाणविरुद्धम्।
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तथा मोक्षावस्था आदिमती अनन्ता च प्रमाणविरुद्धैव अभ्युपगम्यते। 
-</details>
-
-<details><summary>हिन्दी</summary>
-
-ऐसे ही मुक्तावस्थाको भी आदियुक्त और अन्तरहित प्रमाणविरुद्ध ही मानना पड़ेगा। 
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-तथा मोक्षावस्था आदिमती अनन्ता च प्रमाणविरुद्धैव अभ्युपगम्यते। 
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न च अवस्थावतः अवस्थान्तरं गच्छतः  
-नित्यत्वम् उपपादयितुं शक्यम्।  
-</details>
-
-<details><summary>हिन्दी</summary>
-
-तथा आत्माकी अवस्थावाला और एक अवस्थासे दूसरी अवस्थामें जानेवाला मानकर उसका नित्यत्व सिद्ध करना भी सम्भव नहीं है।
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-न च अवस्थावतः अवस्थान्तरं गच्छतः  
-नित्यत्वम् उपपादयितुं शक्यम्।  
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अथ अनित्यत्वदोषपरिहाराय  
-बन्धमुक्तावस्थाभेदो न कल्प्यते।  
-</details>
-
-<details><summary>हिन्दी</summary>
-
-जब कि आत्मामें अनित्यत्वके दोषका परिहार करनेके लिये बन्धावस्था और मुक्तावस्थाके भेदकी कल्पना नहीं की जा सकती। 
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-अथ अनित्यत्वदोषपरिहाराय  
-बन्धमुक्तावस्थाभेदो न कल्प्यते।  
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अतः द्वैतिनामपि शास्त्रानर्थक्यादि-दोषः अ-परिहार्य एव  
-इति समानत्वात्  
-न अद्वैतवादिना परिहर्तव्यः दोषः॥ 
-
-</details>
-
-<details><summary>हिन्दी</summary>
-
-इसलिये द्वैतवादियोंके मतसे भी शास्त्रकी व्यर्थता आदि दोष अबाध्य ही हैं। 
-
-इस प्रकार दोनोंके लिये समान होनेके कारण इस दोषका परिहार केवल अद्वैतवादियोंद्वारा ही किया जाना आवश्यक नहीं है। 
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-अतः द्वैतिनामपि शास्त्रानर्थक्यादि-दोषः अ-परिहार्य एव  
-इति समानत्वात्  
-न अद्वैतवादिना परिहर्तव्यः दोषः॥ 
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न च शास्त्रानर्थक्यम्;  
-यथा-प्रसिद्धाविद्वत्-पुरुष-विषयत्वात् शास्त्रस्य।  
-</details>
-
-<details><summary>हिन्दी</summary>
-
-( हमारे मतानुसार तो वास्तवमें ) शास्त्रकी व्यर्थता है भी नहीं  
-क्योंकि शास्त्र लोकप्रसिद्ध अज्ञानीका ही विषय है।  
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-न च शास्त्रानर्थक्यम्;  
-यथा-प्रसिद्धाविद्वत्-पुरुष-विषयत्वात् शास्त्रस्य।  
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अविदुषां हि फल-हेत्वोः अनात्मनोः आत्म-दर्शनम्;  
-न विदुषाम् - विदुषां हि फलहेतुभ्याम् आत्मनः अन्यत्व-दर्शने सति;  
-तयोः अहमिति आत्म-दर्शनानुपपत्तेः।  
-
-</details>
-
-<details><summary>हिन्दी</summary>
-
-अज्ञानियोंका ही फल और हेतुरूप अनात्मवस्तुओंमें आत्मभाव होता है;  
-विद्वानोंका नहीं।  
-क्योंकि विद्वान्की बुद्धिमें फल और हेतुसे  
-आत्माका पृथक्त्व प्रत्यक्ष है;  
-इसलिये उसका उन (अनात्मपदार्थों ) में यह मैं हूँ ऐसा आत्मभाव नहीं हो सकता।
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-अविदुषां हि फल-हेत्वोः अनात्मनोः आत्म-दर्शनम्;  
-न विदुषाम् - विदुषां हि फलहेतुभ्याम् आत्मनः अन्यत्व-दर्शने सति;  
-तयोः अहमिति आत्म-दर्शनानुपपत्तेः।  
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न हि अत्यन्तमूढः उन्मत्तादिर् अपि जलाग्न्योः छाया-प्रकाशयोर् वा ऐकात्म्यं पश्यति  
-किमुत विवेकी।+++(5)+++
-</details>
-
-<details><summary>हिन्दी</summary>
-
-अत्यन्त मूढ़ और उन्मत्त आदि भी जल और अग्निकी;  
-या छाया और प्रकाशकी एकता नहीं मानते;  
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-न हि अत्यन्तमूढः उन्मत्तादिरपि जलाग्न्योः छायाप्रकाशयोर्वा ऐकात्म्यं पश्यति  
-किमुत विवेकी।
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तस्मात् न विधि-प्रतिषेध-शास्त्रं तावत्  
-फल-हेतुभ्याम् आत्मनः अन्यत्व-दर्शिनः भवति।  
-</details>
-
-<details><summary>हिन्दी</summary>
-
-फिर विवेकीकी तो बात ही क्या है सुतरां फल और हेतुसे आत्माको भिन्न समझ लेनेवाले ज्ञानीके लिये विधिनिषेधविषयक शास्त्र नहीं है। 
-
-</details>
-
-<details><summary>हिन्दी</summary>
-
-फिर विवेकीकी तो बात ही क्या है सुतरां फल और हेतुसे आत्माको भिन्न समझ लेनेवाले ज्ञानीके लिये विधिनिषेधविषयक शास्त्र नहीं है। 
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-तस्मात् न विधि-प्रतिषेध-शास्त्रं तावत्  
-फल-हेतुभ्याम् आत्मनः अन्यत्व-दर्शिनः भवति।  
-
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न हि "देवदत्त; त्वम् इदं कुरु" इति कस्मिंश्चित् कर्मणि नियुक्ते;  
-विष्णुमित्रः "अहं नियुक्तः" इति तत्रस्थः  
-नियोगं श्रृण्वन्न् अपि प्रतिपद्यते।
-</details>
-
-<details><summary>हिन्दी</summary>
-
-जैसे हे देवदत्त तू अमुक कार्य कर इस प्रकार किसी कर्ममें ( देवदत्तके ) नियुक्त किये जानेपर वहीं खड़ा हुआ विष्णुमित्र उस नियुक्तिको सुनकर भी; यह नहीं समझता कि मैं नियुक्त किया गया हूँ। 
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-न हि "देवदत्त; त्वम् इदं कुरु" इति कस्मिंश्चित् कर्मणि नियुक्ते;  
-विष्णुमित्रः "अहं नियुक्तः" इति तत्रस्थः  
-नियोगं श्रृण्वन्न् अपि प्रतिपद्यते।
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-वियोग-विषय-विवेकाग्रहणात् तु  
-उपपद्यते प्रतिपत्तिः - तथा फलहेत्वोर् अपि॥  
-</details>
-
-<details><summary>हिन्दी</summary>
-
-हाँ; नियुक्तिविषयक विवेकका स्पष्ट ग्रहण न होनेसे तो ऐसा समझना ठीक हो सकता है; इसी प्रकार फल और,हेतुमें भी ( अज्ञानियोंकी आत्मबुद्धि हो सकती है )
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-वियोग-विषय-विवेकाग्रहणात् तु उपपद्यते  
-प्रतिपत्तिः तथा फलहेत्वोर् अपि॥  
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-ननु प्राकृत-संबन्धापेक्षया युक्तैव प्रतिपत्तिः शास्त्रार्थविषया --  
-फल-हेतुभ्याम् अन्यात्म-विषय-दर्शनेऽपि सति --  
-इष्ट-फल-हेतौ प्रवर्तितः अस्मि;  
-अनिष्ट-फल-हेतोश् च निवर्तितः अस्मीति    
-यथा पितृपुत्रादीनाम् इतरेतरात्मान्यत्व-दर्शने सत्यपि  
-अन्योन्य-नियोग-प्रतिषेधार्थ-प्रतिपत्तिः।  
-
-</details>
-
-<details><summary>हिन्दी</summary>
-
-पू₀ -- फल और हेतुसे आत्माके पृथक्त्वका ज्ञान हो जानेपर भी;  
-स्वाभाविक सम्बन्धकी अपेक्षासे  
-शास्त्रविषयक इतना बोध होना तो युक्तियुक्त ही है कि  
-मैं शास्त्रद्वारा अनुकूल फल  
-और उसके हेतुमें तो प्रवृत्त किया गया हूँ  
-और प्रतिकूल फल और उसके हेतुसे निवृत्त किया गया हूँ;  
-जैसे कि पितापुत्र आदिका आपसमें एक दूसरेको भिन्न समझते हुए भी  
-एक दूसरेके लिये किये हुए नियोग और प्रतिषेधको  
-अपने लिये समझना देखा जाता है। 
-
-</details>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-ननु प्राकृत-संबन्धापेक्षया युक्तैव प्रतिपत्तिः शास्त्रार्थविषया --  
-फल-हेतुभ्याम् अन्यात्म-विषय-दर्शनेऽपि सति --  
-इष्ट-फल-हेतौ प्रवर्तितः अस्मि;  
-अनिष्ट-फल-हेतोश् च निवर्तितः अस्मीति    
-यथा पितृपुत्रादीनाम् इतरेतरात्मान्यत्व-दर्शने सत्यपि  
-अन्योन्य-नियोग-प्रतिषेधार्थ-प्रतिपत्तिः।  
-</details>
-
-न व्यतिरिक्तात्म-दर्शन-प्रतिपत्तेः प्रागेव फलहेत्वोः आत्माभिमानस्य सिद्धत्वात्। प्रतिपन्ननियोगप्रतिषेधार्थो हि फलहेतुभ्याम् आत्मनः अन्यत्वं प्रतिपद्यते; न पूर्वम्। तस्मात् विधिप्रतिषेधशास्त्रम् अविद्वद्विषयम् इति सिद्धम्॥ ननु स्वर्गकामो यजेत न कलञ्जं भक्षयेत् इत्यादौ आत्मव्यतिरेकदर्शिनाम् अप्रवृत्तौ; केवलदेहाद्यात्मदृष्टीनां च अतः कर्तुः अभावात् शास्त्रानर्थक्यमिति चेत्; न यथाप्रसिद्धित एव प्रवृत्तिनिवृत्त्युपपत्तेः। ईश्वरक्षेत्रज्ञैकत्वदर्शी ब्रह्मवित् तावत् न प्रवर्तते। तथा नैरात्म्यवाद्यपि नास्ति परलोकः इति न प्रवर्तते। यथाप्रसिद्धितस्तु विधिप्रतिषेधशास्त्रश्रवणान्यथानुपपत्त्या अनुमितात्मास्तित्वः आत्मविशेषानभिज्ञः कर्मफलसंजाततृष्णः श्रद्दधानतया च प्रवर्तते। इति सर्वेषां न प्रत्यक्षम्। अतः न शास्त्रानर्थक्यम्॥  
-  
-विवेकिनाम् अप्रवृत्तिदर्शनात् तदनुगामिनाम् अप्रवृत्तौ शास्त्रानर्थक्यम् इति चेत्; न कस्यचिदेव विवेकोपपत्तेः। अनेकेषु हि प्राणिषु कश्चिदेव विवेकी स्यात्; यथेदानीम्। न च विवेकिनम् अनुवर्तन्ते मूढाः; रागादिदोषतन्त्रत्वात् प्रवृत्तेः; अभिचरणादौ च प्रवृत्तिदर्शनात्; स्वाभाव्याच्च प्रवृत्तेः -- स्वभावस्तु प्रवर्तते (गीता 5।14) इति हि उक्तम्॥  
-  
-तस्मात् अविद्यामात्रं संसारः यथादृष्टविषयः एव। न क्षेत्रज्ञस्य केवलस्य अविद्या तत्कार्यं च। न च मिथ्याज्ञानं परमार्थवस्तु दूषयितुं समर्थम्। न हि ऊषरदेशं स्नेहेन पङ्कीकर्तुं शक्नोति मरीच्युदकम्। तथा अविद्या क्षेत्रज्ञस्य न किञ्चित् कर्तुं शक्नोति। अतश्चेदमुक्तम् -- क्षेत्रज्ञं चापि मां विद्धि (गीता 13।2) ; अज्ञानेनावृतं ज्ञानम् (गीता 5।15) इति च॥ अथ किमिदं संसारिणामिव अहमेवम् ममैवेदम् इति पण्डितानामपि श्रृणु इदं तत् पाण्डित्यम्; यत् क्षेत्रे एव आत्मदर्शनम्। यदि पुनः क्षेत्रज्ञम् अविक्रियं पश्येयुः; ततः न भोगं कर्म वा आकाङ्क्षेयुः मम स्यात् इति। विक्रियैव भोगकर्मणी। अथ एवं सति; फलार्थित्वात् अविद्वान् प्रवर्तते। विदुषः पुनः अविक्रियात्मदर्शिनः फलार्थित्वाभावात् प्रवृत्त्यनुपपत्तौ कार्यकरणसंघातव्यापारोपरमे निवृत्तिः उपचर्यते॥ 
-
-इदं चान्यत् पाण्डित्यं केषाञ्चिद् अस्तु -- 
-
-> क्षेत्रज्ञ ईश्वर एव।  
-> क्षेत्रं चान्यत् क्षेत्रज्ञस्यैव विषयः।  
-> अहं तु संसारी सुखी दुःखी च।  
-> संसारोपरमश्च मम कर्तव्यः क्षेत्रक्षेत्रज्ञविज्ञानेन;  
-> ध्यानेन च ईश्वरं क्षेत्रज्ञं साक्षात्कृत्वा  
-> तत्स्वरूपावस्थानेन
-
-इति।  
-यश् चैवं बुध्यते; यश्च बोधयति; "+++(बोधितः→)+++ नासौ क्षेत्रज्ञः" इति।
-
-एवं मन्वानः यः सः पण्डितापसदः;  
-संसार-मोक्षयोः शास्त्रस्य चार्थवत्त्वं करोमीत्य् आत्महा  
-स्वयं मूढः  
-अन्यांश्च **व्यामोहयति**  
-शास्त्रार्थ-संप्रदाय-रहितत्वात्;  
-श्रुत-हानिम् अश्रुत-कल्पनां च कुर्वन्।  
-तस्मात् असंप्रदायवित् सर्वशास्त्रविदपि मूर्खवद् एवोपेक्षणीयः॥ 
-
-यत्तूक्तम् ईश्वरस्य क्षेत्रज्ञैकत्वे संसारित्वं प्राप्नोति; क्षेत्रज्ञानां च ईश्वरैकत्वे संसारिणः अभावात् संसाराभावप्रसङ्गः इति;,एतौ दोषौ प्रत्युक्तौ विद्याविद्ययोः वैलक्षण्याभ्युपगमात् इति। कथम् अविद्यापरिकल्पितदोषेण तद्विषयं वस्तु पारमार्थिकं न दुष्यतीति। तथा च दृष्टान्तः दर्शितः -- मरीच्यम्भसा ऊषरदेशो न पङ्कीक्रियते इति। संसारिणः अभावात् संसाराभावप्रसङ्गदोषोऽपि संसारसंसारिणोः अविद्याकल्पितत्वोपपत्त्या प्रत्युक्तः॥ ननु अविद्यावत्त्वमेव क्षेत्रज्ञस्य संसारित्वदोषः। तत्कृतं च सुखित्वदुःखित्वादि प्रत्यक्षम् उपलभ्यते इति चेत्; न ज्ञेयस्य क्षेत्रधर्मत्वात्; ज्ञातुः क्षेत्रज्ञस्य तत्कृतदोषानुपपत्तेः। यावत् किञ्चित् क्षेत्रज्ञस्य दोषजातम् अविद्यमानम् आसञ्जयसि; तस्य ज्ञेयत्वोपपत्तेः क्षेत्रधर्मत्वमेव; न क्षेत्रज्ञधर्मत्वम्। न च तेन क्षेत्रज्ञः दुष्यति; ज्ञेयेन ज्ञातुः संसर्गानुपपत्तेः। यदि हि संसर्गः स्यात्; ज्ञेयत्वमेव नोपपद्येत। यदि आत्मनः धर्मः अविद्यावत्त्वं दुःखित्वादि च कथं भोः प्रत्यक्षम् उपलभ्यते; कथं वा क्षेत्रज्ञधर्मः। ज्ञेयं च सर्वं क्षेत्रं ज्ञातैव क्षेत्रज्ञः इति अवधारिते; अविद्यादुःखित्वादेः क्षेत्रज्ञविशेषणत्वं क्षेत्रज्ञधर्मत्वं तस्य च प्रत्यक्षोपलभ्यत्वम् इति विरुद्धम् उच्यते अविद्यामात्रावष्टम्भात् केवलम्॥ अत्र आह -- सा अविद्या कस्य इति। यस्य दृश्यते तस्य एव। कस्य दृश्यते इति। अत्र उच्यते -- अविद्या कस्य दृश्यते इति प्रश्नः निरर्थकः। कथम् दृश्यते चेत् अविद्या तद्वन्तमपि पश्यसि। न च तद्वति उपलभ्यमाने सा कस्य इति प्रश्नो युक्तः। न हि गोमति उपलभ्यमाने गावः कस्य इति प्रश्नः अर्थवान् भवति। ननु विषमो दृष्टान्तः। गवां तद्वतश्च प्रत्यक्षत्वात् तत्संबन्धोऽपि प्रत्यक्ष प्रश्नो निरर्थकः। न तथा अविद्या तद्वांश्च प्रत्यक्षौ; यतः प्रश्नः निरर्थकः स्यात्। अप्रत्यक्षेण अविद्यावता अविद्यासंबन्धे ज्ञाते; किं तव स्यात् अविद्यायाः अनर्थहेतुत्वात् परिहर्तव्या स्यात्। यस्य अविद्या; सः तां परिहरिष्यति। ननु ममैव अविद्या। जानासि तर्हि अविद्यां तद्वन्तं च आत्मानम्। जानामि; न तु प्रत्यक्षेण। अनुमानेन चेत् जानासि; कथं संबन्धग्रहणम् न हि तव ज्ञातुः ज्ञेयभूतया अविद्यया तत्काले संबन्धः ग्रहीतुं शक्यते; अविद्याया विषयत्वेनैव ज्ञातुः उपयुक्तत्वात्। न च ज्ञातुः अविद्यायाश्च संबन्धस्य यः ग्रहीता; ज्ञानं च अन्यत् तद्विषयं संभवति अनवस्थाप्राप्तेः। यदि ज्ञात्रापि ज्ञेयसंबन्धो ज्ञायते; अन्यः ज्ञाता कल्प्यः स्यात्; तस्यापि अन्यः; तस्यापि अन्यः इति अनवस्था अपरिहार्या। यदि पुनः अविद्या ज्ञेया; अन्यद्वा ज्ञेयं ज्ञेयमेव। तथा ज्ञातापि ज्ञातैव; न ज्ञेयं भवति। यदा च एवम्; अविद्यादुःखित्वाद्यैः न ज्ञातुः क्षेत्रज्ञस्य किञ्चित् दुष्यति॥  
-  
-ननु अयमेव दोषः; यत् दोषवत्क्षेत्रविज्ञातृत्वम् न च विज्ञानस्वरूपस्यैव अविक्रियस्य विज्ञातृत्वोपचारात् यथा उष्णतामात्रेण अग्नेः तप्तिक्रियोपचारः; तद्वत्। यथा अत्र भगवता क्रियाकारकफलात्मत्वाभावः आत्मनि स्वत एव दर्शितः -- अविद्याध्यारोपितैः एव क्रियाकारकादिः आत्मनि उपचर्यते तथा तत्र तत्र य एनं वेत्ति हन्तारम् (गीता 2।19) प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः (गीता 3।27) नादत्ते कस्यचित्पापम् (गीता 5।15) इत्यादिप्रकरणेषु दर्शितः। तथैव च व्याख्यातम् अस्माभिः। उत्तरेषु च प्रकरणेषु दर्शयिष्यामः॥  
-  
-हन्त तर्हि आत्मनि क्रियाकारकफलात्मतायाः स्वतः अभावे; अविद्यया च अध्यारोपितत्वे; कर्माणि अविद्वत्कर्तव्यान्येव; न विदुषाम् इति प्राप्तम्। सत्यम् एवं प्राप्तम्; एतदेव च न हि देहभृता शक्यम् (गीता 18।11) इत्यत्र दर्शयिष्यामः। सर्वशास्त्रार्थोपसंहारप्रकरणे च समासेनैव कौन्तेय निष्ठा ज्ञानस्य या परा (गीता 18।50) इत्यत्र विशेषतः दर्शयिष्यामः। अलम् इह बहुप्रपञ्चनेन; इति उपसंह्रियते॥  
-  
-इदं शरीरम् (गीता13।1) इत्यादिश्लोकोपदिष्टस्य क्षेत्राध्यायार्थस्य संग्रहश्लोकः अयम् उपन्यस्यते तत्क्षेत्रं यच्च (गीता 13।3) इत्यादि; व्याचिख्यासितस्य हि अर्थस्य संग्रहोपन्यासः न्याय्यः इति --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.3 Ca api, and; viddhi, understand; mam, Me, the supreme God who is
-transcendental; to be the ksetrajnam, 'Knower of the field' with the
-characterisitics noted above; sarva-ksetresu, in all the fields. The
-idea is this: Know the 'Knower of the field'- who has become diversified
-by limiting adjuncts in the form of numerous 'fields' ranging from
-Brahma to a clump of grass-as free from differentiations resulting from
-all the limiting adjuncts, and as beyond the range of such words and
-ideas as existece, nonexistence, etc. O scion of the Bharata dynasty,
-since there remains nothing to be known apart from the true nature of
-the field, the knower of the field and God, therefore; tat, that; is
-jnanam, Knowledge, right knowledge; yat, which; is the jnanam,
-knowledge; ksetra-ksetrajnayoh, of the field and the knower of the
-field-which are the two knowables-, and by which Knowledge the field and
-the knower of the field are made objects of knowledge. This is mama, My,
-God Vishu's; matam, opinion. Objection: Well, if it be that in all the
-field there exists God alone, and none else other than Him, as the
-enjoyer, then God will become a mundane being; or, due to the absence of
-any mundane creature other than God, there will arise the contingency of
-the negation of mundance existence. And both these are undesirable,
-since the scriptures dealing with bondage, Liberation and their causes
-will become useless, and also becuase they contradict such valid means
-of knowledge as direct perception. In the first place, mundane existence
-which is characterized by happiness, sorrow and their cause is
-apprehended through direct perception. Besides, from the perception of
-variety in the world it can be inferred that mundane existence results
-from virtue and vice. All this becomes illogical if God and the
-individual soul be one. Reply: No, because this becomes justifiable
-owing to the difference between Knowledge and ignorance. 'These two, viz
-that which is know as Knowledge and that which is known as ignorance are
-widely contradictory, and they follow divergent courses' (Ka. 1.2.4.);
-and similarly, the different results, viz Liberation and enjoyment,
-belonging (respectively) to those Knowledge and ignorance, have also
-been pointed out to be contrary by saying that Liberation is the goal of
-Knowledge, and enjoyment is the result of ignorance (see Ka. 1.2.2).
-Vyasa, also has said so: 'Now, there are these two paths' (Mbh Sa.
-241.6) etc. and, 'There are only these two paths,' etc. Here (in the
-Gita) also, two kinds of steadfastness have been stated. And it is
-understood from the Vedas, the Smrtis and reason that ignorance together
-with its effects has to be destroyed by Knowledge. As for the Vedic
-texts, they are: 'If one has realized here, then there is truth; if he
-has not realized here, then there is great destruction' (Ke. 2.5);
-'Knowing Him in this way, one becomes Immortal here' (Nr. Pu. 6); 'There
-is no other path to go by' (Sv. 3.8); 'The enlightened man is not afraid
-of anything' (Tai. 2.9.1). On the other hand, (the texts) with regard to
-the unenlightened person are: 'Then, he is smitten with fear' (Tai.
-2.7.1); 'Living in the midst of ognorance' (Ka. 1.2.5); One who knows
-Brahman becomes Brahman indeed. In his line is not born anyone who does
-not know Brahman' (Mu. 3.2.9); '(While he who worships another god
-thinking,) "He is one, and I am another," does not know. He is like an
-animal to the gods' (Br. 1.4.10). He who is a knower of the Self, 'He
-becomes all this (Universe)' (Br. 1.4.10); 'When men will fold up space
-like (folding) leather, (then) there will be cessation of sorrow,
-without knowing the Deity' (Sv. 6.9). There are thousands of texts like
-these. And the Smrti texts (from the Gita) are: 'Knowledge remains
-covered by ignorance. Thery the creatures become deluded' (5.15); 'Here
-itself is rirth conered by them whose minds are established on sameness'
-(5.19); 'Since by seeing eally the God who is present alike everywhere
-(he does not injure the Self by the Self, therefore he attains the
-supreme Goal)' (13.28), etc. And as for reason, there is the text, 'Men
-avoid snakes, tips of kusa-grass as also well when they are aware of
-them. Some fall into them owing to ignorance. Thus, see the special
-result arising from knowledge' (Mbh. Sa. 201.17). Similarly, it is known
-that an unelightened person, who identifies himself with the body etc.
-and who practises righteousness and unrighteousness under the impulsion
-of attachment and aversion, takes birth and dies. It cannot be
-reasonably denied by anyone that, those who see the Self as different
-from the body etc. become liberated as a result of the cessation of
-righteous and unrighteous conduct, which depends on the destruction of
-attachment and aversion. The being so, the Knower of the field, who is
-reality is God Himself, appears to have become a mundane soul owing to
-the various adjuncts which are products of ignorance; as for instance
-the individual soul becomes identified with the body etc. For it is a
-well-known fact in the case of all creatures that their self-identify
-with the body etc. which are not-Self is definitely caused by ignorance.
-Just as, when a stump, of a tree is firmly regarded as a man, the
-alities of a man do not thery come to exist in the stump, nor do the
-alities of the stump come to the person, similarly the property
-ofconsciousness does not come to the body, nor those of the body to
-consciousness. It is not proper that the Self should be identified with
-happiness, sorrow, delusion, etc., since they, like decrepitude and
-death, are eally the products of ignorance. Objection: May it not be
-said that this is not so, becuase of dissimilarity; The stump and the
-man, which are verily objects of perception, are superimposed on each
-other through ignorance by their perceiver. On the other hand, in the
-case of the body and the Self,, the mutual superimposition occurs verily
-between a knower and an object of perception. Thus, the illustration is
-not eally applicable. Therefore, may it not be that the properties of
-the body, though objects of knowledge, belong to the Self which is the
-knower; Reply: No, since there arises the contingency of (the Self)
-becoming devoid of consciousness! If alities such as happiness, sorrow,
-delusion, desire, etc. of the body etc., which are the field and are
-objects of knowledge, indeed belong to the knower, then it will be
-necessary to explain the particular reason why some of the alities of
-the object of knowledge-the field-superimposed through ignorance belong
-to the Self, while decrepitude, death, etc. do not. (On the contrary) it
-is possible to infer that they (happiness etc.) do not pertain to the
-Self, since, like decrepitude etc., they are superimposed on the Self
-through ignorance, and because they are either avoidable or acceptable.
-This being so, the mundane state, consisting of agentship and
-enjoyership pertaining to the objects of knowledge, is superimposed on
-the knower through ignorance. Hence, nothing of the knower is affected
-thery-in the same way as nothing of the sky is affected by the
-superimposition of surface, diret, etc. (on it) by fools. Such being the
-case, not the least touch of the mundane state is to be apprehended with
-regard to the almighty \[see footnote on p.5, and p.168.\] God, the
-Knower of the field, even though He exists in all the fields. For it is
-nowhere seen in the world that anybody is benefitted or harmed by a
-ality attributed to him through ignorance. As for the statement that the
-illustration is not eally applicable-that is wrong. Objection: How;
-Reply: Because what is intended as common between the illustration and
-the thing illustrated is merely the superimposition through ignorance.
-There is no disagreement as to that. However, as for your contention
-that the illustration fails with regard to the Knower, that too has been
-shown to be inapt by citing the example of decrepitude etc. \[If it be
-held that objects of experience may be superimposed on one another, but
-they cannot be superimposed on the experiencer, the answer is that this
-cannot be a universal proposition. For decrepitude and death, which are
-matters of experience, are superimposed on the Self, the experiencer.\]
-Objection: May it not be that the Knower of the field becomes a mundane
-being owing to his having ignorance; Reply: No, because ignorance is of
-the nature of tamas. Since ignorance has the nature of covering, it is
-indeed a notion born of tamas; it makes one perceive contrarily, or it
-arouses doubt, or it leads to non-perception. For it disappears with the
-dawn of discrimination. And the three kind of ignorance, viz
-non-perception etc. \[Etc: false perception and doubt.\], are
-experienced when there are such defects as blindness etc. which are
-forms of tamas and have the nature of veiling. \[It is known through the
-process of agreement and difference that false perception etc. arise
-from some defects,and they are not the alities of the Self.\] Objection:
-Here it is asserted that if this be the case, then ignorance is a ality
-of the knower; Reply: No, for the defects such as blindness are seen to
-belong to the eye which is an organ. As for your notion that 'ignorance
-is a ality of the experiencer, and the very fact of being possessed of
-the ality of ignorance is what constitutes the mundane state of the
-Knower of the field; the assertion which was made (by the Vedantin) in
-that connection, "that the Knower of th field is God Himself and not a
-mundane being, " is improper,'-this is not so. As for example: Since
-such defects as false perception etc. are seen to belong to the organ
-eye, therefore false perception etc. or their causes, viz defects like
-blindness etc., do not belong to the perceiver. Just as blindness of the
-eyes does not pertain to the perceiver since on being curved through
-treatment it is not seen in the perceiver, similarly notions like
-non-perception, false perception, doubt, and their causes should, in all
-cases, pertain to some organ; not to the perceiver, the Knower of the
-field. And since they are objects of perception, they are not alities of
-the Knower in the same way that light is of a lamp. Just because they
-are objects of perception, they are cognized as different from one's own
-Self. Besides, it is denied by all schools of thought that in
-Liberation, when all the organs depart, there is any association with
-such defects as ignorance etc. If they (the defects) be the alities of
-the Self Itself, the Knower of the field, as heat is of fire, then there
-can never be a dissociation from them. Again, since there can be no
-association with or dissociation from anything for the immutable,
-formless Self which is all-pervading like space, therefore it is
-established that the Knower of the field is ever identical with God.
-This follows alos from the utternance of the Lord, 'Being without
-beginning and without alities' (31), etc. Objection: Well, if this be
-so, then, owing to the nonexistence of the world and the mundane
-creatures, there will arise the defect of the uselessness of the
-scriptures, etc. Reply: No, since this (defect) is admitted by all. A
-defect that is admitted by all who believe in the Self is not to be
-explained by one alone! Objection: How has this been admitted by all;
-Reply: People of all schools of thought who believe in the Self admit
-that there is no worldly behaviour or the behaviour of a worldling in
-the liberated ones. Yet, in their case (i.e. in those various schools),
-it is not admitted that there is any possibility of such a defect as the
-scriptures becoming useless, etc. Similarly, in our case let the
-scriptures be useless when the knowers of the field become identified
-with God; and purposeful within the sphere of ignorance. This is just as
-in the case of all the dualists, where it is admitted that the
-scriptures etc. become useful in the state of bondage, not in the state
-of Liberation. Objection: Well, for us all dualists, bondage and
-Liberation of the Self are real in the truest sense. So, when things to
-be renounced or accepted as also the means thereto are real, the
-scriptures etc. become meaningful. On the other hand, may it not be that
-for the non-dualists, since duality deos not exist in truest sense, it
-being the creation of ignorance, therefore the state of bondage of the
-Self is not ultimately real, and hence the scriptures etc. become
-purposeless as they remain shorn of a subject-matter; Reply: No, since
-it is not logical that the Self should have different states. If this
-were possible at all, then the states of bondage and freedom of the Self
-should be simultaneous, or successive. As to that, they cannot occur
-simultaneously, since they are contradictory-like rest and motion in the
-same object. Should they occur successively and without being caused,
-then there will arise the contingency of there being no Liberation; if
-they occur through some cause, then, since they do not exist inherently,
-there arises the contingency of their being ultimately unreal. In this
-case also the assumption becomes falsified. Moreover, when ascertaining
-the precedence and succession of the states of bondage and Liberation,
-the state of bondage will have to be considered as being the earlier and
-having no beginning, but an end. And that is contrary to valid means of
-knowledge. Similarly it will have to be admitted that the state of
-Liberation has a beginning, but no end- which is certainly opposed to
-valid means of knowledge. And it is not possible to established
-eternality for something that has states nd undergoes a change from one
-state to another. On the other hand, if for avoiding the defect of
-non-eternality the different states of bondage and Liberation be not
-assumed, then, even for the dualists such defects as the purposelessness
-of the scriptures become certainly unavoidable. Thus, the situation
-being similar (for both), it is not for the Advaitin (alone) to refute
-the objection. Nor do the scriptures become purposeless, because the
-scriptures are applicable to the commonly known unenlightened person. It
-is indeed in the case of the ignorant person-not in the case of the
-enlightened one-that there occurs the perception of identity of the Self
-with the effect (i.e. enjoyership) and the cause (i.e. agentship) which
-are not-Self. For, in the case of the enlightened persons, it is
-impossible that, after the dawn of the realization of non-identity of
-the Self with effect and cause, they can have Self identification with
-these as 'I'. Surely, not even a downright fool, or a lunatic and such
-others, see water and fire or shade and light as identical; what to
-speak of a discriminating person! Therefore, such being the case, the
-scriptures dealing with injunction and prohibition do not concern a
-person who sees the distinction of the Self from effect and cause. For,
-when Devadatta is ordered to do som work with the words, 'You do this,'
-Visnumitra who happens to be there does not, even on hearing the ;nd,
-conclude, 'I have been ordered.' But this conclusion is reasonable when
-the person for whom the order is meant is not understood. So also with
-regard to cause and effect. Objection: Can it not be that, even after
-having realized the Self as different from effect and cuase, it is ite
-reasonable from the standpoint of natural relationship, \[Natural
-relationship-Self-identification with the body through ignorance.\] that
-with regard to the scriptures one should have the understanding, 'I am
-enjoined to adotp the means that yields a desired result, and am
-porhibited from adopting the means that leads to an undesirable result';
-As for instance, in the case of a father and son, or between others,
-even though there exists the awareness of the distinction between each
-other, still there is the comprehension of the implication of the
-injunctions and prohibitions meant for one as being also meant for the
-other. \[In the (Br. (1.5.17) we read, 'Now therefore the entrusting:
-When a man thinks he will die, he says to his son, "You are Brahman, you
-are the sacrifice, and you are the world,"' etc. It has been enjoined
-here in this manner that the son should accept as his own all the duties
-thus entrusted to him by the father. Similarly, it is understood that
-when a son in unable to perform his own duties, the father has to accept
-them. So also in the case of brothers and others. Thus, in the case of
-the enlightened person also, though there is a comprehension of his own
-distinction from effect and cause, still, owing to his earlier
-relationship with ignorance, body, etc., there is no contradiction in
-his understanding that the injunctions and prohibitions are meant for
-him.\] Reply: No, since identification of the Self with effect and cause
-is possible only before attaining the knowledge of the Self as distinct
-(from them). It is only after one has followed (or eschewed) what is
-enjoined or prohibited by the scriptures that he comprehends his own
-distinction from the effect and cause; not before. \[In B.S. (3.4.26-7)
-it is said that the merit earned by the performance of scriptural duties
-helps to generate knowledge of Brahman. Therefore these duties are not
-meant for the enlightened. (By following what is enjoined, and avoiding
-what is prohibited, one's mind becomes purified, and then only one
-understands he is different from cause and effect-agentship and
-enjoyership.-Tr.)\] Therefore it is established that the scriptures
-dealing with injunctions and prohibitions are meant for the ignorant.
-Objection: Well, if (injunctions and prohibitions) such as, 'One who
-desires heaven shall perform sacrifices', 'One should not eat poisoned
-meat,' etc. be not observed by those who have realized the Self as
-distinct and by those who view only the body as the Self, then, from the
-absence of any observer of those (injunctions etc.) there would follow
-the uselessness of the scriptures. Reply: No, because engagement in or
-abstention from actions follows from what is ordained by the scriptures.
-As for one who has realized the identity of the Lord and the knower of
-the field, one who has realized Brahman-he does not engage in action.
-Similarly, even the person who does not believe in the Self does not
-engage in action, under the idea that the other world does not exist.
-However, one who has inferred the existence of the Self on the ground of
-the wellknown fact that study of the scriptures dealing with injunctions
-and prohibitions becomes otherwise purposeless, who has no knowledge of
-the essential nature of the Self, and in whom has arisen hankering for
-the results of actions-he faithfully engages in action. This is a matter
-of direct perception to all to us. Hence, the scriptures are not
-purposeless. Objection: May it not be that the scriptures will become
-meaningless when, by noticing abstention from action in the case of men
-with discrimination, their followers too will abstain; Reply: No,
-because discrimination arises in some rare person only. For, as at
-present, some rare one among many people comes to possess
-discrimination. Besides, fools do not follow one who has discrimination,
-because (their) engagement in action is impelled by defects such as
-attachment etc. And they are seen to get engaged in such acts as black
-magic. Moreover, engagement in action is natural. Verily has it been
-said (by the Lord), 'But it is Nature that acts' (5.14). Therefore, the
-mundane state consists of nothing but ignorance, and is an object of
-perception (to the ignorant man who sees it) just as it appears to him.
-Ignorance and its effects do not belong to the Knower of the feild, the
-Absolute. Moreover, false knowledge cannot taint the supreme Reality.
-For, water in a mirage cannot taint the supreme Reality. For, water in a
-mirage cannot make a desert muddy with its moisture. Similarly,
-ignorance cannot act in any way on the Knower of the field. Hence has
-this been said, 'And understand Me to be knower of the field,' as also,
-'Knowledge remains covered by ignorance' (5.15). Objection: Then, what
-is this that even the learned say like the worldly people, 'Thus
-\[Possessed of aristorcracy etc.\] am I,' 'This \[Body, wife, etc.\]
-verily belongs to Me'; Reply: Listen. This is that learnedness which
-consists in seeing the field as the Self! On the contrary, should they
-realize the unchanging Knower of the field, then they will not crave for
-enjoyment or action with the idea, 'May this be mine.' Enjoyment and
-action are mere perversions. This being so, the ignorant man engages in
-action owing to his desire for results. On the other hand, in the case
-of an enlightened person who has realized the changeless Self,
-engagement in aciton in impossible because of the absence of desire for
-results. Hence, when the activities of the aggregate of body and organs
-cease, his withdrawal from action is spoken of in a figurative sense.
+  
+That Self-immolator, being devoid of any link with the traditional interpreters of the purport of the scriptures, misinterprets what is enjoined in the scriptures and imagines what is not spoken there,  
+and therby himself becoming deluded, befools others too.
 
-Some may have this other kind of learnedness: 
-
-> 'The Knower of the field is God Himself; and the field is something different and an object of knowledge to the Knower of the field. But I am a mundane being, happy and sorrowful. And it is my duty to bring about the cessation of worldly existence through the knowledge of the field and the Knower of the field, and by continuing to dwell in His true nature after directly perceiving through meditation God, the Knower of the field,' 
-
-and he who, understands thus, and he who teaches that 
-
-> 'he (the taught) is not the Knower of the field,'  
-
-and he who, being under such an idea, thinks, 'I shall render meaningful the scriptures dealing with the worldly state and Liberation'-is the meanest among the learned.  
-That Self-immolator,
-being devoid of any link with the traditional interpreters of the purport of the scriptures, misinterprets what is enjoined in the scriptures and imagines what is not spoken there,  
-and therby himself becoming deluded, befools others too.  
-Hence, one who is not a knower of the traditional interpretation is to be ignored like a fool, though he may be versed in all the scriptures.  
-
-As for the objection that, if God
-be one with the knower of the field, He will then become a mundane
-being, and that, if the knowers of the fields are one with God, then
-from the nonexistence of mundane beings will follow the absence of the
-mundane state, -these two objections have been refuted by admitting
-Knowledge and ignorance as having different characteristics. Objection:
-How; Reply: By saying that any defect imagined through ignorance does
-not affect the supreme Reality which is the substratum of that
-(imagination). In accordance with this an illustration was cited that a
-desert is not made muddy by water in a mirage. Even the defect of the
-possibility of nonexistence of the mundange state, conseent on the
-nonexistence of individual souls, stands refuted by the explanation that
-the mundane state and the individual souls are imagined through
-ignorance. Objection: The defect of mundane existence in the knower of
-the field consists in his being possessed of ignorance. And
-sorrowfulness etc. which are its products are matters of direct
-experience. Reply: No, since whatever is known is an attribute of the
-field, therefore the knower-the knower of the field-cannot reasonably be
-tainted by the defects arising from it. Whatsoever blemish-not existing
-in the knower of the field-you attribute to It is logically an object of
-experience, and hence it is verily a ality of the field; not the ality
-of the knower of the field. Nor does the knower of the field become
-tainted thery, because of knower cannot possibly have any conjunction
-with an object of knowledge. Should there be a conjunction, then there
-will be no possibility at all of its (the latter's) becoming a knowable.
-Oh! Sir, if being ignorant, sorrowful, etc. be alities of the Self, how
-is it that they are directly perceived; Or how can they be alities of
-the Knower of the field; If the conclusion be that all that is known
-consititutes the field, and that the one who knows is verily the knower
-of the field, then, to say that being ignorant, sorrowful, etc.are the
-alities of the knower of the field and that they are directly perceived
-is a contradictory statement having only ignorance as its basis. Here,
-(the opponent) asks: To whom does ignorance belong; (The answer is that)
-it belongs verily to him by whom it is experienced! Objection: In whom
-is it perceived; Reply: Here the answer is: It is pointless to ask, 'In
-whom is ignorance experienced;' Objection: How; Reply: If ignorance be
-perceived (by you), then you perceive its possessor as well. Moreover,
-when that possessor of ignorance is perceived it is not reasonable to
-ask, 'In whom is it perceived;' For, when an owner of cattle is seen,
-the estion, 'To whom do the cattle belong', does not become meaningful.
-Objection: Well, is not the illustration dissimilar; Since, the cattle
-and their owner are directly perceived, their relation also is directly
-perceived. Hence the estion is meaningless. Ignorance and its possessor
-are not directly perceived in that manner, in which case the estion
-would have been meaningless. Reply: What will it matter to you if you
-know the relation of ignorance with a person who is not directly
-perceived as possessed of ignorance; Opponent: Since ignorance is a
-source of evil, therefore it should be got rid of. Reply: He to whom
-ignorance belongs will get rid of it! Opponent: Indeed, ignorance
-belongs to myself. Reply: In that case, you know ignorance as also
-yourself who possess it; Opponent: I know, but not through direct
-perception. Reply: If you know through inference, then how is the
-connection (between yourself and ignorance) known; Surely it is not
-possible for you the knower to have at that time \['When you are knowing
-your own ignorance.'\] the knowledge of the relation (of the Self) with
-ignorance which is an object of knowledge; \['After having perceived
-ignorance as an object of your knowledge, how can you who continue to be
-the knower cognize yourself as the knower of that ignorance; For this
-would lead to the contradiction of the same person becoming the subject
-and the object of cognition.'\] because the cognizer is then engaged in
-cognizing ignorance as an object. Besides, there cannot be someone who
-is a (separate) cognizer of the relation between the knower and
-ignorance, and a separate cognition of that (relation), for this would
-lead to infinite regress. If the knower and the relation between the
-knower and the thing known be cognizable, then a separate cognizer has
-to be imagined. Of him, again, another knower has to be imagined; of him
-again a separate cognizer would have to be imagined! Thus, an infinite
-regress be comes unavoidable. Again, whether the knowable be ignorance
-or anything else, a knowable is verily a knowable; similarly, even a
-knower is surely a knower; he does not become a knowable. And when this
-is so, \[Since the knower cannot be known, therefore his relation with
-ignorance also cannot be known by himself or by anybody else\] nothing
-of the cognizer-the knower of the field-is tainted by such defects as
-ignorance, sorrowfulness, etc. Objection: May it not be said that the
-(Self's) defect is surely this, that the field, which is full of
-defects, is cognized (by It); Reply: No, because it is the Immutable,
-which is consciousness, by nature, that is figuratively spoken of as the
-cognizer. It is just like figuratively attributing the act of heating to
-fire merely because of its (natural) heat. Just as it has been shown
-here by the Lord Himself that identification with action, cause and
-effect are absent in the Self, and that action, cause, etc. are
-figuratively attributed to the Self owing to their having been
-superimposed (on It) through ignorance, so has it been shown by Him in
-various places: 'He who thinks of this One as the killer৷৷.' (2.19),
-'While actions are being done in ever way by the gunas of Nature'
-(3.27), 'The Omnipresent neither accepts anybody's sin৷৷.' (5.15), etc.
-It has been explained by us, too, in that very way, and in the following
-contexts also we shall explain accordingly. Objection: Well, in that
-case, if identification with action, cause and effect be naturally
-absent in the Self, and it they be superimpositions through ignorance,
-then it amounts to this that actions are meant for being undertaken only
-by the ignorant, not by the enlightened. Reply: It is true that is comes
-to this. This very fact we shall explain under the verse, 'Since it is
-not possible for one who holds on to a body৷৷.' (18.11). And, in the
-context dealing with the conclusion of the purport of the whole
-Scripture, we shall explain this elaborately under the verse, '৷৷.in
-brief indeed, O son of Kunti,৷৷.which is the supreme consummation of
-Knowledge' (ibid. 50) It is needless here to expatiate further, Hence we
-conclude. The next verse, '(Hear about)৷৷.what that field is,' etc.,
-summarizing the purport of the chapter dealing with the 'field' taught
-in the verses begining from 'This body৷৷.'etc., is being presented. For
-it is proper to introduce briefly the subject-matter that is sought to
-be explained.
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.3॥ इस प्रकार कहे हुए क्षेत्र और क्षेत्रज्ञ क्या इतने ज्ञानसे ही
-जाने जा सकते हैं इसपर कहते हैं कि नहीं --, तू समस्त क्षेत्रोंमें
-उपर्युक्त लक्षणोंसे युक्त क्षेत्रज्ञ भी मुझ असंसारी परमेश्वरको ही जान।
-अर्थात् समस्त शरीरोंमें जो ब्रह्मासे लेकर स्तम्बपर्यन्त अनेक शरीररूप
-उपाधियोंसे विभक्त हुआ क्षेत्रज्ञ है; उसको समस्त उपाधिभेदसे रहित एवं सत्
-और असत् आदि शब्दप्रतीतिसे जाननेमें न आनेवाला ही समझ। हे भारत जब कि
-क्षेत्र; क्षेत्रज्ञ और ईश्वरइनके यथार्थ स्वरूपसे अतिरिक्त अन्य कोई
-ज्ञानका विषय शेष नहीं रहता; इसलिये ज्ञेयस्वरूप क्षेत्र और क्षेत्रज्ञका
-जो ज्ञान है -- जिस ज्ञानसे क्षेत्र और क्षेत्रज्ञ प्रत्यक्ष किये,जाते
-हैं; वही ज्ञान यथार्थ ज्ञान है। मुझ ईश्वर -- विष्णुका यही मत -- अभिप्राय
-है। पू₀ -- यदि समस्त शरीरोंमें एक ही ईश्वर है; उससे अतिरिक्त अन्य कोई
-भोक्ता नहीं है; ऐसा मानें; तो ईश्वरको संसारी मानना हुआ नहीं तो ईश्वरसे
-अतिरिक्त अन्य संसारीका अभाव होनेसे संसारके अभावका प्रसङ्ग आ जाता है। यह
-दोनों ही अनिष्ट हैं क्योंकि ऐसा मान लेनेपर बन्ध; मोक्ष और उनके कारणका
-प्रतिपादन करनेवाले शास्त्र व्यर्थ हो जाते हैं और प्रत्यक्षादि प्रमाणोंसे
-भी इस मान्यताका विरोध है। प्रत्यक्ष प्रमाणसे तो सुखदुःख और उनका कारणरूप
-यह संसार दीख ही रहा है। इसके सिवा जगत्की विचित्रताको देखकर पुण्यपापहेतुक
-संसारका होना अनुमानसे भी सिद्ध होता है; परंतु आत्मा और ईश्वरकी एकता मान
-लेनेपर ये सबकेसब अयुक्त ठहरते हैं। उ₀ -- यह कहना ठीक नहीं क्योंकि ज्ञान
-और अज्ञानका भेद होनेसे यह सब सम्भव है। ( श्रुतिमें भी कहा है कि )
-प्रसिद्ध जो अविद्या और विद्या हैं वे अत्यन्त विपरीत और भिन्न समझी गयी
-हैं तथा ( उसी जगह ) उन विद्या और अविद्याका फल भी श्रेय और प्रेय इस
-प्रकार परस्परविरुद्ध दिखलाया गया है; इनमें विद्याका फल श्रेय ( मोक्ष )
-और अविद्याका प्रेय ( इष्ट भोगोंकी प्राप्ति ) है। वैसे ही श्रीव्यासजीने
-भी कहा है कि यह दोनों ही मार्ग है इत्यादि तथा यह दो ही मार्ग हैं इत्यादि
-और यहाँ गीताशास्त्रमें भी दो निष्ठाएँ बतलायी गयी हैं। इसके सिवा श्रुति;
-स्मृति और न्यायसे भी यही सिद्ध होता है कि विद्याके द्वारा कार्यसहित
-अविद्याका नाश करना चाहिये। इस विषयमें ये श्रुतियाँ यहाँ यदि जान लिया तो
-बहुत ठीक है और यदि यहाँ नहीं जाना तो बड़ी भारी हानि है उसको इस प्रकार
-जाननेवाला यहाँ अमृत हो जाता है परमपदकी प्राप्तिके लिये ( विद्याके सिवा )
-अन्य मार्ग नहीं है विद्वान् किसीसे भी भयभीत नहीं होता। किन्तु अज्ञानीके
-विषयमें ( कहा है कि ) उसको भय होता है जो कि अविद्याके बीचमें ही प़ड़े
-हुए हैं जो ब्रह्मको जानता है वह ब्रह्म ही हो जाता है यह देव अन्य है और
-मैं अन्य हूँ इस प्रकार जो समझता है वह आत्मतत्त्वको नहीं जानता जैसे (
-मनुष्योंका पशु होता है वैसे ही वह देवताओंका पशु है किन्तु जो आत्मज्ञानी
-है ( उसविषयमें ) वह यह सब कुछ हो जाता है यदि आकाशको चमक समान लपेटा जा
-सके इत्यादि सहस्रों श्रुतियाँ हैं। तथा ये स्मृतियाँ भी हैं -- ज्ञान
-अज्ञानसे ढका हुआ है; इसलिये जीव मोहित हो रहे हैं जिनका चित्त समतामें
-स्थित है उन्होंने यहीं संसारको जीत लिया है सर्वत्र समानभावसे देखता हुआ
-इत्यादि। युक्तिसे भी यह बात सिद्ध है। जैसे कहा है कि सर्प; कुशकंण्टक और
-तालाबको जान लेनेपर मनुष्य उनसे बच जाते हैं; किन्तु बिना जाने कई एक उनमें
-गिर जाते हैं; इस न्यायसे ज्ञानका जो विशेष फल है उसको समझ। इस प्रकार
-उपर्युक्त प्रमाणोंसे यह ज्ञान होता है कि देहादिमें आत्मबुद्धि करनेवाला
-अज्ञानी रागद्वेषादि दोषोंसे प्रेरित होकर धर्मअधर्मरूप कर्मोंका अनुष्ठान
-करता हुआ जन्मता और मरता रहता है; किंतु देहादिसे अतिरिक्त आत्माका
-साक्षात् करनेवाले पुरुषोंके रागद्वेषादि दोष निवृत्त हो जाते हैं; इससे
-उनकी धर्माधर्मविषयक प्रवृत्ति शान्त हो जानेसे वे मुक्त हो जाते हैं। इस
-बातका कोई भी न्यायानुसार विरोध नहीं कर सकता। अतः यह सिद्ध हुआ कि जो
-वास्तवमें ईश्वर ही है उस क्षेत्रज्ञको अविद्याद्वारा आरोपित उपाधिके भेदसे
-संसारित्व प्राप्तसा हो जाता है; जैसे कि जीवको देहादिमें आत्मबुद्धि हो
-जाती है क्योंकि समस्त जीवोंका जो देहादि अनात्मपदार्थोंमें आत्मभाव
-प्रसिद्ध है; वह निःसंदेह अविद्याकृत ही है। जैसे स्तम्भमें मनुष्यबुद्धि
-हो जाती है; परंतु इतनेहीसे मनुष्यके धर्म स्तम्भमें और स्तम्भके धर्म
-मनुष्यमें नहीं आ जाते; वैसे ही चेतनके धर्म देहमें और देहके धर्म चेतनमें
-नहीं आ सकते। जरा और मृत्युके समान ही अविद्याके कार्य होनेसे सुखदुःख और
-अज्ञान आदि भी उन्हींकी भाँति आत्माके धर्म नहीं हो सकते। पू₀ -- यदि ऐसा
-मानें कि विषम होनेके कारण यह दृष्टान्त ठीक नहीं है अर्थात् स्तम्भ और
-पुरुष दोनों ज्ञेय वस्तु हैं; उनमें अविद्यावश ज्ञाताद्वारा एकमें एकका
-अध्यास किया गया है परंतु देह और आत्मामें तो ज्ञेय और ज्ञाताका ही एक
-दूसरेमें अध्यास होता है; इसलिये यह दृष्टान्त सम नहीं है; अतः यह सिद्ध
-होता है कि देहका ज्ञेयरूप ( सुखदुःखादि ) धर्म भी ज्ञाता -- आत्मामें होता
-है। उ₀ -- इसमें आत्माको जड़ मानने आदिका प्रसङ्ग आ जाता है; इसलिये ऐसा
-मानना ठीक नहीं है क्योंकि यदि ज्ञेयरूप शरीरादि -- क्षेत्रक सुख; दुःख;
-मोह और इच्छादि धर्म ज्ञाता ( आत्मा ) के भी होते हैं; तो यह बतलाना चाहिये
-कि ज्ञेयरूप क्षेत्रके अविद्याद्वारा आरोपित कुछ धर्म तो आत्मामें होते हैं
-और कुछ -- जरामरणादि नहीं होते; इस विशेषताका कारण क्या है बल्कि; ऐसा
-अनुमान तो किया जा सकता है कि जरा आदिके समान अविद्याद्वारा आरोपित और
-त्याज्य तथा ग्राह्य होनेके कारण ये सुखदुःखादि ( आत्माके धर्म ) नहीं हैं।
-ऐसा होनेसे यह सिद्ध हुआ कि कर्तृत्वभोक्तृत्वरूप यह संसार ज्ञेय वस्तुमें
-स्थित हुआ ही अविद्याद्वारा ज्ञातामें अध्यारोपित है; अतः उससे ज्ञाताका
-कुछ भी नहीं बिगड़ता; जैसे कि मूर्खोंद्वारा अध्यारोपित तलमलिनतादिसे
-आकाशका ( कुछ भी नहीं बिगड़ता )। अतः सब शरीरोंमें रहते हुए भी
-भगवान्क्षेत्रज्ञ ईश्वरमें संसारीपनके गन्धमात्रकी भी शङ्का नहीं करनी
-चाहिये क्योंकि संसारमें कहीं भी अविद्याद्वारा आरोपित धर्मसे किसीका भी
-उपकार या अपकार होता नहीं देखा जाता। तुमने जो यह कहा था कि ( स्तम्भमें
-मनुष्यके भ्रमका ) दृष्टान्त सम नहीं है सो ( यह कहना ) भूल है। पू₀ --
-कैसे उ₀अविद्याजन्य अध्यासमात्रमें ही दृष्टान्त और दार्ष्टान्तकी समानता
-विवक्षित है। उसमें कोई दोष नहीं आता। परंतु तुम जो यह मानते हो कि
-ज्ञातामें दृष्टान्त और दार्ष्टान्तकी विषमताका दोष आता है; तो उसका भी
-अपवाद; जरामृत्यु आदिके दृष्टान्तसे दिखला दिया गया है। पू₀ -- यदि ऐसा
-कहें कि अविद्यायुक्त होनेसे क्षेत्रज्ञको ही संसारित्व प्राप्त हुआ; तो उ₀
--- यह कहना ठीक नहीं क्योंकि अविद्या; तामस प्रत्यय है। तामस प्रत्यय; चाहे
-विपरीत ग्रहण करनेवाला,( विपर्यय ) हो; चाहे संशय उत्पन्न करनेवाला ( संशय
-) हो और चाहे कुछ भी ग्रहण न करनेवाला हो; आवरणरूप होनेके कारण वह अविद्या
-ही है; क्योंकि विवेकरूप प्रकाशके होनेपर वह दूर हो जाता है तथा आवरणरूप
-तमोमय तिमिरादि दोषोंके रहते हुए ही अग्रहण आदिरूप तीन प्रकारकी अविद्याका
-अस्तित्व उपलब्ध होता है। पू₀ -- यदि यह बात है तब तो अविद्या ज्ञाताका
-धर्म हुआ उ₀ -- यह कहना ठीक नहीं क्योंकि तिमिररोगादिजन्य दोष चक्षु आदि
-करणोंमें ही देखे जाते हैं ( ज्ञाता आत्मामें नहीं )। जो तुम ऐसा मानते हो
-कि अविद्या ज्ञाताका धर्म है और अविद्यारूप धर्मसे युक्त होना ही उसका
-संसारित्व है; इसलिये यह कहना ठीक नहीं है कि ईश्वर ही क्षेत्रज्ञ है और वह
-संसारी नहीं है सो तुम्हारा ऐसा मानना युक्तियुक्त नहीं है क्योंकि
-नेत्ररूप करणमें विपरीत ग्राहकता आदि दोष देखे जाते हैं तो भी वे विपरीतादि
-ग्रहण या उनके कारणरूप तिमिरादि दोष ज्ञाताके नहीं हो जाते ( उसी प्रकार
-देहके धर्म भी आत्माके नहीं हो सकते )। तथा जैसे आँखका संस्कार करके
-तिमिरादि प्रतिबन्धको हटा देनेपर ग्रहीता पुरुषमें वे दोष नहीं देखे जाते;
-इसलिये वे ग्रहीता पुरुषके धर्म नहीं हैं; वैसे ही अग्रहण; विपरीतग्रहण और
-संशय आदि प्रत्यय तथा उनके कारणरूप तिमिरादि दोष भी सर्वत्र किसीनकिसी
-करणके ही हो सकते हैं -- ज्ञाता पुरुषके अर्थात् क्षेत्रज्ञके नहीं। इसके
-सिवा वे जाननेमें आनेवाले ( ज्ञानके विषय ) होनेसे भी दीपकके प्रकाशकी
-भाँति ज्ञाताके धर्म नहीं हो सकते क्योंकि वे ज्ञेय हैं; इसलिये अपनेसे
-अतिरिक्त किसी अन्यद्वारा जाननेमें आनेवाले हैं। सभी आत्मवादी समस्त
-करणोंसे आत्माका वियोग होनेके उपरान्त कैवल्य अवस्थामें आत्माको अविद्यादि
-दोषोंसे रहित मानते हैं; इससे भी ( उपर्युक्त सिद्धान्त ही सिद्ध होता है )
-क्योंकि यदि अग्निकी उष्णताके समान ये ( सुखदुःखादि दोष ) क्षेत्रज्ञ
-आत्माके अपने धर्म हों तो उनसे उसका कभी वियोग नहीं हो सकेगा। इसके सिवा
-आकाशकी भाँति सर्वव्यापक; मूर्तिरहित; निर्विकार आत्माका किसीके साथ
-संयोगवियोग होना सम्भव नहीं है; इससे भी क्षेत्रज्ञकी नित्य ईश्वरता ही
-सिद्ध होती है। तथा अनादित्वान्निर्गुणत्वात् इत्यादि भगवान्के वचनोंसे भी
-क्षेत्रज्ञका नित्य ईश्वरत्व हि सिद्ध होता है। 
+मोक्ष और शास्त्रकी सार्थकता सिद्ध करूँगा; वह पण्डितोंमें अधम है। तथा वह आत्महत्यारा; शास्त्रके अर्थकी सम्प्रदायपरम्परासे रहित होनेके कारण; श्रुतिविहित अर्थका त्याग और वेदविरुद्ध अर्थकी कल्पना करके स्वयं मोहित हो रहा है और दूसरोंको भी मोहित करता है।
 
-पू₀ -- ऐसा मान लेनेपर तो
-संसार और संसारित्वका अभाव हो जानेके कारण शास्त्रकी व्यर्थता आदि दोष उपस्थित होंगे  
-
-उ₀ -- नहीं क्योंकि यह दोष तो सभीने स्वीकार किया है।  
-
-सभी आत्म-वादियों द्वारा स्वीकार किये हुए दोषका किसी एकके लिये ही परिहार करना
-आवश्यक नहीं है।  
-  
-पू₀ -- इसे सबने कैसे स्वीकार किया है 
-
-उ₀ -- सभी आत्मवादियोंने मुक्त
-आत्मामें संसार और संसारीपनके व्यवहारका अभाव माना है;  
-
-परंतु ( इससे ) उनके
-मतमें शास्त्रकी अनर्थकता आदि दोषोंकी प्राप्ति नहीं मानी गयी।  
-जैसे समस्त द्वैतवादियोंके मतसे बन्धावस्थामें ही शास्त्र आदिकी सार्थकता है  
-मुक्तअवस्थामें नहीं;  
-वैसे ही हमारे मतमें भी  
-जीवोंकी ईश्वरके साथ एकता हो जानेपर  
-यदि शास्त्रकी व्यर्थता होती हो तो हो; अविद्यावस्थामें तो उसकी सार्थकता है ही। 
-
-पू₀ -- हम सब द्वैतवादियोंके सिद्धान्तसे तो आत्माकी
-बन्धावस्था और मुक्तावस्था वास्तवमें ही सच्ची है।  
-अतः वे हेय; उपादेय हैं
-और उनके सब साधन भी सत्य हैं।  
-इस कारण शास्त्रकी सार्थकता हो सकती है।
-परंतु अद्वैतवादियोंके सिद्धान्तसे तो द्वैतभाव अविद्याजन्य और मिथ्या है;
-अतः आत्मामें बन्धावस्था भी वास्तवमें नहीं है; इसलिये शास्त्रका कोई विषय
-न रहनेके कारण शास्त्र आदिकी व्यर्थताका दोष आता है। 
-
-उ₀ -- यह कहना ठीक
-नहीं क्योंकि आत्माके अवस्थाभेद सिद्ध नहीं हो सकते;  
-यदि ( आत्मामें इनका होना ) मान भी लें  
-तो आत्माकी ये बन्ध और मुक्त दोनों अवस्थाएँ एक साथ होनी
-चाहिये या क्रमसे। 
-
-स्थिति और गतिकी भाँति परस्परविरोध होनेके कारण दोनों
-अवस्थाएँ एक साथ तो एकमें हो नहीं सकतीं। 
-
-यदि क्रमसे होना मानें  
-तो बिना निमित्तके बन्धावस्थाका होना माननेसे  
-तो उससे कभी छुटकारा न होनेका प्रसङ्ग आ जायगा  
-
-और किसी निमित्तसे उसका होना मानें तो  
-स्वतः न होनेके कारण वह मिथ्या ठहरती है।  
-
-ऐसा होनेपर स्वीकार किया हुआ सिद्धान्त कट जाता है।  
-
-इसके सिवा बन्धावस्था और मुक्तावस्थाका आगापीछा?? निरूपण किया जानेपर  
-पहले बन्धावस्थाका होना माना जायगा  
-तथा उसे आदिरहित और अन्तयुक्त मानना पड़ेगा  
-सो यह प्रमाणविरुद्ध है; 
-
-ऐसे ही मुक्तावस्थाको भी आदियुक्त और अन्तरहित
-प्रमाणविरुद्ध ही मानना पड़ेगा। 
-
-तथा आत्माकी अवस्थावाला और एक अवस्थासे
-दूसरी अवस्थामें जानेवाला मानकर उसका नित्यत्व सिद्ध करना भी सम्भव नहीं
-है।  
-
-जब कि आत्मामें अनित्यत्वके दोषका परिहार करनेके लिये बन्धावस्था और
-मुक्तावस्थाके भेदकी कल्पना नहीं की जा सकती। 
-
-इसलिये द्वैतवादियोंके मतसे
-भी शास्त्रकी व्यर्थता आदि दोष अबाध्य ही हैं। 
-
-इस प्रकार दोनोंके लिये समान
-होनेके कारण इस दोषका परिहार केवल अद्वैतवादियोंद्वारा ही किया जाना आवश्यक
-नहीं है। 
-
-( हमारे मतानुसार तो वास्तवमें ) शास्त्रकी व्यर्थता है भी नहीं  
-क्योंकि शास्त्र लोकप्रसिद्ध अज्ञानीका ही विषय है।  
-
-अज्ञानियोंका ही फल और हेतुरूप अनात्मवस्तुओंमें आत्मभाव होता है;  
-विद्वानोंका नहीं।  
-क्योंकि विद्वान्की बुद्धिमें फल और हेतुसे  
-आत्माका पृथक्त्व प्रत्यक्ष है;  
-इसलिये उसका उन (अनात्मपदार्थों ) में यह मैं हूँ ऐसा आत्मभाव नहीं हो सकता।
-
-अत्यन्त मूढ़ और उन्मत्त आदि भी जल और अग्निकी;  
-या छाया और प्रकाशकी एकता
-नहीं मानते;  
-फिर विवेकीकी तो बात ही क्या है सुतरां फल और हेतुसे आत्माको
-भिन्न समझ लेनेवाले ज्ञानीके लिये विधिनिषेधविषयक शास्त्र नहीं है। 
-
-जैसे हे
-देवदत्त तू अमुक कार्य कर इस प्रकार किसी कर्ममें ( देवदत्तके ) नियुक्त
-किये जानेपर वहीं खड़ा हुआ विष्णुमित्र उस नियुक्तिको सुनकर भी; यह नहीं
-समझता कि मैं नियुक्त किया गया हूँ। 
-
-हाँ; नियुक्तिविषयक विवेकका स्पष्ट
-ग्रहण न होनेसे तो ऐसा समझना ठीक हो सकता है; इसी प्रकार फल और,हेतुमें भी
-( अज्ञानियोंकी आत्मबुद्धि हो सकती है )। 
-
-पू₀ -- फल और हेतुसे आत्माके पृथक्त्वका ज्ञान हो जानेपर भी;  
-स्वाभाविक सम्बन्धकी अपेक्षासे  
-शास्त्रविषयक इतना बोध होना तो युक्तियुक्त ही है कि  
-मैं शास्त्रद्वारा अनुकूल फल  
-और उसके हेतुमें तो प्रवृत्त किया गया हूँ  
-और प्रतिकूल फल और उसके हेतुसे निवृत्त किया गया हूँ;  
-जैसे कि पितापुत्र आदिका आपसमें एक
-दूसरेको भिन्न समझते हुए भी  
-एक दूसरेके लिये किये हुए नियोग और प्रतिषेधको  
-अपने लिये समझना देखा जाता है। 
-
-उ₀ -- यह कहना ठीक नहीं क्योंकि आत्माके
-पृथक्त्वका ज्ञान होनेसे पहलेपहले ही  
-फल और हेतुमें आत्माभिमान होना सिद्ध है। नियोग और प्रतिषेधके अभिप्रायको भली प्रकार जानकर ही मनुष्य फल और
-हेतुसे आत्माके पृथक्त्वको जान सकता है; उससे पहले नहीं। इससे सिद्ध हुआ कि
-विधिनिषेधरूप शास्त्रकेवल अज्ञानीके लिये ही है। पू₀ -- (इस सिद्धान्तके
-अनुसार ) स्वर्गकी कामनावाला यज्ञ करे मांस भक्षण न करे इत्यादि
-विधिनिषेधबोधक शास्त्रवचनोंमें आत्माका पृथक्तव जाननेवालोंकी और केवल
-देहात्मवादियोंकी भी प्रवृत्ति न होनेसे कर्ताका अभाव हो जानेके कारण
-शास्त्रके व्यर्थ होनेका प्रसङ्ग आ जायगा उ₀ -- यह कहना ठीक नहीं है
-क्योंकि प्रवृत्ति और निवृत्तिका होना लोकप्रसिद्धिसे ही प्रत्यक्ष है।
-ईश्वर और जीवात्माकी एकता देखनेवाला ब्रह्मवेत्ता कर्मोंमें प्रवृत्त नहीं
-होता तथा आत्मसत्ताको न माननेवाला देहात्मवादी भी परलोक नहीं है ऐसा समझकर
-शास्त्रानुसार नहीं बर्तता यह ठीक है परंतु लोकप्रसिद्धिसे यह तो हम सबको
-प्रत्यक्ष है ही कि विधिनिषेधबोधक शास्त्रश्रवणकी दूसरी तरह उपपत्ति न
-होनेके कारण जिसने आत्माके अस्तित्वका अनुमान कर लिया है; एवं जो आत्माके
-असली तत्त्वका ज्ञाता नहीं है जिसकी कर्मोंके फलमें तृष्णा है; ऐसा मनुष्य
-श्रद्धालुताके कारण ( शास्त्रानुसार कर्मोंमें ) प्रवृत्त होता है। अतः
-शास्त्रकी व्यर्थता नहीं है। पू₀ -- विवेकशील पुरुषोंकी प्रवृत्ति न
-देखनेसे उनका अनुकरण करनेवालोंकी भी ( शास्त्रविहित कर्मोंमें ) प्रवृत्ति
-नहीं होगी; अतः शास्त्रव्यर्थ हो जायगा। उ₀ -- यह कहना ठीक नहीं क्योंकि
-किसी एकको ही विवेकज्ञान प्राप्त होता है। अर्थात् अनेक प्राणियोंमेंसे कोई
-एक ही विवेकी होता है जैसा कि आजकल ( देखा जाता है )। इसके सिवा मूढ़लोग
-विवेकियोंका अनुकरण भी नहीं करते क्योंकि प्रवृत्ति रागादि दोषोंके अधीन
-हुआ करती है। ( प्रतिहिंसाके उद्देश्यसे किये जानेवाले जारणमारण आदि )
-अभिचारोंमें भी लोगोंकी प्रवृत्ति देखी जाती है तथा प्रवृत्ति स्वाभाविक
-है। यह कहा भी है कि स्वभाव ही बर्तता है। सुतरां यह सिद्ध हुआ कि संसार
-अविद्यामात्र ही है और वह अज्ञानियोंका ही विषय है। केवलशुद्ध
-क्षेत्रज्ञमें अविद्या और उसके कार्य दोनों ही नहीं हैं। तथा मिथ्याज्ञान
-परमार्थवस्तुको दूषित करनेमें समर्थ भी नहीं है। क्योंकि जैसे ऊसर भूमिको
-मृगतृष्णिकाका जल अपनी आर्द्रतासे कीचड़युक्त नहीं कर सकता; वैसे ही
-अविद्या भी क्षेत्रज्ञका कुछ भी ( उपकार या अपकार ) करनेमें समर्थ नहीं है;
-इसीलिये क्षेत्रज्ञं चापि मां विद्धि और अज्ञानेनावृतं ज्ञानम् यह कहा है।
-पू₀ -- तो फिर यह क्या बात है कि संसारी पुरुषोंकी भाँति पण्डितोंको भी मैं
-ऐसा हूँ यह वस्तु मेरी ही है ऐसी प्रतीत होती है। उ₀ -- सुनो; यह पाण्डित्य
-बस इतना ही है जो कि क्षेत्रमें ही आत्माको देखना है परंतु यदि मनुष्य
-क्षेत्रज्ञको निर्विकारी समझ ले तो फिर मुझे अमुक भोग मिले या मैं अमुक
-कर्म करूँ ऐसी आकाङ्क्षा नहीं कर सकता; क्योंकि भोग और कर्म दोनों विकार ही
-तो हैं। सुतरां यह सिद्ध हुआ कि फलेच्छुक होनेके कारण अज्ञानी कर्मोंमें
-प्रवृत्त होता है परंतु विकाररहित आत्माका साक्षात् कर लेनेवाले ज्ञानीमें
-फलेच्छाका अभाव होनेके कारण; उसकी प्रवृत्ति सम्भव नहीं; अतः
-कार्यकरणसंघातके व्यापारकी निवृत्ति होनेपर उस ( ज्ञानी ) में निवृत्तिका
-उपचार किया जाता है। किसीकिसीके मतमें यह एक प्रकारकी विद्वत्ता और भी हो
-सकती है कि; क्षेत्रज्ञ तो ईश्वर ही है और उस क्षेत्रज्ञके ज्ञानका विषय
-क्षेत्र उससे अलग है तथा मैं तो ( उन दोनोंसे भिन्न ) संसारी और सुखीदुःखी
-भी हूँ। मुझे क्षेत्रक्षेत्रज्ञके ज्ञान और ध्यानद्वारा ईश्वररूप
-क्षेत्रज्ञका साक्षात् करके उसके स्वरूपमें स्थित होनारूप साधनसे संसारकी
-निवृत्ति करनी चाहिये। जो ऐसा समझता है या दूसरेको ऐसा समझाता है कि वह (
-जीव ) क्षेत्रज्ञ ( ब्रह्म ) नहीं है तथा जो यह मानता है कि मैं ( इस
-प्रकारके सिद्धान्तसे ) संसार; मोक्ष और शास्त्रकी सार्थकता सिद्ध करूँगा;
-वह पण्डितोंमें अधम है। तथा वह आत्महत्यारा; शास्त्रके अर्थकी
-सम्प्रदायपरम्परासे रहित होनेके कारण; श्रुतिविहित अर्थका त्याग और
-वेदविरुद्ध अर्थकी कल्पना करके स्वयं मोहित हो रहा है और दूसरोंको भी मोहित
-करता है। सुतरां जो शास्त्रार्थकी परम्पराको जाननेवाला नहीं है; वह समस्त
-शास्त्रोंका ज्ञाता भी हो तो भी मूर्खोंके समान उपेक्षणीय ही है। और जो यह
-कहा था कि ईश्वरकी क्षेत्रज्ञके साथ एकता माननेसे तो ईश्वरमें संसारीपन आ
-जाता है और क्षेत्रज्ञोंकी ईश्वरके साथ एकता माननेसे कोई संसारी न रहनेके
-कारण संसारके अभावका प्रसङ्ग आ जाता है; सो विद्या और अविद्याकी
-विलक्षणताके प्रतिपादनसे इन दोनों दोषोंका ही परिहार कर दिया गया। पू --
-कैसे उ₀ -- अविद्याद्वारा कल्पित किये हुए दोषसे तद्विषयक पारमार्थिक (
-असली ) वस्तु दूषित नहीं होती; इस कथनसे पहली शङ्काका निराकरण किया गया और
-वैसे ही यह दृष्टान्त भी दिखलाया कि मृगतृष्णिकाके जलसे ऊसर भूमि पङ्कयुक्त
-नहीं की जा सकती। तथा संसारीका अभाव होनेसे संसारके अभावके प्रसङ्गका जो
-दोष बतलाया था; उसका भी संसार संसारित्वकी अविद्याकल्पित उपपत्तिको स्वीकार
-करके निराकरण कर दिया गया। पू₀ -- क्षेत्रज्ञका अविद्यायुक्त होना ही तो
-संसारित्वरूप दोष है; क्योंकि उससे होनेवाले दुःखित्व आदि दोष प्रत्यक्ष
-देखे जाते हैं। उ₀ -- यह कहना ठीक नहीं; क्योंकि जो कुछ ज्ञेय है --
-जाननेमें आता है; वह सब क्षेत्रका ही धर्म है; इसलिये,उसके किये हुए दोष
-ज्ञाता क्षेत्रज्ञके नहीं हो सकते। तू क्षेत्रज्ञपर वास्तवमें बिना हुए ही
-जो कुछ भी दोष लाद रहा है; वे सब ज्ञेय होनेके कारण क्षेत्रके ही धर्म हैं;
-क्षेत्रज्ञके नहीं। उनसे क्षेत्रज्ञ ( आत्मा ) दूषित नहीं हो सकता; क्योंकि
-ज्ञेयके साथ ज्ञाताका संसर्ग नहीं हो सकता। यदि उनका संसर्ग मान लिया जाय
-तो (ज्ञेयका) ज्ञेयत्व ही सिद्ध नहीं हो सकता। अभिप्राय यह है कि यदि
-अविद्यायुक्त होना और दुखी होना आदि आत्माके धर्म हैं तो वे प्रत्यक्ष कैसे
-दीखते हैं और वे क्षेत्रज्ञके धर्म हो भी कैसे सकते हैं क्योंकि जो कुछ भी
-ज्ञेय वस्तु है वह सब क्षेत्र है और क्षेत्रज्ञ ज्ञाता है; ऐसा सिद्धान्त
-स्थापित किये जानेपर फिर अविद्यायुक्त होना और दुखी होना आदि दोषोंको
-क्षेत्रज्ञके धर्म बतलाना और उनकी प्रत्यक्ष उपलब्धि भी मानना; यह सब
-अज्ञानमात्रके आश्रयसे केवल विरुद्ध प्रलाप करना है। पू₀ -- वह अविद्या
-किसमें है उ₀ -- जिसमें दीखती है उसीमें। पू₀ -- किसमें दीखती है उ₀ --
-अविद्या किसमें दीखती है -- यह प्रश्न ही निरर्थक है। पू₀ -- किस प्रकार उ₀
--- यदि अविद्या दीखती है तो उससे जो युक्त है उसको भी तू अवश्य देखता ही
-होगा फिर अविद्यावान्की उपलब्धि हो जानेपर वह अविद्या किसमें है; यह पूछना
-ठीक नहीं है। क्योंकि गौवालेको देख लेनेपर यह गौ किसकी है यह पूछना सार्थक
-नहीं हो सकता। पू₀ -- तुम्हारा यह दृष्टान्त विषय है। गौ और उसका स्वामी तो
-प्रत्यक्ष होनेके कारण उनका सम्बन्ध भी प्रत्यक्ष है इसलिये ( उनके
-सम्बन्धके विषयमें ) प्रश्न निरर्थक है; परंतु उनकी भाँति अविद्यावान् और
-अविद्या तो प्रत्यक्ष नहीं हैं; जिससे कि यह प्रश्न निरर्थक माना जाय उ₀ --
-अप्रत्यक्ष अविद्यावान्के साथ अविद्याका सम्बन्ध जान लेनेसे तुम्हें क्या
-मिलेगा पू₀ -- अविद्या अनर्थकी हेतु है; इसलिये उसका त्याग किया जा सकेगा।
-उ₀ -- जिसमें अविद्या है; वह उसका स्वयं त्याग कर देगा। पू₀ -- मुझमें ही
-तो अविद्या है। उ₀ -- तब तो तू अविद्या और उससे युक्त अपने आपको जानता है।
-पू₀ -- जानता तो हूँ परंतु प्रत्यक्षरूपसे नहीं। उ₀ -- यदि अनुमानसे जानता
-है तो ( तुझ ज्ञाता और अविद्याके ) सम्बन्धका ग्रहण कैसे हुआ क्योंकि
-उस,समय ( अविद्याको अनुमानसे जाननेके कालमें ) तुझ ज्ञाताका ज्ञेयरूप
-अविद्याके साथ सम्बन्ध ग्रहण नहीं किया जा सकता; कारण यह है कि ज्ञाताका
-विषय मानकर ही अविद्याका उपयोग किया गया है। तथा ज्ञाता और अविद्याके
-सम्बन्धको जो ग्रहण करनेवाला है वह तथा उस ( अविद्या और ज्ञाताके सम्बन्ध )
-को विषय करनेवाला कोई दूसरा ज्ञान ये दोनों ही सम्भव नहीं हैं। क्योंकि ऐसा
-होनेसे अनवस्थादोष प्राप्त होता है अर्थात् यदि ज्ञाता और ज्ञेयज्ञाताका
-सम्बन्ध ये भी ( किसीके द्वारा ) जाने जाते हैं; ऐसा माना जाय तो उसका
-ज्ञाता किसी औरको मानना होगा। फिर उसका भी दूसरा और उसका भी दूसरा ज्ञाता
-मानना होगा; इस प्रकार यह अनवस्था अनिवार्य हो जायगी। पंरतु ज्ञेय चाहे
-अविद्या हो अथवा और कुछ हो; ज्ञेय ज्ञेय ही रहेगा ( ज्ञाता नहीं हो सकता )
-वैसे ही ज्ञाता भी ज्ञाता ही रहेगा; ज्ञेय नहीं हो सकता; जब कि ऐसा है तो
-अविद्या या दुःखित्व आदि दोषोंसे ज्ञाता -- क्षेत्रज्ञका कुछ भी दूषित नहीं
-हो सकता। पू₀ -- यही उसका दोष है जो कि वह दोषयुक्त क्षेत्रका ज्ञाता है।
-उ₀ -- यह कहना ठीक नहीं क्योंकि आत्मा विज्ञानस्वरूप और अविक्रिय है; उसमें
-( इस ) ज्ञातापनका उपचारमात्र किया जाता है; जैसे कि उष्णतामात्र स्वभाव
-होनेसे अग्निमें तपानेकी क्रियाका उपचार किया जाता है। जैसे भगवान्ने यहाँ
-( इस प्रकरणमें ) यह दिखाया है कि आत्मामें स्वभावसे ही क्रिया; कारक और
-फलात्मत्वका अभाव है; केवल अविद्याद्वारा अध्यारोपित होनेके कारण क्रिया;
-कारक आदि आत्मामें उपचरित होते हैं; वैसे ही; जो इसे मारनेवाला जानता है
-प्रकृतिके गुणोंद्वारा ही सब कर्म किये जाते हैं ( वह विभु ) किसीके
-पापपुण्यको ग्रहण नहीं करता इत्यादि प्रकरणोंमें जगहजगह दिखाया गया है और
-इसी प्रकार हमने व्याख्या भी की है; तथा आगेके प्रकरणोंमें भी हम
-दिखलायेंगे। पू₀ -- तब तो आत्मामें स्वभावसे क्रिया; कारक और फलात्मत्वका
-अभाव सिद्ध होनेसे तथा ये सब अविद्याद्वारा अध्यारोपित सिद्ध होनेसे यही
-निश्चय हुआ कि कर्म अविद्वान्को ही कर्तव्य है; विद्वान्को नहीं। उ₀ -- ठीक
-यही सिद्ध हुआ। इसी बातको हम न हि देहभृता शक्यम् इस प्रकरणमें और सारे
-गीताशास्त्रके उपसंहारप्रकरणमें दिखलायेंगे। तथा सामसेनैव कौन्तेय निष्ठा
-ज्ञानस्य या परा इस श्लोकके अर्थमें विशेषरूपसे दिखायेंगे। बस; यहाँ अब और
-अधिक विस्तारकी आवश्यकता नहीं है; इसलिये उपसंहार किया जाता है।
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.3॥ एवं श्लोक-द्वयं व्याख्याय श्लोकान्तरम् अवतारयति -- **इदम् इति।** कुत्र
-संग्रहोक्तिरुपयुज्यते -- तत्राह -- **व्याचिख्यासितस्येति।**
-प्रतिपत्ति-सौकर्यार्थं संग्रहोक्तिरर्थवतीत्यर्थः।  
-वक्ष्यमाणे ऽर्थे
-श्रोतुर् मनः-समाधानार्थं सूत्रित-वाक्यार्थोपाय-विवरण-प्रतिज्ञामभिप्रेत्याह --
-**यन् निर्दिष्टम् इति।** इदं शरीरम् इति यन् निर्दिष्टं तच्छरीरं तच्छब्देन
-परामृशति प्रकृतार्थत्वात्तस्येति योजना।  
-तत्क्षेत्रं
-ज्ञातव्यम् इत्य् अध्याहारः।  
-यच् चेति येन रूपेण रूपवद् इति तद् एव क्षेत्रं
-विशेष्यते।  
-तस्य क्षेत्रस्य स्वकीया धर्मा जन्मादयस्तैर्विशिष्टस्य
-ज्ञेयत्वे हेयत्वं फलति।  
+आत्मा संसारी परस्माद् आत्मनोऽन्यस्तस्य ध्यानाधीन-ज्ञानेनेश्वरत्वं कर्तव्यमित्य् एतज्-ज्ञानं पाण्डित्यम् इति मतं दूषयति -- **एवम् इति।**अयम् आत्मा ब्रह्म इत्य् आत्मनो ब्रह्मत्व–श्रुतिविरोधादित्यर्थः। ननु संसारस्य वस्तुत्वाङ्गीकारात् तत्-प्रतीत्य्-अवस्थायां कर्म-काण्डस्यार्थवत्त्वं संसारित्व-निरासेनात्मनो ब्रह्मत्वे  
+ध्यानादिना साधिते मोक्षावस्थायां ज्ञान-काण्डस्यार्थवत्त्वं तत् कथं यथोक्त-ज्ञानवान्पण्डितापसदत्वेनाक्षिप्यते तत्राह -- **संसारेति।** करोमीति मन्यमानो यः स पण्डितापसद इति पूर्वेण संबन्धः। कर्म-काण्डं हि कल्पितं संसारित्वम् अधिकृत्य साध्य-साधन-संबन्धं बोधयद्-अर्थवद् इष्टं ज्ञान-काण्डम् अपि तथाविधं संसारित्वं पराकृत्याखण्डैक-रसे प्रत्यग्-ब्रह्मणि पर्यवस्यद्-अर्थवद्भवेदित्यर्थः। किंचात्मनः शास्त्र-सिद्धं ब्रह्मत्वं त्यक्त्वा ऽब्रह्मत्वं कल्पयन्नात्महा भूत्वा लोक-द्वय-बहिर्-भूतः स्याद् इत्य् आह -- **आत्म-हेति।** ननु क्षेत्रज्ञं चापि मां विद्धीत्य्-अनेन सर्वक्षेत्रान्तर्यामी परो जीवाद् अन्यो निरुच्यते न जीवस्येश्वरत्वम् अत्र प्रतिपाद्यते तत् कथम् इत्थम् आक्षिप्यते तत्राह -- **स्वयम् इति।** किञ्च तत्त्वम् असीतिवत् प्रसिद्ध-क्षेत्रज्ञानुवादेनाप्रसिद्धं तस्येश्वरत्वमिहोपदेशतः श्रुतं तस्य हानिमश्रुतस्य च जीवेश्वरयोस् तात्त्विक-भेदस्य कल्पनां कुर्वन्कथं व्यामूढो न स्याद् इत्याह -- **श्रुतेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मावैक् कॊऩ्ऱ मूडऩ्, सास्तिरत्तिऩ् पॊरुळिल् सम्बिरदाय परम्बरै इल्लाददिऩाल् वेदत्तिल् उळ्ळ अर्त् तत्तै विट्टुम्, वेदत्तिऱ्कु माऱाऩ अर्त्तत्तै कल्बऩै सॆय्दु कॊण्डु ताऩ्(मयक्कमडैन्दु) मोहमडैन्दु मऱ्ऱवर् कळैयुम् (मयक्कमडैय) मोहिक्कच् चॆय्गिऱाऩ्।
+
+</details>
+
+</details>
+
+तस्मात् असंप्रदाय-वित् सर्व-शास्त्रविद् अपि मूर्खवद् एवोपेक्षणीयः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
   
-चशब्द-पञ्चकस्येतरेतर-समुच्चयार्थत्वम् आह -- **चशब्द इति।** विकारित्वेनापि
-हेयत्वं सूचयति -- **यद् विकारीति।** यत् कार्यं तत् सर्वं यस्माद् उत्पद्यते
-तत्-कारणत्वाज् ज्ञातव्यम् इत्य् आह -- **यत इति।** क्षेत्रम् इव क्षेत्रज्ञं
-ज्ञातव्यं दर्शयति -- **स** **चेति।** स ज्ञातव्य इति संबन्धः।
-चक्षुराद्य्-उपाधि-कृतदृष्ट्यादि-शक्ति-वशात्  
-तस्य ज्ञातव्यत्वं सूचयति --
-**यत् प्रभाव इति।** तेनोक्तेन प्रभावेण तस्य ज्ञातव्यतेति शेषः।  
-कथं
-यथाविशेषितं क्षेत्रं क्षेत्रज्ञो वा शक्यो ज्ञातुम् इत्य् आशङ्क्य  
+Hence, one who is not a knower of the traditional interpretation is to be ignored like a fool, though he may be versed in all the scriptures.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां जो शास्त्रार्थकी परम्पराको जाननेवाला नहीं है; वह समस्त शास्त्रोंका ज्ञाता भी हो तो भी मूर्खोंके समान उपेक्षणीय ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु केचन व्याख्यातारो यथोक्तं पाण्डित्यं पुरस्-कृत्य क्षेत्रज्ञं चापीत्यादि-श्लोकं व्याख्यातवन्तस् तत् कथम् उक्त पाण्डित्यमास्थातुर्व्यामूढत्वं तत्राह -- **तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् सम्बिरदायत्तै अऱियादवऩ् ऎल्ला सास्तिरङ् गळैयुम् अऱिन्दवऩाय् इरुन्दालुम् मूर्क्कऩ् पोल् असट्टै सॆय्यवेण्डुम्।
+
+</details>
+
+</details>
+
+यत्तूक्तम् ईश्वरस्य क्षेत्रज्ञैकत्वे संसारित्वं प्राप्नोति;  
+क्षेत्र-ज्ञानां च ईश्वरैकत्वे संसारिणः अभावात् संसाराभाव-प्रसङ्गः इति;,एतौ दोषौ प्रत्युक्तौ विद्याविद्ययोः वैलक्षण्याभ्युपगमात् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As for the objection that, if God be one with the knower of the field, He will then become a mundane being, and that, if the knowers of the fields are one with God, then from the nonexistence of mundane beings will follow the absence of the mundane state, -these two objections have been refuted by admitting Knowledge and ignorance as having different characteristics.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+और जो यह कहा था कि ईश्वरकी क्षेत्रज्ञके साथ एकता माननेसे तो ईश्वरमें संसारीपन आ जाता है और क्षेत्रज्ञोंकी ईश्वरके साथ एकता माननेसे कोई संसारी न रहनेके कारण संसारके अभावका प्रसङ्ग आ जाता है;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+क्षेत्रज्ञं चापीत्य्-अत्र क्षेत्रज्ञेश्वरयोर् ऐक्यं स्वाभीष्टं स्पष्टयितुं प्रत्युक्तम् एव चोद्यम् अनुद्रवति -- **यत्तूक्तमिति।** तात्त्विकम् एकत्व-मतात्त्विकं संसारित्वमित्य् अङ्गीकृत्योक्तमेव समाधिं स्मारयति -- **एताविति।** ईश्वरस्य संसारित्वं संसार्यभावेन संसाराभावश्चेत्युक्तौ दोषौ विद्या-विद्ययोर् वैलक्षण्ये ऽपि कथं प्रत्युक्ताव् इति पृच्छति -- **कथम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ईस्वरऩुम् क्षेत्तिरक्ञऩुम् ऒऩ्ऱायिरुक्कुबोऴुदु (ईस्वरऩ्) संसारि ऎऩ्ऱागुम्। क्षेत्तिरक्ञऩुम् ईस्वरऩुम् ऒऩ्ऱु ऎऩ्ऱु आगुम्बॊऴुदु संसारि इल्लाददिऩाल् संसारम् इल्लै ऎऩ्ऱागुम्। वित्या, अवित्या इवैगळिऩ् वेऱ्ऱुमै कळै ऒत्तुक्कॊळ्वदाल् इव्विरु तोषङ्गळुम् नीङ्गिविडुम्।
+
+</details>
+
+</details>
+
+कथम् अविद्या-परिकल्पित-दोषेण तद् विषयं वस्तु पारमार्थिकं न दुष्यतीति।   
+तथा च दृष्टान्तः दर्शितः -- मरीच्यम्भसा ऊषर-देशो न पङ्कीक्रियते इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: How;  Reply: By saying that any defect imagined through ignorance does not affect the supreme Reality which is the substratum of that (imagination).  In accordance with this an illustration was cited that a desert is not made muddy by water in a mirage.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सो विद्या और अविद्याकी विलक्षणताके प्रतिपादनसे इन दोनों दोषोंका ही परिहार कर दिया गया। पू -- कैसे उ॰ -- अविद्याद्वारा कल्पित किये हुए दोषसे तद्विषयक पारमार्थिक ( असली ) वस्तु दूषित नहीं होती; इस कथनसे पहली शङ्काका निराकरण किया गया और वैसे ही यह दृष्टान्त भी दिखलाया कि मृगतृष्णिकाके जलसे ऊसर भूमि पङ्कयुक्त नहीं की जा सकती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कल्पित-संसारेण कल्पनाधिष्ठानमद्वयं वस्तु वस्तुतो न संबद्धम् इति परिहरति -- **अविद्येति।** तद् विषयं कल्पनास्पदम् अधिष्ठानम् इति यावत्। कल्पितेनाधिष्ठानस्य वस्तुतो ऽसंस्पर्शे दृष्टान्तं स्मारयति -- **तथाचेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु? (ऎप्पडि)
+
+अवित्यैयिऩाल् कल्बिक्कप्पट्ट तोषत्तिऩाल् अदऩुडैय आदारमाऩ उण्मैयाऩ वस्तु नीङ्गमाट्टादु। अव् वाऱे काऩल् नीर् उषर पूमियै कलङ्गप्पडुत्तादु ऎऩ्ऱ तिरुष् टान्दमाऩदु काण्बिक्कप्पट्टदु। संसारि इल्लाददिऩाल् संसा रम् इल्लै ऎऩ्ऱ तोषमाऩदु संसारम्, संसारि ऎऩ्बदु अवित् यैयिऩाल् कल्बिक्कप्पट्टदु ऎऩ्ऱ नियायत्तिऩाल् निरागरिक्कप् पट्टदु।
+
+</details>
+
+</details>
+
+संसारिणः अभावात् संसाराभाव-प्रसङ्ग-दोषो ऽपि संसार-संसारिणोः अविद्या-कल्पितत्वोपपत्त्या प्रत्युक्तः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Even the defect of the possibility of nonexistence of the mundange state, conseent on the nonexistence of individual souls, stands refuted by the explanation that the mundane state and the individual souls are imagined through ignorance.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा संसारीका अभाव होनेसे संसारके अभावके प्रसङ्गका जो दोष बतलाया था; उसका भी संसार संसारित्वकी अविद्याकल्पित उपपत्तिको स्वीकार करके निराकरण कर दिया गया।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ईश्वरस्य संसारित्वाप्रसङ्गं प्रकटी-कृत्य प्रसङ्गान्तर-निरासमनुस्मारयति -- **संसारिण इति।** न तावद् अविद्या संसारं संसारिणं च कल्पयति स्व-तन्त्रा तत्त्व-व्याघातात् पारतन्त्र्ये चाश्रयान्तराभावात् क्षेत्रज्ञस्य तद्वत्त्वे संसारित्वम् इति शङ्कते -- **नन्व् इति।**
+
+</details>
+
+</details>
+
+ननु अविद्यावत्त्वम् एव क्षेत्रज्ञस्य संसारित्व-दोषः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: The defect of mundane existence in the knower of the field consists in his being possessed of ignorance.  And sorrowfulness etc. which are its products are matters of direct experience.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- क्षेत्रज्ञका अविद्यायुक्त होना ही तो संसारित्वरूप दोष है;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न चाविद्यावत्त्वम् अविद्या-कृतम् अनवस्थानाद् इति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् क्षेत्तिरक्ञऩुडैय संसारित्तुव तोषमाऩदु अवित्यैयिऩाल् एऱ्पट्टदे। अदऩाल् उण्डाऩ तुक्कम् मुद लियवैगळ् पिरत्यक्षमाग काणप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+तत्-कृतं च सुखित्व-दुःखित्वादि प्रत्यक्षम् उपलभ्यते  
+इति चेत्; न ज्ञेयस्य क्षेत्र-धर्मत्वात्; ज्ञातुः  
+क्षेत्रज्ञस्य तत्-कृत-दोषानुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: No, since whatever is known is an attribute of the field, therefore the knower-the knower of the field-cannot reasonably be tainted by the defects arising from it.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि उससे होनेवाले दुःखित्व आदि दोष प्रत्यक्ष देखे जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यत्तूत्खातदंष्ट्रोरगवदविद्या किं करिष्यतीति तत्राह -- **तत्-कृतं चेति।** अविद्यातज्-जयोर् ज्ञेयत्वान्नात्मधर्मतेत्युत्तरम् आह -- **नेत्यादिना।** तद् एव प्रपञ्चयति -- **यावद् इति।** ज्ञेयस्य क्षेत्र-धर्मत्वे ऽपि क्षेत्र-द्वारा क्षेत्रज्ञस्य तत्-कृत-दोषवत्तेत्याशङ्क्याह -- **न चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु कूऱुवदु सरियल्ल। अऱियप्पडुम् पॊरुळाऩदु क्षेत्तिर तर्मत्तुडऩ् कूडियदु। आगैयाल् अऱियुम् पॊरुळागिय क्षेत्तिरक्ञऩुक्कु अदऩाल् सॆय्यप्पट्ट तोषम् एऱ्पडादु।
+
+</details>
+
+</details>
+
+यावत् किञ्चित् क्षेत्रज्ञस्य दोष-जातम् अविद्यमानम् आसञ्जयसि; तस्य ज्ञेयत्वोपपत्तेः  
+क्षेत्र-धर्मत्वम् एव; न क्षेत्रज्ञ-धर्मत्वम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Whatsoever blemish-not existing in the knower of the field-you attribute to It is logically an object of experience, and hence it is verily a ality of the field; not the ality of the knower of the field.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- यह कहना ठीक नहीं; क्योंकि जो कुछ ज्ञेय है -- जाननेमें आता है; वह सब क्षेत्रका ही धर्म है; इसलिये,उसके किये हुए दोष ज्ञाता क्षेत्रज्ञके नहीं हो सकते। तू क्षेत्रज्ञपर वास्तवमें बिना हुए ही जो कुछ भी दोष लाद रहा है; वे सब ज्ञेय होनेके कारण क्षेत्रके ही धर्म हैं; क्षेत्रज्ञके नहीं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+क्षेत्तिरक्ञऩिडत्तिल् (ञादाविऩ्) उण्मैयिल् इल्लाद कुऱ्ऱङ्गळै सिऱिदु अळवावदु क्षेत्तिरक्ञऩुडैयदिल् एऱ्ऱिप् पार्त्ताल् अदऱ्कु ञेयत्तुवम् (अऱिबडुम् तऩ्मै) एऱ्पडुम्। अदु क्षेत्तिरत्तिऩुडैय तर्ममे अऩ्ऱि क्षेत्तिरक्ञऩुडै यदु अऩ्ऱु। ञेयत्तुडऩ् ञादाविऱ्कु ऒरुबोदुम् सेर्क्कैया ऩदु पॊरुन्दादु। आगैयाल् ञेयत्तिऩाल् ञादाविऱ्कु केडु उण्डाक्कमुडियादु। सेर्क्कै (संसर्क्कम्) एऱ्पट्टाल् ञेयत्तु वमे सित्तिक्कादु।
+
+</details>
+
+</details>
+
+न च तेन क्षेत्रज्ञः दुष्यति; ज्ञेयेन ज्ञातुः संसर्गानुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Nor does the knower of the field become tainted thery, because of knower cannot possibly have any conjunction with an object of knowledge.  Should there be a conjunction, then there will be no possibility at all of its (the latter's) becoming a knowable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उनसे क्षेत्रज्ञ ( आत्मा ) दूषित नहीं हो सकता; क्योंकि ज्ञेयके साथ ज्ञाताका संसर्ग नहीं हो सकता।
+
+</details>
+
+</details>
+
+यदि हि संसर्गः स्यात्; ज्ञेयत्वम् एव नोपपद्येत।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदि उनका संसर्ग मान लिया जाय तो (ज्ञेयका) ज्ञेयत्व ही सिद्ध नहीं हो सकता।
+
+</details>
+
+</details>
+
+यदि आत्मनः धर्मः अविद्यावत्त्वं दुःखित्वादि च कथं भोः प्रत्यक्षम् उपलभ्यते; कथं वा क्षेत्रज्ञ-धर्मः।   
+ज्ञेयं च सर्वं क्षेत्रं ज्ञातैव क्षेत्रज्ञः इति अवधारिते; अविद्या-दुःखित्वादेः क्षेत्रज्ञ-विशेषणत्वं क्षेत्रज्ञ-धर्मत्वं  
+तस्य च प्रत्यक्षोपलभ्यत्वम् इति विरुद्धम् उच्यते अविद्या-मात्रावष्टम्भात् केवलम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Oh!  Sir, if being ignorant, sorrowful, etc. be alities of the Self, how is it that they are directly perceived; Or how can they be alities of the Knower of the field; If the conclusion be that all that is known consititutes the field, and that the one who knows is verily the knower of the field, then, to say that being ignorant, sorrowful, etc.are the alities of the knower of the field and that they are directly perceived is a contradictory statement having only ignorance as its basis.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह है कि यदि अविद्यायुक्त होना और दुखी होना आदि आत्माके धर्म हैं तो वे प्रत्यक्ष कैसे दीखते हैं और वे क्षेत्रज्ञके धर्म हो भी कैसे सकते हैं क्योंकि जो कुछ भी ज्ञेय वस्तु है वह सब क्षेत्र है और क्षेत्रज्ञ ज्ञाता है; ऐसा सिद्धान्त स्थापित किये जानेपर फिर अविद्यायुक्त होना और दुखी होना आदि दोषोंको क्षेत्रज्ञके धर्म बतलाना और उनकी प्रत्यक्ष उपलब्धि भी मानना; यह सब अज्ञानमात्रके आश्रयसे केवल विरुद्ध प्रलाप करना है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+क्षेत्रस्यापि ज्ञेयत्वान्न तेन चितो वस्तुतः स्पर्शोऽस्तीत्युपपादयति -- **यदीति।** धर्म-धर्मित्वेन संसर्गे ऽपि ज्ञेयत्वे का क्षतिरित्याशङ्क्याह -- **यदीति।** आत्म-धर्मस्यात्मना ज्ञेयत्वे स्वस्यापि ज्ञेयत्वापत्त्या कर्तृ-कर्म-विरोधः स्याद् इत्यर्थः। किञ्च विमतं न क्षेत्र-ज्ञाश्रितं तद् वेद्यत्वाद् रूपादिवदित्याह -- **कथंवेति।** किञ्च महा-भूतानीत्यादिना ज्ञेयमात्रस्य क्षेत्रान्तर्भावान्नाविद्यादेर्ज्ञातृ-धर्मतेत्याह -- **ज्ञेयं चेति।** किंचैतद्यो वेत्तीत्युक्तत्वात् क्षेत्रज्ञस्य ज्ञातृत्व-निर्णयान्न तत्र ज्ञेयं किंचित्प्रविशतीत्याह -- **ज्ञातैवेति।** क्षेत्र-क्षेत्र-ज्ञयोर् एवं-स्वाभाव्ये सिद्धे सिद्धं क्षेत्र-धर्मत्वम् अविद्यादेर् इति फलितम् आह -- **इत्य् अवधारित इति।** विरोधाच् च न क्षेत्रज्ञ-धर्मत्वम् अविद्यादेर् इत्य् आह -- **क्षेत्र-ज्ञेति।** विरुद्ध-वादित्वे मूलं दर्शयति -- **अविद्येति।** मात्र-पदस्य व्यावर्त्यं मान-युक्त्याख्यमवष्टम्भान्तरम् इति वक्तुं केवल-पदम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवित्यात्तुवम्, तुक्कित्तुवम् मुदलिय तर्मङ्गळ् आत्मा विऩुडैयदाय् इरुन्दाल् ऎव्वाऱु पिरत्यक्षमाग तोऩ्ऱुम्? ऎव्वाऱु क्षेत्तिरक्कु तर्ममागुम्?. ञेयम्(अऱियप्पडुम् पॊरुळ्) ऎल्लाम् क्षेत्तिरम्, ञादा (अऱिबवऩ्) क्षेत्रक्जऩ् ऎऩ्ऱसित्तान्दम् स्ताबिक्कप्पट्टबिऩ् अवित्यात्तुवम्, तुक्कित् तुवम् मुदलिय तोषङ्गळ् क्षेत्तिरक्ञऩुडैय तर्मङ्गळ् ऎऩ्ऱु कूऱुवदुम्, अवैगळ् पिरत्यक्षमाय् काणप्पडुगिऱदु ऎऩ्बदु केवलम् अक्ञाऩत्तै मात्तिरम् आच्रयित्तु विरोदमागक् कूऱप्पट्टवैगळागुम्।
+
+</details>
+
+</details>
+
+अत्र आह -- सा अविद्या कस्य इति।   
+यस्य दृश्यते तस्य एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Here, (the opponent) asks: To whom does ignorance belong; ( The answer is that) it belongs verily to him by whom it is experienced!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- वह अविद्या किसमें है उ॰ -- जिसमें दीखती है उसीमें।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ययाऽविद्यया विरुद्धम् अपि निर्वोढुं शक्यते तस्याः स्वातन्त्र्याभावाच्चितो ऽन्यस्याविद्यमानत्वेनातद्-आश्रयत्वात् तस्या विद्या-स्वभावतया तद् आश्रयत्व-व्याघाताद् आश्रय-जिज्ञासया पृच्छति -- **अत्राहेति।** आश्रय-मात्रं पृच्छ्यते तद् विशेषो वा; प्रथमे प्रश्नस्यानवकाशत्वं मत्वाह -- **यस्येति।** अविद्या दृश्याऽदृश्या वा; दृश्यत्वे पार-तन्त्र्यात्किंचिन्निष्ठत्वेनैव तद् दृष्टेर् नाश्रय-मात्रं प्रष्टव्यम् अदृश्यत्वे वा ऽप्रकाशत्वादसिद्धिर् एव स्याद् इत्यर्थः। द्वितीयम् आलम्बते -- **कस्येति।** अविद्याया दृश्यमानत्वाद् आश्रय-विशेषस्यात्मनो ऽपि स्वानुभव-सिद्धत्वात् प्रश्नस्य निरवकाशतेत्युत्तरम् आह -- अत्रेति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु अन्द अवित्यै यारुक्कु ऎऩ्ऱु केट्कप्पट्टदु।
+
+ऎवरुक्कुक् काणप्पडुगिऩ्ऱदो अवरुक्कुत्ताऩ्
+
+</details>
+
+</details>
+
+कस्य दृश्यते इति।   
+अत्र उच्यते -- अविद्या कस्य दृश्यते इति प्रश्नः निरर्थकः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: In whom is it perceived;  Reply: Here the answer is: It is pointless to ask, 'In whom is ignorance experienced;'
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- किसमें दीखती है उ॰ -- अविद्या किसमें दीखती है -- यह प्रश्न ही निरर्थक है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+यारुक्कुक् काणप्पडुगिऩ्ऱदु?
+
+अवित्यै यारुक्कु काणप्पडुगिऱदु ऎऩ्ऱ केळ्विये अर्त्तमऱ्ऱदु।
+
+</details>
+
+</details>
+
+कथम् दृश्यते चेत् अविद्या तद्वन्तम् अपि पश्यसि।   
+न च तद्वति उपलभ्यमाने सा कस्य इति प्रश्नो युक्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: How;  Reply: If ignorance be perceived (by you), then you perceive its possessor as well.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- किस प्रकार उ॰ -- यदि अविद्या दीखती है तो उससे जो युक्त है उसको भी तू अवश्य देखता ही होगा फिर अविद्यावान्की उपलब्धि हो जानेपर वह अविद्या किसमें है; यह पूछना ठीक नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रश्नानर्थक्यं प्रश्नद्वारा स्फोरयति -- **कथम् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु?
+
+अवित्यैयाऩदु काणप्पडिऩ् अदै उडैयवऩैयुम् नी काण्गिऱाय्। अव्वाऱु अदऩै उडैयवऩ् अऱियुम् पॊऴुदु अन्द “अवित्या") यारुक्कु ऎऩ्ऱ केळ्विये पॊरुन्दादु। पसुवै उडैयवऩ् ऎऩ्ऱु अऱियुम्बॊऴुदु पसु यारुडैयदु ऎऩ्ऱु केळ्वियाऩदु अर्त्तमिल्लाददागुम्।
+
+</details>
+
+</details>
+
+न हि गोमति उपलभ्यमाने गावः कस्य इति प्रश्नः अर्थवान् भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover, when that possessor of ignorance is perceived it is not reasonable to ask, 'In whom is it perceived;' For, when an owner of cattle is seen, the estion, 'To whom do the cattle belong', does not become meaningful.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि गौवालेको देख लेनेपर यह गौ किसकी है यह पूछना सार्थक नहीं हो सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि कथं प्रश्नासिद्धिस् तत्राह -- **न चेति।** तद् एव दृष्टान्तेन स्पष्टयति -- **नहीति।**
+
+</details>
+
+</details>
+
+ननु विषमो दृष्टान्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Well, is not the illustration dissimilar; Since, the cattle and their owner are directly perceived, their relation also is directly perceived.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- तुम्हारा यह दृष्टान्त विषय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्टान्त-दार्ष्टान्तिकयोर् वैषम्यं चोदयति -- **नन्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द तिरुष्टान्दमाऩदु पॊरुन्दादु। एऩॆऩिल् पसुवुम् अदै उडैयवऩुम् पिरत्यक्षमाग इरुप्पदाल् अवर्गळुडैय सम्बन्दमुम् पिरत्यक्षमाग काणप्पडुगिऱदु। आगैयाल् (अदऩ् सम्बन्दमुडैय) केळ्वियुम् अर्त्तमऱ्ऱदागुम्। आऩाल् इवैगळैप् पोल अवित्यैयै उडैयवऩ्, अवित्यै आगिय इरण्डुम् पिरत्यक्षमाग इल्लै। आगैयाल् इन्द केळ् वियाऩदु अर्त्तमऱ्ऱदागिऱदु।
+
+</details>
+
+</details>
+
+गवां तद्वतश् च प्रत्यक्षत्वात् तत्-संबन्धो ऽपि प्रत्यक्ष प्रश्नो निरर्थकः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence the estion is meaningless.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+गौ और उसका स्वामी तो प्रत्यक्ष होनेके कारण उनका सम्बन्ध भी प्रत्यक्ष है इसलिये ( उनके सम्बन्धके विषयमें ) प्रश्न निरर्थक है;
+
+</details>
+
+</details>
+
+न तथा अविद्या तद्वांश्च प्रत्यक्षौ; यतः प्रश्नः निरर्थकः स्यात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Ignorance and its possessor are not directly perceived in that manner, in which case the estion would have been meaningless.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु उनकी भाँति अविद्यावान् और अविद्या तो प्रत्यक्ष नहीं हैं; जिससे कि यह प्रश्न निरर्थक माना जाय
+
+</details>
+
+</details>
+
+अप्रत्यक्षेण अविद्यावता अविद्यासंबन्धे ज्ञाते; किं तव स्यात् अविद्यायाः अनर्थ-हेतुत्वात् परिहर्तव्या स्यात्।   
+यस्य अविद्या; सः तां परिहरिष्यति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: What will it matter to you if you know the relation of ignorance with a person who is not directly perceived as possessed of ignorance;  Opponent: Since ignorance is a source of evil, therefore it should be got rid of.  Reply: He to whom ignorance belongs will get rid of it!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- अप्रत्यक्ष अविद्यावान्के साथ अविद्याका सम्बन्ध जान लेनेसे तुम्हें क्या मिलेगा पू॰ -- अविद्या अनर्थकी हेतु है; इसलिये उसका त्याग किया जा सकेगा। उ॰ -- जिसमें अविद्या है; वह उसका स्वयं त्याग कर देगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अज्ञानाश्रयस्य परोक्षत्वे ऽपि प्रश्ननैरर्थक्यमित्याह -- **अप्रत्यक्षेणेति।** अविद्यावतो ऽप्रत्यक्षत्वे ऽपि तेनाविद्या-संबन्धे सिद्धे  
+  
+प्रष्टुस्तव प्रश्नानर्थक्य-समाधिर् न कश्चिद् इत्यर्थः। अबुद्ध-पराभिसन्धिः शङ्कते -- **अविद्याया इति**। ,अविद्यावतस् तत्-परिहारान्नान्येन प्रयतितव्यमित्याह -- **यस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरत्यक्षमऱ्ऱ अवित्यैयै उडैयवऩिडमुळ्ळ अवित्यैयिऩ् सम्बन्दत्तै अऱिवदिऩाल् उऩक्कु ऎऩ्ऩ किडैक्कुम्?
+
+अवित्यैयाऩदु अनर्त्तङ्गळुक्कु कारणमाय् इरुप्प ताल् अदु नीक्कप्पडवेण्डियदागुम्।
+
+ऎवरिडत्तिल् अवित्या उळ्ळदो अवर्दाऩ् अदै नीक्क वेण्डुम्।
+
+</details>
+
+</details>
+
+ननु ममैव अविद्या।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Opponent: Indeed, ignorance belongs to myself.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- मुझमें ही तो अविद्या है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ममैवाविद्यावत्त्वात् तत्-परिहारे मया प्रयतितव्यम् इति शङ्कते -- **नन्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩक्कुत्ताऩ् अवित्यै उळ्ळदु।
+
+</details>
+
+</details>
+
+जानासि तर्हि अविद्यां तद्वन्तं च आत्मानम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: In that case, you know ignorance as also yourself who possess it;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- तब तो तू अविद्या और उससे युक्त अपने आपको जानता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तर्हि प्रश्नानर्थक्यम् इति सिद्धान्ती स्वाभिसंधिम् आह -- **जानासीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु इरुक्कुम्बॊऴुदु अवित्यै अव्वाऱे अदऩुडऩ् कूडिय तङ्गळैयुम् ताङ्गळे अऱिगिऱीर्गळ्।
+
+</details>
+
+</details>
+
+जानामि; न तु प्रत्यक्षेण।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Opponent: I know, but not through direct perception.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- जानता तो हूँ परंतु प्रत्यक्षरूपसे नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मानम् अविद्यावन्तं जानन्नपि तद् विषयाध्यक्षाभावात् पृच्छामीति शङ्कते -- **जानामीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् पिरत्यक्षमाग अऱियविल्लै।
+
+</details>
+
+</details>
+
+अनुमानेन चेत् जानासि; कथं संबन्ध-ग्रहणम् न हि तव ज्ञातुः ज्ञेय-भूतया अविद्यया तत्-काले संबन्धः  
+ग्रहीतुं शक्यते; अविद्याया विषयत्वेनैव ज्ञातुः उपयुक्तत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: If you know through inference, then how is the connection (between yourself and ignorance) known; Surely it is not possible for you the knower to have at that time \['When you are knowing your own ignorance.'\] the knowledge of the relation (of the Self) with ignorance which is an object of knowledge; \['After having perceived ignorance as an object of your knowledge, how can you who continue to be the knower cognize yourself as the knower of that ignorance; For this would lead to the contradiction of the same person becoming the subject and the object of cognition.'\] because the cognizer is then engaged in cognizing ignorance as an object.  Besides, there cannot be someone who is a (separate) cognizer of the relation between the knower and ignorance, and a separate cognition of that (relation), for this would lead to infinite regress.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- यदि अनुमानसे जानता है तो ( तुझ ज्ञाता और अविद्याके ) सम्बन्धका ग्रहण कैसे हुआ क्योंकि उस,समय ( अविद्याको अनुमानसे जाननेके कालमें ) तुझ ज्ञाताका ज्ञेयरूप अविद्याके साथ सम्बन्ध ग्रहण नहीं किया जा सकता; कारण यह है कि ज्ञाताका विषय मानकर ही अविद्याका उपयोग किया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अविद्यावतो ऽप्रत्यक्षत्वं वदता तस्याहमविद्यावान-विद्या-कार्य-वत्त्वाद् व्यतिरेकेण मुक्तात्मवद् इत्य् अनुमेयत्वमिष्टमित्य् अभ्युपेत्य दूषयति -- **अनुमानेनेति।** आत्मनो ऽविद्या-संबन्ध-ग्रहे कानुपपत्तिर् इत्य् आशङ्क्य ज्ञातैवात्मा स्वस्याविद्या-संबन्धं बुध्यते ऽन्यो वा ज्ञातेति विकल्प्याद्यं दूषयति -- **नहीति।** तत्-काले स्वस्याविद्यां प्रति ज्ञातृत्वावस्थायाम् इति यावत्। अविद्यां विषयत्वेन गृहीत्वा तज्ज्ञातृत्वेनैवोपयुक्तस्यात्मनस् तस्याः स्वात्मनि कुतः संबन्ध-ज्ञातृत्वम् एकस्य कर्म-कर्तृत्व-विरोधाद् इत्याह -- अविद्याया इति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अऩुमाऩत्तिऩाल् अऱिन्दुगॊण्डाय् ऎऩ्ऱाल् अदऩ् (ञादा ञेयत्तिऩ्) सम्बन्दत्तै ऎव्वाऱु अऱिन्दु कॊण्डाय्? (किरहित्तुक् कॊण्डाय्). एऩ् ऎऩिल् (अवित्यै अऩुमाऩत्तिऩाल् अऱियुम्) समयत्तिल् उऩ्ऩुडैय ञादावाऩदु ञेयरूप् अवित्यावुडऩाऩ सम्बन्दत्तै किरहिक्कमुडियादु। एऩ् ऎऩिल् ञादा(अऱियुम् पॊरुळ्) अवित्यैयै ञेय वस्तुवागिऱदु(अऱियप्पडुम् पॊरुळागिऱदु)
+
+</details>
+
+</details>
+
+न च ज्ञातुः अविद्यायाश् च संबन्धस्य यः ग्रहीता; ज्ञानं च अन्यत् तद् विषयं संभवति अनवस्थाप्राप्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+If the knower and the relation between the knower and the thing known be cognizable, then a separate cognizer has to be imagined.  Of him, again, another knower has to be imagined; of him again a separate cognizer would have to be imagined!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा ज्ञाता और अविद्याके सम्बन्धको जो ग्रहण करनेवाला है वह तथा उस ( अविद्या और ज्ञाताके सम्बन्ध ) को विषय करनेवाला कोई दूसरा ज्ञान ये दोनों ही सम्भव नहीं हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+द्वितीयं निरस्यति -- **न चेति।** यो ग्रहीता स न संभवतीति संबन्धः। तद् विषयम् इति ज्ञातुर् अविद्यायाश् च संबन्धस्तच्छब्दार्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञादाविऱ्कुम् अवित्यैक्कुम् उळ्ळ सम्बन्दत्तै किरहित् ताल् अदु मऱ्ऱॊऩ्ऱिऩ् ञाऩमागुम्। अन्द ञाऩत्तिऱ्कु ञादा, अवित्यै इवऱ्ऱिऩुडऩ् सम्बन्दम् इल्लै। एऩ् ऎऩिल् अव्वाऱु एऱ्पट्टाल् अनवस्तादोषम् एऱ्पडुम्। ञादावुम्, ञेय सम्बन्दमुम् अऱियप्पट्टाल् अदऱ्कु मऱ्ऱॊरु ञादा कल्बिक्क वेण्डिवरुम्।अव्वाऱे अदऱ्कु ऒरु ञादा कल्बिक्क वेण्डुम्, अदऱ्कुम् इऩ्ऩॊऩ्ऱु कल्बिक्क वेण्डि वरुम् आगैयाल् इन्द अनवस्त्ता तोषत्तै ऎव्वाऱावदु नीक्क वेण्डुम्।
+
+</details>
+
+</details>
+
+यदि ज्ञात्रापि ज्ञेय-संबन्धो ज्ञायते; अन्यः ज्ञाता कल्प्यः स्यात्; तस्यापि अन्यः;  
+तस्यापि अन्यः इति अनवस्था अपरिहार्या।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, an infinite regress be comes unavoidable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि ऐसा होनेसे अनवस्थादोष प्राप्त होता है अर्थात् यदि ज्ञाता और ज्ञेयज्ञाताका सम्बन्ध ये भी ( किसीके द्वारा ) जाने जाते हैं; ऐसा माना जाय तो उसका ज्ञाता किसी औरको मानना होगा। फिर उसका भी दूसरा और उसका भी दूसरा ज्ञाता मानना होगा; इस प्रकार यह अनवस्था अनिवार्य हो जायगी।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनवस्थाम् एव प्रपञ्चयति -- **यद् ईति।**
+
+</details>
+
+</details>
+
+यदि पुनः अविद्या ज्ञेया; अन्यद् वा ज्ञेयं ज्ञेयम् एव।
+
+तथा ज्ञातापि ज्ञातैव; न ज्ञेयं भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, whether the knowable be ignorance or anything else, a knowable is verily a knowable; similarly, even a knower is surely a knower; he does not become a knowable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पंरतु ज्ञेय चाहे अविद्या हो अथवा और कुछ हो; ज्ञेय ज्ञेय ही रहेगा ( ज्ञाता नहीं हो सकता ) वैसे ही ज्ञाता भी ज्ञाता ही रहेगा; ज्ञेय नहीं हो सकता;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मनः स्व-पर-ज्ञेयत्वायोगात्तस्मिन्न-विद्या-संबन्धस्याप्रामाणिकत्वान्नित्यानुभव-गम्यत्वे स्थिते फलितम् आह -- **यदि पुनर् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् अवित्या ञेया (अऱियप्पडुम् पॊरुळा) आगट्टुम् अल्लदु वेऱु ऒरु पॊरुळ् अऱियप्पडुम् पॊरुळागट्टुम्। आऩाल् अऱियप्पडुम् पॊरुळ्-ञेयम्) अऱियप्पडुम् पॊरुळे। अव्वाऱेअऱियुम् पॊरुळ् "ञादा”) अऱियुम् पॊरुळे अऱियप्पडुम् पॊरुळाग माट्टादु। इव्वाऱु इरुक्कुम्बॊऴुदु अवित्यै, तुक्कित्तुवम् मुदलियवैगळ् ञादावागिय क्षेत्तिरक् ञऩै ऒरुबोदुम् केडु उण्डाक्कुवदिल्लै।
+
+</details>
+
+</details>
+
+यदा च एवम्; अविद्या-दुःखित्वाद्यैः न ज्ञातुः  
+क्षेत्रज्ञस्य किञ्चित् दुष्यति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And when this is so, \[Since the knower cannot be known, therefore his relation with ignorance also cannot be known by himself or by anybody else\] nothing of the cognizer-the knower of the field-is tainted by such defects as ignorance, sorrowfulness, etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जब कि ऐसा है तो अविद्या या दुःखित्व आदि दोषोंसे ज्ञाता -- क्षेत्रज्ञका कुछ भी दूषित नहीं हो सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यदा चैवं तद् एत्य् अध्याहार्यम्।
+
+</details>
+
+</details>
+
+ननु अयम् एव दोषः; यत् दोषवत् क्षेत्र-विज्ञातृत्वम् न च विज्ञान-स्वरूपस्यैव अविक्रियस्य विज्ञातृत्वोपचारात् यथा उष्णतामात्रेण अग्नेः तप्ति-क्रियोपचारः; तद्वत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: May it not be said that the (Self's) defect is surely this, that the field, which is full of defects, is cognized (by It);  Reply: No, because it is the Immutable, which is consciousness, by nature, that is figuratively spoken of as the cognizer.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- यही उसका दोष है जो कि वह दोषयुक्त क्षेत्रका ज्ञाता है। उ॰ -- यह कहना ठीक नहीं क्योंकि आत्मा विज्ञानस्वरूप और अविक्रिय है;
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱागिल् क्षेत्तिरत्तै (ञेयत्तै) अऱिवदे ञादा विऱ्कु अऱियुम् पॊरुळुक्कु) तोषमागुम् ऎऩिल्-
+
+अव्वाऱु अल्ल। एऩ् ऎऩिल् निर्विगारमाऩ ञाऩस्वरूब मागिय आत्माविऱ्कु अऱियुम् तऩ्मैयाऩदु (विक्ञात्तुरुत्तुव माऩदु) उबसारमाग कूऱप्पट्टदागुम्। ऎव्वाऱु नॆरुप्पिऱ्कु उष्णम्(सूडु) उळ्ळ तऩ्मैयिऩालेये ऎरिक्कुम् सॆयलाग ऎव्वाऱु उबसारमाग कूऱप्पट्टदो अव्वाऱु।
+
+</details>
+
+</details>
+
+यथा अत्र भगवता क्रिया-कारक-फलात्मत्वाभावः आत्मनि स्वत एव दर्शितः -- अविद्याध्यारोपितैः एव क्रिया-कारकादिः आत्मनि उपचर्यते  
+तथा तत्र तत्र य एनं वेत्ति हन्तारम् (गीता 2।19) प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः (गीता 3।27) नादत्ते कस्यचित् पापम् (गीता 5।15) इत्यादि-प्रकरणेषु दर्शितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is just like figuratively attributing the act of heating to fire merely because of its (natural) heat.  Just as it has been shown here by the Lord Himself that identification with action, cause and effect are absent in the Self, and that action, cause, etc. are figuratively attributed to the Self owing to their having been superimposed (on It) through ignorance, so has it been shown by Him in various places: 'He who thinks of this One as the killer…' (2.19), 'While actions are being done in ever way by the gunas of Nature' (3.27), 'The Omnipresent neither accepts anybody's sin…' (5.15), etc. It has been explained by us, too, in that very way, and in the following contexts also we shall explain accordingly.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उसमें ( इस ) ज्ञातापनका उपचारमात्र किया जाता है; जैसे कि उष्णतामात्र स्वभाव होनेसे अग्निमें तपानेकी क्रियाका उपचार किया जाता है। जैसे भगवान्ने यहाँ ( इस प्रकरणमें ) यह दिखाया है कि आत्मामें स्वभावसे ही क्रिया; कारक और फलात्मत्वका अभाव है; केवल अविद्याद्वारा अध्यारोपित होनेके कारण क्रिया; कारक आदि आत्मामें उपचरित होते हैं; वैसे ही; जो इसे मारनेवाला जानता है प्रकृतिके गुणोंद्वारा ही सब कर्म किये जाते हैं ( वह विभु ) किसीके पापपुण्यको ग्रहण नहीं करता इत्यादि प्रकरणोंमें जगहजगह दिखाया गया है और इसी प्रकार हमने व्याख्या भी की है;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञातुर् आत्मनो न किंचिद्दुष्यतीत्येतदमृष्यमाणः शङ्कते -- **नन्व् इति।** किं ज्ञातृत्वं ज्ञान-क्रिया-कर्तृत्वं ज्ञान-स्वरूपत्वं वा; नाद्यस् तद् अनभ्युपगमात् तत्-प्रयुक्त-दोषाभावात्; द्वितीये ज्ञातृत्वस्यौपचारिकत्वान्न तत्-कृतो दोषोऽस्तीत्याह -- **नेत्यादिना।** असत्याम् अपि क्रियायां क्रियोपचारं दृष्टान्तेन स्फुटयति -- **यथेति।** आत्मनि वस्तुतो विक्रियाभावे भगवदनुमतिं दर्शयति -- **यथात्रेति।** गीताशास्त्रं सप्तम्य्-अर्थः। स्वत एवात्मनि क्रियाद्य्-आत्मत्वाभावो भगवता शास्त्रे यथोक्तस् तथैव व्याख्यातमस्माभिर् इति संबन्धः। कथं तर्हि क्रियादिरात्मनि भाति तत्राह -- **अविद्येति।** यथा वस्तुतो नास्त्यात्मनि क्रियादिर् उपचारात् तु भाति तथा तत्र तत्रातीत-प्रकरणेषु भगवता कुतो यत्न इत्य् आह -- **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु इङ्गु किरियागारग अदऩुडैय पलऩ् मुदलाऩ वैगळ् इयऱ्कैयागवे इल्लाद आत्माविऩिडत्तिल् ताऩ् अवित्यैयिऩाल् किरिया कारगम् मुदलियवैगळ् आत्माविडत् तिल् आरोबिक्कप्पट्टु उबसारमागक् कॊळ्ळप्पट्टदु। अव् वाऱे पगवाऩाल् आङ्गाङ्गु (य एऩम् वेत्ति हन्दारम्)ऎवऩ् इदै कॊल्लुबवऩाग अऱिगिऱाऩो, (प्रक्रुदे: क्रियमाणाऩि कुणै: कर्माणि सर्वस:) प्रक्रुदियिऩ् कुणङ्गळिऩाल् अल् लवा ऎल्ला कर्मङ्गळुम् सॆय्यप्पडुगिऩ्ऱऩ। (नादत्ते कस्य सित्पाबम्) ऎऩ्बदु मुदलिय पिरगरणङ्गळिल् काण्बिक्कप्पट्टुळ् ळदु। अव्वाऱे नम्माल् वियाक्याऩम् सॆय्यप्पट्टदु, इऩि वरुम् पिरगरणङ्गळिलुम् नम्माल् काट्टप्पडप् पोगिऱदु।
+
+</details>
+
+</details>
+
+तथैव च व्याख्यातम् अस्माभिः।
+
+उत्तरेषु च प्रकरणेषु दर्शयिष्यामः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा आगेके प्रकरणोंमें भी हम दिखलायेंगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न केवलम् अतीतेष्व् एव प्रकरणेषु वास्तव-क्रियाद्य्-अभावाद् आत्मन्याध्यासिकी तद्धीरुक्ता किंतु वक्ष्यमाण-प्रकरणेष्व् अपि तथैव भगवद्-अभिप्राय-दर्शनं भविष्यतीत्याह -- **उत्तरेषु चेति**।
+
+</details>
+
+</details>
+
+हन्त तर्हि आत्मनि क्रिया-कारक-फलात्मतायाः स्वतः अभावे; अविद्यया च अध्यारोपितत्वे; कर्माणि अविद्वत्-कर्तव्यान्य् एव; न विदुषाम् इति प्राप्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Well, in that case, if identification with action, cause and effect be naturally absent in the Self, and it they be superimpositions through ignorance, then it amounts to this that actions are meant for being undertaken only by the ignorant, not by the enlightened.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- तब तो आत्मामें स्वभावसे क्रिया; कारक और फलात्मत्वका अभाव सिद्ध होनेसे तथा ये सब अविद्याद्वारा अध्यारोपित सिद्ध होनेसे यही निश्चय हुआ कि कर्म अविद्वान्को ही कर्तव्य है; विद्वान्को नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मनि वास्तव-क्रियाद्य्-अभावे ऽध्यासाच् च तत्-सिद्धौ कर्म-काण्डस्याविद्वद्-अधिकारित्व-प्राप्तौ विद्वान् यजेत ज्ञात्वा कर्मारभेतेत्यादि-शास्त्र-विरोधः स्याद् इति शङ्कते -- **हन्तेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नल्लदु। आऩाल् आत्माविऩिडत्तिल् किरियागारग पलम् आगियवैगळ् सुयमाग (इयऱ्कैयाग) इल्लाविडिऩुम् अवित् यैयिऩाल् रोबिक्कप्पट्ट कर्मङ्गळ् अवित्वाऩ्गळुडैय कर्त्तव्यमे अऩ्ऱि वित्वाऩ्गळुडैयदु अल्ल ऎऩ्ऱु आगिऱदु।
+
+</details>
+
+</details>
+
+सत्यम् एवं प्राप्तम्; एतद् एव च न हि देह-भृता शक्यम् (गीता 18।11) इत्य्-अत्र दर्शयिष्यामः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: It is true that is comes to this.  This very fact we shall explain under the verse, 'Since it is not possible for one who holds on to a body…' (18.11).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- ठीक यही सिद्ध हुआ। इसी बातको हम न हि देहभृता शक्यम् इस प्रकरणमें और सारे गीताशास्त्रके उपसंहारप्रकरणमें दिखलायेंगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+शास्त्रस्य व्यतिरेक-विज्ञानाभिप्रायत्वाद् अशनायाद्य्-अतीतात्मधी-विधुर् अस्यैव कर्मकाण्डाधिकारितेत्यङ्गीकरोति -- **सत्यम् इति।** कथम् अज्ञस्यैव कर्माधिकारित्वमुपपन्नमित्याशङ्क्याह -- **एतद् एव चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उण्मै ताऩ्। इव्वाऱु सित्तिक्किऱदु इदैये "न हि तेहप्रुदा सक्यम्”) ऎऩ्ऱ इडत्तिल् काण्बिक्कप्पोगिऱोम्। मेलुम् इन्द (कीदा) सास्तिरम् मुऴुवदिलुम् उबदेसित्तदु मुडिक् कुम् पिरगरणत्तिल् "समासेऩैव कौन्देय निष्टा ञाऩस्य या परा”) ऎऩ्ऱ इडत्तिल् विसेषमाग(विळक्कमाग) तॆरिविक्किऱेऩ्। इङ्गु विस्तारमाग विळक्कियदु पोदुम् ऎऩ्ऱु मुडिक्किऱार्।
+
+</details>
+
+</details>
+
+सर्व-शास्त्रार्थोपसंहार-प्रकरणे च समासेनैव कौन्तेय निष्ठा ज्ञानस्य या परा (गीता 18।50) इत्य्-अत्र विशेषतः दर्शयिष्यामः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And, in the context dealing with the conclusion of the purport of the whole Scripture, we shall explain this elaborately under the verse, '…in brief indeed, O son of Kunti,…which is the supreme consummation of Knowledge' (ibid. 50) It is needless here to expatiate further, Hence we conclude.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा सामसेनैव कौन्तेय निष्ठा ज्ञानस्य या परा इस श्लोकके अर्थमें विशेषरूपसे दिखायेंगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानिनो ज्ञान-निष्ठायामेवाधिकारो निष्ठान्तरे त्वज्ञस्यैवेत्य् उपसंहार-प्रकरणे विशेषतो भविष्यतीत्याह -- सर्वेति। तदेवानुक्रामति -- **समासेनेति।**
+
+</details>
+
+</details>
+
+अलम् इह बहु-प्रपञ्चनेन; इति उपसंह्रियते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+बस; यहाँ अब और अधिक विस्तारकी आवश्यकता नहीं है; इसलिये उपसंहार किया जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+जीव-ब्रह्मणोर् ऐक्याभ्युपगमे न किंचिदवद्यमित्युपसंहरति -- **अलम् इति।**
+
+</details>
+
+</details>
+
+इदं शरीरम् (गीता13।1) इत्यादि-श्लोकोपदिष्टस्य क्षेत्राध्यायार्थस्य संग्रहश्लोकः अयम् उपन्यस्य ते तत् क्षेत्रं यच् च (गीता 13।3) इत्यादि; व्याचिख्यासितस्य हि अर्थस्य संग्रहोपन्यासः न्याय्यः इति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The next verse, '(Hear about)…what that field is,' etc., summarizing the purport of the chapter dealing with the 'field' taught in the verses begining from 'This body…'etc., is being presented.  For it is proper to introduce briefly the subject-matter that is sought to be explained.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥13.3॥ एवं श्लोक-द्वयं व्याख्याय श्लोकान्तरम् अवतारयति -- **इदम् इति।** कुत्र संग्रहोक्तिरुपयुज्यते -- तत्राह -- **व्याचिख्यासितस्येति।** प्रतिपत्ति-सौकर्यार्थं संग्रहोक्तिरर्थवतीत्यर्थः।  
+वक्ष्यमाणे ऽर्थे श्रोतुर् मनः-समाधानार्थं सूत्रित-वाक्यार्थोपाय-विवरण-प्रतिज्ञामभिप्रेत्याह -- **यन् निर्दिष्टम् इति।** इदं शरीरम् इति यन् निर्दिष्टं तच्छरीरं तच्छब्देन परामृशति प्रकृतार्थत्वात्तस्येति योजना।  
+तत्क्षेत्रं ज्ञातव्यम् इत्य् अध्याहारः।  
+यच् चेति येन रूपेण रूपवद् इति तद् एव क्षेत्रं विशेष्यते।  
+तस्य क्षेत्रस्य स्वकीया धर्मा जन्मादयस्तैर्विशिष्टस्य ज्ञेयत्वे हेयत्वं फलति।  
+  
+चशब्द-पञ्चकस्येतरेतर-समुच्चयार्थत्वम् आह -- **चशब्द इति।** विकारित्वेनापि हेयत्वं सूचयति -- **यद् विकारीति।** यत् कार्यं तत् सर्वं यस्माद् उत्पद्यते तत्-कारणत्वाज् ज्ञातव्यम् इत्य् आह -- **यत इति।** क्षेत्रम् इव क्षेत्रज्ञं ज्ञातव्यं दर्शयति -- **स** **चेति।** स ज्ञातव्य इति संबन्धः। चक्षुराद्य्-उपाधि-कृतदृष्ट्यादि-शक्ति-वशात्  
+तस्य ज्ञातव्यत्वं सूचयति -- **यत् प्रभाव इति।** तेनोक्तेन प्रभावेण तस्य ज्ञातव्यतेति शेषः।  
+कथं यथाविशेषितं क्षेत्रं क्षेत्रज्ञो वा शक्यो ज्ञातुम् इत्य् आशङ्क्य  
   
 भगवद्-वाक्याद् इत्याह -- **तद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(“इदम् सरीरम्”) मुदलिय सुलोगङ्गळिल् उबदेसिक्कप्पट्ट क्षेत्तिर अत्याय अर्त्तत्तिऩुडैय सुरुक्कमाग"तत् क्षेत्रम् यत्स”) ऎऩ्बदु मुदलिय स्लोगङ्गळिल् ऎडुत्तुरैक्कप्पट्टदु। एऩ् ऎऩिल् ऎन्द अर्त्तत्तै विस्तारमाग विळक्क वेण्डुमो अदै मुदलिल् सुरुक्कमागक् कूऱवेण्डुम् ऎऩ्ऱ नियायत्तिऩाल् ऎऩ्ऱु -
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.3॥ तम् एवं-लक्षणमुपाधितो निष्कृष्टं क्षेत्रज्ञं चात्क्षेत्रमपि मां
-परमेश्वरमेवोभय-रूपेण सन्तं विद्धि।  
-तत्त्वमस्य् अहं ब्रह्मास्मि ब्रह्मैवेदं
-सर्वं सर्वं खल्व् इदं ब्रह्म इति शास्त्रात्।  
-यस्माद् उभयात्माहं
-तस्मात् क्षेत्र-क्षेत्र-ज्ञयोर् यज्-ज्ञानं क्षेत्रस्य बाध्यत्वेन
-क्षेत्रज्ञस्य सर्व-बाधावधिभूतत्वेन च यज्-ज्ञानम् आपरोक्ष्येण
-तत्त्व-निश्चयस्तदेव ज्ञानं मम मद्-विषयं सम्यग्-ज्ञानं एतयोर् एव ज्ञानं
-ब्रह्म-ज्ञानम् इति मतं निश्चितं ब्रह्म-विद्भिःनेह नानास्ति किंचन इति
-क्षेत्रस्य बाधात्नान्योतो ऽस्ति द्रष्टा इति क्षेत्रज्ञाद् अन्यस्य
-द्रष्टुर् निषेधाच्च।  
-यद्यपि सर्वस्य ब्रह्माभिन्नत्वाद् यत् किञ्चिद् अपि ज्ञानं
-तत्सर्वं ब्रह्म-विषयम् एव भवति।  
-तथापि रज्जुं सर्पात्मना पश्यतो न तु
-रज्जु-विषयं सर्प-विषयं वा सम्यग्-ज्ञानम् अस्ति।  
-नापि तस्य ज्ञानस्य
-रज्जु-व्यतिरेकेण विषयान्तरं वास्तवम् अस्ति।  
-किंतु यदा सर्प-बाधेन
-रज्जु-तत्त्वम् अधिगच्छति तदैव सर्पं मिथ्यायम् इति सम्यग्-जानाति रज्जुं च।
-तद्वदिहाप्युभय-विदेव सम्यग्-ज्ञानीत्य् अर्थः।  
-नह्य् अन्यतरस्य तत्त्वे ज्ञाते
-कृतकृत्यतास्ति।  
-न हि साङ्ख्यो निर्विशेषात्मविद् अपि प्रपञ्चमबाधमानः
-शून्य-वादी वा प्रपञ्चं तुच्छत्वेन पश्यन्नधिष्ठानं ब्रह्म नास्तीति
-ब्रुवाणः कृतकृत्यो भवतीति वक्तुं युक्तम्।  
+॥13.3॥ तम् एवं-लक्षणमुपाधितो निष्कृष्टं क्षेत्रज्ञं चात्क्षेत्रमपि मां परमेश्वरमेवोभय-रूपेण सन्तं विद्धि।  
+तत्त्वमस्य् अहं ब्रह्मास्मि ब्रह्मैवेदं सर्वं सर्वं खल्व् इदं ब्रह्म इति शास्त्रात्।  
+यस्माद् उभयात्माहं तस्मात् क्षेत्र-क्षेत्र-ज्ञयोर् यज्-ज्ञानं क्षेत्रस्य बाध्यत्वेन क्षेत्रज्ञस्य सर्व-बाधावधिभूतत्वेन च यज्-ज्ञानम् आपरोक्ष्येण तत्त्व-निश्चयस्तदेव ज्ञानं मम मद्-विषयं सम्यग्-ज्ञानं एतयोर् एव ज्ञानं ब्रह्म-ज्ञानम् इति मतं निश्चितं ब्रह्म-विद्भिःनेह नानास्ति किंचन इति क्षेत्रस्य बाधात्नान्योतो ऽस्ति द्रष्टा इति क्षेत्रज्ञाद् अन्यस्य द्रष्टुर् निषेधाच्च।  
+यद्यपि सर्वस्य ब्रह्माभिन्नत्वाद् यत् किञ्चिद् अपि ज्ञानं तत्सर्वं ब्रह्म-विषयम् एव भवति।  
+तथापि रज्जुं सर्पात्मना पश्यतो न तु रज्जु-विषयं सर्प-विषयं वा सम्यग्-ज्ञानम् अस्ति।  
+नापि तस्य ज्ञानस्य रज्जु-व्यतिरेकेण विषयान्तरं वास्तवम् अस्ति।  
+किंतु यदा सर्प-बाधेन रज्जु-तत्त्वम् अधिगच्छति तदैव सर्पं मिथ्यायम् इति सम्यग्-जानाति रज्जुं च। तद्वदिहाप्युभय-विदेव सम्यग्-ज्ञानीत्य् अर्थः।  
+नह्य् अन्यतरस्य तत्त्वे ज्ञाते कृतकृत्यतास्ति।  
+न हि साङ्ख्यो निर्विशेषात्मविद् अपि प्रपञ्चमबाधमानः शून्य-वादी वा प्रपञ्चं तुच्छत्वेन पश्यन्नधिष्ठानं ब्रह्म नास्तीति ब्रुवाणः कृतकृत्यो भवतीति वक्तुं युक्तम्।  
 अतो द्वयोर् अपि तत्त्वं बोध्यम् एव।
+
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥13.3॥ एवं दृश्यानां दुःखादीनाम् अनात्म-धर्मत्व-सिद्धये द्रष्टारं
-शरीराद्य्वतिरिक्तं प्रदर्श्य किम् एतावन् मात्रेण ज्ञानेन ज्ञातव्यौ
-एतावन्मात्रेणऐव ज्ञानेन मोक्षस्य साङ्ख्याभिमतत्वाद् इत्याशङ्का निरासायात्मनः
-सर्व-देहेष्व् ऐक्योक्ति-पूर्वकं स्वेन परमार्तेनाक्षरेण पर-ब्रह्मणा भेदं
-दर्शयति -- क्षेत्रज्ञं चापीति।  
-क्षेत्रज्ञं क्षेत्रज्ञातारं
-दृश्यात् क्षेत्राच् छरीरान् निष्कृष्टं द्रष्टारम्।  
-चापीति निपातौ
-जीवस्याक्षरत्व-ज्ञानस्य शरीराद् अन्यत्वाज्ञानेन समुच्चायार्थौ भिन्नकमौ।  
-न
-साङ्ख्य-वद् दृश्याद् अन्यम् एव क्षेत्रज्ञं विद्धि जानीहि किंतु मां मद-भिन्नं चापि
-क्षेत्र-ज्ञं विद्धीति संबन्धः।  
-यद् वा चकारः क्षेत्रज्ञ-ज्ञानं समुच्चिनोति।
-अपिरेवार्थः।  
-सर्व-क्षेत्रेषु द्रष्टारं क्षेत्र-ज्ञमन्यं विद्धि तं च
-माम-संसारिणं परमेश्वरम् एव विद्धीत्यर्थः।  
-सर्व-क्षेत्रेषु यः क्षेत्रे ज्ञः
-ब्रह्मादि-स्तम्बपर्यन्तानेकक्षेत्रोपाधि-प्रविभक्तस् तं निरस्त-समस्तोपाधिमेदं
-सदसद्-आदि-शब्द-प्रत्यया गोचरं मां विद्धीत्य् अभिप्रायः।  
-यथा
-भरतवंशोद्भवत्वाद् भारतस्त्वं तथा मयि कल्पितः क्षेत्रज्ञो ऽहमेवेति
-ध्वनयन् संबोधयति -- भारतेति।  
-उत्तम-वंश्यत्वाद् एतज्ज्ञातुं योग्यो ऽसीति वा
-संबोध-नाशयः।  
-नन्व् एतत् किम्-अर्थं ज्ञातव्यम् इत्य् अपेक्षायां
-मोक्षानन्य-साधन-सम्यग्-ज्ञानत्वेन मद्-अभिप्रेतत्वाद् इत्याह -- क्षेत्रेति।
-यस्माद् दृश्य-द्रष्टृ-प्रत्यगभिन्न-परमात्म-याथात्म्य-व्यतिरेकेण
-ज्ञान-गोचरस्यावशिष्टस्यान्यस्यासत्वात्
-क्षेत्र-क्षेत्रज्ञयोर् ज्ञेय-भूतयोर् यज्ज्ञानं क्षेत्रमात्मनि कल्पितं दृश्यं
-क्षेत्रज्ञश् च परमेश्वराभिन्नः प्रत्यग्-आत्मा तौ क्षेत्र-क्षेत्रज्ञौ येन
-ज्ञानेन गोचरी-क्रियेते तज्-ज्ञानं सम्यग्-ज्ञानम् इति मम वासुदेवस्य
-परमेश्वरस्य विष्णोः शास्त्रयोनेभिप्रेतमित्यर्थः।  
-ननु जीवेश्वरयोर् एकत्वे
-सर्व-क्षेत्रेष्व् एक ईश्वरो नान्यस् तद्य्वतिरिक्तो भोक्तेति
-जीवस्येश्वरेन्तर्भावो न वक्तुं शक्यः।  
-संसारालम्बनस्य
-जीवस्येश्वराद् अन्यस्याभावे संसारस्य निरालम्बनत्वानुपपत्त्या परस्यैव
-संसारित्व-प्रसङ्गात्।  
-संसाररिणि जीवे ईश्वरस्यान्तर्भावो ऽपि न शक्यते
-वक्तुम्।  
-संसारिणोऽन्यस्याभावात् तस्य चापहतपाप्मत्वादि-गुणकस्य
-विपरीत-गुणकत्वेन ग्रहणानुपत्त्या संसारित्वस्यानिष्टत्वेन
-संसाराभाव-प्रसङ्गात्।  
+॥13.3॥ एवं दृश्यानां दुःखादीनाम् अनात्म-धर्मत्व-सिद्धये द्रष्टारं शरीराद्य्वतिरिक्तं प्रदर्श्य किम् एतावन् मात्रेण ज्ञानेन ज्ञातव्यौ एतावन्मात्रेणऐव ज्ञानेन मोक्षस्य साङ्ख्याभिमतत्वाद् इत्याशङ्का निरासायात्मनः सर्व-देहेष्व् ऐक्योक्ति-पूर्वकं स्वेन परमार्तेनाक्षरेण पर-ब्रह्मणा भेदं दर्शयति -- क्षेत्रज्ञं चापीति।  
+क्षेत्रज्ञं क्षेत्रज्ञातारं दृश्यात् क्षेत्राच् छरीरान् निष्कृष्टं द्रष्टारम्।  
+चापीति निपातौ जीवस्याक्षरत्व-ज्ञानस्य शरीराद् अन्यत्वाज्ञानेन समुच्चायार्थौ भिन्नकमौ।  
+न साङ्ख्य-वद् दृश्याद् अन्यम् एव क्षेत्रज्ञं विद्धि जानीहि किंतु मां मद-भिन्नं चापि क्षेत्र-ज्ञं विद्धीति संबन्धः।  
+यद् वा चकारः क्षेत्रज्ञ-ज्ञानं समुच्चिनोति। अपिरेवार्थः।  
+सर्व-क्षेत्रेषु द्रष्टारं क्षेत्र-ज्ञमन्यं विद्धि तं च माम-संसारिणं परमेश्वरम् एव विद्धीत्यर्थः।  
+सर्व-क्षेत्रेषु यः क्षेत्रे ज्ञः ब्रह्मादि-स्तम्बपर्यन्तानेकक्षेत्रोपाधि-प्रविभक्तस् तं निरस्त-समस्तोपाधिमेदं सदसद्-आदि-शब्द-प्रत्यया गोचरं मां विद्धीत्य् अभिप्रायः।  
+यथा भरतवंशोद्भवत्वाद् भारतस्त्वं तथा मयि कल्पितः क्षेत्रज्ञो ऽहमेवेति ध्वनयन् संबोधयति -- भारतेति।  
+उत्तम-वंश्यत्वाद् एतज्ज्ञातुं योग्यो ऽसीति वा संबोध-नाशयः।  
+नन्व् एतत् किम्-अर्थं ज्ञातव्यम् इत्य् अपेक्षायां मोक्षानन्य-साधन-सम्यग्-ज्ञानत्वेन मद्-अभिप्रेतत्वाद् इत्याह -- क्षेत्रेति। यस्माद् दृश्य-द्रष्टृ-प्रत्यगभिन्न-परमात्म-याथात्म्य-व्यतिरेकेण ज्ञान-गोचरस्यावशिष्टस्यान्यस्यासत्वात् क्षेत्र-क्षेत्रज्ञयोर् ज्ञेय-भूतयोर् यज्ज्ञानं क्षेत्रमात्मनि कल्पितं दृश्यं क्षेत्रज्ञश् च परमेश्वराभिन्नः प्रत्यग्-आत्मा तौ क्षेत्र-क्षेत्रज्ञौ येन ज्ञानेन गोचरी-क्रियेते तज्-ज्ञानं सम्यग्-ज्ञानम् इति मम वासुदेवस्य परमेश्वरस्य विष्णोः शास्त्रयोनेभिप्रेतमित्यर्थः।  
+ननु जीवेश्वरयोर् एकत्वे सर्व-क्षेत्रेष्व् एक ईश्वरो नान्यस् तद्य्वतिरिक्तो भोक्तेति जीवस्येश्वरेन्तर्भावो न वक्तुं शक्यः।  
+संसारालम्बनस्य जीवस्येश्वराद् अन्यस्याभावे संसारस्य निरालम्बनत्वानुपपत्त्या परस्यैव संसारित्व-प्रसङ्गात्।  
+संसाररिणि जीवे ईश्वरस्यान्तर्भावो ऽपि न शक्यते वक्तुम्।  
+संसारिणोऽन्यस्याभावात् तस्य चापहतपाप्मत्वादि-गुणकस्य विपरीत-गुणकत्वेन ग्रहणानुपत्त्या संसारित्वस्यानिष्टत्वेन संसाराभाव-प्रसङ्गात्।  
 न च प्रसङ्ग-द्वयम् अपीष्टम् इति वाच्यम्।  
-संसार-भावेतयोर् अन्यः
-पिप्पलं स्वाद्व् अत्ति इत्यादि-बन्ध-शास्त्रस्य,  
-तद्धेतुकर्म-विषयक-कर्म-काण्डस्य
-चानर्थ-क्यापत्तेः ईश्वराश्रिते च संसारे अनश्रन्नन्यो अभिचाकशीत
-इतीश्वरासंसारित्व-बोधकस्य शास्त्रस्य मोक्ष-तद्धेतुज्ञान-प्रतिपादकस्य च
-ज्ञान-काण्डस्य वैयर्थ्य-प्रसङ्गाच् च।  
-किचं प्रत्यक्षादि-विरोधाद् अपि
-संसार-भाव-प्रसङ्गस्यानिष्टत्वं सुख-दुःख–तद्धेतुलक्षणस्य संसारस्य
-प्रत्यक्षेणोपलभ्यमानत्वात्।  
-संसारः विचित्र-हेतुकः विचित्र-कार्यत्वात्
-प्रासादादिवदित्य् अनुमानाच् च संसाराभाव-प्रसङ्गस्यानिष्टत्वं
-तस्माद् आत्मेश्वरैकत्वम् अनुपपत्ति-ग्रस्तत्वान्न युक्तम्।  
-अपि च
-जीवेश्वरयोर् ऐक्यम् एव न संभवति परोक्षापरोक्षत्वादि-विरुद्ध-धर्मवत्त्वात्
-ईश्वराद् भिन्नो ऽहं कर्ता भोक्ता चेति सर्व-प्रमाणोपजीव्येन ज्येष्ठेन
-प्रत्यक्षेण गहीतस्य प्रत्ययस्य वाक्य-प्रमाण-जन्य-ज्ञानेन बाधा-योगाच् च।
-तस्मात् क्षेत्र-ज्ञं तापि मां विद्धीत्यादि-वदतो भगवतो नात्मेश्वरैकत्व-बोधने
-तात्पर्यं किंतु प्रतिमादिषु विष्ण्व्-आदि-दर्शनम् इव क्षेत्रज्ञे
-मद्-दृष्टिर् विधेयेति चेन्न।  
-ज्ञानाज्ञानयोः स्वरु-पतः
-फलतश्चान्यत्वोपपत्त्या जीवेश्वरयोरैक्येऽप्यज्ञान-कृतं संसारित्वं
-ज्ञान-कृतम् असंसारित्वम् इति विभागेनानुपपत्त्य्-अभावात् विरुद्ध-धर्माणां
-ब्रह्मण्य् अध्यस्तत्वात् शुद्ध-चैतन्ययोर् अभेदस्याविरुद्धत्वाच् च।  
-तथा च दूरम् एते
-विपरीते विषूची अविद्या या च विद्येति ज्ञाता।  
-विद्याभीप्सितं नचिकेतसं
-मन्ये न त्वा कामा बहवो लोलुपन्तः।  
-श्रेयश् च प्रेयश् च मनुष्यमेतस्तौ
-संपरीत्य विविनक्ति धीरः।  
-श्रेयो हि धीरो ऽभिप्रेयसो वृणीते प्रेयो मन्दो
-योग-क्षेमादृणीते इति श्रुतिभ्यां स्वरु-पतः फलतश् च विलक्षणत्वेन
-विद्याविद्ये निर्दिष्टे।  
-दूरं दूरेण महा-तन्तरेण विपरीते
-विवेका-विवेकात्मत्वात् तमः-प्रकाशवत् परस्पर-व्यावृत्तात्मिके विषूची विषूच्यौ
-नाना-गती बन्ध-मोक्ष-हेतुत्वाद् भिन्न-फले।  
+संसार-भावेतयोर् अन्यः पिप्पलं स्वाद्व् अत्ति इत्यादि-बन्ध-शास्त्रस्य,  
+तद्धेतुकर्म-विषयक-कर्म-काण्डस्य चानर्थ-क्यापत्तेः ईश्वराश्रिते च संसारे अनश्रन्नन्यो अभिचाकशीत इतीश्वरासंसारित्व-बोधकस्य शास्त्रस्य मोक्ष-तद्धेतुज्ञान-प्रतिपादकस्य च ज्ञान-काण्डस्य वैयर्थ्य-प्रसङ्गाच् च।  
+किचं प्रत्यक्षादि-विरोधाद् अपि संसार-भाव-प्रसङ्गस्यानिष्टत्वं सुख-दुःख–तद्धेतुलक्षणस्य संसारस्य प्रत्यक्षेणोपलभ्यमानत्वात्।  
+संसारः विचित्र-हेतुकः विचित्र-कार्यत्वात् प्रासादादिवदित्य् अनुमानाच् च संसाराभाव-प्रसङ्गस्यानिष्टत्वं तस्माद् आत्मेश्वरैकत्वम् अनुपपत्ति-ग्रस्तत्वान्न युक्तम्।  
+अपि च जीवेश्वरयोर् ऐक्यम् एव न संभवति परोक्षापरोक्षत्वादि-विरुद्ध-धर्मवत्त्वात् ईश्वराद् भिन्नो ऽहं कर्ता भोक्ता चेति सर्व-प्रमाणोपजीव्येन ज्येष्ठेन प्रत्यक्षेण गहीतस्य प्रत्ययस्य वाक्य-प्रमाण-जन्य-ज्ञानेन बाधा-योगाच् च। तस्मात् क्षेत्र-ज्ञं तापि मां विद्धीत्यादि-वदतो भगवतो नात्मेश्वरैकत्व-बोधने तात्पर्यं किंतु प्रतिमादिषु विष्ण्व्-आदि-दर्शनम् इव क्षेत्रज्ञे मद्-दृष्टिर् विधेयेति चेन्न।  
+ज्ञानाज्ञानयोः स्वरु-पतः फलतश्चान्यत्वोपपत्त्या जीवेश्वरयोरैक्येऽप्यज्ञान-कृतं संसारित्वं ज्ञान-कृतम् असंसारित्वम् इति विभागेनानुपपत्त्य्-अभावात् विरुद्ध-धर्माणां ब्रह्मण्य् अध्यस्तत्वात् शुद्ध-चैतन्ययोर् अभेदस्याविरुद्धत्वाच् च।  
+तथा च दूरम् एते विपरीते विषूची अविद्या या च विद्येति ज्ञाता।  
+विद्याभीप्सितं नचिकेतसं मन्ये न त्वा कामा बहवो लोलुपन्तः।  
+श्रेयश् च प्रेयश् च मनुष्यमेतस्तौ संपरीत्य विविनक्ति धीरः।  
+श्रेयो हि धीरो ऽभिप्रेयसो वृणीते प्रेयो मन्दो योग-क्षेमादृणीते इति श्रुतिभ्यां स्वरु-पतः फलतश् च विलक्षणत्वेन विद्याविद्ये निर्दिष्टे।  
+दूरं दूरेण महा-तन्तरेण विपरीते विवेका-विवेकात्मत्वात् तमः-प्रकाशवत् परस्पर-व्यावृत्तात्मिके विषूची विषूच्यौ नाना-गती बन्ध-मोक्ष-हेतुत्वाद् भिन्न-फले।  
 के ते इत्य् अत आह।  
-अविद्या या च
-विद्येति।  
-ज्ञातागता पण्डितैस् तत्र विद्याभीप्सितं विद्यार्थिनं नचिकेतसं
-त्वा त्वामहं मन्ये।  
-यस्मादाविद्वद् विप्रलोभनः कामा अप्सरः-प्रभृतयो बहवो ऽपि
-त्वां न लोलुपन्तः श्रेयो-मार्गाद् विच्छेदं  
-न कृतवन्तः साधनतः फलतश् च
-मन्द-बुद्धीनां दुर्विवेकरुपत्वात्।  
-व्यामिश्री-भूते इव श्रेयश् च प्रेयश् च
-मनुष्यं आ इतः प्राप्नुतः।  
-अतो हंस इवाम्भसः पयस्तौ श्रेयः-प्रेयः पदार्थौ
-संपरीत्य सम्यक् परिगम्य मन-सालोक्य  
-धीरो धीमान् गुरुलाघवं विवनक्ति
-पृथक्-करोति विविच्य च धीरः श्रेयो हि श्रेयो मोक्ष-लक्षणमेवाभिवृणीते
-प्रेयसोऽम्यर्हितत्वात्।  
-यस् तु मन्दो ऽल्पबुद्धिः
-सदसद्-विवेकासामर्थ्याद् योग-क्षेमात् योग-क्षेम-निमित्तं
-शरीराद्य्-उपचय-रक्षण-निमित्तं प्रेयः  
-पशु-पुत्रादि-लक्षणं वृणीते इति
-श्रुत्योर् अर्थः।  
-किंचद्वाविमावथ पन्थानौ इत्यादि-वदता वेद-व्यासेनात्र च
-निष्ठाद्वयं दर्शयता भगवता ते विलक्षणो ऽभिहिते।  
-अत्राविद्या च
-संसार-हेतु-भूता सहकार्येण मोक्ष-हेतु-भूतया विद्यया हातव्येति
-श्रुति-स्मृति-न्यायेभ्यो ऽवगम्यते।  
-तथाच श्रुतयःइह चेदवेदीदथ सत्यम् अस्ति
-न चेद् इहावेदीन् महती विनष्टिःतमेवं विद्वान् अमृत इह भवतितम् एव
-विदत्वा ऽतिमृत्युम् एति नान्यः पन्था विद्यते ऽयनाय विद्वान् न विबेति
-कुतश्चनउदरमन्तरं कुरुते अथ तस्य भयं भवतिमृत्योः स मृत्युम् आप्नोति य इह
-नानेव पश्यतिअविद्यायाम् अन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः।
-दंद्रम्यमाणाः परियन्ति मूढा अन्धेनैव नीयमाना यथान्धाःअसूर्या नाम ते लोका
-अन्धेन तमसावृताः।  
-तांस्ते प्रेत्याभिगच्छन्ति ये केचात्महनो जनाःतरति
-शोकम् आत्मवित्ब्रह्माविद् आप्नोति  
-परम्ब्रह्म वेद ब्रह्मैव
-भवतिअन्योऽसावन्यो ऽहमस्मीति न सवेद यथा गशुरेव स देवानाम्आत्मवित् यः स इदं
-सर्वं भवतिभिद्यते हृदय-ग्रन्थिश्छिद्यन्ते सर्व-संशयाः।  
-क्षीयन्ते चास्य
-कर्माणि तस्मिन् दृष्टे परावरे।  
+अविद्या या च विद्येति।  
+ज्ञातागता पण्डितैस् तत्र विद्याभीप्सितं विद्यार्थिनं नचिकेतसं त्वा त्वामहं मन्ये।  
+यस्मादाविद्वद् विप्रलोभनः कामा अप्सरः-प्रभृतयो बहवो ऽपि त्वां न लोलुपन्तः श्रेयो-मार्गाद् विच्छेदं  
+न कृतवन्तः साधनतः फलतश् च मन्द-बुद्धीनां दुर्विवेकरुपत्वात्।  
+व्यामिश्री-भूते इव श्रेयश् च प्रेयश् च मनुष्यं आ इतः प्राप्नुतः।  
+अतो हंस इवाम्भसः पयस्तौ श्रेयः-प्रेयः पदार्थौ संपरीत्य सम्यक् परिगम्य मन-सालोक्य  
+धीरो धीमान् गुरुलाघवं विवनक्ति पृथक्-करोति विविच्य च धीरः श्रेयो हि श्रेयो मोक्ष-लक्षणमेवाभिवृणीते प्रेयसोऽम्यर्हितत्वात्।  
+यस् तु मन्दो ऽल्पबुद्धिः सदसद्-विवेकासामर्थ्याद् योग-क्षेमात् योग-क्षेम-निमित्तं शरीराद्य्-उपचय-रक्षण-निमित्तं प्रेयः  
+पशु-पुत्रादि-लक्षणं वृणीते इति श्रुत्योर् अर्थः।  
+किंचद्वाविमावथ पन्थानौ इत्यादि-वदता वेद-व्यासेनात्र च निष्ठाद्वयं दर्शयता भगवता ते विलक्षणो ऽभिहिते।  
+अत्राविद्या च संसार-हेतु-भूता सहकार्येण मोक्ष-हेतु-भूतया विद्यया हातव्येति श्रुति-स्मृति-न्यायेभ्यो ऽवगम्यते।  
+तथाच श्रुतयःइह चेदवेदीदथ सत्यम् अस्ति न चेद् इहावेदीन् महती विनष्टिःतमेवं विद्वान् अमृत इह भवतितम् एव विदत्वा ऽतिमृत्युम् एति नान्यः पन्था विद्यते ऽयनाय विद्वान् न विबेति कुतश्चनउदरमन्तरं कुरुते अथ तस्य भयं भवतिमृत्योः स मृत्युम् आप्नोति य इह नानेव पश्यतिअविद्यायाम् अन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः। दंद्रम्यमाणाः परियन्ति मूढा अन्धेनैव नीयमाना यथान्धाःअसूर्या नाम ते लोका अन्धेन तमसावृताः।  
+तांस्ते प्रेत्याभिगच्छन्ति ये केचात्महनो जनाःतरति शोकम् आत्मवित्ब्रह्माविद् आप्नोति  
+परम्ब्रह्म वेद ब्रह्मैव भवतिअन्योऽसावन्यो ऽहमस्मीति न सवेद यथा गशुरेव स देवानाम्आत्मवित् यः स इदं सर्वं भवतिभिद्यते हृदय-ग्रन्थिश्छिद्यन्ते सर्व-संशयाः।  
+क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे।  
 यदा चर्मवद् आकाशं वेष्टयिष्यन्ति मानवाः।  
-तदा
-देवम् अविज्ञाय दुःखस्यान्तो भविष्यति इत्य्-आद्याः सहस्त्रशः।
-स्मृतयश्चअज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति  
-जन्तवः-अन्यथा सन्तम् आत्मानं
-योऽन्यथा प्रतिद्यते।  
-किं तेन न कुतं पापं चौरेणात्मापहारिणा-ज्ञानेन तु
-तद् अज्ञानं येषां नाशितम् आत्मनः।  
+तदा देवम् अविज्ञाय दुःखस्यान्तो भविष्यति इत्य्-आद्याः सहस्त्रशः। स्मृतयश्चअज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति  
+जन्तवः-अन्यथा सन्तम् आत्मानं योऽन्यथा प्रतिद्यते।  
+किं तेन न कुतं पापं चौरेणात्मापहारिणा-ज्ञानेन तु तद् अज्ञानं येषां नाशितम् आत्मनः।  
 तेषामादित्यवज्-ज्ञानं प्रकाशयति तत्-परं।  
-इहैव
-तैर्जितः सर्गो येषां साम्ये स्थितं मनः।  
-समं पश्यन् हि सर्वत्र इत्य्-आद्याः
-अनर्थ-निवृत्तिर् ज्ञान-फलम् अनर्थ-प्राप्तिर् अज्ञानफलमित्य् एतद् अन्वय-व्यतिरेक-न्यायाद् अपि
-सिध्यति।  
-तद् उक्तं पुरोणेसर्पान् कुशाग्राणि तथोदपानं ज्ञात्वा मनुष्याः
-परिवर्जयन्ति।  
-अज्ञानतस् तं च पतन्ति केचिज्ज्ञाने फलं पश्य यथा विशिष्टम्
-इति।  
+इहैव तैर्जितः सर्गो येषां साम्ये स्थितं मनः।  
+समं पश्यन् हि सर्वत्र इत्य्-आद्याः अनर्थ-निवृत्तिर् ज्ञान-फलम् अनर्थ-प्राप्तिर् अज्ञानफलमित्य् एतद् अन्वय-व्यतिरेक-न्यायाद् अपि सिध्यति।  
+तद् उक्तं पुरोणेसर्पान् कुशाग्राणि तथोदपानं ज्ञात्वा मनुष्याः परिवर्जयन्ति।  
+अज्ञानतस् तं च पतन्ति केचिज्ज्ञाने फलं पश्य यथा विशिष्टम् इति।  
 इह जीवद्-अवस्थायाम्।  
 चेच्छब्देन विद्योदयतौर्लम्यं द्योत्यते।  
-अवेदीदहं
-ब्रह्मेति ज्ञातवान्।  
-अथ ज्ञानानन्तरम् एव सत्यम् अवितथम् अबाध्यं कैवल्यम् अस्ति
-स्यात्।  
-न चेदिहावेदीत् इह चेन्न विजानीयात् तर्हि महती विनष्टिः
-जन्म-मरणादिल क्षणा संसृतिर् अस्ति।  
-तम् एव परमात्मानम् एव विदत्वा ज्ञात्वा
-विदत्वैवेति वा अतिमृत्युम् एति मृत्युम् अत्येति अतिक्रामति मुच्यते।  
-अयनाय
-मोक्षाय।  
+अवेदीदहं ब्रह्मेति ज्ञातवान्।  
+अथ ज्ञानानन्तरम् एव सत्यम् अवितथम् अबाध्यं कैवल्यम् अस्ति स्यात्।  
+न चेदिहावेदीत् इह चेन्न विजानीयात् तर्हि महती विनष्टिः जन्म-मरणादिल क्षणा संसृतिर् अस्ति।  
+तम् एव परमात्मानम् एव विदत्वा ज्ञात्वा विदत्वैवेति वा अतिमृत्युम् एति मृत्युम् अत्येति अतिक्रामति मुच्यते।  
+अयनाय मोक्षाय।  
 उदरम् अत्यल्पम् अपि।  
-अविद्यायाम् अन्तरे मध्ये धनी-भूत इव तमसि वर्तमानाः
-पुत्र-धनादितृष्णापश-शतैर् आवेष्ठ्यमानाः स्वयं धीरा धीमन्तो
-नत्वन्यैर्धीरत्वेनाभिमता अपण्डितमात्मानं पण्डितं शास्त्र-कुशलं मन्यमाना
-ये एतादृशास् ते दं-द्रम्यमाणा अत्यन्तं कुटिलामनेकुरुपां गतिं गच्छन्तः
-परियन्ति जरा-मरणादि-दुःखे परिगच्छन्ति।  
+अविद्यायाम् अन्तरे मध्ये धनी-भूत इव तमसि वर्तमानाः पुत्र-धनादितृष्णापश-शतैर् आवेष्ठ्यमानाः स्वयं धीरा धीमन्तो नत्वन्यैर्धीरत्वेनाभिमता अपण्डितमात्मानं पण्डितं शास्त्र-कुशलं मन्यमाना ये एतादृशास् ते दं-द्रम्यमाणा अत्यन्तं कुटिलामनेकुरुपां गतिं गच्छन्तः परियन्ति जरा-मरणादि-दुःखे परिगच्छन्ति।  
 यतो मूढा अविवेकिनः।  
-तत्र
-दृष्टान्तः।  
-अन्धेनैव दृष्टि-हीनेनैव विषमे पथि नीयमाना यथान्धाः
-महान्तम् अनर्थं प्राप्नवन्ति तद्वद् इति कठिन-श्रुत्य्-अक्षरार्थः।  
-तथाच
-देहेन्द्रियाद्य्-अनात्मसु आत्म-बुद्धिमतो ऽज्ञस्य राग-द्वेषादि-प्रयुक्तस्य
-धर्माधर्मानुष्ठान-कर्तुः जन्म-मरणादि-लक्षण-संसार-भाक्त्वं
-देहेन्द्रियादि-व्यतिरिक्तात्म-दर्शिनो
-राग-द्वेषादि-प्रहाणापेक्ष-धर्माधर्म-प्रवृत्त्य्-उपशमात् मोक्ष-भाक्त्वं
-श्रतिस्मृति-न्यायाद् अवगतं न केनचित् वादिना कयाचिद् अपि युक्त्या वारयितुं
-शक्यम्।  
-एवंचोक्तप्रकारेण ज्ञानाज्ञानयोः स्वरु-पतः कार्यतश् च भेदे सति
-वस्तुतः क्षेत्रज्ञस्यैवेश्वरस्य
-सतो ऽविद्या-कृत-बुद्य्धाद्य्-उपाधि-मेदात् संसारित्वमाविद्यकम् आभास-रुपं
-प्रातिभासिकं सिध्यति।  
-यथा पुरः-स्थिते वस्तुतः
-स्थाणावविद्या-कृतेऽतस्मिंस्तद्वुद्धिलक्षणे पुरुष इति निश्चये जातेपि
-पुरुष-धर्मः शिरः-पाण्यादिमत्त्वं न स्थाणोर् भवति  
-तद् धर्मो वक्रत्वादिमत्त्वं
-वा न पुरुषस्य दृश्यते।  
-तथा देहाद्यनात्म-स्वात्मभाव-निश्चये ऽविद्या-कृते
-सर्व-जन्तु प्रसिद्धे जाते न चैतन्यं देहादि-धर्मो देहादेर् धर्मो न वा
-जाड्य-जरामरणादि-चैतन्यस्य।  
-ननु जाड्यादेर् अनात्म-धर्मत्वे ऽपि
-सुखादेर् आत्म-धर्मत्वं किं न,स्याद् इतिचेन्न।  
-कामः संकल्पो विचिकित्सा
-श्रद्धाऽश्रद्धा धृतिर् अधृतिर्ह्नीर्धीर्भीरित्येतत् सर्वं मनएव इति श्रुत्या
-विमतं सुख-दुःख-मोहात्मकत्वादिर् आत्मनो धर्मो न भवति।  
-अविद्या-कृतत्वाविशेषात्
-जराभृत्युवदिति युक्त्या च सुख-दुःखादीनाम् अनात्म-धर्मत्व-सिद्धेः।  
-ननु
-स्थाणु-पुरुषयोर् ज्ञेययोर् एव
-सतोर् ज्ञात्रा ऽविद्ययान्योन्यस्मिन्नध्यस् तत्वोद्देहात्मनोस् तु
-ज्ञेय-ज्ञात्रोरेवाध्यासात् दृष्टान्तदार्ष्टन्तिकयोर् वैषम्येण स्थाणौ
-पुरुषत्व-वदाविद्यकत्वं देहादेरयुक्तम्।  
-अध्यास-व्यापकस्योभयोर् ज्ञेयत्वस्य
-व्यावृत्त्या व्याप्यस्याध्यासस्यापि व्यावृत्तेः।  
-तस्माद् देह-धर्मो
-ज्ञेयो ऽपि सुखादिर् आत्मनो भवतीति चेदुच्यते।  
-अविद्या-ध्यासमात्रं हि
-दृष्टान्त-दार्ष्टान्तिकयोः साधर्म्यं विवक्षितं उभयोर् ज्ञेयत्वं तु
-नाध्यास-व्यापकम्।  
-स्वप्ने ज्ञातरि ज्ञेयाध्यास-दर्शनात् सुख-दुःखमोहेच्छदीनां
-देहादेः क्षेत्रस्य धर्माणाम् आत्म-धर्मत्वं चेत् तर्हि विशेष-हेत्व्-अभावाद् अचैतन्यं
-जरा-मरणादिकं चात्मनो दर्वारं स्यात्।  
-सुखादेरात् धर्मत्वाभावे तु विमतं
-सुखादिकमात्मधर्धो न भवति अविद्यारोपितत्वात् आगमापायित्वात्
-दृश्यत्वाज्जडत्वाज्जरादिवदित्यस्ति  
-हेतु-रतः-सुखादीनां क्षेत्र-धर्मत्वम् एव
-युक्तं नात्मधर्मत्वम्।  
-एवं च सर्व-क्षेत्रेष्व् अपि सतो भगवतः
-क्षेत्र-ज्ञात्मकस्येश्वरस्य संसारेण ज्ञेय-स्थेन ज्ञातर्य-विद्यारोपितेन
-ज्ञातुर् वस्तुतः स्पर्शाभावात्।  
-नन्व् अविद्यावत्त्वात् क्षेत्रज्ञस्य
-तद् अध्यस्तं संसारित्वाम् अपि स्वाभाविकं स्याद् इतिचेन्न।  
-तामसे आवरणात्मके
-तिमिरादि-दोषे सत्यग्रहणदेर् अविद्यात्रस्योपलब्धेर् विवेक-प्रकाशात्मके
-क्षेत्रज्ञे तामसत्वेनावरणात्मिकाया अविद्याया
-अभावेनाग्रहण-विपरीत-ग्रहण-संशयानाम् अप्य् अनुपपत्त्या तस्य
-स्वाभाविक-संसारित्वस्याभावात्।  
-नन्व् एवं तर्हि आत्मानं न जानामि
-मनुष्योऽहमित्यादि-प्रत्यय-दर्शनात्।  
-ज्ञातुर्धर्मो ऽविद्या तद् धर्मवत्वं च
-ज्ञातुः संसारित्वं तथाचेश्वर एव क्षेत्रज्ञो ऽसंसारी चेति
-विप्रतिषिद्धम् इतिचेन्न।  
-यतो यथा चक्षुषि तैमिरिकत्वादिदोषे सति
-विपरीत-ग्रहणादिकं दृश्यते दोषापगमे च न दृश्यते इत्य् अन्वय-व्यतिरेकाभ्यां
-निमित्त–नैमित्तिकं च करणस्य चक्षुषु एव न तु गृहीतृ-धर्मस्तथा
-सर्वत्राग्रहणादि-प्रत्ययास् तद्धेतवश् च दोषाः कस्यचित् करणस्यैव
-भवितुर्महन्ति।  
-तता चावरणाद्यात्मिकाविद्या अन्तःकरणस्य धर्मो न तु
-क्षेत्रज्ञस्य।  
-तथाचायं प्रयोगः -- निमित्त-नैमित्तिका ऽविद्या तत्त्वतो न
-ज्ञात-धर्मो दोषत्वात् तत्-कार्यत्वाद् वा तिमिरादि-दोषवत्
-तज्-जन्य-विपरीत-ग्रहण-बद्धा।  
-किंचाग्रहणादिस्तद्धेतुर्दोषश् च तत्त्वतो न
-ज्ञातृ-धर्मः ज्ञेयत्वात् प्रदीप-प्रकाशवत्।  
-यज्-ज्ञेयं तत्-स्वातिरिक्त-ज्ञेयं
-यथा प्रदीप-प्रकाश इति व्यापत्या ऽग्रहणादेर् अपि ज्ञेयत्वेन
-स्वातिरिक्त-ज्ञेयत्वावशयंभावात्।  
-ज्ञाता न ज्ञेय-धर्मवान् ज्ञातृत्वात् यथा
-देवदत्तो न स्व-ज्ञेयधटादिर् उपादिमान् सर्व-करण-वियोगे च कैवल्ये
-सर्व-वादिभिर् अविद्यादि-दोषत्त्वानभ्युपगमात्।  
-अविद्यादिस्त्त्वतो न
-ज्ञातृ-धर्मो व्यमिचारित्वात् स्थूलत्वकृशवत्दिवत्।  
-अपरिचाविद्यारात्मनो
-ज्ञातुर्धर्मः किमग्नयौष्णयवत्स्वाभाविकः किंवा आगन्तुकः।  
-नाद्यः
-स्वाभाविकेन धर्मेण कदाचिद् अपि वियोगाभावेनानिर्मोक्ष-प्रसङ्गात्।  
-आगन्तुको ऽपि
-किं स्वतः उत परतः।  
+तत्र दृष्टान्तः।  
+अन्धेनैव दृष्टि-हीनेनैव विषमे पथि नीयमाना यथान्धाः महान्तम् अनर्थं प्राप्नवन्ति तद्वद् इति कठिन-श्रुत्य्-अक्षरार्थः।  
+तथाच देहेन्द्रियाद्य्-अनात्मसु आत्म-बुद्धिमतो ऽज्ञस्य राग-द्वेषादि-प्रयुक्तस्य धर्माधर्मानुष्ठान-कर्तुः जन्म-मरणादि-लक्षण-संसार-भाक्त्वं देहेन्द्रियादि-व्यतिरिक्तात्म-दर्शिनो राग-द्वेषादि-प्रहाणापेक्ष-धर्माधर्म-प्रवृत्त्य्-उपशमात् मोक्ष-भाक्त्वं श्रतिस्मृति-न्यायाद् अवगतं न केनचित् वादिना कयाचिद् अपि युक्त्या वारयितुं शक्यम्।  
+एवंचोक्तप्रकारेण ज्ञानाज्ञानयोः स्वरु-पतः कार्यतश् च भेदे सति वस्तुतः क्षेत्रज्ञस्यैवेश्वरस्य सतो ऽविद्या-कृत-बुद्य्धाद्य्-उपाधि-मेदात् संसारित्वमाविद्यकम् आभास-रुपं प्रातिभासिकं सिध्यति।  
+यथा पुरः-स्थिते वस्तुतः स्थाणावविद्या-कृतेऽतस्मिंस्तद्वुद्धिलक्षणे पुरुष इति निश्चये जातेपि पुरुष-धर्मः शिरः-पाण्यादिमत्त्वं न स्थाणोर् भवति  
+तद् धर्मो वक्रत्वादिमत्त्वं वा न पुरुषस्य दृश्यते।  
+तथा देहाद्यनात्म-स्वात्मभाव-निश्चये ऽविद्या-कृते सर्व-जन्तु प्रसिद्धे जाते न चैतन्यं देहादि-धर्मो देहादेर् धर्मो न वा जाड्य-जरामरणादि-चैतन्यस्य।  
+ननु जाड्यादेर् अनात्म-धर्मत्वे ऽपि सुखादेर् आत्म-धर्मत्वं किं न,स्याद् इतिचेन्न।  
+कामः संकल्पो विचिकित्सा श्रद्धाऽश्रद्धा धृतिर् अधृतिर्ह्नीर्धीर्भीरित्येतत् सर्वं मनएव इति श्रुत्या विमतं सुख-दुःख-मोहात्मकत्वादिर् आत्मनो धर्मो न भवति।  
+अविद्या-कृतत्वाविशेषात् जराभृत्युवदिति युक्त्या च सुख-दुःखादीनाम् अनात्म-धर्मत्व-सिद्धेः।  
+ननु स्थाणु-पुरुषयोर् ज्ञेययोर् एव सतोर् ज्ञात्रा ऽविद्ययान्योन्यस्मिन्नध्यस् तत्वोद्देहात्मनोस् तु ज्ञेय-ज्ञात्रोरेवाध्यासात् दृष्टान्तदार्ष्टन्तिकयोर् वैषम्येण स्थाणौ पुरुषत्व-वदाविद्यकत्वं देहादेरयुक्तम्।  
+अध्यास-व्यापकस्योभयोर् ज्ञेयत्वस्य व्यावृत्त्या व्याप्यस्याध्यासस्यापि व्यावृत्तेः।  
+तस्माद् देह-धर्मो ज्ञेयो ऽपि सुखादिर् आत्मनो भवतीति चेदुच्यते।  
+अविद्या-ध्यासमात्रं हि दृष्टान्त-दार्ष्टान्तिकयोः साधर्म्यं विवक्षितं उभयोर् ज्ञेयत्वं तु नाध्यास-व्यापकम्।  
+स्वप्ने ज्ञातरि ज्ञेयाध्यास-दर्शनात् सुख-दुःखमोहेच्छदीनां देहादेः क्षेत्रस्य धर्माणाम् आत्म-धर्मत्वं चेत् तर्हि विशेष-हेत्व्-अभावाद् अचैतन्यं जरा-मरणादिकं चात्मनो दर्वारं स्यात्।  
+सुखादेरात् धर्मत्वाभावे तु विमतं सुखादिकमात्मधर्धो न भवति अविद्यारोपितत्वात् आगमापायित्वात् दृश्यत्वाज्जडत्वाज्जरादिवदित्यस्ति  
+हेतु-रतः-सुखादीनां क्षेत्र-धर्मत्वम् एव युक्तं नात्मधर्मत्वम्।  
+एवं च सर्व-क्षेत्रेष्व् अपि सतो भगवतः क्षेत्र-ज्ञात्मकस्येश्वरस्य संसारेण ज्ञेय-स्थेन ज्ञातर्य-विद्यारोपितेन ज्ञातुर् वस्तुतः स्पर्शाभावात्।  
+नन्व् अविद्यावत्त्वात् क्षेत्रज्ञस्य तद् अध्यस्तं संसारित्वाम् अपि स्वाभाविकं स्याद् इतिचेन्न।  
+तामसे आवरणात्मके तिमिरादि-दोषे सत्यग्रहणदेर् अविद्यात्रस्योपलब्धेर् विवेक-प्रकाशात्मके क्षेत्रज्ञे तामसत्वेनावरणात्मिकाया अविद्याया अभावेनाग्रहण-विपरीत-ग्रहण-संशयानाम् अप्य् अनुपपत्त्या तस्य स्वाभाविक-संसारित्वस्याभावात्।  
+नन्व् एवं तर्हि आत्मानं न जानामि मनुष्योऽहमित्यादि-प्रत्यय-दर्शनात्।  
+ज्ञातुर्धर्मो ऽविद्या तद् धर्मवत्वं च ज्ञातुः संसारित्वं तथाचेश्वर एव क्षेत्रज्ञो ऽसंसारी चेति विप्रतिषिद्धम् इतिचेन्न।  
+यतो यथा चक्षुषि तैमिरिकत्वादिदोषे सति विपरीत-ग्रहणादिकं दृश्यते दोषापगमे च न दृश्यते इत्य् अन्वय-व्यतिरेकाभ्यां निमित्त–नैमित्तिकं च करणस्य चक्षुषु एव न तु गृहीतृ-धर्मस्तथा सर्वत्राग्रहणादि-प्रत्ययास् तद्धेतवश् च दोषाः कस्यचित् करणस्यैव भवितुर्महन्ति।  
+तता चावरणाद्यात्मिकाविद्या अन्तःकरणस्य धर्मो न तु क्षेत्रज्ञस्य।  
+तथाचायं प्रयोगः -- निमित्त-नैमित्तिका ऽविद्या तत्त्वतो न ज्ञात-धर्मो दोषत्वात् तत्-कार्यत्वाद् वा तिमिरादि-दोषवत् तज्-जन्य-विपरीत-ग्रहण-बद्धा।  
+किंचाग्रहणादिस्तद्धेतुर्दोषश् च तत्त्वतो न ज्ञातृ-धर्मः ज्ञेयत्वात् प्रदीप-प्रकाशवत्।  
+यज्-ज्ञेयं तत्-स्वातिरिक्त-ज्ञेयं यथा प्रदीप-प्रकाश इति व्यापत्या ऽग्रहणादेर् अपि ज्ञेयत्वेन स्वातिरिक्त-ज्ञेयत्वावशयंभावात्।  
+ज्ञाता न ज्ञेय-धर्मवान् ज्ञातृत्वात् यथा देवदत्तो न स्व-ज्ञेयधटादिर् उपादिमान् सर्व-करण-वियोगे च कैवल्ये सर्व-वादिभिर् अविद्यादि-दोषत्त्वानभ्युपगमात्।  
+अविद्यादिस्त्त्वतो न ज्ञातृ-धर्मो व्यमिचारित्वात् स्थूलत्वकृशवत्दिवत्।  
+अपरिचाविद्यारात्मनो ज्ञातुर्धर्मः किमग्नयौष्णयवत्स्वाभाविकः किंवा आगन्तुकः।  
+नाद्यः स्वाभाविकेन धर्मेण कदाचिद् अपि वियोगाभावेनानिर्मोक्ष-प्रसङ्गात्।  
+आगन्तुको ऽपि किं स्वतः उत परतः।  
 नाद्यःअनिर्मोक्ष-प्रसङ्गाद् एव।  
-न द्वितीयः
-विभूत्वाद् अविक्रित्वात् निरवयवत्वाद् असङ्गात्वाद् अद्वयत्वाच्चात्मनः
-व्योमत्केनचित् क्वचित्-संयोगानुपपत्त्या
-परतस्तस्मिन्नग्रहणादेर् वक्तुम् अशक्यत्वात्।  
-तस्मादित्सिद्धं क्षेत्रज्ञस्य
-कालत्रयेऽपीश्वरत्वम्अनादित्वान्निर्गुणत्वात्परमात्मायमव्ययः।  
-शरीरस्थो ऽपि
-कौन्तेय न करोति न लिप्यते।  
-यथा सर्वगत् सौक्ष्यादाकाशं नोपलिप्यते।
-सर्वत्रावस्तितो देहे तथात्मा
-नोपलिप्यते;अन्तःकरण-व्यतिरिक्तोऽहमिति प्रतीयमाने जीवः परस्मान्न भिद्यते
-चेतनत्वाद् ब्रह्मवत् इत्यादि-श्रुति-युक्तभ्यश् च।  
-ननु सर्व-प्रमाणोपजीव्यतया
-श्रेष्ठेन ज्येष्ठेन नाहम् ईश्वर इत्य्-एवं-रुपेण प्रत्यक्षेण
-भेदस्योपलभ्यमानत्वात् तद् विपुद्धं क्षेत्र-ज्ञेयश्वरयोर् ऐक्यं
-श्रुति-युक्तिभिर् बोध-युतं न श्क्यते।  
-ननु प्रत्यक्षस्य
-व्याहारिक-भेद-विषयत्वेन श्रुत्य्-आदि-जन्य-ज्ञानेन बाध-संभवादि-विरोध इति चेन्न।
-भेद-ग्राहि-प्रत्यक्षस्याहम् ईश्वर इति तद्विरोधिप्रत्ययाभावेन बाधासंभवात्।
-ननु क्षेत्रज्ञेश्वर-भेद-प्रत्यक्षे किं बहिर्-इन्द्रियं चक्षुर्-आदि हेतुः किंवा
-मनः।  
-नाद्यः बाह्येन्द्रियाणां रूपादि-रहितात्म-ग्रहण-समार्थ्याभावेन
-तद् गत-भेद-ग्रहणेऽप्य-सामर्थ्यात्।  
+न द्वितीयः विभूत्वाद् अविक्रित्वात् निरवयवत्वाद् असङ्गात्वाद् अद्वयत्वाच्चात्मनः व्योमत्केनचित् क्वचित्-संयोगानुपपत्त्या परतस्तस्मिन्नग्रहणादेर् वक्तुम् अशक्यत्वात्।  
+तस्मादित्सिद्धं क्षेत्रज्ञस्य कालत्रयेऽपीश्वरत्वम्अनादित्वान्निर्गुणत्वात्परमात्मायमव्ययः।  
+शरीरस्थो ऽपि कौन्तेय न करोति न लिप्यते।  
+यथा सर्वगत् सौक्ष्यादाकाशं नोपलिप्यते। सर्वत्रावस्तितो देहे तथात्मा नोपलिप्यते;अन्तःकरण-व्यतिरिक्तोऽहमिति प्रतीयमाने जीवः परस्मान्न भिद्यते चेतनत्वाद् ब्रह्मवत् इत्यादि-श्रुति-युक्तभ्यश् च।  
+ननु सर्व-प्रमाणोपजीव्यतया श्रेष्ठेन ज्येष्ठेन नाहम् ईश्वर इत्य्-एवं-रुपेण प्रत्यक्षेण भेदस्योपलभ्यमानत्वात् तद् विपुद्धं क्षेत्र-ज्ञेयश्वरयोर् ऐक्यं श्रुति-युक्तिभिर् बोध-युतं न श्क्यते।  
+ननु प्रत्यक्षस्य व्याहारिक-भेद-विषयत्वेन श्रुत्य्-आदि-जन्य-ज्ञानेन बाध-संभवादि-विरोध इति चेन्न। भेद-ग्राहि-प्रत्यक्षस्याहम् ईश्वर इति तद्विरोधिप्रत्ययाभावेन बाधासंभवात्। ननु क्षेत्रज्ञेश्वर-भेद-प्रत्यक्षे किं बहिर्-इन्द्रियं चक्षुर्-आदि हेतुः किंवा मनः।  
+नाद्यः बाह्येन्द्रियाणां रूपादि-रहितात्म-ग्रहण-समार्थ्याभावेन तद् गत-भेद-ग्रहणेऽप्य-सामर्थ्यात्।  
 न द्वितीयः।  
-प्रमाणान्तर-सहकरिणो मनसः
-पृथक्-प्रमाणत्वायोगात्।  
-तस्मात् कॢप्त-कारणाभावाद् भेद-प्रत्यक्षं
-भ्रान्तिर् इतिचेन्न।  
-सुखादि-प्रत्यक्षस्य प्रमाणान्तराजन्यत्वेन मनस एव
-तत्-प्रमाणत्वे आत्मनो ऽपि त्प्रमाणत्वेन  
-तद् गत-भेदस्यापि तत्-प्रमाणत्वात्।
-नन्व् अतीन्द्रियेश्वर-प्रतियोगक-भेदस्याप्यतीन्द्रित्वात् ईश्वर-भेदः कथं
-प्रत्यक्षः अभाव-प्रत्यक्षस्य प्रतियोग-प्रत्यक्ष-तन्त्रत्वादिचिचेन्न।
-मनस् तवे घटत्वाभावस्याप्रत्यक्षत्वात् घटत्वे मनस्त्वाभावस्य
-प्रत्यक्षत्वाच् च प्रतियोग-प्रत्यक्षस्याभाव-प्रत्यक्षे तन्त्रत्वाभावात्।
-तथाच यत्र घटत्वादौ यस्य मनस्त्वादेः सत्त्वम् अनुपलब्धिविरोधि तत्र तद् अभावः
-प्रत्यक्षः।  
+प्रमाणान्तर-सहकरिणो मनसः पृथक्-प्रमाणत्वायोगात्।  
+तस्मात् कॢप्त-कारणाभावाद् भेद-प्रत्यक्षं भ्रान्तिर् इतिचेन्न।  
+सुखादि-प्रत्यक्षस्य प्रमाणान्तराजन्यत्वेन मनस एव तत्-प्रमाणत्वे आत्मनो ऽपि त्प्रमाणत्वेन  
+तद् गत-भेदस्यापि तत्-प्रमाणत्वात्। नन्व् अतीन्द्रियेश्वर-प्रतियोगक-भेदस्याप्यतीन्द्रित्वात् ईश्वर-भेदः कथं प्रत्यक्षः अभाव-प्रत्यक्षस्य प्रतियोग-प्रत्यक्ष-तन्त्रत्वादिचिचेन्न। मनस् तवे घटत्वाभावस्याप्रत्यक्षत्वात् घटत्वे मनस्त्वाभावस्य प्रत्यक्षत्वाच् च प्रतियोग-प्रत्यक्षस्याभाव-प्रत्यक्षे तन्त्रत्वाभावात्। तथाच यत्र घटत्वादौ यस्य मनस्त्वादेः सत्त्वम् अनुपलब्धिविरोधि तत्र तद् अभावः प्रत्यक्षः।  
 ततश् च क्षेत्रज्ञे ईश्वाभेदो यदि स्यात् तर्हि उपलभ्येत।  
-यतो
-नोपलभ्यते तस्मात् तद् भेदः प्रत्यक्षः।  
-न च स्थूलोहमित्यादि-प्रत्यगोचरः
-स्थौल्यादिर् यथा शरीराद्य्-उपाधिकतयात्मनि कल्पितस् तथा
-शरीर-विशिष्टस्यैवेश्वर-भेदानुभवात् भेद-प्रत्ययोऽप्यौपाधिकत्वात् कल्पित इति
-वाच्यम्।  
-जाग्रत-स्वप्नयोर् एक-शरीरानभभासेपि योहं स्वप्ने मोहम् इदानीं मनुष्यः
-कद्वारुढ इत्य् अहं-प्रत्ययस्यैकरुपस्यानुवर्तमानत्वेन देहातिक्तात्मनोऽहमिति
-प्रत्यक्ष–प्रत्यगोचरत्वाभ्युपगमावश्वकत्वेन तत्र
-प्रतीयमानस्येश्वर-प्रतियोगिक-भेदस्यौपाधिकत्वायोगेनाकल्पित-तत्वाद् इति चेदुच्यते।
-मनो न प्रमाणं किं चित्-प्रमाण-सहकारित्वात्  
-कालादिवद्य्वतिरेके चक्षुरादिवत्;
-अनन्यथा-सिद्ध-प्रमेय-शून्यत्वात् च मनो न प्रमाकरणं तद् आश्रयत्वात् प्रमातृवत्।
-तद् उक्तं-प्रमाण-सहकारित्वाद् विषस्याप्यभावतः।  
-न प्रमाणं मनो ऽस्माकं
-प्रमादेर् आश्रयत्वतः।  
-तद् अपि सुखादि-प्रत्यक्षस्येत्यादि तद् अपि न।
-सुखादि-व्यवहारः स्व-विष-ज्ञान-जन्यः  
-अर्थ-ज्ञापनेच्छाधीन-जड-व्यवहारत्वात्
-संमतवद् इत्य् अनुमानात्।  
-किंच मनो न भेदे प्रमाणमसन्निकृष्टत्वात् संमतवत् मनसो
-भेदेन संयोग-समवायतादात्म्यानामन्यतो न,भवति इति सुप्रसिद्धम्।
-अन्यश् चेन्द्रिय-संनिकर्षो ऽप्रसिद्धः असंनिकृष्टं चेन्द्रियम् अर्थं नैव
-गृह्णाति।  
+यतो नोपलभ्यते तस्मात् तद् भेदः प्रत्यक्षः।  
+न च स्थूलोहमित्यादि-प्रत्यगोचरः स्थौल्यादिर् यथा शरीराद्य्-उपाधिकतयात्मनि कल्पितस् तथा शरीर-विशिष्टस्यैवेश्वर-भेदानुभवात् भेद-प्रत्ययोऽप्यौपाधिकत्वात् कल्पित इति वाच्यम्।  
+जाग्रत-स्वप्नयोर् एक-शरीरानभभासेपि योहं स्वप्ने मोहम् इदानीं मनुष्यः कद्वारुढ इत्य् अहं-प्रत्ययस्यैकरुपस्यानुवर्तमानत्वेन देहातिक्तात्मनोऽहमिति प्रत्यक्ष–प्रत्यगोचरत्वाभ्युपगमावश्वकत्वेन तत्र प्रतीयमानस्येश्वर-प्रतियोगिक-भेदस्यौपाधिकत्वायोगेनाकल्पित-तत्वाद् इति चेदुच्यते। मनो न प्रमाणं किं चित्-प्रमाण-सहकारित्वात्  
+कालादिवद्य्वतिरेके चक्षुरादिवत्; अनन्यथा-सिद्ध-प्रमेय-शून्यत्वात् च मनो न प्रमाकरणं तद् आश्रयत्वात् प्रमातृवत्। तद् उक्तं-प्रमाण-सहकारित्वाद् विषस्याप्यभावतः।  
+न प्रमाणं मनो ऽस्माकं प्रमादेर् आश्रयत्वतः।  
+तद् अपि सुखादि-प्रत्यक्षस्येत्यादि तद् अपि न। सुखादि-व्यवहारः स्व-विष-ज्ञान-जन्यः  
+अर्थ-ज्ञापनेच्छाधीन-जड-व्यवहारत्वात् संमतवद् इत्य् अनुमानात्।  
+किंच मनो न भेदे प्रमाणमसन्निकृष्टत्वात् संमतवत् मनसो भेदेन संयोग-समवायतादात्म्यानामन्यतो न,भवति इति सुप्रसिद्धम्। अन्यश् चेन्द्रिय-संनिकर्षो ऽप्रसिद्धः असंनिकृष्टं चेन्द्रियम् अर्थं नैव गृह्णाति।  
 तद् उक्तं-संयोगादेरयुक्तत्वात् तद् अन्यस्याप्रसिद्धितः।  
-संनिकर्षस्य
-तेनेदं भेदासंग्येव मानसम् इति।  
-युत्तु मनस्त्वे
-घटत्व-प्रतियोगकाभावस्येत्यादि तद् अपि न।  
-प्रतियोग-सत्त्वस्यानुलब्धि-विरोधित्वं
-तत्-प्रतियोग्युलब्धि-व्याप्यत्नेवैव वक्तव्यम्।  
-एवं चान्यत्र
-प्रतियोग-सत्त्वस्याभाव-स्थलीयोपलम्भाव्याप्तत्वेन
-तत्रत्यानुप्रलब्धि-विरोधित्वायोगात्।  
-यत्रेत्यादि-वक्तुर् अभावाधिकरण एव
-प्रतियोग-सत्त्व तद् उपलम्भयोर् वाच्यत्वापत्तेः।  
-किंच यथा लौकिकोपदेशस्य
-सह-कारिणोऽभावाद् ब्रह्मणत्वाद्य्–अनुपलम्भस् तद् अभावं
-विनोपपन्नस् तथाआचार्यावान् पुरुषो वेद;  
-नावेद-विनमुनते तं बृहन्तं;श्रोतव्यो
-मन्तव्यः इत्य्-आदिना बोधितस्य सहकार्य्-अन्तरस्याभावेन क्षेत्रज्ञे
-ब्रह्माभेदानुपलम्भोऽप्भावं विनोपपद्यते।  
-अपि च तम-सावृतस्य घटस्य सत्त्वं
-यता नानुपलब्धिविरोधि तथानीहारेण प्रावृताजल्प्या च;अनृतेन हि
-प्रत्मूढाअज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः;भवत्यभेदो भदश् च
-तस्याज्ञान-कृतो भवेत्
-इत्यादि-श्रुति-स्मृतिऽज्ञानेनावृतत्व-प्रतीतेर् ज्ञातृ-ब्रह्माभेद-सत्त्वं
-नानुपलब्धि-विरोध।  
-किंच यथा मनसानुपलम्भान्न धर्माद्याभाव-सिद्धिस् तथा यन्-मनसा
-न मनुते;तं त्वैपनिषदं पुरुषं पृच्छामि;  
-सर्वे वेदायत् पदम् आमनन्ति
-इत्यादि-श्रुत्या मनोगम्यस्य प्रत्यग्-अभिन्नस्य ब्रह्मणः मनसानुपलम्भाद् अभावो न
-सिध्यति।  
+संनिकर्षस्य तेनेदं भेदासंग्येव मानसम् इति।  
+युत्तु मनस्त्वे घटत्व-प्रतियोगकाभावस्येत्यादि तद् अपि न।  
+प्रतियोग-सत्त्वस्यानुलब्धि-विरोधित्वं तत्-प्रतियोग्युलब्धि-व्याप्यत्नेवैव वक्तव्यम्।  
+एवं चान्यत्र प्रतियोग-सत्त्वस्याभाव-स्थलीयोपलम्भाव्याप्तत्वेन तत्रत्यानुप्रलब्धि-विरोधित्वायोगात्।  
+यत्रेत्यादि-वक्तुर् अभावाधिकरण एव प्रतियोग-सत्त्व तद् उपलम्भयोर् वाच्यत्वापत्तेः।  
+किंच यथा लौकिकोपदेशस्य सह-कारिणोऽभावाद् ब्रह्मणत्वाद्य्–अनुपलम्भस् तद् अभावं विनोपपन्नस् तथाआचार्यावान् पुरुषो वेद;  
+नावेद-विनमुनते तं बृहन्तं;श्रोतव्यो मन्तव्यः इत्य्-आदिना बोधितस्य सहकार्य्-अन्तरस्याभावेन क्षेत्रज्ञे ब्रह्माभेदानुपलम्भोऽप्भावं विनोपपद्यते।  
+अपि च तम-सावृतस्य घटस्य सत्त्वं यता नानुपलब्धिविरोधि तथानीहारेण प्रावृताजल्प्या च;अनृतेन हि प्रत्मूढाअज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः;भवत्यभेदो भदश् च तस्याज्ञान-कृतो भवेत् इत्यादि-श्रुति-स्मृतिऽज्ञानेनावृतत्व-प्रतीतेर् ज्ञातृ-ब्रह्माभेद-सत्त्वं नानुपलब्धि-विरोध।  
+किंच यथा मनसानुपलम्भान्न धर्माद्याभाव-सिद्धिस् तथा यन्-मनसा न मनुते;तं त्वैपनिषदं पुरुषं पृच्छामि;  
+सर्वे वेदायत् पदम् आमनन्ति इत्यादि-श्रुत्या मनोगम्यस्य प्रत्यग्-अभिन्नस्य ब्रह्मणः मनसानुपलम्भाद् अभावो न सिध्यति।  
 तद् अपि जाग्रत्स्वप्नयोर् इत्यादि तद् अपि न।  
-नाहम् ईश्वर इति
-भेदानुभवस्याहम्-इहेति परिच्छिन्नतयानुभूयमाने जीवे ऽनुभूयमानत्वात्
-निरुपाध्यात्मनश् च परिच्छेदासंभवाद् धटाकाशवत्-परिच्छेस्यौपाधिकत्वेन
-तद् गत-भेदस्याप्यौपाधिकत्वात् प्रत्यक्षस्य व्यावहारिकस्त्तामुपजीव्य
-प्रवत्तं श्रुत्य्-आदि तस्य पारमार्थक-सत्तां निराकरोत्यतो नोपजीव्य-विरोधः।
-ज्येष्ठत्वात् रजत-ज्ञानवत्।  
-ननु क्षेत्र-ज्ञस्येश्वाभिन्नत्वे सति
-संसार-संसारित्वाभावे शास्त्रस्य प्रत्यक्षादेश् चानर्थक्यात् वास्तवत्वम् एव
-संसार-संसारित्वयोर् इति चेत् किं विद्यावस्थायां
-शास्त्रद्य्-आनर्थक्यम् उताविद्या-वस्तायाम्।  
-आद्ये मुक्तात्मनां
-संसार-संसारित्व-व्यवहारस्य सर्वैर् अप्य् आत्म-वादिभिर् अनिष्टत्वेन
-तैर्यथा-शास्त्राद्यानर्थक्य-दोषो नैवाभ्युपगतस्  
-तथास्माभिरपि; द्वितीयं च यथा
-सर्वेषां द्वैतिनां मते बन्धावस्थायाम् एव शास्त्रार्य्-अर्थत्त्वं न
-मुक्तावस्थायाम् एवम्।  
-ननु द्वैतिनां मते आत्मनो बन्ध
-मुक्त्य्-अवस्थयोर् वास्तवत्वेन हेयोपादेय-साधन–सद्-भावेन शास्त्रादेर् अर्थवत्त्वं
-सिध्यति नत्वद्वैतिनामविद्या-कृतत्वात् द्वैतस्यापरमार्थत्वेनात्मनो
-बन्धावस्थाया अवास्तवत्वाद् इति चेत् आत्मनो वास्तवे बन्धमुक्त्य्-अवस्थे
-युगपत्सयातां क्रमेण वा।  
+नाहम् ईश्वर इति भेदानुभवस्याहम्-इहेति परिच्छिन्नतयानुभूयमाने जीवे ऽनुभूयमानत्वात् निरुपाध्यात्मनश् च परिच्छेदासंभवाद् धटाकाशवत्-परिच्छेस्यौपाधिकत्वेन तद् गत-भेदस्याप्यौपाधिकत्वात् प्रत्यक्षस्य व्यावहारिकस्त्तामुपजीव्य प्रवत्तं श्रुत्य्-आदि तस्य पारमार्थक-सत्तां निराकरोत्यतो नोपजीव्य-विरोधः। ज्येष्ठत्वात् रजत-ज्ञानवत्।  
+ननु क्षेत्र-ज्ञस्येश्वाभिन्नत्वे सति संसार-संसारित्वाभावे शास्त्रस्य प्रत्यक्षादेश् चानर्थक्यात् वास्तवत्वम् एव संसार-संसारित्वयोर् इति चेत् किं विद्यावस्थायां शास्त्रद्य्-आनर्थक्यम् उताविद्या-वस्तायाम्।  
+आद्ये मुक्तात्मनां संसार-संसारित्व-व्यवहारस्य सर्वैर् अप्य् आत्म-वादिभिर् अनिष्टत्वेन तैर्यथा-शास्त्राद्यानर्थक्य-दोषो नैवाभ्युपगतस्  
+तथास्माभिरपि; द्वितीयं च यथा सर्वेषां द्वैतिनां मते बन्धावस्थायाम् एव शास्त्रार्य्-अर्थत्त्वं न मुक्तावस्थायाम् एवम्।  
+ननु द्वैतिनां मते आत्मनो बन्ध मुक्त्य्-अवस्थयोर् वास्तवत्वेन हेयोपादेय-साधन–सद्-भावेन शास्त्रादेर् अर्थवत्त्वं सिध्यति नत्वद्वैतिनामविद्या-कृतत्वात् द्वैतस्यापरमार्थत्वेनात्मनो बन्धावस्थाया अवास्तवत्वाद् इति चेत् आत्मनो वास्तवे बन्धमुक्त्य्-अवस्थे युगपत्सयातां क्रमेण वा।  
 नाद्यः।  
-एककालीन-स्थिति-गतिवदेकस्मिन्
-युगपद् विरोधात्।  
-द्वितीये ऽपि तयोर् निर्निमित्तत्वं सनिमित्तत्वं वा।
-नाद्यः।  
+एककालीन-स्थिति-गतिवदेकस्मिन् युगपद् विरोधात्।  
+द्वितीये ऽपि तयोर् निर्निमित्तत्वं सनिमित्तत्वं वा। नाद्यः।  
 अनिर्मोक्ष-प्रसङ्गात्।  
-द्वितीये स्वतो भावाद् अपरमार्थत्व-प्रसङ्गेन
-बन्ध-मोक्षावस्थे न वास्तवे ऽस्वाभाविकत्वात्
-स्फटिक-लौहित्यवद् इत्य् अभ्युपगम-हानापत्तेः।  
-द्वितीये
-स्वतो भावदपरमार्थत्व-प्रसङ्गेन  
-बन्ध-मोक्षावस्थे न वास्तवे ऽस्वाभाविकत्वात्
-स्फटिक-लौहित्यवद् इत्य् अभ्युपगम-हानापत्तेः।  
-किंचावस्थयोर् वास्तत्वम् इच्छता
-तयोर् यौगपद्यासंभवेन क्रम-निरुपणार्थं बन्धवास्थापूर्वं
-प्रकल्प्यानादि-मत्यन्तवती तथा मोक्षावस्था पश्चात् प्रकल्प्या आदि-मत्य्-अनन्ता
-तच् च यद् अनादि-भाव-रुपं तन्-नित्यं यथात्मा।  
-यत् सादि-भाव-रुपं तद् अन्तवद् यथा घटादीति
-व्याप्ति-द्वय-विरुद्धम्।  
-अपि च क्रम् अभाविनीभ्यावस्थाभ्याम् आत्मा संबध्यते न
-वा।  
-आद्ये किं पूर्वावस्थया सहैवोत्तरावस्थया संबध्यते किंवा पूर्वावस्थां
-विहाय।  
+द्वितीये स्वतो भावाद् अपरमार्थत्व-प्रसङ्गेन बन्ध-मोक्षावस्थे न वास्तवे ऽस्वाभाविकत्वात् स्फटिक-लौहित्यवद् इत्य् अभ्युपगम-हानापत्तेः।  
+द्वितीये स्वतो भावदपरमार्थत्व-प्रसङ्गेन  
+बन्ध-मोक्षावस्थे न वास्तवे ऽस्वाभाविकत्वात् स्फटिक-लौहित्यवद् इत्य् अभ्युपगम-हानापत्तेः।  
+किंचावस्थयोर् वास्तत्वम् इच्छता तयोर् यौगपद्यासंभवेन क्रम-निरुपणार्थं बन्धवास्थापूर्वं प्रकल्प्यानादि-मत्यन्तवती तथा मोक्षावस्था पश्चात् प्रकल्प्या आदि-मत्य्-अनन्ता तच् च यद् अनादि-भाव-रुपं तन्-नित्यं यथात्मा।  
+यत् सादि-भाव-रुपं तद् अन्तवद् यथा घटादीति व्याप्ति-द्वय-विरुद्धम्।  
+अपि च क्रम् अभाविनीभ्यावस्थाभ्याम् आत्मा संबध्यते न वा।  
+आद्ये किं पूर्वावस्थया सहैवोत्तरावस्थया संबध्यते किंवा पूर्वावस्थां विहाय।  
 आद्येऽनिर्मोक्ष-प्रसङ्गः।  
-द्वतीये आत्मनः सातिशयत्वापत्त्या
-नित्यत्वमुपपादयितुम् अशक्यम्।  
-अन्त्ये द्वैतिनाम् अपि
-शास्त्राद्यानर्थक्य-दोषस्यापरिहार्यत्वान्नाद्वैत-वादिना परिहर्तव्यम्।
-तर्हि पक्षद्वयेप दोषाविशेषान्नाद्वैत-मतांनुरागे हेतुर् इति चेन्न।  
-अद्वैत-मते
-शास्त्राद्यानर्थ-क्याभावात्।  
-भोक्तृत्व-कर्तृत्वयोर्देहादृष्टयोर् वा
-फल-हेत्वोर् अनात्मनोर् अहं कर्ताहं भोक्ताहं मनुष्य
-इत्याद्यत्मदर्शनवतोऽविदुशो ऽधिकारिणः संभवात् न शास्त्राद्य्-आनर्थक्यम्।  
-ननु
-विद्वद् विषयं शास्त्रं किं न स्याद् इतिचेन्न।  
-विदुषां
-फल-हेतुभ्यामात्मनो ऽन्यत्व-दर्शने सति  
+द्वतीये आत्मनः सातिशयत्वापत्त्या नित्यत्वमुपपादयितुम् अशक्यम्।  
+अन्त्ये द्वैतिनाम् अपि शास्त्राद्यानर्थक्य-दोषस्यापरिहार्यत्वान्नाद्वैत-वादिना परिहर्तव्यम्। तर्हि पक्षद्वयेप दोषाविशेषान्नाद्वैत-मतांनुरागे हेतुर् इति चेन्न।  
+अद्वैत-मते शास्त्राद्यानर्थ-क्याभावात्।  
+भोक्तृत्व-कर्तृत्वयोर्देहादृष्टयोर् वा फल-हेत्वोर् अनात्मनोर् अहं कर्ताहं भोक्ताहं मनुष्य इत्याद्यत्मदर्शनवतोऽविदुशो ऽधिकारिणः संभवात् न शास्त्राद्य्-आनर्थक्यम्।  
+ननु विद्वद् विषयं शास्त्रं किं न स्याद् इतिचेन्न।  
+विदुषां फल-हेतुभ्यामात्मनो ऽन्यत्व-दर्शने सति  
 तयोरहमित्य् आत्म-दर्शनानुपपत्तेः।  
-नहि
-जलाग्नयोश्छायात-पर्योर् वा भेददर्शी अत्यन्तमूढो ऽपि तयोरेत्कामतां पश्यति
-किमुत विवेकी।  
+नहि जलाग्नयोश्छायात-पर्योर् वा भेददर्शी अत्यन्तमूढो ऽपि तयोरेत्कामतां पश्यति किमुत विवेकी।  
 तस्माद् विधि-निषेध-शास्त्रं न विद्वद् विषयम्।  
-नहि देवदत्त
-त्वम् इदं कुर्व् इति देवदत्ते नियुक्तं तत्रस्थो नियोगं श्रृण्वन्नपि
-विष्णुमित्रोहं नियुक्त इति नियोगं प्रतिपद्यते।  
-ननु देवदत्ते नियुक्ते
-कदाचिद् विष्णुमित्रो विनियुक्तो ऽस्मीति प्रतिपद्यत इति चेत् सत्यम्।
-नियोग-विषयान् नियोज्याद् आत्मनो विवेकाग्रहणात्।  
-भ्रान्त्या
-प्रतिपत्त्य्-उत्पत्तेः।  
-तथा फल-हेत्वोर् अप्य् आत्मनो विवेकाग्रहणात्
-अविद्वान्संभवत्य् एव विधि-निषेध-शास्त्राधिकारी।  
-ननु यो
-विद्योदयात् पूर्वम् अनुभूतो ऽविद्योत्पन्न-देहाद्य्-अभिमान-संबन्धस् तद् अपेक्षया सत्य् अपि
-फल-हेत्वोर् आत्मान्यत्व-दर्शने इष्ट-फल-हेत्वोः
-प्रवर्तितोऽस्म्यनिष्ट-फलहेत्वोर्निवर्तितोऽस्मीति शास्त्रार्थ-विषया
-प्रवृत्ति-युक्तैव।  
-यथा पुतृपुत्रभ्रात्रादीनामितरेतरात्मान्यत्व-दशने सत्य् अपि
-पितरम् अधिकृत्य विधौ निषेधे वा तस्य तदनुष्टान् आशक्तो पुत्रस्य तद् विषया
-धीर्-इष्टा; एवं पुत्रस्यानुष्ठानाशक्तस्य
-पितुर् इत्य् अन्योन्य-नियोग-प्रतिषेधार्था प्रतिपत्तिर् इति चेन्न।  
-पुत्रादीनां
-मिथ्याभिमानात्।  
-मथो नियोगादि-प्रतिपत्ति-सत्त्वे ऽपि
-व्यतिरिक्तात्म-दर्शन-प्रतिपत्तः प्राग् एव फलहेत्वोरात्माभिमानस्य
-प्रसिद्धत्वेन विदुषस् तद् अयोगात्।  
-किंच सर्वोपेक्षा च यज्ञादि-श्रुतेः
-इत्य्-अधिकरणे सम्यग्-ज्ञानस्यादृष्ट-साध्यत्वोक्त्या अनुष्ठित-विधि-निषेद्यार्था
-हि फल-हेतुभ्यामात्मनो ऽन्यत्वं प्रतिपद्यते।  
-सत्य-दृष्टे
-सम्यग्-ज्ञान-दर्शनात्; असति च तस्मिञ्छुद्ध-चित्तस्य
-तददर्शनादन्वव्यतिरेकाभ्यांतमेतं वेदानुवचनेन  
-ब्राह्णा विवदिषन्ति यज्ञेन
-दानेन तपसा ऽनाशकेन इति श्रुत्या च विधि-निषेधानुष्ठानात्म-पूर्वं
-ताभ्याम् आत्मनो ऽन्यत्वं न प्रतिपद्यते।  
-तस्मादविद्वद् विषयं
-विधि-निषेध-शास्त्रम् इति सिद्धम्।  
-ननु-स्वर्ग-कामो यजेत;न कलञ्जं भक्षयेत्
-इत्य् आदावात्मनो देहाद्य्वतिरेकं पश्यतां  
-देहाद्य्-अभिमानरुपाधिकार-हेत्व्-अभावात्
-देहादावात्मत्वमनुभवताम् अपि पार-लौकिकप्रतित्त्याभावात्
-प्रवृत्ति-निवृत्तय-भावेन कर्तुर् अभावात् शास्त्रानर्थक्यमितिचेन्न।
-प्रत्यग्-अभिन्न-ब्रह्म-विदः ,पर-लोकाभाव-विदश्चानात्म-वादिनः
-प्रवृत्ति-निवृत्त्य्-अभावे ऽपि
-विधि-निषेध-शास्त्रान्यथानुपपत्त्यानुमितात्मस्तित्वस्य
-निर्विशेषात्म–स्वरुपानभिज्ञस्य कर्म-फले स्वर्गादौ नरकादौ च
-संजात-तृष्णस्योत्पन्नत्रासस्य च श्रद्-दधानस्य प्रवृत्ति-निवृत्त्योः
-सर्व-प्रत्यक्ष-सिद्धत्वेन शास्त्रानर्थ-क्याभावात्।  
-ननु विवेकिनां देहादिभ्यो
-निष्कृष्टमात्मानं दृष्टवतां विधि-निषेधयोर् अधिकाराभावेन
-प्रवृत्ति-निवृत्त्य्-अभावे यद् यदाचरति श्रेष्ठस् तत्-तदेवेतरो जनः।  
-स यत् प्रमाणं
-कुरुते लोकस् तद् अनुवर्तते इति न्यायेन तद् अनुगच्छतां तेषां
-विधि-निषेध-शास्त्रे ऽप्रवृत्ति-दर्शनात्तत्राप्रवृत्तौ
-शास्त्रानर्थक्यम् इति चेत् किं सर्वेषां विवेकित्वाच् छास्त्रानर्थक्यमुच्यत
-उत कस्यचित्।  
+नहि देवदत्त त्वम् इदं कुर्व् इति देवदत्ते नियुक्तं तत्रस्थो नियोगं श्रृण्वन्नपि विष्णुमित्रोहं नियुक्त इति नियोगं प्रतिपद्यते।  
+ननु देवदत्ते नियुक्ते कदाचिद् विष्णुमित्रो विनियुक्तो ऽस्मीति प्रतिपद्यत इति चेत् सत्यम्। नियोग-विषयान् नियोज्याद् आत्मनो विवेकाग्रहणात्।  
+भ्रान्त्या प्रतिपत्त्य्-उत्पत्तेः।  
+तथा फल-हेत्वोर् अप्य् आत्मनो विवेकाग्रहणात् अविद्वान्संभवत्य् एव विधि-निषेध-शास्त्राधिकारी।  
+ननु यो विद्योदयात् पूर्वम् अनुभूतो ऽविद्योत्पन्न-देहाद्य्-अभिमान-संबन्धस् तद् अपेक्षया सत्य् अपि फल-हेत्वोर् आत्मान्यत्व-दर्शने इष्ट-फल-हेत्वोः प्रवर्तितोऽस्म्यनिष्ट-फलहेत्वोर्निवर्तितोऽस्मीति शास्त्रार्थ-विषया प्रवृत्ति-युक्तैव।  
+यथा पुतृपुत्रभ्रात्रादीनामितरेतरात्मान्यत्व-दशने सत्य् अपि पितरम् अधिकृत्य विधौ निषेधे वा तस्य तदनुष्टान् आशक्तो पुत्रस्य तद् विषया धीर्-इष्टा; एवं पुत्रस्यानुष्ठानाशक्तस्य पितुर् इत्य् अन्योन्य-नियोग-प्रतिषेधार्था प्रतिपत्तिर् इति चेन्न।  
+पुत्रादीनां मिथ्याभिमानात्।  
+मथो नियोगादि-प्रतिपत्ति-सत्त्वे ऽपि व्यतिरिक्तात्म-दर्शन-प्रतिपत्तः प्राग् एव फलहेत्वोरात्माभिमानस्य प्रसिद्धत्वेन विदुषस् तद् अयोगात्।  
+किंच सर्वोपेक्षा च यज्ञादि-श्रुतेः इत्य्-अधिकरणे सम्यग्-ज्ञानस्यादृष्ट-साध्यत्वोक्त्या अनुष्ठित-विधि-निषेद्यार्था हि फल-हेतुभ्यामात्मनो ऽन्यत्वं प्रतिपद्यते।  
+सत्य-दृष्टे सम्यग्-ज्ञान-दर्शनात्; असति च तस्मिञ्छुद्ध-चित्तस्य तददर्शनादन्वव्यतिरेकाभ्यांतमेतं वेदानुवचनेन  
+ब्राह्णा विवदिषन्ति यज्ञेन दानेन तपसा ऽनाशकेन इति श्रुत्या च विधि-निषेधानुष्ठानात्म-पूर्वं ताभ्याम् आत्मनो ऽन्यत्वं न प्रतिपद्यते।  
+तस्मादविद्वद् विषयं विधि-निषेध-शास्त्रम् इति सिद्धम्।  
+ननु-स्वर्ग-कामो यजेत;न कलञ्जं भक्षयेत् इत्य् आदावात्मनो देहाद्य्वतिरेकं पश्यतां  
+देहाद्य्-अभिमानरुपाधिकार-हेत्व्-अभावात् देहादावात्मत्वमनुभवताम् अपि पार-लौकिकप्रतित्त्याभावात् प्रवृत्ति-निवृत्तय-भावेन कर्तुर् अभावात् शास्त्रानर्थक्यमितिचेन्न। प्रत्यग्-अभिन्न-ब्रह्म-विदः ,पर-लोकाभाव-विदश्चानात्म-वादिनः प्रवृत्ति-निवृत्त्य्-अभावे ऽपि विधि-निषेध-शास्त्रान्यथानुपपत्त्यानुमितात्मस्तित्वस्य निर्विशेषात्म–स्वरुपानभिज्ञस्य कर्म-फले स्वर्गादौ नरकादौ च संजात-तृष्णस्योत्पन्नत्रासस्य च श्रद्-दधानस्य प्रवृत्ति-निवृत्त्योः सर्व-प्रत्यक्ष-सिद्धत्वेन शास्त्रानर्थ-क्याभावात्।  
+ननु विवेकिनां देहादिभ्यो निष्कृष्टमात्मानं दृष्टवतां विधि-निषेधयोर् अधिकाराभावेन प्रवृत्ति-निवृत्त्य्-अभावे यद् यदाचरति श्रेष्ठस् तत्-तदेवेतरो जनः।  
+स यत् प्रमाणं कुरुते लोकस् तद् अनुवर्तते इति न्यायेन तद् अनुगच्छतां तेषां विधि-निषेध-शास्त्रे ऽप्रवृत्ति-दर्शनात्तत्राप्रवृत्तौ शास्त्रानर्थक्यम् इति चेत् किं सर्वेषां विवेकित्वाच् छास्त्रानर्थक्यमुच्यत उत कस्यचित्।  
 नाद्यः-मनुष्याणां सहस्त्रेषु कश्चिद्यतति सिद्धये।  
-यतताम् अपि
-सिद्धानां कश्चिन्मां वेत्ति तत्त्वतः इति न्यायेन सर्वेषां
-विवेकित्वाभावात्।  
+यतताम् अपि सिद्धानां कश्चिन्मां वेत्ति तत्त्वतः इति न्यायेन सर्वेषां विवेकित्वाभावात्।  
 न द्वितीयः।  
-मूढानां प्रवृत्ति-निवृत्त्यो
-रागादि-दोषाधीनत्वेन विवेक्य्-अनुगामित्वाभावात्।  
-श्येनाद्य्-अभिचारिकर्मणि
-विवेक-नाम-प्रवृत्ताव् अपि इतरेषां प्रवृत्ति-दर्शनेन
-तद् अप्रवृत्ताव् इतरेषामप्यप्रवृत्तिर् इति नियन्तुमशक्यत्वात्।  
-स्वभावस् तु
-प्रवर्तते इत्य् उक्तत्वेन प्रवृत्तेः स्वभावाख्याज्ञान-कार्यत्वाद् विवेकिनां
-प्रवृत्त्यभावेऽप्यज्ञानां प्रवृत्त्य्-अभावायोगात्।  
-तस्माद् अविद्या-मात्रः
-विधि-निषेधाधीन-प्रवृत्ति-निवृत्त्य्-आत्मको तथा मिथ्याज्ञानस्य
-परमार्थ-वस्तु-दूषणे ऽसामर्थ्यमतो भगवतेदमुक्तंक्षेत्रज्ञं तापि मां विद्धि
-सर्व-क्षेत्रेषु भारत इति।  
-एवंचोक्तयुक्त्यात्वं वा अहम् अस्मि भगवो देवते अहं
-वै त्मसि अहं ब्रह्मास्मि तत् सत्यं स आत्मा  
-तत्त्वम् असि इत्यादि-श्रुत्या
-असकृद् उपदेशाच् च प्रतिमायां विष्णु-बुद्धिर् इव  
-क्षेत्र-ज्ञ ईश्वर-बुद्धिर् इति
-बाल-विमोहन-मात्रं गौणत्व-प्रसङ्गात् वाक्यवैरुप्याच् च।  
-अथ योऽन्यां
-देवताम् उपास्तेऽन्योसावन्योऽन्योऽहमस्मीति न स वेद।  
-मृत्योः स
-मृत्युम् आप्राप्नोति य इह नानेव पश्यति।  
-सर्व तं परादाद् योन्यत्रात्मनः सर्वं
-वेद इत्यादि-श्रुतिभिर् भेदर्शनस्य निषिद्धत्वाच् च।  
-यत् पुनर्-उक्तं
-विरुद्ध-धर्मवत्त्वाद् ऐक्यं न संभवतीति तद् अपि न।  
-विरुद्धमर्मताया
-मिथ्यात्वोपपत्त्या जहद्-अजहल्-लक्षणया सो ऽयंदेवदत्त इतिवद् ऐक्यस्य सुवचत्वात्।
-तसमात् क्षेत्रज्ञस्येश्वराभिन्नस्य न संसार-संस्पर्शः।  
-ननु संसारिणामिवाहं
-ब्राह्मण एवम् आभिजात्यादि-विशिष्टः इदं पुत्र-क्षेत्र-कलत्रादकं ममेति
-पण्डितानाम् अपि संसारित्व-प्रतीते क्षेत्रज्ञस्य वस्तुतः संसारासंस्पर्शे
-विद्वद्-अनुभवो विरुध्येदिति चेन्नेदं पाण्डित्यं  
-कूट-स्थासंसार्य्-आत्म-दर्शनं
-कुंतु क्षेत्र-ज्ञ एवात्म-दर्शनं क्षेत्रज्ञ  
-कूटस्थं पश्यतां अयम् अहं कर्ता
-ममेदं भोग्यं रयान् ममानेन कर्मणेदं फलं सेत्स्यतीति प्रत्ययो न संभवति।
-कूट-स्थात्मधीविरुद्धत्वाद् अस्य प्रत्ययस्य।  
-नन्वविक्रियात्म-दर्शिनो
-बोगकर्माकाङ्क्षयोर् अभावे कः शास्त्राधिकारितिचेत् दुर्वचत्वात् तस्य
-निवृत्ति-निष्ठत्वं न सिध्यतीति चेत् सत्यम्।  
-तथापि
-कार्य-करण-संघात-व्यापारोपरमे निवृत्तिर् उपचर्यते।  
-इदं चान्यत्पाण्डित्यं
-कस्यचित् पण्डितंमन्यस्य।  
-क्षेत्रज्ञ ईश्वर एव क्षेत्रं चान्यत्।
-क्षेत्रज्ञ-विषयः अहं तु वस्तुतः संसारी सुखी दुःखी च।  
-ननु संसारित्वस्य
-वास्तवत्वे तद् अनिवृत्त्या पुरुषाथा-सिद्धिर् इति चेन्न।  
-क्षेत्रं ज्ञात्वा ततो
-निष्कृष्टस्य क्षेत्रज्ञस्य ज्ञानेन मम संसारी-परमस्य कर्तव्यत्वात्।  
-ननु
-क्षेत्रज्ञ-ज्ञानं खतं संसारोपरत्य्-उत्पादकम् इति चेत्।  
-ध्यानेनेश्वरं
-क्षेत्रज्ञं साक्षात्कृत्य तत्-स्वरुपावस्थानेनेति गृहाण।  
-तथा चाहं वस्तुतः
-संसारी असंसारिणः क्षेत्रज्ञाद् ईश्वराद् अन्यस्तस्मान् मम
-संसारिणोऽसंसारिश्वरत्वं कर्तव्यभित्येवं यो बुध्यते यो वा तथाविधं ज्ञानं
-त्वया संपादनीयम् इति बोधयति नासौ क्षेत्र-ज्ञः।  
-अन्यथोपदेशानर्थक्यमित्य्-एवं
-मन्यमानो पण्डितापसदः।  
-अयम् आत्मा ब्रह्मेत्याद्य्-आत्मनो
-ब्रह्मत्व-बोधक-श्रुत्या प्रतिपादितोपपत्त्या च विरोधात्।  
-ननु संसारस्य
-वस्तुत्वाभ्युपगमात् संसारावस्थायां  
-कर्म-काण्डस्यार्थवत्त्वं
-संसारि-निरासेनात्मनो ब्रह्मत्वे ध्यानादिना साधिते मोक्षावस्थायां
-ज्ञान-काण्डस्यार्थवत्त्वं तत्कथं यथोक्त-ज्ञानवान् पण्डितापसन इत्युच्यत इति
-चेत्।  
+मूढानां प्रवृत्ति-निवृत्त्यो रागादि-दोषाधीनत्वेन विवेक्य्-अनुगामित्वाभावात्।  
+श्येनाद्य्-अभिचारिकर्मणि विवेक-नाम-प्रवृत्ताव् अपि इतरेषां प्रवृत्ति-दर्शनेन तद् अप्रवृत्ताव् इतरेषामप्यप्रवृत्तिर् इति नियन्तुमशक्यत्वात्।  
+स्वभावस् तु प्रवर्तते इत्य् उक्तत्वेन प्रवृत्तेः स्वभावाख्याज्ञान-कार्यत्वाद् विवेकिनां प्रवृत्त्यभावेऽप्यज्ञानां प्रवृत्त्य्-अभावायोगात्।  
+तस्माद् अविद्या-मात्रः विधि-निषेधाधीन-प्रवृत्ति-निवृत्त्य्-आत्मको तथा मिथ्याज्ञानस्य परमार्थ-वस्तु-दूषणे ऽसामर्थ्यमतो भगवतेदमुक्तंक्षेत्रज्ञं तापि मां विद्धि सर्व-क्षेत्रेषु भारत इति।  
+एवंचोक्तयुक्त्यात्वं वा अहम् अस्मि भगवो देवते अहं वै त्मसि अहं ब्रह्मास्मि तत् सत्यं स आत्मा  
+तत्त्वम् असि इत्यादि-श्रुत्या असकृद् उपदेशाच् च प्रतिमायां विष्णु-बुद्धिर् इव  
+क्षेत्र-ज्ञ ईश्वर-बुद्धिर् इति बाल-विमोहन-मात्रं गौणत्व-प्रसङ्गात् वाक्यवैरुप्याच् च।  
+अथ योऽन्यां देवताम् उपास्तेऽन्योसावन्योऽन्योऽहमस्मीति न स वेद।  
+मृत्योः स मृत्युम् आप्राप्नोति य इह नानेव पश्यति।  
+सर्व तं परादाद् योन्यत्रात्मनः सर्वं वेद इत्यादि-श्रुतिभिर् भेदर्शनस्य निषिद्धत्वाच् च।  
+यत् पुनर्-उक्तं विरुद्ध-धर्मवत्त्वाद् ऐक्यं न संभवतीति तद् अपि न।  
+विरुद्धमर्मताया मिथ्यात्वोपपत्त्या जहद्-अजहल्-लक्षणया सो ऽयंदेवदत्त इतिवद् ऐक्यस्य सुवचत्वात्। तसमात् क्षेत्रज्ञस्येश्वराभिन्नस्य न संसार-संस्पर्शः।  
+ननु संसारिणामिवाहं ब्राह्मण एवम् आभिजात्यादि-विशिष्टः इदं पुत्र-क्षेत्र-कलत्रादकं ममेति पण्डितानाम् अपि संसारित्व-प्रतीते क्षेत्रज्ञस्य वस्तुतः संसारासंस्पर्शे विद्वद्-अनुभवो विरुध्येदिति चेन्नेदं पाण्डित्यं  
+कूट-स्थासंसार्य्-आत्म-दर्शनं कुंतु क्षेत्र-ज्ञ एवात्म-दर्शनं क्षेत्रज्ञ  
+कूटस्थं पश्यतां अयम् अहं कर्ता ममेदं भोग्यं रयान् ममानेन कर्मणेदं फलं सेत्स्यतीति प्रत्ययो न संभवति। कूट-स्थात्मधीविरुद्धत्वाद् अस्य प्रत्ययस्य।  
+नन्वविक्रियात्म-दर्शिनो बोगकर्माकाङ्क्षयोर् अभावे कः शास्त्राधिकारितिचेत् दुर्वचत्वात् तस्य निवृत्ति-निष्ठत्वं न सिध्यतीति चेत् सत्यम्।  
+तथापि कार्य-करण-संघात-व्यापारोपरमे निवृत्तिर् उपचर्यते।  
+इदं चान्यत्पाण्डित्यं कस्यचित् पण्डितंमन्यस्य।  
+क्षेत्रज्ञ ईश्वर एव क्षेत्रं चान्यत्। क्षेत्रज्ञ-विषयः अहं तु वस्तुतः संसारी सुखी दुःखी च।  
+ननु संसारित्वस्य वास्तवत्वे तद् अनिवृत्त्या पुरुषाथा-सिद्धिर् इति चेन्न।  
+क्षेत्रं ज्ञात्वा ततो निष्कृष्टस्य क्षेत्रज्ञस्य ज्ञानेन मम संसारी-परमस्य कर्तव्यत्वात्।  
+ननु क्षेत्रज्ञ-ज्ञानं खतं संसारोपरत्य्-उत्पादकम् इति चेत्।  
+ध्यानेनेश्वरं क्षेत्रज्ञं साक्षात्कृत्य तत्-स्वरुपावस्थानेनेति गृहाण।  
+तथा चाहं वस्तुतः संसारी असंसारिणः क्षेत्रज्ञाद् ईश्वराद् अन्यस्तस्मान् मम संसारिणोऽसंसारिश्वरत्वं कर्तव्यभित्येवं यो बुध्यते यो वा तथाविधं ज्ञानं त्वया संपादनीयम् इति बोधयति नासौ क्षेत्र-ज्ञः।  
+अन्यथोपदेशानर्थक्यमित्य्-एवं मन्यमानो पण्डितापसदः।  
+अयम् आत्मा ब्रह्मेत्याद्य्-आत्मनो ब्रह्मत्व-बोधक-श्रुत्या प्रतिपादितोपपत्त्या च विरोधात्।  
+ननु संसारस्य वस्तुत्वाभ्युपगमात् संसारावस्थायां  
+कर्म-काण्डस्यार्थवत्त्वं संसारि-निरासेनात्मनो ब्रह्मत्वे ध्यानादिना साधिते मोक्षावस्थायां ज्ञान-काण्डस्यार्थवत्त्वं तत्कथं यथोक्त-ज्ञानवान् पण्डितापसन इत्युच्यत इति चेत्।  
 उच्यते।  
-संसार-मोक्ष्योः शास्त्रस्य चार्थवत्त्वं करोमीति मन्यमानः
-पण्डितापसद एव।  
-यतः कल्पितं संसारित्वम् अधिकृत्य साध्य-साधन-संबन्धं बोधयतः
-कर्म-काण्डस्य तथाविधं संसारित्वं पराकृत्याखण्डैक-रसे प्रत्यग् ब्रह्मणि
-पर्यवस्यतः ज्ञान-काण्डस्य आत्मनः शास्त्र-सिद्धं ब्रह्मत्वं च त्यक्त्वा
-संसारित्वस्य वास्तवत्वमात्मनो ऽब्रह्मत्वं च कल्पयन्नात्महा भूत्वा
-शास्त्रार्थ-संप्रदाय-रहितत्वात्
-तत्त्वम् असीतिवत् प्रसिद्ध–क्षेत्र-ज्ञानुवादेनाप्रसिद्धं तस्येश्वरत्वं
-क्षेत्रज्ञं चापि मां विद्धीत्य् उपदेशतः श्रुतं तस्य हानिमश्रुत्य् अस्य
-जीवेश्वरयोर् भेदस्य कल्पनां च कुर्वनत्स्वयं मूढः क्षेत्रज्ञं तापि मां
-विद्धीत्य्-अनेन सर्वक्षेत्रान्तर्यामी परो जीवाद् अन्यो निरुप्यते न तु
-जीवस्येश्वरत्वं बोध्यते इत्य् अन्यांश् च व्यामोहयति।
-तस्मादसंप्रदाय-विद्य-थोक्तं पाण्डित्यं पुरुस्कृत्य सर्व-शास्त्रार्थ-विद् अपि
-मूर्ख-वद्-उपेक्षणीयः।  
-तथाच विद्या-विद्यायोर् वैलक्षण्याभ्युपगमात् ईश्वरस्य
-क्षेत्रज्ञैकत्वे संसारित्वं प्राप्नोति  
-क्षेत्र-ज्ञानां चेश्वरैकत्वे
-संसारिणोऽभावात् संसाराभाव-प्रसङ्ग इत्य् एतौ दोषौ प्रत्युक्तौ।
-अविद्या-परिकल्पित-दोषेण तद् विषयं वस्तु न दुष्यतीत्यत्र
-दृष्टान्तस्योक्तत्वात्।  
-संसार-संसारिणोर् अविद्या-कल्पितत्वेनोपपत्तेः।
-नन्व्-अविद्या संसार-संसारिणौ कल्पयन्ती() आश्रयान्तराभावात् क्षेत्रज्ञाश्रया
-तस्य त तद्वत्तत्वम् एव संसारित्वम्।
-नचाविद्यावत्त्वम् अविद्या-कृतम् अनवस्था-प्रसङ्गात्।  
-ननूत्खातद्-अन्तोरगवद्-अविद्या किं
-करिष्यतीतिचेन्नाहं दुःख्यहं सुखीति तत्-कृतस्य दुःखित्वादेः
-प्रत्यक्ष-सिद्धत्वाद् इति चेन्न।  
-क्षेत्र-ज्ञ आपाद्यामानस्य दोष-जातस्य
-ज्ञेयत्वोपपत्त्या क्षेत्र-धर्मत्वेन  
+संसार-मोक्ष्योः शास्त्रस्य चार्थवत्त्वं करोमीति मन्यमानः पण्डितापसद एव।  
+यतः कल्पितं संसारित्वम् अधिकृत्य साध्य-साधन-संबन्धं बोधयतः कर्म-काण्डस्य तथाविधं संसारित्वं पराकृत्याखण्डैक-रसे प्रत्यग् ब्रह्मणि पर्यवस्यतः ज्ञान-काण्डस्य आत्मनः शास्त्र-सिद्धं ब्रह्मत्वं च त्यक्त्वा संसारित्वस्य वास्तवत्वमात्मनो ऽब्रह्मत्वं च कल्पयन्नात्महा भूत्वा शास्त्रार्थ-संप्रदाय-रहितत्वात् तत्त्वम् असीतिवत् प्रसिद्ध–क्षेत्र-ज्ञानुवादेनाप्रसिद्धं तस्येश्वरत्वं क्षेत्रज्ञं चापि मां विद्धीत्य् उपदेशतः श्रुतं तस्य हानिमश्रुत्य् अस्य जीवेश्वरयोर् भेदस्य कल्पनां च कुर्वनत्स्वयं मूढः क्षेत्रज्ञं तापि मां विद्धीत्य्-अनेन सर्वक्षेत्रान्तर्यामी परो जीवाद् अन्यो निरुप्यते न तु जीवस्येश्वरत्वं बोध्यते इत्य् अन्यांश् च व्यामोहयति। तस्मादसंप्रदाय-विद्य-थोक्तं पाण्डित्यं पुरुस्कृत्य सर्व-शास्त्रार्थ-विद् अपि मूर्ख-वद्-उपेक्षणीयः।  
+तथाच विद्या-विद्यायोर् वैलक्षण्याभ्युपगमात् ईश्वरस्य क्षेत्रज्ञैकत्वे संसारित्वं प्राप्नोति  
+क्षेत्र-ज्ञानां चेश्वरैकत्वे संसारिणोऽभावात् संसाराभाव-प्रसङ्ग इत्य् एतौ दोषौ प्रत्युक्तौ। अविद्या-परिकल्पित-दोषेण तद् विषयं वस्तु न दुष्यतीत्यत्र दृष्टान्तस्योक्तत्वात्।  
+संसार-संसारिणोर् अविद्या-कल्पितत्वेनोपपत्तेः। नन्व्-अविद्या संसार-संसारिणौ कल्पयन्ती() आश्रयान्तराभावात् क्षेत्रज्ञाश्रया तस्य त तद्वत्तत्वम् एव संसारित्वम्। नचाविद्यावत्त्वम् अविद्या-कृतम् अनवस्था-प्रसङ्गात्।  
+ननूत्खातद्-अन्तोरगवद्-अविद्या किं करिष्यतीतिचेन्नाहं दुःख्यहं सुखीति तत्-कृतस्य दुःखित्वादेः प्रत्यक्ष-सिद्धत्वाद् इति चेन्न।  
+क्षेत्र-ज्ञ आपाद्यामानस्य दोष-जातस्य ज्ञेयत्वोपपत्त्या क्षेत्र-धर्मत्वेन  
 क्षेत्रज्ञधर्मात्वाभावात्।  
-न च
-क्षेत्र-द्वारा क्षेत्रज्ञस् तत्-कृत-दोषवत्तया दुष्यति क्षेयेन ज्ञातुः
-संसर्गे ज्ञेयत्वाभाव-प्रसंगेन तेन ज्ञातुः संसर्गानुपपत्तेः।  
-ननु
-धर्म-धर्मित्वेन संसर्गे ऽपि ज्ञेयत्वे का क्षतिर् इति चेत्।
-अविद्यावत्त्व-दुःखित्वादेर् आत्म-धर्मत्वे  
-स्व-धर्मस्य च स्व-ज्ञेयत्वे
-स्वस्यापि स्व-ज्ञेयत्वापत्त्या कर्म-कर्तृ-विरोध इति गृहाण।  
-किंच विमतं
-नात्माश्रितं तज्-ज्ञेयत्वात् रुपादिवदित्य्-अनुमानात्।  
-दुःखित्वादेः
-प्रत्यक्षेणोपलभ्यमानत्वेन ज्ञेयत्वेनात्म-धर्मत्वं न संभवति तद् धर्मत्वे वा
-ज्ञेयत्वम्।  
-किंच महा-भूतानीत्यादिना ज्ञेय-मात्रस्य क्षेत्रान्तर्भाव-कथनात्
-एतद्यो वेत्तीत्युक्त्या क्षेत्रज्ञस्य ज्ञातृत्वानिर्णयाज् ज्ञेयं सर्वं
-क्षेत्रं ज्ञातैव क्षेत्र-ज्ञ इत्य् अवधार्यते।
-तस्मात् प्रमाण-युक्त्याख्यावष्ट-भान्तराभावात् केवलाविद्या-वष्टम्भात्
-अविद्या-दुःखित्वादेः,क्षेत्रज्ञ-धर्मत्वं तस्य च प्रत्यक्षोपलभ्यत्वम् इति
-विरुद्धमुच्यते।  
-ननु यया अविद्या विरुद्धम् अपि निर्वोढुं शक्यते तस्याः
-स्वातन्त्र्याभावात् चितो ऽन्यस्य वास्तववस्तुनो ऽविद्य-सानत्वात् आविद्यकस्य
-च विद्यमानत्वे ऽपि तस्य तत्-कार्यतया तद् आश्रयत्वासंभात् अविद्या कस्येति
-चेत्।  
+न च क्षेत्र-द्वारा क्षेत्रज्ञस् तत्-कृत-दोषवत्तया दुष्यति क्षेयेन ज्ञातुः संसर्गे ज्ञेयत्वाभाव-प्रसंगेन तेन ज्ञातुः संसर्गानुपपत्तेः।  
+ननु धर्म-धर्मित्वेन संसर्गे ऽपि ज्ञेयत्वे का क्षतिर् इति चेत्। अविद्यावत्त्व-दुःखित्वादेर् आत्म-धर्मत्वे  
+स्व-धर्मस्य च स्व-ज्ञेयत्वे स्वस्यापि स्व-ज्ञेयत्वापत्त्या कर्म-कर्तृ-विरोध इति गृहाण।  
+किंच विमतं नात्माश्रितं तज्-ज्ञेयत्वात् रुपादिवदित्य्-अनुमानात्।  
+दुःखित्वादेः प्रत्यक्षेणोपलभ्यमानत्वेन ज्ञेयत्वेनात्म-धर्मत्वं न संभवति तद् धर्मत्वे वा ज्ञेयत्वम्।  
+किंच महा-भूतानीत्यादिना ज्ञेय-मात्रस्य क्षेत्रान्तर्भाव-कथनात् एतद्यो वेत्तीत्युक्त्या क्षेत्रज्ञस्य ज्ञातृत्वानिर्णयाज् ज्ञेयं सर्वं क्षेत्रं ज्ञातैव क्षेत्र-ज्ञ इत्य् अवधार्यते। तस्मात् प्रमाण-युक्त्याख्यावष्ट-भान्तराभावात् केवलाविद्या-वष्टम्भात् अविद्या-दुःखित्वादेः,क्षेत्रज्ञ-धर्मत्वं तस्य च प्रत्यक्षोपलभ्यत्वम् इति विरुद्धमुच्यते।  
+ननु यया अविद्या विरुद्धम् अपि निर्वोढुं शक्यते तस्याः स्वातन्त्र्याभावात् चितो ऽन्यस्य वास्तववस्तुनो ऽविद्य-सानत्वात् आविद्यकस्य च विद्यमानत्वे ऽपि तस्य तत्-कार्यतया तद् आश्रयत्वासंभात् अविद्या कस्येति चेत्।  
 किम् आश्रय-मात्रं पृच्छसि तद् विशेषं वा।  
-आद्ये तस्यादृश्यत्वेन
-पारतन्त्र्यात् किंचिन्निष्ठैव दृश्यते।  
-तथाच यम् आश्रयते तस्यैव सेत्यतो
-नाश्य-मात्रं प्रष्टव्यं तस्योपलभ्यमानमत्वात्।
-आश्रय-विशेषस्योपलभ्यमानत्वाद् एव।  
+आद्ये तस्यादृश्यत्वेन पारतन्त्र्यात् किंचिन्निष्ठैव दृश्यते।  
+तथाच यम् आश्रयते तस्यैव सेत्यतो नाश्य-मात्रं प्रष्टव्यं तस्योपलभ्यमानमत्वात्। आश्रय-विशेषस्योपलभ्यमानत्वाद् एव।  
 न द्वितीयः।  
-नहि गोमत्य् उपलभ्यमाने गावः
-कस्यति प्रश्नो युज्यते।  
-ननु गवां तद्वतश् च प्रत्यक्षत्वात्त-संबन्धो ऽपि
-प्रत्यक्ष इति तत्-प्रश्नो यथा निरर्थकः तथा ऽविद्या-तद्वतोश् च
-प्रत्यक्षत्वाभावात् प्रश्नानर्थ-क्याभावात्।
-दृष्टान्त-दार्ष्टान्तिकयोर् वैषम्यम् इति
-चेदप्रत्यक्षेणाविद्यावताऽवित्यासंबन्धे ज्ञाते तव किं स्यात्।
-नन्व् अविद्याया अनर्थ-हेतुत्वात् परिहर्तव्या स्याद् इति चेत् यस्यास्ति सा स तां
-परिहरिष्यति।  
-ननु ममैवाविद्या तत्-परिहारे मयैव प्रयतितव्यम् इति चेत्
-तर्ह्यविर्यां तद्वन्तं चात्मानं जानासीत् यतः प्रश्नानर्थक्यम्।  
-ननु
-जानन्नपि तद् विषय-प्रत्यक्षाभावात् पृच्छामीति चेत्
-अहम् अविद्या-वान-विद्या-कार्य-वत्त्वात् व्यतिरेकेण मुक्तात्मवद् इत्य् अनुमानेन
-चेज्जानासि तर्हि संबन्ध-ग्रहणं कथं।  
-ज्ञातैवात्मा स्वस्याविद्या-संबन्धं
-जानाति किंवान्यो ज्ञाता।  
+नहि गोमत्य् उपलभ्यमाने गावः कस्यति प्रश्नो युज्यते।  
+ननु गवां तद्वतश् च प्रत्यक्षत्वात्त-संबन्धो ऽपि प्रत्यक्ष इति तत्-प्रश्नो यथा निरर्थकः तथा ऽविद्या-तद्वतोश् च प्रत्यक्षत्वाभावात् प्रश्नानर्थ-क्याभावात्। दृष्टान्त-दार्ष्टान्तिकयोर् वैषम्यम् इति चेदप्रत्यक्षेणाविद्यावताऽवित्यासंबन्धे ज्ञाते तव किं स्यात्। नन्व् अविद्याया अनर्थ-हेतुत्वात् परिहर्तव्या स्याद् इति चेत् यस्यास्ति सा स तां परिहरिष्यति।  
+ननु ममैवाविद्या तत्-परिहारे मयैव प्रयतितव्यम् इति चेत् तर्ह्यविर्यां तद्वन्तं चात्मानं जानासीत् यतः प्रश्नानर्थक्यम्।  
+ननु जानन्नपि तद् विषय-प्रत्यक्षाभावात् पृच्छामीति चेत् अहम् अविद्या-वान-विद्या-कार्य-वत्त्वात् व्यतिरेकेण मुक्तात्मवद् इत्य् अनुमानेन चेज्जानासि तर्हि संबन्ध-ग्रहणं कथं।  
+ज्ञातैवात्मा स्वस्याविद्या-संबन्धं जानाति किंवान्यो ज्ञाता।  
 नाद्यः।  
-स्वस्याविद्यां प्रति
-ज्ञातृत्व-काले ऽविद्याश्रयत्वेन गृहीतत्वात्
-तज्-ज्ञातृत्वेनैवोपयुक्तस्यात्मनः कर्म-कर्तृ-विरोधात् तस्याः स्वात्मनि
-संबन्ध-ग्रहासंभवात्।  
+स्वस्याविद्यां प्रति ज्ञातृत्व-काले ऽविद्याश्रयत्वेन गृहीतत्वात् तज्-ज्ञातृत्वेनैवोपयुक्तस्यात्मनः कर्म-कर्तृ-विरोधात् तस्याः स्वात्मनि संबन्ध-ग्रहासंभवात्।  
 न द्वितीयः।  
 अनवस्थाप्रसङ्गात्।  
-तथा चाविद्यादिकं
-ज्ञेयं ज्ञेयम् एव ज्ञाता च ज्ञातैवातो ऽविद्या-दुःखित्वार्धैर् न ज्ञातुः
-क्षेत्रज्ञस्य किंचिद् दुष्यति।  
-ननु दोषवत् क्षेत्र-ज्ञातृत्वमेवात्मनो दोष
-इति चेत् किं ज्ञातृत्वं ज्ञान-क्रिया-कर्तृत्वं उत ज्ञान-स्वरुपत्वम्।  
-नाद्यः।
-तद् अनभ्युपगमेन तत्-प्रयुक्त-दोषाभावात्।  
-द्वितीयं यथोष्णता-मात्रेण व्हनेस् तापे
-तापयितृत्वोपचारस् तथा विज्ञान-स्वरुपस्याऽविक्रियात्मनो
-विज्ञातृत्वोपचाराददोष इत्य् अलं विस्तरेण।
+तथा चाविद्यादिकं ज्ञेयं ज्ञेयम् एव ज्ञाता च ज्ञातैवातो ऽविद्या-दुःखित्वार्धैर् न ज्ञातुः क्षेत्रज्ञस्य किंचिद् दुष्यति।  
+ननु दोषवत् क्षेत्र-ज्ञातृत्वमेवात्मनो दोष इति चेत् किं ज्ञातृत्वं ज्ञान-क्रिया-कर्तृत्वं उत ज्ञान-स्वरुपत्वम्।  
+नाद्यः। तद् अनभ्युपगमेन तत्-प्रयुक्त-दोषाभावात्।  
+द्वितीयं यथोष्णता-मात्रेण व्हनेस् तापे तापयितृत्वोपचारस् तथा विज्ञान-स्वरुपस्याऽविक्रियात्मनो विज्ञातृत्वोपचाराददोष इत्य् अलं विस्तरेण।
+
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.3॥ एवं देहेन्द्रियादि-विलक्षणं स्व-प्रकाशं क्षेत्र-ज्ञमभिधाय तस्य
-पारमार्थिकं रूपम् आदाय परमात्मनैक्यम् आह -- क्षेत्रज्ञमिति।  
-सर्व-क्षेत्रेषु य
-एकः क्षेत्र-ज्ञः स्व-प्रकाशः चैतन्य-रूपो नित्यो विभुश् च
-तम-विद्या-ध्यारोपित-कर्तृत्वभोर्क्तृत्वादि-संसार-धर्ममाविद्यक-रूप-परित्यागेन
-माम् ईश्वरमसंसारिणम् अद्वितीय-ब्रह्मानन्द-रूपं विद्धि जानीहि।  
-हे भारत; एवंच
-क्षेत्रं मायाकल्पितं मिथ्या; क्षेत्रज्ञश् च
-परमार्थ-सत्यस्तद्-भ्रमाधिष्ठानम् इति क्षेत्र-क्षेत्र-ज्ञयोर् यज्-ज्ञानं तद् एव
-मोक्ष-साधनत्वाज् ज्ञानं अविद्याविरोधि प्रकाश-रूपं मम मतं अन्यत्त्व-ज्ञानम् एव
-तदविरोधित्वादित्यभिप्रायः।  
-अत्र जीवेश्वरयोर् आविद्यको भेदः
-पारमार्थिकस्त्वभेद इत्य्-अत्र युक्तयो भाष्यकृद्भिर्वर्णिताः।  
-अस्माभिस् तु
-ग्रन्थ-विस्तर-भयात् प्राग् एव बहुधोक्तत्वाच् च नोपन्यस्ताः।
+॥13.3॥ एवं देहेन्द्रियादि-विलक्षणं स्व-प्रकाशं क्षेत्र-ज्ञमभिधाय तस्य पारमार्थिकं रूपम् आदाय परमात्मनैक्यम् आह -- क्षेत्रज्ञमिति।  
+सर्व-क्षेत्रेषु य एकः क्षेत्र-ज्ञः स्व-प्रकाशः चैतन्य-रूपो नित्यो विभुश् च तम-विद्या-ध्यारोपित-कर्तृत्वभोर्क्तृत्वादि-संसार-धर्ममाविद्यक-रूप-परित्यागेन माम् ईश्वरमसंसारिणम् अद्वितीय-ब्रह्मानन्द-रूपं विद्धि जानीहि।  
+हे भारत; एवंच क्षेत्रं मायाकल्पितं मिथ्या; क्षेत्रज्ञश् च परमार्थ-सत्यस्तद्-भ्रमाधिष्ठानम् इति क्षेत्र-क्षेत्र-ज्ञयोर् यज्-ज्ञानं तद् एव मोक्ष-साधनत्वाज् ज्ञानं अविद्याविरोधि प्रकाश-रूपं मम मतं अन्यत्त्व-ज्ञानम् एव तदविरोधित्वादित्यभिप्रायः।  
+अत्र जीवेश्वरयोर् आविद्यको भेदः पारमार्थिकस्त्वभेद इत्य्-अत्र युक्तयो भाष्यकृद्भिर्वर्णिताः।  
+अस्माभिस् तु ग्रन्थ-विस्तर-भयात् प्राग् एव बहुधोक्तत्वाच् च नोपन्यस्ताः।
+
 </details>
 
 <details><summary>रामरायः - ३</summary>
@@ -4264,11 +5553,201 @@ be explained.
 अत एवोक्तम् `–` ‘क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत’ इति। एतदद्वैतज्ञानस्यैव जीवे कल्पितसर्वसंसारतमोनिरसन- भास्करत्वात् सम्यग्ज्ञानत्वम्। यद्धि सर्वानर्थनिबर्हणक्षमं तद्धि सम्यग्ज्ञानम्। अस्य च सम्यग्ज्ञानत्वं न मन्दप्रज्ञपुरुषकल्पितं, किन्तु सर्वज्ञेश्वरोक्तमेवेति सत्यमेव। एतदभिप्रायेणैवोक्तम् `–` ‘क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत् तज्ज्ञानं मतं मम’ इति॥२॥
 
 [[६४८]]
+
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
 
-And what that Kshetra is, and of what nature, and what its changes; and whence is what; and who He is and what His powers; this hear thou briefly from Me.
+And do thou also know Me as Kshetrajna in all Kshetras, O Bhârata. The knowledge of Kshetra and Kshetrajna is deemed by Me as the knowledge
+
+Thus Kshetra and Kshetrajna have been described.—Is this all the knowledge that one has to acquire about them?—No. Listen :
+
+Do thou also know the Kshetrajna, described above, to be Myself, to be the Supreme Lord, not a being of the world (samsâra). The meaning is this :—The Kshetrajna who is in all Kshetras, and who is differentiated by the manifold upàdhis or Kshetras, from Brahmâ down to a clump of grass, is, you should understand, really devoid of all the various upádhis (conditions) and is inaccessible to any such word or thought as 'sat' or 'asat', existent or non-existent. As nothing else remains to be known apart from the true nature of Kshetra, Kshetrajna and the Ísvara, that knowledge by which the two objects of knowledge, Kshetra and Kshetrajna, are known is considered by Me—the Lord, Vishnu—to be the right knowledge.
+
+(Objection) :—If only one Being, namely, Îsvara, exists in all Kshetras, if there exists no being, no other enjoyer, distinct from Him, it would follow either that the Îsvara is a samsârin ; or that there is no samsâra because there is no samsárin, none else apart from the Ísvara. Neither conclusion is acceptable; for, then, it would follow that the scriptures which treat of bondage and liberation and their respective causes would have no purpose to serve. Moreover, the conclusion is opposed to all evidence, including sensuous perception (pratyaksha). In the first place, pleasure and pain and their causes, which together constitute the samsàra, are known to us by immediate perception. And from our perception of variety in the world may also be inferred the existence of samsàra arising from dharma and a-dharma. All this would be inexplicable if the Âtman and the Ísvara, the Self and the Lord, be identical.
+
+(Answer) :—No; for, that can be explained as due to a distinction between jnâna and ajnâna, between knowledge and ignorance. It has been said : "These, what is known as wisdom and what is known as unwisdom, are quite distinct and lead to different goals."—(Katha-Up. ii. 4.)
+
+And so also a distinction through effect between vidyà and avidyá, wisdom and unwisdom, as producing quite opposite results,—the right and the sweet,—is pointed out (in the same Upanishad and in the same context), wisdom leading to the right, while the sweet is the effect of unwisdom. Accordingly, Vyàsa says:
+
+‘Then there are these two paths, &c.’—(Moksha-dharma, 24-6.)
+
+‘There are only these two paths,’ &c.
+
+Here (in the Gítà) also two paths have been spoken of. Now, we learn from the sruti, smriti and reasoning, that unwisdom with its effect should be got rid of. As to the sruti, the following passages may be quoted:
+
+"If in this world a person knows (the Self), then the true end is gained; if a person in this world does not know (the Self), then there will be a great calamity."—(Kena-Upanishad, 2-5).
+
+‘He who knows Him (the Supreme Self) thus becomes immortal here; there is no other way to reach the Goal.’—(Purusha-sûkta.)
+
+‘The wise man is afraid of nothing’—(Taittiríya-Upanishad, 2-4).
+
+As regards the ignorant person:—
+
+‘But to him there is the fear (of samsâra).’--(Ibid. 2-7.)
+
+‘Those who live in the midst of avidyâ or ignorance ……go round and with an erring step, deluded as blind people led by the blind!’—(Katha-Upanishad. 2-5).
+
+‘He who knows Brahman is Brahman Itself.’—(Mundaka-Up. 3-2-9).
+
+“Whoever worships another Deity, thinking ‘He is another, another am I,’ he does not know; for, he is like a beast for the Gods.”—(Brihadàranyaka-Up. 1-4-10). As to him who knows the Self,
+
+‘He becomes all this.’—(Ibid. 1-4-10).
+
+“When men can roll up the sky like leather, then (only, not till then) can the end of sorrow be, without men knowing God” (Svetá. Up. 6-20).
+
+And passages from the smṛiti—the Bhagavad-Gîtá v. 15, 19, and xiii. 28,—may also be quoted. By reasoning (nyâya) also we come to the same conclusion. It is said:
+
+‘Men avoid by knowledge serpents, thorns and wells; by ignorance some fall into them; see how estimable is the effect of knowledge.’—(Mokshadharma, 201-16)
+
+Thus[^ms_13_3_1] we see that an ignorant man regards the physical body, etc., as the Self, is impelled by attachment and hatred and the like, performs righteous and unrighteous deeds (Dharma and A-dharma), and is born and dead, while those are liberated who, knowing the Self to be distinct from the body and the like, give up attachment and hatred, and no longer engage in righteous or unrighteous deeds to which those passions may lead. This nobody can deny by argument. Such[^ms_13_3_2] being the case, the Kshetrajña, who is the Ísvara Himself, appears to be a saṃsârin owing to a distinction in the upâdhis set up by avidyâ, in the same way that the Âtman or individual Self appears (by avidyâ) to be identical with the physical body, &c. It is a well-ascertained truth that that notion of identity of the individual Self with the not-Self,—with the physical body and the like,—which is common to all mortal creatures is caused by avidyá, just as a pillar (in darkness) is mistaken (through avidyâ) for a human being. But thereby no essential quality of the man is actually transferred to the pillar, nor is any essential quality of the pillar actually transferred to the man. Similarly, consciousness never actually pertains to the body; neither can it be that any attributes of the body—such as pleasure, pain and dulness—actually pertain to Consciousness, to the Self; for, like decay and death, such attributes are ascribed to the Self through avidyá.
+
+[^ms_13_3_1]: Here follows the nyàya or reasoning above referred to.—(A).
+[^ms_13_3_2]: Knowledge and ignorance being, as shewn above, distinct in kind and in
+
+(Objection):—No, the two cases are dissimilar. The pillar and the man are both objects of cognition (i.e., external to the Self) and are as such mistaken one for the other by the cogniser through avidyá, whereas you say that the body and the Self, which are respectively the cognised and the cogniser, are mistaken one for the other. Thus the illustration differs from what has to be illustrated. Wherefore[^ms_13_3_3] the attribute of the body, though an object of cognition, actually pertains to the Self, the cogniser.
+
+[^ms_13_3_3]: The identifying of the Self with the body being no mere illusion (bhrama).
+
+(Answer):—No; for, then the Self would also become unconscious, &c. If the attributes—such as pleasure, pain, delusion, desire, hatred—of the body, etc., i. e. of Kshetra (Matter) which is an object of cognition, could ever pertain to the Self, the cogniser, then it would be necessary to state a reason for the difference,—i. e., to explain why a few attributes only of Khetra (an object of cognition) which are ascribed to the Self by avidyâ actually pertain to the Self, while others such as decay and death do not. On the other hand, we are led to infer that those qualities of Kshetra do not actually pertain to the Self, because, like decay and death, they also are attributed to the Self by avidyâ; as also because they are objects shunned or sought for, and so on. Such being the case,—inasmuch as saṁsàra which consists in doing and enjoying, and which has its root in the cognized, is only attributed to the cognizer by avidyà,—the cogniser is not thereby affected, just as the âkâsa or ether is not affected by the attributes of dirtiness and concavity which are ascribed to it by children through ignorance.
+
+Thus, it cannot be imagined that the Kshetrajña, the Lord, though existing in all Kshetras, can ever so much as smell of the nature of a saṁsârin. Nowhere in our experience have we found anything improved or spoiled by a quality being falsely attributed through avidyâ.
+
+As to the contention that the illustration is not quite analogous, we reply that it is wrong to say so.—Why?—For, the intended point of agreement between the illustration and the thing illustrated consists in something being falsely attributed through ignorance. In this respect, both agree. But as to the contention that no false attribution of the qualities of the object to the subject is ever experienced, it has been shewn that even this contention fails in the case of decay and death.
+
+(Objection):—As possessed of avidyâ, Kshetrajña is a saṁsârin.
+
+(Answer):—No; for avidyâ is born of Tamas. As partaking of the nature of a veil, avidyâ—whether causing perception of what is quite the contrary of truth, or causing doubt, or causing nescience or non-perception of a truth—is a Tâmasic notion, i.e., a notion born of Tamas; for, on the dawn of the light of discrimination, it disappears; and (for instance) we find the same three modes of avidyâ—such as non-perception, &c.,—arising also from timira (an eye-disease causing dimness of sight), which is Tâmasic, as partaking of the nature of a veil.[^ms_13_3_4]
+
+[^ms_13_3_4]: That is to say, the three forms of avidyâ are due to a certain disorder, and are not therefore attributes of the Self—(A).
+
+(Objection):—Then avidyâ is an inherent property (dharma) of the cogniser.
+
+(Answer):—No; for, we see that it is the organ of sight that is affected with the disease of timira.
+
+(To explain):—You (the opponent) say: Avidyâ is an inherent property of the cogniser. As possessed of this avidyâ, Kshetrajña is a saṁsârin. It is therefore unjust to say that Kshetrajña is the Ísvara Himself and not a saṁsârin.
+
+We reply: It is not right to say so; for, we see that such diseases as lead to the perception of what is contrary to truth, and so on, pertain to the eye, to the organ. Neither the perception of what is contrary to truth, nor the cause thereof (viz., the disease of timira), pertains to the percipient; for, when timira is removed by the treatment of the eye, the percipient is no longer subject to such perception, which is therefore not a property of the percipient. Similarly, non-perception, false perception, and doubt, as well as their cause, properly pertain the instrument, to one or another sense-organ, but not to the Kshetrajña, the cogniser. Moreover, they are all objects of cognition and cannot therefore form the properties of the cogniser, any more than the light of a lamp. And because they are cognisable, it follows also that they can be cognised only through some organ which is distinct from the cogniser; and no philosopher admits that, in the state of liberation wherein all the sense-organs are absent, there is any such evil as avidyà. If they (false perception, &c.) were essential properties of the Self, of the Kshetrajña, as the heat is an essential property of fire, there could be no getting rid of them at any time; and it is impossible for the immutable and formless Self, all-pervading like the àkàsa, to unite or part with anything whatsoever. Wherefore we conclude that the Kshetrajña is ever identical with Îsvara. The Lord also says, "Being beginningless and without qualites."* (xiii. 31).
+
+(Objection):—Then, in the absence of samsâra and samsârins, the conclusion is inevitable that the sástra or scripture serves no purpose, and so on.
+
+(Answer):—No; for, it is admitted by all. The burden of explaining an objectionable point admitted into their systems by all those philosophers who argue the existence of Átman does not lie on only one of them.—In what way do all classes of philosophers admit into their systems this [^ms_13_3_5] objectionable point?—All philosophers who admit the existence of a Self agree that liberated Selfs are not conscious of saṃsâra or of the state of being bound to saṃsâra; still, it is not belived that their systems are open to the objection that the śâstra serves no purpose. So, according to our view, when the Kshetrajñas become one with the Lord, then let the sàstra serve no purpose. It has, however, a purpose to serve where there is avidyà. Just as, with the dualists (dvaitins) of all classes, the sâstra has a purpose to serve only in the state of bondage, but not in the state of liberation, so with us also.
+
+[^ms_13_3_5]: The Lord teaches here that the Self is devoid of attributes.—(A.)
+
+(Objection):—All dualistic philosophers (Dvaitins) hold that states of bondage and liberation are real conditions of the Self, real in the literal sense of the term. Since thus there really exist something to be avoided and something to be attained, as also the means thereto, the śástra has some purpose to serve. But in the case of the non-dualists (Advaitins), the dual world is unreal; and as the bondage of the Self is caused by avidyâ, it is also unreal. Thus the śástra would have no subject to treat of and would therefore serve no purpose.
+
+(Answer):—No; for, the Self cannot (really) exist in different states.—If bondage and liberation be states of the Self, they must be either simultaneous or successive. They cannot be simultaneous states of the Self as they are mutually opposed, just as motion and rest cannot be simultaneous states of one and the same thing. If successive, they are either caused or uncaused by another. If uncaused by another, there can be no liberation. If caused by another, they cannot be inherent in the Self and cannot therefore be real. And this is opposed to the hypothesis[^ms_13_3_6]. Moreover, if we would determine the order of their occurrence, the state of bondage should come first, without a beginning, but having an end; and this is opposed to all evidence. Similarly, it has to be admitted that the state of liberation has a beginning and has no end; which is alike opposed to all evidence. Nor is it possible to maintain the eternality of that which passes from one state to another.
+
+[^ms_13_3_6]: That the states of bondage and liberation are real conditions of the Self.
+
+Now, if, in order to avoid the objection of non-eternality, it be held that the states of bondage and liberation do not pertain to the Self, then even the dualists cannot avoid the objection that the śàstra has no purpose to serve. The dualists and the non-dualists being thus similarly situated, the burden of answering the objection does not lie on the non-dualists alone.
+
+In point of fact, the objection that the śâstra would have no purpose to serve cannot be brought against non-dualism; for, the śàstra is concerned with the ignorant who view things as they present themselves to their consciousness.—It is, indeed, the ignorant who identify themselves with the cause and the effect[^ms_13_3_7], with the not-Self. But not the wise; for, these latter do not identify themselves with the cause and the effect, since they know that the Self is distinct from the cause and the effect. Not even the dullest or the most insane person regards water and fire, or light and darkness, as identical; how much less a wise man. Wherefore, the injunctions and prohibitions of the sástra do not apply to him who knows the Self to be distinct from the cause and the effect. Of course, when a certain person has been commanded to do an action in the words "Do this, O Devadatta," no other person, such as Vishṇu-mitra, though standing near and hearing the word of command, thinks that he (Vishṇu-mitra) has been so ordered; he might, however, think so if he did not understand to whom the injunction has been addressed. So, too, in the case of the cause and the effect here.
+
+[^ms_13_3_7]: The cause is agency and the effect is enjoyment; or the cause is karma, adrishta, and the effect is the body to which karma has given rise.—(A.)
+
+(Objection):—Notwithstanding his knowledge that the Self is unconnected with the cause and the effect, it is quite possible for a wise man to regard himself—in reference to the connection (between the Self and the body, etc.,) once set up by avidyâ (prakṛiti)—as still bound by the injunctions of the sástra, thinking that he has been enjoined to adopt a certain course of action by which to attain a desirable end, and to avoid a certain other course of action which leads to an evil; just as a father and his sons [^ms_13_3_8] regard every one among themselves as bound by the injunctions and prohibitions addressed to every other, notwithstanding their knowledge that they are all persons distinct from each other.
+
+[^ms_13_3_8]: Vide Bṛiha. Up. 1-5-17.
+
+(Answer):--No; it is only prior to the knowledge of the Self unconnected with causes and effects that it is possible for one to identify the Self with them; for, it is only after having duly observed the injunctions and prohibitions of the sàstra—but not before[^ms_13_3_9]—that a person attains to the knowledge that the Self is quite unconnected with causes and effects. Hence the conclusion that the injunctions and prohibitions of the śāstra concern only the ignorant.
+
+[^ms_13_3_9]: Vide Vedánta-Sútras III. iv. 26-27.
+
+(Objection):—Neither those who know that the Self is independent of the body, etc., nor those who regard the mere body as the Self are, (according to non-dualists), concerned with the injunctions such as "He who desires svarga must sacrifice," "Let none eat kalanja"; thus, there being no person who would observe scriptural injunctions, the śástra would have no purpose to serve.
+
+(Answer):—Performance of enjoined acts and abstention from prohibited acts are possible in the case of those who know of the Self only through the Scriptures.—He who knows Brahman and has realised the identity of the Kshetrajña with the Lord does not certainly engage in the Vedic rites. Neither does the person who denies the existence of the Self and of the other world engage in such rites. But, he who derives his idea of the Self only from the scriptural injunctions,—i.e., who believes in the existence of the Self [^ms_13_3_10] because the teaching of the śāstra enjoining certain actions and prohibiting (certain others) would otherwise be inexplicable, but who does not directly know the Self in His essential nature,—cherishes a longing for the results of the Vedic rites and devoutly performs them: a fact which is evident to us all. Wherefore, it cannot be said that the śàstra would have no purpose to serve.
+
+[^ms_13_3_10]: Knowing nothing more than that the Self exists and survives the body; this conviction being formed on the basis of the teaching of the Karma-kānda.
+
+(Objection):—On seeing the wise not performing Vedic rites, their followers also may not perform them; and thus the sàstra would serve no purpose at all.
+
+(Answer):—No; for, very rare is the person who attains wisdom. It is, indeed, only one among many that attains wisdom, as we now see. Nor do the ignorant follow the wise men; for, attachment and other evil passions necessarily lead to action. We do see people engaging in the practice of Black Magic.[^ms_13_3_11] Lastly, action is natural to man, as has been said already, "It is nature that acts" (v. 14).
+
+[^ms_13_3_11]: ★ This fact shews that the ignorant do not always follow the wise men. In spite of protests of wise men, we find some ignorant men resorting to Sorcery or Black Magic.
+
+Therefore, saṁsâra is only based on avidyâ and exists only for the ignorant man who sees the world as it appears to him. Neither avidyâ nor its effect pertains to Kshetrajña pure and simple. Nor is illusory knowledge able to affect the Real Thing. The water of the mirage, for instance, can by no means render the saline soil miry with moisture. So, too, avidyà can do nothing to Kshetrajña. Wherefore it has been said, 'Do thou also know Me as Kshetrajña' (xiii. 2); and 'By unwisdom wisdom is covered' (v. 15).
+
+(Objection):—How is it that the learned (paṇḍits) also feel—"I am so and so[^ms_13_3_12]," "this[^ms_13_3_13] is mine,"—like the saṁsàrins?
+
+[^ms_13_3_12]: Referring to superior birth, etc.
+[^ms_13_3_13]: Referring to wife, children, etc.
+
+(Answer):—Listen. Their learning consists in regarding the body itself as their Self!§
+
+If, on the other hand, they really see the immutable Kshetrajña, they would desire neither pleasure nor action with the attachment 'let it be mine'; for, pleasure and action are but changes of state. [^ms_13_3_14] Thus, then, it is the ignorant man who, longing for results, engages in action. The wise man, on the contrary, who sees the immutable Self, cherishes no longing for results and does not therefore engage in action; and when, as a consequence, the activity of the aggregate—of the body and the senses—ceases, we say, only figuratively, that he abstains from action.
+
+[^ms_13_3_14]: That is to say, those who hold this belief are not paṇḍits in the proper sense of the term. We do admit the existence of such a belief; only we regard it as prâtibhâsika, as due to illusion, while, in point of absolute truth, the Self is unaffected by saṁsára.
+
+There is, again, another sort of learning professed by some other (class of pandits), which may be stated as follows:—The Lord Himself is Kshetrajna, and Kshetra is quite distinct from Kshetrajna who perceives it; but I am a samsàrin subject to pleasure and pain. To bring about the cessation of samsâra I should first acquire a discriminative knowledge of Kshetra and Kshetrajna, then attain a direct perception of the Kshetrajna, the Lord, by means of dhyána or meditation of the Lord, and then dwell in the true nature of the Lord.[^ms_13_3_15] He who is given to know thus and he who teaches thus[^†], neither of them is the Kshetrajna.
+
+[^ms_13_3_15]: The individual Ego is distinct from the Lord, and should strive to attain to the state of Isvara by means of the knowledge which can be brought about through dhyàna.—(A) [^†]: i.e., The pupil and the teacher—(A) [^‡]: In such passages as "That Thou art" "This Self is Brahman."—(Mändûkya—Up.)
+
+He who holds this view and hopes to make out that the sástra concerning bondage and liberation has a meaning is the meanest of the learned. He is the slayer of the Self. Ignorant in himself, he confounds others, devoid as he is of the traditional key (sampradâya) to the teaching of the sástras. Ignoring what is directly taught[^‡], he suggests what is not taught. Therefore, not being acquainted with the traditional interpretation, he is to be neglected as an ignorant man, though learned in all sàstras.
+
+Now as to the objections that the Îsvara would be a samsàrin if He be one with Kshetrajna, and that if Kshetrajnas be one with the Îsvara there can be no samsâra because there is no samsàrin: these objections have been met by saying that knowledge and ignorance are distinct in kind and in effects, as admitted by all.[^ms_13_3_16]—To explain: The Real Entity (viz., Îsvara) is not affected by the defect (samsára) attributed to Him through ignorance of that Real Entity. This has also been illustrated by the fact that the water of the mirage does not wet the saline soil. And the objection raised on the ground that in the absence of a samsàrin there can be no samsára has been answered by explaining that the samsára and the samsärin are creatures of avidyà.
+
+[^ms_13_3_16]: That is to say, by saying that the Lord and the soul are one in reality, while illusion makes Kṣhetrajna a samsârin—(A).
+
+(Objection):—The very fact that Kshetrajña is possessed of avidyâ makes Him a samsárin; and the effect thereof—happiness and misery and so on—is directly perceived.
+
+(Answer)—No; for, what is perceived is an attribute of Kshetra (matter); and Kshetrajna, the cogniser, cannot be vitiated by the blemish due to it. To explain: whatever blemish—not inhering in Kshetrajna—you ascribe to Him, it comes under the cognised, and therefore forms a property of Kshetra, and not a property of Kshetrajna. Nor is Kshetrajna affected by it, since such intimate association of the cogniser and the cognised is impossible. If there should be such an association, then that blemish could not be cognised. That is to say, if misery and nescience were properties of the Self, how could they be objects of immediate perception[^ms_13_3_17]? Or, how could they ever be regarded as the properties of the Self? [^ms_13_3_18] Since it has been determined that all that is knowable is Kshetra (xiii. 5-6) and that Kshetrajña is the knower and none else (xiii. 1), it is nothing but sheer ignorance which may lead one to contradict it by saying that nescience and misery and the like are the attributes and specific properties of Kshetrajña and that they are immediately perceived as such.
+
+[^ms_13_3_17]: If the Self could perceive His own properties, He could also perceive Himself; which is absurd, since one and the same thing cannot be both the agent and the object of an action.
+[^ms_13_3_18]: Whatever is perceived, as for instance form and colour, cannot be a property of the perceiver.
+
+[^ms_13_3_19] Now asks (the opponent):—Whose is this avidyâ? [To explain:—This avidyà which accounts for the mistaken notion is not an independent entity and should inhere in something else which has an independent existence. But it cannot inhere in Chit or Consciousness which is vidyâ by nature, and there is no independent entity outside Chit. Hence the question.—(A)]
+
+[^ms_13_3_19]: In the following discussion, the opponent tries to drive the Advaitin to the conclusion that the Kshetrajna is tainted with Avidyá and cannot therefore be identical with the Isvara, while the Advaitin avoids it by shewing that the Kshetrajna can really have no connection whatever with avidyâ which, cognised as it is by Him, is always distinct from him.
+
+(Reply):—By whomsoever it is seen.
+
+[To explain: Do you ask to know whether avidyá inheres as an attribute in something else which is an independent entity, or to know in particular what that entity is wherein it inheres? In the first case, there is no occasion for the question at all, for, if avidyâ be cognised, then, since it cannot exist by itself, it must be cognised as inhering in something else. If, on the other hand, avidyâ be not cognised, then how do you know that avidyâ exists at all?
+
+The opponent perhaps means to ask what that entity is wherein avidyâ inheres. Hence the question that follows.—(A)]
+
+(Opponent):—By whom is it seen?
+
+(Reply):—As regards this we say: There is no use asking the question, "By whom is avidyâ seen?" For, if avidyâ is perceived, you perceive also the one who has that avidyâ. When its possessor is perceived, it is not proper to ask, "Whose is it?" When the possessor of cows is seen, there is no occasion for the question "whose are the cows?"
+
+[To explain: Since avidyâ is an object of cognition, and since the Self wherein it inheres reveals Himself in one's own consciousness—there is no occasion for the question.—(A)].
+
+(Opponent):—The illustration is not analogous to the case in point. Since the cows and their possessor are objects of immediate perception, their relation is also an object of immediate perception; and so the question has no meaning. But not so are avidyâ and its possessor both objects of immediate perception. If they were, the question would have been meaningless.
+
+(Reply):—If you know to what particular entity, not immediately perceived, avidyâ is related, of what avail is it to you?
+
+[The meaning is:—Though the possessor of avidyâ is not immediately perceived, still, you know in what entity avidyā inheres. Where is then any occasion for your question?
+
+The opponent does not understand the real drift of the reply and proceeds as follows:—(A)]
+
+(Opponent):—Since avidyà is the cause of evil, it is a thing that should be got rid of. [So, I ask to know whose is avidyá.—(A)].
+
+(Reply):—He who has avidyá will get rid of it, [and it can be no other—(A).]
+
+(Opponent):—Why, it is I who have avidyâ, [and I should try and get rid of it—(A).].
+
+(Reply):— Then you know avidyâ and the Self, its possessor, [so that your question has no meaning—(A)].
+
+(Opponent):—I know, but not by immediate perception. [Hence my question—(A)].
+
+(Reply):—Then you know the Self by inference.[^ms_13_3_20] How can you perceive the relation between the Self and avidyá? It is not indeed possible for you to perceive your Self as related to avidyá, at the same moment (that your Self cognises avidyâ); for, the cogniser (the Self) acts at the moment as the percipient of avidyâ.[^ms_13_3_21] Neither can there be a (separate) cogniser of the relation between the cogniser (the Self) and avidyà, nor a separate cognition of that (relation); for then you would commit the fallacy of infinite regress (anavasthâ).—If the relation between the cogniser (the Self) and the cognised could be cognised, another cogniser should be supposed to exist; then another cogniser of that cogniser; then another of that again; and so on; and thus the series would necessarily be endless. If, on the other hand, avidyâ—or, for that matter, anything else—is the cognised, then it is ever the cognised only. So also the cogniser is ever the cogniser; he can never become the cognised. Such being the case,[^ms_13_3_22] Kshetrajna, the cogniser, is not at all tainted by nescience, misery and the like.
+
+[^ms_13_3_20]: The inference meant here may be stated as follows:—I must be the possessor of avidyá, because I feel the effects of avidyâ such as misery. If I have no avidyâ, I should not feel its effects; for, those who have no avidyà, as for instance the liberated souls, do not feel the effects of avidyà—(A).
+[^ms_13_3_21]: The Self cannot be both the perceiver and the perceived at the same time.—(A).
+[^ms_13_3_22]: Because the Self cannot be cognised by anything beyond, there is no proof whatever that avidyâ inheres in the Self. And the Self reveals himself in every phase of consciousness.—(A),
+
+(Objection):—There is in the Self this blemish, viz., that He is the cogniser of Kshetra or matter which is full of blemishes.
+
+(Answer):—No; for, it is only by a figure of speech that the Self, the immutable Consciousness, is spoken of as the cogniser, just as, in virtue of its heat, fire is said, by a figure, to do the act of heating. We have shewn how here, in ii. 19, iii. 27, and v. 15 and other places, the Lord has taught that the Self has in Himself no concern with action or with its accessories or with its results, that they are imputed to the Self by avidyâ, and that they are therefore said to belong to the Self only by a figure of speech. And we shall also explain how the same truth is taught in the sequel.
+
+(Objection):—Well! if the Self has in Himself no concern with action or with its accessories or with its results, and if they are ascribed (to the Self) by avidyâ, then it would follow that the rituals (karmas) are intended only for the ignorant, not for the wise.[^ms_13_3_23]
+
+[^ms_13_3_23]: And this is opposed to the śāstra which often says that one should perform the sacrificial rituals with knowledge.—(A).
+
+(Answer):—Yes,[^ms_13_3_24] it does follow, as we shall explain when commenting on xviii. 11. And in the section (xviii. 50, et seq.) where the teaching of the whole śāstra is summed up, we shall dwell more particularly on this point. No need here to expatiate further on the subject; so we conclude for the present.
+
+[^ms_13_3_24]: The Śāstra demands from the ritualist the knowledge of the existence of a Self beyond the body, not also the knowledge that that Self is free from all attributes, such as hunger.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -4343,6 +5822,7 @@ And what that Kshetra is, and of what nature, and what its changes; and whence i
 भगवता किंतु ऽईश्वरः सर्व-भूतानां हृद्-देशे ऽर्जुन तिष्ठतिऽ इति न्यायेन  
 सर्व-क्षेत्रेष्व् अन्तर्यामित्वेन तिष्ठतः स्व-स्वरूपस्यैकत्वं प्रतिपाद्यते ।  
 सर्व-भूतेष्व् अन्तर्याम् ईश्वर एक एवेति मूढानाम् ईश्वरैकत्व-विज्ञानायेति चेद्भवानत्र प्रष्टव्यः ।
+
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -4365,7 +5845,41 @@ And what that Kshetra is, and of what nature, and what its changes; and whence i
 यत् क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्य-ज्ञानं  
 तज्-ज्ञानम् एव सम्यग्-ज्ञानम् इति मे मम विष्णोर् मतम् अभिप्रायः ।  
 श्लोक-द्वयम् एवं व्याख्याय प्रथम-श्लोक-पूर्वाधोक्त-क्षेत्र-स्वरूपं प्रपञ्चयितुं प्रतिजानीते—
+
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+ऽचापीति निपातौ भिन्नक्रमौ जीवस्य अक्षरतत्त्वज्ञानस्य देहादन्यत्वज्ञानेन समुच्चयस्य लाभाय - ऽन क्षेत्रज्ञं सांख्यवद् देहाद् दृश्याद् अन्यमेव केवलं विद्धि किन्तु क्षेत्रज्ञं मां चापि विद्धिऽ इति संबध्येतेऽ इत्यानन्दगिरिः । तन्त्रेण यथाश्रुतक्रमौ अपि व्याख्येयौ ऽक्षेत्रज्ञं चापि मां विद्धि चापीतिनिपाताभ्यां पूर्वश्लोकोक्तस्य क्षेत्रस्य अनुकर्षणात् न केवलं क्षेत्रमेव मां विद्धि क्षेत्रस्य मयि कल्पितत्वेन वस्तुतस्तद्रूपेण ममैव सत्त्वात्, किन्तु क्षेत्रज्ञं चापि मां विद्धीऽ त्येवम् इति वयम् । एतेन श्लोकपूर्वार्द्धेन प्रत्यगात्मपरमात्मनोरभेदः पारमार्थिकः प्रोक्तः । तज्ज्ञानं विशिनष्टि-क्षेत्रेति । क्षेत्रक्षेत्रज्ञयोर्दृश्यदर्शंकयोः परस्परविवेकज्ञानाय ज्ञेयभूतयोः र्यद् ज्ञानम्, येन ज्ञानेन क्षेत्रक्षेत्रज्ञौ विषयी क्रियेते। अर्थात् क्षेत्रक्षेत्रज्ञविषयकं ज्ञानम् यत् तद् ऽज्ञानमिऽति, सम्यग्ज्ञानमिति, मतम् अभिप्रायो, ममेश्वरस्य विष्णोः, अस्तीतिशेषः। ऽननु भेदविषयत्वाद् न तज्ज्ञानं सम्यग्ज्ञानमिति युक्तम् इति चेन्नऽ तस्य विवेकज्ञानस्य महावाक्यार्थज्ञानद्वारा मोक्षौपयिकत्वेन सम्यक्त्वसिद्धेरिति भावः।ऽ इत्यानन्दगिरिः। ऽयस्मात् क्षेत्रक्षेत्रज्ञेश्वरयाथात्म्यव्यतिरेकेण न ज्ञानगोचरम् अन्यद् अवशिष्टमस्ति तस्मात् क्षेत्रक्षेत्रज्ञेश्वरज्ञानं सम्यग्ज्ञानमिति मतम् अभिप्रायो ममेश्वरस्य विष्णोःऽ इति हि अत्र भाष्यार्थः। ननु सर्वक्षेत्रेषु एक एव ईश्वररो नान्यस्तद्व्यतिरिक्तो भोक्ता विद्यते चेत् तत ईश्वरस्य संसारित्वं प्राप्तम्, ईश्वरव्यतिरेकेण संसारिणोऽन्यस्याऽभावात्, संसाराऽभावप्रसङ्गो वा ?
+
+तच्चोभयम् अनिष्टम् बन्धमोक्षतद्धेतुशास्त्राऽऽनर्थक्यप्रसङ्गात् प्रत्यक्षादिप्रमाणविरोधाच्च। प्रत्यक्षेण तावत् सुखदुःखतद्धेतुलक्षणःसंसार उपलभ्यते। जगद्वैचित्र्योपलब्धेश्च धर्माऽधर्मनिमित्तः संसारोऽनुमीयते। सर्वमेतद् अनुपपन्नम् आत्मेश्वरैकत्वे। इति चेद् न, आत्मेश्वरैक्येऽपि एकस्यैव अविद्यातः संसारित्वम् विद्यातश्च असंसारित्वम् इति व्यवस्थाया उपपत्तेः। ज्ञानाऽज्ञानयोरन्यत्वात्। ऽदूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाताऽ (कठो० १। ४) ऽश्रेयश्च प्रेयश्च मनुष्यमेतस्तौ संपरीत्य विविनक्ति धीरः। श्रेयो हि धीरोऽभिप्रेयसो वृणीते प्रेयो मन्दो योगक्षेमाद् वृणीते।ऽ (कठो० १। २) इति श्रुतिभ्यां हि स्वरूपतः फलतश्च परस्परविलक्षणत्वेन विद्याऽविद्ये निर्दिष्टे। ताभ्यां संसारित्वाऽसंसारित्वव्यवस्थाया उपपत्तिः। इह च द्वे निष्ठे उक्ते ज्ञाननिष्ठा कर्मनिष्ठा चेति। ऽसा = तु अविद्या सह कार्येण विद्यया हातव्याऽ इति श्रुतिस्मृतिन्यायेभ्योऽवगम्यते। श्रुतयस्तावद्-ऽइह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिःऽ (केनो० २।५) ऽतमेवं विद्वान् अमृत इह भवतिऽ ऽनान्यः पन्था विद्यतेऽयनायऽ (तै० २।४) ऽब्रह्म वेद ब्रह्मै व भवतिऽ (मु०३। ९) इति। अविदुषस्तु ऽअथ तस्य भयं भवतिऽ (तै० २।७) ऽअविद्यायामन्तरे वर्तमानाः (कठो० १। ५) ऽअन्योऽसावन्योहमस्मीति न स वेद यथा पशुरेवं स देवानाम्ऽ आत्मविदस्यः-ऽस इदं सर्वं भवतिऽ (बृह० १। ४।१०) यदा चर्मवद्ऽ (श्वे० ६।२०)ऽ इत्याद्याः सहस्रशः।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+क्षेत्रज्ञं मां विद्धीति प्रथममन्वयः । ननु क्षेत्रज्ञाः प्रतिक्षेत्रं भेदेनानुभूयन्ते, देवदत्तो यज्ञदत्तादिर्न इति प्रतीतेः; तत्कथं भिन्नैः सह परमात्मनः स्वत एकस्याभेद इत्याशङ्क्य, क्षेत्रभेदविषयोऽयं प्रत्ययो न क्षेत्रज्ञभेदविषय इत्याह— सर्वक्षेत्रेष्विति । देवदत्तयज्ञदत्तादिरूपेषु सर्वेष्वपि क्षेत्रेषु च स्थितो य एकः क्षेत्रज्ञः, तं मामेव जानीहीत्यर्थः । अनेन ऽन त्वेवाहं जातु नासं न त्वं नेमे जनाधिपाःऽ ऽबहवो ज्ञानतपसा पूता मद्भावमागताःऽ इत्यादिषु यत्र यत्र बहुवचनं तत्सर्वं क्षेत्रबहुत्वनिबन्धनमेव, न तु क्षेत्रज्ञबहुत्वनिबन्धनमिति प्रदर्शितम् । पारमार्थिकजीवभेदवादश्च पूर्वाचार्यग्रन्थेष्वस्माभिश्च वज्रपञ्जरे विस्तरेण निरस्तस्तत्रैवावगन्तव्यः । क्षेत्रज्ञोऽहमित्यनुक्त्वा क्षेत्रज्ञं मां विद्धीति वदन्नुपदेशोऽयमिति दर्शयति । तेन च भक्तिविश्वासाभ्यामवगन्तव्योऽयमर्थ इति सूचितम् । भारतेत्यनेन च— भा ज्ञानम्, तत्र रत आसक्त इत्यर्थः । तेन ज्ञानोपदेशार्थिनस्तव सर्ववेदान्तसिद्धान्तभूतसंपूर्णगीताशास्त्रतात्पर्यविषयीभूततत्त्वज्ञानोपदेशः सोऽयं मया कृत इति दर्शितम् । एतदेवोत्तरार्धेन स्पष्टयति— क्षेत्रेति । ऽअशोच्यानन्वशोचस्त्वम् इति शास्त्रोपक्रमे ऽनानुशोचन्ति पण्डिताःऽ इति यत्पाण्डित्यशब्देनोपक्रान्तम्, यच्चोपसंहारे ऽइति ते ज्ञानमाख्यातम्ऽ इत्युपसंहरिष्यते, तज्ज्ञानमिदमेव क्षेत्रक्षेत्रज्ञयोर्ज्ञानम्; क्षेत्रं नाम शरीरम्, तदभिमानी क्षेत्रज्ञः, स चाहमेवेत्युपदिष्टं यज्ज्ञानं तदेव गीताशास्त्रप्रतिपाद्यं तत्त्वज्ञानमिति मम गीताचार्यस्य भगवतो वासुदेवस्य मतमित्यर्थः । यत्त्वत्र माध्वव्याख्यानम्— ऽक्षेत्रज्ञं सर्वज्ञं मां सर्वक्षेत्रेष्वपि विद्धिऽ इति, यच्च रामानुजव्याख्यानम्— ऽयस्यात्मा शरीरम्ऽ इति श्रुत्वा क्षेत्रज्ञस्य परमेश्वरशरीरत्वोक्तेः शरीरशरीरिभावनिबन्धनमेवेदं सामानाधिकरण्यम्, न तु जीवब्रह्मैक्यनिबन्धनम्ऽ इति, तत्राद्यव्याख्याने क्षेत्रज्ञशब्दस्य सर्वज्ञवाचकत्वाभावादशब्दार्थव्याख्यानम् । न च ऽमहाभूतान्यहंकारःऽ इत्यारभ्य ऽएतत्क्षेत्रं समासेन सविकारमुदाहृतम्ऽ इत्यन्तेन वाक्यशेषेण पृथिव्यादिकं सर्वं क्षेत्रमित्युक्तत्वात्क्षेत्रज्ञशब्दः सर्वज्ञत्वार्थक इति वाच्यम्; अचेतनानामेव तत्र परिगणितत्वेन ततः क्षेत्रशब्दस्य चेतनाचेतनात्मकनिखिलजगद्वाचित्वासिद्धेः, तस्मिन्द्वावपि ऽविष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्ऽ इत्यादिना पूर्वमेव भगवतः सर्वव्यापकत्वस्य बहुशो निरूपितत्वेन ऽसर्वक्षेत्रेष्वपि मां विद्धिऽ इति पुनस्तन्निरूपणवैयर्थ्याच्च, ऽइति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतःऽ । मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यतेऽ इत्युपसंहारे ऽमद्भावायऽ इति जीवब्रह्मैक्यस्यैव निगमनेन उपक्रमेऽपि ऽक्षेत्रज्ञं मां विद्धिऽ इति तस्यैव प्रतिपाद्यत्वावसायाच्च, क्षेत्रज्ञशब्दस्य ऽयोऽयं शरीर उपद्रष्टा स क्षेत्रज्ञःऽ ऽप्रधानक्षेत्रज्ञपतिगुणेशःऽ ऽप्रकृतेश्च विकाराणां द्रष्टारमगुणान्वितम्। क्षेत्रज्ञमाहुर्जीवं तु कर्तारं गुणसंवृतम्ऽ ऽक्षेत्रज्ञ आत्मा पुरुषःऽ आदिश्रुतिस्मृतिप्रयोगदर्शनेन जीवे रूढत्वाच्च। तस्मान्न माध्वव्याख्यानं युक्तम्। नापि रामानुजव्याख्यानम्, शरीरशरीरिभावनिबन्धनसामानाधिकरण्यस्य प्रागेव निरस्तत्वात्। अतो भगवत्पादीय एव श्लोकार्थः। जीवब्रह्मैक्यसाधकबाधकविचारस्तु भाष्ये प्रपञ्चितोऽस्माभिर्विस्तरभयान्न लिख्यते ।  
+एवं श्लोकद्वयेन संक्षेपेणोपदिष्टमर्थं विवरीतुमारभ्यते—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+क्षेत्रज्ञं मां परमात्मानं विद्धि जानीहि । यथा घटाकाशे जलाकाशरूपेण महाकाशमेव वर्तमानं तथा सर्वशरीरेषु प्रत्यगाभासरूपेण मामेव क्षेत्रज्ञं जानीहि । उक्तमेव अनवद्यं निर्दोषं स्वाभिप्रायेण द्रढयति । क्षेत्रक्षेत्रज्ञयोः क्षेत्रं जडं विकारि च क्षेत्रज्ञः सत्यज्ञानानंतरूपः परमात्मा सदैकरूपः क्षेत्रक्षेत्रज्ञौ तयोः क्षेत्रक्षेत्रज्ञयोः यत् प्रसिद्धं ज्ञानं विवेकः अस्ति तत् प्रसिद्धं ज्ञानं मम मतं मान्यम् । अन्यत् वृथा पांडित्यं बंधहेतुत्वादित्यर्थः ।  
+तत्र क्षेत्रस्वरूपं वदन् ऽसमासेन शृणुऽ इति यदुक्तं तत्तावत् कैः विस्तरेण उक्तं तस्य अयं विस्तारः इत्यपेक्षायामाह । ऋषिभिरिति । ऋषिभिः वसिष्ठादिकऋषिभिः योगशास्त्रेषु तत्साधनांगत्वेन बहुधा बहुप्रकारेण विस्तरेण गीतं उक्तम् । तथा विविधैः कर्मोपास-
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२ ॥ यदित्यस्यार्थः कार्यमिति
+
+तेषुतेष्वविद्योपाधिषु भिन्नेषु भिन्नानि प्रतिबिम्बानि जीवपदाभिधेयानि बिम्बं त्वेकमेवेश्वरपदाभिधेयमित्युच्यते । ताश्च ब्रह्मांश्रिता ब्रह्मविषयिण्यो जगदुपादानभूताः संभूयैव जगदाकारेण परिणमन्ते । तत्त्वज्ञानेनैकस्या नाशेऽपि पुनद्र्गगेवावस्थितानां परिणामः खण्डपटस्थलवदिति कस्यचिदुपगमः । तत्तज्जीवोपाध्यविद्याना प्रत्येकम्येव जगत्परिणामः संवादश्चैकस्मिन्रिवषये युगपदेकरूपजादानकानेकपुरुषीयसर्पविभ्रमस्थलवदित्यपरस्येति । अन्तःकरणोपाधिषु प्रतिबिम्बभूतास्तैरुपाधिभिरवच्छिन्ना वा जीवास्तदाश्रिताः ब्रह्मविषयिण्यो जगदाकारेण विवर्तमानब्रह्मसहकारिमात्ररूपाः तत्तज्जीवसंसारोभयकल्पनानिमित्तभूतास्तत्तज्जीवतत्त्वज्ञाननिवर्त्या अनिर्वाच्या वाचस्पतिमिश्रैरभ्युपेयन्ते । मतमेतत्प्रागेव परिष्कृतमिति । यद्यपि नीरूपेऽज्ञान उपाधौ नीरूपस्यापि ब्रह्मणोऽविद्यानिरूपणप्रस्तावेऽस्ति प्रतिबिम्बसंभवो दर्शितः एवं प्रतिबिम्बस्थले बिम्बाद्भेदस्यान्यदेशस्थत्वस्याभिमुखत्वादेश्च कल्पनेन कल्पिततादृशधर्मविशिष्टबिम्बस्यैव प्रतिबिम्बपदार्थत्वं धर्मिकल्पनातो धर्मकल्पनाया लघुत्वात् धर्मिकल्पने धर्मकल्पनाया अप्यावश्यकत्वात् । शुक्तिरजतादिस्थले रजतरूपधर्मिकल्पना हि रजतं साक्षात्करोमीतिप्रत्ययान्यथानुपपत्त्योरीकृता दर्पणे मुखं साक्षात्करोमीति हि प्रतिबिम्बस्थलीया प्रतीतिर्बिम्बभूतमुखविषयकत्याप्युपपद्यते ।
+
+स्वच्छद्रव्यप्रतिहतनयनरश्मेर्मुखेन संयोगाद्दोषाच्च मुखे दर्पणस्थत्वाभिमुखत्वादिभानमिति तन्मात्रं तत्र कल्पितमिति दृष्टानुसारिणी हि कल्पना भवतीति प्रतिबिम्बजीवस्थलेऽप्यविद्यास्थल बिम्बभेदादीनामेव कल्पनमिति प्रतिबिम्बम्युपाध्यपगमे सर्वथा मोक्षदशायां न वर्तेत इत्याभावात्कल्पितधर्ममात्रस्यैवापगमाद्वर्धिमन्तः परमार्थसतो जीवनानन्यस्य विद्यमानत्वान्मोक्षानन्वयप्रसङ्गोऽपि न संसारिणो जीवस्य, तथापि नीरूपोपाधौ नीरूपस्यात्यर्थमव्यवहितस्य प्रतिबिम्बे मनस्तोषमलभमाना बिम्बस्योपाध्यन्तर्गतत्वाददर्शनेन बिम्बभूतस्येश्वरस्याण्डाद्वहिरवस्थित्यापत्त्यान्तर्यामिब्राह्मणाद्यसञ्भावं चाकलयन्तः प्रतिबिम्बार्थमप्युपाधेरावश्यकत्वेन तद्विशिष्टवेषेण विशेषणभेदौपाधिकजीवभेदानां व्यवहारनिर्वाहकाणां कल्पने लाघवं च पश्यन्तः तत्तदन्तःकरणावच्छिन्नचैतन्यानां जीवभावमुररीकुर्वन्त्यविद्यावच्छिन्नस्येश्वरत्वं च मूलाविद्यात्वेका तच्छक्यस्तूलाविद्या वा नाना नानैव मूलाविद्या ब्रह्मांश्रिता ब्रह्मविषयिण्यो जीवाश्रिता ब्रह्मविषयिण्यो वाऽस्मिन्नपि पक्षे मतभेदेन द्रष्टव्याः । नवावच्छेदपक्षे यस्यान्तःकरणावच्छिन्नस्य कर्तृत्वं तदन्यस्यैवान्तःकरणावच्छिन्नप्रदेशस्य भोक्तृत्वमिति कृतहान्यकृताभ्यागमप्रसङ्ग इति वाच्यम् । यदेव ह्यन्तःकरणं कर्तृत्वावच्छेदकं तदेव भोक्तृत्वस्याप्यवच्छेद्यमन्येकमेव तस्य कर्तृत्वाश्रययत्तादात्म्याभिमानात्कर्तृत्वं तत्फलसुखाद्याश्रयतत्तादात्म्यादेव भोक्तृत्वमपीति न कृतहान्यकृताभ्यागमप्रसङ्गः ।
+
+प्रदेशभेदस्याकिंचित्करत्वान्निरवयवस्य वास्तविकप्रदेशाभावेनावच्छेदककृतप्रदेशभेदस्यैव वाच्यतया तस्यैक्ये प्रदेशभेदस्याप्यभावाच्चेति । प्रमाणं चात्र ऽघटसंवृतमाकाशं नीयमाने यथा घटे । घटो नीयेत नाकाशं तथा जीवो नभोपमऽ इति श्रुतिरेषो नानाव्यपदेशादिति सूत्रं च । अस्मिन्पक्षे यथा ऽस्वयंज्योतिरात्माऽ इति श्रुतिरपि प्रतिबिम्बपक्षस्याञ्जस्येनोपपादयितुमशक्यत्वे सति यथा विवस्वानापोऽनुगच्छति तन्त्र प्रतिबिम्बितस्तदनुकारी भवति तच्चलने चलतीव तद्वृद्धौ वर्धत इवेत्यादि । तथैवोपाधिना देवोयमात्माभेदरूपोऽनेकरूपः क्रियते उपाधौ सुखिनि सुखीव दुःखिनि दुःखीयोपाधिना क्रियत इत्यर्थकतया नेतव्या । स्पष्टं चैतदम्बुवदग्रहणात् तथात्वमित्यधिकरणभाष्य इति । यत्त्वविद्योपाधिकजीवपक्षे व्यापकस्य तस्य कायव्यूहाधिष्ठानं संभवति योगबलसृष्टानेकशरीरस्थलादन्तःकरणोपाधिकजीवपक्षेऽव्यापकस्य तस्य शरीरान्तरेऽवस्थानासंभवात्तदसंबद्धस्य तच्चेष्टाद्यजनकलात्तच्छरीरविषयसंबन्धजनितसुखदुःखादिसंवेदनस्याप्यसंभवाच्च कायव्यूहाधिष्ठानं योगिनः संभवतीति । तन्न । एकाविद्यैकजीववादपक्षे योगिनः कायव्यूहाधिष्ठानं नायोगिन इति हि विभागस्तत्तच्छरीराधिष्ठितान्तःकरणरूपामिव्यक्तिनियामकभेदभिन्नप्रदेशेऽन्तःकरणस्य योगयुक्तत्वे योगित्वमन्यथा त्वयोगित्वमिति विभागाभ्युपगमेन निर्वाद्यस्तथासति योगिनः शरीरान्तरासंबन्धस्तुल्यो ह्ययोगिनः संबन्धसंभवेऽपि योगिनः किमायातं तदधिष्ठायकलेऽविद्याभेदेन जीवभेदपक्षेऽपि व्यापकस्यैव तत्तज्जीवस्य ।
+
+योगिलायोगित्वयोः स्वतःसंभवेऽपि योगिसृष्टशरीरेषु तत्संबन्धसंभवेऽपि च जीवन्तरशरीरे जीवन्तरस्य व्यापकस्य शीतोष्णाद्यनुपलब्धिसिद्धये सत्यपीन्द्रियविषयसंबन्धे कदाचित्तदज्ञानादिसिद्धये च ज्ञानसुखादिनियामकस्य प्रतिशरीरमन्तःकरणभेदस्य तत्तघटसमानसत्ताकभेदस्यैव तथात्वेन सिद्धसाधनात् । ब्रह्मतादात्म्यस्य तथात्वे ब्रह्मसमानसत्ताकभेदस्य तथात्वेनाप्रसिद्धसमर्गता । नहि संसर्गघटकतया शशशृङ्गमपि सिद्ध्यति । नच स्वप्रतियोगिवृत्तित्वस्वानुयोगिवृत्तित्वोभयसंबन्धेन भेदविशिष्टान्यधर्मत्वमेवानुगतं तादात्म्यमिति वाच्यम् । स्वस्यापि रूपान्तरेण खभिन्नत्वान्नीलो घटः सन् घट इत्यादिसामानाधिकरण्यप्रत्ययात्तत्र भेदसमानाधिकरणामेदस्य विषयतया उपपादनात् धर्ममात्रस्य भेदविशिष्टत्वेन तादृशधर्माप्रसिद्धेः साधारणेडपि धर्मे काल्पनिकभेदविशिष्टान्यत्वसत्त्वेन सिद्धसाधनतादवस्थ्यात् तत्रापि पारमार्थिकत्वोपादाने पुनरप्यप्रसिद्धतादवस्थ्यादिति । एतेन स्वज्ञानाबाध्यत्वस्य स्वज्ञानाकार्यत्वस्य यावत्स्वरूपमनुवर्तमानलस्य च विशेषणत्वमप्यपास्तम् । स्वलाननुगमेन दोषस्य तावदवस्थ्यात् । ब्रह्मपक्षकानुमानेषु शुद्धस्य पक्षत्वे सर्वसाधनानां तत्रासत्त्वेन स्वरूपासिद्धिरुपहितस्य पक्षत्वे सिद्धसाधनम् । अथ जीवब्रह्मणोरभेदः स्याज्जीवबह्मणोऽपि दुःखाद्यनुसंधातृत्वं दुःखलादिकं च स्यात् जीवानां परस्परमभेदः स्यात् एकस्य दुःखादिमत्त्वे दुःखाद्यनुसंधातृत्वे च सर्व दुःखादिमत्तदनुसंधातृ च स्यात् । एकस्मिन्मुक्ते सर्व मुक्तं स्यात् ।
+
+बद्धे चैकस्मिन् सर्व बद्धं स्यादित्यादिकं भेदग्राहकानुमानेऽनुकूलतर्कजातमप्यविद्याकल्पितैरन्तःकरणाद्युपाधिभिः कृतकल्पनैराविद्यकभेदैः सर्वोपपत्तेः सत्येव जीवब्रह्मणोर्जीवानां च पारमार्थिके ह्यमेदे परीहारदाभासतामुपगतं नानुमानं प्रबलीकरोति । अथ नचोपाधिरसंबद्ध उपहितभेदप्रयोजक इत्युपाधिस्तत्र संबद्घो वाच्यः । स च शुद्धे वर्तत उपहिते वा शुद्धे चेत्तस्य भेदकत्वानुपपत्तिरुपहिते चेत्तेनैवोपाधिनोपहितेऽन्येन वा तेन चेदात्माश्रयोऽन्येन चेदन्योन्याश्रयादिरिति चेन्न । उपहितपक्षे ह्यदोषात् । तेनोपहितेऽपि वृत्तावात्माश्रयविरहात् विशेषणवदुपाधेस्तत्स्वरूपाघटकत्वात् । ननु शुद्ध उपाधिरंशतो वर्तते कार्त्स्न्येन वा । नाद्यो निरवयवस्यांशाभावात् । न द्वितीय एकैकेनैवोपाधिना कृत्स्नस्यावृष्टव्यतया तेनतेनोपाधिना भेदासम्भव इति चेन्न । वस्तुतोऽशाभावेऽप्यविद्याकल्पितेन तेन तेनोपाधिना कृतकल्पनेन भेदेन कल्पितांशोपपत्तेराविद्यकभेदतन्निबन्धनव्यवहारवैलक्षण्याद्युपगन्तॄणामस्माकमनुपपत्तेर्भूषणत्वादाविद्यकव्यवव्यवस्थापकत्वादिति ।
 </details>
 </details>
 
@@ -4384,9 +5898,35 @@ And what that Kshetra is, and of what nature, and what its changes; and whence i
 ॥13.3॥ क्षेत्रज्ञमिति।
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+चेश्वराभेदकथनाय क्षेत्रज्ञं चापि मां विद्धीति सार्थकमित्युक्तं दूषयति ॥ सर्वेति ॥ यदि क्षेत्रज्ञं चापि मां विद्धीति सार्थकमित्युक्तं दूषयति ॥ सर्वेति ॥ यदि क्षेतिरज्ञं चापि मामित्यत्र क्षेत्रक्षेज्ञरूपस्य सर्वस्याभेदो विवक्षितः स्यात्तर्हि सर्वक्षेत्रं क्षेत्रज्ञं चापि मां विद्धीति वक्तव्यम् । सर्वक्षेत्रेष्विति सप्तमीप्रयोगोऽनुपपन्नः स्यादिति भावः । तर्हि क्षेत्रज्ञस्यैवेश्वराभेदोऽत्रोच्यताम् । तथात्वे बाधकाभावादित्यत आह ॥ न चेति ॥ यदि क्षेत्रज्ञतयोक्तजीवस्येश्वरस्य चैक्यमात्र विवक्षितं स्यात्तर्हि क्षेत्रज्ञोऽहं चैक एवेति वक्तव्यम् । न तु क्षेत्रज्ञमनूद्येश्वरत्वविधानं युज्यते । जीवमनूद्य मां विद्धीति विधातुमस्येश्वरस्यापि जीववत् कल्पितत्वेन विशेषाभावादिति भावः ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
-What is that Kshetra, what properties it has, what is it the modification of, and from whom it derives its activity (impulse), who He is, of what great power He is;—(all) this briefly hear from Me.
+This body, O Kaunteya, is called Kshetra; him that knows this they call Kshetragna,—they that know it.
+
+V. This body: Avyakta, Mahat, Ahankāra, &c. The Lord being present in these (Kshiyate: is being dwelt in), Kshetra is so called, because Kshetra = that in which He is present. That knows this: this Avyakta, &c. Those who know what Kshetra is, call Him Kshetragna, Him who present in this body, &c., knows everything about them. The word Sarira, is here used to denote Avyakta and its modifications, because Avyakta becomes modified into a body with which Jiva is invested and which is the source of all his trials and sufferings. The etymology being shar : pain, from the root shri ; and Ira : that which gives. From this explanation it will be seen how the term Sarira is made to convey all that is meant by the word Kshetra and it does not denote a part of what is meant by Sanghata in verse 7. (2.)
+
+A. Since Jiva also seems to know something of Kshetra, is he also to be taken by the term Kshetragna? In reply Sri Krishna says :
+
+V. In all Kshetras : in Avyakta, &c. The knowledge of Me : the proper and correct knowledge with regard to Me. By the expression 'in all Kshetras' this is implied; viz., that the Avyakta and its modifications spoken of as Sarira are also called Kshetra because the Almighty Lord dwells in them.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु–** ‘एतद्यो वेत्ति’ इत्युक्तेर्जीवस्यापि किञ्चि-त्क्षेत्रज्ञानसम्भवात् तस्य क्षेत्रज्ञत्वप्राप्तेस्तन्निराकरणायोच्यते– क्षेत्रज्ञं चापीति ॥ क्षेत्रज्ञं च मां मामेव सर्वक्षेत्रेषु अव्यक्तादिस्थितत्वेन विद्धि जानीहि, न पुनर्जीवम् । अत्र स्वस्य सर्वक्षेत्रे स्थित्युक्तिश्च ‘अव्यक्तादिरूपशरीरस्य कथं क्षेत्रशब्दवाच्यत्वम् ‘इत्यतः’ क्षीयतेऽत्रेश्वरेण इति क्षेत्रमित्यर्थसूचनाय’ इति प्रस्थानान्तरे व्यक्तम् । अतः सर्वक्षेत्रादिज्ञानस्य क्षेत्रज्ञत्वादिविशिष्ट-भगवज्ञानोपयोगित्वादुभयोः क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत् तदेव मम ज्ञानं मद्विषयकं ज्ञानमिति मम मतम् इति ॥ ३ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+॥ अथ त्रयोदशोऽध्यायः ॥ हरिः ॐ ॥ सर्वार्थसङ्क्षेपोऽयम् । " हिंसाहेतुश्च जीवस्य परेण प्रेर्यते च यत् । अव्यक्तादिशरीरं तु त्क्षेत्रं क्षीयतेऽत्र यत् ॥ इच्छा द्वेषः सुखं दुःखं देहो व्याप्तिश्च चेतसः । तद्विकारा इति ज्ञेयाश्चिद्रूपेच्छादिमिश्रिताः ॥ विकारेच्छादिनिर्मुक्तश्चिन्मात्रेच्छादिसंयुतः । मुक्त इत्युच्यते जीवो मुक्तिश्च द्विविधा मता ॥ चिन्मात्रद्वेषद्वःखे च देहो मिथ्यादृगात्मकः । निषिद्धेच्छा यत्र स्युर्नित्या सा मुक्तिरासुरा ॥ चिन्मात्रा वैष्णवी भक्तिर्देहः सम्यग् दृगात्मकः । सुखमिच्छानुकूला च धृतिर्दैवीति सा मता ॥ " इति नारयण श्रुतिः । " क्षेत्रज्ञो भगवान् विष्णुर्न ह्यन्यः क्षेत्रमञ्जसा । वेत्त्यसौ भगवान् ज्ञेयो व्यक्ताव्याक्तविलक्षणः ॥ स तु जीवेषु सर्वेषु बहिश्चैव व्यवस्थितः । विलक्षणश्च जीवेभ्यः सर्वेभ्योऽपि सदैव च ॥ सर्वतः पाणिपादादिर्यतः पाण्यादिशक्तिमान् । केशादिष्वपि सर्वत्र कृष्णकेशो हि यादवः ॥ अणोरणुतरै रूपैः पाणिपादादिसंयुतैः । सर्वत्र संस्थितत्वाद्वा सर्वतः पाणिपादवान् ॥ सर्वेन्द्रियाणां विषयान् वेत्ति सोऽप्राकृतेन्द्रियः । यतोऽतोऽनिन्द्रियः प्रोक्तो यन्न भिन्नेन्द्रियोऽथवा ॥ गुणैः सत्त्वादिभिर्हीनः सर्वकल्याणयूर्तिमान् । अन्थाभावराहित्यादचरश्चर एव च ॥ चरणात्सर्वदेशेषु व्याप्तोऽणुर्मध्यमस्तथा । सर्वगत्वात् समीपे च दूरे चैवान्तरे च सः ॥ अनन्ताव्ययशक्तित्वात् तदन्यत्र विरोधिनः । सन्ति सर्वे गुणास्तत्र न च तत्र विरोधिनः ॥ " इति च । न च जीवस्य क्षेत्रज्ञनाम । " क्षेत्रज्ञ एता मनसो विभूतीर्जीवस्य मायारचिता अनित्याः । आविर्हिताश्चापि तिरोहिताश्च शुद्धो विचष्टे ह्यविशुद्धकर्तुः ॥ " इति भागवते । अत एतद्यो वेत्तीत्युक्ते जीवस्यापि किञ्चिज्ज्ञानात्तत्प्राप्तेस्तन्निराकरणार्थं क्षेत्रज्ञं चापि मां विद्धीत्याह । अन्यथा एतद्यो वेत्तीत्युक्तेनैव सिद्धत्वात् क्षेत्रज्ञं चापीति व्यर्थम् । भेदपक्षेतु नामनिरुक्त्यर्थमेतद्यो वेत्तीति । सर्वाभेदमपि केचिद्वदन्तीति क्षेत्रं च ज्ञश्चेति व्युत्पत्तिं निवारयति । क्षेत्रज्ञं मां सर्वक्षेत्रेषु स्थितत्वेन विद्धीत्यर्थः तत्पक्षे तु यो वेत्तीत्युक्त ईश्वरस्थापि क्षेत्रज्ञत्वं सिद्धमेव । सर्वाभेदविवक्षायां च सर्वं क्षेत्रमिति वक्तव्यम् । क्षेत्रेष्विति व्यर्थम् । न च तत्पक्षे मामित्यस्य कश्चिद्विशेषः । किन्त्वेक एव क्षेत्र इति वक्तव्यम् ॥ ३ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
+
+॥ अथ त्रयोदशोऽध्यायः ॥
 </details>
 </details>
 
@@ -4445,24 +5985,12 @@ What is that Kshetra, what properties it has, what is it the modification of, an
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.3॥ यस्य च भवति स क्षेत्रज्ञ इह मत्स्वभावापन्न इत्याह -- क्षेत्रज्ञं
-चापि मां विद्धीति। नहि क्षेत्रिभावेन संसृष्टो जीवः क्षेत्रं स्वतो
-विविक्तं जानाति; यः कश्चिज्जानाति तं मां विद्धि मदंशत्वान्मद्रूपं पुरुषं
-जानीहि भगवद्गुणाविर्भावात्तद्गुणसारत्वात्तु तद्व्यपदेशः प्राज्ञवत्
-\[ब्र.सू.2।3।29\] इति सूत्रितत्वात्। आदरार्थमेतज्ज्ञानं
-स्तौतिक्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम इति मदिच्छासम्मतं
-रक्षेत्।
+॥13.3॥ यस्य च भवति स क्षेत्रज्ञ इह मत्स्वभावापन्न इत्याह -- क्षेत्रज्ञं चापि मां विद्धीति। नहि क्षेत्रिभावेन संसृष्टो जीवः क्षेत्रं स्वतो विविक्तं जानाति; यः कश्चिज्जानाति तं मां विद्धि मदंशत्वान्मद्रूपं पुरुषं जानीहि भगवद्गुणाविर्भावात्तद्गुणसारत्वात्तु तद्व्यपदेशः प्राज्ञवत् \[ब्र.सू.2।3।29\] इति सूत्रितत्वात्। आदरार्थमेतज्ज्ञानं स्तौतिक्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम इति मदिच्छासम्मतं रक्षेत्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.3॥ अथाऽर्जुनज्ञानार्थं स्वमते यथा तत्स्वरूपमस्ति तथाऽऽह --
-क्षेत्रज्ञमिति। क्षेत्रज्ञं बीजम्। अपिशब्देनाणुरूपमपि मां मदंशं
-रसानुभवार्थं सर्वक्षेत्रेषु चकारेण मद्रूपेषु स्थितं विद्धि जानीहि।
-भारतेति सम्बोधनं विश्वासार्थम्। क्षेत्रक्षेत्रज्ञयोर्मदंशत्वेन
-लीलार्थत्वेन यज्ज्ञानं तत् मम मतं सम्मतमित्यर्थः। एतद्विपरीतं देहादीनां
-कर्मादिजन्यत्वं तज्ज्ञानवत्त्वं जीवस्य क्षेत्रज्ञत्वं असम्बद्धमित्यर्थः
-स्वमतोक्त्या ज्ञापितः।
+॥13.3॥ अथाऽर्जुनज्ञानार्थं स्वमते यथा तत्स्वरूपमस्ति तथाऽऽह -- क्षेत्रज्ञमिति। क्षेत्रज्ञं बीजम्। अपिशब्देनाणुरूपमपि मां मदंशं रसानुभवार्थं सर्वक्षेत्रेषु चकारेण मद्रूपेषु स्थितं विद्धि जानीहि। भारतेति सम्बोधनं विश्वासार्थम्। क्षेत्रक्षेत्रज्ञयोर्मदंशत्वेन लीलार्थत्वेन यज्ज्ञानं तत् मम मतं सम्मतमित्यर्थः। एतद्विपरीतं देहादीनां कर्मादिजन्यत्वं तज्ज्ञानवत्त्वं जीवस्य क्षेत्रज्ञत्वं असम्बद्धमित्यर्थः स्वमतोक्त्या ज्ञापितः।
 </details>
 </details>
 
@@ -4472,14 +6000,65 @@ What is that Kshetra, what properties it has, what is it the modification of, an
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.3॥ तदेवं संसारिणः स्वरूपमुक्तं; इदानीं तस्यैव
-पारमार्थिकमसंसारिस्वरूपमाह **-- क्षेत्रज्ञमिति**। तं च क्षेत्रज्ञं
-संसारिणं जीवं वस्तुतः सर्वक्षेत्रेष्वनुगतं मामेव विद्धि;तत्त्वमसि इति
-श्रुत्युपलक्षितेन चिदंशेन मद्रूपस्योक्तत्वात्। आदरार्थमेव तज्ज्ञानं
-स्तौति। क्षेत्रक्षेत्रज्ञयोर्यद्वैलक्षण्येन ज्ञानं तदेव
-मोक्षहेतुत्वान्मम ज्ञानं मतं अन्यत्तु वृथा पाण्डित्यम्।
-बन्धहेतुत्वादित्यर्थः। तदुक्तं -- तत्कर्म यन्न बन्धाय सा विद्या या
-विमुक्तये। आयासायापरं कर्म विद्यान्याशिल्पनैपुणम् इति।
+॥13.3॥ तदेवं संसारिणः स्वरूपमुक्तं; इदानीं तस्यैव पारमार्थिकमसंसारिस्वरूपमाह **-- क्षेत्रज्ञमिति**। तं च क्षेत्रज्ञं संसारिणं जीवं वस्तुतः सर्वक्षेत्रेष्वनुगतं मामेव विद्धि;तत्त्वमसि इति श्रुत्युपलक्षितेन चिदंशेन मद्रूपस्योक्तत्वात्। आदरार्थमेव तज्ज्ञानं स्तौति। क्षेत्रक्षेत्रज्ञयोर्यद्वैलक्षण्येन ज्ञानं तदेव मोक्षहेतुत्वान्मम ज्ञानं मतं अन्यत्तु वृथा पाण्डित्यम्। बन्धहेतुत्वादित्यर्थः। तदुक्तं -- तत्कर्म यन्न बन्धाय सा विद्या या विमुक्तये। आयासायापरं कर्म विद्यान्याशिल्पनैपुणम् इति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/03_xetrajna~n_chApi.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+एवं क्षेत्र-ज्ञानात् जीवात्मनः क्षेत्रज्ञत्वम् उक्तम्, परमात्मनस् तु ततो ऽपि कार्त्स्न्येन सर्व-क्षेत्रज्ञत्वात् क्षेत्रज्ञत्वम् आह क्षेत्रज्ञम् इति । सर्व-क्षेत्रेषु नियन्तृत्वेन स्थितं मां परमात्मानं क्षेत्रज्ञं विद्धि । जीवानां प्रत्येकम् अकैक-क्षेत्र-ज्ञ्नानां तद् अपि न कृत्स्नम् । मम त्व् एकस्यैव सर्व-क्षेत्रज्ञत्वं कृत्स्नम् एवेति विशेषो ज्ञेयः । किं ज्ञानम् इत्य् अपेक्षायाम् आह क्षेत्रेण सह क्षेत्रज्ञयोर् जीवात्म-परमातनोर् यज् ज्ञानं क्षेत्र-जीवात्म-परमात्मनां यज् ज्ञानम् इत्य् अर्थः । तद् एव ज्ञानं मम मतं सम्मतं च । तत्र -ग्रन्थ-विरोधाद् व्याख्यान्तरेण एकात्मवाद-पक्षो नानुकर्तव्यः ॥२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+क्षेत्र-ज्ञानाज् जीवात्मनः क्षेत्रज्ञत्वम् उक्तम् । अथ परमात्मनस् तद् आह क्षेत्रज्ञं चापि माम् इति । हे भारत् सर्व-क्षेत्रेषु मां च क्षेत्रज्ञं विद्धि । अपिर् अवधारणे । जीवाः स्वं स्वं क्षेत्रं स्वभोग-मोक्ष-साधनं जानन्तः क्षेत्रज्ञाः प्रजावत् । अहं तु सर्वेश्वर एक एव सर्वाणि तानि भर्तव्यानि च जानन् तत्-सर्व-क्षेत्रज्ञो राजवद् इत्य् अर्थः । सर्वेश्वर्स्यापि क्षेत्रेश्वरस्यापि क्षेत्रज्ञत्वं --
+
+क्षेत्राणि हि शरीराणि बीजं चापि शुभाशुभे । तानि वेत्ति स योगात्मा ततः क्षेत्रज्ञ उच्यते ॥ इत्य् आदि स्मृतिभ्यः ।
+
+किं ज्ञानम् इत्य् अपेक्षायाम् आह क्षेत्रेति । क्षेत्रेण सहितौ क्षेत्रज्ञौ जीव-परौ क्षेत्र-क्षेत्रज्ञौ । तत्-सहितयोस् तयोर् मिथो विवेकेन यज्-ज्ञानं तद् एव ज्ञानं मम मतम् । ततो ऽन्यथा त्व् अज्ञानम् इत्य् अर्थः ।
+
+इदम् अत्र बोध्यम् --प्रकृति-जीवेश्वराणां भोग्यत्व-भोक्तृत्व-नियन्तृत्व-धर्मकत्वान् मिथः-सम्पृक्तानाम् अपि तेषां न तत् तद्-धर्म-साङ्कर्यं चित्राम्बर-रूपवद् इत्य् एवम् आह सूत्रकारः -- न तु दृष्टान्त-भावात् इति । श्रुतयश् च प्रकृत्य्-आदीनां विविक्त-तद्-धर्मकताम् आहुः[*एन्द्नोते] --
+
+पृथग् आत्मानं प्रेरितारं च मत्वा जुष्टस् ततस् तेनामृतत्वम् एति । [श्वेतु १।६]
+
+ज्ञाज्ञौ द्वाव् अजाव् ईशानीशानाव् अजा ह्य् एका भोक्तृ-भोगार्थ-युक्तौ । [श्वेतु १।९]
+
+क्षरं प्रधानम् अमृताक्षरं हरः क्षरात्मानाव् ईशते देव एकः । [श्वेतु १।१०]
+
+भोक्ता भोग्यं प्रेरितारं च मत्वा सर्वं प्रोक्तं त्रिविधं ब्रह्मम् एतत् । [श्वेतु १।१२]
+
+अजाम् एकाम् लोहित-शुक्ल-कृष्णां बह्वीः प्रजाः सृजमानां सरूपाः । अजो ह्य् एको जुषमाणो ऽनुशेते जहात्य् एनां भुक्त-भोगां अजो ऽन्यः ॥ [श्वेतु ४।५]
+
+प्रधान-क्षेत्रज्ञ-पतिर् गुणेशः । [श्वेतु ६।१६] इत्य् आदयः ।
+
+अत्रापि क्षराक्षर-शब्द-बोध्यात् क्षेत्र-क्षेत्रज्ञ-रूपाद् युगलात् स्वस्य पुरुषोत्तमस्यान्यत्वं वक्ष्यति द्वाव् इमौ पुरुषौ इत्य् आदिभिस् तस्मान् मिथः सम्पृक्तानाम् अपि प्रकृत्य्-आदीनां विविक्ततया ज्ञानं तात्त्विकम् इति ।
+
+यत् त्व् एकात्म-वादिनः क्षेत्रज्ञं चापि मां विद्धि इत्य् अत्र सामानाधिकरण्य-प्रतीत्या सर्वेश्वरस्यैव सतो ऽस्या विद्ययैव क्षेत्रज्ञ-भावो रज्जोर् इव भुजङ्गमत्वम् । तन्-निवृत्तये हरेर् आप्ततमस्येदं वाक्यं क्षेत्रज्ञं चापि माम् इति रज्जुर् इयं न भुजङ्ग इत्य् आप्त-वाक्याद् भुजङ्गत्व-भ्रान्तिर् इव क्षेत्रज्ञत्व-भ्रान्तिर् अस्माद् वाक्याद् विनश्यतीत्य् आहुस् तत् किलोपदेश्यासम्भवाद् एव निरस्तम् इति देहिनो ऽस्मिन् इत्य् अस्य भाष्ये द्रष्टव्यम् । एवं तु व्याख्यातं युज्यते । च-शब्दः क्षेत्र-समुच्चयार्थः । क्षेत्रं क्षेत्रज्ञं च माम् एव विद्धि । मद्-अधीन-स्थिति-प्रवृत्तिकत्वान् मद्-व्याप्यत्वाच् च मद्-आत्मकं जानीहीति । एवम् एवोक्तं क्षेत्र-क्सेत्रज्ञयोर् इति । तयोर् मद्-अधीन-प्रवृत्तिकत्वादिभिर् मद्-आत्मकतया यज्-ज्ञानं तज् ज्ञानं मम मतम् इतो ऽन्यथा त्व् अमतम् इति ।
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/03_xetrajna~n_chApi.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं संसृष्टयोः शरीरात्मभूतयोः प्रकृतिपुरुषयोः क्षेत्रक्षेत्रज्ञत्वेन विवेकः प्रदर्शितः । अथ स्वेन तयोः संबन्धज्ञानाकाङ्क्षायाम् एकत्वेन पृथक्त्वेन बहुधा विश्वतो मुखमित्यनेन नवमे सामान्येन सर्वस्य जगतः संबन्धप्रकार उक्तोऽपि क्षेत्रज्ञस्य विभज्य नोक्तः, इदानीं तस्य स्वतादात्म्यमाह-क्षेत्रज्ञं चापीति । पूर्वम् ऽअहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा । मयि सर्वमिदं प्रोतं सूत्रे मणिगणा .इव । मया ततमिदं सर्वं जगदव्यक्तमूर्तिना । मत्स्थानि सर्वभूतानि, इहैकस्थं जगत् कृत्स्नं पश्याद्य सचराचरम्ऽ इत्यादिना सर्वस्य जगतो मत्तः पृथक्स्थितिप्रवृत्त्यभावेन मदभिन्नत्वं, ऽन चाहं तेष्ववस्थितः, नच मत्स्थानि भूतानि पश्य मे योगमैश्वरं, मयाऽध्यक्षेण प्रकृतिः सूयते सचराचरम्ऽ इत्यादिना मद्भिन्नत्वं चोक्तं ततोऽन्यज्जानासि, सर्वं समाप्नोषि ततोऽसि सर्व इति त्वयाऽप्युक्तमेव । किंतु पूर्वाध्याये ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः । अनन्येनैव योगेन मां ध्यायन्त उपासते । तेषामहं समुद्धर्ता मृत्युसंसारसागरादित्यादिना पराप्रकृतिभूतस्य जीवपुरुषादिशब्दाभिधेयस्य क्षेत्रज्ञस्य ध्यातृत्वोपासकत्वोद्धार्यत्वेन प्रतीत केवलभिन्नत्वं न मन्तव्यमपि तु सर्वक्षेत्रेषु देवतिर्यङ्मनुष्यादिशरीरेषु क्षेत्रज्ञमपि मां विद्धि, मदात्मकत्वेन मदभिन्नं जानीहि । चशब्देनात्मनस्तद्वैलक्षण्यमपि समुच्चिनोति । मां ततो विलक्षणं च विद्धीत्यर्थः । तथा च श्रुतयः "ऐतदात्म्यमिदं सर्वं तत् सत्यं स आत्मा तत्त्वमसि श्वेतकेतो, अयमात्मा ब्रह्म, सर्वं खल्विदं ब्रह्म, तज्जलानिति अभयं वै जनक प्राप्तोऽसि, यदात्मानं वेदाहं ब्रह्मास्मीति" इत्यादिका भगवतः सर्वात्मत्वेन सर्वसामानाधिकरण्यवाचिकाः । तथा मर्यो यथा सर्वलोकस्य चक्षुर्न लिप्यते चाक्षुषैर्बाह्यदोषैः एकस्तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः, वायुर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव एकस्तथा सर्वभूतान्तरात्मा रूपं रूपं प्रतिरूपो बहिश्च" इत्यादिका भगवतः सर्वरूपत्वेऽपि सर्ववैलक्षण्यबोधिकाः । एवं मदात्मकत्वेन मद्द्व्याप्यत्वेन मत्तोऽपृथक्सिद्धतया मत्तादात्म्यरूपं क्षेत्रक्षेत्रज्ञयोर्यज्ज्ञानं मम सर्वज्ञस्य वेदान्तकृतो वेदविदः सर्वेश्वरस्य मतं संमतम् । अतो मम मताद्यदन्यथा ये मन्यन्ते तदज्ञानमित्यर्थः । केचित्तु क्षेत्रज्ञं चापि मां विद्धीति समानाधिकरणनिर्देशेन परमात्मैवाविद्योपाधिवशात्परिच्छिन्नः क्षेत्रज्ञः संसारीव जातः, तमविद्योपाधित्यिआगेन शुद्धमसंसारिणं मां परमेश्वरमेव जानीहीति भगवतस्तात्पर्यं कल्पयन्ति, तदसत् सर्वशास्त्रविरुद्धत्वात् । तथाहि न तावत् क्षेत्रज्ञानां ब्रह्मस्वरूपैक्यं शास्त्रप्रमाणेने वक्तुं शक्यं " नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान्, ज्ञाज्ञौ द्वावजावीशानीशौ, द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते तयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्यो अभिचाकशीति, प्रधानक्षेत्रज्ञपतिर्गुणेशः, अक्षरात् परतः परः, सर्वस्य वशी सर्वस्येशानः, एको वशी सर्वगः कृष्ण ईड्यः, अन्तः प्रविष्टः शास्ता जनानां, य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद यस्यात्मा शरीरम्, एष ते आत्माऽन्तर्याम्यमृतः, संसारबन्धस्थितिमोक्षहेतुः" इत्यादिश्रुतीनां "भेदव्यपदेशाच्चान्यः, भेदव्यपदेशाच्च, अनुपपत्तेस्तु न शारीरः, कर्मकर्तृव्यपदेशाच्च, पत्यादिशब्देभ्यः, अधिकं तु भेदनिर्देशात्" इत्यादिब्रह्मसूत्राणां ऽइन्द्रियाणि मनो बुद्धिः सत्त्वं तेजो बलं धृतिः। वासुदेवात्मकान्याहुः क्षेत्रं क्षेत्रज्ञ एव च ॥ ससुरासुरगन्धर्वं सयक्षोरगराक्षसम् । जगद्वशे वर्ततेऽदः कृष्णस्य सचराचरम् ॥ अपरेयमितस्त्वन्यां प्रकृतिं विद्धि मे पराम् । जीवभूतां महाबाहो ययेदं धार्यते जगत् ॥ विष्णुशक्तिः परा प्रोक्ता चेतनाख्या तथाऽपरा । ममैवांशो जीवलोके जीवभूतः सनातनः ॥ द्वाविमौ पुरुषौ लोके क्षरश्चाक्षर एव च । क्षरः सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते ॥ उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः । अज्ञो जन्तुरनीशश्च स्वात्मनः सुखदुःखयोः ॥ ईश्वरप्रेरितो गच्छे-
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+कोऽयं क्षेत्रज्ञ इत्यत्राह- हे भारत अर्जुन सर्वक्षेत्रेष्वपि विद्यमानं क्षेत्रज्ञं जीवं चापि मामेव मदंशमेव विद्धि । जीवब्रह्मणोरवस्थातत्र विद्यमानस्य जीवस्य च विषये यत् ज्ञानमस्ति तदेवात्र ज्ञानमिति मे मतम् ज्ञानं हि मोक्षसाधनम् । एतादृशक्षेत्रक्षेत्रज्ञज्ञानमेव मुक्तिहेतुरिति तदेव ज्ञानं नान्यदिति मम सम्मतभित्यर्थः । इममर्थं अमानित्वमदंभित्वं इत्यारभ्य एतत् ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा इत्यतेन विस्तरेण कथयिष्यति ॥ २ ॥
+</details>
 
 </details>
 
@@ -4495,14 +6074,12 @@ What is that Kshetra, what properties it has, what is it the modification of, an
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.3 And, O scion of the Bharata dynasty, under-stand Me to be the
-'Knower of the field' in all the fields. In My opinion, that is Knowledge which is the knowlege of th field and the knower of the field.
+13.3 And, O scion of the Bharata dynasty, under-stand Me to be the 'Knower of the field' in all the fields. In My opinion, that is Knowledge which is the knowlege of th field and the knower of the field.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-13.3 I am the Omniscient self that abides in the playground of Matter;
-knowledge of Matter and of the all-knowing Self is wisdom.
+13.3 I am the Omniscient self that abides in the playground of Matter; knowledge of Matter and of the all-knowing Self is wisdom.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -4517,33 +6094,45 @@ knowledge of Matter and of the all-knowing Self is wisdom.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.3 क्षेत्रज्ञम् the knower of the field; च and; अपि also; माम् Me;
-विद्धि know; सर्वक्षेत्रेषु in all fields; भारत O descendant of Bharata
-(Arjuna); क्षेत्रक्षेत्रज्ञयोः of the field and of the knower of the field; ज्ञानम्,knowledge; यत् which; तत् that; ज्ञानम् knowledge; मतम्
-is considered to be; मम My.Commentary The fields are different but the knower of the field is one. The individual souls (Jivatmas) are different but the Supreme Soul (Paramatma) is one. Wherever there is mind; there are lifreath; egoism and the individual consciousness or reflected intelligence side by side. He who has the sense of duality will take birth again and again. This delusion of dulaity can only be removed by knowledge of the identity of the individual soul and the Absolute. I am happy; I am miserable; I am the doer of this action; and I am the enjoyer of this experience -- these are the experiences of all human beings. Therefore the individual soul is bound to Samsara and is subject to pleasure and pain; and the individual souls are in different bodies. But; the Supreme Soul is free from pleasure and pain. It is not bound to Samsara. It is eternally free. It is one without a second.If there is only one individual soul in all bodies; all should have the same experience at the same time. If Rama suffers from abdominal colic;
-Krishna also should experience the pain at the same time. If John experiences joy; Jacob also should have a similar experience. If Choudhury is stung by a scorpion; Banerjee also should suffer from the pain. But this is not the case. When Rama suffers; Krishna rejoices.
-When John is jubilan; Jacob is depressed. When Choudhury suffers from the sting of a scorpion; Banerjee is enjoying his breakfast. Fields are different; bodies are different; minds are different and the individual souls are different from each other. But the knower in all these fields is one. Pleasure and pain are the Dharmas (functions) of the mind only.
-The individual soul is in essence identical with the Supreme Soul.The knower of the field or the Self is not affected by pleasure and pain;
-virtue and vice. He is the silent witness only. Pleasure and pain are the functions of the mind. They are ascribed to the Self through ignorance. The ignorant man regards the physical body as the Self. He is swayed by the two currents of likes and dislikes; he does virtuous and vicious actions and reaps the fruits of these actions; viz.; pleasure and pain; and takes birth again and again. But the sage who knows that the Kshetrajna or the knower of the field or the Self is distinct from the body is not swayed by likes and dislikes. He identifies himself with the pure; eternal; Absolute or the Supreme Self and is always happy and actionless; though he performs actions for the welfare of humanity.The disease of Timira (partial blindness) which causes perception of what is contrary to truth pertains to the eye but not to the man who perceives.
-If the disease is removed by proper treatment he perceives things in their true light. Even so ignorance; doubt; pleasure and pain; virtue and vice; likes and dislikes; false perceptions as well as their cause belong to the instrument (the mind) but not to the silent witness; the knower of the field; the Self.In the state of liberation wherein there is annihilation of the mind; there is no ignorance and the play of the two currents of likes and dislikes does not exist there. If false perception; ignorance; pleasure and pain; doubt; bondage; delusion;
-sorrow; etc.; were the essential properties of the Self; just as heat is the essential property of fire; they could not be got rid of at any time. But there have been sages of Selfrealisation in the past like Sankara; Dattatreya; Jada Bharata and Yajnavalkya who possessed extraordinary supersensual or intuitional knowledge; who were free from false perception; doubt; fear; delusion; sorrow; etc. They were not conscious of Samsara but they had perfect awareness of the Self.
-Therefore; we will have to conclude that the Self is ever free; pure;
-perfect; eternal and that ignorance inheres in the instrument (the mind)
-and not in the Self.Ignorance born of Tamas acts as a veil and prevents man from knowing his essential nature as,the ExistenceKnowledgeBliss Absolute. It causes perception of what is ite the contrary of truth and causes doubt or nonperception of truth. As soon as knowledge of the Self dawns these three forms of ignorance vanish in toto. Therefore these three forms of ignorance are not the attributes of the Self. They belong to the mind; the organ or the instrument. Mind is only an effect or a product of ignorance.The wheel of Samsara or the worldprocess rotates on account of ignorance. It exists only for the ignorant man who perceives the world as it appears to him.There is no Samsara for a liberated sage.
-Any disease of the eye cannot in any way effect the sun (the dity presiding over the eye). The breaking of the pot will not in any way affect the ether or space in the pot. The water of the mirage cannot render the earth moist. Even so ignorance and its effecs cannot in the least affect the pure; subtle; attributeless; formless; limbless;
-partless and selfluminous Kshetrajna or the Self. Ignorance does not touch the Self. (Cf.X.20XIII.32XVIII.61)
+13.3 क्षेत्रज्ञम् the knower of the field; च and; अपि also; माम् Me; विद्धि know; सर्वक्षेत्रेषु in all fields; भारत O descendant of Bharata (Arjuna); क्षेत्रक्षेत्रज्ञयोः of the field and of the knower of the field; ज्ञानम्,knowledge; यत् which; तत् that; ज्ञानम् knowledge; मतम् is considered to be; मम My.Commentary The fields are different but the knower of the field is one. The individual souls (Jivatmas) are different but the Supreme Soul (Paramatma) is one. Wherever there is mind; there are lifreath; egoism and the individual consciousness or reflected intelligence side by side. He who has the sense of duality will take birth again and again. This delusion of dulaity can only be removed by knowledge of the identity of the individual soul and the Absolute. I am happy; I am miserable; I am the doer of this action; and I am the enjoyer of this experience -- these are the experiences of all human beings. Therefore the individual soul is bound to Samsara and is subject to pleasure and pain; and the individual souls are in different bodies. But; the Supreme Soul is free from pleasure and pain. It is not bound to Samsara. It is eternally free. It is one without a second.If there is only one individual soul in all bodies; all should have the same experience at the same time. If Rama suffers from abdominal colic; Krishna also should experience the pain at the same time. If John experiences joy; Jacob also should have a similar experience. If Choudhury is stung by a scorpion; Banerjee also should suffer from the pain. But this is not the case. When Rama suffers; Krishna rejoices. When John is jubilan; Jacob is depressed. When Choudhury suffers from the sting of a scorpion; Banerjee is enjoying his breakfast. Fields are different; bodies are different; minds are different and the individual souls are different from each other. But the knower in all these fields is one. Pleasure and pain are the Dharmas (functions) of the mind only. The individual soul is in essence identical with the Supreme Soul.The knower of the field or the Self is not affected by pleasure and pain; virtue and vice. He is the silent witness only. Pleasure and pain are the functions of the mind. They are ascribed to the Self through ignorance. The ignorant man regards the physical body as the Self. He is swayed by the two currents of likes and dislikes; he does virtuous and vicious actions and reaps the fruits of these actions; viz.; pleasure and pain; and takes birth again and again. But the sage who knows that the Kshetrajna or the knower of the field or the Self is distinct from the body is not swayed by likes and dislikes. He identifies himself with the pure; eternal; Absolute or the Supreme Self and is always happy and actionless; though he performs actions for the welfare of humanity.The disease of Timira (partial blindness) which causes perception of what is contrary to truth pertains to the eye but not to the man who perceives. If the disease is removed by proper treatment he perceives things in their true light. Even so ignorance; doubt; pleasure and pain; virtue and vice; likes and dislikes; false perceptions as well as their cause belong to the instrument (the mind) but not to the silent witness; the knower of the field; the Self.In the state of liberation wherein there is annihilation of the mind; there is no ignorance and the play of the two currents of likes and dislikes does not exist there. If false perception; ignorance; pleasure and pain; doubt; bondage; delusion; sorrow; etc.; were the essential properties of the Self; just as heat is the essential property of fire; they could not be got rid of at any time. But there have been sages of Selfrealisation in the past like Sankara; Dattatreya; Jada Bharata and Yajnavalkya who possessed extraordinary supersensual or intuitional knowledge; who were free from false perception; doubt; fear; delusion; sorrow; etc. They were not conscious of Samsara but they had perfect awareness of the Self. Therefore; we will have to conclude that the Self is ever free; pure; perfect; eternal and that ignorance inheres in the instrument (the mind) and not in the Self.Ignorance born of Tamas acts as a veil and prevents man from knowing his essential nature as,the ExistenceKnowledgeBliss Absolute. It causes perception of what is ite the contrary of truth and causes doubt or nonperception of truth. As soon as knowledge of the Self dawns these three forms of ignorance vanish in toto. Therefore these three forms of ignorance are not the attributes of the Self. They belong to the mind; the organ or the instrument. Mind is only an effect or a product of ignorance.The wheel of Samsara or the worldprocess rotates on account of ignorance. It exists only for the ignorant man who perceives the world as it appears to him.There is no Samsara for a liberated sage. Any disease of the eye cannot in any way effect the sun (the dity presiding over the eye). The breaking of the pot will not in any way affect the ether or space in the pot. The water of the mirage cannot render the earth moist. Even so ignorance and its effecs cannot in the least affect the pure; subtle; attributeless; formless; limbless; partless and selfluminous Kshetrajna or the Self. Ignorance does not touch the Self. (Cf.X.20XIII.32XVIII.61)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-What that Kshetra is, what it is like, what its modifications are, whence it arises, and what its forms are; and also what the other entity (the Kshetrajna) is, and what its powers are—hear that from Me in brief.
+And know the Kshetrajna (embodied self) in all the bodies (Kshetras) to be Myself, O descendant of Bharata. The knowledge of the Kshetra and Kshetrajna (i.e., matter and spirit) is, in My opinion, true knowledge.
 
-what powers it is endowed with—hear all that from Me in brief.
+Thus the transmigratory nature of the embodied self has been stated. Now the transcendental non-transmigratory nature of that very self is being stated: And know etc. And know the Kshetrajna, the embodied self, to be in reality Me alone, who am pervading all bodies, for My nature is referred to by the fraction of Pure Consciousness which is implied by the Sruti text, "Thou art That." (Chh. 6.8.7)[^sr1]. That knowledge (of the Kshetra and Kshetrajna) is being praised to show its desirability: The knowledge which differentiates the Kshetra (body of matter) from the Kshetrajna (embodied self or spirit) is, in My opinion, true knowledge, for it leads to Liberation. Knowledge other than that is useless learning, since it leads to bondage. So it is said: "That is real work which does not lead to bondage, and that is true learning which leads to Liberation. Work other than that causes only fatigue, and knowledge other than that gives one mere technical skill."
+
+[^sr1]: See Commentary on IV, 10, and foot-note on pages 125 and 126.
 </details>
 
 <details><summary>Telang</summary>
 
 And know me also, O descendant of Bharata! to be the Kshetragña in all Kshetras. The knowledge of Kshetra and Kshetragña is deemed by me (to be real) knowledge.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(13.3–5)*
+
+Know me, O Bharata, to be Kshetras. The knowledge of Kshetra and Kshetrajna I regard to be (true) knowledge. What that Kshetra (is), and what (it is) like, and what changes it undergoes, and whence (it comes), what is he (viz., Kshetrajna), and what his powers are, hear from me in brief. All this hath in many ways been sung separately, by Rishis in various verses, in well-settled texts fraught with reason and giving indications of Brahman.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Me do thou also know, O descendant of Bharata, to be Kshetrajna in all Kshetras. The knowledge of Kshetra and Kshetrajna is considered by Me to be the knowledge.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Understand Me as the Knower of the Field in all Fields, O Bhârata. Wisdom as to the Field and the Knower of the Field, that in My opinion is the wisdom.(3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Understand Me as the Knower of the Field in all Fields, O Bhârata. Wisdom as to the Field and the Knower of the Field, that in My opinion is the Wisdom.(2)
+
+**क्षेत्रज्ञं**the knower of the field; **च** and; **अपि** also; **मां**Me; **विद्धि**know; **सर्वक्षेत्रेषु= सर्वेषु क्षेत्रेषु** (in) all, in fields; **भारत** O Bhârata; **क्षेत्रक्षेत्रज्ञयोः=क्षेत्रस्य च क्षेत्रज्ञस्य च** of the field, and, of the knower of the field, and; **ज्ञानं** knowledge; **यत्** which;**तत्** that; **ज्ञानं** knowledge; **मतं** (thought); **मम** My.
 </details>
 </details>
 
@@ -4554,107 +6143,39 @@ And know me also, O descendant of Bharata! to be the Kshetragña in all Kshetras
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.3।। हे भरतवंशोद्भव अर्जुन ! तू सम्पूर्ण क्षेत्रोंमें क्षेत्रज्ञ
-मेरेको ही समझ; और क्षेत्र-क्षेत्रज्ञका जो ज्ञान है, वही मेरे मतमें ज्ञान
-है।
+॥13.3॥ हे भरतवंशोद्भव अर्जुन ! तू सम्पूर्ण क्षेत्रोंमें क्षेत्रज्ञ मेरेको ही समझ; और क्षेत्र-क्षेत्रज्ञका जो ज्ञान है, वही मेरे मतमें ज्ञान है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.3।।***व्याख्या --***  **क्षेत्रज्ञं चापि मां विद्धि
-सर्वक्षेत्रेषु भारत --** सम्पूर्ण क्षेत्रों(शरीरों)में मैं हूँ -- ऐसा जो
-अहंभाव है; उसमें मैं तो क्षेत्र है (जिसको पूर्वश्लोकमें **एतत्** कहा है)
-और हूँ मैंपनका ज्ञाता क्षेत्रज्ञ है (जिसको पूर्वश्लोकमें **वेत्ति** पदसे
-जाननेवाला कहा है)। मैं का सम्बन्ध होनेसे ही हूँ है। अगर मैं का सम्बन्ध न
-रहे तो हूँ नहीं रहेगा; प्रत्युत है रहेगा। कारण कि है ही मैंके साथ
-सम्बन्ध होनेसे हूँ कहा जाता है। अतः वास्तवमें क्षेत्रज्ञ(हूँ) की
-परमात्मा(है) के साथ एकता है। इसी बातको भगवान् यहाँ कह रहे हैं कि
-सम्पूर्ण क्षेत्रोंमें मेरेको ही क्षेत्रज्ञ समझो। मनुष्य किसी विषयको जानता
-है; तो वह जाननेमें आनेवाला विषय ज्ञेय कहलाता है। उस ज्ञेयको वह किसी
-करणके द्वारा ही जानता है। करण दो तरहका होता है -- बहिःकरण और अन्तःकरण।
-मनुष्य विषयोंको बहिःकरण(श्रोत्र; नेत्र आदि) से जानता है और बहिःकरणको
-अन्तःकरण(मन; बुद्धि आदि) से जानता है। उस अन्तःकरणकी चार वृत्तियाँ हैं --
-मन; बुद्धि; चित्त और अहंकार। इन चारोंमें भी अहंकार सबसे सूक्ष्म है; जो
-कि एकदेशीय है। यह अहंकार भी जिससे देखा जाता है; जाना जाता है; वह
-जाननेवाला प्रकाशस्वरूप क्षेत्रज्ञ है। उस अहंभावके भी ज्ञाता क्षेत्रज्ञको
-साक्षात् मेरा स्वरूप समझो। यहाँ **विद्धि** पद कहनेका तात्पर्य है कि हे
-अर्जुन जैसे तू अपनेको शरीरमें मानता है और शरीरको अपना मानता है; ऐसे ही
-तू अपनेको मेरेमें जान (मान) और मेरेको अपना मन। कारण कि तुमने शरीरके साथ
-जो एकता मान रखी है; उसको छोड़नेके लिये मेरे साथ एकता माननी बहुत आवश्यक
-है। जैसे यहाँ भगवान्ने **क्षेत्रज्ञं चापि मां विद्धि** पदोंसे
-क्षेत्रज्ञकी अपने साथ एकता बतायी है; ऐसे ही गीतामें अन्य जगह भी एकता
-बतायी है जैसे -- दूसरे अध्यायके सत्रहवें श्लोकमें भगवान्ने
-शरीरी(क्षेत्रज्ञ)के लिये कहा कि जिससे यह सम्पूर्ण संसार व्याप्त है; उसको
-तुम अविनाशी समझो -- **अविनाशि तु तद्विद्धि येन सर्वमिदं ततम्** और नवें
-अध्यायके चौथे श्लोकमें अपने लिये कहा कि मेरेसे यह सम्पूर्ण संसार व्याप्त
-है -- **मया ततमिदं सर्वं जगदव्यक्तमूर्तिना।** यहाँ तो भगवान्ने
-क्षेत्रज्ञ(अंश) की अपने (अंशीके) साथ एकता बतायी है और आगे इसी अध्यायके
-चौंतीसवें श्लोकमें शरीरसंसार(कार्य) की प्रकृति(कारण) के साथ एकता
-बतायेंगे। तात्पर्य है कि शरीर तो प्रकृतिका अंश है; इसलिये तुम इससे
-सर्वथा विमुख हो जाओ और तुम मेरे अंश हो; इसलिये तुम मेरे सम्मुख हो
-जाओ। शरीरकी संसारके साथ स्वाभाविक एकता है। परन्तु यह जीव शरीरको संसारसे
-अलग मानकर उसके साथ ही अपनी एकता मान लेता है। परमात्माके साथ क्षेत्रज्ञकी
-स्वाभाविक एकता होते हुए भी शरीरके साथ माननेसे यह अपनेको परमात्मासे अलग
-मानता है। शरीरको संसारसे अलग मानना और अपनेको परमात्मासे अलग मानना -- ये
-दोनों ही गलत मान्यताएँ हैं। अतः भगवान् यहाँ **विद्धि** पदसे आज्ञा देते
-हैं कि क्षेत्रज्ञ मेरे साथ एक है; ऐसा समझो। तात्पर्य है कि तुमने जहाँ
-शरीरके साथ अपनी एकता मान रखी है; वहीं मेरे साथ अपनी एकता मान लो; जो कि
-वास्तवमें है। शास्त्रोंमें प्रकृति; जीव और परमात्मा -- इन तीनोंका अलगअलग
-वर्णन आता है परन्तु यहाँ **अपि** पदसे भगवान् एक विलक्षण भावकी ओर लक्ष्य
-कराते हैं कि शास्त्रोंमें परमात्माके जिस सर्वव्यापक स्वरूपका वर्णन हुआ
-है; वो तो मैं हूँ ही; इसके साथ ही सम्पूर्ण क्षेत्रोंमें क्षेत्रज्ञरूपसे
-पृथक्पृथक् दीखनेवाला भी मैं ही हूँ। अतः प्रस्तुत पदोंका यही भाव है कि
-क्षेत्रज्ञरूपसे परमात्मा ही है -- ऐसा जानकर साधक मेरे साथ अभिन्नताका
-अनुभव करे। स्वयं संसारसे भिन्न और परमात्मासे अभिन्न है। इसलिये यह नियम है
-कि संसारका ज्ञान तभी होता है; जब उससे सर्वथा भिन्नताका अनुभव किया जाय।
-तात्पर्य है कि संसारसे रागरहित होकर ही संसारके वास्तविक स्वरूपको जाना जा
-सकता है। परन्तु परमात्माका ज्ञान उनसे अभिन्न होनेसे ही होता है। इसलिये
-परमात्माका यथार्थ ज्ञान प्राप्त करानेके लिये भगवान् क्षेत्रज्ञके साथ
-अपनी अभिन्नता बता रहे हैं। इस अभिन्नताको यथार्थरूपसे जाननेपर परमात्माका
-वास्तविक ज्ञान हो जाता है।**क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं
-मम --** क्षेत्र(शरीर) की सम्पूर्ण संसारके साथ एकता है और
-क्षेत्रज्ञ(जीवात्मा) की मेरे साथ एकता है -- ऐसा जो क्षेत्रक्षेत्रज्ञका
-ज्ञान है; वही मेरे मतमें यथार्थ ज्ञान है।**मतं मम** कहनेका तात्पर्य है
-कि संसारमें अनेक विद्याओंका; अनेक भाषाओँका; अनेक लिपियोंका; अनेक
-कलाओंका; तीनों लोक और चौदह भुवनोंका जो ज्ञान है; वह वास्तविक ज्ञान नहीं
-है। कारण कि वह ज्ञान सांसारिक व्यवहारमें काममें आनेवाला होते हुए भी
-संसारमें फँसानेवाला होनेसे अज्ञान ही है। वास्तविक ज्ञान तो वही है; जिससे
-स्वयंका शरीरसे सम्बन्धविच्छेद हो जाय और फिर संसारमें जन्म न हो; संसारकी
-परतन्त्रता न हो। यही ज्ञान भगवान्के मतमें यथार्थ ज्ञान है।  
+॥13.3॥***व्याख्या --***  **क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत --** सम्पूर्ण क्षेत्रों(शरीरों)में मैं हूँ -- ऐसा जो अहंभाव है; उसमें मैं तो क्षेत्र है (जिसको पूर्वश्लोकमें **एतत्** कहा है) और हूँ मैंपनका ज्ञाता क्षेत्रज्ञ है (जिसको पूर्वश्लोकमें **वेत्ति** पदसे जाननेवाला कहा है)। मैं का सम्बन्ध होनेसे ही हूँ है। अगर मैं का सम्बन्ध न रहे तो हूँ नहीं रहेगा; प्रत्युत है रहेगा। कारण कि है ही मैंके साथ सम्बन्ध होनेसे हूँ कहा जाता है। अतः वास्तवमें क्षेत्रज्ञ(हूँ) की परमात्मा(है) के साथ एकता है। इसी बातको भगवान् यहाँ कह रहे हैं कि सम्पूर्ण क्षेत्रोंमें मेरेको ही क्षेत्रज्ञ समझो। मनुष्य किसी विषयको जानता है; तो वह जाननेमें आनेवाला विषय ज्ञेय कहलाता है। उस ज्ञेयको वह किसी करणके द्वारा ही जानता है। करण दो तरहका होता है -- बहिःकरण और अन्तःकरण। मनुष्य विषयोंको बहिःकरण(श्रोत्र; नेत्र आदि) से जानता है और बहिःकरणको अन्तःकरण(मन; बुद्धि आदि) से जानता है। उस अन्तःकरणकी चार वृत्तियाँ हैं -- मन; बुद्धि; चित्त और अहंकार। इन चारोंमें भी अहंकार सबसे सूक्ष्म है; जो कि एकदेशीय है। यह अहंकार भी जिससे देखा जाता है; जाना जाता है; वह जाननेवाला प्रकाशस्वरूप क्षेत्रज्ञ है। उस अहंभावके भी ज्ञाता क्षेत्रज्ञको साक्षात् मेरा स्वरूप समझो। यहाँ **विद्धि** पद कहनेका तात्पर्य है कि हे अर्जुन जैसे तू अपनेको शरीरमें मानता है और शरीरको अपना मानता है; ऐसे ही तू अपनेको मेरेमें जान (मान) और मेरेको अपना मन। कारण कि तुमने शरीरके साथ जो एकता मान रखी है; उसको छोड़नेके लिये मेरे साथ एकता माननी बहुत आवश्यक है। जैसे यहाँ भगवान्ने **क्षेत्रज्ञं चापि मां विद्धि** पदोंसे क्षेत्रज्ञकी अपने साथ एकता बतायी है; ऐसे ही गीतामें अन्य जगह भी एकता बतायी है जैसे -- दूसरे अध्यायके सत्रहवें श्लोकमें भगवान्ने शरीरी(क्षेत्रज्ञ)के लिये कहा कि जिससे यह सम्पूर्ण संसार व्याप्त है; उसको तुम अविनाशी समझो -- **अविनाशि तु तद्विद्धि येन सर्वमिदं ततम्** और नवें अध्यायके चौथे श्लोकमें अपने लिये कहा कि मेरेसे यह सम्पूर्ण संसार व्याप्त है -- **मया ततमिदं सर्वं जगदव्यक्तमूर्तिना।** यहाँ तो भगवान्ने क्षेत्रज्ञ(अंश) की अपने (अंशीके) साथ एकता बतायी है और आगे इसी अध्यायके चौंतीसवें श्लोकमें शरीरसंसार(कार्य) की प्रकृति(कारण) के साथ एकता बतायेंगे। तात्पर्य है कि शरीर तो प्रकृतिका अंश है; इसलिये तुम इससे सर्वथा विमुख हो जाओ और तुम मेरे अंश हो; इसलिये तुम मेरे सम्मुख हो जाओ। शरीरकी संसारके साथ स्वाभाविक एकता है। परन्तु यह जीव शरीरको संसारसे अलग मानकर उसके साथ ही अपनी एकता मान लेता है। परमात्माके साथ क्षेत्रज्ञकी स्वाभाविक एकता होते हुए भी शरीरके साथ माननेसे यह अपनेको परमात्मासे अलग मानता है। शरीरको संसारसे अलग मानना और अपनेको परमात्मासे अलग मानना -- ये दोनों ही गलत मान्यताएँ हैं। अतः भगवान् यहाँ **विद्धि** पदसे आज्ञा देते हैं कि क्षेत्रज्ञ मेरे साथ एक है; ऐसा समझो। तात्पर्य है कि तुमने जहाँ शरीरके साथ अपनी एकता मान रखी है; वहीं मेरे साथ अपनी एकता मान लो; जो कि वास्तवमें है। शास्त्रोंमें प्रकृति; जीव और परमात्मा -- इन तीनोंका अलगअलग वर्णन आता है परन्तु यहाँ **अपि** पदसे भगवान् एक विलक्षण भावकी ओर लक्ष्य कराते हैं कि शास्त्रोंमें परमात्माके जिस सर्वव्यापक स्वरूपका वर्णन हुआ है; वो तो मैं हूँ ही; इसके साथ ही सम्पूर्ण क्षेत्रोंमें क्षेत्रज्ञरूपसे पृथक्पृथक् दीखनेवाला भी मैं ही हूँ। अतः प्रस्तुत पदोंका यही भाव है कि क्षेत्रज्ञरूपसे परमात्मा ही है -- ऐसा जानकर साधक मेरे साथ अभिन्नताका अनुभव करे। स्वयं संसारसे भिन्न और परमात्मासे अभिन्न है। इसलिये यह नियम है कि संसारका ज्ञान तभी होता है; जब उससे सर्वथा भिन्नताका अनुभव किया जाय। तात्पर्य है कि संसारसे रागरहित होकर ही संसारके वास्तविक स्वरूपको जाना जा सकता है। परन्तु परमात्माका ज्ञान उनसे अभिन्न होनेसे ही होता है। इसलिये परमात्माका यथार्थ ज्ञान प्राप्त करानेके लिये भगवान् क्षेत्रज्ञके साथ अपनी अभिन्नता बता रहे हैं। इस अभिन्नताको यथार्थरूपसे जाननेपर परमात्माका वास्तविक ज्ञान हो जाता है।**क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम --** क्षेत्र(शरीर) की सम्पूर्ण संसारके साथ एकता है और क्षेत्रज्ञ(जीवात्मा) की मेरे साथ एकता है -- ऐसा जो क्षेत्रक्षेत्रज्ञका ज्ञान है; वही मेरे मतमें यथार्थ ज्ञान है।**मतं मम** कहनेका तात्पर्य है कि संसारमें अनेक विद्याओंका; अनेक भाषाओँका; अनेक लिपियोंका; अनेक कलाओंका; तीनों लोक और चौदह भुवनोंका जो ज्ञान है; वह वास्तविक ज्ञान नहीं है। कारण कि वह ज्ञान सांसारिक व्यवहारमें काममें आनेवाला होते हुए भी संसारमें फँसानेवाला होनेसे अज्ञान ही है। वास्तविक ज्ञान तो वही है; जिससे स्वयंका शरीरसे सम्बन्धविच्छेद हो जाय और फिर संसारमें जन्म न हो; संसारकी परतन्त्रता न हो। यही ज्ञान भगवान्के मतमें यथार्थ ज्ञान है।  
   
-***सम्बन्ध --***  पूर्वश्लोकमें क्षेत्र और क्षेत्रज्ञके ज्ञानको ही
-अपने मतमें ज्ञान बताकर अब भगवान् क्षेत्र और क्षेत्रज्ञके विभागको सुननेकी
-आज्ञा देते हैं।
+***सम्बन्ध --***  पूर्वश्लोकमें क्षेत्र और क्षेत्रज्ञके ज्ञानको ही अपने मतमें ज्ञान बताकर अब भगवान् क्षेत्र और क्षेत्रज्ञके विभागको सुननेकी आज्ञा देते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.3।। पूर्व श्लोक में यह कहा गया है कि जड़ उपाधियाँ क्षेत्र हैं और
-इनका अधिष्ठान चैतन्य स्वरूप आत्मा क्षेत्रज्ञ है। यहाँ सबको चकित कर देने
-वाला कथन है कि समस्त क्षेत्रों में क्षेत्रज्ञ मुझे ही जानो। यदि; सब
-क्षेत्रों में ज्ञाता एक ही है ; तो इसका अर्थ यह हुआ कि बहुलता और विविधता
-केवल जड़ उपाधियों में ही है और उनमें व्यक्त चैतन्य सर्वत्र एक ही है। इस
-सर्वश्रेष्ठ; सर्वातीत एक सत्य को यहाँ उत्तम पुरुष एक वचन के रूप में
-निर्देशित किया गया है; क्षेत्रज्ञ मैं हूँ; क्योंकि सभी साधकों को यह इसी
-रूप में अनुभव करना है कि; वह मैं हूँ; (सोऽहम्)। हम पहले भी इंगित कर चुके
-हैं कि भगवान् श्रीकृष्ण गीता का उपदेश योगारूढ़ की स्थिति के विरले क्षणों
-में कर रहे हैं। वे सर्वव्यापी आत्मस्वरूप से तादात्म्य किये हुये हैं। इस
-श्लोक का उनका कथन विद्युत् के इस कथन के समान है कि; मैं ही विश्वभर के
-बल्बों में प्रकाशित हो रही ऊर्जा हूँ। इस सम्पूर्ण विविध नामरूपमय सृष्टि
-के पीछे विद्यमान एकमेव सत्य का निर्देश करने के पश्चात् भगवान् अपना मत
-बताते हुये कहते हैं कि क्षेत्रक्षेत्रज्ञ का विवेकजनित ज्ञान ही वास्तविक
-ज्ञान कहलाने योग्य है; क्योंकि यही ज्ञान हमें अपने सांसारिक बन्धनों से
-मुक्त कराने में समर्थ है। इस ज्ञान के अभाव में ही हम जीव भाव के समस्त
-दुखों को भोग रहे हैं। ज्ञानमार्ग के निष्ठावान् साधकों के लिए यह क्षेत्र
-और क्षेत्रज्ञ का ज्ञान उपयोगी और आवश्यक होने के कारण उन्हें उसका विस्तृत
-अध्ययन करना होगा।
+॥13.3॥ पूर्व श्लोक में यह कहा गया है कि जड़ उपाधियाँ क्षेत्र हैं और इनका अधिष्ठान चैतन्य स्वरूप आत्मा क्षेत्रज्ञ है। यहाँ सबको चकित कर देने वाला कथन है कि समस्त क्षेत्रों में क्षेत्रज्ञ मुझे ही जानो। यदि; सब क्षेत्रों में ज्ञाता एक ही है ; तो इसका अर्थ यह हुआ कि बहुलता और विविधता केवल जड़ उपाधियों में ही है और उनमें व्यक्त चैतन्य सर्वत्र एक ही है। इस सर्वश्रेष्ठ; सर्वातीत एक सत्य को यहाँ उत्तम पुरुष एक वचन के रूप में निर्देशित किया गया है; क्षेत्रज्ञ मैं हूँ; क्योंकि सभी साधकों को यह इसी रूप में अनुभव करना है कि; वह मैं हूँ; (सोऽहम्)। हम पहले भी इंगित कर चुके हैं कि भगवान् श्रीकृष्ण गीता का उपदेश योगारूढ़ की स्थिति के विरले क्षणों में कर रहे हैं। वे सर्वव्यापी आत्मस्वरूप से तादात्म्य किये हुये हैं। इस श्लोक का उनका कथन विद्युत् के इस कथन के समान है कि; मैं ही विश्वभर के बल्बों में प्रकाशित हो रही ऊर्जा हूँ। इस सम्पूर्ण विविध नामरूपमय सृष्टि के पीछे विद्यमान एकमेव सत्य का निर्देश करने के पश्चात् भगवान् अपना मत बताते हुये कहते हैं कि क्षेत्रक्षेत्रज्ञ का विवेकजनित ज्ञान ही वास्तविक ज्ञान कहलाने योग्य है; क्योंकि यही ज्ञान हमें अपने सांसारिक बन्धनों से मुक्त कराने में समर्थ है। इस ज्ञान के अभाव में ही हम जीव भाव के समस्त दुखों को भोग रहे हैं। ज्ञानमार्ग के निष्ठावान् साधकों के लिए यह क्षेत्र और क्षेत्रज्ञ का ज्ञान उपयोगी और आवश्यक होने के कारण उन्हें उसका विस्तृत अध्ययन करना होगा।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.3।। हे भारत ! तुम समस्त क्षेत्रों में क्षेत्रज्ञ मुझे ही जानो।
-क्षेत्र और क्षेत्रज्ञ का जो ज्ञान है, वही (वास्तव में) ज्ञान है , ऐसा
-मेरा मत है।।
+॥13.3॥ हे भारत ! तुम समस्त क्षेत्रों में क्षेत्रज्ञ मुझे ही जानो। क्षेत्र और क्षेत्रज्ञ का जो ज्ञान है, वही (वास्तव में) ज्ञान है , ऐसा मेरा मत है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! तू सब क्षेत्रोंमें क्षेत्रज्ञ अर्थात् जीवात्मा भी भी मुझे ही जान[३] और क्षेत्र-क्षेत्रज्ञका अर्थात् विकार-सहित प्रकृतिका और पुरुषका जो तत्त्वसे जानना है, वह ज्ञान है—ऐसा मेरा मत है॥२॥  
+सम्बन्ध—क्षेत्र और क्षेत्रज्ञका पूर्ण ज्ञान हो जानेपर संसारभ्रमका नाश हो जाता है और परमात्माकी प्राप्ति होती है, अतएव ‘क्षेत्र’ और ‘क्षेत्रज्ञ’ के स्वरूप आदिको भलीभाँति विभागपूर्वक समझानेके लिये भगवान् कहते हैं—
+
+[३]:आकाश जिस प्रकार वायु, अग्नि, जल और पृथ्वीका कारण होनेसे उनको व्याप्त किये हुए स्थित है, उसी प्रकार वह ज्ञेयस्वरूप परमात्मा भी इस चराचर जीवसमूहसहित समस्त जगत्का कारण होनेसे सबको व्याप्त किये हुए स्थित है, अतः सब कुछ उसीसे परिपूर्ण है।
+
+[३]:जीवका जीवत्व अर्थात् प्रकृतिके साथ उसका सम्बन्ध किसी हेतुसे होनेवाला—आगन्तुक नहीं है, यह अनादिसिद्ध है और इसी प्रकार ईश्वरकी शक्ति यह प्रकृति भी अनादिसिद्ध है—ऐसा समझना चाहिये।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.3॥ सभी क्षोत्रों में तुम मुझे ही क्षेत्रज्ञ जानो हे भारत (सभी शरीरों में मैं क्षेत्रज्ञ हूँ) । इस क्षेत्र और क्षेत्रज्ञ का ज्ञान (समझ) ही वास्तव में ज्ञान है, मेरे मत से ।
 </details>
 </details>
 

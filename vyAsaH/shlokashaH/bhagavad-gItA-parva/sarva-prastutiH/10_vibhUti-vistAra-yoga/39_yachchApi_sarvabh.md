@@ -16,7 +16,7 @@ title = "39 यच्चापि सर्वभूतानाम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यच्चापि सर्वभूतानां बीजं तदहमर्जुन।  
 न तदस्ति विना यत्स्यान्मया भूतं चराचरम्॥10.39॥
@@ -33,6 +33,7 @@ title = "39 यच्चापि सर्वभूतानाम्"
 ॥10.39॥ **सर्वभूतानां** सर्वावस्थावस्थितानां तत्-तद्-अवस्था-बीज-भूतं प्रतीयमानम् अप्रतीयमानं **च यत् तद् अहम्** एव।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of all beings, in whatever condition they may exist, whether manifest or not, I alone am that state.
@@ -56,9 +57,11 @@ Of all beings, in whatever condition they may exist, whether manifest or not, I 
 </details>
 </details>
 
+
 चराचर-सर्व-भूत-जातं **मया** आत्मतयावस्थितेन **विना यत् स्यान् न तद् अस्ति।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Whatever host of beings are said to exist, they do not exist without Me as their Self.
@@ -71,15 +74,16 @@ Whatever host of beings are said to exist, they do not exist without Me as their
 </details>
 </details>
 
+
 > अहम् आत्मा गुडाकेश सर्वभूताशयस्थितः। (गीता 10।20)  
 
 इति प्रक्रमात् **न तद् अस्ति विना यत् स्यान् मया भूतं चराचरम्** इत्य् अत्राप्य् आत्मतयावस्थानम् एव विवक्षितम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-In the statement,
-'Nothing that moves or does not move exists without Me', it is taught that the Lord exists as the Self, as said in the beginning: 'I am the Self, seated in the hearts of all beings' (10.20).
+In the statement, 'Nothing that moves or does not move exists without Me', it is taught that the Lord exists as the Self, as said in the beginning: 'I am the Self, seated in the hearts of all beings' (10.20).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -88,9 +92,11 @@ In the statement,
 </details>
 </details>
 
+
 सर्व-वस्तु-जातं सर्वावस्थं मया आत्म-भूतेन युक्तं स्याद् इत्य् अर्थः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The purport is that the entire host of beings in every state, is united with Me, their Self.
@@ -102,9 +108,11 @@ The purport is that the entire host of beings in every state, is united with Me,
 </details>
 </details>
 
+
 अनेन सर्वस्यास्य सामानाधिकरण्य-निर्देशस्यात्मतयावस्थितिर् एव हेतुर् इति प्रकटयति।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 By this He makes it clear that He, being the Self of all things, is the ground for His being denoted by everything in co-ordinate predication.
@@ -120,7 +128,17 @@ By this He makes it clear that He, being the Self of all things, is the ground f
 
 <details><summary>Govindacharya</summary>
 
-'And what the seed of all things is, Arjuna! that itself I am.footnote{Cp. Bh: Gī: XIV-4 and Bhāg: XI-16.} Mutable or immutable, nothing exists that, without Me, can exist.'footnote{Cp. Bh: Gī: VII-6½.}
+'And what the seed of all things is, Arjuna! that itself I am.[^gov_v_10_39_1] Mutable or immutable, nothing exists that, without Me, can exist.'[^gov_v_10_39_2]
+
+[^gov_v_10_39_1]: Cp. Bh: Gī: XIV-4 and Bhāg: XI-16.
+
+[^gov_v_10_39_2]: Cp. Bh: Gī: VII-6½.
+
+What the seed (or soul) is in all things, in whatever condition they be, manifest or inferred (or immanifest) I am that.
+
+Whatever sum of things may be deemed to exist, without Me as their ātma, it cannot so exist.
+
+The purport throughout, thus,—from:—'I am ātma, Guḍākeṣa! enthroned in the hearts of all beings' (Gītā: X-20), up to, 'Movable or immovable, nothing exists without Me but with Me' (Gītā: X-39),—is that the Lord exists in all things as ātma (or Spirit). All things in all conditions are ever united with Me as ātma (Spirit). It is evident from this that what is intended to be shown by sāmānādhikaraṇya, (or communal existence of substance and attribute as one object) is the fact of the Lord dwelling in all things as Spirit (ātma), (or that all things have only a relative existence with reference to the Absolute Spirit).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -601,6 +619,13 @@ as the substances where they reside are also शरीर
 
 of Bhagavan.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (one who does only the Saathvic-karma-s) Among all these created beings, I am the seed (the father who implants the seed) and there is nothing that can exist without Me, be they moving or non-moving beings.
+
+(Bhagavaan Sri-Krishna, as the Super-Self – Antharyaami, is in all moving beings like gods - Sura, humans - Nara and animals - Thiryak and also in the non-moving beings like the plants and trees – SThaavara. A Soul accepts the body of a Sura, Nara, Thiryak or SThaavara, depending on the Karma-Phalam it has to go through with that body).
+</details>
 </details>
 
 </div>
@@ -611,73 +636,86 @@ of Bhagavan.
 <details><summary>शङ्करः</summary>
 
 ॥10.39॥ --,**यच्चापि सर्वभूतानां बीजं** प्ररोह-कारणम्; **तत् अहम् अर्जुन।** प्रकरणोपसंहारार्थं  
-विभूतिसंक्षेपम् आह -- **न तत् अस्ति भूतं चराचरं** चरम् अचरं वा; **मया विना यत्** **स्यात्** भवेत्।  
-मया अपकृष्टं परित्यक्तं निरात्मकं शून्यं हि तत् स्यात्।  
-अतः मदात्मकं सर्वमित्य् अर्थः॥
-</details>
+विभूतिसंक्षेपम् आह -- **न तत् अस्ति भूतं चराचरं** चरम् अचरं वा; **मया विना यत्** **स्यात्** भवेत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.39॥ --,**यच्चापि सर्वभूतानां बीजं** प्ररोहकारणम्; **तत् अहम् अर्जुन।** प्रकरणोपसंहारार्थं विभूतिसंक्षेपमाह -- **न तत् अस्ति भूतं चराचरं** चरम् अचरं वा; **मया विना यत्** **स्यात्** भवेत्। मया अपकृष्टं परित्यक्तं निरात्मकं शून्यं हि तत् स्यात्। अतः मदात्मकं सर्वमित्यर्थः॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.39 Ca, moreover; O Arjuna, yat api, whatsoever; is the bijam, seed,
-the source of growth ; sarva-bhutanam, of all beings; tat, that I am. As
-a conclusion of the topic the Lord states in brief His divine
-manifestations: Na tat asti bhutam, there is no thing; cara-acaram,
-moving or non-moving; yat, which; syat, can exist; vina maya, without
-Me. For whatever is rejected by Me, from whatever I withdraw Myself will
-have no substance, and will become a non-entity. Hence the meaning is
-that everything has Me as its essence.
+10.39 Ca, moreover; O Arjuna, yat api, whatsoever; is the bijam, seed, the source of growth ; sarva-bhutanam, of all beings; tat, that I am. As a conclusion of the topic the Lord states in brief His divine manifestations: Na tat asti bhutam, there is no thing; cara-acaram, moving or non-moving; yat, which; syat, can exist; vina maya, without Me.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.39॥ हे अर्जुन सर्वभूतोंका जो बीज अर्थात् उत्पत्तिका कारण है; वह मैं
-हूँ। प्रकरणका उपसंहार करनेके लिये समस्त विभूतियोंका सार कहते हैं -- ऐसा
-वह चर या अचर कोई भी भूत प्राणी नहीं है जो मेरे बिना हो। क्योंकि जो मुझसे
-रहित होगा वह सत्तारहित -- शून्य होगा; अतः यह सिद्ध हुआ कि सब कुछ मेरा ही
-स्वरूप है।
+॥10.39॥ हे अर्जुन सर्वभूतोंका जो बीज अर्थात् उत्पत्तिका कारण है; वह मैं हूँ। प्रकरणका उपसंहार करनेके लिये समस्त विभूतियोंका सार कहते हैं -- ऐसा वह चर या अचर कोई भी भूत प्राणी नहीं है जो मेरे बिना हो।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.39॥ जाड्य-मात्र-प्रतिबिम्बितं चैतन्यं बीजम्।  
-किम् इति स्थावरं जङ्गमं वा
-त्वद्-अतिरेकेण न भवति तत्राह -- **मयेति।** तस्यापि स्वरूपेण
-सत्त्वम् आशङ्क्योक्तं -- **शून्यं हीति।** आत्मनो ऽपकर्षादित्यर्थः।  
-मयैव
-सच्चिद्-आनन्द-स्वरूपेण सर्वस्य सिद्धेरित्यतः-शब्दार्थः।
+॥10.39॥ जाड्य-मात्र-प्रतिबिम्बितं चैतन्यं बीजम्। किम् इति स्थावरं जङ्गमं वा त्वद्-अतिरेकेण न भवति तत्राह -- **मयेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे अर्च्चुऩा! ऎल्ला पूदङ्गळैयुम् मुळैक्कच् चॆय्युम् कारणमुम् नाऩे।
+
+इन्दप् पिरगरणत्तै मुडिप्पदऱ्काग विबूदियै(महिमैयै) सुरुक्कमागक् कूऱुगिऱार्।
+
+इन्द सरासरमाऩ स्तावर जङ्गमङ्गळ् ऎल्लाम् ऎऩ्ऩै अऩ्ऱि इल्लै। एऩॆऩिल् ऎऩ्ऩाल् निरप्पप्पडाविडिल् इरुप्पु इल् लामल् निरात्मगमाग सूऩ्यमागिविडुम्। आगैयाल् ऎल्लाम् ऎऩ् स्वरूबमागवे इरुक्किऱदु ऎऩ्ऱु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+मया अपकृष्टं परित्यक्तं निरात्मकं शून्यं हि तत् स्यात्।   
+अतः मदात्मकं सर्वमित्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For whatever is rejected by Me, from whatever I withdraw Myself will have no substance, and will become a non-entity. Hence the meaning is that everything has Me as its essence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि जो मुझसे रहित होगा वह सत्तारहित -- शून्य होगा; अतः यह सिद्ध हुआ कि सब कुछ मेरा ही स्वरूप है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्यापि स्वरूपेण सत्त्वम् आशङ्क्योक्तं -- **शून्यं हीति।** आत्मनो ऽपकर्षादित्यर्थः। मयैव सच्चिद्-आनन्द-स्वरूपेण सर्वस्य सिद्धेरित्यतः-शब्दार्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.39॥ सर्व-भूतानां बीजमित्य् अनेन सर्व-भूतानि मद्-विभूतिर् इति दर्शितम्;
-तदेवोपपादयति -- **न तद् अस्तीति।** मया विना भूतां किम् अपि नास्ति।
-उपादेयस्योपादानम् अन्तरेण स्थित्य-संभवात्।
+॥10.39॥ सर्व-भूतानां बीजमित्य् अनेन सर्व-भूतानि मद्-विभूतिर् इति दर्शितम्; तदेवोपपादयति -- **न तद् अस्तीति।** मया विना भूतां किम् अपि नास्ति। उपादेयस्योपादानम् अन्तरेण स्थित्य-संभवात्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥10.39॥ बीजं प्ररोह-कारणम्।  
-एतन्मद्-विभूति-ज्ञानम् अन्तःकरण-शोधकम् इति सचयन्नाह
--- हे अर्जुनेति।  
+एतन्मद्-विभूति-ज्ञानम् अन्तःकरण-शोधकम् इति सचयन्नाह -- हे अर्जुनेति।  
 प्रकृतपसंहरन्विभूतिसंक्षेपम् आह -- नेति।  
-स्थावर-जं-गमं भूतं
-मयाविना यद् भवेत् तन्-नास्ति मया त्यक्तस्य निरात्मकस्य
-शून्यत्वापत्तेर् मद्-आत्मकं सर्वमित्य् अर्थः।
+स्थावर-जं-गमं भूतं मयाविना यद् भवेत् तन्-नास्ति मया त्यक्तस्य निरात्मकस्य शून्यत्वापत्तेर् मद्-आत्मकं सर्वमित्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥10.39॥ यद् अपि च सर्व-भूतानां प्ररोह-कारणं बीजं  
-तन्मायोपाधिकं चैतन्यम् अहम् एव।
-हे अर्जुन; मया विना यत्स्याद्भवेच्चरमचरं वा भूतं वस्तु तन्-नास्त्य् एव।  
-यतः
-सर्वं मत्कार्यमेवेत्यर्थः।
+तन्मायोपाधिकं चैतन्यम् अहम् एव। हे अर्जुन; मया विना यत्स्याद्भवेच्चरमचरं वा भूतं वस्तु तन्-नास्त्य् एव।  
+यतः सर्वं मत्कार्यमेवेत्यर्थः।
 </details>
 
 <details><summary>रामरायः - ३९</summary>
@@ -714,6 +752,8 @@ that everything has Me as its essence.
 <details><summary>Mahadeva Sastri</summary>
 
 And what is the seed of all beings, that also am I, O Arjuna. There is no being, whether moving or unmoving, that can exist without me.
+
+To conclude the present section, the Lord summarises His Glory (vibhùti) as follows:—There is no being without Me; for, anything into which I have not entered would be without Self (could not exist) and would be void (sùnya). Wherefore, everything is of My nature, (i.e., I am the essence of everything).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -738,6 +778,20 @@ And what is the seed of all beings, that also am I, O Arjuna. There is no being,
 मया परमेश्वरेण विना चराचरात्मकं भूत-जातं यत्स्याद् इति मन्यसे तत्सर्वं नास्तीति निश्चिन्वित्यर्थः ।  
 स्वविभूतीनां परिमितत्वशङ्कां शातयति—
 </details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+उपायभूता इति । सोपाधिकध्याने उपाधिभूततत्तद्विभूतिविशिष्टस्य विषयत्वेन तत्र विशेषणीभूतविभूतिज्ञानस्य हेतुतया तद्विषयत्वेन तासामुपायत्वात् निरुपाधिकज्ञाने च ध्यानजनितधर्मविशेषादिनाऽन्तरायनिवारणनिर्विकल्पसमाधिसंपादनादिद्वारा विशिष्टद्वयानन्वयबाधाद्युपस्थापनभागलक्षणाशुद्धार्थतात्पर्यग्रहसंपादनाद्वारा वोपायत्वाच्चामिहितम् ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-किञ्च-यच्चेति । व्याख्या-हे अर्जुन; यच्चापि सर्वभूतानां बीजं प्ररोहकारणं तदहमेवास्मि । ऽनिधानं बीजमव्ययम्ऽ (९।१८) इत्युक्तमपि प्रकरणोपसंहाराय
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यच्चापीति । किं च सर्वभूतानां चराचराणां यत् बीजं प्ररोहकारणं अस्ति तत् प्ररोहकारणं अहं अस्मि । किं बहुनोक्तेन मद्विना किमपि नास्तीत्याह । हे अर्जुन! यत् चराचरभूतं स्यात् चेत्यपरं भवेत् तत् भूतं चराचरभूतं मया विना नास्ति ।
 </details>
 </details>
 
@@ -748,22 +802,38 @@ And what is the seed of all beings, that also am I, O Arjuna. There is no being,
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥10.39॥ मया विना यद्भूतं स्यात् तन्नास्ति। विश्वरूप अनन्तगते अनन्तभाग
-अनन्तग अनन्त अनादे इत्यादि मोक्षधर्मे \[म.भा.शां.अ.338\]।
+॥10.39॥ मया विना यद्भूतं स्यात् तन्नास्ति। विश्वरूप अनन्तगते अनन्तभाग अनन्तग अनन्त अनादे इत्यादि मोक्षधर्मे \[म.भा.शां.अ.338\]।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥10.39॥ न तदस्ति विना इत्यत्र पदानां व्यवहितत्वादन्वयमाह -- **मये**ति।
-भगवतोऽनन्तै रूपैः सर्वपदार्थव्यापित्वे प्रमाणमाह -- **विश्वे**ति। विश्वं
-रूपं प्रतिमा यस्यासौ विश्वरूपः। अनन्तानां गतिराश्रयोऽनन्तगतिः। अनन्ता
-भागा अवतारा यस्यासावनन्तभागः। अनन्तान्पदार्थान् गतः अनन्तगः। अनन्तः
-कालाद्यपरिच्छिन्नः।
+॥10.39॥ न तदस्ति विना इत्यत्र पदानां व्यवहितत्वादन्वयमाह -- **मये**ति। भगवतोऽनन्तै रूपैः सर्वपदार्थव्यापित्वे प्रमाणमाह -- **विश्वे**ति। विश्वं रूपं प्रतिमा यस्यासौ विश्वरूपः। अनन्तानां गतिराश्रयोऽनन्तगतिः। अनन्ता भागा अवतारा यस्यासावनन्तभागः। अनन्तान्पदार्थान् गतः अनन्तगः। अनन्तः कालाद्यपरिच्छिन्नः।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 And whatever is the seed (cause) of all beings that too I am, O Arjuna; naught there is that could be without Me—the moving or unmoving thing.
+
+I am the seed: because I confer that essential and important part on the thing. The second half establishes by a negative proposition that the Lord's pervasion is absolute. (39.)
+
+A. Sri Krishna concludes with a reason for being brief.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+उक्तस्ववचनानां स्वयमेवाभिप्रायमाह न तदस्ति विना यत्स्यान्मया भूतं चराचरम् इति । यत् चराचरं स्यात् तत् मया विनाभूतं नास्ति । किन्तु सर्वं मया अविनाभूतं व्याप्तम् । तत्र श्रेष्ठषु विभूतिरूपेण तिष्ठामीति भावः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+सर्वभूतानां बीजं कारणं च अहम् एव । यदि ज्योतिरादिषु रव्यादीनां त्वत्सन्निधानकृतं वैशिष्ट्यम्, तर्हि तदन्येषां ज्योतिरादीनां त्वत्सन्निधिर्न स्यात् । ततश्च तत्सत्तादिकं स्वत एव स्यात् ? इत्यत उच्यते मया विना यच्चराचरं भूतं स्यात् तन्नास्तीति । केचित् प्रकरणोपसंहारार्थं विभूतिसङ्क्षेप उच्यते ‘न तदस्तीति’ इत्यवातारयन्
+
+॥ ३९ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यदपि सर्वभूतानां प्ररोहकारणं बीजं सर्वज्ञत्वाद्यलौकिकानन्तगुणविशिष्टम् अहम् एव। चरमचरं च यद्भूतं जातं तन्मया सर्वेश्वरेण विना नास्ति। किन्तु, मया सर्वेश्वरेणाचिन्त्यशक्तिना सर्वान्तर्बहिश्च व्याप्तमिति भावः¹ ३९॥ प्रकरणार्थमुपसंहरन् विभूतिं सङ्क्षेपेणाह -
 </details>
 </details>
 
@@ -808,15 +878,12 @@ And whatever is the seed (cause) of all beings that too I am, O Arjuna; naught t
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.39॥ यच्चापीति। अन्यत् किं वाच्यं मया विना किमपि नास्तीत्याह -- न
-तदस्ति विना मयेति। मत्प्रकृतिद्वयकार्यभूततया तथेति भावः।
+॥10.39॥ यच्चापीति। अन्यत् किं वाच्यं मया विना किमपि नास्तीत्याह -- न तदस्ति विना मयेति। मत्प्रकृतिद्वयकार्यभूततया तथेति भावः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.39॥ यदिति। यत्सर्वभूतानां बीजमुत्पत्तिकारणं तदपि अहमेव। अपिशब्देन
-योनिस्तद्रूपं चाऽहमेवेति व्यञ्जितम्। यत् चराचरं भूतं तज्जातं तन्मया विना
-किञ्चिन्नास्ति।
+॥10.39॥ यदिति। यत्सर्वभूतानां बीजमुत्पत्तिकारणं तदपि अहमेव। अपिशब्देन योनिस्तद्रूपं चाऽहमेवेति व्यञ्जितम्। यत् चराचरं भूतं तज्जातं तन्मया विना किञ्चिन्नास्ति।
 </details>
 </details>
 
@@ -826,8 +893,44 @@ And whatever is the seed (cause) of all beings that too I am, O Arjuna; naught t
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.39॥ **यदिति।** यदपि च सर्वभूतानां बीजं प्ररोहकारणं तदहम्। तत्र
-हेतुः मया विना यत्स्याद्भवेत् तच्चराचरं भूतं नास्त्येवेति।
+॥10.39॥ **यदिति।** यदपि च सर्वभूतानां बीजं प्ररोहकारणं तदहम्। तत्र हेतुः मया विना यत्स्याद्भवेत् तच्चराचरं भूतं नास्त्येवेति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+बीजं प्ररोहकारणं यत् तद् अहम् अस्मि । तत्र हेतुः -- मया विना यत् स्यात् चरम् अचरं वा तन् नैवास्ति मिथ्यैवेत्य् अर्थः ॥३९॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+यच् च सर्व-भूतानां बीजं प्ररोह-कारणं तद् अप्य् अहम् । तत्र हेतुः - न तद् इति । मया सर्व-शक्तिमतां परेशेन विना यच् चरम् अचरं च भूतं तत्त्वं स्यात् तन् नास्ति मृषैवेत्य् अर्थः ॥३९॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+यच्चेति। यदपि च सर्वभूतानां सर्वावस्थाऽवस्थितानां चराचरप्राणिनां बीजं प्ररोहकारणं तदहं, हे अर्जुन तत्र हेतुः आब्रह्मस्तम्बपर्यन्तं व्यापकेन मया विना यत्स्यात्तच्चरमचरं वा वस्तु नास्त्येव, सर्वस्य मद्विनाभावात् । सर्वकारणव्यापकत्वात् सर्वं कार्यमेव । कारणकारणोऽहमित्यर्थः “ सकारणं कारणाधिपाधिपः” इति श्रुतेः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे अर्जुन सर्वभूतानामपि यच्चापि बीजं प्ररोहकारणं तदहमेव । मया विना मां विना यत् भूतं उत्पन्नं चराचरं स्यात् वर्तेत तत् तादृशं वस्तु मां विना जातं नास्त्येव । सर्वं मत्त एवोत्पन्नं मदविनाभूतमेव । लोके विद्यमानेषु सर्वेष्वपि वस्तुषु परमात्मनः सान्निध्यं सहजतया विलसति ।  
+एवमन्तस्थोऽपि सः स्वगुणैर्निगूढत्वात् लौकिकैर्न ज्ञायते परन्तु अन्तर्दृष्टिभिर्योगिभिरेव अनुभूयते । दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः इति श्रुत्या सूक्ष्मदृशामेव तदीयं दर्शनं सुशकं भवेदिति प्रतिश्रुतम् ॥
+</details>
 
 </details>
 
@@ -853,32 +956,51 @@ And whatever is the seed (cause) of all beings that too I am, O Arjuna; naught t
 
 <details><summary>शङ्करनारायणः</summary>
 
-10.39. Further, O Arjuna, I am that which is the seed of all beings;
-there is no being, whether moving or non-moving, that could exist without Me.
+10.39. Further, O Arjuna, I am that which is the seed of all beings; there is no being, whether moving or non-moving, that could exist without Me.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-10.39 And whatever is the seed of all beings, that also am I, O Arjuna;
-there is no being, whether moving or unmoving, that can exist without Me.
+10.39 And whatever is the seed of all beings, that also am I, O Arjuna; there is no being, whether moving or unmoving, that can exist without Me.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.39 यत् which; च and; अपि also; सर्वभूतानाम् among all beings; बीजम्
-seed; तत् that; अहम् I; अर्जुन O Arjuna; न not; तत् that; अस्ति is; विना
-without; यत् which; स्यात् may be; मया by Me; भूतम् being; चराचरम्
-moving or unmoving.Commentary I am the primeval seed from which all creation has come into existence. I am the seed of everything. I am the Self of everything. Nothing can exist without Me. Everything is of My nature. I am the essence of everything. Without Me all things would be mere void. I am the soul of everything.
+10.39 यत् which; च and; अपि also; सर्वभूतानाम् among all beings; बीजम् seed; तत् that; अहम् I; अर्जुन O Arjuna; न not; तत् that; अस्ति is; विना without; यत् which; स्यात् may be; मया by Me; भूतम् being; चराचरम् moving or unmoving.Commentary I am the primeval seed from which all creation has come into existence. I am the seed of everything. I am the Self of everything. Nothing can exist without Me. Everything is of My nature. I am the essence of everything. Without Me all things would be mere void. I am the soul of everything.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am also, O Arjuna, that which is the germ of all beings; there is no being, moving or stationary, which can exist without Me.
+
+I am etc. I am also that which is the germ, the cause of germination (propagation), of all beings. The reason is: There is no being, moving or stationary, which can exist without Me.
 </details>
 
 <details><summary>Telang</summary>
 
 I am also that which is the seed of all things. There is nothing movable or immovable which can exist without me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+This recital of the extent of (those) perfections hath been uttered by me by way (only) of instancing them.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And whatsoever is the seed of all beings, that also am I, O Arjuna. There is no being, whether moving or unmoving, that can exist without Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And whatsoever is the seed of all beings, that am I, O Arjuna ; nor is there aught, moving or unmoving, that may exist bereft of Me.(39)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And whatsoever is the seed of all beings, that am I, O Arjuna; nor is there aught, moving or unmoving, that may exist bereft of Me. (39)
+
+**यत्** which; **च** and; **अपि** also; **सर्वभूतानां** of all beings; **बीजं** seed; **तत्** that; **अहं** I; **अर्जुन** O Arjuna, **न** not; **तत्** that; **अस्ति** is; **विना** without; **यत्** which; **स्यात्** may be; **मया** by me; **भूतं** being; **चराचरम् = चरं च अचरं च** moving, and, unmoving, and.
 </details>
 </details>
 
@@ -889,92 +1011,32 @@ I am also that which is the seed of all things. There is nothing movable or immo
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.39।। हे अर्जुन! सम्पूर्ण प्राणियोंका जो बीज है, वह बीज मैं ही हूँ;
-क्योंकि मेरे बिना कोई भी चर-अचर प्राणी नहीं है अर्थात् चर-अचर सब कुछ मैं
-ही हूँ।
+॥10.39॥ हे अर्जुन! सम्पूर्ण प्राणियोंका जो बीज है, वह बीज मैं ही हूँ; क्योंकि मेरे बिना कोई भी चर-अचर प्राणी नहीं है अर्थात् चर-अचर सब कुछ मैं ही हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.39।।***व्याख्या--*'यच्चापि सर्वभूतानां बीजं तदमहर्जुन'--**यहाँ
-भगवान् समस्त विभूतियोंका सार बताते हैं कि सबका बीज अर्थात् कारण मैं ही
-हूँ। बीज कहनेका तात्पर्य है कि इस संसारका निमित्त कारण भी मैं हूँ और
-उपादान कारण भी मैं हूँ अर्थात् संसारको बनानेवाला भी मैं हूँ और
-संसाररूपसे बननेवाला भी मैं हूँ। भगवान्ने सातवें अध्यायके दसवें श्लोकमें
-अपनेको 'सनातन बीज', नवें अध्यायके अठारहवें श्लोकमें 'अव्यय बीज' और यहाँ
-केवल 'बीज' बताया है। इसका तात्पर्य है कि मैं ज्योंकात्यों रहता हुआ ही
-संसाररूपसे प्रकट हो जाता हूँ और संसाररूपसे प्रकट होनेपर भी मैं उसमें
-ज्यों-का-त्यों व्यापक रहता हूँ।
+॥10.39॥***व्याख्या--*'यच्चापि सर्वभूतानां बीजं तदमहर्जुन'--**यहाँ भगवान् समस्त विभूतियोंका सार बताते हैं कि सबका बीज अर्थात् कारण मैं ही हूँ। बीज कहनेका तात्पर्य है कि इस संसारका निमित्त कारण भी मैं हूँ और उपादान कारण भी मैं हूँ अर्थात् संसारको बनानेवाला भी मैं हूँ और संसाररूपसे बननेवाला भी मैं हूँ। भगवान्ने सातवें अध्यायके दसवें श्लोकमें अपनेको 'सनातन बीज', नवें अध्यायके अठारहवें श्लोकमें 'अव्यय बीज' और यहाँ केवल 'बीज' बताया है। इसका तात्पर्य है कि मैं ज्योंकात्यों रहता हुआ ही संसाररूपसे प्रकट हो जाता हूँ और संसाररूपसे प्रकट होनेपर भी मैं उसमें ज्यों-का-त्यों व्यापक रहता हूँ।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.39।। मैं समस्त भूतों का बीज हूँ स्थूल विषयों तथा सूक्ष्म भावनाओं और
-विचारों के अनुभूयमान जगत में आत्मा के स्वरूप; स्थान एवं कार्य को दर्शाने
-वाले उपर्युक्त वर्णनात्मक वाक्यों तथा उपमाओं के द्वारा निरन्तर यह सूचित
-किया गया है कि आत्मा ही सम्पूर्ण सृष्टि का स्रोत है। भगवान् श्रीकृष्ण के
-मुख से; महर्षि व्यास; इस सारभूत सत्य को बारम्बार विविध प्रकारों से
-प्रतिपादित कराते हैं; जिससे कि गीता का कोई मन्दबुद्धि विद्यार्थी भी इसकी
-उपेक्षा न कर सके। साधकों को मननचिन्तन करने के लिए बीज और वृक्ष का
-दृष्टान्त एक अक्षय विषय है। भूमि में बीजारोपण करने के पश्चात् अनुकूल
-परिस्थितियों में बीज में स्थित अव्यक्त जीवन तत्त्व स्वत व्यक्त हो सकता
-है। वह अंकुरित बीज शीघ्र ही विकसित होकर कल्पनातीत ऊँचाई का वृक्ष बन जाता
-है; और तत्पश्चात् ऐसा प्रतीत हो सकता है; मानो उस वृक्ष का अपने कारणभूत
-बीज से कोई संबंध ही न हो। निरन्तर होने वाले परिवर्तन रूपी घन के प्रहारों
-से शोकाकुल हुए; केवल अनित्य जगत् को देखने वाले पुरुषों को ही सम्भवत; इस
-संसार में सृष्टि के कारणभूत दिव्य; अनन्त आनन्दस्वरूप सत्य का स्मरण कराने
-वाली कोई वस्तु ही दिखाई नहीं देती है। विश्व की बीजावस्था; बीज में वृक्ष
-की अव्यक्त अवस्था के तुल्य है। अनुकूल परिस्थितियों को पाकर बीज से अंकुर
-फूटकर ऊपर की ओर तने का रूप ले लेता है; और उसी प्रकार भूमि के अन्दर उसका
-मूल उतनी गहराई तक पहुँचता है। नाम और रूपमय यह सम्पूर्ण विश्व जब अपनी
-अव्यक्त अवस्था में होता है; तब वह उपनिषदों के अनुसार; प्रलय की स्थिति
-कहलाती है। यह समष्टि प्रलय का सिद्धांत व्यष्टि की दृष्टि से विचार करने
-पर बुद्धिगम्य हो जाता है। हमारी सुषुप्ति अवस्था में; हमारे व्यक्तिगत
-स्वभाव; चरित्र; क्षमता; शिक्षा; संस्कृति; सद्व्यवहार आदि सब अव्यक्त
-स्थिति में विद्यमान रहते हैं। संक्षेप में; निद्रावस्था में हमारे
-व्यक्तित्व की विशेषताएं बीजाव्ास्था में रहती हैं। विश्राम काल के अन्तराल
-के बाद; जब ये वासनाएं स्वयं को व्यक्त करने के लिए अधीर हो उठती हैं; तब
-यदि अनुकूल परिस्थितियां प्राप्त हो जायें; तो वे पूर्णरूप से व्यक्त होती
-हैं। इसी प्रकार; समष्टि मन की विश्राम की अवस्था में सम्पूर्ण जीवों की
-वासनाओं के साथ यह विश्व बीजावस्था में विद्यमान रहता है। यह एक अत्यन्त
-सुन्दर एवं तत्त्वबोधक उदाहरण हमारे प्राचीन ऋषियों ने दिया है। गर्भावस्था
-से; कालान्तर में अनुकूल परिस्थितियों में; यह अव्यक्त सृष्टि व्यक्त होती
-है और उसकी इस प्रथम अभिव्यक्ति को ऋषियों ने सुन्दर नाम दिया है
-हिरण्यगर्भ। इस अपूर्व और अद्भुत शब्द का पाश्चात्य विद्वानों ने गोल्डन एग
-अर्थात् स्वर्णअण्ड कहकर अनुवाद करके अनजाने ही हमारे धर्मशास्त्र की
-निन्दा की है और; इस प्रकार; उसके सौन्दर्य को भी कलुषित कर दिया है।
-वस्तुत; इस शब्द का अर्थ है; चराचर जगत् का गर्भ। यहाँ भगवान् श्रीकृष्ण
-समष्टि कारण शरीर अर्थात् समस्त प्राणियों की वासनाओं के साथ तादात्म्य
-करके; सर्वज्ञ ईश्वर के रूप में कहते हैं कि वे वह महान् बीज हैं; जिससे यह
-संसार वृक्ष फलीभूत हुआ है तथा भविष्य में भी असंख्य बार ऐसा ही होता
-रहेगा। लौकिक अनुभव यह है कि बीज से वृक्ष की उत्पत्ति होने की प्रक्रिया
-में स्वत बीज का नाश हो जाता है। अत; भगवान् के कथन से गीता का कोई
-विद्यार्थी यह न समझ ले कि इस विश्व की उत्पत्ति में स्वयं भगवान् नष्ट हो
-जाते हैं इस प्रकार की विपरीत धारणा की निवृत्ति के लिए; श्रीकृष्ण कहते
-हैं; ऐसा कोई चर या अचर भूत नहीं है; जो मेरे बिना रहता है। परमात्मा का
-बीजत्व ऐसे ही है; जैसे समुद्र तरंगों का बीज है। तरंगों की उत्पत्ति और
-विकास समुद्र से भिन्न स्थान पर नहीं होते। जहाँ समुद्र नहीं; वहाँ तरंगों
-का भी अस्तित्व नहीं हो सकता। उसी प्रकार; असंख्य तरंगों की उत्पत्ति में
-स्वयं समुद्र कभी नष्ट नहीं होता। यह सम्पूर्ण ब्रह्माण्ड उस अविद्या से
-प्रकट होता है; जो मानों सत्य को आच्छादित कर देती है। इस अविद्या का
-अस्तित्व और उसकी भ्रमोत्पादक शक्ति ये दोनों ही प्रक्षेपित जगत् के
-स्रोतभूत ब्रह्म में ही स्थित होते हैं। यह आत्म अज्ञान ही सृष्टि का कारण
-है। चैतन्य आत्मा के बिना यह अविद्या और अविद्याजनित हमारे संसार के दुख
-प्रकाशित नहीं होते और हमें उनका भान तक नहीं होता। जैसे तरंगों का जनक;
-धारक और पोषक जल ही है; वैसे ही चैतन्य आत्मा इस संसार वृक्ष का जनक और
-पोषक है। यदि हमसे यह कहा जाता है कि कोई दस आभूषण स्वर्ण से बने हैं तथा
-स्वर्ण के बिना उनका अस्तित्व नहीं हो सकता है; तो स्पष्ट है कि वर्तमान
-में भी वे आभूषण स्वर्ण रूप ही हैं। इसी प्रकार; भगवान् यहाँ कहते हैं कि
-वे इस संसार बीज के वृक्ष हैं इस आंशिक कथन में वे इस बात को भी जोड़ते हैं
-कि मेरे बिना कोई भूतवस्तु नहीं रह सकती। इसलिए यह विश्व भगवत्स्वरूप ही
-है। अब तक किये गये सम्पूर्ण विवेचन का उपसंहार; भगवान् अगले तीन श्लोकों
-में करते हैं
+॥10.39॥ मैं समस्त भूतों का बीज हूँ स्थूल विषयों तथा सूक्ष्म भावनाओं और विचारों के अनुभूयमान जगत में आत्मा के स्वरूप; स्थान एवं कार्य को दर्शाने वाले उपर्युक्त वर्णनात्मक वाक्यों तथा उपमाओं के द्वारा निरन्तर यह सूचित किया गया है कि आत्मा ही सम्पूर्ण सृष्टि का स्रोत है। भगवान् श्रीकृष्ण के मुख से; महर्षि व्यास; इस सारभूत सत्य को बारम्बार विविध प्रकारों से प्रतिपादित कराते हैं; जिससे कि गीता का कोई मन्दबुद्धि विद्यार्थी भी इसकी उपेक्षा न कर सके। साधकों को मननचिन्तन करने के लिए बीज और वृक्ष का दृष्टान्त एक अक्षय विषय है। भूमि में बीजारोपण करने के पश्चात् अनुकूल परिस्थितियों में बीज में स्थित अव्यक्त जीवन तत्त्व स्वत व्यक्त हो सकता है। वह अंकुरित बीज शीघ्र ही विकसित होकर कल्पनातीत ऊँचाई का वृक्ष बन जाता है; और तत्पश्चात् ऐसा प्रतीत हो सकता है; मानो उस वृक्ष का अपने कारणभूत बीज से कोई संबंध ही न हो। निरन्तर होने वाले परिवर्तन रूपी घन के प्रहारों से शोकाकुल हुए; केवल अनित्य जगत् को देखने वाले पुरुषों को ही सम्भवत; इस संसार में सृष्टि के कारणभूत दिव्य; अनन्त आनन्दस्वरूप सत्य का स्मरण कराने वाली कोई वस्तु ही दिखाई नहीं देती है। विश्व की बीजावस्था; बीज में वृक्ष की अव्यक्त अवस्था के तुल्य है। अनुकूल परिस्थितियों को पाकर बीज से अंकुर फूटकर ऊपर की ओर तने का रूप ले लेता है; और उसी प्रकार भूमि के अन्दर उसका मूल उतनी गहराई तक पहुँचता है। नाम और रूपमय यह सम्पूर्ण विश्व जब अपनी अव्यक्त अवस्था में होता है; तब वह उपनिषदों के अनुसार; प्रलय की स्थिति कहलाती है। यह समष्टि प्रलय का सिद्धांत व्यष्टि की दृष्टि से विचार करने पर बुद्धिगम्य हो जाता है। हमारी सुषुप्ति अवस्था में; हमारे व्यक्तिगत स्वभाव; चरित्र; क्षमता; शिक्षा; संस्कृति; सद्व्यवहार आदि सब अव्यक्त स्थिति में विद्यमान रहते हैं। संक्षेप में; निद्रावस्था में हमारे व्यक्तित्व की विशेषताएं बीजाव्ास्था में रहती हैं। विश्राम काल के अन्तराल के बाद; जब ये वासनाएं स्वयं को व्यक्त करने के लिए अधीर हो उठती हैं; तब यदि अनुकूल परिस्थितियां प्राप्त हो जायें; तो वे पूर्णरूप से व्यक्त होती हैं। इसी प्रकार; समष्टि मन की विश्राम की अवस्था में सम्पूर्ण जीवों की वासनाओं के साथ यह विश्व बीजावस्था में विद्यमान रहता है। यह एक अत्यन्त सुन्दर एवं तत्त्वबोधक उदाहरण हमारे प्राचीन ऋषियों ने दिया है। गर्भावस्था से; कालान्तर में अनुकूल परिस्थितियों में; यह अव्यक्त सृष्टि व्यक्त होती है और उसकी इस प्रथम अभिव्यक्ति को ऋषियों ने सुन्दर नाम दिया है हिरण्यगर्भ। इस अपूर्व और अद्भुत शब्द का पाश्चात्य विद्वानों ने गोल्डन एग अर्थात् स्वर्णअण्ड कहकर अनुवाद करके अनजाने ही हमारे धर्मशास्त्र की निन्दा की है और; इस प्रकार; उसके सौन्दर्य को भी कलुषित कर दिया है। वस्तुत; इस शब्द का अर्थ है; चराचर जगत् का गर्भ। यहाँ भगवान् श्रीकृष्ण समष्टि कारण शरीर अर्थात् समस्त प्राणियों की वासनाओं के साथ तादात्म्य करके; सर्वज्ञ ईश्वर के रूप में कहते हैं कि वे वह महान् बीज हैं; जिससे यह संसार वृक्ष फलीभूत हुआ है तथा भविष्य में भी असंख्य बार ऐसा ही होता रहेगा। लौकिक अनुभव यह है कि बीज से वृक्ष की उत्पत्ति होने की प्रक्रिया में स्वत बीज का नाश हो जाता है। अत; भगवान् के कथन से गीता का कोई विद्यार्थी यह न समझ ले कि इस विश्व की उत्पत्ति में स्वयं भगवान् नष्ट हो जाते हैं इस प्रकार की विपरीत धारणा की निवृत्ति के लिए; श्रीकृष्ण कहते हैं; ऐसा कोई चर या अचर भूत नहीं है; जो मेरे बिना रहता है। परमात्मा का बीजत्व ऐसे ही है; जैसे समुद्र तरंगों का बीज है। तरंगों की उत्पत्ति और विकास समुद्र से भिन्न स्थान पर नहीं होते। जहाँ समुद्र नहीं; वहाँ तरंगों का भी अस्तित्व नहीं हो सकता। उसी प्रकार; असंख्य तरंगों की उत्पत्ति में स्वयं समुद्र कभी नष्ट नहीं होता। यह सम्पूर्ण ब्रह्माण्ड उस अविद्या से प्रकट होता है; जो मानों सत्य को आच्छादित कर देती है। इस अविद्या का अस्तित्व और उसकी भ्रमोत्पादक शक्ति ये दोनों ही प्रक्षेपित जगत् के स्रोतभूत ब्रह्म में ही स्थित होते हैं। यह आत्म अज्ञान ही सृष्टि का कारण है। चैतन्य आत्मा के बिना यह अविद्या और अविद्याजनित हमारे संसार के दुख प्रकाशित नहीं होते और हमें उनका भान तक नहीं होता। जैसे तरंगों का जनक; धारक और पोषक जल ही है; वैसे ही चैतन्य आत्मा इस संसार वृक्ष का जनक और पोषक है। यदि हमसे यह कहा जाता है कि कोई दस आभूषण स्वर्ण से बने हैं तथा स्वर्ण के बिना उनका अस्तित्व नहीं हो सकता है; तो स्पष्ट है कि वर्तमान में भी वे आभूषण स्वर्ण रूप ही हैं। इसी प्रकार; भगवान् यहाँ कहते हैं कि वे इस संसार बीज के वृक्ष हैं इस आंशिक कथन में वे इस बात को भी जोड़ते हैं कि मेरे बिना कोई भूतवस्तु नहीं रह सकती। इसलिए यह विश्व भगवत्स्वरूप ही है। अब तक किये गये सम्पूर्ण विवेचन का उपसंहार; भगवान् अगले तीन श्लोकों में करते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.39।। हे अर्जुन ! जो समस्त भूतों की उत्पत्ति का बीज (कारण) है, वह भी
-में ही हूँ, क्योंकि ऐसा कोई चर और अचर भूत नहीं है, जो मुझसे रहित है।।
+॥10.39॥ हे अर्जुन ! जो समस्त भूतों की उत्पत्ति का बीज (कारण) है, वह भी में ही हूँ, क्योंकि ऐसा कोई चर और अचर भूत नहीं है, जो मुझसे रहित है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+और हे अर्जुन! जो सब भूतोंकी उत्पत्तिका कारण है, वह भी मैं ही हूँ;[३_३९] क्योंकि ऐसा चर और अचर कोई भी भूत नहीं है, जो मुझसे रहित हो[४]॥३९॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.39॥ जितने भी जीव हैं हे अर्जुन, उन सबका बीज मैं हूँ । ऍसा कोई भी चर अचर (चलने या न चलने वाला) जीव नहीं है जो मेरे बिना हो ।
 </details>
 </details>
 

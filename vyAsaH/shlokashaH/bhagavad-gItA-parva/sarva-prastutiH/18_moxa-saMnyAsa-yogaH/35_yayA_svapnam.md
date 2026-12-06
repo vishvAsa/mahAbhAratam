@@ -16,7 +16,7 @@ title = "35 यया स्वप्नम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/35_yayA_svapnam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यया स्वप्नं भयं शोकं विषादं मदमेव च।  
 न विमुञ्चति दुर्मेधा धृतिः सा पार्थ तामसी॥18.35॥
@@ -26,6 +26,12 @@ title = "35 यया स्वप्नम्"
 
 यया स्वप्नं भयं शोकं विषादं मदमेव च।  
 न विमुञ्चति दुर्मेधा धृतिः सा तामसी मता॥18.35॥
+</details>
+
+<details><summary>मूलम् - नीलकण्ठ-पाठः</summary>
+
+यया स्वप्नं भयं शोकं विषादं मदमेव च।  
+न विमुञ्चति दुर्मेधा धृतिः सा तामसी मता ॥३५॥
 </details>
 </details>
 
@@ -39,6 +45,7 @@ title = "35 यया स्वप्नम्"
 ॥18.35॥ **यया** धृत्या **स्वप्नं** निद्रां
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 स्वप्न-शब्दो ऽत्र सुषुप्तेर् अप्य् उपलक्षक इत्य् अभिप्रायेणाऽऽह --  
@@ -49,6 +56,7 @@ title = "35 यया स्वप्नम्"
 **मदं** विषयानुभव-जनितं मदम्,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 दैवागतोन्मादादि-व्यवच्छेदाय दुर्नीति-मूलत्वं मदस्यात्र दर्शयति --  
@@ -59,6 +67,7 @@ title = "35 यया स्वप्नम्"
 स्वप्न-मदाव् उद्दिश्य प्रवृत्ता मनः-प्राणादीनां क्रिया **दुर्मेधा न विमुञ्चति** धारयति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That Dhrti by which a foolish person does not give up, i.e. persists in, sleep, and sensuous indulgence through the activities of the mind, vital force etc., - that Dhrti is of the nature of Tamas.
@@ -82,6 +91,7 @@ That Dhrti by which a foolish person does not give up, i.e. persists in, sleep, 
 भय-शोक-विषाद-शब्दाश् च भय-शोकादि-दायि-विषय-पराः,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The terms fear, grief and depression indicate the objects generating fear, grief etc.
@@ -100,6 +110,7 @@ The terms fear, grief and depression indicate the objects generating fear, grief
 तत्-साधन-भूताश् च मनः-प्राणादि-क्रिया यया धारयते, **सा धृतिस् तामसी**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That Dhrti by which one maintains the activities of the mind, the vital force etc., as a means for these, is of the nature of Tamas.
@@ -110,6 +121,14 @@ That Dhrti by which one maintains the activities of the mind, the vital force et
 <details><summary>Govindacharya</summary>
 
 'That is Tāmasa-Purpose, Pārtha! by which the fool doth not shake off slumber, dread, grief, despair and folly.'
+
+Svapnam=slumber, or sleep.
+
+Madam=folly arising from the enjoyment of objects. The fool or the ill-wise man (durmedhāḥ) does not hinder the mind and other life-forces in him dragging him into sleep and surrounding him with fancies. He abets them in their coursings in that direction.
+
+The terms, dread, grief and despair symbolize the objects which cause these feelings.
+
+The sustenance of the powers of the mind, life etc., which occupy themselves along these lines is the Rājasa-Purpose or Will.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -289,6 +308,13 @@ Things which cause fear are strong antagonism etc which arise out of durmaana or
 
 wasteful way etc.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) That persisting perseverance (DhRuthi, firmness) is Thaamasik, by which an evil-minded person (with perverted intelligence) cannot give up (the negative qualities) over-sleeping, fear, sorrow, depression and arrogance.
+
+(Arrogance is arising out of excessive indulgence in sense-gratification, through mind, speech and the body, by any and all artificial and unholy means, which may even be forbidden by scriptures. Thaamasik people lead a life full of fear – fear of losing their wealth, their power and ultimately death, whereas a Surrendered-Soul lives a life filled with peace and tranquility, and will welcome death, which brings a closure to this material life and opens up the doors to an eternal life filled with unending bliss in Sri-VaikunTam, and blesses us with an opportunity to do eternal service to our Divine Parents – Sri Maha-Lakshmi and the Supreme Lord Sriman-Narayana in Sri-VaikunTam).
+</details>
 </details>
 
 </div>
@@ -301,49 +327,62 @@ wasteful way etc.
 ॥18.35॥ --,**यया स्वप्नं** निद्रां **भयं** त्रासं **शोकं विषादं**  
 विषण्णतां **मदं** विषयसेवाम् आत्मनः बहु-मन्यमानः  
 मत्त इव मदम् **एव च** मनसि नित्यम् एव कर्तव्य-रूपतया कुर्वन् न **विमुञ्चति**  
-धारयत्य् एव **दुर्मेधाः** कुत्सितम् एधाः पुरुषः यः; तस्य **धृतिः** या; **सा तामसी मता**॥  
-गुण-भेदेन क्रियाणां कारकाणां च त्रिविधो भेदः उक्तः।  
-अथ इदानीं फलस्य सुखस्य त्रिविधो भेदः उच्यते --,
-</details>
+धारयत्य् एव **दुर्मेधाः** कुत्सितम् एधाः पुरुषः यः; तस्य **धृतिः** या; **सा तामसी मता**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.35॥ --,**यया स्वप्नं** निद्रां **भयं** त्रासं **शोकं विषादं** विषण्णतां **मदं** विषयसेवाम् आत्मनः बहुमन्यमानः मत्त इव मदम् **एव च** मनसि नित्यमेव कर्तव्यरूपतया कुर्वन् न **विमुञ्चति** धारयत्येव **दुर्मेधाः** कुत्सितमेधाः पुरुषः यः; तस्य **धृतिः** या; **सा तामसी मता**॥ गुणभेदेन क्रियाणां कारकाणां च त्रिविधो भेदः उक्तः। अथ इदानीं फलस्य सुखस्य त्रिविधो भेदः उच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.35 That firmness is mata, considered to be; tamasi, born of tamas;
-yaya, due to which; durmedha, a person with a corrupt intellect; na
-vimuncati, does not give up-indeed, holds fast to; svapnam, sleep;
-bhayam, fear; sokam, sorrow; visadam, despondency; eva ca, as also;
-madam, sensuality, enjoyment of objects-mentally holding these as things
-that must always be resorted to, considering them to be greatly
-important to himself, like a drunkard thinking of wine. The threefold
-division of action as also of agents according to the differences of the
-gunas has been stated. After that, now is being stated the threefold
-division of results and happiness:
+18.35 That firmness is mata, considered to be; tamasi, born of tamas; yaya, due to which; durmedha, a person with a corrupt intellect; na vimuncati, does not give up-indeed, holds fast to; svapnam, sleep; bhayam, fear; sokam, sorrow; visadam, despondency; eva ca, as also; madam, sensuality, enjoyment of objects-mentally holding these as things that must always be resorted to, considering them to be greatly important to himself, like a drunkard thinking of wine.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.35॥ जिस धृतिके द्वारा मनुष्य स्वप्न -- निद्रा; भय -- त्रास; शोक --
-दुःख और मदको नहीं छोड़ता। अर्थात् विषयसेवनको ही अपने लिये बहुत बड़ा
-पुरुषार्थ मानकर उन्मत्तकी भाँति मदको ही मनमें सदा कर्तव्यरूपसे समझता हुआ
-जो कुत्सित बुद्धिवाला मनुष्य इन सबको नहीं छोड़ता। यानी धारण ही किये रहता
-है। उसकी जो धृति है; वह तामसी मानी गयी है।
+॥18.35॥ जिस धृतिके द्वारा मनुष्य स्वप्न -- निद्रा; भय -- त्रास; शोक -- दुःख और मदको नहीं छोड़ता। अर्थात् विषयसेवनको ही अपने लिये बहुत बड़ा पुरुषार्थ मानकर उन्मत्तकी भाँति मदको ही मनमें सदा कर्तव्यरूपसे समझता हुआ जो कुत्सित बुद्धिवाला मनुष्य इन सबको नहीं छोड़ता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.35॥ तामसीं धृतिं व्याचष्टे -- **ययेति।** शोकं प्रिय-वियोग-निमित्तं
-संतापम्।  
-विषण्णतामिन्द्रियाणां ग्लानिम्।  
-विषय-सेवा
-कुमार्ग-प्रवृत्तेर् उपलक्षणमुक्तं; स्वप्नादि-मदान्तं सर्वम् एव कर्तव्यतय् आत्मनो
-बहु मन्यमानो मनसि नित्यम् एव कुर्वन्दुर्मेधा न विमुञ्चति किंतु
-धारयत्य् एवेति योजना।
+॥18.35॥ तामसीं धृतिं व्याचष्टे -- **ययेति।** शोकं प्रिय-वियोग-निमित्तं संतापम्। विषण्णतामिन्द्रियाणां ग्लानिम्। विषय-सेवा कुमार्ग-प्रवृत्तेर् उपलक्षणमुक्तं; स्वप्नादि-मदान्तं सर्वम् एव कर्तव्यतय् आत्मनो बहु मन्यमानो मनसि नित्यम् एव कुर्वन्दुर्मेधा न विमुञ्चति किंतु धारयत्य् एवेति योजना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द उऱुदियिऩाल् तूक्कम्, पयम्, तुक्कम्, मदम् अदावदु विषयङ्गळै अऩुबविप्पदुवे मेलाऩ पुरुषार्त्तम् ऎऩ्ऱु अदिलेये मदम् पिडित्तवऩ् पोल् अदैये ऎप्पॊऴुदुम् अवसियम् सॆय्दु कॊण्डु इरुक्कवेण्डुम् ऎऩ्ऱु निऩैत्तु कुऱुगिय पुत्ति उडैय मऩिदऩ् अदैये सॆय्दु कॊण्डु अदि लिरुन्दु विडुबडमाट्टाऩ्। अप्पडिप्पट्टवऩुडैय उऱुदियाऩदु तामसमागुम्।
+
+</details>
+
+</details>
+
+  
+गुण-भेदेन क्रियाणां कारकाणां च त्रिविधो भेदः उक्तः।   
+अथ इदानीं फलस्य सुखस्य त्रिविधो भेदः उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The threefold division of action as also of agents according to the differences of the gunas has been stated. After that, now is being stated the threefold division of results and happiness:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यानी धारण ही किये रहता है। उसकी जो धृति है; वह तामसी मानी गयी है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सॆयल्गळुक्कुम् सॆय्गैगळुक्कुम् कुणङ्गळिऩाल् उळ्ळ मूऩ्ऱु विद पेदम् कूऱप्पट्टदु । इप्पॊऴुदु पलऩागिय सुगत् तिऱ्कु उळ्ळ मूऩ्ऱु विद पेदम् कूऱप्पडुगिऱदु।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -351,30 +390,20 @@ division of results and happiness:
 ॥18.35॥ स्वप्नं निद्राम्।  
 भयं त्रासम्।  
 शोकं प्रसिद्धम्।  
-विषादं
-विषण्णताम्।  
+विषादं विषण्णताम्।  
 मदम् अशास्त्रीय-विषय-सेवया चित्तस्य विवशत्वम्।  
-एतान् न विमुञ्चति
-धारयत्य् एव यया धत्या सा धृतिः पार्थ; तामसी।
+एतान् न विमुञ्चति धारयत्य् एव यया धत्या सा धृतिः पार्थ; तामसी।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.35॥ राजसीं धुतिं व्युत्पाद्य तामसीं तां व्युत्पादयति -- ययेत्ति।
-दुर्मेधाः दुष्टा कुत्सिता मेधा बुद्धिर् यस्य स दुर्बुद्धिर् यया धृत्या
-स्वप्नं निद्रां भयं त्रासं शोकं प्रिय-वियोग-निमित्तं संतापं विषादं
-विषण्णताम् इन्द्रिय-खिन्नतां विषये सेवात्मनो बहु-मन्यमानो मत्त इव यो मदम् एव च
-मनसि नित्यम् एव कर्तव्यरुपतया कुर्वन्न विमुञ्चति धारयत्य् एव सा धृतिः पार्थ;
-तामसी।
+॥18.35॥ राजसीं धुतिं व्युत्पाद्य तामसीं तां व्युत्पादयति -- ययेत्ति। दुर्मेधाः दुष्टा कुत्सिता मेधा बुद्धिर् यस्य स दुर्बुद्धिर् यया धृत्या स्वप्नं निद्रां भयं त्रासं शोकं प्रिय-वियोग-निमित्तं संतापं विषादं विषण्णताम् इन्द्रिय-खिन्नतां विषये सेवात्मनो बहु-मन्यमानो मत्त इव यो मदम् एव च मनसि नित्यम् एव कर्तव्यरुपतया कुर्वन्न विमुञ्चति धारयत्य् एव सा धृतिः पार्थ; तामसी।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.35॥ यया स्वप्नम् इति।  
-स्वप्नं निद्रां; भयं त्रासं; शोकं
-इष्ट-वियोग-निमित्तं संतापं; विषादमिन्द्रियावसादं;
-मदम् अशास्त्रीय-विषय-सेवोन्मुखत्वं च यया न विमुञ्चत्येव किंतु सदैव कर्तव्यतया
-मन्यते दुर्मेधा विवेकासमर्था धृतिः सा पार्थ; तामसी।
+स्वप्नं निद्रां; भयं त्रासं; शोकं इष्ट-वियोग-निमित्तं संतापं; विषादमिन्द्रियावसादं; मदम् अशास्त्रीय-विषय-सेवोन्मुखत्वं च यया न विमुञ्चत्येव किंतु सदैव कर्तव्यतया मन्यते दुर्मेधा विवेकासमर्था धृतिः सा पार्थ; तामसी।
 </details>
 
 <details><summary>रामरायः - ३५</summary>
@@ -398,6 +427,8 @@ division of results and happiness:
 <details><summary>Mahadeva Sastri</summary>
 
 That with which a stupid man does not give up sleep, fear, grief, depression and lust, that firmness, O Pârtha, is Tâmasic.
+
+The stupid man holds sensual gratification in high esteem and never gives up lasciviousness. He regards sleep, etc., as things that ought always to be resorted to.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -418,6 +449,15 @@ That with which a stupid man does not give up sleep, fear, grief, depression and
 मदम् एव च कदा ऽपि न विमुञ्चति, तस्य सा धृतिः तामसी स्मृतेत्यर्थः ।  
 सुखस्यापि त्रैविध्यं प्रतिजानीते—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अनर्थत्वं तस्य अविद्यापरिकल्पितत्वाद् दुःखरूपत्वाच्च । वृक्षरूपककल्पनया च ऽऊर्ध्वमूलमधःशाखम्ऽ इत्यादिना पञ्चदशेऽपि समूलोऽनर्थः संसारः उक्तः । तं च असङ्गशस्त्रेण दृढेन छित्वा ततः पदं तत् परिमार्गितव्यम्ऽ इति चोक्तं पञ्चदशे । तत्र च सर्वस्य त्रिगुणात्मकत्वात् संसारस्य कारणीभूतानां प्रकृत्यात्मकानां गुणानां प्रकृतेर्नित्यत्वाद् निवृत्तिर्नोपपद्यते इत्याशङ्कायां स्वधर्मानुष्ठानात् तत्त्वज्ञानोत्पत्या गुणानाम् अज्ञानात्मकानां प्रकृतेः प्रबाहनित्यत्वेऽपि कूटस्थनित्यत्वाऽभावाद् निवृत्तिर्यथा भवति तथा स्वधर्मजातं वक्तव्यम् इत्युत्तरग्रन्थप्रवृत्तिः । सर्वश्च गीताशास्त्रार्थ उपसंहर्तव्यः । तत्तद्वर्णप्रयुक्तधर्मज्ञाताऽनुपदेशे चोपसंहारप्रकरणप्रकोपः स्यात् । एतावानेव च सर्वो वेदार्थः स्मृत्यर्थश्च अनुष्ठेयः पुरुषार्थमिच्छद्भि र्न अनुष्ठेयान्तरं वक्तव्यत्वेन अवशिष्टमस्तीत्येवमर्थञ्च ऽब्राह्मणक्षत्रियविशाम्ऽ इत्यादिआरभ्यते- ब्राह्मणेति । व्याख्या—हे परंतप, ब्राह्मणक्षत्रियविशाम् ब्राह्मणाश्च क्षत्रियाश्च विशश्च तेषाम् । शूद्राणां च । अत्र भाष्यम्—ऽशूद्राणां च शूद्राणाम् असमासकरणम् एकजातित्वे सति वेदेऽनधिकारात् ।ऽ इति । तत्रानन्दगिरिःऽउपनयनसंस्कारवत्त्वे सति वेदाधिकारित्वं समानमिति त्रयाणां संमासकरणम् । इतरेषाम् असमासे हेतुमाह - शूद्राणामिति । एकजातित्वम् उपनयनवर्जितत्वम्ऽ इत्याह । कर्माणि प्रविभक्तानि इतरेतरविभागेन व्यवस्थापितानि । केन प्रविभक्तानि ? इत्यत आह-स्वभावप्रभवैर्गुणैरिति ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+ययेति । तामसी तमःप्रभवा ।
 </details>
 </details>
 
@@ -439,6 +479,27 @@ That with which a stupid man does not give up sleep, fear, grief, depression and
 <details><summary>Subba Rau</summary>
 
 That by which one of corrupt understanding does not give up sleep, fear, grief, despondency and intoxication,—that Dhriti, O Partha, is of Tâmasa nature.
+
+V. Sleep, &c., include all the prohibited ways and tendencies, hatred of the Lord, &c.
+
+A. Now follows the three-fold variety of Sukha (happiness or pleasure).
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** ययेति ॥ दुर्मेधा दुष्टाविवेकपरिभूता मेधा प्रज्ञा यस्य स तथा । ‘नित्यमसिच् प्रजामेधयोः’ इत्यसुच्प्रत्ययः, पुमान् यया स्वप्नं निद्रां भयं त्रासं शोकं दुःखं विषादं सर्वव्यापारोपरमहेतुं मनोदौर्बल्यं मदं विषयसेवां च, उपलक्षणमिदं स्वप्नादिग्रहणं भगवद्द्वेषादिसर्वनिषिद्धस्य, न विमुञ्चति प्रत्युताचरति, तस्य सा धृतिस् तामसी
+
+॥ ३५ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+'स्वप्नं भयम्' इत्यादि सर्वनिषिद्धोपलक्षणम् । 'तत्तत् सात्त्विकमेव स्याद् साजसं तदुपेक्षितम् ॥ ' इति भागवते१ । 'महात्मानस्तु मां पार्थ', 'अभयं सत्त्वसंशुद्धिः' इत्यादिना वृद्धाश्चोक्ताः ॥ ३५-३६ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+स्वप्नं निद्रां भयं शोकम् इष्टवियोगनिमित्तं तापं विषादम् इन्द्रियावसादं मदम् अशास्त्रीयविषयसेवोन्मुखत्वं च यया न विमुञ्चति एव, किन्तु सदैव कर्तव्यतया मन्यते दुर्मेधाः विवेकासमर्थः धृतिः सा तामसी । सुखस्य त्रैविध्यं प्रतिजानीते सार्धेन -
 </details>
 </details>
 
@@ -465,17 +526,12 @@ That by which one of corrupt understanding does not give up sleep, fear, grief, 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.35॥ यया स्वप्नमिति। स्वप्नादीन्न विमुञ्चति तान्प्रति प्रयुक्ता
-मनःप्राणेन्द्रियक्रिया वा न विमुञ्चति।
+॥18.35॥ यया स्वप्नमिति। स्वप्नादीन्न विमुञ्चति तान्प्रति प्रयुक्ता मनःप्राणेन्द्रियक्रिया वा न विमुञ्चति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.35॥ तामसीमाह -- ययेति। दुर्मेधाः दुर्बुद्धिः यया आग्रहरूपया स्वप्नं
-निद्रां मोहरूपां; भयं भगवदिच्छाज्ञानेन शत्रुचौरादिभ्यो मृत्युतो वा; शोकं
-भगवत्कृतार्थस्यासमीचीनज्ञानेन चिन्तनं; विषादं सखेदं; मदं स्वाज्ञानरूपम्
--- एवकारेण मांसादिभक्षणं च -- न विमुञ्चति विशेषेण सदोषत्वज्ञानाभावेनापि
-करणम् एवं या न त्यजति हे पार्थ सा धृतिस्तामसी निष्फलेत्यर्थः।
+॥18.35॥ तामसीमाह -- ययेति। दुर्मेधाः दुर्बुद्धिः यया आग्रहरूपया स्वप्नं निद्रां मोहरूपां; भयं भगवदिच्छाज्ञानेन शत्रुचौरादिभ्यो मृत्युतो वा; शोकं भगवत्कृतार्थस्यासमीचीनज्ञानेन चिन्तनं; विषादं सखेदं; मदं स्वाज्ञानरूपम् -- एवकारेण मांसादिभक्षणं च -- न विमुञ्चति विशेषेण सदोषत्वज्ञानाभावेनापि करणम् एवं या न त्यजति हे पार्थ सा धृतिस्तामसी निष्फलेत्यर्थः।
 </details>
 </details>
 
@@ -485,9 +541,38 @@ That by which one of corrupt understanding does not give up sleep, fear, grief, 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.35॥ तामसीं धृतिमाह **-- ययेति।** दुष्टा अविवेकबहुला मेधा यस्य स
-दुर्मेधाः पुरुषः यया धृत्या स्वप्नादीन्न विमुञ्चति पुनःपुनरावर्तयति।
-स्वप्नोऽत्र निद्रा। सा धृतिस्तामसी।
+॥18.35॥ तामसीं धृतिमाह **-- ययेति।** दुष्टा अविवेकबहुला मेधा यस्य स दुर्मेधाः पुरुषः यया धृत्या स्वप्नादीन्न विमुञ्चति पुनःपुनरावर्तयति। स्वप्नोऽत्र निद्रा। सा धृतिस्तामसी।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/35_yayA_svapnam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+यया स्वप्नादीन् न विमुञ्चति दुर्मेधास् तान् धारयत्य् एव, सा धृतिस् तामसी । स्वप्नो निद्रा, मदो विषय-भोग-जो गर्वः । स्वप्नादि-शब्दैस् तद्-धेतु-भूता मनः-प्राणेन्द्रिय-क्रिया यया धारयते सा तामसी धृतिर् इत्य् अर्थः ॥३५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/35_yayA_svapnam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तामसीं धृतिमाह-ययेति । यया धृत्या स्वप्नं निद्रां भयं त्रासं शोकमिष्टवियोगनिमित्तदर्शनजं विषादं खेदं मदं विरुद्धविषयानुभवजन्यं हर्षम्-एतान् दुर्मेधा दुष्टा निषिद्धार्थधारणावती मेधा बुद्धैर्यस्य स पुरुषो न विमुञ्चति सदा तत्रैव निष्ठां करोतीत्यर्थः । धृतिः सा पार्थ ! तामसी भवतीति संबन्धः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+दुर्मेधा दुर्बुद्धिः पुरुषो यया धृत्या स्वप्नं निद्रां भयं भीतिं शोकं मनसो विषादं इतरेन्द्रियाणां मदमवलेपं च न विमुञ्चति तत्रैवासक्तो भवति सा धृतिस्तामसी मता ॥ ३५ ॥
+</details>
 
 </details>
 
@@ -498,51 +583,70 @@ That by which one of corrupt understanding does not give up sleep, fear, grief, 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.35 That Dhrti by which a foolish person does not give up sleep, fear,
-grief, depression and passion, O Arjuna, is of the nature of Tamas.
+18.35 That Dhrti by which a foolish person does not give up sleep, fear, grief, depression and passion, O Arjuna, is of the nature of Tamas.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.35 That firmness is considered \[Some editions read partha in place of mata (considered).-Tr.\] to be born of tamas due to which a person with a corrupt intellect does not give up sleep, fear, sorrow,
-despondency as also sensuality.
+18.35 That firmness is considered \[Some editions read partha in place of mata (considered).-Tr.\] to be born of tamas due to which a person with a corrupt intellect does not give up sleep, fear, sorrow, despondency as also sensuality.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-18.35 And that which clings perversely to false idealism, fear, grief,
-despair and vanity is the product of Ignorance.
+18.35 And that which clings perversely to false idealism, fear, grief, despair and vanity is the product of Ignorance.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-18.35. The content, whery a foolish man does not give up his sleep,
-fear, grief, despondency and also arrogancethat content is deemed to be of the Tamas (Strand).
+18.35. The content, whery a foolish man does not give up his sleep, fear, grief, despondency and also arrogancethat content is deemed to be of the Tamas (Strand).
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-18.35 That, by which a stupid man does not abandon sleep, fear, grief,
-despair and also conceit that firmness, O Arjuna, is Tamasic.
+18.35 That, by which a stupid man does not abandon sleep, fear, grief, despair and also conceit that firmness, O Arjuna, is Tamasic.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.35 यया by which; स्वप्नम् sleep; भयम् fear; शोकम् grief; विषादम्
-despair; मदम् conceit; एव indeed; च and; न not; विमुञ्चति abandons;
-दुर्मेधाः a stupid man; धृतिः firmness; सा that; पार्थ O Arjuna; तामसी
-Tamasic (dark).Commentary The man who is an embodiment of darkness is made up of every possible kind of evil. He is very indolent and sinful.
-He is inordinately addicted to sleep. He considers these to be only proper. He experiences sorrow on account of his evil actions. As he is very much attached to the body he entertains great fear. He is ever discontented at heart. He is lustful and selfconceited. He does not know how to behave. He is rude and insolent. He indulges much in sensual pleasures.
+18.35 यया by which; स्वप्नम् sleep; भयम् fear; शोकम् grief; विषादम् despair; मदम् conceit; एव indeed; च and; न not; विमुञ्चति abandons; दुर्मेधाः a stupid man; धृतिः firmness; सा that; पार्थ O Arjuna; तामसी Tamasic (dark).Commentary The man who is an embodiment of darkness is made up of every possible kind of evil. He is very indolent and sinful. He is inordinately addicted to sleep. He considers these to be only proper. He experiences sorrow on account of his evil actions. As he is very much attached to the body he entertains great fear. He is ever discontented at heart. He is lustful and selfconceited. He does not know how to behave. He is rude and insolent. He indulges much in sensual pleasures.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The tenacity by which a stupid person does not give up sleep, fear, grief, depression and pride, is Tamasika, O Partha.
+
+The Tāmasika tenacity is being described: The tenacity etc. The tenacity by which a stupid person, a person whose intellect is wanting in discrimination, does not give up sleep etc.—Svapna (primarily meaning dream) here means sleep—but indulges in them again and again, is Tāmasika.
 </details>
 
 <details><summary>Telang</summary>
 
 But, O Arguna! that courage is passionate, by which one adheres to piety, lust, and wealth, and through attachment wishes, O son of Prithâ! for the fruit, That courage is dark, O son of Prithâ! by which an undiscerning man does not give up sleep, fear, sorrow, despondency, and folly.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(18.35–36)*
+
+That through which an undiscerning person abandons not sleep, fear, sorrow, despondency, and folly, that constancy is deemed to be of the quality of darkness. Hear now from me, O bull of Bharata's race, of the three kinds of happiness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That by which a stupid man does not give up sleep, fear, grief, despondency and also overweening conceit, that fortitude, O Pârtha, is Tâmasika.
+
+> *Note:* Does not give up sleep &c.,—is inordinately addicted to sleep &c., regarding these to be only proper.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That by which one from stupidity doth not abandon sleep, fear, grief, despair, and also vanity, that firmness, O Pârtha, is dark.(35)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That by which one from stupidity doth not abandon sleep, fear, grief, despair, and also vanity, that firmness, O Pârtha, is dark. (35)
+
+** यया** by which; **स्वप्नं** sleep; **भयं** fear;**शोकं** grief; **विषादं** despair; **मदं** intoxication; **एव** even; **च** and; **न** not; **विमुञ्चति** abandons; **दुर्मेधाः** evil-witted; **धृतिः** firmness; **सा** that; **पार्थ** O Pârtha; **तामसी** tâmasic.
 </details>
 </details>
 
@@ -553,97 +657,41 @@ But, O Arguna! that courage is passionate, by which one adheres to piety, lust, 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.35।। हे पार्थ ! दुष्ट बुद्धिवाला मनुष्य जिस धृतिके द्वारा निद्रा,
-भय, चिन्ता, दुःख और घमण्डको भी नहीं छोड़ता, वह धृति तामसी है।
+॥18.35॥ हे पार्थ ! दुष्ट बुद्धिवाला मनुष्य जिस धृतिके द्वारा निद्रा, भय, चिन्ता, दुःख और घमण्डको भी नहीं छोड़ता, वह धृति तामसी है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.35।।***व्याख्या --***  **यया स्वप्नं भयं ৷৷. सा पार्थ तामसी --**
-तामसी धारणशक्तिके द्वारा मनुष्य ज्यादा निद्रा; बाहर और भीतरका भय;
-चिन्ता; दुःख और घमण्ड -- इनका त्याग नहीं करता; प्रत्युत इन सबमें रचापचा
-रहता है। वह कभी ज्यादा नींदमें पड़ा रहता है; कभी मृत्यु; बीमारी; अपयश;
-अपमान; स्वास्थ्य; धन आदिके भयसे भयभीत होता रहता है; कभी शोकचिन्तामें
-डूबा रहता है; कभी दुःखमें मग्न रहता है और कभी अनुकूल पदार्थोंके मिलनेसे
-घमण्डमें चूर रहता है। निद्रा; भय; शोक आदिके सिवाय प्रमाद; अभिमान; दम्भ;
-द्वेष; ईर्ष्या आदि दुर्गुणोंको तथा हिंसा; दूसरोंका अपकार करना; उनको कष्ट
-देना; उनके धनका किसी तरहसे अपहरण करना आदि दुराचोंको भी **एव च** पदोंसे
-मान लेना चाहिये। इस प्रकार निद्रा; भय आदिको और दुर्गुणदुराचारोंको पकड़े
-रहनेवाली अर्थात् उनको न छोड़नेवाली धृति तामसी होती है। भगवान्ने
-तैंतीसवेंचौंतीसवें श्लोकोंमें **धारयते** पदसे सात्त्विक और राजस मनुष्यके
-द्वारा क्रमशः सात्त्विकी और राजसी धृतिको धारण करनेकी बात कही है परन्तु
-यहाँ तामस मनुष्यके द्वारा तामसी धृतिको धारण,करनेकी बात नहीं कही। कारण यह
-है कि जिसकी बुद्धि बहुत ही दुष्टा है; जिसकी बुद्धिमें अज्ञता; मूढता भरी
-हुई है; ऐसा मिलन अन्तःकरणवाला तामस मनुष्य निद्रा; भय; शोक आदि भावोंको
-छोड़ता ही नहीं। वह उनमें स्वाभाविक ही रचापचा रहता है। सात्त्विकी; राजसी
-और तामसी -- इन तीनों धृतियोंके वर्णनमें राजसी और तामसी धृतिमें तो क्रमशः
-**फलाकाङ्क्षी** और **दुर्मेधाः** पदसे कर्ताका उल्लेख किया है; पर
-सात्त्विकी धृतिमें कर्ताका उल्लेख किया ही नहीं। इसका कारण यह है कि
-सात्त्विकी धृतिमें कर्ता निर्लिप्त रहता है अर्थात् उसमें कर्तृत्वका लेप
-नहीं होता परन्तु राजसी और तामसी धृतिमें कर्ता लिप्त होता है।  
+॥18.35॥***व्याख्या --***  **यया स्वप्नं भयं … सा पार्थ तामसी --** तामसी धारणशक्तिके द्वारा मनुष्य ज्यादा निद्रा; बाहर और भीतरका भय; चिन्ता; दुःख और घमण्ड -- इनका त्याग नहीं करता; प्रत्युत इन सबमें रचापचा रहता है। वह कभी ज्यादा नींदमें पड़ा रहता है; कभी मृत्यु; बीमारी; अपयश; अपमान; स्वास्थ्य; धन आदिके भयसे भयभीत होता रहता है; कभी शोकचिन्तामें डूबा रहता है; कभी दुःखमें मग्न रहता है और कभी अनुकूल पदार्थोंके मिलनेसे घमण्डमें चूर रहता है। निद्रा; भय; शोक आदिके सिवाय प्रमाद; अभिमान; दम्भ; द्वेष; ईर्ष्या आदि दुर्गुणोंको तथा हिंसा; दूसरोंका अपकार करना; उनको कष्ट देना; उनके धनका किसी तरहसे अपहरण करना आदि दुराचोंको भी **एव च** पदोंसे मान लेना चाहिये। इस प्रकार निद्रा; भय आदिको और दुर्गुणदुराचारोंको पकड़े रहनेवाली अर्थात् उनको न छोड़नेवाली धृति तामसी होती है। भगवान्ने तैंतीसवेंचौंतीसवें श्लोकोंमें **धारयते** पदसे सात्त्विक और राजस मनुष्यके द्वारा क्रमशः सात्त्विकी और राजसी धृतिको धारण करनेकी बात कही है परन्तु यहाँ तामस मनुष्यके द्वारा तामसी धृतिको धारण,करनेकी बात नहीं कही। कारण यह है कि जिसकी बुद्धि बहुत ही दुष्टा है; जिसकी बुद्धिमें अज्ञता; मूढता भरी हुई है; ऐसा मिलन अन्तःकरणवाला तामस मनुष्य निद्रा; भय; शोक आदि भावोंको छोड़ता ही नहीं। वह उनमें स्वाभाविक ही रचापचा रहता है। सात्त्विकी; राजसी और तामसी -- इन तीनों धृतियोंके वर्णनमें राजसी और तामसी धृतिमें तो क्रमशः **फलाकाङ्क्षी** और **दुर्मेधाः** पदसे कर्ताका उल्लेख किया है; पर सात्त्विकी धृतिमें कर्ताका उल्लेख किया ही नहीं। इसका कारण यह है कि सात्त्विकी धृतिमें कर्ता निर्लिप्त रहता है अर्थात् उसमें कर्तृत्वका लेप नहीं होता परन्तु राजसी और तामसी धृतिमें कर्ता लिप्त होता है।  
   
 **विशेष बात**  
   
-मानवशरीर विवेकप्रधान है। मनुष्य जो कुछ करता है; उसे वह विचारपूर्वक ही
-करता है। वह ज्यों ही विचारपूर्वक काम करता है; त्यों ही विवेक ज्यादा
-स्पष्ट प्रकट होता है। सात्त्विक मनुष्यकी धृति(धारणशक्ति) में यह विवेक
-साफसाफ प्रकट होता है कि मुझे तो केवल परमात्माकी तरफ ही चलना है। राजस
-मनुष्यकी धृतिमें संसारके पदार्थों और भोगोंमें रागकी प्रधानता होनेके कारण
-विवेक वैसा स्पष्ट नहीं होता फिर भी इस लोकमें सुखआराम; मानआदर मिले और
-परलोकमें अच्छी गति मिले; भोग मिले -- इस विषयमें विवेक काम करता है और
-आचरण भी मर्यादाके अनुसार ही होता है। परन्तु तामस मनुष्यकी धृतिमें विवेक
-बिलकुल ही दब जाता है। तामस भावोंमें उसकी इतनी दृढ़ता हो जाती है कि उसे
-उन भावोंको धारण करनेकी आवश्यकता ही नहीं रहती। वह तो निद्रा; भय आदि
-तामसभावोंमें ही रचापचा रहता है। पारमार्थिक मार्गमें क्रिया इतना काम नहीं
-करती जितना अपना उद्देश्य काम करता है। स्थूल क्रियाकी प्रधानता
-स्थूलशरीरमें; चिन्तनकी प्रधानता सूक्ष्मशरीरमें और स्थिरताकी प्रधानता
-कारणशरीरमें होती है; यह सब क्रिया ही है। क्रिया तो शरीरोंमें होती है; पर
-मेरेको तो केवल पारमार्थिक मार्गपर ही चलना है -- ऐसा उद्देश्य या लक्ष्य
-स्वयं(चेतनस्वरूप) में ही रहता है। स्वयंमें जैसा लक्ष्य होता है; उसके
-अनुसार स्वतः क्रियाएँ होती हैं। जो चीज स्वयंमें रहती है; वह कभी बदलती
-नहीं। उस लक्ष्यकी दृढ़ताके लिये सात्त्विकी बुद्धिकी आवश्यकता है और
-बुद्धिके निश्चयको अटल रखनेके लिये सात्त्विकी धृतिकी आवश्यकता है। इसलिये
-यहाँ तीसवेंसे पैंतीसवें श्लोकतक कुल छः श्लोकोंमें छः बार **पार्थ**
-सम्बोधनका प्रयोग करके भगवान् साधकमात्रके प्रतिनिधि अर्जुनको चेताते हैं
-कि पृथानन्दन लौकिक वस्तुओं और व्यक्तियोंके लिये चिन्ता न करके तुम अपने
-लक्ष्यको दृढ़तासे धारण किये रहो। अपनेमें कभी भी राजसतामसभाव न आने पायें
--- इसके लिये निरन्तर सजग रहो,***सम्बन्ध --***  मनुष्योंकी कर्मोंमें
-प्रवृत्ति सुखके लोभसे ही होती है अर्थात् सुखकर्मसंग्रहमें हेतु है। अतः
-आगेके चार श्लोकोंमें सुखके भेद बताते हैं।
+मानवशरीर विवेकप्रधान है। मनुष्य जो कुछ करता है; उसे वह विचारपूर्वक ही करता है। वह ज्यों ही विचारपूर्वक काम करता है; त्यों ही विवेक ज्यादा स्पष्ट प्रकट होता है। सात्त्विक मनुष्यकी धृति(धारणशक्ति) में यह विवेक साफसाफ प्रकट होता है कि मुझे तो केवल परमात्माकी तरफ ही चलना है। राजस मनुष्यकी धृतिमें संसारके पदार्थों और भोगोंमें रागकी प्रधानता होनेके कारण विवेक वैसा स्पष्ट नहीं होता फिर भी इस लोकमें सुखआराम; मानआदर मिले और परलोकमें अच्छी गति मिले; भोग मिले -- इस विषयमें विवेक काम करता है और आचरण भी मर्यादाके अनुसार ही होता है। परन्तु तामस मनुष्यकी धृतिमें विवेक बिलकुल ही दब जाता है। तामस भावोंमें उसकी इतनी दृढ़ता हो जाती है कि उसे उन भावोंको धारण करनेकी आवश्यकता ही नहीं रहती। वह तो निद्रा; भय आदि तामसभावोंमें ही रचापचा रहता है। पारमार्थिक मार्गमें क्रिया इतना काम नहीं करती जितना अपना उद्देश्य काम करता है। स्थूल क्रियाकी प्रधानता स्थूलशरीरमें; चिन्तनकी प्रधानता सूक्ष्मशरीरमें और स्थिरताकी प्रधानता कारणशरीरमें होती है; यह सब क्रिया ही है। क्रिया तो शरीरोंमें होती है; पर मेरेको तो केवल पारमार्थिक मार्गपर ही चलना है -- ऐसा उद्देश्य या लक्ष्य स्वयं(चेतनस्वरूप) में ही रहता है। स्वयंमें जैसा लक्ष्य होता है; उसके अनुसार स्वतः क्रियाएँ होती हैं। जो चीज स्वयंमें रहती है; वह कभी बदलती नहीं। उस लक्ष्यकी दृढ़ताके लिये सात्त्विकी बुद्धिकी आवश्यकता है और बुद्धिके निश्चयको अटल रखनेके लिये सात्त्विकी धृतिकी आवश्यकता है। इसलिये यहाँ तीसवेंसे पैंतीसवें श्लोकतक कुल छः श्लोकोंमें छः बार **पार्थ** सम्बोधनका प्रयोग करके भगवान् साधकमात्रके प्रतिनिधि अर्जुनको चेताते हैं कि पृथानन्दन लौकिक वस्तुओं और व्यक्तियोंके लिये चिन्ता न करके तुम अपने लक्ष्यको दृढ़तासे धारण किये रहो। अपनेमें कभी भी राजसतामसभाव न आने पायें -- इसके लिये निरन्तर सजग रहो,***सम्बन्ध --***  मनुष्योंकी कर्मोंमें प्रवृत्ति सुखके लोभसे ही होती है अर्थात् सुखकर्मसंग्रहमें हेतु है। अतः आगेके चार श्लोकोंमें सुखके भेद बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.35।। इस श्लोक में वर्णित तामसी धृति को समझना कठिन नहीं है; क्योंकि
-हममें से अधिकांश लोगों की धृति इसी श्रेणी की है निद्रा भयादि को धारण
-करने वाली धृति तामसी कही गयी है। स्वप्न यह शब्द उस मन की प्रक्षेपित
-कल्पनाओं को इंगित करता है; जो प्राय निद्रावस्था में डूबा रहता है। अनुभव
-की वह अवस्था स्वप्न है; जहाँ वास्तव में वस्तुओं का अभाव होते हुए भी
-मनकल्पित मिथ्या विषयों का भोग होता है। तमोगुणी लोग बाह्य वस्तुओं पर अपने
-मन के द्वारा सुन्दरता एवं सुख का आरोप करके फिर उनकी प्राप्ति के लिए
-परिश्रम और संघर्षरत रहते हैं। भय ऐसे अविवेकी लोग व्यर्थ में ही अन्धकारमय
-भविष्य की कल्पना करके उससे भयभीत होते हैं। संभव है कि वह भयप्रद घटना कभी
-घटित ही न हो; किन्तु उसका काल्पनिक भय ही मनुष्य के सन्तुलन; संयम एवं
-सन्तोष को नष्ट करने के लिए पर्याप्त होता है। हममें से कितने ही लोगों ने
-इस प्रकार के भय का अनुभव अपने जीवन में किया होगा। कुछ लोगों को भय होता
-है कि कल वे मरने वाले हैं; और प्रतिदिन वे पूर्व के समान ही स्वस्थ
-व्यक्ति के रूप में ही जागते हैं मानसिक दृष्टि से; ऐसे लोग भयोन्माद के
-रोगी होते हैं। और जिस दृढ़ता से वे इस भय ग्रन्थि को ग्रहण किये रहते हैं;
-वह वास्तव में अपूर्व होती है। शोक; विषाद और मद मनुष्य की सार्मथ्य को
-क्षीण करने वाले ये तीन कारण हैं। तामसी पुरुष इन्हें धारण करके एक प्रकार
-की आन्तरिक रिक्तता और थकान का अनुभव करता है। अतीत में हुई अनिष्ट घटना का
-मनुष्य को शोक होता है भविष्य को अन्धकारमय देखकर उसका मन विषाद से भर जाता
-है और वर्तमान काल मे कामुकतापूर्ण अनैतिक जीवन का गर्व करने में ही मूढ़
-पुरुष को मद का अनुभव होता है। उपर्युक्त स्वप्नादि पाँच जीवन मूल्यों को
-धारण करने वाले पुरुष दुर्मेधा हैं और ऐसे पुरुषों की धृति तामसी कही जाती
-है। इसके पश्चात्; अब; कर्म के फल सुख का वर्णन करते हैं; जो भी त्रिविध है।
-भगवान् कहते हैं
+॥18.35॥ इस श्लोक में वर्णित तामसी धृति को समझना कठिन नहीं है; क्योंकि हममें से अधिकांश लोगों की धृति इसी श्रेणी की है निद्रा भयादि को धारण करने वाली धृति तामसी कही गयी है। स्वप्न यह शब्द उस मन की प्रक्षेपित कल्पनाओं को इंगित करता है; जो प्राय निद्रावस्था में डूबा रहता है। अनुभव की वह अवस्था स्वप्न है; जहाँ वास्तव में वस्तुओं का अभाव होते हुए भी मनकल्पित मिथ्या विषयों का भोग होता है। तमोगुणी लोग बाह्य वस्तुओं पर अपने मन के द्वारा सुन्दरता एवं सुख का आरोप करके फिर उनकी प्राप्ति के लिए परिश्रम और संघर्षरत रहते हैं। भय ऐसे अविवेकी लोग व्यर्थ में ही अन्धकारमय भविष्य की कल्पना करके उससे भयभीत होते हैं। संभव है कि वह भयप्रद घटना कभी घटित ही न हो; किन्तु उसका काल्पनिक भय ही मनुष्य के सन्तुलन; संयम एवं सन्तोष को नष्ट करने के लिए पर्याप्त होता है। हममें से कितने ही लोगों ने इस प्रकार के भय का अनुभव अपने जीवन में किया होगा। कुछ लोगों को भय होता है कि कल वे मरने वाले हैं; और प्रतिदिन वे पूर्व के समान ही स्वस्थ व्यक्ति के रूप में ही जागते हैं मानसिक दृष्टि से; ऐसे लोग भयोन्माद के रोगी होते हैं। और जिस दृढ़ता से वे इस भय ग्रन्थि को ग्रहण किये रहते हैं; वह वास्तव में अपूर्व होती है। शोक; विषाद और मद मनुष्य की सार्मथ्य को क्षीण करने वाले ये तीन कारण हैं। तामसी पुरुष इन्हें धारण करके एक प्रकार की आन्तरिक रिक्तता और थकान का अनुभव करता है। अतीत में हुई अनिष्ट घटना का मनुष्य को शोक होता है भविष्य को अन्धकारमय देखकर उसका मन विषाद से भर जाता है और वर्तमान काल मे कामुकतापूर्ण अनैतिक जीवन का गर्व करने में ही मूढ़ पुरुष को मद का अनुभव होता है। उपर्युक्त स्वप्नादि पाँच जीवन मूल्यों को धारण करने वाले पुरुष दुर्मेधा हैं और ऐसे पुरुषों की धृति तामसी कही जाती है। इसके पश्चात्; अब; कर्म के फल सुख का वर्णन करते हैं; जो भी त्रिविध है। भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.35।। हो पार्थ ! दुर्बुद्धि पुरुष जिस धारणा के द्वारा, स्वप्न, भय,
-शोक, विषाद और मद को नहीं त्यागता है, वह धृति तामसी है।।
+॥18.35॥ हो पार्थ ! दुर्बुद्धि पुरुष जिस धारणा के द्वारा, स्वप्न, भय, शोक, विषाद और मद को नहीं त्यागता है, वह धृति तामसी है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे पार्थ! दुष्ट बुद्धिवाला मनुष्य जिस धारणशक्तिके द्वारा निद्रा, भय, चिन्ता और दुःखको तथा उन्मत्तताको भी नहीं छोड़ता अर्थात् धारण किये रहता है,[३] वह धारणशक्ति तामसी है॥३५॥  
+सम्बन्ध—इस प्रकार सात्त्विकी बुद्धि और धृतिका ग्रहण तथा राजसी-तामसीका त्याग करनेके लिये बुद्धि और धृतिके सात्त्विक आदि तीन-तीन भेद क्रमसे बतलाकर अब जिसके लिये मनुष्य समस्त कर्म करता है, उस सुखके भी सात्त्विक, राजस और तामस—इस प्रकार तीन भेद क्रमसे बतलाते हैं—
+
+[३]:निद्रा और तन्दा आदि जो मन और इन्द्रियोंको तमसाच्छन्न, बाह्य क्रियासे रहित और मूढ़ बनानेवाले भाव हैं, उन सबका नाम ‘निद्रा’ है; धन आदि पदार्थोंके नाशकी, मृत्युकी, दुःखप्राप्तिकी, सुखके नाशकी अथवा इसी तरह अन्य किसी प्रकारके इष्टके नाश और अनिष्टप्राप्तिकी आशंकासे अन्तःकरणमें जो एक आकुलता और घबराहटभरी वृत्ति होती है, उसका नाम ‘भय’ है; मनमें होनेवाली नाना प्रकारकी दुश्चिन्ताओंका नाम ‘शोक’ है; उसके द्वारा जो इन्द्रियोंमें संताप हो जाता है, उसे ‘दुःख’ कहते हैं; यह शोकका ही स्थूल भाव है तथा जो धन, जन और बल आदिके कारण होनेवाली—विवेक, भविष्यके विचार और दुरदर्शितासे रहित-उन्मत्तवृत्ति है, उसे ‘मद’ कहते हैं; इसीका नाम गर्व, घमंड और उन्मत्तता भी है। इन सबको तथा प्रमाद आदि अन्यान्य तामसभावोंको जो अन्तःकरणसे दूर हटानेकी चेष्टा न करके इन्हींमें डूबे रहना है, यही धृतिके द्वारा इनको न छोड़ना अर्थात् धारण किये रहना है।
+
+[२]:जिसकी बुद्धि अत्यन्त मन्द और मलिन हो, जिसके अन्तःकरणमें दूसरोंका अनिष्ट करने आदिके भाव भरे रहते हों—ऐसे दुष्टबुद्धि मनुष्यको ‘दुर्मेधा’ कहते हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.35॥ हे पार्थ, जिस दुर्बुद्धि भरी धृति के कारण मनुष्य स्वप्न (निद्रा), भय, शोक, विषाद, मद (मूर्खता) को नहीं त्यागता, वह तामसिक है ।
 </details>
 </details>
 

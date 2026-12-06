@@ -16,7 +16,7 @@ title = "22 पुरुषः प्रकृतिस्थो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/22_puruShaH_prakRtis.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान्गुणान्।  
 कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु॥13.22॥
@@ -33,6 +33,7 @@ title = "22 पुरुषः प्रकृतिस्थो"
 ॥13.21॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 \[13.22\] इत्य् अनन्तरोक्तिश् च व्याहन्येतेति भावः। +++(←पूर्व-श्लोकाद् अनुवृत्तिः)+++
@@ -49,6 +50,7 @@ title = "22 पुरुषः प्रकृतिस्थो"
 **भुङ्क्ते** अनुभवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The term Guna figuratively represents effects. The self (in Its pristine nature) experiences Itself by Itself, as nothing buy joy. But when dwelling in the body, i.e., when It is in conjunction with the Prakrti, It experiences the alities born of Prakrti, namely, happiness, pain etc., which are the effects of Gunas like Sattva etc.
@@ -76,6 +78,7 @@ The term Guna figuratively represents effects. The self (in Its pristine nature)
 प्रकृति-संसर्ग-हेतुम् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He explains the cause of conjunction with the Prakrti:
@@ -94,6 +97,7 @@ He explains the cause of conjunction with the Prakrti:
 ततस् तत्-पुण्य-पाप-फलानुभवाय सदसद्-योनिषु साध्वसाधु-योनिषु जायते।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The self, settled in a series of bodies of divinities, men etc., which are modifications of Prakrti, becomes attached to happiness, pain etc., resulting from the Sattva and other alities associated with the respective wombs, and hence engages Itself in virtuous and sinful deeds, constituting the means for happiness, misery etc. In order to experience the fruits of those good and evil deeds, It is born again in good and evil wombs.
@@ -128,6 +132,7 @@ The self, settled in a series of bodies of divinities, men etc., which are modif
 ततश् च कर्मारभते; ततश् च जायते;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Then It becomes active and conseently is born again as a result of Its activities.
@@ -142,6 +147,7 @@ Then It becomes active and conseently is born again as a result of Its activitie
 यावद् अमानित्वादिकान् आत्म-प्राप्ति-साधन-भूतान् गुणान् न सेवते, तावद् एव संसरति;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 As long as It does not cultivate alities like modesty etc., which are the means for realising the self, so long Its entanglement in Samsara continues like this.
@@ -156,6 +162,7 @@ As long as It does not cultivate alities like modesty etc., which are the means 
 तद् इदम् उक्तम् -- **कारणं गुण-सङ्गो ऽस्य सदसद्-योनि-जन्मसु** इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, it has been declared here that attachment causes births in good and evil wombs.
@@ -171,7 +178,46 @@ Thus, it has been declared here that attachment causes births in good and evil w
 
 <details><summary>Govindacharya</summary>
 
-'In this body, this soul excellent, is spectator and permitter, supporter and enjoyer, the great lord, and is also called paramātma.'
+'"For creating effect and instruments, matter is said to be the cause; for experiencing joys and griefs, the soul is said to be the cause.'
+
+Kārya=effect=body.
+
+Kāraṇāni=the instruments viz: the senses of perception, the organs of action, with manas (=mind). In the making of these two (body and senses) to function the sou envisaged matter alone is the cause. That is to say that all work—or manifested activity—as means to afford enjoyment or experiences (to the soul) is dependent on matter in its state of 'the field' impulsed by the soul. The soul simply carries with it the function of the 'director' or 'superintendent' (adhishṭhātṛi). In this sense, the following Vedānta Aphorism applies to the soul viz:—
+
+'(The soul is) agent, because Ṣāstra's purport is (then) fulfilled,'[^gov_13_21_1] etc.
+
+[^gov_13_21_1]: Br: Su: II-3-33: 'Kartā ṣāstrārthavatvāt.''
+
+What is agency (or being the doer), to the soul but the being the cause of initiating effort through the medium (or by the governing) of matter?
+
+The soul is the cause for experiencing joy and grief: means that the matter-consorting soul is the seat for such experiences.[^gov_13_21_2]
+
+[^gov_13_21_2]: Consult Bh: Gī: III-27 to 29 in this connection. Also read Bhāg: III-26-9: 'Kārya-kāraṇa kartṛitve etc.'
+
+Thus difference of function each appropriate to matter and soul—when in conjunction,—has been mentioned. Next it is shown how the soul which is inherently fit for self-blessedness, comes to experience pleasures and pains derived from objects (products of matter).
+
+The term guṇā = lit: quality, is figuratively used here to represent the products of matter.
+
+Prakṛiti-sthaḥ purusha is the soul which by its own intrinsic (soul-) nature, is made for self-bliss; but it is now seated in (i. e., consorts with) matter.
+
+Matter-bred products = The products or manifest effects of the guṇas, satva etc., arising adventitiously from the circumstance of the (matter-soul-) association.
+
+Bhuṅkte = eats of or experiences, joys and griefs.[^gov_13_22_1]
+
+[^gov_13_22_1]: Vide: Br: Su: III-2-4, 5.
+
+How this consorting (or conjunction) with matter has come about, is now explained:
+
+This soul, born in a series of retrospective births among devas, man etc.,—all variations of matter-forms,—delights in (or evinces attachment for) guṇa-sated pleasures etc., varying in their sātvika and other characteristics according to the incidents of such births; and in so doing launches into activities, good or evil, in order to procure for itself such pleasures. In order then to reap the fruits of such good or evil acts, it is inevitably born again in good or evil wombs (respectively). Born, he acts again; acting, he is born again. This circumvolution never stops till he will take to the culture of the virtues: 'Reverence etc.,' (vide, Gī: XIII-7 to 11) leading to soul-acquisition.
+
+Hence, it is declared:
+
+'Attachment to guṇas is the cause of births in good and evil wombs.'
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“It is the Self seated in PrakRuthi, that enjoys the GuNa-s born of PrakRuthi and it is the attachment to these GuNa-s that is the real cause of birth in good and evil wombs.
 </details>
 </details>
 
@@ -182,239 +228,299 @@ Thus, it has been declared here that attachment causes births in good and evil w
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥13.22॥ -- **पुरुषः** भोक्ता **प्रकृतिस्थः** प्रकृतौ अविद्या-लक्षणायां कार्य-करण-रूपेण परिणतायां स्थितः प्रकृतिस्थः; प्रकृतिमात्मत्वेन गतः इत्य् एतत्; **हि** यस्मात्; तस्मात् **भुङ्क्ते** उपलभते इत्य् अर्थः।  
-**प्रकृतिजान्** प्रकृतितः जातान् सुख-दुःख-मोहाकाराभिव्यक्तान् **गुणान्** सुखी; दुःखी; मूढः; पण्डितः अहम् इत्य्-एवम्।  
-सत्याम् अपि अविद्यायां सुख-दुःख-मोहेषु गुणेषु भुज्यमानेषु  
-यः सङ्गः आत्मभावः संसारस्य सः प्रधानं कारणं जन्मनः; सः यथा-कामो भवति तत्क्रतुर्भवति (बृह0 उ₀ 4।4।5) इत्यादि-श्रुतेः।  
-तद् एतत् आह -- **कारणं** हेतुः **गुण-सङ्गः** गुणेषु सङ्गः **  
-अस्य** पुरुषस्य भोक्तुः **सदसद्-योनिजन्मसु;** सत्यश् च असत्यश् च योनयः सदसद्योनयः तासु सदसद्योनिषु जन्मानि  
-सदसद्-योनि-जन्मानि; तेषु सदसद्-योनिजन्मसु विषय-भूतेषु कारणं गुण-सङ्गः।  
-अथवा; सदसद्-योनिजन्मसु अस्य संसारस्य कारणं गुण-सङ्गः  
-इति संसार-पदम् अध्याहार्यम्।  
-सद्योनयः देवादि-योनयः असद्-योनयः पश्वादि-योनयः।  
-सामर्थ्यात् सदसद्योनयः मनुष्ययोनयो ऽपि अविरुद्धाः द्रष्टव्याः॥  
-एतत् उक्तं भवति -- प्रकृति-स्थत्वाख्या अविद्या; गुणेषु च सङ्गः कामः; संसारस्य कारणम् इति।  
-तच् च परिवर्जनाय उच्यते।  
-अस्य च निवृत्ति-कारणं ज्ञान–वैराग्ये  
-ससंन्यासे गीताशास्त्रे प्रसिद्धम्।  
-तच् च ज्ञानं पुरस्तात् उपन्यस्तं क्षेत्र-क्षेत्रज्ञ-विषयम् यज्ज्ञात्वामृतम् अश्नुते इति।  
-उक्तं च अन्यापोहेन अतद्-धर्माध्यारोपेण च॥  
-तस्यैव पुनः साक्षात् निर्देशः क्रियते --,
-</details>
+॥13.22॥ -- **पुरुषः** भोक्ता **प्रकृतिस्थः** प्रकृतौ अविद्या-लक्षणायां कार्य-करण-रूपेण परिणतायां स्थितः प्रकृतिस्थः; प्रकृतिमात्मत्वेन गतः इत्य् एतत्; **हि** यस्मात्; तस्मात् **भुङ्क्ते** उपलभते इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.22॥ -- **पुरुषः** भोक्ता **प्रकृतिस्थः** प्रकृतौ अविद्यालक्षणायां कार्यकरणरूपेण परिणतायां स्थितः प्रकृतिस्थः; प्रकृतिमात्मत्वेन गतः इत्येतत्; **हि** यस्मात्; तस्मात् **भुङ्क्ते** उपलभते इत्यर्थः। **प्रकृतिजान्** प्रकृतितः जातान् सुखदुःखमोहाकाराभिव्यक्तान् **गुणान्** सुखी; दुःखी; मूढः; पण्डितः अहम् इत्येवम्। सत्यामपि अविद्यायां सुखदुःखमोहेषु गुणेषु भुज्यमानेषु यः सङ्गः आत्मभावः संसारस्य सः प्रधानं कारणं जन्मनः; सः यथाकामो भवति तत्क्रतुर्भवति (बृह0 उ₀ 4।4।5) इत्यादिश्रुतेः। तदेतत् आह -- **कारणं** हेतुः **गुणसङ्गः** गुणेषु सङ्गः **अस्य** पुरुषस्य भोक्तुः **सदसद्योनिजन्मसु;** सत्यश्च असत्यश्च योनयः सदसद्योनयः तासु सदसद्योनिषु जन्मानि सदसद्योनिजन्मानि; तेषु सदसद्योनिजन्मसु विषयभूतेषु कारणं गुणसङ्गः। अथवा; सदसद्योनिजन्मसु अस्य संसारस्य कारणं गुणसङ्गः इति संसारपदमध्याहार्यम्। सद्योनयः देवादियोनयः असद्योनयः पश्वादियोनयः। सामर्थ्यात् सदसद्योनयः मनुष्ययोनयोऽपि अविरुद्धाः द्रष्टव्याः॥ एतत् उक्तं भवति -- प्रकृतिस्थत्वाख्या अविद्या; गुणेषु च सङ्गः कामः; संसारस्य कारणमिति। तच्च परिवर्जनाय उच्यते। अस्य च निवृत्तिकारणं ज्ञानवैराग्ये ससंन्यासे गीताशास्त्रे प्रसिद्धम्। तच्च ज्ञानं पुरस्तात् उपन्यस्तं क्षेत्रक्षेत्रज्ञविषयम् यज्ज्ञात्वामृतमश्नुते इति। उक्तं च अन्यापोहेन अतद्धर्माध्यारोपेण च॥ तस्यैव पुनः साक्षात् निर्देशः क्रियते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.22 Hi, since; purusah, the soul, the experiencer; is prakrtisthah,
-seated in Nature, which is characterized as ignorance and gets
-transformed into body and organs, i.e., (since the soul) has become
-identified with Nature; therefore, bhunkte, \[Bhunkte, lit. enjoys, here
-means 'experiences'.-Tr.\] it enjoys, i.e. experiences; gunan, the
-alities-manifest as happiness, sorrow and delusion; prakrtijan, born of
-Nature, thinking thus, 'I am happy, sorrowful, deluded, learned.' Even
-though ignorance continues as a cause, still the main cause of worldly
-existence, of birth, is the contact, the self-identification, with the
-alities-happiness,sorrow, and delusion-when they are experienced, as is
-affirmed by the Upanisadic text, 'What it desires, it resolves' (Br.
-4.4.5) \[See Sankaracarya's Comm. on this.-Tr.\]. That very fact is
-stated here: Gunasangah, contact with the alities; is karanam, the
-cause; asya, of its, the soul's, the experiencer's;
-sad-asad-yoni-janmasu, births in good and evil wombs.
-Self-identification with the alities is the cause of the experience of
-births in good and evil wombs. Or the meaning is, 'Self-identification
-with the alities is the cause or its worldly existence through birth in
-good and evil wombs,' where the words 'of worldly existence' have to be
-supplied. The good wombs are he wombs of gods and others; evil wombs are
-the wombs of gods and others; evil wombs are the wombs of beasts etc.
-From the force of the context it is to be understood that there is no
-contradiction in including even human wombs among 'good and evil wombs'.
-It amounts to saying that ignorance-called 'being seated in Nature'-and
-the contact with. i.e. the desire for, the alities are the causes of
-worldly existence. And this is said so that they can be avoided. And in
-the scripture Gita it is a well-known fact that knowledge and
-dispassion, accompanied with renunciation, are the causes of removing
-this (ignorance and self-identification with the alities). That
-knowledge about the field and the Knower of the field, too, has been
-presented earlier. This has also been said in, '৷৷.by realizing which
-one attains Immortality' (12), etc., through the process of refutation
-of elements alien (to the Self) and superimposition of alities belonging
-to others (that are not the Self). \[Verse 12 deals with the refutation
-of alien elements, and vere 13 with the superimposition of alities
-belonging to others.\] A direct presentation is again being made of that
-(knowledge) itself:
+13.22 Hi, since; purusah, the soul, the experiencer; is prakrtisthah, seated in Nature, which is characterized as ignorance and gets transformed into body and organs, i.e., (since the soul) has become identified with Nature; therefore, bhunkte, \[Bhunkte, lit. enjoys, here means 'experiences'.-Tr.\] it enjoys, i.e. experiences; gunan, the alities-manifest as happiness, sorrow and delusion; prakrtijan, born of Nature, thinking thus, 'I am happy, sorrowful, deluded, learned.' Even though ignorance continues as a cause, still the main cause of worldly existence, of birth, is the contact, the self-identification, with the alities-happiness,sorrow, and delusion-when they are experienced, as is affirmed by the Upanisadic text, 'What it desires, it resolves' (Br. 4.4.5) \[See Sankaracarya's Comm. on this.-Tr.\].
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.22॥ यह जो कहा कि सुखदुःखोंका भोक्तृत्व ही पुरुषका संसारित्व है; सो
-वह उसमें किस कारणसे है यह बतलाते हैं --, क्योंकि पुरुष -- जीवात्मा
-प्रकृतिमें स्थित है अर्थात् कार्य और करणके रूपमें परिणत हुई अविद्यारूपा
-प्रकृतिमें स्थित है -- प्रकृतिको अपना स्वरूप मानता है; इसलिये वह
-प्रकृतिसे उत्पन्न हुए सुखदुःख और मोहरूपसे प्रकट गुणोंको मैं सुखी हूँ;
-दुःखी हूँ; मूढ़ हूँ; पण्डित हूँ इस प्रकार मानता हुआ भोगता है अर्थात्
-उनका उपभोग करता है। यद्यपि जन्मका कारण अविद्या है तो भी भोगे जाते हुए
-सुखदुःख और मोहरूप गुणोंमें जो आसक्त हो जाना है -- तद्रूप हो जाना है; वह
-जन्मरूप संसारका प्रधान कारण है। वह जैसी कामनावाला होता है वैसा ही कर्म
-करता है इस श्रुतिसे भी यही बात सिद्ध होती है। इसी बातको भगवान् कहते हैं
-कि गुणोंका सङ्ग ही अर्थात् गुणोंमें जो आसक्ति है वही इस भोक्ता पुरुषके
-अच्छीबुरी योनियोंमें जन्म लेनेका कारण है। अच्छी और बुरी योनियोंका नाम
-सदसत् योनि है; उनमें जन्मोंका होना सदसद्योनिजन्म है; इन भोग्यरूप
-सदसद्योनिजन्मोंका कारण गुणोंका सङ्ग ही है। अथवा संसारपदका अध्याहार करके
-यह अर्थ कर लेना चाहिये कि अच्छी औरबुरी योनियोंमें जन्म लेकर गुणोंका सङ्ग
-करना ही इस संसारका कारण है। देवादि योनियाँ सत् योनि हैं और पशु आदि
-योनियाँ असत् योनि हैं। प्रकरणकी सामर्थ्यसे मनुष्ययोनियोंको भी सत् असत्
-योनियाँ माननेमें ( किसी प्रकारका ) विरोध नहीं समझना चाहिये। कहनेका
-तात्पर्य यह है कि प्रकृतिमें स्थित होनारूप अविद्या और गुणोंका सङ्ग --
-आसक्ति ये ही दोनों संसारके कारण हैं और वे छोड़नेके लिये ही बतलाये गये
-हैं। गीताशास्त्रमें इनकी निवृत्तिके साधन संन्यासके सहित ज्ञान और वैराग्य
-प्रसिद्ध हैं। वह क्षेत्रक्षेत्रज्ञविषयक ज्ञान पहले बतलाया ही गया है। साथ
-ही ( न सत्तन्नासदुच्यते इत्यादि कथनसे ) अन्यों ( धर्मों ) का निषेध करके
-और ( सर्वतः पाणिपादम् इत्यादि कथनसे ) अनात्म धर्मोंका अध्यारोप करके
-ज्ञेयके स्वरूपका भी यज्ज्ञात्वामृतमश्नुते आदि वचनोंसे प्रतिपादन किया गया
-है।
+॥13.22॥ यह जो कहा कि सुखदुःखोंका भोक्तृत्व ही पुरुषका संसारित्व है; सो वह उसमें किस कारणसे है यह बतलाते हैं --, क्योंकि पुरुष -- जीवात्मा प्रकृतिमें स्थित है अर्थात् कार्य और करणके रूपमें परिणत हुई अविद्यारूपा प्रकृतिमें स्थित है -- प्रकृतिको अपना स्वरूप मानता है; इसलिये वह प्रकृतिसे उत्पन्न हुए सुखदुःख और मोहरूपसे प्रकट गुणोंको मैं सुखी हूँ; दुःखी हूँ; मूढ़ हूँ; पण्डित हूँ इस प्रकार मानता हुआ भोगता है अर्थात् उनका उपभोग करता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.21॥ श्लोकान्तरं प्रश्नोत्तरत्वेनावतारयति -- **यदिति।** निमित्तं
-वक्तुमादौ संसारित्वमस्याविद्यैक्याध्यासादित्याह -- **पुरुष इति।**
-यस्मात्प्रकृतिमात्मत्वेन गतस्तस्माद्भुङ्क्त इति योजना। गुणविषयं
-भोगमभिनयति -- **सुखीति।** अविद्याया भोगहेतुत्वात्किं
-कारणान्वेषणयेत्याशङ्क्याह -- **सत्यमपीति।** सङ्गस्य जन्मादौ संसारे
-प्रधानहेतुत्वे मानमाह -- **स यथेति।** उक्तेऽर्थे द्वितीयार्धमवतार्य
-व्याचष्टे -- **तदेतदित्यादिना।** साध्याहारं योजनान्तरमाह -- **अथवेति।**
-सदसद्योनीर्विविच्य व्याचष्टे -- **सद्योनय इति।**
-योनिद्वयनिर्देशान्मध्यवर्तिन्यो मनुष्ययोनयोऽपि ध्वनिता इत्याह --
-**सामर्थ्यादिति।** सङ्गस्य संसारकारणत्वे
-नाविद्यायास्तत्कारणत्वमेकस्मादेव हेतोस्तदुपपत्तेरित्याशङ्क्याह --
-**एतदिति।** अविद्योपादानं सङ्गो निमित्तमित्युभयोरपि कारणत्वं
-सिध्यतीत्यर्थः। द्विविधहेतूक्तेर्विवक्षितं फलमाह -- **तच्चेति।**
-सासङ्गस्याज्ञानस्य स्वतोऽनिवृत्तेस्तन्निवर्तकं वाच्यमित्याशङ्क्याह --
-**अस्येति।** वैराग्ये सति संन्यासस्तत्पूर्वकं च ज्ञानं
-सासङ्गाज्ञाननिवर्तकमित्यर्थः। उक्ते ज्ञाने मानमाह -- **गीतेति।**
-अध्यायादौ चोक्तं ज्ञानमुदाहृतमित्याह -- **तच्चेति।** तदेव ज्ञानं
-यज्ज्ञात्वेत्यादिना न सत्तन्नासदित्यन्तेनान्यनिषेधेन
-सर्वतःपाणिपादमित्यादिना चातद्धर्माध्यासेनोक्तमित्याह --
-**यज्ज्ञात्वेति।**
+॥13.21॥ श्लोकान्तरं प्रश्नोत्तरत्वेनावतारयति -- **यदिति।** निमित्तं वक्तुमादौ संसारित्वमस्याविद्यैक्याध्यासादित्याह -- **पुरुष इति।** यस्मात्प्रकृतिमात्मत्वेन गतस्तस्माद्भुङ्क्त इति योजना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩ् ऎऩिल् पुरुषऩ् (जीवात्मा) पोक्त्ता। पिरक्रुदियिल् इरुक्किऱदु ऎऩ्ऱाल् पुरुषऩ् कारिय, करण (तेहेन्दिरिय) रूबमाग परिणमित्त अवित्यारूबमाऩ पिरक्रुदियिल् इरुन्दु कॊण्डु अदै तऩ् सॊरूबमाग निऩैक्किऱाऩ्। आगैयाल् अऩुबविक्किऩ्ऱाऩ् ऎऩ्बदु पॊरुळ्। प्रक्रुदियिऩाल् उण्डाऩ सुग, तुक्क मोहङ्गळाग वॆळिप्पट्ट कुणङ्गळै वैत्तु नाऩ् सुगि, नाऩ् तुक्कि, नाऩ् मूडऩ्, नाऩ् पण्डिदऩ् ऎऩ्ऱु निऩैक्किऱाऩ्।
+
+</details>
+
+</details>
+
+  
+**प्रकृतिजान्** प्रकृतितः जातान् सुख-दुःख-मोहाकाराभिव्यक्तान् **गुणान्** सुखी; दुःखी; मूढः; पण्डितः अहम् इत्य्-एवम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+गुणविषयं भोगमभिनयति -- **सुखीति।**
+
+</details>
+
+</details>
+
+  
+सत्याम् अपि अविद्यायां सुख-दुःख-मोहेषु गुणेषु भुज्यमानेषु  
+यः सङ्गः आत्मभावः संसारस्य सः प्रधानं कारणं जन्मनः; सः यथा-कामो भवति तत्क्रतुर्भवति (बृह॰ उ॰ 4।4।5) इत्यादि-श्रुतेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That very fact is stated here: Gunasangah, contact with the alities; is karanam, the cause; asya, of its, the soul's, the experiencer's; sad-asad-yoni-janmasu, births in good and evil wombs. Self-identification with the alities is the cause of the experience of births in good and evil wombs.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यद्यपि जन्मका कारण अविद्या है तो भी भोगे जाते हुए सुखदुःख और मोहरूप गुणोंमें जो आसक्त हो जाना है -- तद्रूप हो जाना है; वह जन्मरूप संसारका प्रधान कारण है। वह जैसी कामनावाला होता है वैसा ही कर्म करता है इस श्रुतिसे भी यही बात सिद्ध होती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अविद्याया भोगहेतुत्वात्किं कारणान्वेषणयेत्याशङ्क्याह -- **सत्यमपीति।** सङ्गस्य जन्मादौ संसारे प्रधानहेतुत्वे मानमाह -- **स यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऐऩ्मत्तिऱ्कु (पिऱप्पिऱ्कु)क् कारणम् अवित्यैयाय् इरुन् दालुम् सुगम्, तुक्कम्, मोहम् मुदलिय कुणङ्गळागिय पोक्य वस्तुक्कळै आत्मबावत्तुडऩ् सम्बन्दम् कॊळ्वदे संसारत् तिऱ्कु मुक्किय कारणम् (“स यदागामो पवदि तत्क्रुदुर्बवदि” = ऎप्पॊऴुदु आसै एऱ्पडुगिऱदो अप्पॊऴुदु अदऱ्काग कर्मत्तै सॆय्बवऩागिऱाऩ्) ऎऩ्बदु मुदलिय सुरुदिगळाल् अऱियप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+तद् एतत् आह -- **कारणं** हेतुः **गुण-सङ्गः** गुणेषु सङ्गः **  
+अस्य** पुरुषस्य भोक्तुः **सदसद्-योनिजन्मसु;** सत्यश् च असत्यश् च योनयः सदसद्योनयः तासु सदसद्योनिषु जन्मानि  
+सदसद्-योनि-जन्मानि; तेषु सदसद्-योनिजन्मसु विषय-भूतेषु कारणं गुण-सङ्गः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसी बातको भगवान् कहते हैं कि गुणोंका सङ्ग ही अर्थात् गुणोंमें जो आसक्ति है वही इस भोक्ता पुरुषके अच्छीबुरी योनियोंमें जन्म लेनेका कारण है। अच्छी और बुरी योनियोंका नाम सदसत् योनि है; उनमें जन्मोंका होना सदसद्योनिजन्म है; इन भोग्यरूप सदसद्योनिजन्मोंका कारण गुणोंका सङ्ग ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तेऽर्थे द्वितीयार्धमवतार्य व्याचष्टे -- **तदेतदित्यादिना।** साध्याहारं योजनान्तरमाह -- **अथवेति।** सदसद्योनीर्विविच्य व्याचष्टे -- **सद्योनय इति।** योनिद्वयनिर्देशान्मध्यवर्तिन्यो मनुष्ययोनयोऽपि ध्वनिता इत्याह -- **सामर्थ्यादिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द इदैक् कुऱित्तुक् कूऱुगिऱार्। पोक्तावागिय पुरुषऩुक्कु कुणङ्गळिऩ् मीदुळ्ळ अबिमाऩमे उऩ्ऩदमाऩ पिऱविगळो, कीऴ्दरमाऩ पिऱविगळो ऎडुप्पदऱ्कुक् कारणमागुम्।
+
+उऩ्ऩदमाऩ, अल्लदु कीऴ्त्तरमाऩ पिऱविगळै सदसत् योऩि ऎऩ्गिऱोम्। (सदसत् पिऱविगळ्) इन्द पोगरूबमाऩ सत् असत् पिऱप्पुगळुक्कु कुणङ्गळुडऩ् (सुग, तुक्क, मोह मुदलिय वैगळुडऩ्) पुरुषऩुडैय सम्बन्दमे कारणम्।
+
+</details>
+
+</details>
+
+  
+अथवा; सदसद्-योनिजन्मसु अस्य संसारस्य कारणं गुण-सङ्गः  
+इति संसार-पदम् अध्याहार्यम्।   
+सद्योनयः देवादि-योनयः असद्-योनयः पश्वादि-योनयः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or the meaning is, 'Self-identification with the alities is the cause or its worldly existence through birth in good and evil wombs,' where the words 'of worldly existence' have to be supplied. The good wombs are he wombs of gods and others; evil wombs are the wombs of gods and others; evil wombs are the wombs of beasts etc. From the force of the context it is to be understood that there is no contradiction in including even human wombs among 'good and evil wombs'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा संसारपदका अध्याहार करके यह अर्थ कर लेना चाहिये कि अच्छी औरबुरी योनियोंमें जन्म लेकर गुणोंका सङ्ग करना ही इस संसारका कारण है। देवादि योनियाँ सत् योनि हैं और पशु आदि योनियाँ असत् योनि हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सङ्गस्य संसारकारणत्वे नाविद्यायास्तत्कारणत्वमेकस्मादेव हेतोस्तदुपपत्तेरित्याशङ्क्याह -- **एतदिति।** अविद्योपादानं सङ्गो निमित्तमित्युभयोरपि कारणत्वं सिध्यतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु नल्ल पिऱविगळ्, तीय पिऱविगळ् ऎडुक्कुम् विषयत् तिल् कुणङ्गळिडत्तिल् उळ्ळ सम्बन्दमाऩदु संसारत्तिऱ्कुक् कारणमागुम्।
+
+नल्ल पिऱविगळ् तेवादि पिऱप्पुगळ्, तीय पिऱविगळ् पसु मुद लिय पिऱप्पुगळ् आगुम्। इन्द पिरगरणत्तिऩ् सामर्त्तियत्ताल् मऩिदप् पिऱप्पुगळिलुम्, तीय, नल्ल पिऱप्पुगळ् इरुक्किऩ्ऱऩ ऎऩ्ऱु ऎडुत्तुक्कॊळ्वदिल् विरोदमिल्लै ऎऩ्ऱु अऱिन्दुगॊळ्ळ वेण्डुम्।
+
+</details>
+
+</details>
+
+  
+सामर्थ्यात् सदसद्योनयः मनुष्ययोनयो ऽपि अविरुद्धाः द्रष्टव्याः॥   
+एतत् उक्तं भवति -- प्रकृति-स्थत्वाख्या अविद्या; गुणेषु च सङ्गः कामः; संसारस्य कारणम् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It amounts to saying that ignorance-called 'being seated in Nature'-and the contact with. i.e. the desire for, the alities are the causes of worldly existence. And this is said so that they can be avoided.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रकरणकी सामर्थ्यसे मनुष्ययोनियोंको भी सत् असत् योनियाँ माननेमें ( किसी प्रकारका ) विरोध नहीं समझना चाहिये। कहनेका तात्पर्य यह है कि प्रकृतिमें स्थित होनारूप अविद्या और गुणोंका सङ्ग -- आसक्ति ये ही दोनों संसारके कारण हैं और वे छोड़नेके लिये ही बतलाये गये हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+प्रक्रुदियिल् इरुप्पदु अवित्या। मेलुम् कुणङ्गळिल् उळ्ळ सम्बन्दम् (पऱ्ऱु) आऩदु। काममागुम्। इन्द अवित्यैयुम् काममुम् संसारत्तिऱ्कुक् कारणमागुम्। अवै इरण्डैयुम् नीक् कुवदऱ्कागक् कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+तच् च परिवर्जनाय उच्यते।   
+अस्य च निवृत्ति-कारणं ज्ञान–वैराग्ये  
+ससंन्यासे गीताशास्त्रे प्रसिद्धम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And in the scripture Gita it is a well-known fact that knowledge and dispassion, accompanied with renunciation, are the causes of removing this (ignorance and self-identification with the alities).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+गीताशास्त्रमें इनकी निवृत्तिके साधन संन्यासके सहित ज्ञान और वैराग्य प्रसिद्ध हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+द्विविधहेतूक्तेर्विवक्षितं फलमाह -- **तच्चेति।** सासङ्गस्याज्ञानस्य स्वतोऽनिवृत्तेस्तन्निवर्तकं वाच्यमित्याशङ्क्याह -- **अस्येति।** वैराग्ये सति संन्यासस्तत्पूर्वकं च ज्ञानं सासङ्गाज्ञाननिवर्तकमित्यर्थः। उक्ते ज्ञाने मानमाह -- **गीतेति।** अध्यायादौ चोक्तं ज्ञानमुदाहृतमित्याह -- **तच्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कीदा सास्तिरत्तिल् ञाऩवैराक्कियत्तिऩुडऩ् कूडिय सन्निया समे इवै इरण्डिऩ् (अवित्यै, कामम्) नीक्कत्तिऱ्कु कारणम् ऎऩ्बदु पिरसित्तमागुम्।
+
+</details>
+
+</details>
+
+  
+तच् च ज्ञानं पुरस्तात् उपन्यस्तं क्षेत्र-क्षेत्रज्ञ-विषयम् यज्ज्ञात्वामृतम् अश्नुते इति।   
+उक्तं च अन्यापोहेन अतद्-धर्माध्यारोपेण च॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That knowledge about the field and the Knower of the field, too, has been presented earlier. This has also been said in, '…by realizing which one attains Immortality' (12), etc., through the process of refutation of elements alien (to the Self) and superimposition of alities belonging to others (that are not the Self). \[Verse 12 deals with the refutation of alien elements, and vere 13 with the superimposition of alities belonging to others.\] A direct presentation is again being made of that (knowledge) itself:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह क्षेत्रक्षेत्रज्ञविषयक ज्ञान पहले बतलाया ही गया है। साथ ही ( न सत्तन्नासदुच्यते इत्यादि कथनसे ) अन्यों ( धर्मों ) का निषेध करके और ( सर्वतः पाणिपादम् इत्यादि कथनसे ) अनात्म धर्मोंका अध्यारोप करके ज्ञेयके स्वरूपका भी यज्ज्ञात्वामृतमश्नुते आदि वचनोंसे प्रतिपादन किया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तदेव ज्ञानं यज्ज्ञात्वेत्यादिना न सत्तन्नासदित्यन्तेनान्यनिषेधेन सर्वतःपाणिपादमित्यादिना चातद्धर्माध्यासेनोक्तमित्याह -- **यज्ज्ञात्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द क्षेत्तिर क्षेत्तिरक्ञ विषय ञाऩमाऩदु मुऩ्बे उबदेसिक्कप्पट्टदु। मऱ्ऱ तर्मङ्गळै विलक्कियुम् अनात्म तर् मङ्गळै अदऩिडत्तिल् आरोबित्तुम् ऎव्वाऱॆऩिल् ऎङ्गुम् काल्गळुम् कैगळुम् ऎऩ्ऱु, "यत्ञात्तुवा अम्रुदमच्ऩुदे” = ऎदै अऱिन्दु अम्रुदत्तै अडैवाऩ् ऎऩ्ऱु कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+तस्यैव पुनः साक्षात् निर्देशः क्रियते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदैये मऱुबडियुम् कुऱिप्पिट्टु उणर्त्तुगिऱार्-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.22॥ ननु यथा बौद्धं कर्तृत्वं पुंस्यारोप्यते एवं पौंस्नं भोक्तृत्वं
-बुद्धा-वस्त्व् इत्येतं भ्रमं वारयति -- **पुरुष इति।** हि प्रसिद्धम्।
-प्रकृतिस्थः देहेन्द्रिय-मनः-संघातम् अध्यारूढस्  
-तत्-तादात्म्यं गत इत्य् अर्थः।
-प्रकृतिजान् सुख-दुःख-मोहात्मकान् गुणान् भुङ्क्ते उपलभते।  
-यदा तु
-सुप्ति-समाधिमूर्च्छादौ प्रकृति-स्थत्वं नास्ति तदा न,सुखादीनुपलभते
-तेनोपाधिगतान्येव सुखादीनि तद् अभावेन प्रतीयन्त इति सिद्धम्।
-श्रुतिर् अपि आत्मेन्द्रिय-मनो-युक्तं भोक्तेत्याहुर्मनीषिणः
-इतीन्द्रिय-मनो-योगादेवात्मनि भोक्तृत्वं दर्शयन्ति शुद्धस्य केवलस्य
-भोक्तृत्वं नास्तीति दर्शयति।  
-कुतस्तर्ह्यभोक्तुर् अप्यस्य प्राकृतो बन्ध इति
-तत्राह -- **कारणम् इति।** अस्य पुरुषस्य सदसद्-योनिजन्मसु तत्र
-सद्योनि-जन्मानो देवाः; असद्-योनि-जन्म-भाजस्तिर्यञ्चः स्थावराश् च।
-सदसद्-योनि-जन्मानो मनुष्याः।  
-एतेषु त्रिष्वपि जन्मसु प्राप्येषु अस्य पुंसो
-गुण-सङ्गः सुखादिष्वभिष्वङ्गः कारणं हेतुः।  
-तथा हि सात्विका देवा भवन्ति
-राजसा मनुष्यास्तामसाश् च पशवस्तेषां तत् तद् योनि-प्राप्तौ तद् गुण-प्राधान्यम् एव
-कारणम्।  
+॥13.22॥ ननु यथा बौद्धं कर्तृत्वं पुंस्यारोप्यते एवं पौंस्नं भोक्तृत्वं बुद्धा-वस्त्व् इत्येतं भ्रमं वारयति -- **पुरुष इति।** हि प्रसिद्धम्। प्रकृतिस्थः देहेन्द्रिय-मनः-संघातम् अध्यारूढस्  
+तत्-तादात्म्यं गत इत्य् अर्थः। प्रकृतिजान् सुख-दुःख-मोहात्मकान् गुणान् भुङ्क्ते उपलभते।  
+यदा तु सुप्ति-समाधिमूर्च्छादौ प्रकृति-स्थत्वं नास्ति तदा न,सुखादीनुपलभते तेनोपाधिगतान्येव सुखादीनि तद् अभावेन प्रतीयन्त इति सिद्धम्। श्रुतिर् अपि आत्मेन्द्रिय-मनो-युक्तं भोक्तेत्याहुर्मनीषिणः इतीन्द्रिय-मनो-योगादेवात्मनि भोक्तृत्वं दर्शयन्ति शुद्धस्य केवलस्य भोक्तृत्वं नास्तीति दर्शयति।  
+कुतस्तर्ह्यभोक्तुर् अप्यस्य प्राकृतो बन्ध इति तत्राह -- **कारणम् इति।** अस्य पुरुषस्य सदसद्-योनिजन्मसु तत्र सद्योनि-जन्मानो देवाः; असद्-योनि-जन्म-भाजस्तिर्यञ्चः स्थावराश् च। सदसद्-योनि-जन्मानो मनुष्याः।  
+एतेषु त्रिष्वपि जन्मसु प्राप्येषु अस्य पुंसो गुण-सङ्गः सुखादिष्वभिष्वङ्गः कारणं हेतुः।  
+तथा हि सात्विका देवा भवन्ति राजसा मनुष्यास्तामसाश् च पशवस्तेषां तत् तद् योनि-प्राप्तौ तद् गुण-प्राधान्यम् एव कारणम्।  
 वक्ष्यति चऊर्ध्वं गच्छन्ति सत्वस्थाः इत्यादि।  
-यद् वा प्रकृतिस्थो
-विद्वानविद्वान् वा गुणान्भुङ्क्ते।  
-पश्वादिभिश् चाविशेषात् इति न्यायात्।
-तत् किं विद्वानिवा विद्वान् अपि कुतो न मुच्यते अविद्वान् इव विद्वान् वा कुतो न
-बध्यत इत्य् आशङ्क्याह -- **कारणम् इति।** गुणेषु देहेन्द्रिय-विषयेषु सङ्गः
-अहम् इदं ममेदमित्य् अभिनिवेशः स एव जन्म-कारणम्।  
-विदुषां तु तद् अभावान्न जन्म।
-समाने ऽपि देह-संबन्धे यदा यक्षो देहाभिमानं धत्ते तदा स एव देह-पीडया पीड्यते
-न तु देह-पतिर् जीवः।  
-यदा त्वयं देहाभिमानं धत्ते तदा नेतर इति प्रसिद्धम्।
-सङ्गस्य बन्धकत्वं न तु सांनिध्य-मात्रं बन्धकम्।  
-अतो विद्वद्-अविदुषोः
-समाने ऽपि देह-संबन्धे सङ्ग तद् अभाव-कृतो महान् विशेष इति भावः।
+यद् वा प्रकृतिस्थो विद्वानविद्वान् वा गुणान्भुङ्क्ते।  
+पश्वादिभिश् चाविशेषात् इति न्यायात्। तत् किं विद्वानिवा विद्वान् अपि कुतो न मुच्यते अविद्वान् इव विद्वान् वा कुतो न बध्यत इत्य् आशङ्क्याह -- **कारणम् इति।** गुणेषु देहेन्द्रिय-विषयेषु सङ्गः अहम् इदं ममेदमित्य् अभिनिवेशः स एव जन्म-कारणम्।  
+विदुषां तु तद् अभावान्न जन्म। समाने ऽपि देह-संबन्धे यदा यक्षो देहाभिमानं धत्ते तदा स एव देह-पीडया पीड्यते न तु देह-पतिर् जीवः।  
+यदा त्वयं देहाभिमानं धत्ते तदा नेतर इति प्रसिद्धम्। सङ्गस्य बन्धकत्वं न तु सांनिध्य-मात्रं बन्धकम्।  
+अतो विद्वद्-अविदुषोः समाने ऽपि देह-संबन्धे सङ्ग तद् अभाव-कृतो महान् विशेष इति भावः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥13.22॥ पुरुषस्य सुख-दुःख-भोक्तृत्व-लक्षण-संसारित्वं किं-निमित्तम् इति चेत्
-अविद्यैक्याध्यासनिमित्तमित्याह -- पुरुष इति।  
-हि यस्मात् पुरुषो
-प्रकृताव-विद्या-लक्षणायां स्थितस् तद् ऐक्याध्यासं प्राप्तस् तस्मात् सुखी दुःखी
-मूढः पण्डितोऽहमित्य्-एवं प्रकृते जातान् सुख-दुःख-मोहाकाराभिव्यक्तान्
-गुणान् सत्त्वादीन् भुङ्क्ते उपलभते।  
-प्रकृति-स्थस्तत्कार्ये देहे
-तादात्म्येन स्थित इति त्वाचार्यैः
-देहतादात्म्यस्याप्यविद्यातादात्म्याध्यासायत्तत्वं मुख्यार्थत्यागापत्तिं
-चाभिप्रेत्य न व्याख्यातम्।  
-भोक्तृत्व-लक्षणे संसारित्वे प्रकृति-स्थत्वं
-कारणम् उक्त्वा जन्मनः प्रधानं कारणम् आह -- कारणाम् इति।  
-अस्य पुरुषस्य भोक्तुः
-सत्यश्चासत्यश् च योनयः सद्योनयो देवादि-योनयः असद्-योनयः पश्वादि-योनयः।
-योनि-द्वय-निर्देश-सामर्थ्यान् मध्य-वर्तिन्यः सदसद्योनयो मनुष्ययोनयोपि
-द्रष्टव्याः।  
-तासु जन्मानि तेषु विषय-भूतेषु गुणेषु गुण-सङ्गः गुणेषु
-सुख-दुःख-मोहात्मकेषु विषयेषु भूज्यमानेषु यस्तादात्म्य-भाव आसीक्तिर्वा स एव
-सत्यायामप्यविद्यायां प्रधानं कारणम् इत्यर्थः।  
-स यथा-कामो भवति तत्कतुर्भवति
-यत्कतुर्भवति तत्कर्म कुरुते यत् कर्म कुरुते तद् अभिसंपद्यते इति श्रुतेः।
-सदसद्-योनि-जन्मनस् तस्य संसारस्य गुण-सङ्गः कारणम् इति संसार-पदम् अध्याहृत्य वा
-व्याख्यायेयम्।  
-गुण-सङ्गः सत्त्व-रजस्-तमो-गुणात्मक-प्रकृति-तादात्म्याभिमान इति
-तु प्रकृतिमात्मत्वेन गतः प्रकृतिस्थ इत्य्-अनेन
-पौररुक्त्यमभिप्रेत्य्-आचार्यैर् न व्याख्यातम्।  
-गुणैः
-शुभाशुभ-कर्म-कारिभिर् इन्द्रियैः सङ्गस्य विषय-सङ्गाधीनत्वम् अभिप्रेत्य न
-प्रदर्शितम्।  
+॥13.22॥ पुरुषस्य सुख-दुःख-भोक्तृत्व-लक्षण-संसारित्वं किं-निमित्तम् इति चेत् अविद्यैक्याध्यासनिमित्तमित्याह -- पुरुष इति।  
+हि यस्मात् पुरुषो प्रकृताव-विद्या-लक्षणायां स्थितस् तद् ऐक्याध्यासं प्राप्तस् तस्मात् सुखी दुःखी मूढः पण्डितोऽहमित्य्-एवं प्रकृते जातान् सुख-दुःख-मोहाकाराभिव्यक्तान् गुणान् सत्त्वादीन् भुङ्क्ते उपलभते।  
+प्रकृति-स्थस्तत्कार्ये देहे तादात्म्येन स्थित इति त्वाचार्यैः देहतादात्म्यस्याप्यविद्यातादात्म्याध्यासायत्तत्वं मुख्यार्थत्यागापत्तिं चाभिप्रेत्य न व्याख्यातम्।  
+भोक्तृत्व-लक्षणे संसारित्वे प्रकृति-स्थत्वं कारणम् उक्त्वा जन्मनः प्रधानं कारणम् आह -- कारणाम् इति।  
+अस्य पुरुषस्य भोक्तुः सत्यश्चासत्यश् च योनयः सद्योनयो देवादि-योनयः असद्-योनयः पश्वादि-योनयः। योनि-द्वय-निर्देश-सामर्थ्यान् मध्य-वर्तिन्यः सदसद्योनयो मनुष्ययोनयोपि द्रष्टव्याः।  
+तासु जन्मानि तेषु विषय-भूतेषु गुणेषु गुण-सङ्गः गुणेषु सुख-दुःख-मोहात्मकेषु विषयेषु भूज्यमानेषु यस्तादात्म्य-भाव आसीक्तिर्वा स एव सत्यायामप्यविद्यायां प्रधानं कारणम् इत्यर्थः।  
+स यथा-कामो भवति तत्कतुर्भवति यत्कतुर्भवति तत्कर्म कुरुते यत् कर्म कुरुते तद् अभिसंपद्यते इति श्रुतेः। सदसद्-योनि-जन्मनस् तस्य संसारस्य गुण-सङ्गः कारणम् इति संसार-पदम् अध्याहृत्य वा व्याख्यायेयम्।  
+गुण-सङ्गः सत्त्व-रजस्-तमो-गुणात्मक-प्रकृति-तादात्म्याभिमान इति तु प्रकृतिमात्मत्वेन गतः प्रकृतिस्थ इत्य्-अनेन पौररुक्त्यमभिप्रेत्य्-आचार्यैर् न व्याख्यातम्।  
+गुणैः शुभाशुभ-कर्म-कारिभिर् इन्द्रियैः सङ्गस्य विषय-सङ्गाधीनत्वम् अभिप्रेत्य न प्रदर्शितम्।  
 इन्द्रियेभ्यः परा ह्यर्था इति श्रुतेः।  
-अन्ये तु यद् वा
-प्रकृतिस्थो विद्वान् वा गुणान् भुङ्क्ते।  
-पश्वादिभिश् चाविशेषाद् इति न्यायात्।
-तत् किं विद्वानिवा विद्वान् अपि कुतो न मुच्यते।  
-अविद्वान् इव विद्वान् अपि कुतो न
-बध्यत इत्य् आशङ्क्याह -- कारणम् इति।  
-गुणेषु देहेन्द्रिय-विषयेषु सङ्गः अहम् इदं
-ममेदमित्य् अभिनिवेशः स एव जन्म कारणं विदुषां तु तद् अभावान्न जन्म।  
-समाने ऽपि
-देह-संबन्धे यदा यक्षो देहाभिमानं धत्ते तदा स एव देह-पीडया पीड्यते न तु
-देह-पतिर् जीवः।  
+अन्ये तु यद् वा प्रकृतिस्थो विद्वान् वा गुणान् भुङ्क्ते।  
+पश्वादिभिश् चाविशेषाद् इति न्यायात्। तत् किं विद्वानिवा विद्वान् अपि कुतो न मुच्यते।  
+अविद्वान् इव विद्वान् अपि कुतो न बध्यत इत्य् आशङ्क्याह -- कारणम् इति।  
+गुणेषु देहेन्द्रिय-विषयेषु सङ्गः अहम् इदं ममेदमित्य् अभिनिवेशः स एव जन्म कारणं विदुषां तु तद् अभावान्न जन्म।  
+समाने ऽपि देह-संबन्धे यदा यक्षो देहाभिमानं धत्ते तदा स एव देह-पीडया पीड्यते न तु देह-पतिर् जीवः।  
 यदात्वयं देहाभिमानं धत्ते तदा नेतर इति प्रसिद्धम्।  
-सङ्गस्य
-बन्धकत्वं न तु सांनिध्य-मात्रं बन्धकं अतो विद्वदविदुषो समानेपि देह-संबन्धे
-संग तद् अभाव-कृतो महाविशेष इति भाव इति वर्णयन्ति।  
-भाष्यकारैस् तु प्रकृतिं
-पुरुषं चैव विद्य्धनादी उभावपीत्य्-उपक्रमानुरोधेन
-पुरुष-शब्दार्थ-प्रदर्शन-सामञ्जस्यभिप्रेत्यामर्थो न प्रदर्शितः।
+सङ्गस्य बन्धकत्वं न तु सांनिध्य-मात्रं बन्धकं अतो विद्वदविदुषो समानेपि देह-संबन्धे संग तद् अभाव-कृतो महाविशेष इति भाव इति वर्णयन्ति।  
+भाष्यकारैस् तु प्रकृतिं पुरुषं चैव विद्य्धनादी उभावपीत्य्-उपक्रमानुरोधेन पुरुष-शब्दार्थ-प्रदर्शन-सामञ्जस्यभिप्रेत्यामर्थो न प्रदर्शितः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.22॥ यत्पुरुषस्य सुख-दुःखभोक्तृत्वं संसारित्वमित्युक्तं तस्य किं
-निमित्तमित्युच्यते -- पुरुष इति।  
-प्रकृतिर् माया तां मिथ्यैव
-तादात्म्येनोपगतः प्रकृतिस्थो हि एव पुरुषो भुङ्क्ते उपलभते
-प्रकृतिजान्गुणान्।  
-अतः प्रकृतिजगुणोपलम्भहेतुषु सद्-असद्-योनिजन्मसु सद्योनयो
-देवाद्यास्तेषु हि सात्त्विकमिष्टं फलं भुज्यते; असद्-योनयः पश्वाद्यास्तेषु
-हि ताम-समनिष्टं फलं भुज्यते; सद्-असद्योनयो धर्माधर्म-मिश्रत्वाद् ब्राह्मणाद्या
-मनुष्यास्तेषु हि राजसं मिश्रं फलं भुज्यते।  
-अतस्तत्रास्य पुरुषस्य
-गुणसङ्गः सत्त्व-रजस्-तमो-गुणात्मक प्रकृति-तादात्म्याभिमान एव कारणं न
-त्वसङ्गस्य तस्य स्वतः संसार इत्य् अर्थः।  
-अथवा गुण-सङ्गो गुणेषु शब्दादिषु
-सुख-दुःख-मोहात्मकेषु सङ्गो ऽभिलाषः काम इति यावत्।  
-स एवास्य सदसद्-योनिजन्मसु
-कारणम्।  
-स यथा-कामो भवति तत्-क्रतुर्-भवति यत्क्रतुर्भवति तत्कर्म कुरुते
-यत् कर्म कुरुते तद् अभिसंपद्यते इति श्रुतेः।  
-अस्मिन्नपि पक्षे मूल-कारणत्वेन
-प्रकृतितादात्म्याभिमानो द्रष्टव्यः।
+॥13.22॥ यत्पुरुषस्य सुख-दुःखभोक्तृत्वं संसारित्वमित्युक्तं तस्य किं निमित्तमित्युच्यते -- पुरुष इति।  
+प्रकृतिर् माया तां मिथ्यैव तादात्म्येनोपगतः प्रकृतिस्थो हि एव पुरुषो भुङ्क्ते उपलभते प्रकृतिजान्गुणान्।  
+अतः प्रकृतिजगुणोपलम्भहेतुषु सद्-असद्-योनिजन्मसु सद्योनयो देवाद्यास्तेषु हि सात्त्विकमिष्टं फलं भुज्यते; असद्-योनयः पश्वाद्यास्तेषु हि ताम-समनिष्टं फलं भुज्यते; सद्-असद्योनयो धर्माधर्म-मिश्रत्वाद् ब्राह्मणाद्या मनुष्यास्तेषु हि राजसं मिश्रं फलं भुज्यते।  
+अतस्तत्रास्य पुरुषस्य गुणसङ्गः सत्त्व-रजस्-तमो-गुणात्मक प्रकृति-तादात्म्याभिमान एव कारणं न त्वसङ्गस्य तस्य स्वतः संसार इत्य् अर्थः।  
+अथवा गुण-सङ्गो गुणेषु शब्दादिषु सुख-दुःख-मोहात्मकेषु सङ्गो ऽभिलाषः काम इति यावत्।  
+स एवास्य सदसद्-योनिजन्मसु कारणम्।  
+स यथा-कामो भवति तत्-क्रतुर्-भवति यत्क्रतुर्भवति तत्कर्म कुरुते यत् कर्म कुरुते तद् अभिसंपद्यते इति श्रुतेः।  
+अस्मिन्नपि पक्षे मूल-कारणत्वेन प्रकृतितादात्म्याभिमानो द्रष्टव्यः।
 </details>
 
 <details><summary>रामरायः - २२</summary>
@@ -604,7 +710,21 @@ belonging to others.\] A direct presentation is again being made of that
 
 <details><summary>Mahadeva Sastri</summary>
 
-Spectator and Permitter, Supporter, Enjoyer, the Great Lord, and also spoken of as the Supreme Self, (is) the Purusha Supreme in this body.
+Purusha,'when seated in Prakṛiti, experiences the qualities born of Prakṛiti. Attachment to the qualities is the cause of his birth in good and evil wombs.
+
+It has been said that Purusha is the saṃsārin as experiencing pleasure and pain. What is this (experiencing of pleasure and pain) due to?—The Lord says:
+
+Because Purusha, the experiencer, is seated in Prakṛiti, in avidyā or nescience,—that is to say, because he identifies himself with the body and the senses which are emanations of Prakṛiti,—he experiences the qualities born of Prakṛiti, manifesting themselves as pleasure, pain and delusion; he thinks, "I am happy, I am miserable, I am deluded, I am wise." Over and above avidyà (the cause of birth), His attachment to (i. e., identification of Himself with) what He experiences,—namely, the qualities of pleasure, pain and delusion, — forms the main cause of Purusha's birth. The śruti says :
+
+"As is his desire, so is his will." (Bri. Up. 4-4-5.) Accordingly the Lord says here :—The experiencer's attachment for qualities leads him to births in good and evil wombs.
+
+Or, the second half of the verse may be construed, by supplying the word 'samsâra,' so as to mean : Attachment for qualities is the cause of His samsàra through births in good and evil wombs.
+
+Good wombs are those of Devas and the like; evil wombs are those of lower animals. We may also add, as implied here—being opposed to no teaching,—the wombs of men which are (partly) good and (partly) evil.
+
+The sense of the passage may be explained as follows : Avidyá,—spoken of as (Purusha's) being 'seated in Prakriti,'—and Káma or attachment for qualities, together constitute the cause of samsâra.[^ms_13_22_1]
+
+[^ms_13_22_1]: Avidyà being the upádána or material cause, and kàma the nimitta or efficient cause.—A
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -656,6 +776,29 @@ Spectator and Permitter, Supporter, Enjoyer, the Great Lord, and also spoken of 
 क्षेत्रज्ञयाथाऽऽत्म्य-वेदनं ज्ञानं तद्ध्येयं क्षेत्रज्ञ-शब्द-वाच्यं ज्ञेयम् इति चोक्तम् ।  
 तादृश-क्षेत्रज्ञस्य स्वयाथाऽऽत्म्याज्ञान-लक्षण–प्रकृति तत्-कार्य-सङ्गात्, संसारित्वं पुनः स्वयाथाऽऽत्म्य्-अज्ञानक-बलित–प्रकृति तत्-कार्य तत्-सङ्गतः स्व-स्वरूपत्वं प्रतिपादयति—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+नित्यत्वेपुनरीश्वरस्य प्रकृत्योः सर्वमेतदुपपन्नं भवेन् । अतः प्रकृतेः पुरुषस्य च अनादित्वं नित्यत्वरूपं श्रुतिसिद्धम् एष्टव्यमेवेत्यभिप्रायः ॥ अत्र केचिद् अन्यथाऽवतरणं कल्पयन्ति । ऽयतश्च यत्ऽ ऽस च यो यत्प्रभावश्चऽ इति व्याख्यातुमाह -प्रकृतिं पुरुषं चैवेति । इति । तदुपेक्ष्यम् । भाष्यविरोधाद् ऽएतत्क्षेत्रं
+
+योनयः, असत्यो योनयोऽसद्योनयः पश्वादियोनयः, सामर्थ्यात् सदसद्योनयो मनुष्ययोनयस्तासु जन्मानि तेषु विषयभूतेषु कारणं प्रधानं कारणम् अस्तीति शेषः । अथवा अस्य पुरुषस्य सदसद्योनिजन्मसु संसारस्य कारणं गुणसङ्ग इति संसारपदमध्याहार्यम् । तथा च श्रुतिः--"स यथाकामो भवति-तत्क्रतुर्भवति यत्क्रतुर्भवति तत्कर्म कुरुते यत्कर्म कुरुते तदभि संपद्यते ।" (बृह.। अवतरणम्-पूर्वश्लोकेन पुरुषस्य संसारित्वे अविद्याया उपादानकारणत्वं गुणसङ्गस्य च निमित्तकारणत्वम् उक्तम् । एतत्कथनम् अविद्यागुणसङ्गयोः परिवर्जनार्थमेव । तत्र ससङ्गस्य अज्ञानस्य निवर्तकम्-वैराग्यपूर्वक-कर्मसंन्यासपूर्वकम् आत्मज्ञानं गीताशास्त्रे प्रसिद्धम् । तच्च मोक्षसाधकम् आत्मज्ञानम् अस्मिन्नध्याये पूर्वत्र अध्यायादौ क्षेत्रक्षेत्रज्ञविषयम् उपन्यस्तम् । (क्षेत्रक्षेत्रज्ञविषयकत्वेन रूपेण परम्परया उपन्यस्तम् इति भावः ।) अपि च तदेव ज्ञानम् ऽयज्ज्ञात्वाऽमृतमश्नुतेऽ (१३।१२) इत्यादिना ऽन सत् तन्नासदुच्यतेऽ (१३।१२) इत्यन्तेन तदन्यापोहेन (तदन्यनिषेधेन) व्याख्यातम् । ऽसर्वतः पाणिपादं तत्ऽ (१३।१३) इत्यादिना च अतद्धर्माऽध्यारोपेण व्याख्यातम् । सम्प्रति तु तस्यैव मोक्षसाधनभूतस्य आत्मज्ञानस्य साक्षान्निर्देशः क्रियते-उपद्रष्टेति । व्याख्या-अस्मिन् प्रत्यक्षे, देहे प्रकृतिपरिणामभूते जीवरूपेण वर्तमानोऽपि पुरुषः परः प्रकृतेर्भिन्न एव, सर्वथा प्रकृतिगुणैर् असंसृष्ट एवास्ति । तत्र हेतवः-यस्माद् अयम् ऽउपद्रष्टाऽ इत्युक्त. श्रुत्या ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हि यस्मात्कारणात्पुरुषः प्रकृतिस्थः प्रकृतिपरिणामभूतदेहतादात्म्याध्यासेन स्थितः सन् प्रकृतिजान्गुणान्सुखदुःखमोहान्भुङ्क्ते । अतोऽस्य पुरुषस्य सुखदुःखमोहहेतुषु सदसद्योनिजन्मसु, सतीषु देवयोनिषु असतीषु पश्चादियोनिषु सदसतीषु धर्माधर्ममिश्रासु मनुष्ययोनिषु च यानि जन्मानि तेषु गुणसङ्गः सत्त्वरजस्तमोगुणात्मकप्रकृतिमयदेहतादात्म्याध्यासरूपः संबन्धः, स एव कारणम् । न त्वसङ्गस्यास्य स्वरूपेण संसारोऽस्ति, ऽआत्मेन्द्रियमनोयुक्तं भोक्तेत्याहुर्मनीषिणःऽ इत्यादिश्रुतेरिति भावः ।  
+एतदेवोपपादयन्पुरुषस्य स्वरूपमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सदसत्यौ सदसतीभ्यां मिश्राः योन्यः सदसद्योन्यः सदसद्योनिषु जन्मानि सदसद्योनिजन्मानि तेषु सदसद्योनिजन्मसु गुणसंगः गुणेषु शुभाशुभेषु कर्मसु संगः गुणबुद्ध्या आसक्तिः गुणसंगः कारणं हेतुः अस्ति । गुणसंगेन शुभाशुभयोनिषु स्वनिष्ठितेषु सत्सु मिथ्याभूतोपि संसारः अस्य प्रतीयत इत्यर्थः ।  
+एवं प्रकृतिपुरुषविवेकज्ञाने किं फलं इत्यत आह । य एवमिति । यः साधनसंपन्नः यतिः एवं उक्तलक्षणं पुरुषं चेत्यपरं गुणैः सह सुखदुःखादिविकारैः सह प्रकृतिं देहद्वयात्मिकां वेत्ति विविक्तत्वेन जानाति सः यतिः सर्वथा विध्युल्लंघनेन अस्मिन् देहे वर्त्तमानः सन्नपि प्रारब्धकर्मणि क्षीणे सति भूयः पुनः नाभिजायते नोत्पद्यते । मुक्तो भवतीत्यर्थः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+पुरुषः प्रकृतिस्थो हि ।
 </details>
 </details>
 
@@ -674,21 +817,76 @@ Spectator and Permitter, Supporter, Enjoyer, the Great Lord, and also spoken of 
 ॥13.22॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+बाधकमित्युच्यते । न चात्मनोऽविद्यात्वं प्रामाणिकं, येन युक्त्या दुर्घटत्वमबाधकं स्यादित्यत आह ॥ अतीति ॥ नात्मनोऽविद्यात्वमप्रामाणिकम् । किञ्चिच्चेतनं किञ्चिदचेतनमित्यङ्गीकारे गौरवप्राप्तेः । सर्वस्याचेतनत्वाङ्गीकृतेरेव ज्यायस्त्वमिति युक्तिसिद्धत्वादिति भावः । न केवलं प्रामाणिके युक्त्या दुर्घटत्वमबाधकम् । किन्तु यदङ्गीकारे प्रमाणाविरोधस्तत्रैव । आत्मनोऽविद्यात्वं प्रमाणविरुद्धमतो युक्त्या विरुद्धत्वं तत्र बाधकमेवेत्यत आह॥ न चेति ॥ अत्मनोऽविद्यात्वं वदतां प्रतिपक्षिणामुक्तरीत्या न कोऽपि प्रमाणविरोधोऽस्तीति भावः । नन्वेवमनुभवबलेन कार्यकारणसम्बन्धस्य सुखदुःखादिभोगस्य च सत्यत्वं वदता भगवताऽनुभवस्य भ्रमत्वमभ्युपगच्छतां मतमेवं किमिति न निराकृतमित्याशंकां परिहरन्नुक्तमुपसंहरति ॥ अत इति ॥ अनुभवभ्रमत्वस्य स्फुटमुक्तरीत्या अनन्तदोषदुष्टत्वप्रतीतेर्न स्वयं भगवता तन्निराकृतिः कृतेति भावः । पुरुषः प्रकृतिस्थ इत्युक्तम् । तत्र स्वतः शुद्धस्य जीवस्य प्रकृतिस्थत्वे किंकारणमित्यत उच्यते ’कारणम् ’ इति ॥ तत्र परमात्मनो जीवभावेन शरीरसम्बन्धाद्युक्तौ शुद्धस्य किं कारणं शरीरसम्बन्धादेरित्यतः सगुणत्वं तत्कारणमुच्यत इत्यन्यथाप्रतीतिनिरासायाऽह ॥ अस्येति ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
-Paramatman (the supreme intelligence), the omnipotent Lord, is the Providence that impels, the most exalted witness, the support, enjoying the good essence of all action; so He is called Purusha and He is even declared to be in this body and is far different (from it).
+Prakriti is declared to be the cause, the effect (the body), the instruments (the organs), the agentship (in the soul). And Purusha is declared the cause of the soul's experiencing pleasures and pains.
+
+V. The agentship (in the soul): the power which the soul has in making use of the body and the organs he is invested with. Of the soul's experiencing, &c., of the experience which the soul has by realising the pleasures and pains as his own. Purusha, the glorious Lord brings about such experience to the soul.
+
+Hari, the cause of all, is no doubt also the cause of the soul's body and the organs and of his being an agent; next similarly the intelligent Prakriti is also the cause of bringing to the souls the experience of pleasure and pain. However the intelligent Prakriti's activity towards this is very limited, much more limited than the activity in respect of producing the body and the organs and in enabling the soul to work with them. Hence with reference to the greater proportion of her own activity in this sphere the distinction is drawn; and Purusha is especially declared to be the cause of the various experiences. This idea is suggested by the repetition of the predicate twice over.
+
+Another interpretation. (Non-intelligent) Prakriti is the cause in modifying itself into the body and organs. Purusha or Jiva is the cause or the agent in the matter of experiencing pleasures and pains. (21.)
+
+A. It has been said that Jiva enjoys pleasure and pain, being related to the body and the organs, the product of Prakriti, and that Deva and Devi impel them. But all this does not seem sensible; for the relation of Deha or body and spirit, &c., is a mere illusion. To refute this view Sri Krishna says:
+
+V. Standing in Prakriti : imprisoned in the body and the Organs, the product of Prakriti. The qualites......from Prakriti : pleasures and pains resulting from the bondage of Prakriti. By the particle Hi (indeed) is indicated the relation of the body and the soul and the consequent experience are matters of unmistaken observation. Hence they cannot be mere illusion. The latter half shows how the pure Jiva has come to be in Prakriti. (22.)
+
+A. The attachment to Satva, &c., is after all a mediate cause of Jiva's passing through good and evil wombs. Even there the absolute cause is the Lord Himself. This is stated in the following:
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान् गुणान् । कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु इत्यत्र प्रकृतिस्थः प्राकृतदेहस्थः । गुणसङ्गः सत्त्वादिगुणसङ्गः । अस्य जीवस्य ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ अभ्यवहारादिरिति ॥ पालनसङ्ग्रहाय‘आदि’ इत्युक्तम् । ‘भुज पालनाभ्यवहारयोः’ इत्युक्तेरिति भावः । ननु सुखाद्यनुमितौ ईश्वरस्य जीवसुखादि-साक्षात्कारे चातिव्याप्तिरित्यत आह– स्वीयतया साक्षात्कार इति ॥ नन्वेवमपीश्वरस्य सर्वस्वामित्वाज् जीवसुखादि स्वीयमेव । तथा चेश्वरस्य जीवसुखादिसाक्षात्कारे पुनरति-व्याप्तिरति चेन्न । स्वसम्बन्धिवाचिस्वीयशब्देनाभिमानाख्यसम्बन्धस्य विवक्षितत्वात् । अभिमानस्य च द्वितीये सम्बन्धत्वापादनात् । न्यायमते मम शरीरमित्यत्रादृष्टस्य सम्बन्धत्व-वदत्राप्युपपत्तेश्चेति दिक् । नीचोच्चतारूपविकारो भोग इति तु लक्षणान्तरम् । तेन ‘नीचोच्चतैव दुःखादेर्भोग इत्यभिधीयते’ इत्यनेन न विरोध इति बोध्यम् ॥ २१,२२ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ कारणानामपीति ॥ कार्यकारणयोरभेदादिति भावः । अभ्यवहारादिरिति ॥ ‘भुज परिपालनाभ्यवहारयोः’ इति धातोरिति भावः । स्वीयतया साक्षात्कार इति ॥ देवदत्तादीनां यज्ञदत्तादिगतसुखदुःखादिविषयकपरोक्षानुभवे सत्यपि तद्भोक्तृत्वाभावात् तद्व्यावृत्यर्थं ‘साक्षात्कारः’ इत्युक्तम् । सर्वज्ञत्वाद् ईश्वरस्यापि देवदत्तादि-गतसुखदुःखादिसाक्षात्कारसत्त्वेऽपि न तद्भोक्तृत्वम् इत्यतः ‘स्वीय’ इत्युक्तमिति द्रष्टव्यम् । भोगः प्रकृतेरेवेति ॥ यथोक्तं साङ्ख्येन
+
+‘तस्मान्न बध्यते न मुच्यते नापि संसरति कश्चित् ।
+
+बध्यते संसरति मुच्यते च नानाश्रया प्रकृतिः ॥’ इति ।
+
+न पुरुषस्येति ॥ अयमाशयः । भोक्तृत्वं हि न पुरुषस्य स्वभावः । अपवर्गाभाव-प्रसङ्गात् । आगन्तुकं तु नोपपद्यते । अपरिणामित्वात् । न च प्रतीतिविरोधः । प्रतीतेरेवा-भावात् । व्यवहार एव केवलं भोक्ता आत्मा इति । स च प्रकृतिपुरुषविवेकाग्रहमात्रनिबन्धन इति भोक्तृत्वमशक्यम् आत्मनोऽङ्गीकर्तुमिति समयपादसुधोक्तरीत्यैतदुपपादनं द्रष्टव्यम् । तत्कथमिति ॥ ज्ञानेच्छाप्रयत्नवत्त्वरूपकर्तृत्वाङ्गीकारे स्वीयतया साक्षात्काररूपभोगस्यावश्य-कत्वादित्याशयः । कार्येतीति ॥ तथा च कार्यकारणकर्तृत्वे तदाकारेण परिणामे प्रकृति-र्हेतुरित्यर्थः ॥ २१,२२ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ कारणानाम् इन्द्रियाणामपि कार्यत्वात् तैजसाहङ्कार-कार्यत्वात् । ‘अभ्यवहारादिः’ इत्यत्र अभ्यवहारो ऽशनम् , आदिशब्देन पालनम्, ‘भुज परिपालनाभ्यवहारयोः’ इति धातोः । तदुभयमपि सुखादिविषयकं न सम्भवति । न हि पुरुषः सुखादिकम् अश्नाति, अबाह्यपदार्थत्वात् । नापि पालयति, तथात्वे सुखनाशाभावप्रसङ्गात् । दुःखस्यानिष्टत्वेन तत्पालनस्यानिष्यमाणत्वादिति भावः । यज्ञदत्तस्य देवदत्तीयमुखप्रसादादि-हेतुकसुखाद्यनुमितिरूपानुभवे सत्यपि ‘यज्ञदत्तो देवदत्तसुखं भुङ्क्ते’ इत्यव्यवहारादुक्तम्– साक्षात्कार इति ॥ एवमपीश्वरस्य देवदत्तसुखादिसाक्षात्कारसत्त्वाद् ईश्वरो देवदत्त-सुखाद्यनुभवति’ इति व्यवहारः स्याद् इत्यत उक्तम्– स्वीयतयेति ॥ स्वसम्बन्धितया स्वोच्चनीचतापादकतयेत्यर्थः । तादृशश्च साक्षात्कारो नेश्वरस्येति न तद्व्यवहारापादनम् उचितमिति भाव इति स्वामिनः । ‘स्वीयतया’ इत्यस्य स्वाभिमन्यमानतयेत्यर्थः । ईश्वरस्य च देवदत्तस्येव अभिमानाभावान्नोक्तदोष इत्यपि आहुः । ‘स हि’ इति भाष्ये सः पुरुष इत्यर्थः । इति शेष इति ॥ यद्यपि ‘प्रकृतिश्च जडत्वात्’ इति भाष्ये नञोऽध्याहारे, ‘अनुभवति’ इति पदानुवृत्तौ च, ‘प्रकृतिस्तु नानुभवति जडत्वात्’ इति प्रकृतार्थः सिध्यति । तथापि ‘परिणामिनी’ इत्यनेनान्वयस्य सुप्रतिभासत्वात्, नञध्याहारस्य प्रायेणादर्शनाद् एवमध्याहृतम् । श्लोकेति ॥ ‘कार्यकारणकर्तृत्वे इति श्लोकार्थे ‘चिद्रूपत्वाद्’, ‘अचैतन्याद्’ इति युक्त्या सिद्धे । पुराणसम्मतिं चेति ॥ न केवलं युक्त्या सिद्धमिति चशब्दः । ‘कार्यकारणकर्तृत्वे’ इत्यस्य ‘शररेन्द्रियपरिणामे’ इति निर्गलितोऽर्थः । उत्तरार्धे ‘सुखदुःखानां भोक्तृत्वे भोगे स्वीयतया साक्षात्कारे, प्रकृतेः परं पुरुषं कारणं विदुर् इत्यनुवर्त्य योजना कार्येत्यर्थः ॥
+
+**गीताक्षरार्थस्तु–** ‘कार्यकारणशब्दितदेहेन्द्रियादिसम्बन्धनिष्पादने भोगे च प्रकृतिपुरुषौ कर्तारौ’ इत्युक्तम् असत् । कार्यकारणसम्बन्धस्य तन्निमित्तभोगस्य च मिथ्यात्वादित्यत उच्यते– पुरुषः प्रकृतिस्थो हीति ॥ पुरुषः जीवः प्रकृतिस्थः प्रकृतिपरिणतदेहादिसम्बन्धेन स्थितः सन् प्रकृतिजान् गुणान् सुखदुःखादीन् भुङ्क्ते । ‘हि’ इत्यनुभवसिद्धत्वं प्रदर्शयता मिथ्यावादस्यानुभवविरोधोऽभिप्रेयते ।
+
+एतेन ‘यद्यत्र पुरुषपदं जीवपरं तर्हि पुनरुक्तिः स्यात् । जीवस्य ‘कार्यकारणकर्तृत्वे’ इत्यनेनौक्तकार्यकारणसम्बन्धस्यैव प्रकृतिस्थपदेनोक्तेः । ‘सुखदुःखानां भोक्तृत्वे’ इत्यनेनोक्त-सुखदुःखादिभोगस्यैव ‘भुङ्क्ते प्रकृतिजान् गुणान् इत्युक्तत्वात्’ इति चोद्यं निरस्तम् । कार्यकारण-सम्बन्धस्य सुखादिभोगस्य च प्रागुक्तत्वेऽपि तन्मिथ्यात्ववादिनो निरासाय ‘पुरुषः प्रकृतिस्थो हि’ इत्युक्तत्वादिति । ननु स्वतः शुद्धस्य जीवस्य प्राकृतदेहेन्द्रियसम्बन्धः किङ्कारणः, येन प्रकृतिजन्यगुणभोग इत्यत उक्तम्– कारणमिति ॥ अस्य जीवस्य सदसद्योनिजन्मसु नरतिर्यगादियोनिषु यानि जन्मानि उत्पत्तयः, तेषु, गुणसङ्गः सत्त्वादिगुणसम्बन्धः कारणम् । गुणसम्बन्धश्च अनादिर् भगवज्ज्ञानापराधनिबन्धन इति हृदयम् ॥ २२ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+अनुभवशब्दार्थमाह– स्वीयतयेति ॥ स्वस्योच्चत्वनीचत्वापादक-सुखदुःखसाक्षात्कार इत्यर्थः ॥ २१ ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ स्वीयतया साक्षात्कार इति ॥ देवदत्तादीनां यज्ञदत्तादिगत-सुखदुःखादिविषयकपरोक्षानुभवे सत्यपि तद्भोक्तृत्वाभावात् तद्व्यावृत्त्यर्थं साक्षात्कार इत्युक्तम् । सर्वज्ञत्वादीश्वरस्यापि देवदत्तादिसम्बन्धिसुखदुःखादिसाक्षात्कारसत्त्वेऽपि न तद्भोक्तृत्वमित्यतः ‘स्वीयतया’ इत्युक्तम् । पुत्रादिगतसुखदुःखादेः सुखदुःखान्तरोत्पादनद्वारा पित्रादीनां विक्रिया-हेतुत्वेन तेषामपि पुत्रादिगतसुखदुःखादिविषयकपरोक्षानुभवसत्त्वेऽपि न तद्भोक्तृत्वमित्यतस्त-द्व्यावृत्त्यर्थं ‘साक्षात्कार’ इत्युक्तम् ॥ २१,२२ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+कार्यकारणकर्तृत्वे इति श्लोकं सप्रमाणकं व्याचष्टे– कार्यमिति ॥
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
 
-अस्य जीवस्य सदसद्योनिजन्मसु कारणं सत्त्वादिगुणसङ्ग .  
-स्वतन्त्रकारणं तु परमेश्वर एवेत्याह- उपद्रष्टाऽनुमन्तेति .  
-"सर्वेभ्य स्वानुकूल्येन मत्या प्रेरयति स्म यत् ..  
-अनुमन्तेति कथितः स्वयं प्रभुरजो हरिः .  
-महाशक्तिर्यतो विष्णुर्महेश्वर इतीरितः ..  
-परमत्वाच्च तस्यैव ह्यनुमन्तृत्वमुच्यते .  
-स एव सर्वदेहेषु देहिनोऽन्यो व्यवस्थितः .. " इति च .  
-मां विद्धि सर्वक्षेत्रेष्विति देहेऽप्युक्तः . तेनाहमेव स इति दर्शयति .. २३ ..
+अस्य जीवस्य सदसद्योनिजन्मसु कारणं सत्त्वादिगुणसङ्ग । स्वतन्त्रकारणं तु परमेश्वर एवेत्याह- उपद्रष्टाऽनुमन्तेति । "सर्वेभ्य स्वानुकूल्येन मत्या प्रेरयति स्म यत् ॥ अनुमन्तेति कथितः स्वयं प्रभुरजो हरिः । महाशक्तिर्यतो विष्णुर्महेश्वर इतीरितः ॥ परमत्वाच्च तस्यैव ह्यनुमन्तृत्वमुच्यते । स एव सर्वदेहेषु देहिनोऽन्यो व्यवस्थितः ॥ " इति च । मां विद्धि सर्वक्षेत्रेष्विति देहेऽप्युक्तः । तेनाहमेव स इति दर्शयति ॥ २३ ॥
 </details>
 </details>
 
@@ -735,26 +933,12 @@ Paramatman (the supreme intelligence), the omnipotent Lord, is the Providence th
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.22॥ एवं कार्यभेदमुक्त्वा तद्भोक्तृत्वमपि तस्य
-प्रकृतिपरिणामक्षेत्रसंसर्गेणैव भवति; नान्यथेत्याह -- पुरुष इति।
-प्रकृतिस्थ एव क्षेत्रस्थ एव जीवः प्रकृतिजान् गुणान्
-सत्त्वादिपरिणामभूतांस्तत्कार्यभूतैरिन्द्रियैर्भुङ्क्ते भोक्ता भवति; न
-त्वन्तर्यामिवदसङ्गः अनश्नन्नन्यो अभिचाकशीति
-\[ऋक्सं.2।3।17।5मुं.उ.3।1।1श्वे.उ.4।6\] यथोक्तं भागवते -- \[3।26।67\]एवं
-पराभिध्यानेन कर्तृत्वं प्रकृतेः पुमान्। कर्मसु क्रियमाणेषु गुणैरात्मनि
-मन्यते॥ तदस्य संसृतिर्बन्धः पारतन्त्र्यं च तत्कृतम्। भवत्यकर्तुरीशस्य
-साक्षिणो निर्वृतात्मनः इतिकार्यकारणकर्त्तृत्वे द्रव्यज्ञानक्रियाश्रयाः।
-बध्नन्ति नित्यदा मुक्तं मायिनं पुरुषं गुणाः \[2।5।19\] इति च। अतोऽस्य
-पुरुषस्य प्रकृतिसंसर्गेण तिरोहिताक्षरस्वभावस्य तद्गुणसङ्ग एव
-सदसद्योनिजन्मसु कारणं ज्ञातव्यम्।
+॥13.22॥ एवं कार्यभेदमुक्त्वा तद्भोक्तृत्वमपि तस्य प्रकृतिपरिणामक्षेत्रसंसर्गेणैव भवति; नान्यथेत्याह -- पुरुष इति। प्रकृतिस्थ एव क्षेत्रस्थ एव जीवः प्रकृतिजान् गुणान् सत्त्वादिपरिणामभूतांस्तत्कार्यभूतैरिन्द्रियैर्भुङ्क्ते भोक्ता भवति; न त्वन्तर्यामिवदसङ्गः अनश्नन्नन्यो अभिचाकशीति \[ऋक्सं.2।3।17।5मुं.उ.3।1।1श्वे.उ.4।6\] यथोक्तं भागवते -- \[3।26।67\]एवं पराभिध्यानेन कर्तृत्वं प्रकृतेः पुमान्। कर्मसु क्रियमाणेषु गुणैरात्मनि मन्यते॥ तदस्य संसृतिर्बन्धः पारतन्त्र्यं च तत्कृतम्। भवत्यकर्तुरीशस्य साक्षिणो निर्वृतात्मनः इतिकार्यकारणकर्त्तृत्वे द्रव्यज्ञानक्रियाश्रयाः। बध्नन्ति नित्यदा मुक्तं मायिनं पुरुषं गुणाः \[2।5।19\] इति च। अतोऽस्य पुरुषस्य प्रकृतिसंसर्गेण तिरोहिताक्षरस्वभावस्य तद्गुणसङ्ग एव सदसद्योनिजन्मसु कारणं ज्ञातव्यम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.22॥ ततः किमत आह -- पुरुष इति। पुरुषः पुरुषरूपेण प्रकटो भगवान्;
-प्रकृतिस्थः स्वरसानुभवस्थानस्थितः सन् प्रकृतिजान् गुणान् भुङक्ते
-इतरसम्भोगं करोतीत्वर्थः। न तु पुरुषरूपस्य सदसद्योनिदेवतिर्यगादिरूपजन्मसु
-गुणरसभोगेच्छा कारणं हेतुरित्यर्थः।
+॥13.22॥ ततः किमत आह -- पुरुष इति। पुरुषः पुरुषरूपेण प्रकटो भगवान्; प्रकृतिस्थः स्वरसानुभवस्थानस्थितः सन् प्रकृतिजान् गुणान् भुङक्ते इतरसम्भोगं करोतीत्वर्थः। न तु पुरुषरूपस्य सदसद्योनिदेवतिर्यगादिरूपजन्मसु गुणरसभोगेच्छा कारणं हेतुरित्यर्थः।
 </details>
 </details>
 
@@ -764,11 +948,48 @@ Paramatman (the supreme intelligence), the omnipotent Lord, is the Providence th
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.22॥ तथाप्यविकारिणो जन्मरहितस्य भोक्तृत्वं कथमित्यत आह **-- पुरुष
-इति।** हि यस्मात्प्रकृतिस्थः तत्कार्यदेहे तादात्म्येन स्थितः पुरुषः।
-अतस्तज्जनितान्सुखादीन्भुङ्क्ते। अस्य च पुरुषस्य सतीषु देवादियोनिषु;
-असतीषु तिर्यगादियोनिषु यानि जन्मानि तेषु गुणसङ्गः। गुणैः
-शुभाशुभकर्मकारिभिरिन्द्रियैः सङ्गः कारणमित्यर्थः।
+॥13.22॥ तथाप्यविकारिणो जन्मरहितस्य भोक्तृत्वं कथमित्यत आह **-- पुरुष इति।** हि यस्मात्प्रकृतिस्थः तत्कार्यदेहे तादात्म्येन स्थितः पुरुषः। अतस्तज्जनितान्सुखादीन्भुङ्क्ते। अस्य च पुरुषस्य सतीषु देवादियोनिषु; असतीषु तिर्यगादियोनिषु यानि जन्मानि तेषु गुणसङ्गः। गुणैः शुभाशुभकर्मकारिभिरिन्द्रियैः सङ्गः कारणमित्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/22_puruShaH_prakRtis.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+किन्तु तत्र अनाद्य्-अविद्या-कृतेनाध्यासेन एव कर्ट्र्व-भोक्तृत्वादिकं तदीयम् अपि धर्मं स्वीयं मन्यते । तत एवास्य संसार इत्य् आह पुरुष इति । प्रकृतिस्थः प्रकृति-कार्य-देहे तादात्म्येन हि स्थितः । प्रकृतिजान् अन्तःकरण-धर्मान् शोक-मोह-सुख-दुःखादीन् गुणान् स्वीयान् एव अभिमन्यमानो भुङ्क्ते । तत्र कारणं गुण-सङ्गः । गुणमय-देहेषु अस्यासङ्गस्याप्य् आत्मनः सङ्गो ऽविद्या-कल्पितः । क्व भुङ्क्ते इत्य् अपेक्षायाम् आह सतीषु देवादि-योनिषु असतीषु तिर्यग्-आदि-योनिषु शुभाशुभ-कर्म-कृतासु यानि जन्मानि तेषु ॥२१॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+प्रकृत्य्-अधिष्ठाने सिखादिभोगे च पुरुषस्यैव कर्तृत्वम् इत्य् एतत् स्फुटयति तस्य प्रकृति-संसर्गे हेतुं च दर्शयति पुरुष इति । चित्-सुखैक-रसो ऽपि पुरुषो ऽनादिकर्म-वासनया प्रकृतिस्थस् ताम् अधिष्ठित-तत्-कृत-देहेन्द्रियः प्रान-विशिष्टः सन्न् एव तत्-कृतान् गुणान् सुखादीन् भुङ्क्ते ऽनुभवति क्वेत्य् आह सद् इति । सतीषु देव-मानवादिष्व् असतीषु पशु-पक्ष्य्-आदिषु च साध्व्-असाधु-रचितासु योनिषु यानि जन्मादीनि तेष्व् इति तत्र तत्र पुरुषस्यैव कर्तृत्वम् ।
+
+तत्-संसर्गे हेतुम् आह कारणम् इति । गुणो ऽसङ्गो ऽनादि-गुण-मय-विसय-स्पृहा । अयम् अर्थः अनादिर् जीवः कर्म-रूपाणादिवासनारक्तः । स च भोक्तृत्वाद् भोग्यान् विषयान् स्पृहयंस् तद्-अर्पित-कामनादि-सन्निहितां प्रकृतिम् आश्रयिष्यति यावत् सत्-प्रसङ्गात् तत्-तद्-वासना क्षीयते । तत्-क्षये तु परात्म-धाम-सुखानि भुङ्क्ते सो ऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता इत्य् आदि श्रुतिभ्य इति । यत् तु प्रकृतेर् इत्य् आदेः कार्य-कारणेत्य् आदेः प्रकृत्यैव चेत्य् आदेर् नान्यं गुणेभ्यः इत्य् आदेश् चापाततार्थ-ग्राहिभिः साङ्ख्यैः प्रकृतेर् एव कर्तृत्वम् उक्तम्, तत् किल रभसाभिधानम् एव लोष्ट्र-काष्ठवद् अचेतनायास् तस्यास् तत्त्व-सम्भावात् । उपादानापरोक्ष-चिकीर्षाकृतिमत्त्वं खलु कर्तृत्वम्, तच् च चेतनस्यैवेति श्रुतिर् आह - विज्ञानं यज्ञं तनुते कर्माणि तनुते ऽपि च । एष हि द्रष्टा स्प्रष्टा श्रोता रसयिता घ्राता मन्ता बोद्धा कर्ता निज्ञानात्मा पुरुषः इत्य् आदिकम् ।
+
+यच् च पुरुष-सन्निधानाच् चैतन्याध्यासात् तस्यास् तत्त्वम् इत्य् आहुस् तन् न । यत् सन्निध्यधस्त-चैतन्यात् तस्याः कर्तृत्वं तत् तस्यैव सन्निहितस्येति सुवचत्वात् । न खलु तपायसो दग्धृत्वम् अयो-हेतुकम् अपि तु वह्नि-हेतुकम् एव दृष्टम् । न च चलति जलं फलति तरुर् इतिवज् जडायास् तस्यास् तत्त्व-सिद्धिर् जलादिष्व् अन्तर्याम्य्-अधिष्ठितत्वेनेष्टासिद्धेर् विधायक-श्रुति-व्याकोपाच् चैतेद् एवम् । न हि जड-प्रकृतिम् उद्दिश्य स्वर्गादि-फलकं ज्योतिष्टोमादि-मोक्ष-फलकं ध्यानं च स्मृतिर् विधत्ते ऽपि तु चेतनम् एव भोक्तारम् उद्दिश्येति पुरुषस्यैव कर्तृत्वम् । तच् च प्रकृतेर् इति यद् उक्तं तत् तु तद्-वृत्ति-प्राचुर्याद् एव यथा करेण बिभ्रति पुरुषे करो बिभर्तीति व्यपदेशस् तथा प्रकृत्या कुर्वति पुरुषे प्रकृतिः करोतीति स भवेद् इत्य् एके, प्राकृतैर् देहादिभिर् युक्तस्यैव पुरुषस्य यज्ञ-युद्धादि-कर्म-कर्तृत्वम्, न तु तैर् वियुक्तस्य शुद्धस्येत्य् अतः प्रकृतेस् तद् इत्य् अपरे ॥२१।
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/22_puruShaH_prakRtis.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+यदुक्तं पुरुषस्य सुखदुःखानां भोक्तृत्वं तत्त्वतो ज्ञानस्वरूपत्वेन सुखस्वरूपस्य न संभवति । अतस्तद्द्भोगे हेतुमाह-पुरुष इति । स्वरूपेण सुखी निर्विकारोऽपि पुरुषः प्रकृतिस्थः उच्चावचदेहरूपपरिणतप्रकृतिस्थस्तत्संबद्धः हि एव प्रकृतिजान् गुणान् प्रकृतिसंसर्गजान्सत्त्वादिगुणकार्यभूतान्सुखदुःखादीन् भुङ्क्ते, अनुभवति । प्रकृतिस्थत्वेऽपि हेतुमाह-कारणमिति । अस्य पुरुषस्य सदसद्योनिजन्मसु गुणसङ्गः कारणमित्यन्वयः । तत्र सत्त्वगुणकार्यभूताः सद्योनयो देवाः, तमोगुणकार्यभूता असद्योनयो रक्षःपिशाचपश्वादयः, रजःकार्यभूताः सदसन्मिश्रयोनयो ब्राह्मणाद्या मनुष्याः तेषु शुभाशुभमिश्रफलभोगार्थं जन्मसु अस्य पुरुषस्य गुणसङ्गः, गुणेषु शब्दस्पर्शरूपादिष्विन्द्रियविषयेषु प्रियभोग्यत्वबुद्ध्या मनसोऽभिनिवेशरूपः कारणम् । सत्त्वादिगुणकार्यसुखाद्यासक्तोऽयं पुरुषस्तत्साधनभूतेषु पुण्यपापकर्मसु प्रवर्तते । ततस्तत्फलानुभवाय सदसद्योनिषूत्तमाधमयोनिसु जायते, पुनस्तत्र कर्भारभते जायते च । एवं यावद्विषयत्यागपूर्वकं मोक्षसाधनभूतान् विशुद्धबुद्धिवैराग्यादीन्न सेवते तावत्संसरतीति भावः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+पुरुषभोगमेवोपपादयति । अयं पुरुषश्चेतनः प्रकृतिस्थः प्रकृतिगुणान् सत्त्वरजस्तमांसि । तत्फलानीति यावत् । भुङ्क्ते अनुभवति । अस्य भोक्तुः पुरुषस्य सदसद्योनिजन्मसु सद्योनिप्राप्तौ असद्योनिप्राप्तौ वा समुचितब्राह्मणादिजन्मनो वा अनुचितश्वादिजन्मनो वा कारणं गुणसङ्ग एव त्रिगुणसंपर्क एवेत्यनुभविनोऽभिप्रयन्ति । सात्विकः उत्तमं जन्म प्राप्नोति ।  
+राजसतामसौ तु नीचं जन्म प्राप्नुत इत्यर्थः । अतः सर्वस्यास्य जननमरणरूपसंसारस्य मूलं गुणत्रयमेव ॥ २१ ॥
+</details>
 
 </details>
 
@@ -779,7 +1000,7 @@ Paramatman (the supreme intelligence), the omnipotent Lord, is the Providence th
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-13.22 (a) Indeed, the self seated in Prakrti experiences the Gunas born of Prakrti৷৷. (b) ৷৷. Its attachment to these Gunas is the cause of birth in good and evil wombs.
+13.22 (a) Indeed, the self seated in Prakrti experiences the Gunas born of Prakrti… (b) … Its attachment to these Gunas is the cause of birth in good and evil wombs.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -799,30 +1020,43 @@ Paramatman (the supreme intelligence), the omnipotent Lord, is the Providence th
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-13.22 The soul seated in Nature experiences the alities born of Nature;
-attachment to the alities is the cause of its birth in good and evil wombs.
+13.22 The soul seated in Nature experiences the alities born of Nature; attachment to the alities is the cause of its birth in good and evil wombs.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.22 पुरुषः Purusha; प्रकृतिस्थः seated in Prakriti; हि indeed; भुङक्ते
-enjoys; प्रकृतिजान् born of Prakriti; गुणान् alities; कारणम् the cause;
-गुणसङ्गः attachment to the Gunas; अस्य of his; सदसद्योनिजन्मसु of birth in good and evil wombs.Commentary The soul residing in Nature and identifying itself with the body and the senses which are modifications of Nature acts through the alities of Nature and experiences pleasure and pain and delusion. It thinks; I am happy; I am miserable; I am deluded; I am wise. When it thus identifies itself with the alities; it assumes individuality and takes birth in pure and impure wombs.The soul
-(Jivatma) enjoys the sensual objects in conjunction with the body; mind and the senses and thus becomes the enjoyer. Brahman is the silent witness and nonenjoyer. The souls attachment to the alities of pleasure;
-pain and delusion is the chief cause of its birth. If you add the word Samsara to the second half of the verse; it will mean Attachment to the alities is the cause of Samsara through births in good and evil wombs.Good wombs (Sat Yoni) are those of the gods and the like evil wombs (Asat Yoni) are those of lower animals. The human womb is partly good and partly evil on account of mixed Karmas.Purushah prakritisthah Purusha (the soul) seated in Prakriti (Nature). This is Avidya
-(ignorance). Attachment to the alities of Nature is Kama (desire).
-Avidya and Kama are the cause of Samsara.Jnana (wisdom) and Vairagya
-(dispassion) will destroy ignorance and desire. (Cf.XIV.5XV.7)
+13.22 पुरुषः Purusha; प्रकृतिस्थः seated in Prakriti; हि indeed; भुङक्ते enjoys; प्रकृतिजान् born of Prakriti; गुणान् alities; कारणम् the cause; गुणसङ्गः attachment to the Gunas; अस्य of his; सदसद्योनिजन्मसु of birth in good and evil wombs.Commentary The soul residing in Nature and identifying itself with the body and the senses which are modifications of Nature acts through the alities of Nature and experiences pleasure and pain and delusion. It thinks; I am happy; I am miserable; I am deluded; I am wise. When it thus identifies itself with the alities; it assumes individuality and takes birth in pure and impure wombs.The soul (Jivatma) enjoys the sensual objects in conjunction with the body; mind and the senses and thus becomes the enjoyer. Brahman is the silent witness and nonenjoyer. The souls attachment to the alities of pleasure; pain and delusion is the chief cause of its birth. If you add the word Samsara to the second half of the verse; it will mean Attachment to the alities is the cause of Samsara through births in good and evil wombs.Good wombs (Sat Yoni) are those of the gods and the like evil wombs (Asat Yoni) are those of lower animals. The human womb is partly good and partly evil on account of mixed Karmas.Purushah prakritisthah Purusha (the soul) seated in Prakriti (Nature). This is Avidya (ignorance). Attachment to the alities of Nature is Kama (desire). Avidya and Kama are the cause of Samsara.Jnana (wisdom) and Vairagya (dispassion) will destroy ignorance and desire. (Cf.XIV.5XV.7)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-The supreme Purusha in this body is called the Onlooker, the Permitter, the Nourisher, the Protector, the great Lord, and also the supreme Self.
+For the Purusha residing in Prakriti experiences the Gunas born of Prakriti. The cause of its birth from good and evil sources is its attachment to the Gunas (senses).
+
+Even then how can the changeless and birthless Purusha be an experiencer? This is being answered: For the Purusha etc. For the Purusha residing in Prakriti, i.e., its effect, the body, as identified with it, experiences happiness etc., produced by the body. The cause of its, the Purusha's birth from good sources like those of the gods and evil sources like those of animals etc. is its attachment to the Gunas, the senses, which perform good and evil acts.
 </details>
 
 <details><summary>Telang</summary>
 
 And the cause of its birth in good or evil wombs is the connexion with the qualities.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Purusha seated in Prakriti, experiences the Gunas born of Prakriti; the reason of his birth in good and evil wombs is his attachment to the Gunas.
+
+> *Note:* Seated in: identifying himself with.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Spirit[^264] seated in Matter[^263]useth the qualities[^265]born of Matter[^263]; attachment to the qualities[^265]is the cause of his births in good and evil wombs. (22)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Spirit seated in Matter useth the qualities born of Matter; attachment to the qualities is the cause of his births in good and evil wombs.(21)
+
+**पुरुषः** spirit; **प्रकृतिस्थः=प्रकृतौ तिष्ठति इति,** in matter, sits, thus; **हि** indeed; **भुंक्ते** enjoys; **प्रकृतिजान्=प्रकृतेः जातान्** from matter, born; **गुणान्** qualities; **कारणं** the cause; **गुणसंगः=गुणेषु संगः** in the qualities, attachment; **अस्य** of his; **सदसद्योनि जन्मसु=सतीषु च असतीषु च योनिषु जन्मानि तेषु** (in) good, and, (in) evil, and, in wombs, births, in them.
 </details>
 </details>
 
@@ -833,81 +1067,33 @@ And the cause of its birth in good or evil wombs is the connexion with the quali
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.22।। प्रकृतिमें स्थित पुरुष ही प्रकृतिजन्य गुणोंका भोक्ता बनता है और
-गुणोंका सङ्ग ही उसके ऊँच-नीच योनियोंमें जन्म लेनेका कारण बनता है।
+॥13.22॥ प्रकृतिमें स्थित पुरुष ही प्रकृतिजन्य गुणोंका भोक्ता बनता है और गुणोंका सङ्ग ही उसके ऊँच-नीच योनियोंमें जन्म लेनेका कारण बनता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.22।।***व्याख्या --***  **पुरुषः प्रकृतिस्थो (टिप्पणी प₀ 697) हि
-भुङ्क्ते प्रकृतिजान्गुणान् --** वास्तवमें पुरुष प्रकृति(शरीर) में स्थित
-है ही नहीं। परन्तु जब वह प्रकृति(शरीर)के साथ तादात्म्य करके शरीरको मैं
-और मेरा मान लेता है; तब वह प्रकृतिमें स्थित कहा जाता है। ऐसा प्रकृतिस्थ
-पुरुष ही (गुणोंके द्वारा रचित अनुकूलप्रतिकूल परिस्थितिको सुखदायीदुःखदायी
-मानकर) अनुकूल परिस्थितिके आनेपर सुखी होता है और प्रतिकूल परिस्थितिके
-आनेपर दुःखी होता है। यही पुरुषका प्रकृतिजन्य गुणोंका भोक्ता बनना है। जैसे
-मोटरदुर्घटनामें मोटर और चालक -- दोनोंका हाथ रहता है। क्रियाके होनेमें तो
-केवल मोटरकी ही प्रधानता रहती है; पर दुर्घटनाका फल (दण्ड) मोटरसे अपना
-सम्बन्ध जोड़नेवाले चालक(कर्ता) को ही भोगना पड़ता है। ऐसे ही सांसारिक
-कार्योंको करनेमें प्रकृति और पुरुष -- दोनोंका हाथ रहता है। क्रियाओंके
-होनेमें तो केवल शरीरकी ही प्रधानता रहती है; पर सुखदुःखरूप फल शरीरसे अपना
-सम्बन्ध जोड़नेवाले पुरुष(कर्ता) को ही भोगना पड़ता है। अगर वह शरीरके साथ
-अपना सम्बन्ध न जोड़े और सम्पूर्ण क्रियाओंको प्रकृतिके द्वारा ही होती हुई
-माने (गीता 13। 29); तो वह उन क्रियाओंका फल भोगनेवाला नहीं बनेगा।**कारणं
-गुणसङ्गोऽस्य सदसद्योनिजन्मसु --** जिन योनियोंमें सुखकी बहुलता होती है;
-उनको सत्योनि कहते हैं और जिन योनियोंमें दुःखकी बहुलता होती है; उनको
-असत्योनि कहते हैं। पुरुषका सत्असत् योनियोंमें जन्म लेनेका कारण गुणोंका
-सङ्ग ही है। सत्त्व; रज और तम -- ये तीनों गुण प्रकृतिसे उत्पन्न होते हैं।
-इन तीनों गुणोंसे ही सम्पूर्ण पदार्थों और क्रियाओंकी उत्पत्ति होती है।
-प्रकृतिस्थ पुरुष जब इन गुणोंके साथ अपना सम्बन्ध मान लेता है; तब ये उसके
-ऊँचनीच योनियोंमें जन्म लेनेका कारण बन जाते हैं। प्रकृतिमें स्थित होनेसे
-ही पुरुष प्रकृतिजन्य गुणोंका भोक्ता बनता है और यह गुणोंका सङ्ग; आसक्ति;
-प्रियता ही पुरुषको ऊँचनीच योनियोंमें ले जानेका कारण बनती है। अगर यह
-प्रकृतिस्थ न हो; प्रकृति(शरीर) में अहंताममता न करे; अपने स्वरूपमें स्थित
-रहे; तो यह पुरुष सुखदुःखका भोक्ता कभी नहीं बनता; प्रत्युत सुखदुःखमें सम
-हो जाता है; स्वस्थ हो जाता है (गीता 14। 24)। अतः यह प्रकृतिमें भी स्थित
-हो सकता है और अपने स्वरूपमें भी। अन्तर इतना ही है कि प्रकृतिमें स्थित
-होनेमें तो यह परतन्त्र है और स्वरूपमें स्थित होनेमें यह स्वाभाविक
-स्वतन्त्र है। बन्धनमें पड़ना इसका अस्वाभाविक है और मुक्त होना इसका
-स्वाभाविक है। इसलिये बन्धन इसको सुहाता नहीं है और मुक्त होना इसको सुहाता
-है। जहाँ प्रकृति और पुरुष -- दोनोंका भेद (विवेक) है; वहाँ ही प्रकृतिके
-साथ तादात्म्य करनेका; सम्बन्ध जोड़नेका अज्ञान है। इस अज्ञानसे ही यह
-पुरुष स्वयं प्रकृतिके साथ तादात्म्य कर लेता है। तादात्म्य कर लेनेसे यह
-पुरुष अपनेको प्रकृतिस्थ अर्थात् प्रकृति(शरीर) में स्थित मान लेता है।
-प्रकृतिस्थ होनेसे शरीरमें मैं और मेरापन हो जाता है। यही गुणोंका सङ्ग है।
-इस गुणसङ्गसे पुरुष बँध जाता है (गीता 14। 5)। गुणोंके द्वारा बँध जानेसे
-ही पुरुषकी गुणोंके अनुसार गति होती है (गीता 14। 18)।***सम्बन्ध --*** 
-उन्नीसवें; बीसवें और इक्कीसवें श्लोकमें प्रकृति और पुरुषका वर्णन हुआ। अब
-आगेके श्लोकमें पुरुषका विशेषतासे वर्णन करते हैं।
+॥13.22॥***व्याख्या --***  **पुरुषः प्रकृतिस्थो (टिप्पणी प॰ 697) हि भुङ्क्ते प्रकृतिजान्गुणान् --** वास्तवमें पुरुष प्रकृति(शरीर) में स्थित है ही नहीं। परन्तु जब वह प्रकृति(शरीर)के साथ तादात्म्य करके शरीरको मैं और मेरा मान लेता है; तब वह प्रकृतिमें स्थित कहा जाता है। ऐसा प्रकृतिस्थ पुरुष ही (गुणोंके द्वारा रचित अनुकूलप्रतिकूल परिस्थितिको सुखदायीदुःखदायी मानकर) अनुकूल परिस्थितिके आनेपर सुखी होता है और प्रतिकूल परिस्थितिके आनेपर दुःखी होता है। यही पुरुषका प्रकृतिजन्य गुणोंका भोक्ता बनना है। जैसे मोटरदुर्घटनामें मोटर और चालक -- दोनोंका हाथ रहता है। क्रियाके होनेमें तो केवल मोटरकी ही प्रधानता रहती है; पर दुर्घटनाका फल (दण्ड) मोटरसे अपना सम्बन्ध जोड़नेवाले चालक(कर्ता) को ही भोगना पड़ता है। ऐसे ही सांसारिक कार्योंको करनेमें प्रकृति और पुरुष -- दोनोंका हाथ रहता है। क्रियाओंके होनेमें तो केवल शरीरकी ही प्रधानता रहती है; पर सुखदुःखरूप फल शरीरसे अपना सम्बन्ध जोड़नेवाले पुरुष(कर्ता) को ही भोगना पड़ता है। अगर वह शरीरके साथ अपना सम्बन्ध न जोड़े और सम्पूर्ण क्रियाओंको प्रकृतिके द्वारा ही होती हुई माने (गीता 13। 29); तो वह उन क्रियाओंका फल भोगनेवाला नहीं बनेगा।**कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु --** जिन योनियोंमें सुखकी बहुलता होती है; उनको सत्योनि कहते हैं और जिन योनियोंमें दुःखकी बहुलता होती है; उनको असत्योनि कहते हैं। पुरुषका सत्असत् योनियोंमें जन्म लेनेका कारण गुणोंका सङ्ग ही है। सत्त्व; रज और तम -- ये तीनों गुण प्रकृतिसे उत्पन्न होते हैं। इन तीनों गुणोंसे ही सम्पूर्ण पदार्थों और क्रियाओंकी उत्पत्ति होती है। प्रकृतिस्थ पुरुष जब इन गुणोंके साथ अपना सम्बन्ध मान लेता है; तब ये उसके ऊँचनीच योनियोंमें जन्म लेनेका कारण बन जाते हैं। प्रकृतिमें स्थित होनेसे ही पुरुष प्रकृतिजन्य गुणोंका भोक्ता बनता है और यह गुणोंका सङ्ग; आसक्ति; प्रियता ही पुरुषको ऊँचनीच योनियोंमें ले जानेका कारण बनती है। अगर यह प्रकृतिस्थ न हो; प्रकृति(शरीर) में अहंताममता न करे; अपने स्वरूपमें स्थित रहे; तो यह पुरुष सुखदुःखका भोक्ता कभी नहीं बनता; प्रत्युत सुखदुःखमें सम हो जाता है; स्वस्थ हो जाता है (गीता 14। 24)। अतः यह प्रकृतिमें भी स्थित हो सकता है और अपने स्वरूपमें भी। अन्तर इतना ही है कि प्रकृतिमें स्थित होनेमें तो यह परतन्त्र है और स्वरूपमें स्थित होनेमें यह स्वाभाविक स्वतन्त्र है। बन्धनमें पड़ना इसका अस्वाभाविक है और मुक्त होना इसका स्वाभाविक है। इसलिये बन्धन इसको सुहाता नहीं है और मुक्त होना इसको सुहाता है। जहाँ प्रकृति और पुरुष -- दोनोंका भेद (विवेक) है; वहाँ ही प्रकृतिके साथ तादात्म्य करनेका; सम्बन्ध जोड़नेका अज्ञान है। इस अज्ञानसे ही यह पुरुष स्वयं प्रकृतिके साथ तादात्म्य कर लेता है। तादात्म्य कर लेनेसे यह पुरुष अपनेको प्रकृतिस्थ अर्थात् प्रकृति(शरीर) में स्थित मान लेता है। प्रकृतिस्थ होनेसे शरीरमें मैं और मेरापन हो जाता है। यही गुणोंका सङ्ग है। इस गुणसङ्गसे पुरुष बँध जाता है (गीता 14। 5)। गुणोंके द्वारा बँध जानेसे ही पुरुषकी गुणोंके अनुसार गति होती है (गीता 14। 18)।***सम्बन्ध --*** उन्नीसवें; बीसवें और इक्कीसवें श्लोकमें प्रकृति और पुरुषका वर्णन हुआ। अब आगेके श्लोकमें पुरुषका विशेषतासे वर्णन करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.22।। यद्यपि पूर्ण पुरुष परमात्मा का कोई संसार नहीं है; तथापि
-प्रकृति से उत्पन्न उपाधियों से अविच्छिन्नसा हुआ वह भोक्ता भाव को प्राप्त
-होता है। यही प्रकृतिस्थ पुरुष है। शीतउष्ण; रागद्वेष; सुखदुख आदि गुण जड़
-प्रकृति (क्षेत्र) के धर्म हैं। किन्तु उपाधियों के साथ अहंभाव से
-तादात्म्य होने के कारण यह पुरुष उसे अपने ही धर्म मानकर व्यर्थ ही दुखों
-को भोगता है। इससे यह स्पष्ट होता है कि पुरुष का दुख प्रकृति के कारण
-नहीं; वरन् उसके साथ हुए तादात्म्य के कारण है। प्रकृति के गुणों के साथ
-अत्याधिक आसक्ति हो जाने के कारण यह पुरुष असंख्य शुभ और अशुभ; उत्तम और
-अधम योनियों में जन्म लेता रहता है। ये असंख्य जन्म उसे उन वासनाओं के
-अनुसार प्राप्त होते हैं; जिन्हें वह जगत् में कार्य करते और फल भोगते हुए
-अर्जित करता रहता है। इस प्रकार; पारमार्थिक दृष्टि से सच्चिदानन्द स्वरूप
-होते हुए भी अविद्यावशात् यह पुरुष कर्ता; भोक्ता; सुखी; दुखी; इहलोक
-परलोकगामी संसारी जीव बन जाता है आत्म अज्ञान और प्रकृतिजनित गुणों से
-आसक्ति ही पुरुष के सांसारिक दुख का कारण है। अत संसार की आत्यन्तिक
-निवृत्ति के लिए जो ज्ञानमार्ग है; उसके दो अंग हैं विवेक और वैराग्य। साधक
-को चाहिए कि वह विवेक के द्वारा आत्मज्ञान प्राप्त करे और वैराग्य के
-द्वारा मिथ्या आसक्ति का त्याग करे। अगले श्लोक में परमात्मा का ही साक्षात्
-निर्देश करते हुए भगवान् श्रीकृष्ण कहते हैं
+॥13.22॥ यद्यपि पूर्ण पुरुष परमात्मा का कोई संसार नहीं है; तथापि प्रकृति से उत्पन्न उपाधियों से अविच्छिन्नसा हुआ वह भोक्ता भाव को प्राप्त होता है। यही प्रकृतिस्थ पुरुष है। शीतउष्ण; रागद्वेष; सुखदुख आदि गुण जड़ प्रकृति (क्षेत्र) के धर्म हैं। किन्तु उपाधियों के साथ अहंभाव से तादात्म्य होने के कारण यह पुरुष उसे अपने ही धर्म मानकर व्यर्थ ही दुखों को भोगता है। इससे यह स्पष्ट होता है कि पुरुष का दुख प्रकृति के कारण नहीं; वरन् उसके साथ हुए तादात्म्य के कारण है। प्रकृति के गुणों के साथ अत्याधिक आसक्ति हो जाने के कारण यह पुरुष असंख्य शुभ और अशुभ; उत्तम और अधम योनियों में जन्म लेता रहता है। ये असंख्य जन्म उसे उन वासनाओं के अनुसार प्राप्त होते हैं; जिन्हें वह जगत् में कार्य करते और फल भोगते हुए अर्जित करता रहता है। इस प्रकार; पारमार्थिक दृष्टि से सच्चिदानन्द स्वरूप होते हुए भी अविद्यावशात् यह पुरुष कर्ता; भोक्ता; सुखी; दुखी; इहलोक परलोकगामी संसारी जीव बन जाता है आत्म अज्ञान और प्रकृतिजनित गुणों से आसक्ति ही पुरुष के सांसारिक दुख का कारण है। अत संसार की आत्यन्तिक निवृत्ति के लिए जो ज्ञानमार्ग है; उसके दो अंग हैं विवेक और वैराग्य। साधक को चाहिए कि वह विवेक के द्वारा आत्मज्ञान प्राप्त करे और वैराग्य के द्वारा मिथ्या आसक्ति का त्याग करे। अगले श्लोक में परमात्मा का ही साक्षात् निर्देश करते हुए भगवान् श्रीकृष्ण कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.22।। प्रकृति में स्थित पुरुष प्रकृति से उत्पन्न गुणों को भोगता है।
-इन गुणों का संग ही इस पुरुष (जीव) के शुभ और अशुभ योनियों में जन्म लेने
-का कारण है।।
+॥13.22॥ प्रकृति में स्थित पुरुष प्रकृति से उत्पन्न गुणों को भोगता है। इन गुणों का संग ही इस पुरुष (जीव) के शुभ और अशुभ योनियों में जन्म लेने का कारण है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+प्रकृतिमें स्थित ही पुरुष प्रकृतिसे उत्पन्न त्रिगुणात्मक पदार्थोंको भोगता है[१_२१] और इन गुणोंका संग ही इस जीवात्माके अच्छी-बुरी योनियोंमें जन्म लेनेका कारण है[२_२१]॥२१॥  
+सम्बन्ध—इस प्रकार प्रकृतिस्थ पुरुषके स्वरूपका वर्णन करनेके बाद अब जीवात्मा और परमात्माकी एकता करते हुए आत्माके गुणातीत स्वरूपका वर्णन करते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.22॥ यह पुरुष (आत्मा) प्रकृति में स्थित हो कर प्रकृति से ही उत्पन्न हुये गुणों को भोक्ता है । इन गुणों से संग (जुडा होना) ही पुरुष का सद और असद योनियों में जन्म का कारण है ।
 </details>
 </details>
 

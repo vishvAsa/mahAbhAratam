@@ -16,7 +16,7 @@ title = "08 परित्राणाय साधूनाम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/04_jnAna-yogaH_brahmArp/08_paritrANAya_sAdhU.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 परित्राणाय साधूनां विनाशाय च दुष्कृताम्।  
 धर्मसंस्थापनार्थाय संभवामि युगे युगे॥4.8॥
@@ -29,7 +29,9 @@ title = "08 परित्राणाय साधूनाम्"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
+
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अधुना धर्मग्लानिर् दृश्यमाने सत्य् अपि कुतो नावतरतीत्यत्र - इदम् अपि लक्षणम् अनुसन्धेयम्।
@@ -39,6 +41,7 @@ title = "08 परित्राणाय साधूनाम्"
 ॥4.8॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥4.8॥ किमर्थम् इति प्रश्नस्योत्तरम् उच्यत इत्याह -- **जन्मन** इति।
@@ -49,6 +52,7 @@ title = "08 परित्राणाय साधूनाम्"
 मत्-समाश्रयणे प्रवृत्ता,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 4.8 The good are those who follow the Dharma, as defined above. They are the foremost among the Vaisnavas, who have taken refuge in Me.
@@ -88,6 +92,7 @@ title = "08 परित्राणाय साधूनाम्"
 स्वात्म-धारण-पोषणादि-सुखम् अ-लभमाना
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 While My name, acts and form are inaccessible to speech and thought, these devotees cannot get support, sustenance etc., for themselves without perceiving Me.
@@ -105,6 +110,7 @@ While My name, acts and form are inaccessible to speech and thought, these devot
 > अणु-मात्र-कालम् अपि कल्प-सहस्रं मन्वानाः
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They regard even a moment's time without Me as a thousand Kalpas.
@@ -123,6 +129,7 @@ They regard even a moment's time without Me as a thousand Kalpas.
 > प्रशिथिल-सर्व-गात्रा भवेयुर्
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They become broken in every limb because of the separation from Me.
@@ -139,6 +146,7 @@ They become broken in every limb because of the separation from Me.
 तेषां **परित्राणाय**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 So I am born from age to age in the forms of gods, men etc., for protecting them by affording them the opportunity to behold My form and acts and to converse with Me.
@@ -160,6 +168,7 @@ So I am born from age to age in the forms of gods, men etc., for protecting them
 तद्-विपरीतानां **विनाशाय** च
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवं साधूनाम् आन्तर-भयात् परित्राणम् उक्तम्;  
@@ -195,6 +204,7 @@ So I am born from age to age in the forms of gods, men etc., for protecting them
 देव-मनुष्यादि-रूपेण **युगे युगे सम्भवामि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I am born also for the destruction of those who are opposed to such devotees and for the restoration of declining Vedic Dharma, which consists of My worship. The main purpose of incarnation is the revealing of His adorable form, so that all may worship Him. The destruction of the wicked is secondary only.
@@ -221,6 +231,7 @@ I am born also for the destruction of those who are opposed to such devotees and
 कृत-त्रेतादि-युग-विशेष-नियमो ऽपि नास्तीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 There is no specific restrictions of the Yugas like Krta, Treta etc., for the appearance of Divine Incarnations.
@@ -236,7 +247,21 @@ There is no specific restrictions of the Yugas like Krta, Treta etc., for the ap
 
 <details><summary>Govindacharya</summary>
 
-'For protecting the virtuous and destroying (punishing) the wicked, and for firmly re-installing dharma, am I born from yuga to yugafootnote{Kṛita-Yuga with Sandhis = 4800 × 360 = 1,728,000 mortal years. / Tretā-Yuga do. do. = 3600 × 360 = 1,296,000 do. do. / Dvāpara-Yuga do. do. = 2400 × 360 = 864,000 do. do. / Kali-Yuga do. do. = 1200 × 360 = 432,000 do. do. / Total. 4,320,000 = a Mahā-Yuga. Also vide note 29 p: 135. (Read Vishṇu-purāṇa, I-3).} (age to age).'
+'For protecting the virtuous and destroying (punishing) the wicked, and for firmly re-installing dharma, am I born from yuga to yuga[^gov_v_4_8_1] (age to age).'
+
+[^gov_v_4_8_1]: Kṛita-Yuga with Sandhis = 4800 × 360 = 1,728,000 mortal years. / Tretā-Yuga do. do. = 3600 × 360 = 1,296,000 do. do. / Dvāpara-Yuga do. do. = 2400 × 360 = 864,000 do. do. / Kali-Yuga do. do. = 1200 × 360 = 432,000 do. do. / Total. 4,320,000 = a Mahā-Yuga. Also vide note 29 p: 135. (Read Vishṇu-purāṇa, I-3).
+
+Sādhus: are the good and virtuous, the godly, the eminent Vaishṇavas (or worshippers of the All-Pervading Spirit = Vishṇu[^gov_4_8_1]), who are seeking Me out as their Shelter. They are those who feel that without seeing Me—Whose names and wonderful works transcend the powers of speech and mind—they cannot live and move, cannot support their very being. They are those to whom a single moment of My absence from their memory, is as it were a kalpa.
+
+[^gov_4_8_1]: The 259th, 663rd name of God, derived from the root : 'Viśh!, vyāptau.'—'Yasmād vishṭam idam sarvam tasya śaktyā mahātmanaḥ, tasmāt sa proch yate Vishṇuḥ viṣer-dhātoḥ praveśanāt'. (Āditya-purāṇa) Also 'Vishṇur vikramaṇād-devaḥ' (Mahābhā: Ud: Par. 69-15.
+
+For the protection of these holy men,—lest they, in their agony at not seeing Me, pine away—, I grant them the privilege (or right) to be able to see Me and My doings, and hold converse with Me, and so on.
+
+For this purpose, viz., (1) protecting the good, (2) destroying the wicked (the doers of heinous things,—sinners), who stand in contrast to the good, and (3) for re-instating the Vaidīk or Veda-forms of dharma, which had suffered decay, I take Incarnations. Dharma is, in fact Modes of My '' Worship, (in order to attain salvation, or other minor objects which men may aspire for through Me), and My manifestations as Avatāras serve as Objects of that worship. And (hence), I become like the devas, like men etc., from age to age :
+
+'Age to age (yuga to yuga)'': is to imply that I should incarnate whenever I chose, not that My Incarnations should be confined to any particular yuga such as the kṛita, tretā etc.[^gov_4_8_2]
+
+[^gov_4_8_2]: See note 1, p. 141.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -472,6 +497,13 @@ sloka as युगे युगे (repetition) is commented as कृत-त्
 during a particular Yuga etc. Whenever there is a need for all these – साधुपरित्राण, धर्म संस्थापन,  
 दुष्कृत् विनाश HE manifests which ever Yuga it is and again and again if needed.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“For protecting the good people (Virtuous, who are completely surrendered to Me), and for destroying all the evil-doers (aDharma-varthi-s – Raakshasa-s) and for establishing the right Vedhic Dharma, I (Bhagavaan Sri-Krishna) will incarnate in every Yuga.
+
+(The 4 Yuga-s that go in a cycle are KRutha or Sathya-Yuga, Thretha-Yuga, Dhvaapara-Yuga and Kali-Yuga. The purpose of His Incarnations is mainly to offer protection to His devotees. At the Same time, He will also wipe out all those wicked people who are opposed to such devotees and who are hurting those devotees. The destruction of the wicked is only secondary to Him, and protection of His Devotees is His Primary goal, as seen in the Supreme Lord Sriman-Narayana’s Billions of Incarnations, like Sri-Varaaha, Sri-Nara-Simha, Lord Sri-Raama-Chandhra, Bhagavaan Sri-Krishna, etc..,)
+</details>
 </details>
 
 </div>
@@ -482,88 +514,78 @@ during a particular Yuga etc. Whenever there is a need for all these – सा�
 <details><summary>शङ्करः</summary>
 
 ॥4.8॥ **परित्राणाय** परिरक्षणाय **साधूनां** सन्मार्ग-स्थानाम् **विनाशाय च दुष्कृतां** पापकारिणाम् किञ्च **धर्म-संस्थापनार्थाय**  
-धर्मस्य सम्यक् स्थापनं तदर्थं **संभवामि युगे युगे** प्रतियुगम्॥  
-तत्
-</details>
+धर्मस्य सम्यक् स्थापनं तदर्थं **संभवामि युगे युगे** प्रतियुगम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.8॥ **परित्राणाय** परिरक्षणाय **साधूनां** सन्मार्गस्थानाम् **विनाशाय च दुष्कृतां** पापकारिणाम् किञ्च **धर्मसंस्थापनार्थाय** धर्मस्य सम्यक् स्थापनं तदर्थं **संभवामि युगे युगे** प्रतियुगम्॥ तत्
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.8 Paritranaya, for the protection; sadhunam, of the pious, the
-followers of the virtuous path; vinasaya, for the destruction; duskrtam,
-of the evil-doers, of the sinful ones; and also dharmasamsthapanarthaya,
-for establishing virtue fully;-for that purpose, sambhavami, I manifest
-Myself; yuge yuge, in every age.
+4.8 Paritranaya, for the protection; sadhunam, of the pious, the followers of the virtuous path; vinasaya, for the destruction; duskrtam, of the evil-doers, of the sinful ones; and also dharmasamsthapanarthaya, for establishing virtue fully;-for that purpose, sambhavami, I manifest Myself; yuge yuge, in every age.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.8॥ किसलिये सत्मार्गमें स्थित साधुओंका परित्राण अर्थात् ( उनकी )
-रक्षा करनेके के लिये पापकर्म करनेवाले दुष्टोंका नाश करनेके लिये और
-धर्मकी अच्छी प्रकार स्थापना करनेके लिये मैं युगयुगमें अर्थात् प्रत्येक
-युगमें प्रकट हुआ करता हूँ।
+॥4.8॥ किसलिये सत्मार्गमें स्थित साधुओंका परित्राण अर्थात् ( उनकी ) रक्षा करनेके के लिये पापकर्म करनेवाले दुष्टोंका नाश करनेके लिये और धर्मकी अच्छी प्रकार स्थापना करनेके लिये मैं युगयुगमें अर्थात् प्रत्येक युगमें प्रकट हुआ करता हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.8॥ यथोक्ते काले कृतकृत्यस्य भगवतो मायाकृते जन्मनि प्रश्नपूर्वकं
-प्रयोजनम् आह **किम्-अर्थम् इत्यादिना।** यथा साधूनां रक्षणम् असाधूनां निग्रहश् च
-भगवद्-अवतारफलं तथा फलान्तरम् अपि तस्यास्तीत्याह **किञ्चेति।** धर्मे हि
-स्थापिते जगद् एव स्थापितं भवत्य् अन्यथा भिन्नमर्यादं
-जगदसंगतत्वमापद्येतेत्यर्थः।
+॥4.8॥ यथोक्ते काले कृतकृत्यस्य भगवतो मायाकृते जन्मनि प्रश्नपूर्वकं प्रयोजनम् आह **किम्-अर्थम् इत्यादिना।** यथा साधूनां रक्षणम् असाधूनां निग्रहश् च भगवद्-अवतारफलं तथा फलान्तरम् अपि तस्यास्तीत्याह **किञ्चेति।** धर्मे हि स्थापिते जगद् एव स्थापितं भवत्य् अन्यथा भिन्नमर्यादं जगदसंगतत्वमापद्येतेत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सऩ्मार्क्कत्तिल् उळ्ळ सादुक्कळै रक्षिप्पदऩ् पॊरुट्टुम्, पाबसॆयल्गळै उडैय तुष्टर्गळै नासम् सॆय्वदिऩ् पॊरुट्टुम् मेलुम् तर्मत्तै नऩ्ऱाग निलैनाट्टुवदऩ् पॊरुट्टुम् ऒव्वॊरु युगत्तिलुम् अवदरिक्किऱेऩ्।
+
+</details>
+
+</details>
+
+  
+तत्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदु
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥4.8॥ किम्-अर्थम् आत्मानं मायया सृजसीत्यत आह **परित्राणायेति।** दुष्कृतां
-दुष्टं कर्म कुर्वतां पापिनाम्।  
+॥4.8॥ किम्-अर्थम् आत्मानं मायया सृजसीत्यत आह **परित्राणायेति।** दुष्कृतां दुष्टं कर्म कुर्वतां पापिनाम्।  
 संभवाम्याविर्भवामि।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥4.8॥ अवतरण-प्रयोजनम् आह।  
-परित्राणाय रक्षणाय साधूनां सन्मार्ग-स्थानां
-भक्तानाम्।  
+परित्राणाय रक्षणाय साधूनां सन्मार्ग-स्थानां भक्तानाम्।  
 विनाशाय च पापिष्ठानाम्।  
-किंच धर्म-संस्थापनार्थाय।
-तथाचावतरण-प्रयोजन-त्रयम् उक्तम्।  
-यत् तु तद् उभयं कथं स्यादित्यत आह।
-धर्म-संस्थापनार्थायेति तच्-चिन्त्यम्।  
-धर्म-संस्थापनेन साधूनां रक्षणस्य
-पापिनां नाशस्य चासिद्धेः।  
-यथा वसुदेव-ग्रहे ऽवतीर्णेन श्री-कृष्णेन
-गीताद्युपदेशेन धर्म-संस्थापनं युधिष्ठिरादि-परिपालनेन साधु-परित्राणां
-कंसादिमारणेन दुष्कृतां विनाश इति प्रयोजन-त्रयम् एव संपादितम्।  
-नहि
-गीतोपदेश-मात्रेण तत्र तत्र कृतम् अर्जुन-संरक्षणं तत् तद् उपायैः कर्मनाश् च
-सिध्यतीति दिक्।  
-एतेन साधु-रक्षणेन दुष्ट-वधेन च धर्मं स्थिरीकर्तुम् इति
-प्रत्युक्तम्।  
-नहि वसुदेवादि-रक्षणेन कंसादि-वधेन च कस्यचिद् धर्मस्य स्थापनं
-भवति धर्म-स्थापन-हेतु-भूतैतत् कर्म-द्वया-कर्तुर्व्यासावतारस्य
-धर्म-संस्थापनार्थस्य वैयर्थ्यापत्तेश् च।  
-तथाच कदाचिदेकस्मै
-कदाचिद्द्वाभ्यां कदाचित् सर्वस्मै प्रयोजनाय  
+किंच धर्म-संस्थापनार्थाय। तथाचावतरण-प्रयोजन-त्रयम् उक्तम्।  
+यत् तु तद् उभयं कथं स्यादित्यत आह। धर्म-संस्थापनार्थायेति तच्-चिन्त्यम्।  
+धर्म-संस्थापनेन साधूनां रक्षणस्य पापिनां नाशस्य चासिद्धेः।  
+यथा वसुदेव-ग्रहे ऽवतीर्णेन श्री-कृष्णेन गीताद्युपदेशेन धर्म-संस्थापनं युधिष्ठिरादि-परिपालनेन साधु-परित्राणां कंसादिमारणेन दुष्कृतां विनाश इति प्रयोजन-त्रयम् एव संपादितम्।  
+नहि गीतोपदेश-मात्रेण तत्र तत्र कृतम् अर्जुन-संरक्षणं तत् तद् उपायैः कर्मनाश् च सिध्यतीति दिक्।  
+एतेन साधु-रक्षणेन दुष्ट-वधेन च धर्मं स्थिरीकर्तुम् इति प्रत्युक्तम्।  
+नहि वसुदेवादि-रक्षणेन कंसादि-वधेन च कस्यचिद् धर्मस्य स्थापनं भवति धर्म-स्थापन-हेतु-भूतैतत् कर्म-द्वया-कर्तुर्व्यासावतारस्य धर्म-संस्थापनार्थस्य वैयर्थ्यापत्तेश् च।  
+तथाच कदाचिदेकस्मै कदाचिद्द्वाभ्यां कदाचित् सर्वस्मै प्रयोजनाय  
 भगवद्-अवतरणम् इति ध्येयम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥4.8॥ तत्किं धर्मस्य हानिरधर्मस्य च वृद्धिस् तव परितोष-कारणं येन
-तस्मिन्नेव काल आविर्भवसीति।  
-तथाचानर्थावह एव तवावतारः स्याद् इति नेत्य् आह
-धर्महाम्या हीयमानानां साधूनां पुण्यकारिणां वेद-मार्ग-स्थानां परित्राणाय
-परितः सर्वतो रक्षणाय तथा अधर्म-वृद्ध्या वर्धमानानां दुष्कृतां पापकारिणां
-वेद-मार्ग-विरोधिनां विनाशाय च तद् उभयं कथं स्याद् इति तद् आह।  
-धर्म-संस्थापनार्थाय
-धर्मस्य सम्यग् अधर्म-निवारणेन स्थापनं वेद-मार्ग-परिरक्षणं धर्म-संस्थापनं तदर्थं
-संभवामि पूर्ववत्।  
+॥4.8॥ तत्किं धर्मस्य हानिरधर्मस्य च वृद्धिस् तव परितोष-कारणं येन तस्मिन्नेव काल आविर्भवसीति।  
+तथाचानर्थावह एव तवावतारः स्याद् इति नेत्य् आह धर्महाम्या हीयमानानां साधूनां पुण्यकारिणां वेद-मार्ग-स्थानां परित्राणाय परितः सर्वतो रक्षणाय तथा अधर्म-वृद्ध्या वर्धमानानां दुष्कृतां पापकारिणां वेद-मार्ग-विरोधिनां विनाशाय च तद् उभयं कथं स्याद् इति तद् आह।  
+धर्म-संस्थापनार्थाय धर्मस्य सम्यग् अधर्म-निवारणेन स्थापनं वेद-मार्ग-परिरक्षणं धर्म-संस्थापनं तदर्थं संभवामि पूर्ववत्।  
 युगे युगे प्रतियुगम्।
 </details>
 
@@ -615,6 +637,24 @@ For the protection of the good, for the destruction of evil-doers, for the firm 
 ममेश्वरस्य जन्म मायिकम्, जगत्-सर्ग-स्थिति-भङ्ग-लक्षणं यत् कर्म  
 तद् अपि मायिकं न पारमार्थिकम् इति जानतः स्व-पदप्राप्तिं प्रकटयति—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+धर्मसंस्थापनार्थाय संभवामीति प्रथमं संबन्धः । कथं धर्मस्य संस्थापनम्, स्थूणादेरिव मूर्तत्वाभावात्। तत्राह— परित्राणाय साधूनामिति। धर्मवर्तिनः साधवः, तेषां परित्राणाय। कथं तेषां परित्राणम्? तत्राह— विनाशायेति। दुष्टं कर्म कुर्वन्तीति दुष्कृतः। पापिष्ठाः, तेषां वधेन साधुषु परिरक्षितेषु धर्मः स्थिरीकृतो भवतीतीदमेव धर्मसंस्थापनम् एतदेवावतारप्रयोजनमित्यर्थः। युगे युगे इति। कृतत्रेतादियुगनियमोऽपि नास्ति, किं तु धर्महान्यधर्मवृद्धिकाल एवावतारकाल इति नियम इत्यर्थः।  
+एवम् ऽबहूनि मे व्यतीतानिऽ इत्यारभ्योक्तस्य भगवदवतारस्वरूपस्य ज्ञाने फलमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+त्वं अज्ञः जीवः तिरोभूतज्ञानशक्तिः अत एव तानि जन्मानि न वेत्थ न जानासि ।  
+परित्राणायेति । अहं धर्मरक्षकः साधूनां स्वधर्मवर्तिनां परित्राणाय सर्वप्रकारेण रक्षणाय चेत्यपरं दुष्कृतां दुष्टं कर्म कुर्वंति ते दुष्कृतः तेषां विनाशाय वधाय चेत्यपरं धर्मसंस्थापनार्थाय धर्मस्य संस्थापनं धर्मसंस्थापनं धर्मसंस्थापनस्य अर्थः धर्मसंस्थापनार्थः तस्मै धर्मसंस्थापनार्थाय साधुरक्षणेन दुष्टवधेन धर्मं स्थिरीकर्तुं युगे युगे तस्मिन्
+
+तस्मिन् अवसरे संभवामि अवतारं गृह्णामि ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+किमर्थं ? इत्यत्राऽऽह- - परित्राणायेति । युगे युगे प्रतियुगम् ।
 </details>
 </details>
 
@@ -625,28 +665,36 @@ For the protection of the good, for the destruction of evil-doers, for the firm 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥4.8॥ न जन्मनैव परित्राणादि कार्यमिति नियमः। तथापि लीलया स्वभावेन च
-यथेष्टचारी। तथा ह्युक्तम् देवस्यैष स्वभावोऽयम्। लोकवत्तु लीलाकैवल्यम्
-ब्र.सू.2।1।33क्रीडतो बालकस्येव चेष्टां तस्य निशामय। अरिभयादिव स्वयं
-पुराद्व्यवात्सीद्यदनन्तवीर्यः। पूर्णोऽयमस्यान्न न किञ्चिदाप्यं तथापि
-सर्वाः कुरुते प्रवृत्तीः। अतो विरुद्धेषुमिमं वदन्ति परावरज्ञा मुनयः
-प्रशान्ताः इत्यादि ऋग्वेदखिलेषु।
+॥4.8॥ न जन्मनैव परित्राणादि कार्यमिति नियमः। तथापि लीलया स्वभावेन च यथेष्टचारी। तथा ह्युक्तम् देवस्यैष स्वभावोऽयम्। लोकवत्तु लीलाकैवल्यम् ब्र.सू.2।1।33क्रीडतो बालकस्येव चेष्टां तस्य निशामय। अरिभयादिव स्वयं पुराद्व्यवात्सीद्यदनन्तवीर्यः। पूर्णोऽयमस्यान्न न किञ्चिदाप्यं तथापि सर्वाः कुरुते प्रवृत्तीः। अतो विरुद्धेषुमिमं वदन्ति परावरज्ञा मुनयः प्रशान्ताः इत्यादि ऋग्वेदखिलेषु।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥4.8॥ परित्राणाय साधूनां इति साधुपरित्राणादिकं भगवदवतारस्य
-प्रयोजनमुक्तम् तत्र किं जन्मनैव परित्राणादिकं कार्यमिति नियमः
-इत्यपेक्षायामाह **ने**ति। जन्मना विनाऽपि कर्तुं समर्थत्वादिति भावः।
-तर्हि किमर्थं जन्मेत्यत आह **तथापी**ति। यथेष्टचारी इच्छयैव तथा चरति
-तथेच्छैव किमर्था इत्यत उक्तम् **लीलये**ति। लीलाप्यालस्यपरिहाराद्यर्था न
-भवतीत्यत उक्तम् **स्वभावेन चे**ति। अत्रैव प्रमाणान्याह **तथा ही**ति।
-अयमेष इयमिच्छा। अत्र प्रवृत्तिषु विरुद्धेषुं लोकविपरीतेच्छुम्।
+॥4.8॥ परित्राणाय साधूनां इति साधुपरित्राणादिकं भगवदवतारस्य प्रयोजनमुक्तम् तत्र किं जन्मनैव परित्राणादिकं कार्यमिति नियमः इत्यपेक्षायामाह **ने**ति। जन्मना विनाऽपि कर्तुं समर्थत्वादिति भावः। तर्हि किमर्थं जन्मेत्यत आह **तथापी**ति। यथेष्टचारी इच्छयैव तथा चरति तथेच्छैव किमर्था इत्यत उक्तम् **लीलये**ति। लीलाप्यालस्यपरिहाराद्यर्था न भवतीत्यत उक्तम् **स्वभावेन चे**ति। अत्रैव प्रमाणान्याह **तथा ही**ति। अयमेष इयमिच्छा। अत्र प्रवृत्तिषु विरुद्धेषुं लोकविपरीतेच्छुम्।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+॥ अत्राऽदिपदेन "मया "इत्यस्य सङ्ग्रहः । "मयाऽध्यक्षेण "इत्यत्राधीनत्या सम्बन्धित्वप्रतीतेः "प्रकृतिं "इत्यत्र "मे "इति ष्ठ्या सम्बन्धित्वप्रतीतेश्चेति योज्यम् । सम्बन्धित्वेन प्रतीतेरन्या चेदत्रापि स्वामिति सम्बन्धित्वेन प्रतीतेरन्या स्यादित्यत आह ॥ अत्रेति ॥ भवेदिदं यदि स्वशब्दः सम्बन्धसवाच्येव स्यात् । न चैवम् । अत्र स्वशब्दस्य मुख्यतः स्वरूपवाचित्वादिति । बाधकाभावत् स्वरूपवाच्येव न तु सम्बन्धवाचीति भावः । स्वशब्दस्य स्वरूपवाचित्वं कुत्र दृष्टमित्यतः स्वभावपदगतस्वशब्दस्य तदृष्टमिति भावेनाह ॥ स्वभाव इति ॥ स्वभावपदगतस्वशब्दस्य स्वेति शब्दस्यान्यत्वमात्रापादने नानिष्टम् । अर्थद्वयाङ्गीकारात् । अन्यैवेत्यापादनमयुक्तम् । स्वशब्दस्य स्वरूपवाचित्वस्यापि भावेन "मे "इतिवदितराव्यावर्तकत्वादिति भावः । स्वभावपदगतस्वशब्दस्य स्वरूपवाचित्वे तेनैव पूर्तेः भावशब्दो व्यर्थ इत्यत आह ॥ भावेति ॥ यदि स्वशब्दमात्रं प्रयुज्ये तदा स्वशब्दस्य स्वीयोऽपि प्रयोगात् तदाशंका स्यात् । तां निवारयितुं भावशब्दः प्रयुज्यते । भावशब्दयुक्तस्वशब्दस्य स्वरूप एव प्रतीतिजनकत्वादिति भावः । नन्वत्र प्रकृतिपदं स्वभाववाचकं चेत्तर्हि प्रकृतिमित्युक्ते स्वस्वभावमित्युक्तं भवति । स्वशब्दद्वयं च स्वरूपवाचीत्युक्तम् । तथाच पुनरुक्तिरित्यत आह ॥ स्वति ॥ यथा अस्वरूपेऽप्युपचारेण स्वरूपपदप्रवृत्तेस्तत्परिहराय स्वस्वरूपमित्युच्यते । न च तत्र स्वरूपवाचिस्वशब्दद्वयसद्भावेऽपि पुनरुक्तिदोषः । एवमस्वभावेऽप्युपचारेण स्वभावपदप्रवृत्तेस्तदाशंकानिवारणाय स्वस्वभाव इत्युच्यते । अतो न पुनरुक्तिदोष इत्यर्थः । अजोऽपीति श्लोकत्रयं श्रुत्यैव व्याचष्टे ॥ ६ ॥ ७ ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 For the protection of the righteous, for the destruction of the evil-doers and for the purpose of firmly establishing Dharma I appear in every yuga (age).
+
+V. In every yuga: in every period of time when righteousness or Dharma languishes and unrighteousness or Adharma thrives. It is possible for the Almighty without showing Himself to the world to accomplish the work of protecting the righteous. But that He does appear in the world is simply His supreme pleasure and mercy to do so; why, He does so by virtue of His very nature, but not under any necessity. (7, 8).
+
+A. Having thus pointed out that the Lord's appearance in the world is by virtue of His own merciful nature, Sri Krishna now tells him what benefit man derives from such a knowledge of the Lord.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+आत्ममायया आत्मेच्छया । प्रकृतिं स्वामधिष्ठाय स्वभावम् ."देवस्यैष स्वभावोऽयम्" इत्यादिश्रुतेश्च१ । अत एव स्वशब्देन विशेषणम्-"प्रकृतिं स्वामवष्टभ्य" इत्यादिषु । "मयाऽध्यक्षेण प्रकृतिः"इत्यादिषु तु न स्वशब्दः । "प्रकृतिं विद्धि मे पराम्" इत्यादिषु सम्बन्धित्वेन प्रतीतेरन्या । अत्र तु स्वशब्दः स्वरूपवाची । स्वभाव इत्यत्रापि स्वाख्यो भावः स्वभावः । भावशब्दस्तु सम्बन्ध्याशंकानिवृत्तये१ । स्वस्वभाव इति तु स्वस्वरूपमितिवदुपचारत्वाशंकां निवर्तयति । "स्रष्ट्रत्वादिस्वभावत्वात् स्वेच्छया विष्णुरव्ययः । सृष्ट्यादिकं करोत्यद्वा स्वयं च बहुधा भवेत् ॥ " इति नारायणश्रुतिः ॥ ६ ॥ ७ ॥ ८ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+साधूनां वेदोक्तस्वधर्मानुष्ठातृणाम् अनुक्तनिषिद्धाननुष्ठातृणां परित्राणाय, दुष्कृतां दैत्यानां तद्विपरीतानां विनाशाय च, युगेयुगे सम्भवामि। मुख्यप्रयोजनं तु साधूनां तत्तद्रूपादिचिन्तकानां परित्राणम्, दुष्कृतां दैत्यानां स्वमूर्त्तौ क्षतादिप्रदर्शनेनावज्ञादिकमुत्पाद्य, नरकपातादिरूपं नाशनम्। नच सर्वसुहृद्भगवान् कथं तान् नाशयति? इति वाच्यम्। ‘वैषम्यनैर्घृण्ये न सापेक्षत्वात्’² इति सूत्राद्यनुसारत् तेषां तादृशादृष्टानुसारेण भगवतः फलादिदातृत्वेन वैषम्याद्यभावात्। स्वावतारज्ञानफलमाह - जन्मेति॥
 </details>
 </details>
 
@@ -698,21 +746,12 @@ For the protection of the righteous, for the destruction of the evil-doers and f
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥4.7 4.8॥ कदा किमर्थं सम्भवसीत्यपेक्षायां स्वप्रादुर्भावकालमाह
-द्वाभ्याम् यदा यदा हीति। परित्राणायेति। साधूनां धर्मवतां परित्राणाय
-तत्प्रतिपक्षाणां दुष्कृतां दुष्टं कर्म कुर्वतां विनाशाय च युगेयुगे
-सम्भवामि। न चात्रावतारकालनियम इत्येतदर्थं यदा यदा युगेयुगे इत्युक्तम्
-नचैवं दुष्टनिग्रहं कुर्वतोऽपि वैषम्यं शङ्कनीयं यथा चोक्तं लालने ताडने
-मातुर्नाकारुण्यं यथाऽर्मके। तद्वदेव महेशस्य नियन्तुर्गुणदोषयोः इति।
+॥4.7 4.8॥ कदा किमर्थं सम्भवसीत्यपेक्षायां स्वप्रादुर्भावकालमाह द्वाभ्याम् यदा यदा हीति। परित्राणायेति। साधूनां धर्मवतां परित्राणाय तत्प्रतिपक्षाणां दुष्कृतां दुष्टं कर्म कुर्वतां विनाशाय च युगेयुगे सम्भवामि। न चात्रावतारकालनियम इत्येतदर्थं यदा यदा युगेयुगे इत्युक्तम् नचैवं दुष्टनिग्रहं कुर्वतोऽपि वैषम्यं शङ्कनीयं यथा चोक्तं लालने ताडने मातुर्नाकारुण्यं यथाऽर्मके। तद्वदेव महेशस्य नियन्तुर्गुणदोषयोः इति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥4.8॥ एवं धर्मार्थं जीवान् सृष्ट्वा तेषां रक्षणार्थं चाहं प्रकटो
-भवामीत्याहुः परित्राणायेति। साधूनां भक्तानां परित्राणाय दुष्कृतां
-धर्मप्रतिपक्षिणां नाशाय धर्मसंस्थापनाय ज्ञानकर्माश्रमादिरूपस्य
-सम्यक्प्रकारेणस्थापनाय युगे युगे सम्भवामीति। सम्यक्प्रकारेण भवामि प्रकटो
-भवामि न जीववद्भवामि।
+॥4.8॥ एवं धर्मार्थं जीवान् सृष्ट्वा तेषां रक्षणार्थं चाहं प्रकटो भवामीत्याहुः परित्राणायेति। साधूनां भक्तानां परित्राणाय दुष्कृतां धर्मप्रतिपक्षिणां नाशाय धर्मसंस्थापनाय ज्ञानकर्माश्रमादिरूपस्य सम्यक्प्रकारेणस्थापनाय युगे युगे सम्भवामीति। सम्यक्प्रकारेण भवामि प्रकटो भवामि न जीववद्भवामि।
 </details>
 </details>
 
@@ -722,12 +761,203 @@ For the protection of the righteous, for the destruction of the evil-doers and f
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥4.8॥ किमर्थमित्यपेक्षायामाह **परित्राणायेति।** साधूनां स्वधर्मवर्तिनां
-रक्षणाय। दुष्टं कर्म कुर्वन्तीति दुष्कृतस्तेषां वधाय च। एवं धर्मस्य
-संस्थापनार्थाय साधुरक्षणेन दुष्टवधेन च धर्मं स्थिरीकर्तुं युगेयुगे
-तत्तदवसरे संभवामीत्यर्थः। नचैवं दुष्टनिग्रहं कुर्वतोऽपि नैर्घृण्यं
-शङ्कनीयम्। यथाचाहुःलालने ताडने मातुर्नाकारुण्यं यथार्भके। तद्वदेव
-महेशस्य नियन्तुर्गुणदोषयोः॥ इति।
+॥4.8॥ किमर्थमित्यपेक्षायामाह **परित्राणायेति।** साधूनां स्वधर्मवर्तिनां रक्षणाय। दुष्टं कर्म कुर्वन्तीति दुष्कृतस्तेषां वधाय च। एवं धर्मस्य संस्थापनार्थाय साधुरक्षणेन दुष्टवधेन च धर्मं स्थिरीकर्तुं युगेयुगे तत्तदवसरे संभवामीत्यर्थः। नचैवं दुष्टनिग्रहं कुर्वतोऽपि नैर्घृण्यं शङ्कनीयम्। यथाचाहुःलालने ताडने मातुर्नाकारुण्यं यथार्भके। तद्वदेव महेशस्य नियन्तुर्गुणदोषयोः॥ इति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/04_jnAna-yogaH_brahmArp/08_paritrANAya_sAdhU.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+ननु त्वद्-भक्ता राजर्षयो ब्रह्मर्षयो ऽपि वा धर्म-हान्य्-अधर्म-वृद्धी दूरीकर्तुं शक्नुवन्त्य् एव । एतावद् अर्थम् एव किं तवावतारेण ? इति चेत्, सत्यम् । अन्यद् अपि अन्य-दुष्करं कर्म कर्तुं सम्भवामीत्य् आह परीति । साधूनां परित्राणाय मद्-एकान्त-भक्तानां मद्-दर्शनोत्कण्ठा-स्फुट-चित्तानां यद् वैयाग्र्य-रूपं दुःखम् । तस्मात् त्राणाय । तथा दुष्कृतां मद्-भक्त-लोक-दुःख-दायिनां मद्-अन्यैर् अवध्यानां रावण-कंस-केश्य्-आदीनां विनाशाय । तथा धर्म-संस्थापनार्थाय मदीय-ध्यान-यजन-परिचर्या-सङ्कीर्तन-लक्षणं परम-धर्मं मद्-अन्यैः प्रवर्तयितुम् अशक्यं सम्यक् प्रकारेण स्थापयितुम् इत्य् अर्थः । युगे युगे प्रति-युगं प्रतिकल्पं वा । न चैवं दुष्ट-निग्रह-कृतो भगवतो वैषम्यम् आशङ्कनीयम् । दुष्टानाम् अप्य् असुराणां स्व-कर्तृ-वधेन विविध-दुष्कृत-फलान् नरक-सह-प्रणिपातात् संसाराच् च परित्राणतस् तस्य स खलु निग्रहो ऽप्य् अनुग्रह एव निर्णीतः ॥८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ननु त्वद्-भक्ता राजर्षयो ऽपि धर्म-ग्लानिम् अधर्माभ्युत्थानं चापनेतुं प्रभवन्ति तावते ऽर्थाय किं सम्भवामीत्य् आह परीति । साधूनां मद्-रूप-गुण-निरतानां मत्-साक्षात्-कारम् आकाङ्क्ष्यतां तेन विनातिव्यग्राणां तद्-वैयग्र्य-रूपाद् दुःखात् परित्राणायातिमनोज्ञ-स्वरूप-साक्षात्-कारेण । तथा दुष्कृतां दुष्ट-कर्म-कारिणां मद्-अन्यैर् अवध्यानां दशग्रीव-कंसादीनां तादृग्-भक्त-द्रोहिणां विनाशाय धर्मस्य मद्-एकार्चन-ध्यानादि-लक्षणस्य शुद्ध-भक्ति-योगस्य वैदिकस्यापि मद्-इतरैः प्रचारयितुम् अशक्यस्य संस्थापनार्थाय सम्प्रचारायेत्य् एतत् त्रयं मत्-सम्भवस्य कारणम् इति । युगे युगे तत्-तत्-समयेन च दुष्ट-वधेन हरौ वैषम्यम्, तेन दुष्टानां मोक्षानन्द-लाभे सति तस्यानुग्रह-रूपत्वेन परिणामात् ॥८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/04_jnAna-yogaH_brahmArp/08_paritrANAya_sAdhU.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+जन्मप्रयोजनमाह-परित्राणायेति । साधवः समदर्शिनो भगवद्भक्ताः । तथोक्तं भागवते यमेनान्वयव्यतिरेकाभ्याम् ऽ ये साधवः समदृशो भगवत्प्रपन्नास्तान्नोपसीदत हरेर्गदयाऽभिगुप्तान् । नैषां वयं नच वयः प्रभवाम दण्डे तानानयध्वमसतोऽकृतविष्णुकृत्यान् ऽ इत्यादिना । तेषां साधूनां प्रह्लादादीनां परित्राणाय सर्वतो रक्षणाय दुष्कृतां भक्तिविरोधिनां हिरण्यकशिपुकंसमगधपौण्ड्रकचैद्यशाल्वादीनां विनाशाय च धर्मस्य भागवतस्य सम्यक् स्थापनाय युगे युगे संभवामि ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(परित्राणाय साधूनां विनाशाय च दुष्कृताम् । धर्मसंस्थापनार्थाय सम्भवामि युगे युगे ॥ )
+
+(परित्राणायेति /) परित्राणाय साधूनां स्वकर्मनिरतानाम् । विनाशाय च दुष्कृताम् । एवं धर्मसंस्थापनय युगे युगे (सम्भवामि) ॥ ८ ॥
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+(जन्मप्रयोजनम्)
+
+किमर्थंजन्म?
+
+किंधर्मस्यहानिःतवसंतोषकारणं/किंवाअधर्मस्यचवृद्धिःपरितोषकारणम्?
+
+किंतस्मिन्नेवकालेतवावतारःइत्याशङ्कायां
+
+1)परित्राणाय...
+
+परितः=सर्वतः
+
+त्राणाय=रक्षणाय
+
+साधूनां...
+
+प्राणात्ययेपिस्वधर्मंयःनत्यजतिसःसाधुः/
+
+साधुः=साध्नोतिपरकार्यंसाधुः,समदृशः...तेषाम्
+
+2)दुष्कृतां-अधर्मवृद्ध्यावर्धमानानाम्
+
+विनाशाय-विध्वंसनाय
+
+तदुभयंकथंस्यात्?आह
+
+"धर्मसंस्थापनार्थाय"इति।
+
+धर्मसंस्थापनम्...
+
+धर्मस्य
+
+संस्थापनं-सम्यक्स्थापनम्,
+
+अधर्मनिवारण-सहितमेवसम्यक्स्थापनम्!
+
+_నన్దిని_
+
+కిమర్థమ్? -ఎందుకు?-
+
+పరిత్రాణాయసాధూనాం
+
+వినాశాయచదుష్కృతామ్,ధర్మసంస్థాపనార్థాయ
+
+సంభవామియుగేయుగే.
+
+స్థూలార్థము-
+
+సత్పురుషులనురక్షించేందుకూ,దుష్టులుకనబడకుండాచేసేందుకూ,
+
+ధర్మాన్నిప్రతిష్ఠించేందుకూ
+
+నేనుప్రతియుగంలోనూఅవతరిస్తూనేఉంటాను.
+
+I take 'birth'
+
+For the protection of the virtuous,
+
+Reduction of the wicked and
+
+Establishing righteousness.
+
+సాధూనామ్-సత్పురుషుల
+
+పరిత్రాణాయ-రక్షణకూ
+
+......
+
+దుష్కృతామ్-శాస్త్రవిరుద్ధంగాపనులుచేసేవారి
+
+వినాశాయచ-అదర్శనము(కనబడకుండా)అగుటకూ
+
+.......
+
+ధర్మసంస్థాపనార్థాయ-సత్పురుషులఇహపరాలకోసమూ
+
+......
+
+యుగేయుగే-ప్రతియుగంలోనూ
+
+.......
+
+సంభవామి-జన్మిస్తాను
+
+చర్చ-
+
+ధర్మానికిగ్లానీ,అధర్మానికిఋద్ధీకలిగినప్పుడుతానుపుట్టుతాననిఅద్యతన పూర్వశ్లోకంలో చెప్పినవిషయాన్నిपरित्राणायसाधूनांఅనివిస్పష్టంచేస్తున్నాడు.
+
+साधूनाम्-సాధువుఅంటేప్రాణంపోయేపరిస్థితివచ్చినాస్వధర్మాన్నివీడనివాడు.
+
+అటువంటి స్వధర్మైకశరణులను
+
+परित्राणाय-త్రాణమంటేరక్షణ.పరిత్రాణాయఅంటేपरितःरक्षणाय,అటువంటిసాధువులు ప్రార్థించకుండానేవారికిఇహపరలోకప్రాప్తవిచ్ఛిత్తికలుగకుండారక్షించుటకు
+
+संभवामियुगेयुगेప్రతియుగంలోనూసంభవిస్తాను(పుట్టుతాను)
+
+దీనివల్లఈశ్వరుడుమనరక్షకుడుఅనినిశ్చయించుకొని,సాధువులుస్వధర్మము
+
+లోనేనిష్ఠకలిగిఉంటారనిసూచన.
+
+विनाशायचदुष्कृताम्పైనచెప్పినవిధంగాకాకుండా,ఎవరైతేశాస్త్రనిషిద్ధమైనపనులనుఆచరిస్తారోఅలాంటిజగత్తుచేతదూషితులైనదుష్కృతులసమూలవినాశంకొరకు
+
+धर्मसंस्थापनार्थाय-ధర్మసంస్థాపనకోసం-అనగాసత్పురుషులఇహపరసుఖాలకోసమూ,అధర్మపరులన్యక్కారం,అనగావారినిఅణచిపెట్టేందుకూ-అనేద్వివిధప్రయోజనాలకోసమై
+
+युगेयुगे-పౌనఃపున్యేన,ప్రతియుగంలోనూ
+
+संभवामि-నామాయతోఅవతరిస్తాను(దిగివస్తాను)
+
+......…
+
+భగవంతునిఅవతారప్రయోజనాలుత్రితయము-మూడు...
+
+1)సాధురక్షణ
+
+2)దుష్టవినాశనము
+
+తదుభయంకథంస్యాదితి..ఆరెండూఎందుకు?
+
+3)ధర్మస్థాపనార్థాయ,ధర్మసంస్థాపనముకొరకు
+
+(యజ్జంఅంటేదేవతోద్దేశ్యపూర్వకంగాచేసేద్రవ్యత్యాగము.యజ్ఞాదిధర్మాలసంరక్షణవల్లదేవతలువర్ధిల్లుతారు.దానివలనవర్షం,వర్షంవల్లఆహారం,ఆహారంతోప్రాణులజీవనము.
+
+ధర్మరక్షణతోనేవిశ్వమంతారక్షించబడుతుంది)-
+
+నిగమనము-
+
+భగవన్!నీఆవిర్భావంకన్నాముందుధర్మహానీ,అధర్మవృద్ధీజరుగవలెనుఅంటే...
+
+నీఅవతారంఅవర్థదాయకమేఅవుతున్నదేఅనేశంకానివృత్తికై"పరిత్రాణాయ
+
+సాధూనామ్"అనేశ్లోకాన్నిచెపుతున్నాడు.
+
+"నాజన్మవేదమార్గరక్షణకే.వేదమార్గానుసారులరక్షించుటకే.వేదమార్గానికివిరోధులైనవారివినాశానికే".
+
+ఈశ్వరునికివైషమ్యనైర్ఘృణ్యాలు(దుష్టులపైనకోపము/శిశ్యులయందుకరుణా)
+
+న్యాయమేనా అంటే,
+
+పిల్లలనులాలించినా,రెండుదెబ్బలువేసినావెనుకటికాలమానపరిస్థితులప్రకారం
+
+తల్లికి వైషమ్యంలేనట్లే(నేటిపిల్లలహక్కులచట్రంలోబిగించియీవ్యాఖ్యాతను
+
+చూడకుందురుగాక.)
+
+लालनेताडनेमातुर्नवैषम्यंयथार्भके
+
+तद्वदेवमहेशस्यनियन्तुर्गुणदोषयोः।
+
+ఈశ్వరునికిగుణదోషములులేవు,ఇతిభావః...mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+किमर्थं परमात्मनोऽवतारः ? तस्योपदेशश्च कः ? इत्यस्योत्तरमाह । साधूनां धर्मपरायणानां निरपराधिनां भगवद्भक्तानाम-धर्मपीडितानां परित्राणाय रक्षणाय तथा तदङ्गतया साधुहिंस-कानां दुष्कृतानामधर्मनिष्ठानां विनाशाय च ध्वंसनाय च तन्मूलतया धर्मसंस्थापनार्थाय धर्मस्य जगदाधारभूतस्य मया सृष्टस्य वर्णाश्रमधर्मस्य संस्थापनाय पुनस्सम्यगसङ्कीर्णतया स्थिरीकरणाय । जातिसांकर्यस्य हि नरकहेतुत्वं सङ्करो नरकायैव इत्यादिषूक्तम् । अतस्तादृशसाङ्कर्यादिकं परिहृत्य यथावस्थिततया धर्मसंस्थापनाय युगे युगे प्रतियुगं यदा यदा धर्मग्लानिर्भवति तदा सर्वदा संभवाम्यवतरामि ॥ ८ ॥
+</details>
 
 </details>
 
@@ -743,8 +973,7 @@ For the protection of the righteous, for the destruction of the evil-doers and f
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.8 For the protection of the pious, the destruction of the evil-doers,
-and establishing virtue, I manifest Myself in every age.
+4.8 For the protection of the pious, the destruction of the evil-doers, and establishing virtue, I manifest Myself in every age.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -764,18 +993,43 @@ and establishing virtue, I manifest Myself in every age.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.8 परित्राणाय for the protection; साधूनाम् of the good; विनाशाय for the destruction; च and; दुष्कृताम् of the wicked; धर्मसंस्थापनार्थाय for the establishment of righteousness; संभवामि (I) am born; युगे युगे in every age.Commentary Sadhunam The good who lead a life of righteousness; who utiles their bodies in the service of humanity; who are free from selfishness; lust and greed; and who devote their lives to divine contemplation.Dushkritam Evildoers who lead a life of unrighteousness;
-who break the laws of the society; who are vain and are dishonest and greedy; who injure others; who take possession of the property of others by force; and who commit atrocious crimes of various sorts.
+4.8 परित्राणाय for the protection; साधूनाम् of the good; विनाशाय for the destruction; च and; दुष्कृताम् of the wicked; धर्मसंस्थापनार्थाय for the establishment of righteousness; संभवामि (I) am born; युगे युगे in every age.Commentary Sadhunam The good who lead a life of righteousness; who utiles their bodies in the service of humanity; who are free from selfishness; lust and greed; and who devote their lives to divine contemplation.Dushkritam Evildoers who lead a life of unrighteousness; who break the laws of the society; who are vain and are dishonest and greedy; who injure others; who take possession of the property of others by force; and who commit atrocious crimes of various sorts.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 For the protection of the righteous and the destruction of the wicked, and for the establishment of religion, I come into being from age to age.
+
+For what purpose (do You come into being)? To answer this the text says: For the protection etc. For the protection of the righteous, i.e., those who are engaged in their duties; for the destruction, slaying, of the wicked, i.e., those who commit vile acts; and in this way for the establishment of religion, to make religion invulnerable by the protection of the good and the destruction of the wicked, I come into being from age to age, on particular occasions. But though I am engaged in thus chastising the wicked, do not think I am cruel. As it is said: "As the mother's chastising a child in bringing it up, is not cruelty towards it, even so is the (action) of the Lord, who is the regulator of good and evil."
 </details>
 
 <details><summary>Telang</summary>
 
 I am born age after age, for the protection of the good, for the destruction of evil-doers, and the establishment of piety.
+</details>
+
+<details><summary>Ganguli</summary>
+
+For the protection of the righteous and for the destruction of the evil doers, for the sake of establishing Piety, I am born age after age.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+For the protection of the good, for the destruction of the wicked, and for the establishment of Dharma, I come into being in every age.
+
+> *Note:* Destruction of the wicked: in order to destroy their wickedness, and give them life eternal.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+For the protection of the good, for the destrution of evil-doers, for the sake of firmly establishing righteousness[^101]I am born from age to age. (8)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+For the protection of the good, for the destruction of evil-doers, for the sake of firmly establishing righteousness, I am born from age to age. (8)
+
+**परित्राणाय** for the protection; **साधूनां** of the good; **विनाशाय** for the destruction; **च** and; **दुष्कृताम्** of evil-doers; **धर्मसंस्थापनाथाय = धर्मस्य संस्थापनस्य अर्थाय** of duty, of the establishing, for the sake: **संभवामि** (I) am born; **युगे** in age; **युगे** in age.
 </details>
 </details>
 
@@ -786,70 +1040,38 @@ I am born age after age, for the protection of the good, for the destruction of 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।4.8।। साधुओं-(भक्तों-) की रक्षा करनेके लिये, पापकर्म करनेवालोंका विनाश
-करनेके लिये और धर्मकी भलीभाँति स्थापना करनेके लिये मैं युग-युगमें प्रकट
-हुआ करता हूँ।
+॥4.8॥ साधुओं-(भक्तों-) की रक्षा करनेके लिये, पापकर्म करनेवालोंका विनाश करनेके लिये और धर्मकी भलीभाँति स्थापना करनेके लिये मैं युग-युगमें प्रकट हुआ करता हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-4.8।।***व्याख्या--*'परित्राणाय साधूनाम्'--**साधु मनुष्योंके द्वारा ही
-अधर्मका नाश और धर्मका प्रचार होता है, इसलिये उनकी रक्षा करनेके लिये
-भगवान् अवतार लेते हैं। दूसरोंका हित करना ही जिनका स्वभाव है और जो
-भगवान्के नाम, रूप, गुण, प्रभाव, लीला आदिका श्रद्धा-प्रेमपूर्वक स्मरण,
-कीर्तन आदि करते हैं और लोगोंमें भी इसका प्रचार करते हैं, ऐसे भगवान्के
-आश्रित भक्तोंके लिये यहाँ **'साधूनाम्'** पद आया है।  
+4.8॥***व्याख्या--*'परित्राणाय साधूनाम्'--**साधु मनुष्योंके द्वारा ही अधर्मका नाश और धर्मका प्रचार होता है, इसलिये उनकी रक्षा करनेके लिये भगवान् अवतार लेते हैं। दूसरोंका हित करना ही जिनका स्वभाव है और जो भगवान्के नाम, रूप, गुण, प्रभाव, लीला आदिका श्रद्धा-प्रेमपूर्वक स्मरण, कीर्तन आदि करते हैं और लोगोंमें भी इसका प्रचार करते हैं, ऐसे भगवान्के आश्रित भक्तोंके लिये यहाँ **'साधूनाम्'** पद आया है।  
   
-जिसका एकमात्र परमात्मप्राप्तिका उद्देश्य है, वह साधु है **(टिप्पणी प₀
-223)** और जिसका नाशवान् संसारका उद्देश्य है, वह असाधु है। असत् और
-परिवर्तनशील वस्तुमें सद्भाव करने और उसे महत्त्व देनेसे कामनाएँ पैदा होती
-है। ज्यों-ज्यों कामनाएँ नष्ट होती हैं, त्यों-त्यों साधुता आती है और
-ज्यों-ज्यों कामनाएँ बढ़ती हैं, त्यों-त्यों साधुता लुप्त होती है। कारण कि
-असाधुताका मूल हेतु कामना ही है। साधुतासे अपना उद्धार और लोगोंका स्वतः
-उपकार होता है। साधु पुरुषके भावों और क्रियाओँमें पशु, पक्षी, वृक्ष,
-पर्वत, मनुष्य, देवता, पितर, ऋषि, मुनि आदि सबका हित भरा रहता है--
+जिसका एकमात्र परमात्मप्राप्तिका उद्देश्य है, वह साधु है **(टिप्पणी प॰ 223)** और जिसका नाशवान् संसारका उद्देश्य है, वह असाधु है। असत् और परिवर्तनशील वस्तुमें सद्भाव करने और उसे महत्त्व देनेसे कामनाएँ पैदा होती है। ज्यों-ज्यों कामनाएँ नष्ट होती हैं, त्यों-त्यों साधुता आती है और ज्यों-ज्यों कामनाएँ बढ़ती हैं, त्यों-त्यों साधुता लुप्त होती है। कारण कि असाधुताका मूल हेतु कामना ही है। साधुतासे अपना उद्धार और लोगोंका स्वतः उपकार होता है। साधु पुरुषके भावों और क्रियाओँमें पशु, पक्षी, वृक्ष, पर्वत, मनुष्य, देवता, पितर, ऋषि, मुनि आदि सबका हित भरा रहता है--
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।4.8।। यह तो स्पष्ट है कि बिना किसी इच्छा अथवा प्रयोजन के ईश्वर अपने को
-व्यक्त नहीं करता। इच्छाओं के आत्यन्तिक अभाव का अर्थ है कर्मों का पूर्ण
-अभाव। बिना किसी साधन के विद्युत् शक्ति किसी विशेष रूप में व्यक्त नहीं हो
-सकती। इसी प्रकार परमब्रह्म किसी प्रयोजन के अभाव में किसी उत्कृष्ट अथवा
-निकृष्ट उपाधि को न धारण कर सकता है और न उसे उसकी कोई आवश्यकता ही होती
-है। जिस प्रकार शान्त और स्थिर जल में किसी वस्तु के डालने पर उसमें तरंगे
-उठने लगती हैं उसी प्रकार इच्छा रूपी विक्षेपक के होने पर ही परम पूर्ण
-स्वरूप में से उच्च या हीन किसी प्रकार की सृष्टि की उत्पत्ति संभव
-है। पूर्ण परमात्मा में गोपाल कृष्ण के रूप में अवतार लेने की कारण रूप जो
-इच्छा है उसे यहाँ व्यास जी अपने शब्दों में वर्णन करते हैं। सब इच्छाओं
-में सर्वोत्तम दैवी इच्छा है जगत् की निस्वार्थ भाव से सेवा करने की इच्छा
-किन्तु वह भी एक इच्छा ही है। कर्तव्य पालन करने वाले साधु पुरुषों के
-रक्षण का कार्य करते हुये अपनी माया का आश्रय लेकर एक और कार्य अवतारी
-पुरुष को करना होता है वह है दुष्टों का संहार। दुष्टों के संहार से
-तात्पर्य शब्दश दुष्ट व्यक्तियों के संहार से ही समझना आवश्यक नहीं है
-उसमें दुष्ट प्रवृत्तियों का नाश अभिप्रेत है। वस्त्र रखने की आलमारी रखने
-की पुर्नव्यवस्था करने के समान यह कार्य है। जो वस्त्र अत्यन्त निरुपयोगी
-हो जाते हैं उन्हें नये वस्त्रों के रखने हेतु स्थान बनाने हेतु वहाँ से
-हटाना ही पड़ता है। इसी प्रकार अवतारी पुरुष साधुओं का उत्साह बढ़ाते हैं
-दुष्टों के स्वभाव को परिवर्तित करने का प्रयत्न करते हैं और कभीकभी
-दुष्टों का पूर्ण संहार भी आवश्यक हो जाता है। अर्जुन के लिये इतना सब कुछ
-विस्तार से बताना पड़ा क्योंकि वह श्रीकृष्ण के वास्तविक स्वरूप के विषय
-में सर्वथा अनभिज्ञ था। श्रीकृष्ण को एक मनुष्य और मित्र के रूप में ही
-समझने के कारण वह प्रथम अध्याय में इतने प्रकार के तर्क प्रस्तुत करता रहा
-अन्यथा उसमें इतना साहस ही नहीं होता। यदि यह मान भी लिया जाय कि अर्जुन को
-श्रीकृष्ण के ईश्वरत्व के विषय में पूर्ण भान था तब इसका अर्थ होगा कि एक
-नास्तिक के समान श्रीकृष्ण की सहायता पाकर भी वह अपने विजय के प्रति पूर्ण
-आश्वस्त नहीं था यह उचित नहीं प्रतीत होता। जब भगवान् उसे अपना मित्र भक्त
-कहते हैं तब वह शिशुओं की सी सरलता से उनसे कहता है आप मुझे सिखाइये मैं
-आपका शष्य हूँ। इस वाक्य में श्रीकृष्ण के प्रति उसका आदर भाव तो स्पष्ट
-होता है किन्तु किसी भी प्रकार उसमें उनके ईश्वरत्व का ज्ञान होना सिद्ध
-नहीं होता। भगवान् अपने ही विषय में जानकारी क्यों दे रहे हैं
+॥4.8॥ यह तो स्पष्ट है कि बिना किसी इच्छा अथवा प्रयोजन के ईश्वर अपने को व्यक्त नहीं करता। इच्छाओं के आत्यन्तिक अभाव का अर्थ है कर्मों का पूर्ण अभाव। बिना किसी साधन के विद्युत् शक्ति किसी विशेष रूप में व्यक्त नहीं हो सकती। इसी प्रकार परमब्रह्म किसी प्रयोजन के अभाव में किसी उत्कृष्ट अथवा निकृष्ट उपाधि को न धारण कर सकता है और न उसे उसकी कोई आवश्यकता ही होती है। जिस प्रकार शान्त और स्थिर जल में किसी वस्तु के डालने पर उसमें तरंगे उठने लगती हैं उसी प्रकार इच्छा रूपी विक्षेपक के होने पर ही परम पूर्ण स्वरूप में से उच्च या हीन किसी प्रकार की सृष्टि की उत्पत्ति संभव है। पूर्ण परमात्मा में गोपाल कृष्ण के रूप में अवतार लेने की कारण रूप जो इच्छा है उसे यहाँ व्यास जी अपने शब्दों में वर्णन करते हैं। सब इच्छाओं में सर्वोत्तम दैवी इच्छा है जगत् की निस्वार्थ भाव से सेवा करने की इच्छा किन्तु वह भी एक इच्छा ही है। कर्तव्य पालन करने वाले साधु पुरुषों के रक्षण का कार्य करते हुये अपनी माया का आश्रय लेकर एक और कार्य अवतारी पुरुष को करना होता है वह है दुष्टों का संहार। दुष्टों के संहार से तात्पर्य शब्दश दुष्ट व्यक्तियों के संहार से ही समझना आवश्यक नहीं है उसमें दुष्ट प्रवृत्तियों का नाश अभिप्रेत है। वस्त्र रखने की आलमारी रखने की पुर्नव्यवस्था करने के समान यह कार्य है। जो वस्त्र अत्यन्त निरुपयोगी हो जाते हैं उन्हें नये वस्त्रों के रखने हेतु स्थान बनाने हेतु वहाँ से हटाना ही पड़ता है। इसी प्रकार अवतारी पुरुष साधुओं का उत्साह बढ़ाते हैं दुष्टों के स्वभाव को परिवर्तित करने का प्रयत्न करते हैं और कभीकभी दुष्टों का पूर्ण संहार भी आवश्यक हो जाता है। अर्जुन के लिये इतना सब कुछ विस्तार से बताना पड़ा क्योंकि वह श्रीकृष्ण के वास्तविक स्वरूप के विषय में सर्वथा अनभिज्ञ था। श्रीकृष्ण को एक मनुष्य और मित्र के रूप में ही समझने के कारण वह प्रथम अध्याय में इतने प्रकार के तर्क प्रस्तुत करता रहा अन्यथा उसमें इतना साहस ही नहीं होता। यदि यह मान भी लिया जाय कि अर्जुन को श्रीकृष्ण के ईश्वरत्व के विषय में पूर्ण भान था तब इसका अर्थ होगा कि एक नास्तिक के समान श्रीकृष्ण की सहायता पाकर भी वह अपने विजय के प्रति पूर्ण आश्वस्त नहीं था यह उचित नहीं प्रतीत होता। जब भगवान् उसे अपना मित्र भक्त कहते हैं तब वह शिशुओं की सी सरलता से उनसे कहता है आप मुझे सिखाइये मैं आपका शष्य हूँ। इस वाक्य में श्रीकृष्ण के प्रति उसका आदर भाव तो स्पष्ट होता है किन्तु किसी भी प्रकार उसमें उनके ईश्वरत्व का ज्ञान होना सिद्ध नहीं होता। भगवान् अपने ही विषय में जानकारी क्यों दे रहे हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।4.8।। साधु पुरुषों के रक्षण, दुष्कृत्य करने वालों के नाश, तथा धर्म
-संस्थापना के लिये, मैं प्रत्येक युग में प्रगट होता हूँ।।
+॥4.8॥ साधु पुरुषों के रक्षण, दुष्कृत्य करने वालों के नाश, तथा धर्म संस्थापना के लिये, मैं प्रत्येक युग में प्रगट होता हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+साधु पुरुषोंका उद्धार करनेके लिये, पाप-कर्म करनेवालोंका विनाश करनेके लिये और धर्मकी अच्छी तरहसे स्थापना करनेके लिये[४] मैं युग-युगमें प्रकट हुआ करता हूँ[५]॥८॥
+
+[४]:स्वयं शास्त्रानुकूल आचरण कर, विभिन्न प्रकारसे धर्मका महत्त्व दिखलाकर और लोगोंके हृदयोंमें प्रवेश करनेवाली अप्रतिम प्रभावशालिनी वाणीके द्वारा उपदेश-आदेश देकर सबके अन्तःकरणमें वेद, शास्त्र, परलोक, महापुरुष और भगवान्पर श्रद्धा उत्पन्न कर देना तथा सद्गुणोंमें और सदाचारोंमें विश्वास तथा प्रेम उत्पन्न करवाकर लोगोंमें इन सबको दृढ़तापूर्वक भलीभाँति धारण करा देना आदि सभी बातें धर्मकी स्थापनाके अन्तर्गत हैं।
+
+[५]:यद्यपि भगवान् बिना ही अवतार लिये अनायास ही सब कुछ कर सकते हैं और करते भी हैं ही; किंतु लोगोंपर विशेष दया करके अपने दर्शन, स्पर्श और भाषणादिके द्वारा सुगमतासे लोगोंको उद्धारका सुअवसर देनेके लिये एवं अपने प्रेमी भक्तोंका अपनी दिव्य लीलादिका आस्वादन करानेके लिये भगवान् साकाररूपसे प्रकट होते हैं। उन अवतारोंमें धारण किये हुए रूपका तथा उनके गुण, प्रभाव, नाम, माहात्म्य और दिव्य कर्मोंका श्रवण, कीर्तन और स्मरण करके लोग सहज ही संसार-समुद्रसे पार हो सकते हैं। यह काम बिना अवतारके नहीं हो सकता।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥4.8॥ साधू पुरुषों के कल्याण के लिये, और दुष्कर्मियों के विनाश के लिये, तथा धर्म कि स्थापना के लिये मैं युगों योगों मे जन्म लेता हूँ ॥
 </details>
 </details>
 

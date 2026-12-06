@@ -16,10 +16,27 @@ title = "39 श्रद्धावाल्ँलभते ज्ञानम�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/04_jnAna-yogaH_brahmArp/39_shraddhAvA.Nllabh.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 श्रद्धावाल्ँ लभते ज्ञानं तत्परः संयतेन्द्रियः।  
 ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति॥4.39॥
+</details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः ।  
+ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति॥३९॥
+</details>
+
+<details><summary>मूलम् - नीलकण्ठ-पाठः</summary>
+
+श्रद्धावांल्लभते ज्ञानं तत्परः संयतेन्द्रियः।  
+ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति ॥३९॥
+</details>
+
+<details><summary>कुम्भकोण-पाठ-टिप्पनी</summary>
+
+6-28-39 मत्परः संयतेन्द्रियः इति माध्वपाठः ॥
 </details>
 </details>
 
@@ -33,15 +50,18 @@ title = "39 श्रद्धावाल्ँलभते ज्ञानम�
 ॥4.39॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥4.39॥ पूर्व-श्लोकार्धयोर् अनन्तर-श्लोकार्धे व्युत्क्रमेण विवरण-रूपे इत्य् अभिप्रायेणाह -- **तद् एव स्पष्टम् आहेति।**
 </details>
 </details>
 
+
 एवम् उपदेशाज् ज्ञानं लब्ध्वा चोपदिष्ट-ज्ञान-वृद्धौ **श्रद्धावान्**,  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 After attaining knowledge through instruction in the manner described, he must have firm faith in it and the possibility of its development into ripe knowledge.
@@ -55,9 +75,11 @@ After attaining knowledge through instruction in the manner described, he must h
 </details>
 </details>
 
+
 **तत्-परः** तत्रैव नियत-मनास्  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He must be intent on it, i.e., his mind must be focussed thereupon.
@@ -70,18 +92,22 @@ He must be intent on it, i.e., his mind must be focussed thereupon.
 </details>
 </details>
 
+
 तद्-इतर-विषयात् **संयतेन्द्रियः**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He must control his senses and keep them away from all their objects.
 </details>
 </details>
 
+
 अचिरेण कालेनोक्त-लक्षण-विपाक-दशापन्नं **ज्ञानं लभते।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Soon will he then reach the aforesaid state of maturity and obtain knowledge.
@@ -97,9 +123,11 @@ Soon will he then reach the aforesaid state of maturity and obtain knowledge.
 </details>
 </details>
 
+
 तथा-विधं **ज्ञानं लब्ध्वा परां शान्तिम् अचिरेणाधिगच्छति** -- परं निर्वाणं प्राप्नोति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Soon after attaining such kind of knowledge, he will reach supreme peace, i.e., he attains the supreme Nirvana (realisation of the self).
@@ -118,7 +146,11 @@ Soon after attaining such kind of knowledge, he will reach supreme peace, i.e., 
 
 <details><summary>Govindacharya</summary>
 
-'Whoso is full of faith, is intent thereon, and is of subdued senses, he attains wisdom. Wisdom attained, soon after, attains he to Supreme Peace.'footnote{Cp. With XVIII-31.}
+'Whoso is full of faith, is intent thereon, and is of subdued senses, he attains wisdom. Wisdom attained, soon after, attains he to Supreme Peace.'[^gov_v_4_39_1]
+
+[^gov_v_4_39_1]: Cp. With XVIII-31.
+
+Receiving knowledge by instruction, (see verse 34 ante), growing more and more devoted and attentive as knowledge (or wisdom) ripens, and becoming more and more abstracted from external matters towards which the senses pull, one soon reaches the summit of wisdom. After attaining wisdom, he attains Supreme Peace, viz Nirvāṇa (Spiritual Bliss).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -280,6 +312,11 @@ to further the knowledge gained from Acharya – उपदिष्टज्ञ�
 
 nice and in these aspects there are no differences of opinion among the Acharyas.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person who is endowed with faith and who is intent on the Jnaana (with a focused mind on Karma-Yoga) and who maintains a strict sense-control, will obtain that mature Knowledge called Jnaana. Having obtained that Jnaana, that person attains the supreme peace, in no time (will reach Parama-Padham – Sri-VaikunTam).
+</details>
 </details>
 
 </div>
@@ -290,148 +327,205 @@ nice and in these aspects there are no differences of opinion among the Acharyas
 <details><summary>शङ्करः</summary>
 
 ॥4.39॥ **श्रद्धावान्** श्रद्धालुः **लभते ज्ञानम्।** श्रद्धालुत्वेऽपि भवति कश्चित् मन्द-प्रस्थानः  
-अत आह **तत्-परः** गुरूपासदनादौ अभियुक्तः ज्ञान-लब्ध्य्-उपाये श्रद्धावान्।  
-तत्-परः अपि अजितेन्द्रियः स्यात् इत्य् अतः  
-आह **संयतेन्द्रियः** संयतानि विषयेभ्यो निवर्तितानि यस्य इन्द्रियाणि स संयतेन्द्रियः।  
-य एवं-भूतः श्रद्धावान् तत्-परः संयतेन्द्रियश् च सः अवश्यं ज्ञानं लभते।  
-प्रणिपातादिस् तु बाह्यो ऽनैकान्तिको ऽपि भवति  
-मायावित्वादि-संभवात् न तु तत् श्रद्धावत्त्वादौ इत्य् एकान्ततः ज्ञान-लब्ध्य्-उपायः।  
-किं पुनः ज्ञान-लाभात् स्यात् इत्युच्यते **ज्ञानं लब्ध्वा  
-परं** मोक्षाख्यां **शान्तिम्** उपरतिम् **अचिरेण** क्षिप्रम् एव **अधिगच्छ**ति।  
-सम्यग्-दर्शनात् क्षिप्रम् एव मोक्षो भवतीति  
-सर्व-शास्त्र-न्याय-प्रसिद्धः सुनिश्चितः अर्थः॥  
-अत्र संशयः न कर्तव्यः पापिष्ठो हि संशयः कथम् इति उच्यते
-</details>
+अत आह **तत्-परः** गुरूपासदनादौ अभियुक्तः ज्ञान-लब्ध्य्-उपाये श्रद्धावान्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.39॥ **श्रद्धावान्** श्रद्धालुः **लभते ज्ञानम्।** श्रद्धालुत्वेऽपि भवति कश्चित् मन्दप्रस्थानः अत आह **तत्परः** गुरूपासदनादौ अभियुक्तः ज्ञानलब्ध्युपाये श्रद्धावान्। तत्परः अपि अजितेन्द्रियः स्यात् इत्यतः आह **संयतेन्द्रियः** संयतानि विषयेभ्यो निवर्तितानि यस्य इन्द्रियाणि स संयतेन्द्रियः। य एवंभूतः श्रद्धावान् तत्परः संयतेन्द्रियश्च सः अवश्यं ज्ञानं लभते। प्रणिपातादिस्तु बाह्योऽनैकान्तिकोऽपि भवति मायावित्वादिसंभवात् न तु तत् श्रद्धावत्त्वादौ इत्येकान्ततः ज्ञानलब्ध्युपायः। किं पुनः ज्ञानलाभात् स्यात् इत्युच्यते **ज्ञानं लब्ध्वा परं** मोक्षाख्यां **शान्तिम्** उपरतिम् **अचिरेण** क्षिप्रमेव **अधिगच्छ**ति। सम्यग्दर्शनात् क्षिप्रमेव मोक्षो भवतीति सर्वशास्त्रन्यायप्रसिद्धः सुनिश्चितः अर्थः॥ अत्र संशयः न कर्तव्यः पापिष्ठो हि संशयः कथम् इति उच्यते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.39 Sraddhavan, the man who has faith; labhate, attains; jnanam,
-Knowledge. Even when one has faith, he may be indolent. Therefore the
-Lord says, tatparah, who is diligent, steadfast in the service of the
-teacher, etc., which are the means of attaining Knowledge. Even when one
-has faith and is diligent, one may not have control over the organs.
-Hence the Lord says, samyata-indriyah, who has control over the
-organs-he whose organs (indriyani) have been withdrawn (samyata) from
-objects. He who is such, who is full of faith, diligent, and has control
-over the organs, does surely attain Knowledge. However, prostrations
-etc., which are external, are not invariably fruitful, for there is
-scope for dissimulation faith etc. But this is not so in the case of one
-possessing faith etc. Hence they are the unfailing means of acquiring
-Knowledge. What, again, will result from gaining Knowledge; This is
-being answered: Labdhva, achieving; jnanam, Knowledge; adhigacchati, one
-attains; acirena, soon indeed; param, supreme; santim, Peace, supreme
-detachment called Liberation. That Liberation soon follows from full
-Knowledge is a fact well ascertained from all the scriptures and
-reasoning. One should not entertain any doubt in this matter. For doubt
-is the most vicious thing. Why; The answer is being stated:
+4.39 Sraddhavan, the man who has faith; labhate, attains; jnanam, Knowledge. Even when one has faith, he may be indolent. Therefore the Lord says, tatparah, who is diligent, steadfast in the service of the teacher, etc., which are the means of attaining Knowledge.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.39॥ जिसके द्वारा निश्चय ही ज्ञानकी प्राप्ति हो जाती है वह उपाय
-बतलाया जाता है श्रद्धावान् श्रद्धालु मनुष्य ज्ञान प्राप्त किया करता है।
-श्रद्धालु होकर भी तो कोई मन्द प्रयत्नवाला हो सकता है इसलिये कहते हैं कि
-तत्पर अर्थात् ज्ञानप्राप्तिके गुरुशुश्रूषादि उपायोंमें जो अच्छी प्रकार
-लगा हुआ हो। श्रद्धावान् और तत्पर होकर भी कोई अजितेन्द्रिय हो सकता है
-इसलिये कहते हैं कि संयतेन्द्रिय भी होनाचाहिये। जिसकी इन्द्रियाँ वशमें की
-हुई हों यानी विषयोंसे निवृत्त कर ली गयी हों वह संयतेन्द्रिय कहलाता है।
-जो इस प्रकार श्रद्धावान् तत्पर और संयतेन्द्रिय भी होता है वह अवश्य ही
-ज्ञानको प्राप्त कर लेता है। जो दण्डवत्प्रणामादि उपाय हैं वे तो बाह्य हैं
-और कपटी मनुष्यद्वारा भी किये जा सकते हैं इसलिये वे ( ज्ञानरूप फल उत्पन्न
-करनेमें ) अनिश्चित भी हो सकते हैं। परंतु श्रद्धालुता आदि उपायोंमें कपट
-नहीं चल सकता इसलिये ये निश्चयरूपसे ज्ञानप्राप्तिके उपाय हैं।
-ज्ञानप्राप्तिसे क्या होगा सो ( उत्तरार्धमें ) कहते हैं ज्ञानको प्राप्त
-होकर मनुष्य मोक्षरूप परम शान्तिको यानी उपरामताको बहुत शीघ्रतत्काल ही
-प्राप्त हो जाता है। यथार्थ ज्ञानसे तुरंत ही मोक्ष हो जाता है यह सब
-शास्त्रों और युक्तियोंसे सिद्ध सुनिश्चित बात है।
+॥4.39॥ जिसके द्वारा निश्चय ही ज्ञानकी प्राप्ति हो जाती है वह उपाय बतलाया जाता है श्रद्धावान् श्रद्धालु मनुष्य ज्ञान प्राप्त किया करता है। श्रद्धालु होकर भी तो कोई मन्द प्रयत्नवाला हो सकता है इसलिये कहते हैं कि तत्पर अर्थात् ज्ञानप्राप्तिके गुरुशुश्रूषादि उपायोंमें जो अच्छी प्रकार लगा हुआ हो।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.39॥ कर्मयोगेन समाधियोगेन च संपन्नस्य ज्ञानोत्पत्तावन्तरङ्गं
-साधनम् उपदिशति **येनेति।** ज्ञान-लाभ-प्रयोजनम् आह **ज्ञानम् इति।** न केवलं
-श्रद्धालुत्वमेवासहायं ज्ञानलाभे हेतुर् अपि तु तात्पर्यम् अपीत्याह
-**श्रद्धालुत्वेऽपीति।** मन्द-प्रस्थानत्वं तात्पर्य-विधुरत्वं न च
-तस्योपदिष्टम् अपि ज्ञानम् उत्पत्तुम् ईष्टे तेन तात्पर्यम् अपि तत्र कारणं भवतीत्याह
-**अत आहेति।** अभियुक्तो निष्ठावान् उपासनादावित्यादि-शब्देन श्रवणादि
-गृह्यते।  
-न च श्रद्धा तात्पर्यं चेत्य् उभयम् एव ज्ञान-कारणं किंतु
-संयतेन्द्रियत्वम् अपि तद् अभावे श्रद्धादेर् अकिंचित्करत्वाद् इत्याशयेनाह
-**श्रद्धावान् इति।** उक्त-साधनानां ज्ञानेन सहैकान्तिकत्वम् आह **य एवं-भूत
-इति।**तद् विद्धि प्रणिपातेन इत्यादौ प्राग् एव
-प्रणिपातादेर् ज्ञान-हेतोर् उक्तत्वात्  
-किमितीदानीं हेत्वन्तरमुच्यते तत्राह
-**प्रणिपातादिस्त्विति।** तद् धि बहिर्-अङ्गम् इदं पुनर् अन्तरङ्गं न च तत्र ज्ञाने
-प्रतिनियमो मनस्य्-अन्यथा कृत्वा बहिर् अन्यथा-प्रदर्शनात्मनो मायावित्वस्य
-संभवाद् विप्रलम्भकत्वादेर् अपि संभावनोपनीतत्वादित्यर्थः।  
-मायावित्वादेः
-श्रद्धावत्त्व-तात्पर्यादावपि संभवादनैकान्तिकत्वमविशिष्टमित्याशङ्क्याह
-**नत्विति।** नहि मायया विप्रलम्भेन वा
-श्रद्धा-तात्पर्य-संयमाभियोगतो ऽनुष्ठातुमर्हन्तीत्यर्थः।  
-उत्तरार्धं
-प्रश्न-पूर्वकम् अवतार्य व्याकरोति **किं-पुनर् इत्य्-आदिना।**
-सम्यग्-ज्ञानाद् अभ्यासादि-साधनानपेक्षान् मोक्षो भवतीत्यत्र प्रमाणम् आह
-**सम्यग्-दर्शनाद् इति।** शास्त्र-शब्देनतम् एव विदित्वाज्ञानाद् एव तु कैवल्यम्
-इत्यादि विवक्षितम् न्यायस् तु ज्ञानाद् अज्ञान-विवृत्ते
-रज्ज्वादौ प्रसिद्धत्वाद् आत्म-ज्ञानाद् अपि निरपेक्षाद् अज्ञान तत्-कार्य-प्रक्षय-लक्षणो
-मोक्षः स्याद् इत्य् एवं-लक्षणः।
+॥4.39॥ कर्मयोगेन समाधियोगेन च संपन्नस्य ज्ञानोत्पत्तावन्तरङ्गं साधनम् उपदिशति **येनेति।** ज्ञान-लाभ-प्रयोजनम् आह **ज्ञानम् इति।** न केवलं श्रद्धालुत्वमेवासहायं ज्ञानलाभे हेतुर् अपि तु तात्पर्यम् अपीत्याह **श्रद्धालुत्वेऽपीति।** मन्द-प्रस्थानत्वं तात्पर्य-विधुरत्वं न च तस्योपदिष्टम् अपि ज्ञानम् उत्पत्तुम् ईष्टे तेन तात्पर्यम् अपि तत्र कारणं भवतीत्याह **अत आहेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सिरत्तैयुडऩ् कूडियवऩ् मोक्षत्तै अडैगिऱाऩ्।
+
+सिरत्तैयुडऩ् कूडिऩवऩायिऩुम् मन्दमाग पिरयत्ऩम् सॆय्बवऩागवुम् इरुप्पाऩ्। आगैयाल् अवऩ् सेवै मुदलिय उबायङ्गळाल् ञाऩत्तै अडैयवेण्डुम्। कुरुसेवै मुदलिय उबायङ्गळ् (तत्पर:) ऎऩ्बदागुम्।
+
+</details>
+
+</details>
+
+  
+तत्-परः अपि अजितेन्द्रियः स्यात् इत्य् अतः  
+आह **संयतेन्द्रियः** संयतानि विषयेभ्यो निवर्तितानि यस्य इन्द्रियाणि स संयतेन्द्रियः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Even when one has faith and is diligent, one may not have control over the organs. Hence the Lord says, samyata-indriyah, who has control over the organs-he whose organs (indriyani) have been withdrawn (samyata) from objects. He who is such, who is full of faith, diligent, and has control over the organs, does surely attain Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+श्रद्धावान् और तत्पर होकर भी कोई अजितेन्द्रिय हो सकता है इसलिये कहते हैं कि संयतेन्द्रिय भी होनाचाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अभियुक्तो निष्ठावान् उपासनादावित्यादि-शब्देन श्रवणादि गृह्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सिरत्तावाऩायुम्, तत्परऩायुम् इरुन्दालुम् इन्दिरिय कट्टुप्पाडु अऱ्ऱवऩाय् इरुक्कलाम्। आगैयाल् सम्यदेन् दिरयऩाग वेण्डुम् (इन्दिरियङ्गळै तऩ् वसप्पडुत्त वेण्डुम्) विषयङ्गळिल् इन्दिरियङ्गळ् सॆल्लविडामल् तडुक्क वेण्डुम्।
+
+</details>
+
+</details>
+
+  
+य एवं-भूतः श्रद्धावान् तत्-परः संयतेन्द्रियश् च सः अवश्यं ज्ञानं लभते।   
+प्रणिपातादिस् तु बाह्यो ऽनैकान्तिको ऽपि भवति  
+मायावित्वादि-संभवात् न तु तत् श्रद्धावत्त्वादौ इत्य् एकान्ततः ज्ञान-लब्ध्य्-उपायः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+However, prostrations etc., which are external, are not invariably fruitful, for there is scope for dissimulation faith etc. But this is not so in the case of one possessing faith etc. Hence they are the unfailing means of acquiring Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिसकी इन्द्रियाँ वशमें की हुई हों यानी विषयोंसे निवृत्त कर ली गयी हों वह संयतेन्द्रिय कहलाता है। जो इस प्रकार श्रद्धावान् तत्पर और संयतेन्द्रिय भी होता है वह अवश्य ही ज्ञानको प्राप्त कर लेता है। जो दण्डवत्प्रणामादि उपाय हैं वे तो बाह्य हैं और कपटी मनुष्यद्वारा भी किये जा सकते हैं इसलिये वे ( ज्ञानरूप फल उत्पन्न करनेमें ) अनिश्चित भी हो सकते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न च श्रद्धा तात्पर्यं चेत्य् उभयम् एव ज्ञान-कारणं किंतु संयतेन्द्रियत्वम् अपि तद् अभावे श्रद्धादेर् अकिंचित्करत्वाद् इत्याशयेनाह **श्रद्धावान् इति।** उक्त-साधनानां ज्ञानेन सहैकान्तिकत्वम् आह **य एवं-भूत इति।**तद् विद्धि प्रणिपातेन इत्यादौ प्राग् एव प्रणिपातादेर् ज्ञान-हेतोर् उक्तत्वात्  
+किमितीदानीं हेत्वन्तरमुच्यते तत्राह **प्रणिपातादिस्त्विति।** तद् धि बहिर्-अङ्गम् इदं पुनर् अन्तरङ्गं न च तत्र ज्ञाने प्रतिनियमो मनस्य्-अन्यथा कृत्वा बहिर् अन्यथा-प्रदर्शनात्मनो मायावित्वस्य संभवाद् विप्रलम्भकत्वादेर् अपि संभावनोपनीतत्वादित्यर्थः। मायावित्वादेः श्रद्धावत्त्व-तात्पर्यादावपि संभवादनैकान्तिकत्वमविशिष्टमित्याशङ्क्याह **नत्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु सिरत्तै उळ्ळवऩायुम्, तत्परऩायुम्, इन्दिरि यङ्गळै तऩ्वसम् सॆय्दवऩायुम् उळ्ळवऩ् ञाऩत्तै अडैगिऱाऩ्।
+
+साष्ट्टाङ्ग नंस्कार मुदलिय उबायङ्गळ् पाह्यमायुम्, कळ्ळत्तऩमुळ्ळवऩालुम् सॆय्य मुडियुम्। आगैयाल् इदु निच्चय मऱ्ऱदु। आऩाल् सिरत्तै मुदलिय उबायङ्गळ् कबडङ्गळाग मुडियादु। आगैयाल् अवर्गळ् निच्चयमाग ञाऩत्तै अडैवार्गळ्।
+
+</details>
+
+</details>
+
+  
+किं पुनः ज्ञान-लाभात् स्यात् इत्युच्यते **ज्ञानं लब्ध्वा  
+परं** मोक्षाख्यां **शान्तिम्** उपरतिम् **अचिरेण** क्षिप्रम् एव **अधिगच्छ**ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What, again, will result from gaining Knowledge; This is being answered: Labdhva, achieving; jnanam, Knowledge; adhigacchati, one attains; acirena, soon indeed; param, supreme; santim, Peace, supreme detachment called Liberation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु श्रद्धालुता आदि उपायोंमें कपट नहीं चल सकता इसलिये ये निश्चयरूपसे ज्ञानप्राप्तिके उपाय हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नहि मायया विप्रलम्भेन वा श्रद्धा-तात्पर्य-संयमाभियोगतो ऽनुष्ठातुमर्हन्तीत्यर्थः। उत्तरार्धं प्रश्न-पूर्वकम् अवतार्य व्याकरोति **किं-पुनर् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ञाऩत्तै अडैवदिऩाल् ऎऩ्ऩ आगुम्?
+
+ञाऩम् अडैन्द पिऩ्ऩर् मोक्षमॆऩ्ऱु मेलाऩ सान्दियैयुम् उबक्रमत्तैयुम् वॆगु सीक्रम् अडैगिऱाऩ्।
+
+</details>
+
+</details>
+
+  
+सम्यग्-दर्शनात् क्षिप्रम् एव मोक्षो भवतीति  
+सर्व-शास्त्र-न्याय-प्रसिद्धः सुनिश्चितः अर्थः॥   
+अत्र संशयः न कर्तव्यः पापिष्ठो हि संशयः कथम् इति उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That Liberation soon follows from full Knowledge is a fact well ascertained from all the scriptures and reasoning. One should not entertain any doubt in this matter. For doubt is the most vicious thing. Why; The answer is being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ज्ञानप्राप्तिसे क्या होगा सो ( उत्तरार्धमें ) कहते हैं ज्ञानको प्राप्त होकर मनुष्य मोक्षरूप परम शान्तिको यानी उपरामताको बहुत शीघ्रतत्काल ही प्राप्त हो जाता है। यथार्थ ज्ञानसे तुरंत ही मोक्ष हो जाता है यह सब शास्त्रों और युक्तियोंसे सिद्ध सुनिश्चित बात है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सम्यग्-ज्ञानाद् अभ्यासादि-साधनानपेक्षान् मोक्षो भवतीत्यत्र प्रमाणम् आह **सम्यग्-दर्शनाद् इति।** शास्त्र-शब्देनतम् एव विदित्वाज्ञानाद् एव तु कैवल्यम् इत्यादि विवक्षितम् न्यायस् तु ज्ञानाद् अज्ञान-विवृत्ते रज्ज्वादौ प्रसिद्धत्वाद् आत्म-ज्ञानाद् अपि निरपेक्षाद् अज्ञान तत्-कार्य-प्रक्षय-लक्षणो मोक्षः स्याद् इत्य् एवं-लक्षणः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+यदार्त्त ञाऩत्तिऩाल् सीक्किरम् मोक्षम् एऱ्पडुगिऱदु ऎऩ्बदु ऎल्ला सास्तिरङ्गळालुम् युक्तिगळालुम् सित्तम् सॆय्यप्पट्ट निच्चयमाऩ पॊरुळागुम्।
+
+पाबिष्ट्टऩुक्कल्लवा सन्देहम् वरुम्। इङ्गु सन्देहम् कॊळ्ळवेण्डियदिल्लै। ऎव्वाऱु? ऎऩ्ऱु कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥4.39॥ श्रद्धावान् ज्ञानं लभते।  
-श्रद्धावान् अपि मन्द-प्रयत्नो माभूदत आह
-**तत्पर इति।** तत्परोऽप्यजितेन्द्रियो माभूदत आह **संयतेन्द्रिय इति।**
-परां शान्तिं विदेह-कैवल्यम्।  
+श्रद्धावान् अपि मन्द-प्रयत्नो माभूदत आह **तत्पर इति।** तत्परोऽप्यजितेन्द्रियो माभूदत आह **संयतेन्द्रिय इति।** परां शान्तिं विदेह-कैवल्यम्।  
 अचिरेण प्रारब्ध-कर्म-समाप्तौ सत्याम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥4.39॥ योगेन योग्यतामापन्नस्य येनैकान्तेन तत्त्व-ज्ञानं भवति तम् उपायम् आह
-श्रद्धावान् इति।  
-गुरु-वेदान्त-वाक्येष्व् इदम् इत्थम् इत्य् आस्तिक्यं श्रद्धा
-तद्वान्।  
+॥4.39॥ योगेन योग्यतामापन्नस्य येनैकान्तेन तत्त्व-ज्ञानं भवति तम् उपायम् आह श्रद्धावान् इति।  
+गुरु-वेदान्त-वाक्येष्व् इदम् इत्थम् इत्य् आस्तिक्यं श्रद्धा तद्वान्।  
 तत्रापि तत्-परः गुरु-पासनादावभियुक्तः।  
-तत्रापि संयतानि विषयेभ्यो
-निवर्तितानि इन्द्रियाणि येन सः।  
-एवं विशेषण-त्रय-विशिष्टश् चेद् अवश्यं ज्ञानं
-लभते।  
-प्रणिपातादेर् माययापि संभवेन नैकान्तिकत्वमेतेषां न तथात्वम् अत
-एकान्तिकं ज्ञानं लब्ध वा किं स्याद् अत आह।  
-ज्ञानं लब्ध्वा परां शान्तिं
-मोक्षाभिधामचिरेण जन्मान्तरं लोकान्तर-गमनं च विनैवाधिगच्छति प्राप्नोति।
+तत्रापि संयतानि विषयेभ्यो निवर्तितानि इन्द्रियाणि येन सः।  
+एवं विशेषण-त्रय-विशिष्टश् चेद् अवश्यं ज्ञानं लभते।  
+प्रणिपातादेर् माययापि संभवेन नैकान्तिकत्वमेतेषां न तथात्वम् अत एकान्तिकं ज्ञानं लब्ध वा किं स्याद् अत आह।  
+ज्ञानं लब्ध्वा परां शान्तिं मोक्षाभिधामचिरेण जन्मान्तरं लोकान्तर-गमनं च विनैवाधिगच्छति प्राप्नोति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥4.39॥ येनैकान्तेन ज्ञान-प्राप्तिर् भवति स उपायः
-पूर्वोक्त-प्रणिपाताद्य्-अपेक्षयाप्यासन्नतर उच्यते।
-गुरु-वेदान्त-वाक्येष्व् इदम् इत्थम् एवेति  
-प्रमारूपास्तिक्य-बुद्धिः श्रद्धा
-तद्वान् पुरुषो लभते ज्ञानम्।  
-एतादृशो ऽपि कश्चिद् अलसः स्यात्तत्राह तत्-परः
-गुरूपासनादौ ज्ञानोपाये ऽत्यन्ताभियुक्तः।  
-श्रद्धावांस्तत्-परो ऽपि
-कश्चिद् अजितेन्द्रियः स्याद् अत आह संयतानि विषयेभ्यो निवर्तिता-नीन्द्रियाणि येन
-स संयतेन्द्रियः।  
-य एवं विशेषण-त्रय-युक्तः सो ऽवश्यं ज्ञानं लभते।
-प्रणिपातादिस् तु बाह्यो मायावित्वादि-संभवाद् अनैकान्तिको ऽपि।
-श्रद्धावत्त्वादिस्त्वैकान्तिक उपाय इत्य् अर्थः।  
-ईदृशेनोपायेन ज्ञानं लब्ध्वा
-परां चरमां शान्तिमविद्या तत्-कार्य-निवृत्ति-रूपां मुक्तिम् अचिरेण
-तद् अव्यवधानेनैवाधिगच्छति लभते।  
-यथाहि दीपः
-स्वोत्पत्तिमात्रेणैवान्ध-कारनिवृत्तिं करोति  
-न तु कंचित्सहकारिणम् अपेक्षते तथा
-ज्ञानम् अपि स्वोत्पत्तिमात्रेणैवाज्ञाननिवृत्तिं करोति न तु
-किंचित्प्रसंख्यानादिकमपेक्षत इति भावः।
+॥4.39॥ येनैकान्तेन ज्ञान-प्राप्तिर् भवति स उपायः पूर्वोक्त-प्रणिपाताद्य्-अपेक्षयाप्यासन्नतर उच्यते। गुरु-वेदान्त-वाक्येष्व् इदम् इत्थम् एवेति  
+प्रमारूपास्तिक्य-बुद्धिः श्रद्धा तद्वान् पुरुषो लभते ज्ञानम्।  
+एतादृशो ऽपि कश्चिद् अलसः स्यात्तत्राह तत्-परः गुरूपासनादौ ज्ञानोपाये ऽत्यन्ताभियुक्तः।  
+श्रद्धावांस्तत्-परो ऽपि कश्चिद् अजितेन्द्रियः स्याद् अत आह संयतानि विषयेभ्यो निवर्तिता-नीन्द्रियाणि येन स संयतेन्द्रियः।  
+य एवं विशेषण-त्रय-युक्तः सो ऽवश्यं ज्ञानं लभते। प्रणिपातादिस् तु बाह्यो मायावित्वादि-संभवाद् अनैकान्तिको ऽपि। श्रद्धावत्त्वादिस्त्वैकान्तिक उपाय इत्य् अर्थः।  
+ईदृशेनोपायेन ज्ञानं लब्ध्वा परां चरमां शान्तिमविद्या तत्-कार्य-निवृत्ति-रूपां मुक्तिम् अचिरेण तद् अव्यवधानेनैवाधिगच्छति लभते।  
+यथाहि दीपः स्वोत्पत्तिमात्रेणैवान्ध-कारनिवृत्तिं करोति  
+न तु कंचित्सहकारिणम् अपेक्षते तथा ज्ञानम् अपि स्वोत्पत्तिमात्रेणैवाज्ञाननिवृत्तिं करोति न तु किंचित्प्रसंख्यानादिकमपेक्षत इति भावः।
 </details>
 
 <details><summary>रामरायः - ३९</summary>
@@ -482,6 +576,12 @@ is the most vicious thing. Why; The answer is being stated:
 <details><summary>Mahadeva Sastri</summary>
 
 He obtains wisdom who is full of faith, who is devoted to it, and who has subdued the senses. Having obtained wisdom, he ere long attains to the Supreme Peace.
+
+The surest means of acquiring wisdom is taught as follows:
+
+A man full of faith obtains wisdom. But he may be slow; whence it is enjoined that he should ever be intently devoted to the means of obtaining wisdom, such as constant attendance on the Teachers (Gurus)[^ms_4_39_1]. A man of faith and devotion may not have mastery over the senses; whence it is also enjoined that he should withdraw his senses away from their engrossment in objects. Such a man of faith, devotion and self-control is sure to obtain wisdom. Mere external acts (iv. 34), such as long prostration before the Guru, may fail to produce the required effect, since they may be tinged with hypocrisy. But hyprocisy is impossible when a man is full of faith and so on. Whence these are the certain means of acquiring wisdom.—What is the result of this acquisition of wisdom?—The answer follows: Having obtained wisdom, he swiftly attains the Supreme Peace, called Moksha. That the right knowledge quickly leads to moksha is an established truth clearly taught by all śâstras as well as reason.
+
+[^ms_4_39_1]: And listening to their teachings. &c.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -535,6 +635,17 @@ He obtains wisdom who is full of faith, who is devoted to it, and who has subdue
 ’ इत्यादि-श्रुतेः ।  
 अज्ञाश्रद्-दधान-संशयात्मनामिहामुत्रापि सुखाभावं प्रकटयति—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या—ऽकर्मयोगेन समाधियोगेन च सम्पन्नस्य-- साक्षात् कारोत्पत्तौ अन्तरङ्गं साधनम् उपदिशति-श्रद्धावान् इतीऽत्यानन्दगिरिः । श्रद्धावान् शास्त्राचार्योपदेशे ऽइदम् इत्थमेवऽ इतिप्रमारूपास्तिक्यबुद्धिः श्रद्धा । ऽगुरुवेदान्तवाक्येषु ऽइदमित्यमेवेति प्रमारूपास्तिक्यबुद्धिः श्रद्धेतिमधुसूदनसरस्वती । तद्वान्, श्रद्धालुः । श्रद्धालुत्वेऽपि भवति कश्चिन्मन्दप्रयत्नः, इत्यत आह तत्पर इति । तत्परः ज्ञानलाभोपाये शास्त्रगुरूपासनादौ अभियुक्तः । श्रद्धावान् तत्परोऽपि अजितेन्द्रियो माभूदत आह—संयतेन्द्रिय इति । संयतानि विषयेभ्यो निवर्त्तितानि इन्द्रियाणि यस्य सः (एवंभूतो जिज्ञासुः) ज्ञानं लभते । ऽय एवंभूतः श्रद्धावांस्तत्परः संयतेन्द्रियश्च सोऽवश्यं ज्ञानं लभते । प्रणिपातादिस्तु बाह्योऽनैकान्तिकोऽपि भवति मायावित्वादिसंभवाद् न तु तथा तच्छ्रद्धावत्त्वादौ इत्येकान्ततो ज्ञानलब्ध्युपायः ।ऽ इति भाष्यम् । ज्ञानलाभस्य फलमाह--ज्ञानं लब्ध्वेति । ज्ञानं लब्ध्वा ब्रह्मात्मैक्यसाक्षात्कारं कृत्वा, परां मोक्षाख्यां शान्ति सुखम् अचिरेण क्षिप्रमेव अधिगच्छति । ऽसम्यग्दर्शनात् क्षिप्रं मोक्षो भवतीति सर्वशास्त्रन्यायप्रसिद्धः सुनिश्चितोऽर्थः ॥ऽ इति भाष्यम् । अत्रानन्दगिरिः—ऽशास्त्रशब्देन ऽतमेव विदित्वाऽ ऽज्ञानादेव तु कैवल्यम्ऽ इत्यादि विवक्षितम् । न्यायस्तु ज्ञानादज्ञाननिवृत्तेः रज्ज्वादौ प्रसिद्धत्वाद् आत्मज्ञानादपि निरपेक्षाद् अज्ञानतत्कार्यप्रक्षयलक्षणो मोक्षः स्यादित्येवंलक्षणः ॥ऽ इत्याह ।  
+अवतरणम्—यथोक्तसाधनवान् उपदेशम् अपेक्ष्य अचिरेण ब्रह्म साक्षात्करोति । साक्षात्कृतब्रह्मत्वे अचिरेणैव मोक्षं प्राप्नोतीत्येतस्मिन्नर्थे सर्वशास्त्रन्यायप्रसिद्धे सुनिश्‍चिते संशयो न कर्तव्यः । पापिष्ठो हि संशयः । कथम् ? इत्यत आह—अज्ञेति ।  
+व्याख्या—अज्ञश्च—अज्ञोऽनात्मज्ञः, स च । अश्रद्दधानश्च—गुरुवेदान्तवाक्यार्थे ऽइदम् एवं न भवत्येवऽ इति विपर्ययरूपा नास्तिक्यबुद्धिरश्रद्धा, तद्वान् अश्रद्दधानः स च । संशयात्मा ( च ), अत्रापि चकारोऽध्याहार्यः
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+श्रद्धावानिति । श्रद्धावान् श्रद्धा गुरुशास्त्रादौ विश्वासः विद्यते यस्य सः श्रद्धावान् ज्ञानं लभते प्राप्नोति । कथंभूतः श्रद्धावान् । तत्परः तदेव ज्ञानमेव परं श्रेष्ठपुरुषार्थः यस्य सः तत्परः । पुनः कथंभूतः संयतेंद्रियः । संयतानि विषयेभ्यः पराङ्मुखानि इंद्रियाणि यस्य सः संयतेंद्रियः सः श्रद्धावान् ज्ञानं ज्ञप्तिमात्रं लब्ध्वा तादात्म्यं प्राप्य अचिरेण ज्ञानव्यवधानेन परां चरमां शांतिं अविद्यानिवृत्तिरूपां मुक्तिं अधिगच्छति प्राप्नोति । यथा दीपः स्वोत्पत्तिमात्रेणैव अंधकारनिवृत्तिं करोति साहायं नापेक्षते तथा ज्ञानमपि स्वोत्पत्तिमात्रेणैव अज्ञाननिवृत्तिं करोति न तु कालांतरेण ।
 </details>
 </details>
 
@@ -550,15 +661,31 @@ He obtains wisdom who is full of faith, who is devoted to it, and who has subdue
 
 <details><summary>जयतीर्थः</summary>
 
-॥4.38 4.39॥ उत्तरस्य श्लोकत्रयस्य सङ्कीर्णार्थत्वादेकोक्त्यैव
-तात्पर्यमुक्त्वा तस्मादिति चतुर्थस्य प्रतिपाद्यमाह **तदि**ति। तस्य
-ज्ञानस्य साधनमन्तरङ्गं श्रद्धादिकम्। विरोध्यज्ञानादिकं ज्ञानस्य फलं
-परमशान्त्यादिकम्। विरोधिनः फलं विनाशादिकमिति।
+॥4.38 4.39॥ उत्तरस्य श्लोकत्रयस्य सङ्कीर्णार्थत्वादेकोक्त्यैव तात्पर्यमुक्त्वा तस्मादिति चतुर्थस्य प्रतिपाद्यमाह **तदि**ति। तस्य ज्ञानस्य साधनमन्तरङ्गं श्रद्धादिकम्। विरोध्यज्ञानादिकं ज्ञानस्य फलं परमशान्त्यादिकम्। विरोधिनः फलं विनाशादिकमिति।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 He who is full of faith and is devoted to Me alone and has mastery over his senses, obtains wisdom, and ere long thereafter attains Moksha (supreme bliss.)
+
+V. Ere long thereafter: if there be no Prârabdha Karma, he at once obtains release; but, if it remains, he does, after exhausting it by experience. (39)
+
+A. If knowledge and the means of knowledge are absent, naturally wrong notions would step in and the Lord points out the consequence of the latter.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+श्रद्धावान् लभते ज्ञानं तत्परः संयतेन्द्रिय इत्यत्र तत्परः ज्ञानपरः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+श्रद्धावानित्यादि श्लोकचतुष्टयस्याक्षरार्थस्तु– ज्ञानं स्तुत्वा तस्यान्तरङ्गसाधनं फलं चोच्यते– श्रद्धावानिति ॥ अत्रोक्तमस्ति । अनेन मम प्रयोजनमस्तीत्या-स्तिक्यबुद्धिमान् तत्परः ज्ञानलब्ध्युपायासक्तः संयतेन्द्रियः संयतानि विषयेभ्यः सम्यङ्-निवर्तितानीन्द्रियाणि यस्य स तथा । स च ज्ञानं लभते । एवम्भूतं ज्ञानं लब्ध्वा परां शान्तिम् अखिलक्लेशनिवृत्तिविशिष्टपरमानन्दलक्षणमोक्षम् अचिरेणाधिगच्छति असति प्रारब्धे, सति तु तस्मिन् तद्भोगसमनन्तरमेवेति शास्त्रान्तरसिद्धम् ॥ ३९ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+गुरुवेदान्तवाक्ये 'इदमित्थमेव' इति प्रमारूपास्तिक्यबुद्धिः श्रद्धा। तद्वान् पुरुषो ज्ञानं लभते। एतादृशः कश्चिदपच्कगे: स्यात्। तत्राह - मत्परः ज्ञानोपाये गुरूपासनादावत्यन्ताभियुक्तः। एतादृशः कश्चिदजितेन्द्रियतोऽपि स्यात्। तत्राह - संयतेन्द्रियः संयतानि विषयेभ्यो निवर्तितानीन्द्रियाणि येन सः। एवं विशेषणत्रययुक्तोऽवश्यं ज्ञानं प्राप्नोति। प्रागुक्तप्रणिपातादिस्तु बाह्यः, मायाविनाऽपि सम्भवादनैकान्तिकः। श्रद्धावत्त्वादित्वैकान्तिक इत्यर्थः। एतादृशोपायेन लब्ध्वा , अचिरेणैव ज्ञानाव्यवहितोत्तरकालेनैव पराम् अविद्यानिवृत्तिपूर्वकस्वस्वरूपानन्दाविर्भावरूपां² मुक्तिम् अधिगच्छति। यथा दीपोदयोत्तरकाल एवान्धकारनिवृत्तिः, न विलम्बेन, तथा भगवदापरोक्ष्योदयकाल एव जीवानन्दाच्छादिकाविद्यानिवृत्तिः, नतु विलम्बेनेति भावः¹ । अत्र संशयो न कार्य इत्याह - अज्ञ इति॥
 </details>
 </details>
 
@@ -600,18 +727,12 @@ He who is full of faith and is devoted to Me alone and has mastery over his sens
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥4.39॥ तादृशज्ञानदाने गुरूणां परीक्ष्ये शिष्ये श्रद्धैवेति
-तामभिमुखीकरोति श्रद्धावानिति। शान्तिं चित्तोपशमम्।
+॥4.39॥ तादृशज्ञानदाने गुरूणां परीक्ष्ये शिष्ये श्रद्धैवेति तामभिमुखीकरोति श्रद्धावानिति। शान्तिं चित्तोपशमम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥4.39॥ तत्कालज्ञानं सूक्ष्मत्वान्न भवतीति निरन्तरं तत्परः सन्
-जितेन्द्रियस्तिष्ठेत् तेन तत्प्राप्तिः स्यादित्याह श्रद्धावानिति।
-श्रद्धावान् श्रद्धायुक्तः पूर्वोक्तप्रकारकगुरुसेवादौ तत्परस्तन्निष्ठः
-गुरुनिष्ठो ज्ञाननिष्ठो वा संयतेन्द्रियः वशीकृतेन्द्रियः निवृत्तविषयो यः
-स ज्ञानं लभते प्राप्नोति। ततो ज्ञानं लब्ध्वा अचिरेण शीघ्रमेव परांशान्तिं
-मद्भक्तिं अधिगच्छति प्राप्नोति।
+॥4.39॥ तत्कालज्ञानं सूक्ष्मत्वान्न भवतीति निरन्तरं तत्परः सन् जितेन्द्रियस्तिष्ठेत् तेन तत्प्राप्तिः स्यादित्याह श्रद्धावानिति। श्रद्धावान् श्रद्धायुक्तः पूर्वोक्तप्रकारकगुरुसेवादौ तत्परस्तन्निष्ठः गुरुनिष्ठो ज्ञाननिष्ठो वा संयतेन्द्रियः वशीकृतेन्द्रियः निवृत्तविषयो यः स ज्ञानं लभते प्राप्नोति। ततो ज्ञानं लब्ध्वा अचिरेण शीघ्रमेव परांशान्तिं मद्भक्तिं अधिगच्छति प्राप्नोति।
 </details>
 </details>
 
@@ -621,11 +742,159 @@ He who is full of faith and is devoted to Me alone and has mastery over his sens
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥4.39॥ किंच **श्रद्धावानिति।** श्रद्धावान् गुरूपदिष्टेऽर्थे
-आस्तिक्यबुद्धिमान्। तत्परस्तदेकनिष्ठः। संयतेन्द्रियश्च तज्ज्ञानं लभते
-नान्यः। अतः श्रद्धादिसंपत्त्या ज्ञानलाभात्प्राक्कर्मयोग एव
-शुद्ध्यर्थमनुष्ठेयः। ज्ञानलाभानन्तरं तु न तस्य किंचित्कृत्यमस्तीत्याह।
-ज्ञानं लब्ध्वा त्वचिरेण परां शान्तिं मोक्षं प्राप्नोति।
+॥4.39॥ किंच **श्रद्धावानिति।** श्रद्धावान् गुरूपदिष्टेऽर्थे आस्तिक्यबुद्धिमान्। तत्परस्तदेकनिष्ठः। संयतेन्द्रियश्च तज्ज्ञानं लभते नान्यः। अतः श्रद्धादिसंपत्त्या ज्ञानलाभात्प्राक्कर्मयोग एव शुद्ध्यर्थमनुष्ठेयः। ज्ञानलाभानन्तरं तु न तस्य किंचित्कृत्यमस्तीत्याह। ज्ञानं लब्ध्वा त्वचिरेण परां शान्तिं मोक्षं प्राप्नोति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/04_jnAna-yogaH_brahmArp/39_shraddhAvA.Nllabh.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तर्हि कीदृशः सन् कदा प्राप्नोतीत्य् अत आह श्रद्धावान् इति । श्रद्धा निष्काम-कर्मणैवान्तःकरण-शुद्ध्यैव ज्ञानं स्याद् इति शास्त्रार्थं आस्तिक्य-बुद्धिस् तद्वान् एव । तत्-परस् तद्-अनुष्ठान-निष्ठस् तादृशो ऽपि यदा संयतेन्द्रियः स्यात् तदा परां शान्तिम् संसार-नाशम् ॥३९॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+कीदृशः सन् कदा विन्दतीत्य् आह श्रद्धावान् इति । निष्कामेन कर्मणा हृद्-विशुद्धौ ज्ञानं स्याद् इति । दृढ-विश्वासः श्रद्धा तद्वान् । तत्-परस् तद्-अनुष्ठान-निष्ठस् तादृग् अपि यदा संयतेन्द्रियस् तदा परां शान्तिम् मुक्तिम् ॥३९॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/04_jnAna-yogaH_brahmArp/39_shraddhAvA.Nllabh.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+ननु कालेन योगसंसिद्धः स्वयमेव ज्ञानं लभते चेत्तर्हि पूर्वोक्तगुर्वभिगमनप्रणिपातादेरप्रयोजकत्वं स्यादित्याशङ्कानिरासार्थं ज्ञानाधिकारिणं विशिनष्टि-श्रद्धावानिति । योगसंसिद्धः स्वयं ज्ञानं लभते इति सत्यं, तथापि स किंगुणविशिष्टोऽभिप्रेतस्तं शृणु, श्रद्धावानिति । गुरुशास्त्रोक्तवाक्यार्थे एवमेवायमित्यास्तिक्यबुद्धिः श्रद्धा, तद्वान्। न चैतावत्त्वमेवापि तु तत्परः गुरूपासनशास्त्राभ्यासयोः सदोद्युक्तः । तद्विरोधिनिरासार्थमाह-संयतेन्द्रिय इति । श्रद्धावत्त्वेऽपि इन्द्रियचाञ्चल्यं चेद्गुरुशास्त्रसेवादिपरता न स्यादतः सम्यग्यनानि वशीकृतानीन्द्रियाणि येन स एव ज्ञानं लभते, नान्यः । तस्मात्पूर्वं निष्कामकर्मयोगानुष्ठानेनान्तःकरणशुद्ध्या श्रद्धादिसंपत्त्या ज्ञानलाभः स्यादिति सर्वं निरवद्यम् । एवं साधनपरंपरया ज्ञानं लब्ध्वा प्राप्य विक्षेपहेतुकर्मात्मिकाविद्यानाशेन परां शान्तिं मुक्तिलक्षणामचिरेणैवाधिगच्छति प्राप्नोति ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(श्रद्धावांल् लभते ज्ञानं तत्परः संयतेन्द्रियः । ज्ञानं लब्ध्वा परां शान्तिम् अचिरेणाधिगच्छति ॥ )
+
+श्रद्धावान् इति । श्रद्धास्तिक्यबुद्धिर् आदरप्रत्ययस् तद्वांस् तत्परश् च श्रवणमननादिषु व्यापृतः । कश् च व्याप्रियते । संयतेन्द्रियः । स लभते । तच् च लब्ध्वा परां शान्तिं मुक्तिम् अचिरेण क्षिप्रं चाधिगच्छति ॥ ३९ ॥
+
+श्रद्धावान् इत्य् उक्तम् । तस्य प्रत्युदाहरणार्थम् आह ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+ज्ञानयोगसिद्धेःअन्तरङ्गसाधनानिआहभगवान्-
+
+1)श्रद्धा-वैदान्तवाक्येषुइदंइत्थमेवइतिप्रमारूपाआस्तिक्यबुद्धिः,तद्वान्श्रद्धावान्
+
+एतादृशोऽपिकश्चित्अलसःइतिचेत्
+
+2)तत्परः-गुरूपासनादौज्ञानोपायेअत्यन्त-अभियुक्तः,
+
+श्रद्धावान्\+तत्परोपिकश्चित्अजितेन्द्रियःस्यात्,अतः
+
+3)संयतेन्द्रियः-
+
+संयतानि=विषयेभ्योनिवर्तितानि,
+
+इन्द्रियाणियेनसः।
+
+एवंविशेषणत्रययुक्तःसःअवश्यंज्ञानंलभते।
+
+ईदृशेनउपायेणज्ञानंलब्ध्वा
+
+परां-चरमाम्
+
+शान्तिं-अविद्यानिवृत्तिरूपां
+
+मुक्तिम्
+
+अचिरेण-विनाव्यवधानम्,
+
+अविलम्बेन
+
+अधिगच्छति-लभते(असति प्रारब्धे)।
+
+_నన్దిని_
+
+_భగవంతుడు,జ్ఞానప్రాప్తితప్పకుండాకలిగేఉపాయాన్నిచెపుతున్నాడు–
+
+శ్రద్ధావాంల్లభతేజ్ఞానంతత్పరఃసంయతేన్ద్రియః,
+
+జ్ఞానంలబ్ధ్వాపరాంశాన్తిమచిరేణాధిగచ్ఛతి.
+
+స్థూలార్థము-
+
+1.శ్రద్ధఉన్నవారుజ్ఞానాన్నిపొందేందుకుఅర్హులు.శ్రద్ధయేసమస్తంకాదు.
+
+2.మందాధికారులూఉంటారుకావునకేవలశ్రద్ధతోప్రయోజనంసున్న.తత్పరత్వంకూడా అవసరం.అంటేనిరంతరప్రయత్నం.
+
+3.శ్రద్ధ\+తత్పరతఉన్నా,ఇంద్రియజయంలేకపోతేఫలితంఉండదు.కనుక
+
+సంయతేంద్రియుడూకావలెను.
+
+పైమూడులక్షణాలూఉంటేతప్పకుండాజ్ఞానాన్నిపొందుతాడు.
+
+జ్ఞానంలభిస్తేశాంతినిత్వరలోపొందుతాడు.
+
+Here is a triad ofcharacteristics to be successful in gaining knowledge. These three features constitute the means of knowledge without fail.
+
+A person with 1) faith wins knowledge.
+
+One should be 2) intent upon... proceed slowly even though faithful. He is advised to approach a teacher etc . 3) one should master his senses too.
+
+Prostration (प्रणिपातेन/परिप्रश्नेन/सेवया) etc told in the shloka 4.34 may not be sincere and may be hypocritical too!This hypocrisy etc are out of question when faith,intent and mastering senses are present.
+
+చర్చ-
+
+జ్ఞానాధికారులుఎవరు?వారిగుణాలుఏమిటి?
+
+భగవంతుడుమూడుగుణాలసమాహారాన్నిచెపుతున్నాడు-ఆత్రితయము-
+
+1శ్రద్ధ,
+
+2తత్పరత్వము,
+
+3సంయతేన్ద్రియత్వము.
+
+1)श्रद्धावान्శ్రద్ధావాన్-తత్త్వమసిఅనేశ్రుతిబ్రహ్మాత్మైకత్వాన్నిబోధిస్తున్నది.అప్పుడుగురువూ,శాస్త్రమూచెప్పినదానిలోఇదమిత్థం(ఇదియిదే)అనేప్రమారూపఆస్తిక్యబుద్ధికలవాడు,
+
+శ్రద్ధావంతుడైనాబహిర్ముఖత్వంఉంటేజ్ఞానంసిద్ధించదుకనుక
+
+2)संयतेन्द्रियःసంయతేన్ద్రియః-సంయతములు,ఆయాఇన్ద్రియ విషయాలలో
+
+ప్రవృత్తంకాని ఉభయేంద్రియాలు(జ్ఞాన\+కర్మఇన్ద్రియాలు)కలవాడు,
+
+శ్రద్ధావంతుడూ,సంయతఇంద్రియుడూఅయినా-మనస్సులోపలవిక్షేపంజరిగి
+
+విషయాసక్తుడుకావచ్చునుకదా,కనుక
+
+3)तत्परःతత్పరః-అన్నిసమయాలలోనూఅన్తర్బాహ్యవృత్తులతోబ్రహ్మాకారంచూచుటలో,పరః=ఆసక్తిగలవాడు,కావలెను.
+
+ఇలాశ్రద్ధావత్వ,సంయతేన్ద్రియత్వ,తత్పరత్వసాధనసంపత్తిగలయతి-
+
+अचिरेणఅచిరేణ-వెంటనే
+
+पराम्పరామ్-మోక్షాన్ని
+
+अधिगच्छतिఅధిగచ్ఛతి-పొందును.
+
+దణ్డవత్ప్రణామముమొదలైనవి'ఆషాఢభూ'తులకూఉంటాయికనుక
+
+ఏకాన్త ఫలదాయులుకావు;ఫలంతప్పకదొరుకుతుందన్నభరోసాలేదు. (ఏకాన్తంఅంటేనిశ్చితముएकःअंतःनिश्चयोयत्रतदेकान्तम्)
+
+...ఇతిభావః...mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+तादृशज्ञानं कथं प्राप्यत इत्यत्राह । श्रद्धावान् श्रद्धामयोऽयं पुरुषः यो यच्छ्रद्धः स एव सः इति न्यायेन तादृशज्ञानप्राप्तये श्रद्धालुरेव जीवात्मा प्रभवति न तु श्रद्धाहीनः । श्रद्धालुत्वेऽपि तदनुगुणप्रयत्नाद्यभावे शिवज्ञानं न लभ्येत इत्यतः तत्परः इत्याह ।  
+तत्परस्तादृशज्ञानैकसाधनप्रवणो जीवस्तल्लभत इत्यर्थः । तत्परत्वेऽपि विषयचपलश्चेत् जीवस्तन्न लभते इत्यतः संयतेन्द्रिय इत्युक्तम् ।  
+लौकिकविषयविमुखस्यैव तत्सिद्धिरिति भावः । एतादृशं ज्ञानं लब्ध्वा परां शान्तिं परिपूर्णशान्तिरूपं मोक्षमचिरेण शीघ्रमेव अधिगछति प्राप्नोति जितेन्द्रियः श्रद्धावान् साधकः ॥ ३९ ॥
+</details>
 
 </details>
 
@@ -641,8 +910,7 @@ He who is full of faith and is devoted to Me alone and has mastery over his sens
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.39 The man who has faith, is diligent and has control over the organs,
-attains Knowledge. Achieving Knowledge, one soon attains supreme Peace.
+4.39 The man who has faith, is diligent and has control over the organs, attains Knowledge. Achieving Knowledge, one soon attains supreme Peace.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -662,22 +930,43 @@ attains Knowledge. Achieving Knowledge, one soon attains supreme Peace.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.39 श्रद्धावान् the man of faith; लभते obtains; ज्ञानम् knowledge;
-तत्परः devoted; संयतेन्द्रियः who has subdued the senses; ज्ञानम्
-knowledge; लब्ध्वा having obtained; पराम् supreme; शान्तिम् to peace;
-अचिरेण at once; अधिगच्छति attains.Commentary He who is full of faith;
-who constantly serves his Guru and hears his teachings; who has subdued the senses surely gets the knowledge and ickly attains the supreme peace or salvation (Moksha). All the above three alifications are indispensable for an aspirant if he wants to attain to the supreme peace of the Eternal ickly. One alifiaction alone will not suffice.
-(Cf.X.10;11)
+4.39 श्रद्धावान् the man of faith; लभते obtains; ज्ञानम् knowledge; तत्परः devoted; संयतेन्द्रियः who has subdued the senses; ज्ञानम् knowledge; लब्ध्वा having obtained; पराम् supreme; शान्तिम् to peace; अचिरेण at once; अधिगच्छति attains.Commentary He who is full of faith; who constantly serves his Guru and hears his teachings; who has subdued the senses surely gets the knowledge and ickly attains the supreme peace or salvation (Moksha). All the above three alifications are indispensable for an aspirant if he wants to attain to the supreme peace of the Eternal ickly. One alifiaction alone will not suffice. (Cf.X.10;11)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The man of faith, zeal, and self-control attains knowledge; having attained knowledge, he immediately attains supreme Peace.
+
+Further, The man of faith etc. The man of faith, one who believes in the teaching of the Guru, of zeal, who is solely devoted to that (teaching), and of self-control, attains that knowledge and none else. Therefore, before one attains knowledge through the acquisition of faith etc., one has to follow the way of action alone for purification; but after knowledge is attained, there is nothing to be performed by him. This is being stated: Having attained knowledge, he immediately attains supreme Peace, Liberation.
 </details>
 
 <details><summary>Telang</summary>
 
 He who has faith, whose senses are restrained, and who is assiduous, obtains knowledge. Obtaining knowledge, he acquires, without delay, the highest tranquillity.
+</details>
+
+<details><summary>Ganguli</summary>
+
+He obtaineth knowledge, who hath faith and is intent on it and who hath his senses under control; obtaining knowledge one findeth the highest tranquillity in no length of time.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The man with Shraddhâ, the devoted, the master of one's senses, attains (this) knowledge. Having attained knowledge one goes at once to the Supreme Peace.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The man who is full of faith[^112]obtaineth wisdom, and he also who hath mastery over his senses; and, having obtained wisdom, he goeth swiftly to the supreme Peace.(39)
+
+[^112]: "* Who is intent upon faith."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The man who is full of faith obtaineth wisdom, and he also who hath mastery over his senses; and having obtained wisdom he goeth swiftly to the Supreme Peace. (39)
+
+**श्रद्धावान्** the faithful; **लभते** obtains; **ज्ञानं** wisdom; **तत्परः** intent; **संयतेन्द्रियः** = **संयतानिइंद्रियाणि यस्य सः** controlled, senses, whose he; **ज्ञानं** wisdom; **लब्ध्वा** having obtained; **परां** (to) the highest; **शांतिम्** to peace; **अ-चिरेण** without-delay; **अधिगच्छति** goes
 </details>
 </details>
 
@@ -688,89 +977,34 @@ He who has faith, whose senses are restrained, and who is assiduous, obtains kno
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।4.39।। जो जितेन्द्रिय तथा साधन-परायण है, ऐसा श्रद्धावान् मनुष्य
-ज्ञानको प्राप्त होता है और ज्ञानको प्राप्त होकर वह तत्काल परम शान्तिको
-प्राप्त हो जाता है।
+॥4.39॥ जो जितेन्द्रिय तथा साधन-परायण है, ऐसा श्रद्धावान् मनुष्य ज्ञानको प्राप्त होता है और ज्ञानको प्राप्त होकर वह तत्काल परम शान्तिको प्राप्त हो जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-4.39।।***व्याख्या--*तत्परः संयतेन्द्रियः--**इस श्लोकमें श्रद्धावान्
-पुरुषको ज्ञान प्राप्त होनेकी बात आयीहै। अपनेमें श्रद्धा कम होनेपर भी
-मनुष्य भूलसे अपनेको अधिक श्रद्धावाला मान सकता है, इसलिये भगवान्ने
-श्रद्धाकी पहचानके लिये दो विशेषण दिये हैं **'संयतेन्द्रियः'** और
-तत्परः। जिसकी इन्द्रियाँ पूर्णतया वशमें हैं, वह **'संयतेन्द्रियः'** है और
-जो अपने साधनमें तत्परतापूर्वक लगा हुआ है वह **'तत्परः'** है। साधनमें
-तत्परताकी कसौटी है--इन्द्रियोंका संयत होना। अगर इन्द्रियाँ संयत नहीं हैं
-और विषय-भोगोंकी तरफ जाती हैं, तो साधन-परायणतामें कमी समझनी चाहिये।
+4.39॥***व्याख्या--*तत्परः संयतेन्द्रियः--**इस श्लोकमें श्रद्धावान् पुरुषको ज्ञान प्राप्त होनेकी बात आयीहै। अपनेमें श्रद्धा कम होनेपर भी मनुष्य भूलसे अपनेको अधिक श्रद्धावाला मान सकता है, इसलिये भगवान्ने श्रद्धाकी पहचानके लिये दो विशेषण दिये हैं **'संयतेन्द्रियः'** और तत्परः। जिसकी इन्द्रियाँ पूर्णतया वशमें हैं, वह **'संयतेन्द्रियः'** है और जो अपने साधनमें तत्परतापूर्वक लगा हुआ है वह **'तत्परः'** है। साधनमें तत्परताकी कसौटी है--इन्द्रियोंका संयत होना। अगर इन्द्रियाँ संयत नहीं हैं और विषय-भोगोंकी तरफ जाती हैं, तो साधन-परायणतामें कमी समझनी चाहिये।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।4.39।। योग्यता के बिना किसी भी लक्ष्य की प्रप्ति नहीं होती। इस श्लोक
-में वर्णित आवश्यक गुणों को समझने से यह भी स्पष्ट हो जायेगा कि अनेक
-वर्षों तक साधना करने पर भी कुछ साधक लक्ष्य तक क्यों नहीं पहुँच पाते हैं।
-श्रद्धा तत्परता (भक्ति) तथा इंद्रिय संयम ये वे तीन अत्यावश्यक गुण हैं
-जिनके द्वारा जीवत्व के बन्धनों से मुक्त होकर हम देवत्व को प्राप्त करने
-की आशा कर सकते हैं। परन्तु इन तीनों शब्दों के अर्थों के विषय में अनेक
-विपरीत धारणायें फैल गयी हैं। श्रद्धा अनेक पाखण्डी गुरु लोगों की धार्मिक
-भावनाओं का अनुचित लाभ उठाते हुये श्रद्धा शब्द की आड़ में विपुल धन अर्जित
-करते हैं। श्रद्धा शब्द का अर्थ अन्धविश्वास करके सामान्य भक्त जनों के
-बौद्धिक एवं मानसिक विकास की सर्वथा उपेक्षा कर दी जाती है। श्रद्धा का
-अर्थ यह नहीं है कि दैवी माने जाने वाली किसी घोषणा को बिना सोचे समझे वैसे
-ही स्वीकार कर लिया जाय। श्री शंकराचार्य के अनुसार श्रद्धा वह है जिसके
-द्वारा मनुष्य शास्त्र एवं आचार्य द्वारा दिये गये उपदेश से तत्त्व का
-यथावत् ज्ञान प्राप्त कर सकता है। तत्पर आत्मविकास के किसी भी मार्ग पर
-अग्रसर साधक के लिये आवश्यक है कि वह उस मार्ग की ओर पूर्ण ध्यान दे तथा मन
-में ईश्वर का स्मरण रखे। शास्त्रों का केवल बौद्धिक अध्ययन हमें अन्तकरण
-शुद्धि प्रदान नहीं कर सकता। मन और बुद्धि को संगठित करके उपनिषदों में
-उपदिष्ट जीवन जीना चाहिये। जितेन्द्रिय आत्मसंयम के बिना श्रद्धा और ज्ञान
-में दृढ़ता आनी कठिन है। इन्द्रियां ही हमें विषयों की ओर आकर्षित करके
-खींच ले जाती हैं। एक बार वैषयिक उपभोगों में आसक्त हो जाने पर जीवन के
-उच्च मूल्यों को बनाये रखना संभव नहीं होता। दिव्य मार्ग पर चलने का अर्थ
-है विषयोपभोग की नालियों से बाहर निकल जाना। ये दोनों प्रकार के जीवन
-परस्पर विरोधी हैं। एक की उपस्थिति में दूसरे का अभाव होता है। जहाँ हृदय
-में शान्ति के प्रकाश का उदय हुआ वहाँ वैषयिक और पाशविक प्रवृत्तियों से
-उत्पन्न क्षोभ का अन्धकार नष्ट हो जाता है अस्तु साधक के लिये आत्मसंयम का
-जीवन अनिवार्य हो जाता है। विषय सुख का त्याग कर स्वयं में तथा शास्त्रों
-में विश्वास रखते हुए दिव्य लक्ष्य को ही प्राप्त करने का प्रयत्न क्यों
-करना चाहिये साधना की प्रारम्भिक अवस्था में साधक बुद्धि के स्तर पर ही
-रहता है और बुद्धि का कार्य प्रत्येक वस्तु के कारण की खोज करना है।
-स्वाभाविक है कि विचारशील पुरुष के मन में प्रश्न उठेगा कि आखिर विषय सुख
-के त्य़ाग का फल क्या होगा दूसरी पंक्ति में इसका उत्तर दिया गया
-है। उपनिषदों के मन्त्रद्रष्टा ऋषियों का यह निश्चयात्मक आश्वासन है कि
-श्रद्धावान तत्पर और जितेन्द्रिय पुरुष आत्मज्ञान को प्राप्त करता है। यहां
-भगवान् कहते हैं कि इस ज्ञान का फल है परम शान्ति। पूर्व श्लोक के समान
-यहां भी इस शान्ति को प्राप्त करने का निश्चित समय नहीं बताया गया क्योंकि
-वह साधक के प्रयत्न पर निर्भर करता है। परन्तु यह निश्चित है कि ज्ञान को
-प्राप्त कर शीघ्र ही वह परम शान्ति को प्राप्त होता है। परमशान्ति परम का
-अर्थ है अनन्त। अत परम शान्ति वह है जो कभी क्षीण नहीं होती। आज के युग में
-जहां शान्ति के नाम पर युद्ध होते रहते हैं वहां इस श्लोक में निर्दिष्ट
-शान्ति को भी कोई व्यक्ति शंका की दृष्टि से देखे तो कोई आश्चर्य नहीं।
-समयसमय पर शान्ति वार्ता करने वाले राजनीतिज्ञों की यह शान्ति नहीं है वरन्
-मनोविज्ञान की दृष्टि से इसका गंभीर अर्थ है। यह एक सुविदित तथ्य है कि
-प्रत्येक प्राणी जीवन पर्यन्त प्रति क्षण अधिकाधिक सुख प्राप्त करने का
-प्रयत्न करता रहता है। श्वसन तथा भोजन से लेकर युद्ध और नाश के द्वारा
-सम्पूर्ण विश्व पर आधिपत्य स्थापित करने के सुनियोजित प्रयत्नों तक
-प्रत्येक मनुष्य का ध्येय सुख प्राप्ति ही है। केवल मनुष्य ही नहीं बल्कि
-पशु एवं वनस्पति भी इसी के लिये कार्यरत रहते हैं। इसका अर्थ यह हुआ कि सुख
-प्राप्ति की आन्तरिक प्रेरणा के बिना कोई भी कर्म संभव नहीं हो सकता। इस
-प्रकार यदि जगत् में सभी प्राणी अधिकसेअधिक सुख पाने तथा उसके रक्षण के
-लिये प्रयत्नशील रहते हैं तब जीवन का सर्वोच्च लक्ष्य शाश्वत सुख अनन्त
-आनन्द ही होना चाहिये ऐसा आनन्द कि जहां सब संघर्ष समाप्त हो जाते हैं सब
-इच्छाएं पूर्ण हो जाती हैं और मन के सभी विक्षेपों का सदा के लिये अन्त हो
-जाता है। सुख की कामना के कारण ही मन में विक्षेप उत्पन्न होते हैं तथा
-मनुष्य शरीर द्वारा बाह्य जगत् में कर्म करता है। पारमार्थिक शाश्वत आनन्द
-के प्राप्त होने पर मन के विक्षेप तथा शारीरिक शिथिलता दोनों का ही कष्ट
-समाप्त हो जाता है। इसलिये परम शान्ति का अर्थ है परम आनन्द। यही हमारे
-जीवन का वास्तविक लक्ष्य है। इस विषय में संशय नहीं करना चाहिये क्योंकि
-संशय बड़ा पापिष्ठ है। कैसे सुनो
+॥4.39॥ योग्यता के बिना किसी भी लक्ष्य की प्रप्ति नहीं होती। इस श्लोक में वर्णित आवश्यक गुणों को समझने से यह भी स्पष्ट हो जायेगा कि अनेक वर्षों तक साधना करने पर भी कुछ साधक लक्ष्य तक क्यों नहीं पहुँच पाते हैं। श्रद्धा तत्परता (भक्ति) तथा इंद्रिय संयम ये वे तीन अत्यावश्यक गुण हैं जिनके द्वारा जीवत्व के बन्धनों से मुक्त होकर हम देवत्व को प्राप्त करने की आशा कर सकते हैं। परन्तु इन तीनों शब्दों के अर्थों के विषय में अनेक विपरीत धारणायें फैल गयी हैं। श्रद्धा अनेक पाखण्डी गुरु लोगों की धार्मिक भावनाओं का अनुचित लाभ उठाते हुये श्रद्धा शब्द की आड़ में विपुल धन अर्जित करते हैं। श्रद्धा शब्द का अर्थ अन्धविश्वास करके सामान्य भक्त जनों के बौद्धिक एवं मानसिक विकास की सर्वथा उपेक्षा कर दी जाती है। श्रद्धा का अर्थ यह नहीं है कि दैवी माने जाने वाली किसी घोषणा को बिना सोचे समझे वैसे ही स्वीकार कर लिया जाय। श्री शंकराचार्य के अनुसार श्रद्धा वह है जिसके द्वारा मनुष्य शास्त्र एवं आचार्य द्वारा दिये गये उपदेश से तत्त्व का यथावत् ज्ञान प्राप्त कर सकता है। तत्पर आत्मविकास के किसी भी मार्ग पर अग्रसर साधक के लिये आवश्यक है कि वह उस मार्ग की ओर पूर्ण ध्यान दे तथा मन में ईश्वर का स्मरण रखे। शास्त्रों का केवल बौद्धिक अध्ययन हमें अन्तकरण शुद्धि प्रदान नहीं कर सकता। मन और बुद्धि को संगठित करके उपनिषदों में उपदिष्ट जीवन जीना चाहिये। जितेन्द्रिय आत्मसंयम के बिना श्रद्धा और ज्ञान में दृढ़ता आनी कठिन है। इन्द्रियां ही हमें विषयों की ओर आकर्षित करके खींच ले जाती हैं। एक बार वैषयिक उपभोगों में आसक्त हो जाने पर जीवन के उच्च मूल्यों को बनाये रखना संभव नहीं होता। दिव्य मार्ग पर चलने का अर्थ है विषयोपभोग की नालियों से बाहर निकल जाना। ये दोनों प्रकार के जीवन परस्पर विरोधी हैं। एक की उपस्थिति में दूसरे का अभाव होता है। जहाँ हृदय में शान्ति के प्रकाश का उदय हुआ वहाँ वैषयिक और पाशविक प्रवृत्तियों से उत्पन्न क्षोभ का अन्धकार नष्ट हो जाता है अस्तु साधक के लिये आत्मसंयम का जीवन अनिवार्य हो जाता है। विषय सुख का त्याग कर स्वयं में तथा शास्त्रों में विश्वास रखते हुए दिव्य लक्ष्य को ही प्राप्त करने का प्रयत्न क्यों करना चाहिये साधना की प्रारम्भिक अवस्था में साधक बुद्धि के स्तर पर ही रहता है और बुद्धि का कार्य प्रत्येक वस्तु के कारण की खोज करना है। स्वाभाविक है कि विचारशील पुरुष के मन में प्रश्न उठेगा कि आखिर विषय सुख के त्य़ाग का फल क्या होगा दूसरी पंक्ति में इसका उत्तर दिया गया है। उपनिषदों के मन्त्रद्रष्टा ऋषियों का यह निश्चयात्मक आश्वासन है कि श्रद्धावान तत्पर और जितेन्द्रिय पुरुष आत्मज्ञान को प्राप्त करता है। यहां भगवान् कहते हैं कि इस ज्ञान का फल है परम शान्ति। पूर्व श्लोक के समान यहां भी इस शान्ति को प्राप्त करने का निश्चित समय नहीं बताया गया क्योंकि वह साधक के प्रयत्न पर निर्भर करता है। परन्तु यह निश्चित है कि ज्ञान को प्राप्त कर शीघ्र ही वह परम शान्ति को प्राप्त होता है। परमशान्ति परम का अर्थ है अनन्त। अत परम शान्ति वह है जो कभी क्षीण नहीं होती। आज के युग में जहां शान्ति के नाम पर युद्ध होते रहते हैं वहां इस श्लोक में निर्दिष्ट शान्ति को भी कोई व्यक्ति शंका की दृष्टि से देखे तो कोई आश्चर्य नहीं। समयसमय पर शान्ति वार्ता करने वाले राजनीतिज्ञों की यह शान्ति नहीं है वरन् मनोविज्ञान की दृष्टि से इसका गंभीर अर्थ है। यह एक सुविदित तथ्य है कि प्रत्येक प्राणी जीवन पर्यन्त प्रति क्षण अधिकाधिक सुख प्राप्त करने का प्रयत्न करता रहता है। श्वसन तथा भोजन से लेकर युद्ध और नाश के द्वारा सम्पूर्ण विश्व पर आधिपत्य स्थापित करने के सुनियोजित प्रयत्नों तक प्रत्येक मनुष्य का ध्येय सुख प्राप्ति ही है। केवल मनुष्य ही नहीं बल्कि पशु एवं वनस्पति भी इसी के लिये कार्यरत रहते हैं। इसका अर्थ यह हुआ कि सुख प्राप्ति की आन्तरिक प्रेरणा के बिना कोई भी कर्म संभव नहीं हो सकता। इस प्रकार यदि जगत् में सभी प्राणी अधिकसेअधिक सुख पाने तथा उसके रक्षण के लिये प्रयत्नशील रहते हैं तब जीवन का सर्वोच्च लक्ष्य शाश्वत सुख अनन्त आनन्द ही होना चाहिये ऐसा आनन्द कि जहां सब संघर्ष समाप्त हो जाते हैं सब इच्छाएं पूर्ण हो जाती हैं और मन के सभी विक्षेपों का सदा के लिये अन्त हो जाता है। सुख की कामना के कारण ही मन में विक्षेप उत्पन्न होते हैं तथा मनुष्य शरीर द्वारा बाह्य जगत् में कर्म करता है। पारमार्थिक शाश्वत आनन्द के प्राप्त होने पर मन के विक्षेप तथा शारीरिक शिथिलता दोनों का ही कष्ट समाप्त हो जाता है। इसलिये परम शान्ति का अर्थ है परम आनन्द। यही हमारे जीवन का वास्तविक लक्ष्य है। इस विषय में संशय नहीं करना चाहिये क्योंकि संशय बड़ा पापिष्ठ है। कैसे सुनो
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।4.39।। श्रद्धावान्, तत्पर और जितेन्द्रिय पुरुष ज्ञान प्राप्त करता है।
-ज्ञान को प्राप्त करके शीघ्र ही वह परम शान्ति को प्राप्त होता है।।
+॥4.39॥ श्रद्धावान्, तत्पर और जितेन्द्रिय पुरुष ज्ञान प्राप्त करता है। ज्ञान को प्राप्त करके शीघ्र ही वह परम शान्ति को प्राप्त होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जितेन्द्रिय, साधनपरायण और श्रद्धावान्[५] मनुष्य ज्ञानको प्राप्त होता है तथा ज्ञानको प्राप्त होकर वह बिना विलम्बके—तत्काल ही भगवत्प्राप्तिरूप परम शान्तिको प्राप्त हो जाता है॥३९॥
+
+[५]:वेद, शास्त्र, ईश्वर और महापुरुषोंके वचनोंमें तथा परलोकमें जो प्रत्यक्षकी भाँति विश्वास है एवं उन सबमें परम पूज्यता और उत्तमताकी भावना है—उसका नाम श्रद्धा है और ऐसी श्रद्धा जिसमें हो, उसको ‘श्रद्धावान्’ कहते हैं।'''जबतक इन्द्रिय और मन अपने काबूमें न आ जायँ, तबतक श्रद्धापूर्वक कटिबद्ध होकर उत्तरोत्तर तीव्र अभ्यास करते रहना चाहिये; क्योंकि श्रद्धापूर्वक तीव्र अभ्यासकी कसौटी इन्द्रियसंयम ही है, जितना ही श्रद्धापूर्ण तीव्र अभ्यास किया जाता है, उत्तरोत्तर उतना ही इन्द्रियोंका संयम होता जाता है। अतएव इन्द्रिय-संयमकी जितनी कमी है, उतनी ही साधनमें कमी समझनी चाहिये और साधनमें जितनी कमी है, उतनी ही श्रद्धामें त्रुटि समझनी चाहिये।'''
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥4.39॥ श्रद्धा रखने वाले, अपनी इन्द्रियों का संयम कर ज्ञान लभते हैं । और ज्ञान मिल जाने पर, जलद ही परम शान्ति को प्राप्त होते हैं ॥
 </details>
 </details>
 

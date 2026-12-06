@@ -16,7 +16,7 @@ title = "18 अहङ्कारम् बलम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/18_ahankAram_balam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अहङ्कारं बलं दर्पं कामं क्रोधं च संश्रिताः।  
 मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः॥16.18॥
@@ -33,6 +33,7 @@ title = "18 अहङ्कारम् बलम्"
 ॥16.18॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥16.18॥ पुनरुक्त्यादि-परिहारायानन्तर-श्लोकस्य सात्त्विक-यजनेतिकर्तव्यता-रूप-गुण-वैपरीत्य-परत्वम् आह -- **ते चेदृग्-भूता यजन्त** इति।  
@@ -53,6 +54,7 @@ title = "18 अहङ्कारम् बलम्"
 अनन्यापेक्षो ऽहम् एव सर्वं करोमीत्य् एवं-रूपम् **अहङ्कारम्** आश्रिताः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They depend on their egoism in the form of 'I can do everything without the help of anyone';
@@ -62,6 +64,7 @@ They depend on their egoism in the form of 'I can do everything without the help
 तथा सर्वस्य करणे मद्-बलम् एव पर्याप्तम् इति च **बलम्;**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 likewise, in performing everything they depend on their power, 'My power is sufficient';
@@ -71,6 +74,7 @@ likewise, in performing everything they depend on their power, 'My power is suff
 अतो मत्-सदृशो न कश्चिद् अस्तीति च **दर्पम्;**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 hence pride takes the following form, 'There is nobody like myself.
@@ -80,6 +84,7 @@ hence pride takes the following form, 'There is nobody like myself.
 एवं-भूतस्य मम काम-मात्रेण सर्वं सम्पत्स्यत इति **कामम्;**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Desire takes the form of, 'Because I am so, everything is fulfilled by my mere desire.'
@@ -89,6 +94,7 @@ Desire takes the form of, 'Because I am so, everything is fulfilled by my mere d
 मम ये अनिष्ट-कारिणस् तान् सर्वान् हनिष्यामीति **च क्रोधम्;**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Wrath consits in conceiving, 'I shall slay those who cause evil to me.'
@@ -98,6 +104,7 @@ Desire takes the form of, 'Because I am so, everything is fulfilled by my mere d
 एवम् एतान् **संश्रिताः**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, depending on themselves,
@@ -112,6 +119,7 @@ Thus, depending on themselves,
 स्व-देहेषु **परदेहेषु** चावस्थितं सर्वस्य कारयितारं पुरुषोत्तमं **माम्**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 अत्र **परदेहेष्व्** इति यज्ञानुकूल-प्रतिकूल--ऋत्विक्-तस्करादि-विवक्षया सप्तम्या स्थितिः सिद्धा;  
@@ -128,6 +136,7 @@ Thus, depending on themselves,
 **अभ्यसूयकाः प्रद्विषन्तः** कुयुक्तिभिर् मत्-स्थितौ दोषम् आविष्कुर्वन्तो माम् असहमानाः;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 they evince malice towards Me, the Supreme Person abiding in their own bodies as well as in the bodies of others; and they hate Me. They endeavour to invent fallacious arguments against My existence, and being unable to tolerate Me,
@@ -164,6 +173,7 @@ they evince malice towards Me, the Supreme Person abiding in their own bodies as
 अहङ्कारादिकान् संश्रिता यागादिकं सर्वं क्रिया-जातं कुर्वत इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 they perform all acts like sacrifices etc., depending only on their egoism.
@@ -179,6 +189,18 @@ they perform all acts like sacrifices etc., depending only on their egoism.
 <details><summary>Govindacharya</summary>
 
 'Espoused to self-hood, strength, consequence, lust and wrath, do they in malice antagonize Me in their own and others' bodies'
+
+And they perform sacrifices, characterized as follows:
+
+Ahaṅkāra = Self-hood, = the conceit: 'I can do everything without any extraneous aid.'
+
+Balam = In so doing, 'my single strength is all-sufficient.' Hence;
+
+Darpam = Consequence; ='the importance of Myself to the exclusion of others.'
+
+Inasmuch as I am so, 'by My mere lusting or willing after, every desire is fulfilled.' 'And those who cause me evil, I shall slay them all' = wrath (krodha).
+
+Surrendering themselves to such passions, they evince malice towards Me, the Omnific Purushottama, dwelling in themselves as well as in the bodies of others, and make enemies with Me; meaning that by sophistry they endeavour to discover reasons for disproving the very fact of My existence, hate Me, and giving themselves up to passions stated above, perform sacrifices and other acts.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -573,6 +595,13 @@ associated with such people are doomed it is said.
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such demoniac people are only counting on their ego, muscle-power, arrogance, desires and anger (due to their unfulfilled desires). These cruel people hate Me also (Bhagavaan Sri-Krishna) who is there as Antharaathma in their own bodies, and also in the bodies of all other beings. (some such people are close to atheism also).
+
+(Bhagavad-Gita 18-61 clearly mentions that the Supreme Lord Sri-Krishna is in the hearts of Everyone, as Paramaathma, and He is making everyone spin round-and-round, like toys mounted on a wheel of His Maaya. BRuhadhaaraNyaka-Upanishath-3-7-22 also mentions the same: “यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानꣳ शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“).
+</details>
 </details>
 
 </div>
@@ -585,158 +614,149 @@ Sloka
 ॥16.18॥ --,**अहंकारं** अहं-करणम् अहंकारः; विद्यमानैः  
 अविद्यमानैश् च गुणैः आत्मनि अध्यारोपितैः  
 विशिष्टम् आत्मानम् अहम् इति मन्यते; सः अहंकारः  
-अविद्याख्यः कष्टतमः; सर्व-दोषाणां मूलं सर्वानर्थ-प्रवृत्तीनां च; तम्।  
-तथा **बलं** पराभिभव-निमित्तं कामरागान्वितम्।  
-**दर्पं** दर्पो नाम यस्य उद्भवे धर्मम् अतिक्रामति सः अयम् अन्तःकरणाश्रयः दोष-विशेषः।  
-**कामं** स्त्र्यादि-विषयम्।  
-**क्रोधम्** अनिष्ट-विषयम्।  
-एतान् अन्यांश्च महतो दोषान् **संश्रिताः।** किं च ते **माम्** ईश्वरम् **आत्म-पर-देहेषु**  
-स्वदेहे पर-देहेषु च तद् बुद्धि-कर्म-साक्षि-भूतं मां **प्रद्विषन्तः;**  
-मच्छासनातिवर्तित्वं प्रद्वेषः; तं कुर्व्-अन्तः **  
-अभ्यसूयकाः** सन्मार्ग-स्थानां गुणेषु असहमानाः॥
-</details>
+अविद्याख्यः कष्टतमः; सर्व-दोषाणां मूलं सर्वानर्थ-प्रवृत्तीनां च; तम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.18॥ --,**अहंकारं** अहंकरणम् अहंकारः; विद्यमानैः अविद्यमानैश्च गुणैः आत्मनि अध्यारोपितैः विशिष्टमात्मानमहम् इति मन्यते; सः अहंकारः अविद्याख्यः कष्टतमः; सर्वदोषाणां मूलं सर्वानर्थप्रवृत्तीनां च; तम्। तथा **बलं** पराभिभवनिमित्तं कामरागान्वितम्। **दर्पं** दर्पो नाम यस्य उद्भवे धर्मम् अतिक्रामति सः अयम् अन्तःकरणाश्रयः दोषविशेषः। **कामं** स्त्र्यादिविषयम्। **क्रोधम्** अनिष्टविषयम्। एतान् अन्यांश्च महतो दोषान् **संश्रिताः।** किं च ते **माम्** ईश्वरम् **आत्मपरदेहेषु** स्वदेहे परदेहेषु च तद्बुद्धिकर्मसाक्षिभूतं मां **प्रद्विषन्तः;** मच्छासनातिवर्तित्वं प्रद्वेषः; तं कुर्वन्तः **अभ्यसूयकाः** सन्मार्गस्थानां गुणेषु असहमानाः॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-16.18 Ahankaram, egotism-that which considers the Self to which have
-been imputed actual and imaginary alities as 'I am this', which is
-called ignorance and is most painful, and is the source of all ills as
-also of all evil deeds; so also balam, power, which seeds to defear
-others and is associated with passion and desire; darpam, arrogance, a
-particular defect abiding in the mind, on the upsurge of which one
-transgresses righteousness; kamam, passion with regard to women and
-others; krodham, anger at things tha are undesirable;-samsritah,
-resorting to these and other great evils; and further, pradvisantah,
-hating; mam, Me, God-transgression of My ;nds is hatred (towards Me);
-indulging in that, atma-para-dehesu, in their own and others' bodies as
-the witness of their intellects and actions; (they become) abhyasuyakah,
-envious by nature, intolerant of the alities of those who tread the
-right path.
+16.18 Ahankaram, egotism-that which considers the Self to which have been imputed actual and imaginary alities as 'I am this', which is called ignorance and is most painful, and is the source of all ills as also of all evil deeds; so also balam, power, which seeds to defear others and is associated with passion and desire; darpam, arrogance, a particular defect abiding in the mind, on the upsurge of which one transgresses righteousness; kamam, passion with regard to women and others; krodham, anger at things tha are undesirable;-samsritah, resorting to these and other great evils; and further, pradvisantah, hating; mam, Me, God-transgression of My ;nds is hatred (towards Me); indulging in that, atma-para-dehesu, in their own and others' bodies as the witness of their intellects and actions; (they become) abhyasuyakah, envious by nature, intolerant of the alities of those who tread the right path.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.18॥ अहंकार -- हमहम करनेका नाम अहंकार है; जिसके द्वारा अपनेमें
-आरोपित किये हुए विद्यमान और अविद्यमान गुणोंसे अपनेको युक्त मानकर मनुष्य
-हम हैं ऐसा मानता है; उसे अहंकार कहते हैं। यह अविद्या नामका बड़ा कठिन
-दोष; समस्त दोषोंका और समस्त अनर्थमय प्रवृत्तियोंका मूल कारण है। कामना और
-आसक्तिसे युक्त; दूसरेका पराभव करनेके लिये होनेवाला बल; दर्प -- जिसके
-उत्पन्न होनेपर मनुष्य धर्मको अतिक्रमण कर जाता है; अन्तःकरणके आश्रित उस
-दोषविशेषका नाम दर्प है। तथा स्त्री आदिके विषयमें होनेवाला काम और किसी
-प्रकारका अनिष्ट होनेसे होनेवाला क्रोध; इन सब,दोषोंको तथा अन्यान्य महान्
-दोषोंको भी अवलम्बन करनेवाले होते हैं। इसके सिवा वे अपने और दूसरोंके
-शरीरमें स्थित; उनकी बुद्धि और कर्मके साक्षी; मुझ ईश्वरसे द्वेष करनेवाले
-होते हैं -- मेरी आज्ञाको उल्लङ्घन करके चलना ही मुझसे द्वेष करना है; वे
-वैसा करनेवाले हैं और सन्मार्गमें स्थित पुरुषोंके गुणोंको सहन न करके;
-उनकी निन्दा करनेवाले होते हैं।
+॥16.18॥ अहंकार -- हमहम करनेका नाम अहंकार है; जिसके द्वारा अपनेमें आरोपित किये हुए विद्यमान और अविद्यमान गुणोंसे अपनेको युक्त मानकर मनुष्य हम हैं ऐसा मानता है; उसे अहंकार कहते हैं। यह अविद्या नामका बड़ा कठिन दोष; समस्त दोषोंका और समस्त अनर्थमय प्रवृत्तियोंका मूल कारण है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.18॥ आसुरीं संपदमभिजातैर् अधर्म-जातम् एव संचीयते प्रवृत्तेर् अपि वैदिके नैव
-पुण्यमित्य् उक्तम्।  
-ब्रह्म-ज्ञानात् पुनर् आसुरा दूरादेवोद्विजन्त इत्य् आह --
-**अहं-कारम् इति।** अहंकारम् एव स्फोरयति -- **विद्यमानैर् इति।**
-अध्यारोपित-वैशिष्ट्य-विषयत्वाद् अहं-कारस्याविद्या-मूलत्वेनाविद्यात्वम् आह --
-**अविद्याख्य इति।** विवेकिभिस् तस्यातियत्नाद् एव हेयत्वं सूचयति -- **कष्टतम
-इति।** तद् एव स्पष्टयति -- **सर्वेति।** तं संश्रिता इति संबन्धः।
-कार्य-करण-सामर्थ्यम् उक्त-विशेषणं बलम्।  
-अहंकार एव महवद्-अधीरणापर्यन्तत्वेन
-परिणतो दर्पस्तं व्याकरोति -- **दर्पो नामेत्यादिना।** अन्यांश्च
-दोषान् मात्सर्यादीन्।  
-न केवलम् उक्तम् एव तेषां विशेषणं किंतु कष्टतमम् अस्ति
-विशेषणान्तरमित्याह -- **किञ्चेति।** यद्य्-अपीश्वरं प्रति द्वेषस्तेषां
-संभाव्यते तथापि कथं स्वदेहे पर-देहेषु च तं प्रति द्वेषो नहि तत्र
-भोक्तारमन्तरेणेश्वरस्यावस्थानमित्याशङ्क्याह -- **तद् बुद्धीति।**
-तेषामीश्वरं प्रति द्वेषम् एव प्रकटयति, -- **मच्छासनेति।** ईश्वरस्य शासनं
-श्रुति-स्मृति-रूपं तद् अतिवर्तित्वं तद् उक्तार्थ-ज्ञानानुष्ठान-पराङ्मुखत्वम्।
+॥16.18॥ आसुरीं संपदमभिजातैर् अधर्म-जातम् एव संचीयते प्रवृत्तेर् अपि वैदिके नैव पुण्यमित्य् उक्तम्। ब्रह्म-ज्ञानात् पुनर् आसुरा दूरादेवोद्विजन्त इत्य् आह -- **अहं-कारम् इति।** अहंकारम् एव स्फोरयति -- **विद्यमानैर् इति।** अध्यारोपित-वैशिष्ट्य-विषयत्वाद् अहं-कारस्याविद्या-मूलत्वेनाविद्यात्वम् आह -- **अविद्याख्य इति।** विवेकिभिस् तस्यातियत्नाद् एव हेयत्वं सूचयति -- **कष्टतम इति।** तद् एव स्पष्टयति -- **सर्वेति।** तं संश्रिता इति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अहम् करणम् अहङ्गार:  
+नाऩ्, नाऩ् ऎऩ्ऱु एऱ्ऱिक्कूऱुदले अहङ्गारम्। तऩ्ऩिडम् उळ्ळदुम्, इल्लाददुमाऩ नऱ्कुणङ्गळै तऩ्ऩिडत्तिल् आरो पित्तु अन्द कुणङ्गळुडऩ् कूडियवऩाय् इरुक्किऩ्ऱेऩ् ऎऩ्ऱु अवऩ् करुदुगिऱाऩ्। अहङ्गारम् ऎऩ्बदु मिगक्कडिऩमाऩ अवित्या तोषमागुम्। ऎल्ला तोषङ्गळुक्कुम्, अव् वाऱेऎल्ला अऩर्त्तङ्गळुक्कुम् मूलगारणमागुम्। तऩदु पलत् तिऩाल् मऱ्ऱवर्गळै तोऱ्कडित्तदाल् एऱ्पट्ट काम, रागत्तुडऩ् कूडियदु तर्बम्। तर्बम् ऎऩ्ऱाल् ऎदु उण्डाऩदाल् मऩिद तर्ममाऩदु मीऱप्पडुगिऱदो अन्दक्करणत्तै आच्रयित्त अन्द तोष विसेषमाऩदु तर्प्पमागुम्।
+
+</details>
+
+</details>
+
+  
+तथा **बलं** पराभिभव-निमित्तं कामरागान्वितम्।   
+**दर्पं** दर्पो नाम यस्य उद्भवे धर्मम् अतिक्रामति सः अयम् अन्तःकरणाश्रयः दोष-विशेषः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कामना और आसक्तिसे युक्त; दूसरेका पराभव करनेके लिये होनेवाला बल; दर्प -- जिसके उत्पन्न होनेपर मनुष्य धर्मको अतिक्रमण कर जाता है; अन्तःकरणके आश्रित उस दोषविशेषका नाम दर्प है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कार्य-करण-सामर्थ्यम् उक्त-विशेषणं बलम्। अहंकार एव महवद्-अधीरणापर्यन्तत्वेन परिणतो दर्पस्तं व्याकरोति -- **दर्पो नामेत्यादिना।**
+
+</details>
+
+</details>
+
+  
+**कामं** स्त्र्यादि-विषयम्।   
+**क्रोधम्** अनिष्ट-विषयम्।   
+एतान् अन्यांश्च महतो दोषान् **संश्रिताः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा स्त्री आदिके विषयमें होनेवाला काम और किसी प्रकारका अनिष्ट होनेसे होनेवाला क्रोध; इन सब,दोषोंको तथा अन्यान्य महान् दोषोंको भी अवलम्बन करनेवाले होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अन्यांश्च दोषान् मात्सर्यादीन्। न केवलम् उक्तम् एव तेषां विशेषणं किंतु कष्टतमम् अस्ति विशेषणान्तरमित्याह -- **किञ्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कामम् - पॆण् मुदलिय विषयङ्गळिल् एऱ्पडुवदु, क्रोदम् तऩक्कु पिडिक्काविडिल् एऱ्पडुवदु इन्द पॆरुम् कुऱ्ऱङ्गळै युम् मेलुम् वेऱु पॆरिय कुऱ्ऱङ्गळैयुम् उडैयवर्गळ्।
+
+</details>
+
+</details>
+
+किं च ते **माम्** ईश्वरम् **आत्म-पर-देहेषु**  
+स्वदेहे पर-देहेषु च तद् बुद्धि-कर्म-साक्षि-भूतं मां **प्रद्विषन्तः;**  
+मच्छासनातिवर्तित्वं प्रद्वेषः; तं कुर्व्-अन्तः **  
+अभ्यसूयकाः** सन्मार्ग-स्थानां गुणेषु असहमानाः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके सिवा वे अपने और दूसरोंके शरीरमें स्थित; उनकी बुद्धि और कर्मके साक्षी; मुझ ईश्वरसे द्वेष करनेवाले होते हैं -- मेरी आज्ञाको उल्लङ्घन करके चलना ही मुझसे द्वेष करना है; वे वैसा करनेवाले हैं और सन्मार्गमें स्थित पुरुषोंके गुणोंको सहन न करके; उनकी निन्दा करनेवाले होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यद्य्-अपीश्वरं प्रति द्वेषस्तेषां संभाव्यते तथापि कथं स्वदेहे पर-देहेषु च तं प्रति द्वेषो नहि तत्र भोक्तारमन्तरेणेश्वरस्यावस्थानमित्याशङ्क्याह -- **तद् बुद्धीति।** तेषामीश्वरं प्रति द्वेषम् एव प्रकटयति, -- **मच्छासनेति।** ईश्वरस्य शासनं श्रुति-स्मृति-रूपं तद् अतिवर्तित्वं तद् उक्तार्थ-ज्ञानानुष्ठान-पराङ्मुखत्वम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदैत् तविर अवर्गळ् तङ्गळुडैय, पिऱरुडैय सरीरत्तिल् इरुन्दुगॊण्डु अवर्गळुडैय पुत्तिक्कुम् कर्मत्तिऱ्कुम् साक्षि याऩ ऎऩ्ऩिडत्तिल् तुवेषम् उळ्ळवर्गळाय् सऩ्मार्क्कत्तिऱ्कु माऱाग नडप्पवर्गळागिय अव्वाऱे सादु पुरुषर्गळिडत्तुम्, ऎऩ्ऩिडत्तुम् तुवेषिप्पवर्गळागिय (वॆऱुप्पवर्गळागिय) ऎऩ् ऩुडैय कट्टळैयै मीऱि अन्द ऎल्ला तीय कर्मङ्गळै सॆय्ब वर्गळागिय अवर्गळ् सऩ्मार्क्कत्तिल् उळ्ळवर्गळुडैय नल्ल कुणङ्गळै मदिक्कामल् अवर्गळै निन्दै सॆय्गिऱार्गळ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥16.18॥ अहंकारो ऽहमेव सर्व-श्रेष्ठ इति बुद्धिः।  
-बलं शारीरं
-धनाभिजन-निमित्तं च।  
+बलं शारीरं धनाभिजन-निमित्तं च।  
 दर्पं परावज्ञाम्।  
 कामं क्रोधं च संश्रिताः।  
-मां
-सर्व-देहेषु प्रविष्टम्।  
-आत्म-देहे स्व-देह-शोषणेन कर्षयन्तः शरीरस्थं
-भूत-ग्रामम् अचेतसः।  
-मां चैवान्तःशरीरस्थं तान्विद्ध्यासुर-निश्चयान् इति
-वक्ष्यमाण-दिशा पर-देहे च हिंसादिना प्रद्विषन्तः।  
-अभ्यसूयकाः सर्वत्र गुणेषु
-वेदोक्तेषु शमादिषु अशक्तत्वादि-लक्षणं दोषम् आरोपयन्तः।
+मां सर्व-देहेषु प्रविष्टम्।  
+आत्म-देहे स्व-देह-शोषणेन कर्षयन्तः शरीरस्थं भूत-ग्रामम् अचेतसः।  
+मां चैवान्तःशरीरस्थं तान्विद्ध्यासुर-निश्चयान् इति वक्ष्यमाण-दिशा पर-देहे च हिंसादिना प्रद्विषन्तः।  
+अभ्यसूयकाः सर्वत्र गुणेषु वेदोक्तेषु शमादिषु अशक्तत्वादि-लक्षणं दोषम् आरोपयन्तः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥16.18॥ न केवलं दभमेनाविधि-पूर्वकं यजन्त इत्य् एतावद् एवापि त्वहंकारं
-विद्यामानैर् अविद्य मानौश्च गुणैर् आत्मन्यध्यारोपितैर् आत्मनो
-विशिष्टत्वाभिमानमविद्याख्यं कष्टतमं सर्वदोषाणां सर्वानर्थ-प्रवत्तीनां च
-मूलं तथा बलं पराभिभवमिमित्तं शरीरादि-सामर्थ्यं कामरागान्वितं दर्प
-धर्मातिक्रमते मन्तःकरणाश्रयं दोषाविशेषं कामं स्त्र्यादि-विषयं
-क्रोधम् अनिष्ट-विषयं चतादेतानन्यांश्च मात्सर्यादीन् महतो दोषान् संश्रिताः।
-किंच न केवलमहंकारादीनेव संश्रिताः कुंतु तद् आश्रयेण मामीश्वरम् आत्म-पर-देहेषु
-स्व-देहेषु पर-देहेषु च तद्धुद्धिकर्म-साक्षिणं मां प्रद्विषन्तः
-श्रुति-स्मृतिर् उपमच्छासनातिवर्तत्वं  
-तदुक्तार्थानुष्ठान-पराङ्युखत्वं
-मद्वेषस् तं कुर्व्-अन्तः दम्भेनाविधि-पूर्वकं यजनं स्व-देह–पीडनम् अहंकारदिकं
-मदवज्ञानं च श्रुति-स्मृति-प्रतिषिद्धं समाश्रिता  
-मदाज्ञातिवर्तन इत्य् अर्थः।
-ननु सत्कर्म-स्थानामनुवृत्तिं किम् इति न कुर्वन्तीति चेत्तत्राह।  
-तेषां
-गुणेष्व् अभ्यसूयकाः दोषाविष्करण-शीलाः।
+॥16.18॥ न केवलं दभमेनाविधि-पूर्वकं यजन्त इत्य् एतावद् एवापि त्वहंकारं विद्यामानैर् अविद्य मानौश्च गुणैर् आत्मन्यध्यारोपितैर् आत्मनो विशिष्टत्वाभिमानमविद्याख्यं कष्टतमं सर्वदोषाणां सर्वानर्थ-प्रवत्तीनां च मूलं तथा बलं पराभिभवमिमित्तं शरीरादि-सामर्थ्यं कामरागान्वितं दर्प धर्मातिक्रमते मन्तःकरणाश्रयं दोषाविशेषं कामं स्त्र्यादि-विषयं क्रोधम् अनिष्ट-विषयं चतादेतानन्यांश्च मात्सर्यादीन् महतो दोषान् संश्रिताः। किंच न केवलमहंकारादीनेव संश्रिताः कुंतु तद् आश्रयेण मामीश्वरम् आत्म-पर-देहेषु स्व-देहेषु पर-देहेषु च तद्धुद्धिकर्म-साक्षिणं मां प्रद्विषन्तः श्रुति-स्मृतिर् उपमच्छासनातिवर्तत्वं  
+तदुक्तार्थानुष्ठान-पराङ्युखत्वं मद्वेषस् तं कुर्व्-अन्तः दम्भेनाविधि-पूर्वकं यजनं स्व-देह–पीडनम् अहंकारदिकं मदवज्ञानं च श्रुति-स्मृति-प्रतिषिद्धं समाश्रिता  
+मदाज्ञातिवर्तन इत्य् अर्थः। ननु सत्कर्म-स्थानामनुवृत्तिं किम् इति न कुर्वन्तीति चेत्तत्राह।  
+तेषां गुणेष्व् अभ्यसूयकाः दोषाविष्करण-शीलाः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥16.18॥ यक्ष्ये दास्यामीत्यादि-संकल्पेन दम्भाहंकारादि-प्रधानेन
-प्रवृत्तानाम् आसुराणां बहिर्-अङ्ग-साधनम् अपि याग-दानादिकं कर्म न
-सिध्यत्यन्तरङ्ग-साधनं तु ज्ञान–वैराग्य-भगवद्-भजनादि तेषां दूरापास्तमेवेत्याह
--- अहं-कारम् इति।  
-अहम् अभिमान-रूपो योऽहंकारः स सर्व-साधारणः
-एतैर् आरोपितैर् गुणैर् आत्मनो महत्त्वाभिमानमहंकारं,  
-तथा बलं पर-परिभव-निमित्तं
-शरीर-गत-सामर्थ्य-विशेषं दर्पं परावधीरणारूपं गुरु-नृपाद्य्-अतिक्रम-कारणं
-वित्त-दोष-विशेषं कामम् इष्ट-विषयाभिलाषं क्रोधम् अनिष्ट-विषय-द्वेषं;
-चकारात् पर-गुणा-सहिष्णुत्व-रूपं मात्सर्यंमेवमन्यांश्च महतो दोषान् संश्रिताः
-एतादृशा अपि पतितास्तव भक्त्या पूताः सन्तो नरके न पतिष्यन्तीति
-चेन्नेत्याह।  
-मामीश्वरं भगवन्तम् आत्म-पर-देहेष्व् आत्मनां तेषामासुराणां परेषां
-च तत्-पुत्र-भार्यादीनां देहेषु प्रेमास्पदेषु  
-तत् तद् बुद्धि-कर्म-साक्षितया
-सन्तम् अतिप्रेमास्पदम् अपि दुर्दैव-परिपाकात् प्रद्विषन्तः ईश्वरस्य मम शासनं
-श्रुति-स्मृति-रूपं तदुक्तार्थानुष्ठान-पराङ्मुखतया तद् अतिवर्तनं मे
-प्रद्वेषस् तं कुर्वन्तो नृपाद्या ज्ञान(लङ्घन)वरणम् एव हि तत्-प्रद्वेष इति
-प्रसिद्धं लोके।  
-ननु गुर्वादयः कथं तान्नानुशासन्ति तत्राह -- अभ्यसूयकाः
-गुर्वादीनां वैदिक-मार्ग-स्थानां कारुण्यादि-गुणेषु प्रतारणादि-दोषारोपकाः।
-अतस् ते सर्व-साधन-शून्या नरक एव पतन्तीत्यर्थः।  
-मामात्म-पर-देहेष्व् इत्यस्यापरा
-व्याख्या।  
-स्व-देहेषु पर-देहेषु च चिद्-अंशेन स्थितं मां प्रद्विषन्तो यजन्ते।
-दम्भ-यज्ञेषु श्रद्धाया अभावाद्दीक्षादिनात्मनो वृथैव पीडा भवति।  
-तथा
-पश्वादीनामप्यविधिना हिंसया चैतन्यद्रौहमात्रम् अवशिष्यत इत्य् अपरा व्याख्या।
-आत्म-देहे।  
-जीवानाविष्टे भगवल्-लीलाविग्रहे वासुदेवादि-समाख्ये
-मनुष्यत्वादि-भ्रमान्मां प्रद्विषन्तस् तथा पर-देहेषु भक्त-देहेषु
-प्रह्रादादि-समाख्येषु सर्वदाविर्भूतं मां प्रद्विषन्त इति योजना।  
-उक्तंहि
-नवमेअवजानन्ति मां मूढा मानुषीं तनुमाश्रितम्।  
-परं भावम् अजानन्तो मम
-भूत-महेश्वरम्॥  
+॥16.18॥ यक्ष्ये दास्यामीत्यादि-संकल्पेन दम्भाहंकारादि-प्रधानेन प्रवृत्तानाम् आसुराणां बहिर्-अङ्ग-साधनम् अपि याग-दानादिकं कर्म न सिध्यत्यन्तरङ्ग-साधनं तु ज्ञान–वैराग्य-भगवद्-भजनादि तेषां दूरापास्तमेवेत्याह -- अहं-कारम् इति।  
+अहम् अभिमान-रूपो योऽहंकारः स सर्व-साधारणः एतैर् आरोपितैर् गुणैर् आत्मनो महत्त्वाभिमानमहंकारं,  
+तथा बलं पर-परिभव-निमित्तं शरीर-गत-सामर्थ्य-विशेषं दर्पं परावधीरणारूपं गुरु-नृपाद्य्-अतिक्रम-कारणं वित्त-दोष-विशेषं कामम् इष्ट-विषयाभिलाषं क्रोधम् अनिष्ट-विषय-द्वेषं; चकारात् पर-गुणा-सहिष्णुत्व-रूपं मात्सर्यंमेवमन्यांश्च महतो दोषान् संश्रिताः एतादृशा अपि पतितास्तव भक्त्या पूताः सन्तो नरके न पतिष्यन्तीति चेन्नेत्याह।  
+मामीश्वरं भगवन्तम् आत्म-पर-देहेष्व् आत्मनां तेषामासुराणां परेषां च तत्-पुत्र-भार्यादीनां देहेषु प्रेमास्पदेषु  
+तत् तद् बुद्धि-कर्म-साक्षितया सन्तम् अतिप्रेमास्पदम् अपि दुर्दैव-परिपाकात् प्रद्विषन्तः ईश्वरस्य मम शासनं श्रुति-स्मृति-रूपं तदुक्तार्थानुष्ठान-पराङ्मुखतया तद् अतिवर्तनं मे प्रद्वेषस् तं कुर्वन्तो नृपाद्या ज्ञान(लङ्घन)वरणम् एव हि तत्-प्रद्वेष इति प्रसिद्धं लोके।  
+ननु गुर्वादयः कथं तान्नानुशासन्ति तत्राह -- अभ्यसूयकाः गुर्वादीनां वैदिक-मार्ग-स्थानां कारुण्यादि-गुणेषु प्रतारणादि-दोषारोपकाः। अतस् ते सर्व-साधन-शून्या नरक एव पतन्तीत्यर्थः।  
+मामात्म-पर-देहेष्व् इत्यस्यापरा व्याख्या।  
+स्व-देहेषु पर-देहेषु च चिद्-अंशेन स्थितं मां प्रद्विषन्तो यजन्ते। दम्भ-यज्ञेषु श्रद्धाया अभावाद्दीक्षादिनात्मनो वृथैव पीडा भवति।  
+तथा पश्वादीनामप्यविधिना हिंसया चैतन्यद्रौहमात्रम् अवशिष्यत इत्य् अपरा व्याख्या। आत्म-देहे।  
+जीवानाविष्टे भगवल्-लीलाविग्रहे वासुदेवादि-समाख्ये मनुष्यत्वादि-भ्रमान्मां प्रद्विषन्तस् तथा पर-देहेषु भक्त-देहेषु प्रह्रादादि-समाख्येषु सर्वदाविर्भूतं मां प्रद्विषन्त इति योजना।  
+उक्तंहि नवमेअवजानन्ति मां मूढा मानुषीं तनुमाश्रितम्।  
+परं भावम् अजानन्तो मम भूत-महेश्वरम्॥  
 मोघाशा मोघकर्माणो मोघ-ज्ञाना विचेतसः।  
-राक्षसीमासुरीं चैव
-प्रकृतिं मोहिनीं श्रिताः इतिअव्यक्तं व्यक्तिमापन्नं मन्यन्ते माम-बुद्धयः
-इति चान्यत्र।  
+राक्षसीमासुरीं चैव प्रकृतिं मोहिनीं श्रिताः इतिअव्यक्तं व्यक्तिमापन्नं मन्यन्ते माम-बुद्धयः इति चान्यत्र।  
 तथाच भजनीय-द्वेषान्न भक्त्या पूतता तेषां संभवतीत्यर्थः।
 </details>
 
@@ -777,6 +797,10 @@ right path.
 <details><summary>Mahadeva Sastri</summary>
 
 Given over to egotism, power, haughtiness, lust, and anger, these malicious people hate Me in their own and other's bodies.
+
+Egotism: they esteem themselves very high for qualities which they really possess and for those which they falsely attribute to themselves. This egotism is what is called avidyâ; and it is the hardest thing (to overcome), the source of all perversities (doshas), of all evil acts. Power: accompanied with lust and passion, and seeking to humiliate others. Haughtiness: when this arises one transgresses the path of virtue; it is a peculiar vice seated in the antaḥ-karaṇa. Lust: sexual passion, and the like. Anger: at something unpleasant. They are given over to these and other great vices. Moreover, they hate Me, the Îsvara, abiding in their own and other bodies as the Witness of their thoughts and actions. To hate Me is to transgress My commands.[^ms_16_18_1] They are malicious, jealous of the virtue of those who tread the right path.
+
+[^ms_16_18_1]: Not caring to know and follow the Sruti and the Smṛiti.—(A) Îsvara's commands as embodied in the
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -808,6 +832,11 @@ Given over to egotism, power, haughtiness, lust, and anger, these malicious peop
 आसुर-वैदिकानाम् आसुरस्वभाव–प्रच्युतिर् जात्व् अपि  
 न भवतीत्याह— तानिति द्वाभ्याम् ।
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अहमेव सर्वोत्कृष्ट इत्यभिमानोऽहंकारः, तत्प्रयुक्तपराभिभवहेतुसामर्थ्यविशेषो बलम्, तत्कृतं परावधीरणं दर्पः, तत्प्रयुक्तः परदाराद्यभिलाषः कामः, तत्प्रतिकूलेषु क्रोधः, चकारात्तत्संहार इत्येवमहंकारादीनाश्रिताः; अतो न तेषां विवेकवैराग्यादिप्रसक्तिरित्यभिप्रायः। तादृशा अपि यदि मद्भक्तिं कुर्युः पूता एव स्युः, न तु तत्कुर्वन्ति प्रत्युत द्विषन्तीत्याह— मामात्मपरदेहेषु प्रद्विषन्त इति। मां भगवन्तमीश्वरम् आत्मदेहेषु परदेहेषु च प्रकर्षेण द्विषन्तः। तत्रात्मदेहेषु भगवद्वेषो नाम अन्तर्यामितया नियन्तृभावेन स्वदेहावरिथते भगवति ऽको नामेश्वरः? स्वत एवाहं बुद्धिबलेन सर्वं करोमिऽ इति भगवन्नियन्तृभावासहनम् । परदेहेषु भगवद्द्वेषस्तु रामकृष्णादिभगवद्विग्रहेष्वतिमानुषमपि दिव्यवैभवमनालोच्य मनुष्यबुद्ध्या तेषु दोषारोपणम्, ऽअवजानन्ति मां मूढाःऽ इत्युक्तेः । नन्वेवं दुर्बुद्धीन्गुर्वादयः कथं नानुशासति? तत्राह— अभ्यसूयका इति । गुर्वादीनां हितोपदेशेष्वज्ञानविप्रलम्भादिदोषारोपका इत्यर्थः ।  
+एवमासुरसंपदं निरूप्य तत्फलमाह द्वाभ्याम्—
 </details>
 </details>
 
@@ -818,21 +847,79 @@ Given over to egotism, power, haughtiness, lust, and anger, these malicious peop
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥16.18॥ मामात्मपरदेहेष्विति। न कस्यचिद्विष्णुः कारयिता। यदि
-स्यान्ममपीदानीं कारयत्वित्यादि ईश्वरो यदि सर्वस्य कारकः कारयीत माम्।
-अद्येति वादिनं ब्रूयात्सदाऽधो यास्यसि इति सामवेदे यास्कश्रुतिः।
+॥16.18॥ मामात्मपरदेहेष्विति। न कस्यचिद्विष्णुः कारयिता। यदि स्यान्ममपीदानीं कारयत्वित्यादि ईश्वरो यदि सर्वस्य कारकः कारयीत माम्। अद्येति वादिनं ब्रूयात्सदाऽधो यास्यसि इति सामवेदे यास्कश्रुतिः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥16.18॥ भगवद्द्वेषस्यात्मपरदेहाधिकरणत्वं कथं इत्यत आह **मामि**ति। कुतो
-न कारयिता यदि स्यात्तर्हीदानीमकुर्वाणं मामपि कारयतु; कुर्वाणं च
-निवारयतु; इत्यर्थः। सदाधो नित्यनरकम्।
+॥16.18॥ भगवद्द्वेषस्यात्मपरदेहाधिकरणत्वं कथं इत्यत आह **मामि**ति। कुतो न कारयिता यदि स्यात्तर्हीदानीमकुर्वाणं मामपि कारयतु; कुर्वाणं च निवारयतु; इत्यर्थः। सदाधो नित्यनरकम्।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Allied to pride, strength (power), insolence, lust and wrath, these evil-minded beings hate Me (seated) in the bodies of others as well as in their own.
+
+V. Abhyasūyaka: evil-minded, one who attributes evil to what is good. These souls argue thus: If there be a God let him prevent us now from proceeding to do a thing or let him now force us to do when we sit idle. Thus they hate Me. (18.)
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः इत्यत्र आत्मदेहे प्रद्वेषो नाम मम ब्रह्मरूपत्वात् मया अनुभूयमानं दुःखादिकं हरेरेवेति स्वदोषाणां भगवत्यारोपणम् । परदेहेषु प्रद्वेषो नाम तेषां सर्वेषां ब्रह्मत्वाभिमानेन तत्तद्दोषाणां हरावारोपणम् ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+आदिपदार्थमाह– कुर्वाणं चेति ॥ ‘सदाधः’ इत्येतन्महानर्थो यथा स्यात्तथा व्याचष्टे– नित्यनरकमिति ॥ ॥ १८ ॥
+
+॥ इति श्रीमत्तिर्मलाचार्यसूरिसूनुकृष्णविरचिते प्रमेयदीपिकाभावप्रकाशे षोडशोऽध्यायः ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ अधिकरणत्वमिति ॥ ‘आत्मपरदेहेषु’ इति सप्तम्या आत्मपरदेहयोर् अधिकरणत्वप्रतीतेरिति भावः । ‘इत्यादि’ इत्यत्रत्यादिशब्दार्थमाह– कुर्वाणं चेति ॥ अधःशब्देन नरकाख्याधोगतिरुच्यते, तस्याः सदाशब्देन नित्यत्वम् इत्यभिप्रेत्योक्तम्– सदाऽधो नित्यनरकमिति ॥ १८ ॥
+
+इति यदुपतिवरगीताभाष्यटीकासुयुक्ता
+
+शयमतिललिताभिर्गीर्भिरावेदयित्री ।
+
+सुललितविवृतिर्या वृष्णिराट्छात्रचीर्णा
+
+षडधिकदशमोऽध्यायोऽन्तमस्यामवाप ॥
+
+॥ इति श्रीमद्यदुपत्याचार्यपूज्यपादाराधकेन श्रीनिवासेन विरचितायं श्रीमद्भगवद्गीताभाष्यविवृतौ भावप्रदीपिकाख्यायां षोडशोध्यायः ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘इदानीम्’ इत्यस्य तात्पर्यम्– अकुर्वाणमिति ॥ आदिपदार्थः– कुर्वाणं चेति ॥ ‘अधमां गतिम्’ इति गीतानुसारेण ‘सदाऽधः’ इत्यस्यार्थमाह– नित्यनरकमिति ॥ तामिस्रान्धतामिस्ररूपमित्यर्थः ॥ १८ ॥
+
+गीताक्षरार्थस्तु अविधिपूर्वकत्वमेव विविच्यते– अहङ्कारमिति ॥ क्रियासु ‘अहमेव कर्ता’ इति मिथ्याऽध्यवसायो ऽहङ्कारः, तं बलं परधनवनिताद्यपहारसामर्थ्यं दर्पं धनाभि-जात्यादिमदात् समुपनतस्यापि भयकारणस्य अदर्शनम्, कामं क्रोधं च संश्रिताः । आत्मपरदेहेषु च नियामकतया अन्तःस्थितं मां प्रद्विषन्तः ‘न कस्यचिद् मम परस्य वा विष्णुः कारयिताऽस्ति, यदि स्यात् कारयिता तर्हीदानीम् अकुर्वाणं मामपि कारयतु, कुर्वाणं च निवारयतु’ इत्यादिकुतर्कैरपलपन्तो ऽभ्यसूयका मद्गुणेषु मद्भक्तगुणेषु वा दोषारोपका नामयज्ञैर्यजन्ते ॥ १८ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+भाष्यमवतार्य शेषोक्त्या व्याचष्टे– कुत इति ॥ आदिपदार्थोक्तिः कुर्वाणं चेति ॥
+
+॥ इति श्रीमद्गीताभाष्यटीकाभावदीपे राघवेन्द्रयतिकृते षोडशोऽध्यायः॥१६ ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+आदिपदार्थमाह– कुर्वाणं चेति ॥ १८ ॥
+
+॥ इति श्रीरघूत्तमतीर्थप्रणीता गीताभाष्यटीकाभावबोधे षोडशोऽध्यायः ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+आत्मपरदेहेष्वीश्वरद्वेषो नाम कीदृशः ? इत्यत आह– मामिति ॥ १८ ॥
+
+॥ इति श्रीपद्मनाभतीर्थभट्टारकविरचित श्रीभगवद्गीताभाष्यभावप्रदीपिकायां षोडशोऽध्यायः ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अहमित्यभिमानरूपो योऽहङ्कारः स सर्वसाधारणः। स्वस्य महत्त्वाभिमानम् अहङ्कारम्, तया बलं परपरिभवनिइमत्तदेहसामर्थ्यं दर्पं परावज्ञारूपं गुर्वाद्यतिक्रमहेतुं चित्तदोषविशेषं कामम् इष्टविषयाभिलाषम्, क्रोधम् अनिष्टविषयद्वेषम्¹, एवमन्यांश्च महतो दोषान् संश्रिताः। एतादृशा अपि पतितास्तव भक्ता पूता भविष्यन्तीति चेत्, तत्राह - माम् ईश्वरम्, आत्मनः स्वस्य देहे परेषां भार्यापुत्रादीनां देहेऽन्तर्यामितया स्थितं प्रकर्षेण द्विषन्ति² ‘यदीश्वरः सर्वप्रेरकः सर्वं कारयति च तर्हीदानीं क्रियामकुर्वाणं मामपि कारयतु कुर्वाणं मां निवारयतु। यदि फलं प्रयच्छति तर्हि कर्म विना प्रयच्छतु। प्रत्युत स्थितं नतु कारयति, कुर्वन्तं च न निवारयति, कर्म विना च फलं न प्रयच्छतीति नास्त्येवेश्वरः’³ अतः श्रुतिस्मृतिरूपमदनुशासनातिप्रवर्तनं च महाद्वेषः⁴ नृपाज्ञालङ्घनमेव हि तत्प्रद्वेष इति प्रसिद्धं लोके। ननु गुर्वादयस्तान् कुतो नानुशासन्ति ? तत्राह - अभ्यसूयकाः गुर्वादीनां सन्मार्गानुवर्तिनां कारुण्यादिगुणेषु प्रतारणादिदोषार्र्पकाः। अतस्ते मदवज्ञानात् सर्वसाधनशून्यत्वाच्च नरक एव पतन्तीत्यर्थः। अतो भजनीये द्वेषात् न भक्त्या पूतता तेषामिति भावः। ननु त्वत्कृपया कदाचित् तेषां निस्तारः स्यात्। नेत्याह - तानिति॥
 </details>
 </details>
 
@@ -859,20 +946,12 @@ Allied to pride, strength (power), insolence, lust and wrath, these evil-minded 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥16.18॥ अहङ्कारमिति। मां पुरुषोत्तमं सर्वेश्वरमिह लीलाकर्त्तारं सर्वत्र
-वर्त्तमानं चेतनात्मानं च द्विपन्तो भवन्ति इदमेव तेषु महदासुरलक्षणं
-पारुष्यम्।
+॥16.18॥ अहङ्कारमिति। मां पुरुषोत्तमं सर्वेश्वरमिह लीलाकर्त्तारं सर्वत्र वर्त्तमानं चेतनात्मानं च द्विपन्तो भवन्ति इदमेव तेषु महदासुरलक्षणं पारुष्यम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥16.18॥ अविधिपूर्वकं यजनं पूर्वं विवेचयति -- अहङ्कारमिति। अहङ्कारं
-सत्त्वाभिमानं; बलं स्वसामर्थ्यं; दर्पं गर्वं; कामं मनोभिलाषं; क्रोधं
-व्यर्थं हृदयक्लेशं; -- चकारेण हर्षोद्वेगादयः सङ्गृहीताः -- तान्
-संश्रिताः सन्तः; आत्मपरदेहेषुमयि ते तेषु चाप्यहम् \[9।29\]
-इत्युक्तरीत्या स्थितं मां प्रद्विषन्तः प्रकर्षेण द्वेषं कुर्वन्तो
-मद्भजनादिनिन्दां कुर्वन्तः; अभ्यसूयकाः दोषरहितेषु दोषारोपकाः सन्तो यजन्त
-इति पूर्वेणैव सम्बन्धः।
+॥16.18॥ अविधिपूर्वकं यजनं पूर्वं विवेचयति -- अहङ्कारमिति। अहङ्कारं सत्त्वाभिमानं; बलं स्वसामर्थ्यं; दर्पं गर्वं; कामं मनोभिलाषं; क्रोधं व्यर्थं हृदयक्लेशं; -- चकारेण हर्षोद्वेगादयः सङ्गृहीताः -- तान् संश्रिताः सन्तः; आत्मपरदेहेषुमयि ते तेषु चाप्यहम् \[9।29\] इत्युक्तरीत्या स्थितं मां प्रद्विषन्तः प्रकर्षेण द्वेषं कुर्वन्तो मद्भजनादिनिन्दां कुर्वन्तः; अभ्यसूयकाः दोषरहितेषु दोषारोपकाः सन्तो यजन्त इति पूर्वेणैव सम्बन्धः।
 </details>
 </details>
 
@@ -882,11 +961,43 @@ Allied to pride, strength (power), insolence, lust and wrath, these evil-minded 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥16.18॥ अविधिपूर्वकत्वमेव प्रपञ्चयति **--** **अहंकारमिति।**
-अहंकारादिसंश्रिताः सन्त आत्मपरदेहेषु स्वदेहेषु परदेहेषु च चिदंशेन स्थितं
-मां प्रद्विषन्तो यजन्ते। दम्भयज्ञेषु श्रद्धाया अभावादात्मनो वृथैव पीडा
-भवति। तथा पश्वादीनामपि अविधिना हिंसायां चैतन्यद्रोहमात्रमेवावशिष्यत इति
-प्रद्विषन्त इत्युक्तम्। अभ्यसूयकाः सन्मार्गवर्तिनां गुणेषु दोषारोपकाः।
+॥16.18॥ अविधिपूर्वकत्वमेव प्रपञ्चयति **--** **अहंकारमिति।** अहंकारादिसंश्रिताः सन्त आत्मपरदेहेषु स्वदेहेषु परदेहेषु च चिदंशेन स्थितं मां प्रद्विषन्तो यजन्ते। दम्भयज्ञेषु श्रद्धाया अभावादात्मनो वृथैव पीडा भवति। तथा पश्वादीनामपि अविधिना हिंसायां चैतन्यद्रोहमात्रमेवावशिष्यत इति प्रद्विषन्त इत्युक्तम्। अभ्यसूयकाः सन्मार्गवर्तिनां गुणेषु दोषारोपकाः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/16_daivAsura-sampad-vib/18_ahankAram_balam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+मां परमात्मानम् अमानयन्त एव प्रद्विषन्तः । यद् वा आत्म-पराः परमात्म-परायणाः साधवस् तेषां देहेषु स्थितं मां प्रद्विषन्तः साधु-देह-द्वेषाद् एव मद्-द्वेष इति भावः । अभ्यसूयकाः साधूनां गुणेषु दोषारोपकाः ॥१८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+सर्वथा वेद-तत्-प्रतिपाद्येश्वरावमन्तराच् त इत्य् आह अहङ्कारम् इति । अहङ्कारादीन् संश्रितास् ते आत्मनः परेषां च देहेषु नियामकतया भर्तृतया चावस्थितं मां सर्वेश्वरं मद्-विषयकं वेदं च प्रद्विषन्तो ऽवज्ञयाकुर्वन्तो भवन्ति । अभ्यसूयकाः कुटिल-युक्तिभिर् मम वेदस्य च गुणेषु दोषान् आरोपयन्तः । अहम् एव स्वतन्त्रः करोमीत्य् अहङ्कारः । अहम् एव पराक्रमीति बलम् । मत्-तुल्यो न को ऽप्य् अस्तीति दर्पः । मद्-इच्छैव सर्व-साधिकेति कामः । मत्-प्रतीपम् अहम् एव हनिष्यामीति क्रोधश् च ॥१८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/16_daivAsura-sampad-vib/18_ahankAram_balam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+अविधिपूर्वकत्वं ( च ) स्वभाववैपरीत्यादित्याह-अहंकारमिति । अनात्मनि पाञ्चभौतिके आत्मत्वाभिमानोऽहङ्कारस्तं संश्रिताः । बलं परपीडाकरणसामर्थ्यं, दर्पं दर्पो नाम स्वस्य पूज्यत्वातिशयबुद्ध्याऽन्यानादरस्तं, कामं स्त्र्यादिभोगासक्ति, क्रोधं स्वपरसंतापजननरूपमन्तर्ज्वलनमेतान् दोषान् संश्रिताः मामीश्वरमात्मपरदेहेषु तत्तद्बुद्धिसाक्षितया वर्तमानं प्रद्विषन्तो मच्छासनातिक्रमः प्रद्वेषस्तं कुर्वन्तः अभ्यसूयकाः सन्मार्गवर्तिनां सतां गुणेषु दोषारोपकाः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अहंकारं सर्वोत्तमतया आत्मनः परिज्ञानमहङ्कारस्तम् । बलं शरीरादिबलम् । दर्पं कामं क्रोधं च संश्रितास्तानाश्रित्य वर्तमाना आत्मपरदेहेषु स्वपरशरीरेषु सर्वत्र अंतर्यामितया वर्तमानं मां प्रद्विषन्तोऽपलपंतः । अभ्यसूयका असूयापरवशा एते दम्भेन नामयज्ञैर्यजंते इत्यनेनान्वयः ॥ १८ ॥
+</details>
 
 </details>
 
@@ -902,9 +1013,7 @@ Allied to pride, strength (power), insolence, lust and wrath, these evil-minded 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-16.18 Resorting to egotism, power, arrogance, passion and anger, hating Me in their own and others' bodies, (they become) \[As the finite verb is missing in the verse, we have supplied 'they become'. S. adds the verb prabhavanti, wax strong, from verse 9, and constructs the last portion thus: '৷৷.the envious ones wax strond.' Following S. S.,
-however, one may combine this verse with the preceding verse by taking
-'perform sacrifices' as the finite verb.-Tr.'\] envious by nature.
+16.18 Resorting to egotism, power, arrogance, passion and anger, hating Me in their own and others' bodies, (they become) \[As the finite verb is missing in the verse, we have supplied 'they become'. S. adds the verb prabhavanti, wax strong, from verse 9, and constructs the last portion thus: '…the envious ones wax strond.' Following S. S., however, one may combine this verse with the preceding verse by taking 'perform sacrifices' as the finite verb.-Tr.'\] envious by nature.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -924,20 +1033,36 @@ however, one may combine this verse with the preceding verse by taking
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-16.18 अहङ्कारम् egoism; बलम् power; दर्पम् haughtiness; कामम् lust;
-क्रोधम् anger; च and; संश्रिताः possessed of; माम् Me; आत्मपरदेहेषु in their own bodies and in those of others; प्रद्विषन्तः hating; अभ्यसूयकाः
-(these) malicious people.Commentary They are selfsufficient and puffed up with mental and material power. They pose too much. They resent it much if they are belittled. The body is dearer to them than everything else. They live solely for it. If anybody tries to thwart their plans or schemes they become bitterly hostile towards him. They take vengeance on him and try to kill him mercilessly. They are extremely meanminded. Just as darness seems to be denser after night sets in; so also as their,folly increases; their arrogance grows; their egoism develops;
-their pride swells; and their delusion augments day by day. They use brutal force to gain their selfish ends. They abuse and illtreat all those people who are truthful and charitable; and who are devoted to Me.Ahamkaram Egoism The selfarrogating principle; the effect or modification of ignorance. This is the source of all the defects and perversities in human nature and of all evil actions. Lust; anger;
-greed; pride and hypocrisy are all attendants of egoism. It is very difficult to overcome this dire enemy; but through Vichara (right eniry)
-it can be annihilated.These Asuras who are very egoistic on account of their deep ignorance esteem themselves very highly for the alities they possess and for those which they falsely superimpose upon themselves.
-They think that they are very great persons on account of the good alities which they have superimposed upon themselves and their egoism is increased thery. They try to humiliate others by using their financial supremacy. They will bribe people to give false evidence and do anything to attain their selfish ends.Balam Power accompanied by lust and attachment. The Asuras use their strength of body to humiliate and destroy others. If a man is not established in Yama (the fivefold canon of ethical perfection; consisting of noninjury; truthfulness;
-nonstealing; celibacy and noncovetousness); if he has no purity of heart; if his mind is surcharged or saturated with evil tendencies; and if he gets power of any sort; he will misuse or abuse it and try to humiliate or abuse others. Powers or Siddhis are bound to come if one practises concentration of mind. If he is endowed with Yama; he will never misuse them and so he will never have a downfall. That is the reason why Patanjali Maharshi says Powers are obstacles on the path of Yoga. Shun them ruthlessly. March onwards to the goal. Climb the ladder of Yoga till you attain the highest state of superconsciousness or Godconsciousness. Do not look back. Have no memories of the past.Yama is the very foundation of Yoga. Get yourself established in Yama before you take to concentration and meditation. Many aspirants get a downfall because they do not practise Yama to begin with. They jump at once to the practice of concentration and meditation. This is sad mistake.Darpa Haughtiness. A man whose heart is filled with haughtiness becomes very insolent and unjust and assumes an overbearing and domineering attitude towards others he never respects the elders; Gurus and others. This is a peculiar vice that has its seat in the mind. When this evil ality manifests itself; one swerves from the path of virtue.Krodha Anger manifests itself when one gets something unplesant and when he comes across something disagreeable.These Asuras hate Me; the Lord Who dwells in their own bodies as the silent witness of their thoughts and actions.
-They think that I am also a human being and hate Me. They do not understand My allpervading and imperishable nature. They do not care at all to know and follow. My ;nds or the injunctions given in the Vedas and the Smritis. If anyone violates My ;nds given in the scriptures; it is surely tantamount to an act of hatred towards Me. These people are very malicious. They have evil intentions or impure motives. They are jealous of those persons who are virtuous and who tread the path of righteousness. Their hearts burn when they notice good alities in others. This is Matsarya; a form of jealousy. If a man superimposes evil alities on a virtuous man who is endowed with good alities; this is Asuya. If his heart burns when he sees a wealthy or prosperous man; this is Irshya.
+16.18 अहङ्कारम् egoism; बलम् power; दर्पम् haughtiness; कामम् lust; क्रोधम् anger; च and; संश्रिताः possessed of; माम् Me; आत्मपरदेहेषु in their own bodies and in those of others; प्रद्विषन्तः hating; अभ्यसूयकाः (these) malicious people.Commentary They are selfsufficient and puffed up with mental and material power. They pose too much. They resent it much if they are belittled. The body is dearer to them than everything else. They live solely for it. If anybody tries to thwart their plans or schemes they become bitterly hostile towards him. They take vengeance on him and try to kill him mercilessly. They are extremely meanminded. Just as darness seems to be denser after night sets in; so also as their,folly increases; their arrogance grows; their egoism develops; their pride swells; and their delusion augments day by day. They use brutal force to gain their selfish ends. They abuse and illtreat all those people who are truthful and charitable; and who are devoted to Me.Ahamkaram Egoism The selfarrogating principle; the effect or modification of ignorance. This is the source of all the defects and perversities in human nature and of all evil actions. Lust; anger; greed; pride and hypocrisy are all attendants of egoism. It is very difficult to overcome this dire enemy; but through Vichara (right eniry) it can be annihilated.These Asuras who are very egoistic on account of their deep ignorance esteem themselves very highly for the alities they possess and for those which they falsely superimpose upon themselves. They think that they are very great persons on account of the good alities which they have superimposed upon themselves and their egoism is increased thery. They try to humiliate others by using their financial supremacy. They will bribe people to give false evidence and do anything to attain their selfish ends.Balam Power accompanied by lust and attachment. The Asuras use their strength of body to humiliate and destroy others. If a man is not established in Yama (the fivefold canon of ethical perfection; consisting of noninjury; truthfulness; nonstealing; celibacy and noncovetousness); if he has no purity of heart; if his mind is surcharged or saturated with evil tendencies; and if he gets power of any sort; he will misuse or abuse it and try to humiliate or abuse others. Powers or Siddhis are bound to come if one practises concentration of mind. If he is endowed with Yama; he will never misuse them and so he will never have a downfall. That is the reason why Patanjali Maharshi says Powers are obstacles on the path of Yoga. Shun them ruthlessly. March onwards to the goal. Climb the ladder of Yoga till you attain the highest state of superconsciousness or Godconsciousness. Do not look back. Have no memories of the past.Yama is the very foundation of Yoga. Get yourself established in Yama before you take to concentration and meditation. Many aspirants get a downfall because they do not practise Yama to begin with. They jump at once to the practice of concentration and meditation. This is sad mistake.Darpa Haughtiness. A man whose heart is filled with haughtiness becomes very insolent and unjust and assumes an overbearing and domineering attitude towards others he never respects the elders; Gurus and others. This is a peculiar vice that has its seat in the mind. When this evil ality manifests itself; one swerves from the path of virtue.Krodha Anger manifests itself when one gets something unplesant and when he comes across something disagreeable.These Asuras hate Me; the Lord Who dwells in their own bodies as the silent witness of their thoughts and actions. They think that I am also a human being and hate Me. They do not understand My allpervading and imperishable nature. They do not care at all to know and follow. My ;nds or the injunctions given in the Vedas and the Smritis. If anyone violates My ;nds given in the scriptures; it is surely tantamount to an act of hatred towards Me. These people are very malicious. They have evil intentions or impure motives. They are jealous of those persons who are virtuous and who tread the path of righteousness. Their hearts burn when they notice good alities in others. This is Matsarya; a form of jealousy. If a man superimposes evil alities on a virtuous man who is endowed with good alities; this is Asuya. If his heart burns when he sees a wealthy or prosperous man; this is Irshya.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Possessed of self-conceit, power, insolence, lust and anger, these cavilling people perform sacrifices, hating Me (residing) in their own bodies and in those of others.
+
+That disregard of prescribed methods is being described: Possessed of self-conceit, etc. Being possessed of self-conceit etc., these cavilling people, people who cast aspersions on the virtues of the righteous, perform sacrifices hating Me who reside in their own bodies and in those of others as the Inner Self. Sacrifices performed just for show result in mere trouble to oneself, since they are lacking in faith. Similarly, when animals too are sacrificed without due regard for the injunctions, it merely results in injury to the Conscious Principle (manifesting through all beings). Hence it is said, 'hating Me'.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Wedded to vanity, power, pride, lust and wrath, these revilers hate Me in their own bodies and those of others.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Possessed of egoism, power, insolence, lust and wrath, these malignant people hate Me (the Self within) in their own bodies and those of others.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Given over to egoism, power, insolence, lust and wrath, these malicious ones hate Me in the bodies of others and in their own.(18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Given over to egoism, power, insolence, lust and wrath, these malicious ones hate Me in the bodies of others and in their own.(18)
+
+**अहंकार** (to) egoism; **बलं** (to) power; **दर्पं** (to) insolence; **कामं** (to) desire; **क्रोधं** (to) wrath; **च** and; **संश्रिताः** refuged in; **माम्** me; **आत्मपरदेहेषु = आत्मनः च परेषां च देहेषु** of self, and, of others, and, in the bodies, **प्रद्विंषतः** hating; **अभ्यसूयकाः** carping ones.
 </details>
 </details>
 
@@ -948,85 +1073,39 @@ Possessed of self-conceit, power, insolence, lust and anger, these cavilling peo
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।16.18।। वे अहङ्कार, हठ, घमण्ड, कामना और क्रोधका आश्रय लेनेवाले मनुष्य
-अपने और दूसरोंके शरीरमें रहनेवाले मुझ अन्तर्यामीके साथ द्वेष करते हैं
-तथा (मेरे और दूसरोंके गुणोंमें) दोष-दृष्टि रखते हैं।
+॥16.18॥ वे अहङ्कार, हठ, घमण्ड, कामना और क्रोधका आश्रय लेनेवाले मनुष्य अपने और दूसरोंके शरीरमें रहनेवाले मुझ अन्तर्यामीके साथ द्वेष करते हैं तथा (मेरे और दूसरोंके गुणोंमें) दोष-दृष्टि रखते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।16.18।।***व्याख्या --***  **अहंकारं बलं दर्पं कामं क्रोधं च
-संश्रिताः --** वे आसुर मनुष्य जो कुछ काम करेंगे; उसको अहङ्कार; हठ;
-घमण्ड; काम और क्रोधसे करेंगे। जैसे भक्त भगवान्के आश्रित रहता है; ऐसे ही
-वे आसुर लोग अहंकार; हठ; काम; आदिके आश्रित रहते हैं। उनके मनमें यह बात
-अच्छी तरहसे जँची हुई रहती है कि अहङ्कार; हठ; घमण्ड; कामना और क्रोधके
-बिना काम नहीं चलेगा संसारमें ऐसा होनेसे ही काम चलता है; नहीं तो
-मनुष्योंको दुःख ही पाना पड़ता है जो इनका (अहङ्कार; हठ आदिका) आश्रय नहीं
-लेते; वे बुरी तरहसे कुचले जाते हैं सीधेसादे व्यक्तिको संसारमें कौन
-मानेगा इसलिये अहंकारादिके रहनेसे ही अपना मान होगा; सत्कार होगा और
-लोगोंमें नाम होगा; जिससे लोगोंपर हमारा दबाव; आधिपत्य
-रहेगा।**मामात्मपरदेहेषु प्रद्विषन्तः --** भगवान् कहते हैं कि मैं जो उनके
-शरीरमें और दूसरोंके शरीरमें रहता हूँ; उस मेरे साथ वे आसुर मनुष्य वैर
-रखते हैं। भगवान्के साथ वैर रखना क्या है -- **श्रुतिस्मृति ममैवाज्ञे य
-उल्लङ्घ्य प्रवर्तते।  
+॥16.18॥***व्याख्या --***  **अहंकारं बलं दर्पं कामं क्रोधं च संश्रिताः --** वे आसुर मनुष्य जो कुछ काम करेंगे; उसको अहङ्कार; हठ; घमण्ड; काम और क्रोधसे करेंगे। जैसे भक्त भगवान्के आश्रित रहता है; ऐसे ही वे आसुर लोग अहंकार; हठ; काम; आदिके आश्रित रहते हैं। उनके मनमें यह बात अच्छी तरहसे जँची हुई रहती है कि अहङ्कार; हठ; घमण्ड; कामना और क्रोधके बिना काम नहीं चलेगा संसारमें ऐसा होनेसे ही काम चलता है; नहीं तो मनुष्योंको दुःख ही पाना पड़ता है जो इनका (अहङ्कार; हठ आदिका) आश्रय नहीं लेते; वे बुरी तरहसे कुचले जाते हैं सीधेसादे व्यक्तिको संसारमें कौन मानेगा इसलिये अहंकारादिके रहनेसे ही अपना मान होगा; सत्कार होगा और लोगोंमें नाम होगा; जिससे लोगोंपर हमारा दबाव; आधिपत्य रहेगा।**मामात्मपरदेहेषु प्रद्विषन्तः --** भगवान् कहते हैं कि मैं जो उनके शरीरमें और दूसरोंके शरीरमें रहता हूँ; उस मेरे साथ वे आसुर मनुष्य वैर रखते हैं। भगवान्के साथ वैर रखना क्या है -- **श्रुतिस्मृति ममैवाज्ञे य उल्लङ्घ्य प्रवर्तते।  
   
-** आज्ञाभङ्गी मम द्वेषी नरके पतति ध्रुवम्।। श्रुति और स्मृति -- ये दोनों
-मेरी आज्ञाएँ हैं। इनका उल्लङ्घन करके जो मनमाने ढंगसे बर्ताव करता है; वह
-मेरी आज्ञाभङ्ग करके मेरे साथ द्वेष रखनेवाला मनुष्य निश्चित ही नरकोंमें
-गिरता है। वे अपने अन्तःकरणमें विराजमान परमात्माके साथ भी विरोध करते हैं
-अर्थात् हृदयमें जो अच्छी स्फुरणाएँ होती हैं; सिद्धान्तकी अच्छी बातें आती
-हैं; उनकी वे उपेक्षातिरस्कार करते हैं; उनको मानते नहीं। वे दूसरे लोगोंकी
-अवज्ञा करते हैं; उनका तिरस्कार करते हैं; अपमान करते हैं; उनको दुःख देते
-हैं; उनसे अच्छी तरहसे द्वेष रखते हैं। यह सब उन प्राणियोंके रूपमें
-भगवान्के साथ द्वेष करना है।**अभ्यसूयकाः --** वे मेरे और दूसरोंके
-गुणोंमें दोषदृष्टि रखते हैं। मेरे विषयमें वे कहते हैं कि भगवान् बड़े
-पक्षपाती हैं वे भक्तोंकी तो रक्षा करते हैं और दूसरोंका विनाश करते हैं;
-यह बात बढ़िया नहीं है। आजतक जितने संतमहात्मा हुए हैं और अभी भी जो
-संतमहात्मा तथा अच्छी स्थितिवाले साधक हैं; उनके विषयमें वे आसुर लोग कहते
-हैं कि उनमें भी रागद्वेष; कामक्रोध; स्वार्थ; दिखावटीपन आदि दोष पाये जाते
-हैं किसी भी संतमहात्माका चरित्र ऐसा नहीं है; जिसमें ये दोष न आये हों अतः
-यह सब पाखण्ड है हमने भी इन सब बातोंको करके देखा है हमने भी संयम किया है;
-भजन किया है; व्रत किये हैं; तीर्थ किये हैं; पर वास्तवमें इनमें कोई दम
-नहीं है हमें तो कुछ नहीं मिला; मुफ्तमें ही दुःख पाया उनके करनेमें वह समय
-हमारा व्यर्थमें ही बरबाद हुआ है वे लोग भी किसीके बहकावेमें आकर अपना समय
-बरबाद कर रहे हैं अभी ये ऐसे प्रवाहमें बहे हुए हैं और उलटे रास्तेपर जा
-रहे हैं अभी इनको होश नहीं है; पर जब कभी चेतेंगे; तब उनको भी पता लगेगा
-आदिआदि।
+** आज्ञाभङ्गी मम द्वेषी नरके पतति ध्रुवम्॥ श्रुति और स्मृति -- ये दोनों मेरी आज्ञाएँ हैं। इनका उल्लङ्घन करके जो मनमाने ढंगसे बर्ताव करता है; वह मेरी आज्ञाभङ्ग करके मेरे साथ द्वेष रखनेवाला मनुष्य निश्चित ही नरकोंमें गिरता है। वे अपने अन्तःकरणमें विराजमान परमात्माके साथ भी विरोध करते हैं अर्थात् हृदयमें जो अच्छी स्फुरणाएँ होती हैं; सिद्धान्तकी अच्छी बातें आती हैं; उनकी वे उपेक्षातिरस्कार करते हैं; उनको मानते नहीं। वे दूसरे लोगोंकी अवज्ञा करते हैं; उनका तिरस्कार करते हैं; अपमान करते हैं; उनको दुःख देते हैं; उनसे अच्छी तरहसे द्वेष रखते हैं। यह सब उन प्राणियोंके रूपमें भगवान्के साथ द्वेष करना है।**अभ्यसूयकाः --** वे मेरे और दूसरोंके गुणोंमें दोषदृष्टि रखते हैं। मेरे विषयमें वे कहते हैं कि भगवान् बड़े पक्षपाती हैं वे भक्तोंकी तो रक्षा करते हैं और दूसरोंका विनाश करते हैं; यह बात बढ़िया नहीं है। आजतक जितने संतमहात्मा हुए हैं और अभी भी जो संतमहात्मा तथा अच्छी स्थितिवाले साधक हैं; उनके विषयमें वे आसुर लोग कहते हैं कि उनमें भी रागद्वेष; कामक्रोध; स्वार्थ; दिखावटीपन आदि दोष पाये जाते हैं किसी भी संतमहात्माका चरित्र ऐसा नहीं है; जिसमें ये दोष न आये हों अतः यह सब पाखण्ड है हमने भी इन सब बातोंको करके देखा है हमने भी संयम किया है; भजन किया है; व्रत किये हैं; तीर्थ किये हैं; पर वास्तवमें इनमें कोई दम नहीं है हमें तो कुछ नहीं मिला; मुफ्तमें ही दुःख पाया उनके करनेमें वह समय हमारा व्यर्थमें ही बरबाद हुआ है वे लोग भी किसीके बहकावेमें आकर अपना समय बरबाद कर रहे हैं अभी ये ऐसे प्रवाहमें बहे हुए हैं और उलटे रास्तेपर जा रहे हैं अभी इनको होश नहीं है; पर जब कभी चेतेंगे; तब उनको भी पता लगेगा आदिआदि।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।16.18।। एक बार अहंकार के वशीभूत हो जाने पर मनुष्य का पशु से भी निम्नतम
-स्तर तक निरन्तर पतन होता जाता है। कामना से उन्मत्त वह पुरुष सुसंस्कृत
-मानव की प्रतिष्ठा से पदच्युत हो जाता है और तत्पश्चात् एक प्रभावहीन पशु
-के समान संदिग्ध रूप में समाज में विचरण करता है ऐसा व्यक्ति शारीरिक
-दृष्टि से मनुष्य होते हुए भी मानसिक दृष्टि से पशु ही होता है। इस श्लोक
-में इन्हीं आसुरी लोगों का वर्णन किया गया है। यहाँ उल्लिखित अहंकारादि
-अवगुणों में से एक अवगुण भी भ्रष्टता के तल तक गिराने के लिए पर्याप्त है;
-परन्तु भगवान् कहते हैं कि आसुरी पुरुष इन सभी अवगुणों से युक्त होता है।
-इतना ही नहीं; अपितु वह इन्हें ही श्रेष्ठ गुण मानकर इनका अवलम्बन भी करता
-है। इनकी अभिव्यक्ति में ही वह सन्तोष का अनुभव करता है। प्राय नवयुवकों को
-यह उपदेश दिया जाता है कि उन्हें अपनी निम्नस्तर की हीन प्रवृत्तियों के
-प्रलोभनों का शिकार नहीं बनना चाहिए। कोई स्वच्छन्द प्रवृत्ति का युवक
-प्रश्न पूछ सकता है कि इसमें क्या हानि है गीताचार्य कहते हैं कि सभी
-सांस्कृतिक मूल्यों का अपमान करते हुए अहंकार स्वार्थ और कामुकता का जीवन
-जीने का परिणाम सम्पूर्ण नाश है। उपर्युक्त आसुरी गुणों से युक्त लोग जीवन
-की पवित्रता की उपेक्षा करेंगे और बिना किसी पश्चाताप् के उसे अपवित्र करने
-में भी संकोच नहीं करेंगे। ये परनिन्दा में प्रवृत्त होंगे और सबके शरीर
-में स्थित मुझ परमात्मा का द्वेष करेंगे। केवल शुद्धांन्तकरण में ही
-परमात्मा अपने शुद्ध स्वरूप से व्यक्त होता है; न कि विषय वासनाओं से
-आच्छादित अशुद्ध अन्तकरण में। सदाचार का पालन चित्त को शुद्ध करता है;
-परन्तु अनैतिकता और दुराचार; जीवन के सुमधुर संगीत को अपने विकृत स्वरों के
-द्वारा निरर्थक ध्वनि के रूप में परिवर्तित कर देते हैं। दुराचारी पुरुष
-स्वयं अशान्त होकर अपने आसपास भी अशान्ति का वातावरण निर्मित करता है। अगले
-श्लोक में इन असुरों के पतन को बताते हैं
+॥16.18॥ एक बार अहंकार के वशीभूत हो जाने पर मनुष्य का पशु से भी निम्नतम स्तर तक निरन्तर पतन होता जाता है। कामना से उन्मत्त वह पुरुष सुसंस्कृत मानव की प्रतिष्ठा से पदच्युत हो जाता है और तत्पश्चात् एक प्रभावहीन पशु के समान संदिग्ध रूप में समाज में विचरण करता है ऐसा व्यक्ति शारीरिक दृष्टि से मनुष्य होते हुए भी मानसिक दृष्टि से पशु ही होता है। इस श्लोक में इन्हीं आसुरी लोगों का वर्णन किया गया है। यहाँ उल्लिखित अहंकारादि अवगुणों में से एक अवगुण भी भ्रष्टता के तल तक गिराने के लिए पर्याप्त है; परन्तु भगवान् कहते हैं कि आसुरी पुरुष इन सभी अवगुणों से युक्त होता है। इतना ही नहीं; अपितु वह इन्हें ही श्रेष्ठ गुण मानकर इनका अवलम्बन भी करता है। इनकी अभिव्यक्ति में ही वह सन्तोष का अनुभव करता है। प्राय नवयुवकों को यह उपदेश दिया जाता है कि उन्हें अपनी निम्नस्तर की हीन प्रवृत्तियों के प्रलोभनों का शिकार नहीं बनना चाहिए। कोई स्वच्छन्द प्रवृत्ति का युवक प्रश्न पूछ सकता है कि इसमें क्या हानि है गीताचार्य कहते हैं कि सभी सांस्कृतिक मूल्यों का अपमान करते हुए अहंकार स्वार्थ और कामुकता का जीवन जीने का परिणाम सम्पूर्ण नाश है। उपर्युक्त आसुरी गुणों से युक्त लोग जीवन की पवित्रता की उपेक्षा करेंगे और बिना किसी पश्चाताप् के उसे अपवित्र करने में भी संकोच नहीं करेंगे। ये परनिन्दा में प्रवृत्त होंगे और सबके शरीर में स्थित मुझ परमात्मा का द्वेष करेंगे। केवल शुद्धांन्तकरण में ही परमात्मा अपने शुद्ध स्वरूप से व्यक्त होता है; न कि विषय वासनाओं से आच्छादित अशुद्ध अन्तकरण में। सदाचार का पालन चित्त को शुद्ध करता है; परन्तु अनैतिकता और दुराचार; जीवन के सुमधुर संगीत को अपने विकृत स्वरों के द्वारा निरर्थक ध्वनि के रूप में परिवर्तित कर देते हैं। दुराचारी पुरुष स्वयं अशान्त होकर अपने आसपास भी अशान्ति का वातावरण निर्मित करता है। अगले श्लोक में इन असुरों के पतन को बताते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।16.18।। अहंकार, बल, दर्प, काम और क्रोध के वशीभूत हुए परनिन्दा करने
-वाले ये लोग अपने और दूसरों के शरीर में स्थित मुझ (परमात्मा) से द्वेष
-करने वाले होते हैं।।
+॥16.18॥ अहंकार, बल, दर्प, काम और क्रोध के वशीभूत हुए परनिन्दा करने वाले ये लोग अपने और दूसरों के शरीर में स्थित मुझ (परमात्मा) से द्वेष करने वाले होते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+वे अहंकार, बल, घमण्ड, कामना और क्रोधादिके परायण और दूसरोंकी निन्दा करनेवाले पुरुष अपने और दूसरोंके शरीरमें स्थित मुझ अन्तर्यामीसे द्वेष करनेवाले होते हैं[६]॥१८॥  
+सम्बन्ध—इस प्रकार सातवेंसे अठारहवें श्लोकोंतक आसुरीस्वभाववालोंके दुर्गुण और दुराचार आदिका वर्णन करके अब उन दुर्गुण-दुराचारोंमें त्याज्य-बुद्धि करानेके लिये अगले दो श्लोकोंमें भगवान् वैसे लोगोंकी घोर निन्दा करते हुए उनकी दुर्गतिका वर्णन करते हैं—
+
+[६]:सभीके अंदर अन्तर्यामीरूपसे परमेश्वर स्थित हैं। अतः किसीसे विरोध या द्वेष करना, किसीका अहित करना और किसीको दुःख पहुँचाना अपने और दूसरोंके शरीरमें स्थित परमेश्वरसे ही द्वेष करना है।
+
+[५]:दूसरोंके दोष देखना, देखकर उनकी निन्दा करना, उनके गुणोंका खण्डन करना और गुणोंमें दोषारोपण करना एवं भगवान् और संत पुरुषोंमें भी दोष देखते रहना—इन सब दोषोंसे युक्त मनुष्यको ‘अभ्यसूयक’ कहते हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥16.18॥ अहंकार, बल, घमन्ड, काम और क्रोध में डूबे वे सवयं की आत्मा और अन्य जीवों में विराजमान मुझ से द्वेष करते हैं और मुझ में दोष ढूँडते हैं ।
 </details>
 </details>
 

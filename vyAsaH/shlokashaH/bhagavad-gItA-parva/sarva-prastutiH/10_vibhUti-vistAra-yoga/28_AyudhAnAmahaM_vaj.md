@@ -16,7 +16,7 @@ title = "28 आयुधानामहं वज्रम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 आयुधानामहं वज्रं धेनूनामस्मि कामधुक्।  
 प्रजनश्चास्मि कन्दर्पः सर्पाणामस्मि वासुकिः॥10.28॥
@@ -33,6 +33,7 @@ title = "28 आयुधानामहं वज्रम्"
 ॥10.28॥ **आयुधानां** मध्ये **वज्रं** तद् **अहम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥10.28॥ **आयुधानाम्** इत्य् अर्वाचीनायुध-परं; सुदर्शनाद्य्-अपेक्षया दधीचेर् अस्थि-सम्भवस्य वज्रस्यापि निकृष्टत्वात्।
@@ -42,6 +43,7 @@ title = "28 आयुधानामहं वज्रम्"
 **धेनूनां** हविर्-दुघानां मध्ये कामधुक्; दिव्या सुरभिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Kamadhuk is the divine cow.
@@ -57,6 +59,7 @@ Kamadhuk is the divine cow.
 **प्रजनो** जनन-हेतुः **कन्दर्पश् चा**हम् **अस्मि;**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I am Kandarpa, the cause of progeny.
@@ -73,6 +76,7 @@ I am Kandarpa, the cause of progeny.
 सर्पा एक-शिरसस् तेषां मध्ये **वासुकिर् अस्मि॥**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sarpas are single-headed snakes while Nagas are many-headed snakes.
@@ -99,6 +103,17 @@ Sarpas are single-headed snakes while Nagas are many-headed snakes.
 <details><summary>Govindacharya</summary>
 
 ‘Of weapons, I am Vajra; of kine, the Kāmadhuk; the procreator Kandarpa, I am; and of serpents (sarpas) Vāsuki.
+
+Kāmadhuk = Kāmadhenu = the Divine Cow Surabhi, (lit: the milcher of desires).
+
+Kandarpa = (Manmatha) = the cause of, or motive for, progeny.[^gov_10_28_1] Sarpa = Serpent or one-headed Snake.
+
+[^gov_10_28_1]: The Indian fig (Ficus Religiosa).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among all the weapons, I am the Vajra (Thunderbolt, specially made to kill the Asura - VRuthra, from the bones of a Great Maharshi - DhaDhiichi). Among the cows, I am KaamaDhuk (the celestial cow that can fulfill any and all desires of one and all). I am Kandharpa, the cause of all progeny (Cupid, ManmaTha, son of Lord Sriman-Narayana, reborn as Sri-Krishna’s son Pradhyumna and husband of Rathii-dhevi) and among the serpents, I am Vaasuki (used as a churning rope during Kshiira-Saagara-MaDhanam. Sarpa-s are single-headed whereas Naaga-s are multiple-headed snakes).
 </details>
 </details>
 
@@ -109,41 +124,62 @@ Sarpas are single-headed snakes while Nagas are many-headed snakes.
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥10.28॥ --,**आयुधानाम् अहं वज्रं** दधीच्यस्थि-संभवम्।  
-**धेनूनां** दोग्ध्रीणाम् **अस्मि कामधुक्** वसिष्ठस्य सर्व-कामानां दोग्ध्री; सामान्या वा कामधुक्।  
-**प्रजनः** प्रजनयिता **अस्मि कंदर्पः** कामः **सर्पाणां** सर्प-भेदानाम् **अस्मि वासुकिः** सर्पराजः॥
-</details>
+॥10.28॥ --,**आयुधानाम् अहं वज्रं** दधीच्यस्थि-संभवम्।   
+**धेनूनां** दोग्ध्रीणाम् **अस्मि कामधुक्** वसिष्ठस्य सर्व-कामानां दोग्ध्री; सामान्या वा कामधुक्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.28॥ --,**आयुधानाम् अहं वज्रं** दधीच्यस्थिसंभवम्। **धेनूनां** दोग्ध्रीणाम् **अस्मि कामधुक्** वसिष्ठस्य सर्वकामानां दोग्ध्री; सामान्या वा कामधुक्। **प्रजनः** प्रजनयिता **अस्मि कंदर्पः** कामः **सर्पाणां** सर्पभेदानाम् **अस्मि वासुकिः** सर्पराजः॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.28 Ayudhanam, among weapons; I am the vajram, thunderbolt, made of
-the bones of (the sage) Dadhici. Dhenunam, among milch cows; I am
-kama-dhuk, Kamadhenu, which was the yielder of all desires of (the sage)
-Vasistha; or it means a cow in general which gives milk at all times. I
-am Kandarpa, prajanah, the Progenitor, (the god) Kama (Cupid). Sarpanam,
-among serpents, among the various serpents, I am Vasuki, the kind of
-serpents.
+10.28 Ayudhanam, among weapons; I am the vajram, thunderbolt, made of the bones of (the sage) Dadhici. Dhenunam, among milch cows; I am kama-dhuk, Kamadhenu, which was the yielder of all desires of (the sage) Vasistha; or it means a cow in general which gives milk at all times.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.28॥ शस्त्रोंमें मैं दधीचि ऋषिकी अस्थियोंसे बना हुआ वज्र हूँ। दूध
-देनेवाली गौओंमें कामधेनु -- वसिष्ठको सब कामनारूप दूध देनेवाली अथवा
-सामान्य भावसे जो भी कामधेनु है वह मैं हूँ। प्रजाको उत्पन्न करनेवाला
-कामदेव मैं हूँ और सर्पोंमें अर्थात् सर्पोके नाना भेदोंमें सर्पराज वासुकि
-मैं हूँ।
+॥10.28॥ शस्त्रोंमें मैं दधीचि ऋषिकी अस्थियोंसे बना हुआ वज्र हूँ। दूध देनेवाली गौओंमें कामधेनु -- वसिष्ठको सब कामनारूप दूध देनेवाली अथवा सामान्य भावसे जो भी कामधेनु है वह मैं हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.28॥ प्रजनयतीति व्युत्पत्तिमाश्रित्याह -- **प्रजनयितेति।** सर्पा
-नागाश्च जातिभेदाद्भिद्यन्ते।
+॥10.28॥ प्रजनयतीति व्युत्पत्तिमाश्रित्याह -- **प्रजनयितेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आयुदङ्गळुळ् तदीसी महरिषियिऩ् ऎलुम्बिऩाल् आऩ वज्रायु तमाग इरुक्किऱेऩ्। पाल् कऱक्कुम् पसुक्कळिल् नाऩ् कामदेऩुवाग इरुक्किऱेऩ् वसिष्टर् विरुम्बियदॆल्लाम् कॊडुक्किऩ्ऱदु, अल्लदु सादारण पसुक्कळुळ् अदिग पाल् सुरक्कुम् पसुवाग इरुक्किऱेऩ्। पिरजैगळै उऱ्पत्ति सॆय्गिऩ्ऱगामदेवऩाग इरुक् किऩ्ऱेऩ्। अनेग विद सर्प्पङ्गळुळ् वासुगि ऎऩ्ऱसर्प्प राजावाग इरुक्किऱेऩ्।
+
+</details>
+
+</details>
+
+  
+**प्रजनः** प्रजनयिता **अस्मि कंदर्पः** कामः **सर्पाणां** सर्प-भेदानाम् **अस्मि वासुकिः** सर्पराजः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+I am Kandarpa, prajanah, the Progenitor, (the god) Kama (Cupid). Sarpanam, among serpents, among the various serpents, I am Vasuki, the kind of serpents.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रजाको उत्पन्न करनेवाला कामदेव मैं हूँ और सर्पोंमें अर्थात् सर्पोके नाना भेदोंमें सर्पराज वासुकि मैं हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्पा नागाश्च जातिभेदाद्भिद्यन्ते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -159,15 +195,10 @@ serpents.
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.28॥ आयुधानामस्त्राणां मध्ये वज्रं दधीचेरस्थिसंभवम् अस्त्रम् अहम् अस्मि।
-धेनूनां दोग्ध्रीणां मध्ये कामं दोग्धीति कामधुक् समुद्र-मथनोद्भवा
-वसिष्ठस्य कामधेनुर् अहम् अस्मि।  
-कामानां मध्ये प्रजनः प्रजनयिता
-पुत्रोत्पत्त्य्-अर्थो यः कन्दर्पः कामः सो ऽहमस्मि।  
-चकारस्त्व् अर्थो
-रतिमात्र-हेतुकामव्यावृत्त्य्-अर्थः।  
-सर्पाश् च नागाश् च जाति-भेदाद् भिद्यन्ते
-तत्र सर्पाणां मध्ये तेषां राजा वासुकिर् अहम् अस्मि।
+॥10.28॥ आयुधानामस्त्राणां मध्ये वज्रं दधीचेरस्थिसंभवम् अस्त्रम् अहम् अस्मि। धेनूनां दोग्ध्रीणां मध्ये कामं दोग्धीति कामधुक् समुद्र-मथनोद्भवा वसिष्ठस्य कामधेनुर् अहम् अस्मि।  
+कामानां मध्ये प्रजनः प्रजनयिता पुत्रोत्पत्त्य्-अर्थो यः कन्दर्पः कामः सो ऽहमस्मि।  
+चकारस्त्व् अर्थो रतिमात्र-हेतुकामव्यावृत्त्य्-अर्थः।  
+सर्पाश् च नागाश् च जाति-भेदाद् भिद्यन्ते तत्र सर्पाणां मध्ये तेषां राजा वासुकिर् अहम् अस्मि।
 </details>
 
 <details><summary>रामरायः - २८</summary>
@@ -209,6 +240,8 @@ serpents.
 <details><summary>Mahadeva Sastri</summary>
 
 Of weapons I am the thunderbolt, of cows I am the Kâmadhuk, I am the progenitor Kandarpa, of serpents I am Vâsuki.
+
+The thunderbolt: the Vajra made of Dadhîchi's bone. Kâmadhuk: that cow of Vasishtha which yielded all objects desired; or any cow in general which may yield plenty of milk. Kandarpa: Kâma or love. Vâsuki: the lord of serpents.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -229,6 +262,21 @@ Of weapons I am the thunderbolt, of cows I am the Kâmadhuk, I am the progenitor
 सर्पाणां सर्पराजो ऽस्मीत्याह—वासुकिरिति ।  
 अनन्त-वरुणार्यमयमा अपि मद्-विभूतय इत्याह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+कायाम् ॥ ऽनिरीश्वरप्रधानवादी कपिलस्त्वन्यऽ इति ब्रह्मसूत्रस्थशाङ्करभाष्ये ।  
+(किञ्च) आयुधानाम् अस्त्राणां मध्ये अहं वज्रं दधीच्यस्थिसंभवम् आयुधम् अस्मि । धेनूनां दोग्ध्रीणां मध्ये कामधुग् सर्वेषां कामानां दोग्ध्री वसिष्ठस्य धेनुः सामान्या वा कामधेनुरस्मि । प्रजनश्च प्रजनयतीति प्रजनः प्रजनयिता कन्दर्पः कामदेवोऽस्मि । सर्पाणां सर्पभेदानां मध्ये वासुकिः सर्पराजोऽस्मि ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+आयुधानामिति। किं च आयुधानां मध्ये प्रहरणसाधनानां शस्त्राणां मध्ये वज्रं दध्यङ्स्थिनिर्मितं शतपर्वेद्रायुधं अहं अस्मि । धेनूनां सुरभीणां मध्ये कामधुक् कामान् मनोरथान् दोग्धीति कामधुक् इच्छितकामप्रसवा अहं अस्मि । प्रजनः प्रजोत्पत्तिहेतुः कंदर्पः कामः अहं अस्मि । सर्पाणां मध्ये सविषाणां मध्ये वासुकिः तीव्रविषधरः प्रसिद्धः अहं अस्मि ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+आयुधानामिति । प्रजनः प्रजनयिता ।
 </details>
 </details>
 
@@ -250,6 +298,16 @@ Of weapons I am the thunderbolt, of cows I am the Kâmadhuk, I am the progenitor
 <details><summary>Subba Rau</summary>
 
 Of weapons I am Vajra (thunderbolt); of cows, I am Kamadhuk (Kāmadhenu that yields anything desired); and I am Kandarpa the great progenitor; of serpents I am Vasuki;
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+आयुधानामिति ॥ आयुधानामहं वज्रम् इति सजातीयैक-देशश्रैष्ठ्यदविभूतिः, ‘सुदर्शनश्चायुधेषूत्तमः’ इति वचनात् । कामान् दोग्धीति कामधुक् कामधेनुः । प्रजनः प्रजोत्पत्तिहेतुः कन्दर्पः न पुनः केवलभोगार्थः । तस्य अशास्त्रीयत्वात् । सर्पाणाम् एकशिरसां वासुकिर् अस्मि ॥ २८ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+आयुधानाम् अस्त्राणां मध्ये दधीचेरस्थिसम्भवमस्त्रमहमस्मि। धेनूनां दोग्ध्रीणां कामं दोग्ध्रीति कामधुक् समुद्रमथनोद्भवा धेनुरहम्। कामानां मध्ये प्रजनः पुत्रोत्पत्त्यर्थो यः कन्दर्पः कामः सोऽहम्। सर्पाश्च नागाश्चैकफणानेकफणभेदेनावान्तरजातिभेदेन च भिद्यन्ते। सर्पाणां मध्ये वासुकिः अहम्।
 </details>
 </details>
 
@@ -282,16 +340,12 @@ Of weapons I am Vajra (thunderbolt); of cows, I am Kamadhuk (Kāmadhenu that yie
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.28॥ आयुधानामिति। धेनूनां मध्ये कामधुगहम्। भगवत्सेवोपयोगितया सा
-पूज्या वन्द्या च। प्रजनानां मध्ये भगवदीयप्रजोत्पत्तिहेतुर्नियमागतः
-कामोऽहं; बलवत्वाद्वा मुख्यः।
+॥10.28॥ आयुधानामिति। धेनूनां मध्ये कामधुगहम्। भगवत्सेवोपयोगितया सा पूज्या वन्द्या च। प्रजनानां मध्ये भगवदीयप्रजोत्पत्तिहेतुर्नियमागतः कामोऽहं; बलवत्वाद्वा मुख्यः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.28॥ आयुधानां शस्त्राणां मध्ये वज्रं अस्मि। धेनूनां दोग्ध्रीणां
-कामधुक् कामधेनुरस्मि। प्रजनः प्रजोत्पादकः कन्दर्पश्च कामोऽस्मि। चकारेण
-केवलसम्भोगहेतुर्निवारितः। सर्पाणां विषधराणां गतिमतां वा वासुकिरस्मि।
+॥10.28॥ आयुधानां शस्त्राणां मध्ये वज्रं अस्मि। धेनूनां दोग्ध्रीणां कामधुक् कामधेनुरस्मि। प्रजनः प्रजोत्पादकः कन्दर्पश्च कामोऽस्मि। चकारेण केवलसम्भोगहेतुर्निवारितः। सर्पाणां विषधराणां गतिमतां वा वासुकिरस्मि।
 </details>
 </details>
 
@@ -301,10 +355,44 @@ Of weapons I am Vajra (thunderbolt); of cows, I am Kamadhuk (Kāmadhenu that yie
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥10.28॥ **आयुधानामिति।** आयुधानां मध्ये वज्रम्। कामान्दोग्धीति
-कामधुक्। प्रजनः प्रजोत्पत्तिहेतुः कंदर्पः कामोऽस्मि। न केवलं
-संभोगप्रधानः कामो मद्विभूतिः अशास्त्रीयत्वात्। सर्पाणां सविषाणां राजा
-वासुकिरस्मि।
+॥10.28॥ **आयुधानामिति।** आयुधानां मध्ये वज्रम्। कामान्दोग्धीति कामधुक्। प्रजनः प्रजोत्पत्तिहेतुः कंदर्पः कामोऽस्मि। न केवलं संभोगप्रधानः कामो मद्विभूतिः अशास्त्रीयत्वात्। सर्पाणां सविषाणां राजा वासुकिरस्मि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+काम-धुक् काम-धेनुः । कन्दर्पानां मध्ये प्रजनः प्रजोत्पत्ति-हेतुः कन्दर्पो ऽहम् ॥२८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+आयुधानां मध्ये वज्रं पविर् अहम् । काम-धुक् वाञ्छित-पूरयित्री काम-धेनुर् अहम् । प्रजनः सन्तानोत्पादकः कन्दर्पः कामो ऽहम् । रति-सुख-मात्र-हेतुः स नाहम् इति च-शब्दात् । सर्पाणाम् एक-शिरसां मध्ये वासुकिर् अहम् ॥२८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+त०टी०-आयुधानामिति। आयुधानामस्राणां मध्ये वज्रं दधीच्यस्थिनिर्मितमस्त्रमहम्, धेनूनां हविर्दोंग्घ्रीणां च मध्ये कामान्दोग्धीति कामधुक् क्षीरसमुद्रमथनोद्गवा धेनुरहमस्मि । प्रजनः प्रजोत्पत्तिहेतुः कन्दर्पः कामोऽहमस्मि नतु केवलभोगहेतुः। सर्पाणामेकाशिरसां मध्ये तेषां राजा वासुकिरहमस्मि।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+आयुधानां मध्ये वज्रं वज्रायुधमहमेव । धेनूनां गवां मध्ये कामधेनुरहमेव । प्रजनो जगत्प्रेरकस्तदाकर्षकः कन्दर्पः कामोऽहमेव ।  
+सर्पाणां मध्ये वासुकिरहमेव ॥ २८ ॥
+</details>
 
 </details>
 
@@ -340,21 +428,43 @@ Of weapons I am Vajra (thunderbolt); of cows, I am Kamadhuk (Kāmadhenu that yie
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.28 आयुधानम् among weapons; अहम् I; वज्रम् the thunderbolt; धेनूनाम्
-among cows; अस्मि (I) am; कामधुक् kamadhenu; the heavenly cow which yiedls all desires; प्रजनः the progenitro; च and; अस्मि (I) am; कन्दर्पः
-Kandarpa (Kamadeva); सर्पाणाम् among serpents; अस्मि (I) am; वासुकिः
-Vasuki.Commentary Vajram the thunderbolt weapon made of the bones of Dadhichi an implement of warfare which can only be handled by Indra who has fininshed a hundred sacrifices.Kamadhuk The cow Kamadhenu of the great sage Vasishtha which yielded all the desired objects; also born of the ocean of milk.Kandarpa Cupid.Vasuki The Lord of hoodless or ordinary serpents.Sarpa (serpent) has only one head. Vasuki is yellowcoloured.
-Nagas have many heads. Ananta is firecoloured.Sridhara says that the Sarpa is poisonous and the Naga is nonpoisonous. Sri Ramanuja says that Sarpa has only one head and Naga has many heads.
+10.28 आयुधानम् among weapons; अहम् I; वज्रम् the thunderbolt; धेनूनाम् among cows; अस्मि (I) am; कामधुक् kamadhenu; the heavenly cow which yiedls all desires; प्रजनः the progenitro; च and; अस्मि (I) am; कन्दर्पः Kandarpa (Kamadeva); सर्पाणाम् among serpents; अस्मि (I) am; वासुकिः Vasuki.Commentary Vajram the thunderbolt weapon made of the bones of Dadhichi an implement of warfare which can only be handled by Indra who has fininshed a hundred sacrifices.Kamadhuk The cow Kamadhenu of the great sage Vasishtha which yielded all the desired objects; also born of the ocean of milk.Kandarpa Cupid.Vasuki The Lord of hoodless or ordinary serpents.Sarpa (serpent) has only one head. Vasuki is yellowcoloured. Nagas have many heads. Ananta is firecoloured.Sridhara says that the Sarpa is poisonous and the Naga is nonpoisonous. Sri Ramanuja says that Sarpa has only one head and Naga has many heads.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of weapons I am the thunderbolt, of cows I am the Kāmadhenu, I am the productive passion, and of poisonous serpents I am Vāsuki.
+
+Of weapons etc. Of weapons (I am) the thunderbolt. Kāmadhenu, (Vasishtha's) cow (called Surabhi) yielding all desired objects. I am the productive passion that is meant for the begetting of offspring; but that passion which only seeks enjoyment is not My glory, for it is prohibited by the Scriptures[^sr1]. Of poisonous serpents I am their king Vāsuki.
+
+[^sr1]: The Scripture enjoins on all householders to beget sons so that the departed ancestors may not go without the funeral cakes offered to the manes at the Shrāddha ceremony. So it was a sacred duty on all to keep the line of descent in tact. But sexual enjoyment for its own sake only panders to the senses and is prohibited by the Scriptures.
 </details>
 
 <details><summary>Telang</summary>
 
 I am the thunderbolt among weapons, the wish-giving (cow) among cows. And I am love which generates. Among serpents I am Vâsuki.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Among weapons I am the thunderbolt, among cows I am (she called) Kamadhuk. I am Kandarpa the cause of reproduction, I am Vasuki among serpents.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of weapons I am the thunderbolt, of cows I am Kâmadhuk; I am the Kandarpa, the cause of offspring; of serpents I am Vâsuki.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of weapons I am the thunderbolt; of cows I am Kâmadhuk; I am Kandarpa of the progenitors ; of serpents Vâsuki am I.(28)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of weapons I am the thunderbolt; of cows I am Kâmadhuk; I am Kandarpa of the progenitors; of serpents Vâsuki am I. (28)
+
+**आयुधानाम्** of weapons; **अहं** I; **वज्रं** the thunderbolt; **धेनूनाम्** of cows; **अस्मि** (I) am; **कामधुक् = कामान् दोग्धि इति** desires, milks, thus (Kâmadhuk); **प्रजनः** the progenitor; **च** and; **अस्मि** (I) am; **कंदर्पः** Kandarpa; **सर्पाणाम्** of serpents; **अस्मि** (I) am; **वासुकिः** Vâsuki.
 </details>
 </details>
 
@@ -365,58 +475,32 @@ I am the thunderbolt among weapons, the wish-giving (cow) among cows. And I am l
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।10.28।। आयुधोंमें वज्र और धेनुओंमें कामधेनु मैं हूँ। सन्तान-उत्पत्तिका
-हेतु कामदेव मैं हूँ और सर्पोंमें वासुकि मैं हूँ।
+॥10.28॥ आयुधोंमें वज्र और धेनुओंमें कामधेनु मैं हूँ। सन्तान-उत्पत्तिका हेतु कामदेव मैं हूँ और सर्पोंमें वासुकि मैं हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।10.28।।***व्याख्या--*'आयुधानामहं वज्रम्'--**जिनसे युद्ध किया जाता है,
-उनको आयुध (अस्त्र-शस्त्र) कहते हैं। उन आयुधोंमें इन्द्रका वज्र मुख्य है।
-यह दधीचि ऋषिकी हड्डियोंसे बना हुआ है और इसमें दधीचि ऋषिकी तपस्याका तेज
-है। इसलिये भगवान्ने वज्रको अपनी विभूति कहा है।
+॥10.28॥***व्याख्या--*'आयुधानामहं वज्रम्'--**जिनसे युद्ध किया जाता है, उनको आयुध (अस्त्र-शस्त्र) कहते हैं। उन आयुधोंमें इन्द्रका वज्र मुख्य है। यह दधीचि ऋषिकी हड्डियोंसे बना हुआ है और इसमें दधीचि ऋषिकी तपस्याका तेज है। इसलिये भगवान्ने वज्रको अपनी विभूति कहा है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।10.28।। मैं शस्त्रों में वज्र हूँ दिव्यास्त्रों में प्रमुख वज्रास्त्र
-अमोघ है। वृत्रासुर प्राय स्वर्ग पर आक्रमण करके वहाँ की शान्ति भंग करता
-था। अपनी प्रचण्ड शक्ति के कारण वह अवध्य बन गया था। उस समय दधीचि नामक एक
-महान् तपस्वी ऋषि ने उसके नाश हेतु एक दिव्य शस्त्र बनाने के लिए अपनी
-अस्थियों का दान किया था; जिससे इस अस्त्र का निर्माण करके वृत्रासुर की बध
-किया गया। मैं धेनुओं में कामधेनु हूँ कामधेनु की प्राप्ति भी अमृतमन्थन से
-हुई थी। ऐसा विश्वास किया जाता है कि यह एक ऐसी अनूठी गाय है; जिसके द्वारा
-हम अपनी समस्त इच्छाओं की पूर्ति कर सकते हैं। प्रजोत्पत्ति के कारणों में
-मैं कामदेव हूँ भारतीय धारणा के अनुसार काम का देवता कन्दर्प (कामदेव; मदन)
-है; जो एक कुटिल हृष्टपुष्ट युवक के रूप में चित्रित किया गया है। यह
-कामदेव अपनी मन्दस्मिति के धनुष के द्वारा पाँच सुपुष्पित बाणों से मनुष्य
-की एकएक इन्द्रिय को आहत करता है यह जीव विज्ञान से सम्बन्धित एक सत्य है।
-प्रजोत्पत्ति माने केवल गर्भाधान की क्रिया या वनस्पति जगत् में होने वाली
-सेचन क्रिया ही नहीं समझी जानी चाहिए। भारतीय कामशास्त्र के अनुसार इसका
-अर्थ उन समस्त कामुक प्रवृत्तियों की शान्ति से है; जो सभी इन्द्रियों के
-माध्यम से व्यक्त होती हैं। एक दार्शनिक सच्चा वैज्ञानिक होता है और इस
-कारण उसमें वह मिथ्या लज्जा या संकोच नहीं होता; जो प्राय स्वभाव से अनैतिक
-किन्तु दिखावे के लिए कट्टर नैतिकतावादी व तिलकधारी पाखण्डी लोगों का होता
-है। वेदान्त के आचार्य कामवासना के संबंध में विश्लेषण करते समय इस प्रकार
-निर्मम होते हैं; जैसे चिकित्साशास्त्र के महाविद्यालय में कोई
-प्राध्यापक। भगवान् घोषणा करते हैं कि प्रजोत्पत्ति के सब कारणों में
-कन्दर्प मैं हूँ। वैषयिक भोग के क्षेत्र में कामदेव मनुष्य के शारीरिक;
-मानसिक और बौद्धिक व्यक्तित्व के पूर्ण सन्तोष का प्रतीक है। मैं सर्पों में
-वासुकि हूँ पुराणों में किये गये वर्णन के अनुसार वासुकि भगवान् शिव की
-अंगुली पर लिपटा रहता है। यद्यपि यह सर्प शिवजी की अंगूठी का आकार लेने
-योग्य छोटा है; परन्तु क्षीरसागर के मन्थन के लिए वह रज्जु (रस्सी) का
-कार्य करने को प्रयुक्त होता है। स्वाभाविक ही; वासुकि शब्द से उपनिषद् के
-उस कथन का स्मरण हो आता है जिसमें कहा गया है कि आत्मतत्त्व अणु से भी
-सूक्ष्म है और बृहत्तम वस्तु से भी अधिक बृहत् है। अत सर्पों में वासुकि को
-भगवान् की विभूति बताना उपयुक्त ही है। सर्प और नाग में भेद है। सर्प एक फण
-वाला होता है; जबकि नाग के अनेक फण होते हैं। गीता के दिव्य गायक अपने
-सुन्दर राग में अपनी गानपूर्ण विभूतियों को और भी बताते हैं
+॥10.28॥ मैं शस्त्रों में वज्र हूँ दिव्यास्त्रों में प्रमुख वज्रास्त्र अमोघ है। वृत्रासुर प्राय स्वर्ग पर आक्रमण करके वहाँ की शान्ति भंग करता था। अपनी प्रचण्ड शक्ति के कारण वह अवध्य बन गया था। उस समय दधीचि नामक एक महान् तपस्वी ऋषि ने उसके नाश हेतु एक दिव्य शस्त्र बनाने के लिए अपनी अस्थियों का दान किया था; जिससे इस अस्त्र का निर्माण करके वृत्रासुर की बध किया गया। मैं धेनुओं में कामधेनु हूँ कामधेनु की प्राप्ति भी अमृतमन्थन से हुई थी। ऐसा विश्वास किया जाता है कि यह एक ऐसी अनूठी गाय है; जिसके द्वारा हम अपनी समस्त इच्छाओं की पूर्ति कर सकते हैं। प्रजोत्पत्ति के कारणों में मैं कामदेव हूँ भारतीय धारणा के अनुसार काम का देवता कन्दर्प (कामदेव; मदन) है; जो एक कुटिल हृष्टपुष्ट युवक के रूप में चित्रित किया गया है। यह कामदेव अपनी मन्दस्मिति के धनुष के द्वारा पाँच सुपुष्पित बाणों से मनुष्य की एकएक इन्द्रिय को आहत करता है यह जीव विज्ञान से सम्बन्धित एक सत्य है। प्रजोत्पत्ति माने केवल गर्भाधान की क्रिया या वनस्पति जगत् में होने वाली सेचन क्रिया ही नहीं समझी जानी चाहिए। भारतीय कामशास्त्र के अनुसार इसका अर्थ उन समस्त कामुक प्रवृत्तियों की शान्ति से है; जो सभी इन्द्रियों के माध्यम से व्यक्त होती हैं। एक दार्शनिक सच्चा वैज्ञानिक होता है और इस कारण उसमें वह मिथ्या लज्जा या संकोच नहीं होता; जो प्राय स्वभाव से अनैतिक किन्तु दिखावे के लिए कट्टर नैतिकतावादी व तिलकधारी पाखण्डी लोगों का होता है। वेदान्त के आचार्य कामवासना के संबंध में विश्लेषण करते समय इस प्रकार निर्मम होते हैं; जैसे चिकित्साशास्त्र के महाविद्यालय में कोई प्राध्यापक। भगवान् घोषणा करते हैं कि प्रजोत्पत्ति के सब कारणों में कन्दर्प मैं हूँ। वैषयिक भोग के क्षेत्र में कामदेव मनुष्य के शारीरिक; मानसिक और बौद्धिक व्यक्तित्व के पूर्ण सन्तोष का प्रतीक है। मैं सर्पों में वासुकि हूँ पुराणों में किये गये वर्णन के अनुसार वासुकि भगवान् शिव की अंगुली पर लिपटा रहता है। यद्यपि यह सर्प शिवजी की अंगूठी का आकार लेने योग्य छोटा है; परन्तु क्षीरसागर के मन्थन के लिए वह रज्जु (रस्सी) का कार्य करने को प्रयुक्त होता है। स्वाभाविक ही; वासुकि शब्द से उपनिषद् के उस कथन का स्मरण हो आता है जिसमें कहा गया है कि आत्मतत्त्व अणु से भी सूक्ष्म है और बृहत्तम वस्तु से भी अधिक बृहत् है। अत सर्पों में वासुकि को भगवान् की विभूति बताना उपयुक्त ही है। सर्प और नाग में भेद है। सर्प एक फण वाला होता है; जबकि नाग के अनेक फण होते हैं। गीता के दिव्य गायक अपने सुन्दर राग में अपनी गानपूर्ण विभूतियों को और भी बताते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।10.28।। मैं शस्त्रों में वज्र और धेनुओं (गायों) में कामधेनु हूँ, प्रजा
-उत्पत्ति का हेतु कन्दर्प (कामदेव) मैं हूँ और सर्पों में वासुकि हूँ।।
+॥10.28॥ मैं शस्त्रों में वज्र और धेनुओं (गायों) में कामधेनु हूँ, प्रजा उत्पत्ति का हेतु कन्दर्प (कामदेव) मैं हूँ और सर्पों में वासुकि हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+मैं शास्त्रोंमें वज्र[२] और गौओंमें कामधेनु[३] हूँ। शास्त्रोक्त रीतिसे संतानकी उत्पत्तिका हेतु कामदेव[४] हूँ और सर्पोंमें सर्पराज वासुकि[५] हूँ॥२८॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥10.28॥ शस्त्रों में मैं वज्र हूँ । गायों में कामधुक । प्रजा की बढौति करने वालों में कन्दर्प (काम देव) और सर्पों में मैं वासुकि हूँ ।
 </details>
 </details>
 

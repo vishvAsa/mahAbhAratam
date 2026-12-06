@@ -16,7 +16,7 @@ title = "02 राजविद्या राजगुह्यम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/02_rAjavidyA_rAjaguh.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 राजविद्या राजगुह्यं पवित्रमिदमुत्तमम्।  
 प्रत्यक्षावगमं धर्म्यं सुसुखं कर्तुमव्ययम्॥9.2॥
@@ -33,6 +33,7 @@ title = "02 राजविद्या राजगुह्यम्"
 ॥9.2॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 उपायान्तरेभ्यो ऽस्योपायस्यातिशयं दर्शयति -- **राज-विद्ये**ति।
@@ -45,6 +46,7 @@ title = "02 राजविद्या राजगुह्यम्"
 महामनस एव गोपनीय-गोपन-कुशला इति तेषाम् एव गुह्यम् **इदम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This is a 'royal science', the king among sciences; 'the royal mystery', the king among mysteries. Or royal science may also mean the science known and practised by kings. Indeed kings are those who have broad and profound minds. The meaning is that this is the science of great minds. This is a mystery, because the great-minded alone are skilled in keeping mysteries.
@@ -57,7 +59,7 @@ This is a 'royal science', the king among sciences; 'the royal mystery', the kin
 > विशेष-विधिः शेष-निषेधं गमयति \[ \]
 
 इति न्यायाद् ब्राह्मणादेर् अनधिकार-प्रसङ्गात्  
-**राज्ञां विद्या** इति विग्रहम् अनादृत्याह -- **विद्यानां राजा ৷৷. गुह्यानां राजे**ति।
+**राज्ञां विद्या** इति विग्रहम् अनादृत्याह -- **विद्यानां राजा … गुह्यानां राजे**ति।
 
 समानाधिकरण-समास-फलम् अनुरुध्येदम् उक्तं;  
 शब्दार्थस् तु राज-भूता विद्येति राज-दन्तादिषु वा पाठो द्रष्टव्यः।  
@@ -76,6 +78,7 @@ This is a 'royal science', the king among sciences; 'the royal mystery', the kin
 **उत्तमं पवित्रं** मत्-प्राप्ति-विरोध्य्-अशेष-कल्मषापहं
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This is 'supreme purifier'; for it removes completely all blemishes opposed to the attainment of Myself.
@@ -94,6 +97,7 @@ This is 'supreme purifier'; for it removes completely all blemishes opposed to t
 भक्ति-रूपेणोपासनेनोपास्यमानो ऽहं तदानीम् एवोपासितुः प्रत्यक्षताम् उपागतो भवामीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is realised by 'direct perception'. Avagama' is that which is apprehended - the subject of knowledge. It is that knowledge which has become direct perception, so that its object is directly apprehended. The import is that I, when worshipped in the spirit of Bhakti, become perceptible to the worshipper immediately.
@@ -122,6 +126,7 @@ It is realised by 'direct perception'. Avagama' is that which is apprehended - t
 निरतिशय-निःश्रेयस-रूपात्यन्तिक-मत्-प्राप्ति-साधनम् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Even so, it is in 'accord with Dharma' or inseparable from Dharma. What is called Dharma is that which constitutes the means for the highest good. Though it is of the nature of supreme good, as it brings about the vision of Myself, yet it is also the means for completely attaining Me, which is the end unsurpassed and the final good.
@@ -155,6 +160,7 @@ Even so, it is in 'accord with Dharma' or inseparable from Dharma. What is calle
 अत एव **सुसुखं** कर्तुं सुसुखोपादानम्; अत्यर्थ-प्रियत्वेनोपादेयम्
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Because of this, it is 'pleasurable' to practise; its adoption is a matter of supreme love.
@@ -175,6 +181,7 @@ Because of this, it is 'pleasurable' to practise; its adoption is a matter of su
 न किञ्चित् कृतं मयास्येति मे प्रतिभातीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is 'abiding', imperishable. It does not perish even after leading to My attainment. That is, I give Myself up to one who performs this form of worship; even then it appears to Me that I have done nothing for him. Such is the meaning.
@@ -196,6 +203,28 @@ It is 'abiding', imperishable. It does not perish even after leading to My attai
 <details><summary>Govindacharya</summary>
 
 'Sovereign knowledge is this, and sovereign mystery—sanctifying and best; conducive to realization; inseparable from Dharma; most agreeable to practise; and unfailing.'
+
+Rāja-vidyā=Kingly knowledge, or knowledge most supreme.
+
+Rāja-guhyam=Kingly mystery, or mystery of the highest kind.
+
+Kings are those of large and deep hearts. So is this kingly knowledge one, appropriate to those having such minds (or hearts). Only people of lofty minds possess the discretion as to what things they must keep secret (or sacred from profane view). To these is this knowledge, a sacred mystery, pure and,
+
+Pavitram=sanctifying=having the virtue to cleanse all taints which prevent My being gained.
+
+Pratyaksh-āvagamam. 'Avagamam is that which is apprehended, and therefore an object of apprehension, or direct perception.' Hence that fact which becomes a real perceived fact in consciousness is pratyaksh-āvagamam. The import of this is that, worshipped in loving devotion (bhakti), I immediately reveal Myself to the devotee. Then, also, it is,
+
+Dharmyam = that which is inseparable from Dharma, (righteousness, virtue). The quality of virtue or righteousness is known to be the means to effect spiritual consummation (niṣṣreyas).
+
+In itself, by very nature, the practice of virtue is happiness. But when it is found capable of making Me present (or revealed to the devotee), it is, while itself a most pleasant quality to cultivate, is besides the way leading to the exquisitely blissful Goal, Myself.
+
+Hence it is su-sukham = most pleasant or agreeable to practice. Being so congenial, it (the knowledge I am going to reveal) is one which must, in gratefulness and love, be acceptable. (It is also),
+
+Avyayam = akshayam = unfailing = imperishable. For, God-love (bhakti), is, one which does not cease as soon as I am reached, but it continues unabatingly thereafter.
+
+I reckon, that, when to a loving devotee of this kind I deliver My Own Self entirely, even then that is no sufficient compensation for the love he has borne (for Me). I reckon too that even when I have given My own Self to them, I have done little or nothing for him. That is how I think of My beloved lovers.[^gov_9_2_1]
+
+[^gov_9_2_1]: Kṛishṇa Incarnate is here considered as Virtue itself having taken that Form, which could be actually seen and felt by men. In Bhāgavata, Rudra praises Kṛishṇa thus : ' Namo dharmāya bṛihate Kṛishṇāy-ākuṇṭha medhase.' Also Bhārata says: 'Kṛishnam dharmam sanātanam.'
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -782,6 +811,13 @@ nature is most favourable and the object of devotion is also such, Bhaktiyoga ca
 
 Page 7 of 88 [[P8]] Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“This special knowledge (Upaasana) is the Sovereign of all knowledge and the King of all Mysteries and a Supreme purifier. This will enable you (Arjuna) for direct realization and experiencing the Supreme Lord (Myself – Bhagavaan Sri-Krishna). It is very easy to practice and is never exhausted.
+
+(The Supreme Lord Sri-Krishna will certainly bless us all with Salvation if we adopt this great Science – SaraNaagathi, as elaborated in 7-14, 7-19, 9-34, 18-65, 18-66 etc..,. All Prapanna-s - those who did SaraNaagathi, will go to Sri-VaikunTam, at the end of this life itself, with no more Sanchitha-Karma to go through. Other than SaraNaagathi, no other Yoga can guarantee Salvation at the end of this life. Bhakthi-Yoga will also guarantee Salvation, but it can be at the end of this life or after a few more lives. Salvation through Bhakthi-Yoga is when we become 100% perfect through Upaasana of one of the 32 Brahma-Vidhya-s, after proper upadheSam from an Aachaarya).
+</details>
 </details>
 
 </div>
@@ -791,231 +827,264 @@ Page 7 of 88 [[P8]] Sloka
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥9.2॥ --,**राज-विद्या** विद्यानां राजा; दीप्त्य्-अतिशयवत्त्वात् दीप्यते हि इयम् अतिशयेन ब्रह्म-विद्या सर्व-विद्यानाम्।  
-तथा **राजगुह्यं** गुह्यानां राजा।  
-**पवित्रं** पावनं **इदम् उत्तमं** सर्वेषां पावनानां शुद्धि-कारणं ब्रह्म-ज्ञानम् उत्कृष्टतमम्।  
-अनेक-जन्म-सहस्र-संचितम् अपि धर्माधर्मादि समूलं कर्म क्षणमात्राद् एव भस्मीकरोति इत्य्-अतः  
-किं तस्य पावनत्वं वक्तव्यम्।  
-किञ्च
--- **प्रत्यक्षावगमं** प्रत्यक्षेण सुखादेर् इव अवगमो यस्य तत्
-प्रत्यक्षावगमम्।  
-अनेक-गुणवतो ऽपि धर्म-विरुद्धत्वं दृष्टम्; न तथा आत्म-ज्ञानं धर्मविरोधि; किंतु **धर्म्यं** धर्माद् अनपेतम्।  
-एवम् अपि; स्याद् दुःख-संपाद्यमित्यत  
-आह -- सुसुखं **कर्तुम्;** यथा रत्न-विवेक-विज्ञानम्।  
-तत्र अल्पायासानामन्येषां कर्मणां सुख-संपाद्यानाम् अल्प-फलत्वं दुष्कराणां च महाफलत्वं दृष्टम् इति; इदं तु सुख-संपाद्यत्वात् फल-क्षयात् व्येति इति प्राप्ते; आह -- **अव्ययम्** इति।  
-न अस्य फलतः कर्मवत् व्ययः अस्तीति अव्ययम्।  
-अतः श्रद्धेयम् आत्म-ज्ञानम्॥  
-ये पुनः --,
-</details>
+॥9.2॥ --,**राज-विद्या** विद्यानां राजा; दीप्त्य्-अतिशयवत्त्वात् दीप्यते हि इयम् अतिशयेन ब्रह्म-विद्या सर्व-विद्यानाम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.2॥ --,**राजविद्या** विद्यानां राजा; दीप्त्यतिशयवत्त्वात् दीप्यते हि इयम् अतिशयेन ब्रह्मविद्या सर्वविद्यानाम्। तथा **राजगुह्यं** गुह्यानां राजा। **पवित्रं** पावनं **इदम् उत्तमं** सर्वेषां पावनानां शुद्धिकारणं ब्रह्मज्ञानम् उत्कृष्टतमम्। अनेकजन्मसहस्रसंचितमपि धर्माधर्मादि समूलं कर्म क्षणमात्रादेव भस्मीकरोति इत्यतः किं तस्य पावनत्वं वक्तव्यम्। किञ्च
--- **प्रत्यक्षावगमं** प्रत्यक्षेण सुखादेरिव अवगमो यस्य तत्
-प्रत्यक्षावगमम्। अनेकगुणवतोऽपि धर्मविरुद्धत्वं दृष्टम्; न तथा आत्मज्ञानं धर्मविरोधि; किंतु **धर्म्यं** धर्मादनपेतम्। एवमपि; स्याद्दुःखसंपाद्यमित्यत आह -- सुसुखं **कर्तुम्;** यथा रत्नविवेकविज्ञानम्। तत्र अल्पायासानामन्येषां कर्मणां सुखसंपाद्यानाम् अल्पफलत्वं दुष्कराणां च महाफलत्वं दृष्टमिति; इदं तु सुखसंपाद्यत्वात् फलक्षयात् व्येति इति प्राप्ते; आह -- **अव्ययम्** इति। न अस्य फलतः कर्मवत् व्ययः अस्तीति अव्ययम्। अतः श्रद्धेयम् आत्मज्ञानम्॥ ये पुनः --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.2 And that is raja-vidya, the Sovereign Knowledge, the kind among
-sciences because of the abundance of its radiance. Indeed, this
-knowledge of Brahman shines most brilliantly among all kiinds of
-learning \[The word raja means a king, or figuratively, the greatest;
-or, derived from the root raj, to shine, it may mean shining.-Tr.\] So
-also, idam, this; is raja-guhyam, the Sovereign Profundity, the kind
-among profundities; uttamam, the best; pavitram, sanctifier. This
-knowledge of Brahman, which sanctifies all things that purify, is the
-greatest. Shine it reduces to ashes in a moment (the results of) all
-actions-righteous, unrighteous and others-together with their roots,
-accumulated over many thousands of births, therefore, what to speak of
-its sanctifying power! Besides, it is pratyaksavagamam, directly
-realizable, directly perceivable like happiness etc. Even though
-possessed of many alities, a thing may be noticed to be contrary to
-righteousness. The knowledge of the Self is not opposed to
-righteousness, in that way, but it is dharmyam, righteous, not divorced
-from righteousness. Eeve so, it may be difficult to practice. Hence the
-Lord says it is susukham, very easy; kartum to practise, like the
-knowledge of the distinction among jewels. It is seen (in the world)
-that, actions which reire little effort and are accomplished easily
-yield meagre results, whereas those that are difficult to accomplish
-yield great results. Thus the contingency arises that this (knowledge of
-Brahman), however. which is easily attained, perishes when its result
-gets exhausted. Therefore the Lord says it is avyayam, imperishable.
-From the point of view of its result, it is not perishable like (the
-results of) actions. Hence the knowledge of the Self should be highly
-regarded.
+9.2 And that is raja-vidya, the Sovereign Knowledge, the kind among sciences because of the abundance of its radiance.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.2॥ वह ज्ञान --, अतिशय प्रकाशयुक्त होनेके कारण समस्त विद्याओंका राजा
-है। ब्रह्मविद्या सब विद्याओंमें अतिशय देदीप्यमान है यह प्रसिद्ध ही है।
-तथा ( यह ज्ञान ) समस्त गुप्त रखनेयोग्य भावोंका भी राजा है। एवं यह बड़ा
-पवित्र और उत्तम भी है; अर्थात् सम्पूर्ण पवित्र करनेवालोंको पवित्र
-करनेवाला यह ब्रह्मज्ञान सबसे उत्कृष्ट है। जो अनेक सहस्र जन्मोंमें इकट्ठे
-हुए पुण्य पापादि कर्मोंको क्षणमात्रमें मूलसहित भस्म कर देता है उसकी
-पवित्रताका क्या कहना है साथ ही यह ज्ञान प्रत्यक्ष अनुभवमें आनेवाला है;
-अर्थात् सुख आदिकी भाँति जिसका प्रत्यक्ष अनुभव हो सके; ऐसा है। अनेक
-गुणोंसे युक्त वस्तुका भी धर्मसे विरोध देखा जाता है; परंतु आत्मज्ञान उनकी
-तरह धर्मविरोधी नहीं है बल्कि धर्म्य -- धर्ममय है अर्थात् धर्मसे युक्त
-है। ऐसा पदार्थ भी दुःसम्पाद्य ( प्राप्त करनेमें बड़ा कठिन ) हो सकता है।
-इसलिये कहते हैं कि वह ज्ञान रत्नोंके विवेकविज्ञानकी भाँति समझनेमें बड़ा
-सुगम है। परंतु संसारमें अल्प परिश्रमसे सुखपूर्वक सम्पन्न होनेवाले
-कर्मोंका अल्प फल और कठिनतासे सम्पन्न होनेवाले कर्मोंका महान् फल देखा गया
-है; अतः यह ज्ञान भी सुगमतासे सम्पन्न होनेवाला होनेके कारण अपने फलका क्षय
-होनेपर क्षीण हो जायगा; ऐसी शङ्का प्राप्त होनेपर कहते हैं -- यह ज्ञान
-अव्यय है अर्थात् कर्मोंकी भाँति फलनाशके द्वारा इसका नाश नहीं होता। अतः
-यह आत्मज्ञान श्रद्धा करने योग्य है।
+॥9.2॥ वह ज्ञान --, अतिशय प्रकाशयुक्त होनेके कारण समस्त विद्याओंका राजा है। ब्रह्मविद्या सब विद्याओंमें अतिशय देदीप्यमान है यह प्रसिद्ध ही है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.2॥ तदाभिमुख्यसिद्धये तज्ज्ञानं स्तौति -- **तच्चेति।** ब्रह्मविद्या
-विद्यानां राजा श्रेष्ठेत्यत्र हेतुमाह -- **दीप्तीति।** कुतो
-ब्रह्मविद्याया विद्यान्तरेभ्यो दीप्त्यतिशयवत्त्वं तदाह -- **दीप्यते
-हीति।** दृश्यते हि विद्वदन्तरेभ्यो लोके पूजातिरेको ब्रह्मविदामिति भावः।
-उत्कृष्टतमं शुद्धिकारणं ब्रह्मज्ञानमित्येतदुपपादयति -- **अनेकेति।** तत्र
-च श्रुतिस्मृती प्रमाणयितव्ये। न शास्त्रैकगम्यमिदं ज्ञानं किंतु
-प्रत्यक्षप्रमेयमित्याह -- **किञ्चेति।** प्रत्यक्षमवगमो मानमस्मिन्निति
-तथा; यद्वावगम्यत इत्यवगमः फलं प्रत्यक्षोऽवगमोऽस्येति दृष्टफलत्वं
-ज्ञानस्योच्यते। धर्म्यमित्येतद्व्याकरोति -- **अनपेतमिति।** धर्मस्येव
-तस्य क्लेशसाध्यत्वमाशङ्क्याह -- **एवमपीति।** तत्र रत्नविषयं विवेकज्ञानं
-संप्रयोगादुपदेशापेक्षादनायासेन दृष्टं तथेदं ब्रह्मज्ञानमित्याह --
-**तथेति।** अव्ययमिति विशेषणमाशङ्कापूर्वकं विवृणोति -- **तत्रेत्यादिना।**
+॥9.2॥ तदाभिमुख्यसिद्धये तज्ज्ञानं स्तौति -- **तच्चेति।** ब्रह्मविद्या विद्यानां राजा श्रेष्ठेत्यत्र हेतुमाह -- **दीप्तीति।** कुतो ब्रह्मविद्याया विद्यान्तरेभ्यो दीप्त्यतिशयवत्त्वं तदाह -- **दीप्यते हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मिगुन्द पिरगासत्तै उडैयदाल् ऎल्ला वित्तैगळुक्कुम् राजा। इन्द पिरह्म वित्या ऎल्ला वित्यैगळैक् काट्टिलुम् मिगुन्द पिरगासम् उडैयदाय् इरुक्किऱदु।
+
+</details>
+
+</details>
+
+  
+तथा **राजगुह्यं** गुह्यानां राजा।   
+**पवित्रं** पावनं **इदम् उत्तमं** सर्वेषां पावनानां शुद्धि-कारणं ब्रह्म-ज्ञानम् उत्कृष्टतमम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, this knowledge of Brahman shines most brilliantly among all kiinds of learning \[The word raja means a king, or figuratively, the greatest; or, derived from the root raj, to shine, it may mean shining.-Tr.\] So also, idam, this; is raja-guhyam, the Sovereign Profundity, the kind among profundities; uttamam, the best; pavitram, sanctifier. This knowledge of Brahman, which sanctifies all things that purify, is the greatest.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा ( यह ज्ञान ) समस्त गुप्त रखनेयोग्य भावोंका भी राजा है। एवं यह बड़ा पवित्र और उत्तम भी है; अर्थात् सम्पूर्ण पवित्र करनेवालोंको पवित्र करनेवाला यह ब्रह्मज्ञान सबसे उत्कृष्ट है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृश्यते हि विद्वदन्तरेभ्यो लोके पूजातिरेको ब्रह्मविदामिति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेरहस्यमाऩवैगळुक्कॆल्लाम् राजा। मेलुम् इदु पवित्तिरमाऩदु, ऎल्लावऱ्ऱिलुम् उत्तममाऩदु, ऎल्ला सुत्ति सॆय्ब वैगळुळ् इन्द पिरह्म वित्या मिगवुम् मेलाऩदु। आयिरक्कणक् काऩ अनेग जऩ्मङ्गळिल् सेर्त्त पुण्य पाब मुदलिय कर्मङ्गळै मूलत्तुडऩ् (कारणत्तुडऩ्) क्षणमात्तिरत्तिल् साम्बलाक्कुगिऱदु ऎऩ्ऱाल् अदऩ् पवित्तिरत्तऩ्मैयै पऱ्ऱि ऎऩ्ऩ कूऱुवदु?
+
+</details>
+
+</details>
+
+  
+अनेक-जन्म-सहस्र-संचितम् अपि धर्माधर्मादि समूलं कर्म क्षणमात्राद् एव भस्मीकरोति इत्य्-अतः  
+किं तस्य पावनत्वं वक्तव्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Shine it reduces to ashes in a moment (the results of) all actions-righteous, unrighteous and others-together with their roots, accumulated over many thousands of births, therefore, what to speak of its sanctifying power!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो अनेक सहस्र जन्मोंमें इकट्ठे हुए पुण्य पापादि कर्मोंको क्षणमात्रमें मूलसहित भस्म कर देता है उसकी पवित्रताका क्या कहना है साथ ही यह ज्ञान प्रत्यक्ष अनुभवमें आनेवाला है; अर्थात् सुख आदिकी भाँति जिसका प्रत्यक्ष अनुभव हो सके; ऐसा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उत्कृष्टतमं शुद्धिकारणं ब्रह्मज्ञानमित्येतदुपपादयति -- **अनेकेति।** तत्र च श्रुतिस्मृती प्रमाणयितव्ये।
+
+</details>
+
+</details>
+
+  
+किञ्च -- **प्रत्यक्षावगमं** प्रत्यक्षेण सुखादेर् इव अवगमो यस्य तत् प्रत्यक्षावगमम्।   
+अनेक-गुणवतो ऽपि धर्म-विरुद्धत्वं दृष्टम्; न तथा आत्म-ज्ञानं धर्मविरोधि; किंतु **धर्म्यं** धर्माद् अनपेतम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, it is pratyaksavagamam, directly realizable, directly perceivable like happiness etc. Even though possessed of many alities, a thing may be noticed to be contrary to righteousness. The knowledge of the Self is not opposed to righteousness, in that way, but it is dharmyam, righteous, not divorced from righteousness. Eeve so, it may be difficult to practice.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अनेक गुणोंसे युक्त वस्तुका भी धर्मसे विरोध देखा जाता है; परंतु आत्मज्ञान उनकी तरह धर्मविरोधी नहीं है बल्कि धर्म्य -- धर्ममय है अर्थात् धर्मसे युक्त है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न शास्त्रैकगम्यमिदं ज्ञानं किंतु प्रत्यक्षप्रमेयमित्याह -- **किञ्चेति।** प्रत्यक्षमवगमो मानमस्मिन्निति तथा; यद्वावगम्यत इत्यवगमः फलं प्रत्यक्षोऽवगमोऽस्येति दृष्टफलत्वं ज्ञानस्योच्यते। धर्म्यमित्येतद्व्याकरोति -- **अनपेतमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् पिरत्यक्षमाय् अऩुबविक्कप्पडुगिऱदु। सुगादिगळैप् पिरत्यक्षमाय् अऱिवदु पोल् पिरह्म्म वित्यैयुम् (पिरह्म ञाऩमुम्) पिरत्यक्षमाय् अऱियप्पडुगिऱदु।
+
+अनेग कुणङ्गळुडऩ् कूडिय वस्तुविऱ्कु तर्मत्तिल् विरोदम् काणप्पडुगिऱदु। आऩाल् आत्मक्ञाऩम् अव्वाऱु तर्मत्तिऱ्कु विरोदि अल्ल। आऩाल् तर्ममागवे इरुक्किऱदु।
+
+</details>
+
+</details>
+
+  
+एवम् अपि; स्याद् दुःख-संपाद्यमित्यत  
+आह -- सुसुखं **कर्तुम्;** यथा रत्न-विवेक-विज्ञानम्।   
+तत्र अल्पायासानामन्येषां कर्मणां सुख-संपाद्यानाम् अल्प-फलत्वं दुष्कराणां च महाफलत्वं दृष्टम् इति; इदं तु सुख-संपाद्यत्वात् फल-क्षयात् व्येति इति प्राप्ते; आह -- **अव्ययम्** इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence the Lord says it is susukham, very easy; kartum to practise, like the knowledge of the distinction among jewels. It is seen (in the world) that, actions which reire little effort and are accomplished easily yield meagre results, whereas those that are difficult to accomplish yield great results. Thus the contingency arises that this (knowledge of Brahman), however. which is easily attained, perishes when its result gets exhausted.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा पदार्थ भी दुःसम्पाद्य ( प्राप्त करनेमें बड़ा कठिन ) हो सकता है। इसलिये कहते हैं कि वह ज्ञान रत्नोंके विवेकविज्ञानकी भाँति समझनेमें बड़ा सुगम है। परंतु संसारमें अल्प परिश्रमसे सुखपूर्वक सम्पन्न होनेवाले कर्मोंका अल्प फल और कठिनतासे सम्पन्न होनेवाले कर्मोंका महान् फल देखा गया है; अतः यह ज्ञान भी सुगमतासे सम्पन्न होनेवाला होनेके कारण अपने फलका क्षय होनेपर क्षीण हो जायगा; ऐसी शङ्का प्राप्त होनेपर कहते हैं -- यह ज्ञान अव्यय है अर्थात् कर्मोंकी भाँति फलनाशके द्वारा इसका नाश नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+धर्मस्येव तस्य क्लेशसाध्यत्वमाशङ्क्याह -- **एवमपीति।** तत्र रत्नविषयं विवेकज्ञानं संप्रयोगादुपदेशापेक्षादनायासेन दृष्टं तथेदं ब्रह्मज्ञानमित्याह -- **तथेति।** अव्ययमिति विशेषणमाशङ्कापूर्वकं विवृणोति -- **तत्रेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुन्दालुम् अदै अडैवदु मिगक्कडिऩम्। आगै याल् कूऱुगिऱार्, ऎव्वाऱु रत्तिऩङ्गळै पिरित्तु अऱिगिऱोमो अव्वाऱु विवेग ञाऩत्ताल् ऎळिदाय् अऱियमुडियुम्।
+
+अङ्गु कुऱैन्द पिरयासै उळ्ळ सुगत्तैत् तरक्कूडिय कर्मङ्गळुक्कु सिऱिदुबलऩुम्, मिक्कप् पिरयासै उडैयवर्गळुक्कु मिगुन्द पलमुम् काणप्पडुगिऱदु ऎऩ्बदाल् इदुवुम् (आत्मक्ञाऩ मुम्) सुगत्तैत् तरक्कूडियदाल् पलत्तिऱ्कु अऴिवु एऱ्पडुम् ऎऩ्ऱु आगिविडुम् आगैयाल् कूऱुगिऱार्-
+
+</details>
+
+</details>
+
+  
+न अस्य फलतः कर्मवत् व्ययः अस्तीति अव्ययम्।   
+अतः श्रद्धेयम् आत्म-ज्ञानम्॥   
+ये पुनः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore the Lord says it is avyayam, imperishable. From the point of view of its result, it is not perishable like (the results of) actions. Hence the knowledge of the Self should be highly regarded.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः यह आत्मज्ञान श्रद्धा करने योग्य है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 व्यवहारभूमिः सप्तम्यर्थः। ज्ञानस्याक्षयफलत्वे फलितमाह -- **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द आत्मञाऩत्तिऩ् पलऩाऩदु अव्ययम्। कर्मबलऩ् पोल् विययम् (नासम्) अडैयाददिऩाल् अव्विययम्। आगैयाल् आत्मक्ञाऩत्तै सिरत्तैयुडऩ् नाडवेण्डुम्।
+
+मेलुम् ऎवर्गळ्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.2॥ एतद् एव स्तौति -- **राज-विद्येति।** विद्यानां राजा इति राज-विद्या
-अध्यात्म-विद्या।  
+॥9.2॥ एतद् एव स्तौति -- **राज-विद्येति।** विद्यानां राजा इति राज-विद्या अध्यात्म-विद्या।  
 गुह्यानां राजा इति राज-गुह्यम्।  
-राजदन्तादिषु परम्
-इत्य् उपसर्जनस्य पर-निपातः।  
+राजदन्तादिषु परम् इत्य् उपसर्जनस्य पर-निपातः।  
 पवित्रं पावनम्।  
-उत्तमं
-पूर्वापर-दुरित-नाशाश्लेष-हेतुत्वात्  
-प्रायश्चित्ताद्य्-अपेक्षया श्रेष्ठम्।
-प्रत्यक्षावगमं प्रत्यक्षं नित्यापरोक्षं यत् प्रत्यग्-आत्मवस्तु तद् एव
-याथात्म्येनावगम्यते ऽनेनेति प्रत्यक्षावगमं; प्रत्यक्षेण सुखादिवद्गमो
-यस्येति वा।  
-अस्मिन् पक्षे विज्ञान-सहितम् इति विशेषणस्य श्लोकान्तर-स्थत्वान्न
-तेन पौनरुक्त्यदोषः।  
+उत्तमं पूर्वापर-दुरित-नाशाश्लेष-हेतुत्वात्  
+प्रायश्चित्ताद्य्-अपेक्षया श्रेष्ठम्। प्रत्यक्षावगमं प्रत्यक्षं नित्यापरोक्षं यत् प्रत्यग्-आत्मवस्तु तद् एव याथात्म्येनावगम्यते ऽनेनेति प्रत्यक्षावगमं; प्रत्यक्षेण सुखादिवद्गमो यस्येति वा।  
+अस्मिन् पक्षे विज्ञान-सहितम् इति विशेषणस्य श्लोकान्तर-स्थत्वान्न तेन पौनरुक्त्यदोषः।  
 तर्हि अपूर्वत्वाभावान् निष्फलं स्याद् अत आह।  
-धर्म्यं
-धर्माद् अनपेतम्।  
-तथाहि क्षणम् अपि प्रत्यगात्माकार-वृत्तौ सत्यां श्रूयतेक्षणमेकं
-क्रतु-शतस्य चतुः-सप्तत्या यत् फलं तद् वाप्नोति इति।  
-तर्हि दुःसाध्यं
-स्यान्नेत्याह -- सुसुखं कर्तुम् इति।  
-कर्तुं संपादयितुमाविष्कर्तुं
-सुसुखम् अनायास-साध्यम्।  
+धर्म्यं धर्माद् अनपेतम्।  
+तथाहि क्षणम् अपि प्रत्यगात्माकार-वृत्तौ सत्यां श्रूयतेक्षणमेकं क्रतु-शतस्य चतुः-सप्तत्या यत् फलं तद् वाप्नोति इति।  
+तर्हि दुःसाध्यं स्यान्नेत्याह -- सुसुखं कर्तुम् इति।  
+कर्तुं संपादयितुमाविष्कर्तुं सुसुखम् अनायास-साध्यम्।  
 अज्ञानापनयम् आत्र-सिद्धत्वात्।  
-तर्हि आशुविनाशिफलं चेत्।
-अव्ययं; वस्तुम् आत्र-विषयत्वात्।  
+तर्हि आशुविनाशिफलं चेत्। अव्ययं; वस्तुम् आत्र-विषयत्वात्।  
 अनन्त-फलं न तु कर्मफलवन्नश्यति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥9.2॥ तज्-ज्ञानं स्तौति राजेति।  
-राज-विद्या विद्यानां सर्वासां राजा।
-ब्रह्म-विद्यावतः पूजातिशय-दर्शयेन  
+राज-विद्या विद्यानां सर्वासां राजा। ब्रह्म-विद्यावतः पूजातिशय-दर्शयेन  
 तस्या अतिशयेन देदीप्यमानत्वात्।  
-तथाच
-श्रुतिः तस्माद् आत्मज्ञमर्चयेद् भूति-कामः इति।  
-भगवद्-ववचनं च निरपेक्षं मुनिं
-शान्तं निर्वैरं सम-दर्शनम्।  
-अनुब्रजाभ्यहं नित्यं पूयेयेत्यङ्गिरेणुभिः॥
-इति।  
-तथा सर्वेषां गुह्यानाम् उत्कर्षवत्त्वेन गोप्यानां
-राजाऽत्यत्कर्षत्वात् राजदन्तादिषु परम् इत्य् उपासर्जनस्य पर-निपातः।  
-इदं
-ब्रह्म-ज्ञानम् उत्तमं पवित्रं सर्वेषां पावनानाम् अपि शुद्धिकत्वात्।  
-अन्यद् धि
-प्रायश्चित्तादिर् उपं पवित्रं यथा-कथंचित्किंचित्पापं नाशयति।  
-इदं तु सर्वै
-धर्माधर्मादि-लक्षणं अनेक-जन्मसंचितं समूलं कर्म नाशयति।  
-क्रियमाणं
-चाश्चलष्टं करोति।  
-तथाच व्यास-सूत्रे तद् अधिगम उत्तर-पूर्वाधयोरश्लेष-विनाशौ
-तद्य्वपदेशात्इतरस्याप्येवमसंश्लेषः पाते तु इति।  
-तस्मात् किं तस्य
-ब्रह्म-ज्ञानस्य परम-पावनत्वं वक्तव्यमेतल्लवस-दृशस्यान्यस्य पावन
-स्यानिरुपणात्।  
-किंच न केवलं धर्मवच् छास्त्र-गम्यं परोक्षम् एवापितु
-प्रत्यक्षावगमं प्रत्यक्षेण सुखादेरिवावगमो यस्येति भाष्यम्।
-प्रत्यक्षो ऽवगमो मानमस्मिमन्निति तथा।  
-यद् वावगम्यत इत्य् अवगमः फलं
-प्रत्यक्षो ऽवगमो ऽस्येति दृष्ट-फलत्वं ज्ञानस्योच्यत इति तट्टीका।
-प्रथम-पक्षे ऽवगम्येतऽनेनेत्य् अवगमो मानं प्रत्यक्षं तदस्मिन्निति स्वरु-पतः
-साक्षि-प्रत्यक्षत्वं।  
-द्वितीय-पक्षे फलतः तत्-प्रत्यक्षत्वं मयेदं विदतमतो
-नष्टम् इदानीं ममात्राज्ञानम् इति सार्व-जनीनः साक्ष्य्-अनुभवः इति तद् अर्थः।
-प्रत्यक्षं नित्यापरोक्षं यत् प्रत्यग्-आत्मवस्तु तद् एव
-याथात्म्येनावगम्ये ऽनेनेत्य् अपि केचित् तद् एतत् पक्ष-त्रयम् अपि
-भाष्यस्योपलक्षणार्थत्वेनोपादेयम्।  
-नन्व् अनेक-गुणवतो ऽपि
-मांस-भक्षणादेर् धर्म-विरुद्धत्वं दृष्टम्; तथा आत्म-ज्ञानम् अपि किं न स्याद् इति
-तत्राह।  
+तथाच श्रुतिः तस्माद् आत्मज्ञमर्चयेद् भूति-कामः इति।  
+भगवद्-ववचनं च निरपेक्षं मुनिं शान्तं निर्वैरं सम-दर्शनम्।  
+अनुब्रजाभ्यहं नित्यं पूयेयेत्यङ्गिरेणुभिः॥ इति।  
+तथा सर्वेषां गुह्यानाम् उत्कर्षवत्त्वेन गोप्यानां राजाऽत्यत्कर्षत्वात् राजदन्तादिषु परम् इत्य् उपासर्जनस्य पर-निपातः।  
+इदं ब्रह्म-ज्ञानम् उत्तमं पवित्रं सर्वेषां पावनानाम् अपि शुद्धिकत्वात्।  
+अन्यद् धि प्रायश्चित्तादिर् उपं पवित्रं यथा-कथंचित्किंचित्पापं नाशयति।  
+इदं तु सर्वै धर्माधर्मादि-लक्षणं अनेक-जन्मसंचितं समूलं कर्म नाशयति।  
+क्रियमाणं चाश्चलष्टं करोति।  
+तथाच व्यास-सूत्रे तद् अधिगम उत्तर-पूर्वाधयोरश्लेष-विनाशौ तद्य्वपदेशात्इतरस्याप्येवमसंश्लेषः पाते तु इति।  
+तस्मात् किं तस्य ब्रह्म-ज्ञानस्य परम-पावनत्वं वक्तव्यमेतल्लवस-दृशस्यान्यस्य पावन स्यानिरुपणात्।  
+किंच न केवलं धर्मवच् छास्त्र-गम्यं परोक्षम् एवापितु प्रत्यक्षावगमं प्रत्यक्षेण सुखादेरिवावगमो यस्येति भाष्यम्। प्रत्यक्षो ऽवगमो मानमस्मिमन्निति तथा।  
+यद् वावगम्यत इत्य् अवगमः फलं प्रत्यक्षो ऽवगमो ऽस्येति दृष्ट-फलत्वं ज्ञानस्योच्यत इति तट्टीका। प्रथम-पक्षे ऽवगम्येतऽनेनेत्य् अवगमो मानं प्रत्यक्षं तदस्मिन्निति स्वरु-पतः साक्षि-प्रत्यक्षत्वं।  
+द्वितीय-पक्षे फलतः तत्-प्रत्यक्षत्वं मयेदं विदतमतो नष्टम् इदानीं ममात्राज्ञानम् इति सार्व-जनीनः साक्ष्य्-अनुभवः इति तद् अर्थः। प्रत्यक्षं नित्यापरोक्षं यत् प्रत्यग्-आत्मवस्तु तद् एव याथात्म्येनावगम्ये ऽनेनेत्य् अपि केचित् तद् एतत् पक्ष-त्रयम् अपि भाष्यस्योपलक्षणार्थत्वेनोपादेयम्।  
+नन्व् अनेक-गुणवतो ऽपि मांस-भक्षणादेर् धर्म-विरुद्धत्वं दृष्टम्; तथा आत्म-ज्ञानम् अपि किं न स्याद् इति तत्राह।  
 धर्म्यं धर्माद् अनपेतम्।  
 अनेक-जन्मार्जित–सुकृत-साध्यत्वात्।  
-नन्वेमपि
-दुः-संपाद्यं स्याद् इति तत्राह।  
-सुसुखं कर्ते
-गुरुपदिष्ट-वेदान्त-वाक्यैर् अज्ञान-निवृत्त्या सुखेनैव संपादयितुं शक्यं न
-देश-कालऋत्विगाद्य्-अपेक्षा-स्तीति।  
-ननु लोके यन् महत् फलं
-तद्वह्वायास-साध्य-कर्म-साध्यम्।  
-अल्पं त्वल्पायास-साध्य-कर्म-साध्यं दृष्टम्।
-तद्वज् ज्ञानम् अपि कर्तुं सुखं अल्प-फलं भविष्यतीत्याशङ्क्य
-रत्न-विवेक-ज्ञानस्याल्पायास-साध्यस्यापि महा-फल-दर्शनान्नेत्याह।  
-अव्ययं नास्य
-ज्ञानस्य लोकवत् फलतो व्ययो नाशोस्तीऽत्यव्ययम्।  
-अतः श्रद्धयावश्यं
-संपाद्यम् इति भावः।
+नन्वेमपि दुः-संपाद्यं स्याद् इति तत्राह।  
+सुसुखं कर्ते गुरुपदिष्ट-वेदान्त-वाक्यैर् अज्ञान-निवृत्त्या सुखेनैव संपादयितुं शक्यं न देश-कालऋत्विगाद्य्-अपेक्षा-स्तीति।  
+ननु लोके यन् महत् फलं तद्वह्वायास-साध्य-कर्म-साध्यम्।  
+अल्पं त्वल्पायास-साध्य-कर्म-साध्यं दृष्टम्। तद्वज् ज्ञानम् अपि कर्तुं सुखं अल्प-फलं भविष्यतीत्याशङ्क्य रत्न-विवेक-ज्ञानस्याल्पायास-साध्यस्यापि महा-फल-दर्शनान्नेत्याह।  
+अव्ययं नास्य ज्ञानस्य लोकवत् फलतो व्ययो नाशोस्तीऽत्यव्ययम्।  
+अतः श्रद्धयावश्यं संपाद्यम् इति भावः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.2॥ पुनस् तद् आभिमुख्याय तज्-ज्ञानं स्तौति -- राज-विद्या सर्वासां
-विद्यानां राजा; सर्वाविद्या-नाशकत्वात्;
-विद्यान्तरस्याविद्यैक-देश-विरोधित्वात्।  
-तथा राजगुह्यं सर्वेषां गुप्तानां
-राजा; अनेक-जन्म-कृत-सुकृत-साध्यत्वेन बहुभिर् अज्ञातत्वात्।
-राजदन्तादित्वाद् उपसर्जनस्य पर-निपातः।  
+॥9.2॥ पुनस् तद् आभिमुख्याय तज्-ज्ञानं स्तौति -- राज-विद्या सर्वासां विद्यानां राजा; सर्वाविद्या-नाशकत्वात्; विद्यान्तरस्याविद्यैक-देश-विरोधित्वात्।  
+तथा राजगुह्यं सर्वेषां गुप्तानां राजा; अनेक-जन्म-कृत-सुकृत-साध्यत्वेन बहुभिर् अज्ञातत्वात्। राजदन्तादित्वाद् उपसर्जनस्य पर-निपातः।  
 पवित्रम् इदम् उत्तमम्।  
-प्रायश्चित्तैर् हि
-किंचिद् एकम् एव पापं निवर्त्यते।  
-निवृत्तं च तत्स्वकारणे सूक्ष्म-रूपेण
-तिष्ठत्य् एव।  
+प्रायश्चित्तैर् हि किंचिद् एकम् एव पापं निवर्त्यते।  
+निवृत्तं च तत्स्वकारणे सूक्ष्म-रूपेण तिष्ठत्य् एव।  
 यतः पुनस् तत्-पापम् उपचिनोति पुरुषः।  
-इदं
-त्वनेक-जन्म-सहस्र-संचितानां सर्वेषाम् अपि  
-पापानां स्थूल-सूक्ष्मावस्थानां
-तत्-कारणस्य चाज्ञानस्य सद्य एवोच्छेदकम्।  
+इदं त्वनेक-जन्म-सहस्र-संचितानां सर्वेषाम् अपि  
+पापानां स्थूल-सूक्ष्मावस्थानां तत्-कारणस्य चाज्ञानस्य सद्य एवोच्छेदकम्।  
 अतः सर्वोत्तमं।  
-पावनम् इदम् एव।
-न चातीन्द्रिये धर्म इवात्र कस्यचित् संदेहः; स्वरूपतः फलतश् च
-प्रत्यक्षत्वाद् इत्याह -- प्रत्यक्षावगमं अवगम्यते ऽनेनेत्य् अवगमो मानं;
-अवगम्यते प्राप्यत इत्य् अवगमः फलं; प्रत्यक्षम् अवगमो मानमस्मिन्निति स्वरूपतः
-साक्षि-प्रत्यक्षत्वं; प्रत्यक्षो ऽवगमो ऽस्येति फलतः साक्षि-प्रत्यक्षत्वं;
-मयेदं विदितमतो नष्टम् इदानीम् अत्र,ममाज्ञानम् इति हि सार्व-लौकिकः साक्ष्य्-अनुभवः।
-एवं लोकानुभव-सिद्धत्वे ऽपि तज्-ज्ञानं धर्म्यं धर्माद् अनपेतं
-अनेक-जन्म–संचित-निष्काम-धर्म-फलम्।  
-तर्हि दुः-संपादं स्यान्नेत्याह -- सुसुखं
-कर्तुं,गुरूप-दर्शित-विचार-सहकृतेन वेदान्त-वाक्येन सुखेन कर्तुं शक्यं न
-देश-कालादि-व्यवधानम् अपेक्षते प्रमाणवस्तुपर-तन्त्रत्वाज् ज्ञानस्य।
-एवम् अनायास-साध्यत्वे स्वल्प-फलत्वं स्याद् अत्याया-साध्यानाम् एव कर्मणां
-महा-फलत्व-दर्शनाद् इति नेत्य् आह -- अव्ययम्।  
-एवम् अनायास-साध्यस्याप्यस्य फलतो
-व्ययो नास्तीत्यव्ययम्।  
+पावनम् इदम् एव। न चातीन्द्रिये धर्म इवात्र कस्यचित् संदेहः; स्वरूपतः फलतश् च प्रत्यक्षत्वाद् इत्याह -- प्रत्यक्षावगमं अवगम्यते ऽनेनेत्य् अवगमो मानं; अवगम्यते प्राप्यत इत्य् अवगमः फलं; प्रत्यक्षम् अवगमो मानमस्मिन्निति स्वरूपतः साक्षि-प्रत्यक्षत्वं; प्रत्यक्षो ऽवगमो ऽस्येति फलतः साक्षि-प्रत्यक्षत्वं; मयेदं विदितमतो नष्टम् इदानीम् अत्र,ममाज्ञानम् इति हि सार्व-लौकिकः साक्ष्य्-अनुभवः। एवं लोकानुभव-सिद्धत्वे ऽपि तज्-ज्ञानं धर्म्यं धर्माद् अनपेतं अनेक-जन्म–संचित-निष्काम-धर्म-फलम्।  
+तर्हि दुः-संपादं स्यान्नेत्याह -- सुसुखं कर्तुं,गुरूप-दर्शित-विचार-सहकृतेन वेदान्त-वाक्येन सुखेन कर्तुं शक्यं न देश-कालादि-व्यवधानम् अपेक्षते प्रमाणवस्तुपर-तन्त्रत्वाज् ज्ञानस्य। एवम् अनायास-साध्यत्वे स्वल्प-फलत्वं स्याद् अत्याया-साध्यानाम् एव कर्मणां महा-फलत्व-दर्शनाद् इति नेत्य् आह -- अव्ययम्।  
+एवम् अनायास-साध्यस्याप्यस्य फलतो व्ययो नास्तीत्यव्ययम्।  
 अक्षय-फलम् इत्यर्थः।  
-कर्मणां त्वतिमहताम् अपि
-क्षयिकफलत्वमेवयो वा एतद् अक्षरं गार्ग्यविदित्वास्मिल्ँ लोके जुहोति यजते
-तपस्-तप्यते बहूनि वर्ष-सहस्राण्यन्तवद् एवास्य तद् भवति इति श्रुतेः।
-तस्मात् सर्वोत्कृष्टत्वाच्छ्रद्धेयमेवात्म-ज्ञानम्।
+कर्मणां त्वतिमहताम् अपि क्षयिकफलत्वमेवयो वा एतद् अक्षरं गार्ग्यविदित्वास्मिल्ँ लोके जुहोति यजते तपस्-तप्यते बहूनि वर्ष-सहस्राण्यन्तवद् एवास्य तद् भवति इति श्रुतेः। तस्मात् सर्वोत्कृष्टत्वाच्छ्रद्धेयमेवात्म-ज्ञानम्।
 </details>
 
 <details><summary>रामरायः - २</summary>
@@ -1084,6 +1153,14 @@ regarded.
 <details><summary>Mahadeva Sastri</summary>
 
 The Sovereign Science, the Sovereign Secret, the Supreme Purifier is this; immediately comprehensible, unopposed to Dharma, very easy to perform, imperishable.
+
+Of sciences it is the king, because it is of great splendour. Indeed, the science of Brahman is the most brilliant [^ms_9_2_1] of all sciences. So also, it is the king of secrets. Of all the purifiers, this knowledge of Brahman is the best purifier. That it is a purifier needs no saying, since it reduces karma to ashes in an instant, root and all,—all the karma, dharma and a-dharma, which has been accumulated during many thousand births. Moreover, it [^ms_9_2_2] can be comprehended by pratyaksha, by immediate perception, like the feeling of pleasure and so on. What is possessed of many a desirable quality may be opposed to dharma; but not so is the knowledge of Átman opposed to Dharma; on the other hand it is not separable from Dharma, i. e., not opposed to it. Even then it may be supposed that it is very difficult to attain; but it is not so, says the Lord. It is very easy to acquire, like the power of discriminating gems.[^ms_9_2_3] Now, of the other acts, those which involve little trouble and are easily accomplished are seen to be productive of small results, and difficult acts are found to be productive of great results. Accordingly it may be imagined that this Brahma-jñána which is so easily attained perishes when its effect is exhausted: to prevent this supposition, the Lord says that it is imperishable. It does not perish like an act when the effect is exhausted. Wherefore knowledge of Átman (Self) is worth acquiring.
+
+[^ms_9_2_1]: Greater reverence is shewn to those who know Brahman than to other men of learning.
+[^ms_9_2_2]: The Brahma-jnâna or its effect. Unlike the other things which are, equally with the Brahma-jnâna, revealed by the sruti and the smriti, it is not known through revelation solely, but it is known by pratyaksha, by immediate or intuitive perception, as well.
+[^ms_9_2_3]: Verily this knowledge is easily acquired when taught by an adept; so is Brahma-jñâna.
+
+But,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1146,6 +1223,19 @@ The Sovereign Science, the Sovereign Secret, the Supreme Purifier is this; immed
 त्वामेव प्रपद्यन्ते यदि तदा संसारिणां मृग्यत्वात् संसार-निवर्तक-शास्त्रस्य वैरल्यं स्याद् इत्य् अपेक्षायाम् अशुद्ध-चित्तानां तत्र श्रद्धा ऽनुदयेन  
 संसार-कलनाग्रौव्यात् तन्-निवर्तक-शास्त्रस्य नार्किंचित्करतेत्याह—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+विद्यानां राजा राजविद्या सर्वविद्यासु श्रेष्ठम् । वक्ष्यति हि— ऽअध्यात्मविद्या विद्यानाम्ऽ इति । तथा गुह्यानां गोप्यानां राजा राजगुह्यं सर्वगोप्यश्रेष्ठम् । उक्तं हि— ऽश्रुत्वाप्येनं वेद न चैव कश्चित्ऽ इति । राजदन्तादित्वादुपसर्जनस्य परनिपातः । यद्वा राज्ञां विद्या राज्ञां गुह्यम् । राजानो हि विस्तीर्णातिगम्भीरमनसः, महामनसामेवेयं विद्या तेषामेव गोप्या; गोपनकुशलानामिदं गोप्यमित्यर्थः । अथ वा मन्विक्ष्वाकुजनकप्रभृतिमहाराजपरिपालितत्वाद्राजगुह्यमित्युक्तिः । किं च इदं ज्ञानमुत्तमं पवित्रं पावनम् । प्रायश्चित्तैर्हि प्रतिपदोक्तैस्तत्तदेव पापं निवर्तते, न सर्वमपि । न हि ब्रह्महत्याप्रायश्चित्तेन सुरापानपापं निवर्तते । निवृत्तमपि पापं न सर्वथा निवृत्तिमधिगच्छति, सूक्ष्मरूपेण स्वकारणे सत्त्वात् । यदाह—ऽकर्मणा कर्मनिर्हारो नैवात्यन्तिक इष्यतेऽ इति । ज्ञानं त्वनेकजन्मसहस्रसंचितमखिलमपि पापं स्थूलसूक्ष्मरूपं तत्कारणमज्ञानं च सद्य एव भस्मीकरोति । उक्तं हि—ऽन हि ज्ञानेन सदृशं पवित्रमिह विद्यतेऽ इति । अतः सर्वोत्तमं पावनमित्यर्थः । किं च प्रत्यक्षावगमम् । अवगम्यतेऽनेनेत्यवगमो मानम्, अवगम्यत इत्यवगमः फलं च । प्रत्यक्षमवगमो मानं फलं च यस्य तत्प्रत्यक्षावगमम्, स्वरूपतः फलतश्च प्रत्यक्षमिति पूर्वश्लोके व्याख्यातोऽयमर्थः । तर्हि किं दुःसंपादम्? नेत्याह—सुसुखं कर्तुमिति । सद्गुरूपदेशात्सुखेन कर्तुं संपादयितुं शक्यम्, न चैवमनायाससाध्यमिति स्वल्पफलम् । अत्र राजविद्या राजगुह्यमित्यनेन ज्ञानस्य भजनादतिशयः, अवशिष्टेन तु कर्मतोऽतिशयः प्रदर्शित इति ध्येयम् ।  
+यद्येवं सुसंपादमक्षयफलं च ज्ञानम्, तर्हि किमिति न सर्वोऽपि तत्र प्रवर्तते? तन्नाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+किंच । पुनः कथंभूतं ज्ञानम् । राजविद्या सर्वासामं विद्यानां राजा इति राजविद्या । पुनः कथंभूतम् । राजगुह्यं सर्वेषां गुह्यानां राजा इति राजगुह्यं अनेकजन्मसुकृतसाध्यं पवित्रं पवेः मृत्योः त्रायते संरक्षते इति पवित्रं जन्मार्जितसंचितशोधकं इदं अनेकजन्मसहस्रसंचितानां सर्वेषामपि पापानां स्थूलसूक्ष्ममात्रस्थानां तत्कारणस्य अज्ञानस्य सद्य एव उच्छेदकम् । पुनः कथंभूतम् । उत्तमं उद्गतं तमः गुणत्रयं यस्मात् तत् उत्तमं संसारदोषशोधकत्वेन सर्वोत्कृष्टम् । पुनः
+
+कथंभूतम् । प्रत्यक्षावगमं अवगम्यते अनेनेति अवगमः प्रत्यक्षः अवगमः साक्षिप्रत्ययः यस्मिन् तत् । पुनः कथंभूतम् । धर्म्यं विषयेद्रियाधिष्ठानत्वेन तत्प्रकाशकत्वेन वर्त्तमानम् । पुनः कथंभूतम् । कर्त्तुं साक्षात्कर्त्तुं सुसुखं अनायासेनैव अनुभवसिद्धम् । पुनः कथंभूतम् । अव्ययं अस्य फलतः व्ययो नास्ति इति अव्ययं अक्षयफलम् ।  
+न चेति । किंच मयि कल्पितानि भूतानि पृथिव्यादीनि स्थावरांतानि सत्यत्वेन मत्स्थानि मयि तिष्ठंति तानि न संति । त्वं अर्जुनः प्राकृतां मनुष्यबुद्धिं हित्वा मे मम ऐश्वरं ईश्वरस्य अयं ऐश्वरः तं योगं युक्तिं अघटितघटनाचातुर्यं पश्य अवलोकय । मदीययोगमायावैभवस्य अवितर्क्यत्वात् न किंचित् विरुद्धमित्यर्थः । अन्यदपि आश्चर्यं पश्येत्याह । भूतभृत् भूतानि बिभर्ति धारयतीति भूतभृत् भूतभावनः भूतानि भावयति पालयतीति भूतभावनः एवंभूतः मम आत्मा परं स्वरूपं भूतस्थः भूतेषु तिष्ठतीति भूतस्थः न भवति । यथा जीवः देहं बिभ्रत् पालयन् अहंकारण युक्तः सन् तिष्ठति । एवं अहं भूतानि धारयन पालयन् अपि तेषु भूतेषु न तिष्ठामि निरहंकारत्वात् ।
 </details>
 </details>
 
@@ -1156,52 +1246,124 @@ The Sovereign Science, the Sovereign Secret, the Supreme Purifier is this; immed
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥9.2॥ राजविद्या प्रधानविद्या। प्रत्यक्षं ब्रह्म अवगम्यते येन
-तत्प्रत्यक्षावगमम्। अक्षेष्विन्द्रियेषु प्रति प्रतिस्थित इति प्रत्यक्षः।
-तथा च श्रुतिः यः प्राणे तिष्ठन्प्राणादन्तरो यं प्राणो न वेद यस्य प्राणः
-शरीरम्। यः प्राणमन्तरो यमयत्येष त आत्माऽन्तर्याम्यमृतः। यो वाचि तिष्ठन्
-৷৷. यश्चक्षुषि तिष्ठन् \[बृ.उ.3।7।1618\] इत्यादिः। य एषोऽन्तरक्षिणि
-पुरुषो दृश्यते \[छां.उ.1।7।5\] इति च अङ्गुष्ठमात्रः पुरुषोऽङ्गुष्ठं च
-समाश्रितः \[म.ना.उ.15।5\] इति च। त्वं मनस्त्वं चन्द्रमास्त्वं
-चक्षुरादित्यः इत्यादेश्च मोक्षधर्मे। \[म.भा.12।338।98100\] स प्रत्यक्षः
-प्रति इति हि सोऽक्षेष्वक्षवान् भवति य एवं विद्वान्प्रत्यक्षं वेद इति
-सामवेदे बाभ्रव्यशाखायाम्। धर्मो भगवान् तद्विषयं धर्म्यम्। सर्वं जगद्धत्त
-इति धर्मः। पृथिवी धर्ममूर्धनि इति च प्रयोगान्मोक्षधर्मे। भारभृत्कथितो योगी
-\[म.भा.13।149।106\] इति च। भर्ता सन् भ्रियमाणो बिभर्ति \[तै.आ.3।14\] इति
-च श्रुतिः। धर्मो वा इदमग्र आसीन्न पृथिवी न वायुर्भाकाशो न ब्रह्मा न
-रुद्रो न देवा न ऋषयः सोऽध्यायत् इति च सामवेदशाखायाम्।
+॥9.2॥ राजविद्या प्रधानविद्या। प्रत्यक्षं ब्रह्म अवगम्यते येन तत्प्रत्यक्षावगमम्। अक्षेष्विन्द्रियेषु प्रति प्रतिस्थित इति प्रत्यक्षः। तथा च श्रुतिः यः प्राणे तिष्ठन्प्राणादन्तरो यं प्राणो न वेद यस्य प्राणः शरीरम्। यः प्राणमन्तरो यमयत्येष त आत्माऽन्तर्याम्यमृतः। यो वाचि तिष्ठन् … यश्चक्षुषि तिष्ठन् \[बृ.उ.3।7।1618\] इत्यादिः। य एषोऽन्तरक्षिणि पुरुषो दृश्यते \[छां.उ.1।7।5\] इति च अङ्गुष्ठमात्रः पुरुषोऽङ्गुष्ठं च समाश्रितः \[म.ना.उ.15।5\] इति च। त्वं मनस्त्वं चन्द्रमास्त्वं चक्षुरादित्यः इत्यादेश्च मोक्षधर्मे। \[म.भा.12।338।98100\] स प्रत्यक्षः प्रति इति हि सोऽक्षेष्वक्षवान् भवति य एवं विद्वान्प्रत्यक्षं वेद इति सामवेदे बाभ्रव्यशाखायाम्। धर्मो भगवान् तद्विषयं धर्म्यम्। सर्वं जगद्धत्त इति धर्मः। पृथिवी धर्ममूर्धनि इति च प्रयोगान्मोक्षधर्मे। भारभृत्कथितो योगी \[म.भा.13।149।106\] इति च। भर्ता सन् भ्रियमाणो बिभर्ति \[तै.आ.3।14\] इति च श्रुतिः। धर्मो वा इदमग्र आसीन्न पृथिवी न वायुर्भाकाशो न ब्रह्मा न रुद्रो न देवा न ऋषयः सोऽध्यायत् इति च सामवेदशाखायाम्।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥9.2॥ राज्ञामश्वपतिजनकादीनां विद्या राजविद्येति कश्चित्; तदसत्
-ब्राह्मणादीनामनधिकारप्रसङ्गादिति भावेनाह -- **राजे**ति। राजेव राजा; राजा
-चासौ विद्या चेति राजविद्येत्यर्थः। प्रत्यक्षेणावगमो यस्येति (शां.)
-व्याख्यानमसत्। भगवन्माहात्म्यस्य शास्त्रैकसमधिगम्यत्वात्अद्वैतोद्गारस्य
-प्रमाणविरुद्धत्वादिति भावेनाह -- **प्रत्यक्षमि**ति। शास्त्रैकवेद्यं
-ब्रह्म कथं प्रत्यक्षं इत्यत आह -- **अक्षेष्वि**ति। प्रत्यक्षः परमात्मा।
-प्रादिसमासोऽयं; नाव्ययीभाव इति ज्ञापनाय नपुंसके प्रकृतेऽपि
-पुल्ँ लिङ्गनिर्देशः; अन्यथा षष्ठी न श्रूयेत। परमात्मनोऽक्षेषु स्थितत्वे
-किं मानं इत्यत आह -- **तथा चे**ति। प्राण इति प्राणाभिमानिनी देवतोच्यते;
-प्राणादन्तरो भिन्नः। अङ्गुष्ठेति कर्मेन्द्रियाधिष्ठातृत्वमुच्यते। मन
-इत्यादेर्मनआदिस्थ इत्यर्थः। प्रत्यक्षशब्दस्यायमर्थ इत्यत्र श्रुतिमाह --
-**स** इति। प्रतिस्थितः। अक्षवान् प्रशस्तेन्द्रियः। यो विद्वानेवं
-प्रत्यक्षशब्दार्थं वेद। धर्मादनपेतं धर्म्यमिति निर्वचनेऽपि न
-प्रसिद्धधर्माविरुद्धत्वमर्थः; निवृत्तधर्मस्य ब्रह्मज्ञानाविरुद्धतायाः
-प्रसिद्धत्वात्। प्रवृत्तिलक्षणस्य तु तद्विरुद्धत्वादिति भावेनाह --
-**धर्म** इति। तस्मादनपेतमित्यर्थस्तद्विषयमिति। कथं भगवान् धर्मः इत्यत आह
--- **सर्वमि**ति। धृञो मन्प्रत्यय औणादिकः। धारके धर्मशब्दप्रवृत्तिः कुतः
-इत्यत आह -- **पृथिवी**ति। पर्वतोपरीत्यर्थः। भगवतः सर्वधारकत्वे किं मानं
-इत्यत आह -- **भारभृदि**ति। सर्वत्र स्थितो भगवान् सर्वेण ध्रियते; स कथं
-सर्वस्य धारकः इत्यत आह -- **भर्ते**ति। भर्ता सन्नेव म्रियमाणो न
-स्वकीयस्थित्यै। धर्मशब्दस्य भगवद्वाचित्वं कुतः इत्यत आह -- **धर्मो वा**
-इति। इदमग्रे अस्याग्रे। अत्र पुण्यं धर्मः किं न स्यात् इति
-शङ्कानिरासार्थं सोऽध्यायदिति वाक्यशेषोदाहरणम्।
+॥9.2॥ राज्ञामश्वपतिजनकादीनां विद्या राजविद्येति कश्चित्; तदसत् ब्राह्मणादीनामनधिकारप्रसङ्गादिति भावेनाह -- **राजे**ति। राजेव राजा; राजा चासौ विद्या चेति राजविद्येत्यर्थः। प्रत्यक्षेणावगमो यस्येति (शां.) व्याख्यानमसत्। भगवन्माहात्म्यस्य शास्त्रैकसमधिगम्यत्वात्अद्वैतोद्गारस्य प्रमाणविरुद्धत्वादिति भावेनाह -- **प्रत्यक्षमि**ति। शास्त्रैकवेद्यं ब्रह्म कथं प्रत्यक्षं इत्यत आह -- **अक्षेष्वि**ति। प्रत्यक्षः परमात्मा। प्रादिसमासोऽयं; नाव्ययीभाव इति ज्ञापनाय नपुंसके प्रकृतेऽपि पुल्ँ लिङ्गनिर्देशः; अन्यथा षष्ठी न श्रूयेत। परमात्मनोऽक्षेषु स्थितत्वे किं मानं इत्यत आह -- **तथा चे**ति। प्राण इति प्राणाभिमानिनी देवतोच्यते; प्राणादन्तरो भिन्नः। अङ्गुष्ठेति कर्मेन्द्रियाधिष्ठातृत्वमुच्यते। मन इत्यादेर्मनआदिस्थ इत्यर्थः। प्रत्यक्षशब्दस्यायमर्थ इत्यत्र श्रुतिमाह -- **स** इति। प्रतिस्थितः। अक्षवान् प्रशस्तेन्द्रियः। यो विद्वानेवं प्रत्यक्षशब्दार्थं वेद। धर्मादनपेतं धर्म्यमिति निर्वचनेऽपि न प्रसिद्धधर्माविरुद्धत्वमर्थः; निवृत्तधर्मस्य ब्रह्मज्ञानाविरुद्धतायाः प्रसिद्धत्वात्। प्रवृत्तिलक्षणस्य तु तद्विरुद्धत्वादिति भावेनाह -- **धर्म** इति। तस्मादनपेतमित्यर्थस्तद्विषयमिति। कथं भगवान् धर्मः इत्यत आह -- **सर्वमि**ति। धृञो मन्प्रत्यय औणादिकः। धारके धर्मशब्दप्रवृत्तिः कुतः इत्यत आह -- **पृथिवी**ति। पर्वतोपरीत्यर्थः। भगवतः सर्वधारकत्वे किं मानं इत्यत आह -- **भारभृदि**ति। सर्वत्र स्थितो भगवान् सर्वेण ध्रियते; स कथं सर्वस्य धारकः इत्यत आह -- **भर्ते**ति। भर्ता सन्नेव म्रियमाणो न स्वकीयस्थित्यै। धर्मशब्दस्य भगवद्वाचित्वं कुतः इत्यत आह -- **धर्मो वा** इति। इदमग्रे अस्याग्रे। अत्र पुण्यं धर्मः किं न स्यात् इति शङ्कानिरासार्थं सोऽध्यायदिति वाक्यशेषोदाहरणम्।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 Kingly knowledge, kingly secret, hallowed and excellent, this by which the Ruler of the senses is known, which goes unfailingly to the supporter, which is very easy to achieve and is undecaying, (I shall tell thee).
+
+V. This: that which will be presently expounded. Kingly knowledge: the most important kind of knowledge: of all. Kingly secret: the secret of secrets than which there is nothing else to be carefully guarded. Hallowed: capable of purifying other things; hence it is excellent. Pratyaksha: he who stands in every organ of sense and rules it. Prati = every; Aksha: organ of sense). That is the Lord who guides every organ of sense from within is Pratyaksha. Avagama: that by which anything is known. So Pratyakshâvagama = the means by which the Ruler of the senses is realised. Dharmya: pertaining to Dharma; the means of knowing Dharma; the Supporter, the Supreme Lord; (from the root Dhri: to support; Dharma is a derivative denoting agent). Undecaying: of undecaying consequence or fruit. Such is the instruction to be given in the sequel. (2.)
+
+A. If the aforesaid means of directly realising Brahman, of acquiring true knowledge externally, be such and so easy it might seem that none need be suffering in samsara. To clear this doubt and to point out the evils attending those who neglect this course Sri Krishna says:
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+राजविद्या राजगुह्यं पवित्रमिदमुत्तमम् । प्रत्यक्षावगमं धर्म्यं सुसुखं कर्तुमव्ययम् इत्यत्र विद्यासु राजा राजविद्या, गुह्येषु राजा राजगुह्यम्, विद्याश्रेष्ठं गुह्यश्रेष्ठञ्चेत्यर्थः । प्रत्यक्षावगमं योगिनां प्रत्यक्षेणावगमो यस्य तत् ।
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+नन्वहमिति प्रत्यक्षवेद्यजीवाभिन्नब्रह्मणोऽपि प्रत्यक्षगम्यत्व-मस्त्येवेत्यत आह– औतोद्गारस्येति ॥ प्रादिसमासोऽयमिति ॥ अनेनैव प्रकारेण ‘सविषयान् प्रति स्थितं ह्यक्षं प्रत्यक्षम्’ इति ब्रह्मतर्कोक्तरीत्या प्रमाणवाचकप्रत्यक्ष-शब्दस्याप्ययमेव समासो द्रष्टव्यः । अव्ययीभावत्वे बाधकमाह– अन्यथेति ॥ अन्यथा अव्ययीभावसमासत्वे शास्त्रीयप्रयोगेषु प्रत्यक्षस्य लक्षणमाहेति षष्ठी न श्रूयतेत्यर्थः । प्रयोगबाहुल्यात् षष्ठीत्येवेत्युक्तम् । वस्तुतस्तु यद्यपि ‘नाव्ययीभावादतोऽम्त्वपञ्चम्या’ इत्यपवादे तृतीयासप्तम्योर्बहुलमिति क्वचिदम्भाववत्त्वेन प्रत्यक्षेणेत्यादेरव्ययीभावत्वा-भावज्ञापकत्वाभावेन तच्छ्रवणाभावदापादनासम्भवः । तथाऽपि प्रथमाद्वितीयाद्विवचन-बहुवचनचतुर्थ्येकवचनद्विवचनान्ताः प्रत्यक्षे प्रत्यक्षाणीत्यादयो न श्रूयेरन्नित्यपि ग्राह्यम् ।
+
+श्रुतौ यश्चक्षुषि तिष्ठन्नित्यादिवद् घ्राणस्यानुक्तेः प्राणशब्द एतत्पर इत्याह– प्राण इतीति ॥ ‘अन्तर्याम्यधिदैवादिषु’ इति सूत्रानुसारेण देवतेत्युक्तम् । अनेन चक्षुरादिशब्दानामप्यभिमानिदेवतापरत्वमुक्तं भवति ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+ननु ‘राजा प्रभौ च नृपतौ क्षत्रिये रजनीपतौ । यक्षे शक्रे च पुंसि स्यात्’ इति अभिधानाद्राजशब्दः प्रभ्वादिवाची । ततश्च प्रधानेति तद्व्याख्यानमयुक्त-मित्यतो गौणत्वमाश्रित्याह– राजेवेति ॥ राजा चासौ विद्या चेति ॥ अत्र राजन्शब्दस्य विद्याविशेषणत्वाद्राज्ञी चासाविति वक्तव्यमिति चोद्यमुक्ताभिधाने नित्यपुल्लिङ्गत्वोक्त्या निरसनीयम् । गर्भमाधत्त राज्ञीति प्रयोगस्तु ‘पुंयोगादाख्यायाम्’ इति ङीषन्तत्वादुपपन्नः । न च मुख्यार्थस्य राजन्शब्दस्य पुंस्त्वेऽपि अमुख्यार्थलिङ्गं स्यादि वाच्यम् । अमुख्यार्थत्वेऽपि गङ्गायां घोष इत्यादौ मुख्यार्थलिङ्गत्वस्यैव दर्शनादिति ॥
+
+------------------------------------------------------------------------
+
+भाष्यम्
+
+ननु जीवस्य प्रत्यक्षत्वात् तदभिन्नब्रह्मणोऽपि प्रत्यक्षगम्यत्व-मित्यत आह– औतेति ॥ ब्रह्मेति प्रकृतत्वात् प्रत्यक्ष इति कथत्यितोऽर्थपरामर्शोऽयमित्यभि-प्रेत्याह– परमात्मेति ॥ प्रादिसमास इति ॥ ननु ‘प्रादयो गताद्यर्थे प्रथमया । अत्यादयः क्रान्ताद्यर्थे द्वितीयया । अबादयः क्रुष्टाद्यर्थे तृतीयया । पर्यादयो ग्लानाद्यर्थे चतुर्थ्या । निरादयः क्रान्ताद्यर्थे पञ्चम्या’ इत्यादिवाक्यैः ‘कुगतिप्रादयः’ इत्युक्तप्रादिसमासस्य नियमितत्वात् कथमत्र सप्तम्यन्तेन समास इति चेन्न । ‘वाक्यानां प्रादीनामर्थविशेषे समासोदाहरणार्थत्वम्’ इति कृष्ण-पण्डितोक्तेः ‘कुगतिप्रादयः’ इति सूत्रेणैव सप्तम्यन्तेनापि प्रादिसमासः । अत एव कुगतिसूत्रे प्रादयः क्तार्थे समस्यन्त इत्येव वार्तिकम् । एतदेव ‘सौनागर्ैैविस्तरतरकेण पठितम्’ इति भाष्यञ्च । ततश्च विभक्तिविशेषैरेव समास इति नियमाभावादुक्तं युक्तमिति । अव्ययीभावत्वे बाधकमाह– अन्यथेति ॥ अव्ययीभावत्वे ‘नाव्ययीभावादतोऽम्त्वपञ्चम्याः’ इति सुपोऽमादेश-प्राप्त्या प्रत्यक्षस्येति षष्ठीश्रवणं न स्यादित्यर्थः । उपलक्षणमेतत् । द्विवचनबहुवचनान्तं चतुर्थ्यन्तं च न श्रूयेतेत्यपि ग्राह्यम् । बहुप्रयोगसिद्धत्वात् षष्ठीत्येवेक्तम् । प्रथमाद्वितीयैक-वचनान्तं तु न प्रत्युदाहर्तुं शक्यम् । अव्ययीभावत्वेऽनव्ययीभावत्वे चाविशेषात् । तृतीया-पञ्चमीसप्तम्यन्तमपि न प्रत्युदाहर्तुं युक्तम् । अव्ययीभावत्वेऽपि तृतीयादिश्रवणोपपत्तेः पञ्चम्या अमादेशनिषेधात् । तृतीयासप्तम्योर् बहुलममादेशविधानादिति बोध्यम् ।
+
+------------------------------------------------------------------------
+
+भाष्यम्
+
+ननु भगवत इन्द्रियस्थत्वे प्रमाणं वक्तव्यम् । तत्कथं प्राणवायुस्थितत्वे तदुच्यत इत्यत आह– प्राणाभिमानिनीति ॥ यं प्राणो न वेदेत्येतद् घटियितुमभिमानी देवतेत्युक्तम् । प्रशस्तेन्द्रिय इति ॥ प्रशंसायां मतुब्विधानादिति भावः ।
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+राजशब्देन कथं प्रधानत्वं लब्धम् इत्यत आह– राजेवेति ॥ यथा राजा सर्वप्रधानस् तथेत्यर्थः । राजा चासौ विद्या चेति ॥ ननु कथमयं विग्रहः । पुंलिङ्गस्त्रीलिङ्गयोर् विशेषणविशेष्यभावायोगात् । अतः ‘राज्ञी चासौ विद्या च’ इति वक्तव्यम् । इति चेद् उच्यते । ‘पुंयोगादाख्यायाम्’ इति सूत्रेण या पुमाख्या पुंयोगात् स्त्रियां वर्तते तत्र ङीष् विहितः, ‘गोपी’ इत्युदाहृतं च । तद्वत्, अत्र विद्यायां राजयोगाभावेनोक्तसूत्रेण ङीषोऽ-प्राप्तेः, अगत्या तथैव विग्रहोऽङ्गीकार्यः । एवमेव ‘राजगुह्यम्’ इत्यत्रापि ‘राजा च तद् गुह्यं च’ इत्येव विग्रहः कार्यः । अत एव ‘इन्द्रियजयफलमाह’ इत्यत्र गीताभाष्यटीकायाम् ‘इन्द्रिय-जयश्च तत् फलं च’ इति विग्रहो दर्शित इति ज्ञातव्यम् । एवमेव ‘क्षेत्रजेषे मघवन्’ इत्यत्र **भाष्यम्** ‘मुक्तिक्षेत्रविजयाय’ इति । तद्व्याख्यातं टीकाकारैः ‘मुक्तिश्च तत् क्षेत्रं च’ इति ।
+
+ननु ‘अहम्’ इति प्रत्यक्षवेद्यजीवाभिन्नब्रह्मणोऽपि प्रत्यक्ष-गम्यत्वमस्त्येव इत्यत आह– औतोद्गारस्येति ॥ ननु ‘प्रत्यक्षं ब्रह्म’ इति नपुंसकलिङ्गेन प्रकृतत्वात् ‘प्रत्यक्षम्’ इति वक्तव्ये ‘प्रत्यक्ष’ इति कथं पुंलिङ्गनिर्देश इत्यत आह– प्रादि-समासोऽयमिति ॥ ‘कु गतिप्रादयः’ इत्यत्र ‘प्रादयो गताद्यर्थे प्रथमया’ इति विहितः समासः प्रादिसमासः । समासवृत्तिविषये गताद्यर्थे वर्तमानाः प्रादयो गतित्वाभावेऽपि प्रथमान्तेन समस्यन्त इत्यर्थः । एवं च वृत्तिविषयतया स्थितरूपार्थप्रदर्शनेन ‘प्रगत आचार्यः प्राचार्यः’, ‘प्रगतः पितामहः प्रपितामहः’ इत्यादाविव ‘अक्षेषु प्रतिस्थितं ब्रह्म प्रत्यक्षम्’ इत्ययमपि प्रादिसमास एवेत्यर्थः । ननु ‘लक्षणेनाभिप्रती आभिमुख्ये’ इति सूत्रेण ‘अक्षं प्रति प्रत्यक्षम्’ इत्यव्ययीभाव एवास्तु इत्यत आह– नाव्ययीभाव इति ॥ अव्ययीभावत्वे बाधकमाह– अन्यथेति ॥ अव्ययीभावत्वे ‘प्रत्यक्षस्य लक्षणमाह’ इत्यादिशास्त्रीयप्रयोगेषु ‘प्रत्यक्षस्य’ इति षष्ठी न श्रूयेतेत्यर्थः । तथा हि ‘नाव्ययीभावादतोऽम्त्वपञ्चम्याः’ इति पञ्चमीं विना अमादेश-विधानात्, ‘तृतीयासप्तम्योर्बहुलम्’ इति तृतीयासप्तम्योर्विकल्पेन तद्विधानेऽपि, अन्यत्र नियमेन तद्विधानात् ‘प्रत्यक्षम्’ इत्येव स्यात्, न ‘प्रत्यक्षस्य’ इति षष्ठी । उपलक्षणमेतत् । ‘प्रत्यक्षे’ ‘प्रत्यक्षाणि’ इति प्रथमा द्वितीया द्विवचनबहुवचने, चतुर्थी षष्ठी द्विवचनबहुवचने च शास्त्रीय-प्रयोगेषु न श्रूयेरन् इत्यपि द्रष्टव्यम् । ‘प्रत्यक्षस्य’ इति षष्ठीप्रयोगस्य प्रायिकत्वात् स्वपदेन ग्रहणम् इत्यवधेयम्, इत्येवम् अस्मदाचार्यकृतोपासनापादीयसुधाटिप्पण्यनुसारेण एतद्वाक्यार्थो द्रष्टव्यः । भाष्ये ‘अक्षेषु प्रति प्रति प्रत्येकं प्रत्येकं प्रेरकत्वेन स्थित इति प्रत्यक्ष’ इत्यर्थः ॥
+
+श्रुतौ ‘यश्चक्षुषि तिष्ठन्’ इत्यादिवत् ‘यो घ्राणे तिष्ठन्’ इत्यनुक्तेः प्राणशब्द एव तत्पर इत्याह– प्राण इति घ्राणाभिमानिनी देवतेति ॥ आहङ्क•रिकप्राणाख्यो नासिक्यो वायुरिति सम्प्रदायविदः । अन्ये तु अयं नासिक्यो वायुः प्रवह इत्याहुः । एतन्न्यायाच् चक्षुरादिशब्देनाप्यभिमानिदेवता एव ग्राह्याः । अन्यथा ‘यं चक्षुर्न वेद’ इत्याद्ययुक्तं स्यात् । ‘अन्तर्याम्यधिदैवादिषु तद्धर्मव्यपदेशात्’ इत्यत्राधिदैवपदप्रयोगाच्चेति द्रष्टव्यम् । ‘यः प्राणमन्तरः’ इत्यनेन पौनरुक्त्यपरिहारायाह– भिन्न इति ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ कश्चिदिति ॥ रामानुज इत्यर्थः । ‘राज्ञां विद्या राजविद्या’ इति हि तेन भाषितम् । राजशब्दस्य क्षत्रियत्वजातिनिमित्तस्य कथं प्रधानार्थत्वेन भाषणम्, इत्याशङ्क्य, नात्र राजशब्दो जातिवचनः । किन्तु राजगतप्रधानत्वलक्षणगुणयोगेन चैत्रे सिंहशब्द इव विद्यायां गौण इत्याह– राजेवेति ॥ ‘घन इव श्यामो घनश्यामः’ इत्यादौ घनशब्द एव गौण्या वृत्त्याऽन्यत्र वर्तते, इवशब्दस्तु न वृत्तावन्तर्गत इतिवत्, राजशब्द एव गौणो विद्यायां वर्तत इति भावः । ‘प्रधानानां विद्या’ इति न भ्रमितव्यमिति भावेन स्वपक्षे विग्रहं दर्शयति– राजा चासौ विद्या चेति ॥ ननु राजशब्दस्य विद्याविशेषणत्वे ‘ऋन्नेभ्यो ङीप्’ इति ङीपि ‘राज्ञी चासौ विद्या’ इत्येव विग्रहः प्रदर्शयितुमुचित इति चेन्न । ‘स्त्रियाम्’ इत्यधिकृत्य ङीपो विहितत्वेन प्रकृते प्राधान्यमात्रस्य विवक्षितत्वेन, स्त्रीत्वविवक्षाभावात् । राजपत्नीत्वरूपराज्ञीशब्दार्थस्य विद्यायामसम्भवेन प्राधान्यस्यैव वक्तव्यतया राजशब्देन पुंलिङ्गेनैव तदुपस्थापनौचित्याच्च । ‘राजा प्रभौ च नृपतौ क्षत्रिये रजनीपतौ । यक्षे शक्रे च पुंसि स्यात् ॥’ इत्यभिधानसिद्धं च क्षत्रियाद्यर्थस्य पुंलिङ्गत्वम् । ‘विद्यानां राजा राजविद्या’ इति भाषमाणः शङ्करोऽपि पुंलिङ्गमेव राजशब्दं निरदिशत् ।
+
+किञ्च ‘राजा नृपे लताभेदे पत्यौ क्षत्रियचन्द्रयोः’ इति नानार्थरत्नमालायां राजशब्दः सोमलतायां पुंलिङ्ग एवाभिहित इति ‘राजलता’ इति समासे ‘राजा चासौ लता च’ इत्येव विग्रहः प्रदर्शनीय इति, अत्रापि पुंलिङ्ग एव विद्यायां प्रयोक्तुमुचितः । एतावांस्तु विशेषः ‘यद्राजशब्दो लतायामभिधावृत्त्या वर्तते, विद्यायां तु गौण्या वृत्त्या’ इति ।
+
+गीताश्लोकाक्षरार्थस्तु राजेव राजा प्रधानम्, राजा चासौ विद्या चेति राजविद्या । विद्यानां प्रधानमिति यावत् । राजगुह्यं गूहनीयेषु प्रधानं पवित्रं पावनम् । अत एव उत्तमम् । धर्म्यं सर्वस्य जगतो धारको भगवान् धर्मः, ‘तस्मादनपेतं तद्विषयम्’ इत्यर्थे धर्मशब्दाद् यत्प्रत्ययः । सर्वजगद्धारकभगवद्विषयकं प्रत्यक्षावगमम् अक्षेषु इन्द्रियेषु नियमनाय प्रतिस्थितं ब्रह्म प्रत्यक्षम्, अवगम्यते साक्षात्क्रियत अनेनेत्यवगमम् । साक्षात्कारानुकूलशास्त्रजनितपरोक्षज्ञानम् । ‘ग्रह वृ दृ निश्चिगमश्च’ इति गमेः करणे अप्प्रत्ययः । अप्प्रत्ययान्तस्य ‘घञबन्तः’ इति पुंलिङ्ग-त्वानुशासनेऽपि, इह ‘लिङ्गमशिष्यम्’ इति वचनात् तन्नाश्रितम् । वस्तुतस्तु ‘घञबन्त’ इति सूत्रे ‘भावार्थ एवेदम् । नपुंसकत्वविशिष्टे भावे क्तल्युड्भ्याम्, स्त्रीत्वविशिष्टे तु भावे क्तिन्नादिभिर् बाधेन, परिशेषात् । कर्मादौ तु घञाद्यन्तमपि विशेष्यलिङ्गम् । ‘सम्बन्धमनुवर्तिष्यते’ इति भाष्यात्’ इत्याधुनिकवचनात् करणे अप्प्रत्ययान्तोऽप्यवगमशब्दः नपुंसकलिङ्ग एव युक्त इति । प्रत्यक्षस्य ब्रह्मणोऽवगमम् । एवं च ‘धर्म्यम्’ इत्यनेन न पौनरुक्त्यम् । ‘धर्म्यम्’ इत्यस्य ‘भगवद्विषयकम्’ इत्यर्थात्, ‘प्रत्यक्षावगमम्’ इत्यस्य च ‘ब्रह्मापरोक्षज्ञानसाधनपरोक्षज्ञानम्’ इत्यर्थकत्वात् । कर्तुं सुसुखं सुकरम् अव्ययम् अव्ययमोक्षफलकम् । ‘इदं ज्ञानं प्रवक्ष्यामि’ इति प्रस्तुतं ज्ञानम् इह भावे ल्युटि प्रथमान्तं संयोज्यम् । ‘एवं प्रशस्तम्’ इति स्तुतिमात्रपरत्वादस्य श्लोकस्य क्रियाभिसन्धाभावो न दोषाय ॥ २ ॥
+
+‘प्रत्यक्षेण सुखादेरिवावगमो यस्य तत् प्रत्यक्षावगमम्’ इति शङ्क रभाष्यं सङ्क्षेपतोऽनुवदति– प्रत्यक्षेणेति ॥ ‘श्रुतेस्तु शब्दमूलत्वात्’ इत्यधिकरणादौ भगवन्माहात्म्यस्य शास्त्रैकगम्यत्वोक्तेराह– शास्त्रैकसमधिगम्यत्वादिति ॥ अहंवित्तिवेद्य-जीवाभिन्नब्रह्मणोऽपि प्रत्यक्षावगमत्वमस्ति इत्यत आह– औतोद्गारस्येति ॥ औताभिधान-स्येत्यर्थः । प्रमाणेति ॥ ‘अहं संसारी दुःखी’ इत्यादिसाक्षिप्रत्यक्षादिप्रमाणगोचरप्रत्यक्-चैतन्यस्य ब्रह्माभेदोक्तेस् तद्विरुद्धत्वादित्यर्थः ।
+
+वक्ष्यमाणश्रुतिषु आत्मशब्दः परमात्मवाची । स एव च भाष्ये विशेष्याकाङ्क्षापूरक इति भावेनाह– परमात्मेति ॥ प्रतिशब्दस्याव्ययत्वेन तस्याक्षशब्देन समासे अव्ययीभावत्वानु-शासनेन ‘अव्ययीभावश्च’ इति नपुंसकत्वप्राप्तेः कथं पुंलिङ्गत्वम्? इत्यत आह– प्रादीति ॥ ‘कुगतिप्रादयः’ इति शास्त्रादिति भावः । नन्वत्र सूत्रे ‘प्रादयो गताद्यर्थे प्रथमया’ ‘अत्यादयः क्रान्ताद्यर्थे द्वितीयया’ ‘अबादयः क्रुष्टाद्यर्थे तृतीयया’ ‘पर्यादयो ग्लानाद्यर्थे चतुर्थ्या’ ‘निरादयः क्रान्ताद्यर्थे पञ्चम्या’ इति वाक्यैः प्रथमादिविभक्तियुक्तपदैरेव समासस्य नियमितत्वेन, सप्तम्य-न्तेन कथं प्रतिशब्दस्य समास इति चेन्न । भाष्ये उक्तसौनागवचनानाम् ‘प्रादयः क्तार्थे समस्यन्त इति वक्तव्यम्’ इति वार्तिकविवरणरूपत्वस्योक्तत्वेन ‘कुगतिप्रादयः’ इति सूत्रेणैव ‘प्रति स्थितः’ इत्यर्थकस्य प्रतेः सप्तम्यन्तेनापि समाससम्भवात् । अत एव ‘प्रायिकं चैतदुपाधिवचनम््, अन्यत्रापि समासो दृश्यते’ इति वृत्तिकारः । कैयटोऽपि ‘पूजादीनां प्रयोग-विषयोपलक्षणार्थत्वाद् अन्यत्रापि समासो भवति’ इत्याह ।
+
+केचित्तु ‘प्रतिस्थितोऽक्षाणि’ इति विगृह्य ‘अत्यादयः क्रान्ताद्यर्थे द्वितीयया’ इति समासो विधेयः । अत एव ‘अनुप्रत्नस्य‘ इत्यृग्भाष्ये ‘महान् प्रति प्रतिस्थश्च’ इत्यत्र ‘सर्वान् वैरिणः प्रतितिष्ठतीति प्रति’ इत्युक्तं टीकायाम् । भाष्यं तु फलितप्रदर्शनमिति तत्र सप्तमीश्रवणं नानुचितमित्याहुः । अव्ययीभावसमासत्वे बाधकमाह– अन्यथेति ॥ अव्ययीभावाश्रयणे । ‘प्रत्यक्षस्यैव मानत्वम्’, ‘जगत्सत्यत्वग्राहिप्रत्यक्षस्य वर्तमानमात्रग्राहित्वे’ इत्यादिभगवत्पादीय-प्रयोगे, ‘प्रत्यक्षस्य लक्षणमाह’ इत्याद्यभियुक्तप्रयोगे च षष्ठीश्रवणं न स्यात् । श्रूयते च सा । तेन ज्ञायते प्रादिसमास एवायमिति भावः । ‘प्रत्यक्षम् इति प्रथमैकवचनम्, द्वितीयैकवचनं वा न श्रूयेत’ इत्यवचनम् अव्ययीभावत्वेनव्यययीभावत्वे च रूपविशेषाभावात् । ‘प्रत्यक्षे दर्शने, प्रत्यक्षाणि दर्शनानि इत्यादौ द्विवचनबहुवचने न श्रूयेत’, ‘प्रत्यक्षाय इति चतुर्थी न श्रूयेत’ इत्यवचनमपि उक्तप्रयोगप्राचुर्याभावात् । ‘तृतीया पञ्चमी सप्तमी वा न श्रूयेत’ इत्यवचनमपि ‘अपञ्चम्या’ इति, ‘तृतीयासप्तम्योः’ इति चाव्ययीभावत्वपक्षेऽपि तृतीयादिविभक्तिश्रवणोपपत्त्या तच्छ्रवणस्यानव्ययीभावत्वाज्ञापकत्वात् ‘षष्ठी न श्रूयेत’ इत्येवोक्तम् इत्यभियुक्ताः ।
+
+ननु भगवतोऽक्षशब्दितेन्द्रियस्थितत्वे ‘यः प्राणे तिष्ठन्’ इति श्रुतिर् न प्रमाणम् । वायुवृत्तिविशेषस्य प्राणस्येन्द्रियत्वायोगात्, प्राणस्य जडविशेषस्य ‘न वेद’ इत्युक्तवेदननिषेधस्य अप्रसक्तप्रतिषेधायोगेन अयुक्तत्वाच्चेत्यत आह– प्राण इति घ्राणाभि-मानिनी देवतेति ॥ तथा चोक्तदोषद्वयमलग्नकमिति भावः । एवमेव वागादिशब्दोऽपि तदभिमानिदेवतापर इति ‘यं वाङ् न वेद’ इत्यादि युज्यत इति ज्ञातव्यम् । भावप्रदीपिकायां तु सर्वेन्द्रियगतत्वान्मुख्यप्राणस्य, तद्गतत्वोक्त्या हरेः सर्वेन्द्रियस्थितत्वसिद्धिरिति ‘यः प्राणे तिष्ठन्’ इति श्रुतिगतप्राणशब्दो मुख्यप्राणार्थको व्याख्यातः ।
+
+‘अन्तरम् अवकाशावधिपरिधानान्तर्धिभेदतादर्थ्ये’ इत्यभिधानादिसिद्धनानार्थस्यापि अन्तर-शब्दस्य प्रकृते बहिर्योगउपसंव्यानान्तर्ध्याद्यर्थग्रहणे प्राणशब्दात् पञ्चम्यनुपपत्तेर्भेदार्थत्वमभ्युपगम्य तं व्याचष्टे– अन्तरो भिन्न इति ॥ ‘अन्यारात्’ इति शास्त्रात् तत्र पञ्चमी युक्तेति भावः । अन्तर्याम्यधिकरणचन्द्रिकायामपि ‘अन्तरशब्दस्य विविक्तत्वमर्थः’ इत्युक्त्वा ‘पञ्चम्युपपपत्तिश्च’ इत्युक्तम् । ‘प्राणमन्तरो यमयति’ इत्यत्रत्यान्तरशब्दस्तु ‘अन्तः स्थित्वा रमणकृदन्तर’ इति, ‘बाह्यापेक्षां विना यस्तु रमते सोऽन्तरः स्मृतः’ इत्यनुभाष्यबृहद्भाष्यादौ व्याख्यातः । तथा च ‘अन्तरः सन् प्राणं यमयति’ इति श्रुतिखण्डार्थः स्पष्ट इति न व्याख्यातः ॥
+
+‘अक्षण्यन्तः पुरुषो दृश्यत इति दिव्यदृष्टिभिः’ इति छन्दोगश्रुत्याऽपि चक्षुस्थितिरुच्यते । अङ्गुष्ठेतीति इति श्रुतौ ‘अङ्गुष्ठं समाश्रितः’ इत्यनेन कर्मेन्द्रियाधिष्ठातृत्वमुच्यते । तथा हि अङ्गुष्ठ-शब्दोऽङ्गवाची । अङ्गौ पाणिपादावयवे तिष्ठतीति अङ्गुष्ठः । ‘सुपि स्थः’ इति कः । ‘अम्बाम्ब’ इत्यादिना षत्वम् । ओ पाणिपादे तिष्ठतीति अङ्गस्थः । स एव पृषोदरादिभावाद् अकारस्योकारे विकारे षत्वे च वा ‘अङ्गुष्ठः’ इत्यङ्गुष्ठशब्द आभिधानिकैर्व्युत्पादित इति । तेन तदधिष्ठानं पाणिपादं लक्षयित्वा तदितरवाक्पायुउपस्थाख्यकर्मेन्द्रियलक्षणाभ्युपगमे, तं समाश्रितस् तदधिष्ठित इत्युक्तार्थलाभ इति भावः । अथवा अङ्गुष्ठमात्रः पाण्याद्यङ्गे तिष्ठतीत्यङ्गुष्ठः, तत्त्वेन मीयते ज्ञायत इति बाहुलकात् कर्मणि ‘हु या मा श्रु भसिभ्यस् त्रन्’ इति माते त्रन्प्रत्यये ‘मात्र’ इति रूपे च, ‘अङ्गुष्ठश्चासौ मात्रः’ इति बाहुलकादेव विशेषणयोः समासे ‘कर्मेन्द्रियाधिष्ठातृतया प्रमाणसिद्धो भगवान् पुरुषः’ इत्यर्थाद् उक्तार्थलाभ इति । अत्र पक्षे ‘अङ्गुष्ठं तत्परिमाणावच्छिन्नहृदयदेशं समाश्रित’ इति श्रुतिशेषार्थः । मन इत्यादेरिति ॥ मोक्षधर्मे नारायणीये-
+
+‘प्राप्य श्वेतं महाद्वीपं नारदो भगवान् ऋषिः ।’
+
+‘भूत्वैकाग्रमना विप्र ऊर्ध्वबाहुः समाहितः ।
+
+स्तोत्रं जगौ स विश्वाय निर्गुणाय गुणात्मने ॥’
+
+इत्युपक्रम्य ‘त्वमोङ्कारस्त्वं तपस्त्वं मनस्त्वं चन्द्रमास्त्वं चक्षुराद्यः’ इत्यादि नारदस्तुति-वाक्यं पठितम् । तत्र मनसि स्थितो मनः, चन्द्रमसि स्थितश्चन्द्रमाः, चक्षुषि स्थितश्चक्षुरित्यर्थ इत्याद्यर्थ इत्यर्थः । अत्रान्तरिन्द्रियस्य सर्वेन्द्रियप्रधानत्वात्, चक्षुषश्च ‘सर्वेन्द्रियाणां नयनं प्रधानम्’ इति प्रसिद्ध्या स्वेतरप्रधानत्वात्, तदुभयग्रहणमेव सर्वेन्द्रियोपलक्षणमिति ज्ञान-कर्मेन्द्रियस्थितत्वं लभ्यते । ‘ब्राह्मणो वै सर्वा देवता’ इत्यादिवत् तत्स्थत्वात् ताच्छब्द्यम् । तथा चोक्तं वैयाकरणैः ‘अग्नीध्रः शरणे रण् भत्वं च’ इत्यत्र ‘अग्निम् इन्द्धे अग्नीत्, तस्य स्थानमाग्नीध्रम्, तात्स्थ्यात् सोऽप्याग्नीध्रः’ इति । ‘गेहे कः’ इत्यत्र ‘तात्स्थ्याद् दारा गृहा इति च’ इति भावः ।
+</details>
+
+<details><summary>पाण्डुरङ्गिकेशवाचार्यः - वाक्यार्थप्रदीपः</summary>
+
+॥ राजा चासौ विद्या चेति ॥ यद्यपि राज्ञी चासौ विद्या चेति वक्तुमुचितम् । तथापि तथासति विद्यायाः स्वयं प्रधानसम्बन्धित्वेन अप्रधानत्व-प्राप्त्या प्रधानविद्येति भाष्योक्तप्राधान्यहानिप्रसक्त्या तल्लाभार्थं राजा चासौ विद्या चेति विग्रह-प्रदर्शनं कृतमिति ध्येयम् ॥
+
+॥ प्रादिसमास इति ॥ प्रति स्थितो ऽक्षमिति प्रत्यक्षार्थ इत्यादौ वृत्तिविषये स्थिताद्यर्थे वर्तमानानां प्रतीत्यादीनाम् अगतित्वेपि ‘कुगतिप्रादयः’ इत्यत्र प्रादिग्रहणाद् द्वितीयान्ताक्षशब्देन समासवद् इहापि क्रान्तातीत्यादिपदसङ्ग्राह्यस्थिताद्यर्थे वर्तमानस्य प्रतिशब्दस्यागतित्वेपि ‘कुगतिप्रादयः’ इत्यत्र प्रादिग्रहणाद् द्वितीयान्तेन अक्षशब्देन अत्यादयः क्रान्ताद्यर्थे द्वितीययेति प्रादिसमास इत्यर्थः ॥ प्रति स्थित इत्युक्तिस्तु गताद्यर्थे वृत्तिम् अस्वपदविग्रहेण नित्यसमासत्वं च सूचयितुम्् । अक्षेषु इन्द्रियेषु प्रति स्थित इति भाष्यं तु फलितोक्तिपरम् । नतु विग्रहोपदर्शनपरमिति द्रष्टव्यम् ॥
+
+नच प्रत्यक्षशब्देन प्रादिसमासोङ्गीकर्तंु शक्यते । तथासति प्रत्यक्षशब्दस्य अर्धपिप्पली-त्यादिवत् ‘परवल्लिङं द्वन्द्वतत्पुरुषयोः’ इति परवल्लिङ्गविधानेन नियतलिङ्गत्वापत्त्या प्रत्यक्षो ऽर्थः प्रत्यक्षा बुद्धिः प्रत्यक्षं ज्ञानमिति अभिधेयलिङ्गत्वाभावापातादिति वाच्यम् । वार्तिककृता कात्यायनेन ‘प्राप्तापन्नालंगतिपूर्वसमासेषु प्रतिषेधः’ इति गतिसमासे परवल्लिङ्गताप्रतिषेधात् । गतिग्रहणस्यान्यस्यासम्भवेन प्राद्युपलक्षिताया आकरे स्थितत्वात् प्रादिसमासस्य परवल्लिङ्गत्वा-भावेन विशेष्यनिघ्नतया निष्कोषाम्बिरित्यादिवद् अभिधेयलिङ्गत्वोपपत्तेः । नच प्रादिसमासे ‘कर्मप्रवचनीयानां समासः’ इति कर्मप्रवचनीयस्य प्रतिशब्दस्य समासप्रतिषेधात् कथमत्राक्षशब्देन प्रतिशब्दस्य प्रादिसमासः स्यादिति वाच्यम् । ‘लक्षणेत्थम्भूताख्यानभागवीप्सेत्यादिरूपकर्म-प्रवचनीयत्वप्रयोजकस्यात्राभावेन अकर्मप्रवचनीयत्वात् प्रतिशब्दस्याक्षशब्देन समासोपपत्तेः ॥ नचैवमक्षमिति द्वितीयानुपपत्तिः । कर्मप्रवचनीययोगाभावेन कर्मप्रवचनीययुक्ते द्वितीया’ इत्यनेन तदप्राप्तेर् लक्षणान्तरस्य चाभावाद् इति वाच्यम् । ‘बुभुत्सितं न प्रतिभाति किञ्चन’ इत्यादाविव उभसर्वतसोः कार्या इत्यादिवार्तिकृदुक्तरीत्या अकर्मप्रवचनीयप्रतिशेषयोगेपि द्वितीयाया उपपन्नत्वात् ॥
+
+ननु अक्षस्याक्षस्य प्रत्यक्षमिति इति वात्स्यायनभाष्यकृदुक्तरीत्या विग्रहाश्रयणेनाव्ययी-भावस्याप्यत्र वक्तुं शक्यत्वात् किं प्रादिसमासाश्रयणेन इत्यतः, तथासति प्रतिशब्दयोगे षष्ठ्या अविधानात् प्रति अक्षस्येति विग्रहे अक्षस्येति षष्ट्या अश्रवणप्रसङ्गान् न तथा विग्रहाश्रयणे-नाव्ययीभावत्वमङ्गीकर्तुं शक्यमित्याह– अन्यथेति ॥ यद्वा ननु अक्षम् अक्षं प्रति वर्तत इति विग्रहाश्रयणेन प्रत्यक्षशब्दे अव्ययीभावस्यापि सति सम्भवे परित्यागायोगान् न तन्निवृत्तिसूचक-प्रादिसमासाश्रयणं युक्तमित्यतः, तथासति उपकुम्भादिवन् नियतनपुंसकत्वेन विशेष्यनिघ्नत्वापत्त्या प्रत्यक्षोर्थः प्रत्यक्षा बुद्धिर् इत्याद्यभिधेयलिङ्गता न स्यात् । इन्द्रियगुणकर्मसामान्येष्वति-व्याप्तिश्चेत्यादि दोषे सत्येव स्पष्टत्वात् शिष्यैरेवोह्यतामिति भावेन तमुपेक्ष्य तत्पक्षे उद्योतकर-वार्तिकोक्तं दोषमेवाह– अन्यथेति ॥ ‘प्रत्यक्षस्य लक्षणमाह’ इत्याद्यभियुक्तप्रयोगेष्विति शेषः ॥ ‘नाव्ययीभावादतोम्त्वमञ्चम्याः’ इति पञ्चम्या अमादेशनिषेधेपि ‘तृतीयासप्तम्योर्बहुलम्’ इति तृतीयासप्तम्योर्विकल्पेन तद्विधानेपि अन्यत्र नियमेनाभावविधानात् प्रत्यक्षमित्येव भाव्यत्वेन प्रत्यक्षस्येति षष्ठी न श्रूयेतेत्यर्थः ॥
+
+यद्यपि प्रत्यक्षे प्रत्यक्षाणीति प्रथमा द्वितीयाद्विवचनबहुवचनत्वे चपरीक्षकप्रयोगेषु श्रूयत इति तदश्रवणमप्यापादयितुं शक्यम् । तथापि प्रत्यक्षस्येति प्रयोगस्य प्रायिकत्वात् तदश्रवण-मेपापादितमिति द्रष्टव्यम् ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ राज्ञी चासाविति ॥ तत्र ‘स्त्रियाः पुंवद्भाषितपुंस्कात्’ इति पुंवद्भाव इति भावः ॥ क्वचिद् राजा चासौ विद्या च इति पाठः । तत्र स्त्रीत्वमविवक्षितम् । किन्तु प्राधान्यमेव विवक्षितम् । अतो न स्त्रीप्रत्ययः । ‘टापं चैव हलन्तानाम्’ इत्युक्तेः राजन्शब्दाद् अच्प्रत्यये टिलोपे ‘राजा’ इति रूपम् । ‘राजा चासौ विद्या च’ इति विग्रहे समासे च पुंवद्भावे राजविद्येति साध्विति ॥ राट्शब्दात् हलन्ताद्वा इति टापि कृते राजा चासाविति विग्रहेन ‘ङ्यापोः सञ्ज्ञाछन्दसोर् बहुलम्’ इति बहुलग्रहणाद् ह्रस्वत्वे राजविद्येति साध्विति ज्ञेयम् ॥ लेखकदोषमूलोऽयं क्वचित् पाठ इत्येके ॥
+
+नन्वहंधीविषयप्रत्यगात्मन एव ब्रह्मत्वादस्ति तस्यापि प्रत्यक्ष-गम्यता इत्यत आह– औतोद्गारस्येति ॥ औतोक्तेरित्यर्थः ॥ प्रमाणेति ॥ साक्षि-प्रत्यक्षादिप्रमाणेत्यर्थः ॥ ‘ब्रह्म’ इत्यस्यानन्वयाद् विशेष्याकाङ्क्षां पूरयति– परमात्मेति ॥ प्रादिसमासोऽयमिति ॥ ‘कुगतिप्रादयः’ इति सूत्रे ‘कुशब्दो गतिसञ्ज्ञकाः प्रादयश्च समर्थेन समस्यन्ते’ इति द्वितीयाध्यायोक्तेः प्राद्युपसर्गेषु पठितप्रतिशब्दस्याक्षपदेन तत्पुरुषसमासो नतु ‘अक्षं प्रति प्रत्यक्षम्’ इत्यव्ययीभावः । अव्ययीभावत्वे ‘प्रत्यक्षम्’ इत्येव निर्दिशेत् । ‘अव्ययीभावश्च’ इति सूत्रे ‘अव्ययीभावो नपुंसकं स्यात्’ इत्युक्तेरिति भावः । अव्ययीभाव एव कुतो नाश्रितो भाष्यकृता इत्यत आह– अन्यथेति ॥ अव्ययीभावत्वे ‘नाव्ययीभावादतोऽम्त्व-पञ्चम्याः’ इति सूत्रेण विभक्तीनां सुपो अम्भावे, ‘जगत्सत्यत्वग्राहिप्रत्यक्षस्य’ इत्यादिनिर्देशो भगवत्पादीयप्रमाणलक्षणादावनुपपन्नः स्यादिति भाव इत्येके ॥ प्राज्ञास्तु ‘प्रत्यक्षावगमः’ इत्यत्र षष्ठीसमासो नान्यः ॥ अवगम्यते अनेनेति अवगमम्, प्रत्यक्षस्य अवगममिति षष्ठी न श्रूयेत इत्यर्थः’ इत्याहुः ॥
+
+‘यं प्राणो न वेद’ इति वाक्यं शेषोक्तिसार्थक्यायाह– प्राण इतीति ॥ प्राणादेर् जडत्वेन ‘वेद’ इत्यस्य अप्रसक्तनिषेधतापत्तेः ‘अधिदैवादिषु’ इति सूत्रकृता दैवपदोक्तेश्चेति भावः । एतेन वागादिकमप्यभिमानिदेवतापरं प्रायपाठाज्ज्ञातव्यमित्युक्तं भवति ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+राजविद्यापदं राज्ञां विद्येति प्रतीतिनिरासाय व्याचष्टे– राजेति ॥
+
+प्रत्यक्षावगमपदस्यापूर्वार्थमाह– प्रत्यक्षेति ॥ ब्रह्मणः प्रत्यक्षशब्दार्थत्वं कथम् ? इत्यत आह– अक्षेष्वति ॥
+
+भगवतोऽक्षस्थतिः कुत इत्यत आह– तथा चेति ॥ सर्वेन्द्रियगतत्वान् मुख्यप्राणस्य तदन्तर्गतत्वोक्त्या हरेस्तत्सिद्धिः ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+राज्ञां = योगीश्वराणां विद्या राजविद्या। विद्यानां राजा प्रधानभूतेति वा। राज्ञां = ज्ञानेन देदीप्यमानानां योगीन्द्राणां सनत्कुमारादीनां गुह्यं = गोप्यं राजगुह्यम्। गुह्यानां राजेति वा। राजदन्तादित्वादुपसर्जनस्य¹ पूर्वनिपातः पवित्रमिदमुत्तमं प्रायश्चित्तैर्हि किञ्चिदेकमेव पापं निवर्तते निवृत्तं च वासनारूपेण तिष्ठत्येव यतः पुनस्तत्पापं करोति, इदं त्वनेकजन्मकृतानामपि पापानां सवासनानां सकारणानां जातमात्रं सदुच्छेदकम्। अतः सर्वोत्तममिति यावत्। इदमेव अक्षेष्विन्द्रियेषु नियामकतया प्रतिस्थित इति प्रत्यक्षो भगवान् ‘स प्रत्यक्षः प्रति हि सोऽक्षेषु’² इति श्रुतेः। सोऽवगम्यते = प्राप्यते येन तत् प्रत्यक्षावगमं प्रथमं शास्त्रजन्यम् अन्तराले यस्य परोक्षज्ञानं ततो निदिध्यासनेनापरोक्षज्ञानं ततो मोक्ष इति भावः। यद्वा, प्रत्यक्षमवगम्यं फलं यस्य तत्। ज्योतिष्टोमादीनामिवैतस्याविच्छिन्नप्रेमप्रवाहपूर्वकसर्वोत्तमत्वापरोक्षस्य कालान्तरे न फलं किन्तु तस्मिन्नेव काले स्वरूपाविर्भावरूपो मोक्षो भवतीति भावः। सर्वजगतो धारकत्वाद्धर्मो हरिः। तद्विषयकं धर्म्यम्। ^१ धर्मादनपेतं वा धर्म्यम्। अनेकजन्मनिष्कसञ्चितकामकर्मशोधितमनसा साक्षात्कारः। तर्हि दुस्सम्पाद्यम्। नेत्याह - सुसुखं कर्तुं गुरूपदर्शितविचारसहकृतवेदान्तवाक्येन सुखेन परमानन्दघनमूर्तेरनेकजन्मनिष्ककामकर्मशोधितमनसा साक्षात्कारः कर्तुं शक्यत इत्यर्थः। भगवद्गुणादिश्रवणकीर्तनध्यानापरोक्षाणां स्वकाल एव परमानन्दकरत्वेन सुखार्थिनस्तु अनायासेन प्रवृत्तिः स्यादिति भावः। मोक्षाख्याव्ययफलत्वात् अव्ययं। स्वफलं मोक्षमविद्यानिवृत्तिपूर्वकानन्दाविर्भावरूपं प्रसाध्य स्वयं न व्येति मोक्षेऽपि तिष्ठतीति वा। मुक्तानामपि सर्वोत्तमत्वापरोक्षपूर्वकानुरागस्य स्वाभाविकस्य भगवति सत्वात्। एवमस्य सुकरत्वे सर्वोत्कृष्टत्वे च सर्वे कुतोऽत्र न प्रवर्तन्ते? तत्राह -
 </details>
 </details>
 
@@ -1250,25 +1412,12 @@ Kingly knowledge, kingly secret, hallowed and excellent, this by which the Ruler
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥9.2॥ किञ्च राजविद्येति। इदं ज्ञानं खलु राज्ञां महामनसां विद्या गुह्यं
-च मन्त्ररूपं विद्यानां राजा गुह्यं च इति वा। राजदन्तादित्वादुपसर्जनस्य
-परत्वम्। पावनसम्बन्धित्वात् पवित्रम्। प्रत्यक्षेति अवगम्यत इत्यवगमो
-विषयो यस्य ज्ञानस्य सोऽहं प्रत्यक्षतामुपगतो भवामीत्यर्थः;
-भक्त्यावृतत्वात्। अथापि धर्म्यं निश्श्रेयसलक्षणाद्धर्मादनपेतम्अनिच्छतो
-गतिमण्वीं प्रयुङ्क्ते इति वाक्यात्। कर्तुं च सुसुखं न
-कर्मान्तरवद्दुष्करम्।
+॥9.2॥ किञ्च राजविद्येति। इदं ज्ञानं खलु राज्ञां महामनसां विद्या गुह्यं च मन्त्ररूपं विद्यानां राजा गुह्यं च इति वा। राजदन्तादित्वादुपसर्जनस्य परत्वम्। पावनसम्बन्धित्वात् पवित्रम्। प्रत्यक्षेति अवगम्यत इत्यवगमो विषयो यस्य ज्ञानस्य सोऽहं प्रत्यक्षतामुपगतो भवामीत्यर्थः; भक्त्यावृतत्वात्। अथापि धर्म्यं निश्श्रेयसलक्षणाद्धर्मादनपेतम्अनिच्छतो गतिमण्वीं प्रयुङ्क्ते इति वाक्यात्। कर्तुं च सुसुखं न कर्मान्तरवद्दुष्करम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥9.2॥ गुह्यतमत्वज्ञापनायोच्यमानस्य सर्वोत्तमत्वमाह -- राजविद्येति।
-इदमुच्यमानं राजविद्या विद्यानां राजा; ब्रह्मविद्यात्मकमित्यर्थः।
-राजगुह्यं गुह्यानां गोप्यानां राजा; विद्यासु मुख्यत्वात् गोप्येषु
-मुख्यत्वात् कस्यापि न वक्तव्यमिति भावः। पवित्रं; परमपावनमित्यर्थः।
-उत्तमं सर्वोत्कृष्टम्। प्रत्यक्षावगमं साक्षात्फलात्मकं;
-दृष्टफलरूपमित्यर्थः। धर्म्यं धर्मोत्पादकं; कर्तुं सुसुखं सुखेन कर्तुं
-योग्यम्; अव्ययं अविनाशि। यद्वा -- अव्ययं कर्तुं स्वसुखं सुसुखं
-परमसुखमित्यर्थः।
+॥9.2॥ गुह्यतमत्वज्ञापनायोच्यमानस्य सर्वोत्तमत्वमाह -- राजविद्येति। इदमुच्यमानं राजविद्या विद्यानां राजा; ब्रह्मविद्यात्मकमित्यर्थः। राजगुह्यं गुह्यानां गोप्यानां राजा; विद्यासु मुख्यत्वात् गोप्येषु मुख्यत्वात् कस्यापि न वक्तव्यमिति भावः। पवित्रं; परमपावनमित्यर्थः। उत्तमं सर्वोत्कृष्टम्। प्रत्यक्षावगमं साक्षात्फलात्मकं; दृष्टफलरूपमित्यर्थः। धर्म्यं धर्मोत्पादकं; कर्तुं सुसुखं सुखेन कर्तुं योग्यम्; अव्ययं अविनाशि। यद्वा -- अव्ययं कर्तुं स्वसुखं सुसुखं परमसुखमित्यर्थः।
 </details>
 </details>
 
@@ -1278,13 +1427,72 @@ Kingly knowledge, kingly secret, hallowed and excellent, this by which the Ruler
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥9.2॥ किंच **-- राजविद्येति।** इदं ज्ञानं राजविद्या विद्यानां राजेति
-राजविद्या च। गुह्यानां राजेति राजगुह्यं विद्यासु गोप्येषु च रहस्यम्।
-अतिश्रेष्ठमित्यर्थः। राजदन्तादित्वादुपसर्जनस्य परत्वम्। राज्ञां विद्या
-राज्ञां गुह्यमितिवा उत्तमं पवित्रमत्यन्तपावनमिदं ज्ञानिनां
-प्रत्यक्षावगमं च प्रत्यक्षः स्पष्टोऽवगमोऽवबोधो यस्य तत्प्रत्यक्षावगमम्।
-दृष्टफलमित्यर्थः। धर्म्यं च धर्मादनपेतं; सर्वधर्मफलत्वात्। कर्तुं सुसुखं
-च। सुखेन कर्तुं शक्यमित्यर्थः। अव्ययमक्षयफलत्वात्।
+॥9.2॥ किंच **-- राजविद्येति।** इदं ज्ञानं राजविद्या विद्यानां राजेति राजविद्या च। गुह्यानां राजेति राजगुह्यं विद्यासु गोप्येषु च रहस्यम्। अतिश्रेष्ठमित्यर्थः। राजदन्तादित्वादुपसर्जनस्य परत्वम्। राज्ञां विद्या राज्ञां गुह्यमितिवा उत्तमं पवित्रमत्यन्तपावनमिदं ज्ञानिनां प्रत्यक्षावगमं च प्रत्यक्षः स्पष्टोऽवगमोऽवबोधो यस्य तत्प्रत्यक्षावगमम्। दृष्टफलमित्यर्थः। धर्म्यं च धर्मादनपेतं; सर्वधर्मफलत्वात्। कर्तुं सुसुखं च। सुखेन कर्तुं शक्यमित्यर्थः। अव्ययमक्षयफलत्वात्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/09_rAja-vidyA-rAja-guhy/02_rAjavidyA_rAjaguh.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+किं च । इदं ज्ञानं राज-विद्या विद्या उपासना विविधा एव भक्तयः तासां राजा । राज-दन्तादित्वाद् पर-निपातः । गुह्यानां राजेति भक्ति-मात्रम् एवातिगुह्यं तस्य बहुविधस्यापि राजा इति अतिगुह्यतमम् । पवित्रम् इदम् इति सर्व-पाप-प्रायश्चित्तत्वात् त्वं पदार्तह्-ज्ञानाच् च सकाशाद् अपि पावित्र्य-करम् । अनेक-जन्म-सहस्र-सञ्चितानां सर्वेषाम् अपि पापानां स्थूल-सूक्ष्मावस्थानां तत्-कारणस्य चाज्ञानस्य च सद्य एवोच्छेदकम् । अतः सर्वोत्तमं पावनम् इदम् एव इति मधुसूदन सरस्वतीपादाः । प्रत्यक्ष एवावगमो ऽनुभवो यस्य तत् ।
+
+भक्तिः परेशानुभवो विरक्तिर् अन्यत्र चैष त्रिक एक-कालः । प्रपद्यमानस्य यथाश्नतः स्युस् तुष्टिः पुष्टिः क्षुद्-अपायो ऽनु-घासम् ॥ [भ्प् ११।२।४२]
+
+इत्य् एकादशोकेत्ः प्रतिपदम् एव भजनानुरूप-भगवद्-अनुभव-लाभात् । धर्म्यं धर्माद् अनपेतं सर्व-धर्माकरणे ऽपि सर्व-धर्म-सिद्धेः -
+
+यथा तरोर् मूल-निषेचनेन तृप्यन्ति तत्-स्कन्ध-भुजोपशाखाः । प्राणोपहाराच् च यथेन्द्रियाणां तथैव सर्वार्हणम् अच्युतेज्या ॥ [भ्प् ४।३१।१४] इति नारदोक्तेः ।
+
+कर्तुं सुसुखम् इति कर्म-ज्ञानादाव् इव नात्र को ऽपि कार-वाङ्-मानस-क्लेशातिशयः श्रवण-कीर्तनादि-भक्तेः श्रोत्रादीन्द्रिय-व्यापार-मात्रत्वात् । अव्ययं कर्म-ज्ञानादिवन् न नश्वरं निर्गुणत्वात् ॥२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+राज-विद्येति । विद्यानां शाण्डिल्य-वैश्वानर-दहरादि-शब्द-पूर्वाणां राजा राज-विद्या । गुह्यानां जीवात्म-याथात्म्यादि-रहस्यानां राजा राज-गुह्यम् इदं भक्ति-रूपं ज्ञानम् । राज-दन्तादित्वाद् उपसर्जनस्य पर-निपातः । तथात्वे प्रतिपादयितुं विशिनष्टि - उत्तमं पवित्रं लिङ्ग-देह-पर्यन्त-सर्व-पाप-प्रशमनात् । यद् उक्तं पाद्मे-
+
+अप्रारब्ध-फलं पापं कूटं बीजं फलोन्मुखम् ।  
+क्रमेणैव प्रलीयन्ते विष्णु-भक्ति-रतात्मनाम् ॥ इति ।
+
+क्रमो ऽत्र पर्ण-शतक-वेधवद् बोध्यः । प्रत्यक्षावगमम् अवगम्यत इत्य् अवगमो विषयः । स यस्मिन् प्रत्यक्षे ऽस्ति श्रवणादिके ऽभ्यस्त्यमाने तस्मिंस् तद्-विषयः पुरुषोत्तमो ऽहम् आविर्भवामि । एवम् आह सूत्रकारः - प्रकाशश् च कर्मण्य् अभ्यासात् इति । धर्म्यं धर्माद् अनपेतं गुरु-शुश्रूषादि-धर्मैर् नित्यं पुष्यमाणम् । श्रुतिश् च आचार्यवान् पुरुषो वेद इत्य् आद्या ।
+
+कर्तुं सुसुखं सुख-साध्यम् । श्रोत्रादि-व्यापार-मात्रत्वात् तुलसी-पात्राम्बु-चुलुक-मात्रोपकरणत्वाच् च । अव्ययम् अविनाशि-मोक्षे ऽपि तस्यानुवृत्तेः । एवं वक्ष्यति भक्त्या माम् अभिजानाति इत्य् आदिना । कर्म-योगादिकं तु नेदृशम् अतो ऽस्य राज-विद्यात्वम् । तत्राहुः राज्ञां विद्या, राज्ञां गुह्यम् इति राज्ञाम् इवोदार-चेतसां कारुणिकानाम् इव दिवम् अपि तुच्छीकुर्वताम् इयः विद्या न तु शीघ्रं पुत्रादि-लिप्सया देवान् अभ्यर्चतां दीन-चेतसां कर्मिणाम् । राजानो हि महारत्नादि-सम्पद् अप्य् अनिह्नुवानाः स्व-मन्त्रं यथातियत्नान् निह्नूयते तथान्यां विद्याम् अनिह्नुवाना मद्-भक्ता एताम् अतियत्नान् निह्नुवीरन्न् इति । समानम् अन्यत् ॥२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/09_rAja-vidyA-rAja-guhy/02_rAjavidyA_rAjaguh.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किंच-राजविद्येति । विद्यानां राजा राजविद्या सर्वाऽविद्यातत्कार्यनाशकत्वात् । तथा राजगुह्यं गुह्यानां राजा तत्तथा सर्वगुह्येषु श्रेष्ठं मदनुग्रहं विना जन्मसहस्रेणापि बहुभिरज्ञातत्वात् । उपसर्जनं पूर्वमित्यनेन विद्याशब्दस्य पूर्वनिपातार्हत्वेऽपि राजदन्तादित्वात्परनिपातः । पवित्रमिदमुत्तमं प्रायश्चित्तान्यपि पापानि नाशयन्त्यतस्तानि पवित्राणि, तथाऽपि यत्किंचिन्नाशितमपि तत्सूक्ष्मरूपेण तिष्ठत्येव यतः पुनः पुरुषस्य पापे प्रवृत्तिर्जायते, इदं तु अनेकजन्मसहस्रसंचितानां पापानां स्थूलसूक्ष्मावस्थानां सर्वेषां निरवशेषेण नाशकमतः सर्वोत्तमं पावनमिदमेव । प्रत्यक्षावगमम् अवगम्यते इत्यवगमो विषयः प्रत्यक्षभूतोऽवगमो विषयो यस्य तत्तथा, भक्तिरूपतापन्नेन ज्ञानेनोपास्यमानोऽहं तदानीमेवोपासितुः प्रत्यक्षतामुपगच्छामीत्यर्थः । ततश्च धर्म्यं धर्मादनपेतं धर्मो हि श्रेयःसाधनम्, इदं तु जन्मान्तरसहस्रेष्वनुष्ठितनिष्कामकर्मलभ्यत्वात्स्वरूपेणापि श्रेयोग्रूपम्, अत्यर्थमत्प्रियत्वेन मद्दर्शनापादकतया परमश्रेयोरूपमत्प्राप्तिसाधनमित्यर्थः । तर्हि दुःसंपाद्यं स्यान्नेत्याह-सुसुखं कर्तुं सद्गुरूपदेशजनितसम्यग्व्यवसायसहकृतकर्मार्पणादिना सुखं यथा स्यात्तथोपादेयमित्यर्थः । एवमप्यव्ययं कर्मकाण्डवत्किचिदङ्गवैगुण्ये सति प्रत्यवायापादकतया स्वरूपतः फलतो वा विनाशि न भवतीत्यव्ययमक्षयं मत्प्राप्तिरूपं फलं साधयित्वाऽपि न क्षीयत इत्यव्ययमिति वाऽर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(राजविद्या राजगुह्यं पवित्रम् इदम् उत्तमम् । प्रत्यक्षावगमं धर्म्यं सुसुखं कर्तुम् अव्ययम् ॥ )
+
+१. यं २. ^कृतां मन्दिरादिना ३. केषाञ्चिदेव ... अपसिद्धान्तः इति अंशोयं गुह्यतमम् इत्येतदनन्तरं विद्यते मूलकोषे
+
+राजेति । राज्ञाम् अश्वपतिजनकादीनाम् । तेषां च गोप्यं पवित्रं पावनं प्रत्यक्षं स्पष्टो ऽवगमो यस्य तद् इदं प्रत्यक्षावगमम् । नैतत्परोक्षम् इत्य् अर्थः । यथा महामेरुज्ञानम् । धर्माद् अनपेतं धर्म्यम् । कर्तुं सुसुखं सुकरम् इत्य् अर्थः । अक्षयफलहेतुत्वाद् अव्ययम् ॥ २ ॥
+
+ये पुनः ---
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+राजविद्या विद्यानां राजा श्रेष्ठम् । अध्यात्मविद्या विद्यानाम् इति हि वक्ष्यति ।  
+राजगुह्यं गुह्यानां राजा अतिगोप्यमिदं तत्त्वं न सुलभतया सर्वैर्ज्ञातुं शक्यम् । इदमुत्तमं पवित्रं पावनानामपि परमपावनम् ।  
+प्रत्यक्षावगमं प्रत्यक्षेण अवगमो यस्य तत् प्रत्यक्षतोऽनुभवितुं शक्यम् ।  
+धर्म्यं धर्मानुगुणम् । कर्तुं सुसुखं सुलभम् । अव्ययं भगवदाराधनादिकर्मवत् नाशरहितं तत् ज्ञानमिति शेषः । एवं ज्ञानमतिगूढमपि ज्ञेयमनुष्ठेयं च वर्तते । निर्मलहृदयैस्साधकैः देहस्थस्येश्वरस्य लीलाविलासो ज्ञायत एव । तेषां तावत् तज्ज्ञानं प्रत्यक्षावगममिति भगवत उपदेशः सर्वेषामादरणीयः हृदयनैर्मल्यसंपादनायेति ज्ञेयम् ॥ २ ॥
+</details>
 
 </details>
 
@@ -1310,37 +1518,57 @@ Kingly knowledge, kingly secret, hallowed and excellent, this by which the Ruler
 
 <details><summary>शङ्करनारायणः</summary>
 
-9.2. This shines among the sciences; (this is) the secret of monarchs;
-it is a supreme purifier, it is comprehensible by immediate perception,
-is righteous, easy to do, and imperishable.
+9.2. This shines among the sciences; (this is) the secret of monarchs; it is a supreme purifier, it is comprehensible by immediate perception, is righteous, easy to do, and imperishable.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-9.2 This is the kingl science, the kingly secret, the supreme purifier,
-realisable by direct intuitional knowledge, according to righteousness,
-very easy to perform and imperishable.
+9.2 This is the kingl science, the kingly secret, the supreme purifier, realisable by direct intuitional knowledge, according to righteousness, very easy to perform and imperishable.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-9.2 राजविद्या the king of sciences; राजगुह्यम् kingly secret; पवित्रम्
-purifier; इदम् this; उत्तमम् highest; प्रत्यक्षावगमम् realisable by direct; intuitional knowledge; धर्म्यम् according to righteousness;
-सुसुखम् very easy; कर्तुम् to perform; अव्ययम् imperishable.Commentary In this verse Lord Krishna eulogies the knowledge of Brahman very highly in order to create a great interest in the spiritual aspirants for attaining It ickly.There is neither blind faith nor faithmongering in this royal science. The truth; the sovereign,secret (the Self or the Absolute) can be directly realised by intuition or immediate perception.
-The science of the Absolute is the most splendid of all sciences. It is the science of sciences. Of sciences the highest; of secrets the most profoun; of purifiers the supreme is this. The knowledge of Brahman is the best purifier. It reduces the roots of all Karmas and all the Karmas themselves which have been stored up in the course of many thousands of births; into ashes in the twinkling of an eye. It destroys Avidya along with its effects. An expiatory act (Prayaschitta) cannot destroy all sins. It removes the effect of a single sin; only to some extent. Even if it is removed the effect of that sin remains in a subtle state in the mind and forces him to do sinful acts in his next birth. But the knowledge of the Self destroys ickly all the sins in their gross and subtle states that are accumulated in the course of several thousands of births along with Avidya; their cause. That is the reason why it is a supreme purifier. The causal body of the Jiva is called MulaAvidya
-(rootignorance). The Avidya or the veil of ignorance that envelops the visible objects of this world is called Sthula Avidya or gross ignorance.The knowledge of the Self is not opposed to Dharma. It is the fruit of all actions done in many births without expectation of fruits.
-Further; the knowledge of the Absolute can very easily be attained. One may think that this knowledge will perish soon as it is easily obtained;
-when its effect is exhausted. It is not so. It is imperishable. It is everlasting. It shines for ever by its own Selfeffulgence. He who has tasted this nectar even once becomes immortal. Therefore the knowledge of the Absolute is certainly worth aciring. You will have to strive very hard to attain it anyhow in this birth; as it is very difficult to get a human birth. Strive hard every moment; for life is uncertain and the prize (final liberation) is great.
+9.2 राजविद्या the king of sciences; राजगुह्यम् kingly secret; पवित्रम् purifier; इदम् this; उत्तमम् highest; प्रत्यक्षावगमम् realisable by direct; intuitional knowledge; धर्म्यम् according to righteousness; सुसुखम् very easy; कर्तुम् to perform; अव्ययम् imperishable.Commentary In this verse Lord Krishna eulogies the knowledge of Brahman very highly in order to create a great interest in the spiritual aspirants for attaining It ickly.There is neither blind faith nor faithmongering in this royal science. The truth; the sovereign,secret (the Self or the Absolute) can be directly realised by intuition or immediate perception. The science of the Absolute is the most splendid of all sciences. It is the science of sciences. Of sciences the highest; of secrets the most profoun; of purifiers the supreme is this. The knowledge of Brahman is the best purifier. It reduces the roots of all Karmas and all the Karmas themselves which have been stored up in the course of many thousands of births; into ashes in the twinkling of an eye. It destroys Avidya along with its effects. An expiatory act (Prayaschitta) cannot destroy all sins. It removes the effect of a single sin; only to some extent. Even if it is removed the effect of that sin remains in a subtle state in the mind and forces him to do sinful acts in his next birth. But the knowledge of the Self destroys ickly all the sins in their gross and subtle states that are accumulated in the course of several thousands of births along with Avidya; their cause. That is the reason why it is a supreme purifier. The causal body of the Jiva is called MulaAvidya (rootignorance). The Avidya or the veil of ignorance that envelops the visible objects of this world is called Sthula Avidya or gross ignorance.The knowledge of the Self is not opposed to Dharma. It is the fruit of all actions done in many births without expectation of fruits. Further; the knowledge of the Absolute can very easily be attained. One may think that this knowledge will perish soon as it is easily obtained; when its effect is exhausted. It is not so. It is imperishable. It is everlasting. It shines for ever by its own Selfeffulgence. He who has tasted this nectar even once becomes immortal. Therefore the knowledge of the Absolute is certainly worth aciring. You will have to strive very hard to attain it anyhow in this birth; as it is very difficult to get a human birth. Strive hard every moment; for life is uncertain and the prize (final liberation) is great.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 This is royal knowledge, the royal secret, supremely holy, directly experienced, righteous, easy to practise and imperishable.
+
+Further: This is etc. This knowledge is royal knowledge, king of knowledges, and the royal secret, the king of secrets, i.e., amongst knowledges and secrets this is the best. The secondary words in these compounds are placed at the end, since they belong to the group of words like ‘Rājadanta’[^sr1]. This (knowledge) is supremely holy, highly sanctifying; directly experienced, i.e., its result is patent; righteous, not deviating from duty, for it includes the fruit of all virtuous acts (prescribed by the Scriptures); easy to practise, possible to perform without effort; and imperishable, for its result is everlasting.
+
+[^sr1]: In ‘Rājavidyā’ and ‘Rājaguhyam’, as the words Vidyā and Guhyam are secondary in import they ought to come first in the compound; yet they are put last as in the word ‘Rājadanta’ (‘the king of teeth’), which normally would be ‘Dantarāja’.
 </details>
 
 <details><summary>Telang</summary>
 
 It is the best means of sanctification. It is imperishable, not opposed to the sacred law. It is to be apprehended directly, and is easy to practise.
+</details>
+
+<details><summary>Ganguli</summary>
+
+This is royal science, a royal mystery, highly cleansing, directly apprehensible, consistent with the sacred laws, easy to practise, (and) imperishable.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of sciences, the highest; of profundities, the deepest; of purifiers, the supreme, is this; realisable by direct perception, endowed with (immense) merit, very easy to perform, and of an imperishable nature.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Kingly Science, kingly Secret, supreme Purifier, this; intuitional, according to righteousness, \*[^195] very easy to perform, imperishable.(2)
+
+[^195]: "*Dharma,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Kingly Science, kingly Secret, supreme Purifier, this, intuitional, according to righteousness, very easy to perform, imperishable. (2)
+
+**राजविद्या= विद्यानाम् राजा** of sciences, the king; (or= **राज्ञां विद्या** of kings, the wisdon) **राजगुह्यं= गुह्यानां राजा** of secrets, the king; **पवित्रम्** purifier; **इदं** this; **उत्तमम्** highest; **प्रत्यक्षावगमं = प्रत्यक्षेण अवगमः यस्य तत्** by direct (intuition), knowledge, whose, that;
+
+**धर्म्ये** righteous; **सुसुखं** very happy; **कर्तुम्** to do; **अव्ययम्**imperishable.
 </details>
 </details>
 
@@ -1351,65 +1579,37 @@ It is the best means of sanctification. It is imperishable, not opposed to the s
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।9.2।। यह सम्पूर्ण विद्याओंका और सम्पूर्ण गोपनीयोंका राजा है। यह अति
-पवित्र तथा अतिश्रेष्ठ है और इसका फल भी प्रत्यक्ष है। यह धर्ममय है,
-अविनाशी है और करनेमें बहुत सुगम है अर्थात् इसको प्राप्त करना बहुत सुगम
-है।
+॥9.2॥ यह सम्पूर्ण विद्याओंका और सम्पूर्ण गोपनीयोंका राजा है। यह अति पवित्र तथा अतिश्रेष्ठ है और इसका फल भी प्रत्यक्ष है। यह धर्ममय है, अविनाशी है और करनेमें बहुत सुगम है अर्थात् इसको प्राप्त करना बहुत सुगम है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।9.2।।***व्याख्या--'*राजविद्या'--**यह विज्ञानसहित ज्ञान सम्पूर्ण
-विद्याओंका राजा है; क्योंकि इसको ठीक तरहसे जान लेनेके बाद कुछ भी जानना
-बाकी नहीं रहता। भगवान्ने सातवें अध्यायके आरम्भमें कहा है कि 'मेरे
-समग्ररूपको जाननेके बाद जानना कुछ बाकी नहीं रहता। ' पन्द्रहवें अध्यायके
-अन्तमें कहा है कि 'जो असम्मूढ़ पुरुष मेरेको क्षरसे अतीत और अक्षरसे उत्तम
-जानता है, वह सर्ववित् हो जाता है अर्थात् उसको जानना कुछ बाकी नहीं रहता',
-इससे ऐसा मालूम होता है कि भगवान्के सगुण-निर्गुण, साकार-निराकार,
-व्यक्त-अव्यक्त आदि जितने स्वरूप हैं, उन सब स्वरूपोंमें भगवान्के
-सगुण-साकार स्वरूपकी बहुत विशेष महिमा है।
+॥9.2॥***व्याख्या--'*राजविद्या'--**यह विज्ञानसहित ज्ञान सम्पूर्ण विद्याओंका राजा है; क्योंकि इसको ठीक तरहसे जान लेनेके बाद कुछ भी जानना बाकी नहीं रहता। भगवान्ने सातवें अध्यायके आरम्भमें कहा है कि 'मेरे समग्ररूपको जाननेके बाद जानना कुछ बाकी नहीं रहता। ' पन्द्रहवें अध्यायके अन्तमें कहा है कि 'जो असम्मूढ़ पुरुष मेरेको क्षरसे अतीत और अक्षरसे उत्तम जानता है, वह सर्ववित् हो जाता है अर्थात् उसको जानना कुछ बाकी नहीं रहता', इससे ऐसा मालूम होता है कि भगवान्के सगुण-निर्गुण, साकार-निराकार, व्यक्त-अव्यक्त आदि जितने स्वरूप हैं, उन सब स्वरूपोंमें भगवान्के सगुण-साकार स्वरूपकी बहुत विशेष महिमा है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।9.2।। धर्म शब्द का प्रचलित अर्थ यह है कि सप्ताह के किसी विशेष दिन;
-निर्धारित समय के लिए देवालय में जाकर व्रत पालन तथा पूजा करना आदि। इस
-दृष्टि से वेदान्त कोई धर्म नहीं है परन्तु आदर्श जीवन जीने की कला को धर्म
-समझने पर वेदान्त सर्वश्रेष्ठ धर्म है; क्योंकि उसमें आदर्श जीवन का
-वैज्ञानिक विश्लेषण एवं विवेचन किया गया है। राजविद्या; राजगुह्य; पवित्र
-और उत्तम कहकर भगवान् श्रीकृष्ण उसकी प्रशंसा करते हैं। कोई ज्ञान;
-राजविद्या और गुह्यतम तथा परम पवित्र होते हुए भी यदि अनुभव ग्राह्य नहीं
-है; तो उसका कोई उपयोग नहीं हो सकता। परन्तु इस ज्ञान में यह दोष नहीं है;
-क्योंकि यह प्रत्यक्षावगमम् अर्थात् इसका आत्मरूप में साक्षात् अनुभव किया
-जा सकता है। इसी प्रकार; यह ज्ञान र्धम्य अर्थात् धर्म के अनुकूल है;
-धर्मयुक्त है। धर्म शब्द का अर्थ अनेक स्थलों पर बताया जा चुका है।
-आत्मचैतन्य के अभाव में मनुष्य स्थूल और सूक्ष्मरूप जड़तत्त्वों का समूह
-मात्र है; जो स्वयं कोई भी कार्य करने में समर्थ नहीं है। यह
-चेतनतत्त्वआत्मा ही मनुष्य का वास्तविक धर्म है; स्वरूप है। भगवान् यहाँ जो
-ज्ञान प्रदान करने वाले हैं; वह न भौतिक विज्ञान है और न मनोविज्ञान किन्तु
-वह आत्मज्ञान अर्थात् मनुष्य के स्वस्वरूप का ज्ञान है। सुसुखं कर्तुम् धर्म
-कोई बाह्य जगत् में की जाने वाली क्रिया नहीं; वरन् आत्मिक उन्नति का मार्ग
-है; जिसका अनुसरण प्रत्येक व्यक्ति स्वयं ही करता है। यदि प्रस्तुत ज्ञान
-को प्राप्त करना अत्यन्त कठिन हो; तो उसमें किसी की प्रवृत्ति न होने से
-उसकी विद्यमानता व्यर्थ ही होगी। वैज्ञानिकों की इस घोषणा से कि मंगलग्रह
-पर सोने का अक्षय भण्डार वितरण के लिए उपलब्ध है; देश की दरिद्रता दूर नहीं
-होती भगवान् इस ज्ञान के कठिन होने के भय को साधक के मन से निवृत्त करने के
-लिए कहते हैं कि यह करने में अत्यन्त सरल है। लगनशील और योग्य विद्यार्थी
-के लिये चित्तशुद्धि और उसके द्वारा ज्ञान से लक्ष्यप्राप्ति करना अत्यन्त
-सरल कार्य है। करने में सरल होते हुए भी यदि इस ज्ञान का फल अनित्य और
-विनाशी हो; तो कोई भी बुद्धिमान पुरुष उसकी प्राप्ति के लिए प्रयत्न नहीं
-करेगा। किन्तु स्वयं भगवान् प्रमाणित करते हैं कि इस ज्ञान का फल अव्यय है
-आत्म साक्षात्कार का अर्थ है; स्वयं अनादिअनन्त आत्मा ही बन जाना; जो इस
-आभासिक दृश्यमान जगत् का एकमेव अद्वितीय अधिष्ठान है। इसलिए कहा गया है कि
-यह ज्ञान अव्यय है। ज्ञान के साधकों के विपरीत; जो लोग इस नित्य वस्तु के
-लिए प्रयत्न नहीं करते; उनके विषय में कहते हैं --
+॥9.2॥ धर्म शब्द का प्रचलित अर्थ यह है कि सप्ताह के किसी विशेष दिन; निर्धारित समय के लिए देवालय में जाकर व्रत पालन तथा पूजा करना आदि। इस दृष्टि से वेदान्त कोई धर्म नहीं है परन्तु आदर्श जीवन जीने की कला को धर्म समझने पर वेदान्त सर्वश्रेष्ठ धर्म है; क्योंकि उसमें आदर्श जीवन का वैज्ञानिक विश्लेषण एवं विवेचन किया गया है। राजविद्या; राजगुह्य; पवित्र और उत्तम कहकर भगवान् श्रीकृष्ण उसकी प्रशंसा करते हैं। कोई ज्ञान; राजविद्या और गुह्यतम तथा परम पवित्र होते हुए भी यदि अनुभव ग्राह्य नहीं है; तो उसका कोई उपयोग नहीं हो सकता। परन्तु इस ज्ञान में यह दोष नहीं है; क्योंकि यह प्रत्यक्षावगमम् अर्थात् इसका आत्मरूप में साक्षात् अनुभव किया जा सकता है। इसी प्रकार; यह ज्ञान र्धम्य अर्थात् धर्म के अनुकूल है; धर्मयुक्त है। धर्म शब्द का अर्थ अनेक स्थलों पर बताया जा चुका है। आत्मचैतन्य के अभाव में मनुष्य स्थूल और सूक्ष्मरूप जड़तत्त्वों का समूह मात्र है; जो स्वयं कोई भी कार्य करने में समर्थ नहीं है। यह चेतनतत्त्वआत्मा ही मनुष्य का वास्तविक धर्म है; स्वरूप है। भगवान् यहाँ जो ज्ञान प्रदान करने वाले हैं; वह न भौतिक विज्ञान है और न मनोविज्ञान किन्तु वह आत्मज्ञान अर्थात् मनुष्य के स्वस्वरूप का ज्ञान है। सुसुखं कर्तुम् धर्म कोई बाह्य जगत् में की जाने वाली क्रिया नहीं; वरन् आत्मिक उन्नति का मार्ग है; जिसका अनुसरण प्रत्येक व्यक्ति स्वयं ही करता है। यदि प्रस्तुत ज्ञान को प्राप्त करना अत्यन्त कठिन हो; तो उसमें किसी की प्रवृत्ति न होने से उसकी विद्यमानता व्यर्थ ही होगी। वैज्ञानिकों की इस घोषणा से कि मंगलग्रह पर सोने का अक्षय भण्डार वितरण के लिए उपलब्ध है; देश की दरिद्रता दूर नहीं होती भगवान् इस ज्ञान के कठिन होने के भय को साधक के मन से निवृत्त करने के लिए कहते हैं कि यह करने में अत्यन्त सरल है। लगनशील और योग्य विद्यार्थी के लिये चित्तशुद्धि और उसके द्वारा ज्ञान से लक्ष्यप्राप्ति करना अत्यन्त सरल कार्य है। करने में सरल होते हुए भी यदि इस ज्ञान का फल अनित्य और विनाशी हो; तो कोई भी बुद्धिमान पुरुष उसकी प्राप्ति के लिए प्रयत्न नहीं करेगा। किन्तु स्वयं भगवान् प्रमाणित करते हैं कि इस ज्ञान का फल अव्यय है आत्म साक्षात्कार का अर्थ है; स्वयं अनादिअनन्त आत्मा ही बन जाना; जो इस आभासिक दृश्यमान जगत् का एकमेव अद्वितीय अधिष्ठान है। इसलिए कहा गया है कि यह ज्ञान अव्यय है। ज्ञान के साधकों के विपरीत; जो लोग इस नित्य वस्तु के लिए प्रयत्न नहीं करते; उनके विषय में कहते हैं --
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।9.2।। यह ज्ञान राजविद्या (विद्याओं का राजा) और राजगुह्य (सब गुह्यों
-अर्थात् रहस्यों का राजा) एवं पवित्र, उत्तम, प्रत्यक्ष ज्ञानवाला और
-धर्मयुक्त है, तथा करने में सरल और अव्यय है।।
+॥9.2॥ यह ज्ञान राजविद्या (विद्याओं का राजा) और राजगुह्य (सब गुह्यों अर्थात् रहस्यों का राजा) एवं पवित्र, उत्तम, प्रत्यक्ष ज्ञानवाला और धर्मयुक्त है, तथा करने में सरल और अव्यय है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+यह विज्ञानसहित ज्ञान सब विद्याओंका राजा, सब गोपनीयोंका राजा, अति पवित्र, अति उत्तम, प्रत्यक्ष फलवाला, धर्मयुक्त, साधन करनेमें बड़ा सुगम[७] और अविनाशी है॥२॥  
+सम्बन्ध—जब विज्ञानसहित ज्ञानकी इतनी महिमा है और इसका साधन भी इतना सुगम है तो फिर सभी मनुष्य इसे धारण क्यों नहीं करते? इस जिज्ञासापर अश्रद्धाको ही इसमें प्रधान कारण दिखलानेके लिये भगवान् अब इसपर श्रद्धा न करनेवाले मनुष्योंकी निन्दा करते हैं—
+
+[७]:जिसका कभी अभाव नहीं होता, उस अविनाशी आत्माको ‘सत्’ कहते हैं और नाशवान् अनित्य वस्तुमात्रका नाम ‘असत्’ है। इन्हीं दोनोंको गीताके पंद्रहवें अध्यायमें ‘अक्षर’ और ‘क्षर’ पुरुषके नामसे कहा गया है। ये दोनों ही भगवान्से अभिन्न हैं, इसलिये भगवान्ने सत् और असत्को अपना स्वरूप कहा है।
+
+[७]:यहाँ भगवान्के कहनेका यह अभिप्राय है कि मेरे भक्तका क्रमशः उत्थान ही होता रहता है, पतन नहीं होता। अर्थात् वह न तो अपनी स्थितिसे कभी गिरता है और न उसको नीच योनि या नरकादिकी प्राप्तिरूप दुर्गतिकी प्राप्ति होती है; वह पूर्व कथनके अनुसार क्रमशः दुर्गुण-दुराचारोंसे सर्वथा रहित होकर शीघ्र ही धर्मात्मा बन जाता है और परम शान्तिको प्राप्त हो जाता है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥9.2॥ यह विद्या सबसे श्रेष्ठ है, सबसे श्रेष्ठ रहस्य है, उत्तम से भी उत्तम और पवित्र है, सामने ही दिखने वाली है (टेढी नहीं है), न्याय और अच्छाई से भरी है, अव्यय है और आसानी से इसका पालन किया जा सकता है ।
 </details>
 </details>
 

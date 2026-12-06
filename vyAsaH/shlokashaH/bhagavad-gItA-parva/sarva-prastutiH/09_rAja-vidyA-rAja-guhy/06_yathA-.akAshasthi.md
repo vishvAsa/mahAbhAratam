@@ -16,7 +16,7 @@ title = "06 यथाऽऽकाशस्थितो नित्यम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/06_yathA-.akAshasthi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यथाऽऽकाशस्थितो नित्यं वायुः सर्वत्रगो महान्।  
 तथा सर्वाणि भूतानि मत्स्थानीत्युपधारय॥9.6॥
@@ -33,6 +33,7 @@ title = "06 यथाऽऽकाशस्थितो नित्यम्"
 ॥9.6॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "**यथाकाशस्थित**" इति श्लोके स्वस्मिन् सर्व-भूत-स्थितेर् आकाशे वायु-स्थितिर् दृष्टान्त इति केचिद् आहुः;  
@@ -45,6 +46,7 @@ title = "06 यथाऽऽकाशस्थितो नित्यम्"
 स तु वायुर् निरालम्बनो मद्-आयत्त-स्थितिर् इत्य् अवश्याभ्युपगमनीयो मयैव धृत इति विज्ञायते;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The 'powerful air' remains and moves everywhere in the ether (Akasa) without any perceivable support. So it has necessarily got to be admitted that the powerful air is dependent on Me for its existence and is being upheld by Me alone.
@@ -62,6 +64,7 @@ The 'powerful air' remains and moves everywhere in the ether (Akasa) without any
 **तथा** एव **सर्वाणि भूतानि** तैर् अदृष्टे मयि स्थितानि मयैव धृतानि -- **इत्य् उपधारय।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Even so know that all entities abide in Me, who am invisible to them, and that they are upheld by Me alone.
@@ -81,6 +84,7 @@ Even so know that all entities abide in Me, who am invisible to them, and that t
 इति विष्णोर् अनन्य-साधारणानि महाश्चर्याणीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The knowers of the Veda declare thus: 'The origin of clouds, the waters of the ocean remaining within bounds, the phases of the moon, the strong movements of the gale, the flash of lightning and the movements of the sun - all these are marvellous manifestations of the power of Visnu.' The meaning is that they are all the marvellous miracles which are unie to Visnu.
@@ -111,6 +115,7 @@ The knowers of the Veda declare thus: 'The origin of clouds, the waters of the o
 इत्यादिका।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Srutis and other texts also declare likewise: 'Verily, O Gargi, at the ;nd of that Imperishable One, the sun and the moon stand apart' (Br. U., 3.8.9, and 'Through the fear of Him the wind blows, through the fear of Him the sun rises, through the fear of Him Agni and Indra perform their duties' (Tai. U., 2.8.1).
@@ -126,6 +131,7 @@ The Srutis and other texts also declare likewise: 'Verily, O Gargi, at the ;nd o
 सकलेतर-निरपेक्षस्य भगवतः सङ्कल्पात् सर्वेषां स्थितिः प्रवृत्तिश् चोक्ता; तथा तत्-सङ्कल्पाद् एव सर्वेषाम् उत्पत्ति-प्रलयावपीत्य् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It has been declared that the existence and acts of all beings originate by the will of the Lord, who is independent of all others. Now Sri Krsna declares that the origin and dissolution of all entities also are due to His will only:
@@ -136,6 +142,26 @@ It has been declared that the existence and acts of all beings originate by the 
 <details><summary>Govindacharya</summary>
 
 'Know, that like unto the mighty air, suspended in space and moving everywhere, all things are supported in Me.'
+
+'As in the supportless space, the mighty air rests and moves everywhere.' This means that the air is so held in the propless vault of space by My power; that is, it is so held by Myself.
+
+Hence know that all things are in Me, Myself being Unseen.
+
+The Veda-wise declare thus:—
+
+'The genesis of the clouds, the massing (of the waters) in the seas, the phases of the moon and the waftings of the winds, the flashings of the lighting, and the movements of the Sun, are all the marvellous miracles of Vishṇu.'[^gov_9_6_1]
+
+[^gov_9_6_1]: (Meghodayas sāgara-sannivṛittirindor-vibhāgas sphuritāni vāyoḥ etc).
+
+The Śrutis also declare likewise:—
+
+'By the command of this Imperishable alone, the Sun and the Moon are kept supported in their places.'[^gov_9_6_2] 'By His fear, the wind blows; by fear, the Sun rises; by His fear also, the fire and Indra etc.'[^gov_9_6_3]
+
+[^gov_9_6_2]: Bṛi: Upº: V-8-9 (Etasya vā aksharasya praśāsane Gārgi sūryāchandramasau vidhṛitau tishṭhataḥ).
+
+[^gov_9_6_3]: Tait: Up: ii-8-1 (Bhīshāzsmād vātaḥ pavate, bhīshodeti sūryaḥ etc).
+
+That by the fiat of Bhagavān's (God's) unaided will alone, that all things live and move has thus been declared. That, likewise, the origin and the dissolution of things also is due to His will is next declared:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -515,7 +541,7 @@ The example of Vayu shows that just as birds etc which are having a soul inside 
 move around in Akasha, in the same way even Vayu is able to move around is the bhaava.
 
 यथा आहुः वेदविदः- 'मेघोदयः सागरसन्निवृत्तिरिन्दोर्विभागा: स्फुरितानि वायोः। विद्युद्विभङ्गो गतिरुष्णरश्मे:  
-विष्णोर्विचित्राः प्रभवन्ति मायाः ।।' (?) इति । विष्णोः अनन्यसाधारणानि महाश्च  
+विष्णोर्विचित्राः प्रभवन्ति मायाः ॥' (?) इति । विष्णोः अनन्यसाधारणानि महाश्च  
 र्याणि इत्यर्थः । श्रुतिः अपि - 'एतस्य वा  
 अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः' (बृ. उ. 3-8-9) 'भीषास्माद्वातः पवते । भीषोदेति सूर्यः ।  
 भीषास्मादग्निश्चे  
@@ -540,6 +566,13 @@ There are so many wonderful things happening around us which are not perceivable
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Understand this (Bhagavaan Sri-Krishna is telling Arjuna) - just as the powerful element Air, moving all over, is ever abiding in the Sky (air abiding in the sky, which is another element like air and without any support), so also, all these beings abide in Me.
+
+(The most powerful Air moves around everywhere in Ether – Aakaasa, without any support. Both Air, Ether and all Pancha-Bhuuthas, are subservient to Bhagavaan Sri-Krishna, for their very existence. The SRuthi-s declare so, in BRuhadhaaraNyaka-Upanishath 3-8-9 that the Sun and the Moon are staying apart by Order of the Supreme Lord, Akshara. Likewise in Thaiththiriiya-Upanishat 2-8-1, says that “Only out of fear of the Supreme Lord Sriman-Narayana, the Wind blows, the Sun rises, Agni, Indhra and Yama do their duty…. “एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठत ..“ & “भीषा ऽस्माद् वातः पवते । भीषोदेति सूर्यः । भीषा ऽस्माद् अग्निश् चेन्द्रश् च । मृत्युर् धावति पञ्चम इति ।“).
+</details>
 </details>
 
 </div>
@@ -550,130 +583,93 @@ Sloka
 <details><summary>शङ्करः</summary>
 
 ॥9.6॥ --,**यथा** लोके **आकाश-स्थितः** आकाशे स्थितः **नित्यं** सदा **वायुः** सर्वत्र गच्छतीति **  
-सर्व-त्रगः महान्** परिमाणतः; **तथा** आकाशवत् सर्व-गते मयि असंश्लेषेणैव स्थितानि इत्य्-एवम् **उपधारय** विजानीहि॥  
-एवं वायुः आकाशे इव मयि स्थितानि सर्व-भूतानि स्थिति-काले तानि --,
-</details>
+सर्व-त्रगः महान्** परिमाणतः; **तथा** आकाशवत् सर्व-गते मयि असंश्लेषेणैव स्थितानि इत्य्-एवम् **उपधारय** विजानीहि॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.6॥ --,**यथा** लोके **आकाशस्थितः** आकाशे स्थितः **नित्यं** सदा **वायुः** सर्वत्र गच्छतीति **सर्वत्रगः महान्** परिमाणतः; **तथा** आकाशवत् सर्वगते मयि असंश्लेषेणैव स्थितानि इत्येवम् **उपधारय** विजानीहि॥  
-एवं वायुः आकाशे इव मयि स्थितानि सर्वभूतानि स्थितिकाले तानि --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.6 Upadharaya, understand; iti, thus; that yatha, just as; in the
-world, the mahan, voluminous-in dimension; vayuh, wind; sarvatragah,
-moving everywhere; is nityam, ever; \[During creation, continuance and
-dissolution\] akasa-sthitah, present in space; tatha, similarly;
-(sarvani, all; bhutani, beings; matsthani,) abide in Me who am
-omnipresent like space-abide certainly without any contact.
+9.6 Upadharaya, understand; iti, thus; that yatha, just as; in the world, the mahan, voluminous-in dimension; vayuh, wind; sarvatragah, moving everywhere; is nityam, ever; \[During creation, continuance and dissolution\] akasa-sthitah, present in space; tatha, similarly; (sarvani, all; bhutani, beings; matsthani,) abide in Me who am omnipresent like space-abide certainly without any contact.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.6॥ उपर्युक्त दो श्लोकोंद्वारा कहे हुए अर्थको दृष्टान्तसे सिद्ध करते
-हुए कहते हैं --, लोकमें जैसे ( यह प्रसिद्ध है ) सब जगह विचरनेवाला
-परमाणमें अति महान् वायु सदा आकाशमें ही स्थित है; वैसे ही आकाशके समान
-सर्वत्र परिपूर्ण मुझ परमात्मामें समस्त भूत निर्लिप्तभावसे स्थित हैं; ऐसा
-तू जान।
+॥9.6॥ उपर्युक्त दो श्लोकोंद्वारा कहे हुए अर्थको दृष्टान्तसे सिद्ध करते हुए कहते हैं --, लोकमें जैसे ( यह प्रसिद्ध है ) सब जगह विचरनेवाला परमाणमें अति महान् वायु सदा आकाशमें ही स्थित है; वैसे ही आकाशके समान सर्वत्र परिपूर्ण मुझ परमात्मामें समस्त भूत निर्लिप्तभावसे स्थित हैं; ऐसा तू जान।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.6॥ सृष्टि-स्थिति-संहाराणाम् असङ्गात्माधारत्वं-मया ततम् इदम्
-इत्यादि-श्लोक-द्वयेनोक्तोऽर्थस्तं दृष्टान्तेनोपपादयन्नादौ दृष्टान्तमाहेति
-योजना।  
-सदेत्युत्पत्ति-स्थिति-संहार-कालो गृह्यते।  
-आकाशादेर् महतो ऽन्याधारत्वं
-कथम् इत्य् आशङ्क्याह -- **महान् इति।** यथा सर्व-गामित्वात् परिमाणतो
-महान्वायुर् आकाशे सदा तिष्ठति तथा काशादीनि महान्त्यपि सर्वाणि
-भूतान्याकाश-कल्पे पूर्णे प्रतीच्य-सङ्गे  
-परस्मिन्नात्मनि संश्लेषम् अन्तरेण
-स्थितानीत्यर्थः।
+॥9.6॥ सृष्टि-स्थिति-संहाराणाम् असङ्गात्माधारत्वं-मया ततम् इदम् इत्यादि-श्लोक-द्वयेनोक्तोऽर्थस्तं दृष्टान्तेनोपपादयन्नादौ दृष्टान्तमाहेति योजना। सदेत्युत्पत्ति-स्थिति-संहार-कालो गृह्यते। आकाशादेर् महतो ऽन्याधारत्वं कथम् इत्य् आशङ्क्याह -- **महान् इति।** यथा सर्व-गामित्वात् परिमाणतो महान्वायुर् आकाशे सदा तिष्ठति तथा काशादीनि महान्त्यपि सर्वाणि भूतान्याकाश-कल्पे पूर्णे प्रतीच्य-सङ्गे  
+परस्मिन्नात्मनि संश्लेषम् अन्तरेण स्थितानीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु उलगिल् आगासत्तिल् इरुक्कुम् मिगप् पॆरिय वायुवाऩदु ऎङ्गुम् ऎप्पॊऴुदुम् निऱैन्दिरुक्किऱदो अव्वाऱु आगासम् पोल् ऎङ्गुम् निऱैन्दिरुक्कुम् ऎऩ्ऩिडत्तिल् ऎल्ला पूदङ्गळुम् ऒट् टामल् निलैबॆऱ्ऱिरुक्किऩ्ऱऩ ऎऩ्ऱु अऱि।
+
+</details>
+
+</details>
+
+  
+एवं वायुः आकाशे इव मयि स्थितानि सर्व-भूतानि स्थिति-काले तानि --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु, आगासत्तिल् वायु ऒट्टामल् इरुप्पदु पोल् ऎऩ्ऩि टत्तिल् ऎल्लाप्पिराणिगळुम् स्तिदि कालत्तिल् निलैबॆऱ्ऱिरुक्कुम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.6॥ श्लोक-द्वयोक्ते ऽर्थे दृष्टान्तम् आह -- **यथेति।** यथा लोके आकाशे
-स्थितो नित्यं सदा वायुः सर्वत्रगः परिमाणतश्च महान्; तथा सर्वाणि भूतानि
-सर्वगते मयि असंश्लेषेणैव स्थिता-नीत्य् एवम् उपधारयेति प्राञ्चः।
-किं तद् ब्रह्मेति प्रश्नस्योत्तरमुक्तं अक्षरं परमं ब्रह्मेति।  
-अक्षर-संज्ञं
-शुद्धस्त्वं-पदार्थएव निरुपाधिकं ब्रह्मेत्युक्तम्।  
-तत्र निरुपाधिकं ब्रह्म
-श्लोक-द्वयेन व्याख्यातम्।  
-इदानीं तस्याक्षराख्येन जीवेनाभेदं सदृष्टान्तम् आह
--- **यथेति।** वायुः सूत्रात्मावायुर् वै गोतम तत्सूत्रम् इति श्रुतेः।
-सर्वत्रगतिसमष्टि-लिङ्गत्वात् तस्य सर्वगतत्वम्।  
-महान् इति
-बाह्य-वायु-व्यावृत्त्य्-अर्थम्।  
-स यथा आकाश-स्थितः अव्याकृताकाशे स्व-कारणे
-स्थितः।  
+॥9.6॥ श्लोक-द्वयोक्ते ऽर्थे दृष्टान्तम् आह -- **यथेति।** यथा लोके आकाशे स्थितो नित्यं सदा वायुः सर्वत्रगः परिमाणतश्च महान्; तथा सर्वाणि भूतानि सर्वगते मयि असंश्लेषेणैव स्थिता-नीत्य् एवम् उपधारयेति प्राञ्चः। किं तद् ब्रह्मेति प्रश्नस्योत्तरमुक्तं अक्षरं परमं ब्रह्मेति।  
+अक्षर-संज्ञं शुद्धस्त्वं-पदार्थएव निरुपाधिकं ब्रह्मेत्युक्तम्।  
+तत्र निरुपाधिकं ब्रह्म श्लोक-द्वयेन व्याख्यातम्।  
+इदानीं तस्याक्षराख्येन जीवेनाभेदं सदृष्टान्तम् आह -- **यथेति।** वायुः सूत्रात्मावायुर् वै गोतम तत्सूत्रम् इति श्रुतेः। सर्वत्रगतिसमष्टि-लिङ्गत्वात् तस्य सर्वगतत्वम्।  
+महान् इति बाह्य-वायु-व्यावृत्त्य्-अर्थम्।  
+स यथा आकाश-स्थितः अव्याकृताकाशे स्व-कारणे स्थितः।  
 नित्यम् इति काल-त्रये ऽपि तस्याकाश-संबन्ध उक्तः।  
-सर्वाणि
-भूतान्य् उपाधि-निष्कृष्टत्वं-पदार्थरूपी चेतन-वर्गः।  
-बहुत्वं लोकाभिप्रायेण।
-यथा कार्यं सर्वम् उत्पत्तेः प्राक् नाशाद् ऊर्ध्वं मध्ये च स्व-कारण एवाभेदेन
-तिष्ठति; एवं सर्वो ऽपि जीव-वर्ग उपाध्य्-उत्पत्तेः प्राक् तन् नाशाद् ऊर्ध्वं
-मध्ये वा घटाकाशो महाकाशाद् इव परस्माद् ब्रह्मणः काल-त्रये ऽपि नातिरिच्यत
-इत्य् अर्थः।  
-एतेन जीव-ब्रह्माभेद-कथनेन स्वभावो ऽध्यात्ममुच्यते इति
-यत् प्राग् उक्तं ब्रह्मैव जीव इति तद् विवृतम्।
+सर्वाणि भूतान्य् उपाधि-निष्कृष्टत्वं-पदार्थरूपी चेतन-वर्गः।  
+बहुत्वं लोकाभिप्रायेण। यथा कार्यं सर्वम् उत्पत्तेः प्राक् नाशाद् ऊर्ध्वं मध्ये च स्व-कारण एवाभेदेन तिष्ठति; एवं सर्वो ऽपि जीव-वर्ग उपाध्य्-उत्पत्तेः प्राक् तन् नाशाद् ऊर्ध्वं मध्ये वा घटाकाशो महाकाशाद् इव परस्माद् ब्रह्मणः काल-त्रये ऽपि नातिरिच्यत इत्य् अर्थः।  
+एतेन जीव-ब्रह्माभेद-कथनेन स्वभावो ऽध्यात्ममुच्यते इति यत् प्राग् उक्तं ब्रह्मैव जीव इति तद् विवृतम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.6॥ सर्वसङ्गिविवर्जिते ऽपि सर्वाणि भूतानि स्थितानीत्य् उक्तं श्लोक-द्वयेन
-तत्र दृष्टान्तम् आह।  
-यथा लोके वायुः सर्वत्र गच्छतीति सर्वत्रगः परिमाणतो
-महान्।  
+॥9.6॥ सर्वसङ्गिविवर्जिते ऽपि सर्वाणि भूतानि स्थितानीत्य् उक्तं श्लोक-द्वयेन तत्र दृष्टान्तम् आह।  
+यथा लोके वायुः सर्वत्र गच्छतीति सर्वत्रगः परिमाणतो महान्।  
 एवं-भूतो ऽपि नित्यं सदा आकाशोऽसङ्गिनि तिष्ठतीति आकाशस्थः।  
-तथा
-सर्वाणि महान्ति सूक्ष्माणि च मयि असङ्गिनि स्थितानीत्य् उपधारय निश्चयेन
-जानिहि।  
-युत्तु किं तद् ब्रह्मेति प्रश्नस्योत्तरमुक्तं; अक्षरं परमं
-ब्रह्मैत्यक्षर-संज्ञः शुद्धस्त्वं-पदार्थ एव निरुपाधिकं ब्रह्मेत्युक्तं;
-तत्रानिरुपपाधिकं सर्वत्रगः।  
+तथा सर्वाणि महान्ति सूक्ष्माणि च मयि असङ्गिनि स्थितानीत्य् उपधारय निश्चयेन जानिहि।  
+युत्तु किं तद् ब्रह्मेति प्रश्नस्योत्तरमुक्तं; अक्षरं परमं ब्रह्मैत्यक्षर-संज्ञः शुद्धस्त्वं-पदार्थ एव निरुपाधिकं ब्रह्मेत्युक्तं; तत्रानिरुपपाधिकं सर्वत्रगः।  
 महानित्यनेन बाह्य-वायोर् व्यावृत्तिः।  
-स यथा
-नित्यं काल-त्रयेऽप्युत्पत्तेः प्राक्; नाशाद् ऊर्ध्वं मध्ये च स्व-कारणे
-आकाशो ऽव्याकृते अभेदेन तिष्ठति तथा सर्वाणि भूतानि
-उपाधि-निष्कृष्टत्वं-पदार्थरुपी चेतन-वर्गः।  
+स यथा नित्यं काल-त्रयेऽप्युत्पत्तेः प्राक्; नाशाद् ऊर्ध्वं मध्ये च स्व-कारणे आकाशो ऽव्याकृते अभेदेन तिष्ठति तथा सर्वाणि भूतानि उपाधि-निष्कृष्टत्वं-पदार्थरुपी चेतन-वर्गः।  
 बहुत्वं लोकाभिप्रायेण।  
-एतेन
-जीव-ब्रह्माभेद-कथनेन स्वभावो ऽध्यात्ममुच्यत इति प्राग्-उक्तं ब्रह्मैव जीव इति
-विवृतमित्यन्ये।  
-तत्रेदं वक्तव्यं निरुपाधिकस्याक्षरस्य
-पर-ब्रह्मणस् तत्त्वं-पद-लक्ष्यत्वेनोभय-पद-लक्ष्त्वात्
-त्वं-पद-लक्ष्यत्व-बोधकोपपदादेर् अभावच् च शुद्धः  
-त्वं-पदार्थ एवेत्याद्य्-असंगतं
-तत्रेत्यादिना विभागोऽप्यनुपपन्नः।  
-मत्स्थानि सर्व-भूतानीत्यस्य पूर्वम् अपि
-विद्यमानत्वात्।  
-सर्वाणि भूतानीत्यस्योपाधिनिष्कृष्टत्वं-पदार्थरूपी
-चेतन-वर्ग इति व्याख्यानम् अप्य् असंगतम्।  
-पूर्वोत्तर-श्लोकेषु सर्व-भूतानीत्यस्य
-स्थावर-जंगमपरत्वेनात्रैवं-परत्वे ऽसङ्गततायाः स्पष्टत्वात्।  
-एवं सर्वो ऽपि
-जीव-वर्ग इत स्व-ग्रन्थ-विरोधाच् च।  
-एतेन नन्व् एवं जीवस्य उपाधिर् अहतिस्यैव
-ब्रह्माणि लयश् चेद् उपाधेः का गतिर् इत्य् आशङ्क्याह सर्वेतीति प्रत्युक्तम् इति
-दिक्।
+एतेन जीव-ब्रह्माभेद-कथनेन स्वभावो ऽध्यात्ममुच्यत इति प्राग्-उक्तं ब्रह्मैव जीव इति विवृतमित्यन्ये।  
+तत्रेदं वक्तव्यं निरुपाधिकस्याक्षरस्य पर-ब्रह्मणस् तत्त्वं-पद-लक्ष्यत्वेनोभय-पद-लक्ष्त्वात् त्वं-पद-लक्ष्यत्व-बोधकोपपदादेर् अभावच् च शुद्धः  
+त्वं-पदार्थ एवेत्याद्य्-असंगतं तत्रेत्यादिना विभागोऽप्यनुपपन्नः।  
+मत्स्थानि सर्व-भूतानीत्यस्य पूर्वम् अपि विद्यमानत्वात्।  
+सर्वाणि भूतानीत्यस्योपाधिनिष्कृष्टत्वं-पदार्थरूपी चेतन-वर्ग इति व्याख्यानम् अप्य् असंगतम्।  
+पूर्वोत्तर-श्लोकेषु सर्व-भूतानीत्यस्य स्थावर-जंगमपरत्वेनात्रैवं-परत्वे ऽसङ्गततायाः स्पष्टत्वात्।  
+एवं सर्वो ऽपि जीव-वर्ग इत स्व-ग्रन्थ-विरोधाच् च।  
+एतेन नन्व् एवं जीवस्य उपाधिर् अहतिस्यैव ब्रह्माणि लयश् चेद् उपाधेः का गतिर् इत्य् आशङ्क्याह सर्वेतीति प्रत्युक्तम् इति दिक्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥9.6॥ असंश्लिष्टयोर् अप्य् आधाराधेय-भावं  
-दृष्टान्तेनाह -- यथैवासङ्ग-स्वभाव
-आकाशे स्थितो नित्यं सर्वदोत्पत्ति-स्थिति-संहार-कालेषु वातीति वायुः सर्वदा
-चलन-स्वभावः।  
+दृष्टान्तेनाह -- यथैवासङ्ग-स्वभाव आकाशे स्थितो नित्यं सर्वदोत्पत्ति-स्थिति-संहार-कालेषु वातीति वायुः सर्वदा चलन-स्वभावः।  
 अतएव सर्वत्र गच्छतीति सर्वत्रगः।  
-महान् परिमाणतः एतादृशो ऽपि न
-कदाप्याकाशेन सह संसृज्यते।  
-तथैवासङ्ग-स्वभावे मयि संश्लेषमन्तरेणैव सर्वाणि
-भूतान्य् आकाशादीनि महान्ति सर्वत्रगाणि च स्थितानीत्य् उपधारय विमृश्यावधारय।
+महान् परिमाणतः एतादृशो ऽपि न कदाप्याकाशेन सह संसृज्यते।  
+तथैवासङ्ग-स्वभावे मयि संश्लेषमन्तरेणैव सर्वाणि भूतान्य् आकाशादीनि महान्ति सर्वत्रगाणि च स्थितानीत्य् उपधारय विमृश्यावधारय।
 </details>
 
 <details><summary>रामरायः - ६</summary>
@@ -760,6 +756,8 @@ omnipresent like space-abide certainly without any contact.
 <details><summary>Mahadeva Sastri</summary>
 
 As the mighty wind moving everywhere rests ever in the âkâsa, so, know thou, do all beings, rest in Me.
+
+It is observed in our ordinary experience that the wind, moving everywhere and mighty in expanse, ever rests in the àkása; so also in Me, who am all-pervading like the àkàsa, do all beings rest, without any contact at all.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -788,6 +786,31 @@ As the mighty wind moving everywhere rests ever in the âkâsa, so, know thou, d
 स्वस्यासङ्गत्वे ऽपि योगमायया जगत्-स्थिति-हेतुता  
 यथोपपद्यते तथा सृष्टि-प्रलय-हेतुता ऽप्युपपद्यत इत्याह —
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+भूतानि मत्स्थानि मयि परमेश्वरे असङ्गेऽपि वासुदेवे सर्वगते आकाशस्याऽपि अन्तरतमे स्थितानि सन्ति इति एवम् उपधारय जानीहि । यथाऽऽकाशपवनयोरसंश्लेषेऽपि आधाराधेयभावो न विरुद्ध्यते तथा अधिष्ठाने मयि कल्पितस्य जगतोऽपि आधाराधेयभावोऽस्तीति जानीहीत्यर्थः ।  
+९) इत्यादिमन्त्राः । अस्य प्रत्यक्षादिसन्निधापितस्य जगतो योऽध्यक्षः सत्तास्फूर्तिप्रदानेन प्रवर्तकः, स परमे प्रकृष्टे हार्दे व्योम्नि आकाशे स्थितो दुर्विज्ञेय इत्यर्थः । एवं च केषांचित् प्रश्नाः- ऽपरमेश्वरस्य सृष्टिकरणे किं प्रयोजनम् ? किं स्वस्य भोगः ? उत चेतनान्तरस्य भोगः ? उत अचेतनस्य भोगः ? उत अपवर्गः ? अपवर्गश्चेत् कस्य ? स्वस्य अन्यस्य वा ?ऽ तथा तत्र प्रतिवचनम्-ऽन तावत् स्वस्य भोगः प्रयोजनम् । एकस्य देवस्य परमार्थसतः सर्वाध्यक्षभूतचैतन्यमात्रस्य आकाशस्येव सर्वभोगाऽस्पृष्टत्वात् । न च चेतनान्तरस्य भोगोऽपि सृष्टिकरणे प्रयोजनम्, परमात्मव्यतिरिक्तस्य चेतनान्तरस्य अभावात् । न च अचेतनस्य भोगः सृष्टिकरणे प्रयोजनम्, अचेतनस्य अनिर्वाच्यत्वेन असत्त्वात् । ऽनेह नानास्ति किञ्चनऽ इति श्रुतेः । अचेतनस्य भोक्तृत्वायोगाच्च । नापि अपवर्गः फलम् सृष्टिकरणे, सृष्टेस्तद्विरोधित्वात् । न च स्वस्य अपवर्गः प्रयोजनम् स्वस्य नित्यमुक्तत्वात् । नापि अन्यस्यापवर्गः फलम् अन्यस्य अनिर्वाच्यत्वेन असत्त्वात् ।ऽ इत्येवं प्रश्ना प्रतिवचनानि च अनुपपन्नानि । परस्य ब्रह्मणो मायानिबन्धने सर्गे विवर्तमात्ररूपे उक्तानां शङ्कानाम् अनवकाशात् । अतएव प्रतिवचनयोग्यतायाश्च अभावात् । तथा च मन्त्रवर्णः "को अद्धावेद ? क इह प्रवोचत् ? कुत आजाता ? कुत इयं विसृष्टिः ?" इत्यादिः (तै. ब्रा. २।  
+९) प्रोक्तप्रश्नप्रतिवचनानाम् अनुपपत्तिं दर्शयति । दर्शितं च भगवता-"अज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः ॥" (५।१५) अज्ञानाधीना सृष्टिरिति ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यथा ह्यवकाशं विनावस्थानायोगानित्यमाकाशे स्थितो वायुः सर्वगतो महानपि नाकाशेन संश्लिष्यते निरवयवत्वेन संश्लेषायोगात्, तथा सर्वाणि भूतानि मत्स्थान्यपि असङ्गस्वभावेन मया न संश्लिष्यन्त इत्युपधारय निर्धारय । तथा च श्रुतिः—ऽअसङ्गो ह्ययं पुरुषः, असङ्गो न हि सज्जतेऽ इति ।  
+एवम् ऽएकमेवाद्वितीयं ब्रह्मऽ ऽनेह नानास्ति किंचनऽ ऽअसङ्गो ह्ययं पुरुषःऽ इत्यनुसारेण निर्विशेषाद्वितीयब्रह्मतत्त्वमुपदिश्य, संप्रति ऽमायामात्रमिदं द्वैतमद्वैतं परमार्थतःऽ इति श्रुत्यनुसारेण तदुपदेक्ष्यन्प्रपञ्चस्य मायामात्रत्वं तावदाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यथेति । यथैव असंगस्वभावे आकाशस्थितः आकाशे स्थितः वायुः वातीति वायुः पवनः नित्यं सर्वदा उत्पत्तिस्थितिसंहारकालेषु सर्वदा चलनस्वभावः अत एव सर्वत्रगः सर्वत्र सर्वस्थलेषु गच्छतीति सर्वत्रगः । सर्वगः अस्तीति शेषः । कथंभूतः वायुः । महान् महाभूतात्मकः एतादृशोपि वायुः कदाचिदपि आकाशेन सह न संसृज्यते न संगच्छते तथैव असंग-
+
+स्वभावे मयि संश्लेषं संयोगराहित्येन विना सर्वाणि संपूर्णानि भूतानि आकाशादीनि मत्स्थानि मयि तिष्ठंति तानि मत्स्थानि संति । इति एवं प्रकारेण त्वं उपधारय जानीहि । विचार्य इति शेषः । अधिष्ठानव्यतिरेकेण अध्यस्ताभावात् अनन्यत्वं उक्तम् ।  
+न चेति । हे धनंजय! धनं जयतीति धनंजयः तत्संबुद्धौ हे धनंजय ! युधिष्ठिरराजसूयार्थ सर्वान् राज्ञः जित्वा धनं आहृतवान् इति महान् प्रभावः सूचितः । तानि सृष्ट्यादीनि कर्माणि कर्त्तव्यानि मां सर्वातीतं सर्वकारणं न निबध्नंति बंधनं नापादय̍ति । यथा राजामात्यादिवासनानुसारेण इंद्रजालादीनि स्वनिर्मातारं न निबध्नंति तद्वत् । कथंभूतं माम् । उदासीनवत् उदासीनेन तुल्यं उदीसीनवत् उदासीनमिव आसीनं स्थितम् । पुनः कथंभूतं माम् । तेषु प्रसिद्धेषु कर्मसु सृष्ट्यादिकार्येषु असक्तं अहं करोमीत्यभिमानलक्षणेन संगेन रहितम् । यथा गृही गृहं प्राप्तं अतिथिकर्मादीनि स्वनिइमत्तानि प्राप्तानि आतिथ्यादिगृहकार्याणि न निबध्नंति तद्वत् । जीवस्तु साहंकारेण करोति तेन तस्य बंधः मम अत्र निरहंकारत्वात् कर्मबंधो नास्ति इति ज्ञेयम् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+७ हू. पै. भा. - यथाऽयं दृष्टान्त आकाशस्थितोऽचलो नित्यं सर्वकालं वायुः सर्वत्रगो महान् महापरिमाणः सर्वभूताधारत्वेन तथा तद्वत्सर्वाणि भूतानि मत्स्थानि मयि स्थितानीत्युपधारयावगच्छ ।
 </details>
 </details>
 
@@ -798,16 +821,12 @@ As the mighty wind moving everywhere rests ever in the âkâsa, so, know thou, d
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥9.6॥ मत्स्थानि न च मत्स्थानीत्यत्र दृष्टान्तमाह -- यथाऽऽकाशस्थित इति।
-न ह्याकाशस्थितो वायुः स्पर्शाद्याप्नोति।
+॥9.6॥ मत्स्थानि न च मत्स्थानीत्यत्र दृष्टान्तमाह -- यथाऽऽकाशस्थित इति। न ह्याकाशस्थितो वायुः स्पर्शाद्याप्नोति।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥9.6॥ एकमेकत्राश्रितमित्यत्रासम्भावनाभावात्; किं दृष्टान्तोक्त्या इत्यत
-आह -- **मत्स्थानी**ति। तत्र
-स्थितत्वेऽप्यन्योन्यधर्मासंक्रान्त्यादावित्यर्थः। तदत्र न प्रतीयत इत्यतो
-व्याचष्टे -- **न ही**ति। स्पर्शादीति तद्धर्मोपलक्षणम्।
+॥9.6॥ एकमेकत्राश्रितमित्यत्रासम्भावनाभावात्; किं दृष्टान्तोक्त्या इत्यत आह -- **मत्स्थानी**ति। तत्र स्थितत्वेऽप्यन्योन्यधर्मासंक्रान्त्यादावित्यर्थः। तदत्र न प्रतीयत इत्यतो व्याचष्टे -- **न ही**ति। स्पर्शादीति तद्धर्मोपलक्षणम्।
 </details>
 
 <details><summary>Subba Rau</summary>
@@ -815,6 +834,47 @@ As the mighty wind moving everywhere rests ever in the âkâsa, so, know thou, d
 As the great Vayu always abiding in the sky is present everywhere, so do all beings abide in Me; thus do thou understand.
 
 As the great Vayu moving everywhere always abides in the sky, so do all beings abide in Me; thus do thou understand.
+
+V. Vayu: the wind or air. Everything must exist in space; so Vayu abides in the sky. He moves through all space and things, but does not become affected by the properties of things with which he comes in contact. But hot or cold touch, or any smell observed to be connected with the air, is not its property, but is the property of the particles of other matter, water, earth, &c., borne by the wind. Similarly though all beings abide in Me, they do not acquire My properties nor do I become affected by theirs. (6.)
+
+A. In verse 5 the promised Gnana has been explained by stating that the Lord is the support and root of everything, and in 5 and 6, the position was illustrated. In the following again the promised Gnana is taken up.
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+ननु ‘मत्स्थानि न च मत्स्थानि’ इत्युभयस्य दृष्टान्तमाहेत्य-युक्तम् । गीतायां मत्स्थानीत्यत्रैव दृष्टान्तप्रतिपादनादित्यत आह– तत्र स्थितत्वेऽपीति ॥ ननु स्पर्शस्याकाशावृत्तित्वात् तद्धर्मासङ्क्रान्त्युपादनाय कथं स्पर्शग्रहणमित्यत आह– तद्धर्मेति ॥ आकाशधर्मेत्यर्थः । भाष्ये त्वन्योन्यधर्मसङ्क्रान्त्यभावस्याभिप्रेतत्वाद्वायुधर्मम् आकाशो न सङ्क्रा-मतीति प्रदर्शनाय स्पर्शग्रहणमिति बोध्यम् ॥ ६ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+नन्वन्योन्यधर्मासङ्क्रान्तौ कथमिदमुदाहरणम् ? वायुनिष्ठ-स्पर्शाख्यधर्मसङ्क्रमणस्याकाशे स्पर्शाभावेनाभावेऽपि, आकाशनिष्ठधर्मासङ्क्रमणं वायौ कथम् ? ‘परान्वयाच्छब्दवांश्च’ इति न्यायेन, आकाशनिष्ठशब्दाख्यधर्मसङ्क्रामणस्य सत्त्वात् । ‘न हि स्पर्शाद्याप्नोति’ इति चायुक्तम् । आकाशे स्पर्शाभावेन वायुर् आकाशनिष्ठस्पर्शादि नाप्नोतीति तन्निषेधायोगात् ? इत्यत आह– स्पर्शादीति ॥ तद्धर्मोपलक्षणमिति ॥ आकशनिष्ठ-शब्दातिरिक्त ‘भूतमप्यसितम्’ इति प्रमाणसिद्धनीलरूपत्व आकाशत्वशब्दोपादानकृत्त्वादि-धर्मोपलक्षणं कार्यम् । जहत्स्वार्थलक्षणेयम् । तथा च ‘न ह्याकाशस्थितो वायुः स्पर्शाद्याप्नोति’ नीलरूपत्वाद्याकाशनिष्ठधर्मसङ्क्रान्तिं नाप्नोतीति यावत् । तथा आकाशः वायुनिष्ठस्पर्शनी-रूपत्वादिसङ्क्रान्तिं च नाप्नोतीति च द्रष्टव्यम् । तथा चान्योन्यधर्मासंक्रान्तावुदाहरणं सुयुक्तमिति भावः ॥ ६ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘मत्स्थानि’‘न च मत्स्थानि’ इत्युभयस्य दृष्टान्तमाह’ इति भाषणमयुक्तम् ? गीतायाम् ‘मत्स्थानि’ इत्यस्यैव दृष्टान्ताभिधानाद्, इत्याशङ्क्य ‘न च मत्स्थानि’ इत्यंशोक्तितात्पर्यमाह– तत्र स्थितत्वेऽपीति ॥ ‘मत्स्थानि’ इत्यनेन तत्र स्थित-त्वम्, ‘न च मत्स्थानि’ इत्यनेन तु तद्धर्मासङ्क्रान्तिरभिसंहिता । तत्र चासम्भावितत्वशङ्कायां तद्व्युदासाय ‘दृष्टान्तमाह’ इति भाषणं युक्तमेवेति भावः । तद् अन्योन्यधर्मासङ्क्रान्त्यादि । ननु स्पर्शस्याकाशवृत्तित्वाभावात् तद्गतधर्मासङ्क्रान्त्युपपादनाय कथं भाष्ये स्पर्शग्रहणम् ? इत्यत आह– स्पर्शादीति ॥ तद्धर्मोपलक्षणमिति ॥ विपरीतलक्षणया स्पर्शशब्देन निःस्पर्शत्वं ग्राह्यम् । आदिशब्देन च शब्दगुणकत्वविवरादिरूपाकाशधर्मग्रह इत्यर्थः । अन्योन्यधर्मासङ्क्रान्तेः प्रस्तुतत्वाद् ‘वायुधर्मस्पर्शम् आकाशो नाप्नोति’ इति प्रतिपादनाय भाष्ये ‘स्पर्शादि’ इत्युक्तमिति नासम्भवदुक्तिकत्वं तस्येति केचित् ॥
+
+‘तत्र स्थितत्वेऽप्यन्योन्यधर्मासङ्क्रान्तिः’ इत्येतद् दृष्टान्तेनोपपाद्यते– यथेति ॥ नित्यं सदा आकाशे स्थितः । तत्रावस्थानं च नैकदेशेन, किन्तु सर्वत्र गतः । सर्वत्रपन्नयोरुपसङ्ख्यानात् सर्वत्रशब्द उपपदे गमेर्डः । एवंविधोऽपि महान् वायुर् नाकाशधर्मं निःस्पर्शत्वादिकम् आप्नोति । तथा सर्वाणि भूतानि मत्स्थानि अपि अन्योन्यधर्मसङ्क्रान्तिरहितान्येव तिष्ठन्ति इति उपधारय अवधारयेति ॥ ६ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+‘इत्यत्र’ इत्यन्तस्य तात्पर्यार्थमाह– तत्र स्थितत्वेऽपीत्यादि ॥ तदिति ॥ अन्योन्यधर्मसङ्क्रान्त्यादौ दृष्टान्तत्वमित्यर्थः ॥ ६ ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ तद्धर्मोपलक्षणमिति ॥ परान्वयाद्वाय्व्यादौ शब्दादि-सद्भावेऽपि आकाशे स्पर्शाभावादिति भावः ॥ ६ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+भगवदाश्रयत्वेऽप्यस्य स्वस्थितत्वं कथम् ? इत्याशङ्क्य, उत्तरश्लोकमवतार्य व्याचष्टे– मदिति ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यथा एवासङ्गस्वभाव आकाशे स्थितो नित्यं सर्वदोत्पत्तिस्थितिसंहारकालेषु वातीति वायुः सर्वदा चलनस्वभावः, अत एव सर्वत्र गच्छतीति सर्वत्रगः, महान् परिमाणतः। एतादृशोऽपि न कदाऽप्याकाशेन सह संसृज्यते। तथा सर्वात्राभिमानशून्येऽसङ्गत्वाद्युपपादकाचिन्त्यानन्तशक्तिमति मयि स्थितानि भूतानि मदधीनानि मदाधारकाण्यकृतमदुपकारकाणि उपधारय जानीहि। अतिदुर्ज्ञेयसम्भावनाविपरीतभावनादिनाऽऽच्छादितमपि मत्प्रसादाज्ज्ञानीहीत्यभिप्रायः। असङ्गतया सर्वजगद्धारकत्वेनाद्भुतमैश्वर्यमुक्त्वा, विश्वलयोदयादिकर्तृत्वेनापि तदाह - सर्वभूतानीति॥
 </details>
 </details>
 
@@ -860,24 +920,12 @@ As the great Vayu moving everywhere always abides in the sky, so do all beings a
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥9.6॥ असंश्लिष्टयोरप्याधाराधेयभावं दृष्टान्तेनाह -- यथाकाशस्थित इति।
-अवकाशं विनाऽवस्थानानुपपत्तेर्नित्यमाकाशाधारो वा वायुरभ्युपेयते; स च
-नाकाशेन संश्लिष्यते; निरवयवत्वेन संश्लेषायोगात् तथा सर्वभूतानि मयि
-जानीहि। वस्तुतस्तु महाभूतान्यपि सर्वाणि मदाधारशक्त्यैवोपष्टब्धानि। मयैव
-विधृतान्याकाशादीनि। अक्षरमूर्तिना मयैव सर्वं विधृतमित्यर्थः। तथा च
-श्रूयतेएतस्यैवाक्षरस्य प्रशासने गार्गि \[द्यावापृथिवी\] सूर्याचन्द्रमसौ
-विधृतौ तिष्ठतः ৷৷. द्यावापृथिव्यौ विधृते (अव) तिष्ठतः \[बृ.उ.3।8।9\]
-इत्यादि।
+॥9.6॥ असंश्लिष्टयोरप्याधाराधेयभावं दृष्टान्तेनाह -- यथाकाशस्थित इति। अवकाशं विनाऽवस्थानानुपपत्तेर्नित्यमाकाशाधारो वा वायुरभ्युपेयते; स च नाकाशेन संश्लिष्यते; निरवयवत्वेन संश्लेषायोगात् तथा सर्वभूतानि मयि जानीहि। वस्तुतस्तु महाभूतान्यपि सर्वाणि मदाधारशक्त्यैवोपष्टब्धानि। मयैव विधृतान्याकाशादीनि। अक्षरमूर्तिना मयैव सर्वं विधृतमित्यर्थः। तथा च श्रूयतेएतस्यैवाक्षरस्य प्रशासने गार्गि \[द्यावापृथिवी\] सूर्याचन्द्रमसौ विधृतौ तिष्ठतः … द्यावापृथिव्यौ विधृते (अव) तिष्ठतः \[बृ.उ.3।8।9\] इत्यादि।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥9.6॥ तर्हि भवतो व्यापकत्वज्जीवस्याणुत्वादव्यापकत्वाच्च
-मत्स्थानीत्याधाराधेयभावः। कथं इत्यत आह सदृष्टान्तम् -- यथेति। यथा सर्वगो
-महानपि वायुर्नित्यमाकाशस्थितो भवति आकाशेन च न स्पृश्यते। नित्यपदेनाकाश
-एव सर्वत्र गतियुक्तो भवतीति व्यञ्जितम्। तथा सर्वाणि भूतानि
-सर्वत्रगतियुक्तानि मत्क्रीडेच्छयैव मत्स्थानीत्युपधारय जानीहि। उप समीपे
-मत्समीपे धारय पश्येत्यर्थः।
+॥9.6॥ तर्हि भवतो व्यापकत्वज्जीवस्याणुत्वादव्यापकत्वाच्च मत्स्थानीत्याधाराधेयभावः। कथं इत्यत आह सदृष्टान्तम् -- यथेति। यथा सर्वगो महानपि वायुर्नित्यमाकाशस्थितो भवति आकाशेन च न स्पृश्यते। नित्यपदेनाकाश एव सर्वत्र गतियुक्तो भवतीति व्यञ्जितम्। तथा सर्वाणि भूतानि सर्वत्रगतियुक्तानि मत्क्रीडेच्छयैव मत्स्थानीत्युपधारय जानीहि। उप समीपे मत्समीपे धारय पश्येत्यर्थः।
 </details>
 </details>
 
@@ -887,10 +935,52 @@ As the great Vayu moving everywhere always abides in the sky, so do all beings a
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥9.6॥ असंश्लिष्टयोरप्याधाराधेयभावं दृष्टान्तेनाह **-- यथेति।** अवकाशं
-विनाऽवस्थानानुपपत्तेर्नित्यमाकाशस्थितो वायुः सर्वत्रगोऽपि महानपि नाकाशेन
-संश्लिष्यते निरवयवत्वेन संश्लेषायोगात्तथा सर्वाणि भूतानि मयि स्थितानीति
-जानीहि।
+॥9.6॥ असंश्लिष्टयोरप्याधाराधेयभावं दृष्टान्तेनाह **-- यथेति।** अवकाशं विनाऽवस्थानानुपपत्तेर्नित्यमाकाशस्थितो वायुः सर्वत्रगोऽपि महानपि नाकाशेन संश्लिष्यते निरवयवत्वेन संश्लेषायोगात्तथा सर्वाणि भूतानि मयि स्थितानीति जानीहि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/09_rAja-vidyA-rAja-guhy/06_yathA-.akAshasthi.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+असङ्गे मयि भूतानि स्थितान्य् अपि न स्थितानि, तेष्व् अप्य् अहं स्थितो ऽपि न स्थित इत्य् अत्र दृष्टान्तम् आह यथेति । यथैवासङ्ग-स्वभावे आकाशे नित्यं वातीति वायुः सर्वदा चलन-स्वभावः । अतएव सर्वत्र गच्छतीति सर्वत्र-गो महान् परिमाणतः यथा स्वाकाशस्य असङ्गत्वात् तत्र स्थितो ऽपि न स्थितः । आकाशो ऽपि वायौ स्थितो ऽपि न स्थितो ऽसङ्गत्वाद् एव तथैवासङ्ग-स्वभावे मयि सर्वाणि भूतानि आकाशादीनि महान्ति सर्वत्रगानि स्थितानि नापि स्थितानीत्य् उपधारय विमृश्य निश्चिनु । ननु तर्हि पश्य मे योगम् ऐश्वरम् इति भगवद्-उक्तं योगैश्वर्यस्यातर्क्यत्वं कथं सिद्धम् अभूत् ? दृष्टान्त-लाभात् । उच्यते - आकाशस्य जडत्वा एवासङ्गत्वम् । चेतनस्य त्व् असङ्गत्वं जगद्-अधिष्ठानाधिष्ठातृत्वे परमेश्वरं विना नान्यत्रास्तीत्य् अतर्क्यत्वं सिद्धम् एव । तद् अप्य् आकाश-दृष्टान्तो लोक-बुद्धि-प्रवेशार्थ एव ज्ञेयः ॥६॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+चराचराणां सर्वेषां भूतानां मत्-सङ्कल्पायत्ता स्थितिर् वृत्तिश् चेत्य् अत्र दृष्टान्तम् आह यथेति । यथा निरालम्बे महत्य् आकाशे निरालम्बो महान् वायुः स्थितः सर्वत्र गच्छति । तस्य तस्य च निरालम्बतया स्थितिर् मत्-सङ्कल्पाद् एव प्रवृत्तिश् चेत्य् अन्तर्यामि-ब्राह्मणात् यद् भीषा वातः पवते इति श्रुत्य्-अन्तराच् चोपधारयेति, तथा सर्वाणि स्थिर-चराणि भूतानि मत्-स्थानि तैर् अन्सन्तुष्टे मयि स्थितानि मयैव सङ्कल्प-मात्रेण धृतानि नित्यमितानि चेत्य् उपधारय । अन्यथा आकाशादीनि विभ्रंशेरन्न् इति ॥६॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/09_rAja-vidyA-rAja-guhy/06_yathA-.akAshasthi.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+असंसक्तयोरप्याधाराधेयभावं दृष्टान्तेनाह-यथेति । अवकाशात्मके आकाशे नित्यं स्थितो वायुः सर्वत्रगः सर्वत्रोर्ध्वाधस्तिर्यग्गच्छति, महान्महत्परिमाणकः एवंभूतोऽपि यथाऽऽकाशे न संश्लिष्यते असङ्गत्वात् तथाऽसङ्गस्वभावे मयि संश्लेषं विनैव सर्वाणि भूतानि स्थावरजङ्गमरूपाणि स्थितानि मदायत्तस्थितिप्रवृत्तिकानीत्युपधारयेत्येवं मम सर्वाधारत्वमसङ्गत्वं च विजानीहीत्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(यथाकाशस्थितो नित्यं वायुः सर्वत्रगो महान् । तथा सर्वाणि भूतानि मत्स्थानीत्य् उपधारय ॥ )
+
+यथेति । यथाकाशे व्यापकेति सूक्ष्मो वायुः स्थितः सर्वत्रगो लोकत्रयव्यापी तथा भूतानि मत्स्थानीत्य् उपधारय । न संश्लेषसम्बन्धेन । किं तर्हि । व्यापके मयि विषयभूते ऽल्पपरिमाणानि (भूतानि) परिवर्तन्त इति स्थित्यवस्था दर्शिता ॥ ६ ॥
+
+अधुना प्रलयावस्थोच्यते ---
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+उक्तमर्थं सदृष्टान्तमाह । यथा सर्वत्रगः सर्वत्र विद्यमानः महान् वायुर्नित्यं आकाशस्थितः आकाशे तिष्ठति तथैव सर्वाणि भूतानि मत्स्थानि लिङ्गस्वरूपिणि मय्येव निवसन्ति न तु भूतले घटादिरिव अन्यत्र निवसेयुरिति उपधारय निश्चिनु । एवं भगवतो महादेवस्य सर्वाधारत्वं सुव्यवस्थया प्रतिपादितम् । अत एव तस्य स्थलाभिधानं युज्यते ॥ ६ ॥
+</details>
 
 </details>
 
@@ -921,28 +1011,45 @@ As the great Vayu moving everywhere always abides in the sky, so do all beings a
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-9.6 As the mighty wind, moving everywhere, rests always in the ether,
-even so, know thou that all beings rest in Me.
+9.6 As the mighty wind, moving everywhere, rests always in the ether, even so, know thou that all beings rest in Me.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-9.6 यथा as; आकाशस्थितः rests in the Akasa; नित्यम् always; वायुः the air; सर्वत्रगः moving everywhere; महान् great; तथा so; सर्वाणि all;
-भूतानि beings; मत्स्थानि rest in Me; इति thus; उपधारय know.Commentary The Lord gives a beautiful illustration or simile in this verse to explain what He has said in the previous two verses. Just as the wind ever rests in the ether (space) without any contact or attachment; so also all beings and objects rest in Brahman without any attachment or contact at all. These objects cannot produce any effect on It.What sort of relationship is there between Brahman and the objects of this universe Is it Samyoga; Samavaya or Tadatmya Sambandha The relationship of the stick with the drum is Samyaoga Sambandha. Let us assume that there is such a Sambandha (relationship or connection). There cannot be connection between all the parts because Brahman is infinite and the elements are finite. You may say that there is connection of the Ekadesa type. This is also not possible; because there can be such relationship only between objects which possess members or parts like the tree and monkey. (Ekadesa is partial). Brahman has no parts.If you say that there is Samavaya Sambandha between Brahman and the objects or the elements;
-this is also not possible. The relationship between the attribute and the possessors of that attribute is called Samavaya Sambandha. The relationship between an individual Brahmin and the whole Brahmin caste is also Samavaya Sambandha. The relationship between hand and man;
-between the leg and the man is also Samavaya Sambandha. Such relationship does not exist between Brahman and the objects or the elements.The third kind of relationship; viz.; Tadatmya Sambandha is seen to exist between milk and water; fire and the iron ball. Milk shares its alities of sweetness and whiteness with water. Fire shares its alities of brilliance; heat and redness with the hot iron ball. This too is not possible between Brahman and the objects or the elements;
-because Brahman is ExistenceKnowledgeBliss Absolute and allfull and perfect whereas the elements are insentient; finite and painful. How can they with ite contrary alities have Tadatmya Sambandha with BrahmanTherefore it can be admitted that the elemtns have only got Kalpita Sambandha (superimposition) with Brahman. That object which is superimposed on the substratum or support exists in name only. It does not exist in reality. Brahman is the support or the substratum for this world of names and forms. World here includes all beings and their three kinds of bodies (physical; mental and causal). Therefore; the elements or the beings in this world are not really rooted in Brahman. They do not really dwell in Brahman. It is all in name only.Vayu also means Sutratman or Hiranyagarbha. Bhuta also means the individual consciousness. Just as the ether in the pot is not distinct from the universal ether before the origin and after the destruction of the pot and even when the pot exists; and it is of the nature of the universal soul is of the nature of Brahman during the three periods of time; past;
-present and future.Just as all efects exist in a state of nondifference in their material cause before they appear; during their period of existence and after their destruction; so also the individual souls are not different from Brahman before the origin of the various limiting adjuncts like mind; intellect; etc.;,during the period of their existence and after their destruction.
+9.6 यथा as; आकाशस्थितः rests in the Akasa; नित्यम् always; वायुः the air; सर्वत्रगः moving everywhere; महान् great; तथा so; सर्वाणि all; भूतानि beings; मत्स्थानि rest in Me; इति thus; उपधारय know.Commentary The Lord gives a beautiful illustration or simile in this verse to explain what He has said in the previous two verses. Just as the wind ever rests in the ether (space) without any contact or attachment; so also all beings and objects rest in Brahman without any attachment or contact at all. These objects cannot produce any effect on It.What sort of relationship is there between Brahman and the objects of this universe Is it Samyoga; Samavaya or Tadatmya Sambandha The relationship of the stick with the drum is Samyaoga Sambandha. Let us assume that there is such a Sambandha (relationship or connection). There cannot be connection between all the parts because Brahman is infinite and the elements are finite. You may say that there is connection of the Ekadesa type. This is also not possible; because there can be such relationship only between objects which possess members or parts like the tree and monkey. (Ekadesa is partial). Brahman has no parts.If you say that there is Samavaya Sambandha between Brahman and the objects or the elements; this is also not possible. The relationship between the attribute and the possessors of that attribute is called Samavaya Sambandha. The relationship between an individual Brahmin and the whole Brahmin caste is also Samavaya Sambandha. The relationship between hand and man; between the leg and the man is also Samavaya Sambandha. Such relationship does not exist between Brahman and the objects or the elements.The third kind of relationship; viz.; Tadatmya Sambandha is seen to exist between milk and water; fire and the iron ball. Milk shares its alities of sweetness and whiteness with water. Fire shares its alities of brilliance; heat and redness with the hot iron ball. This too is not possible between Brahman and the objects or the elements; because Brahman is ExistenceKnowledgeBliss Absolute and allfull and perfect whereas the elements are insentient; finite and painful. How can they with ite contrary alities have Tadatmya Sambandha with BrahmanTherefore it can be admitted that the elemtns have only got Kalpita Sambandha (superimposition) with Brahman. That object which is superimposed on the substratum or support exists in name only. It does not exist in reality. Brahman is the support or the substratum for this world of names and forms. World here includes all beings and their three kinds of bodies (physical; mental and causal). Therefore; the elements or the beings in this world are not really rooted in Brahman. They do not really dwell in Brahman. It is all in name only.Vayu also means Sutratman or Hiranyagarbha. Bhuta also means the individual consciousness. Just as the ether in the pot is not distinct from the universal ether before the origin and after the destruction of the pot and even when the pot exists; and it is of the nature of the universal soul is of the nature of Brahman during the three periods of time; past; present and future.Just as all efects exist in a state of nondifference in their material cause before they appear; during their period of existence and after their destruction; so also the individual souls are not different from Brahman before the origin of the various limiting adjuncts like mind; intellect; etc.;,during the period of their existence and after their destruction.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 As the vast wind blowing everywhere ever abides in space, know, even so do all beings abide in Me.
+
+The relation of supporter and the thing supported even between two objects not in contact with each other is being stated through an example. As etc. Just as the wind, though vast and blowing everywhere, ever abides in space, for without space it is not possible for an object to exist, and yet it is not connected with space, as space has no parts and is therefore incapable of any contact (union) with any object, know, even so do all beings abide in Me.
 </details>
 
 <details><summary>Telang</summary>
 
 As the great and ubiquitous atmosphere always remains in space, know that similarly all entities live in me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+As the mighty wind, moving always everywhere, rests ever in the Akâsha, know thou, that even so do all beings rest in Me.
+
+> *Note:* Rests ever in the Akâsha—without being attached to it.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+As the mighty air every where moving is rooted in the Ether,\*[^197] so all beings rest rooted in Me—thus know thou.(6)
+
+[^197]: "* Akâsha,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+As the mighty air everywhere moving is rooted in the Âkâsha, so all beings rest rooted in Me—thus know thou. (6)
+
+**यथा** as; **आकाशस्थितः = आकाशे स्थितः** in the ether, placed; **नित्यं** ever; **वायुः** the air; **सर्वत्रगः = सर्वत्र गच्छति इति** every where, goes, thus; **महान्** great; **तथा** so; **सर्वाणि** all; **भूतानि** beings; **मत्स्थानि** existing in me; **इति** thus; **उपधारय** know.
 </details>
 </details>
 
@@ -953,146 +1060,39 @@ As the great and ubiquitous atmosphere always remains in space, know that simila
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।9.6।। जैसे सब जगह विचरनेवाली महान् वायु नित्य ही आकाशमें स्थित रहती
-है, ऐसे ही सम्पूर्ण प्राणी मुझमें ही स्थित रहते हैं -- ऐसा तुम मान लो।
+॥9.6॥ जैसे सब जगह विचरनेवाली महान् वायु नित्य ही आकाशमें स्थित रहती है, ऐसे ही सम्पूर्ण प्राणी मुझमें ही स्थित रहते हैं -- ऐसा तुम मान लो।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।9.6।।***व्याख्या--*'यथाकाशस्थितो नित्यं वायुः सर्वत्रगो
-महान्'--**जैसे सब जगह विचरनेवाली महान् वायु नित्य ही आकाशमें स्थित रहती
-है अर्थात् वह कहीं निःस्पन्दरूपसे रहती है, कहीं सामान्यरूपसे क्रियाशील
-रहती है, कहीं बड़े वेगसे चलती है आदि, पर किसी भी रूपसे चलनेवाली वायु
-आकाशसे अलग नहीं हो सकती। वह वायु कहीं रुकी हुई मालूम देगी और कहीं चलती
-हुई मालूम देगी, तो भी वह आकाशमें ही रहेगी। आकाशको छोड़कर वह कहीं रह ही
-नहीं सकती। ऐसे ही तीनों लोकों और चौदह भुवनोंमें घूमनेवाले स्थावरजङ्गम
-सम्पूर्ण प्राणी मेरेमें ही स्थित रहते हैं -- तथा सर्वाणि भूतानि
-मत्स्थानि। भगवान्ने चौथे श्लोकसे छठे श्लोकतक तीन बार **'मत्स्थानि'**
-शब्दका प्रयोग किया है। इसका तात्पर्य यह हुआ कि ये सम्पूर्ण प्राणी
-मेरेमें ही स्थित हैं। मेरेको छोड़कर ये कहीं जा सकते ही नहीं। ये प्राणी
-प्रकृति और प्रकृतिके कार्य शरीर आदिके साथ कितना ही घनिष्ठ सम्बन्ध मान
-लें, तो भी वे प्रकृति और उसके कार्यसे एक हो सकते ही नहीं और अपनेको
-मेरेसे कितना ही अलग मान लें, तो भी वे मेरेसे अलग हो सकते ही नहीं। वायुको
-आकाशमें नित्य स्थित बतानेका तात्पर्य यह है कि वायु आकाशसे कभी अलग हो ही
-नहीं सकती। वायुमें यह किञ्चिन्मात्र भी शक्ति नहीं है कि वह आकाशसे अलग हो
-जाय क्योंकि आकाशके साथ उसका नित्यनिरन्तर घनिष्ठ सम्बन्ध अर्थात् अभिन्नता
-है। वायु आकाशका कार्य है और कार्यकी कारणके साथ अभिन्नता होती है। कार्य
-केवल कार्यकी दृष्टिसे देखनेपर कारणसे भिन्न दीखता है परन्तु कारणसे
-कार्यकी अलग सत्ता नहीं होती। जिस समय कार्य कारणमें लीन रहता है, उस समय
-कार्य कारणमें प्रागभावरूपसे अर्थात् अप्रकटरूपसे रहता है, उत्पन्न होनेपर
-कार्य भावरूपसे अर्थात् प्रकटरूपसे रहता है और लीन होनेपर कार्य
-प्रध्वंसाभावरूपसे अर्थात् कारणरूपसे रहता है। कार्यका प्रध्वंसाभाव नित्य
-रहता है, उसका कभी अभाव नहीं होता क्योंकि वह कारणरूप ही हो जाता है। इस
-रीतिसे वायु आकाशसे ही उत्पन्न होती है, आकाशमें ही स्थित रहती है और
-आकाशमें ही लीन हो जाती है अर्थात् वायुकी स्वतन्त्र सत्ता न रहकर आकाश ही
-रह जाता है। ऐसे ही यह जीवात्मा परमात्मासे ही प्रकट होता है, परमात्मामें
-ही स्थित रहता है और परमात्मामें ही लीन हो जाता है अर्थात् जीवात्माकी
-स्वतन्त्र सत्ता न रहकर केवल परमात्मा ही रह जाते हैं। जैसे वायु गतिशील
-होती है अर्थात् सब जगह घूमती है, ऐसे यह जीवात्मा गतिशील नहीं होता।
-परन्तु जब यह गतिशील प्रकृतिके कार्य शरीरके साथ अपनापन (मैंमेरापन) कर
-लेता है, तब शरीरकी गति इसको अपनी गति देखने लग जाती है। गतिशीलता दीखनेपर
-भी यह नित्यनिरन्तर परमात्मामें ही स्थित रहता है। इसलिये दूसरे अध्यायके
-चौबीसवें श्लोकमें भगवान्ने जीवात्माको नित्य, सर्वगत,अचल, स्थाणु और सनातन
-बताया है। यहाँ शरीरोंकी गतिशीलताके कारण इसको सर्वगत बताया है। अर्थात् यह
-सब जगह विचरनेवाला दीखता हुआ भी अचल और स्थाणु है। यह स्थिर स्वभाववाला है।
-इसमें हिलनेडुलनेकी क्रिया नहीं है। इसलिये भगवान् यहाँ कह रहे हैं कि सब
-प्राणी अटलरूपसे नित्यनिरन्तर मेरीमें ही स्थित हैं। तात्पर्य हुआ कि तीनों
-लोक और चौदह भुवनोंमें घूमनेवाले जीवोंकी परमात्मासे भिन्न किञ्चिन्मात्र
-भी स्वतन्त्र सत्ता नहीं है और हो सकती भी नहीं अर्थात् सब योनियोंमें
-घूमते रहनेपर भी वे नित्यनिरन्तर परमात्माके सच्चिदानन्दघनस्वरूपमें ही
-स्थित रहते हैं। परन्तु प्रकृतिके कार्यके साथ अपना सम्बन्ध माननेसे इसका
-अनुभव नहीं हो रहा है। अगर ये मनुष्यशरीरमें अपनापन न करें, मैंमेरापन न
-करें तो इनको असीम आनन्दका अनुभव हो जाय। इसलिये मनुष्यमात्रको चेतावनी
-देनेके लिये यहाँ भगवान् कहते हैं कि तुम मेरेमें नित्यनिरन्तर स्थित हो,
-फिर मेरी प्राप्तिमें परिश्रम और देरी किस बातकी मेरेमें अपनी स्थिति न
-माननेसे और न जाननेसे ही मेरेसे दूरी प्रतीत हो रही है।**'इति उपधारय'
---**यह बात तुम विशेषतासे धारण कर लो, मान लो कि चाहे सर्ग(सृष्टि) का समय
-हो, चाहे प्रलयका समय हो, अनन्त ब्रह्माण्डोंके सम्पूर्ण प्राणी सर्वथा
-मेरेमें ही रहते हैं मेरेसे अलग उनकी स्थिति कभी हो ही नहीं सकती। ऐसा
-दृढ़तासे मान लेनेपर प्रकृतिके कार्यसे विमुखता हो जायगी और वास्तविक
-तत्त्वका अनुभव हो जायगा। इस वास्तविक तत्त्वका अनुभव करनेके लिये साधक
-दृढ़तासे ऐसा मान ले कि जो सब देश, काल, वस्तु, व्यक्ति आदिमें सर्वथा
-परिपूर्ण हैं, वे परमात्मा ही मेरे हैं। देश, काल, वस्तु, व्यक्ति आदि कोई
-भी मेरा नहीं है और मैं उनका नहीं हूँ।  
+॥9.6॥***व्याख्या--*'यथाकाशस्थितो नित्यं वायुः सर्वत्रगो महान्'--**जैसे सब जगह विचरनेवाली महान् वायु नित्य ही आकाशमें स्थित रहती है अर्थात् वह कहीं निःस्पन्दरूपसे रहती है, कहीं सामान्यरूपसे क्रियाशील रहती है, कहीं बड़े वेगसे चलती है आदि, पर किसी भी रूपसे चलनेवाली वायु आकाशसे अलग नहीं हो सकती। वह वायु कहीं रुकी हुई मालूम देगी और कहीं चलती हुई मालूम देगी, तो भी वह आकाशमें ही रहेगी। आकाशको छोड़कर वह कहीं रह ही नहीं सकती। ऐसे ही तीनों लोकों और चौदह भुवनोंमें घूमनेवाले स्थावरजङ्गम सम्पूर्ण प्राणी मेरेमें ही स्थित रहते हैं -- तथा सर्वाणि भूतानि मत्स्थानि। भगवान्ने चौथे श्लोकसे छठे श्लोकतक तीन बार **'मत्स्थानि'** शब्दका प्रयोग किया है। इसका तात्पर्य यह हुआ कि ये सम्पूर्ण प्राणी मेरेमें ही स्थित हैं। मेरेको छोड़कर ये कहीं जा सकते ही नहीं। ये प्राणी प्रकृति और प्रकृतिके कार्य शरीर आदिके साथ कितना ही घनिष्ठ सम्बन्ध मान लें, तो भी वे प्रकृति और उसके कार्यसे एक हो सकते ही नहीं और अपनेको मेरेसे कितना ही अलग मान लें, तो भी वे मेरेसे अलग हो सकते ही नहीं। वायुको आकाशमें नित्य स्थित बतानेका तात्पर्य यह है कि वायु आकाशसे कभी अलग हो ही नहीं सकती। वायुमें यह किञ्चिन्मात्र भी शक्ति नहीं है कि वह आकाशसे अलग हो जाय क्योंकि आकाशके साथ उसका नित्यनिरन्तर घनिष्ठ सम्बन्ध अर्थात् अभिन्नता है। वायु आकाशका कार्य है और कार्यकी कारणके साथ अभिन्नता होती है। कार्य केवल कार्यकी दृष्टिसे देखनेपर कारणसे भिन्न दीखता है परन्तु कारणसे कार्यकी अलग सत्ता नहीं होती। जिस समय कार्य कारणमें लीन रहता है, उस समय कार्य कारणमें प्रागभावरूपसे अर्थात् अप्रकटरूपसे रहता है, उत्पन्न होनेपर कार्य भावरूपसे अर्थात् प्रकटरूपसे रहता है और लीन होनेपर कार्य प्रध्वंसाभावरूपसे अर्थात् कारणरूपसे रहता है। कार्यका प्रध्वंसाभाव नित्य रहता है, उसका कभी अभाव नहीं होता क्योंकि वह कारणरूप ही हो जाता है। इस रीतिसे वायु आकाशसे ही उत्पन्न होती है, आकाशमें ही स्थित रहती है और आकाशमें ही लीन हो जाती है अर्थात् वायुकी स्वतन्त्र सत्ता न रहकर आकाश ही रह जाता है। ऐसे ही यह जीवात्मा परमात्मासे ही प्रकट होता है, परमात्मामें ही स्थित रहता है और परमात्मामें ही लीन हो जाता है अर्थात् जीवात्माकी स्वतन्त्र सत्ता न रहकर केवल परमात्मा ही रह जाते हैं। जैसे वायु गतिशील होती है अर्थात् सब जगह घूमती है, ऐसे यह जीवात्मा गतिशील नहीं होता। परन्तु जब यह गतिशील प्रकृतिके कार्य शरीरके साथ अपनापन (मैंमेरापन) कर लेता है, तब शरीरकी गति इसको अपनी गति देखने लग जाती है। गतिशीलता दीखनेपर भी यह नित्यनिरन्तर परमात्मामें ही स्थित रहता है। इसलिये दूसरे अध्यायके चौबीसवें श्लोकमें भगवान्ने जीवात्माको नित्य, सर्वगत,अचल, स्थाणु और सनातन बताया है। यहाँ शरीरोंकी गतिशीलताके कारण इसको सर्वगत बताया है। अर्थात् यह सब जगह विचरनेवाला दीखता हुआ भी अचल और स्थाणु है। यह स्थिर स्वभाववाला है। इसमें हिलनेडुलनेकी क्रिया नहीं है। इसलिये भगवान् यहाँ कह रहे हैं कि सब प्राणी अटलरूपसे नित्यनिरन्तर मेरीमें ही स्थित हैं। तात्पर्य हुआ कि तीनों लोक और चौदह भुवनोंमें घूमनेवाले जीवोंकी परमात्मासे भिन्न किञ्चिन्मात्र भी स्वतन्त्र सत्ता नहीं है और हो सकती भी नहीं अर्थात् सब योनियोंमें घूमते रहनेपर भी वे नित्यनिरन्तर परमात्माके सच्चिदानन्दघनस्वरूपमें ही स्थित रहते हैं। परन्तु प्रकृतिके कार्यके साथ अपना सम्बन्ध माननेसे इसका अनुभव नहीं हो रहा है। अगर ये मनुष्यशरीरमें अपनापन न करें, मैंमेरापन न करें तो इनको असीम आनन्दका अनुभव हो जाय। इसलिये मनुष्यमात्रको चेतावनी देनेके लिये यहाँ भगवान् कहते हैं कि तुम मेरेमें नित्यनिरन्तर स्थित हो, फिर मेरी प्राप्तिमें परिश्रम और देरी किस बातकी मेरेमें अपनी स्थिति न माननेसे और न जाननेसे ही मेरेसे दूरी प्रतीत हो रही है।**'इति उपधारय' --**यह बात तुम विशेषतासे धारण कर लो, मान लो कि चाहे सर्ग(सृष्टि) का समय हो, चाहे प्रलयका समय हो, अनन्त ब्रह्माण्डोंके सम्पूर्ण प्राणी सर्वथा मेरेमें ही रहते हैं मेरेसे अलग उनकी स्थिति कभी हो ही नहीं सकती। ऐसा दृढ़तासे मान लेनेपर प्रकृतिके कार्यसे विमुखता हो जायगी और वास्तविक तत्त्वका अनुभव हो जायगा। इस वास्तविक तत्त्वका अनुभव करनेके लिये साधक दृढ़तासे ऐसा मान ले कि जो सब देश, काल, वस्तु, व्यक्ति आदिमें सर्वथा परिपूर्ण हैं, वे परमात्मा ही मेरे हैं। देश, काल, वस्तु, व्यक्ति आदि कोई भी मेरा नहीं है और मैं उनका नहीं हूँ।  
   
 **विशेष बात**  
   
-सम्पूर्ण जीव भगवान्में ही स्थित रहते हैं। भगवान्में स्थित रहते हुए भी
-जीवोंके शरीरोंमें उत्पत्ति, स्थिति और प्रलयका क्रम चलता रहता है क्योंकि
-सभी शरीर परिवर्तनशील हैं और यह जीव स्वयं अपरिवर्तनशील है। इस जीवकी
-परमात्माके साथ तात्त्विक एकता है। परन्तु जब यह जीव परमात्मासे विमुख होकर
-शरीरके साथ,अपनी एकता मान लेता है, तब इसे मैंपनकी स्वतन्त्र सत्ताका भान
-होने लगता है कि मैं शरीर हूँ। इस मैंपनमें एक तो परमात्माका अंश है और एक
-प्रकृतिका अंश है -- यह जीवका स्वरूप हुआ। जीव अंश तो है परमात्माका, पर
-पकड़ लेता है प्रकृतिके अंशको। इस मैंपनमें जो प्रकृतिका अंश है, वह स्वतः
-ही प्रकृतिकी तरफ खिंचता है। परन्तु प्रकृतिके अंशके साथ तादात्म्य होनेसे
-परमात्माका अंश जीव उस खिंचावको अपना खिंचाव मान लेता है और मुझे सुख मिल
-जाय, धन मिल जाय,भोग मिल जाय -- ऐसा भाव कर लेता है। ऐसा भाव करनेसे वह
-परमात्मासे विशेष विमुख हो जाता है। उसमें संसारका सुख हरदम रहे पदार्थोंका
-संयोग हरदम रहे यह शरीर मेरे साथ और मैं शरीरके साथ सदा रहूँ -- ऐसी जो
-इच्छा रहती है, यह इच्छा वास्तवमें परमात्माके साथ रहनेकी है क्योंकि उसका
-नित्य सम्बन्ध तो परमात्माके साथ ही है। जीव शरीरोंके साथ कितना ही घुलमिल
-जाय, पर परमात्माकी तरफ उसका खिंचाव कभी मिटता नहीं, मिटनेकी सम्भावना ही
-नहीं। मैं नित्यनिरन्तर रहूँ, सदा रहूँ, सदा सुखी रहूँ तथा मुझे सर्वोपरि
-सुख मिले -- इस रूपमें परमात्माका खिंचाव रहता ही है। परन्तु उससे भूल यह
-होती है कि वह (जडअंशकी मुख्यतासे) इस सर्वोपरि सुखको जडके द्वारा ही
-प्राप्त करनेकी इच्छा करता है। वह भूलसे उस सुखको चाहने लगता है, जिस सुखपर
-उसका अधिकार नहीं है। अगर वह सजग, सावधान हो जाय और भोगोंमें कोई सुख नहीं
-है, आजतक कोईसा भी संयोग नहीं रहा, रहना सम्भव ही नहीं -- ऐसा समझ ले, तो
-सांसारिक संयोगजन्य सुखकी इच्छा मिट जायगी और वास्तविक, सर्वोपरि, नित्य
-रहनेवाले सुखकी इच्छा (जो कि आवश्यकता है) जाग्रत् हो जायगी। यह आवश्यकता
-ज्योंज्यों जाग्रत् होगी, त्योंहीत्यों नाशवान् पदार्थोंसे विमुखता होती
-चली जायगी। नाशवान् पदार्थोंसे सर्वथा विमुखता होनेपर मेरी स्थिति तो
-अनादिकालसे परमात्मामें ही है -- इसका अनुभव हो जायगा।  
+सम्पूर्ण जीव भगवान्में ही स्थित रहते हैं। भगवान्में स्थित रहते हुए भी जीवोंके शरीरोंमें उत्पत्ति, स्थिति और प्रलयका क्रम चलता रहता है क्योंकि सभी शरीर परिवर्तनशील हैं और यह जीव स्वयं अपरिवर्तनशील है। इस जीवकी परमात्माके साथ तात्त्विक एकता है। परन्तु जब यह जीव परमात्मासे विमुख होकर शरीरके साथ,अपनी एकता मान लेता है, तब इसे मैंपनकी स्वतन्त्र सत्ताका भान होने लगता है कि मैं शरीर हूँ। इस मैंपनमें एक तो परमात्माका अंश है और एक प्रकृतिका अंश है -- यह जीवका स्वरूप हुआ। जीव अंश तो है परमात्माका, पर पकड़ लेता है प्रकृतिके अंशको। इस मैंपनमें जो प्रकृतिका अंश है, वह स्वतः ही प्रकृतिकी तरफ खिंचता है। परन्तु प्रकृतिके अंशके साथ तादात्म्य होनेसे परमात्माका अंश जीव उस खिंचावको अपना खिंचाव मान लेता है और मुझे सुख मिल जाय, धन मिल जाय,भोग मिल जाय -- ऐसा भाव कर लेता है। ऐसा भाव करनेसे वह परमात्मासे विशेष विमुख हो जाता है। उसमें संसारका सुख हरदम रहे पदार्थोंका संयोग हरदम रहे यह शरीर मेरे साथ और मैं शरीरके साथ सदा रहूँ -- ऐसी जो इच्छा रहती है, यह इच्छा वास्तवमें परमात्माके साथ रहनेकी है क्योंकि उसका नित्य सम्बन्ध तो परमात्माके साथ ही है। जीव शरीरोंके साथ कितना ही घुलमिल जाय, पर परमात्माकी तरफ उसका खिंचाव कभी मिटता नहीं, मिटनेकी सम्भावना ही नहीं। मैं नित्यनिरन्तर रहूँ, सदा रहूँ, सदा सुखी रहूँ तथा मुझे सर्वोपरि सुख मिले -- इस रूपमें परमात्माका खिंचाव रहता ही है। परन्तु उससे भूल यह होती है कि वह (जडअंशकी मुख्यतासे) इस सर्वोपरि सुखको जडके द्वारा ही प्राप्त करनेकी इच्छा करता है। वह भूलसे उस सुखको चाहने लगता है, जिस सुखपर उसका अधिकार नहीं है। अगर वह सजग, सावधान हो जाय और भोगोंमें कोई सुख नहीं है, आजतक कोईसा भी संयोग नहीं रहा, रहना सम्भव ही नहीं -- ऐसा समझ ले, तो सांसारिक संयोगजन्य सुखकी इच्छा मिट जायगी और वास्तविक, सर्वोपरि, नित्य रहनेवाले सुखकी इच्छा (जो कि आवश्यकता है) जाग्रत् हो जायगी। यह आवश्यकता ज्योंज्यों जाग्रत् होगी, त्योंहीत्यों नाशवान् पदार्थोंसे विमुखता होती चली जायगी। नाशवान् पदार्थोंसे सर्वथा विमुखता होनेपर मेरी स्थिति तो अनादिकालसे परमात्मामें ही है -- इसका अनुभव हो जायगा।  
   
-***सम्बन्ध--***पूर्वश्लोकमें भगवान्ने सम्पूर्ण प्राणियोंकी स्थिति
-अपनेमें बतायी, पर उनके महासर्ग और महाप्रलयका वर्णन करना बाकी रह गया। अतः
-उसका वर्णन आगेके दो श्लोकोंमें करते हैं।
+***सम्बन्ध--***पूर्वश्लोकमें भगवान्ने सम्पूर्ण प्राणियोंकी स्थिति अपनेमें बतायी, पर उनके महासर्ग और महाप्रलयका वर्णन करना बाकी रह गया। अतः उसका वर्णन आगेके दो श्लोकोंमें करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।9.6।। इस गुत्थी को सुलझाने का प्रयत्न कर रहे भ्रमित राजकुमार अर्जुन को
-भगवान् श्रीकृष्ण एक सुन्दर एवं स्पष्ट दृष्टान्त देकर उसकी सहायता करते
-हैं। किसी ऐसी वस्तु की कल्पना कर सकना अत्यन्त कठिन है जो सर्वत्र
-विद्यमान है; जिसमें सबकी स्थिति है और फिर भी; वह स्वयं उन सब वस्तुओं के
-दोषों से लिप्त या बद्ध नहीं होती। सामान्य मनुष्य की बुद्धि इस ज्ञान की
-ऊँचाई तक सरलता से उड़ान नहीं भर सकती। शिष्य की ऐसी बुद्धि के लिये एक टेक
-या आश्रय के रूप में यहाँ एक अत्यन्त सुन्दर और आकर्षक उदाहरण प्रस्तुत
-किया गया है; जिसकी सहायता से स्वयं को ऊँचा उठाकर वह अपने ही परिच्छेदों
-के परे दृष्टिपात करके अनन्त तत्त्व के विस्तार का दर्शन कर सके। स्थूल कभी
-सूक्ष्म को सीमित नहीं कर सकता। जैसे किसी कवि ने गाया है; पाषाण की
-दीवारें कारागृह नहीं बनातीं; क्योंकि एक बन्दी के शरीर को वहाँ बन्दी बना
-लेने पर भी उसके विचार अपने मित्र और बन्धुओं के पास पहुँचने में नित्य
-मुक्त हैं; स्वतन्त्र हैं। स्थूल पाषाण की दीवारें उसके सूक्ष्म विचारों की
-उड़ान पर प्रतिबन्ध नहीं लगा सकतीं। यदि एक बार इस सिद्धांत को भली भांति
-समझ लें; तो यह दृष्टान्त अत्यन्त भाव व्यंजक बनकर अपने गूढ़ अभिप्रायों को
-प्रदर्शित कर देता है। वायु का बहना; घूर्णन करना और भंवर के रूप में वेग से
-घूमना यह सब कुछ एक आकाश में होता है। आकाश उन सबको आश्रय देकर उन्हें
-सर्वत्र व्याप्त किये रहता है; किन्तु वे किसी भी प्रकार से आकाश को सीमित
-नहीं करते। सामान्य बौद्धिक क्षमता का साधक भी यदि इस दृष्टान्त का मनन
-करे; तो वह आत्मा और अनात्मा के बीच के वास्तविक संबंध को समझ सकता है; उसे
-परिभाषित कर सकता है। सत्य वस्तु मिथ्या का आधार है मिथ्या तादात्म्य से
-उत्पन्न असंख्य जीव नित्य और सत्य वस्तु में ही रहते हुए सुखदुख; कष्ट और
-पीड़ा का जीवन जीते हुए दिखाई देते हैं। परन्तु मिथ्या वस्तु कभी सत्य को
-सीमित या दोषलिप्त नहीं कर सकती। वायु के विचरण से आकाश में कोई गति नहीं
-आती आकाश वायु के सब गुण धर्मों से मुक्त रहता है। सर्वव्यापक आकाश की
-तुलना में; जिसमें कि असंख्य ग्रह नक्षत्र; तारामण्डल अमाप गति से घूम रहे
-हैं; यह वायुमण्डल और उसके विकार तो पृथ्वी की सतह से कुछ मील की ऊँचाई तक
-ही होते हैं। अनन्त सत्य की व्यापक विशालता में; अविद्याजनित मिथ्या जगत्
-के परिवर्तन की रंगभूमि मात्र एक नगण्य क्षेत्र है৷৷. और वहाँ भी सत्य और
-मिथ्या के बीच संबंध वही है; जो चंचल वायु और अनन्त आकाश में है। यह श्लोक
-केवल शब्दों के द्वारा सत्य का वर्णन करने के लिए नहीं है। व्याख्याकारों
-का वर्णन कितना ही सत्य क्यों न हो प्रत्येक जिज्ञासु साधक को इनके अर्थ पर
-स्वयं चिन्तनमनन करना होगा। तब पूर्वाध्याय में आपके बताये हुए पुनर्जन्म के
-सिद्धांत और ब्रह्माजी के दिन और रात में होने वाली सृष्टि और प्रलय की कथा
-की स्थिति क्या होगी इस पर कहते हैं --
+॥9.6॥ इस गुत्थी को सुलझाने का प्रयत्न कर रहे भ्रमित राजकुमार अर्जुन को भगवान् श्रीकृष्ण एक सुन्दर एवं स्पष्ट दृष्टान्त देकर उसकी सहायता करते हैं। किसी ऐसी वस्तु की कल्पना कर सकना अत्यन्त कठिन है जो सर्वत्र विद्यमान है; जिसमें सबकी स्थिति है और फिर भी; वह स्वयं उन सब वस्तुओं के दोषों से लिप्त या बद्ध नहीं होती। सामान्य मनुष्य की बुद्धि इस ज्ञान की ऊँचाई तक सरलता से उड़ान नहीं भर सकती। शिष्य की ऐसी बुद्धि के लिये एक टेक या आश्रय के रूप में यहाँ एक अत्यन्त सुन्दर और आकर्षक उदाहरण प्रस्तुत किया गया है; जिसकी सहायता से स्वयं को ऊँचा उठाकर वह अपने ही परिच्छेदों के परे दृष्टिपात करके अनन्त तत्त्व के विस्तार का दर्शन कर सके। स्थूल कभी सूक्ष्म को सीमित नहीं कर सकता। जैसे किसी कवि ने गाया है; पाषाण की दीवारें कारागृह नहीं बनातीं; क्योंकि एक बन्दी के शरीर को वहाँ बन्दी बना लेने पर भी उसके विचार अपने मित्र और बन्धुओं के पास पहुँचने में नित्य मुक्त हैं; स्वतन्त्र हैं। स्थूल पाषाण की दीवारें उसके सूक्ष्म विचारों की उड़ान पर प्रतिबन्ध नहीं लगा सकतीं। यदि एक बार इस सिद्धांत को भली भांति समझ लें; तो यह दृष्टान्त अत्यन्त भाव व्यंजक बनकर अपने गूढ़ अभिप्रायों को प्रदर्शित कर देता है। वायु का बहना; घूर्णन करना और भंवर के रूप में वेग से घूमना यह सब कुछ एक आकाश में होता है। आकाश उन सबको आश्रय देकर उन्हें सर्वत्र व्याप्त किये रहता है; किन्तु वे किसी भी प्रकार से आकाश को सीमित नहीं करते। सामान्य बौद्धिक क्षमता का साधक भी यदि इस दृष्टान्त का मनन करे; तो वह आत्मा और अनात्मा के बीच के वास्तविक संबंध को समझ सकता है; उसे परिभाषित कर सकता है। सत्य वस्तु मिथ्या का आधार है मिथ्या तादात्म्य से उत्पन्न असंख्य जीव नित्य और सत्य वस्तु में ही रहते हुए सुखदुख; कष्ट और पीड़ा का जीवन जीते हुए दिखाई देते हैं। परन्तु मिथ्या वस्तु कभी सत्य को सीमित या दोषलिप्त नहीं कर सकती। वायु के विचरण से आकाश में कोई गति नहीं आती आकाश वायु के सब गुण धर्मों से मुक्त रहता है। सर्वव्यापक आकाश की तुलना में; जिसमें कि असंख्य ग्रह नक्षत्र; तारामण्डल अमाप गति से घूम रहे हैं; यह वायुमण्डल और उसके विकार तो पृथ्वी की सतह से कुछ मील की ऊँचाई तक ही होते हैं। अनन्त सत्य की व्यापक विशालता में; अविद्याजनित मिथ्या जगत् के परिवर्तन की रंगभूमि मात्र एक नगण्य क्षेत्र है… और वहाँ भी सत्य और मिथ्या के बीच संबंध वही है; जो चंचल वायु और अनन्त आकाश में है। यह श्लोक केवल शब्दों के द्वारा सत्य का वर्णन करने के लिए नहीं है। व्याख्याकारों का वर्णन कितना ही सत्य क्यों न हो प्रत्येक जिज्ञासु साधक को इनके अर्थ पर स्वयं चिन्तनमनन करना होगा। तब पूर्वाध्याय में आपके बताये हुए पुनर्जन्म के सिद्धांत और ब्रह्माजी के दिन और रात में होने वाली सृष्टि और प्रलय की कथा की स्थिति क्या होगी इस पर कहते हैं --
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।9.6।। जैसे सर्वत्र विचरण करने वाली महान् वायु सदा आकाश में स्थित रहती
-हैं, वैसे ही सम्पूर्ण भूत मुझमें स्थित हैं, ऐसा तुम जानो।।
+॥9.6॥ जैसे सर्वत्र विचरण करने वाली महान् वायु सदा आकाश में स्थित रहती हैं, वैसे ही सम्पूर्ण भूत मुझमें स्थित हैं, ऐसा तुम जानो॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जैसे आकाशसे उत्पन्न सर्वत्र विचरनेवाला महान् वायु सदा आकाशमें ही स्थित है, वैसे ही मेरे संकल्पद्वारा उत्पन्न होनेसे सम्पूर्ण भूत मुझमें स्थित हैं, ऐसा जान[१_६]॥६॥  
+सम्बन्ध—विज्ञानसहित ज्ञानका वर्णन करते हुए भगवान्ने यहाँतक प्रभावसहित अपने निराकारस्वरूपका तत्त्व समझानेके लिये अपनेको सबमें व्यापक, सबका आधार, सबका उत्पादक, असंग और निर्विकार बतलाया। अब अपने भूतभावन स्वरूपका स्पष्टीकरण करते हुए सृष्टिरचनादि कर्मोंका तत्त्व समझाते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥9.6॥ जैसे सदा हर ओर फैले हुये आकाश में वायु चलती रहती है, उसी प्रकार सभी जीव मुझ में स्थित हैं ।
 </details>
 </details>
 

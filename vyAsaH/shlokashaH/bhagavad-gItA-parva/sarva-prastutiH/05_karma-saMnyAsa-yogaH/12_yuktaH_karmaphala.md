@@ -16,10 +16,16 @@ title = "12 युक्तः कर्मफलम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/05_karma-saMnyAsa-yogaH/12_yuktaH_karmaphala.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम्।  
 अयुक्तः कामकारेण फले सक्तो निबध्यते॥5.12॥
+</details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम् ।  
+अयुक्तः कामकारेण फले सक्तो निबद्ध्यते॥१२॥
 </details>
 </details>
 
@@ -33,6 +39,7 @@ title = "12 युक्तः कर्मफलम्"
 ॥5.12॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥5.12॥ एकस्यैव कर्मणो बन्ध-हेतुत्वं मोक्ष-हेतुत्वं च फल-सङ्ग-तद्-अभावादि-रूप-सहकारि-विशेषाद् युज्यत इतीमम् अर्थं विशदयति -- **युक्त** इति श्लोकेन।
@@ -42,6 +49,7 @@ title = "12 युक्तः कर्मफलम्"
 **युक्त** आत्म-व्यतिरिक्त-फलेष्व् अचपल आत्मैक-प्रवणः,
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 5.12 A Yogin is one who has no hankering for fruits other than the self, and who is exclusively devoted to the self.
@@ -57,6 +65,7 @@ title = "12 युक्तः कर्मफलम्"
 **कर्म-फलं त्यक्त्वा** केवलात्म-शुद्धये कर्मानुष्ठाय **नैष्ठिकीं शान्तिम् आप्नोति** -- स्थिराम् आत्मानुभव-रूपां निर्वृतिम् आप्नोति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 If a man renounces the fruits of actions and performs actions merely for the purification of himself, he attains lasting peace, i.e., he attains bliss which is of the form of lasting experience of the self.
@@ -75,6 +84,7 @@ If a man renounces the fruits of actions and performs actions merely for the pur
 **अयुक्त** आत्म-व्यतिरिक्त-फलेषु चपल आत्मावलोकन-विमुखः **काम-कारेण फले सक्तः** कर्माणि कुर्वन् नित्यं कर्मभिर् **बध्यते** -- नित्य-संसारी भवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The unsteady person is one who is inclined towards fruits other than the self. He has turned himself away from the vision of the self. Being impelled by desire, he becomes attached to fruits of actions, and remains bound for ever by them. That is, he becomes a perpetual Samsarin or one involved in transmigratory cycle endlessly.
@@ -95,6 +105,7 @@ The unsteady person is one who is inclined towards fruits other than the self. H
 अथ देहाकार-परिणतायां प्रकृतौ कर्तृत्व-सन्न्यास उच्यते --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 What is said is this: Free of attachment for fruits and attributing one's actions to Prakrti which has developed into the form of senses, one should perform actions merely to free the self from bondage. Next, the shifting of agency to Prakrti, from which the body has come into existence, is described:
@@ -105,6 +116,16 @@ What is said is this: Free of attachment for fruits and attributing one's action
 <details><summary>Govindacharya</summary>
 
 'The yuktaḥ, forsaking actions' fruit, attains to everlasting rest. The a-yuktaḥ, prompted by lust, clings to fruit thereof, and remains bound.'
+
+Yuktaḥ is the right performer of action, or he who does not desire for other fruition save ātma,—in other words, who centres all his love in ātma. He resigns fruit of works, and performs work merely for the purpose of self-purification. And he attains permanent peace, i. e., the eternal beatitude of ātma-enjoyment.
+
+A-yuktaḥ is the wrong performer of action, or he who desires for other fruits than ātma, or who is averse to obtaining ātma-vision. Incited by lust, he hungers for fruit. The acts of such a person therefore perpetually bind him down. That is, he becomes a constant saṁsārī[^gov_5_12_1] (the creature of incessant material limitations).
+
+[^gov_5_12_1]: See note 1, p: 61.
+
+Hence, he who is weaned from attachment to fruit, shall (credit or) attribute all action to matter,—manifesting itself in the shape of the senses—and act for effecting ātma's deliverance from bondage.
+
+(After saying how agency of action may be imputed to the senses etc., or parts or members of the body), it is now shown how agency of action may be attributed to the body itself, an aggregate of matter.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -415,6 +436,13 @@ matter is only existing in all these forms and as told earlier पश्यन�
 
 the karma to matter addressed as brahma here. then having given up attachment to fruits and reflecting that ‘I am not doing anything’ and does karmas, such a person even though is present being associated with matter does not get tainted by the sin which binds one to samsara.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A true Karma-Yogi (whose goal is to attain Liberation), renouncing all Karma-Phalam (the fruits of all actions) attains ever-lasting peace (of experiencing Bhagavath-anubhavam of Sri-Krishna in Parama-padham, after leaving this body). But, anyone engrossed with material objects (not a Karma-Yogi), who is attached to the Karma-Phalam, does all actions impelled by desires, and is bound to the material world – samsaara (with unending and repeated cycles of Births-&-Deaths).
+
+(The Yogi does all actions, without attachment to Karma-Phalam, to free the Soul from Samsaara and gets Liberation from the endless cycles of repeated Births-&-Deaths. But, the unsteady person does all actions, with full attachment to the Karma-Phalam that is resulting in bondage, ending up in endless cycles of repeated Births-&-Deaths).
+</details>
 </details>
 
 </div>
@@ -424,103 +452,126 @@ the karma to matter addressed as brahma here. then having given up attachment to
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥5.12॥ **युक्तः** ईश्वराय कर्माणि करोमि न मम फलाय इत्य्-एवं समाहितः सन् **कर्म-फलं त्यक्त्वा** परित्यज्य शान्तिं मोक्षाख्याम् **आप्नोति नैष्ठिकीं** निष्ठायां भवां सत्त्व-शुद्धि-ज्ञान-प्राप्ति-सर्व-कर्म-संन्यास-ज्ञान-निष्ठाक्रमेणेति वाक्य-शेषः।  
-यस् तु पुनः अयुक्तः असमाहितः **कामकारेण** करणं कारः कामस्य कारः  
-कामकारः तेन कामकारेण काम-प्रेरिततय  
-इत्यर्थः मम फलाय इदं करोमि कर्म इत्य्-एवं **फले सक्तः निबध्यते।** अतः त्वं युक्तो भव इत्य् अर्थः॥  
-यस् तु परमार्थदर्शी सः
-</details>
+॥5.12॥ **युक्तः** ईश्वराय कर्माणि करोमि न मम फलाय इत्य्-एवं समाहितः सन् **कर्म-फलं त्यक्त्वा** परित्यज्य शान्तिं मोक्षाख्याम् **आप्नोति नैष्ठिकीं** निष्ठायां भवां सत्त्व-शुद्धि-ज्ञान-प्राप्ति-सर्व-कर्म-संन्यास-ज्ञान-निष्ठाक्रमेणेति वाक्य-शेषः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.12॥ **युक्तः** ईश्वराय कर्माणि करोमि न मम फलाय इत्येवं समाहितः सन् **कर्मफलं त्यक्त्वा** परित्यज्य शान्तिं मोक्षाख्याम् **आप्नोति नैष्ठिकीं** निष्ठायां भवां सत्त्वशुद्धिज्ञानप्राप्तिसर्वकर्मसंन्यासज्ञाननिष्ठाक्रमेणेति वाक्यशेषः। यस्तु पुनः अयुक्तः असमाहितः **कामकारेण** करणं कारः कामस्य कारः कामकारः तेन कामकारेण कामप्रेरिततयेत्यर्थः मम फलाय इदं करोमि कर्म इत्येवं **फले सक्तः निबध्यते।** अतः त्वं युक्तो भव इत्यर्थः॥ यस्तु परमार्थदर्शी सः
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-5.12 Tyaktva, giving up; karma-phalam, the result of work; yuktah, by
-becoming resolute in faith, by having this conviction thus-'Actions are
-for God, not for my gain'; apnoti, attains; santim, Peace, called
-Liberation; naisthikim arising from steadfastness. It is to be
-understood that he attains this through the stages of purification of
-the heart, acisition of Knowledge, renunciation of all actions, and
-steadfastness in Knowledge. On the other hand, however, he who is
-ayuktah, lacking in resolute faith; he, phale saktah, being attached to
-result; thinking, 'I am doing this work for my gain'; kama-karena, under
-the impulsion of desire-kara is the same as karana (action); the action
-of desire (kama-kara; under that impulsion of desire, i.e. being
-prompted by desire; nibadhyate, gets bound. Therefore you become
-resolute in faith. This is the idea. But one who has experienced the
-supreme Reality-
+5.12 Tyaktva, giving up; karma-phalam, the result of work; yuktah, by becoming resolute in faith, by having this conviction thus-'Actions are for God, not for my gain'; apnoti, attains; santim, Peace, called Liberation; naisthikim arising from steadfastness. It is to be understood that he attains this through the stages of purification of the heart, acisition of Knowledge, renunciation of all actions, and steadfastness in Knowledge.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.12॥ क्योंकि सब कर्म ईश्वरके लिये ही हैं मेरे फलके लिये नहीं इस
-प्रकार निश्चयवाला योगी कर्मफलका त्याग करके ज्ञाननिष्ठामें होनेवाली
-मोक्षरूप परम शान्तिको प्राप्त हो जाता है। यहाँ पहले अन्तःकरणकी शुद्धि
-फिर ज्ञानप्राप्ति फिर सर्वकर्मसंन्यासरूप ज्ञाननिष्ठाकी प्राप्ति इस
-प्रकार क्रमसे परम शान्तिको प्राप्त होता है इतना वाक्य अधिक समझ लेना
-चाहिये। परंतु जो अयुक्त है अर्थात् उपर्युक्त निश्चयवाला नहीं है वह कामकी
-प्रेरणासे अपने फलके लिये यह कर्म मैं करता हूँ इस प्रकार फलमें आसक्त होकर
-बँधता है। इसलिये तू युक्त हो अर्थात् उपर्युक्त निश्चयवाला हो यह अभिप्राय
-है। करणका नाम कार है कामके करणका नाम कामकार है उसमें तृतीया विभक्ति
-जो़ड़नेसे कामके कारणसे अर्थात् कामकी प्रेरणासे यह अर्थ हुआ।
+॥5.12॥ क्योंकि सब कर्म ईश्वरके लिये ही हैं मेरे फलके लिये नहीं इस प्रकार निश्चयवाला योगी कर्मफलका त्याग करके ज्ञाननिष्ठामें होनेवाली मोक्षरूप परम शान्तिको प्राप्त हो जाता है। यहाँ पहले अन्तःकरणकी शुद्धि फिर ज्ञानप्राप्ति फिर सर्वकर्मसंन्यासरूप ज्ञाननिष्ठाकी प्राप्ति इस प्रकार क्रमसे परम शान्तिको प्राप्त होता है इतना वाक्य अधिक समझ लेना चाहिये।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.12॥ इतश् च सङ्गं त्यक्त्वा कर्मानुष्ठानं त्वया कर्तव्यम् इत्याह
-**यस्माच् चेति।** युक्तः सन्फलं त्यक्त्वा  
-कर्म कुर्वन्मोक्षाख्यां शान्तिं
-यस्माद् आप्नोति तस्माच् च त्वया सङ्गं त्यक्त्वा कर्म कर्तव्यम् इति योजना।
-विपक्षे दोषम् आह **अयुक्त इति।** युक्तत्वं व्याकरोति **ईश्वरायेति।** फलं
-परित्यज्य कर्म कुर्वन्निति शेषः।  
-नैष्ठिकी शान्तिर् इत्य् एतद् एव विशदयति
-**सत्त्वेति।** द्वितीयमर्धं विभजते **यस्त्विति।** असमाधाने दोषाद् अर्जुनस्य
-नियोगं दर्शयति **अतस्त्वम् इति।**
+॥5.12॥ इतश् च सङ्गं त्यक्त्वा कर्मानुष्ठानं त्वया कर्तव्यम् इत्याह **यस्माच् चेति।** युक्तः सन्फलं त्यक्त्वा  
+कर्म कुर्वन्मोक्षाख्यां शान्तिं यस्माद् आप्नोति तस्माच् च त्वया सङ्गं त्यक्त्वा कर्म कर्तव्यम् इति योजना। विपक्षे दोषम् आह **अयुक्त इति।** युक्तत्वं व्याकरोति **ईश्वरायेति।** फलं परित्यज्य कर्म कुर्वन्निति शेषः। नैष्ठिकी शान्तिर् इत्य् एतद् एव विशदयति **सत्त्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लाक्कर्मङ्गळुम् ईस्वरऩुक्के। ऎऩ्ऩुडैय पलत्तिऩ् पॊरुट्टु अऩ्ऱु ऎऩ्ऱु मऩदै निलैनिऱुत्तिक्कॊण्डु कर्मबलत्तै तियागम् सॆय्दु ञाऩनिष्ट्टैयाल् मोक्षम् ऎऩप्पडुम् सान्दियै अडैगिऱाऩ्।
+
+इङ्गु मुदलिल् अन्दक्करण सुत्ति, पिऩ् ञाऩप्राप्ति अदऩ्बिऩ् कर्म सन्नियास रूब ञाऩनिष्ट्टैयिऩ् पिराप्त्ति इन्द पिरगारम् क्रममाग सान्दियै अडैगिऱाऩ् ऎऩ्बदु वाक्कियत्तिल् तॊक्कि निऱ्किऱदु।
+
+</details>
+
+</details>
+
+  
+यस् तु पुनः अयुक्तः असमाहितः **कामकारेण** करणं कारः कामस्य कारः  
+कामकारः तेन कामकारेण काम-प्रेरिततय  
+इत्यर्थः मम फलाय इदं करोमि कर्म इत्य्-एवं **फले सक्तः निबध्यते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+On the other hand, however, he who is ayuktah, lacking in resolute faith; he, phale saktah, being attached to result; thinking, 'I am doing this work for my gain'; kama-karena, under the impulsion of desire-kara is the same as karana (action); the action of desire (kama-kara; under that impulsion of desire, i.e. being prompted by desire; nibadhyate, gets bound.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जो अयुक्त है अर्थात् उपर्युक्त निश्चयवाला नहीं है वह कामकी प्रेरणासे अपने फलके लिये यह कर्म मैं करता हूँ इस प्रकार फलमें आसक्त होकर बँधता है। इसलिये तू युक्त हो अर्थात् उपर्युक्त निश्चयवाला हो यह अभिप्राय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+द्वितीयमर्धं विभजते **यस्त्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎवऩदु मऩम् ऒरुनिलैप्पडविल्लैयो अवऩ् कामत्तिऩाल् पिरेरिक्कप्पट्टु ऎऩ्ऩुडैय पलत्तिऩ् पॊरुट्टु इन्द कर्मत्तैच् चॆय्गिऱेऩ् ऎऩ्ऱु इव्वाऱु पलत्तिल् आसै उळ् ळवऩागि पन्दप्पडुगिऱाऩ्। आगैयाल् नी कर्मयोगत्तिल् ऒरु निलैप्पट्ट मऩत्तिऩै उडैयवऩागि इरु ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+अतः त्वं युक्तो भव इत्य् अर्थः॥   
+यस् तु परमार्थदर्शी सः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore you become resolute in faith. This is the idea. But one who has experienced the supreme Reality-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+करणका नाम कार है कामके करणका नाम कामकार है उसमें तृतीया विभक्ति जो़ड़नेसे कामके कारणसे अर्थात् कामकी प्रेरणासे यह अर्थ हुआ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+असमाधाने दोषाद् अर्जुनस्य नियोगं दर्शयति **अतस्त्वम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् परमार्त्त तर्सियो (यदार्त्त ञाऩियो) अवऩ् -
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥5.12॥ किंच **युक्त इति।** युक्तो ब्रह्मण्याधाय
-कर्माणीत्यादिनोक्त-लक्षणः कर्मणां फलं त्यक्त्वा ईश्वरे समर्प्य शान्तिं
-कैवल्यं नैष्ठिकीं सत्वशुद्ध्यादि-क्रम-प्राप्त-ब्रह्म-निष्ठा-फल-भूतां
-प्राप्नोति।  
-अयुक्तस् तद् विपरीतः काम-कारेण स्वैर-वृत्त्या फले सक्तः सन्
-नितरां बध्यते।
+॥5.12॥ किंच **युक्त इति।** युक्तो ब्रह्मण्याधाय कर्माणीत्यादिनोक्त-लक्षणः कर्मणां फलं त्यक्त्वा ईश्वरे समर्प्य शान्तिं कैवल्यं नैष्ठिकीं सत्वशुद्ध्यादि-क्रम-प्राप्त-ब्रह्म-निष्ठा-फल-भूतां प्राप्नोति।  
+अयुक्तस् तद् विपरीतः काम-कारेण स्वैर-वृत्त्या फले सक्तः सन् नितरां बध्यते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥5.12॥ न केवलं सत्त्वशुद्य्धर्थम् एव कर्माण्य् अनुष्ठेयान्य् अपि तु परं-परया
-मोक्षायापीत्याह **युक्त इति।** युक्तः परमेश्वराय कर्माणि न मम
-फलायेत्येवं समाहितः सन् फर्मफलं परित्यज्य शान्तिं मोक्षाख्यां नैष्ठिकीं
-निष्ठायां भवां सत्त्व-शुद्धि-ज्ञान-प्राप्ति-सर्व-कर्म-संन्यास-ज्ञान-निष्ठाक्रमेण
-प्राप्नोति।  
+॥5.12॥ न केवलं सत्त्वशुद्य्धर्थम् एव कर्माण्य् अनुष्ठेयान्य् अपि तु परं-परया मोक्षायापीत्याह **युक्त इति।** युक्तः परमेश्वराय कर्माणि न मम फलायेत्येवं समाहितः सन् फर्मफलं परित्यज्य शान्तिं मोक्षाख्यां नैष्ठिकीं निष्ठायां भवां सत्त्व-शुद्धि-ज्ञान-प्राप्ति-सर्व-कर्म-संन्यास-ज्ञान-निष्ठाक्रमेण प्राप्नोति।  
 विपक्षे दोषम् आह।  
-यस् तु पुनर् अयुक्तो ऽसमाहितः काम-कारेण
-काम-प्रेरणया फलार्थम् इदं कर्म करो मीत्येवं फले सक्तः स निबध्यते ऽतस्त्वं
-युक्तः सन् कर्माणि कुर्वित्यभिप्रायः।
+यस् तु पुनर् अयुक्तो ऽसमाहितः काम-कारेण काम-प्रेरणया फलार्थम् इदं कर्म करो मीत्येवं फले सक्तः स निबध्यते ऽतस्त्वं युक्तः सन् कर्माणि कुर्वित्यभिप्रायः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥5.12॥ कर्तृत्वाभिमान-साम्ये ऽपि तेनैव कर्मणा कश्चिन्मुच्यते कश्चित् तु
-बध्यत इति वैषम्ये को हेतुर् इति तत्राह युक्तः  
-ईश्वरायैवैतानि कर्माणि न मभ
-फलायेत्येवम्-अभिप्रायवान् कर्म-फलं त्यक्त्वा कर्माणि कुर्वन् शान्तिं
-मोक्षा ख्यामाप्नोति।  
-नैष्ठिकीं सत्त्वशुद्धिं
-नित्यानित्यवस्तु-विवेक-संन्यास-ज्ञान-निष्ठाक्रमेण जाताम् इति यावत्।  
-यस् तु
-पुनर् अयुक्त ईश्वरायैवैतानि कर्माणि  
-न मम फलायेत्यभिप्राय-शून्यः स काम-कारेण
-कामतः प्रवृत्त्या मम फलायैवेदं कर्म करोमीति फले सक्तो निबध्यते
-कर्मभिर् नितरां संसार-बन्धं प्राप्नोति।  
-यस्माद् एवं तस्मात्त्वम् अपि युक्तः
-सन्कर्माणि कुर्व् इति वाक्य-शेषः।
+॥5.12॥ कर्तृत्वाभिमान-साम्ये ऽपि तेनैव कर्मणा कश्चिन्मुच्यते कश्चित् तु बध्यत इति वैषम्ये को हेतुर् इति तत्राह युक्तः  
+ईश्वरायैवैतानि कर्माणि न मभ फलायेत्येवम्-अभिप्रायवान् कर्म-फलं त्यक्त्वा कर्माणि कुर्वन् शान्तिं मोक्षा ख्यामाप्नोति।  
+नैष्ठिकीं सत्त्वशुद्धिं नित्यानित्यवस्तु-विवेक-संन्यास-ज्ञान-निष्ठाक्रमेण जाताम् इति यावत्।  
+यस् तु पुनर् अयुक्त ईश्वरायैवैतानि कर्माणि  
+न मम फलायेत्यभिप्राय-शून्यः स काम-कारेण कामतः प्रवृत्त्या मम फलायैवेदं कर्म करोमीति फले सक्तो निबध्यते कर्मभिर् नितरां संसार-बन्धं प्राप्नोति।  
+यस्माद् एवं तस्मात्त्वम् अपि युक्तः सन्कर्माणि कुर्व् इति वाक्य-शेषः।
 </details>
 
 <details><summary>रामरायः - १२</summary>
@@ -548,6 +599,8 @@ supreme Reality-
 <details><summary>Mahadeva Sastri</summary>
 
 The steady-minded one, abandoning the fruit of action, attains the peace born of devotion. The unsteady one, attached to the fruit through the action of desire, is firmly bound.
+
+The steady-minded man who, resolved that "I do actions for the sake of the Lord, not for my benefit," abandons the fruit of action attains the peace called moksha, as the result of devotion, through the following stages: first, purity of the mind; then, attainment of knowledge; then, renunciation of all actions; and lastly, devotion to knowledge. But he who is unsteady is led by desire and is attached to the fruit, thinking 'I do this act for my benefit.' He is firmly bound. Wherefore, be thou steady-minded.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -593,6 +646,33 @@ The steady-minded one, abandoning the fruit of action, attains the peace born of
 चित्त-शुद्धि-विकलस्यैवं तावत् केवल-कर्म-संन्यासात् कर्मयोगो विशिष्यत इत्य् उक्त्वा  
 विशुद्ध-चित्तस्य सर्व-संन्यास एव श्रेष्ठ इत्युपदिशति—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-इतश्च त्वया फलसङ्गं त्यक्त्वा कर्मानुष्ठानं कर्तव्यम् इत्याह-युक्त इति । व्याख्या-युक्तः समाहितः सन् कर्मफलं त्यक्त्वा ऽईश्वराय कर्माणि करोमि न मम फलायऽ इत्येवं बुद्ध्वा (शास्त्रीयं कर्म कुर्वाणः) "नैष्ठिकीं
+
+निष्ठायां भवां शान्ति मोक्षाख्याम् आप्नोति प्राप्नोति सत्त्वशुद्धिज्ञानप्राप्तिसर्वकर्मसंन्यासज्ञाननिष्ठाक्रमेणेति वाक्यशेषः" इति भगवान् शङ्कराचार्यः । अयुक्तः असमाहितः (तु) कामकारेण कामप्रेरिततया फले ऽमम फलायेदं कर्मकरोमिऽ इत्येवं सक्तः बुद्धिं कुर्वन् निवध्यते । अतस्त्वं युक्तो भवेत्यर्थः ।  
+अवतरणम्-एवं तावत् चित्तशुद्धिशून्यस्य केवलात्संन्यासात् कर्मयोगो विशिष्यते इति प्रपञ्चितम् । इदानीं शुद्धचित्तस्य परमार्थदर्शनयोग्यतारूपतीव्रवैराग्यसम्पन्नस्य प्राप्तपरमार्थदर्शनस्य च सर्वकर्मसंन्यास एव श्रेयान् इत्याह-सर्वेति ।  
+व्याख्या-(यस्तु परमार्थदर्शी सः) वशी जितेन्द्रियः । एतेन कार्यकारणसंघातपारवश्यं पर्युदस्तम् । देही देहसम्बन्धाऽभिमानाभासवान्, सर्वकर्माणि नित्यनैमित्तिककाम्यप्रतिषिद्धानि सर्वाणि कर्माणि मनसा विवेकबुद्ध्या कर्मादौ अकर्मसंदर्शनेन हेतुना संन्यस्य संत्यज्य, नैव कुर्वन् (स्वयम्) न कारयन्, न (च) देहेन्द्रियादीनि क्रियासु प्रवर्त्तयन्, नवद्वारे-सप्त शीर्षण्यानि विषयोपलब्धिद्वाराणि, द्वे अधस्तने मूत्रपुरीषविसर्जनार्थं द्वारे, इति नवद्वाराणि सन्ति यस्मिन् तस्मिन् । पुरे पुरमिव पुरम्, तस्मिन्, शरीरे, आत्मैकस्वामिके तदर्थप्रयोजनैश्च इन्द्रियमनोबुद्धिविषयैरनेकरूपविज्ञानस्योत्पादकैः पौरैरिवाऽधिष्ठिते सुखम् आस्ते तिष्ठति त्यक्तवाङ्मनःकायचेष्टो यतिर्निरायासः प्रसन्नचित्त आत्मनोऽन्यत्र निवृत्तवाह्यसर्वप्रयोजनो भवतीति सुखम् आस्ते इत्युच्यते । यद्यपि सर्वो हि देही संन्यासी असंन्यासी वा देहे एव आस्ते तथापि न अनर्थकं विशेषणम् । यस्तु अज्ञो देही देहेन्द्रियसंग्घातमात्रात्मदर्शी, स ऽगेहे भूमौ आसने वा आस्तेऽ इत्यभिमन्यते । न हि तस्य ऽदेहे आसेऽहम्ऽ इति प्रत्ययः संभवति । तस्य देह एवात्मेति भानात् । देहादिसंघातव्यतिरिक्तात्मदर्शिनस्तु ऽदेहे आसेऽहम्ऽ इति प्रत्यय उपपद्यते । देहादिकर्मणाम् आत्मनि अविद्ययाऽध्यारोपितानां विद्यया विवेकज्ञानेन मनसा संन्यासश्च तस्योपपद्यते । उत्पन्नसम्यग्दर्शनस्य सर्वकर्मसंन्यासिनोऽपि जीवन्मुक्तस्य प्रारब्धफलककर्मसंस्कारदोषानुवृत्त्या देहे आसनं भवति । देह एव प्रारब्धकर्मफलशेषभोगोपपत्तेः प्रारब्धफलककर्मणां भोगादेव क्षयो न ज्ञानादिति न्यायस्य ब्रह्मसूत्रे उपपादितत्वात् । एवञ्च ऽदेहे (पुरे) आस्तेऽ इति विशेषणफलम्
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+युक्तः ईश्वरार्थमेवेदं कर्म न मदर्थमित्येवं समाहितः कर्मफलं त्यक्त्वा कर्म कुर्वन् ज्ञानद्वारा नैष्ठिकीमात्यन्तिकीं शान्तिं मोक्षाख्यामाप्नोति । अयुक्तः पूर्वोक्तायुक्तादन्यः फले सक्तः कामकारेण, कारः करणम्, कामप्रयुक्तकर्मानुष्ठानेनेति यावत् । निबध्यते ॥ एवं तावच्चित्तशुद्धिरहितस्य संन्यासात्कर्मयोगो विशिष्यत इत्येतत्प्रपञ्चितम् । इदानीं शुद्धचित्तस्य संन्यासः श्रेष्ठ इत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+कर्मेन्द्रियाणि ज्ञानेंद्रियाणि च इंद्रियार्थेषु स्वस्वविषयेषु वर्त्तंते प्रवर्त्तंते इति एवंप्रकारेण धारयन् धारयतीति धारयन् साक्षित्वेन आत्मानं निर्व्यापारं बुद्ध्या निश्चित्य ‘किंचिदपि अहं न करोमि’ इति मन्यते सः पापैः न लिप्यते ।  
+युक्त इति । युक्तः समाहितमनाः कर्म कर्माभिनिवेशं चेत्यपरं फलं अथवा कर्मफलं त्यक्त्वा कर्माणि कुर्वन् सन् नैष्ठिकीं निष्ठारूपां शांतिं
+
+मोक्षाख्यां शांतिं आप्नोति प्राप्नोति । अयुक्तस्य अनर्थं दर्शयति । अयुक्तः बहिर्मुखः विक्षिप्तचित्तः कामकारेण ऽअक्षय्यं ह वै चातुर्मास्ययाजिनः सुकृतं भवतिऽ - इति प्रलोभेन अथवा कामं मनोरथं कारयतीति कामकारः तेन अर्थवादवाक्यसमूहेन फले सक्तः सन् आसक्तः सन् निबद्ध्यते नितरां पुनः पुनः स्वर्गमृत्युजन्मप्राप्तिपाशेन बद्ध्यते ।  
+न कर्तृत्वमिति । प्रभुः ईश्वरः लोकस्य प्राणिसमूहस्य कर्तृत्वं कर्तृभावं कर्माणि इष्टकर्माणि न सृजति नोत्पादयति कर्मफलसंयोगमपि कर्मणः फलं कर्मफलं कर्मफलस्य संयोगः कर्मफलसंयोगः तं न सृजति नोत्पादयति । किं तु स्वभावस्तु प्राचीनसंस्कारस्तु प्रवर्त्तते कर्तृ-
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+तस्माच्च - युक्तः कर्मफलं त्यक्त्वा युक्तः ऽईश्वराय कर्माणि, न कर्म फलायऽ इत्येवं समाहितः सन्कर्मफलं त्यक्त्वा शान्तिं मोक्षाख्यामाप्नोति नैष्ठिकीं निष्ठायां भवाम् । सत्त्वशुद्धिज्ञानप्राप्तिसर्वकर्मसन्न्यासज्ञाननिष्ठाक्रमेणेति वाक्यशेषः । यस्तु पुनरयुक्तोऽसमाहितः । कामेन करणं कामकारस्तेन कामकारेण कामप्रेरणयेत्यर्थः । ऽमम फलायेदं करोमि कर्मऽ इत्येवं फले सक्तो निबध्यते, न मुक्तो भवेदित्यर्थः ।
 </details>
 </details>
 
@@ -603,24 +683,53 @@ The steady-minded one, abandoning the fruit of action, attains the peace born of
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥5.12॥ पुनर्युक्त्यादिनियमनार्थं युक्तायुक्तफलमाह युक्त इति। युक्तो
-योगयुक्तः।
+॥5.12॥ पुनर्युक्त्यादिनियमनार्थं युक्तायुक्तफलमाह युक्त इति। युक्तो योगयुक्तः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥5.12॥ तथापि युक्त इत्येतत् पुनरुक्तमित्यत आह **पुनरि**ति।
-युक्तिर्योगः। आदिपदेन सन्न्यासः। युक्तायुक्तेत्युपलक्षणम्।
-सन्न्यास्यसन्न्यासीत्यपि ग्राह्यम्। प्राक् सन्न्यासयोगौ मिलितावेव फलं
-साधयतो नान्यतरपरित्यागेनान्यतर इति नियमज्ञापनार्थं तयोः फलमुक्तम्।
-इदानीं तु तावेव मोक्षसाधनम् न तु तदुभयत्यागेनान्यदिति नियमज्ञापनाय
-योगसन्न्यासवतस्तदुभयाभाववतश्च मुक्तिसंसारविस्तारलक्षणं फलमाहेत्यर्थः।
-युक्तशब्दस्य सहिताद्यर्थनिवारणायार्थमाह **युक्त** इति।
+॥5.12॥ तथापि युक्त इत्येतत् पुनरुक्तमित्यत आह **पुनरि**ति। युक्तिर्योगः। आदिपदेन सन्न्यासः। युक्तायुक्तेत्युपलक्षणम्। सन्न्यास्यसन्न्यासीत्यपि ग्राह्यम्। प्राक् सन्न्यासयोगौ मिलितावेव फलं साधयतो नान्यतरपरित्यागेनान्यतर इति नियमज्ञापनार्थं तयोः फलमुक्तम्। इदानीं तु तावेव मोक्षसाधनम् न तु तदुभयत्यागेनान्यदिति नियमज्ञापनाय योगसन्न्यासवतस्तदुभयाभाववतश्च मुक्तिसंसारविस्तारलक्षणं फलमाहेत्यर्थः। युक्तशब्दस्य सहिताद्यर्थनिवारणायार्थमाह **युक्त** इति।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+योगरूपसंन्यासवतो मुक्तिर्भवतीति नोपचारमात्रमिति भावेन पुनः फलमुच्यते "ब्रह्मणि "इति । तत्र कर्मणां ब्रह्मण्याधानं नामाकरणमेवेत्यन्यथाप्रतीतिनिरासायाह ॥ तत्पूजेति ॥ आधानं कर्मणामिति शेषः । अन्यथा करोतीत्यस्य व्याघातादिति भावः । भवत्पक्षेऽपि यदि कर्माणि भगवत्कृतानि तर्हि जीवस्याकतृत्वं स्यात् । तथाच करोतीति व्याहतं स्यात् । मम शुभार्थमिति चासम्भवीत्यत आह ॥ स्वातन्त्र्येति ॥ कर्मणां भगवत्कृतत्वे जीवस्याकर्तृत्वं स्यादिति सत्यमेव । न च तावता जीवस्य कर्तृत्वफलसम्बन्धानुपपत्तिः । स्वतन्त्र्याभावविवक्षयैव अकर्तृत्वस्याभ्युपगतत्वेन भगवदधीनतया कर्तृत्वोपपत्तेरिति भावः । अस्वतन्त्रत्वे च जीवस्य भगवत्पूजाकर्तृत्वं शुभयोगश्च न युज्यते । अस्वतन्त्रे कर्तृशब्दप्रयोगस्य फलसम्बन्धस्य चादर्शनादित्याशंकां स्मृत्यैव परिहरति ॥ स्ववन्दनमिति ॥ कारितं शिशुनेति शेषः । शिशुकर्तृकं भवेदिति सम्बन्धः ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
 He who abandoning the fruit of action follows Yoga obtains the natural peace. He who destitute of Yoga is by force of desire attached to the result is bound down.
+
+V. Abandoning......action: of course, abandoning also desire, wish, thought, &c., of the fruit, i.e., becoming a Sanyasin as explained above. Follows Yoga: performs duties regarding them acts of worship of the Lord. Natural: essential. Peace: the essential blessedness to which the soul is restored. He......desire: he who has not become a Sanyasin in the above sense, i. e., does not perform duties without motives or desires and simply for the Lord's grace. To the result: to the limited consequences of action. Is bound down: is subject to endless sufferings of birth and death. (12.)
+
+A. The Sanyasa has been (verse 8) explained as renouncing Abhimana with regard to the soul's being an agent, by himself. Now the sense of the term is extended by stating that Sanyasa consists also in renouncing the Abhimana of thinking himself to be the director of another agent.
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ पुनरुक्तमिति ॥ सन्न्यासस्त्वित्यादिनेति शेषः । कथमनेन पुनरुक्तिनिरास इत्यत आह– प्रागिति ॥ सन्न्यासस्त्वित्यादावित्यर्थः । सन्न्यासस्त्वित्यादिवाक्यानां सन्न्यासयोगयोर् मध्येऽन्यतरत्यागेनान्यतरस्य फलसाधकत्वव्यवच्छेदे तात्पर्यम् । युक्त इत्यस्य तु तदुभयातिरिक्तसाधनव्यवच्छेदे तात्पर्यमिति न पुनरुक्तिरिति भावः । सहिताद्यर्थेति ॥ आदिपदान् न्याय्यसङ्ग्रहः । युक्तमौपयिकं लभ्यं भजमानाभिनीतवत् । न्याय्यं चेत्यमरोक्तेरिति भावः ॥ १२ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+नन्वादिपदेन संन्यासस्य गृहीतत्वात् तदनुसारेण ‘संन्यासी’ ‘असंन्यासी’ इति च वक्तव्यम् । अतो न्यूनता? इत्यत आह– युक्तायुक्तेत्युपलक्षणमिति ॥ गीतायां ‘कर्मफलं त्यक्त्वा’ इत्यनेन संन्यासिनः, ‘कामकारेण फले सक्त’ इत्यसंन्यासि-नश्चोक्तत्वादित्यवधेयम् । ननु ‘योगयुक्तो मुनिर्ब्रह्म न चिरेणाधिगच्छति’ इति फलमप्युक्तमेवेति चेत्, तत्राह– प्रागिति ॥ नान्यतरेति ॥ तथा चायोगव्यवच्छेदेन नियमः पूर्वं समर्थित इति भावः ॥ तावेवेत्यादि ॥ तथा चात्र अन्यत्र योगव्यवच्छेदेन नियमः समर्थ्यत इति भावः ॥ १२ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ पुनरुक्तम् ‘संन्यासस्तु’ इत्यनेन । आदिपदेन संन्यास-ग्रहणानुसारेणाह–युक्तायुक्तेत्युपलक्षणमिति । अनेन कथं पुनरुक्तिपरिहारः ? इत्यत आह– प्रागिति ॥ ‘संन्यासस्तु’ इत्यादावित्यर्थः । तयोः संन्यासयोगयोः, फलं ब्रह्माधिगतिरूपं पापालेपरूपं च । योगसंन्यासवतः योगश्च संन्यासश्च तदुभयवतः । ‘नैष्ठिकीम्’ इति शान्ति-शब्दितमुक्तिविशेषणात् ‘निबध्यते’ इति ‘नि’शब्दश्रवणाच्चाह– मुक्तिसंसारविस्तारलक्षणमिति । सहिताद्यर्थेति । आदिपदेन न्याय्यलभ्यादिग्र्रहः । तथा च अमरः ‘युक्तमौपयिकं लभ्यं भजमानाभिनीतवत् । न्याय्यं च’ इति ॥ १२ ॥
+
+**गीताक्षरार्थस्तु -** प्राक् संन्यासयोगौ मिलितावेव फलं साधयतः, नान्यतरपरित्यागेनान्यतर इति नियमज्ञापनार्थं तयोः फलं ‘ब्रह्माधिगच्छति’ ‘कुर्वन्नपि न लिप्यते’ इत्यादिनोक्तम् । इदानीं तु ‘तावेव मोक्षसाधनम्, न तु तदुभयत्यागेनान्यत्’ इति नियमज्ञापनाय योगसंन्यासवतस् तदुभया-भाववतश्च मुक्तिसंसारविस्तारलक्षणं फलमुच्यते– युक्त इति । कर्मफलं कर्मफलकामनां त्यक्त्वा युक्तः भगवदर्पणबुद्ध्या कर्मानुष्ठानरूपयोगयुक्तः, नैष्ठिकीम् ‘निष्ठोत्कर्षे व्यवस्थायां नाशेऽन्ते व्रतयाञ्चयोः । स्यान्निर्वहणनिष्पत्त्योः परमायां गतौ तथा’ इति कोशवचनान् निष्ठा उत्कर्षः परमा गतिर्वा, तस्यां भवां नैष्ठिकीं शान्तिम्, ‘सामर्थ्यबलदुर्गादिदेवतासु च कथ्यते । शक्तिः शान्तिस्तु कल्याणमारामः’ इति दर्पणकोशात्, ‘शान्तिर्मोक्षोऽथ निर्वाणम्’ इत्यभिधानाच्च, कल्याण-शब्दितमोक्षम् आप्नोति । अयुक्तः योगहीनस्तु कामकारेण ‘कामकारेण चैके’ इति सूत्रतत्त्वप्रदीपिकायाम् ‘कामितकरणं कामकारः’ इति व्याख्यानात्, कामितकरणेन कामप्रेरित-तयेति यावत् । फले क्षुद्रफले स्वर्गादौ सक्तो निबध्यत इत्यत्र पूर्वार्धे योगसंन्यासवतो मुक्ति-लक्षणफलोक्तिः । उत्तरार्धे तदुभयाभाववतः संसारविस्ताररूपं फलमभिहितमिति तावेव मोक्षसाधनम्, न तु तदुभयत्यागेनान्यदिति ॥ १२ ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+इतोऽपि संन्यासयोगाववश्यानुष्ठेयौ नैव त्याज्यौ कथञ्चिदिति भावेनोत्तरश्लोकमवतारयति – पुनरिति । युक्तिर् योगः । आदिशब्देन संन्यासः ‘कर्मफलं त्यक्त्वा’ इत्युक्तः । तत्सहिता युक्तिः कार्येति तयोर्नियमनम् इत्यर्थः ॥ १२ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+न केवलं संन्यासयोगाभ्यां पुरुषार्थसिद्धेस्तौ कार्यौ । किन्त्वन्यथाऽनर्थाच्चेत्यभिप्रायेणोत्तरश्लोकमवतार्य व्याचष्टे– पुनरिति । युक्तिर् योगः । आदिपदेन संन्यासः कर्मफलं त्यक्त्वा इत्युक्तः । युक्तायुक्त इति युक्तसंन्यासस्यायुक्तसंन्यासि-फलमित्यर्थः ॥ १२ ॥
 </details>
 </details>
 
@@ -667,20 +776,12 @@ He who abandoning the fruit of action follows Yoga obtains the natural peace. He
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥5.12॥ एवं च योगेन कर्मकरणे मोक्षं विपरीते बन्धनं चाह युक्त इति।
-शान्तिः फलं तत्र च बन्धः।
+॥5.12॥ एवं च योगेन कर्मकरणे मोक्षं विपरीते बन्धनं चाह युक्त इति। शान्तिः फलं तत्र च बन्धः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥5.12॥ ननु साधनदशायां फलत्यागेन कर्मकरणं किम्प्रयोजनकं इत्याशङ्क्याह
-युक्त इति। युक्तो भगवद्भजनैकनिष्ठः सन् कर्मफलं त्यक्त्वा
-भगवदाज्ञारूपत्वेन कर्म करोति स नैष्ठिकीं भगवत्तोपरूपां शान्तिं
-भगवदाज्ञाकरणाभावं तापरहितभगवदाज्ञाकरणतोपरूपां प्राप्नोतीत्यर्थः। अतः
-साधनदशायामपि भगवदाज्ञात्वेन कर्मकरणमुत्तममिति भावः। अभगवदीयस्तु फलाशया
-कर्मकरणेन बद्धो भवतीत्याह अयुक्त इति। अयुक्तः अभगवदीयः कामकारेण कामनया
-प्रवृत्तः फले सक्तः सन्निबध्यते नितरां बद्धो भवति। न भगवत्सम्बन्धं
-प्राप्नोतीत्यर्थः।
+॥5.12॥ ननु साधनदशायां फलत्यागेन कर्मकरणं किम्प्रयोजनकं इत्याशङ्क्याह युक्त इति। युक्तो भगवद्भजनैकनिष्ठः सन् कर्मफलं त्यक्त्वा भगवदाज्ञारूपत्वेन कर्म करोति स नैष्ठिकीं भगवत्तोपरूपां शान्तिं भगवदाज्ञाकरणाभावं तापरहितभगवदाज्ञाकरणतोपरूपां प्राप्नोतीत्यर्थः। अतः साधनदशायामपि भगवदाज्ञात्वेन कर्मकरणमुत्तममिति भावः। अभगवदीयस्तु फलाशया कर्मकरणेन बद्धो भवतीत्याह अयुक्त इति। अयुक्तः अभगवदीयः कामकारेण कामनया प्रवृत्तः फले सक्तः सन्निबध्यते नितरां बद्धो भवति। न भगवत्सम्बन्धं प्राप्नोतीत्यर्थः।
 </details>
 </details>
 
@@ -690,10 +791,184 @@ He who abandoning the fruit of action follows Yoga obtains the natural peace. He
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥5.12॥ ननु तेनैव कर्मणा कश्चिन्मुच्यते कश्चिद्बध्यत इति व्यवस्था कथमत
-आह **युक्त इति।** युक्तः परमेश्वरैकनिष्ठः सन्कर्मणां फलं त्यक्त्वा
-कर्माणि कुर्वन्नात्यन्तिकीं शान्तिं मोक्षं प्राप्नोति। अयुक्तस्तु
-बहिर्मुखः कामकारेण कामतः प्रवृत्त्या फले आसक्तो नितरां बन्धं प्राप्नोति।
+॥5.12॥ ननु तेनैव कर्मणा कश्चिन्मुच्यते कश्चिद्बध्यत इति व्यवस्था कथमत आह **युक्त इति।** युक्तः परमेश्वरैकनिष्ठः सन्कर्मणां फलं त्यक्त्वा कर्माणि कुर्वन्नात्यन्तिकीं शान्तिं मोक्षं प्राप्नोति। अयुक्तस्तु बहिर्मुखः कामकारेण कामतः प्रवृत्त्या फले आसक्तो नितरां बन्धं प्राप्नोति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/05_karma-saMnyAsa-yogaH/12_yuktaH_karmaphala.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+कर्म-करणे अनासक्त्य्-आसक्ती एव मोक्ष-बन्ध-हेतू इत्य् आह युक्तो योगी निष्काम-कर्मीतित्य् अर्थः । नैष्ठिकीम् निष्ठा-प्राप्तां शान्तिं मोक्षम् इत्य् अर्थः । अयुक्तः स-काम-कर्मीत्य् अर्थः । काम-कारेण काम-प्रवृत्त्या ॥१२॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+युक्त आत्मार्पित-मनाः कर्म-फलं त्यक्त्वा कुर्वन्न् नैष्ठिकीम् स्थिरां शान्तिम् आत्मावलोक-लक्षणाम् आप्नोति । अयुक्त आत्मानर्पित-मनाः कर्म-फले सक्तः काम-कारेण कामतः कर्मणि प्रवृत्त्या निबध्यते संसरति ॥१२॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/05_karma-saMnyAsa-yogaH/12_yuktaH_karmaphala.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+फलासक्तिरेव बन्धहेतुरित्यन्वयव्यतिरेकाभ्यामाह-युक्त इति । युक्त ईश्वराज्ञायां निरतः कर्मणां फलं त्यक्त्वा कर्माणि कुर्वन् नैष्ठिकीं शान्तिं मोक्षं प्राप्नोति । अयुक्तः कर्मसु ईश्वरप्रीत्यर्थमेवेति बुद्धिशून्यः कामकारेण कामतः प्रवृत्त्या मम फलसाधकमिदमहं करोमीति फले सक्तो निबध्यते तैरेव कर्मभिः संसारे बन्धं प्राप्नोतीत्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(युक्तः कर्मफलं त्यक्त्वा शान्तिम् आप्नोति नैष्ठिकीम् । अयुक्तः कामकारेण फले सक्तो निबध्यते ॥ )
+
+युक्त इति । युक्तः कर्मफलं त्यक्त्वा शान्तिं मुक्तिं प्राप्नोति नैष्ठिकीं निश्चलाम् । यः पुनर् अयुक्तः कामकारेण । कामः प्रवृत्तीच्छा । प्रवृत्त्या फले सक्तो निबध्यते न मुच्यते । तस्माद् योगी ब्रह्मणि निःक्षिप्य कर्म कुर्वन् मुच्यत इत्य् उपसंहाराथं वचनम् एतत् ॥ १२ ॥ १०
+
+१. चोदितानि ---व, ल २. श्लीकः ११ ---व, ल ३. शुद्धवधमनः ---व ४. कायादिविशुद्धो ---व ५. ... मिदमुच्यतं १२ --- व/ल ६. मुक्ति ---व ७. नेष्टिकी ---व ८. प्रवृत्तीछा ---व ९. सच्यते ---व १०. १३ व, ल
+
+शान्तिं प्राप्तस्य कीदृशी फलावस्था भवतीति तां प्रदर्शयति । यदि हि सावस्था निरायासा स्यात् ततस् तत्प्राप्त्युपाये ज्ञानकर्मसमुच्चये तदर्थिनः प्रवर्तन्ते नान्यथेति ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+(योगसंन्यासवतोःफलनिरूपणम्)
+
+गतिद्वेधात्वमाहभगवान्।
+
+कर्मफलंत्यक्त्वा
+
+युक्तः-शुद्धचित्तःपुमान्
+
+नैष्ठिकीं-आत्यन्तिकीम्
+
+शान्तिं-मोक्षम्
+
+आप्नोति-प्राप्नोति।
+
+अयुक्तः-योगहीनः
+
+कामकारेण-फलकामादिना
+
+कर्मानुष्ठानेन(संन्यास-अभावेन)
+
+फले-क्षुद्रफले
+
+सक्तः-आसक्तःसन्
+
+निबध्यते-जन्मादिबंधवान्भवति।
+
+निष्कामेनकृतंकर्ममोक्षायभवति;सकामेनकृतंकर्मबन्धायभवति-इत्यर्थः।
+
+_నన్దిని_
+
+నీవుకర్మఎందుకుచేయవలె?అనేందుకుమరోకారణం-
+
+**యుక్తఃకర్మఫలంత్యక్త్వాశాన్తిమాప్నోతినైష్ఠికీమ్,**
+
+**అయుక్తఃకామకారేణఫలేసక్తోనిబధ్యతే.**
+
+వాచ్యార్థము-
+
+ఈశ్వరునిమీదమనస్సునునిలిపి,కర్మఫలత్యాగంచేసినవాడుమోక్షముఅనేశాంతినిపొందుతాడు.
+
+ఈశ్వరునిమీదమనస్సునిలుపకుండా,కామంఎలాప్రేరేపిస్తేఅలాఫలాసక్తికలవాడుపాప,పుణ్యాలచేతబద్ధుడవుతాడు.
+
+ఇలాచెప్పుటను'అన్వయవ్యతిరేకములతో'అంటారు....
+
+.......  ......  ......  ......
+
+అన్వయం...
+
+परस्परमर्थागमः,
+
+हेतुसाध्ययोर्व्याप्तिरन्वयः,యత్సత్త్వేయత్సత్త్వం.
+
+సర్వప్రాణిహింసనశీలత్వంఉన్నవ్యక్తిని
+
+'సింహం'అనుటఉదాహరణ.स्वसत्तानियतसत्तावत्कार्यसंबंधः,
+
+వ్యతిరేకం...
+
+परस्परमर्थानागमः
+
+यदभावेयदभावः,హింసనశీలుడైనవ్యక్తిలేనిచోటసింహప్రత్యయంకూడాఉండదు.
+
+(హింసః=సింహఃభవతిहिंसःसिंहःभवति,పశ్యకః=కశ్యపఃభవతిपश्यकःकश्यपोभवति)
+
+The Karma Yogi having given up the fruits of work attains 'peace of discipline' .
+
+The non - karma yogi being attached to fruit by the force of cravings...is bound.
+
+.....
+
+The Karma Yogi concentrating on the thought of " I work for the sake of God and not for fruits "attains peace known as liberation ( 'the disciplined peace' orनैष्ठिकीशान्ति) .
+
+What are the stages of Disciplined Peace?
+
+...mental purification
+
+...achievement of knowledge
+
+...renunciation of works
+
+...consecration to the discipline of knowledge.
+
+The not- so muchconsecrated Karma Yogi is swayed by the force of cravings is different.He believes "I work for the fruit" and gets attached to it , is bound.
+
+Be aKarma Yogi,therefore.
+
+ప్రతిపదార్థము-
+
+యుక్తః-ఈశ్వరునియందుమనస్సునిలిపిన
+
+కర్మఫలంత్యక్త్వా-ఫలాసక్తిలేకుండా
+
+నైష్ఠికీమ్-నిష్ఠతోకలిగే
+
+శాంతింఆప్నోతి-మోక్షాన్నిపొందును.
+
+అయుక్తః-ఈశ్వరునియందుమనస్సులేనివాడు
+
+కామకారేణ-కోరికతో
+
+ఫలేసక్తః-ఫలమునందుఆసక్తికలిగిఉండి
+
+నిబధ్యతే-సంసారంలోబద్ధుడవుతాడు.
+
+లక్ష్యార్థము-
+
+ఫలాసక్తియేబంధానికిహేతువుఅని,
+
+భగవంతుడుఅన్వయవ్యతిరేకాలతో"యుక్తః..."అనేశ్లోకంలోచెపుతున్నాడు.
+
+యుక్తః-అంటేఈశ్వరాజ్ఞలోనిరతుడై,నిష్కామంగాఉండుట.యుక్తుడు
+
+అంతర్ముఖుడు.
+
+అయుక్తః-అంటేఈశ్వరునిప్రీతికైఅనుకోకుండా,స్వార్థబుద్ధితో,ఫలాసక్తితోఉండుట.అయుక్తుడుబహిర్ముఖుడు.
+
+కర్మానుష్ఠానంకేవలమూచిత్తశుద్ధికేగాకపరంపరయామోక్షానికీదారితీస్తుందిఅని
+
+యుక్త శబ్దం సూచిస్తున్నది.
+
+నిష్కామంతోచేసినపనిమోక్షదాయకము;సకామంగాచేసినకర్మబంధకారకము.
+
+ఫలం-ఈశ్లోకంలోఫలమంటేక్షుద్రఫలమనియే,ఇతిభావః...mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवं कर्मयोगाचरणे क्रमेण मोक्षः तदकरणे बन्धश्च नियत इत्याहतस्मादेव कारणात् नैष्ठिकीं स्थिरां शान्तिं मोक्षं आप्नोति प्राप्नोति ।  
+अयुक्तस्तु तादृशं कर्मयोगाख्यरहस्यमजानन्पुरुषः कामकारेण स्वेच्छाचारेण कर्म कुर्वन् फले तत्तत्कर्मफले सक्त आसक्तो निबध्यते बन्धपरवशो भवति । फलासक्त्या कर्म कुर्वन् कर्मीति व्यवह्रियते ।  
+फलाभिसन्धिं विना सर्वाण्यपि कर्माणि श्रद्धया ईश्वरप्रीत्यर्थदुःखभाग्भवति कर्मयोगी तु नित्यतृप्तः सदा सुखी वर्तते । एवं सर्वे मानवाः कर्मयोगरहस्यं विदित्वा कर्मयोगिनो भवेयुरिति भागवानपेक्षते ॥  
+१२ ॥
+</details>
 
 </details>
 
@@ -709,8 +984,7 @@ He who abandoning the fruit of action follows Yoga obtains the natural peace. He
 
 <details><summary>गम्भीरानन्दः</summary>
 
-5.12 Giving up the result of work by becoming resolute in faith, one attains Peace arising from steadfastness. One who is lacking in resolute faith, being attached to the result under the impulsion of desire,
-becomes bound.
+5.12 Giving up the result of work by becoming resolute in faith, one attains Peace arising from steadfastness. One who is lacking in resolute faith, being attached to the result under the impulsion of desire, becomes bound.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -725,26 +999,50 @@ becomes bound.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-5.12 The united one (the well poised or the harmonised) having abandoned the fruit of action attains to the eternal peace: the non-united only
-(the unsteady or the unbalanced) impelled by desire, attached to the fruit, is bound.
+5.12 The united one (the well poised or the harmonised) having abandoned the fruit of action attains to the eternal peace: the non-united only (the unsteady or the unbalanced) impelled by desire, attached to the fruit, is bound.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-5.12 युक्तः the united one (the well poised); कर्मफलम् fruit of action;
-त्यक्त्वा having abandoned; शान्तिम् peace; आप्नोति attains; नैष्ठिकीम्
-final; अयुक्तः the nonunited one; कामकारेण impelled by desire; फले in the fruit (of action); सक्तः attached; निबध्यते is bound.Commentary Santim naishthikim is interpreted as peace born of devotion of steadfastness. The harmonious man who does actions for the sake of the Lord without expectation of the fruit and who says; I do actions for my Lord only; not for my personal gain or profit; attains to the peace born of devotion; through the following four stages; viz.; purity of mind;
-the attainment of knowledge; renunciation of actions; and steadiness in wisdom. But the unbalanced or the unharmonised man who is led by desire and who is attached to the fruits of the actions and who says; I have done such and such an action I will get such and such a fruit; is firmly bound.
+5.12 युक्तः the united one (the well poised); कर्मफलम् fruit of action; त्यक्त्वा having abandoned; शान्तिम् peace; आप्नोति attains; नैष्ठिकीम् final; अयुक्तः the nonunited one; कामकारेण impelled by desire; फले in the fruit (of action); सक्तः attached; निबध्यते is bound.Commentary Santim naishthikim is interpreted as peace born of devotion of steadfastness. The harmonious man who does actions for the sake of the Lord without expectation of the fruit and who says; I do actions for my Lord only; not for my personal gain or profit; attains to the peace born of devotion; through the following four stages; viz.; purity of mind; the attainment of knowledge; renunciation of actions; and steadiness in wisdom. But the unbalanced or the unharmonised man who is led by desire and who is attached to the fruits of the actions and who says; I have done such and such an action I will get such and such a fruit; is firmly bound.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The harmonised one, giving up the fruit of action, attains the highest peace; the non-harmonised one, working under the sway of desire, is attached to the fruit and gets bound.
+
+How is it determined that by the same actions some people are bound while others are released? To answer this the text says: The harmonized etc. The harmonized one, being devoted solely to the Lord and performing actions giving up their fruit, attains the highest peace, i.e., Liberation. But the non-harmonized or the externalised one, working under the sway of desire, being impelled to act by desire, is attached to the fruit and (so) gets completely bound.
 </details>
 
 <details><summary>Telang</summary>
 
 He who is possessed of devotion, abandoning the fruit of actions, attains the highest tranquillity. He who is without devotion, and attached to the fruit (of action), is tied down by (reason of his) acting in consequence of (some) desire.
+</details>
+
+<details><summary>Ganguli</summary>
+
+He, who is not possessed of devotion and is attached to the fruit of action, is fettered by action performed from desire.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The well-poised, forsaking the fruit of action, attains peace, born of steadfastness; the unbalanced one, led by desire, is bound by being attached to the fruit (of action).
+
+> *Note:* Born of steadfastness: Sankara explains Naisthikim as gradual perfection in the path of knowledge, having the following stages of development: (1) purity of heart, (2) gaining of knowledge, (3) renunciation of action, (4) steadiness in knowledge.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The harmonised man, having abandoned the fruit of action, attaineth to the eternal Peace;
+
+the non-harmonised, impelled by desire, atticbed to fruit, are bound.(12)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The harmonised man, having abandoned the fruit of action, attaineth to the eternal Peace; the non-harmonised, impelled by desire, attached to fruit, are bound. (12)
+
+**युक्तः** the united one; **कर्मफलं = कर्मणः फलं** of action, the fruit; **त्यक्त्वा** having abandoned; **शान्तिम्** peace; **आप्नोति** odtains; **नैष्ठिकीम्** final; **अयुक्तः**the non-united one; **कामकारेण = कामस्य कारेण** of desire, by the impulsion; **फले** in (to) fruit; **सक्तः** attached; **निबद्ध्यते** is bound.
 </details>
 </details>
 
@@ -755,57 +1053,34 @@ He who is possessed of devotion, abandoning the fruit of actions, attains the hi
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।5.12।। कर्मयोगी कर्मफलका त्याग करके नैष्ठिकी शान्तिको प्राप्त होता है।
-परन्तु सकाम मनुष्य कामनाके कारण फलमें आसक्त होकर बँध जाता है।
+॥5.12॥ कर्मयोगी कर्मफलका त्याग करके नैष्ठिकी शान्तिको प्राप्त होता है। परन्तु सकाम मनुष्य कामनाके कारण फलमें आसक्त होकर बँध जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-5.12।।***व्याख्या--*'युक्तः'--**इस पदका अर्थ प्रसङ्गके अनुसार लिया
-जाता है; जैसे--इसी अध्यायके आठवें श्लोकमें अपनेको अकर्ता माननेवाले
-साङ्ख्ययोगीके लिये **'युक्तः'** पद आया है, ऐसे ही यहाँ कर्मफलका त्याग
-करनेवाले कर्मयोगीके लिये **'युक्तः'** पद आया है। जिनका उद्देश्य 'समता' है
-वे सभी पुरुष युक्त अर्थात् योगी हैं। यहाँ कर्मयोगीका प्रकरण चल रहा है,
-इसलिये यहाँ '**युक्तः'** पद ऐसे कर्मयोगीके लिये आया है, जिसकी बुद्धि
-व्यवसायात्मिका होनेसे जिसमें सांसारिक कामनाओंका अभाव हो गया है।
+5.12॥***व्याख्या--*'युक्तः'--**इस पदका अर्थ प्रसङ्गके अनुसार लिया जाता है; जैसे--इसी अध्यायके आठवें श्लोकमें अपनेको अकर्ता माननेवाले साङ्ख्ययोगीके लिये **'युक्तः'** पद आया है, ऐसे ही यहाँ कर्मफलका त्याग करनेवाले कर्मयोगीके लिये **'युक्तः'** पद आया है। जिनका उद्देश्य 'समता' है वे सभी पुरुष युक्त अर्थात् योगी हैं। यहाँ कर्मयोगीका प्रकरण चल रहा है, इसलिये यहाँ '**युक्तः'** पद ऐसे कर्मयोगीके लिये आया है, जिसकी बुद्धि व्यवसायात्मिका होनेसे जिसमें सांसारिक कामनाओंका अभाव हो गया है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।5.12।। कर्मफल की प्राप्ति की चिन्ताओं से मुक्त होकर सम्यक् प्रकार से
-कर्माचरण के द्वारा कर्मयोगी को अनिर्वचनीय शान्ति प्राप्त होती है। यह
-शान्ति आर्थिक अथवा राजनैतिक परिस्थितियों द्वारा उत्पन्न की जाने वाली कोई
-वस्तु नहीं है। संविधान बनाने वाली संस्थाओं तथा अन्तर्राष्ट्रीय संगठनों
-के द्वारा भी इस शान्ति को स्थापित नहीं किया जा सकता। यह तो मनुष्य के मन
-की वह स्थिति है जबकि उसका आन्तरिक संसार विक्षुब्ध करने वाले विचारों के
-मदोन्मत्त तूफानों से विचलित नहीं होता। शान्ति एक अखण्डानुभूति एवं एक
-संगठित व्यक्तित्व को सुरभि है। यज्ञ भावना से कर्म करते हुए इस शान्ति को
-प्राप्त करना ही यहां प्रतिपादित क्रांतिकारी सिद्धांत है। जब साधक
-कर्तृत्व के अभिमान और फल की आसक्ति का त्याग करके अपने कर्तव्य कर्म करता
-है तब उसे कर्मयोग निष्ठा की शान्ति शीघ्र ही प्राप्त होती है। इसी बात पर
-अधिक बल देने के लिये भगवान् कहते हैं कि कर्मयोगी के विपरीत जो अयुक्त
-पुरुष है वह अभिमान तथा फलासक्ति के कारण अपने ही कर्मों से बँधता है। जो
-औषधि कम मात्रा में उपचार का कार्य करती है उसी का अधिक मात्रा में सेवन
-मृत्यु का कारण बन सकता है जैसे नींद की गोलियाँ। जो शस्त्र आत्मरक्षण का
-साधन है वही आत्महनन का भी कारण बन सकता है। इसी प्रकार जगत् में अविवेक से
-कार्य करने पर संतोष और आनन्द के आलोक के मिलन के स्थान पर दृढ़तर बन्धन और
-अथाह अन्धकारमय जीवन प्राप्त होता है। इसका एकमात्र कारण है हमारी किसी
-फलविशेष के लिए कामना। भविष्य मे अपने मन के अनुकूल स्थिति को चाहने का नाम
-है कामना अथवा इच्छा। यदि एक मेंढक अपना विस्तार करता हुआ बैल के आकार का
-बनने का प्रयत्न करे तो उसका अन्त दुखपूर्ण ही होगा। एक परिच्छिन्न
-सार्मथ्य का जीव स्वयं के अनुकूल और इष्ट परिस्थिति का निर्माण करने में
-सर्वथा असमर्थ है। उसका प्रयत्न उस मेढक के समान ही होने के कारण
-अविवेकपूर्ण है। उसको यह समझना चाहिए कि कर्म करने में वह स्वतन्त्र है
-परन्तु कर्मफल अनेक नियमों के अनुसार प्राप्त होने के कारण फल प्राप्ति में
-वह परवश है। इसलिए किसी फलविशेष में आसक्त होकर उसका आग्रह रखना केवल
-अज्ञान के सिवाय और कुछ नहीं। परन्तु जो परमार्थदर्शी हैं उसके विषय में
-कहते हैं
+॥5.12॥ कर्मफल की प्राप्ति की चिन्ताओं से मुक्त होकर सम्यक् प्रकार से कर्माचरण के द्वारा कर्मयोगी को अनिर्वचनीय शान्ति प्राप्त होती है। यह शान्ति आर्थिक अथवा राजनैतिक परिस्थितियों द्वारा उत्पन्न की जाने वाली कोई वस्तु नहीं है। संविधान बनाने वाली संस्थाओं तथा अन्तर्राष्ट्रीय संगठनों के द्वारा भी इस शान्ति को स्थापित नहीं किया जा सकता। यह तो मनुष्य के मन की वह स्थिति है जबकि उसका आन्तरिक संसार विक्षुब्ध करने वाले विचारों के मदोन्मत्त तूफानों से विचलित नहीं होता। शान्ति एक अखण्डानुभूति एवं एक संगठित व्यक्तित्व को सुरभि है। यज्ञ भावना से कर्म करते हुए इस शान्ति को प्राप्त करना ही यहां प्रतिपादित क्रांतिकारी सिद्धांत है। जब साधक कर्तृत्व के अभिमान और फल की आसक्ति का त्याग करके अपने कर्तव्य कर्म करता है तब उसे कर्मयोग निष्ठा की शान्ति शीघ्र ही प्राप्त होती है। इसी बात पर अधिक बल देने के लिये भगवान् कहते हैं कि कर्मयोगी के विपरीत जो अयुक्त पुरुष है वह अभिमान तथा फलासक्ति के कारण अपने ही कर्मों से बँधता है। जो औषधि कम मात्रा में उपचार का कार्य करती है उसी का अधिक मात्रा में सेवन मृत्यु का कारण बन सकता है जैसे नींद की गोलियाँ। जो शस्त्र आत्मरक्षण का साधन है वही आत्महनन का भी कारण बन सकता है। इसी प्रकार जगत् में अविवेक से कार्य करने पर संतोष और आनन्द के आलोक के मिलन के स्थान पर दृढ़तर बन्धन और अथाह अन्धकारमय जीवन प्राप्त होता है। इसका एकमात्र कारण है हमारी किसी फलविशेष के लिए कामना। भविष्य मे अपने मन के अनुकूल स्थिति को चाहने का नाम है कामना अथवा इच्छा। यदि एक मेंढक अपना विस्तार करता हुआ बैल के आकार का बनने का प्रयत्न करे तो उसका अन्त दुखपूर्ण ही होगा। एक परिच्छिन्न सार्मथ्य का जीव स्वयं के अनुकूल और इष्ट परिस्थिति का निर्माण करने में सर्वथा असमर्थ है। उसका प्रयत्न उस मेढक के समान ही होने के कारण अविवेकपूर्ण है। उसको यह समझना चाहिए कि कर्म करने में वह स्वतन्त्र है परन्तु कर्मफल अनेक नियमों के अनुसार प्राप्त होने के कारण फल प्राप्ति में वह परवश है। इसलिए किसी फलविशेष में आसक्त होकर उसका आग्रह रखना केवल अज्ञान के सिवाय और कुछ नहीं। परन्तु जो परमार्थदर्शी हैं उसके विषय में कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।5.12।। युक्त पुरुष कर्मफल का त्याग करके परम शान्ति को प्राप्त होता
-है; और अयुक्त पुरुष फल में आसक्त हुआ कामना के द्वारा बँधता है।।
+॥5.12॥ युक्त पुरुष कर्मफल का त्याग करके परम शान्ति को प्राप्त होता है; और अयुक्त पुरुष फल में आसक्त हुआ कामना के द्वारा बँधता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+कर्मयोगी कर्मोंके फलका त्याग करके भगवत्प्राप्तिरूप शान्तिको प्राप्त होता है और सकाम पुरुष कामनाकी प्रेरणासे फलमें आसक्त होकर बँधता है[५]॥१२॥
+
+[५]:सकामभावसे किये हुए कर्मोंके फलस्वरूप बार-बार देव-मनुष्यादि योनियोंमें भटकना ही बन्धन है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥5.12॥ कर्म के फल का त्याग करने की भावना से युक्त होकर, योगी परम शान्ति पाता है । लेकिन जो ऍसे युक्त नहीं है, इच्छा पूर्ति के लिये कर्म के फल से जुड़े होने के कारण वो बँध जाता है ॥
 </details>
 </details>
 

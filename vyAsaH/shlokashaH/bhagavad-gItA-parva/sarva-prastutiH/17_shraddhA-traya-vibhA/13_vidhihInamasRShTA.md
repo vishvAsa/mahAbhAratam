@@ -16,7 +16,7 @@ title = "13 विधिहीनमसृष्टान्नम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 विधिहीनमसृष्टान्नं मन्त्रहीनमदक्षिणम्।  
 श्रद्धाविरहितं यज्ञं तामसं परिचक्षते॥17.13॥
@@ -33,6 +33,7 @@ title = "13 विधिहीनमसृष्टान्नम्"
 ॥17.13॥ **विधि-हीनं** ब्राह्मणोक्त-विधि-हीनं सदाचार-युक्तैर् विधि-विद्भिर् ब्राह्मणैर् "यजस्व" इत्य् उक्ति-हीनम् इत्य् अर्थः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They say that sacrifice is Tamasa, which is bereft of the authority of injunction of Brahmanas of learning and good conduct as 'Do this sacrifice,'
@@ -49,10 +50,10 @@ They say that sacrifice is Tamasa, which is bereft of the authority of injunctio
 **असृष्टान्नम्** अचोदित-द्रव्यम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-which is 'Asrstanna' viz., which uses offerings
-(materials) not sanctioned by the Sastras;
+which is 'Asrstanna' viz., which uses offerings (materials) not sanctioned by the Sastras;
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -71,6 +72,7 @@ which is 'Asrstanna' viz., which uses offerings
 **मन्त्र-हीनम् अदक्षिणं श्रद्धा-विरहितं** च **यज्ञं तामसं परिचक्षते।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 which is performed without recitation of hymns; and which is bereft of gifts and faith.
@@ -80,6 +82,7 @@ which is performed without recitation of hymns; and which is bereft of gifts and
 अथ तपसो गुणतस् त्रैविध्यं वक्तुं तस्य शरीर-वाङ्-मनोभिर् निष्पाद्यतया तत्-स्वरूप-भेदं तावद् आह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, to explain the threefold division of austerities according to their source in the Gunas, Sri Krsna describes their differences in respect of the body, speech and mind:
@@ -90,6 +93,14 @@ Now, to explain the threefold division of austerities according to their source 
 <details><summary>Govindacharya</summary>
 
 'That Yajña, they say, is Tāmasa, which is void of authority, which is devoid of earned food, devoid of Mantra and money-gifts; and devoid of faith.'
+
+Vidhi-hīna=Void of authority, or the sanction of the Brāhmaṇas, who are wise both in precept and practice; devoid of their verbal sanction such as: 'Do this Sacrifice.'
+
+Asṛishṭānnam=Food not lawfully earned. Food means things=(dravya), required for performing a Sacrifice. Means unprescribed food (by Law), or food prohibited (by Law)[^gov_17_13_1]=achodita-dravya.
+
+[^gov_17_13_1]: Tātparya-chandrikā tells us that sṛishṭa means 'earned by rightful means for the sake of yajña, and not obtained from Śūdras. The prohibition of the Law is not to acquire things for yajña in this manner.
+
+And (Sacrifices (Yajña) so performed, and unaccompanied by Mantras (=recitations of Holy Formulæs), by money-gifts, and done without faith, is declared to be of Tamas-character.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -236,6 +247,13 @@ have earned thru righteous means. What is other than that is असृष्ट�
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Those Sacrifices (Yajnaas / Puuja-s) which are not conforming to Vedhic-authority, and with offerings not sanctioned by the Scriptures, performed without chanting the appropriate Manthra-s and done without proper gifts (proper dhakshiNa to the Priests who performed that Puuja), and done without any faith in those yajna-s / puuja-s, are Thaamasik in nature.
+
+(asRushta-annam – some puujas, where some materials are used which are not permitted or even prohibited by Scriptures – Our Great Puurva-Aachaaryas gave some examples – not doing Anna-dhaanam after Bhagavaan’s KalyaaNa-Utsavam, specifically Sri Srinivasa-KalyaNam; distributing some food items that are NOT offered to the Supreme Lord Sriman-Narayana after the puuja-s; distributing non-vegetarian items and food items with onions and garlic that cannot be offered to Bhagvaan Sri-Krishna after religious events etc., are considered Thaamasik in nature).
+</details>
 </details>
 
 </div>
@@ -246,77 +264,74 @@ Sloka
 <details><summary>शङ्करः</summary>
 
 ॥17.13॥ --,**विधि-हीनं** यथा-चोदित-विपरीतम्; **असृष्टान्नं** ब्राह्मणेभ्यो न सृष्टं न दत्तम् अन्नं यस्मिन् यज्ञे  
-सः असृष्टान्नः तम् असृष्टान्नम्; मन्त्र-हीनं मन्त्रतः स्वरतो वर्णतो वा वियुक्तं **मन्त्र-हीनम्; अदक्षिणम्** उक्त-दक्षिणा-रहितम्; **श्रद्धाविरहितं यज्ञं तामसं परिचक्षते** तमो-निर्वृत्तं कथयन्ति॥  
-अथ इदानीं तपः त्रि-विधम् उच्यते
---,
-</details>
+सः असृष्टान्नः तम् असृष्टान्नम्; मन्त्र-हीनं मन्त्रतः स्वरतो वर्णतो वा वियुक्तं **मन्त्र-हीनम्; अदक्षिणम्** उक्त-दक्षिणा-रहितम्; **श्रद्धाविरहितं यज्ञं तामसं परिचक्षते** तमो-निर्वृत्तं कथयन्ति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.13॥ --,**विधिहीनं** यथाचोदितविपरीतम्; **असृष्टान्नं** ब्राह्मणेभ्यो न सृष्टं न दत्तम् अन्नं यस्मिन् यज्ञे सः असृष्टान्नः तम् असृष्टान्नम्; मन्त्रहीनं मन्त्रतः स्वरतो वर्णतो वा वियुक्तं **मन्त्रहीनम्; अदक्षिणम्** उक्तदक्षिणारहितम्; **श्रद्धाविरहितं यज्ञं तामसं परिचक्षते** तमोनिर्वृत्तं कथयन्ति॥ अथ इदानीं तपः त्रिविधम् उच्यते
---,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-17.13 Paricaksate, they delclare; that yajnam, sacrifice; as tamasam,
-done through tamas; which is vidhi-hinam, contrary to injunction,
-opposed to what is enjoined; asrstannam, in which food is not
-distributed-a sacrifice in which food (annam) is not distributed
-(asrstam) to Brahmanas; mantra-hinam, in which mantras are not used,
-which is bereft of mantras, intonation and distinct pronunciation;
-adaksinam, in which offerings are not made to priests as prescribed; and
-which is sraddha-virahitam, devoid of faith. After that, now is being
-stated the three kinds of austerity:
+17.13 Paricaksate, they delclare; that yajnam, sacrifice; as tamasam, done through tamas; which is vidhi-hinam, contrary to injunction, opposed to what is enjoined; asrstannam, in which food is not distributed-a sacrifice in which food (annam) is not distributed (asrstam) to Brahmanas; mantra-hinam, in which mantras are not used, which is bereft of mantras, intonation and distinct pronunciation; adaksinam, in which offerings are not made to priests as prescribed; and which is sraddha-virahitam, devoid of faith.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.13॥ जो यज्ञ शास्त्रविधिसे रहित -- शास्त्रोक्त प्रकारसे विपरीत और
-असृष्टान्न होता है अर्थात् जिस यज्ञमें ब्राह्मणोंको अन्न नहीं दिया जाता
-तथा जो मन्त्रहीन -- मन्त्र; स्वर और वर्णसे रहित; एवं बतलायी हुई दक्षिणा
-और श्रद्धासे भी रहित होता है; उस यज्ञको ( श्रेष्ठ पुरुष ) तामसी --
-तमोगुणसे किया हुआ बतलाते हैं।
+॥17.13॥ जो यज्ञ शास्त्रविधिसे रहित -- शास्त्रोक्त प्रकारसे विपरीत और असृष्टान्न होता है अर्थात् जिस यज्ञमें ब्राह्मणोंको अन्न नहीं दिया जाता तथा जो मन्त्रहीन -- मन्त्र; स्वर और वर्णसे रहित; एवं बतलायी हुई दक्षिणा और श्रद्धासे भी रहित होता है; उस यज्ञको ( श्रेष्ठ पुरुष ) तामसी -- तमोगुणसे किया हुआ बतलाते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥17.13॥ तामसं यज्ञं हानार्थमेवोदाहरति -- **विधीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द यक्ञमाऩदु सास्तिरत्तिल् विदिक्कप्पडाद, अदऱ्कु विरोदमाऩदायुम् पिराह्मणर्गळुक्कु पोजऩम् अळिक्कप्पडा मलुम्, मन्दिरम्, स्वरम्, ऎऴुत्तुक्कळ् इवैगळिऩ् कुऱैबाडुडैय तागवुम् कूऱियबडि कॊडुक्कवेण्डिय तक्षिणैयैक् कॊडुक्का मल् सॆय्यप्पट्टदायुम् उळ्ळदो अदु तामस यक्ञमागुम्।
+
+</details>
+
+</details>
+
+  
+अथ इदानीं तपः त्रि-विधम् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+After that, now is being stated the three kinds of austerity:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इप्पॊऴुदु तबस् मूऩ्ऱु विदमाग कूऱप्पडुगिऱदु।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥17.13॥ विधि-हीनं शास्त्रोक्त-विधि-हीनम्।  
-असृष्टं न दत्तमन्नं यस्मिन् तं
-असृष्टान्नम्।
+असृष्टं न दत्तमन्नं यस्मिन् तं असृष्टान्नम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.13॥ एवं फलाभिसंधि-पूर्वकम् अनुष्ठीयमानत्वात् चित्तशुद्य्धजनकत्वेऽपि
-यथा-शास्त्रम् अनुष्ठीयमानत्वात् स्वर्गादि-फलोत्पादकं लोके
-धार्मिकत्वाख्यातिकरं च राजस-यज्ञम् उक्त्वा
-दृष्टाद् ऋष्ट-फल-शून्यम् अयथा-शास्त्रम् अनुष्ठीयमानं सर्वथा हेयं तामसं यज्ञम् आह --
-विधि-हीनं यथाचोदित-विपरीतं शास्त्रोक्त-विधितो विपर्ययेणानुष्ठीयमानं;
-असृष्टान्नं ब्राह्मणेभ्यो न सृष्टं न निष्पादितम् अन्नं यस्मिस् तं;
-मन्त्र-हीनं स्वरतो वर्णतश् च मन्त्रैर् वियुक्तं; मन्त्रैर् वियुक्तं;
-अदक्षिणं यथोक्त-दक्षिणा-वर्जितं श्रद्धया भक्त्य्-आस्तिक्य-लक्षणया विरहितं
-यज्ञं तामसं परिचक्षते शिष्टाः कथयन्ति।
+॥17.13॥ एवं फलाभिसंधि-पूर्वकम् अनुष्ठीयमानत्वात् चित्तशुद्य्धजनकत्वेऽपि यथा-शास्त्रम् अनुष्ठीयमानत्वात् स्वर्गादि-फलोत्पादकं लोके धार्मिकत्वाख्यातिकरं च राजस-यज्ञम् उक्त्वा दृष्टाद् ऋष्ट-फल-शून्यम् अयथा-शास्त्रम् अनुष्ठीयमानं सर्वथा हेयं तामसं यज्ञम् आह -- विधि-हीनं यथाचोदित-विपरीतं शास्त्रोक्त-विधितो विपर्ययेणानुष्ठीयमानं; असृष्टान्नं ब्राह्मणेभ्यो न सृष्टं न निष्पादितम् अन्नं यस्मिस् तं; मन्त्र-हीनं स्वरतो वर्णतश् च मन्त्रैर् वियुक्तं; मन्त्रैर् वियुक्तं; अदक्षिणं यथोक्त-दक्षिणा-वर्जितं श्रद्धया भक्त्य्-आस्तिक्य-लक्षणया विरहितं यज्ञं तामसं परिचक्षते शिष्टाः कथयन्ति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥17.13॥ विधि-हीनम् इति।  
-यथा-शास्त्र-बोधित-विपरीतम् अन्न-दान-हीनं स्वरतो वर्णतश् च
-मन्त्र-हीनं यथोक्त-दक्षिणाहीनमृत्विग्-द्वेषादिना श्रद्धारहितं तामसं यज्ञं
-परिचक्षते शिष्टाः।  
-विधि-हीनत्वाद्य्-एकैक-विशेषणः पञ्चविधः
-सर्व-विशेषण-समुच्चयेन चैकविध इति षट् द्वित्रिचतुर्-विशेषण-समुच्चयेन च बहवो
-भेदास् तामसयज्ञस्य ज्ञेयाः।  
-राजसे यज्ञे ऽन्तःकरण-शुद्ध्य्-अभावे ऽपि
-फलोत्पादकम् अपूर्वम् अस्ति यथा-शास्त्रमनुष्ठानात्; तामसे
-त्वयथा-शास्त्रानुष्ठानान्न किम् अप्य् अपूर्वमस्तीत्यतिशयः।
+यथा-शास्त्र-बोधित-विपरीतम् अन्न-दान-हीनं स्वरतो वर्णतश् च मन्त्र-हीनं यथोक्त-दक्षिणाहीनमृत्विग्-द्वेषादिना श्रद्धारहितं तामसं यज्ञं परिचक्षते शिष्टाः।  
+विधि-हीनत्वाद्य्-एकैक-विशेषणः पञ्चविधः सर्व-विशेषण-समुच्चयेन चैकविध इति षट् द्वित्रिचतुर्-विशेषण-समुच्चयेन च बहवो भेदास् तामसयज्ञस्य ज्ञेयाः।  
+राजसे यज्ञे ऽन्तःकरण-शुद्ध्य्-अभावे ऽपि फलोत्पादकम् अपूर्वम् अस्ति यथा-शास्त्रमनुष्ठानात्; तामसे त्वयथा-शास्त्रानुष्ठानान्न किम् अप्य् अपूर्वमस्तीत्यतिशयः।
 </details>
 
 <details><summary>रामरायः - १३</summary>
@@ -341,6 +356,8 @@ stated the three kinds of austerity:
 <details><summary>Mahadeva Sastri</summary>
 
 They declare that worship to be Tâmasic which is contrary to the ordinances, in which no food is distributed, which is devoid of mantras and gifts, and which is devoid of faith.
+
+Distributed : to brâhmaṇas. Devoid of mantras : with hymns defective in utterance and accent. Gifts : prescribed fees (to priests).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -358,6 +375,32 @@ They declare that worship to be Tâmasic which is contrary to the ordinances, in
 ऐहिकामुष्मिक-फल-वैरल्यात् राजस-तामस-यज्ञौ सात्त्विकैः त्याज्यावित्यर्थः ।  
 अथेदानीं शारीरादि-भेदेन तपसस्त्रैविध्यमुच्यते—देवेति त्रिभिः ।
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-हानार्थमेव तामसं यज्ञमाह भगवान्-विधीति । व्याख्या-विधिहीनम् यथाविहित विपरीतम्, ऽअसृष्टान्नम् ब्राह्मणेभ्यो न सृष्टं दत्तम् अन्नं यस्मिन् यज्ञे तम्, मन्त्रहीनम् ऽमन्त्रतः स्वरतो वर्णतश्च विमुक्तम् मन्त्र हीनम्ऽ इति भाष्यम् । अदक्षिणम् यथोक्तदक्षिणारहितम् श्रद्धाविरहितं श्रद्धया विरहितं शून्यम्, हीनम्, यज्ञं तामसं तमोगुणनिर्वर्त्यं परिचक्षते कथयन्ति शिष्टाः । मन्त्रहीनस्य विधिहीनत्वेऽपि ब्राह्मणपरिव्राजकन्यायेन पृथगुक्तिः । ऽविधिहीनत्वाद्येकैकविशेषणत्वेन तामसयज्ञस्य पञ्चविधत्वम् । सर्वविशेषणसमुच्चयेन च एकविधत्वमिति षड् भेदाः । एवं द्वित्रिचतुर्विशेषणतया च तामसयज्ञस्य वहवो भेदा ज्ञेयाः, इति मधुसूदनसरस्वती ।  
+अवतरणम्-एवं हानादानार्थं यज्ञत्रैविध्यं निरुप्य अयेदानीम् उद्देशक्रमप्राप्तं तपस्त्रैविध्यं सात्त्विकत्वादिभेदेन निरूपयिष्यन् सात्त्विकादीनां त्रिविधानापि तपसां प्रत्येकं शारीरत्ववाङ्मयत्वमानसवभेदेन त्रैविध्यं निरूपयिष्यंश्च तावच्छारीरं तपआह-देवेति ।  
+व्याख्या-देवद्विजगुरुप्राज्ञपूजनम् देवाश्च द्विजाश्च गुरवश्च प्राज्ञाश्च तेषां पूजनम् । ऽद्विजाः पूज्यपूज्यत्वाद्, ब्राह्मणाः ?ऽ इत्यानन्दगिरिः । प्राज्ञा गुरुव्यतिरिक्ता अपि तत्त्वविदः पण्डिताः । देवा ब्रह्मविष्णुशिवादयः । तेषां पूजनम्-प्रणामशुश्रूषादि । शौचं मृज्जलाभ्याम् शरीरशोधनम् । आर्जवम्, ऋजुत्वम् । ब्रह्मचर्यम्, मैथुननिवृत्तिः । अहिंसा च प्राणिनाम् अपीडनं च । शारीरं शरीरनिर्वर्त्यम्, शरीरप्रधानैः । ऽअधिष्ठानं तथा कर्ता करणं च पृथग्विधम् । विविधाश्च पृथक्चेष्टा दैवञ्चैवात्र पञ्चमम् ॥ शरीरवाङ्मनोभिर्यत् कर्म प्रारभते नरः । न्याय्यं वा विपरीतं वा पञ्चैते तस्य हेतवः ॥ऽ इति हि (१८।  
+१५) वक्ष्यति ऽशरीरनिर्वर्त्यं शारीरं शरीरप्रधानैः सर्वैर्देवकार्यकरणैः कर्मादिभिः साध्यं शारीरं तप उच्यते । ऽपञ्चैते तस्य हेतवःऽ इति हि वक्ष्यतिऽ इति भाष्यम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+विधिहीनं शास्त्रोक्तविधिरहितम् अन्नदानहीनं स्वरतो वर्णतश्च मन्त्रहीनं दक्षिणारहितं श्रद्धाहीनं च यज्ञं शिष्टास्तामसं परिचक्षते ॥ क्रमप्राप्तस्य तपसः सात्त्विकादिभेदं दर्शयितुं प्रथमं तस्य शारीरादिभेदेन त्रैविध्यमाह त्रिभिः:—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+समाधाय निश्चलं कृत्वा ईश्वराज्ञया यथावर्णाश्रमानुष्ठानं कर्त्तव्यं इति मनः एकाग्रं कृत्वा फलाशां विना यथाविधानं यज्ञो निवर्त्त्यते स सात्त्विको यज्ञ इत्यर्थः ।  
+ऽतामसयज्ञमाह । विधिहीनमिति । शिष्टाः इति शेषः । तं प्रसिद्धं तामसं तमतः तमोगुणयुक्तस्य अयं तामसः तं तामसं यज्ञं परिचक्षते कथयंति । तमेव यज्ञमेव अनेकविशेषणैः विशिनष्टि । कथंभूतं यज्ञम् । विधिहीनं विधिना यथाशास्त्रविधिना हीनः रहितः विधिहीनः तं विधिहीनं यस्मिन् यज्ञे विधिः विधानं नास्ति । पुनः कथंभूतम् । असृष्टान्नं ब्राह्मणेभ्यः न सृष्टं न संपादितं अन्नं यस्मिन् सः असृष्टान्नः तं असृष्टान्नम् । पुनः कथंभूतम् । मंत्रहीनं मंत्रैः यथावत् मंत्रोच्चारणैः हीनः रहितः मंत्रहीनः तं मंत्रहीनम् । पुनः कथंभूतम् । अदक्षिणं न विद्यते दक्षिणा अल्पा यथोक्ता वा दक्षिणा यस्मिन् सः अदक्षिणः तम् । पुनः कथं-
+
+भूतम् । श्रद्धाविरहितं श्रद्धया आस्तिक्यबुद्ध्या विरहितः श्रद्धाविरहितः तं यस्मिन् यज्ञे श्रद्धापि नास्ति ।  
+वाचिकं तप आह । हे कौंतेय! विद्वद्भिः यत् एतत् सर्वं वाङ्मयं वाक्प्रचुरं वाङ्मयं वाग्रूपं तपः अनुष्ठानं उच्यते कथ्यते । एतत् किं अनुद्वेगकरं उद्वेगं मानसक्षोभं करोति तत् उद्वेगकरं उद्वेगकरं न भवति तत् अनुद्वेगकरं वाक्यं वचनं अनृतमपि वाक्यं अनुद्वेगकरं भवति तन्निवारणार्थं चेत्यपरं सत्यं यथाशास्त्रं परदारधनाद्यपहरणं त्वया कृतं निषिद्धं अप्रियं भवति । तन्निवारणार्थं प्रियं कर्णमधुरं प्रतारणया उक्तं वाक्यं त्वं धर्मवान् इति प्रियं भवत् हितं न भवति तन्निवारणार्थं हितं हितकारकम् । हे देवदत्त ! त्वया सर्वप्रकारेण हितमेव कर्तव्यं इति एवंरूपं चेत्यपरं स्वा-
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+विधिहीनमिति । विधिहीनमशास्त्रचोदितम्, असृष्टान्नंमन्नदानादिरहितम्, मन्त्रहीनं मन्त्रवर्जितम्, अदक्षिणं दक्षिणारहितं यज्ञं तामसं परिचक्षते कथयन्ति ।
 </details>
 </details>
 
@@ -379,6 +422,23 @@ They declare that worship to be Tâmasic which is contrary to the ordinances, in
 <details><summary>Subba Rau</summary>
 
 They declare it Tâmasa Yagna—that which is performed without rules, without the distribution of food, without mantra's and Dakshina and without any faith.
+
+A. The threefold distinction among Jivas is explained also with reference to their Tapas or austerity which is first shown to be of three-fold variety.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+विधिहीनमसृष्टान्नं मन्त्रहीनमदक्षिणम् । श्रद्धाविरहितं यज्ञं तामसं परिचक्षते इत्यत्र विधिहीनं वेदे अविहितं यक्षराक्षसपूजादि ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** विधिहीनमिति ॥ विधिहीनं यथाशास्त्र-चोदितविपरीतम् असृष्टान्नं ब्राह्मणेभ्यो न दत्तमन्नं यस्मिन् तथा मन्त्रहीनं तत्तद्देवतादिप्रकाशक-मन्त्रशून्यम्, स्वरतो वर्णतो वा वियुक्तम् अमन्त्रकम् इत्यपि आहुः । अदक्षिणं कल्पोक्त-दक्षिणारहितं श्रद्धाविरहितम् आस्तिक्यनिष्ठया विशेषेण हीनं यज्ञं तामसं तमोगुणनिर्वृत्तं तामसजीवस्वरूपज्ञापकं परिचक्षते कथयन्ति प्राज्ञाः ॥ १३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यथाशास्त्रबोधितविपरीतम् अन्नदानहीनं स्वरतो वर्णतश्च मन्त्रहीनं रागद्वेषादिना श्रद्धारहितं तामसं यज्ञं परिचक्षते शिष्टाः। विधिहीनाद्येकैकविशेषणः पञ्चविधः। सर्वविशेषणसमुच्चयेन वैकल्पिक इति षट्। द्वित्रिचतुर्विशेषणसमुच्चयेन च बहवो भेदाः तामसयज्ञस्य ज्ञेयाः। राजसे यज्ञे चित्तशुद्ध्यभावेऽपि फलोत्पादकमपूर्वमस्ति, यथाशास्त्रमनुष्ठानात्। तामसे त्वयथाशास्रानुष्ठानान्नात्र किमप्यपूर्वमस्तीत्यभिप्रायः। क्रमप्राप्तस्य तपसः सात्त्विकादिभेदं कथयितुं शारीरवाचिमानसभेदेन तस्य त्रैविध्यमाह - देवेति त्रिभिः॥
 </details>
 </details>
 
@@ -410,10 +470,7 @@ They declare it Tâmasa Yagna—that which is performed without rules, without t
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥17.13॥ तामसमाह -- विधिहीनमिति। वेदोक्तविधिरहितम्; असृष्टान्नं
-पात्रान्नरहितं; मन्त्रैर्देवताह्वानादिरूपैर्हीनं शून्यम्; अदक्षिणं
-वैधदक्षिणारहितं; श्रद्धया आदरेण विरहितं शून्यं यज्ञं तामसं परिचक्षते
-कथयन्ति महान्त इति शेषः।
+॥17.13॥ तामसमाह -- विधिहीनमिति। वेदोक्तविधिरहितम्; असृष्टान्नं पात्रान्नरहितं; मन्त्रैर्देवताह्वानादिरूपैर्हीनं शून्यम्; अदक्षिणं वैधदक्षिणारहितं; श्रद्धया आदरेण विरहितं शून्यं यज्ञं तामसं परिचक्षते कथयन्ति महान्त इति शेषः।
 </details>
 </details>
 
@@ -423,10 +480,44 @@ They declare it Tâmasa Yagna—that which is performed without rules, without t
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥17.13॥ तामसं यज्ञमाह **-- विधिहीनमिति।** विधिहीनं
-शास्त्रोक्तविधिशून्यम्। असृष्टान्नं ब्राह्मणादिभ्यो न सृष्टं न
-निष्पादितमन्नं यस्मिंस्तम्। मन्त्रहीनं यथोक्तदक्षिणारहितं च
-श्रद्धाशून्यं यज्ञं तामसं परिचक्षते कथयन्ति शिष्टाः।
+॥17.13॥ तामसं यज्ञमाह **-- विधिहीनमिति।** विधिहीनं शास्त्रोक्तविधिशून्यम्। असृष्टान्नं ब्राह्मणादिभ्यो न सृष्टं न निष्पादितमन्नं यस्मिंस्तम्। मन्त्रहीनं यथोक्तदक्षिणारहितं च श्रद्धाशून्यं यज्ञं तामसं परिचक्षते कथयन्ति शिष्टाः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तपसस् त्रैविध्यं वदन प्रथमं सात्त्विकस्य तपसस् त्रैविध्यम् आह देवेत्य् आदि त्रिभिः ॥१४॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+क्रम-प्राप्तस्य तपसः सात्त्विकादि-भेदं वक्तुं तस्यादौ शारीरादि-भावेन त्रैविध्यम् आह देवेति त्रिभिः । देवा वसु-रुद्रादयो द्विजा ब्राह्मण-श्रेष्ठा गुरवो मातृ-पितृ-देशिकाः प्राज्ञा विदित-वेद-वेदाङ्गाः परे ऽत्र तेषां पूजनम् । शौचं द्विविधम् उक्तम् । आर्जवं विहित-निषिद्धयोर् ऐक्य-रूप्येण प्रवृत्ति-निवृत्तत्वम् । ब्रह्मचर्यं विहित-मैथुनं च । एतच् छारीरं शरीर-निर्वर्त्यं तपः ॥१४॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तामसं यज्ञमाह-विधिहीनमिति । शास्त्रोक्तद्रव्यसंस्कारहीनमसृष्टान्नं पात्रेभ्यो न प्रतिपादितमन्नं यस्मिन् साङ्गमन्त्र ? (स्तं साङ्गमन्त्र ) हीनमदक्षिणं यथोक्तदक्षिणाहीनं श्रद्धाविरहितं यज्ञं तामसं परिचक्षते कथयन्ति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+विधिहीनं शास्त्रक्रमरहितम् । असृष्टान्नं शिवानुभविभोजनादिरहितम् ।  
+मंत्रहीनं मंत्ररहितम् । अदक्षिणं दक्षिणरहितम् । श्रद्धाविरहितं च कर्मतामसं परिचक्षते । एतादृशं भगवदाराधनं निरर्थकमनर्थ-कारि च भवेत् ॥ १३ ॥
+</details>
 
 </details>
 
@@ -453,8 +544,7 @@ They declare it Tâmasa Yagna—that which is performed without rules, without t
 
 <details><summary>शङ्करनारायणः</summary>
 
-17.13. That sacrifice they declare to be of the Tamas (Strand) which is devoid of scriptural injunction, in which there is no \[recitation of\]
-Vedic hymns, where no food and \[sacrifical\] fee are distributed, and which is totally devoid of faith.
+17.13. That sacrifice they declare to be of the Tamas (Strand) which is devoid of scriptural injunction, in which there is no \[recitation of\] Vedic hymns, where no food and \[sacrifical\] fee are distributed, and which is totally devoid of faith.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -464,19 +554,45 @@ Vedic hymns, where no food and \[sacrifical\] fee are distributed, and which is 
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-17.13 विधिहीनम् without keeping to ordinance; असृष्टान्नम् in which no food is distributed; मन्त्रहीनम् which is devoid of Mantras; अदक्षिणम्
-which is devoid of gifts; श्रद्धाविरहितम् which is devoid of faith;
-यज्ञम् sacrifice; तामसम् Tamasic; परिचक्षते (they) declare.Commentary A sacrifice performed by a Tamasic man is never guided by any consideration for the prescribed rites or incantation. You will find every irregularity in this sacrifice. No food is distributed. No fees which are prescribed in the scriptures are given to the priests. The Mantras are not changed properly. The hymns recited are defective in utterance and accent. Sometimes there is no recitation at all. There is no faith. A man who performs such a sacrifice does not get any merit.
+17.13 विधिहीनम् without keeping to ordinance; असृष्टान्नम् in which no food is distributed; मन्त्रहीनम् which is devoid of Mantras; अदक्षिणम् which is devoid of gifts; श्रद्धाविरहितम् which is devoid of faith; यज्ञम् sacrifice; तामसम् Tamasic; परिचक्षते (they) declare.Commentary A sacrifice performed by a Tamasic man is never guided by any consideration for the prescribed rites or incantation. You will find every irregularity in this sacrifice. No food is distributed. No fees which are prescribed in the scriptures are given to the priests. The Mantras are not changed properly. The hymns recited are defective in utterance and accent. Sometimes there is no recitation at all. There is no faith. A man who performs such a sacrifice does not get any merit.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The sacrifice which is contrary to ordinance, in which no food is distributed, which is devoid of Mantras, gifts to the priests and faith, is said to be Tāmasika.
+
+The Tāmasika sacrifice is being stated: The sacrifice etc. The sacrifice which is contrary to ordinance, in which the scriptural injunctions are not observed; in which no food is distributed, offered to Brāhmaṇas and others; which is devoid of Mantras, the prescribed gifts to the priests and faith, is said to be Tāmasika by the cultured.
 </details>
 
 <details><summary>Telang</summary>
 
 They call that sacrifice dark, which is against the ordinances (of scripture), in which no food is dealt out (to Brâhmanas, &c.), which is devoid of Mantras, devoid of Dakshinâ presents, and which is without faith.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That sacrifice which is against the ordinance, in which no food is dealt out, which is devoid of mantras (sacred verse), in which no fees are paid to the brahmanas assisting to it, and which is void of faith, is said to be of the quality of darkness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Yajna performed without heed to ordinance, in which no food is distributed, which is devoid of Mantras, gifts, and Shraddhâ, is said to be Tâmasika.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The sacrifice contrary to the ordinances, without distributing food, devoid of words of power[^318] and without gifts[^319], empty of faith, is said to be of darkness.(13)
+
+[^318]: "Mantras."
+
+[^319]: " To the officiating priests."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The sacrifice contrary to the ordinances, without distributing food, devoid of words of power and without gifts, empty of faith, is said to be of darkness. (13)
+
+**विधिहीनं = विधिना हीनं** by rule, wanting; **असृष्टान्नं = न सृष्टं अन्नं यस्मिन् तत्** not, given, food, in which, that; **मंत्रहीनं** mantrawithout; **अदक्षिणम्** giftless; **श्रद्धाविरहितं = श्रद्धया विरहितं** by (of) faith, devoid; **यज्ञ** sacrifice; **तामसं** tâmasic; **परिचक्षते** (they) declare.
 </details>
 </details>
 
@@ -487,86 +603,40 @@ They call that sacrifice dark, which is against the ordinances (of scripture), i
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।17.13।। शास्त्रविधिसे हीन, अन्न-दानसे रहित, बिना मन्त्रोंके, बिना
-दक्षिणाके और बिना श्रद्धाके किये जानेवाले यज्ञको तामस यज्ञ कहते हैं।
+॥17.13॥ शास्त्रविधिसे हीन, अन्न-दानसे रहित, बिना मन्त्रोंके, बिना दक्षिणाके और बिना श्रद्धाके किये जानेवाले यज्ञको तामस यज्ञ कहते हैं।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।17.13।।***व्याख्या --***  **विधिहीनम् --** अलगअलग यज्ञोंकी अलगअलग
-विधियाँ होती हैं और उसके अनुसार यज्ञकुण्ड; स्रुवा आदि पात्र; बैठनेकी
-दिशा; आसन आदिका विचार होता है। अलगअलग देवताओंकी अलगअलग सामग्री होती है
-जैसे -- देवीके यज्ञमें लाल वस्त्र और लाल सामग्री होती है। परन्तु तामस
-यज्ञमें इन विधियोंका पालन नहीं होता; प्रत्युत उपेक्षापूर्वक विधिका त्याग
-होता है।**असृष्टान्नम् --** तामस मनुष्य जो द्रव्ययज्ञ करते हैं; उसमें
-ब्राह्मणादिको अन्नदान नहीं किया जाता। तामस मनुष्योंका यह भाव रहता है कि
-मुफ्तमें रोटी मिलनेसे वे आलसी हो जायेंगे; कामधंधा नहीं
-करेंगे।**मन्त्रहीनम् --** वेदोंमें और वेदानुकूल शास्त्रोंमें कहे हुए
-मन्त्रोंसे ही द्रव्ययज्ञ किया जाता है। परन्तु तामस यज्ञमें वैदिक तथा
-शास्त्रीय मन्त्रोंसे यज्ञ नहीं किया जाता। कारण कि तामस पुरुषोंका यह भाव
-रहता है कि आहुति देनेमात्रसे यज्ञ हो जाता है; सुगन्ध हो जाती है; गंदे
-परमाणु नष्ट हो जाते हैं; फिर मन्त्रोंकी क्या जरूरत है आदि।**अदक्षिणम्
---** तामस यज्ञमें दान नहीं किया जाता। कारण कि तामस पुरुषोंका यह भाव रहता
-है कि हमने यज्ञमें आहुति दे दी और ब्राह्मणोंको अच्छी तरहसे भोजन करा
-दिया; अब उनको दक्षिणा देनेकी क्या जरूरत रही यदि हम उनको दक्षिणा देंगे तो
-वे आलसीप्रमादी हो जायँगे; पुरुषार्थहीन हो जायँगे; जिससे दुनियामें बेकारी
-फैलेगी दूसरी बात; जिन ब्राह्मणोंको दक्षिणा मिलती है; वे कुछ कमाते ही
-नहीं; इसलिये वे पृथ्वीपर भाररूप रहते हैं; इत्यादि। वे तामस मनुष्य यह
-नहीं सोचते कि ब्राह्मणादिको अन्नदान; दक्षिणा आदि न देनेसे वे तो प्रमादी
-बनें; चाहे न बनें पर शास्त्रविधिका; अपने कर्तव्यकर्मका त्याग करनेसे हम
-तो प्रमादी बन ही गये  
+॥17.13॥***व्याख्या --***  **विधिहीनम् --** अलगअलग यज्ञोंकी अलगअलग विधियाँ होती हैं और उसके अनुसार यज्ञकुण्ड; स्रुवा आदि पात्र; बैठनेकी दिशा; आसन आदिका विचार होता है। अलगअलग देवताओंकी अलगअलग सामग्री होती है जैसे -- देवीके यज्ञमें लाल वस्त्र और लाल सामग्री होती है। परन्तु तामस यज्ञमें इन विधियोंका पालन नहीं होता; प्रत्युत उपेक्षापूर्वक विधिका त्याग होता है।**असृष्टान्नम् --** तामस मनुष्य जो द्रव्ययज्ञ करते हैं; उसमें ब्राह्मणादिको अन्नदान नहीं किया जाता। तामस मनुष्योंका यह भाव रहता है कि मुफ्तमें रोटी मिलनेसे वे आलसी हो जायेंगे; कामधंधा नहीं करेंगे।**मन्त्रहीनम् --** वेदोंमें और वेदानुकूल शास्त्रोंमें कहे हुए मन्त्रोंसे ही द्रव्ययज्ञ किया जाता है। परन्तु तामस यज्ञमें वैदिक तथा शास्त्रीय मन्त्रोंसे यज्ञ नहीं किया जाता। कारण कि तामस पुरुषोंका यह भाव रहता है कि आहुति देनेमात्रसे यज्ञ हो जाता है; सुगन्ध हो जाती है; गंदे परमाणु नष्ट हो जाते हैं; फिर मन्त्रोंकी क्या जरूरत है आदि।**अदक्षिणम् --** तामस यज्ञमें दान नहीं किया जाता। कारण कि तामस पुरुषोंका यह भाव रहता है कि हमने यज्ञमें आहुति दे दी और ब्राह्मणोंको अच्छी तरहसे भोजन करा दिया; अब उनको दक्षिणा देनेकी क्या जरूरत रही यदि हम उनको दक्षिणा देंगे तो वे आलसीप्रमादी हो जायँगे; पुरुषार्थहीन हो जायँगे; जिससे दुनियामें बेकारी फैलेगी दूसरी बात; जिन ब्राह्मणोंको दक्षिणा मिलती है; वे कुछ कमाते ही नहीं; इसलिये वे पृथ्वीपर भाररूप रहते हैं; इत्यादि। वे तामस मनुष्य यह नहीं सोचते कि ब्राह्मणादिको अन्नदान; दक्षिणा आदि न देनेसे वे तो प्रमादी बनें; चाहे न बनें पर शास्त्रविधिका; अपने कर्तव्यकर्मका त्याग करनेसे हम तो प्रमादी बन ही गये  
   
-**श्रद्धाविरहितं यज्ञं तामसं परिचक्षते --** अग्निमें आहुति देनेके
-विषयमें तामस मनुष्योंका यह भाव रहता है कि अन्न; घी; जौ; चावल; नारियल;
-छुहारा आदि तो मनुष्यके निर्वाहके कामकी चीजें हैं। ऐसी चीजोंको अग्निमें
-फूँक देना कितनी मूर्खता है **(टिप्पणी प₀ 849.1)** अपनी प्रसिद्धि;
-मानबड़ाईके लिये वे यज्ञ करते भी हैं तो बिना शास्त्रविधिके; बिना
-अन्नदानके; बिना मन्त्रोंके और बिना दक्षिणाके करते हैं। उनकी शास्त्रोंपर;
-शास्त्रोक्त मन्त्रोंपर और उनमें बतायी हुई विधियोंपर तथा शास्त्रोक्त
-विधिपूर्वक की गयी यज्ञकी क्रियापर और उसके पारलौकिक फलपर भी
-श्रद्धाविश्वास नहीं होते। कारण कि उनमें मूढ़ता होती है। उनमें अपनी तो
-अक्ल होती नहीं और दूसरा कोई समझा दे तो उसे मानते नहीं।  
+**श्रद्धाविरहितं यज्ञं तामसं परिचक्षते --** अग्निमें आहुति देनेके विषयमें तामस मनुष्योंका यह भाव रहता है कि अन्न; घी; जौ; चावल; नारियल; छुहारा आदि तो मनुष्यके निर्वाहके कामकी चीजें हैं। ऐसी चीजोंको अग्निमें फूँक देना कितनी मूर्खता है **(टिप्पणी प॰ 849.1)** अपनी प्रसिद्धि; मानबड़ाईके लिये वे यज्ञ करते भी हैं तो बिना शास्त्रविधिके; बिना अन्नदानके; बिना मन्त्रोंके और बिना दक्षिणाके करते हैं। उनकी शास्त्रोंपर; शास्त्रोक्त मन्त्रोंपर और उनमें बतायी हुई विधियोंपर तथा शास्त्रोक्त विधिपूर्वक की गयी यज्ञकी क्रियापर और उसके पारलौकिक फलपर भी श्रद्धाविश्वास नहीं होते। कारण कि उनमें मूढ़ता होती है। उनमें अपनी तो अक्ल होती नहीं और दूसरा कोई समझा दे तो उसे मानते नहीं।  
   
 इस तामस यज्ञमें **यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः** (गीता 16।
-23) और **अश्रद्धया हुतं दत्तं तपस्तप्तं कृतं च यत्** (गीता 17। 28) -- ये
-दोनों भाव होते हैं। अतः वे इहलोक और परलोकका जो फल चाहते हैं; वह उनको
-नहीं मिलता -- **न सिद्धिमवाप्नोति न सुखं न परां गतिम्; न च तत्प्रेत्य नो
-इह।** तात्पर्य है कि उनको उपेक्षापूर्वक किये गये शुभकर्मोंका इच्छित फल
-तो नहीं मिलेगा; पर अशुभकर्मोंका फल (अधोगति) तो मिलेगा ही -- **अधो
-गच्छन्ति तामसाः** (14। 18)। कारण कि अशुभ फलमें अश्रद्धा ही हेतु है और वे
-अश्रद्धापूर्वक ही शास्त्रविरुद्ध आचरण करते हैं अतः इसका दण्ड तो उनको
-मिलेगा ही। इन यज्ञोंमें कर्ता; ज्ञान; क्रिया; धृति; बुद्धि; सङ्ग;
-शास्त्र; खानपान आदि यदि सात्त्विक होंगे; तो वह यज्ञ सात्त्विक हो जायगा
-यदि राजस होंगे; तो वह यज्ञ राजस हो जायगा और यदि तामस होंगे; तो वह
-यज्ञ,तामस हो जायगा।  
+23) और **अश्रद्धया हुतं दत्तं तपस्तप्तं कृतं च यत्** (गीता 17। 28) -- ये दोनों भाव होते हैं। अतः वे इहलोक और परलोकका जो फल चाहते हैं; वह उनको नहीं मिलता -- **न सिद्धिमवाप्नोति न सुखं न परां गतिम्; न च तत्प्रेत्य नो इह।** तात्पर्य है कि उनको उपेक्षापूर्वक किये गये शुभकर्मोंका इच्छित फल तो नहीं मिलेगा; पर अशुभकर्मोंका फल (अधोगति) तो मिलेगा ही -- **अधो गच्छन्ति तामसाः** (14। 18)। कारण कि अशुभ फलमें अश्रद्धा ही हेतु है और वे अश्रद्धापूर्वक ही शास्त्रविरुद्ध आचरण करते हैं अतः इसका दण्ड तो उनको मिलेगा ही। इन यज्ञोंमें कर्ता; ज्ञान; क्रिया; धृति; बुद्धि; सङ्ग; शास्त्र; खानपान आदि यदि सात्त्विक होंगे; तो वह यज्ञ सात्त्विक हो जायगा यदि राजस होंगे; तो वह यज्ञ राजस हो जायगा और यदि तामस होंगे; तो वह यज्ञ,तामस हो जायगा।  
   
-***सम्बन्ध --***  ग्यारहवें; बारहवें और तेरहवें श्लोकमें क्रमशः
-सात्त्विक; राजस और तामस यज्ञका वर्णन करके अब आगेके तीन श्लोकोंमें क्रमशः
-शारीरिक; वाचिक और मानसिक तपका वर्णन करते हैं (जिसका सात्त्विक; राजस और
-तामसभेद आगे करेंगे)।
+***सम्बन्ध --***  ग्यारहवें; बारहवें और तेरहवें श्लोकमें क्रमशः सात्त्विक; राजस और तामस यज्ञका वर्णन करके अब आगेके तीन श्लोकोंमें क्रमशः शारीरिक; वाचिक और मानसिक तपका वर्णन करते हैं (जिसका सात्त्विक; राजस और तामसभेद आगे करेंगे)।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।17.13।। इस श्लोक में कथित प्रकार से किया हुआ यज्ञ न यज्ञकर्ता के लिए
-सुखवर्धक सिद्ध होता है और न समाज के अन्य लोगों के लिए लाभदायक। अन्नदान
-रहित धर्मशास्त्र की भाषा में; हमारे जीवन की मूलभूत आवश्यकताओं को अन्न
-शब्द के द्वारा सूचित किया जाता है। आधुनिक काल की भाषा में भोजनवस्त्रऔर
-गृह के द्वारा उन्हें इंगित किया जाता है। मनुष्य का कर्तव्य है कि वह अपने
-पास उपलब्ध वस्तुओं का दान उन लोगों को दें; जिन्हें उनकी आवश्यकता होती
-है। ऐसा दान प्रेम के बिना कभी संभव ही नहीं हो सकता। तमोगुणी पुरुष यज्ञ
-कर्म के अनुष्ठान में भी शास्त्रोक्त दान नहीं करता है। कर्मकाण्ड के
-अनुष्ठान में मन्त्रों का उच्चारण तथा शिक्षित पुरोहितों को दक्षिणा देना
-आवश्यक होता है; परन्तु तमोगुणी पुरुष इन सब नियमों की ओर ध्यान ही नहीं
-देता है। अत उसके द्वारा अनुष्ठित यज्ञ तामस कहलाता है। अगले तीन श्लोकों
-में तप के वास्तविक स्वरूप को दर्शाकर; तत्पश्चात् गुण भेद से त्रिविध तपों
-का वर्णन किया गया है
+॥17.13॥ इस श्लोक में कथित प्रकार से किया हुआ यज्ञ न यज्ञकर्ता के लिए सुखवर्धक सिद्ध होता है और न समाज के अन्य लोगों के लिए लाभदायक। अन्नदान रहित धर्मशास्त्र की भाषा में; हमारे जीवन की मूलभूत आवश्यकताओं को अन्न शब्द के द्वारा सूचित किया जाता है। आधुनिक काल की भाषा में भोजनवस्त्रऔर गृह के द्वारा उन्हें इंगित किया जाता है। मनुष्य का कर्तव्य है कि वह अपने पास उपलब्ध वस्तुओं का दान उन लोगों को दें; जिन्हें उनकी आवश्यकता होती है। ऐसा दान प्रेम के बिना कभी संभव ही नहीं हो सकता। तमोगुणी पुरुष यज्ञ कर्म के अनुष्ठान में भी शास्त्रोक्त दान नहीं करता है। कर्मकाण्ड के अनुष्ठान में मन्त्रों का उच्चारण तथा शिक्षित पुरोहितों को दक्षिणा देना आवश्यक होता है; परन्तु तमोगुणी पुरुष इन सब नियमों की ओर ध्यान ही नहीं देता है। अत उसके द्वारा अनुष्ठित यज्ञ तामस कहलाता है। अगले तीन श्लोकों में तप के वास्तविक स्वरूप को दर्शाकर; तत्पश्चात् गुण भेद से त्रिविध तपों का वर्णन किया गया है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।17.13।। शास्त्रविधि से रहित, अन्नदान से रहित, बिना मन्त्रों, बिना
-दक्षिणा और बिना श्रद्धा के किये हुए यज्ञ को तामस यज्ञ कहते हैं।।
+॥17.13॥ शास्त्रविधि से रहित, अन्नदान से रहित, बिना मन्त्रों, बिना दक्षिणा और बिना श्रद्धा के किये हुए यज्ञ को तामस यज्ञ कहते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+शास्त्रविधिसे हीन, अन्नदानसे रहित, बिना मन्त्रोंके, बिना दक्षिणाके और बिना श्रद्धाके किये जानेवाले यज्ञको तामस यज्ञ कहते हैं॥१३॥  
+सम्बन्ध—इस प्रकार तीन तरहके यज्ञोंके लक्षण बतलाकर, अब तपके लक्षणोंका प्रकरण आरम्भ करते हुए चार श्लोकोंद्वारा सात्त्विक तपके लक्षण बतलाते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥17.13॥ जो यज्ञ विधि हीन ढंग से किया जाये, अन्न दान रहित हो, मन्त्रहीन हो, जिसमें कोई दक्षिणा न हो, श्रद्धा रहित हो - ऐसे यज्ञ को तामसिक यज्ञ कहा जाता है ।
 </details>
 </details>
 

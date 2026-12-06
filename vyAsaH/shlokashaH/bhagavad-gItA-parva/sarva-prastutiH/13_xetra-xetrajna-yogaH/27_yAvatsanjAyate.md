@@ -16,7 +16,7 @@ title = "27 यावत्सञ्जायते"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/27_yAvatsanjAyate.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यावत्सञ्जायते किञ्चित्सत्त्वं स्थावरजङ्गमम्।  
 क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि भरतर्षभ॥13.27॥
@@ -41,6 +41,7 @@ title = "27 यावत्सञ्जायते"
 ॥13.26॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.27॥ एवम् आत्म-दर्शनम् उक्तं; तद्-अर्थं
@@ -58,6 +59,7 @@ title = "27 यावत्सञ्जायते"
 **यावत्** स्थावर-जङ्गमात्मना **सत्त्वं जायते** तावत् **क्षेत्र-क्षेत्रज्ञ**योर् इतरेतर-**संयोगाद्** एव जायते;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Whatever being is born, whether it be movable or stationary, it is born only from the mutual combination of the Ksetra and Ksetrajna.
@@ -83,6 +85,7 @@ Whatever being is born, whether it be movable or stationary, it is born only fro
 संयुक्तम् एव जायते, न त्व् इतरेतर-वियुक्तम् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The sense is that it is born only from this combination, i.e., is born as a compound of the two and never in their separateness.
@@ -99,7 +102,20 @@ The sense is that it is born only from this combination, i.e., is born as a comp
 
 <details><summary>Govindacharya</summary>
 
-'He sees, indeed, who sees alike in all beings the abiding lord transcendant; the undecaying amid the decaying.'footnote{Vish: Pur: VI-7-58: 'Pradhānādi viśeshāntam etc.'}
+'But others who, knowing not thus, (merely) contemplate after hearing from others, do verily (also) overcross death; also those of (simple-) faith in hearing (what is told them.')
+
+Others again there are, incompetent to walk the Paths of Karma etc,—leading to soul-vision,—who listen to the teachings of sages, the seers of truth; and then by treading the Paths of Karma etc., contemplate on ātma. These perceive ātma and cross beyond death. Also those who are able only to believe in what they hear from others, get purged of their sins, and are gradually enabled to embark on the several Paths (laid down) viz., Karma-Yoga etc., and thus pass over death. 'Api' = also, signifies the degrees of competency or capacity (that different sets of men have).
+
+Now, in order to discriminatingly understand the matter-bound soul, it is pointed out that whatever comes into being, movable or unmovable, is a product of the union of sentient and insentient substances, chit and achit.
+
+Whatsoever thing—how so ever minute the mobile or immobile is seen springing up into existence, it is so from the mutual conjunction of (matter) and (soul). It is always a compound existence, never independent of each other.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bharatharshabha! (Arjuna, the best in the Bharatha-vamSa) Any and all beings that are born (that came into existence), moving or non-moving (gods, humans, animals and plants / trees), know that it is through the coming together of the Kshethra (the field - body) and the Kshethrajna (the knower of the Field - Soul).
+
+(the Body and the Soul coming together means - the two – Kshethra and Kshethrajna are coming together as a compound of the two and never as separate entities. There is Soul in all non-moving objects like trees and plants also. The Soul is forced to accept a body proportionate to the Karma-Phalam it has to go through, as sura – gods, nara – humans, thiryak – animals, birds and snakes - whose vertebral column is horizontal, and sThaavara – non-moving beings - trees and plants. But the Souls in plants and trees are in a compacted stage with respect to their Jnaana. How the Soul accepts its next body as a god, human, animal or a plant or tree, based on their PuNya and Paapa Karma-s, is explained systematically in the BRuhadhaaraNyaka-Upanishat 4-4-5: “ … साधु-कारी साधुर् भवति, पाप-कारी पापो भवति, पुण्यः पुण्येन कर्मणा भवति पापः पापेन ।…).
 </details>
 </details>
 
@@ -111,208 +127,218 @@ The sense is that it is born only from this combination, i.e., is born as a comp
 <details><summary>शङ्करः</summary>
 
 ॥13.27॥ --,**यावत्** यत् किञ्चित् **संजायते** समुत्पद्यते **सत्त्वं** वस्तु किम् अविशेषेण नेत्याह -- **स्थावर-जङ्गमं** स्थावरं जङ्गमं च **क्षेत्र-क्षेत्रज्ञ-संयोगात् तत्** जायते  
-इत्य् एवं विद्धि जानीहि **भरतर्षभ**॥  
-  
-कः पुनः अयं क्षेत्र-क्षेत्र-ज्ञयोः संयोगः अभिप्रेतः  
-न तावत् रज्ज्व् एव घटस्य अवयव-संश्लेष-द्वारकः संबन्ध-विशेषः संयोगः क्षेत्रेण क्षेत्रज्ञस्य संभवति; आकाशवत् निरवयवत्वात्।  
-नापि समवाय-लक्षणः तन्तुपटयोर् इव  
-क्षेत्र-क्षेत्र-ज्ञयोः इतरेतर-कार्य-कारण-भावानभ्युपगमात् इति; उच्यते --  
-क्षेत्र-क्षेत्र-ज्ञयोः विषय-विषयिणोः भिन्न-स्वभावयोः इतरेतर तद् धर्माध्यास-लक्षणः संयोगः  
-क्षेत्र-क्षेत्रज्ञ–स्वरूप–विवेकाभाव-निबन्धनः; रज्जु-शुक्तिकादीनां तद् विवेक-ज्ञानाभावात् अध्यारोपित-सर्प-रजतादि-संयोगवत्।  
-सः अयं अध्यास-स्वरूपः क्षेत्र-क्षेत्रज्ञ-संयोगः मिथ्या-ज्ञान-लक्षणः।  
-यथाशास्त्रं क्षेत्र-क्षेत्रज्ञ-लक्षण-भेद-परिज्ञान-पूर्वकं प्राक् दर्शित-रूपात् क्षेत्रात् मुञ्जाद् इव इषीकां यथोक्त-लक्षणं क्षेत्र-ज्ञं प्रविभज्य  
-न सत्तन्नासदुच्यते इत्य् अनेन निरस्त-सर्वोपाधि-विशेषं ज्ञेयं ब्रह्मस्वरूपेण यः पश्यति; क्षेत्रं च माया-निर्मित-हस्ति-स्वप्न-दृष्टवस्तु-गन्धर्व-नगरादिवत् असद् एव सद् इव अवभासते  
-इति एवं निश्चित-विज्ञानः यः; तस्य यथोक्त-सम्यग्-दर्शन-विरोधात् अपगच्छति मिथ्याज्ञानम्।  
-तस्य जन्म-हेतोः अपगमात् य एवं वेत्ति  
-पुरुषं प्रकृतिं च गुणैः सह (गीता 13।23) इत्य्-अनेन विद्वान् भूयः न अभिजायते  
-इति यत् उक्तम्; तत् उपपन्नम् उक्तम्॥  
-न स भूयो ऽभिजायते इति सम्यग्-दर्शन-फलम् अविद्यादि-संसार-बीज-निवृत्ति-द्वारेण जन्माभावः उक्तः।  
-जन्म-कारणं च अविद्या-निमित्तकः क्षेत्र-क्षेत्रज्ञ-संयोगः उक्तः  
-अतः तस्याः अविद्यायाः निवर्तकं सम्यग्-दर्शनम् उक्तम् अपि पुनः शब्दान्तरेण उच्यते --,
-</details>
+इत्य् एवं विद्धि जानीहि **भरतर्षभ**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.27॥ --,**यावत्** यत् किञ्चित् **संजायते** समुत्पद्यते **सत्त्वं** वस्तु किम् अविशेषेण नेत्याह -- **स्थावरजङ्गमं** स्थावरं जङ्गमं च **क्षेत्रक्षेत्रज्ञसंयोगात् तत्** जायते इत्येवं विद्धि जानीहि **भरतर्षभ**॥  
-  
-कः पुनः अयं क्षेत्रक्षेत्रज्ञयोः संयोगः अभिप्रेतः न तावत् रज्ज्वेव घटस्य अवयवसंश्लेषद्वारकः संबन्धविशेषः संयोगः क्षेत्रेण क्षेत्रज्ञस्य संभवति; आकाशवत् निरवयवत्वात्। नापि समवायलक्षणः तन्तुपटयोरिव क्षेत्रक्षेत्रज्ञयोः इतरेतरकार्यकारणभावानभ्युपगमात् इति; उच्यते -- क्षेत्रक्षेत्रज्ञयोः विषयविषयिणोः भिन्नस्वभावयोः इतरेतरतद्धर्माध्यासलक्षणः संयोगः क्षेत्रक्षेत्रज्ञस्वरूपविवेकाभावनिबन्धनः; रज्जुशुक्तिकादीनां तद्विवेकज्ञानाभावात् अध्यारोपितसर्परजतादिसंयोगवत्। सः अयं अध्यासस्वरूपः क्षेत्रक्षेत्रज्ञसंयोगः मिथ्याज्ञानलक्षणः। यथाशास्त्रं क्षेत्रक्षेत्रज्ञलक्षणभेदपरिज्ञानपूर्वकं प्राक् दर्शितरूपात् क्षेत्रात् मुञ्जादिव इषीकां यथोक्तलक्षणं क्षेत्रज्ञं प्रविभज्य न सत्तन्नासदुच्यते इत्यनेन निरस्तसर्वोपाधिविशेषं ज्ञेयं ब्रह्मस्वरूपेण यः पश्यति; क्षेत्रं च मायानिर्मितहस्तिस्वप्नदृष्टवस्तुगन्धर्वनगरादिवत् असदेव सदिव अवभासते इति एवं निश्चितविज्ञानः यः; तस्य यथोक्तसम्यग्दर्शनविरोधात् अपगच्छति मिथ्याज्ञानम्। तस्य जन्महेतोः अपगमात् य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह (गीता 13।23) इत्यनेन विद्वान् भूयः न अभिजायते इति यत् उक्तम्; तत् उपपन्नमुक्तम्॥ न स भूयोऽभिजायते इति सम्यग्दर्शनफलम् अविद्यादिसंसारबीजनिवृत्तिद्वारेण जन्माभावः उक्तः। जन्मकारणं च अविद्यानिमित्तकः क्षेत्रक्षेत्रज्ञसंयोगः उक्तः अतः तस्याः अविद्यायाः निवर्तकं सम्यग्दर्शनम् उक्तमपि पुनः शब्दान्तरेण उच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.27 Bharatarsabha, O scion of the Bharata dynasty; yavat kincit,
-whatever; sattvam, object;-as to whether they are without exception the
-Lord says-sthavara-jangamam, moving or non-moving; sanjayate, comes into
-being; viddhi, know; tat, that; as originating
-ksetra-ksetrajna-samyogat, from the association of the field and the
-Knower of the field. Objection: What, again, is meant by this
-'association of the field and the Knower of the field'; Since the Knower
-of the field is partless like space, therefore Its conjunction with the
-field cannot be a kind of relationship like coming together of a rope
-and a pot through the contact of their parts. Nor can it be an intimate
-and inseparable relation as between a thread and a cloth, since it is
-not admitted that the field and the Knower of the field are mutually
-related by way of being cause and effect. Reply: The answer is: The
-association of the field and the Knower of the field-which are the
-object and the subject, respectively, and are of different natures-is in
-the form of superimposition of each on the other an also of their
-alities, as a conseence of the absence of discrimination between the
-real natures of the field and the Knower of the field. This is like the
-association of a rope, nacre, etc. with the superimposed snake, silver,
-etc. owing to the absence of discrimination between them. This
-association of the field and the Knower of the field in the form of
-superimposition is described as false knowledge. After having known the
-distinction between and the characteristics of the field and the Knower
-of the field according to the scriptures, and having separated, like a
-stalk from the Munjagrass, the above-described Knower of the field from
-the field whose characteristics have been shown earlier, he who realizes
-the Knowable (i.e. the Knower of the field)-which, in accordance with
-'That is neither called being nor non-being' (12), is devoid of all
-distinctions created by adjuncts- as identical with Brahman; and he who
-has the firm realization that the field is surely unreal like an
-elephant created by magic, a thing seen in a dream, an imaginary city
-seen in the sky, etc., and it appears as though real-for him false
-knowledge becomes eradicated, since it is opposed to the right knowledge
-described above. Since the cause of his rirth has been eliminated.
-therefore what was said in, 'He who knows thus the Person and Nature
-along with the alities৷৷.', that the man of realization is not born
-again (23), has been a reasonable statement. In 'He৷৷.will not be born
-again' (23) has been stated the result of right knowledge, which is the
-absence of birth owing to the destruction of ignorance etc., the seeds
-of worldly existence. The cause of birth, viz the association of the
-field and the Knower of the field brought about by ignorance, has also
-been stated. Hence, although right knowledge, which is the remover of
-that ignorance, has been spoken of, still it is being stated over again
-in other words:
+13.27 Bharatarsabha, O scion of the Bharata dynasty; yavat kincit, whatever; sattvam, object;-as to whether they are without exception the Lord says-sthavara-jangamam, moving or non-moving; sanjayate, comes into being; viddhi, know; tat, that; as originating ksetra-ksetrajna-samyogat, from the association of the field and the Knower of the field.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.27॥ क्षेत्रज्ञ और ईश्वरकी एकताविषयक ज्ञान मोक्षका साधन है; यह बात
-यज्ज्ञात्वामृतमश्नुते इस वाक्यसे कही; परंतु वह ज्ञान किस कारणसे मोक्षका
-साधन है उस कारणको दिखानेके लिये यह श्लोक आरम्भ किया जाता है --, हे
-भरतश्रेष्ठ जो कुछ भी वस्तु उत्पन्न होती है; क्या यहाँ समानभावसे
-वस्तुमात्रका ग्रहण है इसपर कहते हैं कि जो कुछ स्थावरजंगम यानी चर और अचर
-वस्तु उत्पन्न होती है; वह सब क्षेत्र और क्षेत्रज्ञके संयोगसे ही उत्पन्न
-होती है; इस प्रकार तू जान। पू₀ -- इस क्षेत्र और क्षेत्रज्ञके संयोगसे
-क्या अभिप्राय है क्योंकि क्षेत्रज्ञ; आकाशके समान अवयवरहित है; इसलिये
-उसका क्षेत्रके साथ रस्सीसे घड़ेके सम्बन्धकी भाँति; अवयवोंके संसर्गसे
-होनेवाला सम्बन्धरूप संयोग नहीं हो सकता। वैसे ही आपसमें एकदूसरेका
-कार्यकारणभाव न होनेसे सूत और कपड़ेकी भाँति; क्षेत्र और क्षेत्रज्ञका
-समवायसम्बन्धरूप संयोग भी नहीं बन सकता। उ₀ -- बताया जाता है; ( सुनो )।
-क्षेत्र और क्षेत्रज्ञ; जो कि विषय और विषयी तथा भिन्न स्वभाववाले हैं;
-उनका; अन्यमें अन्यके धर्मोंका अध्यासरूप संयोग है; यह संयोग रज्जु और सीप
-आदिमें उनके स्वरूपसम्बन्धी ज्ञानके अभावसे अध्यारोपित सर्प और चाँदी आदिके
-संयोगकी भाँति; क्षेत्र और क्षेत्रज्ञके वास्तविक स्वरूपको न जाननेके कारण
-है। ऐसा यह अध्यासस्वरूप क्षेत्र और क्षेत्रज्ञका संयोग मिथ्या ज्ञान है।
-जो पुरुष शास्त्रोक्त रीतिसे क्षेत्र और क्षेत्रज्ञके लक्षण और भेदको
-जानकर; पहले जिसका स्वरूप दिखलाया गया है; उस क्षेत्रसे मूँजमेंसे सींक अलग
-करनेकी भाँति पूर्वोक्त लक्षणोंसे युक्त क्षेत्रज्ञको अलग करके देखता है
-अर्थात् उस ज्ञेयस्वरूप क्षेत्रज्ञको न सत्तन्नासदुच्यते इस वाक्यानुसार
-समस्त उपाधिरूप विशेषताओंसे अतीत ब्रह्मस्वरूपसे देख लेता है। तथा जो
-क्षेत्रको मायासे रचे हुए हाथी; स्वप्नमें देखी हुई वस्तु या गन्धर्वनगर
-आदिकी भाँति यह वास्तवमें नहीं है तो भी सत्की भाँति प्रतीत होता है; ऐसे
-निश्चयपूर्वक जान लेता है; उसका मिथ्याज्ञान उपर्युक्त यथार्थ ज्ञानसे
-विरुद्ध होनेके कारण नष्ट हो जाता है। पुनर्जन्मके कारणरूप उस
-मिथ्याज्ञानका अभाव हो जानेपर य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह इस
-श्लोकसे जो यह कहा गया है कि विद्वान् पुनः उत्पन्न नहीं होता सो
-युक्तियुक्त ही है।
+॥13.27॥ क्षेत्रज्ञ और ईश्वरकी एकताविषयक ज्ञान मोक्षका साधन है; यह बात यज्ज्ञात्वामृतमश्नुते इस वाक्यसे कही; परंतु वह ज्ञान किस कारणसे मोक्षका साधन है उस कारणको दिखानेके लिये यह श्लोक आरम्भ किया जाता है --, हे भरतश्रेष्ठ जो कुछ भी वस्तु उत्पन्न होती है; क्या यहाँ समानभावसे वस्तुमात्रका ग्रहण है इसपर कहते हैं कि जो कुछ स्थावरजंगम यानी चर और अचर वस्तु उत्पन्न होती है; वह सब क्षेत्र और क्षेत्रज्ञके संयोगसे ही उत्पन्न होती है; इस प्रकार तू जान।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.26॥ ऐक्यधीर्मुक्ति-हेतुर् इति प्राग् उक्तम् अनूद्य प्रश्न-पूर्वकं
-जिज्ञासित-हेतुपरत्वेन श्लोकम् अवतारयति -- **क्षेत्रेति।** सर्वस्य
-प्राणि-जातस्य क्षेत्र-क्षेत्रज्ञ-संबन्धाधीना
-यस्माद् उत्पत्तिस्तस्मात् क्षेत्रज्ञात्मक-परमात्मातिरेकेण
-प्राणि-निकायस्याभावाद् ऐक्य-ज्ञानाद् एव मुक्तिर् इत्याह -- **कस्माद् इति।**
-क्षेत्र-क्षेत्रज्ञ-संबन्धम् उक्तम् आक्षिपति -- **कः पुनर् इति।** क्षेत्रज्ञस्य
-क्षेत्रेण संबन्धः संयोगो वा समवायो वेति विकल्प्याद्यं दूषयति -- **न
-तावद् इति।** द्वितीयं निरस्यति -- **नापीति।** वास्तव-संबन्धाभावे ऽपि
-तयोर् अध्यास-स्वरूपः सो ऽस्तीति परिहरति -- **उच्यत इति।** भिन्न-स्वभावत्वे
-हेतुम् आह -- **विषयेति।** इतरेतरवत् क्षेत्रे क्षेत्रज्ञे वा तद् धर्मस्य
-क्षेत्रानधिकरणस्य क्षेत्रज्ञ-गतस्य चैतन्यस्य क्षेत्र-ज्ञानाधारस्य च
-क्षेत्र-निष्ठस्य जाड्यादेर् आरोपरूपो योगस् तयोर् इत्य् आह -- **इतरेति।** तत्र
-निमित्तम् आह -- **क्षेत्रेति।** अविवेकाद् आरोपित-संयोगे दृष्टान्तम् आह --
-**रज्जि्वति।** उक्तं संबन्धं निगमयति -- **सोऽयमिति।** तस्य
-निवृत्ति-योग्यत्वं सूचयति -- **मिथ्येति।** कथं तर्हि मिथ्याज्ञानस्य
-निवृत्तिर् इत्य् आशङ्क्याह -- **यथेति।**योऽयं विज्ञानमयः प्राणेषु इत्यादि
-त्वं-पदार्थ-विषयं शास्त्रम् अनुसृत्य विवेक-ज्ञानम् आपाद्य
-महा-भूतादि-धृत्यन्तात् क्षेत्राद् उपद्रष्टृत्वादि-लक्षणं प्राग्-उक्तं
-क्षेत्रज्ञं मुञ्जेषीका-न्यायेन विविच्य  
-सर्वोपाधि-विनिर्मुक्तं ब्रह्म
-स्वरूपेण ज्ञेयं योऽनुभवति तस्य मिथ्या-ज्ञानम् अपगच्छतीति संबन्धः।  
-कथम् अस्य
-निर्विशेषत्वं क्षेत्रज्ञस्य सविशेषत्व-हेतोः सत्त्वाद् इत्याशङ्क्याह --
-**क्षेत्रं चेति।** बहुदृष्टान्तोक्तेर्बहु-विधत्वं क्षेत्रस्य द्योत्यते।
-उक्त-ज्ञानान् मिथ्या-ज्ञानापगमे हेतुम् आह -- **यथोक्तेति।** तथापि कथं
-पुरुषार्थ-सिद्धिः कालान्तरे तुल्य-जातीय–मिथ्या-ज्ञानोदय-संभवाद् इत्याशङ्क्याह
--- **तस्येति।** सम्यग्-ज्ञानाद् अज्ञान तत्-कार्य-निवृत्त्या मुक्तिर् इति स्थिते
-फलितम् आह -- **य एवम् इति।**
+॥13.26॥ ऐक्यधीर्मुक्ति-हेतुर् इति प्राग् उक्तम् अनूद्य प्रश्न-पूर्वकं जिज्ञासित-हेतुपरत्वेन श्लोकम् अवतारयति -- **क्षेत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे परदर्षब! ऎवै ऎल्लाम् उण्डायिऱ्ऱो अवै ऎल् लाम् वस्तु ऎऩ्ऱु कूऱप्पट्टदु ऎदऩाल् ऎऩिल् स्तावरम् (असैया पॊरुळ्) जङ्गमम् (असैयुम् पॊरुळ्) इवैगळ् ऎल्लाम् क्षेत्तिरम्, क्षेत्तिरक्ञऩ् इवैगळिऩ् सम्बन्दत्ताल् एऱ्पट्टदु ऎऩ्ऱु अऱि।
+
+</details>
+
+</details>
+
+  
+  
+कः पुनः अयं क्षेत्र-क्षेत्र-ज्ञयोः संयोगः अभिप्रेतः  
+न तावत् रज्ज्व् एव घटस्य अवयव-संश्लेष-द्वारकः संबन्ध-विशेषः संयोगः क्षेत्रेण क्षेत्रज्ञस्य संभवति; आकाशवत् निरवयवत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: What, again, is meant by this 'association of the field and the Knower of the field'; Since the Knower of the field is partless like space, therefore Its conjunction with the field cannot be a kind of relationship like coming together of a rope and a pot through the contact of their parts.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- इस क्षेत्र और क्षेत्रज्ञके संयोगसे क्या अभिप्राय है क्योंकि क्षेत्रज्ञ; आकाशके समान अवयवरहित है; इसलिये उसका क्षेत्रके साथ रस्सीसे घड़ेके सम्बन्धकी भाँति; अवयवोंके संसर्गसे होनेवाला सम्बन्धरूप संयोग नहीं हो सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्वस्य प्राणि-जातस्य क्षेत्र-क्षेत्रज्ञ-संबन्धाधीना यस्माद् उत्पत्तिस्तस्मात् क्षेत्रज्ञात्मक-परमात्मातिरेकेण प्राणि-निकायस्याभावाद् ऐक्य-ज्ञानाद् एव मुक्तिर् इत्याह -- **कस्माद् इति।** क्षेत्र-क्षेत्रज्ञ-संबन्धम् उक्तम् आक्षिपति -- **कः पुनर् इति।** क्षेत्रज्ञस्य क्षेत्रेण संबन्धः संयोगो वा समवायो वेति विकल्प्याद्यं दूषयति -- **न तावद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् इन्द क्षेत्तिरम्, क्षेत्तिरक्ञऩ् इवैगळिऩ् सम् मन्दत्तिऩ् अबिप्पिरायम् ऎऩ्ऩ? कयऱु, कुडम् इवैगळुक्कुळ् अवयवङ्गळुडऩ् ऒऩ्ऱोडु ऒऩ्ऱु सम्मन्दम् उळ्ळदु पोल् क्षेत्तिरत्तिऱ्कु क्षेत्तिरक्ञऩोडु आगायम् पोल् अवयवम् अऱ्ऱु इरुप्पदाल् (सम्योग) सम्बन्दमाऩदु एऱ्पडा तु। क्षेत्तिर क्षेत्तिरक्ञऩुक्कु नूल्, तुणि पोल् ऒऩ्ऱुडऩ् ऒऩ्ऱु कारिय कारण सम्बन्दमाऩदु इल्लाददिऩाल् समवाय सम्बन्दमुम् किडैयादु ऎऩिल्-
+
+</details>
+
+</details>
+
+  
+नापि समवाय-लक्षणः तन्तुपटयोर् इव  
+क्षेत्र-क्षेत्र-ज्ञयोः इतरेतर-कार्य-कारण-भावानभ्युपगमात् इति; उच्यते --  
+क्षेत्र-क्षेत्र-ज्ञयोः विषय-विषयिणोः भिन्न-स्वभावयोः इतरेतर तद् धर्माध्यास-लक्षणः संयोगः  
+क्षेत्र-क्षेत्रज्ञ–स्वरूप–विवेकाभाव-निबन्धनः; रज्जु-शुक्तिकादीनां तद् विवेक-ज्ञानाभावात् अध्यारोपित-सर्प-रजतादि-संयोगवत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Nor can it be an intimate and inseparable relation as between a thread and a cloth, since it is not admitted that the field and the Knower of the field are mutually related by way of being cause and effect. Reply: The answer is: The association of the field and the Knower of the field-which are the object and the subject, respectively, and are of different natures-is in the form of superimposition of each on the other an also of their alities, as a conseence of the absence of discrimination between the real natures of the field and the Knower of the field. This is like the association of a rope, nacre, etc. with the superimposed snake, silver, etc. owing to the absence of discrimination between them.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वैसे ही आपसमें एकदूसरेका कार्यकारणभाव न होनेसे सूत और कपड़ेकी भाँति; क्षेत्र और क्षेत्रज्ञका समवायसम्बन्धरूप संयोग भी नहीं बन सकता। उ॰ -- बताया जाता है; ( सुनो )। क्षेत्र और क्षेत्रज्ञ; जो कि विषय और विषयी तथा भिन्न स्वभाववाले हैं; उनका; अन्यमें अन्यके धर्मोंका अध्यासरूप संयोग है; यह संयोग रज्जु और सीप आदिमें उनके स्वरूपसम्बन्धी ज्ञानके अभावसे अध्यारोपित सर्प और चाँदी आदिके संयोगकी भाँति; क्षेत्र और क्षेत्रज्ञके वास्तविक स्वरूपको न जाननेके कारण है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+द्वितीयं निरस्यति -- **नापीति।** वास्तव-संबन्धाभावे ऽपि तयोर् अध्यास-स्वरूपः सो ऽस्तीति परिहरति -- **उच्यत इति।** भिन्न-स्वभावत्वे हेतुम् आह -- **विषयेति।** इतरेतरवत् क्षेत्रे क्षेत्रज्ञे वा तद् धर्मस्य क्षेत्रानधिकरणस्य क्षेत्रज्ञ-गतस्य चैतन्यस्य क्षेत्र-ज्ञानाधारस्य च क्षेत्र-निष्ठस्य जाड्यादेर् आरोपरूपो योगस् तयोर् इत्य् आह -- **इतरेति।** तत्र निमित्तम् आह -- **क्षेत्रेति।** अविवेकाद् आरोपित-संयोगे दृष्टान्तम् आह -- **रज्ज्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कयिऱु, सुक्ति इवैगळिऩिडत्तिल् विवेगञाऩम् इल्लाद तिऩाल् अत्यारोबम् सॆय्यप्पट्ट पाम्बु, वॆळ्ळि इवैगळिऩ् सम्योगम् पोल् वॆव्वेऱु सुबावङ्गळुडैय विषय विषयिगळाऩ क्षेत्र क्षेत्रक्ञ स्वरूब विवेगम् इल्लाद कारणत्तिऩाल् ऒऩ्ऱिल् मऱ्ऱॊऩ्ऱिऩ् अत्यास लक्षणम् सम्योगम् ऎऩप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+सः अयं अध्यास-स्वरूपः क्षेत्र-क्षेत्रज्ञ-संयोगः मिथ्या-ज्ञान-लक्षणः।   
+यथाशास्त्रं क्षेत्र-क्षेत्रज्ञ-लक्षण-भेद-परिज्ञान-पूर्वकं प्राक् दर्शित-रूपात् क्षेत्रात् मुञ्जाद् इव इषीकां यथोक्त-लक्षणं क्षेत्र-ज्ञं प्रविभज्य  
+न सत्तन्नासदुच्यते इत्य् अनेन निरस्त-सर्वोपाधि-विशेषं ज्ञेयं ब्रह्मस्वरूपेण यः पश्यति; क्षेत्रं च माया-निर्मित-हस्ति-स्वप्न-दृष्टवस्तु-गन्धर्व-नगरादिवत् असद् एव सद् इव अवभासते  
+इति एवं निश्चित-विज्ञानः यः; तस्य यथोक्त-सम्यग्-दर्शन-विरोधात् अपगच्छति मिथ्याज्ञानम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This association of the field and the Knower of the field in the form of superimposition is described as false knowledge. After having known the distinction between and the characteristics of the field and the Knower of the field according to the scriptures, and having separated, like a stalk from the Munjagrass, the above-described Knower of the field from the field whose characteristics have been shown earlier, he who realizes the Knowable (i.e. the Knower of the field)-which, in accordance with 'That is neither called being nor non-being' (12), is devoid of all distinctions created by adjuncts- as identical with Brahman; and he who has the firm realization that the field is surely unreal like an elephant created by magic, a thing seen in a dream, an imaginary city seen in the sky, etc., and it appears as though real-for him false knowledge becomes eradicated, since it is opposed to the right knowledge described above.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा यह अध्यासस्वरूप क्षेत्र और क्षेत्रज्ञका संयोग मिथ्या ज्ञान है। जो पुरुष शास्त्रोक्त रीतिसे क्षेत्र और क्षेत्रज्ञके लक्षण और भेदको जानकर; पहले जिसका स्वरूप दिखलाया गया है; उस क्षेत्रसे मूँजमेंसे सींक अलग करनेकी भाँति पूर्वोक्त लक्षणोंसे युक्त क्षेत्रज्ञको अलग करके देखता है अर्थात् उस ज्ञेयस्वरूप क्षेत्रज्ञको न सत्तन्नासदुच्यते इस वाक्यानुसार समस्त उपाधिरूप विशेषताओंसे अतीत ब्रह्मस्वरूपसे देख लेता है। तथा जो क्षेत्रको मायासे रचे हुए हाथी; स्वप्नमें देखी हुई वस्तु या गन्धर्वनगर आदिकी भाँति यह वास्तवमें नहीं है तो भी सत्की भाँति प्रतीत होता है; ऐसे निश्चयपूर्वक जान लेता है; उसका मिथ्याज्ञान उपर्युक्त यथार्थ ज्ञानसे विरुद्ध होनेके कारण नष्ट हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तं संबन्धं निगमयति -- **सोऽयमिति।** तस्य निवृत्ति-योग्यत्वं सूचयति -- **मिथ्येति।** कथं तर्हि मिथ्याज्ञानस्य निवृत्तिर् इत्य् आशङ्क्याह -- **यथेति।**योऽयं विज्ञानमयः प्राणेषु इत्यादि त्वं-पदार्थ-विषयं शास्त्रम् अनुसृत्य विवेक-ज्ञानम् आपाद्य महा-भूतादि-धृत्यन्तात् क्षेत्राद् उपद्रष्टृत्वादि-लक्षणं प्राग्-उक्तं क्षेत्रज्ञं मुञ्जेषीका-न्यायेन विविच्य  
+सर्वोपाधि-विनिर्मुक्तं ब्रह्म स्वरूपेण ज्ञेयं योऽनुभवति तस्य मिथ्या-ज्ञानम् अपगच्छतीति संबन्धः। कथम् अस्य निर्विशेषत्वं क्षेत्रज्ञस्य सविशेषत्व-हेतोः सत्त्वाद् इत्याशङ्क्याह -- **क्षेत्रं चेति।** बहुदृष्टान्तोक्तेर्बहु-विधत्वं क्षेत्रस्य द्योत्यते। उक्त-ज्ञानान् मिथ्या-ज्ञानापगमे हेतुम् आह -- **यथोक्तेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द इन्द क्षेत्तिर क्षेत्तिरक्ञ सम्योगमाऩदु अत्यास रूबमित्या ञाऩ लक्षणमागुम्।
+
+सास्तिरत्तिल् उळ्ळबडि क्षेत्तिरम्, क्षेत्तिरक्ञऩ् इवैगळिऩ् लक्षण पेदङ्गळैयुम्, अदऩ् पेदङ्गळै नऩ्ऱाग आराय्न्दु अऱिन्दु मुदलिल् कूऱप्पट्ट लक्षणङ्गळोडु कूडिय क्षेत्तिरत्तै मुऩ्बु कूऱप्पट्ट लक्षणङ्गळुडऩ् कूडिय क्षेत्तिरक्ञऩिडमिरुन्दु मूङ्गिल् पुल्लै नडुविल् पिरिप्पदु पोल् पिरित्तु ("न सत्तन्ना सदुच्यदे” = अदु सत् अल्ल असत् तल्ल ऎऩप्पडुगिऩ्ऱदु) ऎऩ्ऱइदऩाल् ऎल्ला उबादिगळुम् अऱ्ऱञेय वस्तुवै पिरह्म स्वरूबमाग ऎवऩ् पार्क्किऱाऩो
+
+मायाजालत्ताल् उण्डाक्कप्पट्ट याऩै पोलुम्, सॊप् ऩत्तिल् काणप्पट्ट वस्तुक्कळ् पोलवुम्, कन्दर्व नगरम् पोल वुम् क्षेत्तिरत्तै असत्ते। अदु सत् पोले विळङ्गुगिऱदु ऎऩ्ऱु इव्वाऱु ऎवऩुक्कु निच्चयमाऩ (तिडमाऩ) ञाऩम् उडैय वऩो अवऩुडैय मित्या ञाऩमाऩदु मेले कूऱप्पट्ट यदार्त्त ञाऩत्तिऱ्कु विरोदमाय् इरुप्पदाल् अन्द मित्या ञाऩमाऩदु नासमाय् विडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+तस्य जन्म-हेतोः अपगमात् य एवं वेत्ति  
+पुरुषं प्रकृतिं च गुणैः सह (गीता 13।23) इत्य्-अनेन विद्वान् भूयः न अभिजायते  
+इति यत् उक्तम्; तत् उपपन्नम् उक्तम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पुनर्जन्मके कारणरूप उस मिथ्याज्ञानका अभाव हो जानेपर य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह इस श्लोकसे जो यह कहा गया है कि विद्वान् पुनः उत्पन्न नहीं होता सो युक्तियुक्त ही है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवऩुक्कु पिऱप्पिऱ्काऩ कारणम् विलगिविडुगिऱदु। ("य एवम् वेत्ति पुरुषम् पिरक्रुदिम् स कुणै; सहु”) ऎवऩ् इव् वाऱु प्रगिरुदियैयुम् पुरुषऩैयुम् अवैगळिऩ् लक्षणङ्गळुडऩ् अऱिगिऱाऩो ऎऩ्ऱ इन्द स्लोगत्ताल् ञाऩियाऩवऩ् मऱुबडियुम् पिऱप्पदिल्लै ऎऩ्ऱु ऎदु कूऱप्पट्टदो अदु युक् तिक्कु पॊरुत्तमागवे कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+न स भूयो ऽभिजायते इति सम्यग्-दर्शन-फलम् अविद्यादि-संसार-बीज-निवृत्ति-द्वारेण जन्माभावः उक्तः।   
+जन्म-कारणं च अविद्या-निमित्तकः क्षेत्र-क्षेत्रज्ञ-संयोगः उक्तः  
+अतः तस्याः अविद्यायाः निवर्तकं सम्यग्-दर्शनम् उक्तम् अपि पुनः शब्दान्तरेण उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since the cause of his rirth has been eliminated. therefore what was said in, 'He who knows thus the Person and Nature along with the alities…', that the man of realization is not born again (23), has been a reasonable statement. In 'He…will not be born again' (23) has been stated the result of right knowledge, which is the absence of birth owing to the destruction of ignorance etc., the seeds of worldly existence. The cause of birth, viz the association of the field and the Knower of the field brought about by ignorance, has also been stated. Hence, although right knowledge, which is the remover of that ignorance, has been spoken of, still it is being stated over again in other words:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि कथं पुरुषार्थ-सिद्धिः कालान्तरे तुल्य-जातीय–मिथ्या-ज्ञानोदय-संभवाद् इत्याशङ्क्याह -- **तस्येति।** सम्यग्-ज्ञानाद् अज्ञान तत्-कार्य-निवृत्त्या मुक्तिर् इति स्थिते फलितम् आह -- **य एवम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(न स पूयो अबिजायदे) ऎऩ्ऱु सम्यक् तर्सऩत्तिऩ् पलमाऩ अवित्यै मुदलिय संसार पीजत्तिऩ् निविर्त्ति वायिलागवे पिऱप्पिऩ्मै कूऱप्पट्टदु। पिऱप्पिऱ्कु कारणम् अवित्यैयिऩाल् उण्डाऩ क्षेत्तिर, क्षेषत्तिरक्ञ सम्योगम् ऎऩ्ऱु कूऱप् पट्टदु। आगैयाल् अन्द अवित्यैयैप् पोक्कुम् सम्यक्तर्सऩम् (यदार्त्त ञाऩम्) कूऱप्पट्ट पोदिलुम् मऱुबडियुम् वेऱु वाक्कियङ्गळाल् (सप्तङ्गळाल्) कूऱप्पडुगिऱदु।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.27॥ पूर्वं कार्य-कारण-कर्तृत्वे इत्य्-अत्र चिद्-अचितोः
-पुं-प्रकृत्योर् अन्योन्य-धर्माध्यास उक्तस्  
-तस्यैव गुण-सङ्ग-रूपस्य कारणं
-गुण-सङ्गो ऽस्येति नाना-जन्म-हेतुत्वं चोक्तं तद् विशदयति -- **यावद् इति।**
-सत्त्वं जीव-रूपम्।  
-गुण-सङ्गो ऽत्र रूपाद्यासक्तिर् न किंतु
-क्षेत्र-क्षेत्र-ज्ञयोः संयोगो ऽन्योन्यस्मिन्नन्योन्यात्मकताध्यास-लक्षणो
-बोध्यः।  
+॥13.27॥ पूर्वं कार्य-कारण-कर्तृत्वे इत्य्-अत्र चिद्-अचितोः पुं-प्रकृत्योर् अन्योन्य-धर्माध्यास उक्तस्  
+तस्यैव गुण-सङ्ग-रूपस्य कारणं गुण-सङ्गो ऽस्येति नाना-जन्म-हेतुत्वं चोक्तं तद् विशदयति -- **यावद् इति।** सत्त्वं जीव-रूपम्।  
+गुण-सङ्गो ऽत्र रूपाद्यासक्तिर् न किंतु क्षेत्र-क्षेत्र-ज्ञयोः संयोगो ऽन्योन्यस्मिन्नन्योन्यात्मकताध्यास-लक्षणो बोध्यः।  
 शेषं स्पष्टम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥13.27॥ अत्र क्षेत्रज्ञं चापि मां विद्धीति क्षेत्रज्ञेश्वरैकत्व-विषयं
-ज्ञानं मोक्ष-साधनं यज् ज्ञात्वाम् ऋतम् अश्रुत इत्य् उक्तं तत्र हेतुम् आह --
-यावद् इति।  
-यत्किंचित्सत्त्वं वस्तु स्थावर-जं-गमं संजायते समुत्पद्यते
-तत् सर्वं क्षेत्र-क्षेत्र-ज्ञयोः संयोगाज् जायत इत्य् एवं विद्धि जानीहि।
-एतज्ज्ञातुं योग्यो ऽसीति सूचयन्नाह -- हे भर-तर्षभेति।  
-ननु
-क्षेत्र-क्षेत्र-ज्ञयोः संयोगाद् इति भगवतोक्तं न
-संगच्छते,क्षेत्रस्याकाशवन्निरवयवत्वेन क्षेत्रेण रज्जवेव
-घटस्यावयव-संश्लेष-द्वारकस्य संबन्ध-विशेषस्य संयोगस्यासंभवात्।  
-तन्तुपटयोर् इव
-क्षेत्र-क्षेत्र-ज्ञयोर् इतरेतर-कार्य-कारण-भावानभ्युपगमेन लक्षणया
-समवाय-लक्षणस्याप्यसंभवात्।  
-तमः
-प्रकाशवद् विस्वभावयोस् तादात्म्या-संभवाच् चेति; चेन्न।  
-रज्जु-शुक्तिकादीनां
-तद् विवेक-ज्ञानाभावाद् अध्यारोपित-सर्प-रजतादि-संयोगवत्
-विषय-विषयिणोर् भिन्न–स्वभावयोः
-क्षेत्र-क्षेत्र-ज्ञयोर् इतरेतर तद् धर्माध्यास-लक्षणस्य संयोगस्य
-क्षेत्र-क्षेत्रज्ञस्वरुप–विवेकाभाव-निबन्धनस्य संभवात्।  
-तथाच यथाशास्त्रं
-मुञ्जादि-वेषीकां यथोक्त-लक्षणात् क्षेत्रात् यथोक्त-लक्षणं क्षेत्र-ज्ञं विभज्य
-निरस्त-सर्वोपाधिमीश्वराभिन्नं यः पश्यति क्षेत्रं च
-माया-निर्मित-हस्तिस्वप्नद्रष्टवस्तुगन्धर्वनगरद्-विचन्द्र–रज्जूरगवद्-असद् एव
-सदिवाभासत इत्य्-एवं निश्चित-विज्ञानी यस् तस्य सभ्यग्-दर्शनेन जन्म-हेतोः
-मिथ्या-ज्ञानस्यापगमान् मोक्ष उपपद्यते  
-नत्वन्यस्येत्यतो युक्तमुक्तं य एवं
-वेत्तीत्यादि।
+॥13.27॥ अत्र क्षेत्रज्ञं चापि मां विद्धीति क्षेत्रज्ञेश्वरैकत्व-विषयं ज्ञानं मोक्ष-साधनं यज् ज्ञात्वाम् ऋतम् अश्रुत इत्य् उक्तं तत्र हेतुम् आह -- यावद् इति।  
+यत्किंचित्सत्त्वं वस्तु स्थावर-जं-गमं संजायते समुत्पद्यते तत् सर्वं क्षेत्र-क्षेत्र-ज्ञयोः संयोगाज् जायत इत्य् एवं विद्धि जानीहि। एतज्ज्ञातुं योग्यो ऽसीति सूचयन्नाह -- हे भर-तर्षभेति।  
+ननु क्षेत्र-क्षेत्र-ज्ञयोः संयोगाद् इति भगवतोक्तं न संगच्छते,क्षेत्रस्याकाशवन्निरवयवत्वेन क्षेत्रेण रज्जवेव घटस्यावयव-संश्लेष-द्वारकस्य संबन्ध-विशेषस्य संयोगस्यासंभवात्।  
+तन्तुपटयोर् इव क्षेत्र-क्षेत्र-ज्ञयोर् इतरेतर-कार्य-कारण-भावानभ्युपगमेन लक्षणया समवाय-लक्षणस्याप्यसंभवात्।  
+तमः प्रकाशवद् विस्वभावयोस् तादात्म्या-संभवाच् चेति; चेन्न।  
+रज्जु-शुक्तिकादीनां तद् विवेक-ज्ञानाभावाद् अध्यारोपित-सर्प-रजतादि-संयोगवत् विषय-विषयिणोर् भिन्न–स्वभावयोः क्षेत्र-क्षेत्र-ज्ञयोर् इतरेतर तद् धर्माध्यास-लक्षणस्य संयोगस्य क्षेत्र-क्षेत्रज्ञस्वरुप–विवेकाभाव-निबन्धनस्य संभवात्।  
+तथाच यथाशास्त्रं मुञ्जादि-वेषीकां यथोक्त-लक्षणात् क्षेत्रात् यथोक्त-लक्षणं क्षेत्र-ज्ञं विभज्य निरस्त-सर्वोपाधिमीश्वराभिन्नं यः पश्यति क्षेत्रं च माया-निर्मित-हस्तिस्वप्नद्रष्टवस्तुगन्धर्वनगरद्-विचन्द्र–रज्जूरगवद्-असद् एव सदिवाभासत इत्य्-एवं निश्चित-विज्ञानी यस् तस्य सभ्यग्-दर्शनेन जन्म-हेतोः मिथ्या-ज्ञानस्यापगमान् मोक्ष उपपद्यते  
+नत्वन्यस्येत्यतो युक्तमुक्तं य एवं वेत्तीत्यादि।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.27॥ संसारस्याविद्यकत्वाद् विद्यया मोक्ष उपपद्यत
-इत्येतस्यार्थस्यावधारणाय संसार–तन्-निवर्तक-ज्ञानयोः प्रपञ्चः क्रियते
-यावद्-अध्याय-समाप्ति।  
-तच् च कारणं गुण-सङ्गो ऽस्य सदसद्-योनिजन्मसु
-इत्य् एतत् प्राग्-उक्तं विवृणोति -- यावद् इति।  
-यावत्किमपि सत्त्वं वस्तु संजायते
-स्थावरं जङ्गमं वा तत् सर्वं क्षेत्र-क्षेत्रज्ञ-संयोगाद् अविद्या तत्-कार्यात्मकं
-जडम् अनिर्वचनीयं सदसत्त्वं दृश्य-जातं क्षेत्रं तद् विलक्षणं तद् भासकं
-स्व-प्रकाश–परमार्थं सच्-चैतन्यमसङ्गोदासीनं निर्धर्मकमद्वितीयं क्षेत्रज्ञं
-तयोः संयोगो माया-वशादितरेतराविवेक-निमित्तो मिथ्या-तादात्म्याध्यासः
-सत्यानृतमिथुनी-करणात्मकः तस्माद् एव संजायते  
-तत् सर्वं कार्य-जातम् इति विद्धि।
-हे भरतर्षभ; अतः स्वरूपाज्ञान-निबन्धनः संसारः स्वरूप-ज्ञानाद्विनष्टुमर्हति
-स्वप्नादिवदित्यभिप्रायः।
+॥13.27॥ संसारस्याविद्यकत्वाद् विद्यया मोक्ष उपपद्यत इत्येतस्यार्थस्यावधारणाय संसार–तन्-निवर्तक-ज्ञानयोः प्रपञ्चः क्रियते यावद्-अध्याय-समाप्ति।  
+तच् च कारणं गुण-सङ्गो ऽस्य सदसद्-योनिजन्मसु इत्य् एतत् प्राग्-उक्तं विवृणोति -- यावद् इति।  
+यावत्किमपि सत्त्वं वस्तु संजायते स्थावरं जङ्गमं वा तत् सर्वं क्षेत्र-क्षेत्रज्ञ-संयोगाद् अविद्या तत्-कार्यात्मकं जडम् अनिर्वचनीयं सदसत्त्वं दृश्य-जातं क्षेत्रं तद् विलक्षणं तद् भासकं स्व-प्रकाश–परमार्थं सच्-चैतन्यमसङ्गोदासीनं निर्धर्मकमद्वितीयं क्षेत्रज्ञं तयोः संयोगो माया-वशादितरेतराविवेक-निमित्तो मिथ्या-तादात्म्याध्यासः सत्यानृतमिथुनी-करणात्मकः तस्माद् एव संजायते  
+तत् सर्वं कार्य-जातम् इति विद्धि। हे भरतर्षभ; अतः स्वरूपाज्ञान-निबन्धनः संसारः स्वरूप-ज्ञानाद्विनष्टुमर्हति स्वप्नादिवदित्यभिप्रायः।
 </details>
 
 <details><summary>रामरायः - २७</summary>
@@ -362,7 +388,15 @@ in other words:
 
 <details><summary>Mahadeva Sastri</summary>
 
-He sees, who sees the Supreme Lord, remaining the same in all beings, the undying in the dying.
+Whatever being is born, the unmoving or the moving, know thou, O best of the Bharatas, that to be owing to the union of Kshetra and Kshetrajña.[*]
+
+The knowledge of the identity of Kshetrajña with the Îsvara—of the individual soul with the Lord—as taught in xiii. 2 has been spoken of in xiii. 12 as the means to moksha.—For what reason is it so?—The Lord proceeds to explain the reason.
+
+For,
+
+(Objection):—Of what sort is this union of Kshetra and Kshetrajña meant to be? The union of Kshetrajña with Kshetra cannot certainly be a relation through contact (saṁyoga) of each other's parts, as between a rope and a vessel, inasmuch as Kshetrajña is, like the âkâsa, without parts. Nor can it be of the nature of samavâya or inseparable inherence, inasmuch as it cannot be admitted that Kshetra and Kshetrajña are related to each other as cause and effect.
+
+(Answer):—The union between Kshetra and Kshetrajña, between the object and the subject, which are opposed to each other in nature, is of the nature of mutual adhyâsa; i.e., it consists in confounding them as well as their attributes with each other owing to the absence of a discrimination between the nature of Kshetra and that of Kshetrajña, like [*] Everything is born of the union of Kshetra and Kshetrajña; there exists no being whatever apart from Kshetrajña who is one with the Paramàtman; therefore knowledge of that unity alone can lead to moksha.—A. the union of a rope and a mother-of-pearl respectively with a snake and silver when they are mistaken the one for the other owing to the absence of discrimination. The union of Kshetra and Kshetrajña which is of the nature of adhyāsa—which consists in confounding the one with the other—is a sort of illusion (mithyājñāna); and this illusion vanishes—because of its opposition to the right knowledge—when a man attains to a knowledge of the distinction between Kshetra and Kshetrajña as defined in the śāstra, when he is able to separate Kshetrajña from Kshetra like the ishīkā reed from the muñja-grass and to realise that Brahman, the Knowable, which is devoid of all upādhis as described in the words "It is not said to be existent or non-existent" (xiii. 12) is his own Self, when he is convinced that, like the elephants and palaces projected by a juggler's art, or like a thing seen in a dream, or like a gandharva-nagara (an imaginary city in the sky), Kshetra is non-existent and only appears to be existent. As the cause of birth has vanished in the case of such a man, it stands to reason that the wise man is not born again (xiii. 23).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -380,6 +414,27 @@ He sees, who sees the Supreme Lord, remaining the same in all beings, the undyin
 क्षेत्र-क्षेत्रज्ञ-याथात्म्याज्ञान-प्रभव-संसार-निवर्तकं  
 तद् याथात्म्य-ज्ञानम् उक्तम् अपि तस्यातिसूक्ष्मत्वेन दुर्विज्ञेयत्वाद् अधिकारिभेदानुग्रहार्थं पुनः शब्दान्तरेण स्फुटयति-
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+तत्र क्षेत्रक्षेत्रज्ञौ व्याख्याय शिष्टं तयोर्भूतयोनित्वं व्याख्यातुकामः ऽक्षेत्रक्षेत्रज्ञलक्षणप्रकृतिद्वययोनित्वं कथं भूतानाम् ? भूतानामिव प्रकृत्योरपि किञ्चित्प्रकृत्यन्तरं स्यात् ? तस्याऽपि (प्रकृत्यन्तरस्य) अन्यत् किञ्चित्प्रकृत्यन्तरं स्यादिति अनवस्थानाद् नास्ति भूतयोनिता प्रकृतिद्वयस्येति आशङ्क्य समाधत्ते-प्रकृतिमिति । व्याख्या—प्रकृतिं पुरुषं चैव ईश्वरस्य द्वे पूर्वोक्ते प्रकृती एवेह प्रकृतिपुरुषौ स्तः। तौ। उभौ अपि द्वौ अपि, न त्वेकः पुरुष एव, अनादी न विद्यते आदिर्ययोस्तौ, विद्धि विजानीहि । नित्यत्वादीश्वरस्य तत्प्रकृत्योरपि युक्तं नित्यत्वेन भवितुम् । प्रकृतिद्वयवत्त्वमेव हीश्वरस्य ईश्वरत्वम् । याभ्यां प्रकृतिभ्यां भगवानीश्वरो जगदुत्पत्तिस्थितिलयहेतुत्वं प्रतिपद्यते । तौ द्वौ अनादी सन्तौ (प्रकृतिपुरुषौ) संसारस्य जगतः कारणम् । अनादित्वात् तयोर्न प्रकृत्यन्तरापेक्षत्वमिति न अनवस्था, इति युक्तं तयोर्भूतयोनित्वं सप्तमोक्तमिति भावः । कथं तौ संसारस्य कारणम् ? तत्राह - विकारांश्चेति ।
+
+व्याख्या—हे भरतर्षभ, भरतवंशश्रेष्ठ, यावत् किञ्चिद्, यत्किञ्चित् स्थावरजङ्गमम्, स्थावरं च जङ्गमं च तयोः समाहारः, स्थावरजङ्गमं, सत्त्वं वस्तु संजायते उत्पद्यते । तत् स्थावरजङ्गमं वस्तु क्षेत्रक्षेत्रज्ञसंयोगात् क्षेत्रं च क्षेत्रज्ञश्च तयोः संयोगात् संजायते इति त्वं विद्धि जानीहि । अत्र भाष्ये"कः पुनरयं क्षेत्रक्षेत्रज्ञयोः संयोगोऽभिप्रेतः ? न तावद् रज्ज्वेव घटस्य, अवयवसंश्लेषद्वारकः संबन्धविशेषः संयोगः क्षेत्रेण क्षेत्रज्ञस्य भवति, आकाशवन्निरवयवत्वात् । नापि समवायलक्षणः, तन्तु पटयोरिव क्षेत्रक्षेत्रज्ञयोरितरेतरकार्यकारणभावानभ्युपगमाद् इति । ? उच्यते-क्षेत्रक्षेत्रज्ञयोर्विषयविषयिणोभिन्नस्वभावयोरितरेतरतद्धर्माऽध्यासलक्षणः संयोगो ऽक्षेत्रक्षेत्रज्ञस्वरूपविवेकाऽभावनिबन्धनः, रज्जुशुक्तिकादीनां तद्विवेकज्ञानाऽभावाद् अध्यारोपितसर्परजतादिसंयोगवत् । सोऽयम् अध्यासरूपः क्षेत्रक्षेत्रज्ञसंयोगो मिथ्याज्ञानलक्षणः । यथाशास्त्रं क्षेत्रक्षेत्रज्ञलक्षणभेदपरिज्ञानपूर्वकं प्राग् दर्शितरूपात् क्षेत्राद् मुञ्जाद् इव इषीकां यथोक्तलणं क्षेत्रज्ञं प्रविभज्य ऽन सत् तन्नासदुच्यतेऽ (१३।१२) इत्यनेन निरस्तसर्वोपाधिविशेषं ज्ञेयं ब्रह्म स्वरूपेण यः पश्यति । क्षेत्रं च मायानिर्मितहस्ति-स्वप्नदृष्टवस्तुगन्धर्वनगरादिवद् असदेव सदिव अवभासते इत्येवं निश्चितविज्ञानो यस्तस्य यथोक्तसम्यग्दर्शनविरोधाद् अपगच्छति मिथ्याज्ञानम् । तस्य जन्महेतोरपगमाद् ऽय एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सहऽ (१३।२३) इत्यनेन विद्वान् ऽभूयो नाऽभिजायते इति यदुक्तं तदुपपन्नतरमुक्तम् ॥” इति व्याख्यातम् । तदेवम् अनेन श्लोकेन भगवता क्षेत्रज्ञेश्वरैकत्वज्ञानं मोक्षसाधनम् इत्युपपादितम् ।  
+अवतरणम्—सम्यग्दर्शनस्य फलं ऽन स भूयोऽभिजायतेऽ इति अविद्यादिसंसारबीजनिवृत्तिद्वारेण विदुषः पुनर्जन्माऽभाव उक्तः । जन्मकारणंश्च क्षेत्रक्षेत्रज्ञयोरविद्यानिमित्तकः संयोग उक्तः । अतस्तस्या अविद्याया निवर्तकं सम्यग्दर्शनं पूर्वत्र असकृद् उक्तमपि अतिसूक्ष्मार्थत्वाद् अधिकारिभेदाऽनुग्रहाय पुनः शब्दान्तरेण भगवानाह - सममिति ।  
+व्याख्या-सर्वेषु भूतेषु ब्रह्मादिस्थावरान्तेषु प्राणिषु समं निर्विशेषम् एकम् तिष्ठन्तं स्थितिं कुर्वन्तं परमेश्वरम् परमश्चासौ ईश्वरश्चेति तम्, देहेन्द्रिअवतरणम्-यथोक्तस्य सम्यग्दर्शनस्य फलकथनेन स्तुतिः कर्तव्या, तस्य साधने पुरुषं प्रवर्तयितुम् इति श्लोक आरभ्यते- समम् इति । व्याख्या-हि यस्मात् सर्वत्र सर्वभूतेषु समवस्थितम् तुल्यतया अवस्थितम् ईश्वरम् अतीतानन्तर श्लोकोक्तलक्षणम् इत्यर्थः । समम् एकम् अविक्रियं पश्यन् उपलभमानः सम्यग्दर्शीत्यर्थः । आत्मना स्वेनैव आत्मानं स्वं न हिनस्ति न हन्ति ततस्तस्मात्कारणात् स्वस्य अहिंसनादित्यर्थः । परां प्रकृष्टों गतिं मोक्षाख्याम् याति प्राप्नोतिऽ सर्वो हि अज्ञोऽत्यन्तप्रसिद्धं साक्षाद् अपरोक्षम् आत्मानं तिरस्कृत्य अनात्मानं जडं देहम् आत्मत्वेन परिगृह्य तमपि धर्माऽधर्मों कृत्वा उपात्तमुपात्तं हत्वा हत्वा अन्यम् अन्यं देहात्मानम् उपादत्ते नवं नवम् । एवम् उपात्तम् आत्मानं हन्ति इति आत्महा भवति सर्वोऽज्ञः । योऽपि परमार्थाऽऽत्मा सोऽपि सर्वदा अविद्यया हत इव भवति विद्यमानसुखादिफलाऽप्राप्तेरिति सर्वेऽपि आत्महन एव अविद्वांसः । यस्तु इतरो यथोक्तात्मदर्शी स उभयथाऽपि आत्मना आत्मानं न हिनस्ति । उभयाऽपि आरोपाऽनारोपाभ्यामित्यर्थः । आरोपितमात्मानं देहम् अनारोपितमात्मानं परमार्थं भूतं च न हिनस्ति, देहस्य आत्मनश्च परमानन्दरूपफलप्राप्तेर्हिंसां न करोति
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यावत्किंचित्सत्त्वं वस्तु स्थावरजङ्गमात्मकमुत्पद्यते, तत्सर्वं क्षेत्र-क्षेत्रज्ञसंयोगात् क्षेत्रक्षेत्रज्ञयोः प्रागुक्तयोः संयोगः परस्पराविवेककृतः सत्यानृतमिथुनीकरणात्मकस्तादात्म्याध्यासः, अतिरिक्तसंबन्धासंभवस्य वज्रपञ्जरे प्रपञ्चितत्वात् । तस्मादध्यासादेव सर्वे कार्यजातमिति विद्धि । अतः स्वरूपाज्ञाननिबन्धन एव संसार इत्यर्थः ।  
+एवमाविद्यिकं संसारमुक्त्वा तन्निवर्तकं तत्त्वज्ञानमाह— सर्वेषु भूतेषु देवतिर्यङ्नरादिविचित्रभेदभिन्नेषु प्राणिषु सुरामूत्रगङ्गाजलेषु सूर्यविम्बमिव समममेकरूपं यथा भवति तथा तिष्ठन्तम्, अत एव तेषु विनश्यत्स्वपि अविनश्यन्तम् । विकारमात्रोपलक्षणमेतत् । भूतविकारे स्वयमविक्रियमित्यर्थः । एवंविधं परमेश्वरम् ऽईश्वरो जीवकलया प्रविष्टो मानुषीं तनुम्ऽ ऽस एष इह प्रविष्ट आ नखाग्रेभ्यःऽ ऽतत्सृष्ट्वा तदेवानुप्राविशत्ऽ ऽअनेन जीवेनात्मनानुप्रविश्यऽ इत्यादिप्रमाणसहस्रंप्रतिपन्नपरब्रह्मभावं क्षेत्रज्ञं यः पश्यति, स एव सम्यक्पश्यति नान्यः ।  
+सर्वभूतेषु समं यथा तथा समवस्थितं सम्यग्जन्मादिनाशान्तषड्भावविकारशून्यतयावस्थितम् ईश्वरमात्मानं पश्यन् हि यस्मादात्मानं न हिनस्ति, संरक्षति, संसारान्मोचयतीति यावत् ; तस्मात् परां गतिं मुक्तिमाप्नोति । अनेन- य एवमात्मानं न पश्यति स पापीयानात्महा स्वस्वरूपज्ञानिनं प्रति, वस्तुगत्यात्मनो विद्यमानस्याप्यविद्यमानफलतया तेन तस्य हतप्रायत्वात् ; अतस्तस्यात्महत्यापापिष्ठस्यानिष्टमेव फलं भवतीति दर्शितम् ; यदाहुः—ऽयोऽन्यथा सन्तममात्मानमन्यथा प्रतिपद्यते । किं तेन न कृतं पापं चोरेणात्मापहारिणाऽ इति ; श्रुतिरपि ऽअसुर्या नाम ते लोका अन्धेन तमसा वृताः । तांस्ते प्रेत्याभिगच्छन्ति ये के चात्महनो जनाःऽ इति । असुर्या असुरैरुपभोग्याः ।  
+ननु ऽसमं पश्यन्हि सर्वत्रऽ इत्युक्तम्, शुभाशुभकर्तॄणामात्मनां साम्ययोगादित्याशङ्क्य तत्कर्तृत्वमेवासिद्धमित्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ननु-उक्तप्रकारेण प्रकृतिपुरुषयोः अत्यंतविविक्तत्वात् संसृतेः का गतिः इति आह । यावदिति । हे भरतर्षभ ! यावत् किंचित् वस्तुजातं स्थावरजंगमं चराचरं सत्त्वं प्राणिजातं संजायते उत्पद्यते । तत् सर्वं क्षेत्रक्षेत्रज्ञसंयोगात् क्षेत्रं जानातीति क्षेत्रज्ञः क्षेत्रं प्रकृतिः च क्षेत्रज्ञः पुरुषः क्षेत्रक्षेत्रज्ञौ क्षेत्रक्षेत्रज्ञयोः संयोगः क्षेत्रक्षेत्रज्ञसंयोगः तस्मात् अविवेककृततादात्म्याध्यासात् भवति इति एवं त्वं विद्धि जानीहि ।
 </details>
 </details>
 
@@ -390,22 +445,105 @@ He sees, who sees the Supreme Lord, remaining the same in all beings, the undyin
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥13.27॥ पुनश्च प्रकृतपुरुषेश्वरस्वरूपं साम्यादिधर्मयुक्तमाह --
-यावदित्यादिना।
+॥13.27॥ पुनश्च प्रकृतपुरुषेश्वरस्वरूपं साम्यादिधर्मयुक्तमाह -- यावदित्यादिना।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥13.27॥ तत्क्षेत्रं यच्च \[13।4\] इत्यादिना प्रतिज्ञातस्य
-सर्वस्योक्तत्वात्किमुत्तरेण इत्यत आह -- **पुनश्चे**ति। उक्तस्य पुनर्वचने
-को हेतुः इत्यत उक्तं **साम्यादी**ति। ईश्वरधर्मस्योभयधर्मात्प्राधान्येन
-साम्यग्रहणम्; तच्च प्रकृतिपुरुषधर्मकथनं यादृगिति प्रतिज्ञातेऽन्तर्भवति
-ईश्वरधर्मकथनं च यत्प्रभाव इति।
+॥13.27॥ तत्क्षेत्रं यच्च \[13।4\] इत्यादिना प्रतिज्ञातस्य सर्वस्योक्तत्वात्किमुत्तरेण इत्यत आह -- **पुनश्चे**ति। उक्तस्य पुनर्वचने को हेतुः इत्यत उक्तं **साम्यादी**ति। ईश्वरधर्मस्योभयधर्मात्प्राधान्येन साम्यग्रहणम्; तच्च प्रकृतिपुरुषधर्मकथनं यादृगिति प्रतिज्ञातेऽन्तर्भवति ईश्वरधर्मकथनं च यत्प्रभाव इति।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+। उक्तनिरुक्त्यसम्भवेऽपि भगवत्तन्त्रत्वेन शरीरत्वोपपत्तेरिति भावः । ’यावत्सञ्जायते किञ्चित् सत्त्वंऽइत्यत्र सत्त्वशब्दो जीववाचीति ’मम योनिः’ इति वाक्यस्योदाहरणेनैव सूचितम् । तत्र सत्त्वशब्दस्य जीववाचित्वे प्रमाणमाह ॥ सत्त्वमिति ॥ तयोरन्य इति यदुच्यते स जीव इति वक्तव्ये सत्त्वमिति श्रुत्योच्यते । सत्त्वशब्देन जीवग्रहणे तस्यानादित्वात् संजायत इत्युक्तजननं न युज्यत इत्यत आह ॥ जनीप्रादुर्भाव इति ॥
 </details>
 
 <details><summary>Subba Rau</summary>
 
-He sees (the truth) who sees the Supreme Ruler standing in all beings to be the same, and sees Him within the perishing to be unperishing.
+But the rest (men) who cannot thus know, hear (learn) from others and contemplate, and even those devoted to learning and the knowledge by study surely cross over death (Samsâra.)
+
+V. Men have not the strength of inborn wisdom ; they study Sastras, and learn from others the nature of the Lord and contemplate Him. Their inborn light being little they must hear and study a vast deal, and thereupon they surely cross over Samsara. (26.)
+
+A. The description of Prakriti, Jiva and Iswara is resumed in the following :
+
+V. This is also an explanation of saying that the Lord is the independent and absolute cause of the soul's passing through different births. (27.)
+
+A. In verse 3 the Lord has declared Himself as being present in every body. But this is not acceptable ; for if He were, the bodies differing in several respects, there must be difference in the forms of Hari present in them, and dwelling together with the suffering soul He might also be subject to suffering. To refute this objection Sri Krishna says :
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+यावत् सञ्जायते किञ्चित् सत्वं स्थावरजङ्गमम् । क्षेत्रक्षेत्रज्ञ- संयोगात् तद्विद्धि भरतर्षभ इत्यत्र क्षेत्रं क्षेत्रस्थानीया प्रकृतिः । क्षेत्रज्ञः क्षेत्रकर्षणादिकुशलकृषीवलवत् प्रकृतेर्देहात्मना विकारं प्र्रापयन् परमात्मा । तत् बीजाज्जायमानाङ्कुरजन्मवत् रेतसा विक्रियमाणस्थावरजङ्गमजन्म ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+अन्यादिशब्दस्य व्यक्तिभेदवाचित्वादित्यत उक्तम्– अवस्था-भेदमाश्रित्येति । तथाच व्यक्तिभेदस्य बाधितत्वात् । अग्न्यादिशब्दस्यावस्थाविशेषविशिष्ट-व्यक्तिभेदार्थत्वमिति भावः । ननु प्रकृत्यादिस्वरूपस्य धर्मयुतस्य वक्तव्यत्वे ईश्वरधर्मस्य साम्यस्य कण्ठरवेणाभिधाने को हेतुरित्यत आह– ईश्वरधर्मस्येति ॥ कार्योपादानत्व-तदुपादानकशरीरादियोगित्वरूपात् प्रकृतिपुरुषधर्मादित्यर्थः ॥ २७,२८ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+ननु ‘यावत्सञ्जायते’ इति गीतानुसारेण प्रकृतिधर्मादित्वेन वक्तव्येऽनन्तरोक्तेश्वरधर्मादित्वेन वचने को हेतुर् इत्यत आह– ईश्वरधर्मस्येति ॥ कार्यो-पादानत्वप्रकृत्युपादानकशरीरादियोगित्वरूपात् प्रकृतिपुरुषधर्मादित्यर्थः ॥ २७-२९ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+ननु प्रकृतिपुरुषेश्वरस्वरूपमिति निर्देशानुसारेण ‘कार्यो-पादनत्वादिधर्मयुक्तमाह’ इत्येव वक्तव्यम् । तथाऽनुक्त्वा, साम्यपदेनेश्वरधर्मं कण्ठरवेणाभिधाय आदिपदेन प्रकृतिपुरुषधर्मग्रहणे को हेतुर् इत्यत आह– ईश्वरधर्मस्येति ॥ उभयधर्मात् कार्योपादानत्वरूपप्रकृतिधर्मात् प्रकृत्युपादानकदेहयोगित्वरूपपुरुषधर्मादित्येवम् उभयधर्मादित्यर्थः । अप्रतिज्ञातोक्तित्वनिरासायाह– तत्र प्रकृतीति ॥ इति ‘प्रतिज्ञातेऽन्तर्भवति इति वर्तते
+
+॥ २७–२९ ॥
+
+**गीताक्षरार्थस्तु–** पूर्वं क्षेत्रशब्देन ईश्वरातिरिक्तः प्रकृतिपुरुषात्मकः सर्वोऽपि चेतनाचेतन-वर्गो विवक्षितः । तत्र क्षेत्रान्तर्भूता प्रकृतिः ‘महाभूतानि’ इत्यादिना निरूपिता । क्षेत्रान्तर्भूतः पुरुषश्च ‘पुरुषः प्रकृतिस्थो हि’ इत्यादिनोक्तः । एतन्नियामकभगवत्स्वरूपं च ‘उपद्रष्टा’ इत्यादिना व्याख्यातम् । पुनश्च प्रकृतिपुरूषईश्वरस्वरूपं सर्वकार्योपादानत्वप्रकृत्युपादानकदेह-योगित्वसर्वाधिष्ठानसमत्वरूपधर्मयुक्ततया निरूप्यते– यावत्सञ्जायत इति ॥
+
+यावत्किञ्चिद्वस्तुमात्रम् । किंरूपं तत् । स्थावरात्मकं जङ्गमात्मकं च । सत्त्वं जीव-जातम् । ‘सत्त्वं जीवः क्वचित्प्रोक्तः’ हति वचनात् प्रमाणेन लक्ष्यते । तत् सर्वं क्षेत्रक्षेत्रज्ञ-संयोगात् क्षेत्रं श्रीदेवी, ‘सत्त्वात् सञ्जायते’ इत्येतद्वाक्यविवरणभाष्ये ‘मम योनिः’ इत्युत्तरा-ध्यायगते वाक्ये लक्ष्मीनारायणसंयोगात् सर्वभूतसम्भवस्योक्तत्वात् ‘अव्यक्तं च महद्ब्रह्म प्रधानं क्षेत्रमित्यपि । उच्यते श्रीः’ इति वचनाच्चात्र क्षेत्रशब्देन तस्या ग्रहणं युक्तम् । क्षेत्रज्ञः भगवान् तयोः संयोगात् सञ्जायते इति विद्धि जानीहि । भरतर्षभ भरतश्रेष्ठ इति पार्थसम्बुद्धिः । अत्र श्रीदेव्यभिमन्यमानजडप्रकृतेः क्षेत्रशब्दार्थस्य सर्वकार्योपादनत्वरूपो धर्मः, सत्त्वं क्षेत्रसंयोगा-दुत्पद्यत इति सत्त्वशब्दार्थस्य पुरुषस्य प्रकृत्युपादानकदेहयोगित्वरूपधर्मश्च निरूपितो वेदितव्यः
+
+॥ २७ ॥
+
+गीताक्षरार्थस्तु यदुक्तं ‘क्षेत्रज्ञं मां सर्वक्षेत्रेषु स्थितत्वेन विद्धि इति, ‘देहेऽस्मिन् पुरुषः परः’ इति च, परमेश्वरस्य सर्वशरीरस्थत्वं तदयुक्तम् । सुरनरतिर्यगादिशरीराणां तारतम्य-वत्त्वेन तत्र स्थितस्य परमेश्वरस्यापि तारतम्यापत्तेः । ‘भुङ्क्ते प्रकतिजान्गुणान्’ इत्युक्तदुःखि-जीवेन सहावस्थितस्य तस्य दुःखप्राप्तेश्च, इत्यत उच्यते– सममिति ॥ सर्वेषु उच्चावचेषु भूतेषु प्राणिषु तिष्ठन्तं परमेश्वरं भगवन्तं यः समं तारतम्यरहितं पश्यति, तथा भूतेषु विनश्यत्सु अपि
+
+‘अनित्यत्वं देहहानिर् दुखप्राप्तिरपूर्णता । नाशश्चतुर्विधो ज्ञेयः’
+
+इति शास्त्रेण दुःखयोगदेहहान्योर्नाशशब्दितग्रहणाद् दुःखयोगदेहहानिरूपनाशवत्स्वपि, अविनश्यन्तं दुःखयोगादिरहितम्, तरतमभावापन्नदेहेषु तिष्ठतः समत्वम्, दुःखयोगिजीव-सहभावेऽपि दुःखाप्राप्तिं च उपपादयितुं परमेश्वरमित्युक्तम् । अचिन्त्यशक्तिसम्पन्नमित्यर्थः । एवंविधं पश्यति साक्षात्करोति सः पश्यति स एव ज्ञानी भवति । अत्र भगवतः स्थानतारतम्य-निबन्धननीचोच्चताहीनतया समस्तसद्गुणसम्पूर्णत्वलक्षणं समत्वं दुःखिसहभावेऽपि दुःखास्पृष्टत्वं च विभावितं ज्ञातव्यम् । तथा चोक्तं भगवता सूत्रकारेण ‘न स्थानतोऽपि परस्योभयलिङ्गं सर्वत्र हि’ इति । ‘सम्भोगप्राप्तिरिति चेन्न वैशेष्याद् इति ॥ २८ ॥
+
+गीताक्षरार्थस्तु एवं जानन्नेव ‘ज्ञानी’ इत्युक्तम् । तज्ज्ञानफलमुच्यते– सममिति ॥ सर्वत्र स्थावरजङ्गमेषु समवस्थितं सम्यङ्नियामकतया अवस्थितं समं समस्तसद्गुणैरेकप्रकार-मीश्वरम् अचिन्त्यशक्तिं भगवन्तं पश्यन् साक्षात्कुर्वदात्मना बुद्ध्या आत्मानं स्वात्मानं न हिनस्ति नरके न पातयति । प्रत्युत ततो ज्ञानात् परां गतिं मुक्ति याति हि प्राप्नोत्येव । पूर्वश्लोकोक्तार्थानुवादः न पूर्वार्ध इति द्योतनाय हिशब्द इत्यपि आहुः ॥ २९ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+भाष्ये ‘साम्यादिधर्म’ इत्यत्र साम्यपदेनेश्वरधर्मस्य, आदिपदेन कार्योपादानत्वप्रकृत्यपादानकदेहयोगित्वरूपयोः प्रकृतिपुरुषधर्मयोरुपादानं प्रकृतिपुरुषेश्वरस्वरूप-मिति निर्देशव्युत्क्रमतया कुतः कृतम् इत्यत आह– ईश्वरेति ॥ अप्रतिज्ञातोक्तदोषं निराह– तत्र प्रकृतीति । ‘यत्प्रभाव इति’ इत्यनन्तरं ‘प्रतिज्ञातेऽन्तर्भवति’ इत्यनुषङ्गः ॥ २७,२९ ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+ननु ‘यावत्सञ्जायते’ इति गीतानुसारेण प्रकृतिधर्मादित्वेन वक्तव्ये अनन्तरोक्तेश्वरधर्मादित्वेन वचने को हेतुरित्यत आह– ईश्वरधर्मस्येति ॥ कार्योपादानत्व-तदुपादानकशरीरयोगित्वरूपात् प्रकृतिपुरुषोभयधर्मादित्यर्थः ॥ २७–२९ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+(प.टी.)अध्यायशेषार्थमाह –पुनरिति ॥ तर्हि पुनरुक्तिरित्यत आह– साम्यादीति ॥ ईश्वरसाम्यम्, प्रकृतेः परिणामित्वम्, जीवस्याकर्तृत्वमिति
+
+॥ २७,२९ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+क्षेत्रक्षेत्रज्ञसंयोगादित्यत्र क्षेत्रं श्रीः । "मम योनिर्महद्ब्रह्म तस्मिन् गर्भं दधाम्यहम् "इति वक्ष्यमाणत्वात् । "अव्यक्तं च महद्ब्रह्म प्रधानं क्षेत्रमित्यपि । उच्यते श्रीः सदा विष्णोः प्रिया निर्दोषचिद्धना ॥ सा हि न व्यज्यते विष्णुरत्र क्षेति महागुणा । जीवोत्तमा च तेनैतैः शब्दैरकाऽभिधीयते ॥ महान् ब्रह्मा जीवमहान् परात्मप्रेरिताः क्रियाः । अहं कर्तेति येनायं जीवो मंस्यत्यसौ शिवः ॥ अहंकार इति प्रोक्तो जीवाहङ्क्तृतिकृद्यतः । उमा बुद्धिरिति ज्ञेया शब्दादिज्ञानदा यतः ॥ मतिदो मन उद्दिष्ट इन्द्रः स्कन्दोऽपि तत्सुतः । श्रोत्रं तु श्रावयंश्चन्द्रः स्पर्शो वायुसुतो मरुत् ॥ चक्षुः सूर्यश्चक्षयति जिह्वा वारिपतिर्ह्यतेः । अश्विनौ घ्राणमाघ्रातेर्वागग्निर्वचनादपि ॥ हन्तौ वायुसुतौ ज्ञेयौ मरुतौ हानिलाभयोः । पादौ तु विष्णुनाऽऽविष्टौ यज्ञशम्भू शचीसुतौ ॥ पदनादेव पायुश्च भुक्तस्यैवाप्ययाद्यमः । सन्तत्युपस्थितिकुतेरुपस्थः सशिवो मनुः ॥ विनायकस्तथाऽकाशो निरावृत्या प्रकाशनात् । प्रधानवायुजो भूतवायुर्नाम्ना मरीचिकः ॥ अग्निश्च पृथिवी चैव प्रसिद्धौ वरुणो जलम् । अदनात् प्रथनाज्जन्मलयोहेतोस्तथाऽभिधाः ॥ शब्दाद्या पञ्च शिवजाः शब्दनात् स्पर्शनादपि । रूपणाद्रसनाच्चैव गन्धनाच्च तथाऽभिधाः ॥ सुखं धृतिश्चेतना च सुखनाद्विघृतेरपि । चेतोनेतृत्वतश्चैव मुख्यावायुः सरस्वती ॥ श्रीश्चेच्छा सैव सा वायोः पत्नी त्वेवं घृतिर्मता । इच्छादानात्तु सैवेच्छा स्थानभेदात्तु देवताः ॥ पृथक् पृथक् च कथ्यन्ते लक्ष्म्याद्या उदिती अपि । दुःखद्वेषौ कलिश्चैव द्वापरो ब्रह्मणः सुतौ ॥ प्रवरावसुराणां तौ सङ्घातश्चेतनाः परे । एतैरभिमतं यच्च तत्तन्नाम्नाऽभिधीयते ॥ चेतनाचेतनं त्वेतत् सर्वं क्षेत्रमितीरितम् । क्षितिरेतद्भगवतो यदतः क्षेत्रमीर्यते ॥ क्षिणोति त्राति चैवैतदतो वा क्षेत्रमुच्यते । क्षितिं कृत्वा त्राति चैतदतो वा क्षेत्रमीरितम् ॥ एतस्मात् क्षीणमेतेन त्रातमित्यथवा पुनः । इच्छाद्यानां क्षेत्रनाम्नामपि नामान्तरं स्मृतम् ॥ विकारा इति यस्मात्ते विशेषविकृतिस्थितः । विशेषात् क्रियते यस्माद्विकारः कार्यमन्तिमम् ॥ विगतं करणं चात्र पुनर्नाशमृते यतः । तत्सम्बधाद्विकाराख्या इच्छाद्या अभिमानिनः ॥ एतत्सर्वं सर्वदैव निर्दोषेणैव चक्षुषा । प्रेरयन्नेव जानाति त्क्षेत्रज्ञो हरिस्ततः ॥ " इति च । "यस्यात्मा शरीरम् "इत्यादिश्रुतेश्चेतनस्यापि "इदं शरीरं कौन्तेय "इति शरीरत्वोक्तिर्युज्यते । सत्त्वं जीवः क्वचित्प्रोक्तः क्वचित्सत्त्वं जनार्दनः । सत्त्वं नाम गुणः क्वापि क्वचित्साधुत्वमुच्यते ॥ इति शब्दनिर्णये । "तयोरन्यः पिप्पलं स्वाद्वत्तीति सत्त्वम् "इति च पैङ्गिश्रुतिः । जनी प्रादुर्भाव इति धातोर्जीवस्यापि शरीरे व्यक्त्यपेक्षया जनिर्युज्यते ॥ २७ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
+
+हरिः ॐ॥ पूर्वोक्तज्ञानज्ञेयक्षेत्रपुरुषानित्यादिभाष्योक्तदिशा तात्पर्यवाक्यं विवृणोति ॥ यत्प्रथमेत्यादिना ॥ बहूनि मे व्यतीतानि जन्मानीत्यादेरपि कथनादुक्तं प्राचुर्येणेति ॥ द्वितीय इति ॥ षट्क इत्यनुषज्यते ॥ न त्वेवाहमित्यादौ यज्जीवस्वरूपमिति ॥ द्वितीयाध्यायादाविति योज्यम् । तत्र जीवस्वरूपोक्तेरेव प्राधान्यं भगवत्स्वरूपं तु तादर्थ्येनेति भावः ॥ क्षेत्रमिति ॥ क्षीयते हरिरत्रेति भगवदावासस्थानमुक्तमित्यर्थः । संक्षेपशब्दस्य भावार्थत्वेऽध्याहृताध्यायपदेन सामानाधिकरण्यायोगत्कर्तरि निष्पन्नः सन् प्रदर्शनलक्षक इति भावेनाह ॥ संक्षिप्य प्रदर्शयतीति सर्वार्थसंक्षेप इति ॥ संक्षिप्य प्रदर्शक इत्यर्थः । करणे कर्तृत्वोपचार इति भावः ॥ परिह्रियत इति ॥ क्षेत्रज्ञत्वप्रकारकभगवज्ज्ञानोपयोगित्वात् क्षेत्रत्वोक्तेरिति भावेनेति योज्यम् । संघातश्चेतनेतीत्यनन्तरं वक्ष्यमाणेति योज्यम् ॥ क्षेत्रविकारेषु एकदेशत्वेन संघातपदेनोक्तेत्यर्थः ॥ इति धातोरिति ॥ विच्प्रत्यये सार्वधातुकेति कुणे च शरिति रूपमिति भावः ॥ ईर्यत्वादीरमिति ॥ ईर प्रेरण इति धातोः कर्मणि घञि ईरमिति रूपमिति भावः ॥ इति धातोरिति ॥ अधिकरणे औणादिकत्रप्रत्यये गुणे च क्षेत्रमिति सिद्धमिति भावः ॥ उत्तरत्रापि सम्बद्ध्यत इति ॥ दैवी तु सा मतेत्यतः पूर्वमित्यर्थः ॥ तत्प्रतियोगितयेति ॥ तद्विरोधितयेत्यर्थः ॥ न सात्तदिति ॥ न सत्तन्नासदुच्यत इति गीतावाक्यं व्याख्यातमित्यर्थः ॥ कर्मणोऽप्युपलक्षणमिति ॥
+
+सर्वकर्मेन्द्रियकर्माणि करोति चोत्यपि ज्ञेयमित्यर्थः ॥ अनेनेतीति ॥ इति व्याख्यातमितीति पूर्वेणान्वयः ॥ इत्याद्युक्ततात्पर्यं भवतीति ॥ महत्त्वाणुत्वपरिमाणपूपेण हृदि विष्ठितमित्युक्तं भवतीत्यर्थः ॥ उक्तवचन एवेति ॥ क्षेत्रज्ञो भगवान्विष्णुरिति प्रागुक्तवचन एव प्रसिद्धत्वादितयर्थः । मनोविकारान् ज्ञानेच्छादीनित्यर्थः । व्यर्थपदस्यार्थद्वयमाह ॥ निरर्थक विरुद्धार्थं च स्यादिति ॥ जीवस्य क्षेत्रज्ञत्वपक्षे भगवतः क्षेत्रज्ञत्वोक्तेर्विरोधादिति भावः । शंकते ॥ एतदित्यादिना ॥ उच्यत इतीत्यनन्तरं वाशब्दो योज्यः । क्वचित्तथैव पाठः ॥ क्षेत्रज्ञं चापि मामित्यत्र क्षेत्रं चासौ तज्ज्ञश्चेति व्युत्पत्तिमुपेत्य ज्ञशब्दार्थोक्तिर्जीवस्य क्षेत्रज्ञस्येति । यद्वा क्षेत्रज्ञजीवं सर्वक्षेत्रं च मामिति सर्वक्षेत्रपदं द्वितीयान्ततया विपरिणाभ्यानुवदति ॥ क्षेत्रस्य चेति ॥ शंकामनुवदति ॥ जीवस्येत्यादिना ॥ इत्यादियोजनामिति ॥ प्रगुक्तव्युत्पत्त्या क्षेत्रामेदश्चोत्यत इति योजनामित्यादिपदार्थः । शंकते ॥ क्षेत्रं जानातीति ॥ इत्येतत्सर्वस्येति ॥ इत्यभिमतार्थस्य सर्वस्येत्यर्थः ॥ आदिवाक्य एव प्रश्नवाक्य एवेत्यर्थः ॥ इतीश्वरवाचिपदप्रक्षेपणेत्यन्वयः ॥ पृथग्वाक्येति ॥ एतद्यो वेत्तीति क्षेत्रज्ञं चापि मामिति पृथग्वाक्येत्यर्थः ॥ अव्यक्तादिशरीरस्येति ॥ इदं शरीरं र्कौतेयेत्यत्रोक्तस्याव्यक्तादिरूपशरीरस्येत्यर्थः । योगव्युत्पत्त्या शरीरशब्दनिर्दिष्टाव्यक्तादेरिति यावत् ॥ क्षीयत इति ॥ स्थीयत इत्यर्थः । क्षि निवासगत्योरिति धातोः ॥ अनुपपन्नः स्यादिति ॥ विपरिणामस्त्वगतिकागतिरिति भावः ॥ ज्ञानमुच्यत इति ॥
+
+ज्ञानशब्दोऽत्र करणे च व्युत्पन्नः सन् ज्ञप्तितत्साधनोभयपरः । केन साधनं केन ज्ञप्तिरुच्यत इत्यतस्तद्विवेचयन्नेव मूलमवतारयति ॥ नन्वित्यादिना ॥ न चात्रेति ॥ आदिमन्न भवतीत्यनादि मदित्यभिप्रेत्यानादीत्यादीना मूलोक्तार्थेऽन्यथानादीत्येव स्यदिति भाष्ये विरोध इत्यर्थः ॥ तत्रेति ॥ आदिमन्न भवतीत्यनादिमदिति विग्रहाङ्गीकारेण कारणोपेतं नेत्यर्थस्वीकारे न विद्यते आदिः कारणं यस्येति बहुब्रीह्याश्रयेणैवास्यार्थस्य सिद्धेर्मतुपो वायर्थ्यं स्यादित्युक्तेस्तद्विरोध इत्यर्थः ॥ तत्रोक्तस्येति ॥ आदरेषामस्तीत्यादिमन्ति देहेन्द्रियगुणकर्माणि । न विद्यन्ते आदिमन्ति यस्य तदनादिमदित्युक्तस्य मुख्यार्थत्वस्येत्यर्थः । दोषस्येति ॥ मतुपो वैयर्थ्यदोषस्येत्यर्थः ॥ तमङ्गीकृत्येति ॥ वैयर्थ्यदोषमङ्गीकृत्य आदिकारणं न भवतीत्यनादीति नञ्तत्पुरुणाश्रयेण स्वयं कारणं नेति चोद्यनिवृत्तिरूपं प्रयोजनमन्वाचिनोति । अनास्थयोपादत्ते इत्यर्थः । चार्थयोरन्वाचयसमुच्चययोरन्वाचयरूपार्थो न समुच्चयरूपः । अनादीत्युक्तावपि न विद्यते आदिकारणं यस्येति बहुब्रीहणा स्वस्य कारणं नेत्यर्थो लभ्यते । नञ्तत्पुरुषपक्षे तु छान्दसलिङ्गव्यत्ययो वा विभक्तिलोपो वा आश्रयणीयः । अन्यथाऽऽदिशब्दस्य नित्यपुल्लिङ्गतयाऽनादिरिति स्यात् । अतोऽनास्थयोक्तशङनिवृत्तिरूपं प्रयोजनलाभमङ्गीकरोत्यादिमन्नेति विग्रहाश्रयणम् । वस्तुतस्तु भाष्योक्तार्थ एव तात्पर्यमिति भावः ॥ इत्येतदिति ॥ परब्रह्मादिशब्दजातमित्यर्थः ॥ उक्तत्वादिति ॥ दशमे ॥ स्वतन्त्रवेत्तेति ॥ आगमशासनमनित्यमितीडभावः । वेदितेत्यर्थः ।
+
+स्ववेत्तेति प्रागुक्तार्थमाह स्वः स्वतन्त्र इत्यादिना । ज्ञानं च स्वमित्युक्तमाह ॥ स्वः स्वतन्त्रश्चेत्यादि ॥ स्वेन वेद्यश्चेत्युक्तार्थोक्तिः स्वः प्रकाश इत्यादि । स्वः स्वतन्तर इत्यर्थः । स च स्वयमेवेति कर्मणि घञिति भावः । वित्तिश्चेत्युक्तार्थोक्तिः ॥ स्वश्चासावित्यादि ॥ परस्य वेत्ता परैरित्युक्तार्थोऽत्र कुतो नोच्यत इत्यत आह ॥ परस्य वेत्तेत्यादि ॥ किन्तु प्रागुक्तदिशा शंकानिरासार्थं प्राप्तमिति शेषः ॥ अन्यथाप्रतीतीति ॥ मदात्मकत्वप्रतीतीत्यर्थः । भाष्योक्तसङ्गतिमाह ॥ यतश्चेत्यादि ॥ वक्तुमिति ॥ उपद्रष्टेत्यादिनेति योज्यम् । ततः प्रेरकाद्यत् प्रवर्तमानमस्ति प्रकृत्यादिक्षेत्रमित्यर्थः । न च प्रेरकश्च य इति प्रतिज्ञातमित्यर्थः ॥ पुल्लिङ्गेनान्वयायेति ॥ पुरुणपदेनान्वयाय पुरुषशब्दितौ उभावित्यन्वयाय पश्चादुक्तपुरुषशब्दार्थं प्रागुक्त्वा पश्चात्प्रकृतिशब्दार्थ उक्त इत्यर्थः । व्युत्क्रमव्याख्यानेन किं जातमित्यत आह ॥ अनेनेति ॥ पृथग्वाक्यमिति ॥ प्रकृतिं पुरुषं च विद्धि उभौ जीवपरौ उभे चेतनाचेतनप्रकृती चानादी विद्धीत्येवमित्यर्थः ॥ इति सङ्ग्रहश्चेति ॥ इत्यस्याप्यत्र(सं)ग्रहणमित्यर्थः ॥ प्रतीतमिति निराकरोतीत्यन्वयः । शंकते ॥ अज्ञानहेतुचित्प्रकृतेरित्यादि ॥ हेतुत्वं किं विशिष्योच्यत इत्यन्वयः । अस्योत्तरं एतेन भगवत इत्यादिनाग्रे व्यक्तम् ॥ स्वकर्मणेति ॥ स्वव्यापारेणेत्यर्थः ॥ इत्यतो वाह यथेतीति ॥ तदर्थः प्राग्वदेवेति भावः । शंकते ॥ यद्यत्र पुरुषपदमित्यादिना ॥ उक्ताभिधानमात्रेणेति ॥ प्रागुक्तस्य पुनः कथनमात्रेणेत्यर्थः ॥ अनुकूलतर्कमाह ॥ आन्तरार्थानुभवस्येति ॥ बहिरेवेति ॥
+
+शुक्तिरूप्यादिस्थल एवेत्यर्थः ॥ तत्रेति ॥ व्यवहारतो व्यवस्थाऽस्तीत्यत्र प्रमाणाभावादित्यर्थः ॥ तदसिद्धाविति ॥ भ्रान्त्यभ्रान्तिव्यवस्थासिद्धावित्यर्थः ॥ आगमादिप्रामाण्यस्यापीति । तज्जन्यज्ञानप्रामाण्यस्यापीत्यर्थः ॥ इत्यादेरिति ॥ न किञ्चत्सिद्ध्यतीत्यन्तस्येत्यर्थः ॥ साध्येति ॥ आपाद्याभिधानपरतयेत्यर्थः ॥ तत्स्वरूपप्रामाण्ययोरिति ॥ विमुक्तश्चेति श्रुतिजन्यज्ञानस्वरूपतत्प्रामाण्ययोरित्यर्थः । इतिशब्दस्यार्थोक्तरेवमुक्तप्रकारेणेति ॥ इत्यर्थसाधकश्रुतेरिति ॥ विमुक्तश्चेत्यादिश्रुतेरित्यर्थः ॥ अङ्गीकृत्य चेदमुक्तमिति ॥ प्रमाणसिद्धस्य युक्त्या दुर्घटत्वं न बाधकमितीदं चाङ्गीकृत्योक्तमित्यर्थः ॥ तत्रैवेति ॥ दुर्घटत्वमबाधकमित्यनुषङ्गः ॥ उक्तरीत्येति ॥ किञ्चिच्चेतनमित्यादिनोक्तरीत्येत्यर्थः ॥ कार्यकारणसम्बन्धस्येति ॥ कार्यकारणकर्तृत्वस्यैव पुरुषः प्रकृतिस्थो हीति पुनरुक्तसुखादिभोगस्य चेत्यर्थः ॥ एवमिति ॥ तात्पर्यकृदुक्तरीत्येत्यर्थः ॥ उक्तरीत्येति ॥ न हि ज्ञानाज्ञानेत्यादिनोक्तरीत्येत्यर्थः ॥ प्रकृतिस्थत्व इति ॥ देहेन्द्रिययुक्तत्व इत्यर्थः ॥ तत्रेति ॥ जीवभावेन शरीरसम्बन्ध इत्यर्थः ॥ सगुणत्वमित्यत्र तत्कारणमित्यनुषङ्गः ॥ तदनुपपत्तेरिति ॥ देहत्वसगुणत्वाद्यनुपपत्तेरित्यर्थः ॥ मिथ्याभूतं तदस्तीत्यत्र आह ॥ तन्मिथ्यात्वस्येति ॥ देहसम्बधादिमिथ्यात्वस्येत्यर्थः ॥ हेतुत्वेनैवेति ॥ न तु शब्दार्थतयेत्यर्थ- ॥ इतिशब्दान्वयेनेति ॥ हेत्वर्थकेति योज्यम् ॥ उक्तप्रकारद्वयेनेति ॥ स्वप्रतिभयाऽन्यतः श्रवणेन चेत्यर्थः ॥ तेषां ध्यानातिरिक्तसाधनेति ॥ स्वप्रतिभादिरूप इत्यर्थः ॥
+
+अनुक्तिरिति ॥ ध्यानेनेति श्लोक इति योज्यम् ॥ इत्यादाविति ॥ देवा वावसर्वप्रकाशा ऋषयोऽन्तःप्रकाशाः मनुष्या एव बहिःप्रकाशा इति चतुर्थाध्यायतृतायपादीयभाष्योक्तश्रुतावित्यर्थः । प्रतिभाप्रमाणमाहेत्यर्थः ॥ प्रकृतमनुसन्धत्त इति ॥ प्रकृतिं पुरुषं चैव इत्युक्तार्थे बुभुत्सातिशयजननाय तज्ज्ञानफलवचन य एनं वेत्तीत्यादिना प्रकृतं तद्बुद्धिस्थं करोतीत्यर्थः ॥ इति विवृमिति ॥ इचि स्मृत्युक्तं विवृतमित्यर्थः ॥ तल्लक्षणान्तराणि
+
+चेति ॥ भूमिजातदेवलक्षणान्तराणि चेत्यर्थः ॥ क्रमेण ह्रसदिति ॥ पञ्चनवतिचतुर्नवति-त्रिनवति-द्विनवतीत्येवं रूपेणेत्यर्थः ॥ पदे त्वित्यस्यार्थमाह ॥ अत्रेति ॥ उत्तमावरसुरावधिके देवमानविषय इत्यर्थः । क्रमेण ह्रसदिति ॥ एकांगुलमध्य एव पादाङ्गुलार्धांगुलादिरूपेण ह्रसदित्यर्थः । चतुसङ्गुल यावदित्यस्यार्थः सप्ताशीत्यङ्गुलपर्यन्तमिति ॥ अत्रापि ॥ गन्धर्वादिविषयेऽपीत्यर्थः ॥ देवोपदेवेति ॥ देवानामुपदेवशब्दितगन्धर्वाणां च परिमाणमित्यर्थः ॥ अवरदेववदिति ॥ एकनवत्यङ्गुलपरिमाणमित्यर्थः ॥ यदुक्तमिति ॥ उपद्रष्टेत्यादिनेति ॥ भावः ॥ सरस्वत्यादीनामपीति ॥ ताश्चेन्द्रधर्मनासत्यसंश्रयाच्छ्रिय ईरिता इति भारततात्पर्योक्तेरिति भावः । विष्णुरत्र क्षेईत्युक्तिसूचितविग्रहमाह ॥ विष्णुरिति ॥ क्षि निवासगत्योरिति धातोरिति भावः ॥ अत्रेति ॥ गीतायामित्यर्थः । एवकारान्वयेनार्थमाह ॥ सा श्रीरेवेति ॥ इच्छा च सैवेत्यर्थः ॥ एवं देवतान्तरेषपीति ॥ जिह्वावारिपतिर्वरुणो जलं शिवोऽहंकार इति प्रोक्तः उपस्थः स शिवो मनुरित्याद्युक्तदेवतान्तर इत्यर्थः । करणमित्यस्यार्थः ॥ कार्यान्तरोत्पादकत्वमिति ॥ उक्तनिरुक्तीति ॥ हिंसाहेतुश्च जीवस्येत्यादिना प्रागुक्तनिरुक्त्येत्यर्थः । पृथिव्याद्या देवतास्तु देहवद्यद्वशत्वत इति काण्वभाष्योक्तदिशाऽर्थमाह ॥ भगवत्तन्त्रत्वेनेति । पूर्वमितीति ॥ पूर्वोक्तं ब्रह्मैव कर्तृरूपं सत् कर्म प्रवर्तयति । न तु कर्म ब्रह्मप्रवर्तकम् । पुण्येन पुण्यं लोकं नयतीत्याहौ बरह्मणः कर्तृत्वस्य कर्मणो हेतुत्वस्य व्यपदेशादिति भक्तिपादीयान्तिमसूत्रार्थः ॥ नन्वत्रेति ॥ गीतायामित्यर्थः ॥ अत्रापीत्यनन्तरमत्रेत्यनुवादपूर्वं किञ्चित्पूरयित्वा मूलार्थमाह ॥ यावदिति ॥ तत्सङ्गात् प्रकृतिसंयोगात् । इति न च वाच्यमित्यन्वयः ॥ एतद्वाक्यार्थस्येति ॥ यावदित्यादिवाक्यार्थस्येत्यर्थः ॥ अलमिति ॥ मोक्षादिपुमर्थायेति योज्यम् । प्रमाणस्य मूलसमानार्थत्वाय मूलस्याभिप्रेतार्थमाह ॥ भूतेति ॥ अत्रोक्तमिति ॥ प्रमाणवाक्योक्तमित्यर्थः ॥ अकर्तृत्वप्रतीतिं चेति ॥ न केवलं सर्वात्मकत्वमिति शङ्कामिति चार्थः । जडं न भवतीत्यत्रेतिपदानुवादेन शेषमाह ॥ इति वाच्यमिति शेष इति ॥ अनुरूपं दृष्टान्तं स्वयमाह ॥ यथा शून्येति ॥ भूतानां प्रकृतेस्सकाशान्मोक्षो यस्मादिति विग्रहाश्रित्याह ॥ मोक्षं मोक्षसाधनमिति ॥ तत्किमित्यत उक्तम् ॥ अमानित्वादिकमिति ॥
 </details>
 </details>
 
@@ -445,20 +583,12 @@ He sees (the truth) who sees the Supreme Ruler standing in all beings to be the 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.27॥ अथ साङ्ख्यरीत्या प्रकृतिसंसृष्टस्यात्मनो विवेकानुसन्धानप्रकारं
-वक्तुं स्थावरजङ्गमं च सत्त्वं सच्चित्संसर्गजमित्याह -- यावदिति। सत्त्वं
-भूतमात्रं स्थावरं जङ्गमं च जायते तत् क्षेत्रक्षेत्रज्ञयोः
-सम्बन्धात्उभययुजा भवन्त्यसुभृतो जलबुद्बुदवत् \[भाग.10।87।31\] इति
-वाक्यात्। क्षेत्रात्मनोरन्योन्यसंयोगादिह जायते संयुक्तावेव;
-नेतरेतरवियुक्तावित्यर्थः।
+॥13.27॥ अथ साङ्ख्यरीत्या प्रकृतिसंसृष्टस्यात्मनो विवेकानुसन्धानप्रकारं वक्तुं स्थावरजङ्गमं च सत्त्वं सच्चित्संसर्गजमित्याह -- यावदिति। सत्त्वं भूतमात्रं स्थावरं जङ्गमं च जायते तत् क्षेत्रक्षेत्रज्ञयोः सम्बन्धात्उभययुजा भवन्त्यसुभृतो जलबुद्बुदवत् \[भाग.10।87।31\] इति वाक्यात्। क्षेत्रात्मनोरन्योन्यसंयोगादिह जायते संयुक्तावेव; नेतरेतरवियुक्तावित्यर्थः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.27॥ एतेषु पूर्वोक्तप्रकारेषु किमुत्तमम् अथ च कथं ज्ञेयम् इत्यत आह
--- यावदिति। यावद्वस्तुमात्रं स्थावरजङ्गमं तत् क्षेत्रक्षेत्रज्ञयोः
-पूर्वोक्तस्वरूपयोगात् क्रीडार्थकमत्संयोगात् सत्त्वं सत्त्वात्मकं विद्धि
-जानीहि। भरतर्षभ इतिसम्बोधनं तदर्थज्ञानयोग्यत्वाय।
+॥13.27॥ एतेषु पूर्वोक्तप्रकारेषु किमुत्तमम् अथ च कथं ज्ञेयम् इत्यत आह -- यावदिति। यावद्वस्तुमात्रं स्थावरजङ्गमं तत् क्षेत्रक्षेत्रज्ञयोः पूर्वोक्तस्वरूपयोगात् क्रीडार्थकमत्संयोगात् सत्त्वं सत्त्वात्मकं विद्धि जानीहि। भरतर्षभ इतिसम्बोधनं तदर्थज्ञानयोग्यत्वाय।
 </details>
 </details>
 
@@ -468,11 +598,50 @@ He sees (the truth) who sees the Supreme Ruler standing in all beings to be the 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.27॥ तत्र कर्मयोगस्य तृतीयचतुर्थपञ्चमेषु प्रपञ्चितत्वात्;
-ध्यानयोगस्य च षष्ठाष्टमयोः प्रपञ्चितत्वात्; ध्यानादेश्च
-साङ्ख्यविविक्तात्मविषयत्वात्साङ्ख्यमेव प्रपञ्चयन्नाह **-- यावदित्यादि।**
-यावदध्यायसमाप्ति। यावत्किंचिद्वस्तुमात्रं सत्त्वमुत्पद्यते तत्सर्वं
-क्षेत्रक्षेत्रज्ञयोर्योगात् अविवेककृतात्तादात्म्याध्यासाद्भवतीति जानीहि।
+॥13.27॥ तत्र कर्मयोगस्य तृतीयचतुर्थपञ्चमेषु प्रपञ्चितत्वात्; ध्यानयोगस्य च षष्ठाष्टमयोः प्रपञ्चितत्वात्; ध्यानादेश्च साङ्ख्यविविक्तात्मविषयत्वात्साङ्ख्यमेव प्रपञ्चयन्नाह **-- यावदित्यादि।** यावदध्यायसमाप्ति। यावत्किंचिद्वस्तुमात्रं सत्त्वमुत्पद्यते तत्सर्वं क्षेत्रक्षेत्रज्ञयोर्योगात् अविवेककृतात्तादात्म्याध्यासाद्भवतीति जानीहि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/27_yAvatsanjAyate.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+उक्तम् एवार्थं प्रपञ्चयति यावद् अध्याय-समाप्ति । यावद् इति यत्-प्रमाणकं निकृष्टम् उत्कृष्टं वा । सत्त्वं प्राणि-मात्रम् ॥२६॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथानादि-संयुक्तयोः प्रकृति-जीवयोर् योगानुसन्धानाय तयोः संयोगेन सृष्टिं तावद् आह यावद् इति । स्थावर-जङ्गमं किञ्चित् सत्त्वं प्राणि-जातं यावद् यत्-प्रमाणकम् उत्कृष्टम् अपकृष्टं च सञ्जायते तत् क्षेत्र-क्षेत्रज्ञ-संयोगाद् विद्धि । क्षेत्रेण प्रकृत्या सह क्षेत्रज्ञयोः सम्बन्धाज् जानीहीत्य् अर्थः । ईश्वरः प्रकृति-जीवौ नियमयन् प्रवर्तयति, तौ तु मिथः सम्बध्नीत । ततो देहोत्पत्ति-द्वारा प्राणि-सृष्टिर् इत्य् अर्थः ॥२६॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/27_yAvatsanjAyate.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवं विविक्तात्मज्ञानं संसारनिवर्तनमित्युक्तमितः परं तद्दार्व्यार्थमेव प्रकृतिपुरुषविचारः क्रियते यावदध्यायसमाप्ति । तत्र तावत्प्रकृतिपुरुषसंसर्ग एव सर्वप्राणिसंभवहेतुरित्याह-यावदिति । यावत्किञ्चित्स्थावरजंगमं सत्त्वं प्राणिमात्रं संजायते उत्पद्यते, तत्सर्वं क्षेत्रक्षेत्रज्ञसंयोगात् प्रकृतिपुरुषयोः संयोगाद्भवतीति विद्धि । हे भरतर्षभ न केवलायाः प्रकृतेः, पुरुषाद्वा ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अथ उपक्रमश्लोकोक्तं क्षेत्रक्षेत्रज्ञस्वरूपमधिकृत्य अवशिष्टं वदन् तद्विचारमुपसंहरति । हे भरतर्षभ अर्जुन यावत्किंचित् यत्किंचित् स्थावरं वृक्षादिकं जङ्गमं पशुपक्ष्यादिकं वा सत्त्वं प्राणिजातं जायते तत् क्षेत्रक्षेत्रज्ञसंयोगात् उक्तस्य क्षेत्रस्य क्षेत्रज्ञस्व च संयोगादेवेति विद्धि ।  
+देहे प्रवर्तमानास्सर्वे व्यवहाराः देहजीवसंयोगं यथा अपेक्षन्ते तथा प्रपंचे प्रवर्तमानाः सर्वे सृष्ट्यादिव्यापाराः देहस्थानीयायाः प्रकृत्याख्यायाः मायाशक्तेः
+
+मायापतिना परमेश्वरेण सहजतया विलसन्तं संबन्धपपेक्षन्ते । तथा च चराचरात्मकोऽयं प्रपंचस्सर्वोऽपि परमेश्वरमाययोर्नित्यसम्पर्कसद्रूपेण स्वयमेव विलसति । एतत्परिज्ञानेन सर्वत्र साधकानां सर्वेषामपि शिव-भावना सहजतया उदेति । शिवविरहितस्य वस्तुन एव न कुत्राप्युपलभ्य-मानत्वात् प्रकाशरूपेण शिवेन संयुक्तस्य एकैकस्यापि वस्तुनो याथार्थ्येन पुरस्करणमेव शिवज्ञानं शिवभावनाचेत्यनेकधा व्यवह्रियते । एवं सर्वमंगलकरस्य सार्वत्रिकस्य सर्वसन्निहितस्य शिवस्य नित्यस्मरणात् लोके व्यवहरणं साधकान् सर्वदा सुखयतीत्युपदिशति भगवानत्र ॥ २६ ॥
+
+मायाशक्त्या सह संपर्क एव सर्वोत्पत्तेर्हेतुरित्युक्तम् । एवमेव कारणं गुणसङ्कोऽस्य सदसद्योनिजन्मसु इति गुणसंबन्ध एव बन्धहेतुरिति चोक्तम् ।  
+एवं सङ्ग्रहेणोक्तस्यार्थस्य विवरणमस्मिन्नध्याये क्रियते ।  
+श्रीभगवानुवाच -
+</details>
 
 </details>
 
@@ -483,8 +652,7 @@ He sees (the truth) who sees the Supreme Ruler standing in all beings to be the 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-13.27 Whatever being is born, whether it is moving or stationary, know,
-O Arjuna, that it is through the combination of the Ksetra (body) and Ksetrajna (knower of the Field).
+13.27 Whatever being is born, whether it is moving or stationary, know, O Arjuna, that it is through the combination of the Ksetra (body) and Ksetrajna (knower of the Field).
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -509,23 +677,43 @@ O Arjuna, that it is through the combination of the Ksetra (body) and Ksetrajna 
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.27 यावत् whatever; सञ्जायते is born; किञ्चित् any; सत्त्वम् being;
-स्थावरजङ्गमम् the unmoving and the moving; क्षेत्रक्षेत्रज्ञसंयोगात्
-from the union between the field and the knower of the field; तत् that;
-विद्धि know; भरतर्षभ O best of the Bharatas.Commentary O Arjuna;
-remember that whatever is born; unmoving or moving; know thou that to be done to the union between the body and the Self.The knower of the field is like the ether without parts. Therefore; there cannot be a union of the field and the knower of the field through contact of each others parts like the contact of the drum and the stick or a rope and a vessel.
-There cannot be the inseparable connection between them like the connection that exists between the head and the neck; or the arm and the shoulder; because the field and its knower are not related to each other as cause and effect.Then; what sort of union is there between the field and its knower It is of the nature of mutual superimposition or illusion. This consists in confounding the one with the other as well as their attributes; like the union of a rope with a snake; and motherofpearl with silver; on account of lack of discrimination of their real nature. The attributes of the Self are transferred to the body and vice versa. The insentient body is mistaken for the sentient Self. The activities of the body or Nature are transferred to the silent;
-actionless Self. This sort of illusion or superimposition will disappear when one attains knowledge of the Self; when he is able to separate the field from the knower like the reed from the Munja grass; when he realises that Brahman which is free from all limiting adjuncts is his own immortal Self; and that the field is a mere appearance like the snake in the rope; silver in motherofpearl; an imaginary city in the sky; and is like an object seen in a dream or like the horses; places and forests projected by ajuggler. A sage who has the knowledge of the Self is not born again.
+13.27 यावत् whatever; सञ्जायते is born; किञ्चित् any; सत्त्वम् being; स्थावरजङ्गमम् the unmoving and the moving; क्षेत्रक्षेत्रज्ञसंयोगात् from the union between the field and the knower of the field; तत् that; विद्धि know; भरतर्षभ O best of the Bharatas.Commentary O Arjuna; remember that whatever is born; unmoving or moving; know thou that to be done to the union between the body and the Self.The knower of the field is like the ether without parts. Therefore; there cannot be a union of the field and the knower of the field through contact of each others parts like the contact of the drum and the stick or a rope and a vessel. There cannot be the inseparable connection between them like the connection that exists between the head and the neck; or the arm and the shoulder; because the field and its knower are not related to each other as cause and effect.Then; what sort of union is there between the field and its knower It is of the nature of mutual superimposition or illusion. This consists in confounding the one with the other as well as their attributes; like the union of a rope with a snake; and motherofpearl with silver; on account of lack of discrimination of their real nature. The attributes of the Self are transferred to the body and vice versa. The insentient body is mistaken for the sentient Self. The activities of the body or Nature are transferred to the silent; actionless Self. This sort of illusion or superimposition will disappear when one attains knowledge of the Self; when he is able to separate the field from the knower like the reed from the Munja grass; when he realises that Brahman which is free from all limiting adjuncts is his own immortal Self; and that the field is a mere appearance like the snake in the rope; silver in motherofpearl; an imaginary city in the sky; and is like an object seen in a dream or like the horses; places and forests projected by ajuggler. A sage who has the knowledge of the Self is not born again.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-He who sees the supreme Lord abiding equally in all beings, the imperishable amidst the perishable—he sees indeed.
+Whatever being is born, moving or unmoving (animate or inanimate), know that, O best of Bharatas, to come from the mixing of the Kshetra and the Ksheトラjna.
+
+Inasmuch as the path of selfless action has been taught in chapters three to five, and Yoga and meditation in chapters six and eight, and as meditation is concerning the Self that is discriminated by (the path of) knowledge, therefore knowledge alone is being declared from Whatever etc., up to the end of the chapter. Whatever being or thing is born, know all that to come from the mixing, mutual superimposition of identity, of the Kshetra and the Ksheトラjna, due to want of discrimination between them.
 </details>
 
 <details><summary>Telang</summary>
 
 Whatever thing movable or immovable comes into existence, know that to be from the connexion of Kshetra and Kshetragña, O chief of the descendants of Bharata!
+</details>
+
+<details><summary>Ganguli</summary>
+
+Whatever entity, immobile or mobile, cometh into existence, know that, O bull of Bharata's race, to be from the connection of Kshetra and Kshetrajna (matter and spirit).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whatever being is born, the moving or the unmoving, O bull of the Bhâratas, know it to be from the union of Kshetra and Kshetrajna.
+
+> *Note:* Union... Kshetrajna: The union of Kshetra and Kshetrajna, of the object and the subject, is of the nature of mutual Adhyâsa which consists in confounding them as well as their attributes with each other, owing to the absence of discrimination of their real nature. This false knowledge vanishes when one is able to separate Kshetra from Kshetrajna.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Whatsoever creature is born immobile or mobile, know thou, O best of the Bhâratas, that it is from the union between the Field and the Knower of the Field.(27)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Whatsoever creature is born, immobile or mobile, know thou, O best of the Bhâratas, that it is from the union between the Field and the Knower of the Field.(26)
+
+**यावत्** whatsoever;**संजायते** is born; **किंचित्** any; **सत्वं** being; **स्थावरजंगमम्=स्थावरं च जंगमम्च** unmoving, and moving, and; **क्षेत्रक्षेत्रज्ञसंयोगात्= क्षेत्रस्य च क्षेत्रज्ञस्य च संयोगात्** of the field, and, of the field knower, and, from the union; **तत्** that; **विद्धि** know; **भरतर्षभ** O best of the Bhâratas.
 </details>
 </details>
 
@@ -536,80 +724,32 @@ Whatever thing movable or immovable comes into existence, know that to be from t
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.27।। हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! स्थावर और जंगम जितने भी
-प्राणी पैदा होते हैं, उनको तुम क्षेत्र और क्षेत्रज्ञके संयोगसे उत्पन्न
-हुए समझो।
+॥13.27॥ हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! स्थावर और जंगम जितने भी प्राणी पैदा होते हैं, उनको तुम क्षेत्र और क्षेत्रज्ञके संयोगसे उत्पन्न हुए समझो।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.27।।***व्याख्या --***  **यावत्संजायते ৷৷.
-क्षेत्रक्षेत्रज्ञसंयोगात् --** स्थिर रहनेवाले वृक्ष; लता; दूब; गुल्म;
-त्वक्सार; बेंत; बाँस; पहाड़ आदि जितने भी स्थावर प्राणी हैं और
-चलनेफिरनेवाले मनुष्य; देवता; पशु; पक्षी; कीट; पतंग; मछली; कछुआ आदि जितने
-भी जङ्गम (थलचर; जलचर; नभचर) प्राणी हैं; वे सबकेसब क्षेत्र और
-क्षेत्रज्ञके संयोगसे ही पैदा होते हैं। उत्पत्तिविनाशशील पदार्थ क्षेत्र
-हैं और जो इस क्षेत्रको जाननेवाला; उत्पत्तिविनाशरहित एवं सदा एकरस
-रहनेवाला है; वह क्षेत्रज्ञ है। उस क्षेत्रज्ञ(प्रकृतिस्थ पुरुष)का जो
-शरीरके साथ मैंमेरेपनका सम्बन्ध मानना है -- यही क्षेत्र और क्षेत्रज्ञका
-संयोग है। इस माने हुए संयोगके कारण ही इस जीवको स्थावरजङ्गम योनियोंमें
-जन्म लेना पड़ता है। इसी क्षेत्रक्षेत्रज्ञके संयोगको पहले इक्कीसवें
-श्लोकमें,**गुणसङ्गः** पदसे कहा है। तात्पर्य यह हुआ कि निरन्तर
-परिवर्तनशील प्रकृति और प्रकृतिके कार्य शरीरादिके साथ तादात्म्य कर लेनेसे
-स्वयं जीवात्मा भी अपनेको जन्मनेमरनेवाला मान लेता है। \[स्थावरजङ्गम
-प्राणियोंके पैदा होनेकी बात तो यहाँ **संजायते** पदसे कह दी और उनके
-मरनेकी बात आगेके श्लोकमें **विनश्यत्सु** पदसे कहेंगे। \]**तद्विद्धि
-भरतर्षभ --** यह क्षेत्रज्ञ क्षेत्रके साथ अपना सम्बन्ध मानता है; इसीसे
-इसका जन्म होता है परन्तु जब यह शरीरके साथ अपना सम्बन्ध नहीं मानता; तब
-इसका जन्म नहीं होता -- इस बातको तुम ठीक समझ लो।***सम्बन्ध --*** 
-पूर्वश्लोकमें भगवान्ने बताया कि क्षेत्र(शरीर) के साथ सम्बन्ध रखनेसे;
-उसकी तरफ दृष्टि रखनेसे यह पुरुष जन्ममरणमें जाता है; तो अब प्रश्न होता है
-कि इस जन्ममरणके चक्करसे छूटनेके लिये उसको क्या करना चाहिये इसका उत्तर
-भगवान् आगेके श्लोकमें देते हैं।
+॥13.27॥***व्याख्या --***  **यावत्संजायते … क्षेत्रक्षेत्रज्ञसंयोगात् --** स्थिर रहनेवाले वृक्ष; लता; दूब; गुल्म; त्वक्सार; बेंत; बाँस; पहाड़ आदि जितने भी स्थावर प्राणी हैं और चलनेफिरनेवाले मनुष्य; देवता; पशु; पक्षी; कीट; पतंग; मछली; कछुआ आदि जितने भी जङ्गम (थलचर; जलचर; नभचर) प्राणी हैं; वे सबकेसब क्षेत्र और क्षेत्रज्ञके संयोगसे ही पैदा होते हैं। उत्पत्तिविनाशशील पदार्थ क्षेत्र हैं और जो इस क्षेत्रको जाननेवाला; उत्पत्तिविनाशरहित एवं सदा एकरस रहनेवाला है; वह क्षेत्रज्ञ है। उस क्षेत्रज्ञ(प्रकृतिस्थ पुरुष)का जो शरीरके साथ मैंमेरेपनका सम्बन्ध मानना है -- यही क्षेत्र और क्षेत्रज्ञका संयोग है। इस माने हुए संयोगके कारण ही इस जीवको स्थावरजङ्गम योनियोंमें जन्म लेना पड़ता है। इसी क्षेत्रक्षेत्रज्ञके संयोगको पहले इक्कीसवें श्लोकमें,**गुणसङ्गः** पदसे कहा है। तात्पर्य यह हुआ कि निरन्तर परिवर्तनशील प्रकृति और प्रकृतिके कार्य शरीरादिके साथ तादात्म्य कर लेनेसे स्वयं जीवात्मा भी अपनेको जन्मनेमरनेवाला मान लेता है। \[स्थावरजङ्गम प्राणियोंके पैदा होनेकी बात तो यहाँ **संजायते** पदसे कह दी और उनके मरनेकी बात आगेके श्लोकमें **विनश्यत्सु** पदसे कहेंगे। \]**तद्विद्धि भरतर्षभ --** यह क्षेत्रज्ञ क्षेत्रके साथ अपना सम्बन्ध मानता है; इसीसे इसका जन्म होता है परन्तु जब यह शरीरके साथ अपना सम्बन्ध नहीं मानता; तब इसका जन्म नहीं होता -- इस बातको तुम ठीक समझ लो।***सम्बन्ध --*** पूर्वश्लोकमें भगवान्ने बताया कि क्षेत्र(शरीर) के साथ सम्बन्ध रखनेसे; उसकी तरफ दृष्टि रखनेसे यह पुरुष जन्ममरणमें जाता है; तो अब प्रश्न होता है कि इस जन्ममरणके चक्करसे छूटनेके लिये उसको क्या करना चाहिये इसका उत्तर भगवान् आगेके श्लोकमें देते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.27।। क्षेत्र (प्रकृति) और क्षेत्रज्ञ (पुरुष) इन दोनों में ही
-स्वतन्त्र रूप से कोई एक ही तत्त्व इस चराचर जगत् का कारण नहीं है। इन
-दोनों के संयोग से जगत् उत्पन्न होता है परन्तु इन दोनों का संयोग वास्तविक
-नहीं; वरन् अन्योन्य धर्म अध्यासरूप है। अध्यास की प्रक्रिया में विद्यमान
-अधिष्ठान पर भ्रान्ति से किसी अन्य वस्तु की ही कल्पना की जाती है; जैसे
-स्तम्भ में प्रेत का अध्यास। इस प्रकार के अध्यास में; भ्रान्त व्यक्ति
-स्तम्भ में वस्तुत अविद्यमान प्रेत के रूप; गुण और क्रियाओं को देखता है।
-यह स्तम्भ पर प्रेत के धर्म का अध्यास है। इसी प्रकार; स्वयं अविद्यमान
-होते हुए भी जो प्रेत उस व्यक्ति को सद्रूप अर्थात् है इस रूप में प्रतीत
-हो रहा होता है; उसकी सत्ता वस्तुत स्तम्भ की ही होती है। यह है स्तम्भ के
-अस्तित्व के धर्म का प्रेत पर आरोप। गुणों के इस परस्पर अध्यास के कारण
-विचित्र बात यह होती है कि व्यक्ति को मिथ्या प्रेत तो दिखाई पड़ता है;
-परन्तु सत्य स्तम्भ नहीं मन की यह विचित्र युक्ति अध्यास कहलाती है। शुद्ध
-चैतन्य में क्षेत्र का सर्वथा अभाव है। क्षेत्र की अपनी न सत्ता है और न
-चेतनता। परन्तु; परस्पर विचित्र संयोग से इस चराचर जगत् की उत्पत्ति हुई
-प्रतीत होती है। इस अध्यास के कार्य को हम अपने में ही अनुभव कर सकते हैं।
-विचार करने पर विविधता पूर्ण सृष्टि निवृत्त हो जाती है और हमें यह ज्ञात
-होता है कि ब्रह्म ही वह परम सत्य अधिष्ठान है; जिस पर प्रकृति और पुरुष की
-क्रीड़ा हो रही है। उदाहरणार्थ; कोई एक व्यक्ति सामान्यत शान्त प्रकृति का
-है। परन्तु यदाकदा उसके मन में प्रबल कामना का उदय होता है। उस कामना से
-तादात्म्य करने के फलस्वरूप वह व्यक्ति कामुक बनकर ऐसा निन्द्य कर्म करता
-है; जिसका उसे पश्चात्ताप होता है इस उदाहरण में; कामना; कामुक व्यक्ति;
-पश्चात्ताप इन सबका अस्तित्व उस व्यक्ति में ही निहित होता है। यद्यपि वे
-उसमें हैं; किन्तु वस्तुत वह उसमें नहीं होता क्योंकि; उनके बिना भी उस
-व्यक्ति का अस्तित्व बना रहता है। तथापि; उस कामना वृत्ति से तादात्म्य
-करके वह पश्चात्ताप के योग्य कर्मों का कर्ता बन जाता है। इसी प्रकार;
-आत्मा परिपूर्ण होने के कारण उसमें क्षेत्र या अनात्मा की संभावना रहती है।
-प्रकृति को व्यक्त कर उसके साथ तादात्म्य से वह जीवरूप पुरुष बन जाता है।
-यह पुरुष मिथ्या आसक्तियों के द्वारा अपने संसार को बनाये रखता है। इस
-स्थिति में स्वयं को मुक्त कर अपने पूर्ण स्वरूप का साक्षात्कार करने का
-यही उपाय है कि हम आत्मा और अनात्मा का प्रमाण पूर्वक विवेक करें और
-प्रकृति से विलग होकर उसके कार्यों के साक्षी बनकर रहें। विवेक द्वारा
-प्राप्त सम्यक् दर्शन को अगले श्लोक में बताते हैं
+॥13.27॥ क्षेत्र (प्रकृति) और क्षेत्रज्ञ (पुरुष) इन दोनों में ही स्वतन्त्र रूप से कोई एक ही तत्त्व इस चराचर जगत् का कारण नहीं है। इन दोनों के संयोग से जगत् उत्पन्न होता है परन्तु इन दोनों का संयोग वास्तविक नहीं; वरन् अन्योन्य धर्म अध्यासरूप है। अध्यास की प्रक्रिया में विद्यमान अधिष्ठान पर भ्रान्ति से किसी अन्य वस्तु की ही कल्पना की जाती है; जैसे स्तम्भ में प्रेत का अध्यास। इस प्रकार के अध्यास में; भ्रान्त व्यक्ति स्तम्भ में वस्तुत अविद्यमान प्रेत के रूप; गुण और क्रियाओं को देखता है। यह स्तम्भ पर प्रेत के धर्म का अध्यास है। इसी प्रकार; स्वयं अविद्यमान होते हुए भी जो प्रेत उस व्यक्ति को सद्रूप अर्थात् है इस रूप में प्रतीत हो रहा होता है; उसकी सत्ता वस्तुत स्तम्भ की ही होती है। यह है स्तम्भ के अस्तित्व के धर्म का प्रेत पर आरोप। गुणों के इस परस्पर अध्यास के कारण विचित्र बात यह होती है कि व्यक्ति को मिथ्या प्रेत तो दिखाई पड़ता है; परन्तु सत्य स्तम्भ नहीं मन की यह विचित्र युक्ति अध्यास कहलाती है। शुद्ध चैतन्य में क्षेत्र का सर्वथा अभाव है। क्षेत्र की अपनी न सत्ता है और न चेतनता। परन्तु; परस्पर विचित्र संयोग से इस चराचर जगत् की उत्पत्ति हुई प्रतीत होती है। इस अध्यास के कार्य को हम अपने में ही अनुभव कर सकते हैं। विचार करने पर विविधता पूर्ण सृष्टि निवृत्त हो जाती है और हमें यह ज्ञात होता है कि ब्रह्म ही वह परम सत्य अधिष्ठान है; जिस पर प्रकृति और पुरुष की क्रीड़ा हो रही है। उदाहरणार्थ; कोई एक व्यक्ति सामान्यत शान्त प्रकृति का है। परन्तु यदाकदा उसके मन में प्रबल कामना का उदय होता है। उस कामना से तादात्म्य करने के फलस्वरूप वह व्यक्ति कामुक बनकर ऐसा निन्द्य कर्म करता है; जिसका उसे पश्चात्ताप होता है इस उदाहरण में; कामना; कामुक व्यक्ति; पश्चात्ताप इन सबका अस्तित्व उस व्यक्ति में ही निहित होता है। यद्यपि वे उसमें हैं; किन्तु वस्तुत वह उसमें नहीं होता क्योंकि; उनके बिना भी उस व्यक्ति का अस्तित्व बना रहता है। तथापि; उस कामना वृत्ति से तादात्म्य करके वह पश्चात्ताप के योग्य कर्मों का कर्ता बन जाता है। इसी प्रकार; आत्मा परिपूर्ण होने के कारण उसमें क्षेत्र या अनात्मा की संभावना रहती है। प्रकृति को व्यक्त कर उसके साथ तादात्म्य से वह जीवरूप पुरुष बन जाता है। यह पुरुष मिथ्या आसक्तियों के द्वारा अपने संसार को बनाये रखता है। इस स्थिति में स्वयं को मुक्त कर अपने पूर्ण स्वरूप का साक्षात्कार करने का यही उपाय है कि हम आत्मा और अनात्मा का प्रमाण पूर्वक विवेक करें और प्रकृति से विलग होकर उसके कार्यों के साक्षी बनकर रहें। विवेक द्वारा प्राप्त सम्यक् दर्शन को अगले श्लोक में बताते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.27।। हे भरत श्रेष्ठ ! यावन्मात्र जो कुछ भी स्थावर जंगम (चराचर)
-वस्तु उत्पन्न होती है, उस सबको तुम क्षेत्र और क्षेत्रज्ञ के संयोग से
-उत्पन्न हुई जानो।।
+॥13.27॥ हे भरत श्रेष्ठ ! यावन्मात्र जो कुछ भी स्थावर जंगम (चराचर) वस्तु उत्पन्न होती है, उस सबको तुम क्षेत्र और क्षेत्रज्ञ के संयोग से उत्पन्न हुई जानो॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! जितने भी स्थावर-जंगम प्राणी उत्पन्न होते हैं, उन सबको तू क्षेत्र और क्षेत्रज्ञके संयोगसे ही उत्पन्न जान[१_२६]॥२६॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.27॥ हे भरतर्षभ, जो भी स्थावर यां चलने-फिरने वाले जीव उत्पन्न होते हैं, तुम उन्हें इस क्षेत्र (शरीर तथा उसके विकार आदि) और क्षेत्रज्ञ (आत्मा) के संयोग से ही उत्पन्न हुआ समझो ।
 </details>
 </details>
 

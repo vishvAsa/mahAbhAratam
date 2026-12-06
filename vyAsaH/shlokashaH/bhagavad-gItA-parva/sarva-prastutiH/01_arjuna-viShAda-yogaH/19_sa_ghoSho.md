@@ -16,7 +16,7 @@ title = "19 स घोषो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/01_arjuna-viShAda-yogaH/19_sa_ghoSho.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत्।  
 नभश्च पृथिवीं चैव तुमुलो व्यनुनादयन्॥1.19॥
@@ -33,6 +33,7 @@ title = "19 स घोषो"
 ॥1.11॥ धृतराष्ट्र उवाच। सञ्जय उवाच।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Dhrtarastra said - Sanjaya said
@@ -45,6 +46,7 @@ Dhrtarastra said - Sanjaya said
 अन्तरे विषण्णो ऽभवत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within.
@@ -55,6 +57,7 @@ Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own
 शङ्ख-भेरी-निनादैश् च विजयाभिशंसिनं घोषं चाकारयत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory.
@@ -66,6 +69,7 @@ Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared 
 श्रीमत्-पाञ्चजन्य-देवदत्तौ दिव्यौ शङ्खौ प्रदध्मतुः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta.
@@ -81,6 +85,7 @@ Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords
 ततो युधिष्ठिर-वृकोदरादयश् च स्वकीयान् शङ्खान् पृथक् पृथक् प्रदध्मुः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Then, both Yudhisthira and Bhima blew their respective conchs separately.
@@ -97,6 +102,7 @@ Then, both Yudhisthira and Bhima blew their respective conchs separately.
 स घोषो दुर्योधन-प्रमुखानां सर्वेषाम् एव भवत्-पुत्राणां हृदयानि बिभेद।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That tumult rent asunder the hearts of your sons, led by Duryodhana.
@@ -116,6 +122,7 @@ That tumult rent asunder the hearts of your sons, led by Duryodhana.
 अद्यैव नष्टं कुरूणां बलम् इति धार्त्तराष्ट्रा मेनिरे।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.'
@@ -131,6 +138,7 @@ The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.'
 एवं तद्-विजयाभिकाङ्क्षिणे धृतराष्ट्राय सञ्जयो ऽकथयत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 So said Sanjaya to Dhrtarastra who was longing for their victory.
@@ -152,6 +160,7 @@ So said Sanjaya to Dhrtarastra who was longing for their victory.
 युयुत्सून् यथावद् अवेक्षितुं तद्-ईक्षण-क्षमे स्थाने "रथं स्थापय" इत्य् अचोदयत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
@@ -162,6 +171,14 @@ Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battl
 <details><summary>Govindacharya</summary>
 
 The din rent the hearts of Dhṛitarāshtra's men, filled the earth below and the vault (above).
+
+(Sañjaya): "Duryodhana himself, witnessing the strength of the Pāṇḍavas under the auspices of Bhīma, and his own strength under Bhīshma, and then submitting to the notice of his master (Droṇa) the perfection of strength on Bhīma's side to win victory over him, and defect in his own strength against obtaining victory (over the opposite side), felt inwardly grieved. Bhīshma understanding this, sent up a lion's roar and blew his conch followed by a tumult of sounds emanating from (beating) drums, (blowing) conches, &c., as if indicative of (coming) success—in order to cheer up Duryodhana. On hearing this, Pārtha's[^gov_1_19_1] Charioteer, the Lord of all lords[^gov_1_19_2] (Ṣrī Kṛishṇa) and the rider in the chariot, viz., Pāndu's son (Arjuna), both posted in their majestic car—fit to conquer all the three[^gov_1_19_3] worlds with—sounded their respective conches, named the Blissful Pāñchajanya and Devadatta, which shook the three worlds. Then did Yudhishṭhira, Vṛikodara (Bhīma), &c., each blow his instrument. The uproar caused went cleaving into the hearts of Duryodhana and of thy other sons, and all. Dhṛitarāshtra's men thought: 'the Kuru army is as good as already destroyed.'!" Thus did Sañjaya narrat/ to Dhṛitarāshtra who was longing for his sons' success.
+
+[^gov_1_19_1]: Epithet of Arjuna, being a descendant of Pṛithu-Chakravarti.
+
+[^gov_1_19_2]: Sarveṣvareṣvaraḥ=The 97th name of Vishṇu. "Yatra devānām adhi-Deva āste," (Kaushītakī Brāhmaṇopanishat), "Tam daivatānām Paramañcha Daivatam" (Ṣvetāṣvatara: Up.)
+
+[^gov_1_19_3]: Bhūḥ, Bhuvaḥ, Svaḥ=the Earth, Intermediate Regions and Heaven; or the Terrene, Aërial and, Celestial plains.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -273,41 +290,41 @@ of Duryodhana being filled with grief is justified as per Bhashya,
 Slokas 12-19
 
 तस्य सञ्जनयन्हर्षं कुरुवृद्धः पितामहः ।  
-सिहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान् ।। 12 ॥  
+सिहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान् ॥ 12 ॥  
 
 For him (Tasya), in order to cause happiness (harsham sanjanayan) the valiant leader (prataapavaan) the elder among Kurus (kuru vruddhah) the Pitaamaha Bheeshma (pitaamahah) powerfully (ucchaih) roaring like a lion (simha naadam vinadya) blew his conch (shankham dadhmuh).
 
 ततः शङ्खाश्च  
 भेर्यश्च पणवानकगोमुखाः ।  
-सहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत् ।। 13 ॥  
+सहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत् ॥ 13 ॥  
 
 Thereafter (Tatah), conches (shankhaah), drums, small drums and kettle drums, (bheryah), small instruments and horns (panavaanaka gomukhaah) were sounded (abhya hanyanta), immediately and simultaneously (sahasaa eva); that sound (sa shabdah) created a tumultuous atmosphere there (tumulo abhavat).
 
 ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ ।  
 माधवः पाण्डवश्चै  
 व दिव्य  
-ौ शङ्खौ प्रदध्मतुः ।। 14 ॥  
+ौ शङ्खौ प्रदध्मतुः ॥ 14 ॥  
 
 Page 9 of 26 [[P10]] Then (Tatah), the great chariot (mahati syandane), which was yoked by white horses (shvetaih hayaih yukte), situated there (sthitou), Krishna and Arjuna (maadhavah paandavah cha eva), blew their conches powerfully (divyou shankhou pradadhmatuh).
 
 पाञ्चजन्यं हृषीकेशो देवदत्तं धनञ्जयः ।  
-पौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः ।। 15 ॥  
+पौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः ॥ 15 ॥  
 
 Krishna (Hrusheekeshah) blew the conch Paanchajanya (paanchajanyam), Arjuna (dhananjayah) blew the Devadatta (devadattam), the one who was known for fearful acts (bheema karmaa) Bheema (vrukodarah) blew the Paundra (paundram), the huge conch (mahaa shankham).
 
 अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः ।  
 नकुलः सहदेवश्च  
-सुघोषमणिपुष्पकौ ।। 16 ॥  
+सुघोषमणिपुष्पकौ ॥ 16 ॥  
 काश्यश्च  
 परमेष्वासः शिखण्डी च महारथः ।  
 धृष्टद्युम्न  
 ो विराटश्च  
 सात्यकिश्च  
-ापराजितः ।। 17 ॥ द्रु  
+ापराजितः ॥ 17 ॥ द्रु  
 पदो द्रौपदेयाश्च  
 सर्वशः पृथिवीपते ।  
 सौभद्रश्च  
-महाबाहुः शङ्खान्दध्मुः पृथक् पृथक् ।। 18 ॥  
+महाबाहुः शङ्खान्दध्मुः पृथक् पृथक् ॥ 18 ॥  
 
 Kunti's son (Kuntee putrah) King Yudhishthira (raajaa yudhishtirah) blew the conch Ananta Vijaya (no end to its victories) (Ananta vijayam), Nakula and Sahadeva (nakulah sahadevah cha) blew the Sughosha and Manipushpaka respectively (sughosha manipushpakou). Kaashi king with the great bow (Kaashyah cha parameshvaasah), Mahaaratha Shikhandi (mahaarathaah shikhandi cha), Drushtadyumna (drushtadyumno), Viraata (viraatah cha), Saatyaki, who can never be defeated (saatyaki cha aparaajitah), Drupada (drupadah), sons of Draupadi (droupadeyaah cha), son of Subhadra, Abhimanyu, the valiant one (mahaa baahuh soubhadrah), blew their conches (shankhaan dadhmuh) one after the other (pruthak pruthak). Page 10 of 26
 
@@ -315,7 +332,7 @@ Kunti's son (Kuntee putrah) King Yudhishthira (raajaa yudhishtirah) blew the con
 दारयत् ।  
 नभश्च  
 पृथिवीं चैव तुमुलो व्य  
-नुनादयन् ।। 19 ॥  
+नुनादयन् ॥ 19 ॥  
 
 All the sounds (Sa ghoshah) sounded one after another, pierced through (vyadaarayat) the hearts (hrudayaani) of the sons of Dhritaraashtra (dhaartaraashtraanaam). These sounds (tumulo) booming and echoing filled (vyanunaadayan) the entire sky and earth (nabhah cha pruthiveem cha eva).
 
@@ -383,19 +400,19 @@ Slokas 20-23
 
 अथ  
 वस्थितान्दृष्ट्वा धार्तराष्ट्रान्कपिध्वजः ।  
-प्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः ।। 20 ॥  
+प्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः ॥ 20 ॥  
 हृषीकेशं तदा वाक्यमिदमाह महीपते ।  
 
 Then (Atha) O King (maheepathe), seeing (drushtvaa) the sons of Dhrutaraashtra (dhaartaraashtraan) positioned in various vyooha formations (vyavastitaan), Kapi dhvaja (kapi dhvaja) Arjuna (paandavah), when the war was about to start (shastra sampaate pravrutte tadaa), lifted his bow high (dhanuh udyamya) told these words (idam vaakyam aaha) to Hrusheekesha (hrusheekesham) -
 
 अर्जुन उवाच  
-सेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ।। 21 ॥  
+सेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ॥ 21 ॥  
 यावदेतान् निरीक्षेऽहं योद्धुकामानवस्थितान् ।  
 कैर्मया सह योद्धव्य  
-मस्मिन्रणसमुद्यमे ।। 22 ॥  
+मस्मिन्रणसमुद्यमे ॥ 22 ॥  
 योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः ।  
 धार्तराष्ट्रस्  
-य दुर्बुद्धेः युद्धे प्रियचिकीर्षवः ।। 23 ॥  
+य दुर्बुद्धेः युद्धे प्रियचिकीर्षवः ॥ 23 ॥  
 
 Arjuna said - O Achyuta (Achyuta), those who are desirous of fighting and assembled here (yoddhu kaamaan avasthitaan), as long as I see all of them (etaan yaavat aham nireekshe), position my chariot (ratham sthaapaya) between the two armies (ubhayoh senayoh madhye). Page 13 of 26 [[P14]] Arranged here in this battlefield (asmin rama samudyame) with whom I have to fight on this occasion of war (kaih sah mayaa yoddhavyam). Those who are wanting to fight (yotsyamaanaan) and assembled here (ya ete atra samaagataah) those who have come to please in this war (yuddhe priya chikeershavah) to the evil minded Duryodhana (durbuddheh dhaartaraashtrasya), I want to know them (taan aham avekshe).
 
@@ -468,9 +485,9 @@ Page 15 of 26
 SriKrishna who is सर्वप्रशासिता as said ‘प्रशासितारं सर्वेषां अणीयांसम् अणीयसाम्’ became a नियोज्य.  
 सञ्जय उवाच  
 एवमुक्तो हृषीकेशो गुडाकेशेन भारत ।  
-सेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम् ।। 24 ॥  
+सेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम् ॥ 24 ॥  
 भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम् ।  
-उवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ।। 25 ॥  
+उवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ॥ 25 ॥  
 
 Sanjaya said - O King, having been told thus by Arjuna (gudaakeshena evam uktah) Hrusheekesha (hrusheekeshah) positioned the great chariot (rathottamam sthaapayitvaa) in between the two armies (senayoh ubhayoh madhye) in a proper place where he can see (sarveshaam cha maheekshitaam) all the kings there, including Bheeshma, Drona, etc. (bheeshma drona pramukhatah) and said (uvaacha) - O Arjuna (paartha), see (pashya) these (etaan) the assembled Kurus (samavetaan kuroon).
 
@@ -507,25 +524,25 @@ pierced (हृदयविदारण) etc. That is indicated in Bhashya as �
 Sanjaya also does not want to directly give his opinion to the King but says indirectly ‘this is the state of your sons with respect to winning’ – hinting that they have already lost the war. Slokas 26 to 47
 
 तत्रापश्यत्स्थितान्पार्थः पितॄनथ पितामहान् ।  
-आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा ।। 26 ॥  
+आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा ॥ 26 ॥  
 श्वशुरान्सुहृदश्चै  
 व सेनयोरुभयोरपि ।  
-तान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान् ।। 27 ॥  
+तान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान् ॥ 27 ॥  
 कृपया परयाविष्टो विषीदन्निदमब्रवीत् ।  
 
 Page 17 of 26 [[P18]] There (tatra) Arjuna saw (paarthah apashyat) stationed in both the armies (senayoh ubhayoh api sthitaan) fathers and grand fathers (pitrun atha pitaa mahaan), teachers (aachaaryaan), uncles and brothers (maatulaan bhraatrun), sons and grandsons (putraan poutraan) and friends (tathaa sakheen), fathers-in-law (shvashuraan) and well wishers (suhradah cha eva). Having seen (sameekshya) all the relations assembled there (avasthitaan taan sarvaan bandhoon), being completely filled with deep compassion (parayaa krupayaa aavishtah), Arjuna (sah kounteyah) with deep despair (visheedan) started to say (abraveet).
 
 अर्जुन उवाच  
-दृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ।। 28 ॥  
+दृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ॥ 28 ॥  
 सीदन्ति मम गात्राणि मुखं च परिशुष्यति ।  
 वेपथुश्च  
-शरीरे मे रोमहर्षश्च जायते ।। 29 ॥  
+शरीरे मे रोमहर्षश्च जायते ॥ 29 ॥  
 
 Arjuna said - O Krishna (krishna), after seeing my kinsmen (iyam sva janam drushtvaa), who have come eager for fighting (yuyutsum), my limbs are weakened (mama gaatraani seedanti). My mouth (mukham) is completely dried, parched (cha parishushyati). My body (me shareere) trembles (vepathuh cha jaayate), my hairs stand horripilated (romaharshah cha jaayate).
 
 गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्य  
 ते ।  
-न च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ।। 30 ॥  
+न च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ॥ 30 ॥  
 
 The famous Gaandeeva bow (Gaandeevam) slips (sramsate) from my hand (hastaat). My skin (Tvak) is also (cha eva) burning (paridahyate). I am not able (na shaknomi) to stand anymore (avasthaatum). My mind (Me manah) is reeling, confused (bhramateeva cha).
 
@@ -533,19 +550,19 @@ The famous Gaandeeva bow (Gaandeevam) slips (sramsate) from my hand (hastaat). M
 
 Page 18 of 26
 
-[[P19]] न च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ।। 31 ॥  
+[[P19]] न च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ॥ 31 ॥  
 
 O Krishna (Keshava), and I am seeing (cha pashyaami) inauspicious omens (vipareetaani nimittaani). In this war (Aahave), by killing these kinsmen (svajanam hatvaa) I don't see any good (shreyah na anupashyaami).
 
 न काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च । िं  
-क नो राज्येन गोविन्द किं भोगैर्जीवितेन वा ।। 32 ॥  
+क नो राज्येन गोविन्द किं भोगैर्जीवितेन वा ॥ 32 ॥  
 
 O Krishna, (krishna), I don't desire (na kaankshe) any victory (vijayam). I don't want the empire (na cha raajyam) nor any pleasure (sukhaani cha). O Govinda (Govinda), what do we do with all this kingdom (nah raajyena kim)? What do we do with these pleasures (bhogaih) or with living itself (jeevitena vaa kim)?
 
 येषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च ।  
-त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च ।। 33 ॥  
+त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च ॥ 33 ॥  
 आचार्याः पितरः पुत्रास्तथैव च पितामहाः ।  
-मातुलाः श्वशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा ।। 34 ॥  
+मातुलाः श्वशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा ॥ 34 ॥  
 
 Those who say they desire (Yeshaam nah kaankshitam) the wealth (arthe), the empire (raajyam), pleasures (bhogaah sukhaani), are assembled in this war (yuddhe avasthitaah); these teachers (ta ima aachaaryaah), fathers (pitarah), sons (putraah), and grand fathers (tathaa cha pitaamahaah), and uncles (cha maatulaah), fathers-in-law (shvashuraah), grandsons (poutraah), brothers-in-law (shyaalaah), and other kinsmen (tathaa sambandhinah) - ready to give up their praanaas (praanaan tyaktvaa) and money (dhanaani cha).
 
@@ -553,41 +570,41 @@ Those who say they desire (Yeshaam nah kaankshitam) the wealth (arthe), the empi
 
 Page 19 of 26
 
-[[P20]] अपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते ।। 35 ॥  
+[[P20]] अपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते ॥ 35 ॥  
 
 O Krishna, (Madhusoodhana), even if I get killed (ghnato api), I do not desire to kill them (etaan hantum na icchaami), even for the sake (hetoh api) of the three worlds (trai lokya raajyasya). What to say of (kim nu) ordinary earth (maheem krute).
 
 निहत्य धार्तराष्ट्रान्नः का प्रीतिः स्याज्जनार्दन ।  
-पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः ।। 36 ॥  
+पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः ॥ 36 ॥  
 
 O Krishna, (Janaardana), if we kill all Dhritaraashtra's sons (nihatya dhaartaraashtraan), what joy will we get (nah kaa preetih syaat)? Killing these (etaan hatvaa) who are fit for killing (aatataayinah), we will accrue (asmaan aashrayet) only a lot of sin (paapam eva).
 
 तस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान्स्वबान्धवान् । स्  
-वजनं हि कथं हत्वा सुखिनः स्याम माधव ।। 37 ॥  
+वजनं हि कथं हत्वा सुखिनः स्याम माधव ॥ 37 ॥  
 
 Therefore, (Tasmaat), we don't deserve to kill them (hantum vayam na arhaah), our own kin (sva baandhavaan), the sons of Dhritaraashtra (dhaartaraashtraan). O Krishna, (Maadhava), killing our own people (svajanam hatvaa), how can we be happy (katham sukhinah syaamah)?
 
 यद्यप्येते न पश्यन्ति लोभोपहतचेतसः ।  
 कुलक्षयकृतं दोषं मित्रद्र  
-ोहे च पातकम् ।। 38 ॥  
+ोहे च पातकम् ॥ 38 ॥  
 कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम् ।  
-कुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन ।। 39 ॥  
+कुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन ॥ 39 ॥  
 
 O Krishna, (Janaardana), if they, our opponents (yadi api ete), all overpowered by greed (lobha upahata chetasah), do not see (na pashyanti) the big sins like (paatakam), destruction of a clan Page 20 of 26 [[P21]] (kula kshaya krutam dosham) and treachery to friends (mitra drohe cha); how can we (asmaabhih), who see the dosha (prapashyadbhih) from this sin (asmaat paapaat) of destroying a clan (kula kshaya krutam dosham) not know to return away (nivartitum katham na jnyeyam)?
 
 कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः ।  
-धर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ।। 40 ॥  
+धर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ॥ 40 ॥  
 
 If the clan gets destroyed (kula kshaye), the ancient traditions of the clan (sanaatanaah kula dharmaah) will get completely ruined (pranashyanti). If the dharma gets destroyed (dharme nashte), lawlessness sets (adharmah abhibhavatyuta) into the entire clan (krutsnam kulam).
 
 अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः ।  
-स्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः ।। 41 ॥  
+स्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः ॥ 41 ॥  
 
 O Krishna, (krishna), when lawlessness sets in (adharma abhibhavaat), the women of the clan (kula striyah) become corrupt (pradushyanti). O Krishna, (Vaarshneya), with women becoming corrupt (streeshu dushtaashu), there will be (jaayate) an admixture of classes (varna sankarah).
 
 सङ्करो नरकायैव कुलᲩानां कुलस्य च ।  
 पतन्ति पितरो ह्ये  
-षां लुप्तपिण्डोदकक्रियाः ।। 42 ॥  
+षां लुप्तपिण्डोदकक्रियाः ॥ 42 ॥  
 
 Once there is varna saankarya (sankarah) the clan (kula) and those who destroy the clan (kulaghnaanaam cha) will only get naraka (narakaaya eva). Their forefathers (eshaam pitarah) will not get (lupta) ritual offerings like food and water (pinda udaka kriyaah), and will also fall, degraded (patanti hi).
 
@@ -595,23 +612,23 @@ Once there is varna saankarya (sankarah) the clan (kula) and those who destroy t
 
 Page 21 of 26
 
-[[P22]] उत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ।। 43 ॥  
+[[P22]] उत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ॥ 43 ॥  
 
 With such sins of admixture of classes (varna sankara kaarakaih) committed by the destroyers of the clan (kulaghnaanaam etaih), the eternal (shaashvataah) jaati dharmaas (jaati dharmaah) and the ancient traditions of the clan (kula dharmaah cha) will get destroyed (utsaadyante).
 
 उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन ।  
-नरकेऽनियतं वासो भवतीत्यनुशुश्रुम ।। 44 ॥  
+नरकेऽनियतं वासो भवतीत्यनुशुश्रुम ॥ 44 ॥  
 
 O Krishna (Janaardana), when the laws of the clan (kula dharmaanaam) are destroyed (utsanna), for the humans (manushyaanaam), they will forever reside (niyatam vaasah bhavati) in naraka (narake); this is what we have heard (iti anushushruma).
 
 अहो बत महत्पापं कर्तुं व्य  
 वसिता वयम् ।  
-यद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ।। 45 ॥  
+यद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ॥ 45 ॥  
 
 What a great calamity, alas! (Aho bata). We are about to commit (kartum vyavasitaah) a great sin (mahat paapam), because of the greed (yat lobhena) for royal happiness and sovereignity (raajya sukha); we are about to kill (hantum udyataah) our own kinsmen (sva janam).
 
 यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः ।  
-धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ।। 46 ॥  
+धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ॥ 46 ॥  
 
 I am not going to offer any resistance (aprateekaaram), I am unarmed (ashastram), if (yadi) the sons of Dhrutaraashtra (dhaartaraashtraah), with arms in their hands (shastra paanayah), kill me in the war (rane maam hanyuh), that itself I think is better for me (tat me kshemataram bhavet).
 
@@ -619,7 +636,7 @@ Page 22 of 26
 
 [[P23]] सञ्जय उवाच  
 एवमुक्त्वार्जुनः संख्ये रथोपस्थ उपाविशत् ।  
-विसृज्य सशरं चापं शोकसंविग्नमानसः ।। 47 ॥  
+विसृज्य सशरं चापं शोकसंविग्नमानसः ॥ 47 ॥  
 
 Sanjaya said - Telling all this (evam uktvaa) completely moved by grief (shoka samvigna maanasah) Arjuna (arjunah) in the war (sankhye), threw aside his bows and arrows (sa sharam chaapam visrujya), sat (upaavishat) below his seat in the chariot (rathopastha).
 
@@ -743,6 +760,11 @@ and tells him the answer and they agree and come back. Yajnavalkya says this is 
 
 Page 26 of 26
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+That blaring sound of the Sankha-s reverberating through the earth and the sky, tore apart the hearts of all the hundred sons of DhRutharaashtra (all the hundred sons of DhRutharaashtra and GaanDhaari – the Kaurava-s are destined to die in the hands of Bhiima in this Kurukshethra war).
+</details>
 </details>
 
 </div>
@@ -751,15 +773,15 @@ Page 26 of 26
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
+
+<details><summary>शङ्करः</summary>
 
 1.19 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.19 Sri Sankaracharya did not comment on this sloka. The commentary
-starts from 2.10.
+1.19 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
@@ -769,13 +791,8 @@ starts from 2.10.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥1.19॥ तैस्तै राजभिः शङ्खानापूरयद्भिरापादितो महान् घोषस्तुमुलो ऽतिभैर् अवो
-न भश् चान्तरिक्षं पृथिवीं च भुवनं लोक-त्रयं सर्वम् एव विशेषेणानुक्रमेण
-नादयन्नाद-युक्तं कुर्वन् धार्तराष्ट्राणां दुर्योधनादीनां
-हृदयान्य् अन्तःकरणानि व्यदारयद्-विदारितवान्।  
-युज्यते हि
-तत्-प्रेरित-शङ्ख-घोष-श्रवणान्त्रैलोक्याक्रोशे तम् उपशृण्वतां तेषां हृदयेषु
-दोधूयमानत्वम्।  
+॥1.19॥ तैस्तै राजभिः शङ्खानापूरयद्भिरापादितो महान् घोषस्तुमुलो ऽतिभैर् अवो न भश् चान्तरिक्षं पृथिवीं च भुवनं लोक-त्रयं सर्वम् एव विशेषेणानुक्रमेण नादयन्नाद-युक्तं कुर्वन् धार्तराष्ट्राणां दुर्योधनादीनां हृदयान्य् अन्तःकरणानि व्यदारयद्-विदारितवान्।  
+युज्यते हि तत्-प्रेरित-शङ्ख-घोष-श्रवणान्त्रैलोक्याक्रोशे तम् उपशृण्वतां तेषां हृदयेषु दोधूयमानत्वम्।  
 तद् आह **स घोष इति।  
 **
 </details>
@@ -788,24 +805,16 @@ starts from 2.10.
 
 <details><summary>धनपतिः</summary>
 
-॥1.19॥ दुर्योधनादीनां त्वदीयानां शङ्खादि-शब्दैः परेषां भयं नोत्पन्नं
-तेषां तु तैस्त्वदीयानां अत्यन्तं तद् उत्पन्नमित्याशयेनाह **स** **घोष
-इति।** तुम् उलः तीव्रः शब्दः धार्तराष्ट्राणां हृदयानि
-व्यदारयद्-विदारण-तुल्यां व्यथा-मजनयत्।  
-युक्तं चैतदित्याशयेनाह **नभ इति।**
-न भश् च पृथिवीं चैव व्यनुनादयन्प्रतिशब्देनापूरयन्।
+॥1.19॥ दुर्योधनादीनां त्वदीयानां शङ्खादि-शब्दैः परेषां भयं नोत्पन्नं तेषां तु तैस्त्वदीयानां अत्यन्तं तद् उत्पन्नमित्याशयेनाह **स** **घोष इति।** तुम् उलः तीव्रः शब्दः धार्तराष्ट्राणां हृदयानि व्यदारयद्-विदारण-तुल्यां व्यथा-मजनयत्।  
+युक्तं चैतदित्याशयेनाह **नभ इति।** न भश् च पृथिवीं चैव व्यनुनादयन्प्रतिशब्देनापूरयन्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥1.19॥ धार्तराष्ट्राणां सैन्ये शङ्खादिध्व-निरतितुमुलो ऽपि न पाण्डावानां
-क्षोभको ऽभूत् पाण्डवानां सैन्ये जातस् तु स शङ्ख-घोषो धार्तराष्ट्राणां
-धृतराष्ट्रस्य तव संबन्धिनां सर्वेषां  
-भीष्मद्रोणादीनाम् अपि हृदयानि
-व्यदारयत्।  
+॥1.19॥ धार्तराष्ट्राणां सैन्ये शङ्खादिध्व-निरतितुमुलो ऽपि न पाण्डावानां क्षोभको ऽभूत् पाण्डवानां सैन्ये जातस् तु स शङ्ख-घोषो धार्तराष्ट्राणां धृतराष्ट्रस्य तव संबन्धिनां सर्वेषां  
+भीष्मद्रोणादीनाम् अपि हृदयानि व्यदारयत्।  
 हृदय-विदारण-तुल्यां व्यथां जनितवानित्यर्थः।  
-यतस् तुमुलस् तीव्रः।
-नभश् च पृथिवीं च प्रतिध्वनिभिरापूरयन्।
+यतस् तुमुलस् तीव्रः। नभश् च पृथिवीं च प्रतिध्वनिभिरापूरयन्।
 </details>
 
 <details><summary>रामरायः - १९</summary>
@@ -830,6 +839,29 @@ That tumultuous sound rent the hearts of (the people) of Dhritarâshtra's party,
 पूरयन्सन् धार्तराष्ट्राणां हृदयानि व्यदारयत् व्यभिनद् इत्यर्थः ।  
 तदानीमर्जुनो भगवन्तं प्रति किंचिद् विज्ञापनं कृतवानित्याह— अथेति सार्धेन श्लोकेन ।
 </details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+स कोषो तार्दराष्ट्राणाम् ह्रुदयाऩि व्यदारयत् ।  
+नबच्च प्रुदिवींसैव तुमुलो व्यऩुऩादयऩ् ॥ १९ ॥
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+स घोष इति। भगवत्पाञ्चजन्यघोषस्तदनुप्राणितोऽर्जुनादिशङ्खघोषश्चेत्यर्थः। धार्तराष्ट्राणामिति। धृतराष्ट्रसंबन्धिनां दुर्योधनभीष्मद्रोणादीनां सर्वेषामपीत्यर्थः। ऽतस्येदम्ऽ इति संबन्धसामान्येऽप्रत्ययः। हृदयानि मनांसि वक्षांसि च। ऽहृदयं चित्तवक्षसोःऽ इति निघण्टुः। व्यदारयत् विभेद। तत्र मनोविदारणं नाम ज्ञानेच्छाकृतिधैर्योत्साहादिमनोधर्मनाशनम्। वक्षोविदारणं तु भयप्रयुक्तो महाविपत्तिग्वनुभूयमानो गर्भनिर्भेदः। एवमुभयविधहृदयविदारणोक्त्या धार्तराष्ट्रा निहता एव जाता इत्युक्तं भवति। तदेतद्गवानेव वक्ष्यति—ऽमयैवैते निहताः पूर्वमेव निमित्तमात्रं भव सव्यसाचिन्ऽ इति। पूर्वमेव शङ्खवादनकाल एवेत्यर्थः। अत्र घोषो हृदयानि व्यदारयदित्यनेन भगवतः सत्यप्रतिज्ञत्वं सूचितम्। स्वयमयोद्यैव पाण्डवयुद्धं निर्वर्तयिष्यामीति हि भगवता प्रतिज्ञातम्; तथैव च कृतम्। पाञ्चजन्यघोष एव धार्तराष्ट्राञ्जघान, न तु भगवानिति। ऽततः शङ्खाश्च भेर्यश्चऽ इति श्लोके धार्तराष्ट्रशङ्खनादोऽपि तुमुलत्वेनोक्तः, तथैवयमपि तुमुल इति भ्रमं निराकरोति—नभश्च पृथिवीं चैव व्यनुनादयन्निति। वीत्युपसर्गः पृथक्करणवाची। भूमिमाकाशं च विभिद्यानुनादं कुर्वन्नित्यर्थः। पृथिवीं चैवेत्येवकारेण पृथिव्याकाशौ विदारयतो धार्तराष्ट्रविदारणे को वा भार इति दर्शितम्।  
+यथैवं शङ्खनादेनैव धार्तराष्ट्रा निर्भिन्नाः तथैव नष्टं मत्कुलम्,
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+धृतराष्ट्रस्य अपत्यानि पुमांसः धार्त्तराष्ट्राः तेषां धार्त्तराष्ट्राणां दुर्याएधनादीनां हृदयानि व्यदारयत् विदारितवान् । कथंभूतः घोषः । तुमुलः संकुलः । पुनः कथंभूतः घोषः । नभः आकाशं चेत्यपरं पृथिवीं व्यनुनादयन् व्यनुनादयतीति व्यनुनादयन् । व्यनुनादयति प्रतिध्वनिभिः आपूरयति ।  
+हे अच्युत हे कृष्ण ! अहं यावत् साकल्येन एतान् पुरोवर्तिनः वीरान् निरीक्षे अवलोकयामि तावत्कालपर्यंतं त्वं उभयोः द्वयोः सेनयोः मध्ये मध्यभागे मे मम रथं स्यंदनं स्थापय । कथंभूतान् वीरान् । योद्धुकामान् योद्धुं कामो इच्छा येषां ते योद्धुकामाः तान् । पुनः कथंभूतान् वीरान् । अवस्थितान् स्थितान्। हे भगवन् ! अस्मिन्
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+तस्य शङ्खनादस्य धार्तराष्ट्रान्प्रति जयभयजनकत्वमाह- स घोष इति । स तुमुलो घोरः पाण्डवसेनापतीनां शङ्खादिजनितो घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत् । किं कुर्वन् ? नभ आकाशं पृथिवीं च व्यनुनादयन् प्रतिशब्दयुक्तं कारयन् ।
+</details>
 </details>
 </details>
 
@@ -840,19 +872,29 @@ That tumultuous sound rent the hearts of (the people) of Dhritarâshtra's party,
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥1.19॥ Sri Madhvacharya did not comment on this sloka. The commentary
-starts from 2.11.
+॥1.19॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥1.19॥ Sri Jayatirtha did not comment on this sloka. The commentary
-starts from 2.11.
+॥1.19॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
 </details>
 
 <details><summary>Subba Rau</summary>
 
 That tumultuous uproar rent the hearts of the sons of Dhritarashtra, resounding through earth and sky.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+अक्षरार्थस्तु– सः सर्वत्र प्रसृतः । व्यनुनादयन् प्रतिध्वनिभिरापूरयन् ॥ १९ ॥
+
+अथ व्यवस्थितान् दृष्ट्वा धार्तराष्ट्रान् कपिध्वजः ।
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+नभः पृथिवीं व्यनुनादयन् प्रतिध्वनिभिरापूरयन्। सः शब्दः धार्तराष्ट्राणां त्वत्पुत्राणां हृदयानि विदारितवान्। अथार्जुनो हरिं विज्ञापयामासेत्याह- अथेति चतुर्भिः॥
 </details>
 </details>
 
@@ -885,21 +927,12 @@ That tumultuous uproar rent the hearts of the sons of Dhritarashtra, resounding 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥1.15 1.19॥ ततो युधिष्ठिरभीमादयश्च पृथक्पृथक् शङ्खान् दध्मुः। स घोषः
-दुर्योधनादिहृदयानि बिभेद।
+॥1.15 1.19॥ ततो युधिष्ठिरभीमादयश्च पृथक्पृथक् शङ्खान् दध्मुः। स घोषः दुर्योधनादिहृदयानि बिभेद।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥1.19॥ स शङ्खध्वनिस्तावकानां भयमुत्पादयामासेत्याह स इति। स
-पूर्वोक्तपाञ्चजन्यादिजन्मा घोषः शब्दः धार्तराष्ट्राणां हृदयानि विशेषेण
-दारितवान्। नभः आकाशं पृथिवीं विशेषेण अनुनादयन् प्रतिध्वनयन् तथा कृतवान्।
-चकारद्वयेन नभः पृथिवीं व्यदारयदिति ज्ञापितम्। नभोविदारणं लोकोक्तिः।
-पृथिवीविदारणं तु स्पष्टम् विद्युन्महाशब्देन कूपादिविदारणस्य दर्शनात्।
-कीदृशः सः तुमुलो महान्। नभश्च पृथिवीं च अनुनादयन् तुमुलो भूत्वा स घोषः
-धार्तराष्ट्रानां हृदयानि व्यदारयदिति वा। उत्साहभङ्गेन हदये भयं
-जनयामासेत्यर्थः। एवं पाण्डवानां धर्मिष्ठत्वभक्तत्वयोर्बोधनार्थमष्टादशभिः
-सङ्गतिरुक्ता।
+॥1.19॥ स शङ्खध्वनिस्तावकानां भयमुत्पादयामासेत्याह स इति। स पूर्वोक्तपाञ्चजन्यादिजन्मा घोषः शब्दः धार्तराष्ट्राणां हृदयानि विशेषेण दारितवान्। नभः आकाशं पृथिवीं विशेषेण अनुनादयन् प्रतिध्वनयन् तथा कृतवान्। चकारद्वयेन नभः पृथिवीं व्यदारयदिति ज्ञापितम्। नभोविदारणं लोकोक्तिः। पृथिवीविदारणं तु स्पष्टम् विद्युन्महाशब्देन कूपादिविदारणस्य दर्शनात्। कीदृशः सः तुमुलो महान्। नभश्च पृथिवीं च अनुनादयन् तुमुलो भूत्वा स घोषः धार्तराष्ट्रानां हृदयानि व्यदारयदिति वा। उत्साहभङ्गेन हदये भयं जनयामासेत्यर्थः। एवं पाण्डवानां धर्मिष्ठत्वभक्तत्वयोर्बोधनार्थमष्टादशभिः सङ्गतिरुक्ता।
 </details>
 </details>
 
@@ -909,10 +942,94 @@ That tumultuous uproar rent the hearts of the sons of Dhritarashtra, resounding 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-**॥1.19॥** स च शङ्खानां नादस्त्वदीयानां महाभयं जनयामासेत्याह **स
-घोष इति।** धार्तराष्ट्राणां त्वदीयानां हृदयानि विदारितवान्। किं
-कुर्वन्। नभश्च पृथिवीं चैव तुमुलो व्यनुनादयन्।  
+**॥1.19॥** स च शङ्खानां नादस्त्वदीयानां महाभयं जनयामासेत्याह **स घोष इति।** धार्तराष्ट्राणां त्वदीयानां हृदयानि विदारितवान्। किं कुर्वन्। नभश्च पृथिवीं चैव तुमुलो व्यनुनादयन्।  
   
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/19_sa_ghoSho.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+स इति । पाण्डवैः कृतः शङ्ख-नादो धार्तराष्ट्राणां भीष्मादीनां सर्वेषां हृण्डयाणि व्यदारयत् । तद्-विदारण-तुल्यां पीडाम् अजनयद् इत्य् अर्थः । तुमुलो ऽतितीव्रः अभ्यनुनादयन् प्रतिध्वनिभिः प्”र्यन्न् इत्य् अर्थः । धार्तराष्ट्रैः कृतस् तु शङ्खादिनादस् तुमुलो ऽपि तेषां किञ्चिद् अपि क्षोभं नाजनयत् तथानुक्तेर् इति बोध्यम् ॥१९॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/01_arjuna-viShAda-yogaH/19_sa_ghoSho.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+धार्तराष्ट्राणामन्यद्धयं सूचयति-स घोष इति । स पाण्डवसैन्ये वीरकृतशङ्खघोषो धार्तराष्ट्राणां तव ये वीरास्तेषां सर्वेषां हृदयानि व्यदारयत् हृदयविदारणतुल्यां पीडामजनयत् । किं कुर्वन् नभश्च पृथिवीं च व्यनुनादयन् प्रतिध्वनिनाऽऽपूरयन् । यतस्तुमुलोऽतितीव्रः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत् । नभश् च पृथिवीं चैव तुमुलो व्यनुनादयत् ॥
+
+यथोक्तशङ्खघोषस् तुमुलो दुर्योधनादीनां हृदयान्य् अभिनद् भिन्नवान् । यतो नभश् च पृथिवीं चैव सकलम् इव व्यनुनादयत् प्रतिशब्द्दयुक्तम् अकारयत् व्यनुनदनं प्रयुक्तवान् । व्यनुनादयद् इत्य् अत्र व्यत्यये ऽनाडभावः । इहस्थानम् अपदानां निर्वचनं ग्रन्थगौरवभयान् न कृतम् । येषां च शब्दानाम् इह लक्षणानुगमो न दृश्यते तेषां विरोधो नोद्भावनीयः । यतः परमर्षिणा द्वैपायनेनैवोक्तम् अलङ्कृतं शुभैः शब्दैर् इति । अतस् तद् आगमाद् एवावगम्यते शुभशब्दत्वे व्याकरणानां बहुत्वे च कथं पाणिनीयेन केवलेन विरोध उद्भावयितुं युक्तः । इतिहासादीनां वैदिकार्थप्रतिपादनाच् छन्दस्तुल्यत्वम् । तथा चानेनैवोक्तम् इदं हि देवसम्मितम् पवित्रम् इदम् उत्तमम् इति कार्ष्णवेदम् इदं पुण्यम् इति । तथा अन्यत्रापि चोक्तम्
+
+१. याचाल्यश्च २. पृथक् ३. धातराष्ट्राणां ४. व्यदारयन् ५. पृथिवी ६. क्षयथोक्त^ ७. हृदयान्यभिनद्भिन्न ८. पृथिवी चैव ९. व्यनुनदनः प्रयुक्तवानिवेति व्यत्ययेनानुभावः १०. इहधनाम^ ११. ग्रथ^ १२. ब्रुभैः शब्दैरितिस्तदागमादेवावगते १३. विरोधरुद्भावयितु युक्त १४. इतिहासादानां वेदिकार्थ^ १५. चानेनेवोक्तम् १६. वेदेसामितं १७. कार्क्ष्मवेदमि^
+
+वेदाभेदं भारतस्यावलोक्य व्यासो वाक्यैर् अश्विनोः स्तोत्रम् आदौ । सम्यक्कृत्वा वैदिकैर् लक्षणोक्तीर् भूयो भूयस् ताः करिष्यत्य् अत्र शेषाः ॥ १९ ॥
+
+अन्यद् अपि कार्यान्तरम् उपक्षिपन्न् आह
+</details>
+
+<details><summary>गोपालानन्दः</summary>
+
+तैः कृतः शङ्खनादो दुर्योधनसैन्ये भयजनकोऽभूदित्याह. स इति. स घोषो धार्तराष्ट्राणाम् - तावकानाम्. हृदयानि - मनांसि. व्यदारयत् - मनःक्षोभजनकोऽभूदिति भावः. किं कुर्वन्. नभश्च पृथिवीं च व्यनुनादयन् - प्रतिशब्दैः व्याप्नुवन्.. १९..
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+सः घोषः - पाण्डवसैन्ये वीरकृतशङ्खघोषः
+
+धार्तराष्ट्राणां - तव पक्षे ये वीराः तेषां सर्वेषाम्
+
+हृदयानि व्यदारयत् - हृदयविदारक व्यथां अजनयत् ।
+
+तुमुलः - अतितीव्रः शब्दः
+
+नभश्च पृथिवी च - भूम्याकाशौ
+
+व्यनुनादयन् - प्रतिध्वनिभिः आपूरयन् ।
+
+ध्वनिः पाण्डवानां तु तत् न क्षोभकः।
+
+पाण्डवानां शङ्खघोषः महत्तरः। ....mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+नभः पृथिवीं चैव व्वनुनादयन् विशेषेण प्रतिशब्दं उत्पादयन् तुमलः सर्वव्यापाकस्सन् स घोषः शंखशब्दः धार्तराष्ट्राणां दुर्योधनव्यदारयद्भेदयामास ॥ १९ ॥
+
+एवं बाह्यदृष्ट्या दुर्योधनादीनां हृदयकंपने जातेऽपि किञ्चिद्व्याजेविचित्रं परिणाममुत्पादयितुमवकाशं परिकल्पयति-
+
+अथ व्यवस्थितान् दृष्ट्वा धार्तराष्ट्रान् कपिध्वजः ।
+
+प्रवृत्ते शस्त्रसंपाते धनुरुद्यम्य पाण्डवः ॥ २० ॥
+
+हृषीकेशं तदा वाक्यमिदमाह महीपते ।
+
+हे महीपते इति सञ्जयेन धृतराष्ट्रसंबोधनम् । अथ व्यवस्थितान् सर्वेष्वयनेषु यथाभागमवस्थितान् सुसज्जितान् धार्तराष्ट्रान् दुर्योधनादीन् दृष्ट्वा तदा कपिध्वजः कपिर्ध्वजे यस्य सः पाण्डवोऽर्जुनः शस्त्रसंपाते शस्त्राणां संपातः परस्परं प्रयोगस्तस्मिन् प्रवृत्ते सति एवं पक्षद्वयशंखशब्दादिभिः प्रोत्साहनेन युद्धारम्भसूचनया च परस्परं बाणप्रयोगे आरब्धे सति धनुः स्वस्य धनुरुद्यम्य हस्ते धृत्वा बाणप्रयोगोन्मुखं कृत्वेत्यर्थः । हृषीकेशं श्रीकृष्णं इदं वक्ष्यमाणं वाक्यमाह । अत्र हृषीकेशपदप्रयोगादिदं वैचित्र्यं भगवतैव कृतमिति सूच्यते । हृषीकं नाम इन्द्रियम् । हृषीकं विषयेंद्रियम् इत्यमरः । तस्येशः प्रेरकः । स हि भगवान्सर्वेषामिन्द्रिमत्तः स्मृतिर्ज्ञानमपोहनं च इति च बहु वदिष्यति स एव । अतोऽध्यात्महृषीकेशपदेन सूच्यते । ननु अध्यात्मशास्त्रस्य युद्धरङ्गे किमर्थमुपदेशः कृतः । यत्र क्वचनोपविश्यैकान्ते खलु तत्त्वशास्त्रमुपदेष्टव्यमिति चेत्सत्यम् । परंतु अध्यात्मशास्त्रं केवलशुष्कवैराग्यसाधकं लोकव्यवहारानुपयोगि प्रत्युत तद्विरोध्येव न तेन लोकस्य कश्चनोपयोगः प्रत्युत विरोध एव इत्यादिरीत्या जनास्सर्वे भ्रमे मग्नास्संति । अध्यात्मशास्त्राध्यायनाय सर्वोद्यमेभ्यो निवृत्तिरेव संपादनीयेत्यपि केचित् भ्राम्यंति । ये तावद्गलितवयसो वृद्धास्त एवाध्यात्मशास्त्रस्याधिकारिणः । न तच्छास्त्रं तरुणकेचिद्वदंति । ये तावदशक्ताः शरीरे मनसि बुद्धौ च त एव कालयापनाय अध्यात्मशास्त्रं पठेयुरिति च केचन मन्दाः भावयंति राजकीयव्यवहारेषु व्यापृताः पुरुषाः स्त्रियश्च स्वीयकर्मनिवृत्त्यनन्तरमेव अध्यात्मशास्त्रमध्येतुं प्रभवेयुरिति केचन भावयंति ।  
+एतादृशभ्रमापनोदनाय
+
+सैन्यमध्य एव वेदान्तोपदेशमारभते प्रभुः । अध्यात्मशास्त्रस्य धार्मिकलौकिकप्रवृत्त्योर्द्वयोरप्युपयोगितां प्रदर्शयितुं युद्धरङ्ग एवोपदेश आरब्धः । प्रत्युत मदालसानां दुरभिमानिनां पण्डितंस्वकर्तव्ये प्रवृत्त्युत्पादकतां च प्रदर्शयितुं कार्यक्षेत्र एवाध्यात्मसंपादयितुं प्रभवेदित्याशयेन तच्छास्त्रस्य तादृशवीर्यवत्तां साक्षादेव क्रियया च निवेदयितुं रणभूमावेव तदुपदेशावकाशं कल्पितवान् प्रभुः । अर्जुनो हि स्वपक्षीयान् परपक्षीयान् सर्वानपि पूर्वमेव अजानादेव । नूतनतयेव तस्य तेषां दिदृक्षा तद्दर्शनेन च तस्य निर्वेदः तेन च तस्य युद्धादुपरतिः न योत्स्ये इति तद्वचनं अन्ते तस्यैव नष्टो मोहः इत्युद्घोषः इत्यादिकं सर्वमपि भगवत्प्रेरणं विना नहि स्वत एव प्रवर्तेत ।  
+एतादृशं भगवतस्सर्वेंद्रियप्रेरकत्वं इन्द्रियाणां तदधीनत्वं अध्यात्मशास्त्रस्यानुष्ठानपर्यवसायित्वं इत्यादिकमर्थजातं स्पष्टं सूच्यते हृषीकेशपदेन । अतः शास्त्रस्यानुष्ठानपर्यवसायितां सर्वेभ्यः प्रत्यक्षतयैव प्रदर्शयितुमेव युद्धभूमावेव केनचिद्व्याजेनध्यात्मतच्छास्त्रोपदेशो न दोषाय भवेत् । अवशिष्ठो विषयोऽन्यत्र यथावसरं निवेद्यते ॥ २० ॥
+
+हृदि स्थितेन देवेन प्रेरितः अर्जुनस्तदा किमुवाच इत्याह -
+
+सेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ॥ २१ ॥
+</details>
 
 </details>
 
@@ -923,8 +1040,7 @@ That tumultuous uproar rent the hearts of the sons of Dhritarashtra, resounding 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-1.19 And that tumultuous uproar, resounding through heaven and earth,
-rent the hearts of Dhrtarastra's sons.
+1.19 And that tumultuous uproar, resounding through heaven and earth, rent the hearts of Dhrtarastra's sons.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -944,25 +1060,68 @@ rent the hearts of Dhrtarastra's sons.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-1.19. That tumultuous sound rent the hearts of (the members of)
-Dhritarashtra's party, making both the heaven and the earth resound.
+1.19. That tumultuous sound rent the hearts of (the members of) Dhritarashtra's party, making both the heaven and the earth resound.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.19 सः that; घोषः uproar; धार्तराष्ट्राणाम् of Dhritarashtras party;
-हृदयानि hearts; व्यदारयत् rent; नभः sky; च and; पृथिवीम् earth; च and;
-एव also; तुमुलः tumultuous; व्यनुनादयन् resounding.No Commentary.
+1.19 सः that; घोषः uproar; धार्तराष्ट्राणाम् of Dhritarashtras party; हृदयानि hearts; व्यदारयत् rent; नभः sky; च and; पृथिवीम् earth; च and; एव also; तुमुलः tumultuous; व्यनुनादयन् resounding.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That great tumult, making the heaven and earth resound, rent the hearts of Dhritarāshtra's sons.
+
+And the noise of these conchs caused great fear to your (Dhritarāshtra's) sons. This is what the text says: That great etc. It rent the hearts of Dhritarāshtra's, i.e., your, sons. How? Making the heaven and earth resound, i.e., filling them with its reverberations.
 </details>
 
 <details><summary>Telang</summary>
 
 That tumultuous din rent the hearts of all (the people) of Dhritarâshtra's (party), causing reverberations throughout heaven and earth.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(1.19–28)*
+
+And that blare, loudly reverberating through the welkin, and the earth, rent the hearts of the Dhartarashtras. Then beholding the Dhartarashtra troops drawn up, the ape-bannered son of Pandu, rising his bow, when, the throwing of missiles had just commenced, said these words, O lord of earth, to Hrishikesha. [^g6_6_25_3_n1] [^g6_6_25_3_n2] [^g6_6_25_3_n3] [^g6_6_25_3_n4]
+
+[^g6_6_25_3_n1]: The text of the Gita has come down to us without, it may be ventured to be stated, any interpolation. The difference of reading are few and far between. For Jayadratha some texts read tathaivacha.
+
+[^g6_6_25_3_n2]: The words Aparyaptam and Paryaptam have exercised all commentators. If paryaptam is sufficient (as it certainly is), aparyaptam may mean either more or less than sufficient. The context, however, would seem to show that Duryodhana addressed his preceptor in alarm and not with confidence of success, I, therefore, take aparyaptam to be less than sufficient.
+
+[^g6_6_25_3_n3]: It has been observed before that Schlegel renders the names of these conches as Gigantea, Theodotes, Arundinca, Triumpphatrix, Dulcisona, and Gemmiflora, and that Professor Wilson approves of them.
+
+[^g6_6_25_3_n4]: It seems a fashion to doubt the etymology of this word, as if commentators of the learning of Sreedhara and Sankara, Anandagiri and Nilakantha even upon a question of derivation and grammar can really be set aside in favour of anything that may occur in the Petersburgh lexicon. Hrishikesa means the lord of the senses.
+
+"Arjuna said,--'O thou that knoweth no deterioration, place my car (once) between the two armies, so that I may observe these that stand here desirous of battle, and with whom I shall have to contend in the labours of this struggle. I will observe those who are assembled here and who are prepared to fight for doing what is agreeable in battle to the evil-minded son of Dhritarashtra.'" [^g6_6_25_4_n1]
+
+[^g6_6_25_4_n1]: Ranasamudyame may also mean "at the outset of battle."
+
+Sanjaya continued,---'Thus addressed by Gudakesa, O Bharata, Hrishikesa, placing that excellent car between the two armies, in view of Bhishma and Drona and all the kings of the earth, said,--'Behold, O Partha these assembled Kurus,--And there the son of Pritha beheld, standing (his) sires and grandsons, and friends, and father-in-law and well-wishers, in both the armies. Beholding all those kinsmen standing (there), the son of Kunti, possessed by excessive pity, despondingly said (these words).
+
+"Arjuna said,--'Beholding these kinsmen, O Krishna, assembled together and eager for the fight, my limbs, become languid, and my mouth becomes dry. My body trembles, and my hair stands on end.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And the terrific noise resounding throughout heaven and earth rent the hearts of Dhritarâshtra's party.
+
+> *Note:* Verses 14-19 are full of hints about the superiority of the Pândava party and the consequent sure defeat of Dhritarâshtra. The figure to which Sanjaya draws the old king's attention as first taking up Bhishma's challenge, is described by him as the Lord of Fortune and the Pândava—the best of the Pându princes. Note also the details in which the chariot, horses and conches of the Pândava party are described, and finally though the army of the Kauravas was more than a third as much again as that of the Pândavas, the noise made by the former was only tremendous, whereas that of the latter was not only tremendous but filled the earth and sky with reverberations and rent the hearts of the former.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+\*. The conches of the remaining three brothers werenamed respectively "endless victory," "honey-tone,"and "jewel-blossom."
+
+That tumultuous uproar rent the hearts of thesons of Dhritarâshtra, filling the earth and skywith sound. (19)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That tumultuous uproar rent the hearts of the sons of Dhṛîtarâṣhṭra, filling the earth and sky with sound. (19)
+
+**सः** that ; **घोषः** uproar; **धार्तराष्ट्राणां= धृतराष्ट्रस्य पुत्राणां** of Dhṛîtarâṣhṭra, of the sons; **हृदयानि** the hearts; **व्यदारयत्** rent ; **नभः** sky ; **च** and ; **पृथिवीम्** earth; **च** and ; **एव** also ; **तुमुलः** tumultuous ; **व्यनुनादयन्** filling with sound.
 </details>
 </details>
 
@@ -973,75 +1132,39 @@ That tumultuous din rent the hearts of all (the people) of Dhritarâshtra's (par
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।1.19।। पाण्डव-सेना के शंखों के उस भयंकर शब्द ने आकाश और पृथ्वी को भी
-गुँजाते हुए अन्यायपूर्वक राज्य हड़पनेवाले दुर्योधन आदि के हृदय विदीर्ण
-कर दिये।
+॥1.19॥ पाण्डव-सेना के शंखों के उस भयंकर शब्द ने आकाश और पृथ्वी को भी गुँजाते हुए अन्यायपूर्वक राज्य हड़पनेवाले दुर्योधन आदि के हृदय विदीर्ण कर दिये।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-1.19।।***व्याख्या --*'स घोषो धार्तराष्ट्राणां ৷৷. तुमुलो
-व्यनुनादयन्'--**पाण्डव-सेनाकी वह शंखध्वनि इतनी विशाल, गहरी, ऊँची और
-भयंकर हुई कि उस (ध्वनि-प्रतिध्वनि-) से पृथ्वी और आकाशके बीचका भाग गूँज
-उठा। उस शब्दसे अन्यायपूर्वक राज्यको हड़पनेवालोंके और उनकी सहायताके लिये
-(उनके पक्षमें) खड़े हुए राजाओंके हृदय विदीर्ण हो गये। तात्पर्य है कि
-हृदयको किसी अस्त्र-शस्त्रसे विदीर्ण करनेसे जैसी पीड़ा होती है वैसी ही
-पीड़ा उनके हृदयमें शंखध्वनिसे हो गयी। उस शंखध्वनिने कौरवसेनाके हृदयमें
-युद्धका जो उत्साह था बल था, उसको कमजोर बना दिया जिससे उनके हृदयमें
-पाण्डव-सेनाका भय उत्पन्न हो गया।  
+1.19॥***व्याख्या --*'स घोषो धार्तराष्ट्राणां … तुमुलो व्यनुनादयन्'--**पाण्डव-सेनाकी वह शंखध्वनि इतनी विशाल, गहरी, ऊँची और भयंकर हुई कि उस (ध्वनि-प्रतिध्वनि-) से पृथ्वी और आकाशके बीचका भाग गूँज उठा। उस शब्दसे अन्यायपूर्वक राज्यको हड़पनेवालोंके और उनकी सहायताके लिये (उनके पक्षमें) खड़े हुए राजाओंके हृदय विदीर्ण हो गये। तात्पर्य है कि हृदयको किसी अस्त्र-शस्त्रसे विदीर्ण करनेसे जैसी पीड़ा होती है वैसी ही पीड़ा उनके हृदयमें शंखध्वनिसे हो गयी। उस शंखध्वनिने कौरवसेनाके हृदयमें युद्धका जो उत्साह था बल था, उसको कमजोर बना दिया जिससे उनके हृदयमें पाण्डव-सेनाका भय उत्पन्न हो गया।  
   
   
-सञ्जय ये बातें धृतराष्ट्रको सुना रहे हैं। 'धृतराष्ट्रके सामने ही सञ्जयका
-धृतराष्ट्र के पुत्रों अथवा सम्बन्धियोंके हृदय विदीर्ण कर दिये' ऐसा कहना
-सभ्यतापूर्ण और युक्तिसंगत नहीं मालूम देता। इसलिये सञ्जयको
-**'धार्तराष्ट्राणाम्'**न कहकर **'तावकीनानाम्'**(आपके पुत्रों अथवा
-सम्बन्धियोंके--ऐसा) कहना चाहिये था; क्योंकि ऐसा कहना ही सभ्यता है। इस
-दृष्टिसे यहाँ **'धार्तराष्ट्राणाम्'**पदका अर्थ जिन्होंने अन्यायपूर्वक
-राज्यको धारण किया **(टिप्पणी प₀ 15.1)**--ऐसा लेना ही युक्तिसंगत तथा
-सभ्यतापूर्ण मालूम देता है। अन्यायका पक्ष लेनेसे ही उनके हृदय विदीर्ण हो
-गये--इस दृष्टिसे भी यह अर्थ लेना ही युक्तिसंगत मालूम देता है।  
+सञ्जय ये बातें धृतराष्ट्रको सुना रहे हैं। 'धृतराष्ट्रके सामने ही सञ्जयका धृतराष्ट्र के पुत्रों अथवा सम्बन्धियोंके हृदय विदीर्ण कर दिये' ऐसा कहना सभ्यतापूर्ण और युक्तिसंगत नहीं मालूम देता। इसलिये सञ्जयको **'धार्तराष्ट्राणाम्'**न कहकर **'तावकीनानाम्'**(आपके पुत्रों अथवा सम्बन्धियोंके--ऐसा) कहना चाहिये था; क्योंकि ऐसा कहना ही सभ्यता है। इस दृष्टिसे यहाँ **'धार्तराष्ट्राणाम्'**पदका अर्थ जिन्होंने अन्यायपूर्वक राज्यको धारण किया **(टिप्पणी प॰ 15.1)**--ऐसा लेना ही युक्तिसंगत तथा सभ्यतापूर्ण मालूम देता है। अन्यायका पक्ष लेनेसे ही उनके हृदय विदीर्ण हो गये--इस दृष्टिसे भी यह अर्थ लेना ही युक्तिसंगत मालूम देता है।  
   
   
-यहाँ शङ्का होती है कि कौरवोंकी ग्यारह अक्षौहिणी **(टिप्पणी प₀
-15.2)**सेनाके शंख आदि बाजे तो उनके शब्दका पाण्डव-सेनापर कुछ भी असर नहीं
-हुआ, पर पाण्डवोंकी सात अक्षौहिणी सेनाके शंख बजे तो उनके शब्दसे
-कौरवसेनाके हृदय विदीर्ण क्यों हो गये; इसका समाधान यह है कि जिनके हृदयमें
-अधर्म, पाप, अन्याय नहीं है अर्थात् जो धर्मपूर्वक अपने कर्तव्यका पालन
-करते हैं, उनका हृदय मजबूत होता है, उनके हृदयमें भय नहीं होता। न्यायका
-पक्ष होनेसे उनमें उत्साह होता है ,शूरवीरता होती है। पाण्डवोँने वनवासके
-पहले भी न्याय और धर्मपूर्वक राज्य किया था और वनवासके बाद भी नियमके
-अनुसार कौरवोंसे न्यायपूर्वक राज्य माँगा था। अतः उनके हृदयमें भय नहीं था,
-प्रत्युत उत्साह था, शूरवीरता थी। तात्पर्य है कि पाण्डवोंका पक्ष धर्मका
-था। इस कारण कौरवोंकी ग्यारह अक्षौहिणी सेनाके बाजोंके शब्दका
-पाण्डव-सेनापर कोई असर नहीं हुआ। परन्तु जो अधर्म, पाप, अन्याय आदि करते
-हैं, उनके हृदय स्वाभाविक ही कमजोर होते हैं। उनके हृदयमें निर्भयता
-निःशङ्कता नहीं रहती। उनकी खुदका किया पाप, अन्याय ही उनके हृदयको निर्बल
-बना देता है। अधर्म अधर्मीको खा जाता है। दुर्योधन आदिने पाण्डवोंको
-अन्यायपूर्वक मारनेका बहुत प्रयास किया था। उन्होंने छलकपटसे अन्यायपूर्वक
-पाण्डवोंका राज्य छीना था और उनको बहुत कष्ट दिये थे। इस कारण उनके हृदय
-कमजोर, निर्बल हो चुके थे। तात्पर्य है कि कौरवोंका पक्ष अधर्मका था।
-इसलिये पाण्डवोंकी सात अक्षौहिणी सेनाकी शंख-ध्वनिसे उनके हृदय विदीर्ण हो
-गये, उनमें बड़े जोरकी पीड़ा हो गयी।  
-इस प्रसंगसे साधकको सावधान हो जाना चाहिये कि उसके द्वारा अपने शरीर, वाणी,
-मनसे कभी भी कोई अन्याय और अधर्मका आचरण न हो। अन्याय और अधर्मयुक्त आचरणसे
-मनुष्यका हृदय कमजोर, निर्बल हो जाता है। उसके हृदयमें भय पैदा हो जाता है।
-उदाहरणार्थ, लंकाधिपति रावणसे त्रिलोकी डरती थी। वही रावण जब सीताजीका हरण
-करने जाता है तब भयभीत होकर इधर-उधर देखता है **(टिप्पणी प₀ 16)**।
-इसलिये साधकको
+यहाँ शङ्का होती है कि कौरवोंकी ग्यारह अक्षौहिणी **(टिप्पणी प॰ 15.2)**सेनाके शंख आदि बाजे तो उनके शब्दका पाण्डव-सेनापर कुछ भी असर नहीं हुआ, पर पाण्डवोंकी सात अक्षौहिणी सेनाके शंख बजे तो उनके शब्दसे कौरवसेनाके हृदय विदीर्ण क्यों हो गये; इसका समाधान यह है कि जिनके हृदयमें अधर्म, पाप, अन्याय नहीं है अर्थात् जो धर्मपूर्वक अपने कर्तव्यका पालन करते हैं, उनका हृदय मजबूत होता है, उनके हृदयमें भय नहीं होता। न्यायका पक्ष होनेसे उनमें उत्साह होता है ,शूरवीरता होती है। पाण्डवोँने वनवासके पहले भी न्याय और धर्मपूर्वक राज्य किया था और वनवासके बाद भी नियमके अनुसार कौरवोंसे न्यायपूर्वक राज्य माँगा था। अतः उनके हृदयमें भय नहीं था, प्रत्युत उत्साह था, शूरवीरता थी। तात्पर्य है कि पाण्डवोंका पक्ष धर्मका था। इस कारण कौरवोंकी ग्यारह अक्षौहिणी सेनाके बाजोंके शब्दका पाण्डव-सेनापर कोई असर नहीं हुआ। परन्तु जो अधर्म, पाप, अन्याय आदि करते हैं, उनके हृदय स्वाभाविक ही कमजोर होते हैं। उनके हृदयमें निर्भयता निःशङ्कता नहीं रहती। उनकी खुदका किया पाप, अन्याय ही उनके हृदयको निर्बल बना देता है। अधर्म अधर्मीको खा जाता है। दुर्योधन आदिने पाण्डवोंको अन्यायपूर्वक मारनेका बहुत प्रयास किया था। उन्होंने छलकपटसे अन्यायपूर्वक पाण्डवोंका राज्य छीना था और उनको बहुत कष्ट दिये थे। इस कारण उनके हृदय कमजोर, निर्बल हो चुके थे। तात्पर्य है कि कौरवोंका पक्ष अधर्मका था। इसलिये पाण्डवोंकी सात अक्षौहिणी सेनाकी शंख-ध्वनिसे उनके हृदय विदीर्ण हो गये, उनमें बड़े जोरकी पीड़ा हो गयी।  
+इस प्रसंगसे साधकको सावधान हो जाना चाहिये कि उसके द्वारा अपने शरीर, वाणी, मनसे कभी भी कोई अन्याय और अधर्मका आचरण न हो। अन्याय और अधर्मयुक्त आचरणसे मनुष्यका हृदय कमजोर, निर्बल हो जाता है। उसके हृदयमें भय पैदा हो जाता है। उदाहरणार्थ, लंकाधिपति रावणसे त्रिलोकी डरती थी। वही रावण जब सीताजीका हरण करने जाता है तब भयभीत होकर इधर-उधर देखता है **(टिप्पणी प॰ 16)**। इसलिये साधकको
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।1.19।। 14वें श्लोक से संजय पाण्डवों की सेना का विस्तृत वर्णन करता है।
-उसका यह विशेष प्रयास है कि किसी प्रकार धृतराष्ट्र पाण्डव सेना की
-श्रेष्ठता समझ सकें और युद्ध के विनाशकारी परिणामों को समझ कर इस
-भ्रातृहन्ता युद्ध को रोकने का आदेश भेजें।
+॥1.19॥ 14वें श्लोक से संजय पाण्डवों की सेना का विस्तृत वर्णन करता है। उसका यह विशेष प्रयास है कि किसी प्रकार धृतराष्ट्र पाण्डव सेना की श्रेष्ठता समझ सकें और युद्ध के विनाशकारी परिणामों को समझ कर इस भ्रातृहन्ता युद्ध को रोकने का आदेश भेजें।
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।1.19।। वह भयंकर घोष आकाश और पृथ्वी पर गूँजने लगा और उसने धृतराष्ट्र के
-पुत्रों के हृदय विदीर्ण कर दिये।
+॥1.19॥ वह भयंकर घोष आकाश और पृथ्वी पर गूँजने लगा और उसने धृतराष्ट्र के पुत्रों के हृदय विदीर्ण कर दिये।
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+और उस भयानक शब्दने आकाश और पृथ्वीको भी गुँजाते हुए धार्तराष्ट्रोंके यानी आपके पक्षवालोंके हृदय विदीर्ण कर दिये॥१९॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥1.19॥ शंखों की उस महाध्वनि से आकाश और पृथिवि गूँजने लगीं तथा धृतराष्ट्र के पुत्रों के हृदय भिन्न गये ।
 </details>
 </details>
 

@@ -18,81 +18,73 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.1" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/01_shrI_bhagavAnuvAc.md">
 
-श्री-भगवान् उवाच  
-ऊर्ध्व-मूलम् अधः-शाखमश्वत्थं प्राहुरव्ययम् ।  
-छन्दांसि यस्य पर्णानि यस्तं वेद स वेद-वित् ॥ १ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.1 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+ऊर्ध्व-मूलम् अधः-शाखम्  
+**अश्वत्थं प्राहुर् अव्ययम्**।  
+छन्दांसि यस्य **पर्णानि**  
+यस् तं वेद स वेदवित्॥15.1॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/01_shrI_bhagavAnuvAc/)
 
-श्रीभगवानुवाच  
-ऊर्ध्वमूलमधःशाखमश्वत्थं प्राहुरव्ययम् ।  
-छन्दांसि यस्य पर्णानि यस्तं वेद स वेदवित् ॥ १ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/01_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/01_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.2" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/02_adhashchordhvam.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.2 …{Loading}…</h2></summary>
 
-ऊर्ध्वमूलमधःशाखमश्वत्थं प्राहुरव्ययम् । छन्दांसि यस्य पर्णानि यस्तं वेद स वेदवित् इत्यत्र ऊर्ध्वमूलम् ऊर्ध्वाः महत्तत्त्वादप्युपरितनाः सत्त्वादिगुणाः मूलं यस्य तम् । अधःशाखम् अधः शाखाः शाखास्थानीयाः देवर्षिमनुष्यपशुपक्षिदैत्यदानवादिरूपनानायोनयो यस्य तम् । अश्वत्थं श्वो न तिष्ठतीत्यश्वत्थः संसाराख्यवृक्षः, तम् । छन्दांसि वेदाः । पर्णानि पत्रस्थानीयानि
-</details>
-</details>
+अधश् चोर्ध्वं प्रसृतास् तस्य **शाखा**  
+गुण-प्रवृद्धा **विषय-प्रवालाः**।  
+अधश् च **मूलान्य्** अनुसन्ततानि  
+कर्मानुबन्धीनि मनुष्य-लोके॥15.2॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अधश् चोर्ध्वं प्रसृतास् तस्य शाखा गुण-प्रवृद्धा विषय-प्रवालाः ।  
-अधश् च मूलान्य् अनुसन्ततानि कर्मानुबन्धीनि मनुष्य-लोके ॥ २ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/02_adhashchordhvam/)
 
-अधश्चोर्ध्वं प्रसृतास्तस्य शाखा गुणप्रवृद्धा विषयप्रवालाः ।  
-अधश्च मूलान्यनुसन्ततानि कर्मानुबन्धीनि मनुष्यलोके ॥ २ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/02_adhashchordhvam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/02_adhashchordhvam.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.3" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/03_na_rUpamasyeha.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.3 …{Loading}…</h2></summary>
 
-अधश्चोर्ध्वं प्रसृतास्तस्य शाखा गुणप्रवृद्धा विषयप्रवालाः । अधश्च मूलान्यनुसन्ततानि कर्मानुबन्धीनि मनुष्यलोके इत्यत्र ऊर्ध्वं सत्यलोकमारभ्य मानुषलोकपर्यन्तम्, अधः मानुषलोकमारभ्य पाताललोक- पर्यन्तं च प्रसृताः । गुणप्रवृद्धाः रूपरसादिगुणैः प्रवृद्धाः । गुणो विषयानुभवः तज्जन्यं सुखं वा । विषयप्रवालाः स्रक्चन्दनादिविषयाख्यप्रवालवन्तः । अधश्च शाखायाः सन्धौ सन्धौ मूलानि गुणत्रयाख्यमूलानि कर्मानुबन्धीनि, कर्माणि पुण्यपापमिश्ररूपकर्माणि अनु उत्तमाधममध्यमजीवानां योग्यतामनुसृत्य बध्ना- तीति तानि तथोक्तानि । सत्यादिपाताललोकपर्यन्तं गुणत्रयानुबन्धेनैव जीवानां प्रवृत्तेरिति भावः ।
-</details>
-</details>
+न रूपम् अस्येह तथोपलभ्यते  
+**नान्तो न चादिर्** न च संप्रतिष्ठा।  
+अश्वत्थम् एनं सु-विरूढ-मूलम्  
++++(कर्मानुबन्धि-मूलेषु)+++ **असङ्ग-शस्त्रेण** दृढेन **छित्त्वा** …॥15.3॥+++(5)+++
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न रूपम् अस्येह तथोपलभ्यते नान्तो न चादिर्न च सम्प्रतिष्ठा ।  
-अश्वत्थमेनं सुविरूढ-मूलम् असङ्ग-शस्त्रेण दृढेन छित्वा ॥ ३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/03_na_rUpamasyeha/)
 
-न रूपमस्येह तथोपलभ्यते नान्तो न चादिर्न च सम्प्रतिष्ठा ।  
-अश्वत्थमेनं सुविरूढमूलमसङ्गशस्त्रेण दृढेन छित्वा ॥ ३ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/03_na_rUpamasyeha.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
-
-न रूपमस्येह तथोपलभ्यते नान्तो न चादिर्न च सम्प्रतिष्ठा ।  
-अश्वत्थमेनं सुविरूढमूलमसङ्गशस्त्रेण दृढेन छित्त्वा॥३॥
-</details>
-
-<details><summary>टीका</summary>
-
-6-39-3 न च सम्प्रविष्टः इति माध्वपाठः ॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 15.4</summary>
 
 ततः पदं तत्-परिमार्गितव्यं यस्मिन् गता न निवर्तन्ति भूयः ।  
 तम् एव चाद्यं पुरुषं प्रपद्ये यतः प्रवृत्तिः प्रसृता पुराणी ॥ ४ ॥
@@ -100,362 +92,354 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/04_tataH_padam/)
 
-ततः पदं तत्परिमार्गितव्यं यस्मिन्गता न निवर्तन्ति भूयः ।  
-तमेव चाद्यं पुरुषं प्रपद्ये यतः प्रवृत्तिः प्रसृता पुराणी ॥ ४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/04_tataH_padam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/04_tataH_padam.md"></div>
 </details>
 
-<details><summary>मूलम् (पालिमारु-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.5" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/05_nirmAnamohA_jitas.md">
 
-ततः परं तत्परिमार्गितव्यं यस्मिन् गता न निवर्तन्ति भूयः ।  
-तमेव चाद्यं पुरुषं प्रपद्ये यतः प्रवृत्तिः प्रसृता पुराणी॥४॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.5 …{Loading}…</h2></summary>
+
+निर्मान-मोहा **जित-सङ्ग-दोषा**  
+अध्यात्म-नित्या विनिवृत्त-कामाः।  
+द्वन्द्वैर् विमुक्ताः सुख-दुःख-संज्ञैर्  
+**गच्छन्त्य्** अमूढाः **पदम् अव्ययं** तत्॥15.5॥
+
 </details>
 
-<details><summary>माध्वम्</summary>
-
-<details><summary>लक्षालङ्कारः</summary>
-
-न रूपमस्येह तथोपलभ्यते नान्तो न चादिर्न च सम्प्रतिष्ठा इत्यत्र अस्य संसारवृक्षस्य । रूपम् ईदृशं रूपम् । अश्वत्थमेनं सुविरूढमूल- मसङ्गशस्त्रेण दृढेन छित्वा । ततः परं तत्परिमार्गितव्यं यस्मिन् गता न निवर्तन्ति भूयः इत्यत्र असङ्गशस्त्रेण वैराग्याख्यशस्त्रेण । ततः परं वृक्ष- च्छेदानन्तरम् । तत् नारायणाख्यं परं ब्रह्म । तमेव चाद्यं पुरुषं प्रपद्ये यतः प्रवृत्तिः प्रसृता पुराणी इत्यत्र तमेव पुरुषं प्रपद्य इति मनसि निश्चित्य तत् परिमार्गितव्यमिति पूर्वेण सम्बन्धः ।
-</details>
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-निर्मान-मोहा जित-सङ्ग-दोषा अध्यात्म-नित्या विनिवृत्त-कामाः ।  
-द्वन्द्वैर् विमुक्ताः सुख-दुःख-सञ्ज्ञैर्गच्छन्त्य-मूढाः पदम् अव्ययं तत् ॥ ५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/05_nirmAnamohA_jitas/)
 
-निर्मानमोहा जितसङ्गदोषा अध्यात्मनित्या विनिवृत्तकामाः ।  
-द्वन्द्वैर्विमुक्ताः सुखदुःखसञ्ज्ञैर्गच्छन्त्यमूढाः पदमव्ययं तत् ॥ ५ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/05_nirmAnamohA_jitas.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/05_nirmAnamohA_jitas.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.6" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/06_na_tadbhAsayate.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.6 …{Loading}…</h2></summary>
 
-निर्मानमोहा जितसङ्गदोषा इत्यत्र निर्गतौ मानमोहौ येभ्यस्ते निर्मानमोहाः ।
-</details>
-</details>
-</details>
+न तद् भासयते सूर्यो  
+न शशाङ्को न पावकः।  
+यद् **गत्वा न निवर्तन्ते**  
+तद् **धाम परमं** मम॥15.6॥
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न तद् भासयते सूर्यो न शशाङ्को न पावकः ।  
-यद् गत्वा न निवर्तन्ते तद् धाम परमं मम ॥ ६ ॥
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
-
-न तद्भासयते सूर्यो न शशाङ्को न पावकः ।  
-यद्गत्वा न निवर्तन्ते तद्धाम परमं मम ॥ ६ ॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-ममैवांशो जीवलोके जीव-भूतः सनातनः ।  
-मनःषष्ठानीन्द्रियाणि प्रकृति-स्थानि कर्षति ॥ ७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/06_na_tadbhAsayate/)
 
-ममैवांशो जीवलोके जीवभूतः सनातनः ।  
-मनःषष्ठानीन्द्रियाणि प्रकृतिस्थानि कर्षति ॥ ७ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/06_na_tadbhAsayate.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.7" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/07_mamaivAMsho_jIval.md">
 
-शरीरं यद् अवाप्नोति यच् चाप्य् उत्क्रामतीश्वरः ।  
-गृहीत्वैतानि संयाति वायुर्गन्धानिवाशयात् ॥ ८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.7 …{Loading}…</h2></summary>
+
+**ममैवांशो** जीव-लोके  
+जीव-भूतः सनातनः।  
+**मनःषष्ठानीन्द्रियाणि**  
+प्रकृतिस्थानि **कर्षति**॥15.7॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/07_mamaivAMsho_jIval/)
 
-शरीरं यदवाप्नोति यच्चाप्युत्क्रामतीश्वरः ।  
-गृहीत्वैतानि संयाति वायुर्गन्धानिवाशयात् ॥ ८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/07_mamaivAMsho_jIval.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.8" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/08_sharIraM_yadavApn.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.8 …{Loading}…</h2></summary>
 
-शरीरं यदवाप्नोति यच्चाप्युत्क्रामतीश्वरः। गृहीत्वैतानि संयाति वायुर्गन्धानिवाशयात् इत्यत्र जीवविषयत्वे स्पष्टोऽर्थः । परमुखमुद्रणार्थं परमात्मविषयतयैव योजना क्रियते । ‘दशार्थाः सर्वभारते’ इति हि प्राञ्चः । यत् यदा शरीरं आप्नोति जीवः उत्पत्तिसमये प्राप्नोति तदा जीवभूतः जीवेषु भूतः ‘भू सत्तायाम्’ इति धातोः सन्निहितः ममैवांशः प्रकृतिस्थानि जडप्रकृतौ स्थितानि मनःषष्ठानि इन्द्रियाणि ज्ञानेन्द्रियाणि कर्षति आकर्षति जीवशरीरं प्रत्याकर्षति । प्रकृतेराकृष्य परिणम्यमानजीवदेहे पञ्चमे मासि चक्षुरादीन्द्रिय- स्थानेषु परिणामयतीत्यर्थः । यत् यदा जीवः शरीरम् उत्क्रामति च तदापि ईश्वरः आशयात् पुष्पाद्याश्रयात् वायुः गन्धानिव एतानिन्द्रियाणि गृहीत्वा सूक्ष्मरूपेण लिङ्गदेहे गृहीत्वा संयाति । सूक्ष्मरूपेण नयतीति सूचनाय ‘वायुर्गन्धानिव’ इत्युक्तम् । ‘शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते’, ‘न च मां तानि कर्माणि निबध्नन्ति धनञ्जय’,‘उदासीनवदासीनमसक्तं तेषु कर्मसु’ इत्यादिनिरवकाशोक्तेः अस्मदुक्त एवार्थः । जीवो भूत्वा ईश्वर एव संसरती- त्यर्थस्तु न मनसाऽपि स्मर्तुं योग्यः, अत्रैवोक्तेश्वरपदविरोधात् । कललान्तः- स्थितनिश्चेष्टजीवस्य प्रकृतिस्थेन्द्रियकर्षणासामर्थ्याच्चास्मदुक्तरीत्या जीवसन्नि- हितसमर्थेश्वरस्यैवेदं सृष्टिसंहारकौशलमिति ज्ञेयम् ।
-</details>
-</details>
+शरीरं यद् अवाप्नोति +++(जन्मनि)+++  
+यच् चाप्य् +++(मृत्यौ)+++ उत्क्रामतीश्वरः।  
+गृहीत्वैतानि +++(इन्द्रियाणि मनश् च सूक्ष्मशरीर-रूपेण)+++ **संयाति** +++(विषयसेवनाय)+++  
+वायुर् गन्धान् इवाशयात्॥15.8॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-श्रोत्रं चक्षुः स्पर्शनं च रसनं घ्राणम् एव च ।  
-अधिष्ठाय मनश्चायं विषयानुपसेवते ॥ ९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/08_sharIraM_yadavApn/)
 
-श्रोत्रं चक्षुः स्पर्शनं च रसनं घ्राणमेव च ।  
-अधिष्ठाय मनश्चायं विषयानुपसेवते ॥ ९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/08_sharIraM_yadavApn.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/08_sharIraM_yadavApn.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.9" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/09_shrotra~n_chaxuH.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.9 …{Loading}…</h2></summary>
 
-श्रोत्रं चक्षुः स्पर्शनं च रसनं घ्राणमेव च । अधिष्ठाय मनश्चायं विषयानुपसेवत इत्यत्र अयं परमात्मा अधिष्ठाय चक्षुरादीन्द्रियेषु व्याप्य विषयान् उपपन्नतया सेवते । सुखरसमेव भुङ्क्ते, न तु कदापि दुःखमित्यर्थः ।
-</details>
-</details>
+श्रोत्रं चक्षुः स्पर्शनं च  
+रसनं घ्राणम् एव च।  
+**अधिष्ठाय** मनश् चायं  
+**विषयान् उपसेवते**॥15.9॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-उत्क्रामन्तं स्थितं वाऽपि भुञ्जानं वा गुणान् वितम् ।  
-विमूढा नानुपश्यन्ति पश्यन्ति ज्ञान-चक्षुषः ॥ १० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/09_shrotra~n_chaxuH/)
 
-उत्क्रामन्तं स्थितं वाऽपि भुञ्जानं वा गुणान्वितम् ।  
-विमूढा नानुपश्यन्ति पश्यन्ति ज्ञानचक्षुषः ॥ १० ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/09_shrotra~n_chaxuH.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/09_shrotra~n_chaxuH.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.10" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/10_utkrAmantaM_sthit.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.10 …{Loading}…</h2></summary>
 
-उत्क्रामन्तं स्थितं वाऽपि भुञ्जानं वा गुणान्वितम् । विमूढा नानुपश्यन्ति पश्यन्ति ज्ञानचक्षुषः इत्यत्र उत्क्रामन्तं स्वोत्क्रमणसमये स्वैः सह उत्क्रामन्तम्, स्थितं स्वस्थितौ स्थितम्, भुञ्जानं स्वैः सह सारभागं भुञ्जानं वा, गुणान्वितम् आनन्दादिगुणान्वितम् अणिमाद्यष्टैश्वर्यसम्पन्नं वा परमात्मानं विमूढा नानुपश्यन्ति ।
-</details>
-</details>
+उत्क्रामन्तं स्थितं वापि  
+भुञ्जानं वा गुणान्वितम् +++(जीवं)+++।  
+विमूढा नानुपश्यन्ति,  
+**पश्यन्ति ज्ञान-चक्षुषः**॥15.10॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यतन्तो योगिनश् चैनं पश्यन्त्य् आत्मन्यवस्थितम् ।  
-यतन्तो ऽप्यकृतात्मानो नैनं पश्यन्त्यचेतसः ॥ ११ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/10_utkrAmantaM_sthit/)
 
-यतन्तो योगिनश्चैनं पश्यन्त्यात्मन्यवस्थितम् ।  
-यतन्तोऽप्यकृतात्मानो नैनं पश्यन्त्यचेतसः ॥ ११ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/10_utkrAmantaM_sthit.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/10_utkrAmantaM_sthit.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.11" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/11_yatanto_yoginashc.md">
 
-यद् आदित्य-गतं तेजो जगद्-भासयते ऽखिलम् ।  
-यच्चन्द्रमसि यच्चाग्नौ तत्तेजो विद्धि मामकम् ॥ १२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.11 …{Loading}…</h2></summary>
+
+**यतन्तो** योगिनश् चैनं  
+**पश्यन्त्य्** आत्मन्य् अवस्थितम्।  
+यतन्तो ऽप्य् **अकृतात्मानो**  
+**नैनं पश्यन्त्य्** अचेतसः॥15.11॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/11_yatanto_yoginashc/)
 
-यदादित्यगतं तेजो जगद्भासयतेऽखिलम् ।  
-यच्चन्द्रमसि यच्चाग्नौ तत्तेजो विद्धि मामकम् ॥ १२ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/11_yatanto_yoginashc.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.12" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/12_yadAdityagatan_te.md">
 
-गामाविश्य च भूतानि धारयाम्यहमोजसा ।  
-पुष्णामि चौषधीः सर्वाः सोमो भूत्वा रसात्मकः ॥ १३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.12 …{Loading}…</h2></summary>
+
+यद् आदित्य-गतं तेजो  
+जगद् भासयते ऽखिलम्।  
+यच् चन्द्रमसि, यच् चाग्नौ,  
+तत् **तेजो विद्धि मामकम्**॥15.12॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/12_yadAdityagatan_te/)
 
-गामाविश्य च भूतानि धारयाम्यहमोजसा ।  
-पुष्णामि चौषधीः सर्वाः सोमो भूत्वा रसात्मकः ॥ १३ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/12_yadAdityagatan_te.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.13" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/13_gAmAvishya_cha.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.13 …{Loading}…</h2></summary>
 
-गामाविश्य च भूतानि धारयाम्यहमोजसा । पुष्णामि चौषधीः सर्वाः सोमो भूत्वा रसात्मकः इत्यत्र गां भूमिम् । सोमो भूत्वा गामा- विश्येतिवत् सोमाविष्टो भूत्वा ।
-</details>
-</details>
+गाम्+++(=पृथिवीं)+++ आविश्य च **भूतानि**  
+**धारयाम्य्** अहम् ओजसा।  
+**पुष्णामि चौषधीः** सर्वाः,  
+सोमो भूत्वा रसात्मकः॥15.13॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अहं वैश्वानरो भूत्वा प्राणिनां देहम् आश्रितः ।  
-प्राणापान-समायुक्तः पचाम्यन्नं चतुर्-विधम् ॥ १४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/13_gAmAvishya_cha/)
 
-अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितः ।  
-प्राणापानसमायुक्तः पचाम्यन्नं चतुर्विधम् ॥ १४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/13_gAmAvishya_cha.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/13_gAmAvishya_cha.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.14" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/14_ahaM_vaishvAnaro.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.14 …{Loading}…</h2></summary>
 
-अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रित इत्यत्र वैश्वानरः वैश्वानराग्नौ सन्निहितत्वात् वैश्वानरनामकः ।
-</details>
-</details>
+अहं **वैश्वानरो भूत्वा**  
+प्राणिनां देहमाश्रितः।  
+प्राणापान-समायुक्तः  
+**पचाम्य् अन्नं** चतुर्विधम्॥15.14॥+++(5)+++
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर् ज्ञानम् अपोहनं च ।  
-वेदैश् च सर्वैर् अहम् एव वेद्यो वेदान्तकृद्-वेद-विदेव चाहम् ॥ १५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/14_ahaM_vaishvAnaro/)
 
-सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च ।  
-वेदैश्च सर्वैरहमेव वेद्यो वेदान्तकृद्वेदविदेव चाहम् ॥ १५ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/14_ahaM_vaishvAnaro.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/14_ahaM_vaishvAnaro.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.15" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/15_sarvasya_chAham.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.15 …{Loading}…</h2></summary>
 
-आपातत ऐक्योक्तिवत् प्रतीयमानस्ववचनानां स्वयमेवार्थमाह – सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च । वेदैश्च सर्वै- रहमेव वेद्यो वेदान्तकृद्वेदविदेव चाहम्’ इति ।
-</details>
-</details>
+सर्वस्य चाहं हृदि सन्निविष्टो  
+मत्तः स्मृतिर् ज्ञानम् अपोहनं च।  
+वेदैश् च सर्वैर् **अहम् एव वेद्यो**  
+वेदान्त-कृद् वेद-विद् एव चाहम्॥15.15॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-द्वाविमौ पुरुषौ लोके क्षरश् चाक्षर एव च ।  
-क्षरः सर्वाणि भूतानि कूटस्थो ऽक्षर उच्यते ॥ १६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/15_sarvasya_chAham/)
 
-द्वाविमौ पुरुषौ लोके क्षरश्चाक्षर एव च ।  
-क्षरः सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते ॥ १६ ॥
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/15_sarvasya_chAham.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/15_sarvasya_chAham.md"></div>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.16" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/16_dvAvimau_puruShau.md">
 
-उत्तमः पुरुषस्त्व् अन्यः परमात्मेत्युदाहृतः ।  
-यो लोक-त्रयमाविश्य बिभर्त्य् अव्यय ईश्वरः ॥ १७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.16 …{Loading}…</h2></summary>
+
+द्वाव् इमौ पुरुषौ लोके  
+क्षरश् चाक्षर एव च।  
+**क्षरः** सर्वाणि भूतानि +++(→ सूक्ष्म-शरीराणि + कारण-शरीराणि)+++,  
+**कूट-स्थो ऽक्षर** +++(→साक्षि-चेत)+++ उच्यते॥15.16॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/16_dvAvimau_puruShau/)
 
-उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः ।  
-यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः ॥ १७ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/16_dvAvimau_puruShau.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.17" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/17_uttamaH_puruShast.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.17 …{Loading}…</h2></summary>
 
-द्वाविमौ पुरुषौ लोके क्षरश्चाक्षर एव च । क्षरः सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते इत्यत्र लोके इमौ विद्वत्प्रसिद्धौ क्षरश्चाक्षरश्चेति द्वौ पुरुषौ चेतनौ स्तः । तत्र शरीरक्षरणात् सर्वाणि भूतानि सकलप्राणिसमूहः क्षर इत्यु- च्यते । मुक्तानामपि संसारदशायां शरीरक्षरणात् क्षरपुरुषेष्वेवान्तर्भावः । क्षरः इति तु जातावेकवचनम् । सर्वाणि भूतानीति भगवतैव स्पष्टं व्याख्यातत्वात् देहः क्षरः इति व्याख्या अपव्याख्या। भूतशब्दस्य प्राणिष्वेव रूढत्वात् । नित्य- मुक्ततया कदाचिदपि देहक्षरणाभावात् कूटस्थपदवाच्या लक्ष्मीः अक्षरः पुरुष इत्युच्यते । पुंल्लिङ्गदारपदवाच्यजायावत् पुंवच्छक्तिमती श्रीश्च क्वचित् पुंलिङ्गे- नोच्यते । निर्विकारार्थकूटस्थशब्दस्य सविकारेषु जीवेष्वसम्भवात् परमात्मनः पृथगुक्तेः, प्रकृतिलक्ष्मीनारायणाख्येषु त्रिष्वक्षरेषु मध्यमाक्षरपद- वाच्यतया प्रसिद्धा श्रीरेव कूटस्थपुरुषः ।
+उत्तमः पुरुषस् त्व् **अन्यः**  
+**परमात्मेत्य्** उदाहृतः +++(वासुदेवः)+++।  
+यो लोक-त्रयम् आविश्य  
+**बिभर्त्य्** अव्यय ईश्वरः॥15.17॥
 
-उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः । यो लोकत्रयमाविश्य बिभ- र्त्यव्यय ईश्वरः इत्यत्र तु विशेषेण क्षराक्षरपुरुषयोरन्यः अत्यन्तभिन्नः उत्तमः पुरुषः । लोकत्रयनाशेऽपि नाशरहितत्वात् ‘अव्ययः’ इत्युक्तम् । तच्च ईश्वरत्वाद् घटत इति सूचनाय ईश्वर इत्युक्तम् ।
 </details>
-</details>
-</details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यस्मात् क्षरमतीतो ऽहमक्षराद् अपि चोत्तमः ।  
-अतो ऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः ॥ १८ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/17_uttamaH_puruShast/)
 
-यस्मात्क्षरमतीतोऽहमक्षरादपि चोत्तमः ।  
-अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः ॥ १८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/17_uttamaH_puruShast.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/17_uttamaH_puruShast.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.18" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.18 …{Loading}…</h2></summary>
 
-‘परमात्मेत्युदाहृतः’ इति परोक्षतया निर्देशात् स्वयमुत्तमः पुरुषो नेति वारयितुमाह – यस्मात् क्षरमतीतोऽहमक्षरादपि चोत्तमः । अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः इति । क्षरम् अतीतः अतिक्रम्य स्थितः, क्षरादुत्तम इति यावत् । लोके च विद्वज्जने पौरुषेयागमे वा । एषः परोक्षतया निर्दिष्टः स परमात्मापि स्वयमेव । आत्मनोश्चेतनयोः क्षराक्षरपुरुषयोः परम इति व्युत्पत्या क्षराक्षरपुरुषयोरात्मानात्मत्वशङ्कां व्यावर्तयितुं स्वस्य तदुभयोत्त- मत्वमनुभावयितुं च परमात्मपदप्रयोग इति भावः ।
-</details>
-</details>
+यस्मात् क्षरम् +++(→भूतसङ्घातानि )+++ अतीतो ऽहम्,   
+अक्षराद् +++(→विभु-चेतसो)+++ अपि चोत्तमः।  
+अतोऽस्मि लोके वेदे च  
+प्रथितः **पुरुषोत्तमः**॥15.18॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यो मामेवमसम्मूढो जानाति पुरुषोत्तमम् ।  
-स सर्वविद्-भजति मां सर्व-भावेन भारत ॥ १९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/18_yasmAtxaramatIto-/)
 
-यो मामेवमसम्मूढो जानाति पुरुषोत्तमम् ।  
-स सर्वविद्भजति मां सर्वभावेन भारत ॥ १९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.19" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/19_yo_mAmevamasammUD.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.19 …{Loading}…</h2></summary>
 
-इदञ्च पुरुषोत्तमत्वं व्यावहारिकमिति शङ्कां निवारयितुमाह– यो मामेवमसम्मूढो जानाति पुरुषोत्तमम् । स सर्वविद्भजति मां सर्वभावेन भारत इति । एवं पूर्वोक्तव्युत्पत्त्या, नत्वश्वकर्णादिशब्दवत् सङ्केतमात्रेणेत्यर्थः । असम्मूढः सम्मोहरहितः । व्यावहारिकावस्थाया मायामयत्वेन सम्मोहरूपत्वात् ‘असम्मूढः’ इत्युक्त्या तद्राहित्यमेवोक्तं स्यात् । जडदेहादेर्नश्वरतया, क्षराक्षरभेदेन द्विविधचेतनयोर्भृत्यतया, स्वस्य उत्तमतया च ज्ञानात् ‘स सर्ववित्’ इत्युक्तम् । सर्वभावेन सर्वेण भावेन चेष्टापरपर्यायप्रकारेण, सर्वप्रकारेणेत्यर्थः । सर्वमनोवृत्त्या वा । पूर्वोक्तप्रमेयमनुसृत्य सर्वोत्तमपदार्थरूपतयेति वा अर्थः । शाकपार्थिवादिव्यपदेशेषु मध्यमपदलोपस्य बहुलमुपलम्भात् प्रागुक्तसर्वोत्तमत्वो- पलक्षितसमस्तमद्गुणानां भावेन । असम्मूढपदसूचितसत्तया वा । ‘भावः पदार्थे सत्तायां चेष्टाभिप्रायजन्मसु’ इत्यमरः । मां भजति सेवते, सर्वोत्तमत्त्ववेदनमेव महती सेवेत्यर्थः । सर्वभावेन सर्वरूपत्वेन मां भजतीत्यर्थस्तु ‘भज सेवायाम्’ इति धातुविरुद्धत्वात् पूर्वश्लोके पूर्वार्धे चोक्तसर्वोत्तमत्त्वविरुद्धत्वाच्च महाननर्थ एव ।
-</details>
-</details>
+यो **माम्** एवम् असम्मूढो  
+**जानाति** पुरुषोत्तमम्।  
+स सर्व-विद् **भजति मां**  
+सर्वभावेन भारत॥15.19॥
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इति गुह्यतमं शास्त्रम् इदमुक्तं मयाऽनघ ।  
-एतद्बुद्ध्वा बुद्धिमान् स्यात् कृत-कृत्यश् च भारत ॥ २० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/19_yo_mAmevamasammUD/)
 
-इति गुह्यतमं शास्त्रमिदमुक्तं मयाऽनघ ।  
-एतद्बुद्ध्वा बुद्धिमान्स्यात्कृतकृत्यश्च भारत ॥ २० ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/19_yo_mAmevamasammUD.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/19_yo_mAmevamasammUD.md"></div>
 </details>
 
-<details><summary>माध्वम्</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 15.20" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/20_iti_guhyatamam.md">
 
-<details><summary>लक्षालङ्कारः</summary>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 15.20 …{Loading}…</h2></summary>
 
-एतद्बुद्ध्वा बुद्धिमान् स्यात् कृतकृत्यश्च भारत इत्यत्र बुद्धिमान् अपरोक्षज्ञानी । कृतकृत्यो मुक्तः ।
-</details>
-</details>
+इति **गुह्यतमं शास्त्रम्**  
+इदम् **उक्तं** मयाऽनघ।  
+एतद् बुद्ध्वा **बुद्धिमान् स्यात्**  
+कृत-कृत्यश् च भारत॥15.20॥
 
-<details><summary>टीका</summary>
-
-6-39-* पुराणपुरुषोत्तमयोगोनाम इति माध्वपाठः ॥
-</details>
 </details>
 
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/15_puruShottama-yogaH/20_iti_guhyatamam/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/20_iti_guhyatamam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^वादिराजः - लक्षालङ्कारः$" title="वादिराजः - लक्षालङ्कारः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/20_iti_guhyatamam.md"></div>
+</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 

@@ -16,7 +16,7 @@ title = "65 मन्मना भव"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/65_manmanA_bhava.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु।  
 मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे॥18.65॥
@@ -33,6 +33,7 @@ title = "65 मन्मना भव"
 ॥18.65॥  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥18.65॥ "मन्मना भव" इत्य् अस्याव्यवहित-फल-साधनतया  
@@ -52,6 +53,7 @@ title = "65 मन्मना भव"
 इत्यादिषु विहितं  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "वेदाहम्" इत्यादि-पुरुष-सूक्त-वाक्योपादानम्  
@@ -71,6 +73,7 @@ title = "65 मन्मना भव"
 वेदन-ध्यानोपासनादि-शब्द-वाच्यं  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 वेदनं ह्य् अत्रोक्तम्; न तु भक्तिर् इत्य् अत्राऽऽह --  
@@ -115,6 +118,7 @@ title = "65 मन्मना भव"
 दर्शन-समानाकारं स्मृति-सन्तानम्  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 स्वप्न-धी-गम्यम् इत्याद्य्-उपबृंहणाभिप्रेत-वैशद्य-विशिष्ट-स्मृतिर् एव --  
@@ -143,6 +147,7 @@ title = "65 मन्मना भव"
 इह **मन्मना भव** इति विधीयते।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 18.65 What is enjoined in Vedanta texts such as 'I know the Great Person of the radiance of the sun, who is beyond this Prakrti. Knowing Him thus, one becomes here immortal; there is no path for immortality' (Sve. U., 3.8); what is designated by words such as knowledge (Vedanta), meditation (Dhyana) and worship (Upasana); what is of the form of direct perception (Darsana) having the character of continuous succession of memory of a surpassingly loving nature to the worshipped - it is this that is enjoined herein by the words 'Focus your mind on Me,'
@@ -164,6 +169,7 @@ title = "65 मन्मना भव"
 अत्यर्थ-मत्प्रियत्वेन च निरतिशय-प्रियां स्मृति-सन्ततिं कुरुष्वेत्य् अर्थः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Be My devotee.' It means, be one to whom I am incomparably dear. Since I am the object of superabundant love, meditate on Me, i.e., practise the succession of memory of unsurpassed love of Me. Such is the meaning.
@@ -187,6 +193,7 @@ title = "65 मन्मना भव"
 आराधनं हि परिपूर्ण-शेष-वृत्तिः।+++(5)+++  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Be My worshipper (yaji). Here also the expression, 'Be My devotee' is applicable. Yajna is worship. Worship Me as one exceedingly dear to you. Worship (Aradhana) is complete subservience to the Lord.
@@ -212,6 +219,7 @@ Be My worshipper (yaji). Here also the expression, 'Be My devotee' is applicable
 मय्य् अतिमात्र-प्रह्वीभावम् अत्यर्थ-प्रियं कुर्व् इत्य् अर्थः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Prostrate before Me. Prostration means bowing down. The meaning is: Bow down humbly before Me with great love.
@@ -232,6 +240,7 @@ Prostrate before Me. Prostration means bowing down. The meaning is: Bow down hum
 एवं वर्तमानो **माम् एवैष्यसी**त्य् एतत्  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **एवं वर्तमान** इति --  
@@ -251,11 +260,10 @@ Prostrate before Me. Prostration means bowing down. The meaning is: Bow down hum
 इति पूर्वम् एवोक्तम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-Renouncing thus all ego-centredness, you shall come to Me. I make this solemn promise to you. Do not take it as a mere flattery. For you are dear to Me. It has been already stated,
-'For I am inexpressibly dear to the man of knowledge and dear is he to
-Me' (7.17).
+Renouncing thus all ego-centredness, you shall come to Me. I make this solemn promise to you. Do not take it as a mere flattery. For you are dear to Me. It has been already stated, 'For I am inexpressibly dear to the man of knowledge and dear is he to Me' (7.17).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -298,6 +306,7 @@ Me' (7.17).
 इति।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He in whom there is surpassing love for Me, I hold him also as surpassingly dear to Me. Conseently, not being able to bear separation from him, I myself will enable him to attain Me. It is this truth alone that has been solemnly declared to you in the expression that 'you shall come to Me alone.'
@@ -317,7 +326,34 @@ He in whom there is surpassing love for Me, I hold him also as surpassingly dear
 
 <details><summary>Govindacharya</summary>
 
-'Be thou of My thought, be My lover, My worshipper; do thou prostrate to Me. To Myself thou wilt come. In troth I promise (this) unto thee; (for) thou art sweet unto Me.'footnote{Cp: Kṛishṇa giving this assurance to Draupadi: 'Dyauḥ patet, pṛithivi siryet, himavan ṣakati bhavet ṣushyet toyanidhiḥ Krishne! na me mogham vacho Chavet.'}
+'Be thou of My thought, be My lover, My worshipper; do thou prostrate to Me. To Myself thou wilt come. In troth I promise (this) unto thee; (for) thou art sweet unto Me.'[^gov_v_18_65_1]
+
+[^gov_v_18_65_1]: Cp: Kṛishṇa giving this assurance to Draupadi: 'Dyauḥ patet, pṛithivi siryet, himavan ṣakati bhavet ṣushyet toyanidhiḥ Krishne! na me mogham vacho Chavet.'
+
+Manmanā bhava='Be thou etc.,' expresses a Divine Command embodied in such Vedānta texts as:
+
+'This Transcendent Purusha, of the radiance of the Sun, Who is beyond tamas (matter), I know by meditation. Knowing Him thus, one becomes here immortal. There exists no other Road for Immortality.'[^gov_18_65_1]
+
+[^gov_18_65_1]: Tait: Araṇ: III-12: 'Vedāham etam etc.' Sve: iii. 8.
+
+Be thou of My thought: is with reference to one's thought being of that kind which is implied by such expressions as vedana, dhyāna, upāsana etc., signifying an unbroken succession of memory, intensely made vivid, so much so as to approach the reality of a sensible experience; and this joined to deep devotion,—all directed to Me (as the Subject of this meditation.)
+
+Mad-bhaktaḥ=My lover; inasmuch as I am to thee dear, make thy constant thought (or meditation) of Me intensely loving, (or full of the exuberance of thy emotional mature.)
+
+Mad-yāji = My worshipper. Yajana = pūjana = ārādhanam = worship (and therefore not a mere dry formal observance of ceremonial ritual such as Jyotishṭhoma,—Tāt-chan.) 'My worshipper,' should be read with 'My lover', implying that the worship or services rendered to Me should be full of love. Worship means the carrying out of the entire round of services which are incumbent on a liege (to his Sovereign and Master).
+
+Mām namas-kuru:, namas = namanam = bending, implying the utmost attitude of reverence, love and humility to Me. Prastrate to Me is thus not a mere physical genuflexion; but the physical is to constitute outwardly the sincere expression of the love etc., felt within,—Tāt-chan).
+
+If thy conduct be like this, then wilt thou come to Myself. This is a Truth of which I give thee assurance; about which I make thee promise. It is not to be interpreted as a mere hollow persuasion addressed to thee, by reason that thou art My beloved. Was it not already statedthus?: I am verily dear to the wise, and he too is dear to Me.' (Gī: VII-17).
+
+Where there is in his heart much love for Me, much love on My part there is for him; so much so that I should hardly bear separation from him; and therefore will join him to Myself. 'Thou shalt come to Myself': is then Truth, and nothing but Truth, for which I pledge and vouch in the most positive manner.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Focus your mind (meditate) on Me (Bhagavaan Sri-Krishna), become ever devoted to Me, worship Me always, with unwavering devotion, prostrate before Me and you will attain Me only, and truly, I promise you, as you (Arjuna) are very dear to Me (Bhagavaan Sri-Krishna).
+
+(SwethaaSwathaara-Upanishat says in 3-8 - वेदाहम् एतं पुरुषं महान्तम् आदित्य-वर्णं तमसः परस्तात् । तम् एव विदित्वाति-मृत्युम् एति नान्यः पन्था विद्यते ऽयनाय ॥ This is a unique Promise given by Bhagavaan Sri-Krishna, in the name of Truth – Sathyam, that we will attain Him with Meditation - Dhyaana, Worship – Upaasana also called AaraaDhana, with absolute faith in our Supreme Lord Sriman-Narayana, with Mahaa-ViSvaasam and supremely abundant love. Similar statements are also there in Bhagavad-Gita 7-17: “… तेषां ज्ञानी नित्य-युक्त - एक-भक्तिर् विशिष्यते । प्रियो हि ज्ञानिनो ऽत्यर्थम् अहं स च मम प्रियः ॥ …).
 </details>
 </details>
 
@@ -329,154 +365,173 @@ He in whom there is surpassing love for Me, I hold him also as surpassingly dear
 <details><summary>शङ्करः</summary>
 
 ॥18.65॥ --,**मन्मनाः भव** मच्-चित्तः **भव।  
-मद्-भक्तः** भव मद्-भजनो भव।  
-**मद्याजी** मद्-यजनशीलो भव।  
-**मां नमस्-कुरु** नमस्-कारम् अपि ममैव कुरु।  
-तत्र एवं वर्तमानः वासुदेवे एव समर्पित-साध्य-साधन-प्रयोजनः **माम् एव एष्यसि** आगमिष्यसि।  
-**सत्यं ते** तव **प्रतिजाने;** सत्यां प्रतिज्ञां करोमि एतस्मिन् वस्तुनि इत्य् अर्थः यतः **प्रियः असि मे।** एवं भगवतः सत्य-प्रतिज्ञत्वं बुद्ध्वा  
-भगवद्-भक्तेः अवश्यंभावि मोक्ष-फलम् अवधार्य  
-भगवच्छरणैकपरायणः भवेत् इति वाक्यार्थः॥
-</details>
+मद्-भक्तः** भव मद्-भजनो भव।   
+**मद्याजी** मद्-यजनशीलो भव।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.65॥ --,**मन्मनाः भव** मच्चित्तः **भव। मद्भक्तः** भव मद्भजनो भव। **मद्याजी** मद्यजनशीलो भव। **मां नमस्कुरु** नमस्कारम् अपि ममैव कुरु। तत्र एवं वर्तमानः वासुदेवे एव समर्पितसाध्यसाधनप्रयोजनः **मामेव एष्यसि** आगमिष्यसि। **सत्यं ते** तव **प्रतिजाने;** सत्यां प्रतिज्ञां करोमि एतस्मिन् वस्तुनि इत्यर्थः यतः **प्रियः असि मे।** एवं भगवतः सत्यप्रतिज्ञत्वं बुद्ध्वा भगवद्भक्तेः अवश्यंभावि मोक्षफलम् अवधार्य भगवच्छरणैकपरायणः भवेत् इति वाक्यार्थः॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.65 Bhava manmana, have your mind fixed on Me; be mad-bhaktah, My
-devotee; be a madyaji,sacrificer to Me, be engaged in sacrifices to Me;
-namaskuru, bow down; mam, to Me. Offer ever your salutations to Me
-alone. Continuing thus in them, by surrendering all ends, means and
-needs to Vasudeva only, esyasi, you will come; mam, to Me; eva, alone.
-(This) satyam, truth: do I pratijane, promise; te, to you, i.e. in this
-matter I make this true promise. For, asi, you are; priyah, dear; me, to
-Me. The idea conveyed by the passage is: Having thus understood that the
-Lord is true in His pormise, and knowing for certain that liberation is
-the unfailing result of devotion to the Lord, one should have dedication
-to God as his only supreme goal. Having summed up surrender to God as
-the highest secret of steadiness in Karma-yoga, there-after, with the
-idea that complete realization, which is the fruit of adherence to
-Karma-yoga and which has been enjoined in all the Upanisads, has to be
-spoken about, the Lord says:
+18.65 Bhava manmana, have your mind fixed on Me; be mad-bhaktah, My devotee; be a madyaji,sacrificer to Me, be engaged in sacrifices to Me; namaskuru, bow down; mam, to Me.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.65॥ वे वचन कौनसे हैं सो कहते हैं --, तू मुझमें मनवाला अर्थात्
-मुझमें चित्तवाला हो; मेरा भक्त अर्थात् मेरा ही भजन करनेवाला हो और मेरा
-ही पूजन करनेवाला हो; तथा मुझे ही नमस्कार कर; अर्थात् नमस्कार भी मुझे ही
-किया कर। इस प्रकार करता हुआ; अर्थात् मुझ वासुदेवमें ही ( अपने ) समस्त
-साध्य; साधन और प्रयोजनको समर्पण करके तू मुझे ही प्राप्त होगा। इस विषयमें
-मैं तुझसे सत्य प्रतिज्ञा करता हूँ क्योंकि तू मेरा प्रिय है। कहनेका
-अभिप्राय यह है कि इस प्रकार भगवान्को सत्यप्रतिज्ञ जानकर तथा भगवान्की
-भक्तिका फल निःसन्देह -- ऐकान्तिक मोक्ष है -- यह समझकर; मनुष्यको केवल
-एकमात्र भगवान्की शरणमें ही तत्पर हो जाना चाहिये।
+॥18.65॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.65॥ तदेव प्रश्नद्वारा विवृणोति -- **किं तदित्यादिना।** उत्तरार्धं
-व्याचष्टे -- **तत्रेति।** एवमुक्तया रीत्या वर्तमानस्त्वं तस्मिन्नेव
-वासुदेवे भगवत्यर्पितसर्वभावो मामेवागमिष्यसीति संबन्धः। सत्यप्रतिज्ञाकरणे
-हेतुमाह -- **यत इति।** इदानीं वाक्यार्थं श्रेयोऽर्थिनां
-प्रवृत्त्युपयोगित्वेन संगृह्णाति -- **एवमिति।**
+॥18.65॥ तदेव प्रश्नद्वारा विवृणोति -- **किं तदित्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ्ऩैये सिन्दिप्पवऩाग आगु। ऎऩ्ऩुडैय पक्तऩाग वुम्, ऎऩ्ऩैये पजिप्पवऩागवुम् आगु। ऎऩ्ऩैये पजऩै सॆय्। ऎऩ्ऩैये नमस्कारम् सॆय्।
+
+</details>
+
+</details>
+
+  
+**मां नमस्-कुरु** नमस्-कारम् अपि ममैव कुरु।   
+तत्र एवं वर्तमानः वासुदेवे एव समर्पित-साध्य-साधन-प्रयोजनः **माम् एव एष्यसि** आगमिष्यसि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Offer ever your salutations to Me alone. Continuing thus in them, by surrendering all ends, means and needs to Vasudeva only, esyasi, you will come; mam, to Me; eva, alone.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे वचन कौनसे हैं सो कहते हैं --, तू मुझमें मनवाला अर्थात् मुझमें चित्तवाला हो; मेरा भक्त अर्थात् मेरा ही भजन करनेवाला हो और मेरा ही पूजन करनेवाला हो; तथा मुझे ही नमस्कार कर; अर्थात् नमस्कार भी मुझे ही किया कर। इस प्रकार करता हुआ; अर्थात् मुझ वासुदेवमें ही ( अपने ) समस्त साध्य; साधन और प्रयोजनको समर्पण करके तू मुझे ही प्राप्त होगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उत्तरार्धं व्याचष्टे -- **तत्रेति।** एवमुक्तया रीत्या वर्तमानस्त्वं तस्मिन्नेव वासुदेवे भगवत्यर्पितसर्वभावो मामेवागमिष्यसीति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुन्दुगॊण्डु वासुदेवऩागिय ऎऩ्ऩिडत्तिल् ऎल्ला सादऩ सात्तियङ्गळिऩ् पिरयोजऩङ्गळै अर्प्पित्तदऩ् पिरयोजऩमागिय ऎऩ्ऩैये अडैवाय्। इन्द विषयत्तिल् उऩक्कु सत्तियम् सॆय्गिऱेऩ्। एऩॆऩिल् ऎऩक्कु नी पिरियमाऩव ऩाय् इरुक्किऱाय्।
+
+</details>
+
+</details>
+
+  
+**सत्यं ते** तव **प्रतिजाने;** सत्यां प्रतिज्ञां करोमि एतस्मिन् वस्तुनि इत्य् अर्थः यतः **प्रियः असि मे।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(This) satyam, truth: do I pratijane, promise; te, to you, i.e. in this matter I make this true promise. For, asi, you are; priyah, dear; me, to Me.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस विषयमें मैं तुझसे सत्य प्रतिज्ञा करता हूँ क्योंकि तू मेरा प्रिय है।
+
+</details>
+
+</details>
+
+एवं भगवतः सत्य-प्रतिज्ञत्वं बुद्ध्वा  
+भगवद्-भक्तेः अवश्यंभावि मोक्ष-फलम् अवधार्य  
+भगवच्छरणैकपरायणः भवेत् इति वाक्यार्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea conveyed by the passage is: Having thus understood that the Lord is true in His pormise, and knowing for certain that liberation is the unfailing result of devotion to the Lord, one should have dedication to God as his only supreme goal. Having summed up surrender to God as the highest secret of steadiness in Karma-yoga, there-after, with the idea that complete realization, which is the fruit of adherence to Karma-yoga and which has been enjoined in all the Upanisads, has to be spoken about, the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कहनेका अभिप्राय यह है कि इस प्रकार भगवान्को सत्यप्रतिज्ञ जानकर तथा भगवान्की भक्तिका फल निःसन्देह -- ऐकान्तिक मोक्ष है -- यह समझकर; मनुष्यको केवल एकमात्र भगवान्की शरणमें ही तत्पर हो जाना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सत्यप्रतिज्ञाकरणे हेतुमाह -- **यत इति।** इदानीं वाक्यार्थं श्रेयोऽर्थिनां प्रवृत्त्युपयोगित्वेन संगृह्णाति -- **एवमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु पगवाऩुडैय सत्य पिरदिक्ञैयै अऱिन्दु पग वाऩै पक्ति सॆय्वदिऩाल् अवसियम् मोक्षबलऩ् किडैक्कुम् ऎऩ्ऱु अऱिन्दु पगवाऩै सरणडैदलिलेये ईडुबाडु एऱ्पड वेण्डुम् ऎऩ्बदु वाक्कियार्त्तमागुम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.65॥ तद् एव गुह्यतमं हितम् आह -- **मन्मना इति।** अहं
-प्रत्यग्-आत्मानन्दैक-घनः परिपूर्णस्  
+॥18.65॥ तद् एव गुह्यतमं हितम् आह -- **मन्मना इति।** अहं प्रत्यग्-आत्मानन्दैक-घनः परिपूर्णस्  
 तद् आकारं मनो यस्य स मन्मनाः भव।  
-एतेन
-ब्राह्मात्माभेदो ऽपि साक्षात्-करणीय इत्य्-उत्तर-षट्कार्थ उक्तः।  
-कथम् एवं-विधा
-ज्ञान-निष्ठा लभ्यते ऽत आह -- **मद्-भक्तो भव।** एतेन भगवद्-उपासनात्मको
-मध्यमषट्कार्थ उक्तः।  
-कथम् अल्प-पुण्यस्य भक्तिर् उदेष्यतीत्यत आह -- मद्याजी
-भगवद्-अर्थ-कर्म-करण-शीलो भव।  
+एतेन ब्राह्मात्माभेदो ऽपि साक्षात्-करणीय इत्य्-उत्तर-षट्कार्थ उक्तः।  
+कथम् एवं-विधा ज्ञान-निष्ठा लभ्यते ऽत आह -- **मद्-भक्तो भव।** एतेन भगवद्-उपासनात्मको मध्यमषट्कार्थ उक्तः।  
+कथम् अल्प-पुण्यस्य भक्तिर् उदेष्यतीत्यत आह -- मद्याजी भगवद्-अर्थ-कर्म-करण-शीलो भव।  
 एतेन कर्म-प्रधान आद्य्-अषट्कार्थो विवृतः।  
-ननु यस्य
-भगवद्-याजित्वं न संभवति दारिर्द्यात्स्त्र्याद्य्-अभावाद् वा तस्य
-भगवद्-भक्ति-दौर्लभ्याद् ब्रह्माकारा चेतो वृत्ति-दुर्लभतरेत्याशङ्क्याह -- मां
-नमस्कुरु प्राकृतभक्त्यैव प्रतिमादौ भगवन्तं सर्वोपचार-समर्पणेन
-नमस्कारादिना सम्यग् आराधयेत्यर्थः।  
-तथाचाश्वलायनो नमस्-कारस्यैव
-यज्ञत्वमुदाहर-तियो नमसा स्वध्वरः  
-इति यज्ञो वै नम इति हि ब्राह्मणं भवति
-इति च।  
-एवम् उक्तस्य सोपान-त्रया-रूढस्य फलम् आह -- **माम् इति।** माम् एव तत्-पदार्थं
-सर्व-जगत्-कारणं सर्वेश्वरं सर्वशक्तिमखण्डैक-रसं त्वं एष्यसि प्राप्स्यसि
-बिम्ब इव प्रतिबिम्बं; घटाकाश इव महाकाशम्।  
+ननु यस्य भगवद्-याजित्वं न संभवति दारिर्द्यात्स्त्र्याद्य्-अभावाद् वा तस्य भगवद्-भक्ति-दौर्लभ्याद् ब्रह्माकारा चेतो वृत्ति-दुर्लभतरेत्याशङ्क्याह -- मां नमस्कुरु प्राकृतभक्त्यैव प्रतिमादौ भगवन्तं सर्वोपचार-समर्पणेन नमस्कारादिना सम्यग् आराधयेत्यर्थः।  
+तथाचाश्वलायनो नमस्-कारस्यैव यज्ञत्वमुदाहर-तियो नमसा स्वध्वरः  
+इति यज्ञो वै नम इति हि ब्राह्मणं भवति इति च।  
+एवम् उक्तस्य सोपान-त्रया-रूढस्य फलम् आह -- **माम् इति।** माम् एव तत्-पदार्थं सर्व-जगत्-कारणं सर्वेश्वरं सर्वशक्तिमखण्डैक-रसं त्वं एष्यसि प्राप्स्यसि बिम्ब इव प्रतिबिम्बं; घटाकाश इव महाकाशम्।  
 अस्मिन्नर्थे शपथं करोति।  
-ते तव
-पुरः सत्यं अबाधितार्थ-भूतं प्रतिजाने प्रतिज्ञां करोमि मामेवैष्यसीति।
-प्रियो ऽसि मे यतस्त्वं मे मम प्रियो ऽसि अतः प्रतारणानर्हे त्वयि सत्यम् एवाहं
-ब्रवीमीत्यर्थः।
+ते तव पुरः सत्यं अबाधितार्थ-भूतं प्रतिजाने प्रतिज्ञां करोमि मामेवैष्यसीति। प्रियो ऽसि मे यतस्त्वं मे मम प्रियो ऽसि अतः प्रतारणानर्हे त्वयि सत्यम् एवाहं ब्रवीमीत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.65॥ किं तद् इत्य् अपेक्षायाम् आह -- मन्-मना मयि भवति वासुदेवे मनो यस्य स
-मच्-चित्तो भव सर्वदा माम् एव चिन्तय।  
-मद्-भक्तो मच्छ्रवण-कीर्तनादिमद्-भजनो भव।
-मद्याजी मद्-यजन-शीलो भव।  
+॥18.65॥ किं तद् इत्य् अपेक्षायाम् आह -- मन्-मना मयि भवति वासुदेवे मनो यस्य स मच्-चित्तो भव सर्वदा माम् एव चिन्तय।  
+मद्-भक्तो मच्छ्रवण-कीर्तनादिमद्-भजनो भव। मद्याजी मद्-यजन-शीलो भव।  
 मां नमस्कुरु नमस्कारम् अपि माम् एव कुरु।  
-तत्रैव
-वर्तमानो मयि वासुदेव एव समर्पित-साध्य-साधन-प्रयोजनो मामेवैष्यसि आगमिष्यसि
-मद्-अभेद-ज्ञानं प्राप्यस्यसि।  
-अस्मिन्नर्थे सत्यं ते तव प्रतिजाने सत्यां
-प्रतिज्ञां करोमि।  
+तत्रैव वर्तमानो मयि वासुदेव एव समर्पित-साध्य-साधन-प्रयोजनो मामेवैष्यसि आगमिष्यसि मद्-अभेद-ज्ञानं प्राप्यस्यसि।  
+अस्मिन्नर्थे सत्यं ते तव प्रतिजाने सत्यां प्रतिज्ञां करोमि।  
 यतः प्रियो ऽसि मे।  
-तथाच मम भगवतः सत्य-प्रतिज्ञत्वं
-बुद्ध्वा मद्-भक्तेर् अवश्भावि मत्-प्राप्ति-फलत्वम् अवधार्य मच्छरणैकपरायणो भवेति
-वाक्यार्थः।
+तथाच मम भगवतः सत्य-प्रतिज्ञत्वं बुद्ध्वा मद्-भक्तेर् अवश्भावि मत्-प्राप्ति-फलत्वम् अवधार्य मच्छरणैकपरायणो भवेति वाक्यार्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.65॥ तद् एवाह -- मन्-मना भवेति।  
-मयि भगवति वासुदेवे मनो यस्य स मन्-मना भव
-सदा मां चिन्तय।  
+मयि भगवति वासुदेवे मनो यस्य स मन्-मना भव सदा मां चिन्तय।  
 द्वेषेण कंस-शिशुपालादिर् अपि तथात आह।  
-मद्-भक्तः प्रेम्णा
-मय्य्-अनुरक्तो मद्-विषयेणानुरागेण सदा मद्-विषयं मनः कुर्व् इति विधीयते।
-त्वद्-विषयो ऽनुराग एव केन स्यादित्यत आह।  
-मद्याजी मां यष्टुं पूजयितुं शीलं
-यस्य स सदा मत्-पूजापरो भव।  
-पूजोपकरणाभावे तु मां नमस्कुरु कायेन वाचा मनसा
-च प्रह्वी-भवनेनाराधय।  
-इदं चार्चन-वन्दनाद्य्-अन्येषाम् अपि
-भागवत-धर्माणाम् उपलक्षणम्।  
-तथा चोक्तं श्री-भागवते श्रवणं कीर्तनं विष्णोः
-स्मरणं पाद-सेवनम्।  
+मद्-भक्तः प्रेम्णा मय्य्-अनुरक्तो मद्-विषयेणानुरागेण सदा मद्-विषयं मनः कुर्व् इति विधीयते। त्वद्-विषयो ऽनुराग एव केन स्यादित्यत आह।  
+मद्याजी मां यष्टुं पूजयितुं शीलं यस्य स सदा मत्-पूजापरो भव।  
+पूजोपकरणाभावे तु मां नमस्कुरु कायेन वाचा मनसा च प्रह्वी-भवनेनाराधय।  
+इदं चार्चन-वन्दनाद्य्-अन्येषाम् अपि भागवत-धर्माणाम् उपलक्षणम्।  
+तथा चोक्तं श्री-भागवते श्रवणं कीर्तनं विष्णोः स्मरणं पाद-सेवनम्।  
 अर्चनं वन्दनं दास्यं सख्यम् आत्म-निवेदनम्।  
-इति
-पुंसार्पिता विष्णौ भक्तिश्चेन्नव-लक्षणा।  
-क्रियते भगवत्यद् वा
-तन्मन्ये ऽधीतम् उत्तमम्॥  
+इति पुंसार्पिता विष्णौ भक्तिश्चेन्नव-लक्षणा।  
+क्रियते भगवत्यद् वा तन्मन्ये ऽधीतम् उत्तमम्॥  
 इति।  
 एतच् च भक्ति-रसायने व्याख्यातं विस्तरेण।  
-एवं
-सदा भागवत-धर्मानुष्ठानेन मय्य्-अनुरागोत्पत्त्या मन्मनाः सन् मां भगवन्तं
-वासुदेवम् एव एष्यसि प्राप्स्यसि वेदान्त-वाक्य-जनितेन मद्-बोधेन।  
-त्वं-चात्र
-संशयं माकार्षीः।  
-सत्यं यथार्थं तुभ्यं प्रतिजाने सत्याम् एव प्रतिज्ञां
-करोम्यस्मिन्नर्थे।  
+एवं सदा भागवत-धर्मानुष्ठानेन मय्य्-अनुरागोत्पत्त्या मन्मनाः सन् मां भगवन्तं वासुदेवम् एव एष्यसि प्राप्स्यसि वेदान्त-वाक्य-जनितेन मद्-बोधेन।  
+त्वं-चात्र संशयं माकार्षीः।  
+सत्यं यथार्थं तुभ्यं प्रतिजाने सत्याम् एव प्रतिज्ञां करोम्यस्मिन्नर्थे।  
 यतः प्रियो ऽसि मे।  
-प्रियस्य प्रतारणा नोचितैवेति भावः।
-सत्यं ते प्रारब्धकर्मणो ऽन्ते सति मामेष्य् असीति वा।  
-अनुवादापेक्षया
-विश्वास–दार्ढ्य-प्रयोजनं प्रथमं व्याख्यातम् एव श्रेयः।  
-अनेन
-यत् पूर्वमुक्तंयतः प्रवृत्तिर् भूतानां येन सर्वम् इदं ततम्।  
-स्व-कर्मणा
-तम् अभ्यर्च्य सिद्धिं विन्दति मानवः।  
-इति तद् व्याख्यातं
-मच्छब्देनेश्वरत्व-प्रकटनात्।
+प्रियस्य प्रतारणा नोचितैवेति भावः। सत्यं ते प्रारब्धकर्मणो ऽन्ते सति मामेष्य् असीति वा।  
+अनुवादापेक्षया विश्वास–दार्ढ्य-प्रयोजनं प्रथमं व्याख्यातम् एव श्रेयः।  
+अनेन यत् पूर्वमुक्तंयतः प्रवृत्तिर् भूतानां येन सर्वम् इदं ततम्।  
+स्व-कर्मणा तम् अभ्यर्च्य सिद्धिं विन्दति मानवः।  
+इति तद् व्याख्यातं मच्छब्देनेश्वरत्व-प्रकटनात्।
 </details>
 
 <details><summary>रामरायः - ६५</summary>
@@ -541,6 +596,8 @@ spoken about, the Lord says:
 <details><summary>Mahadeva Sastri</summary>
 
 Fix thy thought on Me, be devoted to Me, worship Me, do homage to Me. Thou shalt reach Myself. The truth do I declare to thee; (for) thou art dear to Me.
+
+Thou shalt reach Myself: thus acting—i.e., looking up to Vāsudeva alone as thy aim, means, and end—thou shalt come to Me. In this matter I make a solemn promise.—The meaning of the verse is this: Thus, knowing that the Lord's declarations are true, and being convinced that moksha is a necessary result of devotion to the Lord, one should look to the Lord as the highest and sole Refuge.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -601,6 +658,16 @@ Fix thy thought on Me, be devoted to Me, worship Me, do homage to Me. Thou shalt
 एवं मत्सत्य-प्रतिज्ञां बुद्ध्वा मद्-भक्तेर् अपि कैवल्य-हेतुत्वम् अवधार्य  
 मद्-एक-शरणानां सर्व-वेदान्तसिद्धान्तार्थो वक्तव्य इत्याह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-किं तद् ? इत्याह-मन्मना इति । व्याख्या-"मन्मना भव मच्चित्तो भव, मद्भक्तो भव मद्भजनो भव, मद्याजी मद्-यजनशीलो भव मां नमस्कुरु नमस्कारमपि ममैव कुरु । तत्रैवं वर्तमानो वासुदेवे एव समर्पितसर्वसाध्यसाधनप्रयोजनो माम् एव एष्यसि आगमिष्यसि । सत्यं ते तव प्रतिजाने सत्यां प्रतिज्ञां करोमि एतस्मिन् वस्तुनि इत्यर्थः । यतः प्रियोऽसि मे । एवं भगवतः सत्यप्रतिज्ञत्वं बुद्ध्वा भगवद्भक्तेरवश्यंभावि मोक्षफलम् अवधार्य भगवच्छरणैकपरायणो भवेद्, इति वाक्यार्थः ॥" इति भाष्यम् । अत्र भव शब्दस्य च सर्वत्र मन्मना इत्यादौ अन्वयः प्रतीयते भाष्यदिशा-प्रतीयते च मन्मनस्त्वादीनाम् उपलक्षणार्थत्वं सकल साध्य साधन प्रयोजन समर्पणस्येति । अत एव ऽनमस्कारमपि ममैव कुरुऽ
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+किंच त्वं मद्याजी मामेव बाह्येंद्रियैः यजितुं पूजितुं शीलं यस्य सः मद्याजी भव । किंच त्वं मां सर्वान्तर्यामिणं नमस्कुरु नमस्कारं कुरु। अनेन किं स्यात् इत्याह । त्वं मामेव एष्यसि पुनर्जन्म न प्राप्स्यसि । अहं ते त्वां प्रति सत्यं यथा स्यात्तथा प्रतिजाने प्रतिज्ञां करोमि । ननु-मां प्रति प्रतिज्ञाकरणे को हेतुः तत्राह । हे पार्थ ! त्वं मे मह्यं अत्यंतं प्रियः इष्टः असि । त्वमेव अहं अहमेव त्वं इति ऐक्यानुभवाय प्रतिज्ञां करोमीति भावः ।  
+ततोपि गुह्यतमं आह । सर्वधर्मानिति । हे अर्जुन ! त्वं सर्वधर्मान् सर्वे संपूर्णाश्च ते धर्माः तत्त्वमस्यादिमहावाक्यधर्माः सर्वधर्माः तान् सर्वधर्मान् कृपालुना सद्गुरुणा तत्त्वमसीति प्रथमं महावाक्यं उपदिष्टं तत्र धर्मान् सर्वज्ञत्वं किंचिज्ज्ञत्वं अपरोक्षत्वं परोक्षत्वं पूर्णत्वं सद्धयत्वं अनात्मत्वं ब्रह्मत्वं इति अविद्याकल्पितान् एकादशस्थान् विरुद्धान् तत्त्वंपदगतान् सर्वधर्मान् परित्यज्य अन्योन्यव्यभिचारित्वात् मिथ्यारूपान् त्यक्त्वा एकं सजातीयविजातीयस्वगतभेदरहितं मां परमेश्वरं शरणं व्रज आश्रयं व्रज उपाधिपरित्यागेन अखंडं भज । ननु-ये धर्माः अनादिपरंपरया प्राप्ताः मया त्यक्ताः संतः ते धर्माः त्वदधीनाः संतः मां कथं त्यक्ष्यंति इत्या शंक्याह । अहमिति । अत्र पापशब्देन धर्मग्रहणं लक्ष्यते । यावत् धर्माधर्मिभावः वर्त्तते तावत् दुःखरूपः संसारः न निवर्त्तते इति कृत्वा दुःखोपादानं धर्मः पापशब्देन उच्यते । तथा च अयं अर्थः । हे अर्जुन ! अहं धर्माधर्मनियंता त्वा त्वां बहिर्मुखं सर्वपापेभ्यः नाम सर्वधर्मेभ्यः मोक्षयिष्यामि मोचयिष्यामि । तेभ्यः वियुज्य स्वरूपेण युक्तं करिष्यामीत्यर्थः । तेभ्यः सर्वधर्मे-
 </details>
 </details>
 
@@ -619,9 +686,30 @@ Fix thy thought on Me, be devoted to Me, worship Me, do homage to Me. Thou shalt
 ॥18.65॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+’इदं तु ते गुह्यतमं’ इति प्रतिज्ञाय यज्ज्ञानादिपदोदितं गुह्यतमं तत्त्वमुक्तं तदेवात्र सर्वगुह्यतमं इति पुनरुच्यत इत्यन्यथाप्रतीतिनिरासायाह ॥ तत्त्वेति ॥ नात्र ’इति गुह्यतमं’ इति वाक्यशेषादुपसंहृतत्वं ज्ञातव्यम् । तर्हि किमत्र गुह्यतममुच्यत इत्यत आह ॥ अत्रेति ॥ ननु ’एतद्बुद्ध्वा बुद्धिमान् स्यात्’ इति साधनसारस्योपसंहृतत्वात् कथमत्र तदुक्तिरित्यत उक्तम् ॥ तत्त्वेति ॥ न तत्र साधनसारस्योपसंहाररूपेण भगवत्सर्वोत्तमत्वज्ञानप्रशंसा कृता । किन्तु तज्ज्ञानमात्रेण मोक्षसद्भावात् किमस्य महिमा वर्णनीय इति भगवत्प्रशंसार्थमेवेति भावः । तत्रोक्तगुह्यतमस्यात्रानुक्तत्वेवर्णनीय इति व्यर्थमित्यत आह ॥ मन्माना इति ॥ साधनसारस्य प्रागुक्तत्वात् तदपेक्षया भूय इत्युपपद्यत इति भावः । तर्हि पुनरुक्तिः स्यादित्यतः साधनसारोपसंहार इत्युक्तम् । ननु ’मन्मना भव’ इत्यादिनाऽन्यव्यावृत्तिपूर्वकं स्वभजनस्यात्रोपदिष्टत्वेन भगवत्सार्वोत्तमत्वमेवोक्तमिति कथं तत्त्वसारकथनं नेत्यत आह ॥ अर्थत इति ॥ सत्यमत्र विष्ण्वाधिक्यमुक्तमिति । तथाप्यन्यभजननिरासपूर्वकं स्वभजनोपदेशान्यथानुपपत्त्यैवोक्तम् । न तु मुखतः । अतो नात्र तत्त्वसारकथनमिति भावः ॥
+
+अन्यभजननिरासत्त्यात्र अकृतत्वात् कथमर्थतोऽपि विष्ण्वाधिक्यमुक्तमित्यत आह ॥ अनेति ॥ अन्यधर्मान् सर्वान् परित्यज्य मन्मान भवेत्येवं प्रकारेण सर्वधर्मान् परित्यज्येति वचनं मन्मना इत्याद्युक्तशेषत्वेन हि वर्तते । अतोऽन्यव्यावृत्तिपूर्वकं स्वभजनमत्रोपदिष्टमेवेति भावः । नन्वत्र मन्मना इत्याद्युक्तसर्वधर्मान् परित्यज्य मामेकं शरणं व्रजेत्युपदिश्यत इति किं न स्यादित्यत आह ॥ मामिति ॥ ’मामेकं शरणं व्रज’ इत्यनेननापि मन्मना इत्याद्युक्तस्यैव व्याख्यायमानत्वादन्यथाऽर्थकल्पने मन्मनस्त्वादिकं परित्यज्यानुतिष्ठस्य चेति व्याहतोक्तिः स्यीदिति भावः व्यर्थमिदमुक्तव्याखअयानमित्यतो निगमनात्मनेत्युक्तम् । मन्मना भवेत्यादिना किमुक्तं भवति मामेकं शरणं व्रज इति व्याख्यानत्वं द्रष्टव्यम् ।
+
+भवेदेतद्यदि भगवन्मनस्त्वादिकं शरणागतिः स्यात्, तदेव कुत इत्यत आह ॥ सर्वोत्तमत्वेति ॥ अत्र यथासम्भवं मन्मना इत्याद्युक्तार्थेनैकार्थत्वं द्रष्टव्यम् । त्रिविधा मनोवचनशरीरभवा । स्वभावतः न फलान्तरापेक्षया । मोक्षफलप्रदेत्यनेन मामेवैष्यसीत्युक्तार्थे भवति । मामेकमिति सर्वधर्मानित्यस्य व्याख्यानं द्रष्टव्यम् । ’अहं त्वा सर्व इत्यर्थः । नन्वर्जुनेन स्वोक्तमद्यापि नाङ्गीकृतम् । तत्कथं भगवता तद्बोधनं समाप्यत इत्याशंकां ’यथेच्छसि तथा कुरु’ इति यथेषअटाचरणमनुज्ञायत इत्यन्यथाप्रतीतिं पराकुर्वन् परिहरति ॥ यथेति ॥ भगवदुक्तानुसरणमर्जुनेन कृतमित्यत्रैवोक्तत्वात्
+</details>
+
 <details><summary>Subba Rau</summary>
 
 Let thy mind be in Me; be My votary; be sacrificer to Me; bow down to Me; Me alone thou shalt reach; this is true, I promise thee, (for) thou art beloved of Me.
+
+A. How is it possible to secure the aforesaid devotion &c.?
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** तदेवोच्यते– मन्मना इति ॥ मयि मनो यस्य स तथा, मम भक्तो भव । मद्याजी मद्यजनशीलो भव । माम् एव नमस्कुरु । एवं वर्तमानस्त्वं मत्प्रसादाल्लब्धज्ञानेन मामेवैष्यसि । अत्र च संशयं मा कार्षीः । सत्यं यथा तथैव ते तुभ्यं प्रतिजाने प्रतिज्ञां करोमि, यतस्त्वं मे प्रियोऽसि ॥ ६५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+मयि सदानन्तगुणे निरन्तरविच्छिन्नं मनो यस्य सः मन्मनाः। रागिणां विषयेष्विवातिप्रीत्या स्वाभाविकमनोवृत्तीर्मय्येव कुर्वित्यर्थः। ननु कंसादिरपि तथा। तत्राह - मद्भक्तः प्राणादिसहस्रेष्विवातिप्रेम्णा मय्यनुरक्तः मद्विषयेणानुरागेण सदा मां नमस्कुरु इति विधीयते। त्वद्विषयोऽनुराग एव केन स्यात् ? इत्यत आह - मद्याजी मां यष्टुं पूजयितुं शीलं यस्य सः। सदा मत्पूजापरो भव। पूजोपकरणाभावे तु मां नमस्कुरु कायेन वाचा मनसा च प्रह्वीभव। इदं चार्चावन्दनं चान्येषामपि भागवतधर्माणामुपलक्षणम्। उक्तं श्रीभागवते - ‘श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम्। अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम्¹॥’² इति। एवं सदा भागवतधर्मानुष्ठानेन मय्यनुरागोत्पत्त्या मन्मनाः सन् मत्प्रसादान्निवृत्ताशेषाविद्यादिदोष आविर्भूतपूर्णानन्दस्वरूपः सन् माम् अनन्तगुणं वैकुण्ठनाथं वासुदेवम् एव प्राप्स्यसि। त्वमत्र संशयं मा कृथाः सत्यं ते तुभ्यं प्रतिजाने सत्यामेव प्रतिज्ञां करोम्यस्मिन्नर्थे। यतः प्रियोऽसि मे प्रियस्य प्रतारणमनुचितमिति भावः। अनेन यत् पूर्वमुक्तं ‘यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम्। स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः॥’³ इति, तद्व्याख्यातम्। मच्छब्देनेश्वरत्वप्रकटनात्। अधुना ‘ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति, तमेव सर्वभावेन शरणं गच्छ’ इति यदुक्तं तद्विवृणोति - सर्वधर्मानिति॥
 </details>
 </details>
 
@@ -648,22 +736,12 @@ Let thy mind be in Me; be My votary; be sacrificer to Me; bow down to Me; Me alo
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.65॥ तथाहि -- मन्मना इति। हे पार्थ निस्सन्दिग्धतया सर्ववेदान्तवेद्ये
-स्वाश्रितवात्सल्यजलधौ त्वत्सारथ्यकर्मणि स्थितेमय्येव मन आधत्स्व \[12।8\]
-इति पूर्ववाक्यैकार्थतामनुसन्दधानः मन्मना एव; मद्भक्त एव; मद्याजी एवेति
-त्रिकाण्डार्थभूतमत्परायण एव भव। एवकारोऽप्यत्र प्रत्येकमभिसम्बन्ध्यः; स
-चान्यभजनादिवारणार्थः पूर्ववदनुषज्जते। एवं सति मामेवैष्यसीत्यहं प्रतिजाने
-सत्यं यतस्त्वं मे प्रियोऽसि। नहि प्रीतिविषयस्याग्रे वञ्चनमुचितमिति
-मुख्यभक्तिमार्ग उपदिष्टः पूर्ववत्।
+॥18.65॥ तथाहि -- मन्मना इति। हे पार्थ निस्सन्दिग्धतया सर्ववेदान्तवेद्ये स्वाश्रितवात्सल्यजलधौ त्वत्सारथ्यकर्मणि स्थितेमय्येव मन आधत्स्व \[12।8\] इति पूर्ववाक्यैकार्थतामनुसन्दधानः मन्मना एव; मद्भक्त एव; मद्याजी एवेति त्रिकाण्डार्थभूतमत्परायण एव भव। एवकारोऽप्यत्र प्रत्येकमभिसम्बन्ध्यः; स चान्यभजनादिवारणार्थः पूर्ववदनुषज्जते। एवं सति मामेवैष्यसीत्यहं प्रतिजाने सत्यं यतस्त्वं मे प्रियोऽसि। नहि प्रीतिविषयस्याग्रे वञ्चनमुचितमिति मुख्यभक्तिमार्ग उपदिष्टः पूर्ववत्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.65॥ एवं प्रतिज्ञाय तत्स्वरूपमाह -- मन्मना इति। मन्मनाः मय्येव मनो
-यस्य तादृशो भव; मद्भक्तः मयि स्नेहयुक्तो भव; मद्याजी मत्पूजनशीलो भव; मां
-नमस्कुरु मयि सर्वाधिक्यज्ञानवान् भवेत्यर्थः। एवम्भूतः सन् सत्यं सत्यरूपं
-मामेव एष्यसि प्राप्स्यसि; नात्र सन्देहः कर्त्तव्यः यतो मे मम प्रियोऽसि
-अतस्ते तुभ्यं प्रतिजाने प्रतिज्ञां करोमि।
+॥18.65॥ एवं प्रतिज्ञाय तत्स्वरूपमाह -- मन्मना इति। मन्मनाः मय्येव मनो यस्य तादृशो भव; मद्भक्तः मयि स्नेहयुक्तो भव; मद्याजी मत्पूजनशीलो भव; मां नमस्कुरु मयि सर्वाधिक्यज्ञानवान् भवेत्यर्थः। एवम्भूतः सन् सत्यं सत्यरूपं मामेव एष्यसि प्राप्स्यसि; नात्र सन्देहः कर्त्तव्यः यतो मे मम प्रियोऽसि अतस्ते तुभ्यं प्रतिजाने प्रतिज्ञां करोमि।
 </details>
 </details>
 
@@ -673,11 +751,47 @@ Let thy mind be in Me; be My votary; be sacrificer to Me; bow down to Me; Me alo
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.65॥ तदेवाह **-- मन्मना इति।** मन्मना भव; मच्चित्तो भव; ममैव भक्तो
-भव; मद्याजी मद्यजनशीलो भव; मामेव नमस्कुरु एवं वर्तमानस्त्वं
-मत्प्रसादाल्लब्धज्ञानेन मामेवैष्यसि प्राप्स्यसि अत्र च संशयं माकार्षीः।
-त्वं हि मे प्रियोऽसि अतः सत्यं यथाभवत्येवं तुभ्यमहं प्रतिजाने प्रतिज्ञां
-करोमि।
+॥18.65॥ तदेवाह **-- मन्मना इति।** मन्मना भव; मच्चित्तो भव; ममैव भक्तो भव; मद्याजी मद्यजनशीलो भव; मामेव नमस्कुरु एवं वर्तमानस्त्वं मत्प्रसादाल्लब्धज्ञानेन मामेवैष्यसि प्राप्स्यसि अत्र च संशयं माकार्षीः। त्वं हि मे प्रियोऽसि अतः सत्यं यथाभवत्येवं तुभ्यमहं प्रतिजाने प्रतिज्ञां करोमि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/65_manmanA_bhava.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+मन्मना भव इति मद्-भक्तः सन्न् एव मां चिन्तय । न तु ज्ञानी योगी वा भूत्वा मद्-ध्यानं कुर्व् इत्य् अर्थः । यद् वा मन्-मना भव मह्यं श्यामसुन्दराय सुस्निग्धाकुञ्चित-कुन्तलकाय-सुन्दर-भ्रू-वल्लि-मधुर-कृपा-कटाक्षामृत-वर्षि-वदन-चन्द्राय स्वीयं देयत्वेन मनो यस्य तथाभूतो भव । अथवा श्रोत्रादीन्द्रियाणि देहीत्य् आह मद्-भक्तो भव । श्रवण-कीर्तन-मन्-मूर्ति-दर्शन-मन्-मन्दिर-मार्जन-लेपन-पुस्पाहरण-मन्-मालालङ्कार-च्छत्र-चामरादिभिः सर्वेन्द्रिय-करणकं मद्-भजनं कुरु । अथवा मह्यं गन्ध-पुष्प-धूप-दीप-नैवेद्यानि देहीत्य् आह मद्-याजी भव । मत्-पूजनं कुरु । अथवा मह्यं नमस्कार-मात्रं देहीत्य् आह मां नमस्कुरु भूमौ निपत्य अष्टाङ्गं वा प्रणामं कुरु । एषां चतुर्णां मच्-चिन्तन-सेवन-पूजन-प्रणामाणां समुच्चयम् एकतरं वा त्वं कुरु । माम् एवैष्यसि प्राप्स्यसि मनः-प्रदानं श्रोत्रादीन्द्रिय-प्रदानं गन्ध-पुष्पादि-प्रदानं वा त्वं कुरु । तुभ्यम् अहम् आत्मानम् एव दास्यामीति सत्यं । ते तवैव । नात्र संशयिष्ठा इति भावः । सत्यं शपथ-तथ्ययोः इत्य् अमरः ।
+
+ननु माथुर-देशोद्भूता लोकाः प्रतिवाक्यम् एव शपथं कुर्वन्ति सत्यं तर्हि प्रतिजाने प्रतिज्ञां कृत्वा ब्रवीमि । त्वं मे प्रियो ऽसि नहि प्रियं को ऽपि वञ्चयैत् इति भावः ॥६५॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एतद्-वचः प्राह मन्मना भवेति । व्याख्यातं प्राक् मन्-मनस्त्वाद् विशिष्टो माम् एव नीलोत्पल-श्यामलत्वादि-गुणकं त्वद्-अतिप्रियम् देवकी-नन्दनं कृष्णम् एव मनुष्य-सन्निवेशितम् एष्यसि । न तु मम रूपान्तरं सहस्र-शीर्षत्वादि-लक्षणम् अङ्गुष्ठ-मात्रम् अन्तर्यामिणं वा नृसिंह-वराहादि-लक्षणं वेत्य् अर्थः । तुभ्यम् अहम् आत्मानम् एव त्वत्-सखं दास्यामीति ते तव सत्यं शपथः सत्यं शपथ-तथ्ययोः इति नानार्थवर्गः । अत्र न संशयिष्ठा इति भावः ।
+
+ननु माथुरत्वात् तव शपथ-करणाद् अपि मे न संशय-विनाशस् तत्राह प्रतिजाने प्रतिज्ञां कृत्वाहम् अब्रुवम् । यत् त्वं मे प्रियो ऽसि स्निग्ध-मनसा हि माथुराः प्रियं न प्रतारयन्ति । किं पुनः प्रेष्ठम् इति भावः । यस्य मय्य् अतिप्रीतस् तस्मिन् ममापि तथा । तद्-वियोगं सोढुम् अहं न शक्नोमीति पूर्वम् एव मयोक्तं प्रियो हि इत्यादिना । तस्मान् मद्-वाचि विश्वसिहि माम् एव प्राप्स्यसि ॥६५॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/65_manmanA_bhava.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तदेवाह-मन्मना भवेति । मयि भगवति पुरुषोत्तमे चेतसः शुभाश्रये मनो यस्य स मन्मनास्तथा भव, पराभक्तिलक्षणं सर्वदा मद्ध्यानं कुर्वित्यर्थः । तत्साधनमाह-मद्भक्तो भवेति । मद्भक्तिं कुर्वित्यर्थः । सा च भगवदर्था क्रियैव । "सुरर्षे विहिता शास्त्रे हरिमुद्दिश्य या क्रिया । सैव भक्तिरिति प्रोक्ता यया भक्तिः परा भवेत्" इति वचनात् । तामेवोपद्दिशति-मद्याजीति । द्रव्ययज्ञास्तपोयज्ञा इत्यादिभोक्तैः पञ्चयज्ञैः अभिगमनोपादानेज्यास्वाध्याययोगैः पञ्चकालोक्तमङ्गजनैर्वा मत्पूजनशीलो भवेत्यर्थः । तत्र द्रव्ययज्ञो विभवे सति सर्वसमृद्धिमदुपचारैर्मदाराधनं, निष्किंचनानां यथाशक्ति पत्रपुष्पफलादिभिर्यथोपलब्धैरतिप्रीत्या भगवदाराधनं, तपोयज्ञश्च स्वधर्मक्षुत्पिपासाशीतोष्णादिसहनं, योगयज्ञश्च यमनियमासनादिनियमपूर्वकसगर्भप्राणायामैश्चेतसो जयाभ्यासः, स्वाध्याययज्ञश्च यथाधिकारमुपनिषद्गीतासहस्रनामादिस्तोत्रपाथरूपः, ज्ञानयज्ञश्च श्रुताधीतोपनिषद्गीताद्यर्थस्य मननकथनरूपः । अथ कृतस्य यजनस्य हेतुफलरिक्षार्थमाह-मां नमस्कुरु । मां सर्वेश्वरं सर्वशक्तिं वात्सल्यकारुण्यादिगुणार्णवं नियमेन नित्यमष्टाङ्गैः प्रणमेत्यर्थः । एतत्साधनभक्तेः फलमुक्तं विष्णुधर्मे "अश्वमेधसहस्राणां सहस्रं यः समाचरेत् । नासौ तत्फलमाप्नोति मद्भक्त्या यदवाप्नुयात्" इति । एवं पञ्चविधमदाराधनेन निरन्तरध्याननिष्ठो भूत्वा मत्क्षात्कारेण ब्रह्मरुद्रादिभिर्दुराराध्यं परमप्राप्यं परमानन्दघनं मामेवैष्यसि प्राप्स्यसि, एतत्सत्यं न प्रलम्भनमस्ति ते तुभ्यं प्रतिजाने प्रतिज्ञां करोमि । यतस्त्वं मे प्रियोऽसि, प्रियस्य प्रलम्भनमनुचितमिति भावः । अत एव महाभारते ध्यानस्यैव परमश्रेयोहेतुत्वं श्रीव्यासेन निर्णीतम् "आलोड्य सर्वशास्त्राणि विचार्य च पुनः पुनः । इदमेकं सुनिष्पन्नं ध्येयो नारायणः सदा" इति । मोक्षधर्मे मेधाविनाऽपि तथैव निश्चितं "सोऽहं त्वहिंस्रः सत्यात्मा कामक्रोधविवर्जितः । जितेन्द्रियः शमी भूत्वा मृत्युं जेष्याम्यमर्त्यवत् । अन्तर्बहिश्च यत् किंचिन्मनोव्यासङ्गकारणम् । तत्सर्वं संपरित्यज्य ध्यानेऽभ्यस्येन्मनः सदा । मनसश्चेन्द्रियाणां च कृत्वैकाग्रं समाधितः । तावत्स्थास्यामि नियतो यावत्संक्षयमागतम् । विमुक्तविषयासङ्गं संनिरुध्य मनो हृदि । यदा यात्युन्मनीभावं तदा निर्वाणमृच्छति । कामक्रोधभयेनेह तमसाऽऽवृतचेतसः । पिशुनाश्च कृतघ्नाश्च नास्तिका भिन्नवृत्तयः । एतन्मूढा न पश्यन्ति मोक्षद्वारमपावृतम् । अश्वमेधसहस्राणि वाजपेयशतानि च । ध्यानयोगस्य माहात्म्यं कलां नार्हन्ति षोडशीम् ” इति । अत एवमुक्ते सर्वगुह्यतमे त्वद्धिते परमे मद्वचसि त्वं सर्वात्मना श्रद्दधानो यथोक्तमनुतिष्ठेति भावः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+किं तदित्यत्राह । त्वं सदा मन्मना भव । मदेकचित्तो भव । एवं मद्भक्तो भव । भीत्यादिनापि कंसादीनां तदेकचित्तत्वमासीत् । तन्निवारणयेदनमस्कुरु । एवं कुर्वन् त्वं मामेव परमात्मानमेष्यसि प्राप्स्यसि । इदं च सत्यम् । इति ते प्रतिजाने प्रतिज्ञां करोमि । त्वं च मे मम प्रियः । अतस्त्वत्समीपे न ह्यसत्यं वदेयमित्यर्थः ॥ ६५ ॥
+</details>
 
 </details>
 
@@ -698,8 +812,7 @@ Let thy mind be in Me; be My votary; be sacrificer to Me; bow down to Me; Me alo
 
 <details><summary>पुरोहितस्वामी</summary>
 
-18.65 Dedicate thyself to Me, worship Me, sacrifice all for Me,
-prostrate thyself before Me, and to Me thou shalt surely come. Truly do I pledge thee; thou art My own beloved.
+18.65 Dedicate thyself to Me, worship Me, sacrifice all for Me, prostrate thyself before Me, and to Me thou shalt surely come. Truly do I pledge thee; thou art My own beloved.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -714,22 +827,47 @@ prostrate thyself before Me, and to Me thou shalt surely come. Truly do I pledge
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.65 मन्मनाः with mind fixed on Me; भव be; मद्भक्तः devoted to Me;
-मद्याजी sacrifice to Me; माम् to Me; नमस्कुरु bow down; माम् to Me; एव
-even; एष्यसि (thou) shalt come; सत्यम् truth; ते to thee; प्रतिजाने (I)
-promise; प्रियः dear; असि (thou) art; मे of Me.Commentary Develop onepointedness of mind. Fix thy thought on Me. If the mind wanders bring it again and again to the centre or point or object of meditation;
-through constant practice. Offer all thy actions to Me. Let thy tongue utter My name. Let thy hands work for Me. Let thy feet move for Me. Let all thy actions be for Me. Give up hatred towards any living creature.
-Bow down to Me. Then thou wilt attain Me.The Lord gives Arjuna His definite word of promise or solemn declaration. Having received My grace thou wilt gain complete knowledge of Me and that in itself will indeed lead to thy absorption into My Being.O Arjuna; looking up to Me alone as thy aim and the sole refuge; thou shalt assuredly come to,Me.Have faith in the words of the Lord and make a solemn promise. Take the Lord as your sole refuge. You will attain final emancipation.The secret of devotion is to take the Lord as your sole refuge. In the next verse the Lord proceeds to speak of the gist of selfsurrender. (Cf.IX.34XII.8)
+18.65 मन्मनाः with mind fixed on Me; भव be; मद्भक्तः devoted to Me; मद्याजी sacrifice to Me; माम् to Me; नमस्कुरु bow down; माम् to Me; एव even; एष्यसि (thou) shalt come; सत्यम् truth; ते to thee; प्रतिजाने (I) promise; प्रियः dear; असि (thou) art; मे of Me.Commentary Develop onepointedness of mind. Fix thy thought on Me. If the mind wanders bring it again and again to the centre or point or object of meditation; through constant practice. Offer all thy actions to Me. Let thy tongue utter My name. Let thy hands work for Me. Let thy feet move for Me. Let all thy actions be for Me. Give up hatred towards any living creature. Bow down to Me. Then thou wilt attain Me.The Lord gives Arjuna His definite word of promise or solemn declaration. Having received My grace thou wilt gain complete knowledge of Me and that in itself will indeed lead to thy absorption into My Being.O Arjuna; looking up to Me alone as thy aim and the sole refuge; thou shalt assuredly come to,Me.Have faith in the words of the Lord and make a solemn promise. Take the Lord as your sole refuge. You will attain final emancipation.The secret of devotion is to take the Lord as your sole refuge. In the next verse the Lord proceeds to speak of the gist of selfsurrender. (Cf.IX.34XII.8)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Fix your mind on Me, be devoted to Me, worship Me, and bow down to Me; then you shall come to Me. Truly do I promise to you, for you are dear to Me.
+
+That is being stated: Fix etc. Fix your mind on Me, remember Me, be devoted to Me alone, habitually worship Me, and bow down to Me alone. Living thus, you shall come to Me through knowledge attained through My grace. And do not entertain any doubt about this, for you are dear to Me; therefore do I promise to you, give you My word, truly.
 </details>
 
 <details><summary>Telang</summary>
 
 On me (place) your mind, become my devotee, sacrifice to me, reverence me, you will certainly come to me. I declare to you truly, you are dear to me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Exceedingly dear art thou to Me, therefore, I will declare what is for thy benefit. Set thy heart on Me, become My devotee, sacrifice to Me, bow down to Me. Then shalt thou come to Me. I declare to thee truly, (for) thou art dear to Me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Occupy thy mind with Me, be devoted to Me, sacrifice to Me, bow down to Me. Thou shalt reach Myself; truly do I promise unto thee, (for) thou art dear to Me.
+
+> *Note:* Thou shalt reach Myself: Thus acting,—i.e., looking upon the Lord alone as thy aim, means and end—thou shalt attain the Highest.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Merge thy mind[^364]in Me, be my devotee, sacrifice to Me, prostrate thyself before Me, thou shalt come even to Me. I pledge thee My troth; thou art dear to Me. (65)
+
+[^364]: " Manah,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Merge thy mind in Me, be My devotee, sacrifice to Me, prostrate thyself before Me, thou shalt come even to Me. I pledge thee My troth; thou art dear to Me.(65)
+
+**मन्मना** with mind fixed on me; **भव** be **मद्भक्तः** my devotee; **मद्याजी = मां यज्जते इति** to me, sacrifices, thus; **माम्** me; **नमस्कुरु**
+
+salute; **मां** to me **एव** even; **एष्यसि** (thon) shalt come; **सत्यं** truth; **ते** to thee; **प्रतिजाने** (I) promise; **प्रियः** dear; **असि** (thou) art; **मे** of me.
 </details>
 </details>
 
@@ -740,119 +878,48 @@ On me (place) your mind, become my devotee, sacrifice to me, reverence me, you w
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.65।। तू मेरा भक्त हो जा, मेरेमें मनवाला हो जा, मेरा पूजन करनेवाला हो
-जा और मेरेको नमस्कार कर। ऐसा करनेसे तू मेरेको ही प्राप्त हो जायगा -- यह
-मैं तेरे सामने सत्य प्रतिज्ञा करता हूँ; क्योंकि तू मेरा अत्यन्त प्रिय
-है।
+॥18.65॥ तू मेरा भक्त हो जा, मेरेमें मनवाला हो जा, मेरा पूजन करनेवाला हो जा और मेरेको नमस्कार कर। ऐसा करनेसे तू मेरेको ही प्राप्त हो जायगा -- यह मैं तेरे सामने सत्य प्रतिज्ञा करता हूँ; क्योंकि तू मेरा अत्यन्त प्रिय है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.65।।***व्याख्या --***  **मद्भक्तः --** साधकको सबसे पहले मैं
-भगवान्का हूँ इस प्रकार अपनी अहंता(मैंपन) को बदल देना चाहिये। कारण कि
-बिना अहंताके बदले साधन सुगमतासे नहीं होता। ,अहंताके बदलनेपर साधन
-सुगमतासे; स्वाभाविक ही होने लगता है। अतः साधकको सबसे पहले **मद्भक्तः**
-होना चाहिये। किसीका शिष्य बननेपर व्यक्ति अपनी अहंताको बदल देता है कि मैं
-तो गुरु महाराजका ही हूँ। विवाह हो जानेपर कन्या अपनी अहंताको बदल देती है
-कि मैं तो ससुरालकी ही हूँ ; और पिताके कुलका सम्बन्ध बिलकुल छूट जाता है।
-ऐसे ही साधकको अपनी अहंता बदल देनी चाहिये कि मैं तो भगवान्का ही हूँ और
-भगवान् ही मेरे हैं मैं संसारका नहीं हूँ और संसार मेरा नहीं है। \[अहंताके
-बदलनेपर ममता भी अपनेआप बदल जाती है। \]**मन्मना भव --** उपर्युक्त प्रकारसे
-अपनेको भगवान्का मान लेनेपर भगवान्में स्वाभाविक ही मन लगने लगता है। कारण
-कि जो अपना होता है; वह स्वाभाविक ही प्रिय लगता है और जहाँ प्रियता होती
-है; वहाँ स्वाभाविक ही मन लगता है। अतः भगवान्को अपना माननेसे भगवान्
-स्वाभाविक ही प्रिय लगते हैं। फिर मनसे स्वाभाविक ही भगवान्के नाम; गुण;
-प्रभाव; लीला आदिका चिन्तन होता है। भगवान्के नामका जप और स्वरूपका ध्यान
-बड़ी तत्परतासे और लगनपूर्वक होता है।**मद्याजी --** अहंता बदल जानेपर
-अर्थात् अपनेआपको भगवान्का मान लेनेपर संसारका सब काम भगवान्की सेवाके
-रूपमें बदल जाता है अर्थात् साधक पहले जो संसारका काम करता था; वही काम अब
-भगवान्का,काम हो जाता है। भगवान्का सम्बन्ध ज्योंज्यों दृढ़ होता जाता है;
-त्योंहीत्यों उसका सेवाभाव पूजाभावमें परिणत होता जाता है। फिर वह चाहे
-संसारका काम करे; चाहे घरका काम करे; चाहे शरीरका काम करे; चाहे ऊँचानीचा
-कोई भी काम करे; उसमें भगवान्की पूजाका ही भाव बना रहता है। उसकी यह दृढ़
-धारणा हो जाती है कि भगवान्की पूजाके सिवाय मेरा कुछ भी काम नहीं है।**मां
-नमस्कुरु --** भगवान्के चरणोंमें साष्टाङ्ग प्रणाम करके सर्वथा भगवान्के
-समर्पित हो जाय। मैं प्रभुके चरणोंमें ही पड़ा हुआ हूँ -- ऐसा मनमें भाव
-रखते हुए जो कुछ अनुकूल या प्रतिकूल परिस्थिति सामने आ जाय; उसमें भगवान्का
-मङ्गलमय विधान मानकर परम प्रसन्न रहे। भगवान्के द्वारा मेरे लिये जो कुछ भी
-विधान होगा; वह मङ्गलमय ही होगा। पूरी परिस्थिति मेरी समझमें आये या न आये
--- यह बात दूसरी है; पर भगवान्का विधान तो मेरे लिये कल्याणकारी ही है;
-इसमें कोई सन्देह नहीं। अतः जो कुछ होता है; वह मेरे कर्मोंका फल नहीं है;
-प्रत्युत भगवान्के द्वारा कृपा करके केवल मेरे हितके लिये भेजा हुआ विधान
-है। कारण कि भगवान् प्राणिमात्रके परम सुहृद होनेसे जो कुछ विधान करते हैं;
-वह जीवोंके कल्याणके लिये ही करते हैं। इसलिये भगवान् अनुकूल या प्रतिकूल
-परिस्थिति भेजकर प्राणियोंके पुण्यपापोंका नाश करके; उन्हें परम शुद्ध
-बनाकर अपने चरणोंमें खींच रहे हैं -- इस प्रकार दृढ़तासे भाव होना ही
-भगवान्के चरणोंमें नमस्कार करना है।  
+॥18.65॥***व्याख्या --***  **मद्भक्तः --** साधकको सबसे पहले मैं भगवान्का हूँ इस प्रकार अपनी अहंता(मैंपन) को बदल देना चाहिये। कारण कि बिना अहंताके बदले साधन सुगमतासे नहीं होता। ,अहंताके बदलनेपर साधन सुगमतासे; स्वाभाविक ही होने लगता है। अतः साधकको सबसे पहले **मद्भक्तः** होना चाहिये। किसीका शिष्य बननेपर व्यक्ति अपनी अहंताको बदल देता है कि मैं तो गुरु महाराजका ही हूँ। विवाह हो जानेपर कन्या अपनी अहंताको बदल देती है कि मैं तो ससुरालकी ही हूँ ; और पिताके कुलका सम्बन्ध बिलकुल छूट जाता है। ऐसे ही साधकको अपनी अहंता बदल देनी चाहिये कि मैं तो भगवान्का ही हूँ और भगवान् ही मेरे हैं मैं संसारका नहीं हूँ और संसार मेरा नहीं है। \[अहंताके बदलनेपर ममता भी अपनेआप बदल जाती है। \]**मन्मना भव --** उपर्युक्त प्रकारसे अपनेको भगवान्का मान लेनेपर भगवान्में स्वाभाविक ही मन लगने लगता है। कारण कि जो अपना होता है; वह स्वाभाविक ही प्रिय लगता है और जहाँ प्रियता होती है; वहाँ स्वाभाविक ही मन लगता है। अतः भगवान्को अपना माननेसे भगवान् स्वाभाविक ही प्रिय लगते हैं। फिर मनसे स्वाभाविक ही भगवान्के नाम; गुण; प्रभाव; लीला आदिका चिन्तन होता है। भगवान्के नामका जप और स्वरूपका ध्यान बड़ी तत्परतासे और लगनपूर्वक होता है।**मद्याजी --** अहंता बदल जानेपर अर्थात् अपनेआपको भगवान्का मान लेनेपर संसारका सब काम भगवान्की सेवाके रूपमें बदल जाता है अर्थात् साधक पहले जो संसारका काम करता था; वही काम अब भगवान्का,काम हो जाता है। भगवान्का सम्बन्ध ज्योंज्यों दृढ़ होता जाता है; त्योंहीत्यों उसका सेवाभाव पूजाभावमें परिणत होता जाता है। फिर वह चाहे संसारका काम करे; चाहे घरका काम करे; चाहे शरीरका काम करे; चाहे ऊँचानीचा कोई भी काम करे; उसमें भगवान्की पूजाका ही भाव बना रहता है। उसकी यह दृढ़ धारणा हो जाती है कि भगवान्की पूजाके सिवाय मेरा कुछ भी काम नहीं है।**मां नमस्कुरु --** भगवान्के चरणोंमें साष्टाङ्ग प्रणाम करके सर्वथा भगवान्के समर्पित हो जाय। मैं प्रभुके चरणोंमें ही पड़ा हुआ हूँ -- ऐसा मनमें भाव रखते हुए जो कुछ अनुकूल या प्रतिकूल परिस्थिति सामने आ जाय; उसमें भगवान्का मङ्गलमय विधान मानकर परम प्रसन्न रहे। भगवान्के द्वारा मेरे लिये जो कुछ भी विधान होगा; वह मङ्गलमय ही होगा। पूरी परिस्थिति मेरी समझमें आये या न आये -- यह बात दूसरी है; पर भगवान्का विधान तो मेरे लिये कल्याणकारी ही है; इसमें कोई सन्देह नहीं। अतः जो कुछ होता है; वह मेरे कर्मोंका फल नहीं है; प्रत्युत भगवान्के द्वारा कृपा करके केवल मेरे हितके लिये भेजा हुआ विधान है। कारण कि भगवान् प्राणिमात्रके परम सुहृद होनेसे जो कुछ विधान करते हैं; वह जीवोंके कल्याणके लिये ही करते हैं। इसलिये भगवान् अनुकूल या प्रतिकूल परिस्थिति भेजकर प्राणियोंके पुण्यपापोंका नाश करके; उन्हें परम शुद्ध बनाकर अपने चरणोंमें खींच रहे हैं -- इस प्रकार दृढ़तासे भाव होना ही भगवान्के चरणोंमें नमस्कार करना है।  
   
-**मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे --** भगवान् कहते हैं कि इस
-प्रकार मेरा भक्त होनेसे; मेरेमें मनवाला होनेसे; मेरा पूजन करनेवाला
-होनेसे और मुझे नमस्कार करनेसे तू मेरेको ही प्राप्त होगा अर्थात् मेरेमें
-ही निवास करेगा **(टिप्पणी प₀ 969)** -- ऐसी मैं सत्य प्रतिज्ञा करता हूँ
-क्योंकि तू मेरा प्यारा है।**प्रियोऽसि मे** कहनेका तात्पर्य है कि
-भगवान्का जीवमात्रपर अत्यधिक स्नेह है। अपना ही अंश होनेसे कोई भी जीव
-भगवान्को अप्रिय नहीं है। भगवान् जीवोंको चाहे चौरासी लाख योनियोंमें
-भेंजें; चाहे नरकोंमें भेजें; उनका उद्देश्य जीवोंको पवित्र करनेका ही होता
-है। जीवोंके प्रति भगवान्का जो यह कृपापूर्ण विधान है; यह भगवान्के प्यारका
-ही द्योतक है। इसी बातको प्रकट करनेके लिये भगवान् अर्जुनको जीवमात्रका
-प्रतिनिधि बनाकर **प्रियोऽसि मे** वचन कहते हैं। जीवमात्र भगवान्को अत्यन्त
-प्रिय है। केवल जीव ही भगवान्से विमुख होकर प्रतिक्षण वियुक्त होनेवाले
-संसार(धनसम्पत्ति; कुटुम्बी; शरीर; इन्द्रियाँ; मन; बुद्धि; प्राण आदि) को
-अपना मानने लगता है; जबकि संसारने कभी जीवको अपना नहीं माना है। जीव ही
-अपनी तरफसे संसारसे सम्बन्ध जोड़ता है। संसार प्रतिक्षण परिवर्तनशील है और
-जीव नित्य अपरिवर्तनशील है। जीवसे यही गलती होती है कि वह प्रतिक्षण
-बदलनेवाले संसारके सम्बन्धको नित्य मान लेता है। यही कारण है कि सम्बन्धीके
-न रहनेपर भी उससे माना हुआ सम्बन्ध रहता है। यह मान हुआ सम्बन्ध ही अनर्थका
-हेतु है। इस सम्बन्धको मानने अथवा न माननेमें सभी स्वतन्त्र हैं। अतः इस
-माने हुए सम्बन्धका त्याग करके; जिनसे हमारा वास्तविक और नित्यसम्बन्ध है;
-उन भगवान्की शरणमें चले जाना चाहिये।  
+**मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे --** भगवान् कहते हैं कि इस प्रकार मेरा भक्त होनेसे; मेरेमें मनवाला होनेसे; मेरा पूजन करनेवाला होनेसे और मुझे नमस्कार करनेसे तू मेरेको ही प्राप्त होगा अर्थात् मेरेमें ही निवास करेगा **(टिप्पणी प॰ 969)** -- ऐसी मैं सत्य प्रतिज्ञा करता हूँ क्योंकि तू मेरा प्यारा है।**प्रियोऽसि मे** कहनेका तात्पर्य है कि भगवान्का जीवमात्रपर अत्यधिक स्नेह है। अपना ही अंश होनेसे कोई भी जीव भगवान्को अप्रिय नहीं है। भगवान् जीवोंको चाहे चौरासी लाख योनियोंमें भेंजें; चाहे नरकोंमें भेजें; उनका उद्देश्य जीवोंको पवित्र करनेका ही होता है। जीवोंके प्रति भगवान्का जो यह कृपापूर्ण विधान है; यह भगवान्के प्यारका ही द्योतक है। इसी बातको प्रकट करनेके लिये भगवान् अर्जुनको जीवमात्रका प्रतिनिधि बनाकर **प्रियोऽसि मे** वचन कहते हैं। जीवमात्र भगवान्को अत्यन्त प्रिय है। केवल जीव ही भगवान्से विमुख होकर प्रतिक्षण वियुक्त होनेवाले संसार(धनसम्पत्ति; कुटुम्बी; शरीर; इन्द्रियाँ; मन; बुद्धि; प्राण आदि) को अपना मानने लगता है; जबकि संसारने कभी जीवको अपना नहीं माना है। जीव ही अपनी तरफसे संसारसे सम्बन्ध जोड़ता है। संसार प्रतिक्षण परिवर्तनशील है और जीव नित्य अपरिवर्तनशील है। जीवसे यही गलती होती है कि वह प्रतिक्षण बदलनेवाले संसारके सम्बन्धको नित्य मान लेता है। यही कारण है कि सम्बन्धीके न रहनेपर भी उससे माना हुआ सम्बन्ध रहता है। यह मान हुआ सम्बन्ध ही अनर्थका हेतु है। इस सम्बन्धको मानने अथवा न माननेमें सभी स्वतन्त्र हैं। अतः इस माने हुए सम्बन्धका त्याग करके; जिनसे हमारा वास्तविक और नित्यसम्बन्ध है; उन भगवान्की शरणमें चले जाना चाहिये।  
   
-***सम्बन्ध --***  पीछेके दो श्लोकोंमें अर्जुनको आश्वासन देकर अब भगवान्
-आगेके श्लोकमें अपने उपदेशकी अत्यन्त गोपनीय सार बात बताते हैं।
+***सम्बन्ध --***  पीछेके दो श्लोकोंमें अर्जुनको आश्वासन देकर अब भगवान् आगेके श्लोकमें अपने उपदेशकी अत्यन्त गोपनीय सार बात बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.65।। भगवत्प्राप्ति के लिए आवश्यक चार गुणों को बताकर; भगवान्
-श्रीकृष्ण अर्जुन को आश्वासन देते हैं; तुम मुझे प्राप्त होगे। जब कभी
-तत्त्वज्ञान के सिद्धांत को संक्षेप में ही कहा जाता है; तब वह इतना सरल
-प्रतीत होता है कि सामान्य विद्यार्थीगण उसे गम्भीरता से समझने का प्रयत्न
-नहीं करते अथवा उसकी सर्वथा उपेक्षा कर देते हैं। इस प्रकार की त्रुटि का
-परिहार करने के लिए भगवान् श्रीकृष्ण पुन विशेष बल देकर कहते हैं; मैं
-तुम्हें सत्य वचन देता हूँ। बारम्बार उपदेश देने का कारण यह है कि तुम मेरे
-प्रिय हो। आध्यात्मिक उपदेश देने में प्रेम की भावना ही समीचीन उद्देश्य
-है। शिष्य के प्रति प्रेम न होने पर; गुरु के उपदेश में न प्रेरणा होती है
-और न आनन्द। एक व्यावसायिक अध्यापक तो केवल वेतनभोगी होता है। ऐसा अध्यापक
-न अपने विद्यार्थी वर्ग को न प्रेरणा दे सकता है और न स्वयं अपने हृदय में
-कृतार्थता का आनन्द अनुभव कर सकता है; जो कि अध्यापन का वास्तविक पुरस्कार
-है। किंचित परिवर्तन के साथ यह श्लोक इसके पूर्व भी एक अध्याय में आ चुका
-है। यहाँ भगवान् स्पष्ट घोषणा करते हैं कि वे विशुद्ध सत्य का ही प्रतिपादन
-कर रहे हैं। मन्मना भव मन का कार्य संकल्प करना है। अत इसका अर्थ है तुम
-अपने मन के द्वारा मेरी प्राप्ति का ही संकल्प करो। मद्भक्त ईश्वर की
-प्राप्ति का संकल्प केवल संकल्प की अवस्था में ही नहीं रह जाना चाहिए। इस
-संकल्प को निश्चयात्मक भक्ति में परिवर्तित करने की आवश्यकता होती है अत
-तुम मेरे भक्त बनो। मद्याजी भक्ति प्रेमस्वरूप है। और जहाँ प्रेम होता है
-वहाँ पूजा का होना स्वाभाविक है। ईश्वर जगत् का कारण होने से सम्पूर्ण जगत्
-में व्याप्त है। इसलिए ईश्वर की पूजा का अर्थ है जगत् की निस्वार्थ भाव से
-सेवा करना। भगवान् श्रीकृष्ण यही उपदेश देते हुए कहते हैं; तुम मद्याजी
-अर्थात् मेरे,पूजक बनो। मां नमस्कुरु गर्व और अभिमान से युक्त पुरुष किसी को
-विनम्र भाव से प्रणाम नहीं कर सकता है। मुझे नमस्कार करो इस उपदेश का
-अभिप्राय कर्तृत्वादि अहंकार का त्याग करने से है। परमात्मा के गुणों को
-सम्पादित करने के लिए साधक में नम्रता; श्रद्धा; भक्ति जैसे गुणों का
-प्रचुरता होनी चाहिए। जल के समान ही ज्ञान का प्रवाह ऊंची सतह से नीची सतह
-की ओर बढ़ता है। इस श्लोक में वर्णित भक्ति से सम्पन्न कोई भी साधक
-भगवत्प्राप्ति का अधिकारी बन सकता है। तुम मुझे प्राप्त होगे यह भगवान्
-श्रीकृष्ण का सत्य आश्वासन है। श्री शंकराचार्य जी कहते हैं; कर्मयोग की
-साधना का परम रहस्य ईश्वरार्पण बुद्धि है। उस साधना के विषय का उपसंहार
-करने के पश्चात्; अब कर्मयोग के फलभूत आत्मदर्शन का वर्णन करना शेष है; जो
-समस्त उपनिषदों का सार है; अत भगवान् कहते हैं
+॥18.65॥ भगवत्प्राप्ति के लिए आवश्यक चार गुणों को बताकर; भगवान् श्रीकृष्ण अर्जुन को आश्वासन देते हैं; तुम मुझे प्राप्त होगे। जब कभी तत्त्वज्ञान के सिद्धांत को संक्षेप में ही कहा जाता है; तब वह इतना सरल प्रतीत होता है कि सामान्य विद्यार्थीगण उसे गम्भीरता से समझने का प्रयत्न नहीं करते अथवा उसकी सर्वथा उपेक्षा कर देते हैं। इस प्रकार की त्रुटि का परिहार करने के लिए भगवान् श्रीकृष्ण पुन विशेष बल देकर कहते हैं; मैं तुम्हें सत्य वचन देता हूँ। बारम्बार उपदेश देने का कारण यह है कि तुम मेरे प्रिय हो। आध्यात्मिक उपदेश देने में प्रेम की भावना ही समीचीन उद्देश्य है। शिष्य के प्रति प्रेम न होने पर; गुरु के उपदेश में न प्रेरणा होती है और न आनन्द। एक व्यावसायिक अध्यापक तो केवल वेतनभोगी होता है। ऐसा अध्यापक न अपने विद्यार्थी वर्ग को न प्रेरणा दे सकता है और न स्वयं अपने हृदय में कृतार्थता का आनन्द अनुभव कर सकता है; जो कि अध्यापन का वास्तविक पुरस्कार है। किंचित परिवर्तन के साथ यह श्लोक इसके पूर्व भी एक अध्याय में आ चुका है। यहाँ भगवान् स्पष्ट घोषणा करते हैं कि वे विशुद्ध सत्य का ही प्रतिपादन कर रहे हैं। मन्मना भव मन का कार्य संकल्प करना है। अत इसका अर्थ है तुम अपने मन के द्वारा मेरी प्राप्ति का ही संकल्प करो। मद्भक्त ईश्वर की प्राप्ति का संकल्प केवल संकल्प की अवस्था में ही नहीं रह जाना चाहिए। इस संकल्प को निश्चयात्मक भक्ति में परिवर्तित करने की आवश्यकता होती है अत तुम मेरे भक्त बनो। मद्याजी भक्ति प्रेमस्वरूप है। और जहाँ प्रेम होता है वहाँ पूजा का होना स्वाभाविक है। ईश्वर जगत् का कारण होने से सम्पूर्ण जगत् में व्याप्त है। इसलिए ईश्वर की पूजा का अर्थ है जगत् की निस्वार्थ भाव से सेवा करना। भगवान् श्रीकृष्ण यही उपदेश देते हुए कहते हैं; तुम मद्याजी अर्थात् मेरे,पूजक बनो। मां नमस्कुरु गर्व और अभिमान से युक्त पुरुष किसी को विनम्र भाव से प्रणाम नहीं कर सकता है। मुझे नमस्कार करो इस उपदेश का अभिप्राय कर्तृत्वादि अहंकार का त्याग करने से है। परमात्मा के गुणों को सम्पादित करने के लिए साधक में नम्रता; श्रद्धा; भक्ति जैसे गुणों का प्रचुरता होनी चाहिए। जल के समान ही ज्ञान का प्रवाह ऊंची सतह से नीची सतह की ओर बढ़ता है। इस श्लोक में वर्णित भक्ति से सम्पन्न कोई भी साधक भगवत्प्राप्ति का अधिकारी बन सकता है। तुम मुझे प्राप्त होगे यह भगवान् श्रीकृष्ण का सत्य आश्वासन है। श्री शंकराचार्य जी कहते हैं; कर्मयोग की साधना का परम रहस्य ईश्वरार्पण बुद्धि है। उस साधना के विषय का उपसंहार करने के पश्चात्; अब कर्मयोग के फलभूत आत्मदर्शन का वर्णन करना शेष है; जो समस्त उपनिषदों का सार है; अत भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.65।। तुम मच्चित, मद्भक्त और मेरे पूजक (मद्याजी) बनो और मुझे नमस्कार
-करो; (इस प्रकार) तुम मुझे ही प्राप्त होगे; यह मैं तुम्हे सत्य वचन देता
-हूँ,(क्योंकि) तुम मेरे प्रिय हो।।
+॥18.65॥ तुम मच्चित, मद्भक्त और मेरे पूजक (मद्याजी) बनो और मुझे नमस्कार करो; (इस प्रकार) तुम मुझे ही प्राप्त होगे; यह मैं तुम्हे सत्य वचन देता हूँ,(क्योंकि) तुम मेरे प्रिय हो॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे अर्जुन! तू मुझमें मनवाला हो,[१] मेरा भक्त बन,[२] मेरा पूजन करनेवाला हो[३] और मुझको प्रणाम कर[४]। ऐसा करनेसे तू मुझे ही प्राप्त होगा,[५] यह मैं तुझसे सत्य प्रतिज्ञा करता हूँ;[६] क्योंकि तू मेरा अत्यन्त प्रिय है॥६५॥
+
+[१]:भगवान्को सर्वशक्तिमान्, सर्वाधार, सर्वज्ञ, सर्वान्तर्यामी, सर्वव्यापी, सर्वेश्वर तथा अतिशय सौन्दर्य, माधुर्य और ऐश्वर्य आदि गुणोंके समुद्र समझकर अनन्य प्रेमपूर्वक निश्चलभावसे मनको भगवान्में लगा देना, क्षणमात्र भी भगवान्की विस्मृतिको न सह सकना ‘भगवान्में मनवाला’ होना है।
+
+[२]:भगवान्को ही एकमात्र अपना भर्ता, स्वामी, संरक्षक, परम गति और परम आश्रय समझकर सर्वथा उनके अधीन हो जाना, किंचिन्मात्र भी अपनी स्वतन्त्रता न रखना, सब प्रकारसे उनपर निर्भर रहना, उनके प्रत्येक विधानमें सदा ही संतुष्ट रहना और उनकी आज्ञाका सदा पालन करना तथा उनमें अतिशय श्रद्धापूर्वक अनन्यप्रेम करना ‘भगवान्का भक्त बनना’ है।
+
+[३]:गीताके नवें अध्यायके छब्बीसवें श्लोकके वर्णनानुसार पत्र-पुष्पादिसे श्रद्धा, भक्ति और प्रेमपूर्वक भगवान्के विग्रहका पूजन करना; मनसे भगवान्का आवाहन करके उनकी मानसिक पूजा करना; उनके वचनोंका, उनकी लीलाभूमिका और उनके विग्रहका सब प्रकारसे आदर-सम्मान करना तथा सबमें भगवान्को व्याप्त समझकर या समस्त प्राणियोंको भगवान्का स्वरूप समझकर उनकी यथायोग्य सेवा-पूजा, आदर-सत्कार करना आदि सब ‘भगवान्की पूजा’ करनेके अन्तर्गत हैं।
+
+[४]:जिन परमेश्वरके सगुण-निर्गुण, निराकार-साकार आदि अनेक रूप हैं; जो अर्जुनके सामने श्रीकृष्णरूपमें प्रकट होकर गीताका उपदेश सुना रहे हैं; जिन्होंने रामरूपमें प्रकट होकर संसारमें धर्मकी मर्यादाका स्थापन किया और नृसिंहरूप धारण करके भक्त प्रह्लादका उद्धार किया—उन्हीं सर्वशक्तिमान्, सर्वगुणसम्पन्न, अन्तर्यामी, परमाधार, समग्र पुरुषोत्तम भगवान्के किसी भी रूपको, चित्रको, चरणचिह्नोंको या चरणपादुकाओंको तथा उनके गुण, प्रभाव और तत्त्वका वर्णन करनेवाले शास्त्रोंको साष्टांग प्रणाम करना या समस्त प्राणियोंमें उनको व्याप्त या समस्त प्राणियोंको भगवान्का स्वरूप समझकर सबको प्रणाम करना ‘भगवान्को नमस्कार करना’ है।
+
+[५]:जिसमें चारों साधन पूर्णरूपसे होते हैं, उसको भगवान्की प्राप्ति हो जाय—इसमें तो कहना ही क्या है; परंतु इनमेंसे एक-एक साधनसे भी भगवान्की प्राप्ति हो सकती है; क्योंकि भगवान्ने स्वयं ही गीताके आठवें अध्यायके चौदहवें श्लोकमें केवल अनन्यचिन्तनसे अपनी प्राप्तिको सुलभ बतलाया है। गीताके सातवें अध्यायके तेईसवें और नवेंके पचीसवेंमें अपने भक्तको अपनी प्राप्ति बतलायी है और नवें अध्यायके छब्बीसवेंसे अट्ठाईसवेंतक एवं इस अध्यायके छियालीसवें श्लोकमें केवल पूजनसे अपनी प्राप्ति बतलायी है।
+
+[६]:अर्जुन भगवान्के प्रिय भक्त और सखा थे, अतएव उनपर प्रेम और दया करके उनका अपने ऊपर अतिशय दृढ़ विश्वास करानेके लिये और अर्जुनके निमित्तसे अन्य अधिकारी मनुष्योंका विश्वास दृढ़ करानेके लिये भगवान्ने कहा है कि मैं तुझसे सत्य प्रतिज्ञा करता हूँ।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.65॥ मेरे मन वाले बनो, मेरे भक्त बनो, मेरी पूजा करने वाले बनो, मुझे नमस्कार करो । इस प्रकार तुम मुझे ही प्राप्त करोगे, मैं तुम्हें वचन देता हूँ, क्योंकि तुम मुझे प्रिय हो ।
 </details>
 </details>
 

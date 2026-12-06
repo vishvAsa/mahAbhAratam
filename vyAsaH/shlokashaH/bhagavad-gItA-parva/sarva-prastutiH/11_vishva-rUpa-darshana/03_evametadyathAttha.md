@@ -16,7 +16,7 @@ title = "03 एवमेतद्यथात्थ"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/03_evametadyathAttha.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 एवमेतद्यथात्थ त्वमात्मानं परमेश्वर।  
 द्रष्टुमिच्छामि ते रूपमैश्वरं पुरुषोत्तम॥11.3॥
@@ -39,6 +39,7 @@ title = "03 एवमेतद्यथात्थ"
 ॥11.3॥ हे **परमेश्वर**, **एवम् एतद्** इत्य् अवधृतं, **यथात्थ त्वम् आत्मानं** ब्रवीषि।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 O Supreme Lord, it is certain that it is even as you have described Yourself.
@@ -54,6 +55,7 @@ O Supreme Lord, it is certain that it is even as you have described Yourself.
 **पुरुषोत्तम**, आश्रित-वात्सल्य-जलधे, तवैश्वरं त्वद्-असाधारणं सर्वस्य प्रशासितृत्वे, पालयितृत्वे, स्रष्टृत्वे, संहर्तृत्वे, भर्तृत्वे, कल्याण-गुणाकरत्वे, परतरत्वे, सकलेतर-विसजातीयत्वे चावस्थितं **रूपं द्रष्टुं** साक्षात्कर्तुम् **इच्छामि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 O Supreme Person, O ocean of compassion for your dependants! I, however, wish to see or wish to realise directly, Your Lordly form peculiar to you - the form as the sovereign, protector, creator, destroyer, supporter of all, the mine of auspicious attributes, supreme and distinct from all other entities.
@@ -97,7 +99,15 @@ O Supreme Person, O ocean of compassion for your dependants! I, however, wish to
 
 <details><summary>Govindacharya</summary>
 
-. 3. 'As didst Thyself declare, Parameṣvara!footnote{The 379th name of Vishṇu=The Supreme Sovereign.} so do I wish to see Thy Sovereign Form, Purushottama!
+. 3. 'As didst Thyself declare, Parameṣvara![^gov_v_11_3_1] so do I wish to see Thy Sovereign Form, Purushottama!
+
+[^gov_v_11_3_1]: The 379th name of Vishṇu=The Supreme Sovereign.
+
+Hi=verily, is an adverb indicative of the approaching vision (of God):
+
+O Parameṣvara![^gov_11_3_1] Thou didst describe Thyself as thus, and as such. And I do desire to realize the same by sight O Ocean of Compassion for Thy lieges!—realize Thy Unparalleled Sovereign Form, expressive of Thy Divine Aspects (or Powers of ruling, protecting, creating, destroying and supporting; of Thy being the Harbour of Glorious attributes; of Thy Super-excellency; of Thy Uniqueness from everything else, etc.
+
+[^gov_11_3_1]: The 379th name of Vishṇu=The Supreme Sovereign.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -294,6 +304,13 @@ Bhagavan’s wonderful essential nature. So रूप indicates the unique form 
 here it denotes चाक्षुषज्ञान – Arjuna desires to see Lord with his eyes in front of him – साक्षात्कार्तुम्  
 इच्छामि is bhashya. साक्षात्कार is अक्ष्णो: पुरत: - in front of eyes.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Most Supreme Lord - ParameSvara! (the Supreme Lord of all the Lords) You are, what You described Yourself (because, no one else can describe You as what You are). I (Arjuna) wish to see Your Divine Cosmic Form as the Lord of all the Universes, O Most Supreme-Person! (Purushoththama – the most exalted of all the Purusha-s).
+
+(ParameSvara also means that there is none to rule over Him and that He commands everyone else in all the Universes - like Brahma, Rudhra, Indhra etc.., - all the dhevi-dhevathas. AiSwaram ruupam is very unique to the Supreme Lord, as a Creator, Protector, Supporter, the Supreme Master and Destroyer of all the 14 worlds in this Brahmaanda and all other Brahmaanda-s and all the beings in all these Brahmaanda-s).
+</details>
 </details>
 
 </div>
@@ -306,87 +323,65 @@ here it denotes चाक्षुषज्ञान – Arjuna desires to see L
 ॥11.3॥ --,**एवम् एतत्** नान्यथा **यथा** येन प्रकारेण **  
 आत्थ** कथयसि **त्वम् आत्मानं परमेश्वर।** तथापि **द्रष्टुम् इच्छामि**  
 ते तव ज्ञानैश्वर्य-शक्ति-बल-वीर्य-तेजोभिः संपन्नम् **ऐश्वरं** वैष्णवं **रूपं पुरुषोत्तम**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.3॥ --,**एवमेतत्** नान्यथा **यथा** येन प्रकारेण **आत्थ** कथयसि **त्वम् आत्मानं परमेश्वर।** तथापि **द्रष्टुमिच्छामि** ते तव ज्ञानैश्वर्यशक्तिबलवीर्यतेजोभिः संपन्नम् **ऐश्वरं** वैष्णवं **रूपं पुरुषोत्तम**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.3 Parama-isvara, O supreme Lord; evam, so; etat, it is-not otherwise;
-yatha, as; tvam, You; attha, speak; atmanam, about Yourself. Still,
-purusottama, O supreme Person; iccahmi, I wish; drastum, to see; the
-aisvaram, divine; rupam, form; te, of Yours, of Visnu, endowed with
-Knowledge, Sovereignty, Power, Strength, Valour and Formidability.
+11.3 Parama-isvara, O supreme Lord; evam, so; etat, it is-not otherwise; yatha, as; tvam, You; attha, speak; atmanam, about Yourself. Still, purusottama, O supreme Person; iccahmi, I wish; drastum, to see; the aisvaram, divine; rupam, form; te, of Yours, of Visnu, endowed with Knowledge, Sovereignty, Power, Strength, Valour and Formidability.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.3॥ हे परमेश्वर आप अपनेको जिस प्रकारसे बतलाते हैं; आप ठीक वैसे ही
-हैं अन्यथा नहीं। तथापि हे पुरुषोत्तम ज्ञान; ऐश्वर्य; शक्ति; बल; वीर्य और
-तेजसे युक्त आपके ऐश्वर्यमय वैष्णवरूपको मैं देखना चाहता हूँ।
+॥11.3॥ हे परमेश्वर आप अपनेको जिस प्रकारसे बतलाते हैं; आप ठीक वैसे ही हैं अन्यथा नहीं। तथापि हे पुरुषोत्तम ज्ञान; ऐश्वर्य; शक्ति; बल; वीर्य और तेजसे युक्त आपके ऐश्वर्यमय वैष्णवरूपको मैं देखना चाहता हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.3॥ त्वदुक्तेऽर्थे विश्वासाभावान्न तस्य दिदृक्षा किंतु
-कृतार्थीबुभूषयेत्याह -- **एवमेतदिति।** येन प्रकारेण सोपाधिकेन
-निरुपाधिकेन चेत्यर्थः। यदि ममाप्तत्वं निश्चित्य मद्वाक्यं ते मानं तर्हि
-किमिति मदुक्तं दिदृक्षते कृतार्थीबुभूषयेत्युक्तं मत्वाह -- **तथापीति।**
-चतुर्भुजादिरूपनिवृत्त्यर्थमाह -- **ऐश्वरमिति।** तद्व्याचष्टे --
-**ज्ञानेत्यादिना।**
+॥11.3॥ त्वदुक्तेऽर्थे विश्वासाभावान्न तस्य दिदृक्षा किंतु कृतार्थीबुभूषयेत्याह -- **एवमेतदिति।** येन प्रकारेण सोपाधिकेन निरुपाधिकेन चेत्यर्थः। यदि ममाप्तत्वं निश्चित्य मद्वाक्यं ते मानं तर्हि किमिति मदुक्तं दिदृक्षते कृतार्थीबुभूषयेत्युक्तं मत्वाह -- **तथापीति।** चतुर्भुजादिरूपनिवृत्त्यर्थमाह -- **ऐश्वरमिति।** तद्व्याचष्टे -- **ज्ञानेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे परमेस्वर! ताङ्गळ् तङ्गळैक् कुऱित्तु ऎव्वाऱु कूऱिऩीरो अदैत्तविर वेऱु इल्लै। इव्वाऱु इरुन्दबोदिलुम् हे पुरुषोत्तम! तङ्गळुडैय ञाऩ ऐस्वर्य, सक्ति, पलम्, वीर् यम्, तेजस् इवैगळुडऩ् कूडिय तङ्गळुडैय ईस्वरत्तऩ् मैयै ऎऩ्ऱाल् वैष्णवरूबत्तैप् पार्क्क विरुम्बुगिऱेऩ्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.3॥**एवम् इति।** यच् च त्वं-विष्टभ्याहम् इदं कृत्स्नम् एकांशेन स्थितो जगत्
-इति आत्मानं जगदाधारम् आत्थ तद् अपि इत्थम् एव न ममात्रासंभावनास्ति।  
-हे परमेश्वर;
-ते तव रूपं ऐश्वरमीश्वरस्येदं विश्वात्मकं मायामयमित्य् अर्थः।  
-हे पुरुषोत्तम
-क्षराक्षरातीत; विश्वरूपं मायाम् अयं; वास्तवं तु रूपं मायातीतमित्य् ऐश्वरम् इति
-पुरुषोत्तमेति च पदाभ्यां लभ्यते।  
-तथाच वक्ष्यतिमाया ह्येषा मया सृष्टा
-यन्मां पश्यसि नारद।  
+॥11.3॥**एवम् इति।** यच् च त्वं-विष्टभ्याहम् इदं कृत्स्नम् एकांशेन स्थितो जगत् इति आत्मानं जगदाधारम् आत्थ तद् अपि इत्थम् एव न ममात्रासंभावनास्ति।  
+हे परमेश्वर; ते तव रूपं ऐश्वरमीश्वरस्येदं विश्वात्मकं मायामयमित्य् अर्थः।  
+हे पुरुषोत्तम क्षराक्षरातीत; विश्वरूपं मायाम् अयं; वास्तवं तु रूपं मायातीतमित्य् ऐश्वरम् इति पुरुषोत्तमेति च पदाभ्यां लभ्यते।  
+तथाच वक्ष्यतिमाया ह्येषा मया सृष्टा यन्मां पश्यसि नारद।  
 सर्व-भूत-गुणैर्युक्तं नैवं मां ज्ञातुम् अर्हसि इति।  
-उक्तं
-च शुद्धं रूपम् अभिप्रेत्यअव्यक्तो ऽयमिन्त्योऽयम् इति।
+उक्तं च शुद्धं रूपम् अभिप्रेत्यअव्यक्तो ऽयमिन्त्योऽयम् इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.3॥ त्वद्-उक्तं सर्वं यथार्थमित्यभिनन्दन् अभीष्टम् आविष्करोति -- एवम् इति।
-यथा येन प्रकारेणं त्वं कथयसि एतद् एवम् एव  
-न ममासंभावना-विपरीत-भावना वा
-परमेश्वरे त्वयि वक्तरि असंभावनादेर् असंभवाद् इति सूचयन्संबोधयति -- हे
-परमेश्वररेति।  
-यद्यप्य् एवं तथापि कृतार्थीबुभूषया ते रुपं द्रस्टुमिच्छामि।
-निरुपाधिक-दर्शनासंभवम् अभिप्रेत्य रुपं विशिनष्टि।  
-ऐश्वरं
-ऐश्वर्य-शक्त्य्-आदि-संपन्नम्।  
-पुरुषोत्तमेति संबोधयन् वस्तुतः क्षराक्षरातीतस्य
-तव क्षराक्षरात्मकमैश्वरं रुपमत्यद्भुत्मिति  
-तद् दर्शने ममोत्कण्ठा महती
-वर्तत इति ध्वनयति।
+॥11.3॥ त्वद्-उक्तं सर्वं यथार्थमित्यभिनन्दन् अभीष्टम् आविष्करोति -- एवम् इति। यथा येन प्रकारेणं त्वं कथयसि एतद् एवम् एव  
+न ममासंभावना-विपरीत-भावना वा परमेश्वरे त्वयि वक्तरि असंभावनादेर् असंभवाद् इति सूचयन्संबोधयति -- हे परमेश्वररेति।  
+यद्यप्य् एवं तथापि कृतार्थीबुभूषया ते रुपं द्रस्टुमिच्छामि। निरुपाधिक-दर्शनासंभवम् अभिप्रेत्य रुपं विशिनष्टि।  
+ऐश्वरं ऐश्वर्य-शक्त्य्-आदि-संपन्नम्।  
+पुरुषोत्तमेति संबोधयन् वस्तुतः क्षराक्षरातीतस्य तव क्षराक्षरात्मकमैश्वरं रुपमत्यद्भुत्मिति  
+तद् दर्शने ममोत्कण्ठा महती वर्तत इति ध्वनयति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥11.3॥ एवम् एतद् इति।  
-हे परमेश्वर; यथा येन प्रकारेण सोपाधिकेन निरुपाधिकेन च
-निरतिशयैश्वर्येणात्मानं त्वमात्थ  
+हे परमेश्वर; यथा येन प्रकारेण सोपाधिकेन निरुपाधिकेन च निरतिशयैश्वर्येणात्मानं त्वमात्थ  
 कथयसि त्वं एवम् एतन्नान्यथा।  
-त्वद्वचसि
-कुत्रापि ममा-विश्वास-शङ्का नास्त्य् एवेत्यर्थः।  
-यद्यप्य् एवं तथापि
-कृतार्थी-बुभूषया द्रष्टुम् इच्छामि ते तव रूपम् ऐश्वरं
-ज्ञानैश्वर्य-शक्ति-बल-वीर्य-तेजोभिः संपन्नम् अद्भुतम्।  
-हे पुरुषोत्तमेति
-संबोधनेन त्वद्-वचस्य-विश्वासो मम नास्ति दिदृक्षा च महती वर्तत इति
-सर्वज्ञत्वात्त्वं जानासि सर्वान्तर्यामित्वाच् चेति सूचयति।
+त्वद्वचसि कुत्रापि ममा-विश्वास-शङ्का नास्त्य् एवेत्यर्थः।  
+यद्यप्य् एवं तथापि कृतार्थी-बुभूषया द्रष्टुम् इच्छामि ते तव रूपम् ऐश्वरं ज्ञानैश्वर्य-शक्ति-बल-वीर्य-तेजोभिः संपन्नम् अद्भुतम्।  
+हे पुरुषोत्तमेति संबोधनेन त्वद्-वचस्य-विश्वासो मम नास्ति दिदृक्षा च महती वर्तत इति सर्वज्ञत्वात्त्वं जानासि सर्वान्तर्यामित्वाच् चेति सूचयति।
 </details>
 
 <details><summary>रामरायः - ३</summary>
@@ -403,6 +398,8 @@ Knowledge, Sovereignty, Power, Strength, Valour and Formidability.
 <details><summary>Mahadeva Sastri</summary>
 
 So it is, as Thou, O Supreme Lord, hast declared Thyself to be. (Still) I desire to see Thy form as Îsvara, O Purusha Supreme.
+
+Form &c.; that of Vishṇu, as possessed of (infinite) wisdom, sovereignty, strength, power, prowess and splendour.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -427,6 +424,22 @@ So it is, as Thou, O Supreme Lord, hast declared Thyself to be. (Still) I desire
 हे पुरुषोत्तम ! चतुर्-भुजादि-रूप–वैलक्षण्यात् पारमेश्वरम् अकुण्ठित-क्रिया-ज्ञानेच्छा-शक्ति-संपन्नं ते तव सोपाधिकं रूपं द्रष्टुम् इच्छामि ।  
 तावकमैश्वरं रूपं मया द्रष्टुं शक्यं चेद्दर्शयेत्याह—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे पुरुषोत्तम, तवेदानीं दृश्यमानान्मानुषरूपादन्यदैश्वरं रूपम् ऽविष्टभ्याहमिदम्ऽ इत्युक्तं द्रष्टुमिच्छामि। ऽतत्रैकस्थं जगत्कृत्स्नमप- श्यत्ऽ इति हि वक्ष्यते । इच्छामीत्यनेन— परीक्षार्थं न त्वदीयरूपदर्शनम्, परं तु कृतार्थीभूतयैव; न हि परत्वसौलभ्यकाष्ठां परमेश्वरं त्वामासाद्य संप्रति कृतार्थो न भवन्कदाचिदहं कृतार्थो भविष्यामीति सूचितम्। इदमेव स्पष्टयति— एवमेतदिति। हे परमेश्वर, यथा येन प्रकारेण सोपाधिकेन निरुपाधिकेन च निरतिशयैश्वर्येणात्मानं त्वमात्थ कथयसि, एवमेवैतन्नान्यथा। तथा च न भवद्वाक्ये ममाविश्वासशङ्केति जन्मसाफल्यसंपादनायैव त्वद्रूपदर्शनोत्कण्ठेति भावः ।  
+न चाहं द्रष्टुमिच्छामीत्येतावतैव त्वद्रूपं दर्शयितव्यम्, किं तु मदधिकारं दृष्ट्वैत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+परमेश्वर हे सर्वेश्वर ! पूर्वं मया ऋषिभ्यः यथा श्रुतं तथैव त्वमपि आत्मानं अतति सर्वं व्याप्नोतीति आत्मा तं आत्मानं आत्थ कथयसि । एवं एतत् । अत्रापि मम अविश्वासो नास्तीत्यर्थः । ननु-अनेन अनुवादेन किम् ? इत्याकांक्षायामाह । तथापि एवं सत्यपि हे पुरुषोत्तम ! पुरुषेषु उत्तमः पुरुषोत्तमः तत्संबुद्धौ हे पुरुषश्रेष्ठ ! अहं ते तव ऐश्वरं ईश्वरस्य इदं ऐश्वरं ज्ञानैश्वर्यशक्तिबलवीर्यतेजोभिः संपन्नं रूपं रूप्यते अनेनेति रूपं विश्वरूपाश्रयं स्वरूपं द्रष्टुं दृग्गोचरीकर्तुं इच्छामि । तत् प्रत्यक्षगोचरं न भवति तथापि त्वयि अनंतशक्तौ प्रसन्ने सति सर्वं सुकरं इति मत्वा तद्रूपं द्रष्टुं इच्छां करोमीति भावः।  
+इति सख्युः विनयतया प्रार्थनां श्रुत्वा प्रेमपूरणेन विस्मृतवाक्यार्थो भगवान् योग्यतां अपश्यन् सन् तद्रूपं पश्य इति
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+एवमिति । ईश्वरस्येदमैश्वरम् ।
 </details>
 </details>
 
@@ -448,6 +461,20 @@ So it is, as Thou, O Supreme Lord, hast declared Thyself to be. (Still) I desire
 <details><summary>Subba Rau</summary>
 
 So it is, as Thou hast declared Thyself; I wish to see Thy Lordly form, O Purushottama, omnipotent Lord; if Thou thinkest it is possible for me to see that, O Lord of yogas, then show Thou unto me Thy immutable Self.
+
+V. Omnipotent Lord : by the epithet omnipotent it is conveyed that only through the Lord's wonderful power Arjuna will be able to see the glorious forms. (3, 4.)
+
+A. Thus earnestly and ardently prayed for, the Lord who is about to reveal His glorious forms commands Arjuna to see.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु परमेश्वर यत्् मया ‘भवाप्ययौ हि भूतानाम्’ इत्यादिना श्रुतम्, यथा च आत्मानमात्थ ‘विष्टभ्याहमिदं कृत्स्नम् एकांशेन स्थितो जगत्’ इति ब्रवीषि, एतद् द्वयमपि एवम् एव अवितथम् अर्थाव्यभिचार्येव । एवमभिनन्दता दिदृक्षितं प्रार्थ्यते– द्रष्टुमिच्छामीति ॥ हे पुरुषोत्तम ऐश्वरम् अचिन्त्यशक्तिकं ते रूपं द्रष्टुमिच्छामि ॥ ३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+हे परमेश्वर यथा येन प्रकारेणाघटनाघटनपटीयो निरतिशयानन्तैश्वर्येण आत्मानं त्वमात्थ कथयसि। एवमेतत् नान्यथा। त्वद्वचसि कुत्रापि ममाविश्वासशङ्का नास्त्येव। यद्यपि शब्दात् त्वद्रूपं ज्ञातं, तथाऽपि चक्षुषा द्रष्टुमिच्छामि। ते तव रूपमैश्वरं ज्ञानैश्वर्यशक्तिबलवीर्यतेजोभिः सम्पन्नमद्भुतम्। हे पुरुषोत्तम। सम्बोधनेन सर्वान्तर्यामिन् त्वद्वचस्यविश्वासो नास्ति मम दिदृक्षा चास्ति महतीति सर्वज्ञत्वात् त्वं जानासीति सूचयति। द्रष्टुमयोग्ये कुतस्ते दिदृक्षा? इत्याशङ्क्याह - मन्यस इति॥
 </details>
 </details>
 
@@ -491,23 +518,12 @@ So it is, as Thou hast declared Thyself; I wish to see Thy Lordly form, O Purush
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.3॥ एवमेतदिति। सत्यमेवैतत्; अत्राविश्वासो मम नास्तीति। परं
-तादृश्यैश्वर्यं योगाख्यं यत्र तत्तवैश्वरं रूपं द्रष्टुमिच्छामि। हे
-पुरुषोत्तम नहि मादृशस्त्वयि सति न सिद्धमनोरथो भवितुमर्हतीति भावः।
+॥11.3॥ एवमेतदिति। सत्यमेवैतत्; अत्राविश्वासो मम नास्तीति। परं तादृश्यैश्वर्यं योगाख्यं यत्र तत्तवैश्वरं रूपं द्रष्टुमिच्छामि। हे पुरुषोत्तम नहि मादृशस्त्वयि सति न सिद्धमनोरथो भवितुमर्हतीति भावः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.3॥ कथं ज्ञातव्यं मोहो नष्ट इति इत्याशङ्कृय नष्टमोहानां भगवद्वाक्ये
-विश्वासो नियत इति तदाह -- एवमिति। हे परमेश्वर सर्वाधीश यथा त्वमात्मानं
-स्वस्वरूपमात्थ वदसिन मे विदुः \[10।2\] इत्यनेन
-सर्वाज्ञातत्वं;विष्टभ्याहम् \[10।42\] इत्यनेन सर्वात्मत्वंददामि
-बुद्धियोगं तं \[10।10\] इत्यादिना स्वकृपयैव ज्ञातत्वम्; एवमेतत्
-यथार्थमेवेत्यर्थः। यथार्थत्वोक्त्या पूर्वमज्ञातस्वरूपोऽहम्; अधुना
-विभूतिनिरूपणेनविष्टभ्याहं इति कृपोक्त्या च तच्चिन्तनेन
-सर्वात्मत्वज्ञानयुक्तो जात इति स्वानुभवो व्यञ्जितः। अथातो
-ज्ञातस्वरूपस्तद्रूपं दर्शयेत्याह -- द्रष्टुमिति। हे पुरुषोत्तम ते तवैव
-तत्सम्बन्धिनामैश्वरं नानाविलासकं रूपं द्रष्टुमिच्छामि।
+॥11.3॥ कथं ज्ञातव्यं मोहो नष्ट इति इत्याशङ्कृय नष्टमोहानां भगवद्वाक्ये विश्वासो नियत इति तदाह -- एवमिति। हे परमेश्वर सर्वाधीश यथा त्वमात्मानं स्वस्वरूपमात्थ वदसिन मे विदुः \[10।2\] इत्यनेन सर्वाज्ञातत्वं;विष्टभ्याहम् \[10।42\] इत्यनेन सर्वात्मत्वंददामि बुद्धियोगं तं \[10।10\] इत्यादिना स्वकृपयैव ज्ञातत्वम्; एवमेतत् यथार्थमेवेत्यर्थः। यथार्थत्वोक्त्या पूर्वमज्ञातस्वरूपोऽहम्; अधुना विभूतिनिरूपणेनविष्टभ्याहं इति कृपोक्त्या च तच्चिन्तनेन सर्वात्मत्वज्ञानयुक्तो जात इति स्वानुभवो व्यञ्जितः। अथातो ज्ञातस्वरूपस्तद्रूपं दर्शयेत्याह -- द्रष्टुमिति। हे पुरुषोत्तम ते तवैव तत्सम्बन्धिनामैश्वरं नानाविलासकं रूपं द्रष्टुमिच्छामि।
 </details>
 </details>
 
@@ -517,11 +533,43 @@ So it is, as Thou hast declared Thyself; I wish to see Thy Lordly form, O Purush
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.3॥ किंच **-- एवमिति।**भवाप्ययौ हि भूतानाम् इत्यादि मया श्रुतं यथा
-चेदानीमात्मानं त्वमात्थविष्टभ्याहमिदं कृत्स्नम् इत्येवं कथयसि हे
-परमेश्वर; एवमेतत्। अत्राप्यविश्वासो मम नास्तीत्यर्थः। तथापि हे
-पुरुषोत्तम्; तवैश्वरं ज्ञानैश्वर्यशक्तिबलवीर्यतेजोभिः संपन्नं त्वद्रूपं
-कौतूहलादहं द्रष्टुमिच्छामि।
+॥11.3॥ किंच **-- एवमिति।**भवाप्ययौ हि भूतानाम् इत्यादि मया श्रुतं यथा चेदानीमात्मानं त्वमात्थविष्टभ्याहमिदं कृत्स्नम् इत्येवं कथयसि हे परमेश्वर; एवमेतत्। अत्राप्यविश्वासो मम नास्तीत्यर्थः। तथापि हे पुरुषोत्तम्; तवैश्वरं ज्ञानैश्वर्यशक्तिबलवीर्यतेजोभिः संपन्नं त्वद्रूपं कौतूहलादहं द्रष्टुमिच्छामि।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/03_evametadyathAttha.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+इदानीम् आत्मानं त्वम् यथात्थ विष्टभ्याहम् इदं कृत्स्नम् एकांशेन स्थितो जगत् इति, तच् चैवम् एव मम नात्र को ऽप्य् अविश्वासो ऽस्तीति भावः । किन्तु तद् अपि संहृतार्थो बुभूषया तवैश्वरं तद्-रूपं द्रष्टुम् इच्छामि येनैकांशेनेश्वर-रूपेण त्वं जगत् विष्टभ्य वर्तसे । तस्यैव ते रूपम् अहम् इदानीं चक्षुर्भ्यां द्रष्टुम् इच्छामीत्य् अर्थः ॥३॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवम् इति विष्टभ्याहम् इदं इत्य् आदिना यथा तम् आत्मानं स्वम् आत्थ ब्रवीषि, तद् एतद् एवम् एव न तव मे संशय-लेशो ऽपि तथापि तवैश्वरं सर्व-प्रशास्तृ तद्-रूपम् अहं कौतुकाद् द्रष्टुम् इच्छामि । हे परमेश्वर हे पुरुषोत्तमेति सम्बोधयन् मम तद्-दिदृक्षां जानास्य् एव । तां पूरयेति व्यञ्जयति । मधुर-रसास्वादिनः कटु-रस-जिघृक्षावत्-त्वन्-माधुर्यानुभविनो मे त्वद्-ऐश्वर्यानु-बुभी᳡उषाभ्युदेतीति भावः ॥३॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/03_evametadyathAttha.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+किंच-एवमिति । हे परमेश्वर यथा येन प्रकारेण निरतिशयैश्वर्याश्रयमात्मानं त्वमात्थ ब्रवीषि एवमेवैतत् त्वद्वचसि मेऽविश्वासो नास्तीत्यर्थः । तथाऽपि हे पुरुषोत्तम तवैश्वरं शक्तिबलवीर्यतेजोभिः संपन्नमद्भुतं रूपं द्रष्टुमिच्छामि ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+हे परमेश्वर आत्मानं त्वं यथा येन प्रकारेण आत्थ कथयसि तत् सर्वमेगृहीतवानसि । तथापि त्वं दिव्यतनुरेवासीति मया सम्यग्विदितम् । अतस्तव दिव्यां तनुं द्रष्टुमिच्छा मयि विशेषत उत्पन्ना । इयमपि हार्दी इच्छा त्वयैव दयया पूरणीया । इत्यर्जुनः स्वहृदयस्याशययाविश्चकार ॥ ३ ॥
+</details>
 
 </details>
 
@@ -557,21 +605,42 @@ So it is, as Thou hast declared Thyself; I wish to see Thy Lordly form, O Purush
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.3 एवम् thus; एतत् this; यथा as; आत्थ hast declared; त्वम् Thou;
-आत्मानम् Thyself; परमेश्वर O Supreme Lord; द्रष्टुम् to see; इच्छामि (I)
-desire; ते Thy; रूपम् form; ऐश्वरम् sovereign; पुरुषोत्तम O Supreme Purusha.Commentary Some commentators take the two halves of this verse as two independent sentences and interpret it thusSo it is; O Supreme Lord; as Thou hast declared Thyself to be. (But still) I desire to see Thy form as Isvara; O Supreme Person.Rupamaisvaram Thy form as Isvara;
-that of Vishnu as possessed of infinite knowledge; sovereignty; power;
-strength; prowess and splendour.
+11.3 एवम् thus; एतत् this; यथा as; आत्थ hast declared; त्वम् Thou; आत्मानम् Thyself; परमेश्वर O Supreme Lord; द्रष्टुम् to see; इच्छामि (I) desire; ते Thy; रूपम् form; ऐश्वरम् sovereign; पुरुषोत्तम O Supreme Purusha.Commentary Some commentators take the two halves of this verse as two independent sentences and interpret it thusSo it is; O Supreme Lord; as Thou hast declared Thyself to be. (But still) I desire to see Thy form as Isvara; O Supreme Person.Rupamaisvaram Thy form as Isvara; that of Vishnu as possessed of infinite knowledge; sovereignty; power; strength; prowess and splendour.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 What You say about Yourself, O great Lord, is just so; O best of persons, I desire to see Your Divine form.
+
+Further: What you etc. I have heard before (Your statement), "I am the oringin of the entire universe as also its destroyer" (VII.6). And what You now say about Yourself, "I exist pervading this entire universe by a portion of Myself", etc., O great Lord, is just so. That is, about this also I have no doubt. Still, O best of persons, out of curiosity, I desire to see Your Divine form, endowed with knowledge, lordship, power, strength, prowess and splendour.
 </details>
 
 <details><summary>Telang</summary>
 
 O highest lord! what you have said about yourself is so. I wish, O best of beings! to see your divine form.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+So it is, O Lord Supreme! as Thou hast declared Thyself. (Still) I desire to see Thy Ishvara-Form, O Purusha Supreme.
+
+> *Note:* Thy Ishvara-Form—as possessed of omnipotence, omnipresence, infinite wisdom, strength, virtue and splendour.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+O supreme Lord[^240]even as Thou describest
+
+[^240]: "* Ishvara, the Creator and Ruler of a Universe."
+
+Thyself, O best of beings, I desire to see Thy Form omnipotent.(3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+O supreme Lord, even as Thou describest Thyself, O best of beings, I desire to see Thy Form omnipotent. (3)
+
+**एवं** thus; **एतत्** this; **यथा** as; **आत्य** sayest; **त्वम्** thou; **आत्मानं** (thy) self; **परमेश्वर** O highest Lord; **द्रष्टुम्** to see; **इच्छामि** (I) desire; **ते** thy; **रूपं** form; **ऐश्वरं** sovereign; **पुरुषोत्तम** O best of beings.
 </details>
 </details>
 
@@ -582,42 +651,36 @@ O highest lord! what you have said about yourself is so. I wish, O best of being
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.3।। हे पुरुषोत्तम ! आप अपने-आपको जैसा कहते हैं, यह वास्तवमें ऐसा ही
-है। हे परमेश्वर ! आपके ईश्वर-सम्बन्धी रूपको मैं देखना चाहता हूँ।
+॥11.3॥ हे पुरुषोत्तम ! आप अपने-आपको जैसा कहते हैं, यह वास्तवमें ऐसा ही है। हे परमेश्वर ! आपके ईश्वर-सम्बन्धी रूपको मैं देखना चाहता हूँ।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.3।।***व्याख्या --*'पुरुषोत्तम'--**यह सम्बोधन देनेका तात्पर्य है कि
-हे भगवन् !मेरी दृष्टिमें इस संसारमें आपके समान कोई उत्तम, श्रेष्ठ नहीं
-है अर्थात् आप ही सबसे उत्तम, श्रेष्ठ हैं। इस बातको आगे पन्द्रहवें
-अध्यायमें भगवान्ने भी कहा है कि मैं क्षरसे अतीत और अक्षरसे उत्तम हूँ;
-अतः मैं शास्त्र और वेदमें पुरुषोत्तम नामसे प्रसिद्ध हूँ (15। 18)।
+॥11.3॥***व्याख्या --*'पुरुषोत्तम'--**यह सम्बोधन देनेका तात्पर्य है कि हे भगवन् !मेरी दृष्टिमें इस संसारमें आपके समान कोई उत्तम, श्रेष्ठ नहीं है अर्थात् आप ही सबसे उत्तम, श्रेष्ठ हैं। इस बातको आगे पन्द्रहवें अध्यायमें भगवान्ने भी कहा है कि मैं क्षरसे अतीत और अक्षरसे उत्तम हूँ; अतः मैं शास्त्र और वेदमें पुरुषोत्तम नामसे प्रसिद्ध हूँ (15। 18)।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.3।। संस्कृत से वाक्प्रचार एवमेतत् (यह ठीक ऐसा ही है) के द्वारा
-अर्जुन तत्त्वज्ञान के सैद्धान्तिक पक्ष को स्वीकार करता है। समस्त नाम और
-रूपों में ईश्वर की व्यापकता की सिद्धि बौद्धिक दृष्टि से संतोषजनक थी। फिर
-भी बुद्धि को अभी भी प्रत्यक्षीकरण की प्रतीक्षा थी। इसलिए अर्जुन कहता है
-कि; मैं आपके ईश्वरीय रूप को देखना चाहता हूँ। हमारे शास्त्रों में ईश्वर
-का वर्णन इस प्रकार किया गया है कि वह ज्ञान; ऐश्वर्य; शक्ति; बल; वीर्य और
-तेज इन छ गुणों से सम्पन्न है। इस अवसर पर भगवान् ने अर्जुन को यह दर्शाने
-का निश्चय किया कि वे न केवल समस्त व्यष्टि रूपों में व्याप्त हैं वरन् वे
-वह समष्टिरूपी पात्र हैं; जिसमें ही समस्त नाम और रूपों का अस्तित्व है।
-भगवान् सर्वव्यापक होने के साथहीसाथ सर्वातीत भी हैं। यद्यपि कट्टर
-बुद्धिवाद के अत्युत्साह में आकर अर्जुन ने विश्वरूप दर्शन की अपनी मांग
-भगवान् के समक्ष रखी; किन्तु उसे तत्काल यह भान हुआ कि उसकी यह धृष्टता है
-और उसने सद्व्यवहार की मर्यादा का उल्लंघन किया है। अगले श्लोक में वह अधिक
-नम्रता से कहता है
+॥11.3॥ संस्कृत से वाक्प्रचार एवमेतत् (यह ठीक ऐसा ही है) के द्वारा अर्जुन तत्त्वज्ञान के सैद्धान्तिक पक्ष को स्वीकार करता है। समस्त नाम और रूपों में ईश्वर की व्यापकता की सिद्धि बौद्धिक दृष्टि से संतोषजनक थी। फिर भी बुद्धि को अभी भी प्रत्यक्षीकरण की प्रतीक्षा थी। इसलिए अर्जुन कहता है कि; मैं आपके ईश्वरीय रूप को देखना चाहता हूँ। हमारे शास्त्रों में ईश्वर का वर्णन इस प्रकार किया गया है कि वह ज्ञान; ऐश्वर्य; शक्ति; बल; वीर्य और तेज इन छ गुणों से सम्पन्न है। इस अवसर पर भगवान् ने अर्जुन को यह दर्शाने का निश्चय किया कि वे न केवल समस्त व्यष्टि रूपों में व्याप्त हैं वरन् वे वह समष्टिरूपी पात्र हैं; जिसमें ही समस्त नाम और रूपों का अस्तित्व है। भगवान् सर्वव्यापक होने के साथहीसाथ सर्वातीत भी हैं। यद्यपि कट्टर बुद्धिवाद के अत्युत्साह में आकर अर्जुन ने विश्वरूप दर्शन की अपनी मांग भगवान् के समक्ष रखी; किन्तु उसे तत्काल यह भान हुआ कि उसकी यह धृष्टता है और उसने सद्व्यवहार की मर्यादा का उल्लंघन किया है। अगले श्लोक में वह अधिक नम्रता से कहता है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.3।। हे परमेश्वर ! आप अपने को जैसा कहते हो, यह ठीक ऐसा ही है।
-(परन्तु) हे पुरुषोत्तम ! मैं आपके ईश्वरीय रूप को प्रत्यक्ष देखना चाहता
-हूँ।।
+॥11.3॥ हे परमेश्वर ! आप अपने को जैसा कहते हो, यह ठीक ऐसा ही है। (परन्तु) हे पुरुषोत्तम ! मैं आपके ईश्वरीय रूप को प्रत्यक्ष देखना चाहता हूँ॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+हे परमेश्वर![४] आप अपनेको जैसा कहते हैं, यह ठीक ऐसा ही है; परंतु हे पुरुषोत्तम! आपके ज्ञान, ऐश्वर्य, शक्ति, बल, वीर्य और तेजसे युक्त ऐश्वर-रूपको मैं प्रत्यक्ष देखना चाहता हूँ[५]॥३॥
+
+[४]:जो ऊष्म (गरम) अन्न खाते हों, उनको ‘ऊष्मपाः’ कहते हैं। मनुस्मृतिके तीसरे अध्यायके दो सौ सैंतीसवें श्लोकमें कहा है कि पितरलोग गरम अन्न ही खाते हैं। अतएव यहाँ ‘ऊष्मपाः’ पद पितरोंके समुदायका वाचक समझना चाहिये। पितरोंके नाम गीताके दसवें अध्यायके उनतीसवें श्लोककी टिप्पणीमें बतलाये जा चुके हैं।
+
+[५]:पितामह भीष्म और गुरु द्रोण कौरवसेनाके सर्वप्रधान महान् योद्धा थे। अर्जुनके मतमें इनका परास्त होना या मारा जाना बहुत ही कठिन था। यहाँ उन दोनोंके नाम लेकर अर्जुन यह कह रहे हैं कि ‘भगवन्! दूसरोंके लिये तो कहना ही क्या है; मैं देख रहा हूँ, भीष्म और द्रोण-सरीखे महान् योद्धा भी आपके भयानक विकराल मुखोंमें प्रवेश कर रहे हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.3॥ जैसा आप को बताया जाता है, है परमेश्वर, आप वैसे ही हैं । हे पुरुषोत्तम, मैं आप के ईश्वर रुप को देखना चाहता हूँ ।
 </details>
 </details>
 

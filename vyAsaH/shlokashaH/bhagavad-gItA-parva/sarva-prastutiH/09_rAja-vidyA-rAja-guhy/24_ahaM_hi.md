@@ -16,7 +16,7 @@ title = "24 अहं हि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/24_ahaM_hi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च।  
 न तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते॥9.24॥
@@ -41,6 +41,7 @@ title = "24 अहं हि"
 ॥9.24॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥9.24॥ अविधि-पूर्वकत्व-विवरण-रूपतां; तथा-विधस्यात्यन्त-नैष्फल्य-शङ्का-परिहार-रूपतां च "**अहं हि**" इति श्लोकस्य दर्शयति -- **अत** इति।  
@@ -54,6 +55,7 @@ title = "24 अहं हि"
 **प्रभुर् एव च** तत्र तत्र फल-प्रदाता **चाहम्** एवेत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 9.24 I am 'the only Lord' - the meaning is that I alone am the bestower of rewards everywhere.
@@ -84,6 +86,10 @@ How wonderful is this, that though devoting themselves to the same kind of actio
 <details><summary>Govindacharya</summary>
 
 Verily am I the Enjoyer of all sacrifices, and the sole Lord. But they know Me not rightfully. Hence do they fall.'
+
+Prabhuḥ-eva cha = I am the sole Lord, means : I everywhere am the Granter of fruit
+
+Stupendously strange it is, indeed, that by the self-same karma (sacrificial ceremonies etc)., engaged in (by men) with the simple difference of motive (with which it is performed) some merit poor fruit, and lose it again; but others come to possess the unlimited and transcendentally blissful fruit,—Paramātma Himself,—and not losing it for ever. This is explained :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -202,6 +208,13 @@ The अवधारण एव in प्रभुरेव च indicates that whe
 
 are the Gods, there also I am the bestower of fruits and when they are performed with proper knowledge, there is no one else to give the fruits except ME.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I am (Bhagavaan Sri-Krishna) the enjoyer of all Yajna-s (sacrifices) and also I am the Only One Supreme Lord, to be propitiated by all Yajna-s (and bestower of all results of all those Yajna-s). They (those who are worshipping other gods) do not know My (Bhagavaan Sri-Krishna’s) true nature and so they obtain very limited benefits from other gods, and all such benefits are perishable (gone by the end of 1 day of Brahma).
+
+(Since the Svarga-Loka with all its inhabitant gods and goddesses is wiped out at the end of everyday of Brahma, all the benefits granted by those gods will also expire at the end of the day of Brahma – after 4.32 Billion years. Those who worship other gods and goddesses fail to attain Salvation during their lifetime, because such worship is an improper way of worship of Bhagavaan Sri-Krishna, that is not authorized by Him. Bhagavad-Gita is the Only one scripture given by Bhagavaan Sri-Krishna – ekam Saasthram Dhevakii-puthra giitham and may we all be fortunate to follow the same).
+</details>
 </details>
 
 </div>
@@ -212,110 +225,113 @@ are the Gods, there also I am the bestower of fruits and when they are performed
 <details><summary>शङ्करः</summary>
 
 कस्मात् ते अविधि-पूर्वकं यजन्ते इत्युच्यते यस्मात् --,  
-॥9.24॥ -- **अहं हि सर्वय-ज्ञानां** श्रौतानां स्मार्तानां च सर्वेषां यज्ञानां देवतात्मत्वेन **भोक्ता च प्रभुर् एव च।**  
-मत्स्वामिको हि यज्ञः; अधियज्ञो ऽहमेवात्र (गीता 8।4) इति हि उक्तम्।  
-तथा **न तु माम् अभिजानन्ति तत्त्वेन** यथावत्।  
-**अतश् च** अविधि-पूर्वकम् इष्ट्वा  
-याग-फलात् **च्यवन्ति** प्रच्यवन्ते **ते**॥
-</details>
+॥9.24॥ -- **अहं हि सर्वय-ज्ञानां** श्रौतानां स्मार्तानां च सर्वेषां यज्ञानां देवतात्मत्वेन **भोक्ता च प्रभुर् एव च।**
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-कस्मात् ते अविधिपूर्वकं यजन्ते इत्युच्यते यस्मात् --,  
-॥9.24॥ -- **अहं हि सर्वयज्ञानां** श्रौतानां स्मार्तानां च सर्वेषां यज्ञानां देवतात्मत्वेन **भोक्ता च प्रभुर् एव च।**  
-मत्स्वामिको हि यज्ञः; अधियज्ञोऽहमेवात्र (गीता 8।4) इति हि उक्तम्।  
-तथा **न तु माम् अभिजानन्ति तत्त्वेन** यथावत्।  
-**अतश् च** अविधिपूर्वकम् इष्ट्वा  
-यागफलात् **च्यवन्ति** प्रच्यवन्ते **ते**॥
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.24 As the Self of the deities (of the sacrifices), aham, I; hi,
-indeed; am the bhokta, enjoyer; ca eva, as also; the prabhuh, Lord;
-\[The Lord: 'I being the indwelling Ruler of all.'\] sarva-yajnanam, of
-all sacrifices enjoined by the Vedas and the Smrtis. A sacrifice is
-verily presided over by Me, for it has been said earlier, 'I Myself am
-the entity (called Visnu) that exists in the sacrifice in this body'
-(8.4). Tu, but; na abhi-jananti, they do not know; mam, Me as such;
-tattvena, in reality. And atah, therefore, by worshipping ignorantly;
-te, they; cyavanti, fall from the result of the sacrifice. \['Although
-they perform sacrifices with great diligence, still just because they do
-not know Me real nature and do not offer the fruits of their sacrifices
-to Me, they proceed to the worlds of the respective deities through the
-Southern Path (beginning with smoke; see 8.25). Then, after the
-exhaustion of the results of those sacrifices and the falling of the
-respective bodies (assumed in those worlds) they return to the human
-world for rembodiment.'-M.S. (See also 9.20-1.)\] The result of a
-sacrifice is inevitable even for those who worship ignorantly out of
-their devotion to other deities. How;
+9.24 As the Self of the deities (of the sacrifices), aham, I; hi, indeed; am the bhokta, enjoyer; ca eva, as also; the prabhuh, Lord; \[The Lord: 'I being the indwelling Ruler of all.'\] sarva-yajnanam, of all sacrifices enjoined by the Vedas and the Smrtis.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.24॥ उनका पूजन करना अविधिपूर्वक कैसे है सो कहते हैं कि --, श्रौत और
-स्मार्त समस्त यज्ञोंका देवतारूपसे मैं ही भोक्ता हूँ और मैं ही स्वामी
-हूँ। मैं ही सब यज्ञोंका स्वामी हूँ यह बात अधियज्ञोऽहमेवात्र इस श्लोकमें
-भी कही गयी है। परंतु वे अज्ञानी इस प्रकार यथार्थ तत्त्वसे मुझे नहीं
-जानते। अतः अविधिपूर्वक पूजन करके वे यज्ञके असली फलसे गिर जाते हैं
-अर्थात् उनका पतन हो जाता है।
+॥9.24॥ उनका पूजन करना अविधिपूर्वक कैसे है सो कहते हैं कि --, श्रौत और स्मार्त समस्त यज्ञोंका देवतारूपसे मैं ही भोक्ता हूँ और मैं ही स्वामी हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.24॥ ननु वस्वादित्येन्द्रादि-ज्ञान-पूर्वकम् एव तद् भक्तास् तद् याजिनो
-भवन्तीति कथमविधि-पूर्वकं तेषां यजनम् इति शङ्कते -- **कस्माद् इति।**
-देवतान्तर-याजिनां यजनमविधि-पूर्वकमित्यत्र  
-हेत्वर्थत्वेन श्लोकम् उत्थापयति --
-**उच्यत इति।** सर्वेषां द्वि-विधानां यज्ञानां वस्वादि-देवतात्वेनाहम् एव
-भोक्ता स्वेनान्तर्यामि-रूपेण प्रभुश्चाहमेवेति प्रसिद्धम् एतद् इति हि शब्दः।
-प्रभुर् एव चेत्य्-उक्तं विवृणोति -- **मत्स्वामिको हीति।** तत्र
-पूर्वाध्याय-गत-वाक्यं प्रमाणयति -- **अधियज्ञोऽहमिति।** तथापि
-देवतान्तर-याजिनां यजनमविधि-पूर्वकम् इति कुतः सिद्धं तत्राह -- **तथेति।**
-ममैव यज्ञेषु भोक्तृत्वे प्रभुत्वे च सतीति यावत्।
+॥9.24॥ ननु वस्वादित्येन्द्रादि-ज्ञान-पूर्वकम् एव तद् भक्तास् तद् याजिनो भवन्तीति कथमविधि-पूर्वकं तेषां यजनम् इति शङ्कते -- **कस्माद् इति।** देवतान्तर-याजिनां यजनमविधि-पूर्वकमित्यत्र  
+हेत्वर्थत्वेन श्लोकम् उत्थापयति -- **उच्यत इति।** सर्वेषां द्वि-विधानां यज्ञानां वस्वादि-देवतात्वेनाहम् एव भोक्ता स्वेनान्तर्यामि-रूपेण प्रभुश्चाहमेवेति प्रसिद्धम् एतद् इति हि शब्दः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् अवर्गळ् अक्ञाऩत्तोडु पूजै सॆय्गिऱार्गळ्? ऎऩ्ऱु कूऱुगिऱार्। आगैयाल्-
+
+स्रौद, स्मार्त्त ऎऩ्ऱ(सुरुदियिलुम्, स्म्रुदियिलुम् विदिक्कप्पट्ट) ऎल्ला यक्ञङ्गळुक्कुम् तेवदा रूबमाग इरुन्दु कॊण्डु पोक्तावागवुम्, सुवामियागवुम् इरुक्किऩ्ऱेऩ्। नाऩे ऎल्ला यक्ञङ्गळुक्कुम् स्वामियाग इरुप्पदु अधियज्ञोऽहमेवात्र (अदियक्ञो अहमेवात्र) ऎऩ्ऱु स्लोगत्तिल् कूऱप्पट्टुळ्ळदु। आऩाल् अन्द अक्ञाऩिगळ् ऎऩ्ऩुडैय यदार्त्त स्वरूबत्तै अऱिवदिल्लै। आगैयाल् अवित्या पूर्वमाग (विदिक्कु माऱाग) पूजै, यागम् सॆय्दु यागत्तिऩ् पलऩै नऴुव विडुगिऱार्गळ्।
+
+</details>
+
+</details>
+
+  
+मत्स्वामिको हि यज्ञः; अधियज्ञो ऽहमेवात्र (गीता 8।4) इति हि उक्तम्।   
+तथा **न तु माम् अभिजानन्ति तत्त्वेन** यथावत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+A sacrifice is verily presided over by Me, for it has been said earlier, 'I Myself am the entity (called Visnu) that exists in the sacrifice in this body' (8.4). Tu, but; na abhi-jananti, they do not know; mam, Me as such; tattvena, in reality.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मैं ही सब यज्ञोंका स्वामी हूँ यह बात अधियज्ञोऽहमेवात्र इस श्लोकमें भी कही गयी है। परंतु वे अज्ञानी इस प्रकार यथार्थ तत्त्वसे मुझे नहीं जानते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रभुर् एव चेत्य्-उक्तं विवृणोति -- **मत्स्वामिको हीति।** तत्र पूर्वाध्याय-गत-वाक्यं प्रमाणयति -- **अधियज्ञोऽहमिति।** तथापि देवतान्तर-याजिनां यजनमविधि-पूर्वकम् इति कुतः सिद्धं तत्राह -- **तथेति।** ममैव यज्ञेषु भोक्तृत्वे प्रभुत्वे च सतीति यावत्।
+
+</details>
+
+</details>
+
+  
+**अतश् च** अविधि-पूर्वकम् इष्ट्वा  
+याग-फलात् **च्यवन्ति** प्रच्यवन्ते **ते**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And atah, therefore, by worshipping ignorantly; te, they; cyavanti, fall from the result of the sacrifice. \['Although they perform sacrifices with great diligence, still just because they do not know Me real nature and do not offer the fruits of their sacrifices to Me, they proceed to the worlds of the respective deities through the Southern Path (beginning with smoke; see 8.25). Then, after the exhaustion of the results of those sacrifices and the falling of the respective bodies (assumed in those worlds) they return to the human world for rembodiment.'-M.S. (See also 9.20-1.)\] The result of a sacrifice is inevitable even for those who worship ignorantly out of their devotion to other deities. How;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः अविधिपूर्वक पूजन करके वे यज्ञके असली फलसे गिर जाते हैं अर्थात् उनका पतन हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 तयोर् भोक्तृ-प्रभ्वोर्भावस्तत्त्वं  
-तेन भोक्तृत्वेन प्रभुत्वेन च मां
-यथावद्यतो न जानन्त्यतो भोक्तृत्वादिना
-ममाज्ञानान् मय्य्-अनर्पित-कर्माणश् चयवन्ते कर्म-फलाद् इत्याह -- **अतश् चेति।**
+तेन भोक्तृत्वेन प्रभुत्वेन च मां यथावद्यतो न जानन्त्यतो भोक्तृत्वादिना ममाज्ञानान् मय्य्-अनर्पित-कर्माणश् चयवन्ते कर्म-फलाद् इत्याह -- **अतश् चेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.24॥ हि यतः सर्व-यज्ञानाम् अहम् एव सर्व-देवता-रूपेण भोक्ता प्रभुः फलदाता च।
-एवं सति ते मां प्रत्यगभिन्नं तत्त्वेन  
-याथातथ्येन न जानन्ति अतश्च्यवन्ति
-ज्ञान-निष्ठाम् अलब्ध्वा संसारगर्ते पतन्ति।
+॥9.24॥ हि यतः सर्व-यज्ञानाम् अहम् एव सर्व-देवता-रूपेण भोक्ता प्रभुः फलदाता च। एवं सति ते मां प्रत्यगभिन्नं तत्त्वेन  
+याथातथ्येन न जानन्ति अतश्च्यवन्ति ज्ञान-निष्ठाम् अलब्ध्वा संसारगर्ते पतन्ति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥9.24॥ एतद् एव स्फोरयति -- अहम् इति।  
-सर्व-यज्ञानां श्रौतानां स्मार्तानां च
-देवता-रुपेण भोक्तन्तर्यामिरुपेण फल-प्रदातृ-रुपेण प्रभूर् एव चाहं हि
-प्रसिद्धम् एतत्।  
-तथा चैतादृशं मा यतस् तत्त्वेन ये नाभिजानन्तिं
-अतो ऽविथोपूर्वकम् इष्ट्वा याग-फल-भोगान् ते च्यवन्ति ते मर्त्य-लोकं विशन्ति।
+सर्व-यज्ञानां श्रौतानां स्मार्तानां च देवता-रुपेण भोक्तन्तर्यामिरुपेण फल-प्रदातृ-रुपेण प्रभूर् एव चाहं हि प्रसिद्धम् एतत्।  
+तथा चैतादृशं मा यतस् तत्त्वेन ये नाभिजानन्तिं अतो ऽविथोपूर्वकम् इष्ट्वा याग-फल-भोगान् ते च्यवन्ति ते मर्त्य-लोकं विशन्ति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.24॥ अविधि-पूर्वकत्वं विवृण्वन्फल-प्रच्युतिममीषाम् आह -- अहं
-भगवान् वासुदेव एव सर्वेषां यज्ञानां श्रौतानां स्मार्तानां च
-तत् तद् देवता-रूपेण भोक्ता च स्वेनान्तर्यामि-रूपेण अधियज्ञत्वात् प्रभुश् च
-फल-दाता चेति प्रसिद्धम् एतत्।  
-देवतान्तर-याजिनस्तु मामीदृशं तत्त्वेन
-भोक्तृत्वेन प्रभुत्वेन च भगवान् वासुदेव एव वस्वादि-रूपेण यज्ञानां भोक्ता
-स्वेन रूपेण च फल-दाता न तद् अन्यो ऽस्ति कश्चिद् आराध्य इत्य्-एवं-रूपेण न जानन्ति।
-अतो मत्स्वरूपा-परिज्ञानान् महतायासेनेष्ट्वापि
-मय्यर्पितकर्माणस् तत् तद् देव-लोकं धूमादि-मार्गेण गत्वा तद् भोगान् ते च्यवन्ति
-प्रच्यवन्ते।  
-तद् भोग-जनक-कर्म-क्षयात् तद् देहादि-वियुक्ताः पुनर्-देह-ग्रहणाय
-मनुष्य-लोकं प्रत्यावर्तन्ते।  
-ये तु तत् तद् देवतासु भगवन्तम् एव
-सर्वान्तर्यामिणं पश्यन्तो यजन्ते ते
-भगवद्-अर्पित-कर्माणस् तद् विद्या-सहित-कर्म-वशाद् अर्चिरादिमार्गेण ब्रह्म-लोकं गत्वा
-तत्रोत्पन्न-सम्यग्-दर्शनास् तद् भोगान्ते मुच्य्-अन्त इति विवेकः।
+॥9.24॥ अविधि-पूर्वकत्वं विवृण्वन्फल-प्रच्युतिममीषाम् आह -- अहं भगवान् वासुदेव एव सर्वेषां यज्ञानां श्रौतानां स्मार्तानां च तत् तद् देवता-रूपेण भोक्ता च स्वेनान्तर्यामि-रूपेण अधियज्ञत्वात् प्रभुश् च फल-दाता चेति प्रसिद्धम् एतत्।  
+देवतान्तर-याजिनस्तु मामीदृशं तत्त्वेन भोक्तृत्वेन प्रभुत्वेन च भगवान् वासुदेव एव वस्वादि-रूपेण यज्ञानां भोक्ता स्वेन रूपेण च फल-दाता न तद् अन्यो ऽस्ति कश्चिद् आराध्य इत्य्-एवं-रूपेण न जानन्ति। अतो मत्स्वरूपा-परिज्ञानान् महतायासेनेष्ट्वापि मय्यर्पितकर्माणस् तत् तद् देव-लोकं धूमादि-मार्गेण गत्वा तद् भोगान् ते च्यवन्ति प्रच्यवन्ते।  
+तद् भोग-जनक-कर्म-क्षयात् तद् देहादि-वियुक्ताः पुनर्-देह-ग्रहणाय मनुष्य-लोकं प्रत्यावर्तन्ते।  
+ये तु तत् तद् देवतासु भगवन्तम् एव सर्वान्तर्यामिणं पश्यन्तो यजन्ते ते भगवद्-अर्पित-कर्माणस् तद् विद्या-सहित-कर्म-वशाद् अर्चिरादिमार्गेण ब्रह्म-लोकं गत्वा तत्रोत्पन्न-सम्यग्-दर्शनास् तद् भोगान्ते मुच्य्-अन्त इति विवेकः।
 </details>
 
 <details><summary>रामरायः - २४</summary>
@@ -341,6 +357,15 @@ their devotion to other deities. How;
 <details><summary>Mahadeva Sastri</summary>
 
 I am indeed the Enjoyer, as also the Lord, of all sacrifices; but they do not know Me in truth; whence they fail.
+
+As the Devatā[^ms_9_24_1] (i. e., as the God to whom sacrifices are offered) I am the Enjoyer and the Lord of all sacrifices enjoined in the śruti and the smṛiti. I am indeed the Lord of yajña or sacrifice, as said in viii, 4. So they do not know Me as I am; whence, having worshipped in ignorance, they fail to attain the fruit of the sacrifice.[^ms_9_24_2]
+
+[^ms_9_24_1]: As the Vasus and other Devatās to whom the sacrifices are offered, I am the Enjoyer of all sacrifices; and as the Antaryāmin, as the Inner Regulator of the Universe, I am the Lord of all sacrifices.
+[^ms_9_24_2]: Not having dedicated their actions to Me, they return to this world from the region to which they attain as the result of their sacrifice.
+
+The fruit of sacrifice certainly accrues[^ms_9_24_3] to them also who, devoted to other gods, worship Me in ignorance.—How?—
+
+[^ms_9_24_3]: The worship of the Gods is not quite useless. The worshippers do attain results suited to the form of worship, but they have to return to this world after a time.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -375,6 +400,27 @@ I am indeed the Enjoyer, as also the Lord, of all sacrifices; but they do not kn
 त्वद्-भिन्न-देवता-याजिनां त्वद्-भाव-वैकल्येन त्वत्तः कर्म-फलाद् अपि च्युति-दर्शनाद् अन्य-देवता-यजनम्  
 अकिंचित्करमित्याशङ्क्य मद्-रूपावस्थान-लक्षण-मोक्षाभावे ऽप्यनित्य-कर्म-फलस्यावश्यंभावात् नाकिंचित्करतेत्याह—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम् — केन केन च अपरेण प्रकारेण महात्मानो मां भजन्तीति बोधयितुं भगवान् कीर्त्तननमस्काराद्युक्तप्रकारेतरभजनरूपोपासनाप्रकारानाह—ज्ञानेति ।  
+व्याख्या—अन्ये ब्रह्मनिष्ठा महात्मानः ज्ञानयज्ञेन ज्ञानमेव भगवद्विषयं यज्ञः पूजनरूपत्वाद् इज्यतेऽनेनेति यज्ञस्तेन, ऽमां चापिऽ इतिभाष्ये संबन्धः मां च ईश्वरमेव, अपि अन्यामुपासनां परित्यज्येत्यर्थः । ऽदेवतान्तरध्यानत्यागमपिशब्दसूचितं भाष्यकारो दर्शयति अन्यामुपासनां परित्यज्येतिऽ इत्यानन्दगिरिः । ऽअपि शब्द इन्द्रादिदेवता परित्यागार्थःऽ इति भाष्योत्कर्षदीपिका । ऽमामीश्वरं चेति भाष्यस्य मामीश्वरमेवेत्यर्थः । ईश्वरं चेति चकारोऽवधारणेऽ इत्यानन्दगिरिः । ज्ञानयज्ञमेव विभजते-एकत्वेनेति । तच्च ज्ञानम् ऽएकमेव परं ब्रह्मऽ इत्येवम् इति एकत्वेन परमार्थदर्शनेन यजन्तः पूजयन्तः उपासते उत्तमाधिकारिणः । उत्तमाधिकारिणामुपासनामुक्त्वामध्यमानामधिकारिणाम् उपासनप्रकारमाह-(केचिच्च) पृथक्त्वेन ऽआदित्यचन्द्रादिभेदेन स एव भगवान् विष्णुरादित्यादिरूपेणावस्थितःऽ इत्युपासते । मध्यमाधिकारिणामेव प्रकारान्तरेण उपासनमुदीरयति-(केचिद्) ऽबहुधाऽवस्थितः स एव भगवान् सर्वतोमुखो विश्वरूपःऽ इति तं विश्वरूपं सर्वतोमुखं बहुधा बहुप्रकारेण अग्न्यादित्यादिरूपेणेति यावद् उपासते भजन्ति । पृथक्त्वेनेति कतिपयदेवतान्तररूपेण भगवान् अवस्थित इति ज्ञानयज्ञेनेत्यर्थः । बहुधेति सकलविश्वरूपेणावस्थितो भगवान् स एवेति ज्ञानयज्ञेनेत्यर्थ इति विवेकः ।  
+अवतरणम्--यदि बहुभिः प्रकारैर्महात्मानस्त्वाम् उपासते तर्हि कथं त्वामेवोपासते ? इत्यत आह चतुर्भिः--अहमिति ।  
+व्याख्या--क्रतुः श्रौतकर्मभेदोऽग्निष्टोमादिः, अहम्, अहमेवास्मि । यज्ञः स्मार्तकर्मभेदो वैश्वदेवादिः, अहम् अहमेवास्मि । (किञ्च) स्वधा पितृभ्यो यदन्नं दीयते तदन्नम् अहम् अहमेवास्मि । औषधं सर्वप्राणिसाधारणम् यद् अन्नम् तद् अहम्, अहमेवास्मि । अथवा स्वधेति सर्वप्राणिसाधारणम् अन्नम् । औषधमिति व्याध्युपशमार्थं भेषजम् । मन्त्रो वेदमन्त्रोऽहम् येन पितृभ्यो देवता भगवतः सर्वात्मत्वे हेत्वन्तरमाह-पितेति । (किञ्च) अस्य प्रत्यक्षस्य जगतः पिता जनयिता अहम् अहमस्मि । माता जनयित्री, धाता कर्मफलस्य विधाता, पितामहः पितुः पिता वेद्यं वेदितव्यम्, पवित्रं पावनम्, ओङ्कारः प्रणवः, ऋक् साम यजुश्च अहमेवास्मि । नियताक्षरपादा ऋक् । गीतिविशिष्टा ऋगेव साम । अनियताक्षरं यजुः । चकाराद् अथर्वाङ्गिरसो गृह्यन्ते । मन्त्रब्राह्मणयोर्वेदनामधेयम् । वेदत्वे सति नियताक्षरपादत्वम् ऋक्त्वम् इत्याद्यर्थः ।
+
+इतश्च भगवतः सर्वात्मकत्वम् इत्याह - तपामीति । (किञ्च) हे अर्जुन, अहम् आदित्यो भूत्वा कैश्चिद्रश्मिभिरुल्लवणे स्तपामि, कैश्चिद्रश्मिभिरनुल्व-
+
+स्वाशयं स्फुटीकरोति -- अहं हीति । अहं हीति प्रसिद्धमिदं यद् अहं सर्वयज्ञानां श्रौतानां स्मार्तानां च सर्वेषां यज्ञानां तत्तद्देवतात्मत्वेन भोक्ता च प्रभुरेव च अस्मि । मत्स्वामिको हि यज्ञः । ऽअधियज्ञोऽहमेवाऽत्रऽ इत्युक्तवानस्मि । तु किन्तु ते अन्यदेवताभक्ता मां नारायणं तत्त्वेन यथावद् न अभिजानन्ति ऽसर्वदेवतात्माऽहं भगवान् नारायणोऽधियज्ञश्चऽ इत्येवं ते न जानन्ति । अतोऽस्मात्कारणात् स्वर्गादिमात्रं क्षुद्रं फलं भुक्त्वा ते च्यवन्ति पतन्ति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अहमिति । अहमेव त्वदुपदेष्टा वासुदेव एव सर्वयज्ञानां सर्वे च ते यज्ञाश्च सर्वयज्ञाः तेषां सर्वयज्ञानां श्रौतस्मार्तकर्मणां तत्तद्देवतारूपेण भोक्ता भुनक्तीति भोक्ता भुनक्ति हविर्भागान् भक्षयतीति तथोक्तः अस्मि । चेत्यपरं अहमेव त्वदुपदेष्टा प्रभुः सर्वयज्ञफलदाता अस्मि । हि इति निश्चयेन । एवंप्रकारेण ये पुरुषाः मां वासुदेवं नाभिजानंति न मन्यंते अतः अस्मात् ममाज्ञानात् हेतोः ते अन्यथादर्शिनः पुरुषाः तत्त्वेन निश्चयेन च्यवंति स्वार्थात् भ्रष्टाः भवंति जन्ममरणद्वारा संसरंति । न तु मां प्राप्नुवंतीत्यर्थः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+अहं वासुदेवः सर्वेषां यज्ञानां भोक्ता च प्रभुः स्वाम्येव च । न तु मामभिजानन्ति तत्त्वेन परमार्थतः। अतः कारणच्च्यवन्ति च्यवन्ते फलाद्भ्रश्यन्ति ते यज्विनः ।
 </details>
 </details>
 
@@ -390,22 +436,48 @@ I am indeed the Enjoyer, as also the Lord, of all sacrifices; but they do not kn
 
 <details><summary>जयतीर्थः</summary>
 
-॥9.24॥ अहं क्रतुः \[9।16\] इत्यादिनोक्तत्वादहं हीति पुनरुक्तिरित्यत आह
--- **कारणमि**ति। त्रैविद्यादिकृतानां यज्ञानां भगवांश्चेद्भोक्ता कथं
-तर्ह्यविधिपूर्वकत्वं इति शङ्कायामिति शेषः।
+॥9.24॥ अहं क्रतुः \[9।16\] इत्यादिनोक्तत्वादहं हीति पुनरुक्तिरित्यत आह -- **कारणमि**ति। त्रैविद्यादिकृतानां यज्ञानां भगवांश्चेद्भोक्ता कथं तर्ह्यविधिपूर्वकत्वं इति शङ्कायामिति शेषः।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 I am indeed of all the sacrifices the enjoyer and also the Lord; but they do not thoroughly and truly know Me; and hence they fall.
+
+V. I am, &c., I enable people to perform and am the Deity to be offered to in all the sacrifices. Such as I am they do not truly and thoroughly know Me. Not thoroughly, because knowing Me to be the Supreme Being they do not still clearly understand I am the One to be worshipped in all sacrifices. Not truly, because they do not understand the true relation to Me of Brahma and other gods, who are only My attendants. Hence their fall. (24.)
+
+A. What they severally attain to is enumerated.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+न तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते इत्यत्र सर्वयज्ञानां भोक्तृत्वेन प्रभुत्वेन च मां नाभिजानन्ति । इदमेवाभिप्रेत्य प्रागविधिपूर्वक- मित्युक्तम् । अतः शिवादिपूजानां शिवाद्यन्तर्गतो हरिरेव भोक्ता हरिरेव प्रभुश्चेति ज्ञानाभावात् ।
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+भाष्ये ‘कारणम्’ इत्यस्य ‘भगवदज्ञानरूपम्’ इत्यर्थः ॥२४॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ उक्तत्वाद् यज्ञभोक्तृत्वस्य ‘अहं क्रतुरहं यज्ञः’ इत्यत्र क्रतुयज्ञसत्ताप्रतीत्यादिकारणत्वात् तद्भोक्तृत्वाच्च क्रतुयज्ञशब्दवाच्यत्वमिति व्याख्यानस्याभि-प्रेतत्वादिति भावः ॥
+
+त्रैविद्यादिकृतानां यज्ञानां भगवांश्चेद् भोक्ता कथं तर्ह्यविधिपूर्वकत्वम् ? इति शङ्कायाम् अविधिपूर्वकत्वे कारणमुच्यते– अहं हीति ॥ सर्वेषां त्रैविद्याद्यनुष्ठितानां यज्ञानामहमेव भोक्ता । अन्यदेवतोद्देशेन त्यक्तानां हविषां त्वं कथं भोक्ता ? इत्यत उक्तम्– प्रभुः स्वामीति ॥ चशब्दः परस्परसमुच्चये । एवशब्दः ‘अहम्’ इत्यनेन सम्बध्यते । एवंभूतमपि मां तत्त्वेन नाभिजानन्ति सर्वदेववरत्वेन भगवन्तं जानन्तोऽपि ब्रह्मरुद्रादीनां तत्परिवारत्वादिकं सम्यक् न जानन्ति यतः, अतस्ते च्यवन्ति प्रच्यवन्ति ॥ २४ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+त्वां यजतां कथमविधिपूर्वकत्वम् । त्वद्यजनस्यैव विवक्षितत्वात् ? इत्याशङ्कोत्तरत्वेन श्लोकमवतारयति– कारणमिति ॥ २४ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अहं सर्वेश्वरः सर्वान्तर्यामी तत्तद्देवतान्तस्थः सर्वयज्ञानां श्रौतस्मार्तानां भोक्ता अन्तर्यामिरूपेणाधियज्ञत्वात्। प्रभुश्च यज्ञानां फलदाता कर्मकारयिता च। देवतान्तरयाजिनस्तु भोक्तृत्वेन प्रभुत्वेन न जानन्ति, अतस्तथा मत्स्वरूपापरिज्ञानान्महदायासेनेष्ट्वाऽपि मय्यनर्पितकर्माणः, तत्तद्देवलोकं धूम्यादिमार्गेण गत्वा तद्भोगान्ते च्यवन्ति प्रच्यवन्ते। तद्भोगजनककर्मक्षयात् तद्देहादिवियुक्ताः पुनर्देहग्रहणाय मनुष्यलोकं प्रत्यावर्तन्ते। ये तु तत्तद्देवतासु भगवन्तमन्तर्यामिणं जानन्तः, तत्प्रीतये यजन्ते भगवदर्पितकर्माणः, ते सम्यगपरोक्षं प्राप्य, अर्चिरादिमार्गेण प्रयाताः सन्तः, ब्रह्मलोकं प्राप्य, सद्यः क्रमेण वा मुच्यन्त इति विवेकः। देवतान्तरयाजिनामनावृत्तिफलाभावेऽपि तत्तद्देवतायागानुरूपक्षुद्रफलावाप्तिर्भवतीति वदन् भगवद्याजिनां तेभ्यो वैलक्षण्यमाह - यान्तीति॥
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
 
-मामिष्ट्वा प्रार्थयन्त इत्युक्तत्वात् जानन्तोऽपि नाभिजानन्ति तत्त्वेन .  
-सर्वद्ववरत्वेन यो न जानाति केशवम् .  
-तस्य पुण्यानि मोघानि याति चान्धन्तमो ध्रुवम् .. इति .  
-मोघाशा मोघकर्माण इत्युक्तत्वाच्च न केवलाज्ञविषयं मिथ्याज्ञानिविषयं वा " च्यवन्ति ते " इत्यदि . अतः सर्वाधिक्यं विष्णोर्ज्ञात्वाऽपि ब्रह्मादीनां तत्परिवारत्वादिकमजानतामिदं फलम् .. २४-२८ ..
+मामिष्ट्वा प्रार्थयन्त इत्युक्तत्वात् जानन्तोऽपि नाभिजानन्ति तत्त्वेन । सर्वद्ववरत्वेन यो न जानाति केशवम् । तस्य पुण्यानि मोघानि याति चान्धन्तमो ध्रुवम् ॥ इति । मोघाशा मोघकर्माण इत्युक्तत्वाच्च न केवलाज्ञविषयं मिथ्याज्ञानिविषयं वा " च्यवन्ति ते " इत्यदि । अतः सर्वाधिक्यं विष्णोर्ज्ञात्वाऽपि ब्रह्मादीनां तत्परिवारत्वादिकमजानतामिदं फलम् ॥ २४-२८ ॥
 </details>
 </details>
 
@@ -447,32 +519,12 @@ I am indeed of all the sacrifices the enjoyer and also the Lord; but they do not
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥9.24॥ एतदेव विवृणोति -- अहं हीति। मदङ्गभूतेषु मे शरीरतयाऽवस्थितेषु
-तेष्विन्द्रादिदेवेष्वात्मतयाऽवस्थितोऽहमेव सर्वयज्ञानां भोक्ता प्रभुः
-फलदाता। चकाराद्यज्ञादिरूपस्तत्साधनादिरूपश्च। न हि स्वहस्तादिकृतं
-नात्मकृतं भवतीति केनाप्युपलभ्यते पत्रादिनिष्ठकृतिर्न मूलभूतकृतंति च परं
-तथा तत्त्वेन मूलत्वेन तु मां नाभिजानन्ति कर्मजडाः अतोऽन्तवत्फलभोगादपि
-पुनश्चयवन्ति। स्वर्गादितः अन्यभावाच्च्यवन्ति पुनः पतन्तीत्यर्थ। ततो
-भावभेद एव फलभेदे हेतुरुक्तः।
+॥9.24॥ एतदेव विवृणोति -- अहं हीति। मदङ्गभूतेषु मे शरीरतयाऽवस्थितेषु तेष्विन्द्रादिदेवेष्वात्मतयाऽवस्थितोऽहमेव सर्वयज्ञानां भोक्ता प्रभुः फलदाता। चकाराद्यज्ञादिरूपस्तत्साधनादिरूपश्च। न हि स्वहस्तादिकृतं नात्मकृतं भवतीति केनाप्युपलभ्यते पत्रादिनिष्ठकृतिर्न मूलभूतकृतंति च परं तथा तत्त्वेन मूलत्वेन तु मां नाभिजानन्ति कर्मजडाः अतोऽन्तवत्फलभोगादपि पुनश्चयवन्ति। स्वर्गादितः अन्यभावाच्च्यवन्ति पुनः पतन्तीत्यर्थ। ततो भावभेद एव फलभेदे हेतुरुक्तः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥9.24॥ विधिहीनरूपमाह -- अहमिति। हि निश्चयेन सर्वयज्ञानां भोक्ता
-तदधिष्ठातृदेवानां मदंशत्वात्तद्रूपेण अहं भोक्ता। चकारेण तद्रूपोऽपि।
-प्रभुरेव च; फलदाता चेत्यर्थः। एवकारेण द्वितीयचकारेण च
-सर्वप्रभुत्वेन भोक्तृत्वेऽपि मदेकांशप्रीणनमेव भवति; न तु
-सर्वप्रभुमत्प्रीतिरिति ज्ञापितम्। एतादृशं मां तु पुनस्तत्त्वेन मूलरूपेण
-न अभितः सर्वप्रकारेण जानन्तियावान् यश्चास्मि (तत्त्वतः) यादृशः \[18।55\]
-इति। अतस्ते च्यवन्ति पर्यावर्तन्ते। मत्तो वा च्यवन्ति भ्रश्यन्ति।
-अत्रायं भावः -- भगवदंशदेवताभजनत्वेन यज्ञादिना वा यत्फलं भवति
-तन्महाप्रभुभजनेन भवतिमूलनिषेकः शाखायामपि इति न्यायेन प्रभुभजने तेऽपि
-प्रसीदन्ति; तद्भजने त एव प्रसीदन्ति तदंशप्राकट्य च भवेत्। अत एव
-युधिष्ठिरेण श्रीभागवतेक्रतुराजेन गोविन्द राजसूयेन पावनीः। यक्ष्ये
-विभूतीर्भवतस्तत्सम्पादय नः प्रभो \[10।72।3\] इति विज्ञापितम्। तेन
-भगवदिच्छया भगवद्भजनं कुर्वता तदिच्छां ज्ञात्वा तदंशप्राकट्यं चेत्तदा
-त**द्री**त्यैव कार्यमन्यथा न
-कार्यमेतदज्ञानात्तत्त्वज्ञानाभावः।
+॥9.24॥ विधिहीनरूपमाह -- अहमिति। हि निश्चयेन सर्वयज्ञानां भोक्ता तदधिष्ठातृदेवानां मदंशत्वात्तद्रूपेण अहं भोक्ता। चकारेण तद्रूपोऽपि। प्रभुरेव च; फलदाता चेत्यर्थः। एवकारेण द्वितीयचकारेण च सर्वप्रभुत्वेन भोक्तृत्वेऽपि मदेकांशप्रीणनमेव भवति; न तु सर्वप्रभुमत्प्रीतिरिति ज्ञापितम्। एतादृशं मां तु पुनस्तत्त्वेन मूलरूपेण न अभितः सर्वप्रकारेण जानन्तियावान् यश्चास्मि (तत्त्वतः) यादृशः \[18।55\] इति। अतस्ते च्यवन्ति पर्यावर्तन्ते। मत्तो वा च्यवन्ति भ्रश्यन्ति। अत्रायं भावः -- भगवदंशदेवताभजनत्वेन यज्ञादिना वा यत्फलं भवति तन्महाप्रभुभजनेन भवतिमूलनिषेकः शाखायामपि इति न्यायेन प्रभुभजने तेऽपि प्रसीदन्ति; तद्भजने त एव प्रसीदन्ति तदंशप्राकट्य च भवेत्। अत एव युधिष्ठिरेण श्रीभागवतेक्रतुराजेन गोविन्द राजसूयेन पावनीः। यक्ष्ये विभूतीर्भवतस्तत्सम्पादय नः प्रभो \[10।72।3\] इति विज्ञापितम्। तेन भगवदिच्छया भगवद्भजनं कुर्वता तदिच्छां ज्ञात्वा तदंशप्राकट्यं चेत्तदा त**द्री**त्यैव कार्यमन्यथा न कार्यमेतदज्ञानात्तत्त्वज्ञानाभावः।
 </details>
 </details>
 
@@ -482,11 +534,54 @@ I am indeed of all the sacrifices the enjoyer and also the Lord; but they do not
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥9.24॥ एतदेव विवृणोति **-- अहं हीति।** सर्वेषां यज्ञानां
-तत्तद्देवतारूपेणाहमेव भोक्ता प्रभुश्च स्वामी फलदातापि चाहमेवेत्यर्थः।
-एवंभूतं मां ते तत्त्वेन यथावन्नाभिजानन्ति अतश्च्यवन्ति प्रच्यवन्ते
-पुनरावर्तन्ते। येतु सर्वदेवतासु मामेवान्तर्यामिणं पश्यन्तो यजन्ति ते तु
-नावर्तन्ते।
+॥9.24॥ एतदेव विवृणोति **-- अहं हीति।** सर्वेषां यज्ञानां तत्तद्देवतारूपेणाहमेव भोक्ता प्रभुश्च स्वामी फलदातापि चाहमेवेत्यर्थः। एवंभूतं मां ते तत्त्वेन यथावन्नाभिजानन्ति अतश्च्यवन्ति प्रच्यवन्ते पुनरावर्तन्ते। येतु सर्वदेवतासु मामेवान्तर्यामिणं पश्यन्तो यजन्ति ते तु नावर्तन्ते।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/09_rAja-vidyA-rAja-guhy/24_ahaM_hi.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+अविधि-पूर्वकत्वं एवाह अहम् इति । देवतान्तर-रूपेणाहम् एव भोक्ता प्रभुः स्वामी फल-दाता चाहम् एवति । मां तु तत्त्वेन न जानन्ति । यथा सूर्यस्याहम् उपासकः । सूर्य एव मयि प्रसीदतु । सूर्य एव मद्-अभीष्टं फलं ददातु । सूर्य एव परमेश्वर इति तेषां बुद्धिः । न तु परमेश्वरो नारायण एव सूर्यः । स एव तादृश-श्रद्धोत्पादकः । स एव मह्यं सूर्योपासना-फल-प्रदः । इति बुद्धि-रतस् तत्त्वतो मद्-अभिज्ञानाभावात् ते च्यवन्ते । भगवान् नारायण एव सूर्यादि-रूपेणाराध्यते इति भावनया विश्वतो-मुखं माम् उपासीनास् तु मुच्यन्त एव । तस्मान् मद्-विभूतिषु सूर्यादिषु पूजा मद्-विभूति-ज्ञान-पूर्विकैव कर्तव्या । न त्व् अन्यथा इति द्योतितम् ॥२४॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अविधि-पूर्वकतां दर्शयति अहं हीति । अहम् एवेन्द्रादि-रूपेण सर्वेषां यज्ञानां भोक्ता प्रभुः स्वामी पालकः फलदश् चेत्य् एवं तत्त्वेन मां नाभिजानन्ति । अतस् ते च्यवन्ति संसरन्ति ॥२४॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/09_rAja-vidyA-rAja-guhy/24_ahaM_hi.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तेषामविधिपूर्वकयजनं तत्फलं च स्पष्टयति-अहं हीति । हिरवधारणे । सर्वेषां यज्ञानां तत्तद्देवताऽऽत्मनाऽहमेव भोक्ता प्रभुश्च स्वामी च तत्र तत्र यज्ञफलदाता चाहमेव । एवं सर्वकर्मकर्तृदेवताध्यक्षं मां ते सकामास्तु तत्त्वेन नाभिजानन्ति अतः कर्मफलं भुक्त्वा तद्भोगान्ते च्यवन्ति पुनर्देहग्रहणाय धूममार्गेणावर्तन्ते, नतु साक्षान्मामेव तत्त्वेन, देवतासु वा मामेवान्तर्यामिणं यजन्तश्च्यवन्तीति भावः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(अहं हि सर्वयज्ञानां भोक्ता च प्रभुर् एव च । न तु माम् अभिजानन्ति तत्त्वेनातश् च्यवन्ति ते ॥ )
+
+अहं हीति । अहं हि सर्वयज्ञानाम् तेन तेनेन्द्राद्यात्मनावस्थितो
+
+भोक्ता च प्रभुर् एव (च) । ते पुनर् न तु माम् अभिजानन्ति (तत्त्वेन त)थावस्थितम् । अतश् च्यवन्ति ते । पुनरावृत्तिं भजन्त इत्य् अर्थः ॥ २४ ॥
+
+एतद् एव दर्शयति ---
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+अविधिपूर्वकं यजन्तीत्येतदेव विवृणोति । सर्वयज्ञानां श्रौतस्मार्तादिप्रभुरेव च सर्वेषामपि संरक्षको नियामकश्चास्मि । तु किंतु ते कामकामा ऐहिकफलापेक्षया कर्म कुर्वन्तः पुरुषाः मां तादृशं मां नाभिजानन्ति तत्त्वेन वस्तुतः । अतस्ते च्यवन्ति तत्फलं नाप्नुवन्ति ॥ २४ ॥
+</details>
 
 </details>
 
@@ -497,8 +592,7 @@ I am indeed of all the sacrifices the enjoyer and also the Lord; but they do not
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-9.24 For, I am the only enjoyer and the only Lord of all sacrifices.
-They do not recognise Me in My true nature; hence they fall.
+9.24 For, I am the only enjoyer and the only Lord of all sacrifices. They do not recognise Me in My true nature; hence they fall.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -508,40 +602,64 @@ They do not recognise Me in My true nature; hence they fall.
 
 <details><summary>पुरोहितस्वामी</summary>
 
-9.24 I am the willing recipient of sacrifice, and I am its true Lord.
-But these do not know me in truth, and so they sink back.
+9.24 I am the willing recipient of sacrifice, and I am its true Lord. But these do not know me in truth, and so they sink back.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-9.24. Because, I am the enjoyer as well as the lord of all sacrifices.
-But they do not recognise Me correctly and hence they move away \[from Me\].
+9.24. Because, I am the enjoyer as well as the lord of all sacrifices. But they do not recognise Me correctly and hence they move away \[from Me\].
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-9.24 (For) I alone am the enjoyer and also the Lord of all sacrifices;
-but they do not know Me in essence (in reality), and hence they fall
-(return to this mortal world).
+9.24 (For) I alone am the enjoyer and also the Lord of all sacrifices; but they do not know Me in essence (in reality), and hence they fall (return to this mortal world).
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-9.24 अहम् I; हि verily; सर्वयज्ञानाम् of all sacrifices; भोक्ता enjoyer;
-च and; प्रभुः Lord; एव alone; च and; न not; तु but; माम् Me; अभिजानन्ति
-know; तत्त्वेन in essence (or in reality); अतः hence; च्यवन्ति fall; ते
-they.Commentary They do not know that I; the Supreme Self; am the enjoyer of all sacrifices enjoined in the Vedas and the Smritis (the codes of right conduct) and the Lord of all sacrifices. As I am the inner Ruler of this world I am the Lord of all sacrifices (Vide chapter VIII. 4 -- Adhiyajnohamevatra I am the presiding deity of the sacrifice). I am at the beginning and at the end of every sacrifice and yet these people worship other gods. Therefore they worship in ignorance. As they worhsip other gods without recognising Me; and as they have not consecrated their actions to Me; they return to this mortal world after their merits are exhausted from the plane to which they had attained as the result of their sacrifices.Those who are devoted to other gods and who worship Me in ignorance (Avidhipurvakam)
-also get the fruit of sacrifice. How (Cf.V.29XV.9)
+9.24 अहम् I; हि verily; सर्वयज्ञानाम् of all sacrifices; भोक्ता enjoyer; च and; प्रभुः Lord; एव alone; च and; न not; तु but; माम् Me; अभिजानन्ति know; तत्त्वेन in essence (or in reality); अतः hence; च्यवन्ति fall; ते they.Commentary They do not know that I; the Supreme Self; am the enjoyer of all sacrifices enjoined in the Vedas and the Smritis (the codes of right conduct) and the Lord of all sacrifices. As I am the inner Ruler of this world I am the Lord of all sacrifices (Vide chapter VIII. 4 -- Adhiyajnohamevatra I am the presiding deity of the sacrifice). I am at the beginning and at the end of every sacrifice and yet these people worship other gods. Therefore they worship in ignorance. As they worhsip other gods without recognising Me; and as they have not consecrated their actions to Me; they return to this mortal world after their merits are exhausted from the plane to which they had attained as the result of their sacrifices.Those who are devoted to other gods and who worship Me in ignorance (Avidhipurvakam) also get the fruit of sacrifice. How (Cf.V.29XV.9)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am the enjoyer, and the Lord also, of all sacrifices. But they do not know Me in truth; therefore they fall down.
+
+That very thing is being explained: I am etc. I am the enjoyer of all sacrifices in the form of those respective deities, and I Myself am the Lord also of all sacrifices, i.e., the bestower of their fruit. They do not know Me, who am of this nature, in truth, truly. Therefore they fall down, i.e., are reborn.—The verb should be ātmanepadi.—But those who see Me, the Inner Ruler, in all the gods and worship Me, do not come back.
 </details>
 
 <details><summary>Telang</summary>
 
 For I am the enjoyer as well as the lord of all sacrifices. But they know me not truly, therefore do they fall.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+For I alone am the Enjoyer, and Lord of all Yajnas; but because they do not know Me in reality, they return, (to the mortal world).
+
+> *Note:* They return—by worshipping other gods they attain no doubt to the spheres of their sacrifice, but after the exhaustion of this merit, they fall from those spheres and return to the mortal world.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(9.24–25)*
+
+But to those blessed ones who worship Me,  
+Turning not otherwhere, with minds set fast,  
+I bring assurance of full bliss beyond.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I am indeed the enjoyer of all sacrifices and
+
+also the Lord, but they know Me not in Essence, and hence they fall. (24)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I am indeed the enjoyer of all sacrifices, and also the Lord, but they know Me not in Essence, and hence they fall. (24)
+
+**अहं** I; **हि** indeed; **सर्वयज्ञानाम् = सर्वेषाम् यज्ञानाम्** of all, (of) sacrifices; **भोक्ता** the enjoyer; **च** and; **प्रभुः** lord; **एव** even; **च** and; **न** not; **तु** indeed; **मां** me; **अभिजानंति** know; **तत्त्वेन** by essence; **अतः** hence; **च्यवंति** fall; **ते** they.
 </details>
 </details>
 
@@ -552,122 +670,47 @@ For I am the enjoyer as well as the lord of all sacrifices. But they know me not
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।9.24।। क्योंकि मैं ही सम्पूर्ण यज्ञोंका भोक्ता और स्वामी भी हूँ;
-परन्तु वे मेरेको तत्त्वसे नहीं जानते, इसीसे उनका पतन होता है।
+॥9.24॥ क्योंकि मैं ही सम्पूर्ण यज्ञोंका भोक्ता और स्वामी भी हूँ; परन्तु वे मेरेको तत्त्वसे नहीं जानते, इसीसे उनका पतन होता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।9.24।।*****व्याख्या--***\[दूसरे अध्यायमें भगवान्ने कहा है कि जो भोग
-और ऐश्वर्यमें अत्यन्त आसक्त हैं, वे 'मेरेको केवल परमात्माकी तरफ ही चलना
-है' -- ऐसा निश्चय नहीं कर सकते (2। 44)। अतः परमात्माकी तरफ चलनेमें दो
-बाधाएँ मुख्य हैं-- अपनेको भोगोंका भोक्ता मानना और अपनेको संग्रहका मालिक
-मानना। इन दोनोंसे ही मनुष्यकी बुद्धि उलटी हो जाती है, जिससे वह
-परमात्मासे सर्वथा विमुख हो जाता है। जैसे, बचनपमें बालक माँके बिना रह
-नहीं सकता पर बड़ा होनेपर जब उसका विवाह हो जाता है, तब वह स्त्रीसे 'मेरी
-स्त्री है' ऐसा सम्बन्ध जोड़कर उसका भोक्ता और मालिक बन जाता है। फिर उसको
-माँ उतनी अच्छी नहीं लगती, सुहाती नहीं। ऐसे ही जब यह जीव भोग और
-ऐश्वर्यमें लग जाता है अर्थात् अपनेको भोगोंका भोक्ता और संग्रहका मालिक
-मानकर उनका दास बन जाता है और भगवान्से सर्वथा विमुख हो जाता है, तो फिर
-उसको यह बात याद ही नहीं रहती कि सबके भोक्ता और मालिक भगवान् हैं। इसीसे
-उसका पतन हो जाता है। परन्तु जब इस जीवको चेत हो जाता है कि वास्तवमें
-मात्र भोगोंके भोक्ता और मात्र ऐश्वर्यके मालिक भगवान् ही हैं, तो फिर वह
-भगवान्में लग जाता है, ठीक रास्तेपर आ जाता है। फिर उसका पतन नहीं
-होता। \]  
+॥9.24॥*****व्याख्या--***\[दूसरे अध्यायमें भगवान्ने कहा है कि जो भोग और ऐश्वर्यमें अत्यन्त आसक्त हैं, वे 'मेरेको केवल परमात्माकी तरफ ही चलना है' -- ऐसा निश्चय नहीं कर सकते (2। 44)। अतः परमात्माकी तरफ चलनेमें दो बाधाएँ मुख्य हैं-- अपनेको भोगोंका भोक्ता मानना और अपनेको संग्रहका मालिक मानना। इन दोनोंसे ही मनुष्यकी बुद्धि उलटी हो जाती है, जिससे वह परमात्मासे सर्वथा विमुख हो जाता है। जैसे, बचनपमें बालक माँके बिना रह नहीं सकता पर बड़ा होनेपर जब उसका विवाह हो जाता है, तब वह स्त्रीसे 'मेरी स्त्री है' ऐसा सम्बन्ध जोड़कर उसका भोक्ता और मालिक बन जाता है। फिर उसको माँ उतनी अच्छी नहीं लगती, सुहाती नहीं। ऐसे ही जब यह जीव भोग और ऐश्वर्यमें लग जाता है अर्थात् अपनेको भोगोंका भोक्ता और संग्रहका मालिक मानकर उनका दास बन जाता है और भगवान्से सर्वथा विमुख हो जाता है, तो फिर उसको यह बात याद ही नहीं रहती कि सबके भोक्ता और मालिक भगवान् हैं। इसीसे उसका पतन हो जाता है। परन्तु जब इस जीवको चेत हो जाता है कि वास्तवमें मात्र भोगोंके भोक्ता और मात्र ऐश्वर्यके मालिक भगवान् ही हैं, तो फिर वह भगवान्में लग जाता है, ठीक रास्तेपर आ जाता है। फिर उसका पतन नहीं होता। \]  
   
-**'अहं हि सर्वयज्ञानां (टिप्पणी प₀ 510.1)** **भोक्ता च प्रभुरेव च'--**
-शास्त्रकी आज्ञाके अनुसार मनुष्य यज्ञ, दान, तप, तीर्थ, व्रत आदि जितने
-शुभकर्म करते हैं तथा अपने वर्ण-आश्रमकी मर्यादाके अनुसार जितने व्यावहारिक
-और शारीरिक कर्तव्य-कर्म करते हैं, उन सब कर्मोंका भोक्ता अर्थात् फलभागी
-मैं हूँ। कारण कि वेदोंमें, शास्त्रोंमें, पुराणोंमें, स्मृतिग्रन्थोंमें
-प्राणियोंके लिये शुभकर्मोंका जो विधान किया गया है, वह सब-का-सब मेरा ही
-बनाया हुआ है, और मेरेको देनेके लिये ही बनाया हुआ है,जिससे ये प्राणी
-सम्पूर्ण कर्तव्य-कर्मोंसे और उनके फलोंसे सर्वथा निर्लिप्त रहें, कभी अपने
-स्वरूपसे च्युत न हों और अनन्य भावसे केवल मेरेमें ही लगे रहें। अतः उन
-सम्पूर्ण शुभ-कर्मोंका और व्यावहारिक तथा शारीरिक कर्तव्य-कर्मोंका भोक्ता
-मैं ही हूँ। जैसे सम्पूर्ण यज्ञोंका भोक्ता (फलभागी) मैं ही हूँ, ऐसे ही
-सम्पूर्ण संसारका अर्थात् सम्पूर्ण लोक, पदार्थ, व्यक्ति, घटना, परिस्थिति,
-क्रिया और प्राणियोंके शरीर, मन, बुद्धि, इन्द्रियाँ आदिका मालिक भी मैं ही
-हूँ। कारण कि अपनी प्रसन्नताके लिये ही मैंने अपनेमेंसे इस सम्पूर्ण
-सृष्टिकी रचना की है; अतः इन सबकी रचना करनेवाला होनेसे इनका मालिक मैं ही
-हूँ।  
+**'अहं हि सर्वयज्ञानां (टिप्पणी प॰ 510.1)** **भोक्ता च प्रभुरेव च'--** शास्त्रकी आज्ञाके अनुसार मनुष्य यज्ञ, दान, तप, तीर्थ, व्रत आदि जितने शुभकर्म करते हैं तथा अपने वर्ण-आश्रमकी मर्यादाके अनुसार जितने व्यावहारिक और शारीरिक कर्तव्य-कर्म करते हैं, उन सब कर्मोंका भोक्ता अर्थात् फलभागी मैं हूँ। कारण कि वेदोंमें, शास्त्रोंमें, पुराणोंमें, स्मृतिग्रन्थोंमें प्राणियोंके लिये शुभकर्मोंका जो विधान किया गया है, वह सब-का-सब मेरा ही बनाया हुआ है, और मेरेको देनेके लिये ही बनाया हुआ है,जिससे ये प्राणी सम्पूर्ण कर्तव्य-कर्मोंसे और उनके फलोंसे सर्वथा निर्लिप्त रहें, कभी अपने स्वरूपसे च्युत न हों और अनन्य भावसे केवल मेरेमें ही लगे रहें। अतः उन सम्पूर्ण शुभ-कर्मोंका और व्यावहारिक तथा शारीरिक कर्तव्य-कर्मोंका भोक्ता मैं ही हूँ। जैसे सम्पूर्ण यज्ञोंका भोक्ता (फलभागी) मैं ही हूँ, ऐसे ही सम्पूर्ण संसारका अर्थात् सम्पूर्ण लोक, पदार्थ, व्यक्ति, घटना, परिस्थिति, क्रिया और प्राणियोंके शरीर, मन, बुद्धि, इन्द्रियाँ आदिका मालिक भी मैं ही हूँ। कारण कि अपनी प्रसन्नताके लिये ही मैंने अपनेमेंसे इस सम्पूर्ण सृष्टिकी रचना की है; अतः इन सबकी रचना करनेवाला होनेसे इनका मालिक मैं ही हूँ।  
   
 **विशेष बात**  
   
 भगवान्का भोक्ता बनना क्या है;  
   
-भगवान्ने कहा है कि महात्माओंकी दृष्टिमें सब कुछ वासुदेव ही है (7। 19) और
-मेरी दृष्टिमें भी सत्-असत् सबकुछ मैं ही हूँ (9। 19)। जब सब कुछ मैं ही
-हूँ, तो कोई किसी देवताकी पुष्टिके लिये यज्ञ करता है, उस यज्ञके द्वारा
-देवतारूपमें मेरी ही पुष्टि होती है। कोई किसीको दान देता है, तो दान
-लेनेवालेके रूपमें मेरा ही अभाव दूर होता है, उससे मेरी ही सहायता होती है।
-कोई तप करता है, तो उस तपसे तपस्वीके रूपमें मेरेको ही सुख-शान्ति मिलती
-है। कोई किसीको भोजन कराता है, तो उस भोजनसे प्राणोंके रूपमें मेरी ही
-तृप्ति होती है। कोई शौचस्नान करता है, तो उससे उस मनुष्यके रूपमें मेरेको
-ही प्रसन्नता होती है। कोई पेड़-पौधोंको खाद देता है,उनको जलसे सींचता है
-तो वह खाद और जल पेड़-पौधोंके रूपमें मेरेको ही मिलता है और उनसे मेरी ही
-पुष्टि होती है। कोई किसी दीनदुःखी, अपाहिजकी तन-मन-धनसे सेवा करता है तो
-वह मेरी ही सेवा होती है। कोई वैद्यडाक्टर किसी रोगीका इलाज करता है, तो वह
-इलाज मेरा ही होता है। कोई कुत्तोंको रोटी डालता है कबूतरोंको दाना डालता
-है गायोंकी सेवा करता है भूखोंको अन्न देता है प्यासोंको जल पिलाता है तो
-उन सबके रूपमें मेरी ही सेवा होती है। उन सब वस्तुओंको मैं ही ग्रहण करता
-हूँ **(टिप्पणी प₀ 510.2)**। जैसे कोई किसी मनुष्यकी सेवा करे, उसके किसी
-अङ्गकी सेवा करे, उसके कुटुम्बकी सेवा करे, तो वह सब सेवा उस मनुष्यकी ही
-होती है। ऐसे ही मनुष्य जहाँकहीं सेवा करे, जिस-किसीकी सहायता करे, वह सेवा
-और सहायता मेरेको ही मिलती है। कारण कि मेरे बिना अन्य कोई है ही नहीं। मैं
-ही अनेक रूपोंमें प्रकट हुआ हूँ -- '**बहु स्यां प्रजायेय'** (तैत्तिरीय0
-2। 6)। तात्पर्य यह हुआ कि अनेक रूपोंमें सब कुछ ग्रहण करना ही भगवान्का
-भोक्ता बनना है। भगवान्का मालिक बनना क्या हैभगवत्तत्त्वको जाननेवाले
-भक्तोंकी दृष्टिमें अपरा और पराप्रकृतिरूप मात्र संसारके मालिक भगवान् ही
-हैं। संसारमात्रपर उनका ही अधिकार है। सृष्टिकी रचना करें या न करें,
-संसारकी स्थिति रखें या न रखें, प्रलय करें या न करें प्राणियोंको चाहे
-जहाँ रखें, उनका चाहे जैसा संचालन करें, चाहे जैसा उपभोग करें,अपनी मरजीके
-मुताबिक चाहे जैसा परिवर्तन करें, आदि मात्र परिवर्तन-परिवर्द्धन करनेमें
-भगवान्की बिलकुल स्वतन्त्रता है। तात्पर्य यह हुआ कि जैसे भोगी पुरुष भोग
-और संग्रहका चाहे जैसा उपभोग करनेमें स्वतन्त्र है (जबकि उसकी स्वतन्त्रता
-मानी हुई है, वास्तवमें नहीं है), ऐसे ही भगवान् मात्र संसारका चाहे जैसा
-परिवर्तनपरिवर्द्धन करनेमें सर्वथा स्वतन्त्र हैं। भगवान्की वह स्वतन्त्रता
-वास्तविक है। यही भगवान्का मालिक बनना है।**
+भगवान्ने कहा है कि महात्माओंकी दृष्टिमें सब कुछ वासुदेव ही है (7। 19) और मेरी दृष्टिमें भी सत्-असत् सबकुछ मैं ही हूँ (9। 19)। जब सब कुछ मैं ही हूँ, तो कोई किसी देवताकी पुष्टिके लिये यज्ञ करता है, उस यज्ञके द्वारा देवतारूपमें मेरी ही पुष्टि होती है। कोई किसीको दान देता है, तो दान लेनेवालेके रूपमें मेरा ही अभाव दूर होता है, उससे मेरी ही सहायता होती है। कोई तप करता है, तो उस तपसे तपस्वीके रूपमें मेरेको ही सुख-शान्ति मिलती है। कोई किसीको भोजन कराता है, तो उस भोजनसे प्राणोंके रूपमें मेरी ही तृप्ति होती है। कोई शौचस्नान करता है, तो उससे उस मनुष्यके रूपमें मेरेको ही प्रसन्नता होती है। कोई पेड़-पौधोंको खाद देता है,उनको जलसे सींचता है तो वह खाद और जल पेड़-पौधोंके रूपमें मेरेको ही मिलता है और उनसे मेरी ही पुष्टि होती है। कोई किसी दीनदुःखी, अपाहिजकी तन-मन-धनसे सेवा करता है तो वह मेरी ही सेवा होती है। कोई वैद्यडाक्टर किसी रोगीका इलाज करता है, तो वह इलाज मेरा ही होता है। कोई कुत्तोंको रोटी डालता है कबूतरोंको दाना डालता है गायोंकी सेवा करता है भूखोंको अन्न देता है प्यासोंको जल पिलाता है तो उन सबके रूपमें मेरी ही सेवा होती है। उन सब वस्तुओंको मैं ही ग्रहण करता हूँ **(टिप्पणी प॰ 510.2)**। जैसे कोई किसी मनुष्यकी सेवा करे, उसके किसी अङ्गकी सेवा करे, उसके कुटुम्बकी सेवा करे, तो वह सब सेवा उस मनुष्यकी ही होती है। ऐसे ही मनुष्य जहाँकहीं सेवा करे, जिस-किसीकी सहायता करे, वह सेवा और सहायता मेरेको ही मिलती है। कारण कि मेरे बिना अन्य कोई है ही नहीं। मैं ही अनेक रूपोंमें प्रकट हुआ हूँ -- '**बहु स्यां प्रजायेय'** (तैत्तिरीय॰ 2। 6)। तात्पर्य यह हुआ कि अनेक रूपोंमें सब कुछ ग्रहण करना ही भगवान्का भोक्ता बनना है। भगवान्का मालिक बनना क्या हैभगवत्तत्त्वको जाननेवाले भक्तोंकी दृष्टिमें अपरा और पराप्रकृतिरूप मात्र संसारके मालिक भगवान् ही हैं। संसारमात्रपर उनका ही अधिकार है। सृष्टिकी रचना करें या न करें, संसारकी स्थिति रखें या न रखें, प्रलय करें या न करें प्राणियोंको चाहे जहाँ रखें, उनका चाहे जैसा संचालन करें, चाहे जैसा उपभोग करें,अपनी मरजीके मुताबिक चाहे जैसा परिवर्तन करें, आदि मात्र परिवर्तन-परिवर्द्धन करनेमें भगवान्की बिलकुल स्वतन्त्रता है। तात्पर्य यह हुआ कि जैसे भोगी पुरुष भोग और संग्रहका चाहे जैसा उपभोग करनेमें स्वतन्त्र है (जबकि उसकी स्वतन्त्रता मानी हुई है, वास्तवमें नहीं है), ऐसे ही भगवान् मात्र संसारका चाहे जैसा परिवर्तनपरिवर्द्धन करनेमें सर्वथा स्वतन्त्र हैं। भगवान्की वह स्वतन्त्रता वास्तविक है। यही भगवान्का मालिक बनना है।**
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।9.24।। सभी यज्ञों का भोक्ता और स्वामी एक आत्मा ही है। आत्मा ही विभिन्न
-देवता शरीरों में व्यक्त हुआ है; जिसके कारण उन देवताओं को अपनीअपनी
-सार्मथ्य प्राप्त हुई है। उनका कृपाप्रसाद प्राप्त करने के लिए भक्तजन उनकी
-आराधना करते हैं। भगवान् यहाँ कहते हैं कि श्रद्धापूर्वक इन पूजकों द्वारा
-जिन देवताओं का यज्ञादि में आह्वान किया जाता है; उनका मूल अव्ययस्वरूप मैं
-ही हूँ। यह पूजा चाहे मन्दिर में हो या मस्जिद में; गिरजाघर में हो या
-गुरुद्वारे में। परन्तु क्योंकि वे मेरी परिच्छिन्न शक्तियों के अधिष्ठाता
-देवताओं की ही पूजा करते हैं; इसलिए वे मुझे अपने आत्मरूप में नहीं जानते;
-जो अनन्तस्वरूप हैं। परिणाम यह होता है कि पुन संसार के शोकमोह और असंख्य
-बन्धनों में घिर जाते हैं। इसी सिद्धांत को व्यावहारिक जीवन में लागू करें;
-तो ज्ञात होगा कि उन सभी कार्यक्षेत्रों में जहाँ लोग परिश्रम (यज्ञ) करते
-हैं; वह सदैव किसी न किसी अनित्य लाभ या फल (देवता) को प्राप्त करने के लिए
-ही होता है। वे आध्यात्मिक विकास के लिए परिश्रम नहीं करते; जिससे कि वे
-अपने शुद्ध आत्मस्वरूप को पहचान सकें। कामुकता की फिसलन भरी ढलान पर चलते
-हुए वे क्रूर पाशविकता के स्तर तक गिर जाते हैं; जो कि मानव के पद और
-प्रतिष्ठा पर एक बड़ा कलंक है। पूर्ण सुख और सन्तोष; परम शान्ति और समाधान
-हृदय के अन्तरतम भाग में स्थित हैं; न कि बाह्य जगत् के लाभ और सफलता में;
-यश और कीर्ति में। हृदय में स्थित इस शाश्वत लाभ की ओर ध्यान न देकर;
-कामनाओं के बिच्छुओं से दंशित अविवेकी मनुष्य इतस्तत दौड़ते हैं; और इस
-प्रकार अपने साथसाथ उस मार्ग पर चलने वाले अन्य लोगों के लिए भी
-दुर्व्यवस्था और दुख उत्पन्न करते हैं। जब ऐसे मोहित लोगों की पीढ़ी
-स्वच्छन्दता को प्रोत्साहित कर उपभोग का ही जीवन जीती है; और एक क्षण भी
-रुककर अपने कर्मों का मूल्यांकन करने पर कदापि ध्यान नहीं देती; तब अवश्य
-ही; उस पीढ़ी का इतिहास विस्फोटित जगत् के मुख पर; उसी विस्फोट से मृत और
-अपंग हुए लोगों के उस रक्त से लिखा जाता हैं; जो पुत्रों और पतियों से
-वियुक्त हुई माताओं और विधवाओं के अश्रुओं से मिश्रित होता है। निश्चय ही;
-वे र्मत्यलोक के दुखों को पुन लौटते हैं। हम यह कैसे कह सकते हैं कि
-अविधिपूर्वक पूजन करने पर भी वे भक्तजन किसी फल को प्राप्त करते हैं इस पर
-कहते हैं --
+॥9.24॥ सभी यज्ञों का भोक्ता और स्वामी एक आत्मा ही है। आत्मा ही विभिन्न देवता शरीरों में व्यक्त हुआ है; जिसके कारण उन देवताओं को अपनीअपनी सार्मथ्य प्राप्त हुई है। उनका कृपाप्रसाद प्राप्त करने के लिए भक्तजन उनकी आराधना करते हैं। भगवान् यहाँ कहते हैं कि श्रद्धापूर्वक इन पूजकों द्वारा जिन देवताओं का यज्ञादि में आह्वान किया जाता है; उनका मूल अव्ययस्वरूप मैं ही हूँ। यह पूजा चाहे मन्दिर में हो या मस्जिद में; गिरजाघर में हो या गुरुद्वारे में। परन्तु क्योंकि वे मेरी परिच्छिन्न शक्तियों के अधिष्ठाता देवताओं की ही पूजा करते हैं; इसलिए वे मुझे अपने आत्मरूप में नहीं जानते; जो अनन्तस्वरूप हैं। परिणाम यह होता है कि पुन संसार के शोकमोह और असंख्य बन्धनों में घिर जाते हैं। इसी सिद्धांत को व्यावहारिक जीवन में लागू करें; तो ज्ञात होगा कि उन सभी कार्यक्षेत्रों में जहाँ लोग परिश्रम (यज्ञ) करते हैं; वह सदैव किसी न किसी अनित्य लाभ या फल (देवता) को प्राप्त करने के लिए ही होता है। वे आध्यात्मिक विकास के लिए परिश्रम नहीं करते; जिससे कि वे अपने शुद्ध आत्मस्वरूप को पहचान सकें। कामुकता की फिसलन भरी ढलान पर चलते हुए वे क्रूर पाशविकता के स्तर तक गिर जाते हैं; जो कि मानव के पद और प्रतिष्ठा पर एक बड़ा कलंक है। पूर्ण सुख और सन्तोष; परम शान्ति और समाधान हृदय के अन्तरतम भाग में स्थित हैं; न कि बाह्य जगत् के लाभ और सफलता में; यश और कीर्ति में। हृदय में स्थित इस शाश्वत लाभ की ओर ध्यान न देकर; कामनाओं के बिच्छुओं से दंशित अविवेकी मनुष्य इतस्तत दौड़ते हैं; और इस प्रकार अपने साथसाथ उस मार्ग पर चलने वाले अन्य लोगों के लिए भी दुर्व्यवस्था और दुख उत्पन्न करते हैं। जब ऐसे मोहित लोगों की पीढ़ी स्वच्छन्दता को प्रोत्साहित कर उपभोग का ही जीवन जीती है; और एक क्षण भी रुककर अपने कर्मों का मूल्यांकन करने पर कदापि ध्यान नहीं देती; तब अवश्य ही; उस पीढ़ी का इतिहास विस्फोटित जगत् के मुख पर; उसी विस्फोट से मृत और अपंग हुए लोगों के उस रक्त से लिखा जाता हैं; जो पुत्रों और पतियों से वियुक्त हुई माताओं और विधवाओं के अश्रुओं से मिश्रित होता है। निश्चय ही; वे र्मत्यलोक के दुखों को पुन लौटते हैं। हम यह कैसे कह सकते हैं कि अविधिपूर्वक पूजन करने पर भी वे भक्तजन किसी फल को प्राप्त करते हैं इस पर कहते हैं --
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।9.24।। क्योंकि सब यज्ञों का भोक्ता और स्वामी मैं ही हूँ, परन्तु वे
-मुझे तत्त्वत: नहीं जानते हैं, इसलिए वे गिरते हैं, अर्थात् संसार को
-प्राप्त होते हैं।।
+॥9.24॥ क्योंकि सब यज्ञों का भोक्ता और स्वामी मैं ही हूँ, परन्तु वे मुझे तत्त्वत: नहीं जानते हैं, इसलिए वे गिरते हैं, अर्थात् संसार को प्राप्त होते हैं॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+क्योंकि सम्पूर्ण यज्ञोंका भोक्ता और स्वामी भी मैं ही हूँ;[१] परंतु वे मुझ परमेश्वरको तत्त्वसे नहीं जानते, इसीसे गिरते हैं अर्थात् पुनर्जन्मको प्राप्त होते हैं॥२४॥  
+सम्बन्ध—भगवान्के भक्त आवागमनको प्राप्त नहीं होते और अन्य देवताओंके उपासक आवागमनको प्राप्त होते हैं, इसका क्या कारण है? इस जिज्ञासापर उपास्यके स्वरूप और उपासकके भावसे उपासनाके फलमें भेद होनेका नियम बतलाते हैं—
+
+[१]:भगवान् ही ईश्वरोंके महान् ईश्वर, देवताओंके परम दैवत, पतियोंके परम पति, समस्त भुवनोंके स्वामी और परम पूज्य परमदेव हैं (श्वेताश्वतर उप० ६।७)।
+
+[१]:यह सारा विश्व भगवान्का ही विराट्रूप होनेके कारण भिन्न-भिन्न यज्ञ-पूजादि कर्मोंके भोक्तारूपमें माने जानेवाले जितने भी देवता हैं, सब भगवान्के ही अंग हैं तथा भगवान् ही उन सबके आत्मा हैं (गीता १०।२०)। अतः उन देवताओंके रूपमें भगवान् ही समस्त यज्ञादि कर्मोंके भोक्ता हैं। भगवान् ही अपनी योगशक्तिके द्वारा सम्पूर्ण जगत्की उत्पत्ति, स्थिति और प्रलय करते हुए सबको यथायोग्य नियममें चलाते हैं; वे ही इन्द्र, वरुण, यमराज, प्रजापति आदि जितने भी लोकपाल और देवतागण हैं—उन सबके नियन्ता हैं; इसलिये वही सबके प्रभु अर्थात् महेश्वर हैं (गीता ५।२९)।
+
+[१]:‘अपि’ देनेका अभिप्राय यह है कि सदाचारी और साधारण पापियोंका मेरा भजन करनेसे उद्धार हो जाय—इसमें तो कहना ही क्या है, भजनसे अतिशय दुराचारीका भी उद्धार हो सकता है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥9.24॥ मैं ही सभी यज्ञों का भोक्ता (भोगने वाला) और प्रभु हूँ । वे मुझे सार तक नहीं जानते, इसी लिये वे गिर पड़ते हैं ।
 </details>
 </details>
 

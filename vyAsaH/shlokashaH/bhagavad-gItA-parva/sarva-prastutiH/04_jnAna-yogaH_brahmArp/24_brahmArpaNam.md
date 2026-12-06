@@ -16,7 +16,7 @@ title = "24 ब्रह्मार्पणम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/04_jnAna-yogaH_brahmArp/24_brahmArpaNam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 ब्रह्मार्पणं ब्रह्महविर्ब्रह्माग्नौ ब्रह्मणा हुतम्।  
 ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना॥4.24॥
@@ -33,6 +33,7 @@ title = "24 ब्रह्मार्पणम्"
 ॥4.24॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **ब्रह्मार्पणम्** इति श्लोको ऽपि प्रकार-भेदेन कर्मणो ज्ञानाकारत्वोपपादक इति  
@@ -59,6 +60,7 @@ title = "24 ब्रह्मार्पणम्"
 ब्रह्म यस्य हविषो ऽर्पणं - तद् **ब्रह्मार्पणम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The expression 'Brahman is the instrument to offer with' (It is to be remembered that in Ramanuja's system 'Brahman' in the primary sense is the 'Whole' with the Supreme Being as the Soul and Atmans and Matter (Prakrti) as His body in inseparable union with the Whole. So the word 'Brahman' can, according to the needs of each context, be used to indicate the Supreme Being, the Atman, or Prakrti; In verse 24 it has been used in all these senses. We have therefore put it in italics. See Introduction.) is adjectival to 'the oblation'. That by which an offering is given, such as a ladle, is an Arpana. It is called Brahman because it is an effect of Brahman, Brahman being the material cause of the universe. 'Brahmaarpanam' is the oblation, of which the instrument is Brahman.
@@ -85,6 +87,7 @@ The expression 'Brahman is the instrument to offer with' (It is to be remembered
 इति सर्वं कर्म ब्रह्मात्मकत्वाद् ब्रह्म-मयम् इति यः समाधत्ते, स **ब्रह्मकर्मसमाधिः**।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The oblation, just like the instrument with which it is offered, is also Brahman. It is offered by the agent Brahman into the fire of Brahman. He is the Brahma-karma-samadhi who contemplates thus on all acts as filled with the Supreme Brahman or as having the Supreme Brahman as the Self.
@@ -113,6 +116,7 @@ The oblation, just like the instrument with which it is offered, is also Brahman
 ब्रह्मात्मकतया ब्रह्म-भूतम् आत्म-स्वरूपं गन्तव्यम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He who contemplates on Brahman as the Soul of all actions, reaches Brahman alone, as his own self has the Supreme Brahman as Its Self. The meaning is that the individual self - which is Brahman because of Its having Brahman as Its Self - has to realise Its own real nature.
@@ -130,6 +134,7 @@ He who contemplates on Brahman as the Soul of all actions, reaches Brahman alone
 न ज्ञान-निष्ठा-व्यवधानेन इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 All actions performed by an aspirant for release have the form of knowledge because of their association with the contemplation of the Supreme Brahman as their self. They are a direct means for the vision of the self without the meditation of Jnana Yoga. Thus, Sri Krsna, after explaining how Karma takes the form of knowledge, now speaks of the various kinds of Karma Yoga.
@@ -146,7 +151,17 @@ All actions performed by an aspirant for release have the form of knowledge beca
 
 <details><summary>Govindacharya</summary>
 
-'By Brahma-apparatus, the Brahma-oblation is, by Brahma, offered in Brahma-fire. He who (so) contemplates karma (work) to be Brahma-full, goeth to Brahma Itself.'footnote{This is the highest contemplation in Spiritual Philosophy. It is the ultimate view of all work. This is tantamount to seeing God everywhere, in all acts by oneself, and acts seen by him external to himself. This is a spiritual height, that only saints of the stamp of Prahlāda and Nammāḻvār scaled.}
+'By Brahma-apparatus, the Brahma-oblation is, by Brahma, offered in Brahma-fire. He who (so) contemplates karma (work) to be Brahma-full, goeth to Brahma Itself.'[^gov_v_4_24_1]
+
+[^gov_v_4_24_1]: This is the highest contemplation in Spiritual Philosophy. It is the ultimate view of all work. This is tantamount to seeing God everywhere, in all acts by oneself, and acts seen by him external to himself. This is a spiritual height, that only saints of the stamp of Prahlāda and Nammāḻvār scaled.
+
+Brahmārpaṇa is adjectival to (Brahma)-haviḥ. That by which an oblation is offered is arpaṇa, viz., the yajña-apparatus, ladle etc., (The ladle etc., are accessories or instruments by which haviḥ, oblations—food etc—are offered into the fire, in yajña-ceremonies). Being an effect (or created thing), it (the ladle etc) is Brahma. That Brahma which is the instrumental accessory (arpaṇa) to oblation (food etc), is Brahmārpaṇa. By this Brahmārpaṇa, the oblation (Brahma-haviḥ), which is again Brahma, is offered by the performer (or offerer)—who is Brahma again—, into Brahma-fire, or fire which is Brahma.
+
+Whoso thus contemplates Brahm to be abidant in all acts,—(this realization of Brahm in every act is samādhi),—which is called Brahma-karma-samādhi—, he reaches Brahm itself. Reaching Brahm: is the realizing of the Brahma-like ātma-nature.
+
+So that, the work that the moksha-aspirant does is by him contemplated as Brahma-ensouled work, or in other words, that the Soul of all work is Brahm. Work, in this view, becomes itself wisdom, and, precluding a distinct course of jñāna, is itself the means to achieve ātma-vision.
+
+Having now demonstrated how work (karma) may be viewed in the aspect of wisdom (jñāna), the varieties of Karma-yoga are now mentioned:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -411,6 +426,13 @@ not identity with Brahman in svarupa but existing as separate entities being ins
 
 associated with Brahman through the relation of शरीरात्मभाव.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Brahman (Bhagavaan Sri-Krishna) is the instrument for the offering (oblation / Havis, offered in a sacrifice). Brahman is the actual offering. By Brahman is the offering (havis) offered into the Fire of Brahman. Brahman alone is to be reached by the person who surrenders all his actions (as part of Karma-Yoga) to that Brahman (Bhagavaan Sri-Krishna).
+
+(The agent who is offering the oblation is the Para-Brahman, with the instrument which is Para-Brahman, the oblation itself is Para-Brahman, into the fire of Para-Brahman, to reach that Para-Brahman, by one who meditates on the Para-Brahman. That Supreme Lord Sri-Krishna is the Para-Brahman Himself, to be realized through all the actions).
+</details>
 </details>
 
 </div>
@@ -420,528 +442,791 @@ associated with Brahman through the relation of शरीरात्मभा�
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥4.24)**ब्रह्म अर्पणं** येन करणेन ब्रह्म-वित् हविः अग्नौ अर्पयति तत् ब्रह्मैव इति पश्यति तस्य आत्म-व्यतिरेकेण अभावं पश्यति यथा शुक्तिकायां रजताभावं पश्यति तदुच्यते ब्रह्मैव अर्पणम् इति यथा यद् रजतं तत् शुक्तिकैवेति।  
-ब्रह्म अर्पणम् इति असमस् ते पदे।  
-यत् अर्पण-बुद्ध्या गृह्यते लोके तत् अस्य ब्रह्म-विदः ब्रह्मैव इत्य् अर्थः।  
-**ब्रह्म हविः** तथा यत् हविर्-बुद्ध्या गृह्यमाणं तत् ब्रह्मैव अस्य।  
-तथा **ब्रह्माग्नौ** इति समस्तं पदम्।  
-अग्निर् अपि ब्रह्मैव यत्र हूयते **ब्रह्मणा** कर्त्रा ब्रह्मैव कर्तेत्यर्थः।  
-यत् तेन हुतं हवन-क्रिया तत् ब्रह्मैव।  
-यत् **तेन गन्तव्यं** फलं तद् अपि **ब्रह्मैव ब्रह्म-कर्म-समाधिना** ब्रह्मैव कर्म ब्रह्म-कर्म  
-तस्मिन् समाधिः यस्य सः ब्रह्म-कर्म-समाधिः  
-तेन ब्रह्म-कर्म-समाधिना ब्रह्मैव गन्तव्यम्॥  
-एवं लोक-संग्रहं चिकीर्षुणापि क्रियमाणं कर्म परमार्थतः अकर्म ब्रह्म-बुद्ध्य्-उपमृदितत्वात्।  
-एवं सति निवृत्तकर्मणो ऽपि सर्व-कर्म-संन्यासिनः सम्यग्-दर्शन-स्तुत्य्-अर्थं यज्ञत्वसंपादनं ज्ञानस्य सुतराम् उपपद्यते  
-यत् अर्पणादि अधियज्ञे प्रसिद्धं तत् अस्य अध्यात्मं ब्रह्मैव परमार्थदर्शिन इति।  
-अन्यथा सर्वस्य ब्रह्मत्वे अर्पणादीनाम् एव विशेषतो ब्रह्मत्वाभिधानम् अनर्थकं स्यात्।  
-तस्मात् ब्रह्मैव इदं सर्वम् इति अभिजानतः विदुषः कर्माभावः।  
-कारक-बुद्ध्य्-अभावाच् च।  
-न हि कारक-बुद्धि-रहितं यज्ञाख्यं कर्म दृष्टम्।  
-सर्वम् एव अग्निहोत्रादिकं कर्म शब्द-समर्पित-देवता-विशेष-संप्रदानादि-कारक-बुद्धिमत् कर्त्रभिमान-फलाभिसंधिमच्च  
-दृष्टम् न उपमृदित-क्रिया-कारक-फल-भेद-बुद्धिमत् कर्तृत्वाभिमान-फलाभिसंधि-रहितं वा।  
-इदं तु ब्रह्म-बुद्ध्युपमृदितार्पणादि-कारक-क्रिया-फल–भेद-बुद्धि कर्म।  
-अतः अकर्मैव तत्।  
-तथा च दर्शितम् कर्मण्य-कर्म यः पश्येत् कर्मण्य् अभिप्रवृत्तो ऽपि नैव किंचित्करोति सः गुणा गुणेषु वर्तन्ते  
-नैव किंचित्करोमीति युक्तो मन्येत तत्त्व-वित् इत्य्-आदिभिः।  
-तथा च दर्शयन् तत्र तत्र क्रिया-कारक-फल-भेद-बुद्ध्य्-उपमर्दं करोति।  
-दृष्टा च काम्याग्निहोत्रादौ कामोपमर्देन काम्याग्निहोत्रादि-हानिः।  
-तथा मति-पूर्वकामतिपूर्वकादीनां कर्मणां  
-कार्य-विशेषस्य आरम्भकत्वं दृष्टम्।  
-तथा इहापि ब्रह्म-बुद्ध्युपमृदितार्पणादि-कारक-क्रिया-फल–भेद-बुद्धेः बाह्य-चेष्टा-मात्रेण कर्मापि विदुषः अकर्म संपद्यते।  
-अतः उक्तम् समग्रं प्रविलीयते इति॥  
-अत्र केचिद् आहुः यत् ब्रह्म तत् अर्पणादीनि ब्रह्मैव किल अर्पणादिना पञ्चविधेन कारकात्मना व्यवस्थितं सत् तद् एव कर्म करोति।  
-तत्र न अर्पणादि-बुद्धिः निवर्त्यते किं तु अर्पणादिषु ब्रह्म-बुद्धिः आधीयते यथा प्रतिमादौ  
-विष्ण्व्-आदि-बुद्धिः यथा वा नाम् आदौ ब्रह्म-बुद्धिर् इति॥  
-  
-सत्यम् एवम् अपि स्यात् यदि ज्ञानयज्ञस्तुत्य्-अर्थं प्रकरणं न स्यात्।  
-अत्र तु सम्यग्-दर्शनं ज्ञान-यज्ञ-शब्दितम् अनेकान् यज्ञ-शब्दितान् क्रियाविशेषान् उपन्यस्य श्रेयान् द्रव्यमयाद्य्-अज्ञात् ज्ञान-यज्ञः (गीता 4.33) इति ज्ञानं स्तौति।  
-अत्र च समर्थम् इदं वचनम् ब्रह्मार्पणम् इत्यादि ज्ञानस्य यज्ञत्व-संपादने अन्यथा सर्वस्य ब्रह्मत्वे  
-अर्पणादीनाम् एव विशेषतो ब्रह्मत्वाभिधानमनर्थकं स्यात्।  
-ये तु अर्पणादिषु प्रतिमायां विष्णु-दृष्टि-वत् ब्रह्म-दृष्टिः क्षिप्यते नामादिष्विव चेति ब्रुवते  
-न तेषां ब्रह्म-विद्या उक्ता इह विवक्षिता स्यात् अर्पणादि-विषयत्वात् ज्ञानस्य।  
-न च दृष्टि-संपादन-ज्ञानेन मोक्ष-फलं प्राप्यते।  
-ब्रह्मैव तेन गन्तव्यम् इति चोच्यते।  
-विरुद्धं च सम्यग्-दर्शनम् अन्तरेण मोक्ष-फलं प्राप्यते इति।  
-प्रकृत-विरोधश् च सम्यग्-दर्शनं च प्रकृतम् कर्मण्य-कर्म यः पश्येत् इत्य्-अत्र  
-अन्ते च सम्यग्-दर्शनम् तस्यैव उपसंहारात्।  
-श्रेयान् द्रव्यमयाद्य्-अज्ञात् ज्ञान-यज्ञः ज्ञानं लब्ध्वा परां शान्तिम् इत्य्-आदिना सम्यग्-दर्शन-स्तुतिम् एव कुर्वन् उपक्षीणः अध्यायः।  
-तत्र अकस्मात् अर्पणादौ ब्रह्म-दृष्टिः अप्रकरणे प्रतिमायाम् इव  
-विष्णु-दृष्टिः उच्यते इति अनुपपन्नम्।  
-तस्मात् यथा-व्याख्यातार्थ एव अयं श्लोकः॥  
-तत्र अधुना सम्यग्-दर्शनस्य यज्ञत्वं संपाद्य  
-तत्-स्तुत्य्-अर्थम् अन्ये ऽपि यज्ञा उपक्षिप्यन्ते
-</details>
+॥4.24)**ब्रह्म अर्पणं** येन करणेन ब्रह्म-वित् हविः अग्नौ अर्पयति तत् ब्रह्मैव इति पश्यति तस्य आत्म-व्यतिरेकेण अभावं पश्यति यथा शुक्तिकायां रजताभावं पश्यति तदुच्यते ब्रह्मैव अर्पणम् इति यथा यद् रजतं तत् शुक्तिकैवेति।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.24)**ब्रह्म अर्पणं** येन करणेन ब्रह्मवित् हविः अग्नौ अर्पयति तत् ब्रह्मैव इति पश्यति तस्य आत्मव्यतिरेकेण अभावं पश्यति यथा शुक्तिकायां रजताभावं पश्यति तदुच्यते ब्रह्मैव अर्पणमिति यथा यद्रजतं तत् शुक्तिकैवेति। ब्रह्म अर्पणम् इति असमस्ते पदे। यत् अर्पणबुद्ध्या गृह्यते लोके तत् अस्य ब्रह्मविदः ब्रह्मैव इत्यर्थः। **ब्रह्म हविः** तथा यत् हविर्बुद्ध्या गृह्यमाणं तत् ब्रह्मैव अस्य। तथा **ब्रह्माग्नौ** इति समस्तं पदम्। अग्निरपि ब्रह्मैव यत्र हूयते **ब्रह्मणा** कर्त्रा ब्रह्मैव कर्तेत्यर्थः। यत् तेन हुतं हवनक्रिया तत् ब्रह्मैव। यत् **तेन गन्तव्यं** फलं तदपि **ब्रह्मैव ब्रह्मकर्मसमाधिना** ब्रह्मैव कर्म ब्रह्मकर्म तस्मिन् समाधिः यस्य सः ब्रह्मकर्मसमाधिः तेन ब्रह्मकर्मसमाधिना ब्रह्मैव गन्तव्यम्॥ एवं लोकसंग्रहं चिकीर्षुणापि क्रियमाणं कर्म परमार्थतः अकर्म ब्रह्मबुद्ध्युपमृदितत्वात्। एवं सति निवृत्तकर्मणोऽपि सर्वकर्मसंन्यासिनः सम्यग्दर्शनस्तुत्यर्थं यज्ञत्वसंपादनं ज्ञानस्य सुतरामुपपद्यते यत् अर्पणादि अधियज्ञे प्रसिद्धं तत् अस्य अध्यात्मं ब्रह्मैव परमार्थदर्शिन इति। अन्यथा सर्वस्य ब्रह्मत्वे अर्पणादीनामेव विशेषतो ब्रह्मत्वाभिधानम् अनर्थकं स्यात्। तस्मात् ब्रह्मैव इदं सर्वमिति अभिजानतः विदुषः कर्माभावः। कारकबुद्ध्यभावाच्च। न हि कारकबुद्धिरहितं यज्ञाख्यं कर्म दृष्टम्। सर्वमेव अग्निहोत्रादिकं कर्म शब्दसमर्पितदेवताविशेषसंप्रदानादिकारकबुद्धिमत् कर्त्रभिमानफलाभिसंधिमच्च दृष्टम् न उपमृदितक्रियाकारकफलभेदबुद्धिमत् कर्तृत्वाभिमानफलाभिसंधिरहितं वा। इदं तु ब्रह्मबुद्ध्युपमृदितार्पणादिकारकक्रियाफलभेदबुद्धि कर्म। अतः अकर्मैव तत्। तथा च दर्शितम् कर्मण्यकर्म यः पश्येत् कर्मण्यभिप्रवृत्तोऽपि नैव किंचित्करोति सः गुणा गुणेषु वर्तन्ते नैव किंचित्करोमीति युक्तो मन्येत तत्त्ववित् इत्यादिभिः। तथा च दर्शयन् तत्र तत्र क्रियाकारकफलभेदबुद्ध्युपमर्दं करोति। दृष्टा च काम्याग्निहोत्रादौ कामोपमर्देन काम्याग्निहोत्रादिहानिः। तथा मतिपूर्वकामतिपूर्वकादीनां कर्मणां कार्यविशेषस्य आरम्भकत्वं दृष्टम्। तथा इहापि ब्रह्मबुद्ध्युपमृदितार्पणादिकारकक्रियाफलभेदबुद्धेः बाह्यचेष्टामात्रेण कर्मापि विदुषः अकर्म संपद्यते। अतः उक्तम् समग्रं प्रविलीयते इति॥ अत्र केचिदाहुः यत् ब्रह्म तत् अर्पणादीनि ब्रह्मैव किल अर्पणादिना पञ्चविधेन कारकात्मना व्यवस्थितं सत् तदेव कर्म करोति। तत्र न अर्पणादिबुद्धिः निवर्त्यते किं तु अर्पणादिषु ब्रह्मबुद्धिः आधीयते यथा प्रतिमादौ विष्ण्वादिबुद्धिः यथा वा नामादौ ब्रह्मबुद्धिरिति॥  
-  
-सत्यम् एवमपि स्यात् यदि ज्ञानयज्ञस्तुत्यर्थं प्रकरणं न स्यात्। अत्र तु सम्यग्दर्शनं ज्ञानयज्ञशब्दितम् अनेकान् यज्ञशब्दितान् क्रियाविशेषान् उपन्यस्य श्रेयान् द्रव्यमयाद्यज्ञात् ज्ञानयज्ञः (गीता 4.33) इति ज्ञानं स्तौति। अत्र च समर्थमिदं वचनम् ब्रह्मार्पणम् इत्यादि ज्ञानस्य यज्ञत्वसंपादने अन्यथा सर्वस्य ब्रह्मत्वे अर्पणादीनामेव विशेषतो ब्रह्मत्वाभिधानमनर्थकं स्यात्। ये तु अर्पणादिषु प्रतिमायां विष्णुदृष्टिवत् ब्रह्मदृष्टिः क्षिप्यते नामादिष्विव चेति ब्रुवते न तेषां ब्रह्मविद्या उक्ता इह विवक्षिता स्यात् अर्पणादिविषयत्वात् ज्ञानस्य। न च दृष्टिसंपादनज्ञानेन मोक्षफलं प्राप्यते। ब्रह्मैव तेन गन्तव्यम् इति चोच्यते। विरुद्धं च सम्यग्दर्शनम् अन्तरेण मोक्षफलं प्राप्यते इति। प्रकृतविरोधश्च सम्यग्दर्शनं च प्रकृतम् कर्मण्यकर्म यः पश्येत् इत्यत्र अन्ते च सम्यग्दर्शनम् तस्यैव उपसंहारात्। श्रेयान् द्रव्यमयाद्यज्ञात् ज्ञानयज्ञः ज्ञानं लब्ध्वा परां शान्तिम् इत्यादिना सम्यग्दर्शनस्तुतिमेव कुर्वन् उपक्षीणः अध्यायः। तत्र अकस्मात् अर्पणादौ ब्रह्मदृष्टिः अप्रकरणे प्रतिमायामिव विष्णुदृष्टिः उच्यते इति अनुपपन्नम्। तस्मात् यथाव्याख्यातार्थ एव अयं श्लोकः॥ तत्र अधुना सम्यग्दर्शनस्य यज्ञत्वं संपाद्य तत्स्तुत्यर्थम् अन्येऽपि यज्ञा उपक्षिप्यन्ते
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.24 Brahma-arpanam, the ladle is Brahman: The knower of Brahman
-perceives the instrument with which he offers oblation in the fire as
-Brahman Itself. He perceives it as not existing separately from the
-Self, as one sees the non-existence of silver in nacre. In this sense it
-is that Brahman Itself is the ladle-just as what appears as silver is
-only narcre. (The two words brahma and arpanam are not parts of a
-compound word, samasa.) The meaning is that, to a knower of Brahman,
-what is perceived in the world as ladle is Brahman Itself. Similarly,
-brahma-havih, the oblations is Brahman: To him, what is seen as
-oblations is nothing but Brahman. In the same way, brahma-agnau, (-this
-is a compound word-) in the fire of Brahman: The fire into which
-oblation is hutam, poured; brahmana, by Brahman, by the agent, is
-Brahman Itself. The meaning is that Brahman Itself is the agent (of the
-offering). That he makes the offering-the act of offering-, that is also
-Brahman. And the result that is gantavyam, to be reached by him; that
-also is brahma eva, surely Brahman. Brahma-karma-samadhina, by him who
-has concentration on Brahman as the objective: Brahman Itself is the
-objective (karma); he who has concentration (samadhi) on That is
-brahma-karma-samdhih. The goal to be reached by him is Brahman alone.
-Thus, even the action undertaken by one who desires to prevent mankind
-from going astray is in reality inaction, for it has been sublated by
-the realization of Brahman. This being so, in the case of the monk from
-whom aciton has dropped off, who has renounced all activity, viewing his
-Knowledge as a (kind of) sacrifice, too, becomes all the more
-justifiable from the point of view of praising full realization. That
-is, whatever is well known as ladle etc. in the context of a sacrifice,
-all that, in the context of the Self, is Brahman Itself to one who has
-realized the supreme Truth. If not so, then, since all in Brahman, it
-would have been uselesss to specifically mention ladle etc. as Brahman.
-Therefore, all actions cease to exist for the man of realization who
-knows that Brahman Itself is all this. And this follows also from the
-absence (in him) of the idea of accessories. \[See note on p.211.-Tr.\]
-For the act called 'sacarifice' is not seen to exist without being in
-association with the idea of accessories. All such acts as Agnihotra
-etc. are associated with the ideas of such accessories as making an
-offering etc. to the particular gods who are revealed in the scriptures,
-and with the idea of agentship as also desire for results. But they are
-not found bereft of the ideas of such distinctions as exist among
-action, accessories and results, or unassociated with the ideas of
-agentship hankering for results. This (apparent) (activity of the man of
-Knowledge), however, stands dissociated from the ideas of differences
-among the accessories like ladle etc., actions and results, which get
-destroyed by the Knowledge of Brahman. Hence, it is inaction to be sure.
-And thus has it been shown in, 'He who finds inaction in action' (18),
-'he really does not do anything even though engaged in action' (20),
-'the organs act on the objects of the organs' (3.28), 'Remaining
-absorbed in the Self, the knower of Reality should think, "I certainly
-do not do anything"' (5.8), etc. While pointing out thus, the Lord
-demolishes in various places the ideas of differences among actions,
-accessories and results. And it is also seen in the case of rites such
-as Agnihotra undertaken for results (kamya), that the Agnihotra etc.
-cease to be (kamya) rites undertaken for selfish motives when the desire
-for their results is destroyed. Similarly, it is seen that actions done
-intentionally and unintentionally yeild different results. So, here as
-well, in the case of one who has his ideas of distinctions among
-accessories like ladle etc., actions and results eliminated by the
-knowledge of Brahman, even activites which are merely external movements
-amount to inaction. Hence it was said, 'gets totally destroyed.' Here
-some say: That which is Brahman is the ladle etc. It is surely Brahman
-Itself which exists in the five forms \[Asscessories that can be
-indicated by the five grammatical case-ending, viz Nominative,
-Objective, Instrumental, Dative and Locative. (As for instance, the
-sacrificer, oblation, ladle, sacrificial fire, and Brahman.-Tr.) of
-accessories such as the ladle etc. and it is Itself which undertakes
-actions. There the ideas of ladle etc. are not eradicated, but the idea
-of Brahman is attributed to the ladle etc. as one does the ideas of
-Visnu etc. to images etc., or as one does the idea of Brahman ot name
-etc. Reply: True, this could have been so as well if the context were
-not meant for the praise of jnanayajna (Knowledge considered as a
-sacrifice). Here, however, after presenting full realization as
-expressed by the word jnana-yajna, and the varieties of rites as
-referred to by the word yajna (sacrifice), Knowledge has been praised by
-the Lord in, 'Jnana-yajna (Knowledge considered as a sacrifice) is
-greater than sacrifices reiring materials' (33). And in the present
-context, this statement, 'the ladle is Brahman' etc., is capable of
-presenting Knowledge as a sacrifice; otherwise, since Brahman is
-everything, it will be purposeless to speak specially only of ladle etc.
-as Brahman. But those who maintain that one has to superimpose the idea
-of Brahman on the ladle etc., like superimposing the idea of Visnu and
-others on images etc. and of Brahman on name etc., for them the
-knowledge of Brahma stated (in the verse) cannot be the intended
-subject-matter dealt with here, because according to them ladle etc. are
-the (primary) objects of knowledge (in the context of the present
-verse). Besides, knowledge in the form of superimposition of an idea
-cannot lead to Liberation as its result; and what is said here is,
-'Brahman alone in to be realized by him'. Also, it is inconsistent to
-maintain that the result of Liberation can be achieved without full
-realization. And it goes against the context-the context being of full
-realization. This is supported by the fact that (the subject of ) full
-realization is introduced in the verse, 'He who finds inaction in
-action,' and at the end (of this chapter) the conclusion pertains to
-that very subject-matter. The chapter comes to a close by eulozing full
-realization itself in, 'Jnana-yajna (Knowledge considered as a
-sacrifice) is greater than sacrifices reiring materials', 'Achieving
-Knowledge, one৷৷.attains supreme Peace,' (39) etc. That being so, it is
-unjustifiable to suddenly say out of context that one has to superimpose
-the idea of Brahman on the ladle etc. like the superimposition of the
-idea of Visnu on images. Therefore this verse bears the meaing just as
-it has been already explained. As to that, after having presented
-Knowledge as a sacrifice, other sacrifices also are being mentioned now
-in, the verses beginning with, '(Other yogis undertake) sacrifice to
-gods alone,' etc., for eulogizing that Knowledge:
+4.24 Brahma-arpanam, the ladle is Brahman: The knower of Brahman perceives the instrument with which he offers oblation in the fire as Brahman Itself. He perceives it as not existing separately from the Self, as one sees the non-existence of silver in nacre. In this sense it is that Brahman Itself is the ladle-just as what appears as silver is only narcre.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.24॥ किये जानेवाले कर्म अपना कार्य आरम्भ किये बिना ही ( कुछ फल दिये
-बिना ही ) किस कारणसे फलसहित विलीन हो जाते हैं इसपर कहते हैं ब्रह्मवेत्ता
-पुरुष जिस साधनद्वारा अग्निमें हवि अर्पण करता है उस साधनको ब्रह्मरूप ही
-देखा करता है अर्थात् आत्माके सिवा उसका अभाव देखता है। जैसे ( सीपको
-जाननेवाला ) सीपमें चाँदीका अभाव देखता है ब्रह्म ही अर्पण है इस पदसे भी
-वही बात कही जाती है। अर्थात् जैसे यह समझता है कि जो चाँदीके रूपमें दीख
-रही है वह सीप ही है। ( वैसे ही ब्रह्मवेत्ता भी समझता है कि जो अर्पण
-दीखता है वह ब्रह्म ही है ) ब्रह्म और अर्पण यह दोनों पद अलगअलग हैं।
-अभिप्राय यह कि संसारमें जो अर्पण माने जाते हैं वे स्रुक् स्रुव आदि सब
-पदार्थ उस ब्रह्मवेत्ताकी दृष्टिमें ब्रह्म ही हैं। वैसे ही जो वस्तु
-हविरूपसे मानी जाती है वह भी उसकी दृष्टिमें ब्रह्म ही होता है।
-ब्रह्माग्नौ यह पद समासयुक्त है। इसलिये यह अर्थ हुआ कि ब्रह्मरूप
-कर्ताद्वारा जिसमें हवन किया जाता है वह अग्नि भी ब्रह्म ही है और वह कर्ता
-भी ब्रह्म ही है और जो उसके द्वारा हवनरूप क्रिया की जाती है वह भी ब्रह्म
-ही है। उस ब्रह्मकर्ममें स्थित हुए पुरुषद्वारा प्राप्त करनेयोग्य जो फल है
-वह भी ब्रह्म ही है। अर्थात् ब्रह्मरूप कर्ममें जिसके चित्तका समाधान हो
-चुका है उस पुरुषद्वारा प्राप्त किये जानेयोग्य जो फल है वह भी ब्रह्म ही
-है। इस प्रकार लोकसंग्रह करना चाहनेवाले पुरुषद्वारा किये हुए कर्म भी
-ब्रह्मबुद्धिसे बाधित होनेके कारण अर्थात् फल उत्पन्न करनेकी शक्तिसे रहित
-कर दिये जानेके कारण वास्तवमें अकर्म ही हैं। ऐसा अर्थ मान लेनेपर कर्मोंको
-छोड़ देनेवाले कर्म संन्यासीके ज्ञानको भी यथार्थ ज्ञानकी स्तुतिके लिये
-यज्ञरूप समझना भली प्रकार बन सकता है अधियज्ञमें जो स्रुवादि वस्तुएँ
-प्रसिद्ध हैं वे सब इस यथार्थ ज्ञानी संन्यासीके ( सम्यक्ज्ञानरूप )
-अध्यात्मयज्ञमें ब्रह्म ही हैं। उपर्युक्त अर्थ नहीं माननेसे वास्तवमें सब
-ही ब्रह्मरूप होनेके कारण केवल स्रुव आदिको ही विशेषतासे ब्रह्मरूप बतलाना
-व्यर्थ होगा। सुतरां यह सब कुछ ब्रह्म ही है इस प्रकार समझनेवाले ज्ञानीके
-लिये वास्तवमें सब कर्मोंका अभाव ही हो जाता है। तथा उसके अन्तःकरणमें (
-क्रिया फल आदि ) कारकसम्बन्धी भेदबुद्धिका अभाव होनेके कारण भी यही सिद्ध
-होता है क्योंकि कोई भी यज्ञ नामक कर्म कारकसम्बन्धी भेदबुद्धिसे रहित नहीं
-देखा गया। अभिप्राय यह है कि अग्निहोत्रादि सभी कर्म ( इन्द्राय वरुणाय आदि
-) शब्दोंद्वारा हवि आदि द्रव्य जिनके अर्पण किये जाते हैं उन देवताविशेषरूप
-सम्प्रदान आदि कारकबुद्धिवाले तथा कर्तापनके अभिमानसे और फलकी इच्छासे
-युक्त देखे गये हैं। जिसमेंसे क्रिया कारक और फलसम्बन्धी भेदबुद्धि नष्ट हो
-गयी हो तथा जो कर्तापनके अभिमानसे और फलकी इच्छासे रहित हो ऐसा यज्ञ नहीं
-देखा गया। परंतु यह उपर्युक्त कर्म तो ऐसा है कि जिसमें सर्वत्र
-ब्रह्मबुद्धि हो जानेके कारण अर्पणादि कारक क्रिया और फलसम्बन्धी भेदबुद्धि
-नष्ट हो गयी है। इसलिये यह अकर्म ही है। यही बात कर्मण्यकर्म यः पश्येत्
-कर्मण्यभिप्रवृत्तोऽपि नैव किंचित्करोति सः गुणा गुणेषु वर्तन्ते नैव
-किंचित्करोमीति युक्तो मन्येत तत्त्ववित् इत्यादि श्लोकोंद्वारा भी दिखलायी
-गयी है। और इसी प्रकार दिखलाते हुए भगवान् जगहजगह क्रिया कारक और
-फलसम्बन्धी भेदबुद्धिका निषेध कर रहे हैं। देखा भी गया है कि सकाम
-अग्निहोत्रादिमें कामना न रहनेपर वे सकाम अग्निहोत्रादि नहीं रहते। ( उनकी
-सकामता नष्ट हो जाती है। ) तथा यह भी देखा गया है कि जानबूझकर किये हुए और
-अनजानमें किये हुए कर्म भिन्नभिन्न कार्योंके आरम्भक होते हैं अर्थात् उनका
-फल अलगअलग होता है। वैसे ही यहाँ भी जिस पुरुषकी सर्वत्र ब्रह्मबुद्धि हो
-जानेसे ( स्रुव हवि आदिमें ) क्रिया कारक और फलसम्बन्धी भेदबुद्धि नष्ट हो
-गयी है उस ज्ञानी पुरुषके बाह्य चेष्टामात्रसे होनेवाले कर्म भी अकर्म हो
-जाते हैं। इसलिये कहा है कि उसके फलसहित कर्म विलीन हो जाते हैं। इस
-विषयमें कोईकोई टीकाकार कहते हैं कि जो ब्रह्म है वही स्रुव आदि है अर्थात्
-ब्रह्म ही स्रुव आदि पाँच प्रकारके कारकोंके रूपमें स्थित है और वही कर्म
-किया करता है ( उनके सिद्धान्तानुसार ) उपर्युक्त यज्ञमें स्रुव आदि बुद्धि
-निवृत्त नहीं की जाती किंतु स्रुव आदिमें ब्रह्मबुद्धि स्थापित की जाती है
-जैसे कि मूर्ति आदिमें विष्णु आदि देवबुद्धि या नाम आदिमें ब्रह्मबुद्धि की
-जाती है। ठीक है यदि यह प्रकरण ज्ञानयज्ञकी स्तुतिके लिये न होता तो यह
-अर्थ भी हो सकता था। परंतु इस प्रकरणमें तो यज्ञ नामसे कहे जानेवाले अलगअलग
-बहुतसे क्रियाभेदोंको कहकर फिर द्रव्यमय यज्ञकी अपेक्षा ज्ञानयज्ञ कल्याणकर
-है इस कथनद्वारा ज्ञानयज्ञ शब्दसे कथित सम्यक् दर्शनकी स्तुति करते हैं।
-तथा इस प्रकरणमें जो ब्रह्मार्पणम् इत्यादि वचन है यह ज्ञानको यज्ञरूपसे
-सम्पादन करनेमें समर्थ भी है नहीं तो वास्तवमें सब कुछ ब्रह्मरूप होनेके
-कारण केवल अर्पण ( स्रुव ) आदिको ही अलग करके ब्रह्मरूपसे विधान करना
-व्यर्थ होगा। जो ऐसा कहते हैं कि यहाँ मूर्तिमें विष्णु आदिकी दृष्टिके
-सदृश या नामादिमें ब्रह्मबुद्धिकी भाँति अर्पण ( स्रुव ) आदि यज्ञकी
-सामग्रीमें ब्रह्मबुद्धि स्थापन करायी गयी है उनकी दृष्टिसे सम्भवतः इस
-प्रकरणमें ब्रह्मविद्या नहीं कही गयी है क्योंकि ( उनके मतानुसार ) ज्ञानका
-विषय स्रुव आदि यज्ञकी सामग्री ही है ब्रह्म नहीं। इस प्रकार केवल
-ब्रह्मदृष्टि सम्पादनरूप ज्ञानसे मोक्षरूप फल नहीं मिल सकता और यहाँ (
-स्पष्ट ही ) यह कहा है कि उसके द्वारा प्राप्त किया जानेवाला फल ब्रह्म ही
-है फिर बिना यथार्थ ज्ञानके मोक्षरूप फल मिलता है यह कहना सर्वथा विपरीत
-है। इसके सिवा ( ऐसा मान लेनेसे ) प्रकरणमें भी विरोध आता है। अभिप्राय यह
-है कि जो कर्ममें अकर्म देखता है इस प्रकार यहाँ आरम्भमें सम्यक् ज्ञानका
-ही प्रकरण है तथा उसीमें उपसंहार होनेके कारण अन्तमें भी यथार्थ ज्ञानका ही
-प्रकरण है। क्योंकि द्रव्यमय यज्ञकी अपेक्षा ज्ञानयज्ञ श्रेष्ठतर है
-ज्ञानको पाकर परम शान्तिको तुरंत ही प्राप्त हो जाता है इत्यादि वचनोंसे
-यथार्थ ज्ञानकी स्तुति करते हुए ही यह अध्याय समाप्त हुआ है। फिर बिना
-प्रकरण अकस्मात् मूर्तिमें विष्णुदृष्टिकी भाँति स्रुव आदिमें
-ब्रह्मदृष्टिका विधान बतलाना उपयुक्त नहीं। सुतरां जिस प्रकार इसकी
-व्याख्या की गयी है इस श्लोकका अर्थ वैसा ही है।
+॥4.24॥ किये जानेवाले कर्म अपना कार्य आरम्भ किये बिना ही ( कुछ फल दिये बिना ही ) किस कारणसे फलसहित विलीन हो जाते हैं इसपर कहते हैं ब्रह्मवेत्ता पुरुष जिस साधनद्वारा अग्निमें हवि अर्पण करता है उस साधनको ब्रह्मरूप ही देखा करता है अर्थात् आत्माके सिवा उसका अभाव देखता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.24॥ नाभुक्तं क्षीयते कर्म इति स्मृतिमाश्रित्य शङ्कते **कस्मादिति।**
-समस्तस्य क्रियाकारकफलात्मकस्य द्वैतस्य ब्रह्ममात्रत्वेन
-बाधितत्वाद्ब्रह्मविदा ब्रह्ममात्रस्य कर्म प्रविलीयते सर्वमिति
-युक्तमित्याह **उच्यत इति।** ब्रह्मविदो ब्रह्मैव सर्वक्रियाकारकफलजातं
-द्वैतमित्यत्र हेतुत्वेनानन्तरश्लोकमवतारयति **यत इति।** अर्पणशब्दस्य
-करणाविषयत्वं दर्शयन्नर्पणं ब्रह्मेति पदद्वयपक्षे सामानाधिकरण्यं साधयति
-**येनेति।** यद्रजतं सा शुक्तिरितिवद्बाधायामिदं सामानाधिकरण्यमित्याह
-**तस्येति।** तत्र दृष्टान्तमाह **यथेति।** उक्तेऽर्थे पदद्वयमवतारयति
-**तद्वदुच्यत इति।** उक्तमेवार्थं स्पष्टयति यथा यदिति। समाससंख्यां
-व्यावर्तयति **ब्रह्मेति।** पदद्वयपक्षे विवक्षितमर्थं कथयति
-**यदर्पणेति।** ब्रह्महविरिति पदद्वयमवतार्य व्याचष्टे
-**ब्रह्मेत्यादिना।** यदर्पणबुद्ध्या गृह्यते तद्ब्रह्मविदो ब्रह्मैवेति
-यथोक्तं तथेहापीत्याह **तथेति।** अस्येति षष्ठी ब्रह्मविदमधिकरोति।
-पर्ववदसमासमाशङ्क्य व्यावर्तयन्पदान्तरमवतार्य व्याकरोति **तथेति।**
-प्रागुक्तासमासवदिति व्यतिरेकः। तत्र विवक्षितमर्थमाह **अग्निरपीति।**
-ब्रह्मणेति पदस्याभिमतमर्थमाह **ब्रह्मणेति।** कर्त्रा हूयत इति संबन्धः।
-कर्ता ब्रह्मणः सकाशाद्व्यतिरिक्तो नास्तीत्येतदभिमतमित्याह
-**ब्रह्मैवेति।** हुतमित्यस्य विवक्षितमर्थमाह **यत्तेनेति।** ब्रह्मैव
-तेनेत्यादि भागं विभजते **ब्रह्मैवेत्यादिना।** ब्रह्म कर्मेत्याद्यवतार्य
-व्याकरोति **ब्रह्मेति।** कर्मत्वं ब्रह्मणो ज्ञेयत्वात्प्राप्यत्वाच्च
-प्रतिपत्तव्यम्। एवं ब्रह्मार्पणमन्त्रस्याक्षरार्थमुक्त्वा
-तात्पर्यार्थमाह **एवमिति।** निवृत्तकर्माणं संन्यासिनं प्रति कथमस्य
-मन्त्रस्य प्रवृत्तिरित्याशङ्क्याह **निवृत्तेति।** यथा
-बाह्ययज्ञानुष्ठानासमर्थस्याज्ञस्य संकल्पात्मकयज्ञो दृष्टस्तथा ज्ञानस्य
-यज्ञत्वसंपादनं स्तुत्यर्थं सुतरामुपपद्यते तेन स्तुतिलाभात्कल्पनायाः
-स्वाधीनत्वाद्वेत्यर्थः। ज्ञानस्य यज्ञत्वसंपादनमभिनयति **यदर्पणादीति।**
-केन प्रमाणेनात्र यज्ञत्वसंपादनमवगतमित्याशङ्क्य अर्पणादीनां विशेषतो
-ब्रह्मत्वाभिधानानुपपत्त्येत्याह **अन्यथेति।** ज्ञानस्य यज्ञत्वे संपादिते
-फलितमाह **तस्मादिति।** आत्मैवेदं सर्वमित्यात्मव्यतिरेकेण
-सर्वस्यावस्तुत्वं प्रतिपाद्यमानस्य कर्माभावे हेत्वन्तरमाह **कारकेति।**
-कारकबुद्धेस्तेष्वभिमानस्याभावेऽपि किमिति कर्म न स्यादित्याशङ्क्याह
-**नहीति।** उक्तमेवान्वयव्यतिरेकाभ्यां द्रढयति **सर्वमेवेति।**
-इन्द्रायेत्यादिना शब्देन समर्पितो देवताविशेषः संप्रदानं कारकम्
-आदिशब्दाद् व्रीह्यादिकरणकारकं तद्विषयबुद्धिमत्कर्तास्मीत्यभिमानपूर्वकं
-मोक्षफलमस्येति फलाभिसंधिमच्च कर्म दृष्टमिति योजना। अन्वयमुक्त्वा
-व्यतिरेकमाह **नेत्यादिना।** उपमृदिता क्रियादिभेदविषया बुद्धिर्यस्य
-तत्कर्म तथा कर्तृत्वाभिमानपूर्वको मोक्षे फलमस्येति योऽभिसंधिस्तेन रहितं
-च न कर्म दृष्टमित्यन्वयः। तथापि ब्रह्मविदो भासमानकर्माभावे
-किमायातमित्याशङ्क्याह **इदमिति।** यदिदं ब्रह्मविदो दृश्यमानं कर्म
-तदहमस्मि ब्रह्मेति बुद्ध्या निराकृतकारकादिभेदविषयबुद्धिमदतश्च कर्मैव न
-भवति तत्त्वज्ञाने सति व्यापकं कारकादिव्यावर्तमानं व्याप्यं कर्मापि
-व्यावर्तयति तत्त्वविदः शरीरादिचेष्टाकर्माभावः कर्म
-व्यापकरहितत्वात्सुषुप्तचेष्टावदित्यर्थः। ज्ञानवतो दृश्यमानं
-कर्माकर्मैवेत्यत्र भगवदनुमतिमाह **तथाचेति।** ब्रह्मविदो दृष्टं कर्म
-नास्तीत्युक्तेऽपि तत्कारणानुपमर्दात्पुनर्भविष्यतीत्याशङ्क्याह **तथाच
-दर्शयन्निति।** अविद्वानिव विद्वानपि कर्मणि प्रवर्तमानो दृश्यते तथापि
-तस्य कर्माकर्मैवेत्यत्र दृष्टान्तमाह **दृष्टा चेति।** विद्वत्कर्मापि
-कर्मत्वाविशेषादितरकर्मवत्फलारम्भकमित्यपि शङ्का न युक्तेत्याह **तथेति।**
-इदं कर्मैव कर्तव्यमस्य च फलं भोक्तव्यमिति मतिस्तत्पूर्वकाण्यतत्पूर्वकाणि
-च कर्माणि तेषामवान्तरभेदसंग्रहार्थमादिपदम्। दार्ष्टान्तिकमाह **तथेति।**
-सप्तम्या विद्वत्प्रकरणं परामृष्टम्। षष्ठ्यौ समानाधिकरणे। उक्तेऽर्थे
-पूर्ववाक्यमनुकूलयति **अत इति।** ब्रह्मार्पणमन्त्रस्य
-स्वव्याख्यानमुक्त्वा स्वयूथ्यव्याख्यानमनुवदति **अत्रेति।**
-प्रसिद्धोद्देशेनाप्रसिद्धविधानस्य न्याय्यत्वादप्रसिद्धोद्देशेन
-प्रसिद्धविधानं कथमित्याशङ्क्याह **ब्रह्मैवेति।** किलेत्यस्मिन्व्याख्याने
-सिद्धान्तिनोऽसंप्रतिपत्तिं सूचयति। कर्तृकर्मकरणसंप्रदानाधिकरणरूपेण
-पञ्चविधेन ब्रह्मैव व्यवस्थितं कर्म
-करोतीत्यङ्गीकारात्तदप्रसिद्ध्यभावात्तदनुवादेनार्पणादिष्वविरुद्धस्तद्दृष्टिविधिरित्यर्थः।
-दृष्टिविधिपक्षे सिद्धान्ताद्विशेषं दर्शयति **तत्रेति।** अर्पणादिषु
-कर्तव्यां ब्रह्मबुद्धिं दृष्टान्ताभ्यां स्पष्टयति **यथेत्यादिना।**
-दृष्टिविधाने विधेयदृष्टेर्मानसक्रियात्वेन
-सम्यग्ज्ञानत्वाभावात्प्रकरणभङ्गः स्यादित्यभिप्रेत्य परिहरति
-**सत्यमेवमिति।** विधित्सितदृष्टिस्तुतिपरमेव प्रकरणं न
-ज्ञानस्तुतिपरमित्याशङ्क्य प्रकरणपर्यालोचनया ज्ञानस्तुतिरेवात्र
-प्रतिभातीति प्रतिपादयति **अत्र त्विति।** किञ्च ब्रह्मार्पणमन्त्रस्यापि
-सम्यग्ज्ञानस्तुतौ सामर्थ्यं प्रतिभातीत्याह **अत्र चेति।** नन्वर्पणादिषु
-ब्रह्मदृष्टिं कुर्वतामपि ब्रह्मविद्यैवात्र विवक्षितेति
-पक्षभेदासिद्धिरिति चेत्तत्राह **येत्विति।** यथा ब्रह्मदृष्ट्या
-नामादिकमुपास्यं तथार्पणादिषु ब्रह्मदृष्टिकरणे सत्यर्पणादिकमेव
-प्राधान्येन ज्ञेयमिति ब्रह्मविद्या यथोक्तेन वाक्येन विवक्षिता न
-स्यादित्यर्थः। किञ्च ब्रह्मैव तेन गन्तव्यमिति ब्रह्मप्राप्तिफलाभिधानादपि
-दृष्टिविधानमश्लिष्टमित्याह **नचेति।** नचार्पणाद्यालम्बना दृष्टिर्ब्रह्म
-प्रापयत्यप्रतीकालम्बनान्नयतीति न्यायविरोधादिति भावः। दृष्टिविधानेऽपि
-नियोगबलादेव स्वर्गवददृष्टो मोक्षो भविष्यतीत्याशङ्क्याह **विरुद्धं
-चेति।** ज्ञानादेव कैवल्यमुक्त्वा मार्गान्तरापवादिन्या श्रुत्या विरुद्धं
-मोक्षस्याविद्यानिवृत्तिलक्षणस्य दृष्टस्य नैयोगिकत्ववचनमित्यर्थः।
-दृष्टिनियोगान्मोक्षो भवतीत्येतत्प्रकरणविरुद्धं चेत्याह **प्रकृतेति।**
-तदेव प्रपञ्चयति **सम्यग्दर्शनं चेति।** अन्ते च सम्यग्दर्शनं प्रकृतमिति
-संबन्धः। तत्र हेतुः **तस्यैवेति।** सम्यग्ज्ञानेनोपक्रम्य
-तेनैवोपसंहारेऽपि मध्ये किंचिदन्यदुक्तमिति
-प्रकरणस्यातद्विषयत्वमित्याशङ्क्याह **श्रेयानिति।** प्रकरणे
-सम्यग्ज्ञानविषये सत्यनुपपन्नो दर्शनविधिरिति फलितमाह फलितमाह **तत्रेति।**
-ब्रह्मार्पणमन्त्रे परकीयव्याख्यानासंभवे स्वकीयव्याख्यानं
-व्यवस्थितमित्युपसंहरति **तस्मादिति।**
+॥4.24॥ नाभुक्तं क्षीयते कर्म इति स्मृतिमाश्रित्य शङ्कते **कस्मादिति।** समस्तस्य क्रियाकारकफलात्मकस्य द्वैतस्य ब्रह्ममात्रत्वेन बाधितत्वाद्ब्रह्मविदा ब्रह्ममात्रस्य कर्म प्रविलीयते सर्वमिति युक्तमित्याह **उच्यत इति।** ब्रह्मविदो ब्रह्मैव सर्वक्रियाकारकफलजातं द्वैतमित्यत्र हेतुत्वेनानन्तरश्लोकमवतारयति **यत इति।** अर्पणशब्दस्य करणाविषयत्वं दर्शयन्नर्पणं ब्रह्मेति पदद्वयपक्षे सामानाधिकरण्यं साधयति **येनेति।** यद्रजतं सा शुक्तिरितिवद्बाधायामिदं सामानाधिकरण्यमित्याह **तस्येति।** तत्र दृष्टान्तमाह **यथेति।** उक्तेऽर्थे पदद्वयमवतारयति **तद्वदुच्यत इति।** उक्तमेवार्थं स्पष्टयति यथा यदिति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरह्मवित् ऎन्द सादऩत्तिऩ् वायिलाग हविसै अक्ऩियिल् अर्प्पणिक्किऱाऩो अन्द सादऩत्तै पिरह्म रूबमागवे पार्क्किऱाऩ्। अवऩ् आत्मावैत् तविर वेऱु इल्लै ऎऩ्ऱु काण्गिऱाऩ्।
+
+ऎव्वाऱु सिप्पियिल् वॆळ्ळियिऩ् अबावत्तैक् काण्गिऱाऩो अदुबोल पिरह्ममे अर्प्पणमागुम् ऎऩ्बदु (प्रह्मार्प्पणम्) ऎऩ्ऱुम् पदत्ताल् सॊल्लप्पट्टदु। ऎव्वाऱु ऎऩिल् ऎदै वॆळ्ळि ऎऩ्ऱरूबत्तिल् पार्त्तोमो अदु सिप्पिये ऎऩ्ऱु तोऩ्ऱुदल् ऎऩ्ग। पिरह्मम्, अर्प्पणम् ऎऩ्बदु तऩित् तऩियाऩ पदङ्गळागुम्।
+
+</details>
+
+</details>
+
+  
+ब्रह्म अर्पणम् इति असमस् ते पदे।   
+यत् अर्पण-बुद्ध्या गृह्यते लोके तत् अस्य ब्रह्म-विदः ब्रह्मैव इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(The two words brahma and arpanam are not parts of a compound word, samasa.) The meaning is that, to a knower of Brahman, what is perceived in the world as ladle is Brahman Itself.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे ( सीपको जाननेवाला ) सीपमें चाँदीका अभाव देखता है ब्रह्म ही अर्पण है इस पदसे भी वही बात कही जाती है। अर्थात् जैसे यह समझता है कि जो चाँदीके रूपमें दीख रही है वह सीप ही है। ( वैसे ही ब्रह्मवेत्ता भी समझता है कि जो अर्पण दीखता है वह ब्रह्म ही है ) ब्रह्म और अर्पण यह दोनों पद अलगअलग हैं। अभिप्राय यह कि संसारमें जो अर्पण माने जाते हैं वे स्रुक् स्रुव आदि सब पदार्थ उस ब्रह्मवेत्ताकी दृष्टिमें ब्रह्म ही हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+समाससंख्यां व्यावर्तयति **ब्रह्मेति।** पदद्वयपक्षे विवक्षितमर्थं कथयति **यदर्पणेति।** ब्रह्महविरिति पदद्वयमवतार्य व्याचष्टे **ब्रह्मेत्यादिना।** यदर्पणबुद्ध्या गृह्यते तद्ब्रह्मविदो ब्रह्मैवेति यथोक्तं तथेहापीत्याह **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उलगत्तिल् ऎदु ऎल्लाम् अर्प्पण पुत्तियाल् किरहिक्कप् पडुगिऱदो अवै ऎल्लाम् अन्द पिरह्मत्तै अऱिन्दवऩुक्कु पिरह्ममे ऎऩ्बदु पॊरुळ्। (पिरह्मवित्तिऱ्कु)
+
+</details>
+
+</details>
+
+  
+**ब्रह्म हविः** तथा यत् हविर्-बुद्ध्या गृह्यमाणं तत् ब्रह्मैव अस्य।   
+तथा **ब्रह्माग्नौ** इति समस्तं पदम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Similarly, brahma-havih, the oblations is Brahman: To him, what is seen as oblations is nothing but Brahman. In the same way, brahma-agnau, (-this is a compound word-) in the fire of Brahman: The fire into which oblation is hutam, poured; brahmana, by Brahman, by the agent, is Brahman Itself.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वैसे ही जो वस्तु हविरूपसे मानी जाती है वह भी उसकी दृष्टिमें ब्रह्म ही होता है। ब्रह्माग्नौ यह पद समासयुक्त है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अस्येति षष्ठी ब्रह्मविदमधिकरोति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु हवि: ऎऩ्बदु पिरह्मबुत्तियाल् किरहिक्कप्पट्टदो अव्वाऱु हविर्बुत्तियाल् ऎदु किरहिक्कप्पडुगिऱदो अदुवुम् पिरह्ममे। ऎव्वाऱु अर्प्पणबुत्तियाल् किरहिक्कप्पट्टदु प्रह् ममो अव्वाऱु हविर्बुत्तियाल् किरहिक्कप्पडुवदुम् प्रह्ममे।
+
+अव्वाऱेबिरह्माक्ऩौ ऎऩ्बदु समस्तबदम्।(पिरह्म मागिऱ अक्ऩियिल्)
+
+</details>
+
+</details>
+
+  
+अग्निर् अपि ब्रह्मैव यत्र हूयते **ब्रह्मणा** कर्त्रा ब्रह्मैव कर्तेत्यर्थः।   
+यत् तेन हुतं हवन-क्रिया तत् ब्रह्मैव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The meaning is that Brahman Itself is the agent (of the offering). That he makes the offering-the act of offering-, that is also Brahman.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये यह अर्थ हुआ कि ब्रह्मरूप कर्ताद्वारा जिसमें हवन किया जाता है वह अग्नि भी ब्रह्म ही है और वह कर्ता भी ब्रह्म ही है और जो उसके द्वारा हवनरूप क्रिया की जाती है वह भी ब्रह्म ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पूर्ववदसमासमाशङ्क्य व्यावर्तयन्पदान्तरमवतार्य व्याकरोति **तथेति।** प्रागुक्तासमासवदिति व्यतिरेकः। तत्र विवक्षितमर्थमाह **अग्निरपीति।** ब्रह्मणेति पदस्याभिमतमर्थमाह **ब्रह्मणेति।** कर्त्रा हूयत इति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अक्ऩियुम् पिरह्ममे। ऎङ्गु पिरह्ममागिय कर्त्तावाल् हवऩम् सॆय्यप्पडुगिऱदो ऎऩ्ऱविडत्तिल् अक्ऩियुम् पिरह्ममे। हवऩत्तिऱ् कुरिय कर्त्तावुम् पिरह्ममे। ऎदु कर्दावाल् आगुदि सॆय्यप्पट्टदो अन्द कॊडुत्तल् ऎऩ्ऩुम् सॆयल् अदुवुम् पिरह्ममे।
+
+</details>
+
+</details>
+
+  
+यत् **तेन गन्तव्यं** फलं तद् अपि **ब्रह्मैव ब्रह्म-कर्म-समाधिना** ब्रह्मैव कर्म ब्रह्म-कर्म  
+तस्मिन् समाधिः यस्य सः ब्रह्म-कर्म-समाधिः  
+तेन ब्रह्म-कर्म-समाधिना ब्रह्मैव गन्तव्यम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And the result that is gantavyam, to be reached by him; that also is brahma eva, surely Brahman. Brahma-karma-samadhina, by him who has concentration on Brahman as the objective: Brahman Itself is the objective (karma); he who has concentration (samadhi) on That is brahma-karma-samdhih. The goal to be reached by him is Brahman alone.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उस ब्रह्मकर्ममें स्थित हुए पुरुषद्वारा प्राप्त करनेयोग्य जो फल है वह भी ब्रह्म ही है। अर्थात् ब्रह्मरूप कर्ममें जिसके चित्तका समाधान हो चुका है उस पुरुषद्वारा प्राप्त किये जानेयोग्य जो फल है वह भी ब्रह्म ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्ता ब्रह्मणः सकाशाद्व्यतिरिक्तो नास्तीत्येतदभिमतमित्याह **ब्रह्मैवेति।** हुतमित्यस्य विवक्षितमर्थमाह **यत्तेनेति।** ब्रह्मैव तेनेत्यादि भागं विभजते **ब्रह्मैवेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदऩाल् अडैयप्पडुम् पलमो अदुवुम् पिरह्ममे।
+
+पिरह्ममे कर्मम्, अदुवे अदिल्समादि ऎदऱ्को अदु पिरह्मगर्मसमादि, अन्द पिरह्म्म कर्म समादियिऩाल् पिरह्म्मत् तैये अडैय वेण्डुम्। प्रह्ममे कर्मम् अन्द प्रह्ममागिय कर्मत्तिल् ऒऩ्ऱुदल् ऎऩ्बदु पिरह्मगर्मसमादि, अदऩाल् अडैयप् पडुवदु प्रह्ममे।
+
+</details>
+
+</details>
+
+  
+एवं लोक-संग्रहं चिकीर्षुणापि क्रियमाणं कर्म परमार्थतः अकर्म ब्रह्म-बुद्ध्य्-उपमृदितत्वात्।   
+एवं सति निवृत्तकर्मणो ऽपि सर्व-कर्म-संन्यासिनः सम्यग्-दर्शन-स्तुत्य्-अर्थं यज्ञत्वसंपादनं ज्ञानस्य सुतराम् उपपद्यते  
+यत् अर्पणादि अधियज्ञे प्रसिद्धं तत् अस्य अध्यात्मं ब्रह्मैव परमार्थदर्शिन इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, even the action undertaken by one who desires to prevent mankind from going astray is in reality inaction, for it has been sublated by the realization of Brahman. This being so, in the case of the monk from whom aciton has dropped off, who has renounced all activity, viewing his Knowledge as a (kind of) sacrifice, too, becomes all the more justifiable from the point of view of praising full realization. That is, whatever is well known as ladle etc. in the context of a sacrifice, all that, in the context of the Self, is Brahman Itself to one who has realized the supreme Truth.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार लोकसंग्रह करना चाहनेवाले पुरुषद्वारा किये हुए कर्म भी ब्रह्मबुद्धिसे बाधित होनेके कारण अर्थात् फल उत्पन्न करनेकी शक्तिसे रहित कर दिये जानेके कारण वास्तवमें अकर्म ही हैं। ऐसा अर्थ मान लेनेपर कर्मोंको छोड़ देनेवाले कर्म संन्यासीके ज्ञानको भी यथार्थ ज्ञानकी स्तुतिके लिये यज्ञरूप समझना भली प्रकार बन सकता है अधियज्ञमें जो स्रुवादि वस्तुएँ प्रसिद्ध हैं वे सब इस यथार्थ ज्ञानी संन्यासीके ( सम्यक्ज्ञानरूप ) अध्यात्मयज्ञमें ब्रह्म ही हैं। उपर्युक्त अर्थ नहीं माननेसे वास्तवमें सब ही ब्रह्मरूप होनेके कारण केवल स्रुव आदिको ही विशेषतासे ब्रह्मरूप बतलाना व्यर्थ होगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ब्रह्म कर्मेत्याद्यवतार्य व्याकरोति **ब्रह्मेति।** कर्मत्वं ब्रह्मणो ज्ञेयत्वात्प्राप्यत्वाच्च प्रतिपत्तव्यम्। एवं ब्रह्मार्पणमन्त्रस्याक्षरार्थमुक्त्वा तात्पर्यार्थमाह **एवमिति।** निवृत्तकर्माणं संन्यासिनं प्रति कथमस्य मन्त्रस्य प्रवृत्तिरित्याशङ्क्याह **निवृत्तेति।** यथा बाह्ययज्ञानुष्ठानासमर्थस्याज्ञस्य संकल्पात्मकयज्ञो दृष्टस्तथा ज्ञानस्य यज्ञत्वसंपादनं स्तुत्यर्थं सुतरामुपपद्यते तेन स्तुतिलाभात्कल्पनायाः स्वाधीनत्वाद्वेत्यर्थः। ज्ञानस्य यज्ञत्वसंपादनमभिनयति **यदर्पणादीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु लोग नऩ्मैयिऩ् पॊरुट्टु इच्चै उडैयवर्गळाल् सॆय्यप्पडुम् कर्मम् पिरह्म्म पुत्ति पावत्ताल् पलत्तै उण्डुबण्णुम् सत्तियऱ्ऱदाल् उण्मैयिल् अदु अगर्ममे।
+
+इव्वाऱु इरुक्कैयिल् ऎल्लागर्मङ्गळैयुम् तियागम् सॆय्द कर्मसन्नियासियिऩ् यदार्त्त ञऩत्तै पुगऴ्वदिऩ् पॊरुट्टु ञाऩत्तिले यक्ञत्तै एऱ्ऱिक्कूऱुदल् पॊरुन्दुम्, अदियक्ञत्तिल् हविस्सै अर्बणिप्पदऱ्काऩ करुवि मुदलियवैगळ् ऎवैयो अवैगळ् परमार्त्तदरिसिक्कु तऩ् आत्मावाऩ पिरह्ममेदाऩ्।
+
+</details>
+
+</details>
+
+  
+अन्यथा सर्वस्य ब्रह्मत्वे अर्पणादीनाम् एव विशेषतो ब्रह्मत्वाभिधानम् अनर्थकं स्यात्।   
+तस्मात् ब्रह्मैव इदं सर्वम् इति अभिजानतः विदुषः कर्माभावः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+If not so, then, since all in Brahman, it would have been uselesss to specifically mention ladle etc. as Brahman. Therefore, all actions cease to exist for the man of realization who knows that Brahman Itself is all this.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां यह सब कुछ ब्रह्म ही है इस प्रकार समझनेवाले ज्ञानीके लिये वास्तवमें सब कर्मोंका अभाव ही हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+केन प्रमाणेनात्र यज्ञत्वसंपादनमवगतमित्याशङ्क्य अर्पणादीनां विशेषतो ब्रह्मत्वाभिधानानुपपत्त्येत्याह **अन्यथेति।** ज्ञानस्य यज्ञत्वे संपादिते फलितमाह **तस्मादिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेले कूऱप्पट्टवाऱु ऎडुत्तुक्कॊळ्ळविल्लै ऎऩिल् उण्मैयिल् ऎल्लाम् पिरह्म रूबमाय् इरुक्किऩ्ऱबोदिलुम् अर्प्पणादिगळुक्कु मट्टुम् पिरह्ममाग विसेषित्तुक् कूऱुवदु वियर्त्तमागुम्। (पयऩिल्लाददागुम्)
+
+आगैयाल् इवै ऎल्लाम् पिरह्ममे ऎऩ्ऱु अऱिन्द ञाऩिक्कु उण्मैयिल् ऎल्लाक् कर्मङ्गळुम् अबावमाय् इरुक्किऱदु।
+
+</details>
+
+</details>
+
+  
+कारक-बुद्ध्य्-अभावाच् च।   
+न हि कारक-बुद्धि-रहितं यज्ञाख्यं कर्म दृष्टम्।   
+सर्वम् एव अग्निहोत्रादिकं कर्म शब्द-समर्पित-देवता-विशेष-संप्रदानादि-कारक-बुद्धिमत् कर्त्रभिमान-फलाभिसंधिमच्च  
+दृष्टम् न उपमृदित-क्रिया-कारक-फल-भेद-बुद्धिमत् कर्तृत्वाभिमान-फलाभिसंधि-रहितं वा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And this follows also from the absence (in him) of the idea of accessories. \[See note on p.211.-Tr.\] For the act called 'sacarifice' is not seen to exist without being in association with the idea of accessories. All such acts as Agnihotra etc. are associated with the ideas of such accessories as making an offering etc. to the particular gods who are revealed in the scriptures, and with the idea of agentship as also desire for results. But they are not found bereft of the ideas of such distinctions as exist among action, accessories and results, or unassociated with the ideas of agentship hankering for results.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा उसके अन्तःकरणमें ( क्रिया फल आदि ) कारकसम्बन्धी भेदबुद्धिका अभाव होनेके कारण भी यही सिद्ध होता है क्योंकि कोई भी यज्ञ नामक कर्म कारकसम्बन्धी भेदबुद्धिसे रहित नहीं देखा गया। अभिप्राय यह है कि अग्निहोत्रादि सभी कर्म ( इन्द्राय वरुणाय आदि ) शब्दोंद्वारा हवि आदि द्रव्य जिनके अर्पण किये जाते हैं उन देवताविशेषरूप सम्प्रदान आदि कारकबुद्धिवाले तथा कर्तापनके अभिमानसे और फलकी इच्छासे युक्त देखे गये हैं। जिसमेंसे क्रिया कारक और फलसम्बन्धी भेदबुद्धि नष्ट हो गयी हो तथा जो कर्तापनके अभिमानसे और फलकी इच्छासे रहित हो ऐसा यज्ञ नहीं देखा गया।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मैवेदं सर्वमित्यात्मव्यतिरेकेण सर्वस्यावस्तुत्वं प्रतिपाद्यमानस्य कर्माभावे हेत्वन्तरमाह **कारकेति।** कारकबुद्धेस्तेष्वभिमानस्याभावेऽपि किमिति कर्म न स्यादित्याशङ्क्याह **नहीति।** उक्तमेवान्वयव्यतिरेकाभ्यां द्रढयति **सर्वमेवेति।** इन्द्रायेत्यादिना शब्देन समर्पितो देवताविशेषः संप्रदानं कारकम् आदिशब्दाद् व्रीह्यादिकरणकारकं तद्विषयबुद्धिमत्कर्तास्मीत्यभिमानपूर्वकं मोक्षफलमस्येति फलाभिसंधिमच्च कर्म दृष्टमिति योजना। अन्वयमुक्त्वा व्यतिरेकमाह **नेत्यादिना।** उपमृदिता क्रियादिभेदविषया बुद्धिर्यस्य तत्कर्म तथा कर्तृत्वाभिमानपूर्वको मोक्षे फलमस्येति योऽभिसंधिस्तेन रहितं च न कर्म दृष्टमित्यन्वयः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कारग पुत्तियिल्लै। (अवऩुडैय अन्दक्करणत्तिल् सॆय्बवऩ्, सॆय्गै मुदलिय पेद पुत्ति इल्लाददिऩाल् अदु सात्तियमागिऱदु) कारग पुत्तियिल्लामल् यक्ञम् ऎऩप्पडुम् कर्मम् ऎङ्गुम् काणप्पडविल्लै।
+
+ऎल्ला अक्किऩिहोत्तिरादि कर्मङ्गळुम् इन्दिरऩिऩ् पॊरुट्टु, तिरवियङ्गळ् अन्द अन्द तेवदैगळुक्कु विसेषमाग अर्प्पणिक्किऱेऩ् ऎऩ्ऱ सम्बिरदाऩ कारग पुत्ति उडैयवऩागवुम् अव्वाऱेनाऩ् कर्त्ता ऎऩ्ऱ अबिमाऩमुडैयवऩागवुम्, मेलुम् पलत्तिल् इच्चै उडैयवऩागवुम् काणप्पडुगिऱाऩ्।
+
+किरिया, कारगम् मेलुम् पलम् आगिय पेद पुत्ति नष्ट्टमडैन् दालुम् अव्वाऱेनाऩ् कर्त्ता ऎऩ्ऱअबिमाऩमुम्, पलत्तिल् इच्चै आसै (इच्चै) इल्लाद ऒरु कर्ममुम् (यक्ञमुम्) काणप्पडविल्लै।
+
+</details>
+
+</details>
+
+  
+इदं तु ब्रह्म-बुद्ध्युपमृदितार्पणादि-कारक-क्रिया-फल–भेद-बुद्धि कर्म।   
+अतः अकर्मैव तत्।   
+तथा च दर्शितम् कर्मण्य-कर्म यः पश्येत् कर्मण्य् अभिप्रवृत्तो ऽपि नैव किंचित्करोति सः गुणा गुणेषु वर्तन्ते  
+नैव किंचित्करोमीति युक्तो मन्येत तत्त्व-वित् इत्य्-आदिभिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This (apparent) (activity of the man of Knowledge), however, stands dissociated from the ideas of differences among the accessories like ladle etc., actions and results, which get destroyed by the Knowledge of Brahman. Hence, it is inaction to be sure. And thus has it been shown in, 'He who finds inaction in action' (18), 'he really does not do anything even though engaged in action' (20), 'the organs act on the objects of the organs' (3.28), 'Remaining absorbed in the Self, the knower of Reality should think, "I certainly do not do anything"' (5.8), etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु यह उपर्युक्त कर्म तो ऐसा है कि जिसमें सर्वत्र ब्रह्मबुद्धि हो जानेके कारण अर्पणादि कारक क्रिया और फलसम्बन्धी भेदबुद्धि नष्ट हो गयी है। इसलिये यह अकर्म ही है। यही बात कर्मण्यकर्म यः पश्येत् कर्मण्यभिप्रवृत्तोऽपि नैव किंचित्करोति सः गुणा गुणेषु वर्तन्ते नैव किंचित्करोमीति युक्तो मन्येत तत्त्ववित् इत्यादि श्लोकोंद्वारा भी दिखलायी गयी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि ब्रह्मविदो भासमानकर्माभावे किमायातमित्याशङ्क्याह **इदमिति।** यदिदं ब्रह्मविदो दृश्यमानं कर्म तदहमस्मि ब्रह्मेति बुद्ध्या निराकृतकारकादिभेदविषयबुद्धिमदतश्च कर्मैव न भवति तत्त्वज्ञाने सति व्यापकं कारकादिव्यावर्तमानं व्याप्यं कर्मापि व्यावर्तयति तत्त्वविदः शरीरादिचेष्टाकर्माभावः कर्म व्यापकरहितत्वात्सुषुप्तचेष्टावदित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदुवो (इन्द ञाऩ यक्ञमो) (हविस्सै) अर्प्पणम् सॆय्युम् करुवि मुदलाऩ कारगम्, किरिया, पलम् ऎऩप्पडुम् पेदबुत्ति याऩदु ऎल्लाम् पिरह्ममे ऎऩ्ऱबुत्तियिऩाल् अऴिन्दु पोगिऱदु। आगैयाल् अदु अगर्ममे।
+
+अव्वाऱे कर्मण्यगर्म य: पच्येत्, कर्मण्यबि प्रव्रुत्तोबि नैव किञ्जित् करोदि स:, कुणा कुणेषु वर्दन्दे, नैव किञ्जित् करोमीदि युक्तो मऩ्येद तत्तुववित् मुदलिय स्लोगङ्गळिल् काट्टप्पट्टुळ्ळदु।
+
+</details>
+
+</details>
+
+  
+तथा च दर्शयन् तत्र तत्र क्रिया-कारक-फल-भेद-बुद्ध्य्-उपमर्दं करोति।   
+दृष्टा च काम्याग्निहोत्रादौ कामोपमर्देन काम्याग्निहोत्रादि-हानिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+While pointing out thus, the Lord demolishes in various places the ideas of differences among actions, accessories and results. And it is also seen in the case of rites such as Agnihotra undertaken for results (kamya), that the Agnihotra etc. cease to be (kamya) rites undertaken for selfish motives when the desire for their results is destroyed. Similarly, it is seen that actions done intentionally and unintentionally yeild different results.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+और इसी प्रकार दिखलाते हुए भगवान् जगहजगह क्रिया कारक और फलसम्बन्धी भेदबुद्धिका निषेध कर रहे हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानवतो दृश्यमानं कर्माकर्मैवेत्यत्र भगवदनुमतिमाह **तथाचेति।** ब्रह्मविदो दृष्टं कर्म नास्तीत्युक्तेऽपि तत्कारणानुपमर्दात्पुनर्भविष्यतीत्याशङ्क्याह **तथाच दर्शयन्निति।** अविद्वानिव विद्वानपि कर्मणि प्रवर्तमानो दृश्यते तथापि तस्य कर्माकर्मैवेत्यत्र दृष्टान्तमाह **दृष्टा चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेअङ्गु अङ्गु ऎडुत्तुक्काट्टि किरिया, कारग पलबेदबुत्तियै निषेदम् सॆय्गिऱार्।
+
+कामऩैयिऩाल् सॆय्यप्पडुम् अक्ऩिहोत्रादिगळिल् कामत्तै विट्टॊऴित्तलाल् अक्ऩि होत्रादिगळ् सगामऩै (कामत्तुडऩ्) कूडियदु आगादु।
+
+</details>
+
+</details>
+
+  
+तथा मति-पूर्वकामतिपूर्वकादीनां कर्मणां  
+कार्य-विशेषस्य आरम्भकत्वं दृष्टम्।   
+तथा इहापि ब्रह्म-बुद्ध्युपमृदितार्पणादि-कारक-क्रिया-फल–भेद-बुद्धेः बाह्य-चेष्टा-मात्रेण कर्मापि विदुषः अकर्म संपद्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So, here as well, in the case of one who has his ideas of distinctions among accessories like ladle etc., actions and results eliminated by the knowledge of Brahman, even activites which are merely external movements amount to inaction.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+देखा भी गया है कि सकाम अग्निहोत्रादिमें कामना न रहनेपर वे सकाम अग्निहोत्रादि नहीं रहते। ( उनकी सकामता नष्ट हो जाती है। ) तथा यह भी देखा गया है कि जानबूझकर किये हुए और अनजानमें किये हुए कर्म भिन्नभिन्न कार्योंके आरम्भक होते हैं अर्थात् उनका फल अलगअलग होता है। वैसे ही यहाँ भी जिस पुरुषकी सर्वत्र ब्रह्मबुद्धि हो जानेसे ( स्रुव हवि आदिमें ) क्रिया कारक और फलसम्बन्धी भेदबुद्धि नष्ट हो गयी है उस ज्ञानी पुरुषके बाह्य चेष्टामात्रसे होनेवाले कर्म भी अकर्म हो जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विद्वत्कर्मापि कर्मत्वाविशेषादितरकर्मवत्फलारम्भकमित्यपि शङ्का न युक्तेत्याह **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेबुत्ति पूर्वमागवो अबुत्ति पूर्वमागवो सॆय्यप् पडुम् कर्मङ्गळिऩाल् वॆव्वेऱु कारियङ्गळ् आरम्बम् आगिऱदु। अदावदु अवऱ्ऱिऩ् पलऩ्गळ् वॆव्वेऱागुम्।
+
+अव्वाऱे इङ्गुम् ऎन्द पुरुषऩुक्कु ऎङ्गुम् पिरह्म्म पुत्ति उण्डाऩदिऩाल् (हविस् मुदलियवैगळिल्) किरिया, कारग, पलम् मुदलिय पेदबुत्ति नष्ट्टमायिऱ्ऱो अन्द ञाऩियिऩ् पाहिय (वॆळिच्) चॆयल्गळागिय कर्मङ्गळ् अगर्ममेयागुम्। आगैयाल् ऎल्ला पलत्तुडऩ् (कर्मङ्गळ्) लीऩमाय् विट्टदु ऎऩ्ऱु। (करैन्दु विट्टदॆऩ्ऱु)
+
+</details>
+
+</details>
+
+  
+अतः उक्तम् समग्रं प्रविलीयते इति॥   
+अत्र केचिद् आहुः यत् ब्रह्म तत् अर्पणादीनि ब्रह्मैव किल अर्पणादिना पञ्चविधेन कारकात्मना व्यवस्थितं सत् तद् एव कर्म करोति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence it was said, 'gets totally destroyed.' Here some say: That which is Brahman is the ladle etc. It is surely Brahman Itself which exists in the five forms \[Asscessories that can be indicated by the five grammatical case-ending, viz Nominative, Objective, Instrumental, Dative and Locative. (As for instance, the sacrificer, oblation, ladle, sacrificial fire, and Brahman.-Tr.) of accessories such as the ladle etc. and it is Itself which undertakes actions.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये कहा है कि उसके फलसहित कर्म विलीन हो जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इदं कर्मैव कर्तव्यमस्य च फलं भोक्तव्यमिति मतिस्तत्पूर्वकाण्यतत्पूर्वकाणि च कर्माणि तेषामवान्तरभेदसंग्रहार्थमादिपदम्। दार्ष्टान्तिकमाह **तथेति।** सप्तम्या विद्वत्प्रकरणं परामृष्टम्। षष्ठ्यौ समानाधिकरणे। उक्तेऽर्थे पूर्ववाक्यमनुकूलयति **अत इति।** ब्रह्मार्पणमन्त्रस्य स्वव्याख्यानमुक्त्वा स्वयूथ्यव्याख्यानमनुवदति **अत्रेति।** प्रसिद्धोद्देशेनाप्रसिद्धविधानस्य न्याय्यत्वादप्रसिद्धोद्देशेन प्रसिद्धविधानं कथमित्याशङ्क्याह **ब्रह्मैवेति।** किलेत्यस्मिन्व्याख्याने सिद्धान्तिनोऽसंप्रतिपत्तिं सूचयति। कर्तृकर्मकरणसंप्रदानाधिकरणरूपेण पञ्चविधेन ब्रह्मैव व्यवस्थितं कर्म करोतीत्यङ्गीकारात्तदप्रसिद्ध्यभावात्तदनुवादेनार्पणादिष्वविरुद्धस्तद्दृष्टिविधिरित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द विषयत्तिल् वेऱु सिलर् कूऱुवर्। ऎदु पिरह्ममो अदु अर्प्पणत्तिऱ्कुरिय करुवि मुदलियवऩवाम्। प्रह्मम्दाऩ् अल्लवा अर्प्पणिक्कुम् करुवि मुदलाऩ ऐन्दु विदमाऩ कारगङ्गळाग इरुन्दु कॊण्डु अदुवे कर्मङ्गळैच् चॆय्गिऱदु ऎऩक् कूऱुवर्। मुऩ्बु कूऱप्पट्ट यक्ञादिगळिल् (कर्मङ्गळिल्) अर्प्पणिक्कुम् करुवि मुदलिय पुत्ति नीक्कप्पडुवदिल्लै। आऩाल् अदिल् पिरह्म पुत्तियाऩदु स्ताबिक्कप् पडुगिऱदु। ऎव्वाऱु ऎऩिल् विक्किरगङ्गळिल् विष्णु मुदलिय तेवदादि पुत्ति पोलवुम्, अव्वाऱे नामङ्गळिल् पिरह्म्म पुत्ति पोलवुम् ऎऩ्ऱु अऱिन्दु कॊळ्ळवेण्डुम्।
+
+</details>
+
+</details>
+
+  
+तत्र न अर्पणादि-बुद्धिः निवर्त्यते किं तु अर्पणादिषु ब्रह्म-बुद्धिः आधीयते यथा प्रतिमादौ  
+विष्ण्व्-आदि-बुद्धिः यथा वा नाम् आदौ ब्रह्म-बुद्धिर् इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+There the ideas of ladle etc. are not eradicated, but the idea of Brahman is attributed to the ladle etc. as one does the ideas of Visnu etc. to images etc., or as one does the idea of Brahman ot name etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस विषयमें कोईकोई टीकाकार कहते हैं कि जो ब्रह्म है वही स्रुव आदि है अर्थात् ब्रह्म ही स्रुव आदि पाँच प्रकारके कारकोंके रूपमें स्थित है और वही कर्म किया करता है ( उनके सिद्धान्तानुसार ) उपर्युक्त यज्ञमें स्रुव आदि बुद्धि निवृत्त नहीं की जाती किंतु स्रुव आदिमें ब्रह्मबुद्धि स्थापित की जाती है जैसे कि मूर्ति आदिमें विष्णु आदि देवबुद्धि या नाम आदिमें ब्रह्मबुद्धि की जाती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्टिविधिपक्षे सिद्धान्ताद्विशेषं दर्शयति **तत्रेति।** अर्पणादिषु कर्तव्यां ब्रह्मबुद्धिं दृष्टान्ताभ्यां स्पष्टयति **यथेत्यादिना।**
+
+</details>
+
+</details>
+
+  
+  
+सत्यम् एवम् अपि स्यात् यदि ज्ञानयज्ञस्तुत्य्-अर्थं प्रकरणं न स्यात्।   
+अत्र तु सम्यग्-दर्शनं ज्ञान-यज्ञ-शब्दितम् अनेकान् यज्ञ-शब्दितान् क्रियाविशेषान् उपन्यस्य श्रेयान् द्रव्यमयाद्य्-अज्ञात् ज्ञान-यज्ञः (गीता 4.33) इति ज्ञानं स्तौति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: True, this could have been so as well if the context were not meant for the praise of jnanayajna (Knowledge considered as a sacrifice). Here, however, after presenting full realization as expressed by the word jnana-yajna, and the varieties of rites as referred to by the word yajna (sacrifice), Knowledge has been praised by the Lord in, 'Jnana-yajna (Knowledge considered as a sacrifice) is greater than sacrifices reiring materials' (33).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ठीक है यदि यह प्रकरण ज्ञानयज्ञकी स्तुतिके लिये न होता तो यह अर्थ भी हो सकता था। परंतु इस प्रकरणमें तो यज्ञ नामसे कहे जानेवाले अलगअलग बहुतसे क्रियाभेदोंको कहकर फिर द्रव्यमय यज्ञकी अपेक्षा ज्ञानयज्ञ कल्याणकर है इस कथनद्वारा ज्ञानयज्ञ शब्दसे कथित सम्यक् दर्शनकी स्तुति करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्टिविधाने विधेयदृष्टेर्मानसक्रियात्वेन सम्यग्ज्ञानत्वाभावात्प्रकरणभङ्गः स्यादित्यभिप्रेत्य परिहरति **सत्यमेवमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उण्मैदाऩ्, ऎन्द पिरगरणमाऩदु ञाऩयक्ञत्तैप् पुगऴ्वदऱ्काग इल्लैयो अप्पॊऴुदु इप्पडियुम् इरुक्कलाम्।
+
+आऩाल् इन्दप् पिरगरणत्तिल् यक्ञम् ऎऩ्ऱु सॊल्लप्पट्ट अनेग किरिया विषेसङ्गळैक् कूऱि तिरवियमय यक्ञत्तैक् काट्टिलुम् ञाऩयक्ञम् मेलाऩदु ऎऩ्ऱु कूऱुवदऩ् वायिलाग ञाऩयक्ञम् ऎऩ्ऱसप्तत्तिऩाल् सॊल्लप्पट्ट सम्यक् तर्सऩत्तै स्तुदि सॆय्गिऱार् (पुगऴ्गिऱार्)
+
+</details>
+
+</details>
+
+  
+अत्र च समर्थम् इदं वचनम् ब्रह्मार्पणम् इत्यादि ज्ञानस्य यज्ञत्व-संपादने अन्यथा सर्वस्य ब्रह्मत्वे  
+अर्पणादीनाम् एव विशेषतो ब्रह्मत्वाभिधानमनर्थकं स्यात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And in the present context, this statement, 'the ladle is Brahman' etc., is capable of presenting Knowledge as a sacrifice; otherwise, since Brahman is everything, it will be purposeless to speak specially only of ladle etc. as Brahman.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा इस प्रकरणमें जो ब्रह्मार्पणम् इत्यादि वचन है यह ज्ञानको यज्ञरूपसे सम्पादन करनेमें समर्थ भी है नहीं तो वास्तवमें सब कुछ ब्रह्मरूप होनेके कारण केवल अर्पण ( स्रुव ) आदिको ही अलग करके ब्रह्मरूपसे विधान करना व्यर्थ होगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विधित्सितदृष्टिस्तुतिपरमेव प्रकरणं न ज्ञानस्तुतिपरमित्याशङ्क्य प्रकरणपर्यालोचनया ज्ञानस्तुतिरेवात्र प्रतिभातीति प्रतिपादयति **अत्र त्विति।** किञ्च ब्रह्मार्पणमन्त्रस्यापि सम्यग्ज्ञानस्तुतौ सामर्थ्यं प्रतिभातीत्याह **अत्र चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेइन्दप् पिरगरणत्तिल् प्रह्म्मार्प्पणम् मुदलिय वसऩङ्गळ् इरुक्किऱदो, अदु ञाऩत्तै यक्ञरूबमाग कल्बित्तुक् कूऱुवदिले करुत्तुडैयदु। अव्वाऱु इल्लैयॆऩिल् ऎल्लाम् पिरह्म्ममाय् इरुक्क अर्प्पणादिगळुक्कु मात्तिरम् पिरम्मत्तु वत्तै विसेषित्तुक् कूऱुदल् वियर्त्तमागुम्।
+
+</details>
+
+</details>
+
+  
+ये तु अर्पणादिषु प्रतिमायां विष्णु-दृष्टि-वत् ब्रह्म-दृष्टिः क्षिप्यते नामादिष्विव चेति ब्रुवते  
+न तेषां ब्रह्म-विद्या उक्ता इह विवक्षिता स्यात् अर्पणादि-विषयत्वात् ज्ञानस्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But those who maintain that one has to superimpose the idea of Brahman on the ladle etc., like superimposing the idea of Visnu and others on images etc. and of Brahman on name etc., for them the knowledge of Brahma stated (in the verse) cannot be the intended subject-matter dealt with here, because according to them ladle etc. are the (primary) objects of knowledge (in the context of the present verse).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो ऐसा कहते हैं कि यहाँ मूर्तिमें विष्णु आदिकी दृष्टिके सदृश या नामादिमें ब्रह्मबुद्धिकी भाँति अर्पण ( स्रुव ) आदि यज्ञकी सामग्रीमें ब्रह्मबुद्धि स्थापन करायी गयी है उनकी दृष्टिसे सम्भवतः इस प्रकरणमें ब्रह्मविद्या नहीं कही गयी है क्योंकि ( उनके मतानुसार ) ज्ञानका विषय स्रुव आदि यज्ञकी सामग्री ही है ब्रह्म नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नन्वर्पणादिषु ब्रह्मदृष्टिं कुर्वतामपि ब्रह्मविद्यैवात्र विवक्षितेति पक्षभेदासिद्धिरिति चेत्तत्राह **येत्विति।** यथा ब्रह्मदृष्ट्या नामादिकमुपास्यं तथार्पणादिषु ब्रह्मदृष्टिकरणे सत्यर्पणादिकमेव प्राधान्येन ज्ञेयमिति ब्रह्मविद्या यथोक्तेन वाक्येन विवक्षिता न स्यादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् अर्प्पणादिगळै विक्रहङ्गळिल् विष्णु मुदलिय तिरुष्ट्टियैप् पोलुम् अव्वाऱेनामादिगळिल् पिरह्म्म तिरुष्ट्टिवैप्पदुबोल् अर्प्पणादिगळाऩ यक्ञत्तिऩुडैय सामक्रियैगळिल् पिरह्म्म पुत्तियै वैक्किऱार्गळो अवर्गळुडैय करुत्तुप्पडि कूऱ विरुम्बियदु पिरह्म्म वित्तैयल्ल। एऩॆऩिल् अवर्गळ् मदप्पडि ञाऩत्तिऩुडैय विषयम् अर्प्पणादि यक्ञ सामक्किरिय विषयमागुम्। पिरह्मत्तैप् पऱ्ऱिय विषयमल्ल।
+
+</details>
+
+</details>
+
+  
+न च दृष्टि-संपादन-ज्ञानेन मोक्ष-फलं प्राप्यते।   
+ब्रह्मैव तेन गन्तव्यम् इति चोच्यते।   
+विरुद्धं च सम्यग्-दर्शनम् अन्तरेण मोक्ष-फलं प्राप्यते इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, knowledge in the form of superimposition of an idea cannot lead to Liberation as its result; and what is said here is, 'Brahman alone in to be realized by him'. Also, it is inconsistent to maintain that the result of Liberation can be achieved without full realization.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार केवल ब्रह्मदृष्टि सम्पादनरूप ज्ञानसे मोक्षरूप फल नहीं मिल सकता और यहाँ ( स्पष्ट ही ) यह कहा है कि उसके द्वारा प्राप्त किया जानेवाला फल ब्रह्म ही है फिर बिना यथार्थ ज्ञानके मोक्षरूप फल मिलता है यह कहना सर्वथा विपरीत है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किञ्च ब्रह्मैव तेन गन्तव्यमिति ब्रह्मप्राप्तिफलाभिधानादपि दृष्टिविधानमश्लिष्टमित्याह **नचेति।** नचार्पणाद्यालम्बना दृष्टिर्ब्रह्म प्रापयत्यप्रतीकालम्बनान्नयतीति न्यायविरोधादिति भावः। दृष्टिविधानेऽपि नियोगबलादेव स्वर्गवददृष्टो मोक्षो भविष्यतीत्याशङ्क्याह **विरुद्धं चेति।** ज्ञानादेव कैवल्यमुक्त्वा मार्गान्तरापवादिन्या श्रुत्या विरुद्धं मोक्षस्याविद्यानिवृत्तिलक्षणस्य दृष्टस्य नैयोगिकत्ववचनमित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द पिरगारम् पिरह्म्मदिरुष्ट्टि एऱ्पडुवदऱ्कु हेदुवागि ञाऩत्ताल् मोक्ष रूबमाऩ पलऩाऩदु किडैक्कादु। मेलुम् सम्यक् तर्सऩत्तै (यदार्त्त ञाऩत्तै) तविर मऱ्ऱञाऩत्ताल् मोक्ष पलम् किडैक्कुम् ऎऩ्ऱु कूऱुवदु ऎन्द विदत्तिलुम् विरोदमे।
+
+</details>
+
+</details>
+
+  
+प्रकृत-विरोधश् च सम्यग्-दर्शनं च प्रकृतम् कर्मण्य-कर्म यः पश्येत् इत्य्-अत्र  
+अन्ते च सम्यग्-दर्शनम् तस्यैव उपसंहारात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And it goes against the context-the context being of full realization. This is supported by the fact that (the subject of ) full realization is introduced in the verse, 'He who finds inaction in action,' and at the end (of this chapter) the conclusion pertains to that very subject-matter.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके सिवा ( ऐसा मान लेनेसे ) प्रकरणमें भी विरोध आता है। अभिप्राय यह है कि जो कर्ममें अकर्म देखता है इस प्रकार यहाँ आरम्भमें सम्यक् ज्ञानका ही प्रकरण है तथा उसीमें उपसंहार होनेके कारण अन्तमें भी यथार्थ ज्ञानका ही प्रकरण है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्टिनियोगान्मोक्षो भवतीत्येतत्प्रकरणविरुद्धं चेत्याह **प्रकृतेति।** तदेव प्रपञ्चयति **सम्यग्दर्शनं चेति।** अन्ते च सम्यग्दर्शनं प्रकृतमिति संबन्धः। तत्र हेतुः **तस्यैवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(इव्वाऱु ऎडुत्तुक्कॊण्डाल्) इन्दप् पिरगरणत्तिल् विरोदम् उण्डागुम्। (इदऩ् अबिप्पिरायम् ऎऩ्ऩवॆऩिल्) पिरगरणत्तिऩ् आरम्बत्तिल् कर्मण्यगर्म य: पच्येत् ऎऩ्ऱु सम्यक् तर्सऩत्तै (सम्यक् ञाऩत्तै) पऱ्ऱि उळ्ळदाल् अव्वाऱे मुडिय वेण्डिय कारणत्तिऩाल् सम्यक् तर्सऩ विषयमे इन्द पिरगरणत्तिऩ् मुडिवागुम्।
+
+</details>
+
+</details>
+
+  
+श्रेयान् द्रव्यमयाद्य्-अज्ञात् ज्ञान-यज्ञः ज्ञानं लब्ध्वा परां शान्तिम् इत्य्-आदिना सम्यग्-दर्शन-स्तुतिम् एव कुर्वन् उपक्षीणः अध्यायः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The chapter comes to a close by eulozing full realization itself in, 'Jnana-yajna (Knowledge considered as a sacrifice) is greater than sacrifices reiring materials', 'Achieving Knowledge, one…attains supreme Peace,' (39) etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि द्रव्यमय यज्ञकी अपेक्षा ज्ञानयज्ञ श्रेष्ठतर है ज्ञानको पाकर परम शान्तिको तुरंत ही प्राप्त हो जाता है इत्यादि वचनोंसे यथार्थ ज्ञानकी स्तुति करते हुए ही यह अध्याय समाप्त हुआ है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सम्यग्ज्ञानेनोपक्रम्य तेनैवोपसंहारेऽपि मध्ये किंचिदन्यदुक्तमिति प्रकरणस्यातद्विषयत्वमित्याशङ्क्याह **श्रेयानिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+च्रेयाऩ्दिरव्य मयात्यक्ञात् ञाऩयक्ञ: ञाऩम् लप्त्वा पराम् सान्दिम् मुदलियवैगळाल् सम्यक् तर्सऩत्तै स्तुदि सॆय्दु इन्द अत्तियायम् मुडिगिऱदु।
+
+</details>
+
+</details>
+
+  
+तत्र अकस्मात् अर्पणादौ ब्रह्म-दृष्टिः अप्रकरणे प्रतिमायाम् इव  
+विष्णु-दृष्टिः उच्यते इति अनुपपन्नम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That being so, it is unjustifiable to suddenly say out of context that one has to superimpose the idea of Brahman on the ladle etc. like the superimposition of the idea of Visnu on images.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर बिना प्रकरण अकस्मात् मूर्तिमें विष्णुदृष्टिकी भाँति स्रुव आदिमें ब्रह्मदृष्टिका विधान बतलाना उपयुक्त नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रकरणे सम्यग्ज्ञानविषये सत्यनुपपन्नो दर्शनविधिरिति फलितमाह फलितमाह **तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुक्कैयिल् विक्रहत्तिल् विष्णुवैप् पार्प्पदु पोल् अर्प्पणादिगळिल् पिरह्म्मत्तैप् पार्त्तल् पॊरुत्त मिल्लाद इडत्तिल् कारणम् एदुमिऩ्ऱि कूऱुदल् पॊरुन्दादु।
+
+</details>
+
+</details>
+
+  
+तस्मात् यथा-व्याख्यातार्थ एव अयं श्लोकः॥   
+तत्र अधुना सम्यग्-दर्शनस्य यज्ञत्वं संपाद्य  
+तत्-स्तुत्य्-अर्थम् अन्ये ऽपि यज्ञा उपक्षिप्यन्ते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore this verse bears the meaing just as it has been already explained. As to that, after having presented Knowledge as a sacrifice, other sacrifices also are being mentioned now in, the verses beginning with, '(Other yogis undertake) sacrifice to gods alone,' etc., for eulogizing that Knowledge:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां जिस प्रकार इसकी व्याख्या की गयी है इस श्लोकका अर्थ वैसा ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ब्रह्मार्पणमन्त्रे परकीयव्याख्यानासंभवे स्वकीयव्याख्यानं व्यवस्थितमित्युपसंहरति **तस्मादिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् यदार्त्तमाऩ वाक्यार्त्तत्तैक् कूऱुवदुदाऩ् इन्द स्लोगम्।
+
+अङ्गु इप्पॊऴुदु सम्यक्तर्सऩत्तिऱ्कु यक्ञ रूबत्तै एऱ्ऱि कूऱि अदै पुगऴ्वदिऩ् पॊरुट्टु तैवम् एव, मुदलिय स्लोगङ् गळाल् मऱ्ऱयक्ञङ्गळैयुम् ऎडुत्तुक् कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥4.24॥ कुतो विदुषां कर्माणि प्रविलीयन्त इत्य् आशङ्क्याह
-**ब्रह्मार्पणम् इति।** यतस् ते विद्वांसः सविकल्प-समाधौ सर्वं
-जगत् प्रत्यक्-चिति-शक्ति-निर्मितं पश्यन्ति।  
-तथा च श्रुतिःकिं कारणम्
-इत्य् उपक्रम्य कालः स्वभाव इति कालादीनि लोकदृष्ट्यानेकानि
-कारणान्युपक्षिप्य कारणं निर्णीयते  
-ध्यान-योगानुगता अपश्यन् देवात्मशक्तिं
-स्व-गुणैर् निगूढाम् इति समाधिना दर्शयति।  
-तथा च समाधिना सर्वस्य ब्रह्मणि
-कल्पितत्वं पश्यतां तेषां यद् अर्पणम् अर्पण-साधनं मन्त्रजुह्वादि तत् ब्रह्मैव।
-एव शब्दः सर्वत्रानुषञ्जनीयः।  
+॥4.24॥ कुतो विदुषां कर्माणि प्रविलीयन्त इत्य् आशङ्क्याह **ब्रह्मार्पणम् इति।** यतस् ते विद्वांसः सविकल्प-समाधौ सर्वं जगत् प्रत्यक्-चिति-शक्ति-निर्मितं पश्यन्ति।  
+तथा च श्रुतिःकिं कारणम् इत्य् उपक्रम्य कालः स्वभाव इति कालादीनि लोकदृष्ट्यानेकानि कारणान्युपक्षिप्य कारणं निर्णीयते  
+ध्यान-योगानुगता अपश्यन् देवात्मशक्तिं स्व-गुणैर् निगूढाम् इति समाधिना दर्शयति।  
+तथा च समाधिना सर्वस्य ब्रह्मणि कल्पितत्वं पश्यतां तेषां यद् अर्पणम् अर्पण-साधनं मन्त्रजुह्वादि तत् ब्रह्मैव। एव शब्दः सर्वत्रानुषञ्जनीयः।  
 यद् अर्पणीयं हविस् तद् अपि ब्रह्मैव।  
-यत् हुतं
-हवन-क्रिया हुतं तर्पितं देव-ब्राह्मणादि वा तद् अपि ब्रह्मैव।  
-यद् अग्नौ हुतं तद् अपि
-ब्रह्मण्येव हुतम्।  
+यत् हुतं हवन-क्रिया हुतं तर्पितं देव-ब्राह्मणादि वा तद् अपि ब्रह्मैव।  
+यद् अग्नौ हुतं तद् अपि ब्रह्मण्येव हुतम्।  
 अत्र ब्रह्मणीति पदम् अध्याहर्तव्यम्।  
-यद् यजमानेन हुतं
-तद् ब्रह्मणैव हुतम्।  
-यत् तेन कर्मणा गन्तव्यं प्राप्तव्यं फलं तद् अपि
-ब्रह्मैव।  
-किं बहुना यत्-किंचित्तस्य कर्म शयनासनादिकं तत् सर्वं ब्रह्मैव।
-तत्र कारणं समाधिना समाधिजेनात्म-साक्षात्-कारेण।  
-यतः सर्वम् अस्य ब्रह्मात्मकं
-ब्रह्म च प्रत्यगनन्यत अतः प्रदेयस्य फलस्याभावात् कर्माणि प्रविलीन्यन्ते
-दाह्याभावाद् दहन इवेति भावः।  
-यत् तु कर्मणि तद् अङ्गेषु च नामादिष्विव
-ब्रह्म-दृष्टिर् अत्र विधीयत इति व्याख्यानं
-तद् उपक्रमादि-विरोधाद् ब्रह्म-विद्यायाः प्रकृतत्वाच्चासंगतम् इति भाष्ये एव
-निरस्तम्।  
-या हि ब्रह्म-विदां कर्माङ्गेषु तात्विकी ब्रह्म-दृष्टिः कीर्तिता
-सा स्थित-प्रज्ञ-लक्षण-वदब्रह्म-विदामनुष्ठानायैव फलतो भवतीति न तत्र
-तस्यास्तात्पर्यं वर्णनीयम् इति दिक्।
+यद् यजमानेन हुतं तद् ब्रह्मणैव हुतम्।  
+यत् तेन कर्मणा गन्तव्यं प्राप्तव्यं फलं तद् अपि ब्रह्मैव।  
+किं बहुना यत्-किंचित्तस्य कर्म शयनासनादिकं तत् सर्वं ब्रह्मैव। तत्र कारणं समाधिना समाधिजेनात्म-साक्षात्-कारेण।  
+यतः सर्वम् अस्य ब्रह्मात्मकं ब्रह्म च प्रत्यगनन्यत अतः प्रदेयस्य फलस्याभावात् कर्माणि प्रविलीन्यन्ते दाह्याभावाद् दहन इवेति भावः।  
+यत् तु कर्मणि तद् अङ्गेषु च नामादिष्विव ब्रह्म-दृष्टिर् अत्र विधीयत इति व्याख्यानं तद् उपक्रमादि-विरोधाद् ब्रह्म-विद्यायाः प्रकृतत्वाच्चासंगतम् इति भाष्ये एव निरस्तम्।  
+या हि ब्रह्म-विदां कर्माङ्गेषु तात्विकी ब्रह्म-दृष्टिः कीर्तिता सा स्थित-प्रज्ञ-लक्षण-वदब्रह्म-विदामनुष्ठानायैव फलतो भवतीति न तत्र तस्यास्तात्पर्यं वर्णनीयम् इति दिक्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥4.24॥ ननुना-भुक्तं क्षीयते कर्म कल्प-कोटि-शतैर् अपि।  
-अवश्यम् एव भोक्तव्यं कृतं
-कर्म शुभाशुभम् इत्यादि-वचनेभ्यः कर्म-फलस्यावश्यं-भावित्व-कथनात्।  
-कस्मात् पुनः
-कारणात् क्रियमाणं कर्म स्व-कार्यारम्भं बन्धनमकुर्वत् समग्रं प्रविलीयत
-इत्य् आशङ्क्य सर्व-क्रिया-कारक-फल-जातं द्वैतं ब्रह्मैव ब्रह्म-विद इति
-हेतोस् तस्य समग्रं कर्म विनश्यतीत्याह।  
-ब्रह्म अर्पणमित्य् असमस्ते पदे।
-अर्प्यते ऽनेन हस्तादिना करणेनेत्य् अर्पणम्।  
-करणं कारकम्।
-अर्प्यतेऽस्मिन्नित्यर्पणम् अधिकरणं देश-कालादि।  
-अर्प्यतेऽस्मै इत संप्रदानं
-देवतारुपं।  
+अवश्यम् एव भोक्तव्यं कृतं कर्म शुभाशुभम् इत्यादि-वचनेभ्यः कर्म-फलस्यावश्यं-भावित्व-कथनात्।  
+कस्मात् पुनः कारणात् क्रियमाणं कर्म स्व-कार्यारम्भं बन्धनमकुर्वत् समग्रं प्रविलीयत इत्य् आशङ्क्य सर्व-क्रिया-कारक-फल-जातं द्वैतं ब्रह्मैव ब्रह्म-विद इति हेतोस् तस्य समग्रं कर्म विनश्यतीत्याह।  
+ब्रह्म अर्पणमित्य् असमस्ते पदे। अर्प्यते ऽनेन हस्तादिना करणेनेत्य् अर्पणम्।  
+करणं कारकम्। अर्प्यतेऽस्मिन्नित्यर्पणम् अधिकरणं देश-कालादि।  
+अर्प्यतेऽस्मै इत संप्रदानं देवतारुपं।  
 भाष्यस्योपलक्षणार्थतया ऽविरोधः।  
-तद्ब्रह्मैवेति बाधायां
-सामानाधिकरण्यं यश् चोरः स स्थाणुर् इतिवत्।  
-एवम् अग्रे ऽपि यद्धविर्बुद्य्धा
-गृह्यमाणं घृतादिकं त्याग-प्रक्षेप-क्रिययोः साक्षात्-कर्म-कारकं तद् अपि ब्रह्मैव
-तत्त्व-विदः तथा ब्रह्माग्नाविति समस्तं पदम्।  
-एतेन ब्रह्मणीति
-पदमध्याहर्तव्यमित्य् अपास्तम्।  
-यस्मिन् हूयते सोऽग्निरधिकरण-कारकम् अपि ब्रह्मैव।
-तथा येन यजमानेनाध्वर्युणा च त्यज्यते क्षिप्यते च तद् उभयम् अपि कर्तृ कारकं
-ब्रह्मैवेत्यर्थः।  
+तद्ब्रह्मैवेति बाधायां सामानाधिकरण्यं यश् चोरः स स्थाणुर् इतिवत्।  
+एवम् अग्रे ऽपि यद्धविर्बुद्य्धा गृह्यमाणं घृतादिकं त्याग-प्रक्षेप-क्रिययोः साक्षात्-कर्म-कारकं तद् अपि ब्रह्मैव तत्त्व-विदः तथा ब्रह्माग्नाविति समस्तं पदम्।  
+एतेन ब्रह्मणीति पदमध्याहर्तव्यमित्य् अपास्तम्।  
+यस्मिन् हूयते सोऽग्निरधिकरण-कारकम् अपि ब्रह्मैव। तथा येन यजमानेनाध्वर्युणा च त्यज्यते क्षिप्यते च तद् उभयम् अपि कर्तृ कारकं ब्रह्मैवेत्यर्थः।  
 यत् तेन हुतं हवन-क्रियापि ब्रह्मैव।  
-अत्रत्य एव कारः
-सर्वत्र संबध्यते।  
-ब्रह्म-पदं च काकाक्षि-गोलकन्यायेनोभयत्र ब्रह्मैव कर्म
-तत्र समाधिर् यस्य सः।  
+अत्रत्य एव कारः सर्वत्र संबध्यते।  
+ब्रह्म-पदं च काकाक्षि-गोलकन्यायेनोभयत्र ब्रह्मैव कर्म तत्र समाधिर् यस्य सः।  
 तेन गन्तव्यं फलम् अपि ब्रह्मैव।  
-एवं
-लोक-संग्रह-चिकीर्षुणापि क्रियमाणं कर्म परमार्थतोऽकर्म
-ब्रह्मबुद्य्धुपमर्दितत्वात् निवृत्तकर्मणो ऽपि यतेः सभ्यग्-दर्शिनः
-सम्यग्-दर्शनन-स्तुत्य्-अर्थं ज्ञानस्य यज्ञत्व-संपादनं सुतराम् उपपद्यते।
-यद् अर्पणादि यज्ञे प्रसिद्धं तद् अस्याध्यात्मं ब्रह्मैव अन्यथा सर्वस्य
-ब्रह्मत्वे ऽर्पणादीनाम् एव विशेषतो ब्रह्मत्वाभिधानमनर्थकं स्यात्।  
-यत् तु
-यद् ब्रह्म तद् अर्पणादीति ब्रह्मैव खल्वर्पणादिना पञ्चविधेन कारकात्मनावस्थितं
-सत् तद् एव कर्म करोति नात्रार्पणादि-बुद्धिर् निवर्त्यते किंत्वर्पणादिषु
-प्रतिमादौ विष्णु-बुद्धिर् इव ब्रह्म-बुद्धिराधीयत इति तदसत्।
-ज्ञान-यज्ञ-स्तुत्य्-अर्थत्वाद् अस्य प्रकरणस्य।  
-अत्र सम्यग्-दर्शनं
-ज्ञान–यज्ञ–शब्द-प्रतिपादितम्।
-अनेकान्क्रिया-विशेषान्यज्ञशब्दितानुपन्यस्यश्रेयान्द्रव्यमयाद्य्-अज्ञाज् ज्ञान-यज्ञः
-इति ज्ञानं स्तौतीति भाष्ये विस्तरः।  
-एतेन कर्मण्य-कर्म यः पश्येदि
-त्यारभ्यारुरुक्षुपरत्वेन दृश्यमानमपरेषां व्याख्यानम् असंगतम् इति ध्येयम्।
-यत्तु अथवार्प्यतेऽस्मै फलायेति व्युत्पत्त्यार्पण-पदेन स्वर्गादि-फलम् अपि
-ग्राह्यम्।  
-तथाच ब्रह्मैवेत्याद्य्-उत्तरार्धं ज्ञान-फल-कथनायैवेति समञ्जसम्।
-अस्मिन् पक्षे ब्रह्म-कर्म-समाधिनेत्य् एकं वा पदम्।  
-पूर्वं ब्रह्म-पदं
-हुतमित्य् अनेन संबध्यते गन्तव्यम् इत्यनेनेति भिन्नं वा पदम्।  
-एवं च
-नानुषङ्ग-द्वय-क्लेश इति तच्-चिन्त्यम्।  
-श्रुतं गन्तव्य-पदं विहाय
-क्लिष्ट-व्युत्पत्त्या तद् आनयनस्यान्याय्यत्वात्।  
-ज्ञान-प्रभावमुक्त्वाज्ञान
-लब्ध्वा परां शान्तिमचिरेणाधिगच्छती ति ज्ञान-यज्ञ-फलस्य वक्ष्यमाणत्वात्।
-भाष्ये तु ब्रह्म-कयं-समाधिना ब्रह्मैव गन्तव्यम् इति तेन गन्तव्यं फलम् अपि
-ब्रह्मैवेत्यस्यानुवादो ब्रह्मेत्यादि-पदस्यान्वय-प्रदर्शनार्थः न तु ब्रह्मैव
-गन्तव्यम् इति पद-द्वयानुषङ्गेण ज्ञान-फल-प्रदर्शनम्।  
-एतेन पूर्वम् इत्यादि
-परास्तम्।  
+एवं लोक-संग्रह-चिकीर्षुणापि क्रियमाणं कर्म परमार्थतोऽकर्म ब्रह्मबुद्य्धुपमर्दितत्वात् निवृत्तकर्मणो ऽपि यतेः सभ्यग्-दर्शिनः सम्यग्-दर्शनन-स्तुत्य्-अर्थं ज्ञानस्य यज्ञत्व-संपादनं सुतराम् उपपद्यते। यद् अर्पणादि यज्ञे प्रसिद्धं तद् अस्याध्यात्मं ब्रह्मैव अन्यथा सर्वस्य ब्रह्मत्वे ऽर्पणादीनाम् एव विशेषतो ब्रह्मत्वाभिधानमनर्थकं स्यात्।  
+यत् तु यद् ब्रह्म तद् अर्पणादीति ब्रह्मैव खल्वर्पणादिना पञ्चविधेन कारकात्मनावस्थितं सत् तद् एव कर्म करोति नात्रार्पणादि-बुद्धिर् निवर्त्यते किंत्वर्पणादिषु प्रतिमादौ विष्णु-बुद्धिर् इव ब्रह्म-बुद्धिराधीयत इति तदसत्। ज्ञान-यज्ञ-स्तुत्य्-अर्थत्वाद् अस्य प्रकरणस्य।  
+अत्र सम्यग्-दर्शनं ज्ञान–यज्ञ–शब्द-प्रतिपादितम्। अनेकान्क्रिया-विशेषान्यज्ञशब्दितानुपन्यस्यश्रेयान्द्रव्यमयाद्य्-अज्ञाज् ज्ञान-यज्ञः इति ज्ञानं स्तौतीति भाष्ये विस्तरः।  
+एतेन कर्मण्य-कर्म यः पश्येदि त्यारभ्यारुरुक्षुपरत्वेन दृश्यमानमपरेषां व्याख्यानम् असंगतम् इति ध्येयम्। यत्तु अथवार्प्यतेऽस्मै फलायेति व्युत्पत्त्यार्पण-पदेन स्वर्गादि-फलम् अपि ग्राह्यम्।  
+तथाच ब्रह्मैवेत्याद्य्-उत्तरार्धं ज्ञान-फल-कथनायैवेति समञ्जसम्। अस्मिन् पक्षे ब्रह्म-कर्म-समाधिनेत्य् एकं वा पदम्।  
+पूर्वं ब्रह्म-पदं हुतमित्य् अनेन संबध्यते गन्तव्यम् इत्यनेनेति भिन्नं वा पदम्।  
+एवं च नानुषङ्ग-द्वय-क्लेश इति तच्-चिन्त्यम्।  
+श्रुतं गन्तव्य-पदं विहाय क्लिष्ट-व्युत्पत्त्या तद् आनयनस्यान्याय्यत्वात्।  
+ज्ञान-प्रभावमुक्त्वाज्ञान लब्ध्वा परां शान्तिमचिरेणाधिगच्छती ति ज्ञान-यज्ञ-फलस्य वक्ष्यमाणत्वात्। भाष्ये तु ब्रह्म-कयं-समाधिना ब्रह्मैव गन्तव्यम् इति तेन गन्तव्यं फलम् अपि ब्रह्मैवेत्यस्यानुवादो ब्रह्मेत्यादि-पदस्यान्वय-प्रदर्शनार्थः न तु ब्रह्मैव गन्तव्यम् इति पद-द्वयानुषङ्गेण ज्ञान-फल-प्रदर्शनम्।  
+एतेन पूर्वम् इत्यादि परास्तम्।  
 काकाक्षि-गोलक-न्यायस्य पदर्शितत्वाद् इति दिक्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥4.24॥ ननु क्रियमाणं कर्म फलम् अजनयित्वैव कुतो नश्यति ब्रह्म-बोधे
-तत्-कारणोच्छेदाद् इत्य् आह अनेककारक-साध्या हि यज्ञादि-क्रिया भवति।  
-देवतोद्देशेन
-हि द्रव्यत्यागो यागः।  
-स एव त्यज्यमान-द्रव्यस्याग्नौ प्रक्षेपाद्धोम
-इत्युच्यते।  
+॥4.24॥ ननु क्रियमाणं कर्म फलम् अजनयित्वैव कुतो नश्यति ब्रह्म-बोधे तत्-कारणोच्छेदाद् इत्य् आह अनेककारक-साध्या हि यज्ञादि-क्रिया भवति।  
+देवतोद्देशेन हि द्रव्यत्यागो यागः।  
+स एव त्यज्यमान-द्रव्यस्याग्नौ प्रक्षेपाद्धोम इत्युच्यते।  
 तत्रोद्देश्या देवता संप्रदानम्।  
-त्यज्यमानं द्रव्यं
-हविः-शब्द-वाच्यं साक्षाद्-धात्वर्थ-कर्म।  
-तत्फलं तु स्वर्गादि-व्यवहितं
-भावनाकर्म।  
-एवं धारकत्वेन हविषो ऽग्नौ प्रक्षेपे साधकतमतया जुह्वादि करणं
-प्रकाशकतया मन्त्रादीति करणम् अपि कारक-ज्ञापक-भेदेन द्विविधम्।  
-एवं त्यागो ऽग्नौ
-प्रक्षेपश् च द्वे क्रिये।  
-तत्राद्यायां यजमानः कर्ता प्रक्षेपे तु
-यजमान-परिक्रीतो ऽध्वर्युः प्रक्षेपाधिकरणं चाग्निः।  
-एवं
-देश-कालादिकमप्यधिकरणं सर्व-क्रियासाधारणं द्रष्टव्यम्।  
-तद् एवं सर्वेषां
-क्रिया-कारकादि-व्यवहाराणां ब्रह्माज्ञान-कल्पितानां रज्ज्वज्ञान-कल्पितानां
-सर्प-धाराद् अण्डादीनां रज्जु-तत्त्व-ज्ञानेनेव ब्रह्म-तत्त्व-ज्ञानेन बाधे
-बाधितानुवृत्त्या क्रिया-कारकादि-व्यवहाराभासो दृश्यमानो ऽपि दग्ध-पट-न्यायेन न
-फलाय कल्पत इत्य्-अनेन श्लोकेन प्रतिपाद्यते।  
-ब्रह्म-दृष्टिर् एव च
-सर्व-यज्ञात्मिकेति स्तूयते।  
-तथाहि अर्प्यते ऽनेनेति करण-व्युत्पत्त्या ऽर्पणं
-जुह्वादि मन्त्रादि च।  
-एवमर्प्यते ऽस्मा इति व्युत्पत्त्या ऽर्पणं देवतारूपं
-संप्रदानम्।  
-एवमर्प्यतेऽस्मिन्निति व्युत्पत्त्या ऽर्पणम् अधिकरणं देश-कालादि।
-तत् सर्वं ब्रह्मणि कल्पितत्वाद् ब्रह्मैव
-रज्जु-कल्पित-भुजङ्गवद् अधिष्ठान-व्यतिरेकेणासद् इत्यर्थः।  
-एवं
-हविस्त्याग-प्रक्षेप-क्रिययोः साक्षात्कर्म कारकं तद् अपि ब्रह्मैव।  
-एंव यत्र
-प्रक्षिप्यते ऽग्नौ सो ऽपि ब्रह्मैव।  
+त्यज्यमानं द्रव्यं हविः-शब्द-वाच्यं साक्षाद्-धात्वर्थ-कर्म।  
+तत्फलं तु स्वर्गादि-व्यवहितं भावनाकर्म।  
+एवं धारकत्वेन हविषो ऽग्नौ प्रक्षेपे साधकतमतया जुह्वादि करणं प्रकाशकतया मन्त्रादीति करणम् अपि कारक-ज्ञापक-भेदेन द्विविधम्।  
+एवं त्यागो ऽग्नौ प्रक्षेपश् च द्वे क्रिये।  
+तत्राद्यायां यजमानः कर्ता प्रक्षेपे तु यजमान-परिक्रीतो ऽध्वर्युः प्रक्षेपाधिकरणं चाग्निः।  
+एवं देश-कालादिकमप्यधिकरणं सर्व-क्रियासाधारणं द्रष्टव्यम्।  
+तद् एवं सर्वेषां क्रिया-कारकादि-व्यवहाराणां ब्रह्माज्ञान-कल्पितानां रज्ज्वज्ञान-कल्पितानां सर्प-धाराद् अण्डादीनां रज्जु-तत्त्व-ज्ञानेनेव ब्रह्म-तत्त्व-ज्ञानेन बाधे बाधितानुवृत्त्या क्रिया-कारकादि-व्यवहाराभासो दृश्यमानो ऽपि दग्ध-पट-न्यायेन न फलाय कल्पत इत्य्-अनेन श्लोकेन प्रतिपाद्यते।  
+ब्रह्म-दृष्टिर् एव च सर्व-यज्ञात्मिकेति स्तूयते।  
+तथाहि अर्प्यते ऽनेनेति करण-व्युत्पत्त्या ऽर्पणं जुह्वादि मन्त्रादि च।  
+एवमर्प्यते ऽस्मा इति व्युत्पत्त्या ऽर्पणं देवतारूपं संप्रदानम्।  
+एवमर्प्यतेऽस्मिन्निति व्युत्पत्त्या ऽर्पणम् अधिकरणं देश-कालादि। तत् सर्वं ब्रह्मणि कल्पितत्वाद् ब्रह्मैव रज्जु-कल्पित-भुजङ्गवद् अधिष्ठान-व्यतिरेकेणासद् इत्यर्थः।  
+एवं हविस्त्याग-प्रक्षेप-क्रिययोः साक्षात्कर्म कारकं तद् अपि ब्रह्मैव।  
+एंव यत्र प्रक्षिप्यते ऽग्नौ सो ऽपि ब्रह्मैव।  
 ब्रह्माग्नाविति समस्तं पदम्।  
-तथा येन
-कर्त्रा यजमानेनाध्वर्युणा च त्यज्यते प्रक्षिप्यते च तद् उभयम् अपि कर्तृ-कारकं
-कर्तरि विहितया तृतीययानूद्य ब्रह्मेति विधीयते ब्रह्मणेति।  
-एवं हुतम् इति
-हवनं त्यागग्रिया प्रक्षेप-क्रिया च तद् अपि ब्रह्मैव।  
-तथा तेन हवनेन
-यद् गन्तव्यं स्वर्गादि-व्यवहितं कर्म तद् अपि ब्रह्मैव।  
-अत्रत्य एव कारः सर्वत्र
-संबध्यते।  
+तथा येन कर्त्रा यजमानेनाध्वर्युणा च त्यज्यते प्रक्षिप्यते च तद् उभयम् अपि कर्तृ-कारकं कर्तरि विहितया तृतीययानूद्य ब्रह्मेति विधीयते ब्रह्मणेति।  
+एवं हुतम् इति हवनं त्यागग्रिया प्रक्षेप-क्रिया च तद् अपि ब्रह्मैव।  
+तथा तेन हवनेन यद् गन्तव्यं स्वर्गादि-व्यवहितं कर्म तद् अपि ब्रह्मैव।  
+अत्रत्य एव कारः सर्वत्र संबध्यते।  
 हुतमित्यत्रापीतएव ब्रह्मेत्यनुषज्यते।  
-व्यवधानाभावात्
-साकाङ्क्षत्वाच् च चित् पतिस् त्वा पुनातु
-इत्यादावच्छिद्रेणेत्यादि-पर-वाक्य-शेषवत्।  
-अनेन रूपेण कर्मणि
-समाधिर् ब्रह्म-ज्ञानं यस्य स कर्म-समाधिस् तेन ब्रह्म-विदा कर्मानुष्ठात्रापि
-ब्रह्म परम् आनन्दाद्वयं गन्तव्यम् इत्य् अनुषज्यते।  
-साकाङ्क्षत्वाद् अव्यवधानाच्चया
-ते अग्ने रजाशया इत्यादौ तनूर्वर्षिष्ठेत्यादि-पूर्व-वाक्य-शेषवत्।
-अथवाऽर्प्यतेऽस्मै फलायेति व्युत्पत्त्या ऽर्पण-पदेनैव स्वर्गादि-फलम् अपि
-ग्राह्मम्।  
-तथा च ब्रह्मैव तेन गन्तव्यं ब्रह्म-कर्म-समाधिने त्युत्तरार्धं
-ज्ञान-फल-कथनायैवेति समञ्जसम्।  
-अस्मिन् पक्षे ब्रह्म-कर्म-समाधिनेत्य् एकं वा
-पदम्।  
-पूर्वं ब्रह्म-पदं हुतमित्य् अनेन संबध्यते चरमं गन्त-व्यपदेनेति भिन्नं
-वा पदम्।  
+व्यवधानाभावात् साकाङ्क्षत्वाच् च चित् पतिस् त्वा पुनातु इत्यादावच्छिद्रेणेत्यादि-पर-वाक्य-शेषवत्।  
+अनेन रूपेण कर्मणि समाधिर् ब्रह्म-ज्ञानं यस्य स कर्म-समाधिस् तेन ब्रह्म-विदा कर्मानुष्ठात्रापि ब्रह्म परम् आनन्दाद्वयं गन्तव्यम् इत्य् अनुषज्यते।  
+साकाङ्क्षत्वाद् अव्यवधानाच्चया ते अग्ने रजाशया इत्यादौ तनूर्वर्षिष्ठेत्यादि-पूर्व-वाक्य-शेषवत्। अथवाऽर्प्यतेऽस्मै फलायेति व्युत्पत्त्या ऽर्पण-पदेनैव स्वर्गादि-फलम् अपि ग्राह्मम्।  
+तथा च ब्रह्मैव तेन गन्तव्यं ब्रह्म-कर्म-समाधिने त्युत्तरार्धं ज्ञान-फल-कथनायैवेति समञ्जसम्।  
+अस्मिन् पक्षे ब्रह्म-कर्म-समाधिनेत्य् एकं वा पदम्।  
+पूर्वं ब्रह्म-पदं हुतमित्य् अनेन संबध्यते चरमं गन्त-व्यपदेनेति भिन्नं वा पदम्।  
 एवं च नानुषङ्ग-द्वय-क्लेश इति द्रष्टव्यम्।  
-ब्रह्म
-गन्तव्यम् इत्यभेदेनैव तत्-प्राप्तिर् उपचारात्।  
-अतएव न स्वर्गादि तुच्छ-फलं तेन
-गन्तव्यं विद्यया आविद्यक-कारक-व्यवहारोच्छेदात्।  
-तद् उक्तं
-वार्तिककृद्भिःकारक-व्यवहारे हि शुद्धं वस्तु न वीक्ष्यते।  
-शुद्धे वस्तुनि
-सिद्धे च कारक-व्यापृतिः कुतः॥  
+ब्रह्म गन्तव्यम् इत्यभेदेनैव तत्-प्राप्तिर् उपचारात्।  
+अतएव न स्वर्गादि तुच्छ-फलं तेन गन्तव्यं विद्यया आविद्यक-कारक-व्यवहारोच्छेदात्।  
+तद् उक्तं वार्तिककृद्भिःकारक-व्यवहारे हि शुद्धं वस्तु न वीक्ष्यते।  
+शुद्धे वस्तुनि सिद्धे च कारक-व्यापृतिः कुतः॥  
 इति।  
-अर्पणादि-कारक-स्वरूपानुपमर्देनैव तत्र
-नामादाविव ब्रह्म-दृष्टिः क्षिप्यते संपन्मात्रेण फल-विशेषायेति
-केषांचिद्-व्याख्यानं-भाष्यकृद्भिरेव
-निराकृतमुपक्रमादि-विरोधाद् ब्रह्म-विद्या-प्रकरणे
-संपन्मात्रस्याप्रसक्तत्वाद् इत्यादि-युक्तिभिः।
+अर्पणादि-कारक-स्वरूपानुपमर्देनैव तत्र नामादाविव ब्रह्म-दृष्टिः क्षिप्यते संपन्मात्रेण फल-विशेषायेति केषांचिद्-व्याख्यानं-भाष्यकृद्भिरेव निराकृतमुपक्रमादि-विरोधाद् ब्रह्म-विद्या-प्रकरणे संपन्मात्रस्याप्रसक्तत्वाद् इत्यादि-युक्तिभिः।
 </details>
 
 <details><summary>रामरायः - २४</summary>
@@ -1020,6 +1305,18 @@ gods alone,' etc., for eulogizing that Knowledge:
 <details><summary>Mahadeva Sastri</summary>
 
 Brahman is the offering, Brahman the oblation; by Brahman is the oblation poured into the fire of Brahman; Brahman verily shall be reached by him who always sees Brahman in action.
+
+For what reason, then, is all action which he does, entirely dissolved, without producing its natural result?—Listen why.
+
+The man who has realized Brahman sees that the instrument by which the oblation is poured in the fire is nothing but Brahman; that it has no existence apart from that of the Self, just as silver has no existence apart from that of the mother-of-pearl (mistaken for silver). What (in the illustration) appears as silver is nothing but the mother-of-pearl. What people look upon as the instrument of offering is, to one who has realised Brahman, nothing but Brahman. Brahman is the oblation : i. e., what is regarded as oblation is to him nothing but Brahman. So the fire wherein the oblation is offered is nothing but Brahman; and it is by Brahman that the offering is made, i. e., the agent is none other than Brahman. The act of offering is nothing but Brahman; and the result, the goal to be reached by him who always sees Brahman in action, is nothing but Brahman.
+
+Thus, the action performed by him who wishes to set an example to the world is in reality no action, as it has been destroyed by the realisation of Brahman in action. This representation as a sacrifice (Yajna) of the right knowledge possessed by him who has given up all rites and has renounced all action is quite in its place, as serving to extol that right knowledge. For him who has realised the Supreme Reality, the instrument of offering and other accessories connected with the actual sacrifice are nothing but Brahman, who is one with his own Self. Else, it would be to no purpose to speak specifically of the instrument and other accessories of a sacrificial rite as Brahman, when everything is Brahman. Wherefore, to one who realises that all is Brahman, there is no action. Moreover, all idea of the accessories of action is absent; and indeed, no act of sacrifice is ever possible in the absence of such an idea. Every sacrificial rite, such as Agnihotra, is associated with an idea (derived from the revealed texts) of the accessories of action such as a particular God or Gods to whom the oblation should be offered, and with egoism on the part of the agent and his attachment for the results. No sacrificial rite is ever found unassociated with the idea of the accessories of action and results, unaccompanied with egoism and a longing for the results. But this (wisdom-sacrifice) is an action wherein all idea of the instrument and other various accessories of action, all idea of action itself and of its results, has been replaced by the one idea of Brahman. Whence it is no action at all. This is shewn in iv 18, 20 ; iii. 28 ; v., 8. Thus teaching, our Lord here and there tries also to remove all idea of duality, i. e., of action, its result and its accessories. It is admitted in the case of the Kâmya-Agnihotra—the sacrifice of Agnihotra performed for some selfish purpose—that it ceases to be a Kâmya-Agnihotra in the absence of that purpose. So also we are given to know that actions produce different results according as they are performed deliberately or otherwise. Accordingly, here too, in the case of the wise man in whom the idea of Brahman has replaced all idea of duality—such as, the instrument and other accessories of the act of offering, the act itself and its results—his action, though appearing as such externally, ceases to be action. Whence it is said "the whole action melts away" (iv. 23).
+
+In interpreting this passage, some say:—What we call Brahman is the instrument of action and so on. And in fact it is Brahman that manifests Himself in the five forms,—such as action and its accessories,—and does the action. In this case, the idea of the instrument and other accessories of action does not cease to exist. On the other hand, it is taught that the idea of Brahman should be fixed upon action and its accessories in the same way that the idea of Vishṇu is fixed upon an idol or the idea of Brahman is fixed upon 'name.' (Vide Chh. Upanishad, 7-1-5).
+
+Indeed, even this view would be possible if this particular section of the discourse were not here concerned with the praise of the Wisdom-sacrifice (jñàna-yajña). On the other hand, our Lord will here speak of the several acts of worship termed yajñas (sacrifices) and then praise wisdom, the right knowledge, in these terms: "Superior is the wisdom-sacrifice to the sacrifice with objects." (iv. 33). And it has been shewn that the verse is intended to represent wisdom as a sacrifice (vide p. 126). But, with those who maintain that the idea of Brahman should be fixed upon the sacrificial rite and all its accessories, just as the idea of Vishṇu is fixed upon an idol or the idea of Brahman on 'name'—the Brahma-vidyâ (knowledge of Brahman), which has been hitherto spoken of, cannot be the aim of the teaching here; for, this verse would be mainly concerned, according to their interpretation, with the instrument, etc., connected with a sacrificial rite. Moreover, moksha cannot be obtained by that knowledge which consists in fixing the idea of Brahman on a symbol (such as a sacrificial rite). It has been here said that Brahman is the goal to be reached. It is indeed opposed to truth to maintain that moksha can be obtained without knowledge.
+
+Such interpretation is also opposed to the context. Right knowledge is the subject of which this Discourse treats (vide. iv. 18), and the concluding portion of the Discourse treats of the same subject, as shewn by the closing verses. The Discourse indeed concludes by extolling right knowledge (iv. 33. 39). Accordingly it is not right to maintain that, all on a sudden, and without reference to the present topic, it is here taught that the idea of Brahman should be fixed on a sacrificial act just as the idea of Vishṇu is fixed on an idol. Wherefore this verse should be interpreted as has been done by us.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1069,6 +1366,24 @@ Brahman is the offering, Brahman the oblation; by Brahman is the oblation poured
 ब्रह्मार्पणमित्य् अस्मिन् श्लोके यो ऽयं ज्ञान-यज्ञः प्रतिपादितः  
 तस्यैव सर्व-यज्ञेभ्यः श्रेष्ठतां प्रकटीकर्तुमधिकारिभेदेनानेकयज्ञानुपन्यस्यति—दैवमेवेत्यादिभिरष्टभिः ।
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या-(यस्मात्) ब्रह्मेति ‘अर्पणम्’ इति च असमस्ते पदे । अर्पणम्-अर्पयति अनेनेति अर्पणं स्रुवादिकम् । येन करणेन ब्रह्मविद् अग्नौ हविरर्पयति तन् स्रुवादिकम् । ब्रह्म, अस्य ब्रह्मविदो ब्रह्मैवास्ति । लोके यत् स्रुवादिकमिति गृह्यते तद् ब्रह्मैवास्तीति ब्रह्मवित्पश्यतीत्यर्थः । (तथा) हविर्ब्रह्म । लोके यद् हविरिति गृह्यते तद् अस्य ब्रह्मविदो ब्रह्मैवास्तीत्यर्थः । ब्रह्मव्यतिरेकेण द्वैतप्रपञ्चस्य ब्रह्मविदोऽनुभवे अभावादिति सर्वत्र हेतुः । (तथा) ब्रह्माग्नौ, ब्रह्मैवाग्निर्ब्रह्माग्निस्तस्मिन्, ब्रह्मणा हवनकर्त्रा यजमानेन हुतम् हवनक्रिया (अपि) ब्रह्मैव अस्यास्तीत्यर्थः । एव शब्दस्य सर्वत्रान्वयः । एवम् मध्यदीपन्यायेन तन्त्रेण आवृत्त्या वा ब्रह्मैव इत्यस्य हुतम् इत्यत्र गन्तव्यम् इत्यत्र चान्वयः । लोके यद् अग्निरिति बुद्ध्या गृह्यते यत्र हूयते तदपि तथा हवनकर्ताऽपि, तथा हवनक्रियाऽपि अस्य ब्रह्मविदो ब्रह्मैवास्तीत्यर्थः । ब्रह्मकर्मसमाधिना ब्रह्मैव कर्म ब्रह्मकर्म तस्मिन् समाधिश्चत्तवृत्तिनिरोधो यस्य तेन । तेन ब्रह्मविदा, तेन हुतेन कर्मणा (च) गन्तव्यं प्राप्तव्यं फलम् अपि ब्रह्मैव अस्तीति शेषः । एवं लोकसंग्रहं चिकीर्षुणा क्रियमाणे यज्ञे सर्वेषां साध्यसाधनादीनां क्रियाकारकफलानां ब्रह्मत्वे उक्ते ब्रह्मविदा क्रियमाणं कर्माऽपि परमार्थतोऽकर्मैवाऽस्ति, ब्रह्मबुद्ध्या उपमर्दितत्वात् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अर्प्यतेऽनेन हविरिति करणव्युत्पत्त्या अर्पणं जुह्वादिकं मन्त्राश्च; जुह्वादेः साधकतमत्वान्मन्त्राणां च प्रकाशकत्वात्। तथा अर्प्यतेऽस्मै देवतायै हविरित्यर्पणं संप्रदानं देवता। अर्प्यतेऽस्मै फलायेत्यर्पणं स्वर्गादिकम्। एवमर्प्यतेऽस्मिन्नित्यधिकरणं देशकालादि। तदेतत्सर्वमर्पणशब्दवाच्यं जुहूमन्त्रदेवतास्वर्गदेशकालादिकारकजातं ब्रह्मैव ज्ञानी पश्यति; न तु लोकवज्जुह्वादिरूपेण गृह्णाति, अधिष्ठानव्यतिरेकेणाध्यस्तस्याभावात्सर्वस्य च ब्रह्मण्यध्यस्तत्वादित्यर्थः। एवं हविः पुरोडाशादिकम्; तदपि ब्रह्मैव। ब्रह्म अग्नौ इति पदद्वयम्। यस्मिन्नग्नौ हविः प्रक्षिप्यते सोऽपि ब्रह्मैवेत्यर्थः। तथा येन कर्तृकारकेण कर्म क्रियते तदपि कारकं ब्रह्मणेति कर्तरि तृतीयायानूद्य प्रकृत्या ब्रह्मेति विधीयते। हुतं हवनम्। भावे निष्ठा। तदपि ब्रह्मैवेत्यनुगन्तव्यः। इत्थं ब्रह्मकर्मसमाधिना, ब्रह्मैव कर्म ब्रह्मकर्म, तस्मिन्समाधिर्ज्ञानं यस्य तेन ब्रह्मकर्मसमाधिना तेन पुरुषेण ब्रह्मैव गन्तव्यम्, न तु तुच्छं स्वर्गादिकमिति ज्ञानफलोक्तिः। अतो युक्तमेवोक्तम् ऽयज्ञायाचरतः कर्म समग्रं प्रविलीयतेऽ इति। ब्रह्मकर्मसमाधेः पुरुषस्य तत्त्वज्ञानोपमर्दितक्रियाकारकफलभेदबुद्धित्वेन तदीयकर्मणाम् कर्मत्वादिति ऽकर्मण्यकर्म यः पश्येत्ऽ इत्यस्यैवायं प्रपञ्चः। अत्र ऽब्रह्मार्पणमित्यर्पणादिकारकाणां ब्रह्मातिरेकेणासत्त्वं नोच्यते, किं तु नाम ब्रह्मेत्यादिवदर्पणादिषु ब्रह्मदृष्टिः परम्ऽ इति व्याख्यानस्य भाष्य एव निरस्तत्वात्तदनुवर्तिनो माध्वरामानुजादयोऽपि भाष्याक्षरैरेव शिक्षणीया इति नास्माभिः प्रयत्यते ।  
+एवं कर्मबन्धनिवर्तकत्वेनात्मज्ञानं प्रशंसितम्। इदानीं मुख्ययज्ञत्वेन स्तोतुं यज्ञभेदानाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ब्रह्मार्पणमिति । अर्पणं अर्प्यते अनेनेति अर्पणं स्रुवादि ब्रह्मैव आसीत् । हविः घृतादिकं ब्रह्मैव आसीत् । ब्रह्माग्नौ ब्रह्मैव अग्निः ब्रह्माग्निः तस्मिन् ब्रह्मणा कर्त्रा ब्रह्मैव हुतं होमितं तेन ब्रह्मार्पणक्रमेण ब्रह्मैव गंतव्यं गंतुं प्राप्तुं योग्यं गंतव्यं अस्ति । कथंभूतेन तेन । ब्रह्मकर्मसमाधिना ब्रह्मैव कर्म ब्रह्मकर्म ब्रह्मकर्मणि समाधिः चित्तैकाग्र्यं यस्य सः ब्रह्मकर्मसमाधिः तेन ।
+
+इज्यंते यस्मिन् सः दैवः तं यज्ञं दर्शपूर्णमासज्योतिष्टोमादिरूपं पर्युपासते सर्वदा कुर्वंति । अपरे ज्ञानयोगिनः ब्रह्माग्नौ ब्रह्मरूपश्चासौ अग्निश्च ब्रह्माग्निः तस्मिन् यज्ञेनैव उपायभूतेन ब्रह्मार्पणमित्युक्तप्रकारेण यज्ञं परमात्मानं उपजुह्वति ब्रह्मदृष्ट्या सर्वाणि यज्ञकर्माणि प्रविलापयंति ।  
+सर्वाणीति । अपरे ध्याननिष्ठाः सर्वाणि संपूर्णानि इंद्रियकर्माणि इंद्रियाणां कर्माणि इंद्रियकर्माणि इंद्रियाणां ज्ञानेंद्रियाणां श्रोत्रत्वक्चक्षुरसनघ्राणेंद्रियाणां कर्माणि शब्दस्पर्शरूपरसगंधाख्यानि कर्मेंद्रियाणां वाक्पाणिपादपायूपस्थानां कर्माणि वचनादानगमनविसर्गानंदारख्यानि चेत्यपरं प्राणकर्माणि प्राणानां कर्माणि प्राणकर्माणि प्राणानां पंचप्राणानां प्राणस्य बहिर्गमनं अपानस्य अधोनयनं व्यानस्य आकुंचनप्रसारणादि समानस्य अशितपीतादीनां सम्यक् नयनं उदानस्य ऊर्ध्वनयनम् । पंचानां उपप्राणानां लक्षणम्-नागः वायुः उद्गारे कथितः । कूर्मः उन्मी-
 </details>
 </details>
 
@@ -1079,25 +1394,17 @@ Brahman is the offering, Brahman the oblation; by Brahman is the oblation poured
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥4.24॥ ज्ञानावस्थितचेतस्त्वं स्पष्टयति ब्रह्मार्पणमिति।
-सर्वमेतद्ब्रह्मेत्युच्यते तदधीनसत्ताप्रवृत्तिमत्त्वात् न तु
-तत्स्वरूपत्वात्। उक्तं हित्वदधीनं यतः सर्वमतः सर्वो भवानिति। वदन्ति
-मुनयः सर्वे न तु सर्वस्वरूपतः इति पाद्मे। सर्वं तत्प्रज्ञानेत्रम्
-ऐ.उ.5।3 इति च एतं ह्येव बह्वृचः ऐ.आ.3।2।9 इत्यादि च। समाधिना सह ब्रह्मैव
-कर्म।
+॥4.24॥ ज्ञानावस्थितचेतस्त्वं स्पष्टयति ब्रह्मार्पणमिति। सर्वमेतद्ब्रह्मेत्युच्यते तदधीनसत्ताप्रवृत्तिमत्त्वात् न तु तत्स्वरूपत्वात्। उक्तं हित्वदधीनं यतः सर्वमतः सर्वो भवानिति। वदन्ति मुनयः सर्वे न तु सर्वस्वरूपतः इति पाद्मे। सर्वं तत्प्रज्ञानेत्रम् ऐ.उ.5।3 इति च एतं ह्येव बह्वृचः ऐ.आ.3।2।9 इत्यादि च। समाधिना सह ब्रह्मैव कर्म।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥4.24॥ ननु कर्मस्वरूपं प्रतिज्ञाय सङ्क्षेपविस्तराभ्यां
-प्रतिपाद्योपसंहृतं किमिदं ब्रह्मार्पणमित्यनेनोच्यते इत्यत आह
-**ज्ञानावस्थिते**ति। एतेनइति यो जानाति इत्यध्याहारोऽत्र सूचितो भवति।
-अत्रार्पणादेः ब्रह्मस्वरूपत्वमुच्यत इत्यन्यथा प्रतीतिनिरासायाह
-**सर्वमि**ति। कुत एतदित्यत आह **उक्तं ही**ति। सर्वस्य भगवदधीनत्वे
-प्रमाणमाह **सर्वमि**ति। प्रज्ञा ब्रह्म नेत्रं नेतृ यस्य तत्तथोक्तम्। एतं
-हि इत्यनेन सर्वान्तर्यामित्वमुच्यते ब्रह्मकर्म ब्रह्मविषयः
-समाधिर्यस्यासौ तथोक्त इति व्याख्यानं प्रक्रमविरुद्धमिति भावेनान्यथा
-व्याख्याति **समाधिने**ति। समाधिरपि ब्रह्मेत्यर्थः।
+॥4.24॥ ननु कर्मस्वरूपं प्रतिज्ञाय सङ्क्षेपविस्तराभ्यां प्रतिपाद्योपसंहृतं किमिदं ब्रह्मार्पणमित्यनेनोच्यते इत्यत आह **ज्ञानावस्थिते**ति। एतेनइति यो जानाति इत्यध्याहारोऽत्र सूचितो भवति। अत्रार्पणादेः ब्रह्मस्वरूपत्वमुच्यत इत्यन्यथा प्रतीतिनिरासायाह **सर्वमि**ति। कुत एतदित्यत आह **उक्तं ही**ति। सर्वस्य भगवदधीनत्वे प्रमाणमाह **सर्वमि**ति। प्रज्ञा ब्रह्म नेत्रं नेतृ यस्य तत्तथोक्तम्। एतं हि इत्यनेन सर्वान्तर्यामित्वमुच्यते ब्रह्मकर्म ब्रह्मविषयः समाधिर्यस्यासौ तथोक्त इति व्याख्यानं प्रक्रमविरुद्धमिति भावेनान्यथा व्याख्याति **समाधिने**ति। समाधिरपि ब्रह्मेत्यर्थः।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+ननु कुत्र स्वातन्त्र्याभिमानत्यागो विवक्षितः? किञ्च यज्ञर्थत्वमिति पृच्छति "कथमिति "। तत्परिहारायोत्तरप्रघट्टकमवतारयति ॥ ब्रह्मेति ॥ अत्रार्पणादीनां ब्रह्मैक्यमुच्यते, नाभिमानपरित्यागप्रकार इत्यन्यथाप्रतीतिनिरासायाह ॥ ब्रह्मणीति ॥ प्रतीतार्थ एव किं न स्यादित्यतः स्वोक्तार्थे स्मृतिसम्मतिमाह ॥ एक इति ॥ अनेन हविरादिषु स्वस्य स्वातन्त्र्यमनिरूप्य ब्रह्माधीनतां ज्ञात्वा होमादिकरणं स्वातन्त्र्याभिमानपरित्यागः । ब्रह्मार्पणं तु यज्ञार्थत्वमित्युक्तं भवति ॥
 </details>
 
 <details><summary>Subba Rau</summary>
@@ -1105,6 +1412,62 @@ Brahman is the offering, Brahman the oblation; by Brahman is the oblation poured
 (a) He who knows that Brahman is the means, Brahman is the offering, Brahman is the fire, Brahman is the act of offering, Brahman the sacrifice together with meditation, by him alone Brahman is to be reached.
 
 (b) He who knows that the act of offering is in Brahman, the material Brahman, the fire is for Brahman, the act of offering is by Brahman, Karma together with meditation is intended for Brahman—by him alone Brahman is to be reached.
+
+V. Arpana is used in the sense of that by which anything is offered, such as sacrificial ladles, etc.; hence it is translated by the word means. The means, the substances to be offered and the fire are given as identical with Brahman, Likewise, the Karma or any sacred act as a whole together with meditation or the devout attitude of mind is to be taken in the same relation. Brahmana hutam should also be taken as Brahman hutam so as to accord with the general construction of the sentence, thereby meaning 'Brahman is the act of throwing the offerings into the fire.' All these things are spoken of as identical with Brahman in order to convey the idea that they all depend upon Brahman alone for their very existence and usefulness. So it is said, 'since everything rests in Thy power Thou art thought to be everything.' At the end of this verse an ellipsis should be supplied thus, 'He who thus knows Me.' It is hereby distinctly shown that the perfect knowledge of the Lord conveyed by the expression with mind steadied by wisdom is of the above description.
+
+Second version. Or Brahmana hutam may be taken as indicative of relation also of the rest to Brahman. The first compound is to be taken as Saptami (Locative) Tatpurusha; and the other compounds as genitive Tatpurusha, samadhina construes with Karma in the compound Brahma-karma which is not a compound in the first interpretation. The sense is: The means, offerings, etc., all belong to Brahman, the absolute master. By this,—the resignation of agentship referred to by the attribute released in the foregoing verse and spoken of as a necessary part of the sacred duties, in what respect and to whom should it be made? In whose power does that being rest afterwards? And who is that Yagna towards whom duties are enjoined?—all these questions are answered. To renounce absolute agentship or mastership in respect of duties, the means and materials, and to consider everything to be at the disposal of Brahman become Yagna or real worship by resigning everything to the Lord Vishnu. (24)
+
+A. The description of Karma in general has been given that it consists in observing the duties prescribed for the several castes and orders with the knowledge that all activity is under the control of the Lord and everything done is an offering to Him. That Karma is now declared to take the forms of different sacrifices, etc.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम् । ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना इत्यत्र कृतपुण्यस्य ब्रह्मण्येवार्पणं ब्रह्मार्पणम् । ब्रह्मणः सम्बन्धि हविः ब्रह्महविः । ब्रह्मणः अग्निः ब्रह्माग्निः तस्मिन् । ब्रह्मणा ब्रह्मप्रेरितेन यजमानाख्यब्राह्मणेन हुतम् । ब्रह्मण्येवार्पणं कार्यम्, हविषि अग्नौ च ब्रह्मणः सन्निधानं स्मर्तव्यम् । ‘न ऋते त्वत्क्रियते किञ्चन’ इति श्रुतेः ब्रह्म- प्रेरितेनैव मया होमः कृत इति च ध्येयम् । एवं ब्रह्मकर्मसमाधिना ब्रह्मण्येव कर्मविषयकचित्तसमाधानवता तेन यजमानेन अन्ते ब्रह्मैव गन्तव्यं भवतीति योजना । मोक्षदशायामपि गन्तव्यस्य ब्रह्मणो गन्तुर्जीवस्य च गम्यगन्तृभावेन भेदकथनात् ब्रह्मणा हुतमित्यत्र सांसरिकजीवस्याभेदकथनं पूर्वोत्तरविरुद्धम् । जडभूतार्पणक्रियायाः, जडस्य हविषः, जडभूताग्नेश्व ब्रह्मैवार्पणं, ब्रह्मैव हवि- रित्यादिना ऐक्यकथनं पूर्वोत्तरविरुद्धं स्वमतविरुद्धञ्च ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ उपसंहृतमिति ॥ पिण्डकृत्योक्तमित्यर्थः । यो जनानीति ॥ अर्पणादिकं ब्रह्माधीनमिति यो जानाति तेनैव ब्रह्म गन्तव्यमिति सम्बन्धः । अन्यथा तेनेति तच्छब्दासङ्गतिरिति भावः ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ सङ्क्षेपविस्तराभ्यामिति ॥ ‘कर्मण्यकर्म’ (४.१८) इति सङ्क्षेपतः । ‘यस्य’ (४.१९) इत्यादिश्लोकैर् विस्तरतः । उपसंहृतम् ‘गतसङ्गस्य’ इत्यनेनेत्यर्थः । एतेनेति ॥ ज्ञानावस्थितचेतस्त्वस्पष्टनरूपत्वकथनेनेत्यर्थः ॥ यो जानातीति ॥ तथा चार्पणादिकं ब्रह्माधीनमिति यो जानाति तेनैव ब्रह्म गन्तव्यमिति योजना सूचिता भवति । अन्यथा ‘तेन’ इति तच्छब्दोऽसङ्गतः स्यादिति भावः ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ प्रतिज्ञाय ‘कर्म प्रवक्ष्यामि’ इत्यनेन । सङ्क्षेपविस्तराभ्यां ‘कर्मण्यकर्म’ इति सङ्क्षेपः । ‘यस्य सर्वे समारम्भाः’ इति पञ्चश्लोक्या विस्तार इति विवेकः । उपसंहृतं ‘गतसङ्गस्य’ इत्यनेन । एतेनेति ॥ ‘ज्ञानावस्थितचेतस्त्वम्’ इति गमनिकाभाष्येण ॥ तच्छब्दश्रवणात् ‘यच्छब्दः’, ज्ञानपदोपादानाद् ‘जानाति’ इति शब्दश्चात्र श्लोकेऽध्याहर्तव्य इति सूचयतीत्यर्थः । इति यो जानाति तेन ब्रह्म गन्तव्यमिति सम्बन्ध इति भावः ॥ अर्पणादेरिति ॥ अर्प्यते समर्प्यते अनेनेति अर्पणं जुह्वादि । आदिशब्देन हविरादि ग्राह्यम्, तस्येत्यर्थः ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+प्रतिज्ञायेति ॥ ‘किं कर्म ’ (४.१६) इति श्लोके कर्म प्रवक्ष्यामि इति प्रतिज्ञाय कर्मण्यकर्म’ (४.१८) इति श्लोके सङ्क्षेपेण ‘यस्य’ इत्यादिश्लोकचतुष्टये विस्तरेण प्रतिपाद्य, पञ्चमे ‘गतसङ्गस्य’ (४.२३) इत्यत्रोपसंहृतमित्यर्थः ॥ इत्यध्याहारोऽ-त्रेति ॥ अत्र ‘श्लोके’ इति भावः ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ यो जानातीति ॥ अर्पणादिकं ब्रह्माधीनमिति यो जानाति, तेनैव ब्रह्म गन्तव्यम् इति सम्बन्धः । अन्यथा तेनेति तच्छब्दोऽसङ्गतः स्यादिति भावः ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+न हि महीं प्राप्य भगवच्चरणारविन्दस्नेहं विनाऽल्पफल-स्वर्गादिस्नेहं त्यजति । तथा शरीरतत्क्रियादेर्भगवदधीनत्वज्ञानं विना अहंममताभिमान-हानिस्तत्रेति गतसङ्गस्य मुक्तस्य यत् परमेश्वरज्ञानित्वमर्थात् प्रतीयते तदतिस्फुटं करोतीत्याह– ज्ञानेति ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+यत्सामान्यतो भगवतो सर्वकर्तृत्वाख्यज्ञानमुक्तं तत्प्रपञ्चकत्वे-नोत्तरश्लोकमवतारयति– ज्ञानेति ॥ ननु कथं सर्वब्रह्मैक्यमुच्यते ? इत्यत आह– सर्वमिति ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+कथमभिनमानत्यागः । ब्रह्माप्रणमित्यादि । ब्रह्मण्यर्पणं ब्रह्मार्पणम् । ब्रह्मणो हविः । ब्रह्मणोऽग्नौ । ब्रह्मणः कर्म । समाधिना सह । समाधिरपि तदधीन इत्यर्थः । "एकः स्वतन्त्रो भगवांस्तदीयं त्वन्यदुच्यते ." इति भारते ॥ २४ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अर्प्यतेऽनेनेति करणमधिकरणं देशकालादि। एवं हविः त्यागप्रक्षेपक्रिययोः साक्षात् कर्मकारकम्। तदपि ब्रह्म। एवं यत्र प्रक्षिप्यतेऽग्नौ सोऽपि ब्रह्मैव। ब्रह्माग्नौ इति समस्तं पदम्। एवं येन कर्त्रा यजमानेन हविस्त्यज्यते येनर्त्विजा वा हुतं सोऽपि ब्रह्म। तेन यागकर्त्रा यद्गम्यं फलं तदपि ब्रह्म। हवनरूपक्रियाऽपि ब्रह्म। सर्वत्रार्पणादिषु ब्रह्माधीनत्वाद् ब्रह्मपदप्रयोगः¹ ‘धान्यमसि धिनुहि देवान्’ इति ऋतुषद्गवाचकधान्यपदस्य धान्याधीने तण्डुले प्रयोगात्। ब्रह्माश्रितत्वं तु ‘यस्मिन् द्यौः’² इत्यादिना प्रसिद्धम्। ततो जातत्वाद्वा तद्व्यपदेशः। ‘ब्राह्मणोऽस्य मुखम्’³ इत्यादिवत् ‘इग्यणः सम्प्रसारणम्’⁴ इत्यत्र सम्प्रसारणाज्जातो वर्णः सम्प्रसारणमिति महाभाष्योक्तेः। अस्तु वा सर्वत्र समस्तं पदं ब्रह्मार्पणम् इत्यादि। तथा च ब्रह्माधीनक्रिया, तया ब्रह्माधीनफलमित्यनुसन्धानेन कर्मकरणादन्तःकरणशुद्धिद्वारा ज्ञानभक्तिमहाप्रसाद्मुक्तिपर्यवसायि भवति कर्म। नतु स्वर्गादिमात्रफलदमिति भावः। एवं सामान्यतः कर्मोक्तम्। तद्य यज्ञोपासनादिभेदेन भिन्नमित्याह - दैवमित्यष्टभिः॥ अन्तः बाह्यविषयनिरपेक्षमान्तरेवाभिव्यक्तस्वरूपसुखं यस्य सः अन्तःसुखः। आत्मन्यभिव्यक्तस्वरूपानन्द एवाराभो रमणं क्रीडा यस्य, नतु स्त्र्यादिविषयेषु सुखसाधने सः अन्तरारामः। कुत एतत् ? अत आह - अन्तर्ज्योतिरेव यः॥ अन्तरेवात्मनि ज्योतिर्विज्ञानं न बाह्येन्द्रियैः यस्य सः अन्तर्ज्योतिः। एवकारो विशेषणत्रयेऽपि सम्बद्ध्यते। असम्प्रज्ञातसमाधौ प्रतिभासकाभावान्न शब्दादीनामनुभवः। व्युत्थानकाले बाह्यदर्शनेऽपि चित्तविक्षेपाभावात् ब्रह्मदर्शनापेक्षया बाह्यदर्शनस्य दग्धपटन्यायेन वर्तमानस्यापि प्राचुर्यव्यावृत्तिः।¹ स योगी ब्रह्मणि परमानन्दघने स्वरूपे निर्वाणं समाप्तिं निर्वृत्तिरूपं सुखं स्वस्वरूपम् ब्रह्माधिगच्छति। ² नन्वब्रह्मभूतस्य कथम् ब्रह्मभावः ? अतः ब्रह्मभूतः ब्रह्मत्वस्य बृहद्गुणकत्वस्यैतन्निष्ठस्याविद्ययाऽऽवृतस्य, अविद्यानाशे तदाविर्भूतं भवति। 'ब्रह्मविद् ब्रह्मैव भवति'³ इति श्रुतेः। यथा भृङ्गं ध्यात्वा कीटो भृङ्गो भवति⁴ तद्वत्। अन्येषां तु⁵ चिन्मात्रस्य सदा स्फुरणात् तद्विन्नस्यावृतस्य पश्चादाविर्भवनीयस्य विशेषणस्याभावादसङ्गतोऽयं ग्रन्थः। पापक्षयादेवैतादृशं ज्ञानं भवतीत्याह - लभन्त इति॥
 </details>
 </details>
 
@@ -1174,164 +1537,12 @@ Brahman is the offering, Brahman the oblation; by Brahman is the oblation poured
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥4.24॥ प्रविलयस्वरूपमाह ब्रह्मार्पणमिति। भावाद्वैतं क्रियाद्वैतं
-द्रव्याद्वैतं उच्यते भगवता स्वमुखेन अग्निहोत्रं तथा दर्शपूर्णमासः
-पशुस्तथा। चातुर्मास्यानि सोमश्च क्रमात्पञ्चात्मको हरिः। तत्साधनं च स
-हरिः प्रयाजादिस्रुगादि यत्। प्राकृतं रूपमेतद्धि नित्यं काम्यं तु
-वैकृतम्। ज्ञानिनस्तदभिव्यक्तौ कर्तुर्मोक्षः क्रमाद्भवेत् इति
-निबन्धोक्तेः। तथाहि ज्ञानिनः सर्वं कर्म ब्रह्मार्पणं भवति। अर्पणं
-स्रुगादि ब्रह्म भवति हविर्ब्रह्म ब्रह्मणि अग्नौ ब्रह्मणा कर्त्रा हुतं
-ब्रह्मैव यज्ञस्तत्र फलं ब्रह्मैव प्राप्तव्यम्। केन ब्रह्मैव कर्म
-तत्समाधिनेति। प्रकृतिनिविष्टं सच्चिदानन्दकं पुरुषाभिधं ब्रह्मैव
-यद्यप्यप्राकृतं सर्वं भवति तथापि न जानात्यज्ञस्तत् विज्ञस्तु तदिदं
-ज्ञानयज्ञेन ब्रह्मोपासीताभेदभावात्। ननु ब्रह्मात्मैक्यस्य
-भेदात्यन्ताभावरूपत्वात् अंशत्वात् त्यागो भगवन्नियम्यत्वं च कथं इति चेत्
-उच्यते ब्रह्मात्मैक्येऽप्यभेदोऽस्य किं भेदसहनक्षमः। किंवा तदक्षमः
-श्रुत्या सिद्ध्यत्येतद्विचार्यते। अत्र केचिदाहुः तदक्षम इति। स्वमते तु
-भेदसहनक्षम एव। कुतः सत्कार्यवादस्यैव श्रौतत्वेन सृष्टिपूर्वदशायामपि
-सर्वसत्त्वात्। तथाहि सदेव सोम्येदमग्र आसीत् छा.उ.6।2।1 इति
-श्रुताविदमापुरोवर्त्तिनं प्रपञ्चं निर्दिश्य पूर्वकाले तस्य
-सद्रूपतामुक्त्वा ततो ब्रह्मरूपत्वं जगत्कारणत्वं च बोधयित्वा
-तस्माद्वितीयत्वं वक्ति। ततः तद्धैक आहुः छा.उ.6।2।1
-इत्यादिनाऽसत्कार्यवादमाशङ्क्य कुतस्तु खलु सौम्यैवं स्यात् छां0उ₀6।2।2
-इत्यादिना तन्निषेधति। एवं सति आकारकार्यत्वप्रभृतयो धर्मा यदि ब्रह्मणि
-पूर्वं न स्युस्तदाऽसत्कार्यवादनिरासिका सत्कार्यबोधिका च श्रुतिः पीड्येत।
-अत उभयसामञ्जस्यार्थं तत्तद्धर्मादिविशिष्टमेकमेव ब्रह्म कारणमिति
-मन्तव्यम्। तता सति यथेदानीं कार्याणां तत्तदाकाराणां च परस्परं भेदः
-कारणेन सह चाभेदः कार्यत्वादिरूपेण भेदश्च लोके कटककुण्डलसुवर्णप्रभृतीनां
-दृश्यते तथा ब्रह्मजगतोरपीति मन्तव्यः। एवंमंशांशिनोर्जीवब्रह्मणोरपि
-सुवर्णखण्डसुवर्णयोरिव सृष्टिप्राकट्याविर्भावतिरोभावाभ्यामेव तदुपपत्तिः
-अन्यथाऽव्याकृतश्रुतिविरोधापत्तिः। पुरुषविधब्राह्मणे हि
-सृष्टिमुक्त्वाऽग्रे तद्धेदं तर्ह्यव्याकृतमासीत्तन्नामरूपाभ्यामेव
-व्याक्रियतेऽसौ नामाऽयमिति इद ँ् रूप इति (नामाऽयमिद ँ् रूप इति)
-तदिदमप्येतर्हि नामरूपाभ्यामेव व्याक्रियतेऽसौ नामाऽयमिद ँ् रूप इति
-बृ.उ.1।4।7 इति। अत्र नामरूपत्र्याकरणे लौकिकमेवोदाहरणं तत्साधनायाह। लोके
-च सिद्धमेव वस्तु नामरूपाभ्यां व्याक्रियते इति सृष्टिपूर्वदशायामपि तस्य
-सिद्धत्वमेव व्यक्तीभवतीति नासत्कार्यवादः प्रामाणिकः। भागवते तृतीयस्कन्धे
-10।1213 चविश्वं वै ब्रह्म तन्मात्रं संस्थितं विष्णुमायया। ईश्वरेण
-परिच्छिन्नं कालेनाव्यक्तमूर्तिना। यथेदानीं तथाऽग्रे च पश्चादप्येतदीदृशम्
-इति कालत्रये एकरूपामेव सर्वस्य स्थितिमाह।
-इदमेवाविरोधाध्यायेऽसद्व्यपदेशाधिकरणे व्यासचरणैरपि व्युत्पादितम्। असद्वा
-इदमग्र आसीत् तै.उ.2।7 इति श्रुतौ सृष्टिपूर्वदशायां यो जगतोऽसत्त्वेन
-व्यपदेशः सोऽव्याकृतत्वेन धर्मान्तरेण विद्यमानत्वेऽपि
-व्याकृतत्वेनाविद्यमानत्वात् तदात्मानं स्वयमकुरुत तै.उ.2।7 इति वाक्यशेषेण
-तथाऽवगमात्इदं इति प्रयोगात्आसीत् इति प्रयोगाच्च अन्यथा तद्विरोधापत्तेः
-नित्यस्य समवायस्य सम्बन्धस्य द्विनिष्ठत्वेन कार्याभावे तदभावापत्तेः
-तन्नित्यताहानेश्च। असम्बद्धोत्पत्तौ जगद्दृष्टान्तेन घटपटादीनामपि
-कार्याणां नियतावधिकत्वहानेश्च। न च यत्र यत्प्रागभावस्तदेव कार्यं ततः
-करणादुत्पद्यत इति नियमात् न नियतावधिकत्वभङ्ग इति वाच्यम्
-कारणावस्थातिरिक्तस्य प्रागभावस्यैवं वक्तुमशक्यत्वात् कपालावस्थां पश्यत्
-एवेह कपाले घटो भविष्यतीति प्रत्ययेन तथा निश्चयात् तदवस्थाव्यङ्ग्यस्य
-तदतिरिक्तस्य प्रागभावस्यैवाङ्गीकारे गौरवाच्च। न च उत्पत्तेः पूर्वं
-कार्यस्य सत्त्वे कर्तृव्यापारबाधप्रसक्तिरिति शङ्क्यम्
-कार्याभिव्यञ्जनार्थतया सार्थक्यात् तथा ब्रह्मवाक्याच्च।
-संवेष्टितपटप्रसारणादौ तथा निश्चयात्। न
-चैवमनुद्भूतसत्ताङ्गीकारेऽदृश्यप्रेतादिजनितदुःखवत् ततः
-क्वचिदर्थक्रियापत्तिरिति शङ्क्यम् अनुद्भूतगन्धरूपादौ व्यभिचारात्।
-योगेनाकुञ्चनप्राणायामादिनियमने जीवनमात्रस्य नियमनत्यागे
-आकुञ्चनप्रसारणादिरूपकार्यस्य च दर्शनेन तथा निश्चयादिति। एवं स्थिते
-सत्कार्यवादे सृष्टिपूर्वदशायामपि जगज्जीवयोः सत्त्वात् एकमेवाद्वितीयं
-ब्रह्म छां.उ.6।2।12 इत्याद्युक्तोऽभेदः तद्भिन्नतया जगज्जीवप्रतीत्यभावे
-पर्यवस्यन् भेदसहनक्षममेवाभेदं साधयतीति सृष्टिदशायां जगद्ब्रह्मणोः
-कार्यकारणभावात् जगज्जीवयोरंशांशिभावाच्च औपचारिको भवन्नपि न वास्तवं
-तमभेदं निहन्ति। तेनेदानीमपि भेदसहिष्णुरेवाभेदः। एवं सति
-नानात्वदर्शनभेददर्शनयोः भेदनिन्दाश्रवणमप्यभेदविरुद्धभेददर्शन एव
-पर्यवस्यतीति बोध्यम्। (यदा ह्येवैष) य एतस्मिन्नुदरमन्तरं कुरुते तै.उ.2।7
-इति श्रुतौकुरुते इतिपदेन क्रियारब्धस्य एव भेदनिन्दनात् आरम्भस्य च असतः
-सत्तायामेव पर्यवसानात् अभेदविरुद्ध एव क्रियमाणे भेद एव
-पर्यवस्यतीत्यभेदाविरुद्धभेददर्शने तु न निन्द्यत्वलेशोऽपीति बोध्यम्। एवं
-च परममुक्तिदशायामपि यथोदकं शुद्धे निषिक्तं (शुद्धमासिक्त) तादृगेव भवति
-एवं मुनेर्विजानत आत्मा भवति गौतम इति काठकश्रुत्या 4।15 आत्मनो
-ब्रह्मसाम्यश्रवणात् भिन्नप्रतीत्यभावस्वरूप एवाभेदः न तु भेदाभावस्वरूप
-इति सिध्यति। अत एव मैत्रेयीब्राह्मणे यत्र त्वस्य सर्वमात्मैवाभूत् तत्केन
-कं पश्येत् बृ.उ.4।5।15 इत्यादिना यदितरज्ञानश्रवणं तदपि
-द्वैतदृष्टिनिवृत्तावेव पर्यवस्यति न तु द्वैताभावे। एतदग्रे
-द्वैतीयकमैत्रेयीब्राह्मणे यद्वैतन्न पश्यति पश्यन् वै तत् (द्रष्टत्वं) न
-पश्यति न हि द्रष्टुर्दृष्टेर्विपरिलोपो भवति (विद्यते) अविनाशित्वात् न तु
-तद्वितीयमस्ति (ततोऽन्यद्वितीयमस्ति) ततोऽन्यद्विभक्तं (यत्) पश्येत्
-बृ.उ.4।3।23 इत्यादिभिरन्यादर्शने पश्यत एव अदर्शनस्य द्वितीयत्वाभावस्य
-विभागभावस्य अन्यत्वाभावस्य च हेतुतया श्रावणेन तथा निश्चयात्। अग्रे च
-यत्र वाऽन्यदिव स्यात् बृ.उ.4।3।31 इत्यादिना
-वैलक्षण्यहेतुकमन्यदर्शनमनूद्य यत्र त्वस्य सर्वमात्मैवाभूत्तत् केन৷৷.
-बृ.उ.4।5।15 इत्यादिना स्वस्य द्रष्टृविभागेन विज्ञातृविज्ञाने तं केन
-विजानीयात् सैवश्रु. इति अनेन ज्ञानकरणाभावं हेतुत्वेन वक्ति इत्यतोऽपि तथा
-निश्चयात्। अन्यथा पूर्वब्राह्मण एव मैत्रेयीमोहनिवृत्त्या पुनर्द्वितीयं
-ब्राह्मणं न वदेत्। अतस्तत्र यः सन्दिग्धोऽर्थः तन्निश्चायनार्थमेव
-द्वितीयं ब्राह्मणमिति भेददर्शनाभावरूप एव अभेदः न तु भेदाभावरूप इति
-भेदसहिष्णुरेवाभेदः। यत्तु बहु स्यां छां.उ.6।2।3 इति श्रुतौ सृष्ट्यारम्भे
-एकस्य बहुत्वश्रावणात् पूर्व जगदाद्यभाव एव श्रुत्यभिमतःन तु कार्यस्यापि
-सत्त्वम्। तथा सति इदं सर्वमसृजत् बृ.उ.1।2।5 इति श्रुतिविरोधः अतः
-सृष्टितः पूर्वमसत्त्वादभेदविरोध्येव स इत्यर्द्धवैनाशिकमतमेव साधीय इति
-तन्मन्दम् तद्धैक आहुरसदेवेदमग्र आसीत् छा.उ.6।2।1 इत्याद्यनूद्य कुतः खलु
-(सोम्यैमाः प्रजाः) सोम्यैवं स्यात् छां.उ.6।2।2 इति श्रुत्यैव
-तन्निषेधात्। न च तत्र कारणसत्ताया एव निषेधः न तु कार्यसत्तायाः कथमसतः
-सज्जायेत इति श्रुत्या तथा निश्चयादिति वाच्यम् पूर्वं कार्यस्यासत्त्वे
-तद्धेदं तर्ह्यव्याकृतमासीत् बृ.उ.1।4।7 इति श्रुतिविरोधापत्तेः। अत्रतर्हि
-इत्यनेन सृष्टिपूर्वकालं लक्षीकृत्य इदमानिर्दिष्टस्य
-जगतस्तदानीमव्याकृतत्वमपि नानुवदेत् स्वरूपस्यैवाभावात्। अतः बहु स्यां
-छा.उ.6।2।3 इत्यत्रापि बहुत्वादेरव्याकृतत्वमेवोच्यते सतः न त्वसतः सत्ता
-सृजनमपि नामरूपव्याकरणमेव अन्यथा प्रागिव सृष्टिदशायामपि
-व्यवहाराभावप्रसङ्गात्। एवं सिद्धे सर्वदासत्वेऽद्वैतश्रुतिविरोधाय तदानीमपि
-परापरभावघटित एव ब्रह्मत्वेनैव रूपेणाविरोध इदानीमि वेति मन्तव्यम्।
-एतावान् परं विशेषः यदिदानीमविद्यावलिप्ताल्पबुद्धित्त्वान्न प्रतीयते
-तदानीं तु करणग्रामलयादिति। एवं च परममुक्तावपि परापरभावघटितो भेदसहनक्षम
-एवाभेदः ब्रह्मरूपस्यैव तथात्वात्। अत एव दशमस्कन्धे 85।23 भागवते यत्र
-भगवता श्रीवसुदेवं प्रति अखण्डब्रह्मज्ञानोपदेशः कृतस्तत्र
-वसुदेवोक्तमङ्गीकृत्य अहं यूयमसावार्यः इत्यनेन सर्वेषां तथात्वमुक्त्वा
-ब्रह्माण्डानन्त्यमारोपितज्ञानदृष्टिं च निवारयितुं आत्मा ह्येकः
-स्वयञ्ज्योतिः भाग.10।85।24 इत्यनेन
-सर्वत्रात्मैक्यनानात्वदृष्टेश्चौपाधिकत्वेन भ्रान्तत्वं निरूप्य खं
-वायुर्ज्योतिरापो भूः इति द्वितीये (श्लोके 26)
-स्वादिपञ्चमहाभूतदृष्टान्तेन नानात्वस्य वास्तवत्वमुपाधिव्यङ्ग्यत्वं च
-वदति अन्यथा पूर्वश्लोक एव नानात्वदृष्टेर्गुणोपाधिकत्वेन भ्रान्तत्वे
-बोधिते तत एव नानात्वस्य निवृत्तत्वात् खादिपञ्चमहाभूतदृष्टान्तेन
-पुनर्नानात्वप्राप्तिं न स्थापयेत्। अतोऽखण्डब्रह्मवादेऽप्यंशादिनानात्वस्य
-विद्यमानत्वात् परापरभावादिभेदसहिष्णुरेवाभेदो भगवदभिमतो भातीति
-बोध्यम्। किञ्च इदं सर्वं यदयमात्मा बृ.उ.2।4।64।5।7 इत्यन्तेन सर्वस्य
-ब्रह्मत्वे बोधिते कथं सर्वस्य ब्रह्मत्वं इत्याकाङ्क्षायां
-दुन्दुभ्यादिदृष्टान्तैरवान्तरसर्वग्रहणं दुन्दुभ्यादिशब्दग्रहणेनैव
-अवान्तरसर्वशब्दग्रहणवत् आत्मग्रहणेनैव तदभिन्नावान्तरसर्वग्रहणम्।
-अग्निधूमदृष्टान्तेन ब्रह्मणः सकाशाद्वैदादिसर्वोत्पत्तिं चोक्त्वा स यथा
-सर्वासामपां समुद्र एकायनं बृ.उ.2।4।11 इत्यादिभिर्बहुदृष्टान्तैः
-सर्वाधारत्वं निरूपयति। यदि सृष्ट्यभावदशायां सर्वस्यैकरूप्यमेव स्यात् तदा
-दुन्दुभिशब्दादीन् समुद्रादींश्च नानादृष्टान्तान्न वदेत्
-दुन्दुभिशब्ददृष्टान्तेन सर्वस्य ब्रह्मरूपतया एकेनैव समुद्रदृष्टान्तेन
-ब्रह्मणः सर्वाधारत्वस्य च सिद्धेः। अतः सृष्ट्यभावदशायामपि
-नानात्वाविरुद्धमेव स्वरूपैक्यं एवं वाऽरे (अयमात्मा) इदं महद्भूतं
-बृ.उ.2।4।12 इत्यादिना प्रेत्यसंज्ञाभावकथनेन पूर्वसंज्ञानस्यैव बोधनात्।
-तच्च ज्ञानं भेदाविरुद्धसम्पदात्मकमभेदमेव बोधयतीति प्रागुपपादितं अतो न
-कोऽपि संशयः। एवं सति तद्गुणसारत्वात्तद्व्यपदेश इत्यत्र ब्रह्मांशे जीवे
-ब्रह्मत्वव्यपदेश औपचारिकः स च मुक्तावपि तुल्यः
-पूर्वोक्तसत्कारणतावादसिद्धस्य भेदस्यानपायादिति। एवं प्रलयदशायां जडस्यापि
-बोध्यम्। एवं ब्रह्मणो निरंशत्वेऽपि सांशत्वं विरुद्धधर्माश्रयत्वादुपपन्नं
-एवं जगतो हविरादेश्च प्रकृतस्य ब्रह्मत्वं भावनीयं तथात्वेऽपि
-कार्यत्वमपीति सर्वं सुस्थम्। अयमेव भावाद्वैतपदार्थः
-कार्यकारणवस्त्वैक्यमर्शनं पटतन्तुवदिति निरूपितम्। अक्षरार्थस्तु
-भावमात्रस्य जगत्कारणेन सहैक्यमर्शनं पटतन्तुवदिति। यद्यपि नैकविधं
-जगत्तथापि भगवत ईश्वरादुद्भूतं न ततोऽतिरिच्यते तद्योगमायात एव
-तत्सच्चिदान्दांशप्रपञ्चरूपं सर्वं तत्त्वतः परिणतम् यथोक्तं
-तात्त्विकोऽन्यथाभावः परिणामः अतात्त्विकोऽन्यथाभावोविवर्तः इति। कार्यं न
-विवर्त्तात्मकं भूमितो घटपटादिकमिव वस्तुतः पार्थिवं न ततोऽतिरिच्यते
-प्रलयेऽव्याकृततया तदभिन्नरूपतावगमात्। एवमत्रापि कार्यदशायां सर्वं न
-ततोऽतिरिक्तं भाव्यम्। यद्यपि साङ्ख्ये कारणत्वं प्रकृतेरिति प्राकृतमेव
-घटादिजगदित्युक्तं तथाप्यत्र जगतः प्राकृतत्वमस्तु इत्यतो
-मतान्तरेऽभ्युपेताया अपि प्रकृतेः स्वमते तदंशत्वात् कारणत्वमेव न
-मुख्यकारणमिति सङ्क्षेपः। तदिदमनेकविधब्रह्मोपासनायामभेदभावनायां भगवतः
-सच्चिदानन्दांशप्रपञ्चभूतं कार्यं कारणानन्यत्वेन भातंब्रह्मवादिनां
-ज्ञानिनां ब्रह्मयज्ञ एवेति निरूपितम्।
+॥4.24॥ प्रविलयस्वरूपमाह ब्रह्मार्पणमिति। भावाद्वैतं क्रियाद्वैतं द्रव्याद्वैतं उच्यते भगवता स्वमुखेन अग्निहोत्रं तथा दर्शपूर्णमासः पशुस्तथा। चातुर्मास्यानि सोमश्च क्रमात्पञ्चात्मको हरिः। तत्साधनं च स हरिः प्रयाजादिस्रुगादि यत्। प्राकृतं रूपमेतद्धि नित्यं काम्यं तु वैकृतम्। ज्ञानिनस्तदभिव्यक्तौ कर्तुर्मोक्षः क्रमाद्भवेत् इति निबन्धोक्तेः। तथाहि ज्ञानिनः सर्वं कर्म ब्रह्मार्पणं भवति। अर्पणं स्रुगादि ब्रह्म भवति हविर्ब्रह्म ब्रह्मणि अग्नौ ब्रह्मणा कर्त्रा हुतं ब्रह्मैव यज्ञस्तत्र फलं ब्रह्मैव प्राप्तव्यम्। केन ब्रह्मैव कर्म तत्समाधिनेति। प्रकृतिनिविष्टं सच्चिदानन्दकं पुरुषाभिधं ब्रह्मैव यद्यप्यप्राकृतं सर्वं भवति तथापि न जानात्यज्ञस्तत् विज्ञस्तु तदिदं ज्ञानयज्ञेन ब्रह्मोपासीताभेदभावात्। ननु ब्रह्मात्मैक्यस्य भेदात्यन्ताभावरूपत्वात् अंशत्वात् त्यागो भगवन्नियम्यत्वं च कथं इति चेत् उच्यते ब्रह्मात्मैक्येऽप्यभेदोऽस्य किं भेदसहनक्षमः। किंवा तदक्षमः श्रुत्या सिद्ध्यत्येतद्विचार्यते। अत्र केचिदाहुः तदक्षम इति। स्वमते तु भेदसहनक्षम एव। कुतः सत्कार्यवादस्यैव श्रौतत्वेन सृष्टिपूर्वदशायामपि सर्वसत्त्वात्। तथाहि सदेव सोम्येदमग्र आसीत् छा.उ.6।2।1 इति श्रुताविदमापुरोवर्त्तिनं प्रपञ्चं निर्दिश्य पूर्वकाले तस्य सद्रूपतामुक्त्वा ततो ब्रह्मरूपत्वं जगत्कारणत्वं च बोधयित्वा तस्माद्वितीयत्वं वक्ति। ततः तद्धैक आहुः छा.उ.6।2।1 इत्यादिनाऽसत्कार्यवादमाशङ्क्य कुतस्तु खलु सौम्यैवं स्यात् छां0उ॰6।2।2 इत्यादिना तन्निषेधति। एवं सति आकारकार्यत्वप्रभृतयो धर्मा यदि ब्रह्मणि पूर्वं न स्युस्तदाऽसत्कार्यवादनिरासिका सत्कार्यबोधिका च श्रुतिः पीड्येत। अत उभयसामञ्जस्यार्थं तत्तद्धर्मादिविशिष्टमेकमेव ब्रह्म कारणमिति मन्तव्यम्। तता सति यथेदानीं कार्याणां तत्तदाकाराणां च परस्परं भेदः कारणेन सह चाभेदः कार्यत्वादिरूपेण भेदश्च लोके कटककुण्डलसुवर्णप्रभृतीनां दृश्यते तथा ब्रह्मजगतोरपीति मन्तव्यः। एवंमंशांशिनोर्जीवब्रह्मणोरपि सुवर्णखण्डसुवर्णयोरिव सृष्टिप्राकट्याविर्भावतिरोभावाभ्यामेव तदुपपत्तिः अन्यथाऽव्याकृतश्रुतिविरोधापत्तिः। पुरुषविधब्राह्मणे हि सृष्टिमुक्त्वाऽग्रे तद्धेदं तर्ह्यव्याकृतमासीत्तन्नामरूपाभ्यामेव व्याक्रियतेऽसौ नामाऽयमिति इद ँ् रूप इति (नामाऽयमिद ँ् रूप इति) तदिदमप्येतर्हि नामरूपाभ्यामेव व्याक्रियतेऽसौ नामाऽयमिद ँ् रूप इति बृ.उ.1।4।7 इति। अत्र नामरूपत्र्याकरणे लौकिकमेवोदाहरणं तत्साधनायाह। लोके च सिद्धमेव वस्तु नामरूपाभ्यां व्याक्रियते इति सृष्टिपूर्वदशायामपि तस्य सिद्धत्वमेव व्यक्तीभवतीति नासत्कार्यवादः प्रामाणिकः। भागवते तृतीयस्कन्धे 10।1213 चविश्वं वै ब्रह्म तन्मात्रं संस्थितं विष्णुमायया। ईश्वरेण परिच्छिन्नं कालेनाव्यक्तमूर्तिना। यथेदानीं तथाऽग्रे च पश्चादप्येतदीदृशम् इति कालत्रये एकरूपामेव सर्वस्य स्थितिमाह। इदमेवाविरोधाध्यायेऽसद्व्यपदेशाधिकरणे व्यासचरणैरपि व्युत्पादितम्। असद्वा इदमग्र आसीत् तै.उ.2।7 इति श्रुतौ सृष्टिपूर्वदशायां यो जगतोऽसत्त्वेन व्यपदेशः सोऽव्याकृतत्वेन धर्मान्तरेण विद्यमानत्वेऽपि व्याकृतत्वेनाविद्यमानत्वात् तदात्मानं स्वयमकुरुत तै.उ.2।7 इति वाक्यशेषेण तथाऽवगमात्इदं इति प्रयोगात्आसीत् इति प्रयोगाच्च अन्यथा तद्विरोधापत्तेः नित्यस्य समवायस्य सम्बन्धस्य द्विनिष्ठत्वेन कार्याभावे तदभावापत्तेः तन्नित्यताहानेश्च। असम्बद्धोत्पत्तौ जगद्दृष्टान्तेन घटपटादीनामपि कार्याणां नियतावधिकत्वहानेश्च। न च यत्र यत्प्रागभावस्तदेव कार्यं ततः करणादुत्पद्यत इति नियमात् न नियतावधिकत्वभङ्ग इति वाच्यम् कारणावस्थातिरिक्तस्य प्रागभावस्यैवं वक्तुमशक्यत्वात् कपालावस्थां पश्यत् एवेह कपाले घटो भविष्यतीति प्रत्ययेन तथा निश्चयात् तदवस्थाव्यङ्ग्यस्य तदतिरिक्तस्य प्रागभावस्यैवाङ्गीकारे गौरवाच्च। न च उत्पत्तेः पूर्वं कार्यस्य सत्त्वे कर्तृव्यापारबाधप्रसक्तिरिति शङ्क्यम् कार्याभिव्यञ्जनार्थतया सार्थक्यात् तथा ब्रह्मवाक्याच्च। संवेष्टितपटप्रसारणादौ तथा निश्चयात्। न चैवमनुद्भूतसत्ताङ्गीकारेऽदृश्यप्रेतादिजनितदुःखवत् ततः क्वचिदर्थक्रियापत्तिरिति शङ्क्यम् अनुद्भूतगन्धरूपादौ व्यभिचारात्। योगेनाकुञ्चनप्राणायामादिनियमने जीवनमात्रस्य नियमनत्यागे आकुञ्चनप्रसारणादिरूपकार्यस्य च दर्शनेन तथा निश्चयादिति। एवं स्थिते सत्कार्यवादे सृष्टिपूर्वदशायामपि जगज्जीवयोः सत्त्वात् एकमेवाद्वितीयं ब्रह्म छां.उ.6।2।12 इत्याद्युक्तोऽभेदः तद्भिन्नतया जगज्जीवप्रतीत्यभावे पर्यवस्यन् भेदसहनक्षममेवाभेदं साधयतीति सृष्टिदशायां जगद्ब्रह्मणोः कार्यकारणभावात् जगज्जीवयोरंशांशिभावाच्च औपचारिको भवन्नपि न वास्तवं तमभेदं निहन्ति। तेनेदानीमपि भेदसहिष्णुरेवाभेदः। एवं सति नानात्वदर्शनभेददर्शनयोः भेदनिन्दाश्रवणमप्यभेदविरुद्धभेददर्शन एव पर्यवस्यतीति बोध्यम्। (यदा ह्येवैष) य एतस्मिन्नुदरमन्तरं कुरुते तै.उ.2।7 इति श्रुतौकुरुते इतिपदेन क्रियारब्धस्य एव भेदनिन्दनात् आरम्भस्य च असतः सत्तायामेव पर्यवसानात् अभेदविरुद्ध एव क्रियमाणे भेद एव पर्यवस्यतीत्यभेदाविरुद्धभेददर्शने तु न निन्द्यत्वलेशोऽपीति बोध्यम्। एवं च परममुक्तिदशायामपि यथोदकं शुद्धे निषिक्तं (शुद्धमासिक्त) तादृगेव भवति एवं मुनेर्विजानत आत्मा भवति गौतम इति काठकश्रुत्या 4।15 आत्मनो ब्रह्मसाम्यश्रवणात् भिन्नप्रतीत्यभावस्वरूप एवाभेदः न तु भेदाभावस्वरूप इति सिध्यति। अत एव मैत्रेयीब्राह्मणे यत्र त्वस्य सर्वमात्मैवाभूत् तत्केन कं पश्येत् बृ.उ.4।5।15 इत्यादिना यदितरज्ञानश्रवणं तदपि द्वैतदृष्टिनिवृत्तावेव पर्यवस्यति न तु द्वैताभावे। एतदग्रे द्वैतीयकमैत्रेयीब्राह्मणे यद्वैतन्न पश्यति पश्यन् वै तत् (द्रष्टत्वं) न पश्यति न हि द्रष्टुर्दृष्टेर्विपरिलोपो भवति (विद्यते) अविनाशित्वात् न तु तद्वितीयमस्ति (ततोऽन्यद्वितीयमस्ति) ततोऽन्यद्विभक्तं (यत्) पश्येत् बृ.उ.4।3।23 इत्यादिभिरन्यादर्शने पश्यत एव अदर्शनस्य द्वितीयत्वाभावस्य विभागभावस्य अन्यत्वाभावस्य च हेतुतया श्रावणेन तथा निश्चयात्। अग्रे च यत्र वाऽन्यदिव स्यात् बृ.उ.4।3।31 इत्यादिना वैलक्षण्यहेतुकमन्यदर्शनमनूद्य यत्र त्वस्य सर्वमात्मैवाभूत्तत् केन… बृ.उ.4।5।15 इत्यादिना स्वस्य द्रष्टृविभागेन विज्ञातृविज्ञाने तं केन विजानीयात् सैवश्रु. इति अनेन ज्ञानकरणाभावं हेतुत्वेन वक्ति इत्यतोऽपि तथा निश्चयात्। अन्यथा पूर्वब्राह्मण एव मैत्रेयीमोहनिवृत्त्या पुनर्द्वितीयं ब्राह्मणं न वदेत्। अतस्तत्र यः सन्दिग्धोऽर्थः तन्निश्चायनार्थमेव द्वितीयं ब्राह्मणमिति भेददर्शनाभावरूप एव अभेदः न तु भेदाभावरूप इति भेदसहिष्णुरेवाभेदः। यत्तु बहु स्यां छां.उ.6।2।3 इति श्रुतौ सृष्ट्यारम्भे एकस्य बहुत्वश्रावणात् पूर्व जगदाद्यभाव एव श्रुत्यभिमतःन तु कार्यस्यापि सत्त्वम्। तथा सति इदं सर्वमसृजत् बृ.उ.1।2।5 इति श्रुतिविरोधः अतः सृष्टितः पूर्वमसत्त्वादभेदविरोध्येव स इत्यर्द्धवैनाशिकमतमेव साधीय इति तन्मन्दम् तद्धैक आहुरसदेवेदमग्र आसीत् छा.उ.6।2।1 इत्याद्यनूद्य कुतः खलु (सोम्यैमाः प्रजाः) सोम्यैवं स्यात् छां.उ.6।2।2 इति श्रुत्यैव तन्निषेधात्। न च तत्र कारणसत्ताया एव निषेधः न तु कार्यसत्तायाः कथमसतः सज्जायेत इति श्रुत्या तथा निश्चयादिति वाच्यम् पूर्वं कार्यस्यासत्त्वे तद्धेदं तर्ह्यव्याकृतमासीत् बृ.उ.1।4।7 इति श्रुतिविरोधापत्तेः। अत्रतर्हि इत्यनेन सृष्टिपूर्वकालं लक्षीकृत्य इदमानिर्दिष्टस्य जगतस्तदानीमव्याकृतत्वमपि नानुवदेत् स्वरूपस्यैवाभावात्। अतः बहु स्यां छा.उ.6।2।3 इत्यत्रापि बहुत्वादेरव्याकृतत्वमेवोच्यते सतः न त्वसतः सत्ता सृजनमपि नामरूपव्याकरणमेव अन्यथा प्रागिव सृष्टिदशायामपि व्यवहाराभावप्रसङ्गात्। एवं सिद्धे सर्वदासत्वेऽद्वैतश्रुतिविरोधाय तदानीमपि परापरभावघटित एव ब्रह्मत्वेनैव रूपेणाविरोध इदानीमि वेति मन्तव्यम्। एतावान् परं विशेषः यदिदानीमविद्यावलिप्ताल्पबुद्धित्त्वान्न प्रतीयते तदानीं तु करणग्रामलयादिति। एवं च परममुक्तावपि परापरभावघटितो भेदसहनक्षम एवाभेदः ब्रह्मरूपस्यैव तथात्वात्। अत एव दशमस्कन्धे 85।23 भागवते यत्र भगवता श्रीवसुदेवं प्रति अखण्डब्रह्मज्ञानोपदेशः कृतस्तत्र वसुदेवोक्तमङ्गीकृत्य अहं यूयमसावार्यः इत्यनेन सर्वेषां तथात्वमुक्त्वा ब्रह्माण्डानन्त्यमारोपितज्ञानदृष्टिं च निवारयितुं आत्मा ह्येकः स्वयञ्ज्योतिः भाग.10।85।24 इत्यनेन सर्वत्रात्मैक्यनानात्वदृष्टेश्चौपाधिकत्वेन भ्रान्तत्वं निरूप्य खं वायुर्ज्योतिरापो भूः इति द्वितीये (श्लोके 26) स्वादिपञ्चमहाभूतदृष्टान्तेन नानात्वस्य वास्तवत्वमुपाधिव्यङ्ग्यत्वं च वदति अन्यथा पूर्वश्लोक एव नानात्वदृष्टेर्गुणोपाधिकत्वेन भ्रान्तत्वे बोधिते तत एव नानात्वस्य निवृत्तत्वात् खादिपञ्चमहाभूतदृष्टान्तेन पुनर्नानात्वप्राप्तिं न स्थापयेत्। अतोऽखण्डब्रह्मवादेऽप्यंशादिनानात्वस्य विद्यमानत्वात् परापरभावादिभेदसहिष्णुरेवाभेदो भगवदभिमतो भातीति बोध्यम्। किञ्च इदं सर्वं यदयमात्मा बृ.उ.2।4।64।5।7 इत्यन्तेन सर्वस्य ब्रह्मत्वे बोधिते कथं सर्वस्य ब्रह्मत्वं इत्याकाङ्क्षायां दुन्दुभ्यादिदृष्टान्तैरवान्तरसर्वग्रहणं दुन्दुभ्यादिशब्दग्रहणेनैव अवान्तरसर्वशब्दग्रहणवत् आत्मग्रहणेनैव तदभिन्नावान्तरसर्वग्रहणम्। अग्निधूमदृष्टान्तेन ब्रह्मणः सकाशाद्वैदादिसर्वोत्पत्तिं चोक्त्वा स यथा सर्वासामपां समुद्र एकायनं बृ.उ.2।4।11 इत्यादिभिर्बहुदृष्टान्तैः सर्वाधारत्वं निरूपयति। यदि सृष्ट्यभावदशायां सर्वस्यैकरूप्यमेव स्यात् तदा दुन्दुभिशब्दादीन् समुद्रादींश्च नानादृष्टान्तान्न वदेत् दुन्दुभिशब्ददृष्टान्तेन सर्वस्य ब्रह्मरूपतया एकेनैव समुद्रदृष्टान्तेन ब्रह्मणः सर्वाधारत्वस्य च सिद्धेः। अतः सृष्ट्यभावदशायामपि नानात्वाविरुद्धमेव स्वरूपैक्यं एवं वाऽरे (अयमात्मा) इदं महद्भूतं बृ.उ.2।4।12 इत्यादिना प्रेत्यसंज्ञाभावकथनेन पूर्वसंज्ञानस्यैव बोधनात्। तच्च ज्ञानं भेदाविरुद्धसम्पदात्मकमभेदमेव बोधयतीति प्रागुपपादितं अतो न कोऽपि संशयः। एवं सति तद्गुणसारत्वात्तद्व्यपदेश इत्यत्र ब्रह्मांशे जीवे ब्रह्मत्वव्यपदेश औपचारिकः स च मुक्तावपि तुल्यः पूर्वोक्तसत्कारणतावादसिद्धस्य भेदस्यानपायादिति। एवं प्रलयदशायां जडस्यापि बोध्यम्। एवं ब्रह्मणो निरंशत्वेऽपि सांशत्वं विरुद्धधर्माश्रयत्वादुपपन्नं एवं जगतो हविरादेश्च प्रकृतस्य ब्रह्मत्वं भावनीयं तथात्वेऽपि कार्यत्वमपीति सर्वं सुस्थम्। अयमेव भावाद्वैतपदार्थः कार्यकारणवस्त्वैक्यमर्शनं पटतन्तुवदिति निरूपितम्। अक्षरार्थस्तु भावमात्रस्य जगत्कारणेन सहैक्यमर्शनं पटतन्तुवदिति। यद्यपि नैकविधं जगत्तथापि भगवत ईश्वरादुद्भूतं न ततोऽतिरिच्यते तद्योगमायात एव तत्सच्चिदान्दांशप्रपञ्चरूपं सर्वं तत्त्वतः परिणतम् यथोक्तं तात्त्विकोऽन्यथाभावः परिणामः अतात्त्विकोऽन्यथाभावोविवर्तः इति। कार्यं न विवर्त्तात्मकं भूमितो घटपटादिकमिव वस्तुतः पार्थिवं न ततोऽतिरिच्यते प्रलयेऽव्याकृततया तदभिन्नरूपतावगमात्। एवमत्रापि कार्यदशायां सर्वं न ततोऽतिरिक्तं भाव्यम्। यद्यपि साङ्ख्ये कारणत्वं प्रकृतेरिति प्राकृतमेव घटादिजगदित्युक्तं तथाप्यत्र जगतः प्राकृतत्वमस्तु इत्यतो मतान्तरेऽभ्युपेताया अपि प्रकृतेः स्वमते तदंशत्वात् कारणत्वमेव न मुख्यकारणमिति सङ्क्षेपः। तदिदमनेकविधब्रह्मोपासनायामभेदभावनायां भगवतः सच्चिदानन्दांशप्रपञ्चभूतं कार्यं कारणानन्यत्वेन भातंब्रह्मवादिनां ज्ञानिनां ब्रह्मयज्ञ एवेति निरूपितम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥4.24॥ ननु ब्रह्मैव सन् ब्रह्माप्नोति (ब्रह्माप्येति)
-बृ.उ.4।4।6तै.आ.2।2नृ.उ.उ.5 सर्वं खल्विदं ब्रह्म छा.उ.3।14।1 इति
-ब्रह्मात्मकत्वं सर्वस्याह। कस्य कर्मणो ब्रह्मात्मकत्वमाह
-ब्रह्मार्पणमिति। अर्पणम् अर्प्यते हूयतेऽनेन तदर्पणं
-सामग्रीस्रुक्स्रुवादिकं ब्रह्म हविः घृतादिकं ब्रह्म ब्रह्माग्नौ
-ब्रह्मात्मकोऽग्निस्तस्मिन् ब्रह्मणा कर्त्रा हुतम्। एवं प्रकारेण कर्म
-ब्रह्म अतः समाधिना समाध्यवस्थया तेन ब्रह्मात्मकेन कर्मणा ब्रह्मैव
-गन्तव्यं प्राप्तव्यम्। अतो ब्रह्मात्मकत्वात्तत्र लीयत इत्यर्थः। अत एव
-श्रुतिरपि सर्वं खल्विदं ब्रह्म इति ब्रह्मात्मकत्वं सर्वस्याह।
+॥4.24॥ ननु ब्रह्मैव सन् ब्रह्माप्नोति (ब्रह्माप्येति) बृ.उ.4।4।6तै.आ.2।2नृ.उ.उ.5 सर्वं खल्विदं ब्रह्म छा.उ.3।14।1 इति ब्रह्मात्मकत्वं सर्वस्याह। कस्य कर्मणो ब्रह्मात्मकत्वमाह ब्रह्मार्पणमिति। अर्पणम् अर्प्यते हूयतेऽनेन तदर्पणं सामग्रीस्रुक्स्रुवादिकं ब्रह्म हविः घृतादिकं ब्रह्म ब्रह्माग्नौ ब्रह्मात्मकोऽग्निस्तस्मिन् ब्रह्मणा कर्त्रा हुतम्। एवं प्रकारेण कर्म ब्रह्म अतः समाधिना समाध्यवस्थया तेन ब्रह्मात्मकेन कर्मणा ब्रह्मैव गन्तव्यं प्राप्तव्यम्। अतो ब्रह्मात्मकत्वात्तत्र लीयत इत्यर्थः। अत एव श्रुतिरपि सर्वं खल्विदं ब्रह्म इति ब्रह्मात्मकत्वं सर्वस्याह।
 </details>
 </details>
 
@@ -1341,16 +1552,220 @@ Brahman is the offering, Brahman the oblation; by Brahman is the oblation poured
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥4.24॥ तदेवं परमेश्व राराधनलक्षणं कर्म ज्ञानहेतुत्वेन
-बन्धकत्वाभावादकर्मैव। आरूढावस्थायां त्वकर्त्रात्मज्ञानेन
-बाधितत्वात्स्वाभाविकमपि कर्माकर्मैवेतिकर्मण्यकर्म यः पश्येत्
-इत्यनेनोक्तः कर्मप्रविलयः प्रपञ्चितः। इदानीं कर्मणि तदङ्गेषु च
-ब्रह्मैवानुस्यूतं पश्यतः कर्मप्रविलयमाह **ब्रह्मार्पणमिति।**
-अर्प्यतेऽनेनेत्यर्पणं स्रुवादि तदपि ब्रह्मैव। अर्प्यमाणं हविरपि घृतादिकं
-ब्रह्मैव। ब्रह्मैवाग्निस्तस्मिन्ब्रह्मणा कर्त्रा च हुतं ब्रह्मैव। होमः
-अग्निश्च कर्ता च क्रिया च ब्रह्मैवेत्यर्थः। एवं ब्रह्मण्येव कर्मात्मके
-समाधिश्चित्तैकाग्र्यं यस्य तेन ब्रह्मैव गन्तव्यं प्राप्यं नतु
-फलान्तरमित्यर्थः।
+॥4.24॥ तदेवं परमेश्व राराधनलक्षणं कर्म ज्ञानहेतुत्वेन बन्धकत्वाभावादकर्मैव। आरूढावस्थायां त्वकर्त्रात्मज्ञानेन बाधितत्वात्स्वाभाविकमपि कर्माकर्मैवेतिकर्मण्यकर्म यः पश्येत् इत्यनेनोक्तः कर्मप्रविलयः प्रपञ्चितः। इदानीं कर्मणि तदङ्गेषु च ब्रह्मैवानुस्यूतं पश्यतः कर्मप्रविलयमाह **ब्रह्मार्पणमिति।** अर्प्यतेऽनेनेत्यर्पणं स्रुवादि तदपि ब्रह्मैव। अर्प्यमाणं हविरपि घृतादिकं ब्रह्मैव। ब्रह्मैवाग्निस्तस्मिन्ब्रह्मणा कर्त्रा च हुतं ब्रह्मैव। होमः अग्निश्च कर्ता च क्रिया च ब्रह्मैवेत्यर्थः। एवं ब्रह्मण्येव कर्मात्मके समाधिश्चित्तैकाग्र्यं यस्य तेन ब्रह्मैव गन्तव्यं प्राप्यं नतु फलान्तरमित्यर्थः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/04_jnAna-yogaH_brahmArp/24_brahmArpaNam.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+। यज्ञायाचरत इत्य् उक्तम् । स यज्ञ एव कीदृशः ? इत्य् अपेक्षायाम् आह ब्रह्मेति । अर्प्यते ऽनेनेत्य् अर्पणं जुह्व्-आदि । तद् अपि ब्रह्मैव । अर्प्यमाणं हविर् अपि ब्रह्मैव । ब्रह्मैवाग्नाव् इति हवनाधिकरणम् अग्निर् अपि ब्रह्मैव । एवं विवेकतवता पुंसा ब्रह्मैव गन्तव्यम्, न तु फलान्तरम् । कुतः ? ब्रह्मात्मकं यत् कर्म तत्रैव समाधिश् चित्तैकाग्र्यं यस्य तेन ॥२४॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं विविक्त-जीवात्मानुसन्धि-गर्भतया स्व-विहितस्य कर्मणो ज्ञानाकारताम् अभिधाय साङ्गस्य तस्य परात्म-रूपतानुसन्धिना तद्-आकारताम् आह ब्रह्मार्पणम् इति । अर्प्यते ऽनेनात्मैवेति व्युत्पत्तेर् अर्पणं स्रुवं मन्त्राधिदैवतं चेन्द्रादि तत् तच् च ब्रह्मैव । अर्प्यमाणं हविश् चाज्यादि तद् अपि ब्रह्मैव । तच् च हविर् होमाधारे ऽग्नौ ब्रह्मणि यजमानेनाध्वर्युणा च ब्रह्मणा हुतं त्यक्तं प्रक्षिप्तं च । अग्निर् यजमानो ऽध्वर्युश् च ब्रह्मैवेत्य् अर्थः । ब्रह्माग्नाव् इत्य् अत्र णि-कार-लोपश् छान्दसः । न च समस्तं पदम् इति वाच्यम् । अग्नौ ब्रह्म-दृष्टेर् विधेयत्वाद् इत्थं च ब्रह्म-रूपे साङ्गे कर्मणि समाधिश् चित्तैकाग्र्यं यस्य तेन मुमुक्षुणा ब्रह्मैव गन्तव्यं स्व-स्वरूपं पर-स्वरूपं च लभ्यम् अवलोक्यम् इत्य् अर्थः । विज्ञानं ब्रह्म चेद् वेद इत्य् आदौ जीवे ब्रह्म-शब्दः । विज्ञानम् आनन्दं ब्रह्म इत्य् आदौ परमात्मनि च ब्रह्मार्पणत्वादि-गुण-योगान् नास्य प्रकरणस्य पौनरुक्तम् । स्रुव्-आदीनां ब्रह्मत्वं तद्-आयत्त-वृत्तिकत्वात् तद्-वाप्यत्वाच् च इति व्याख्यातारः । तादृशतयानुसन्धितं कर्म-ज्ञानाकारं सत् तद् अवलोकनाय कल्प्यते ॥२४॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/04_jnAna-yogaH_brahmArp/24_brahmArpaNam.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवमुक्तविधस्य योगिनः समग्रकर्मप्रविलय उक्तस्तत्र कथमाकाङ्क्षायां ज्ञानावस्थितचेतस इतिपदस्य व्याख्यारूपं साङ्गस्य यज्ञस्य ब्रह्मात्मकतानुसंधानप्रकारमाह-ब्रह्मार्पणमिति । अर्प्यतेऽनेनेति अर्पणं स्रुगादि मन्त्रादि च ब्रह्मात्मकत्वाद्व्रह्मैव, हविरग्नौ प्रक्षेपणीयं द्रव्यं ब्रह्मैव, ब्रह्माग्नौब्रह्मभूतेऽग्नौ ब्रह्मणा कर्त्रा यजमानेन हुतं प्रक्षेपणाक्रियापि ब्रह्मैव, तथाऽर्पणसंप्रदानभूतदेवताऽप्यनुसन्धेया । तथाच कर्ता कर्म करणमधिकरणं संप्रदानं क्रिया च सर्व ब्रह्मैवेत्यर्थः । एवं ब्रह्मात्मकं कर्मणि समाधिस्तत्त्वानुसंधानं यस्य स ब्रह्मकर्मसमाधिस्तेन ब्रह्मैव गन्तव्यं प्राप्यं फलं नतु स्वर्गादिनश्वरफलमित्यर्थः ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(ब्रह्मार्पणं ब्रह्महविर् ब्रह्माग्नौ ब्रह्मणा हुतम् । ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना ॥ )
+
+१. प्रकरर्णोपसंहारार्थः ---व २. मुक्तस्य गादिभिर्दोषेरात्मनावस्थितचेतसो ---व ३. कर्मारेभमानस्य ---व ४. तेत ---व ५. प्रलीः ---व ६. ... प्रभवलाघोहि ---व ७. त्येजते ---ल, व ८. कर्मकरणे ---व ९. गीतासुकप्तिवृत्तिरेव ---व १०. विनाशकरः कोथत्महामायाविनोसून्नकमिव यट कुर्वतः ---व ... मायाविनो सूत्रमिव पटां^ ---ल ११. ^निवृत्तमेव ---व १२. ३३ ---व १३. फलदर्शन्नाह ---व
+
+ब्रह्मेति । अर्प्यते समर्प्यते येन जुहूर् हस्तादिना तत्करणं कारकं ब्रह्म हविःशब्दसाहचर्याद् धव्यसेवार्पणं प्रतीयते । हविः सोमाज्यपयःप्रभृति हूयमानं द्रव्यम् । देवताम् उद्दिश्य हूयत इति सम्प्रदानकारकं देवताप्य् आक्षिप्तैव । ब्रह्मैव अग्निर् ब्रह्माग्निर् आहवनीयः स्मार्तश् चोपासनीयस् तस्मिन्न् अधिकरणे स्वयं ब्रह्मणा कर्त्रा हुतं हवनं निर्वर्तितम् ।
+
+तेनैव कुर्वता ब्रह्मैव गन्तव्यं प्राप्तव्यम् । ब्रह्मात्मकं कर्म ब्रह्मकर्म तस्मिं कर्मणि समाधिर् यस्यासौ ब्रह्मकर्मसमाधिस् तेन । पञ्चकारकग्रहणं प्रदर्शनार्थम् । यावान् यत्र श्रौतः स्मार्तो वा कारकग्रामस् तत्सर्वं ब्रह्मेति प्रतिपत्तव्यम् इति । ब्रह्मैव समस्तः प्रपञ्चः --- सर्वं खल्व् इदं ब्रह्म --- इति श्रुतेः । तत्र यः सर्वेषु विकारेषु कारणरूपं ब्रह्मानुगतं पश्यति स सम्यग्दर्शी । यथा शरावादिषु मृत्स्वरूपम् अनुगतम् । न चात्र --- मनो ब्रह्म --- इतिवद् ब्रह्मदृष्ट्या कारकोपासनं चोद्यते किं तु तत्त्वदर्शनम् । तत्र हि युक्तम् इति शब्दप्रयोगात् प्रतीकोपासनम् । अत एव सर्वात्मदर्शित्वात् --- ब्रह्मैव तेन गन्तव्यम् --- इति ब्रह्मप्राप्तिवचनं युक्तम् ।
+
+ननु --- श्रेयान् द्रव्यमयात् --- इति ज्ञानयज्ञस्तुत्यर्थं
+
+१. शबृसैचयदित्यमेवार्यणं ---व २. ... हूप्रमान^ ---व ३. ... कारकडेवता- ---ल ४. ... रावहनो ^दवेतायः स्थार्तचोपासनस्त^ ---व ... पासनस्त^ ---ल ५. रवय ---व ६. तेनेवं ---व ७. ब्रह्मात्मकं कर्मसमाधिस्तैमय च कारकग्रहणं ---व ८. प्रदर्शनार्थ ---व ९. ... पत्तव्यभि ---व १०. ब्रह्मेव ---व ११. सर्व खल्विद ---व १२. श्रुते ---व १३. ब्रह्मानुगते ---व १४. सम्पादशै ---व १५. सवादिषु ऋत्स्वरूप^ ---व १६. न चात्रप्ततो ब्रह्मेतिवहदष्य्याकरकोपामनं ---व १७. कितु ---व १८. ब्रह्मप्राप्तिवञ्चतं च १९. तनु श्रेयान्दव्यमपादिति ---व
+
+प्रकरणम् । केयम् आकस्मिकी प्रतिभा । अनेकविधायकवाक्यसमूहो हि प्रकरणम् उच्यते । ते चानेके यज्ञविशेषाः प्रतिवाक्यं ब्रह्मप्राप्त्युपाया उपदिश्यन्ते । ज्ञानज्ञापकत्वान् नानुवादः । स्तुतिश् च तेनैकेन श्लोकेन सिद्धेति न कृत्स्नं प्रकरणं स्तुत्यर्थम् । न च विधिम् अन्तरेण स्तुतिः क्वचिद् अर्थवती । किञ्च विद्यमानेन (गुणेन) पादकं तर्हि शास्त्रं न स्तुतिपरम् । द्वितीये च कल्पे सर्ववेदोक्तम् अनृतम् इति प्रतिपद्येत । अनिष्टं चैतत् ।
+
+अन्ये तु ब्रह्मार्पणम् इत्य् ओङ्कारे ब्रह्मोपासनम् इत्य् उपदि(श्यते)१२ इति वदन्ति ।
+
+तेनेयं त्रयी विद्या वर्तते । एतस्यैवाक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ --- इति श्रुतिः किलैतम् अर्थं दर्शयतीति तद् असत् । उद्गीथावयवस्यौङ्कारस्य वर्णात्मकस्योपासनं तत्र विधीयते श्रुतत्वान् न ब्रह्मोपासनम् इति स्थितम् । तेन --- इयम् --- इत्य् एतस्यैव स्तुत्यर्थम् इति व्याख्यातम् इत्य् अलं प्रसङ्गेन ॥ २४ ॥
+
+इदानीं यज्ञभेदाः प्रदर्श्यन्ते । क्वचित् कस्यचिद् अधिकारः सम्भवति ---
+
+१. ज्ञानयज्ञास्तुत्यर्थमकणं ---व २. ... माकस्मिको ---व ३. ... वाक्यसमुहो ---व ४. तेनेकेन ---व ५. स्तुतिशहोरिवदविधमानेन ---व ६. यर्था प्रति^ ---व ७. द्वितोये ---व ८. संर्व ... ---व ९. ... मवृतमिति ---व १०. ... निष्टचेतत् ---व ११. अत्ये ---व १२. ब्रह्मापणमित्याङ्करिब्रह्मोपासनमित्युपदिः ---व ब्रह्मोपासनमित्युपदि ---ल १३. त्रयो ---व १४. एतस्यैवाक्षरस्यापदित्या इति श्रुतेः ---व एतस्यैवाक्षरस्यापदित्या इति ---ल १५. ततसत् ---व १६. उदीथावयवस्योकारस्य ---व १७. पसभेदाः प्रदंर्श्यते ---व १८. ... कार ---व
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+क्रियमाणंकर्मकुतोनश्यति?ब्रह्मबोधेनश्यति।
+
+कथंनश्यति?तत्कारणोच्छेदात्-इत्याहभगवान्...
+
+अर्पणं-अर्प्यतेअनेनइतिअर्पणं-सृगादि
+
+ब्रह्म-ब्रह्मात्मकत्वात्ब्रह्मैव
+
+हविः-अग्नौप्रक्षेपणीयंद्रव्यम्
+
+ब्रह्मेव
+
+ब्रह्माग्नौ-ब्रह्मभूते-अग्नौ
+
+ब्रह्मणा-कर्त्रायजमानेन
+
+हुतं-प्रक्षेपणक्रियादि
+
+ब्रह्मैव
+
+गन्तव्यं-प्राप्यम्
+
+ब्रह्मैव(नतुस्वर्गादिनश्वरंफलम्)
+
+ब्रह्मकर्मसमाधिः...
+
+ब्रह्मात्मकंकर्मणि
+
+समाधिः-तत्त्वानुसन्धानम्(तेनगन्तव्यंब्रह्मइति)
+
+तथाच
+
+1कर्ता
+
+2कर्म
+
+3करणं
+
+4संप्रदानं
+
+5क्रियाच
+
+सर्वंब्रह्मैव!
+
+_నన్దిని_
+
+కస్మాత్పున:కారణాత్క్రియమాణంకర్మస్వకార్యారంభంఅకుర్వత్
+
+సమగ్రంప్రవిలీయతే?
+
+కర్మచేస్తేఫలంఉండితీరుతుందికదా,ఫలాభిసంధిలేకుండా,కర్మ-నశ్యం
+
+ఎలాఅవుతుందని ఆక్షేపణ.
+
+ఉచ్యతే-చెపుతున్నాము.
+
+బ్రహ్మార్పణం,బ్రహ్మహవి: ,బ్రహ్మాగ్నౌ,బ్రహ్మణాహుతమ్,
+
+బ్రహ్మైవతేనగంతవ్యం,
+
+బ్రహ్మకర్మసమాధినా.
+
+స్థూలార్థము-
+
+అన్నిహోమసాధనాలూబ్రహ్మమే;హవిస్సుకూడాబ్రహ్మమే.
+
+బ్రహ్మమైనహవిస్సును
+
+బ్రహ్మఐనహోత
+
+బ్రహ్మమైనఅగ్నిలోవ్రేలుస్తున్నాడు.
+
+హోతకుగలఏకాగ్రతబ్రహ్మమైనకర్మయందే.
+
+ప్రాప్యం(పొందవలసింది)కూడాబ్రహ్మమే.
+
+1. The means of offering
+
+2.Havis, the oblation
+
+3. The fire in which the oblation is placed
+
+4. Hotha who places the oblation in fire
+
+5. The Yajamani ....
+
+All the above go to / become Brahma.
+
+అర్పణం=హోమసాధనం
+
+బ్రహ్మ=బ్రహ్మయే
+
+హవి: =హవిస్సు
+
+బ్రహ్మ=బ్రహ్మయే
+
+బ్రహ్మాగ్నౌ=బ్రహ్మరూపాగ్నిలో
+
+బ్రహ్మణాహుతం=బ్రహ్మ(యజ్ఞంలోఒకానొకఋత్విక్కు)చేత-హోమం
+
+చేయబడినదీబ్రహ్మయే.
+
+బ్రహ్మకర్మసమాధినా=బ్రహ్మయేఐనకర్మయందుఏకాగ్రతగల,
+
+తేన=యజమానిచేత
+
+గంతవ్యం=వెళ్ళేది(పొందేది)
+
+బ్రహ్మైవ=బ్రహ్మయే.
+
+చర్చ-
+
+_ఇదిప్రథమవిధమైనయజ్ఞము_
+
+పంచవిధకారకాత్మ-ఇదిఒకవిశ్లేషణపద్ధతి.
+
+బ్రహ్మయేఅర్పణం,కరణకారకం
+
+బ్రహ్మయేహవిస్సు,కర్మకారకం
+
+బ్రహ్మయేకర్త,కర్తృకారకం
+
+బ్రహ్మయేహోమం,అధికరణం
+
+బ్రహ్మయేఫలం,సంప్రదానం.
+
+........
+
+ఇటువంటిభావంతోఅర్పణాదిబుద్ధితొలగిపోలేదు-
+
+అర్పణాదులలోబ్రహ్మబుద్ధిఉంచబడుతున్నది.ఇదిసాలగ్రామములో
+
+విష్ణుత్వంఆరోపించినటులు...
+
+ఇంకోపద్ధతిప్రకారం-
+
+అజ్ఞానియజ్ఞంచేసిపొందేస్వర్గాదులను-
+
+జ్ఞానిబ్రహ్మరూపంగాచూస్తాడు.
+
+స్రుక్,స్రువం,ఆజ్యంమొదలైనవస్తుజాలాన్నిబ్రహ్మనుగాతెలుసుకున్నవాడుబ్రహ్మమునే పొందుతాడు/బ్రహ్మయేఅవుతాడు.
+
+ఈవిధంగాజ్ఞానిలోకసంగ్రహంకోసంచేసేకర్మ-పరమార్థంలోఅకర్మయే
+
+అవుతుంది.
+
+బ్రహ్మవేత్తచేసేయజ్ఞాలుకర్మరూపాలుకావు;అవిబ్రహ్మరూపాలే-ఇతిభావ: (సశేషం) ...mvr
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+भगवत्पूजारूपेण कर्माचरणे तत्कर्म बन्धाय न भवतीत्युक्तं प्राक् ।  
+कथ्ं तत्संभवतीत्यत्राह । केवलकर्तव्यभावनयैव भगवत्पूजारूपमेव कर्म यः करोति तेन तादृशकर्मणो भगवते यदर्पणं क्रियते तदपि ब्रह्मैव भवति । एवं हविः पूजासाधनं द्रव्यमपि ब्रह्मरूपमेवेति भाव्यम् । तथा च ब्रह्मरूपाग्नावेव ब्रह्मणा तदंशभूतेन जीवेन स्वेन हुतं भवति । तस्मात् ज्ञानिनस्तु कर्ता कर्म करणं क्रिया इत्यादिकं सर्वमपि शिवरूपमेव संपद्यते । अतो ब्रह्मकर्मसमाधिना तदीयं कर्म परशिवानुभवसाधकमित्येतद्भावनावता तेन ज्ञानिना परशिव एव ज्ञातव्यो भवति । न तु तादृशं कर्म अस्य पुण्यपापादिफलप्रदं भवेदित्यर्थः । अयमेवाशयः श्रीरेणुकाचार्यैः प्रागेवाविष्कृतः । ते तु एवं वदन्ति । भोक्ता भोज्यं प्रेरयिता सर्वमेतच्चराचरम् । भावयन् शिवरूपेण शिवो भवति वस्तुतः । सर्वं कर्मार्चनं शंभोर्वचनं तस्य कीर्तनम् । इति भावयतो नित्यं कथं स्यात्कर्मबन्धनम् । इत्येतादृशी भावना श्रेयोवहास्यात् ॥ २४ ॥
+</details>
 
 </details>
 
@@ -1361,14 +1776,12 @@ Brahman is the offering, Brahman the oblation; by Brahman is the oblation poured
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-4.24 Brahman is the instrument to offer with; Brahman is the oblation.
-By Brahman is the oblation offered into the fire of Brahman; Brahman alone is to be reached by him who meditates on Him in his works.
+4.24 Brahman is the instrument to offer with; Brahman is the oblation. By Brahman is the oblation offered into the fire of Brahman; Brahman alone is to be reached by him who meditates on Him in his works.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.24 The ladle is Brahman \[Some translate as 'Brahman is the ladle৷৷.,'
-etc.-Tr.\], the oblations is Brahman, the offering is poured by Brahman in the fire of Brahman. Brahman alone is to be reached by him who has concentration on Brahman as the objective \[As an object to be known and attained. (Some translate brahma-karma-samadhina as, 'by him who sees Brahman in action'.)
+4.24 The ladle is Brahman \[Some translate as 'Brahman is the ladle…,' etc.-Tr.\], the oblations is Brahman, the offering is poured by Brahman in the fire of Brahman. Brahman alone is to be reached by him who has concentration on Brahman as the objective \[As an object to be known and attained. (Some translate brahma-karma-samadhina as, 'by him who sees Brahman in action'.)
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -1378,8 +1791,7 @@ etc.-Tr.\], the oblations is Brahman, the offering is poured by Brahman in the f
 
 <details><summary>शङ्करनारायणः</summary>
 
-4.24. The Brahman-oblation that is to be offered ot the Brahman, is poured into the Brahman-fire by the Brahman; it is nothing but the Brahman that is to be attained by him whose deep contemplation is the
-\[said\] Brahman-action.
+4.24. The Brahman-oblation that is to be offered ot the Brahman, is poured into the Brahman-fire by the Brahman; it is nothing but the Brahman that is to be attained by him whose deep contemplation is the \[said\] Brahman-action.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -1389,18 +1801,49 @@ etc.-Tr.\], the oblations is Brahman, the offering is poured by Brahman in the f
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.24 ब्रह्म Brahman; अर्पणम् the oblation; ब्रह्म Brahman; हविः the clarified butter; ब्रह्माग्नौ in the fire of Brahman; ब्रह्मणा by Brahman; हुतम् is offered; ब्रह्म Brahman; एव only; तेन by him;
-गन्तव्यम् shall be reached; ब्रह्मकर्मसमाधिना by the man who is absorbed in action which is Brahman.Commentary This is JnanaYajna or wisdomsacrifice wherein the idea of Brahman is substituted for the ideas of the instrument and other accessories of action; the idea of action itself and of its results. By entertaining such an idea the whole action melts away; as stated in the previous verse (No.23).When one attains to the knowledge of the Self or Selfrealisation his whole life becomes a wisdomsacrifice in which the oblation; the melted butter or the offering; the performer of the sacrifice; the action and the goal are all Brahman. He who meditates thus wholly upon Brahman shall verily attain to Brahman.The sage who has the knowledge of the Self knows that the oblation; the fire; the instrument by which the melted butter is poured into the fire and himself have no existence apart from that of Brahman. He who has realised through direct cognitio (Anubhava) that all is Brahman; does no action even if he performs actions. (Cf.III.15)
+4.24 ब्रह्म Brahman; अर्पणम् the oblation; ब्रह्म Brahman; हविः the clarified butter; ब्रह्माग्नौ in the fire of Brahman; ब्रह्मणा by Brahman; हुतम् is offered; ब्रह्म Brahman; एव only; तेन by him; गन्तव्यम् shall be reached; ब्रह्मकर्मसमाधिना by the man who is absorbed in action which is Brahman.Commentary This is JnanaYajna or wisdomsacrifice wherein the idea of Brahman is substituted for the ideas of the instrument and other accessories of action; the idea of action itself and of its results. By entertaining such an idea the whole action melts away; as stated in the previous verse (No.23).When one attains to the knowledge of the Self or Selfrealisation his whole life becomes a wisdomsacrifice in which the oblation; the melted butter or the offering; the performer of the sacrifice; the action and the goal are all Brahman. He who meditates thus wholly upon Brahman shall verily attain to Brahman.The sage who has the knowledge of the Self knows that the oblation; the fire; the instrument by which the melted butter is poured into the fire and himself have no existence apart from that of Brahman. He who has realised through direct cognitio (Anubhava) that all is Brahman; does no action even if he performs actions. (Cf.III.15)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The ladle is Brahman, the oblation is Brahman, it is offered by Brahman in the fire, which is Brahman; Brahman alone he attains who sees Brahman in action.
+
+Thus, work done for worshipping the Lord, since it leads to knowledge, does not bind and so is (as good as) non-action. But in the case of one who has attained knowledge, as action is sublated by the knowledge of the Self as a non-agent, even natural action is indeed non-action. So the dissolution of action mentioned in, "He who sees inaction in action" etc. (IV. 18), has been explained. Now is being stated the dissolution of action by seeing Brahman as pervading rituals and their auxiliaries: The ladle is Brahman etc. That by which libations are made is an Arpana, i.e., a ladle, even that is indeed Brahman. The oblation which is offered, viz., the clarified butter etc., is also verily Brahman. Fire is indeed Brahman and in that the sacrifice is offered by the performer, who is (also) Brahman. That is to say, the fire, the performer (of the sacrifice), and the act (of offering) are indeed Brahman. He who sees, whose mind is absorbed in this Brahman alone in the from of action, attains Brahman alone and no other result.
 </details>
 
 <details><summary>Telang</summary>
 
 Brahman is the oblation; with Brahman (as a sacrificial instrument) it is offered up; Brahman is in the fire; and by Brahman it is thrown; and Brahman, too, is the goal to which he proceeds who meditates on Brahman in the action.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(4.24–25)*
+
+Brahma is the vessel (with which the libation is poured); Brahma is the libation (that is offered); Brahma is the fire on which by Brahma is poured (the libation); Brahma is the goal to which he proceedeth by fixing his mind on Brahma itself which is the action. Some devotees perform sacrifice to the gods.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The process is Brahman, the clarified butter is Brahman, offered by Brahman in the fire of Brahman; by seeing Brahman in action, he reaches Brahman alone.
+
+> *Note:* How can the whole Karma of a person engaged in work melt away as stated here? Because after knowledge, his whole life becomes one act of Yajna, in which the process of oblation, the offering, the fire, the doer of the sacrifice, the work, and the goal, are all Brahman. Since his Karma produces no other result than the attainment of Brahman, his Karma is said to melt away.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The ETERNAL the oblation, the ETERNAL the clarified butter, are offered in the ETERNAL the
+
+fire by the ETERNAL; unto the ETERNAL verily shall he go who in his action meditateth wholly upon the ETERNAL[^106] (24)
+
+[^106]: "* He who sees the ETERNAL beneath the transi-tory alone goes to the ETERNAL; all others remain bound in the world of forms."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The ETERNAL the oblation, the ETERNAL the clarified butter, are offered in the ETERNAL the fire by the ETERNAL; unto the ETERNAL verily shall he go who in his action meditateth wholly upon the ETERNAL.(24)
+
+**ब्रह्म** Brahman; **अर्पणं** (the act) of offering; **ब्रह्म** Brahman; **हविः** the offering (the thing offered); **ब्रह्माग्नौ = ब्रह्मणः अग्नौ** of Brahman, in the fire; **ब्रह्मणा** by Brahman; **हुतम्** (is) offered: **ब्रह्म** Brahman; **एव** only ; **तेन** by him; **गंतव्यं** (is) to be attained, **ब्रह्मकर्मसमाधिना = ब्रह्म एवं कर्म तस्मिन् समाधिः यस्य तेन** Brahman, only, action, in that, meditation, whose, by him;
 </details>
 </details>
 
@@ -1411,81 +1854,38 @@ Brahman is the oblation; with Brahman (as a sacrificial instrument) it is offere
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।4.24।। जिस यज्ञमें अर्पण भी ब्रह्म है, हवी भी ब्रह्म है और ब्रह्मरूप
-कर्ताके द्वारा ब्रह्मरूप अग्निमें आहुति देनारूप क्रिया भी ब्रह्म है,
-(ऐसे यज्ञको करनेवाले) जिस मनुष्यकी ब्रह्ममें ही कर्म-समाधि हो गयी है,
-उसके द्वारा प्राप्त करनेयोग्य फल भी ब्रह्म ही है।
+॥4.24॥ जिस यज्ञमें अर्पण भी ब्रह्म है, हवी भी ब्रह्म है और ब्रह्मरूप कर्ताके द्वारा ब्रह्मरूप अग्निमें आहुति देनारूप क्रिया भी ब्रह्म है, (ऐसे यज्ञको करनेवाले) जिस मनुष्यकी ब्रह्ममें ही कर्म-समाधि हो गयी है, उसके द्वारा प्राप्त करनेयोग्य फल भी ब्रह्म ही है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।4.24।।***व्याख्या--***\[यज्ञमें आहुति मुख्य होती है। वह आहुति तब
-पूर्ण होती है, जब वह अग्निरूप ही हो जाय अर्थात् हव्य पदार्थकी अग्निसे
-अलग सत्ता ही न रहे। इसी प्रकार जितने भी साधन हैं, सब साध्यरूप हो जायँ,
-तभी वे यज्ञ होते हैं। जितने भी यज्ञ हैं, उनमें परमात्मतत्त्वका अनुभव करना
-भावना नहीं है, प्रत्युत वास्तविकता है। भावना तोपदार्थोंकी है।  
+॥4.24॥***व्याख्या--***\[यज्ञमें आहुति मुख्य होती है। वह आहुति तब पूर्ण होती है, जब वह अग्निरूप ही हो जाय अर्थात् हव्य पदार्थकी अग्निसे अलग सत्ता ही न रहे। इसी प्रकार जितने भी साधन हैं, सब साध्यरूप हो जायँ, तभी वे यज्ञ होते हैं। जितने भी यज्ञ हैं, उनमें परमात्मतत्त्वका अनुभव करना भावना नहीं है, प्रत्युत वास्तविकता है। भावना तोपदार्थोंकी है।  
   
-इस चौबीसवें श्लोकसे तीसवें श्लोकतक जिन यज्ञोंका वर्णन किया गया है, वे सब
-'कर्मयोग' के अन्तर्गत हैं। कारण कि भगवान्ने इस प्रकरणके उपक्रममें भी
-**'तत्ते कर्म प्रवक्ष्यामि यज्ज्ञात्वा मोक्ष्यसेऽशुभात्'** (4। 16) ऐसा
-कहा है; और उपसंहारमें भी **'कर्मजान्विद्धि तान्सर्वानेवं ज्ञात्वा
-विमोक्ष्यसे'** (4। 32)--ऐसा कहा है तथा बीचमें भी कहा है--**'यज्ञायाचरतः
-कर्म समग्रं प्रविलीयते'** (4। 23)। मुख्य बात यह है कि यज्ञकर्ताके सभी
-कर्म 'अकर्म' हो जायँ। यज्ञ केवल यज्ञ-परम्पराकी रक्षाके लिये किये जायँ तो
-सब-के-सब कर्म अकर्म हो जाते हैं। अतः इन सब यज्ञोंमें 'कर्ममें अकर्म' का
-ही वर्णन है। \]**'ब्रह्मार्पणं ब्रह्म हविः'--** जिस पात्रसे अग्निमें
-आहुति दी जाती है, उस स्रुक्, स्रुवा आदिको यहाँ **'अर्पणम्'** पदसे कहा
-गया है--'**अर्प्यते अनेन इति अर्पणम्। '** उस अर्पणको ब्रह्म ही माने। तिल,
-जौ, घी आदि जिन पदार्थोंका हवन किया जाता है, उन हव्य पदार्थोंको भी ब्रह्म
-ही माने।  
+इस चौबीसवें श्लोकसे तीसवें श्लोकतक जिन यज्ञोंका वर्णन किया गया है, वे सब 'कर्मयोग' के अन्तर्गत हैं। कारण कि भगवान्ने इस प्रकरणके उपक्रममें भी **'तत्ते कर्म प्रवक्ष्यामि यज्ज्ञात्वा मोक्ष्यसेऽशुभात्'** (4। 16) ऐसा कहा है; और उपसंहारमें भी **'कर्मजान्विद्धि तान्सर्वानेवं ज्ञात्वा विमोक्ष्यसे'** (4। 32)--ऐसा कहा है तथा बीचमें भी कहा है--**'यज्ञायाचरतः कर्म समग्रं प्रविलीयते'** (4। 23)। मुख्य बात यह है कि यज्ञकर्ताके सभी कर्म 'अकर्म' हो जायँ। यज्ञ केवल यज्ञ-परम्पराकी रक्षाके लिये किये जायँ तो सब-के-सब कर्म अकर्म हो जाते हैं। अतः इन सब यज्ञोंमें 'कर्ममें अकर्म' का ही वर्णन है। \]**'ब्रह्मार्पणं ब्रह्म हविः'--** जिस पात्रसे अग्निमें आहुति दी जाती है, उस स्रुक्, स्रुवा आदिको यहाँ **'अर्पणम्'** पदसे कहा गया है--'**अर्प्यते अनेन इति अर्पणम्। '** उस अर्पणको ब्रह्म ही माने। तिल, जौ, घी आदि जिन पदार्थोंका हवन किया जाता है, उन हव्य पदार्थोंको भी ब्रह्म ही माने।  
   
-**'ब्रह्माग्नौ ब्रह्मणा हुतम्'--** आहुति देनेवाला भी ब्रह्म ही है (गीता
-13। 2), जिसमें आहुति दी जा रही है, वह अग्नि भी ब्रह्म ही है और आहुति
-देनारूप क्रिया भी ब्रह्म ही है--ऐसा माने।
+**'ब्रह्माग्नौ ब्रह्मणा हुतम्'--** आहुति देनेवाला भी ब्रह्म ही है (गीता 13। 2), जिसमें आहुति दी जा रही है, वह अग्नि भी ब्रह्म ही है और आहुति देनारूप क्रिया भी ब्रह्म ही है--ऐसा माने।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।4.24।। यह एक प्रसिद्ध श्लोक है जिसको भारत में भोजन प्रारम्भ करने के
-पूर्व पढ़ा जाता है किन्तु अधिकांश लोग न तो इसका अर्थ जानते हैं और न
-जानने का प्रयत्न ही करते हैं। तथापि इसका अर्थ गंभीर है और इसमें सम्पूर्ण
-वेदान्त के सार को बता दिया गया है। वह अनन्त पारमार्थिक सत्य जो इस
-दृश्यमान नित्य परिवर्तनशील जगत् का अधिष्ठान है वेदान्त में ब्रह्म शब्द
-के द्वारा निर्देशित किया जाता है। यही ब्रह्म एक शरीर से परिच्छिन्नसा हुआ
-आत्मा कहलाता है। एक ही तत्त्व इन दो शब्दों से लक्षित किया है और वेदान्त
-केसरी की यह गर्जना है कि आत्मा ही ब्रह्म है। इस श्लोक में वैदिक यज्ञ का
-रूपक है। प्रत्येक यज्ञ में चार प्रमुख आवश्यक वस्तुएं होती हैं (1) यज्ञ
-का देवता जिसे आहुति दी जाती है (2) अग्नि (3) हवन के योग्य द्रव्य पदार्थ
-हवि (शाकल्य) और (4) यज्ञकर्ता व्यक्ति। यज्ञ भावना से कर्म करते हुए ज्ञानी
-पुरुष की मन की स्थिति एवं अनुभूति का वर्णन इस श्लोक में किया गया है।
-उसके अनुभव की दृष्टि से एक पारमार्थिक सत्य ही विद्यमान है न कि अविद्या
-से उत्पन्न नामरूपमय यह जगत्। अत वह जानता है कि सभी यज्ञों की उत्पत्ति
-ब्रह्म से ही होती है जिनमें देवता अग्नि हवि और यज्ञकर्ता सभी ब्रह्म हैं।
-जब एक तरंग दूसरी तरंग पर से उछलती हुई अन्य साथी तरंग से मिल जाती है तब
-इस दृश्य को देखते हुए हम जानते हैं कि ये सब तरंगे समुद्र के अतिरिक्त और
-कुछ नहीं है। समुद्र में ही समुद्र का खेल चल रहा है। यदि कोई व्यक्ति जगत्
-के असंख्य नामरूपों कर्मों और व्यवहारों में अंतर्बाह्य व्याप्त अधिष्ठान
-स्वरूप परमार्थ तत्त्व को देख सकता है तो फिर उसे सर्वत्र सभी परिस्थितियों
-में वस्तुओं और प्राणियों का दर्शन अनन्त आनन्द स्वरूप सत्य का ही स्मरण
-कराता है। संत पुरुष ब्रह्म का ही आह्वान करके प्रत्येक कर्म करता है
-इसलिये उसके सब कर्म लीन हो जाते हैं। भोजन के पूर्व इस श्लोक के पाठ का
-प्रयोजन अब स्वत स्पष्ट हो जाता है। शरीर धारण के लिये भोजन आवश्यक है और
-तीव्र क्षुधा लगने पर किसी भी प्रकार का अन्न स्वादिष्ट लगता है। इस
-प्रार्थना का भाव यह है कि भोजन के समय भी हमें सत्य का विस्मरण नहीं होना
-चाहिए। यह ध्यान रहे कि भोक्तारूप ब्रह्म ब्रह्म का आह्वान करके अन्नरूप
-ब्रह्म की आहुति उदर में स्थित अग्निरूप ब्रह्म को ही दे रहा है। इस ज्ञान
-का निरन्तर स्मरण रहने पर मनुष्य भोगों से ऊपर उठकर अपने अनन्तस्वरूप को
-प्राप्त कर लेता है। यज्ञ की सर्वोच्च भावना को स्पष्ट करने के पश्चात्
-भगवान् अर्जुन को समझाते हैं कि सम्यक् भावना के होने से किस प्रकार
-प्रत्येक कर्म यज्ञ बन जाता है
+॥4.24॥ यह एक प्रसिद्ध श्लोक है जिसको भारत में भोजन प्रारम्भ करने के पूर्व पढ़ा जाता है किन्तु अधिकांश लोग न तो इसका अर्थ जानते हैं और न जानने का प्रयत्न ही करते हैं। तथापि इसका अर्थ गंभीर है और इसमें सम्पूर्ण वेदान्त के सार को बता दिया गया है। वह अनन्त पारमार्थिक सत्य जो इस दृश्यमान नित्य परिवर्तनशील जगत् का अधिष्ठान है वेदान्त में ब्रह्म शब्द के द्वारा निर्देशित किया जाता है। यही ब्रह्म एक शरीर से परिच्छिन्नसा हुआ आत्मा कहलाता है। एक ही तत्त्व इन दो शब्दों से लक्षित किया है और वेदान्त केसरी की यह गर्जना है कि आत्मा ही ब्रह्म है। इस श्लोक में वैदिक यज्ञ का रूपक है। प्रत्येक यज्ञ में चार प्रमुख आवश्यक वस्तुएं होती हैं (1) यज्ञ का देवता जिसे आहुति दी जाती है (2) अग्नि (3) हवन के योग्य द्रव्य पदार्थ हवि (शाकल्य) और (4) यज्ञकर्ता व्यक्ति। यज्ञ भावना से कर्म करते हुए ज्ञानी पुरुष की मन की स्थिति एवं अनुभूति का वर्णन इस श्लोक में किया गया है। उसके अनुभव की दृष्टि से एक पारमार्थिक सत्य ही विद्यमान है न कि अविद्या से उत्पन्न नामरूपमय यह जगत्। अत वह जानता है कि सभी यज्ञों की उत्पत्ति ब्रह्म से ही होती है जिनमें देवता अग्नि हवि और यज्ञकर्ता सभी ब्रह्म हैं। जब एक तरंग दूसरी तरंग पर से उछलती हुई अन्य साथी तरंग से मिल जाती है तब इस दृश्य को देखते हुए हम जानते हैं कि ये सब तरंगे समुद्र के अतिरिक्त और कुछ नहीं है। समुद्र में ही समुद्र का खेल चल रहा है। यदि कोई व्यक्ति जगत् के असंख्य नामरूपों कर्मों और व्यवहारों में अंतर्बाह्य व्याप्त अधिष्ठान स्वरूप परमार्थ तत्त्व को देख सकता है तो फिर उसे सर्वत्र सभी परिस्थितियों में वस्तुओं और प्राणियों का दर्शन अनन्त आनन्द स्वरूप सत्य का ही स्मरण कराता है। संत पुरुष ब्रह्म का ही आह्वान करके प्रत्येक कर्म करता है इसलिये उसके सब कर्म लीन हो जाते हैं। भोजन के पूर्व इस श्लोक के पाठ का प्रयोजन अब स्वत स्पष्ट हो जाता है। शरीर धारण के लिये भोजन आवश्यक है और तीव्र क्षुधा लगने पर किसी भी प्रकार का अन्न स्वादिष्ट लगता है। इस प्रार्थना का भाव यह है कि भोजन के समय भी हमें सत्य का विस्मरण नहीं होना चाहिए। यह ध्यान रहे कि भोक्तारूप ब्रह्म ब्रह्म का आह्वान करके अन्नरूप ब्रह्म की आहुति उदर में स्थित अग्निरूप ब्रह्म को ही दे रहा है। इस ज्ञान का निरन्तर स्मरण रहने पर मनुष्य भोगों से ऊपर उठकर अपने अनन्तस्वरूप को प्राप्त कर लेता है। यज्ञ की सर्वोच्च भावना को स्पष्ट करने के पश्चात् भगवान् अर्जुन को समझाते हैं कि सम्यक् भावना के होने से किस प्रकार प्रत्येक कर्म यज्ञ बन जाता है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।4.24।। अर्पण (अर्थात् अर्पण करने का साधन श्रुवा) ब्रह्म है और हवि
-(शाकल्य अथवा हवन करने योग्य द्रव्य) भी ब्रह्म है; ब्रह्मरूप अग्नि में
-ब्रह्मरूप कर्ता के द्वारा जो हवन किया गया है, वह भी ब्रह्म ही है। इस
-प्रकार ब्रह्मरूप कर्म में समाधिस्थ पुरुष का गन्तव्य भी ब्रह्म ही है।।
+॥4.24॥ अर्पण (अर्थात् अर्पण करने का साधन श्रुवा) ब्रह्म है और हवि (शाकल्य अथवा हवन करने योग्य द्रव्य) भी ब्रह्म है; ब्रह्मरूप अग्नि में ब्रह्मरूप कर्ता के द्वारा जो हवन किया गया है, वह भी ब्रह्म ही है। इस प्रकार ब्रह्मरूप कर्म में समाधिस्थ पुरुष का गन्तव्य भी ब्रह्म ही है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+जिस यज्ञमें अर्पण अर्थात् स्रुवा आदि भी ब्रह्म है और हवन किये जानेयोग्य द्रव्य भी ब्रह्म है तथा ब्रह्मरूप कर्ताके द्वारा ब्रह्मरूप अग्निमें आहुति देना-रूप क्रिया भी ब्रह्म है[१]—उस ब्रह्मकर्ममें स्थित रहनेवाले योगीद्वारा प्राप्त किये जानेयोग्य फल भी ब्रह्म ही है॥२४॥
+
+[१]:इस यज्ञमें स्रुवा, हवि, हवन करनेवाला और हवनरूप क्रियाएँ आदि भिन्न-भिन्न वस्तुएँ नहीं होतीं; ऐसा यज्ञ करनेवाले योगीकी दृष्टिमें सब कुछ ब्रह्म ही होता है; क्योंकि वह जिस मन, बुद्धि आदिके द्वारा समस्त जगत्को ब्रह्म समझनेका अभ्यास करता है, उनको, अपनेको, इस अभ्यासरूप क्रियाको या अन्य किसी भी वस्तुको ब्रह्मसे भिन्न नहीं समझता, सबको ब्रह्मरूप ही देखता है; इसलिये उसकी उनमें किसी प्रकारकी भी भेदबुद्धि नहीं रहती।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥4.24॥ ब्रह्म ही अर्पण करने का साधन है, ब्रह्म ही जो अर्पण हो रहा है वो है, ब्रह्म ही वो अग्नि है जिसमे अर्पण किया जा रहा है, और अर्पण करने वाला भी ब्रह्म ही है । इस प्रकार कर्म करते समय जो ब्रह्म मे समाधित हैं, वे ब्रह्म को ही प्राप्त करते हैं ॥
 </details>
 </details>
 

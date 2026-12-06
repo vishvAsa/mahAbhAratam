@@ -16,7 +16,7 @@ title = "40 इन्द्रियाणि मनो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/40_indriyANi_mano.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते।  
 एतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम्॥3.40॥
@@ -24,10 +24,16 @@ title = "40 इन्द्रियाणि मनो"
 
 <details><summary>मूलम् - अभिनवगुप्तः</summary>
 
-कामक्रोधमयो घोरः
-स्तम्भहर्षसमुद्भवः ।
-अहंकारोऽभिमानात्मा
+कामक्रोधमयो घोरः  
+स्तम्भहर्षसमुद्भवः ।  
+अहंकारोऽभिमानात्मा  
 दुस्तरः पापकर्मभिः ॥
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते ।  
+एतैर्विमोहयत्येष ज्ञानमावृत्त्य देहिनम् ॥ ४० ॥
 </details>
 </details>
 
@@ -41,6 +47,7 @@ title = "40 इन्द्रियाणि मनो"
 ॥3.40॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.40॥ एवम् आवरण-प्रकार उक्तः,  
@@ -51,6 +58,7 @@ title = "40 इन्द्रियाणि मनो"
 अधितिष्ठत्य् एभिर् अयं काम आत्मानम् इति **इन्द्रियाणि मनो बुद्धिर् अस्याधिष्ठानम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The senses, the mind and the intellect are the instruments of desire in so far as it overpowers the self through them.
@@ -71,6 +79,7 @@ The senses, the mind and the intellect are the instruments of desire in so far a
 **देहिनं** प्रकृति-संसृष्टं **ज्ञानम् आवृत्य विमोहयति**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 By means of these, viz., the senses, the mind and the intellect, which have been reduced to the position of servants through attachment to sense objects, desire deludes the embodied soul caught up in Prakrti by covering up Its knowledge.
@@ -89,6 +98,7 @@ By means of these, viz., the senses, the mind and the intellect, which have been
 आत्म-ज्ञान-विमुखं विषयानुभव-परं करोतीत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Here 'deluding' means making the self a victim of manifold illusions, by turning It away from the knowledge of Its true nature, and making It indulge in sensuous experiences.
@@ -110,7 +120,15 @@ Here 'deluding' means making the self a victim of manifold illusions, by turning
 
 <details><summary>Govindacharya</summary>
 
-'The senses, the manas', and the buddhifootnote{Buddhi is generally translated as understanding, will and so on. Indian philosophy understands by it, the judging, discerning, ascertaining or deciding faculty of the mind. Vide note 4, below, on 'Manas.'} are its footnote{Manas is generally translated as mind, but mind in English Psychology is a general term denoting Intellect (or Thought), Will (or Volition) & Feelings (or Emotions); but in Indian Psychology, manas is substance, the 11th organ, the internal organ of perception and action. / Manas, the mind that functions in the world is the instrument of it occurs, variously means, knowledge, wisdom, reason, understanding, sense, intelligence, intellect, consciousness and sentiency. In Vedānta works, all these terms are used with reference to spiritual matters. Sir William Hamilton in his Metaphysics (i-193) says: 'consciousness and knowledge each involves the other,' and yet each term finds its appropriate use according to the tenor of particular passages which have to be elucidated.} seats. By beclouding the understanding, it bewitches the embodied (soul).'
+'The senses, the manas', and the buddhi[^gov_v_3_40_1] are its[^gov_v_3_40_2] seats. By beclouding the understanding, it bewitches the embodied (soul).'
+
+[^gov_v_3_40_1]: Buddhi is generally translated as understanding, will and so on. Indian philosophy understands by it, the judging, discerning, ascertaining or deciding faculty of the mind. Vide note 4, below, on 'Manas.'
+
+[^gov_v_3_40_2]: Manas is generally translated as mind, but mind in English Psychology is a general term denoting Intellect (or Thought), Will (or Volition) & Feelings (or Emotions); but in Indian Psychology, manas is substance, the 11th organ, the internal organ of perception and action. / Manas, the mind that functions in the world is the instrument of it occurs, variously means, knowledge, wisdom, reason, understanding, sense, intelligence, intellect, consciousness and sentiency. In Vedānta works, all these terms are used with reference to spiritual matters. Sir William Hamilton in his Metaphysics (i-193) says: 'consciousness and knowledge each involves the other,' and yet each term finds its appropriate use according to the tenor of particular passages which have to be elucidated.
+
+The senses (indriyāṇi), the mind (manas), and the determinative faculty (of the mind=buddhi) are said to be the seats of lust (or desire), as by establishing itself in these, it exercises dominion over ātmā. By these,—the senses, manas and buddhi,—its instruments,—become saturated with cravings after object-experiences (or delights), lust seizes hold of, or entices the embodied (ātmā),—embodied (ātmā) is the matter-consorted (prakṛiti-saṁsṛishṭa) soul—, by beclouding its intelligence (jñāna). Vi-mohayati means vividham mohayati, i. e., (lust) entices (the soul) in many ways. That is to say, it makes the person blind (or opposed) to all-knowledge of ātma, and plunges him into objective revelries (or sense-indulgences).[^gov_3_40_1]
+
+[^gov_3_40_1]: objective consciousness; whereas buddhi may be considered as the subjective or spiritual consciousness. Manas or the worldly mind constitutes the personality of an entity conterminous with a single incarnation on the material plane; and constitutes also the individuality of the entity as well in its various transmigrations from incarnation to incarnation; the personality being distinguished in the sthūla or gross visible bodily manifestation, and the individuality being distinguished in the sūkshma, liṅga,* or subtle invisible bodily manifestation, and experiences thereof in dream, Svarga etc. Whereas buddhi is consciousness pure, exempt from all material conditions, and is an inseparable adjunct of the soul. It is spiritual consciousness which eternally adjectivally co-exists with soul (ātmā). In the Yudhishṭhira-Ajāgara-Saṁvāda (vide, Mahābhārāta, Āraṇya Parva, 181st Adhyāya) Ajāgara (or the dragon) gives a short and clear definition of buddhi, and manas, worth quoting here :— / 'Buddher ātmānug-ātīva, utpāte na vidhīyate, / Tadāśritā hi sā jñeyā, Buddhis tasya-ishiṇī bhavet. 25. / 'Buddher utpadyate kāryān, manas t-ūtpannam eva hi. / Buddher guṇa-vidhir nāsti, manas tad-guṇavad bhavet.' 26. / Meaning: Buddhi (or intelligence) is the ever indissoluble attribute of the soul (ātma), and is to be known as dependent on the soul, and ministering to it. Buddhi is the evolvent of effects (or cause) whereas manas is the evolute (or effect). Buddhi is not circumscribed by the guṇas (or properties of matter, whereas manas changes according to the guṇas.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -249,6 +267,13 @@ told – अनात्मनि आत्मबुद्धिर्या च
 
 confusing the experience of Self which is most enjoyable as not enjoyable and on the other hand, experiencing the sense objects which are not really enjoyable as most enjoyable. That is made clear in the Bhashya.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+The Senses (5 Jnaana-indhriyas - skin, eyes, ears, tongue and the nose), Mind and the Intellect, are considered as the residences for this desire. With the help of these three - (the 5 senses, mind and intellect), desire deludes the Soul (with an infatuation for sense-objects) after enveloping Jnaana – Knowledge (not allowing Jnaana to work).
+
+(Desires can and will delude the intelligent Soul, the Soul that is embodied, and which is caught in the Material nature – PrakRuthi, by completely enveloping the Knowledge of the Soul. Desires can enslave the Soul to sense-gratification, with all the sense-objects available at its disposal, as can be seen in the case of the great Sages – ViSvaamithra in Valmiki Raamaayana and Saubhari in Srimath-Bhaagavatham, etc..,).
+</details>
 </details>
 
 </div>
@@ -258,83 +283,73 @@ confusing the experience of Self which is most enjoyable as not enjoyable and on
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः</summary>
 
-॥3.40॥ **इन्द्रियाणि मनः बुद्धि**श्च **अस्य** कामस्य **अधिष्ठानम्** आश्रयः **उच्यते**।  
-**एतैः** इन्द्रियादिभिः आश्रयैः **विमोहयति** विविधं मोहयति**एष** कामः **ज्ञानम् आवृत्य** आच्छाद्य **देहिनं** शरीरिणम्॥  
-यतः एवम्
-</details>
+॥3.40॥ **इन्द्रियाणि मनः बुद्धि**श्च **अस्य** कामस्य **अधिष्ठानम्** आश्रयः **उच्यते**।   
+**एतैः** इन्द्रियादिभिः आश्रयैः **विमोहयति** विविधं मोहयति**एष** कामः **ज्ञानम् आवृत्य** आच्छाद्य **देहिनं** शरीरिणम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.40॥ **इन्द्रियाणि मनः बुद्धि**श्च **अस्य** कामस्य **अधिष्ठानम्** आश्रयः **उच्यते**। **एतैः** इन्द्रियादिभिः आश्रयैः **विमोहयति** विविधं मोहयति**एष** कामः **ज्ञानम् आवृत्य** आच्छाद्य **देहिनं** शरीरिणम्॥ यतः एवम्
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.40 Indriyani, the organs; manah, mind; and buddhih, the intellect;
-ucyate, are said to be; asya, its, desire's; adhisthanam, abode. Esah,
-this one, desire; vimohayati, diversely deludes; dehinam, the embodied
-being; avrtya, by veiling; jnanam, Knowledg; etaih, with the help of
-these, with the organs etc. which are its abodes. \[The activities of
-the organs etc. are the media for the expression of desire. Desire
-covers the Knoweldge of the Self by stimulating these.\]
+3.40 Indriyani, the organs; manah, mind; and buddhih, the intellect; ucyate, are said to be; asya, its, desire's; adhisthanam, abode. Esah, this one, desire; vimohayati, diversely deludes; dehinam, the embodied being; avrtya, by veiling; jnanam, Knowledg; etaih, with the help of these, with the organs etc. which are its abodes. \[The activities of the organs etc. are the media for the expression of desire. Desire covers the Knoweldge of the Self by stimulating these.\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.40॥ ज्ञानको आच्छादित करनेवाला होनेके कारण जो सबका वैरी है वह काम
-कहाँ रहनेवाला है अर्थात् उसका आश्रय क्या है क्योंकि शत्रुके रहनेका स्थान
-जान लेनेपर सहजमें ही उसका नाश किया जा सकता है। इसपर कहते हैं इन्द्रियाँ
-मन और बुद्धि यह सब इस कामके अधिष्ठान अर्थात् रहनेके स्थान बतलाये जाते
-हैं। यह काम इन आश्रयभूत इन्द्रियादिके द्वारा ज्ञानको आच्छादित करके इस
-जीवात्माको नाना प्रकारसे मोहित किया करता है।
+॥3.40॥ ज्ञानको आच्छादित करनेवाला होनेके कारण जो सबका वैरी है वह काम कहाँ रहनेवाला है अर्थात् उसका आश्रय क्या है क्योंकि शत्रुके रहनेका स्थान जान लेनेपर सहजमें ही उसका नाश किया जा सकता है। इसपर कहते हैं इन्द्रियाँ मन और बुद्धि यह सब इस कामके अधिष्ठान अर्थात् रहनेके स्थान बतलाये जाते हैं। यह काम इन आश्रयभूत इन्द्रियादिके द्वारा ज्ञानको आच्छादित करके इस जीवात्माको नाना प्रकारसे मोहित किया करता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.40॥ कामस्य निराश्रयस्य कार्य-करकत्वाभावं मत्वा प्रश्न-पूर्वकम् आश्रयं
-दर्शयति **किम् अधिष्ठान इति।** कामस्य नित्य-वैरित्वेन परिजिहीर्षितस्य
-किम् इत्य् अधिष्ठानं ज्ञाप्यते तत्राह **ज्ञाते हीति।** इन्द्रियादीनां
-कामाधिष्ठानत्वं प्रकटयति **एतैर् इति।** नन्व् एताभिर् इति वक्तव्ये
-कथम् एतैरित्युच्यते तत्राह **इन्द्रियादिभिर् इति।**
+॥3.40॥ कामस्य निराश्रयस्य कार्य-करकत्वाभावं मत्वा प्रश्न-पूर्वकम् आश्रयं दर्शयति **किम् अधिष्ठान इति।** कामस्य नित्य-वैरित्वेन परिजिहीर्षितस्य किम् इत्य् अधिष्ठानं ज्ञाप्यते तत्राह **ज्ञाते हीति।** इन्द्रियादीनां कामाधिष्ठानत्वं प्रकटयति **एतैर् इति।** नन्व् एताभिर् इति वक्तव्ये कथम् एतैरित्युच्यते तत्राह **इन्द्रियादिभिर् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्दिरियङ्गळ्, मऩम्, पुत्ति इवैगळ् अन्द कामत्तिऩ् इरुप्पिडम् ऎऩ्ऱु कूऱप्पडुगिऱदु। इन्द काममाऩदु इन्द आच्रियबूदमाऩ इन्दिरियङ्गळ् वऴियाग ञाऩत्तै मऱैत्तु इन्द जीवात्मावै अनेग विदमाग मोहिक्कच् चॆय्गिऱदु।
+
+</details>
+
+</details>
+
+  
+यतः एवम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इव्वाऱो-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.40॥ किंच **इन्द्रियाणीति।** अयम् अर्थः इन्द्रिय-मनो-बुद्धयो हि
-कामेनाधिष्ठिता बाह्यार्थ-प्रवणा भवन्ति।  
-तैश्च तथा-भूतैर् अयं कामो ज्ञानं
-चिद्-आकाश-रूपम् आदर्श-तल-प्रख्यम्।  
-यत्र योगिनो व्यवहितं विप्रकृष्टमतीतमनागतं वा
-पश्यन्ति।  
-यथोक्तमाचार्यैःविश्वं दर्पण-दृश्यम् आनन-गरीतुल्यं निजान्तर्गतम्।
-पश्यन्त्यात्मनि इति निजान्तर्गतं शरीरान्तर्गतं आत्मनि हार्दाकाशाख्ये
-ब्रह्मणि तत् मलेनादर्शमिवावृत्य  
-देहिनं देहाभिमानिनं विशेषेण मोहयति।
-विशब्दाद्देहाभिमान-शून्यं योगिनम् अपि व्युत्थानावस्थायां किंचिन्मोहयतीति
-गम्यत इति।  
+॥3.40॥ किंच **इन्द्रियाणीति।** अयम् अर्थः इन्द्रिय-मनो-बुद्धयो हि कामेनाधिष्ठिता बाह्यार्थ-प्रवणा भवन्ति।  
+तैश्च तथा-भूतैर् अयं कामो ज्ञानं चिद्-आकाश-रूपम् आदर्श-तल-प्रख्यम्।  
+यत्र योगिनो व्यवहितं विप्रकृष्टमतीतमनागतं वा पश्यन्ति।  
+यथोक्तमाचार्यैःविश्वं दर्पण-दृश्यम् आनन-गरीतुल्यं निजान्तर्गतम्। पश्यन्त्यात्मनि इति निजान्तर्गतं शरीरान्तर्गतं आत्मनि हार्दाकाशाख्ये ब्रह्मणि तत् मलेनादर्शमिवावृत्य  
+देहिनं देहाभिमानिनं विशेषेण मोहयति। विशब्दाद्देहाभिमान-शून्यं योगिनम् अपि व्युत्थानावस्थायां किंचिन्मोहयतीति गम्यत इति।  
 अक्षर-योजना स्पष्टा।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.40॥ सुखेन शत्रुं नाशयितुं तद् अधिष्ठानं किम् इत्य् अर्जुनाकाङ्क्षायाम् आह
-**इन्द्रियाणीति।** इन्द्रियादीन्यस्य कामस्याधिष्ठानम् आश्रय उच्यते।
-एतैराश्रयैर् विवेके ज्ञानम् आवृत्य जीवं विधिधं मोहयति।  
-यत् तु ज्ञानं
-चिद्-आत्मकम् इति तन्न उक्त-युक्तेः।
+॥3.40॥ सुखेन शत्रुं नाशयितुं तद् अधिष्ठानं किम् इत्य् अर्जुनाकाङ्क्षायाम् आह **इन्द्रियाणीति।** इन्द्रियादीन्यस्य कामस्याधिष्ठानम् आश्रय उच्यते। एतैराश्रयैर् विवेके ज्ञानम् आवृत्य जीवं विधिधं मोहयति।  
+यत् तु ज्ञानं चिद्-आत्मकम् इति तन्न उक्त-युक्तेः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.40॥ ज्ञाते हि शत्रोर् अधिष्ठाने सुखेन स जेतुं शक्यत इति तद् अधिष्ठानम् आह
-इन्द्रियाणि शब्द-स्पर्श-रूप-रस-गन्ध-ग्राहकाणि श्रोत्रादीनिं
-वचनादानगमन-विसर्गानन्द-जनकानि वागादीनि च मनः संकल्पात्मकं
-बुद्धिर् अध्यवसायात्मिका च अस्य कामस्याधिष्ठान्माश्रयं उच्यते।  
-यत एत
-एतैर् इन्द्रियादिभिः स्वस्व-व्यापारवद्भिर् आश्रयैर् विमोहयति विविधं मोहयति।  
-एष
-कामो ज्ञानं विवेक-ज्ञानम् आवृत्याच्छाद्य देहिनं देहाभिमानिनम्।
+॥3.40॥ ज्ञाते हि शत्रोर् अधिष्ठाने सुखेन स जेतुं शक्यत इति तद् अधिष्ठानम् आह इन्द्रियाणि शब्द-स्पर्श-रूप-रस-गन्ध-ग्राहकाणि श्रोत्रादीनिं वचनादानगमन-विसर्गानन्द-जनकानि वागादीनि च मनः संकल्पात्मकं बुद्धिर् अध्यवसायात्मिका च अस्य कामस्याधिष्ठान्माश्रयं उच्यते।  
+यत एत एतैर् इन्द्रियादिभिः स्वस्व-व्यापारवद्भिर् आश्रयैर् विमोहयति विविधं मोहयति।  
+एष कामो ज्ञानं विवेक-ज्ञानम् आवृत्याच्छाद्य देहिनं देहाभिमानिनम्।
 </details>
 
 <details><summary>रामरायः - ४०</summary>
@@ -351,6 +366,10 @@ covers the Knoweldge of the Self by stimulating these.\]
 <details><summary>Mahadeva Sastri</summary>
 
 The senses, mind, and reason are said to be its seat; veiling wisdom through these, it deludes the embodied.
+
+He now tells us where is seated desire which, by enveloping wisdom, forms the enemy of the whole world. The seat of the enemy being known, it is easy to kill it.
+
+Its seat: the seat of desire. These: the senses, mind (manas), and reason (buddhi).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -386,6 +405,11 @@ The senses, mind, and reason are said to be its seat; veiling wisdom through the
 तत्रैव विविधं मोहयति तद् गतं स्नेहं न मुञ्चतीत्यर्थः ।  
 काम-मूलं प्रदर्श्य तत्समूलोत्पाटनोपायमाह—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इन्द्रियाणि ज्ञानकर्मात्मकानि दश मनः संकल्पात्मकं बुद्धिर्व्यवसायात्मिका च अस्य कामस्य अधिष्ठानम् अधितिष्ठत्येभिरात्मानमित्यधिष्ठानमुपकरणमुच्यते । यतः एतैरिन्द्रियादिभिरुपकृतः स एष कामः ज्ञानमावृत्य देहिनं विमोहयति । लोके हि कामी पुरुषश्चक्षुरादिना विषयमुपलभ्य तस्य सुखहेतुत्वं मनसि संकल्प्य ऽअहमेनं विषयमवश्यं भोक्ष्येऽ इत्यध्यवसायगलितविवेको मुह्यति ॥  
+एवमुपकरणान्युक्त्वा तन्निग्रहमेव कामजयोपायत्वेन विधत्ते—
 </details>
 </details>
 
@@ -396,25 +420,46 @@ The senses, mind, and reason are said to be its seat; veiling wisdom through the
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥3.40 3.41॥ वधार्थं शत्रोरधिष्ठानमाह इन्द्रियाणीति। एतैर्ज्ञानमावृत्त्य
-बुद्ध्यादिभिर्हि विषयगैर्ज्ञानमावृतं भवति। हृताधिष्ठानो हि
-शत्रुर्नश्यति।
+॥3.40 3.41॥ वधार्थं शत्रोरधिष्ठानमाह इन्द्रियाणीति। एतैर्ज्ञानमावृत्त्य बुद्ध्यादिभिर्हि विषयगैर्ज्ञानमावृतं भवति। हृताधिष्ठानो हि शत्रुर्नश्यति।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥3.40 3.41॥ इन्द्रियाणि इत्यादिकमपृष्टं किमर्थमुच्यत इत्यत आह
-**वधार्थमि**ति। एतदर्थमेव ह्यर्जुनेन बलवान् पृष्टः क्रियाद्वयश्रवणात्
-किं प्रतीन्द्रियादीनां करणत्वमिति न प्रतीयते। सन्निधानाद्विमोहनं
-प्रतीत्यन्यथा च प्रतीयतेऽत आह **एतैरि**ति। तदुपपादयति
-**बुद्ध्यादिभिरि**ति। इन्द्रियादित्वेनोक्तानमपिबुद्ध्यादित्वेन ग्रहणं
-प्राधान्यज्ञापनार्थम्। तस्मात्त्वमितीन्द्रियाणां निग्रहः
-कामहननायोपदिश्यते। तदुपपादयति **हृते**ति। नश्यति नाशयितुं शक्यो भवति।
+॥3.40 3.41॥ इन्द्रियाणि इत्यादिकमपृष्टं किमर्थमुच्यत इत्यत आह **वधार्थमि**ति। एतदर्थमेव ह्यर्जुनेन बलवान् पृष्टः क्रियाद्वयश्रवणात् किं प्रतीन्द्रियादीनां करणत्वमिति न प्रतीयते। सन्निधानाद्विमोहनं प्रतीत्यन्यथा च प्रतीयतेऽत आह **एतैरि**ति। तदुपपादयति **बुद्ध्यादिभिरि**ति। इन्द्रियादित्वेनोक्तानमपिबुद्ध्यादित्वेन ग्रहणं प्राधान्यज्ञापनार्थम्। तस्मात्त्वमितीन्द्रियाणां निग्रहः कामहननायोपदिश्यते। तदुपपादयति **हृते**ति। नश्यति नाशयितुं शक्यो भवति।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 The senses, the mind and Thought are said to be his abode; by means of these, obstructing knowledge, he deludes the dweller in the body.
+
+V. Mind and Thought are separately mentioned to bring out their importance separately. In the latter half of the 13 verse it is shown why the senses, &c. are called the stronghold of desire; desire brings them in contact with the objects, bewilders Thought and prevents the acquisition of knowledge or renders it, if acquired, inefficient for the higher purpose. (40)
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ एतदर्थमेवेति ॥ वधार्थमेवेत्यर्थः ॥ क्रियाद्वयेति ॥ ‘विमोहयति’ ‘आवृत्य’ इति विमोहनावरणरूपक्रियाद्वयेत्यर्थः । कां क्रियां प्रति ॥ सन्निधानादिति ॥ ‘एतैर्विमोहयति’ इति शब्दसन्निधानादित्यर्थः । इन्द्रियादित्वेनेति ॥ ‘गीतायाम्’ इति शेषः ॥ बुद्ध्यादित्वेनेति ॥ ‘भाष्ये’ इति शेषः । प्राधान्येति ॥ ‘इन्द्रिय-मनोबुद्धीनां मध्ये बुद्धिरूपेन्द्रियस्य’ प्राधान्यज्ञापनार्थम् इति शेषः ॥ ४० ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ एतदर्थमेव वधार्थमेव । क्रियाद्वयेति ॥ विमोहन-आवरणरूपक्रियाद्वयेत्यर्थः । अप्रतिपत्तिं व्याख्यानबीजम् अभिधाय, अन्यथाप्रतिपत्तिं च तद्बीजमाह– सन्निधानादिति ॥ तत्् ‘एतैर्ज्ञानमावृत्य’ इत्युक्तम् उपपादयतीति इत्यर्थः । ‘इन्द्रियाणि’ इति मूल इन्द्रियाणामादित्वावगमाद् भाष्ये कथं ‘बुद्ध्यादिभिः’ इत्युच्यते ? इत्यतस्तात्पर्यमाह– इन्द्रियादित्वेनेति ॥ प्राधान्येति ॥ ‘बुद्धिर्मन इन्द्रियाणि’ इत्येवं प्राधान्यज्ञापनार्थमित्यर्थः ।
+
+गीताक्षरार्थस्तु– यः कामः पापप्रवर्तकेषु बलवान् भगवतोक्तस् तस्य शत्रोर्निग्रहायाधिष्ठान-मुच्यते – इन्द्रियाणीति ॥ बुद्धिर्मन इन्द्रियाणि च अस्य पापप्रवर्तकस्य कामस्य अधिष्ठानम् आश्रय उच्यते । एतैर् हि एष कामो ज्ञानमावृत्य ज्ञानजन्म प्रतिबध्य उत्पन्नं च ज्ञानं कार्याक्षमं कृत्वा देहिनं विमोहयति इति ॥ ४० ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+ननु पापप्रेरक एव पृष्टो न तदधिष्ठानम् । अतः किमर्थं तदुच्यते? इत्याशङ्कां परिहरन्नुत्तरश्लोकमवतार्य व्याचष्टे– वधार्थमिति ॥ ‘एतैर्विमोहयति, अन्येन ज्ञानमावृत्य’ इति प्रतीतिर्मा भूदित्याह– एतैरिति ॥ कथमेतैर्ज्ञानावरणम्?इत्यत आह– बुद्ध्यादिभिरिति ॥ ४० ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+तत्पूरणेन तद्विरोधित्वं चेन्न परिह्रियते, कथं तर्हि तद्विरोधित्वपरिहारः ? इत्याशङ्क्य, उत्तरत्वेनोत्तरश्लोकमवतारयति– वधार्थमिति ॥ हन्तव्य एवाधिष्ठाननियमनेनेत्यर्थः । ज्ञानमावृत्त्यान्येनैतैर्विमोहयतीति मा भूदित्याह– एतैरिति ॥ कथमेतैर्ज्ञानावरणम् ? इत्यत आह– बुद्ध्यादिभिरिति ॥ ४० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+इन्द्रियाणि श्रोत्रादीनि मनः सङ्कल्पात्मकं बुद्धिः अध्ययवसायात्मिका अस्याधिष्ठानम् आश्रयः उच्यते। एतैः इन्द्रियादिभिः स्वव्यापारवद्भिः स्वाश्रयैः विविधं मोहयति। एषः कामः ज्ञानम् विवेकं आवृत्य आच्छाद्य देहिनम् देहाभिमानिनम्।
 </details>
 </details>
 
@@ -455,17 +500,12 @@ The senses, the mind and Thought are said to be his abode; by means of these, ob
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥3.40 3.41॥ अधुना तस्याधिष्ठानं वदन् जयोपायमाह इन्द्रियाणीति
-द्वाभ्याम्।
+॥3.40 3.41॥ अधुना तस्याधिष्ठानं वदन् जयोपायमाह इन्द्रियाणीति द्वाभ्याम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥3.40॥ स कामः कुत्र तिष्ठतीति जिज्ञासार्थमाहुः इन्द्रियाणीति।
-इन्द्रियाणि श्रोत्रादीनि मनोऽन्तःकरणं बुद्धिर्ज्ञानमस्य कामस्याधिष्ठानं
-स्थानमुच्यते कथ्यते। एतैः करणभूतैर्ज्ञानमावृत्य एष कामो देहिनं विशेषेण
-मोहयति। स्वयं तु मोहयत्येव पुनरेतैः स्वाश्रयभूतैः सहितोऽधिकं
-मोहयतीत्युपसर्गेण व्यज्यते।
+॥3.40॥ स कामः कुत्र तिष्ठतीति जिज्ञासार्थमाहुः इन्द्रियाणीति। इन्द्रियाणि श्रोत्रादीनि मनोऽन्तःकरणं बुद्धिर्ज्ञानमस्य कामस्याधिष्ठानं स्थानमुच्यते कथ्यते। एतैः करणभूतैर्ज्ञानमावृत्य एष कामो देहिनं विशेषेण मोहयति। स्वयं तु मोहयत्येव पुनरेतैः स्वाश्रयभूतैः सहितोऽधिकं मोहयतीत्युपसर्गेण व्यज्यते।
 </details>
 </details>
 
@@ -475,11 +515,210 @@ The senses, the mind and Thought are said to be his abode; by means of these, ob
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥3.40॥ इदानीं तस्याधिष्ठानं कथयञ्जयोपायमाह **इन्द्रियाणीति
-द्वाभ्याम्।** विषयदर्शनश्रवणादिभिः संकल्पेनाध्यवसायेन च
-कामस्याविर्भावादिन्द्रियाणि च मनश्च बुद्धिश्चास्याधिष्ठानमुच्यते।
-एतैरिन्द्रियादिभिर्दर्शनादिव्यापारवद्भिराश्रयभूतैर्विवेकज्ञानमावृत्य
-देहिनं विमोहयति।
+॥3.40॥ इदानीं तस्याधिष्ठानं कथयञ्जयोपायमाह **इन्द्रियाणीति द्वाभ्याम्।** विषयदर्शनश्रवणादिभिः संकल्पेनाध्यवसायेन च कामस्याविर्भावादिन्द्रियाणि च मनश्च बुद्धिश्चास्याधिष्ठानमुच्यते। एतैरिन्द्रियादिभिर्दर्शनादिव्यापारवद्भिराश्रयभूतैर्विवेकज्ञानमावृत्य देहिनं विमोहयति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/03_karma-yogaH/40_indriyANi_mano.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+क्वासौ तिष्ठत्य् अत आह इन्द्रियाणीति । अस्य वैरिणः कामस्याधिष्ठानं महा-दुर्ग-राजधान्यः । शब्दादयो विषयास् तु तस्य राज्ञो देशा इति भावः । एतैर् इन्द्रियादिभिर् देहिनं जीवम् ॥४०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+वैरिणः कामस्य दुर्गेषु निर्जितेषु तस्य जयः सुकर इति तान्य् आह इन्द्रियाणीति । विषय-श्रवणादिना सङ्कल्पेनाध्यवसायेन च कामस्याभिव्यक्तेः श्रोत्रादीनि च मनश् च बुद्धिश् च तस्याधिष्ठानं महा-दुर्ग-राजधानी-रूपं भवति विषयास् तु तस्य तस्य जनपदा बोध्याः । एतैर् विषय-सञ्चारिभिर् इन्द्रियादिभिर् देहिनं प्रकृति-सृष्ट-देहवन्तं जीवम् आत्म-ज्ञानोद्यतम् एष कामो विमोहयति आत्म-ज्ञान-विमुखं विषय-रस-प्रवणं च करोतीत्य् अर्थः ॥४०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/03_karma-yogaH/40_indriyANi_mano.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवंभूतस्य वैरिणः कामस्य हननायाधिष्ठानमाह-इन्द्रियाणीति । एतैर्रिन्द्रियमनोबुद्धिभिरेष कामः ज्ञानं यथार्थानुभवमावृत्य देहिनं विमोहयति विवेकं नाशयित्वा सुखदुःखाभिनिवेशे योजयति । वस्तुस्वरूपान्यथाज्ञानं मोहः, तथाच कामविमोहितः पुरुषः दुःखहेतुमपि विषयं सुखमेव मत्वा तत्प्राप्तावेव सर्वथा यतते ।
+</details>
+
+<details><summary>भास्करः (भगवदाशयानुसरणभाष्यम्)</summary>
+
+(इन्द्रियाणि मनो बुद्धिर् अस्याधिष्ठानम् उच्यते । एतैर् विमोहयत्य् एष ज्ञानम् आवृत्य देहिनम् ॥ )
+
+इन्द्रियाणीति । इन्द्रियाणि मनो बुद्धिर् अस्याधिष्ठानम् आश्रयः । तैर् इन्द्रियादिभिर् ज्ञानम् आवृत्य देहिनं मोहयति मोहयित्वा कार्येषु वर्तयति ॥ ४५ ॥ ६
+
+यत एवम् ---
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+पापप्रवर्तकेषुबलवान्पृष्टःअर्जुनेन,
+
+कामस्यवधार्थंअधिष्ठानमाहभगवान्
+
+इन्द्रियाणि-
+
+पञ्चज्ञानेन्द्रियाणि
+
+पञ्चकर्मेन्द्रियाणि
+
+मनः-सङ्कल्पात्मकम्
+
+बुद्धिः-निश्चयात्मिका
+
+अस्य-कामस्य
+
+अधिष्ठानम्-आश्रयः।
+
+एतैः-इन्द्रियादिभिः
+
+विमोहयति-विविधंमोहयति
+
+मोहः-वस्तुस्वरूपअन्यथाज्ञानम्
+
+एषः-कामः
+
+ज्ञानम्-विवेकज्ञानम्
+
+आवृत्य-आच्छाद्य
+
+देहिनम्-देहात्मबुद्धिंपुरुषम्(ज्ञानिनंअज्ञानिनंच)
+
+_నన్దిని_
+
+ఇన్ద్రియాణి=ఇన్ద్రియాలు
+
+మనః=సంకల్పం,వికల్పంచేసేఅంతఃకరణం
+
+బుద్ధిః=నిశ్చయాత్మకమైనఅంతఃకరణమూ
+
+అస్యఅధిష్టానమ్=దీనినివాసస్థానము
+
+(ఇతి-అని)
+
+ఉచ్యతే=చెప్పబడుతున్నది.
+
+.............
+
+ఏషః=ఇది
+
+ఏతైః=వీటిచేత
+
+జ్ఞానంఆవృత్య=జ్ఞానాన్నికప్పివేసి
+
+దేహినమ్=మనుష్యుణ్ణి(విద్వదవిద్వాంసులనూకూడా)
+
+విమోహయతి=రకరకాలుగామోహపెట్టుతున్నది.
+
+ఇంద్రియాలూ,మనస్సూ,బుద్ధీయీకామంఉండేప్రదేశాలు.
+
+కామంయీనివాసస్థానాలలోవుంటూ,జ్ఞానాన్నికప్పివేసి,మనుష్యుణ్ణివైవిధ్యంగా మోహపెట్టుతున్నది.
+
+Senses , mind and intellect are the seats for the Craving.
+
+Kaaama , the craving , obscures one's Knowledge by residing in these places.
+
+This enemy, Kaama , deludes the Spirit - Dehi , which stays inside the body - Deha.
+
+इन्द्रियाणि- the organs ( sensory/ motor)
+
+मनः- mind and
+
+बुद्धिः- intellect
+
+उच्यते- are said to be
+
+अस्य- it's ( desire's)
+
+अधिष्ठानम्- abode.
+
+एषः-this one ( desire)
+
+विमोहयति-diversely deludes
+
+देहिनम्-the embodied being
+
+आवृत्य-by veiling
+
+ज्ञानम्- wisdom
+
+एतैः- with the help of these.
+
+_నన్దిని_
+
+చర్చ-
+
+సంసారకారణంకామమేకదా!ఆకామనయొక్కకార్యాలు-
+
+a.జ్ఞానాన్నితిరోహితంచేయుట
+
+b.విషయాభిముఖంచేయుట
+
+c.తపింపజేయుట
+
+d.దుఃఖప్రాపణము.
+
+ఇవన్నీనిరూపింపబడినప్పటికీ,ముముక్షువుఆకామంయొక్కస్థావరాలను
+
+కనిపెట్టుట కష్టసాధ్యమే.
+
+ఎందుకంటే,శత్రువుయొక్కనివాసస్థానముతెలియకపోతేశత్రువునుజయించుటకానిపని.ఈ ఆకాంక్షతోభగవంతుడుమూడవఅధ్యాయం40వశ్లోకం
+
+'ఇన్ద్రియాణి మనోబుద్ధిరస్యాధిష్ఠానముచ్యతే'అనికామనయొక్కఅధిష్ఠానాన్ని-
+
+చిరునామాను-తెలుపుతున్నాడు.
+
+यदापञ्चावतिष्ठन्तेज्ञानानिमनसासह,
+
+बुद्धिश्चनविचेष्टेततामाहुःपरमांगतिम्।
+
+అనిశ్రుతితాత్పర్యంతెలిసినవారు- 'పంచజ్ఞానేంద్రియాలూమనస్సూస్థిరములై,బుద్ధికూడాచేష్టలుడిగి,లీనమైతేఅప్పుడుఅదియేపరమగతి'అనిచెప్పినట్లు-కామానికిఆశ్రయస్థానాలు
+
+చక్షురాదీంద్రియాలు,
+
+మనస్సు,
+
+బుద్ధి.
+
+మనోబుద్ధులపృథగుక్తిఎందుకు?వాటిప్రాధాన్యజ్ఞాపనముకొఱకు.
+
+కామప్రవృత్తికిద్వారాలవంటివియీఇంద్రియవ్యాపారాలు.ఇంద్రియాల
+
+పనులతోజ్ఞానం కప్పివేయబడుతుంది,అంతర్ముఖత్వంతగ్గిమనుష్యుడు
+
+బహిర్ముఖత్వాన్నిపెంచుకుంటాడు.
+
+కామన-దేహాత్మబుద్ధులైనజ్ఞానులనుకూడావిశేషంగామోహింపజేస్తుంది.ఇకఅజ్ఞాని విషయంఅడిగేదేమున్నది?
+
+నేనుభోక్తను,ఇదిభోగ్యము.ఇదిరమ్యము,యిదిఅరమ్యము.ఇదిసుఖము,యిదిదుఃఖము-మొదలైనఅనేకభావాలతోనింపివేస్తుంది.
+
+కామదోషంవల్లనేమనుష్యులకుబుద్ధిచాంచల్యమూ,దేహ తాదాత్మ్యమూ,
+
+అహంమమఅనేసంసారమంతా
+
+దర్శనాదిక్రియలకుఇన్ద్రియాలు,
+
+సంకల్పించేందుకైమనస్సు,
+
+ప్రాదుర్భావానికేమోబుద్ధి-కామముయీమూడింటినీఅధిష్ఠానభూతంగా
+
+చేసుకొని,జ్ఞానాన్నిఆవరించి,జీవుణ్ణివిమోహితుణ్ణిగాచేస్తుంది,ఇతిభావః...mvr
+
+07 Aug 2023
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+कामः कथं ज्ञानमावृणोतीत्यत्र तत्क्रममाह । अस्य कामस्याधिष्ठान-माश्रय इन्द्रियाणि पञ्चज्ञानेन्द्रियाणि पञ्चकर्मेन्द्रियाणि च मनश्चेतः बुद्धिर्मनीषा एतानि कामस्याश्रयः ।  
+शब्दादिषु विषयेषु चापल्यात् ख्याति-लाभपूजादिव्यामोहात् बुद्धिदोषाच्चायं कामः प्रवर्तते । एषः काम एतैरुक्तैरिन्द्रियादिद्वारैर्ज्ञानं विवेकमावृत्य देहिनं चेतनं विमोहयति मोहपरवशं करोति ॥ ४० ॥
+</details>
 
 </details>
 
@@ -510,25 +749,48 @@ The senses, the mind and Thought are said to be his abode; by means of these, ob
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-3.40 The senses, the mind and the intellect are said to be its seat;
-through these it deludes the embodied by veiling his wisdom.
+3.40 The senses, the mind and the intellect are said to be its seat; through these it deludes the embodied by veiling his wisdom.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-3.40 इन्द्रियाणि the senses; मनः the mind; बुद्धिः the intellect; अस्य
-its; अधिष्ठानम् seat; उच्यते is called; एतैः by these; विमोहयति deludes;
-एषः this; ज्ञानम् wisdom; आवृत्य having enveloped; देहिनम् the embodied.Commentary If the abode of the enemy is known it is ite easy to kill him. So Lord Krishna like a wise army general points out to Arjuna the abode of desire so that he may be able to attack it and kill it ite readily.
+3.40 इन्द्रियाणि the senses; मनः the mind; बुद्धिः the intellect; अस्य its; अधिष्ठानम् seat; उच्यते is called; एतैः by these; विमोहयति deludes; एषः this; ज्ञानम् wisdom; आवृत्य having enveloped; देहिनम् the embodied.Commentary If the abode of the enemy is known it is ite easy to kill him. So Lord Krishna like a wise army general points out to Arjuna the abode of desire so that he may be able to attack it and kill it ite readily.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The senses, the mind, and the intellect are said to be its seat; covering knowledge by these, it deludes the embodied being.
+
+Now, by declaring its seat, the means to conquer it is being stated in the two verses beginning with: The senses etc. As desire arises through seeing, hearing, etc., of the sense-objects, through thinking of them, and through a determination regarding them, the senses, the mind, and the intellect are said to be its seat. Covering discriminative knowledge by these senses etc., which have the function of seeing etc., and which are its support, it deludes the embodied being.
 </details>
 
 <details><summary>Telang</summary>
 
 The senses, the mind, and the understanding are said to be its seat; with these it deludes the embodied (self) after enveloping knowledge.
+</details>
+
+<details><summary>Ganguli</summary>
+
+With these it deludeth the embodied self, enveloping (his) knowledge.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The senses, the mind and the intellect are said to be its abode: through these, it deludes the embodied by veiling his wisdom.
+
+> *Note:* Like a wise general, Krishna points out the fortress of the enemy, by conquering which the enemy is easily defeated.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The senses, the mind\* and the Reasonare said to be its seat; by these enveloping wisdom, it bewilders the dweller in the body.(40)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The senses, the mind and the Reason are said to be its seat; by these, enveloping wisdom, it bewilders the dweller in the body. (40)
+
+**इंद्रियाणि** the senses; **मनः** the mind; **बुद्धि**: the reason; **अस्य** of this; **अधिष्ठानम्** the seat; **उच्यते** is called; **एतैः** by these; **विमोहयति** bewilders; **एषः** this; **ज्ञानम्** wisdom; **आवृत्य** having enveloped; **देहिनम्** the embodied one.
 </details>
 </details>
 
@@ -539,50 +801,38 @@ The senses, the mind, and the understanding are said to be its seat; with these 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।3.40।। इन्द्रियाँ, मन और बुद्धि इस कामके वास-स्थान कहे गये हैं। यह काम
-इन- (इन्द्रियाँ, मन और बुद्धि-) के द्वारा ज्ञानको ढककर देहाभिमानी
-मनुष्यको मोहित करता है।
+॥3.40॥ इन्द्रियाँ, मन और बुद्धि इस कामके वास-स्थान कहे गये हैं। यह काम इन- (इन्द्रियाँ, मन और बुद्धि-) के द्वारा ज्ञानको ढककर देहाभिमानी मनुष्यको मोहित करता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-3.40।।***व्याख्या--*'इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते'--**
-काम पाँच स्थानोंमें दीखता है (1) पदार्थोंमें (गीता 3। 34), (2)
-इन्द्रियोंमें, (3) मनमें, (4) बुद्धिमें और (5) माने हुए अहम् (मैं)
-अर्थात् कर्तामें (गीता 2। 51)। इन पाँच स्थानोंमें दीखनेपर भी काम
-वास्तवमें माने हुए 'अहम्'-(चिज्जडग्रन्थि-) में ही रहता है। परन्तु
-उपर्युक्त पाँच स्थानोंमें दिखायी देनेके कारण ही वे इस कामके वास-स्थान
-कहे जाते हैं।
+3.40॥***व्याख्या--*'इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते'--** काम पाँच स्थानोंमें दीखता है (1) पदार्थोंमें (गीता 3। 34), (2) इन्द्रियोंमें, (3) मनमें, (4) बुद्धिमें और (5) माने हुए अहम् (मैं) अर्थात् कर्तामें (गीता 2। 51)। इन पाँच स्थानोंमें दीखनेपर भी काम वास्तवमें माने हुए 'अहम्'-(चिज्जडग्रन्थि-) में ही रहता है। परन्तु उपर्युक्त पाँच स्थानोंमें दिखायी देनेके कारण ही वे इस कामके वास-स्थान कहे जाते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।3.40।। मन की शान्ति और सन्तोष को लूट ले जाने वाले शत्रु काम के पहचाने
-जाने पर एक सैनिक के समान राजकुमार अर्जुन की अपने शत्रु के निवास स्थान के
-विषय में जानने की इच्छा थी। अध्यात्म के उपदेशक के रूप में भगवान् को यह
-बताना आवश्यक था कि यह काम कौन से स्थान पर रहकर अपनी अत्यन्त दुष्ट
-योजनाएँ बनाता है। कामना का निवास स्थान है इन्द्रियाँ मन और बुद्धि। बड़े
-विस्तृत क्षेत्र में अपराध करने वाले दस्यु दल के सरदार के एक से अधिक रहने
-के स्थान होते हैं जहाँ से वह पूरे दल का संचालन करता है। यहाँ भी कामनारूप
-शत्रु के स्थानों का स्पष्ट निर्देश किया गया है।  
+॥3.40॥ मन की शान्ति और सन्तोष को लूट ले जाने वाले शत्रु काम के पहचाने जाने पर एक सैनिक के समान राजकुमार अर्जुन की अपने शत्रु के निवास स्थान के विषय में जानने की इच्छा थी। अध्यात्म के उपदेशक के रूप में भगवान् को यह बताना आवश्यक था कि यह काम कौन से स्थान पर रहकर अपनी अत्यन्त दुष्ट योजनाएँ बनाता है। कामना का निवास स्थान है इन्द्रियाँ मन और बुद्धि। बड़े विस्तृत क्षेत्र में अपराध करने वाले दस्यु दल के सरदार के एक से अधिक रहने के स्थान होते हैं जहाँ से वह पूरे दल का संचालन करता है। यहाँ भी कामनारूप शत्रु के स्थानों का स्पष्ट निर्देश किया गया है।  
   
-बिना किसी नियन्त्रण एवं संयम के इन्द्रियां यदि विषयों में संचार करती हैं
-तो वे इच्छा के निवास के लिए प्रथम उपयुक्त स्थान हैं। इन्द्रियों के
-माध्यम से विषय की संवेदनाएँ मन में पहुंचने पर वह भी कामनाजन्य दुखों की
-उत्पत्ति के लिए उपयुक्त क्षेत्र का कार्य करता है। और अन्त में पूर्व
-विषयोपभोग की स्मृति से रंजित आसक्तियों से युक्त बुद्धि कामना का तीसरा
-सुरक्षित वासस्थान है। अविद्या से मोहित जीव शरीर के साथ तादात्म्य करके
-विषयोपभोग चाहता है। अविवेकपूर्वक मन और बुद्धि के साथ तादात्म्य करके
-भावनाओं एवं विचारों की सन्तुष्टि की वह इच्छा करता है।  
+बिना किसी नियन्त्रण एवं संयम के इन्द्रियां यदि विषयों में संचार करती हैं तो वे इच्छा के निवास के लिए प्रथम उपयुक्त स्थान हैं। इन्द्रियों के माध्यम से विषय की संवेदनाएँ मन में पहुंचने पर वह भी कामनाजन्य दुखों की उत्पत्ति के लिए उपयुक्त क्षेत्र का कार्य करता है। और अन्त में पूर्व विषयोपभोग की स्मृति से रंजित आसक्तियों से युक्त बुद्धि कामना का तीसरा सुरक्षित वासस्थान है। अविद्या से मोहित जीव शरीर के साथ तादात्म्य करके विषयोपभोग चाहता है। अविवेकपूर्वक मन और बुद्धि के साथ तादात्म्य करके भावनाओं एवं विचारों की सन्तुष्टि की वह इच्छा करता है।  
   
-इन स्थानों पर इच्छा को खोजना माने शत्रु का सामना करना है। अन्त में शत्रु
-नाश कैसे करना है इसका वर्णन आगे के श्लोकों में किया गया है
+इन स्थानों पर इच्छा को खोजना माने शत्रु का सामना करना है। अन्त में शत्रु नाश कैसे करना है इसका वर्णन आगे के श्लोकों में किया गया है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।3.40।। इन्द्रियाँ, मन और बुद्धि इसके निवास स्थान कहे जाते हैं; यह
-काम इनके द्वारा ही ज्ञान को आच्छादित करके देही पुरुष को मोहित करता है।।
+॥3.40॥ इन्द्रियाँ, मन और बुद्धि इसके निवास स्थान कहे जाते हैं; यह काम इनके द्वारा ही ज्ञान को आच्छादित करके देही पुरुष को मोहित करता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+इन्द्रियाँ, मन और बुद्धि—ये सब इसके वासस्थान कहे जाते हैं। यह काम इन मन, बुद्धि और इन्द्रियोंके द्वारा ही ज्ञानको आच्छादित करके जीवात्माको मोहित करता है[२]॥
+
+[२]:यह ‘काम’ मनुष्यके मन, बुद्धि और इन्द्रियोंमें प्रविष्ट होकर उसकी विवेकशक्तिको नष्ट कर देता है और भोगोंमें सुख दिखलाकर उसे पापोंमें प्रवृत्त कर देता है, जिससे मनुष्यका अधःपतन हो जाता है। इसलिये शीघ्र ही सचेत हो जाना चाहिये।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥3.40॥ इन्द्रीयाँ मन और बुद्धि इसके स्थान कहे जाते हैं । यह देहधिरियों को मूर्ख बना उनके ज्ञान को ढक लेती है ॥
 </details>
 </details>
 

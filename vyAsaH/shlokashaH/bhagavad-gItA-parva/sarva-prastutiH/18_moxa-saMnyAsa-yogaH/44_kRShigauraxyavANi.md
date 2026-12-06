@@ -16,7 +16,7 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/44_kRShigauraxyavANi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 कृषिगौरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम्।  
 परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम्॥18.44॥
@@ -26,6 +26,18 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 कृषिगौरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम्।  
 परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम्॥18.44॥
+</details>
+
+<details><summary>मूलम् - कुम्भकोण-पाठः</summary>
+
+कृषिगोरक्ष्यवाणिज्यं वैश्यं कर्म स्वभावजम् ।  
+परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम् ॥ ४४ ॥
+</details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+कृषिगोरक्षवाणिज्यं वैश्यकर्म स्वभावजम् ।  
+परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम्॥४४॥
 </details>
 </details>
 
@@ -39,6 +51,7 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 ॥18.44॥**कृषिः** सस्योत्पादन-कर्षणम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Agriculture' is cultivation to produce crops.
@@ -51,9 +64,11 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 </details>
 </details>
 
+
 **गोरक्ष्यं** पशु-पालनम् इत्यर्थः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The meaning of 'cattle breeding' is the protection and rearing of cattle.
@@ -65,14 +80,15 @@ The meaning of 'cattle breeding' is the protection and rearing of cattle.
 </details>
 </details>
 
+
 **वाणिज्यं** धन-सञ्चय-हेतु-भूतं क्रय-विक्रयात्मकं कर्म।  
 एतद् **वैश्य**स्य **स्वभावजं कर्म।** 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
-'Trade' is the activity causing the amassing of wealth through buying and selling.
-This is the duty of Vaisya born of his inherent nature.
+'Trade' is the activity causing the amassing of wealth through buying and selling. This is the duty of Vaisya born of his inherent nature.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -81,9 +97,11 @@ This is the duty of Vaisya born of his inherent nature.
 </details>
 </details>
 
+
 पूर्व-वर्ण-त्रय-परिचर्या-रूपं **शूद्रस्य स्वभावजं कर्म।**  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The duty of a Sudra, born of his inherent nature, is service to the three Orders mentioned earlier.
@@ -97,11 +115,13 @@ The duty of a Sudra, born of his inherent nature, is service to the three Orders
 </details>
 </details>
 
+
 तद् एतच् चतुर्णां वर्णानां  
 वृत्तिभिः सह  
 कर्तव्यानां शास्त्र-विहितानां यज्ञादि-कर्मणां प्रदर्शनार्थम् उक्तम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 All these have been described to stress that the occupational activities of the four stations are auxiliary to the performance of sacrifices etc., which are ordained by the Sastra.
@@ -121,14 +141,15 @@ All these have been described to stress that the occupational activities of the 
 > इत्यादयो धर्मा विधीयन्ते?  
 तत् कथम् इह तत्-कर्मणाम् इयत्ता-निर्देशः? 
 
-इत्यत्राऽऽह
--- तदेतदिति।  
+इत्यत्राऽऽह -- तदेतदिति।  
 </details>
 </details>
+
 
 यज्ञादयो हि त्रयाणां वर्णानां साधारणाः;  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sacrifices etc., are common to the first three stations.
@@ -143,6 +164,7 @@ Sacrifices etc., are common to the first three stations.
 शमदमादयो ऽपि त्रयाणां वर्णानां मुमुक्षूणां साधारणाः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Control of the senses etc., are common to those who, among the first three stations, are anxious for release.
@@ -154,11 +176,13 @@ Control of the senses etc., are common to those who, among the first three stati
 </details>
 </details>
 
+
 ब्राह्मणस्य तु सत्त्वोद्रेकस्य स्वाभाविकत्वेन  
 शमदमादयः सुखोपादाना इति कृत्वा  
 तस्य शमदमादयः स्वभावजं कर्मेत्य् उक्तम्। 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 As a Brahmana possesses preponderance of Sattva, and as the control of the senses, mind etc., can be performed by him easily and naturally, control of the senses etc., have been prescribed as his duty.
@@ -181,6 +205,7 @@ As a Brahmana possesses preponderance of Sattva, and as the control of the sense
 न "तत्-कर्म" +इत्य् उक्तम्। 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 As control of the mind, senses etc., can be performed only with difficulty by the Ksatriyas and the Vaisyas owing to the preponderance of Rajas and Tamas respectively in them, these have not been stated as their duty.
@@ -193,9 +218,11 @@ As control of the mind, senses etc., can be performed only with difficulty by th
 </details>
 </details>
 
+
 ब्राह्मणस्य तु वृत्तिर् याजनाध्यापन-प्रतिग्रहाः। 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The occupation of a Brahmana is officiating as priest in sacrifices, teaching the Vedas and receiving gifts.
@@ -203,10 +230,10 @@ The occupation of a Brahmana is officiating as priest in sacrifices, teaching th
 
 <details><summary>वेङ्कटनाथः</summary>
 
-उक्तानां वृत्तीनां प्रदर्शनार्थत्वाय चतुर्णां वृत्त्यंशं 
-विविच्य विविनक्ति ब्राह्मणस्य तु वृत्तिर् इत्यादिना। 
+उक्तानां वृत्तीनां प्रदर्शनार्थत्वाय चतुर्णां वृत्त्यंशं विविच्य विविनक्ति ब्राह्मणस्य तु वृत्तिर् इत्यादिना। 
 </details>
 </details>
+
 
 क्षत्रियस्य जन-पद-परिपालनम्।  
 वैश्यस्य कृष्य्-आदयो यथोक्ताः।  
@@ -214,6 +241,7 @@ The occupation of a Brahmana is officiating as priest in sacrifices, teaching th
 पूर्व-वर्ण-त्रय-परिचर्यैव।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The occupation of a Ksatriya is protecting the people and that of the Vaisyas is farming etc., as mentioned before. The duty and occupation of the Sudra is service to the three stations.
@@ -434,10 +462,12 @@ The occupation of a Ksatriya is protecting the people and that of the Vaisyas is
 
 इति।
 
+
 <details><summary>पाठान्तरम् (द्रष्टुं नोद्यम्)</summary>
 
 शूद्रः प्रथमजातिर्न वः पर्युत्थास्यामीति; वैश्यो द्वितीयजातिर्न वो बीजानि वर्धयिष्यामीति; क्षत्रियस्तृतीयजातिर्न वः परित्रास्य इति। तान् ब्राह्मण इत्याह। आस्थिता यूयं न वो वक्ष्यामि इति।
 </details>
+
 
 अत्र पर्युत्थानं परिचर्या।  
 एवं "शूद्रः साधुः" इत्यादि-प्रकरणान्तराणि च द्रष्टव्यानि। 
@@ -544,6 +574,29 @@ The occupation of a Ksatriya is protecting the people and that of the Vaisyas is
 <details><summary>Govindacharya</summary>
 
 'Agriculture, cattle-tending, and commerce are duties native to a Vaiṣya. And service constitutes the duty native to a Sūdra.'
+
+Krishi = Culture intended to produce crop.
+
+Go-raksha = The protection of cattle.
+
+Vaṇijyam = All those trading concerns consisting of buying and selling which bring in money.
+
+These are duties proper to a Vaiṣya.
+
+And acts of service to all these three classes constitute the duty proper to a Sūdra.
+
+Thus in defining the duties, the necessary performance of Ṣāstra-enjoined acts such as Yajña etc., and the occupations of the Four Varṇas, have all been implied.
+
+Yajñas etc., are certainly common to the Three Varṇas (Brāhmaṇa, Kshatriya and Vaiṣya). Ṣama, Dama etc., are also common to all the Three Varṇas, but being natural to and easily attained by, the Brāhmaṇa, by reason of Satvam being regnant in him, they were allotted to him as his characteristics proper; and not allotted to the Kshatriya and the Vaiṣya inasmuch as by reason of Rajas and Tamas being uppermost in them, they (Ṣama) etc., are not easily attained by them.
+
+As for the occupation of the Brāhmaṇa, it is to teach others to conduct Yajñas, to teach others Vedas, and receive gifts; the occupation of the Kshatriya is to rule the country ; of the Vaiṣya, cultivation of land etc., as aforesaid ; and of the Ṣūdra, to do all menial services necessary for the due discharge of duties apportioned to the three (above-stated) classes.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Agriculture (producing food-grains), rearing the cattle (go-Dhanam - protecting the cows), trade (to accumulate wealth) are the duties of VaiSya-s born of their inherent nature. The duty of Sudhra-s is to render service, born of their inherent nature.
+
+(Our Great Puurva-Aachaarya-s have laid down some guidelines for indulging in trade - some permitted trades are dealing with grains, gold, silver, jewellery etc..,. They also said not to do some trades like butchery involving jiiva-himsa, intoxicating materials, which are forbidden by scriptures etc….,. All the four categories of people are to pursue the 4 PurushaarThas – Dharma, ArTha, Kaama and Moksha. Specifically for Moksha-Praapthi, all people have an equal right through SaraNaagathi, open for all).
 </details>
 </details>
 
@@ -556,62 +609,93 @@ The occupation of a Ksatriya is protecting the people and that of the Vaisyas is
 
 ॥18.44॥ --,**कृषि-गौरक्ष्य-वाणिज्यं** कृषिश् च गौरक्ष्यं च वाणिज्यं च कृषि-गौरक्ष्य-वाणिज्यम्; कृषिः भूमेः विलेखनम्; गौरक्ष्यं गाः रक्षतीति गोरक्षः तस्य भावः गौरक्ष्यम्; पाशुपाल्यम् इत्य् अर्थः;  
 वाणिज्यं वणिक्कर्म क्रय-विक्रयादि-लक्षणं **वैश्य-कर्म** वैश्य-जातेः कर्म वैश्य-कर्म **स्व-भाव-जम्।  
-परिचर्यात्मकं** शुश्रूषास्वभावं **कर्म शूद्रस्यापि स्व-भाव-जम्**॥  
-  
-एतेषां जाति-विहितानां कर्मणां सम्यग्-अनुष्ठितानां स्वर्ग-प्राप्तिः  
-फलं स्व-भावतः; वर्णा आश्रमाश् च स्व-कर्म-निष्ठाः  
-प्रेत्य कर्म-फलम् अनुभूय ततः शेषेण विशिष्ट-देश-जाति-कुलधर्मायुःश्रुत-वृत्त–वित्त–सुखमेधसो जन्म प्रतिपद्यन्ते इत्यादि-स्मृतिभ्यः (आ. स्मृ. 2।2।2।3) पुराणे च वर्णिनाम् आश्रमिणां च लोक-फल-भेद-विशेष-स्मरणात्।  
-कारणान्तरात् तु इदं वक्ष्यमाणं फलम् --,
-</details>
+परिचर्यात्मकं** शुश्रूषास्वभावं **कर्म शूद्रस्यापि स्व-भाव-जम्**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.44॥ --,**कृषिगौरक्ष्यवाणिज्यं** कृषिश्च गौरक्ष्यं च वाणिज्यं च कृषिगौरक्ष्यवाणिज्यम्; कृषिः भूमेः विलेखनम्; गौरक्ष्यं गाः रक्षतीति गोरक्षः तस्य भावः गौरक्ष्यम्; पाशुपाल्यम् इत्यर्थः; वाणिज्यं वणिक्कर्म क्रयविक्रयादिलक्षणं **वैश्यकर्म** वैश्यजातेः कर्म वैश्यकर्म **स्वभावजम्। परिचर्यात्मकं** शुश्रूषास्वभावं **कर्म शूद्रस्यापि स्वभावजम्**॥  
-  
-एतेषां जातिविहितानां कर्मणां सम्यगनुष्ठितानां स्वर्गप्राप्तिः फलं स्वभावतः; वर्णा आश्रमाश्च स्वकर्मनिष्ठाः प्रेत्य कर्मफलमनुभूय ततः शेषेण विशिष्टदेशजातिकुलधर्मायुःश्रुतवृत्तवित्तसुखमेधसो जन्म प्रतिपद्यन्ते इत्यादिस्मृतिभ्यः (आ. स्मृ. 2।2।2।3) पुराणे च वर्णिनाम् आश्रमिणां च लोकफलभेदविशेषस्मरणात्। कारणान्तरात्तु इदं वक्ष्यमाणं फलम् --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.44 Svabyavajam, the natural; vaisya-karma, duties of the Vaisyas, of
-the Vaisya caste; are krsi-gauraksyavanijyam, agriculture, cattle
-rearing and trade: Krsi is tilling of land. Orre who rears cattle (go)
-is goraksa; the abstract form of that word is gauraksyam,
-animal-husbandry. Vanijyam means the occupation of a trader, consisting
-of buying and selling. Sudrasya, of the Sudra; api, too; svabhavajam,
-the natural; karma, duty; is paricaryatmakam, in the form of service.
-When rightly pursued, the natural result of these duties enjoined for
-the castes is the attainment of heaven-which act is evident from such
-Smrti texts as, 'People belonging to the castes and stages of life, who
-are true to their own duties, experience after death the fruit of their
-actions. And after that, as a result of the remnants of their merits
-they are born in some excellent region, caste and family, with greater
-piety, longevity, learning, conduct, wealth, happiness and intelligence'
-(Ap. Dh. Su. 2.2.2.3), etc. And in the Puranas also it is particularly
-mentioned that poeple belonging to the (different) castes and stages of
-life come to have specific results in the form of different worlds. But
-this result that is going to be stated follows from a different cause:
+18.44 Svabyavajam, the natural; vaisya-karma, duties of the Vaisyas, of the Vaisya caste; are krsi-gauraksyavanijyam, agriculture, cattle rearing and trade: Krsi is tilling of land. Orre who rears cattle (go) is goraksa; the abstract form of that word is gauraksyam, animal-husbandry. Vanijyam means the occupation of a trader, consisting of buying and selling. Sudrasya, of the Sudra; api, too; svabhavajam, the natural; karma, duty; is paricaryatmakam, in the form of service.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.44॥ कृषि; गोरक्षा और वाणिज्य -- भूमिमें हल चलानेका नाम कृषि है;
-गौओंकी रक्षा करनेवाला गोरक्ष है; उसका भाव गौरक्ष्य यानी पशुओंको पालना है
-तथा क्रयविक्रयरूप वणिक् कर्मका नाम वाणिज्य है ये तीनों वैश्यकर्म हैं
-अर्थात् वैश्यजातिके स्वाभाविक कर्म हैं। वैसे ही शूद्रका भी; परिचर्यात्मक
-अर्थात् सेवारूप कर्म; स्वाभाविक है। जातिके उद्देश्यसे कहे हुए इन
-कर्मोंका भलीप्रकार अनुष्ठान किये जानेपर स्वर्गकी प्राप्तिरूप स्वाभाविक
-फल होता है। क्योंकि अपने कर्मोंमें तत्पर हुए वर्णाश्रमावलम्बी मरकर;
-परलोकमें कर्मोंका फल भोगकर; बचे हुए कर्मफलके अनुसार श्रेष्ठ देश; काल;
-जाति; कुल; धर्म; आयु; विद्या; आचार; धन; सुख और मेधा आदिसे युक्त; जन्म
-ग्रहण करते हैं इत्यादि स्मृतिवचन हैं और पुराणमें भी वर्णाश्रमियोंके लिये
-अलगअलग लोकप्राप्तिरूप फलभेद बतलाया गया है।
+॥18.44॥ कृषि; गोरक्षा और वाणिज्य -- भूमिमें हल चलानेका नाम कृषि है; गौओंकी रक्षा करनेवाला गोरक्ष है; उसका भाव गौरक्ष्य यानी पशुओंको पालना है तथा क्रयविक्रयरूप वणिक् कर्मका नाम वाणिज्य है ये तीनों वैश्यकर्म हैं अर्थात् वैश्यजातिके स्वाभाविक कर्म हैं। वैसे ही शूद्रका भी; परिचर्यात्मक अर्थात् सेवारूप कर्म; स्वाभाविक है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.44॥ वैश्यशूद्रयोः कर्म विवक्षयानुवदति -- **कृषीति।** स्पष्टार्थः।
+॥18.44॥ वैश्यशूद्रयोः कर्म विवक्षयानुवदति -- **कृषीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उऴुदल्, पसुक्कळै रक्षिप्पदु, वियाबारम् सॆय्दल् इवै वैसियर्गळुडैय स्वबावमाग एऱ्पट्ट कर्मा। उऴुदल् ऎऩ् पदु निलत्तै उऴुदल्, पसुक्कळैक् काप्पाऱ्ऱुम् तऩ्मै, विऱ्ऱल्, वाङ्गुदल् आगिय तऩ्मै उडैयदु वियाबारम्।
+
+मऱ्ऱ मूऩ्ऱु वरुणदत्तारालिडप्पट्ट पणि सॆय्वदु (उऴियम् सॆय्वदु) सूत्तिरऩुक्कु इयल् पायुण्डागिय करुमम्।
+
+</details>
+
+</details>
+
+  
+  
+एतेषां जाति-विहितानां कर्मणां सम्यग्-अनुष्ठितानां स्वर्ग-प्राप्तिः  
+फलं स्व-भावतः; वर्णा आश्रमाश् च स्व-कर्म-निष्ठाः  
+प्रेत्य कर्म-फलम् अनुभूय ततः शेषेण विशिष्ट-देश-जाति-कुलधर्मायुःश्रुत-वृत्त–वित्त–सुखमेधसो जन्म प्रतिपद्यन्ते इत्यादि-स्मृतिभ्यः (आ. स्मृ. 2।2।2।3) पुराणे च वर्णिनाम् आश्रमिणां च लोक-फल-भेद-विशेष-स्मरणात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+When rightly pursued, the natural result of these duties enjoined for the castes is the attainment of heaven-which act is evident from such Smrti texts as, 'People belonging to the castes and stages of life, who are true to their own duties, experience after death the fruit of their actions. And after that, as a result of the remnants of their merits they are born in some excellent region, caste and family, with greater piety, longevity, learning, conduct, wealth, happiness and intelligence' (Ap. Dh. Su. 2.2.2.3), etc. And in the Puranas also it is particularly mentioned that poeple belonging to the (different) castes and stages of life come to have specific results in the form of different worlds.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जातिके उद्देश्यसे कहे हुए इन कर्मोंका भलीप्रकार अनुष्ठान किये जानेपर स्वर्गकी प्राप्तिरूप स्वाभाविक फल होता है। क्योंकि अपने कर्मोंमें तत्पर हुए वर्णाश्रमावलम्बी मरकर; परलोकमें कर्मोंका फल भोगकर; बचे हुए कर्मफलके अनुसार श्रेष्ठ देश; काल; जाति; कुल; धर्म; आयु; विद्या; आचार; धन; सुख और मेधा आदिसे युक्त; जन्म ग्रहण करते हैं इत्यादि स्मृतिवचन हैं और पुराणमें भी वर्णाश्रमियोंके लिये अलगअलग लोकप्राप्तिरूप फलभेद बतलाया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्पष्टार्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द जादिगळुक्कु विदिक्कप्पट्ट कर्मङ्गळै नऩ्ऱाग अऩुष्ट्टिप्पवर्गळुक्कु (कडैबिडिप्पवर्गळुक्कु) स्वबावमा कवे स्वर्क्कत्तै अडैयुम् पलऩ् उण्डागुम्।
+
+तङ्गळुडैय कर्मत्तिलेये निलैत्त वर्णास्रमत्तवर् कळ् सरीरत्तिलिरुन्दु किळम्बि कर्मबलत्तै अऩुबवित्तुविट्टु अदिल् उळ्ळ मीदमुळ्ळ कर्मबलत्तिऱ्कु एऱ्ऱ सिऱन्द तेसम्,कालम्, जादि, कुलम्, तर्मम्, आयुळ्, वित्या(कल्वि), नडत्तै, सॆल्वम्, सुगम्, मेदै मुदलियवैगळुडऩ् कूडिय जऩ्मावै ऎडुक्किऱार् कळ् ऎऩ्बदु मुदलिय स्म्रुदिगळिलुम्, पुराणङ्गळिलुम् वर्णास्रमिगळुक्कु एऱ्ऱवाऱु लोगप् पिराप्तियागिय पल पेदमाऩदु कूऱप्पट्टुळ्ळदु।
+
+</details>
+
+</details>
+
+  
+कारणान्तरात् तु इदं वक्ष्यमाणं फलम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But this result that is going to be stated follows from a different cause:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इऩि कूऱप्पोगिऱ इन्द पलमुम् वेऱु कारणत्ताल् विळक्कप्पडुगिऱदु।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -621,28 +705,19 @@ this result that is going to be stated follows from a different cause:
 
 <details><summary>धनपतिः</summary>
 
-॥18.44॥ क्षात्रं कर्म व्युत्पाद्य वैश्य-शूद्रयोस् तद् दर्शयति।
-कृषिर्भूमेर् विलेखनम्।  
-गां रजतीति गोरक्षः तस्य भावो गौरक्ष्यं
-पाशुपाल्यम्।  
-वाणिज्यं क्रय-विक्रयादि-लक्षणं वणिक्कर्म कृषि-गौरक्ष्य-वाणिज्यं
-वैश्य-जातेः कर्म-स्वभाव-जं स्वभाव-प्रभवेन  
-तम उपसर्जनरजो-गुणेन प्रविभक्तम्।
-परिचर्यात्मकं द्विजातिशूश्रूषास्व् अभावं कर्म शूद्रस्य शूद्र-जातेर् अपि
-स्वभाव-जं स्वभाव-प्रभवेन रज उपसर्जनतमो-गुणेन प्रविभक्तमित्यर्थः।
+॥18.44॥ क्षात्रं कर्म व्युत्पाद्य वैश्य-शूद्रयोस् तद् दर्शयति। कृषिर्भूमेर् विलेखनम्।  
+गां रजतीति गोरक्षः तस्य भावो गौरक्ष्यं पाशुपाल्यम्।  
+वाणिज्यं क्रय-विक्रयादि-लक्षणं वणिक्कर्म कृषि-गौरक्ष्य-वाणिज्यं वैश्य-जातेः कर्म-स्वभाव-जं स्वभाव-प्रभवेन  
+तम उपसर्जनरजो-गुणेन प्रविभक्तम्। परिचर्यात्मकं द्विजातिशूश्रूषास्व् अभावं कर्म शूद्रस्य शूद्र-जातेर् अपि स्वभाव-जं स्वभाव-प्रभवेन रज उपसर्जनतमो-गुणेन प्रविभक्तमित्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥18.44॥ कृषीति।  
 कृषिर् अन्नोत्पत्त्य्-अर्थं भूमेर् विलेखनम्।  
-गोरक्षस्य भावो
-गौरक्ष्यं पाशुपाल्यम्।  
-वाणिज्यं वणिजः कर्म क्रय-विक्रयादि-लक्षणम्।
-कुसीदम् अप्यत्रान्तर्गमनीयं वैश्य-कर्म वैश्य-जातेः कर्म स्व-भाव-जं
-तम उपसर्जन-रजो-गुण-स्वभावजम्।  
-परिचर्यात्मकं द्वि-जाति-शुश्रूषात्मकं कर्म
-शूद्रस्यापि स्व-भाव-जं रज उपसर्जन-तमो-गुण-स्वभावजम्।
+गोरक्षस्य भावो गौरक्ष्यं पाशुपाल्यम्।  
+वाणिज्यं वणिजः कर्म क्रय-विक्रयादि-लक्षणम्। कुसीदम् अप्यत्रान्तर्गमनीयं वैश्य-कर्म वैश्य-जातेः कर्म स्व-भाव-जं तम उपसर्जन-रजो-गुण-स्वभावजम्।  
+परिचर्यात्मकं द्वि-जाति-शुश्रूषात्मकं कर्म शूद्रस्यापि स्व-भाव-जं रज उपसर्जन-तमो-गुण-स्वभावजम्।
 </details>
 
 <details><summary>रामरायः - ४४</summary>
@@ -705,6 +780,30 @@ Ploughing, cattle-rearing, and trade are the duties of the Vaiśyas, born of nat
 एवं निष्कामतया स्वस्व-जाति-विहित-कर्मानुष्ठानात् चित्त-शुद्धिर् भवेद् इति भावः ।  
 ब्राह्मादि-कर्मणां ज्ञान-हेतुत्वं विशदयति—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+स्तस्वभावो गोरक्ष्यं पाशुपाल्यम् । वाणिज्यं वणिजः कर्म क्रयविक्रयादिलक्षणम् । वैश्यकर्म वैश्यजातेः कर्म स्वभावजम् । परिचर्यात्मकं शुश्रूषास्वभावं कर्म शूद्रस्याऽपि स्वभावजम् । इदञ्चोपलक्षणम् स्मृत्यन्तरोक्तानाम् ।  
+अवतरणम्—अत्र भाष्ये--ऽएतेषां जातिविहितानां कर्मणां सम्यग् अनुष्ठितानां स्वर्गप्राप्तिः फलं स्वभावतः । ऽवर्णा आश्रमाश्च स्वकर्मनिष्ठाः प्रेत्य कर्मफलम् अनुभूय ततः शेषेण विशिष्टदेशजातिकुलधर्माऽऽयुःश्रुतवृत्तवित्तसुखमेधसो जन्म प्रतिपद्यन्तेऽ (आप० स्मृ० २।  
+व्याख्या--स्वे स्वे यथोक्तलक्षणभेदे कर्मणि शमदमादौ, शौर्यादौ कृष्यादौ परिचर्यायाञ्च यथाऽधिकारं विहिते अभिरतस्तत्परो नरः अधिकृतः पुरुषः संसिद्धिम्--स्वकर्मानुष्ठानाद् अशुद्धिक्षये सति कायेन्द्रियाणां ज्ञाननिष्ठायोग्यतालक्षणां, लभते प्राप्नोति । किं स्वकर्मानुष्ठानत एव साक्षात् संसिद्धिः ? न । कथं तर्हि ? स्वकर्मनिरतः, यथा येन प्रकारेण सिद्धिं विन्दति लभते तत् शृणु ।  
+अवतरणम् तमेव प्रकारमाह--यत इति ।  
+व्याख्या-यतो यस्माद् अन्तर्यामिण ईश्वराद् भूतानां प्राणिनाम् प्रवृत्तिरुत्पत्तिश्चेष्टा वा स्याद् । येन ईश्वरेण सर्वम् इदं जगत् ततं व्याप्तम्, तम् ईश्वरं स्वकर्मणा पूर्वोक्तेन प्रतिवर्णम् अभ्यर्च्य पूजयित्वा आराध्य (तत्प्रसादाद्) मानवो मनुष्यः सिद्धिं केवलं ज्ञाननिष्ठायोग्यतालक्षणां विन्दति ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+कृषिः सस्योत्पत्त्यर्थं भूविलेखनम्, गा रक्षतीति गोरक्षः, तस्य भावो गौरक्ष्यं पाशुपाल्यम्, क्रयविक्रयादिकं वणिजः कर्म वाणिज्यं च वैश्यानां विहितं वैश्यं कर्म तमुपसर्जनरजोरूपस्वभावगुणजम् । द्विजातिशुश्रूषाख्यपरिचर्यारूपं कर्म शूद्रस्यापि रजौपसर्जनतमोरूपस्वभावगुणजम् । अत्र च ऽशमो दमःऽ इत्याद्येतत्पर्यन्तोक्तानि शमादीनि चातुर्वर्ण्यकर्माणि श्रुतिस्मृत्युक्तचातुर्वर्ण्यकर्मान्तराणाम्युपलक्षणमिति द्रष्टव्यम् ।  
+एवं वर्णभेदेन कर्माण्युक्त्वा तेषु ब्राह्मणादेः स्वस्ववर्णविहितमेव कर्मोपादेयं न तु स्वेच्छया वर्णान्तरीयमपि कर्मेत्याह— स्वे स्वे स्वस्ववर्णाश्रमविहित एव कर्मण्यभिरतः परिनिष्ठितो नरः संसिद्धिं ज्ञानयोग्यतां लभते । नरग्रहणेन च देवव्यवच्छेदः । देवानां कर्माधिकाराभावादुपासनामात्रेण ज्ञानयोग्यतेति हि देवताधिकरणे स्थितम् ॥ तदेवं कर्मफलत्यागः संन्यास इत्यत्र कस्य किं कर्मेति प्रश्न उत्तरितः। इदानीं फलत्यागे कीदशः कर्मानुष्ठानप्रकार इति प्रश्नस्योत्तरं वक्तुं प्रतिजानीते—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+वैश्यस्य कर्म आह । कृषीति । हे पार्थ ! त्वं एतत् प्रसिद्धं वैश्यकर्म वैश्यस्य वैश्यजातेः इदं वैश्यं वैश्यं च तत् कर्म च वैश्यकर्म स्वभावजं स्वभावात् जातं स्वभावजं जानीहि । एतत् किम् । कृषिगोरक्ष्यवाणिज्यं गाः धेनूः रक्षतीति गोरक्षः गोरक्षस्य भावः गोरक्ष्यं कृषिः धान्योत्पत्तिनिमित्तं क्षेत्रकर्षणं च गोरक्ष्यं पशुपाल्यं च वाणिज्यं क्रयविक्रयादि एतेषां समाहारः कृषिगोरक्ष्यवाणिज्यम् । शूद्रस्य कर्माह । त्वं शूद्रस्य कर्म स्वभावजं स्वभावात् जातं स्वभावजं नैसर्गिकं जानीहि । कथंभूतं कर्म । परिचर्यात्मकं परिचर्या वर्णत्रयसेवा आत्मा स्वरूपं यस्य तत् परिचर्यात्मकं वर्णत्रयसेवारूपम् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+कृषीति । गवां रक्षा रक्षणं गौरक्ष्यम् । वणिक् क्रयविक्रयी तस्य भावो वाणिज्यम् । एतद्वैश्यस्य स्वभावजम् ।
 </details>
 </details>
 
@@ -726,6 +825,34 @@ Ploughing, cattle-rearing, and trade are the duties of the Vaiśyas, born of nat
 <details><summary>Subba Rau</summary>
 
 Ploughing, the tending of kine, and trade are the Vaisya duty by nature; of Sudra also the duty by nature consists in service.
+
+V. Here also the Brahmanic virtues occur in some small degree. (44.)
+
+A. What is the effect of this description of the several duties and their distinction?
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** वैश्यशूद्रयोः कर्मणी उच्येते पूर्वोत्तरार्धाभ्याम्– कृषिगोरक्षवाणिज्यमिति ॥ कृषिगोरक्षवाणिज्यं कृषिर् भूमेर् विलेखनं गा रक्षतीति गोरक्षः, तस्य भावः गौरक्ष्यम् पाशुपाल्यम्, वाणिज्यं वणिक्कर्म क्रयविक्रयादि, कृषिगौरक्ष्य-वाणिज्यम् इति द्वन्द्वैकवद्भावः । वैश्यं कर्म वैश्यजातेर्विहितं कर्म । स्वभावजम् । परिचर्यात्मकं त्रैवर्णिकशुश्रूषारूपं कर्म शूद्रस्यापि स्वभावजम् । अत्र ब्राह्मणधर्माः शमादयः । तेभ्यः किञ्चि-दूनाः क्षत्रियेषु । क्षत्रियेभ्यः किञ्चिदूना वैश्येषु । वैश्येभ्यः किञ्चिदूनाः शूद्रेषु ज्ञातव्या इत्यादि-विशेष उत्तरप्रस्थानतोऽवगन्तव्यः ॥ ४४ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+'क्षत्रियोनब्रह्मगुणो वैश्यः कृष्यादिजीवनः । तत ऊनः शमाद्यैर्यः शुश्रूषुः शूद्र उच्यते ॥ अधिकाश्चेद् गुणाः शूद्रे ब्रह्माणादिः स उच्यते । ब्राह्मणोऽप्यल्पगुणकः शूद्र एवेति कीर्तितः । नरोऽपि यो देवगुणो देवो ज्ञेयो नृतां गतः ॥ ' इति च । 'स्वकर्मणा तमभ्यर्च्य' इति वचनात् क्षत्रियादिष्वपि शमाद्यनुवृत्तिः ज्ञायते । न हिशमादिकं विना .स्याभितोऽर्चनं भवति । सम्यक् शमादिभिरर्चनं ह्यभ्यर्चनम् । न च शमादीन् विना सिद्धिं विन्दति । 'यज्ञदानतपःकर्म न त्याज्यम्' इत्युक्तत्वाच्च । 'शमो मन्निष्ठता बुद्धेर्दम इन्द्रियनिग्रह इति भगवते । न च क्षतिरियादिभिरपि शौचतपःशमादिभिर्हीनैर्भवितव्यमिति तत्तद्धर्मेषूच्यते । युक्ता ह्येतैः सर्वगुणैर्जनकतलाधारादयः । अतो युद्धेऽप्यपलायनमैश्वर्यं च क्षत्रियस्य विशेषगुणौ । तौ च कृष्यादयो जीवानार्थं शूश्रूषा याजनंजीवनार्थं प्रतिग्रहश्चेत्येत एवान्येषां परधर्माः । 'शौर्यं तेजो धृतिर्दाक्ष्यं दानं च क्षत्रियेऽधिकाः । तद्धीना ब्राह्मणे तस्माद्वैश्ये शूद्रे ततोऽल्पकाः ॥ अध्यापनं च शूश्रूषा जीवनार्थमृते सताम् । विप्रादिषु क्रमाज्ज्ञेयाः शूद्रस्याध्यापनं विना । एते नैसर्गिका भावाः स्याद्भावोऽन्योऽपि च क्वचित् ॥ बलाद्विरुद्धभावस्तु हेयः स्वाभाविकोऽपि यः । अनिसर्गोऽपि हि शुभो वर्धनीयः प्रयत्नतः ॥ याजनैश्वर्यपूर्वास्तु नान्यैः कार्याः शुभा अपि । अपलायनं च शूद्राणां ब्रह्मक्षत्रार्थमिष्यते ॥ ' इति च । 'प्रसह्य वित्ताहरणं शारीरो दण्ड एव च । अशिष्याणां शासनं च तथैवार्थविनाशनम् ॥ एष ईश्वरभावः स्यान्न कार्यः क्षत्रियेतरैः । सर्वे विधर्मिणः शास्याः क्षत्रियैर्यत्नतः सदा ॥ अङ्गाद्याहानिकृद्दण्डः शिष्येषु ब्राह्मणादिभिः । कार्यो देहेऽपि शिष्यश्च स्वामिना स्वेन वाऽर्पितः ॥ पुत्रानुजादयः सर्वे शिष्या एव निसर्गतः । गुरवश्चैव मित्राणि सखिसब्रह्मचारिणः ॥ संबन्धिनश्च सर्वेऽपि तत्तद्योग्यतयाऽखिसैः । शिक्षणीयेषु भावेषु शिक्षणीयाः प्रयत्नतः ॥ उन्मादे बन्धनाद्यैर्वा ताडनं न गुरोः क्वचित् । पापं चरन्तस्त्वन्येऽपि सर्वैर्दृष्टिपथं गताः । शक्तितो वारणीयाः स्युर्देशकालानुसारतः ॥ तदुत्तमविरोद्धारः सन्त्याज्या गुरवोऽपि तु । यथाशक्त्यनुशास्यैव कालतोऽपि न चेच्छुभाः ॥ विष्णौ परमभक्तस्तु न त्याज्यः शास्य एव च । शिक्षयंश्च गुरून् शिष्यो गुरुवन्नैव शिक्षयेत् ॥ गहान्तो नानुशास्याश्च विरुद्धाचरिता अपि । यदि च स्वाधिकानां ते विरोधं नैव कुर्वते ॥ ' इत्यादि च । 'आपत्सु विप्रः क्षात्रं तु विशां वा धर्ममाचरेत् । क्षात्रासिद्धौ न शूद्रस्तु विप्रक्षत्रिययोः क्वचित् ॥ क्षत्रियो ब्राह्ममापत्सु तदापत्सु विशामपि । क्षत्रियो विप्रधर्माऽपि नैव भैक्ष्याप्रतिग्रही ॥ वैश्य आपत्सु शौद्रं तु धर्ममेकं न चापरम् । शूद्र आपत्सु विड्‌धर्मा तदापत्सु च कारुकः ॥ शूद्रस्तु वैश्यधर्माऽपि नैव वेदाक्षरो भवेत् । अत्यापदि क्षत्रियोऽपि पादशुश्रूषणं विना ॥ शौद्रधर्मं चरन् विप्रक्षत्रियेषु न दुष्यति । येषु कर्मसु याच्यः स्यात् स्वामिनाऽपि न याचिता ॥ शौद्राण्यपि स्वधर्मत्वे क्षत्रियस्यापदो यदि । आत्मनश्चेद् बलाधिक्यं सानुबन्धादपि प्रभोः ॥ धर्मार्थं सेवतोऽर्थार्थं विप्रधर्मादिकाद्वरः । प्रभुणा याच्यवृत्तिस्तु विशेषेणापि धर्मभाक् ॥ बाह्वोर्बलोऽधिको यः स्यात् क्षत्रियो विद्ययाऽधिकः । विप्रो भागवतौ चैतौ सेशा लोकास्तयोरिमे ॥ ' इत्यादि व्यासस्मृतौ ॥ ४४-४८ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
+
+हरिः ॐ॥ पुमर्थसाधनमिति ॥ मोक्षहेतुज्ञानसाधनं त्रैगुण्यविषयावेदा इत्यादिनोक्तमित्यर्थः । त्रैगुण्यं सत्त्वादिगुणत्रयकार्यमित्यर्थः ॥ नाग्निर्न यज्ञ इत्यादेरिति ॥ अपशूद्राधिकरणभाष्योक्तवचनादित्यर्थः । भावानभिज्ञः शंकते ॥ कर्मत्यागस्येति ॥ कार्यमित्येवेत्युक्तविरोधादिति ॥ तत्र कुशले कर्मण्यनुषङ्गस्योक्तत्वादकुशले फले द्वेषस्य च प्रतीतेरिति भावः ॥ किं तस्य सर्वथेति ॥ बन्धकं कर्म तस्य सर्वथा सर्वात्मना न बन्धाय भवति किमित्यर्थः । सर्वत्यागिनां सर्वकर्मफलत्यागिनामित्यर्थः ॥ त्यागित्वादेवेति ॥ कर्मफलस्येत्यनुषङ्गः ॥ तदपीति ॥ परार्थकाम्यकर्मस्वरूपत्यागिनमित्यर्थः । तथा च सन्यासिनामित्युक्त्या त्यागिनामित्येवोक्तं भवतीति भावः ॥ कर्मण्यमिमानत्यागोऽपीति ॥ न केवलं काम्यकर्मन्यासमात्रं संन्यास इत्यपिशब्दार्थः ॥ तज्ज्ञानं स्तूयत इति ॥ स्वात्मनोक्तकर्तृत्वज्ञानमित्यर्थः । मूले इत्यन्तेन न हन्तीत्यस्य हन्मीति भावं न करोतीत्यर्थमुपेत्य पौनरुक्त्यमाशंक्योच्यत इति शेषपूरणेन तन्निराह ॥ न हन्तीत्युच्यत इत्यत इति ॥ पुनरुक्तिरिति ॥ नाहंकृतो भाव इत्यनेनेति योज्यं तस्याङ्गीकृतत्वादिति ॥ विशेष्यविशिष्टयोरभेदस्याङ्गीकृतत्वादित्यर्थः ॥ ज्ञाता देवदत्त इति ॥ ज्ञातृत्वविशिष्ट इत्यर्थः । देवदत्त इति विशेष्योक्तिः । दार्ष्टान्तिके योजयति ॥ एवमीश्वरेति ॥ अण पण गताविति धातोर्निरुक्तात्वादेव न दीर्घत्वं, किन्तु पररूपत्वमिति भावः ॥ सात्विकज्ञानादिसाधनेति ॥ सात्विकज्ञानमर्मादेः मोक्षसाधनत्वात्सात्विकज्ञानादिरूपमोक्षसाधनानुष्ठानाय गुणनिमित्तसात्विकज्ञानादिभेदा उच्यन्त इत्यर्थः । एवमित्यनुवादः । सर्वगतस्येति व्याख्या ॥ सप्तम्या अभिप्राय इति । आधारत्वस्य भेदनिबन्धनत्वात्तेन पृथक्त्वं लब्धमिति भावः ॥ भवतीति जडं चोच्यत इति ॥ भू सत्तायामिति धातोः प्रकृत्यादिजडस्यापि सद्रूपत्वाद् भूतपदेन ग्रहणमित्यर्थः ॥ उक्तत्वादिति ॥ पूर्वश्लोकविभक्तेष्वित्यादिनेतिन भावः ॥ अनेन यदीति स्मृतिर्विवृतेति ॥ सर्व(गतं)गत्वमित्याद्यंशेन विवृतेर्थः । एकस्येत्यस्यार्थमाह ॥ यस्य कस्यचिदेकस्येति ॥ भिन्नाधिकरणतयेति ॥ भिन्नाभिन्नविषयतयेत्यर्थः ॥ विधायेति ॥ तृतीयाध्याये इति योज्यम् । स्वरूपयाथार्थ्यज्ञानादित्यत्र कांक्षितं पूरयति ॥ अपेक्षिततया ज्ञायत इति सम्बध्यत इति ॥ तदर्थलाभप्रकारमाह । अहं परः सर्वोत्तम इत्यादिना ॥ कर्तापीति ॥ कार्यानुकूलकूतिमानपीत्यर्थः ॥ धृतिश्चेद् व्यभिचारशून्यैवेति ॥ स्खलनशून्यैवेत्यर्थः । कर्मैषामधिकं यत इत्यत्र स्थायिकपदमनूद्य कांक्षितं पूरयति ॥ अधिकं क्रमादिति सम्बध्यत इति ॥ तदिति ॥ कर्माधिक्यमित्यर्थः ॥ इत्यादाविति ॥ अत्रैवोत्तरश्लोक इत्यर्थः ॥ गृहस्थान्तानामिति ॥ नैष्ठिको गृहीत्युक्तगुहस्थान्तानामित्यर्थः । असर्ग इत्यादेरर्थः अपत्यानुत्पादनमित्यादि ॥ विप्रादिस्वरूपमुक्तमिति ॥ विप्रा राजससात्विका इत्यादिनेति भावः ॥ इति गमयितव्यमिति ॥ अन्यथान्याधिक्यमित्याद्युत्तरवाक्यविरोधादिति भावः ॥ गुणाभावादिति ॥ सत्त्वादिगुणाभावादित्यर्थः ॥ उक्तप्रकारेति ॥ श्रेष्ठ एवोत्तरोत्तरा इत्यादावुक्तप्रकारावसितेत्यर्थः ॥ इत्युच्यन्त इति ॥ नराधमास्तामसेषु सात्विका इति पूर्वोक्तस्मृतावित्यर्थः ॥ वाक्यद्वयेनोक्तमिति ॥ ’राजसास्तु सरास्तत्रेति’ ’ये तु भागवता इति च’ वाक्यद्वयेनेत्यर्थः ॥ प्रागुक्तरीत्येति ॥ शुद्धसत्त्वास्तु परमहंसा इत्यादिनोक्तरीत्येत्यर्थः ॥ वाक्यान्तरेति ॥ (येतु) भागवतेति वाक्यान्तरेत्यर्थः ॥ स्वफलप्रदत्वस्योक्तत्वादिति ॥ चतुर्दशेऽध्याये ॥ राजससात्विकादिरिति ॥ परमहंसादिरादीपदार्थः ॥ नराधमादिरिति ॥ दैत्यादिरादिपदार्थः । सम इत्यनुवादः एकेत्यादि व्याख्या । फलितमाह ॥ अज्ञ इति ॥ तत्त्वज्ञानमिथ्याज्ञानोभयहीन इत्यर्थः ॥ प्रयोजनमिति ॥ भाव इति । भावेनेत्यर्थः ॥ तेषामिति ॥ येषु क्षत्रियेष्वाधिक्यमुच्यते तेषामित्यर्थः ॥ इत्यादि द्रष्टव्यमिति ॥ क्षत्रियसमगुणश्चेत्क्षत्रिय इत्यादिरादिपदार्थः ॥ तत्तदिति ॥ क्षत्रियसमगुणश्चेत् क्षत्रियः वैश्यसमगुणश्चेद्वैश्य इत्येवं द्रष्टव्यमित्यर्थः ॥ तद्धर्मकथनस्थल एवेति ॥ क्षत्रियधर्मकथनस्थल एव इत्यर्थः ॥ उक्तन्यायेनेति ॥ एते गुणाः
+
+किञ्चिदूनाः विप्रादित्यादिनोक्तन्यायोनेत्यर्थः । यद्वा स्वकर्मणेत्यादिनोक्तन्यायेनेत्यर्थः । मूले क्षत्रियस्य विशेषधर्मा उक्ताः । अन्यषां स्वयमाह ॥ एवं कृष्यादय इत्यादि ॥ शुश्रूषायाः सर्वधर्मत्वादिति ॥ अध्यापनञ्च शुश्रूषेत्युक्तदिशेति भावः ॥ इत्यादीति ॥ क्षत्रियस्य भीत्या पलायनं वैश्यस्यापि यथान्यायातिक्रमणमित्यादीत्यर्थः ॥ इत्यादीति । क्षत्रियस्यापि धैर्येणापलायनम् । वैश्यस्य न्यायेन कृष्यादीत्येवं ध्येयमित्यर्थः ॥ उक्तस्येति ॥ अनिसर्गोपीत्युक्तस्येत्यर्थः ॥ नोक्तविरोध इति ॥ क्षत्रियस्य विशेष इत्युक्तविरोधो नेत्यर्थः ॥ इत्यस्य व्यावर्त्यमाहेति ॥ क्षत्रियैरेव कर्तव्यत्वरूपं व्यावर्त्यमाहेत्यर्थः । ननु ब्राह्मणानामपि शिक्षाकर्तृत्वे क्षत्रियस्य विशेषाविति प्रागुक्तविरोध इत्यत आह ॥ अत्र सर्वत्रेति ॥ श्लोकद्वयं एकान्वयेन योजयति ॥ यदि क्षत्रियस्येत्यादिना ॥ नैष्कर्म्यसिद्धिसाधनेति ॥ प्रारब्धेतरसर्वारिष्टकर्मनाशसाधनविवरणे(ने)त्यर्थः ॥ न चातिप्रसङ्ग इति ॥ मुक्तावपि ज्ञानवृद्धिप्रसङ्गपूपो न चेत्यर्थः ॥ लक्ष्मीप्राप्ताविति ॥ एतेन ब्रह्मभूयायेत्यस्य लक्ष्मीप्राप्त्यर्थमित्यर्थं उक्तो भवति ॥ ज्ञानानन्तरमित्युक्त्या च नैष्कर्म्याय मोक्षाय सिद्धिं तदूपायज्ञानसिद्धिमित्यप्यर्थः सूचितः ॥ विशिष्यत इति ॥ स्वकर्मणा तमभ्यर्च्येत्यत्र स्वकर्मकृतौ किञ्चिद्विशेषणमाहेत्यर्थः ॥ इत्यादौ प्रागिति ॥ द्वितीयाध्याये ॥ वस्तुनि विकल्पायोगादिति ॥ भागवतस्य सर्वोत्तमत्वं त्रैविद्यस्य तु नेति वस्तुनि हरौ विकल्पायोगादित्यर्थः ॥ तदपीति ॥ भगवत्सर्वोत्तमत्वमपीत्यर्थः ॥ भाव इति ॥ भावनेत्यर्थः ॥ प्रतिज्ञायेति ॥ नवमेऽध्याये ॥ द्वाविमावित्यत्रोपसंहारो न दृश्यत इत्यत आह ॥ इति वाक्यशेषादिति ॥ प्रागुक्तत्वादिति ॥ चतुर्दशाध्यायादावित्यर्थः ॥ साधनोपसंहार इति ॥ बुधअयारोहाय संक्षिप्य कीर्तनं व्यर्थमित्यर्थः ॥ अन्यथाऽर्थकल्पन इति ॥ मन्मननत्वादिधर्मान् परित्यज्येति व्याख्यान इत्यर्थः ॥ एकार्थत्वमिति ॥ सदेत्यन्तेन तन्मनस्त्वस्य सर्वाधिकत्वे प्रेमयुक्तमित्यनेन मद्भक्त इत्यस्य सर्वत्र समर्पणमित्यनेन मद्याजीत्यस्य अखण्डा त्रिविधा पूजेत्यादिना मां नमस्कुर्वित्यस्यैकार्थ्यं व्यक्तमिति द्रष्टव्यमित्युक्तम् । सक्ष्यत इति ॥ लक्षणया प्रतिपाद्यते, तपःप्रभृतिगुणयुक्तोऽधिकारीत्युच्यत इत्यर्थः ॥ गीताव्याख्यानादीति ॥ आदिपदेनाध्ययनश्रवणयोर्ग्रहः ॥ कारणभूता इति ॥ सर्वेन्द्रियप्रेरकत्वाद्देवानामिति भावः ॥ तत्रेति ॥ गीतायां तात्पर्यनिर्णयाख्य ग्रन्थे वा प्रतिपादितगुणपूर्णत्वनिर्दोषानन्ददायित्वज्ञानिश्रेष्ठस्वप्रियतमत्वप्रकारमित्यर्थः ॥ तदाहेति ॥ वायोस्तृतीयावताररूपं स्वस्वरूपमाहेत्यर्थः ॥ तमेवेति ॥ स्वग्रन्थे प्रतिपादितप्रकारमेव हरिमित्यर्थः ॥
+
+अशेषदोषदूराय गणपूर्णाय विष्णवे । नमः श्रीप्राणनाथाय भक्ताभीष्टप्रदायिने ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अन्नोत्पत्त्यर्थं क्षेत्रकर्षणं कृषिः। गोरक्षं पशुरक्षणम्। वाणिज्यं = क्रयविक्रयादिकं वणिजः। कर्म वैश्यजातेः स्वभावजं कर्म। द्विजातेः परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम् । फलेच्छाशून्यतयाऽनुष्ठितेन ब्राह्मणादिकर्मणा भगवदपरोक्षद्वारा मोक्षप्राप्तिर्भवतीत्याह - स्व इति॥
 </details>
 </details>
 
@@ -752,19 +879,12 @@ Ploughing, the tending of kine, and trade are the Vaisya duty by nature; of Sudr
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥18.44॥ वैश्यशूद्रयोराह -- कृषीति। कुसीदस्य वाणिज्ये निवेशनान्न
-पृथगुक्तिः द्विजपरिचर्यात्मकं शूद्रस्येति मर्यादा इयं परिचर्यां भगवति
-कृता चेत्सर्वेषां उत्तमफलदा भवेत्यद्वृत्त्या तुष्यते हरिः इति वाक्यात्।
-स्पष्टमन्यत्।
+॥18.44॥ वैश्यशूद्रयोराह -- कृषीति। कुसीदस्य वाणिज्ये निवेशनान्न पृथगुक्तिः द्विजपरिचर्यात्मकं शूद्रस्येति मर्यादा इयं परिचर्यां भगवति कृता चेत्सर्वेषां उत्तमफलदा भवेत्यद्वृत्त्या तुष्यते हरिः इति वाक्यात्। स्पष्टमन्यत्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥18.44॥ वैश्यस्याऽऽह -- कृषीति। कृषिः कर्षणं; गोरक्ष्यं पशुपालनं;
-वाणिज्यं क्रयविक्रयात्मकम्; एतत् वैश्यस्य स्वभावाज्जातं कर्म।
-शूद्रस्याऽऽह -- परिचर्यात्मकमिति। त्रैवर्णिकसेवनात्मकं शूद्रस्यापि
-स्वभावजं स्वभावाज्जातं कर्म; यद्वा मत्परिचर्यात्मकं कर्म सर्वेषां
-पूर्वोक्तानां शूद्रस्यापीत्यर्थः।
+॥18.44॥ वैश्यस्याऽऽह -- कृषीति। कृषिः कर्षणं; गोरक्ष्यं पशुपालनं; वाणिज्यं क्रयविक्रयात्मकम्; एतत् वैश्यस्य स्वभावाज्जातं कर्म। शूद्रस्याऽऽह -- परिचर्यात्मकमिति। त्रैवर्णिकसेवनात्मकं शूद्रस्यापि स्वभावजं स्वभावाज्जातं कर्म; यद्वा मत्परिचर्यात्मकं कर्म सर्वेषां पूर्वोक्तानां शूद्रस्यापीत्यर्थः।
 </details>
 </details>
 
@@ -774,10 +894,43 @@ Ploughing, the tending of kine, and trade are the Vaisya duty by nature; of Sudr
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥18.44॥ वैश्यशूद्रयोः कर्माह **-- कृषीति।** कृषिः कर्षणम्; गाः रक्षतीति
-गोरक्षस्तस्य भावो गौरक्ष्यं पाशुपाल्यमित्यर्थः। वाणिज्यं क्रयविक्रयादि;
-एतद्वैश्यस्य स्वभावजं कर्म। त्रैवर्णिकपरिचर्यात्मकं शूद्रस्यापि स्वभावजं
-कर्म।
+॥18.44॥ वैश्यशूद्रयोः कर्माह **-- कृषीति।** कृषिः कर्षणम्; गाः रक्षतीति गोरक्षस्तस्य भावो गौरक्ष्यं पाशुपाल्यमित्यर्थः। वाणिज्यं क्रयविक्रयादि; एतद्वैश्यस्य स्वभावजं कर्म। त्रैवर्णिकपरिचर्यात्मकं शूद्रस्यापि स्वभावजं कर्म।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/44_kRShigauraxyavANi.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+तम-उपसर्जन-रजः-प्रधानानां कर्माह कृषीति । गा रक्सतीति गो-रक्षस् तस्य भावो गौरक्ष्यम् । रज-उपसर्जन-तमः-प्रधानानां शूद्राणां कर्माह परिचर्यात्मकं ब्राह्मण-क्षत्रिय-विशां परिचर्या-रूपम् ॥४४॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+वैश्यस्याह कृषीति । अन्नाद्य्-उत्पत्तये हलादिना भूमेर् विलेखनं कृषिः । पाशुपाल्यं गोरक्ष्यम् । वणिक्-कर्म वाणिज्यं क्रय-विक्रय-लक्सणम् । वृद्धौ धन-प्रयोगः कुशीदम् अप्य् अत्रान्तर्गतम् एतत् स्वभाव-सिद्धं वैश्य-कर्म । अथ शूद्रस्याह परीति । ब्राह्मणादीनां द्विजन्मनां परिचर्या शूद्रस्य स्वाभाविकं कर्म । एतानि चातुराश्रम्य-कर्मणाम् उपलक्षणानि ॥४४॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/18_moxa-saMnyAsa-yogaH/44_kRShigauraxyavANi.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+वैश्यशूद्रयोः कर्माह-कृषीति । कृषिरन्नोत्पादनार्थं भूमिकर्षणं, गोरक्षस्य भावो गौरक्ष्यं पशुपालनमित्यर्थः । वाणिज्यं वणिजः कर्म क्रयविक्रयलक्षणम्, अनेन कुसीदलक्षणं च ग्राह्यम्, एतद्वैश्यस्य स्वभावजं कर्म । परिचर्यात्मकं पूर्वोक्तवर्णत्रयाणां शुश्रूषात्मकं कर्म शूद्रस्यापि स्वभावजम् । एतैरेव त्रयाणां वर्णानां नित्यकर्तव्यतया वेदविद्भिर्मन्वादिभिर्विहितानि अन्यान्यध्ययनयज्ञादीनि तान्यप्यनुष्ठेयतया गृह्यन्ते इति ज्ञेयम् । तत्राध्ययनयज्ञदानानि त्रयाणां साधारणानि, ब्राह्मणस्याध्यापनादीनि त्रीण्यधिकानीति विवेकः । तथाऽऽह मनुः-"अध्यापनमध्ययनं यजनं याजनं तथा । दानं प्रतिग्रहं चैव ब्राह्मणानामकल्पयत् ॥ प्रजानां रक्षणं दानमिज्याध्ययनमेव च । विषयेष्वप्रसक्तिं च क्षत्रियस्य समादिशत् ॥ पशूनां रक्षणं दानमिज्याध्ययनमेव च । वणिक्पथं कुसीदं च वैश्यस्य कृषिमेव च ॥ एकमेव तु शूद्रस्य प्रभुः कर्म समादिशत् । एतेषामेव वर्णानां शुश्रूषामनसूयया ॥" इति । शमदमादयस्तु यद्यपि सर्वेषां मुमुक्षूणां साधारणास्तथाऽपि ब्राह्मणस्य सत्त्वोद्रिक्तस्वभावत्वाद्विशिष्योक्ताः । कदाचिदन्यत्रापि सत्त्वोद्रेकवशात्ते भवन्तीति शास्त्रादेव ज्ञायते । तथोक्तं विष्णुस्मृतौ-"क्षमा सत्यं दमः शौचं दानमिन्द्रियसंयमः । अहिंसा गुरुशुश्रूषा तीर्थानुसरणं तथा ॥ आर्जवं लोभशून्यत्वं देवब्राह्मणपूजनम् । अनभ्यसूया च तथा धर्मः सामान्य उच्यते" इति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+कृषिर्व्यवसायः गोरक्षणमेव पशुपालनं वाणिज्यमेव व्यापारः स्वभावजं वैश्यकर्म वैश्यस्य कर्म प्रोक्तम् । शूद्रस्य परिचर्यात्मकतत्तत्प्रकृतिभेदादेव ब्राह्मणादिविभागः तत्प्रयुक्तः कर्मविभागश्चावर्जनीय इत्यर्थः ॥ ४४ ॥
+</details>
 
 </details>
 
@@ -788,8 +941,7 @@ Ploughing, the tending of kine, and trade are the Vaisya duty by nature; of Sudr
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.44 Agriculture, cattle-breeding and trade are the duties of the Vaisya born of his nature৷৷. And the duty of a Sudra is one of service,
-born of his nature.
+18.44 Agriculture, cattle-breeding and trade are the duties of the Vaisya born of his nature… And the duty of a Sudra is one of service, born of his nature.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -809,27 +961,46 @@ born of his nature.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-18.44 Agriculture, cattle-rearing and trade are the duties of the Vaisya
-(merchant), born of (their own) nature; and action consisting of service is the duty of the Sudra (servant-class), born of (their own) nature.
+18.44 Agriculture, cattle-rearing and trade are the duties of the Vaisya (merchant), born of (their own) nature; and action consisting of service is the duty of the Sudra (servant-class), born of (their own) nature.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.44 कृषिगौरक्ष्यवाणिज्यम् agriculture; cattlerearing and trade;
-वैश्यकर्म the duties of Vaisya; स्वभावजम् born of nature; परिचर्यात्मकम्
-consisting of service; कर्म action; शूद्रस्य of the Sudra; अपि also;
-स्वभावजम् born of nature.Commentary When a man performs his duties rightly according to his caste and order of life his heart is purified and he goes to heaven. Apastambha Dharma Sutra declares; Men of severla,castes and orders; each devoted to his respective duties; reap the fruits of their actions after death; and then by the residual Karma attain to births in superior Dharma; span of life; learning; conduct;
-wealth; happiness and intelligence (2;2;2;3). There is a vivid description in the Puranas also of the different results and worlds which men of the four castes and orders obtain by discharging their respective duties.
+18.44 कृषिगौरक्ष्यवाणिज्यम् agriculture; cattlerearing and trade; वैश्यकर्म the duties of Vaisya; स्वभावजम् born of nature; परिचर्यात्मकम् consisting of service; कर्म action; शूद्रस्य of the Sudra; अपि also; स्वभावजम् born of nature.Commentary When a man performs his duties rightly according to his caste and order of life his heart is purified and he goes to heaven. Apastambha Dharma Sutra declares; Men of severla,castes and orders; each devoted to his respective duties; reap the fruits of their actions after death; and then by the residual Karma attain to births in superior Dharma; span of life; learning; conduct; wealth; happiness and intelligence (2;2;2;3). There is a vivid description in the Puranas also of the different results and worlds which men of the four castes and orders obtain by discharging their respective duties.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Agriculture, cattle-rearing and trade are the duties of a Vaishya born of his nature; and work of the nature of service is the duty of a Sudra born of his nature.
+
+The duties of a Vaishya and a Sudra are being stated: Agriculture etc. Agriculture, cultivation; one who raises cattle is a cattle raiser; the calling of such a person, i.e., cattle-rearing; trade, buying, selling, etc.—these are the duties of a Vaisya born of his nature Work of the nature of service to the other three castes i also the duty of a sudra born of his nature.
 </details>
 
 <details><summary>Telang</summary>
 
 Agriculture, tending cattle, trade, (this) is the natural duty of Vaisyas, And the natural duty of Sûdras, too, consists in service.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Of Sudras also, the natural duty consists in servitude.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Agriculture, cattle-rearing and trade are the duties of the Vaishyas, born of (their own) nature; and action consisting of service is the duty of the Sudras, born of (their own) nature.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Ploughing, protection of kine, and trade are the Vaishya duty, born of his own nature. Action of the nature of service is the Shûdra duty,[^178] born of his own nature.(44)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Ploughing, protection of kine, and trade are the Vaishya duty, born of his own nature. Action of the nature of service is the Shûdra duty, born of his own nature.(44)
+
+** कृषिगोरक्ष्यवाणिज्यं = कृषिः च गोरक्ष्यं च वाणिज्यं च** ploughing, and, cow-protection, and, trade, and; **वैश्यकर्म** = **वैश्यानां कर्म** of Vaishyas, the action;**स्वभावजम्** own-nature-born; **परिचर्यात्मकं = परिचर्या आत्मा यस्य तत्** service, nature, whose, that; **कर्म** action; **शुद्रस्य** of the Shûdra; **अपि** also **स्वभावजं** own-nature-born.
 </details>
 </details>
 
@@ -840,446 +1011,81 @@ Agriculture, tending cattle, trade, (this) is the natural duty of Vaisyas, And t
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।18.44।। खेती करना, गायोंकी रक्षा करना और शुद्ध व्यापार करना -- ये
-सब-के-सब वैश्यके स्वाभाविक कर्म हैं, तथा चारों वर्णोंकी सेवा करना
-शूद्रका भी स्वाभाविक कर्म है।
+॥18.44॥ खेती करना, गायोंकी रक्षा करना और शुद्ध व्यापार करना -- ये सब-के-सब वैश्यके स्वाभाविक कर्म हैं, तथा चारों वर्णोंकी सेवा करना शूद्रका भी स्वाभाविक कर्म है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।18.44।।***व्याख्या --***  **कृषिगौरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम्
---** खेती करना; गायोंकी रक्षा करना; उनकी वंशवृद्धि करना और शुद्ध व्यापार
-करना -- ये कर्म वैश्यमें स्वाभाविक होते हैं। शुद्ध व्यापार करनेका
-तात्पर्य है -- जिस देशमें; जिस समय; जिस वस्तुकी आवश्यकता हो; लोगोंके
-हितकी भावनासे उस वस्तुको (जहाँ वह मिलती हो; वहाँसे ला करके) उसी देशमें
-पहुँचाना प्रजाकी आवश्यक वस्तुओंके अभावकी पूर्ति कैसे हो; वस्तुओंके
-अभावमें कोई कष्ट न पाये -- इस भावसे सच्चाईके साथ वस्तुओंका वितरण
-करना। ,भगवान् श्रीकृष्ण (नन्दबाबाको लेकर) अपनेको वैश्य ही मानते हैं
-**(टिप्पणी प₀ 929)**। इसलिये उन्होंने स्वयं गायों और बछड़ोंको चराया। मनु
-महाराजने वैश्यवृत्तिमें **पशूनां रक्षणम्** (मनुस्मृति 1। 90) (पशुओंकी
-रक्षा करना) कहा है; पर यहाँ भगवान् (उपर्युक्त पदोंसे) अपने जातिभाईयोंसे
-मानो यह कहते हैं कि तुम लोग सब पशुओंका पालन; उनकी रक्षा न कर सको तो
-कमसेकम गायोंका पालन और उनकी रक्षा जरूर करना। गायोंकी वृद्धि न कर सको तो
-कोई बात नहीं परन्तु उनकी रक्षा जरूर करना; जिससे हमारा गोधन घट न जाय।
-इसलिये वैश्यसमाजको चाहिये कि वह गायोंकी रक्षामें अपना तनमनधन लगा दे;
-उनकी रक्षा करनेमें अपनी शक्ति बचाकर न रखे।  
+॥18.44॥***व्याख्या --***  **कृषिगौरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम् --** खेती करना; गायोंकी रक्षा करना; उनकी वंशवृद्धि करना और शुद्ध व्यापार करना -- ये कर्म वैश्यमें स्वाभाविक होते हैं। शुद्ध व्यापार करनेका तात्पर्य है -- जिस देशमें; जिस समय; जिस वस्तुकी आवश्यकता हो; लोगोंके हितकी भावनासे उस वस्तुको (जहाँ वह मिलती हो; वहाँसे ला करके) उसी देशमें पहुँचाना प्रजाकी आवश्यक वस्तुओंके अभावकी पूर्ति कैसे हो; वस्तुओंके अभावमें कोई कष्ट न पाये -- इस भावसे सच्चाईके साथ वस्तुओंका वितरण करना। ,भगवान् श्रीकृष्ण (नन्दबाबाको लेकर) अपनेको वैश्य ही मानते हैं **(टिप्पणी प॰ 929)**। इसलिये उन्होंने स्वयं गायों और बछड़ोंको चराया। मनु महाराजने वैश्यवृत्तिमें **पशूनां रक्षणम्** (मनुस्मृति 1। 90) (पशुओंकी रक्षा करना) कहा है; पर यहाँ भगवान् (उपर्युक्त पदोंसे) अपने जातिभाईयोंसे मानो यह कहते हैं कि तुम लोग सब पशुओंका पालन; उनकी रक्षा न कर सको तो कमसेकम गायोंका पालन और उनकी रक्षा जरूर करना। गायोंकी वृद्धि न कर सको तो कोई बात नहीं परन्तु उनकी रक्षा जरूर करना; जिससे हमारा गोधन घट न जाय। इसलिये वैश्यसमाजको चाहिये कि वह गायोंकी रक्षामें अपना तनमनधन लगा दे; उनकी रक्षा करनेमें अपनी शक्ति बचाकर न रखे।  
   
 **गोरक्षासम्बन्धी विशेष बात**  
   
-मनुष्योंके लिये गाय सब दृष्टियोंमें पालनीय है। गायसे अर्थ; धर्म; काम और
-मोक्ष -- इन चारों पुरुषार्थोंकी सिद्धि होती है। आजके अर्थप्रधान युगमें
-तो गाय अत्यन्त ही उपयोगी है। गोपालनसे; गायके दूध; घी; गोबर आदिसे धनकी
-वृद्धि होती है। हमारा देश कृषिप्रधान है। अतः यहाँ खेतीमें जितनी प्रधानता
-बैलोंकी है; उतनी प्रधानता अन्य किसीकी भी नहीं है। भैंसेके द्वारा भी खेती
-की जाती है; पर खेतींमें जितना काम बैल कर सकता है; उतना भैंसा नहीं कर
-सकता। भैंसा बलवान् तो होता है; पर वह धूप सहन नहीं कर सकता। धूपमें,चलनेसे
-वह जीभ निकाल देता है; जब कि बैल धूपमें भी चलता रहता है। कारण कि भैंसेमें
-सात्त्विक बल नहीं होता; जबकि बैलमें सात्त्विक बल होता है। बैलोंकी
-अपेक्षा भैंसे कम भी होते हैं। ऐसे ही ऊँटसे भी खेती की जाती है; पर ऊँट
-भैंसेसे भी कम होते हैं और बहुत महँगे होते हैं। खेती करनेवाला हरेक आदमी
-ऊँट नहीं खरीद सकता। आजकल अच्छेअच्छे जवान बैल मारे जानेके कारण बैल भी
-महँगे हो गये हैं; तो भी वे ऊँटजितने महँगे नहीं हैं। यदि घरोंमें गायें
-रखी जायँ तो बैल घरोंमें ही पैदा हो जाते हैं; खरीदने नहीं पड़ते। विदेशी
-गायोंके जो बैल होते हैं; वे खेतीमें काम नहीं आ सकते क्योंकि उनके कन्धे न
-होनेसे उनपर जुआ नहीं रखा जा सकता। गाय पवित्र होती है। उसके शरीरका स्पर्श
-करनेवाली हवा भी पवित्र होती है। गायके गोबरगोमूत्र भी पवित्र होते हैं।
-गोबरसे लिपे हुए घरोंमें प्लेग; हैजा आदि भयंकर बीमारियाँ नहीं आतीं। इसके
-सिवाय युद्धके समय गोबरसे लिपे हुए मकानोंपर बमका उतना असर नहीं होता;
-जितना सीमेण्ट आदिसे बने हुए मकानोंपर होता है। गोबरमें जहर खींचनेकी विशेष
-शक्ति होती है। काशीमें कोई व्यक्ति साँप काटनेसे मर गया। लोग उसकी
-दाहक्रिया करनेके लिये उसको गङ्गाके किनारे ले गये। वहाँपर एक साधु रहते
-थे। उन्होंने पूछा कि इस व्यक्तिको क्या हुआ लोगोंने कहा कि यह साँप
-काटनेसे मरा है। साधुने कहा कि यह मरा नहीं है; तुमलोग गायका गोबर ले आओ।
-गोबर लाया गया। साधुने उस व्यक्तिकी नासिकाको छोड़कर उसके पूरे शरीरमें
-(नीचेऊपर) गोबरका लेप कर दिया। आधे घण्टेके बाद गोबरका फिर दूसरा लेप किया।
-इससे उस व्यक्तिके श्वास चलने लगे और वह जी उठा। हृदयके रोगोंको दूर करनेके
-लिये गोमूत्र बहुत उपयोगी है। छोटी बछड़ीका गोमूत्र रोज तोलादोतोला पीनेसे
-पेटके रोग दूर हो जाते हैं। एक सन्तको दमाकी शिकायत थी; उनको गोमूत्रसेवनसे
-बहुत फायदा हुआ है। आजकल तो गोबर और गोमूत्रसे अनेक रोगोंकी दवाइयाँ बनायी
-जा रही हैं। गोबरसे गैस भी बनने लगी है। खेतोंमें गोबरगोमूत्रकी खादसे जो
-अन्न पैदा होता है; वह भी पवित्र होता है। खेतोंमें गायोंके रहनेसे; गोबर
-और गोमूत्रसे जमीनकी जैसी पुष्टि होती है; वैसी पुष्टि विदेशी रासायनिक
-खादोंसे नहीं होती। जैसे; एक बार अंगूरकी खेती करनेवालेने बताया कि गोबरकी
-खाद डालनेसे अंगूरके गुच्छे जितने बड़ेबड़े होते हैं; उतने विदेशी खाद
-डालनेसे नहीं होते। विदेशी खाद डालनेसे कुछ ही वर्षोंमें जमीन खराब हो जाती
-है अर्थात् उसकी उपजाऊशक्ति नष्ट हो जाती है। परन्तु गोबरगोमूत्रसे जमीनकी
-उपजाऊशक्ति ज्योंकीत्यों बनी रहती है। विदेशोंमें रासायनिक खादसे बहुतसे
-खेत खराब हो गये हैं; जिन्हें उपजाऊ बनानेके लिये वे लोग भारतसे गोबर मँगवा
-रहे हैं और भारतसे गोबरके जहाज भरकर विदेशोंमें जा रहे हैं। हमारे देशकी
-गायें सौम्य और सात्त्विक होती हैं। अतः उनका दूध भी सात्त्विक होता है;
-जिसको पीनेसे बुद्धि तीक्ष्ण होती है और स्वभाव शान्ति; सौम्य होता है।
-विदेशी गायोंका दूध तो ज्यादा होता है; पर उन गायोंमें गुस्सा बहुत होता
-है। अतः उनका दूध पीनेसे मनुष्यका स्वभाव क्रूर होता है। भैंसका दूध भी
-ज्यादा होता है; पर वह दूध सात्त्विक नहीं होता। उससे सात्त्विक बल नहीं
-आता। सैनिकोंके घोड़ोंको गायका दूध पिलाया जाता है; जिससे वे घोड़े बहुत
-तेज होते हैं। एक बार सैनिकोंने परीक्षाके लिये कुछ घोड़ोंको भैंसका दूध
-पिलाया; जिससे घोड़े खूब मोटे हो गये। परन्तु जब नदी पार करनेका काम पड़ा
-तो वे घोड़े पानीमें बैठ गये। भैंस पानीमें बैठा करती है अतः वही स्वभाव
-घोड़ोंमें भी आ गया। ऊँटनीका दूध भी निकलता है; पर उस दूधका दही; मक्खन
-होता ही नहीं। उसका दूध तामसी होनेसे दुर्गति देनेवाला होता है।
-स्मृतियोंमें ऊँट; कुत्ता; गधा आदिको अस्पृश्य बताया गया है। सम्पूर्ण
-धार्मिक कार्योंमें गायकी मुख्यता है। जातकर्म; चूड़ाकर्म; उपनयन आदि सोलह
-संस्कारोंमें गायका; उसके दूध; घी; गोबर आदिका विशेष सम्बन्ध रहता है।
-गायके घीसे ही यज्ञ किया जाता है। स्थानशुद्धिके लिये गोबर का ही चौका
-लगाया जाता है। श्राद्धकर्ममें गायके दूधकी खीर बनायी जाती है।
-नरकोंसे,बचनेके लिये गोदान किया जाता है। धार्मिक कृत्योंमें पञ्चगव्य
-काममें लाया जाता है; जो गायके दूध; दही; घी; गोबर और गोमूत्र -- इन
-पाँचोंसे बनता है। कामनापूर्तिके लिये किये जानेवाले यज्ञोंमें गायका घी आदि
-काममें आता है। रघुवंशके चलनेमें गायकी ही प्रधानता थी। पौष्टिक;
-वीर्यवर्धक चीजोंमें भी गायके दूध और घीका मुख्य स्थान है। निष्कामभावसे
-गायकी सेवा करनेसे मुक्ति होती है। गायकी सेवा करनेमात्रसे अन्तःकरण निर्मल
-होता है। भगवान् श्रीकृष्णने भी बिना जूतीके गोचारणकी लीला की थी; इसलिये
-उनका नाम गोपाल पड़ा। प्राचीनकालमें ऋषिलोग वनमें रहते हुए अपने पास गाय
-रखा करते थे। गायके दूध; घीसे उनकी बुद्धि प्रखर; विलक्षण होती थी; जिससे
-वे बड़ेबड़े ग्रन्थोंकी रचना किया करते थे। आजकल तो उन ग्रन्थोंको ठीकठीक
-समझनेवाले भी कम हैं। गायके दूधघीसे वे दीर्घायु होते थे। इसलिये गायके
-घीका एक नाम आयु भी है। बड़ेबड़े राजालोग भी उन ऋषियोंके पास आते थे और
-उनकी सलाहसे राज्य चलाते थे। गोरक्षाके लिये बलिदान करनेवालोंकी कथाओंसे
-इतिहास; पुराण भरे पड़े हैं। बड़े भारी दुःखकी बात है कि आज हमारे देशमें
-पैसोंके लोभसे रोजाना हजारोंकी संख्यामें गायोंकी हत्या की जा रही है अगर
-इसी तरह गोहत्या चलती रही तो एक समय गोवंश समाप्त हो जायगा। जब गायें नहीं
-रहेंगी; तब क्या दशा होगी; कितनी आफतें आयेंगी -- इसका अन्दाजा नहीं लगाया
-जा सकता। जब गायें खत्म हो जायेंगी; तब गोबर नहीं रहेगा और गोबरकी खाद न
-रहनेसे जमीन भी उपजाऊ नहीं रहेगी। जमीनके उपजाऊ न रहनेसे खेती कैसे होगी
-खेती न होनेसे अन्न तथा वस्त्र (कपास) कैसे मिलेगा लोगोंको शरीरनिर्वाहके
-लिये अन्नजल और वस्त्र भी मिलना मुश्किल हो जायगा। गाय और उसके दूध; घी;
-गोबर आदिके न रहनेसे प्रजा बहुत दुःखी हो जायगी। गोधनके अभावमें देश पराधीन
-और दुर्बल हो जायगा। वर्तमानमें भी अकाल; अनावृष्टि; भूकम्प; आपसी कलह
-आदिके होनेमें गायोंकी हत्या मुख्य कारण है। अतः अपनी पूरी शक्ति लगाकर हर
-हालतमें गायोंकी रक्षा करना; उनको कत्लखानोंमें जानेसे रोकना हमारा परम
-कर्तव्य है। गायोंकी रक्षाके लिये भाईबहनोंको चाहिये कि वे गायोंका पालन
-करें; उनको अपने घरोंमें रखें। गायका ही दूधघी खायें; भैंस आदिका नहीं।
-घरोंमें गोबरगैसका प्रयोग किया जाय। गायोंकी रक्षाके उद्देश्यसे ही
-गोशालाएँ बनायी जाएँ; दूधके उद्देश्यसे नहीं। जितनी गोचरभूमियाँ हैं; उनकी
-रक्षा की जाय तथा सरकारसे और गोचरभूमियाँ छुड़ाई जायँ। सरकारकी
-गोहत्यानितिका विरोध किया जाय और सरकारसे अनुरोध किया जाय कि वह देशकी
-रक्षाके लिये पूरे देशमें तत्काल पूर्णरूपसे गोहत्या बन्द
-करे।**परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम् --** चारों वर्णोंकी सेवा
-करना; सेवाकी सामग्री तैयार करना और चारों वर्णोंके कार्योंमें कोई बाधा;
-अड़चन न आये; सबको सुखआराम हो -- इस भावसे अपनी बुद्धि; योग्यता; बलके
-द्वारा सबकी सेवा करना शूद्रका स्वाभाविक कर्म है।  
+मनुष्योंके लिये गाय सब दृष्टियोंमें पालनीय है। गायसे अर्थ; धर्म; काम और मोक्ष -- इन चारों पुरुषार्थोंकी सिद्धि होती है। आजके अर्थप्रधान युगमें तो गाय अत्यन्त ही उपयोगी है। गोपालनसे; गायके दूध; घी; गोबर आदिसे धनकी वृद्धि होती है। हमारा देश कृषिप्रधान है। अतः यहाँ खेतीमें जितनी प्रधानता बैलोंकी है; उतनी प्रधानता अन्य किसीकी भी नहीं है। भैंसेके द्वारा भी खेती की जाती है; पर खेतींमें जितना काम बैल कर सकता है; उतना भैंसा नहीं कर सकता। भैंसा बलवान् तो होता है; पर वह धूप सहन नहीं कर सकता। धूपमें,चलनेसे वह जीभ निकाल देता है; जब कि बैल धूपमें भी चलता रहता है। कारण कि भैंसेमें सात्त्विक बल नहीं होता; जबकि बैलमें सात्त्विक बल होता है। बैलोंकी अपेक्षा भैंसे कम भी होते हैं। ऐसे ही ऊँटसे भी खेती की जाती है; पर ऊँट भैंसेसे भी कम होते हैं और बहुत महँगे होते हैं। खेती करनेवाला हरेक आदमी ऊँट नहीं खरीद सकता। आजकल अच्छेअच्छे जवान बैल मारे जानेके कारण बैल भी महँगे हो गये हैं; तो भी वे ऊँटजितने महँगे नहीं हैं। यदि घरोंमें गायें रखी जायँ तो बैल घरोंमें ही पैदा हो जाते हैं; खरीदने नहीं पड़ते। विदेशी गायोंके जो बैल होते हैं; वे खेतीमें काम नहीं आ सकते क्योंकि उनके कन्धे न होनेसे उनपर जुआ नहीं रखा जा सकता। गाय पवित्र होती है। उसके शरीरका स्पर्श करनेवाली हवा भी पवित्र होती है। गायके गोबरगोमूत्र भी पवित्र होते हैं। गोबरसे लिपे हुए घरोंमें प्लेग; हैजा आदि भयंकर बीमारियाँ नहीं आतीं। इसके सिवाय युद्धके समय गोबरसे लिपे हुए मकानोंपर बमका उतना असर नहीं होता; जितना सीमेण्ट आदिसे बने हुए मकानोंपर होता है। गोबरमें जहर खींचनेकी विशेष शक्ति होती है। काशीमें कोई व्यक्ति साँप काटनेसे मर गया। लोग उसकी दाहक्रिया करनेके लिये उसको गङ्गाके किनारे ले गये। वहाँपर एक साधु रहते थे। उन्होंने पूछा कि इस व्यक्तिको क्या हुआ लोगोंने कहा कि यह साँप काटनेसे मरा है। साधुने कहा कि यह मरा नहीं है; तुमलोग गायका गोबर ले आओ। गोबर लाया गया। साधुने उस व्यक्तिकी नासिकाको छोड़कर उसके पूरे शरीरमें (नीचेऊपर) गोबरका लेप कर दिया। आधे घण्टेके बाद गोबरका फिर दूसरा लेप किया। इससे उस व्यक्तिके श्वास चलने लगे और वह जी उठा। हृदयके रोगोंको दूर करनेके लिये गोमूत्र बहुत उपयोगी है। छोटी बछड़ीका गोमूत्र रोज तोलादोतोला पीनेसे पेटके रोग दूर हो जाते हैं। एक सन्तको दमाकी शिकायत थी; उनको गोमूत्रसेवनसे बहुत फायदा हुआ है। आजकल तो गोबर और गोमूत्रसे अनेक रोगोंकी दवाइयाँ बनायी जा रही हैं। गोबरसे गैस भी बनने लगी है। खेतोंमें गोबरगोमूत्रकी खादसे जो अन्न पैदा होता है; वह भी पवित्र होता है। खेतोंमें गायोंके रहनेसे; गोबर और गोमूत्रसे जमीनकी जैसी पुष्टि होती है; वैसी पुष्टि विदेशी रासायनिक खादोंसे नहीं होती। जैसे; एक बार अंगूरकी खेती करनेवालेने बताया कि गोबरकी खाद डालनेसे अंगूरके गुच्छे जितने बड़ेबड़े होते हैं; उतने विदेशी खाद डालनेसे नहीं होते। विदेशी खाद डालनेसे कुछ ही वर्षोंमें जमीन खराब हो जाती है अर्थात् उसकी उपजाऊशक्ति नष्ट हो जाती है। परन्तु गोबरगोमूत्रसे जमीनकी उपजाऊशक्ति ज्योंकीत्यों बनी रहती है। विदेशोंमें रासायनिक खादसे बहुतसे खेत खराब हो गये हैं; जिन्हें उपजाऊ बनानेके लिये वे लोग भारतसे गोबर मँगवा रहे हैं और भारतसे गोबरके जहाज भरकर विदेशोंमें जा रहे हैं। हमारे देशकी गायें सौम्य और सात्त्विक होती हैं। अतः उनका दूध भी सात्त्विक होता है; जिसको पीनेसे बुद्धि तीक्ष्ण होती है और स्वभाव शान्ति; सौम्य होता है। विदेशी गायोंका दूध तो ज्यादा होता है; पर उन गायोंमें गुस्सा बहुत होता है। अतः उनका दूध पीनेसे मनुष्यका स्वभाव क्रूर होता है। भैंसका दूध भी ज्यादा होता है; पर वह दूध सात्त्विक नहीं होता। उससे सात्त्विक बल नहीं आता। सैनिकोंके घोड़ोंको गायका दूध पिलाया जाता है; जिससे वे घोड़े बहुत तेज होते हैं। एक बार सैनिकोंने परीक्षाके लिये कुछ घोड़ोंको भैंसका दूध पिलाया; जिससे घोड़े खूब मोटे हो गये। परन्तु जब नदी पार करनेका काम पड़ा तो वे घोड़े पानीमें बैठ गये। भैंस पानीमें बैठा करती है अतः वही स्वभाव घोड़ोंमें भी आ गया। ऊँटनीका दूध भी निकलता है; पर उस दूधका दही; मक्खन होता ही नहीं। उसका दूध तामसी होनेसे दुर्गति देनेवाला होता है। स्मृतियोंमें ऊँट; कुत्ता; गधा आदिको अस्पृश्य बताया गया है। सम्पूर्ण धार्मिक कार्योंमें गायकी मुख्यता है। जातकर्म; चूड़ाकर्म; उपनयन आदि सोलह संस्कारोंमें गायका; उसके दूध; घी; गोबर आदिका विशेष सम्बन्ध रहता है। गायके घीसे ही यज्ञ किया जाता है। स्थानशुद्धिके लिये गोबर का ही चौका लगाया जाता है। श्राद्धकर्ममें गायके दूधकी खीर बनायी जाती है। नरकोंसे,बचनेके लिये गोदान किया जाता है। धार्मिक कृत्योंमें पञ्चगव्य काममें लाया जाता है; जो गायके दूध; दही; घी; गोबर और गोमूत्र -- इन पाँचोंसे बनता है। कामनापूर्तिके लिये किये जानेवाले यज्ञोंमें गायका घी आदि काममें आता है। रघुवंशके चलनेमें गायकी ही प्रधानता थी। पौष्टिक; वीर्यवर्धक चीजोंमें भी गायके दूध और घीका मुख्य स्थान है। निष्कामभावसे गायकी सेवा करनेसे मुक्ति होती है। गायकी सेवा करनेमात्रसे अन्तःकरण निर्मल होता है। भगवान् श्रीकृष्णने भी बिना जूतीके गोचारणकी लीला की थी; इसलिये उनका नाम गोपाल पड़ा। प्राचीनकालमें ऋषिलोग वनमें रहते हुए अपने पास गाय रखा करते थे। गायके दूध; घीसे उनकी बुद्धि प्रखर; विलक्षण होती थी; जिससे वे बड़ेबड़े ग्रन्थोंकी रचना किया करते थे। आजकल तो उन ग्रन्थोंको ठीकठीक समझनेवाले भी कम हैं। गायके दूधघीसे वे दीर्घायु होते थे। इसलिये गायके घीका एक नाम आयु भी है। बड़ेबड़े राजालोग भी उन ऋषियोंके पास आते थे और उनकी सलाहसे राज्य चलाते थे। गोरक्षाके लिये बलिदान करनेवालोंकी कथाओंसे इतिहास; पुराण भरे पड़े हैं। बड़े भारी दुःखकी बात है कि आज हमारे देशमें पैसोंके लोभसे रोजाना हजारोंकी संख्यामें गायोंकी हत्या की जा रही है अगर इसी तरह गोहत्या चलती रही तो एक समय गोवंश समाप्त हो जायगा। जब गायें नहीं रहेंगी; तब क्या दशा होगी; कितनी आफतें आयेंगी -- इसका अन्दाजा नहीं लगाया जा सकता। जब गायें खत्म हो जायेंगी; तब गोबर नहीं रहेगा और गोबरकी खाद न रहनेसे जमीन भी उपजाऊ नहीं रहेगी। जमीनके उपजाऊ न रहनेसे खेती कैसे होगी खेती न होनेसे अन्न तथा वस्त्र (कपास) कैसे मिलेगा लोगोंको शरीरनिर्वाहके लिये अन्नजल और वस्त्र भी मिलना मुश्किल हो जायगा। गाय और उसके दूध; घी; गोबर आदिके न रहनेसे प्रजा बहुत दुःखी हो जायगी। गोधनके अभावमें देश पराधीन और दुर्बल हो जायगा। वर्तमानमें भी अकाल; अनावृष्टि; भूकम्प; आपसी कलह आदिके होनेमें गायोंकी हत्या मुख्य कारण है। अतः अपनी पूरी शक्ति लगाकर हर हालतमें गायोंकी रक्षा करना; उनको कत्लखानोंमें जानेसे रोकना हमारा परम कर्तव्य है। गायोंकी रक्षाके लिये भाईबहनोंको चाहिये कि वे गायोंका पालन करें; उनको अपने घरोंमें रखें। गायका ही दूधघी खायें; भैंस आदिका नहीं। घरोंमें गोबरगैसका प्रयोग किया जाय। गायोंकी रक्षाके उद्देश्यसे ही गोशालाएँ बनायी जाएँ; दूधके उद्देश्यसे नहीं। जितनी गोचरभूमियाँ हैं; उनकी रक्षा की जाय तथा सरकारसे और गोचरभूमियाँ छुड़ाई जायँ। सरकारकी गोहत्यानितिका विरोध किया जाय और सरकारसे अनुरोध किया जाय कि वह देशकी रक्षाके लिये पूरे देशमें तत्काल पूर्णरूपसे गोहत्या बन्द करे।**परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम् --** चारों वर्णोंकी सेवा करना; सेवाकी सामग्री तैयार करना और चारों वर्णोंके कार्योंमें कोई बाधा; अड़चन न आये; सबको सुखआराम हो -- इस भावसे अपनी बुद्धि; योग्यता; बलके द्वारा सबकी सेवा करना शूद्रका स्वाभाविक कर्म है।  
   
-यहाँ एक शङ्का पैदा होती है कि भगवान्ने चारों वर्णोंकी उत्पत्तिमें
-सत्त्व; रज और तम -- इन तीन गुणोंको कारण बताया। उसमें तमोगुणकी प्रधानतासे
-शूद्रकी उत्पत्ति बतायी और गीतामें जहाँ तमोगुणका वर्णन हुआ है; वहाँपर
-उसके अज्ञान; प्रमाद; आलस्य; निद्रा; अप्रकाश; अप्रवृत्ति और मोह -- ये सात
-अवगुण बताये हैं (गीता 14। 8 13। 17)। अतः ऐसे तमोगुणकी प्रधानतावाले
-शूद्रसे सेवा कैसे होगी क्योंकि वह आलस्य; प्रमाद आदिमें पड़ा रहेगा तो
-सेवा कैसे कर सकेगा सेवा बहुत ऊँचे दर्जेकी चीज है। ऐसे ऊँचे कर्मका
-भगवान्ने शूद्रके लिये कैसे विधान कियायदि इस शङ्कापर गुणोंकी दृष्टिसे
-विचार किया जाय तो गीतामें आया है कि सत्त्वगुणवाले ऊँचे लोकोंमें जाते
-हैं; रजोगुणवाले मरकर पीछे मध्यलोक अर्थात् मृत्युलोकमें जाते हैं और
-तमोगुणवाले अधोगतिमें जाते हैं (गीता 14। 18)। इसमें भी वास्तवमें न देखा
-जाय तो रजोगुणके बढ़नेपर जो मरता है; वह कर्मप्रधान मनुष्ययोनिमें जन्म
-लेता है -- **रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते** (गीता 14। 15)। इन
-सबका तात्पर्य यह हुआ कि मनुष्यमात्र रजःप्रधान (रजोगुणकी प्रधानतावाला)
-है। रजःप्रधानवालोंमें जो सात्त्विक; राजस और तामस -- तीन गुण होते हैं; उन
-तीनों गुणोंसे ही चारों वर्णोंकी रचना की गयी है। इसलिये कर्म करना सबमें
-मुख्य होता है और इसीको लेकर मनुष्योंको कर्मयोनि कहा गया है तथा गीतामें
-भी चारों वर्णोंके कर्मोंके लिये स्वभावज कर्म; स्वभावनियत कर्म आदि पद आये
-हैं। अतः शूद्रका परिचर्या अर्थात् सेवा करना स्वभावज कर्म है; जिसमें उसे
-परिश्रम नहीं होता।  
+यहाँ एक शङ्का पैदा होती है कि भगवान्ने चारों वर्णोंकी उत्पत्तिमें सत्त्व; रज और तम -- इन तीन गुणोंको कारण बताया। उसमें तमोगुणकी प्रधानतासे शूद्रकी उत्पत्ति बतायी और गीतामें जहाँ तमोगुणका वर्णन हुआ है; वहाँपर उसके अज्ञान; प्रमाद; आलस्य; निद्रा; अप्रकाश; अप्रवृत्ति और मोह -- ये सात अवगुण बताये हैं (गीता 14। 8 13। 17)। अतः ऐसे तमोगुणकी प्रधानतावाले शूद्रसे सेवा कैसे होगी क्योंकि वह आलस्य; प्रमाद आदिमें पड़ा रहेगा तो सेवा कैसे कर सकेगा सेवा बहुत ऊँचे दर्जेकी चीज है। ऐसे ऊँचे कर्मका भगवान्ने शूद्रके लिये कैसे विधान कियायदि इस शङ्कापर गुणोंकी दृष्टिसे विचार किया जाय तो गीतामें आया है कि सत्त्वगुणवाले ऊँचे लोकोंमें जाते हैं; रजोगुणवाले मरकर पीछे मध्यलोक अर्थात् मृत्युलोकमें जाते हैं और तमोगुणवाले अधोगतिमें जाते हैं (गीता 14। 18)। इसमें भी वास्तवमें न देखा जाय तो रजोगुणके बढ़नेपर जो मरता है; वह कर्मप्रधान मनुष्ययोनिमें जन्म लेता है -- **रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते** (गीता 14। 15)। इन सबका तात्पर्य यह हुआ कि मनुष्यमात्र रजःप्रधान (रजोगुणकी प्रधानतावाला) है। रजःप्रधानवालोंमें जो सात्त्विक; राजस और तामस -- तीन गुण होते हैं; उन तीनों गुणोंसे ही चारों वर्णोंकी रचना की गयी है। इसलिये कर्म करना सबमें मुख्य होता है और इसीको लेकर मनुष्योंको कर्मयोनि कहा गया है तथा गीतामें भी चारों वर्णोंके कर्मोंके लिये स्वभावज कर्म; स्वभावनियत कर्म आदि पद आये हैं। अतः शूद्रका परिचर्या अर्थात् सेवा करना स्वभावज कर्म है; जिसमें उसे परिश्रम नहीं होता।  
   
-मनुष्यमात्र कर्मयोनि होनेपर भी ब्राह्मण; क्षत्रिय और वैश्यमें
-विवेकविचारका विशेष तारतम्य रहता है और शुद्धि भी रहती है परन्तु शूद्रमें
-मोहकी प्रधानता रहनेसे उसमें विवेक बहुत दब जाता है। इस दृष्टिसे शूद्रके
-सेवाकर्ममें विवेककी प्रधानता न होकर आज्ञापालनकी प्रधानता रहती है --
-**अग्या सम न सुसाहिब सेवा** (मानस 2। 301। 2)। इसलिये चारों वर्णोंकी
-आज्ञाके अनुसार सेवा करना; सुखसुविधा जुटा देना शूद्रके लिये स्वाभाविक
-होता है। शुद्रोंके कर्म परिचर्यात्मक अर्थात् सेवास्वरूप होते हैं। उनके
-शारीरिक; सामाजिक; नागरिक; ग्रामणिक आदि सबकेसब कर्म ठीक तरहसे सम्पन्न
-होते हैं; जिनसे चारों ही वर्णोंके जीवननिर्वाहके लिये सुखसुविधा; अनुकूलता
-और आवश्यकताकी पूर्ति होती है।  
+मनुष्यमात्र कर्मयोनि होनेपर भी ब्राह्मण; क्षत्रिय और वैश्यमें विवेकविचारका विशेष तारतम्य रहता है और शुद्धि भी रहती है परन्तु शूद्रमें मोहकी प्रधानता रहनेसे उसमें विवेक बहुत दब जाता है। इस दृष्टिसे शूद्रके सेवाकर्ममें विवेककी प्रधानता न होकर आज्ञापालनकी प्रधानता रहती है -- **अग्या सम न सुसाहिब सेवा** (मानस 2। 301। 2)। इसलिये चारों वर्णोंकी आज्ञाके अनुसार सेवा करना; सुखसुविधा जुटा देना शूद्रके लिये स्वाभाविक होता है। शुद्रोंके कर्म परिचर्यात्मक अर्थात् सेवास्वरूप होते हैं। उनके शारीरिक; सामाजिक; नागरिक; ग्रामणिक आदि सबकेसब कर्म ठीक तरहसे सम्पन्न होते हैं; जिनसे चारों ही वर्णोंके जीवननिर्वाहके लिये सुखसुविधा; अनुकूलता और आवश्यकताकी पूर्ति होती है।  
   
 **स्वाभाविक कर्मोंका तात्पर्य**  
   
-चेतन जीवात्मा और जड प्रकृति -- दोनोंका स्वभाव भिन्नभिन्न है। चेतन
-स्वाभाविक ही निर्विकार अर्थात् परिवर्तनरहित है और प्रकृति स्वाभाविक ही
-विकारी अर्थात् परिवर्तनशील है। अतः इन दोनोंका स्वभाव भिन्नभिन्न होनेसे
-इनका सम्बन्ध स्वाभाविक नहीं है किंतु चेतनने प्रकृतिके साथ अपना सम्बन्ध
-मानकर उस सम्बन्धकी सद्भावना कर ली है अर्थात् सम्बन्ध है ऐसा मान लिया है।
-इसीको गुणोंका सङ्ग कहते हैं; जो जीवात्माके अच्छीबुरी योनियोंमें जन्म
-लेनेका कारण है -- **कारणं गुणसङ्गोस्य सदसद्योनिजन्मसु** (गीता 13। 21)।
-इस सङ्गके कारण; गुणोंके तारतम्यसे जीवका ब्राह्मणादि वर्णमें जन्म होता
-है। गुणोंके तारतम्यसे जिस वर्णमें जन्म होता है; उन गुणोंके अनुसार ही उस
-वर्णके कर्म स्वाभाविक; सहज होते हैं जैसे -- ब्राह्मणके लिये शम; दम आदि
-क्षत्रियके लिये शौर्य; तेज आदि वैश्यके लिये खेती; गौरक्षा आदि और शूद्रके
-लिये सेवा -- ये कर्म स्वतःस्वाभाविक होते हैं। तात्पर्य है कि चारों
-वर्णोंको इन कर्मोंको करनेमें परिश्रम नहीं होता क्योंकि गुणोंके अनुसार
-स्वभाव और स्वभावके अनुसार उनके लिये कर्मोंका विधान है। इसलिये इन
-कर्मोंमें उनकी स्वाभाविक ही रुचि होती है। मनुष्य इन स्वाभाविक कर्मोंको
-जब अपने लिये अर्थात् अपने स्वार्थ; भोग और आरामके लिये करता है; तब वह उन
-कर्मोंसे बँध जाता है। जब उन्हीं कर्मोंको स्वार्थ और अभिमानका त्याग करके
-निष्कामभावपूर्वक संसारके हितके लिये करता है; तब कर्मयोग हो जाता है; और
-उन्हीं कर्मोंसे सब संसारमें व्यापक परमात्माका पूजन करता है अथवा
-भगवत्परायण होकर केवल भगवत्सम्बन्धी कर्म (जप; ध्यान; सत्सङ्ग; स्वाध्याय
-आदि) करता है; तब वह भक्तियोग हो जाता है। फिर प्रकृतिके गुणोंका सर्वथा
-सम्बन्धविच्छेद हो जानेपर केवल एक परमात्मतत्त्व ही रह जाता है; जिसमें
-सिद्ध महापुरुषके स्वरूपकी स्वतःसिद्ध स्वतन्त्रता; अखण्डता; निर्विकारताकी
-अनुभूति रह जाती है। ऐसा होनेपर भी उसके शरीर; मन; बुद्धि और इन्द्रियोंके
-द्वारा अपनेअपने वर्ण; आश्रमकी मर्यादाके अनुसार निर्लिप्ततापूर्वक
-शास्त्रविहित कर्म स्वाभाविक होते हैं; जो कि संसारमात्रके लिये आदर्श होते
-हैं। प्रभुकी तरफ आकृष्ट होनेसे प्रतिक्षण प्रेम बढ़ता रहता है; जो अनन्त
-आनन्दस्वरूप है।**जाति जन्मसे मानी जाय या कर्मसे** ऊँचनीच योनियोंमें
-जितने भी शरीर मिलते हैं; वे सब गुण और कर्मके अनुसार ही मिलते हैं। गुण और
-कर्मके अनुसार ही मनुष्यका जन्म होता है इसलिये मनुष्यकी जाति जन्मसे ही
-मानी जाती है। अतः स्थूलशरीरकी दृष्टिसे विवाह; भोजन आदि कर्म जन्मकी
-प्रधानतासे ही करने चाहिये अर्थात् अपनी जाति या वर्णके अनुसार ही भोजन;
-विवाह आदि कर्म होने चाहिये।  
+चेतन जीवात्मा और जड प्रकृति -- दोनोंका स्वभाव भिन्नभिन्न है। चेतन स्वाभाविक ही निर्विकार अर्थात् परिवर्तनरहित है और प्रकृति स्वाभाविक ही विकारी अर्थात् परिवर्तनशील है। अतः इन दोनोंका स्वभाव भिन्नभिन्न होनेसे इनका सम्बन्ध स्वाभाविक नहीं है किंतु चेतनने प्रकृतिके साथ अपना सम्बन्ध मानकर उस सम्बन्धकी सद्भावना कर ली है अर्थात् सम्बन्ध है ऐसा मान लिया है। इसीको गुणोंका सङ्ग कहते हैं; जो जीवात्माके अच्छीबुरी योनियोंमें जन्म लेनेका कारण है -- **कारणं गुणसङ्गोस्य सदसद्योनिजन्मसु** (गीता 13। 21)। इस सङ्गके कारण; गुणोंके तारतम्यसे जीवका ब्राह्मणादि वर्णमें जन्म होता है। गुणोंके तारतम्यसे जिस वर्णमें जन्म होता है; उन गुणोंके अनुसार ही उस वर्णके कर्म स्वाभाविक; सहज होते हैं जैसे -- ब्राह्मणके लिये शम; दम आदि क्षत्रियके लिये शौर्य; तेज आदि वैश्यके लिये खेती; गौरक्षा आदि और शूद्रके लिये सेवा -- ये कर्म स्वतःस्वाभाविक होते हैं। तात्पर्य है कि चारों वर्णोंको इन कर्मोंको करनेमें परिश्रम नहीं होता क्योंकि गुणोंके अनुसार स्वभाव और स्वभावके अनुसार उनके लिये कर्मोंका विधान है। इसलिये इन कर्मोंमें उनकी स्वाभाविक ही रुचि होती है। मनुष्य इन स्वाभाविक कर्मोंको जब अपने लिये अर्थात् अपने स्वार्थ; भोग और आरामके लिये करता है; तब वह उन कर्मोंसे बँध जाता है। जब उन्हीं कर्मोंको स्वार्थ और अभिमानका त्याग करके निष्कामभावपूर्वक संसारके हितके लिये करता है; तब कर्मयोग हो जाता है; और उन्हीं कर्मोंसे सब संसारमें व्यापक परमात्माका पूजन करता है अथवा भगवत्परायण होकर केवल भगवत्सम्बन्धी कर्म (जप; ध्यान; सत्सङ्ग; स्वाध्याय आदि) करता है; तब वह भक्तियोग हो जाता है। फिर प्रकृतिके गुणोंका सर्वथा सम्बन्धविच्छेद हो जानेपर केवल एक परमात्मतत्त्व ही रह जाता है; जिसमें सिद्ध महापुरुषके स्वरूपकी स्वतःसिद्ध स्वतन्त्रता; अखण्डता; निर्विकारताकी अनुभूति रह जाती है। ऐसा होनेपर भी उसके शरीर; मन; बुद्धि और इन्द्रियोंके द्वारा अपनेअपने वर्ण; आश्रमकी मर्यादाके अनुसार निर्लिप्ततापूर्वक शास्त्रविहित कर्म स्वाभाविक होते हैं; जो कि संसारमात्रके लिये आदर्श होते हैं। प्रभुकी तरफ आकृष्ट होनेसे प्रतिक्षण प्रेम बढ़ता रहता है; जो अनन्त आनन्दस्वरूप है।**जाति जन्मसे मानी जाय या कर्मसे** ऊँचनीच योनियोंमें जितने भी शरीर मिलते हैं; वे सब गुण और कर्मके अनुसार ही मिलते हैं। गुण और कर्मके अनुसार ही मनुष्यका जन्म होता है इसलिये मनुष्यकी जाति जन्मसे ही मानी जाती है। अतः स्थूलशरीरकी दृष्टिसे विवाह; भोजन आदि कर्म जन्मकी प्रधानतासे ही करने चाहिये अर्थात् अपनी जाति या वर्णके अनुसार ही भोजन; विवाह आदि कर्म होने चाहिये।  
   
-दूसरी बात; जिस प्राणीका सांसारिक भोग; धन; मान; आराम; सुख आदिका उद्देश्य
-रहता है; उसके लिये वर्णके अनुसार कर्तव्यकर्म करना और वर्णकी मर्यादामें
-चलना आवश्यक हो जाता है। यदि वह वर्णकी मर्यादामें नहीं चलता; तो उसका पतन
-हो जाता है **(टिप्पणी प₀ 932)**। परन्तु जिसका उद्देश्य केवल परमात्मा ही
-है; संसारके भोग आदि नहीं; उसके लिये सत्सङ्ग; स्वाध्याय; जप; ध्यान; कथा;
-कीर्तन; परस्पर विचारविनिमय आदि भगवत्सम्बन्धी काम मुख्य होते हैं।
-तात्पर्य है कि परमात्माकी प्राप्तिमें प्राणीके पारमार्थिक भाव; आचरण
-आदिकी मुख्यता है; जाति या वर्णकी नहीं। तीसरी बात; जिसका उद्देश्य
-परमात्माकी प्राप्तिका है; वह भगवत्सम्बन्धी कार्योंको मुख्यतासे करते हुए
-भी वर्णआश्रमके अनुसार अपने कर्तव्यकर्मोंको पूजनबुद्धिसे केवल
-भगवत्प्रीत्यर्थ ही करता है।  
+दूसरी बात; जिस प्राणीका सांसारिक भोग; धन; मान; आराम; सुख आदिका उद्देश्य रहता है; उसके लिये वर्णके अनुसार कर्तव्यकर्म करना और वर्णकी मर्यादामें चलना आवश्यक हो जाता है। यदि वह वर्णकी मर्यादामें नहीं चलता; तो उसका पतन हो जाता है **(टिप्पणी प॰ 932)**। परन्तु जिसका उद्देश्य केवल परमात्मा ही है; संसारके भोग आदि नहीं; उसके लिये सत्सङ्ग; स्वाध्याय; जप; ध्यान; कथा; कीर्तन; परस्पर विचारविनिमय आदि भगवत्सम्बन्धी काम मुख्य होते हैं। तात्पर्य है कि परमात्माकी प्राप्तिमें प्राणीके पारमार्थिक भाव; आचरण आदिकी मुख्यता है; जाति या वर्णकी नहीं। तीसरी बात; जिसका उद्देश्य परमात्माकी प्राप्तिका है; वह भगवत्सम्बन्धी कार्योंको मुख्यतासे करते हुए भी वर्णआश्रमके अनुसार अपने कर्तव्यकर्मोंको पूजनबुद्धिसे केवल भगवत्प्रीत्यर्थ ही करता है।  
   
-आगे छियालीसवें श्लोकमें भगवान्ने बड़ी श्रेष्ठ बात बतायी है कि जिससे
-सम्पूर्ण संसार पैदा हुआ है और जिससे सम्पूर्ण संसार व्याप्त है; उस
-परमात्माका ही लक्ष्य रखकर; उसके प्रीत्यर्थ ही पूजनरूपसे अपनेअपने वर्णके
-अनुसार कर्म किये जायँ। इसमें मनुष्यमात्रका अधिकार है। देवता; असुर; पशु;
-पक्षी आदिका स्वतः अधिकार नहीं है परन्तु उनके लिये भी परमात्माकी तरफसे
-निषेध नहीं है। कारण कि सभी परमात्माका अंश होनेसे परमात्माकी प्राप्तिके
-सभी अधिकारी हैं। प्राणिमात्रका भगवान्पर पूरा अधिकार है। इससे भी यह सिद्ध
-होता है कि आपसके व्यवहारमें अर्थात् रोटी; बेटी और शरीर आदिके साथ बर्ताव
-करनेमें तो जन्म की प्रधानता है और परमात्माकी प्राप्तिमें भाव; विवेक और
-कर्म की प्रधानता है। इसी आशयको लेकर भागवतकारने कहा है कि जिस मनुष्यके
-वर्णको बतानेवाला जो लक्षण कहा गया है; वह यदि दूसरे वर्णवालेमें भी मिले
-तो उसे भी उसी वर्णका समझ लेना चाहिये **(टिप्पणी प₀ 933.1)**। अभिप्राय यह
-है कि ब्राह्मणके शमदम आदि जितने लक्षण हैं; वे लक्षण या गुण स्वाभाविक ही
-किसीमें हों तो जन्ममात्रसे नीचा होनेपर भी उसको नीचा नहीं मानना चाहिये।
-ऐसे ही महाभारतमें युधिष्ठिर और नहुषके संवादमें आया है कि जो शूद्र
-आचरणोंमें श्रेष्ठ है; उस शूद्रको शूद्र नहीं मानना चाहिये और जो ब्राह्मण
-ब्राह्मणोचित कर्मोंसे रहित है; उस ब्राह्मणको ब्राह्मण नहीं मानना चाहिये
-**(टिप्पणी प₀ 933.2)** अर्थात् वहाँ कर्मोंकी ही प्रधानता ली गयी है;
-जन्मकी नहीं। शास्त्रोंमें जो ऐसे वचन आते हैं; उन सबका तात्पर्य है कि कोई
-भी नीच वर्णवाला साधारणसेसाधारण मनुष्य अपनी पारमार्थिक उन्नति कर सकता है;
-इसमें संदेहकी कोई बात नहीं है। इतना ही नहीं; वह उसी वर्णमें रहता हुआ शम;
-दम आदि जो सामान्य धर्म हैं; उनका साङ्गोपाङ्ग पालन करता हुआ अपनी
-श्रेष्ठताको प्रकट कर सकता है। जन्म तो पूर्वकर्मोंके अनुसार हुआ है; इसमें
-वह बेचारा क्या कर सकता है परन्तु वहीं (नीच वर्णमें) रहकर भी वह अपनी नयी
-उन्नति कर सकता है। उस नयी उन्नतिमें प्रोत्साहित करनेके लिये ही
-शास्त्रवचनोंका आशय मालूम देता है कि नीच वर्णवाला भी नयी उन्नति करनेमें
-हिम्मत न हारे। जो ऊँचे वर्णवाला होकर भी वर्णोचित काम नहीं करता; उसको भी
-अपने वर्णोचित काम करनेके लिये शास्त्रोंमें प्रोत्साहित किया है जैसे --
-**ब्राह्मणस्य हि देहोऽयं क्षुद्रकामाय नेष्यते**। (श्रीमद्भा0 11। 17। 42)
-जिन ब्राह्मणोंका खानपान; आचरण सर्वथा भ्रष्ट है; उन ब्राह्मणोंका
-वचनमात्रसे भी आदर नहीं करना चाहिये -- ऐसा स्मृतिमें आया है (मनु0 4। 30।
-192)। परन्तु जिनके आचरण श्रेष्ठ हैं; जो भगवान्के भक्त हैं; उन
-ब्राह्मणोंकी भागवत आदि पुराणोंमें और महाभारत; रामायण आदि
-इतिहासग्रन्थोंमें बहुत महिमा गायी गयी है।  
+आगे छियालीसवें श्लोकमें भगवान्ने बड़ी श्रेष्ठ बात बतायी है कि जिससे सम्पूर्ण संसार पैदा हुआ है और जिससे सम्पूर्ण संसार व्याप्त है; उस परमात्माका ही लक्ष्य रखकर; उसके प्रीत्यर्थ ही पूजनरूपसे अपनेअपने वर्णके अनुसार कर्म किये जायँ। इसमें मनुष्यमात्रका अधिकार है। देवता; असुर; पशु; पक्षी आदिका स्वतः अधिकार नहीं है परन्तु उनके लिये भी परमात्माकी तरफसे निषेध नहीं है। कारण कि सभी परमात्माका अंश होनेसे परमात्माकी प्राप्तिके सभी अधिकारी हैं। प्राणिमात्रका भगवान्पर पूरा अधिकार है। इससे भी यह सिद्ध होता है कि आपसके व्यवहारमें अर्थात् रोटी; बेटी और शरीर आदिके साथ बर्ताव करनेमें तो जन्म की प्रधानता है और परमात्माकी प्राप्तिमें भाव; विवेक और कर्म की प्रधानता है। इसी आशयको लेकर भागवतकारने कहा है कि जिस मनुष्यके वर्णको बतानेवाला जो लक्षण कहा गया है; वह यदि दूसरे वर्णवालेमें भी मिले तो उसे भी उसी वर्णका समझ लेना चाहिये **(टिप्पणी प॰ 933.1)**। अभिप्राय यह है कि ब्राह्मणके शमदम आदि जितने लक्षण हैं; वे लक्षण या गुण स्वाभाविक ही किसीमें हों तो जन्ममात्रसे नीचा होनेपर भी उसको नीचा नहीं मानना चाहिये। ऐसे ही महाभारतमें युधिष्ठिर और नहुषके संवादमें आया है कि जो शूद्र आचरणोंमें श्रेष्ठ है; उस शूद्रको शूद्र नहीं मानना चाहिये और जो ब्राह्मण ब्राह्मणोचित कर्मोंसे रहित है; उस ब्राह्मणको ब्राह्मण नहीं मानना चाहिये **(टिप्पणी प॰ 933.2)** अर्थात् वहाँ कर्मोंकी ही प्रधानता ली गयी है; जन्मकी नहीं। शास्त्रोंमें जो ऐसे वचन आते हैं; उन सबका तात्पर्य है कि कोई भी नीच वर्णवाला साधारणसेसाधारण मनुष्य अपनी पारमार्थिक उन्नति कर सकता है; इसमें संदेहकी कोई बात नहीं है। इतना ही नहीं; वह उसी वर्णमें रहता हुआ शम; दम आदि जो सामान्य धर्म हैं; उनका साङ्गोपाङ्ग पालन करता हुआ अपनी श्रेष्ठताको प्रकट कर सकता है। जन्म तो पूर्वकर्मोंके अनुसार हुआ है; इसमें वह बेचारा क्या कर सकता है परन्तु वहीं (नीच वर्णमें) रहकर भी वह अपनी नयी उन्नति कर सकता है। उस नयी उन्नतिमें प्रोत्साहित करनेके लिये ही शास्त्रवचनोंका आशय मालूम देता है कि नीच वर्णवाला भी नयी उन्नति करनेमें हिम्मत न हारे। जो ऊँचे वर्णवाला होकर भी वर्णोचित काम नहीं करता; उसको भी अपने वर्णोचित काम करनेके लिये शास्त्रोंमें प्रोत्साहित किया है जैसे -- **ब्राह्मणस्य हि देहोऽयं क्षुद्रकामाय नेष्यते**। (श्रीमद्भा॰ 11। 17। 42) जिन ब्राह्मणोंका खानपान; आचरण सर्वथा भ्रष्ट है; उन ब्राह्मणोंका वचनमात्रसे भी आदर नहीं करना चाहिये -- ऐसा स्मृतिमें आया है (मनु॰ 4। 30। 192)। परन्तु जिनके आचरण श्रेष्ठ हैं; जो भगवान्के भक्त हैं; उन ब्राह्मणोंकी भागवत आदि पुराणोंमें और महाभारत; रामायण आदि इतिहासग्रन्थोंमें बहुत महिमा गायी गयी है।  
   
-भगवान्का भक्त चाहे कितनी ही नीची जातिका क्यों न हो; वह भक्तिहीन विद्वान्
-ब्राह्मणसे श्रेष्ठ है **(टिप्पणी प₀ 933.3)**। ब्राह्मणको विराट्रूप
-भगवान्का मुख; क्षत्रियको हाथ; वैश्यको ऊरु (मध्यभाग) और शूद्रको पैर बताया
-गया है। ब्राह्मणको मुख बतानेका तात्पर्य है कि उनके पास ज्ञानका संग्रह
-है; इसलिये चारों वर्णोंको पढ़ाना; अच्छी शिक्षा देना और उपदेश सुनाना --
-यह मुखका ही काम है। इस दृष्टिसे ब्राह्मण ऊँचे माने गये। क्षत्रियको हाथ
-बतानेका तात्पर्य है कि वे चारों वर्णोंकी शत्रुओंसे रक्षा करते हैं। रक्षा
-करना मुख्यरूपसे हाथोंका ही काम है जैसे -- शरीरमें फोड़ाफुंसी आदि हो जाय
-तो हाथोंसे ही रक्षा की जाती है शरीरपर चोट आती हो तो रक्षाके लिये हाथ ही
-आड़ देते हैं; और अपनी रक्षाके लिये दूसरोंपर हाथोंसे ही चोट पहुँचायी जाती
-है आदमी कहीं गिरता है तो पहले हाथ ही टिकते हैं। इसलिये क्षत्रिय हाथ हो
-गये। अराजकता फैल जानेपर तो जन; धन; आदिकी रक्षा करना चारों वर्णोंका धर्म
-हो जाता है। वैश्यको मध्यभाग कहनेका तात्पर्य है कि जैसे पेटमें अन्न; जल;
-औषध आदि डाले जाते हैं तो उनसे शरीरके सम्पूर्ण अवयवोंको खुराक मिलती है और
-सभी अवयव पुष्ट होते हैं; ऐसे ही वस्तुओंका संग्रह करना; उनका यातायात
-करना; जहाँ जिस चीजकी कमी हो वहाँ पहुँचाना; प्रजाको किसी चीजका अभाव न
-होने देना वैश्यका काम है। पेटमें अन्नजलका संग्रह सब शरीरके लिये होता है
-और साथमें पेटको भी पुष्टि मिल जाती है क्योंकि मनुष्य केवल पेटके लिये पेट
-नहीं भरता। ऐसे ही वैश्य केवल दूसरोंके लिये ही संग्रह करे; केवल अपने लिये
-नहीं। वह ब्राह्मण आदिको दान देता है; क्षत्रियोंको टैक्स देता है; अपना
-पालन करता है और शूद्रोंको मेहनताना देता है। इस प्रकार वह सबका पालन करता
-है। यदि वह संग्रह नहीं करेगा; कृषि; गौरक्ष्य और वाणिज्य नहीं करेगा तो
-क्या देगाशूद्रको चरण बतानेका तात्पर्य है कि जैसे चरण सारे शरीरको उठाये
-फिरते हैं और पूरे शरीरकी सेवा चरणोंसे ही होती है; ऐसे ही सेवाके आधारपर
-ही चारों वर्ण चलते हैं। शूद्र अपने सेवाकर्मके द्वारा सबके आवश्यक
-कार्योंकी पूर्ति करता है।  
+भगवान्का भक्त चाहे कितनी ही नीची जातिका क्यों न हो; वह भक्तिहीन विद्वान् ब्राह्मणसे श्रेष्ठ है **(टिप्पणी प॰ 933.3)**। ब्राह्मणको विराट्रूप भगवान्का मुख; क्षत्रियको हाथ; वैश्यको ऊरु (मध्यभाग) और शूद्रको पैर बताया गया है। ब्राह्मणको मुख बतानेका तात्पर्य है कि उनके पास ज्ञानका संग्रह है; इसलिये चारों वर्णोंको पढ़ाना; अच्छी शिक्षा देना और उपदेश सुनाना -- यह मुखका ही काम है। इस दृष्टिसे ब्राह्मण ऊँचे माने गये। क्षत्रियको हाथ बतानेका तात्पर्य है कि वे चारों वर्णोंकी शत्रुओंसे रक्षा करते हैं। रक्षा करना मुख्यरूपसे हाथोंका ही काम है जैसे -- शरीरमें फोड़ाफुंसी आदि हो जाय तो हाथोंसे ही रक्षा की जाती है शरीरपर चोट आती हो तो रक्षाके लिये हाथ ही आड़ देते हैं; और अपनी रक्षाके लिये दूसरोंपर हाथोंसे ही चोट पहुँचायी जाती है आदमी कहीं गिरता है तो पहले हाथ ही टिकते हैं। इसलिये क्षत्रिय हाथ हो गये। अराजकता फैल जानेपर तो जन; धन; आदिकी रक्षा करना चारों वर्णोंका धर्म हो जाता है। वैश्यको मध्यभाग कहनेका तात्पर्य है कि जैसे पेटमें अन्न; जल; औषध आदि डाले जाते हैं तो उनसे शरीरके सम्पूर्ण अवयवोंको खुराक मिलती है और सभी अवयव पुष्ट होते हैं; ऐसे ही वस्तुओंका संग्रह करना; उनका यातायात करना; जहाँ जिस चीजकी कमी हो वहाँ पहुँचाना; प्रजाको किसी चीजका अभाव न होने देना वैश्यका काम है। पेटमें अन्नजलका संग्रह सब शरीरके लिये होता है और साथमें पेटको भी पुष्टि मिल जाती है क्योंकि मनुष्य केवल पेटके लिये पेट नहीं भरता। ऐसे ही वैश्य केवल दूसरोंके लिये ही संग्रह करे; केवल अपने लिये नहीं। वह ब्राह्मण आदिको दान देता है; क्षत्रियोंको टैक्स देता है; अपना पालन करता है और शूद्रोंको मेहनताना देता है। इस प्रकार वह सबका पालन करता है। यदि वह संग्रह नहीं करेगा; कृषि; गौरक्ष्य और वाणिज्य नहीं करेगा तो क्या देगाशूद्रको चरण बतानेका तात्पर्य है कि जैसे चरण सारे शरीरको उठाये फिरते हैं और पूरे शरीरकी सेवा चरणोंसे ही होती है; ऐसे ही सेवाके आधारपर ही चारों वर्ण चलते हैं। शूद्र अपने सेवाकर्मके द्वारा सबके आवश्यक कार्योंकी पूर्ति करता है।  
   
-उपर्युक्त विवेचनमें एक ध्यान देनेकी बात है कि गीतामें चारों वर्णोंके उन
-स्वाभाविक कर्मोंका वर्णन है; जो कर्म स्वतः होते हैं अर्थात् उनको करनेमें
-अधिक परिश्रम नहीं पड़ता। चारों वर्णोंके लिये और भी दूसरे कर्मंका विधान
-है; उनको स्मृतिग्रन्थोंमें देखना चाहिये और उनके अनुसार अपने आचरण बनाने
-चाहिये (गीता 16। 24)। वर्तमानमें चारों वर्णोंमें गड़बड़ी आ जानेपर भी यदि
-चारों वर्णोंके समुदायोंको इकट्ठा करके अलगअलग समुदायमें देखा जाय तो
-ब्राह्मणसमुदायमें शम; दम आदि गुण जितने अधिक मिलेंगे; उतने क्षत्रिय;
-वैश्य और शूद्रसमुदायमें नहीं मिलेंगे। क्षत्रियसमुदायमें शौर्य; तेज आदि
-गुण जितने अधिक मिलेंगे; उतने ब्राह्मण; वैश्य और शूद्रसमुदायमें नहीं
-मिलेंगे। वैश्यसमुदायमें व्यापार करना; धनका उपार्जन करना; धनको पचाना
-(धनका भभका ऊपरसे न दीखने देना) आदि गुण जितने अधिक मिलेंगे; उतने
-ब्राह्मण; क्षत्रिय और शूद्रसमुदायमें नहीं मिलेंगे। शूद्रसमुदायमें सेवा
-करनेकी प्रवृत्ति जितनी अधिक मिलेगी; उतनी ब्राह्मण; क्षत्रिय और
-वैश्यसमुदायमें नहीं मिलेगी। तात्पर्य यह है कि आज सभी वर्ण मर्यादारहित और
-उच्छृङ्खल होनेपर भी उनके स्वभावज कर्म उनके समुदायोंमें विशेषतासे
-देखनेमें आते हैं अर्थात् यह चीज व्यक्तिगत न,दीखकर समुदायगत देखनेमें आती
-है। जो लोग शास्त्रके गहरे रहस्यको नहीं जानते; वे कह देते हैं कि
-ब्राह्मणोंके हाथमें कलम रही; इसलिये उन्होंने ब्राह्मण सबसे श्रेष्ठ है
-ऐसा लिखकर ब्राह्मणोंको सर्वोच्च कह दिया। जिनके पास राज्य था; उन्होंने
-ब्राह्मणोंसे कहा -- क्यों महाराज हमलोग कुछ नहीं हैं क्या तो ब्राह्मणोंने
-कह दिया -- नहींनहीं; ऐसी बात नहीं। आपलोग भी हैं; आपलोग दो नम्बरमें हैं।
-वैश्योंने ब्राह्मणोंसे कहा -- क्यों महाराज हमारे बिना कैसे जीविका चलेगी
-आपकी ब्राह्मणोंने कहा -- हाँ; हाँ; आपलोग तीसरे नम्बरमें हैं। जिनके पास न
-राज्य था; न धन था; वे ऊँचे उठने लगे तो ब्राह्मणोंने कह दिया -- आपके
-भाग्यमें राज्य और धन लिखा नहीं है। आपलोग तो इन ब्राह्मणों; क्षत्रियों और
-वैश्योंकी सेवा करो। इसलिये चौथे नम्बरमें आप लोग हैं। इस तरह सबको
-भुलावेमें डालकर विद्या; राज्य और धनके प्रभावसे अपनी एकता करके चौथे
-वर्णको पददलित कर दिया -- यह लिखनेवालोंका अपना स्वार्थ और अभिमान ही
-है। इसका समाधान यह है कि ब्राह्मणोंने कहीं भी अपने ब्राह्मणधर्मके लिये
-ऐसा नहीं लिखा है कि ब्राह्मण सर्वोपरि हैं; इसलिये उनको बड़े आरामसे रहना
-चाहिये; धनसम्पत्तिसे युक्त होकर मौज करनी चाहिये इत्यादि; प्रत्युत
-ब्राह्मणोंके लिये ऐसा लिखा है कि उनको त्याग करना चाहिये; कष्ट सहना
-चाहिये तपश्चर्या करनी चाहिये। गृहस्थमें रहते हुए भी उनको धनसंग्रह नहीं
-करना चाहिये; अन्नका संग्रह भी थोड़ा ही होना चाहिये -- कुम्भीधान्य
-अर्थात् एक घड़ा भरा हुआ अनाज हो; लौकिक भोगोंमें आसक्ति नहीं होनी चाहिये;
-और जीवननिर्वाहके लिये किसीसे दान भी लिया जाय तो उसका काम करके अर्थात्
-यज्ञ; होम; जप; पाठ आदि करके ही लेना चाहिये। गोदान आदि लिया जाय तो उसका
-प्रायश्चित्त करना चाहिये। यदि कोई ब्राह्मणको श्राद्धका निमन्त्रण देना
-चाहे तो वह श्राद्धके पहले दिन दे; जिससे ब्राह्मण उसके पितरोंका अपनेमें
-आवाहन करके रात्रिमें ब्रह्मचर्य और संयमपूर्वक रह सके। दूसरे दिन वह
-यजमानके पितरोंका पिण्डदान; तर्पण ठीक विधिविधानसे करवाये। उसके बाद वहाँ
-भोजन करे। निमन्त्रण भी एक ही यजमानका स्वीकार करे और भोजन भी एक ही घरका
-करे। श्राद्धका अन्न खानेके बाद गायत्रीजप आदि करके शुद्ध होना चाहिये। दान
-लेना; श्राद्धका भोजन करना ब्राह्मणके लिये ऊँचा दर्जा नहीं है। ब्राह्मणका
-ऊँचा दर्जा त्यागमें है। वे केवल यजमानके पितरोंका कल्याण भावनासे ही
-श्राद्धका भोजन और दक्षिणा स्वीकार करते हैं; स्वार्थकी भावनासे नहीं अतः
-यह भी उनका त्याग ही है।  
+उपर्युक्त विवेचनमें एक ध्यान देनेकी बात है कि गीतामें चारों वर्णोंके उन स्वाभाविक कर्मोंका वर्णन है; जो कर्म स्वतः होते हैं अर्थात् उनको करनेमें अधिक परिश्रम नहीं पड़ता। चारों वर्णोंके लिये और भी दूसरे कर्मंका विधान है; उनको स्मृतिग्रन्थोंमें देखना चाहिये और उनके अनुसार अपने आचरण बनाने चाहिये (गीता 16। 24)। वर्तमानमें चारों वर्णोंमें गड़बड़ी आ जानेपर भी यदि चारों वर्णोंके समुदायोंको इकट्ठा करके अलगअलग समुदायमें देखा जाय तो ब्राह्मणसमुदायमें शम; दम आदि गुण जितने अधिक मिलेंगे; उतने क्षत्रिय; वैश्य और शूद्रसमुदायमें नहीं मिलेंगे। क्षत्रियसमुदायमें शौर्य; तेज आदि गुण जितने अधिक मिलेंगे; उतने ब्राह्मण; वैश्य और शूद्रसमुदायमें नहीं मिलेंगे। वैश्यसमुदायमें व्यापार करना; धनका उपार्जन करना; धनको पचाना (धनका भभका ऊपरसे न दीखने देना) आदि गुण जितने अधिक मिलेंगे; उतने ब्राह्मण; क्षत्रिय और शूद्रसमुदायमें नहीं मिलेंगे। शूद्रसमुदायमें सेवा करनेकी प्रवृत्ति जितनी अधिक मिलेगी; उतनी ब्राह्मण; क्षत्रिय और वैश्यसमुदायमें नहीं मिलेगी। तात्पर्य यह है कि आज सभी वर्ण मर्यादारहित और उच्छृङ्खल होनेपर भी उनके स्वभावज कर्म उनके समुदायोंमें विशेषतासे देखनेमें आते हैं अर्थात् यह चीज व्यक्तिगत न,दीखकर समुदायगत देखनेमें आती है। जो लोग शास्त्रके गहरे रहस्यको नहीं जानते; वे कह देते हैं कि ब्राह्मणोंके हाथमें कलम रही; इसलिये उन्होंने ब्राह्मण सबसे श्रेष्ठ है ऐसा लिखकर ब्राह्मणोंको सर्वोच्च कह दिया। जिनके पास राज्य था; उन्होंने ब्राह्मणोंसे कहा -- क्यों महाराज हमलोग कुछ नहीं हैं क्या तो ब्राह्मणोंने कह दिया -- नहींनहीं; ऐसी बात नहीं। आपलोग भी हैं; आपलोग दो नम्बरमें हैं। वैश्योंने ब्राह्मणोंसे कहा -- क्यों महाराज हमारे बिना कैसे जीविका चलेगी आपकी ब्राह्मणोंने कहा -- हाँ; हाँ; आपलोग तीसरे नम्बरमें हैं। जिनके पास न राज्य था; न धन था; वे ऊँचे उठने लगे तो ब्राह्मणोंने कह दिया -- आपके भाग्यमें राज्य और धन लिखा नहीं है। आपलोग तो इन ब्राह्मणों; क्षत्रियों और वैश्योंकी सेवा करो। इसलिये चौथे नम्बरमें आप लोग हैं। इस तरह सबको भुलावेमें डालकर विद्या; राज्य और धनके प्रभावसे अपनी एकता करके चौथे वर्णको पददलित कर दिया -- यह लिखनेवालोंका अपना स्वार्थ और अभिमान ही है। इसका समाधान यह है कि ब्राह्मणोंने कहीं भी अपने ब्राह्मणधर्मके लिये ऐसा नहीं लिखा है कि ब्राह्मण सर्वोपरि हैं; इसलिये उनको बड़े आरामसे रहना चाहिये; धनसम्पत्तिसे युक्त होकर मौज करनी चाहिये इत्यादि; प्रत्युत ब्राह्मणोंके लिये ऐसा लिखा है कि उनको त्याग करना चाहिये; कष्ट सहना चाहिये तपश्चर्या करनी चाहिये। गृहस्थमें रहते हुए भी उनको धनसंग्रह नहीं करना चाहिये; अन्नका संग्रह भी थोड़ा ही होना चाहिये -- कुम्भीधान्य अर्थात् एक घड़ा भरा हुआ अनाज हो; लौकिक भोगोंमें आसक्ति नहीं होनी चाहिये; और जीवननिर्वाहके लिये किसीसे दान भी लिया जाय तो उसका काम करके अर्थात् यज्ञ; होम; जप; पाठ आदि करके ही लेना चाहिये। गोदान आदि लिया जाय तो उसका प्रायश्चित्त करना चाहिये। यदि कोई ब्राह्मणको श्राद्धका निमन्त्रण देना चाहे तो वह श्राद्धके पहले दिन दे; जिससे ब्राह्मण उसके पितरोंका अपनेमें आवाहन करके रात्रिमें ब्रह्मचर्य और संयमपूर्वक रह सके। दूसरे दिन वह यजमानके पितरोंका पिण्डदान; तर्पण ठीक विधिविधानसे करवाये। उसके बाद वहाँ भोजन करे। निमन्त्रण भी एक ही यजमानका स्वीकार करे और भोजन भी एक ही घरका करे। श्राद्धका अन्न खानेके बाद गायत्रीजप आदि करके शुद्ध होना चाहिये। दान लेना; श्राद्धका भोजन करना ब्राह्मणके लिये ऊँचा दर्जा नहीं है। ब्राह्मणका ऊँचा दर्जा त्यागमें है। वे केवल यजमानके पितरोंका कल्याण भावनासे ही श्राद्धका भोजन और दक्षिणा स्वीकार करते हैं; स्वार्थकी भावनासे नहीं अतः यह भी उनका त्याग ही है।  
   
-ब्राह्मणोंने अपनी जीविकाके लिये ऋत; अमृत; मृत; सत्यानृत और प्रमृत -- ये
-पाँच वृत्तियाँ बतायी हैं **(टिप्पणी प₀ 935.1)** --,(1) ऋतवृत्ति सर्वोच्च
-वृत्ति मानी गयी है। इसको शिलोञ्छ या कपोतवृत्ति भी कहते हैं। खेती
-करनेवाले खेतमेंसे धान काटकर ले जायँ; उसके बाद वहाँ जो अन्न (ऊमी; सिट्टा
-आदि) पृथ्वीपर गिरा पड़ा हो; वह भूदेवों (ब्राह्मणों) का होता है अतः उनको
-चुनकर अपना निर्वाह करना शिलोञ्छवृत्ति है अथवा धान्यमण्डीमें जहाँ धान्य
-तौला जाता है; वहाँ पृथ्वीपर गिरे हुए दाने भूदेवोंके होते हैं अतः उनको
-चुनकर जीवननिर्वाह करना कपोतवृत्ति है।  
+ब्राह्मणोंने अपनी जीविकाके लिये ऋत; अमृत; मृत; सत्यानृत और प्रमृत -- ये पाँच वृत्तियाँ बतायी हैं **(टिप्पणी प॰ 935.1)** --,(1) ऋतवृत्ति सर्वोच्च वृत्ति मानी गयी है। इसको शिलोञ्छ या कपोतवृत्ति भी कहते हैं। खेती करनेवाले खेतमेंसे धान काटकर ले जायँ; उसके बाद वहाँ जो अन्न (ऊमी; सिट्टा आदि) पृथ्वीपर गिरा पड़ा हो; वह भूदेवों (ब्राह्मणों) का होता है अतः उनको चुनकर अपना निर्वाह करना शिलोञ्छवृत्ति है अथवा धान्यमण्डीमें जहाँ धान्य तौला जाता है; वहाँ पृथ्वीपर गिरे हुए दाने भूदेवोंके होते हैं अतः उनको चुनकर जीवननिर्वाह करना कपोतवृत्ति है।  
   
-(2) बिना याचना किये और बिना इशारा किये कोई यजमान आकर देता है तो
-निर्वाहमात्रकी वस्तु लेना अमृतवृत्ति है। इसको अयाचितवृत्ति भी कहते
-हैं।  
+(2) बिना याचना किये और बिना इशारा किये कोई यजमान आकर देता है तो निर्वाहमात्रकी वस्तु लेना अमृतवृत्ति है। इसको अयाचितवृत्ति भी कहते हैं।  
   
-(3) सुबह भिक्षाके लिये गाँवमें जाना और लोगोंको वार; तिथि; मुहूर्त आदि
-बताकर (इस रूपमें काम करके) भिक्षामें जो कुछ मिल जाय; उसीसे अपना
-जीवननिर्वाह करना मृतवृत्ति है।  
+(3) सुबह भिक्षाके लिये गाँवमें जाना और लोगोंको वार; तिथि; मुहूर्त आदि बताकर (इस रूपमें काम करके) भिक्षामें जो कुछ मिल जाय; उसीसे अपना जीवननिर्वाह करना मृतवृत्ति है।  
   
 (4) व्यापार करके जीवननिर्वाह करना सत्यानृतवृत्ति है।  
   
-(5) उपर्युक्त चारों वृत्तियोंसे जीवननिर्वाह न हो तो खेती करे; पर वह भी
-कठोर विधिविधानसे करे जैसे -- एक बैलसे हल न चलाये; धूपके समय हल न चलाये
-आदि; यह प्रमृतवृत्ति है।  
+(5) उपर्युक्त चारों वृत्तियोंसे जीवननिर्वाह न हो तो खेती करे; पर वह भी कठोर विधिविधानसे करे जैसे -- एक बैलसे हल न चलाये; धूपके समय हल न चलाये आदि; यह प्रमृतवृत्ति है।  
   
-उपर्युक्त वृत्तियोंमेंसे किसी भी वृत्तिसे निर्वाह किया जाय; उसमें
-पञ्चमहायज्ञ; अतिथिसेवा करके यज्ञशेष भोजन करना चाहिये **(टिप्पणी प₀
-935.2)**। श्रीमद्भगवद्गीतापर विचार करते हैं तो ब्राह्मणके लिये पालनीय जो
-नौ स्वाभाविक धर्म बताये गये हैं; उनमें जीविका पैदा करनेवाला एक भी धर्म
-नहीं है। क्षत्रियके लिये सात स्वाभाविक धर्म बताये हैं। उनमें युद्ध करना
-और शासन करना -- ये दो धर्म कुछ जीविका पैदा करनेवाले हैं। वैश्यके लिये
-तीन धर्म बताये हैं -- खेती; गोरक्षा और व्यापार ये तीनों ही जीविका पैदा
-करनेवाले हैं। शूद्रके लिये एक सेवा ही धर्म बताया है; जिसमें पैदाहीपैदा
-होती है। शूद्रके लिये खानपान; जीवननिर्वाह आदिमें भी बहुत छूट दी गयी
-है।  
+उपर्युक्त वृत्तियोंमेंसे किसी भी वृत्तिसे निर्वाह किया जाय; उसमें पञ्चमहायज्ञ; अतिथिसेवा करके यज्ञशेष भोजन करना चाहिये **(टिप्पणी प॰ 935.2)**। श्रीमद्भगवद्गीतापर विचार करते हैं तो ब्राह्मणके लिये पालनीय जो नौ स्वाभाविक धर्म बताये गये हैं; उनमें जीविका पैदा करनेवाला एक भी धर्म नहीं है। क्षत्रियके लिये सात स्वाभाविक धर्म बताये हैं। उनमें युद्ध करना और शासन करना -- ये दो धर्म कुछ जीविका पैदा करनेवाले हैं। वैश्यके लिये तीन धर्म बताये हैं -- खेती; गोरक्षा और व्यापार ये तीनों ही जीविका पैदा करनेवाले हैं। शूद्रके लिये एक सेवा ही धर्म बताया है; जिसमें पैदाहीपैदा होती है। शूद्रके लिये खानपान; जीवननिर्वाह आदिमें भी बहुत छूट दी गयी है।  
   
-भगवान्ने **स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः** (गीता 18। 45)
-पदोंसे कितनी विचित्र बात बतायी है कि शम; दम आदि नौ धर्मोंके पालनसे
-ब्राह्मणका जो कल्याण होता है; वही कल्याण शौर्य; तेज आदि सात धर्मोंके
-पालनसे क्षत्रियका होता है; वही कल्याण खेती; गोरक्षा और व्यापारके पालनसे
-वैश्य होता है और वही कल्याण केवल सेवा करनेसे शूद्रका हो जाता है।  
+भगवान्ने **स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः** (गीता 18। 45) पदोंसे कितनी विचित्र बात बतायी है कि शम; दम आदि नौ धर्मोंके पालनसे ब्राह्मणका जो कल्याण होता है; वही कल्याण शौर्य; तेज आदि सात धर्मोंके पालनसे क्षत्रियका होता है; वही कल्याण खेती; गोरक्षा और व्यापारके पालनसे वैश्य होता है और वही कल्याण केवल सेवा करनेसे शूद्रका हो जाता है।  
   
-आगे भगवान्ने एक विलक्षण बात बतायी है कि ब्राह्मण; क्षत्रिय; वैश्य और
-शूद्र अपनेअपने वर्णोचित कर्मोंके द्वारा उस परमात्माका पूजन करके परम
-सिद्धिको प्राप्त हो जाते हैं -- **स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति
-मानवः** (18। 46)। वास्तवमें कल्याण वर्णोचित कर्मोंसे नहीं होता; प्रत्युत
-निष्कामभावपूर्वक पूजनसे ही होता है। शूद्रका तो स्वाभाविक कर्म ही
-परिचर्यात्मक अर्थात् पूजनरूप है अतः उसका पूजनके द्वारा पूजन होता है
-अर्थात् उसके द्वारा दुगुनी पूजा होती है इसलिये उसका कल्याण जितनी जल्दी
-होगा; उतनी जल्दी ब्राह्मण आदिका नहीं होगा। शास्त्रकारोंने उद्धार करनेमें
-छोटेको ज्यादा प्यार दिया है क्योंकि छोटा प्यारका पात्र होता है और बड़ा
-अधिकारका पात्र होता है। बड़ेपर चिन्ताफिक्र ज्यादा रहती है; छोटेपर कुछ भी
-भार नहीं रहता। शूद्रको भाररहित करके उसकी जीविका बतायी गयी है और प्यार भी
-दिया गया है। वास्तवमें देखा जाय तो जो वर्णआश्रममें जितना ऊँचा होता है;
-उसके लिये शास्त्रोंके अनुसार उतने ही कठिन नियम होते हैं। उन नियमोंका
-साङ्गोपाङ्ग पालन करनेमें कठिनता अधिक मालूम देती है। परन्तु जो
-वर्णआश्रममें नीचा होता है; उसका कल्याण सुगमतासे हो जाता है। इस विषयमें
-विष्णुपुराणमें एक कथा आती है -- एक बार बहुतसे ऋषिमुनि मिलकर श्रेष्ठताका
-निर्णय करनेके लिये भगवान् वेदव्यासजीके पास गये। व्यासजीने सबको आदरपूर्वक
-बिठाया और स्वयं गङ्गामें स्नान करने चले गये। गङ्गामें स्नान करते हुए
-उन्होंने कहा -- कलियुग; तुम धन्य हो स्त्रियों; तुम धन्य हो शूद्रों; तुम
-धन्य हो जब व्यासजी स्नान करके ऋषियोंके पास आये तो ऋषियोंने कहा -- महाराज
-आपने कलियुग; स्त्रियों और शूद्रोंको धन्यवाद कैसे दिया तो उन्होंने कहा कि
-कलियुगमें अपने धर्मका पालन करनेसे स्त्रियाँ और शूद्रोंका कल्याण जल्दी और
-सुगमतापूर्वक हो जाता है। यहाँ एक और बात सोचनेकी है कि जो अपने स्वार्थका
-काम करता है; वह समाजमें और संसारमें आदरका पात्र नहीं होता। समाजमें ही
-नहीं; घरमें भी जो व्यक्ति पेटू और चट्टू होता है; उसकी दूसरे निन्दा करते
-हैं। ब्राह्मणोंने स्वार्थदृष्टिसे अपने ही मुँहसे अपनी (ब्राह्मणोंकी)
-प्रशंसा; श्रेष्ठताकी बात नहीं कही है। उन्होंने,ब्राह्मणोंके लिये त्याग
-ही बताया है। सात्त्विक मनुष्य अपनी प्रशंसा नहीं करते; प्रत्युत दूसरोंकी
-प्रशंसा; दूसरोंका आदर करते हैं। तात्पर्य है कि ब्राह्मणोंने कभी अपने
-स्वार्थ और अभिमानकी बात नहीं कही। यदि वे स्वार्थ और अभिमानकी बात कहते तो
-वे इतने आदरणीय नहीं होते; संसारमें और शास्त्रोंमें आदर न पाते। वे जो आदर
-पाते हैं; वह त्यागसे ही पाते हैं। इस प्रकार मनुष्यको शास्त्रोंका गहरा
-अध्ययन करके उपर्युक्त सभी बातोंको समझना चाहिये और ऋषिमुनियोंपर;
-शास्त्रकारोंपर झूठा आक्षेप नहीं करना चाहिये।  
+आगे भगवान्ने एक विलक्षण बात बतायी है कि ब्राह्मण; क्षत्रिय; वैश्य और शूद्र अपनेअपने वर्णोचित कर्मोंके द्वारा उस परमात्माका पूजन करके परम सिद्धिको प्राप्त हो जाते हैं -- **स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः** (18। 46)। वास्तवमें कल्याण वर्णोचित कर्मोंसे नहीं होता; प्रत्युत निष्कामभावपूर्वक पूजनसे ही होता है। शूद्रका तो स्वाभाविक कर्म ही परिचर्यात्मक अर्थात् पूजनरूप है अतः उसका पूजनके द्वारा पूजन होता है अर्थात् उसके द्वारा दुगुनी पूजा होती है इसलिये उसका कल्याण जितनी जल्दी होगा; उतनी जल्दी ब्राह्मण आदिका नहीं होगा। शास्त्रकारोंने उद्धार करनेमें छोटेको ज्यादा प्यार दिया है क्योंकि छोटा प्यारका पात्र होता है और बड़ा अधिकारका पात्र होता है। बड़ेपर चिन्ताफिक्र ज्यादा रहती है; छोटेपर कुछ भी भार नहीं रहता। शूद्रको भाररहित करके उसकी जीविका बतायी गयी है और प्यार भी दिया गया है। वास्तवमें देखा जाय तो जो वर्णआश्रममें जितना ऊँचा होता है; उसके लिये शास्त्रोंके अनुसार उतने ही कठिन नियम होते हैं। उन नियमोंका साङ्गोपाङ्ग पालन करनेमें कठिनता अधिक मालूम देती है। परन्तु जो वर्णआश्रममें नीचा होता है; उसका कल्याण सुगमतासे हो जाता है। इस विषयमें विष्णुपुराणमें एक कथा आती है -- एक बार बहुतसे ऋषिमुनि मिलकर श्रेष्ठताका निर्णय करनेके लिये भगवान् वेदव्यासजीके पास गये। व्यासजीने सबको आदरपूर्वक बिठाया और स्वयं गङ्गामें स्नान करने चले गये। गङ्गामें स्नान करते हुए उन्होंने कहा -- कलियुग; तुम धन्य हो स्त्रियों; तुम धन्य हो शूद्रों; तुम धन्य हो जब व्यासजी स्नान करके ऋषियोंके पास आये तो ऋषियोंने कहा -- महाराज आपने कलियुग; स्त्रियों और शूद्रोंको धन्यवाद कैसे दिया तो उन्होंने कहा कि कलियुगमें अपने धर्मका पालन करनेसे स्त्रियाँ और शूद्रोंका कल्याण जल्दी और सुगमतापूर्वक हो जाता है। यहाँ एक और बात सोचनेकी है कि जो अपने स्वार्थका काम करता है; वह समाजमें और संसारमें आदरका पात्र नहीं होता। समाजमें ही नहीं; घरमें भी जो व्यक्ति पेटू और चट्टू होता है; उसकी दूसरे निन्दा करते हैं। ब्राह्मणोंने स्वार्थदृष्टिसे अपने ही मुँहसे अपनी (ब्राह्मणोंकी) प्रशंसा; श्रेष्ठताकी बात नहीं कही है। उन्होंने,ब्राह्मणोंके लिये त्याग ही बताया है। सात्त्विक मनुष्य अपनी प्रशंसा नहीं करते; प्रत्युत दूसरोंकी प्रशंसा; दूसरोंका आदर करते हैं। तात्पर्य है कि ब्राह्मणोंने कभी अपने स्वार्थ और अभिमानकी बात नहीं कही। यदि वे स्वार्थ और अभिमानकी बात कहते तो वे इतने आदरणीय नहीं होते; संसारमें और शास्त्रोंमें आदर न पाते। वे जो आदर पाते हैं; वह त्यागसे ही पाते हैं। इस प्रकार मनुष्यको शास्त्रोंका गहरा अध्ययन करके उपर्युक्त सभी बातोंको समझना चाहिये और ऋषिमुनियोंपर; शास्त्रकारोंपर झूठा आक्षेप नहीं करना चाहिये।  
   
-ऊँचनीच वर्णोंमें प्राणियोंका जन्म मुख्यरूपसे गुणों और कर्मोंके अनुसार
-होता है -- **चातुर्वर्ण्यं मया सृष्टं गुणकर्मविभागशः** (गीता 4। 13)
-परन्तु ऋणानुबन्ध; शाप; वरदान; सङ्ग आदि किसी कारणविशेषसे भी ऊँचनीच
-वर्णोंमें जन्म हो जाता है। उन वर्णोंमें जन्म होनेपर भी वे अपने
-पूर्वस्वभावके अनुसार ही आचरण करते हैं। यही कारण है कि ऊँचे वर्णमें
-उत्पन्न होनेपर भी उनके नीच आचरण देखे जाते हैं; जैसे धुन्धुकारी आदि और
-नीच वर्णमें उत्पन्न होनेपर भी वे महापुरुष होते हैं; जैसे विदुर; कबीर;
-रैदास आदि। आज जिस समुदायमें जातिगत; कुलपरम्परागत; समाजगत और व्यक्तिगत जो
-भी शास्त्रविपरीत दोष आये हैं; उनको अपने विवेकविचार; सत्सङ्ग; स्वाध्याय
-आदिके द्वारा दूर करके अपनेमें स्वच्छता; निर्मलता; पवित्रता लानी चाहिये;
-जिससे अपने मनुष्यजन्मका ध्येय सिद्ध हो सके।  
+ऊँचनीच वर्णोंमें प्राणियोंका जन्म मुख्यरूपसे गुणों और कर्मोंके अनुसार होता है -- **चातुर्वर्ण्यं मया सृष्टं गुणकर्मविभागशः** (गीता 4। 13) परन्तु ऋणानुबन्ध; शाप; वरदान; सङ्ग आदि किसी कारणविशेषसे भी ऊँचनीच वर्णोंमें जन्म हो जाता है। उन वर्णोंमें जन्म होनेपर भी वे अपने पूर्वस्वभावके अनुसार ही आचरण करते हैं। यही कारण है कि ऊँचे वर्णमें उत्पन्न होनेपर भी उनके नीच आचरण देखे जाते हैं; जैसे धुन्धुकारी आदि और नीच वर्णमें उत्पन्न होनेपर भी वे महापुरुष होते हैं; जैसे विदुर; कबीर; रैदास आदि। आज जिस समुदायमें जातिगत; कुलपरम्परागत; समाजगत और व्यक्तिगत जो भी शास्त्रविपरीत दोष आये हैं; उनको अपने विवेकविचार; सत्सङ्ग; स्वाध्याय आदिके द्वारा दूर करके अपनेमें स्वच्छता; निर्मलता; पवित्रता लानी चाहिये; जिससे अपने मनुष्यजन्मका ध्येय सिद्ध हो सके।  
   
-***सम्बन्ध --***  स्वभावज कर्मोंका वर्णन करनेका प्रयोजन क्या है --
-इसको अब आगेके दो श्लोकोंमें बताते हैं।
+***सम्बन्ध --***  स्वभावज कर्मोंका वर्णन करनेका प्रयोजन क्या है -- इसको अब आगेके दो श्लोकोंमें बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।18.44।। प्रत्येक मनुष्य में गुणों की तारतम्यता किसी विशिष्ट अनुपात में
-होती है और इसलिए प्रत्येक मनुष्य का अपना विशिष्ट स्वभाव भी होता है। इसी
-कारण एक मनुष्य जिस कार्य विशेष को कुशलतापूर्वक कर सकता है; उसी कार्य को
-अन्य व्यक्ति उतनी कुशलता से नहीं कर पाता। रजोगुणी क्षत्रिय को सात्त्विक
-ब्राह्मण के समान ध्यानाभ्यास करना संभव नहीं होता। उसी प्रकार वैश्य और
-शूद्र भी क्षत्रिय के शूरवीरतापूर्ण कर्मों को नहीं कर पायेंगे। सामाजिक
-जीवन में सर्वोच्च प्रतिष्ठा के पद तक पहुँचने के लिए सभी मनुष्यों को
-पूर्णत एकरूप अवसर प्राप्त नहीं हो सकते। तथापि; एक सामाजिक व्यवस्था सभी
-मनुष्यों को अपनेअपने स्वभाव के अनुसार विकसित हाेने के लिए तुल्य अवसर
-प्रदान कर सकती है। इस सिद्धांत या व्यवस्था को सफल बनाने हेतु विभिन्न
-व्यक्तित्व (वर्णों) के मनुष्यों के लिए भिन्नभिन्न कर्तव्यों का विधान
-किया गया है। वैश्य वृत्ति का पुरुष कृषि; गौपालन तथा वाणिज्य के क्षेत्र
-में स्फूर्ति और प्रेरणा से कार्य करके अपने दोषों से मुक्त हो सकता है।
-दोषमुक्ति से तात्पर्य वासनाक्षय से है। वाणिज्यादि कर्मों में उसकी
-स्वाभाविक अभिरुचि होती है। उसी प्रकार अर्पण की भावना से सबकी सेवा करना
-शूद्र का स्वाभाविक कर्म है। प्रत्येक मनुष्य के आन्तरिक स्वभाव के अनुसार
-उसका वर्ण और कर्म निर्धारित किया जा सकता है। अपने स्वभाव के विपरीत कर्म
-में नियुक्त किये जाने पर मनुष्य न केवल उस कर्म क्षेत्र में दुर्व्यवस्था
-उत्पन्न करता है; वरन् अपनी स्वयं की भी हानि कर लेता है। उदाहरणार्थ यदि
-किसी क्षत्रिय से कहा जाये कि वह सेवाभाव पूर्वक पंखा झलने का कार्य करे;
-तो वह सम्भवत विनम्रता से उसे स्वीकार कर लेगा परन्तु तत्काल ही अपने
-स्वभाववश किसी दूसरे व्यक्ति को पंखा लाने की आज्ञा देगा इसी प्रकार यदि
-किसी वैश्य को मन्दिर का पुजारी बना दिया जाये; तो वह पवित्र स्थान; शीघ्र
-ही; किसी व्यापारिक केन्द्र से भी निम्न स्तर का बन जायेगा और यदि उसके
-हाथों में राजसत्ता सौंप दी जाये; तो वह अपने स्वभाव से विवश उस प्राप्त
-अधिकार द्वारा लाभदायक व्यापार करना प्रारम्भ कर देगा जनता इसे ही
-भ्रष्टाचार कहती है हम सबको आत्मनिरीक्षण के द्वारा अपना वर्ण और कर्म
-निर्धारित करना चाहिए। किसी भी उच्चवर्गीय पुरुष को निम्नवर्णीय मनुष्यों
-की ओर अनादर भाव से देखने का अधिकार नहीं है। प्रत्येक व्यक्ति यथाशक्ति
-समाज की सेवा करता है। ईश्वरार्पण की भावना से समाज की सेवा करते हुए
-प्रत्येक मनुष्य को आत्मविकास तथा पूर्णत्व प्राप्ति के लिए साधनारत रहना
-चाहिए। इसी विषय में भगवान् श्रीकृष्ण कहते हैं
+॥18.44॥ प्रत्येक मनुष्य में गुणों की तारतम्यता किसी विशिष्ट अनुपात में होती है और इसलिए प्रत्येक मनुष्य का अपना विशिष्ट स्वभाव भी होता है। इसी कारण एक मनुष्य जिस कार्य विशेष को कुशलतापूर्वक कर सकता है; उसी कार्य को अन्य व्यक्ति उतनी कुशलता से नहीं कर पाता। रजोगुणी क्षत्रिय को सात्त्विक ब्राह्मण के समान ध्यानाभ्यास करना संभव नहीं होता। उसी प्रकार वैश्य और शूद्र भी क्षत्रिय के शूरवीरतापूर्ण कर्मों को नहीं कर पायेंगे। सामाजिक जीवन में सर्वोच्च प्रतिष्ठा के पद तक पहुँचने के लिए सभी मनुष्यों को पूर्णत एकरूप अवसर प्राप्त नहीं हो सकते। तथापि; एक सामाजिक व्यवस्था सभी मनुष्यों को अपनेअपने स्वभाव के अनुसार विकसित हाेने के लिए तुल्य अवसर प्रदान कर सकती है। इस सिद्धांत या व्यवस्था को सफल बनाने हेतु विभिन्न व्यक्तित्व (वर्णों) के मनुष्यों के लिए भिन्नभिन्न कर्तव्यों का विधान किया गया है। वैश्य वृत्ति का पुरुष कृषि; गौपालन तथा वाणिज्य के क्षेत्र में स्फूर्ति और प्रेरणा से कार्य करके अपने दोषों से मुक्त हो सकता है। दोषमुक्ति से तात्पर्य वासनाक्षय से है। वाणिज्यादि कर्मों में उसकी स्वाभाविक अभिरुचि होती है। उसी प्रकार अर्पण की भावना से सबकी सेवा करना शूद्र का स्वाभाविक कर्म है। प्रत्येक मनुष्य के आन्तरिक स्वभाव के अनुसार उसका वर्ण और कर्म निर्धारित किया जा सकता है। अपने स्वभाव के विपरीत कर्म में नियुक्त किये जाने पर मनुष्य न केवल उस कर्म क्षेत्र में दुर्व्यवस्था उत्पन्न करता है; वरन् अपनी स्वयं की भी हानि कर लेता है। उदाहरणार्थ यदि किसी क्षत्रिय से कहा जाये कि वह सेवाभाव पूर्वक पंखा झलने का कार्य करे; तो वह सम्भवत विनम्रता से उसे स्वीकार कर लेगा परन्तु तत्काल ही अपने स्वभाववश किसी दूसरे व्यक्ति को पंखा लाने की आज्ञा देगा इसी प्रकार यदि किसी वैश्य को मन्दिर का पुजारी बना दिया जाये; तो वह पवित्र स्थान; शीघ्र ही; किसी व्यापारिक केन्द्र से भी निम्न स्तर का बन जायेगा और यदि उसके हाथों में राजसत्ता सौंप दी जाये; तो वह अपने स्वभाव से विवश उस प्राप्त अधिकार द्वारा लाभदायक व्यापार करना प्रारम्भ कर देगा जनता इसे ही भ्रष्टाचार कहती है हम सबको आत्मनिरीक्षण के द्वारा अपना वर्ण और कर्म निर्धारित करना चाहिए। किसी भी उच्चवर्गीय पुरुष को निम्नवर्णीय मनुष्यों की ओर अनादर भाव से देखने का अधिकार नहीं है। प्रत्येक व्यक्ति यथाशक्ति समाज की सेवा करता है। ईश्वरार्पण की भावना से समाज की सेवा करते हुए प्रत्येक मनुष्य को आत्मविकास तथा पूर्णत्व प्राप्ति के लिए साधनारत रहना चाहिए। इसी विषय में भगवान् श्रीकृष्ण कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।18.44।। कृषि, गौपालन तथा वाणिज्य - ये वैश्य के स्वाभाविक कर्म हैं, और
-शूद्र का स्वाभाविक कर्म है परिचर्या अर्थात् सेवा करना।।
+॥18.44॥ कृषि, गौपालन तथा वाणिज्य - ये वैश्य के स्वाभाविक कर्म हैं, और शूद्र का स्वाभाविक कर्म है परिचर्या अर्थात् सेवा करना॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+खेती[४], गोपालन[५] और क्रय-विक्रयरूप सत्य व्यवहार[६]—ये वैश्यके स्वाभाविक कर्म हैं तथा सब वर्णोंकी सेवा करना[७] शूद्रका भी स्वाभाविक कर्म है॥  
+सम्बन्ध—इस प्रकार चारों वर्णोंके स्वाभाविक कर्मोंका वर्णन करके अब भक्तियुक्त कर्मयोगका स्वरूप और फल बतलानेके लिये, उन कर्मोंका किस प्रकार आचरण करनेसे मनुष्य अनायास परम सिद्धिको प्राप्त कर लेता है—यह बात दो श्लोकोंमें बतलाते हैं—
+
+[४]:जमीनमें बीज बोकर गेहूँ, जौ, चने, मूँग, धान, मक्की, उड़द, हल्दी, धनियाँ आदि समस्त खाद्य पदार्थोंको, कपास और नाना प्रकारकी ओषधियोंको और इसी प्रकार देवता, मनुष्य और पशु आदिके उपयोगमें आनेवाली अन्य पवित्र वस्तुओंको न्यायानुकूल उत्पन्न करनेका नाम ‘कृषि’ यानी खेती करना है।
+
+[५]:नन्द आदि गोपोंकी भाँति गौओंको अपने घरमें रखना; उनको जंगलमें चराना, घरमें भी यथावश्यक चारा देना, जल पिलाना तथा व्याघ्र आदि हिंसक जीवोंसे उनको बचाना; उनसे दूध, दही, घृत आदि पदार्थोंको उत्पन्न करके उन पदार्थोंसे लोगोंकी आवश्यकताओंको पूर्ण करना और उसके परिवर्तनमें प्राप्त धनसे अपनी गृहस्थीके सहित उन गौओंका भलीभाँति न्यायपूर्वक निर्वाह करना ‘गौरक्ष्य’ यानी गोपालन है। पशुओंमें ‘गौ’ प्रधान है तथा मनुष्यमात्रके लिये सबसे अधिक उपकारी पशु भी ‘गौ’ ही है; इसलिये भगवान्ने यहाँ ‘पशुपालनम्’ पदका प्रयोग न करके उसके बदलेमें ‘गौरक्ष्यम्’ पदका प्रयोग किया है। अतएव यह समझना चाहिये कि मनुष्यके उपयोगी भैंस, ऊँट, घोड़े और हाथी आदि अन्यान्य पशुओंका पालन करना भी वैश्योंका कर्म है; अवश्य ही गोपालन उन सबकी अपेक्षा अधिक महत्त्वपूर्ण कर्तव्य है।
+
+[६]:मनुष्योंके और देवता, पशु, पक्षी आदि अन्य समस्त प्राणियोंके उपयोगमें आनेवाली समस्त पवित्र वस्तुओंको धर्मानुकूल खरीदना और बेचना तथा आवश्यकतानुसार उनको एक स्थानसे दूसरे स्थानमें पहुँचाकर लोगोंकी आवश्यकताओंको पूर्ण करना ‘वाणिज्य’ यानी क्रय-विक्रयरूप व्यवहार है। वाणिज्य करते समय वस्तुओंके खरीदने-बेचनेमें तौल-नाप और गिनती आदिसे कम दे देना या अधिक ले लेना; वस्तुको बदलकर या एक वस्तुमें दूसरी वस्तु मिलाकर अच्छीके बदले खराब दे देना या खराबके बदले अच्छी ले लेना; नफा, आढ़त और दलाली आदि ठहराकर उससे अधिक लेना या कम देना; इसी तरह किसी भी व्यापारमें झूठ, कपट, चोरी और जबरदस्तीका या अन्य किसी प्रकारके अन्यायका प्रयोग करके दूसरोंके स्वत्वको हड़प लेना—ये सब वाणिज्यके दोष हैं। इन सब दोषोंसे रहित जो सत्य और न्याययुक्त पवित्र वस्तुओंका खरीदना और बेचना है, वही क्रय-विक्रयरूप सत्य व्यवहार है। तुलाधारने इस व्यवहारसे ही सिद्धि प्राप्त की थी (महाभारत, शान्तिपर्व)।
+
+[७]:उपर्युक्त द्विजाति वर्णोंकी अर्थात् ब्राह्मण, क्षत्रिय और वैश्योंकी दासवृत्तिसे रहना; उनकी आज्ञाओंका पालन करना; घरमें जल भर देना, स्नान करा देना, उनके जीवन-निर्वाहके कार्योंमें सुविधा कर देना, दैनिक कार्यमें यथायोग्य सहायता करना, उनके पशुओंका पालन करना, उनकी वस्तुओंको सँभालकर रखना, कपड़े साफ करना, क्षौरकर्म करना आदि जितने भी सेवाके कार्य हैं, उन सबको करके उनको संतुष्ट रखना अथवा सबके काममें आनेवाली वस्तुओंको कारीगरीके द्वारा तैयार करके उन वस्तुओंसे उनकी सेवा करके अपनी जीविका चलाना—ये सब ‘परिचर्यात्मक’ यानी सब वर्णोंकी सेवा करनारूप कर्मके अन्तर्गत हैं।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥18.44॥ कृषि, गौ रक्षा, वाणिज्य - यह वैश्य के स्वभाव से उत्पन्न कर्म हैं । परिचर्य - यह शूद्र के स्वाभिक कर्म हैं ।
 </details>
 </details>
 

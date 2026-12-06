@@ -16,7 +16,7 @@ title = "29 समम् पश्यन्हि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/29_samam_pashyanhi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 समं पश्यन्हि सर्वत्र समवस्थितमीश्वरम्।  
 न हिनस्त्यात्मनाऽऽत्मानं ततो याति परां गतिम्॥13.29॥
@@ -33,6 +33,7 @@ title = "29 समम् पश्यन्हि"
 ॥13.28॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.29॥ उक्तम् उपपादयति -- **समं पश्यन्न्** इति श्लोकेन।  
@@ -44,6 +45,7 @@ title = "29 समम् पश्यन्हि"
 **सर्वत्र** देवादि-शरीरेषु तत्-तच्-छेषित्वेनाधारतया नियन्तृतया च **स्थितम् ईश्वरम्** आत्मानं
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'The ruler' (the self) abides in the bodies of divinities and the rest as their supporter, controller and as their Sesin (principal).
@@ -67,6 +69,7 @@ title = "29 समम् पश्यन्हि"
 देवादि-विषमाकार-वियुक्तं ज्ञानैकाकारतया **समं पश्यन्न् आत्मना** मनसा स्वम् **आत्मानं न हिनस्ति** रक्षति; संसारान् मोचयति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He who sees the self free from dissimilar shapes of divinities etc., and as being of the same form of knowledge, he does not injure himself by 'himself', namely, by his mind.
@@ -90,6 +93,7 @@ He who sees the self free from dissimilar shapes of divinities etc., and as bein
 गम्यत इति गतिः; परं गन्तव्यं यथावद् अवस्थितम् आत्मानं प्राप्नोति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, as a result of seeing the sameness of the nature of the self in every place as a knower, he attains the 'highest goal.' What is to be reached is called 'goal'. He attains the supreme, namely, the self in its pure form.
@@ -114,6 +118,7 @@ Therefore, as a result of seeing the sameness of the nature of the self in every
 देवाद्याकार-युक्ततया सर्वत्र विषमम् आत्मानं पश्यन्न् आत्मानं हिनस्ति; भव-जलधि-मध्ये प्रक्षिपति।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 On the contrary, if he should view the self as dissimilar in every place, i.e., identifies It with the bodies, then he 'injure the self, namely, hurls It into the middle of the ocean of Samsara.
@@ -130,7 +135,30 @@ On the contrary, if he should view the self as dissimilar in every place, i.e., 
 
 <details><summary>Govindacharya</summary>
 
-'He seeth, who so seeth that by matter alone are all acts enactedfootnote{Cp. Bh: Gī. III-27-28; Cp: with Tyndall's Fragments of Science, p: 495 (Longmans, 1896). "The principle of every change resides in matter........, in nature the agent works within, being the most active and mobile part of the material itself."}; seeth that likewise ātma is not actor.'
+'He sees, indeed, who sees alike in all beings the abiding lord transcendant; the undecaying amid the decaying.'[^gov_v_13_28_1]
+
+[^gov_v_13_28_1]: Vish: Pur: VI-7-58: 'Pradhānādi viśeshāntam etc.'
+
+Seeing alike = seeing or discriminatingly knowing that ātma is distinguished as the 'knower'; is separate from the diversities of (material) forms such as deva and the rest, and that in whatever bodies it may happen to dwell, it is, with reference to those bodies and senses and minds thereof, the lord transcending (= parameśvara); in other words seeing the ātma-nature to be the same in every compound of soul-matter existence, by the common attribute of consciousness.
+
+Also discriminatingly seeing that whilst bodies etc., decay, the principle of ātma does not decay, because of its inherent imperishable nature.
+
+For him who distinguishes ātma thus, it is well enough; but he who takes it as a variable thing varying like the forms, deva etc., and therefore subject to birth and destruction, will ever remain in bondage (saṁsāra).
+
+Īṣvara=lord=ātma=soul, which resides everywhere in the bodies of deva and the rest, as their sovereign (ṣeshi), their prop (ādhāra) and ruler (niyantṛi); and which is free from the corporeal differences brought on by being a deva etc.,
+
+Seeing alike=seeing that the soul wherever it do abide, is, by its, essential character of intelligence (jñāna or consciousness), the same.
+
+By thus comprehending ātma-nature, one harms not that nature by his mind (i., e., by thinking otherwise than as stated). Harms not=saves=deliverance (or redemption from saṁsāra. (i. e., the soul is saved by understanding its nature aright).
+
+And then, by such knowledge,—viz : by comprehending ātma as the 'knower' and of uniform nature wherever it do dwell—one reaches the supreme goal ; i. e., one realizes the highest ambition, by obtaining ātma-vision, in its true light. But if he should view ātma as different in the differentiating light which the diverse bodily forms, deva etc., present, he injures it i. e., he hurls it into the midst of the ocean of saṁsāra.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A person who can see the Self as the ruler, residing in the same way in all the bodies in all places, that person will not do anything to injure the Self by the Self (mind). Thereby, that person will attain the highest goal (of attaining the nature of the Self).
+
+(the Self, who is the Master of the Body, abiding in all bodies alike means, the Self is the same in all the bodies of gods, humans, animals and plants, the same form of Knowledge - Jnaana, and attains the supreme goal. If the person sees the Self as different in respect to the bodies as gods, humans etc.., that person will fall back again and again into this Samsaara and keeps transmigrating from one body to another).
 </details>
 </details>
 
@@ -142,201 +170,251 @@ On the contrary, if he should view the self as dissimilar in every place, i.e., 
 <details><summary>शङ्करः</summary>
 
 ॥13.29॥ --,**समं पश्यन्** उपलभमानः **हि** यस्मात् **सर्वत्र** सर्व-भूतेषु **समवस्थितं** तुल्यतया अवस्थितम् **ईश्वरम्,अतीतानन्तर-श्लोकोक्त-लक्षणम् इत्यर्थः।  
-समं पश्यन् किम्** न हिनस्ति **हिंसां न करोति** आत्मना **स्वेनैव स्वमा**त्मानम्**।** ततः **तद् अहिंसनात्** याति परां **प्रकृष्टां** गतिं **मोक्षाख्याम्**॥  
-ननु नैव कश्चित् प्राणी स्वयं स्वम् आत्मानं हिनस्ति।  
-कथम् उच्यते अप्राप्तम् न हिनस्ति इति यथा न पृथिव्यामग्निश्चेतव्यो नान्तरिक्षे इत्यादि।  
-नैष दोषः; अज्ञानाम् आत्म-तिरस्करणोपपत्तेः।  
-सर्वो हि अज्ञः अत्यन्त-प्रसिद्धं साक्षात् अपरोक्षात् आत्मानं तिरस्कृत्य अनात्मानम् आत्मत्वेन परिगृह्य;  
-तम् अपि धर्माधर्मौ कृत्वा उपात्तम् आत्मानं हत्वा  
-अन्यम् आत्मानम् उपादत्ते नवं तं चैवं हत्वा  
-अन्यम् एवं तम् अपि हत्वा अन्यम् इत्य्-एवम् उपात्तम् उपात्तम् आत्मानं हन्ति; इति आत्महा सर्वः अज्ञः।  
-यस् तु परमार्थात्मा; असावपि सर्वदा अविद्यया हत इव; विद्यमान-फलाभावात्; इति सर्वे आत्म-हनः एव अविद्वांसः।  
-यस् तु इतरः यथोक्तात्मदर्शी; सः उभयथापि आत्मना आत्मानं न हिनस्ति न हन्ति।  
-ततः याति परां गतिम् यथोक्तं फलं तस्य भवति इत्य् अर्थः॥  
-सर्व-भूतस्थम् ईश्वरं समं पश्यन् न हिनस्ति आत्मना आत्मानम् इति उक्तम्।  
-तत् अनुपपन्नं स्व-गुण-कर्म-वैलक्षण्य-भेद-भिन्नेषु आत्मसु; इत्य् एतत् आशङ्क्य आह --,
-</details>
+समं पश्यन् किम्** न हिनस्ति **हिंसां न करोति** आत्मना **स्वेनैव स्वमा**त्मानम्**।**
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.29॥ --,**समं पश्यन्** उपलभमानः **हि** यस्मात् **सर्वत्र** सर्वभूतेषु **समवस्थितं** तुल्यतया अवस्थितम् **ईश्वरम्,अतीतानन्तरश्लोकोक्तलक्षणमित्यर्थः। समं पश्यन् किम्** न हिनस्ति **हिंसां न करोति** आत्मना **स्वेनैव स्वमा**त्मानम्**।** ततः **तदहिंसनात्** याति परां **प्रकृष्टां** गतिं **मोक्षाख्याम्**॥ ननु नैव कश्चित् प्राणी स्वयं स्वम् आत्मानं हिनस्ति। कथम् उच्यते अप्राप्तम् न हिनस्ति इति यथा न पृथिव्यामग्निश्चेतव्यो नान्तरिक्षे इत्यादि। नैष दोषः; अज्ञानाम् आत्मतिरस्करणोपपत्तेः। सर्वो हि अज्ञः अत्यन्तप्रसिद्धं साक्षात् अपरोक्षात् आत्मानं तिरस्कृत्य अनात्मानम् आत्मत्वेन परिगृह्य; तमपि धर्माधर्मौ कृत्वा उपात्तम् आत्मानं हत्वा अन्यम् आत्मानम् उपादत्ते नवं तं चैवं हत्वा अन्यमेवं तमपि हत्वा अन्यम् इत्येवम् उपात्तमुपात्तम् आत्मानं हन्ति; इति आत्महा सर्वः अज्ञः। यस्तु परमार्थात्मा; असावपि सर्वदा अविद्यया हत इव; विद्यमानफलाभावात्; इति सर्वे आत्महनः एव अविद्वांसः। यस्तु इतरः यथोक्तात्मदर्शी; सः उभयथापि आत्मना आत्मानं न हिनस्ति न हन्ति। ततः याति परां गतिम् यथोक्तं फलं तस्य भवति इत्यर्थः॥ सर्वभूतस्थम् ईश्वरं समं पश्यन् न हिनस्ति आत्मना आत्मानम् इति उक्तम्। तत् अनुपपन्नं स्वगुणकर्मवैलक्षण्यभेदभिन्नेषु आत्मसु; इत्येतत् आशङ्क्य आह --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.29 Hi, since; pasyan, by seeing, by realizing; samam, eally; isvaram,
-God, i.e., (by realizing Him) as described in the immediately preceding
-verse; who is samavasthitam, present alike; sarvatra, everywhere, in all
-beings;-what follows from seeing eally;-he na, does not; hinasti,
-injure; his own atmanam, Self; atmana, by the Self, by his own Self;
-tatah, therefore, as a result of that non-injuring; yati, he attains;
-the param, supreme; gatim, Goal, called Liberation. Objection: Is it not
-that no creature whatsoever injures himself by himself; Why do you refer
-to an irrelevant thing by saying, 'He does not injure৷৷.,which is like
-saying, 'Fire should neither be lit on the earth nor in the sky,' etc.;
-Reply: This defect does not arise, because it is logical with reference
-to an unenlightened person's ignoring the Self. For, all unillumined
-people ignore the very wellknown Self which is manifest and directly
-perceptible, and regard the non-Self as the Self. By performing
-righteous and unrighteous acts they destroy even that self which has
-been accepted, and adopt another new self. And destroying even that,
-they take up another. Similarly, destroying even that, they adopt
-another. In this way they destroy the self that had been accepted
-successively. Thus, all unillumined persons are destroyers of the Self.
-But that which is the Self in reality, even that remains as though
-destroyed for ever by ignorance, because of the absence of any benefit
-from Its presence. So, all unenlightened persons are, verily, destroyers
-of the Self. On the contrary, the other person who has realized the Self
-as described does not injure in either way \[i.e. either through
-superimposition or through non-super-imposition.\] the Self by his own
-Self. Therefore he attains the supreme Goal, i.e., the result stated
-above comes to him. Lest it be doubted that what was said in, 'seeing
-eally God who is present in all beings, he does not injure the Self by
-the Self, is improper with regard to the selves which are diverse
-according to the differences created by the variety in their own alities
-and actions, the Lord says:
+13.29 Hi, since; pasyan, by seeing, by realizing; samam, eally; isvaram, God, i.e., (by realizing Him) as described in the immediately preceding verse; who is samavasthitam, present alike; sarvatra, everywhere, in all beings;-what follows from seeing eally;-he na, does not; hinasti, injure; his own atmanam, Self; atmana, by the Self, by his own Self; tatah, therefore, as a result of that non-injuring; yati, he attains; the param, supreme; gatim, Goal, called Liberation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.29॥ उपर्युक्त यथार्थ ज्ञानका फल बतलाकर उसकी स्तुति करनी चाहिये।
-इसलिये यह श्लोक आरम्भ किया जाता है --, क्योंकि सर्वत्र -- सब भूतोंमें
-समभावसे स्थित हुए ईश्वरको अर्थात् ऊपरके श्लोकमें जिसके लक्षण बतलाये गये
-हैं; उस ( परमेश्वर ) को सर्वत्र समान भावसे देखनेवाला पुरुष स्वयं -- अपने
-आप अपनी हिंसा नहीं करता; इसलिये अर्थात् अपनी हिंसा न करनेके कारण वह
-मोक्षरूप परम उत्तम गतिको प्राप्त होता है। पू₀ -- कोई भी प्राणी स्वयं
-अपनी हिंसा नहीं करता फिर यह अप्राप्तका निषेध क्यों किया जाता है कि वह
-अपनी हिंसा नहीं करता जैसे कोई कहे कि पृथ्वीपर और अन्तरिक्षमें अग्नि नहीं
-जलानी चाहिये। उ₀ -- यह दोष नहीं है क्योंकि अज्ञानियोंसे स्वयं अपना
-तिरस्कार करना बन सकता है। सभी अज्ञानी अत्यन्त प्रसिद्ध साक्षात् --
-प्रत्यक्ष आत्माका तिरस्कार करके अनात्मा शरीरादिको आत्मा मानकर; फिर धर्म
-और अधर्मका आचरण कर; उस प्राप्त किये हुए ( शरीररूप ) आत्माका नाश करके
-दूसरे नये ( शरीररूप ) आत्माको प्राप्त करते हैं। फिर उसका भी इसी प्रकार
-नाश करके अन्यको और उसका भी वैसे ही नाश करके ( पुनः ) अन्यको पाते रहते
-हैं। इस प्रकार बारंबार शरीररूप आत्माको प्राप्त करके उसकी हिंसा करते जाते
-हैं; अतः सभी अज्ञानी आत्महत्यारे हैं। जो वास्तवमें आत्मा है वह भी
-अविद्याद्वारा ( अज्ञात होनेके कारण ) सदा मारा हुआसा ही रहता है क्योंकि
-उनके लिये उसका विद्यमान फल भी नहीं होता। सुतरां अभी अविद्वान् आत्माकी
-हिंसा करनेवाले ही हैं। परंतु जो इनसे अन्य उपर्युक्त आत्मस्वरूपको
-जाननेवाला है; वह दोनों प्रकारसे ही अपनेद्वारा अपना नाश नहीं करता है।
-इसलिये वह परमगति प्राप्त कर लेता है अर्थात् उसे पहले बताया हुआ ( परम
-गतिरूप ) फल प्राप्त होता है।
+॥13.29॥ उपर्युक्त यथार्थ ज्ञानका फल बतलाकर उसकी स्तुति करनी चाहिये। इसलिये यह श्लोक आरम्भ किया जाता है --, क्योंकि सर्वत्र -- सब भूतोंमें समभावसे स्थित हुए ईश्वरको अर्थात् ऊपरके श्लोकमें जिसके लक्षण बतलाये गये हैं; उस ( परमेश्वर ) को सर्वत्र समान भावसे देखनेवाला पुरुष स्वयं -- अपने आप अपनी हिंसा नहीं करता; इसलिये अर्थात् अपनी हिंसा न करनेके कारण वह मोक्षरूप परम उत्तम गतिको प्राप्त होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.28॥ प्रकृत-सम्यग्-ज्ञानेन किम् इत्य् अपेक्षायां तत्-फलोक्त्या तस्यैव
-स्तुत्या तद्धेतौ पुरुषं प्रवर्तयितुं श्लोकान्तरमित्याह --
-**यथोक्तस्येति।** यस्माद् इत्यस्य ततः-शब्देन संबन्धः।  
-सर्व-भूतेषु
-तुल्यतयावस्थितं पूर्वोक्त-लक्षणम् ईश्वरं निर्विशेषं पश्यन्नात्मानम् आत्मना
-यस्मान्न हिनस्ति ततस्तस्मान् मोक्षाख्यां परां गतिं यातीति योजना।  
-तत्र
-पाद-त्रयेण ज्ञानाद् अज्ञान-ध्वस्त्या ध्वस्तिरनर्थस्योक्ता।
-अज्ञान-मिथ्या-ज्ञानयोरावरणयोर् नाशे  
-सर्वोत्कृष्टां,गतिं परम-पुरुषार्थं
-परम् आनन्दम् अनुभवति विद्वान् इति चतुर्थ-पादार्थः।  
-न हि नस्त्यात्मनात्मानम् इति
-यथाश्रुतम् आदाय चोदयति -- **नन्व् इति।** न पृथिव्याम् इति प्राप्ति-द्वारा
-निषेधवन्नान्तरिक्षे न दिवीति प्राप्त्यभावाच्चायं निषेधो मुख्यो नेष्यते
-तथेहापि प्राप्तिं विना निषेधो न युक्तिमान् इत्याह -- **यथेति।**
-अज्ञानामात्मनैवात्म-हिंसा-संभवाद् विदुषां तद्भावोक्तिर्युक्तेति समाधत्ते --
-**नैष दोष इति।** संग्रह-वाक्यं विवृणोति -- **सर्वो हीति।** अनात्म-शब्दो
-देहादि-विषयः।  
-अविदुषामारोपितात्म-हन्तृत्वं निगमयति -- **इत्य् आत्म-हेति।**
-तथापि पारमार्थिकस्यात्मनो हननाभावान्न तेषां
-सर्वेषाम् आत्महन्तृत्वमित्याशङ्क्याह -- **यस्त्विति।** उक्त-रीत्या
-सर्वेषामविदुषाम् आत्म-हन्तृत्वं सिद्धमित्युपसंहरति -- **सर्व इति।**
-आत्मनैवात्म-हननम् अविदुषां दृष्टं तद् इह विद्वद् विषये शक्यं निषेद्धुमित्याह --
-**यस्त्वितर इति।** उभयथापीति।  
-आरोपानारोपाभ्यामित्यर्थः।
-ज्ञानाद् अनर्थ-भ्रम-भ्रंशे पूर्वोक्त-परम् आनन्द-प्राप्त्या परितृप्तत्वं
-युक्तमित्याह -- **तत इति।**
+॥13.28॥ प्रकृत-सम्यग्-ज्ञानेन किम् इत्य् अपेक्षायां तत्-फलोक्त्या तस्यैव स्तुत्या तद्धेतौ पुरुषं प्रवर्तयितुं श्लोकान्तरमित्याह -- **यथोक्तस्येति।** यस्माद् इत्यस्य ततः-शब्देन संबन्धः। सर्व-भूतेषु तुल्यतयावस्थितं पूर्वोक्त-लक्षणम् ईश्वरं निर्विशेषं पश्यन्नात्मानम् आत्मना यस्मान्न हिनस्ति ततस्तस्मान् मोक्षाख्यां परां गतिं यातीति योजना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लाप् पिराणिगळिडत्तु समबावऩैयिल् इरुक्किऩ्ऱ ईस्वरऩै अदावदु मुन्दिय स्लोगत्तिल् कूऱिय लक्षणङ्गळुडैयवऩै सममाग काण्बवऩ् तऩ्ऩैत् ताऩे हिंसिप्प तिल्लै ऎऩ्बदु पॊरुळ्। सममागप् पार्प्पवऩ् तऩ्ऩैत् ताऩे हिंसिप्पदिल्लै। एऩ् ऎऩिल् ऒरुवऩुम् तऩ्ऩैत् ताऩे हिम् सिप्पदिल्लै। अदऩाल् अहिंसै उडैयवऩ् मेलाऩ कदियै अदावदु मोक्षत्तै अडैगिऱाऩ्।
+
+</details>
+
+</details>
+
+ततः **तद् अहिंसनात्** याति परां **प्रकृष्टां** गतिं **मोक्षाख्याम्**॥   
+ननु नैव कश्चित् प्राणी स्वयं स्वम् आत्मानं हिनस्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू॰ -- कोई भी प्राणी स्वयं अपनी हिंसा नहीं करता फिर यह अप्राप्तका निषेध क्यों किया जाता है कि वह अपनी हिंसा नहीं करता जैसे कोई कहे कि पृथ्वीपर और अन्तरिक्षमें अग्नि नहीं जलानी चाहिये।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अप्पडियाऩाल् ऒरुबिराणियुम् तऩ्ऩैत् ताऩे हिंसै सॆय्वदिल्लै। इव्वाऱु इरुक्कुम्बॊऴुदु नडैबॆऱमुडिया तदै इव्वाऱु निषेदिक्कमुडियुम्। (तळ्ळमुडियुम्). ऎव्वाऱु पिरु तिवियिलुम्, आगायत्तिलुम् यागगुण्डत्तै अमैक्क मुडियादु ऎऩ्ऱु कूऱि इरुप्पदाल्। इदऩ् करुत्तु ऎऩ्ऩवॆऩिल् पिरुदिवि यिल् अक्ऩिगुण्डम् अमैक्कक्कूडादु ऎऩ्ऱु कूऱुदल् पॊरुत्त मागादु। एऩ् ऎऩिल् अक्ऩिगुण्डम् पिरुदिवियिल् अल्लामल् ऎङ्गु अमैक्क मुडियुम्। आऩाल् आगायत्तिल् अक्ऩिगुण्डम् अमैत्तलै निषेदित्तल् ऎऩ्बदु सॊल् मात्तिरमे अऩ्ऱि उण्मैयिल् अक्ऩि कुण्डत्तै आगायत्तिल् अमैत्तल् ऎऩ् पदु नडक्काद, नडक्कमुडियाद कारियम्। आगैयाल् आगायत्तिल् कुण्डम् अमैत्तलै निषेदम् सॆय्दल् सॊल् मात्तिरमे आवदु पोल् तऩ्ऩैत् ताऩे हिंसै सॆय्वदिल्लै ऎऩ्बदु सॊल् मात्तिरमेयागुम्।
+
+</details>
+
+</details>
+
+  
+कथम् उच्यते अप्राप्तम् न हिनस्ति इति यथा न पृथिव्यामग्निश्चेतव्यो नान्तरिक्षे इत्यादि।   
+नैष दोषः; अज्ञानाम् आत्म-तिरस्करणोपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Is it not that no creature whatsoever injures himself by himself; Why do you refer to an irrelevant thing by saying, 'He does not injure…,which is like saying, 'Fire should neither be lit on the earth nor in the sky,' etc.; Reply: This defect does not arise, because it is logical with reference to an unenlightened person's ignoring the Self.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र पाद-त्रयेण ज्ञानाद् अज्ञान-ध्वस्त्या ध्वस्तिरनर्थस्योक्ता। अज्ञान-मिथ्या-ज्ञानयोरावरणयोर् नाशे  
+सर्वोत्कृष्टां,गतिं परम-पुरुषार्थं परम् आनन्दम् अनुभवति विद्वान् इति चतुर्थ-पादार्थः। न हि नस्त्यात्मनात्मानम् इति यथाश्रुतम् आदाय चोदयति -- **नन्व् इति।** न पृथिव्याम् इति प्राप्ति-द्वारा निषेधवन्नान्तरिक्षे न दिवीति प्राप्त्यभावाच्चायं निषेधो मुख्यो नेष्यते तथेहापि प्राप्तिं विना निषेधो न युक्तिमान् इत्याह -- **यथेति।** अज्ञानामात्मनैवात्म-हिंसा-संभवाद् विदुषां तद्भावोक्तिर्युक्तेति समाधत्ते -- **नैष दोष इति।**
+
+</details>
+
+</details>
+
+  
+सर्वो हि अज्ञः अत्यन्त-प्रसिद्धं साक्षात् अपरोक्षात् आत्मानं तिरस्कृत्य अनात्मानम् आत्मत्वेन परिगृह्य;  
+तम् अपि धर्माधर्मौ कृत्वा उपात्तम् आत्मानं हत्वा  
+अन्यम् आत्मानम् उपादत्ते नवं तं चैवं हत्वा  
+अन्यम् एवं तम् अपि हत्वा अन्यम् इत्य्-एवम् उपात्तम् उपात्तम् आत्मानं हन्ति; इति आत्महा सर्वः अज्ञः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For, all unillumined people ignore the very wellknown Self which is manifest and directly perceptible, and regard the non-Self as the Self. By performing righteous and unrighteous acts they destroy even that self which has been accepted, and adopt another new self. And destroying even that, they take up another. Similarly, destroying even that, they adopt another. In this way they destroy the self that had been accepted successively. Thus, all unillumined persons are destroyers of the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ॰ -- यह दोष नहीं है क्योंकि अज्ञानियोंसे स्वयं अपना तिरस्कार करना बन सकता है। सभी अज्ञानी अत्यन्त प्रसिद्ध साक्षात् -- प्रत्यक्ष आत्माका तिरस्कार करके अनात्मा शरीरादिको आत्मा मानकर; फिर धर्म और अधर्मका आचरण कर; उस प्राप्त किये हुए ( शरीररूप ) आत्माका नाश करके दूसरे नये ( शरीररूप ) आत्माको प्राप्त करते हैं। फिर उसका भी इसी प्रकार नाश करके अन्यको और उसका भी वैसे ही नाश करके ( पुनः ) अन्यको पाते रहते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संग्रह-वाक्यं विवृणोति -- **सर्वो हीति।** अनात्म-शब्दो देहादि-विषयः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अक्ञाऩिगळ् तऩ् आत्मावैत् तिरस्करित्तल् (अलट्चियम्) सॆय्दल् कूडुमादलाल् इदु तोषमल्ल। एऩ् ऎऩिल् ऎल्ला अक्ञाऩिगळुम् मिगवुम् पिरसित्तमागवुम्, साक्षात्तागवुम्, अब रोक्षमागवुम् इरुक्कुम् आत्मावै विट्टु विट्टु अनात्मावै आत्माबोल् एऱ्ऱुक्कॊण्डु पुण्य पाबङ्गळै सॆय्दु अदऩाल् अडैन्द आत्मावै (सरीरत्तै)क् कॊऩ्ऱु, मऱ्ऱॊरु पुदिय सरीरत्तै अडैगिऱार्गळ्। अव्वाऱे अन्द सरीरत्तैक् कॊऩ्ऱु मऱ्ऱॊरु सरीरत्तै ऎडुक्किऱाऩ्। अदैयुम् कॊऩ्ऱु इऩ्ऩॊरु सरीरत्तै ऎडुक्किऱाऩ्। इव्वाऱु अडैन्द, अडैन्द सरीरत्तै ऎडुक्किऱाऩ् ऎऩ्बदाल् अवऩ् आत्महत्ति सॆय्दवऩ् आगिऱाऩ्। अवऩे अक्ञाऩि।
+
+</details>
+
+</details>
+
+  
+यस् तु परमार्थात्मा; असावपि सर्वदा अविद्यया हत इव; विद्यमान-फलाभावात्; इति सर्वे आत्म-हनः एव अविद्वांसः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But that which is the Self in reality, even that remains as though destroyed for ever by ignorance, because of the absence of any benefit from Its presence. So, all unenlightened persons are, verily, destroyers of the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार बारंबार शरीररूप आत्माको प्राप्त करके उसकी हिंसा करते जाते हैं; अतः सभी अज्ञानी आत्महत्यारे हैं। जो वास्तवमें आत्मा है वह भी अविद्याद्वारा ( अज्ञात होनेके कारण ) सदा मारा हुआसा ही रहता है क्योंकि उनके लिये उसका विद्यमान फल भी नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अविदुषामारोपितात्म-हन्तृत्वं निगमयति -- **इत्य् आत्म-हेति।** तथापि पारमार्थिकस्यात्मनो हननाभावान्न तेषां सर्वेषाम् आत्महन्तृत्वमित्याशङ्क्याह -- **यस्त्विति।** उक्त-रीत्या सर्वेषामविदुषाम् आत्म-हन्तृत्वं सिद्धमित्युपसंहरति -- **सर्व इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द उण्मैयाऩ आत्मावाग इरुन्दालुम्, अवित्यैयिऩाल् ऎप्पॊऴुदुम् कॊल्लप्प्पट्टदु पोल् इरुक्किऩ्ऱदु। एऩ् ऎऩिल् अवऩुक्कु उळ्ळ पलऩुम् इल्लामैयिऩाल् आग अवित्वाऩ्गळ् ऎव्वगैयालुम् आत्महऩऩर्गळे। (आत्मा वैक् कॊऩ्ऱवर्गळ्)
+
+</details>
+
+</details>
+
+  
+यस् तु इतरः यथोक्तात्मदर्शी; सः उभयथापि आत्मना आत्मानं न हिनस्ति न हन्ति।   
+ततः याति परां गतिम् यथोक्तं फलं तस्य भवति इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+On the contrary, the other person who has realized the Self as described does not injure in either way \[i.e. either through superimposition or through non-super-imposition.\] the Self by his own Self. Therefore he attains the supreme Goal, i.e., the result stated above comes to him.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां अभी अविद्वान् आत्माकी हिंसा करनेवाले ही हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मनैवात्म-हननम् अविदुषां दृष्टं तद् इह विद्वद् विषये शक्यं निषेद्धुमित्याह -- **यस्त्वितर इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् मुऩ्बु कूऱियवाऱु आत्मावै काण्गिऩ्ऱमऱ्ऱवऩ् ऎवऩो अवऩ् इव्विरुविदमागवुम् तऩ्ऩैत्ताऩे कॊल्व तिल्लै। आगैयाल् अवऩ् मेलाऩ कदियै अडैगिऱाऩ्। कूऱप्पट्ट पलऩुम् अवऩुक्कु उण्डागिऱदु ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+सर्व-भूतस्थम् ईश्वरं समं पश्यन् न हिनस्ति आत्मना आत्मानम् इति उक्तम्।   
+तत् अनुपपन्नं स्व-गुण-कर्म-वैलक्षण्य-भेद-भिन्नेषु आत्मसु; इत्य् एतत् आशङ्क्य आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Lest it be doubted that what was said in, 'seeing eally God who is present in all beings, he does not injure the Self by the Self, is improper with regard to the selves which are diverse according to the differences created by the variety in their own alities and actions, the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जो इनसे अन्य उपर्युक्त आत्मस्वरूपको जाननेवाला है; वह दोनों प्रकारसे ही अपनेद्वारा अपना नाश नहीं करता है। इसलिये वह परमगति प्राप्त कर लेता है अर्थात् उसे पहले बताया हुआ ( परम गतिरूप ) फल प्राप्त होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उभयथापीति। आरोपानारोपाभ्यामित्यर्थः। ज्ञानाद् अनर्थ-भ्रम-भ्रंशे पूर्वोक्त-परम् आनन्द-प्राप्त्या परितृप्तत्वं युक्तमित्याह -- **तत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लाप् पिराणिगळिऩ् उळ्ळुम् सममाग ईस्वरऩैप् पार्प् पवऩ् तऩ्ऩैत्ताऩे हिंसिप्पदिल्लै ऎऩ्ऱु कूऱप्पट्टदु कुणम्, कर्मम् इवैगळिऩ् पेदङ्गळाल् अनेग आत्माक्कळ् इरुक्किऱदु ऎऩ्ऱु आगिविडुम् ऎऩ्बदाल् अदु पॊरुन्दादु ऎऩ्ऱु सङ्गै सॆय्दु कूऱुगिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.29॥ दर्शन-फलम् आह -- **समम् इति।** स्वदेहे इव सर्वत्र देह-मात्रे
-समवस्थितं सम्यग्-अवस्थितमीश्वरं समं समतया पश्यन् हि यतः स सर्वाभेददर्शी
-आत्मना देहादिना आत्मानं ईश्वरं न हिनस्ति  
-नाना-योनि-संकटेषु पातनेन न पीडयति
-किंतु ततः परां गतिं मोक्षं याति।  
-यद् वा
-ऐकात्म्य-दर्शित्वात् स्वात्मानमिवान्यम् अपि न हिनस्ति।  
-सर्वत्र दयालुर् भवतीति
-भावः।  
+॥13.29॥ दर्शन-फलम् आह -- **समम् इति।** स्वदेहे इव सर्वत्र देह-मात्रे समवस्थितं सम्यग्-अवस्थितमीश्वरं समं समतया पश्यन् हि यतः स सर्वाभेददर्शी आत्मना देहादिना आत्मानं ईश्वरं न हिनस्ति  
+नाना-योनि-संकटेषु पातनेन न पीडयति किंतु ततः परां गतिं मोक्षं याति।  
+यद् वा ऐकात्म्य-दर्शित्वात् स्वात्मानमिवान्यम् अपि न हिनस्ति।  
+सर्वत्र दयालुर् भवतीति भावः।  
 ततश् च परां गतिं याति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥13.29॥ श्रोतृ-प्ररोचनाय यथोक्तं सभ्यग्-दर्शनं फल-वचनेन स्तौति -- समम् इति।
-सर्वत्र समं तुल्यतया वस्तितं ईश्वरम् उक्त-लक्षणं समं पश्यन् उपलभमानः।  
-हि
-यस्माद् आत्मना स्वेनैव स्वात्मानं न हि नस्तिहिंसां न करोति ततस् तस्मात् परां
-प्रकृष्टां मोक्षाख्यां गतिं याति प्राप्नोति।  
+॥13.29॥ श्रोतृ-प्ररोचनाय यथोक्तं सभ्यग्-दर्शनं फल-वचनेन स्तौति -- समम् इति। सर्वत्र समं तुल्यतया वस्तितं ईश्वरम् उक्त-लक्षणं समं पश्यन् उपलभमानः।  
+हि यस्माद् आत्मना स्वेनैव स्वात्मानं न हि नस्तिहिंसां न करोति ततस् तस्मात् परां प्रकृष्टां मोक्षाख्यां गतिं याति प्राप्नोति।  
 मुच्यत इत्य् अर्थः।  
-अयम् अर्थः --
-सर्वो ह्यज्ञो ऽत्यन्त-प्रसिद्धं साक्षाद् अपरोक्षमप्यात्मानं
-तिरस्कृत्यानात्मानमात्मत्वेन परिगृह्य तम् अपि धर्माधर्मौ
-कृत्वोपात्तमात्मानं हत्वा ऽन्यमात्मानमुपादत्ते तम् अपि
-हत्वा ऽन्यमित्येवम् उपात्तम् उपात्तम्  
+अयम् अर्थः -- सर्वो ह्यज्ञो ऽत्यन्त-प्रसिद्धं साक्षाद् अपरोक्षमप्यात्मानं तिरस्कृत्यानात्मानमात्मत्वेन परिगृह्य तम् अपि धर्माधर्मौ कृत्वोपात्तमात्मानं हत्वा ऽन्यमात्मानमुपादत्ते तम् अपि हत्वा ऽन्यमित्येवम् उपात्तम् उपात्तम्  
 आत्मानं हन्तीत्यात्महा उत्यते।  
-असूर्या नाम
-ते लोका अन्धेन तमसावृताः।  
-तांस्ते प्रत्याभिगच्छन्ति ये केचात्महनो
-जनाः।  
+असूर्या नाम ते लोका अन्धेन तमसावृताः।  
+तांस्ते प्रत्याभिगच्छन्ति ये केचात्महनो जनाः।  
 अन्यथा सन्तम् आत्मानं योऽन्यथा प्रतिपद्यते।  
-किं तेन न कृतं पापं
-चोरेणात्मापहारिणा इत्यादि श्रुति-स्मृतिभ्यां
-परमार्थात्माप्यविद्वद्भिर् अविद्यया हत इव।  
-अतः सर्वेऽप्यविद्वांस आत्म-हन
-एवोच्यन्ते।  
-यस्त्वितरो यथोक्तात्मदर्शी स उभयथाप्य् आत्मना आत्मानं न
-हिनस्ति ततो याति परां गतिम्।  
-एतेन कश्चिद् अपि प्राणी स्वयं स्वम् आत्मानं नैव
-हि नस्तीत्यतो प्राप्तं हननं किम् इति प्रतिषिध्यत इति शङ्का प्रत्युक्ता।
-आत्म-शब्दस्य स्वस्मिन्मुख्यत्वाद् उक्तार्थे स्वरसाधिक्याच्चात्मना
-देहादिनात्मानं।  
-यद् वा ऐक्यात्म-दर्शित्वात् स्वात्मानमिवान्यमप्यात्मानं न
-हिनस्ति सर्वत्र दयालुर्भवतीति व्याख्यानम् आचार्यैर् न प्रदर्शितम्।
+किं तेन न कृतं पापं चोरेणात्मापहारिणा इत्यादि श्रुति-स्मृतिभ्यां परमार्थात्माप्यविद्वद्भिर् अविद्यया हत इव।  
+अतः सर्वेऽप्यविद्वांस आत्म-हन एवोच्यन्ते।  
+यस्त्वितरो यथोक्तात्मदर्शी स उभयथाप्य् आत्मना आत्मानं न हिनस्ति ततो याति परां गतिम्।  
+एतेन कश्चिद् अपि प्राणी स्वयं स्वम् आत्मानं नैव हि नस्तीत्यतो प्राप्तं हननं किम् इति प्रतिषिध्यत इति शङ्का प्रत्युक्ता। आत्म-शब्दस्य स्वस्मिन्मुख्यत्वाद् उक्तार्थे स्वरसाधिक्याच्चात्मना देहादिनात्मानं।  
+यद् वा ऐक्यात्म-दर्शित्वात् स्वात्मानमिवान्यमप्यात्मानं न हिनस्ति सर्वत्र दयालुर्भवतीति व्याख्यानम् आचार्यैर् न प्रदर्शितम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.29॥ तद् एतद् आत्म-दर्शनं फलेन प्रस्तौति रुच्युत्पत्तये -- समं
-पश्यन्निति।  
-समवस्थितं जन्मादि-विनाशान्तर्भाव-विकार-शून्यतया
-सम्यक्तयावस्थितम् इति त्वविनाशित्व-लाभः।  
+॥13.29॥ तद् एतद् आत्म-दर्शनं फलेन प्रस्तौति रुच्युत्पत्तये -- समं पश्यन्निति।  
+समवस्थितं जन्मादि-विनाशान्तर्भाव-विकार-शून्यतया सम्यक्तयावस्थितम् इति त्वविनाशित्व-लाभः।  
 अन्यत् प्राग्-व्याख्यातं।  
-एवं
-पूर्वोक्त-विशेषणम् आत्मानं पश्यन् अयम् अहम् अस्मीति शास्त्र-दृष्ट्या
-साक्षात्कुर्वन् न हिनस्त्य्-आत्मनात्मानम्।  
-सर्वो ह्यज्ञः
-परमार्थ-सन्तम् एकमकर्त्र् अभोक्तृ-परम् आनन्द-रूपम् आत्मानम् अविद्यया सति भात्य् अपि
-वस्तुनि नास्ति नभातीति प्रतीति-जनन-समर्थतया स्वयम् एव तिरस्कुर्वन्न-सन्तम् इव
-करोतीति हि नस्त्येव।  
-तं तथा ऽविद्ययात्मत्वेन परिगृहीतं
-देहेन्द्रिय-संघातम् आत्मानं पुरातनं हत्वा  
-नवम् आदत्ते कर्म-वशाद् इति हि नस्त्येव
-तम्।  
-अत उभयथाप्य् आत्महैव सर्वो ऽप्यज्ञः यम् अधिकृत्येयं शकुन्तलावचन-रूपा
-स्मृतिःयो ऽन्यथासन्तम् आत्मानम् अन्यथा प्रतिपद्यते।  
-किं तेन न कृतं पापं
-चौरेणात्मापहारिणा।  
+एवं पूर्वोक्त-विशेषणम् आत्मानं पश्यन् अयम् अहम् अस्मीति शास्त्र-दृष्ट्या साक्षात्कुर्वन् न हिनस्त्य्-आत्मनात्मानम्।  
+सर्वो ह्यज्ञः परमार्थ-सन्तम् एकमकर्त्र् अभोक्तृ-परम् आनन्द-रूपम् आत्मानम् अविद्यया सति भात्य् अपि वस्तुनि नास्ति नभातीति प्रतीति-जनन-समर्थतया स्वयम् एव तिरस्कुर्वन्न-सन्तम् इव करोतीति हि नस्त्येव।  
+तं तथा ऽविद्ययात्मत्वेन परिगृहीतं देहेन्द्रिय-संघातम् आत्मानं पुरातनं हत्वा  
+नवम् आदत्ते कर्म-वशाद् इति हि नस्त्येव तम्।  
+अत उभयथाप्य् आत्महैव सर्वो ऽप्यज्ञः यम् अधिकृत्येयं शकुन्तलावचन-रूपा स्मृतिःयो ऽन्यथासन्तम् आत्मानम् अन्यथा प्रतिपद्यते।  
+किं तेन न कृतं पापं चौरेणात्मापहारिणा।  
 इति।  
-श्रुतिश्चअसुर्या नाम ते लोका अन्धेन तमसावृताः।
-तांस्ते प्रेत्याभिगच्छन्ति ये के चात्महनो जनाः इति।  
-असुरस्य स्वभूताः
-असुर्याः संपदाः।  
+श्रुतिश्चअसुर्या नाम ते लोका अन्धेन तमसावृताः। तांस्ते प्रेत्याभिगच्छन्ति ये के चात्महनो जनाः इति।  
+असुरस्य स्वभूताः असुर्याः संपदाः।  
 भोग्या इत्य् अर्थः।  
-आत्म-हन इत्यनात्मन्यात्माभिमानिन
-इत्य् अर्थः।  
-अतो य आत्मज्ञः सो ऽनात्मन्यात्माभिमानं शुद्धात्म-दर्शनेन बाधते।
-अतः स्वरूप-लाभान्न हि नस्त्यात्मनात्मानं ततो याति परां गतिम्।  
-तत
-आत्म-हननाभावाद् अविद्या-तत्कार्य-निवृत्ति-लक्षणां मुक्तिमधिगच्छतीत्यर्थः।
+आत्म-हन इत्यनात्मन्यात्माभिमानिन इत्य् अर्थः।  
+अतो य आत्मज्ञः सो ऽनात्मन्यात्माभिमानं शुद्धात्म-दर्शनेन बाधते। अतः स्वरूप-लाभान्न हि नस्त्यात्मनात्मानं ततो याति परां गतिम्।  
+तत आत्म-हननाभावाद् अविद्या-तत्कार्य-निवृत्ति-लक्षणां मुक्तिमधिगच्छतीत्यर्थः।
 </details>
 
 <details><summary>रामरायः - २९</summary>
@@ -488,7 +566,19 @@ and actions, the Lord says:
 
 <details><summary>Mahadeva Sastri</summary>
 
-He sees, who sees all actions performed by Prakriti alone and the Self not acting.
+Because he who sees the Lord, seated the same everywhere, destroys not the self by the self, therefore he reaches the Supreme Goal.
+
+To praise the Right Knowledge described above by way of stating its results the Lord proceeds as follows:
+
+He who realises that the Îsvara described in the last preceding verse is the same—i.e., he who sees that He dwells in all creatures alike—destroys not his own self by himself. Because he does not destroy the self, he reaches the Supreme Goal, he attains moksha.[^ms_13_29_1]
+
+[^ms_13_29_1]: Knowledge destroys ignorance, and with it all evil is destroyed. On the destruction of nescience (ajnâna) and false knowledge (mithyà-jnâna), the two veils that have hidden the true nature of the Self, the sage attains the highest goal, the highest end of man, the Supreme Bliss (Paramânanda).—A.
+
+(Objection) :—No living being whatever destroys itself by itself. Where then is the necessity for the denial "He destroys not the self by the self," any more than for the prohibition [^ms_13_29_2] "fire should be consecrated not on earth, not in the sky, not in heaven" (Tait. Sam. 5-2-7) ?
+
+[^ms_13_29_2]: The prohibition of the construction of the altar on Earth has a meaning, because it is possible to erect one on earth. But the prohibition of the construction of altars in the sky and in the heaven has no meaning, as there is no occasion for the procedure. It has been therefore determined that the prohibition in this latter case should not be understood literally. Similarly we cannot understand the denial here literally.—A.
+
+(Answer) :—This objection does not apply here; for, the necessity may be explained on the ground that ignorant men are guilty of ignoring the Self. An ignorant man ignores the Self who is quite manifest to all, self-manifested, and directly visible, and he regards the not-Self (physical body, etc.) as himself. Having performed good and evil works (dharma and a-dharma), he kills even this self (the physical body, etc.) which he had accepted and accepts another new self; he kills this again and accepts another, and so on; thus he goes on killing every new self that he has accepted. An ignorant man is, accordingly, a slayer of the self. Even the real Self is always killed by avidyâ, inasmuch as there is no perceptible effect of His existence. Thus, all ignorant men are but the slayers of the self. He who, on the other hand, sees the Self as described above, kills not self by self in either of the ways shown above. Wherefore, he reaches the supreme goal; he reaps the fruit spoken of above.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -541,6 +631,21 @@ He sees, who sees all actions performed by Prakriti alone and the Self not actin
 आत्मनो देहं प्रति धर्माधर्मादि-वैचित्र्यतो विषमत्वात् कथं समत्वमित्याशङ्क्य  
 घटं प्रत्यनुस्यूताकाशवत् सर्व-देहानुस्यूत-प्रतीचस्त्व् एकत्वात् सर्व-भूत-समत्वं निरङ्कुशमित्याह —
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+विद्वानित्यर्थः । ततो याति परां गतिम् तस्माद् आत्मनोऽहिंसनात् परमानन्दप्राप्तिरूपं मोक्षाख्यं फलं तस्य संपद्यते इत्यर्थः ॥ सति सम्यग्दर्शने अविद्याया नाशाद् आनन्दस्वरूपस्य आत्मन आवरणस्य अज्ञानस्य नाशाद् अनन्तसुखाऽभिव्यक्तिर्भवतीति भावः ।  
+अवतरणम्—ननु सर्वभूतस्थमीशं समं पश्यन् न हिनस्ति आत्मनाऽऽत्मानम् इत्युक्तं नोपपद्यते स्वगुणकर्मवैलक्षण्यभेदभिन्नेषु बहुषु आत्मसु समत्वैकत्वदर्शनस्यायोगाद् इत्येतदाशङ्क्य आह—प्रकृत्यैवेति ।  
+व्याख्या—प्रकृत्या प्रकृतिर्भगवतो माया त्रिगुणात्मिका, ऽमायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम्ऽ (श्वे. उ. ४।१०) इति मन्त्रवर्णात् । तया प्रकृत्या, एव च न अन्येन, महदादिकार्यकरणाकारपरिणतया क्रियमाणानि निर्वर्त्यमानानि सर्वशः सर्वप्रकारैर्-नित्यत्व-नैमित्तिकत्व-काम्यत्व-निषिद्धत्वस्वाभाविकत्वरूपैः प्रकारैरुपलक्षितानि कर्माणि वाङ्मनःकायारभ्याणि कर्माणि यः पश्यति उपलभते तथा आत्मानम् क्षेत्रज्ञम् अकर्तारं सर्वोपाधिविवर्जितम् पश्यति उपलभते साक्षात् करोति स पश्यति स सम्यक् पश्यति परमार्थदर्शी अस्तीत्यभिप्रायः । निर्गुणस्य अकर्तु निर्विशेषस्य च आत्मनः प्रतिदेहं भेदे प्रमाणाऽभावः प्रतिघटम् आकाशस्येव । एतेन प्रतिदेहं भिन्नत्वेन सर्वभूतेषु एकब्रह्मदर्शनम् अयुक्तमित्यपास्तम् । अत्र प्रकृत्यैवेत्येवकारेण सांख्याऽभिमतायाः प्रकृतेर्व्यवच्छेद इत्यानन्दगिरिः । पुरुषस्य तु न निषेधस्यावश्यकत्वम् ऽतथात्मानमकर्तारंस पश्यतिऽ इत्यनेनैव कर्तृत्वस्य निषेधसिद्धेरिति तस्य भावः । अपि च सांख्याभिमतकर्तृत्ववादी नास्ति सम्यग्दर्शीति ब्रह्मसूत्रेषु विस्तरः ।  
+अवतरणम्—पूर्वंत्न आपाततः क्षेत्रभेददर्शनम् अभ्यनुज्ञाय क्षेत्रज्ञभेददर्शनम् अपाकृतम् । इदानीं तु क्षेत्रभेददर्शनमपि मायिकत्वेन अपाकरोति । अतश्च प्रकृतेस्तद्विकाराणां च सांख्यमत इव नास्मन्मते सत्यत्वम् । इति निरूपयितुं तदेव सम्यग्दर्शनं शब्दान्तरेण पुनः प्रपञ्चयति—यदेति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+चेत्यपरं अपरे कर्मयोगिनः कर्मयोगेन ईश्वरार्पितेन चित्तशुद्धिद्वारा विवेकज्ञानसाधनेन आत्मानं अंतर्यामिणं पश्यंति साक्षात्कुर्वति ।  
+एवं प्रकृतिपुरुषाविवेकात् संसारो जायते इति उक्तम् । इदानीं तन्निवृत्त्युपायं तत्त्वज्ञानं निरूपयति । सममिति ।
+
+सम्यक् स्वरूपदर्शने हेतुमाह । समं पश्यन्निति । यः पुरुषः सर्वत्र सर्वकार्येषु मूर्त्तामूर्तेषु समवस्थितं सम्यक् अवस्थितः समवस्थितः तं सद्भावेण सम्यगवस्थितं ईश्वरं सर्वनियामकं मुकुटकुंडलादिषु सुवर्णमिव समं समरूपेण पश्यन् पश्यतीति पश्यन् सन् अवलोकयन् सन् आत्मानं न हिनस्ति देहात्मबुद्ध्या न तिरस्करोति सर्वत्र आत्मदर्शनात् स एव पश्यति । इति उक्तं युक्तमित्यर्थः । ततः किं इत्यत आह । सः पुरुषः ततः तस्मात् सर्वात्मदर्शनात् परां पुनरावृत्तिरहितां गतिं गम्यते स्वरूपेण प्राप्यते इति गतिः तां गतिं आत्मप्राप्तिं याति प्राप्नोति । विस्मृतकंठगतचामीकरप्राप्तिमिव भ्रांत्या आत्मानं विस्मृत्य भ्रांतिनाशे सति आत्मानं पुनः प्राप्नोति इति भावः ।
 </details>
 </details>
 
@@ -559,9 +664,26 @@ He sees, who sees all actions performed by Prakriti alone and the Self not actin
 ॥13.29॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+परमेश्वरस्य सर्वशरीरस्थात्वमुक्तम् । तर्ह्यधिष्ठानतारतम्यात्तस्य तारतम्यं दुःखिसहावस्थानात् दुःखं च स्यादित्यत उच्यते-ऽसमं’ इति । तत्र ’विनश्यत्स्वविनश्यन्तम्’ इत्ययुक्तम् । जीवानां विनाशाभावात् । न च तस्याचेतनविषयत्वम् । चशब्दाद्यभावादित्यत आह ॥ जीवेष्विति ॥ एवं विजानन्नेव ज्ञानीत्युक्तम् । तज्ज्ञानफलमुच्यते ’समं’ इति । श्लोकद्वयं स्मृत्यैव व्याचष्टे ॥ दुःखेति ॥ न हिनस्तीत्यस्यार्थः ’स एव’ इति ॥
+
+ईश्वरः सदसद्योनिजन्मसु कर्मानपेक्ष्यैव कारणं चेत्तर्हि तस्य वैषम्यादि स्यात् । कर्मापेक्षायां स्वातन्त्र्यप्रच्युतिः । तथा तस्यापि डनकसद्भावाच्च न स्वातन्त्र्यमित्यत उच्यते-ऽप्रकृत्य’ इति । तत्र प्रकृतिरेव कत्रीं न परमात्मेत्यन्यथाप्रतीतिनिरासायाह ॥ प्रकृत्येति ॥ स्वयमेव प्रारभ्येति ॥ पूर्वकर्मादिकं स्वयमेव प्रबोध्येत्यर्थः । अभिप्रायं वक्ति ॥ विष्णोरिति ॥ कर्मसापेक्षत्वेऽपि न भगवतः स्वतन्त्र्यप्रच्युतिः । यावताऽसौ स्वयमेव पूर्वकर्मादिकमुद्बोध्य तदपेक्ष्येदानीं कर्माणि कारयति । न तु कर्मादिकं विष्णोरुद्बोधकमिति भावः । कुत एतदित्यत आह ॥ पूर्वमिति ॥ अस्तु कर्मादि हरिरुद्बोधयति, न तु द्धरिमुद्बोधयतीति । तथापि हरेस्तदपेक्षत्वादस्वातन्त्र्यमित्यतः कर्मादिसत्ताया अपि भगवदधीनत्वात् तदपेक्षायामपि नास्वातन्त्र्यमिति भावेन कर्मादिसत्ताया भगवदधीनत्वे प्रमाणमाह ॥ द्रव्यमिति ॥ कुत एवमर्थकल्पनेत्यत उक्तर्थे स्मृतिसमाख्यां दर्शयति ॥ स्वयमिति ॥ नन्वत्र ईश्वरेणेत्यश्रवणात् कथमयमर्थः स्यादित्यत आह ॥ तेनेति ॥ ’समं पश्यन् हि सर्वत्र समवस्थितमीश्वरम्’ इति ईश्वरस्य प्रसतुतत्वात् तेनेश्वरेणेत्यनुक्तेऽपि सिद्ध्यतीत्यर्थः । किमनया कल्पनया? प्रकृतेरेव कर्तृत्वं नेश्वरस्येत्येवार्थः किं नस्यादित्यत उदाहृतः स्मृतिविरोधस्तावत् वाक्यान्तरविरोधं च दर्शयति ॥ अहमिति ॥ तेनेश्वरेणेत्यत्र सूचितं चेत्याह ॥ प्रकृत्येति ॥ चशब्देन कथमेतत्सिद्ध्यतीत्यत आह ॥ प्रकृतेनेति ॥ उच्यमानक्रियायाः प्रकृतकर्तृत्वमीरयेदित्यर्थः ।
+
+ईश्वरस्य कर्तृत्वाभिधायकवचनविरोधान्नार्थान्तरकल्पना युक्तेत्युक्तम् । प्रकृतेः कर्तृत्वस्य श्रुत्यादिविरुद्धत्वाच्च नासौ युक्तेत्याह ॥ प्रकृतेरिति ॥ त्वदृते दूरेऽपि किञ्चन केनापि न क्रियत इत्यर्थः । इतश्च नार्थान्तरकल्पना युक्तेत्याह ॥ केवलेति ॥ ईश्वरसमुच्चचार्थश्चशब्द इत्यतः केवलेत्युक्तम् आत्मानमकर्तारमित्यत्र परेणेश्वरस्याकर्तृत्वाङ्गीकारात् न तत्समुच्चयार्थश्चशब्द इति भावः । इतश्च नेश्वरस्याकर्तृत्वमेतदर्थं इत्याह ॥ तत एवेति ॥ इतोऽपि नार्थान्तरकल्पना युक्तेत्याह ॥ अहमिति ॥ अत्र यावत्सञ्जायत इतीश्वरस्य सर्वकर्तृत्वं प्रकृतमिति तेनापीश्वराकर्तृत्वव्याख्यानं विरुद्धम् । न
+</details>
+
 <details><summary>Subba Rau</summary>
 
-And he sees who sees that all actions performed are begun and done by the Lord Himself and also that Paramâtma (the Lord) is without a maker.
+He sees (the truth) who sees the Supreme Ruler standing in all beings to be the same, and sees Him within the perishing to be unperishing.
+
+V. In all beings : that are different from each other as lower and higher, inferior and superior. The Supreme Ruler : one who is of incomprehensible powers. To be the same : to be subject to no difference whatever ; to be everywhere the same Supreme Being, perfect in all excellent qualities. Within the perishing : within the beings subject to the evils of pleasure and pain, birth and death, &c. Unperishing : not subject to such evils. He who perceives Brahman to be such though present in all beings, is the one that has true perception or wisdom. (28).
+
+A. The importance of seeing Brahman equal in everything is pointed out thus :
+
+V. Well-seated : present everywhere as the perfect. Brahman, full of all excellence and destitute of all defect Does not...self : does not pave his way to hell. Thence, &c. : from such correct knowledge he goes to Mukti. (29.)
+
+A. If the Supreme Ruler is independent of Karma, the sole cause of the souls' passing through different wombs then there is partiality attaching to Him. But if He acts relatively to Karma, then He is not the sole cause. For the Agent of that Karma would have to be granted a separate and independent existence. To refute the objection Sri Krishna says :
 </details>
 </details>
 
@@ -608,25 +730,12 @@ And he sees who sees that all actions performed are begun and done by the Lord H
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.29॥ समं पश्यन् आत्मना आत्मानं न हिनस्ति नान्यथा प्रतिपद्यते; किन्तु
-याथातथ्येनावैति हीति युक्तंयोऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते। किं
-तेन न कृतं पापं चौरेणात्मापहारिणा \[म.भा.1।74।27\] इति
-श्रुतिप्रामाण्यात्। अपितु संरक्षति संसारमत्येति अतिमृत्युमेति
-\[यजुस्सं.31।18श्वे.उ.3।8।6।15\] इति,श्रुतिप्रतिपादितार्थः; ततो
-ज्ञातृतया सर्वत्र समानाकारदर्शनात् परां गतिं सच्चिदानन्दकां
-भगवद्धामरूपामक्षरात्मिकां याति।
+॥13.29॥ समं पश्यन् आत्मना आत्मानं न हिनस्ति नान्यथा प्रतिपद्यते; किन्तु याथातथ्येनावैति हीति युक्तंयोऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते। किं तेन न कृतं पापं चौरेणात्मापहारिणा \[म.भा.1।74।27\] इति श्रुतिप्रामाण्यात्। अपितु संरक्षति संसारमत्येति अतिमृत्युमेति \[यजुस्सं.31।18श्वे.उ.3।8।6।15\] इति,श्रुतिप्रतिपादितार्थः; ततो ज्ञातृतया सर्वत्र समानाकारदर्शनात् परां गतिं सच्चिदानन्दकां भगवद्धामरूपामक्षरात्मिकां याति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.29॥ पश्यन् मुक्तो भवतीत्याह -- सममिति। सर्वत्र
-प्रापञ्चिकपदार्थमात्रे समवस्थितं सम्यक्प्रकारेण तथाभूतलीलार्थमवस्थितं
-ईश्वरं सर्वसामर्थ्ययुक्तं समं पश्यन् आत्मना स्वलीलात्मरूपेण
-आत्मस्वरूपमविकृतमात्मानं हि निश्चयेन न हिनस्ति अन्यथा न प्राप्नोति;
-यथार्थरूपेण ज्ञात्वा प्रपद्यते। ततः परामुत्कृष्टां वैकुण्ठाख्यां गतिं
-याति। हीति युक्तत्वम् अन्यथाप्रपत्तेर्निषिद्धत्वात्। अत एवयोऽन्यथा
-सन्तमात्मानमन्यथा प्रतिपद्यते। किं तेन न कृतं पापं चौरेणाऽऽत्मापहारिणा
-\[म.भा.1।74।27\] इति सम्पठ्यते।
+॥13.29॥ पश्यन् मुक्तो भवतीत्याह -- सममिति। सर्वत्र प्रापञ्चिकपदार्थमात्रे समवस्थितं सम्यक्प्रकारेण तथाभूतलीलार्थमवस्थितं ईश्वरं सर्वसामर्थ्ययुक्तं समं पश्यन् आत्मना स्वलीलात्मरूपेण आत्मस्वरूपमविकृतमात्मानं हि निश्चयेन न हिनस्ति अन्यथा न प्राप्नोति; यथार्थरूपेण ज्ञात्वा प्रपद्यते। ततः परामुत्कृष्टां वैकुण्ठाख्यां गतिं याति। हीति युक्तत्वम् अन्यथाप्रपत्तेर्निषिद्धत्वात्। अत एवयोऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते। किं तेन न कृतं पापं चौरेणाऽऽत्मापहारिणा \[म.भा.1।74।27\] इति सम्पठ्यते।
 </details>
 </details>
 
@@ -636,12 +745,45 @@ And he sees who sees that all actions performed are begun and done by the Lord H
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.29॥ कुत इत्यत आह **-- सममिति।** सर्वत्र भूतमात्रे समं
-सम्यगप्रच्युतस्वरूपेणावस्थितं परमात्मानं पश्यन् हि यस्मादात्मना
-स्वेनैवात्मानं न हिनस्ति अविद्यया सच्चिदानन्दरूपमात्मानं तिरस्कृत्य न
-विनाशयति। ततश्च परां गतिं मोक्षमाप्नोति। यस्त्वेवं न पश्यति स हि
-देहात्मदर्शी देहेन सहात्मानं हिनस्ति। तथाच श्रुतिः -- असुर्या नाम ते
-लोका अन्धेन तमसावृताः। तांस्ते प्रेत्याभिगच्छन्त्येके चात्महनो जनाः इति।
+॥13.29॥ कुत इत्यत आह **-- सममिति।** सर्वत्र भूतमात्रे समं सम्यगप्रच्युतस्वरूपेणावस्थितं परमात्मानं पश्यन् हि यस्मादात्मना स्वेनैवात्मानं न हिनस्ति अविद्यया सच्चिदानन्दरूपमात्मानं तिरस्कृत्य न विनाशयति। ततश्च परां गतिं मोक्षमाप्नोति। यस्त्वेवं न पश्यति स हि देहात्मदर्शी देहेन सहात्मानं हिनस्ति। तथाच श्रुतिः -- असुर्या नाम ते लोका अन्धेन तमसावृताः। तांस्ते प्रेत्याभिगच्छन्त्येके चात्महनो जनाः इति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/29_samam_pashyanhi.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+आत्मना मनसा कुपथ-गामिना आत्मानं जीवं न हिनस्ति नाधः-पातयति ॥२८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+अथोक्त-विषया तेभ्यो विविक्तम् ईश्वरं पश्यन् तद्-दर्शन-महिम्ना च प्रकृति-विकारेभ्यः स्व-विवेकं च लभत इत्य् आशयेनाह समं पश्यन् हीति । सर्वत्र भूतेषु समं यथा भवत्य् एवं सम्यग्-अप्रच्युत-स्वरूप-गुणतयावस्थितम् ईश्वरं पश्यन्न् आत्मानं स्वम् आत्मना प्रकृति-विकार-विवेक-ग्राहिणा विषय-रस-गृध्नुना मनसा न हिनस्ति नाधःपातयति, स तद्-रस-विरक्तेन तेन पराम् उत्कृष्टां गतिं तद्-विकारेभ्यः स्वैवेक-ख्यातिं याति ॥२८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/29_samam_pashyanhi.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तदेवं समत्वेन दर्शनस्य फलमाह-सममिति । सर्वत्र देवमनुष्यादिदेहे समवस्थितं देवादिविषमाकारवियुक्तं सममीश्वरं देहेन्द्रियस्वामिनं हि एव पश्यन् आत्मना स्वेनैव आत्मानं न हिनस्ति, संसारे प्रक्षिप्य न विनाशयति । किंतु ततस्तस्मात् ज्ञानस्वरूपत्वेन सर्वत्र समानाकारदर्शनाभ्यासात्परां गतिं याति, प्रकृतिवियुक्तं शुद्धं भगवदात्मकमात्मानं प्राप्नोति मुच्यते इत्यर्थः । यस्तु देवमनुष्याद्याकारयुक्ततया सर्वत्र विषममात्मानं पश्यति स स्वात्मानं हिनस्ति संसारे प्रक्षिपति, तेन सर्वथा पापकारी भवति । तथा महाभारते शकुन्तलावाक्यम् " योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते । किं तेन न कृतं पापं चौरेणात्मापहारिणा " इति । आत्मघ्नानां गतिः श्रुतावुक्ता "असुर्या नाम ते लोका अन्धेन तमसाऽऽवृताः। तांस्ते प्रेत्याभिगच्छन्ति ये के चाऽऽत्महनो जनाः" इति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एतदात्मतत्त्वं ये न पश्यन्ति ते आत्मघातका एव भवेयुरित्याह । सर्वत्र प्राणिजातेषु समं समतया समवस्थितमीश्वरमेतत्क्षेत्रनियन्तारभवति ।
+
+ततः एवमात्मना आत्मनोऽनाशनेन आत्मदर्शनेन सः परां गतिं परमपदं मोक्षं याति प्राप्नोति । आत्मदर्शिनो हि मोक्षः करस्थ एव । यः देहेन्द्रियादिभिर्व्यवहरन्नप्यात्मानमेव न पश्यति तस्य आत्मनाशो नियत एव भवेत् । यः आत्मानं पश्यति सः स्वान्तर्गतमीश्वरमपि पश्यति । आत्मा परमात्मा च चिद्रूपत्वात्परस्परमेकजातीयौ वर्तेते । तयोरंशांशिभावव्यवह्रियते । सः तज्जातीयस्यैय परमात्मनो दिव्यदर्शनेन उपासनेन च अपरिमिताद्भुतशक्तिमान् भवति । सः न कदापि विनश्यति । अत्रैव आनन्दमयो भूत्वा नित्यसुखमनुभवन् तदेव सुखं शाश्वतिकतया देहत्यागादवर्धिष्णुभिः साधनीयम् ॥ २८ ॥
+</details>
 
 </details>
 
@@ -652,8 +794,7 @@ And he sees who sees that all actions performed are begun and done by the Lord H
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-13.29 For, seeing the ruler (i.e., self) abiding alike in every place,
-he does not injure the self by the self (mind) and therefore reaches the highest goal.
+13.29 For, seeing the ruler (i.e., self) abiding alike in every place, he does not injure the self by the self (mind) and therefore reaches the highest goal.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -678,21 +819,43 @@ he does not injure the self by the self (mind) and therefore reaches the highest
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.29 समम् eally; पश्यन् seeing; हि indeed; सर्वत्र everywhere;
-समवस्थितम् eally dwelling; ईश्वरम् the Lord; न not; हिनस्ति destroys;
-आत्मना by the self; आत्मानम् the Self; ततः then; याति goes; पराम् the highest; गतिम् the goal.Commentary This is the vision of a liberated sage. The Supreme Self abides in all forms. There is nothing apart from It.An ignorant man destroyes the Self by identifying himself with the body and the modifications of the mind and by not seeing the one Self in all beings. He has a blurred vision. His mind is very gross. He cannot think of the subtle Self. He is swayed by the force of ignorance. He mistakes the impure body for the pure Self. He has false knowledge. But the sage has knowledge of the Self or true knowledge and so he beholds the one Self in all beings. An ignorant man is the slayer of his Self.
-He destroys this body and takes another body and so on. But he who beholds the one Self in all beings does not destroy the Self by the self. Therefore he attains the Supreme Goal; i.e.; he attains release from the round of birth and death. Knowledge of the Self leads to liberation or salvation. Knowledge of the Absolute annihilates the ignorance in toto. If the ignorance is destroyed and false knowledge is also destroyed; all evils are simultaneously destroyed.Those who have realised that unity of the Self in all these diverse forms are never caught in the meshes of birth and death. They attain the state of Turiya
-(the fourth state beyond waking; dreaming and deep sleep) where form and sound do not exist.The self is everybodys friend and also his enemy as well. The idea first expressed in chapter VI; verses 5 and 6 is repeated here. (Cf.XVIII.20)
+13.29 समम् eally; पश्यन् seeing; हि indeed; सर्वत्र everywhere; समवस्थितम् eally dwelling; ईश्वरम् the Lord; न not; हिनस्ति destroys; आत्मना by the self; आत्मानम् the Self; ततः then; याति goes; पराम् the highest; गतिम् the goal.Commentary This is the vision of a liberated sage. The Supreme Self abides in all forms. There is nothing apart from It.An ignorant man destroyes the Self by identifying himself with the body and the modifications of the mind and by not seeing the one Self in all beings. He has a blurred vision. His mind is very gross. He cannot think of the subtle Self. He is swayed by the force of ignorance. He mistakes the impure body for the pure Self. He has false knowledge. But the sage has knowledge of the Self or true knowledge and so he beholds the one Self in all beings. An ignorant man is the slayer of his Self. He destroys this body and takes another body and so on. But he who beholds the one Self in all beings does not destroy the Self by the self. Therefore he attains the Supreme Goal; i.e.; he attains release from the round of birth and death. Knowledge of the Self leads to liberation or salvation. Knowledge of the Absolute annihilates the ignorance in toto. If the ignorance is destroyed and false knowledge is also destroyed; all evils are simultaneously destroyed.Those who have realised that unity of the Self in all these diverse forms are never caught in the meshes of birth and death. They attain the state of Turiya (the fourth state beyond waking; dreaming and deep sleep) where form and sound do not exist.The self is everybodys friend and also his enemy as well. The idea first expressed in chapter VI; verses 5 and 6 is repeated here. (Cf.XVIII.20)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-He who sees that actions are in every way performed only by Prakriti, and likewise (sees) the Self as the non-doer, (alone) sees (in truth).
+For, seeing the Lord abiding equally everywhere, he does not injure the Self by the self; therefore he attains the supreme goal.
+
+Why (is he said to see rightly)? This is being explained: For, seeing etc. For, seeing, because he sees, the Lord equally abiding, truly in His unflinching essence, everywhere, in all beings, he does not injure the Self by the self, does not deny through ignorance the Self, whose nature is Existence, Knowledge and Bliss and thus kill it; and therefore he attains the supreme goal, i.e., Liberation. But he who does not see like this, is indeed one who looks upon the body as the Self, and along with the body kills the Self. As the Śruti says, "Those, verily, are worlds of the Asuras, which are covered by blinding darkness, and to these worlds go, after death, those who destroy their Self" (Ish. 3).
 </details>
 
 <details><summary>Telang</summary>
 
 For he who sees the lord abiding everywhere alike, does not destroy himself by himself, and then reaches the highest goal.
+</details>
+
+<details><summary>Ganguli</summary>
+
+For seeing the Lord dwelling alike everywhere, one doth not destroy himself by himself, and then reacheth the highest goal.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Since seeing the Lord equally existent everywhere, he injures not Self by self, and so goes to the highest Goal.
+
+> *Note:* He injures... by self—like the ignorant man either by ignoring the Self in others (Avidyâ or nescience), or regarding the non-Self (physical body, &c.) as the Self (Mithyâ-jnâna or false knowledge)—the two veils that hide the true nature of the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Seeing indeed everywhere the same Lord equally dwelling, he doth not destroy the SELF, and thus treads the highest Path, (29)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Seeing indeed everywhere the same Lord equally dwelling, he doth not destroy the SELF by the self, and thus treadeth the highest Path.(28)
+
+**समं** equal; **पश्यन्** seeing; **हि** indeed; **सर्वत्र** everywhere; **समवस्थितम्** equally dwelling; **ईश्वर** lord; **न** not; **हिनस्ति** slays; **आत्मना** by the self; **आत्मानं** the Self; **ततः** then; **याति** goes; **परां** the highest; **गतिं** path.
 </details>
 </details>
 
@@ -703,141 +866,39 @@ For he who sees the lord abiding everywhere alike, does not destroy himself by h
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.29।। क्योंकि सब जगह समरूपसे स्थित ईश्वरको समरूपसे देखनेवाला मनुष्य
-अपने-आपसे अपनी हिंसा नहीं करता, इसलिये वह परमगतिको प्राप्त हो जाता है।
+॥13.29॥ क्योंकि सब जगह समरूपसे स्थित ईश्वरको समरूपसे देखनेवाला मनुष्य अपने-आपसे अपनी हिंसा नहीं करता, इसलिये वह परमगतिको प्राप्त हो जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.29।।***व्याख्या --***  **समं पश्यन्हि ৷৷. हिनस्त्यात्मनात्मानम्
---** जो मनुष्य स्थावरजङ्गम; जडचेतन प्राणियोंमें; ऊँचनीच योनियोंमें;
-तीनों लोकोंमें समान रीतिसे परिपूर्ण परमात्माको देखता है अर्थात् उस
-परमात्माके साथ अपनी अभिन्नताका अनुभव करता है; वह अपने द्वारा अपनी हत्या
-नहीं करता। जो शरीरके साथ तादात्म्य करके शरीरके बढ़नेसे अपना बढ़ना और
-शरीरके घटनेसे अपना घटना; शरीरके बीमार होनेसे अपना बीमार होना और शरीरके
-नीरोग होनेसे अपना नीरोग होना; शरीरके जन्मनेसे अपना जन्मना और शरीरके
-मरनेसे अपना मरना मानता है तथा शरीरके विकारोंको अपने विकार मानता है; वह
-अपनेआपसे अपनी हत्या करता है अर्थात् अपनेको जन्ममरणके चक्करमें ले जाता
-है। परन्तु जिसकी दृष्टि शरीरकी तरफसे हटकर केवल सर्वव्यापक; सबके शासक
-परमत्माकी तरफ हो जाती है; वह फिर अपनी हत्या नहीं करता अर्थात् जन्ममरणके
-चक्करमें नहीं जाता; अपनेमें संसार और शरीरके विकारोंका अनुभव नहीं
-करता। वास्तवमें अपनेआपकी (स्वरूपकी) हत्या अर्थात् अभाव कभी कोई कर ही नहीं
-सकता और अपना अभाव कभी हो भी नहीं सकता तथा अपना अभाव करना कोई चाहता भी
-नहीं। वास्तवमें नाशवान् शरीरके साथ तादात्म्य करना ही अपनी हत्या करना है;
-अपना पतन करना है; अपनेआपको जन्ममरणमें ले जाना है।**ततो याति परां गतिम्
---** शरीरके साथ तादात्म्य करके जो ऊँचनीच योनियोंमें भटकता था; बारबार
-जन्मतामरता था; वह जब परमात्माके साथ अपनी अभिन्नताका अनुभव कर लेता है; तब
-वह परमगतिको अर्थात् नित्यप्राप्त परमात्माको प्राप्त हो जाता है।  
+॥13.29॥***व्याख्या --***  **समं पश्यन्हि … हिनस्त्यात्मनात्मानम् --** जो मनुष्य स्थावरजङ्गम; जडचेतन प्राणियोंमें; ऊँचनीच योनियोंमें; तीनों लोकोंमें समान रीतिसे परिपूर्ण परमात्माको देखता है अर्थात् उस परमात्माके साथ अपनी अभिन्नताका अनुभव करता है; वह अपने द्वारा अपनी हत्या नहीं करता। जो शरीरके साथ तादात्म्य करके शरीरके बढ़नेसे अपना बढ़ना और शरीरके घटनेसे अपना घटना; शरीरके बीमार होनेसे अपना बीमार होना और शरीरके नीरोग होनेसे अपना नीरोग होना; शरीरके जन्मनेसे अपना जन्मना और शरीरके मरनेसे अपना मरना मानता है तथा शरीरके विकारोंको अपने विकार मानता है; वह अपनेआपसे अपनी हत्या करता है अर्थात् अपनेको जन्ममरणके चक्करमें ले जाता है। परन्तु जिसकी दृष्टि शरीरकी तरफसे हटकर केवल सर्वव्यापक; सबके शासक परमत्माकी तरफ हो जाती है; वह फिर अपनी हत्या नहीं करता अर्थात् जन्ममरणके चक्करमें नहीं जाता; अपनेमें संसार और शरीरके विकारोंका अनुभव नहीं करता। वास्तवमें अपनेआपकी (स्वरूपकी) हत्या अर्थात् अभाव कभी कोई कर ही नहीं सकता और अपना अभाव कभी हो भी नहीं सकता तथा अपना अभाव करना कोई चाहता भी नहीं। वास्तवमें नाशवान् शरीरके साथ तादात्म्य करना ही अपनी हत्या करना है; अपना पतन करना है; अपनेआपको जन्ममरणमें ले जाना है।**ततो याति परां गतिम् --** शरीरके साथ तादात्म्य करके जो ऊँचनीच योनियोंमें भटकता था; बारबार जन्मतामरता था; वह जब परमात्माके साथ अपनी अभिन्नताका अनुभव कर लेता है; तब वह परमगतिको अर्थात् नित्यप्राप्त परमात्माको प्राप्त हो जाता है।  
   
 **मर्मिक बात**  
   
-परमात्मतत्त्व सब देशमें है; सब कालमें है; सम्पूर्ण व्यक्तियोंमें है;
-सम्पूर्ण वस्तुओंमें है; सम्पूर्ण घटनाओंमें है; सम्पूर्ण परिस्थितियोंमें
-है; सम्पूर्ण क्रियाओंमें है। वह सबमें एक रूपसे; समान रीतिसे ज्योंकात्यों
-परिपूर्ण है। अब उसको प्राप्त करना कठिन है तो सुगम क्या होगा जहाँ चाहो;
-वहीं प्राप्त कर लो। वास्तवमें इस संसारका जो हैपना दीखता है; वह संसारका
-नहीं है। संसार तो एक क्षण भी स्थिर नहीं रहता। इसमें,केवल
-परिवर्तनहीपरिवर्तन है। यह केवल परिवर्तनका ही पुञ्ज है। जैसे पंखा तेजीसे
-घूमता है तो एक चक्र दीखता है; पर वास्तवमें वहाँ चक्र नहीं है; प्रत्युत
-पंखेकी ताड़ी ही चक्ररूपसे दीखती है। ऐसे ही यह संसार नहीं होते हुए भी
-हैरूपसे दीखता है। वास्तवमें एक परमात्मतत्त्व ही हैरूपसे विद्यमान
-है। विचार करें; अभी जितने शरीर आदि दीखते हैं; ये सौ वर्ष पहले थे क्या और
-सौ वर्ष बाद रहेंगे क्या ये पहले भी नहीं थे और अन्तमें भी नहीं रहेंगे अतः
-ये बीचमें भी नहीं हैं। परन्तु परमात्मा सृष्टिके पैदा होनेसे पहले भी था;
-सृष्टिके लीन होनेके बाद भी रहेगा; अतः परमात्मा सृष्टिके समय भी
-ज्योंकात्यों परिपूर्ण है। जो पहले भी नहीं था; बादमें भी नहीं रहेगा; वह
-अभी भी नहीं है और जो पहले भी था; बादमें भी रहेगा; वह अभी भी है। अतः
-संसारका जो हैपन दीखता है; यह गलती है। परमात्मतत्त्व ही हैरूपसे दीखता है
-उस परमात्मतत्त्वकी सत्यतासे ही यह असत् संसार मोह(मूर्खता) के कारण सत्यकी
-तरह दीखता है -- **जासु सत्यता तें जड़ माया। भास सत्य इव मोह
-सहाया**।। (मानस 1। 117। 4)यदि मोह नहीं होगा; तो यह संसार नहीं दीखेगा;
-प्रत्युत एक परमात्मतत्त्व ही दीखेगा -- **वासुदेवः सर्वम्** (गीता 7। 19)।
-कारण कि परमात्मा ही था; परमात्मा ही रहेगा; बीचमें दूसरा कहाँसे आयेगा
-सोनेके जितने गहने हैं; उनमें पहले सोना ही था फिर सोना ही रहेगा अतः
-बीचमें सोनेके सिवाय दूसरा कहाँसे आयेगा गहना तो केवल (रूप; आकृति; उपयोग
-आदिको लेकर) कहनेके लिये है; तत्त्वतः तो सोना ही है। ऐसे ही संसार केवल
-कहनेके लिये है; तत्त्वतः तो परमात्मा ही है। उस परमात्माका अनुभव करनेमें
-ही मनुष्यजन्मकी सफलता है। है(परमात्मा) का अनुभव न करके नहीं(संसार) में
-उलझ जाना मनुष्यता नहीं है; प्रत्युत पशुता है। इस पशुताका त्याग करना है
--- **पशुबुद्धिमिमां जहि** (श्रीमद्भा0 12। 5। 2)। इसलिये भगवान् कहते हैं
-कि जो नष्ट होनेवाले प्राणियोंमें नष्ट न होनेवाले परमात्माको देखता है;
-उसका देखना सही है। परन्तु जो नष्ट होनेवालेको देखता है और नष्ट न
-होनेवालेको नहीं देखता; वह आत्मघाती है -- **योऽन्यथा सन्तमात्मानमन्यथा
-प्रतिपद्यते।  
+परमात्मतत्त्व सब देशमें है; सब कालमें है; सम्पूर्ण व्यक्तियोंमें है; सम्पूर्ण वस्तुओंमें है; सम्पूर्ण घटनाओंमें है; सम्पूर्ण परिस्थितियोंमें है; सम्पूर्ण क्रियाओंमें है। वह सबमें एक रूपसे; समान रीतिसे ज्योंकात्यों परिपूर्ण है। अब उसको प्राप्त करना कठिन है तो सुगम क्या होगा जहाँ चाहो; वहीं प्राप्त कर लो। वास्तवमें इस संसारका जो हैपना दीखता है; वह संसारका नहीं है। संसार तो एक क्षण भी स्थिर नहीं रहता। इसमें,केवल परिवर्तनहीपरिवर्तन है। यह केवल परिवर्तनका ही पुञ्ज है। जैसे पंखा तेजीसे घूमता है तो एक चक्र दीखता है; पर वास्तवमें वहाँ चक्र नहीं है; प्रत्युत पंखेकी ताड़ी ही चक्ररूपसे दीखती है। ऐसे ही यह संसार नहीं होते हुए भी हैरूपसे दीखता है। वास्तवमें एक परमात्मतत्त्व ही हैरूपसे विद्यमान है। विचार करें; अभी जितने शरीर आदि दीखते हैं; ये सौ वर्ष पहले थे क्या और सौ वर्ष बाद रहेंगे क्या ये पहले भी नहीं थे और अन्तमें भी नहीं रहेंगे अतः ये बीचमें भी नहीं हैं। परन्तु परमात्मा सृष्टिके पैदा होनेसे पहले भी था; सृष्टिके लीन होनेके बाद भी रहेगा; अतः परमात्मा सृष्टिके समय भी ज्योंकात्यों परिपूर्ण है। जो पहले भी नहीं था; बादमें भी नहीं रहेगा; वह अभी भी नहीं है और जो पहले भी था; बादमें भी रहेगा; वह अभी भी है। अतः संसारका जो हैपन दीखता है; यह गलती है। परमात्मतत्त्व ही हैरूपसे दीखता है उस परमात्मतत्त्वकी सत्यतासे ही यह असत् संसार मोह(मूर्खता) के कारण सत्यकी तरह दीखता है -- **जासु सत्यता तें जड़ माया। भास सत्य इव मोह सहाया**॥ (मानस 1। 117। 4)यदि मोह नहीं होगा; तो यह संसार नहीं दीखेगा; प्रत्युत एक परमात्मतत्त्व ही दीखेगा -- **वासुदेवः सर्वम्** (गीता 7। 19)। कारण कि परमात्मा ही था; परमात्मा ही रहेगा; बीचमें दूसरा कहाँसे आयेगा सोनेके जितने गहने हैं; उनमें पहले सोना ही था फिर सोना ही रहेगा अतः बीचमें सोनेके सिवाय दूसरा कहाँसे आयेगा गहना तो केवल (रूप; आकृति; उपयोग आदिको लेकर) कहनेके लिये है; तत्त्वतः तो सोना ही है। ऐसे ही संसार केवल कहनेके लिये है; तत्त्वतः तो परमात्मा ही है। उस परमात्माका अनुभव करनेमें ही मनुष्यजन्मकी सफलता है। है(परमात्मा) का अनुभव न करके नहीं(संसार) में उलझ जाना मनुष्यता नहीं है; प्रत्युत पशुता है। इस पशुताका त्याग करना है -- **पशुबुद्धिमिमां जहि** (श्रीमद्भा॰ 12। 5। 2)। इसलिये भगवान् कहते हैं कि जो नष्ट होनेवाले प्राणियोंमें नष्ट न होनेवाले परमात्माको देखता है; उसका देखना सही है। परन्तु जो नष्ट होनेवालेको देखता है और नष्ट न होनेवालेको नहीं देखता; वह आत्मघाती है -- **योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते।  
   
-** किं तेन न कृतं पापं चौरेणात्मापहारिणा।। (महाभारत; उद्योग0 42। 37) जो
-अन्य प्रकारका (अविनाशी) होते हुए भी आत्माको अन्य प्रकारका (विनाशी) मानता
-है; उस आत्मघाती चोरने कौनसा पाप नहीं किया ,जो नाशवान् संसारको न देखकर सब
-जगह समानरूपसे परिपूर्ण परमात्मतत्त्वको देखता है; वह आत्मघाती नहीं होता
-अर्थात् वह अपने द्वारा अपनी हत्या नहीं करता; इसलिये वह परमगतिको प्राप्त
-हो जाता है। परन्तु जो सब जगह परिपूर्ण परमात्मतत्त्वको न देखकर
-संसारशरीरको देखता है; वह आत्मघाती परमगतिको न प्राप्त होकर बारबार
-जन्मतामरता रहता है; दुःख पाता रहता है। इसलिये मनुष्य अपने द्वारा अपना
-उद्धार करे; अपना पतन न करे (गीता 6। 5)। जैसे दर्पणमें मुख नहीं होनेपर भी
-मुख दीखता है और स्वप्नमें हाथी नहीं होनेपर भी हाथी दीखता है; ऐसे ही
-संसार नहीं होनेपर भी संसार दीखता है। अगर संसारकी तरफ दृष्टि न रहे तो
-संसार हैरूपसे नहीं दीखेगा। परमात्मा ही हैरूपसे दीख रहा है -- इस बातको
-साधक दृढ़तासे मान ले; फिर चाहे वह,अभी न दीखे; पर बादमें दीखने लग जायगा।
-जैसे अभी साधक वृन्दावनमें बैठा है; तो उसे वृन्दावनको याद नहीं करना
-पड़ता। सोते समय; भोजन करते समय; हरेक कार्य करते समय वह वृन्दावनको याद
-नहीं करता परन्तु मैं वृन्दावनमें हूँ -- इस बातमें उसको सन्देह नहीं होता।
-वह बिना याद किये याद रहता है। ऐसे ही अभी भले ही परमात्मा न दीखे; पर साधक
-ऐसा दृढ़तासे मान ले कि हैरूपसे तो केवल परमात्मा ही है; संसार नहीं है; तो
-बादमें उसको ऐसा अनुभव होने लग जायगा। कारण कि मिथ्या वस्तु कबतक टिकी
-रहेगी और सत्य वस्तु कबतक छिपी रहेगी***सम्बन्ध --***  इसी अध्यायके
-छब्बीसवें श्लोकमें भगवान्ने क्षेत्रक्षेत्रज्ञके संयोगकी बात बतायी। इस
-संयोगसे छूटनेके दो उपाय हैं -- परमात्माके साथ अपने स्वतःसिद्ध सम्बन्धको
-पहचानना और प्रकृति(शरीर) से अपने माने हुए सम्बन्धको तोड़ना।
-सत्ताईसवेंअट्ठाईसवें श्लोकोंमें परमात्माके साथ सम्बन्धको पहचाननेकी बात
-बता दी। अब आगेके दो श्लोकोंमें प्रकृतिसे सम्बन्ध तोड़नेकी बात बताते हैं।
+** किं तेन न कृतं पापं चौरेणात्मापहारिणा॥ (महाभारत; उद्योग॰ 42। 37) जो अन्य प्रकारका (अविनाशी) होते हुए भी आत्माको अन्य प्रकारका (विनाशी) मानता है; उस आत्मघाती चोरने कौनसा पाप नहीं किया ,जो नाशवान् संसारको न देखकर सब जगह समानरूपसे परिपूर्ण परमात्मतत्त्वको देखता है; वह आत्मघाती नहीं होता अर्थात् वह अपने द्वारा अपनी हत्या नहीं करता; इसलिये वह परमगतिको प्राप्त हो जाता है। परन्तु जो सब जगह परिपूर्ण परमात्मतत्त्वको न देखकर संसारशरीरको देखता है; वह आत्मघाती परमगतिको न प्राप्त होकर बारबार जन्मतामरता रहता है; दुःख पाता रहता है। इसलिये मनुष्य अपने द्वारा अपना उद्धार करे; अपना पतन न करे (गीता 6। 5)। जैसे दर्पणमें मुख नहीं होनेपर भी मुख दीखता है और स्वप्नमें हाथी नहीं होनेपर भी हाथी दीखता है; ऐसे ही संसार नहीं होनेपर भी संसार दीखता है। अगर संसारकी तरफ दृष्टि न रहे तो संसार हैरूपसे नहीं दीखेगा। परमात्मा ही हैरूपसे दीख रहा है -- इस बातको साधक दृढ़तासे मान ले; फिर चाहे वह,अभी न दीखे; पर बादमें दीखने लग जायगा। जैसे अभी साधक वृन्दावनमें बैठा है; तो उसे वृन्दावनको याद नहीं करना पड़ता। सोते समय; भोजन करते समय; हरेक कार्य करते समय वह वृन्दावनको याद नहीं करता परन्तु मैं वृन्दावनमें हूँ -- इस बातमें उसको सन्देह नहीं होता। वह बिना याद किये याद रहता है। ऐसे ही अभी भले ही परमात्मा न दीखे; पर साधक ऐसा दृढ़तासे मान ले कि हैरूपसे तो केवल परमात्मा ही है; संसार नहीं है; तो बादमें उसको ऐसा अनुभव होने लग जायगा। कारण कि मिथ्या वस्तु कबतक टिकी रहेगी और सत्य वस्तु कबतक छिपी रहेगी***सम्बन्ध --***  इसी अध्यायके छब्बीसवें श्लोकमें भगवान्ने क्षेत्रक्षेत्रज्ञके संयोगकी बात बतायी। इस संयोगसे छूटनेके दो उपाय हैं -- परमात्माके साथ अपने स्वतःसिद्ध सम्बन्धको पहचानना और प्रकृति(शरीर) से अपने माने हुए सम्बन्धको तोड़ना। सत्ताईसवेंअट्ठाईसवें श्लोकोंमें परमात्माके साथ सम्बन्धको पहचाननेकी बात बता दी। अब आगेके दो श्लोकोंमें प्रकृतिसे सम्बन्ध तोड़नेकी बात बताते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.29।। वेदान्त हमें जगत् से पलायन नहीं सिखाता; बल्कि वह इस दृश्यमान
-जगत् का पुनर्मूल्यांकन करने का उपदेश देता है। सामान्यत जगत् की ओर देखने
-की हमारी दृष्टि हमारे प्रिय विचारों एवं भावनाओं से रंजित होती है। स्पष्ट
-है कि उस स्थिति में हम जगत् को यथार्थ रूप में नहीं देखते। इस अज्ञान की
-दृष्टि का त्यागकर ज्ञान की दृष्टि से विश्व को देखने का अर्थ वर्तमान काल
-के सुस्त और उदास; दुखी कुरूप जगत् में ही पूर्णता और आनन्द; दिव्यता और
-पवित्रता का दर्शन करना है। दुर्व्यवस्थित प्रमाणों के द्वारा परमार्थ सत्य
-का विपरीत दर्शन ही यह जगत् है; जो द्रष्टा जीव को ही पीड़ित करता रहता
-है। उपाधियों के साथ तादात्म्य करके जीवभाव को प्राप्त आत्मा जब देखता है;
-तब उसे नानाविध सृष्टि दिखाई देती है। भ्रान्तिजनित यह जगत् कभी उसे
-खिसियाते और नृत्य करते हुए तो कभी चीखते और हुंकारते हुए प्रतीत होता है।
-इन सब दुखपूर्ण परिवर्तनों के मध्य ही पारमार्थिक सत्य स्वरूप को पहचानने
-से ही सभी विक्षेपों; अर्थहीन लक्ष्यों और परिश्रमों की समाप्ति हो सकती
-है; क्योंकि वह परमेश्वर ही सर्वत्र समान रूप से स्थित देखता है। ज्ञान के
-अपने इस अनुभव के कारण फिर ज्ञानी पुरुष को कोई दुख अथवा भय नहीं होता।
-मिथ्या प्रेत के अधिष्ठान स्तम्भ को पहचान लेने पर पूर्व का भय और दुख
-समाप्त हो जाता है। वह अपने द्वारा अपना नाश नहीं करता है पूर्व में भी
-भगवान् श्रीकृष्ण ने स्पष्ट वर्णन किया है कि किस प्रकार हम अपने शत्रु या
-मित्र बन जाते हैं। जब हमारा निम्नस्तर का अहंकारकेन्द्रित व्यक्तित्व या
-मन हमारी उच्चतर ज्ञानवती बुद्धि के मार्गदर्शनानुसार कार्य करने के लिए
-उपलब्ध नहीं होता; तब वह मन हमारा शत्रु बन जाता है। यदि वाहन के ऊपर हमारा
-नियन्त्रण न रहे; तो वह वाहन हमारी सेवा करने के स्थान पर हमारे नाश का ही
-कारण बन जाता है। जिस पुरुष ने सर्वत्र रमण कर रहे परमात्मा का दर्शन कर
-लिया है; उसका मन कभी भी अपनी दुष्ट छाया से परमात्मा के वैभव को आच्छादित
-नहीं कर सकता। इससे वह परम गति को प्राप्त होता है आत्मअज्ञान तथा तज्जनित
-मिथ्याज्ञान के कारण हमारे शुद्ध आत्मस्वरूप पर आवरण पड़ा रहता है। इस
-अविद्या के कारण मनुष्य न केवल अपने स्वरूप को नहीं जानता; वरन् स्वरूप से
-सर्वथा भिन्न देहादि अनात्म उपाधियों को ही अपना स्वरूप मान लेता है।
-परिणामत उसका व्यवहार अनुचित और जीवन का लक्ष्य अधिकाधिक विषयोपभोग के
-अतिरिक्त और कुछ नहीं होता। इस लक्ष्य को पाने के लिये वह ऐसे हीन कर्म
-करता है; जो स्वयं के लिये और समाज के लिये भी दुखकारक और हानिकारक होते
-हैं। वह किसी भी स्थान पर परमात्मा की महानता और कीर्ति का दर्शन नहीं कर
-सकता। परन्तु; जब वह विवेक वैराग्यादि साधनों से सम्पन्न होकर आत्मबोध
-प्राप्त करता है; तब अज्ञानसहित मिथ्याज्ञान की सर्वथा निवृत्ति हो जाती
-है; और वह परम गति को प्राप्त होता है। सभी जीवों के गुण और कर्मों में भेद
-दिखाई देने के कारण यह मानना होगा कि आत्माएं अनेक हैं; एक नहीं। इस मत का
-खण्डन करते हुये भगवान् कहते हैं
+॥13.29॥ वेदान्त हमें जगत् से पलायन नहीं सिखाता; बल्कि वह इस दृश्यमान जगत् का पुनर्मूल्यांकन करने का उपदेश देता है। सामान्यत जगत् की ओर देखने की हमारी दृष्टि हमारे प्रिय विचारों एवं भावनाओं से रंजित होती है। स्पष्ट है कि उस स्थिति में हम जगत् को यथार्थ रूप में नहीं देखते। इस अज्ञान की दृष्टि का त्यागकर ज्ञान की दृष्टि से विश्व को देखने का अर्थ वर्तमान काल के सुस्त और उदास; दुखी कुरूप जगत् में ही पूर्णता और आनन्द; दिव्यता और पवित्रता का दर्शन करना है। दुर्व्यवस्थित प्रमाणों के द्वारा परमार्थ सत्य का विपरीत दर्शन ही यह जगत् है; जो द्रष्टा जीव को ही पीड़ित करता रहता है। उपाधियों के साथ तादात्म्य करके जीवभाव को प्राप्त आत्मा जब देखता है; तब उसे नानाविध सृष्टि दिखाई देती है। भ्रान्तिजनित यह जगत् कभी उसे खिसियाते और नृत्य करते हुए तो कभी चीखते और हुंकारते हुए प्रतीत होता है। इन सब दुखपूर्ण परिवर्तनों के मध्य ही पारमार्थिक सत्य स्वरूप को पहचानने से ही सभी विक्षेपों; अर्थहीन लक्ष्यों और परिश्रमों की समाप्ति हो सकती है; क्योंकि वह परमेश्वर ही सर्वत्र समान रूप से स्थित देखता है। ज्ञान के अपने इस अनुभव के कारण फिर ज्ञानी पुरुष को कोई दुख अथवा भय नहीं होता। मिथ्या प्रेत के अधिष्ठान स्तम्भ को पहचान लेने पर पूर्व का भय और दुख समाप्त हो जाता है। वह अपने द्वारा अपना नाश नहीं करता है पूर्व में भी भगवान् श्रीकृष्ण ने स्पष्ट वर्णन किया है कि किस प्रकार हम अपने शत्रु या मित्र बन जाते हैं। जब हमारा निम्नस्तर का अहंकारकेन्द्रित व्यक्तित्व या मन हमारी उच्चतर ज्ञानवती बुद्धि के मार्गदर्शनानुसार कार्य करने के लिए उपलब्ध नहीं होता; तब वह मन हमारा शत्रु बन जाता है। यदि वाहन के ऊपर हमारा नियन्त्रण न रहे; तो वह वाहन हमारी सेवा करने के स्थान पर हमारे नाश का ही कारण बन जाता है। जिस पुरुष ने सर्वत्र रमण कर रहे परमात्मा का दर्शन कर लिया है; उसका मन कभी भी अपनी दुष्ट छाया से परमात्मा के वैभव को आच्छादित नहीं कर सकता। इससे वह परम गति को प्राप्त होता है आत्मअज्ञान तथा तज्जनित मिथ्याज्ञान के कारण हमारे शुद्ध आत्मस्वरूप पर आवरण पड़ा रहता है। इस अविद्या के कारण मनुष्य न केवल अपने स्वरूप को नहीं जानता; वरन् स्वरूप से सर्वथा भिन्न देहादि अनात्म उपाधियों को ही अपना स्वरूप मान लेता है। परिणामत उसका व्यवहार अनुचित और जीवन का लक्ष्य अधिकाधिक विषयोपभोग के अतिरिक्त और कुछ नहीं होता। इस लक्ष्य को पाने के लिये वह ऐसे हीन कर्म करता है; जो स्वयं के लिये और समाज के लिये भी दुखकारक और हानिकारक होते हैं। वह किसी भी स्थान पर परमात्मा की महानता और कीर्ति का दर्शन नहीं कर सकता। परन्तु; जब वह विवेक वैराग्यादि साधनों से सम्पन्न होकर आत्मबोध प्राप्त करता है; तब अज्ञानसहित मिथ्याज्ञान की सर्वथा निवृत्ति हो जाती है; और वह परम गति को प्राप्त होता है। सभी जीवों के गुण और कर्मों में भेद दिखाई देने के कारण यह मानना होगा कि आत्माएं अनेक हैं; एक नहीं। इस मत का खण्डन करते हुये भगवान् कहते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.29।। निश्चय ही, वह पुरुष सर्वत्र सम भाव से स्थित परमेश्वर को समान
-हुआ आत्मा (स्वयं) के द्वारा आत्मा (स्वयं) का नाश नहीं करता है, इससे वह
-परम गति को प्राप्त होता है।।
+॥13.29॥ निश्चय ही, वह पुरुष सर्वत्र सम भाव से स्थित परमेश्वर को समान हुआ आत्मा (स्वयं) के द्वारा आत्मा (स्वयं) का नाश नहीं करता है, इससे वह परम गति को प्राप्त होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+क्योंकि जो पुरुष सबमें समभावसे स्थित परमेश्वरको समान देखता हुआ अपनेद्वारा अपनेको नष्ट नहीं करता[३_२८], इससे वह परमगतिको प्राप्त होता है॥२८॥  
+सम्बन्ध—इस प्रकार नित्य विज्ञानानन्दघन आत्मतत्त्वको सर्वत्र समभावसे देखनेका महत्त्व और फल बतलाकर अब अगले श्लोकमें उसे अकर्ता देखनेवालेकी महिमा कहते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.29॥ हर जगह इश्वर को एक सा अवस्थित देखता हुआ जो मनुष्य सर्वत्र समता से देखता है, वह अपने ही आत्मन द्वारा अपनी हिंसा नहीं करता, इसलिये वह परम पति को प्राप्त करता है ।
 </details>
 </details>
 

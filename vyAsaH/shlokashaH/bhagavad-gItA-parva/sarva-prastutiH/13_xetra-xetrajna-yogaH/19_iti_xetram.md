@@ -16,7 +16,7 @@ title = "19 इति क्षेत्रम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/19_iti_xetram.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 इति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतः।  
 मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यते॥13.19॥
@@ -41,6 +41,7 @@ title = "19 इति क्षेत्रम्"
 ॥13.18॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.19॥ उपसंहरन्न् उक्त-याथात्म्य-ज्ञानस्य फलं चाह -- **इति** इति श्लोकेन।
@@ -50,6 +51,7 @@ title = "19 इति क्षेत्रम्"
 एवं "महाभूतान्य् अहङ्कारः" (गीता 13।5) इत्यादिना "सङ्घातश् चेतना धृतिः" (गीता 13।6) इत्य् अन्तेन क्षेत्र-तत्त्वं समासेनोक्तम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This is a brief description of the principle of Ksetra - i.e., the text beginning with 'The great elements, the Ahankara' (13.5) and ending with 'An association' (13.6).
@@ -59,6 +61,7 @@ This is a brief description of the principle of Ksetra - i.e., the text beginnin
 "अमानित्वम्" (गीता 13।7) इत्यादिना "तत्त्व-ज्ञानार्थ-दर्शनम्" (गीता 13।11) इत्य् अन्तेन ज्ञातव्यस्यात्म-तत्त्वस्य ज्ञान-साधनम् उक्तम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Knowledge' which is the means for attaining the comprehension of the principle known as the self has been taught in the text beginning with 'Modesty' (13.7) and ending with 'Reflection for attainment of knowledge of truth' (13.11).
@@ -68,6 +71,7 @@ This is a brief description of the principle of Ksetra - i.e., the text beginnin
 "अनादिमत् परम्" (गीता 13।12) इत्यादिना "हृदि सर्वस्य विष्ठितम्" (गीता 13।17) इत्य् अन्तेन ज्ञेयस्य क्षेत्रज्ञस्य याथात्म्यं च सङ्क्षेपेण **उक्तम्**।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The nature of Ksetrajna (the self) which is the object of knowledge has also been concisely taught by the text beginning with 'The beginningless brahman having Me for the Highest' (13.12) and ending with 'present in the heart of all' (13.17).
@@ -79,6 +83,7 @@ The nature of Ksetrajna (the self) which is the object of knowledge has also bee
 असंसारित्व-प्राप्तये उपपन्नो भवतीत्य् अर्थः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 My devotee, on knowing this, i.e., the truth about the Ksetra, the truth about the means for attaining the nature of the self as distinct from the Ksetra, and the truth about the Ksetrajna, becomes worthy to attain My state of being. What is called My state of being is My own nature (Svabhava), namely, the transcendence of transmigratory existence. The meaning is that he becomes worthy to attain the state of freedom for transmigratory existence.
@@ -96,6 +101,7 @@ My devotee, on knowing this, i.e., the truth about the Ksetra, the truth about t
 अथात्यन्त-विविक्त-स्वभावयोः प्रकृत्यात्मनोः संसर्गस्यानादित्वं, संसृष्टयोर् द्वयोः कार्य-भेदः, संसर्ग-हेतुश् चोच्यते --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Next (1) the beginninglessness of the conjunction between the Prakrti and the self which are completely distinct, (2) the difference in the workings of these two when they are associated with each other, and (3) the cause of this conjunction - these are treated:
@@ -105,7 +111,26 @@ Next (1) the beginninglessness of the conjunction between the Prakrti and the se
 
 <details><summary>Govindacharya</summary>
 
-'Matter and Spirit, know, are both beginningless. Know that passions as well as virtues are matter-born.'
+'It is the light even of lights and is said to be beyond darkness (tamas); wisdom-knowable; wisdom-gainable; centred in every heart.'
+
+Lights are such as those of sun, fire, gem etc., Light of these lights means that which illuminates these or that by the light of which these lights are seen, meaning light of knowledge before which all the luminaries, the sun etc., shine. As for lamp-light and the rest, they but dispel the darkness intervening between the sense of (sight) and its object; the illuminating power of these lights is but limited to such work. (Not so the light of the soul). It is said to be beyond darkness (tamas). The term tamas is designatory of the subtle condition of prakṛiti (=matter). It (soul) transcends even this subtle principle..
+
+Hence jñānam-jñeyam=Comprehensible by intellect or knowledge) as that which is characterized by intelligence (or consciousness=jñānākāra).
+
+It is jñāna gamyam=wisdom-gainable or that what can be reached by wisdom embodied in the qualities: 'Reverence' etc., or by qualities which constitute knowledge by means of which to gain wisdom.
+
+Centred in every heart=Present or seated in the hearts of all creatures, man etc. in a pronounced form.
+
+Thus, a concise description of what constitutes the principle of Kshetra has been given beginning with: 'The great Elements, Ahaṅkāra etc.,' (Gī: XII-5). and ending with: '.........the aggregate, the basis for the soul (Gī: XIII-6); of the Knowledge-means by which to know the Knowable soul-principle in; 'Reverence etc' (Gī: XIII-7) up to: 'Meditation of Knowledge regarding (spiritual) truths' (Gī: XIII-11) and of the truths regarding the Knowable or Kshetrajña-principle, in: 'Beginningless having Me as Goal etc' (Gī: XIII-12) up to: 'Centred in every heart' (Gī: XIII-17).
+
+My bhakta knowing this = knowing the truths regarding (1) Kshetra, (2) the means by which to reach the (or realize) soul-nature as distinct from Kshetra, and (3) Kshetrajña.
+
+Is fitted for My state: My state is My nature, different from saṁsāra (material mundane existence). To reach this state he becomes competent.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“This is how Kshethra (the field, the body, the means of enjoyment of karma-phalam), Knowledge and the object of Knowledge (the Self) have been briefly told. By knowing these, My devotee becomes eligible to attain My own nature (My state of being, Svabhaava - to become like Me, Bhagavaan Sri-Krishna – the state of freedom from the vicious, repeated and innumerable cycles of Births-&-Deaths).
 </details>
 </details>
 
@@ -117,138 +142,176 @@ Next (1) the beginninglessness of the conjunction between the Prakrti and the se
 <details><summary>शङ्करः</summary>
 
 ॥13.19॥ -- **इति** एवं **क्षेत्रं** महा-भूतादि धृत्य्-अन्तं **तथा ज्ञानम्** अमानित्वादि  
-तत्त्व-ज्ञानार्थ-दर्शन-पर्यन्तं **ज्ञेयं च** ज्ञेयं यत् तत् इत्यादि तमसः परमुच्यते (गीता 13।17) इत्य्-एवम्-अन्तम् **उक्तं समासतः** संक्षेपतः।  
-एतावान् सर्वः हि वेदार्थः गीतार्थश् च उपसंहृत्य उक्तः।  
-अस्मिन् सम्यग्-दर्शने कः अधिक्रियते  
-इति उच्यते -- **मद्-भक्तः** मयि ईश्वरे सर्वज्ञे परम-गुरौ वासुदेवे समर्पित-सर्वात्मभावः यत् पश्यति शृणोति स्पृशति वा सर्वम् एव भगवान् वासुदेवः इत्य्-एवं-ग्रहाविष्ट-बुद्धिः मद्-भक्तः।  
-स **एतत्** यथोक्तं सम्यग्-दर्शनं **विज्ञाय;** **  
-मद्-भावाय** मम भावः मद्-भावः परमात्मभावः तस्मै मद्-भावाय **उपपद्यते** मोक्षं गच्छति॥  
-तत्र सप्तमे ईश्वरस्य द्वे प्रकृती उपन्यस्ते; परापरे क्षेत्र-क्षेत्रज्ञ-लक्षणे एतद्योनीनि भूतानि इति च उक्तम्।  
-क्षेत्र-क्षेत्रज्ञ-प्रकृति-द्वययोनित्वं कथं भूतानाम् इति अयम् अर्थः अधुना उच्यते --,
-</details>
+तत्त्व-ज्ञानार्थ-दर्शन-पर्यन्तं **ज्ञेयं च** ज्ञेयं यत् तत् इत्यादि तमसः परमुच्यते (गीता 13।17) इत्य्-एवम्-अन्तम् **उक्तं समासतः** संक्षेपतः।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.19॥ -- **इति** एवं **क्षेत्रं** महाभूतादि धृत्यन्तं **तथा ज्ञानम्** अमानित्वादि तत्त्वज्ञानार्थदर्शनपर्यन्तं **ज्ञेयं च** ज्ञेयं यत् तत् इत्यादि तमसः परमुच्यते (गीता 13।17) इत्येवमन्तम् **उक्तं समासतः** संक्षेपतः। एतावान् सर्वः हि वेदार्थः गीतार्थश्च उपसंहृत्य उक्तः। अस्मिन् सम्यग्दर्शने कः अधिक्रियते इति उच्यते -- **मद्भक्तः** मयि ईश्वरे सर्वज्ञे परमगुरौ वासुदेवे समर्पितसर्वात्मभावः यत् पश्यति शृणोति स्पृशति वा सर्वमेव भगवान् वासुदेवः इत्येवंग्रहाविष्टबुद्धिः मद्भक्तः। स **एतत्** यथोक्तं सम्यग्दर्शनं **विज्ञाय;** **मद्भावाय** मम भावः मद्भावः परमात्मभावः तस्मै मद्भावाय **उपपद्यते** मोक्षं गच्छति॥ तत्र सप्तमे ईश्वरस्य द्वे प्रकृती उपन्यस्ते; परापरे क्षेत्रक्षेत्रज्ञलक्षणे एतद्योनीनि भूतानि इति च उक्तम्। क्षेत्रक्षेत्रज्ञप्रकृतिद्वययोनित्वं कथं भूतानामिति अयमर्थः अधुना उच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.19 Iti, thus; uktam, has been spoken-commencing from 'I shall speak
-of that which is to be known' (12) and ending with 'It is spoken of as
-beyond darkness' (17); samasatah, in brief; the ksetram, field
--beginning with the 'great elements' and ending with 'for titude' (5,6);
-tatha, as also; jnanam, Knowledge-beginning from 'humility' (7) and
-ending with 'contemplation on the Goal of the knowledge of Reality'
-(11); and the jneyam, Knowable. All this has been stated by way of
-summarizing the purport of the Vedas and the Gita. Who is fit for this
-true knowledge; The answer is: madbhaktah, My devotee, who attributes
-the fact of being the Self of all to Me who am God, Vasudeva, the
-Omniscient, the supreme Teacher, (and) whose conviction has been
-saturated with the idea that whatever he sees, hears or touches, all
-that verily is Lord Vasudeva. Vijnaya, by understanding; etat, this, the
-aforesaid true knowledge; he upa-padyate, becomes alified; mad-bhavaya,
-for My State (bhava) -the State of being the supreme Self; for that
-State of Mine. He attains Liberation. There in the Seventh Chapter have
-been presented the two aspects \[Cf. 15.16-18.\] of God, viz the higher
-and the lower, characterized as the field and the Knower of the field.
-And it has also been said, '(Understand thus) that all things have these
-as their source' (7.6). The explanation as to how creatures have the two
-aspects, the field and the Knower of the field, as their source is now
-being stated:
+13.19 Iti, thus; uktam, has been spoken-commencing from 'I shall speak of that which is to be known' (12) and ending with 'It is spoken of as beyond darkness' (17); samasatah, in brief; the ksetram, field -beginning with the 'great elements' and ending with 'for titude' (5,6); tatha, as also; jnanam, Knowledge-beginning from 'humility' (7) and ending with 'contemplation on the Goal of the knowledge of Reality' (11); and the jneyam, Knowable.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.19॥ उपर्युक्त समस्त अर्थका उपसंहार करनेके लिये यह श्लोक आरम्भ किया
-जाता है --, इस प्रकार यह महाभूतोंसे लेकर धृतिपर्यन्त क्षेत्रका
-स्वरूप;अमानित्व आदिसे लेकर तत्त्वज्ञानार्थदर्शन पर्यन्त ज्ञानका स्वरूप
-और ज्ञेयं यत्तत् यहाँ लेकर तमसः परमुच्यते यहाँतक ज्ञेयका स्वरूप;
-संक्षेपसे कह दिया गया। यह सब वेदोंका और गीताका अर्थ इकट्ठा करके कहा गया
-है। इस यथार्थ ज्ञानका अधिकारी कौन है; सो कहा जाता है -- मेरा भक्त
-अर्थात् मुझ सर्वज्ञ; परमगुरु; वासुदेव परमेश्वरमें अपने सारे भावोंको
-जिसने अर्पण कर दिया है। जिस किसी भी वस्तुको देखता; सुनता और स्पर्श करता
-है; उस सबमें सब कुछ भगवान् वासुदेव ही है ऐसी निश्चित बुद्धिवाला जो मेरा
-भक्त है। वह उपर्युक्त यथार्थ ज्ञानको समझकर मेरे भावको अर्थात् मेरा जो
-परमात्मभाव है; उसको प्राप्त करनेमें समर्थ होता है; अर्थात् मोक्ष लाभ कर
-लेता है।
+॥13.19॥ उपर्युक्त समस्त अर्थका उपसंहार करनेके लिये यह श्लोक आरम्भ किया जाता है --, इस प्रकार यह महाभूतोंसे लेकर धृतिपर्यन्त क्षेत्रका स्वरूप;अमानित्व आदिसे लेकर तत्त्वज्ञानार्थदर्शन पर्यन्त ज्ञानका स्वरूप और ज्ञेयं यत्तत् यहाँ लेकर तमसः परमुच्यते यहाँतक ज्ञेयका स्वरूप; संक्षेपसे कह दिया गया।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.18॥ त्वमर्थशुद्ध्यर्थं सविकारं क्षेत्रं पदवाक्यार्थविवेकसाधनं
-चामानित्वादि तत्पदार्थं च शुद्धं तद्भावोक्त्यर्थमुक्त्वा तेषां
-फलमुपसंहरति -- **यथोक्तेति।** पूर्वार्धं विभजते -- **इत्येवमिति।**
-वक्तव्यान्तरे सति किमिति त्रितयमेव संक्षिप्योपसंहृतं तत्राह --
-**एतावानिति।** उत्तरार्धमाकाङ्क्षाद्वारावतारयति -- **अस्मिन्निति।**
-ईश्वरे समर्पितसर्वात्मभावमेवाभिनयति -- **यत्पश्यतीति।** विज्ञाय
-लब्ध्वेत्यर्थः।
+॥13.18॥ त्वमर्थशुद्ध्यर्थं सविकारं क्षेत्रं पदवाक्यार्थविवेकसाधनं चामानित्वादि तत्पदार्थं च शुद्धं तद्भावोक्त्यर्थमुक्त्वा तेषां फलमुपसंहरति -- **यथोक्तेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु महाबूद मुदल् त्रुदि(तैरियम्) वरैयिलुम् क्षेत्तिरम् ऎऩ्ऱुम् अव्वाऱे अमाऩित्तुवादि मुदल् तत्तुव ञाऩम् वरैयिलुम् ञाऩम् ऎऩ्ऱुम्, ञेय वस्तु ऎऩ्बदु ञेयम् यत्तत् मुदल् आरम्बित्तु तमस: परमुच्यदे वरैयिलुम् सुरुक्कमाग कूऱप्पट्टदु।
+
+</details>
+
+</details>
+
+  
+एतावान् सर्वः हि वेदार्थः गीतार्थश् च उपसंहृत्य उक्तः।   
+अस्मिन् सम्यग्-दर्शने कः अधिक्रियते  
+इति उच्यते -- **मद्-भक्तः** मयि ईश्वरे सर्वज्ञे परम-गुरौ वासुदेवे समर्पित-सर्वात्मभावः यत् पश्यति शृणोति स्पृशति वा सर्वम् एव भगवान् वासुदेवः इत्य्-एवं-ग्रहाविष्ट-बुद्धिः मद्-भक्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+All this has been stated by way of summarizing the purport of the Vedas and the Gita. Who is fit for this true knowledge; The answer is: madbhaktah, My devotee, who attributes the fact of being the Self of all to Me who am God, Vasudeva, the Omniscient, the supreme Teacher, (and) whose conviction has been saturated with the idea that whatever he sees, hears or touches, all that verily is Lord Vasudeva.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह सब वेदोंका और गीताका अर्थ इकट्ठा करके कहा गया है। इस यथार्थ ज्ञानका अधिकारी कौन है; सो कहा जाता है -- मेरा भक्त अर्थात् मुझ सर्वज्ञ; परमगुरु; वासुदेव परमेश्वरमें अपने सारे भावोंको जिसने अर्पण कर दिया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पूर्वार्धं विभजते -- **इत्येवमिति।** वक्तव्यान्तरे सति किमिति त्रितयमेव संक्षिप्योपसंहृतं तत्राह -- **एतावानिति।** उत्तरार्धमाकाङ्क्षाद्वारावतारयति -- **अस्मिन्निति।** ईश्वरे समर्पितसर्वात्मभावमेवाभिनयति -- **यत्पश्यतीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला वेदङ्गळिऩ् अर्त्तङ्गळुम्, कीदैयिऩ् अर्त्तङ्गळुम् इव्वळवुदाऩ् ऎऩ्ऱु कूऱप्पट्टदु। इन्द सम्यक् तर्सऩत् तिल् (यदार्त्त ञाऩत्तिल्) ऎवर् अदिगारि ऎऩ्ऱु कूऱप्पडुगिऱदु।
+
+ऎऩ्ऩुडैय पक्तऩ् ईस्वरऩाऩ, सर्वक्ञऩाऩ, परम् कुरु वाऩ वासुदेवऩाऩ ऎऩ्ऩिडत्तिल् वैत्त सर्वात्म पावऩै यिऩाल् ऎदैप् पार्क्किऱाऩो, केट्किऱाऩो, तॊडुगिऱाऩो अवै ऎल्लाम् पगवाऩ् वासुदेवऩे ऎऩ्ऱ निच्चयमाऩ पुत्ति ऎवऩुक्कु उळ्ळदो अवऩ् ऎऩ्ऩुडैय पक्तऩ्।
+
+</details>
+
+</details>
+
+  
+स **एतत्** यथोक्तं सम्यग्-दर्शनं **विज्ञाय;** **  
+मद्-भावाय** मम भावः मद्-भावः परमात्मभावः तस्मै मद्-भावाय **उपपद्यते** मोक्षं गच्छति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vijnaya, by understanding; etat, this, the aforesaid true knowledge; he upa-padyate, becomes alified; mad-bhavaya, for My State (bhava) -the State of being the supreme Self; for that State of Mine. He attains Liberation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिस किसी भी वस्तुको देखता; सुनता और स्पर्श करता है; उस सबमें सब कुछ भगवान् वासुदेव ही है ऐसी निश्चित बुद्धिवाला जो मेरा भक्त है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् सम्यक्तर्सऩत्तैक् कूऱप्पट्टवाऱु अऱिन्दु ऎऩ्ऩुडैय परमात्म पावत्तै अडैगिऱाऩो अवऩ् मोक्षत्तै अडैगिऱाऩ्।
+
+</details>
+
+</details>
+
+  
+तत्र सप्तमे ईश्वरस्य द्वे प्रकृती उपन्यस्ते; परापरे क्षेत्र-क्षेत्रज्ञ-लक्षणे एतद्योनीनि भूतानि इति च उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+There in the Seventh Chapter have been presented the two aspects \[Cf. 15.16-18.\] of God, viz the higher and the lower, characterized as the field and the Knower of the field. And it has also been said, '(Understand thus) that all things have these as their source' (7.6).
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गु एऴावदु अत्तियायत्तिल् ईस्वरऩुडैय क्षेत्र, क्षेत्रक्ञ रूबमाऩ परम्, अबरम् आगिय इरण्डु पिरगिरुदिगळ् उबदेसिक्कप्पट्टदु। (इन्द इरण्डु पिरगिरुदिगळुम्) ऎल्ला पूदङ् गळुक्कुम् कारणमाय् इरुक्किऩ्ऱऩ ऎऩ्ऱु कूऱप्पट्टदु। ऎल्ला पूदङ्गळुक्कु ऎव्वाऱु क्षेत्र क्षेत्रक्ञ रूबमाऩ इरण्डु प्रक्रुदिगळुम् कारणमागिऱदु ऎऩ्ऱ इन्द अर्त्तत्तै इप्पॊऴुदु कूऱुगिऱार्।
+
+</details>
+
+</details>
+
+  
+क्षेत्र-क्षेत्रज्ञ-प्रकृति-द्वययोनित्वं कथं भूतानाम् इति अयम् अर्थः अधुना उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The explanation as to how creatures have the two aspects, the field and the Knower of the field, as their source is now being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह उपर्युक्त यथार्थ ज्ञानको समझकर मेरे भावको अर्थात् मेरा जो परमात्मभाव है; उसको प्राप्त करनेमें समर्थ होता है; अर्थात् मोक्ष लाभ कर लेता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विज्ञाय लब्ध्वेत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.19॥ उक्तम् अर्थ-जातमुपसंहरति -- **इतीति।** क्षेत्रं
-महा-भूतादि-धृत्यन्तम्।  
-ज्ञानं ज्ञान-साधनम् अमानित्वादि
-तत्त्व-ज्ञानार्थ-दर्शनान्तम्।  
-ज्ञेयम् अनादि-मत्परम् इत्यादि धिष्ठितमित्यन्तम्।
-श्रुतिभ्यः स्मृतिभ्यश् च समासतः संक्षेपत उक्तम्।  
-मद्भक्त एतत् त्रयं
-विज्ञाय मद्-भावाय ब्रह्म-भावायोपपद्यते युक्तो भवति।  
-भक्त्यैव प्राप्यं
-ब्रह्म यत् प्राप्य ब्रह्मैव भवति।  
-तथा च श्रुतिःयस्य देवे परा भक्तिर् यथा
-देवे तथा गुरौ।  
+॥13.19॥ उक्तम् अर्थ-जातमुपसंहरति -- **इतीति।** क्षेत्रं महा-भूतादि-धृत्यन्तम्।  
+ज्ञानं ज्ञान-साधनम् अमानित्वादि तत्त्व-ज्ञानार्थ-दर्शनान्तम्।  
+ज्ञेयम् अनादि-मत्परम् इत्यादि धिष्ठितमित्यन्तम्। श्रुतिभ्यः स्मृतिभ्यश् च समासतः संक्षेपत उक्तम्।  
+मद्भक्त एतत् त्रयं विज्ञाय मद्-भावाय ब्रह्म-भावायोपपद्यते युक्तो भवति।  
+भक्त्यैव प्राप्यं ब्रह्म यत् प्राप्य ब्रह्मैव भवति।  
+तथा च श्रुतिःयस्य देवे परा भक्तिर् यथा देवे तथा गुरौ।  
 तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः इति।  
-ब्रह्म वेद
-ब्रह्मैव भवति इति च।
+ब्रह्म वेद ब्रह्मैव भवति इति च।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥13.19॥ प्रतिज्ञातार्थमुपपाद्योपसंहरति -- इतीति।  
-इत्य्-एवं क्षेत्रं
-महाभूतादि-धृत्यन्तं; तथा ज्ञानम् अमानित्वादि  
-तत्त्व-ज्ञानार्त-दर्शनावसानं;
-ज्ञेयं च ज्ञेयं यत् तद् इत्यादि तमसः परमुच्यत इत्य्-एवम्-अन्तमुक्तं।  
-हृदि
-सर्वस्य विष्ठितमित्यन्तमित्य् आधुनिकानाम् उक्तस् तु नादर्तव्या।
-ज्ञानादेर् ज्ञेय-प्रवचन-परत्वे ऽस्वरसस्योक्तत्वात्।  
-वसिष्ठादिभिर् यद् विस्तरेण
-गीतं तत्समासतः संक्षेपतो मया प्रतिपादितं एतावान् एव सर्व-वेदार्थो
-गीतार्थश्चातः संक्षिप्य भगवतोपसंहृत्योक्तः।  
-यथोक्त-सम्यग्-दर्शने
-को ऽधिकारित्यत आह।  
-मयि सर्वेश्वरे सर्वज्ञे परमगुरौ भगवति वासुदेवे
-यच् छ्रणोति स्पृशति पश्यति आस्वादयति जिघ्रति वा सर्वेमेव
-श्री-भगवान् वासुदेव इत्य्-एवं ग्रहाविष्ट-बुद्धितया समर्पित-सर्वात्मभावो
-मद्-भक्तः एतादृशः सन्नेतद्यथोक्तं क्षेत्र-ज्ञान-ज्ञयानां याथात्म्यं विज्ञाय
-मद्-भवाय परमात्मभावाय मोक्षायोपपद्यते योग्यो भवतीत्यर्थः।
+इत्य्-एवं क्षेत्रं महाभूतादि-धृत्यन्तं; तथा ज्ञानम् अमानित्वादि  
+तत्त्व-ज्ञानार्त-दर्शनावसानं; ज्ञेयं च ज्ञेयं यत् तद् इत्यादि तमसः परमुच्यत इत्य्-एवम्-अन्तमुक्तं।  
+हृदि सर्वस्य विष्ठितमित्यन्तमित्य् आधुनिकानाम् उक्तस् तु नादर्तव्या। ज्ञानादेर् ज्ञेय-प्रवचन-परत्वे ऽस्वरसस्योक्तत्वात्।  
+वसिष्ठादिभिर् यद् विस्तरेण गीतं तत्समासतः संक्षेपतो मया प्रतिपादितं एतावान् एव सर्व-वेदार्थो गीतार्थश्चातः संक्षिप्य भगवतोपसंहृत्योक्तः।  
+यथोक्त-सम्यग्-दर्शने को ऽधिकारित्यत आह।  
+मयि सर्वेश्वरे सर्वज्ञे परमगुरौ भगवति वासुदेवे यच् छ्रणोति स्पृशति पश्यति आस्वादयति जिघ्रति वा सर्वेमेव श्री-भगवान् वासुदेव इत्य्-एवं ग्रहाविष्ट-बुद्धितया समर्पित-सर्वात्मभावो मद्-भक्तः एतादृशः सन्नेतद्यथोक्तं क्षेत्र-ज्ञान-ज्ञयानां याथात्म्यं विज्ञाय मद्-भवाय परमात्मभावाय मोक्षायोपपद्यते योग्यो भवतीत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.19॥ उक्तं क्षेत्रादिकमधिकारिणं फलं च वदन्नुपसंहरति -- इति
-क्षेत्रम् इति।  
-इति अनेन पूर्वोक्तेन प्रकारेण क्षेत्रं महा-भूतादि-धृत्यन्तं;
-तथा ज्ञानं अमानित्वादि-तत्त्व-ज्ञानार्थ-दर्शनान्तं; ज्ञेयं च अनादि-मत्परं
-ब्रह्म धिष्ठितमित्यन्तं; श्रुतिभ्यः स्मृतिभ्यश् चाकृष्य त्रयम् अपि
-मन्द-बुद्ध्य्-अनुग्रहाय मया संक्षेपेणोक्तम्।  
-एतावान् एव हि सर्वो वेदार्थो
-गीतार्थश् च।  
-अस्मिंश्च पूर्वाध्यायोक्त-लक्षणो मद्भक्त एवाधिकारीत्याह --
-मद्भक्त इति।  
-मद्-भक्तः मयि भगवति वासुदेवे परमगुरौ समर्पित-सर्वात्मभावो
-मद्-एक-शरणः स एतद् यथोक्तं क्षेत्रं ज्ञानं ज्ञेयं च विज्ञाय विवेकेन विदित्वा
-मद्-भावाय सर्वानर्थ-शून्य–परम् आनन्द-भावाय मोक्षायोपपद्यते मोक्षं प्राप्तुं
-योग्यो भवति।  
+॥13.19॥ उक्तं क्षेत्रादिकमधिकारिणं फलं च वदन्नुपसंहरति -- इति क्षेत्रम् इति।  
+इति अनेन पूर्वोक्तेन प्रकारेण क्षेत्रं महा-भूतादि-धृत्यन्तं; तथा ज्ञानं अमानित्वादि-तत्त्व-ज्ञानार्थ-दर्शनान्तं; ज्ञेयं च अनादि-मत्परं ब्रह्म धिष्ठितमित्यन्तं; श्रुतिभ्यः स्मृतिभ्यश् चाकृष्य त्रयम् अपि मन्द-बुद्ध्य्-अनुग्रहाय मया संक्षेपेणोक्तम्।  
+एतावान् एव हि सर्वो वेदार्थो गीतार्थश् च।  
+अस्मिंश्च पूर्वाध्यायोक्त-लक्षणो मद्भक्त एवाधिकारीत्याह -- मद्भक्त इति।  
+मद्-भक्तः मयि भगवति वासुदेवे परमगुरौ समर्पित-सर्वात्मभावो मद्-एक-शरणः स एतद् यथोक्तं क्षेत्रं ज्ञानं ज्ञेयं च विज्ञाय विवेकेन विदित्वा मद्-भावाय सर्वानर्थ-शून्य–परम् आनन्द-भावाय मोक्षायोपपद्यते मोक्षं प्राप्तुं योग्यो भवति।  
 यस्य देवे परा भक्तिर् यथा देवे तथा गुरौ।  
-तस्यैते कथिता
-ह्यर्थाः प्रकाशन्ते महात्मनः इति श्रुतेः।  
-तस्मात् सर्वदा मद्-एक-शरणः
-सन्नात्म-ज्ञान-साधनान्येव परम-पुरुषार्थलिप्सुर् अनुवर्तेत तुच्छ-विषय-भोगस्पृहां
-हित्वेत्य् अभिप्रायः।
+तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः इति श्रुतेः।  
+तस्मात् सर्वदा मद्-एक-शरणः सन्नात्म-ज्ञान-साधनान्येव परम-पुरुषार्थलिप्सुर् अनुवर्तेत तुच्छ-विषय-भोगस्पृहां हित्वेत्य् अभिप्रायः।
 </details>
 
 <details><summary>रामरायः - १९</summary>
@@ -338,7 +401,19 @@ being stated:
 
 <details><summary>Mahadeva Sastri</summary>
 
-Know thou that Prakriti as well as Purusha are both beginningless; and know thou also that all forms and qualities are born of Prakriti.
+Thus the Kshetra, as well as knowledge and the Knowable, have been briefly set forth. My devotee, on knowing this, is fitted for My state.
+
+Now, with a view to cheer up Arjuna who seemed dejected at the thought of the knowledge (of Brahman) being very difficult of attainment, the Lord says: Knowledge, such as humility (xiii. 7-11); the Knowable, as described in xiii. 12-17; and the same thing, viz., the Knowable, which, when known, forms the fruit of knowledge and is therefore said to be the Goal of knowledge, and which as a thing to be known forms the Knowable: these three (knowledge, the Knowable, and the Goal of knowledge) are implanted pre-eminently in the heart (buddhi) of every living being; it is indeed there that the three are distinctly manifested.
+
+Here follows the verse which concludes the subject just treated of:
+
+Thus the Kshetra, described above (xiii-5-6), beginning with the ‘Great elements’ and ending with ‘firmness;’ knowledge, comprising the attributes which have been enumerated, beginning with ‘humility’ and ending with ‘perception of the end of the knowledge of truth' (xiii. 7-11); and the Knowable, described in xiii -12-17;—these have been set forth in brief.
+
+Such, indeed, is the whole doctrine, the doctrine of the Vedas and the doctrine of the Gîtá, taught in brief.
+
+(Question) :—Who is fit to attain this right knowledge?
+
+(Answer) :—He who is devoted to Me, who regards Me—Vâsudeva, the Supreme Lord, the Omniscient, the Supreme Guru—as the Self (Soul, Essence) of everything, i. e., he who is possessed (as it were) with the idea that all that he sees or hears or touches is nothing but the Lord, Vâsudeva. Thus devoted to Me, and having attained the right knowledge described above, he is fit to attain to My state, i. e., he attains moksha.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -379,6 +454,26 @@ Know thou that Prakriti as well as Purusha are both beginningless; and know thou
 तत्-प्रकृति-द्वयस्य स्वाज्ञान-कालम् आरभ्य  
 स्वज्ञानावधिस्थायित्वेनानादित्वमाचष्टे—प्रकृतिमिति पञ्चभिः—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-यथोक्तार्थोपसंहारार्थोऽयं श्लोक आरभ्यते-इति क्षेत्रमिति । व्याख्या-इति-एवम्, क्षेत्रं महाभूतादि धृत्यन्तम्, तथा ज्ञानममानित्वादि तत्त्वज्ञानार्थदर्शनपर्यन्तम् ज्ञानसाधनजातम् ज्ञेयं च ऽज्ञेयं यत् तत्प्रवक्ष्यामिऽ इत्यादि ऽतमसः परमुच्यतेऽ इत्येवमन्तम्, समासतः संक्षेपतः, उक्तं-कथितम् । "अस्मिन् सम्यग्दर्शने कोऽधिक्रियते इति उच्यते-मद्भक्तःमयि-ईश्वरे सर्वज्ञे परमगुरौ वासुदेवे समर्पितसर्वात्मभावो ऽयत्पश्यामि, शृणोमि स्पृशामि वा तत् सर्वं भगवान् वासुदेव एवऽ इत्येवंग्रहाविष्टबुद्धिर्मद्भक्तः सः" (इति भाष्यार्थः) एतद् यथोक्तं सम्यग्दर्शनं विज्ञाय लब्ध्वा मद्भावाय मम भावो मद्भावः--परमात्मभावस्तस्मै उपपद्यते कल्पते मोक्षं गच्छतीत्यर्थः । तथा च श्रुतिः-ऽयस्य देवे परा भक्तिर्यथा देवे तथा गुरौ । तस्यैते कथिता ह्यर्थाः प्रकाशन्ते-महात्मनः ॥ऽ ( ) ऽब्रह्मवेद ब्रह्मैव भवतिऽ (मु.) इति च । ननु वक्तव्यान्तरे अवशिष्टे सति किमिति त्रितयमेव संक्षिप्योपसंहृतम् ? तत्राह भगवान् भाष्यकारः--ऽएतावान् सर्वो हि वेदार्थो गीतार्थश्चोपसंहृत्य उक्तःऽ इति । अवतरणम्-प्रकृतिमित्यादिवक्ष्यमाणं नाऽनन्तरपूर्वग्रन्थसंबन्धि, किन्तु व्यवहितपूर्वग्रन्थसम्बद्धं विद्यते । तथाहि सप्तमेऽध्याये ईश्वरस्य द्वे प्रकृती उपन्यस्ते पराऽपरे क्षेत्रक्षेत्रज्ञलक्षणे । ऽभूमिरापोऽनलो वायुःऽ इत्यादिना श्लोकेन (अपरेयमितस्त्वन्याम्) इत्यादिना च श्लोकेन । ततश्च ऽएतद्योनीनि भूतानिऽ इत्यनेन तयोः प्रकृत्योः सकलभूतयोनित्वमुक्तम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इत्येवं क्षेत्रम् ऽमहाभूतानिऽ इत्यादि ऽचेतना धृतिःऽ इत्यन्तम्, तथा ज्ञानम् ऽअमानित्वम्ऽ इत्यादि ऽतत्त्वज्ञानार्थदर्शनम्ऽ इत्यन्तम्, ज्ञेयं च ऽअनादिमत्परम्ऽ इत्यादि ऽसर्वस्य हृदि धिष्ठितम्ऽ इत्यन्तं समासतः मंक्षेपेण मया तुभ्यमुक्तम्। एतावानेव हि सर्ववेदार्थो गीताशास्त्रार्थश्च; अत्र च मद्भक्त एवाधिकारीत्याह— मद्भक्त इति। एतच्च मद्भक्तो विज्ञाय मद्भावाय ब्रह्मत्वायोपपद्यते योग्यो भवति; ऽब्रह्म वेद ब्रहौव भवतिऽ ऽस एव तदभवत्ऽ इत्यादिश्रुतेरिति भावः ।  
+तदनेन ग्रन्थेन ऽतत्क्षेत्रं यच्च यादृक्चऽ इत्येतद्व्याख्यातम्। इदानीम् ऽयद्विकारि यतश्च यत्ऽ इत्येतत्साधेन व्याचष्टे—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+·संहरति । इति क्षेत्रमिति । इति अनेन प्रकारेण क्षेत्रं ऽ महाभूतानिऽ इत्यारभ्य ऽधृत्यंतंऽ शरीरं तथा ज्ञानं ऽअमानित्वादितत्त्वज्ञानार्थदर्शनांतंऽ ज्ञानसाधनं चेत्यपरं ज्ञेयं ऽअनादिमत्परं ब्रह्मऽ इत्यारभ्य ऽहृदि सर्वस्य विष्ठितंऽ इत्यंतं ज्ञानार्हं समासतः संक्षेपेण उक्तं कथितम् । मया इति शेषः। ततः किं इत्यत आह । मद्भक्तः मां अनन्यत्वेन भजतीति मद्भक्तः एतत् क्षेत्रादित्रयं विज्ञाय स्वरूपलक्षणया चेत्यपरं तटस्थलक्षणया ज्ञात्वा मद्भावाय मम भावः मद्भावः तस्मै मम स्वरूपभवनाय उपपद्यते योग्यो भवति । हेयत्वेन त्याज्यत्वेन क्षेत्रं ज्ञात्वा स्वरूपज्ञानेन प्रत्यग्ब्रह्मरूपेण अवतिष्ठति इत्यर्थः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+मद्भावाय मम भावायोपपद्यते मोक्षं गच्छति ।
 </details>
 </details>
 
@@ -389,26 +484,75 @@ Know thou that Prakriti as well as Purusha are both beginningless; and know thou
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥13.19॥ विकारार्न्तभावाज्ज्ञानसाधनं प्रथमत उक्तम्।
-बहुत्वात्साधनात्युपयोगात् प्रभावः।
+॥13.19॥ विकारार्न्तभावाज्ज्ञानसाधनं प्रथमत उक्तम्। बहुत्वात्साधनात्युपयोगात् प्रभावः।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥13.19॥ ननु ब्रह्मणि प्रतिपादिते केन साधनेनेदं बुद्ध्यारूढं भवेत्
-इत्याकाङ्क्षायां साधनं पश्चाद्वक्तव्यं तत्कुतः प्रथमत उक्तं इत्यत आह --
-**विकारे**ति। विकारेष्वन्तर्भावं ज्ञापयितुं
-तदनन्तरमुपोद्धातप्रक्रिययोक्तमिति भावः। उद्देशक्रमानुसारेणयतश्च यत्
-\[13।4\] इति प्रथममनुक्त्वास च यो यत्प्रभावश्च \[13।4\] इत्येतत्कुत
-उक्तमित्यत आह -- **बहुत्वादि**ति। सूचीकटाहनिर्माणादौ बहुत्वस्य
-प्राथम्यव्यभिचाराद्धेत्वन्तरोक्तिः। अलौकिकस्य प्रभावस्य बुद्धयारोहे हि
-साधनानामत्युपयोगः; न तु तावान् लौकिकस्य प्रेरकत्वस्यानुभवारोह इति
-ज्ञापयितुं ज्ञानसाधनानन्तरमेव प्रभाव उक्तः। तत्प्रसङ्गेन चेति भावः।
+॥13.19॥ ननु ब्रह्मणि प्रतिपादिते केन साधनेनेदं बुद्ध्यारूढं भवेत् इत्याकाङ्क्षायां साधनं पश्चाद्वक्तव्यं तत्कुतः प्रथमत उक्तं इत्यत आह -- **विकारे**ति। विकारेष्वन्तर्भावं ज्ञापयितुं तदनन्तरमुपोद्धातप्रक्रिययोक्तमिति भावः। उद्देशक्रमानुसारेणयतश्च यत् \[13।4\] इति प्रथममनुक्त्वास च यो यत्प्रभावश्च \[13।4\] इत्येतत्कुत उक्तमित्यत आह -- **बहुत्वादि**ति। सूचीकटाहनिर्माणादौ बहुत्वस्य प्राथम्यव्यभिचाराद्धेत्वन्तरोक्तिः। अलौकिकस्य प्रभावस्य बुद्धयारोहे हि साधनानामत्युपयोगः; न तु तावान् लौकिकस्य प्रेरकत्वस्यानुभवारोह इति ज्ञापयितुं ज्ञानसाधनानन्तरमेव प्रभाव उक्तः। तत्प्रसङ्गेन चेति भावः।
+</details>
+
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+उक्तमुपसंहृत्यत तज्ज्ञानं स्तूयते इतीति ॥ तत्र मद्भावपदमन्यथाप्रतीतिनिरासाय व्याचष्टे ॥ मद्भावायेति ॥
+
+यतश्च यत् स च य इति प्रतिज्ञातं वक्तुं प्रकृत्यादिस्वरूपमुच्यते ’प्रकृतिमिति ’ । तत्र प्रकृतिं पुरुषं चेत्युक्तमिति शेषः । उभाविक्युक्तस्य पुल्लिङ्गेनान्वयाय व्युत्क्रमः । अनेनोभावित्येतत् पृथग्वाक्यमित्युक्तं भवति । उभे अपीति सङ्ग्रहश्च । विकारांश्च गुणांश्चेत्यत्र विकारादीनां प्रकृतिः स्वतन्त्रं कारणमित्यन्यथाप्रतीतिम् इच्छादयो विकारा इत्युक्तत्वाद् गुणशब्दार्थमेव वदन् निराकरोति ॥ विकाराणामिति ॥ उपद्रष्टाऽनुमन्ता चेतीश्वरस्यैव स्वातन्त्र्यस्य वक्ष्यमाणत्वात् न प्रकृतेः स्वातन्त्र्यं, किन्तूपादानत्वमेवेत्यर्थः । नन्विच्छादिवत् सत्त्वादिगुणानामपि विकारत्वाद् विकारांश्च गुणांश्चेति पृथगुक्तिः किनिमित्तेत्यत
 </details>
 
 <details><summary>Subba Rau</summary>
 
-Prakriti and Purusha, know both these to be destitute of beginning. Know thou the modifications and qualities to be born of Prakriti.
+It is also called the light of lights; one that is beyond Tamas, wisdom, the known, the goal of knowledge, and it is seated in the heart of all.
+
+V. The light of lights : that gives light even to the great luminaries Sun, Moon, &c., Beyond Tamas : (1) not subject to the influence of Avyakta or Prakriti, (2) not subject to Mrityu or death or ignorance. Wisdom : a shining one. The known : that which knows itself. This epithet may also apply to the soul, but the self-realisation is in the gift of the absolute Lord.
+
+In reply to the common objection that the same thing cannot be the knower and the known it may be noted that the supreme nature of the Lord makes it possible. Hence His glory. The goal of knowledge : the thing to be reached by means of Aparoksha Gnana or direct realisation. It is seated……all : for the sake of facilitating contemplation (vide Sutra—). Since the all-pervading Lord is declared to assume forms more minute than an atom, the epithet, moving in 16 is also intelligible. (18.)
+
+A. In concluding the teaching, the knowledge of it is extolled thus :
+
+V. Kshetra: it has been explained as the great elements, &c. The changes caused by it have been given as desire, &c.
+
+The term Knowledge here means knowledge as well as the means to it. The means has been stated as the absence of self-praise, &c. The immediate step for direct realisation has been mentioned as the study of Sastras. Similarly the Gneya has been briefly explained. (19.)
+
+A. When the nature of the Impeller has to be explained after stating His glory and power, it is necessary first to know what the impelled is, so that the Impeller may be known. Purusha, &c., included under Kshetra being the impelled are now explained.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यते इत्यत्र मद्भावाय मयि भक्त्यै
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+अन्तर्भावशब्दस्तज्ज्ञानलक्षकः । ल्यब्लोपनिमित्ता पञ्चमी । ततश्चान्तर्भावज्ञानमुद्दिश्येति पर्यवस्यतीति भावेन व्याचष्टे– अन्तर्भावं ज्ञापयितुमिति ॥ अलौकिकस्येति ॥ वेदैकगम्यस्येत्यर्थः । लौकिकस्येति ॥ वेदे शब्देतरप्रमाणगृहीत-व्याप्तिकानुमानसिद्धस्येत्यर्थः । अनुमानं चेत्थम् । विमतं केनचिन्नियतम् अपर्याप्तशक्त्यादि-मत्त्वाद् रथादिवदिति । तर्हि स्वरूपोक्तिरसङ्गतेत्यत आह– तत्प्रसङ्गेनेति ॥ १९ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+॥ विकारेष्विति ॥ अमानित्वादिधर्माणामपि विकार-त्वादिति भावः । तदनन्तरं विकारनिरूपणानन्तरम् । उपोद्घातेति ॥ ब्रह्मणस्तद्धर्मणः बुद्ध्यारोहसम्पादकत्वेन आदावुक्तमित्यर्थः । प्रथममिति । ‘स च यः’ इत्याद्यपेक्षया प्रथमं ‘यतश्च यत् ’ इति प्रतिज्ञा, तस्योत्तरम् ‘उपद्रष्टा’ इति प्रथममनुक्त्वेत्यर्थः । इत्येतत्कुत इति ॥ इत्येतयोः प्रतिज्ञातयोर् उत्तरम् ‘अनादिमत्परं ब्रह्म इत्यादिना कुत उक्तमित्यर्थः । बहुत्वस्येति ॥ अनल्पत्वस्येत्यर्थः । हेत्वन्तरोक्तिः– ‘साधनात्युपयोगात्’ इति ॥ तद्विवरणम्– अलौकिकस्येत्यादि ॥ ‘यावान्’ इति शेषः । अनादिमत्त्वादिरूपालौकिक-प्रभावस्य अमानित्वादिधर्मरहितानां पुंसां लौकिकरीत्या बुद्धावनारोहेण अमानित्वादिसाधनानां प्रभावस्य बुद्ध्यारोहेऽत्युपयुक्तत्वाज् ज्ञानसाधनामानित्वादिनिरूपणानन्तरमेव प्रभावो निरूपितः । राजादेर्लोकप्रेरकत्वस्य दर्शनेन लोकरीत्या कथंचित्प्रेरकत्वस्य अमानित्वादिधर्मशून्यानामपि पुंसां बुद्ध्यारोहसम्भवेनामानित्वादेः प्रेरकत्वस्य बुद्ध्यारोहेऽत्युपयोगाभावाद् ज्ञानसाधनामानित्वादि-निरूपणानन्तरमेव उद्देशक्रमानुसारेण प्राप्तमपि ‘यतश्च यद् इत्यस्योत्तरं नोक्तमित्याशयः । नन्वेवं ज्ञानसाधननिरूपणानन्तरं प्रभावस्य निरूपणमस्तु । ‘स च यः’ इत्युक्तप्रेरकस्वरूपस्य तदनन्तरं निरूपणे का सङ्गतिः? इत्यत आह– तत्प्रसङ्गेनेति ॥ प्रभावनिरूपणप्रसङ्गेनेत्यर्थः । ‘अनादिमद् इत्यादिप्रभावप्रतिपादकशब्दस्य विशेष्यापेक्षायां ‘परं ब्रह्म’ इत्युक्तौ ‘स च यः’ इति प्रेरकस्वरूपनिरूणं च तेन लब्धमिति भावः ॥ १९ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ कुतः कस्मात् प्रयोजनात् किमर्थमिति यावत् । भाष्येऽन्तर्भावशब्दस्तज्ज्ञापनलक्षकः । पञ्चमी ल्यब्लोपनिमित्ता । तथा च ‘अन्तर्भाव-ज्ञापनमुद्दिश्य’ इति लभ्यत इति भावेन तत्र निर्गलितं दर्शयति– विकारेष्वन्तर्भावं ज्ञापयितु-मिति ॥ तदनन्तरं विकारनिरूपणानन्तरम् । उपोद्धातेति ॥ अलौकिकब्रह्मतद्धर्मान् बुद्धिमारोहयितुम् अमानित्वादिसाधनं ज्ञेयनिरूपणात् पूर्वमित्यर्थः । बहुत्वस्य अनल्पत्वस्य । हेत्वन्तरोक्तिः ‘साधनात्युपयोगात्’ इति हेत्वन्तरोक्तिः ।
+
+भाष्योक्तमत्युपयोगं दर्शयति– अलौकिकस्येति ॥ सर्वलोकविलक्षणतया आगमैकवेद्यस्य आदिमद्देहेन्द्रियगुणकर्मादिवर्जितत्वरूपस्य प्रभावस्य । साधनानाम् अमानित्वादीनाम् । अत्युपयोगः मानदम्भादियुक्तपुरुषाणां भगवत्प्रभावो न बुद्धिमारोहतीति प्रमाणैरावेदनादिति भावः । लौकिकस्य ‘दारुयन्त्रमयप्रतिमादौ यन्तुः, अमात्यादौ राजादेः प्रेरकत्वस्य च । लौकिकप्रमाणसिद्धस्यानुभवारोहे साधनात्युपयोगो न’ इति ज्ञापयितुम् । ‘प्रभावः’ इत्यतः पूर्वं शेषोक्तिः– ज्ञानसाधनानन्तरमेवेति ॥ ‘उक्तम्’ इति पूर्वभाष्यपदस्य लिङ्गव्यत्ययेनान्वय इति भावेनोक्तम्– उक्त इति ॥ लौकिकस्य वेदेतरप्रमाणगृहीतव्याप्तिकानुमानसिद्धस्य । अनुमानं चेत्थम् ‘विमतं क्षेत्रं केनचिन्नियतम् अस्वतन्त्रत्वाद्, असर्वज्ञत्वाद् अपर्याप्तशक्तिकत्वाच्च यथा रथादि इत्यपि आहुः । नन्वेवं ज्ञानसाधननिरूपणानन्तरं प्रभावस्य निरूप्यत्वमस्तु । ‘स च य इतिप्रेरकस्वरूपनिरूपणस्य तु का सङ्गतिर् इत्यत आह– तत्प्रसङ्गेनेति ॥ प्रभावनिरूपणं हि प्रभाविनिरूपणानुबद्धम् । अतस्तत्प्रसक्ततया प्रभाविनः प्रेरकस्य स्वरूपं प्रेरणोप-योगिधर्मवैशिष्ट्यलक्षणमुक्तमित्यर्थः ॥
+
+**गीताक्षरार्थस्तु–** उक्तमुपसंहृत्य तज्ज्ञानं स्तूयते– इति क्षेत्रमिति ॥ इति ‘महाभूतानि’ इत्युक्तप्रकारेण क्षेत्रम्, ज्ञानम् अमानित्वादिनोक्तं ज्ञानसाधनम् ।तथाशब्दः समुच्चये ।ज्ञेयं यत् तद् इत्यादिनोक्तं तद् ब्रह्म च समासतः सङ्क्षेपेणोक्तम् । एतत् क्षेत्रादि विज्ञाय विशेषेण ज्ञात्वा मद्भावाय मय्यर्पितस्थितये उपपद्यते अर्हो भवति ॥ १९ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ साधनमिति ॥ अमानित्वादिज्ञेयब्रह्मसाधनं ‘ज्ञेयं यत्तत्’ इत्याद्युक्त्यनन्तरं वक्तव्यमित्यर्थः ॥ विकारेष्विति ॥ इच्छाद्वेषादिष्वित्यर्थः ॥ तदनन्तरम् इच्छाद्युक्त्यनन्तरम् ॥ हेत्वन्तरेति ॥ ‘साधनात्युपायात्’ इत्यादिहेत्वन्तरोक्तिरित्यर्थः ॥ तावानिति ॥ साधनानामत्युपयोग इत्यर्थः ॥ पे्ररकत्वस्येति ॥ ‘यतो यत्’ इत्यत्र ‘यतः’ इत्यनेन उक्तप्रेरकत्वस्येत्यर्थः ॥ १९ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+‘यतश्च यत्’ इति पूर्वप्रतिज्ञातमनुक्त्वा, ज्ञानसाधनं प्रथमतः कथमुच्यत इत्यत आह– विकारेति । तथाऽप्युद्देशक्रममुल्लङ्घ्य लक्षणप्रभावौ किमित्यादावुदितौ इत्यत आह– बहुत्वादिति ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+मद्भावाय मयि भावाय ॥ १९ ॥
 </details>
 </details>
 
@@ -443,24 +587,12 @@ Prakriti and Purusha, know both these to be destitute of beginning. Know thou th
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥13.19॥ प्रकृतिः पुरुषश्चोभौ परमात्माऽभवत्पुरा। यद्रूपं समधिष्ठाय
-तदक्षरमुदीरितम् इतीति। महाभूतान्यहङ्कारः इत्यादिनासङ्घातश्चेतना धृतिः
-\[13।67\] इत्यन्तेन क्षेत्रतत्वं समासेनोक्तं;अमानित्वं \[13।812\]
-इत्यादिनातत्वज्ञानार्थदर्शनम् इत्यन्तेन ज्ञानं;ज्ञेयम् \[13।18\]
-इत्यादिना ज्ञेयं तत्तदप्यात्मतत्त्वस्य ज्ञानसाधनमुक्तं;अनादिमत्परं
-\[13।13\] इत्यादिना चहृदि सर्वस्य धिष्ठितं \[13।18\] इत्यन्तेन ज्ञेयस्य
-च ब्रह्मणोऽक्षरात्मत्वं सङ्क्षेपेणोक्तम्। इदं सर्वं मद्भक्तिमानेव
-विज्ञाय मद्भावाय मद्गुणवत्वायोपपन्नो भवतीत्यर्थः।
+॥13.19॥ प्रकृतिः पुरुषश्चोभौ परमात्माऽभवत्पुरा। यद्रूपं समधिष्ठाय तदक्षरमुदीरितम् इतीति। महाभूतान्यहङ्कारः इत्यादिनासङ्घातश्चेतना धृतिः \[13।67\] इत्यन्तेन क्षेत्रतत्वं समासेनोक्तं;अमानित्वं \[13।812\] इत्यादिनातत्वज्ञानार्थदर्शनम् इत्यन्तेन ज्ञानं;ज्ञेयम् \[13।18\] इत्यादिना ज्ञेयं तत्तदप्यात्मतत्त्वस्य ज्ञानसाधनमुक्तं;अनादिमत्परं \[13।13\] इत्यादिना चहृदि सर्वस्य धिष्ठितं \[13।18\] इत्यन्तेन ज्ञेयस्य च ब्रह्मणोऽक्षरात्मत्वं सङ्क्षेपेणोक्तम्। इदं सर्वं मद्भक्तिमानेव विज्ञाय मद्भावाय मद्गुणवत्वायोपपन्नो भवतीत्यर्थः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥13.19॥ उपसंहरति -- इतीति। इति अमुना प्रकारेणमहाभूतानि \[13।6\]
-इत्यादिना क्षेत्रंअमानित्वं \[13।8\] इत्यादिना ज्ञानंअनादिमत्परं ब्रह्म
-\[13।13\] इत्यादिना ज्ञेयं; चकारेण सर्वमक्षरात्मकं समासतः सङ्क्षेपेण
-सौकर्यबोधार्थमुक्तम्। यदर्थमुक्तं तदाह -- मद्भक्त इति। एतदुक्तरूपं
-विज्ञाय विशेषेण मद्विभूत्यक्षरात्मकं ज्ञात्वा मद्भक्तो मद्भजनशीलः सन्
-मद्भावाय भावात्मकस्वरूपलाभाय उपपद्यते योग्यः समर्थो वा भवतीत्यर्थः।
+॥13.19॥ उपसंहरति -- इतीति। इति अमुना प्रकारेणमहाभूतानि \[13।6\] इत्यादिना क्षेत्रंअमानित्वं \[13।8\] इत्यादिना ज्ञानंअनादिमत्परं ब्रह्म \[13।13\] इत्यादिना ज्ञेयं; चकारेण सर्वमक्षरात्मकं समासतः सङ्क्षेपेण सौकर्यबोधार्थमुक्तम्। यदर्थमुक्तं तदाह -- मद्भक्त इति। एतदुक्तरूपं विज्ञाय विशेषेण मद्विभूत्यक्षरात्मकं ज्ञात्वा मद्भक्तो मद्भजनशीलः सन् मद्भावाय भावात्मकस्वरूपलाभाय उपपद्यते योग्यः समर्थो वा भवतीत्यर्थः।
 </details>
 </details>
 
@@ -470,12 +602,44 @@ Prakriti and Purusha, know both these to be destitute of beginning. Know thou th
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥13.19॥ उक्तं क्षेत्रादिकमधिकारिफलसहितमुपसंहरति **-- इतीति।** इत्येवं
-क्षेत्रं महाभूतादिधृत्यन्तं तथा ज्ञानं च
-अमानित्वादितत्त्वज्ञानार्थदर्शनान्तम्। ज्ञेयं चअनादिमत्पर ब्रह्म
-इत्यादिविष्ठितम् इत्यन्तम्। वसिष्ठादिभिर्विस्तरेणोक्तं सर्वमपि मया
-संक्षेपेणोक्तम्। एतच्च पूर्वाध्यायोक्तलक्षणो मद्भक्तो विज्ञाय मद्भावाय
-ब्रह्मत्वायोपपद्यते योग्यो भवति।
+॥13.19॥ उक्तं क्षेत्रादिकमधिकारिफलसहितमुपसंहरति **-- इतीति।** इत्येवं क्षेत्रं महाभूतादिधृत्यन्तं तथा ज्ञानं च अमानित्वादितत्त्वज्ञानार्थदर्शनान्तम्। ज्ञेयं चअनादिमत्पर ब्रह्म इत्यादिविष्ठितम् इत्यन्तम्। वसिष्ठादिभिर्विस्तरेणोक्तं सर्वमपि मया संक्षेपेणोक्तम्। एतच्च पूर्वाध्यायोक्तलक्षणो मद्भक्तो विज्ञाय मद्भावाय ब्रह्मत्वायोपपद्यते योग्यो भवति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/13_xetra-xetrajna-yogaH/19_iti_xetram.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+उक्तं क्षेत्रादिकम् अधिकारि-फल-सहितम् उपसंहरति इतीति । क्षेत्रं महा-भूतादि धृत्य्-अन्तम् । ज्ञानम् अमानित्वादि-तत्त्व-ज्ञानार्थ-दर्शनान्तम् । ज्ञेयं ज्ञान-गम्यं च अनादीत्य् आदि धिष्ठितम् इत्य् अन्तम् । एकम् एव तत्त्वं ब्रह्म भगवत्-परमात्म-शब्द-वाच्यं च सङ्क्षेपेणोक्तम् । मद्-भक्तो भक्तिमज् ज्ञानी मद्-भावाय मत्-सायुज्याय । यद् वा मद्-भक्तो ममैकान्तिको दास एतद् विज्ञाय मत्-प्रभोर् एतावद् ऐश्वर्यम् इति ज्ञात्वा मयि भावाय प्रेम्ण उपपद्यत उपपन्नो भवति ॥१८॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+उक्तं क्षेत्रादिकं तज्-ज्ञान-फल-सहितम् उपसंहरति इति क्षेत्रम् इति । महा-भूतानि इत्य् आदिना चेतना धृतिर् इत्य् अन्तेन क्षेत्र-स्वरूपम् उक्तम् । अमानित्वम् इत्य् आदिना तत्त्व-ज्ञानार्थ-दर्शनम् इत्य् अन्तेन ज्ञेयस्य क्षेत्र-द्वयस्य ज्ञानं तत्-साधनम् उक्तम् । अनादि मत्-परम् इत्य् आदिना हृदि सर्वस्य विष्ठितम् इत्य् अन्तेन ज्ञेयं क्षेत्रज्ञ-द्वयं चोक्तं मया । एतत् त्रयं विज्ञाय मिथो विवेकेनावगत्य मद्-भावाय मत्-प्रेम्णे मत्-स्वभावाय वासंसारित्वाय कल्पते योग्ये भवति मद्-भक्तः ॥१८॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/19_iti_xetram.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+उक्तं क्षेत्रादिकमधिकारिविशेषफलसहितमुपसंहरति-इति क्षेत्रमिति । इत्येवमुक्तप्रकारेण महाभूतान्यहङ्कार इत्यादिना संघातश्चेतना धृतिरित्यन्तं क्षेत्रयाथात्म्यं, तथा अमानित्वमित्यादि तत्त्वज्ञानार्थदर्शनमित्यन्तं ज्ञेयस्य क्षेत्रज्ञस्य ज्ञानसाधनं ज्ञानं ज्ञेयं च, अनादिमत्परमित्यादिना हृदि सर्वस्य धिष्ठितमित्यन्तेन ज्ञेयस्य क्षेत्रज्ञस्य च तत्त्वयाथात्म्यं संक्षेपेण मयोक्तम् । एतच्छास्त्राधिकारी पूर्वाध्यायोक्तो मद्भक्त एवेत्याह-मद्भक्त इति । एतत् क्षेत्रयाथात्म्यं क्षेत्रज्ञस्य प्राप्त्युपायं क्षेत्रज्ञस्वरूपयाथात्म्यं च विज्ञाय मद्भावायोपपद्यते मम यो भावो जन्ममरणादिराहित्यं तत्प्राप्तये योग्यो भवतीत्यर्थः ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+इत्येवंरीत्या क्षेत्रं तथा ज्ञानं ज्ञेयं परशिवलिङ्गं च समासतः संक्षेपत उक्तं तत्क्षेत्रं यच्च इत्यादिप्रतिज्ञानुरोधेन । एतदुक्तं विज्ञाय साधकः मद्भक्तो भूत्वा मद्भावाय अमूर्तशिवक्यमधिगन्तुश्रुत्या एतादृशः तत्त्वज्ञानात् परशिवसामरस्यरूपो मोक्षो भवतीत्यर्थः ॥  
+१८ ॥
+</details>
 
 </details>
 
@@ -511,21 +675,49 @@ Prakriti and Purusha, know both these to be destitute of beginning. Know thou th
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-13.19 इति thus; क्षेत्रम् the field; तथा as well as; ज्ञानम् knowledge;
-ज्ञेयम् the knowable; च and; उक्तम् have been stated; समासतः briefly;
-मद्भक्तः My devotee; एतत् this; विज्ञाय knowing; मद्भावाय to My being;
-उपपद्यते enters.Commentary He whohas controlled his mind and organs; who has the knowledge of the field and the knowable; and who fixes his mind on Me becomes one with Me.Thus the field described above (beginning with the great elements and ending with firmness; verses 5 and 6); knowledge described above (beginning with humility and ending with perception of the end of true knowledge in verses 7 to 11) and the knowable described in verses 12 to 17 -- these have briefly been stated.He who has singleminded devotion unto Me; who takes Me (Vaasudeva; the Supreme Lord; the omniscient; and the supreme Guru) as the Self of everything;
-he who thinks and feels that all that he sees; hears and touches is nothing but the Lord and he who has the right knowledge described above enters into My Being or attains release from birth and death.
+13.19 इति thus; क्षेत्रम् the field; तथा as well as; ज्ञानम् knowledge; ज्ञेयम् the knowable; च and; उक्तम् have been stated; समासतः briefly; मद्भक्तः My devotee; एतत् this; विज्ञाय knowing; मद्भावाय to My being; उपपद्यते enters.Commentary He whohas controlled his mind and organs; who has the knowledge of the field and the knowable; and who fixes his mind on Me becomes one with Me.Thus the field described above (beginning with the great elements and ending with firmness; verses 5 and 6); knowledge described above (beginning with humility and ending with perception of the end of true knowledge in verses 7 to 11) and the knowable described in verses 12 to 17 -- these have briefly been stated.He who has singleminded devotion unto Me; who takes Me (Vaasudeva; the Supreme Lord; the omniscient; and the supreme Guru) as the Self of everything; he who thinks and feels that all that he sees; hears and touches is nothing but the Lord and he who has the right knowledge described above enters into My Being or attains release from birth and death.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Know both Prakriti and Purusha to be beginningless and know the evolutes and the Gunas as born of Prakriti (Nature).
+Thus the Kshetra, knowledge and the Knowable have been stated in brief. Knowing this, My devotee becomes fit to attain My being.
+
+The topic under discussion, viz., the Kshetra etc., together with a description of one qualified for this (knowledge) and the fruit (of this knowledge) is being concluded: Thus etc. Thus what has been taught in detail by Vasishtha and others, viz., the Kshetra consisting of the items beginning with, "The great elements" and ending with "patience" (verses 5-6) knowledge consisting of items beginning with "humility" and ending with "perception of the aim of the knowledge of Truth" (verses 7-11) and the knowable, described in the verses beginning with, "It is the beginningless, supreme Brahman", and ending with "implanted in the heart of all beings" (12-17) have all been stated in brief by Me. Knowing this, My devotee, described in the last chapter, becomes fit, worthy, to attain My being, i.e., Brahmanhood.
 </details>
 
 <details><summary>Telang</summary>
 
 Thus in brief have Kshetra, knowledge, and the object of knowledge been declared. My devotee, knowing this, becomes fit for assimilation with me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Thus Kshetra, and Knowledge, and the Object of Knowledge, have been declared (to thee) in brief.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thus Kshetra, knowledge, and that which has to be known, have been briefly stated. Knowing this, My devotee is fitted for My state.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+So have I told  
+Of Life's stuff, and the moulding, and the lore  
+To comprehend. Whoso, adoring Me,  
+Perceiveth this, shall surely come to Me!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Thus the Field, Wisdom and the Object of Wisdom, have been briefly told. My devotee, thus knowing, enters into My Being.(19)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Thus the Field, Wisdom and the Object of Wisdom, have been briefly told. My devotee, thus knowing, enters into My Being.(18)
+
+**इति** thus; **क्षेत्रं** the Field; **तथा** also; **ज्ञानं** wisdom; **ज्ञेयं** that which is to be known; **च** and; **उक्तं** said; **समासतः** briefly; **मद्भक्तः=मम भक्तः** my devotee; **एतत्** this; **विज्ञाय** having known; **मद्भावाय=मम भावाय** (to) my, to being; **उपपद्यते** approaches.
 </details>
 </details>
 
@@ -536,48 +728,33 @@ Thus in brief have Kshetra, knowledge, and the object of knowledge been declared
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।13.19।। इस प्रकार क्षेत्र, ज्ञान और ज्ञेयको संक्षेपसे कहा गया। मेरा
-भक्त इसको तत्त्वसे जानकर मेरे भावको प्राप्त हो जाता है।
+॥13.19॥ इस प्रकार क्षेत्र, ज्ञान और ज्ञेयको संक्षेपसे कहा गया। मेरा भक्त इसको तत्त्वसे जानकर मेरे भावको प्राप्त हो जाता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।13.19।।***व्याख्या --***  **इति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं
-समासतः --** इसी अध्यायके पाँचवें और छठे श्लोकमें जिसका वर्णन किया गया
-है; वह क्षेत्र है सातवेंसे ग्यारहवें श्लोकतक जिस साधनसमुदायका,वर्णन किया
-गया है; वह ज्ञान है और बारहवेंसे सत्रहवें श्लोकतक जिसका वर्णन किया गया
-है; वह ज्ञेय है। इस तरह मैंने क्षेत्र; ज्ञान और ज्ञेयका संक्षेपसे वर्णन
-किया है।**मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यते --** मेरा भक्त क्षेत्रको;
-साधनसमुदायरूप ज्ञानको और ज्ञेय तत्त्व(परमात्मा)को तत्त्वसे जानकर मेरे
-भावको प्राप्त हो जाता है। क्षेत्रको ठीक तरहसे जान लेनेपर क्षेत्रसे
-सम्बन्धविच्छेद हो जाता है। ज्ञानको अर्थात् साधनसमुदायको ठीक तरहसे
-जाननेसे; अपनानेसे देहाभिमान (व्यक्तित्व) मिट जाता है। ज्ञेय तत्त्वको ठीक
-तरहसे जान लेनेपर उसकी प्राप्ति हो जाती है अर्थात् परमात्मतत्त्वके साथ
-अभिन्नताका अनुभव हो जाता है।***सम्बन्ध --***  इसी अध्यायके पहले और
-दूसरे श्लोकमें जिस क्षेत्र और क्षेत्रज्ञका संक्षेपसे वर्णन किया था;
-उसीका विस्तारसे वर्णन करनेके लिये आगेका प्रकरण आरम्भ करते हैं।
+॥13.19॥***व्याख्या --***  **इति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतः --** इसी अध्यायके पाँचवें और छठे श्लोकमें जिसका वर्णन किया गया है; वह क्षेत्र है सातवेंसे ग्यारहवें श्लोकतक जिस साधनसमुदायका,वर्णन किया गया है; वह ज्ञान है और बारहवेंसे सत्रहवें श्लोकतक जिसका वर्णन किया गया है; वह ज्ञेय है। इस तरह मैंने क्षेत्र; ज्ञान और ज्ञेयका संक्षेपसे वर्णन किया है।**मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यते --** मेरा भक्त क्षेत्रको; साधनसमुदायरूप ज्ञानको और ज्ञेय तत्त्व(परमात्मा)को तत्त्वसे जानकर मेरे भावको प्राप्त हो जाता है। क्षेत्रको ठीक तरहसे जान लेनेपर क्षेत्रसे सम्बन्धविच्छेद हो जाता है। ज्ञानको अर्थात् साधनसमुदायको ठीक तरहसे जाननेसे; अपनानेसे देहाभिमान (व्यक्तित्व) मिट जाता है। ज्ञेय तत्त्वको ठीक तरहसे जान लेनेपर उसकी प्राप्ति हो जाती है अर्थात् परमात्मतत्त्वके साथ अभिन्नताका अनुभव हो जाता है।***सम्बन्ध --***  इसी अध्यायके पहले और दूसरे श्लोकमें जिस क्षेत्र और क्षेत्रज्ञका संक्षेपसे वर्णन किया था; उसीका विस्तारसे वर्णन करनेके लिये आगेका प्रकरण आरम्भ करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।13.19।। अब तक; गीतोपदेश में जो कुछ विवेचन किया गया है; वह वस्तुत वैदिक
-सिद्धांत का ही प्रतिपादन है। महाभूतों से प्रारम्भ होकर धृति पर्यन्त
-क्षेत्र है। अमानित्वादि से तत्त्वज्ञानार्थ दर्शन तक ज्ञान का वर्णन है।
-और तत्पश्चात् के श्लोकों में ज्ञेय वस्तु का निर्देश किया गया है। अब;
-प्रश्न यह है कि इस ज्ञान का उत्तम अधिकारी कौन है भगवान् कहते हैं; जो
-मेरा भक्त है; वह मेरे स्वरूप को प्राप्त होता है। परन्तु यह भक्ति केवल
-भावुकतापूर्ण प्रेम ही नहीं है। जिसने क्षेत्र और क्षेत्रज्ञ के विवेक
-द्वारा यह स्वानुभव प्राप्त किया है कि एक वासुदेव ही भूतमात्र में
-क्षेत्रज्ञ के रूप में विराजमान हैं; वही साधक उत्तम भक्त है जो मेरे
-स्वरूप को प्राप्त होता है। क्षेत्र और क्षेत्रज्ञ का ही वर्णन; अगले श्लोक
-में; प्रकृति और पुरुष के रूप में किया जा रहा है
+॥13.19॥ अब तक; गीतोपदेश में जो कुछ विवेचन किया गया है; वह वस्तुत वैदिक सिद्धांत का ही प्रतिपादन है। महाभूतों से प्रारम्भ होकर धृति पर्यन्त क्षेत्र है। अमानित्वादि से तत्त्वज्ञानार्थ दर्शन तक ज्ञान का वर्णन है। और तत्पश्चात् के श्लोकों में ज्ञेय वस्तु का निर्देश किया गया है। अब; प्रश्न यह है कि इस ज्ञान का उत्तम अधिकारी कौन है भगवान् कहते हैं; जो मेरा भक्त है; वह मेरे स्वरूप को प्राप्त होता है। परन्तु यह भक्ति केवल भावुकतापूर्ण प्रेम ही नहीं है। जिसने क्षेत्र और क्षेत्रज्ञ के विवेक द्वारा यह स्वानुभव प्राप्त किया है कि एक वासुदेव ही भूतमात्र में क्षेत्रज्ञ के रूप में विराजमान हैं; वही साधक उत्तम भक्त है जो मेरे स्वरूप को प्राप्त होता है। क्षेत्र और क्षेत्रज्ञ का ही वर्णन; अगले श्लोक में; प्रकृति और पुरुष के रूप में किया जा रहा है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।13.19।। इस प्रकार, (मेरे द्वारा) क्षेत्र, ज्ञान और ज्ञेय को संक्षेपत:
-कहा गया। इसे तत्त्व से जानकर (विज्ञाय) मेरा भक्त मेरे स्वरूप को प्राप्त
-होता है।।
+॥13.19॥ इस प्रकार, (मेरे द्वारा) क्षेत्र, ज्ञान और ज्ञेय को संक्षेपत: कहा गया। इसे तत्त्व से जानकर (विज्ञाय) मेरा भक्त मेरे स्वरूप को प्राप्त होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+इस प्रकार क्षेत्र तथा ज्ञान और जाननेयोग्य परमात्मा-का स्वरूप संक्षेपसे कहा गया[८_१८]। मेरा भक्त इसको तत्त्वसे जानकर मेरे स्वरूपको प्राप्त होता है[९_१८]॥१८॥  
+सम्बन्ध—इस अध्यायके तीसरे श्लोकमें भगवान्ने क्षेत्रके विषयमें चार बातें और क्षेत्रज्ञके विषयमें दो बातें संक्षेपमें सुननेके लिये अर्जुनसे कहा था, फिर विषय आरम्भ करते ही क्षेत्रके स्वरूपका और उसके विकारोंका वर्णन करनेके अनन्तर क्षेत्र और क्षेत्रज्ञके तत्त्वको भलीभाँति जाननेके उपायभूत साधनोंका और जाननेके योग्य परमात्माके स्वरूपका वर्णन प्रसंगवश किया गया। इससे क्षेत्रके विषयमें उसके स्वभावका और किस कारणसे कौन कार्य उत्पन्न होता है, इस विषयका तथा प्रभावसहित क्षेत्रज्ञके स्वरूपका भी वर्णन नहीं हुआ। अतः अब उन सबका वर्णन करनेके लिये भगवान् पुनः प्रकृति और पुरुषके नामसे प्रकरण आरम्भ करते हैं—
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥13.19॥ इस प्रकार तुम्हें संक्षेप में क्षेत्र (यह शरीर आदि), ज्ञान और ज्ञेय (भगवान) का वर्णन किया है । मेरा भक्त इन को समझ जाने पर मेरे स्वरुप को प्राप्त होता है ।
 </details>
 </details>
 

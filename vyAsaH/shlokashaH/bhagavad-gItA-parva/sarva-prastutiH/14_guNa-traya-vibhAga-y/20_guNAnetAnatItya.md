@@ -16,7 +16,7 @@ title = "20 गुणानेतानतीत्य"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/20_guNAnetAnatItya.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 गुणानेतानतीत्य त्रीन्देही देहसमुद्भवान्।  
 जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते॥14.20॥
@@ -33,6 +33,7 @@ title = "20 गुणानेतानतीत्य"
 ॥14.20॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥14.20॥ तद् एवम् अनेक-श्रुति-स्मृत्यादि-विरुद्धं मुक्तस्य भगवत्त्वं कथम् उच्यत इति शङ्कायाम्  
@@ -46,6 +47,7 @@ title = "20 गुणानेतानतीत्य"
 एष मद्-भाव इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The embodied self - 'crossing beyond these three Gunas,' the Sattva and the rest, which 'arise in the body,' i.e., spring from Prakrti transformed into the form of the body - perceives the self as different from the Gunas and as of the form of knowledge only. Released thus from birth, death, old age and sorrow, It experiences the immortal self. This is what is meant by My likeness.
@@ -68,6 +70,7 @@ The embodied self - 'crossing beyond these three Gunas,' the Sattva and the rest
 अथ गुणातीतस्य स्वरूप-सूचनाचार-प्रकारं गुणात्यय-हेतुं च पृच्छन्न् अर्जुन उवाच --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Arjuna now wants to know about the characteristics of one who has transcended the Gunas and the means of such transcendence:
@@ -77,7 +80,13 @@ Arjuna now wants to know about the characteristics of one who has transcended th
 
 <details><summary>Govindacharya</summary>
 
-'Transcending these three body-bred qualities, the embodied (ego), freed from the pains of death and age, tastes immortality.'footnote{Cp: Vish; Pur; I-7-47; "Guṇa-traya-mayam etc."}
+'Transcending these three body-bred qualities, the embodied (ego), freed from the pains of death and age, tastes immortality.'[^gov_v_14_20_1]
+
+[^gov_v_14_20_1]: Cp: Vish; Pur; I-7-47; "Guṇa-traya-mayam etc."
+
+These three qualities Satvam etc., are born of the matter-stuff symbolized by 'body.' When the embodied (entity) overcrosses these and cognizes that which is different from them, viz: ātma, which is essentially of the nature of intelligence, he becomes relieved from birth, death, dotage and other such sorrows and attains to ātma-enjoyment. This is (akin to) My state.
+
+Arjuna queries as to what sort of conduct distinguishes the person who has transcended the qualities and how he can so transcend them?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -262,6 +271,13 @@ is commented as आत्मानम् अनुभवति, एष मद्
 
 meaning.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That particular embodied Soul which surpasses all the three GuNa-s (Saththva, Rajas and Thamas) that arise in the body, is completely liberated from all sufferings of birth, death and old-age and will attain immortality (gets Liberated – Sri-VaikunTa-praapthi to enjoy Brahma-anubhavam along with other Liberated-Souls – Muktha-s and Ever-Liberated, Nithya-Suuri-s).
+
+(PrakRuthi – Nature, comprising of the five elements, transforms into a body and the three GuNa-s arise in the body. The wise will realize that the Self is totally different from the Body and its GuNa-s, and that the Soul is of the nature of Pure and Infinite Knowledge and will attain immortality and attains Sri-VaikunTam to eternally serve the Dhivya-Dhampathi-s – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana).
+</details>
 </details>
 
 </div>
@@ -274,88 +290,89 @@ meaning.
 ॥14.20॥ --,**गुणान् एतान्** यथोक्तान् **अतीत्य** जीवन्नेव अतिक्रम्य  
 मायोपाधिभूतान् **त्रीन् देही देह-समुद्भवान्** देहोत्पत्ति-बीज-भूतान् **जन्म-मृत्युजरादुःखैः** जन्म च मृत्युश् च जरा च दुःखानि च जन्म-मृत्युजरादुःखानि  
 तैः जीवन्नेव **विमुक्तः** सन् विद्वान् **अमृतम्** **अश्नुते;**  
-एवं मद्-भावम् अधिगच्छति इत्य् अर्थः॥  
-जीवन्नेव गुणान् अतीत्य अमृतम् अश्नुते  
-इति प्रश्न-बीजं प्रतिलभ्य; अर्जुन उवाच --,**अर्जुन उवाच
---,**
-</details>
+एवं मद्-भावम् अधिगच्छति इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.20॥ --,**गुणान् एतान्** यथोक्तान् **अतीत्य** जीवन्नेव अतिक्रम्य मायोपाधिभूतान् **त्रीन् देही देहसमुद्भवान्** देहोत्पत्तिबीजभूतान् **जन्ममृत्युजरादुःखैः** जन्म च मृत्युश्च जरा च दुःखानि च जन्ममृत्युजरादुःखानि तैः जीवन्नेव **विमुक्तः** सन् विद्वान् **अमृतम्** **अश्नुते;** एवं मद्भावम् अधिगच्छति इत्यर्थः॥ जीवन्नेव गुणान् अतीत्य अमृतम् अश्नुते इति प्रश्नबीजं प्रतिलभ्य; अर्जुन उवाच --,**अर्जुन उवाच
---,**
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.20 Atitya, having transcended, having gone beyond-even while living;
-etan, these; trin, three; gunan, alities as have been described, which
-constitute the limiting adjunct Maya; and dehasamudbhavan, which are the
-origin of the body, which are the seed of the birth of the body; dehi,
-the embodied one, the enlightened one; vimuktah, becoming free-even in
-this life; janma-mrtyu-jara-duhkhaih, from birth death, old age and
-sorrow; asnute, experiences; \[Some translate this as 'attains'.-Tr.\]
-amrtam, Immortality. In this way he attains My nature. This is the idea.
-Getting a clue to a estion from the statement that one experiences
-Immortality, even in this life, by going beyond the alities-
+14.20 Atitya, having transcended, having gone beyond-even while living; etan, these; trin, three; gunan, alities as have been described, which constitute the limiting adjunct Maya; and dehasamudbhavan, which are the origin of the body, which are the seed of the birth of the body; dehi, the embodied one, the enlightened one; vimuktah, becoming free-even in this life; janma-mrtyu-jara-duhkhaih, from birth death, old age and sorrow; asnute, experiences; \[Some translate this as 'attains'.-Tr.\] amrtam, Immortality. In this way he attains My nature.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.20॥ कैसे प्राप्त होता है सो बतलाते हैं --, देहोत्पत्तिके बीजभूत; इन
-मायोपाधिक पूर्वोक्त तीनों गुणोंका उल्लंघन कर; अर्थात् जीवितावस्थामें ही
-इनका अतिक्रम करके; यह देहधारी विद्वान् जीता हुआ ही जन्म मृत्यु; बुढ़ापे
-और दुःखोंसे मुक्त होकर अमृतका अनुभव करता है। अभिप्राय यह कि इस प्रकार वह
-मेरे भावको प्राप्त हो जाता है।
+॥14.20॥ कैसे प्राप्त होता है सो बतलाते हैं --, देहोत्पत्तिके बीजभूत; इन मायोपाधिक पूर्वोक्त तीनों गुणोंका उल्लंघन कर; अर्थात् जीवितावस्थामें ही इनका अतिक्रम करके; यह देहधारी विद्वान् जीता हुआ ही जन्म मृत्यु; बुढ़ापे और दुःखोंसे मुक्त होकर अमृतका अनुभव करता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.20॥ अनर्थ-व्रात-रूपम् अपोह्य विद्वान् ब्रह्मत्वं
-प्राप्नोतीत्येतत् प्रश्न-द्वारा विवृणोति -- **कथम् इत्य्-आदिना।**
-यथोक्तानित्येतदेव व्याचष्टे -- **मायेति।**
-मायैवोपाधिस्तद्-भूतांस् तद् आत्मनः सत्त्वादीनन्-अर्थ-रूपानित्यर्थः।  
-एभ्यः
-समुद्भवन्तीति समुद्भवा देहस्य समुद्भवा  
-देह-समुद्भवास्तान् इति व्युत्पत्तिं
-गृहीत्वा व्याचष्टे -- **देहोत्पत्तीति।** यो
-विद्वानविद्यामयान् गुणाञ्जीवन्नेवातिक्रम्य स्थितस् तम् एव विशिनष्टि --
-**जन्मेति।** पुरस्ताद् विस्तरेणोक्तस्य प्रसङ्गाद् अत्र संक्षिप्तस्य
-सम्यग्-ज्ञानस्य फलमुपसंहरति -- **एवम् इति।**
+॥14.20॥ अनर्थ-व्रात-रूपम् अपोह्य विद्वान् ब्रह्मत्वं प्राप्नोतीत्येतत् प्रश्न-द्वारा विवृणोति -- **कथम् इत्य्-आदिना।** यथोक्तानित्येतदेव व्याचष्टे -- **मायेति।** मायैवोपाधिस्तद्-भूतांस् तद् आत्मनः सत्त्वादीनन्-अर्थ-रूपानित्यर्थः। एभ्यः समुद्भवन्तीति समुद्भवा देहस्य समुद्भवा  
+देह-समुद्भवास्तान् इति व्युत्पत्तिं गृहीत्वा व्याचष्टे -- **देहोत्पत्तीति।** यो विद्वानविद्यामयान् गुणाञ्जीवन्नेवातिक्रम्य स्थितस् तम् एव विशिनष्टि -- **जन्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मुऩ्बु कूऱप्पट्ट इन्द मायाउबादिगळागिय मुक्कुणङ्गळैक् कडक्किऱाऩ्। मुक्कुणङ्गळागिय तेहम् उण्डावदऱ्कुक् कारणमाऩवैगळैक् कडन्दु जीवित्तुक्कॊण्डिरुक्कुम् पॊऴुदे जऩऩम्, मरण, तुक्कङ्गळिलिरुन्दु विडुबट्टवऩाय् इरुन्दु कॊण्डु ञाऩियाऩवऩ् अम्रुदत्तै अडैगिऩ्ऱाऩ्। इव्वाऱु ऎऩदु पावत्तै अडैगिऩ्ऱाऩ् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+जीवन्नेव गुणान् अतीत्य अमृतम् अश्नुते  
+इति प्रश्न-बीजं प्रतिलभ्य; अर्जुन उवाच --,**अर्जुन उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the idea. Getting a clue to a estion from the statement that one experiences Immortality, even in this life, by going beyond the alities-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि इस प्रकार वह मेरे भावको प्राप्त हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पुरस्ताद् विस्तरेणोक्तस्य प्रसङ्गाद् अत्र संक्षिप्तस्य सम्यग्-ज्ञानस्य फलमुपसंहरति -- **एवम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+जीवित्तुक्कॊण्डिरुक्कुम्बॊऴुदे कुणङ्गळैक् कडन्दु अम्रुदत्तै अडैगिऩ्ऱाऩ् ऎऩ्ऱु कूऱियवऱ्ऱिलिरुन्दु केळ् विक्काऩ पीजत्तै अडैन्दु—
+
+अर्जुऩऩ् कूऱिऩाऩ्
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥14.20॥ कथं त्वद्-भावं गच्छतीति तत्राह -- **गुणान् इति।** एतान् गुणान्
-महद्-आदि-त्रयोविंशति-विकारात्मना,परिणतान् देह-समुद्भवान् स्थूल-देहस्य समुद्भवो
-येभ्यस् तानतीत्य जीवन्नेवातिक्रम्य  
-निर्विकल्पक-समाध्यभ्यासेन बाधित्वा ऽमृतं
-मोक्षम् अश्नुते प्राप्नोति।  
+॥14.20॥ कथं त्वद्-भावं गच्छतीति तत्राह -- **गुणान् इति।** एतान् गुणान् महद्-आदि-त्रयोविंशति-विकारात्मना,परिणतान् देह-समुद्भवान् स्थूल-देहस्य समुद्भवो येभ्यस् तानतीत्य जीवन्नेवातिक्रम्य  
+निर्विकल्पक-समाध्यभ्यासेन बाधित्वा ऽमृतं मोक्षम् अश्नुते प्राप्नोति।  
 एतेनानन्दावाप्तिर् गुणात्यय-प्रयोजनम् उक्तम्।  
-यतो
-मुक्तो जन्म-मृत्युजरादुःखैर् विमुक्तः सन्निति त्वन्-अर्थ-निवृत्तिर् उक्ता।
+यतो मुक्तो जन्म-मृत्युजरादुःखैर् विमुक्तः सन्निति त्वन्-अर्थ-निवृत्तिर् उक्ता।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥14.20॥ कथम् अधिगच्छतीत्यपेक्षायम् आह।
-गुणान् एतान्यथोक्तान् मायात्मकांस्त्रीन्सत्त्व-रजस्तमः-संज्ञकान्
-समुद्भवन्त्येभ्य इति समुद्भवाः देहस्य समुद्भवाः तान् देह-समुद्भवान् तान्
-देह-समुद्धवान् देहोत्पत्ति-बीज-भूतान् देही अतीत्य
-विद्वान्,जीवन्नेवातिक्रम्य जन्म-मृत्युजरादुःखै जन्म च मृत्युश् च जरा च
-दुःखानि च तैः जीवन्नेव मुक्तः सर्वानर्थ-विनिर्मुक्तः अमृतं ब्रह्मानन्दं
-मद्-भावं मोक्षमश्रुते प्राप्तोतीत्यर्थः।
+॥14.20॥ कथम् अधिगच्छतीत्यपेक्षायम् आह। गुणान् एतान्यथोक्तान् मायात्मकांस्त्रीन्सत्त्व-रजस्तमः-संज्ञकान् समुद्भवन्त्येभ्य इति समुद्भवाः देहस्य समुद्भवाः तान् देह-समुद्भवान् तान् देह-समुद्धवान् देहोत्पत्ति-बीज-भूतान् देही अतीत्य विद्वान्,जीवन्नेवातिक्रम्य जन्म-मृत्युजरादुःखै जन्म च मृत्युश् च जरा च दुःखानि च तैः जीवन्नेव मुक्तः सर्वानर्थ-विनिर्मुक्तः अमृतं ब्रह्मानन्दं मद्-भावं मोक्षमश्रुते प्राप्तोतीत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.20॥ कथम् अधिगच्छतीत्युच्यते --
-गुणानेतान्मायात्मकांस्त्रीन्सत्त्व-रजस्-तमो-नाम्नः
-देह-समुद्भवान्देहोत्पत्तिबीज-भूतान् अतीत्य जीवन्नेव तत्त्व-ज्ञानेन
-(नाधिगत्य) बाधित्वा जन्म-मृत्युजरादुःखैर् जन्मना,मृत्युना जरया
-दुःखैश्चाध्यात्मिकादिभिर् मायामयैर् विमुक्तो जीवन्नेव तत्-संबन्ध-शून्यः सन्
-विद्वान् अमृतं मोक्षं मद्-भावमन्ते प्राप्नोति।
+॥14.20॥ कथम् अधिगच्छतीत्युच्यते -- गुणानेतान्मायात्मकांस्त्रीन्सत्त्व-रजस्-तमो-नाम्नः देह-समुद्भवान्देहोत्पत्तिबीज-भूतान् अतीत्य जीवन्नेव तत्त्व-ज्ञानेन (नाधिगत्य) बाधित्वा जन्म-मृत्युजरादुःखैर् जन्मना,मृत्युना जरया दुःखैश्चाध्यात्मिकादिभिर् मायामयैर् विमुक्तो जीवन्नेव तत्-संबन्ध-शून्यः सन् विद्वान् अमृतं मोक्षं मद्-भावमन्ते प्राप्नोति।
 </details>
 
 <details><summary>रामरायः - २०</summary>
@@ -454,6 +471,10 @@ Immortality, even in this life, by going beyond the alities-
 <details><summary>Mahadeva Sastri</summary>
 
 Having crossed beyond these three guṇas, which are the source of the body, the embodied one is freed from birth, death, decay and pain, and attains the immortal.
+
+The wise man crosses, while still alive, beyond the three guṇas which constitute the upàdhi of Mâyá[^ms_14_20_1] and the seed out of which the body is evolved. He is emancipated, while still alive, from birth, death, decay and pain, and attains to immortality: in this way he attains to My being.
+
+[^ms_14_20_1]: The three guṇas are the constituents of Mâyà, the upàdhi, and are the source of all evil.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -481,6 +502,26 @@ Having crossed beyond these three guṇas, which are the source of the body, the
 गुणान् एतानतीत्यामृतमश्नुत इति प्रश्न-बीजम् उपलभ्य  
 गुणातीत-लक्षणं तद् आचारं गुण-त्यागोपायं च बुभुत्सुरर्जुन उवाच—
 </details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+कथं ब्रह्मभावम् अधिगच्छतीत्युच्यते-गुणानेतानिति । देही देहसमुद्भवान् समुद्भवन्ति एभ्य इति समुद्भवाः, देहानां समुद्भवा देहसमुद्भवास्तान्, देहोत्पत्तिबीजभूतान् एतान् यथोक्तान्-त्रीन् गुणान् सत्त्वरजस्तमांसि अतीत्य अतिक्रम्य जीवन् एव जन्ममृत्युजरादुःखैः संसारदुःखैर्विमुक्तः सन् अमृतम् अश्नुते । एवं ब्रह्मभावं विद्वान् अधिगच्छतीत्यर्थः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+देहसमुद्भवान्देहोत्पत्तिहेतुभूतानेतान्त्रिगुणानतीत्य तत्त्वज्ञानेन बाधित्वा जन्ममृत्युजरादुःखैर्विमुक्तो जीवन्नेव अमृतं मोक्षं प्राप्नोति ॥  
+ऽगुणानेतानतीत्यामृतमश्नुतेऽ इति श्रुत्वा गुणातीतलक्षणं बुभुत्सुः,
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+मद्भावं गच्छति इति उक्तं तदेव दर्शयति । गुणानेतानिति । देही देहोऽस्यास्तीति देही विवेकी एतान् प्रकृतान् गुणान् सत्त्वादीन् अतीत्य अतिक्रम्य अनात्मत्वेन त्यक्त्वा जन्ममृत्युजरादुःखैः जन्म च मृत्युश्च जरा च दुःखं च जन्ममृत्युजरादुःखानि तैः जन्म जनकजननीरेतोग्धिरोत्पत्तिः । मृत्युः शरीरवियोगः । जरा वलीपलिताश्वेतालकालंकारवती । दुःखं आध्यात्मिकादिभेदभिन्नम् । जन्ममृत्युजरादुःखैः विमुक्तः सन् जीवन् असंस्पृष्टः सन् प्रारब्धकर्मणि क्षीणे सति अमृतं जन्ममरणरहितं स्वस्य वास्तवं रूपं ब्रह्म अश्नुते प्राप्नोति । तद्रूपो भवतीत्यर्थः । कथंभूतान् गुणान् । देहसमुद्भवान् गुणत्रयकार्यत्वात् देहस्य समुद्भवो येभ्यस्ते देहसमुद्भवाः तान् यद्वा बीजतरुन्यायेन अन्योन्यहेतुत्वात् देहात् समुद्भवो प्रादुर्भावो येषां ते देहसमुद्भवाः तान् देहसमुद्भवान् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+गुणानिति । देहसमुद्भवान्देहस्य कारणभूतान् ।
 </details>
 </details>
 
@@ -491,24 +532,37 @@ Having crossed beyond these three guṇas, which are the source of the body, the
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥14.19 -- 14.20॥ परिणामिकर्त्तारं गुणेभ्योऽन्यं न पश्यति। अन्यथा यदा
-पश्यः पश्यते रुक्मवर्णं कर्तारमीशं पुरुषं ब्रह्मयोनिम् \[मुण्ड.3।1।3\]
-इति श्रुतिविरोधः। नाहं कर्त्ता न कर्त्ता त्वं कर्त्ता यस्तु सदा प्रभुः
-इति मोक्षधर्मे।
+॥14.19 -- 14.20॥ परिणामिकर्त्तारं गुणेभ्योऽन्यं न पश्यति। अन्यथा यदा पश्यः पश्यते रुक्मवर्णं कर्तारमीशं पुरुषं ब्रह्मयोनिम् \[मुण्ड.3।1।3\] इति श्रुतिविरोधः। नाहं कर्त्ता न कर्त्ता त्वं कर्त्ता यस्तु सदा प्रभुः इति मोक्षधर्मे।
 </details>
 
 <details><summary>जयतीर्थः</summary>
 
-॥14.19 -- 14.20॥ नान्यं गुणेभ्यः कर्तारं इति स्वतन्त्रकर्तृत्वं
-गुणानामेव; नान्यस्येत्युच्यत इत्यपव्याख्याननिरासार्थमाह --
-**परिणामी**ति। कुत एतत् इत्यत आह -- **अन्यथे**ति गुणेभ्योऽन्यस्य
-कर्तृत्वाभावे। मोक्षधर्मे परमेश्वरस्य कर्तृत्वमुक्तं तद्विरोधश्चेति
-वाक्यशेषः।
+॥14.19 -- 14.20॥ नान्यं गुणेभ्यः कर्तारं इति स्वतन्त्रकर्तृत्वं गुणानामेव; नान्यस्येत्युच्यत इत्यपव्याख्याननिरासार्थमाह -- **परिणामी**ति। कुत एतत् इत्यत आह -- **अन्यथे**ति गुणेभ्योऽन्यस्य कर्तृत्वाभावे। मोक्षधर्मे परमेश्वरस्य कर्तृत्वमुक्तं तद्विरोधश्चेति वाक्यशेषः।
 </details>
 
 <details><summary>Subba Rau</summary>
 
 The dweller of the body having overcome these three qualities that have displayed themselves in this body becomes free from birth and death, old age and misery, and attains to Amrita (the immortal, i.e., the Para Brahman.)
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+गुणानेतानतीत्य त्रीन् देही देहसमुद्भवान् । जन्ममृत्युजरादुःखै- र्विमुक्तोऽमृतमश्नुते इत्यत्र गुणानेतान् अतीत्य हरेरनुग्रहादतीत्य ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** एवं सुखदुःखादिबन्धस्य गुणत्रयनिबन्धनत्वाद् तदत्यये सत्येव बन्धविमोकेन परमसुखावाप्तिर्भवतीत्युच्यते– गुणानेतानिति ॥ देही देहाभिमानी जीवः देहसमुद्भवान् देहादिरूपसंसारोत्पादकान् एतान् उक्तान् त्रीन् गुणान् अतीत्य अतिक्रम्य जन्ममृत्युजरानिमित्तैर् दुःखैर् विमुक्तोऽमृतमश्नुते परं ब्रह्म प्राप्नोति । तत्प्राप्त्या परमानन्दमनुभवति ॥ २० ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+रजसस्तु फलं दुःखमित्यत्र दुःखमिति दुःखमिश्रं सुखम् । "दुःखं दुरिति संप्रोक्तं खं नाम सुखमुच्यते", इति शब्दनिर्णये । "कर्मणो राजसस्योक्तं दुःखमिश्रं सुखं फलम् । अज्ञानजं तामसस्य नित्यदुःखं फलं विदुः ॥ " इति स्कान्दे ॥ २०-२१ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+देही देहे 'अहं मम' इत्यभिमानी एतान् सत्त्वादीन् त्रीन् अतीत्य अतिक्रम्य। देहस्य समुद्भवो येभ्यस्तान् देहसमुद्भवान् देहोत्पत्तिबीजभूतान्। जीवन्नेव गुणेभ्यः परं हरिमाराध्य तत्प्रसादलब्धविवेकेन गुणानतिक्रम्य जन्ममृत्युजराभिर्यान्याध्यात्मिकादीनि दुःखानि तैर्मुक्तो जीवन्नेव तत्सम्बन्धशून्यः सन् अमृतम् मत्साम्याख्यं मोक्षम् अश्नुते प्राप्नोति। गुणानेतानतीत्यामृतत्वमश्रुत इत्येतच्छ्रुत्वा गुणातीतस्य लक्षणं तदाचारं गुणात्ययोपायं च सम्यग्बुभुत्सया पृच्छति -
 </details>
 </details>
 
@@ -555,26 +609,12 @@ The dweller of the body having overcome these three qualities that have displaye
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥14.19 -- 14.20॥ एवं गुणसर्गभेदोक्तौ पुरुषस्य सर्वस्य
-बन्धलीलामुपपाद्येदानीं तद्विवेकतो गुणात्ययद्वारा मोक्षलीलामाहू
-द्वाभ्याम् -- नान्यमिति। यदा गुणेभ्योऽन्यं कर्त्तारं नानुपश्यति गुणा एव
-स्वानुगुणप्रवृत्तिषु कर्त्तार इति पश्यति गुणेभ्यश्च परमात्मानं वेत्ति
-तदा द्रष्टा मद्भावं ब्रह्माक्षरभावं प्राप्नोति ब्रह्मवित् (ब्रह्म वेद)
-ब्रह्मैव भवति \[मुं.उ.3।2।9\] इति श्रुतेः। निर्गुणं हि ब्रह्म स्वयमव्ययं
-तदा गुणांस्त्रीनेतानतीत्यामृतमश्नुते प्राप्नुते ब्रह्मसुखं वा भुङ्क्ते।
+॥14.19 -- 14.20॥ एवं गुणसर्गभेदोक्तौ पुरुषस्य सर्वस्य बन्धलीलामुपपाद्येदानीं तद्विवेकतो गुणात्ययद्वारा मोक्षलीलामाहू द्वाभ्याम् -- नान्यमिति। यदा गुणेभ्योऽन्यं कर्त्तारं नानुपश्यति गुणा एव स्वानुगुणप्रवृत्तिषु कर्त्तार इति पश्यति गुणेभ्यश्च परमात्मानं वेत्ति तदा द्रष्टा मद्भावं ब्रह्माक्षरभावं प्राप्नोति ब्रह्मवित् (ब्रह्म वेद) ब्रह्मैव भवति \[मुं.उ.3।2।9\] इति श्रुतेः। निर्गुणं हि ब्रह्म स्वयमव्ययं तदा गुणांस्त्रीनेतानतीत्यामृतमश्नुते प्राप्नुते ब्रह्मसुखं वा भुङ्क्ते।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥14.20॥ ततो मद्भावयुक्तो गुणदोषाभिभूतो न भवतीत्याह -- गुणानेतानिति।
-देही जीवो देहसमुद्भवान् देहानां समुद्भव उत्पत्तिर्येभ्यस्तादृशानेतान्
-लौकिकान् न त्वलौकिकान् त्रीन् गुणानतीत्य अतिक्रम्य; जन्म
-तत्कर्मभोगार्थकं; मृत्युस्तद्भोगसमाप्तिरूपो भगवद्विस्मरणरूपो वा; जरा
-सेवाप्रतिबन्धरूपा; दुःखं संसारात्मकम्; एतैर्विमुक्तः अमृतं
-मरणादिदोषरहितम् लौकिकं देहमश्नुते भुङ्क्ते प्राप्नोतीत्यर्थः। अथवा
-अमृतमलौकिकं देहं प्राप्य मया सह सर्वकामानश्नुते सोऽश्नुते सर्वान् कामान्
-सह \[तै.उ.2।1\] इति श्रुत्युक्तरीत्या देहीतिपदादिदं व्यज्यते अन्यथा
-देहवत्पदं व्यर्थं स्यादिति भावः।
+॥14.20॥ ततो मद्भावयुक्तो गुणदोषाभिभूतो न भवतीत्याह -- गुणानेतानिति। देही जीवो देहसमुद्भवान् देहानां समुद्भव उत्पत्तिर्येभ्यस्तादृशानेतान् लौकिकान् न त्वलौकिकान् त्रीन् गुणानतीत्य अतिक्रम्य; जन्म तत्कर्मभोगार्थकं; मृत्युस्तद्भोगसमाप्तिरूपो भगवद्विस्मरणरूपो वा; जरा सेवाप्रतिबन्धरूपा; दुःखं संसारात्मकम्; एतैर्विमुक्तः अमृतं मरणादिदोषरहितम् लौकिकं देहमश्नुते भुङ्क्ते प्राप्नोतीत्यर्थः। अथवा अमृतमलौकिकं देहं प्राप्य मया सह सर्वकामानश्नुते सोऽश्नुते सर्वान् कामान् सह \[तै.उ.2।1\] इति श्रुत्युक्तरीत्या देहीतिपदादिदं व्यज्यते अन्यथा देहवत्पदं व्यर्थं स्यादिति भावः।
 </details>
 </details>
 
@@ -584,10 +624,44 @@ The dweller of the body having overcome these three qualities that have displaye
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥14.20॥ ततश्च गुणकृतसर्वानर्थनिवृत्त्या कृतार्थो भवतीत्याह **--
-गुणानिति**। देहाद्याकारः समुद्भवः परिणामो येषां ते देहसमुद्भवाः
-तानेतांस्त्रीनपि गुणानतीत्यातिक्रम्य तत्कृतैर्जन्मादिभिर्विमुक्तः
-सन्नमृतमश्नुते ब्रह्मानन्दं प्राप्नोति।
+॥14.20॥ ततश्च गुणकृतसर्वानर्थनिवृत्त्या कृतार्थो भवतीत्याह **-- गुणानिति**। देहाद्याकारः समुद्भवः परिणामो येषां ते देहसमुद्भवाः तानेतांस्त्रीनपि गुणानतीत्यातिक्रम्य तत्कृतैर्जन्मादिभिर्विमुक्तः सन्नमृतमश्नुते ब्रह्मानन्दं प्राप्नोति।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/14_guNa-traya-vibhAga-y/20_guNAnetAnatItya.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+ततश् च सो ऽपि गुणातीत एवोच्यत इत्य् आह गुणान् इति ॥२०॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+मद्-भाव-पदेनोक्तम् अर्थं स्फुटयति गुणान् इति । देही देह-मध्य-स्थो ऽपि जीवो गुण-पुरुष-विवेक-बलेनैतान् देह-समुद्भवान् देहोत्पादआंस् त्रीन् गुणान् अतीत्योल्लङ्घ्य जन्मादिभिर् विमुक्तो ऽमृतम् आत्मानम् अश्नुते ऽनुभवति । सो ऽयम् असंसारित्व-लक्षणो मद्-भावो मत्-पर-भक्ति-पात्रता-लक्षणो वा । एवं वक्ष्यति ब्रह्म-भूतः प्रसन्नात्मा इत्य् आदि ॥२०॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/14_guNa-traya-vibhAga-y/20_guNAnetAnatItya.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+तत्र प्रकारमाह-गुणानेतानिति । देही देहे वर्तमानोऽपि एतान् यथोक्तान्सत्त्वादीन् गुणान्देहसमुद्भवान्देहात्मना परिणतप्रकृतिसमुद्भवान् देहोत्पत्तिबीजभूतान्वा अतीत्य तद्विलक्षणात्मज्ञानात् तद्वृत्तिभिः स्वयमनभिभूय तत्कार्यभूतजन्ममृत्युजरादुःखैर्विमुक्तो विशेषेण निःशेषतया मुक्तोऽमृतमश्नुते मुक्तस्वरूपं प्राप्नोति, एवं मद्भावमधिगच्छति ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+मुक्तस्यामृतस्थितिमेवात्र विवृणोति । देही जीवात्मा देहसमुद्भवान् देहोत्पत्ति-बीजस्थानापन्नात् एतात् त्रीन् गुणान् सत्त्वरजस्तमांसि आतीत्य अतिक्रम्य जन्म-मृत्युजरादुःखैः जन्म जननं मृत्युर्मरणं जरा दुःखं च एभिर्विमुक्तस्सन् अमृतं नित्यानन्दमनुभवति । अतश्च जीवस्य त्रिगुणाति क्रमणाभावे मुक्तिरपि न स्यादिति भावः । यदा जीवस्त्रिगुणैः पाशरूपैर्बद्धस्तेष्वेव संसज्य प्रवर्तते तदा सः संसारीति व्यवह्रियते ।  
+यदा सः त्रिगुणकार्यं ज्ञात्वा आत्मानमकर्तारं मनुते तदा सः त्रिगुणातीतो भवति । गुणानां वशवर्तीव दृश्यमानोऽपि सः तदसंस्पृष्ट एव स्वतन्त्रस्तन्मूलभूते स्वांशिनि शिवे समरसतया विलीयते ॥ २० ॥
+</details>
 
 </details>
 
@@ -618,22 +692,19 @@ The dweller of the body having overcome these three qualities that have displaye
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-14.20 The embodied one having crossed beyond these three Gunas out of which the body is evolved, is freed from birth, death, decay and pain,
-and attains to immortality.
+14.20 The embodied one having crossed beyond these three Gunas out of which the body is evolved, is freed from birth, death, decay and pain, and attains to immortality.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.20 गुणान् Gunas; एतान् these; अतीत्य having crossed; त्रीन् three;
-देही the embodied; देहसमुद्भवान् out of which the body is evolved;
-जन्ममृत्युजरादुःखैः from birth; death; decay and pain; विमुक्तः freed;
-अमृतम् immortality; अश्नुते attains to.Commentary Just as a river is absorbed in the ocean; so also he who has; while still alive; gone beyond the alities which form the seed from which all bodies have sprung and of which they are composed; is absorbed in Me. He ever enjoys the bliss of the Eternal. He attains release or Moksha. He attains to My Being.When the Lord said that the wise man crosses beyond the three alities and attains immortality; Arjuna became inspired with the desire of learning more about it. Just as he has asked a estion about the sage of steady wisdom in chapter II; verse 54; he now asks Lord Krishna about the characteristics of a sage who has crossed over the three alities.
-How does he act What is his conduct or behaviour How has he gone beyond the alities
+14.20 गुणान् Gunas; एतान् these; अतीत्य having crossed; त्रीन् three; देही the embodied; देहसमुद्भवान् out of which the body is evolved; जन्ममृत्युजरादुःखैः from birth; death; decay and pain; विमुक्तः freed; अमृतम् immortality; अश्नुते attains to.Commentary Just as a river is absorbed in the ocean; so also he who has; while still alive; gone beyond the alities which form the seed from which all bodies have sprung and of which they are composed; is absorbed in Me. He ever enjoys the bliss of the Eternal. He attains release or Moksha. He attains to My Being.When the Lord said that the wise man crosses beyond the three alities and attains immortality; Arjuna became inspired with the desire of learning more about it. Just as he has asked a estion about the sage of steady wisdom in chapter II; verse 54; he now asks Lord Krishna about the characteristics of a sage who has crossed over the three alities. How does he act What is his conduct or behaviour How has he gone beyond the alities
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Having transcended these three Gunas, which are the cause of this body, the embodied self, bereft of birth, death, old age and misery, attains immortality.
+
+Then by the cessation of all evils that result from the Gunas, he becomes blessed. That is being stated: Having transcended etc. Having transcended, gone beyond, all the three Gunas, which are the causes of this body, which have transformed themselves into the form of this body, and bereft of birth, etc., which results from that, (the embodied self) attains immortality, the bliss of Brahman.
 </details>
 
 <details><summary>Telang</summary>
@@ -664,11 +735,53 @@ The embodied (self), who transcends these three qualities, from which bodies are
 
 [^telang_14_p1_n12]: Cf. Sutta Nipâta, p. 16.
 
-[^telang_14_p1_n13]: I. e. are born as gods, &c., middle,' as men, &c. 'down,' as brutes, &c.
+[^telang_14_p1_n13]: I. e. are born as gods, &c., middle,' as men, &c.; 'down,' as brutes, &c.
 
 [^telang_14_p1_n14]: I. e. what has been called Kshetragña before, the supervising principle within one.
 
 [^telang_14_p1_n15]: Bodies are developments of the qualities, say the commentators, which is not incompatible with the explanation of qualities given above. As to transcending qualities, cf. p. 48 supra.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(14.20–27)*
+
+The embodied [soul], by transcending these three qualities which constitute the source of all bodies, enjoyeth immortality, being freed from birth, death, decrepitude, and misery.' [^g6_6_38_1_n1] [^g6_6_38_1_n2] [^g6_6_38_1_n3] [^g6_6_38_1_n4]
+
+[^g6_6_38_1_n1]: Itas is explained by Sreedhara as "from the fetters of this body."
+
+[^g6_6_38_1_n2]: Sreedhara makes mahat an adjective of yoni; Sankara makes it an adjective of Brahma. K. T. Telang follows Sankara.
+
+[^g6_6_38_1_n3]: Happiness and knowledge are attributes of the mind, not of the soul. Hence, when attached to the soul, they are as fetters from which the soul should be freed.
+
+[^g6_6_38_1_n4]: Deha samudbhava is explained by the commentators as having their "samudbhava or parinama in deha." It is an instance of the vahuvrihi compound.
+
+"Arjuna said, 'What are indications, O Lord, of one who hath transcended these three qualities? What is his conduct? How also doth one transcend these three qualities?"
+
+"The Holy One said, 'He who hath no aversion for light, activity, and even delusion, O son of Pandu, when they are present, nor desireth them when they are absent, who, seated as one unconcerned, is not shaken by those qualities; who sitteth and moveth not, thinking that it is the qualities (and not he) that are engaged (in their respective functions); to whom pain and pleasure are alike, who is self-contained, and to whom a sod of earth, a stone, and gold are alike; to whom the agreeable and the disagreeable are the same; who hath discernment; to whom censure and praise are the same; to whom honour and dishonour are the same; who regardeth friend and foe alike; who hath renounced all exertion--is said to have transcended the qualities. He also who worshippeth Me with exclusive devotion, he, transcending those qualities, becometh fit for admission into the nature of Brahma. For I am the stay of Brahma, of immortality, of undestructibility, of eternal piety, and of unbroken felicity.' [^g6_6_38_3_n1] [^g6_6_38_3_n2]
+
+[^g6_6_38_3_n1]: Light, activity, and delusion are the three qualities as indicated by their effects.
+
+[^g6_6_38_3_n2]: Pratishtha is explained by Sankara as "something on which another (here Brahma) stays or rests." Sreedhara explains it as Pratima. Telang following Sreedhara, renders it "embodiment;" Mr. Davies, as "seat." Amritasya and Avyayasya are taken separately by the commentators.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The embodied one having gone beyond these three Gunas out of which the body is evolved, is freed from birth, death, decay and pain, and attains to immortality.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+When the dweller in the body hath crossed over these three qualities,[^277]whence all bodies have been produced, liberated from birth, death, old age and sorrow, he drinketh the nectar ofimmortality.[^288] (20)
+
+[^288]: "The Amrita."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+When the dweller in the body hath crossed over these three qualities, whence all bodies have been produced, liberated from birth, death, old age and sorrow, he drinketh the nectar of immortality. (20)
+
+**गुणान्** the qualities; **एतान्** these; **अतीत्य** having crossed beyond; **त्रीन्** three; **देही** the embodied; **देहसमुद्भवान् = देहात् समुद्भवः येषां तान्** from the body, the origin, of whom, them; **जन्ममृत्युजरादुःखैः = जन्मनः च मृत्योः च जरायाः च दुःखैः** of birth, and, of death, and, of old age, and, by (from) sorrows; **विमुक्तः** freed; **अमृतम्** immortality; **अश्नुते** enjoys.
 </details>
 </details>
 
@@ -679,132 +792,42 @@ The embodied (self), who transcends these three qualities, from which bodies are
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।14.20।। देहधारी (विवेकी मनुष्य) देहको उत्पन्न करनेवाले इन तीनों गुणोंका
-अतिक्रमण करके जन्म, मृत्यु और वृद्धावस्थारूप दुःखोंसे रहित हुआ अमरताका
-अनुभव करता है।
+॥14.20॥ देहधारी (विवेकी मनुष्य) देहको उत्पन्न करनेवाले इन तीनों गुणोंका अतिक्रमण करके जन्म, मृत्यु और वृद्धावस्थारूप दुःखोंसे रहित हुआ अमरताका अनुभव करता है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।14.20।।***व्याख्या --***  **गुणानेतानतीत्य त्रीन्देही देहसमुद्भवान्
---** यद्यपि विचारकुशल मनुष्यका देहके साथ सम्बन्ध नहीं होता; तथापि
-लोगोंकी दृष्टिमें देहवाला होनेसे उसको यहाँ देही कहा गया है। देहको उत्पन्न
-करनेवाले गुण ही हैं। जिस गुणके साथ मनुष्य अपना सम्बन्ध मान लेता है; उसके
-अनुसार उसको ऊँचनीच योनियोंमें जन्म लेना ही पड़ता है (गीता 13। 21)। अभी
-इसी अध्यायके पाँचवें श्लोकसे अठारहवें श्लोकतक जिनका वर्णन हुआ है; उन्हीं
-तीनों गुणोंके लिये यहाँ **एतान् त्रीन् गुणान्** पद आये हैं। विचारकुशल
-मनुष्य इन तीनों गुणोंका अतिक्रमण कर जाता है अर्थात् इनके साथ अपना
-सम्बन्ध नहीं मानता; इनके साथ माने हुए सम्बन्धका त्याग कर देता है। कारण
-कि उसको यह स्पष्ट विवेक हो जाता है कि सभी गुण परिवर्तनशील हैं; उत्पन्न
-और नष्ट होनेवाले हैं और अपना स्वरूप गुणोंसे कभी लिप्त हुआ नहीं; हो सकता
-भी नहीं। ध्यान देनेकी बात है कि जिस प्रकृतिसे ये गुण उत्पन्न होते हैं;
-उस प्रकृतिके साथ भी स्वयंका किञ्चिन्मात्र भी सम्बन्ध नहीं है; फिर
-गुणोंके साथ तो उसका सम्बन्ध हो ही कैसे सकता
-है**जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते --** जब इन तीनों गुणोंका
-अतिक्रमण कर जाता है; तो फिर उसको जन्म; मृत्यु और वृद्धावस्थाका दुःख नहीं
-होता। वह जन्ममृत्यु आदिके दुःखोंसे छूट जाता है क्योंकि जन्म आदिके
-होनेमें गुणोंका सङ्ग ही कारण है। ये गुण आतेजाते रहते हैं इनमें परिवर्तन
-होता रहता है। गुणोंकी वृत्तियाँ कभी सात्त्विकी; कभी राजसी और कभी तामसी
-हो जाती हैं परन्तु स्वयंमें कभी सात्त्विकपना; राजसपना और तामसपना आता ही
-नहीं। स्वयं (स्वरूप) तो स्वतः असङ्ग रहता है। इस असङ्ग स्वरूपका कभी जन्म
-नहीं होता। जब जन्म नहीं होता; तो मृत्यु भी नहीं होती। कारण कि जिसका जन्म
-होता है; उसीकी मृत्यु होती है तथा उसीकी वृद्धावस्था भी होती है। गुणोंका
-सङ्ग रहनेसे ही जन्म; मृत्यु और वृद्धावस्थाके दुःखोंका अनुभव होता है। जो
-गुणोंसे सर्वथा निर्लिप्तताका अनुभव कर लेता है; उसको स्वतःसिद्ध अमरताका
-अनुभव हो जाता है। देहसे तादात्म्य (एकता) माननेसे ही मनुष्य अपनेको
-मरनेवाला समझता है। देहके सम्बन्धसे होनेवाले सम्पूर्ण दुःखोंमें सबसे बड़ा
-दुःख मृत्यु ही माना गया है। मनुष्य स्वरूपसे है तो अमर ही किन्तु भोग और
-संग्रहमें आसक्त होनेसे और प्रतिक्षण नष्ट होनेवाले शरीरको अमर रखनेकी
-इच्छासे ही इसको अमरताका अनुभव नहीं होता। विवेकी मनुष्य देहसे तादात्म्य
-नष्ट होनेपर अमरताका अनुभव करता है। पूर्वश्लोकमें **मद्भावं सोऽधिगच्छति**
-पदोंसे भगवद्भावकी प्राप्ति कही गयी एवं यहाँ **अमृतमश्नुते** पदोंसे
-अमरताका अनुभव करनेको कहा गया -- वस्तुतः दोनों एक ही बात है। गीतामें
-**जरामरणमोक्षाय** (7। 29); **जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम्** (13।
-8) और यहाँ **जन्ममृत्युजरादुःखैर्विमुक्तः** (14। 20) -- इन तीनों जगह
-बाल्य और युवाअवस्थाका नाम न लेकर जरा (वृद्धावस्था) का ही नाम लिया गया
-है; जबकि शरीरमें बाल्य; युवा और वृद्ध -- ये तीनों ही अवस्थाएँ होती हैं।
-इसका कारण यह है कि बाल्य और युवाअवस्थामें मनुष्य अधिक दुःखका अनुभव नहीं
-करता क्योंकि इन दोनों ही अवस्थाओंमें शरीरमें बल रहता है। परन्तु
-वृद्धावस्थामें शरीरमें बल न रहनेसे मनुष्य अधिक दुःखका अनुभव करता है। ऐसे
-ही जब मनुष्यके प्राण छूटते हैं; तब वह भयंकर दुःखका अनुभव करता है। ,परन्तु
-जो तीनों गुणोंका अतिक्रमण कर जाता है; वह सदाके लिये जन्म; मृत्यु और
-वृद्धावस्थाके दुःखोंसे मुक्त हो जाता है। इस मनुष्यशरीरमें रहते हुए जिसको
-बोध हो जाता है; उसका फिर जन्म होनेका तो प्रश्न ही पैदा नहीं होता। हाँ;
-उसके अपने कहलानेवाले शरीरके रहते हुए वृद्धावस्था और मृत्यु तो आयेगी ही;
-पर उसको वृद्धावस्था और मृत्युका दुःख नहीं होगा। वर्तमानमें शरीरके साथ
-स्वयंकी एकता माननेसे ही पुनर्जन्म होता है और शरीरमें होनेवाले जरा;
-व्याधि आदिके दुःखोंको जीव अपनेमें मान लेता है। शरीर गुणोंके सङ्गसे
-उत्पन्न होता है। देहके उत्पादक गुणोंसे रहित होनेके कारण गुणातीत महापुरुष
-देहके सम्बन्धसे होनेवाले सभी दुःखोंसे मुक्त हो जाता है। अतः प्रत्येक
-मनुष्यको मृत्युसे पहलेपहले अपने गुणातीत स्वरूपका अनुभव कर लेना चाहिये।
-गुणातीत होनेसे जरा; व्याधि; मृत्यु आदि सब प्रकारके दुःखोंसे मुक्ति हो
-जाती है और मनुष्य अमरताका अनुभव कर लेता है। फिर उसका पुनर्जन्म होता ही
-नहीं।  
+॥14.20॥***व्याख्या --***  **गुणानेतानतीत्य त्रीन्देही देहसमुद्भवान् --** यद्यपि विचारकुशल मनुष्यका देहके साथ सम्बन्ध नहीं होता; तथापि लोगोंकी दृष्टिमें देहवाला होनेसे उसको यहाँ देही कहा गया है। देहको उत्पन्न करनेवाले गुण ही हैं। जिस गुणके साथ मनुष्य अपना सम्बन्ध मान लेता है; उसके अनुसार उसको ऊँचनीच योनियोंमें जन्म लेना ही पड़ता है (गीता 13। 21)। अभी इसी अध्यायके पाँचवें श्लोकसे अठारहवें श्लोकतक जिनका वर्णन हुआ है; उन्हीं तीनों गुणोंके लिये यहाँ **एतान् त्रीन् गुणान्** पद आये हैं। विचारकुशल मनुष्य इन तीनों गुणोंका अतिक्रमण कर जाता है अर्थात् इनके साथ अपना सम्बन्ध नहीं मानता; इनके साथ माने हुए सम्बन्धका त्याग कर देता है। कारण कि उसको यह स्पष्ट विवेक हो जाता है कि सभी गुण परिवर्तनशील हैं; उत्पन्न और नष्ट होनेवाले हैं और अपना स्वरूप गुणोंसे कभी लिप्त हुआ नहीं; हो सकता भी नहीं। ध्यान देनेकी बात है कि जिस प्रकृतिसे ये गुण उत्पन्न होते हैं; उस प्रकृतिके साथ भी स्वयंका किञ्चिन्मात्र भी सम्बन्ध नहीं है; फिर गुणोंके साथ तो उसका सम्बन्ध हो ही कैसे सकता है**जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते --** जब इन तीनों गुणोंका अतिक्रमण कर जाता है; तो फिर उसको जन्म; मृत्यु और वृद्धावस्थाका दुःख नहीं होता। वह जन्ममृत्यु आदिके दुःखोंसे छूट जाता है क्योंकि जन्म आदिके होनेमें गुणोंका सङ्ग ही कारण है। ये गुण आतेजाते रहते हैं इनमें परिवर्तन होता रहता है। गुणोंकी वृत्तियाँ कभी सात्त्विकी; कभी राजसी और कभी तामसी हो जाती हैं परन्तु स्वयंमें कभी सात्त्विकपना; राजसपना और तामसपना आता ही नहीं। स्वयं (स्वरूप) तो स्वतः असङ्ग रहता है। इस असङ्ग स्वरूपका कभी जन्म नहीं होता। जब जन्म नहीं होता; तो मृत्यु भी नहीं होती। कारण कि जिसका जन्म होता है; उसीकी मृत्यु होती है तथा उसीकी वृद्धावस्था भी होती है। गुणोंका सङ्ग रहनेसे ही जन्म; मृत्यु और वृद्धावस्थाके दुःखोंका अनुभव होता है। जो गुणोंसे सर्वथा निर्लिप्तताका अनुभव कर लेता है; उसको स्वतःसिद्ध अमरताका अनुभव हो जाता है। देहसे तादात्म्य (एकता) माननेसे ही मनुष्य अपनेको मरनेवाला समझता है। देहके सम्बन्धसे होनेवाले सम्पूर्ण दुःखोंमें सबसे बड़ा दुःख मृत्यु ही माना गया है। मनुष्य स्वरूपसे है तो अमर ही किन्तु भोग और संग्रहमें आसक्त होनेसे और प्रतिक्षण नष्ट होनेवाले शरीरको अमर रखनेकी इच्छासे ही इसको अमरताका अनुभव नहीं होता। विवेकी मनुष्य देहसे तादात्म्य नष्ट होनेपर अमरताका अनुभव करता है। पूर्वश्लोकमें **मद्भावं सोऽधिगच्छति** पदोंसे भगवद्भावकी प्राप्ति कही गयी एवं यहाँ **अमृतमश्नुते** पदोंसे अमरताका अनुभव करनेको कहा गया -- वस्तुतः दोनों एक ही बात है। गीतामें **जरामरणमोक्षाय** (7। 29); **जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम्** (13।
+8) और यहाँ **जन्ममृत्युजरादुःखैर्विमुक्तः** (14। 20) -- इन तीनों जगह बाल्य और युवाअवस्थाका नाम न लेकर जरा (वृद्धावस्था) का ही नाम लिया गया है; जबकि शरीरमें बाल्य; युवा और वृद्ध -- ये तीनों ही अवस्थाएँ होती हैं। इसका कारण यह है कि बाल्य और युवाअवस्थामें मनुष्य अधिक दुःखका अनुभव नहीं करता क्योंकि इन दोनों ही अवस्थाओंमें शरीरमें बल रहता है। परन्तु वृद्धावस्थामें शरीरमें बल न रहनेसे मनुष्य अधिक दुःखका अनुभव करता है। ऐसे ही जब मनुष्यके प्राण छूटते हैं; तब वह भयंकर दुःखका अनुभव करता है। ,परन्तु जो तीनों गुणोंका अतिक्रमण कर जाता है; वह सदाके लिये जन्म; मृत्यु और वृद्धावस्थाके दुःखोंसे मुक्त हो जाता है। इस मनुष्यशरीरमें रहते हुए जिसको बोध हो जाता है; उसका फिर जन्म होनेका तो प्रश्न ही पैदा नहीं होता। हाँ; उसके अपने कहलानेवाले शरीरके रहते हुए वृद्धावस्था और मृत्यु तो आयेगी ही; पर उसको वृद्धावस्था और मृत्युका दुःख नहीं होगा। वर्तमानमें शरीरके साथ स्वयंकी एकता माननेसे ही पुनर्जन्म होता है और शरीरमें होनेवाले जरा; व्याधि आदिके दुःखोंको जीव अपनेमें मान लेता है। शरीर गुणोंके सङ्गसे उत्पन्न होता है। देहके उत्पादक गुणोंसे रहित होनेके कारण गुणातीत महापुरुष देहके सम्बन्धसे होनेवाले सभी दुःखोंसे मुक्त हो जाता है। अतः प्रत्येक मनुष्यको मृत्युसे पहलेपहले अपने गुणातीत स्वरूपका अनुभव कर लेना चाहिये। गुणातीत होनेसे जरा; व्याधि; मृत्यु आदि सब प्रकारके दुःखोंसे मुक्ति हो जाती है और मनुष्य अमरताका अनुभव कर लेता है। फिर उसका पुनर्जन्म होता ही नहीं।  
   
-***सम्बन्ध --***  गुणातीत पुरुषं दुःखोंसे मुक्त होकर अमरताको प्राप्त
-कर लेता है -- ऐसा सुनकर अर्जुनके मनमें गुणातीत मनुष्यके लक्षण जाननेकी
-जिज्ञासा हुई। अतः वे आगेके श्लोकमें भगवान्से प्रश्न करते हैं।
+***सम्बन्ध --***  गुणातीत पुरुषं दुःखोंसे मुक्त होकर अमरताको प्राप्त कर लेता है -- ऐसा सुनकर अर्जुनके मनमें गुणातीत मनुष्यके लक्षण जाननेकी जिज्ञासा हुई। अतः वे आगेके श्लोकमें भगवान्से प्रश्न करते हैं।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।14.20।। पाठशाला में कार्यकर रहे व्यक्ति को अग्नि की उष्णता और धुंए का
-कष्टसहना पड़ता है; तो ग्रीष्म काल की धूप में खड़े व्यक्ति को सूर्य के
-ताप और चमक को सहन करना पड़ता है। यदि ये दोनों व्यक्ति अपने उन स्थानों से
-हटकर अन्य शीतल स्थान पर चले जायें; तो उनके कष्टों की निवृत्ति हो जायेगी।
-इसी प्रकार; हम अपनी उपाधियों में क्रीड़ा कर रहे तीन गुणों के साथ
-तादात्म्य करके सांसारिक जीवन के बन्धनों और दुखों को भोग रहे हैं। इनसे
-अतीत हो जाने पर इनकी क्रूरता का अन्त हो जाता है; क्योंकि परिपूर्ण
-सच्चिदानन्द आत्मा में इन सबका कोई अस्तित्व नहीं है। यहाँ सत्त्वादि गुणों
-को शरीर की उत्पत्ति का कारण बताया गया है। वेदान्त की भाषा में आत्मस्वरूप
-के अज्ञान को कारण शरीर कहते हैं जिसका अनुभव हमें अपनी निद्रावस्था में
-होता है। इन तीनों गुण से भिन्न यह अज्ञान कोई वस्तु नहीं है। इस कारण
-अवस्था से ये त्रिगुण; सूक्ष्म शरीर अर्थात् अन्तकरण की विभिन्न वृत्तियों
-और भावनाओं के रूप में व्यक्त होते हैं। विचाररूप में परिणत ये गुण शुभ या
-अशुभ कर्मों के रूप में व्यक्त होने के लिये स्थूल शरीर का रूप ग्रहण करते
-हैं। प्रत्येक व्यक्ति को अपने विचारों और भावनाओं को प्रगट करने के लिए एक
-उपयुक्त माध्यम की आवश्यकता होती है। उदाहरणार्थ; चित्रकार को एक पट;
-तूलिका और रंगों की; तो संगीतज्ञ को वाद्यों की आवश्यकता होती है। चित्रकार
-को वाद्य और संगीतज्ञ के हाथ में तूलिका देने से दोनों को कोई लाभ नहीं
-होगा। इसी प्रकार; पशु की वृत्तियों वाले जीव को पशु का देह धारण करना
-मनुष्य शरीर की अपेक्षा अधिक उपयुक्त होगा। यह सब कार्य इन तीन गुणों का ही
-है। इससे स्पष्ट हो जाता है कि त्रिगुणों से परे पहुँचा हुआ व्यक्ति सूक्ष्म
-और कारण शरीरों के दुखों से भी मुक्त हो जाता है। विकार और परिवर्तन जड़
-पदार्थ के धर्म हैं। अत भौतिक तत्त्वों से बने हुये सभी स्थूल शरीर विकारों
-को प्राप्त होते हैं; जिनका क्रम है जन्म; वृद्धि; व्याधि; जरा (क्षय) और
-मृत्यु। इनमें से प्रत्येक विकार दुखदायक होता है। जन्म में पीड़ा है
-वृद्धि व्यथित करने वाली है; वृद्धावस्था विचलित करने वाली है; व्याधि
-अत्यन्त क्रूर है तो मृत्यु अत्यन्त भयंकर परन्तु ये समस्त दुख देहाभिमानी
-अज्ञानी जीव को ही होते हैं; आत्म स्वरूप में स्थित आत्मज्ञानी को नहीं;
-क्योंकि वह अपने उपाधियों से परे स्वरूप को पहचान लेता है। बाढ़; अकाल;
-युद्ध; महामारी; अन्त्येष्टि; विवाह एवं अन्य सहस्र घटनाओं को सूर्य
-प्रकाशित करता है; किन्तु सूर्य में इनमें से एक भी घटना का अस्तित्व नहीं
-है। इसी प्रकार आत्मचैतन्य हमारी उपाधियों को तथा तत्संबंधित अनुभवों को
-प्रकाशित करता है; परन्तु उसका इन सबके साथ कोई सम्बन्ध नहीं होता। अत
-आत्मवित् पुरुष इन सभी संघर्षों से मुक्त हो जाता है। और वह अमृतत्त्व को
-प्राप्त होता है आत्मज्ञान का फल केवल दुख निवृत्ति ही नहीं वरन् परमानन्द
-प्राप्त भी है। भगवान् के कथन में इसी तथ्य का निर्देश है। निद्रावस्था में
-रोगी व्यक्ति अपनी पीड़ा को भूल जाता है निराश व्यक्ति अपनी निराशाओं से
-मुक्त हो जाता है क्षुधा से व्याकुल पुरुष को क्षुधा का अनुभव नहीं होता और
-दुखी को दुख का विस्मरण हो जाता है। परन्तु; इससे यह नहीं कहा जा सकता है
-कि रोगोपशम हो गया; निराशा निवृत्त हो गयी; क्षुधा शांत हो गयी और दुख का
-शमन हो गया। निद्रा तो वर्तमान दुख के साथ होने वाली अस्थायी सन्धिमात्र
-है। जाग्रत अवस्था में आने पर पुन ये सब दुख भी लौटकर आ जाते हैं। परन्तु
-आत्मानुभूति में दुखों की आत्यन्तिक निवृत्ति और परमानन्द की प्राप्ति होती
-है। इसलिये यहाँ कहा गया है कि अमृतत्त्व अर्थात् मोक्ष की इस स्थिति को
-इसी जगत् में; इसी जीवन में और इसी देह में रहते हुये प्राप्त किया जा सकता
-है। इस पृथ्वी पर ईश्वरीय पुरुष बनने का अनुभव वास्तव में विरला है। ऐसे
-मुक्त पुरुष के लक्षण क्या हैं; जिन्हें जानकर हम उसे समझ सकें और अपने में
-भी उस स्थिति को पाने का प्रयत्न कर सकें वह जगत् में किस प्रकार व्यवहार
-करेगा तथा जगत् के साथ उस ज्ञानी का संबंध किस प्रकार का होगा प्रश्न पूछने
-के लिये एक अवसर पाकर अर्जुम पूछता है
+॥14.20॥ पाठशाला में कार्यकर रहे व्यक्ति को अग्नि की उष्णता और धुंए का कष्टसहना पड़ता है; तो ग्रीष्म काल की धूप में खड़े व्यक्ति को सूर्य के ताप और चमक को सहन करना पड़ता है। यदि ये दोनों व्यक्ति अपने उन स्थानों से हटकर अन्य शीतल स्थान पर चले जायें; तो उनके कष्टों की निवृत्ति हो जायेगी। इसी प्रकार; हम अपनी उपाधियों में क्रीड़ा कर रहे तीन गुणों के साथ तादात्म्य करके सांसारिक जीवन के बन्धनों और दुखों को भोग रहे हैं। इनसे अतीत हो जाने पर इनकी क्रूरता का अन्त हो जाता है; क्योंकि परिपूर्ण सच्चिदानन्द आत्मा में इन सबका कोई अस्तित्व नहीं है। यहाँ सत्त्वादि गुणों को शरीर की उत्पत्ति का कारण बताया गया है। वेदान्त की भाषा में आत्मस्वरूप के अज्ञान को कारण शरीर कहते हैं जिसका अनुभव हमें अपनी निद्रावस्था में होता है। इन तीनों गुण से भिन्न यह अज्ञान कोई वस्तु नहीं है। इस कारण अवस्था से ये त्रिगुण; सूक्ष्म शरीर अर्थात् अन्तकरण की विभिन्न वृत्तियों और भावनाओं के रूप में व्यक्त होते हैं। विचाररूप में परिणत ये गुण शुभ या अशुभ कर्मों के रूप में व्यक्त होने के लिये स्थूल शरीर का रूप ग्रहण करते हैं। प्रत्येक व्यक्ति को अपने विचारों और भावनाओं को प्रगट करने के लिए एक उपयुक्त माध्यम की आवश्यकता होती है। उदाहरणार्थ; चित्रकार को एक पट; तूलिका और रंगों की; तो संगीतज्ञ को वाद्यों की आवश्यकता होती है। चित्रकार को वाद्य और संगीतज्ञ के हाथ में तूलिका देने से दोनों को कोई लाभ नहीं होगा। इसी प्रकार; पशु की वृत्तियों वाले जीव को पशु का देह धारण करना मनुष्य शरीर की अपेक्षा अधिक उपयुक्त होगा। यह सब कार्य इन तीन गुणों का ही है। इससे स्पष्ट हो जाता है कि त्रिगुणों से परे पहुँचा हुआ व्यक्ति सूक्ष्म और कारण शरीरों के दुखों से भी मुक्त हो जाता है। विकार और परिवर्तन जड़ पदार्थ के धर्म हैं। अत भौतिक तत्त्वों से बने हुये सभी स्थूल शरीर विकारों को प्राप्त होते हैं; जिनका क्रम है जन्म; वृद्धि; व्याधि; जरा (क्षय) और मृत्यु। इनमें से प्रत्येक विकार दुखदायक होता है। जन्म में पीड़ा है वृद्धि व्यथित करने वाली है; वृद्धावस्था विचलित करने वाली है; व्याधि अत्यन्त क्रूर है तो मृत्यु अत्यन्त भयंकर परन्तु ये समस्त दुख देहाभिमानी अज्ञानी जीव को ही होते हैं; आत्म स्वरूप में स्थित आत्मज्ञानी को नहीं; क्योंकि वह अपने उपाधियों से परे स्वरूप को पहचान लेता है। बाढ़; अकाल; युद्ध; महामारी; अन्त्येष्टि; विवाह एवं अन्य सहस्र घटनाओं को सूर्य प्रकाशित करता है; किन्तु सूर्य में इनमें से एक भी घटना का अस्तित्व नहीं है। इसी प्रकार आत्मचैतन्य हमारी उपाधियों को तथा तत्संबंधित अनुभवों को प्रकाशित करता है; परन्तु उसका इन सबके साथ कोई सम्बन्ध नहीं होता। अत आत्मवित् पुरुष इन सभी संघर्षों से मुक्त हो जाता है। और वह अमृतत्त्व को प्राप्त होता है आत्मज्ञान का फल केवल दुख निवृत्ति ही नहीं वरन् परमानन्द प्राप्त भी है। भगवान् के कथन में इसी तथ्य का निर्देश है। निद्रावस्था में रोगी व्यक्ति अपनी पीड़ा को भूल जाता है निराश व्यक्ति अपनी निराशाओं से मुक्त हो जाता है क्षुधा से व्याकुल पुरुष को क्षुधा का अनुभव नहीं होता और दुखी को दुख का विस्मरण हो जाता है। परन्तु; इससे यह नहीं कहा जा सकता है कि रोगोपशम हो गया; निराशा निवृत्त हो गयी; क्षुधा शांत हो गयी और दुख का शमन हो गया। निद्रा तो वर्तमान दुख के साथ होने वाली अस्थायी सन्धिमात्र है। जाग्रत अवस्था में आने पर पुन ये सब दुख भी लौटकर आ जाते हैं। परन्तु आत्मानुभूति में दुखों की आत्यन्तिक निवृत्ति और परमानन्द की प्राप्ति होती है। इसलिये यहाँ कहा गया है कि अमृतत्त्व अर्थात् मोक्ष की इस स्थिति को इसी जगत् में; इसी जीवन में और इसी देह में रहते हुये प्राप्त किया जा सकता है। इस पृथ्वी पर ईश्वरीय पुरुष बनने का अनुभव वास्तव में विरला है। ऐसे मुक्त पुरुष के लक्षण क्या हैं; जिन्हें जानकर हम उसे समझ सकें और अपने में भी उस स्थिति को पाने का प्रयत्न कर सकें वह जगत् में किस प्रकार व्यवहार करेगा तथा जगत् के साथ उस ज्ञानी का संबंध किस प्रकार का होगा प्रश्न पूछने के लिये एक अवसर पाकर अर्जुम पूछता है
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।14.20।। यह देही पुरुष शरीर की उत्पत्ति के कारणरूप तीनों गुणों से अतीत
-होकर जन्म, मृत्यु, जरा और दु:खों से विमुक्त हुआ अमृतत्व को प्राप्त होता
-है।।
+॥14.20॥ यह देही पुरुष शरीर की उत्पत्ति के कारणरूप तीनों गुणों से अतीत होकर जन्म, मृत्यु, जरा और दु:खों से विमुक्त हुआ अमृतत्व को प्राप्त होता है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+यह पुरुष शरीरकी उत्पत्तिके कारणरूप इन तीनों गुणोंको उल्लंघन करके[१] जन्म, मृत्यु, वृद्धावस्था और सब प्रकारके दुःखोंसे मुक्त हुआ परमानन्दको प्राप्त होता है[२]॥२०॥  
+सम्बन्ध—इस प्रकार जीवन-अवस्थामें ही तीनों गुणोंसे अतीत होकर मनुष्य अमृतको प्राप्त हो जाता है—इस रहस्ययुक्त बातको सुनकर गुणातीत पुरुषके लक्षण, आचरण और गुणातीत बननेके उपाय जाननेकी इच्छासे अर्जुन पूछते हैं—
+
+[१]:रज और तमका सम्बन्ध छूटनेके बाद यदि सत्त्वगुणसे सम्बन्ध बना रहे तो वह भी मुक्तिमें बाधक होकर पुनर्जन्मका कारण बन सकता है; अतएव उसका सम्बन्ध भी त्याग देना चाहिये। आत्मा वास्तवमें असंग है, गुणोंके साथ उसका कुछ भी सम्बन्ध नहीं है; तथापि जो अनादिसिद्ध अज्ञानसे इनके साथ सम्बन्ध माना हुआ है, उस सम्बन्धको ज्ञानके द्वारा तोड़ देना और अपनेको निर्गुण-निराकार सच्चिदानन्दघन ब्रह्मसे अभिन्न और गुणोंसे सर्वथा सबन्धरहित समझ लेना अर्थात् प्रत्यक्ष अनुभव कर लेना ही गुणोंसे अतीत हो जाना यानी तीनों गुणोंको उल्लंघन करना है।
+
+[२]:जन्म और मरण तथा बाल, युवा और वृद्ध-अवस्था शरीरकी होती है एवं आधि और व्याधि आदि सब प्रकारके दुःख भी इन्द्रिय, मन और प्राण आदिके संघातरूप शरीरमें ही व्याप्त रहते हैं। अतः तत्त्वज्ञानके द्वारा शरीरसे सर्वथा सम्बन्धरहित हो जाना ही जन्म, मृत्यु, जरा और दुःखोंसे सर्वथा मुक्त हो जाना है तथा जो अमृतस्वरूप सच्चिदानन्दघन ब्रह्मको अभिन्नभावसे प्रत्यक्ष कर लेना है, जिसे उन्नीसवें श्लोकमें भगवद्भावकी प्राप्तिके नामसे कहा गया है—वही यहाँ ‘अमृत’ का अनुभव करना है।
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥14.20॥ इन तीनों गुणों को, जो देह की उत्पत्ति का कारण हैं, लाँघ कर देही अर्थात आत्मा जन्म, मृत्यु और जरा आदि दुखों से विमुक्त हो अमृत का अनुभव करता है ।
+
+अर्जुन जी बोलेः
 </details>
 </details>
 

@@ -27,67 +27,58 @@ title_full = "027 (श्रीमद्भगवद्\u200cगीताया�
 अर्जुन उवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.1" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/01_jyAyasI_chetkarma.md">
 
-ज्यायसी चेत् कर्मणस्ते मता बुद्धिर्जनार्दन।  
-तत् किं कर्मणि घोरे मां नियोजयसि केशव ॥ १ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.1 …{Loading}…</h2></summary>
+
++++(अर्जुन उवाच)+++
+
+**ज्यायसी** चेत् कर्मणस् ते  
+**मता बुद्धिर्** जनार्दन।  
+तत् **किं** कर्मणि घोरे **मां  
+नियोजयसि** केशव॥3.1॥+++(5)+++
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/01_jyAyasI_chetkarma/)
 
-"Arjuna said,--'If devotion, O Janardana, is regarded by thee as superior to work, why then, O Kesava, dost thou engage me in such dreadful work?
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/01_jyAyasI_chetkarma.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/01_jyAyasI_chetkarma.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/01_jyAyasI_chetkarma.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/01_jyAyasI_chetkarma.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.2" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/02_vyAmishreNeva_vAk.md">
 
-ज्यायसी चेत् कर्मणस्ते मता बुद्धिर्जनार्दन।  
-तत् किं कर्मणि घोरे मां नियोजयसि केशव ॥ १ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.2 …{Loading}…</h2></summary>
+
+व्यामिश्रेणेव वाक्येन  
+**बुद्धिं मोहयसीव** मे।  
+तद् +++(अव्यामिश्रं वाक्यम्)+++ **एकं वद**, निश्चित्य  
+येन श्रेयोऽहम् **आप्नुयाम्**॥3.2॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_अर्जुन बोले—_ हे जनार्दन! यदि आपको कर्मकी अपेक्षा ज्ञान श्रेष्ठ मान्य है तो फिर हे केशव! मुझे भयंकर कर्ममें क्यों लगाते हैं?॥१॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-पूर्वस्मिन्नध्याये ‘एषा तेऽभिहिता साङ्ख्ये बुद्धिर्योगे त्विमां श्रृणु’ इति द्वे बुद्धी प्रदर्श्य ‘व्यवसायात्मिका बुद्धिः’ इति श्लोकेन साङ्ख्यनिष्ठावतां पातशङ्का नास्ति कर्मयोगनिष्ठावतां तु सास्तीत्युक्त्वा ‘यावानर्थ उदपाने’ इति साङ्ख्यनिष्ठायां सर्वकर्मफलान्तर्भावश्रवणात्तामेव प्रशमात्मिकां स्वाशयानुकूलां मन्वानोऽर्जुन उवाच - ज्यायसीति। हे जनार्दन कर्मणो निष्कामकर्मयोगापेक्षया बुद्धिः साङ्ख्यनिष्ठालक्षणं ज्ञानं ज्यायसी प्रशस्ततरा चेत्ते तव मता तत्तर्हि मां भैक्ष्यवृत्त्यापि तुष्यन्तं घोरे बन्धुवधाख्ये कर्मणि किं कुतो हेतोर्नियोजयसि पुनः पुनर्युध्यस्वेति वदन् ॥१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-व्यामिश्रेणेव वाक्येन बुद्धिं मोहयसीव मे।  
-तदेकं वद निश्चित्य येन श्रेयोऽहमाप्नुयाम् ॥ २ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/02_vyAmishreNeva_vAk/)
 
-By equivocal words thou seemest to confound my understanding. Therefore, tell (me) one thing definitely by which I may attain to what is good.'
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/02_vyAmishreNeva_vAk.md"></div>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/02_vyAmishreNeva_vAk.md"></div>
 
-व्यामिश्रेणेव वाक्येन बुद्धिं मोहयसीव मे।  
-तदेकं वद निश्चित्य येन श्रेयोऽहमाप्नुयाम् ॥ २ ॥
-</details>
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/02_vyAmishreNeva_vAk.md"></div>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-आप मिले हुए-से वचनोंसे मेरी बुद्धिको मानो मोहित कर रहे हैं।[१] इसलिये उस एक बातको निश्चित करके कहिये, जिससे मैं कल्याणको प्राप्त हो जाऊँ॥२॥  
-सम्बन्ध—इस प्रकार अर्जुनके पूछनेपर भगवान् उनका निश्चित कर्तव्य भक्तिप्रधान कर्मयोग बतलानेके उद्देश्यसे पहले उनके प्रश्नका उत्तर देते हुए यह दिखलाते हैं कि मेरे वचन ‘व्यामिश्र’ अर्थात् ‘मिले हुए’ नहीं हैं वरं सर्वथा स्पष्ट और अलग-अलग हैं—
-
-[१]:भगवान्‌के वचनोंका तात्पर्य न समझनेके कारण अर्जुनको भी भगवान्‌के वचन मिले हुए-से प्रतीत होते थे; क्योंकि ‘बुद्धियोगकी अपेक्षा कर्म अत्यन्त निकृष्ट है, तू बुद्धिका ही आश्रय ग्रहण कर’ (गीता २।४९) इस कथनसे तो अर्जुनने समझा कि भगवान् ज्ञानकी प्रशंसा और कर्मोंकी निन्दा करते हैं और मुझे ज्ञानका आश्रय लेनेके लिये कहते हैं तथा ‘बुद्धियुक्त पुरुष पुण्य-पापोंको यहीं छोड़ देता है’ (गीता २।५०) इस कथनसे यह समझा कि पुण्य-पापरूप समस्त कर्मोंका स्वरूपसे त्याग करनेवालेको भगवान् ‘बुद्धियुक्त’ कहते हैं। इसके विपरीत ‘तेरा कर्ममें अधिकार है’ (गीता २।४७) ‘तू योगमें स्थित होकर कर्म कर’ (गीता २।४८) इन वाक्योंसे अर्जुनने यह बात समझी कि भगवान् मुझे कर्मोंमें नियुक्त कर रहे हैं; इसके सिवा ‘निस्त्रैगुण्यो भव’, ‘आत्मवान् भव’ (गीता २।४५) आदि वाक्योंसे कर्मका त्याग और ‘तस्माद् युध्यस्व भारत’ (गीता २।१८), ‘ततो युद्धाय युज्यस्व’ (गीता २।३८), ‘तस्माद् योगाय युज्यस्व’ (गीता २।५०) आदि वचनोंसे उन्होंने कर्मकी प्रेरणा समझी। इस प्रकार उपर्युक्त वचनोंमें उन्हें विरोध दिखायी दिया।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ननु तव ज्ञाननिष्ठायामनधिकारात् कर्मैव कुर्विति त्वां ब्रवीमीत्याशङ्क्याह - व्यामिश्रेणेति। व्यामिश्रेणाविविक्तेन। इवशब्दो विविक्तेऽपि बुद्धिदोषादविविक्ततां गृह्णामीति सूचयति तेन वाक्येन ‘त्रैगुण्यविषया वेदा निस्त्रैगुण्यो भवार्जुन’ इति क्वचिद्वेदनिष्ठां त्याजयसि। ‘कर्मण्येवाधिकारस्ते’ इति तामेव च ग्राहयसि। तथा ‘निर्द्वन्द्वो नित्यसत्वस्थो निर्योगक्षेम आत्मवान्भव’ इति निवृत्तिमार्गमुपदिशसि। ‘धर्म्याद्धि युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य न विद्यते’ इति प्रवृत्तिमप्युपदिशसि। नह्येकेन मया युगपदुभयं स्थितिगतिवदनुष्ठातुं शक्यम्। अतो मे मम बुद्धिं मोहयसीव वस्तुतस्तु मम मोहं नाशयितुं प्रवृत्तोऽसीतीवशब्देनोच्यते। तत्तयोर्मध्ये यदेकं प्रधानं मद्योग्यं तन्निश्चित्य वद येनानुष्ठितेनाहं श्रेयः कल्याणमाप्नुयाम् ॥२॥
-</details>
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/02_vyAmishreNeva_vAk.md"></div>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -95,1058 +86,877 @@ By equivocal words thou seemest to confound my understanding. Therefore, tell (m
 श्रीभगवानुवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.3" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/03_shrI_bhagavAnuvAc.md">
 
-लोकेऽस्मिन् द्विविधा निष्ठा पुरा प्रोक्ता मयानघ।  
-ज्ञानयोगेन सांख्यानां कर्मयोगेन योगिनाम् ॥ ३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.3 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+लोकेऽस्मिन् **द्विविधा निष्ठा**  
+पुरा **प्रोक्ता** मयानघ।  
+ज्ञान-योगेन साङ्ख्यानां  
+कर्म-योगेन योगिनाम् ॥3.3॥
+
 </details>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"The Holy One said,--'It hath already been said by me, O sinless one, that here are, in this world, two kinds of devotion; that of the Sankhyas through knowledge and that of the yogins through work.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-लोकेऽस्मिन् द्विविधा निष्ठा पुरा प्रोक्ता मयानघ।  
-ज्ञानयोगेन सांख्यानां कर्मयोगेन योगिनाम् ॥ ३ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_श्रीभगवान् बोले—_ हे निष्पाप! इस लोकमें दो प्रकारकी निष्ठा मेरेद्वारा पहले कही गयी है। उनमेंसे सांख्ययोगियोंकी निष्ठा तो ज्ञानयोगसे[२] और योगियोंकी निष्ठा कर्मयोगसे[३] होती है॥३॥
-
-[२]:प्रकृतिसे उत्पन्न सम्पूर्ण गुण ही गुणोंमें बरत रहे हैं (गीता ३।२८), मेरा इनसे कुछ भी सम्बन्ध नहीं है—ऐसा समझकर मन, इन्द्रिय और शरीरद्वारा होनेवाली समस्त क्रियाओंमें कर्तापनके अभिमानसे सर्वथा रहित हो जाना; किसी भी क्रियामें या उसके फलमें किंचिन्मात्र भी अहंता, ममता, आसक्ति और कामनाका न रहना तथा सच्चिदानन्दघन ब्रह्मसे अपनेको अभिन्न समझकर निरन्तर परमात्माके स्वरूपमें स्थित हो जाना अर्थात् ब्रह्मभूत (ब्रह्मस्वरूप) बन जाना (गीता ५।२४; ६।२७)—यह पहली निष्ठा है। इसका नाम ज्ञाननिष्ठा है।
-
-[३]:वर्ण, आश्रम, स्वभाव और परिस्थितिके अनुसार जिस मनुष्यके लिये जिन कर्मोंका शास्त्रमें विधान है, जिनका अनुष्ठान करना मनुष्यके लिये अवश्यकर्तव्य माना गया है, उन शास्त्रविहित स्वाभाविक कर्मोंका न्यायपूर्वक, अपना कर्तव्य समझकर अनुष्ठान करना; उन कर्मोंमें और उनके फलमें ममता, आसक्ति और कामनाका सर्वथा त्याग करके प्रत्येक कर्मकी सिद्धि और असिद्धिमें तथा उसके फलमें सदा ही सम रहना (गीता २।४७-४८) एवं इन्द्रियोंके भोगोंमें और कर्मोंमें आसक्त न होकर समस्त संकल्पोंका त्याग करके योगारूढ़ हो जाना (गीता ६।४)—यह कर्मयोगकी निष्ठा है तथा परमेश्वरको सर्वशक्तिमान्, सर्वाधार, सर्वव्यापी, सबके सुहृद् और सबके प्रेरक समझकर और अपनेको सर्वथा उनके अधीन मानकर समस्त कर्म और उनका फल भगवान्‌के समर्पण करना (गीता ३।३०; ९।२७-२८), उनकी आज्ञा और प्रेरणाके अनुसार उनकी पूजा समझकर जैसे वे करवावें, वैसे ही समस्त कर्म करना; उन कर्मोंमें या उनके फलमें किंचिन्मात्र भी ममता, आसक्ति या कामना न रखना; भगवान्‌के प्रत्येक विधानमें सदा ही संतुष्ट रहना तथा निरन्तर उनके नाम, गुण, प्रभाव और स्वरूपका चिन्तन करते रहना (गीता १०।९; १२।६; १८।५७)—यह भक्तिप्रधान कर्मयोगकी निष्ठा है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अत्रोत्तरं श्रीभगवानुवाच - लोकेऽस्मिन्निति। पुरा पूर्वाध्याये मया निष्ठा एकैव प्रोक्ता परन्तु सा द्विविधा द्विप्रकारा। एकस्या एव ब्रह्मनिष्ठायाः प्रकारद्वयमुक्तमधिकारिभेदेन न तु ब्रह्मप्राप्तये परस्परनिरपेक्षमार्गद्वयमुक्तमिति भावः। हेऽनघ विशुद्धान्तःकरण मद्वचनस्यार्थं सम्यगालोचयेत्यर्थः। तदेव प्रकारद्वयमाह - ज्ञानयोगेनेति। साङ्ख्यानां प्रकृतिपुरुषयोर्विविक्तत्वं जानतामात्मानात्मविवेकज्ञानवतां ज्ञानार्थं युज्यते इति ज्ञानयोगः ज्ञानोपायो वेदान्तश्रवणमनननिदिध्यासनात्मकस्तेन ज्ञानयोगेन ब्रह्मणि निष्ठां परिसमाप्तिं साङ्ख्याः प्राप्नुवन्तीत्यर्थः। योगिनां “सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते” इत्युक्तलक्षणयोगवतां कर्मयोगेन सन्ध्योपासनादिनिर्विकल्पकसमाध्यनुष्ठानमिह कर्मयोगपदार्थः तेन योगिनो ब्रह्मनिष्ठां प्राप्नुवन्तीत्यर्थः। अयं भावः - इह जन्मनि जन्मान्तरे वा ईश्वरप्रीत्यर्थमनुष्ठितैः कर्मभिर्विशुद्धसत्वो विवेकवैराग्यशमादिषट्कोपेतो मुमुक्षुः प्रत्यक्प्रवणचित्तः श्रवणमननाभ्यामेव कृतकृत्यो भवति स चेच्छ्रवणादेः प्रागसमाहितचित्तस्तर्हि निदिध्यासनमस्यापेक्षितम् । अतएव “सहकार्यन्तरविधिः पक्षेण” इति सूत्रकृता निदिध्यासनस्य पाक्षिकत्वमुक्तम्, सोऽयं साङ्ख्यमार्गः। तथा सर्वाणि कर्माणि परमगुरावर्पयञ्श्रवणमननात्मकं विचारमन्तरेणैव केवलं श्रद्धामात्रात्प्रतीचो निर्विशेषब्रह्मरूपत्वं गुरुवाक्यतो निश्चित्यासम्भावनादिदोषरहित आचार्यान्निर्गुणब्रह्मोपास्तिप्रकारमधिगम्य कर्मच्छिद्रेषु समाध्यभ्यासं कुर्वन्निष्कलं प्रत्यगात्मस्वरूपं साक्षात्करोति सोऽयं योगमार्गः । तेन ऊहापोहकौशलं येषामस्ति ते साङ्ख्याः, येषां तन्नास्ति ते योगिन इति। अत इयं द्विप्रकारा निष्ठा, न तु द्वे निष्ठे इति भ्रमितव्यम्। यथोक्तं वसिष्ठेन “द्वौ क्रमौ चित्तनाशस्य योगो ज्ञानं च राघव। योगो वृत्तिनिरोधो हि ज्ञानं सम्यगवेक्षणम्। असाध्यः कस्यचिद्योगः कस्यचित्तत्त्वनिश्चयः। प्रकारौ द्वौ ततो देवो जगाद परमः शिवः॥” इति। चित्तादर्शनोपलक्षितस्य ब्रह्मसाक्षात्कारस्य द्वौ क्रमौ। चित्तादेर्मिथ्यात्वपक्षे ज्ञानमेव यथा रज्जूरगादिसम्यगवेक्षणेनैव नश्यति तद्वत् तस्य सत्यत्वपक्षे योग एव। यथा सत्य उरगो मन्त्रादिना निरुद्धप्रचारः स्वयमेव नश्यति तद्वच्चित्तमपि योगेन निरुद्ध्यमानं नश्यति। तस्य निरन्वयोच्छेदस्तु प्रारब्धकर्मान्ते पक्षद्वयेऽपि तुल्य इति ॥३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न कर्मणाम् अनारम्भान् नैष्कर्म्यं पुरुषोऽश्नुते ।  
-न च संन्यसनादेव सिद्धिं समधिगच्छति ॥ ४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/03_shrI_bhagavAnuvAc/)
 
-A man doth not acquire freedom from work from (only) the non-performance of work. Nor doth he acquire final emancipation from only renunciation (of work). No one can abide even for a moment without doing work.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/03_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/03_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/03_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/03_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.4" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/04_na.md">
 
-न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते ।  
-न च संन्यसनादेव सिद्धिं समधिगच्छति ॥ ४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.4 …{Loading}…</h2></summary>
+
+**न** +++(कर्म-योगाङ्गित्वेन)+++ कर्मणाम् **अनारम्भान्**  
+**नैष्कर्म्यं** +++(=अव्याकुलेन्द्रियतां ज्ञान-योग-निष्ठां साधारणः)+++ पुरुषो ऽश्नुते।  
+**न** च **संन्यसनाद्** एव  
+**सिद्धिं** समधिगच्छति॥3.4॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मनुष्य न तो कर्मोंका आरम्भ किये बिना निष्कर्मताको यानी योगनिष्ठाको प्राप्त होता है और न कर्मोंके केवल त्यागमात्रसे सिद्धि यानी सांख्यनिष्ठाको ही प्राप्त होता है[१]॥
-
-[१]:कर्मोंका आरम्भ न करने और कर्मोंका त्याग करनेकी बात कहकर अलग-अलग यह भाव दिखाया है कि कर्मयोगीके लिये विहित कर्मोंका न करना योगनिष्ठाकी प्राप्तिमें बाधक है; किंतु सांख्ययोगीके लिये कर्मोंका स्वरूपसे त्याग कर देना सांख्यनिष्ठाकी प्राप्तिमें बाधक नहीं है, किंतु केवल उसीसे उसे सिद्धि नहीं मिलती, सिद्धिकी प्राप्तिके लिये उसे कर्तापनका त्याग करके सच्चिदानन्दघन ब्रह्ममें अभेदभावसे स्थित होना आवश्यक है। अतएव उसके लिये कर्मोंका स्वरूपतः त्याग करना मुख्य बात नहीं है, भीतरी त्याग ही प्रधान है और कर्मयोगीके लिये स्वरूपसे कर्मोंका त्याग न करना विधेय है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अनयोः प्रकारयोरङ्गाङ्गिभावमाह - न कर्मणामिति। कर्मणां यज्ञादीनामनारम्भादननुष्ठानान्नैष्कर्म्यं ज्ञाननिष्ठां नाश्नुते न प्राप्नोति। “विविदिषन्ति यज्ञेन” इति श्रुत्या यज्ञादीनां विद्याङ्गत्वेन विधानात्। ननु सन्प्रत्ययप्राधान्यात्कर्मणां विविदिषाङ्गत्वमत्र गम्यते। तेन विविदिषायां यज्ञादिना सिद्धायाम् “एतमेव प्रव्राजिनो लोकमिच्छन्तः प्रव्रजन्ति” इति श्रुतेः प्रव्रज्यारूपमेव नैष्कर्म्यमिह ज्ञाननिष्ठासाधनं ग्राह्यम्। न ज्ञानं नैष्कर्म्यसिद्धिं परमामित्यादाविवात्र तद्ग्राहकस्य परमत्वविशेषणस्याभावात्। ननु कर्मयोगजनितचित्तशुद्ध्यभावे केवलात्सन्न्यासात्सिद्धिं समधिगच्छतीति योजनायां विप्रकृष्टयोर्ज्ञानकर्मणोः समुच्चयासम्भवस्याभीष्टस्य सिद्धेः किमिति नैष्कर्म्यशब्देन निष्ठा गृह्यत इति चेत्सत्यम्। गुणैः कर्मकार्यत इति वाक्यशेषान्नैर्गुण्यहेतुकं मुख्यं ज्ञानमेवेह नैष्कर्म्यपदार्थो नतु प्रव्रज्या। विविदिषन्ति यज्ञेनेत्यत्रापि जिगमिषत्यश्वेन, जिघांसत्यसिनेत्यादाविव तृतीयान्तस्य धात्वर्थेनैवान्वयादश्वादीनां गमनादाविव यज्ञादीनां वेदन एवान्वयो ज्ञेयः। एतमेवेति श्रुतिस्तु विविदिषासन्न्यासाभिप्रायेण प्रवृत्ता। “एवं वैतमात्मानं विदित्वा ब्राह्मणाः पुत्रैषणायाश्च वित्तैषणयाश्च लोकैषणायाश्च व्युत्थायाथ भिक्षाचर्यं चरन्ति” इति ज्ञानपरिपाकार्थस्य जीवन्मुक्तिसुखार्थस्य वा याज्ञवल्क्यादिभिरनुष्ठितस्य विद्वत्सन्न्यासस्यापि शास्त्रे दर्शनात्। असन्न्यासिनो ज्ञानमेव नोत्पद्यत इति प्राचामाग्रहो विक्षेपककर्मत्यागरूपसन्न्यासविषयो न तु काषायपरिधानमात्रविषयः। गार्गीव्याधवासिष्ठादीनामतथाविधानामपि ज्ञानोत्पत्त्यवगमादित्यास्तां तावत्। कर्मभिरशोधितचित्तस्य मन्दबुद्धेः रागद्वेषादिग्रस्तस्यात्मानात्मविवेकद्वारा चित्तरोधद्वारा वा नैष्कर्म्यप्राप्तिर्नस्तीति पूर्वार्धार्थः। ननु “अभयं सर्वभूतेभ्यो दत्त्वा नैष्कर्म्यमाचरेत्” इति केवलात्कर्मसन्न्यासादपि नैष्कर्म्यसिद्धिः स्मर्यते । तत्कथमुच्यते न कर्मणामनारम्भान्नैष्कर्म्यमस्तीति तत्राह - नचेति। कर्मजचित्तशुद्ध्यभावे कृतादपि सन्न्यासान्न मोक्षसिद्धिः। उदाहृतस्मृतिस्तु चित्तशुद्धिपूर्वकसन्न्यासाभिप्राया। नहि रागादिग्रस्तः सर्वभूतेभ्यः सर्वात्मानाऽभयं दातुमीष्टे । अतो युक्तमुक्तं - न च सन्न्यसनादेवेति ॥४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न हि कश्चित् क्षणमपि जातु तिष्ठत्यकर्मकृत्।  
-कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः ॥ ५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/04_na/)
 
-न हि कश्चित् क्षणमपि जातु तिष्ठत्यकर्मकृत्।  
-कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः ॥ ५ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/04_na.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/04_na.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/04_na.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/04_na.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.5" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/05_na_hi.md">
 
-निःसंदेह कोई भी मनुष्य किसी भी कालमें क्षणमात्र भी बिना कर्म किये नहीं रहता; क्योंकि सारा मनुष्यसमुदाय प्रकृतिजनित गुणोंद्वारा परवश हुआ कर्म करनेके लिये बाध्य किया जाता है[२]॥५॥  
-सम्बन्ध—पूर्वश्लोकमें यह बात कही गयी कि कोई भी मनुष्य क्षणमात्र भी कर्म किये बिना नहीं रहता; इसपर यह शंका होती है कि इन्द्रियोंकी क्रियाओंको हठसे रोककर भी तो मनुष्य कर्मोंका त्याग कर सकता है। इसपर कहते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.5 …{Loading}…</h2></summary>
 
-[२]:यद्यपि गुणातीत ज्ञानी पुरुषका गुणोंसे या उनके कार्यसे कुछ भी सम्बन्ध नहीं रहता; अतः वह गुणोंके वशमें होकर कर्म करता है, यह कहना नहीं बन सकता; तथापि मन, बुद्धि और इन्द्रिय आदिका संघातरूप जो उसका शरीर लोगोंकी दृष्टिमें वर्तमान है, उसके द्वारा उसके और लोगोंके प्रारब्धानुसार क्रियाका होना अनिवार्य है; क्योंकि वह गुणोंका कार्य होनेसे गुणोंसे अतीत नहीं है, बल्कि उस ज्ञानीका शरीरसे सर्वथा अतीत हो जाना ही गुणातीत हो जाना है।
+**न** हि कश्चित् क्षणम् अपि  
+जातु **तिष्ठत्य् अकर्मकृत्**।  
+**कार्यते** ह्य् अवशः **कर्म**  
+सर्वः प्रकृतिजैर् **गुणैः**॥3.5॥+++(5)+++
+
 </details>
 
-<details><summary>Misc Detail</summary>
-
-_कर्मेन्द्रियाणि_ ३_ संयम्य य आस्ते मनसा स्मरन्।_
-
-[३]:यहाँ ‘कर्मेन्द्रियाणि’ पदका पारिभाषिक अर्थ नहीं है; इसलिये जिनके द्वारा मनुष्य बाहरकी क्रिया करता है अर्थात् शब्दादि विषयोंको ग्रहण करता है, उन श्रोत्र, त्वचा, चक्षु, रसना और घ्राण तथा वाणी, हाथ, पैर, उपस्थ और गुदा—इन दसों इन्द्रियोंका वाचक है; क्योंकि गीतामें श्रोत्रादि पाँच इन्द्रियोंके लिये कहीं भी ‘ज्ञानेन्द्रिय’ शब्दका प्रयोग नहीं हुआ है। इसके सिवा यहाँ कर्मेन्द्रियोंका अर्थ केवल वाणी आदि पाँच इन्द्रियाँ मान लेनेसे श्रोत्र और नेत्र आदि इन्द्रियोंको रोकनेकी बात शेष रह जाती है और उसके रह जानेसे मिथ्याचारीका स्वाँग भी पूरा नहीं बनता; तथा वाणी आदि इन्द्रियोंको रोककर श्रोत्रादि इन्द्रियोंके द्वारा वह क्या करता है, यह बात भी यहाँ बतलानी आवश्यक हो जाती है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एतदेव प्रपञ्चयति - नहीति। अवशः कर्मजशुद्ध्यभावादजितचित्तः कश्चिदपि जातु कदाचित्समाधिकालेऽपि क्षणमप्यकर्मकृत् कर्माणि दुर्मनोरथादीन्यकुर्वन् हि प्रसिद्धं न तिष्ठति। हि यस्मात्सर्वोऽपि लोकः प्रकृतिजैर्गुणैः सत्त्वरजस्तमोभिः स्वभावप्रभवैः रागद्वेषादिभिर्वा कर्म कायिकं वाचिकं मानसिकं वा कार्यतेऽवश्यं तत्र प्रवर्त्यते ॥५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इन्द्रियार्थान् विमूढात्मा मिथ्याचारः स उच्यते ॥ ६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/05_na_hi/)
 
-That man of deluded soul who, curbing the organs of sense, liveth mentally cherishing the objects of sense, is said to be a dissembler.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/05_na_hi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/05_na_hi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/05_na_hi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/05_na_hi.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.6" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/06_karmendriyANi_saM.md">
 
-इन्द्रियार्थान् विमूढात्मा मिथ्याचारः स उच्यते ॥ ६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.6 …{Loading}…</h2></summary>
+
+कर्मेन्द्रियाणि **संयम्य**  
+य **आस्ते** मनसा **स्मरन्**।  
+**इन्द्रियार्थान्** विमूढात्मा  
+**मिथ्याचारः** स उच्यते॥3.6॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो मूढबुद्धि मनुष्य समस्त इन्द्रियोंको हठपूर्वक ऊपरसे रोककर मनसे उन इन्द्रियोंके विषयोंका चिन्तन करता रहता है, वह मिथ्याचारी अर्थात् दम्भी कहा जाता है॥६॥
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-कर्मेन्द्रियाणि संयम्य य आस्ते मनसा स्मरन्।  
-इन्द्रियार्थान्विमूढात्मा मिथ्याचारः स उच्यते ॥६॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ननु सन्न्यासपूर्वकं ध्यानेनैव चित्तशुद्धिमपि सम्पादयिष्यामि, किं कर्मभिरित्याशङ्क्याह - कर्मेन्द्रियाणीति। यो विमूढात्मा रागाद्याक्रान्तचित्तः कर्मेन्द्रियाणि वागादीनि संयम्य निगृह्य आस्ते एकान्ते ध्यानापदेशेनोपविशति स मिथ्याचारः। तस्य तदासननियमनादिकमाचरणं मिथ्या अलीकमेव निष्फलत्वात्। तत्र हेतुः इन्द्रियार्थान्मनसा स्मरन्निति। यतः इन्द्रियार्थाञ्शब्दादीञ्श्रोत्रादिभिर्गृह्णाति मनसा च स्मरति अतो मिथ्याचारः स विषयांश्चिन्तयन्योगनिष्ठामात्मनो लोकेऽभिव्यनक्त्यतः कपटीत्यर्थः। तस्मात्कर्मव्यतिरिक्तश्चित्तशुद्ध्युपायो नास्तीति भावः ॥६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन ।
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/06_karmendriyANi_saM/)
 
-He however, O Arjuna, who restraining (his) senses by his mind, engageth in devotion (in the form) of work with the organs of work, and is free from attachment, is distinguished (above all). (Therefore), do thou always apply yourself to work, for action is better than inaction. Even the support of thy body cannot be accomplished without work.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/06_karmendriyANi_saM.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/06_karmendriyANi_saM.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/06_karmendriyANi_saM.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/06_karmendriyANi_saM.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.7" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/07_yastvindriyANi_ma.md">
 
-यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन ।
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.7 …{Loading}…</h2></summary>
+
+यस् त्व् **इन्द्रियाणि**  
+मनसा **नियम्यारभते** ऽर्जुन।  
+कर्मेन्द्रियैः **कर्म-योगम्**  
+असक्तः स विशिष्यते॥3.7॥
+
 </details>
 
-<details><summary>Misc Detail</summary>
-
-_कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते_ ४_ ॥ ७ ॥_
-
-[४]:यहाँ ‘स विशिष्यते’ पदका अभिप्राय कर्मयोगीको पूर्ववर्णित केवल मिथ्याचारीकी अपेक्षा ही श्रेष्ठ बतलाना नहीं है; क्योंकि पूर्वश्लोकमें वर्णित मिथ्याचारी तो आसुरी सम्पदावाला दम्भी है। उसकी अपेक्षा तो सकामभावसे विहित कर्म करनेवाला मनुष्य भी बहुत श्रेष्ठ है; फिर दैवी सम्पदायुक्त कर्मयोगीको मिथ्याचारीकी अपेक्षा श्रेष्ठ बतलाना तो किसी वेश्याकी अपेक्षा सती स्त्रीको श्रेष्ठ बतलानेकी भाँति कर्मयोगीकी स्तुतिमें निन्दा करनेके समान है। अतः यहाँ यही मानना ठीक है कि ‘स विशिष्यते’ से कर्मयोगीको सर्वश्रेष्ठ बतलाकर उसकी प्रशंसा की गयी है।
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-किंतु हे अर्जुन! जो पुरुष मनसे इन्द्रियोंको वशमें करके अनासक्त हुआ समस्त इन्द्रियोंद्वारा कर्मयोगका आचरण करता है, वही श्रेष्ठ है॥७॥  
-सम्बन्ध—अर्जुनने जो यह पूछा था कि आप मुझे घोर कर्ममें क्यों लगाते हैं, उसके उत्तरमें ऊपरसे कर्मोंका त्याग करनेवाले मिथ्याचारीकी निन्दा और कर्मयोगीकी प्रशंसा करके अब उन्हें कर्म करनेके लिये आज्ञा देते हैं—
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन।  
-कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते ॥७॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-यस्तु पूर्वस्मान्मिथ्याचाराद्विलक्षणः पुरुषधौरेयः इन्द्रियाणि मनसा सह नियम्य रागद्वेषवियुक्तानि कृत्वा कर्मेन्द्रियैः कर्मयोगमारभते हे अर्जुन सः कर्मफले स्वर्गादावैहिके वा शब्दादौ असक्तोऽनासक्तोऽतो विशिष्यते। पूर्वस्मादधिको भवतीत्यर्थः ॥७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः।  
-शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ॥ ८ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/07_yastvindriyANi_ma/)
 
-नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः।  
-शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ॥ ८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/07_yastvindriyANi_ma.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/07_yastvindriyANi_ma.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/07_yastvindriyANi_ma.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/07_yastvindriyANi_ma.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.8" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/08_niyata~N_kuru.md">
 
-तू शास्त्रविहित कर्तव्यकर्म कर; क्योंकि कर्म न करनेकी अपेक्षा कर्म करना श्रेष्ठ है[५] तथा कर्म न करनेसे तेरा शरीर-निर्वाह भी नहीं सिद्ध होगा॥८॥  
-सम्बन्ध—यहाँ यह जिज्ञासा होती है कि शास्त्रविहित यज्ञ, दान और तप आदि शुभ कर्म भी तो बन्धनके हेतु माने गये हैं; फिर कर्म न करनेकी अपेक्षा कर्म करना श्रेष्ठ कैसे है; इसपर कहते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.8 …{Loading}…</h2></summary>
 
-[५]:इस कथनसे भगवान्‌ने अर्जुनके उस भ्रमका निराकरण किया है, जिसके कारण उन्होंने यह समझ लिया था कि भगवान्‌के मतमें कर्म करनेकी अपेक्षा उनका न करना श्रेष्ठ है। अभिप्राय यह है कि कर्तव्यकर्म करनेसे मनुष्यका अन्तःकरण शुद्ध होता है तथा कर्तव्यकर्मोंका त्याग करनेसे वह पापका भागी होता है एवं निद्रा, आलस्य और प्रमादमें फँसकर अधोगतिको प्राप्त होता है (गीता १४।१८); अतः कर्म न करनेकी अपेक्षा कर्म करना सर्वथा श्रेष्ठ है।
++++(स्वभावतो)+++ नियतं +++(→कर्म)+++ **कुरु कर्म** त्वं +++(कर्म-योगे)+++,  
+कर्म+++(→कर्मयोगः)+++ ज्यायो ह्य् अकर्मणः+++(→ज्ञानयोगात्)+++।  
++++(ज्ञान-योगोपकारिणी)+++ शरीर-यात्रा ऽपि च ते  
+न प्रसिद्ध्येद् अ-कर्मणः +++(→ते आत्म-ज्ञान-कनिष्ठस्य)+++॥3.8॥
+
 </details>
 
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः।  
-शरीरयात्रापि च ते न प्रसिध्येदकर्मणः ॥८॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-नियतमिति। यस्मादेवं तस्मात्त्वं नियतं सन्ध्योपासनादिकर्मैव कुरु। यद्वा नियतं नियमेन त्वं कर्म नित्यकाम्यसाधारणं यत्पापनिवर्त्तकस्वभावं तत्तदेव कुरु। हि यस्मादकर्मणः सकलकर्मेन्द्रियनिग्रहेण तदकरणाच्चित्तजयशून्यात्कर्मैव ज्यायः प्रशस्ततरम्। अपि च ते तव क्षत्रियस्य अकर्मणः सत्यामपि चित्तशुद्धौ सर्वकर्मत्यागिनः शरीरयात्रा देहव्यवहारो न प्रसिध्येत्। भैक्ष्यचर्यायामनधिकारात्ब्राह्मणाः “पुत्रैषणायाश्च वित्तैषणायाश्च लोकैषणायाश्च व्युत्थायाथ भिक्षाचर्यं चरन्ति” इति सन्न्यासविधायके वाक्ये “राजा राजसूयेन स्वाराज्यकामो यजेत” इत्यत्र राजपदवद्ब्राह्मणपदस्य विवक्षितस्वार्थत्वात् “चत्वार आश्रमा ब्राह्मणस्य त्रयो राजन्यस्य द्वौ वैश्यस्य” इति स्मृतेश्च। अन्यत्राप्युक्तं पारिव्राज्यं प्रकृत्य “मुखजानामयं धर्मो वैष्णवं लिङ्गधारणम्। बाहुजातोरुजातानां नायं धर्मो विधीयते॥” इति ॥८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यज्ञार्थात् कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः।  
-तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर ॥ ९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/08_niyata~N_kuru/)
 
-This world is fettered by all work other than that which is (performed) for Sacrifice. (Therefore), O son of Kunti, perform work for the sake of that, freed from attachment. In olden times, the Lord of Creation, creating men and sacrifice together, said,--flourish by means of this (Sacrifice).
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/08_niyata~N_kuru.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/08_niyata~N_kuru.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/08_niyata~N_kuru.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/08_niyata~N_kuru.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.9" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/09_yajnArthAtkarmaNo.md">
 
-यज्ञार्थात् कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः।  
-तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर ॥ ९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.9 …{Loading}…</h2></summary>
+
+**यज्ञार्थात्** कर्मणो **ऽन्यत्र**  
+लोकोऽयं **कर्म-बन्धनः**।  
+तद्-अर्थं **कर्म** कौन्तेय  
+मुक्त-संगः **समाचर**॥3.9॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-यज्ञके निमित्त किये जानेवाले कर्मोंसे अतिरिक्त दूसरे कर्मोंमें लगा हुआ ही यह मनुष्यसमुदाय कर्मोंसे बँधता है। इसलिये हे अर्जुन! तू आसक्तिसे रहित होकर उस यज्ञके निमित्त ही भलीभाँति कर्तव्यकर्म कर॥९॥  
-सम्बन्ध—पूर्वश्लोकमें भगवान्‌ने यह बात कही कि यज्ञके निमित्त कर्म करनेवाला मनुष्य कर्मोंसे नहीं बँधता; इसलिये यहाँ यह जिज्ञासा होती है कि यज्ञ किसको कहते हैं, उसे क्यों करना चाहिये और उसके लिये कर्म करनेवाला मनुष्य कैसे नहीं बँधता। अतएव इन बातोंको समझानेके लिये भगवान् ब्रह्माजीके वचनोंका प्रमाण देकर कहते हैं—
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ननु “कर्मणा बध्यते जन्तुः” इति कर्मणां बन्धकत्वस्मृतेः कथं मुमुक्षुं मां तत्र नियोजयसीत्याशङ्क्याह यज्ञार्थादिति। यज्ञः परमेश्वराराधनं “यज देवपूजायाम्” इति धात्वर्थानुगमात्। तदर्थं “यज्ञो वै विष्णुः” इति श्रुतेर्विष्णुर्वा तदाराधनार्थं यत्कर्म ततोऽन्यत्र कर्मणि स्वर्गाद्यर्थे प्रवृत्तोऽयं लोकः कर्मबन्धनः कर्मणा बध्यते नत्वीश्वराराधनार्थेन। अतस्तदर्थम् ईश्वराराधनार्थं कर्म वर्णाश्रमोचितं हे कौन्तेय मुक्तसङ्गः फलाभिलाषशून्यः सन् समाचर सम्यक्कुरु ॥९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः।  
-अनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक् ॥ १० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/09_yajnArthAtkarmaNo/)
 
-सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः।  
-अनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक् ॥ १० ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/09_yajnArthAtkarmaNo.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/09_yajnArthAtkarmaNo.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/09_yajnArthAtkarmaNo.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/09_yajnArthAtkarmaNo.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.10" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/10_sahayajnAH_prajAH.md">
 
-प्रजापति ब्रह्माने कल्पके आदिमें यज्ञसहित प्रजाओंको रचकर उनसे कहा कि तुमलोग इस यज्ञके द्वारा वृद्धिको प्राप्त होओ और यह यज्ञ[१] तुमलोगोंको इच्छित भोग प्रदान करनेवाला हो॥१०॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.10 …{Loading}…</h2></summary>
 
-[१]:समस्त मनुष्योंके लिये वर्ण, आश्रम, स्वभाव और परिस्थितिके भेदसे भिन्न-भिन्न यज्ञ, दान, तप, प्राणायाम, इन्द्रियसंयम, अध्ययन-अध्यापन, प्रजापालन, युद्ध, कृषि, वाणिज्य और सेवा आदि कर्तव्यकर्मोंसे सिद्ध होनेवाला जो स्वधर्म है—उसका नाम यज्ञ है।
+**सह-यज्ञाः प्रजाः सृष्ट्वा**  
+पुरोवाच प्रजापतिः।  
+अनेन **प्रसविष्यध्वम्**  
+एष वोऽस्त्व् +++(मोक्षोऽपि→)+++इष्ट-काम-धुक्॥3.10॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एतदेवार्थवादेन द्रढयति सहेति। यज्ञैः सहेति सहयज्ञाः। “वोपसर्जनस्य” इति पक्षे सादेशाभावः। कर्माधिकृता इति यावत्। प्रजास्त्रैवर्णिकाः। अनेन यज्ञेन प्रसविष्यध्वं प्रसवो वृद्धिस्तां लभध्वम्। एष यज्ञो वो युष्माकमिष्टकामधुगिष्टार्थपूरकोऽस्तु ॥१०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-देवान् भावयतानेन ते देवा भावयन्तु वः।  
-परस्परं भावयन्तः श्रेयः परमवाप्स्यथ ॥ ११ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Let this (Sacrifice) be to you (all) the dispenser of all objects cherished by you. Rear the gods with this, and let the gods (in return) rear you. Thus fulfilling the mutual interest you will obtain that which is beneficial (to you).
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-देवान् भावयतानेन ते देवा भावयन्तु वः।  
-परस्परं भावयन्तः श्रेयः परमवाप्स्यथ ॥ ११ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-तुमलोग इस यज्ञके द्वारा देवताओंको उन्नत करो और वे देवता तुमलोगोंको उन्नत करें। इस प्रकार निःस्वार्थभावसे एक-दूसरेको उन्नत करते हुए तुमलोग परम कल्याणको प्राप्त हो जाओगे[२]॥११॥
-
-[२]:इस कथनसे ब्रह्माजीने यह भाव दिखलाया है कि इस प्रकार अपने-अपने स्वार्थका त्याग करके एक-दूसरेको उन्नत बनानेके लिये अपने कर्तव्यका पालन करनेसे तुमलोग इस सांसारिक उन्नतिके साथ-साथ परमकल्याणरूप मोक्षको भी प्राप्त हो जाओगे। अभिप्राय यह है कि यहाँ देवताओंके लिये तो ब्रह्माजीका यह आदेश है कि मनुष्य यदि तुमलोगोंकी सेवा, पूजा, यज्ञादि न करें तो भी तुम कर्तव्य समझकर उनकी उन्नति करो और मनुष्योंके प्रति यह आदेश है कि देवताओंकी उन्नति और पुष्टिके लिये ही स्वार्थत्यागपूर्वक देवताओंकी सेवा, पूजा, यज्ञादि कर्म करो। इसके सिवा अन्य ऋषि, पितर, मनुष्य, पशु, पक्षी, कीट, पतंग आदिको भी निःस्वार्थभावसे स्वधर्मपालनके द्वारा सुख पहुँचाओ।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-इष्टार्थपूरकत्वमेवाह - देवानिति। भावयत तर्पयत। अनेन देवतापूजात्मकेन यज्ञेन ते वो युष्मान्भावयन्तु वृष्ट्यादिदानेन। परस्परं भावयन्तो देवाश्च यूयं च श्रेयः परं प्राप्स्यथ ॥११॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इष्टान् भोगान् हि वो देवा दास्यन्ते यज्ञभाविताः।  
-तैर्दत्तान-प्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः ॥ १२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/10_sahayajnAH_prajAH/)
 
-Propitiated with sacrifices the gods will bestow on you the pleasures you desire. He who enjoyeth (himself) without giving them what they have given, is assuredly a thief. The good who eat the remnant of sacrifices are freed from all sins.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/10_sahayajnAH_prajAH.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/10_sahayajnAH_prajAH.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/10_sahayajnAH_prajAH.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/10_sahayajnAH_prajAH.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.11" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/11_devAnbhAvayatAnen.md">
 
-इष्टान् भोगान् हि वो देवा दास्यन्ते यज्ञभाविताः।  
-तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः ॥ १२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.11 …{Loading}…</h2></summary>
+
+**देवान् भावयतानेन**  
+ते **देवा भावयन्तु वः**।  
+परस्परं भावयन्तः  
+**श्रेयः** परम् **अवाप्स्यथ**॥3.11॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-यज्ञके द्वारा बढ़ाये हुए देवता तुमलोगोंको बिना माँगे ही इच्छित भोग निश्चय ही देते रहेंगे। इस प्रकार उन देवताओंके द्वारा दिये हुए भोगोंको जो पुरुष उनको बिना दिये स्वयं भोगता है, वह चोर ही है[३]॥१२॥
-
-[३]:देवतालोग सृष्टिके आदिकालसे मनुष्योंको सुख पहुँचानेके लिये—उनकी आवश्यकताओंको पूर्ण करनेके निमित्त पशु, पक्षी, औषध, वृक्ष, तृण आदिके सहित सबकी पुष्टि कर रहे हैं और अन्न, जल, पुष्प, फल, धातु आदि मनुष्योपयोगी समस्त वस्तुएँ मनुष्योंको दे रहे हैं; जो मनुष्य उन सब वस्तुओंको उन देवताओंका ऋण चुकाये बिना—उनका न्यायोचित स्वत्व उन्हें अर्पण किये बिना स्वयं अपने काममें लाता है, वह चोर होता है।
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_यज्ञशिष्टाशिनः_ ४_ सन्तो मुच्यन्ते सर्वकिल्बिषैः।_
-
-[४]:सृष्टिकार्यके सुचारुरूपसे संचालनमें और सृष्टिके जीवोंका भलीभाँति भरण-पोषण होनेमें पाँच श्रेणीके प्राणियोंका परस्पर सम्बन्ध है—देवता, ऋषि, पितर, मनुष्य और अन्य प्राणी। इन पाँचोंके सहयोगसे ही सबकी पुष्टि होती है। देवता समस्त संसारको इष्ट भोग देते हैं, ऋषि-महर्षि सबको ज्ञान देते हैं, पितरलोग संतानका भरण-पोषण करते और हित चाहते हैं, मनुष्य कर्मोंके द्वारा सबकी सेवा करते हैं और पशु, पक्षी, वृक्षादि सबके सुखके साधनरूपमें अपनेको समर्पित किये रहते हैं। इन पाँचोंमें योग्यता, अधिकार और साधनसम्पन्न होनेके कारण सबकी पुष्टिका दायित्व मनुष्यपर है। इसीसे मनुष्य शास्त्रीय कर्मोंके द्वारा सबकी सेवा करता है। पंच महायज्ञसे यहाँ लोकसेवारूप शास्त्रीय सत्कर्म ही विवक्षित है। इस दृष्टिसे मनुष्यका यह कर्तव्य है कि वह जो कुछ भी कमावे, उसमें इन सबका भाग समझे; क्योंकि वह सबकी सहायता और सहयोगसे ही कमाता-खाता है। इसीलिये जो यज्ञ करनेके बाद बचे हुए अन्नको अर्थात् इन सबको उनका प्राप्य भाग देकर उससे बचे हुए अन्नको खाता है, उसीको शास्त्रकार अमृताशी (अमृत खानेवाला) बतलाते हैं।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-किञ्च इष्टान्पुत्रपश्वादीन्वो युष्मभ्यम्। एभ्यो देवेभ्यस्तद्दत्तानेव व्रीहिपश्वाज्यादीनप्रदायादत्त्वा देवतोद्देशेन द्रव्यत्यागात्मकं यागं नित्यनैमित्तिकरूपं वैश्वदेवाग्निहोत्रजातेष्ट्यादिरूपमकृत्वेत्यर्थः। अदत्त्वा यो भुङ्क्ते स स्तेन एव ॥१२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात् ॥ १३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/11_devAnbhAvayatAnen/)
 
-भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात् ॥ १३ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/11_devAnbhAvayatAnen.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/11_devAnbhAvayatAnen.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/11_devAnbhAvayatAnen.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/11_devAnbhAvayatAnen.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.12" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/12_iShTAnbhogAnhi_vo.md">
 
-यज्ञसे बचे हुए अन्नको खानेवाले श्रेष्ठ पुरुष सब पापोंसे मुक्त हो जाते हैं और जो पापीलोग अपना शरीरपोषण करनेके लिये ही अन्न पकाते हैं, वे तो पापको ही खाते हैं॥१३॥  
-सम्बन्ध—यहाँ यह जिज्ञासा होती है कि यज्ञ न करनेसे क्या हानि है; इसपर सृष्टिचक्रको सुरक्षित रखनेके लिये यज्ञकी आवश्यकताका प्रतिपादन करते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.12 …{Loading}…</h2></summary>
+
+इष्टान् **भोगान्** हि वो देवा  
+**दास्यन्ते** यज्ञ-भाविताः।  
+तैर् दत्तान् अप्रदायैभ्यो  
+यो भुङ्क्ते स्तेन एव सः॥3.12॥+++(4)+++
+
 </details>
 
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः।  
-भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात् ॥१३॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ये तु यज्ञशिष्टाशिनः वैश्वदेवादिशेषान्नभोजनशीलाः सन्तः ऋणापाकरणात् ते मुच्यन्ते सर्वकिल्बिषैः प्रमादकृतैर्विहिताकरणनिमित्तैः पञ्चसूनानिमित्तैर्वा। ये त्वात्मकारणात्स्वार्थमेव पचन्ति न तु पञ्चमहायज्ञार्थं ते पापाः स्वयं पापरूपा एव सन्तः पापमेव भुञ्जते। तथा च स्मृतिः “कण्डनी पेषणी चुल्ली उदकुम्भी च मार्जनी। पञ्च सूना गृहस्थस्य ताभिः स्वर्गं न विन्दति॥” इति “पञ्चसूनाकृतं पापं पञ्चयज्ञैर्व्यपोहति” इति च। श्रुतिश्च “इदमेवास्य तत्साधारणमन्नं यदिदमद्यते स य एतदुपासते न स पाप्मनो व्यावर्तते मिश्रं ह्येतत्” इति। मन्त्रवर्णोऽपि “मोघमन्नं विन्दते अप्रचेताः सत्यं ब्रवीमि वध इत्स तस्य। नार्यमणं पुष्यति नो सखायं केवलाघो भवति केवलादी” इति ॥१३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अन्नाद् भवन्ति भूतानि पर्जन्याद् अन्न-सम्भवः।  
-यज्ञाद् भवति पर्जन्यो यज्ञः कर्मसमुद्भवः ॥ १४ ॥  
-कर्म ब्रह्मोद्भवं विद्धि ब्रह्माक्षर-समुद्भवम्।  
-तस्मात् सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम् ॥ १५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/12_iShTAnbhogAnhi_vo/)
 
-Those unrighteous ones incur sin who dress food for their own sake.--From food are all creatures; and sacrifice is the outcome of work. Know that work proceeds from the Vedas; Vedas have proceeded from Him who hath no decay. Therefore, the all-pervading Supreme Being is installed in sacrifice.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/12_iShTAnbhogAnhi_vo.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/12_iShTAnbhogAnhi_vo.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/12_iShTAnbhogAnhi_vo.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/12_iShTAnbhogAnhi_vo.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.13" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/13_yajnashiShTAshina.md">
 
-अन्नाद् भवन्ति भूतानि पर्जन्यादन्नसम्भवः।  
-यज्ञाद् भवति पर्जन्यो यज्ञः कर्मसमुद्भवः ॥ १४ ॥  
-कर्म ब्रह्मोद्भवं विद्धि ब्रह्माक्षरसमुद्भवम्।  
-तस्मात् सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम् ॥ १५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.13 …{Loading}…</h2></summary>
+
+**यज्ञ-शिष्टाशिनः** सन्तो  
+**मुच्यन्ते सर्व-किल्बिषैः**।  
+भुञ्जते ते त्व् अघं **पापा**  
+ये **पचन्त्य् आत्मकारणात्**॥3.13॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-सम्पूर्ण प्राणी अन्नसे उत्पन्न होते हैं, अन्नकी उत्पत्ति वृष्टिसे होती है, वृष्टि यज्ञसे होती है और यज्ञ विहित कर्मोंसे उत्पन्न होनेवाला है। कर्मसमुदायको तू वेदसे उत्पन्न और वेदको अविनाशी परमात्मासे उत्पन्न हुआ जान। इससे सिद्ध होता है कि सर्वव्यापी परम अक्षर परमात्मा सदा ही यज्ञमें प्रतिष्ठित है॥१४-१५॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-जगच्चक्रप्रवृत्तिहेतुत्वादपि कर्म कर्तव्यमित्याह - अन्नादिति। अन्नाद्रेतोरूपेण परिणताद्भूतानि प्राणिशरीराणि भवन्ति। अन्नं च पर्जन्यात्। एतत्प्रसिद्धमेव। “यज्ञाद्भवति पर्जन्यः”, “अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते। आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः॥” इति स्मृतेः। यज्ञो देवताराधनजो धर्मः कर्मभ्यो यागहोमदानादिभ्यः समुद्भवतीति कर्मसमुद्भवः ॥१४॥
-
-कर्म ब्रह्मोद्भवं वेदोद्भवं वेद एव धर्मे प्रमाणं नतु पाखण्डादिप्रणीतागमः ब्रह्म वेदोप्यक्षरसमुद्भवम्। “अस्य महतो भूतस्य निःश्वसितमेतद्यदृग्वेदो यजुर्वेदः” इत्यादिश्रुतेः साक्षात्परमेश्वरादेवोत्पन्नः अतो न तत्र भ्रमविप्रलम्भकत्वादिदोषाक्रान्तपाखण्डादिवाक्यवदप्रामाण्यशङ्कास्तीति भावः। यस्मादेवं तस्मात्सर्वस्मिन्देशे काले च वर्तमानं ब्रह्म वेदः। एतेन वेदस्य नित्यत्वं शब्दस्य विभुत्वं च दर्शितम्। नित्यं नियमेन यज्ञे प्रतिष्ठितं तात्पर्येण पर्यवसन्नम् ॥१५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः।  
-अघायुरिन्द्रियारामो मोघं पार्थ स जीवति ॥ १६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/13_yajnashiShTAshina/)
 
-He who conformeth not to this wheel that is thus revolving, that man of sinful life delighting (the indulgence of) his senses, liveth in vain, O Partha.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/13_yajnashiShTAshina.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/13_yajnashiShTAshina.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/13_yajnashiShTAshina.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/13_yajnashiShTAshina.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.14" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/14_annAdbhavanti_bhU.md">
 
-एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः।  
-अघायुरिन्द्रियारामो मोघं पार्थ स जीवति ॥ १६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.14 …{Loading}…</h2></summary>
+
+अन्नाद् भवन्ति भूतानि  
+पर्जन्याद् अन्न-सम्भवः।  
+**यज्ञाद्** भवति **पर्जन्यो**  
+**यज्ञः कर्म-समुद्भवः**॥3.14॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे पार्थ! जो पुरुष इस लोकमें इस प्रकार परम्परासे प्रचलित सृष्टिचक्रके[१] अनुकूल नहीं बरतता अर्थात् अपने कर्तव्यका पालन नहीं करता, वह इन्द्रियोंके द्वारा भोगोंमें रमण करनेवाला पापायु पुरुष व्यर्थ ही जीता है॥१६॥
-
-[१]:मनुष्यके द्वारा की जानेवाली शास्त्रविहित क्रियाओंसे यज्ञ होता है, यज्ञसे वृष्टि होती है, वृष्टिसे अन्न होता है, अन्नसे प्राणी उत्पन्न होते हैं, पुनः उन प्राणियोंके ही अन्तर्गत मनुष्यके द्वारा किये हुए कर्मोंसे यज्ञ और यज्ञसे वृष्टि होती है। इस तरह यह सृष्टिपरम्परा सदासे चक्रकी भाँति चली आ रही है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-भवत्वेवं ततः किं फलितमित्यत आह एवमिति। भूतानामादौ वेदाधिगमस्ततः कर्मानुष्ठानं ततो देवानां तृप्तिस्ततो वृष्टिस्ततोऽन्नं ततो भूतानि तेषां वेदाधिगम इत्येवंरूपं चक्रमिव चक्रं निरन्तरमावर्तमानं जगद्यात्रानिर्वाहकं नानुवर्तयति नानुतिष्ठति सोऽघायुः पापजीवनः इन्द्रियारामो न तु धर्माराम आत्मारामो वा मोघं व्यर्थं दंशमशकादिवज्जीवति। यस्त्वेतदनुवर्तयति स जगदुपकारको धन्य इति भावः। तथा च श्रुतिः “अथो अयं वा आत्मा सर्वेषां भूतानां लोकः स यज्जुहोति यद्यजते तेन देवानां लोकोऽथ यदनुब्रूते तेन ऋषीणामथ यत्पितृभ्यो निपृणाति यत्प्रजामिच्छति तेन पितॄणामथ यन्मनुष्यान्वासयते यदेभ्योऽशनं ददाति तेन मनुष्याणामथ यत्पशुभ्यस्तृणोदकं विन्दति तेन पशूनां यदस्य गृहेषु श्वापदो वयांस्यापिपीलिकाभ्य उपजीवन्ति तेन तेषां लोकः” इति ॥१६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यस्त्वात्मरतिरेव स्यादात्मतृप्तश्च मानवः ।  
-आत्मन्येव च संतुष्टस्तस्य कार्यं न विद्यते ॥ १७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/14_annAdbhavanti_bhU/)
 
-यस्त्वात्मरतिरेव स्यादात्मतृप्तश्च मानवः ।  
-आत्मन्येव च संतुष्टस्तस्य कार्यं न विद्यते ॥ १७ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/14_annAdbhavanti_bhU.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/14_annAdbhavanti_bhU.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/14_annAdbhavanti_bhU.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/14_annAdbhavanti_bhU.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.15" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/15_karma_brahmodbhav.md">
 
-परंतु जो मनुष्य आत्मामें ही रमण करनेवाला और आत्मामें ही तृप्त तथा आत्मामें ही संतुष्ट हो, उसके लिये कोई कर्तव्य नहीं है[२]॥१७॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.15 …{Loading}…</h2></summary>
 
-[२]:उपर्युक्त विशेषणोंसे युक्त महापुरुष परमात्माको प्राप्त है, अतएव उसके समस्त कर्तव्य समाप्त हो चुके हैं, वह कृतकृत्य हो गया है; क्योंकि मनुष्यके लिये जितना भी कर्तव्यका विधान किया गया है, उस सबका उद्देश्य केवलमात्र एक परम कल्याणस्वरूप परमात्माको प्राप्त करना है; अतएव वह उद्देश्य जिसका पूर्ण हो गया, उसके लिये कुछ भी करना शेष नहीं रहता, उसके कर्तव्यकी समाप्ति हो जाती है।
+**कर्म +++(प्रकृति-रूप-)+++ब्रह्मोद्भवं** विद्धि  
+**ब्रह्माक्षर-समुद्भवम्**।  
+तस्मात् सर्व-गतं +++(शरीर-वर्ति)+++ **ब्रह्म**  
+नित्यं **यज्ञे प्रतिष्ठितम्**॥3.15॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवमीश्वरेण वेदयज्ञपूर्वकं जगच्चक्रं प्रवर्तितमज्ञैरधिकृतैरनुवर्तितव्यमित्युक्तम्। अस्याननुवर्तने च महान्प्रत्यवाय उक्तः। स ब्रह्मविदमपि स्पृशेदिति सम्भावितामाशङ्कां परिहरति - यस्त्विति। आत्मन्येव रतिः प्रीतिर्यस्य नतु स्त्र्यादौ स तथा। नन्वात्मनि प्रीतिः प्राणिमात्रस्यानौपाधिक्यस्ति प्रत्युत तदर्थत्वेनैव स्त्र्यादिष्वपि प्रीतिर्भवतीत्यत उक्तम् - आत्मतृप्त इति। आत्मनैव परमानन्दरूपेण तृप्तो न मिष्टान्नादिना। ननु मन्दाग्निरपि स्त्र्यादौ न रमते नापि मिष्टान्नेन तृप्यत्यत उक्तम् ‘आत्मन्येव च सन्तुष्ट’ इति। मन्दाग्निर्हि धातुवृद्धिं जाठरोद्दीपनं च कामयमान औषधाद्यर्थमितस्ततो धावति नत्वात्मन्येव तुष्यति विद्वांस्तु रतितृप्तितुष्टीरात्मनैवानुभवति न स्त्र्यन्नधनादिभिरिति तस्य कार्यं कर्तव्यं किमपि नास्ति। क्रियाप्राप्यस्य कस्यचिदप्यर्थस्याभावात् ॥१७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन।  
-न चास्य सर्वभूतेषु कश्चिद् अर्थ-व्यपाश्रयः ॥ १८ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The man, however, that is attached to self only, that is contented with self, and that is pleased in his self,--hath no work (to do). He hath no concern whatever with action nor with any omission here. Nor, amongst all creatures, is there any upon whom his interest dependeth.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन।  
-न चास्य सर्वभूतेषु कश्चिदर्थव्यपाश्रयः ॥ १८ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-क्योंकि उस महापुरुषका इस विश्वमें न तो कर्म करनेसे कोई प्रयोजन रहता है और न कर्मोंके न करनेसे ही कोई प्रयोजन रहता है तथा सम्पूर्ण प्राणियोंमें भी इसका किंचिन्मात्र भी स्वार्थका सम्बन्ध नहीं रहता॥१८॥  
-सम्बन्ध—यहाँतक भगवान्‌ने बहुत-से हेतु बतलाकर यह बात सिद्ध की कि जबतक मनुष्यको परम श्रेयरूप परमात्माकी प्राप्ति न हो जाय, तबतक उसके लिये स्वधर्मका पालन करना अर्थात् अपने वर्णाश्रमके अनुसार विहित कर्मोंका अनुष्ठान निःस्वार्थभावसे करना अवश्यकर्तव्य है और परमात्माको प्राप्त हुए पुरुषके लिये किसी प्रकारका कर्तव्य न रहनेपर भी उसके मन-इन्द्रियोंद्वारा लोकसंग्रहके लिये प्रारब्धानुसार कर्म होते हैं। अब उपर्युक्त वर्णनका लक्ष्य कराते हुए भगवान् अर्जुनको अनासक्तभावसे कर्तव्यकर्म करनेके लिये आज्ञा देते हैं—
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एतदेवाह - नैवेति। तस्यात्मरतेः कृतेन कर्मणार्थः प्रयोजनं नास्ति। स्वर्गादौ लिप्साभावात्। मोक्षस्य चाक्रियासाध्यत्वात् “नास्त्यकृतः कृतेन” इति श्रुतेः। अकृतो मोक्षः कृतेन कर्मणा नास्तीति श्रुत्यर्थः। अकृतेन विरुद्धकर्मणाप्यर्थो नरकादिरस्य नास्ति। अत्र कृताकृतशब्दौ मित्रामित्रपदवत्परस्परविरुद्धार्थवाचितया पुण्यपापवचनौ। ये तु अकृतेनेति भावे निष्ठा। नित्याकरणाद्गर्हितत्वरूपो वा प्रत्यवायप्राप्तिरूपो वा कश्चनार्थो विदुषो नास्तीति व्याचक्षते। तेषामप्यभावात् भावोत्पत्तेरनभ्युपगमान्नित्यानां काले यदन्यदविहितं क्रियते तत एव प्रत्यवायोत्पादो वक्तव्य इति घट्टकुट्यां प्रभातवृत्तान्त आपद्यते। अत्रोपपत्तिमाह - न चेति। चो हेतौ। यस्मादात्मरतेः सर्वभूतेषु चेतनाचेतनेषूत्तममध्यमाधमेषु कश्चिदप्यर्थव्यपाश्रयः सुखभोगात्मकप्रयोजनाभिसम्बन्धो नास्ति आत्मरतित्वादेव निष्कामत्वाद्विदुषः पुण्यपापफलसम्बन्धो नास्तीत्यर्थः ॥१८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तस्मादसक्तः सततं कार्यं कर्म समाचर।  
-असक्तो ह्याचरन् कर्म परमाप्नोति पूरुषः ॥ १९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/15_karma_brahmodbhav/)
 
-Therefore, always do work that should be done, without attachment. The man who performeth work without attachment, attaineth to the Supreme.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/15_karma_brahmodbhav.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/15_karma_brahmodbhav.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/15_karma_brahmodbhav.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/15_karma_brahmodbhav.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.16" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/16_evam_pravartitam.md">
 
-तस्मादसक्तः सततं कार्यं कर्म समाचर।  
-असक्तो ह्याचरन् कर्म परमाप्नोति पूरुषः ॥ १९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.16 …{Loading}…</h2></summary>
+
+एवं प्रवर्तितं चक्रं  
+नानुवर्तयतीह यः।  
+**अघायुर् इन्द्रियारामो**  
+मोघं पार्थ स जीवति॥3.16॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इसलिये तू निरन्तर आसक्तिसे रहित होकर सदा कर्तव्यकर्मको भलीभाँति करता रह; क्योंकि आसक्तिसे रहित होकर कर्म करता हुआ मनुष्य परमात्माको प्राप्त हो जाता है॥१९॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-यस्मान्निष्कामस्य कर्मलेपो नास्ति तस्मात्त्वमप्यसक्तः फलासक्तिशून्यः सततं सर्वदा कार्यमवश्यकर्तव्यं कर्म नित्यनैमित्तिकं समाचर। हि यस्मादसक्तः कर्माचरन् परं मोक्षं सत्त्वशुद्धिद्वारेणाप्नोति ॥१९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-कर्मणैव हि संसिद्धिमास्थिता जनकादयः।  
-लोकसंग्रहमेवापि सम्पश्यन् कर्तुमर्हसि ॥ २० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/16_evam_pravartitam/)
 
-By work alone, Janaka and others, attained the accomplishment of their objects. Having regard also to the observance by men of their duties, it behoveth thee to work.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/16_evam_pravartitam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/16_evam_pravartitam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/16_evam_pravartitam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/16_evam_pravartitam.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.17" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/17_yastvAtmaratireva.md">
 
-कर्मणैव हि संसिद्धिमास्थिता जनकादयः।  
-लोकसंग्रहमेवापि सम्पश्यन् कर्तुमर्हसि ॥ २० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.17 …{Loading}…</h2></summary>
+
+यस् त्व् आत्म-रतिर् एव स्याद्  
+**आत्म-तृप्तश्** च मानवः।  
+आत्मन्य् एव च सन्तुष्टस्  
+तस्य **कार्यं न विद्यते**॥3.17॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जनकादि ज्ञानीजन भी आसक्तिरहित कर्मद्वारा ही परम सिद्धिको प्राप्त हुए थे[१]। इसलिये तथा लोकसंग्रहको देखते हुए भी तू कर्म करनेको ही योग्य है अर्थात् तुझे कर्म करना ही उचित है[२]॥२०॥  
-सम्बन्ध—पूर्वश्लोकमें भगवान्‌ने अर्जुनको लोक-संग्रहकी ओर देखते हुए कर्मोंका करना उचित बतलाया; इसपर यह जिज्ञासा होती है कि कर्म करनेसे किस प्रकार लोकसंग्रह होता है; अतः यही बात समझानेके लिये कहते हैं—
-
-[१]:राजा जनककी भाँति ममता, आसक्ति और कामनाका त्याग करके केवल परमात्माकी प्राप्तिके लिये ही कर्म करनेवाले अश्वपति, इक्ष्वाकु, प्रह्लाद, अम्बरीष आदि जितने भी महापुरुष हो चुके हैं, वे सब प्रधान-प्रधान महापुरुष आसक्तिरहित कर्मोंके द्वारा ही परम सिद्धिको प्राप्त हुए थे तथा और भी आजतक बहुत-से महापुरुष ममता, आसक्ति और कामनाका त्याग करके कर्मयोगद्वारा परमात्माको प्राप्त कर चुके हैं; यह कोई नयी बात नहीं है। अतः यह परमात्माकी प्राप्तिका स्वतन्त्र और निश्चित मार्ग है, इसमें किसी प्रकारका संदेह नहीं है।
-
-इसके अतिरिक्त कर्मोंद्वारा जिसका अन्तःकरण शुद्ध हो जाता है, उसे परमात्माकी कृपासे तत्त्वज्ञान अपने-आप मिल जाता है (गीता ४।३८) तथा कर्मयोगयुक्त मुनि तत्काल ही परमात्माको प्राप्त हो जाता है (गीता ५।६)—इस कथनसे भी इसकी अनादिता सिद्ध होती है।
-
-[२]:समस्त प्राणियोंके भरण-पोषण और रक्षणका दायित्व मनुष्यपर है; अतः अपने वर्ण, आश्रम, स्वभाव और परिस्थितिके अनुसार कर्तव्यकर्मोंका भलीभाँति आचरण करके जो दूसरे लोगोंको अपने आदर्शके द्वारा दुर्गुण-दुराचारसे हटाकर स्वधर्ममें लगाये रखना है—यही लोकसंग्रह है।
-
-अतः कल्याण चाहनेवाले मनुष्यको परम श्रेयरूप परमेश्वरकी प्राप्तिके लिये तो आसक्तिसे रहित होकर कर्म करना उचित है ही, इसके सिवा लोकसंग्रहके लिये भी मनुष्यको कर्म करते रहना उचित है, उसका त्याग करना किसी प्रकार भी उचित नहीं है।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यद् यदाचरति श्रेष्ठस्तत् तदेवेतरो जनः।  
-स यत् प्रमाणं कुरुते लोकस्तदनुवर्तते ॥ २१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/17_yastvAtmaratireva/)
 
-यद् यदाचरति श्रेष्ठस्तत् तदेवेतरो जनः।  
-स यत् प्रमाणं कुरुते लोकस्तदनुवर्तते ॥ २१ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/17_yastvAtmaratireva.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/17_yastvAtmaratireva.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/17_yastvAtmaratireva.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/17_yastvAtmaratireva.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.18" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/18_naiva_tasya.md">
 
-श्रेष्ठ पुरुष जो-जो आचरण करता है, अन्य पुरुष भी वैसा-वैसा ही आचरण करते हैं। वह जो कुछ प्रमाण कर देता है,[३] समस्त मनुष्यसमुदाय उसीके अनुसार बरतने लग जाता है॥२१॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.18 …{Loading}…</h2></summary>
 
-[३]:श्रेष्ठ पुरुष स्वयं आचरण करके और लोगोंको शिक्षा देकर जिस बातको प्रामाणिक कर देता है अर्थात् लोगोंके अन्तःकरणमें विश्वास करा देता है कि अमुक कर्म अमुक मनुष्यको इस प्रकार करना चाहिये, उसीके अनुसार साधारण मनुष्य चेष्टा करने लग जाते हैं।
+**नैव** तस्य **कृतेनार्थो**  
+**नाकृतेनेह** कश्चन।  
+न चास्य सर्व-भूतेषु  
+कश्चिद् अर्थ-व्यपाश्रयः॥3.18॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अत्र शिष्टाचारं प्रमाणयति - कर्मणेति। कर्मणैव सह संसिद्धिं श्रवणादिसाध्यां ज्ञाननिष्ठां गन्तुमास्थिताः प्रवृत्ता जनकादयस्त्वादृशाः क्षत्रियाः न तु सन्न्यासेन। ननु शुद्धचित्तस्य मम नास्ति कर्मापेक्षेत्याशङ्क्याह - लोकेति। लोकस्य सङ्ग्रहः स्वधर्मे प्रवर्तनम्। ननु स्वप्रयोजनाभावेऽपि केवलं लोकसङ्ग्रहार्थं चेत्कर्म कर्तव्यं तदा विदुषां ब्राह्मणानामपि सन्न्यासो न स्यात्। यतीनेव सन्न्यासधर्मान्ग्राहयितुं तेषां सन्न्यास इति चेत् अर्जुनेऽपि न तद्दण्डवारितमस्ति। ननु क्षत्रियस्य सन्न्यासेऽधिकारो नास्तीति चेत् लिङ्गधारणेऽधिकाराभावेऽपि भरतऋषभादिवद्विक्षेपकर्मत्यागमात्रेऽधिकारात्। वार्तिके “सर्वाधिकारविच्छेदि ज्ञानं चेदभ्युपेयते। कुतोऽधिकारनियमो व्युत्थाने क्रियते बलात्॥” इति विद्वत्सन्न्यासे क्षत्रियादेरप्यधिकारस्य साधितत्वात्। अतो लोकसङ्ग्रहो न मुख्यं कर्मप्रयोजनमिति चेत्सत्यम्। ‘न मे पार्थास्ति कर्तव्यम्’ इति स्वदृष्टान्तेनाधिकारिकत्वादर्जुन एवैवं नियोज्यते न क्षत्रियमात्रमिति तुष्यतु भवान्॥3.20 3.21॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किंचन।  
-नानवाप्तम् अवाप्तव्यं वर्त एव च कर्मणि ॥ २२ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Whatever a great man doth, is also done by vulgar people.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किंचन।  
-नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि ॥ २२ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! मुझे इन तीनों लोकोंमें न तो कुछ कर्तव्य है और न कोई भी प्राप्त करनेयोग्य वस्तु अप्राप्त है, तो भी मैं कर्ममें ही बरतता हूँ॥२२॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-कर्मणि वर्ते एव। अहं कर्म करोम्येवेत्यर्थः ॥२२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः।  
-मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः ॥ २३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/18_naiva_tasya/)
 
-Ordinary men follow the ideal set by them (the great).
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/18_naiva_tasya.md"></div>
 
-There is nothing whatever for me, O Partha, to do in the three worlds, (since I have) nothing for me which hath not been acquired; still I engage in action.
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/18_naiva_tasya.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/18_naiva_tasya.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/18_naiva_tasya.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.19" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/19_tasmAdasaktaH_sat.md">
 
-यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः।  
-मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः ॥ २३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.19 …{Loading}…</h2></summary>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+प्रायेणोपायापेक्षा, कर्मानिवार्यता,  
+ज्ञान-योगे प्रमाद-सम्भवः, तत्र काठिन्यम्,  
+यज्ञ-कर्मोपायता, अघवार्यता 
+
+इति पूर्वश्लोकोक्तानि कर्मानुष्ठान-कारणानि। 
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
-क्योंकि हे पार्थ! यदि कदाचित् मैं सावधान होकर कर्मोंमें न बरतूँ तो बड़ी हानि हो जाय; क्योंकि मनुष्य सब प्रकारसे मेरे ही मार्गका अनुसरण करते हैं[४]॥२३॥
++++(पूर्व-श्लोकैर् उक्तैः कारणैः→)+++  
+तस्माद् **असक्तः** सततं  
+कार्यं **कर्म समाचर**।  
+असक्तो ह्य् आचरन् कर्म  
+**परम् आप्नोति** पूरुषः॥3.19॥
 
-[४]:बहुत लोग तो मुझे बड़ा शक्तिशाली और श्रेष्ठ समझते हैं और बहुत-से मर्यादापुरुषोत्तम समझते हैं, इस कारण जिस कर्मको मैं जिस प्रकार करता हूँ, दूसरे लोग भी मेरी देखा-देखी उसे उसी प्रकार करते हैं अर्थात् मेरी नकल करते हैं। ऐसी स्थितिमें यदि मैं कर्तव्यकर्मोंकी अवहेलना करने लगूँ, उनमें सावधानीके साथ विधिपूर्वक न बरतूँ तो लोग भी उसी प्रकार करने लग जायँ और ऐसा करके स्वार्थ और परमार्थ दोनोंसे वंचित रह जायँ। अतएव लोगोंको कर्म करनेकी रीति सिखलानेके लिये मैं समस्त कर्मोंमें स्वयं बड़ी सावधानीके साथ विधिवत् बरतता हूँ, कभी कहीं भी जरा भी असावधानी नहीं करता।
 </details>
 
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-यदि ह्यहं न वर्तेय जातु कर्मण्यतन्द्रितः।  
-मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः ॥२३॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-यद्यहं कर्मणि न वर्तेयं तर्हि मनुष्याः ममैव वर्त्मानुवर्तन्ते अनुवर्तेरन्। कर्म न कुर्वीरन्नित्यर्थः। अतन्द्रितोऽनलसः। सर्वशः सर्वप्रकारैः ॥२३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-उत्सीदेयुरिमे लोका न कुर्यां कर्म चेदहम्।  
-संकरस्य च कर्ता स्यामुपहन्यामिमाः प्रजाः ॥ २४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/19_tasmAdasaktaH_sat/)
 
-Because if at any time I do not, without sloth, engage in action, men would follow my path, O Partha, on all sides. The worlds would perish if I did not perform work, and I should cause intermixture of castes and ruin these people.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/19_tasmAdasaktaH_sat.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/19_tasmAdasaktaH_sat.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/19_tasmAdasaktaH_sat.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/19_tasmAdasaktaH_sat.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.20" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/20_karmaNaiva_hi.md">
 
-उत्सीदेयुरिमे लोका न कुर्यां कर्म चेदहम्।  
-संकरस्य च कर्ता स्यामुपहन्यामिमाः प्रजाः ॥ २४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.20 …{Loading}…</h2></summary>
+
+कर्मणैव हि +++(ज्ञान-योग-लभ्य आत्म-प्राप्तौ)+++ **संसिद्धिम्**  
+**आस्थिता जनकादयः**।  
+**लोक-संग्रहम्** एवापि  
+**संपश्यन्** कर्तुम् अर्हसि॥3.20॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इसलिये यदि मैं कर्म न करूँ तो ये सब मनुष्य नष्ट-भ्रष्ट हो जायँ और मैं संकरताका करनेवाला होऊँ तथा इस समस्त प्रजाको नष्ट करनेवाला बनूँ[५]॥२४॥
-
-[५]:जिस समय कर्तव्यभ्रष्ट हो जानेसे लोगोंमें सब प्रकारकी संकरता फैल जाती है, उस समय मनुष्य भोगपरायण और स्वार्थान्ध होकर भिन्न-भिन्न साधनोंसे एक-दूसरेका नाश करने लग जाते हैं, अपने अत्यन्त क्षुद्र और क्षणिक सुखोपभोगके लिये दूसरोंका नाश कर डालनेमें जरा भी नहीं हिचकते। इस प्रकार अत्याचार बढ़ जानेपर उसीके साथ-साथ नयी-नयी दैवी विपत्तियाँ भी आने लगती हैं, जिनके कारण सभी प्राणियोंके लिये आवश्यक खान-पान और जीवनधारणकी सुविधाएँ प्रायः नष्ट हो जाती हैं; चारों ओर महामारी, अनावृष्टि, जल-प्रलय, अकाल, अग्निकोप, भूकम्प और उल्कापात आदि उत्पात होने लगते हैं। इससे समस्त प्रजाका विनाश हो जाता है। अतः भगवान्‌ने ‘मैं समस्त प्रजाको नष्ट करनेवाला बनूँ’ इस वाक्यसे यह भाव दिखलाया है कि यदि मैं शास्त्रविहित कर्तव्यकर्मोंका त्याग कर दूँ तो मुझे उपर्युक्त प्रकारसे लोगोंको उच्छृंखल बनाकर समस्त प्रजाका नाश करनेमें निमित्त बनना पड़े।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ततश्च किमित्यत आह - उत्सीदेयुरिति। यद्यदाचरतीत्यादेरपरा योजना। न केवलं लोकसङ्ग्रहं पश्यन् कर्तुमर्हसि अपितु श्रेष्ठाचारत्वादपीत्याह - यद्यदिति। तथा च मम श्रेष्ठस्य यादृश आचारस्तादृश एव मदनुवर्तिना त्वयानुष्ठेयः न स्वातन्त्र्येणान्य इत्यर्थः। कीदृशस्तवाचारो यो मयानुवर्तनीय इत्याकाङ्क्षायां न मे पार्थेत्यादिभिस्त्रिभिः श्लोकैस्तत्प्रदर्शनमिति मधुसूदनश्रीपादाः ॥२४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सक्ताः कर्मण्यविद्वांसो यथा कुर्वन्ति भारत।  
-कुर्याद् विद्वांस् तथासक्तश्चिकीर्षुर् लोक-संग्रहम् ॥ २५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/20_karmaNaiva_hi/)
 
-As the ignorant work, O Bharata, having attachment to the performer, so should a wise man work without being attached, desiring to make men observant of their duties. A wise man should not cause confusion of understanding amongst ignorant persons, who have attachment to work itself; (on the other hand) he should (himself) acting with devotion engage them to all (kinds of) work.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/20_karmaNaiva_hi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/20_karmaNaiva_hi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/20_karmaNaiva_hi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/20_karmaNaiva_hi.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.21" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/21_yadyadAcharati.md">
 
-सक्ताः कर्मण्यविद्वांसो यथा कुर्वन्ति भारत।  
-कुर्याद् विद्वांस्तथासक्तश्चिकीर्षुर्लोकसंग्रहम् ॥ २५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.21 …{Loading}…</h2></summary>
+
+यद् **यद् आचरति श्रेष्ठस्**  
+तत् **तद् एवेतरो जनः**।  
+स यत् प्रमाणं कुरुते  
+लोकस् तद् अनुवर्तते॥3.21॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इसलिये हे भारत! कर्ममें आसक्त हुए अज्ञानीजन जिस प्रकार कर्म करते हैं, आसक्तिरहित विद्वान् भी लोकसंग्रह करना चाहता हुआ उसी प्रकार कर्म करे[१]॥२५॥
-
-[१]:स्वाभाविक स्नेह, आसक्ति और भविष्यमें उससे सुख मिलनेकी आशा होनेके कारण माता अपने पुत्रका जिस प्रकार सच्ची हार्दिक लगन, उत्साह और तत्परताके साथ लालन-पालन करती है, उस प्रकार दूसरा कोई नहीं कर सकता; इसी तरह जिस मनुष्यकी कर्मोंमें और उनसे प्राप्त होनेवाले भोगोंमें स्वाभाविक आसक्ति होती है और उनका विधान करनेवाले शास्त्रोंमें जिसका विश्वास होता है, वह जिस प्रकार सच्ची लगनसे श्रद्धा और विधिपूर्वक शास्त्रविहित कर्मोंको सांगोपांग करता है, उस प्रकार जिनकी शास्त्रोंमें श्रद्धा और शास्त्रविहित कर्मोंमें प्रवृत्ति नहीं है, वे मनुष्य नहीं कर सकते। अतएव यहाँ ‘यथा’ और ‘तथा’ का प्रयोग करके भगवान् यह भाव दिखलाते हैं कि अहंता, ममता, आसक्ति और कामनाका सर्वथा अभाव होनेपर भी ज्ञानी महात्माओंको केवल लोकसंग्रहके लिये कर्मासक्त मनुष्योंकी भाँति ही शास्त्रविहित कर्मोंका विधिपूर्वक सांगोपांग अनुष्ठान करना चाहिये।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-यदि मादृश एव त्वं कृतार्थोऽसि तथापि परानुग्रहार्थं कर्माणि कुर्वित्याह - सक्ता इति। कर्मणि कर्मफले। कुर्वन्ति कर्माणीति शेषः। असक्त इति च्छेदः ॥२५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-न बुद्धिभेदं जनयेदज्ञानां कर्मसङ्गिनाम्।  
-जोषयेत् सर्वकर्माणि विद्वान् युक्तः समाचरन् ॥ २६ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/21_yadyadAcharati/)
 
-न बुद्धिभेदं जनयेदज्ञानां कर्मसङ्गिनाम्।  
-जोषयेत् सर्वकर्माणि विद्वान् युक्तः समाचरन् ॥ २६ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/21_yadyadAcharati.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/21_yadyadAcharati.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/21_yadyadAcharati.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/21_yadyadAcharati.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.22" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/22_na_me.md">
 
-परमात्माके स्वरूपमें अटल स्थित हुए ज्ञानी पुरुषको चाहिये कि वह शास्त्रविहित कर्मोंमें आसक्तिवाले अज्ञानियोंकी बुद्धिमें भ्रम अर्थात् कर्मोंमें अश्रद्धा उत्पन्न न करे; किंतु स्वयं शास्त्रविहित समस्त कर्म भलीभाँति करता हुआ उनसे भी वैसे ही करवावे[२]॥२६॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.22 …{Loading}…</h2></summary>
 
-[२]:मनुष्योंको निष्काम कर्मका और तत्त्वज्ञानका उपदेश देते समय ज्ञानीको इस बातका पूरा खयाल रखना चाहिये कि उसके किसी आचार-व्यवहार और उपदेशसे उनके अन्तःकरणमें कर्तव्यकर्मोंके या शास्त्रादिके प्रति किसी प्रकारकी अश्रद्धा या संशय उत्पन्न न हो जाय; क्योंकि ऐसा हो जानेसे वे जो कुछ शास्त्रविहित कर्मोंका श्रद्धापूर्वक सकामभावसे अनुष्ठान कर रहे हैं, उसका भी ज्ञानके या निष्कामभावके नामपर परित्याग कर देंगे। इस कारण उन्नतिके बदले उनका वर्तमान स्थितिसे भी पतन हो जायगा। अतएव भगवान्‌के कहनेका यहाँ यह भाव नहीं है कि अज्ञानियोंको तत्त्वज्ञानका उपदेश नहीं देना चाहिये या निष्कामभावका तत्त्व नहीं समझाना चाहिये, उनका तो यहाँ यही कहना है कि अज्ञानियोंके मनमें न तो ऐसा भाव उत्पन्न होने देना चाहिये कि तत्त्वज्ञानकी प्राप्तिके लिये या तत्त्वज्ञान प्राप्त होनेके बाद कर्म अनावश्यक है, न यही भाव पैदा होने देना चाहिये कि फलकी इच्छा न हो तो कर्म करनेकी जरूरत ही क्या है और न इसी भ्रममें रहने देना चाहिये कि फलासक्तिपूर्वक सकामभावसे कर्म करके स्वर्ग प्राप्त कर लेना ही बड़े-से-बड़ा पुरुषार्थ है, इससे बढ़कर मनुष्यका और कोई कर्तव्य ही नहीं है; बल्कि अपने आचरण तथा उपदेशोंद्वारा उनके अन्तःकरणसे आसक्ति और कामनाके भावोंको हटाते हुए उनको पूर्ववत् श्रद्धापूर्वक कर्म करनेमें लगाये रखना चाहिये।
+**न मे** पार्थास्ति **कर्तव्यं**  
+त्रिषु लोकेषु किञ्चन।  
+नानवाप्तम् अवाप्तव्यं  
+**वर्त एव** च **कर्मणि**॥3.22॥+++(5)+++
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-विद्वान् अज्ञानां कर्मस्वासक्तानां बुद्धिभेदं बुद्धेश्चालनं न जनयेन्नोत्पादयेत्, किन्तु तान्सर्वाणि कर्माणि जोषयेत्सेवयेत्। कथम् ? युक्त आदृतो भूत्वा समाचरन् ॥२६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः।  
-अहंकारविमूढात्मा कर्ताहमिति मन्यते ॥ २७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/22_na_me/)
 
-All works are, in every way, done by the qualities of nature. He, whose mind is deluded by egoism, however, regards himself as the actor. But he, O mighty-armed one, who knoweth the distinction (of self) from qualities and work, is not attached to work, considering that it is his senses alone (and not his self) that engage in their objects.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/22_na_me.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/22_na_me.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/22_na_me.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/22_na_me.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.23" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/23_yadi_hyaham.md">
 
-प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः।  
-अहंकारविमूढात्मा कर्ताहमिति मन्यते ॥ २७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.23 …{Loading}…</h2></summary>
+
+**यदि** ह्य् अहं **न वर्तेयं**  
+जातु कर्मण्य् अतन्द्रितः।  
+**मम वर्त्मानुवर्तन्ते**  
+मनुष्याः पार्थ सर्वशः॥3.23॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वास्तवमें सम्पूर्ण कर्म सब प्रकारसे प्रकृतिके गुणोंद्वारा किये जाते हैं, तो भी जिसका अन्तःकरण अहंकारसे मोहित हो रहा है, ऐसा अज्ञानी ‘मैं कर्ता हूँ’ ऐसा मानता है[३]॥२७॥
-
-[३]:वास्तवमें आत्माका कर्मोंसे सम्बन्ध न होनेपर भी अज्ञानी मनुष्य तेईस तत्त्वोंके इस संघातमें आत्माभिमान करके उसके द्वारा किये जानेवाले कर्मोंसे अपना सम्बन्ध स्थापन करके अपनेको उन कर्मोंका कर्ता मान लेता है—अर्थात् मैं निश्चय करता हूँ, मैं संकल्प करता हूँ, मैं सुनता हूँ, देखता हूँ, खाता हूँ, पीता हूँ, सोता हूँ, चलता हूँ—इत्यादि प्रकारसे हरेक क्रियाको अपने द्वारा की हुई समझता है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अविद्वान्कथं कर्मसु सज्जत इत्यत आह - प्रकृतेरिति। प्रकृतेः पारमेश्वर्याः सत्वरजस्तमोगुणात्मिकायाः “देवात्मशक्तिं स्वगुणैर्निगूढाम्” इति श्रुतिप्रसिद्धायाः शक्तेर्गुणैः कार्यकारणसङ्घातात्मकैः क्रियमाणानि कर्माणि अहङ्कारेण स्वस्मिन्नध्यस्तेन विमूढः तदीयान्कर्तृत्वादीनात्मधर्मत्वेन पश्यन् आत्मनश्चासङ्गानन्दसंविद्रूपतामपश्यन्नात्मा अहङ्कारेण विमूढश्चासावात्मा चेति विग्रहः। अहं कर्माणि करोमि कर्मणां कर्तेति मन्यते कर्त्रध्यासेन। कर्ताहमिति तृन्प्रत्ययस्तेन “नलोकाव्ययनिष्ठाखलर्थतृनाम्” इति षष्ठीनिषेधः। अन्यथा तृच्प्रत्यये कर्मणां कर्ताहमिति षष्ठ्या भाव्यम् ॥२७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तत्त्ववित् तु महाबाहो गुणकर्मविभागयोः।  
-गुणा गुणेषु वर्तन्त इति मत्वा न सज्जते ॥ २८ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/23_yadi_hyaham/)
 
-तत्त्ववित् तु महाबाहो गुणकर्मविभागयोः।  
-गुणा गुणेषु वर्तन्त इति मत्वा न सज्जते ॥ २८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/23_yadi_hyaham.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/23_yadi_hyaham.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/23_yadi_hyaham.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/23_yadi_hyaham.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.24" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/24_utsIdeyurime_lokA.md">
 
-परंतु हे महाबाहो! गुणविभाग और कर्मविभागके तत्त्वको जाननेवाला[१] ज्ञानयोगी सम्पूर्ण गुण ही गुणोंमें बरत रहे हैं, ऐसा समझकर उनमें आसक्त नहीं होता॥२८॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.24 …{Loading}…</h2></summary>
 
-[१]:त्रिगुणात्मक मायाके कार्यरूप पाँच महाभूत और मन, बुद्धि, अहंकार तथा पाँच ज्ञानेन्द्रियाँ, पाँच कर्मेन्द्रियाँ और शब्दादि पाँच विषय—इन सबके समुदायका नाम ‘गुणविभाग’ है और इनकी परस्पर चेष्टाओंका नाम ‘कर्मविभाग’ है। इन गुणविभाग और कर्मविभागसे आत्माको पृथक् अर्थात् निर्लेप जानना ही इनका तत्त्व जानना है।
+**उत्सीदेयुर्** इमे **लोका**  
+न कुर्यां कर्म+++(-योगं)+++ चेद् अहम्।  
++++(त्वया प्रथमाध्याये यथोक्तम्, कर्म-मिश्रणेन -)+++  
+सङ्करस्य च कर्ता स्याम्  
+**उपहन्याम्** इमाः **प्रजाः**॥3.24॥+++(5)+++  
++++(अतः कर्मयोगो ग्राह्यतरो व्यपदेश्येन।)+++
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवं सक्तस्य कर्माचरणं प्रदर्श्यासक्तस्य तत्प्रदर्शयति - तत्त्वविदिति। गुणकर्मविभागयोः गुणविभागस्य कर्मविभागस्य च तत्त्वविदिति भाष्यम्। नाहं गुणात्मक इति गुणेभ्य आत्मनो विभागः, नाहं कर्मात्मक इति कर्मभ्यश्चात्मनो विभागः । तयोर्गुणकर्मविभागयोस्तत्त्वं वेत्तीति श्रीधरः। मधुसूदनस्तु - गुणाः देहेन्द्रियान्तःकरणान्यहङ्कारास्पदानि। कर्माणि च तेषां व्यापारभूतानि ममकारास्पदानि। गुणकर्मेति द्वन्द्वैकवद्भावः। विभज्यते सर्वेषां जडानां भासकत्वेन पृथग्भवतीति विभागः स्वप्रकाश(ज्ञान)रूपोऽसङ्ग आत्मा। गुणकर्म च विभागश्चेति द्वन्द्वः। तयोर्जडाजडयोस्तत्त्वं यो वेत्ति सः गुणाः करणात्मकाः गुणेषु विषयेषु वर्तन्ते इति मत्वा न सज्जते। कर्तृत्वाभिनिवेशं न करोतीत्यर्थः। गुणविभागस्य कर्मविभागस्य च तत्त्वविदिति पक्षे गुणकर्मणोरित्येव सिद्धे विभागपदं व्यर्थमिति। यद्वा यस्तत्त्ववित् स ‘गुणाः गुणेषु वर्तन्त’ इति मत्वा गुणविभागे कर्मविभागे च न सज्जते इति योजना। गुणानां सत्त्वरजस्तमसां विभागो बुद्ध्यहङ्कारज्ञानेन्द्रियकर्मेन्द्रियविषयरूपेण विभज्यावस्थानं तस्मिन्न सज्जते इदमहमिति न मन्यते। तथाहि - शरीरे गौरेऽहं गौरोऽस्मि हस्ताभ्यामात्ते मयेदमात्तमिति चक्षुषा दृष्टे मयेदं दृष्टमित्यहङ्कारेणाभिमते ममेदमित्यभिमन्यते। बुद्धौ विक्रियमाणायामहं सुखीति च सर्वेषु बुद्ध्यादिषु विभज्य गृह्यमाणेष्वपि प्रत्येकं प्रत्यक्त्वमध्यस्याहमिदमिति ममेदं कर्मेति च मन्यते। एतेन कर्मविभागोऽप्यावश्यकत्वेन व्याख्यातः। अन्यथा चिदात्मन्येवादनादिकर्तृत्वं दुःखादिमत्त्वं चापतति। अयं च कर्मविभागः श्रुत्यापि दर्शितः “अन्धो मणिमविन्दत्। तमनङ्गुलिरावयत्। अग्रीवः प्रत्यमुञ्चत्। तमजिह्वो असश्चत्” इति। अन्धः स्वयं प्रकाशहीनोऽपि चक्षुरादिर्मणिं रूपादिकं विषयमविन्दत्प्रकाशयति। अनङ्गुलिः काष्ठलोष्ठादिवज्जडत्वात् स्वयं कर्म कर्तुमशक्तोऽपि पाण्यादिः आवयदासीव्यत् विषयमुपादत्ते। अग्रीवः छिन्नशिरस्कवन्निर्जीवोऽहङ्कारस्तं प्रत्यमुञ्चत् ग्रीवायां धारयति मयेदं लब्धमिति मन्यते। अजिह्वो धीधातुः जडत्वात्स्वयं स्वगतसुखदुःखयोः पट इव स्वगतरूपादेः प्रकाशनेऽसमर्थोऽप्यहं सुखी दुःखीति चानुभवति। तथाचात्मानात्मनोर्याथात्म्यज्ञो व्यावृत्तेष्वहङ्कारादिषु तत्कर्मसु चाभिमानादिषु कुसुमेषु सूत्रमिवानुवर्तमानमात्मानं तेभ्यः पृथग्भूतं जानन् गुणा धीचक्षुरादयो गुणेषु दुःखरूपादिषु वर्तन्ते न त्वात्मेति मत्वा न सज्जतेऽहमेव हस्तादिसङ्घातरूपो ममैवेदमादानादिकं कर्मेति न सक्तो भवतीत्यर्थः ॥२८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-प्रकृतेर् गुण-सम्मूढाः सज्जन्ते गुणकर्मसु ।  
-तानकृत्स्नविदो मन्दान् कृत्स्नविन्न विचालयेत् ॥ २९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/24_utsIdeyurime_lokA/)
 
-Those who are deluded by the qualities of nature, become attached to the works done by the qualities. A person of perfect knowledge should not bewilder those men of imperfect knowledge.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/24_utsIdeyurime_lokA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/24_utsIdeyurime_lokA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/24_utsIdeyurime_lokA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/24_utsIdeyurime_lokA.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.25" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/25_saktAH_karmaNyavi.md">
 
-प्रकृतेर्गुणसम्मूढाः सज्जन्ते गुणकर्मसु ।  
-तानकृत्स्नविदो मन्दान् कृत्स्नविन्न विचालयेत् ॥ २९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.25 …{Loading}…</h2></summary>
+
+**सक्ताः** कर्मण्य् अ-विद्वांसो  
+****यथा कुर्वन्ति** भारत।  
+**कुर्याद्** +++(ज्ञान-योग-निष्ठो)+++ विद्वांस् तथा **ऽसक्तश्**  
+चिकीर्षुर् **लोक-संग्रहम्**॥3.25॥+++(4)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-प्रकृतिके गुणोंसे अत्यन्त मोहित हुए मनुष्य गुणोंमें और कर्मोंमें आसक्त रहते हैं, उन पूर्णतया न समझनेवाले मन्दबुद्धि अज्ञानियोंको पूर्णतया जाननेवाला ज्ञानी विचलित न करे[२]॥२९॥  
-सम्बन्ध—अर्जुनकी प्रार्थनाके अनुसार भगवान्‌ने उसे एक निश्चित कल्याणकारक साधन बतलानेके उद्देश्यसे चौथे श्लोकसे लेकर यहाँतक यह बात सिद्ध की कि मनुष्य किसी भी स्थितिमें क्यों न हो, उसे अपने वर्ण, आश्रम, स्वभाव और परिस्थितिके अनुरूप विहित कर्म करते ही रहना चाहिये। इस बातको सिद्ध करनेके लिये पूर्वश्लोकोंमें भगवान्‌ने क्रमशः निम्नलिखित बातें कही हैं—
-
-[२]:कर्मोंमें लगे हुए अधिकारी सकाम मनुष्योंको ‘कर्म अत्यन्त ही परिश्रमसाध्य हैं, कर्मोंमें रखा ही क्या है, यह जगत् मिथ्या है, कर्ममात्र ही बन्धनके हेतु हैं’ ऐसा उपदेश देकर शास्त्रविहित कर्मोंसे हटाना या उनमें उनकी श्रद्धा और रुचि कम कर देना उचित नहीं है; क्योंकि ऐसा करनेसे उनके पतनकी सम्भावना है।
-</details>
-
-<details><summary>सूचना (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-१-कर्म किये बिना नैष्कर्म्यसिद्धिरूप कर्मनिष्ठा नहीं मिलती (गीता ३।४)।  
-२-कर्मोंका त्याग कर देनेमात्रसे ज्ञाननिष्ठा सिद्ध नहीं होती (गीता ३।४)।  
-३-एक क्षणके लिये भी मनुष्य सर्वथा कर्म किये बिना नहीं रह सकता (गीता ३।५)।  
-४-बाहरसे कर्मोंका त्याग करके मनसे विषयोंका चिन्तन करते रहना मिथ्याचार है (गीता ३।६)।  
-५-मन-इन्द्रियोंको वशमें करके निष्कामभावसे कर्म करनेवाला श्रेष्ठ है (गीता ३।७)।  
-६-कर्म न करनेकी अपेक्षा कर्म करना श्रेष्ठ है (गीता ३।८)।  
-७-बिना कर्म किये शरीरनिर्वाह भी नहीं हो सकता (गीता ३।८)।  
-८-यज्ञके लिये किये जानेवाले कर्म बन्धन करनेवाले नहीं, बल्कि मुक्तिके कारण हैं (गीता ३।९)।  
-९-कर्म करनेके लिये प्रजापतिकी आज्ञा है और निःस्वार्थभावसे उसका पालन करनेसे श्रेयकी प्राप्ति होती है (गीता ३।१०-११)।  
-१०-कर्तव्यका पालन किये बिना भोगोंका उपभोग करनेवाला चोर है (गीता ३।१२)।  
-११-कर्तव्यका पालन करके यज्ञशेषसे शरीरनिर्वाहके लिये भोजनादि करनेवाला सब पापोंसे छूट जाता है (गीता ३।१३)।  
-१२-जो यज्ञादि न करके केवल शरीरपालनके लिये भोजन पकाता है, वह पापी है (गीता ३।१३)।  
-१३-कर्तव्यकर्मके त्यागद्वारा सृष्टिचक्रमें बाधा पहुँचानेवाले मनुष्यका जीवन व्यर्थ और पापमय है (गीता ३।१६)।  
-१४-अनासक्तभावसे कर्म करनेसे परमात्माकी प्राप्ति होती है (गीता ३।१९)।  
-१५-पूर्वकालमें जनकादिने भी कर्मोंद्वारा ही सिद्धि प्राप्त की थी (गीता ३।२०)।  
-१६-दूसरे मनुष्य श्रेष्ठ महापुरुषका अनुकरण करते हैं, इसलिये श्रेष्ठ महापुरुषको कर्म करना चाहिये (गीता ३।२१)।  
-१७-भगवान्‌को कुछ भी कर्तव्य नहीं है, तो भी वे लोकसंग्रहके लिये कर्म करते हैं (गीता ३।२२)।  
-१८-ज्ञानीके लिये कोई कर्तव्य नहीं है, तो भी उसे लोकसंग्रहके लिये कर्म करना चाहिये (गीता ३।२५)।  
-१९-ज्ञानीको स्वयं विहित कर्मोंका त्याग करके या कर्मत्यागका उपदेश देकर किसी प्रकार भी लोगोंको कर्तव्यकर्मसे विचलित न करना चाहिये वरं स्वयं कर्म करना और दूसरोंसे करवाना चाहिये (गीता ३।२६)।  
-२०-ज्ञानी महापुरुषको उचित है कि विहित कर्मोंका स्वरूपतः त्याग करनेका उपदेश देकर कर्मासक्त मनुष्योंको विचलित न करे (गीता ३।२९)।
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इस प्रकार कर्मोंकी अवश्यकर्तव्यताका प्रतिपादन करके अब भगवान् अर्जुनकी दूसरे श्लोकमें की हुई प्रार्थनाके अनुसार उसे परम कल्याणकी प्राप्तिका ऐकान्तिक और सर्वश्रेष्ठ निश्चित साधन बतलाते हुए युद्धके लिये आज्ञा देते हैं—
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवं सक्तासक्तयोः कर्माणि विभज्य सक्तकर्मानुवादपूर्वकं न बुद्धिभेदं जनयेदज्ञानामित्युपक्रान्तमुपसंहरति - प्रकृतेरिति। गुणैरहङ्कारादिभिः स्वस्मिन्नध्यस्तैः सम्मूढाः एकीभावेनाभेदाध्यासेन मूढास्तु प्रकृतेः प्रकृतिसम्बन्धिषु गुणेषु देहादिषु कर्मसु गमनादिषु च सज्जन्ते अहमयं ब्राह्मणो ममैवेदं यज्ञादिकं कर्मेति सज्जन्ते सक्ता भवन्ति तान् मूढत्वात् अकृत्स्नविदः आत्मज्ञानहीनान् “आत्मविद्धि कृत्स्नवित्। आत्मनो वा अरे दर्शनेन श्रवणेन मत्या विज्ञानेनेदं सर्वं विदितम्” इति श्रुतेः। मन्दाञ्शास्त्रार्थग्रहणासमर्थान्। कृत्स्नविदात्मविन्न विचालयेत्कर्मनिष्ठातो न प्रच्यावयेत्। तेषामुभयभ्रष्टत्वापत्तेः प्रकृतेर्गुणैः सम्मूढाः गुणानां कर्मसु सज्जन्त इति प्राचां योजना ॥२९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-मयि सर्वाणि कर्माणि संन्यस्याध्यात्म-चेतसा।  
-निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः ॥ ३० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/25_saktAH_karmaNyavi/)
 
-Devoting all work to me, with (thy) mind directed to self, engage in battle, without desire, without affection and with thy (heart's) weakness dispelled.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/25_saktAH_karmaNyavi.md"></div>
 
-Those men who always follow this opinion of mine with faith and without cavil attain to final emancipation even by work.
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/25_saktAH_karmaNyavi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/25_saktAH_karmaNyavi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/25_saktAH_karmaNyavi.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.26" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/26_na_buddhibhedam.md">
 
-मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा।  
-निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः ॥ ३० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.26 …{Loading}…</h2></summary>
+
+**न बुद्धि-भेदं जनयेद्**  
+अज्ञानां कर्म-सङ्गिनाम्।  
+**जोषयेत् सर्व-कर्माणि**  
+विद्वान् युक्तः समाचरन्॥3.26॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मुझ अन्तर्यामी परमात्मामें लगे हुए चित्तद्वारा सम्पूर्ण कर्मोंको मुझमें अर्पण करके[१] आशारहित, ममतारहित और संतापरहित होकर युद्ध कर॥३०॥
-
-[१]:सर्वान्तर्यामी परमेश्वरके गुण, प्रभाव और स्वरूपको समझकर उनपर विश्वास करनेवाले और निरन्तर सर्वत्र उनका चिन्तन करते रहनेवाले चित्तके द्वारा जो भगवान्‌को सर्वशक्तिमान्, सर्वाधार, सर्वव्यापी, सर्वज्ञ, सर्वेश्वर तथा परम प्राप्य, परम गति, परम हितैषी, परम प्रिय, परम सुहृद् और परम दयालु समझकर, अपने अन्तःकरण और इन्द्रियोंसहित शरीरको, उनके द्वारा किये जानेवाले कर्मोंको और जगत्‌के समस्त पदार्थोंको भगवान्‌के जानकर उन सबमें ममता और आसक्तिका सर्वथा त्याग कर देना तथा मुझमें कुछ भी करनेकी शक्ति नहीं है, भगवान् ही सब प्रकारकी शक्ति प्रदान करके मेरे द्वारा अपने इच्छानुसार यथायोग्य समस्त कर्म करवा रहे हैं, मैं तो केवल निमित्तमात्र हूँ—इस प्रकार अपनेको सर्वथा भगवान्‌के अधीन समझकर भगवान्‌के आज्ञानुसार उन्हींके लिये उन्हींकी प्रेरणासे जैसे वे करावें वैसे ही समस्त कर्मोंको कठपुतलीकी भाँति करते रहना, उन कर्मोंसे या उनके फलसे किसी प्रकारका भी अपना मानसिक सम्बन्ध न रखकर सब कुछ भगवान्‌का समझना—यही ‘अध्यात्मचित्तसे समस्त कर्मोंको भगवान्‌में समर्पण कर देना’ है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-मयीति। त्वं तु अज्ञो मुमुक्षुश्च मयि सर्वान्तर्यामिणि सर्वाणि कर्माणि सन्न्यस्य समर्प्य अध्यात्मचेतसा आत्मानमधिकृत्य प्रवृत्तं शास्त्रमध्यात्मं तत्र प्रवणेन चेतसा। शाकपार्थिवादिवन्मध्यमपदलोपी समासः। आत्मानात्मविवेकवतेत्यर्थः। ईश्वरप्रेरितोऽहं करोमीत्यनया बुद्ध्या निराशीः फलमनिच्छन् निर्ममो लब्धे ममत्वाभिमानशून्यश्च भूत्वा युध्यस्व विगतज्वरो विशोकः सन् ॥३०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः।  
-श्रद्धावन्तो ऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः ॥ ३१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/26_na_buddhibhedam/)
 
-ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः।  
-श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः ॥ ३१ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/26_na_buddhibhedam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/26_na_buddhibhedam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/26_na_buddhibhedam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/26_na_buddhibhedam.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.27" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/27_prakRteH_kriyamAN.md">
 
-जो कोई मनुष्य दोषदृष्टिसे रहित और श्रद्धायुक्त होकर मेरे इस मतका सदा अनुसरण करते हैं, वे भी सम्पूर्ण कर्मोंसे छूट जाते हैं॥३१॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.27 …{Loading}…</h2></summary>
+
+प्रकृतेः **क्रियमाणानि**  
+**गुणैः** कर्माणि सर्वशः।  
+अहङ्कार-विमूढात्मा  
+**"कर्ता ऽहम्" इति मन्यते**॥3.27॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ये म इति। येऽन्येऽपि त्वादृशाः मे मम मतमसक्त्या कर्मानुष्ठानम् अनुतिष्ठन्त्यनुवर्तन्ते मानवाः श्रद्धावन्तः अनसूयन्तः अत्र दोषमपश्यन्तः तेऽपि स्वकर्मभिर्धर्माधर्माख्यैर्मुच्यन्ते ॥३१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम्।  
-सर्व-ज्ञानविमूढांस्तान् विद्धि नष्टानचेतसः ॥ ३२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/27_prakRteH_kriyamAN/)
 
-But they who cavil at and do not follow this opinion of mine, know, that, bereft of all knowledge and without discrimination, they are ruined. Even a wise man acts according to his own nature. All living beings follow (their own) nature. What then would restraint avail? The senses have, as regards the objects of the senses, either affection or aversion fixed. One should not submit to these, for they are obstacles in one's way. One's own duty, even if imperfectly performed, is better than being done by other even if well performed. Death in (performance of) one's own duty is preferable. (The adoption of) the duty of another carries fear (with it).
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/27_prakRteH_kriyamAN.md"></div>
 
-"Arjuna said, 'Impelled by whom, O son of the Vrishni race, doth a man commit sin, even though unwilling and as if constrained by force'?
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/27_prakRteH_kriyamAN.md"></div>
 
-"The Holy One said,--'It is desire, it is wrath, born of the attribute of passion; it is all devouring, it is very sinful. Know this to be the foe in this world. As fire is enveloped by smoke, a mirror by dust, the foetus by the womb, so is this enveloped by desire. Knowledge, O son of Kunti, is enveloped by this constant foe of the wise in the form of desire which is insatiable and like a fire. The senses, the mind and the understanding are said to be its abode.
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/27_prakRteH_kriyamAN.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/27_prakRteH_kriyamAN.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.28" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/28_tattvavittu_mahAb.md">
 
-ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम्।  
-सर्वज्ञानविमूढांस्तान् विद्धि नष्टानचेतसः ॥ ३२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.28 …{Loading}…</h2></summary>
+
+**तत्त्व-वित्** तु महाबाहो  
+गुण+++(-विभाग)+++-कर्म-विभागयोः।  
++++(कारण-)+++**गुणा +++(कर्म-स्थेषु)+++ गुणेषु वर्तन्त**  
+इति मत्वा न सज्जते ॥3.28॥+++(4)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-परंतु जो मनुष्य मुझमें दोषारोपण करते हुए मेरे इस मतके अनुसार नहीं चलते हैं, उन मूर्खोंको तू सम्पूर्ण ज्ञानोंमें मोहित और नष्ट हुए ही समझ॥३२॥  
-सम्बन्ध—पूर्वश्लोकमें यह बात कही गयी कि भगवान्‌के मतके अनुसार न चलनेवाला नष्ट हो जाता है। इसपर यह जिज्ञासा होती है कि यदि कोई भगवान्‌के मतके अनुसार कर्म न करके हठपूर्वक कर्मोंका सर्वथा त्याग कर दे तो क्या हानि है? इसपर कहते हैं—
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-विपक्षे दोषमाह - येत्विति। सर्वशब्द ईश्वरवाची। “सर्वं समाप्नोषि ततोऽसि सर्वः” इति निर्वचनात्। तस्य ज्ञाने विषये विशेषेण मूढान्पारोक्ष्येणापि ते ईश्वरमजानन्तो देहमात्रनिष्ठास्तान् नष्टान्स्वर्गापवर्गभ्रष्टान् अचेतसः विवेकशून्यान् ॥३२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि।  
-प्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति ॥ ३३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/28_tattvavittu_mahAb/)
 
-सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि।  
-प्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति ॥ ३३ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/28_tattvavittu_mahAb.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/28_tattvavittu_mahAb.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/28_tattvavittu_mahAb.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/28_tattvavittu_mahAb.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.29" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/29_prakRterguNasammU.md">
 
-सभी प्राणी प्रकृतिको प्राप्त होते हैं अर्थात् अपने स्वभावके परवश हुए कर्म करते हैं[२]। ज्ञानवान् भी अपनी प्रकृतिके अनुसार चेष्टा करता है, फिर इसमें किसीका हठ क्या करेगा?॥३३॥  
-सम्बन्ध—इस प्रकार सबको प्रकृतिके अनुसार कर्म करने पड़ते हैं, तो फिर कर्मबन्धनसे छूटनेके लिये मनुष्यको क्या करना चाहिये? इस जिज्ञासापर कहते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.29 …{Loading}…</h2></summary>
 
-[२]:इससे यह भाव दिखलाया गया है कि जिस प्रकार समस्त नदियोंका जल जो स्वाभाविक ही समुद्रकी ओर बहता है, उसके प्रवाहको हठपूर्वक रोका नहीं जा सकता; उसी प्रकार समस्त प्राणी अपनी-अपनी प्रकृतिके अधीन होकर प्रकृतिके प्रवाहमें पड़े हुए प्रकृतिकी ओर जा रहे हैं; इसलिये कोई भी मनुष्य हठपूर्वक सर्वथा कर्मोंका त्याग नहीं कर सकता। हाँ, जिस तरह नदीके प्रवाहको एक ओरसे दूसरी ओर घुमा दिया जा सकता है, उसी प्रकार मनुष्य अपने उद्देश्यका परिवर्तन करके उस प्रवाहकी चालको बदल सकता है यानी राग-द्वेषका त्याग करके उन कर्मोंको परमात्माकी प्राप्तिमें सहायक बना सकता है।
+प्रकृतेर् गुण-सम्मूढाः  
+सज्जन्ते गुण-कर्मसु।  
+तान् **अकृत्स्न-विदो** मन्दान्  
+**कृत्स्न-विन् न विचालयेत्**॥3.29॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ननु ते चेत्तव मतं नानुतिष्ठन्ति तर्हि कथं तवान्तर्यामित्वमित्यत आह सदृशमिति। स्वस्याः प्रकृतेः स्वकीयस्य प्राग्भवीयधर्माधर्मसंस्कारस्य सदृशमनुरूपं ज्ञानवानपि चेष्टते किमु मूर्खः। “पश्वादिभिश्चाविशेषात्” इति न्यायात्। तस्मात्प्रकृतिं यान्त्यनुसरन्ति भूतानि प्राणिनस्तत्र मम वान्यस्य वा निग्रहः किं करिष्यति न किमपि। अहमपि पूर्वकर्मापेक्षयैव तान्प्रवर्तयामीति भावः ॥३३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ ।  
-तयोर्न वशमागच्छेत् तौ ह्यस्य परिपन्थिनौ ॥ ३४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/29_prakRterguNasammU/)
 
-इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ ।  
-तयोर्न वशमागच्छेत् तौ ह्यस्य परिपन्थिनौ ॥ ३४ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/29_prakRterguNasammU.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/29_prakRterguNasammU.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/29_prakRterguNasammU.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/29_prakRterguNasammU.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.30" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/30_mayi_sarvANi.md">
 
-इन्द्रिय-इन्द्रियके अर्थमें अर्थात् प्रत्येक इन्द्रियके विषयमें राग और द्वेष छिपे हुए स्थित हैं। मनुष्यको उन दोनोंके वशमें नहीं होना चाहिये; क्योंकि वे दोनों ही इसके कल्याणमार्गमें विघ्न[३] करनेवाले महान् शत्रु हैं॥३४॥  
-सम्बन्ध—यहाँ अर्जुनके मनमें यह बात आ सकती है कि मैं यह युद्धरूप घोर कर्म न करके यदि भिक्षावृत्तिसे अपना निर्वाह करता हुआ शान्तिमय कर्मोंमें लगा रहूँ तो सहज ही राग-द्वेषसे छूट सकता हूँ; फिर आप मुझे युद्ध करनेके लिये आज्ञा क्यों दे रहे हैं; इसपर भगवान् कहते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.30 …{Loading}…</h2></summary>
 
-[३]:जिस प्रकार अपने निश्चित स्थानपर जानेके लिये राह चलनेवाले किसी मुसाफिरको मार्गमें विघ्न करनेवाले लुटेरोंसे भेंट हो जाय और वे मित्रताका-सा भाव दिखलाकर और उसके साथी गाड़ीवान आदिसे मिलकर उनके द्वारा उसकी विवेकशक्तिमें भ्रम उत्पन्न कराकर उसे मिथ्या सुखोंका प्रलोभन देकर अपनी बातोंमें फँसा लें और उसे अपने गन्तव्य स्थानकी ओर न जाने देकर उसके विपरीत जंगलमें ले जायँ और उसका सर्वस्व लूटकर उसे गहरे गड्‌ढेमें गिरा दें, उसी प्रकार ये राग-द्वेष कल्याणमार्गमें चलनेवाले साधकसे भेंट करके मित्रताका भाव दिखलाकर उसके मन और इन्द्रियोंमें प्रविष्ट हो जाते हैं और उसकी विवेकशक्तिको नष्ट करके तथा उसे सांसारिक विषयभोगोंके सुखका प्रलोभन देकर पापाचारमें प्रवृत्त कर देते हैं। इससे उसका साधन-क्रम नष्ट हो जाता है और पापोंके फलस्वरूप उसे घोर नरकोंमें पड़कर भयानक दुःखोंका उपभोग करना होता है।
+**मयि** सर्वाणि **कर्माणि**  
+**संन्यस्य** +अध्यात्म-चेतसा।  
+निराशीर् निर्ममो भूत्वा  
+**युध्यस्व** विगत-ज्वरः॥3.30॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवं तर्हि पुरुषस्य स्वातन्त्र्याभावाद्विधिनिषेधशास्त्रं व्यर्थमित्याशङ्क्याह - इन्द्रियस्येति। इन्द्रियस्येन्द्रियस्येति द्विर्वचनं वीप्सायाम्। प्रतीन्द्रियं स्वे स्वेऽर्थे शब्दादौ वचनादौ च विषये रागद्वेषौ अनुकूले रागः प्रतिकूले द्वेषश्च व्यवस्थितौ नित्यसम्बद्धौ तत्र तयोर्वशं नागच्छेदिति शास्त्रस्याभ्यनुज्ञा। पुरुषस्य च तदनुष्ठाने स्वातन्त्र्यमस्ति। हि यतः तौ रागद्वेषावेवास्य प्राणिनः परिपन्थिनौ विरोधिनौ दृष्टद्वारेण प्रवर्तकत्वात्। न तु प्रकृत्यनुसारी ईश्वरोऽस्य परिपन्थी। तस्य वैषम्यादिदोषापत्तेः। अयं भावः यथा ह्यस्तनेन स्वाज्ञोल्लङ्घनजेनापराधेन कुपितो राजाऽपराधिनं हि निगडादौ निग्रहीतुं स्वीयान्भटान्प्रवर्तयति स एवाद्यतनेन दानमानेन प्रसादित एनं तेषामेव भटानामाधिपत्ये नियुङ्क्ते। एवं पूर्वकर्मानुसारी ईश्वरो रागादिद्वारा पुरुषं बाधमानोऽपि विधिप्रतिषेधशास्त्रानुसारिणा तेनैव भक्ति ध्यानप्रणिधानेनावर्जितः एनं रागादिजये नियुङ्क्ते तस्माद्विधिप्रतिषेधशास्त्रस्य नानर्थक्यम्। पुरुषस्य स्वातन्त्र्यसत्त्वात्। नापीश्वरे वैषम्यादिकम्। प्राणिकर्मायत्तत्वादिति ॥३४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-श्रेयान् स्वधर्मो विगुणः परधर्मात् स्वनुष्ठितात्।  
-स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥ ३५ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/30_mayi_sarvANi/)
 
-With these it deludeth the embodied self, enveloping (his) knowledge.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/30_mayi_sarvANi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/30_mayi_sarvANi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/30_mayi_sarvANi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/30_mayi_sarvANi.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.31" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/31_ye_me.md">
 
-श्रेयान् स्वधर्मो विगुणः परधर्मात् स्वनुष्ठितात्।  
-स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥ ३५ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.31 …{Loading}…</h2></summary>
+
+**ये मे मतम्** इदं नित्यम्  
+**अनुतिष्ठन्ति** मानवाः।  
+श्रद्धावन्तो ऽनसूयन्तो  
+**मुच्यन्ते** तेऽपि **कर्मभिः**॥3.31॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+</div>
 
-अच्छी प्रकार आचरणमें लाये हुए दूसरेके धर्मसे गुणरहित भी अपना धर्म अति उत्तम है।[१] अपने धर्ममें तो मरना भी कल्याणकारक है[२] और दूसरेका धर्म भयको देनेवाला है॥३५॥  
-सम्बन्ध—मनुष्यका स्वधर्मपालन करनेमें ही कल्याण है, परधर्मका सेवन और निषिद्ध कर्मोंका आचरण करनेमें सब प्रकारसे हानि है। इस बातको भलीभाँति समझ लेनेके बाद भी मनुष्य अपने इच्छा, विचार और धर्मके विरुद्ध पापाचारमें किस कारण प्रवृत्त हो जाते हैं? इस बातको जाननेकी इच्छासे अर्जुन पूछते हैं—
+<details><summary>सर्वाष् टीकाः</summary>
 
-[१]:वैश्य और क्षत्रिय आदिकी अपेक्षा ब्राह्मणके विशेष धर्मोंमें अहिंसादि सद्‌गुणोंकी बहुलता है, गृहस्थकी अपेक्षा संन्यास-आश्रमके धर्मोंमें सद्‌गुणोंकी बहुलता है, इसी प्रकार शूद्रकी अपेक्षा वैश्य और क्षत्रियके कर्म अधिक गुणयुक्त हैं। अतः यह भाव समझना चाहिये कि जो कर्म गुणयुक्त हों और जिनका अनुष्ठान भी पूर्णतया किया गया हो, किंतु वे अनुष्ठान करनेवालेके लिये विहित न हों, दूसरोंके लिये ही विहित हों, वैसे परधर्मकी अपेक्षा गुणरहित स्वधर्म ही अति उत्तम है। जैसे देखनेमें कुरूप और गुणहीन होनेपर भी अपने पतिका सेवन करना ही स्त्रीके लिये कल्याणप्रद है, उसी प्रकार देखनेमें सद्‌गुणोंसे हीन होनेपर तथा अनुष्ठानमें अंग-वैगुण्य हो जानेपर भी जिसके लिये जो कर्म विहित है, वही उसके लिये कल्याणप्रद है; फिर जो स्वधर्म सर्वगुणसम्पन्न है और जिसका सांगोपांग पालन किया जाता है, उसके विषयमें तो कहना ही क्या है?
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/31_ye_me/)
 
-[२]:किसी प्रकारकी आपत्ति आनेपर मनुष्य अपने धर्मसे न डिगे और उसके कारण उसका मरण हो जाय तो वह मरण भी उसके लिये कल्याण करनेवाला हो जाता है।
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/31_ye_me.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/31_ye_me.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/31_ye_me.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/31_ye_me.md"></div>
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.32" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/32_ye_tvetadabhyasUy.md">
 
-यस्मादेवं तस्माच्छ्रेयान्प्रशस्ततरः स्वधर्मः स्वस्य वर्णाश्रमानुरूप्येण ईश्वरेण विहितत्वात्। विगुणो हिंसादिमिश्रोऽपि किञ्चिदङ्गहीनोऽपि परधर्माद्धिंसादिदोषरहितपरधर्मापेक्षया स्वनुष्ठितात्सर्वाङ्गोपसंहारेण सम्यगनुष्ठितादपि स एव श्रेयान्। स्वधर्मे युद्धादौ निधनं मरणमपि श्रेयः। विहितत्वात्। परस्य धर्मो भैक्षचर्यादिर्भयावहः। क्षत्रियस्य तव निषिद्धत्वात्। तस्मात्स्वतन्त्रेण त्वया स्वधर्म एवानुष्ठेय इति भावः ॥३५॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.32 …{Loading}…</h2></summary>
+
+**ये** त्व् एतद् अभ्यसूयन्तो  
+**नानुतिष्ठन्ति** मे मतम्।  
+सर्व-ज्ञान-विमूढांस् तान्  
+**विद्धि नष्टान्** अचेतसः॥3.32॥
+
 </details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/32_ye_tvetadabhyasUy/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/32_ye_tvetadabhyasUy.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/32_ye_tvetadabhyasUy.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/32_ye_tvetadabhyasUy.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/32_ye_tvetadabhyasUy.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.33" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/33_sadRsha~n_cheShTa.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.33 …{Loading}…</h2></summary>
+
+**सदृशं चेष्टते** स्वस्याः  
+**प्रकृतेर्** ज्ञानवानपि।  
+प्रकृतिं यान्ति भूतानि,  
+निग्रहः किं करिष्यति॥3.33॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/33_sadRsha~n_cheShTa/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/33_sadRsha~n_cheShTa.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/33_sadRsha~n_cheShTa.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/33_sadRsha~n_cheShTa.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/33_sadRsha~n_cheShTa.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.34" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/34_indriyasyendriyas.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.34 …{Loading}…</h2></summary>
+
+इन्द्रियस्येन्द्रियस्यार्थे  
+**राग-द्वेषौ व्यवस्थितौ**।  
+**तयोर् न वशम् आगच्छेत्** -  
+तौ ह्य् अस्य +++(श्रेयोमार्गे)+++ परिपन्थिनौ॥3.34॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/34_indriyasyendriyas/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/34_indriyasyendriyas.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/34_indriyasyendriyas.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/34_indriyasyendriyas.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/34_indriyasyendriyas.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.35" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/35_shreyAnsvadharmo_.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.35 …{Loading}…</h2></summary>
+
+**श्रेयान् स्वधर्मो** विगुणः  
+**परधर्मात्** स्व्-अनुष्ठितात्।  
+स्वधर्मे निधनं श्रेयः  
+पर-धर्मो भयावहः॥3.35॥+++(5)+++
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/35_shreyAnsvadharmo_/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/35_shreyAnsvadharmo_.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/35_shreyAnsvadharmo_.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/35_shreyAnsvadharmo_.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/35_shreyAnsvadharmo_.md"></div>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1154,34 +964,32 @@ With these it deludeth the embodied self, enveloping (his) knowledge.
 अर्जुन उवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.36" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/36_atha_kena.md">
 
-अथ केन प्रयुक्तोऽयं पापं चरति पूरुषः।  
-अनिच्छन्नपि वार्ष्णेय बलादिव नियोजितः ॥ ३६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.36 …{Loading}…</h2></summary>
+
++++(अर्जुन उवाच)+++
+
+अथ **केन** प्रयुक्तो ऽयं  
+**पापं चरति** पूरुषः।  
+अनिच्छन्न् अपि वार्ष्णेय  
+बलाद् इव नियोजितः॥3.36॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/36_atha_kena/)
 
-Therefore, restraining (thy) senses first, O bull of Bharata's race, cast off this wicked thing, for it destroyeth knowledge derived from instruction and meditation.
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/36_atha_kena.md"></div>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/36_atha_kena.md"></div>
 
-अथ केन प्रयुक्तोऽयं पापं चरति पूरुषः।  
-अनिच्छन्नपि वार्ष्णेय बलादिव नियोजितः ॥ ३६ ॥
-</details>
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/36_atha_kena.md"></div>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_अर्जुन बोले—_ हे कृष्ण! तो फिर यह मनुष्य स्वयं न चाहता हुआ भी बलात् लगाये हुएकी भाँति किससे प्रेरित होकर पापका आचरण करता है?॥३६॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ईश्वरो धर्माधर्मौ रागद्वेषौ वा पुरुषस्य प्रवर्तकौ भवत इत्यात्मनोऽस्वातन्त्र्यं मन्वानोऽर्जुन उवाच अथ केनेति। केन ईश्वरादीनामन्यतमेनान्येन वा प्रयुक्तः प्रवर्तितः सन् अयं पुरुषः पापमनिष्टं चरति करोति। अनिच्छन्नित्यनेन रागद्वेषयोः प्रवर्तकत्वं निरस्तम्। सति हि रागे इच्छा भवति। अत इच्छाया अभावाद्रागाभावः। रागस्याप्रवर्तकत्वे तन्मूलभूतसंस्कारहेत्वोर्धर्माधर्मयोरप्रवर्तकत्वं ततश्च तत्सापेक्षस्य ईश्वरस्यापीति सर्वेषामाक्षेपः। तस्मान्मुख्यं प्रवर्तकं यत्तद्वाच्यमित्यर्थः। बलादिव नियोजितः विष्टिगृहीत इवेत्यर्थः ॥३६॥
-</details>
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/36_atha_kena.md"></div>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1189,213 +997,191 @@ _अर्जुन बोले—_ हे कृष्ण! तो फिर �
 श्रीभगवानुवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.37" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/37_shrI_bhagavAnuvAc.md">
 
-काम एष क्रोध एष रजोगुणसमुद्भवः।  
-महाशनो महापाप्मा विद्ध्येनमिह वैरिणम् ॥ ३७ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.37 …{Loading}…</h2></summary>
+
++++(श्री भगवानुवाच)+++
+
+**काम** एष **क्रोध** एष  
+रजो-गुण-समुद्भवः।  
+महाशनो **महापाप्मा**  
+विद्ध्य् एनम् इह वैरिणम्॥3.37॥
+
 </details>
+
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/37_shrI_bhagavAnuvAc/)
 
-काम एष क्रोध एष रजोगुणसमुद्भवः।  
-महाशनो महापाप्मा विद्ध्येनमिह वैरिणम् ॥ ३७ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/37_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/37_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/37_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/37_shrI_bhagavAnuvAc.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.38" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/38_dhUmenAvriyate.md">
 
-_श्रीभगवान् बोले—_ रजोगुणसे उत्पन्न हुआ यह काम ही क्रोध है, यह बहुत खानेवाला अर्थात् भोगोंसे कभी न अघानेवाला और बड़ा पापी है,[३] इसको ही तू इस विषयमें वैरी जान॥३७॥  
-सम्बन्ध—यहाँ जिज्ञासा होती है कि यह काम मनुष्यको किस प्रकार पापोंमें प्रवृत्त करता है। अतः तीन श्लोकोंद्वारा इसका समाधान करते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.38 …{Loading}…</h2></summary>
 
-[३]:मनुष्यको बिना इच्छा पापोंमें नियुक्त करनेवाला न तो प्रारब्ध है और न ईश्वर ही है, यह काम ही इस मनुष्यको नाना प्रकारके भोगोंमें आसक्त करके उसे बलात् पापोंमें प्रवृत्त करता है; इसलिये यह महान् पापी है।
+धूमेनाव्रियते वह्निर्  
+यथा ऽऽदर्शो मलेन च।  
+यथोल्बेनावृतो गर्भस्  
+तथा **तेनेदम् आवृतम्**॥3.38॥+++(5)+++
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अत्रोत्तरं “काममय एवायं पुरुष” इत्यादिश्रुतिसिद्धं भगवानुवाच - काम एष इति। एष प्रसिद्धः कामः “सोऽकामयत”, “जाया मे स्यादथ प्रजायेयाथ वित्तं मे स्यादथ कर्म कुर्वीय” इति श्रुतेरिदं मे भूयादिदं मे भूयात् इति तीव्राभिलाषहेतुभूतश्चेतसोऽनवस्थितत्वापादको वृत्तिविशेषः। स च चेतोरूप एव। “कामः सङ्कल्पः” इत्युपक्रम्य “एतत्सर्वं मनः” इत्युपसंहारात् स एष कामः केनचिन्निमित्तेन प्रतिहतः क्रोधरूपेण परिणमतेऽतः क्रोधोऽभिज्वलनात्माप्येष एव तमेनमिह शरीरेऽन्तःस्थितं वैरिणं विद्धि। कुतो वैरी? यतः रजोगुणसमुद्भवः रजो रञ्जनात्मकः प्राकृतो गुणः तस्य गुणौ कार्यभूतौ तृष्णासङ्गौ तावेवोद्भवो यस्य सः। रजःकार्यत्वात् दुःखैकफलोऽयमतो वैरी। यद्वा रजोगुणस्य लोभप्रवृत्त्यादिलक्षणस्य समुद्भवो यस्मात्। ननु विषयाभिलाषात्मकः कामो विषयार्पणेन शाम्यति। विषयस्य दौर्लभ्यनिश्चये स्वत एव वा निवर्तते अन्ध इव रूपदर्शनाभिलाषादित्याशङ्क्याह - महाशनो महापाप्मेति। महद्दातुमपारणीयमशनमस्य स तथा। यथोक्तं “न जातु कामः कामानामुपभोगेन शाम्यति। हविषा कृष्णवर्त्मेव भूय एवाभिवर्धते” इति। “यत्पृथिव्यां व्रीहियवं हिरण्यं पशवः स्त्रियः। नालमेकस्य तत्सर्वमिति मत्वा शमं व्रजेत्” इति। तथा महापाप्मात्युग्रः। स हि सहस्रशः प्रबोधितोऽपि न निवर्तते तद्वदयमपि दुश्चिकित्स्यः। महाशनत्वान्नायं वैरी दानसाध्यः। नापि सामभेदसाध्यः। अत्युग्रत्वात्। अतो हन्तव्य एवेति ॥३७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-धूमेनाव्रियते वह्निर्यथादर्शो मलेन च।  
-यथोल्बेनावृतो गर्भस्तथा तेनेदमावृतम् ॥ ३८ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/38_dhUmenAvriyate/)
 
-धूमेनाव्रियते वह्निर्यथादर्शो मलेन च।  
-यथोल्बेनावृतो गर्भस्तथा तेनेदमावृतम् ॥ ३८ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/38_dhUmenAvriyate.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/38_dhUmenAvriyate.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/38_dhUmenAvriyate.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/38_dhUmenAvriyate.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.39" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/39_AvRta~n_jnAnamete.md">
 
-जिस प्रकार धूएँसे अग्नि और मैलसे दर्पण ढका जाता है तथा जिस प्रकार जेरसे गर्भ ढका रहता है, वैसे ही उस कामके द्वारा यह ज्ञान ढका रहता है[४]॥३८॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.39 …{Loading}…</h2></summary>
 
-[४]:इस कथनसे यह दिखलाया गया है कि यह काम ही मल, विक्षेप और आवरण—इन तीनों दोषोंके रूपमें परिणत होकर मनुष्यके ज्ञानको आच्छादित किये रहता है। यहाँ धुएँके स्थानमें ‘विक्षेप’ को समझना चाहिये। जिस प्रकार धूआँ चंचल होते हुए भी अग्निको ढक लेता है, उसी प्रकार ‘विक्षेप’ चंचल होते हुए भी ज्ञानको ढके रहता है; क्योंकि बिना एकाग्रताके अन्तःकरणमें ज्ञानशक्ति प्रकाशित नहीं हो सकती, वह दबी रहती है। मैलके स्थानमें ‘मल’ दोषको समझना चाहिये। जैसे दर्पणपर मैल जम जानेसे उसमें प्रतिबिम्ब नहीं पड़ता, उसी प्रकार पापोंके द्वारा अन्तःकरणके अत्यन्त मलिन हो जानेपर उसमें वस्तु या कर्तव्यका यथार्थ स्वरूप प्रतिभासित नहीं होता। इस कारण मनुष्य उसका यथार्थ विवेचन नहीं कर सकता एवं जेरके स्थानमें ‘आवरण’ को समझना चाहिये। जैसे जेरसे गर्भ सर्वथा आच्छादित रहता है, उसका कोई अंश भी दिखलायी नहीं देता, वैसे ही आवरणसे ज्ञान सर्वथा ढका रहता है। जिसका अन्तःकरण अज्ञानसे मोहित रहता है, वह मनुष्य निद्रा और आलस्यादिके सुखमें फँसकर किसी प्रकारका विचार करनेमें प्रवृत्त ही नहीं होता।
+**आवृतं ज्ञानम्** एतेन  
+ज्ञानिनो नित्य-वैरिणा।  
+काम-रूपेण कौन्तेय  
+दुष्पूरेणानलेन च॥3.39॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अस्य वैरित्वमेव विवृणोति - धूमेनेत्यादिना। उल्बेन गर्भवेष्टनेन जरायुणा। तेन कामेन इदं वक्ष्यमाणं ज्ञानमावृतम्। आवरणीयस्य त्रैविध्यात्तदनुगुणं दृष्टान्तत्रयं ज्ञेयम् ॥३८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आवृतं ज्ञानमेतेन ज्ञानिनो नित्यवैरिणा।  
-कामरूपेण कौन्तेय दुष्पूरेणानलेन च ॥ ३९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/39_AvRta~n_jnAnamete/)
 
-It hath been said that the senses are superior (to the body which is inert). Superior to the senses is the mind. Superior to the mind is the knowledge. But which is superior to knowledge is He.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/39_AvRta~n_jnAnamete.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/39_AvRta~n_jnAnamete.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/39_AvRta~n_jnAnamete.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/39_AvRta~n_jnAnamete.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.40" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/40_indriyANi_mano.md">
 
-आवृतं ज्ञानमेतेन ज्ञानिनो नित्यवैरिणा।  
-कामरूपेण कौन्तेय दुष्पूरेणानलेन च ॥ ३९ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.40 …{Loading}…</h2></summary>
+
+इन्द्रियाणि मनो बुद्धिर्  
+अस्याधिष्ठानम् उच्यते।  
+एतैर् **विमोहयत्य्** एष  
+ज्ञानम् आवृत्य **देहिनम्**॥3.40॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-और हे अर्जुन! इस अग्निके समान कभी न पूर्ण होनेवाले कामरूप ज्ञानियोंके नित्य वैरीके[१] द्वारा मनुष्यका ज्ञान ढका हुआ है॥३९॥
-
-[१]:यहाँ ‘ज्ञानी’ शब्द यथार्थ ज्ञानकी प्राप्तिके लिये साधन करनेवाले विवेकशील साधकोंका वाचक है। यह कामरूप शत्रु उन साधकोंके अन्तःकरणमें विवेक, वैराग्य और निष्कामभावको स्थिर नहीं होने देता, उनके साधनमें बाधा उपस्थित करता रहता है। इस कारण इसको ज्ञानियोंका ‘नित्य वैरी’ बतलाया गया है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-आवृतमिति। ज्ञानमन्तःकरणसत्त्वम् “ह्रीर्धीर्भीरित्येतत्सर्वं मन एव” इति श्रुतेः। एतेन कामेन रजोगुणात्मकेनावृतम्। ज्ञानिनोऽन्तःकरणविशिष्टस्य प्रमातुः नित्यवैरिणा कामरूपेण दुष्पूरेण पूरयितुमयोग्येन। अयं हि पूर्यमाणोऽनर्थानेव प्रसवेत्। अनलेन अथापि पूर्यते चेत् अनलः नास्त्यलं पर्याप्तिर्यस्य स तथा तेनानलेन। न ह्यनलः काष्ठैस्तर्पयितुं शक्यः किन्तु वर्धत एव तद्वदयमपीत्यर्थः। अयं भावः - अन्तःकरणसत्वं हि वह्निवत्प्रकाशात्मकं तत्सहजेन कामेन वह्निरिव धूमेनावृतं चेत्प्रमातारमनर्थे पातयति। अन्यथा तदेव स्वभावशुद्धत्वाद्विवेकवैराग्योपगं भूत्वा तमुद्धरेत्। अतोऽयं कामो ज्ञानिनो नित्यवैरीति ॥३९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इन्द्रियाणि मनो बुद्धिर् अस्याधिष्ठानम् उच्यते ।  
-एतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम् ॥ ४० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/40_indriyANi_mano/)
 
-Thus knowing that which is superior to knowledge and restraining (thy) self by self, slay, O mighty-armed one, the enemy in the shape of desire which is difficult to conquer.'" [^g6_6_27_4_n1] [^g6_6_27_4_n2] [^g6_6_27_4_n3]
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/40_indriyANi_mano.md"></div>
 
-[^g6_6_27_4_n1]: Desire, if not gratified, results in wrath. Thus say the commentators.
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/40_indriyANi_mano.md"></div>
 
-[^g6_6_27_4_n2]: Prajahi is explained by both Sankara and Sreedhara as parityaja (cast off).
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/40_indriyANi_mano.md"></div>
 
-[^g6_6_27_4_n3]: He is the Supreme Soul or Being.
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/40_indriyANi_mano.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.41" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/41_tasmAttvamindriyA.md">
 
-इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते ।  
-एतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम् ॥ ४० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.41 …{Loading}…</h2></summary>
+
+तस्मात् त्वम् **इन्द्रियाण्य्** आदौ  
+**नियम्य** भरतर्षभ।  
+पाप्मानं **प्रजहि** ह्य् **एनं**  
+ज्ञान-विज्ञान-नाशनम्॥3.41॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इन्द्रियाँ, मन और बुद्धि—ये सब इसके वासस्थान कहे जाते हैं। यह काम इन मन, बुद्धि और इन्द्रियोंके द्वारा ही ज्ञानको आच्छादित करके जीवात्माको मोहित करता है[२]॥
-
-[२]:यह ‘काम’ मनुष्यके मन, बुद्धि और इन्द्रियोंमें प्रविष्ट होकर उसकी विवेकशक्तिको नष्ट कर देता है और भोगोंमें सुख दिखलाकर उसे पापोंमें प्रवृत्त कर देता है, जिससे मनुष्यका अधःपतन हो जाता है। इसलिये शीघ्र ही सचेत हो जाना चाहिये।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-किञ्च - इन्द्रियाणीति। अयमर्थः - इन्द्रियमनोबुद्धयो हि कामेनाधिष्ठिता बाह्यार्थप्रवणा भवन्ति। तैश्च तथाभूतैरयं कामो ज्ञानं चिदाकाशरूपमादर्शतलप्रख्यम्। यत्र योगिनो व्यवहितं विप्रकृष्टमतीतमनागतं वा पश्यन्ति। यथोक्तमाचार्यैः “विश्वं दर्पणदृश्यमाननगरीतुल्यं निजान्तर्गतम्। पश्यन्त्यात्मनि” इति निजान्तर्गतं शरीरान्तर्गतम् आत्मनि हार्दाकाशाख्ये ब्रह्मणि तत् मलेनादर्शमिवावृत्य देहिनं देहाभिमानिनं विशेषेण मोहयति। विशब्दाद्देहाभिमानशून्यं योगिनमपि व्युत्थानावस्थायां किञ्चिन्मोहयतीति गम्यत इति। अक्षरयोजना स्पष्टा ॥४०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तस्मात् त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ।  
-पाप्मानं प्रजहि ह्येनं ज्ञानविज्ञाननाशनम् ॥ ४१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/41_tasmAttvamindriyA/)
 
-तस्मात् त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ।  
-पाप्मानं प्रजहि ह्येनं ज्ञानविज्ञाननाशनम् ॥ ४१ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/41_tasmAttvamindriyA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/41_tasmAttvamindriyA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/41_tasmAttvamindriyA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/41_tasmAttvamindriyA.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.42" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/42_indriyANi.md">
 
-इसलिये हे अर्जुन! तू पहले इन्द्रियोंको वशमें करके इस ज्ञान और विज्ञानका नाश करनेवाले[३] महान् पापी कामको अवश्य ही बलपूर्वक मार डाल॥४१॥  
-सम्बन्ध—पूर्वश्लोकमें इन्द्रियोंको वशमें करके कामरूप शत्रुको मारनेके लिये कहा गया। इसपर यह शंका होती है कि जब इन्द्रिय, मन और बुद्धिपर कामका अधिकार है और उनके द्वारा कामने जीवात्माको मोहित कर रखा है, तब ऐसी स्थितिमें वह इन्द्रियोंको वशमें करके कामको कैसे मार सकता है। इसपर कहते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.42 …{Loading}…</h2></summary>
 
-[३]:भगवान्‌के निर्गुण-निराकार तत्त्वके प्रभाव, माहात्म्य और रहस्यसे युक्त यथार्थ ज्ञानको ‘ज्ञान’ तथा सगुण-निराकार और दिव्य साकार तत्त्वके लीला, रहस्य, गुण, महत्त्व और प्रभावसे युक्त यथार्थ ज्ञानको ‘विज्ञान’ कहते हैं। इस ज्ञान और विज्ञानकी यथार्थ प्राप्तिके लिये हृदयमें जो आकांक्षा उत्पन्न होती है, उसको यह महान् कामरूप शत्रु अपनी मोहिनी शक्तिके द्वारा नित्य-निरन्तर दबाता रहता है अर्थात् उस आकांक्षाकी जागृतिसे उत्पन्न ज्ञान-विज्ञानके साधनोंमें बाधा पहुँचाता रहता है, इसी कारण ये प्रकट नहीं हो पाते, इसीलिये कामको उनका नाश करनेवाला बतलाया गया है।
++++(ज्ञान-विरोधे)+++ **इन्द्रियाणि** पराण्य् आहुर्  
+इन्द्रियेभ्यः परं **मनः**।  
+मनसस् तु परा **बुद्धिर्**  
+यो बुद्धेः **परतस् तु सः** +++(पूर्व-वासना-जः कामः)+++ ॥3.42॥
+
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-तस्मादिति। यस्मादिन्द्रियाण्यस्याधिष्ठानं सामान्तस्येव गिरिदुर्गादिकं तस्मात्तान्येव नियम्य वशीकृत्य एनं कामं हि निश्चयेन प्रजहि प्रकर्षेण नाशय। गिरिदुर्गादीन्स्वायत्तीकृत्येव तत्स्थं सामन्तं घ्नन्ति राजानस्तद्वत्। हन्तव्यत्वे हेतुः पाप्मानमत्युग्रम्। तत्रापि हेतुः ज्ञानविज्ञाननाशनमिति। ज्ञानस्य शास्त्राचार्योपदेशजस्य परोक्षस्य विज्ञानस्य निदिध्यासनपरिपाकजस्यापरोक्षस्य च नाशनम् ॥४१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इन्द्रियाणि पराण्य् आहुरिन्द्रियेभ्यः परं मनः।  
-मनसस्तु परा बुद्धिर्यो बुद्धेः परतस्तु सः ॥ ४२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/42_indriyANi/)
 
-इन्द्रियाणि पराण्याहुरिन्द्रियेभ्यः परं मनः।  
-मनसस्तु परा बुद्धिर्यो बुद्धेः परतस्तु सः ॥ ४२ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/42_indriyANi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/42_indriyANi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/42_indriyANi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/42_indriyANi.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 3.43" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/03_karma-yogaH/43_evam_buddheH.md">
 
-इन्द्रियोंको स्थूल शरीरसे पर यानी श्रेष्ठ, बलवान् और सूक्ष्म कहते हैं; इन इन्द्रियोंसे पर मन है, मनसे भी पर बुद्धि है और जो बुद्धिसे भी अत्यन्त पर है वह आत्मा है[४]॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 3.43 …{Loading}…</h2></summary>
 
-[४]:आत्मा सबका आधार, कारण, प्रकाशक और प्रेरक तथा सूक्ष्म, व्यापक, श्रेष्ठ, बलवान् और नित्य चेतन होनेके कारण उसे ‘अत्यन्त पर’ कहा गया है।
+एवं बुद्धेः परं बुद्ध्वा  
+**संस्तभ्यात्मानम् आत्मना**।  
+**जहि** शत्रुं महाबाहो  
+**काम-रूपं** दुरासदम्॥3.43॥
+
 </details>
 
-<details><summary>Misc Detail</summary>
-
-_एवं बुद्धेः परं बुद््ध्वा संस्तभ्यात्मानमात्मना_ ५_।_
-
-[५]:शरीर, इन्द्रिय, मन, बुद्धि और जीव—इन सभीका वाचक आत्मा है। उनमेंसे सर्वप्रथम इन्द्रियोंको वशमें करनेके लिये इकतालीसवें श्लोकमें कहा जा चुका है। शरीर इन्द्रियोंके अन्तर्गत आ ही गया, जीवात्मा स्वयं वशमें करनेवाला है। अब बचे मन और बुद्धि, बुद्धिको मनसे बलवान् कहा है; अतः इसके द्वारा मनको वशमें किया जा सकता है। इसीलिये ‘आत्मानम्’ का अर्थ ‘मन’ और ‘आत्मना’ का अर्थ ‘बुद्धि’ किया गया है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-न केवलं बाह्येन्द्रियजयनैव कृतार्थत्वं किन्तु मनोबुद्ध्योरपि जयः कर्तव्यः कामस्य समूलोच्छेदाय। त्रिप्राकारदुर्गस्थस्य सामन्तस्येवाभ्यन्तरप्राकारद्वयजयेन। अतो मनोबुद्ध्योर्जयार्थं योगं दर्शयति इन्द्रियाणीति। अत्र परत्वं सूक्ष्मत्वेन कारणत्वेन वा बोध्यम्। इन्द्रियाणि चक्षुरादीनि पराणि स्वविषयेभ्यः पृथिव्यादिस्वाश्रयसहितेभ्यो गन्धादिभ्यो वित्तपुत्रशरीरेभ्यश्च तेषां तत्कारणत्वात्। तथा च कौषीतकिनः समामनन्ति ब्राह्मणे “प्राणेभ्यो देवा देवेभ्यो लोकाः” इति। व्युच्चरन्तीत्यनुषज्ज्यते। प्राणेभ्य इन्द्रियेभ्यो देवास्तदधिष्ठात्र्यो देवता उत्पद्यन्ते देवेभ्यश्च लोका भूतभौतिका उत्पद्यन्त इति श्रुत्यर्थः। इन्द्रियेभ्यः परं मनः । “मनसा ह्येव पश्यति मनसा शृणोति” इति श्रुतेरिन्द्रियाणां मनोविकारत्वात्। तेन बाह्यार्थेभ्य इन्द्रियाण्याकृष्य मनसि प्रविलापनीयानीति दर्शितम्। केवलं परत्वमात्रप्रतिपादने प्रयोजनाभावात् । मनसस्तु परा बुद्धिः । “तस्माद्वा एतस्मान्मनोमयात् । अन्योन्तर आत्मा विज्ञानमयः” इति श्रुतेः। मनसः प्रविलापनं तत्कारणे बुद्धौ कर्तव्यमित्यर्थः। समष्टिबुद्धेरप्यत्रैवान्तर्भावः। “यो बुद्धेः परतस्तु सः”। यस्तु। तु शब्दो भास्यवर्गाद्बुद्ध्यादेर्भासकस्य ज्ञानस्य वैलक्षण्यं गमयति। यो बुद्धेरपि परतः स ज्ञानपदाभिधेयः कामेन उल्बेन गर्भ इव आवृत इति व्यवहितेन सम्बन्धः। तथा च श्रुतिः “यच्छेद्वाङ्मनसी प्राज्ञस्तद्यच्छेज्ज्ञान आत्मनि। ज्ञानमात्मनि महति तद्यच्छेच्छान्त आत्मनि” इति। एतदुक्तं भवति वागादिबाह्येन्द्रियव्यापारमुत्सृज्य मनोमात्रेणावतिष्ठेत। मनोऽपि विषयविकल्पाभिमुखं ज्ञानात्मशब्दोदितायां बुद्धौ धारयेत्। तामपि महत्यात्मनि समष्टिबुद्धौ धारयेत्। ततं तं महान्तमात्मानं शान्ते निष्कले परस्मिञ्जयोतिषि प्रत्यगात्मनि धारयेदिति ॥४२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-जहि शत्रुं महाबाहो कामरूपं दुरासदम् ॥ ४३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/03_karma-yogaH/43_evam_buddheH/)
 
-जहि शत्रुं महाबाहो कामरूपं दुरासदम् ॥ ४३ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/43_evam_buddheH.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/43_evam_buddheH.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/03_karma-yogaH/43_evam_buddheH.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/03_karma-yogaH/43_evam_buddheH.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इस प्रकार बुद्धिसे पर अर्थात् सूक्ष्म, बलवान् और अत्यन्त श्रेष्ठ आत्माको जानकर और बुद्धिके द्वारा मनको वशमें करके[६] हे महाबाहो! तू इस कामरूप दुर्जय शत्रुको मार डाल॥४३॥
-
-[६]:भगवान्‌ने गीताके छठे अध्यायमें मनको वशमें करनेके लिये अभ्यास और वैराग्य—ये दो उपाय बतलाये हैं (गीता ६।३५)। प्रत्येक इन्द्रियके विषयमें मनुष्यका स्वाभाविक राग-द्वेष रहता है, विषयोंके साथ इन्द्रियोंका सम्बन्ध होते समय जब-जब राग-द्वेषका अवसर आवे, तब-तब बड़ी सावधानीके साथ बुद्धिसे विचार करते हुए राग-द्वेषके वशमें न होनेकी चेष्टा रखनेसे शनैः-शनैः राग-द्वेष कम होते चले जाते हैं। यहाँ बुद्धिसे विचारकर इन्द्रियोंके भोगोंमें दुःख और दोषोंका बार-बार दर्शन कराकर मनकी उनमें अरुचि उत्पन्न कराना ‘वैराग्य’ है और व्यवहारकालमें स्वार्थके त्यागकी और ध्यानके समय मनको परमेश्वरके चिन्तनमें लगानेकी चेष्टा रखना और मनको भोगोंकी प्रवृत्तिसे हटाकर परमेश्वरके चिन्तनमें बार-बार नियुक्त करना ‘अभ्यास’ है।
-
-अवश्य ही आत्मामें अनन्त बल है, वह कामको मार सकता है। वस्तुतः उसीके बलको पाकर सब बलवान् और क्रियाशील होते हैं; परंतु वह अपने महान् बलको भूल रहा है और जैसे प्रबल शक्तिशाली सम्राट् अज्ञानवश अपने बलको भूलकर अपनी अपेक्षा सर्वथा बलहीन क्षुद्र नौकर-चाकरोंके अधीन होकर उनकी हाँ-में-हाँ मिला देता है, वैसे ही आत्मा भी अपनेको बुद्धि, मन और इन्द्रियोंके अधीन मानकर उनके कामप्रेरित उच्छृंखलतापूर्ण मनमाने कार्योंमें मूक अनुमति दे रहा है। इसीसे उन बुद्धि, मन और इन्द्रियोंके अंदर छिपा हुआ काम जीवात्माको विषयोंका प्रलोभन देकर उसे संसारमें फँसाता रहता है। अतएव यह आवश्यक है कि आत्मा अपने स्वरूपको और अपनी शक्तिको पहचानकर बुद्धि, मन और इन्द्रियोंको वशमें करे। अन्तमें इनको वशमें कर लेनेपर काम सहज ही मर सकता है। कामको मारनेका वस्तुतः अक्रिय आत्माके लिये यही तरीका है। इसलिये बुद्धिके द्वारा मनको वशमें करके कामको मारना चाहिये।
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 
@@ -1406,16 +1192,4 @@ _एवं बुद्धेः परं बुद््ध्वा संस
 
 इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्भगवद्‌गीतापर्वके अन्तर्गत ब्रह्मविद्या एवं योगशास्त्ररूप श्रीमद्भगवद्‌गीतोपनिषद्, श्रीकृष्णार्जुनसंवादमें कर्मयोग नामक तीसरा अध्याय पूरा हुआ॥३॥ भीष्मपर्वमें सत्ताईसवाँ अध्याय पूरा हुआ॥२७॥
 </details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-एवं बुद्धेः परं बुद्ध्वा संस्तभ्यात्मानमात्मना।  
-जहि शत्रुं महाबाहो कामरूपं दुरासदम् ॥४३॥
 </details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-योगफलमाह - एवमिति। आत्मानं मनः हार्दाकाशेऽपि तत्स्थान्नित्यान्कामान्कामयानम्। श्रूयते हि दहरविद्यायां हार्दाकाशं प्रकृत्य “यच्चास्येहास्ति यच्च नास्ति सर्वं तदत्र गत्वा विन्दते” इति तत्रत्यानां कामानां सत्त्वम्। तेषां च सत्यत्वं “त इमे सत्याः कामाः” इति श्रुतेः। आत्मानं मनः आत्मना मनसैव बुद्ध्यैव वा संस्तभ्य निर्वृत्तिकं कृत्वा बुद्धेः परं परमात्मानं बुद्ध्वा समूलघातं कामरूपं शत्रुं शातयितारं जहि नाशय। हे महाबाहो इति सम्बोधयंस्तन्नाशे तव सामर्थ्यमस्तीति दर्शयति। अयमर्थः - यावत्काममूलस्याज्ञानस्योच्छेद आत्मतत्त्वज्ञानेन क्रियते तावत्पर्यन्तं कामस्य निर्मूलोच्छेदो न भवतीति बुद्धेः परं बुद्ध्वा कामो नाशनीयः। तस्मिंश्च नष्टे संसारानर्थोच्छेदो भवतीति। दुरासदं परबोधं विना दुःखेनापि नाशयितुमशक्यम्। “उपायः कर्मनिष्ठात्र प्राधान्येनोपसंहृता। उपेया ज्ञाननिष्ठा तु तद्गुणत्वेन कीर्तिता” ॥४३॥
-</details>
-</details>
-

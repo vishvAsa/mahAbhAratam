@@ -27,1108 +27,882 @@ title_full = "037 (श्रीमद्भगवद्\u200cगीताया�
 श्रीभगवानुवाच
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.2" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/02_shrI_bhagavAnuvAc.md">
 
-इदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयते।  
-एतद् यो वेत्ति तं प्राहुः क्षेत्रज्ञ इति तद्विदः॥१॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.2 …{Loading}…</h2></summary>
 
-[१]:जैसे खेतमें बोये हुए बीजोंका उनके अनुरूप फल समयपर प्रकट होता है, वैसे ही इस शरीरमें बोये हुए कर्म-संस्काररूप बीजोंका फल भी समयपर प्रकट होता रहता है। इसके अतिरिक्त इसका प्रतिक्षण क्षय होता रहता है, इसलिये भी इसे ‘क्षेत्र’ कहते हैं और इसीलिये गीताके पंद्रहवें अध्यायके सोलहवें श्लोकमें इसको ‘क्षर’ पुरुष कहा गया है।
++++(श्री भगवानुवाच)+++
 
-[२]:इससे भगवान्‌ने अन्तरात्मा द्रष्टाका लक्ष्य करवाया है। मन, बुद्धि, इन्द्रिय, महाभूत और इन्द्रियोंके विषय आदि जितना भी ज्ञेय (जाननेमें आनेवाला) दृश्यवर्ग है—सब जड, विनाशी, परिवर्तनशील है। चेतन आत्मा उस जड दृश्यवर्गसे सर्वथा विलक्षण है। यह उसका ज्ञाता है, उसमें अनुस्यूत है और उसका अधिपति है। इसीलिये इसे ‘क्षेत्रज्ञ’ कहते हैं। इसी ज्ञाता चेतन आत्माको गीताके सातवें अध्यायमें ‘परा प्रकृति’ (७।५), आठवेंमें ‘अध्यात्म’ (८।३) और पंद्रहवें अध्यायमें ‘अक्षर पुरुष’ (१५।१६) कहा गया है। यह आत्मतत्त्व बड़ा ही गहन है, इसीसे भगवान्‌ने भिन्न-भिन्न प्रकरणोंके द्वारा कहीं स्त्रीवाचक, कहीं नपुंसकवाचक और कहीं पुरुषवाचक नामसे इसका वर्णन किया है। वास्तवमें आत्मा विकारोंसे सर्वथा रहित, अलिंग, नित्य, निर्विकार एवं चेतन—ज्ञानस्वरूप है।
+इदं **शरीरं** कौन्तेय  
+**क्षेत्रम्** इत्य् अभिधीयते।  
+एतद् यो **वेत्ति** तं प्राहुः  
+**क्षेत्रज्ञ** इति तद्-विदः॥13.2॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/02_shrI_bhagavAnuvAc/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/02_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/02_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/02_shrI_bhagavAnuvAc.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/02_shrI_bhagavAnuvAc.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.3" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/03_xetrajna~n_chApi.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.3 …{Loading}…</h2></summary>
+
+**क्षेत्रज्ञं** चापि **मां विद्धि**  
+सर्व-क्षेत्रेषु भारत।  
+**क्षेत्र-क्षेत्र-ज्ञयोर् ज्ञानं**  
+यत् तज् **ज्ञानं मतं** मम॥13.3॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/03_xetrajna~n_chApi/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/03_xetrajna~n_chApi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/03_xetrajna~n_chApi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/03_xetrajna~n_chApi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/03_xetrajna~n_chApi.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.4" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/04_tatxetraM_yachcha.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.4 …{Loading}…</h2></summary>
+
+तत् क्षेत्रं यच् च यादृक् च  
+यद्-विकारि, यतश् च यत्।  
+स च यो यत्-प्रभावश् च  
+तत्-समासेन मे **श्रृणु**॥13.4॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/04_tatxetraM_yachcha/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/04_tatxetraM_yachcha.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/04_tatxetraM_yachcha.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/04_tatxetraM_yachcha.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/04_tatxetraM_yachcha.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.5" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/05_RShibhirbahudhA_g.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.5 …{Loading}…</h2></summary>
+
+ऋषिभिर् **बहुधा गीतं**  
+छन्दोभिर् विविधैः पृथक्।  
+ब्रह्म-सूत्र-पदैश् चैव  
+हेतुमद्भिर् विनिश्चितैः॥13.5॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/05_RShibhirbahudhA_g/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/05_RShibhirbahudhA_g.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/05_RShibhirbahudhA_g.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/05_RShibhirbahudhA_g.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/05_RShibhirbahudhA_g.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.6" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/06_mahAbhUtAnyahankA.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.6 …{Loading}…</h2></summary>
+
+**महा-भूतान्य् अहङ्कारो**  
+**बुद्धिर् अ-व्यक्तम्**+++(=प्रकृतिः)+++ एव च।  
++++(५ज्ञान+५कर्म+)+++इन्द्रियाणि दशैकं +++(मनः)+++ च  
+पञ्च चेन्द्रिय-गोचराः …॥13.6॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/06_mahAbhUtAnyahankA/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/06_mahAbhUtAnyahankA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/06_mahAbhUtAnyahankA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/06_mahAbhUtAnyahankA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/06_mahAbhUtAnyahankA.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.7" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/07_ichChA_dveShaH.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.7 …{Loading}…</h2></summary>
+
+इच्छा द्वेषः सुखं दुःखं  
+सङ्घातश्+++(=स्थूल-देह-स्थितिः)+++ चेतना धृतिः +++(इति विकाराः)+++।  
+एतत् **क्षेत्रं** समासेन  
+**सविकारम्** उदाहृतम्॥13.7॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/07_ichChA_dveShaH/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/07_ichChA_dveShaH.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/07_ichChA_dveShaH.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/07_ichChA_dveShaH.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/07_ichChA_dveShaH.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.8" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/08_amAnitvamadambhit.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.8 …{Loading}…</h2></summary>
+
++++(मिथ्या-ज्ञान-कारित्वाद् उत्कृष्टेष्व्, अन्यथाप्य् आत्मस्तुत्या)+++  
+**अमानित्वम्, अदम्भित्वम्**  
++++(धर्मातिरिक्तेष्व्)+++ **अहिंसा**, क्षान्तिर्, **आर्जवम्**।  
+**आचार्योपासनं शौचं**  
+स्थैर्यम्, आत्म-विनिग्रहः  
++++(इत्यादि सर्वं धर्माविरोधेन)+++  
+…॥13.8॥+++(5)+++
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/08_amAnitvamadambhit/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/08_amAnitvamadambhit.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/08_amAnitvamadambhit.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/08_amAnitvamadambhit.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/08_amAnitvamadambhit.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.9" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/09_indriyArtheShu.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.9 …{Loading}…</h2></summary>
+
+इन्द्रियार्थेषु **वैराग्यम्**  
+**अनहङ्कार** एव च।  
+जन्म-मृत्यु-जरा-व्याधि-  
+**दुःख-दोषानुदर्शनम्** …॥13.9॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/09_indriyArtheShu/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/09_indriyArtheShu.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/09_indriyArtheShu.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/09_indriyArtheShu.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/09_indriyArtheShu.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.10" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/10_asakitaranabhiShv.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.10 …{Loading}…</h2></summary>
+
+**असक्तिर् अनभिष्वङ्गः**+++(=अनाश्लेषः)+++  
+पुत्र-दार-गृहादिषु।  
+नित्यं च **समचित्तत्वम्**  
+इष्टानिष्टोपपत्तिषु॥13.10॥+++(5)+++
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/10_asakitaranabhiShv/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/10_asakitaranabhiShv.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/10_asakitaranabhiShv.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/10_asakitaranabhiShv.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/10_asakitaranabhiShv.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.11" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/11_mayi_chAnanyayoge.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.11 …{Loading}…</h2></summary>
+
+**मयि** चानन्य-योगेन  
+**भक्तिर्** अव्यभिचारिणी।  
+विविक्त-देश-सेवित्वम्  
+**अरतिर् जन-संसदि**॥13.11॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/11_mayi_chAnanyayoge/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/11_mayi_chAnanyayoge.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/11_mayi_chAnanyayoge.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/11_mayi_chAnanyayoge.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/11_mayi_chAnanyayoge.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.12" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/12_adhyAtmajnAnanity.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.12 …{Loading}…</h2></summary>
+
+अध्यात्म-ज्ञान-नित्यत्वं  
+**तत्त्व-ज्ञानार्थ-दर्शनम्**।  
+एतज् **ज्ञानम्** इति **प्रोक्तम्**  
+**अज्ञानं** यद् अतो **ऽन्यथा**॥13.12॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/12_adhyAtmajnAnanity/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/12_adhyAtmajnAnanity.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/12_adhyAtmajnAnanity.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/12_adhyAtmajnAnanity.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/12_adhyAtmajnAnanity.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.13" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/13_jneyaM.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.13 …{Loading}…</h2></summary>
+
+**ज्ञेयं** यत् तत् प्रवक्ष्यामि  
+यज्-ज्ञात्वा ऽमृतम् अश्नुते।  
+अनादि मत्-परं **ब्रह्म**  
++++(कारणावस्थया→)+++ न सत् तन् +++(कार्यावस्थया)+++ नासद् उच्यते +++(यथा यावनाः - hyperessential, beyond being.)+++॥13.13॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/13_jneyaM/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/13_jneyaM.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/13_jneyaM.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/13_jneyaM.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/13_jneyaM.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.14" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/14_sarvataH_pANipAda.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.14 …{Loading}…</h2></summary>
+
+**सर्वतः पाणि-पादं** तत्  
+सर्वतो ऽक्षि-शिरो-मुखम्।  
+सर्वतः श्रुतिमल्, लोके  
+**सर्वम् आवृत्य तिष्ठति**॥13.14॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/14_sarvataH_pANipAda/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/14_sarvataH_pANipAda.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/14_sarvataH_pANipAda.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/14_sarvataH_pANipAda.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/14_sarvataH_pANipAda.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.15" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/15_sarvendriyaguNAbh.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.15 …{Loading}…</h2></summary>
+
++++(शब्दरूपादिभिस्)+++ सर्वेन्द्रिय-गुणाभासं  
++++(इन्द्रियानपेक्षितत्वात्)+++ सर्वेन्द्रिय-विवर्जितम्।  
+असक्तं सर्व-भृच् चैव  
++++(सत्त्वादिराहित्यान्)+++ **निर्गुणं गुण-भोक्तृ** च॥13.15॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/15_sarvendriyaguNAbh/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/15_sarvendriyaguNAbh.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/15_sarvendriyaguNAbh.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/15_sarvendriyaguNAbh.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/15_sarvendriyaguNAbh.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.16" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/16_bahirantashcha_bh.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.16 …{Loading}…</h2></summary>
+
+बहिर् अन्तश् च भूतानाम्  
+**अचरं चरम्** एव च।  
+सूक्ष्मत्वात् तद् **अविज्ञेयं**,  
+**दूरस्थं चान्तिके** च तत्॥13.16॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/16_bahirantashcha_bh/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/16_bahirantashcha_bh.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/16_bahirantashcha_bh.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/16_bahirantashcha_bh.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/16_bahirantashcha_bh.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.17" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/17_avibhakta~n_cha.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.17 …{Loading}…</h2></summary>
+
+**अविभक्तं** च भूतेषु  
+**विभक्तम् इव** च स्थितम्।  
+भूत-भर्तृ च तज् ज्ञेयं  
+ग्रसिष्णु प्रभविष्णु च॥13.17॥
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/17_avibhakta~n_cha/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/17_avibhakta~n_cha.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/17_avibhakta~n_cha.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/17_avibhakta~n_cha.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/17_avibhakta~n_cha.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.18" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/18_jyotiShAmapi.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.18 …{Loading}…</h2></summary>
+
+ज्योतिषाम् अपि तज् ज्योतिस्,  
+तमसः परम् उच्यते।  
+ज्ञानं, ज्ञेयं, ज्ञान-गम्यं,  
+**हृदि सर्वस्य विष्ठितम्**॥13.18॥+++(4)+++
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/18_jyotiShAmapi/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/18_jyotiShAmapi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/18_jyotiShAmapi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/18_jyotiShAmapi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/18_jyotiShAmapi.md"></div>
+</details>
+
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.19" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/19_iti_xetram.md">
+
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.19 …{Loading}…</h2></summary>
+
+इति **क्षेत्रं तथा ज्ञानं**  
+**ज्ञेयं चोक्तं** समासतः।  
+मद्-भक्त एतद् विज्ञाय  
+मद्-भावायोपपद्यते॥13.19॥+++(5)+++
+
+</details>
+
+</div>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/19_iti_xetram/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/19_iti_xetram.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/19_iti_xetram.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/19_iti_xetram.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/19_iti_xetram.md"></div>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः - 13.20</summary>
+
+प्रकृतिं पुरुषं चैव विद्धयनादी उभावपि।  
+विकारांश्च गुणांश्चैव विद्धि प्रकृतिसम्भवान् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/20_prakRtim_puruSham/)
 
-"The Holy One said, 'This body, O son of Kunti, is called Kshetra. Him who knoweth it, the learned call Kshetrajna.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-इदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयते।  
-एतद् यो वेत्ति तं प्राहुः क्षेत्रज्ञ इति तद्विदः॥१॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-_श्रीभगवान् बोले—_ हे अर्जुन! यह शरीर ‘क्षेत्र’[१] इस नामसे कहा जाता है और इसको जो जानता है, उसको ‘क्षेत्रज्ञ’[२] इस नामसे उनके तत्त्वको जाननेवाले ज्ञानीजन कहते हैं॥१॥
-
-[१]:इसी अध्यायके छठे श्लोकमें जिन इच्छा-द्वेष, सुख-दुःख आदि विकारोंका वर्णन किया गया है—उन सबका वाचक यहाँ ‘विकारान्’ पद है तथा सत्त्व, रज और तम—इन तीनों गुणोंका और इनसे उत्पन्न समस्त जड पदार्थोंका वाचक ‘गुणान्’ पद है। इन दोनोंको प्रकृतिसे उत्पन्न समझनेके लिये कहकर भगवान्‌ने यह भाव दिखलाया है कि सत्त्व, रज और तम—इन तीनों गुणोंका नाम प्रकृति नहीं है; प्रकृति अनादि है। तीनों गुण सृष्टिके आदिमें उससे उत्पन्न होते हैं (भागवत २।५।२२ तथा ११।२४।५)। इसी बातको स्पष्ट करनेके लिये भगवान्‌ने गीताके चौदहवें अध्यायके पाँचवें श्लोकमें सत्त्व, रज और तम—इस प्रकार तीनों गुणोंका नाम देकर तीनोंको प्रकृतिसम्भव बतलाया है।
-
-[२]:यहाँ ‘प्रकृति’ शब्द ईश्वरकी अनादिसिद्ध मूल प्रकृतिका वाचक है। गीताके चौदहवें अध्यायके तीसरे श्लोकमें इसीको महद्ब्रह्मके नामसे कहा गया है। सातवें अध्यायके चौथे और पाँचवें श्लोकोंमें अपरा प्रकृतिके नामसे और इसी अध्यायके पाँचवें श्लोकमें क्षेत्रके नामसे भी इसीका वर्णन है। भेद इतना ही है कि वहाँ सातवें अध्यायमें उसके कार्य—मन, बुद्धि, अहंकार और पंचमहाभूतादिके सहित प्रकृतिका वर्णन है और यहाँ केवल ‘मूल प्रकृति’ का वर्णन है।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-No Bhashya ॥१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत।  
-क्षेत्र-क्षेत्र-ज्ञयोर् ज्ञानं यत् तज्ज्ञानं मतं मम ॥ २ ॥
-
-[२_२]:‘ब्रह्मसूत्रपदैः’ पद ‘वेदान्तदर्शन’ के जो ‘अथातो ब्रह्मजिज्ञासा’ आदि सूत्ररूप पद हैं, उन्हींका वाचक प्रतीत होता है; क्योंकि उपर्युक्त सब लक्षण उनमें ठीक-ठीक मिलते हैं। यहाँ इस कथनका यह भाव है कि श्रुति-स्मृति आदिमें वर्णित जो क्षेत्र और क्षेत्रज्ञका तत्त्व ब्रह्मसूत्रके पदोंद्वारा युक्तिपूर्वक समझाया गया है, उसका निचोड़ भी भगवान् यहाँ संक्षेपमें कह रहे हैं।
-
-[७]:जिन पदार्थोंके समुदायका नाम ‘क्षेत्र’ है, उनमेंसे कौन पदार्थ किससे उत्पन्न हुआ—यह बतलानेका संकेत ‘यतः च यत्’ पदोंसे किया है और उसका वर्णन उन्नीसवें श्लोकके उत्तरार्द्धमें तथा बीसवेंके पूर्वार्द्धमें किया गया है।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Know me, O Bharata, to be Kshetras. The knowledge of Kshetra and Kshetrajna I regard to be (true) knowledge. What that Kshetra (is), and what (it is) like, and what changes it undergoes, and whence (it comes), what is he (viz., Kshetrajna), and what his powers are, hear from me in brief. All this hath in many ways been sung separately, by Rishis in various verses, in well-settled texts fraught with reason and giving indications of Brahman.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत।  
-क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत् तज्ज्ञानं मतं मम ॥ २ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! तू सब क्षेत्रोंमें क्षेत्रज्ञ अर्थात् जीवात्मा भी भी मुझे ही जान[३] और क्षेत्र-क्षेत्रज्ञका अर्थात् विकार-सहित प्रकृतिका और पुरुषका जो तत्त्वसे जानना है, वह ज्ञान है—ऐसा मेरा मत है॥२॥  
-सम्बन्ध—क्षेत्र और क्षेत्रज्ञका पूर्ण ज्ञान हो जानेपर संसारभ्रमका नाश हो जाता है और परमात्माकी प्राप्ति होती है, अतएव ‘क्षेत्र’ और ‘क्षेत्रज्ञ’ के स्वरूप आदिको भलीभाँति विभागपूर्वक समझानेके लिये भगवान् कहते हैं—
-
-[३]:आकाश जिस प्रकार वायु, अग्नि, जल और पृथ्वीका कारण होनेसे उनको व्याप्त किये हुए स्थित है, उसी प्रकार वह ज्ञेयस्वरूप परमात्मा भी इस चराचर जीवसमूहसहित समस्त जगत्‌का कारण होनेसे सबको व्याप्त किये हुए स्थित है, अतः सब कुछ उसीसे परिपूर्ण है।
-
-[३]:जीवका जीवत्व अर्थात् प्रकृतिके साथ उसका सम्बन्ध किसी हेतुसे होनेवाला—आगन्तुक नहीं है, यह अनादिसिद्ध है और इसी प्रकार ईश्वरकी शक्ति यह प्रकृति भी अनादिसिद्ध है—ऐसा समझना चाहिये।
-</details>
-
-[१_२]:‘विविधैः’ विशेषणके सहित ‘छन्दोभिः’ पद ऋक्, यजुः, साम और अथर्व—इन चारों वेदोंके ‘संहिता’ और ‘ब्राह्मण’ दोनों ही भागोंका वाचक है; समस्त उपनिषद् और भिन्न-भिन्न शाखाओंको भी इन्हींके अन्तर्गत समझ लेना चाहिये।
-
-[३]:इससे ‘आत्मा’ और ‘परमात्मा’ की एकताका प्रतिपादन किया गया है। आत्मा और परमात्मामें वस्तुतः कुछ भी भेद नहीं है, प्रकृतिके संगसे भेद-सा प्रतीत होता है; इसीलिये गीताके दूसरे अध्यायके चौबीसवें और पचीसवें श्लोकोंमें आत्माके स्वरूपका वर्णन करते हुए जिन शब्दोंका प्रयोग किया है, बारहवें अध्यायके तीसरे श्लोकमें निर्गुण-निराकार परमात्माके लक्षणोंका वर्णन करते समय भी प्रायः उन्हींके भावोंके द्योतक शब्दोंका प्रयोग किया गया है।
-
-[४]:‘यत्’ पदसे भगवान्‌ने क्षेत्रका स्वरूप बतलानेका संकेत किया है और उसे पाँचवें श्लोकमें बतलाया है।
-
-[६]:‘यद्विकारि’ पदसे क्षेत्रके विकारोंका वर्णन करनेका संकेत किया है और उनका वर्णन छठे श्लोकमें किया है।
-
-<details><summary>Misc Detail</summary>
-
-_तत् क्षेत्रं यच्च_ ४_ यादृक्_ ५_ च यद्विकारि_ ६_ यतश्च यत्_ ७_।_  
-_स_ ८_ च यो यत्प्रभावश्च_ ९_ तत् समासेन मे शृणु॥३॥_
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वह क्षेत्र जो और जैसा है तथा जिन विकारोंवाला है और जिस कारणसे जो हुआ है तथा वह क्षेत्रज्ञ भी जो और जिस प्रभाववाला है—वह सब संक्षेपमें मुझसे सुन॥३॥  
-सम्बन्ध—तीसरे श्लोकमें ‘क्षेत्र’ और ‘क्षेत्रज्ञ’ के जिस तत्त्वको संक्षेपमें सुननेके लिये भगवान्‌ने अर्जुनसे कहा है—अब उसके विषयमें ऋषि, वेद और ब्रह्म-सूत्रकी उक्तिका प्रमाण देकर भगवान् ऋषि, वेद और ब्रह्मसूत्रको आदर देते हैं—
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः_ १_ पृथक्।_  
-_ब्रह्मसूत्रपदैश्चैव_ २_ हेतुमद्भिर्विनिश्चितैः ॥ ४ ॥_
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-यह क्षेत्र और क्षेत्रज्ञका तत्त्व ऋषियोंद्वारा[३] बहुत प्रकारसे कहा गया है और विविध वेदमन्त्रोंद्वारा भी विभागपूर्वक कहा गया है तथा भलीभाँति निश्चय किये हुए युक्तियुक्त ब्रह्मसूत्रके पदोंद्वारा भी कहा गया है॥
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_महाभूतान्यहंकारो_ ४_ बुद्धिरव्यक्तमेव च ।_  
-_इन्द्रियाणिद शैकं च पञ्च चेन्द्रियगोचराः ॥ ५ ॥_ ५
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-पाँच महाभूत, अहंकार[६], बुद्धि[७] और मूल प्रकृति[१_२] भी; तथा दस इन्द्रियाँ[२_२], एक मन[३] और पाँच इन्द्रियोंके विषय[४] अर्थात् शब्द, स्पर्श, रूप, रस और गन्ध—॥५॥
-
-[३]:यहाँ ‘तमसः’ पद अन्धकार और अज्ञान अर्थात् मायाका वाचक है और वह परमात्मा स्वयंज्योति तथा ज्ञानस्वरूप है; अन्धकार और अज्ञान उसके निकट नहीं रह सकते, इसलिये उसे मायासे अत्यन्त परे—इनसे सर्वथा रहित—बतलाया गया है।
-
-[४]:स्थूल भूतोंके और शब्दादि विषयोंके कारणरूप जो पंचतन्मात्राएँ यानी सूक्ष्मपंचमहाभूत हैं—गीताके सातवें अध्यायके चौथे श्लोकमें जिनका ‘भूमिः’, ‘आपः’, ‘अनलः’, ‘वायुः’ और ‘खम्’ के नामसे वर्णन हुआ है—उन्हीं पाँचोंका वाचक यहाँ ‘महाभूतानि’ पद है।
-
-[६]:श्रुतिमें भी कहा है—‘तदेजति तन्नैजति तद् दूरे तद्वन्तिके। तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः॥’ (ईशोपनिषद् ५) अर्थात् वह चलता है और नहीं भी चलता है, वह दूर भी है और समीप भी है, वह इस सम्पूर्ण जगत्‌के भीतर भी है और इन सबके बाहर भी है।
-
-[७]:वह परमात्मा चराचर भूतोंके बाहर और भीतर भी है, इससे कोई यह बात न समझ ले कि चराचर भूत उससे भिन्न होंगे। इसीको स्पष्ट करनेके लिये कहते हैं कि चराचर भूत भी वही है। अर्थात् जैसे बरफके बाहर-भीतर भी जल है और स्वयं बरफ भी वस्तुतः जल ही है—जलसे भिन्न कोई दूसरा पदार्थ नहीं है, उसी प्रकार यह समस्त चराचर जगत् उस परमात्माका ही स्वरूप है, उससे भिन्न नहीं है।
-
-[४]:आकाश, वायु, अग्नि, जल और पृथ्वी—ये पाँचों सूक्ष्म महाभूत तथा शब्द, स्पर्श, रूप, रस और गन्ध—ये पाँचों इन्द्रियोंके विषय; इन दसोंका वाचक यहाँ ‘कार्य’ शब्द है। बुद्धि, अहंकार और मन—ये तीनों अन्तःकरण; श्रोत्र, त्वचा, नेत्र, रसना और घ्राण—ये पाँचों ज्ञानेन्द्रियाँ एवं वाक्, हस्त, पाद, उपस्थ और गुदा—ये पाँचों कर्मेन्द्रियाँ; इन तेरहका वाचक यहाँ ‘करण’ शब्द है। ये तेईस तत्त्व प्रकृतिसे ही उत्पन्न होते हैं, प्रकृति ही इनका उपादान कारण है; क्योंकि प्रकृतिसे महत्तत्त्व, महत्तत्त्वसे अहंकार, अहंकारसे पाँच सूक्ष्म महाभूत, मन और दस इन्द्रिय तथा पाँच सूक्ष्म महाभूतोंसे पाँचों इन्द्रियोंके शब्दादि पाँचों स्थूल विषयोंकी उत्पत्ति मानी जाती है। सांख्यकारिकामें भी कहा है—
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत।  
-क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम ॥२॥  
-तत्क्षेत्रं यच्च यादृक्च यद्विकारि यतश्च यत्।  
-स च यो यत्प्रभावश्च तत्समासेन मे शृणु ॥३॥  
-ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः पृथक्।  
-ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः ॥४॥  
-महाभूतान्यहङ्कारो बुद्धिरव्यक्तमेव च।  
-इन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः ॥५॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-तमेवंलक्षणमुपाधितो निष्कृष्टं क्षेत्रज्ञं चात्क्षेत्रमपि मां परमेश्वरमेवोभयरूपेण सन्तं विद्धि। “तत्त्वमस्यहं ब्रह्मास्मि” “ब्रह्मैवेदं सर्वं सर्वं खल्विदं ब्रह्म” इति शास्त्रात्। यस्मादुभयात्माहं तस्मात्क्षेत्रक्षेत्रज्ञयोर्यज्ज्ञानं क्षेत्रस्य बाध्यत्वेन क्षेत्रज्ञस्य सर्वबाधावधिभूतत्वेन च यज्ज्ञानमापरोक्ष्येण तत्त्वनिश्चयस्तदेव ज्ञानं मम मद्विषयं सम्यग्ज्ञानम् एतयोरेव ज्ञानं ब्रह्मज्ञानमिति मतं निश्चितं ब्रह्मविद्भिः “नेह नानास्ति किञ्चन” इति क्षेत्रस्य बाधात् “नान्योतोऽस्ति द्रष्टा” इति क्षेत्रज्ञादन्यस्य द्रष्टुर्निषेधाच्च। यद्यपि सर्वस्य ब्रह्माभिन्नत्वाद्यत्किञ्चिदपि ज्ञानं तत्सर्वं ब्रह्मविषयमेव भवति। तथापि रज्जुं सर्पात्मना पश्यतो न तु रज्जुविषयं सर्पविषयं वा सम्यग्ज्ञानमस्ति। नापि तस्य ज्ञानस्य रज्जुव्यतिरेकेण विषयान्तरं वास्तवमस्ति। किन्तु यदा सर्पबाधेन रज्जुतत्त्वमधिगच्छति तदैव सर्पं मिथ्यायमिति सम्यग्जानाति रज्जुं च। तद्वदिहाप्युभयविदेव सम्यग्ज्ञानीत्यर्थः। नह्यन्यतरस्य तत्त्वे ज्ञाते कृतकृत्यतास्ति। न हि साङ्ख्यो निर्विशेषात्मविदपि प्रपञ्चमबाधमानः शून्यवादी वा प्रपञ्चं तुच्छत्वेन पश्यन्नधिष्ठानं ब्रह्म नास्तीति ब्रुवाणः कृतकृत्यो भवतीति वक्तुं युक्तम्। अतो द्वयोरपि तत्त्वं बोध्यमेव ॥२॥
-
-क्षेत्रक्षेत्रज्ञपदे विवरीतुमारभते -- तदिति। यच्चेदं क्षेत्रं निर्दिष्टं तत् यादृक् यादृशं स्वकीयैर्धर्मैरस्ति। यद्विकारि ये च तस्य विकाराः यतश्च यत् यस्माद्विकाराद्यज्जायत इति प्राञ्चः। तत्पूर्वोक्तं क्षेत्रं यच्च यत्स्वरूपं यादृक् यत्प्रकारकं यद्विकारि ये च तस्य विकाराः यतश्च क्षेत्रावयवाद्यज्जायते तत् शृणु। तथा स च क्षेत्रज्ञः यो यत्स्वरूपः यत्प्रभावश्च तदपि मत्तः शृणु ॥३॥
-
-वक्ष्यमाणेऽर्थे प्रमाणमाह -- ऋषिभिरिति। ऋषिभिर्वसिष्ठाद्यैर्बहुधा गीतं योगवासिष्ठादौ प्रतिपादितम्। छन्दोभिर्वेदैर्मन्त्रैर्वा पृथक् प्रतिशाखमनेकप्रकारं गीतम्। ब्रह्मसूत्रपदैः ब्रह्मणः सूचकानि पदानि समुच्चित्य वाक्यभावमापन्नानि तैर्ब्रह्मसूचकैर्ब्राह्मणवाक्यैः। तत्त्वमसीत्याद्यैरित्यर्थः। हेतुमद्भिः “अन्नेन सोम्य शुङ्गेनापोमूलमन्विच्छ अद्भिः सोम्य शुङ्गेन तेजोमूलमन्विच्छ तेजसा सोम्य शुङ्गेन सन्मूलमन्विच्छ सन्मूलाःसोम्येमाः प्रजाः” इत्यादिना कार्यलिङ्गान्यनुमानानि ब्रह्माधिगमाय प्रदर्शयन्तो हेतवस्तद्वद्भिः। विनिश्चितैरसकृदभ्यासेन सकलशङ्कापङ्कक्षालनेन निश्चितार्थैः क्षेत्रक्षेत्रज्ञयोः स्वरूपमेतैः सर्वैर्यद्गीतं तच्छृण्विति पूर्वेण सम्बन्धः ॥४॥
-
-तच्च यच्च यादृक् च यद्विकारि चेत्येतद्व्याचष्टे -- महाभूतानीति। चकारो भिन्नक्रमो बुद्धिश्चेति बुद्धिपदादुपरि द्रष्टव्यः। यत्क्षेत्रं शरीराख्यमुक्तं तदव्यक्तमेव। “शरीरं रथमेव तु” इति श्रुतौ अव्यक्तपदेन तस्यैव ग्रहणात् । क्षेत्रस्वरूपमुक्त्वा तत्प्रकारमाह -- महाभूतान्यहङ्कारो बुद्धिश्चेति सप्तप्रकारैरङ्कुरितम्। महाभूतशब्देन पञ्चतन्मात्रा उच्यन्ते। अहङ्कारो बुद्धिरिति महत्तत्त्वमुच्यते। स्वप्ने हि एतान्येव करणानि भासन्ते तत्प्रकारक एव भूतगण इति तावत्प्रकारकमेव क्षेत्रमित्युक्तम्। यद्विकारीत्यस्योत्तरमाह -- इन्द्रियाणीति। इन्द्रियाणि दशैकं चेत्येकादश। पञ्च ज्ञानेन्द्रियाणि श्रोत्रत्वक्चक्षूरसनघ्राणानि पञ्च कर्मेन्द्रियाणि वाक्पाणिपादपायूपस्थाख्यानि मनश्चेत्येकादश। इन्द्रियाणां गोचरा विषयाः स्थूला वियदादयः पञ्च अयं षोडशको विकार एव। एतान्येव साङ्ख्यैश्चतुर्विंशतितत्त्वानि गण्यन्ते। एतावांस्त्वस्माकं विशेषः। तैः स्वतन्त्रा सत्या च प्रकृतिरुच्यते अस्माभिर्मायारूपा मिथ्या ईश्वराधीना चोच्यत इति। तथा च श्रुतिः “मायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम्” इति। तस्मात्साङ्ख्यप्रक्रियात्र भगवताश्रितेति न भ्रमितव्यम् ॥५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इच्छा द्वेषः सुखं दुःखं संघातश्चेतना धृतिः।  
-एतत् क्षेत्रं समासेन सविकारमुदाहृतम् ॥ ६ ॥
-
-[१०]:गीताके अठारहवें अध्यायके तैंतीसवें, चौंतीसवें और पैंतीसवें श्लोकोंमें जिस धारणशक्तिके सात्त्विक, राजस और तामस—तीन भेद किये गये हैं, उसीका वाचक यहाँ ‘धृति’ है। अन्तःकरणका विकार होनेसे इसकी गणना भी क्षेत्रके विकारोंमें की गयी है।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The great elements, egoism, intellect, the unmanifest (viz., Prakriti), also the ten senses, the one (manas), the five objects of sense, desire, aversion, pleasure, pain, body consciousness, courage,--all this in brief hath been declared to be Kshetra in its modified form.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-इच्छा द्वेषः सुखं दुःखं संघातश्चेतना धृतिः।  
-एतत् क्षेत्रं समासेन सविकारमुदाहृतम् ॥ ६ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-तथा इच्छा,[५] द्वेष,[६] सुख,[७_६] दुःख,[८] स्थूल देहका पिण्ड, चेतना[९] और धृति[१०]—इस प्रकार विकारोंके सहित यह क्षेत्र संक्षेपमें कहा गया[११]॥६॥  
-सम्बन्ध—इस प्रकार क्षेत्रके स्वरूप और उसके विकारोंका वर्णन करनेके बाद अब जो दूसरे श्लोकमें यह बात कही थी कि क्षेत्र और क्षेत्रज्ञका जो ज्ञान है, वही मेरे मतसे ज्ञान है—उस ज्ञानको प्राप्त करनेके साधनोंका ‘ज्ञान’ के ही नामसे पाँच श्लोकोंद्वारा वर्णन करते हैं—
-
-[५]:अभिप्राय यह है कि वह परमात्मा सब गुणोंका भोक्ता होते हुए भी अन्य जीवोंकी भाँति प्रकृतिके गुणोंसे लिप्त नहीं है। वह वास्तवमें गुणोंसे सर्वथा अतीत है, तो भी प्रकृतिके सम्बन्धसे समस्त गुणोंका भोक्ता है। यही उसकी अलौकिकता है।
-
-[६]:अभिप्राय यह है कि पूर्वोक्त अमानित्वादि ज्ञान-साधनोंके द्वारा प्राप्त तत्त्वज्ञानसे वह जाना जाता है।
-
-[८]:तत्त्वज्ञानका अर्थ है—सच्चिदानन्दघन पूर्ण ब्रह्म परमात्मा; क्योंकि तत्त्वज्ञानसे उन्हींकी प्राप्ति होती है। उन सच्चिदानन्दघन गुणातीत परमात्माका सर्वत्र समभावसे नित्य-निरन्तर अनुभव करते रहना ही उस अर्थका दर्शन करना है।
-
-[९]:मन, बुद्धि, इन्द्रिय और शरीर—इन सबमें जो ‘अहम्’ बुद्धि हो रही है—अर्थात् अज्ञानके कारण जो इन अनात्मवस्तुओंमें आत्मबुद्धि हो रही है—इस देहाभिमानका सर्वथा अभाव हो जाना ‘अनहंकार’ कहलाता है।
-
-[५]:चन्द्रमा, सूर्य, विद्युत्, तारे आदि जितनी भी बाह्य ज्योतियाँ हैं; बुद्धि, मन और इन्द्रियाँ आदि जितनी आध्यात्मिक ज्योतियाँ हैं तथा विभिन्न लोकों और वस्तुओंके अधिष्ठातृदेवतारूप जो देवज्योतियाँ हैं—उन सभीका प्रकाशक वह परमात्मा है तथा उन सबमें जितनी प्रकाशनशक्ति है, वह भी उसी परब्रह्म परमात्माका एक अंशमात्र है।
-
-[८]:इस अध्यायके पाँचवें और छठे श्लोकोंमें विकारोंसहित क्षेत्रके स्वरूपका वर्णन किया गया है, सातवेंसे ग्यारहवें श्लोकतक ज्ञानके नामसे ज्ञानके बीस साधनोंका और बारहवेंसे सत्रहवेंतक ज्ञेय अर्थात् जाननेयोग्य परमात्माके स्वरूपका वर्णन किया गया है।
-
-[९]:क्षेत्रको प्रकृतिका कार्य, जड, विकारी, अनित्य और नाशवान् समझना, ज्ञानके साधनोंको भलीभाँति धारण करना और उनके द्वारा भगवान्‌के निर्गुण, सगुणरूपको भलीभाँति समझ लेना—यही क्षेत्र, ज्ञान और ज्ञेयको जानना है तथा उस ज्ञेयस्वरूप परमात्माको प्राप्त हो जाना ही भगवान्‌के स्वरूपको प्राप्त हो जाना है।
-</details>
-
-[११]:यहाँतक विकारोंसहित क्षेत्रका संक्षेपसे वर्णन हो गया अर्थात् पाँचवें श्लोकमें क्षेत्रका स्वरूप संक्षेपमें बतला दिया गया और छठेमें उसके विकारोंका वर्णन संक्षेपमें कर दिया गया।
-
-[५]:‘यादृक्’ पदसे क्षेत्रका स्वभाव बतलानेका संकेत किया है और उसका वर्णन छब्बीसवें और सत्ताईसवें श्लोकोंमें समस्त भूतोंको उत्पत्ति-विनाशशील बतलाकर किया है।
-
-[७_६]:जिसे ‘महत्तत्त्व’ (महान्) और ‘समष्टि बुद्धि’ भी कहते हैं, जो समष्टि अन्तःकरणका एक भेद है, निश्चय ही जिसका स्वरूप है—उसको यहाँ ‘बुद्धि’ कहा गया है।
-
-[८]:‘सः’ पद ‘क्षेत्रज्ञ’ का वाचक है तथा ‘यः’ पदसे उसका स्वरूप बतलानेका संकेत किया गया है और आगे चलकर उसके प्रकृतिस्थ एवं वास्तविक दोनों स्वरूपोंका वर्णन किया गया है—जैसे उन्नीसवें श्लोकमें उसे ‘अनादि’ बीसवेंमें ‘सुख-दुःखोंका भोक्ता’ एवं इक्कीसवेंमें ‘अच्छी-बुरी योनियोंमें जन्म ग्रहण करनेवाला’ बतलाकर तो प्रकृतिस्थ पुरुषका स्वरूप बतलाया गया है और बाईसवेंमें तथा सत्ताईसवेंसे तीसवेंतक परमात्माके साथ एकता करके उसके वास्तविक स्वरूपका निरूपण किया गया है।
-
-[९]:‘यत्प्रभावः’ से क्षेत्रज्ञका प्रभाव बतलानेके लिये संकेत किया गया है और उसे इकतीसवेंसे तैंतीसवें श्लोकतक बतलाया गया है।
-
-<details><summary>Misc Detail</summary>
-
-_अमानित्वमदम्भित्वमहिंसा_ १२ १३_ क्षान्तिरार्जवम् ।_
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-यतश्च विकाराद्यज्जायत इत्युक्तं तदाह -- इच्छेति। इच्छा सुखे तत्साधने वा स्पृहारूपा चित्तवृत्तिरिदं मे भूयादिति सा काम इति राग इति चोच्यते। द्वेषो दुःखे तत्साधने चेदं मे माभूदिति स्पृहाविरोधिनी चेतोवृत्तिः। सुखदुःखे प्रसिद्धे। सङ्घातःआत्मेन्द्रियमनोयुक्तं भोक्तेत्याहुर्मनीषिणः इति श्रुतेरिन्द्रियमनश्चिदात्मनामेकलोलीभावरूपो भोक्ता। चेतना या पूर्वोक्ता बुद्धिः सैव शुद्धा सत्त्वमयत्वाद्विमलादर्शवच्चित्प्रतिबिम्बग्राहिणी तप्तायःपिण्डे वह्नित्वमिव स्वयमचेतनापि चेतनात्वं प्राप्ता यया व्याप्तः स्थूलपिण्डोऽपि चेतन एव प्रतीयते सेयं चेतना मनःसञ्ज्ञिता सैव इच्छादिरूपा परिणमते। तथा च श्रुतिः “कामः सङ्कल्पो विचिकित्सा श्रद्धाऽश्रद्धा धृतिरधृतिर्ह्रीर्धीर्भीरित्येतत्सर्वं मन एव” इति कामादीनां मनोवृत्तित्वमाह। एतत्क्षेत्रमव्यक्ताख्यं विकारं विकारेण महदादिना तद्विकारेण चेच्छादिना सहितमुदाहृतमुक्तम्। नन्विच्छादयोऽहम्प्रत्ययविषयस्यात्मनो धर्मा इति काणादा वदन्ति। सत्यमेव वदन्ति ते परन्तु सोऽस्माकं मुख्य आत्मैव न भवति । तस्य शुद्धायां चित्यभेदेनाध्यस्तत्वादिति प्रागेवोक्तम्। अतः क्षेत्रान्तर्गतस्याहमर्थस्य दृश्यस्य तादृशा एव दृश्या इच्छादयो धर्माः सन्तु न नः किञ्चिच्छिन्नम्। आत्मनोऽसङ्गत्वमहङ्कारस्यानृतत्वं चानुभवसिद्धं श्रुती अप्यनुवदतः “असङ्गो ह्ययं पुरुषः” इति “अमृतेन हि प्रत्यूढाः” इति ॥६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-आचार्योपासनं शौचं स्थैर्यम् आत्म-विनिग्रहः ॥ ७ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-आचार्योपासनं शौचं स्थैर्यमात्मविनिग्रहः ॥ ७ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-श्रेष्ठताके अभिमानका अभाव, दम्भाचरणका अभाव, किसी भी प्राणीको किसी प्रकार भी न सताना[१], क्षमाभाव[२], मन-वाणी आदिकी सरलता[३_७], श्रद्धा-भक्तिसहित गुरुकी सेवा[४], बाहर-भीतरकी शुद्धि[५], अन्तःकरणकी स्थिरता[६_७] और मन-इन्द्रियों-सहित शरीरका निग्रह[७]॥७॥
-
-[२]:अहंकारके अभावकी बात पूर्वश्लोकके ‘अनहंकारः’ पदमें स्पष्टतः आ चुकी है, इसीलिये यहाँ ‘अनभिष्वङ्ग’ का अर्थ ‘ममताका अभाव’ किया गया है।
-
-[४]:यहाँ ‘परम्’ विशेषणके सहित ‘ब्रह्म’ पदका प्रयोग, वह ज्ञेय तत्त्व ही निर्गुण, निराकार, सच्चिदानन्दघन परब्रह्म परमात्मा है, यह बतलानेके उद्देश्यसे किया गया है। ‘ब्रह्म’ पद वेद, ब्रह्मा और प्रकृतिका भी वाचक हो सकता है; अतएव ज्ञेयतत्त्वका स्वरूप उनसे विलक्षण है, यह बतलानेके लिये ‘ब्रह्म’ पदके साथ ‘परम्’ विशेषण दिया गया है।
-
-[७]:वह परमात्मा सब जगह समानभावसे परिपूर्ण होते हुए भी, हृदयमें उसकी विशेष अभिव्यक्ति है। जैसे सूर्यका प्रकाश सब जगह समानरूपसे विस्तृत रहनेपर भी दर्पण आदिमें उसके प्रतिबिम्बकी विशेष अभिव्यक्ति होती है एवं सूर्यमुखी शीशेमें उसका तेज प्रत्यक्ष प्रकट होकर अग्नि उत्पन्न कर देता है, अन्य पदार्थोंमें उस प्रकारकी अभिव्यक्ति नहीं होती, उसी प्रकार हृदय उस परमात्माकी उपलब्धिका स्थान है। ज्ञानीके हृदयमें तो वह प्रत्यक्ष ही प्रकट है। यही बात समझानेके लिये उसको सबके हृदयमें विशेषरूपसे स्थित बतलाया गया है।
-</details>
-
-[३_७]:मन्त्रोंके द्रष्टा एवं शास्त्र और स्मृतियोंके रचयिता ऋषिगणोंने ‘क्षेत्र’ और ‘क्षेत्रज्ञ’ के स्वरूपको और उनसे सम्बन्ध रखनेवाली सभी बातोंको अपने-अपने ग्रन्थोंमें और पुराण-इतिहासोंमें बहुत प्रकारसे वर्णन करके विस्तारपूर्वक समझाया है; उन्हींका सार यहाँ बहुत थोड़े शब्दोंमें भगवान् कहते हैं।
-
-[६_७]:यह समष्टि अन्तःकरणका एक भेद है। अहंकार ही पंचतन्मात्राओं, मन और समस्त इन्द्रियोंका कारण है तथा महत्तत्त्वका कार्य है; इसीको ‘अहंभाव’ भी कहते हैं। यहाँ ‘अहंकार’ शब्द उसीका वाचक है।
-
-<details><summary>Misc Detail</summary>
-
-_इन्द्रियार्थेषु वैराग्यमनहंकार_ ८ ९_ एव च।_
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अमानित्वमदम्भित्वमहिंसा क्षान्तिरार्जवम्।  
-आचार्योपासनं शौचं स्थैर्यमात्मविनिग्रहः ॥७॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-इदानीं ज्ञानसाधनानि विधत्ते -- अमानित्वमिति। अमानित्वादयोऽपि चेतोवृत्तिविशेषा दृश्यत्वाच्च तत्क्षेत्रविकारा एव सन्तः सत्त्वगुणकार्यत्वात् ज्ञानस्य साधनभूता अप्युपचाराज्ज्ञानपदवाच्या भवन्ति। ‘एतज्ज्ञानमिति प्रोक्तम्’ इत्युपसंहारात्। तत्र विद्यमानैरविद्यमानैर्वा गुणैरात्मनः श्लाघित्वं मानित्वम्। लाभपूजाख्यात्यर्थं स्वधर्मस्य प्रकटीकरणं दम्भित्वम्। कायवाङ्मनोभिः प्राणिनां पीडनं हिंसा। तेषां वर्जनममानित्वमदम्भित्वमहिंसा च। परेणापकृतेऽपि चित्तस्य निर्विकारत्वं क्षान्तिः। आर्जवमकौटिल्यम्। आचार्योपासनं स्पष्टम्। शौचं मृज्जलाभ्यां बाह्यं भावशुद्धिरान्तरम्। स्थैर्यं मोक्षसाधने प्रवृत्तस्य विघ्नसद्भावेऽपि तदगणनम्। आत्मविनिग्रहो देहेन्द्रियादिप्रचारसङ्कोचः ॥७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-जन्म-मृत्यु–जरा-व्याधि-दुःख-दोषानुदर्शनम् ॥ ८ ॥
-
-[१०_८]:जन्मका कष्ट सहज नहीं है; पहले तो असहाय जीवको माताके गर्भमें लंबे समयतक भाँति-भाँतिके क्लेश होते हैं, फिर जन्मके समय योनिद्वारसे निकलनेमें असह्य यन्त्रणा भोगनी पड़ती है। नाना प्रकारकी योनियोंमें बार-बार जन्म ग्रहण करनेमें ये जन्म-दुःख होते हैं। मृत्युकालमें भी महान् कष्ट होता है। जिस शरीर और घरमें आजीवन ममता रही, उसे बलात् छोड़कर जाना पड़ता है। मरणसमयके निराश नेत्रोंको और शारीरिक पीड़ाको देखकर उस समयकी यन्त्रणाका बहुत कुछ अनुमान लगाया जा सकता है। बुढ़ापेकी यन्त्रणा भी कम नहीं होती; इन्द्रियाँ शिथिल और शक्तिहीन हो जाती हैं, शरीर जर्जर हो जाता है, मनमें नित्य लालसाकी तरंगें उछलती रहती हैं, असहाय अवस्था हो जाती है। ऐसी अवस्थामें जो कष्ट होता है, वह बड़ा ही भयानक होता है। इसी प्रकार बीमारीकी पीड़ा भी बड़ी दुःखदायिनी होती है। शरीर क्षीण हो गया, नाना प्रकारके असह्य कष्ट हो रहे हैं, दूसरोंकी अधीनता है। निरुपाय स्थिति है। यही सब जन्म, मृत्यु, जरा और व्याधिके दुःख हैं। इन दुःखोंको बार-बार स्मरण करना और इनपर विचार करना ही इनमें दुःखोंको देखना है।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम् ॥ ८ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इस लोक और परलोकके सम्पूर्ण भोगोंमें आसक्तिका अभाव और अहंकारका भी अभाव, जन्म, मृत्यु, जरा और रोग आदिमें दुःख और दोषोंका बार-बार विचार करना[१०_८]॥
-</details>
-
-<details><summary>सूचना (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-चार अवस्था
-</details>
-
-<details><summary>Misc Detail</summary>
-
-जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम् ॥ (गीता १३।८)  
-_असक्तिरनभिष्वङ्गः_ १ २_ पुत्रदारगृहादिषु ।_  
-_नित्यं च समचित्तत्वमिष्टानिष्टोपपत्तिषु_ ३_ ॥ ९ ॥_
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-पुत्र, स्त्री, घर और धन आदिमें आसक्तिका अभाव, ममताका न होना तथा प्रिय और अप्रियकी प्राप्तिमें सदा ही चित्तका सम रहना॥९॥
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-इन्द्रियार्थेषु वैराग्यमनहङ्कार एव च।  
-जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम् ॥८॥  
-असक्तिरनभिष्वङ्गः पुत्रदारगृहादिषु।  
-नित्यं च समचित्तत्वमिष्टानिष्टोपपत्तिषु ॥९॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-इन्द्रियार्थेषु दृष्टेषु आनुश्रविकेषु वा शब्दादिषु वैराग्यं रागाभावः। अनहङ्कारो दर्पराहित्यम्। अयोगव्यवच्छेदार्थ एवकारः। समुच्चयार्थश्चकारः। जन्मादिषु जायमानं दुःखं परस्य व्यथादोषाश्च दैन्यादयस्तेषामनुदर्शनम् ॥८॥
-
-असक्तिरिति। सक्तिः पुत्रादौ ममतामात्रम्। अभिष्वङ्गस्तेन सह तादात्म्याभिमानोऽयमेवाहमिति च। पुत्रादेः सुखेऽहमेव सुखी तस्य दुःखेऽहमेव दुःखीति सङ्गाभिष्वङ्गौ तद्वर्जनमित्यर्थः। समचित्तत्वं हर्षविषादराहित्यम्। कुत्र इष्टानिष्टोपपत्तिषु इष्टप्राप्तौ हर्षाभावोऽनिष्टप्राप्तौ विषादाभावः ॥९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-मयि चानन्ययोगेन भक्तिरव्यभिचारिणी ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-मयि चानन्ययोगेन भक्तिरव्यभिचारिणी ।
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_विविक्तदेशसेवित्वमरतिर्जनसंसदि_ ४ ५_ ॥ १० ॥_
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-मुझ परमेश्वरमें अनन्य योगके द्वारा अव्यभिचारिणी भक्ति[६_१०] तथा एकान्त और शुद्ध देशमें रहनेका स्वभाव और विषयासक्त मनुष्योंके समुदायमें प्रेमका न होना॥१०॥
-</details>
-
-[६_१०]:जिन पदार्थोंको मनुष्य दुःखमें हेतु या सुखमें बाधक समझता है, उनमें जो विरोधबुद्धि होती है—उसका नाम ‘द्वेष’ है। इसके स्थूल रूप वैर, ईर्ष्या, घृणा और क्रोध आदि हैं।
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-मयि चानन्ययोगेन भक्तिरव्यभिचारिणी।  
-विविक्तदेशसेवित्वमरतिर्जनसंसदि ॥१०॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-मयीतिश्लोकः स्पष्टार्थः ॥१०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अध्यात्म-ज्ञान-नित्यत्वं तत्त्व-ज्ञानार्थ-दर्शनम् ।  
-एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा ॥ ११ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Absence of vanity, absence of ostentation, abstention from injury, forgiveness, uprightness, devotion to preceptor, purity, constancy, self-restraint, indifference to objects of sense, absence of egoism, perception of the misery and evil of birth, death, decrepitude and disease, freedom from attachment, absence of sympathy for son, wife, home, and the rest, and constant equanimity of heart on attainment of good and evil, unswerving devotion to me without meditation on anything else, frequenting of lonely places, distaste for concourse of men, constancy in the knowledge of the relation of the individual self to the supreme, perception of the object of the knowledge of truth,--all this is called Knowledge; all that which is contrary to this is Ignorance. That which is the object of knowledge I will (now) declare (to thee), knowing which one obtaineth immortality.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् ।  
-एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा ॥ ११ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-अध्यात्मज्ञानमें नित्य स्थिति[७_११] और तत्त्वज्ञानके अर्थरूप परमात्माको ही देखना[८_११]—यह सब ज्ञान है[१_११] और जो इससे विपरीत है, वह अज्ञान[२_११] है—ऐसा कहा है॥११॥  
-सम्बन्ध—इस प्रकार ज्ञानके साधनोंका ‘ज्ञान’ के नामसे वर्णन सुननेपर यह जिज्ञासा हो सकती है कि इन साधनोंद्वारा प्राप्त ‘ज्ञान’ से जाननेयोग्य वस्तु क्या है और उसे जान लेनेसे क्या होता है। उसका उत्तर देनेके लिये भगवान् अब जाननेके योग्य वस्तुके स्वरूपका वर्णन करनेकी प्रतिज्ञा करते हुए उसके जाननेका फल ‘अमरत्वकी प्राप्ति’ बतलाकर छः श्लोकोंमें जाननेके योग्य परमात्माके स्वरूपका वर्णन करते हैं—
-</details>
-
-[१_११]:यहाँ ‘अव्यक्त’ का अर्थ मूल प्रकृति समझना चाहिये, जो महत्तत्त्व आदि समस्त पदार्थोंकी कारणरूपा है, सांख्यशास्त्रमें जिसको ‘प्रधान’ कहते हैं, भगवान्‌ने गीताके चौदहवें अध्यायके तीसरे श्लोकमें जिसको ‘महद्ब्रह्म’ कहा है तथा इस अध्यायके उन्नीसवें श्लोकमें जिसको ‘प्रकृति’ नाम दिया गया है।
-
-[२_११]:वाक्, पाणि (हाथ), पाद (पैर), उपस्थ और गुदा—ये पाँच कर्मेन्द्रियाँ हैं तथा श्रोत्र, त्वचा, चक्षु, रसना और घ्राण—ये पाँच ज्ञानेन्द्रियाँ हैं। ये सब मिलकर दस इन्द्रियाँ हैं। इन सबका कारण अहंकार है।
-
-[५_११]:इसीसे मिलता-जुलता वर्णन सांख्यकारिका और योगदर्शनमें भी आता है, जैसे—
-
-[७_११]:अनुकूलकी प्राप्ति और प्रतिकूलकी निवृत्तिसे अन्तःकरणमें जो प्रसन्नताकी वृत्ति होती है, उसका नाम ‘सुख’ है।
-
-[८_११]:प्रतिकूलकी प्राप्ति और अनुकूलके विनाशसे जो अन्तःकरणमें व्याकुलता होती है, जिसे व्यथा भी कहते हैं—उसका वाचक ‘दुःख’ है।
-
-<details><summary>Misc Detail</summary>
-
-_ज्ञेयं_ ३_ यत् तत् प्रवक्ष्यामि यज्ज्ञात्वामृतमश्नुते।_  
-_अनादिमत् परं ब्रह्म_ ४_ न सत् तन्नासदुच्यते ॥ १२ ॥_
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जो जाननेयोग्य है तथा जिसको जानकर मनुष्य परमानन्दको प्राप्त होता है, उसको भलीभाँति कहूँगा। वह अनादिवाला परम ब्रह्म न सत् ही कहा जाता है, न असत् ही[५_११]॥१२॥
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम्।  
-एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा ॥११॥  
-ज्ञेयं यत्तत्प्रवक्ष्यामि यज्ज्ञात्वामृतमश्नुते।  
-अनादिमत्परं ब्रह्म न सत्तन्नासदुच्यते ॥१२॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अध्यात्मशास्त्रजे ज्ञाने निष्ठावहमध्यात्मज्ञाननित्यत्वम्। तत्त्वज्ञानस्यार्थः प्रयोजनमविद्यानिवृत्तिरानन्दावाप्तिश्च तयोर्दर्शनम्। एतदमानित्वादितत्त्वज्ञानार्थदर्शनान्तं विंशकं ज्ञानं ज्ञानसाधनमिति प्रोक्तं वेदेषु। अज्ञानं ज्ञानविरोधि इतोऽन्यथा यत्तत् मानित्वादिकमित्यर्थः। तस्मात्तत्परित्यागेनामानित्वादिकमेवोपादेयमिति भावः ॥११॥
-
-एवं क्षेत्रं व्याख्याय स च यो यत्प्रभावश्चेत्युक्तं क्षेत्रज्ञस्वरूपं तस्य मायिकं प्रभावं व्याचष्टे -- ज्ञेयमिति। एतैर्ज्ञानसाधनैर्यज्ज्ञेयं तत्प्रवक्ष्यामि। यज्ज्ञेयं ज्ञात्वा अमृतं मोक्षमश्नुते प्राप्नोति। तस्य स्वरूपं तावदाह -- अनादिमदिति। आदिमत् अव्यक्तम्तस्मादव्यक्तमुत्पन्नम् इति तदुत्पत्तिस्मरणात्। तदन्यदनादिमत्। अनादीत्येतावत्युक्ते प्रवाहनित्यत्वमव्यक्तादीनामप्यस्तीति तेषामप्यनादितायां प्राप्तायां तत्प्रतिषेधार्थमनादिमदित्युक्तम्। यद्वा आदिमच्च ततः परं चादिमत्परे कार्यकारणे ताभ्यामन्यदनादिमत्परमिति। अतएव परं निर्विशेषं न त्वपरं सविशेषम्। ब्रह्म त्रिविधपरिच्छेदशून्यम्। न सत् प्रधानपरमाण्वादिवत्सदिति नोच्यते। +++नाप्यसत् शून्यवदसदपि नोच्यते। तथा च श्रुतिः “नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत्” इति। असच्छब्दितस्य शून्यस्य सच्छब्दितस्य प्रधानस्य रजःशब्दितानां परमाणूनां परव्योमशब्दितस्य अस्मदभिमतस्याव्यक्तस्यापि सृष्टेः प्राक् निषेधं दर्शयति ॥१२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्वतःपाणिपादं तत् सर्वतो ऽक्षिशिरो-मुखम् ।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-[It is] the Supreme Brahma having no beginning, who is said to be neither existent nor non-existent;
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-सर्वतःपाणिपादं तत् सर्वतोऽक्षिशिरोमुखम् ।
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_सर्वतःश्रुतिमल्लोके सर्वमावृत्य तिष्ठति ॥ १३ ॥_ १
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वह सब ओर हाथ-पैरवाला, सब ओर नेत्र, सिर और मुखवाला तथा सब ओर कानवाला है;[२] क्योंकि वह संसारमें सबको व्याप्त करके स्थित है[३]॥१३॥
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-सर्वतःपाणिपादं तत्सर्वतोक्षिशिरोमुखम्।  
-सर्वतःश्रुतिमल्लोके सर्वमावृत्य तिष्ठति ॥१३॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवं स च य इत्येतत्क्षेत्रज्ञस्वरूपमपास्तसमस्तविशेषमुपपाद्य यत्प्रभाव इति प्रतिज्ञातं तस्य प्रभावं वैश्वरूप्यलक्षणमुपपादयति -- सर्वत इति। सर्वतः सर्वासु दिक्षु अन्तर्बहिश्च पाणयः पादाश्चास्य सन्तीति सर्वतःपाणिपादम्। एवं सर्वतः अक्षीणि शिरांसि मुखानि च यस्य तत्सर्वतोऽक्षिशिरोमुखम्। सर्वतःश्रुतिमत् श्रवणवत्। लोके सर्वम् आवृत्य व्याप्य तिष्ठति। यथा स्वप्नदृक् तैजसो वासनामयेनैव पाणिपादादिना स्वाप्नं प्रपञ्चमनुभवति। तस्य च जाग्रत्काले उपाधिभूतं पिण्डगतमेव पाणिपादादिकं तदेव स्थूलप्रपञ्चानुभवसंस्काराधानद्वारा वासनामयस्य प्रपञ्चस्य कारणम्। वासनामयश्च स्थूलप्रपञ्चस्य कारणमिति बीजाङ्कुरन्यायेनानयोरन्योन्यस्मिन्नन्योन्यसद्भावोऽन्योन्यकारणत्वं चास्तीति। एवं सकलप्राणिधीवासनोपरक्ताज्ञानोपाधिकं चैतन्यं सकलप्राणिधीवासनामयं समष्टिसूक्ष्मप्रपञ्चमवभासयति। अस्य चोपाधिभूतं ब्रह्माण्डगतसकलप्राणिपाणिपादादिकमेव। एवं च पूर्ववत्स्थूलसूक्ष्मयोरपि समष्टिप्रपञ्चयोरन्योन्यं बीजाङ्कुरन्यायेन कार्यकारणभावमन्योन्यस्यान्योन्यस्मिन्सद्भावं चाभिप्रेत्योक्तं भगवता भाष्यकारेण “सकलप्राणिकरणोपाधिद्वारेण ज्ञेयब्रह्मणोऽस्तित्वं प्रतिपाद्यत” इति। कार्यद्वारा करणास्तित्वसिद्धौ च कारणाभावोऽप्यपोद्यते “अनादिमत्परं ब्रह्म न सत्तन्नासदुच्यते” इति। ननु “प्रक्षालनाद्धि पङ्कस्य दूरादस्पर्शनं वरम्” इति न्यायेन व्यर्थस्तर्हि कारणोपन्यास इति चेन्न। तं विना शुद्धाधिगमायोगात्। शाखाचन्द्रन्यायेन हि सगुणं निर्गुणस्य वस्तुनो ज्ञापकम्। यथोक्तं भाष्ये “उपाधिकृतमिथ्यारूपमप्यस्तित्वाधिगमाय ज्ञेयधर्मवत्परिकल्प्योच्यते सर्वतःपाणिपादम्” इत्यादि। तथाहि सम्प्रदायविदां वचनम् “अध्यारोपापवादाभ्यां निष्प्रपञ्चं प्रपञ्च्यते” इति ॥१३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-सर्वेन्द्रिय-गुणाभासं सर्वेन्द्रिय-विवर्जितम् ।  
-असक्तं सर्वभृच्चैव निर्गुणं गुणभोक्तृ च ॥ १४ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-सर्वेन्द्रियगुणाभासं सर्वेन्द्रियविवर्जितम् ।  
-असक्तं सर्वभृच्चैव निर्गुणं गुणभोक्तृ च ॥ १४ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वह सम्पूर्ण इन्द्रियोंके विषयोंको जाननेवाला है, परंतु वास्तवमें सब इन्द्रियोंसे रहित है[४] तथा आसक्ति-रहित होनेपर भी सबका धारण-पोषण करनेवाला और निर्गुण होनेपर भी गुणोंको भोगनेवाला है[५_१४]॥१४॥
-
-[४]:अभिप्राय यह है कि तेरहवें श्लोकमें जो उसको सब जगह हाथ-पैरवाला और अन्य सब इन्द्रियोंवाला बतलाया गया है, उससे यह बात नहीं समझनी चाहिये कि वह ज्ञेय परमात्मा अन्य जीवोंकी भाँति हाथ-पैर आदि इन्द्रियोंवाला है; वह इस प्रकारकी इन्द्रियोंसे सर्वथा रहित होते हुए भी सब जगह उन-उन इन्द्रियोंके विषयोंको ग्रहण करनेमें समर्थ है। इसलिये उसको सब जगह सब इन्द्रियोंवाला और सब इन्द्रियोंसे रहित कहा गया है। श्रुतिमें भी कहा है—
-</details>
-
-[५_१४]:जिन पदार्थोंको मनुष्य सुखके हेतु और दुःखनाशक समझता है, उनको प्राप्त करनेकी जो आसक्तियुक्त कामना है—जिसके वासना, तृष्णा, आशा, लालसा और स्पृहा आदि अनेकों भेद हैं—उसीका वाचक यहाँ ‘इच्छा’ शब्द है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ननु यूपाहवनीयादिवदलौकिकमपि ब्रह्म कार्यकारणप्रपञ्चविशिष्टं चित्रमेव सर्वतःपाणिपादं तदित्यादिना शास्त्रेण कार्यशेषतया समर्थ्यते। न च वाच्यम् उपासनापरं शास्त्रं न ब्रह्मणो वैचित्र्यं प्रतिपादयितुमीष्टे इति। देवताधिकरणन्यायेन देवताविग्रहादिवत्तद्वैचित्र्यस्याप्यवान्तरतात्पर्यविषयतया सिद्धेः। न च देवताविग्रहादेर्व्यावहारिकमेव सत्त्वं न पारमार्थिकं ब्रह्मज्ञानेन तस्य बाधादिति वाच्यम्। सत्ताद्वैविध्यस्याप्रसिद्धेः। तस्मात्सर्वतःपाणिपादत्वादिकं ब्रह्मणो वास्तवमेवेति नापवादमर्हतीत्याशङ्क्याह -- सर्वेन्द्रियेति। सर्वाणि आन्तराणि बाह्यानि च इन्द्रियाणि मनोबुद्ध्यहङ्कारचित्ताख्यानि श्रोत्रादीनि चेति ग्राहकमात्रं सङ्गृहीतम्। गुणाश्च विषयाः तेन ग्राह्यमात्रं गृह्यते। समस्तग्राह्यग्राहकवदाभासते न तु ग्राह्यग्राहकस्वरूपं विचित्रम्। यथा जलसूर्योऽधस्थ इव कम्पत इवाभासते न तु वस्तुतोऽधस्थः कम्पते वा तद्वत् आत्मनो ग्राह्यग्राहकाकारत्वं मिथ्येत्यर्थः। कुत एतत्। यतः सर्वेन्द्रियविवर्जितम् इन्द्रियेति गुणानामप्युपलक्षणम्। नहि ब्रह्मणि किञ्चित् ग्राह्यं रूपादि ग्राहकं वा मन आदि वर्तते। “अशब्दमस्पर्शमरूपमव्ययं”, “अप्राणो ह्यमनाः शुभ्रः”, “यत्तदद्रेश्यमग्राह्यमचक्षुःश्रोत्रं तदपाणिपादम्” इत्यादिशास्त्रात्। तस्मान्न प्रपञ्चविशिष्टं विचित्रं ब्रह्म। कथं तर्हि सर्वं ब्रह्मेति शास्त्रमित्याशङ्क्याह -- असक्तं सर्वभृच्चैवेति। अत्र सर्वभृदिति सर्वाधारत्वोक्त्या,सर्वस्मात्पृथग्भूतमित्युक्तम्। सर्वस्य ब्रह्मणा सहाधाराधेयभावोऽपि किं घटरूपयोरिव समवायसम्बन्धेन? कुण्डबदरयोरिव संयोगसम्बन्धेन वेत्याशङ्क्य सम्बन्धं विनैव सर्वभृत्त्वं ब्रह्मण इत्याह -- असक्तमिति। ननु व्याहतमेतत् असक्तमिति सर्वभृदिति चेति। नैष दोषः। नह्यूषरभूमिर्मरीचिकोदकेन संसक्ता अथ च तदाधारभूतापि भवति तद्वदेतद्भविष्यति। नन्वेवं प्रपञ्चस्य मिथ्यात्वमापततीति। तथा च कर्मोपास्तिविधय उपरुध्येरन्। न। ब्रह्मात्मैकत्वज्ञानेन यावद्द्वैतं न बाध्यते तावत्क्रियाकारकादिसर्वव्यवहारस्य सत्यत्वोपगमात् “प्राणा वै सत्यं तेषामेष सत्यम्” इति श्रुत्यापि प्राणोपलक्षितस्य कृत्स्नस्य प्रपञ्चस्य व्यावहारिकं सत्यत्वमुक्त्वा ततोऽप्यधिकं परमार्थसत्यं ब्रह्म दर्शितम्। सत्यत्वं चाबाध्यत्वं तत्किञ्चित्कालं प्राणानामस्ति ब्रह्मणस्तु सार्वत्रिकमिति यथा भूपतीनां भूपतिरित्युक्ते ऐश्वर्याल्पत्वभूयस्त्वकृतो भेदः स्पष्ट एवमिहापि द्रष्टव्यम्। तस्माद्ब्रह्मणः सविशेषत्वं निष्कलात्मबोधात्प्रागेव नतूर्ध्वमित्यवश्यं तत्त्वज्ञानेन बाधितुं शक्यमित्यनुपाधिकं ब्रह्म न केनचित्कार्यशेषतां नेतुं शक्यम्। तदधिगमे क्रियाकारकादिद्वैतोपमर्दादुपास्योपासकोपासनाभेदस्य बाधितत्वात्। तस्माद्युक्तमुक्तमुपाधिकृतं रूपं मिथ्येति। किं च निर्गुणं गुणभोक्तृ च। ग्राह्यग्राहकसम्बन्धशून्यमपि ग्राहकेषु बुद्ध्यादिषु ग्राह्यसम्बन्धात्सुखाद्याकारेण परिणतेषु सत्सु केवलं तत्प्रकाशकत्वमात्रेण गुणभोक्तृत्वमप्यस्य चिदाभासरूपस्योपपद्यते। यथा प्रतिबिम्बरूपे रवावुपाधिकृतं चलनादिकम्। तथा च श्रुतिः “ध्यायतीव लेलायतीव” इति। बुद्धौ ध्यायन्त्यां तत्र प्रविष्टश्चिदाभासो ध्यायतीव विषयान्। बुद्धौ लेलायन्त्यां विषयप्रदेशं गच्छन्त्यां सोऽपि लेलायतीव न तु स्वतो ध्यायति लेलायति वेति प्रतिपादयति। एतेन “अपाणिपादो जवनो ग्रहीता पश्यत्यचक्षुः स शृणोत्यकर्णः” इत्यपि ब्रह्मण उपाधिगुणानुगुण्यभजनशक्तिमत्त्वेनैव व्याख्येयम्। अयमपादोऽपि पादे जववति जववान् भवतीति। अन्धो मणिमविन्ददित्यादिकं वचनजातं चात्रानुसन्धेयम्। तस्माद्युक्तमुक्तं निर्गुणं गुणभोक्तृ चेति। भाष्ये तु निर्गुणं सत्त्वादिगुणरहितमपि तेषां गुणानां सुखदुःखमोहात्मकत्वेन परिणतानां भोक्तृ च उपलब्धृ चेति व्याख्यातम् ॥१४॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-बहिरन्तश्च भूतानामचरं चरमेव च।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-बहिरन्तश्च भूतानामचरं चरमेव च।
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_सूक्ष्मत्वात्तदविज्ञेयं दूरस्थं चान्तिके च तत् ॥ १५ ॥_ ६
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वह चराचर सब भूतोंके बाहर-भीतर परिपूर्ण है और चर-अचररूप भी वही है[७] एवं वह सूक्ष्म होनेसे अविज्ञेय है[८] तथा अति समीपमें और दूरमें भी स्थित वही है[१]॥१५॥
-
-[८]:जैसे सूर्यकी किरणोंमें स्थित परमाणुरूप जल साधारण मनुष्योंके जाननेमें नहीं आता—उनके लिये वह दुर्विज्ञेय है, उसी प्रकार वह सर्वव्यापी परब्रह्म परमात्मा भी उस परमाणुरूप जलकी अपेक्षा भी अत्यन्त सूक्ष्म होनेके कारण साधारण मनुष्योंके जाननेमें नहीं आता; इसलिये वह अविज्ञेय है।
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-बहिरन्तश्च भूतानामचरं चरमेव च।  
-सूक्ष्मत्वात्तदविज्ञेयं दूरस्थं चान्तिके च तत् ॥१५॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-नन्वसक्तमसम्बद्धं चेत्कथमुपलब्धं स्यादित्याशङ्क्याह -- बहिरिति। भूतानां प्राणिनामेकादशेन्द्रियाणि स्थूलभूतानि च केवलविकारत्वेन व्यवहितत्वात् बहिरित्युच्यन्ते। महदहङ्कारपञ्चतन्मात्राव्यक्तानि प्रकृतिरूपत्वेन सन्निहितत्वादन्तरित्युच्यन्ते। चराचरमिति। उभयनिकृष्टाश्चराचरोपाध्युपलक्षिता अवधिभूताः पुरुषाश्चरमचरं चेत्यनेनोच्यन्ते। तत्र चराचरं ज्ञेयमिति सामानाधिकरण्यात्पुरुषाणां ज्ञेयब्रह्मभाव उक्तः। बहिरन्तश्च ज्ञेयमिति षोडशसु विकारेष्वष्टासु प्रकृतिषु च ज्ञेयस्य सम्बन्ध उक्तः। स च सम्बन्धो “यादृशो यक्षस्तादृशो बलिः” इतिन्यायेनाध्यस्तप्रकृतिविकृतिनिरूपितत्वेनाध्यस्त एव। एवं च पुरुषस्योपलब्धिमात्रशरीरस्य गुणैः सहाध्यासिकसम्बन्धसत्त्वात् गुणोपलब्धृत्वं युज्यते। यथा प्रकाशमात्रस्वरूपस्य रवेः प्रकाश्यसम्बन्धापेक्षं प्रकाशयितृत्वं तद्वदित्यर्थः। ननु नित्यापरोक्षः पुरुषप्रकृतिविकारसम्बद्धश्च तर्हि कुतो न सर्वैर्गृह्यत इत्याशङ्क्याह। सूक्ष्मत्वात् दुर्लक्ष्यत्वात्तज्ज्ञेयम्। अविज्ञेयं दुर्विज्ञेयम्। यथा जपाकुसुमोपहितस्य स्फटिकस्य शौक्ल्यं सन्निहितमपि रूपान्तरविक्षेपेण तिरोहितं सन्न गृह्यते एवं नित्यापरोक्षमप्यसङ्गं ब्रह्मोपाध्युपधानाद्विविक्ततया न ग्रहीतुं शक्यं किन्त्वौपाधिकधर्मोपेतमेव गृह्यते मूढैः। विद्वद्भिस्तूपाधिप्रविलापनेन सुग्रहमित्याशयः। एतदेवाह -- दूरस्थं चान्तिके च तदिति। यथा मूढो जलसूर्यं बिम्बसूर्याद्दूरस्थं मन्यते विद्वांस्तु उपाधिप्रतिहतनयनरश्मीनामुपर्युत्प्लुत्य गतानां बिम्बग्राहित्वं स्पष्टम्। बिम्बस्याधस्थत्वग्रहणं तु पूर्वप्रवृत्ताधोमुखवृत्तिसंस्कारापेक्षमिति जानन् बिम्बदेशे एव प्रतिबिम्बं पश्यति। बिम्बे एव जलस्थत्वमध्यस्यते न तु जले प्रतिबिम्ब इति, उपाधौ धर्म्यध्यासकल्पनातो विषयस्योपाधिसंसर्गमात्राध्यासकल्पने लाघवात्। एवं बिम्बभूतं ब्रह्म प्रतिबिम्बभूताज्जीवान्मूढानां विप्रकृष्टं विदुषां त्वत्यन्तं सन्निकृष्टमिति ॥१५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अविभक्तं च भूतेषु विभक्तमिव च स्थितम्।  
-भूतभर्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च ॥ १६ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-whose hands and feet are on all sides, whose eyes, heads and faces are on all sides, who dwells pervading everything in the world, who is possessed of all the qualities of the senses (though) devoid of the senses, without attachment (yet) sustaining all things, without attributes (yet) enjoying (a) all attributes, without and within all creatures, immobile and mobile, not knowable because of (his) subtlety, remote yet near, undistributed in all beings, (yet) remaining as if distributed, who is the sustainer of (all) beings, the absorber and the creator (of all); who is the light of all luminous bodies, who is said to be beyond all darkness; who is knowledge, the Object of knowledge, the End of knowledge and seated in the hearts of all.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-अविभक्तं च भूतेषु विभक्तमिव च स्थितम्।  
-भूतभर्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च ॥ १६ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वह परमात्मा विभागरहित एक रूपसे आकाशके सदृश परिपूर्ण होनेपर भी चराचर सम्पूर्ण भूतोंमें विभक्त-सा स्थित प्रतीत होता है[२] तथा वह जाननेयोग्य परमात्मा विष्णुरूपसे भूतोंको धारण-पोषण करनेवाला और रुद्ररूपसे संहार करनेवाला तथा ब्रह्मारूपसे सबको उत्पन्न करनेवाला है॥१६॥
-</details>
-
-[७_१६]:यहाँ ‘आत्मा’ से अन्तःकरण और इन्द्रियोंके सहित शरीरको समझना चाहिये। अतः इन सबको भलीभाँति अपने वशमें कर लेना ही इनका निग्रह करना है।
-
-<details><summary>Misc Detail</summary>
-
-_ज्योतिषामपि तज्ज्योतिस्तमसः_ ३_ परमुच्यते ।_  
-_ज्ञानं ज्ञेयं_ ४_ ज्ञानगम्यं हृदि सर्वस्य विष्ठितम् ॥ १७ ॥_
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-वह परब्रह्म ज्योतियोंका भी ज्योति[५_१६] एवं मायासे अत्यन्त परे कहा जाता है। वह परमात्मा बोधस्वरूप, जाननेके योग्य एवं तत्त्वज्ञानसे प्राप्त करनेयोग्य[६] है और सबके हृदयमें विशेषरूपसे स्थित है[७_१६]॥१७॥
-</details>
-
-[५_१६]:सत्यतापूर्वक शुद्ध व्यवहारसे द्रव्यकी शुद्धि होती है, उस द्रव्यसे उपार्जित अन्नसे आहारकी शुद्धि होती है। यथायोग्य शुद्ध बर्तावसे आचरणोंकी शुद्धि होती है और जल-मिट्टी आदिके द्वारा प्रक्षालनादि क्रियासे शरीरकी शुद्धि होती है। यह सब बाहरकी शुद्धि है। राग-द्वेष और छल-कपट आदि विकारोंका नाश होकर अन्तःकरणका स्वच्छ हो जाना भीतरकी शुद्धि है। दोनों ही प्रकारकी शुद्धियोंको ‘शौच’ कहा जाता है।
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अविभक्तं च भूतेषु विभक्तमिव च स्थितम्।  
-भूतभर्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च ॥१६॥  
-ज्योतिषामपि तज्ज्योतिस्तमसः परमुच्यते।  
-ज्ञानं ज्ञेयं ज्ञानगम्यं हृदि सर्वस्य विष्ठितम् ॥१७॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एतदेवोपपादयत्यर्धेन -- अविभक्तं चेति। “एक एव तु भूतात्मा भूते भूते व्यवस्थितः। एकधा बहुधा चैव दृश्यते जलचन्द्रवत्” इति श्रुतेर्भूतेषु कार्यकारणसङ्घातापन्नेषु जलपात्रेषु चन्द्रस्येव ब्रह्मणः प्रतिबिम्बा जीवास्ते चोक्तरीत्या बिम्बादनन्या इति तद्रूपेण भूतेष्वविभक्तं च विभागमप्राप्तमपि ज्ञेयवस्तु मूढदृष्ट्या विभक्तमिव दूरदेशस्थमिव चाद्विभिन्नमिव च स्थितम्। एवं तर्हि चन्द्रादुदपात्राणामिव भूतानां पृथक्सत्त्वापत्तिरित्याशङ्क्याह -- भूतभर्तृ चेति। अधिष्ठानत्वेन सर्वाणि भूतानि धारयतीति न ततस्तेषां पृथक्सत्तास्ति रज्जुत इव तदध्यस्तानां सर्पदण्डधारादीनामित्यर्थः। एतदेवाह -- ग्रसिष्णु प्रभविष्णु च। यथा रज्जुस्तत्त्वज्ञानदशायां सर्पादीन् ग्रसति, अज्ञानदशायां च तानेव प्रसूते तद्वत् ज्ञातं ब्रह्म सर्वभूतानि ग्रसिष्णु ग्रसनशीलमज्ञातं च सर्वभूतानां प्रभविष्णु उत्पादनशीलम् ॥१७॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतः।  
-मद्भक्त एतद् विज्ञाय मद्भावायोपपद्यते ॥ १८ ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thus Kshetra, and Knowledge, and the Object of Knowledge, have been declared (to thee) in brief.
-</details>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-इति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतः।  
-मद्भक्त एतद् विज्ञाय मद्भावायोपपद्यते ॥ १८ ॥
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इस प्रकार क्षेत्र तथा ज्ञान और जाननेयोग्य परमात्मा-का स्वरूप संक्षेपसे कहा गया[८_१८]। मेरा भक्त इसको तत्त्वसे जानकर मेरे स्वरूपको प्राप्त होता है[९_१८]॥१८॥  
-सम्बन्ध—इस अध्यायके तीसरे श्लोकमें भगवान्‌ने क्षेत्रके विषयमें चार बातें और क्षेत्रज्ञके विषयमें दो बातें संक्षेपमें सुननेके लिये अर्जुनसे कहा था, फिर विषय आरम्भ करते ही क्षेत्रके स्वरूपका और उसके विकारोंका वर्णन करनेके अनन्तर क्षेत्र और क्षेत्रज्ञके तत्त्वको भलीभाँति जाननेके उपायभूत साधनोंका और जाननेके योग्य परमात्माके स्वरूपका वर्णन प्रसंगवश किया गया। इससे क्षेत्रके विषयमें उसके स्वभावका और किस कारणसे कौन कार्य उत्पन्न होता है, इस विषयका तथा प्रभावसहित क्षेत्रज्ञके स्वरूपका भी वर्णन नहीं हुआ। अतः अब उन सबका वर्णन करनेके लिये भगवान् पुनः प्रकृति और पुरुषके नामसे प्रकरण आरम्भ करते हैं—
-</details>
-
-[८_१८]:इस लोक और परलोकके जितने भी शब्द, स्पर्श, रूप, रस और गन्धरूप विषय-पदार्थ हैं—अन्तःकरण और इन्द्रियोंद्वारा जिनका भोग किया जाता है और अज्ञानके कारण जिनको मनुष्य सुखके हेतु समझता है, किंतु वास्तवमें जो दुःखके कारण हैं—उन सबमें प्रीतिका सर्वथा अभाव हो जाना ‘इन्द्रियार्थेषु वैराग्यम्’ है।
-
-[९_१८]:अन्तःकरणमें जो ज्ञानशक्ति है, जिसके द्वारा प्राणी सुख-दुःख और समस्त पदार्थोंका अनुभव करते हैं, जिसे गीताके दसवें अध्यायके बाईसवें श्लोकमें ‘चेतना’ कहा गया है—उसीका वाचक यहाँ ‘चेतना’ है, यह भी अन्तःकरणकी वृत्तिविशेष है; अतएव इसकी भी गणना क्षेत्रके विकारोंमें की गयी है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-उक्तमर्थजातमुपसंहरति -- इतीति। क्षेत्रं महाभूतादिधृत्यन्तम्। ज्ञानं ज्ञानसाधनममानित्वादि तत्त्वज्ञानार्थदर्शनान्तम्। ज्ञेयमनादिमत्परमित्यादि धिष्ठितमित्यन्तम्। श्रुतिभ्यः स्मृतिभ्यश्च समासतः सङ्क्षेपत उक्तम्। मद्भक्त एतत्त्रयं विज्ञाय मद्भावाय ब्रह्मभावायोपपद्यते युक्तो भवति। भक्त्यैव प्राप्यं ब्रह्म यत्प्राप्य ब्रह्मैव भवति। तथा च श्रुतिः “यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ। तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः” इति। “ब्रह्म वेद ब्रह्मैव भवति” इति च ॥१८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-प्रकृतिं पुरुषं चैव विद्ध‌यनादी उभावपि।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
-
-प्रकृतिं पुरुषं चैव विद्ध‌यनादी उभावपि।
-</details>
-
-<details><summary>Misc Detail</summary>
-
-_विकारांश्च गुणांश्चैव_ १_ विद्धि प्रकृतिसम्भवान् ॥ १९ ॥_
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-प्रकृति[२_१९] और पुरुष, इन दोनोंको ही तू अनादि जान[३_१९] और राग-द्वेषादि विकारोंको तथा त्रिगुणात्मक सम्पूर्ण पदार्थोंको भी प्रकृतिसे ही उत्पन्न जान॥१९॥  
-सम्बन्ध—इस अध्यायके तीसरे श्लोकमें, जिससे जो उत्पन्न हुआ है, यह बात सुननेके लिये कहा गया था, उसका वर्णन पूर्वश्लोकके उत्तरार्द्धमें कुछ किया गया। अब उसीकी कुछ बात इस श्लोकके पूर्वार्द्धमें कहते हुए इसके उत्तरार्द्धमें और इक्कीसवें श्लोकमें प्रकृतिमें स्थित पुरुषके स्वरूपका वर्णन किया जाता है—
-</details>
-
-[२_१९]:अपना अपराध करनेवालेके लिये किसी प्रकार भी दण्ड देनेका भाव मनमें न रखना, उससे बदला लेनेकी अथवा अपराधके बदले उसे इस लोक या परलोकमें दण्ड मिले—ऐसी इच्छा न रखना और उसके अपराधोंको वस्तुतः अपराध ही न मानकर उन्हें सर्वथा भुला देना ‘क्षमाभाव’ है। गीताके दसवें अध्यायके चौथे श्लोकमें इसकी कुछ विस्तारसे व्याख्या की गयी है।
-
-[३_१९]:यहाँ ‘एक’ शब्दसे उस मनको ही बतलाया गया है जो समष्टि अन्तःकरणकी मनन करनेवाली शक्तिविशेष है, संकल्प-विकल्प ही जिसका स्वरूप है। यह भी अहंकारका कार्य है।
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि।  
-विकारांश्च गुणांश्चैव विद्धि प्रकृतिसम्भवान् ॥१९॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवं क्षेत्रं शरीराख्यमव्यक्तमुक्तं तत्प्रकाराश्च महदाद्यास्त्रयोविंशतिस्तद्विकारा इच्छादयो ज्ञानाज्ञानशब्दिता अमानित्वमानित्वादयः पुरुषश्च उक्तः। इदानीं क्षेत्रक्षेत्रज्ञयोर्मध्ये यस्माद्यज्जायते तच्च क्षेत्रज्ञस्य प्रभावश्चेति द्वयं वक्तव्यं तत्राद्यं विवृणोति त्रिभिः -- प्रकृतिमिति। सप्तमाध्यायेऽष्टधा या प्रकृतिरपरा उक्ता सात्र प्रकृतिः। या तु जीवभूता परा प्रकृतिरुक्ता सात्र पुरुषशब्देनोच्यते। एतौ हि सम्पृक्तौ संसारं जनयतः। वियोगश्च तयोर्मोक्षः। तत्र तावुभावप्यनादी विद्धि। तयोरादिमत्त्वे संसारस्याकस्मिकत्वापातात् कृतहानाकृताभ्यागमप्रसङ्गश्चेत्यन्यत्र विस्तरः। विकारान् इच्छादीन् गुणान् बुद्धीन्द्रियादींश्च प्रकृतिसम्भवान् विद्धि ॥१९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-कार्यकरणकर्तृत्वे हेतुः प्रकृतिरुच्यते ।  
-पुरुषः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते ॥ २० ॥
-
-[४_२०]:यहाँ ‘पञ्च इन्द्रियगोचराः’ पदोंका अर्थ शब्द, स्पर्श, रूप, रस और गन्ध समझना चाहिये, जो कि पाँचों ज्ञानेन्द्रियोंके स्थूल विषय हैं। ये सूक्ष्म भूतोंके कार्य हैं।
-</details>
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/20_prakRtim_puruSham.md"></div>
 
-<details><summary>सर्वाष् टीकाः</summary>
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/20_prakRtim_puruSham.md"></div>
 
-<details><summary>Ganguli</summary>
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/20_prakRtim_puruSham.md"></div>
 
-My devotee, knowing (all) this, becomes one in spirit with me.
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/20_prakRtim_puruSham.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 13.21</summary>
 
 कार्यकरणकर्तृत्वे हेतुः प्रकृतिरुच्यते ।  
 पुरुषः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते ॥ २० ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<details><summary>सर्वाष् टीकाः</summary>
 
-कार्य और करणको उत्पन्न करनेमें हेतु प्रकृति कही जाती है[४_२०] और जीवात्मा सुख-दुःखोंके भोक्तापनमें अर्थात् भोगनेमें हेतु कहा जाता है[५]॥२०॥
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/21_kAryakAraNakartRt/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/21_kAryakAraNakartRt.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/21_kAryakAraNakartRt.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/21_kAryakAraNakartRt.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/21_kAryakAraNakartRt.md"></div>
 </details>
 
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.22" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/22_puruShaH_prakRtis.md">
 
-उभयोरपि संसारं प्रति कारणत्वे द्वारमाह -- कार्येति। कार्यं शरीरं तदारम्भकाणि भूतानि विषयाश्च। कारणं त्रयोदशेन्द्रियाणि तदाश्रिताश्च सुखदुःखमोहात्मका गुणाश्च। करणेतिपाठेऽपि स एवार्थः। एतयोः कार्यकारणयोः कर्तृत्वे निमित्ते सति कर्तृत्वेनेत्यर्थः। हेतुः संसारस्य कारणं प्रकृतिर्भवति। तथा पुरुषः सुखदुःखानां भोक्तृत्वेन संसारस्य हेतुरिति। यदि हि कार्यकारणसुखदुःखस्वरूपहेतुफलात्मना प्रकृतिर्न परिणमेत तदा पुरुषः किमुपलभेत। अनुपलब्ध्वा वा कथं संसारी स्यात्। अनुपलब्धृका वा प्रकृतिः कुत्रोपयुज्येत। तस्मादुपलभ्योपलब्धृसंयोगः संसारकारणमिति यथाभाष्यं व्याख्यातम्। यद्वा पुरुषस्य कार्यत्वे कारणत्वे कर्तृत्वे च प्रकृतिरेव पुरुषतादात्म्यं प्राप्ता हेतुर्भवति। वह्नितादात्म्यं प्राप्तं लोहं वह्नेश्चतुष्कोणत्वादाविव हेतुर्भवति । तथा प्रकृतेः सुखदुःखभोक्तृत्वे स्वच्छायाप्रदानेन पुरुषः कारणं वह्निरिव लोहस्य स्वच्छायाप्रदानेन दग्धृत्वे। तथाहि कार्यत्वादयः प्राकृतदेहेन्द्रियबुद्धिधर्माः सन्तश्चिदात्मन्यारोप्यन्ते गौरोऽहममुष्यपुत्रोऽहं काणोऽहं खञ्जोऽहं करोम्यहमकार्षमहमिति। तथा चिच्छायापन्ना बुद्धिश्चेतयाम्यहं सुखदुःखादीनुपलभे इति मन्यते। सोऽयं प्रकृतिपुरुषयोरन्योन्यधर्माध्यासः संसारस्य कारणमित्युपपादितं भवति। साङ्ख्याभिमतं पुरुषस्य भोक्तृत्वमपि निरस्तं भवति। अन्यथा प्रकृतिः कर्त्री पुरुषो भोक्तेति कर्तृत्वभोक्तृत्वयोर्वैयधिकरण्यमापद्येत। न च भोक्तुः पुरुषस्य निर्विकारत्वमपि वक्तुं शक्यमित्यन्यत्र विस्तरः। “द्वन्द्वान्ते श्रूयमाणं पदं प्रत्येकमभिसम्बध्यत” इति त्वप्रत्ययस्य पूर्वाभ्यामपि सम्बन्धे कार्यत्वं कारणत्वं कर्तृत्वं चेति विग्रहः, द्वन्द्वैकवद्भावश्चप्रातिपदिकार्थलिङ्गपरिमाणवचनभावे प्रथमा इत्यादिवत् ॥२०॥
-</details>
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.22 …{Loading}…</h2></summary>
+
+**पुरुषः** प्रकृति-स्थो हि  
+**भुङ्क्ते** प्रकृति-जान् **गुणान्**।  
+**कारणं गुण-सङ्गो** ऽस्य  
+**सद्-असद्-योनि-जन्मसु**॥13.22॥+++(4)+++
+
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान् गुणान्।  
-कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु ॥ २१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/22_puruShaH_prakRtis/)
 
-पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान् गुणान्।  
-कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु ॥ २१ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/22_puruShaH_prakRtis.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/22_puruShaH_prakRtis.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/22_puruShaH_prakRtis.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/22_puruShaH_prakRtis.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.23" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/23_upadraShTA-numant.md">
 
-प्रकृतिमें स्थित ही पुरुष प्रकृतिसे उत्पन्न त्रिगुणात्मक पदार्थोंको भोगता है[१_२१] और इन गुणोंका संग ही इस जीवात्माके अच्छी-बुरी योनियोंमें जन्म लेनेका कारण है[२_२१]॥२१॥  
-सम्बन्ध—इस प्रकार प्रकृतिस्थ पुरुषके स्वरूपका वर्णन करनेके बाद अब जीवात्मा और परमात्माकी एकता करते हुए आत्माके गुणातीत स्वरूपका वर्णन करते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.23 …{Loading}…</h2></summary>
+
+**उपद्रष्टा ऽनुमन्ता** च  
+भर्ता भोक्ता महेश्वरः।  
+परमात्मेति चाप्य् उक्तो  
+**देहे ऽस्मिन् पुरुषः** परः॥13.23॥
+
 </details>
 
-[१_२१]:किसी भी प्राणीको मन, वाणी या शरीरसे किसी प्रकार भी कभी कष्ट देना—मनसे किसीका बुरा चाहना, वाणीसे किसीको गाली देना, कठोर वचन कहना, किसीकी निन्दा करना या अन्य किसी प्रकारके दुःखदायक और अहितकारक वचन कह देना; शरीरसे किसीको मारना, कष्ट पहुँचाना या किसी प्रकारसे हानि पहुँचाना आदि जो हिंसाके भाव हैं, इन सबके सर्वथा अभावका नाम ‘अहिंसा’ अर्थात् किसी भी प्राणीको किसी प्रकार भी न सताना है।
-
-[२_२१]:उपर्युक्त अमानित्वादि गुणोंसे विपरीत जो मान-बड़ाईकी कामना, दम्भ, हिंसा, क्रोध, कपट, कुटिलता, द्रोह, अपवित्रता, अस्थिरता, लोलुपता, आसक्ति, अहंता, ममता, विषमता, अश्रद्धा और कुसंग आदि दोष हैं, वे सभी जन्म-मृत्युके हेतुभूत अज्ञानको बढ़ानेवाले और जीवका पतन करनेवाले हैं; इसलिये वे सब अज्ञान ही हैं। अतएव उन सबका सर्वथा त्याग करना चाहिये।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ननु यथा बौद्धं कर्तृत्वं पुंस्यारोप्यते एवं पौंस्नं भोक्तृत्वं बुद्धावस्त्वित्येतं भ्रमं वारयति -- पुरुष इति। हि प्रसिद्धम्। प्रकृतिस्थः देहेन्द्रियमनःसङ्घातमध्यारूढस्तत्तादात्म्यं गत इत्यर्थः। प्रकृतिजान् सुखदुःखमोहात्मकान् गुणान् भुङ्क्ते उपलभते। यदा तु सुप्तिसमाधिमूर्च्छादौ प्रकृतिस्थत्वं नास्ति तदा न,सुखादीनुपलभते तेनोपाधिगतान्येव सुखादीनि तदभावेन प्रतीयन्त इति सिद्धम्। श्रुतिरपि “आत्मेन्द्रियमनोयुक्तं भोक्तेत्याहुर्मनीषिणः” इतीन्द्रियमनोयोगादेवात्मनि भोक्तृत्वं दर्शयन्ति शुद्धस्य केवलस्य भोक्तृत्वं नास्तीति दर्शयति। कुतस्तर्ह्यभोक्तुरप्यस्य प्राकृतो बन्ध इति तत्राह -- कारणमिति। अस्य पुरुषस्य सदसद्योनिजन्मसु तत्र सद्योनिजन्मानो देवाः, असद्योनिजन्मभाजस्तिर्यञ्चः स्थावराश्च, सदसद्योनिजन्मानो मनुष्याः। एतेषु त्रिष्वपि जन्मसु प्राप्येषु अस्य पुंसो गुणसङ्गः सुखादिष्वभिष्वङ्गः कारणं हेतुः। तथा हि सात्विका देवा भवन्ति राजसा मनुष्यास्तामसाश्च पशवस्तेषां तत्तद्योनिप्राप्तौ तत्तद्गुणप्राधान्यमेव कारणम्। वक्ष्यति च ‘ऊर्ध्वं गच्छन्ति सत्वस्थाः’ इत्यादि। यद्वा प्रकृतिस्थो विद्वानविद्वान्वा गुणान्भुङ्क्ते। “पश्वादिभिश्चाविशेषात्” इति न्यायात्। तत्किं विद्वानिवाविद्वानपि कुतो न मुच्यते अविद्वानिव विद्वान्वा कुतो न बध्यत इत्याशङ्क्याह -- कारणमिति। गुणेषु देहेन्द्रियविषयेषु सङ्गः अहमिदं ममेदमित्यभिनिवेशः स एव जन्मकारणम्। विदुषां तु तदभावान्न जन्म। समानेऽपि देहसम्बन्धे यदा यक्षो देहाभिमानं धत्ते तदा स एव देहपीडया पीड्यते न तु देहपतिर्जीवः। यदा त्वयं देहाभिमानं धत्ते तदा नेतर इति प्रसिद्धम्। सङ्गस्य बन्धकत्वं न तु सान्निध्यमात्रं बन्धकम्। अतो विद्वदविदुषोः समानेऽपि देहसम्बन्धे सङ्गतदभावकृतो महान् विशेष इति भावः ॥२१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-उपद्रष्टानुमन्ता च भर्ता भोक्ता महेश्वरः।  
-परमात्मेति चाप्युक्तो देहेऽस्मिन् पुरुषः परः ॥ २२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/23_upadraShTA-numant/)
 
-Know that Nature and Spirit are both without beginning (and) know (also) that all modifications and all qualities spring from Nature. Nature is said to be the source of the capacity of enjoying pleasures and pains. For Spirit, dwelling in nature enjoyeth the qualities born of Nature. The cause of its births in good or evil wombs is (its) connection with the qualities.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/23_upadraShTA-numant.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/23_upadraShTA-numant.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/23_upadraShTA-numant.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/23_upadraShTA-numant.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.24" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/24_ya_evam.md">
 
-उपद्रष्टानुमन्ता च भर्ता भोक्ता महेश्वरः।  
-परमात्मेति चाप्युक्तो देहेऽस्मिन् पुरुषः परः ॥ २२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.24 …{Loading}…</h2></summary>
+
+**य एवं वेत्ति** पुरुषं  
+प्रकृतिं च गुणैःसह।  
+सर्वथा वर्तमानोऽपि  
+**न स भूयोऽभिजायते**॥13.24॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इस देहमें स्थित यह आत्मा वास्तवमें परमात्मा ही है[३]। वही साक्षी होनेसे उपद्रष्टा और यथार्थ सम्मति देनेवाला होनेसे अनुमन्ता, सबका धारण-पोषण करनेवाला होनेसे भर्ता, जीवरूपसे भोक्ता, ब्रह्मा आदिका भी स्वामी होनेसे महेश्वर और शुद्ध सच्चिदा-नन्दघन होनेसे परमात्मा—ऐसा कहा गया है[४]॥२२॥
-
-[४]:उसे पुनः ‘ज्ञेय’ कहकर यह भाव दिखलाया गया है कि जिस ज्ञेयका बारहवें श्लोकमें प्रकरण आरम्भ किया गया है, उस परमात्माका ज्ञान प्राप्त कर लेना ही इस संसारमें मनुष्य-शरीरका परम कर्तव्य है; इस संसारमें जाननेके योग्य एकमात्र परमात्मा ही है। अतएव उसका तत्त्व जाननेके लिये सभीको पूर्णरूपसे उद्योग करना चाहिये, अपने अमूल्य जीवनको सांसारिक भोगोंमें लगाकर नष्ट नहीं कर डालना चाहिये।
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-स च यो यत्प्रभावश्चेति क्षेत्रज्ञतत्प्रभावौ व्याख्येयत्वेन प्रतिज्ञातौ तत्र क्षेत्रज्ञः प्रागेव वर्णितः, तस्येदानीं प्रभावमाह -- उपद्रष्टेति। तत्र पूर्वं गुणसङ्गो जन्मकारणमित्युक्तम्। तत्र सङ्गश्चतुर्विधः पुरुषापलापेन गुणमात्रप्राधान्येन वा तमन्तर्भाव्य गुणप्राधान्येन वा? गुणानां समप्राधान्येन वा? अप्राधान्येन वेति। तत्राद्ये देहेन्द्रियमनआदिरूपं गुणसङ्घातमेव आत्मत्वेन पश्यन् भोक्ता भवति यथा चार्वाकादिः। द्वितीये गुणानां प्राधान्यादात्मनि वास्तवकर्तृत्वाद्यभिमानेन कर्मफलानां भर्ता सञ्चेता भवति यथा तार्किकादिः। तृतीये गुणानां समप्राधान्येन गुणगतमपि भोक्तृत्वमसङ्गेऽप्यात्मनि वस्त्रे भल्लातकाङ्कवदनुमन्यते यथा साङ्ख्यः। चतुर्थे सर्वथापि गुणधर्माणामात्मनि सङ्क्रममपश्यन्नुदासीनबोधरूपत्वेन गुणप्रचारदर्शी उपद्रष्टा भवति यथास्माकं साक्षी। एतेषु चतुर्ष्वपि गुणसङ्गिषूपद्रष्टोत्तमः। अनुमन्ता मध्यमः। भर्ता अधमः। भोक्ता अधमाधमः। स एव गुणान्वशीकृत्य यदा क्रीडति तदा महेश्वर इत्युच्यते। यः सर्गस्थित्यन्तकर्ता प्रभुर्जगदन्तर्यामी स एव गुणानपहाय स्थितः परमात्मेति चाप्युक्तो भवति। यद्यप्युपद्रष्टापि गुणानपहाय तत्साक्षित्वेन स्थितो भवति तथापि तस्यैव सङ्घातोपहितस्य सङ्घातान्तरप्रचारदर्शित्वाभावादयं सकलसङ्घातप्रचारदर्शीति सर्वोत्कृष्टत्वात्परमोऽयमात्मा। तमेनं वक्ष्यति ‘उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः। यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः’ इति। एतावपि गुणसङ्गिनौ। एवमेक एव देहेऽस्मिन्विद्यमानः परो गुणातीतः स्वात्मनि गुणान्प्रविलाप्य स्थितोऽखण्डैकरस आत्मा गुणसङ्गेन षड्विधो भवति। अयमेवास्य प्रभावः। तत्र अनुमन्तृभर्तृभोक्तृभिस्त्रिभिः रूपैरयं बध्यते। उपद्रष्टृमहेश्वरपरमात्मरूपैस्तु नित्यमुक्त एकएवेति ज्ञेयम्। अत्र भाष्यार्थोऽप्यनुसन्धेयो विस्तरभयात्तु न प्रदर्शितः ॥२२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह।  
-सर्वथा वर्तमानोऽपि न स भूयोऽभिजायते ॥ २३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/24_ya_evam/)
 
-The Supreme Purusha in this body is said to be surveyor, approver, supporter, enjoyer, the mighty lord, and also the Supreme Soul.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/24_ya_evam.md"></div>
 
-He who thus knows Spirit, and Nature, with the qualities, in whatever state he may be, is never born again.
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/24_ya_evam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/24_ya_evam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/24_ya_evam.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.25" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/25_dhyAnenAtmani_pas.md">
 
-य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह।  
-सर्वथा वर्तमानोऽपि न स भूयोऽभिजायते ॥ २३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.25 …{Loading}…</h2></summary>
+
+**ध्यानेनात्मनि पश्यन्ति**  
+केचिद् आत्मानम् आत्मना+++(=बुद्ध्यादिभिः)+++।  
+अन्ये **साङ्ख्येन** योगेन  
+**कर्मयोगेन** चापरे॥13.25॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-इस प्रकार पुरुषको और गुणोंके सहित प्रकृतिको जो मनुष्य तत्त्वसे जानता है[५_२३], वह सब प्रकारसे कर्तव्य-कर्म करता हुआ भी[६_२३] फिर नहीं जन्मता[७_२३]॥२३॥  
-सम्बन्ध—इस प्रकार गुणोंके सहित प्रकृति और पुरुषके ज्ञानका महत्त्व सुनकर यह इच्छा हो सकती है कि ऐसा ज्ञान कैसे होता है। इसलिये अब दो श्लोकोंद्वारा भिन्न-भिन्न अधिकारियोंके लिये तत्त्वज्ञानके भिन्न-भिन्न साधनोंका प्रतिपादन करते हैं—
-</details>
-
-[५_२३]:यहाँ ‘जनसंसदि’ पद ‘प्रमादी’ और ‘विषयासक्त’ सांसारिक मनुष्योंके समुदायका वाचक है। ऐसे लोगोंके संगको साधनमें सब प्रकारसे बाधक समझकर उससे विरक्त रहना ही उसमें प्रेम नहीं करना है। संत, महात्मा और साधक पुरुषोंका संग तो साधनमें सहायक होता है; अतः उनके समुदायका वाचक यहाँ ‘जनसंसदि’ नहीं समझना चाहिये।
-
-[६_२३]:बड़े-से-बड़े कष्ट, विपत्ति, भय या दुःखके आ पड़नेपर भी विचलित न होना एवं काम, क्रोध, भय या लोभ आदिसे किसी प्रकार भी अपने धर्म और कर्तव्यसे जरा भी न डिगना तथा मन और बुद्धिमें किसी तरहकी चंचलताका न रहना ‘अन्तःकरणकी स्थिरता’ है।
-
-[७_२३]:आत्मा, नित्य, चेतन, निर्विकार और अविनाशी है; उससे भिन्न जो नाशवान्, जड, विकारी और परिवर्तनशील वस्तुएँ प्रतीत होती हैं—वे सब अनात्मा हैं, आत्माका उनसे कुछ भी सम्बन्ध नहीं है—शास्त्र और आचार्यके उपदेशसे इस प्रकार आत्मतत्त्वको भलीभाँति समझ लेना ही ‘अध्यात्मज्ञान’ है और बुद्धिमें ठीक वैसा ही दृढ़ निश्चय करके मनसे उस आत्मतत्त्वका नित्य-निरन्तर मनन करते रहना ‘अध्यात्मज्ञानमें नित्य स्थित रहना’ है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवं यथोक्तलक्षणात्मज्ञाने फलमाह -- य एवमिति। गुणैः स्वविकारैः सर्वथा विहितेन निषिद्धेन वा कर्मणा वर्तमानोऽपि न स भूयोऽभिजायते पुनर्जन्म न लभते मुक्तो भवतीत्यर्थः ॥२३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-ध्यानेनात्मनि पश्यन्ति केचिदात्मानमात्मना ।  
-अन्ये सांख्येन योगेन कर्मयोगेन चापरे ॥ २४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/25_dhyAnenAtmani_pas/)
 
-Some by meditation behold the self in the self by the self; others by devotion according to the Sankhya system; and others (again), by devotion through works. Others yet not knowing this, worship, hearing of it from others. Even these, devoted to what is heard, cross over death.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/25_dhyAnenAtmani_pas.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/25_dhyAnenAtmani_pas.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/25_dhyAnenAtmani_pas.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/25_dhyAnenAtmani_pas.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.26" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/26_anye_tvevamajAnan.md">
 
-ध्यानेनात्मनि पश्यन्ति केचिदात्मानमात्मना ।  
-अन्ये सांख्येन योगेन कर्मयोगेन चापरे ॥ २४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.26 …{Loading}…</h2></summary>
+
+अन्ये त्व् एवम् अजानन्तः  
+**श्रुत्वाऽन्येभ्य उपासते**।  
+तेऽपि चातितरन्त्य् एव  
+मृत्युं श्रुति-परायणाः॥13.26॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-उस परमात्माको कितने ही मनुष्य तो शुद्ध हुई सूक्ष्म बुद्धिके ध्यानके द्वारा हृदयमें देखते हैं;[१_२४] अन्य कितने ही ज्ञानयोगके द्वारा[२_२४] और दूसरे कितने ही कर्मयोगके द्वारा[३_२४] देखते हैं अर्थात् प्राप्त करते हैं॥२४॥
-</details>
-
-[१_२४]:यद्यपि आठवें श्लोकमें इन्द्रियोंके अर्थोंमें वैराग्य होनेकी बात कही जा चुकी, किंतु स्त्री, पुत्र, गृह, शरीर और धन आदि पदार्थोंके साथ मनुष्यका विशेष सम्बन्ध होनेके कारण प्रायः इनमें उसकी विशेष आसक्ति होती है; इसीलिये इनमें आसक्तिका सर्वथा अभाव हो जानेकी बात विशेषरूपसे पृथक् कही गयी है।
-
-[२_२४]:वह परब्रह्म परमात्मा सब ओर हाथवाला है। उसे कोई भी वस्तु कहींसे भी समर्पण की जाय, वह वहींसे उसे ग्रहण करनेमें समर्थ है। इसी तरह वह सब जगह पैरवाला है। कोई भी भक्त कहींसे उसके चरणोंमें प्रणामादि करते हैं, वह वहीं उसे स्वीकार कर लेता है। वह सब जगह आँखवाला है। उससे कुछ भी छिपा नहीं है। वह सब जगह सिरवाला है। जहाँ कहीं भी भक्तलोग उसका सत्कार करनेके उद्देश्यसे पुष्प आदि उसके मस्तकपर चढ़ाते हैं, वे सब ठीक उसपर चढ़ते हैं। वह सब जगह मुखवाला है। उसके भक्त जहाँ भी उसको खानेकी वस्तु समर्पण करते हैं, वह वहीं उस वस्तुको स्वीकार कर सकता है। अर्थात् वह ज्ञेयस्वरूप परमात्मा सबका साक्षी, सब कुछ देखनेवाला तथा सबकी पूजा और भोग स्वीकार करनेकी शक्तिवाला है। वह परमात्मा सब जगह सुननेकी शक्तिवाला है। जहाँ कहीं भी उसके भक्त उसकी स्तुति करते हैं या उससे प्रार्थना अथवा याचना करते हैं, उन सबको वह भलीभाँति सुनता है।
-
-[३_२४]:जिस साधकमें मन, वाणी और शरीरकी सरलताका भाव पूर्णरूपसे आ जाता है, वह सबके साथ सरलताका व्यवहार करता है; उसमें कुटिलताका सर्वथा अभाव हो जाता है अर्थात् उसके व्यवहारमें दाव-पेंच, कपट या टेढ़ापन जरा भी नहीं रहता; वह बाहर और भीतरसे सदा समान और सरल रहता है।
-
-<details><summary>Misc Detail</summary>
-
-_अन्ये त्वेवमजानन्तः श्रुत्वान्येभ्य उपासते।_ ४  
-_तेऽपि चातितरन्त्येव_ ५_ मृत्युं श्रुतिपरायणाः ॥ २५ ॥_
-</details>
-
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-परंतु इनसे दूसरे अर्थात् जो मन्दबुद्धिवाले पुरुष हैं, वे इस प्रकार न जानते हुए दूसरोंसे अर्थात् तत्त्वके जाननेवाले पुरुषोंसे सुनकर ही तदनुसार उपासना करते हैं और वे श्रवणपरायण पुरुष भी मृत्युरूप संसार-सागरको निःसंदेह तर जाते हैं॥२५॥  
-सम्बन्ध—इस प्रकार परमात्मसम्बन्धी तत्त्वज्ञानके भिन्न-भिन्न साधनोंका प्रतिपादन करके अब तीसरे श्लोकमें जो ‘यादृक्’ पदसे क्षेत्रके स्वभावको सुननेके लिये कहा था, उसके अनुसार भगवान् दो श्लोकोंद्वारा उस क्षेत्रको उत्पत्ति-विनाशशील बतलाकर उसके स्वभावका वर्णन करते हुए आत्माके यथार्थ तत्त्वको जाननेवालेकी प्रशंसा करते हैं—
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-ध्यानेनात्मनि पश्यन्ति केचिदात्मानमात्मना।  
-अन्ये साङ्ख्येन योगेन कर्मयोगेन चापरे ॥२४॥  
-अन्ये त्वेवमजानन्तः श्रुत्वान्येभ्य उपासते।  
-तेऽपि चातितरन्त्येव मृत्युं श्रुतिपरायणाः ॥२५॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-एवंविधात्मदर्शनेऽधिकारिभेदेनोपायविकल्पानाह -- ध्यानेनेति। अत्र ये आत्मानं विविदिषन्ति ते निष्कामकर्मणा परमेश्वरमाराधयन्ति ते कर्मयोगिनः। तत एवोत्पन्नविविदिषा वेदान्तश्रवणे प्रवर्तन्ते। ततः प्रमाणगतासम्भावनानिवृत्तौ सत्यां तस्यैवार्थस्य मनने प्रवर्तन्ते प्रमेयगतासम्भावनानिवृत्त्यर्थं ते साङ्ख्याः। ततः प्रमाणप्रमेयगतासम्भावनाया निवृत्त्यनन्तरम् अनात्मनि देहादावात्मबुद्धिरूपाया विपरीतभावनाया निवृत्त्यर्थं निदिध्यासनं विजातीयप्रत्ययतिरस्कारपूर्वकसजातीयप्रत्ययप्रवाहीकरणलक्षणं कर्तुं प्रवर्तन्ते। ततस्तत्परिपाके आत्मनि बुद्धिवृत्तौ आत्मानं परमेश्वरं पश्यन्ति ते ध्यायिनः। तत्र ये कर्मसाङ्ख्ययोर्निष्णातास्ते ध्यानेनात्मनि देहे आत्मानं परमेश्वरम् आत्मना बुद्ध्या पश्यन्ति। अन्ये त्वकृतकर्माणः साङ्ख्येन योगेन विचारात्मकेन योगेन ध्यानद्वारा पश्यन्ति। अन्ये पुनः कर्मयोगेनैव पूर्वोक्तलक्षणेन साङ्ख्या ध्यानद्वारा पश्यन्तीति साधनत्रयस्य समुच्चयो न तु विकल्पः ॥२४॥
-
-पक्षान्तरमाह -- अन्ये त्विति। अन्ये ऊहापोहकौशलहीनाः। तुशब्देन पूर्वोक्तेभ्यो विलक्षणाः एवं पूर्वोक्तप्रकारमजानन्तोऽन्येभ्य आचार्येभ्यः श्रुत्वा आत्मनो निर्विशेषब्रह्मचैतन्यरूपत्वं तदुपासनामार्गं चाधिगत्य उपासते यथोक्तप्रकारेण ध्यायन्ति तेऽपि च मृत्युं संसारं तरन्त्येव। अपिशब्दात्पूर्वश्लोकोक्तास्तरन्तीत्यत्र,किमाश्चर्यमिति गम्यते। एवशब्दात्तेषां मुख्यक्रमाभावेऽपि तरणे संशयो नास्ति। यतस्ते श्रुतिपरायणाः श्रुतिः श्रवणं तदेव परम् अयनं मोक्षसाधनं येषां ते तथा। ध्याने प्रवृत्त्यतिशयान्न तेषां चित्तशुद्ध्यर्थं कर्मापेक्षा। वेदोक्ततत्त्वे दृढनिश्चयाच्चासम्भावनानिवृत्त्यर्थं श्रवणमननापेक्षेति भावः। अयं च ब्रह्मसाक्षात्कारः संवादिभ्रमरूप इति केचित्। प्रमारूप इत्यन्ये। तथाहि यथा कश्चिन्मणिप्रभां मणिबुद्ध्या पश्यन् भ्रान्त एव तथापि तद्ग्रहणकाले मणिं लभतेऽतः स संवादिभ्रमः। एवं त्वम्पदार्थं तत्पदार्थमणिप्रभाभूतं तत्पदार्थबुद्ध्या भावयन् व्यवहारतो भ्रान्त एव तथापि तत्साक्षात्कारकाले तदनन्यस्य तत्पदार्थस्य साक्षात्कारोऽपि संवादिभ्रमन्यायेन जायत इति। तथा च वसिष्ठः “असत्ये सत्यता साधो शाश्वती परिदृश्यते। शून्येन ध्यानयोगेन शाश्वतं प्राप्यते पदम्” इति। व्यवहारतो निर्विशेषस्वरूपत्वेनासत्ये आत्मनि तत्र निर्विशेषत्वभावनं शून्यो निर्विषयोऽयं ध्यानयोगो योषित्यग्निध्यानवत् तथापि तेन शाश्वती सत्यता प्राप्यते दृश्यत इति वसिष्ठवाक्यार्थः। कल्पद्रुमाचार्यास्तु “वेदान्तवाक्यजध्यानभावनाजाऽपरोक्षधीः। मूलप्रमाणदार्ढ्येन भ्रमत्वं प्रतिपद्यते” इति प्राहुः ॥२५॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यावत् संजायते किंचित् सत्त्वं स्थावरजङ्गमम्।  
-क्षेत्र-क्षेत्रज्ञ-संयोगात् तद् विद्धि भरतर्षभ ॥ २६ ॥
-
-[१_२६]:‘अमानित्वम्’ से लेकर ‘तत्त्व-ज्ञानार्थ-दर्शनम्’ तक जिनका वर्णन किया गया है, वे सभी ज्ञानप्राप्तिके साधन हैं; इसलिये उनका नाम भी ‘ज्ञान’ रखा गया है। अभिप्राय यह है कि दूसरे श्लोकमें भगवान्‌ने जो यह बात कही है कि क्षेत्र और क्षेत्रज्ञका जो ज्ञान है, वही मेरे मतसे ज्ञान है—इस कथनसे कोई ऐसा न समझ ले कि शरीरका नाम ‘क्षेत्र’ है और इसके अंदर रहनेवाले ज्ञाता आत्माका नाम ‘क्षेत्रज्ञ’ है—यह बात हमने समझ ही ली; बस, हमें ज्ञान प्राप्त हो गया; किंतु वास्तवमें सच्चा ज्ञान वही है जो उपर्युक्त बीस साधनोंके द्वारा क्षेत्र-क्षेत्रज्ञके स्वरूपको यथार्थरूपसे जान लेनेपर होता है। इसी बातको समझानेके लिये यहाँ इन साधनोंको ‘ज्ञान’ के नामसे कहा गया है। अतएव ज्ञानीमें उपर्युक्त गुणोंका समावेश पहलेसे ही होना आवश्यक है, परंतु यह आवश्यक नहीं है कि ये सभी गुण सभी साधकोंमें एक ही समयमें हों। अवश्य ही, इनमें जो ‘अमानित्व’, ‘अदम्भित्व’ आदि बहुत-से सबके उपयोगी गुण हैं, वे तो सबमें रहते ही हैं। इनके अतिरिक्त ‘अव्यभिचारिणी भक्ति’, ‘एकान्तदेशसेवित्व’, ‘अध्यात्म-ज्ञान-नित्यत्व’, ‘तत्त्व-ज्ञानार्थ-दर्शन’—इनमें अपनी-अपनी साधन-शैलीके अनुसार विकल्प भी हो सकता है।
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/26_anye_tvevamajAnan/)
 
-Whatever entity, immobile or mobile, cometh into existence, know that, O bull of Bharata's race, to be from the connection of Kshetra and Kshetrajna (matter and spirit).
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/26_anye_tvevamajAnan.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/26_anye_tvevamajAnan.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/26_anye_tvevamajAnan.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/26_anye_tvevamajAnan.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.27" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/27_yAvatsanjAyate.md">
 
-यावत् संजायते किंचित् सत्त्वं स्थावरजङ्गमम्।  
-क्षेत्रक्षेत्रज्ञसंयोगात् तद् विद्धि भरतर्षभ ॥ २६ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.27 …{Loading}…</h2></summary>
+
+यावत् **सञ्जायते** किञ्चित्  
+**सत्त्वं** स्थावर-जङ्गमम्।  
+**क्षेत्र-क्षेत्र-ज्ञ--संयोगात्**  
+तद् +++(भवतीति)+++ विद्धि भरतर्षभ॥13.27॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! जितने भी स्थावर-जंगम प्राणी उत्पन्न होते हैं, उन सबको तू क्षेत्र और क्षेत्रज्ञके संयोगसे ही उत्पन्न जान[१_२६]॥२६॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-पूर्वं कार्यकारणकर्तृत्वे इत्यत्र चिदचितोः पुम्प्रकृत्योरन्योन्यधर्माध्यास उक्तस्तस्यैव गुणसङ्गरूपस्य कारणं गुणसङ्गोऽस्येति नानाजन्महेतुत्वं चोक्तं तद्विशदयति -- यावदिति। सत्त्वं जीवरूपम्। गुणसङ्गोऽत्र रूपाद्यासक्तिर्न किन्तु क्षेत्रक्षेत्रज्ञयोः संयोगोऽन्योन्यस्मिन्नन्योन्यात्मकताध्यासलक्षणो बोध्यः। शेषं स्पष्टम् ॥२६॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम्।  
-विनश्यत्स्व-विनश्यन्तं यः पश्यति स पश्यति ॥ २७ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/27_yAvatsanjAyate/)
 
-समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम्।  
-विनश्यत्स्वविनश्यन्तं यः पश्यति स पश्यति ॥ २७ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/27_yAvatsanjAyate.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/27_yAvatsanjAyate.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/27_yAvatsanjAyate.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/27_yAvatsanjAyate.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.28" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/28_samaM_sarveShu.md">
 
-जो पुरुष नष्ट होते हुए सब चराचर भूतोंमें परमेश्वरको नाशरहित और समभावसे स्थित देखता है, वही यथार्थ देखता है[२_२७]॥२७॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.28 …{Loading}…</h2></summary>
+
+समं सर्वेषु भूतेषु  
+तिष्ठन्तं **परमेश्वरम्**।  
+विनश्यत्स्व् अ-विनश्यन्तं  
+**यः पश्यति स पश्यति**॥13.28॥+++(5)+++
+
 </details>
 
-[२_२७]:इस वाक्यसे उस जाननेयोग्य परमात्माके एकत्वका प्रतिपादन किया गया है। अभिप्राय यह है कि जैसे महाकाश वास्तवमें विभागरहित है तो भी भिन्न-भिन्न घड़ोंके सम्बन्धसे विभक्त-सा प्रतीत होता है, वैसे ही परमात्मा वास्तवमें विभागरहित है, तो भी समस्त चराचर प्राणियोंमें क्षेत्रज्ञरूपसे पृथक्-पृथक्‌के सदृश स्थित प्रतीत होता है; किंतु यह भिन्नता केवल प्रतीतिमात्र ही है, वास्तवमें वह परमात्मा एक है और वह सर्वत्र परिपूर्ण है।
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-समं पश्यन् हि सर्वत्र समवस्थितमीश्वरम्।  
-न हिनस्त्य्-आत्मनाऽऽत्मानं ततो याति परां गतिम् ॥ २८ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/28_samaM_sarveShu/)
 
-He seeth the Supreme Lord dwelling alike in all beings, the Imperishable in the Perishable.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/28_samaM_sarveShu.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/28_samaM_sarveShu.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/28_samaM_sarveShu.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/28_samaM_sarveShu.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.29" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/29_samam_pashyanhi.md">
 
-समं पश्यन् हि सर्वत्र समवस्थितमीश्वरम्।  
-न हिनस्त्यात्मनाऽऽत्मानं ततो याति परां गतिम् ॥ २८ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.29 …{Loading}…</h2></summary>
+
+समं पश्यन् हि **सर्वत्र**  
+समवस्थितम् **ईश्वरम्**।  
+**न हिनस्त्य्** आत्मना ऽऽत्मानं  
+ततो याति परां गतिम्॥13.29॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-क्योंकि जो पुरुष सबमें समभावसे स्थित परमेश्वरको समान देखता हुआ अपनेद्वारा अपनेको नष्ट नहीं करता[३_२८], इससे वह परमगतिको प्राप्त होता है॥२८॥  
-सम्बन्ध—इस प्रकार नित्य विज्ञानानन्दघन आत्मतत्त्वको सर्वत्र समभावसे देखनेका महत्त्व और फल बतलाकर अब अगले श्लोकमें उसे अकर्ता देखनेवालेकी महिमा कहते हैं—
-</details>
-
-[३_२८]:अनुकूलके संयोग और प्रतिकूलके वियोगसे चित्तमें हर्ष आदि न होना तथा प्रतिकूलके संयोग और अनुकूलके वियोगसे किसी प्रकारके शोक, भय और क्रोध आदिका न होना—सदा ही निर्विकार, एकरस, सम रहना—इसको ‘प्रिय और अप्रियकी प्राप्तिमें समचित्तता’ कहते हैं।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-तन्नाशोपायमाह -- सममिति। सममपरिणामिनं कूटस्थं नित्यं सर्वेषु भूतेषु देहाद्याकारेण परिणतेषु तिष्ठन्तम्। एतेन देह एव तदधिगमस्थानमित्युक्तम्। परमेश्वरमन्तर्यामिणं सर्गस्थित्यन्तकर्तारम्। अतएवान्तर्मुखदृष्ट्या विनश्यत्सु तेषु भूतेषु रज्जूरगादिवत्कल्पितत्वाददर्शनं गच्छत्सु विभुत्वादात्मत्वान्नित्यदृग्रूपत्वाच्चाविनश्यन्तं सर्वास्वप्यवस्थास्वदर्शनमगच्छन्तं यः पश्यति स एव पश्यति । अन्येऽन्धा इत्यर्थः ॥२८॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-प्रकृत्यैव च कर्माणि क्रियमाणानि सर्वशः।  
-यः पश्यति तथाऽऽत्मानम् अकर्तारं स पश्यति ॥ २९ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/29_samam_pashyanhi/)
 
-प्रकृत्यैव च कर्माणि क्रियमाणानि सर्वशः।  
-यः पश्यति तथाऽऽत्मानमकर्तारं स पश्यति ॥ २९ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/29_samam_pashyanhi.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/29_samam_pashyanhi.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/29_samam_pashyanhi.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/29_samam_pashyanhi.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.30" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/30_prakRtyaiva_cha.md">
 
-और जो पुरुष सम्पूर्ण कर्मोंको सब प्रकारसे प्रकृतिके द्वारा ही किये जाते हुए देखता है और आत्माको अकर्ता देखता है, वही यथार्थ देखता है[४_२९]॥२९॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.30 …{Loading}…</h2></summary>
+
+प्रकृत्यैव च कर्माणि  
+क्रियमाणानि सर्वशः।  
+**यः पश्यति** तथा **ऽऽत्मानम्**  
+**अकर्तारं स पश्यति**॥13.30॥
+
 </details>
 
-[४_२९]:विद्या और सदुपदेश देनेवाले गुरुका नाम ‘आचार्य’ है। ऐसे गुरुके पास रहकर श्रद्धा-भक्तिपूर्वक मन, वाणी और शरीरके द्वारा सब प्रकारसे उनको सुख पहुँचानेकी चेष्टा करना, नमस्कार करना, उनकी आज्ञाओंका पालन करना और उनके अनुकूल आचरण करना आदि ‘आचार्योपासन’ यानी गुरु-सेवा है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ननु विषमस्वभावानि भूतानि कः समबुद्ध्या पश्यत्यग्निमिव शीतबुद्ध्येत्याशङ्क्याह -- प्रकृत्यैवेति। सर्वशः सर्वप्रकारेण कर्माणि वाङ्मनःकायैरारब्धानि प्रकृत्यैव क्रियमाणानीति यः पश्यति तथा आत्मानं चाकर्तारं यः पश्यति पूर्वोक्तरीत्या स एव सर्वत्र समं पश्यतीति पूर्वेणान्वयः ॥२९॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यदा भूत-पृथग्-भावम् एकस्थमनुपश्यति ।  
-तत एव च विस्तारं ब्रह्म सम्पद्यते तदा ॥ ३० ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/30_prakRtyaiva_cha/)
 
-For seeing the Lord dwelling alike everywhere, one doth not destroy himself by himself, and then reacheth the highest goal.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/30_prakRtyaiva_cha.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/30_prakRtyaiva_cha.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/30_prakRtyaiva_cha.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/30_prakRtyaiva_cha.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.31" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/31_yadA.md">
 
-यदा भूतपृथग्भावमेकस्थमनुपश्यति ।  
-तत एव च विस्तारं ब्रह्म सम्पद्यते तदा ॥ ३० ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.31 …{Loading}…</h2></summary>
+
+यदा भूत-पृथग्-भावम्  
++++(प्रकृतिस्थत्वाद्)+++ एक-स्थम् अनुपश्यति।  
+तत एव च विस्तारं +++(अनुपश्यति)+++,  
+**ब्रह्म सम्पद्यते** तदा॥13.31॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जिस क्षण यह पुरुष भूतोंके पृथक्-पृथक् भावको एक परमात्मामें ही स्थित तथा उस परमात्मासे ही सम्पूर्ण भूतोंका विस्तार देखता है,[१_३०] उसी क्षण वह सच्चिदानन्दघन ब्रह्मको प्राप्त हो जाता है॥३०॥  
-सम्बन्ध—इस प्रकार आत्माको सब प्राणियोंमें समभावसे स्थित, निर्विकार और अकर्ता बतलाया जानेपर यह शंका होती है कि समस्त शरीरोंमें रहता हुआ भी आत्मा उनके दोषोंसे निर्लिप्त और अकर्ता कैसे रह सकता है; इस शंकाका निवारण करनेके लिये अब भगवान्—इस अध्यायके तीसरे श्लोकमें जो ‘यत्प्रभावश्च’ पदसे क्षेत्रज्ञका प्रभाव सुननेका संकेत किया गया था, उसके अनुसार—तीन श्लोकोंद्वारा आत्माके प्रभावका वर्णन करते हैं—
-</details>
-
-[१_३०]:यह श्लोक श्वेताश्वतरोपनिषद् (३।१६)-में अक्षरशः आया है।
-
-<details><summary>Misc Detail</summary>
-
-_अनादित्वान्निर्गुणत्वात् परमात्मायमव्ययः_ २_ ।_
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-ननु कथं प्रकृतेरेव कर्तृत्वं नत्वात्मन इत्याशङ्क्याह -- यदेति। भूतानां वियदादीनां जरायुजादीनां च पृथग्भावं नानाभावेनावस्थानं परिदृश्यमानमिदं यदा एकस्थम् एकस्मिन्नात्मनि स्थितं रज्ज्वां सर्पादिवत्, कनके वा कुण्डलादिवत् विलीनं शास्त्राचार्योपदेशमनुपश्यति। तत एवैकस्मात् विस्तारं च भूतपृथग्भावस्य व्युत्थानावस्थामनु स्वप्नादिवत् पश्यति, तदा ब्रह्म सम्पद्यते ब्रह्मैव भवति। अयं भावः- कर्तृत्वं हि क्रियावत्त्वं क्रिया च परिस्पन्दः, स च परिच्छन्नस्य पृथग्भूतस्य प्राकृतस्य बुद्ध्यादेरेव सम्भवति, न तु व्यापकस्य सर्वभूतपृथग्भावग्रसिष्णोरात्मन इति ॥३०॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते ॥ ३१ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/31_yadA/)
 
-शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते ॥ ३१ ॥
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/31_yadA.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/31_yadA.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/31_yadA.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/31_yadA.md"></div>
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.32" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/32_anAditvAnnirguNat.md">
 
-हे अर्जुन! अनादि होनेसे और निर्गुण होनेसे यह अविनाशी परमात्मा[३_३१] शरीरमें स्थित होनेपर भी वास्तवमें न तो कुछ करता है और न लिप्त ही होता है[४_३१]॥३१॥  
-सम्बन्ध—शरीरमें स्थित होनेपर भी आत्मा क्यों नहीं लिप्त होता? इसपर कहते हैं—
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.32 …{Loading}…</h2></summary>
+
+अनादित्वान् निर्गुणत्वात्  
+परमात्मा ऽयम् अव्ययः।  
+शरीर-स्थोऽपि कौन्तेय  
+**न करोति न लिप्यते**॥13.32॥
+
 </details>
 
-[३_३१]:यहाँ ‘ज्ञेयम्’ पद सच्चिदानन्दघन निर्गुण और सगुण ब्रह्मका वाचक है, क्योंकि इसी प्रकरणमें स्वयं भगवान्‌ने ही उसको निर्गुण और गुणोंका भोक्ता बतलाया है।
-
-[४_३१]:जहाँ किसी प्रकारका शोर—गुल या भीड़भाड़ न हो, जहाँ दूसरा कोई न रहता हो, जहाँ रहनेमें किसीको भी आपत्ति या क्षोभ न हो, जहाँ किसी प्रकारकी गंदगी न हो, जहाँ काँटे-कंकड़ और कूड़ा-कर्कट न हों, जहाँका प्राकृतिक दृश्य सुन्दर हो, जल, वायु और वातावरण निर्मल और पवित्र हों, किसी प्रकारकी बीमारी न हो, हिंसक प्राणियोंका और हिंसाका अभाव हो और जहाँ स्वाभाविक ही सात्त्विकताके परमाणु भरे हों, ऐसे देवालय, तपोभूमि, गंगा आदि पवित्र नदियोंके तट और पवित्र वन, गिरि-गुहा आदि निर्जन एकान्त और शुद्ध देशको ‘विविक्तदेश’ कहते हैं तथा ज्ञानको प्राप्त करनेकी साधनाके लिये ऐसे स्थानमें निवास करना ही उसका सेवन करना है।
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अनादित्वान्निर्गुणत्वात्परमात्मायमव्ययः।  
-शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते ॥३१॥
-</details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-नन्वात्मनो विभुत्वेन रूपेण कर्तृत्वं मा स्वीकारि देहाद्यवच्छिन्नेन तु रूपेण तद्वक्तव्यमन्यथानुभवविरोधादित्याशङ्क्याह -- अनादित्वादिति। अयं सर्वेषां प्राणिनां नित्यापरोक्षः परमो देहादिभ्योऽपरमेभ्य आत्मभ्योऽन्यः कोशपञ्चकातीत आत्मा परमात्मा। अव्ययः न व्येति परिच्छिद्यते देशतः कालतो वस्तुतश्चेत्यव्ययः। अव्ययत्वे हेतुः -- अनादित्वादिति। यद्धि आदिमदाकाशादि तद्व्येति न त्वयं व्येति अनादित्वात्। नन्वनादिभावस्यानन्त्यनियमेनात्मनः कालतः परिच्छेदो मास्तु। तथा देशतः परिच्छिन्नस्य नाशावश्यम्भावादनादित्वायोगाच्च देशतोऽपि परिच्छेदो ब्रह्मणो मास्तु। ननु परमाणुवद्भविष्यतीति चेन्न। दशदिगवच्छेद्यप्रदेशभेदवतो द्रव्यस्य निरवयवत्वरूपाणुत्वासिद्धेः। नहि परमाणोः पूर्वदिगवच्छिन्नो भागः पश्चिमया व्यवच्छेत्तुं शक्यते अनुभवविरोधात्। देशतः परिच्छेदाभावादेव सजातीयविजातीयवस्तुसद्भावकृतः,परिच्छेदोऽपि मास्तु तथापि विचित्रशक्तियुक्तस्याभिनवप्रपञ्चरचनापटीयसः परस्य सर्वेश्वरत्वसर्वज्ञत्वादिगुणयुक्तस्य स्वगतभेदोऽवश्यम्भावी। स्वशक्तिमायावच्छिन्नेन रूपेण जगत्कर्तृत्वं देहावच्छेदेनाग्निहोत्रादिकर्तृत्वं चावश्यं वक्तव्यमित्याशङ्क्याह -- निर्गुणत्वादिति। यो हि गुणवानाकाशादिः स संयोगं विभागं वोपाधिं प्राप्य स्वगुणं शब्दमाविष्करोति न तु स्वस्मिन्नसन्तं स्पर्शं केनचिदप्युपाधिना दर्शयितुमीष्टे। एवम् आत्मा सर्वगुणहीनः सत्यप्यवच्छेदलाभे कर्तृत्वादिकं गुणमाविष्कर्तुं न समर्थ इति। फलितमाह -- शरीरस्थोऽपीति। स्पष्टार्थमेतत् ॥३१॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यथा सर्वगतं सौक्ष्म्यादाकाशं नोपलिप्यते।  
-सर्वत्रावस्थितो देहे तथाऽऽत्मा नोपलिप्यते ॥ ३२ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/32_anAditvAnnirguNat/)
 
-He seeth (truly) who seeth all actions to be wrought by nature alone in every way and the self likewise to be not the doer. When one seeth the diversity of entities as existing in one, and the issue (everything) from that (One), then is one said to attain to Brahma. This inexhaustible Supreme Self, O son of Kunti, being without beginning and without attributes, doth not act, nor is stained even when stationed in the body. As space, which is ubiquitous, is never, in consequence of its subtlety tainted, so the soul, stationed in every body, is never tainted.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/32_anAditvAnnirguNat.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/32_anAditvAnnirguNat.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/32_anAditvAnnirguNat.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/32_anAditvAnnirguNat.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.33" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/33_yathA_sarvagatam.md">
 
-यथा सर्वगतं सौक्ष्म्यादाकाशं नोपलिप्यते।  
-सर्वत्रावस्थितो देहे तथाऽऽत्मा नोपलिप्यते ॥ ३२ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.33 …{Loading}…</h2></summary>
+
+यथा सर्व-गतं सौक्ष्म्याद्  
+आकाशं नोपलिप्यते।  
+सर्वत्रावस्थितो देहे  
+तथा **ऽऽत्मा नोपलिप्यते**॥13.33॥+++(5)+++
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-जिस प्रकार सर्वत्र व्याप्त आकाश सूक्ष्म होनेके कारण लिप्त नहीं होता, वैसे ही देहमें सर्वत्र स्थित आत्मा निर्गुण होनेके कारण देहके गुणोंसे लिप्त नहीं होता[५_३२]॥  
-सम्बन्ध—शरीरमें स्थित होनेपर भी आत्मा कर्ता क्यों नहीं है? इसपर कहते हैं—
-</details>
-
-[५_३२]:जो वस्तु प्रमाणोंद्वारा सिद्ध की जाती है, उसे ‘सत्’ कहते हैं। स्वतः प्रमाण नित्य अविनाशी परमात्मा किसी भी प्रमाणद्वारा सिद्ध नहीं किया जा सकता; क्योंकि परमात्मासे ही सबकी सिद्धि होती है, परमात्मातक किसी भी प्रमाणकी पहुँच नहीं है। वह प्रमाणोंद्वारा जाननेमें आनेवाली वस्तुओंसे अत्यन्त विलक्षण है, इसलिये परमात्माको ‘सत्’ नहीं कहा जा सकता तथा जिस वस्तुका वास्तवमें अस्तित्व नहीं होता, उसे ‘असत्’ कहते हैं; किंतु परब्रह्म परमात्माका अस्तित्व नहीं है, ऐसी बात नहीं है। वह अवश्य है और वह है—इसीसे अन्य सबका होना भी सिद्ध होता है; अतः उसे ‘असत्’ भी नहीं कहा जा सकता। इसीलिये परमात्मा ‘सत्’ और ‘असत्’ दोनोंसे ही परे है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-निर्गुणत्वान्न करोतीति सिद्धम्। असङ्गत्वान्नोपलिप्यत इत्याह -- यथेति। यथा आकाशो धूमादिना न लिप्यते सौक्ष्म्यादसङ्गस्वभावत्वात्। एवमात्मा पुण्यपापादिना नोपलिप्यत इत्यर्थः ॥३२॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-यथा प्रकाशयत्येकः कृत्स्नं लोकमिमं रविः।  
-क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत ॥ ३३ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/33_yathA_sarvagatam/)
 
-As the single Sun lights up the entire world, so the Spirit, O Bharata, lights up the entire (sphere of) matters.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/33_yathA_sarvagatam.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/33_yathA_sarvagatam.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/33_yathA_sarvagatam.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/33_yathA_sarvagatam.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.34" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/34_yathA_prakAshayat.md">
 
-यथा प्रकाशयत्येकः कृत्स्नं लोकमिमं रविः।  
-क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत ॥ ३३ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.34 …{Loading}…</h2></summary>
+
+यथा **प्रकाशयत्य् एकः**  
+कृत्स्नं लोकम् इमं रविः।  
+**क्षेत्रं क्षेत्री** तथा कृत्स्नं  
+प्रकाशयति भारत॥13.34॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
-
-हे अर्जुन! जिस प्रकार एक ही सूर्य इस सम्पूर्ण ब्रह्माण्डको प्रकाशित करता है, उसी प्रकार एक ही आत्मा सम्पूर्ण क्षेत्रको प्रकाशित करता है[६_३३]॥३३॥  
-सम्बन्ध—तीसरे श्लोकमें जिन छः बातोंको कहनेका भगवान्‌ने संकेत किया था, उनका वर्णन करके अब इस अध्यायमें वर्णित समस्त उपदेशको भलीभाँति समझनेका फल परब्रह्म परमात्माकी प्राप्ति बतलाते हुए अध्यायका उपसंहार करते हैं—
-</details>
-
-[६_३३]:भगवान् ही सर्वश्रेष्ठ हैं और वे ही हमारे स्वामी, शरण ग्रहण करनेयोग्य, परम गति, परम आश्रय, माता-पिता, भाई-बन्धु, परम हितकारी, परम आत्मीय और सर्वस्व हैं; उनको छोड़कर हमारा अन्य कोई भी नहीं है—इस भावसे जो भगवान्‌के साथ अनन्य सम्बन्ध है, उसका नाम ‘अनन्य योग’ है तथा इस प्रकारके सम्बन्धसे केवल भगवान्‌में ही अटल और पूर्ण विशुद्ध प्रेम करके निरन्तर भगवान्‌का ही भजन, ध्यान करते रहना ही अनन्य योगके द्वारा भगवान्‌में अव्यभिचारिणी भक्ति करना है।
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-न करोति न लिप्यत इति द्वयमपि दृष्टान्तान्तरेण प्रतिपादयति -- यथेति। यथा सूर्यः स्वसत्तामात्रेण विश्वं प्रकाशयति नतु व्यापाराविष्टतया कुविन्द इव पटम्। यथा चैष प्रकाश्यधर्मैर्दुर्गन्धादिभिर्न लिप्यते एवमयं क्षेत्री क्षेत्रज्ञः सूर्यवदेक एव सन्ननेकधा भूतं क्षेत्रं महाभूतानीत्यादिना चतुर्विंशतितत्त्वात्मकमिच्छाद्वेषादिविकारयुक्तमुक्तं तत्स्वसत्तामात्रेण प्रकाशयति हे भारत ! न तु व्यापारविष्टतया तत्सम्पादयति। तद्धर्मैर्वा पुण्यपापादिभिर्न लिप्यते। सूर्यदृष्टान्तेनैकत्वमकर्तृत्वप्रयुक्तमलेपत्वं च दर्शितम्। तथा च श्रुतयः “यथा ह्ययं ज्योतिरात्मा विवस्वानपो भिन्ना बहुरूपोऽनुगच्छन्। उपाधिना क्रियते भेदरूपो देवः क्षेत्रेष्वेवमजोऽयमात्मा ।”, “सूर्यो यथा सर्वलोकस्य चक्षुर्न लिप्यते चाक्षुषैर्बाह्यदोषैः। एकस्तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः” इति ॥३३॥
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-क्षेत्र-क्षेत्रज्ञयोर् एवमन्तरं ज्ञानचक्षुषा ।  
-भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम् ॥ ३४ ॥
-</details>
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/34_yathA_prakAshayat/)
 
-They that, by the eye of knowledge, know the distinction between matter and spirit, and the deliverance from the nature of all entities, attain to the Supreme.
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/34_yathA_prakAshayat.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/34_yathA_prakAshayat.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/34_yathA_prakAshayat.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/34_yathA_prakAshayat.md"></div>
 </details>
 
-<details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
+<div class="js_include" newLevelForH1="2" title="विश्वास-प्रस्तुतिः - 13.35" url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/13_xetra-xetrajna-yogaH/35_xetra-xetraJNayor.md">
 
-क्षेत्रक्षेत्रज्ञयोरेवमन्तरं ज्ञानचक्षुषा ।  
-भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम् ॥ ३४ ॥
+<details open><summary><h2>विश्वास-प्रस्तुतिः - 13.35 …{Loading}…</h2></summary>
+
+क्षेत्र-क्षेत्रज्ञयोर् एवम्  
+अन्तरं ज्ञान-चक्षुषा।  
+भूत-प्रकृति-मोक्षं +++(अमानित्वादि पूर्वोक्तं कर्म)+++ च  
+**ये विदुर् यान्ति ते परम्**॥13.35॥
+
 </details>
 
-<details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
+</div>
 
-इस प्रकार क्षेत्र और क्षेत्रज्ञके भेदको तथा कार्यसहित प्रकृतिसे मुक्त होनेको जो पुरुष ज्ञाननेत्रोंद्वारा तत्त्वसे जानते हैं,[१_३४] वे महात्माजन परम ब्रह्म परमात्माको प्राप्त होते हैं॥३४॥
+<details><summary>सर्वाष् टीकाः</summary>
+
+[विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/13_xetra-xetrajna-yogaH/35_xetra-xetraJNayor/)
+
+<div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/35_xetra-xetraJNayor.md"></div>
+
+<div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/35_xetra-xetraJNayor.md"></div>
+
+<div class="js_include collapsed" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/35_xetra-xetraJNayor.md"></div>
+
+<div class="js_include collapsed" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/35_xetra-xetraJNayor.md"></div>
 </details>
 
-[१_३४]:सम्पूर्ण जगत्‌में और इसके बाहर ऐसी कोई भी जगह नहीं है जहाँ परमात्मा न हों। इसलिये वह अत्यन्त समीपमें भी है और दूरमें भी है; क्योंकि जिसको मनुष्य दूर और समीप मानता है, उन सभी स्थानोंमें वह विज्ञानानन्दघन परमात्मा सदा ही परिपूर्ण है। इसलिये इस तत्त्वको समझनेवाले श्रद्धालु मनुष्योंके लिये वह परमात्मा अत्यन्त समीप है और अश्रद्धालुके लिये अत्यन्त दूर है।
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 
@@ -1139,20 +913,15 @@ They that, by the eye of knowledge, know the distinction between matter and spir
 
 इस प्रकार श्रीमहाभारत भीष्मपर्वके श्रीमद्भगवद्‌गीतापर्वके अन्तर्गत ब्रह्मविद्या एवं योगशास्त्ररूप श्रीमद्भगवद्‌गीतोपनिषद्, श्रीकृष्णार्जुनसंवादमें क्षेत्रक्षेत्रज्ञविभागयोग नामक तेरहवाँ अध्याय पूरा हुआ॥१३॥ भीष्मपर्वमें सैंतीसवाँ अध्याय पूरा हुआ॥३७॥
 </details>
-
-<details><summary>नील-कण्ठ–चतुर्-धरः</summary>
-
-अध्यायार्थं कृत्स्नमुपसंहरति -- क्षेत्रेति। क्षेत्रक्षेत्रज्ञयोः पूर्वोक्तयोरेवमुक्तरीत्या अन्तरं भेदं जडत्वाजडत्वकर्तृत्वाकर्तृत्वविकारित्वाविकारित्वकृतं वैलक्षण्यं ज्ञानचक्षुःशास्त्राचार्योपदेशात्मप्रत्ययजनितेन ज्ञानचक्षुषा ये विदुस्ते परं मोक्षं यान्ति प्राप्नुवन्ति। किं साङ्ख्यानामिवास्माकमपि गुणपुरुषान्तरज्ञानादेव कैवल्यमुच्यत इत्याशङ्क्याह -- भूतप्रकृतिमोक्षमिति। भूतानां वियदादीनां प्रकृतिरुपादानं त्रिगुणात्मिका अविद्या, तस्या विद्यया मोक्षं निरन्वयोच्छेदं च ये विदुस्त एव परं यान्ति न तु क्षेत्रक्षेत्रज्ञयोरन्तरमात्रविद इत्यर्थः। यद्येका सत्या विभ्वी च प्रकृतिस्तर्हि विभूनामलिप्तदृशां बहूनां पुरुषाणां मुक्तानामपि तद्दर्शनमपरिहार्यम्। तथा च तेषामपि बन्धप्रसक्तिः। यदि तु मिथ्या तर्हि यस्यैवात्मसाक्षात्कारो जातस्तद्दृष्ट्या सर्वथैव रज्जूरगवद्बाधिता कालत्रयेऽपि नास्ति इतरेषां त्वनादिरनन्तास्त्येवेति वक्तुं शक्यम्। तस्मान्न प्रकृतिपुरुषान्तरज्ञानमात्रात्कैवल्यं किन्तु प्रकृतिबाधेन पुरुषज्ञानात् सर्पबाधेन रज्जुदर्शनाद्भयनिवृत्तिवद्बन्धनिवृत्तिरिति सिद्धम् ॥३४॥
-</details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details><summary>गोरक्षपुर-टिप्पनी (परिशिष्टम्)</summary>
+
+<details><summary>उद्धृतं मूलम् (गोरक्षपुर-टिप्पनी)</summary>
 
 मूलप्रकृतिरविकृतिर् महदाद्याः प्रकृतिविकृतयः सप्त ।  
 षोडशकस्तु विकारो न प्रकृतिर्न विकृतिः पुरुषः॥
 </details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1163,7 +932,6 @@ They that, by the eye of knowledge, know the distinction between matter and spir
 <details><summary>सूचना (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 (सांख्यकारिका ३)
-</details>
 </details>
 
 अर्थात् एक मूल प्रकृति है, वह किसीकी विकृति (विकार) नहीं है। महत्तत्त्व, अहंकार और पंचतन्मात्राएँ (शब्द, स्पर्श, रूप, रस और गन्धतन्मात्रा)—ये सात प्रकृति-विकृति हैं अर्थात् ये सातों पंचभूतादिके कारण होनेसे ‘प्रकृति’ भी हैं और मूल प्रकृतिके कार्य होनेसे ‘विकृति’ भी हैं। पंचज्ञानेन्द्रिय, पंचकर्मेन्द्रिय और मन—ये ग्यारह इन्द्रिय और पंचमहाभूत—ये सोलह केवल विकृति (विकार) हैं, वे किसीकी प्रकृति अर्थात् कारण नहीं हैं। इनमें ग्यारह इन्द्रिय तो अहंकारके तथा पाँच स्थूल महाभूत पंचतन्मात्राओंके कार्य हैं; किंतु पुरुष न किसीका कारण है और न किसीका कार्य है, वह सर्वथा असंग है।
@@ -1180,17 +948,12 @@ They that, by the eye of knowledge, know the distinction between matter and spir
 
 यद्यपि गीताके नवम अध्यायके उन्नीसवें श्लोकमें तो भगवान्‌ने कहा है कि ‘सत्’ भी मैं हूँ और ‘असत्’ भी मैं हूँ और यहाँ यह कहते हैं कि उस जाननेयोग्य परमात्माको न ‘सत्’ कहा जा सकता है और न ‘असत्’; किंतु वहाँ विधिमुखसे वर्णन है, इसलिये भगवान्‌का यह कहना कि ‘सत्’ भी मैं हूँ और ‘असत्’ भी मैं हूँ, उचित ही है। पर यहाँ निषेधमुखसे वर्णन है, किंतु वास्तवमें उस परब्रह्म परमात्माका स्वरूप वाणीके द्वारा न तो विधिमुखसे बतलाया जा सकता है और न निषेधमुखसे ही। उसके विषयमें जो कुछ भी कहा जाता है, सब केवल शाखाचन्द्रन्यायसे उसे लक्ष्य करानेके लिये ही है, उसके साक्षात् स्वरूपका वर्णन वाणीद्वारा हो ही नहीं सकता। श्रुति भी कहती है—‘यतो वाचो निवर्तन्ते अप्राप्य मनसा सह’ (तैत्तिरीय उप० २।९), अर्थात् ‘मनके सहित वाणी जिसे न पाकर वापस लौट आती है (वह ब्रह्म है)।’ इसी बातको स्पष्ट करनेके लिये यहाँ भगवान्‌ने निषेधमुखसे कहा है कि वह न ‘सत्’ कहा जाता है और न ‘असत्’ ही। अर्थात् मैं जिस ज्ञेयवस्तुका वर्णन करना चाहता हूँ, उसका वास्तविक स्वरूप तो मन-वाणीका अविषय है; अतः उसका जो कुछ भी वर्णन किया जायगा, उसे उसका तटस्थ लक्षण ही समझना चाहिये।
 
-<details><summary>सर्वाष् टीकाः</summary>
-
 <details><summary>Misc Detail</summary>
 
 अपाणिपादो जवनो ग्रहीता पश्यत्यचक्षुः स शृणोत्यकर्णः। (श्वेताश्वतरोपनिषद् ३।१९)
 </details>
-</details>
 
 ‘वह परमात्मा बिना पैर-हाथके ही वेगसे चलता और ग्रहण करता है तथा बिना नेत्रोंके देखता और बिना कानोंके ही सुनता है।’ अतएव उसका स्वरूप अलौकिक है, इस वर्णनमें यही बात समझायी गयी है।
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Misc Detail</summary>
 
@@ -1200,7 +963,6 @@ They that, by the eye of knowledge, know the distinction between matter and spir
 <details><summary>सूचना (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 (सांख्यकारिका २२)
-</details>
 </details>
 
 ‘प्रकृतिसे महत्तत्त्व (समष्टिबुद्धि)-की यानी बुद्धितत्त्वकी, उससे अहंकारकी और अहंकारसे पाँच तन्मात्राएँ, एक मन और दस इन्द्रियाँ—इन सोलहके समुदायकी उत्पत्ति हुई तथा उन सोलहमेंसे पाँच तन्मात्राओंसे पाँच स्थूल भूतोंकी उत्पत्ति हुई।’
@@ -1270,3 +1032,4 @@ They that, by the eye of knowledge, know the distinction between matter and spir
 इस श्लोकमें ‘भूत’ शब्द प्रकृतिके कार्यरूप समस्त दृश्यवर्गका और ‘प्रकृति’ उसके कारणका वाचक है। अतः कार्यसहित प्रकृतिसे सर्वथा मुक्त हो जाना ही ‘भूतप्रकृतिमोक्ष’ है तथा उपर्युक्त प्रकारसे क्षेत्र और क्षेत्रज्ञके भेदको जाननेके साथ-साथ जो क्षेत्रज्ञका प्रकृतिसे अलग होकर अपने वास्तविक परमात्मस्वरूपमें अभिन्न-भावसे प्रतिष्ठित हो जाना है, यही कार्यसहित प्रकृतिसे मुक्त हो जानेको जानना है।
 
 अभिप्राय यह है कि जैसे स्वप्नमें मनुष्यको किसी निमित्तसे अपनी जाग्रत्-अवस्थाकी स्मृति हो जानेसे यह मालूम हो जाता है कि यह स्वप्न है, अतः अपने असली शरीरमें जग जाना ही इसके दुःखोंसे छूटनेका उपाय है—इस भावका उदय होते ही वह जग उठता है; वैसे ही ज्ञानयोगीका क्षेत्र और क्षेत्रज्ञकी विलक्षणताको समझकर साथ-ही-साथ जो यह समझ लेना है कि अज्ञानवश क्षेत्रको सच्ची वस्तु समझनेके कारण ही इसके साथ मेरा सम्बन्ध-सा हो रहा था। अतः वास्तविक सच्चिदा-नन्दघन परमात्मस्वरूपमें स्थित हो जाना ही इससे मुक्त होना है; यही उसका कार्यसहित प्रकृतिसे मुक्त होनेको जानना है।
+</details>

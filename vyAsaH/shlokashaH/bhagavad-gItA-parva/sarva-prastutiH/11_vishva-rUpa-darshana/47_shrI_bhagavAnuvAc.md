@@ -18,7 +18,7 @@ title = "47 श्री भगवानुवाच"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/47_shrI_bhagavAnuvAc.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
-<details open><summary>मूलम् - प्रसिद्धम्</summary>
+<details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
 श्री भगवानुवाच  
 मया प्रसन्नेन तवार्जुनेदं  
@@ -29,9 +29,9 @@ title = "47 श्री भगवानुवाच"
 
 <details><summary>मूलम् - अभिनवगुप्तः</summary>
 
-दिव्यानि कर्माणि तवाद्भुतानि
-पूर्वाणि पूर्वेऽप्यृषयः स्मरन्ति ।
-नान्योऽस्ति कर्ता जगतस्त्वमेको
+दिव्यानि कर्माणि तवाद्भुतानि  
+पूर्वाणि पूर्वेऽप्यृषयः स्मरन्ति ।  
+नान्योऽस्ति कर्ता जगतस्त्वमेको  
 धाता विधाता च विभुर्भवश्च ॥
 </details>
 </details>
@@ -46,6 +46,7 @@ title = "47 श्री भगवानुवाच"
 ॥11.47॥ श्री-भगवान् उवाच -- **यन् मे तेजोमयं** तेजो-राशिं
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Lord said The 'luminous' form of Mine is a mass of luminosity.
@@ -60,6 +61,7 @@ The Lord said The 'luminous' form of Mine is a mass of luminosity.
 **विश्वं** सर्वात्म-भूतम्
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is 'universal' i.e., constitutes the Self of the universe.
@@ -75,6 +77,7 @@ It is 'universal' i.e., constitutes the Self of the universe.
 **अनन्तम्** अन्त-रहितम्; प्रदर्शनार्थम् इदम् -- आदि-मध्यान्त-रहितम्;
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is 'infinite', endless. This is illustrated by describing it as having no beginning, middle or end.
@@ -89,6 +92,7 @@ It is 'infinite', endless. This is illustrated by describing it as having no beg
 **आद्यं** मद्-व्यतिरिक्तस्य कृत्स्नस्यादि-भूतं
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is 'primeval,' namely, it constitutes the foundation of all beings other than Myself.
@@ -103,6 +107,7 @@ It is 'primeval,' namely, it constitutes the foundation of all beings other than
 **त्वद्-अन्येन** केनापि **न दृष्ट-पूर्वं रूपं**
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It has nevr been seen before by any one other than you.
@@ -117,6 +122,7 @@ It has nevr been seen before by any one other than you.
 तद् इदं **प्रसन्नेन मया** मद्-भक्ताय ते **दर्शितम् आत्म-योगात्** आत्मनः सत्य-सङ्कल्पत्व-योगात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Such a form is now revealed to you, who are My devotee, by Me who am gracious, by My own Yoga, namely, by the power of willing the truth associated with Me.
@@ -132,6 +138,7 @@ Such a form is now revealed to you, who are My devotee, by Me who am gracious, b
 अनन्य-भक्ति-व्यतिरिक्तैः सर्वैर् अप्य् उपायैर् यथावद् अवस्थितो ऽहं द्रष्टुं न शक्य इत्याह --
 
 <details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna proceeds to say, 'It is not possible that I can be realised as I am, through any means except exclusive Bhakti.'
@@ -142,6 +149,18 @@ Sri Krsna proceeds to say, 'It is not possible that I can be realised as I am, t
 <details><summary>Govindacharya</summary>
 
 'In graceful response, Arjuna! this Form of Mine, transcendent, has by My will, to thee been unveiled; (Form) Glorious, all-Souled, Infinite, and First, and Such as not seen before by other than thee.
+
+The Blessed Lord said:
+
+Tejo-maya=Glorious=a mass of light or flood of brilliant light.
+
+Viṣvam = All-Soul, or pervading all things as Spirit. Anantam = Endless = Infinite; meaning having neither beginning nor middle nor end.
+
+Ādyam = First = He Who is Prior to all else besides Me.
+
+Thou art My votary (bhakta). To thee therefore has been revealed, out of grace, a Spectacle never before been witnessed by any other.
+
+Ātma-yoga = Own free-will = Immutable or Infallible will.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -343,6 +362,13 @@ Bhagavan does have any defect of the nature of वैषम्य or partialty a
 
 Page 76 of 89
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “O Arjuna! It is only because of My grace, this Supreme Form of Mine, full of effulgence, Universal (spreading over all the Universes), Infinite (with NO beginning, middle or end – aadhi-maDhy-antha-rahitha), Primeval (the root-cause of everything), Never-Seen-Before by anyone other than you, is revealed to you, through My own Free-Will.
+
+(Bhagavaan Sri-Krishna is Sarva-Swathanthra and there is nothing to stop Him from exercising His Free-Will. Even though the Supreme Lord Sri-Krishna did show His Universal Form, a couple of times before, once before to YaSodha, and another time to DhRutharaashtra, those forms are very different compared to this Most astonishing form, now shown to Arjuna. That is why, Bhagavaan Sri-Krishna says – adhRushta puurvam thvath-anyena – never-seen-before by anyone other than you, Arjuna).
+</details>
 </details>
 
 </div>
@@ -353,88 +379,87 @@ Page 76 of 89
 <details><summary>शङ्करः</summary>
 
 ॥11.47॥ --,**मया प्रसन्नेन;** प्रसादो नाम त्वयि अनुग्रह-बुद्धिः;  
-तद्वता प्रसन्नेन मया **तव** हे **अर्जुन; इदं परं रूपं** विश्वरूपं **दर्शितम् आत्म-योगात्** आत्मनः ऐश्वर्यस्य सामर्थ्यात्।  
-**तेजोमयं** तेजः-प्रायं **विश्वं** समस्तम् अनन्तम् अन्तरहितं आदौ भवम् **आद्यं यत्** रूपं **मे** मम त्वद्-अन्येन **त्वत्तः अन्येन** केनचित् **न दृष्टपूर्वम्**॥  
-आत्मनः मम रूप-दर्शनेन कृतार्थ एव त्वं संवृत्तः इति तत् स्तौति --,
-</details>
+तद्वता प्रसन्नेन मया **तव** हे **अर्जुन; इदं परं रूपं** विश्वरूपं **दर्शितम् आत्म-योगात्** आत्मनः ऐश्वर्यस्य सामर्थ्यात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.47॥ --,**मया प्रसन्नेन;** प्रसादो नाम त्वयि अनुग्रहबुद्धिः; तद्वता प्रसन्नेन मया **तव** हे **अर्जुन; इदं परं रूपं** विश्वरूपं **दर्शितम् आत्मयोगात्** आत्मनः ऐश्वर्यस्य सामर्थ्यात्। **तेजोमयं** तेजःप्रायं **विश्वं** समस्तम् अनन्तम् अन्तरहितं आदौ भवम् **आद्यं यत्** रूपं **मे** मम त्वदन्येन **त्वत्तः अन्येन** केनचित् **न दृष्टपूर्वम्**॥ आत्मनः मम रूपदर्शनेन कृतार्थ एव त्वं संवृत्तः इति तत् स्तौति --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.47 Prasannena, out of grace-grace means the intention of favouring
-you; O Arjuna, idam, this; param, supreme; tejomayam, abundantly
-radiant; visvam, Cosmic, all-comprehensive; anantam, infinite,
-limitless; adyam, primeval-that which existed in the beginning; rupam,
-form, the Cosmic form; yat which form; me, of Mine; na drsta-purvam, has
-not been seen before; tvat-anyena, by anyone other than you; daristam,
-has been shown; tava, to you; maya, by Me-who am racious, being
-possessed of that (intention of favouring you); atma-yogat, through the
-power of My own Yoga, through the power of My own Godhood. 'You have
-certainly got all your ends accomplished by the vision of the form of
-Mine who am the Self \[The word atmanah (who am the Self) does not occur
-in some editions.-Tr.\] .' Saying so, He eulogizes that (vision):
+11.47 Prasannena, out of grace-grace means the intention of favouring you; O Arjuna, idam, this; param, supreme; tejomayam, abundantly radiant; visvam, Cosmic, all-comprehensive; anantam, infinite, limitless; adyam, primeval-that which existed in the beginning; rupam, form, the Cosmic form; yat which form; me, of Mine; na drsta-purvam, has not been seen before; tvat-anyena, by anyone other than you; daristam, has been shown; tava, to you; maya, by Me-who am racious, being possessed of that (intention of favouring you); atma-yogat, through the power of My own Yoga, through the power of My own Godhood. 'You have certainly got all your ends accomplished by the vision of the form of Mine who am the Self \[The word atmanah (who am the Self) does not occur in some editions.-Tr.\] .' Saying so, He eulogizes that (vision):
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.47॥ अर्जुनको भयभीत देखकर; विश्वरूपका उपसंहार करके प्रिय वचनोंसे
-धैर्य देते हुए श्रीभगवान् बोले --, हे अर्जुन प्रसन्न हुए मुझ परमात्माने
--- तुझपर जो अनुग्रहबुद्धि है उसका नाम प्रसाद है उससे युक्त मुझ
-परमेश्वरने -- अपने ऐश्वर्यकी सामर्थ्यसे यह परम श्रेष्ठ तेजोमय -- तेजसे
-परिपूर्ण अनन्त -- अन्तरहित सबसे पहले होनेवाला अनादि विश्वरूप तुझे दिखाया
-है; जो मेरा रूप तेरे सिवा पहले और किसीसे भी नहीं देखा गया।
+॥11.47॥ अर्जुनको भयभीत देखकर; विश्वरूपका उपसंहार करके प्रिय वचनोंसे धैर्य देते हुए श्रीभगवान् बोले --, हे अर्जुन प्रसन्न हुए मुझ परमात्माने -- तुझपर जो अनुग्रहबुद्धि है उसका नाम प्रसाद है उससे युक्त मुझ परमेश्वरने -- अपने ऐश्वर्यकी सामर्थ्यसे यह परम श्रेष्ठ तेजोमय -- तेजसे परिपूर्ण अनन्त -- अन्तरहित सबसे पहले होनेवाला अनादि विश्वरूप तुझे दिखाया है; जो मेरा रूप तेरे सिवा पहले और किसीसे भी नहीं देखा गया।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.47॥ अर्जुनेन स्थाने हृषीकेशेत्यादिनोक्तस्य भगवतो वचनमवतारयति --
-**अर्जुनमिति।** भगवत्प्रसादैकोपायलभ्यं तद्दर्शनमित्याशयेत्यानाह --
-**मयेति।**
+॥11.47॥ अर्जुनेन स्थाने हृषीकेशेत्यादिनोक्तस्य भगवतो वचनमवतारयति -- **अर्जुनमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे अर्जुऩऩे! उऩ्ऩिडम् ऎऩक्कु उळ्ळ अऩुक्किरह पुत् तियिऩाल् पिरसऩ्ऩमडैन्द ऎऩ्ऩाल् ऎऩ्ऩुडैय ऐस्वर्यत्तिऩाल् तेजोमयमाऩ विष्वमायुम्, मुडिवऱ्ऱदायुम्, आदि अऱ्ऱदा युम् उळ्ळ ऎन्द रूबम् उळ्ळदो अदु ऎऩ्ऩुडैयदु। उऩ्ऩैत् तविर मऱ्ऱॊरुवरालुम् पार्क्कप्पडविल्लै।
+
+</details>
+
+</details>
+
+  
+**तेजोमयं** तेजः-प्रायं **विश्वं** समस्तम् अनन्तम् अन्तरहितं आदौ भवम् **आद्यं यत्** रूपं **मे** मम त्वद्-अन्येन **त्वत्तः अन्येन** केनचित् **न दृष्टपूर्वम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवत्प्रसादैकोपायलभ्यं तद्दर्शनमित्याशयेत्यानाह -- **मयेति।**
+
+</details>
+
+</details>
+
+  
+आत्मनः मम रूप-दर्शनेन कृतार्थ एव त्वं संवृत्तः इति तत् स्तौति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ्ऩुडैय (विष्व) रूब तर्सऩत्ताल् नी किरुदार्त्तऩागि विट्टाय् ऎऩ्ऱु अदै तुदि सॆय्गिऱार्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.47॥ एवम् अर्जुनेन प्रार्थितस् तं स्तुवन्भगवानुवाच -- **मयेति त्रिभिः।**
-हे अर्जुन; प्रसन्नेन मया तव तुभ्यम् इदं परं रूपं दर्शितम्।
-आत्म-योगात्स्वसामर्थ्यात्।  
+॥11.47॥ एवम् अर्जुनेन प्रार्थितस् तं स्तुवन्भगवानुवाच -- **मयेति त्रिभिः।** हे अर्जुन; प्रसन्नेन मया तव तुभ्यम् इदं परं रूपं दर्शितम्। आत्म-योगात्स्वसामर्थ्यात्।  
 करुणया न तु तद् दर्शने ऽधिकारो ऽस्ति।  
-तथाच
-प्राग् उक्तम् कर्मण्येवाधिकारस् ते इति।  
-तेजोमयं चिद्-रूपं दिव्यं विश्वं
-विश्वात्मकं आद्यम् अनादि अनन्तं च यत् रूपं त्वद्-अन्येन कदाचिद् अपि न पूर्वं
-दृष्टं दृष्ट-पूर्वम्।
+तथाच प्राग् उक्तम् कर्मण्येवाधिकारस् ते इति।  
+तेजोमयं चिद्-रूपं दिव्यं विश्वं विश्वात्मकं आद्यम् अनादि अनन्तं च यत् रूपं त्वद्-अन्येन कदाचिद् अपि न पूर्वं दृष्टं दृष्ट-पूर्वम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.47॥ अर्जुनं भीतम् उपलक्ष्य विश्वरुपं तिरोधाय प्रिय-वचसा आश्वसयन्
-श्री-भगवान् उवाच -- मया प्रश्न्नेन त्वय्य्-अनुग्रह-बुद्धिमता इदं परं पारमेश्वरं
-रुपं तव दर्शितं।  
-यतस्त्वं फलाभिसंधि-रहितत्वात् शुद्धो मद्भक्त इति
-ध्वनयन् संबोधयति हे ऽर्जुनेति।  
-आत्मनो योगैश्वर्यस्य सामर्थ्योत्तेजोमयं
-तेजः-प्रायं विश्वं समस्तं सर्वात्मकं अनन्तम् अन्त-विधुरं आदि-भवमाद्यं सर्वादौ
-सत् यन् मे विश्वरुपम् इदं त्वद्-अन्येन केनजित्पर्वं न दृष्टम्।
+॥11.47॥ अर्जुनं भीतम् उपलक्ष्य विश्वरुपं तिरोधाय प्रिय-वचसा आश्वसयन् श्री-भगवान् उवाच -- मया प्रश्न्नेन त्वय्य्-अनुग्रह-बुद्धिमता इदं परं पारमेश्वरं रुपं तव दर्शितं।  
+यतस्त्वं फलाभिसंधि-रहितत्वात् शुद्धो मद्भक्त इति ध्वनयन् संबोधयति हे ऽर्जुनेति।  
+आत्मनो योगैश्वर्यस्य सामर्थ्योत्तेजोमयं तेजः-प्रायं विश्वं समस्तं सर्वात्मकं अनन्तम् अन्त-विधुरं आदि-भवमाद्यं सर्वादौ सत् यन् मे विश्वरुपम् इदं त्वद्-अन्येन केनजित्पर्वं न दृष्टम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥11.47॥ इतीति।  
-एवम् अर्जुनेन प्रसादितो भय-बाधितम् अर्जुनम् उपलभ्योपसंहृत्य
-विश्वरूपम् उचितेन वचनेन तम् आश्वासयत् त्रिभिः -- मयेत्यादिना।  
-हे अर्जुन;
-माभैषीः।  
-यतो मया प्रसन्नेन त्वद्-विषय-कृपातिशयवता इदं विश्वरूपात्मकं परं
-श्रेष्ठं रूपं तव दर्शितम् आत्म-योगात् असाधारणान्निज-सामर्थ्यात्।  
-परत्वं
-विवृणोति।  
-तेजोमयं तेजः-प्रचुरं विश्वं समस्तम् अनन्तमाद्यं च यन् मम रूपं
-त्वद्-अन्येन केनापि न दृष्ट-पूर्वं पूर्वं न दृष्टम्।
+एवम् अर्जुनेन प्रसादितो भय-बाधितम् अर्जुनम् उपलभ्योपसंहृत्य विश्वरूपम् उचितेन वचनेन तम् आश्वासयत् त्रिभिः -- मयेत्यादिना।  
+हे अर्जुन; माभैषीः।  
+यतो मया प्रसन्नेन त्वद्-विषय-कृपातिशयवता इदं विश्वरूपात्मकं परं श्रेष्ठं रूपं तव दर्शितम् आत्म-योगात् असाधारणान्निज-सामर्थ्यात्।  
+परत्वं विवृणोति।  
+तेजोमयं तेजः-प्रचुरं विश्वं समस्तम् अनन्तमाद्यं च यन् मम रूपं त्वद्-अन्येन केनापि न दृष्ट-पूर्वं पूर्वं न दृष्टम्।
 </details>
 
 <details><summary>रामरायः - ४७</summary>
@@ -448,6 +473,12 @@ in some editions.-Tr.\] .' Saying so, He eulogizes that (vision):
 <details><summary>Mahadeva Sastri</summary>
 
 By Me, gracious to thee, O Arjuna, this Supreme Form has been shown,—by my sovereign power—full of splendour, the All, the Boundless, the Original Form of Mine, never before seen by any other than thyself.
+
+Seeing Arjuna afraid, the Lord withdrew the Universal Form ; and consoling Arjuna with sweet words, He said :
+
+The Blessed Lord said :
+
+The Lord praises that Form on the ground that ‘Thou (Arjuna) shouldst be considered to have attained all thy ends by this vision of My Form.’
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -477,6 +508,24 @@ By Me, gracious to thee, O Arjuna, this Supreme Form has been shown,—by my sov
 यन् मे रूपं तव दर्शितं तन् मद्-रूप-दर्शनेन कृतार्थो भवसीत्यर्थः ।  
 विश्वरूप-संदर्शनेनार्जुनस्य कृतार्थतां व्यक्तीकरोति—
 </details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे अर्जुन, प्रसन्नेन परं प्रसन्नेनैव मया तव इदं विश्वरूपम् आत्म-योगान्निजासाधारणमायाशक्तिसामर्थ्यादर्शितम् । अतः किमिति त्वं विषेर्थीत्यभिप्रायः । प्रसन्नेनैवेत्येतदुत्तरार्धेनोपपादयति—तेजोमयमिति। यच्चस्मात्कारणात् तेजोमयं विश्वात्मकमनन्तमपरिच्छिन्नम् आद्यं सर्व-कारणं मे रूपं त्वदन्येन केनापि न दृष्टपूर्वं त्वयैव दृष्टम्, तस्मात्त्व-दनुग्रहबुद्धिरूपप्रसादेनैव तवेदं दर्शितमित्यर्थः ।  
+अतो भयं विहाय कृतार्थोऽस्मीति संतोष्टुमेवार्हसीत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+संप्रार्थितो भगवान् देवैरपि दुर्दर्शं रूपं वात्सल्येन मया दर्शितं तत्केनापि भाग्योदयेन त्वया दृष्टं साधनांतरैर्द्रष्टुमशक्यं इति वदन् तमाश्वास्य पूर्वरूपमेव पश्य इत्याह त्रिभिः । मयेति । हे अर्जुन ! मया प्रसन्नेन प्रसादाभिमुखेन मे मम यत् प्रसिद्धं रूपं विश्वरूपं परं केवलं आत्मयोगात् योगमायासामर्थ्यात् तव इदं रूपं दर्शितम् । कथंभूतं रूपम् । आद्यं सर्वकारणम् । पुनः कथंभूतं रूपम् । अनंतं न विद्यते अंतो यस्य तत् अनंतं अपरिच्छिन्नम् । पुनः कथंभूतं रूपम् । विश्वं निरवशेषम् । पुनः कथंभूतं रूपम् । तेजोमयं प्रकाशबहुलं सर्वप्रकाशकम् । पुनः कथंभूतं रूपम् । त्वदन्येन त्वत्तः अन्यः त्वदन्यः तेन त्वदन्येन ब्रह्मादिनापि न दृष्टपूर्वं पूर्वं दृष्टं न भवति तत् न दृष्टपूर्वम् ।  
+मत्कृपां विना अन्यैः साधनैः केनाप्यहं द्रष्टुमशक्य इत्याह । न वेदेति । हे कुरुप्रवीर ! त्वदन्येन त्वत्तः अन्यः त्वदन्यः तेन त्वदन्येन केनचिदपि पुरुषेण नृलोके नृणां मनुष्याणां लोकः नृलोकः तस्मिन् मनुष्यलोके एवंरूपः एवं रूपं यस्य सः एवंरूपः अहं द्रष्टुं अवलोकितुं न शक्यः न समर्थः । एतद्दर्शनं अतिदुर्लभं लब्ध्वा त्वं कृतार्थोसीत्याह । किंच अहं वेदयज्ञा-
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+७ हः पै. भा. - एतदर्जुनस्य वचनं श्रुत्वा श्रीभगवानुवाच- मयेति । आत्मयोगादात्मस्वरूपेण योगस्तस्मात् ।
+
+इदं परमपदप्राप्तिकारणम् ।
 </details>
 </details>
 
@@ -495,9 +544,35 @@ By Me, gracious to thee, O Arjuna, this Supreme Form has been shown,—by my sov
 ॥11.47॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+भक्त्यतिशयोत्पादसाय विश्वरूपदर्शनस्य दौर्लभ्यमुच्यते "मया "इति । तत्र "तेजोमयं विश्वं "इति विश्वात्मकत्वं भगवद्रूपस्योच्यत इत्यन्यथाप्रतीतिनिरासाय विश्वशब्दं स्मृत्यैव व्याचष्टे ॥ विश्वेति ॥ "यन्मे त्वदन्येन न दृष्टपूर्वं "इत्यर्जुनेतरैर्विश्वरूपस्यादृष्टत्वमुच्यते इत्यन्यथाप्रतीतिनिरासायाह ॥ त्वदिति ॥ नात्र विश्वरूपलस्यार्जुनेतरैरदृष्टत्वमुच्यते । प्रत्युतेतः पूर्वं केनापि न दृष्टमित्यनुक्त्वा त्वदन्येनेत्युक्तत्वात् तैनैवेतः पूर्वम् इन्द्रशरीरेण दृष्टमित्येवोच्यते इत्यर्थः । तर्हि ब्रह्मादिभिरपि न दृष्टमित्यपि नाशङ्कनीयम् । त्वदन्येनेत्यर्जुनादधमविवक्षयोक्तत्वादित्याह ॥ त्वदिति ॥ नैतावतऽर्जुनाधमैर्न दृष्टमिति कल्पनीयम् । अधमैरप्यर्जुनवन्न दृष्टमित्यभिप्रायेणैवादृष्टत्वस्योक्तत्वादित्याह ॥ तैरिति ॥ भवेदेवैतद् व्याख्यानं यदि विश्वरूपं ब्रह्मादिभिरिन्द्रेणार्जुनादधमैश्च दृष्टं, इन्द्रेण चार्जुनवदेव दृष्टं, अर्जुनादधमैन्तद्वन्न दृष्टमित्येतत्सिध्येत्, तदेव कुत इत्यत आह ॥ विश्वरूपमिति ॥ इन्द्रस्याधिकदर्शत्वेऽल्पदर्शित्वे वा विशिष्य त्वयेन्द्रशरीरेण द्रष्टमित्युक्तिर्न नम्भवति । आधिक्येऽनुक्तेराधम्ये निषेधस्य चादर्शनात् ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 The Blessed Lord said: By Me graciously has been shown by My own will and power this supreme form, O Arjuna; it is the embodiment of radiance, perfect, unlimited by time and space, the first of all, which form of Mine by any other than thyself was not seen before.
+
+V. By any other……before: by any other lower in the scale of eligibility. Even if any of lower eligibility should have seen, the form is not of this description. By saying "than thyself" what Arjuna as Indra might have seen is comprehended.
+
+The epithet 'Supreme' added to 'this form,' is only with reference to the common ignorant people, for Brahma and others that have attained the light of perfect wisdom see that Krishna and other forms of the Lord are equally supreme. Krishna does not really differ from Visvarupa, but only the vision of the individual differs. (47.)
+
+A. If those inferior to Arjuna could not by themselves see Visvarupa just as Arjuna did, they can do so like him by means of studying the Vedas and by other means. To remove this wrong supposition Sri Krishna says:
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु भक्त्यतिशयोत्पादनाय भगवता विश्वरूप-दर्शनस्य दौर्लभ्यमुच्यते– भगवानुवाच मयेति ॥ आत्मयोगात् स्वसामर्थ्यात् तेजोमयम् अलौकिकतेजःस्वरूपं विश्वं पूर्णगुणम् अनन्तं देशकालापरिच्छिन्नं त्वदन्येन न दृष्टपूर्वम् इत्यनेन ‘तेनैवार्जुनेनेतःपूर्वमिन्द्रशरीरेण दृष्टम्’ इत्युच्यत इति ज्ञायते । ‘त्वदन्येन’ इत्यत्रान्यशब्देन ब्रह्मादिविश्वरूपदर्शिव्यतिरिक्ता अर्जुनादधमा ग्राह्या इत्यन्यत्र स्पष्टम् । यद् रूपं तत् तव परं दर्शितम् इत्यन्वयः । तेन विश्वरूपेतरकृष्णादिरूपेष्वपरत्वशङ्का पराकृता भवति । यद्वा ‘परम् उत्तमम्’ इति विश्वरूपे परत्वोक्तिरज्ञानिविवक्षया, नतु ब्रह्मादिमहाज्ञानिविवक्षया । तेषां कृष्णादावपि परत्वप्रतीतेर् इत्यन्यतोऽवसेयम् ॥ ४७ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" विश्वनामा स भगवान् यतः पूर्णगुणः प्रभुः । " इति पाद्मे । त्वदन्येन न दृष्टपूर्वमित्यनेन तेनैवेन्द्रशरीरेण दृष्टमिति ज्ञायते । त्वदन्येनेति त्वदवरापेक्षया । तैरपि तद्वन्न दृष्टमित्येव । " विश्वरूपं प्रथमतो ब्रह्माऽपश्यच्चतुमुर्खः । तच्छतांशेन रुद्रस्तु तच्छतांशेन वासवः ॥ यथेन्द्रेण पुरा दृष्टमपश्यत् सोऽर्जुनोऽपि सन् । तदन्ये क्रमयोगेन तच्छतांशादिदर्शिनः ॥ " इति ब्रह्माण्‍डे ॥ ४७ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+हे अर्जुन किमिति बिभेति? मया प्रसन्नेन कृपया च तदेव परम् उत्कृष्टमत्यगम्यं विश्वरूपं आत्मयोगात् अदृश्यमपि स्वसामर्थ्यात् दर्शितम्। तेजोमयं प्रकाशात्मकं विश्वं व्यापकम् अनन्तगुणपूर्णं च अनन्तं देशकालादिपरिच्छेदशून्यं यत् इदं रूपम्, एतादृशप्रसादहीनेन त्वदन्येन न दृष्टपूर्वम्। यद्यपि श्रीव्यासप्रसादात् सञ्जयेन, अन्यैरपि भीष्मादिभिः, अन्यैरपि कैश्चिद्रूपं दृष्टम्। तथाऽपि यथाऽर्जुनेन दृष्टं तथाऽन्यैर्न दृष्टम्। अर्जुन इवान्यत्र भगवत्प्रसादस्यासत्त्वात्²। एतद्रूपदर्शनात्मकमतिदुर्लभं मत्प्रसादं लब्ध्वा कृतकृत्य एवासि त्वमित्याह - नेति॥
 </details>
 </details>
 
@@ -541,25 +616,12 @@ The Blessed Lord said: By Me graciously has been shown by My own will and power 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.47॥ श्रीभगवानुवाच -- मयेति त्रिभिः। मया सर्वमूलरूपेण स्वयं
-भगवतांऽशिना कृष्णेन स्वोपनिषत्प्रतिपाद्यस्वरूपेण द्विभुजेन लावण्यजलधिना
-महामनोरमेन गुणातीतेन सर्ववेदान्तवेद्यचरणेन परतत्त्वेन
-स्वाश्रितवात्सल्यकरुणावरुणालयेनाचिन्त्यैश्वरयोगेन प्रसन्नेन
-स्वात्मयोगबलात् परमुत्तमेततदक्षरं विश्वरूपं दर्शितम्। अनेन सदानन्दरूपे
-श्रीकृष्णे तस्मिन् द्विभुज एवेदं सामर्थ्यं यत्स्वरूपान्तरदर्शनमिति
-मूलरूपतयाऽवतारित्वादिति ज्ञापितम्। इत्थमेवोक्तभियुक्तैः -- नान्यावतारे
-सामर्थ्यं यत्कृष्णतनुदर्शनम्। श्रीकृष्ण एव सामर्थ्यं यद्रूपान्तरदर्शनम्
-इति।
+॥11.47॥ श्रीभगवानुवाच -- मयेति त्रिभिः। मया सर्वमूलरूपेण स्वयं भगवतांऽशिना कृष्णेन स्वोपनिषत्प्रतिपाद्यस्वरूपेण द्विभुजेन लावण्यजलधिना महामनोरमेन गुणातीतेन सर्ववेदान्तवेद्यचरणेन परतत्त्वेन स्वाश्रितवात्सल्यकरुणावरुणालयेनाचिन्त्यैश्वरयोगेन प्रसन्नेन स्वात्मयोगबलात् परमुत्तमेततदक्षरं विश्वरूपं दर्शितम्। अनेन सदानन्दरूपे श्रीकृष्णे तस्मिन् द्विभुज एवेदं सामर्थ्यं यत्स्वरूपान्तरदर्शनमिति मूलरूपतयाऽवतारित्वादिति ज्ञापितम्। इत्थमेवोक्तभियुक्तैः -- नान्यावतारे सामर्थ्यं यत्कृष्णतनुदर्शनम्। श्रीकृष्ण एव सामर्थ्यं यद्रूपान्तरदर्शनम् इति।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.47॥ एवं प्रार्थितोऽर्जुनमाश्वासयन् स्वरूपं दर्शयामास; तत्र
-पूर्वमाश्वासनमाह -- श्री भगवानुवाच मयेति। हे अर्जुन मया सर्वदा त्वयि
-प्रसन्नेन आत्मयोगात् स्वकीयत्वयोगाच्च तव परं इच्छया इदं रूपं दर्शितम्।
-कीदृशं तेजोमयं; विश्वं विश्वात्मकम्; अनन्तमन्तरहितम्; आद्यं सनातनं; यत्
-मे रूपं त्वदन्येन त्वां,विना केनाऽपि दृष्टपूर्वं न। तादृशं रूपं
-त्वदिच्छया दर्शितमित्यर्थः।
+॥11.47॥ एवं प्रार्थितोऽर्जुनमाश्वासयन् स्वरूपं दर्शयामास; तत्र पूर्वमाश्वासनमाह -- श्री भगवानुवाच मयेति। हे अर्जुन मया सर्वदा त्वयि प्रसन्नेन आत्मयोगात् स्वकीयत्वयोगाच्च तव परं इच्छया इदं रूपं दर्शितम्। कीदृशं तेजोमयं; विश्वं विश्वात्मकम्; अनन्तमन्तरहितम्; आद्यं सनातनं; यत् मे रूपं त्वदन्येन त्वां,विना केनाऽपि दृष्टपूर्वं न। तादृशं रूपं त्वदिच्छया दर्शितमित्यर्थः।
 </details>
 </details>
 
@@ -569,11 +631,45 @@ The Blessed Lord said: By Me graciously has been shown by My own will and power 
 
 <details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
 
-॥11.47॥ एवं प्रार्थितः सन् तमाश्वासयन् श्रीभगवानुवाच **-- मयेति
-त्रिभिः।** हे अर्चुन; किमिति बिमेषि। यतो मया प्रसन्नेन कृपया तवेदं
-परमुत्तमं रूपं दर्शितम्। आत्मनो मम योगाद्योगमायासामर्थ्यात्। परत्वमेवाह।
-तेजोमयं विश्वं विश्वात्मकनन्तमाद्यं च यन्मम रूपं त्वदन्येन
-त्वादृशाद्भक्तादन्येन न पूर्वं दृष्टं तत्।
+॥11.47॥ एवं प्रार्थितः सन् तमाश्वासयन् श्रीभगवानुवाच **-- मयेति त्रिभिः।** हे अर्चुन; किमिति बिमेषि। यतो मया प्रसन्नेन कृपया तवेदं परमुत्तमं रूपं दर्शितम्। आत्मनो मम योगाद्योगमायासामर्थ्यात्। परत्वमेवाह। तेजोमयं विश्वं विश्वात्मकनन्तमाद्यं च यन्मम रूपं त्वदन्येन त्वादृशाद्भक्तादन्येन न पूर्वं दृष्टं तत्।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/47_shrI_bhagavAnuvAc.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+भो अर्जुन ! द्रष्टुम् इच्छामि ते रूपम् ऐश्वरं पुरुषोत्तम इति त्वत्-प्रार्थनयैवेदं मया मद्-अंशस्य विश्व-रूप-पुरुषस्य रूपं दर्शितम् । कथम् अत्र ते मनः प्रव्यथितम् अभूत् ? यतः प्रसीद प्रसीदेत्य् उक्त्या तन्-मानुषम् एव रूपं मे दिदृक्षसे, तस्मात् किम् इदम् आश्चर्यं ब्रूषे इत्य् आह मयेति । प्रसन्नेनैव मया तव तुभ्यम् एवेदं रूपं दर्शितम् । नान्यस्मै, यतस् त्वत्तो ऽन्येन केनापि एतन् न पूर्वं दृष्टम् । तद् अपि त्वम् एतन् न स्पृहयसि किम् इति भावः ॥४७॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+एवं प्रार्थितो भगवान् उवाच मयेति । हे अर्जुन ! द्रष्टुम् इच्छामि ते रूपम् इत्य् आदि त्वत्-प्रार्थितं प्रसन्नेन मयेदं तेजो-मयं परमैश्वरं रूपं वैदूर्यवद् अभिनेतृ-नटवच् च त्वद्-अभीष्टे कृष्णे मयि स्थितम् एव तव दर्शितम् । आत्म-योगान् निजाचिन्त्य-शक्त्या मे मम यद् रूपं त्वद्-अन्येन जनेन पूर्वं न दृष्टम् । तत्-प्रसङ्गाद् इदानीं त्व् अन्यैर् अपि देवादिभिर् दृष्टं भक्ति-दृश्यं मम तत्-स्वरूपं भक्तं त्वां प्रति प्रदर्शयता मया त्वद्-दृष्टस्य बहु-साक्षिकत्वाय देवादिभ्यो ऽपि भक्तिमद्भ्यः प्रदर्शितम् । यत् तु गज-साह्वये दुर्योधनादिभिर् अपि विश्वरूपं दृष्टं तन् नेदृग्विधम् इति त्वद्-अन्येन न दृष्ट-पूर्वम् इत्य् उक्तम् ॥४७॥
+</details>
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/11_vishva-rUpa-darshana/47_shrI_bhagavAnuvAc.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+एवमर्जुनेन प्रसादितस्तदेव स्वं रूपं दर्शयितुं तावद्विश्वरूपं मया तवानुग्रहायैव दर्शितमित्याश्वासयन् श्रीभगवानुवाच-मयेति त्रिभिः । हे अर्जुन किमिति त्वं भीतोऽसि यतो मया प्रसन्नेन त्वत्प्रसादार्थं तेजोमयं विश्वं सर्वात्मभूतमनन्तमन्तरहितमाद्यं कृत्स्नस्यादिभूतं यत्त्वदन्येन केनापि न दृष्टपूर्वं तदिदं परं श्रेष्ठतरं रूपं तव आत्मयोगात् आत्मनः सत्यसंकल्पत्वयोगाद्दर्शितम् ।
+</details>
+
+<details><summary>वीरशैवभाष्यम्</summary>
+
+एवमर्जुनेन सविनयं प्रार्थितो भगवानुवाच । हे अर्जुन प्रसन्नेन त्वयि अनुग्रहवता मया आत्मयोगात् आत्मवैभवादेव तेजोमयं ज्योतीरूपं विश्वं विश्वरूपं अनन्तं अन्तरहितं आह्यं सर्वेषामप्यादौ भवं इदं परं रूपं
+
+परमात्मस्वरूपं तव तुभ्यं दर्शितम् । यत् रूपं त्वदन्येन त्वद्व्यतिरिक्तेन केनापि न दृष्टपूर्वं पूर्वं न दृष्टं तादृशं रूपं तुभ्यं मया प्रदर्शितम् ॥ ४७ ॥
+</details>
 
 </details>
 
@@ -584,14 +680,12 @@ The Blessed Lord said: By Me graciously has been shown by My own will and power 
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.47 The Lord said By My grace, O Arjuna this Supreme Form, luminous,
-universal, infinite, primal, never seen before by anyone but you, has been revealed to you through My own free will.
+11.47 The Lord said By My grace, O Arjuna this Supreme Form, luminous, universal, infinite, primal, never seen before by anyone but you, has been revealed to you through My own free will.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.47 The Blessed Lord said Out of grace, O Arjuna, this supreme,
-radiant, Cosmic, infinite, primeval form-which (form) of Mine has not been seen before by anyone other than you, has been shown to you by Me through the power of My own Yoga.
+11.47 The Blessed Lord said Out of grace, O Arjuna, this supreme, radiant, Cosmic, infinite, primeval form-which (form) of Mine has not been seen before by anyone other than you, has been shown to you by Me through the power of My own Yoga.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -606,27 +700,59 @@ radiant, Cosmic, infinite, primeval form-which (form) of Mine has not been seen 
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.47 The Blessed Lord said O Arjuna, this Cosmic Form has graciously been shown to thee by Me by My own Yogic power; full of splendour,
-primeval, and infinite, this Cosmic Form of Mine has never been seen before by anyone other than thyself.
+11.47 The Blessed Lord said O Arjuna, this Cosmic Form has graciously been shown to thee by Me by My own Yogic power; full of splendour, primeval, and infinite, this Cosmic Form of Mine has never been seen before by anyone other than thyself.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.47 मया by Me; प्रसन्नेन gracious; तव to thee; अर्जुन O Arjuna; इदम्
-this; रूपम् form; परम् supreme; दर्शितम् has been shown; आत्मयोगात् by My own Yogic power; तेजोमयम् full of splendour; विश्वम् universal;
-अनन्तम् endless; आद्यम् primeval; यत् which; मे of Me; त्वत् from thee;
-अन्येन by another; न not; दृष्टपूर्वम् seen before.Commentary Lord Krishna eulogises the Cosmic Form because Arjuna should be regarded to have achieved all his ends by seeing this Cosmic Form.It is also an inducement to all spiritual aspirants to strive to attain this sublime vision. What they should do is explained by the Lord in verse 53 to 55.
+11.47 मया by Me; प्रसन्नेन gracious; तव to thee; अर्जुन O Arjuna; इदम् this; रूपम् form; परम् supreme; दर्शितम् has been shown; आत्मयोगात् by My own Yogic power; तेजोमयम् full of splendour; विश्वम् universal; अनन्तम् endless; आद्यम् primeval; यत् which; मे of Me; त्वत् from thee; अन्येन by another; न not; दृष्टपूर्वम् seen before.Commentary Lord Krishna eulogises the Cosmic Form because Arjuna should be regarded to have achieved all his ends by seeing this Cosmic Form.It is also an inducement to all spiritual aspirants to strive to attain this sublime vision. What they should do is explained by the Lord in verse 53 to 55.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said : Being pleased, I have shown you, O Arjuna, through My Yoga power, this supreme form of Mine, resplendent, universal, infinite and primeval, which has not been seen before by any one else than you.
+
+Being thus entreated, the Lord cheering up Arjuna said in the three verses beginning with: Being pleased, etc. O Arjuna, why are you afraid when being pleased, out of grace, I have shown you this supreme, excellent, form of Mine through My Yoga power, by virtue of My miraculous power (Yoga-māyā). Its very excellence is being stated: (Which is) resplendent, universal, infinite and primeval and which has not been seen before by any one else than you, by any one else except a devotee like you.
 </details>
 
 <details><summary>Telang</summary>
 
-The Deity said:
-O Arguna! being pleased (with you), I have by my own mystic power shown you this supreme form, full of glory, universal, infinite, primeval, and which has not been seen before by any one else but you, O you hero among the Kauravas!
+The Deity said: O Arguna! being pleased (with you), I have by my own mystic power shown you this supreme form, full of glory, universal, infinite, primeval, and which has not been seen before by any one else but you, O you hero among the Kauravas!
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Graciously have I shown to thee, O Arjuna, this Form supreme, by My own Yoga power, this resplendent, primeval, infinite, universal Form of Mine, which hath not been seen before by anyone else.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(11.47–49)*
+
+Let me once more behold  
+The form I loved of old,  
+Thou of the thousand arms and countless eyes!  
+This frightened heart is fain  
+To see restored again  
+My Charioteer, in Krishna's kind disguise.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+Arjuna, by My favour thou hast seen, This loftiest Form by yoga's self revealed!
+
+Radiant, all-penetrating, endless, first, That none except thyself hath ever seen.(47)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+Arjuna, by My favour thou hast seen This loftiest form by Yoga's self revealed! Radiant; all-penetrating, endless, first, That none except thyself hath ever seen. (47)
+
+**मया** by me; **प्रसन्नेन** (by) pleased; **तव** of (to) thee; **अर्जुन**O Anjnna; **इदं** this; **रूपं** form; **परं** highest; **दर्शितम्** (been) shown; **आत्मयोगात् = आत्मनः योगात्** of Self, from the yoga; **तेजोमयं** made of light; **विश्वं** the universe; **अनंत** endless; **आद्यं** first; **यत्** which; **मे** of me; **त्वत्** from (thou) thee; **अन्येन** by another; **न** not; **दृष्टपूर्वम्** seen before.
 </details>
 </details>
 
@@ -637,60 +763,32 @@ O Arguna! being pleased (with you), I have by my own mystic power shown you this
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-।।11.47।। श्रीभगवान् बोले -- हे अर्जुन ! मैंने प्रसन्न होकर अपनी
-सामर्थ्यसे यह अत्यन्त श्रेष्ठ, तेजोमय, सबका आदि और अनन्त विश्वरूप तुझे
-दिखाया है, जिसको तुम्हारे सिवाय पहले किसीने नहीं देखा है।
+॥11.47॥ श्रीभगवान् बोले -- हे अर्जुन ! मैंने प्रसन्न होकर अपनी सामर्थ्यसे यह अत्यन्त श्रेष्ठ, तेजोमय, सबका आदि और अनन्त विश्वरूप तुझे दिखाया है, जिसको तुम्हारे सिवाय पहले किसीने नहीं देखा है।
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-।।11.47।।***व्याख्या --*'मया प्रसन्नेन तवार्जुनेदं रूपं दर्शितम्'--**हे
-अर्जुन ! तू बार-बार यह कह रहा है कि आप प्रसन्न हो जाओ (11। 25; 31; 45),
-तो प्यारे भैया ! मैंने जो यह विराट्रूप तुझे दिखाया है, उसमें विकरालरूपको
-देखकर तू भयभीत हो गया है, पर यह विकरालरूप मैंने क्रोधमें आकर या तुझे
-भयभीत करनेके लिये नहीं दिखाया है। मैंने तो अपनी प्रसन्नतासे ही यह
-विराट्रूप तुझे दिखाया है। इसमें तेरी कोई योग्यता, पात्रता अथवा भक्ति
-कारण नहीं है। तुमने तो पहले केवल विभूति और योगको ही पूछा था। विभूति और
-योगका वर्णन करके मैंने अन्तमें कहा था कि तुझे जहाँ-कहीं जो कुछ विलक्षणता
-दीखे, वहाँ-वहाँ मेरी ही विभूति समझ। इस प्रकार तुम्हारे प्रश्नका उत्तर
-सम्यक् प्रकारसे मैंने दे ही दिया था। परन्तु वहाँ मैंने,(**अथवा** पदसे)
-अपनी ही तरफसे यह बात कही कि तुझे बहुत जाननेसे क्या मतलब; देखने, सुनने,
-समझनेमें जो कुछ संसार आता है, उस सम्पूर्ण संसारको मैं अपने किसी अंशमें
-धारण करके स्थित हूँ। दूसरा भाव यह है कि तुझे मेरी विभूति और योगशक्तिको
-जाननेकी क्या जरूरत है; क्योंकि सब विभूतियाँ मेरी योगशक्तिके आश्रित हैं
-और उस योगशक्तिका आश्रय मैं स्वयं तेरे सामने बैठा हूँ। यह बात तो मैंने
-विशेष कृपा करके ही कही थी। इस बातको लेकर ही तेरी विश्वरूप-दर्शनकी इच्छा
-हुई और मैंने दिव्यचक्षु देकर तुझे विश्वरूप दिखाया। यह तो मेरी कोरी
-प्रसन्नता-ही-प्रसन्नता है। तात्पर्य है कि इस विश्वरूपको दिखानेमें मेरी
-कृपाके सिवाय दूसरा कोई हेतु नहीं है। तेरी देखनेकी इच्छा तो निमित्तमात्र
-है।
+॥11.47॥***व्याख्या --*'मया प्रसन्नेन तवार्जुनेदं रूपं दर्शितम्'--**हे अर्जुन ! तू बार-बार यह कह रहा है कि आप प्रसन्न हो जाओ (11। 25; 31; 45), तो प्यारे भैया ! मैंने जो यह विराट्रूप तुझे दिखाया है, उसमें विकरालरूपको देखकर तू भयभीत हो गया है, पर यह विकरालरूप मैंने क्रोधमें आकर या तुझे भयभीत करनेके लिये नहीं दिखाया है। मैंने तो अपनी प्रसन्नतासे ही यह विराट्रूप तुझे दिखाया है। इसमें तेरी कोई योग्यता, पात्रता अथवा भक्ति कारण नहीं है। तुमने तो पहले केवल विभूति और योगको ही पूछा था। विभूति और योगका वर्णन करके मैंने अन्तमें कहा था कि तुझे जहाँ-कहीं जो कुछ विलक्षणता दीखे, वहाँ-वहाँ मेरी ही विभूति समझ। इस प्रकार तुम्हारे प्रश्नका उत्तर सम्यक् प्रकारसे मैंने दे ही दिया था। परन्तु वहाँ मैंने,(**अथवा** पदसे) अपनी ही तरफसे यह बात कही कि तुझे बहुत जाननेसे क्या मतलब; देखने, सुनने, समझनेमें जो कुछ संसार आता है, उस सम्पूर्ण संसारको मैं अपने किसी अंशमें धारण करके स्थित हूँ। दूसरा भाव यह है कि तुझे मेरी विभूति और योगशक्तिको जाननेकी क्या जरूरत है; क्योंकि सब विभूतियाँ मेरी योगशक्तिके आश्रित हैं और उस योगशक्तिका आश्रय मैं स्वयं तेरे सामने बैठा हूँ। यह बात तो मैंने विशेष कृपा करके ही कही थी। इस बातको लेकर ही तेरी विश्वरूप-दर्शनकी इच्छा हुई और मैंने दिव्यचक्षु देकर तुझे विश्वरूप दिखाया। यह तो मेरी कोरी प्रसन्नता-ही-प्रसन्नता है। तात्पर्य है कि इस विश्वरूपको दिखानेमें मेरी कृपाके सिवाय दूसरा कोई हेतु नहीं है। तेरी देखनेकी इच्छा तो निमित्तमात्र है।
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>
 
-।।11.47।। स्वयं भगवान् यहाँ स्वीकार करते हैं कि उनके विश्वरूप का दर्शन
-कर पाना कोई सभी भक्तों का विशेषाधिकार नहीं है। असीम कृपा के सागर भगवान्
-श्रीकृष्ण के विशेष अनुग्रह के रूप में अर्जुन इस विरले लाभ का आनन्द अनुभव
-कर सका है। वे यह भी विशेष रूप से कहते हैं कि; यह मेरा तेजोमय अनन्त
-विश्वरूप तुम्हारे पूर्व किसी ने नहीं देखा है। इसका अर्थ यह नहीं समझना
-चाहिए कि गीता के रचियता महर्षि व्यास; यहाँ किसी नये दर्शन की स्थापना और
-व्याख्या कर रहे हैं; जिसकी सत्यता वे भगवान् से प्रमाणित कराना चाहते है।
-इस कथन का अभिप्राय केवल इतना ही है कि सार्वभौमिक एकता का यह बौद्धिक
-परिचय या अनुभव किसी व्यक्ति को उन परिस्थितियों में नहीं हुआ; जैसे कि
-अर्जुन को युद्धभूमि पर हुआ था। बिखरा हुआ मन; थका हुआ शरीर और मानसिक रूप
-से पूर्णतया विचलित यह थी अर्जुन की विषादपूर्ण दयनीय दशा। विविध नामरूपमय
-सृष्टि की अनेकता में एकता को देख समझ सकने के लिए बुद्धि की एकाग्रता की
-जो अनुकूल स्थिति आवश्यक होती है; उससे अर्जुन मीलों दूर था। परन्तु भगवान्
-श्रीकृष्ण ने अलौकिक योगशक्ति के प्रभाव से उसे आवश्यक दिव्यचक्षु प्रदान
-करके; संयोग के एक शान्त क्षण में; उसे विश्वरूप का दर्शन करा दिया। भगवान्
-अपने अभिप्राय को अगले श्लोक में स्पष्ट करते हैं
+॥11.47॥ स्वयं भगवान् यहाँ स्वीकार करते हैं कि उनके विश्वरूप का दर्शन कर पाना कोई सभी भक्तों का विशेषाधिकार नहीं है। असीम कृपा के सागर भगवान् श्रीकृष्ण के विशेष अनुग्रह के रूप में अर्जुन इस विरले लाभ का आनन्द अनुभव कर सका है। वे यह भी विशेष रूप से कहते हैं कि; यह मेरा तेजोमय अनन्त विश्वरूप तुम्हारे पूर्व किसी ने नहीं देखा है। इसका अर्थ यह नहीं समझना चाहिए कि गीता के रचियता महर्षि व्यास; यहाँ किसी नये दर्शन की स्थापना और व्याख्या कर रहे हैं; जिसकी सत्यता वे भगवान् से प्रमाणित कराना चाहते है। इस कथन का अभिप्राय केवल इतना ही है कि सार्वभौमिक एकता का यह बौद्धिक परिचय या अनुभव किसी व्यक्ति को उन परिस्थितियों में नहीं हुआ; जैसे कि अर्जुन को युद्धभूमि पर हुआ था। बिखरा हुआ मन; थका हुआ शरीर और मानसिक रूप से पूर्णतया विचलित यह थी अर्जुन की विषादपूर्ण दयनीय दशा। विविध नामरूपमय सृष्टि की अनेकता में एकता को देख समझ सकने के लिए बुद्धि की एकाग्रता की जो अनुकूल स्थिति आवश्यक होती है; उससे अर्जुन मीलों दूर था। परन्तु भगवान् श्रीकृष्ण ने अलौकिक योगशक्ति के प्रभाव से उसे आवश्यक दिव्यचक्षु प्रदान करके; संयोग के एक शान्त क्षण में; उसे विश्वरूप का दर्शन करा दिया। भगवान् अपने अभिप्राय को अगले श्लोक में स्पष्ट करते हैं
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>
 
-।।11.47।। हे अर्जुन! तुम पर प्रसन्न होकर मैंने अपनी योगशक्ति
-(आत्मयोगात्) के प्रभाव से यह अपना परम तेजोमय, सबका आदि और अनन्त विश्वरूप
-तुझे दर्शाया है, जिसे तुम्हारे पूर्व किसी ने नहीं देखा है।।
+॥11.47॥ हे अर्जुन! तुम पर प्रसन्न होकर मैंने अपनी योगशक्ति (आत्मयोगात्) के प्रभाव से यह अपना परम तेजोमय, सबका आदि और अनन्त विश्वरूप तुझे दर्शाया है, जिसे तुम्हारे पूर्व किसी ने नहीं देखा है॥
+</details>
+
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+_श्रीभगवान् बोले—_ हे अर्जुन! अनुग्रहपूर्वक मैंने अपनी योगशक्तिके प्रभावसे[१_४७] यह मेरा परम तेजोमय, सबका आदि और सीमारहित विराट् रूप तुझको दिखलाया है, जिसे तेरे अतिरिक्त दूसरे किसीने पहले नहीं देखा था[२]॥४७॥
+</details>
+
+<details><summary>पङ्कज-चन्द-गुप्ता (यान्त्रिक-पाठः)</summary>
+
+॥11.47॥ हे अर्जुन, तुम पर प्रसन्न होकर मैंने तुम्हे अपनी योगशक्ति द्वारा इस परम रूप का दर्शन कराया है । मेरे इस तेजोमयी, अनन्त, आदि विश्व रूप को तुमसे पहले किसी ने नहीं देखा है ।
 </details>
 </details>
 
