@@ -540,16 +540,6 @@ Self-honored: Esteeming themselves as possessed of all good qualities; they are 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.17॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥16.17॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Erect in self-esteem, possessed with wealth, conceit and intoxicating pride, they nominally perform sacrifices for ostentation, but not in accordance with Vidhi or Sastra.

@@ -40,11 +40,6 @@ title = "14 ततः श्वेतैर्हयैर्युक्ते"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/14_tataH_shvetairhay.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-१९-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.14॥ "**ततः श्वेतैः**" इत्यादिकं "**धनञ्जयः**" इत्य्-अन्तं व्याचष्टे -- **ततस् तम्** इति।  
@@ -82,21 +77,6 @@ Then, Bhagavaan Sri-Krishna (MaaDhava – Sri-Mahaa-Lakshmi’s Husband, where a
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.14 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.14 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.14॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -229,16 +209,6 @@ Then, too, Mâdhava and the son of Pându, seated in a grand chariot yoked to wh
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/14_tataH_shvetairhay.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.14॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.14॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Then seated in their great chariot yoked to white horses, Mâdhava and the Pândava (Arjuna) blew their divine conches.
@@ -262,16 +232,6 @@ Then seated in their great chariot yoked to white horses, Mâdhava and the Pând
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/14_tataH_shvetairhay.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.14॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 माधवः पाण्डवश्चैव दिव्यौ शंखौ प्रदध्मतुः ।  
@@ -437,13 +397,13 @@ Then, stationed in their great war-chariot,yoked to white horses, Mâdhava[^10]a
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Then, stationed in their great war-chariot, yoked to white horses, Mâdhava[^4]and the son of Pâṇḍu[^5]blew their divine conches, (14)
+Then, stationed in their great war-chariot, yoked to white horses, Mâdhava[^4]and the son of Pâṇḍu[^5]blew their divine conches, (14)
 
-[^4]: "Shrî Kriṣhṇa."
+[^4]: "Shrî Kriṣhṇa."
 
 [^5]: "Arjuna."
 
-**ततः** then **; श्वेतैः** (with ) white ; **हयैः** with horses; **युक्ते** (in) yoked ; **महति** (in) great ; **स्यंदने** in war-chariot; **स्थितौ** (two) standing; **माधवः** Mâdhava ; **पांडवः** the son of Pâṇḍu; **च** and; **एव** also ; **दिव्यौ** (two) divine; **शंखौ** (two) conches; **प्रदध्मतुः** (two ) blew .
+**ततः** then **; श्वेतैः** (with ) white ; **हयैः** with horses; **युक्ते** (in) yoked ; **महति** (in) great ; **स्यंदने** in war-chariot; **स्थितौ** (two) standing; **माधवः** Mâdhava ; **पांडवः** the son of Pâṇḍu; **च** and; **एव** also ; **दिव्यौ** (two) divine; **शंखौ** (two) conches; **प्रदध्मतुः** (two ) blew .
 </details>
 </details>
 

@@ -34,11 +34,6 @@ title = "22 यावदेतान्निरीक्षेऽहं"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/22_yAvadetAnnirIxe-h.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-२५-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.22॥ **अथ व्यवस्थितान्** इत्यादेः **कुरून्** \[1।25\] इत्य् अन्तस्यार्थम् आह -- **अथेत्यादिना** **इति चावोचद्** इत्य् अन्तेन।  
@@ -108,21 +103,6 @@ Arjuna said: “I want to have a good look at all those standing here and who ar
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.22 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.22 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.22॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -211,16 +191,6 @@ Arjuna said: “I want to have a good look at all those standing here and who ar
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/22_yAvadetAnnirIxe-h.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.22॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.22॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 "So that I may see who have stood up eager for battle and with whom I should fight in this outbreaking war;
@@ -232,16 +202,6 @@ Arjuna said: “I want to have a good look at all those standing here and who ar
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/22_yAvadetAnnirIxe-h.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.22॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 कैर्मया सह योद्धव्यमस्मिन् रणसमुद्यमे ।  

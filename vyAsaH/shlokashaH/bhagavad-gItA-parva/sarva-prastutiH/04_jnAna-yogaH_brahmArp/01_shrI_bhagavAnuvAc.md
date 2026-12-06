@@ -715,11 +715,6 @@ V. This Yoga: How to discharge one's duties, i.e., as taught in verse (III 30). 
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.1 See Comment under 4.3
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 एवमस्य समस्ताध्यात्मशास्त्रसर्वस्वभूतार्थगर्भस्य  

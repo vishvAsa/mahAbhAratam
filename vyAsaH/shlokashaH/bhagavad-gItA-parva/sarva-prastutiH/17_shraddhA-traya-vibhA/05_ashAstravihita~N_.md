@@ -767,16 +767,6 @@ Thus, by a general principle laid down in the scripture, Sâttvic and other devo
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/05_ashAstravihita~N_.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.5॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥17.5॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Those people who, possessed with vanity and pride, with lust, affection and power, perform horrible Tapas or austerity ordained by something that is not Sastra,
@@ -849,11 +839,6 @@ Those people who, possessed with vanity and pride, with lust, affection and powe
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.5 See Comment under 17.6
 </details>
 </details>
 
@@ -970,7 +955,7 @@ The men who perform severe austerities, unenjoined by the Scriptures, wedded to 
 
 The men who perform severe austerities, unenjoined by the Scripture, wedded to vanity and egoism, impelled by the force of their desires and passions,(5)
 
-** अशास्त्रविहितं = न शास्त्रेण विहितं** not, by the Shâstras, ordained; **घोरं** terrible; **तप्यंते** endure; **ये** who; **तपः** austerity; **जनाः** people; **दंभाहंकारसंयुक्ताः = दंभेन च अहंकारेण च संयुक्ताः** with vanity, and, with egoism, and, joined; **कामरागबलान्विताः = कामस्य च रागस्य च बलेन अन्विताः** of desire, and, of passion, and, by force, filled.
+** अशास्त्रविहितं = न शास्त्रेण विहितं** not, by the Shâstras, ordained; **घोरं** terrible; **तप्यंते** endure; **ये** who; **तपः** austerity; **जनाः** people; **दंभाहंकारसंयुक्ताः = दंभेन च अहंकारेण च संयुक्ताः** with vanity, and, with egoism, and, joined; **कामरागबलान्विताः = कामस्य च रागस्य च बलेन अन्विताः** of desire, and, of passion, and, by force, filled.
 </details>
 </details>
 
@@ -993,11 +978,6 @@ The men who perform severe austerities, unenjoined by the Scripture, wedded to v
 चौथे श्लोकमें शास्त्रविधिको न जाननेवाले श्रद्धायुक्त मनुष्योंके द्वारा किये जानेवाले पूजनके लिये **यजन्ते** पद आया है परन्तु यहाँ शास्त्रविधिका त्याग करनेवाले श्रद्धारहित मनुष्योंके द्वारा किये जानेवाले पूजनके लिये **तप्यन्ते** पद आया है। इसका कारण यह है कि आसुर निश्चयवाले मनुष्योंकी तप करनेमें ही पूज्यबुद्धि होती है -- तप ही उनका यज्ञ होता है और वे मनगढ़ंत रीतिसे शरीरको कष्ट देनेको ही तप मानते हैं। उनके,तपका लक्षण है -- शरीरको सुखाना; कष्ट देना। वे तपको बहुत महत्त्व देते हैं; उसे बहुत अच्छा मानते हैं परन्तु भगवान्को; शास्त्रको नहीं मानते। तप भी वही करते हैं; जो शास्त्रके विरुद्ध है। बहुत ज्यादा भूखे रहना; काँटोंपर सोना; उलटे लटकना; एक पैरसे खड़े होना; शास्त्राज्ञासे विरुद्ध अग्नि तपना; अपने शरीर; मन; इन्द्रियोंको किसी तरह कष्ट पहुँचाना आदि -- ये सब आसुर निश्चयवालोंके तप होते हैं। सोलहवें अध्यायके तेईसवें श्लोकमें शास्त्रविधिको जानते हुए भी उसकी उपक्षा करके दानसेवा; उपकार आदि शुभकर्मोंको करनेकी बात आयी है; जो इतनी बुरी नहीं है क्योंकि उनके दान आदि कर्म शास्त्रविधियुक्त तो नहीं हैं; पर शास्त्रनिषिद्ध भी नहीं हैं। परन्तु यहाँ जो शास्त्रोंमें विहित नहीं हैं; उनको ही श्रेष्ठ मानकर मनमाने ढंगसे विपरीत कर्म करनेकी बात है। दोनोंमें फरक क्या हुआ तेईसवें श्लोकमें कहे लोगोंको सिद्धि; सुख और परमगति नहीं मिलेगी अर्थात् उनके नाममात्रके शुभकर्मोंका पूरा फल नहीं मिलेगा। परन्तु यहाँ कहे लोगोंको तो नीच योनियों तथा नरकोंकी प्राप्ति होगी क्योंकि इनमें दम्भ; अभिमान आदि हैं। ये शास्त्रोंको मानते भी नहीं; सुनते भी नहीं और कोई सुनाना चाहे तो सुनना चाहते भी नहीं। सोलहवें अध्यायके तेईसवें श्लोकमें शास्त्रका उपेक्षापूर्वक त्याग है; इसी अध्यायके पहले श्लोकमें शास्त्रका अज्ञतापूर्वक त्याग है और यहाँ शास्त्रका विरोधपूर्वक त्याग है। आगे तामस यज्ञादिमें भी शास्त्रकी उपेक्षा है। परन्तु यहाँ श्रद्धा; शास्त्रविधि; प्राणिसमुदाय और भगवान् -- इन चारोंके साथ विरोध है। ऐसा विरोध दूसरी जगह आये राजसीतामसी वर्णनमें नहीं है।  
   
 ***सम्बन्ध --***  अगर कोई मनुष्य किसी प्रकार भी यजन न करे; तो उसकी श्रद्धा कैसे पहचानी जायगी -- इसे बतानेके लिये भगवान् आहारकी रुचिसे आहारीकी निष्ठाकी पहचानका प्रकरण आरम्भ करते हैं।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥17.5॥ See Commentary under 17.6
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

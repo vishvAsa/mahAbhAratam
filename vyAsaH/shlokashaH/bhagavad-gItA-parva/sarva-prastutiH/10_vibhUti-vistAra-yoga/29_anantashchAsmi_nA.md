@@ -284,11 +284,6 @@ Ananta: the king of snakes. Varuṇa: the king of water-gods. Water-beings: the 
 ॥10.29॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥10.29॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And Ananta am I of Nagas (many-headed serpents); Varuna, of the dwellers in water, am I; and of Pitris I am Aryaman; Yama, of those that govern, am I;
@@ -318,11 +313,6 @@ And Ananta am I of Nagas (many-headed serpents); Varuna, of the dwellers in wate
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.29 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

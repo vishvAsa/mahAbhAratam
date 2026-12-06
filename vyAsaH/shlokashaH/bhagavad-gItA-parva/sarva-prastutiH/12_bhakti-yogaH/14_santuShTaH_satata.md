@@ -542,11 +542,6 @@ It was hinted in the Seventh Chapter, 'For I am very much dear to the man of Kno
 ॥12.14॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥12.14॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 **गीताक्षरार्थस्तु–** सन्तुष्टः यदृच्छालब्धेन योगी ध्यानरूप-ज्ञानोपायवान् यतात्मा निगृहीतचित्तः दृढनिश्चयो ऽप्रामाण्यशङ्काकलङ्करहिततत्त्वनिश्चयवान् । अर्पितमनोबुद्धिः ‘बुध्यतेऽनया’ इति बुद्धिर्वाक् । मानसं वाक् च मय्येव अर्पिते यस्य स तथा । मनःशब्देन मननम््, बुद्धिशब्देन मनोवृत्तिविशेषो निदिध्यासनं गृह्यत इत्यपि आहुः । मद्भक्तश् च स मे प्रियः ॥ १४ ॥

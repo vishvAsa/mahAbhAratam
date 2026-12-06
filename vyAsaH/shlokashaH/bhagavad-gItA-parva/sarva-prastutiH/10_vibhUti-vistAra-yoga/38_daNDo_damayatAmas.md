@@ -408,7 +408,7 @@ Of punishers I am the sceptre, of those who seek to conquer I am the polity, and
 
 <details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
 
-दंड इति । किं च दमयतां दमयंति ते दमयंतः तेषां दंडकर्तॄणां संबंधी दंडः अहं अस्मि । मविभूतिमत्वात् । येन दंडेने असंयता अपि संयताः भ वंति । जिगीषतां जेतुमिच्छंति ते जिगीषंतः तेषां जयाकांक्षिणां संबंधिनी नीतिः सामाद्युपायरूपा अहं अस्मि । गुह्यानां गोप्य़ानां गोपनहेतु मौनं अहं अस्मि । मौनेन स्थितस्यापि अभिप्रायः केनापि न ज्ञायते मविभूतिमत्त्वात् । हि निश्चयेन । ज्ञानवतां ज्ञानं विद्यते येषां ते ज्ञानवंतः तेषां अध्यात्मज्ञाननिष्ठानां यत् ज्ञानं अस्ति तत् ज्ञानं अहमेव अस्मि ।
+दंड इति । किं च दमयतां दमयंति ते दमयंतः तेषां दंडकर्तॄणां संबंधी दंडः अहं अस्मि । मविभूतिमत्वात् । येन दंडेने असंयता अपि संयताः भ वंति । जिगीषतां जेतुमिच्छंति ते जिगीषंतः तेषां जयाकांक्षिणां संबंधिनी नीतिः सामाद्युपायरूपा अहं अस्मि । गुह्यानां गोप्य़ानां गोपनहेतु मौनं अहं अस्मि । मौनेन स्थितस्यापि अभिप्रायः केनापि न ज्ञायते मविभूतिमत्त्वात् । हि निश्चयेन । ज्ञानवतां ज्ञानं विद्यते येषां ते ज्ञानवंतः तेषां अध्यात्मज्ञाननिष्ठानां यत् ज्ञानं अस्ति तत् ज्ञानं अहमेव अस्मि ।
 </details>
 </details>
 
@@ -417,16 +417,6 @@ Of punishers I am the sceptre, of those who seek to conquer I am the polity, and
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/38_daNDo_damayatAmas.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.38॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥10.38॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 I am the punishment of the rulers; statesmanship am I of those that seek victory; I am also the silence of secrets; wisdom of the wise am I.
@@ -458,11 +448,6 @@ V. Here the Lord's Vibhutirupa in the moon, &c., has been stated as giving them 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.38 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -524,7 +509,7 @@ V. Here the Lord's Vibhutirupa in the moon, &c., has been stated as giving them 
 
 <details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
 
-दण्ड इति। दमयतां उत्पथवर्तिनो जनान् पथि प्रवर्तनार्थं दण्डं कुर्वतां निग्रहहेतुर्दण्डोऽहमस्मि । जिगीषतां जेतुमिच्छतां जयोपायो नीतिरहमस्मि । गुह्यानां गोप्य़ानां गोपनहेतुर्मौनं वाचो यमोऽहमस्मि । ज्ञानवतां तत्त्वज्ञानिनां यज्ज्ञानं तदहम् ।
+दण्ड इति। दमयतां उत्पथवर्तिनो जनान् पथि प्रवर्तनार्थं दण्डं कुर्वतां निग्रहहेतुर्दण्डोऽहमस्मि । जिगीषतां जेतुमिच्छतां जयोपायो नीतिरहमस्मि । गुह्यानां गोप्य़ानां गोपनहेतुर्मौनं वाचो यमोऽहमस्मि । ज्ञानवतां तत्त्वज्ञानिनां यज्ज्ञानं तदहम् ।
 </details>
 
 <details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>

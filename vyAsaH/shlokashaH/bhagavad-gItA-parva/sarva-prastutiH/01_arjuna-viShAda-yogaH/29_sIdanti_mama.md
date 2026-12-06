@@ -28,11 +28,6 @@ title = "29 सीदन्ति मम"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/29_sIdanti_mama.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.29॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥ 1.29॥ अथाध्याय-शेषस्य सङ्कलितार्थम् आह -- **स त्व्** इति।  
@@ -117,21 +112,6 @@ Arjuna continued: “My body is much troubled (limbs are becoming weak), mouth i
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.29 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.29 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.29॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.29॥ अङ्गेषु व्यथा मुखे परिशोषश् चेत्य् उभयं शोक-लिङ्गम् उक्तम् संप्रति वे पथुप्रभृतीनि भीति-लिङ्गान्य् उपन्यस्यति **वे पथुश् चेति।** रोम-हर्षो रोम्णां गात्रेषु पुलकितत्वम्।
@@ -215,16 +195,6 @@ Seeing these kinsmen, O Krishna, arrayed and desirous to fight, my limbs droop d
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/29_sIdanti_mama.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.29॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.29॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– गात्राणि शरीरवाचकस्यापि गात्रशब्दस्य तदेकदेशकरचरणाद्यर्थत्वम् । सीदन्ते व्यथन्ते । वेपथुः कम्पः ॥
@@ -248,16 +218,6 @@ Seeing these kinsmen, O Krishna, arrayed and desirous to fight, my limbs droop d
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/29_sIdanti_mama.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.29॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 वेपथुश्च शरीरे मे रोमहर्षश्च जायते ।  

@@ -786,11 +786,6 @@ V. Tejas: the power to enlighten the world or to fill the world with light. Mine
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-15.12 See Comment under 15.14
-</details>
 </details>
 
 </div>

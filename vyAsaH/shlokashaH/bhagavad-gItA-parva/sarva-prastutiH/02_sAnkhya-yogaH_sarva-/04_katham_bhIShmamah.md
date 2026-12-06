@@ -144,16 +144,6 @@ Arjuna Said: “O MaDhu-suudhana! How can I attack and shoot arrows at Bhishma a
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-2.4 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-2.4 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.4॥ No such translation is available. Translation starts from 2.10
@@ -308,16 +298,6 @@ O slayer of Madhu, how shall I assail in battle with arrows Bhīshma and Droṇa
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/04_katham_bhIShmamah.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.4॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.4॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Arjuna said :—O Madhusudana, how in battle shall I attack the venerable Bhishma and Drona with arrows, O slayer of foes?
@@ -347,11 +327,6 @@ Arjuna said :—O Madhusudana, how in battle shall I attack the venerable Bhishm
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-2.4 See Comment under 2.6
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -528,9 +503,9 @@ How, O Madhusûdana, shall I attack Bhîshmaand Drona with arrows in battle, the
 
 Arjuna said :
 
-How, O Madhusûdana, shall I attack Bhîṣhma and Droṇa with arrows in battle? they who are worthy of reverence, O slayer of foes. (4)
+How, O Madhusûdana, shall I attack Bhîṣhma and Droṇa with arrows in battle? they who are worthy of reverence, O slayer of foes. (4)
 
-**कथं** how; **भीष्मम्** Bhîṣhma; **अहं** I; **संख्ये** in battle;**द्रोणं** Droṇa; **च** and; **मधुसूदन** O Madhusûdana; **इषुभिः** with arrows; **प्रतिथोत्स्यामि** shall I attack; **पूजार्हौ= पूजायाः अर्हौ =**
+**कथं** how; **भीष्मम्** Bhîṣhma; **अहं** I; **संख्ये** in battle;**द्रोणं** Droṇa; **च** and; **मधुसूदन** O Madhusûdana; **इषुभिः** with arrows; **प्रतिथोत्स्यामि** shall I attack; **पूजार्हौ= पूजायाः अर्हौ =**
 
 of worship, the deserving (two) : **अरिसूदन** = **अरीणाम् सूदन** of enemies, O slayer.
 </details>

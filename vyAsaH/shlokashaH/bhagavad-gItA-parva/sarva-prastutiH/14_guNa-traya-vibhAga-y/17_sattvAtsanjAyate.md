@@ -73,11 +73,6 @@ From Tamas similarly develops 'negligence' leading to evil deeds; and from this,
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥14.17॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'From Satvam springs forth wisdom; from Rajas avidity itself; inattention and infatuation come from Tamas, as well as unwisdom.'
@@ -418,11 +413,6 @@ Moreover,
 ॥14.17॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥14.17॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 From Satva knowledge is produced; and from Rajas is produced only desire; heedlessness and delusion are from Tamas, as also ignorance.
@@ -458,11 +448,6 @@ A. Though knowledge, desire, heedlessness, &c., are the product of the three Gun
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-14.17 See Comment under 14.20
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

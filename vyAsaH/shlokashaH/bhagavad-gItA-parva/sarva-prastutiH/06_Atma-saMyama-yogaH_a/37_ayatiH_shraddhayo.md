@@ -763,11 +763,6 @@ V. Faith : the sense that there is something beyond this life to be reached. Yog
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.37 See Comment under 6.39
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अयतः श्रद्धयोपेतो योगाच्चलितमानसः ।  

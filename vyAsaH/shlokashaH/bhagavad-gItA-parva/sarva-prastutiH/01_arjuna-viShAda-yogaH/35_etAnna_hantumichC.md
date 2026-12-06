@@ -36,16 +36,6 @@ title = "35 एतान्न हन्तुमिच्छामि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/35_etAnna_hantumichC.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.35॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥ 1.35॥ No commentary.
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
@@ -68,21 +58,6 @@ Madhusūdana!footnote{The 74th name of God. one etymology is "Madhur-indriya nā
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.35 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.35 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.35॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -201,16 +176,6 @@ These, O slayer of Madhu, I do not wish to kill, though they kill me, even for t
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/35_etAnna_hantumichC.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.35॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.35॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– घ्नतोऽपि हन्तॄनपि । त्रैलोक्यराज्यस्यापि कृते इति बुद्ध्या विविक्तस्य सम्बन्धः । त्रैलोक्यराज्यस्य हेतोरपि त्रैलोक्यराज्यार्थमपीति वा । महीकृते कृते इत्यव्ययं तादर्थ्ये । महीमात्रार्थम् ॥ ३२–३५ ॥
@@ -256,11 +221,6 @@ These, O slayer of Madhu, I do not wish to kill, though they kill me, even for t
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/35_etAnna_hantumichC.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.34 1.37॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.35॥ ननु त्वत्सम्बन्धिनोऽपि ये युद्धार्थमुपस्थितास्तांश्चेत् त्वं न मारयिष्यसि तदा त एव त्वां मारयिष्यन्तीति चेत्तत्राह एतानिति। हे मधुसूदन मां घ्नतोऽपि एतानहं हन्तुं नेच्छामि। मधुसूदनेति सम्बोधनेन त्वत्सहायवन्तं मामेते मारयितुमेव न समर्था इति ज्ञाप्यते। त्रैलोक्यराज्यस्यापि हेतोस्तथाकर्तुं नेच्छामि किं पुनः महीकृते तथा करिष्यामि
@@ -416,9 +376,9 @@ These I do not wish to kill, though myselfslain, O Madhusûdana[^20],even for th
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-These I do not wish to kill, though myself slain, O Madhusûdana, even for the sake of the kingship of the three worlds; how then for earth? (35)
+These I do not wish to kill, though myself slain, O Madhusûdana, even for the sake of the kingship of the three worlds; how then for earth? (35)
 
-**एतान्** these; **न** not; **हेतुम्** to kill; **इच्छामि** (I) wish; **घ्नतः** slaying; **अपि** although; (i. e. although they be slaying me) **मधुसूदन** O Madhûshdana; **अपि** even; **त्रैलोक्यराज्यस्य = त्रैलोक्यस्य राज्यस्य** of three worlds, of kingdom; **हेतोः** of cause (for the sake of); **किं** how; **नु** then; **महीकृते** = **मह्याः कृते** of earth, for the sake.
+**एतान्** these; **न** not; **हेतुम्** to kill; **इच्छामि** (I) wish; **घ्नतः** slaying; **अपि** although; (i. e. although they be slaying me) **मधुसूदन** O Madhûshdana; **अपि** even; **त्रैलोक्यराज्यस्य = त्रैलोक्यस्य राज्यस्य** of three worlds, of kingdom; **हेतोः** of cause (for the sake of); **किं** how; **नु** then; **महीकृते** = **मह्याः कृते** of earth, for the sake.
 </details>
 </details>
 

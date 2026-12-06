@@ -28,11 +28,6 @@ title = "40 कुलक्षये प्रणश्यन्ति"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/40_kulaxaye_praNashy.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.40॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.40॥ **अधर्मो ऽभिभवति** इति मानस-दोषोक्तिः।
@@ -60,21 +55,6 @@ When race declines, its eternal canons of righteousness (dharma) also do decline
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.40 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.40 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.40॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -172,16 +152,6 @@ On the extinction of a family, the immemorial dharmas of that family disappear. 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/40_kulaxaye_praNashy.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.40॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.40॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 In the destruction of the race, the virtues of the race handed down from time immemorial perish altogether. When virtue is lost, vice invades the race. / Being overpowered with vice the women of the race become corrupt; women corrupted, O Varshneya, the confusion of the Varnas (castes) arises; / (such) confusion of castes leads to hell the race as well as those who prove its ruin; for their ancestors fall deprived of rice-balls and libations of water. / By these misdeeds of the slayers of family leading to the confusion of castes, the eternal caste virtues of the race are destroyed, O Janardana, and men who have lost the virtues the family, we are told; surely live for ever in hell.
@@ -225,11 +195,6 @@ In the destruction of the race, the virtues of the race handed down from time im
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/40_kulaxaye_praNashy.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.40 1.42॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.40॥ एवमुक्त्वा कदाचिल्लौकिकस्नेहवशादेव निवृत्तः न तु पापस्वरूपज्ञानादधर्मबुद्ध्या इत्याशङ्क्य कुलक्षयकृतं दोषमनुवदति कुलक्षय इति पञ्चभिः। सनातनाः प्राचीनाः परस्पराप्राप्ताः कुलधर्माः कुलक्षये कृते जाते वा प्रणश्यन्ति प्रकर्षेण नश्यन्ति। पुनरुदयाभावः प्रकर्षः। तस्माद्वयं पार्थाः पृथासम्बन्धेन त्वयाऽङ्गीकृत्वा इत्यस्माकं परम्परागतो धर्मस्त्वद्भक्तिः तन्नाशकपापादस्माकं विनिवृत्तिरेवोचितेति भावः। नन्विदानीं धर्मनाशेऽप्यग्रे प्रह्लादादिवत्कुले कोऽपि भक्तो भवेच्चेत्तदा धर्मः पुनरुद्भविष्यति  

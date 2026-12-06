@@ -231,11 +231,6 @@ As moths hurriedly rush into a blazing fire for destruction, just so do these cr
 ॥11.29॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.29॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Just as to the blazing fire moths run with increasing rapidity, so also these enter into Thy mouths for their own destruction.
@@ -259,16 +254,6 @@ V. So also, &c.: these are indeed being rapidly devoured by the Lord and as such
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/29_yathA_pradIptam.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.29॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.29 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तथैव नाशाय विशन्ति लोका-  

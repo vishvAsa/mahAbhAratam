@@ -448,16 +448,6 @@ Form &c.; that of Vishṇu, as possessed of (infinite) wisdom, sovereignty, stre
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/03_evametadyathAttha.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.3॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥11.3॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 So it is, as Thou hast declared Thyself; I wish to see Thy Lordly form, O Purushottama, omnipotent Lord; if Thou thinkest it is possible for me to see that, O Lord of yogas, then show Thou unto me Thy immutable Self.
@@ -488,16 +478,6 @@ A. Thus earnestly and ardently prayed for, the Lord who is about to reveal His g
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/03_evametadyathAttha.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.3॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.3 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 एवमेतद् यथात्थ त्वमात्मानं परमेश्वरम् ।  

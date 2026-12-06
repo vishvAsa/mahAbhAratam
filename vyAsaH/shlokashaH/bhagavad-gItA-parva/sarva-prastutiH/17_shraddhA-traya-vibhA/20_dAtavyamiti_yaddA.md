@@ -295,11 +295,6 @@ Given to one, etc : to one who cannot return the good, or to one from whom, thou
 ॥17.20॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥17.20॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The giving with the belief that charitable gifts ought to be made, and that, to one from whom no return is expected, and that too, at the proper place and time and to the worthy recipient—that gift is known to be Sâtvika.
@@ -329,11 +324,6 @@ The giving with the belief that charitable gifts ought to be made, and that, to 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.20 See Comment under 17.22
 </details>
 </details>
 
@@ -476,7 +466,7 @@ That alms given to one who does nothing in return, believing that a gift ought t
 
 That alms given to one who does nothing in return, believing that a gift ought to be made, in a fit place and time, to a worthy person, that alms is accounted pure.(20)
 
-**दातव्याम्** onght to be given; **इति** thus; **यत्** that; **दानं** gift; **दीयते** is given; **अनुपकारिणे** to the non-requiting; **देशे** in place: **काले** in time; **च** and; **पात्रे** in a right person and **तत्** that; **धने** gift; **सात्विकं**sâtvic; **स्मृतं** is remembered.
+**दातव्याम्** onght to be given; **इति** thus; **यत्** that; **दानं** gift; **दीयते** is given; **अनुपकारिणे** to the non-requiting; **देशे** in place: **काले** in time; **च** and; **पात्रे** in a right person and **तत्** that; **धने** gift; **सात्विकं**sâtvic; **स्मृतं** is remembered.
 </details>
 </details>
 

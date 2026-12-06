@@ -408,11 +408,6 @@ The embodied one: the Self. The Highest: the Mahat and the like principles (Tatt
 ॥14.14॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥14.14॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 If Satva especially prevails when the embodied one goes to dissolution, then he attains to the pure worlds of those that know the Highest.
@@ -449,11 +444,6 @@ V. Attains to the pure worlds: attains to the pure bodies, i.e., is born in the 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-14.14 See Comment under 14.15
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

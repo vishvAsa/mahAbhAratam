@@ -390,11 +390,6 @@ What is it?—The Lord says:
 ॥18.64॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.64॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Listen thou again to My Supreme Word, most hidden of all; beloved art thou certainly of Me; therefore I shall tell thee what is beneficial.
@@ -429,11 +424,6 @@ Listen thou again to My Supreme Word, most hidden of all; beloved art thou certa
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.64 See Comment under 18.65
 </details>
 </details>
 

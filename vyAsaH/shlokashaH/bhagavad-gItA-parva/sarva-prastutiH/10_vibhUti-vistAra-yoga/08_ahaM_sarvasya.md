@@ -681,11 +681,6 @@ V. Everything……activity from Me: for accomplishing what is desired and for a
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.8 See Comment under 10.11
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अयं सर्वस्य प्रभव इतः सर्वं प्रवर्तते ।  

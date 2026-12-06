@@ -807,16 +807,6 @@ The sense of the passage may be explained as follows : Avidyá,—spoken of as (
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/22_puruShaH_prakRtis.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥13.22॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥13.22॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 बाधकमित्युच्यते । न चात्मनोऽविद्यात्वं प्रामाणिकं, येन युक्त्या दुर्घटत्वमबाधकं स्यादित्यत आह ॥ अतीति ॥ नात्मनोऽविद्यात्वमप्रामाणिकम् । किञ्चिच्चेतनं किञ्चिदचेतनमित्यङ्गीकारे गौरवप्राप्तेः । सर्वस्याचेतनत्वाङ्गीकृतेरेव ज्यायस्त्वमिति युक्तिसिद्धत्वादिति भावः । न केवलं प्रामाणिके युक्त्या दुर्घटत्वमबाधकम् । किन्तु यदङ्गीकारे प्रमाणाविरोधस्तत्रैव । आत्मनोऽविद्यात्वं प्रमाणविरुद्धमतो युक्त्या विरुद्धत्वं तत्र बाधकमेवेत्यत आह॥ न चेति ॥ अत्मनोऽविद्यात्वं वदतां प्रतिपक्षिणामुक्तरीत्या न कोऽपि प्रमाणविरोधोऽस्तीति भावः । नन्वेवमनुभवबलेन कार्यकारणसम्बन्धस्य सुखदुःखादिभोगस्य च सत्यत्वं वदता भगवताऽनुभवस्य भ्रमत्वमभ्युपगच्छतां मतमेवं किमिति न निराकृतमित्याशंकां परिहरन्नुक्तमुपसंहरति ॥ अत इति ॥ अनुभवभ्रमत्वस्य स्फुटमुक्तरीत्या अनन्तदोषदुष्टत्वप्रतीतेर्न स्वयं भगवता तन्निराकृतिः कृतेति भावः । पुरुषः प्रकृतिस्थ इत्युक्तम् । तत्र स्वतः शुद्धस्य जीवस्य प्रकृतिस्थत्वे किंकारणमित्यत उच्यते ’कारणम् ’ इति ॥ तत्र परमात्मनो जीवभावेन शरीरसम्बन्धाद्युक्तौ शुद्धस्य किं कारणं शरीरसम्बन्धादेरित्यतः सगुणत्वं तत्कारणमुच्यत इत्यन्यथाप्रतीतिनिरासायाऽह ॥ अस्येति ॥
@@ -941,11 +931,6 @@ A. The attachment to Satva, &c., is after all a mediate cause of Jiva's passing 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-13.22 See Comment under 13.23
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

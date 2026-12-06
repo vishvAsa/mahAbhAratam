@@ -34,16 +34,6 @@ title = "37 तस्मान्नार्हा वयम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/37_tasmAnnArhA_vayam.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.37॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥ 1.37॥ No commentary.
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
@@ -68,21 +58,6 @@ Hence 'tis not meet for us to despatch the party of Dhṛitarāshtra along with 
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.37 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.37 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.37॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -204,16 +179,6 @@ We had then better not slay our own kinsmen, the sons of Dhritarâshtra; for, ho
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/37_tasmAnnArhA_vayam.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.37॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.37॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
 
 गी.वि --- बन्धुत्वेऽपि आततायिसम्बन्धित्वात् तेऽपि बन्धुजना हन्तव्या एवेत्यत आह। स्वजनं हीति। स्याम भवेम। तद्दर्शनस्पर्शनसम्भाषणादेरभाव प्राप्तेरिति भावः॥ 37 ॥
@@ -252,11 +217,6 @@ We had then better not slay our own kinsmen, the sons of Dhritarâshtra; for, ho
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/37_tasmAnnArhA_vayam.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.34 1.37॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.37॥ तस्माद्वयं त्वदीयत्वादेतन्मारणानर्हा इत्याह तस्मादिति। तस्माद्वयं स्वबान्धवान्धार्त्तराष्ट्रान् हन्तुं नार्हा न योग्या इत्यर्थः। हे माधव स्वजनं हत्वा कथं सुखिनः स्याम सुखिनो भविष्यामः इत्यर्थः। वयमित्युक्त्या भगवतः स्वमध्यपातित्वमुक्तम् तेनास्माकं त्वत्सङ्ग एव सुखरूपः त्वमेवास्माकं स्वजन इति ज्ञापितम्। तस्मात्स्वजनापराधात् स्वजननाशः स्यादस्माकं च त्वमेव स्वजन इति त्वत्सम्बन्धाभावे वयं कथं सुखिनो भविष्यामः इति व्यञ्जितम्। माधवेति सम्बोधनेनास्माकं न लक्ष्म्याद्यपेक्षितेति ज्ञापितम्।
@@ -409,9 +369,9 @@ Therefore we should not kill the sons of Dhritarâshtra, our relatives; for how,
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Therefore we should not kill the sons of Dhṛîtarâṣhṭra, our relatives; for how, killing our kinsmen, may we be happy, O Mâdhava? (37)
+Therefore we should not kill the sons of Dhṛîtarâṣhṭra, our relatives; for how, killing our kinsmen, may we be happy, O Mâdhava? (37)
 
-**तम्मात्** therefore; **न** ( are) not; **अर्हाः** deserving, (ought); **वयम्** we; **हंतुं** to kill; **धार्तराष्ट्रान्** the sons of **Dhritarâṣhṭra;स्ववांधवान्** own relatives; **स्वजनं** kinsfolk; **हि** indeed; **कथं** how; **हत्वा** havingkilled; **सुखिनः**happy;**स्याम** may (we) be; **माधव** O Mâdhava. indeed.
+**तम्मात्** therefore; **न** ( are) not; **अर्हाः** deserving, (ought); **वयम्** we; **हंतुं** to kill; **धार्तराष्ट्रान्** the sons of **Dhritarâṣhṭra;स्ववांधवान्** own relatives; **स्वजनं** kinsfolk; **हि** indeed; **कथं** how; **हत्वा** havingkilled; **सुखिनः**happy;**स्याम** may (we) be; **माधव** O Mâdhava. indeed.
 </details>
 </details>
 

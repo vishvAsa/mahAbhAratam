@@ -410,16 +410,6 @@ Thus, having shown the superiority of the votary of Bhakti-yoga, (=God-seeker) o
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/12_bhakti-yogaH/19_tulyanindAstutirm.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥12.19॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥12.19॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 किं निमित्तमुच्यत इत्यत आह ॥ व्यस्तेनेत् ॥ ’ अद्वेष्टा ’ इत्यादौ यत् पृथक् पृथक् साधनमुक्तं तत्तन्मात्रेण प्रियत्वमुक्तम् । ’ ये तु ’ इत्यत्राद्वेष्टेत्यादिप्रागुक्तसमस्तसाधनेनातीवप्रियत्वम् । व्यस्तात् समस्तस्याधिक्यादिति भावः । ननु ’ अद्वेष्टा ’ इत्यादावद्वेषादिसाधनेन प्रियत्वमुच्यते, ’ ये तु ’ इति भक्त्याऽतीव प्रियत्वमुच्यत इति किं न स्यात भक्तेः सर्वसाधनोत्तमत्वादित्यत आह ॥ भक्तिरिति ॥ अद्वेषादिकथनेऽपि भक्तेरुक्तत्वात् नायं विभागो युक्त इति भावः । ’ यन्मान्नोद्विजते लोकः ’ इति व्यस्तसाधनकथने भक्तेरनुक्तत्वात् कथं भक्तिस्तु व्यस्तेष्वयुक्तैवेत्युच्यत इत्यत आह ॥ यस्मादिति ॥
@@ -455,11 +445,6 @@ A. Śrī Krishna concludes by stating that he who combines in himself all the af
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-12.19 See Comment under 12.20
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

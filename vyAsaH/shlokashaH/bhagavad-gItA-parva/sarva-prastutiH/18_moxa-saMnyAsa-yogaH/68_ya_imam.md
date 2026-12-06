@@ -395,11 +395,6 @@ This Supreme Secret: the Secret Doctrine taught above in the form of a dialogue 
 ॥18.68॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.68॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who shall with intense devotion declare this supreme secret among My devotees,—he without doubt shall come unto Me only.
@@ -434,11 +429,6 @@ He who shall with intense devotion declare this supreme secret among My devotees
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.68 See Comment under 18.72
 </details>
 </details>
 

@@ -1070,11 +1070,6 @@ Having closed all the gates and restrained the mind in Hrid and fixed his life-b
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-8.12 See Comment under 8.14
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च ।  
@@ -1252,11 +1247,6 @@ All the gates[^20]closed, the mind confined in the heart, the life-breath fixed 
 <details><summary>रामसुखदासः - टीका</summary>
 
 ॥8.12॥***व्याख्या--*'सर्वद्वाराणि संयम्य'--**(अन्तसमयमें) सम्पूर्ण इन्द्रियोंके द्वारोंका संयम कर ले अर्थात् शब्द, स्पर्श, रूप, रस और गन्ध-- इन पाँचों विषयोंसे श्रोत्र, त्वचा, नेत्र, रसना और नासिका-- इन पाँचों ज्ञानेन्द्रियोंको तथा बोलना, ग्रहण करना, गमन करना, मूत्र-त्याग और मल-त्याग-- इन पाँचों क्रियाओंसे वाणी, हाथ, चरण, उपस्थ और गुदा--इन पाँचों कर्मेन्द्रियोंको सर्वथा हटा ले। इससे इन्द्रियाँ अपने स्थानमें रहेंगी।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥8.12॥ See Commentary under 8.13.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

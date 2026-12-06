@@ -451,11 +451,6 @@ Dharma &c.: when a person is firmly convinced at heart that dharma, pleasure and
 ॥18.34॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.34॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That Dhriti by which he holds up the thoughts of Dharma, Kama and Artha, and with great attachment wishes for the fruits, that Dhriti, O Partha, is of the Râjasa character.
@@ -494,11 +489,6 @@ V. Dharma: the duties enjoined upon man. Kama: desire; the fulfilment of desires
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.34 See Comment under 18.35
 </details>
 </details>
 
@@ -622,9 +612,9 @@ But the firmness, O Arjuna, by which, from attachment desirous of fruit, one hol
 
 But the firmness, O Arjuna, by which, from attachment desirous of fruit, one holdeth fast duty, desire
 
-and wealth, that firmness, O Pârtha, is passionate. (34)
+and wealth, that firmness, O Pârtha, is passionate. (34)
 
-** यया** (by) which; **तु** indeed; **धर्मकामार्थान्** **= धर्मः च कामः च अर्थः च तान्** duty, and, pleasure, and, wealth, and, them; **धृत्या** by firmness **धारयते** holds **अर्जुन** O Arjnna; **प्रसंगेन** by attachment; **फलाकांक्षी फलस्य आकांक्षी** of fruit, desirous; **धृतिः** firmness; **सा** that; **पार्थ** O Pârtha; **राजसी** râjasic.
+** यया** (by) which; **तु** indeed; **धर्मकामार्थान्** **= धर्मः च कामः च अर्थः च तान्** duty, and, pleasure, and, wealth, and, them; **धृत्या** by firmness **धारयते** holds **अर्जुन** O Arjnna; **प्रसंगेन** by attachment; **फलाकांक्षी फलस्य आकांक्षी** of fruit, desirous; **धृतिः** firmness; **सा** that; **पार्थ** O Pârtha; **राजसी** râjasic.
 </details>
 </details>
 

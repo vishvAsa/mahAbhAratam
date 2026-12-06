@@ -422,16 +422,6 @@ Sañjaya's speech on this occasion is very significant.—How?—Sañjaya hoped 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/35_etachChrutvA_vach.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.35॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥11.35॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Sanjaya said: Having heard this word of Krishna with joined hands, Kiriti, trembling, bowed down again, spoke to Krishna in a faltering voice, very much terrified and bowing.
@@ -448,16 +438,6 @@ Sanjaya said: Having heard this word of Krishna with joined hands, Kiriti, tremb
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/35_etachChrutvA_vach.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.35॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.35 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 एतच्छ्रुत्वा वचनं केशवस्य  

@@ -937,11 +937,6 @@ A. What is that evil of misapprehension and what the way to get over it? With a 
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.52 See Comment under 2.53
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यदास्य मोहकलिलं बुद्ध्या व्यतितरिष्यसि ।  

@@ -580,11 +580,6 @@ A. Next it is stated that the Tâmasas after having been Bhutas ultimately fall 
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.4 See Comment under 17.6
-</details>
 </details>
 
 </div>

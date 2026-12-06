@@ -385,16 +385,6 @@ Howfootnote{In what manner should I, who am of dull understanding, meditate cons
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.17॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥10.17॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 How could I understand Thee, O Yogin, though I may contemplate all the time; in what things and in what aspects art Thou to be contemplated by me, O Lord?
@@ -418,16 +408,6 @@ V. Yogin: One of boundless powers. (17.)
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/17_kathaM_vidyAmaham.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥10.17॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.17 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 कथं विद्यां महायोगिंस्त्वामहं परिचिन्तयन् ।  
@@ -567,7 +547,7 @@ How may I know thee, O Yogi, by constant meditation? In what, in what aspects ar
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-How may I know Thee, O Yogî, by constant meditation? In what, in what aspects art Thou to be thought of by me, O blessed Lord? (17)
+How may I know Thee, O Yogî, by constant meditation? In what, in what aspects art Thou to be thought of by me, O blessed Lord? (17)
 
 **कथं** how; **विद्याम्** may know; **अहं** I; **योगिन्**O yogî; **त्वाम्** thee; **सदा** always; **परिचिंतयन्** meditating; **केषु** (in) what; **केषु** (in) what; **च** and; **भावेषु** in moods, **चिंत्यः** to be thought; **असि** art; **भगवन्** O blessed Lord; **मया** by me.
 </details>

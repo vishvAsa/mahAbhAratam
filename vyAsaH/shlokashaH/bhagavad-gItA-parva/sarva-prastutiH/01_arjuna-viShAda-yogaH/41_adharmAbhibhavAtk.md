@@ -28,11 +28,6 @@ title = "41 अधर्माभिभवात्कृष्ण"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/41_adharmAbhibhavAtk.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.41॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.41॥ **प्रदुष्यन्ति** इति कायिक-दोषोक्तिः।
@@ -60,21 +55,6 @@ When unrighteousness holds sway, Kṛishṇa!footnote{See note 2, p-18.} the fam
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.41 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.41 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.41॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -192,16 +172,6 @@ By the prevalence of impiety, O Krishna, the women of the family become corrupt.
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/41_adharmAbhibhavAtk.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.41॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.41॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
 
 वार्ष्ण्येय वृष्णिकुलोद्भव॥ 41 ॥
@@ -235,11 +205,6 @@ By the prevalence of impiety, O Krishna, the women of the family become corrupt.
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/41_adharmAbhibhavAtk.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.40 1.42॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.41॥ तेनाग्रेऽपि कोऽपि तथा न भवतीत्याह अधर्माभिभवादिति। अधर्माभिभवादधर्मव्याप्ताः कुलस्त्रियः प्रदुष्यन्ति व्यभिचारादिदोषयुक्ता भवन्तीत्यर्थः। स्त्रीषु दुष्टासु जातासु वर्णसङ्करो जायते। वार्ष्णेयेति सम्बोधनेन सत्कुलोत्पन्नानां तथात्वं कुलेऽनुचितमिति ज्ञापितम्।
@@ -391,9 +356,9 @@ Owing to predominance of lawlessness, OKrishna, the women of the family become c
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Owing to predominance of lawlessness, O Kriṣhṇa, the women of the family become corrupt; women corrupted, O Vârṣhṇeya, there ariseth caste-confusion; (41)
+Owing to predominance of lawlessness, O Kriṣhṇa, the women of the family become corrupt; women corrupted, O Vârṣhṇeya, there ariseth caste-confusion; (41)
 
-**अधर्माभिभवात् = अधर्मस्य अभिभवात्** of lawlessness, from prevalence; **कृष्ण** 0 Kriṣhṇa; **प्रदुष्यंति** become wicked; **कुलस्त्रियः** = **कुलस्य स्त्रियः** of the family, women; **स्त्रीषु** in (the state of) women; **दुष्टासु** (being) wicked; **वार्ष्णेय** O Vârṣhṇeya; **जायते** arises; **वर्णसंकरः** = **वर्णस्य संकरः**of caste, confusion.
+**अधर्माभिभवात् = अधर्मस्य अभिभवात्** of lawlessness, from prevalence; **कृष्ण** 0 Kriṣhṇa; **प्रदुष्यंति** become wicked; **कुलस्त्रियः** = **कुलस्य स्त्रियः** of the family, women; **स्त्रीषु** in (the state of) women; **दुष्टासु** (being) wicked; **वार्ष्णेय** O Vârṣhṇeya; **जायते** arises; **वर्णसंकरः** = **वर्णस्य संकरः**of caste, confusion.
 </details>
 </details>
 

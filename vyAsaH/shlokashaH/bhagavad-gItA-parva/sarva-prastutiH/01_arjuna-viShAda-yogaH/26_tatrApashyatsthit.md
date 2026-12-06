@@ -28,11 +28,6 @@ title = "26 तत्रापश्यत्स्थितान्पार�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/26_tatrApashyatsthit.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.26॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.26॥ अथाध्याय-शेषस्य सङ्कलितार्थम् आह -- **स त्व्** इति।  
@@ -115,21 +110,6 @@ Then, Arjuna saw them all, just in front of him, all related very closely to him
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.26 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.26 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.26॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -222,16 +202,6 @@ Then the son of Prithâ saw arrayed there in both the armies fathers and grandfa
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/26_tatrApashyatsthit.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.26॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.26॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 There standing up in both the armies, Partha saw fathers (uncles) and grandfathers, teachers and mother's brothers, brothers (cousins), sons and grandsons, comrades, fathers-in-law, and benefactors; seeing all these kinsmen standing arrayed that Kunti's son was deeply moved to pity and in sadness spoke this (as follows).
@@ -255,16 +225,6 @@ There standing up in both the armies, Partha saw fathers (uncles) and grandfathe
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/26_tatrApashyatsthit.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.26॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 आचार्यान्मातुलान्भ्रातृन्पुत्रान्पौत्रान्सखींस्तथा ।  
@@ -478,11 +438,6 @@ Then saw Pârtha standing there uncles and grandfathers, teachers, mother's brot
 <details><summary>रामसुखदासः - टीका</summary>
 
 1.26॥***व्याख्या--*'तत्रापश्यत् … सेनयोरूभयोरपि'--**जब भगवान्ने अर्जुनसे कहा कि इस रणभूमिमें इकट्ठे हुए कुरुवंशियोंको देख, तब अर्जुनकी दृष्टि दोनों सेनाओंमें स्थित अपने कुटुम्बियोंपर गयी। उन्होंने देखा कि उन सेनाओंमें युद्धके लिये अपने-अपने स्थानपर भूरिश्रवा आदि पिताके भाई खड़े हैं, जो कि मेरे लिये पिताके समान हैं। भीष्म, सोमदत्त आदि पितामह खड़े हैं। द्रोण, कृप आदि आचार्य (विद्या पढ़ानेवाले और कुलगुरु) खड़े हैं। पुरुजित, कुन्तिभोज, शल्य, शकुनि आदि मामा खड़े हैं। भीम, दुर्योधन आदि भाई खड़े हैं। अभिमन्यु, घटोत्कच, लक्ष्मण (दुर्योधनका पुत्र) आदि मेरे और मेरे भाइयोंके पुत्र खड़े हैं। लक्ष्मण आदिके पुत्र खड़े हैं जो कि मेरे पौत्र हैं। दुर्योंधनके अश्वत्थामा आदि मित्र खड़े हैं और ऐसे ही अपने पक्षके मित्र भी खड़े हैं। द्रुपद, शैब्य आदि ससुर खड़े हैं। बिना किसी हेतुके अपने-अपने पक्षका हित चाहनेवाले सात्यकि, कृतवर्मा आदि सुहृद् भी खड़े हैं।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥1.26॥ No commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

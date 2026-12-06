@@ -45,11 +45,6 @@ title = "09 एवमुक्त्वा हृषीकेशम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/09_evamuktvA_hRShIke.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-[[अग्रिमम् ईक्षताम्]]
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥2.9॥ "**एवम् उक्त्वा**" इति श्लोके **हृषीकेश**-पदेन सदर्थ-श्रवणायार्जुन-हृषीक-प्रेरकत्वं  
@@ -154,16 +149,6 @@ Sanjaya said: “GudaakeSa (Arjuna, who conquered his sleep i.e.,indirectly – 
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-2.9 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-2.9 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
@@ -271,16 +256,6 @@ Having spoken thus to Hrishîkesa, Gudâkesa, the tormenter of foes, said to Gov
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/09_evamuktvA_hRShIke.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.9॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.9॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Sanjaya said:—Having thus spoken to Hrishikesa, Gudakesa, the terror of foes, said to Govinda "I will not fight," and became silent. O Bharata, Hrishikesa in a laughing mood spoke these words to him that (stood) despondent in the midst of the two armies.
@@ -307,11 +282,6 @@ With the knowledge of the greatness of the Lord and devotion to Him, whatever is
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-2.9 See Comment under 2.10
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -523,9 +493,9 @@ Gudâkesha, conqueror of his foes, having thusaddressed Hrishîkesha and said to
 
 **Saṅjaya said :**
 
-Guḍâkesha, conqueror of his foes, having thus addressed Hṛiṣhîkesha, and said to Govinda, “I will not fight !” became silent. (9)
+Guḍâkesha, conqueror of his foes, having thus addressed Hṛiṣhîkesha, and said to Govinda, “I will not fight !” became silent. (9)
 
-**एवं** thus; **उक्त्वा** having spoken; **हृषीकेशं** to Hṛiṣhîkesha; **गुडाकेश** : Guḍâkesha; **परंतपः** destroyer of foes; **न** not; **योत्स्ये**(I) will fight; **इति** thus; **गोविंदम्** to Govinda; **उक्त्वा** having said; **तूष्णीं**silent; **बभूव** became; **ह**(particle).
+**एवं** thus; **उक्त्वा** having spoken; **हृषीकेशं** to Hṛiṣhîkesha; **गुडाकेश** : Guḍâkesha; **परंतपः** destroyer of foes; **न** not; **योत्स्ये**(I) will fight; **इति** thus; **गोविंदम्** to Govinda; **उक्त्वा** having said; **तूष्णीं**silent; **बभूव** became; **ह**(particle).
 </details>
 </details>
 

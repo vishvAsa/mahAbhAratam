@@ -754,11 +754,6 @@ A. The absence of any influence of the results upon the Lord is illustrated in t
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-13.32 See Comment under 13.34
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तदेवंविधस्य परमात्मनो बहुशोऽपि उक्तं लक्षणं  

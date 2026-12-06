@@ -642,16 +642,6 @@ Ostentation: pretending to be righteous. Arrogance: pride of learning, wealth, h
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/04_dambho_darpo-bhim.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.4॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥16.4॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Hypocrisy, foolhardiness (arrogance), violation of law, wrath, and also harshness, and unwisdom are the qualities of him who is born, O Partha, with the Asura nature.
@@ -832,7 +822,7 @@ Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom are his 
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom, are his who is born, O Pârtha, with demoniacal properties,(4)
+Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom, are his who is born, O Pârtha, with demoniacal properties,(4)
 
 **दंभः** hypocrisy; **दर्पः** arrogance **अभिमानः** pride; **च** and; **कोधः** wrath **पारुष्यं** harshness; एव even; **च** and; **अज्ञानं** ignorance; **च** and **अभिजातस्य** of the born, **पार्थ** O Pârtha; **सपदं** to the endowment; **आसुरीम्** (to) demoniacal.
 </details>

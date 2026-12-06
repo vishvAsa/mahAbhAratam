@@ -146,16 +146,6 @@ Bhagavaan Sri-Krishna (Bhagavaan, shaadguNya pari-puurna – with all 6 Opulence
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-2.2 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-2.2 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.2॥ No such translation is available. Translation starts from 2.10
@@ -325,16 +315,6 @@ Whence in (this) perilous strait has come upon thee this weakness cherished by t
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/02_shrI_bhagavAnuvAc.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.2॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.2॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The blessed Lord said :—Whence has this infatuation thus inopportunely invaded thee which behoves the ignoble and stands in the way of Svarga and glory, O Arjuna?
@@ -586,7 +566,7 @@ Whence hath this dejection befallen thee in this perilous strait, ignoble, heave
 
 **कुतः** whence; **त्वा**thee; **कश्मलम्** dejection; **इदं** this; **विषमे** in difficulty; **समुपस्थितम्**happened; **अनार्यजुष्टम् = अना-**
 
-**र्यैः जुष्टम्** by non-Âryans, rejoiced in ( practised ); **अस्वर्ग्यम्** unheavenly (not leading to Svarga); **अकीर्तिकरम्** un-famemaking **अर्जुन** O Arjuna.
+**र्यैः जुष्टम्** by non-Âryans, rejoiced in ( practised ); **अस्वर्ग्यम्** unheavenly (not leading to Svarga); **अकीर्तिकरम्** un-famemaking **अर्जुन** O Arjuna.
 </details>
 </details>
 

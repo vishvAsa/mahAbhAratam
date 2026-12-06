@@ -690,11 +690,6 @@ Without: What lies outside the body which is inclusive of the skin and which is 
 ॥13.16॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥13.16॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 It illuminates the powers of all the senses; it is destitute of all the organs (formed of Prakriti); it is unaffected, it enjoys everything (devours everything), [it supports everything], it is without qualities (of Prakriti); and it enjoys all excellence (i.e., all excellent qualities.)
@@ -723,11 +718,6 @@ V. Unmoving: incapable of being changed, moving: everywhere, i.e., all-pervading
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-13.16 See Comment under 13.18
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

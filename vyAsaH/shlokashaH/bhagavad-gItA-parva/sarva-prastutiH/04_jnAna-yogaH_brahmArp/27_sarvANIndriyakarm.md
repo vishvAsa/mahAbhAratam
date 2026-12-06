@@ -420,11 +420,6 @@ V. The activities of Breath: the functions of Prana Apana, Vyana, Udana, Samana.
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.27 See Comment under 4.28
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 सर्वाणीन्द्रियकर्माणि प्राणकर्माणि चापरे ।  

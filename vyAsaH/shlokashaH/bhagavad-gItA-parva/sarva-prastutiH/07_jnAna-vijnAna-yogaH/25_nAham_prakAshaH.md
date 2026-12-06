@@ -778,11 +778,6 @@ A. Just as there may be ignorance or non-perception between two persons separate
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-7.25 See Comment under 7.26
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. १७२) तदित्थमासुरं दैवं च सर्गं मयैव स्वेच्छया आपादितो लोको  

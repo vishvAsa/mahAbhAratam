@@ -319,11 +319,6 @@ I am jahnavi, Ganga; srotasam, among rivers, among streams of water.
 स्रोतसां नदीनाम्।
 </details>
 
-<details><summary>धनपतिः</summary>
-
-॥10.31॥ No commentary.
-</details>
-
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥10.31॥ पवतां पावयितॄणां वेगवतां वा मध्ये पवनो वायुर् अहम् अस्मि। शस्त्र-भृतां शस्त्रधारिणां युद्ध-कुशलानां मध्ये रामो दाशरथिर् अखिल-राक्षस-कुल-क्षय-करः परम-वीरो ऽहमस्मि।  
@@ -511,11 +506,6 @@ And I am Pavana (the purifier) of purifiers; I am Râma among those that bear we
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.31 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

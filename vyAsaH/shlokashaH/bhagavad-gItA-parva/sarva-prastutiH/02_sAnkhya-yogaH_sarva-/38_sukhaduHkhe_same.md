@@ -747,16 +747,6 @@ Treating alike pleasure and pain : i. e., without liking the one and disliking t
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/38_sukhaduHkhe_same.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.38॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.38॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 V. Considering as equal pleasure and gain; considering that pleasure is as unworthy to be sought after as pain; that is, considering that pleasure, too, pain. After the words gain and loss, victory and defeat, the adjective Sama should be supplied in the original changing the gender.

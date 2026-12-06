@@ -259,11 +259,6 @@ That which is offered, O best of the Bharatas, with a view to reward and for ost
 ॥17.12॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥17.12॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 But that which is performed with the hope of some reward, as also for ostentation, O the foremost of Bharatas, understand that Yagna to be Rajasa.
@@ -320,11 +315,6 @@ But that which is performed with the hope of some reward, as also for ostentatio
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.12 See Comment under 17.13
-</details>
 </details>
 
 </div>
@@ -332,11 +322,6 @@ But that which is performed with the hope of some reward, as also for ostentatio
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥17.12॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥17.12॥ राजसमाह -- अभिसन्धायेति। तु पुनः फलं स्वर्गादिकमभिसन्धाय उद्दिश्य दम्भार्थं लोके स्वख्यापनार्थं चाप्येव यत्तु इज्यतेऽनुष्ठीयते तं यज्ञं राजसं विद्धि। तत्कर्त्तारश्च राजसा ज्ञेयाः।
@@ -480,7 +465,7 @@ The sacrifice offered with a view verily to fruit, and also indeed for selfglori
 
 The sacrifice offered with a view verily to fruit, and also indeed for self-glorification, O best of the Bharatas; know thou that to be of passion.(12)
 
-**अभिसंधाय** having aimed at; **तु** indeed; **फलं** fruit; **दंभार्थम् = दंभस्य अर्थे** of hypocrisy, for the sake; **अपि** also; **एव** even; **च** and; **यत्** which; **इज्यते** is offered; **भरतश्रेष्ठ** O best of the Bharatas; **तं** that; **यज्ञं** sacrifice; **विद्धि** know; **राजसम्** râjasic.
+**अभिसंधाय** having aimed at; **तु** indeed; **फलं** fruit; **दंभार्थम् = दंभस्य अर्थे** of hypocrisy, for the sake; **अपि** also; **एव** even; **च** and; **यत्** which; **इज्यते** is offered; **भरतश्रेष्ठ** O best of the Bharatas; **तं** that; **यज्ञं** sacrifice; **विद्धि** know; **राजसम्** râjasic.
 </details>
 </details>
 

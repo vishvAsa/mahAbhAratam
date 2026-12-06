@@ -28,16 +28,6 @@ title = "04 अत्र शूरा"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/04_atra_shUrA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-१९-तमस्य टीका दृश्या।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-११-तमस्य व्याख्या दृश्या।
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
@@ -62,21 +52,6 @@ Here are heroes, famous in archery, equal in fight to Bhīmafootnote{The brother
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.4 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.4 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.4॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -200,16 +175,6 @@ Here are heroes, famous in archery, equal in fight to Bhīmafootnote{The brother
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/04_atra_shUrA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.4॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.4॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 “Here (in the army) are heroes and great bowmen who are equal in battle to Bhima and Arjuna, (to wit), Yuyudhana, Virata, Drupada, (all) of the great car, (i.e., great warriors);
@@ -420,11 +385,11 @@ Heroes are these, mighty bowmen, to Bhîmaand Arjuna equal in battle: Yuyudhâna
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Heroes are these, mighty bowmen, to Bhîma and Arjuna equal in battle; Yuyudhâna, Virâta, and Drupada of the great car:[^2] (4)
+Heroes are these, mighty bowmen, to Bhîma and Arjuna equal in battle; Yuyudhâna, Virâta, and Drupada of the great car:[^2] (4)
 
 [^2]: "Technically, one able to fight alone ten thousand bowmen."
 
-**अत्र** here; **शूराः** heroes; **महेष्वासाः = महांतः इष्वासाः येषां ते,** great, bows, whose (are), they **(इष्वासः = यः इषुं अस्यति** that which, the ariow, throws); **भीमार्जुनसमाः = भीमस्य अर्जुनस्य समाः** of Bhîma, of Arjuna, equal; **युधि** in battle; **युयुधानः** Yuyudhâna; **विराटः** Virata; **च** and; **द्रुपदः** Drupada; **च** and; **महारथः= महान् रथो यस्य सः** great, chariot, whose, he.
+**अत्र** here; **शूराः** heroes; **महेष्वासाः = महांतः इष्वासाः येषां ते,** great, bows, whose (are), they **(इष्वासः = यः इषुं अस्यति** that which, the ariow, throws); **भीमार्जुनसमाः = भीमस्य अर्जुनस्य समाः** of Bhîma, of Arjuna, equal; **युधि** in battle; **युयुधानः** Yuyudhâna; **विराटः** Virata; **च** and; **द्रुपदः** Drupada; **च** and; **महारथः= महान् रथो यस्य सः** great, chariot, whose, he.
 </details>
 </details>
 
@@ -441,11 +406,6 @@ Heroes are these, mighty bowmen, to Bhîma and Arjuna equal in battle; Yuyudhân
 <details><summary>रामसुखदासः - टीका</summary>
 
 ॥1.4 --1.6॥***व्याख्या--*'अत्र शूरा महेष्वासा भीमार्जुनसमा युधि'--**जिनसे बाण चलाये जाते हैं, फेंके जाते हैं, उनका नाम 'इष्वास' अर्थात् धनुष है। ऐसे बड़े-बड़े इष्वास (धनुष) जिनसे पास हैं, वे सभी 'महेष्वास' हैं। तात्पर्य है कि बड़े धनुषोंपर बाण चढ़ाने एवं प्रत्यञ्चा खींचनेमें बहुत बल लगता है। जोरसे खींचकर छोड़ा गया बाण विशेष मार करता है। ऐसे बड़े-बड़े धनुष पासमें होनेके कारण ये सभी बहुत बलवान् और शूरवीर हैं। ये मामूली योद्धा नहीं हैं। युद्धमें ये भीम और अर्जुनके समान हैं अर्थात् बलमें ये भीमके समान और अस्त्र-शस्त्रकी कलामें ये अर्जुनके समान हैं।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥1.4॥ No commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

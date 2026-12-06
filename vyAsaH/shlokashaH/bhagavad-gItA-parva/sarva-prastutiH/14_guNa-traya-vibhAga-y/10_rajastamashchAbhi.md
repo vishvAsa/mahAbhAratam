@@ -600,11 +600,6 @@ When Sattva increases, predominating over both Rajas and Tamas, then, asserting 
 ॥14.10॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥14.10॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Satva remains overpowering Rajas and Tamas, O Bharata; Rajas also overpowering Satva and Tamas; likewise Tamas overpowering Satva and Rajas.

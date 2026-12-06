@@ -370,11 +370,6 @@ That austerity which is practised out of a foolish notion, with self-torture, or
 ॥17.19॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥17.19॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 What is practised with foolish pertinacity and self-tormentation, or for the purpose of ruining another,—that Tapas is declared Tâmasa.
@@ -422,11 +417,6 @@ What is practised with foolish pertinacity and self-tormentation, or for the pur
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥17.19॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥17.19॥ तामसमाह -- मूढेति। मूढग्राहेण मूर्खताजनितदुराग्रहेण आत्मना जीवस्य पीडया यत्तपः क्रियते; वा परस्योत्सादनार्थं अन्यस्य विनाशार्थं तत्तामसमुदाहृतं; सम्यक् न युक्तमित्यर्थः।

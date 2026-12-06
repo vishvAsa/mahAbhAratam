@@ -988,11 +988,6 @@ A. What happens then?
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-8.17 See Comment under 8.19
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 सहस्रयुगपर्यन्तमहर्ये ब्रह्मणो विदुः ।  

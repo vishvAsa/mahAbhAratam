@@ -327,11 +327,6 @@ Moreover,
 ॥11.22॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.22॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The Rudras, Adityas, Vasus, and those who are called Sadhyas, Visvedevas, the two Aswins and the Maruts and the Pitris; the thronging Gandharvas Yakshas, Asuras, Siddhas, behold Thee all immersed in wonder and in wonder only.
@@ -358,16 +353,6 @@ The Rudras, Adityas, Vasus, and those who are called Sadhyas, Visvedevas, the tw
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/22_rudrAdityA_vasavo.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.22॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.22 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 रुद्रादित्या वसवो ये च साध्या  
@@ -379,22 +364,6 @@ The Rudras, Adityas, Vasus, and those who are called Sadhyas, Visvedevas, the tw
 गन्धर्वादयः प्रसिद्धाः । एते सर्वे देवयोनित्वात्  
 ज्ञानविशेषसंभवे सति त्वां वीक्षन्ते पश्यन्ति घोरत्वादपूर्वस्य  
 रूपस्य विस्मयाविष्टाः इति ॥ २२ ॥
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/22_rudrAdityA_vasavo.md">
-
-<details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥11.22॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
-<details><summary>पुरुषोत्तमः</summary>
-
-॥11.22॥ No commentary.
 </details>
 </details>
 

@@ -397,11 +397,6 @@ A. If Mukti is to be attained by him in it who does duties recognising his depen
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.56 See Comment under 18.60
-</details>
 </details>
 
 </div>

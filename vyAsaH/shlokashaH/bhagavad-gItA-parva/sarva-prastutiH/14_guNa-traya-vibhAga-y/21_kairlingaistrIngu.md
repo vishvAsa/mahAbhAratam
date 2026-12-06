@@ -490,16 +490,6 @@ Having been thus asked by Arjuna as to what are the characteristic marks of one 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/21_kairlingaistrIngu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥14.21॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥14.21॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 इति ॥ अज्ञानजमित्यनेन अज्ञानमिति व्याख्यातं भवति । तेन केवलदुःखस्य तमःफलत्वोक्तिश्चार्थान्तरे बाधिकेति सूचितं भवति ॥

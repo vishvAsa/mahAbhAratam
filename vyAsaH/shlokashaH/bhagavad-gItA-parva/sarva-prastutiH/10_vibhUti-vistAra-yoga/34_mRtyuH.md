@@ -462,11 +462,6 @@ Death is of two sorts, he who seizes wealth, etc., and he who seizes life. Of th
 ॥10.34॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥10.34॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And Mrityu the devourer of all am I; and I the origin of all to come; of women I am fame, prosperity, speech, memory, intelligence, fortitude and forgiveness;
@@ -503,11 +498,6 @@ V. Of women: of the attributes of women spoken of as women; (34.)
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.34 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

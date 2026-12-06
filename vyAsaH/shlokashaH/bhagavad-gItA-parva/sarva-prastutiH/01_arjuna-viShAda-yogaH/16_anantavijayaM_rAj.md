@@ -28,11 +28,6 @@ title = "16 अनन्तविजयं राजा"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/16_anantavijayaM_rAj.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-१९-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.16॥ दिव्यत्वोक्ति-दर्शित-शङ्खातिशय-वैशद्याय पाञ्चजन्य--देवदत्त-सञ्ज्ञोक्तिः।  
@@ -72,21 +67,6 @@ King YuDhishTira, the eldest son of Kunthi, blew his Sankha Anantha-Vijaya, and 
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.16 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.16 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.16॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -177,16 +157,6 @@ Prince Yudhishthira, the son of Kuntî, blew the Anantavijaya, while Nakula and 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/16_anantavijayaM_rAj.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.16॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.16॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The King Yudhishtira, the son of Kunti (blew his conch) Anantavijaya; and Nakula and Sahadeva, (their conches), Sughosha and Manipushpaka.
@@ -210,16 +180,6 @@ The King Yudhishtira, the son of Kunti (blew his conch) Anantavijaya; and Nakula
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/16_anantavijayaM_rAj.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.16॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 नकुलः सहदेवश्च सुघोषमणिपुष्पकौ ।  
@@ -390,13 +350,13 @@ The King Yudhishthira, the son of Kuntî,blew Anantavijaya; Nakula and Sahadeva,
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-The Râjâ Yudhiṣhṭhira, the son of Kunti, blew Anantavijaya; Nakula and Sahadeva, Sughoṣha and Maṇipuṣhpaka.(16)
+The Râjâ Yudhiṣhṭhira, the son of Kunti, blew Anantavijaya; Nakula and Sahadeva, Sughoṣha and Maṇipuṣhpaka.(16)
 
-** अनंतविजयं** Anantavijaya; **राजा** the King ; **कुंतीपुत्रो** = **कुन्त्याःपुत्रः** of Kuntî, the son ; **युधिष्ठिरः** Yudhiṣhṭhira ; **नकुलः** Nakula; **सहदेवः** Sahadeva; **च** and ; **सुघोषमणिपुष्पकौ = सुघोषं च मणिपुपकं च** Sughoṣha and Maṇipuṣhpaka. and.
+** अनंतविजयं** Anantavijaya; **राजा** the King ; **कुंतीपुत्रो** = **कुन्त्याःपुत्रः** of Kuntî, the son ; **युधिष्ठिरः** Yudhiṣhṭhira ; **नकुलः** Nakula; **सहदेवः** Sahadeva; **च** and ; **सुघोषमणिपुष्पकौ = सुघोषं च मणिपुपकं च** Sughoṣha and Maṇipuṣhpaka. and.
 
 1 Shri Krishna. 2 Arjuna
 
-3 Pânchajanya , Shrî Kriṣhṇa's conch, was made from the bones of the giant Pânchajanya, slain by Him; the title Hṛiṣhîkesha is given to SShrî Kriṣhṇa, and Dhanaṅjaya to Arjuna, whose conch is the “God- given.”
+3 Pânchajanya , Shrî Kriṣhṇa's conch, was made from the bones of the giant Pânchajanya, slain by Him; the title Hṛiṣhîkesha is given to SShrî Kriṣhṇa, and Dhanaṅjaya to Arjuna, whose conch is the “God- given.”
 
 4 Bhima ; the meaning of the name of his conch is doubtful.
 </details>
@@ -416,13 +376,6 @@ The Râjâ Yudhiṣhṭhira, the son of Kunti, blew Anantavijaya; Nakula and Sah
 
 ॥1.16॥***व्याख्या--*'अनन्तविजयं राजा … सुघोषमणिपुष्पकौ'--**अर्जुन, भीम और युधिष्ठिर--ये तीनों कुन्तीके पुत्र हैं तथा नकुल और सहदेव--ये दोनों माद्रीके पुत्र हैं, यह विभाग दिखानेके लिये ही यहाँ युधिष्ठिरके लिये 'कुन्तीपुत्र' विशेषण दिया गया है।  
 युधिष्ठिरको 'राजा' कहनेका तात्पर्य है कि युधिष्ठिरजी वनवासके पहले अपने आधे राज्य-(इन्द्रप्रस्थ-) के राजा थे, और नियमके अनुसार बारह वर्ष वनवास और एक वर्ष अज्ञातवासके बाद वे राजा होने चाहिये थे। 'राजा' विशेषण देकर सञ्जय यह भी संकेत करना चाहते हैं कि आगे चलकर धर्मराज युधिष्ठिर ही सम्पूर्ण पृथ्वीमण्डलके राजा होंगे।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥1.16॥  
-  
-No commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

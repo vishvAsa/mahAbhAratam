@@ -599,11 +599,6 @@ But they who reposing all their actions in Me, seeing Me the Supreme, worship Me
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-12.6 See Comment under 12.8
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः ।  
@@ -768,11 +763,6 @@ Those verily who, renouncing all actions in Me and intent on Me, worship meditat
 <details><summary>रामसुखदासः - टीका</summary>
 
 ॥12.6॥***व्याख्या--***\[ग्यारहवें अध्यायके पचपनवें श्लोकमें भगवान्ने अनन्य भक्तके लक्षणोंमें तीन विध्यात्मक **'(मत्कर्मकृत्, मत्परमः** और **मद्भक्तः)'** और दो निषेधात्मक **'(सङ्गवर्जितः'** और **'निर्वैरः')** पद दिये थे। उन्हीं पदोंका संकेत इस श्लोकमें इस प्रकार किया गया है --
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥12.6॥ See Commentary under 12.7
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

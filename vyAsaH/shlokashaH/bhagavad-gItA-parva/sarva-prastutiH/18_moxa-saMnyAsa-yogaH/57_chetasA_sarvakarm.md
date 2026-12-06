@@ -296,11 +296,6 @@ Mentally: with discriminative faith.[^ms_18_57_1] All actions: producing visible
 ॥18.57॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.57॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Having mentally rested in Me all the duties, having come to think Me to be the Supreme Being; having embraced Buddhi Yoga, be always with thy mind fixed in Me.
@@ -339,11 +334,6 @@ V. Buddhi Yoga: The Yoga of Buddhi; the means of withdrawing thought from all ot
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.57 See Comment under 18.60
 </details>
 </details>
 

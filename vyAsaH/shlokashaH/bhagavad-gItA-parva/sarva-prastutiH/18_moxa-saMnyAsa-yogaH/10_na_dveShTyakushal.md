@@ -936,16 +936,6 @@ That is to say, when a man who is qualified (for Karma-Yoga) practises Karma-Yog
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/10_na_dveShTyakushal.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.10॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥18.10॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He is not averse to the duty that is not agreeable at the time; he does not give his heart to the fruits of past merit; imbued with Satva quality, with intuition of Truth and with doubts cut away, the relinquisher truly does he become.
@@ -1010,11 +1000,6 @@ A. In the latter half of v. 6 the conclusion of Sri Krishna has been given that 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.10 See Comment under 18.11
 </details>
 </details>
 

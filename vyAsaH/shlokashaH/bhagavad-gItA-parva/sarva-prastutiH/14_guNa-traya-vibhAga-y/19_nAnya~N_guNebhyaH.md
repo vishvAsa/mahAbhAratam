@@ -806,11 +806,6 @@ A. Thus the mundane bondage, a mingling of pleasure and pain, is the effect of t
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-14.19 See Comment under 14.20
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 नान्यं गुणेभ्यः कर्तारं यदा द्रष्टानुपश्यति ।  

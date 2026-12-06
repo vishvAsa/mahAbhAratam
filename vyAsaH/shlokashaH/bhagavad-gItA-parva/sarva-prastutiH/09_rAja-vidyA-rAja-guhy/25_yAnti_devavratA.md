@@ -932,11 +932,6 @@ A. The worship of the other gods seems fit to be followed in spite of the limite
 एवं य उक्तक्रमेण वेत्ति तस्येन्द्रादिदेवतायागोऽपि परमेश्वरयाग इति।
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-9.24 See Comment under 9.26
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यान्ति देवव्रता देवान् पितृन् यान्ति पितृव्रताः ।  

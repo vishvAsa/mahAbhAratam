@@ -796,11 +796,6 @@ A. Of what use is it to resign that to Thee ?
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-9.27 See Comment under 9.28
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यत् करोषि यदश्नासि यज्जुहोषि ददासि यत् ।  

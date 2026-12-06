@@ -458,16 +458,6 @@ Since that man who, in virtue of the practice of karma-yoga, has all his doubts 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/04_jnAna-yogaH_brahmArp/41_yogasannyastakarm.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥4.41॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥4.41॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ज्ञानफलमुच्यते "योग " इति । तत्र "आत्मवन्तं "इत्यात्मा जीवश्चेत् स्वसम्बन्धोक्तिरयुक्ताऽनुपयुक्ता च । परमात्मा चेत्सर्वेषामपि तद्वत्त्वसाम्यात् को विशेषो ज्ञानिन इत्यत आह ॥ आत्मेति ॥
@@ -766,7 +756,7 @@ He who hath renounced actions by yoga, who hath cloven asunder doubt by wisdom, 
 
 He who hath renounced action by yoga, who hath cloven asunder doubt by wisdom, who is ruled by the SELF[^15], actions do not bind him, O Dhanañjaya, (41)
 
-[^15]: "Madhusûdana explains âtmarantam as “always watchful.”"
+[^15]: "Madhusûdana explains âtmarantam as “always watchful.”"
 
 **योगसंन्यस्तकर्माणं = योगेन संन्यस्तं कर्म येन तं** by Yoga, renounced, action, by whom, him; **ज्ञानसंछिन्नसंशयम् = ज्ञानेन संछिन्नः संशयः यस्य सः** by knowledge, cut away, doubt, whose, him, **आत्मवंतं** possessing the Self; **न** not; **कर्माणि** actions ; **निबधंति** bind ; **धनंजय** O Dhanañjaya.
 </details>

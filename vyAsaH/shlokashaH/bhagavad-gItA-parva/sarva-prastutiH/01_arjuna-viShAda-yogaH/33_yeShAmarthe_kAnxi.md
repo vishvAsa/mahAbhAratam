@@ -28,16 +28,6 @@ title = "33 येषामर्थे काङ्क्षितम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/33_yeShAmarthe_kAnxi.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.33॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥ 1.33॥ No commentary.
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
@@ -60,21 +50,6 @@ For whom we seek (by fight) possessions, joys and comforts,—those very men, ri
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.33 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.33 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.33॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -149,16 +124,6 @@ They for whose sake dominion, enjoyments and pleasures are sought by us are here
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/33_yeShAmarthe_kAnxi.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.33॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.33॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– त इमे बान्धवाः । त्यागस्य प्रत्यासन्नत्वात् प्राणांस्त्यक्त्वेत्युक्तम् ।
@@ -204,11 +169,6 @@ They for whose sake dominion, enjoyments and pleasures are sought by us are here
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/33_yeShAmarthe_kAnxi.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.31 1.33॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.33॥ ननु तवैकस्य नाकांक्षा तथापि स्वकीयसम्बन्धिनां सर्वेषामर्थे शत्रून्मारयित्वा राज्यं स्वकीयं कुर्वित्याशङ्कायामाह येषामर्थ इति। येषामर्थे नः राज्यमाकाङ्क्षितं भोगाः सुखानि च कांक्षितानि ते सर्व  
@@ -377,11 +337,6 @@ Those for whose sake we desire kingdom, enjoyments and pleasures, they stand her
 ॥1.33॥***व्याख्या--*'येषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च'--**हम राज्य, सुख, भोग आदि जो कुछ चाहते हैं, उनको अपने व्यक्तिगत सुखके लिये नहीं चाहते, प्रत्युत इन कुटुम्बियों, प्रेमियों, मित्रों आदिके लिये ही चाहते हैं। आचार्यों, पिताओं, पितामहों, पुत्रों आदिको सुख-आराम पहुँचे, इनकी सेवा हो जाय, ये प्रसन्न रहें--इसके लिये ही हम युद्ध करके राज्य लेना चाहते हैं, भोग-सामग्री इकट्ठी करना चाहते हैं।  
 **'त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च'--**पर वे ही ये सब-के-सब अपने प्राणोंकी और धनकी आशाको छोड़कर युद्ध करनेके लिये हमारे सामने इस रणभूमिमें खड़े हैं। इन्होंने ऐसा विचार कर लिया है कि हमें न प्राणोंका मोह है और न धनकी तृष्णा है; हम मर बेशक जायँ, पर युद्धसे नहीं हटेंगे। अगर ये सब मर ही जायँगे, हमें राज्य किसके लिये चाहिये; सुख किसके लिये चाहिये धन किसके लिये चाहिये; अर्थात् इन सबकी इच्छा हम किसके लिये करें;  
 **'प्राणांस्त्यक्त्वा धनानि च'**का तात्पर्य है कि वे प्राणोंकी और धनकी आशाका त्याग करके खड़े हैं अर्थात् हम जीवित रहेंगे और हमें धन मिलेगा--इस इच्छाको छोड़कर वे खड़े हैं। अगर उनमें प्राणोंकी और धनकी इच्छा होती, तो वे मरनेके लिये युद्धमें क्यों खड़े होते; अतः यहाँ प्राण और धनका त्याग करनेका तात्पर्य उनकी आशाका त्याग करनेमें ही है।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥1.33॥ No commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

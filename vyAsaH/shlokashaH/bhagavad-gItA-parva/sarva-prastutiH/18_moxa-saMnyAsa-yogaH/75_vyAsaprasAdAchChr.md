@@ -264,11 +264,6 @@ Through the grace of Vyâsa: by obtaining from him the divya-chakshus or divine 
 ॥18.75॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.75॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Through the grace of Vyasa I have heard this supreme secret, this Yoga, directly from Krishna, the Master of Yogas, Himself explaining it.
@@ -302,11 +297,6 @@ A. Sanjaya describes the effect which that hearing produced on him.
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.75 See Comment under 18.78
 </details>
 </details>
 
@@ -433,9 +423,9 @@ By the favour of Vyâsa I listened to this secret and supreme yoga from the Lord
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-By the favour of Vyâsa I listened to this secret and supreme yoga from the Lord of Yoga, Kṛiṣhṇa Himself speaking before mine eyes.(75)
+By the favour of Vyâsa I listened to this secret and supreme yoga from the Lord of Yoga, Kṛiṣhṇa Himself speaking before mine eyes.(75)
 
-**व्यासप्रसादात् = व्यासस्य प्रसादात्** of Vyâsa, from the favour; **श्रुतवान्** heard; **एतत्** this; **गुह्यं** secret; **अहं** I; **परे** highest: **योगे** yoga ; **योगेश्वरात् = योगस्य ईश्वरात्** of yoga, from the Lord; **कृष्णात्** from Kṛiṣhṇa ; **साक्षात्** directly; **कथयतः** (from) the declaring; **स्वयम्** Himself.
+**व्यासप्रसादात् = व्यासस्य प्रसादात्** of Vyâsa, from the favour; **श्रुतवान्** heard; **एतत्** this; **गुह्यं** secret; **अहं** I; **परे** highest: **योगे** yoga ; **योगेश्वरात् = योगस्य ईश्वरात्** of yoga, from the Lord; **कृष्णात्** from Kṛiṣhṇa ; **साक्षात्** directly; **कथयतः** (from) the declaring; **स्वयम्** Himself.
 </details>
 </details>
 

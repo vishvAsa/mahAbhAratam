@@ -1212,12 +1212,6 @@ So anywhere this kind of kartrutva etc are discussed, it has to be understood un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-10.4 See Commentary under 10.5.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥10.4॥ इसलिये भी मैं लोकोंका महान् ईश्वर हूँ --, सूक्ष्म; सूक्ष्मतर आदि पदार्थोंको समझनेवाली अन्तःकरणकी ज्ञानशक्तिका नाम बुद्धि है। उससे युक्त मनुष्यको ही बुद्धिमान् कहते हैं।
@@ -1541,11 +1535,6 @@ Buddhi (the inner sense, mind or discrimination,) perception, absence of wish to
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.4 See Comment under 10.5
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 बुद्धिर्ज्ञानमसंमोहः क्षमा सत्यं दमः शमः ।  
@@ -1688,11 +1677,6 @@ Reason, wisdom, non-illusion, forgiveness, truth, self-restraint, calmness, plea
 <details><summary>रामसुखदासः - टीका</summary>
 
 ॥10.4॥***व्याख्या--*'बुद्धिः'--**उद्देश्यको लेकर निश्चय करनेवाली वृत्तिका नाम बुद्धि है।**'ज्ञानम्' --** सार-असार, ग्राह्य-अग्राह्य, नित्य-अनित्य, सत्-असत्, उचित-अनुचित, कर्तव्य-अकर्तव्य -- ऐसा जो विवेक अर्थात् अलग-अलग जानकारी है, उसका नाम 'ज्ञान' है। यह ज्ञान (विवेक) मानवमात्रको भगवान्से मिला है।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥10.4॥ See commentary under 10.5.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

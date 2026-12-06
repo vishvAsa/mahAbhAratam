@@ -923,11 +923,6 @@ A servant works for his master, but he does not look upon that master as the hig
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/55_matkarmakRnmatpar.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.55॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः</summary>
 
 ॥11.55॥ Sri Jayatirtha did not comment on this sloka.  

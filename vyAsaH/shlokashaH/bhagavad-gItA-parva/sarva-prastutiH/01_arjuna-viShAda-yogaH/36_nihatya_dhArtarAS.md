@@ -28,16 +28,6 @@ title = "36 निहत्य धार्तराष्ट्रान्न�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/36_nihatya_dhArtarAS.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.36॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥ 1.36॥ No commentary.
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
@@ -62,21 +52,6 @@ Janārdana!footnote{The 128th name of God. One etymology is 'Dasyu-trāṇāj-Ja
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.36 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.36 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.36॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -221,16 +196,6 @@ O Janârdana, what delight shall be ours after killing the sons of Dhritarâshtr
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/36_nihatya_dhArtarAS.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.36॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.36॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Only sin will take hold of us in slaying these, for though they are ruffians, we kill our own kinsmen. So it is not fit that we kill the sons of Dhritarashtra, our kinsmen. Indeed how can we be happy, O Madhava, having killed our kith and kin? However, these infatuated with greed do not see (the guilt) in the destruction of the race and do not see the sin in being treacherous (to the lives of) friends. Why should not we (also) see (that it is wise) to turn away from such a sin, O Janardana,—we who clearly perceive the evils in the destruction of races?
@@ -291,11 +256,6 @@ Only sin will take hold of us in slaying these, for though they are ruffians, we
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/36_nihatya_dhArtarAS.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.34 1.37॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.36॥ हे जनार्दन सर्वाविद्यानाशक धार्तराष्ट्रान् ज्ञानदृष्टिरहितानेतान् निहत्य नः का प्रीतिः स्यात् न कापीत्यर्थः। जनार्दनेति सम्बोधनेन त्वेदीयानां अस्माकं तथाकरणमनुचितमिति भावो व्यञ्जितः। ते तु धृतराष्ट्रात्मजा इति त्वां न पश्यन्ति तेन तेषां तथाकरणमुचितमिति धार्तराष्ट्रेति पदेन व्यञ्जितम्। यद्वा अस्मदीयान् धार्त्तराष्ट्रान्निहत्य तव का प्रीतिः स्यात्। अत्रायं भावः लौकिकभावेन ते त्वस्मदीया एव तन्मारणे नास्माकं तु प्रीतिः स्यात्तदा त्वत्प्रीत्यर्थं हन्तव्याः अस्माकं यथाकथञ्चित् त्वं प्रीणनीय इति भावः। ननु ते आततायिन इतिअग्निदो गरदश्चैव शस्त्रपाणिर्धनापहः। क्षेत्रदारापहर्त्ता च षडेते ह्याततायिनः॥ मनुः.8।350क्षे.23आततायिनमायान्तं हन्यादेवाविचारयन्। नाततायिवधे दोषो हन्तुर्भवति कश्चन मनुः.8।350।51 इत्यादिवाक्यैः प्रीतिर्भवतु मा वा सर्वथैते ह्युक्तसर्वदोषसहिता इति हन्तव्या एव ते तु स्वपापेनैव हन्तव्याः त्वं निमित्तमात्रं भवेति चेत्तत्राह पापमेवाश्रयेदिति। आततायिन एतान् हत्वा पापमस्मानेवाश्रयेत्। किञ्च आततायिमारणे दोषाभावस्तु धर्मशास्त्रविचारेणार्थशास्त्रविचारेण वा निरूपितः न तु भक्तिविचारेण भक्तिमार्गात्तु तयोर्दुर्बलत्वात्तन्मारणेनास्माकं पापमेव भवेत् पापाच्च भगवत्सम्बन्धो न स्यात् अतएवनराणां क्षीणपापानाम् पां.गी.श्लो.40 इति निरूपितम्।
@@ -474,13 +434,13 @@ Slaying these sons of Dhritarâshtra, what pleasure can be ours, O Janârdana?Ki
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Slaying these sons of Dhṛîtarâṣhṭra, what pleasure can be ours, O Janârdana ?² killing these desperadoes sin will but take hold of us.(36)
+Slaying these sons of Dhṛîtarâṣhṭra, what pleasure can be ours, O Janârdana ?² killing these desperadoes sin will but take hold of us.(36)
 
-**निहत्य** having slain; **धार्तराष्ट्रान्** sons of Dhritarâṣhṭra; **नः** to us; **का** what; **प्रीतिः** pleasure; **स्यात्** may be; **जनार्दन** O Janârdana; **पापम्** sin**; एव** also; **आश्रयेत्** would attach; **अस्मान्** to us; **हत्वा**having killed; **एतान्** these ; **आततायिनः** desperadoes.
+**निहत्य** having slain; **धार्तराष्ट्रान्** sons of Dhritarâṣhṭra; **नः** to us; **का** what; **प्रीतिः** pleasure; **स्यात्** may be; **जनार्दन** O Janârdana; **पापम्** sin**; एव** also; **आश्रयेत्** would attach; **अस्मान्** to us; **हत्वा**having killed; **एतान्** these ; **आततायिनः** desperadoes.
 
 1 The slayer of Madhu, a demon.
 
-2 “Destroyer of the people.” Shrî Kriṣhṇaas the warrior conquering all forms of evil.
+2 “Destroyer of the people.” Shrî Kriṣhṇaas the warrior conquering all forms of evil.
 </details>
 </details>
 

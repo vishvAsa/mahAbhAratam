@@ -414,11 +414,6 @@ Distributed : to brâhmaṇas. Devoid of mantras : with hymns defective in utter
 ॥17.13॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥17.13॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 They declare it Tâmasa Yagna—that which is performed without rules, without the distribution of food, without mantra's and Dakshina and without any faith.
@@ -468,11 +463,6 @@ A. The threefold distinction among Jivas is explained also with reference to the
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥17.13॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥17.13॥ तामसमाह -- विधिहीनमिति। वेदोक्तविधिरहितम्; असृष्टान्नं पात्रान्नरहितं; मन्त्रैर्देवताह्वानादिरूपैर्हीनं शून्यम्; अदक्षिणं वैधदक्षिणारहितं; श्रद्धया आदरेण विरहितं शून्यं यज्ञं तामसं परिचक्षते कथयन्ति महान्त इति शेषः।

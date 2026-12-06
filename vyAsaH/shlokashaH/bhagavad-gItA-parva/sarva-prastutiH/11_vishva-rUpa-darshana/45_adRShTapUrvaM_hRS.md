@@ -468,11 +468,6 @@ What was unseen before: the Universal Form never before seen by me or anybody el
 ॥11.45॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.45॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 "असत्कृतोऽसि विहारशय्यासनभोजनेषु ।एकोऽथवाऽपि "इत्यत्र यद्यप्यहं त्वमेक एव । तथापि लोकव्यवहारानुसारेण क्षामय इत्यन्यथाप्रतीतिनिरासायाह ॥ एक इति ॥ तर्ह्यन्वयो नोपपद्यत इत्यतस्तं दर्शयति ॥ अपीति ॥ सर्वोत्तमत्वेनासत्कारायोग्योऽप्यसत्कृतोऽसीत्येवोच्यते । नान्यत् । अर्जुनस्य भगवदैक्ये मानाभावादिति भावः । एकशब्दः कथं सर्वोत्तमवाचीत्यत आह ॥एक इति ॥ एकत्वाद् एः, करोतीति क इत्यर्थः । अन्यनिरपेक्षतया हि कर्ता सर्वोत्तमः ॥
@@ -506,16 +501,6 @@ V. The very same form: the familiar form of Krishna as will be explained in the 
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/45_adRShTapUrvaM_hRS.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.45॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.45 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अदृष्टपूर्वं हृषितोऽस्मि दृष्ट्वा  

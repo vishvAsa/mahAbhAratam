@@ -623,11 +623,6 @@ That unconquerable enemy, say Devadatta by name, has been slain by me, and other
 ॥16.14॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥16.14॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 "I have slain that foe and I shall slay others also; the Lord am I; I am the (blessed) enjoyer; I am accomplished of all purpose, full of strength (powerful) and happy;

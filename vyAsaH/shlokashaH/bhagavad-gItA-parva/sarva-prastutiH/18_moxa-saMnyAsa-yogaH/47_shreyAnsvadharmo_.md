@@ -400,11 +400,6 @@ Just as a poisonous substance does not injure the worm born in that substance, s
 ॥18.47॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.47॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Better is one's own duty, though defective (in performance) than another's duty, though well practised; for, doing the duty fixed by nature he does not incur sin.
@@ -440,11 +435,6 @@ A. Further Sri Krishna points out that nowhere perfection can be claimed in the 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.47 See Comment under 18.60
 </details>
 </details>
 

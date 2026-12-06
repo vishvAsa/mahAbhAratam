@@ -560,7 +560,7 @@ how can सर्वेश्वर or anyone can be the cause of something whic
 Page 20 of 81
 
 [[P21]] Answer: The fact that प्रकृति and पुरुष are both created is established from shruti because the  
-same shruti says they both unite into Paramatman during प्रलय़. But the union of prakruti and  
+same shruti says they both unite into Paramatman during प्रलय़. But the union of prakruti and  
 purusha with Paramatman is like नीर-क्षीर न्याय – water mixed with milk. Though they both exist  
 
 together, it is not possible to separate them. It is said that the Hamsa has that capability. So it is like water mixed with milk. But the essential nature of the elements is eternal and so there is no
@@ -960,11 +960,6 @@ A. When the lower and higher Prakritis are said to be dependent upon the Lord. H
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-7.6 See Comment under 7.7
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

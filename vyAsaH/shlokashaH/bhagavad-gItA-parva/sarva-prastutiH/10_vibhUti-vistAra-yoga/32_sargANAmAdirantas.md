@@ -653,11 +653,6 @@ I am the source, the stay and the end of all evolution.—At the commencement (x
 ॥10.32॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥10.32॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Of creations (creatures) I only am the beginning, the end and the middle, O Arjuna; of all the branches of knowledge I am the Adhyatma-Vidya; I am the debate of those that debate;
@@ -691,11 +686,6 @@ V. Adhyatma Vidya: knowledge of the Lord as the Ruler and Master of the souls. I
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.32 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

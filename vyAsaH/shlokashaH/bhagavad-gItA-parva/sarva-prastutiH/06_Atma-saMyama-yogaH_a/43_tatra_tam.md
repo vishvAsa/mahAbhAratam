@@ -485,16 +485,6 @@ More than before : with greater vigour than that with which he strove in the for
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/43_tatra_tam.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥6.43॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥6.43॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Then he obtains that mental relation (contemplation of the Lord) which he had formed in the previous life; and now he endeavours for still further accomplishment, O the delight of Kurus.
@@ -526,11 +516,6 @@ V. Still further accomplishment: for greater intensity of devotion and contempla
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-6.43 See Comment under 6.45
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

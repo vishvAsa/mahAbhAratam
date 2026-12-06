@@ -77,11 +77,6 @@ So also all the seers of whom the divine seers are the foremost; and lustrous sn
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.15॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'I see, Lord! all the Gods in Thy Frame, and likewise all the diverse hosts of beings; Brahmā, and Īśa who is seated in Brahmā; all the Rishis and all the shining races of serpents'.
@@ -386,16 +381,6 @@ Various classes of beings: both animate and inanimate, and of various forms. Bra
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/15_pashyAmi_devAMsta.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.15॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥11.15॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 I behold all the gods, O Lord, in Thy body and all the various classes of beings; Brahma the four-faced, and Rudra in Kamalâsana (Brahma); and the Rishis all and serpents the wonderful.;
@@ -434,16 +419,6 @@ V. Kamalasana, is the lotus-seated Brâhma. In him Rudra is seen; so the Padma P
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/15_pashyAmi_devAMsta.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.15॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.15 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 पश्यामि देवांस्तव देव देहे  

@@ -325,11 +325,6 @@ Each to his own duty: as ordained according to his nature. Man: he who is qualif
 ॥18.45॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.45॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Man attains the highest object (mukti), each being devoted to his own peculiar duty. How man firm in his own duty attains to the goal, that listen thou.
@@ -361,11 +356,6 @@ V. Every one is expected to stick to the post of duty devolving upon him, and by
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.45 See Comment under 18.60
 </details>
 </details>
 

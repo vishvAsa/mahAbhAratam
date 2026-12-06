@@ -1910,11 +1910,6 @@ A. The correlatives of an action may be six: (1) the doer; (2) the object or the
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.14 See Comment under 18.17
-</details>
 </details>
 
 </div>

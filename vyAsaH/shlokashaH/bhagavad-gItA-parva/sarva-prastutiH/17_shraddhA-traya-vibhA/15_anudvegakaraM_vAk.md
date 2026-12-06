@@ -448,16 +448,6 @@ Excitement: pain to living beings. Pleasant and beneficial: having respectively 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/15_anudvegakaraM_vAk.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.15॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥17.15॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 नरक एव भवति, न स्वर्गः । तेषां विष्णावश्रद्धासद्भावेन स्वर्गयोग्यानां तत्कामस्यायोग्यत्वादिति भावः । राजसानां सकामयज्ञाभावेऽपि नरकसद्भावात् कथमयोग्यकामादि तत्कारणमित्यत आह ॥ विनेति ॥ क्वचिन्नरकदर्शनस्य गतिमाह ॥ निषिद्धमिति ॥ अत्र नरकलोकप्रचुरत्वोक्त्या राजसोषु मध्यमा विवक्षिताः न तु नित्यत्रैविद्या इति ज्ञातव्यम् । यदि राजसकर्मणा नरकः स्यात्तर्हि सात्त्विकानामपि तत्करणसम्भवात् नरकप्राप्तिः स्तादित्यत आह ॥ कदाचिदिति ॥ यद्यपि सात्त्विका राजसतामसे, राजसाः सात्त्विकतामसे, तामसाश्च सात्त्विकराजसे कर्मणी यद्यपि कुर्वन्ति । तथापि तत्कादाचिदेव । स्वाभाविककर्मण्येव प्राधान्येन स्थितिः । महता चाल्पाभिभव इति न फलसङ्कर इति भावः । स्वाभाविकं महाफमस्वाभाविकम् अल्पफलमित्यतोऽपि स्वाभाविकेनान्याभिभवसम्भवान्न फलसंकर इत्याह ॥ स्वमिति ॥ यदि सात्त्विकादीनां स्वाभाविकास्वाभाविककर्मकरणं स्यात्तर्हि इदं स्वाभाविकं कर्म, इदं नेति कथं ज्ञायत इत्यत आह ॥ बाहुल्यमिति ॥ स्वाभाविकादिकर्मसु यद् बहुलं तत् स्वाभाविकम्, अल्पमस्वाभाविकमिति बाहुल्यादिज्ञापकमिति भावः ॥
@@ -499,11 +489,6 @@ Words that give no cause for agitation to another, harmless, truthful, pleasant 
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.15 See Comment under 17.16
-</details>
 </details>
 
 </div>
@@ -511,11 +496,6 @@ Words that give no cause for agitation to another, harmless, truthful, pleasant 
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/15_anudvegakaraM_vAk.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥17.15॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥17.15॥ वाचिकमाह -- अनुद्वेगेति। उद्वेगं भयं नोत्पादयति कस्यापि तादृशं वाक्यं; सत्यं लोभादिराहित्येन यथार्थभाषणरूपं; यत् प्रियं परलोकसाधकं; हितं लौकिकादिसाधकम्। चकारेण लौकिकस्यानावश्यकत्वेऽपि वक्तव्यता सूचिता। स्वाध्यायस्य वेदस्य अभ्यसनमभ्यासः। चकारेण स्मृतीनामपि। एवकारेण वेदाविरोधेन स्मृत्याद्यभ्यासः। एतत्सर्वं वाङ्मयं वाचः सम्बन्धि तप उच्यते।

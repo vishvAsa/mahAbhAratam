@@ -435,16 +435,6 @@ For what purpose?
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/04_jnAna-yogaH_brahmArp/07_yadA_yadA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥4.7॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥4.7॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Whenever there is the decay of Dharma, Oh Bharata, and there is the triumph of Adharma, then I come forth (i.e., I appear before men).
@@ -464,11 +454,6 @@ Whenever there is the decay of Dharma, Oh Bharata, and there is the triumph of A
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-4.7 See Comment under 4.9
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -764,9 +749,9 @@ Whenever there is decay of righteousness[^101]O Bhârata, and there is exaltatio
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Whenever there is decay of righteousness, O Bhârata, and there is exaltation of unrighteousness, then I Myself come forth; (7)
+Whenever there is decay of righteousness, O Bhârata, and there is exaltation of unrighteousness, then I Myself come forth; (7)
 
-**यदा** when; **यदा** when; **हि** indeed; **धर्मस्य** of duty; **ग्लानिः** decay; **भवति** is; **भारत** O Bhârata; **अभ्युत्थानम्** rising up; **अधर्मस्य** of sin; **तदा** then; **आत्मानम्** myself; **सृजामि** send forth; **अहं** I
+**यदा** when; **यदा** when; **हि** indeed; **धर्मस्य** of duty; **ग्लानिः** decay; **भवति** is; **भारत** O Bhârata; **अभ्युत्थानम्** rising up; **अधर्मस्य** of sin; **तदा** then; **आत्मानम्** myself; **सृजामि** send forth; **अहं** I
 
 1 Mâyâ, the power of thought that produces form, which is transient and therefore unreal compared with the eternal Reality : hence Mâyâ comes to be taken as the power of producing illusion.
 </details>

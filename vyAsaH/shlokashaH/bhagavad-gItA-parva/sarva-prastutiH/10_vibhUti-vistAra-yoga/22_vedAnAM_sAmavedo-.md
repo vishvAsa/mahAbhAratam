@@ -500,11 +500,6 @@ Gods: such as the Rudras and the Âdityas. Vâsava: i.e., Indra. Of the eleven s
 ॥10.22॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥10.22॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Of the Vedas I am the Sama Veda; of the gods I am Vâsava (Indra); and of the senses I am the Mind (Manas); of living beings I am the Consciousness.;
@@ -539,11 +534,6 @@ Of the Vedas I am the Sama Veda; of the gods I am Vâsava (Indra); and of the se
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.22 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

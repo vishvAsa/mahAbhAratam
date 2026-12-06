@@ -546,7 +546,7 @@ Krishna told Arjuna that He does not have to do any karma and that there is no u
 Then why He should be engaged in karmas ? The answer is given as यदि य्हहं न वर्तेयम्.  
 अहं सर्वेश्वरः – What was told as न मे पार्थास्ति कर्तव्यं  
 त्रिषु लोकेषु – applies to all His incarnations. And,  
-what is told as मनुष्य़ा: पार्थ सर्वश: is unique and specific to Krishnavatara and that is what is meant  
+what is told as मनुष्य़ा: पार्थ सर्वश: is unique and specific to Krishnavatara and that is what is meant  
 
 Page 65 of 110
 
@@ -1307,16 +1307,6 @@ I have nothing to achieve, for, there is nothing unattained.
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/22_na_me.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥3.22॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥3.22॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Nothing, O Partha there is for Me to do; in the three worlds there is nothing unattained that might be attained; still I am actually at work.

@@ -28,16 +28,6 @@ title = "44 उत्सन्नकुलधर्माणाम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/44_utsannakuladharmA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.44॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥ 1.44॥ No commentary.
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
@@ -60,21 +50,6 @@ For those, from whom their clan-laws have departed, O Janārdana!footnote{See no
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.44 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.44 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.44॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -165,16 +140,6 @@ We have heard, O Janârdana, that necessary is the dwelling in hell of the men w
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/44_utsannakuladharmA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.44॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.44॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– उक्त एव दोष उपसंह्रियते दोषैरेतैर् इत्यादिद्वाभ्याम् ॥ वर्णसङ्करस्य कारकैरिति शेषषष्ठ्या समासः । उत्साद्यन्ते लुप्यन्ते । चकारादाश्रमधर्माश्च ग्राह्याः । अनुशुश्रुम श्रुतवन्तः ॥ ४३–४४ ॥
@@ -215,11 +180,6 @@ We have heard, O Janârdana, that necessary is the dwelling in hell of the men w
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/44_utsannakuladharmA.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.43 1.44॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.44॥ एवं सर्वधर्मलोपात्सर्वेषां नरकलोको भवतीत्याह उत्सन्नकुलधर्माणामिति। हे जनार्दन उत्सन्नकुलधर्माणां मनुष्याणां नियतं नरके वासो भवतीति वयमनुशुश्रुम श्रुतवन्त इत्यर्थः। जनार्दनेति सम्बोधनेन त्वत्सम्बन्धरहितास्तथा भवन्ति अविद्यासम्बन्धादिति ज्ञापितम्।
@@ -372,9 +332,9 @@ The abode of the men whose family customs\*[^23]are extinguished, O Jar ârdana,
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-The abode of the men whose family customs are extinguished, . O Janârdana, is everlastingly in hell. Thus have we heard. (44)
+The abode of the men whose family customs are extinguished, . O Janârdana, is everlastingly in hell. Thus have we heard. (44)
 
-** उत्सन्नकुलधर्माणां = उत्सन्नः कुलस्य धर्मः येषां ते** destroyed, of the family, customs, of whom, they; **मनुष्याणां** of men; **जनार्दन** O Janârdana; **नरके** in hell; **नियतं** fixed; **वासः** dwelling;**भवति** is; **इति** thus; **अनुशुश्रुम** we have heard.
+** उत्सन्नकुलधर्माणां = उत्सन्नः कुलस्य धर्मः येषां ते** destroyed, of the family, customs, of whom, they; **मनुष्याणां** of men; **जनार्दन** O Janârdana; **नरके** in hell; **नियतं** fixed; **वासः** dwelling;**भवति** is; **इति** thus; **अनुशुश्रुम** we have heard.
 </details>
 </details>
 

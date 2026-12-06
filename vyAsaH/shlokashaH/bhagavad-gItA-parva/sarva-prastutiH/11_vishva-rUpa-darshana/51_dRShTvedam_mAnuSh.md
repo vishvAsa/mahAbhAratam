@@ -319,11 +319,6 @@ Arjuna said: Having seen this Thy gentle human form, O Janârdana, now I have gr
 ॥11.51॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.51॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ॥ ननु "दृष्ट्वेदं मानुषं रूपं "इति कृष्णरूपस्य मानुषत्वोक्तेः कथं नावरत्वमित्यत आह ॥ किञ्चिदिति ॥ अन्यथोदाहृतवाक्यविरोधः स्यादित्यर्थः ॥

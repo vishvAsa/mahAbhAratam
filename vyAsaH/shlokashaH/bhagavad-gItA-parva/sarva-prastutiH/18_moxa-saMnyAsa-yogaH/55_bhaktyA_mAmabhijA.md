@@ -1097,16 +1097,6 @@ It is not meant here that the act of knowing and the act of entering are two dis
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/55_bhaktyA_mAmabhijA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.55॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥18.55॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 यदुक्तं नैष्कर्म्यसिद्धिसाधनं निबोधेत्येवोच्यते, न तु तदनन्तरं ब्रह्मप्राप्तिसाधनमिति । तदयुक्तम् । बुद्ध्या विशुद्धयेत्यादिसाधनमुक्त्वा ब्रह्मभूयाय कल्पत इत्युक्तत्वात् । अन्यथा नैष्कर्म्यसिद्धिं प्राप्तो भूत्वेति वक्तव्यत्वादित्याशंकां परिहरन् ब्रह्मभूयपदस्यान्यथाप्रतीतिनिरासायार्थमाह ॥ विमुच्येति ॥ ज्ञानानन्तरं लक्ष्मीप्राप्तौ साधनानामनावश्यकत्वात् नैष्कर्म्यसिद्धिं प्राप्तो भूत्वेत्यत्राभिप्रेतमेवेति भावः ॥
@@ -1149,11 +1139,6 @@ A. Giving a few more necessary steps Sri Krishna concludes the subject matter of
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.55 See Comment under 18.60
 </details>
 </details>
 

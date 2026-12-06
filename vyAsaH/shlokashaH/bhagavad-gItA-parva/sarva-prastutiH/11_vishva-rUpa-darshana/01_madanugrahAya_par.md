@@ -1053,11 +1053,6 @@ V. Adhyatma : (Atma : the Lord) ; regarding the Lord ; treating of the Lord. Del
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/01_madanugrahAya_par.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.1॥ No commentary.
-</details>
-
 <details><summary>शङ्करनारायणः</summary>
 
 11.1 Now Arjuna seeks to perceive, with his own sense-organ (11.eye), what has been taught in the last chapter. The subject matter, learnt through the \[teacher's\] instructions, becomes ite clear if it is grasped by the knowledge of perception. For that end only the following conversation is made -

@@ -1086,11 +1086,6 @@ In him who muses on the objects of sense an attachment to them is formed; from t
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.62 See Comment under 2.63
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 ध्यायतो विषयान्पुंसः संगस्तेषूपजायते ।  
@@ -1249,11 +1244,6 @@ attachment to these; from attachment ariseth desire; from desire anger cometh fo
 (2) क्रोधसे जो सम्मोह होता है उसमें मनुष्य अपने मित्रों तथा पूज्यजनोंको भी उलटीसीधी बातें कह बैठता है और न करनेलायक बर्ताव भी कर बैठता है।  
   
 (3) लोभसे जो सम्मोह होता है उसमें मनुष्यको सत्यअसत्य धर्मअधर्म आदिका विचार नहीं रहता और वह कपट करके लोगोंको ठग लेता है।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥2.62॥ no commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

@@ -209,11 +209,6 @@ King: Dhritarâshtra. Holy: as the mere hearing of it destroys sin.
 ॥18.76॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.76॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 King, remembering; remembering this marvellous and sacred dialogue between Kesava and Arjuna, I rejoice again and again.
@@ -245,11 +240,6 @@ V. Sacred: that which leads to the blessings in the world hereafter. (76.)
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.76 See Comment under 18.78
 </details>
 </details>
 

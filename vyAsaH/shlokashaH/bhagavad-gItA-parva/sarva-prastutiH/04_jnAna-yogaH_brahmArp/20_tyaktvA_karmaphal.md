@@ -633,11 +633,6 @@ A. The Lord tells him how to eschew desire, forethought, &c.
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.20 See Comment under 4.21
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 त्यक्त्वा कर्मफलासंगं नित्यतृप्तो निराश्रयः ।  

@@ -260,16 +260,6 @@ The lord of beasts: the lion or the tiger. Vainateya: Vinatâ's son, Garutmat.
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.30॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥10.30॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And I am Prahlada of the Daityas; I am Kâla (the omniscient) of all those that know; of Mrigas (beasts) I am Mrigendra (the lord of beasts); and Vainateya I am of birds;
@@ -301,11 +291,6 @@ V. The word Kâla comes from the root Kala which has very many senses. So the se
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.30 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

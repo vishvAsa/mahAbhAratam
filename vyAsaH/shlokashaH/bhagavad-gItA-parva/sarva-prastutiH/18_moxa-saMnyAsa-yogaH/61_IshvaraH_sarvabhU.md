@@ -627,16 +627,6 @@ The Lord (Îsvara) : the Ruler, Nârâyana. Arjuna : pure in the internal self, 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/61_IshvaraH_sarvabhU.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.61॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥18.61॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 तदुक्ताकरणमशक्यं च तवेत्युच्यते-ऽयदि’ इति । तत्र प्रकृतिपदेन स्वभावाद्युच्यत इत्यन्यथाप्रतीतिनिरासायाह ॥ प्रकृतिरिति ॥ ईश्वरेच्छायाः प्रकृतिशब्दवाच्यत्वं कुत इत्यत आह ॥ प्रकृतिरिति ॥ प्रसङ्गादत्रोक्तार्थमन्यत्राप्यतिदिशति ॥ एषेति ॥ अत्र प्रकृतिशब्दः परमेश्वरेच्छावाची कुतः? स्वभावाद्यर्थ एव किं न स्यादित्यत आह ॥ तस्या एवेति ॥ प्रकृतिस्त्वां नियोक्ष्यतीत्यत्र प्रकृतेः जीवानियोक्तृत्वमुच्यते । तच्चेश्वरेच्छाया एव मुख्यमिति सैवात्रोच्यत इति भावः । ननु स्वाभावजेनेत्येतद्विवरणात्मकोत्तरश्लोके प्रकृतिशब्दस्य स्वभावार्थत्व ग्रहणात् कथं नेत्यत आह ॥ स्वभावेति ॥ जीवमिति सेषः । नेयं प्रकृतिरुत्तरत्र स्वभावपदेनोच्यते, किन्त्वस्या जीवनियोगे साधनतया स्वभावाद्युत्तरत्रोच्यत इति भावः । इतोऽप्यत्रेश्वरेच्छैव प्रकृतिशब्दार्थ इत्याह ॥ तदेवेति ॥ एतद्विवरणात्मकोत्तरश्लपोके भगवदिच्छाया एव सर्वनियोक्तृत्वस्योक्तत्वाच्च अत्र प्रकृतिपदं तदर्थमिति भावः । मायेतीश्वरेच्छैवोच्यते ॥
@@ -678,11 +668,6 @@ The Supreme Ruler, O Arjuna, is seated in the heart of all beings causing all be
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.61 See Comment under 18.62
 </details>
 </details>
 

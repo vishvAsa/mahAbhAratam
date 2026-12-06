@@ -400,16 +400,6 @@ Former form: which is so dear to you,—four-armed, wearing a conch, a discus an
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/49_mA_te.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.49॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥11.49॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 यद्यन्येषामपि वश्वरूपदर्शनमत्राभिप्रेतं स्यात्तर्हि "न वेदयज्ञाध्ययनैर्न दानैः "इत्युत्तरवाक्यविरोध इत्यत आह ॥ वेदेति ॥ नोत्तरवाक्येऽर्जुनादन्येषां विश्वरूपदर्शनाभाव उच्यते । किन्तु त्वदवरैस्त्वद्वन्न दृष्टमित्युक्तेः स्वतस्तथा दर्शनाभावेऽपि वेदादिसाधनैस्तथा तैर्दृश्यतामित्याशंक्य त्वदवरैर्वेदादिसाधनैरपि त्वद्वन्न द्रष्टुं शक्यत इत्येवोच्यत इति भावः । विश्वरूपस्यार्जुनादन्येनादृष्टत्वमेवार्थः किं न स्यादिति चेन्न । उदाहृतस्मृतिविरोधात् । अत्रापि "दृष्ट्वाऽद्भुतं पूपं ", "दृष्टा लोकाः "इत्यादिपूर्ववाक्यविरोधः स्यादित्यत आह ॥ अन्यथेति ॥
@@ -447,16 +437,6 @@ A. Sanjaya again reports all this to the curious Dhritarashtra.
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/49_mA_te.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.49॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.49 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 मा ते व्यथा मा च विमूढता भूद्-  

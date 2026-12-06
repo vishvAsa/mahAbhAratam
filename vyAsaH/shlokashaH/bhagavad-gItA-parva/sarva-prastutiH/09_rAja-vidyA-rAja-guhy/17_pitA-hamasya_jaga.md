@@ -516,16 +516,6 @@ I am the father of this world, the mother, the dispenser, and grandsire; I am th
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/17_pitA-hamasya_jaga.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥9.17॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥9.17॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Of this world I am the father, the mother, the nourisher and the venerable; the one to be known, the holy thing, the sacred syllable, and also the Rik, Sama and Yajus.
@@ -557,11 +547,6 @@ V. Pitāmahā: (lit. grandsire), means one that is worthy of veneration. [For th
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-9.17 See Comment under 9.19
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

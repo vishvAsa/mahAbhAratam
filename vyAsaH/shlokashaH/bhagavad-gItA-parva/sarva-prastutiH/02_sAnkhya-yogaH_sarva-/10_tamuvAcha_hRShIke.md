@@ -2301,16 +2301,6 @@ Now finding no means other than Self-knowledge for the deliverance of Arjuna who
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/10_tamuvAcha_hRShIke.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.10॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.10॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– प्रहसन्निव मन्दस्मितेन विश्वासयन्निवेति ॥ १० ॥
@@ -2489,9 +2479,9 @@ Then HrishÎkesha, smiling, as it were, O Bhârata, spake these words to him, de
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Then Hṛiṣhîkesha, smiling, as it were O Bhârata, spake these words, in the midst of the two armies, to him, despondent. (10)
+Then Hṛiṣhîkesha, smiling, as it were O Bhârata, spake these words, in the midst of the two armies, to him, despondent. (10)
 
-**तम्** to him; **उवाच** said; **हृषीकेशः**Hṛiṣhîkesha; **प्रहसन्** smiling; **इव** as it were; **भारत** O Bhârata; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle; **विषीदंतम** despondent; **इदं** this; **वचः** word.
+**तम्** to him; **उवाच** said; **हृषीकेशः**Hṛiṣhîkesha; **प्रहसन्** smiling; **इव** as it were; **भारत** O Bhârata; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle; **विषीदंतम** despondent; **इदं** this; **वचः** word.
 </details>
 </details>
 

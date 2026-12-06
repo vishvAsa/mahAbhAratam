@@ -844,11 +844,6 @@ A. It has been said that Jiva enjoys pleasure and pain, being related to the bod
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-13.21 See Comment under 13.23
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 कार्यकारणकर्तृत्वे हेतुः प्रकृतिरुच्यते ।  

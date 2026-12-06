@@ -453,16 +453,6 @@ Thus : when you thus offer everything to Me. This (act of offering everything to
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/28_shubhAshubhaphala.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥9.28॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥9.28॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 सर्वदेववरत्वाज्ञाने तदसम्भवात् । अभिशब्दबलाच्चेति भावः । इतश्च स्वर्गभोगानन्तरं च्यवनं नात्र केवलाज्ञानां मिथ्याज्ञानिनां चोच्यत इत्याह ॥ सर्वेति ॥ सर्वदेववरत्वनेति केवलाज्ञानां यज्ञादिकर्माणि मोघानि मिथ्याज्ञानिनां विपरीतफलानि भवन्तीत्युक्तत्वात् "भोगानन्तरं च्यवनमत्र केवलाज्ञास्य मिथ्याज्ञनिनो वोच्यत इत्यर्थः । मिथ्याज्ञानी चेद् याति चान्धन्तमो ध्रुवमिति । उक्तं विवृण्वन्नुपसंहरति ॥

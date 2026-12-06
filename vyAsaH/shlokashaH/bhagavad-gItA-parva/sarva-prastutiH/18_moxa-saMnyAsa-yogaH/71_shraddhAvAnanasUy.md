@@ -291,11 +291,6 @@ Even he: much more so he who understands the doctrine. Liberated: from sin. The 
 ॥18.71॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.71॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The man who full of faith and uncarping may even listen to this,—even he being liberated may attain to the happy worlds (reached by) those who perform righteous deeds.
@@ -329,11 +324,6 @@ A. Sri Krishna enquires Arjuna whether His precepts have had or are likely to ha
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.71 See Comment under 18.72
 </details>
 </details>
 

@@ -917,11 +917,6 @@ V. Unaffected: by the consequences of any activity; for Brahman is perfect and d
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-13.15 See Comment under 13.18
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 सर्वेन्द्रियगुणाभासं सर्वेन्द्रियविवर्जितम् ।  

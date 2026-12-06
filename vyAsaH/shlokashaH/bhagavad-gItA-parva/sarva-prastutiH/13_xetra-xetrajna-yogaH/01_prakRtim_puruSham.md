@@ -68,18 +68,6 @@ title = "01 प्रकृतिम् पुरुषम्"
 
 इत्य् अत्रोक्तम्।
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-13.1 No commentary.
-</details>
-</details>
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥13.1॥ No commentary.
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -127,12 +115,6 @@ Of this Third Division, the Thirteenth Lecture undertakes to discuss the followi
 जीव-भूता क्षेत्रज्ञ-लक्षणा ईश्वरात्मिका — याभ्यां प्रकृतिभ्यामीश्वरः जगद्-उत्पत्ति-स्थिति-लय-हेतुत्वं प्रतिपद्यते ।
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-13.1 Sri Sankaracharya did not comment on this sloka.
-
-</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
@@ -258,21 +240,6 @@ No translation.
 
 </details>
 
-<details><summary>नीलकण्ठः</summary>
-
-॥13.1॥ No commentary.
-</details>
-
-<details><summary>धनपतिः</summary>
-
-॥13.1॥ No commentary.
-</details>
-
-<details><summary>मधुसूदन-सरस्वती</summary>
-
-॥13.1॥ No commentary.
-</details>
-
 <details><summary>रामरायः - १</summary>
 
 प्रकृति-पुरुषादि-पदार्थानां पूर्वाध्यायेषु  
@@ -396,16 +363,6 @@ That Prakṛiti which is composed of the three guṇas transforms itself into al
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/01_prakRtim_puruSham.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥13.1॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥13.1॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ॥ अथ त्रयोदशोऽध्यायः ॥
@@ -498,11 +455,6 @@ A. From the foregoing it appears that a knowledge of the nature of the glorious 
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/01_prakRtim_puruSham.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥13.1॥ No commentary.
-</details>
-
 <details><summary>शङ्करनारायणः</summary>
 
 13.1 Inclusion of this sloka, spoken by Arjuna, brings the total number of slokas in the Bhagavadgita to 701. Many versions of the Bhagavadgita, including the current commentary by Dr. S Sankaranarayan, do not include this sloka.
@@ -535,11 +487,6 @@ A. From the foregoing it appears that a knowledge of the nature of the glorious 
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/01_prakRtim_puruSham.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥13.1॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥13.1॥ ये यथोक्तप्रकारेण मां भजन्ति विचक्षणाः। अनन्यमनसस्ते मे प्रियास्तानुद्धराम्यम्॥1॥ इत्युक्तिं समुपाकर्ण्य तज्जिज्ञासुर्धनञ्जयः। प्रभुं विज्ञापयामास प्रेमविह्वलितः सुधीः॥2॥ अथ प्रपञ्चादिसर्वस्वरूपज्ञानाभावे भक्तिः कथं स्यात् इति तज्ज्ञानं पृच्छति -- प्रकृतिमिति। प्रकृतिं पूर्वोक्तां स्वशक्तिरूपां; पुरुषं च स्वांशं जीवं; क्षेत्रं सर्वोत्पत्तिस्थानं; क्षेत्रज्ञं; तत्स्वरूपज्ञं; ज्ञानं ज्ञानस्वरूपं; ज्ञेयं तेन ज्ञानेन प्राप्यं सर्वं हे केशव ब्रह्मशिवयोरपि मोक्षद अहं भक्त्यर्थं वेदितुमिच्छामि।
@@ -642,11 +589,6 @@ Matter and Spirit[^253]even the Field and the Knower of the Field, wisdom and th
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
 ॥13.1॥ No Translation
-</details>
-
-<details><summary>रामसुखदासः - टीका</summary>
-
-॥13.1॥ No Commentary
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>

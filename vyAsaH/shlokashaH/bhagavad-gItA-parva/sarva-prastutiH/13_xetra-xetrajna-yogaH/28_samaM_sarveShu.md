@@ -798,11 +798,6 @@ The Supreme Lord exists, without any difference, in all living beings, from Brah
 ॥13.28॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥13.28॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Whatever being, moving or unmoving, is born, know thou, O Chief of Bharatas, it is from the combination of Kshetra and Kshetragna, (the intelligent Prakriti and the Supreme Lord).
@@ -850,11 +845,6 @@ A. The importance of seeing Brahman equal in everything is pointed out thus :
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 ॥13.28॥ अत एव -- ।
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-13.28 Sri Abhinavagupta did not comment upon this sloka.
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

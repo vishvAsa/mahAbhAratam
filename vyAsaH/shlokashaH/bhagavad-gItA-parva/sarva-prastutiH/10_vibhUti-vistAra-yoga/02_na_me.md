@@ -695,11 +695,6 @@ A. It is a glorious attribute of the Lord that to know Him is the surest way to 
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.2 See Comment under 10.5
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 न मे विदुः सुरगणाः प्रभवं न महर्षयः ।  

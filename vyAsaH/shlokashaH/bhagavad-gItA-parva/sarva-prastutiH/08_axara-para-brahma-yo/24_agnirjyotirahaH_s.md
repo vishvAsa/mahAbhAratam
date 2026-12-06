@@ -723,11 +723,6 @@ V. Agni : is the deity Agni. Jyotis : is the deity called Archis. Daytime : by t
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-8.24 See Comment under 8.25
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तमाह -

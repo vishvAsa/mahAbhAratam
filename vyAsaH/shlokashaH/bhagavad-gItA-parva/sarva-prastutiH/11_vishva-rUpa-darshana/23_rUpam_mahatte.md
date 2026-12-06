@@ -357,11 +357,6 @@ Here follows the cause (of my terror):
 ॥11.23॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.23॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Seeing Thy great form of many mouths and eyes, O Mighty-armed, of many arms, thighs and feet, of many breasts, terrific with fearful teeth, the worlds are terror-struck, as also am I.
@@ -388,16 +383,6 @@ Seeing Thy great form of many mouths and eyes, O Mighty-armed, of many arms, thi
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/23_rUpam_mahatte.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.23॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.23 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यादृशं रूपं दृष्ट्वा ते एवंविधाः संवृत्ताः, तत्  
@@ -419,11 +404,6 @@ Seeing Thy great form of many mouths and eyes, O Mighty-armed, of many arms, thi
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/23_rUpam_mahatte.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥11.23॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥11.23॥ किञ्चरूपमिति। हे महाबाहो महत्कृपाशक्तियुक्त ते रूपं दृष्ट्वा लोकास्त्वत्स्वरूप एव स्थिताः प्रव्यथिताः; भीता इत्यर्थः। तथाऽहं च प्रव्यथितः। भयजनकत्वेन रूपं वर्णयति -- बह्वित्यादिविशेषणैः। बहूनि वक्त्राणि नेत्राणि च यस्मिन्। बहवः बाहव ऊरवः पादाश्च यस्मिन्। बहूनि उदराणि यस्मिन्। बह्वीभिर्द्रंष्ट्राभिः करालं भयानकम्। वक्त्रबाहुल्येन गिलनसामर्थ्यं; नेत्रबाहुल्येन सर्वतो दर्शनसामर्थ्यं; तेन निलायनाद्यशक्यत्वम्; क्रियाबाहुल्येन ग्रहणसामर्थ्यम्; ऊरुपादबाहुल्येन धावनसामर्थ्यं; तेन पलायनाद्यशक्तत्वम् उदरबाहुल्येन जारणसामर्थ्यम्; दंष्ट्राबाहुल्येन चर्वणसामर्थ्यं द्योतितम्। अत एवंविधं दृष्ट्वा त्वद्रूपस्थाश्चेल्लोकाः प्रव्यथितास्तदा मम कः सन्देह इति तथेति पदेन द्योतितम्।
@@ -551,11 +531,6 @@ and, in which, that; **बहूदरं = बहूनि उदराणि �
 <details><summary>रामसुखदासः - टीका</summary>
 
 ॥11.23॥***व्याख्या--***\[पन्द्रहवेंसे अठारहवें श्लोकतक विश्वरूपमें 'देव'-रूपका, उन्नीसवेंसे बाईसवें श्लोकतक 'उग्र'-रूपका और तेईसवेंसे तीसवें श्लोकतक 'अत्यन्त उग्र'-रूपका वर्णन हुआ है। \]
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥11.23॥ See commentary under 11.24
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

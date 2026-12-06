@@ -402,7 +402,7 @@ etc. For each
 वधर्मम् अवेक्ष्य  
 न विकम्पितुम्  
 अर्हसि  
-– फ़्Here ‘इदं  
+– फ़्Here ‘इदं  
 युद्धम्’ gives the meaning of ‘धर्म्याद्धि युद्धात्’ which is the remaining part of  
 the vakya ‘स्वधर्मम्’. स्वधर्म: means स्वो धर्म: or स्वस्य धर्म:. The meaning of मूल ,  
 विकम्पितुम् is given by प्रारब्धम् – that which has started already and now  
@@ -779,16 +779,6 @@ Though the body of any creature whatever is killed, the Self cannot be killed; w
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/30_dehI_nityamavadhy.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.30॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.30॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 आक्षिपति ॥ देहीति ॥ जीवो नित्य इत्युक्तम् । तत्र किं स्वत एव नित्योऽथेश्वरसामर्थ्येन? नाद्यः । सर्वं परमेश्वराधीनमित्यभिमतविरोधात् । न द्वितीयः । नित्यस्य स्वाभाविकत्वेनेश्वराधीनत्वानुपपत्तेरिति भावः । एतत्परिहाराय देहीति श्लोकं व्याचष्टे ॥ यस्मादिति ॥ देहे रक्षकत्वेन स्थितश्चेत् प्रलयादौ नाशः स्यादित्यत उक्तम् ॥ सूक्ष्म इति ॥ सूक्ष्मदेहपदेन लिङ्गशरीरं चैतन्यशरीरं चोच्यते । नित्यत्वादेः स्वाभाविकत्वात्कथमीश्वराधीनत्वमित्यत आह ॥ द्रव्यमिति ॥ स्वाभाविकत्वेऽपि नित्यत्वादेरीश्वराधीनत्वं युज्यते । स्वाभावस्यापि भगवदधीनतया स्मृतिसिद्धत्वादिति भावः । जीवसत्ताया भगवदधीनत्वे चेयं स्मृतिः प्रमाणम् । तथापि जीवे स्थित्वा तद्रक्षक ईश्वर इति विशेषः कुत इत्यत आह ॥ तत्रते ॥ ततः तदधीने । ततस्तस्मात्तन्निन्तृत्वात् । भावाभावयोरपि नित्यानित्याबहिर्भावात् ॥
@@ -1131,9 +1121,9 @@ This dweller in the body of everyone is everinvulnerable, O Bhârata; therefore 
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-This dweller in the body of everyone is ever invulnerable, O Bhârata; therefore thou shouldst not grieve for any creature. (30)
+This dweller in the body of everyone is ever invulnerable, O Bhârata; therefore thou shouldst not grieve for any creature. (30)
 
-**देही** the embodied; **नित्यं** always; **अवध्यः** invulnerable; **अयं** this; **देहे** in the body; **सर्वस्य** of all; **भारत** O Bhârata; **तस्मात्** therefore; **सर्वाणि** (for) all; **भूतानि** creatures; **न** not; **त्वं** thou;**शोचितुम्** to grieve; **अर्हसे** (thou) shouldst.
+**देही** the embodied; **नित्यं** always; **अवध्यः** invulnerable; **अयं** this; **देहे** in the body; **सर्वस्य** of all; **भारत** O Bhârata; **तस्मात्** therefore; **सर्वाणि** (for) all; **भूतानि** creatures; **न** not; **त्वं** thou;**शोचितुम्** to grieve; **अर्हसे** (thou) shouldst.
 </details>
 </details>
 

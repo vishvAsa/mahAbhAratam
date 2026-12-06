@@ -280,11 +280,6 @@ As the one sun illumines all this world, so does the embodied One, O Bhârata, i
 ॥13.33॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥13.33॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Being beginningless and free from the three Guṇás, Satva, &c., this Paramatma is changeless; though present in the body, O Kaunteya, He neither does, nor becomes attached to the consequences.
@@ -328,11 +323,6 @@ A. In the following is illustrated the importance of Kshetragna who, it has been
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 ॥13.31 -- 13.33॥ यदि वा -- यदेत्यादि नोपलिप्यत इत्यन्तम्। विस्तीर्णत्वेन सर्वव्याप्त्या यदा भूतानां पृथक्तां भिन्नताम् +++(S चित्रताम्)+++ आत्मन्येव पश्यति; आत्मन एव च उदितां तां मन्यते; तदापि सर्वकर्तृत्त्वात् न लेपभाक् यतः असौ परमात्मैव शरीरस्थोऽपि न लिप्यते आकाशवत्।
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-13.33 See Comment under 13.34
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

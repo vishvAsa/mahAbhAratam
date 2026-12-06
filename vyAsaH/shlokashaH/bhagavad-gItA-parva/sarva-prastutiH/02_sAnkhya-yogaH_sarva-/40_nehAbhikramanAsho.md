@@ -348,7 +348,7 @@ protect one from संसारभय.
 6।40) इति  
 उत्तरत्र  
 प्रपञ्चयिष्यते  
-। - फ़्A doubt may  
+। - फ़्A doubt may  
 
 arise – how can even a small part of such karmayoga be a cause for
 
@@ -710,16 +710,6 @@ Unlike agriculture, nothing that is attempted here—in this path to moksha, in 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/40_nehAbhikramanAsho.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.40॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.40॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 मोक्षनाधनत्वाभावोऽपि तु तमःसाधनत्वं चास्तीत्याह ॥ तेभ्य इति ॥ "अनारम्भमनन्तं च"इति तमसि दुःखानुभवानुवृत्तेराद्यन्तशून्यत्वमुच्यते । "यस्मान्नैवोत्थितिः"इति तत्प्रप्तानामपुनरावृत्तिरुच्यते । तमसः पुनरावृत्तिराहित्यं कुत इत्यत आह ॥ वव्रमिति ॥ स्वगतानां गमनं वारयतीति वा, सदा वृणोतीति वा वरमानन्दं वारयतीति वा वव्रम् । "इत्यादिवेदमदितम् ॥

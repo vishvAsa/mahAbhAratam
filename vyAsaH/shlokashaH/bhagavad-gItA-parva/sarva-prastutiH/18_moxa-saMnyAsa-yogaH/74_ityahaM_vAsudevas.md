@@ -241,11 +241,6 @@ The teaching of the śāstra is over. Now, in order to connect it with the main 
 ॥18.74॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.74॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Sanjaya said: Such I heard this wonderful dialogue between Vasudeva and Partha of great understanding, which causes my hair to stand on end.
@@ -277,11 +272,6 @@ V. Such: as has been reported through these eighteen chapters. Wonderful: for su
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.74 See Comment under 18.78
 </details>
 </details>
 
@@ -444,9 +434,9 @@ I heard this marvellous dialogue of Vâsudeva, and of the great-souled Partha, c
 
 **Saṅjaya said:**
 
-I heard this marvellous dialogue of Vâsudeva and of the great-souled Pârtha, causing my hair to stand on end;(74)
+I heard this marvellous dialogue of Vâsudeva and of the great-souled Pârtha, causing my hair to stand on end;(74)
 
-**इति** thus; **अहं** I; **वासुदेवस्य** of Vâsudeva; **पार्थस्य** of Pârtha; **च** and **महात्मनः** of the great-souled **संवादं** dialogue;
+**इति** thus; **अहं** I; **वासुदेवस्य** of Vâsudeva; **पार्थस्य** of Pârtha; **च** and **महात्मनः** of the great-souled **संवादं** dialogue;
 
 **इमम्** this; **अश्रौषम्** heard; **अद्भुतं** marvellous; **रोमहर्षणम् = रोम्णां हर्षणम् यस्मात् तत्** of the hair, excitement, from which, that.
 </details>

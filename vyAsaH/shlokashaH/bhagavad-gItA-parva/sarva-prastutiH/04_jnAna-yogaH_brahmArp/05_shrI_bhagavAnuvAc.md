@@ -343,11 +343,6 @@ How, then, canst Thou, the eternal Lord, have a birth, in the absence of dharma 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/04_jnAna-yogaH_brahmArp/05_shrI_bhagavAnuvAc.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥4.5॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः</summary>
 
 ॥4.5॥ अत एव ज्ञाताशयो भगवान्तव च न त्वं वेत्सि इति परिहरति। अन्यथाऽनुपयुक्तं तन्न वक्तव्यमेव।
@@ -374,11 +369,6 @@ A. "When it is said that there were many births in the past, it is not possible 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-4.5 See Comment under 4.9
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

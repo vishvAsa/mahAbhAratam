@@ -417,11 +417,6 @@ Good reception : in such words as 'Here is a good brâhmaṇa of great austeriti
 ॥17.18॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥17.18॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 What Tapas is practised for the sake of gaining respect, honour and attention, or for ostentation, that is here called Râjasa leading to fall and decay.
@@ -454,11 +449,6 @@ V. Chala: unsteady; likely to bring about fall. - (18.)
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.18 See Comment under 17.19
-</details>
 </details>
 
 </div>
@@ -466,11 +456,6 @@ V. Chala: unsteady; likely to bring about fall. - (18.)
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/18_satkAramAnapUjArt.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥17.18॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥17.18॥ राजसमाह -- सत्कारेति। तत् त्रिविधं तपः इह लोकेषु सत्कारः साधुत्वादिशब्दः; मानः उत्तमत्वेन सभादिषूच्चोपवेशनादिरूपः पूजालाभः। एतदर्थं दम्भेनैव च परप्रतारणरूपेण यत्क्रियते तु चलं पूर्वोक्ताभावे अध्रुवं परलोकादिसाधनरहितं तत्तपः राजसं प्रोक्तं शास्त्रेषु कथितमित्यर्थः।
@@ -597,7 +582,7 @@ The austerity which is practised with the object of gaining respect, honour and 
 
 **सत्कारमानपूजार्थं = सत्कारः च मानः च पूजा च तासां अर्थं** respect, and, honour, and, worship, and, of these, for the sake; **तपः** austerity; **दंभेन** by hypocrisy; **च** and; **एव** eren; **यत्** which;
 
-**क्रियते** is done; **तत्** that; **इह** here; **प्रोक्तं** is said **राजसं** râjasie; **चलं** movable; **अध्रुवम्** unsteady.
+**क्रियते** is done; **तत्** that; **इह** here; **प्रोक्तं** is said **राजसं** râjasie; **चलं** movable; **अध्रुवम्** unsteady.
 </details>
 </details>
 

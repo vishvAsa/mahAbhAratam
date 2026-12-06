@@ -170,8 +170,8 @@ By knowing Me as such (viz: Purushottama), he may assure himself of My love (for
 भारत Hey Arjuna, य: One who असंमूढ: being without any delusion एवं पुरुषोत्तमं मां जानाति knows ME  
 who is Purushottama as told earlier स: he सर्ववित् having known everything needed to attain ME  
 सर्वभावेन मां भजति worships ME in every way prescribed such as devotion etc.  
-य़ः  
-य़ः एवम्  
+य़ः  
+य़ः एवम्  
 एवम्  
 एवम् - उक्तेन  
 उक्तेन  
@@ -275,8 +275,8 @@ who is Purushottama as told earlier स: he सर्ववित् having know
 
 www.sadgopan.org Page 47 of 52
 
-[[P48]] य़ः  
-य़ः एवम्  
+[[P48]] य़ः  
+य़ः एवम्  
 एवम्  
 एवम् - उक्तेन  
 उक्तेन  
@@ -616,11 +616,6 @@ A knowledge of the true nature of the Lord having been imparted in this discours
 ॥15.19॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥15.19॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who undeluded thus understands Me to be Purushottama, he is the knower of all and, O Bharata, he worships Me with all his heart.
@@ -805,9 +800,9 @@ He who undeluded knoweth Me thus as the Supreme Spirit,[^308] he, all-knowing, w
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-He who undeluded knoweth Me thus as the Supreme spirit he, all-knowing, worshippeth Me with his whole being, O Bhârata.(19)
+He who undeluded knoweth Me thus as the Supreme spirit he, all-knowing, worshippeth Me with his whole being, O Bhârata.(19)
 
-**यः** who; **माम्** me; **एवं** thus; **असंमूढः** undeluded; **जानाति** knows; **पुरुषोत्तमम्** the highest spirit; **सः** he; **सर्वावित्** allknowing; **भजति** worships; **माम्** me; **सर्वभावेन = सर्वेण भावेन** (with) all, with being; **भारत** O Bhârata.
+**यः** who; **माम्** me; **एवं** thus; **असंमूढः** undeluded; **जानाति** knows; **पुरुषोत्तमम्** the highest spirit; **सः** he; **सर्वावित्** allknowing; **भजति** worships; **माम्** me; **सर्वभावेन = सर्वेण भावेन** (with) all, with being; **भारत** O Bhârata.
 </details>
 </details>
 

@@ -932,11 +932,6 @@ V. Nirdesa: that by which anything is pointed out, i.e., a name. Brahman is call
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.23 See Comment under 17.27
-</details>
 </details>
 
 </div>
@@ -1073,7 +1068,7 @@ that were ordained of old Brâhmanas, Vedas and sacrifices.
 
 “AUM TAT SAT,” this has been considered to be the threefold designation of the ETERNAL. By that were ordained of old Brahmaṇas, Vedas and sacrifices. (23)
 
-** ओं तत् सत्** Aum, That, Being; **इति** thus; **निर्देशः** designation; **ब्रह्मणः** of Brâhman; **त्रिविधः** threefold **स्मृतः** remembered; **ब्राह्मणाः** Brâhmaṇas; **तेन** by this; **वेदाः** Vedas; **च** and; **यज्ञाः** sacrifices; **च** and; **विहिताः** ordained; **पुरा** formerly.
+** ओं तत् सत्** Aum, That, Being; **इति** thus; **निर्देशः** designation; **ब्रह्मणः** of Brâhman; **त्रिविधः** threefold **स्मृतः** remembered; **ब्राह्मणाः** Brâhmaṇas; **तेन** by this; **वेदाः** Vedas; **च** and; **यज्ञाः** sacrifices; **च** and; **विहिताः** ordained; **पुरा** formerly.
 </details>
 </details>
 

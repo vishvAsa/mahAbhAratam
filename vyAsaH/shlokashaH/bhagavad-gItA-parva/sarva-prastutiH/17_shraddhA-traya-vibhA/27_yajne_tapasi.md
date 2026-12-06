@@ -558,11 +558,6 @@ Sacrifice: the act of sacrifice. Spoken of: by the learned. These: sacrifice, gi
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/27_yajne_tapasi.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.27॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः</summary>
 
 ॥17.27॥ यज्ञे तपसि … कर्म चैव इत्यनेन यज्ञादिषु सच्छब्दो व्याख्यातः। तेन ब्रह्मविषयत्वेन निष्ठया चेति लब्धम्।

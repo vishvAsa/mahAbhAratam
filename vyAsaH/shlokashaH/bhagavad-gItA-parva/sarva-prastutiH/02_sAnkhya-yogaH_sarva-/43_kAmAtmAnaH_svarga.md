@@ -453,11 +453,6 @@ This is the idea.
 2.44 इत्यत्र दृश्यताम्।
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.43 See Comment under 2.44
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. ४१) कामात्मानः स्वर्गपरा जन्मकर्मफलेप्सवः ।  
@@ -583,7 +578,7 @@ various ceremonies \for the attainment of pleasure and lordship. (43)
 
 **कामात्मानः = कामः आत्मा येषां ते** desire, soul, whose, they; **स्वर्गपराः = स्वर्गः परः येषां ते** heaven, highest, whose, they; **जन्मकर्मफलप्रदाम् = जन्म एव कर्मणः** **फलं (इव) प्रददाति तां** (re) birth, alone, of action, fruit, (as,) gives, that (which); **क्रियाविशेषबहुलां = क्रियाणां विशेषाः बहुलाः यस्यां तां** of actions, varieties, many, in which, that; **भोगैश्वर्यगतिं = भोगस्य च ऐश्वर्यस्य च गतिं**of enjoyment, and, of sovereignty, and, the gaining; towards (for the sake of).
 
-1 Those whose very self is desire, Kâma, and who therefore act with a view to win heaven and also rebirth to wealth and rank.
+1 Those whose very self is desire, Kâma, and who therefore act with a view to win heaven and also rebirth to wealth and rank.
 </details>
 </details>
 

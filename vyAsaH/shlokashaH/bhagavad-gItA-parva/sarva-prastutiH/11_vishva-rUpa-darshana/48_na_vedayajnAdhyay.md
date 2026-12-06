@@ -469,11 +469,6 @@ Though a regular study of the four Vedas includes that of the sacrifices also, t
 ॥11.48॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.48॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Neither by the study of Vedas and sacrifices, nor by charitable gifts, nor by righteous works, nor by severe austerities, I of such form, am possible to be seen by any other than thyself, O warrior of Kuru race.
@@ -517,16 +512,6 @@ V. By any other, &c., i.e., by any inferior in the scale of eligibility, in the 
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/48_na_vedayajnAdhyay.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.48॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.48 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 न वेदयज्ञाधिगमैर्न दानै-  

@@ -52,11 +52,6 @@ With his hairs standing erect, he bowed down like a stick, and with folded hands
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.14॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'Then, struck with amazement, and hairs thrilling in ecstasy, did Dhanañjaya reverently bow his head to the Deva, and did, palms joined exclaim.
@@ -438,11 +433,6 @@ How?—Arjuna declares his own experience, viz., that he sees the Universal Form
 ॥11.14॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.14॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 वस्तुनि गुणक्रियादीनामयावद्द्रव्यभाविविशेषाणां स्वसद्भावदशायां भेदाभेदावेव युक्तौ । नीलं फलमिति तेषां सामानाधिकरण्येन भावव्यवहृतरभेदस्याङ्गीकार्यत्वात् । वस्तुनि विद्यमानेऽपि कदाचिन्न नीलं फलमित्यभावव्यवहृतेर्भेदस्याप्यङ्गीकार्यत्वात् । अत्यन्ताभेदे वस्तुनि सति तद्विनाशासम्भवादिति भावः विनाशानन्तरं तु भेद एवेति ज्ञातव्यं, स्वयमसतोऽभेदायोगात् । ननु यथा चेतने सुप्त्यादावविद्यमानानामपि बलज्ञानादीनामत्यन्ताभेदस्तथा अत्राप्यत्यन्ताभेद एव किं न स्यादित्यत आह ॥ चेतन इति ॥ सुप्तोऽयं बलवानित्यादिव्यवहारबलेन सुप्त्यादावपि बलादीनां शक्तिरूपेणावस्थानसिद्धेः । युक्तोऽत्यन्ताभेदो, न तु श्यामतादीनाम् । तेषामत्यन्तोच्छेदादित्यर्थः । श्यामतादीनामपि शक्तिरूपेणावस्थानं किं न स्यादित्यत आह ॥ न चेति ॥ मन्यामहे नीसत्वादीनां शक्तिरूपेणावस्थानं यदि बलादीनामिव शक्तिरूपाभिप्रायेण तेषां व्यवहारो भवेत् । न हि पीते चूतफले नीलमिति व्यवहारोऽस्तीति भावः । यदुक्तं विशेषबलादेकं पूपं हरेर्बहुव्यवहारविषयतां यातीति तद्भवेद्यदि रूपाभेदः प्रमाणावसितो भवेत् । " अभावो यत्र "इत्युक्तत्वात् । न च तत्प्रमाणमुपलभ्यत इत्यत आह ॥ एकमेवेति ॥ यदुक्तमचिन्त्यैश्वर्ययोगतो दुर्घडमप्येतद् घटत इति तदयुक्तम् । तथासति परमैश्वर्यबलेन जीवाभेदादेरपि घटनापातादित्यत आह ॥ परमेति ॥ यत्कल्याणगुणात्मकं तत्सर्वं प्रतीत्या दुर्घटमपि हरौ परमैश्वर्ययोगतो घटत इत्येवाङ्गीक्रियते न तु जीवैक्यादिकमपीति । तथा सति परमैश्वर्यस्यैवानुपपत्तेरिति भावः ॥
@@ -474,16 +464,6 @@ Then he, Dhananjaya, overwhelmed with astonishment, his hair upstanding, bowed d
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/14_tataH_sa.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.14॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.14 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 ततः स विस्मयाविष्टो हृष्टरोमा धनञ्जयः ।  

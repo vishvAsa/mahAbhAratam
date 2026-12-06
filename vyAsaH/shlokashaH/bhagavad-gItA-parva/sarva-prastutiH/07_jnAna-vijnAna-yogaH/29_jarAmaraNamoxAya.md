@@ -500,11 +500,6 @@ A. By the expression 'that Brahman' in the above it might seem that Brahman is d
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-7.29 See Comment under 7.30
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 जरामरणमोक्षाय मामाश्रित्य यतन्ति ये ।  

@@ -400,11 +400,6 @@ By differentiation : regarding them as different in different bodies. Entities :
 ॥18.21॥ Sri Madhvacharya did not comment on this sloka. ,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.21॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The knowledge, which merely apprehends separateness in all beings, i.e., the various things to be of different nature, that knowledge know thou to be Ràjasa.
@@ -468,11 +463,6 @@ V. The Râjasa knowledge is correct so for as it goes, but does not go beyond th
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.21 See Comment under 18.22
 </details>
 </details>
 
@@ -608,7 +598,7 @@ several manifold existences in all beings as separate, that knowledge know thou 
 
 But that knowledge which regardeth the several manifold existences in all beings as separate, that knowledge know thou as of passion. (21)
 
-**पृथक्त्वेन** by separateness; **तु** indeed; **यत्** which; **ज्ञानं** wisdom; **नाना** various; **भावान्** natures; **पृथग्विधान्** of various kinds; **वेत्ति** kuows; **सर्वेषु** (in) all; **भूतेषु** in beings; **तत्** that; **ज्ञानं** knowledge; **विद्धि** know; **राजसं** râjasic.
+**पृथक्त्वेन** by separateness; **तु** indeed; **यत्** which; **ज्ञानं** wisdom; **नाना** various; **भावान्** natures; **पृथग्विधान्** of various kinds; **वेत्ति** kuows; **सर्वेषु** (in) all; **भूतेषु** in beings; **तत्** that; **ज्ञानं** knowledge; **विद्धि** know; **राजसं** râjasic.
 </details>
 </details>
 

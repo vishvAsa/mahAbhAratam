@@ -591,11 +591,6 @@ V. This describes the state of Kumbhaka when those practising Yoga or controllin
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.29 See Comment under 4.30
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 इति । नच अतिशयोक्तिमात्रमेतत् यतो मुनिनैव मोक्षधर्मेषु  
@@ -917,7 +912,7 @@ incoming breaths, solely absorbed in the control of breathing[^108] (29)
 
 Yet others pour as sacrifice the outgoing breath in the incoming, and the incoming in the outgoing, restraining the flow of the outgoing and incoming breaths, solely absorbed in the control of breathing; (29)
 
-**अपाने** in incoming breath; **जुह्वति** sacrifice; **प्राणं** outgoing breath; **प्राणे** in outgoing breath; **अपानं** incoming breath; **तथा** thus; **अपरे** others; **प्राणापानगती = प्राणस्य च अपानस्य च गती,** of prâṇa, and, of apâna, (the two) courses; **रुद्धा** having restrained; **प्राणायामपरायणाः = प्राणायामः परायणं येषां ते** prâṇâyâma, final refuge, whose, they.
+**अपाने** in incoming breath; **जुह्वति** sacrifice; **प्राणं** outgoing breath; **प्राणे** in outgoing breath; **अपानं** incoming breath; **तथा** thus; **अपरे** others; **प्राणापानगती = प्राणस्य च अपानस्य च गती,** of prâṇa, and, of apâna, (the two) courses; **रुद्धा** having restrained; **प्राणायामपरायणाः = प्राणायामः परायणं येषां ते** prâṇâyâma, final refuge, whose, they.
 </details>
 </details>
 

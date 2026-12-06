@@ -533,11 +533,6 @@ It is undivided in the different bodies, It is one like the âkâsa. Still, it a
 ॥13.17॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥13.17॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 It is inside and outside all beings; it is unmoving as well as moving; being very subtle it is incomprehensible; it remains far and near.
@@ -576,11 +571,6 @@ V. As if it were, &c., : to the ignorant Brahman seems divisible matter, not rea
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-13.17 See Comment under 13.18
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

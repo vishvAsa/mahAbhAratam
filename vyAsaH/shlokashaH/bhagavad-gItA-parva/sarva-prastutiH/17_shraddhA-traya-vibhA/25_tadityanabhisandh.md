@@ -666,11 +666,6 @@ A. The third name Sat is explained in the following with the idea that the perfo
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.25 See Comment under 17.27
-</details>
 </details>
 
 </div>

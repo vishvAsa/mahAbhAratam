@@ -861,11 +861,6 @@ He hates nothing, not even that which causes him pain. He regards all beings as 
 ॥12.13॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥12.13॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who does not think evil to any being, who is friendly and full of compassion, without attachment and egoism, equal (possessing equanimity) under pleasure and pain, and is forgiving, ever content and practising the yoga of duties and contemplation, with the mind restrained firm in conclusions, who with the mind and reason (Buddhi) entrusted to Me becomes My devotee,—he is beloved of Me
@@ -892,11 +887,6 @@ V. Firm in conclusions: whose conclusions with regard to truth are not assailed 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-12.13 See Comment under 12.14
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -1104,11 +1094,6 @@ He who beareth no ill-will to any being, friendly and compassionate, without att
 प्राणिमात्र स्वरूपसे भगवान्का ही अंश है। अतः किसी भी प्राणीके प्रति थोड़ा भी द्वेषभाव रहना भगवान्के प्रति ही द्वेष है। इसलिये किसी प्राणीके प्रति द्वेष रहते हुए भगवान्से अभिन्नता तथा अनन्यप्रेम नहीं हो सकता। प्राणिमात्रके प्रति द्वेषभावसे रहित होनेपर ही भगवान्में पूर्ण प्रेम हो सकता है। इसलिये भक्तमें प्राणिमात्रके प्रति द्वेषका सर्वथा अभाव होता है।  
   
 **'मैत्रः करुण एव च' (टिप्पणी प॰ 648)--** भक्तके अन्तःकरणमें प्राणिमात्रके प्रति केवल द्वेषका अत्यन्त अभाव ही नहीं होता, प्रत्युत सम्पूर्ण प्राणियोंमें भगवद्भाव होनेके नाते उसका सबसे मैत्री और दयाका व्यवहार भी होता है। भगवान् प्राणिमात्रके सुहृद् हैं --**'सुहृदं सर्वभूतानाम्'** (गीता 5। 29)। भगवान्का स्वभाव भक्तमें अवतरित होनेके कारण भक्त भी सम्पूर्ण प्राणियोंका सुहृद् होता है --**'सुहृदः सर्वदेहिनाम्'** (श्रीमद्भागवत 3। 25। 21)। इसलिये भक्तका भी सभी प्राणियोंके प्रति बिना किसी स्वार्थके स्वाभाविक ही मैत्री और दयाका भाव रहता है --
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥12.13॥ See Commentary under 12.14
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

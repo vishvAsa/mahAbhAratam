@@ -989,11 +989,6 @@ A. When it is asked why meditation should be indulged in, if it interfere with t
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-3.17 See Comment under 3.19
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यश्चात्मरतिरेव स्यादात्मतृप्तश्च मानवः ।  

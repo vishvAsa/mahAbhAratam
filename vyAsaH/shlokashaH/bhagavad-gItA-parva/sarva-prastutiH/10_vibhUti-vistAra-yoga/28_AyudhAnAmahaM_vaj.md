@@ -290,11 +290,6 @@ The thunderbolt: the Vajra made of Dadhîchi's bone. Kâmadhuk: that cow of Vasi
 ॥10.28॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥10.28॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Of weapons I am Vajra (thunderbolt); of cows, I am Kamadhuk (Kāmadhenu that yields anything desired); and I am Kandarpa the great progenitor; of serpents I am Vasuki;
@@ -324,11 +319,6 @@ Of weapons I am Vajra (thunderbolt); of cows, I am Kamadhuk (Kāmadhenu that yie
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.28 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

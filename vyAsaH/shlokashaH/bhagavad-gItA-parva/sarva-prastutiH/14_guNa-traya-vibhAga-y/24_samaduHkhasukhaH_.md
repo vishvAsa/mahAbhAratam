@@ -627,11 +627,6 @@ Another interpretation. All the epithets are meant to describe what state of min
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-14.24 See Comment under 14.25
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 समदुःखसुखस्वप्नः समलोष्टाश्मकाञ्चनः ।  

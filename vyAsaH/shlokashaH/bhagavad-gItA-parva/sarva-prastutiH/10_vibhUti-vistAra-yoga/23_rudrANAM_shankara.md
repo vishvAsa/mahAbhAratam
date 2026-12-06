@@ -404,11 +404,6 @@ The Rudras are eleven in number, and the Vasus eight. The Lord of wealth: Kubera
 ॥10.23॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥10.23॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And of the Rudras I am Sankara; I am Kubera (the lord of wealth) of the Yakshas and Rakshasas; and of the Vasus I am Pâvaka; of mountains, Meru am I;
@@ -438,11 +433,6 @@ And of the Rudras I am Sankara; I am Kubera (the lord of wealth) of the Yakshas 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.23 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

@@ -520,11 +520,6 @@ As the father, etc. As a father forgives his son's offences.
 ॥11.44॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.44॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Therefore I bow to Thee laying my body prostrate; I pray to Thee, the Ruler, the praiseworthy, for Thy favour; may Thou be pleased to bear with me as father with the son, friend with friend, and lover with the beloved.
@@ -551,16 +546,6 @@ Therefore I bow to Thee laying my body prostrate; I pray to Thee, the Ruler, the
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/44_tasmAtpraNamya_pr.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.44॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.44 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तस्मात्प्रणम्य प्रणिधाय कायं  

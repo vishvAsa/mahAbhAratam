@@ -508,11 +508,6 @@ Time's Fires: the fires which consume the worlds at the time of dissolution (pra
 ॥11.25॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.25॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 दृष्टविश्वरूपो दृष्टानुवादव्याजेन स्तौति "पश्यामि "इति । तत्र कमसरूपासने स्थितं ब्रह्माणमित्यल्पार्थत्वाप्रतीतिनिरासाय कमलासनस्थपदं व्याचष्टे ॥ कमलेति ॥ कथं ब्रह्मणो ब्रह्मणि स्थितत्वमित्यतो रुद्रस्येशपदोदितस्येदं विशेषमिति भावेनाह ॥ रुद्रमिति ॥ भवेदिदं व्याख्यानं यदि रुद्रस्य ब्रह्मणि स्थितत्वं भवेत्, तदेव कुत इत्यत आह ॥ विष्णुमिति ॥ १५-१८ । । "द्यावापृथिव्योः "इत्यत्र त्वयेत्युक्त्यैवेकेनेति सिद्धत्वात् किमर्थं पुनरेकेनेत्युच्यत इत्यतस्तस्य सार्थक्यमाह ॥ द्यावापृथिव्योरिति ॥ "अनादिमध्यान्तम् "इति परिमाणानन्त्यमुच्यत इत्यन्यथाप्रतीति सम्भवात् किमर्थमुच्यते किमर्थमुच्यते प्रायो भीता इत्यत आह ॥ अर्जुनादिति ॥ एतद्वचनबलेन लोकत्रयशब्दस्य तत्र स्थितविश्वरूपदर्शनयोग्यप्रतिबन्धकहीनभक्तविषयत्वात् भगवतः किञ्चिदुग्रत्वात्तद्दर्शनां भयस्यापि सम्भवात् "दृष्ट्वाऽद्भुतं "इत्यादिवाक्यमुपपन्नमिति भावः । "पश्यामि देवांस्तव देहे "इत्युक्तत्वात् "अमी हि त्वा सुरसङ्घा "इति पारोक्ष्येण निर्दिष्टा मुक्ताः । तत्रामुक्ता इत्यपौनुरुक्त्यमिति भावः । भवेदपुनरुक्तिर्यद्येतत् मुक्तविषयं स्यात् । तदेव कुतः? परोक्षनिर्देशस्यामुक्तेष्वपि सम्भवादिति चेन्न । "त्वां विशन्ति "इति स्वेच्छयैव भगवत्प्रवेशोक्तेरिति भावेनाह ॥ विशंतीति ॥ तथापि कुतो मुक्तविषयत्वमस्येत्यत आह ॥ प्रवेश इति ॥
@@ -544,16 +539,6 @@ Having just seen Thy mouths terrific with fearful teeth, resembling the flames o
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/25_daMShTrAkarAlAni_.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.25॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.25 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 दंष्ट्राकरालानि च ते मुखानि  
@@ -568,11 +553,6 @@ Having just seen Thy mouths terrific with fearful teeth, resembling the flames o
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/25_daMShTrAkarAlAni_.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥11.25॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥11.25॥ किञ्च भयाधिक्येन पुनर्विज्ञापयति -- दंष्ट्राकरालानीति। हे देवेश सर्वपूज्य ते मुखानि दंष्ट्राभिः करालानि भयोत्पादकानि। च पुनः कालानलसन्निभानि प्रलयाग्निसन्निभानि दृष्ट्वैव भयाद्दिशो न जाने गत्वा प्राप्यस्थानं न जानामि। शर्म त्वदवलोकनरूपं च सुखं न लभे। अतो हे जगन्निवास जगत्पालक जगतः सुखस्थितिरूप प्रसन्नो भव प्राप्यं स्थानं दर्शयेति भावः।

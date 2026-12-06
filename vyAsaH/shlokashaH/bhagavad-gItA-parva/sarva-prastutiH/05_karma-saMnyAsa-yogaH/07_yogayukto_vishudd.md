@@ -1039,11 +1039,6 @@ A. The following two verses clearly describe Sanyasa spoken of from 3 to 7.
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-5.7 See Comment under 5.11
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 योगयुक्तो विशुद्धात्मा विजितात्मा जितेन्द्रियः ।  

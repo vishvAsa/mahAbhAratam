@@ -160,16 +160,6 @@ Arjuna not appreciating the wise counsellings of Bhagavān,—because he was sti
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-2.3 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-2.3 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.3॥ No such translation is available. Translation starts from 2.10
@@ -311,16 +301,6 @@ Yield not to unmanliness, O son of Pṛithā. It does not become thee. Cast off 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/03_klaibyam_mA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.3॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.3॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 To despondency do not give thyself up, O Partha; it does not become in thee. Shake off the paltry faint-heartedness; and stand up, O slayer of enemies.
@@ -342,16 +322,6 @@ To despondency do not give thyself up, O Partha; it does not become in thee. Sha
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/03_klaibyam_mA.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥2.3॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-2.3 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 मा क्लैव्यं गच्छ कौन्तेय नैतत्त्वय्युपपद्यते ।  
@@ -544,7 +514,7 @@ Yield not to impotence, O Partha ! it doth notbefit thee, Shake off this paltry 
 
 Yield not to impotence, O Pârtha! it doth not befit thee. Shake off this paltry faint-heartedness ! Stand up, Parantapa ! (3)
 
-**क्लैब्यं** to weakness; **मा** not; **स्म** (pleonastic particle,; **गमः** go; **पार्थ** O Pârtha : **न** not; **एतत्** this; **त्वयि** in thee; **उपपद्यते** is fitting; **क्षुद्रं** mean;**हृदयदौर्बल्यं = हृदयस्य दौर्बल्यं** of the heart, weakness;**त्यक्त्वा**having abandoned; **उत्तिष्ठ** stand up; **परंतप** = **परान्तपति**others (foes) consumes (he who).
+**क्लैब्यं** to weakness; **मा** not; **स्म** (pleonastic particle,; **गमः** go; **पार्थ** O Pârtha : **न** not; **एतत्** this; **त्वयि** in thee; **उपपद्यते** is fitting; **क्षुद्रं** mean;**हृदयदौर्बल्यं = हृदयस्य दौर्बल्यं** of the heart, weakness;**त्यक्त्वा**having abandoned; **उत्तिष्ठ** stand up; **परंतप** = **परान्तपति**others (foes) consumes (he who).
 </details>
 </details>
 

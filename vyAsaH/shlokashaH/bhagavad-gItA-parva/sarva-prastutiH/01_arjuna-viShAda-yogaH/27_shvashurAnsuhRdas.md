@@ -28,11 +28,6 @@ title = "27 श्वशुरान्सुहृदश्चैव"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/27_shvashurAnsuhRdas.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.27॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.27॥ अथाध्याय-शेषस्य सङ्कलितार्थम् आह -- **स त्व्** इति।  
@@ -116,21 +111,6 @@ Arjuna saw them all, his own relatives - fathers-in-law and well-wishers, on bot
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.27 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.27 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.27॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.27॥ सेनाद्वये व्यवस्थितान् यथोक्तान् पितृ-पितामहादीन् आलोच्य परम-कृपापर-वशः सन्नर्जुनो भगवन्तमुक्तवान् इत्याह **तानिति।** विषीदन्।  
@@ -195,16 +175,6 @@ Arjuna saw them all, his own relatives - fathers-in-law and well-wishers, on bot
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/27_shvashurAnsuhRdas.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.27॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.27॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
 
 तानवस्थितान् सर्वान् बन्धून् समीक्ष्यैवेत्येव- कारेणान्वयः । विषीदन्विषादं कुर्वन्। विषादो नाम मोहनिमित्त- कात् शोकाद्यन्मनोदौर्बल्यं यस्मिन्निति सर्वव्यापारोपरमो भवति स इति ज्ञेयं॥27 ॥
@@ -221,16 +191,6 @@ Arjuna saw them all, his own relatives - fathers-in-law and well-wishers, on bot
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/27_shvashurAnsuhRdas.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.27॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान् ।  
@@ -386,7 +346,7 @@ Fathers-in-law and friends also in both armies.
 
 Seeing all these kinsmen, thus standing arrayed, Kaunteya[^9], (27)
 
-[^9]: "The son of Kuntî, Arjuna."
+[^9]: "The son of Kuntî, Arjuna."
 
 **श्वशुरान्** fathers-in-law ; **सुहृदः** good-hearts; **च** and; **एव** also;**सेनयोः** in (two) armies; **उभयोः** (in) both; **अपि** also; **तान्** these; **समीक्ष्य** having seen; **सः** he; **कौंतेयः** Kannteya; **सर्वान्** all; **बंधून्** relatives; **अवस्थितान्** standing.
 </details>

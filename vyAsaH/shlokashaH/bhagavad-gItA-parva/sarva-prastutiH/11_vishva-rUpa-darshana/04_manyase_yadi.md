@@ -615,16 +615,6 @@ If Thou, O Lord, thinkest it possible for me to see it, do Thou, then, O Lord of
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/04_manyase_yadi.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.4॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.4 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 मन्यसे यदि तच्छक्यं मया द्रष्टुमिति प्रभो ।  

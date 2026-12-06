@@ -585,16 +585,6 @@ Wherefore?—For,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/04_jnAna-yogaH_brahmArp/40_ajnashchAshraddad.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥4.40॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥4.40॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ज्ञानं स्तूयते "यत् इति । तत्र स्वस्मिन्, मयि चेत्यन्यथाप्रतीतिनिरासायाह ॥ आत्मनीति ॥ ईश्वरमन्तरेण सर्वभूताधारत्वस्यान्यत्रानुपपत्तेर्न प्रतीत एवार्थ इत्यर्थः । एवं चेत् "अथो "इति समुच्चयवाची शब्दो व्यर्थ इत्यत आह ॥ अथो इति ॥

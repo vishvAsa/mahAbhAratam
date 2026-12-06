@@ -28,16 +28,6 @@ title = "46 यदि मामप्रतीकारमशस्त्रम�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/46_yadi_mAmapratIkAr.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.46॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥ 1.46॥ No commentary.
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
@@ -60,21 +50,6 @@ Immense benefit it would be to me if, unresisting and unarmed, I be killed on th
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.46 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.46 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.46॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -177,16 +152,6 @@ It would be better for me, if the sons of Dhritarâshtra, with arms in hand, sho
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/46_yadi_mAmapratIkAr.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.46॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.46॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
 
 गी.वि एवं सन्तप्तः सन्मृतिमेवार्थयमान आह - यदीति। अकृतप्रतीकारमशस्त्रं तूष्णीं आसीनं मां यदि शस्त्रपाणयो धार्तराष्ट्रा रणे हन्युस्तर्हि तद्धननं मे क्षेमतरं अत्यन्त हितमेव भवेत्। बन्धुवधदोषाभावाद्रणे हननेन गतिसम्भवाच्चेति भावः ॥46 ॥
@@ -203,11 +168,6 @@ It would be better for me, if the sons of Dhritarâshtra, with arms in hand, sho
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/46_yadi_mAmapratIkAr.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.46॥ No commentary.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ।
@@ -219,11 +179,6 @@ It would be better for me, if the sons of Dhritarâshtra, with arms in hand, sho
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/46_yadi_mAmapratIkAr.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.45 1.46॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.46॥ ननु त्वं चेन्न हनिष्यसि तदैते त्वां हनिष्यन्त्येवेति चेत्तत्राह यदि मामिति। धार्त्तराष्ट्रा अन्धापत्यानि यदि वा अप्रतीकारमकृतप्रतीकारमशस्त्रं शस्त्ररहितं मां शस्त्रपाणयः सन्तो हन्युः हनिष्यन्ति तन्मे क्षेमतरं भवेत् कल्याणरूपं भवेदित्यर्थः। पूर्वकृतव्यवसायप्रायश्चित्तरूपं भवेदित्यर्थः। अजिघांसन्तं मां हनिष्यन्ति चेत्तदा क्षेमरूपं भवेत् तव सन्निधौ मरणे च क्षेमतरं भवेदिति भावः।
@@ -406,9 +361,9 @@ If the sons of Dhritarâshtra, weapon in hand,should slay me, unresisting, unarm
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-If the sons of Dhṛîtarâṣhṭra, weapon-in-hand, should slay me, unresisting, unarmed, in the battle, that would for me be the better. (46)
+If the sons of Dhṛîtarâṣhṭra, weapon-in-hand, should slay me, unresisting, unarmed, in the battle, that would for me be the better. (46)
 
-**यदि** if; **मां** me;**अप्रतीकारं** without retaliation (unresisting); **अशस्त्रं** weaponless; **शस्त्रपाणयः** = **शस्त्राणि पाणिषु येषां ते** weapons, in hands, whose, they; **धार्तराष्ट्राः** the sons of Dhṛîtarâṣhṭra; **रणे** in the battle; **हन्युः** may slay; **तत्** that; **मे** of me; **क्षेमतरं**better; **भवेत्** would be .
+**यदि** if; **मां** me;**अप्रतीकारं** without retaliation (unresisting); **अशस्त्रं** weaponless; **शस्त्रपाणयः** = **शस्त्राणि पाणिषु येषां ते** weapons, in hands, whose, they; **धार्तराष्ट्राः** the sons of Dhṛîtarâṣhṭra; **रणे** in the battle; **हन्युः** may slay; **तत्** that; **मे** of me; **क्षेमतरं**better; **भवेत्** would be .
 </details>
 </details>
 

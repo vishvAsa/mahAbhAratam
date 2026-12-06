@@ -665,11 +665,6 @@ A. If the worshipper of the other gods should also obtain their reward from Thee
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-7.22 See Comment under 7.23
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 स तया श्रद्धया युक्तस्तस्याराधनमीहते ।  

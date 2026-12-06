@@ -418,11 +418,6 @@ Serenity, self-restraint, austerity, purity, forgiveness, and also uprightness, 
 ॥18.42॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.42॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Devotion to the Supreme Being, control over the senses, austerity, purity, forgiveness, and integrity (uprightness), knowledge and wisdom, faith, form the natural (course of) duty of the Brahmana caste.
@@ -479,11 +474,6 @@ Devotion to the Supreme Being, control over the senses, austerity, purity, forgi
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.42 See Comment under 18.60
 </details>
 </details>
 

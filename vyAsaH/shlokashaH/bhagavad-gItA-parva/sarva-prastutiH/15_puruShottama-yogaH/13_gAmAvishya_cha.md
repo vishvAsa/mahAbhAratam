@@ -568,11 +568,6 @@ V. Having become Soma: under the name of Soma so-called because of gentleness. I
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-15.13 See Comment under 15.14
-</details>
 </details>
 
 </div>

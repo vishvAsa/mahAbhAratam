@@ -301,11 +301,6 @@ Nor, &c.: There is none in the present generation. He: the man who hands down th
 ॥18.69॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.69॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And there is none among men, more than he, that does what is most dear to Me; and there will be none else (other than he) dearer to Me in the world.
@@ -332,11 +327,6 @@ V. By saying ‘among men’ it is indicated that the gods have greater benefit 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.69 See Comment under 18.72
 </details>
 </details>
 

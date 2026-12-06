@@ -639,16 +639,6 @@ Fame: that Bhîshma and other atirathas (great warriors) arrayed in the hostile 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/33_tasmAttvamuttiShT.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.33॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥11.33॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Therefore, do thou stand up, obtain glory conquering the enemies, enjoy the prosperous realm; by Myself they are already killed; be thou the nominal cause, O Savyasâchin.
@@ -732,11 +722,6 @@ A. Drona is the preceptor in Dhanur-vidya. Bhishma is one that can command death
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.33 See comment under 11.34.
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -896,11 +881,6 @@ Therefore stand up! win for thyself renown, Conquer thy foes, enjoy the spacious
 **'यशो लभस्व'** कहनेका यह अर्थ नहीं है कि यशकी प्राप्ति होनेपर तुम फूल जाओ कि 'वाह' ! मैंने विजय प्राप्त कर ली', प्रत्युत तुम ऐसा समझो कि जैसे ये प्रतिपक्षी मेरे द्वारा मारे हुए ही मरेंगे, ऐसे ही यश भी जो होनेवाला है, वही होगा। अगर तुम यशको अपने पुरुषार्थसे प्राप्त मानकर राजी होओगे, तो तुम फलमें बँध जाओगे -- **'फले सक्तो निबध्यते'** (गीता 5। 12)। तात्पर्य यह हुआ कि लाभ-हानि, यश-अपयश सब प्रभुके हाथमें है। अतः मनुष्य इनके साथ अपना सम्बन्ध न जो़ड़े; क्योंकि ये तो होनहार हैं।  
   
 **  'जित्वा शत्रून् भुङ्क्ष्व राज्यं समृद्धम्'--**समृद्ध राज्यमें दो बातें होती हैं -- (1) राज्य निष्कण्टक हो अर्थात् उसमें बाधा देनेवाला कोई भी शत्रु या प्रतिपक्षी न रहे और (2) राज्य धन-धान्यसे सम्पन्न हो अर्थात् प्रजाके पास खूब धन-सम्पत्ति हो; हाथी, घोड़े, गाय, जमीन, मकान, जलाशय आदि आवश्यक वस्तुएँ भरपूर हों प्रजाके खाने के लिये भरपूर अन्न हो। इन दोनों बातोंसे ही राज्यकी समृद्धता, पूर्णता होती है। भगवान् अर्जुनसे कहते हैं कि शत्रुओंको जीतकर तुम ऐसे निष्कण्टक और धन-धान्यसे सम्पन्न राज्यको भोगो। यहाँ राज्यको भोगनेका अर्थ अनुकूलताका सुख भोगनेमें नहीं है, प्रत्युत यह अर्थ है कि साधारण लोग जिसे भोग मानते हैं, उस राज्यको भी तुम अनायास प्राप्त कर लो।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥11.33॥ See commentary under 11.34
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

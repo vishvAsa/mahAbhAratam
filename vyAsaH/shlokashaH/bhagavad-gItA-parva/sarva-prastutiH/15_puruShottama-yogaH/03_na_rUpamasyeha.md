@@ -1724,11 +1724,6 @@ This Aswattha......roots: this world-tree called Aswattha which has many roots o
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-15.3 See Comment under 15.5
-</details>
 </details>
 
 </div>
@@ -1912,11 +1907,6 @@ Nor here may be acquired knowledge of its form, nor its end, nor its origin, nor
 (9) संसारसे माने हुए सम्बन्धका सद्भाव (सत्ताभाव) मिटाना।  
   
 ***सम्बन्ध --***  संसारवृक्षका छेदन करनेके बाद साधकको क्या करना चाहिये -- इसका विवेचन आगेके श्लोकमें करते हैं।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥15.3॥ See Commentary under 15.4
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

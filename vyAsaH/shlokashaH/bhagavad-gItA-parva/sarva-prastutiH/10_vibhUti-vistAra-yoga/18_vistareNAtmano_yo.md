@@ -567,16 +567,6 @@ A. Proceeding to comply with Arjuna's request Sri Krishna promises thus.
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/18_vistareNAtmano_yo.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥10.18॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.18 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 विस्तरेणात्मनो योगं विभूतिं च जनार्दन ।  

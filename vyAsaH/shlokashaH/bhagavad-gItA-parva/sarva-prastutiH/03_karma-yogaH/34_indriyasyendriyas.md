@@ -821,11 +821,6 @@ A. At the commencement of the Chapter Arjuna objected to the performance of all 
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-3.34 See Comment under 3.35
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ ।  

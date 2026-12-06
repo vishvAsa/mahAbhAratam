@@ -518,16 +518,6 @@ Each: Every living being that eats. This: that which is going to be described. T
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.7॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥17.7॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Further, the favourite food of all is also of three kinds; so also their sacrifice, austerity and charitableness; listen to the classification among them.
@@ -554,11 +544,6 @@ V. Of all: of three kinds of souls. The classification: the classification of so
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.7 See Comment under 17.10
 </details>
 </details>
 

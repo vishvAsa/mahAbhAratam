@@ -510,11 +510,6 @@ Kah anyah, who else; asti, is there; sadrsah, similar; maya, to me; Besides, yak
 ॥16.15॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥16.15॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 तत्र ’अभिमानशच’, ’ईश्वरोऽहं’, ’असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम् । ’अपरस्परसम्भूतं’, ’मामात्मपरदेहेषु प्रद्धिषन्तः’, ’ततो यान्त्यधमां गतिं, ’त्रिविधं नरकस्येदं’ इत्यादिना चार्वाकाणामसुरत्वमुच्यत इत्यन्यथाप्रतीतिनिरासाय व्याचष्टे ॥ य

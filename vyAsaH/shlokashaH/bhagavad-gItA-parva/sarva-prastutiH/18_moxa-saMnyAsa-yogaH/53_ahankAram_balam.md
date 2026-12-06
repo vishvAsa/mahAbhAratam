@@ -605,11 +605,6 @@ V. Vairagya: the absence of liking to everything when the futility of desires is
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.53 See Comment under 18.60
-</details>
 </details>
 
 </div>

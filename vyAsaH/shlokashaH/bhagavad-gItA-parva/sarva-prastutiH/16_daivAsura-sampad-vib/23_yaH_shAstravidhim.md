@@ -537,11 +537,6 @@ Scriptural ordinance: the command of the Veda in the form of injunctions and pro
 ॥16.23॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥16.23॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who violating the rule of Sastra proceeds as he chooses,—he attains no Siddhi; neither happiness nor the highest goal.
@@ -711,7 +706,7 @@ He who, having cast aside the ordinances of the Scriptures, followeth the prompt
 
 He who having cast aside the ordinances of the Scriptures, followeth the promptings of desire, attaineth not to perfection, nor happiness, nor the highest goal.(23)
 
-**यः** who; **शास्त्रविधिं = शास्त्राणाम् विधिं** of the Shâstras, the rule; **उत्सृज्य** having cast away; **वर्तते** goes: **कामकारतः** from the impulsion of desire; **न** not; **सः** he; **सिद्धिम्** perfection; **आप्नोति** obtains; **न** not **सुखं** pleasure; **न** not; **परां** highest; **गतिम्** path.
+**यः** who; **शास्त्रविधिं = शास्त्राणाम् विधिं** of the Shâstras, the rule; **उत्सृज्य** having cast away; **वर्तते** goes: **कामकारतः** from the impulsion of desire; **न** not; **सः** he; **सिद्धिम्** perfection; **आप्नोति** obtains; **न** not **सुखं** pleasure; **न** not; **परां** highest; **गतिम्** path.
 </details>
 </details>
 

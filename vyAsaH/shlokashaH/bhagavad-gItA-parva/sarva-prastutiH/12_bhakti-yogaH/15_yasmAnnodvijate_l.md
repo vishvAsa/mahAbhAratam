@@ -503,16 +503,6 @@ He: the saṃnyâsin. Joy consists in the elevation or exhilaration of the mind 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/12_bhakti-yogaH/15_yasmAnnodvijate_l.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥12.15॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥12.15॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 तत्सम्भवात् स एवत्र विवक्षित इति भावः ॥
@@ -551,11 +541,6 @@ Joy (Harsha): an ardent desire for what is unrighteous.
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-12.15 See Comment under 12.20
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

@@ -34,11 +34,6 @@ title = "23 योत्स्यमानानवेक्षेऽहं य"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/23_yotsyamAnAnavexe-.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-२५-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.23॥ **अथ व्यवस्थितान्** इत्यादेः **कुरून्** \[1।25\] इत्य् अन्तस्यार्थम् आह -- **अथेत्यादिना** **इति चावोचद्** इत्य् अन्तेन।  
@@ -121,21 +116,6 @@ Arjuna continued: “I want to see all those gathered there, who came to please 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.23 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.23 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.23॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.23॥ प्रतियोगिनाम् अभावे कथं तव युद्धौत्सुक्यं फलवद् भवेद् इति तत्राह **योत्स्यमानान् इति।** ये केचिद् एते राजानो नानादेशेभ्यो ऽत्र कुरुक्षेत्रे सम-वेतास् तानहं योत्स्यमानान् परिगृहीत-प्रहरणोपायानतितरां संग्राम-समुत्सुकानुपलभे।  
@@ -213,16 +193,6 @@ Arjuna continued: “I want to see all those gathered there, who came to please 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/23_yotsyamAnAnavexe-.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.23॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.23॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 "So that I may also note those who have here gathered together and intend to gratify the evilminded son of Dhritarashtra."
@@ -234,16 +204,6 @@ Arjuna continued: “I want to see all those gathered there, who came to please 
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/23_yotsyamAnAnavexe-.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.23॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 धार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः ।
@@ -392,9 +352,9 @@ And gaze on those here gathered together readyto fight, desirous of pleasing in 
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-And gaze on those here gathered together, ready to fight, desirous of pleasing in battle the evil-minded son of Dhṛîtarâṣhṭra. (23)
+And gaze on those here gathered together, ready to fight, desirous of pleasing in battle the evil-minded son of Dhṛîtarâṣhṭra. (23)
 
-**योत्स्यमानान्** these going to fight; **अवेक्षे** see; **अहं** I; **ये** who ; **एते** these ; **अत्र** here; **समागताः** gathered together ; **धार्तराष्ट्रस्य** of the son of Dhṛîtarâṣhṭra; **दुर्बुद्धेः** (of the) evilminded ; **युद्धे** in fight; **प्रियचिकीर्षवः= प्रियस्य चिकीर्षवः** of the pleasure, desirous to do.
+**योत्स्यमानान्** these going to fight; **अवेक्षे** see; **अहं** I; **ये** who ; **एते** these ; **अत्र** here; **समागताः** gathered together ; **धार्तराष्ट्रस्य** of the son of Dhṛîtarâṣhṭra; **दुर्बुद्धेः** (of the) evilminded ; **युद्धे** in fight; **प्रियचिकीर्षवः= प्रियस्य चिकीर्षवः** of the pleasure, desirous to do.
 </details>
 </details>
 

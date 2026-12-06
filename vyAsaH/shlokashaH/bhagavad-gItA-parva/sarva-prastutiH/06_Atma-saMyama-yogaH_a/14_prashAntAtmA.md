@@ -451,11 +451,6 @@ A. The fruit of Samadhi or meditation is given here.
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.14 See Comment under 6.15
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्रशान्तात्मा विगतभीर्ब्रह्मचारिव्रते स्थितः ।  

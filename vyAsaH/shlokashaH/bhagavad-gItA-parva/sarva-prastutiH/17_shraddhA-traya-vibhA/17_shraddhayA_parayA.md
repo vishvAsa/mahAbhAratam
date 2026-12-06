@@ -6,7 +6,7 @@ title = "17 श्रद्धया परया"
 <details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
 
 श्रद्धया परया तप्तं  
-तपस् तत् ति्रविधं नरैः।  
+तपस् तत् त्रिविधं नरैः।  
 **अफलाकाङ्क्षिभिर्** युक्तैः  
 **सात्त्विकं** परिचक्षते॥17.17॥
 </details>
@@ -18,13 +18,13 @@ title = "17 श्रद्धया परया"
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
 <details  open><summary>मूलम् - प्रसिद्धम्</summary>
 
-श्रद्धया परया तप्तं तपस्तत्ति्रविधं नरैः।  
+श्रद्धया परया तप्तं तपस्तत्त्रिविधं नरैः।  
 अफलाकाङ्क्षिभिर्युक्तैः सात्त्विकं परिचक्षते॥17.17॥
 </details>
 
 <details><summary>मूलम् - अभिनवगुप्तः</summary>
 
-श्रद्धया परयोपेतं तपस्तत्ति्रविधं नरैः।  
+श्रद्धया परयोपेतं तपस्तत्त्रिविधं नरैः।  
 अफलाकाङ्क्षिभिर्युक्तैः सात्त्विकं परिचक्षते॥17.17॥
 </details>
 
@@ -295,11 +295,6 @@ Threefold : having respectively to do with the three seats—body, speech, and m
 ॥17.17॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥17.17॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Such three-fold Tapas practised with intense faith by men not desiring the fruits and constant in Yoga, they declare to be Sâtvika.
@@ -341,11 +336,6 @@ V. Yoga: is offering one's acts to the Lord and performing the duties with devot
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.17 See Comment under 17.19
 </details>
 </details>
 

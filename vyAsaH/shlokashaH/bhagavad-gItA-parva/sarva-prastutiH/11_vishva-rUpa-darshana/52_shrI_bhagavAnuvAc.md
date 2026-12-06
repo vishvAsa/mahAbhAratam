@@ -402,11 +402,6 @@ Why?
 ॥11.52॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.52॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ननु "सुदुर्दर्शमिदं रूपं "इत्यत्र अप्यस्य रूपस्य नित्यं दर्शनकाङ्क्षिण एव वर्तन्ते, न तु पश्यन्तीत्युक्तत्वात् कथमर्जुनादुत्तमैरधमैश्च विश्वरूपस्य दृष्टत्वमुच्यत इत्यतस्तद्वाक्यं यथावद्योजयति ॥ य इति ॥ अनेन यन्मम रूपं दृष्टवानसि, अस्य रूपस्य नित्यं दर्शनकाङ्क्षिणो ये देवास्तेऽपि यद्दृष्टन्तस्तदिदं सुदुर्दर्शमिति योजनासूचिता भवति । अन्यथोक्तविरोध इति भावः ॥
@@ -468,16 +463,6 @@ Since the sight of this form is sought after even by the gods and it has been ne
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/52_shrI_bhagavAnuvAc.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.52॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.52 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अर्जुनाश्वासनाय भगवानुवाच -
@@ -633,11 +618,6 @@ This Form of Mine beholden by thee is very hard to see. Verily the Gods ever lon
 <details><summary>रामसुखदासः - टीका</summary>
 
 ॥11.52॥***व्याख्या--*'सुदुर्दर्शमिदं रूपं दृष्टवानसि यन्मम'--**यहाँ **'सुदुर्दर्शम्'** पद चतुर्भुजरूपके लिये ही आया है, विराट्रूप या द्विभुजरूपके लिये नहीं। कारण कि विराट्रूपकी तो देवता भी कल्पना क्यों करने लगे ! और मनुष्यरूप जब मनुष्योंके लिये सुलभ था, तब देवताओंके ल,ये वह दुर्लभ कैसे होता ! इसलिये **'सुदुर्दर्शम्'** पदसे भगवान् विष्णुका चतुर्भुजरूप ही लेना चाहिये, जिसके लिये **'देवरूपम्'** (11। 45) और **स्वकं रूपम्** (11। 50) पद आये हैं।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥11.52॥ See Commentary under 11.53.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

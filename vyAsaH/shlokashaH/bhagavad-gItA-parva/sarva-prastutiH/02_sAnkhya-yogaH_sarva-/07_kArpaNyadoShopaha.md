@@ -38,16 +38,6 @@ title = "07 कार्पण्यदोषोपहतस्वभावः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/07_kArpaNyadoShopaha.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-अग्रिमम् ईक्षताम्।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-अग्रिमम् ईक्षताम्।
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 2.6 - 2.8 If you say, 'After beginning the war, if we withdraw from the battle, the sons of Dhrtarastra will slay us all forcibly', be it so. I think that even to be killed by them, who do not know the difference between righteousness and unrighteousness, is better for us than gaining unrighteous victory by killing them. After saying so, Arjuna surrendered himself at the feet of the Lord, overcome with dejection, saying. 'Teach me, your disciple, who has taken refuge in you, what is good for me.'
@@ -72,16 +62,6 @@ My disposition troubled as to whether it is not selfishness (to kill and live), 
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-2.7 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-2.7 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
@@ -258,16 +238,6 @@ My heart contaminated by the taint of helplessness, my mind confounded about Dha
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/07_kArpaNyadoShopaha.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.7॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.7॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 My very nature, natural courage, is overpowered with the vice of faint-heartedness. I am bewildered as to what is right and ask Thee Which is surely the preferable course? Please tell me decisively, I am Thy disciple, rule me who am seeking Thy refuge.
@@ -297,11 +267,6 @@ My very nature, natural courage, is overpowered with the vice of faint-heartedne
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-2.7 See Comment under 2.10
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

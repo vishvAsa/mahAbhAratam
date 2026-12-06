@@ -537,11 +537,6 @@ The three sorts of action should be performed; for, they cause purity in the wis
 ॥18.5॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.5॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Sacrifice, charitable gift, austerity and (other duties) are not to be omitted, but ought to be practised indeed; for, sacrifice, charitable gifts and austerity are purifying duties for the wise.
@@ -605,11 +600,6 @@ A. Now it has been said that sacrifice, &c., should not be omitted, but this see
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.5 See Comment under 18.11
 </details>
 </details>
 

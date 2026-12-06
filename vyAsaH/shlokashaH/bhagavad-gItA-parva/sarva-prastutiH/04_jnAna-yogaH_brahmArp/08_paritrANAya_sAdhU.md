@@ -738,11 +738,6 @@ A. Having thus pointed out that the Lord's appearance in the world is by virtue 
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.8 See Comment under 4.9
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 परित्राणाय साधूनां विनाशाय च दुष्कृताम् ।  

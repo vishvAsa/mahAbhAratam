@@ -36,16 +36,6 @@ title = "32 न काङ्क्षे"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/32_na_kAnxe.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.32॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥ 1.32॥ No commentary.
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
@@ -70,21 +60,6 @@ Kṛishṇa!footnote{The 58th and 554th name of God. Its etymology is 'Kṛishir
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.32 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.32 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.32॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -219,16 +194,6 @@ I desire not victory, O Krishṇa, nor kingdom, nor pleasures. Of what avail is 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/32_na_kAnxe.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.32॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.32॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– विजयादिफलमेव श्रेयोऽस्तीत्यत उच्यते– न काङ्क्षे विजयमिति ॥ तदेवोच्यते– किं नो राज्येन इति सार्धद्वाभ्याम् ॥ गोविन्द वेदप्रतिपाद्य ॥
@@ -264,11 +229,6 @@ I desire not victory, O Krishṇa, nor kingdom, nor pleasures. Of what avail is 
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/32_na_kAnxe.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.31 1.33॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.32॥ तद्विनाऽहं विजयं राज्यं च न काङ्क्षे तज्जनितानि सुखान्यपि। चकारेण भक्तावपि सुखानि न काङ्क्षे यतो भगवत्तोषहेतुस्ताप एवेति भावः। पुनर्विस्तरेण तदाकाङ्क्षित्वाभावः प्रपञ्चयति किं नो राज्येनेति। नः राज्येन किं भोगैर्वा किं जीवितेन वा किं हे गोविन्द त्वां विना एतैर्न किञ्चित्प्रयोजनमस्माकमिति भावः। गोविन्देति सम्बोधनेन यथा व्रजवासिनां त्वमिन्द्रो भूत्वा सुखभोगं कारितवान् तथैव भक्तानामुचितमिति भावो ज्ञाप्यते।

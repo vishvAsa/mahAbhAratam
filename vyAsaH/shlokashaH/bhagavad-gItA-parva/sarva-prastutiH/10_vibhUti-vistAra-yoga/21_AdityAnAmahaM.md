@@ -1145,11 +1145,6 @@ V. For the explanation of the terms Vishnu, &c., which denote the Vibhutirupas, 
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.21 See Comment under 10.42
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 आदित्यानामहं विष्णुर्ज्योतिषां रविरंशुमान् ।  

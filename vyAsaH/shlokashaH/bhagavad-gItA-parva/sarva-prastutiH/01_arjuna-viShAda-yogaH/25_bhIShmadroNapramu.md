@@ -98,21 +98,6 @@ As all the great heroes Bhishma, DhroNa and other important kings are watching, 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.25 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.25 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.25॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.25॥ भीष्म-द्रोणादीनामन्येषां च राज्ञाम् अन्तिके रथं स्थापयित्वा भगवान् किं कृतवान् इति तद् आह **उवाचेति।  
@@ -254,16 +239,6 @@ As all the great heroes Bhishma, DhroNa and other important kings are watching, 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/25_bhIShmadroNapramu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.25॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.25॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And having stayed it in front of. Bhishma, Drona and all the princes of earth, said, "Partha, behold all these Kurus.
@@ -282,16 +257,6 @@ And having stayed it in front of. Bhishma, Drona and all the princes of earth, s
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/25_bhIShmadroNapramu.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.25॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 उवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ।  
@@ -440,9 +405,9 @@ Over against Bhîshma, Drona and all the rulersof the world, said : “0 Pârtha
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Over against Bhîṣhma, Droṇa and all the rulers of the world, said: “O Pârtha, behold these Kurus gathered together.” (25)
+Over against Bhîṣhma, Droṇa and all the rulers of the world, said: “O Pârtha, behold these Kurus gathered together.” (25)
 
-**भीष्मद्रोणप्रमुखतः = भीष्मस्य च द्रोणस्य च प्रमुखतः** of Bhîṣhma, and of Droṇa, and, in presence; **सर्वेषां** of all ; **च** and; **महीक्षिताम् = महीं क्षियति इति महीक्षित् तेषां** the earth, sees, such, (is) the protector of the earth, of them ; **उवाच** said ; **पार्थ** O Pârtha; **पश्य** behold; **एतान्** these ; **समवेतान्** gathered ; **कुरून्** Kurus; **इति** thus .
+**भीष्मद्रोणप्रमुखतः = भीष्मस्य च द्रोणस्य च प्रमुखतः** of Bhîṣhma, and of Droṇa, and, in presence; **सर्वेषां** of all ; **च** and; **महीक्षिताम् = महीं क्षियति इति महीक्षित् तेषां** the earth, sees, such, (is) the protector of the earth, of them ; **उवाच** said ; **पार्थ** O Pârtha; **पश्य** behold; **एतान्** these ; **समवेतान्** gathered ; **कुरून्** Kurus; **इति** thus .
 </details>
 </details>
 

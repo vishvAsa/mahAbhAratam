@@ -635,16 +635,6 @@ Now listen to the advice I offer to you, while you fight the battle regarding it
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/37_hato_vA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.37॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.37॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 "यद्वा जयेम"इत्युक्तस्य पक्षद्वयेऽप्यहानिः परिहार उच्यते "हतो वेति"। तत्र "हतो वा प्राप्स्यसि स्वर्गम्"इत्यत्रेव "जित्वा वा भोक्ष्यसे महीम्"इत्यत्रापि महीमात्रं न स्वर्ग इत्यन्यथाप्रतीनिरासायाऽह ॥ जित्वेति ॥ "युद्धे मृत एव स्वर्गं प्राप्स्यसि, जित्वा महीमेव भोक्ष्यसे"इति प्रतीत एवार्थः किं न स्यादित्यत आह ॥ य इति ॥ ये शूराः युद्धेषु पिरयुध्यन्ति, ये च तत्र म्रियन्ते, ये च सहस्रसङ्ख्यातधनदक्षिणादातारः तानेवायं प्रेतोऽपि गच्छतादिति यमं पिरति प्रेतस्य स्वर्गप्रार्थनाज्जयेऽपि स्वर्गप्राप्तिः श्रूयते । अतो न प्रतीत एवार्थ इति भावः ॥
@@ -1145,7 +1135,7 @@ Slain, thou wilt obtain heaven ; victorious,thou wilt enjoy the earth; therefore
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Slain, thou wilt obtain heaven ; victorious, thou wilt enjoy the earth; therefore stand up, O son of Kuntî, resolute to fight. (37)
+Slain, thou wilt obtain heaven ; victorious, thou wilt enjoy the earth; therefore stand up, O son of Kuntî, resolute to fight. (37)
 
 **हतः** slain; **वा** or; **प्राप्स्यसि** (thou) wilt obtain; **स्वर्गं**heaven; **जित्वा**having conquered; **वा**or; **भोक्ष्यसे** (thon ) wilt enjoy;**महीम्**the earth; **तस्मात्** therefore; **उत्तिष्ठ** stand up; **कौंतेय** O Kaunteya; **युद्धाय** for battle; **कृतनिश्चयः** = **कृतः निश्चयः येन सः** made, decision, by whom, he.
 </details>

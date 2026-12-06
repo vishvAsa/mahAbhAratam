@@ -714,11 +714,6 @@ The first clause qualifying foods signifies that the very same stuff ceasing to 
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.8 See Comment under 17.10
-</details>
 </details>
 
 </div>

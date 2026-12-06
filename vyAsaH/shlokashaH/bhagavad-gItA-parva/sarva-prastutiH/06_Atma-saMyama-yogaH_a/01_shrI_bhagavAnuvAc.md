@@ -1198,11 +1198,6 @@ A. The use of the terms Sanyasin and Yogin may cause the mistake that Sanyasa is
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.1 See Comment under 6.2
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 श्रीभगवानुवाच
@@ -1564,7 +1559,7 @@ The Blessed Lord said:
 
 He that performeth such action as is duty, independently of the fruit of action, he is an ascetic, he is a Yogî, not he that is without fire and without rites.¹(1)
 
-**अनाश्रितः** not-relying (on); **कर्मफलं=कर्मणः फलं** of action, the fruit; **कार्यं** that ought to be done; **कर्म** action; **करोति** does; **यः** who; **सः** he; **सन्यासी** Sannyâsî; **च** and; **योगी** Yogî; **च** and; **न** not; **निरग्निः** without fire; **न** not; **च** and; **अक्रियः** without action.
+**अनाश्रितः** not-relying (on); **कर्मफलं=कर्मणः फलं** of action, the fruit; **कार्यं** that ought to be done; **कर्म** action; **करोति** does; **यः** who; **सः** he; **सन्यासी** Sannyâsî; **च** and; **योगी** Yogî; **च** and; **न** not; **निरग्निः** without fire; **न** not; **च** and; **अक्रियः** without action.
 </details>
 </details>
 

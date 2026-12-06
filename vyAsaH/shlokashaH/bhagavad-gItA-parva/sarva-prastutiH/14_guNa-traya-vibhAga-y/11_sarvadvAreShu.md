@@ -407,11 +407,6 @@ The characteristic marks of predominant Rajas are these:
 ॥14.11॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥14.11॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 When in this body there arises light in all the gates,—the light of knowledge, too,—then he should know that Satva has greatly increased.
@@ -448,11 +443,6 @@ V. Knowledge : of sound, &c. By the particle too, happiness, &c., are implied. (
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-14.11 See Comment under 14.13
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

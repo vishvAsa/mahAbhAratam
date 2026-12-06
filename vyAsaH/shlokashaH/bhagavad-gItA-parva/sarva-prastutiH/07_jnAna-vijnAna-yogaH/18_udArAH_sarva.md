@@ -878,16 +878,6 @@ The wise man is again extolled:
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/18_udArAH_sarva.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥7.18॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥7.18॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Great are all these without exception ; but the wise man is indeed Myself (Atman only) ; this is My conclusion; for having devoted his mind (to Me) towards the supreme goal he is indeed come to Me.
@@ -929,11 +919,6 @@ A. "The wise of this description are rarely met with," says the following.
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-7.18 See Comment under 7.19
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

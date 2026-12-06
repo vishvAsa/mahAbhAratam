@@ -670,11 +670,6 @@ A. If it be said that it is not proper to deny the capacity for meditation of hi
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.66 See Comment under 2.68
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 नास्ति बुद्धिरयुक्तस्य नचायुक्तस्य भावना ।  

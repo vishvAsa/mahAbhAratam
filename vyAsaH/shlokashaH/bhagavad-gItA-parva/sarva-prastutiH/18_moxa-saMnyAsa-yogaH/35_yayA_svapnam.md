@@ -471,11 +471,6 @@ The stupid man holds sensual gratification in high esteem and never gives up las
 ॥18.35॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.35॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That by which one of corrupt understanding does not give up sleep, fear, grief, despondency and intoxication,—that Dhriti, O Partha, is of Tâmasa nature.

@@ -455,11 +455,6 @@ Ordained: Obligatory (nitya). It is not an action done by one impelled by love o
 ॥18.23॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.23॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The enjoined duty which is performed without attachment, without love or hatred, by one who does not desire to gain the fruit thereof, is called Satvika.
@@ -532,11 +527,6 @@ V. That duty is said to be enjoined which one according to Varna and Asrama has 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.23 See Comment under 18.25
 </details>
 </details>
 

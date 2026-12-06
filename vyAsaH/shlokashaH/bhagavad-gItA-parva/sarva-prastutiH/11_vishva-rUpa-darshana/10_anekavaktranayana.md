@@ -500,16 +500,6 @@ The form with many mouths and eyes, in which many marvels are seen, with many di
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/10_anekavaktranayana.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.10॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.10 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अनेकवक्त्रनयनमनेकाद्भुतदर्शनम् ।  
@@ -664,11 +654,6 @@ With many mouths and eyes, with many visions of marvel, with many divine ornamen
 <details><summary>रामसुखदासः - टीका</summary>
 
 ॥11.10॥***व्याख्या--*'अनेकवक्त्रनयनम्'--**विराट्रूपसे प्रकट हुए भगवान्के जितने मुख और नेत्र दीख रहे हैं, वे सब-के-सब दिव्य हैं। विराट्रूपमें जितने प्राणी दीख रहे हैं, उनके मुख, नेत्र, हाथ, पैर आदि सबकेसब अङ्ग विराट्रूप भगवान्के हैं। कारण कि भगवान् स्वयं ही विराट्रूपसे प्रकट हुए हैं।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥11.10॥ See commentary under 11.11
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

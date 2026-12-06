@@ -480,11 +480,6 @@ Thy former form: as the son of Vasudeva. Thousand-armed: referring to the Univer
 ॥11.46॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.46॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 "तेनैव रूपेण भव "इत्यर्जुनप्रर्थनावाक्ये विश्वरूपं विहाय पूर्वतनं गृहाणेत्युच्यत इत्यन्यथाप्रतीतिनिरासायाह ॥ तेनैवेति ॥ यदा रूपान्तरं प्रतीयते तदा विश्वरूपत्यग एव किं न स्यात्, किं तद्गोपनेनेत्यत आह ॥ पञ्चाननमिति । नरसिंहरूपेऽपि गोपितविश्वरूपत्वोक्तेर्न रूपन्तरप्रतीतौ विश्वरूपत्याग इति भावः ॥
@@ -533,16 +528,6 @@ A. To intensify devotion Sri Krishna states that it is not the lot of every body
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/46_kirITina~N_gadina.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.46॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.46 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 किरीटिनं गदिनं चक्रहस्त-  

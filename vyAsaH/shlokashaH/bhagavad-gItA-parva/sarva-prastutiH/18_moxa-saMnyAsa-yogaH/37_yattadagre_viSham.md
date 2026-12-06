@@ -648,11 +648,6 @@ Like poison at first: on its first occurrence it is attended with pain as it is 
 ॥18.37॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.37॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That which is at first like poison, but at the end like Amrita, which arises from the grace of Atman and from serenity of mind,—that happiness is declared to be Sâtvika.
@@ -694,11 +689,6 @@ V. At first like poison : for it involves labour and pain. Âtman : Vishnu, the 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.37 See Comment under 18.39
 </details>
 </details>
 

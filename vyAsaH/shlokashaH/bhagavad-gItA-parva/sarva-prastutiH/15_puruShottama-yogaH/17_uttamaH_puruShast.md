@@ -1024,11 +1024,6 @@ A. Sri Krishna makes clear that the Purushottama is Himself, giving a reason for
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-15.17 See Comment under 15.18
-</details>
 </details>
 
 </div>

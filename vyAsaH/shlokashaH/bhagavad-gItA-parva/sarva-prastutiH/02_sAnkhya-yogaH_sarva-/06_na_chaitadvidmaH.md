@@ -44,16 +44,6 @@ title = "06 न चैतद्विद्मः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/06_na_chaitadvidmaH.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-अग्रिमम् ईक्षताम्।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-अग्रिमम् ईक्षताम्।
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 2.6 - 2.8 If you say, 'After beginning the war, if we withdraw from the battle, the sons of Dhrtarastra will slay us all forcibly', be it so. I think that even to be killed by them, who do not know the difference between righteousness and unrighteousness, is better for us than gaining unrighteous victory by killing them. After saying so, Arjuna surrendered himself at the feet of the Lord, overcome with dejection, saying. 'Teach me, your disciple, who has taken refuge in you, what is good for me.'
@@ -76,16 +66,6 @@ Those same hosts of Dhṛitarāshtra, by killing whom we desire not to live, are
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-2.6 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-2.6 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
@@ -227,16 +207,6 @@ And we know not whichfootnote{Which of the two—living upon alms without slayin
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/06_na_chaitadvidmaH.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.6॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.6॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Nor do we know which is more probable, that we conquer them or that they conquer us; those very sons of Dhritarashtra stand before us, whom having slain we might not wish to live.
@@ -473,7 +443,7 @@ Nor know I which for us be the better, thatwe conquer them or they conquer us-th
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Nor know I which for us be the better, that weconquer them or they conquer us—these, whom having slain we should not care to live, even these arrayed against us, the sons of Dhṛîtarâṣhṭra.(6)
+Nor know I which for us be the better, that weconquer them or they conquer us—these, whom having slain we should not care to live, even these arrayed against us, the sons of Dhṛîtarâṣhṭra.(6)
 
 **न** not; **च** and; **एतत्** this; **विद्मः**(we) know; **कतरत्** which; **नः** for us; **गरीयः** more important; **यत्** that; **वा** or; **जयेम** (we) should conquer; **यदि** if; **वा** or; **नः** us; **जयेयुः** (they) should conquer; **यान्**whom; **एव** even; **हत्वा** having slain; **न** not; **जिजीविषामः** (we) wish to live ; **ते** those; **अवस्थिताः** (are) standing
 
@@ -481,7 +451,7 @@ Nor know I which for us be the better, that weconquer them or they conquer us—
 
 in face; **धार्तराष्ट्राः**
 
-sons of Dhṛîtarâṣhṭra.
+sons of Dhṛîtarâṣhṭra.
 </details>
 </details>
 

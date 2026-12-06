@@ -490,11 +490,6 @@ Then,
 ॥18.51॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.51॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Possessed of entirely pure mind (Buddhi), restraining the mind through fortitude, having eschewed Sabda and other objects of sense and cast off affection and disaffection.
@@ -524,11 +519,6 @@ Possessed of entirely pure mind (Buddhi), restraining the mind through fortitude
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.51 See Comment under 18.60
 </details>
 </details>
 

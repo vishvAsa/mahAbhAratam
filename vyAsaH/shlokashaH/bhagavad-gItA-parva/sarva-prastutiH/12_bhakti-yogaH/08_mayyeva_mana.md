@@ -563,11 +563,6 @@ Fix thy mind (manas)—thy purposes and thoughts—in Me, the Lord in the Univer
 ॥12.8॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥12.8॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 On Me alone fix thy mind, in Me let your reason abide; thereafter, no doubt, thou shalt live in Me alone.

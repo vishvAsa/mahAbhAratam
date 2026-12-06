@@ -396,11 +396,6 @@ Hear: Pay steady attention to. Practice: familiarity, frequency. The end: cessat
 ॥18.36॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.36॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 चात्राव्यभिचारित्वमस्खलितत्वमिति भावः । यया स्वप्नमित्युक्तमात्रं यया न मुञ्चति सा तामसीति प्रतीतिनिरासायाह ॥ स्वप्नमिति ॥ सर्वनिषिद्धं भगवद्द्वेषादि । भगवद्द्वेषादेः वृद्धानिषिद्धत्वेन तामसत्वात् तद्विषयधृतेरपि तामसत्वमिति भावः । वृद्धनिषिद्धत्वेऽपि कुतस्तामसत्वमित्यत आह ॥ तदिति ॥ ननु भगवद्द्वेषादेः कैश्चन वृद्धैर्विहितत्वात् कथं तन्निन्दितत्वमित्यत आह ॥ महात्मान इति ॥ ये भगवद्द्वेषादिविधायका न ते वृद्धाः, किन्तु भगवन्तं भजन्त एव । तथोक्तत्वादित्यर्थः ॥
@@ -437,11 +432,6 @@ V. The latter half of this verse may be taken as an adjectival clause to Sukha (
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.36 See Comment under 18.39
 </details>
 </details>
 

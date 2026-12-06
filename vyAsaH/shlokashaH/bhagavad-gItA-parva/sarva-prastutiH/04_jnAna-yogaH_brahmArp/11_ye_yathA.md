@@ -383,7 +383,7 @@ way as desired by them. This implies it is not according to my परत्व�
 अनुगृण्हामि in shankara bhashya but Bhashyakarar says दर्शयामि. The भजन of one who is the  
 Master with respect to a servant is nothing but सुलभदर्शनत्व.  
 
-The aspect of HE showing HIMSELF is most wonderful which shows HIS saulabhya. ⁥⁴‧ ⁲‧ ಆ ಾῦ ತಮರುಹಂದದು ಎವ⁳ῦರುವ⁳ಂ ಅವ⁳ῦರುವ⁳ಂ Ώಾ⁤ೕ ತಮರುಹಂದದು ಎ⁥῜ೕ ಮತುῗ ಅ⁥῜ೕ – ತಮ ಉಹಂದದು ಎವῦಣῖಂ ⁏ಂ⁂ತುῗ ಇ⁩ೖ ಾ⁂ರುಪ῜⁫ೕ ಅವῦಣῖಂ ಆೞಿ ಾ‡ ಆ… (ಮುದ‪ ⁀ರುವಂ´ಾ⁂ – 44) ⁏ಂ⁂ತುῗ ಇ⁩ೖ ಾ⁂ರುಪ῜⁫ೕ – ಮನῠ ಾ: ಾಮು ಾ⁏ῢΏಾ: etc.
+The aspect of HE showing HIMSELF is most wonderful which shows HIS saulabhya. ⁥⁴‧ ⁲‧ ಆ ಾῦ ತಮರುಹಂದದು ಎವ⁳ῦರುವ⁳ಂ ಅವ⁳ῦರುವ⁳ಂ Ώಾ⁤ೕ ತಮರುಹಂದದು ಎ⁥῜ೕ ಮತುῗ ಅ⁥῜ೕ – ತಮ ಉಹಂದದು ಎವῦಣῖಂ ⁏ಂ⁂ತುῗ ಇ⁩ೖ ಾ⁂ರುಪ῜⁫ೕ ಅವῦಣῖಂ ಆೞಿ ಾ‡ ಆ… (ಮುದ‪ ⁀ರುವಂ´ಾ⁂ – 44) ⁏ಂ⁂ತುῗ ಇ⁩ೖ ಾ⁂ರುಪ῜⁫ೕ – ಮನῠ ಾ: ಾಮು ಾ⁏ῢΏಾ: etc.
 
 किमत्र बहुना? सर्वे मनुष्या – The words सर्वे मनुष्या: includes everyone, men women etc.  
 मदनुवर्तनैकमनोरथा मम वर्त्म मत्स्वभावं सर्वं– The meaning of वर्त्म is not path or आचार or practices but स्  
@@ -957,11 +957,6 @@ A. But this is the difference between what the wise do and what Traividyas do.
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.11 See Comment under 4.12
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम् ।  
@@ -1299,9 +1294,9 @@ However men approach Me, even so do I wel-come them, for the path men take from 
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-However men approach Me, even so do I welcome them, for the path men take from every side is Mine, O Pârtha. (11)
+However men approach Me, even so do I welcome them, for the path men take from every side is Mine, O Pârtha. (11)
 
-**ये** who; **यथा** as; **माम्** to me; **प्रपद्यंते** approach; **तान्** them; **तथा** so; **एव** even; **भजामि** welcome; **अहं** I; **मम** my; **वर्त्म** path; **अनुवर्तंते** follow; **मनुष्याः** men; **पार्थ** O Pârtha; **सर्वशः** every-where.
+**ये** who; **यथा** as; **माम्** to me; **प्रपद्यंते** approach; **तान्** them; **तथा** so; **एव** even; **भजामि** welcome; **अहं** I; **मम** my; **वर्त्म** path; **अनुवर्तंते** follow; **मनुष्याः** men; **पार्थ** O Pârtha; **सर्वशः** every-where.
 </details>
 </details>
 

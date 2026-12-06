@@ -619,11 +619,6 @@ Of letters the letter 'A' am I, and dvandva of all compounds; I am, verily, the 
 ॥10.33॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥10.33॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Of letters I am the letter (अ) A; I am the Copulative of the classes of compounds; I Myself the undecaying Time; I am the supporter facing every direction;
@@ -660,11 +655,6 @@ Of letters I am the letter (अ) A; I am the Copulative of the classes of compou
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.33 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

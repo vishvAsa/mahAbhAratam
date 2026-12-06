@@ -300,11 +300,6 @@ That Buddhi is Rajasa by which he does not necessarily perceive as they are, wha
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.31 See Comment under 18.32
-</details>
 </details>
 
 </div>
@@ -432,7 +427,7 @@ That by which one understandeth away Right and Wrong[^334] and also what ought t
 
 That by which one understandeth awry Right and Wrong, and also what ought to be done and what ought not to be done, that Reason, O Pârtha, is passionate.(31)
 
-** यया** by which; **धर्मम्** right; **अधर्मम्** wrong; **च** and; **कार्यं** what should be done; **च** and; **अकार्यं** what should not be done; **एव** even; **च** and; **अयथावत्** incorrectly; **प्रजानाति** understands; **बुद्धिः** reason; **सा** that; **पार्थ** O Pârtha; **राजसी** râjasic.
+** यया** by which; **धर्मम्** right; **अधर्मम्** wrong; **च** and; **कार्यं** what should be done; **च** and; **अकार्यं** what should not be done; **एव** even; **च** and; **अयथावत्** incorrectly; **प्रजानाति** understands; **बुद्धिः** reason; **सा** that; **पार्थ** O Pârtha; **राजसी** râjasic.
 </details>
 </details>
 

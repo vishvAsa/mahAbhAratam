@@ -155,16 +155,6 @@ Than killing these noble-souled teachers, it is in this world by far nobler to s
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-2.5 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-2.5 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.5॥ No such translation is available. Translation starts from 2.10
@@ -327,16 +317,6 @@ Better indeed in this world to live even upon alms than to slay the teachers of 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/05_gurUnahatvA_hi.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.5॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.5॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Better to live by begging in this world than to slay the glorious elders, who are pursuing (great) purposes. On the other hand, if I slay the venerable elders, I should enjoy the pleasures besprinkled with their blood.
@@ -373,11 +353,6 @@ Note.—The word arthakāmān may also be translated thus: who are my wealth and
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-2.5 See Comment under 2.6
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

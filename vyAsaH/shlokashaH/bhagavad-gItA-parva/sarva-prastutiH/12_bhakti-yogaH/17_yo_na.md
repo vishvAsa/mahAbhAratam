@@ -497,11 +497,6 @@ He does not rejoice on attaining what is desirable. He does not fret on attainin
 ॥12.17॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥12.17॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who neither loves nor hates, nor grieves nor desires, who renounces both the auspicious and the inauspicious, and is full of devotion to Me, he is beloved of Me.
@@ -587,11 +582,6 @@ V. Neither Loves, &c.: the negative added to the present-tense gives the sense o
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-12.17 See Comment under 12.20
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

@@ -669,16 +669,6 @@ Those who realise Me in the Adhibhûta (physical region), in the Adhidaiva (the 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/30_sAdhibhUtAdhidaiv.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥7.30॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥7.30॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 भगवज्ज्ञानेन किं भवतीत्यत उच्यते-जरेति । तत्र भगवता तद्ब्रह्मेत्युक्तेऽपि न ब्रह्मणो भगवतः सकाशादन्यत्वं शङ्कनीयम् । तदाशङ्कापरिहारायैव साधिभूताधिदैवं ब्रह्मेति वक्तव्ये मामित्युक्तत्वादिति भावेनाह ॥ तदिति ॥ इत्युक्ते जातामिति शेषः ॥

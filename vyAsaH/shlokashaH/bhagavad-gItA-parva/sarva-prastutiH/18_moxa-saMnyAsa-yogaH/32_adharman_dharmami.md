@@ -408,11 +408,6 @@ It takes quite a perverted view of all things to be known.
 ॥18.32॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.32॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That Buddhi which, enveloped in Nescience, takes what is unrighteous to be righteous, and all things in the contrary light,—that Buddhi is Tâmasa, O Partha.
@@ -582,7 +577,7 @@ That which, enwrapped in darkness, thinketh wrong[^336] to be right §[^23] and 
 
 That which, enwrapped in darkness, thinketh Wrong to be Right, and seeth all things subverted, that Reason O Pârtha, is of darkness. (32)
 
-** अधर्मं** wrong; **धर्मं** right; **इति** thus; **या** which **मन्यते** thinks; **तमसा** with darkness; **वृत्ता** covered; **सर्वार्थान् = सर्वान्** **अर्थान्** all, things; **विपरीतान्** perverted **बुद्धिः** reason **सा** that; **पार्य** 0 Pârtha; **तामसी** tâmasic.
+** अधर्मं** wrong; **धर्मं** right; **इति** thus; **या** which **मन्यते** thinks; **तमसा** with darkness; **वृत्ता** covered; **सर्वार्थान् = सर्वान्** **अर्थान्** all, things; **विपरीतान्** perverted **बुद्धिः** reason **सा** that; **पार्य** 0 Pârtha; **तामसी** tâmasic.
 </details>
 </details>
 

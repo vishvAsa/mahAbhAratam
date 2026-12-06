@@ -363,7 +363,7 @@ Heavenly: Supernatural. By hundreds and thousands: innumerable. Colours: such as
 योपाधि-योगस्य मिथ्यात्वादप्राकृतानीत्यर्थः ।  
 त्वद्-रूपाणाम् अप्राकृतत्वे नाना-वर्णाकृतित्वं कुत इति तत्राह—नानेति ।  
 स्वज्ञ-दृष्ट्या निरुपाधिक-रूपस्य नाना-वर्णाद्य्-अभावे ऽपि स्वाज्ञ-दृष्ट्या सोपाधिक-रूपस्य विराड्भावेन विश्वरूपत्वात् नील-पीतादिनाना-वर्णाः,  
-तथा नाना-विध-चेतनाचेतनात्मक़ा आकृतयो येषां रूपाणां तानि  
+तथा नाना-विध-चेतनाचेतनात्मक़ा आकृतयो येषां रूपाणां तानि  
 नाना-वर्णाकृतीनि चेति नाना-वर्णाकृतित्वमुपपद्यत इत्य् अर्थः ।  
 तत्र यान्यप्राकृतानि रूपाणि मे सन्ति  
 तान्येकदेशेनानुक्रामति— पश्येत्यादिना ।
@@ -389,11 +389,6 @@ Heavenly: Supernatural. By hundreds and thousands: innumerable. Colours: such as
 <details><summary>मध्वः - मूलम्</summary>
 
 ॥11.5॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥11.5॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
 <details><summary>Subba Rau</summary>
@@ -422,16 +417,6 @@ The blessed Lord said: Behold, O Partha, My forms by hundreds and thousands, of 
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/05_shrI_bhagavAnuvAc.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.5॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.5 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 इत्थमभ्यर्थितः प्रसादाभिमुखो भगवानुवाच -

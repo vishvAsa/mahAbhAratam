@@ -628,11 +628,6 @@ He does not obtain moksha, which is the fruit of the renunciation of all actions
 ॥18.8॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.8॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That one should abandon Karma (duty or action), thinking it to be painful and from fear of bodily suffering (constitutes Râjasa-tyâga); having made Râjasa-tyâga, he shall not at all attain the benefit of Tyâga.
@@ -689,11 +684,6 @@ That one should abandon Karma (duty or action), thinking it to be painful and fr
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.8 See Comment under 18.11
 </details>
 </details>
 
@@ -822,7 +812,7 @@ He who relinquisheth an action from fear of physical suffering, saying "Painful,
 
 He who relinquisheth an action from fear of physical suffering, saying, “Painful,” thus performing a passionate relinquishment, obtaineth not the fruit of relin-quishment. (8)
 
-**दुःखं** pain; **इति** thus; **एव** even; **यत्** which; **कर्म** action; **कायक्लेशभयात् = कायस्य क्लेशस्य भयात्** of body, of pain, from fear; **त्यजेत्** may abandon **सः** he; **कृत्वा** having done; **राजसं** râjasic; **त्यागं** abandonment; **न** not; **एव** even **त्यागफलं = त्यागस्य फलं**of abandonment, the fruit; **लभते** may obtain.
+**दुःखं** pain; **इति** thus; **एव** even; **यत्** which; **कर्म** action; **कायक्लेशभयात् = कायस्य क्लेशस्य भयात्** of body, of pain, from fear; **त्यजेत्** may abandon **सः** he; **कृत्वा** having done; **राजसं** râjasic; **त्यागं** abandonment; **न** not; **एव** even **त्यागफलं = त्यागस्य फलं**of abandonment, the fruit; **लभते** may obtain.
 </details>
 </details>
 

@@ -644,11 +644,6 @@ It is wrong to say so; for, it has been declared here that even obligatory actio
 ॥18.6॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.6॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ज्योतिष्टोमादियज्ञः, हिरण्यादिदानानि, ऊर्ध्वरेतस्त्वादितपांस्येव विधीयन्ते, किन्तु द्रव्ययज्ञादियज्ञाः, विदायादिदानानि, सत्यवचनादितपांसि । तेषां च यत्यादीनामप्युचितत्वात् युक्तं सर्वेषां तद्विधिरिति भावः । ’नाग्निर्न यज्ञः’ इत्यादेः त्रिवर्णबाह्यानां न क्वापि यज्ञेऽधिकार इत्यत आह ॥ विष्ण्विति ॥ द्रव्यादियज्ञाभावेऽपि तेषां स्वाध्याययज्ञेऽधिकारोऽस्त्येव । न च वेदानधिकारेण तदभावः । विष्णुनामस्वाध्याययज्ञेऽधिकारसम्भवादिति भावः । तेषां किं तप इत्यत आह ॥ सत्येति ॥
@@ -692,11 +687,6 @@ A. Having explained that Tyâga does not mean omission, the Lord goes on to deta
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.6 See Comment under 18.11
 </details>
 </details>
 

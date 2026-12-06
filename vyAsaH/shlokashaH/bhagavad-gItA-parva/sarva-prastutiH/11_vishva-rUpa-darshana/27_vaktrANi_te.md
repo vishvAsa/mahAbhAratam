@@ -338,11 +338,6 @@ As to how they enter, he says:
 ॥11.27॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.27॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Hasten to enter into Thy mouths of tremendous teeth and of terrific appearance; some are seen, caught in the gaps between (Thy) teeth, their heads crushed to powder.
@@ -368,16 +363,6 @@ There were some whose death came in the same hour. Some were caught in the gaps 
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/27_vaktrANi_te.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.27॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.27 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. २५२) वक्त्राणि ते त्वरमाणा विशन्ति  
@@ -397,11 +382,6 @@ There were some whose death came in the same hour. Some were caught in the gaps 
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/27_vaktrANi_te.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥11.27॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥11.27॥ त्वरमाणा वेगवत्तराः दंष्ट्राकरालानि स्वतोऽपि भयानकानि वक्त्राणि विशन्ति प्रविशन्ति। प्रवेशानन्तरं दृष्टमाह। केचित् एके दशनान्तरेषु दन्तच्छिद्रेषु विलग्ना लम्बमानाः चूर्णितैः चूर्णीकृतैः उत्तमाङ्गैः सन्दृश्यन्ते।

@@ -661,11 +661,6 @@ Upto the end of the chapter the demoniacal nature is being presented as the alit
 ॥16.6॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥16.6॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Twofold is the creation or nature of beings, namely, Deva and Asura (divine. and demoniacal). The divine nature has been described in detail. Hear from Me, O Partha, of the demoniacal.
@@ -877,7 +872,7 @@ Twofold is the animal creation in this world, the divine and the demoniacal: the
 
 Twofold is the animal creation in this world, the divine and the demoniacal; the divine hath been described at length; hear from Me, O Pârtha, the demoniacal.(6)
 
-**द्वौ** two; **भूतसर्गौ = भूतानां सर्गौ** of beings, emanations; **लोके** in world; **अस्मिन्** (in) this; **दैवः** divine; **आसुरः** demoniacal; **एव** even; **च** and **दैवः** the divine; **विस्तरशः** in detail; **प्रोक्तः** said; **आसुरं** demoniacal; **पार्थ** O Pârtha; **मे** of me; **शृणु** hear.
+**द्वौ** two; **भूतसर्गौ = भूतानां सर्गौ** of beings, emanations; **लोके** in world; **अस्मिन्** (in) this; **दैवः** divine; **आसुरः** demoniacal; **एव** even; **च** and **दैवः** the divine; **विस्तरशः** in detail; **प्रोक्तः** said; **आसुरं** demoniacal; **पार्थ** O Pârtha; **मे** of me; **शृणु** hear.
 </details>
 </details>
 

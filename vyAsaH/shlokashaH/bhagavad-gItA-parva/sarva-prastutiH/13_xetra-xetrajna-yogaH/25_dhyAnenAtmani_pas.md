@@ -560,11 +560,6 @@ The force of 'some' is that some sages like Narada see Brahman both within and w
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-13.25 See Comment under 13.26
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 ध्यानेनात्मनि पश्यन्ति केचिदात्मानमात्मना ।  

@@ -458,11 +458,6 @@ A. The eternal (beginningless) bonds of Nescience existing, how does it become p
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.10 See Comment under 10.11
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम् ।  

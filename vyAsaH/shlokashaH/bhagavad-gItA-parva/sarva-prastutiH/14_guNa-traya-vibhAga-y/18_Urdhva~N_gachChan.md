@@ -97,11 +97,6 @@ Sri Krsna now teaches about the manner of those in whom the Sattva has gradually
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥14.18॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'Upward rise those fixed in Satva; in the middle stay those of Rajas; downward go those fixed in the low impulses of Tamas-quality.'
@@ -651,16 +646,6 @@ Those who follow the course of Sattva-guṇa will be born in the region of the D
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/18_Urdhva~N_gachChan.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥14.18॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥14.18॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Upwards go those who are in Satva; those in Rajas remain in the middle; those in ignorance, the effect of the lowest quality, the Tamasas, go down.
@@ -694,11 +679,6 @@ A. Having thus explained the force of the three Gunas Sri Krishna prevents the p
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-14.18 See Comment under 14.20
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

@@ -497,16 +497,6 @@ Whose passion, &c.: in whom all passion, including attachment and other causes o
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/27_prashAntamanasaM_.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥6.27॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥6.27॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Supreme bliss verily comes to this Yogi who is of perfectly tranquil mind, in whom Rajas is calmed, who firmly stands in Brahman and is free from all evil.
@@ -545,11 +535,6 @@ A. When it is said that blissfulness results to the Yogi two questions present t
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-6.27 See Comment under 6.27
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

@@ -39,11 +39,6 @@ title = "30 गाण्डीवं स्रंसते"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/30_gANDIvaM_sraMsate.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.30॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥ 1.30॥ अथाध्याय-शेषस्य सङ्कलितार्थम् आह -- **स त्व्** इति।  
@@ -128,21 +123,6 @@ The Gāṇḍīvafootnote{The name of Arjuna's bow.} slips from my hand, my skin
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.30 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.30 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.30॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.30॥ किं चाधैर्यम् अपि संवृत्तमित्याह **न चेति।** मोहो ऽपि महान् भवतीत्याह **भ्रमतीवेति।** विपरीत-निमित्त-प्रतीतेर् अपि मोहो भवतीत्याह **निमित्तानीति।** तानि विपरीतानि निमित्तानि यानि वामनेत्र-स्फुरणादीनि।
@@ -226,16 +206,6 @@ The Gâṇḍîva slips from my hand, and my skin is intensely burning. I am als
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/30_gANDIvaM_sraMsate.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.30॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.30॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 "And I am not able to stand and my mind is whirling, and I see evil omens, O Kesava,
@@ -427,9 +397,9 @@ Gândîva slips from my hand, and my skinburns all over, I am not able to stand,
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Gâṇḍîva slips from my hand, and my skin burns all over ; I am not able to stand, and my mind is whirling, (30)
+Gâṇḍîva slips from my hand, and my skin burns all over ; I am not able to stand, and my mind is whirling, (30)
 
-** गांडीवं** Gâṇḍîva; **स्रंसते** slips; **हस्तात्** from hand; **त्वक्** skin; and;**एव** also; **परिदह्यते** bums all over;**न** not; **च** and; **शक्नोमि** (I) am able; **अवस्थातुं** to stand; **भ्रमति** wanders; **इव** like; **च** and; **मे** my; **मनः** mind.
+** गांडीवं** Gâṇḍîva; **स्रंसते** slips; **हस्तात्** from hand; **त्वक्** skin; and;**एव** also; **परिदह्यते** bums all over;**न** not; **च** and; **शक्नोमि** (I) am able; **अवस्थातुं** to stand; **भ्रमति** wanders; **इव** like; **च** and; **मे** my; **मनः** mind.
 </details>
 </details>
 

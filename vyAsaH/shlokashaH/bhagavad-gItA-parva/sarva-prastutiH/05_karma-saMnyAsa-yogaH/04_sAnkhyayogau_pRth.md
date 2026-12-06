@@ -725,11 +725,6 @@ A. It might be supposed that either course is independently capable of leading o
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-5.4 See Comment under 5.5
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. ११८) सांख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः ।  
@@ -1123,9 +1118,9 @@ Children, not sages, speak of the Sâukhya[^115] and the Yoga[^116] as different
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Children, not Sages, speak of the Sâṅkhya and Yoga as different; he who is duly established in one obtaineth the fruits of both. (4)
+Children, not Sages, speak of the Sâṅkhya and Yoga as different; he who is duly established in one obtaineth the fruits of both. (4)
 
-**सांख्ययोगौ= सांख्यः च योगः च** Sâṅkhya, and, Yoga, and; **पृथक्** separate; **बालाः** children; **प्रवदंति** say; **न** not; **पंडिताः** the wise; **एकं** one; **अपि** even; **आस्थितः** established (in); **सम्यक्** together with; **उभयोः** of both; **विंदते** obtains; **फलं** the fruit,
+**सांख्ययोगौ= सांख्यः च योगः च** Sâṅkhya, and, Yoga, and; **पृथक्** separate; **बालाः** children; **प्रवदंति** say; **न** not; **पंडिताः** the wise; **एकं** one; **अपि** even; **आस्थितः** established (in); **सम्यक्** together with; **उभयोः** of both; **विंदते** obtains; **फलं** the fruit,
 </details>
 </details>
 

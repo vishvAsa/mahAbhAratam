@@ -414,11 +414,6 @@ In the end like poison: after indulgence, the (sensual) pleasure proves to be li
 ॥18.38॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.38॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That which from the contact of the senses with their objects is as nectar, but in the end (in its ultimate effect) is like poison, that pleasure is known to be Râjasa.
@@ -448,11 +443,6 @@ That which from the contact of the senses with their objects is as nectar, but i
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.38 See Comment under 18.39
 </details>
 </details>
 
@@ -588,7 +578,7 @@ That which from the union of the senses with their objects at first is as nectar
 
 That which from the union of the senses with their objects at first is as nectar, but in the end is like venom, that pleasure is accounted passionate. (38)
 
-** विषयोंद्रियसंयोगात् = विषयेभ्यः इंद्रियाणाम् संयोगात्** with the objects, of the senses, from union; **यत्** which; **तत्** that; **अग्रे** in the beginning;**अमृतोपमम्** like nectar; **परिणामे** in the end; **विषम्** poison; **इव** like;**तत्** that; **सुखं** pleasure;**राजसं** râjasic; **स्मृतम्** remembered.
+** विषयोंद्रियसंयोगात् = विषयेभ्यः इंद्रियाणाम् संयोगात्** with the objects, of the senses, from union; **यत्** which; **तत्** that; **अग्रे** in the beginning;**अमृतोपमम्** like nectar; **परिणामे** in the end; **विषम्** poison; **इव** like;**तत्** that; **सुखं** pleasure;**राजसं** râjasic; **स्मृतम्** remembered.
 </details>
 </details>
 

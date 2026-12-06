@@ -852,11 +852,6 @@ A. Sri Krishna concludes with a reason for being brief.
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.39 See Comment under 10.42
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यच्चापि सर्वभूतानां बीजं तदहमर्जुन ।  

@@ -456,16 +456,6 @@ Now, when you fight with Karṇa and others,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/36_avAchyavAdAMshcha.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.36॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.36॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Thine enemies will utter many a reproach unworthy to be spoken, slandering thy prowess and ability; than which what could possibly be greater misery?
@@ -492,11 +482,6 @@ A. With regard to the uncertainty of success or defeat which Arjuna has advanced
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-2.36 See Comment under 2.37
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

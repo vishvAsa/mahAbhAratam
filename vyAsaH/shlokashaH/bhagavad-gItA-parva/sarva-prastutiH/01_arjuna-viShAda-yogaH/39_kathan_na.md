@@ -28,16 +28,6 @@ title = "39 कथन् न"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/39_kathan_na.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.39॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥ 1.39॥ No commentary.
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
@@ -60,21 +50,6 @@ How should we ourselves, therefore, not know to avoid this sin (treachery &c.,) 
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.39 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.39 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.39॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -158,16 +133,6 @@ How should we ourselves, therefore, not know to avoid this sin (treachery &c.,) 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/39_kathan_na.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.39॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.39॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– यथा धार्तराष्ट्राः स्वजनवधे प्रवर्तन्ते तथा भवानपि प्रवर्तताम् । किमनेन विषादेनेत्यत उच्यते– यद्यपीति ॥ एते दुर्योधनादयः । कुलक्षयकृतं दोषं मित्रदोहे च पातकं राज्यलोभोपहतचेतस्त्वाद् यद्यपि न पश्यन्ति । तथाऽप्यस्माभिः कुलक्षये मित्रद्रोहे च पातकं प्रपश्यद्भिर् धर्मशास्त्रेण पापं निश्चितवद्भिः, अस्माद् उक्तलक्षणात् पापात्, निवर्तितुं कथं न ज्ञेयम्? तन्निवृत्तावेव बुद्धिः कार्येत्यर्थः ॥ ३८–३९ ॥
@@ -221,11 +186,6 @@ How should we ourselves, therefore, not know to avoid this sin (treachery &c.,) 
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/39_kathan_na.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.38 1.39॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.39॥ हे जनार्दन अविद्यानाशक त्वत्स्वरूपविद्भिः कुलक्षयकृतं दोषं प्रपश्यद्भिरस्माभिर्लोभानुपहतचित्तैरस्मात्पापान्निवर्तितुं कथं न ज्ञेयम् ज्ञेयमेवेत्यर्थः।

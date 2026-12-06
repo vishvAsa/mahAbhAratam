@@ -523,11 +523,6 @@ A. The use of the present tense in the above statement might still leave a doubt
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.23 See Comment under 2.25
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः ।  

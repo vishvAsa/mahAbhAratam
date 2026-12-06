@@ -28,11 +28,6 @@ title = "12 तस्य सञ्जनयन्हर्षम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/12_tasya_sanjanayanh.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-१९-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 1.12 इति दुर्योधनस्य जनयितव्य-हर्षत्वेन पूर्वं विषादः स्वरसतया प्रतीयते।  
@@ -120,21 +115,6 @@ Then, the most valiant Bhiishma, the eldest in the Kuru dynasty, the Pithaamaha 
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.12 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.12 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.12॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -236,7 +216,7 @@ His mighty grandsire, (Bhîshma), the oldest of the Kauravas, in order to cheer 
 
 गर्जनं कृत्वा ऽउपमाने कर्मणि चऽ (पा. सू.) इति णमुल् । उच्चैस्तारस्वरेण शङ्खं दध्मौ वादयाञ्चक्रे । हर्षं संजनयन् इत्यनेन इतः पूर्वं दुर्योधनो हर्षहीन आसीदिति गम्यते । प्रतापवानिति विशेषणेन भीष्मे दुर्योधनस्य हर्षजनने सामर्थ्यं सिंहनादेन च सूचितम्, दूरादेव अरिनिवहं प्रति भयजननलक्षणस्य प्रतापस्य तस्मिन् सत्त्वात् । कुरुवृद्धपितामहपदाभ्यां तस्यैव शङ्खवादनं समुचितमिति सूचितम्, कुरु शब्देन योगशक्त्या पाण्डवानामपि ग्राह्यत्वेऽपि योगरूढ्या धार्तराष्ट्राणामेव ग्राह्यत्वात् ऽकुरवः पाण्डवानु किम्ऽ (महा० भीष्म० ४४।१) इत्यत्र यथा ।  
 अवतरणम्-तदनन्तरं दुर्योधनसेनायाम् अन्यैरपि शङ्खादयो वादिता इत्याह-तत इति ।  
-व्याख्या-ततः भीष्मकृतशङ्खवादनात्परमनन्तरम्, सहसैव झटित्येव शङ्खाश्च भेर्यश्च (नगाड़े) पणवानकगोमुखाः पणवाश्च (ढोल) आनकाश्च (मृदङ्गानि) गोमुखाश्च (रणसिंहे) द्वन्द्वसमासः। अभ्यहन्यन्त वादिताः सैनिकै युद्धोत्सवरूपेणेतिशेषः । स अभिहतशङ्खादिजन्यः शब्दो ध्वनिः, तुमुलोऽतीव महान् अभवत् जातः । एतदन्तेन मामकाः किमकुर्वंतेति धृतराष्ट्रप्रश्नः समाहितः ।  
+व्याख्या-ततः भीष्मकृतशङ्खवादनात्परमनन्तरम्, सहसैव झटित्येव शङ्खाश्च भेर्यश्च (नगाड़े) पणवानकगोमुखाः पणवाश्च (ढोल) आनकाश्च (मृदङ्गानि) गोमुखाश्च (रणसिंहे) द्वन्द्वसमासः। अभ्यहन्यन्त वादिताः सैनिकै युद्धोत्सवरूपेणेतिशेषः । स अभिहतशङ्खादिजन्यः शब्दो ध्वनिः, तुमुलोऽतीव महान् अभवत् जातः । एतदन्तेन मामकाः किमकुर्वंतेति धृतराष्ट्रप्रश्नः समाहितः ।  
 अवतरणम्-अथ पाण्डवाः किमकुर्वंतेति प्रश्नस्योत्तरं करिष्यन् सञ्जय आह-तत इति ।  
 व्याख्या-ततः परकीय सैनिककृतशङ्खादिवादनानन्तरम्, श्वेतैः शुक्लैरहैंयैरश्वैर्युक्ते महति विशाले स्यन्दने रथे स्थितौ । खाण्डववनदाहावसरे प्रीतेन अग्निदेवेन अर्जुनाय दत्तः श्वेताश्वयुक्तो महान् रथस्तत्र स्थितावित्यर्थः । माधवः श्रीकृष्णः पाण्डवोऽर्जुनः । अग्रे धनञ्जयपदेन विवरणात् । दिव्यौ दिवि स्वर्गे भवौ जातौ शङ्खौ कम्बु प्रदध्मतुः प्रकर्षेण वादितवन्तौ । (तत्र) हृषीकेशः हृषीकाणाम् इन्द्रियाणाम् ईशः प्रवर्तकः सर्वान्तर्यामी परमात्मा श्रीकृष्णः ।
 </details>
@@ -264,16 +244,6 @@ His mighty grandsire, (Bhîshma), the oldest of the Kauravas, in order to cheer 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/12_tasya_sanjanayanh.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.12॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.12॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 In order to cheer him, the aged Kuru, the grandsire (Bhishma) the glorious, made a lion's roar and blew his conch.
@@ -302,16 +272,6 @@ In order to cheer him, the aged Kuru, the grandsire (Bhishma) the glorious, made
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/12_tasya_sanjanayanh.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.12॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 सिंहनादं विनद्योच्चैः शंखं दध्मौ प्रतापवान् ।  

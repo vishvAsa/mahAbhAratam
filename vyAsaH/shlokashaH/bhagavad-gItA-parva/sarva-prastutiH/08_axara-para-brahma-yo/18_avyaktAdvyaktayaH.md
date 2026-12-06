@@ -497,11 +497,6 @@ A. To make us perceive that the glories of the Lord are boundless, the stream of
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-8.18 See Comment under 8.19
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अव्यक्ताद् व्यक्तयः सर्वाः प्रभवन्त्यहरागमे ।  

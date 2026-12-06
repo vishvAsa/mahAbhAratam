@@ -821,11 +821,6 @@ Wherefore?—
 ॥11.24॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.24॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Thee, touching heaven, blazing, of many hues, with open mouth, and shining vast-orbed eyes, having seen Thee, agitated in mind, I do not find my strength or peace, O Vishnu.
@@ -859,11 +854,6 @@ V. Sama: Sukha, happy state of mind, peace. (24.)
 ॥11.24॥ No commentary.,
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-11.24 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 नभःस्पृशं दीप्तमनेकवर्णं  
@@ -878,11 +868,6 @@ V. Sama: Sukha, happy state of mind, peace. (24.)
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/24_nabhaHspRshan.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥11.24॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥11.24॥ किञ्च केवलस्वाधिष्ठितदेहाध्यासेन जीवस्यैव न भयं; किन्तु त्वदंशस्यान्तरात्मनोऽपि भयं समुत्पन्नमित्याह -- नभस्स्पृशमिति। नभ आकाशं स्पृशति तदाकाशव्यापि ज्ञातुमशक्यम्। दीप्तं प्रज्वलत्तेजोराशिं ध्यानैकयोग्यम्। अनेकवर्णम् अनेके शुक्ललोहितादयो वर्णा यस्य तं निश्चययोग्यम्। व्यात्ताननं व्यात्तानि प्रसारितानि आननानि यस्य तं प्रार्थनायोग्यम्; दीप्तविशालनेत्रंदीप्तानि ज्वलद्रूपाणि विशालानि नेत्राणि यस्य तं दर्शनायोग्यम्। एतादृशं त्वां दृष्ट्वा प्रव्यथितः अतरात्मा यस्य तादृशो हि निश्चयेन धृतिं धैर्यं शमं च शान्तिं; न विन्दामि न प्राप्नोमीत्यर्थः। स्वरक्षणार्थं विष्णो इति सम्बोधनम्।

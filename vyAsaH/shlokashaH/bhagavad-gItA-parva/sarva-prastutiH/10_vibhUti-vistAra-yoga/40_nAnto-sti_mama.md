@@ -307,16 +307,6 @@ It is indeed not possible for anybody to describe or know the exact extent of th
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/40_nAnto-sti_mama.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.40॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥10.40॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 वासादीनां सजातीयैकदेशतः एव श्रैष्ठ्यं कुत इत्यत आह ॥ देवेष्विति ॥ देवादिषु ब्रह्मादीनामेव श्रेष्ठात्वाद् वासवादीनां सजातीयैकदेशत एव श्रैष्ठ्यमित्यर्थः । यदुक्तं वेदेषु ऋग्वेदस्याधिक्यात्साम्नः सजातीयैकदेशत एव श्रेष्ठत्वमिति तदयुक्तम् । क्वचित्सामवेदस्य ऋग्वेदादप्याधिक्यस्योक्तत्वादित्यत आह ॥ क्वचिदिति ॥ यत्र सामवेदस्य ऋग्वेदादाधिक्यमुच्यते तत्र सामवेदाभिमानिदेवताया एव ऋग्वेदाभिमानिदेवताधिक्यविवक्षयैवोच्यते, न तु वेदस्वरूपविवक्षया । अतो न विरोध इति भावः । भवेदेतद्यदि सामवेदाभिमानिदेवताभ्यो ऋग्वेदाभिमानिदेवता अन्या भवेत्तदेव कुत इत्यत आह ॥ ऋच इति ॥ ननु सामवेदाभिमानिनां प्राणशिवादीनां ऋग्वेदाभिमानिलक्ष्म्यादिभ्यः श्रैष्ठ्याभावात् कथं सामवेदस्य ऋग्वेदादाधिक्योक्तिरभिमानिदेवतापेक्षयाऽप्युपपद्यत इत्यत आह ॥ तत्रापीति ॥ अभिमानिष्वपि यथासम्भवमाधिक्यं ग्राह्यमित्यर्थः । यदा सामवेदस्य ऋग्वेदाधिक्यमुच्यते तदा सामवेदाभिमानिनः प्राणस्य विवक्षायाम् ऋग्वेदाभिमानिसरस्वत्याद्याधिक्यं ग्राह्यम् । यदा शिवस्य विवक्षा तदोमाद्याधिक्यं ग्राह्यमित्याद्युक्तं भवति ॥
@@ -357,11 +347,6 @@ A. The infinite glory is stated in general terms as follows:
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.40 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

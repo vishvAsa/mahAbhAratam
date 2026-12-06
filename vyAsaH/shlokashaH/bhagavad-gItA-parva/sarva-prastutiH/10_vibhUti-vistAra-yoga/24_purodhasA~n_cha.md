@@ -353,11 +353,6 @@ Brihaspati is the chief of priests, because he is the household priest of Indra.
 ॥10.24॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥10.24॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 O Partha, know Me to be Brihaspati the foremost of Purohitás (priests); of generals I am Skanda; of reservoirs of water I am the Ocean;
@@ -387,11 +382,6 @@ O Partha, know Me to be Brihaspati the foremost of Purohitás (priests); of gene
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.24 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

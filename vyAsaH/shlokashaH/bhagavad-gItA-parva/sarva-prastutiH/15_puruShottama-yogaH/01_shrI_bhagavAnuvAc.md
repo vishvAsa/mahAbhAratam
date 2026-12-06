@@ -1749,11 +1749,6 @@ The Low (Adhas): the things inferior in rank to the aforesaid three, viz., the f
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-15.1 See Comment under 15.2
-</details>
 </details>
 
 </div>

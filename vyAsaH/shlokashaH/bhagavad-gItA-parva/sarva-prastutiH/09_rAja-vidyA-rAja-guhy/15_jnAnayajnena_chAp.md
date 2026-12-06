@@ -819,11 +819,6 @@ A. To impart the promised Vignana the object of it is introduced in the followin
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/15_jnAnayajnena_chAp.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥9.15॥ No commentary.
-</details>
-
 <details><summary>शङ्करनारायणः</summary>
 
 9.13-15 Mahatmanah etc., upto Visvato-mukham. Divine nature i.e., of goodness. Offering sacrifices : i.e., by means of sacrifices with the external materials. But others worship Me with knowledge-sacrifice only. Hence through knowledge some \[worship Me\] as One, while others \[worship Me\] as Many through the action-Yoga. However all conceive Me alone, as their highest goal. But, action certainly abounds in the idea of duality, because it is coextensive with hosts of different causes (karakas). So how can it lead to the Absolute state ; It is answered \[as\] :

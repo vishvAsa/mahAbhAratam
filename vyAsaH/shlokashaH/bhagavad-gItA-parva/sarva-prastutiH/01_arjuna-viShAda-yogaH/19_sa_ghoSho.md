@@ -774,21 +774,6 @@ That blaring sound of the Sankha-s reverberating through the earth and the sky, 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.19 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.19 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.19॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.19॥ तैस्तै राजभिः शङ्खानापूरयद्भिरापादितो महान् घोषस्तुमुलो ऽतिभैर् अवो न भश् चान्तरिक्षं पृथिवीं च भुवनं लोक-त्रयं सर्वम् एव विशेषेणानुक्रमेण नादयन्नाद-युक्तं कुर्वन् धार्तराष्ट्राणां दुर्योधनादीनां हृदयान्य् अन्तःकरणानि व्यदारयद्-विदारितवान्।  
@@ -870,16 +855,6 @@ That tumultuous sound rent the hearts of (the people) of Dhritarâshtra's party,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/19_sa_ghoSho.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.19॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.19॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That tumultuous uproar rent the hearts of the sons of Dhritarashtra, resounding through earth and sky.
@@ -908,16 +883,6 @@ That tumultuous uproar rent the hearts of the sons of Dhritarashtra, resounding 
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/19_sa_ghoSho.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.19॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. १३) नभश्च पृथिवीं चैव तुमुलो व्यनुनादयत् ।  
@@ -1124,9 +1089,9 @@ That tumultuous uproar rent the hearts of thesons of Dhritarâshtra, filling the
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-That tumultuous uproar rent the hearts of the sons of Dhṛîtarâṣhṭra, filling the earth and sky with sound. (19)
+That tumultuous uproar rent the hearts of the sons of Dhṛîtarâṣhṭra, filling the earth and sky with sound. (19)
 
-**सः** that ; **घोषः** uproar; **धार्तराष्ट्राणां= धृतराष्ट्रस्य पुत्राणां** of Dhṛîtarâṣhṭra, of the sons; **हृदयानि** the hearts; **व्यदारयत्** rent ; **नभः** sky ; **च** and ; **पृथिवीम्** earth; **च** and ; **एव** also ; **तुमुलः** tumultuous ; **व्यनुनादयन्** filling with sound.
+**सः** that ; **घोषः** uproar; **धार्तराष्ट्राणां= धृतराष्ट्रस्य पुत्राणां** of Dhṛîtarâṣhṭra, of the sons; **हृदयानि** the hearts; **व्यदारयत्** rent ; **नभः** sky ; **च** and ; **पृथिवीम्** earth; **च** and ; **एव** also ; **तुमुलः** tumultuous ; **व्यनुनादयन्** filling with sound.
 </details>
 </details>
 

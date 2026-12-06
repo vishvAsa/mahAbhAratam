@@ -329,12 +329,6 @@ unfavourable and towards some one may be indifferent – all these with respect 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-6.24 See Commentary under 6.25
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥6.24॥
@@ -566,11 +560,6 @@ Having completely abandoned all the enjoyments that have their origin in sankalp
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-6.24 See Comment under 6.25
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -808,11 +797,6 @@ Abandoning without reserve all desires born of the imagination, by the mind curb
 
 ॥6.24॥***व्याख्या--***\[जो स्थिति कर्मफलका त्याग करनेवाले कर्मयोगीकी होती है (6। 1 9), वही स्थिति सगुणसाकार भगवान्का ध्यान करनेवालेकी (6। 14
 15) तथा अपने स्वरूपका ध्यान करनेवाले ध्यानयोगीकी भी होती है (6। 18 23)। अब निर्गुण-निराकारका ध्यान करनेवालेकी भी वही स्थिति होती है--यह बतानेके लिये भगवान् आगेका प्रकरण कहते हैं। \]
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥6.24॥ No commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

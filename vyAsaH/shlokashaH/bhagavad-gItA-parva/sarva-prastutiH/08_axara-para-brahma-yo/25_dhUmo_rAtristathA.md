@@ -364,11 +364,6 @@ Smoke, night-time, and the dark fortnight, the six months of the southern solsti
 ॥8.25॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥8.25॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Smoke, night time, and the dark fortnight; the six months, the Southern path ; on this (road) (going forth) the yogi having reached the Jyotis of the Moon returneth.
@@ -598,11 +593,11 @@ Smoke, night-time, the dark fortnight also, the six months of the southern path\
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Smoke, night-time, the dark fortnight also, the six months of the southern path—then the Yogî, obtaining the moonlight[^22], returneth. (25)
+Smoke, night-time, the dark fortnight also, the six months of the southern path—then the Yogî, obtaining the moonlight[^22], returneth. (25)
 
 [^22]: "The lunar, or astral, body. Until this is slain the soul returns to birth."
 
-**धूमः** smoke; **रात्रिः** night; **तथा** so; **कृष्णः** dark (fortnight); **षण्मासा** six months; **दक्षिणायनम्** the southern going (of the sun); **तत्र** there; **चांद्रमसं = चंद्रमसः इदं** of the moon, this; **ज्योतिः** light; **योगी** the yogî; **प्राप्य** having obtained; **निवर्तते** returns.
+**धूमः** smoke; **रात्रिः** night; **तथा** so; **कृष्णः** dark (fortnight); **षण्मासा** six months; **दक्षिणायनम्** the southern going (of the sun); **तत्र** there; **चांद्रमसं = चंद्रमसः इदं** of the moon, this; **ज्योतिः** light; **योगी** the yogî; **प्राप्य** having obtained; **निवर्तते** returns.
 </details>
 </details>
 

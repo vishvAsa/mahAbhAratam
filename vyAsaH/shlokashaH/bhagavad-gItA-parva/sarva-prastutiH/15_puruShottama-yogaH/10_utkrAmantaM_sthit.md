@@ -652,11 +652,6 @@ A. How is it that perception does not arise in spite of the efforts made ?
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-15.10 See Comment under 15.11
-</details>
 </details>
 
 </div>

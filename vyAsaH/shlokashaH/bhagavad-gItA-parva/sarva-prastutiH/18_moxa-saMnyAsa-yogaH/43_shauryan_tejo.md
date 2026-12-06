@@ -315,11 +315,6 @@ Fortitude: that by which upheld one is not subject to depression under any circu
 ॥18.43॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.43॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Dauntlessness, majesty, courage, skill (dexterity), and also not fleeing from battle, generosity, the quality of a ruler (the ruling character), form the Kshatriya's duty born of his own nature.
@@ -367,11 +362,6 @@ V. Generosity: the tendency to give away what he possesses to the worthy. The ru
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.43 See Comment under 18.60
 </details>
 </details>
 

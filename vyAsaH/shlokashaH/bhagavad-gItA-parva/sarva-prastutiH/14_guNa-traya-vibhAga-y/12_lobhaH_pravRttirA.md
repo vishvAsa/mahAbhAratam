@@ -498,11 +498,6 @@ Greed: a desire to appropriate the property of another. Activity: action in gene
 ॥14.12॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥14.12॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Greed or the desire not to spend, useless activity, performance of Kamya Karma, absence of peacefulness, eagerness to gain more, these grow when Rajas is increased, O the best of Bharatas.
@@ -537,11 +532,6 @@ Greed or the desire not to spend, useless activity, performance of Kamya Karma, 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-14.12 See Comment under 14.13
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

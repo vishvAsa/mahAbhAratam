@@ -34,16 +34,6 @@ title = "38 यद्यप्येते न"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/38_yadyapyete_na.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.38॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥1.38॥ No commentary.
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
@@ -66,21 +56,6 @@ Hearts overrun with greed, it is thus they fail to perceive the danger entailed 
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.38 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.38 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.38॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -179,16 +154,6 @@ Though these, whose intelligence is stricken by greed, perceive no evil in the e
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/38_yadyapyete_na.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.38॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.38॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
 
 कुत एवं बुद्ध्या ते न निवृत्ता इत्यत आह। यद्यपीति। एते दुर्योधनादयः राज्यलोभेनोपहतचेतसः नष्टधर्मज्ञानाः दोषं पातकं न च पश्यन्ति। यद्यपि॥ 38 ॥
@@ -222,11 +187,6 @@ Though these, whose intelligence is stricken by greed, perceive no evil in the e
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/38_yadyapyete_na.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.38 1.39॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.38॥ ननु ये स्वजनत्वादिवधदोषमविचार्य प्रवृत्तास्ते निवृत्तमपि त्वां हनिष्यन्त्यतस्त्वमप्यविचार्यैवैतान्मारयेत्याशङ्क्याह यद्यप्येत इति द्वाभ्याम्। लोभेन उपहतं विभ्रंशितं चेतो मनो येषां ते एते धार्त्तराष्ट्राः कुलक्षयकृतं कुलक्षयकरणं दोषं यद्यपि न पश्यन्ति मित्रद्रोहे च यत्पातकं तन्न पश्यन्ति तथापि पातकं तु भविष्यत्येवेत्यर्थः।
@@ -399,11 +359,6 @@ Although these, with intelligence overpowered by greed, see no guilt in the dest
 होनेवाली पापको भी अच्छी तरहसे जानते हैं। अगर वे मित्र हमें दुःख दें, तो वह दुःख हमारे लिये अनिष्टकारक नहीं है। कारण कि दुःखसे तो हमारे पूर्वपापोंका ही नाश होगा, हमारी शुद्धि ही होगी। परन्तु हमारे मनमें अगर द्रोह--वैरभाव होगा, तो वह मरनेके बाद भी हमारे साथ रहेगा और जन्म-जन्मान्तर-तक हमें पाप करनेमें प्रेरित करता रहेगा, जिससे हमारा पतन-ही-पतन होगा। ऐसे अनर्थ करनेवाले और मित्रोंके साथ द्रोह पैदा करनेवाले इस युद्धरूपी पापसे बचनेका विचार क्यों नहीं करना चाहिये; अर्थात् विचार करके हमें इस पापसे जरूर ही बचना चाहिये। यहाँ अर्जुनकी दृष्टि दुर्योधन आदिके लोभकी तरफ तो जा रही है, पर वे खुद कौटुम्बिक स्नेह-(मोह-) में आबद्ध होकर बोल रहे हैं--इस तरफ उनकी दृष्टि नहीं जा रही है। इस कारण वे अपने कर्तव्यको नहीं समझ रहे हैं। यह नियम है कि मनुष्यकी दृष्टि जबतक दूसरोंके दोषकी तरफ रहती है, तबतक उसको अपना दोष नहीं दीखता ,उलटे एक अभिमान होता है कि इनमें तो यह दोष है, पर हमारेमें यह दोष नहीं है। ऐसी अवस्थामें वह यह सोच ही नहीं सकता कि अगर इनमें कोई दोष है तो हमारेमें भी कोई दूसरा दोष हो सकता है। दूसरा दोष यदि न भी हो तो भी दूसरोंका दोष देखना-- यह दोष तो है ही। दूसरोंका दोष देखना एवं अपनेमें अच्छाईका अभिमान करना--ये दोनों दोष साथमें ही रहते हैं। अर्जुनको भी दुर्योधन आदिमें दोष दीख रहे हैं और अपनेमें अच्छाईका अभिमान हो रहा है (अच्छाईके अभिमानकी छायामें मात्र दोष रहते हैं), इसलिये उनको अपनेमें मोहरूपी दोष नहीं दीख रहा है।  
   
 ***सम्बन्ध--***कुलका क्षय करनेसे होनेवाले जिन दोषोंको हम जानते हैं, वे दोष कौन-से हैं; उन दोषोंकी परम्परा आगेके पाँच श्लोकोंमें बताते हैं।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥1.38॥ No commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

@@ -594,12 +594,6 @@ auspicious form of the Lord is an accessory or उपकरण.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-6.11 See Commentary under 6.12
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥6.11॥ योगाभ्यास करनेवालेके लिये योगके साधनरूप आसन आहार और विहार आदिका नियम बतलाना उचित है एवं योगको प्राप्त हुए पुरुषका लक्षण और उसका फल आदि भी कहना चाहिये। इसलिये अब ( यह प्रकरण ) आरम्भ किया जाता है। उसमें पहले आसनका ही वर्णन करते हैं शुद्ध स्थानमें अर्थात् जो स्वभावसे अथवा झाड़नेबुहारने आदि संस्कारोंसे साफ किया हुआ पवित्र और एकान्त स्थान हो उसमें अपने आसनको जो न अति ऊँचा हो और न अति नीचा हो और जिसपर क्रमसे वस्त्र मृगचर्म और कुशा बिछाये गये हों अविचलभावसे स्थापन करके।
@@ -775,11 +769,6 @@ V. In some……spot ; this means any place which can promote the serenity of th
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-6.11 See Comment under 6.15
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

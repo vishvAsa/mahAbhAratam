@@ -28,11 +28,6 @@ title = "20 अथ व्यवस्थितान्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/20_atha_vyavasthitAn.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-२५-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.20॥ **अथ व्यवस्थितान्** इत्यादेः **कुरून्** \[1।25\] इत्य् अन्तस्यार्थम् आह -- **अथेत्यादिना** **इति चावोचद्** इत्य् अन्तेन।  
@@ -102,21 +97,6 @@ Then, Arjuna, with Hanumaan on his flag (banner on Arjuna’s chariot), looking 
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.20 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.20 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.20॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -232,16 +212,6 @@ Then seeing the people of Dhritarâshtra's party regularly marshalled, while the
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/20_atha_vyavasthitAn.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.20॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.20॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Then having seen the sons of Dhritarashtra standing in battle order, the throwing of missiles, having almost commenced, Arjuna the son of Pandu whose emblem is an ape took up his bow.
@@ -263,16 +233,6 @@ Then having seen the sons of Dhritarashtra standing in battle order, the throwin
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/20_atha_vyavasthitAn.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.20॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्रवृत्ते शस्त्रसंपाते धनुरुद्यम्य पाण्डवः ।  
@@ -445,9 +405,9 @@ Then, beholding the sons of Dhritarâshtrastanding arrayed, and flight of missil
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Then, beholding the sons of Dhṛîtarâṣhṭra standing arrayed, and the flight of missiles about to begin, he whose crest is an ape, the son of Pâṇḍu, took up his bow, (20)
+Then, beholding the sons of Dhṛîtarâṣhṭra standing arrayed, and the flight of missiles about to begin, he whose crest is an ape, the son of Pâṇḍu, took up his bow, (20)
 
-**अथ** now ; **व्यवस्थितान्** standing (in order); **दृष्ट्वा** having seen ; **धार्तराष्ट्रान्** the sons of Dhṛîtarâṣhṭra ; **कपिध्वजः = कपिः ध्वजे यस्य सः** an ape, in flag, whose, he; **प्रवृत्ते** in (the state of) having begun ; **शस्त्रसंपाते = शस्त्राणाम् संपाते** of weapons, in the falling; **धनुः** bow ; **उद्यम्य** having taken up; **पांडवः** the son of Pâṇḍu.
+**अथ** now ; **व्यवस्थितान्** standing (in order); **दृष्ट्वा** having seen ; **धार्तराष्ट्रान्** the sons of Dhṛîtarâṣhṭra ; **कपिध्वजः = कपिः ध्वजे यस्य सः** an ape, in flag, whose, he; **प्रवृत्ते** in (the state of) having begun ; **शस्त्रसंपाते = शस्त्राणाम् संपाते** of weapons, in the falling; **धनुः** bow ; **उद्यम्य** having taken up; **पांडवः** the son of Pâṇḍu.
 </details>
 </details>
 

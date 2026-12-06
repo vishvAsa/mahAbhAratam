@@ -415,16 +415,6 @@ Greedy: thirsting for another's property, not giving away one's own property to 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/27_rAgI.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.27॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥18.27॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 गुणभेदतः कर्तुस्त्रैविध्मुच्यते- ’मुक्त ’ इति । तत्र कर्ता चेदनहंवादीति कथमित्यत आह ॥ सर्वस्येति ॥ कर्ताऽप्यहमेव कर्तेति सात्त्विको न वदति । तेन स्वकर्तृत्वादेः सर्वस्य भगवदधीनतया निश्चितत्वादित्यर्थः ॥
@@ -464,11 +454,6 @@ Passionately seeking the reward for his work, niggardly, troublesome, wanting in
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.27 See Comment under 18.28
 </details>
 </details>
 
@@ -603,7 +588,7 @@ Impassioned, desiring to obtain the fruit of actions, greedy, harmful, impure, m
 
 Impassioned, desiring to obtain the fruit of actions, greedy, harmful, impure, moved by joy and sorrow, such an actor is pronounced passionate. (27)
 
-** रागी** passionate; **कर्मफलप्रेप्सुः = कर्मणः फलस्य प्रेप्सुः** of action, of the fruit, desirous; **लुब्धः** greedy**; हिंसात्मकः = हिंसा आत्मानि यस्य सः** cruelty, in self, whose, he; **अशुचिः** impure; **हर्षशोकान्वितः = हर्षेण च शोकेन च अन्वितः** with joy, and, with sorrow, and, followed, **कर्ता** actor; **राजसः** râjasic; **परिकीर्तितः** is named.
+** रागी** passionate; **कर्मफलप्रेप्सुः = कर्मणः फलस्य प्रेप्सुः** of action, of the fruit, desirous; **लुब्धः** greedy**; हिंसात्मकः = हिंसा आत्मानि यस्य सः** cruelty, in self, whose, he; **अशुचिः** impure; **हर्षशोकान्वितः = हर्षेण च शोकेन च अन्वितः** with joy, and, with sorrow, and, followed, **कर्ता** actor; **राजसः** râjasic; **परिकीर्तितः** is named.
 </details>
 </details>
 

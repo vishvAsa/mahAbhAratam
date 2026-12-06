@@ -32,11 +32,6 @@ title = "24 एवमुक्तो हृषीकेशो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/24_evamukto_hRShIkes.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-२५-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 Sanjaya said: “O DhRutharaashtra! Thus requested by Arjuna (GudaakeSa – who controlled his sleep and lethargy), Bhagavaan Sri-Krishna (HRushiikeSa) brought Arjuna’s Divine Chariot and positioned it between the two armies of Paandava-s and Kaurava-s.
@@ -80,21 +75,6 @@ Sanjaya said: “O DhRutharaashtra! Thus requested by Arjuna (GudaakeSa – who 
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.24 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.24 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.24॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -204,16 +184,6 @@ O descendant of Bharata, Hrishîkesa (Krishna) thus addressed by Gudâkesa (Arju
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/24_evamukto_hRShIkes.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.24॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.24॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Sanjaya said:—Thus spoken to by Gudakesa (one that has overcome sleep), O Bharata, Hrishikesa drove the best of chariots to the middle of the two armies;
@@ -235,16 +205,6 @@ Sanjaya said:—Thus spoken to by Gudakesa (one that has overcome sleep), O Bhar
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/24_evamukto_hRShIkes.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.24॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 संजय उवाच
@@ -497,9 +457,9 @@ Thus addressed by Gudâkesha[^18],Hrishîkesha,O Bhârata, having stayed that be
 
 Sanjaya said:
 
-Thus addressed by Guḍâkesha[^5],Hṛiṣhîkesha, O Bhârata, having stayed that best of chariots in the midst, between the two armies, (24)
+Thus addressed by Guḍâkesha[^5],Hṛiṣhîkesha, O Bhârata, having stayed that best of chariots in the midst, between the two armies, (24)
 
-**एवम्** thus ; **उक्तः** addressed; **हृषीकेशः** Hṛiṣhîkesha**; गुडाकेशेन = गुड़ाकायाः** **ईशेन** of sleep, by the lord; **भारत** O Bhârata; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle ; **स्थापयित्वा** having stayed; **रथोत्तमम्** = **रथानां उत्तमम्** of chariots, the best.
+**एवम्** thus ; **उक्तः** addressed; **हृषीकेशः** Hṛiṣhîkesha**; गुडाकेशेन = गुड़ाकायाः** **ईशेन** of sleep, by the lord; **भारत** O Bhârata; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle ; **स्थापयित्वा** having stayed; **रथोत्तमम्** = **रथानां उत्तमम्** of chariots, the best.
 </details>
 </details>
 
@@ -524,11 +484,6 @@ Thus addressed by Guḍâkesha[^5],Hṛiṣhîkesha, O Bhârata, having stayed t
   
 अर्जुनने कहा था कि 'इनको मैं देख लूँ'**'निरीक्षे'**(1। 22) **'अवेक्षे'** (1। 23); अतः यहाँ भगवान्को **'पश्य'** (तू देख ले)--ऐसा कहनेकी जरूरत ही नहीं थी। भगवान्को तो केवल रथ खड़ा कर देना चाहिये था। परन्तु  
 भगवान्ने रथ खड़ा करके अर्जुनके मोहको जाग्रत् करनेके लिये ही **'कुरुन् पश्य'** (इन कुरुवंशियोंको देख)--ऐसा कहा है।**
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥1.24॥ No commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

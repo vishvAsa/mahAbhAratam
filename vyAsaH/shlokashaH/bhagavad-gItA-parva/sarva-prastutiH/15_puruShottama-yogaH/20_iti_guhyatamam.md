@@ -884,16 +884,6 @@ Since you have heard from Me this truth about the Supreme Being, you are a happy
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/20_iti_guhyatamam.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥15.20॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥15.20॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 उपजीव्यतया विश्वनरसम्बन्धो वैश्वानर इत्यर्थः । क्षरणं विनाशः । क्षर विनाशसन्ततदानयोरिति धातोः । अत्रात्मपदप्रयोगेण ’द्वाविमौ पुरुषौ’ इति पुरुषशब्दः चेतनार्थ इत्युक्तं भवति । ततश्च न श्रियः पुरुषत्वविरोधः ॥
@@ -1161,9 +1151,9 @@ Thus by Me this most secret teaching hath been told O sinless one. This known, h
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Thus by Me this most secret teaching hath been told, O sinless one. This known, he hath become illuminated, and hath finished his work, O Bhârata. (20)
+Thus by Me this most secret teaching hath been told, O sinless one. This known, he hath become illuminated, and hath finished his work, O Bhârata. (20)
 
-**इति** thus; **गुह्यतमं** most secret; **शास्त्रम्** teaching; **इदं** this; **उक्तं** spoken; **मया** by me; **अनघ** O sinless one; **एतत्** this; **बुध्वा** having known; **बुद्धिमान्** wise; **स्यात्** may become; **कृतकृत्यः = कृतं कृत्यं येन सः** work, done, by whom, he; **भारत** O Bhârata,
+**इति** thus; **गुह्यतमं** most secret; **शास्त्रम्** teaching; **इदं** this; **उक्तं** spoken; **मया** by me; **अनघ** O sinless one; **एतत्** this; **बुध्वा** having known; **बुद्धिमान्** wise; **स्यात्** may become; **कृतकृत्यः = कृतं कृत्यं येन सः** work, done, by whom, he; **भारत** O Bhârata,
 
 **
 </details>

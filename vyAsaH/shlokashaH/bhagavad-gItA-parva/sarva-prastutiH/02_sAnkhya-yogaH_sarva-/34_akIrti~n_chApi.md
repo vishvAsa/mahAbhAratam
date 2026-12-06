@@ -500,16 +500,6 @@ Moreover,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/34_akIrti~n_chApi.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.34॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.34॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Besides, all beings (men) will recount they everlasting dishonour; and to one who is highly esteemed, dishonour exceedeth death.
@@ -543,11 +533,6 @@ A. Arjuna expects other people to think that he retires from the battlefield on 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-2.34 See Comment under 2.37
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

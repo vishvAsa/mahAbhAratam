@@ -28,11 +28,6 @@ title = "42 सङ्करो नरकायैव"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/42_sankaro_narakAyai.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.42॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.42॥ **प्रदुष्यन्ति** इति कायिक-दोषोक्तिः।
@@ -64,21 +59,6 @@ The intermingling is verily damnation to both the caste-demolishers and the cast
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.42 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.42 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.42॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -184,16 +164,6 @@ Confusion of castes leads the family of these destroyers of families also to hel
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/42_sankaro_narakAyai.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.42॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.42॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– स एव दोष उच्यते– कुलक्षय इति ॥ सनातनाः– परम्परागताः । उत– प्रत्युत । अभिभवति– व्याप्नोति । ततश्च अधर्मातिशयवशात् कृष्ण । प्रदुष्यन्ति दूषिता भवन्ति कुलस्त्रियः ॥ ४०–४२ ॥
@@ -238,11 +208,6 @@ Confusion of castes leads the family of these destroyers of families also to hel
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/42_sankaro_narakAyai.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.40 1.42॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.42॥ सङ्कराच्च नरक एव स्यादित्याह सङ्कर इति। सङ्करः कुलस्य नरकायैव भवति। एवकारेण पापभोगानन्तरं नरकोद्धरणाद्यभावो ज्ञापितः। कुलघ्नामेषां पितरश्च पतन्ति स्वधर्मोपार्जिताजादिलोकेम्यः। हीति युक्तश्चायमर्थः। यतो लुप्तपिण्डोदकक्रियाः लुप्ताः पिण्डोदकः क्रिया येषाम्।

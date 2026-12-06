@@ -234,11 +234,11 @@ form of vivid perception of Bhagavan is caused by karma of yore. This is nothing
 
 Page 26 of 77 [[P27]] Alwars have expressed this in so many pashurams – Periyalwar says – ‘ennuLLe pItahavADaipiRAn piramaguruvAhi vandu…’
 
-‘ಎನುΊ⁭ῥ ⁅ೕದಹ ಾ⁝ೖ⁅῜ ಾ῿ಾ ⁅ರಮಗುರು ಾ⁒ ವಂದು ⁥⁴ೕ⁂ಲῈಮಲವ‪ ⁤ಂಜಂ ಪ⁳ಹುಂದು ಎ‡ ⁯⁄Ί⁀ῗಡ⁋‪ ಾದಂ ಇಲ‷῍⁤ೖ ⁮ೖΏಾῗ ಪಂಡನುῢ ಪಟῒಣಂ ΅ಾ⁥῜ೕ’.
+‘ಎನುΊ⁭ῥ ⁅ೕದಹ ಾ⁝ೖ⁅῜ ಾ῿ಾ ⁅ರಮಗುರು ಾ⁒ ವಂದು ⁥⁴ೕ⁂ಲῈಮಲವ‪ ⁤ಂಜಂ ಪ⁳ಹುಂದು ಎ‡ ⁯⁄Ί⁀ῗಡ⁋‪ ಾದಂ ಇಲ‷῍⁤ೖ ⁮ೖΏಾῗ ಪಂಡನುῢ ಪಟῒಣಂ ΅ಾ⁥῜ೕ’.
 
 Tirumangai Alwar says – ‘vandAy en manam puhundAy manni ninRAy nandAda kuZhum shuDare’
 
-⁀ರುಮಂ⁕ೖ ಆ ಾῦ – ‘ವ῿ಾῙ‧ ಎ‡ ಮನಂ ಪ⁳ಹುಂ´ಾ‧ ಮ⁄Ί ⁄῿ಾῢ‧ ನಂ´ಾದ ಕುಜ◌಼◌ು◌ಂ ಶುಡ⁫ೕ’.
+⁀ರುಮಂ⁕ೖ ಆ ಾῦ – ‘ವ῿ಾῙ‧ ಎ‡ ಮನಂ ಪ⁳ಹುಂ´ಾ‧ ಮ⁄Ί ⁄῿ಾῢ‧ ನಂ´ಾದ ಕುಜ◌಼◌ು◌ಂ ಶುಡ⁫ೕ’.
 
 Sri ShankaraBhashya is also very nice here – He says ज्ञानदीपेन विवेकप्रत्ययरूपेण  
 भक्तिप्रसादस्नेहाभिषिक्तेन मद्भावना-अभिनिवेशवातोरितेन ब्रह्मचर्यादि साधनसंस्कारवत् प्रज्ञावर्तिना  
@@ -495,16 +495,6 @@ Out of mere compassion: out of mercy, anxious as to how they may attain bliss. I
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/11_teShAmevAnukampAr.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.11॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥10.11॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Only out of mercy, I standing in their heart, destroy the darkness of Nescience by the refulgent light of wisdom.

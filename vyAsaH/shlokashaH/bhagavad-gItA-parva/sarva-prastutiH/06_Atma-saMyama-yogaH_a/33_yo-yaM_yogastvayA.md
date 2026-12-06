@@ -360,11 +360,6 @@ In raising this doubt, Arjuna further urges that the stability of Yoga cannot be
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.33 See Comment under 6.34
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ सम्प्रति अननुभूतत्वादस्य सर्वसाम्यप्रतिपत्तिफलस्य  
@@ -633,7 +628,7 @@ This yoga which Thou hast declared to be by equanimity, O Madhusûdana, I see no
 
 Arjuna said:
 
-This yoga which Thou hast declared to be by equanimity, O Madhusûdana, I see not a stable foundation for it, owing to restlessness;(33)
+This yoga which Thou hast declared to be by equanimity, O Madhusûdana, I see not a stable foundation for it, owing to restlessness;(33)
 
 **यः** which; **अयं** this; **योगः** yoga; **त्वया** by thee; **प्रोक्तः** declared; **साम्येन** by equality; **मधुसूदन** O slayer of Madhu; **एतस्य** of this; **अहं** **I**; **न** not; **पश्यामि** see; **चंचलत्वात्** from restlessness; **स्थितिं** stability; **स्थिराम्** firm.
 </details>

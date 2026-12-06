@@ -28,11 +28,6 @@ title = "11 अयनेषु च"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/11_ayaneShu_cha.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-१९-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.11॥ एवं सुयोधन-विजय-बुभुत्सया कृतस्य प्रश्नस्य  
@@ -160,21 +155,6 @@ Do all of ye (then), each, posted to his division, in the army, forsooth fortify
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.11 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.11 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.11॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.11॥ स्वकीय-बलस्य भीष्माधिष्ठितत्वेन बलिष्ठत्वम् उक्त्वा भीष्म-शेषत्वेन तद् अनुगुणत्वं द्रोणादीनां प्रार्थयते **अयनेष्व् इति।** कर्तव्य-विशेषद्योती चशब्दः।  
@@ -295,16 +275,6 @@ Do all of ye (then), each, posted to his division, in the army, forsooth fortify
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/11_ayaneShu_cha.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.11॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.11॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 "Therefore, all ye standing in your respective divisions (places) in the different ranks should chiefly guard Bhishma."
@@ -523,11 +493,11 @@ Therefore in the rank and file let all, standingfirmly in their respective divis
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Therefore in the rank and file let all, standing firmly in their respective divisions, guard Bhîṣhma, even all ye Generals.” (11)
+Therefore in the rank and file let all, standing firmly in their respective divisions, guard Bhîṣhma, even all ye Generals.” (11)
 
-**अयनेषु** in the lines of troops; **च** and; **सर्वेषु** ( in ) all; **यथाभागम्** according to division ; **अवस्थिताः** standing ; **भीष्मम्** Bhîṣhma; **एव** even ; **अभिरक्षन्तु** guard; **भवंतः** your honours; **सर्वे**all ; **एव** even ; **हि** indeed (particle to complete metre).
+**अयनेषु** in the lines of troops; **च** and; **सर्वेषु** ( in ) all; **यथाभागम्** according to division ; **अवस्थिताः** standing ; **भीष्मम्** Bhîṣhma; **एव** even ; **अभिरक्षन्तु** guard; **भवंतः** your honours; **सर्वे**all ; **एव** even ; **हि** indeed (particle to complete metre).
 
-1 The commentators differ in their interpretation of this verse; Ânandagiri takes it to mean just the reverse of Shridhara Svâmí “aparyâptam” being taken by the one as “insufficient,” by the other as “unlimited.”
+1 The commentators differ in their interpretation of this verse; Ânandagiri takes it to mean just the reverse of Shridhara Svâmí “aparyâptam” being taken by the one as “insufficient,” by the other as “unlimited.”
 </details>
 </details>
 

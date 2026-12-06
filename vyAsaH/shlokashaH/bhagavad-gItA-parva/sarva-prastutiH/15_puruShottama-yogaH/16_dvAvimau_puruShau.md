@@ -492,7 +492,7 @@ and including all the beings which are associated with matter an with matter and
 इति  
 इति एकत्वनिर्देशः  
 एकत्वनिर्देशः  
-एकत्वनिर्देशः – फ़्फ़्फ़्फ़्They are being addressed in singular as  
+एकत्वनिर्देशः – फ़्फ़्फ़्फ़्They are being addressed in singular as  
 
 They are being addressed in singular as Purusha because Purusha because they are all associated with one limiting adjunct of the form of association with they are all associated with one limiting adjunct of the form of association with matter.
 
@@ -594,7 +594,7 @@ It is not that only one person was liberated prior to now from beginningless tim
 
 10)
 
-10) – फ़्फ़्फ़्फ़्It was earlier as, ‘Many have attained  
+10) – फ़्फ़्फ़्फ़्It was earlier as, ‘Many have attained  
 
 It was earlier as, ‘Many have attained similarity with ME in nature having got purified by the penance of knowledge of my incarnations’,
 
@@ -1013,11 +1013,6 @@ V. Kshara: perishable in respect of body. That which..... unchanging: the intell
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-15.16 See Comment under 15.18
 </details>
 </details>
 

@@ -887,11 +887,6 @@ A. Bhakti is extolled in the following.
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-9.29 See Comment under 9.31
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः ।  

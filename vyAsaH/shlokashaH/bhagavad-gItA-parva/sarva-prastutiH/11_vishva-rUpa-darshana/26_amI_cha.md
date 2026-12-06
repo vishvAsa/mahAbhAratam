@@ -786,11 +786,6 @@ How do they enter into Thy mouth? — Arjuna says:
 ॥11.26॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.26॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And these sons of Dhritarashtra, all with the multitudes of princes of earth, Bhishma, Drona and this Karna also along with the foremost warriors on our side too
@@ -854,16 +849,6 @@ And these sons of Dhritarashtra, all with the multitudes of princes of earth, Bh
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/26_amI_cha.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.26॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.26 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अमी सर्वे धृतराष्ट्रस्य पुत्राः  
@@ -878,11 +863,6 @@ And these sons of Dhritarashtra, all with the multitudes of princes of earth, Bh
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/26_amI_cha.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥11.26॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥11.26॥ एवं भगवत्स्वरूपस्थं जगद्दृष्ट्वा विज्ञाप्ययच्चान्यद्द्रष्टुमिच्छसि \[11।7\] इति भगवतोक्तं तदर्थं बाह्यस्थः स्वपरसैन्यस्वरूपज्ञानदर्शनेच्छया दृष्ट्वा विज्ञापयति -- अमी चेति पञ्चभिः। च पुनः। बाह्यस्थाः अमी परिदृश्यमानाः धृतराष्ट्रस्य पुत्रा आलोचनरहिताः सर्वे अवनिपालसङ्घैः जयद्रथादिसमूहैः सह; भीष्मो योद्धा च; द्रोणः शास्त्रविशारदः; सूतपुत्रः कर्णः अस्मदीयैरपि योधमुख्यैः घृष्टद्युम्नादिभिः सह।

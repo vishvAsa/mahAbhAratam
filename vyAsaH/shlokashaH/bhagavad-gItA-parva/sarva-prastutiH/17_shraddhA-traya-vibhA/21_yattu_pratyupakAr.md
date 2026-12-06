@@ -248,11 +248,6 @@ With a view, &c : hoping that he (the donee) will in time return the service, or
 ॥17.21॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥17.21॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 But what is given out of ill-gotten wealth with the hope of getting a return, or for some other reward,—that gift is known to be Râjasa.
@@ -288,11 +283,6 @@ But what is given out of ill-gotten wealth with the hope of getting a return, or
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.21 See Comment under 17.22
-</details>
 </details>
 
 </div>
@@ -300,11 +290,6 @@ But what is given out of ill-gotten wealth with the hope of getting a return, or
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥17.21॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥17.21॥ यत्त्विति। तुशब्देन तादृग्दानस्यानुचितत्वं ज्ञाप्यते। यत्तु प्रत्युपकारार्थं महाराजकृपापात्रब्राह्मणाय अग्रे स्वोपकारकादित्वोद्देशेन दानं वा पुनः फलधर्मादिचतुष्टयमुद्दिश्य परिक्लिष्टं चित्तक्लेशयुक्तं फलोपकारासन्देहेन दीयते तत् दानं राजसमुदाहृतं; कथितमित्यर्थः।
@@ -431,7 +416,7 @@ That given with a view to receiving in return, or looking for fruit again, or gr
 
 That given with a view to receiving in return, or looking for fruit again, or grudgingly, that alms is accounted of passion. (21)
 
-**यत्** which; **तु** indeed; **प्रत्युपकारार्थे = प्रत्युपकारस्य अर्थं** of return-benefit, for the sake; **फलं** fruit; **उद्दिश्य** having looked for; **वा** or; **पुनः** again; **दीयते** is given; **च** and; **परिक्लिष्टं** painful (grudgingly); **तत्** that; **दानं** gift; **राजसं** râjasic; **स्मृतम्** is remenabered.
+**यत्** which; **तु** indeed; **प्रत्युपकारार्थे = प्रत्युपकारस्य अर्थं** of return-benefit, for the sake; **फलं** fruit; **उद्दिश्य** having looked for; **वा** or; **पुनः** again; **दीयते** is given; **च** and; **परिक्लिष्टं** painful (grudgingly); **तत्** that; **दानं** gift; **राजसं** râjasic; **स्मृतम्** is remenabered.
 </details>
 </details>
 

@@ -362,16 +362,6 @@ And what harm is there in that?—The Lord says:
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/23_yadi_hyaham.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥3.23॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥3.23॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 For, if I should not continue ever unwearied to work, all men, O Partha, would follow my path.
@@ -513,11 +503,6 @@ A. What harm is there? The Lord replies.
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-3.23 See Comment under 3.25
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -805,9 +790,9 @@ For if I mingled not ever in action unwearied, men all around would follow My pa
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-For if I mingled not ever in action, unwearied, men all around would follow My path, O son of Pṛithâ. (23)
+For if I mingled not ever in action, unwearied, men all around would follow My path, O son of Pṛithâ. (23)
 
-**यदि** if; **हि** indeed; **अहं** I; न not; **वर्तेयं** should exist; **जातु** (always); **कर्मणि** in action; **अतंद्रितः** unwearied; **मम** my; **वर्त्म** path; **अनुवर्तंते** follow; **मनुष्याः** men; **पार्थ** O Pârtha; **सर्वशः** everywhere.
+**यदि** if; **हि** indeed; **अहं** I; न not; **वर्तेयं** should exist; **जातु** (always); **कर्मणि** in action; **अतंद्रितः** unwearied; **मम** my; **वर्त्म** path; **अनुवर्तंते** follow; **मनुष्याः** men; **पार्थ** O Pârtha; **सर्वशः** everywhere.
 </details>
 </details>
 

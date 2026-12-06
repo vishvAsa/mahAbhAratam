@@ -131,21 +131,6 @@ Thus ends the First Chapter named Arjuna-vishaadha Yoga, in the Upanishath Bhaga
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.47 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.47 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.47॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>धनपतिः</summary>
 
 ॥1.47॥ एतद्वॄत्तान्तं संजयो धृतराष्ट्रं प्रत्यावेदितवानित्याह **संजय इति।** एवम् उक्त्वा उक्तेन प्रकारेण श्री-कृष्णं प्रति विज्ञापनं कृत्वा पूर्वं शूराणाम् अवलोकनायोत्थितोऽर्जुनः परया कृपयाविष्टः।  
@@ -189,7 +174,6 @@ Thus ends the First Chapter named Arjuna-vishaadha Yoga, in the Upanishath Bhaga
 
 ॥इति श्रीबेल्लङ्कोण्डोपनामकरामक-विकृते  
 श्री-भगवद्-गीता-भाष्यार्क-प्रकाशे प्रथमो ऽध्यायः॥१॥
-
 
 [^१_२७]: श्री-भगवद्-गीतासु इति पाठमवलम्ब्य  
 व्याचष्टे— श्री-भगवता इत्यादि।  
@@ -311,16 +295,6 @@ Having said thus, Arjuna, sorrow-stricken in mind, cast aside his bow and arrows
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/47_evamuktvA-rjunaH.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.47॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.47॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Sanjaya said:—“Having thus spoken on the battlefield Arjuna sank down on the seat of the chariot, casting away his bow and arrow, his mind perplexed with grief.”
@@ -351,11 +325,6 @@ Thus ends the first Adhyaya of the Upanishads of the Bhagavad-Gita entitled the 
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/47_evamuktvA-rjunaH.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.47॥ No commentary.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 संजय उवाच

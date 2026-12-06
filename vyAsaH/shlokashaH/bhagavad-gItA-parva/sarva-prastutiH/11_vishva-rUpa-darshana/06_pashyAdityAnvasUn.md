@@ -442,11 +442,6 @@ Not this alone:
 ॥11.6॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.6॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Behold the Adityas, the Vasus, the two Asvins and the Maruts; behold, O Bharata, many marvels never seen ere this.
@@ -473,16 +468,6 @@ Behold the Adityas, the Vasus, the two Asvins and the Maruts; behold, O Bharata,
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/06_pashyAdityAnvasUn.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.6॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.6 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 पश्यादित्यान् वसून् रुद्रानश्विनौ मरुतस्तथा ।  

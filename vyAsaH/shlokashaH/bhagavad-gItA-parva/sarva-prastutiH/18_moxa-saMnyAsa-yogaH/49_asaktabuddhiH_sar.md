@@ -499,11 +499,6 @@ A. Explaining the step leading to the aforesaid Siddhi Sri Krishna points out th
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.49 See Comment under 18.60
-</details>
 </details>
 
 </div>

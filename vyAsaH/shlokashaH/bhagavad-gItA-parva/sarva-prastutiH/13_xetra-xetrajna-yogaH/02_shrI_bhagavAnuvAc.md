@@ -910,11 +910,6 @@ A. Since Jiva also seems to know something of Kshetra, is he also to be taken by
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-13.2 See Comment under 13.3
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. २७७) श्रीभगवानुवाच -

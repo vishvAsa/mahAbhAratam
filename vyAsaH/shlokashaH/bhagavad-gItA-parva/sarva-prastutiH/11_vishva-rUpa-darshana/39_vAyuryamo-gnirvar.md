@@ -155,7 +155,7 @@ It is said in ॠग्वेद as इन्द्रं मित्रं व
 
 Page 62 of 89
 
-[[P63]] तद्ब्रह्म तदाप: स प्रजापति:. य़ास्काचार्य says in निरुक्त - एक एव आत्मा बहुधा स्तूयते तस्य अङ्गप्रत्यङ्गानि इतराणि  
+[[P63]] तद्ब्रह्म तदाप: स प्रजापति:. य़ास्काचार्य says in निरुक्त - एक एव आत्मा बहुधा स्तूयते तस्य अङ्गप्रत्यङ्गानि इतराणि  
 भवन्ति. All words praise the one and only self and others are all like the limbs of that supreme  
 paramatman. Accordingly the सामानाधिकरण्य is told as वायुर्यमोऽग्नि: here and explained as due to  
 शरीरात्मभाव. That is indicated in the अवतारिका here as अत: त्वमेव.  
@@ -681,11 +681,6 @@ V. In this verse Vayu and other terms predicate of the Lord the attributes which
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 ॥11.39॥ नमो नम इति। नमोनम इत्यनेन पौनःपुन्यं भक्त्यतिशयाविष्कारकम्। यदेव भगवता अतिक्रान्ताध्यायैरभ्यधायि स्वस्वरूपम्; तदेव अर्जुनः प्रत्यक्षोपलम्भविषयापन्नं स्तोत्रद्वारेण प्रकटयति इति तद्व्याख्यानं केवलं पौनरुक्त्यप्रसङ्गायेति विरम्यते।
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.39 See comment under 11.40.
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

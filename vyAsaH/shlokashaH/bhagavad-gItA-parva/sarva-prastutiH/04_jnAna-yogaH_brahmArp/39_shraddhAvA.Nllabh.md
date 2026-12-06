@@ -699,11 +699,6 @@ A. If knowledge and the means of knowledge are absent, naturally wrong notions w
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.39 See Comment under 4.40
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यस्मात् ज्ञानेन तुल्यं पावकमन्यत् वस्तु जगति न सम्भवति तत् च अस्य  

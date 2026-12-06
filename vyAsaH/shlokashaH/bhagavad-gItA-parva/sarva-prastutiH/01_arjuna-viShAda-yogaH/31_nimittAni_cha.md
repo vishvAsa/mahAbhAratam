@@ -28,16 +28,6 @@ title = "31 निमित्तानि च"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/31_nimittAni_cha.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-॥1.31॥ अन्तिमश्लोकव्याख्या दृश्या।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥1.31॥ No commentary.
-</details>
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
@@ -60,21 +50,6 @@ Keṣava!footnote{The 23rd and 654th name of God. The etymology is given thus in
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.31 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.31 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.31॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -206,16 +181,6 @@ And, O Kesava, I see omens foreboding evil. Nor do I see any good from killing m
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/31_nimittAni_cha.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.31॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.31॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 "Nor do I see anything good in slaying my kinsmen in battle; Krishna, I wish not for victory, nor kingdom nor pleasures; what is kingdom to us, O Govinda, what enjoyments or even life? Those for whose sake kingdom is desired as well as (pleasures and their means—all those stand here in battle abandoning life and riches, the preceptors, fathers (uncles), sons, as well as grandfathers, mother's brothers, fathers-in-law, grandsons brothers-in-law and (other) kith and kin; I do not wish to slay these, O Madhusudana, though they (would) kill (me), and though it be for the kingship of the three worlds; how then for earth? In slaying the sons of Dhritarashtra, what pleasure can be ours, O Janardana?
@@ -266,11 +231,6 @@ And, O Kesava, I see omens foreboding evil. Nor do I see any good from killing m
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/31_nimittAni_cha.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥1.31 1.33॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.31॥ तदेवाह न चेति। स्वजनमाहवे सङ्ग्रामे हत्वा अनु पश्चात् श्रेयो न पश्यामि। श्रेयो भगवत्कृपात्मिकां भक्तिमित्यर्थः। अत **एवं भगवतोक्तम्.** तस्मान्मद्भक्तियुक्तस्य योगिनो वै मदात्मनः। न **ज्ञानं.**  न च वैराग्यं प्रायः श्रेयो भवेदिह भाग.11।20।31 इति।
@@ -476,11 +436,6 @@ And I see adverse omens, O Keshava¹. Nor do I foresee any advantagefrom slaying
   
   
 ***सम्बन्ध--***जिसमें न तो शुभ शकुन दीखते हैं और न श्रेय ही दीखता है, ऐसी अनिष्टकारक विजयको प्राप्त करनेकी अनिच्छा अर्जुन आगेके श्लोकमें प्रकट करते हैं।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥1.31॥ No commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

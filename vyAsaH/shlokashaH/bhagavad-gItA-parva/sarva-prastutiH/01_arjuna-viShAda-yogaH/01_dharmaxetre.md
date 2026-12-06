@@ -1007,21 +1007,6 @@ DhRutharaashtra said: “O Sanjaya ! My sons (one hundred of them, headed by Dhu
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.1 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.1 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.1॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.1॥ एवं गीताशास्त्रस्य साध्य-साधन-भूत-निष्ठा-द्वय-विषयस्य परापराभिधेय-प्रयोजनवतो व्याख्येयत्वं प्रतिपाद्य व्याख्यातु-कामः शास्त्रं तद् एक-देशस्य प्रथमाध्यायस्य द्वितीयाध्यायैक-देश-सहितस्य तात्पर्यम् आह **अत्र चेति।** गीताशास्त्रे प्रथमाध्याये प्रथमश्लोके कथा-संबन्ध-प्रदर्शन-परे स्थिते सतीति यावत्।  
@@ -1232,16 +1217,6 @@ What did Pându's sons and mine do when they assembled together on the sacred pl
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/01_dharmaxetre.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.1॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.1॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 न्यायदीपिका- इन्दिरावदनाम्भोजराजहमसाय विष्णवे । अमन्दानन्दसन्दोहसुन्दराकृतये नमः ॥

@@ -418,11 +418,6 @@ V. Fallen from both: (1) losing both Swarga and Moksha; (2) losing the great end
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.38 See Comment under 6.39
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 कच्चिन्नोभयविभ्रंशाच्छिन्नाभ्रमिव नश्यति ।  

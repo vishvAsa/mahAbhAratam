@@ -985,11 +985,6 @@ A. Let him possess conclusive and accurate knowledge; still why should such a ma
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-9.30 See Comment under 9.31
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अपि चेत् सुदुराचारो भजते मामनन्यभाक् ।  

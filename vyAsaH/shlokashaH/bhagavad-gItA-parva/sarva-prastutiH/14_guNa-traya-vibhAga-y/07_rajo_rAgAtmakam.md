@@ -759,11 +759,6 @@ V. Trishna: the desire or hope in the form 'May I possess this,' 'May this be mi
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-14.7 See Comment under 14.8
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 रजो रागात्मकं विद्धि तृष्णासङ्गसमुद्भवम् ।  

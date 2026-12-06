@@ -606,16 +606,6 @@ Acts of sacrifice: acts in the form of sacrifice, &c.
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/24_tasmAdomityudAhRt.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.24॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥17.24॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Therefore, with the utterance of the syllable Aum commence the acts of sacrifice, charity and austerity of Brahmavadins, as described in Sastra.
@@ -647,11 +637,6 @@ V. Brahmavadins: (1) those that expound Brahma or the Vedas, (2) those that are 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.24 See Comment under 17.27
 </details>
 </details>
 

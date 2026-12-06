@@ -468,12 +468,6 @@ Arjuna asked: “O Purushoththama! (the Supreme Lord Sri-Krishna, the Lord of Ch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-8.1 See Commentary under 8.2.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥8.1॥ ते ब्रह्म तद्विदुः कृत्स्नम् इत्यादि वचनोंसे ( पूर्वाध्यायमें ) भगवान्ने अर्जुनके लिये प्रश्नके बीजोंका उपदेश किया था अतः उन प्रश्नोंको पूछनेके लिये अर्जुन बोला --, हे पुरुषोत्तम वह ब्रह्मतत्त्व क्या है अध्यात्म क्या है कर्म क्या है अधिभूत किसको कहते हैं अधिदैव किसको कहते हैं हे मधुसूदन इस देहमें अधियज्ञ कौन है और कैसे है तथा संयतचित्तवाले योगियोंद्वारा आप मरणकालमें किस प्रकार जाने जा सकते हैं।
@@ -634,11 +628,6 @@ Brahman has been above spoken of in the third person as something distant and un
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-8.1 See Comment under 8.2
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -868,11 +857,6 @@ What is that ETERNAL, what SELF-knowledge, what Action, O Purushottama? And what
 <details><summary>रामसुखदासः - टीका</summary>
 
 ॥8.1॥***व्याख्या--***'**पुरुषोत्तम किं तद्ब्रह्म'--** हे पुरुषोत्तम वह ब्रह्म क्या है अर्थात् ब्रह्म शब्दसे क्या समझना चाहिये'
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥8.1॥ No commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

@@ -546,11 +546,6 @@ A. To impress more distinctly the necessity for daily practice of contemplation 
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-8.13 See Comment under 8.14
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 ओमित्येकाक्षरं ब्रह्म व्याहरन् मामनुस्मरन् ।  

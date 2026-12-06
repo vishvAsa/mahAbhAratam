@@ -652,16 +652,6 @@ For,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/41_sakheti_matvA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.41॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥11.41॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 वायुर्यमोऽग्निरित्याद्यर्जुनस्तुतिवाक्ये वाय्वादिशब्दानां भगवति योगवृत्तिं स्मृत्यैव दर्शयति ॥ वायुर्ति ॥ वबयोरभेदाद् वकारो बलवाची । अयपय गताविति धातोः आयुशब्दो ज्ञानवाची । इदि परमैश्वर्य इति धातुः ॥
@@ -732,16 +722,6 @@ Thinking Thee but a friend, what might have been said without reverence calling 
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/41_sakheti_matvA.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.41॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.41 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 सखेति मत्वा प्रसभं यदुक्तं  
@@ -891,11 +871,6 @@ If, thinking Thee but friend, importunate, O Kṛiṣhṇa! or O Yâdava! O frie
 ॥11.41॥***व्याख्या--***\[जब अर्जुन विराट् भगवान्के अत्युग्र रूपको देखकर भयभीत होते हैं, तब वे भगवान्के कृष्णरूपको भूल जाते हैं और पूछ बैठते हैं कि उग्ररूपवाले 'आप', कौन हैं परन्तु जब उनको भगवान् श्रीकृष्णकी स्मृति आती है कि वे ये ही हैं, तब भगवान्के प्रभाव आदिको देखकर उनको सखाभावसे किये हुए पुराने व्यवहारकी याद आ जाती है और उसके लिये वे भगवान्से क्षमा माँगते हैं। \]  
   
 **'सखेति मत्वा प्रसभं यदुक्तं हे कृष्ण हे यादव हे सखेति'--**जो बड़े आदमी होते हैं, श्रेष्ठ पुरुष होते हैं, उनको साक्षात् नामसे नहीं पुकारा जाता। उनके लिये तो आप, महाराज आदि शब्दोंका प्रयोग होता है। परन्तु मैंने आपको कभी 'हे कृष्ण' कह दिया, कभी 'हे यादव' कह दिया और कभी 'हे सखे' कह दिया। इसका कारण क्या था;**'अजानता महिमानं तवेदम'** **(टिप्पणी प॰ 603.1)** इसका कारण यह था कि मैंने आपकी ऐसी महिमाको और स्वरूपको जाना नहीं कि आप ऐसे विलक्षण हैं। आपके किसी एक अंशमें अनन्तकोटि ब्रह्माण्ड विराजमान हैं -- ऐसा मैं पहले नहीं जानता था। आपके प्रभावकी तरफ मेरी दृष्टि ही नहीं गयी। मैंने कभी सोचा-समझा ही नहीं कि आप कौन हैं और कैसे हैं।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥11.41॥ See commentary under 11.42
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

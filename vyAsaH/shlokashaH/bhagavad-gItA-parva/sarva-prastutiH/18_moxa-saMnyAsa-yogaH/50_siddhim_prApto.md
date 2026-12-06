@@ -1390,11 +1390,6 @@ V. Brahman here should be taken as Aparam Brahman, i.e., the intelligent Prakrit
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.50 See Comment under 18.60
-</details>
 </details>
 
 </div>

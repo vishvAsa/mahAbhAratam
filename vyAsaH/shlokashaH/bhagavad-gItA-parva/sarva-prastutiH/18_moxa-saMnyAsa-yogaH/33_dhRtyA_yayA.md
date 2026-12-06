@@ -492,11 +492,6 @@ Yoga: samâdhi or concentration of mind. Held fast: restrained from rushing into
 ॥18.33॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.33॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That Dhriti (fortitude) is Sâtvika, O Partha, by which unswerving Dhriti joined to Yoga, he sustains the operations of the mind, of Prâna (Breath) and of the organs.
@@ -553,11 +548,6 @@ That Dhriti (fortitude) is Sâtvika, O Partha, by which unswerving Dhriti joined
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.33 See Comment under 18.35
 </details>
 </details>
 
@@ -703,7 +693,7 @@ of the life breaths and of the sense-organs, that firmness, O Pârtha, is pure.(
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-The unwavering firmness by which, through yoga, one restraineth the activity of the mind, of the life-breaths and of the sense-organs, that firmness, O Pârtha, is pure. (33)
+The unwavering firmness by which, through yoga, one restraineth the activity of the mind, of the life-breaths and of the sense-organs, that firmness, O Pârtha, is pure. (33)
 
 ** धृत्या** by firmness; **यया** (by) which **धारयते** holds; **मनःप्राणेंद्रियक्रियाः = मनसः च प्राणानाम् च इंद्रियाणाम् च कियाः** of the mind, and, of the life-breaths, and, of the sense-organs, and. actions; **योगेन** by yoga; **अव्यभिचारिण्या** (by) unwavering; **धृतिः** firmness; **सा** that; **पार्थ** O Pârtha **सात्विकी** sâtvic.
 </details>

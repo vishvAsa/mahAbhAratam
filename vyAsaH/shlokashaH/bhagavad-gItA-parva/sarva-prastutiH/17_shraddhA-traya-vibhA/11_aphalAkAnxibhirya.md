@@ -398,11 +398,6 @@ That they should merely worship : that their duty lies in the mere performance o
 ॥17.11॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥17.11॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 It is the Sâtvika yagna which is performed as prescribed in Sastra by those that do not desire the fruit, with the resolution of mind that sacrifices ought to be made by all means.
@@ -432,11 +427,6 @@ It is the Sâtvika yagna which is performed as prescribed in Sastra by those tha
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.11 See Comment under 17.13
 </details>
 </details>
 
@@ -568,9 +558,9 @@ The sacrifice which is offered by men without desire for fruit, as enjoined by t
 
 The sacrifice which is offered by men without desire for fruit as enjoined by the ordinances, under the firm belief that sacrifice is a duty, that is pure.(11)
 
-**अफलाकांक्षिाभिः = न फलस्य कांक्षिभिः** not, of fruit, by the desirous; **यज्ञः** sacrifice; **विधिदृष्टः = विधौ** **दृष्टः** in the rule (of the Shâstra), seen (prescribed); **यः** which; **इज्यते** is offered; **यष्टव्यम्**
+**अफलाकांक्षिाभिः = न फलस्य कांक्षिभिः** not, of fruit, by the desirous; **यज्ञः** sacrifice; **विधिदृष्टः = विधौ** **दृष्टः** in the rule (of the Shâstra), seen (prescribed); **यः** which; **इज्यते** is offered; **यष्टव्यम्**
 
-ought to be offered; **एव** even; **इति** thus; **मनः** the mind; **समाधाय** having fixed; **सः** that; **सात्विकः** sâttvic.
+ought to be offered; **एव** even; **इति** thus; **मनः** the mind; **समाधाय** having fixed; **सः** that; **सात्विकः** sâttvic.
 </details>
 </details>
 

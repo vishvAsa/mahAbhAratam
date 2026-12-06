@@ -1219,11 +1219,6 @@ A. Should it be said that even this warfare is an action tending to the attainme
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-3.1 See Comment under 3.2
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ तृतीयोऽध्यायः
@@ -1824,9 +1819,9 @@ If it be thought by Thee that knowledge is superior to action, O Janârdana, why
 
 Arjuna said:
 
-If it be thought by thee that knowledge is superior to action, O Janârdana, why dost thou, O Keshava, enjoin on me this terrible action? (1)
+If it be thought by thee that knowledge is superior to action, O Janârdana, why dost thou, O Keshava, enjoin on me this terrible action? (1)
 
-**ज्यायसी** superior; **चेत्** if; **कर्मणः** than action; **ते** of (by) thee; **मता** thought; **बुद्धिः** knowledge; **जनार्दन** O Janârdana: **तत्** then; **किम्** why; **कर्मणि** in act on; **घोरे** (in) terrible; **मां** me; **नियोजयसि** (thon) engagest; **केशव** OKeshava.
+**ज्यायसी** superior; **चेत्** if; **कर्मणः** than action; **ते** of (by) thee; **मता** thought; **बुद्धिः** knowledge; **जनार्दन** O Janârdana: **तत्** then; **किम्** why; **कर्मणि** in act on; **घोरे** (in) terrible; **मां** me; **नियोजयसि** (thon) engagest; **केशव** OKeshava.
 </details>
 </details>
 

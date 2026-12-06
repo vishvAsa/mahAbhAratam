@@ -822,11 +822,6 @@ Now, listen to this, in the first place:
 ॥10.19॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥10.19॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Gladly I will tell thee; indeed the most excellent are My glories; (I shall tell such as are important, O the foremost of Kurus; there is no limit to the extent of My (glories).
@@ -873,11 +868,6 @@ A. As the Lord is to be contemplated in all beings, the Lord's presence in all i
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.19 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

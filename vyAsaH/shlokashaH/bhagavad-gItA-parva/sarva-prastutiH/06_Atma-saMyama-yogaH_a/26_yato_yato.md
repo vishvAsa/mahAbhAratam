@@ -535,11 +535,6 @@ A. Having thus described Yoga in detail the Lord now describes the benefit accru
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.26 See Comment under 6.28
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् ।  

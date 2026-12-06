@@ -28,11 +28,6 @@ title = "17 काश्यश्च परमेष्वासः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/17_kAshyashcha_param.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-१९-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.17॥ दिव्यत्वोक्ति-दर्शित-शङ्खातिशय-वैशद्याय पाञ्चजन्य--देवदत्त-सञ्ज्ञोक्तिः।  
@@ -70,21 +65,6 @@ The great Bowman - King of KaaSi, Sikhandi (who was Amba in the previous life an
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.17 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.17 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.17॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -204,16 +184,6 @@ The king of Kâsî, an excellent archer, Sikhandin, the master of a great car, D
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/17_kAshyashcha_param.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.17॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.17॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And Kâsya of the great bow, Sikhandi of the great chariot and Styaki the unconquered,
@@ -239,16 +209,6 @@ And Kâsya of the great bow, Sikhandi of the great chariot and Styaki the unconq
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/17_kAshyashcha_param.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.17॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 धृष्टद्युम्नो विराटश्च सात्यकिश्चापराजितः ।  
@@ -399,11 +359,11 @@ And Kâshya[^16],of the great bow and Shikhandî, the mighty car-warrior, Drisht
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-And Kâshya[^7],of the great bow, and Shikhaṇḍî, the mighty car-warrior, Dhriṣhṭhadyumna and Virâṭa and Sâtyaki, the unconquered. (17)
+And Kâshya[^7],of the great bow, and Shikhaṇḍî, the mighty car-warrior, Dhriṣhṭhadyumna and Virâṭa and Sâtyaki, the unconquered. (17)
 
-[^7]: "The King of Kâshî, the modern Benares."
+[^7]: "The King of Kâshî, the modern Benares."
 
-**काश्यः**Kâshya; **च** and ; **परमेष्वासः = परमः इष्वासः यस्य सः** excellent, bow, whose, he; **शिखंडी** Shikhaṇḍî; **च** and; **महारथः** great ear-warrior; **धृष्टद्युम्नः** Dhriṣhṭhadyumna; **विराटः** Virâṭa; **च** and; **सात्यकिः** Sâtyaki; **च** and; **अपराजितः** unconquered.
+**काश्यः**Kâshya; **च** and ; **परमेष्वासः = परमः इष्वासः यस्य सः** excellent, bow, whose, he; **शिखंडी** Shikhaṇḍî; **च** and; **महारथः** great ear-warrior; **धृष्टद्युम्नः** Dhriṣhṭhadyumna; **विराटः** Virâṭa; **च** and; **सात्यकिः** Sâtyaki; **च** and; **अपराजितः** unconquered.
 </details>
 </details>
 
@@ -422,11 +382,6 @@ And Kâshya[^7],of the great bow, and Shikhaṇḍî, the mighty car-warrior, Dh
 ॥1.17॥***व्याख्या--*'काश्यश्च परमेष्वासः … शङ्खान् दध्मुः पृथक्पृथक्'--**महारथी शिखण्डी बहुत शूरवीर था। यह पहले जन्ममें स्त्री (काशिराजकी कन्या अम्बा) था और इस जन्ममें भी राजा द्रुपदको पुत्रीरूपसे प्राप्त हुआ था। आगे चलकर यही शिखण्डी स्थूणाकर्ण नामक यक्षसे पुरुषत्व प्राप्त करके पुरुष बना। भीष्मजी इन सब बातोंको जानते थे और शिखण्डीको स्त्री ही समझते थे। इस कारण वे इसपर बाण नहीं चलाते थे। अर्जुनने युद्धके समय इसीको आगे करके भीष्मजीपर बाण चलाये और उनको रथसे नीचे गिरा दिया।  
 अर्जुनका पुत्र अभिमन्यु बहुत शूरवीर था। युद्धके समय इसने द्रोणनिर्मित चक्रव्यूहमें घुसकर अपने पराक्रमसे बहुतसे वीरोंका संहार किया। अन्तमें कौरवसेनाके छः महारथियोंने इसको अन्यायपूर्वक घेरकर इसपर शस्त्रअस्त्र चलाये। दुःशासनपुत्रके द्वारा सिरपर गदाका प्रहार होनेसे इसकी मृत्यु हो गयी।  
 सञ्जयने शंखवादनके वर्णनमें कौरवसेनाके शूरवीरोंमेंसे केवल भीष्मजीका ही नाम लिया और पाण्डवसेनाके शूरवीरोंमेंसे भगवान् श्रीकृष्ण, अर्जुन, भीम आदि अठारह वीरोंके नाम लिये। इससे ऐसा प्रतीत होता है कि सञ्जयके मनमें अधर्मके पक्ष-(कौरवसेना-) का आदर नहीं है। इसलिये वे अधर्मके पक्षका अधिक वर्णन करना उचित नहीं समझते। परन्तु उनके मनमें धर्मके पक्ष-(पाण्डवसेना-) का आदर होनेसे और भगवान् श्रीकृष्ण तथा पाण्डवोंके प्रति आदरभाव होनेसे वे उनके पक्षका ही अधिक वर्णन करना उचित समझते हैं और उनके पक्षका वर्णन करनेमें ही उनको आनन्द आ रहा है।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥1.17॥ No commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

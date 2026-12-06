@@ -943,16 +943,6 @@ It is stainless like a pebble-stone, and therefore lucid and healthy.‡ Sattva 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/06_tatra_sattvam.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥14.6॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥14.6॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Of these, Satva, being pure, enlightening, and the absence of disease, binds (the soul) with the attachment to happiness and with the attachment to wisdom, O sinless one.
@@ -991,11 +981,6 @@ V. Satva: the Satva principle of matter and Sri its ruler. The absence of diseas
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-14.6 See Comment under 14.8
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

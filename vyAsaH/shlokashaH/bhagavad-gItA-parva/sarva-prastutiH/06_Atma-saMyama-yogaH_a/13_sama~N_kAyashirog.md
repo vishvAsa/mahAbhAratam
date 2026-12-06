@@ -174,12 +174,6 @@ holding the mind in check; and fixing his thoughts on Me - he should sit in Yoga
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-6.13 See Commentary under 6.14
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥6.13॥ बाह्य आसनका वर्णन किया अब शरीरको कैसे रखना चाहिये सो कहते हैं काया शिर और गरदनको सम और अचल भावसे धारण करके स्थिर होकर बैठे। समानभावसे धारण किये हुए कायादिका भी चलन होना सम्भव है इसलिये अचलम् यह विशेषण दिया गया है।
@@ -480,11 +474,6 @@ Holding his body, his head and neck all erect and motionless, firm (in his seat)
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-6.13 See Comment under 6.15
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

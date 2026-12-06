@@ -382,16 +382,6 @@ For me, or for any other person who, knowing the Self, thus seeks the welfare of
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/03_karma-yogaH/25_saktAH_karmaNyavi.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥3.25॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥3.25॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Just as the ignorant full of attachments perform duties, O Bharata, so also the man of wisdom free of attachments should perform intent upon guiding the world.
@@ -740,7 +730,7 @@ As the ignorant act from attachment to action, O Bhârata, so should the wise ac
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-As the ignorant act from attachment to action,. O Bhârata, so should the wise act without attachment, desiring the welfare of the world. (25)
+As the ignorant act from attachment to action,. O Bhârata, so should the wise act without attachment, desiring the welfare of the world. (25)
 
 **सक्ताः** attached; **कर्मणि** in (to) action; **अविद्वांसः** the unwise; **यथा** as; **कुर्वंति** act; **भारत** O Bhârata; **कुर्यात्** should act; **विद्वान्** the wise man; **तथा** So; **असक्तः** unattached; **चिकीर्षुः** desiring to make; **लोकसंग्रहम्** (see 20 ) the welfare of the world.
 </details>

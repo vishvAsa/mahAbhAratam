@@ -529,16 +529,6 @@ Those devotees (bhaktas) who fix their mind on Me in the Universal Form, the Sup
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/12_bhakti-yogaH/02_shrI_bhagavAnuvAc.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥12.2॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥12.2॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The blessed Lord said: They who wholly fixing their mind upon Me, worship Me ever practising Yoga, with perfect faith,—they are considered by Me the foremost among those that are endowed with Yoga.

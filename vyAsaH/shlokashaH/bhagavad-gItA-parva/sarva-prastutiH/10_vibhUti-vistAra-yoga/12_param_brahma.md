@@ -2459,16 +2459,6 @@ Arjuna said: O Kesava, Thou art the most excellent and perfect being, the most e
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/12_param_brahma.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥10.12॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.12 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 परं ब्रह्म परं धाम पवित्रं परमं भवान् ।  
@@ -2646,11 +2636,6 @@ Abode, the supreme Purity, eternal, divine man,primeval Deity, unborn, the Lord!
 **'पुरुषं शाश्वतं दिव्यमादिदेवमजं … स्वयं चैव ब्रवीषि मे'--** ग्रन्थोंमें ऋषियोंने, **(टिप्पणी प॰ 549.1)** देवर्षि नारदने, **(टिप्पणी प॰ 549.2)**; असित और उनके पुत्र देवल ऋषिने **(टिप्पणी प॰ 549.3)** तथा महर्षि व्यासजीने **(टिप्पणी प॰ 549.4)** आपको शाश्वत, दिव्य पुरुष, आदिदेव, अजन्मा और विभु कहा है।  
   
 आत्माके रूपमें 'शाश्वत' (गीता 2। 20), सगुण-निराकारके रूपमें 'दिव्य पुरुष' (गीता 8। 10), देवताओँ और महर्षियों आदिके रूपमें 'आदिदेव' (गीता 10। 2), मूढ़लोग मेरेको अज नहीं जानते (गीता 7। 25) तथा असम्मूढ़लोग मेरेको 'अज' जानते हैं (गीता 10। 3 ) -- इस रूपमें अज और मैं अव्यक्तरूपसे सारे संसारमें व्यापक हूँ (गीता 9। 4) -- इस रूपमें 'विभु' स्वयं आपने मेरे प्रति कहा है।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥10.12॥ See commentary under 10.13.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

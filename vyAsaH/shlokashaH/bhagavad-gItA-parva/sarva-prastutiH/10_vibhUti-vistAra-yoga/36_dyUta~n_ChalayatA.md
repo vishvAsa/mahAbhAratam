@@ -171,7 +171,7 @@ Page 68 of 77
 mere movement of the pawns, victory or loss is decided. That is indicated in bahshya as
 
 अक्षादिलक्षणम्. Instead of telling दीव्य  
-तां द्यूतम् Krishna says छलयतां द्य़ऴुतम्. So it indicates the अतिशय  
+तां द्यूतम् Krishna says छलयतां द्य़ऴुतम्. So it indicates the अतिशय  
 or superiority of द्यूत compared to war, selling, buying, giving loan, dividing property and such  
 
 things. Here there is no war waged etc but by mere counting of numbers displayed on the dice, victory or loss is decided and hence it is of the nature of cheating it is said. This applies to all kinds of gambling. And it applies specially to gambling using pawns which are without life. The
@@ -336,16 +336,6 @@ Gambling: such as dice-play. I am the victory of the victorious; I am the effort
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.36॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥10.36॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Dyuta (gambling), of cheaters am I; I am the lustre of the lustrous; victory am I; determination I am; the strength of the strong I am;
@@ -370,11 +360,6 @@ Dyuta (gambling), of cheaters am I; I am the lustre of the lustrous; victory am 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.36 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

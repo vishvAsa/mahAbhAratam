@@ -1047,11 +1047,6 @@ V. The Sankhya Sastra: instituted by Kapila, an Avatâr of Vishnu, not the popul
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.13 See Comment under 18.17
-</details>
 </details>
 
 </div>
@@ -1211,9 +1206,9 @@ These five causes, O mighty-armed, learn of Me as declared in the Sâñkhya syst
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-These five causes, O mighty-armed, learn of Me as declared in the Sâñkhya system for the accomplishment of all actions:— (13)
+These five causes, O mighty-armed, learn of Me as declared in the Sâñkhya system for the accomplishment of all actions:— (13)
 
-**पंच** five; **एतानि** these; **महाबाहो** O mighty-armed; **कारणानि** causes; **निबोध** learn; **मे** of me; **सांख्ये** in the Sâñkhya: **कृतांते = कृतस्य अंतः यत्र तस्मिन्** of action, the end, where, in that; **प्रोक्तानि** (are) declared; **सिद्धये** success; **सर्वकर्मणाम् = सर्वेषाम् कर्मणाम्** (of) all, of actions.
+**पंच** five; **एतानि** these; **महाबाहो** O mighty-armed; **कारणानि** causes; **निबोध** learn; **मे** of me; **सांख्ये** in the Sâñkhya: **कृतांते = कृतस्य अंतः यत्र तस्मिन्** of action, the end, where, in that; **प्रोक्तानि** (are) declared; **सिद्धये** success; **सर्वकर्मणाम् = सर्वेषाम् कर्मणाम्** (of) all, of actions.
 </details>
 </details>
 

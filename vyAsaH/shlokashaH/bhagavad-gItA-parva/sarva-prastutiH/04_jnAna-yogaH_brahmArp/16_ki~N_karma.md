@@ -608,11 +608,6 @@ A. In the next, the importance of having an accurate knowledge of the nature of 
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.16 See Comment under 4.17
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 किं कर्म किमकर्मेति कवयोऽप्यत्र मोहिताः ।  

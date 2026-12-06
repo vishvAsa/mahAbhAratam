@@ -32,11 +32,6 @@ title = "21 हृषीकेशन् तदा"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/21_hRShIkeshan_tadA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-२५-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.21॥ **अथ व्यवस्थितान्** इत्यादेः **कुरून्** \[1।25\] इत्य् अन्तस्यार्थम् आह -- **अथेत्यादिना** **इति चावोचद्** इत्य् अन्तेन।  
@@ -110,21 +105,6 @@ Address Hrishīkeṣafootnote{Kṛishṇa's name, see note 2, p. 13.} this-wise:
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.21 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.21 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.21॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -230,16 +210,6 @@ Address Hrishīkeṣafootnote{Kṛishṇa's name, see note 2, p. 13.} this-wise:
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/21_hRShIkeshan_tadA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.21॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.21॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And then speaketh (spoke) this word to Hrishikesa, O Lord of earth,
@@ -263,16 +233,6 @@ And then speaketh (spoke) this word to Hrishikesa, O Lord of earth,
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/21_hRShIkeshan_tadA.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.21॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अर्जुन उवाच
@@ -426,13 +386,13 @@ In the midst, between the two armies, stay mychariot, O Achyuta[^17],(21)
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-And spake this word to Hṛiṣhîkesha, O Lord of earth:
+And spake this word to Hṛiṣhîkesha, O Lord of earth:
 
 **Arjuna said:**
 
 “In the midst, between the two armies, stay my chariot, O Achyuta, (21)
 
-**हृषीकेशं**to Hṛiṣhîkesha; **तदा** then ; **वाक्यम्** sentence; **इदम्** this; **आह** said; **महीपते = मह्याः पते** of earth, O Lord; **अर्जुन** Arjuna; **उवाच** said; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle; **रथं** car; **स्थापय** stop; **मे** my; **अच्युत** O Immutable.
+**हृषीकेशं**to Hṛiṣhîkesha; **तदा** then ; **वाक्यम्** sentence; **इदम्** this; **आह** said; **महीपते = मह्याः पते** of earth, O Lord; **अर्जुन** Arjuna; **उवाच** said; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle; **रथं** car; **स्थापय** stop; **मे** my; **अच्युत** O Immutable.
 </details>
 </details>
 
@@ -449,11 +409,6 @@ And spake this word to Hṛiṣhîkesha, O Lord of earth:
 <details><summary>रामसुखदासः - टीका</summary>
 
 1.21॥***व्याख्या--*'अच्युत सेनयोरुभयोर्मध्ये रथं स्थापय'--**दोनों सेनाएँ जहाँ युद्ध करनेके लिये एक-दूसरेके सामने खड़ी थीं, वहाँ उन दोनों सेनाओंमें इतनी दूरी थी कि एक सेना दूसरी सेनापर बाण आदि मार सके। उन दोनों सेनाओं-का मध्यभाग दो तरफसे मध्य था--(1) सेनाएँ जितनी चौड़ी खड़ी थीं, उस चौड़ाईका मध्यभाग और (2) दोनों सेनाओंका मध्यभाग, जहाँसे कौरव-सेना जितनी दूरीपर खड़ी थी उतनी ही दूरीपर पाण्डवसेना खड़ी थी। ऐसे मध्यभागमें रथ खड़ा करनेके लिये अर्जुन भगवान्से कहते हैं, जिससे दोनों सेनाओंको आसानीसे देखा जा सके।
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥1.21॥ No commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

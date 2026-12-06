@@ -637,11 +637,6 @@ Because it is so,
 ॥11.43॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.43॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Father Thou art of the world that moves and stands; Thou art the worshipful and supreme Preceptor of this world, there is none equal to Thee. Whence could there be another that surpasseth Thee? O Thou of matchless glory in all the three worlds.
@@ -668,16 +663,6 @@ Father Thou art of the world that moves and stands; Thou art the worshipful and 
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/43_pitAsi_lokasya.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.43॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.43 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 पितासि लोकस्य चराचरस्य  

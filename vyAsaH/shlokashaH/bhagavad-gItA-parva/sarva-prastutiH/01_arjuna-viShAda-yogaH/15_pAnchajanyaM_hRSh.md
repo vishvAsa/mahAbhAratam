@@ -28,11 +28,6 @@ title = "15 पाञ्चजन्यं हृषीकेशो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/15_pAnchajanyaM_hRSh.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः</summary>
-
-१९-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.15॥ दिव्यत्वोक्ति-दर्शित-शङ्खातिशय-वैशद्याय पाञ्चजन्य--देवदत्त-सञ्ज्ञोक्तिः।  
@@ -70,21 +65,6 @@ Bhagavaan Sri-Krishna (HRushiikeSa, the inner controller of all senses) blew His
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः</summary>
-
-1.15 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.15 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.15॥ Sri Sankaracharya did not comment on this sloka.
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -181,16 +161,6 @@ Hrishîkesa blew the Pâñchajanya, and Arjuna blew the Devadatta. Bhîma, (the 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/15_pAnchajanyaM_hRSh.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.15॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.15॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Hrishikesa (the ruler of the senses) blew his Panchajanya and Dhananjaya his Devadatta; Vrikodara of terrible deeds blew his mighty conch Poundra.
@@ -219,16 +189,6 @@ Hrishikesa (the ruler of the senses) blew his Panchajanya and Dhananjaya his Dev
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/15_pAnchajanyaM_hRSh.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥1.15॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 पौण्ड्रं दध्मौ महाशंखं भीमकर्मा वृकोदरः ।  
@@ -390,9 +350,9 @@ Pânchajanya by Hrishîkesha, and Devadattaby Dhananjaya[^12].[^12]Vrikodara[^14
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Pânchajanya by Hṛiṣhîkesha, and Devadatta by Dhanañjaya.³ Vṛikodara[^6], of terrible deeds, blew his mighty conch, Paundra ; (15)
+Pânchajanya by Hṛiṣhîkesha, and Devadatta by Dhanañjaya.³ Vṛikodara[^6], of terrible deeds, blew his mighty conch, Paundra ; (15)
 
-[^6]: "Bhîma ; the meaning of the name of his conch is doubtful."
+[^6]: "Bhîma ; the meaning of the name of his conch is doubtful."
 
 **पांचजन्यं** Pânchajanya ;**हृषीकेशः = हृषीकाणाम् ईशः** of the senses, the lord ; **देवदत्तं** Devadatta ; **धनंजयः = धनं जयति इति** wealth, wins, thus ; **पौड्रं** Paundra ; **दध्मौ**blew ; **महाशंखं** great conch ; **भीमकर्मा = भीमं कर्म यस्य सः** fearful, deed, whose, he; **वृकोदरः = वृकस्य इव उदरं यस्य सः** a wolf 's, like, stomach, whose, he.
 </details>

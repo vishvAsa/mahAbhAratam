@@ -56,11 +56,6 @@ title = "13 तत्रैकस्थञ्"
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.13॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 Then did Arjuna see there, lying in a spot of the body of the Deva of the Devas, all the Kosmos, divided out in various ways.
@@ -636,11 +631,6 @@ There; in that Form. Many groups: Devas, Piṭris, men and other sorts of beings
 ॥11.13॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.13॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 There the Pâṇḍava then beheld the whole world of distinct things standing together in the body of the Deity of deities.
@@ -667,16 +657,6 @@ There the Pâṇḍava then beheld the whole world of distinct things standing t
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/13_tatraikastha~n.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.13॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.13 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तत्रैकस्थं जगत् कृत्स्नं प्रविभक्तमनेकधा ।  

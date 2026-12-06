@@ -442,11 +442,6 @@ Gates to darkness: leading to hell (naraka) which is full of pain and delusion. 
 ॥16.22॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥16.22॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Getting away from these three gates to hell, O Kaunteya, the man works for his own welfare; thence he reaches the highest goal.
@@ -629,7 +624,7 @@ A man liberated from these three gates of darkness, O son of Kunti, accomplishet
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-A man liberated from these three gates of darkness, O son of Kuntî, accomplisheth his own welfare and thus reacheth the highest goal.(22)
+A man liberated from these three gates of darkness, O son of Kuntî, accomplisheth his own welfare and thus reacheth the highest goal.(22)
 
 **एतैः** by these, **विमुक्तः** liberated; **कौंतेय** 0 Kaunteya; **तमोद्वारैः**=**तमसः** **द्वारैः** of darkness; by gates: **त्रिभिः** (by) three; **नरः** the man; **आचरति** acts; **आत्मनः** own; **श्रेयः** bliss; **ततः** thence;**याति** goes **परां** highest; **गतिम्** path.
 </details>

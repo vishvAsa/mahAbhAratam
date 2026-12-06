@@ -611,11 +611,6 @@ V. At the closing hour: at the moment of death. Mayi + bhâva = the state of bei
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-8.5 See Comment under 8.7
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अन्तकालेऽपि मामेव स्मरन् मुक्त्वा कलेवरम् ।  
@@ -743,11 +738,6 @@ V. At the closing hour: at the moment of death. Mayi + bhâva = the state of bei
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
 8.5 And whosoever, leaving the body, goes forth remembering Me alone, at the time of death, he attains My Being: there is no doubt about this.
-</details>
-
-<details><summary>शिवानन्दः - टीका</summary>
-
-8.5 No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

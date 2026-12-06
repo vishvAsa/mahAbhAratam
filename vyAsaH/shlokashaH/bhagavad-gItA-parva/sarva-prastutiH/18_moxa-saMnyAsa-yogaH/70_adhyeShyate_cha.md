@@ -339,11 +339,6 @@ Or, we may regard this passage as revealing what the real effect (of the act enj
 ॥18.70॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.70॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who will study this holy discourse between us,—by him I shall have been worshipped by Gnana-Yagna. Such is My mind.
@@ -377,11 +372,6 @@ A. Sri Krishna says that even the hearing of this exposition is fruitful.
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.70 See Comment under 18.72
 </details>
 </details>
 

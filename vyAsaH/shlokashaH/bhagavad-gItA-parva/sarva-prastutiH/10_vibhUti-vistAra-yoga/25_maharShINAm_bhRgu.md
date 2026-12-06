@@ -398,16 +398,6 @@ Of the Great Rishis I am Bhrigu; of words I am the one syllable 'Om;' of offerin
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.25॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥10.25॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Of the great Rishis, Bhrigu am I; of words I am the one Akshara (syllable); of all the acts of worship I am the worship called Japa (silent repetition of the sacred names, &c.); of the immoveable I am the Himâlaya; of all trees (I am) Aswattha; and of divine Rishis, Narada; of Gandharvas, Chitrartha; of Siddhas, the Muni Kapila.
@@ -444,11 +434,6 @@ Y. Siddha: one that is perfected or accomplished in his endeavours after wisdom;
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.25 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

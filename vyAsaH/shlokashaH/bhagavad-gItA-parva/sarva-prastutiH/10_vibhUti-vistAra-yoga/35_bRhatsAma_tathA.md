@@ -449,11 +449,6 @@ Of Sâmans also I am the Brihat-Sâman, of metres Gâyatrî am I, of months I am
 ॥10.35॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥10.35॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Of the Sama hymns also, Brihat saman; Gayatri, of metres am I; of months I am Margasirsha; of seasons, that of flowers (Kusumakara);
@@ -485,11 +480,6 @@ V. Kusumakara: is Vasanta or spring (35.)
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.35 See Comment under 10.42
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

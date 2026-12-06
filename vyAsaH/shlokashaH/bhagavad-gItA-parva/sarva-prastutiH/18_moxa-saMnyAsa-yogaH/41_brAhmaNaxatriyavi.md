@@ -603,11 +603,6 @@ What then are those duties?—The answer follows:
 ॥18.41॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.41॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ’राजसास्तु सरास्तत्र विप्रा राजससात्त्विकाः ’ इत्युक्तम् । तत्र ’ये तु भागवता वर्णाः ’ इति वचनान्तरबलेन राजससात्त्विकानां भागवतत्वं ग्राह्यमिति सूचयन् भागवतविप्राणां राजससात्त्विकत्वमेवेत्यन्यथाप्रतीतिनिरासाय अनुक्तं पूरयति ॥ राजसानामिति ॥ राजससात्त्विकेषु वाक्यद्वयेनोक्तं वर्णभेदं बुद्ध्यारोहार्थमेगीकृत्य दर्शयति ॥ राजसस्थेति ॥ अनेन ’विप्रा राजससात्त्विकाः ’ इत्यादि प्रागुक्तरीत्या विवृतं भवति । राजससात्त्विका न साधारणविप्रादयः । अपि तु भागवता एवेति वाक्यान्तरानुसारेणोक्तं हेत्वन्तरं चाह ॥ सत्त्वेति ॥ राजससात्त्विकानारभ्य हिरण्यगर्भावसानाः सर्वेऽपि हि मोक्षयोग्याः । गुणान्तरापेक्षया येषु सत्त्वाधिक्यान्मोक्षयोग्यता च भागवतानामेव । अतो राजससात्त्विकादयः सर्वेऽपि भागवता एवेति भावः । सत्त्वप्रधानत्वेऽपि कुतो मोक्षयोग्यतेत्यत आह ॥ सत्त्वादिति ॥ ’रजस्तमश्चाभिभूय सत्त्वं भवति ’ इत्यधिकगुणस्येतराभिभवेन स्वफलप्रदत्वस्योक्तत्वात् सत्त्वप्रधान्ये रजस्तमसोरभिभवेन मोक्षसाधनज्ञानस्य सम्भवात् सत्त्वाधिक्ये मोक्षो भवति । ज्ञानस्य सत्त्वफलताया उक्तत्वादिति भावः । अत्र स्फुटार्थं वाक्यान्तरं चाह ॥ सत्त्वाधिक इति ॥ सत्त्वाधिको राजससात्त्विकादिः । तमौत्तरो नराधमादिः । रजोभूयान् त्रैविद्यः । समः एकप्रकारेण गुणत्रयोऽज्ञः ॥
@@ -654,11 +649,6 @@ A. Of these the duties of the four Castes are regularly enumerated.
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.41 See Comment under 18.60
 </details>
 </details>
 
@@ -817,9 +807,9 @@ Of Brâhmanas, Kshattriyas, Vaishyas and Shûdras, O Parantapa, the duties[^343]
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Of Brâhmaṇas, Kṣhattriyas, Vaishyas and Shûdras, O Parantapa, the duties have been distributed, according to the qualities born of their own natures. (41)
+Of Brâhmaṇas, Kṣhattriyas, Vaishyas and Shûdras, O Parantapa, the duties have been distributed, according to the qualities born of their own natures. (41)
 
-** ब्राह्मणक्षत्रियविशाम् = ब्राह्मणानां च क्षत्रियाणां च विशां च** of Brâhmaṇas, and, of Kṣhattriyas, and, of Vaishyas, and; **शुद्रा-**
+** ब्राह्मणक्षत्रियविशाम् = ब्राह्मणानां च क्षत्रियाणां च विशां च** of Brâhmaṇas, and, of Kṣhattriyas, and, of Vaishyas, and; **शुद्रा-**
 
 **णाम्** of Shûdras; **च** and;**परंतप** O Parantaps; **कर्माणि** actions; **प्रविभक्तानि** (are) distributed; **स्वभावप्रभवैः** by own-nature-produced; **गुणैः** by qualities.
 </details>

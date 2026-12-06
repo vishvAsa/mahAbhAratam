@@ -490,11 +490,6 @@ Of the Vrishnis I am Vasudeva; of the Pandavas, Dhananjaya; of the sages too I a
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.37 See Comment under 10.42
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनञ्जयः ।  

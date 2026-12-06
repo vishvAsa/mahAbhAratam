@@ -1080,11 +1080,6 @@ V. Traividyas: Rik, Sama, Yajus. Those that possess Traividyas are Trividyas. Th
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-9.20 See Comment under 9.21
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 त्रैविद्या मां सोमपाः पूतपापा  

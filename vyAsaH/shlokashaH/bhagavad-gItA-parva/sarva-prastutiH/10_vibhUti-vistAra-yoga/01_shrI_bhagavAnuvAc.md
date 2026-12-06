@@ -613,11 +613,6 @@ A. The promised glory is described.
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.1 See Comment under 10.5
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ दशमोऽध्यायः ।

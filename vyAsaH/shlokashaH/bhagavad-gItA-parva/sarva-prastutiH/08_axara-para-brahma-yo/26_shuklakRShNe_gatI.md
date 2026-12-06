@@ -642,16 +642,6 @@ The one is bright [^ms_8_26_1] because it illumines knowledge ; the other is dar
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/08_axara-para-brahma-yo/26_shuklakRShNe_gatI.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥8.26॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥8.26॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 देवानामेव महिमानं गत्वाऽऽदित्यस्य सायुज्यं गच्छत्यथ यो दक्षिणे प्रमीयते "इति श्रुतावुत्तरायमे कृतस्य ज्ञानिनोऽपुनरावृत्त्या ब्रह्मप्राप्तिं, दक्षिणायने मृतस्य कर्मिणः पुनरावृत्त्या चन्द्रप्राप्तिं चोक्त्वा पुनर्ज्ञानिन उत्तरायणे दक्षिणायने वा मृतस्यापुनरावृत्त्या ब्रह्मप्राप्तिरुच्यते । अत उत्तरायणे मृतानां पुनरावृत्तिर्दक्षिणायने मृतानां पुनरावृत्तिरिति नियमाभावान्नान्योऽर्थ इति भावः । महिमानं पूजाम् । मह पूजायामिति धातः । "आदित्याच्चन्द्रमसम् "इति श्रुतेः ब्रह्ममार्गेऽपि सूर्याचन्द्रमसोः विद्यमानत्वात् सूर्याचन्द्रमसोः महिमानमाप्नोतीति युक्तम् । अत्र ज्ञानिन उत्तरायणे मृतस्य ब्रह्मप्राप्तिकथनं फलाधिक्याभिप्रायमिति ज्ञातव्यम् । अत्र स्मृतिं चाह ॥ विद्वानिति ॥ यत्र तत्रेत्यस्याहरादिषु वा रात्र्यादिषु वेत्यर्थः ॥

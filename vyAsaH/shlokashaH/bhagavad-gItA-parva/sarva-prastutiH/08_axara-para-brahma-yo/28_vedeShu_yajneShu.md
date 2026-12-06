@@ -592,16 +592,6 @@ Whatever fruit of merit is declared by the scriptures to be attainable when the 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/08_axara-para-brahma-yo/28_vedeShu_yajneShu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥8.28॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥8.28॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 मार्गकथनस्य प्रयोजनमुच्यते "नैते "इति । तत्र परोक्षतः सृतिज्ञानमात्रेणेदं फलमित्यन्यथाप्रतीतिनिरासाय स्मृतेयैव व्याचष्टे ॥ मार्गाविति ॥ योगीत्यस्यार्थो ब्रह्म च पश्येदिति । वेदेष्वित्यस्यार्थः "सर्वपुण्यातिगो यात्यसौ ब्रह्म तत्परम् "इति ॥
@@ -875,7 +865,7 @@ The fruit of meritorious deeds, attached in the Vedas to sacrifices, to austerit
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-The fruit of meritorious deeds, attached in the Vedas to sacrifices, to austerities, and also to almsgiving, the Yogî passeth all these by having known this, and goeth to the supreme and ancient Seat, (28)
+The fruit of meritorious deeds, attached in the Vedas to sacrifices, to austerities, and also to almsgiving, the Yogî passeth all these by having known this, and goeth to the supreme and ancient Seat, (28)
 
 **वेदेषु** in the Vedas; **यज्ञेषु** in sacrifices; **तपःसु** in austerities; **च** and; **एव** even; **दानेषु** in gifts; **यत्** what; **पुण्यफलं= पुण्यस्य फलं** of merit, the fruit; **प्रदिष्टम्** assigned; **अत्येति** goes beyond; **तत्** that; **सर्वं**all; **इदं** this; **विदित्वा** having known; **योगी** the yogî; **परं** highest; **स्थानं** place; **उपैति** goes; **च** and; **आद्यम्** first.
 

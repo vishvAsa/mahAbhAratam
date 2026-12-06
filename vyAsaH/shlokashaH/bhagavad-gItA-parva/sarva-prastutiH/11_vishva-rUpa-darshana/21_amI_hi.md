@@ -584,11 +584,6 @@ These hosts of Suras: these warriors now fighting, all of them Devas,—the Vasu
 ॥11.21॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.21॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 These throngs of gods indeed enter Thee; some afraid with joined hands praise Thee; crying 'all hail' the multitudes of Maharshis and Siddhas sing Thee (fullest) praises pregnant (with) Thy excellent qualities.
@@ -622,16 +617,6 @@ V. These throngs of gods: these are muktas; these can freely enter into the Lord
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/21_amI_hi.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.21॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.21 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अमी हि त्वा सुरसंघा विशन्ति  
@@ -653,11 +638,6 @@ V. These throngs of gods: these are muktas; these can freely enter into the Lord
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/21_amI_hi.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥11.21॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥11.21॥ किञ्चअमी हीति। अमी सुरसङ्घाः देवसमूहाः त्वां त्वत्समीपे विशन्ति शरणमागच्छन्तीत्यर्थः। हीति युक्तमेव पुरुषोत्तमशरणागमनं देवानाम्। केचित् इतरे असुरा इत्यर्थः; भीताः सन्तः प्राञ्जलयो बद्धाञ्जलिपुटाः गृणन्ति; रक्षेति वदन्तीत्यर्थः। महर्षिसिद्धसङ्घाः महर्षीणां सिद्धानां च समूहाःस्वस्ति अस्माकमस्तु इत्युक्त्वा पुष्कलाभिः पूर्णाभिः स्तुतिभिस्त्वां स्तुवन्ति।

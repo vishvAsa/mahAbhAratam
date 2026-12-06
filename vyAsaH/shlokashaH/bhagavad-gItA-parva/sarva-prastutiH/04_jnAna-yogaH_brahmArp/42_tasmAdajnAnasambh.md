@@ -550,16 +550,6 @@ Knowledge is destructive of all evil, such as grief, folly, and the like. Having
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/04_jnAna-yogaH_brahmArp/42_tasmAdajnAnasambh.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥4.42॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥4.42॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Therefore, having cut asunder with the sword of wisdom this doubt that has arisen out of ignorance and abides in the heart, follow the Yoga, do thou stand up, O Bhàrata.
@@ -997,13 +987,13 @@ Therefore, with the sword of the wisdom of the SELF cleaving asunder this ignora
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Therefore, with the sword of the wisdom of the SELF cleaving asunder this ignorance-born doubt, dwelling in thy heart, be established in yoga. Stand it be ertal up, O Bhârata. (42)
+Therefore, with the sword of the wisdom of the SELF cleaving asunder this ignorance-born doubt, dwelling in thy heart, be established in yoga. Stand it be ertal up, O Bhârata. (42)
 
-**तस्मात्** therefore ; **अज्ञानसंभूतं = अज्ञानात् संभूतम्** from ignorance, born ; **हृत्स्थं** heart-seated ; **ज्ञानासिना = ज्ञानस्य असिना** of wisdom, by the sword ; **आत्मनः** of the Self ; **छित्वा** having cloven ; **एनं** this ; **संशयं** doubt ; **योगम्** yoga ; **आतिष्ठ** practice; **उत्तिष्ठ** stand up ; **भारत** O Bhârata.
+**तस्मात्** therefore ; **अज्ञानसंभूतं = अज्ञानात् संभूतम्** from ignorance, born ; **हृत्स्थं** heart-seated ; **ज्ञानासिना = ज्ञानस्य असिना** of wisdom, by the sword ; **आत्मनः** of the Self ; **छित्वा** having cloven ; **एनं** this ; **संशयं** doubt ; **योगम्** yoga ; **आतिष्ठ** practice; **उत्तिष्ठ** stand up ; **भारत** O Bhârata.
 
 **इति श्रीभद्भगवद्गीतासूप० ज्ञानविभागयोगो नाम चतुर्थोऽध्यायः।**
 
-Thus in the glorious BHAGAVAD.GÎTÂ... the fourth discourse, entitled:
+Thus in the glorious BHAGAVAD.GÎTÂ... the fourth discourse, entitled:
 
 **THE YOGA OF WISDOM.**
 </details>

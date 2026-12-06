@@ -541,11 +541,6 @@ Serenity of mind, gentleness, thoughtfulness, confining the mind to Atman (i.e.,
 <div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/16_manaHprasAdaH_sau.md">
 
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-॥17.16॥ Sri Vallabhacharya did not comment on this sloka.
-</details>
-
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥17.16॥ मानसमाह -- मनःप्रसाद इति। मनःप्रसादः मनस्स्वच्छता सत्परिचिन्तनं; सौम्यत्वमक्रूरता; मौनं मननम्; आत्मविनिग्रहः आत्मनो विषयेभ्य आकर्षणं; भावसंशुद्धिः स्नेहादिविषयेषु कापट्याभावः। इति अमुना प्रकारेणैतत्सर्वं मानसं मनस्सम्बन्धि तप उच्यते।

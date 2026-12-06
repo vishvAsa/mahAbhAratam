@@ -505,16 +505,6 @@ Moreover,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/52_viviktasevI_laghv.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.52॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥18.52॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 वर्तमानो नेष्कर्म्यसिद्धिं प्राप्तो भूत्वा महालक्ष्मीं प्राप्नोति तं प्रकारं निबोधेत्येवोच्यते । न तु नैष्कर्म्यसिद्ध्यनन्तरं परब्रह्मप्राप्तिसाधनं निबोधेत्यर्थः । ब्रह्मशब्दस्य लक्ष्मीवाचकत्वमेव कुत इत्यत आह ॥ ममेति ॥ अत्र ब्रह्मपदेन परब्रह्मैव किं न स्यादित्यत आह ॥ ब्रह्मेति ॥ एतद्ब्रह्मप्राप्त्यनन्तरमपि परब्रह्मैव किं न स्यादित्यत आह ॥ ब्रह्मेति ॥ एतद्ब्रह्मप्राप्त्यनन्तरमपि भक्त्यादिलाश्रवणात् लक्ष्मीतत्त्वमेवेदं, न तु परं ब्रह्मेत्यर्थः । भवेदेतद्यदि नैष्कर्म्यसिद्धिं प्राप्तस्य लक्ष्मीप्राप्त्यनन्तरमपि भक्त्यादिलाभोऽस्ति, न तु परब्रह्मप्राप्त्यनन्तरमिति सिद्ध्यति । तदेव कुत इत्यत आह ॥ सर्वेति ॥ पापपदम् अप्रारब्धानिष्टकर्मपरम् । नन्वपरोक्षज्ञानिनो हि नैष्कर्म्यसिद्धिः । तत्कथं तदनन्तरमपि ज्ञानादिलाभः? तथात्वे मुक्तावापि तत्प्रसङ्गादित्यत आह ॥ अपरोक्षेति ॥ पुरा देहत्यागात् । अपरोक्षज्ञानानन्तरमपि ज्ञानादिवृद्धिर्भवेदेव । न चातिप्रसङ्गः । प्रमाणानुगुणेन मुक्तौ तदभावोपपत्तेरिति भावः ॥
@@ -549,11 +539,6 @@ Dwelling in solitude, living upon small fare, exercising control over speech, bo
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.52 See Comment under 18.60
 </details>
 </details>
 

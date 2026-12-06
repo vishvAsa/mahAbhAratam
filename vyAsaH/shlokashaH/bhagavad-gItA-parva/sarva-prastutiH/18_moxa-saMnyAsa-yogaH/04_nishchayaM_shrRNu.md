@@ -735,11 +735,6 @@ A. Sri Krishna states His promised conclusion.
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.4 See Comment under 18.11
-</details>
 </details>
 
 </div>

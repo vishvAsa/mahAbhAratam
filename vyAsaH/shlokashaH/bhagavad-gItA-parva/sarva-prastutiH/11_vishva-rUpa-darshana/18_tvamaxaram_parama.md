@@ -856,16 +856,6 @@ To be known: by seekers of liberation.
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/18_tvamaxaram_parama.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.18॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥11.18॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Thou art the supreme Akshara, the supreme object of knowledge. Thou art of this universe the highest support; Thou art changeless, the guardian of the eternal Dharma (virtue); Thou art the eternal Purusha; Thou art concluded (as such) by me.

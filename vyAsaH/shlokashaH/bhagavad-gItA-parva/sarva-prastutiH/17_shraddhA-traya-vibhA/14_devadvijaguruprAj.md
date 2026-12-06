@@ -492,11 +492,6 @@ The bodily austerity : that which is accomplished by the body, i. e., in which t
 ॥17.14॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥17.14॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The worship of Devas (the deities), Brahmanas, preceptors, and men of wisdom, purity, uprightness, Brahmacharya (celibacy) and harmlessness, constitute the Tapas relating to the body.
@@ -526,11 +521,6 @@ The worship of Devas (the deities), Brahmanas, preceptors, and men of wisdom, pu
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.14 See Comment under 17.16
 </details>
 </details>
 

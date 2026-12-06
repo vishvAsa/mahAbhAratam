@@ -440,11 +440,6 @@ V. For......or the self: for cleansing the mind of all passions so as to make it
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.12 See Comment under 6.15
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रियः ।  

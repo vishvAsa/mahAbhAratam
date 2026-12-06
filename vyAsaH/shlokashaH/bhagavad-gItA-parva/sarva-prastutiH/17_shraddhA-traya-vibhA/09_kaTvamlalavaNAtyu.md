@@ -541,11 +541,6 @@ Excessively: should be construed with all, thus, excessively bitter, excessively
 ॥17.9॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥17.9॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The foods that are very pungent, very sour, over-saline, over-hot, caustic, rough and burning, producing pain, grief (uneasiness of mind) and diseases are favourite with the Rajasas.
@@ -587,11 +582,6 @@ V. Producing pain, &c.: this restricts the sense of the predicate. When such art
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.9 See Comment under 17.10
 </details>
 </details>
 
@@ -724,7 +714,7 @@ The passionate desire foods that are bitter, sour, saline, over-hot, pungent, dr
 
 The passionate desire foods that are bitter, sour, saline, over-hot, pungent, dry and burning, and which produce pain, grief and sickness. (9)
 
-** कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः = कटुः च अम्लः च लवणः च अत्युष्णः च तीक्ष्णः च रूक्षः च विदाही च** bitter, and, sour, and, salt, and, very hot, and, pungent, and, dry, and, burning, and; **अहाराः** foods; **राजसस्य** of the râjasic; **इष्टाः** desired; **दुःखशोकामयप्रदाः = दुःखं च शोकं च आमयं च** **प्रददति इति** sorrow, and, grief, and, disease, give, thus.
+** कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः = कटुः च अम्लः च लवणः च अत्युष्णः च तीक्ष्णः च रूक्षः च विदाही च** bitter, and, sour, and, salt, and, very hot, and, pungent, and, dry, and, burning, and; **अहाराः** foods; **राजसस्य** of the râjasic; **इष्टाः** desired; **दुःखशोकामयप्रदाः = दुःखं च शोकं च आमयं च** **प्रददति इति** sorrow, and, grief, and, disease, give, thus.
 </details>
 </details>
 

@@ -603,16 +603,6 @@ Moreover,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/23_udAsInavadAsIno_g.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥14.23॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥14.23॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He remains as if he were indifferent, who is not agitated by the Trigunas. He does not move, who firmly knows that the Gunas are only acting (under the Lord's direction).
@@ -654,11 +644,6 @@ V. He is as if he were indifferent; but not really indifferent, since he is disc
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-14.23 See Comment under 14.25
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

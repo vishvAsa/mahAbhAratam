@@ -428,11 +428,6 @@ Undistracted devotion (Bhakti) : that devotion which never seeks any other objec
 ॥11.54॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥11.54॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 But by Bhakti (devotion) unaided and withdrawn from all other things, I as such can be, O Arjuna, truly known and seen and reached, O Parantapa.
@@ -464,11 +459,6 @@ A. To remove the mistake that might be produced by the epithets to devotion, in 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.54 See comment under 11.55
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

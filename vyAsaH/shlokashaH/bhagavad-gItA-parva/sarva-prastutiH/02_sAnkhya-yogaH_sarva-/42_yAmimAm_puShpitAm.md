@@ -912,11 +912,6 @@ A. Having thus set forth the importance of the promised Yoga and having disposed
 2.44 इत्यत्र दृश्यताम्।
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.42 See Comment under 2.44
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यमिमां पुष्पितां वाचं प्रवदन्त्यविपश्चितः ।  
@@ -1127,9 +1122,9 @@ Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas[^
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas, O Pârtha, saying: “There is naught but this.” (42)
+Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas, O Pârtha, saying: “There is naught but this.” (42)
 
-** याम्** which; **इमां** this; **पुष्पितां**Flowery;**वाचं** speech; **प्रवदंति**utter; **अविपश्चितः** the un-wise;**वेदवादरताः = वेदस्य वादे रताः** of the Veda, in the word, rejoicing; **पार्थ** Pârtha; **न** not; **अन्यत्** other; **अस्ति** is; **इति** thus ; **वादिनः** saying.
+** याम्** which; **इमां** this; **पुष्पितां**Flowery;**वाचं** speech; **प्रवदंति**utter; **अविपश्चितः** the un-wise;**वेदवादरताः = वेदस्य वादे रताः** of the Veda, in the word, rejoicing; **पार्थ** Pârtha; **न** not; **अन्यत्** other; **अस्ति** is; **इति** thus ; **वादिनः** saying.
 </details>
 </details>
 
@@ -1154,11 +1149,6 @@ Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas, 
 यहाँ **'पुष्पिताम्'** कहनेका तात्पर्य है कि भोग और ऐश्वर्यकी प्राप्तिका वर्णन करनेवाली वाणी केवल फूल-पत्ती ही है, फल नहीं है। तृप्ति फलसे ही होती है, फूल-पत्तीकी शोभासे नहीं। वह वाणी स्थायी फल देनेवाली नहीं है। उस वाणीका जो फल--स्वर्गादिका भोग है, वह केवल देखनेमें ही सुन्दर दीखता है, उसमें स्थायीपना नहीं है।  
 **'जन्मकर्मफलप्रदाम्'--**वह पुष्पित वाणी जन्मरूपी कर्मफलको देनेवाली है; क्योंकि उसमें सांसारिक भोगोंको ही महत्व दिया गया है। उन भोगोंका राग ही आगे जन्म होनेमें कारण है (गीता 13। 21)।  
 **'क्रियाविशेषबहुलां भोगैश्वर्यगतिं प्रति'--**वह पुष्पित अर्थात् दिखाऊ शोभायुक्त वाणी भोग और ऐश्वर्यकी प्राप्तिके लिये जिन सकाम अनुष्ठानोंका वर्णन करती है, उनमें क्रियाओंकी बहुलता रहती है अर्थात् उन अनुष्ठानोंमें अनेक तरहकी विधियाँ होती हैं, अनेक तरहकी क्रियाएँ करनी पड़ती हैं, अनेक तरहके पदार्थोंकी जरूरत पड़ती है एवं शरीर आदिमें परिश्रम भी अधिक होता है (गीता 18। 24)।**
-</details>
-
-<details><summary>चिन्मयानन्दः</summary>
-
-॥2.42॥ no commentary.
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

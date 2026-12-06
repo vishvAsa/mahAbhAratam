@@ -626,16 +626,6 @@ Authority: source of knowledge. Scripture-Law: The scripture itself is the Law, 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/24_tasmAchChAstram.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.24॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥16.24॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 प्रह्लादादीनां देवत्वस्वभावनिवर्तकः । औपाधिकत्वात् । स्फटिकशौक्ल्यानिवर्तकलौहित्यवदिति भावः । तर्हि शापादिवैयर्थ्यमित्याशंक्य परिहरति ॥ किन्त्विति ॥ ततो देवानामसुरत्वाभावात् । देवत्वस्यानपगमेऽपि कुतोऽशोच्यत्वमित्यत आह ॥ मोक्षेति ॥ तदुपपादयति ॥ हरेरिति ॥ अनेनैव मा शुच इत्यस्य तात्पर्यं चोक्तं भवति ॥
@@ -896,7 +886,7 @@ Therefore let the Scriptures be thy authority, in determining what ought to be d
 
 done. Knowing what hath been declared by the ordinances of the Scriptures, thou oughtest to work in this world. (24)
 
-**तस्मात्** therefore; **शास्त्रं** Shâstra **प्रमाणं** authority; **ते** of thee; **कार्याकार्यव्यवस्थितौ = कार्यस्य च अकार्यस्य** **च व्यवस्थितौ** of duty, and, of non-duty, and, in the determination; **ज्ञात्वा** having known; **शास्त्रविधानोक्तं = शास्त्रस्य विधानेन उक्तं** of Shâstra, by the rule, spoken **कर्म** action **कर्तुम्** to do **इह** here; **अर्हसि** oughtest.
+**तस्मात्** therefore; **शास्त्रं** Shâstra **प्रमाणं** authority; **ते** of thee; **कार्याकार्यव्यवस्थितौ = कार्यस्य च अकार्यस्य** **च व्यवस्थितौ** of duty, and, of non-duty, and, in the determination; **ज्ञात्वा** having known; **शास्त्रविधानोक्तं = शास्त्रस्य विधानेन उक्तं** of Shâstra, by the rule, spoken **कर्म** action **कर्तुम्** to do **इह** here; **अर्हसि** oughtest.
 
 **
 </details>

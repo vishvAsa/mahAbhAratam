@@ -395,16 +395,6 @@ Not only will you have given up your duty and fame, but also,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/33_atha_chaittvamima.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.33॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.33॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Further, if, thou wilt not wage this righteous war, thou wilt be abandoning (losing) thine own duty (character) and honour, an thereby thou shalt incur sin.
@@ -436,11 +426,6 @@ A. The Lord tells Arjuna that he will further become ignominious.
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-2.33 See Comment under 2.37
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

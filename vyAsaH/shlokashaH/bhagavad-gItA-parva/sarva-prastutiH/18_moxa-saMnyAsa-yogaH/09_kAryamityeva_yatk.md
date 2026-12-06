@@ -812,11 +812,6 @@ Or thus: — An ignorant man may even suppose that, though the fruits of obligat
 ॥18.9॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.9॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ’त्यागो हि’ इत्युक्तं प्रपञ्च्यते-ऽनियतस्य’ इति । तत्र कर्मत्यागस्य स्वयमेव स्तूयमानत्वात् कथं मोहनिमित्तत्वमुच्यत इत्यत आह ॥ सङ्गेति ॥ स्वरूपत्यागस्यापि मोहनिमित्तत्वं कुतः? योनायमर्थः स्यादित्यत आह ॥ स्वेति ॥ ननु पुरुषार्थसाधने।पि कर्मणि दुःखसाधनमिति मिथ्याज्ञानेन तत्स्वरूपपरित्यागस्य राजसत्वकथनात् कथं तामसत्वमित्यत आह ॥ मोहमिति ॥ नोहं विनेति ॥ परत्रापीदं दुःखसाधनमिति मिथ्याज्ञानं विनेत्यर्थः । दुःखशब्देन शरीरायास उच्यत इत्यन्यथाप्रतीतिनिरासायाह ॥ दुःखेति ॥ केवलमिति ॥ शरीरायासद्वारा प्राप्तं न चेत्यर्थः । शरीरायास एवार्थः किं न स्यादित्यत आह ॥ कार्येति ॥ न केवलमन्यथा पुनरुक्तिप्रसङ्गादत्र दुःखशब्दो मानसदुःखार्थः । किन्तु तथा वचनाच्चेत्याह ॥ दुःखमिति ॥ अर्थविशेषविवक्षायामेवं ज्ञेयम् । तदभावे द्वयमपि शब्दद्वयेनोच्यत इति भावः ॥
@@ -855,11 +850,6 @@ A. The characteristics of him who is capable of such Sâtvika tyâga are:
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.9 See Comment under 18.11
 </details>
 </details>
 
@@ -987,7 +977,7 @@ He who performeth a prescribed action, saying, “ it cught to be done, " O Arju
 
 He who performeth a prescribed action, saying, “It ought to be done,” O Arjuna, relinquishing attachment and also fruit, that relinquishment is regarded as pure. (9)
 
-**कार्यम्** ought to be done; **इति** thus; **एव** even; **यत्** which; **कर्म** action; **नियतं** prescribed; **क्रियते** is done; **अर्जुन** 0 Arjuna; **संगं** attachment; **त्यक्त्वा** having abandoned; **फलं** fruit; **च** and; **एव** even; **सः** that; **त्यागः** abandonment; **सात्त्विकः** sâttvic;**मतः** is thought.
+**कार्यम्** ought to be done; **इति** thus; **एव** even; **यत्** which; **कर्म** action; **नियतं** prescribed; **क्रियते** is done; **अर्जुन** 0 Arjuna; **संगं** attachment; **त्यक्त्वा** having abandoned; **फलं** fruit; **च** and; **एव** even; **सः** that; **त्यागः** abandonment; **सात्त्विकः** sâttvic;**मतः** is thought.
 </details>
 </details>
 

@@ -723,11 +723,6 @@ A. If the mere desire to know Yoga be said to lead to Mukti, it would follow tha
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.44 See Comment under 6.45
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 पूर्वाभ्यासेन तेनैव ह्रियते ह्यवशोऽपि सन् ।  

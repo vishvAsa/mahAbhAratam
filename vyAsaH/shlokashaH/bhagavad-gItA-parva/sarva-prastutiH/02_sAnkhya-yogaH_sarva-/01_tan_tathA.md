@@ -228,16 +228,6 @@ Sanjaya said: “MaDhu-sudhana (Bhagavaan Sri-Krishna, who killed the demon Madh
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-2.1 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-2.1 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.1॥ No such translation is available. Translation starts from 2.10
@@ -366,16 +356,6 @@ To him who was thus overcome with pity and afflicted, and whose eyes were full o
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/01_tan_tathA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.1॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.1॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Sanjaya said :—To him (Arjuna), thus overcome with pity, with eyes dimmed with tears and grown despondent, Madhusudana spoke these words.
@@ -402,16 +382,6 @@ Sanjaya said :—To him (Arjuna), thus overcome with pity, with eyes dimmed with
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/01_tan_tathA.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥2.1॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-2.1 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 संजय उवाच
@@ -639,9 +609,9 @@ To him thus with pity overcome, with smartingbrimming eyes, despondent, Madhusû
 
 **Saṅjaya said:**
 
-To him thus with pity overcome, with smarting brimming eyes, despondent, Madhusûdana spake these words : (1)
+To him thus with pity overcome, with smarting brimming eyes, despondent, Madhusûdana spake these words : (1)
 
-**तं** to him; **तथा** thus; **कृपया** with pity; **आविष्टम्** penetrated; **अश्रुपूर्णाकुलेक्षणम् = अश्रुभिः पूर्णे च आकुले च ईक्षणे यस्य तंः** with tears, filled, and, restless (smarting), and, (two) eyes, whose, him; **विषीदतं** (to the) despondent; **इदं** this; **वाक्यम्** speech; **उवाच** spake; **मधुसूदनः** Madhusûdana.
+**तं** to him; **तथा** thus; **कृपया** with pity; **आविष्टम्** penetrated; **अश्रुपूर्णाकुलेक्षणम् = अश्रुभिः पूर्णे च आकुले च ईक्षणे यस्य तंः** with tears, filled, and, restless (smarting), and, (two) eyes, whose, him; **विषीदतं** (to the) despondent; **इदं** this; **वाक्यम्** speech; **उवाच** spake; **मधुसूदनः** Madhusûdana.
 </details>
 </details>
 

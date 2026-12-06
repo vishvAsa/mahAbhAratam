@@ -572,11 +572,6 @@ A. To impress that devotion to the Lord, and faith in His presence in every act 
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-17.26 See Comment under 17.27
-</details>
 </details>
 
 </div>

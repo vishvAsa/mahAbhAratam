@@ -737,11 +737,6 @@ A. Arjuna prays for pardon for his past faults towards the Lord of such glories.
 <div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/40_namaH_purastAdath.md">
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.40॥ No commentary.
-</details>
-
 <details><summary>शङ्करनारायणः</summary>
 
 11.39-40 Namo namah etc. Salutation and salutation : This repetition reveals the intensity of the devotion. What has been taught by the past chapters by the Bhagavat regarding His own intrinsic nature, Arjuna - witnessing the same by perception - declares it openly by way of devotional hymn. Hence, to comment on the hymn would symply amount to the repetition \[of what has already been said by us\]. Hence, let me (11.Ag.) abstain \[from commenting on it\].
