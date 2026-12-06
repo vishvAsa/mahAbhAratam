@@ -2,6 +2,11 @@
 title = "06 महाभूतान्यहङ्कारो"
 +++
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+[[५-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>Subba Rau</summary>
 
 By Rishis it is sung in many ways; by the different Vedas also separately and thoroughly proved to be true; by the words of Brahma Sutras full of reasoning.
@@ -16,6 +21,11 @@ A. The question about the modifications or vikaras of Kshetra is answered thus:
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 ‘तत्क्षेत्रम्’ इति प्रतिज्ञातमुच्यते– महाभूतानीति ॥ आकाशादीनि पञ्च महाभूतानि । अहङ्कारशब्देन महत्तत्त्वमपि ग्राह्यम् । बुद्धिर् अन्तःकरण-वृत्तिविशेषः । अव्यक्तं त्रिगुणात्मकं प्रधानम् । इन्द्रियाणि ज्ञानेन्द्रियाणि पञ्च, कर्मेन्द्रियाणि पञ्चेति दश, चशब्द इन्द्रियत्वानुकर्षणार्थः, मन इन्द्रियं चैकम् । इन्द्रियगोचरा इन्द्रियविषयाः शब्दस्पर्शरूपरसगन्धाः पञ्चेति, चतुर्विंशति तत्त्वानि क्षेत्रम् ॥ ६ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+[[५-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
