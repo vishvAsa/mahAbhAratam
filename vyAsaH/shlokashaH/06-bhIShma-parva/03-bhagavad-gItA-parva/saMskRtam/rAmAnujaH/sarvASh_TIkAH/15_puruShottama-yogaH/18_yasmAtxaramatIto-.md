@@ -226,3 +226,13 @@ Loka=Smṛiti, by reason of its seeing (inquiring or understanding) the meanings
 
 (Chaandhogya-Upanishath-8-12-3: He is Purushoththama, the Supreme-Person, who appears in His own nature,:“ एवम् एवैष सम्प्रसादो ऽस्माच् छरीरात् समुत्थाय परं ज्योतिः उपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते स उत्तम-पुरुषः …… “, is Uththama-Purusha).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yasmAth ksharam athItho’ham aksharAdh api chOththama: \|  
+> athO’smi lOkE vEdhE cha prathitha: purushOththama: \|\| 15.18
+
+**Word-by-word meanings:** aham – I; yasmAth – since; ksharam – kshara purusha (bound souls); athItha: – surpassing; aksharAth api – than akshara purusha (liberated souls); uththama: cha – being greater; atha: – due to that reason; vEdhE lOkE cha – in Sruthi and smruthi; purushOththama: – as purushOththama; prathitha: asmi – I am reputedly known.
+
+**Translation:** Since I am surpassing the kshara purusha (bound souls) and being greater than akshara purusha (liberated souls), I am reputedly known as purushOththama in Sruthi and smruthi.
+</details>

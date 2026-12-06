@@ -94,3 +94,13 @@ Whoso sees—that all actions proceed from the agency of matter in the manner pr
 
 (All acts are done by PrakRuthi means – as said in Bhagavad-Gita 13-20 that PrakRuthi is the cause of agency to the body and the sense-organs. Also, one has to realize that the Self being of the form of Pure Knowledge – Jnaana, is Not the doer, not the Kartha).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> prakruthyaiva cha karmANi kriyamANAni sarvaSa: \|  
+> ya: paSyathi thathAthmAnam akarthAram sa paSyathi \|\| 13.29
+
+**Word-by-word meanings:** sarvaSa: karmANi – all karmas (actions); prakruthA Eva kriyamANAni – are performed by the body which is an effect of matter; thathA – in the same manner; AthmAnam – AthmA (soul); akarthAram cha – not the doer of those actions; ya: paSyathi – one who sees; sa: paSyathi – only he sees (AthmA truly).
+
+**Translation:** Only he who sees that all karmas (actions) are performed by the body which is an effect of matter and in the same manner AthmA (soul) is not the doer of those actions, sees (AthmA truly).
+</details>

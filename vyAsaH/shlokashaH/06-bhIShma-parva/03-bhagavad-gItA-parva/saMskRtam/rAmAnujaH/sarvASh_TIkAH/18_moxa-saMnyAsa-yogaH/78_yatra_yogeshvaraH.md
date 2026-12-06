@@ -393,3 +393,13 @@ Sarve Janaa: sukhino Bhavanthu – samastha sanmangalaaNi santhu.
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathra yOgESvara: krishNO yathra pArthO dhanurdhara: \|  
+> thathra SrIr vijayO bhUthir dhruvA nIthir mathir mama \|\| 18.78
+
+**Word-by-word meanings:** yathra – where; yOgESvara: – one who commands all glories; krishNa: – krishNa (is present); yathra – where; dhanurdhara: – holding the bow; pArtha: – arjuna (is present); thathra – there; SrI: – all wealth; vijaya: – victory; bhUthi: – glories; nIthi: – virtues; dhruvA – (remain) well established; mama: mathi: – this is my opinion.
+
+**Translation:** Where there is krishNa who commands all glories, where there is arjuna who is holding the bow, all wealth, victory, glories and virtues remain well established; this is my opinion.
+</details>

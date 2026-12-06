@@ -162,3 +162,17 @@ How the moksha (salvation)-aspirer should go to war is explained :—
 
 (Not just that, the entire Paandava’s army is solely dependent on Arjuna and his victory is the victory of the Paandava-s. And if he does not fight, then the Paandava-s have lost the war without even giving a fight, and that is against his own Kshathriya-Dharma, fight-until-death - kill the opponents or get killed by them in a justified war).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> hathO vA prApsyasi svargam jithvA vA bhOkshyasE mahIm \|  
+> thasmAdh uththishta kaunthEya yudhdhAya krutha niSchaya: \|\| 2.37
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! hathO vA – if killed (in dharma yudhdham – righteous war); svargam – liberation; prApsyasE – you will attain; jithvA – if you won in the battle; mahIm – earth; bhOkshyasE – you will enjoy; thasmAth – thus; yudhdhAya – to fight; kruthaniSchaya: – with firm mind; uththishta: – arise
+
+**Translation:** Oh son of kunthI! if you are killed (in dharma yudhdham – righteous war), you will attain liberation. If you win in the battle, you will enjoy the earth. Thus arise with firm mind to fight.
+
+**Additional Notes:**
+
+Since svargam is explained as liberation in other pramANams such as upanishaths, and since krishNa is explaining liberation in this chapter, here svargam is to be considered as liberation.
+</details>

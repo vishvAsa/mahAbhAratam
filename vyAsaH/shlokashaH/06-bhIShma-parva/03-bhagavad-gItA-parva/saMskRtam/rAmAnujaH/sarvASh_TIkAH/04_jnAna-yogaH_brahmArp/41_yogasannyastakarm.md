@@ -87,3 +87,13 @@ No string of endless deeds, done by him, can ever bind such a person.
 
 (It is the Sanchitha-Karma, accumulated over the past Billions of lives, that binds all of us to this Samsaara. That person who renounces the Karma-Phalam, through the perfect practice of Karma-Yoga, is not bound by all actions done now and the past Karma-Phalam can also be wiped out by doing SaraNaagathi through an Aachaarya).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yOga sanyastha karmANam gyAna sanchinna samSayam \|  
+> Athmavantham na karmANi nibadhnanthi dhananjaya \|\| 4.41
+
+**Word-by-word meanings:** dhananjaya – Oh arjuna! yOga sanyastha karmANam – One who has abandoned mere karma on hearing the previously explained budhdhi yOga; gyAna sanchinna samSayam – one who is victorious due to his doubts cut by Athma gyAnam (knowledge about self); Athmavantham – one who has good heart; karmANi na nibadhnanthi – puNya and pApa karma (virtues and vices) do not bind him.
+
+**Translation:** Oh arjuna! puNya and pApa karma (virtues and vices) do not bind the one who has abandoned mere karma on hearing the previously explained budhdhi yOga, who is victorious due to his doubts cut by Athma gyAnam (knowledge about self) and who has good heart.
+</details>

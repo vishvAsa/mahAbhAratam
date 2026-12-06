@@ -367,3 +367,13 @@ Hence, because ‘body’ is of perishable nature, and because ātmā is of eter
 
 b) It is of the form of Knowledge, and c) it pervades the whole body it occupies. Whereas, the body which is perishable, is: a) it is a complex entity of many aggregates, b) the only purpose it serves is for the Soul to experience Karma-Phalam, c) it has so many parts that make it a body and d) it allows itself to be pervaded by the Soul. These bodies will serve the only purpose of experiencing all the Karma-Phalam that the Souls have to go through, as stated in BRuhadhaaraNyaka Upanishat – 4-4-5 as: “…. साधु-कारी साधुर् भवति, पाप-कारी पापो भवति, पुण्यः पुण्येन कर्मणा भवति पापः पापेन । ….” )
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anthavantha imE dhEhA nithyasyOkthA: SarIriNa: \|  
+> anASinO’pramEyasya thasmAdh yudhyasva bhAratha \|\| 2.18
+
+**Word-by-word meanings:** imE dhEhA: – the bodies that are visible; nithyasya – eternal (who does not have a beginning); anASina: – who is never destroyed; apramEyasya – being the chEthana (sentient) who is the enjoyer and different from the; achEthana (matter) that is enjoyed; SarIriNa: – for the AthmA; anthavantha: ukthA: – it is said (in SAsthram) that (since it is acquired to enjoy the fruits of the karma, once the karma is over) they get destroyed; bhAratha – oh descendant of bharatha clan! thasmAth – thus; yudhyasva – you fight
+
+**Translation:** Oh descendant of bharatha clan! For the AthmA who is eternal, indestructible and who is being the chEthana (sentient) who is the enjoyer and different from the achEthana (matter) that is enjoyed, it is said (in SAsthram) that (since it is acquired to enjoy the fruits of the karma, once the karma is over) these bodies that are visible get destroyed. Thus, you fight.
+</details>

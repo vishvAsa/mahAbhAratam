@@ -553,3 +553,19 @@ Arjuna said: “You are the Supreme Brahman (the Supreme Lord Sriman-Narayana, a
 
 (the SRuthi-s declare that the Supreme Lord Sriman-Narayana is the Aadhi-muulam of all these Universes, the Creator, Sustainer and the Destroyer - Thaiththiriiya-Upanishat - Bhrugu-Valli 3-1-1 as: “यतो वा इमानि भूतानि जायन्ते । येन जातानि जीवन्ति । यत् प्रयन्त्य् अभि-संविशन्ति । तद् विजिज्ञासस्व । तद् ब्रह्मेति ।“. Similarly, Thaiththiriiya-Upanishat 2-1-1 says that he who knows the Supreme-Lord Sriman-Narayana, attains that highest Sri-VaikunTam - “ब्रह्म-विद् आप्नोति परम्“. Mundaka-Upanishat 3-2-9 says that one who knows that Supreme Brahman attains that Supreme Brahman– “स यो ह वै तत् परमं ब्रह्म वेद ब्रह्मैव भवति …“. The Supreme Lord is also known as the Supreme Light as given in Chandhogya-Upanishat – 3-13-7 as: “अथ यद् अतः परो दिवो ज्योतिर् दीप्यते …“ and also Chandhogya-Upanishat 8-12-2 that attaining that Supreme Light, he appears with His own Form as: “… परं ज्योतिर् उपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते ॥8-12-2॥“. BRuhadhaaraNayaka-Upanishat 4-4-16 says that all the gods worship the Supreme Lord as light of all lights – “… तद् देवा ज्योतिषां ज्योतिः …”. Chandhogya-Upanishat 4-14-3 says that papa-karmas will not stick to him who knows the Lord, as water drops will not stick to a lotus leaf: “…. यथा पुष्कर-पलाश आपो न श्लिष्यन्त एवम् एवं-विदि पापं कर्म न श्लिष्यत इति …“. Also the same Chandhogya-Upanishat 5-24-3 says that all the sins of a knower of Brahma are burnt up as fire burns the fibres of red-cotton thrown on it – “तद् यथेषीका-तूलम् अग्नौ प्रोतं प्रदूयेतैवꣳ हास्य सर्व-पाप्मानः प्रदूयन्ते य एतद् एवं विद्वान् अग्निहोत्रं जुहोति”).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> param brahma param dhAma pavithram paramam bhavAn \| 10.12
+
+**Word-by-word meanings:** param brahma – as param brahma (the supreme brahman); param dhAma – as param jyOthi (the supreme light); paramam pavithram – known as parama pAvana (the supremely pure) (in Sruthi/vEdham); bhavAn – your highness
+
+**Translation:** Your highness is known as param brahma (the supreme brahman), param jyOthi (the supreme light) and as parama pAvana (the supremely pure) (in Sruthi/vEdham).
+
+> purusham SASvatham dhivyam AdhidhEvam ajam vibhum \|\| 10.12
+
+**Word-by-word meanings:** SASvatham dhivyam purusham – the eternally existing divine spirit; Adhi dhEvam – the primordial lord; ajam – one who does not take birth (as a result of material desire); vibhum – omnipresent.
+
+**Translation:** [You are known as] the eternally existing divine spirit, the primordial lord, the one who does not take birth (as a result of material desire) and omnipresent.
+</details>

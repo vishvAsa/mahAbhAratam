@@ -157,3 +157,13 @@ I am the Sāma-veda, the chief among the four Vedas, Ṛik, Yajus, Sāma and Ath
 
 (11 sense-organs are: 5 Jnaana-indhriyas - thvak, chakshu, Srothra, jihva and ghraana – skin, eyes, ears, tongue and nose; 5 Karma-indhriyas are vaak, paaNi, paadh, paayu and upasTha – mouth, hands, feet, excretory and genitals and the eleventh is Mind).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vEdhAnAm sAmavEdhO’smi dhEvAnAm asmi vAsava: \|  
+> indhriyANAm manaS chAsmi bhUthAnAm asmi chEthanA \|\| 10.22
+
+**Word-by-word meanings:** vEdhAnAm – among vEdhams; sAma vEdha: asmi – I am sAma vEdham (which is the best); dhEvAnAm – among dhEvathAs (celestial beings); vAsava asmi – I am indhra (the best among them); indhriyANAm – among the eleven senses; mana: cha asmi – I am the mind (which is the best); bhUthAnAm – for the creatures with intelligence; chEthAnA asmi – I am their intelligence.
+
+**Translation:** I am sAma vEdham (which is the best) among vEdhams; among dhEvathAs, I am indhra (the best among them); among the eleven senses, I am the mind (which is the best). I am the intelligence in the creatures with intelligence.
+</details>

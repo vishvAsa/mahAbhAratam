@@ -155,3 +155,13 @@ crossover gunas – all these three are thus answered. And ofcourse the main mea
 
 “They remain the same in pleasure and pain and only dwell on the Self / Super-Self. They treat a lump of dirt or a stone or gold as the same (all three – gold, stone or dirt are of NO value to them). They treat everyone in the same way, be the other person is dear to them or one who hates them. They are well-balanced and accept both blame and praise as the same - both praise and censure are taken on an equal disposition.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sama dhu:kha sukha: svastha: sama lOshtASma kAnchana: \|  
+> thulya priyApriyO dhIras thulya nindhAthma samsthuthi: \|\| 14.24
+
+**Word-by-word meanings:** sama dhu:kha sukha: – (one) who considers grief and joy equally; svastha: – who is engaged in the soul (self) only; sama lOshtASma kAnchana: – who considers a block of soil, stone or gold equally; thulya priya apriya: – who considers desirable and undesirable aspects equally; dhIra: – who is able to distinguish between body and soul; thulya nindhAthma samsthuthi: – who considers blame and praise equally.
+
+**Translation:** One who considers grief and joy equally, who is engaged in the soul (self) only, who considers a block of soil, stone or gold equally, who considers desirable and undesirable aspects equally, who is able to distinguish between body and soul, who considers blame and praise equally …. [continued in next SlOkam]
+</details>

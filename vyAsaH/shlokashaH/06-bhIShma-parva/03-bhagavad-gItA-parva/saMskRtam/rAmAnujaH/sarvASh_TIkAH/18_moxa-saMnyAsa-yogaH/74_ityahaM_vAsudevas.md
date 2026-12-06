@@ -73,3 +73,14 @@ Thus did I hear, etc: =I gathered this conversation—so wondrous as to set the 
 
 Sanjaya Said: “Thus, I heard in person, this wonderful (awe-inspiring) conversation between Bhagavaan Sri-Krishna (Vaasudheva - Vasudheva’s son), and Arjuna, the Mahaathma (one who sought shelter at the Holy Feet of Bhagavaan Sri-Krishna), which makes my hair stand on its end (horriplations - getting goose-bumps).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sanjaya uvAcha  
+> ithyaham vAsudhEvasya pArthasya cha mahAthmana: \|  
+> samvAdham imam aSrausham adhbhutham rOmaharshaNam \|\| 18.74
+
+**Word-by-word meanings:** sanjaya uvAcha – sanjaya says; ithi – in this manner; vAsudhEvasya – between krishNa, the son of vasudhEva; mahAthmana: pArthasya cha – arjuna who is a very wise person; imam – this; rOmaharshaNam adhbhutham; samvAdham – amazing conversation which causes goose bumps; aham aSrausham – I heard.
+
+**Translation:** In this manner, I heard this amazing conversation between krishNa, the son of vasudhEva and arjuna who is a very wise person, which causes goose bumps.
+</details>

@@ -235,3 +235,13 @@ As regards meditation being of the nature that ātma shall therein be regarded a
 
 (Chandhogya Upanishat 5-9-1 says that - in the fifth oblation, the waters will become Purusha - “इति तु पञ्चम्याम् आहुताव् आपः पुरुष-वचसो भवन्तीति…“ ॥)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> purusha: sa para: pArtha bhakthyA labhyas thvananyayA \|  
+> yasyAnthassthAni bhUthAni yEna sarvam idham thatham \|\| 8.22
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! bhUthAni – all entities; yasya – in which paramapurusha; anthassthAni – present inside; yEna – by whom; sarvam idham – all these thatham – pervaded; sa: para: purusha: – that supreme lord ananyA bhakthyA – exclusive devotion; labhya: – attainable
+
+**Translation:** Oh son of kunthI! In which paramapurusha (supreme lord) all entities are present inside, by whom all these [entities] are pervaded, that paramapurusha is attainable through exclusive devotion.
+</details>

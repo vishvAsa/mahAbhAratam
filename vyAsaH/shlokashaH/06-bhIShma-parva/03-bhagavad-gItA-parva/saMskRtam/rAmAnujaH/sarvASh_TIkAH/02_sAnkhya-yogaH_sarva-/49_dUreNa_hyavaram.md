@@ -169,3 +169,13 @@ Phala-hetavaḥ are those whose motive to act is reward. But such men are kṛpa
 
 (BuDhdhi-Yoga is evenness of mind. Anyone and everyone will be bound to samsaara by doing desire-motivated-karmas, leading to repeated cycles of Births-&-Deaths, with endless suffering and with no end in sight. Such people are miserable / pitiable, as we are all accumulating and adding more and more karma to the already accumulated Sanchitha-Karma, which will force us all to have an endless number of Births-&-Deaths. We already have enough Sanchitha-Karma for the next Millions of births and each time we take birth as a human or as a celestial, we are adding more and more Karma to that already existing Sanchitha-Karma, and this is not what intelligent people should do. Smart people will try to attain Salvation in this life itself, just after death).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhUrENa hyavaram karma budhdhi yogAdh dhananjaya \|  
+> budhdhau Saranam anvichcha krupaNA: palahEthava: \|\| 2.49
+
+**Word-by-word meanings:** dhananjaya – Oh arjuna! budhdhi yOgAth – karma (action) with intelligence; karma – (kAmya) karma aimed at worldly results (without such intelligence); dhUrENa avaram hi – isn’t it much inferior? (thus) budhdhau – In (aforementioned) budhdhi (intelligence); SaraNam anvichcha – take shelter; palahEthava: – those who are attached to worldly desires; krupaNA: – are samsAris (bound souls)
+
+**Translation:** Oh arjuna! Isn’t (kAmya) karma aimed at worldly results (without such intelligence) much inferior in comparison to karma (action) with intelligence? Thus, you take shelter In (aforementioned) budhdhi (intelligence). Those who are attached to worldly desires are samsAris (bound souls).
+</details>

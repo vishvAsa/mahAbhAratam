@@ -144,3 +144,13 @@ Therefore the self is eternal. It is stable, immovable and primeval. The meaning
 
 “No weapon can cleave, no fire (Agni) can burn, no water can wet and dissolve, no wind can dry (withered by wind) that immortal Soul (either in an embodied condition or otherwise, as the Soul is much more subtle compared to anything in this universe).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nainam chindhanthi SasthrANi nainam dhahathi pAvaka: \|  
+> na chainam klEdhayanthi ApO na Soshayathi mArutha: \|\| 2.23
+
+**Word-by-word meanings:** SasthrANi – weapons (like knife etc); Enam – this AthmA; na chindhanthi – cannot cut; pAvaka: – fire; Enam – this AthmA; na dhahathi – does not destroy by burning; Apa: – water; Enam – this AthmA; na klEdhayanthi – does not destroy by dissolving; mArutha: – wind; Enam – this AthmA; na SOshayathi – does not destroy by withering
+
+**Translation:** This AthmA is not destroyed by weapons (like knife etc) cutting it, by fire burning it, by water dissolving it and wind withering it.
+</details>

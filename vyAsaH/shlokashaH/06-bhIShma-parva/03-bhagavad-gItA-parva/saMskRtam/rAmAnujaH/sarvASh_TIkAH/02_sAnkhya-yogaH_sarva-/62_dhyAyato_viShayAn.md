@@ -175,3 +175,13 @@ To the person who dotes on sense-objects, union therewith is generated. From uni
 
 (Constant contemplation on the sense-objects is due to the subtle impressions from our past lives – vaasana-s. These vaasana-s are lingering in our minds, from the past Millions of births, from time immemorial. Brooding on sense-objects leads to attachment, which leads to a desire to enjoy those sense-objects and that leads to anger when we cannot get those sense-objects to enjoy, and ….).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhyAyathO vishayAn pumsa: sangas thEshUpajAyathE \|  
+> sangAth sanjAyathE kAma: kAmAth krOdhO’bhijAyathE \|\| 2.62
+
+**Word-by-word meanings:** vishayAn – on the sense objects which are Sabdham (sound), sparSa (touch), rUpa (form), rasa (taste), gandha (smell); dhyAyatha: – meditates upon (due to taste in them from time immemorial); pumsa: – for the individual (who is not meditating upon me); thEshu – in those sense objects; sanga: – attachment; upajAyathE – grows; sangAth – due to that attachment; kAma: – lust (that, without engaging in which, one finds it unbearable); sanjAyathE – occurs abundantly; kAmAth – due to that lust; krOdha: – anger; abhijAyathE – occurs more.
+
+**Translation:** For the individual (who is not meditating upon me) who meditates upon the sense objects which are Sabdham (sound), sparSa (touch), rUpa (form), rasa (taste), gandha (smell) (due to taste in them from time immemorial), his attachment in those sense objects grows; due to that attachment, lust (that, without engaging in which, one finds it unbearable) occurs abundantly; due to that lust, anger occurs more.
+</details>

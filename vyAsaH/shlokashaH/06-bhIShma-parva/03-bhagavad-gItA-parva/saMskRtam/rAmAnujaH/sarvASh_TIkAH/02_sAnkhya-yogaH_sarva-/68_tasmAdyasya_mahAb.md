@@ -74,3 +74,13 @@ The attainments of the man who has subjugated senses, and whose mind is in pure 
 
 “Therefore, O mighty-armed! (Arjuna) Wisdom (regarding the true nature of the Soul) is perfectly set for a person whose senses are restrained in every way, from following the sense-objects (if not, the mind goes astray, in all directions, with no aim at all, and will fail to reach the desired destination – Sri-VaikunTam, the Parama-Padham).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thasmAdh yasya mahAbhAhO nigruhIthAni sarvaSa: \|  
+> indhriyANIndhriyArthEbhyas thasya pragyA prathishtithA \|\| 2.68
+
+**Word-by-word meanings:** mahAbhAhO – Oh mighty armed! thasmAth – thus; yasya indhiryANi – whose sensory organs; indhriyArthEbhya: – from the worldly pleasures; sarvaSa:; nigruhIthAni – withdrawn in all manners; thasya – for him; pragyA – knowledge (about the self); prathishtithA – firmly established.
+
+**Translation:** Oh mighty armed! Thus, for those persons whose sensory organs are withdrawn from the worldly pleasures in all manners, their knowledge (about the self) becomes firmly established.
+</details>

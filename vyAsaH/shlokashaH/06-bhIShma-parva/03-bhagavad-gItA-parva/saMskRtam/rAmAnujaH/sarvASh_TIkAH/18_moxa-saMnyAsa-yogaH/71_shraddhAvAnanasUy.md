@@ -73,3 +73,13 @@ The mere hearing of our discourse by one of faith, by one from malice free, is e
 
 “Any person who listens to this Bhagavad-Gita, with Faith (earnestness) and without any jealousy (caviling), will certainly be released (from all samsaara-banDhana-s) and will reach the auspicious worlds of those who performed puNya-Karma-s (from those worlds, that person will practice Bhakthi-Yoga or will do SaraNaagathi to attain Liberation and reach Sri-VaikunTam to serve the Dhivya-Dhampathi-s, eternally).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SradhdhAvAn anasUyaScha SruNuyAdhapi yO nara: \|  
+> sO’pi mukthaS SubhAn lOkAn prApnuyAth puNya karmaNAm \|\| 18.71
+
+**Word-by-word meanings:** SradhdhAvAn – being desirous to hear; anasUyu: cha – being free from envy; ya: nara: – that man; SruNuyAth api – one who simply hears this SAsthram; sa: api – that man; muktha: – being freed (from the sins which are the hurdles to begin devotion towards me); puNya karmaNAm – (my) devotees who have performed many virtuous deeds; SubhAn lOkAn – auspicious assemblies; prApnuyAth – will reach.
+
+**Translation:** The man who is desirous to hear, who is free from envy, and who simply hears this SAsthram, being freed (from the sins which are the hurdles to begin devotion towards me), will reach the auspicious assemblies of (my) devotees who have performed many virtuous deeds.
+</details>

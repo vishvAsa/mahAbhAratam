@@ -117,3 +117,13 @@ Thus ends the 17th Chapter named SraDhdhaa-thraya-vibhaaga-Yoga, in the Upanisha
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aSradhdhayA hutham dhaththam thapas thaptham krutham cha yath \|  
+> asadhithyuchyathE pArtha na cha thath prEthya nO iha \|\| 17.28
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! aSradhdhayA krutham – performed without faith; yath – that; hutham – hOma (yagya, sacrifice); dhaththam – dhAnam (charity); yath thapa: cha thaptham – the penance which is performed (that); asath ithi uchyathE – is said to be as “asath”; thath – that; prEthya na – does not lead to mOksham (liberation); iha cha nO – does not lead to any materialistic benefit as well.
+
+**Translation:** Oh son of kunthI! That hOma (yagya, sacrifice), dhAnam (charity) and the penance which is performed (that) without faith is said to be as “asath”; that neither leads to mOksham (liberation) nor to any materialistic benefit.
+</details>

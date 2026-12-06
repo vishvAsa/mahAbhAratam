@@ -134,3 +134,13 @@ Sorrow not. As for thyself, thou belongest to the Divine lot, for art thou not P
 
 “The Divine disposition (nature that helps us to obey the Divine commands of Bhagavaan Sri-Krishna) seen in people is sure to lead us to attain Liberation (from the repeated cycles of Births-&-Deaths), whereas the demoniac nature (that makes us transgress the Dharma – the commands of Bhagavaan Sri-Krishna) will force us to worldly bondage (karma-banDhana-s that force us to have repeated Births-&-Deaths). O Paandava! (Arjuna, King Paandu’s son) Grieve not, you are born with Divine nature.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mA Sucha: sampadham dhaivIm abhijAthO’si pANdava \|\| 16.5
+
+**Word-by-word meanings:** pANdava – Oh son of pANdu! mA Sucha: – do not grieve (thinking “am I born as an asura?”); dhaivIm sampadham abhijAtha: asi – you are born as a dhEva (divine person) to fulfil the wealth of dhEvas.
+
+
+**Translation:** Oh son of pANdu! Do not grieve (thinking “am I born as an asura?”) You are born as a dhEva (divine person) to fulfil the wealth of dhEvas.
+</details>

@@ -135,3 +135,13 @@ Whoso,—these vile, evil, impure men,—antagonize Me, I hurl them, ever into t
 
 “Such demoniac people hate Me (Bhagavaan Sri-Krishna) and they are very cruel, and are the lowest among mankind. They are thrown into this Samsaara by Me (to undergo repeated cycles of Births-&-Deaths), into the wombs of demons again and again.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thAn aham dvishatha: krUrAn samsArEshu narAdhamAn \|  
+> kshipAmyajasram aSubhAn AsurIshvEva yOnishu \|\| 16.19
+
+**Word-by-word meanings:** dhvishatha: – having hatred towards me (as explained previously); krUrAn – being cruel; narAdhamAn – being lowly amongst men; aSubhAn – being inauspicious; thAn – those (demoniac people); aham – I; ajasram – continuously; samsArEshu – in births (which contain repeated birth, death, old-age and disease) (further, in that); AsurIshu Eva yOnishu – that too, in demoniac births; kshipAmi – I push them.
+
+**Translation:** I continuously push those (demoniac people) who are having hatred towards me (as explained previously), being cruel, being lowly amongst men, being inauspicious, in births (which contain repeated birth, death, old-age and disease), that too, in demoniac births.
+</details>

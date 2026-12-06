@@ -165,3 +165,13 @@ The cardinal features of satva etc., and their various impulses, through which o
 
 (False-Knowledge means that which is not the True Knowledge - understanding Dharma as ADharma and vice-versa, and sometimes called Vipariitha-Jnaana. Knowledge means the correct perception of things from the scriptural perspective. Delusion means erroneous knowledge, that can lead to Vipariitha-Jnaanam. Negligence means not-being-attentive to things that ought to be done and in the right way. Lethargy is postponing things that ought to be done and procrastination that sometimes may lead to, not doing at all, certain must-to-do things).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thamas thvagyAnajam vidhdhi mOhanam sarvadhehinAm \|  
+> pramAdhAlasya nidhrAbhis than nibadhnAthi bhAratha \|\| 14.8
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha! thama: thu – as for thamO guNam (quality of ignorance); agyAna jam – caused by misunderstanding the nature of entities; sarva dhEhinAm – for all AthmAs who have bodies; mOhanam – causes knowledge which is contrary to righteousness; vidhdhi – know that; thath – that; pramAdha Alasya nidhrAbhi: – causing carelessness, lethargy and sleep; nibadhnAthi – binds the AthmA.
+
+**Translation:** Oh descendant of bharatha! As for thamO guNam (quality of ignorance), know that it is caused by misunderstanding the nature of entities; and for all AthmAs who have bodies, it causes knowledge which is contrary to righteousness; it binds the AthmA by causing carelessness, lethargy and sleep.
+</details>

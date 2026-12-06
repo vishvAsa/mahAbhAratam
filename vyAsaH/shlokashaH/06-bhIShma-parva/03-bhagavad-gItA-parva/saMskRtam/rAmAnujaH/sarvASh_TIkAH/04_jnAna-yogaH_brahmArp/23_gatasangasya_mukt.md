@@ -114,3 +114,13 @@ And now, a higher view is presented, viz., the wisdom-aspect of work, by contemp
 
 (The 3 Great Aachaarya-s – Sri Sankara, Sri Raamaanuja and Sri MaDhva)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gatha sangasya mukthasya gyAnAvasthitha chEthasa: \|  
+> yagyAyAcharatha: karma samagram pravileeyathE \|\| 4.23
+
+**Word-by-word meanings:** gyAnAvasthitha chEthasa – one who is having a heart that is fully engaged in Athma gyAnam (knowledge about self); gatha sangasya – (as a result of that) being detached from other matters; mukthasya – (as a result of that) being liberated from such other matters; yagyAya – for karmas (actions ) such as yagya (sacrifice) etc; Acharatha: – one who engages in such actions; karma – all puNya (virtues) and pApa (vices) which were accumulated previously; samagram pravileeyathE – gets destroyed without a trace
+
+**Translation:** For the one who is having a heart that is fully engaged in Athma gyAnam (knowledge about self), is (hence) being detached from other matters and is (hence) being liberated from such other matters, who engages in karmas (actions ) such as yagya (sacrifice) etc, all puNya (virtues) and pApa (vices) which were accumulated previously get destroyed without a trace.
+</details>

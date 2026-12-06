@@ -307,3 +307,13 @@ He will not be bound, means: he will be delivered from them (the bounds of karma
 
 (An embodied Soul gets a body that is appropriate to what the Soul has to go through as Karma-Phalam. This Karma-Phalam is accrued over the past Billions of births, for which we all had attachment in all those past births and also because, the Karma-Phalam is never renounced in all those previous births. Someone born as rich or poor; born in a religious family or otherwise; etc.., should not be attributed to some kind of partiality on the part of Bhagvaan Sri-Krishna. That is how it is declared in the Brahma-Suuthra-s, 2-1-34 that “Vaishamya nairguNye na saapekshathvaath“. Similar view is given in the VishNu PuraaNa also in 1-4-51 that “nimiththamaathram evaayam srujyaanaam sarga karmaNi“ – that Bhagavaan Sriman-Narayana is the Operative Cause – Nimiththa-KaaraNa only, in the creation of all beings. Therefore, the various actions of Bhagavaan Sri-Krishna – like creation, maintenance and dissolution etc.., will not taint - contaminate Him in any way).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ithi mAm yO’bhijAnAthi karmabhir na sa badhyathE \|\| 4.14
+
+
+**Word-by-word meanings:** ithi – in this manner; mAm – me; ya: – whosoever; abhijAnAthi – knows well; sa: – he; karmabhi: – sins (which are hurdles for the commencement of karma yOga); na badhyathE – is not bound (it is implied that he will be relieved of such sins).
+
+**Translation:** Whosoever knows me well in this manner, he is not bound by the sins (which are hurdles for the commencement of karma yOga) (it is implied that he will be relieved of such sins).
+</details>

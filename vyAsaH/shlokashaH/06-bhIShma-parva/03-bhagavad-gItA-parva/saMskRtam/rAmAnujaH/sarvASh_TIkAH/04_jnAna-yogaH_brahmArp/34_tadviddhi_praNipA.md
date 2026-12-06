@@ -173,3 +173,14 @@ The nature of wisdom concerning the true nature of ātma, which becomes a matter
 
 (Manthram and manthra-arTham - the meaning of the Manthra that guarantees Salvation to all of us - the baDhdha-jiivaathma-s – the Souls that are bound by our Karma, should be obtained as UpadheSam from an Aachaarya, who obtained the same from His Aachaarya, and it goes on and on all the way upto the Supreme Lord Sriman-Narayana. That way a seeker of Salvation will establish a connection through the Aachaarya-Parampara, all the way to the Supreme Lord Sriman-Narayana. That is the reason why, Bhagavaan Sriman-Narayana, in His incarnations as Sri-Rama and Sri-Krishna, accepted the Aachaarya-s as His Guru-s - Sri Vasishta and Sri Viswaamithra in Sri-Raama-Avathaara and Sri Saandhiipani in Sri Krishna-Avathaara. Lord Sri Rama and Sri Krishna also served Their respective Aachaarya-s, gave Guru-dhakshiNa etc…, and showed by example, the need to obtain Manthra-UpadheSam from an Aachaarya).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thadhvidhdhi praNipAthEna paripraSnEna sEvayA \|  
+> upadhEkshyanthi thE gyAnam gyAninas thathvadharSina: \|\| 4.34
+
+
+**Word-by-word meanings:** praNipAthEna – by offering obeisances properly; paripraSnEna – by asking questions with proper attitude; sEvayA – by performing service; thath – that transcendental knowledge; vidhdhi – know (from gyAnis (wise)); thathva dharSina: – those who have realised the knowledge about self; gyAnina: – gyAnis; thE – to you; gyAnam – knowledge about self; upadhEkshyanthi – (being pleased by your worship etc) will instruct.
+
+**Translation:** Know (from gyAnis (wise)) that transcendental knowledge by offering obeisances properly, by asking questions with proper attitude and by performing service; those gyAnis who have realised the knowledge about self (being pleased by your worship etc) will instruct the knowledge about self to you.
+</details>

@@ -163,3 +163,13 @@ The difference of case employed, or changing from the ablative form (a-tapaskāy
 
 “This great Bhagavad-Gita should not be told to one who is not inclined to do proper meditation (austerities), who is not devoted to Bhagavaan Sri-Krishna, and to one who has not rendered service to the Aachaarya and certainly not to one who is envious of and looks for defects in Bhagavaan Sri-Krishna (the Supreme Lord Sriman-Narayana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> idham thE nAthapaskAya nAbhakthAya kadhAchana \|  
+> na chASuSrUshavE vAchyam na cha mAm yO’bhyasUyathi \|\| 18.67
+
+**Word-by-word meanings:** idham – this SAsthram (which was confidentially explained to you by me); thE – by you; athapaskAya na (vAchyam) – should not be told to one who has not performed penance; abhakthAya – for one who is not devoted (towards you and me); kadhAchana na (vAchyam) – should be told ever; aSuSrushavE cha – for one who is not desirous in hearing; na (vAchyam) – should not be told; mAm – me; ya: – one; abhyasUyathi – who hates (to him too); na vAchyam – should not be told.
+
+**Translation:** This SAsthram (which was confidentially explained to you by me) should not be told by you to one who has not performed penance; it should not be told ever to one who is not devoted (towards you and me); it should not be told to one who is not desirous in hearing; it should not be told to one who hates me too.
+</details>

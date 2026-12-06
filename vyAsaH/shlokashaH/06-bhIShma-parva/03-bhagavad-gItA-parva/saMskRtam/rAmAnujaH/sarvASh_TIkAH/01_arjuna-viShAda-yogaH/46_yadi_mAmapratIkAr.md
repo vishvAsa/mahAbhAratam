@@ -15,3 +15,13 @@ Immense benefit it would be to me if, unresisting and unarmed, I be killed on th
 
 “If the fully armed sons of DhRutharaashtra (the 100 Kaurava-s) should kill me (Arjuna) in this battle, myself (Arjuna) not retaliating and unarmed, that will be much better for me (Even though Arjuna thinks that he will be unarmed, a Kshathriya should never abandon his weapons and must be with a weapon until his last minute).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhi mAmaprathIkAramaSasthram SasthrapANaya: \|  
+> dhArtharAshtrA raNEhanyus thanmE kshEmatharambhavEth \|\| 1.46
+
+**Word-by-word meanings:** raNE – in the battle field; aprathIkAram – being the one who would not take revenge (for the offenses committed towards me); aSasthram – being unarmed; mAm – me; SasthrapANaya: – those who are armed; dhArtharAshtrA: – dhuryOdhana et al; yadhihanyu: – if they kill; thath – that killing; mE – for me; kshEmatharam bhavEth – would benefit me.
+
+**Translation:** It would benefit me, if dhuryOdhana et al who are armed would kill me who is being the one who would not take revenge (for the offenses committed towards me) and unarmed in the battle field.
+</details>

@@ -120,3 +120,13 @@ Among the mountains crowned with peaks, I am Meru.
 
 (Lord Sri-Krishna’s AmSa-s are Sankara, Kubera, Agni and Mount Meru)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rudhrANAm SankaraS chAsmi viththESO yaksharakshasAm \|  
+> vasUnAm pAvakaS chAsmi mEru: SikhariNAm aham \|\| 10.23
+
+**Word-by-word meanings:** rudhraNAm – among the 11 rudhras; Sankara cha asmi – I am Siva (who is their leader); yaksha rakshasAm – among yakshas and rAkshsasas; viththESa: (asmi) – I am kubEra (the presiding deity for wealth); vasUnAm – among the 8 vasus; pAvaka: cha asmi – I am pAvaka (who is the best); SikariNAm – among the mountains which have amazing peaks; mEru: (asmi) – I am mEru.
+
+**Translation:** Among the 11 rudhras, I am Siva (who is their leader). Among yakshas and rAkshsasas, I am kubEra (the presiding deity for wealth). Among the 8 vasus, I am pAvaka (who is the best). Among the mountains which have amazing peaks, I am mEru.
+</details>

@@ -276,3 +276,14 @@ In all the three worlds,[^gov_3_22_1] where I could, by mere will, be present in
 
 (The words “thrishu lokeshu“ is not referring to just three worlds, but all the 6 Upper-worlds above Bhu-Loka, the Bhu-Loka and all the 7 Lower-worlds, 14 worlds all-together – 6 worlds above the Bhu-Loka – Bhuvar, Suvar, Mahar, Thapo, Jana, and Brahma-Loka-s, the Bhu-Loka and the 7 Lower-worlds – Athala, Vithala, Suthala, Thalaathala, Rasaathala, Mahaathala and PaathaaLa Loka-s, are the 14 worlds).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na mE pArthAsthi karthavyam thrishu lokEshu kinchana \|  
+> nAnavAptham avApthavyam vartha Eva cha karmaNi \|\| 3.22
+
+**Word-by-word meanings:** [hE] pArtha – Oh son of kunthI! thrishu lOkEshu – (born in) three types of species [dhEva (celestial beings), manushya (human beings), thiryak (animals)]; mE – for me, who is the sarvESvara; karthavyam – duty that must be performed; kinchana – anything; na asthi – not present; (this is because) anavAptham – that which is not fulfilled; avApthavyam – to be attained (by performing an action); kinchana – anything; na asthi – not present; cha – still; karmaNi – in actions (pertaining to the varNASrama dharma of my births); vartha Eva – I am engaged.
+
+
+**Translation:** Oh son of kunthI! For me, who is the sarvESvara (born) in three types of species, there is no duty that must be performed; (this is because) I have nothing to be attained (by performing an action) which is not fulfilled [yet]. Still I am engaged in actions (pertaining to the varNASrama dharma of my births).
+</details>

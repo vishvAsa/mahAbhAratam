@@ -133,3 +133,13 @@ That whatsoever be the image present in the last thought of the meditator, that 
 
 (anthya-kaala Hari naama smaraNa is the deciding factor that guarantees Salvation to all beings. If NOT, all of us, after going through the routine sufferings in Hell - Naraka-yaathana-s and enjoyment in heavens - Swarga-bhoga-s, will take birth again, to go through our Karma-Phalam. This process continues birth-after-birth, until we attain Salvation. According to Sri-Vaalmiiki RaamaayaNa, King DhaSaraTha, father of Lord Sri-Raama, attained only heavens but not Salvation, may be because he did not have that last moment Hari-Naama smaraNa and he might have breathed his last either in his sleep or in a coma and did not think of Sri-Raama in the last moments before his Soul left his body. But for anyone and everyone who do SaraNaagathi, Bhagavaan Varaaha Swamy assured that He will think of them and take them to Sri-VaikunTam, even if they were to die in their sleep or in a coma and could not think of the Supreme Lord Sriman-Narayana in their last moments).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anthakAlE cha mAm Eva smaran mukthvA kaLEbaram \|  
+> ya: prayAthi sa madhbhAvam yAthi nAsthyathra samSaya: \|\| 8.5
+
+**Word-by-word meanings:** antha kAlE cha – even during the last moments (while attaining the desired results); ya: – whosoever; mAm Eva smaran – meditating upon me (along with his desired results); kaLEbaram thyakthvA prayAthi – sheds his body; sa: – he; madhbhAvam yAthi – attains my state; athra – in this; samSaya: na asthi – no doubt
+
+**Translation:** Whosover sheds his body meditating upon me (along with his desired results) even during the last moments (while attaining the desired results), attains my state; no doubt in this.
+</details>

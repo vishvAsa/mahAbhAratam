@@ -111,3 +111,14 @@ I am Death, the great Depriver of all life. And I am the act known as Birth of a
 
 (We are all scared of Death, as it brings everything to an end. But, Surprisingly, the so called death- MRuthyu, lives eternally in the world of the god of death – Yama-loka. As stated in the PuraaNa-s, it is Rudhra who brings all the worlds to an end, and Yama, the god-of-death, takes away the Soul from the body with Yama-Paasa – the rope, used to pull the Soul).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mruthyu: sarvaharaS chAham udbhavaS cha bhavishyathAm \|  
+> kIrthi: SrIr vAk cha nArINAm smruthir mEdhA dhruthi: kshamA \|\| 10.34
+
+**Word-by-word meanings:** sarvahara – robbing the lives of all creatures; mruthyu cha aham – I am death; bhavishyathAm – for the creatures which are created; udhbhava cha – the act of creation; aham – I am; nArINAm – among women; SrI: – SrIdhEvi, SrI mahAlakshmi (who is the head); kIrthi – kIrthi dhEvi (presiding deity for fame); vAk – vAk dhEvi (presiding deity for speech); smruthi: – smruthi dhEvi (presiding deity for memory); mEdhA – mEdhA dhEvi (presiding deity for intellect); dhruthi: – dhruthi dhEvi (presiding deity for courage); kshamA cha – kshamA dhEvi (presiding deity for forbearance); aham – I am.
+
+
+**Translation:** I am death which robs the lives of all creatures and the act of creation for the creatures which are created; among women I am SrIdhEvi, SrI mahAlakshmi (who is the leader), kIrthi dhEvi (presiding deity for fame), vAk dhEvi (presiding deity for speech), smruthi dhEvi (presiding deity for memory), mEdhA dhEvi (presiding deity for intellect), dhruthi dhEvi (presiding deity for courage) and kshamA dhEvi (presiding deity for forbearance).
+</details>

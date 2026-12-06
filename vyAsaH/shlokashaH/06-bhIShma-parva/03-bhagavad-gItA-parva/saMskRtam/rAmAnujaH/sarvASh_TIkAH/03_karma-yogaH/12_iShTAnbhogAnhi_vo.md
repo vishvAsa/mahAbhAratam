@@ -184,3 +184,13 @@ The same subject is continued:—
 
 (it is the Supreme Lord Sriman-Narayana, the Supreme Lord of all gods, who is blessing us all with all our daily needs - food, water, air, heat, light etc..,. Anything that we enjoy without offering them to Him, will make us only thieves and we will be ending up in Naraka-loka, to go through that paapa-phalam. So, we all should at least say KrishNaarpaNam, before we eat, before we drink even water or give to charity etc.., ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ishtAn bhogAn hi vO dhEvA dhAsyanthE yagyabhAvithA: \|  
+> thair dhaththAn apradhAyaibhyO yO bhunkthE sthEna Eva sa: \|\| 3.12
+
+**Word-by-word meanings:** yagya bhAvithA: dhEvA: – dhEvas worshipped by sacrifices; va: – for you; ishtAn – what is required (for their worship subsequently); bhOgAn – raw materials to be used; dhAsyanthE – will give; thai: – by those dhEvas; dhaththAn – materials which were given (to worship them); Ebhya: – to these dhEvas; apradhAya – not offering to them (by sacrifices to them); ya: – one who; bhunkthE – enjoys himself; sa: – he; sthEna: Eva – verily a thief.
+
+**Translation:** “dhEvas worshipped by sacrifices will give you raw materials which are required (for their worship subsequently); one who enjoys those materials himself instead of offering them to these dhEvas, is verily a thief”.
+</details>

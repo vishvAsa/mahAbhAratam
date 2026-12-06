@@ -15,3 +15,13 @@ The heroic Uttamaujas, the dauntless Saubhadrafootnote{The son of Subhadra and A
 
 “The mighty YuDhaamanyu, the valiant Uththamauja (both YuDhaamanyu and Uththamauja are the valiant Kings of Paanchaala and the Body-Guards of Arjuna), Abhimanyu (Arjuna and Subhadhra’s son) and the five Upa-Paandava-s (5 sons of Dhraupadhi with the 5 Paandava-s), each of them a Maha-Ratha (each capable of fighting alone against 100,000 archers)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yudhAmanyuScha vikrAntha uththamaujAScha vIryavAn \|  
+> saubhadhrO dhraupadhEyAScha sarva Eva mahArathA: \|\| 1.6
+
+**Word-by-word meanings:** vikrAntha: – victorious; yudhAmanyu:cha – and yudhAmanyu; vIryavAn – one who has valour; uththamaujA:cha – King named uththamaujA; saubhadhra: – abhimanyu, the son of subhadhrA; dharaupadhEyA: – the 5 sons of dhraupadhi who are called young-pANdavas; sarva Eva – all; mahArathA: – are mahArathas (great warriors – mahAratha is a title for great warrior).
+
+**Translation:** Victorious yudhAmanyu, King named uththamaujA who has valour, abhimanyu, the son of subhadhrA, the 5 sons of dhraupadhi who are called young-pANdavas are all mahArathas.
+</details>

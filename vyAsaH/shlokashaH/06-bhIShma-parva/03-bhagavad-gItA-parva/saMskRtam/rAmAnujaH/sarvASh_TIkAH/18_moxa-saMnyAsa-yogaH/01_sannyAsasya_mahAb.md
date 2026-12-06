@@ -197,3 +197,14 @@ Arjuna asked: “O mighty-armed HRushiikeSa! (the Lord of all senses, Bhagavaan 
 
 (Thyaaga is glorified in Mahaa-NaaraayaNa-Upanishat 5-14 as: “ … न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वम् आनशुः ।“. The same Mahaa-NaaraayaNa- Upanishat also glorifies Samnyaasa in 5-15 (and exactly the same verse is also found in Mundaka-Upanishat 3-2-6):…. वेदान्त-विज्ञान-विनिश्चितार्थाः संन्यास-योगाद् यतयः शुद्ध-सत्त्वाः । ते ब्रह्म-लोके तु परान्त-काले परामृताः परिमुच्यन्ति सर्वे ॥ ….”).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> sanyAsasya mahAbAhO thathvam ichchAmi vEdhithum \|  
+> thyAgasya cha hrushIkESa pruthak kESi nishUdhana \|\| 18.1
+
+**Word-by-word meanings:** mahAbAhO – Oh mighty armed! hrushIkESa – Oh one who controls the senses! kESi nishUdhana – Oh killer of demon kESi! sanyAsasya – about sanyAsa (renunciation which is explained as the means for mOksham in upanishaths); thyAgasya cha – about thyAga (sacrifice); thathvam – truth; pruthak vEdhithum – to know if they are different from each other (or the same); ichchAmi – I desire.
+
+**Translation:** Oh mighty armed! Oh one who controls the senses! Oh killer of demon kESi! I desire to know the truth of sanyAsa (renunciation, which is explained as the means for mOksham in upanishaths) and thyAga (sacrifice) and if they are different from each other (or the same).
+</details>

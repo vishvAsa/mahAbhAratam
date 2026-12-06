@@ -192,3 +192,13 @@ Now the topic of wisdom,—as alluded to in :
 
 (This Soul is all-pervading, not limited to any particular area or space, and can accept the body of a god or human being or an animal or a plant / tree. A Soul cannot remove the suffering of another person like his / her son or daughter, nor can the Soul take away the happiness of another person whom this body hates. Because the Knowledge is enveloped by ignorance, due to the accumulated Karma-s from the past Millions of lives over the past Trillions of years, each of us are deluded by the false notion that the body is the Soul. What do we mean when we say – I am angry with you – the body or the Soul ? Who is that I that is angry with and who is that you with whom that I is angry with ? Both words I & You are simply two bodies only, but not the two Souls).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nAdhaththE kasyachith pApam na chaiva sukrutham vibhu: \|  
+> agyAnAnEnAvrutham gyAnam thEna muhyanthi janthava: \|\| 5.15
+
+**Word-by-word meanings:** vibhu: – the jIvAthmA which can permeate in many places; kasyachith pApam – the sins of (those who are dear to him like son et al); na Eva AdhaththE – does not remove; (kasyachith) sukrutham cha – the joy of (those who are hated by him like enemy et al); na Eva AdhaththE – does not remove; gyAnam – (his) knowledge; agyAnEna – by the hurdles which are the previously committed sins; Avrutham – concealed; janthava: – jIvAthmAs who are encaged in the bodies such as dhEva, manushya etc; thEna – due to such previously committed sins; muhyanthi – become deluded (with confusing body as soul etc)
+
+**Translation:** The jIvAthmA which can permeate in many places does not remove the sins or merits (of those who are dear to him like son et al or those who are hated by him like enemy et al respectively). jIvAthmAs, whose knowledge is concealed by the hurdles which are the previously committed sins, who are encaged in bodies [forms] such as dhEva, manushya etc., due to such previously committed sins, become deluded (with confusing body as soul etc).
+</details>

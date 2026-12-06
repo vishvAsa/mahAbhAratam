@@ -129,3 +129,13 @@ Or, if the phrase be read as ‘*ātmā param samāhitaḥ*’, it would mean: �
 
 (All Dualities are not worth worrying about for a pure devotee, compared to enjoying Bhagavaan Sri-Krishna as Antharyaami and serving the Supreme Lord Sri-Krishna as His eternal servant, either here on Earth or anywhere in the Universe. Such devotees are not worried about Salvation or rebirth if it happens, when, where and how).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> jithAthmana: praSAnthasya paramAthmA samAhitha: \|  
+> SIthOshNa sukha dhu:khEshu thathA mAnAvamAnayO: \|\| 6.7
+
+**Word-by-word meanings:** SIthOshNa sukha dhu:khEshu – in cold-heat, joy-sorrow; thathA – in the same manner; mAna avamAnayO: – and in honour, dishonor; jithAthmana: – having unaffected mind; praSAnthasya – (in the mind of) one who is having control over sensory organs; AthmA param – jIvAthmA alone; samAhitha: – well placed
+
+**Translation:** In the mind of one who is having an unaffected mind in cold-heat, joy-sorrow and in honour-dishonour and who is having control over sensory organs, jIvAthmA alone is well placed.
+</details>

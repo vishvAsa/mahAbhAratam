@@ -19,3 +19,13 @@ Things are now viewed in another way :—
 
 “O Arjuna! (Bharatharshabha, the great in the Bharatha-vamSa) I am (Bhagavaan Sri-Krishna) the strength of the strong, without any desires and attachments. In all living entities, I am (Bhagavaan Sri-Krishna) the desire that is not forbidden by Dharma (the right code of conduct, which is not against Dharma as given in the Vedhic Scriptures).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> balam balavathAm chAham kAmarAgavivarjitham \|  
+> dharmAvirudhdho bhUthEshu kAmo’smi bharatharushabha \|\| 7.11
+
+**Word-by-word meanings:** bharatha rushabha – Oh best among the descendants of bharatha! aham – I; balavathAm – of the strong; kAma rAga vivarjitham balam (asmi) – am the strength which keeps them away from lust; bhUthEshu – in all creatures; dharmAvirudhdha: – unconflicting with dharma (virtue); kAma: asmi – I am the desire.
+
+**Translation:** Oh best among the descendants of bharatha! I am the strength of the strong [persons] which keeps them away from lust. I am the desire which is unconflicting with dharma (virtue) in all creatures.
+</details>

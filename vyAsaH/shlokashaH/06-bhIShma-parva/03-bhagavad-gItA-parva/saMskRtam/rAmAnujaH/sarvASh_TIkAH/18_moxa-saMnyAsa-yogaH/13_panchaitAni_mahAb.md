@@ -217,3 +217,13 @@ This Vaidika-sense is verily that which conclusively regards, Paramātma alone a
 
 (Saankhya means intelligent reasoning, and Saankhya-krithaantha means that which is determined after intelligent reasoning, in accordance with the Vedic Scriptures. That the Supreme-Self – the Supreme Lord Sriman-Narayana alone is the real Agent working through the body, the senses, the PraaNa-s and the Self, is well explained in vedhic Texts - BRuhadhaaraNyaka-Upanishat 3-7-22 as: “ … यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानꣳ शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> panchaithAni mahAbAhO kAraNAni nibOdha mE \|  
+> sAnkhyE kruthAnthE prOkthAni sidhdhayE sarvakarmaNAm \|\| 18.13
+
+**Word-by-word meanings:** mahAbAhO – Oh mighty armed! sAnkhyE kruthAnthE – while determining the truth using true knowledge in line with vEdham; sarva karmANAm sidhdhayE – to fulfil all actions; prOkthAni – the said; EthAni pancha kAraNAni – these five causes; mE – from me; nibOdha – learn.
+
+**Translation:** Oh mighty armed! Learn from me these five causes which are said to be required to fulfil all actions, while determining the truth using true knowledge in line with vEdham.
+</details>

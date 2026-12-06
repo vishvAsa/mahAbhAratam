@@ -197,3 +197,13 @@ Loka=world, because it is seen (lokyate). Such worlds are three in number viz: (
 
 (The three-fold worlds are: first world is that of the Insentient Matter – achethana PrakRuthi, second world is that of the Sentient Souls conjoined with matter as bound souls – baDhdha-Jiivaathma-s – Chethana-s, and the third world is that of Liberated Souls – muktha-Jiivaathma-s. That Supreme-Soul is different from Achethana, BaDhdha-s and Muktha-s - insentient matter, Bound-Souls and Liberated-Souls, and He is the Supreme Lord of all these three worlds of beings, Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> uththama: purushas thvanya: paramAthmEthyudhAhrutha: \|  
+> yO lOkathrayam AviSya bibharthyavyaya ISvara: \|\| 15.17
+
+**Word-by-word meanings:** ya:thu – one who is; lOka thrayam – three types of entities [of the world] viz achith (matter), badhdha jIvAthmAs (bound souls) and mukthAthmAs (liberated souls); AviSya – pervading; bibharthi – supporting (them); (he is) avyaya: – indestructible; ISvara: – controller; paramAthmA ithi udhAhrutha: – known (from SAsthram) as paramAthmA; uththama: purusha: – the supreme person (due to these reasons); anya: – distinct (from previously explained kshara and akshara purushas)
+
+**Translation:** But the one who is pervading and supporting the three types of entities [of the world] viz achith (matter), badhdha jIvAthmAs (bound souls) and mukthAthmAs (liberated souls), who is indestructible and is the controller, who is known (from SAsthram) as paramAthmA, is the supreme person (due to these reasons) and is distinct (from previously explained kshara and akshara purushas).
+</details>

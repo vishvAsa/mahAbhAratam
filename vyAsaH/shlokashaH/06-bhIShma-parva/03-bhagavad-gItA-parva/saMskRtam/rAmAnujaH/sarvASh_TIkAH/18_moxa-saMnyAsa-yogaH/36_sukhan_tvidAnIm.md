@@ -111,3 +111,12 @@ The same (Happiness) is now examined:—
 
 “O Bharatharshabha! (Arjuna, the best in the Bharatha-VamSa) Listen from Me, the three categories of pleasure (sukham), in which people rejoice by practicing for a long time and in which they come to the end of all their pain (pain due to living long in this material world, Samsaara, with unending cycles of Births-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> abhyAsAdh ramathE yathra dhu:khAntham cha nigachchathi \|\| 18.36
+
+**Word-by-word meanings:** yathra abhyAsAth – being used to the happiness for long; ramathE – attaining great delight; dhu:khAntham cha ni gachchathi – ending all the pains in this samsAram.
+
+**Translation:** With the happiness that one is used to and attaining great delight [due to that happiness], and ending all the pains in this samsAram …
+</details>

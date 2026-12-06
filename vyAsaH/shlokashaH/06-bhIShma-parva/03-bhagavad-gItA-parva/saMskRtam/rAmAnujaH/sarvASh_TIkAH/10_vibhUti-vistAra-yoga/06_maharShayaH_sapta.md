@@ -180,3 +180,14 @@ Bhṛigu, etc and the Manus are followers after My ideals. Hence they are those 
 
 “The great seven sages of olden times (Bhrugu, Mariichi, Pulasthya, Pulaha, Krathu, Athri and VasishTa) and also the four Manus (Brahma-SaavarNa, Rudhra-SaavarNa, Dharma-SaavarNa and Dhaksha-Saavarna, begotten by Brahma, Rudhra, Dharma and Dhaksha), all having My own mental disposition (they act according to Bhagavaan Sri-Krishna’s Will), were born of the mind of Brahma. All these beings (gods, humans, animals and trees) in all these worlds descended from them, as their progeny.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> maharshaya: saptha pUrvE chathvArO manavas thathA \|  
+> madhbhAvA mAnasA jAthA yEshAm lOka imA: prajA: \|\| 10.6
+
+
+**Word-by-word meanings:** pUrvE – from the first manvanthra (reign of a manu); mAnasA – created by the mind (of brahmA); saptha maharshaya – seven great sages (starting with bhrugu); thathA – in the same manner; chathvAra manava – four manus; madh bhAvA – are engaged in following my will; yEshAm lOkE – descendants of those; imA: prajA jAthA – the creations who are present now, originated from.
+
+**Translation:** All creations who are present now, originated from and are descendants of seven great sages and four manus who were created by the mind (of brahmA), right from the first manvanthra [which occurs at the beginning of every day of brahmA], are engaged in following my will.
+</details>

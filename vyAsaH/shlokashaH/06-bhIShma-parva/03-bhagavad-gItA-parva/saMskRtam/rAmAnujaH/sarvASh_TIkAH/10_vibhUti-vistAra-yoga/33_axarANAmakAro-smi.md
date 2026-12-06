@@ -133,3 +133,13 @@ I am the Creator of all, viz: Dhātṛi = Hiraṇyagarbha = the four-faced (Demi
 
 (dhvandhva - where meaning of both words is equally important - copulative compound-words - like – Rama-Krishna; happiness-distress; rich-poor, summer-winter, hot-cold etc.., . The SRuthi-s declare in Aithareya-BraahmaNa that “Akaarovai sarva vaak” – and that is the reason why even the Greatest Ashtaakshara Manthram is given with “AM” instead of with PraNavam - OM, at the time of SamaaSrayanam in the very orthodox Sri-VaishNava saampradhaayam, for all those mumukshus who are anupaniithaas - those who are not doing Gaayathri-japam as prescribed in the SRuthi. Vishnu PuraaNa declares that: “anaadhir Bhagavaan kaala: naanthosya dhvija vidhyathe“ – Bhagavaan Sri-Krishna is the imperishable Time, with neither a beginning nor an end – aadhi-maDhya-antha rahitha is the Supreme Lord Sriman-Narayana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aksharANAm akAro’smi dhvandhva: sAmAsikasya cha \|  
+> aham evAkshaya: kAlO dhAthAham viSvathOmukha: \|\| 10.33
+
+**Word-by-word meanings:** aksharANAm – among alphabets; akAra asmi – (I am) akAram (“a”); sAmAsikasya cha – among compound word formations; dhvandhva asmi – I am dhvandhva samAsam (compound word with importance to both words in the formation); akshaya kAla – endless time; aham Eva – I am only; viSvathOmukha – one who is having a face for each of the four directions; dhAthA – brahmA the creator (of entities within the universe he controls); aham – I am
+
+**Translation:** Among alphabets, I am akAram (“a”); among compound word formations, I am dhvandhva samAsam (compound word with importance to both words in the formation); I am the endless time and I am brahmA the creator (of entities within the universe he controls) who is having a face for each of the four directions.
+</details>

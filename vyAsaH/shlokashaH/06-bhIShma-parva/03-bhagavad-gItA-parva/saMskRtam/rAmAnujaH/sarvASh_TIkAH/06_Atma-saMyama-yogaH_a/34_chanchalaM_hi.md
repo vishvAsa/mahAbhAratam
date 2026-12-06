@@ -116,3 +116,14 @@ Thou hast thus need to teach me the way how to control the mind.
 
 “O Krishna! This mind is always unsteady (very very fickle), and also very dangerous, powerful (constantly tormenting a person) and stubborn. To restrain the mind is as difficult (almost impossible) as someone trying to control the wind (none could do it).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> chanchalam hi mana: krishNa pramAthi balavadh dhrudam \|  
+> thasyAham nigraham manyE vAyOr iva sudhushkaram \|\| 6.34
+
+
+**Word-by-word meanings:** hi – because; mana: – mind is; chanchalam – (naturally) wavering; balavath – strong (hence); pramAthi – bewildering; dhrudam – firm (in pulling us towards worldly pleasures). thasya nigraham – restraining it; vAyO: iva – like controlling a fierce storm; su dhushkaram – very difficult to do; aham manyE – I think
+
+**Translation:** [contd… from previous SlOkam] Because, mind is (naturally) wavering, strong and hence bewildering and firm (in pulling us towards worldly pleasures). I think that it is very difficult to restrain it, like controlling a fierce storm.
+</details>

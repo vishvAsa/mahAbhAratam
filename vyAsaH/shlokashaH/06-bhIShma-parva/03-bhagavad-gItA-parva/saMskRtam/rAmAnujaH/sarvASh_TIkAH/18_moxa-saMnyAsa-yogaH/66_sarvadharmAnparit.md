@@ -1082,3 +1082,23 @@ Mahaathma Sri Vedhaantha DeSika explains briefly, how a person should prepare fo
 
 10: The Lord of Sri Mahaa-Lakshmi, the Supreme Lord Sriman-Narayana made me entrust the responsibility of my protection to Himself. Now that, this SaraNaagathi (Bhara-Nyaasam, Prapaththi or Surrender) at His Holy-Feet, along with the five accessories (doing only those things that are favourable to Sri-Hari, not doing anything that is not favourable to Sri-Hari, having absolute faith in Sri-Hari, Accepting Sri-Hari as our only lord for our protection and realizing our utter helplessness to protect ourselves) is done, I am absolutely free from all burden (of protecting myself, and I am care-free).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarva dharmAn parithyajya mAm Ekam SaraNam vraja \|  
+> aham thvA sarva pApEbhyO mOkshayishyAmi mA Sucha: \|\| 18.66
+
+**Word-by-word meanings:** sarva dharmAn – all means; parithyajya – renouncing fully; mAm Ekam – only me; SaraNam – as means; vraja – consider; aham – I; thvA – you; sarva pApEbhya: – all sins; mOkshayishyAmi – will free; mA Sucha: – do not grieve.
+
+**Translation:** Fully renouncing all means, consider me as your only means; I will free you from all sins; do not grieve.
+
+**Note:** emperumAnAr (SrI rAmAnuja) has explained this SlOkam in two different ways. In both explanations, prapaththi (surrender) is considered as an anga (ancillary aspect) for bhakthi yOga. He explained it in this manner as the audience for gIthA bhAshya is all those who follow vEdhAntha. But in his gadhya thrayam (specifically SaraNAgathi gadhyam) which is aimed specifically at the followers of SrIvaishNava sampradhAyam, he revealed the esoteric meaning of SaraNAgathi as accepting bhagavAn as the sole means for liberation.
+
+**First explanation:**
+
+When krishNa explained bhakthi yOga in the previous SlOkam, arjuna started to grieve thinking about the difficulty of performing bhakthi yOga due to the many sins which are hurdles in reaching him. So, krishNa says “If you perform karma, gyAna, bhakthi yOgas with the three types of sacrifices (giving up the doership, ownership and results), considering me as the instigator for such worship, object of worship and the enjoyer of such worship, and hold on to me as means to eliminate those hurdles which come up in performing such worship, I will remove those hurdles for you; do not grieve”.
+
+**Second explanation:**
+
+When krishNa explained bhakthi yOga in the previous SlOkam, it was clear that there were hurdles in pursuing bhakthi yOga, which caused grief in arjuna’s heart. This is because, one has to perform prAyaSchiththam (atonement) to eliminate the hurdles. Considering the great effort in performing atonement, arjuna starts grieving. krishNa says, you can give up those rituals which are said to be performed as atonement and consider me instead of them and hold on to me. I will eliminate those sins (much quicker than those rituals) and hence you need not grieve.
+</details>

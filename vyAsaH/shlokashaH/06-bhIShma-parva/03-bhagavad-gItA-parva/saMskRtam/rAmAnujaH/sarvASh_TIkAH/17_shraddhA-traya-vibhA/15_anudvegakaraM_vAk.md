@@ -73,3 +73,13 @@ That is called Oral Tapas, or Austerity of speech, which offends not others, and
 
 (regarding speaking the Truth, the most appropriate teaching is in Manu-Smruthi: सत्यं ब्रूयात् प्रियं ब्रूयात् - न ब्रूयात् सत्यम् अप्रियम् - प्रियं च नानृतं ब्रूयात् - एष धर्मः सनातनः ॥ “ sathyam bruuyaath priyam bruuyaath – na bruuyaath sathyam-apriyam – priyam cha na-anRutham bruuyaath – esha Dharma: sanaathana: “ – Speak the truth, speak only that truth that is agreeable to others. Never speak that truth which is unpleasant to others. Never speak untruth even if it is pleasing to others - this is Good-Old Dharma).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anudhvEgakaram vAkyam sathyam priya hitham cha yath \|  
+> svAdhyAyAbhyasanam chaiva vAngmayam thapa uchyathE \|\| 17.15
+
+**Word-by-word meanings:** anudhvEgakaram – not causing hatred in others; sathyam – truthful; priya hitham cha – both being sweet and causing goodness; yath vAkyam – words; svAdhyAya abhyAsanam cha Eva – constantly learning/reciting vEdham; vAngmayam thapa: – as the penance done by speech; uchyathE – said.
+
+**Translation:** Speaking words which are not causing hatred in others, which are truthful and both being sweet and causing goodness and constantly learning/reciting vEdham are said to be the penance done by speech.
+</details>

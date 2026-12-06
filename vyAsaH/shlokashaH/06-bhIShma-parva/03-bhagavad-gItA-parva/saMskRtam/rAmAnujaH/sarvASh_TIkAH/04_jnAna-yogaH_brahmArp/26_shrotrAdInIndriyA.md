@@ -99,3 +99,12 @@ Other (karma)-yogīs strive to appease the appetites which the senses feel towar
 
 “Others (Karma-Yogi-s) offer the sense-organs (Skin, eyes, ears, tongue, nose – thvak, chakshu, Srothra, jihva, ghraaNa-s) as an offering in the fire of sense-control. Some others offer as an offering all sense-objects (such as sound, touch, sight, taste, smell – Sabdha, sparSa, ruupa, rasa, ganDha-s) into the fires of their sense-organs (only to get rid of any and all attachment to all the sense-objects by all the sense-organs).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SabdhAdhIn vishayAn anya indhriyAgnishu juhvathi \|\| 4.26
+
+**Word-by-word meanings:** anyE – yet other karma yOgis; SabdhAdhIn vishayAn – sense-objects such as sound; indhriyAgnishu – in the fire of sensory organs; juhvathi – engage in sacrifice.
+
+**Translation:** Yet other karma yOgis engage the sense objects such as sound etc in the sacrificial fire of sensory organs (i.e. they try to fully restrain from sense gratification).
+</details>

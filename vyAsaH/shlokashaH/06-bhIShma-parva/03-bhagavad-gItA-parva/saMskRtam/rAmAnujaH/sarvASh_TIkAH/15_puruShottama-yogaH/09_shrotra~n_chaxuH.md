@@ -42,3 +42,14 @@ Ruling these senses in such manner as they are fitted to function, the soul enjo
 
 “The Soul presides over the five Senses of Jnaana – Ears (to hear), Eyes (to see), Skin (to feel the touch), Tongue (to taste) and the Nose (to smell), and also the sixth one, the Mind. With these Senses, the Soul enjoys (experiences) the sense-objects.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrOthram chakshu: sparSanam cha rasanam grANam Eva cha \|  
+> adhishtAya manaS chAyam vishayAn upasEvathE \|\| 15.9
+
+**Word-by-word meanings:** ayam – this AthmA; SrOthram – ears; chakshu: – eyes; sparSanam cha – body; rasanam – tongue; grANam Eva cha – nose, these five sense organs; mana: cha – mind (which controls these); adhishtAya – engaging them in their respective sense such as hearing, sight, touch, taste and smell; vishayAn – those matters; upasEvathE – enjoys.
+
+
+**Translation:** This AthmA, engaging his five sense organs ears, eyes, body, tongue and nose in their respective sense such as hearing, sight, touch, taste and smell, and the mind (which controls these), enjoys those matters.
+</details>

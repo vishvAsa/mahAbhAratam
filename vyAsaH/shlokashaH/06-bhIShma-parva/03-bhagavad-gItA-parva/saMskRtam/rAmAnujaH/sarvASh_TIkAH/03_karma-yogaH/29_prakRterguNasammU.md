@@ -297,3 +297,14 @@ It is next shown how works may be viewed by attributing authorship thereof--an a
 
 (Bhagavaan Sri-Krishna advises all people to be aware of the superiority of Karma-Yoga over Jnaana-Yoga, and to practice Karma-Yoga even though some of the wise people are capable of practicing Jnaana-Yoga. Such learned people should not disturb the not-so-learned people, and be the trend-setters in practicing Karma-Yoga always).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> prakruthEr guNa sammUdAs sajjanthE guNa karmasu \|  
+> thAn akruthsnavidhO mandhAn kruthsnavin na vichAlayEth \|\| 3.29
+
+**Word-by-word meanings:** prakruthE: – primordial nature’s (which is transformed into body); guNasammUdA: – those who are confused and unaware of AthmA due to the three qualities viz sathva, rajas and thamas; guNakarmasu – the actions performed by these qualities; sajjanthE – are always attached to them; (They are not attached to the AthmA which is free from these qualities.); mandhAn – being unwise; akruthsnavidha: – not knowing the true nature of AthmA fully; thAn – those; kruthsnavith – one who is well aware of the true nature of AthmA fully; na vichAlayEth – should not instigate them to abandon [karma yOga].
+
+
+**Translation:** Those who are confused and unaware of AthmA due to the three qualities viz sathva, rajas and thamas of primordial nature (which is transformed into body), are always attached to the actions performed by these qualities (they are not attached to the AthmA which is free from these qualities). One who is well aware of the true nature of AthmA fully should not instigate those unwise ones who are not knowing the true nature of AthmA fully, to abandon karma yOga.
+</details>

@@ -206,3 +206,14 @@ The Adhiyajña is thus the Indwelling Myself and is He Whom all the three classe
 
 “O best person Arjuna! ADhi-bhuutha are all the perishable material entities that originated from the Pancha-Bhuuthas. ADhi-dhaivatha is the Purusha, as individual Self in all beings, who enjoys these material entities. ADhi-yajna is Myself (Bhagavaan Sri-Krishna) in all beings (as Antharyaami – the Super-Soul).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> adhibhUtham ksharO bhAva: purushaS chAdhidhaivatham \|  
+> adhiyagyO’ham EvAthra dhEhE dhEhabhruthAm vara \|\| 8.4
+
+**Word-by-word meanings:** dhEhabruthAm vara – Oh best among those who have a body! adhibhUtham – adhibhUtham (which is to be known for aiSwaryArthi (those who seek worldly wealth)) is kshara: bhAva: – (the best) Sabdham etc [worldly pleasures] which are naturally subject to change; adhidhaivatham cha – adhidhaivatham (which is to be known by them again) is; purusha: – the purusha (deity) who is greater than celestial beings such as indhra et al. adhiyagya: – adhiyagyam (which is to be known by all three categories viz seekers of worldly wealth, self-enjoyment and service to bhagavAn) is; athra dhEhE aham Eva – me who is worshipped by yagyams (sacrifices) by being the antharyAmi (in-dwelling super soul) of celestial beings such as indhra et al, who are my body.
+
+
+**Translation:** Oh best among those who have a body! adhibhUtham (which is to be known for aiSwaryArthi (those who seek worldly wealth)) is (the best) Sabdham etc [worldly pleasures] which are naturally subject to change; adhidhaivatham (which is to be known by them again) is the purusha (deity) who is greater than celestial beings such as indhra et al. adhiyagyam (which is to be known by all three categories viz seekers of worldly wealth, self-enjoyment and service to bhagavAn) is me who is worshipped by yagyams (sacrifices) by being the antharyAmi (in-dwelling super soul) of celestial beings such as indhra et al, who are my body.
+</details>

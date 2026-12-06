@@ -227,3 +227,13 @@ He has done all work (Kṛitsna-karma-krit), i. e., he has accomplished or carri
 
 (We all must realize that action – Karma-Yoga, as true Knowledge of the Self and the Supreme Lord Sriman-Narayana, who is the Anthryaami of all the beings and that true Knowledge alone is action. At that stage of realization, we will be automatically resorting to SaraNaagathi – Surrendering at the Lotus-Feet of Bhagavaan Sri-Krishna. Those Mahaathma-s - the most merciful Aachaarya-s performing SaraNaagathi, will make us eligible for Liberation from the repeated cycles of Births-&-Deaths. Then only we are guaranteed Sri-VaikunTa-praapthi. Bhagavaan Sri-Krishna Himself gave this promise in Bhagavad-Gita, 18-65 - “Let there be no doubt about this Eternal Truth”).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> karmaNyakarma ya: paSyEdhakarmaNi cha karma ya: \|  
+> sa budhdhimAn manushyEshu sa yuktha: kruthsna karmakruth \|\| 4.18
+
+**Word-by-word meanings:** karmaNi – in karma (actions which are performed); akarma – Athma gyAna (knowledge about self) which is different from karma; ya: – whosoever; paSyEth – sees; akarmaNi cha – in Athma gyAna; karma – karma; ya: (paSyEth) – who sees; sa: – he; budhdhimAn – is the knower of all principles of SAsthram; sa: – he; manushyEshu – among men; yuktha: – eligible for mOksha (liberation); (sa:) kruthsna karmakruth – is the perfomer of karma fully.
+
+**Translation:** Whosoever sees Athma gyAna (knowledge about self) which is different from karma in karma (actions which are performed) and sees karma in Athma gyAna, he is the knower of all principles of SAsthram; among men, he is the only one who is eligible for mOksha and is the perfomer of karma fully.
+</details>

@@ -174,3 +174,12 @@ A variant in this Stanza is 'prapady-iyataḥ.' Instead of 'prapadyed-yataḥ.' 
 
 (Let us all be fortunate to focus on a few facts - Bhagavaan Sri-Krishna very clearly said, in Bhagavad-Gita (B-G) to help us all to attain Salvation: 1: Under HIS Lordship, PrakRuthi creates moving and non-moving entities – chara and achara – humans, animals and plants etc., in B-G 9-10: मयाध्यक्षेण प्रकृतिः सूयते स-चराचरम् । 2: Bhagavaan Sri-Krishna is the Origin of all and from Him, all creation comes out, starting from Brahma: BG-10-8: अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते । 3: That there is NOTHING Superior to Bhagavaan Sri-Krishna and that He holds all these Universes in-tact, is very clearly said in B-G 7-7: मत्तः परतरं नान्यत् किञ्चिद् अस्ति धनञ्जय । 4: That the Divine Maaya of Bhagavaan Sri-Krishna, made up of the three GuNa-s, can never be overcome, EXCEPT by absolute Surrender – SaraNaagathi at His Holy Feet, is clearly said in B-G 7-14: दैवी ह्य् एषा गुण-मयी मम माया दुरत्यया । माम् एव ये प्रपद्यन्ते मायाम् एतां तरन्ति ते ॥
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> tham Eva chAdhyam purusham prapadhyEdh yatha: pravruththi: prasruthA purANI \|\| 15.4
+
+**Word-by-word meanings:** Adhyam – being the primeval lord for everything; yatha: purANI pravruththi: prasruthA – from whom, (the AthmAs’) connection with matters related to the three qualities is continuing since time immemorial; tham purusham Eva – only that supreme lord; prapadhyEth – should surrender (to have the ignorance etc removed).
+
+**Translation:** The jIvAthmA should surrender (to have the ignorance etc removed) to that supreme lord only, who is the primeval lord for everything and from whom, (the AthmAs’) connection with matters related to the three qualities, is continuing since time immemorial.
+</details>

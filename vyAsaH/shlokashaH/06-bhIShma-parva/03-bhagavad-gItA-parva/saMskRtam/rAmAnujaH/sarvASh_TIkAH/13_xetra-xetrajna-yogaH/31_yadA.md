@@ -105,3 +105,13 @@ Expansion (vistāra) is the multiplication of differentiated existences to run o
 
 (of all beings means, among the gods, humans, animals, trees etc…, based on the two basic principles as PrakRuthi and Self - Purusha, and the expansions like the children and the grand-children etc…, are also from PrakRuthi alone. That person only attains Brahman - realizes the Brahman – realizes that the Self is Pure Knowledge only).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhA bhUtha pruthagbhAvam Ekastham anupaSyathi \|  
+> thatha Eva cha visthAram brahma sampadhyathE thadhA \|\| 13.30
+
+**Word-by-word meanings:** bhUtha pruthagbhAvam – the diversity in the combination of jIvAthmAs and different types of bodies such as dhEva (celestials), manushya (humans), thiryak (animals) and sthAvara (plants); Ekastham – in a single entity (that is prakruthi (matter)); yathA anupaSyathi – when one sees; thatha: Eva – from that prakruthi itself; visthAram cha – (when one sees) diversity (within the same species such as son, grandson etc) of; thathA – at that time; brahma – his own self’s natural position; sampadhyathE – attains.
+
+**Translation:** When one sees the diversity in the combination of jIvAthmAs and different types of bodies such as dhEva (celestials), manushya (humans), thiryak (animals) and sthAvara (plants) in a single entity (that is prakruthi (matter)), and when one sees the diversity from that prakruthi itself as diverse (within the same species such as son, grandson etc), he attains his own self’s natural position.
+</details>

@@ -454,3 +454,13 @@ But how is ātmā's (or the soul's) indestructibility known? This verse tells us
 
 (VishNu-PuraaNa talks of the same thing in 2-12-43 to 45 that “the conscious entity, the sentient Chethana – Soul, alone is real and all else is unreal“ – also VishNu-PuraaNa 2-14-24 says that “anything obtained from an unreal thing is also unreal“ and also the same VishNu-PuraaNa in 2-13-100 says that “That Soul alone is real, which does not change with time and always retains its Knowledge)”.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nAsathO vidhyathE bhAvO nAbhAvO vidhyathE satha: \|  
+> ubhayOr api drushtO’nthas thvanayOs thathvadharSibhi: \|\| 2.16
+
+**Word-by-word meanings:** asatha: – dhEham (body/matter) which is known as non-existing (temporary); bhAva: – eternity which is an attribute of AthmA (soul); na vidhyathE – not present; satha: – AthmA which is known as existing; abhAva: – temporary nature of achith (matter); na vidhyathE – not present; anayO: – about these two – dhEham (body/matter) and AthmA (soul); antha: – end of; thathvadharSibhi: – the true knowers; dhrushta: – known (in this manner)
+
+**Translation:** Eternity which is an attribute of AthmA (soul) is not present in dhEham (body/matter) which is known as non-existing (temporary); temporary nature of achith (matter) is not present in AthmA which is known as existing; The end of these two – dhEham (body/matter) and AthmA (soul), are known (in this manner) to the true knowers.
+</details>

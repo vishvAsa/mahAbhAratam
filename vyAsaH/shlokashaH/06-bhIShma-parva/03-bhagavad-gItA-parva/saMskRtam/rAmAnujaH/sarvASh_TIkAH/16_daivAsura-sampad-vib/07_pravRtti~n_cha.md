@@ -148,3 +148,13 @@ These qualities are not to be found in the Non-divine natures.
 
 (in this context, the proclamation from Daksha-Smrithi-2-19, is very significant – sanDhyaa-hiino aSuchi: nithyam-anarha: sarva karmasu - one who is qualified, but does not offer the twilight prayers, is always unholy and unfit for any religious rites).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> pravruththim cha nivruththim cha janA na vidhur AsurA: \|  
+> na Saucham nApi chAchArO na sathyam thEshu vidhyathE \|\| 16.7
+
+**Word-by-word meanings:** AsurA: janA: – the persons who are in demoniac category; pravruththim cha – the means for aiSvarya (material wealth, control); nivruththim cha – vaidhika dharmam (the path shown by vEdham) which is the means for liberation; na vidhu: – do not know; thEshu – in them; Saucham na vidhyathE – purity (which is required to practice vaidhika rituals) is not present; AchAra: api na vidhyathE – holy conduct (sandhyA vandhanam etc which brings in such purity) is not present; sathyam na vidhyathE – being truthful is also not present in them.
+
+**Translation:** The persons who are in demoniac category do not know the means for aiSvarya (material wealth, control) and vaidhika dharmam (the path shown by vEdham) which is the means for liberation; purity (which is required to practice vaidhika rituals), holy conduct (sandhyA vandhanam etc which brings in such purity) and being truthful are not present in them.
+</details>

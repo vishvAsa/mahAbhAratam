@@ -155,3 +155,14 @@ The subject of karma-yoga having for its aim, yoga (meditation = dhyāna) is now
 
 “To those Sages who are free from all desires and anger, who are self-disciplined (exerting themselves in the strict practice of spiritual-discipline) and whose thoughts are under control, and who conquered their minds, the bliss of experiencing the Supreme-Brahman is very close (just at hands-reach, at the end of this life).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kAma krOdha viyukthAnAm yathInAm yathachEthasAm \|  
+> abhithO brahmanirvANam varthathE vijithAthmanAm \|\| 5.26
+
+**Word-by-word meanings:** kAma krOdha viyukthAnAm – being without lust and anger; yathInAm – being free from sensual pleasures; yathachEthasAm – focussing their mind on AthmA exclusively; vijithAthmanAm – for karma yOgis who have full control over the mind; brahma nirvANam – the joy of self-enjoyment; abhithO varthathE – is available in close proximity.
+
+
+**Translation:** For karma yOgis who are without lust and anger, who are free from sensual pleasures, who are focussing their mind on AthmA exclusively and who have full control over the mind, the joy of self-enjoyment is available in close proximity.
+</details>

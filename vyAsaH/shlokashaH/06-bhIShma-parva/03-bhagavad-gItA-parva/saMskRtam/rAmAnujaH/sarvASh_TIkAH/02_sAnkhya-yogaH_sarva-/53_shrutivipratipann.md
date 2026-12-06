@@ -178,3 +178,13 @@ So lectured, Pārtha asks to be enlightened as to the nature of this 'sthita-pra
 
 “When you (Arjuna) are enlightened and unwavering by listening to My (Bhagavaan Sri-Krishna’s) teachings, and become firm and unshakable, then you (Arjuna) will be able to attain perfection in Yoga (will come to the realization that the Soul is eternally subservient – Sesha, to the Supreme Lord Sriman-Narayana – Seshi, Ubhaya-Vibhuuthi-NaaTha - the Master of both Liilaa-Vibhuuthi and Nithya-Vibhuuthi – all these material worlds in PrakRuthi and the Eternal World called Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SruthiviprathipannA thE yadhA sthAsyathi niSchalA \|  
+> samAdhAvachalA budhdhis thadhA yOgam avApsyasi \|\| 2.53
+
+**Word-by-word meanings:** Sruthi viprathipannA – knowing well after having heard from me; achalA – unshakable; thE – your; budhdhi: – intelligence; samAdhau – in the mind; yadhA – when; niSchalA sthAsyathi – becomes very firm; thadhA – at that time; yOgam – Athma sAkshAthkAram (self realisation); avApsyasi – will attain
+
+**Translation:** Knowing well after having heard from me, when your unshakable intelligence becomes very firm, you will attain Athma sAkshAthkAram (self realisation) at that time.
+</details>

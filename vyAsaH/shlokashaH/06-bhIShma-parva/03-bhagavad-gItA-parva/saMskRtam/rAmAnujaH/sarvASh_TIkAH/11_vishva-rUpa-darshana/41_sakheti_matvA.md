@@ -103,3 +103,13 @@ wh while sporting, lying down, sitting or dining together either in privacy or w
 
 “Being ignorant of Your Majesty, and either due to delusion, or due to intimacy, or considering You to be just a friend (as we two are of the same age-group, friends and also brother-in-laws), whatever I might have said in a derogatory way, as “hey Krishna (because of Your dark complexion), hey Yaadhava (who was born in Yadhu-Vamsa, with a curse – not to rule a kingdom) or hey friend“, please forgive me (for all such ignorant and inappropriate ways of addressing You, O Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sakhEthi mathvA prasabham yadhuktham hE krishNa hE yAdhava hE sakhEthi \|  
+> ajAnathA mahimAnam thavEmam mayA pramAdhAth praNayEna vApi \|\| 11.41
+
+**Word-by-word meanings:** thava – your; imam mahimAnAm – this greatness; ajAnathA mayA – by me who was ignorant of pramAdhAth – by bewilderment; praNayEna vApi – or by friendship for long time; sakhA ithi mathvA – considering you to be my friend; hE krishNa! – Oh krishNa! hE yAdhava! – Oh yAdhava! hE sakhE! – Oh friend! ithi – saying so; prasabham yath utktham – the inappropriate words said without respect towards you.
+
+**Translation:** By me who was ignorant of your this greatness, due to my bewilderment or friendship with you for a long time, the inappropriate words such as “Oh krishNa! Oh yAdhava! Oh friend! ” have been said, considering you to be my friend.
+</details>

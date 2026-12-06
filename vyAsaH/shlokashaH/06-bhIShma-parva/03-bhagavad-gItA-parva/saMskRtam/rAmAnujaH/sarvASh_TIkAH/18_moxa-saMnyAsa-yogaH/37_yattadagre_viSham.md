@@ -159,3 +159,13 @@ Serenity means the calmness which comes to this mind when all other objects (sav
 
 (Parama-Aikaanthika-Bhakthi of Sri Hanumaan and SaraNaagathi as propounded by Bhagavath Sri Raamaanuja-Aachaarya, may seem very difficult in the beginning. But is certainly like AmRutham at the end. One has to withdraw all objects of sense-gratification from the senses and then only that tranquil state can be experienced, which is like an unperturbed, calm state in the middle of an ocean, without any waves of any kind. Tranquility can only be experienced, but cannot be explained in words).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yath thadhagrE visham iva pariNAmE’mruthOpamam \|  
+> thath sukham sAthvikam prOktham AthmabudhdhiprasAdhajam \|\| 18.37
+
+**Word-by-word meanings:** yath thath – that happiness; agrE – while commencing (the yOga); visham iva – appearing to be sorrowful (due to lack of practice in AthmA related aspects, and having to undergo hardship due to that); pariNAmE – at the end (of the yOga); amruthOpamam – sweet like nectar (due to enjoying the true nature of AthmA); Athma budhdhi prasAdhajam – due to leaving aside other matters and enjoying AthmA exclusively; thath sukham – that happiness; sAthvikam prOktham – is said to be caused by sathva guNam.
+
+**Translation:** That happiness which is appearing to be sorrowful (due to lack of practice in AthmA related aspects, and having to undergo hardship due to that) while commencing (the yOga) and sweet like nectar (due to enjoying the true nature of AthmA) at the end (of the yOga) due to leaving aside other matters and enjoying AthmA exclusively, is said to be caused by sathva guNam.
+</details>

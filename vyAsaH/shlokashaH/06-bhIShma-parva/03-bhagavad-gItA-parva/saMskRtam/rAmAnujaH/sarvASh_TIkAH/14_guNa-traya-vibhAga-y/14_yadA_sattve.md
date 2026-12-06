@@ -81,3 +81,14 @@ The purport is that the fate of the person who dies under the influence of Satva
 
 (Here, the Pure world means, the Soul will attain such worlds as – Indhra-Loka, Suurya-Loka, Brahma-Loka etc.., where it is more conducive to practice Self-Realization and also God-Realization. After that, the Soul will take birth in the families of highly religious or prosperous devotees or that of great Yogis, as given in Bhagavad-Gita 6-41 & 6-42. The Highest goal anyone can aspire for is enjoying that Eternal Bliss – Brahma-anubhavam, of serving our Divine Parents – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana, in Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhA sathvE pravrudhdhE thu praLayam yAthi dhEhabhruth \|  
+> thadhOththamavidhAm lOkAn amalAn prathipadhyathE \|\| 14.14
+
+**Word-by-word meanings:** dhEha bruth – AthmA residing in the body; yadhA sathvE pravrudhdhE thu – when sathva guNam is on the rise; praLayam yAthi (chEth) – if he sheds his body; thadhA – at that time; amalAn – being free from the fault of being ignorant; uththama vidhAm lOkAn – the abodes of those who have the highest knowledge (about AthmA); prathipadhyathE – attains
+
+
+**Translation:** If an AthmA residing in the body, sheds his body when sathva guNam is on the rise, at that time, being free from the fault of being ignorant, he attains the abodes of those who have the highest knowledge (about AthmA).
+</details>

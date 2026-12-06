@@ -100,3 +100,14 @@ Vāda is right argument employed in order to arrive at truth or truthful decisio
 
 “O Arjuna! Of all the creatures (beings that are created are called creatures), I am the Creator (the Efficient-Cause – PraDhaana-kaaraNa, whereas Prakruthi is the Material-Cause – Upaadhaana-kaaraNa), the Destroyer and also the Sustainer (aadhi, antha and maDhyam). Among all the Sciences (that give knowledge and educate us) I am the Science of the Self (Philosophy - Vedhaantha, dealing with the individual Self and also the Universal-Self or Super-Self or Paramaathma or Antharyaami). Among those who debate (arguing in a reasonable manner is Jalpa and in an unreasonable or pervert criticism is Vithanda), I am Vaadha - the fair-reasoning (open-minded arguments, leading to a logical conclusion to arrive at the truth).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sargANAm Adhir anthaS cha madhyam chaivAham arjuna \|  
+> adhyAthmavidhyA vidhyAnAm vAdha: pravadhathAm aham \|\| 10.32
+
+**Word-by-word meanings:** arjuna – Oh arjuna! sargANAm – among the created entities; Adhi – the creators (who are the cause); antha: – the destroyers (at the end); madhyam cha – those who sustain (in between creation and destruction); aham Eva – I am only; vidhyAnAm – among vidhyA (knowledge); adhyAthma vidhyA – adhyAthma vidhyA, which is knowledge about the AthmA (self/soul) and paramAthmA; aham Eva – I am only; pravadhathAm – among those debaters (who do three types of debate namely jalpa, vidhaNdA and vAdha); aham – I am; vAdha – argument (which is aimed at establishing the truth)
+
+
+**Translation:** Oh arjuna! Among the created entities, I am the creators (who are the cause), the destroyers (at the end) and those who sustain (in between creation and destruction); among vidhyA (knowledge), I am the adhyAthma vidhyA, which is knowledge about the AthmA (self/soul) and paramAthmA; among those debaters (who do three types of debate namely jalpa, vidhaNdA and vAdha), I am argument.
+</details>

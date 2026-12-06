@@ -41,3 +41,13 @@ Manas and buddhi offered to Me=Head and heart concurring that by works performed
 
 (one such Parama-Aikaanthika-Bhaagavatha-Uththama - Prahlaadha)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> santhushta: sathatham yOgI yathAthmA dhruda niSchaya: \|  
+> mayyarpitha manO budhdhiryO madhbhaktha: samEpriya: \|\| 12.14
+
+**Word-by-word meanings:** santhushta: – being content; sathatham yOgI – one who meditates upon self always; yathAthmA – having a controlled-mind; dhrudaniSchaya: – having firm knowledge/faith (in what is explained in SAsthram); mayi arpithO manO budhdhi: – having a heart which is focussed on me and conviction; ya: madhbhaktha: – one who loves me (by engaging in karma yOgam); sa: – he; mE – to me; priya: – dear.
+
+**Translation:** … one who is content, meditates upon self always, is having a controlled-mind, is having firm knowledge/faith (in what is explained in SAsthram), is having a heart which is focussed on me and conviction and who loves me (by engaging in karma yOgam), he is dear to me.
+</details>

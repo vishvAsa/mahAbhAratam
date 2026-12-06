@@ -70,3 +70,14 @@ When a person is devoted to his duty, how he attains perfection, i.e., attains t
 
 “Devoted completely to their assigned duties as per their inherent nature, people will attain perfection. Listen now, how people can attain perfection by becoming devoted to their own assigned duties, born of their inherent nature (GuNa-s due to Vaasana-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> svE svE karmaNyabhiratha: samsidhdhim labhathE nara: \|  
+> svakarmaniratha: sidhdhim yathA vindhati thachchruNu \|\| 18.45
+
+**Word-by-word meanings:** svE svE karmaNi – in activities according to one’s varNa; abhiratha: – involved; nara: – person; samsidhdhim – fruit of mOksham; labathE – attains; sva karma niratha: – one who acts according to one’s varNa; yathA sidhdhim vindhathithath – how he attains the fruit of mOksham; SruNu – listen
+
+
+**Translation:** A person who is involved in activities according to his varNa attains the fruit of mOksham; now listen [from me] how one, who acts according to one’s varNa, attains the fruit of mOksham.
+</details>

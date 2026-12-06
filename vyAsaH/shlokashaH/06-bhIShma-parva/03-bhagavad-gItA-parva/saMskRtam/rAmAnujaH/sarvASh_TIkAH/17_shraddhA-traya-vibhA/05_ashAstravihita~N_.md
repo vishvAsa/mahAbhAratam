@@ -65,3 +65,13 @@ Sloka
 
 “Those people who are practicing terrible forms of austerity, not authorized by the scriptures, are only doing so with arrogance and to create a show that they are religious (including self-conceit). In reality, such worship is only prompted by the force of passion for sense-gratification (just to fulfill their desires – like, some kind of special-Poojas-for-made-to-order-Results, that will lead them to Rebirths-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aSAsthra vihitham ghOram thapyanthE yE thapO janA: \|  
+> dhambhAhankAra samyukthA: kAma rAga balAnvithA: \|\| 17.5
+
+**Word-by-word meanings:** yE janA: – Those men; aSAsthra vihitham – that which is not ordained in SAsthram; ghOram – severe; thapa: thapyanthE – perform penances and sacrifices; dhambha ahankAra samyukthA: – being with pride and ego; kAma rAga balAnvithA: – being with the strength of lust, attachment.
+
+**Translation:** Those men who perform severe penances and sacrifices which are not ordained in SAsthram, and are with pride and ego, and the strength of lust, attachment …
+</details>

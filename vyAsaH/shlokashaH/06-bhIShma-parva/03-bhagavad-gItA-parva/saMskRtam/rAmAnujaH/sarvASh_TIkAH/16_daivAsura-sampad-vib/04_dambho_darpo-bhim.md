@@ -242,3 +242,19 @@ The Non-divine (=āsurī = demoniac = vile) are those who rebel against Bhagavā
 
 (These demoniac qualities are familiar to all of us in such people as HiraNya-kaSipu, Vaali, RaavaNa, Kamsa, JaraasanDha, SiSupaala, DhuryoDhana, Sakuni etc..,,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhambhO dharpO’thimAnaS cha krOdha: pArushyam Eva cha \|  
+> agyAnam chAbhijAthasya pArtha sampadham AsurIm \|\| 16.4
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! AsurIm sampadham abhijAthasya – In those who have the wealth of asuras (that is, violating the orders of bhagavAn); dhamba: – practicing righteousness to attain fame (of being righteous); dharpa: – pride (derived due to enjoying sensual pleasures); athimAna: cha – great ego; krOdha: – anger (which harms others); pArushyam – harshness (which irks noble people); agyAnam – ignorance (in understanding the truth and what is to be done and not to be done); (bhavanthi – are present).
+
+**Translation:** Oh son of kunthI! In those who have the wealth of asuras (that is, violating the orders of bhagavAn), qualities such as practicing righteousness to attain fame (of being righteous), pride (derived due to enjoying sensual pleasures), great ego, anger (which harms others), harshness (which irks noble people) and ignorance (in understanding the truth and what is to be done and not to be done) are present.
+
+> dhaivI sampadh vimOkshAya nibandhAyAsurI mathA \| 16.4
+
+**Word-by-word meanings:** dhaivI sampath – the wealth of dhEvas (which is, following my orders); vimOkshAya mathA – leads to liberation from samsAram; AsurI (sampath) – the wealth of asuras (which is, violating my orders); nibandhAya mathA – leads to attainment of lowly states.
+
+**Translation:** The wealth of dhEvas (which is, following my orders) leads to liberation from samsAram; the wealth of asuras (which is, violating my orders) leads to attainment of lowly states.
+</details>

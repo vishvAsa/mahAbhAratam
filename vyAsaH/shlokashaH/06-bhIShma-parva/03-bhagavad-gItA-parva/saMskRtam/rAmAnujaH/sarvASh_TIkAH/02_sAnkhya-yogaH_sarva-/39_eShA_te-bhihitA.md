@@ -175,3 +175,13 @@ The virtue of work done with this wisdom is now shown:—
 
 (bondage is due to the attachment to the fruits of all actions - Karma-phalam and renouncing all that Karma-Phalam leads to Liberation of the Soul. Refer to the verses 2-12 and 2-30 in this 2nd chapter of Bhagavad-Gita, for more information on Soul).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> EshA thE’bhihithA sAnkhyE budhdhir yOgE thvimAm SrNu \|  
+> budhyA yukthO yayA pArtha karma bandham prahAsyasi \|\| 2.39
+
+**Word-by-word meanings:** pArtha! – Oh pArtha! sAnkhyE – In context of AthmA that is to be known; EshA budhdhi: – this intelligence; thE – for you; abhihithA – instructed. yOgEthu – in the matter of budhdhi yOga (intellectual pursuit) which is applied for karma (actions); imAm – intelligence (which is to be explained subsequently); SruNu – hear; yayA budhyA – with intelligence; yuktha: – you who are having; karma bandham – bondage in this material realm caused by karma (actions); prahAsyasi – relinquish (listen to that)
+
+**Translation:** Oh pArtha! This intelligence in context of AthmA that is to be known was instructed to you. Now, hear about the intelligence (which is to be explained subsequently) in the matter of budhdhi yOga (intellectual pursuit) which is applied for karma (actions); [listen to] that intelligence (which is to be explained subsequently) with which you can relinquish bondage in this material realm caused by karma.
+</details>

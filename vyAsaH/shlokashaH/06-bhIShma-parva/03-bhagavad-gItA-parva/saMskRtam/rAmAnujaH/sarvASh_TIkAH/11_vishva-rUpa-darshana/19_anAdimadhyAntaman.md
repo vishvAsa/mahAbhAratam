@@ -245,3 +245,13 @@ How, in one body, are countless breasts etc., possible? The reply to such an obj
 
 (Sun & Moon will not co-exist for us on the planet Earth. But for Bhagavaan Sri-Krishna, both Sun & Moon are His two eyes, one showering His Grace and another displaying His Power. Time becomes fire from the Mouths of the Cosmic form that can wipe out all the innumerable Universes in all the Millions of Brahmaanda-s, similar to what happens at the Nithya, Naimiththika and Yugaantha-PraLayam-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anAdhimadhyAntham ananthavIryam ananthabAhum SaSisUryanEthram \|  
+> paSyAmi thvAm dhIptha huthASa vakthram svathEjasA viSvam idham thapantham \|\| 11.19
+
+**Word-by-word meanings:** anAdhi madhya antham – having no beginning, middle and end; anantha vIryam – having unlimited energy; anantha bAhum – having unlimited arms; SaSi sUrya nEthram – having divine eyes which are cool like moon and hot like sun; dhIptha huthAsa vakthram – having mouths which are swallowing everything like the blazing fire during total deluge; sva thEjasA – by your radiance; idham viSvam thapantham – warming up the worlds; thvA – you; paSyAmi – I am seeing.
+
+**Translation:** I am seeing you having no beginning, middle and end, having unlimited energy, having unlimited arms, having divine eyes which are cool like moon and hot like sun, having mouths which are swallowing everything like the blazing fire during total deluge and who are warming up the worlds by your radiance.
+</details>

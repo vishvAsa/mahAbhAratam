@@ -218,3 +218,13 @@ How the symbol TAT is connected with these is now shown:--
 
 (Maanduukya-Upanishat glorifies PraNavam – OM in verse - 1 that: “ॐ इत्य् एतद् अक्षरम् इदꣳ सर्वं तस्योपव्याख्यानं भूतं भवद् भविष्यद् इति सर्वम् ओङ्कार एव यच् चान्यत् त्रिकालातीतं तद् अप्य् ओङ्कार एव ॥“ Also, KaTa-Upanishat-1-2-15, 16 glorifies the PraNava – OM, as: “ सर्वे वेदा यत् पदम् आमनन्ति तपाꣳसि सर्वाणि च यद् वदन्ति । यद् इच्छन्तो ब्रह्मचर्यं चरन्ति तत् ते पदꣳ सङ्ग्रहेण ब्रवीम्य् ओम् इत्य् एतत् ॥ एतद् ध्य् एवाक्षरं ब्रह्म एतद् ध्य् एवाक्षरं परम् । एतद् ध्य् एवाक्षरं ज्ञात्वा यो यद् इच्छति तस्य तत् ॥ “).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thasmAdhOm ithyudhAhruthya yagya dhAna thapa: kriyA: \|  
+> pravarthanthE vidhAnOkthA: sathatham brahma vAdhinAm \|\| 17.24
+
+**Word-by-word meanings:** thasmAth – as the vaidhika karmas along with these three words are created (in this manner, by me); brahma vAdhinAm – practiced by those [brAhmaNas, kshathriyas and vaiSyas] who recite vEdham; vidhAnOkthA: – as ordained in vEdha vAkyams (verses in vEdham); yagya dhAna thapa: kriyA: – vaidhika rituals such as yAgam (sacrifices), dhAnam (charities), thavam (penances); Om ithi udhAhruthya – only after reciting “Om” first; sathatham – always; pravarthanthE – practiced.
+
+**Translation:** As the vaidhika karmas along with these three words are created (in this manner, by me), the vaidhika rituals such as yAgam (sacrifices), dhAnam (charities), thavam (penances) which are practiced by those [brAhmaNas, kshathriyas and vaiSyas] who recite vEdham as ordained in vEdha vAkyams (verses in vEdham), are practiced always, only after reciting “Om” first.
+</details>

@@ -120,3 +120,14 @@ The root-cause by which these Non-divine natures lose their souls, is now stated
 
 “O Kauntheya! (Kunthi’s son, Arjuna) Such deluded people of demoniac nature, are falling into the demoniac wombs, birth after birth. Unable to attain Me (unable to attain Salvation, by reaching Sri-VaikunTam), they will be sinking further and further to the lowest levels (as animals, snakes, birds, plants, trees etc…, in their future births).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> AsurIm yOnim ApannA mUdA janmani janmani \|  
+> mAm aprApyaiva kaunthEya thathO yAnthyadhamAm gathim \|\| 16.20
+
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! AsurIm yOnim ApannA: – (as explained in previous SlOkam) these people, having attained demoniac births; janmani janmani – in subsequent births; mUdA: – having nurtured with misunderstanding about me; mAm aprApya – without attaining true knowledge about me; thatha: – than those [lowly] births; adhamAm gathim yAnthi – attain lower states.
+
+**Translation:** Oh son of kunthI! These people, having attained demoniac births (as explained in previous SlOkam), in subsequent births, having nurtured with misunderstanding about me, without attaining true knowledge about me, attain lower states than those [lowly] births.
+</details>

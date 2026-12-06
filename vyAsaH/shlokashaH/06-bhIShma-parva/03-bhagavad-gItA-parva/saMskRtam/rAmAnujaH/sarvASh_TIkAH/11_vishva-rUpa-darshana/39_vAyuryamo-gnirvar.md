@@ -149,3 +149,14 @@ Thou art the Great Grand-sire: The Prajāpatis are the Patriarchs of all creatur
 
 “O Supreme Lord Sri-Krishna! You are Vaayu (the wind-god), Yama (the god in-charge of Dharma and/or death), Agni (the fire-god), VaruNa (the rain-god), SaSaanka (the Moon), Prajaapathi (Brahma and creators like Dhaksha, KaShyapa etc.., in-charge of progeny) and the great-grand-father (Prajaapathi is like a father to all of us, Prajapathis’ father, the four-faced-Brahma is the grand-father and Brahma’s father, the Supreme Lord Sriman-Narayana is the Great-Grand-Father). Salutations and Salutations a Thousand times to You, O Supreme Lord Sri-Krishna! And again and again repeated Salutations to You.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> namO namas thE’sthu sahasrakruthva: punaS cha bhUyO’pi namO namas thE \|\| 11.39  
+> nama: purasthadhatha prushtathas thE namO’sthu thE sarvatha Eva sarva \| 11.40
+
+
+**Word-by-word meanings:** sarva! – Oh one who is everything! thE – to you; sahasra kruthva – thousands of times; namO nama: asthu – let my obeisances belong; thE – for you; punaS cha – again; bhUya api: – and again; namO nama: (asthu) – let my obeisances belong; thE purasthAth – in front of you; nama: (asthu) – let my obeisances belong; atha: prushtAth – behind you; nama: (asthu) – let my obeisances belong; sarvatha: Eva – in all sides at all times; nama: (asthu) – let my obeisances belong.
+
+**Translation:** Oh one who is everything! Let my obeisances belong to you thousands of times; let my obeisances belong to you again and again. Let my obeisances belong to you in front of you, behind you and in all sides at all times.
+</details>

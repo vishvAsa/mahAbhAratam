@@ -129,3 +129,13 @@ title = "18 अव्यक्ताद्व्यक्तयः"
 
 (all the Souls will keep on accepting various bodies, with repeated Births-&-Deaths for 4.32 Billion years during the daytime of Brahma, and will get dissolved into the Unmanifest – Avyaktha, will be dormant in Avyaktha for the next 4.32 Billion years during the night-time of Brahma and the whole process keeps repeating again and again at the beginning of the next day and every day of Brahma).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> avyakthAdhvyakthaya: sarvA: prabhavanthyaharAgamE \|  
+> rAthryAgamE praleeyanthE thathraivAvyaktha samjyakE \|\| 8.18
+
+**Word-by-word meanings:** aharAgamE – when (brahmA’s) day begins; sarvA: vyakthaya: – all entities (of the world); avyakthAth – from (brahmA’s) unmanifested (body); prabhavanthi – get created; rAthryAgamE – when (brahmA’s) night begins; avyaktha samjyakE thathraiva – in that brahmA’s body which is known as avyaktha; praleeyanthE – (they) become dissolved.
+
+**Translation:** When (brahmA’s) day begins, all entities (of the world) get created from brahmA’s unmanifested body; when (brahmA’s) night begins, they become dissolved in that brahmA’s body which is known as avyaktha.
+</details>

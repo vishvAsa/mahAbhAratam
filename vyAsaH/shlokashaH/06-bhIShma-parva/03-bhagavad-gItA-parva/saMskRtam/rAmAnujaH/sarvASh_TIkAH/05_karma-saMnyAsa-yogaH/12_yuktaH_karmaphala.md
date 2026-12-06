@@ -166,3 +166,13 @@ Hence, he who is weaned from attachment to fruit, shall (credit or) attribute al
 
 (The Yogi does all actions, without attachment to Karma-Phalam, to free the Soul from Samsaara and gets Liberation from the endless cycles of repeated Births-&-Deaths. But, the unsteady person does all actions, with full attachment to the Karma-Phalam that is resulting in bondage, ending up in endless cycles of repeated Births-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yuktha: karmapalam thyakthvA SAnthim Apnothi naishtikIm \|  
+> ayuktha: kAmakArENa palE sakthO nibadhyathE \|\| 5.12
+
+**Word-by-word meanings:** yuktha: – one who is focussed on AthmA without desire in other matters; karma palam – results of karma (actions) such as reaching heavenly abode etc; thyakthvA – giving up (by practicing such actions); naishtikIm – eternal; SAnthim – bliss in the form of enjoying the self; ApnOthi – attains; ayuktha: – one who is engaged in other matters and not focussed on AthmA; kAma kArENa – efforts in relation to lust through objects of senses such as Sabdha (sound) etc; palE – results of karma (actions) such as reaching heavenly abode etc; saktha: – engaging (by practicing such actions); nibadhyathE – becomes a samsAri (bound soul).
+
+**Translation:** One who is focussed on AthmA without desire in other matters, giving up the results of karma (actions) such as reaching heavenly abode etc, attains eternal bliss in the form of enjoying the self (by practicing such actions); one who is engaged in other matters and not focussed on AthmA, efforts in relation to lust through objects of senses such as Sabdha (sound) etc, engaging in the results of karma (actions) such as reaching heavenly abode etc, becomes a samsAri (bound soul) (by practicing such actions).
+</details>

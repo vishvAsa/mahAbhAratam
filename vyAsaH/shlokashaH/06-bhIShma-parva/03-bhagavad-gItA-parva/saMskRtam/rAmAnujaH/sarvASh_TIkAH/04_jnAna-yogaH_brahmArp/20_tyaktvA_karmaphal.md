@@ -125,3 +125,13 @@ The wisdom-aspect of work is further examined:—
 
 “A learned person should renounce all attachments to the fruits of all actions (karma-phala-thyaagam), should always be content with the Self (and the Supreme Lord), should not depend on anyone for anything (Except on Bhagavaan Sri-Krishna) and should consider that we are not doing anything even though we are doing everything that we are expected to do – Mandatory, Occasional and desire-motivated actions).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thyakthvA karmapalAsangam nithyathrupthO nirASraya: \|  
+> karmaNyabhipravruththO’pi naiva kinchith karOthi sa: \|\| 4.20
+
+**Word-by-word meanings:** karma palAsangam – attachment in the results of actions; thyakthvA – giving up; nithya thruptha: – being satisfied with the eternal AthmA; nirASraya: – being free from considering this (impermanent) body as dependable (who ever performs their karma in this manner); sa: – he; karmaNi – in karmas abhipravruththa: api – though engaged with full intent; kinchith naiva karOthi – is considered to have performed no karma.
+
+**Translation:** Whoever performs his karmas (actions) giving up attachment in their results, being satisfied with the eternal AthmA and being free from considering this (impermanent) body as dependable, though he is engaged with full intent in karmas, he is considered to have performed no karma.
+</details>

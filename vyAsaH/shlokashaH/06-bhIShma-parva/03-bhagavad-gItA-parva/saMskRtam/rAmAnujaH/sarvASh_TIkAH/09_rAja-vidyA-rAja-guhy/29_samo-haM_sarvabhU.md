@@ -191,3 +191,13 @@ Moreover:—
 
 (Bhagavaan Sri-Krishna will reciprocate each and every devotee’s loving devotion and responds to the devotees’ each and every call. He is the Same to all, with no hatred or endearment to anyone. We are all familiar with the facts that – as Lord Sri-Raama, He protected Sugriva – the son of Sun-god and killed Vaali – the son of Indhra. That Same Supreme Lord Sriman-Narayana, in His Incarnation as Bhagavaan Sri-Krishna, protected Arjuna – the son of Indhra and made sure Karna – the son of Sun-god got killed. It does not matter to Bhagavaan Sriman-Narayana, whether someone is the son of Suurya or Indhra. The Supreme Lord Sriman-Narayana, as Sri-Raama and Sri-Krishna, was always there on the side of Dharma, at all times and in all Yuga-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> samO’ham sarvabhUthEshu na mE dhvEshyO’sthi na priya: \|  
+> yE bhajanthi thu mAm bhakthyA mayi thE thEshu chApyaham \|\| 9.29
+
+**Word-by-word meanings:** aham – I; sarvabhUthEshu – for all beings of different species; sama – being equal (for anyone who wants to take shelter of me); mE – for me; na dhvEshya asthi – no one is disqualified from taking shelter of me (since they are inferior); na priya (asthi) – no one is qualified to take shelter of me (since they are superior); yE thu – those; mAm – in me bhakthyA bhajanthi – who manifest their love to attain bhakthi (devotion) towards me; mayi thE – they live in me; thEshu cha – in them; aham api – I too live in them (I interact with them with great veneration).
+
+**Translation:** I am equal (for anyone who wants to take shelter of me) for all beings of different species; for me, no one is disqualified from taking shelter of me (since they are inferior) and no one is qualified to take shelter of me (since they are superior); those who manifest their love to attain bhakthi (devotion) towards me, live in me and I too live in them (interacting with them with great veneration).
+</details>

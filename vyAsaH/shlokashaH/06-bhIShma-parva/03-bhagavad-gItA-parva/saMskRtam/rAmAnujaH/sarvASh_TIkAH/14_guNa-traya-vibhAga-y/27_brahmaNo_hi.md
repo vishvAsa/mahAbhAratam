@@ -240,3 +240,13 @@ Thus ends the 14th Chapter named guNa-thraya-vibhaaga Yoga, in the Upanishath Bh
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> brahmaNO hi prathishtAham amruthasyAvyayasya cha \|  
+> SASvathasya cha dharmasya sukhasyaikAnthikasya cha \|\| 14.27
+
+**Word-by-word meanings:** hi – this is because; aham – I am; amruthasya – immortal; avyayasya cha – imperishable; brahmaNa: – for self realization; prathishtA – means; SASvathasya dharmasya cha (prathishtA) – Also, I am the means for the eternal dharmam, bhakthi yOgam, which leads to great opulence; aikAnthikasya sukhasya cha (prathishtA) – And, I am the means for the bliss attained by a gyAni.
+
+**Translation:** This is because, I am the immortal and imperishable means for self realisation; also, I am the means for the eternal dharmam, bhakthi yOgam, which leads to great opulence. And, I am the means for the bliss attained by a gyAni.
+</details>

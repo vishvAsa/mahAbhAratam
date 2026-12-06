@@ -304,3 +304,13 @@ For this purpose, viz., (1) protecting the good, (2) destroying the wicked (the 
 
 (The 4 Yuga-s that go in a cycle are KRutha or Sathya-Yuga, Thretha-Yuga, Dhvaapara-Yuga and Kali-Yuga. The purpose of His Incarnations is mainly to offer protection to His devotees. At the Same time, He will also wipe out all those wicked people who are opposed to such devotees and who are hurting those devotees. The destruction of the wicked is only secondary to Him, and protection of His Devotees is His Primary goal, as seen in the Supreme Lord Sriman-Narayana’s Billions of Incarnations, like Sri-Varaaha, Sri-Nara-Simha, Lord Sri-Raama-Chandhra, Bhagavaan Sri-Krishna, etc..,)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> parithrANAya sAdhUnAm vinASAya cha dhushkruthAm \|  
+> dharma samsthApanArthAya sambhavAmi yugE yugE \|\| 4.8
+
+**Word-by-word meanings:** sAdhUnAm parithrANAya – to protect the virtuous; dhushkruthAm vinASAya – to torture and destroy the wicked; dharma samsthApanArthAya cha – and to establish dharma firmly (virtues); yugE yugE – in every yuga; sambhavAmi – I am born in many ways.
+
+**Translation:** I am born in many ways in every yuga to protect the virtuous, to torture and destroy the wicked and to establish dharma firmly (virtues).
+</details>

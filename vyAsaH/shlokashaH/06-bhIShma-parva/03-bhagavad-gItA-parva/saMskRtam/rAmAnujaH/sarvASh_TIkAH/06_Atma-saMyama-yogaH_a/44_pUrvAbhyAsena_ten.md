@@ -166,3 +166,13 @@ Even he who may not actually embark on Yoga, but is a mere inquirer, resumes suc
 
 (A Yogi who could not attain complete success in this present life, will start the Yoga again in the next life, starting from where he left in the past life. This is very similar to a person continuing the incomplete work on the next day, picking up from where he left that job yesterday, after some good rest and a sound sleep during the past night. Sabdha-Brahma is that Brahman who can be understood by words, and who manifests as gods, humans, animals and trees etc.., generally referred to as PrakRuthi - matter).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> jigyAsurapi yOgasya Sabdha brahmAthivarthathE \|\| 6.44
+
+**Word-by-word meanings:** yOgasya jigyAsu: api – one who desires to learn and practice yOga (even after slipping from the path of yOga, by the greatness of the yOga, as previously explained, will have that yOga fulfilled); Sabdha brahma athivarthathE – crosses over the prakruthi (material nature) which is known as “Sabdha brahmam”.
+
+
+**Translation:** One who desires to learn and practice yOga (even after slipping from the path of yOga, by the greatness of the yOga, as previously explained, will have that yOga fulfilled), crosses over the prakruthi (material nature) which is known as “Sabdha brahmam”.
+</details>

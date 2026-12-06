@@ -85,3 +85,13 @@ Thus ends the First Chapter named Arjuna-vishaadha Yoga, in the Upanishath Bhaga
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> EvamukthvArjuna: sankhyE rathOpastha upAviSath \|  
+> visrujya saSaram chApam SOkasamvignamAnasa: \|\| 1.47
+
+**Word-by-word meanings:** Evam – thus; ukthvA – saying; saSaram chApam – arrows and bow; visrujya – dropped; SOkasam vignamAnasa: – with grief-stricken mind; sankyE – in the battle field; rathOpasthE – in his chariot; upAviSath – sat down (thus said sanjaya).
+
+**Translation:** Thus saying, arjuna with grief-stricken mind, dropped the arrows and bow and sat in his chariot in the battle field. Thus said sanjaya to dhritharAshtra.
+</details>

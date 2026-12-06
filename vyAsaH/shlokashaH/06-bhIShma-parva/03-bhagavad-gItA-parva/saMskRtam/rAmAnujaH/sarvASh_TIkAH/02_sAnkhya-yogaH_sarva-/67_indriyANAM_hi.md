@@ -119,3 +119,13 @@ The analogy to this state of things is that of a ship over the ocean violently t
 
 “When the mind is carried away by the senses that are experiencing the sense-objects, a person’s understanding (wisdom) is carried away by the senses, as a strong wind carries away a ship in the waters (with no direction and away from desired destination).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> indhriyANAm hi charathAm yan manO’nuvidhIyathE \|  
+> thadhasya harathi pragyAm vAyur nAvam ivAmbhasi \|\| 2.67
+
+**Word-by-word meanings:** charathAm – engaging in worldly pleasures (as desired); indhiryANAm – sensory organs; yath mana: – that mind; anuvidhIyathE – made (by the man) to follow; thath – that mind; asya – such man’s; pragyAm – knowledge (about the self); vAyu: – wind (coming from the opposite direction); ambhasi nAvam iva – Like a ship (being pulled in the opposite direction) in water; harathi hi – isn’t it dragging towards worldly pleasures?
+
+**Translation:** That mind which engages the sensory organs into worldly pleasures, isn’t that mind dragging towards worldly pleasures like a ship (being pulled in the opposite direction) in water?
+</details>

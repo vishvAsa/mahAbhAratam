@@ -247,3 +247,14 @@ Bhagavaan Sri-Krishna said: “This imperishable Karma-Yoga was taught by me to 
 
 (Ikshvaaku is the great-great Grand-father of Lord Sri-Rama of Thretha-Yuga, Millions of years before the Supreme Lord Sriman-Narayana’s Incarnation as Bhagavaan Sri-Krishna in Dhvaapara-Yuga and who taught this Bhagavad-Gita now to Arjuna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> imam vivasvathE yOgam prOkthavAn aham avyayam \|  
+> vivasvAn manavE prAha manur ikshvAkavE’bravIth \|\| 4.1
+
+**Word-by-word meanings:** aham – I; avyayam – imperishable; imam yOgam – this karma yOga which was taught in previous chapter; vivasvathE – to sUrya (the presiding deity of sun); prOkthavAn – taught (at the beginning of vaivasvatha manvanthra); vivasvAn – sUrya; manavE – to manu (of the vaivasvatha manvanthra); prAha – taught; manu: – manu ikshvAkavE – to (his son) ikshvAku; abravIth – taught.
+
+**Translation:** I taught this imperishable karma yOga to sUrya. sUrya taught this to manu. manu taught this to ikshvAku.
+</details>

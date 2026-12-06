@@ -81,3 +81,13 @@ By this Renunciation, one attains to the supreme stage of devotional contemplati
 
 (The most important aspect of Samnyaasa is not to have any attachments of any kind for anything, so that Samnyaasa becomes Thyaaga, with KarthRuthva, Mamatha and Phala-Thyaaga-s, all three of them in proper place – relinquishing the doership, ownership and the results.. Then that Jnaana-Yoga leads to Dhyaana-Yoga - a complete Yoga of meditation, along with the cessation of all sensory activities).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> asaktha budhdhi: sarvathra jithAthmA vigathaspruha: \|  
+> naishkarmyasidhdhim paramAm sanyAsEnAdhigachchathi \|\| 18.49
+
+**Word-by-word meanings:** sarvathra – both in karma (actions) and its palam (results); asaktha budhdhi: – without attachment; jithAthmA – being victorious over the mind; vigathaspruha: – not desirous (of one’s doership); sanyAsEna – (one who can perform) with (the three types of) renunciation (namely giving up doership, ownership and result); paramAm – the top-most; naishkarmya sidhdhim – firm state of dhyAna (meditation); adhigachchathi – will attain.
+
+**Translation:** Without attachment both in karma (actions) and its palam (results), being victorious over the mind, being not desirous (of one’s doership), one who can perform with (the three types of) renunciation (namely giving up doership, ownership and result), will one attain the top-most firm state of dhyAna (meditation).
+</details>

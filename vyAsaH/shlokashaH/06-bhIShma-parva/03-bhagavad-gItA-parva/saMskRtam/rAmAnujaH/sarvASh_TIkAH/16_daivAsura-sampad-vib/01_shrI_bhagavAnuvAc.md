@@ -315,3 +315,14 @@ Bhagavaan Sri-Krishna said: “Absolutely no fear, purity of mind (without Raaja
 
 अहिंसा सत्यम् अक्रोधस् त्यागः शान्तिर् अपैशुनम् - दया भूतेष्व् अलोलुप्त्वं मार्दवं ह्रीर् अचापलम् ॥१६-२॥
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> abhayam sathva samSudhdhi: gyAna yOga vyavasthithi: \|  
+> dhAnam dhamaS cha yagyaS cha svAdhyAyas thapa Arjavam \|\| 16.1
+
+**Word-by-word meanings:** abhayam – fearlessness; sathva samsudhdhi: – purity of heart; gyAna yOga vyavasthithi: – being focussed on AthmA (which is distinct from matter); dhAnam – giving righteously earned wealth to noble people in charity; dhama: – restraining the mind from engaging in sensual pleasures; yagya: cha – engaging in pancha mahA yagyam etc (as thiruvArAdhanam to bhagavAn, without any expectation); svAdhyAya: – studying vEdham; thapa: – engaging in penances (such as EkAdhaSi vratham etc); Arjavam – having the mind, speech and actions in harmony.
+
+**Translation:** Fearlessneess, purity of heart, being focussed on AthmA (which is distinct from matter), giving righteously earned wealth to noble people in charity, restraining the mind from engaging in sensual pleasures, engaging in pancha mahA yagyam etc (as thiruvArAdhanam to bhagavAn, without any expectation), studying vEdham, engaging in penances (such as EkAdhaSi vratham etc), and having the mind, speech and actions in harmony …
+</details>

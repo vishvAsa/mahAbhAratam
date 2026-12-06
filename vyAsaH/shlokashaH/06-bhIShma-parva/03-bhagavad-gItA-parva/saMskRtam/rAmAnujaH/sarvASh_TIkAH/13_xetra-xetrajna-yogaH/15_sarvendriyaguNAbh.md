@@ -147,3 +147,13 @@ Guṇa-bhoktṛi = the enjoyer of the guṇas, satva etc.
 
 (Bhagavaan Sri-Krishna can be One, become three-fold, five-fold, a thousand-fold … is from Chaandhyogya-Upanishath-7-26-2:“ … स एकधा भवति त्रिधा भवति पञ्चधा सप्तधा नवधा चैव पुनश् चैकादशः स्मृतः शतं च दश चैकश् च सहस्राणि च विꣳशतिर् आहार-शुद्धौ सत्त्व-शुद्धौ ध्रुवा स्मृतिः ....“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarvEndhriyaguNAbhAsam sarvEndhriyavivarjitham \|  
+> asaktham sarvabhruch chaiva nirguNam guNabhokthru cha \|\| 13.14
+
+**Word-by-word meanings:** sarvEndhriya guNAbhAsam – it is capable of knowing all actions with the sense organs; sarvEndhriya vivarjitham – (in its natural state) it is capable of knowing everything even without the sense organs; asaktham – (naturally) not connected to different types of bodies such as dhEva (celestial), manushya (human), thiryak (animal) and sthAvara (plant); sarvabruth cha Eva – capable of assuming all types of bodies; nirguNam – (naturally) without the qualities such as sathva (goodness), rajas (passion) and thamas (ignorance); guNa bhOkthru cha – capable of enjoying such qualities.
+
+**Translation:** [AthmA is] capable of knowing all actions with the sense organs; (in its natural state) it is capable of knowing everything even without the sense organs; it is (naturally) not connected to different types of bodies such as dhEva (celestial), manushya (human), thiryak (animal) and sthAvara (plant); it is capable of assuming all types of bodies; it is (naturally) without the qualities such as sathva (goodness), rajas (passion) and thamas (ignorance); it is capable of enjoying such qualities.
+</details>

@@ -121,3 +121,13 @@ Hence the next verse declares that for a hero, either course is beneficient: to 
 
 “Your detractors (DhuryoDhana and all the other 99 sons of DhRutharaashtra) will use very unkind (unbecoming) words (which should never be said about you, who got PaaSupatha-asthra), degrading your prowess. What can be more sorrowful than that, for a great hero like you?
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> avAchya vAdhAmS cha bahUn vadhishyanthi thavAhithA: \|  
+> nindhanthas thava sAmarthyam thathO dhu:kha tharam nu kim \|\| 2.36
+
+**Word-by-word meanings:** thava ahithA: – your enemies dhuryOdhana et al; thava – your; sAmarthyam – ability; nindhantha: – will be using derogatory words; bahUn avAchyavAdhAn cha – using unutterable words; vadhishyanthi – will say; thatha: – than hearing those; dhu:kha tharam – more painful; kimnu – is there anything?
+
+**Translation:** Your enemies dhuryOdhana et al will say derogatory and unutterable words to downplay your ability. Is there anything more painful than hearing those?
+</details>

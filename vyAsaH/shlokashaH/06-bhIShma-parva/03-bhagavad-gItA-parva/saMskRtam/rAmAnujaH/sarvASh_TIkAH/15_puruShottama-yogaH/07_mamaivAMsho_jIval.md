@@ -113,3 +113,13 @@ The living (or incorporeated) entity is very much limited in intelligence and po
 
 (All these BaDhdha-Jiiva-s - Souls bound by the Karma-Phalam, have to go through the repeated cycles of Births-&-Deaths and they are all completely enveloped by ignorance, in the form of beginningless and also endless Karma, as was told in Bhagavad-Gita 3-38 and 3-39 that “ धूमेनाव्रियते वह्निर्यथादर्शो ….. “ and “आवृतं ज्ञानम् एतेन ……… काम-रूपेण कौन्तेय … “. The Self is the lord of the senses and the mind, in all different body forms as humans and gods and the result is that a bound-Soul attached to PrakRuthi has to go through the Karma-Phalam, until that time the Soul attains Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mamaivAmSO jIvalOkE jIvabhUtha: sanAthana: \|  
+> mana:shashtAnIndhriyANi prakruthisthAni karshathi \|\| 15.7
+
+**Word-by-word meanings:** sanAthana: – existing since time immemorial (forever); mama amSa: Eva (san) – one amongst the jIvAthmAs who are having my features; jIva bhUtha: – being a badhdha jIva (bound soul, surrounded by karma); jIva lOkE – being in this leelA vibhUthi (material realm) where bound souls live; prakruthi sthAni – present in body which is an effect of prakruthi (matter); mana shashtAni indhiryANi – the mind and the five gyAna indhriyams (skin, mouth, eyes, nose and ears – the sense organs of knowledge); karshathi – makes them work (based on karma).
+
+**Translation:** The jIvAthmA (soul) is existing since time immemorial (forever), being one amongst the jIvAthmAs who are having my features, being a badhdha jIva (bound soul, surrounded by karma), being in this leelA vibhUthi (material realm) where bound souls live; such AthmA makes the mind and the five gyAna indhriyams (skin, mouth, eyes, nose and ears – the sense organs of knowledge) which are present in body which is an effect of prakruthi (matter), work.
+</details>

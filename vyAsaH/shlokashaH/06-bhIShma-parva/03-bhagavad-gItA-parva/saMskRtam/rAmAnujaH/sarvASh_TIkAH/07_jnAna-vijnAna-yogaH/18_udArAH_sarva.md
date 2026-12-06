@@ -281,3 +281,13 @@ Verily therefore is he My very life (ātma).
 
 (The person well-established in Jnaana – Knowledge of the Self and the Supreme-Self, is fully convinced that the Self is happy only in the service of the Supreme Lord Sri-Krishna, and that eternal happiness can only be achieved by being His eternal servant - Sesha, of the Supreme Lord Sri-Krishna, who is the Seshi, the Master. The guaranteed path to attain that Sri-VaikunTam is through SaraNaagathi, also called Prapaththi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> udhArA: sarva EvaithE gyAni thvAthmaiva mE matham \|  
+> Asthitha: sa hi yukthAthmA mAm EvAnuththamAm gathim \|\| 7.18
+
+**Word-by-word meanings:** EthE sarva EvE Eva – all of these; udhArA: – generous; gyAni thu – but the gyAni; (mE) Athma Eva – one who sustains (me); mE matham – my principle; yukthAthmA – one who desires to be with me; sa: – he; mAm Eva – me only; anuththamAm gathim Asthitha – is having (me) as the unsurpassed goal.
+
+**Translation:** All of these are generous, but the gyAni is the one who sustains (me) – this is my principle. Isn’t he the one who desires to be with me, having me only as the unsurpassed goal?
+</details>

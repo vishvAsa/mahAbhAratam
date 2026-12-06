@@ -256,3 +256,13 @@ The next verse tells (us) that perishability is the very nature of bodies:—
 
 (So long as the Soul is pervading the body, we are alive, in every part of this body. The moment the Soul leaves this body, we are simply dead, plain simple dead, in every part of this temporary and destructible body. Let us try to focus on the Soul and not on the body. That means, we should pay maximum attention to the parrot inside a cage, but not to the cage holding that parrot. If we are taking care of the cage only – keeping the cage clean and polished everyday, and forget about the parrot inside the cage, the parrot will not be happy at all. Similarly, if we are only taking care of the body, bathing it, dressing it etc.., and if we forget about the Soul inside this body - that the Soul must attain Salvation by total surrender - SaraNaagathi, we are indirectly forcing the Soul to accept repeated Births-&-Deaths in an endless manner).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> avinASi thu thadhvidhdhi yEna sarvam idham thatham \|  
+> vinASam avyayasyAsya na kaSchith karthum arhathi \|\| 2.17
+
+**Word-by-word meanings:** yEna – that AthmA; idham sarvam – all these insentient objects; thatham – pervaded; thath thu – that AthmA; avinASi – indestructible; vidhdhi – know; avyayasya – imperishable; asya – this AthmA; kaSchith – all objects; vinASam – to destroy; karthum – to do; na arhathi – not possible
+
+**Translation:** Know that the AthmA that has pervaded all these insentient objects, that AthmA is indestructible. It is not possible for anything to destroy this imperishable AthmA.
+</details>

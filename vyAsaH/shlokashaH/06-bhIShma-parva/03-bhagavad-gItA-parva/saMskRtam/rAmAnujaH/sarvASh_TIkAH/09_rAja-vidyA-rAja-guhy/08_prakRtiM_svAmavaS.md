@@ -103,3 +103,13 @@ But it may be asked that creative acts involving inequalites must bind Bhagavan 
 
 (All beings are under the control of Bhagavaan Sri-Krishna’s PrakRuthi, until they attain Salvation and reach Sri-VaikunTam, either by practicing Avyabhichaara-Bhakti-Yoga or by accepting SaraNaagathi – absolute Surrender at the Lotus-Feet of the Supreme Lord Sriman-Narayana or His Incarnations, which guarantees Salvation to one and all irrespective of in which family we are born, or man / woman or whatever be our past mistakes. This is assured by Lord Sri Varaaha-Swaamy, Sri-Siithaa-dhevi, Lord Sri-Raama-Chandhra and Lord Sri-Krishna. All the Mahaathma-s – the Great Azhvaars and the Great Aachaarya-s in the lineage of Bhagavath-Raamaanuja-Aachaarya practiced and propagated this SaraNaagathi to everyone, as a guaranteed means of attaining Sri-VaikunTam at the end of this life itself).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> prakruthim svAm avashtabhya visrujAmi puna: puna: \|  
+> bhUthagrAmam imam kruthsnam avaSam prakruthEr vaSAth \|\| 9.8
+
+**Word-by-word meanings:** svAm prakruthim – my primordial matter (which evolves into many forms); avashtabhya – transforming it (into eight ways); imam kruthsnam bhUtha grAmam – all these (4 types of) creatures (such as dhEva (celestial), manushya (human), thiryak (animal), sthAvara (plant)); prakruthE vaSAth avaSam – Since being bound by the primordial matter, not having control over self; puna: puna: visrujAmi – creating them again and again.
+
+**Translation:** Transforming my primordial matter into all these creatures, I am creating them again and again as they are bound by the primordial matter, and not having control over self.
+</details>

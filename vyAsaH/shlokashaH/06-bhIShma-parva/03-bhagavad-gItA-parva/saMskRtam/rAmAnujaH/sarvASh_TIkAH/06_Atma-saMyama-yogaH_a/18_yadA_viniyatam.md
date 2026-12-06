@@ -82,3 +82,13 @@ And then, he is called yukta (harmonized), or he who is fit for practising medit
 
 (It is the mind that forces a person to go for sense-gratification. We will be qualified to practice Karma-Yoga when our minds are stopped from going after the sense-objects. Then only we all can focus on the Self and the Supreme-Self, Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhA viniyatham chiththam AthmanyevAvathishtathE \|  
+> nispruha: sarvakAmEbhyO yuktha ithyuchyathE thadhA \|\| 6.18
+
+**Word-by-word meanings:** yadhA – when; chiththam – heart; Athmani Eva – exclusively in the AthmA; viniyatham – being engaged; avathishtathE – being fully fixed; thadhA – at that time; sarva kAmEbhya: – towards all material aspects; ni:spruha: – yOgi whose desires are eliminated; yuktha: ithi – as yuktha; uchyathE – said.
+
+**Translation:** When a yOga practitioner’s heart is exclusively engaged in the AthmA, is fully fixed on it and his desires towards all material aspects are eliminated, at that time such yOgi is called “yuktha”.
+</details>

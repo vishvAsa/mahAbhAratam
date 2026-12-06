@@ -116,3 +116,13 @@ Sañjaya continued:—
 
 “Even if I (Arjuna) were to get an unchallenged and absolute sovereignty over the whole Earth or lordship over all the dhevas (gods), I do not think it will wipe out my grief that is drying up all my senses”.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na hi prapaSyAmi mamApanudhyAth yachchOkamuchchOshaNamindhriyANAm \|  
+> avApya bhUmAvasapathnam rudhdham rAjyam surANAmapi chAdhipathyam \|\| 2.8
+
+**Word-by-word meanings:** indhiryANAm – sense organs such eyes etc; uchchOshaNam – that which will dry up greatly; mama SOkam – my grief; yath anupanudhyAth – that which will eradicate it (thath – that); aham – I; bhUmau – on this earth; asapathnam – unrivalled; rudhdham – flourishing; rAjyam – kingdom; surANAm Adhipathyam api cha – even being the leader of dhEvas (celestial beings); avApya – even if I acquired; na hi prapaSyAmi – I can’t see
+
+**Translation:** Even if I acquired unrivalled and flourishing kingdom on this earth or I became the leader of dhEvas (celestial beings), I can’t see that which will eradicate my grief which dries up my sense organs such eyes etc.
+</details>

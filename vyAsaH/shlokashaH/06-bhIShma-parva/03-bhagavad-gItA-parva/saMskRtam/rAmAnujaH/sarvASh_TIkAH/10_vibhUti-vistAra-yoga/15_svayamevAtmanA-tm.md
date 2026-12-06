@@ -164,3 +164,13 @@ Jagat-pate!=The Lord or Master of the Universe.
 
 “O Purushoththama! (the Supreme-Person) O Creator of all beings! O Lord of all beings! (gods, humans, animals including birds and reptiles and plants and trees ) O Supreme God of all gods! O Ruler of all Universes! You alone know Yourself by Yourself, through Your own Divine Knowledge.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> svayam evAthmanAthmAnam vEththa thvam purushOththama \|  
+> bhUthabhAvana bhUthESa dhEvadhEva jagathpathE \|\| 10.15
+
+**Word-by-word meanings:** purushOththama! – Oh; purushOththama (supreme lord who is best among men)! bhutha bhAvana! – Oh the creator of all creatures! bhUthESa! – Oh the controller of all objects! dhEva dhEva! – Oh the lord of all dhEvathAs (demigods)! jagathpathE! – Oh the lord of the universe! thvam – you; svayamEva AthmanA – by your [own] knowledge only; AthmAnam – yourself; vEththa – know
+
+**Translation:** Oh purushOththama (supreme lord who is best among men)! Oh the creator of all creatures! Oh the controller of all objects! Oh the lord of all dhEvathAs (demigods)! Oh the lord of the universe! [Only] you know yourself by your [own] knowledge only.
+</details>

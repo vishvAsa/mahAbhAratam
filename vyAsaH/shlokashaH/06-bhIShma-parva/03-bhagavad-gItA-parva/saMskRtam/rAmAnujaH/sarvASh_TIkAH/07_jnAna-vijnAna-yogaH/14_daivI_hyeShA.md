@@ -340,3 +340,12 @@ If it be asked why do not all adopt this Path of Resignation to Bhagavān (prapa
 
 (Prapaththi, also called SaraNaagathi or Bhara-SamarpaNam or Bhara-nyaasam and involves total-surrender to the Supreme Lord Sriman-Narayana or His other forms like Sri Lakshmi-NRusimha, Sri Raama, Sri Krishna or Sri Srinivaasa. This Prapaththi consists of five angaas - 1: the willingness to do only those things that are favourable to the Lord, 2: The determination NOT to do anything that is NOT favourable to the Lord (like indulging in violence and eating prohibited foods etc..,), 3: having Absolute Faith in the Supreme Lord Sriman-Narayana that He will protect us and bless us with Salvation, 4: accepting the Lord as our Protector and 5: realizing our complete helplessness to attain Salvation by any of our known means like Jnaana, Karma or Bhakthi. It is declared in Puranas / SRuthi-s – SvethaaSwathaara-Upanishat 4-10 that Maaya consists of the 3 GuNa-s of PrakRuthi and that Bhagavaan Sri-Krishna is the Lord of Maaya – “मायां तु प्रकृतिं विद्यान् मायिनं च महेश्वरम् । तस्यावयव-भूतैस् तु व्याप्तं सर्वम् इदं जगत् ॥“)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mAm Eva yE prapadhyanthE mAyAm EthAm tharanthi thE \|\| 7.14
+
+**Word-by-word meanings:** yE – those; mAm Eva – me only prapadhyanthE – surrender unto; thE – they; EthAm mAyAm – this material nature/realm; tharanthi – cross over.
+
+**Translation:** Those who surrender unto me only, will cross over this material nature/realm [by my grace].
+</details>

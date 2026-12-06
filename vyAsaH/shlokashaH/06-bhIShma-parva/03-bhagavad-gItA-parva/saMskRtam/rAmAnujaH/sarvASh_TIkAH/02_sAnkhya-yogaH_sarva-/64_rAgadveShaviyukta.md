@@ -102,3 +102,13 @@ Whoso, as above declared (verse 61, ante), places his mind in Me, the Lord of al
 
 (to remain unperturbed in the midst of sense-objects is possible only with the Divine grace of Bhagavaan Sri-Krishna, which can only be obtained with the blessings of a Spiritual-Master, who has experienced that Divine Love for our Supreme Lord Sriman-Narayana, and the merciful Aachaarya will pass on that grace to the sincere disciples).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rAgadhvEsha vimukthais thu vishayAn indhriyaiS charan \|  
+> AthmavaSyair vidhEyAthmA prasAdham adhigachchathi \|\| 2.64
+
+**Word-by-word meanings:** rAgadhvEsha vimukthai: (viyukthai:) – having been removed of longings and hatred (by my (krishNa’s) grace); AthmavaSyai: – being under the control of self; indhriyai: – senses; vishayAn – sense objects such as Sabdha (sound) etc; charan – being crossed over; vidhEyAthmA – man who controlled his mind; prasAdham – clarity of thought; adhigachchathi – attains
+
+**Translation:** Having been removed of longings and hatred (by my (krishNa’s) grace), with the senses that are under the control of self, having crossed over the sense objects such as Sabdha (sound) etc, such man who controls his mind attains clarity of thought.
+</details>

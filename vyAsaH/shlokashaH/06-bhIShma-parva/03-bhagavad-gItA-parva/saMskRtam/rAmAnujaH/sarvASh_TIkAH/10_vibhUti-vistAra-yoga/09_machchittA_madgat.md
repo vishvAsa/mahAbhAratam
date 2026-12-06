@@ -133,3 +133,13 @@ They are exultant in that their very hearing (of Me) from others, causes in them
 
 (Bhagavaan Sri-Krishna is telling us in this verse, how we all should live in this material world. This is known as the post-SaraNaagathi code-of-conduct for all Prapanna-s, until the end of our lives in this material world. Death, which is the end for our lives here, is a beginning to our Divine life in Sri-VaikunTam. Let all of us follow this important post-Prapaththi way of living, as advised by our great Aachaarya-s, so that we all can attain that Sri-VaikunTam as quickly as possible - at the end of this life).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> machchiththA madhgathaprANA bOdhayantha: parasparam \|  
+> kathayanthaS cha mAm nithyam thushyanthi cha ramanthi cha \|\| 10.9
+
+**Word-by-word meanings:** machchiththA – having their mind fixed on me; madhgathaprANA – having their life centered in me; parasparam bhOdhayantha: – informing each other (about my qualities they enjoyed); mAm nithyam kathayantha cha – always discussing about me and my activities; thushyanthi cha – (the speakers due to speaking without any ulterior motives) become joyful; ramanthi cha – (listeners due to hearing the sweet words) become joyful.
+
+**Translation:** [My devotees] Having their mind fixed on me, having their life centered in me, informing each other (about my qualities they enjoyed), always discussing about me and my activities, both the speakers and listeners become joyful.
+</details>

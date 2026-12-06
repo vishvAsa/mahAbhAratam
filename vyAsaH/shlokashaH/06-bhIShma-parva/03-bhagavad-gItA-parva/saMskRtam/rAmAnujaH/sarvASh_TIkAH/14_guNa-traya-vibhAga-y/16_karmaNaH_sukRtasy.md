@@ -99,3 +99,13 @@ What that pure (or happy) fruits born of Satva etc., are now stated:—
 
 (those who did good deeds, are sure to be born in the families of very prosperous or religious or Self-realized Yogi-s. The results of Rajo-Guna is suffering in Samsaara with endless and repeated cycles of Births-&-Deaths. The result of death while Thamo-GuNa is prevalent is a birth as animals and /or plants and trees, with no chance of Self-Realization or God-Realization during those births).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> karmaNa: sukruthasyAhu: sAthvikam nirmalam palam \|  
+> rajasas thu palam dhu:kham agyAnam thamasa: palam \|\| 14.16
+
+**Word-by-word meanings:** sukruthasya karmaNa: – deeds which are done without attachment to the results (by one born in the clan of knowledeable); sAthvikam palam – the result of sathva guNam; nirmalam Ahu: – said [by those who know the greatness of sathva guNam] that there will be no trace of sorrow; rajasa: palam thu – the result of rajO guNam; dhu:kham (Ahu:) – said [by those who know the nature of rajO guNam] that it leads to continuous suffering in samsAram (material realm); thamasa: palam (thu) – the result of thamO guNam; agyAnam (Ahu:) – said [by those who know the nature of thamO guNam] that it leads to further ignorance only.
+
+**Translation:** The result of sathva guNam is said [by those who know the greatness of sathva guNam] to be free from trace of sorrow in the deeds which are done without attachment to the results (by those who are born in the clan of knowledgeable). The result of rajO guNam is said [by those who know the nature of rajO guNam] to be that it leads to continuous suffering in samsAram (material realm). The result of thamO guNam is said [by those who know the nature of thamO guNam] to be that it leads to further ignorance only.
+</details>

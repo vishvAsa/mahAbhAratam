@@ -163,3 +163,13 @@ Renunciation with reference to work is (performance of work, but) renouncal or a
 
 “O Bharatha-saththama! (the best in Bharatha-VamSa) Listen to My (Bhagavaan Sri-Krishna’s) decision about relinquishment (thyaaga). This abandonment (thyaaga) is also declared to be of three types, O tiger-among-men, Arjuna!
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> niSchayam SruNu mE thathra thyAgE bharatha saththama \|  
+> thyAgO hi purusha vyAghra thrividha: samprakIrthitha: \|\| 18.4
+
+**Word-by-word meanings:** bharatha saththama – Oh best among the descendants of bharatha! thathra thyAgE – about this thyAga which is viewed differently by different persons; niSchayam – truth; mE SruNu – hear from me; purusha vyAghra – Oh leader among men! thyAga: – this thyAga (which is observed while performing karmas); thrividha: – three-fold; samprakIrthitha: hi – was it not explained previously (by me)?
+
+**Translation:** Oh best among the descendants of bharatha! Hear from me, the truth about this thyAga which is viewed differently by different persons. Oh leader among men! Was this thyAga (which is observed while performing karmas) not explained previously (by me) as three-fold?
+</details>

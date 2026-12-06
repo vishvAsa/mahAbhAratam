@@ -137,3 +137,14 @@ And to be unmoved whether success or failure follow an action such as that of a 
 
 “That person doing an act (karthaa) is considered Saathvik (in the mode of goodness), who is free from all attachments (to any and all fruits of those actions), does not make it for a show of himself (that I am the doer), endued with steadfastness, with a lot of enthusiasm and who is not perturbed by success or failure (in doing that act).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mukthasangO’nahamvAdhI dhruthyuthsAhasamanvitha: \|  
+> sidhyasidhyOr nirvikAra: karthA sAthvika ucyhathE \|\| 18.26
+
+**Word-by-word meanings:** muktha sanga: – without attachment to the results; anaham vAdhI – without the prideful thinking “I am the doer”; dhruthi uthsAha samanvitha: – dhruthi which means the ability to tolerate unavoidable sorrow, uthsAham which means enthusiasm of being set out to do the task; sidhdhi asidhdhi: nirvikAra: – being indifferent towards the [favourable/unfavouble] result; karthA – one who performs the karma; sAthvika: uchyathE – is said to be sAthvika karthA.
+
+
+**Translation:** One who performs the karma without attachment to the results, without the prideful thinking “I am the doer”, with dhruthi which means the ability to tolerate unavoidable sorrow, uthsAham which means enthusiasm of being set out to do the task and is being indifferent towards the [favourable/unfavouble] result, is said to be sAthvika karthA.
+</details>

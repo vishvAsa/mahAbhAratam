@@ -193,3 +193,13 @@ Sloka
 
 “However, there is another unmanifested being (Soul, which is ajada, not-inert - Chethana – Sentient), superior to this unmanifested entity (muula-prakruthi, which is jada and Achethana – Non-Sentient). That unmanifested being, Soul, is eternal and is not destroyed when all beings (the bodies made up of the 5 elements) are destroyed.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> paras thasmAth thu bhAvO’nyO’vyakthO’vyakthAth sanAthana: \|  
+> ya: sa sarvEshu bhUthEshu naSyathsu na vinaSyathi \|\| 8.20
+
+**Word-by-word meanings:** thasmAth avyakthAth – achEthana (non-sentient) which is known as “avyaktham”; para: – being greater; anya: – being different; bhAva: – entity; avyaktha: – incomprehensible (through any pramANam); sanAthana: – eternal; sarvEshu bhUthEshu naSyathsu na vinaSyathi ya: – one who remains when all elements, both cause and effect get destroyed; sa: – he is.
+
+**Translation:** But he is a greater and different entity from achEthana (non-sentient) which is known as “avyaktham”, he is incomprehensible (through any pramANam), eternal and is the one who remains when all elements both cause and effect get destroyed.
+</details>

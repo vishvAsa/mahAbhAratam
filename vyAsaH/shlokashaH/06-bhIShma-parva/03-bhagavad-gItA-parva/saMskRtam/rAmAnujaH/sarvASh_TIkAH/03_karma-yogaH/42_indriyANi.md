@@ -305,3 +305,14 @@ That which then is the most strong and overpowering, viz., kāma (lust, desire, 
 
 (Our Body is like a Cart; the horses pulling the Cart are the 5 Senses; the Ropes controlling the Horses is the Mind and these ropes are held by the chariot-driver called Intellect, and the passenger travelling in that cart is the Soul. The Soul has to go through the Karma-Phalam by taking Millions of births, in addition to going through Svarga-loka bhoga-s and Naraka-loka punishments. This process continues until we attain Salvation either by practicing Bhakthi-Yoga or by doing SaraNaagathi / Prapaththi or Bhara-nyaasam or Bhara-samarpaNam through a Sri-Vaishnava-Aachaarya).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> indhriyANi parANyAhur indhriyEbhya: param mana: \|  
+> manasas thu parA budhdhir yO budhdhE: parathas thu sa: \|\| 3.42
+
+
+**Word-by-word meanings:** indhriyANi – the ten sense organs (senses – organs of knowledge and organs of action); parANi – being the primary ones (blocking knowledge); Ahu: – it is said; indhriyEbhya: – more than the senses; mana: – mind; param (Ahu:) – is said to be higher. manasa:thu – even more than the mind; budhdhi: – firm conviction (in enjoying worldly pleasures); parA – is higher; ya: thu budhdhE: bharatha: – that which is higher than firm conviction; sa: (kAma:) – is lust only.
+
+**Translation:** It is said that the ten senses are the primary ones (blocking knowledge); more than the senses, mind is said to be higher [in blocking knowledge]; even more than the mind, firm conviction is higher; lust is the only aspect which is higher than firm conviction.
+</details>

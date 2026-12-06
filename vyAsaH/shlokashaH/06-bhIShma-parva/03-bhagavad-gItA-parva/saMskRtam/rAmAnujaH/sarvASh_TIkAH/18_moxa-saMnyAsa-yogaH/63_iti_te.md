@@ -138,3 +138,14 @@ Reflect etc=Examine them all well and then act as may harmonize with thy wish; i
 
 “Thus, this great Jnaana - Knowledge, the greatest mystery of all the mysteries (with regards to Jnaana, Karma and Bhakthi Yoga-s), is given to you by Me (Bhagavaan Sri-Krishna). Contemplate (comprehend, ponder over) on it completely and do whatever you want to do (you wish to fight or not to fight or to follow Jnaana or Karma or Bhakthi or SaraNaagathi Yoga).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ithi thE gyAnam AkhyAtham guhyAdh guhyatharam mayA \|  
+> vimruSyaithadhaSEshENa yathEchchasi thathA kuru \|\| 18.63
+
+
+**Word-by-word meanings:** ithi – in this manner; guhyAth guhya tharam – most secretive among the secrets; gyAnam – knowledge (to facilitate liberation); thE – to you; mayA – by me; AkhyAtham – was explained; Ethath – this; aSEshENa vimruSya – analysing fully; yathA ichchasi – whatever you desire according to your capacity; thathA kuru – you do that.
+
+**Translation:** In this manner, the most secretive knowledge (to facilitate liberation) among the secrets, was explained to you by me; analysing this fully, you do whatever you desire according to your capacity.
+</details>

@@ -118,3 +118,13 @@ to these I become soon their saviour from the sea of Samsara which, on account o
 
 “For those devotees (unlike those who resort to Self-Realization) who dedicate all their actions to Me (Bhagavaan Sri-Krishna) only, and who hold Me as their Supreme goal, and completely intent on Me (Me being their sole object of worship) and worship Me, meditating on Me with exclusive loving devotion ( Bhagavaan Sri-Krishna will certainly become their Savior).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yEthu sarvANi karmANi mayi sanyasya mathparA: \|  
+> ananyEnaiva yOgEna mAm dhyAyantha upAsathE \|\| 12.6
+
+**Word-by-word meanings:** [pArtha – Oh arjuna! ]; yEthu – but those; sarvANi karmANi – all activities (such as eating, engaging in fire rituals etc); mayi sanyasya – offering to me; math parA: – having me as the goal; ananyEna yOgEna Eva – by yOga which does not seek any other goal; mAm dhyAyantha upAsathE – worshipping me through meditation, prayers etc.
+
+**Translation:** Oh arjuna! But those who are performing all activities (such as eating, engaging in fire rituals etc) as an offering to me, having me as the goal and worshipping me through meditation, prayers etc by yOga which does not seek any other goal …
+</details>

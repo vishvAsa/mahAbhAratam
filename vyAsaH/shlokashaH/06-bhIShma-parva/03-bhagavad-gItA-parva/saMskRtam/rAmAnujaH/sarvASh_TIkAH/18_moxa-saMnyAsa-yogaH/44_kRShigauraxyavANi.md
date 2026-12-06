@@ -554,3 +554,13 @@ As for the occupation of the Brāhmaṇa, it is to teach others to conduct Yajñ
 
 (Our Great Puurva-Aachaarya-s have laid down some guidelines for indulging in trade - some permitted trades are dealing with grains, gold, silver, jewellery etc..,. They also said not to do some trades like butchery involving jiiva-himsa, intoxicating materials, which are forbidden by scriptures etc….,. All the four categories of people are to pursue the 4 PurushaarThas – Dharma, ArTha, Kaama and Moksha. Specifically for Moksha-Praapthi, all people have an equal right through SaraNaagathi, open for all).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> krushigOrakshyavANijyam vaiSyakarma svabhAvajam \|  
+> paricharyAthmakam karma SUdhrasyApi svabhAvajam \|\| 18.44
+
+**Word-by-word meanings:** krushi gOrakshya vANijyam – farming, protecting cows and doing business; svabhAvajam – acquired by [birth based on] previous karma; vaiSyam karma – activities for vaiSya; SUdhrasya api – for the Sudhra, who belongs to fourth varNa; svabhAvajam – acquired by [birth based on] previous karma; paricharyAthmakam karma – to take up activities in serving those belonging to the first three varNas.
+
+**Translation:** Farming, protecting cows and doing business are the activities acquired by [birth based on] previous karma for vaiSya; activities in serving those belonging to the first three varNas, are acquired by [birth based on] previous karma for the Sudhra, who belongs to fourth varNa.
+</details>

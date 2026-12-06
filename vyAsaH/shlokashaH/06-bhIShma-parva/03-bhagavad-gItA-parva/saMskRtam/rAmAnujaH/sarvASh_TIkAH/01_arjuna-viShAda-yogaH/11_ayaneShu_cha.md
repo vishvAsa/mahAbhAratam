@@ -119,3 +119,13 @@ Do all of ye (then), each, posted to his division, in the army, forsooth fortify
 
 (this indicates very clearly, that DhuryoDhana is not having that much of faith or confidence in Bhiishma and also how much he is scared now. It is the Commander-in-Chief Bhiishma, whose job is to protect the entire Kaurava army and what an irony is it that DhuryoDhana is asking all the heroes on his side to protect Bhiishma?).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ayanEshu cha sarvEshu yathAbhAgamavasthithA: \|  
+> bhIshmamEvAbhirakshanthu bhavantha: sarva Eva hi \|\| 1.11
+
+**Word-by-word meanings:** sarvE Eva bhavantha: – All of you; sarvEshu ayanEshu cha – in all routes (that allow entry into the line-ups); yathAbhAgam avasthithA: – without giving up your positions; bhIshmam Eva – bhIshma; abhirakshanthu – surround and protect.
+
+**Translation:** All of you! Without giving up your positions in all routes (that allow entry into the line-ups), protect bhIshma by surrounding him.
+</details>

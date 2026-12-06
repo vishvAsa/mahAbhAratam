@@ -122,3 +122,13 @@ When is one supposed to be well established in yoga (i. e., meditation that lead
 
 (All embodied persons should perform the Nithya and Naimiththika Karma-s – obligatory and occasional duties, until one attains Moksha - Liberation from the repeated cycles of Births-&-Deaths. The real Liberation is achieved only at the time of death, when the physical body falls down dead. Liberation is either through the practice of Pure Bhakthi-Yoga with Anthima-SmRuthi, as Bhagavaan Sri-Krishna said in Bhagavad-Gita - B.G. 8-5 or by SaraNaagathi as given in BG 18-66).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ArurukshOr munEr yogam karma kAraNam uchyathE \|  
+> yOgArUdasya thasyaiva Sama: kAraNam uchyathE \|\| 6.3
+
+**Word-by-word meanings:** yOgam – Athma sAkshAthkAram (Vision of AthmA); ArurukshO: – one who desires to attain; munE – for the mumukshu who engages in meditation of AthmA; karma – karma yOga; kAraNam uchyathE – explained as the means (to attain such goal); yOga ArUdasya thasya Eva – For him who is established [having achieved the goal] in such vision; Sama: – not being engaged in karma yOga; kAraNam – as the reason; uchyathE – explained.
+
+**Translation:** For a mumukshu who engages in meditation of AthmA desiring to attain Athma sAkshAthkAram (Vision of AthmA), karma yOga is explained as the means (to attain such goal). For him who is established [having achieved the goal] in such vision, [such attainment itself] is explained as the reason for not being engaged in karma yOga [subsequently].
+</details>

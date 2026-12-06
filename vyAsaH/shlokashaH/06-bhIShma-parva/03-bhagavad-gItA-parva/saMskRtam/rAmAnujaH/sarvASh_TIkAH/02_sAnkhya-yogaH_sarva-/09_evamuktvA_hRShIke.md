@@ -97,3 +97,15 @@ Sanjaya said: “GudaakeSa (Arjuna, who conquered his sleep i.e.,indirectly – 
 
 (in spite of Arjuna having a title Paramthapa - a terror to all his enemies, he is not willing to fight, thus contradicting his very own name - Paranthapa).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sanjaya uvAcha  
+> Evam ukthvA hrishIkESam gudAkeSa: paranthapa: \|  
+> na yOthsya ithi gOvindham ukthvA tUshNIm babhUva ha \|\| 2.9
+
+
+**Word-by-word meanings:** sanjaya uvAcha – sanjaya said; paranthapa: – one who makes his enemies tremble; gudAkESa: – arjuna; hrishIkESam – to hrishIkESa (krishNa); Evam ukthvA – after speaking thus; (aham – I); na yOthsyAmi – will not fight; ithi – saying; gOvindham ukthvA – saying to gOvindha (krishNa); thUshNImbabhUva – fell silent. (ha – indicates arjuna’s grief)
+
+**Translation:** sanjaya said – arjuna who makes his enemies tremble, after speaking thus to hrishIkESa, fell silent (with grief) saying to gOvindha “I will not fight”.
+</details>

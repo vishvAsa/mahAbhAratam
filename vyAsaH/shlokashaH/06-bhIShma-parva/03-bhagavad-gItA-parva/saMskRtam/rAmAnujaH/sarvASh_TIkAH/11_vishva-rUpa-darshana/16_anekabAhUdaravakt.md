@@ -96,3 +96,14 @@ Inasmuch as Thou art ananta = endless, Thou hast no end, no middle, and no begin
 
 (For the Supreme Lord Sri-Krishna, who is of an Infinite Order, no one can ever see the beginning or end of that Cosmic form, as He has all the beings and all the Universes for His Body. All the Chethana-s and Achethana PrakRuthi rest on the Body of the Supreme Lord Sriman-Naaraayana, at the end of the day of Brahma and also at the end of Brahma’s 100 years – Naimiththika and Nithya PraLaya-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anEkabAhUdharavakthranEthram paSyAmi thvAm sarvathO’nantharUpam \|  
+> nAntham na madhyam na punas thavAdhim paSyAmi viSvESvara viSvarUpa \|\| 11.16
+
+
+**Word-by-word meanings:** anEka bAhUdhara vakthranEthram – having countless hands, stomachs, mouths, eyes; anantha rUpam – having countless forms; thvAm – you; sarvatha – on all sides; paSyAmi – I am seeing; viSvESvara – Oh controller of all! viSvarUpa – Oh one who has everything as your body! (as you are boundless); thava – for you; na antham paSyAmi – I am not seeing the end; na madhyam (paSyAmi) – I am not seeing the middle; na puna Adhim (paSyAmi) – I am not seeing the beginning;
+
+**Translation:** I am seeing you on all sides with countless hands, stomachs, mouths, eyes and forms. Oh controller of all! Oh one who has everything as your body! I am not seeing the end, middle or beginning for you.
+</details>

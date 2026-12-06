@@ -123,3 +123,14 @@ The same subject is further amplified:—
 
 (Devotees who want to make progress in Yoga, must renounce all attachments to sense-objects leading to sense-gratification. Also, a devotee trying to make progress in Yoga must overcome the internal enemies - I & MINE and should do ahamkaara-mamakaara-&-Phala-thyaagam, which is easy said and difficult to practice. With Bhagavaan Sri-Krishna’s blessings, everything is possible and nothing is impossible).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhA hi nEndhriyArthEshu na karmasvanushajjate \|  
+> sarvasankalpasanyasI yogArUdas tadhOchyathE \|\| 6.4
+
+**Word-by-word meanings:** (ayam yOgI) – This karma yOga nishta (practitioner); indhriyArthEshu – in the sense objects such as; Sabdham (sound) etc which are enjoyed by sensory organs; yadhA – when; na anushajjathE – becomes detached; karmasu – in the karmas which are means for such enjoyment of sense objects; yadhA – when; na anushajjathE – becomes detached; sarva sankalpa sanyAsi – he who has given up all worldly desires; thadhA – in that state; yOgArUda: uchyathE – he is said to have realised the self.
+
+
+**Translation:** When this karma yOga nishta (practitioner) becomes detached from the sense objects such as Sabdham (sound) etc which are enjoyed by sensory organs, becomes detached from the karmas which are means for such enjoyment of sense objects and when he gives up all worldly desires, he is said to have realised the self in that state.
+</details>

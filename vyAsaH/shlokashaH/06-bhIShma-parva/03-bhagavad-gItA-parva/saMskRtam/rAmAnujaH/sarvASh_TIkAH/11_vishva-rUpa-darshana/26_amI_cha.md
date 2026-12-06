@@ -188,3 +188,13 @@ The bhashya कैि त् for Pandava’s paksha indicates their side was not
 
 (Arjuna could see that) “All these sons of DhRutharaashtra (all the 100 Kaurava-s), along with all the other kings of different provinces, and also Bhiishma, DhroNa and KarNa (suutha-puthra – chariot-driver’s son), along with all the leading warriors of our side (are entering Your mouths only to meet their final destruction and annihilation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> amI cha thvAm dhrutharAshtrasya puthrA: sarvE sahaivAvani pAla sanghai: \|  
+> bhIshmO dhrONa: sUthaputhras thathAsau sahAsmadhIyair api yOdha mukhyai: \|\| 11.26
+
+**Word-by-word meanings:** amI sarvE dhrutharAshtrasya puthrA: – the hundred sons of dhrutharAshtra who are seen across us; bhIshma – bhIshma, the grandfather; dhrONa – dhrONa, the teacher; thathA asau sUthaputhra: – karNa who is also seen here; avani pAla sanghai: sarvai: saha – all the rulers (who are on their side); asmadhIyai: api yOdhamukhyai: – along with some warriors from our side too.
+
+**Translation:** All the hundred sons of dhrutharAshtra who are seen across us, bhIshma, dhrONa, karNa who is also seen here, all the rulers (who are on their side) along with some warriors from our side too …
+</details>

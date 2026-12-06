@@ -114,3 +114,13 @@ Other learned men say they are not to be given up.
 
 “Some learned Sages (followers of Saamkhya of Sage Kapila) say that all actions should be given up (abandoned), as evil (in the form of desires, anger, violence etc…,) is associated with all actions. But some others declare that some specific works, like Vedhic Sacrifices (Yajna-s), giving for Charity (dhaanam) and Austerities (thapasya) should never be given up.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thyAjyam dhOshavadhithyEkE karma prAhur manIshiNa: \|  
+> yagya dhAna thapa: karma na thyAjyam ithi chAparE \|\| 18.3
+
+**Word-by-word meanings:** EthE manIshiNa: – Some learned persons; dhOshavath karma – karmas such as yagya (sacrifice), which are with defects; thyAjyam – can be given up (by mumukshus (liberation seekers)); ithi prAhu: – said; aparE cha (manIshiNa:) – Some other learned persons; yagya dhAna thapa: karma – karmas such as yagya (sacrifice), dhAna (charity), thapa (penance); na thyAjyam – cannot be given up (even by mumukshus); ithi (prAhu:) – said.
+
+**Translation:** Some learned persons said “karmas such as yagya (sacrifice), which are with defects, can be given up (by mumukshus (liberation seekers)); some other learned persons said “karmas such as yagya (sacrifice), dhAna (charity), thapa (penance) cannot be given up (even by mumukshus)”.
+</details>

@@ -27,3 +27,13 @@ Arjuna not appreciating the wise counsellings of Bhagavān,—because he was sti
 
 “O PaarTha! (Kunthi’s original name, Prutha, her son PaarTha, Arjuna ) Do not yield to degradation and unmanliness and it does not befit your nature (of a Kshathriya born in the great Kuru-vamSa). Get rid of this weak-heartedness and stand-up, O Paranthapa! (you have a title as chastiser of enemies, Arjuna, and you want to run away from the battle-field now?)”
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> klaibyam mA sma gama: pArtha naithath thvayyupapadhyathE \|  
+> kshUdhram hrudhaya dhaurbalyam thyakthvOththishta paranthapa \|\| 2.3
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! klaibyam – cowardice; mA sma gama: – do not acquire (because); Ethath – this; thvayi – in you; na upapadhyathE – does not befit; paranthapa – Oh destroyer of enemies! kshUdhram – very lowly; hrudhaya dhaurbalyam – weak mind; thyakthvA – giving up; uththishta – arise
+
+**Translation:** Oh son of kunthI! do not acquire cowardice because that does not befit your nature; Oh destroyer of enemies! arise, giving up the weakness in your mind.
+</details>

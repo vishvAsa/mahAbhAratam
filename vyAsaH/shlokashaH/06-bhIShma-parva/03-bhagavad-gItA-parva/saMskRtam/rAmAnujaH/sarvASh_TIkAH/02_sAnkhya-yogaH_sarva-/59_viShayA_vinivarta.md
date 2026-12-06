@@ -156,3 +156,14 @@ upasaka may do an angaopasana for other fruits but it will be used for the purpo
 
 (All persons will shy away from a lower taste with a lower level of happiness when a higher taste, with a higher level of happiness is experienced and the highest state of happiness is enjoying the eternal service – Kaimkaryam to our Divine-Parents – Sri-Mahaa-Lakshmi and Lord Sriman-Narayana, here in this world and in Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vishayA vinivarthanthE nirAhArasya dhEhina: \|  
+> rasavarjam rasO’pyasya param dhhrushtvA nivarthathE \|\| 2.59
+
+
+**Word-by-word meanings:** nirAhArasya dhEhina: – for the AthmA who withdrew the senses from worldly pleasures; vishayA: – worldly pleasures; rasavarjam – except for desire (in such pleasures); vinivarthanthE – gets eliminated (only the desire remains); asya – for such gyAna yOgi; rasa: api – even such desire; param – (since it is more enjoyable than worldly pleasures) true nature of self; dhrushtvA – on seeing; nivarthathE – gets eliminated
+
+**Translation:** For the AthmA who withdrew the senses from worldly pleasures, except for the desire for worldly pleasures, everything else is eliminated; for such gyAna yOgi, on seeing the true nature of self (since it is more enjoyable than worldly pleasures), even such desire gets eliminated.
+</details>

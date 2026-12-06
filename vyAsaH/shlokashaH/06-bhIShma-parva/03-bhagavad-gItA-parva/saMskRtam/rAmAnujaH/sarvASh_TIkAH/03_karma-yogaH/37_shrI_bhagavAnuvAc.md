@@ -149,3 +149,15 @@ Bhagavaan Sri-Krishna said: “It is a person’s desires and anger, born out of
 
 (Desire is similar to blindness and anger is similar to craziness and a combination of both desire and anger is certainly an unimaginable Hell for a spiritual aspirant. One who cannot control one’s desires and anger cannot make progress in Spiritual life).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> kAma Esha krOdha Esha rajOguNa samudhbhava: \|  
+> mahASano mahApApmA vidhdhyEnam iha vairiNam \|\| 3.37
+
+**Word-by-word meanings:** Esha: – the reason for what you asked about (worldly pleasures); rajO guNa samudhbhava: – arises from rajO guNam (passion); mahASana: – all-consuming; kAma Eva: – lust only; Esha: – This lust (when blocked); mahA pApmA – will lead to do great sins (towards those who blocked such lust); krOdha: (bhavathi) – transform into anger; Enam – this lust (which is caused by rajas and transforms into anger); iha – for this gyAna yoga; vairiNam vidhdhi – know that to be the enemy.
+
+
+**Translation:** SrI bhagavAn replied: The reason for what you asked about (worldly pleasures) is the all-consuming lust only which arises from rajO guNam (passion); this lust (when blocked) will lead to do great sins (towards those who blocked such lust) and will transform into anger; know that this lust (which is caused by rajas and transforms into anger) is the enemy for this gyAna yOga.
+</details>

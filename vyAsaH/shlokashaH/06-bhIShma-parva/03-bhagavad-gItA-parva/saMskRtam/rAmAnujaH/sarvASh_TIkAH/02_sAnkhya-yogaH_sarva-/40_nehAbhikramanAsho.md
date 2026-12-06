@@ -199,3 +199,13 @@ The difference between the wisdom of performing fructiferous action (kāmya), an
 
 (Transmigration from one body to another, from time immemorial, millions of times, with no end in sight, can certainly be brought to an end by practicing this Karma-Yoga, Nishkaama-Karma, doing every action with all the results, Karma-Phalam renounced).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nEhAbhikrama nASO’sthi prathyavAyO na vidhyathE \|  
+> svalpam api asya dharmasya thrAyathE mahathO bhayAth \|\| 2.40
+
+**Word-by-word meanings:** iha – in karma yOga; abhikramanASa: – loss for the begun efforts; na asthi – not there; (even if stopped after beginning) prathyavAya: – defect; na vidhyathE – not there; asya dharmasya – in this dharma named karma yOga; svalpam api – even minute effort; mahatha: – great; bhayAth – fear of samsAram (material realm/bondage); thrAyathE – protected.
+
+**Translation:** In this karma yOga, there is no loss for the begun efforts. (Even if stopped after beginning) there is no defect; in this dharma named karma yOga, even minute effort will protect from great fear of samsAram (material realm/bondage).
+</details>

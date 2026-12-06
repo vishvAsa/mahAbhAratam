@@ -126,3 +126,14 @@ As between these two then, viz: Karma-Yoga and Jñāna-Yoga, wilt thou tell me t
 
 Arjuna asked: “O Bhagavaan Sri-Krishna! You glorify the renunciation of all actions (Jnaana-Yoga) and again You praise the performance of all actions (Karma-Yoga, which is independent of Jnaana-Yoga). Please tell me, as You see it best, which one of these two (Jnaana-Yoga OR Karma-Yoga) is the most commendable one”.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> sanyAsam karmaNAm krishNa punar yOgam cha Samsasi \|  
+> yach chrEya EthayOr Ekam than mE brUhi suniSchitham \|\| 5.1
+
+**Word-by-word meanings:** krishNa – Oh krishNa! karmaNAm sanyAsam – Performing gyAna yOga giving up karma yOga; puna: – again; (karmaNAm) yOgam cha – karma yOga; Samsasi – you are praising it as the means to attain self realisation; EthayO: – among these two; yath Ekam – which one; SrEya: suniSchitham – you consider firmly to be best; thath – that; mE – for me; brUhi – explain.
+
+**Translation:** Oh krishNa! You are praising “performance of gyAna yOga giving up karma yOga” and karma yOga again as the means to attain self realisation. Explain to me which one you consider firmly to be best among these two.
+</details>

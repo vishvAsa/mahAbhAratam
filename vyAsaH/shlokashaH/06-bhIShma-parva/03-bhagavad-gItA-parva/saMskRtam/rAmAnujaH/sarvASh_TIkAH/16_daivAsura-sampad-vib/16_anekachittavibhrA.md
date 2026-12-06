@@ -127,3 +127,13 @@ Deluding themselves into the belief that without the help of an unseen Īṣvara
 
 “Such demoniac people are distracted (bewildered) by so many thoughts and are completely ensnared (caught) in the net of weird delusion. They are completely absorbed (addicted to) in sense-gratification and they will all fall into the worst Hell (filthy Naraka to go through severe punishments for their sins and have more rebirths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anEka chiththa vibhrAnthA mOhajAla samAvruthA: \|  
+> prasakthA: kAmabhogEshu pathanthi narakE’Sucau \|\| 16.16
+
+**Word-by-word meanings:** anEka chiththa vibhrAnthA: – being tossed about by various thoughts; mOha jAla samAvruthA: – being surrounded with various confusions; kAma bhOgEshu – in sensual pleasures; prasakthA: – being deeply engaged (dying amidst such situation); aSuchau narakE pathanthi – fall into the unclean hellish regions.
+
+**Translation:** (The demoniac people) Being tossed about by various thoughts, being surrounded with various confusions, being deeply engaged in sensual pleasures, (dying amidst such situation) fall into the unclean hellish regions.
+</details>

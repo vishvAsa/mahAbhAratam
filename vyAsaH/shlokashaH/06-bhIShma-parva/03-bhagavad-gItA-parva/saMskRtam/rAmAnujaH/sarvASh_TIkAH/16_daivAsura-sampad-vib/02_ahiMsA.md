@@ -285,3 +285,14 @@ Kalidasa says विकारहेतौ सति विक्रियन्�
 
 “Non-violence, speak the truth, absolutely free from anger, renunciation (of all desires), tranquility, non-slander (no vilification of others), compassion to all beings, being detached from sense-objects, gentleness, sense of shame to indulge in forbidden acts and no temptations for sense-objects (are some qualities of those with Divine nature).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ahimsA sathyam akrOdhas thyAga: SAnthir apaiSunam \|  
+> dhayA bhUthEshvalOlupthvam mArdhavam hrIr achApalam \|\| 16.2
+
+**Word-by-word meanings:** ahimsA – not harming any creature; sathyam – speaking the truth which causes good to all creatures; akrOdha: – not having anger (which leads to harming others); thyAga: – giving up (those aspects which do not cause any good to self); SAnthi: – training the senses (except mind) to not engage in sensual pleasures; apaiSunam – avoiding slander (which causes harm to others); bhUthEshu dhayA – being unable to tolerate the sufferings of other creatures; alOlupthvam – being detached from worldly matters; mArdhavam – being gentle (to be easily approached by noble persons); hrI: – being ashamed (of engaging in harmful activities); achApalam – not even desiring for the aspects which are in reach.
+
+
+**Translation:** … not harming any creature, speaking the truth which causes good to all creatures, not having anger (which leads to harming others), giving up (those aspects which do not cause any good to self), training the senses (except mind) to not engage in sensual pleasures, avoiding slander (which causes harm to others), being unable to tolerate the sufferings of other creatures, being detached from worldly matters, being gentle (to be easily approached by noble persons), being ashamed (of engaging in harmful activities), not even desiring for the aspects which are in reach …
+</details>

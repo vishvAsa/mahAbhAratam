@@ -164,3 +164,13 @@ When that state (or estate) of ātma is reached, from which ātma does not fall 
 
 (Such devotees who are focussed, who set their goal and realized the true nature of the Soul that it is eternally subservient – Sesha, to the Supreme Lord Sriman-Narayana, who is called the Seshi, the Master, will certainly undergo SaraNaagathi at the Divine Feet of Bhagavaan Sri-Krishna and will attain Parama-Padham. After attaining Liberation, they will never return to this material world that is full of misery and temporary – dhu:khaalayam aSaaSvatham. They will never be caught again in this vicious cycle of repeated Births-&-Deaths, and become Muktha-jiivaathma-s – already Liberated Souls, and enjoy the Brahma-anubhavam in Sri-VaikunTam along with the other Liberated-Souls - Muktha-s and the Ever-Liberated-Souls - Nithya-Suuri-s, like Anantha, Garuda, Vishvaksena etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thadhbudhdhayas thadhAthmAnas thannishtAs thathparAyaNA: \|  
+> gachchanthyapunarAvruththim gyAnanirdhUthakalmashA: \|\| 5.17
+
+**Word-by-word meanings:** thadhbudhdhaya: – firmly focussed on previously explained self-realisation; thadhAthmana: – having their heart fully attached to that; thannishtA: – firmly practising it; thath parAyaNA: – considering that as the ultimate goal; gyAna nirdhUthakalmashA: – having their sins destroyed by such knowledge about self; apunarAvruththim – state of no return [to bondage] in self realization; gachchanthi – attain
+
+**Translation:** Those who are firmly focussed on previously explained self-realisation, having their heart fully attached to that, firmly practising it, considering that as the ultimate goal and having their sins destroyed by such knowledge about self, attain the state of no return [to bondage] in self realisation.
+</details>

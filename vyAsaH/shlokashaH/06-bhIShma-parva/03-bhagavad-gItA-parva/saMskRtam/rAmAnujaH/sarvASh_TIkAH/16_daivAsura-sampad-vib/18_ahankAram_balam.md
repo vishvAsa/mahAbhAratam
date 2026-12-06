@@ -267,3 +267,14 @@ Surrendering themselves to such passions, they evince malice towards Me, the Omn
 
 (Bhagavad-Gita 18-61 clearly mentions that the Supreme Lord Sri-Krishna is in the hearts of Everyone, as Paramaathma, and He is making everyone spin round-and-round, like toys mounted on a wheel of His Maaya. BRuhadhaaraNyaka-Upanishath-3-7-22 also mentions the same: “यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानꣳ शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ahankAram balam dharpam kAmam krOdham cha samSrithA: \|  
+> mAm AthmaparadhEhEshu pradhvishanthO’bhyasUyakA: \|\| 16.18
+
+
+**Word-by-word meanings:** ahankAram – ego (of thinking that everything can be accomplished on their own); balam – self strength; dharpam – pride (of thinking that there is no match for self); kAmam – lust (to accomplish everything with such desire); krOdham cha – and anger (to destroy everyone who causes hurdles for such accomplishments); samSrithA: – holding on to; Athma para dhEhEshu mAm – towards me who is present in such persons and others (controlling all); abhyasUyakA: – having jealousy (to blame me with their cunning ways); pradhvishantha: – unable to tolerate (me) (are engaging in various yAgams etc as explained before).
+
+**Translation:** Holding on to ego (of thinking that everything can be accomplished on their own), self strength, pride (of thinking that there is no match for self), lust (to accomplish everything with such desire) and anger (to destroy everyone who causes hurdles for such accomplishments), having jealousy (to blame me with their cunning ways) towards me who is present in such persons and others (controlling all) and unable to tolerate me (they are engaging in various yAgams etc as explained before).
+</details>

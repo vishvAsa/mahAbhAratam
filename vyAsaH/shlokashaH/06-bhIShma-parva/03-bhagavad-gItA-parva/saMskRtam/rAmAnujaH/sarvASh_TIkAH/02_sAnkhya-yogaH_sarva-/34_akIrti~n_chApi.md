@@ -137,3 +137,13 @@ If thou shouldst question how ignominy could attach itself to one who is a hero 
 
 (There were some people who talked bad about Lord Sri-Rama and Bhagavaan Sri-Krishna in the past and they will not stop talking bad about Arjuna, because that is how some people are and that is all what some people can do – talk bad about others. When people talked bad about our Supreme Lord Sriman-Narayana’s Incarnations like Sri-Raama and Sri-Krishna, will they not talk bad about Arjuna. All such people will never realize that Arjuna was overwhelmed with compassion and that he is not a coward. They will simply conclude that Arjuna ran away from the battle-field, out of fear and unable to face Bhiishma, DhroNa and KarNa in the final Kurukshethra battle).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> akIrthim chApi bhUthAni kathayishyanthi thE’vyayAm \|  
+> sambhAvithasya chAkIrthir maraNAdhathirichyathE \|\| 2.34
+
+**Word-by-word meanings:** bhUthAni api – all living beings; thE – for you; avyayAm – that could spread in all places and all times; akIrthim cha – disgrace; kathayishyanthi – will speak; sambhAvithasya – for you who are praised for your valour etc; akIrthi: disgrace; maraNAdh cha – more than death; athirichyathE – worse
+
+**Translation:** All living beings will speak disgracefully about you that could spread in all places and all times; for you who are praised for your valour etc, such disgrace will be worse than death.
+</details>

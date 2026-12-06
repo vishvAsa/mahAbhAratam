@@ -259,3 +259,14 @@ And the fact that it is अस्थिर causes more grief. They always have t
 
 (the first half of the 3 Vedha-s – Ruk, Yajur and Saama, deals with the Karma-Kaanda, for desire-motivated worship, that can, at the most get us Swarga-loka to enjoy all the celestial pleasures, which are limited to the extent of our PuNya-Karma-s - positive actions. But, Vedhaantha – Upanishath-s, the second half of the Vedha-s, deals with how to attain Salvation that is Eternal, through Pure Bhakthi Yoga or SaraNaagathi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thraividhyA mAm sOmapA: pUthapApA yagyair ishtvA svargathim prArthayanthE \|  
+> thE puNyam AsAdhya surEndhralOkam aSnanthi dhivyAn dhivi dhEvabhOgAn \|\| 9.20
+
+
+**Word-by-word meanings:** thrai vidhyA – absorbed in deeds explained in three vEdhams (but not in vEdhAntham); sOmapA: – those who drink sOma rasa (which is the remnants of yagya performed to please indhra et al); pUtha pApA – freed from sins (which are hurdles to reach svarga); yagyai – through yagyams (sacrifices (focussed on dhEvathAs such as indhra et al)); mAm ishtvA – performed towards me (who is the antharyAmi indwelling super soul) of such dhEvathAs); svargathim prArthayanthE – praying (to indhra et al) for svargam; thE – they; puNyam – without worldly sufferings; surEndhra lOkam – the abode of indhra, the chief of dhEvathAs; AsAdhya – reach; dhivi – many places in there; dhivyAn – wonderful pleasures which are better than those on this earth; dhEva bhOgAn – the pleasures of dhEvas; aSnanthi – enjoy.
+
+**Translation:** Absorbed in deeds explained in three vEdhams (but not in vEdhAntham), those who drink sOma rasa (which is the remnant of yagya performed to please indhra et al), being freed from sins (which are hurdles to reach svarga), through yagyams (sacrifices (focussed on dhEvathAs such as indhra et al)) performed towards me (who is the antharyAmi (indwelling super soul) of such dhEvathAs) and pray (to indhra et al) for svargam, they reach the abode of indhra, the chief of dhEvathAs, which is without worldly sufferings, go to many places in there and enjoy the pleasures of dhEvas which are better than those on this earth.
+</details>

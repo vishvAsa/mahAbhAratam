@@ -153,3 +153,13 @@ The Sātvika-Reason is that which discriminates all this.
 
 ”O PaarTha! (Arjuna) That intellect is Saathvik which knows what activity leads to material gain (only the first three PurushaarThas - Dharma, ArTha and Kaama) and what activity leads to Liberation, what must be done and what should not be done (to be avoided, based on time, place and circumstances), what is to be afraid of and when to be fearless, what leads to bondage and what leads to Liberation (attain Salvation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> pravruththim cha nivruththim cha kAryAkAryE bhayAbhayE \|  
+> bandham mOksham cha yA vEththi budhdhi: sA pArtha sAthvikI \|\| 18.30
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! pravruththim cha – the righteous acts which are means for worldly wealth; nivruththim cha – the righteous acts which are means for salvation; kArya akAryE – do’s and dont’s (for those who are focussed on these means); bhaya abhayE – the abode of fear and non-fear; bandham mOksham cha – the truth of being bound in samsAram and being liberated from it; yA vEththi – that knowledge which discerns; sA budhdhi: sAthvikI – that knowledge is made of sathva guNam.
+
+**Translation:** Oh son of kunthI! That knowledge which discerns the righteous acts which are means for worldly wealth and for salvation, do’s and dont’s (for those who are focussed on these means), the abode of fear and non-fear and the truth of being bound in samsAram and being liberated from it, is made of sathva guNam.
+</details>

@@ -204,3 +204,14 @@ Similarly, to show that by the term Yoga, the being the Creator etc., was meant,
 
 Bhagavaan Sri-Krishna said: “Wonderful! (you alone are interested in knowing about Me, unlike any of the other general public). O Arjuna! Certainly I will (Bhagavaan Sri-Krishna) tell you, Kuru-SreshTa (the best in Kuru-vamSa), all about My auspicious manifestations. Only the prominent manifestations will be told to you, as there is no end to the extent of all My Divine manifestations (as there are Millions of them).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> hantha thE kathayishyAmi vibhUthirAthmanaSSubhA: \|  
+> prAdhAnyatha: kuruSrEshta nAsthyanthO vistharasya mE \|\| 10.19
+
+**Word-by-word meanings:** kuru SrEshta – Oh best among the kuru descendants! Athmana – my; subhA: – auspicious; vibhUthI: – wealth/opulence; prAdhAnyatha: – specifically glorious; thE – for you; kathayishyAmi hantha – listen to me, as I tell [you]; mE – my wealth; vistharasya – expansion; antha nAsthi – there is no end.
+
+**Translation:** SrI bhagavAn said – Oh best among the kuru descendants! Listen to me as I tell you my auspicious wealth/opulence which are specifically glorious as there is no end to the full expansion of my wealth.
+</details>

@@ -194,3 +194,13 @@ Thus ends the Second Chapter named Saankhya yoga, in the Upanishath Bhagavath-Gi
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> EshA brAhmI sthithi: pArtha nainAm prApya vimuhyathi \|  
+> sthithvAsyAm anthakAlE’pi brahmanirvANam ruchchathi \|2.72
+
+**Word-by-word meanings:** hE pArtha – Oh arjuna! EshA sthithi: – being situated in detached mode of action towards achieving true knowledge of self; brAhmI – (by nurturing gyAna yOga) it facilitates attaining AthmA which is known as brahmam; EnAm – being situated in detached mode of action; prApya – having attained; na vimuhyathi – (one is) not bewildered; asyAm – in this state of karma yOga; anthakAlE api – even towards the end of one’s life; sthithva – being situated; nirvANam – blissful; brahma – AthmA (self); ruchchathi – attains
+
+**Translation:** Oh arjuna! Being situated in detached mode of action towards achieving true knowledge of self, (by nurturing gyAna yOga) it facilitates attaining AthmA which is known as brahmam; having attained this state (of being situated in detached mode of action), one is not bewildered; being situated in this state of karma yOga even towards the end of one’s life, one attains blissful [realisation of] AthmA (self).
+</details>

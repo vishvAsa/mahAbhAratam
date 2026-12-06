@@ -82,3 +82,14 @@ Thus, in the way described, whoso desists from clinging to pleasures form object
 
 “That person enjoys the everlasting and unlimited Bliss, whose mind is completely detached from all external contacts (other than the Supreme-Soul), and who finds happiness in experiencing his Self (and the Antharyaami who is the Self of the Self) and whose mind is completely immersed on the contemplation of Bhagavaan Sri-Krishna – the Brahman – the Para-Brahman – Para-Vaasudheva – Sriman-Narayana.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bAhya sparSEshvasakthAthmA vindhathyAthmani yath sukham \|  
+> sa brahmayOgayukthAthmA sukham akshayam aSnuthE \|\| 5.21
+
+
+**Word-by-word meanings:** ya: – that karma yOgi; bAhya sparSEshu – external sensual pleasures; asakthAthmA – being unattached; Athmani – in AthmA (who is in-dwelling); sukham – delight; vindhathi – attains; sa: – he; brahma yOga yukthAthmA – being focussed on meditating upon AthmA only; akshayam sukham – eternal bliss (of self-enjoyment); aSnuthE – attains
+
+**Translation:** That karma yOgi who is unattached to external sensual pleasures and who feels delight in AthmA (who is in-dwelling), he being focussed on meditating upon AthmA only, attains eternal bliss (of self-enjoyment).
+</details>

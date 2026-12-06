@@ -126,3 +126,14 @@ Albeit that My feats (or miraculous acts) transcend the powers of Vāyu and Indr
 
 (Unborn – The Supreme Lord Sriman-Narayana is never born like other beings, and He can never be forced to take birth due to Karma. BUT, He incarnates on His own accord, in Every Yuga, to protect the devotees, to wipe out the wrong-doers and to establish the right code-of-conduct. He incarnates on the Planet Earth as Lord Sri-Rama and Sri-Krishna, so that all the human beings can do SaraNaagathi at His Holy Feet and attain Salvation. His powers are beyond our imagination and Trillions and Trillions of times greater than those of any of the gods. He created the 4-faced Brahma, the creator, who is the highest among all the gods and the Supreme Lord Sri-Krishna is Superior to Brahma. His brilliance is millions of times greater than that of the Sun, Chandhra, Agni, the stars etc…).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nAham prakASa: sarvasya yogamAyAsamAvrutha: \|  
+> mUdO’yam nAbhijAnAthi lOkO mAm ajam avyayam \|\| 7.25
+
+**Word-by-word meanings:** yOgAmAyA samAvrutha: aham – I who have assumed a human form, covered by mAyA (amazing ability); sarvasya – for most people in this world; na prakASa: – not shining (as paramAthmA); mUda: ayam lOka: – ignorant people of this world; mAm – me; ajam – as the cause who does not have births (which are based on karma); avyayam – the imperishable sarvESvara; na abhijAnAthi – do not analyse and know me such.
+
+
+**Translation:** I, who have assumed a human form, covered by mAyA (amazing ability), am not shining for most people in this world; ignorant people of this world do not analyse and know me as the cause who does not have births (which are based on karma) and the imperishable sarvESvara.
+</details>

@@ -164,3 +164,13 @@ Showing the superiority of Bhakti-Nistha over Atma-nistha, Sri Krsna now conclud
 
 ”That devotee who is the same to an enemy and a friend, who treats equally honour and dishonor, who is indifferent to the dualities (cold-hot or pleasure-pain and who is free from all attachments (to spouse, children, wealth, possessions etc..,) is very dear to Me (Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sama: Sathrau cha mithrE cha thathA mAnApamAnayO: \|  
+> SIthOshNa sukha dhu:khEshu sama: sanga vivarjitha: \|\| 12.18
+
+**Word-by-word meanings:** Sathrau cha mithrE cha sama: – being equal towards the foe (who is nearby) and friend; thathA – in the same manner; mAnavamAnayO: (sama:) – being equal towards glory and shame; SIthOshNa sukhadhu:khEshu sama: – being equal towards heat and cold, pleasure and pain (the reason for such attitude being); sanga vivarjitha: – being detached from everything.
+
+**Translation:** Being detached from everything, one who is equal towards the foe (who is nearby) and friend, in the same manner, being equal towards glory and shame and being equal towards heat and cold, pleasure and pain …
+</details>

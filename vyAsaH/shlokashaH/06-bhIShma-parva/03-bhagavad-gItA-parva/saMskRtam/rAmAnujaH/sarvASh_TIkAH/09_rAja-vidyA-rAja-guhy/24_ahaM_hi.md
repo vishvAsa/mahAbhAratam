@@ -93,3 +93,13 @@ Stupendously strange it is, indeed, that by the self-same karma (sacrificial cer
 
 (Since the Svarga-Loka with all its inhabitant gods and goddesses is wiped out at the end of everyday of Brahma, all the benefits granted by those gods will also expire at the end of the day of Brahma – after 4.32 Billion years. Those who worship other gods and goddesses fail to attain Salvation during their lifetime, because such worship is an improper way of worship of Bhagavaan Sri-Krishna, that is not authorized by Him. Bhagavad-Gita is the Only one scripture given by Bhagavaan Sri-Krishna – ekam Saasthram Dhevakii-puthra giitham and may we all be fortunate to follow the same).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aham hi sarvayagyAnAm bhokthA cha prabhur Eva cha \|  
+> na thu mAm abhijAnanthi thathvEnAthaS chyavanthi thE \|\| 9.24
+
+**Word-by-word meanings:** aham Eva hi – Exclusively, I am; sarva yagyAnAm – for all yagyas (sacrifices); bhOkthA cha – being the enjoyer; prabhu cha – and the benefactor; mAm – (such) me; thE thu – those who are only engaged in pUrva bhAgam (ritualistic aspects); na thathvEna abhijAnanthi – do not know truly (as the antharyAmi (indwelling super soul)); atha chyavanthi – and hence they miss out on the main benefits.
+
+**Translation:** I am only the enjoyer and the benefactor of all yagyas. Those who are only engaged in pUrva bhAgam (ritualistic aspects), do not me know truly (as the antharyAmi (indwelling super soul)) and hence they miss out on the main benefits.
+</details>

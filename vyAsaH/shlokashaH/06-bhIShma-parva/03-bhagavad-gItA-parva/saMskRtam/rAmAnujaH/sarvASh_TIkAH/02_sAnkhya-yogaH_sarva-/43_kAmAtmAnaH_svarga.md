@@ -74,3 +74,13 @@ They hanker for heaven, i.e. think of the enjoyment of the felicities of heaven,
 
 “Such academic Vedhic scholars, with their minds filled with sense gratification only and craving for heavenly pleasures, speak very pleasant words which will certainly lead to Birth-&-Death, as results for doing some Vedhic rituals in Karma-kaanda.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kAmAthmAna: svargaparA janma karma pala pradhAm \|  
+> kriyAviSEshbahulAm bhOgaiSvaryagathim prathi \|\| 2.43
+
+**Word-by-word meanings:** kAmAthmana: – having their mind filled with lusts; svargaparA: – considering svarga to be the highest goal; bhOgaiSvarya gathim prathi – attaining the enjoyment of svargam etc; janma karma pala pradhAm – leading to rebirth (after the enjoyment completes in svarga etc); kriyA viSEsha bahuLAm – filled with many rituals
+
+**Translation:** Having their mind filled with lusts, considering svarga to be the highest goal, [they will speak about] attaining the enjoyment of svargam etc which lead to rebirth (after the enjoyment completes in svarga etc)
+</details>

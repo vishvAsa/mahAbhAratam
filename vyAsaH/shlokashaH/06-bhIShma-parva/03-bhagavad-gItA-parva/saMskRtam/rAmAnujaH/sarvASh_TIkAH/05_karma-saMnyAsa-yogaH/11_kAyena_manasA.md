@@ -105,3 +105,13 @@ Work is done to get this release (and therefore not for securing any fruit like 
 
 “A true Karma-Yogi does all actions with the body, mind, intellect and the senses, renouncing all attachment to the Karma-Phalam and free from any feeling of I and Mine. All such actions are done only for the purification of the Soul, and to wipe out all sins that resulted from the previous Karma-s done in the past Millions of lives.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kAyEna manasA budhyA kEvalair indhriyairapi \|  
+> yOgina: karma kurvanthi sangam thyakthvAthma SudhdhayE \|\| 5.11
+
+**Word-by-word meanings:** yOgina: – karma yOgis; sangam – attachment towards heaven etc; thyakthvA – giving up; Athma SudhdhayE – to be relieved from ancient karmas (puNya/pApa) from AthmA (self) and become purified; kAyEna – with body; manasA – with mind; budhyA – with intellect; kEvalai: – free from mamakAra (considering as one’s own); indhriyai: api – and with senses; karma – actions; kurvanthi – perform.
+
+**Translation:** karma yOgis, giving up attachment towards heaven etc, perform actions with body, mind, intellect and senses which are free from mamakAra (considering as one’s own), to be relieved from ancient karmas (puNya/pApa) from AthmA (self) and become purified.
+</details>

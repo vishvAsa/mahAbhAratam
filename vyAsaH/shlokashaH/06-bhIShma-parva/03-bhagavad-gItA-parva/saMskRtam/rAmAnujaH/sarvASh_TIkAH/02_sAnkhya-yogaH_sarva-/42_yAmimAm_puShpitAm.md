@@ -150,3 +150,14 @@ This is the meaning of ‘असङ्गकर्मेहा’.
 
 (Only those not-so-intelligent ones will say that there is nothing like Liberation, nothing like reaching Sri-VaikunTam and no Supreme Lord Sriman-Narayana or no rebirth and such people will always say - who knows what happens after death – whether we go to heaven, hell, or somewhere else and what will be our next birth or we get Salvation? ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yAm imAm pushpithAm vAcham pravadhanthi avipaSchitha: \|  
+> vEdha vAdha rathA: pArtha nAnyadh asthIthi vAdhina: \|\| 2.42
+
+**Word-by-word meanings:** pArtha – Oh pArtha! vEdha vAdharathA: – Those who are engaged in discussing about results such as svargam etc; “anyath na asthi” ithi vAdhina: – ones who say “there is nothing beyond svargam”; yAm imAm vAcham – these words; pravadhanthi – speak a lot; avipaSchitha: – ignorant; pushpithAm – those flowers that do not bear fruit, but look nice from outside
+
+
+**Translation:** Oh pArtha! Ignorant persons who are engaged in discussing about results such as svargam etc, who would say “there is nothing beyond svargam”, would speak a lot of flowery words which are like those flowers that do not bear fruit, but look nice from outside.
+</details>

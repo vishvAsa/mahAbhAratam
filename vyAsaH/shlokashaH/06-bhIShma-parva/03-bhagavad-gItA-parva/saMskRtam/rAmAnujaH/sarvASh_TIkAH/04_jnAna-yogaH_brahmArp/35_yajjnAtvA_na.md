@@ -276,3 +276,13 @@ Hence, when viewed in its dissociated condition from matter, one ātma is like a
 
 (Maaya – delusion, is mistaking the body as the Self and this leads to the concept of I and Mine. This forces us to enjoy the Karma-Phalam, which leads to repeated cycles of Births-&-Deaths. All Souls are the same, and they do not have any Name, Form, Caste or Gender, whether they are in the bodies of a god, or a human being or an animal or a tree. Similar teachings are found in Mundaka-Upanishat 3-1-3 that the wise attain the ultimate equality, by erasing good and bad and understanding the blemishless – “…… तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति …“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yath gyAthvA na punar mOham Evam yAsyasi pANdava \|  
+> yEna bhUthAnyaSEshANi dhrakshyasyAthmanyathO mayi \|\| 4.35
+
+**Word-by-word meanings:** yath – that knowledge; gyAthvA – knowing; puna: – again; Evam – in this manner; mOham – bewilderment (such as confusing the body to be soul etc); na yAsyasi – will not have; yEna – that knowledge; bhUthAni – creatures; aSEshENa – without remainder (i.e. all of them) Athmani – equal to AthmA (self); athO mayi – equal to me (krishNa) also; dhrakshyasi – will see (thath vidhdhi – acquire that knowledge – this is to be read along with previous SlOkam).
+
+**Translation:** Acquire that knowledge knowing which you will never again have bewilderment (such as confusing the body to be soul etc) in this manner; that knowledge which will make you see all creatures equal to AthmA (self) and equal to me (krishNa) also.
+</details>

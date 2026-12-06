@@ -15,3 +15,13 @@ Also fathers-in-law, and friends and kinsmen, distributed in both the armies.
 
 Arjuna saw them all, his own relatives - fathers-in-law and well-wishers, on both sides of the army (on Kaurava-s’ and also Paandava-s’ side, even though Bhagavaan Sri-Krishna asked him to see only the Kaurava-s’ side).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SvaSurAn suhrudhaS chaiva sEnayOr ubhayOr api \|  
+> thAn samIkshya sa kaunthEya: sarvAn bandhUn avasthithAn \|\| 1.27
+
+**Word-by-word meanings:** SvaSurAn – fathers-in-law; suhrudha: – well-wishers; ubhayO: api sEnayO – in both the armies; sa kaunthEya – arjuna who is the son of kunthi; avasthithAn – those who are standing (to fight); thAn bhandhUn – those relatives; samIkshya – seeing well.
+
+**Translation:** He also saw his fathers-in-law and well-wishers in both the armies. kunthi’s son arjuna, saw those relatives who are standing (to fight) well.
+</details>

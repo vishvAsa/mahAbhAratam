@@ -142,3 +142,13 @@ The wisdom aspect of karma has been explained by showing how wisdom (jñāna or 
 
 “So many different sacrifices (of Karma-Yoga) are there for a person to have a vision of that Para-Brahma, the Supreme Lord Sri-Krishna. All these Yajna-s are possible only through Karma-Yoga and realizing this, a person is freed from transmigration (freed from the Samsara-banDhanas, leading to the release from repeated Births-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Evam bahuvidhA yagyA vithathA brahmaNO mukhE \|  
+> karmajAn vidhdhi thAn sarvAn Evam gyAthvA vimOkshyasE \|\| 4.32
+
+**Word-by-word meanings:** Evam – in this manner; bahuvidhA: – many types; yagyA: – karma yOgas; brahmaNa: mukhE – in the karma yOga which is a means to attain AthmA (self-realisation) vithathA: – are present; thAn sarvAn – all those karma yOgas; karmajAn – springing from nithya/naimiththika karma; vidhdhi – know that; Evam – in this manner; gyAthvA – knowing and practicing it; vimOkshyasE – be freed from samsAram (bondage in material realm).
+
+**Translation:** In this manner, many types are present in the karma yOga which is a means to attain AthmA (self-realiaation). Know that all those karma yOgas are springing from nithya/naimiththika karma. Knowing and practicing it, be freed from samsAram (bondage in material realm).
+</details>

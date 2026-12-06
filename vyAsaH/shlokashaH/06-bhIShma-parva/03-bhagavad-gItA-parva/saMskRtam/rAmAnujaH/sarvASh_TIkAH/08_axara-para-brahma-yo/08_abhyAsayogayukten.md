@@ -125,3 +125,13 @@ Abhyāsa is practice or training or habiting, or exercise of the mind to ruminat
 
 (The reason why we fail to attain Salvation - to reach the Lotus Feet of Bhagavaan Sri-Krishna, is that we never practiced to control our mind, and allowed the mind to brood on various material objects, and never meditated seriously on Bhagavaan Sri-Krishna. Better late than never, and let us start now and focus our mind on Bhagavaan Sri-Krishna and accept SaraNaagathi at His Lotus Feet through an Aachaarya, and we will certainly attain Sri-VaikunTam, at the end of this life itself and let there be no doubt about this. Because this SaraNaagathi is guaranteed 400% to bless us with Salvation, as assured by Lord Sri-Varaaha-Swamy, Sri Sithaa-Devi, Lord Sri-Raama-Chandhra and Bhagavaan Sri-Krishna. This SaraNaagathi is the guaranteed path to attain Salvation, as told by all the Aalvaars and Sri-Vaishnava Aachaarya-s. Bhagavad-Raamaanuja-Aacharya gave SaraNaagathi to all devotees who came to Him, a Thousand years ago).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> abhyAsa yOga yukthEna chEthasA nAnyagAminA \|  
+> paramam purusham dhivyam yAthi pArthAnuchinthayan \|\| 8.8
+
+**Word-by-word meanings:** pArtha – Oh arjuna! abhyAsa yOga yukthEna – with abhyAsam (practice) and yOga (bhakthi yOga); nAnya gAminA – not deviating into anything else; chEthasA – heart; paramam dhivyam purusham – the best and divine purusha (person) [i.e. krishNa]; anuchinthayan – one who thinks (at the time of death) (paramam dhivyam purusham); yAthi – attains me who is such best/divine person; (i.e. becomes the owner of great wealth).
+
+**Translation:** Oh arjuna! with the heart that is fixed on abhyAsam (practice) and yOga (bhakthi yOga) and not deviating into anything else, one who thinks (at the time of death) about the best and divine purusha (person) [i.e. krishNa], attains me who is such best/divine person; (i.e. becomes the owner of great wealth).
+</details>

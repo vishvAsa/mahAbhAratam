@@ -183,3 +183,13 @@ are but expressions indicating that, unlawfully, no separation of ātmās from b
 
 (The differences between a Soul and the body are: The Soul is Real and Non-Perishable whereas the body is unreal – temporary and perishable. KaNva Smruthi talks about ahimsa – non-violence is – not to cause separation for the body from the Self: “na himsyaath sarva bhuuthaani, …. braahmaNo na hanthavya: “ ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ya Enam vEththi hanthAram yaS chainam manyathE hatham \|  
+> ubhau thau na vijAnIthO nAyam hanthi na hanyathE \|\| 2.19
+
+**Word-by-word meanings:** ya: – one who; Enam – about the AthmA; hanthAram – as that which is killing (through fire etc); vEththi – knows; ya: cha – and one who; Enam – about the AthmA; hatham – being killed; manyathE – considers; thau ubhau – both of them; na vijAnItha: – lack understanding
+
+**Translation:** Both the one who thinks about the AthmA as that which is killing (through fire etc) and the one being killed, lack understanding about the AthmA. This fire etc do not kill AthmA and this AthmA does not get killed..
+</details>

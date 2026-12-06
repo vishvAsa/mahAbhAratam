@@ -189,3 +189,14 @@ By the term Akshara, the Constant, the Imperishable or the freed soul, as detach
 
 “There are two kinds of persons – Purusha-s, as revealed in the scriptures – the perishable - Kshara and the imperishable - Akshara. The perishable one - Kshara are all the beings (all the bodies made up of achethana matter, occupied by the four-faced Brahma to a blade of grass, called Jiva-s – individual selves that are bound by their individual karma – baDhdha-Jiivaathma-s) and the imperishable one – Akshara, are the unchanging – KuutasTha (the Liberated Souls that reached Sri-VaikunTam– muktha-Jiivaathmas, with no association with achethana matter - PrakRuthi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhvAvimau purushau lOkE ksharaS chAkshara Eva cha \|  
+> kshara: sarvANi bhUthAni kUtasthO’kshara uchyathE \|\| 15.16
+
+**Word-by-word meanings:** lOkE – in SAsthram (sacred texts); kshara: cha akshara: cha dhvau imau purushau Eva – two types of souls viz kshara – badhdha jIvAthmAs (bound souls – those who are with destructible material body) and akshara – muktha jIvAthmAs (liberated souls – those who are with indestructible spiritual body) are well known; kshara: – kshara purusha; sarvANi bhUthAni – all bound souls; akshara: – akshara purusha; kUtastha: uchyathE – is known as mukthAthmAs (who have no material connection)
+
+
+**Translation:** In SAsthram (sacred texts), two types of souls viz kshara – badhdha jIvAthmAs (bound souls – those who are with destructible material body) and akshara – muktha jIvAthmAs (liberated souls – those who are with indestructible spiritual body) are well known; all bound souls are known as kshara purusha. akshara purusha is known as mukthAthmAs (who have no material connection).
+</details>

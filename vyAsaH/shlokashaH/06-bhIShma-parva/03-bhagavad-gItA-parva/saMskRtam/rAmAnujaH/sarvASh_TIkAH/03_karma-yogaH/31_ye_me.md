@@ -171,3 +171,14 @@ The evil to the non-observers of Aupanishad-commandments, the non-earnest, and t
 
 “Those devotees, endowed with faith and always following My teachings (of Bhagavaan Sri-Krishna regarding Karma-Yoga), and also those without any jealousy and interested in this Karma-Yoga, are released from all reactions of their Karma-s.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yE mE matham idham nithyam anuthishtanthi mAnavA: \|  
+> SradhdhAvanthO’nasUyanthO muchyanthE thE’pi karmabhi: \|\| 3.31
+
+**Word-by-word meanings:** yE mAnavA: – those qualified persons; idham – this; mE matham – my philosophy; nithyam anuthishtanthi – always practicing; yE SradhdhAvantha: – (even if they are not practicing) at least they are being faithful; yE anasUyantha: – (even if they are not faithful) at least they are not jealous; thE api – those three types of people; karmabhi: muchyanthE – are freed from all puNya (virtuous) and pApa (sinful) karmas.
+
+
+**Translation:** Those qualified persons who are always practicing my philosophy, those who are (even if they are not practicing) at least being faithful and those who are (even if they are not faithful) at least not jealous, those three types of people are freed from all puNya (virtuous) and pApa (sinful) karmas.
+</details>

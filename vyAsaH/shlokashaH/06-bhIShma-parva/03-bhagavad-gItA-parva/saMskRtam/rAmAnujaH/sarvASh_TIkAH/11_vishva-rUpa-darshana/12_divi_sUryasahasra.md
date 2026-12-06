@@ -69,3 +69,13 @@ This is but a mere illustration to show the infinite splendour of the Form; a sp
 
 (Suurya-sahasrasya actually refers to the Splendour – brilliance of a Thousand / a Million / a Billion / a Trillion / an Infinite number of Suns, rising in the sky, all at the same time, with never ending radiance, which no human or god can look at, with their eyes of flesh and blood. That is why, Bhagavaan Sri-Krishna blessed Arjuna with Divine-Eyes to see His Cosmic form. But Arjuna confessed later that even with those Divine-Eyes granted by Bhagavaan Sri-Krishna, he could not look at that fearful Cosmic form).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhivi sUryasahasrasya bhavEdhyugapadhuththithA \|  
+> yadhi bhA: sadhruSI sA syAdh bhAsas thasya mahAthmana: \|\| 11.12
+
+**Word-by-word meanings:** sUrya sahasrasya bhA: – the brightness of thousand suns; dhivi – in the sky; yugapath – at once; yadhi uththithA bhavEth – if appeared; sA – that brightness; thasya mahAthmana bhAsa – that great lord’s brightness; sadhruSI syadh – will be comparable
+
+**Translation:** If thousands of suns were to appear at the same time in the sky, that brightness could be comparable to the brightness of that great lord.
+</details>

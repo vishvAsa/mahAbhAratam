@@ -146,3 +146,19 @@ Others, (karma-yogis), adopt for their practice the several yāgas[^gov_4_25_1] 
 
 “Some practioners of Karma-Yoga tend to do the sacrifices relating to some gods only. Others do all sacrifices, as part of Karma-Yoga, as an offering to the Para-Brahman, the Supreme Lord Sri-Krishna (as an oblation in that sacrifice), in the fire of Para-Brahman.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> brahmAgnAvaparE yagyam yagyEnaivOpajuhvathi \|\| 4.25
+
+**Word-by-word meanings:** aparE – Other karma yOgis; brahmAgnau – in the fire of brahmam; yagyam – havis (offering) which is the tool for yagya; yagyEna – with the materials used in yagya; upajuhvathi Eva – are fully focussed in performing such yagya.
+
+
+**Translation:** Other karma yOgis are fully focussed in performing yagya where havis (offering) which is the tool for yagya, and other materials are poured into the fire of brahmam itself.
+
+> SrOthrAdhInIndhriyANi anyE samyamAgnishu juhvathi \| 4.25
+
+**Word-by-word meanings:** anyE – some other karma yOgis; SrOthrAdhIni indhriyANi – sensory organs such as ears; samyamAgnishu – in the fire of restraining the senses; juhvathi – engaging them in sacrifice
+
+**Translation:** Some other karma yOgis engage the sensory organs such as ears in the sacrificial fire of restraining the senses.
+</details>

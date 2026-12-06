@@ -135,3 +135,12 @@ To a being joined to matter, and endowed with senses, it is normality to act, in
 
 (Our great puurva-Aachaaryas gave the meaning of SvaDharma as practicing Karma-Yoga. Even if there are defects in practicing Karma-Yoga, still it is better than Jnaana-Yoga, even if it is well-done. Jnaana-Yoga involves strict control of all sense-organs from the very beginning, and the likelihood of deflections are too many and negligence could creep into it. Karma-Yoga consists of all activities of all the sense-organs, as ordained by the Scriptures and comes naturally to all of us and we all can dedicate those karma-s done with our mind, speech and body to Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> svabhAva niyatham karma kurvan nApnOthi kilbisham \|\| 18.47
+
+**Word-by-word meanings:** svabhAva niyatham karma – karma which is naturally fitting [for his nature]; kurvan – one who performs; kilbisham – samsAra which is the result of sin; na ApnOthi – will not attain.
+
+**Translation:** One who performs karma which is naturally fitting [for his nature], will not attain samsAra which is the result of sin.
+</details>

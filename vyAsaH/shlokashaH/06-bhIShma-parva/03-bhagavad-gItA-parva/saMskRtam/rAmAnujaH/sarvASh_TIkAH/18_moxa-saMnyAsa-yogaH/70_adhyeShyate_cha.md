@@ -100,3 +100,13 @@ The wisdom-sacrifice is that which is inculcated in this Conversation. The mere 
 
 “This is My (Bhagavaan Sri-Krishna’s) view that the devotee who studies (properly from a Preceptor), this dialogue of ours (between Bhagavaan Sri-Krishna and Arjuna), which is consistent with the highest level of Dharma, is actually worshipping Me through the Jnaana-Yajna (Yajna – sacrifice, in the form of knowledge).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> adhyEshyathE cha ya imam dharmyam samvAdham AvayO: \|  
+> gyAna yagyEna thEnAham ishta: syAm ithi mE mathi: \|\| 18.70
+
+**Word-by-word meanings:** ya: – one; AvayO: – happened between the two of us; imam dharmyam samvAdham – SAsthram which was a conversation about the means for liberation; adhyEshyathE – recites; thEna – by him; gyAna yagyEna aham ishta: syAm – worshipped with the gyAna yagya (the service through knowledge) ithi – this; mE mathi: – my opinion.
+
+**Translation:** One who recites the SAsthram which was a conversation about the means for liberation between the two of us, has worshipped me with the gyAna yagya (the service through knowledge); this is my opinion.
+</details>

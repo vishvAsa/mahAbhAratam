@@ -124,3 +124,14 @@ Now, the mind, the vitality (or the organic life of the body), the senses and al
 
 (Yoga is worship and that worship of the Supreme Lord Sriman-Narayana, who is also known as Bhagavaan Sri-Krishna, should be exclusive, not contaminated with any kind of vyabhichaaram in that Yoga. Then only that Yoga will become the means of attaining Punaraavruththi-Rahitha-SaaSwatha-Sri-VaikunTa-Praapthi. This is the Third time Bhagavaan Sri-Krishna is using the word vyabhichaaram in our holiest of the holiest Scripture – Bhagavad-Gita, the First time in 13-10, the Second time in 14-26 and the Third time now, in 18-33. We have taken Millions of births and failed to attain Salvation and that-is-why we are still here on this planet Earth, in this Material world, in this present human body. May we all be fortunate to make this life as our last life. We all can practice that kind of Pathivrathaa-Bhakthi, as told repeatedly by Bhagavaan Sri-Krishna, and attain the Lotus Feet of our Divine Parents - SriMahaa-Lakshmi and Lord Sriman-NaaraayaNa in Sri-VaikunTam, at the end of this life and never be born again. Let us practice Pathivrathaa-Bhakthi of the Gopika-s and our Salvation is guaranteed).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhruthyA yayA dhArayathE mana: prANEndhriya kriyA: \|  
+> yOgEnAvyabhichAriNyA dhruthi: sA pArtha sAthvikI \|\| 18.33
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! avyabhichAriNyA – without expectation for any other result; yOgEna – through bhagavath upAsanam (worship of emperumAn); mana: praNa indhriya kriyA: – the act of mind, vital air and the senses; yayA dhruthyA dhArayathE – the dhruthi (steadiness) with which one sustains; sA dhruthi: – that steadiness; sAthvikI – is caused by sathva guNam!
+
+
+**Translation:** Oh son of kunthI! That dhruthi (steadiness) with which one sustains the act of mind, vital air and the senses through bhagavath upAsanam (worship of emperumAn) without expectation for any other result, is caused by sathva guNam!
+</details>

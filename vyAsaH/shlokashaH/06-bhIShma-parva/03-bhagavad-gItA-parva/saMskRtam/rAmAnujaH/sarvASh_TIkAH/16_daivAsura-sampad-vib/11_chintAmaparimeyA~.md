@@ -129,3 +129,13 @@ Similarly, they are given up to revelling in lusts as the very acme of all of ma
 
 (The Life-time of one Brahma can be calculated easily: 8,640,000,000 years on the planet Earth is just I day of 24 hours for Brahma, according to Bhagavad-Gita 8-17. 360 such days is 1 year of Brahma and Each Brahma will live for 100 such years. So the Life-Time of one Brahma is (8,640, 000, 000 x 360 x 100) = 311,040,000,000,000 = 311.04 Trillion years. Such Demoniac people will take birth after birth, only to indulge in sense-gratification, for that many Trillions of years. But, they will not do anything to get out of this endless cycles of Births-&-Deaths and to attain Salvation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> chinthAm aparimEyAm cha pralayAnthAm upASrithA: \|  
+> kAmOpa bhOga paramA EthAvadhithi niSchithA: \|\| 16.11
+
+**Word-by-word meanings:** (The demoniac people) aparimEyAm – immeasurable; pralayAnthAm cha – to exist and achieve until the deluge; chinthAm – worries; upASrithA: – having; kAmOpa bhOga paramA: – considering lust as the highest goal; EthAvath ithi niSchithA: – firmly believing “this is the ultimate goal”..
+
+**Translation:** Having worries for aspects which are immeasurable and existing and to be achieved till the deluge, considering lust as the highest goal, the demoniac people remain firmly believing “this is the ultimate goal”.
+</details>

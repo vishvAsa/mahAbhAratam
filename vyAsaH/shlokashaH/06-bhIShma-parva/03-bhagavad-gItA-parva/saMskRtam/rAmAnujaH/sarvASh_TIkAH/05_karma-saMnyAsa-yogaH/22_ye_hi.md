@@ -131,3 +131,13 @@ The contacts are the contacts of the senses with their objects. Joys are those b
 
 “O Kauntheya! (Kunthi’s son, Arjuna) All the different kinds of pleasures from external contacts (between the senses and sense-objects) are only a source of unhappiness. All such pleasures have a beginning and therefore will have an end also, as it is the law-of-nature. All intelligent people (who can discriminate between the temporary and everlasting Bliss) will not rejoice in such pleasures from external contacts.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yE hi samsparSajA bhogA dhu:kha yOnaya Eva thE \|  
+> Adhyantavantha: kaunthEya na thEshu ramathE budhA: \|\| 5.22
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! yE samsparSajA: bhOgA: – those sensual pleasures which are derived by the contact of sensory organs with sense objects; thE – they; dhu:ka yOnaya: Eva hi – cause for grief only; Adhi anthavantha: (hi) – they have a beginning and ending; budha: – one who knows their nature; thEshu – in them; na ramathE – will not engage.
+
+**Translation:** Oh son of kunthI! Those sensual pleasures which are derived by the contact of sensory organs with sense objects are the cause for grief only; they have a beginning and ending; one who knows their nature will not engage in them.
+</details>

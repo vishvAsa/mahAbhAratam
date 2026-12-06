@@ -69,3 +69,14 @@ Moha = misnotion = ignorance.
 
 “O Kauntheya! (Kunthi’s son - Arjuna) Bound by your duty that is inherent to your own Kshathriya Dharma – svabhaava / your own nature, you will have no control over your own will, and helplessly you will be forced to do the very same thing – to fight in this war, which you are not planning to do now, due to your own ignorance (delusion).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> svabhAvajEna kaunthEya nibadhdha: svEna karmaNA \|  
+> karthum nEchchasi yanmOhAth karishyasyavaSO’pi thath \|\| 18.60
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! svabhAvajEna – caused by your previous karma; svEna karmaNA – valour which is your act; nibadhdha: – being bound; avaSa: – being controlled by your body; yath mOhAth karthum na ichchasi thath – the war you are not willing to fight due to ignorance; karishyasi api – you will do it (due to other reasons, even if you forego my order).
+
+
+**Translation:** Oh son of kunthI! You are going to fight the war which you are not willing to fight due to ignorance; being bound by the valour which is your act which is caused by your previous karma, and being controlled by your body, you will do it (due to other reasons, even if you forego my order).
+</details>

@@ -187,3 +187,13 @@ These constitute Bodily Austerity.
 
 “Worship of the gods, the twice-born (Priests who are meticulously following the Scriptures and doing SanDhya-vandhanam three times-a-day), the Preceptors (Aachaarya-s and Guru-s ) and the enlightened ones, maintaining purity, straightforwardness (thri-karaNa-SuDhdhi – mind, speech and actions, all three should be pure), abstaining from sense-gratification, non-violence are austerities of the Body.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhEva dhvija guru prAgyA pUjanam Saucham Arjavam \|  
+> brahmacharyam ahimsA cha SArIram thapa uchyathE \|\| 17.14
+
+**Word-by-word meanings:** dhEva dhvija guru prAgyA pUjanam – Worshipping celestial beings, twice-born persons [brAhmaNas], preceptor, learned persons; Saucham – the acts which lead to purity (such as taking a dip in holy rivers); Arjavam – acting in harmony with the mind; brahmacharyam – not engaging in intimate acts with women; ahimsA cha – not harming other beings; SArIram thapa uchyathE – are said to be the penances performed with the body.
+
+**Translation:** Worshipping celestial beings, twice-born persons, preceptor, learned persons, the acts which lead to purity (such as taking a dip in holy rivers), acting in harmony with the mind, not engaging in intimate acts with women and not harming other beings are said to be the penances performed with the body.
+</details>

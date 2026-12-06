@@ -145,3 +145,13 @@ Again do thou hear My Word Supreme concerning this topic. Because thou art dear 
 
 “Listen again to My (Bhagavaan Sri-Krishna’s) Supreme advice, the greatest secret of all. As you are very dear to Me, I am telling you what is good for you – Arjuna (most beneficial, here in this world and hereafter to enjoy the eternal Bliss in Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarva guhyathamam bhUya: SruNu mE paramam vacha: \|  
+> ishtO’si mE dhrudam ithi thathO vakshyAmi thE hitham \|\| 18.64
+
+**Word-by-word meanings:** sarva guhya thamam – about bhakthi yOga which is the most secretive amongst the secrets; mE – my; paramam vacha: – supreme word; bhUya: SruNu – hear again; mE – for me; dhrudam ishta: asi – being very dear; ithi thatha: – due to; thE – to you; hitham vakshyAmi – tell what is good for you.
+
+**Translation:** Hear again my supreme word about bhakthi yOga which is the most secretive amongst the secrets, Due to you being very dear to me, I will tell you what is good for you.
+</details>

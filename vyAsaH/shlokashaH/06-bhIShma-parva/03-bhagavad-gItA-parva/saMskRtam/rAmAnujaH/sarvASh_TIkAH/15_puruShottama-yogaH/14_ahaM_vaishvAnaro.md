@@ -81,3 +81,14 @@ Vaiṣvānara=the digesting heat in the stomach. That, I become in the bodies of
 
 (The 4 kinds of food people eat are bhakshya, bhojya, lehya, choshya – those which are chewed, sucked, licked and drunk. Chandhogya-Upanishat-5-11-2, talks about the VaiSvaanara-Vidhya - 1 of the 32 Brahma-Vidhya-s of Bhakthi-Yoga, where the Supreme-Lord Sriman-Narayana is realized as VaiSvaanara:“ ते ह सम्पादयाञ्चक्रुर् उद्दालको वै भगवन्तो ऽयम् आरुणिः सम्प्रतीमम् आत्मानं वैश्वानरम् अध्येति तꣳ हन्ताभ्यागच्छामेति तꣳ हाभ्याजग्मुः ॥“ )
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aham vaiSvAnarO bhUthvA prANinAm dhEham ASritha: \|  
+> prANApAnasamAyuktha: pachAmyannam chathurvidham \|\| 15.14
+
+**Word-by-word meanings:** aham – I; vaiSvAnara: bhUthvA – being the jAtarAgni (fire of digestion); prANinAm – all creatures; dhEham ASritha: – being present in the bodies; chathur vidham annam – four types of food (those which are consumed by chewing, sipping, licking and drinking); prANApAna samAyuktha: – being with vital airs like prANa, apAna etc; pachAmi – digest.
+
+
+**Translation:** Being the jAtarAgni (fire of digestion), being present in the bodies of all creatures, being with vital airs like prANa, apAna etc, I digest the four types of food (those which are consumed by chewing, sipping, licking and drinking).
+</details>

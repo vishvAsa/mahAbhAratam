@@ -209,3 +209,13 @@ They are of four classes, as distinguished by their several acts of virtue. In t
 
 (Those with Knowledge – Jnaana, know that the Supreme Lord Sri-Krishna is the goal to be attained and He is also the means of attaining that goal. They also know that the essential nature of the Self is to seek eternal happiness, only as a Sesha - servant of the Supreme-Lord Sri-Krishna, who is the Seshi, the Master of all Souls and PrakRuthi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> chathurvidhA bhajanthE mAm janA: sukruthinO’rjuna \|  
+> ArthO jigyAsur arthArthI gyAnI cha bharatharishabha \|\| 7.16
+
+**Word-by-word meanings:** bharatha rushabha arjuna – Oh arjuna who is best among the descendants of bharatha! Artha: – one who is in grief (due to loss of wealth); arthArthI – one who desires for (new) wealth; jigyAsu: – one who desires to enjoy the AthmA; gyAnI cha – and the one who has true knowledge; sukruthina: – virtuous; chathurvidhA: janA: – four types of people; mAm – me; bhajanthE – worship.
+
+**Translation:** Oh arjuna who is best among the descendants of bharatha! Four types of virtuous people namely one who is in grief (due to loss of wealth), one who desires for (new) wealth, one who desires to enjoy the AthmA and the one who has true knowledge, worship me.
+</details>

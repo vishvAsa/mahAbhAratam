@@ -120,3 +120,14 @@ Dānam = Benevolence = The parting with one's own property for the benefit of ot
 
 “Heroism (fearlessness in jumping into a battle-field), invincibility (undefeated by others), steadfastness (to complete the job that is started in spite of many obstacles), adroitness (skill in executing an undertaken job) and not-running-away from a battle, generous giving for charity and maintaining lordliness (ability to govern people) are the ordained duties of those born with their inherent nature of Kshathriya-s.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Sauryam thEjO dhruthir dhAkshyam yudhdhE chApyapalAyanam \|  
+> dhAnam ISvarabhAvaS cha kshAthram karma svabhAvajam \|\| 18.43
+
+
+**Word-by-word meanings:** Sauryam – valour which makes one enter into a battlefield fearlessly; thEja: – being undefeatable; dhruthi: – standing firm and completing the tasks which were commenced even when hurdles occur; dhAkshyam – ability to accomplish everything; yudhdhE chApi apalAyanam – not retracting from a battlefield even if death is assured; dhAnam – donating one’s belongings to others in charity; ISvara bhAva: cha – ability to control one’s citizens; svabhAvajam – acquired by [birth based on] previous karma; kshAthram cha – activities for kshathriya.
+
+**Translation:** Valour which makes one enter into a battlefield fearlessly, being undefeatable, standing firm and completing the tasks which were commenced even when hurdles occur, ability to accomplish everything, not retracting from a battlefield even if death is assured, donating one’s belongings to others in charity, ability to control one’s citizens are the activities for kshathriya which are acquired by [birth based on] previous karma.
+</details>

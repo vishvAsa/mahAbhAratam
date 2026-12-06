@@ -305,3 +305,13 @@ It is now shown that all persons of every ambition, without exception, must supp
 
 (Yajna is a religious sacrifice, “Yajnovai Vishnu:“ - and renouncing the Karma-Phalam – the results of all actions performed is a must, to be released from the Samsaara-banDhana-s. Attachment to the Karma-phalam is forcing us to have Births-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yagyArthAth karmaNO’nyathra lOkO’yam karmabandhana: \|\|  
+> thadhartham karma kaunthEya mukthasanga: samAchara \|\| 3.9
+
+**Word-by-word meanings:** yagyArthAth karmaNa: anyathra – Only when engaging in actions other than those which are meant for yagya; ayam lOka: – this world; karma bandhana: – becomes bound by karma; (Thus) hE kaunthEya – Oh arjuna! thadhartham – those which are part of yagya; karma – karmas (actions); mukthasanga: – devoid of attachment; samAchara: – you perform.
+
+**Translation:** Only when engaging in actions other than those which are meant for yagya, this world becomes bound by karma. (Thus) Oh arjuna! You perform those karmas (actions) which are part of yagya, devoid of attachment.
+</details>

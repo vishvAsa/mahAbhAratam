@@ -86,3 +86,13 @@ In what other ways yet untold,—ways other than those already described by Thee
 
 “O Bhagavaan - Sri-Krishna! how can I (Arjuna), Your devotee (about to start practicing the Bhakthi-Yoga), understand You through constant meditation on You? In what different forms (other than what can be known by our human intelligence) can I meditate on You and know You (Bhagavaan Sri-Krishna, the Inner Controller of all beings, who can never be understood by anyone, either with our minds or speech)?
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> katham vidhyAm aham yogI thvAm sadhA parichinthayan \|  
+> kEshu kEshu cha bhAvEshu chinthyO’si bhagavan mayA \|\| 10.17
+
+**Word-by-word meanings:** bhagavan – Oh lord who is the ocean of auspicious qualities! yOgI aham – I who am a bhakthi yOga nishta (bhakthi yOga practitioner); thvAm – you; sadhA – constantly; parichinthayan – engaged in thinking [about you]; (thvAm – you); katham vidhyAm – how can I know? kEshu kEshu cha bhAvEshu – whichever objects (which have not been described previously); mayA – by me; chinthya asi – how are you to be meditated (as the controller of those objects)?
+
+**Translation:** Oh lord who is the ocean of auspicious qualities! How can I, a bhakthi yOga nishta (bhakthi yOga practitioner), know you, by constantly be engaged in thinking [about you]? How are you to be meditated by me as the controller of whichever objects (which have not been described previously)?
+</details>

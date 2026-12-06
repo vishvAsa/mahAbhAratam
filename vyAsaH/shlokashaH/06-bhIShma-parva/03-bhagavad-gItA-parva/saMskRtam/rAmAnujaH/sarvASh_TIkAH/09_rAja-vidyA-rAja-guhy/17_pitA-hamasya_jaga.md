@@ -130,3 +130,13 @@ The Veda itself composed of Ṛik, Sāma and Yajus, is Myself.
 
 “For each and every entity (to all the Souls in all the 14 worlds), I am (Bhagavaan Sri-Krishna) the father, the mother, the Creator and also the grand-father. I am the Only One to be realized through all the Vedha-s, the Purifier (who can wipe out all sins when devotees do SaraNaagathi at My Feet), the sacred syllable OM (OM – the seed of the Vedha-s, and its substitute and equally sacred syllable AM for anupaniitha-s), and also the Ruk, Saama and Yajur Vedha-s.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> pithAham asya jagathO mAthA dhAthA pithAmaha: \|  
+> vEdhyam pavithram OmkAra rik sAma yajur Eva cha \|\| 9.17
+
+**Word-by-word meanings:** asya jagatha: – for these creatures [of the world]; pithA – being the father; mAthA – the mother; dhAthA – (the other) chEthana (sentient being) who helps in creation; pithAmaha – the grand father; vEdhyam pavithram – the purifying aspect to be learned from vEdham; OmkAra – the praNava (which gives knowledge); rik sAma yaju cha – being the rig vEdha, sAma vEdha and yajur vEdha; aham Eva – I am only
+
+**Translation:** I am only the father, mother, (the other) chEthana (sentient being) who helps in creation, grand father, purifying aspect to be learned from vEdham, praNava and rig vEdha, sAma vEdha and yajur vEdha for these creatures [of the world].
+</details>

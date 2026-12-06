@@ -95,3 +95,14 @@ Hence as the Sun in his capacity of illuminater differs from the world, the illu
 
 (The Soul illuminates the whole body by virtue of its own Knowledge - Jnaana. The illuminating Sun is different from the illuminated world. So also, the illuminating Soul is totally different from the illuminated body. Soul is Akshara and body is Kshara).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathA prakASayathyEka: kruthsnam lOkam imam ravi: \|  
+> kshEthram kshEthrI thathā kruthsnam prakASayathi bhAratha \|\| 13.33
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha clan! Eka: ravi: – the sun; imam kruthsnam lOkam – the whole world; yathA prakASayathi – how he illuminates (with his light); thathA – similarly; kshEthrI – the jIvAthmA who is having the body; kshEthram – (his) body; kruthsnam – inside out, from toe to head; prakASayathi – illuminates (with his knowledge).
+
+
+**Translation:** Oh descendant of bharatha clan! Just as the sun illuminates (with his light) the whole world, the jIvAthmA who is having the body illuminates his body inside out, from toe to head.
+</details>

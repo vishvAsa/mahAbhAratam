@@ -176,3 +176,13 @@ That brahma (ātma) is very accessible (i.e., most easily reached) is now explai
 
 “Such Sages (devoted to the vision of the Supreme-Self), who are free from all pairs of opposites (pain & pleasure, distress & happiness, cold & heat, honor & dishonor etc..,), whose minds are focused on the Supreme-Self (a subdued mind, with all the senses under control) and who are striving for the welfare of all beings, will be cleansed of all their sins (imperfections) and attain the Bliss of enjoying that Supreme-Brahman (the Supreme Lord Sriman-Narayana / Bhagavaan Sri-Krishna, in Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> labhanthE brahmanirvANam rishaya: kshINakalmashA: \|  
+> chinnadhvaidhA yathAthmAna: sarva-bhUthahithE rathA: \|\| 5.25
+
+**Word-by-word meanings:** chinnadhvaidhA – being freed from the pairs [of cold-heat etc]; yathAthmAna: – having a mind which is exclusively focussed on the AthmA; sarva bhUtha hithE rathA: – wishing for the well-being of all creatures; rishaya: – karma yOgis who practice Athma sAkshAthkAram (true vision of AthmA); kshINa kalmashA: – being freed from all sins (which are hurdles to attain AthmA); brahma nirvANam – joy of self-enjoyment; labhanthE – attain.
+
+**Translation:** Those karma yOgis being freed from the pairs [of cold-heat etc], having a mind which is exclusively focussed on the AthmA, wishing for the well-being of all creatures, practicing Athma sAkshAthkAram (true vision of AthmA), being freed from all sins (which are hurdles to attain AthmA) attain the joy of self-enjoyment.
+</details>

@@ -230,3 +230,13 @@ Likewise, I am strong and happy by myself.
 
 (Such demoniac people cannot even think that the very word “ I “ is their own worst enemy, making them prisoners to their prohibited actions and thereby they are forced to go through repeated cycles of Births-&-Deaths, after unimaginable suffering in hell).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> asau mayA hatha: Sathrur hanishyE chAparAn api \|  
+> ISvarO’ham aham bhOgI sidhdhO’ham balavAn sukhI \|\| 16.14
+
+**Word-by-word meanings:** mayA – by me (who is very strong); asau Sathru: – this (my) enemy; hatha: – is slain; aparAn api cha (SathrUn) – and many other enemies; hanishyE – (I who am valorous) will kill; aham ISvara: – I am the controller of everyone; aham bhOgI – I am the enjoyer of everything; aham sidhdha: – I am all capable; (aham) balavAn – I am powerful; (aham) sukhI – I am (naturally) joyful.
+
+**Translation:** This (my) enemy is slain by me (who is very strong); and (I who am valorous) will kill many other enemies; I am the controller of everyone; I am the enjoyer of everything; I am all capable; I am powerful; I am (naturally) joyful.
+</details>

@@ -491,3 +491,13 @@ Hear from Me a summary of all this.
 
 ”Listen briefly from Me (Bhagavaan Sri-Krishna), what the Kshethra (Field) is, and what it is like, what are its modifications, for what purpose it has originated, who the Self is and what the powers of the Self are.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thath kshEthram yachcha yAdhruk cha yadhvikAri yathaS cha yath \|  
+> sa cha yO yathprabhāvaS cha thath samAsEna mE SruNu \|\| 13.3
+
+**Word-by-word meanings:** thath kshEthram – the body which is highlighted as kshEthram in the previous two SlOkams; yath cha – what material it is made of; yAdhruk cha – which entities reside in it; yadhvikAri – its transformations; yatha: cha – the purpose of its creation; yath – what is its true nature; sa: cha ya: – what is the true nature of the jIvAthmA, who is highlighted as kshEthragya (knower of the field) in the previous two SlOkams; yath prabhAva: cha – what are his glories; samAsEna – briefly; mE SruNu – hear from me.
+
+**Translation:** Hear from me briefly about the body which is highlighted as kshEthram in the previous two SlOkams, 1) the material it is made of, 2) the entities who reside in it, 3) its transformations, 4) the purpose of its creation, 5) its true nature, 6) the true nature of the jIvAthmA, who is highlighted as kshEthragya (knower of the field) and 6) his glories.
+</details>

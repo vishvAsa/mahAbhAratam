@@ -81,3 +81,12 @@ Egotism (ahaṅkāra) = the notion of selfness: I know well what is proper to be
 
 (Arrogance means self-deceiving – a peculiar thinking that I know what to do and what not to do, and I do not have to or why should I follow Bhagavaan Sri-Krishna’s teachings. It is that Supreme Lord Sriman-Narayana alone who knows the real purport of the Vedha-s and the Upanishath-s in their true sense and no one else knows).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> atha chEth thvam ahankArAn na SrOshyasi vinankshyasi \|\| 18.58
+
+**Word-by-word meanings:** atha – otherwise; thvam – you; ahankArAn – with the pride of thinking yourself to be all-knowing; na SrOshyasi chEth – if you don’t listen to me; vinankshyasi – you will perish.
+
+**Translation:** Otherwise, with the pride of thinking yourself to be all-knowing, if you don’t listen to me, you will perish.
+</details>

@@ -160,3 +160,14 @@ Arjuna said: “Those devotees, who are always desiring to be united with You (B
 श्री-भगवान् उवाच ।  
 मय्य् आवेश्य मनो ये मां – नित्य-युक्ता उपासते ।
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> Evam sathatha yukthAyE bhakthAsthvAm paryupAsathE \|  
+> yEchApyaksharam avyaktham thEshAm kE yOga viththamA: \|\| 12.1
+
+**Word-by-word meanings:** arjunau vAcha – arjuna asked; Evam – as explained in previous SlOkam; sathathayukthA: – desiring to be together with you always; yEbhakthA: – those devotees; thvAm – you; paryupAsathE – worship perfectly; yEchApi – those; avyaktham – inconceivable by the sensory organs; aksharam – (who worship) the jIvAthmA (self); thEshAm – among these two; kE – who; yOgaviththamA: – will attain their goal quickly?
+
+**Translation:** arjuna asked – Who among the two types of people will attain their goal quickly- a) those devotees who perfectly worship you desiring to be together with you always as explained in previous SlOkam and b) those who worship the jIvAthmA (self) which is inconceivable by the sensory organs?
+</details>

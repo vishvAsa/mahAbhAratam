@@ -155,3 +155,13 @@ Kartā = the Actor or performer of the work.
 
 (Knowledge is to know about the actions that must be performed – Aajnaa-kaimkaryams like Thri-kaala-SanDhyaa-Vandhana, Tharpanam, Pancha-Mahaa-Yajna-s etc.., . Object of Knowledge is that “action“, that must be performed. Knower is that person who knows that action, that must be performed and that he is not the doer).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gyAnam gyEyam parigyAthA thrividhA karma chOdhanA \|  
+> karaNam karma karthEthi thrividha: karma sangraha: \|\| 18.18
+
+**Word-by-word meanings:** karma chOdhanA – the rules of vEdham regarding karma (ritualistic worships such as jyOthishtOmam etc); gyAnam – knowledge (about the karma); gyEyam – the karma which is to be performed; parigyAthA – the one who knows (such karma); thrividhA – constitute the three factors; karma sangraha: – the factors of karma (which is in the middle); karaNam – the materials etc (which are the means for the karma); karma – the karma (such as yagyam etc); karthA ithi – the perfomer of the karma; thrividha: – three.
+
+**Translation:** The rules of vEdham regarding karma (ritualistic worships such as jyOthishtOmam etc) constitute knowledge (about the karma), the karma which is to be performed and the one who knows (such karma); [further] the factors of karma (which is in the middle) are three – the materials etc (which are the means for the karma), the karma (such as yagyam etc) and the performer of the karma.
+</details>

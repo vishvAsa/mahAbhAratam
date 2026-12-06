@@ -82,3 +82,13 @@ Inasmuch as Thou art Father of all; the Most Adorable; the Teacher; and the Exal
 
 “Therefore, O beloved Lord Sri-Krishna! Bowing down to you, prostrating with all the body (sa-ashta-anga-dhanda-praNaama = falling flat, like a stick, with all the 8 parts of the body), I beg for Your Mercy. As a father bears with his son and a friend with a friend, it is proper that You, who are very dear to me, should likewise bear with me, as I am equally dear to You.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thasmAth praNamya praNidhAya kAyam prasAdhayE thvAm aham ISam Idyam \|  
+> pithEva puthrasya sakhEva sakhyu: priya: priyAyArhasi dhEva sOdum \|\| 11.44
+
+**Word-by-word meanings:** thasmAth – due to previously mentioned reasons; ISam – one who controls everyone; Idyam – one who is to be venerated by everyone; thvAm – you; aham – I praNamya – bow unto; kAyam praNidhAya – with my body bent; prasAdhayE – pray for your grace; dhEva – Oh lord! pithA puthrasya iva – as a father dealing with his son’s mistakes; sakhA sakhyu: iva – as a friend dealing with his friend’s mistakes; priya: – you who are dear to me; priyAya – mistakes of mine, who is dear to you; sOdum arhasi – mercifully forgive them.
+
+**Translation:** Due to previously mentioned reasons, with my bent body [due to humility], I bow unto you who controls everyone and is venerated by everyone and pray for your grace. Oh lord! [I request] you who are dear to me, to mercifully forgive the mistakes of mine who is dear to you, as a father dealing with his son’s mistakes and as a friend dealing with his friend’s mistakes.
+</details>

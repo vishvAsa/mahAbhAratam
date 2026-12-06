@@ -150,3 +150,13 @@ Why is He not revealed (to all)? Reason:—
 
 (Bhagavaan Sri-Krishna is never forced to take a birth due to Karma, like all other Souls. All Souls are forced to get into the bodies of gods, humans, animals and plants, to go through their Karma-Phalam. The not-so-intelligent people think that Bhagavaan Sri-Krishna is also forced to take birth in Dhvaapara-Yuga like any other Soul and this assumption is totally incorrect. The Supreme Lord Sriman-Narayana will Incarnate as Sri-Raama, Sri-Krishna etc.., on His own free-will, at any time and any place and to which parents of His own choice, as given in Bhagavad-Gita 4-7 and 4-8).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> avyaktham vyakthim Apannam manyanthE mAm abudhdhaya: \|  
+> param bhAvam ajAnanthO mamAvyayam anuththamam \|\| 7.24
+
+**Word-by-word meanings:** abudhdhaya – most jIvAthmAs who are unwise; avyayam – imperishable; anuththamam – highest, without any match; mama param bhAvam – my superior nature; ajAnantham – without knowing; mAm – me; avyaktham – not existing like this before; vyakthim Apannam – taken birth like this (due to my past virtues); manyanthE – think about me.
+
+**Translation:** Most jIvAthmAs who are unwise, without knowing my imperishable, highest and superior nature, think about me as not existing like this [supreme lord] before and as having taken birth now like this (due to my past virtues).
+</details>

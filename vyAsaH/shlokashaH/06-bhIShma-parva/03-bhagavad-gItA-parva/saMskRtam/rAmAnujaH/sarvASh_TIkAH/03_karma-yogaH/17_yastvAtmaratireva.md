@@ -153,3 +153,13 @@ complete meaning and so that is clearly indicated in Bhashya as प्रकृ�
 
 (Such persons who realize the true nature of the Soul as always a Sesha – a servant, sub-servient to Bhagavaan Sri-Krishna - Seshi, the Master, are already Liberated).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yasthvAthma rathirEva syAdh AthmathrupthaS cha mAnava: \|  
+> AthmanyEva cha santhushtas thasya kAryam na vidhyathE \|\| 3.17
+
+**Word-by-word meanings:** ya: thu mAnava: – that man; Athma rathi: Eva – being engaged in AthmA only; Athmathruptha:cha (Eva) – being satisfied by AthmA only; Athmani Eva – in AthmA only; santhushta: – having attained contentment; syAth – one who stays; thasya – for him; kAryam – karma (actions) to be performed; na vidhyathE – not there.
+
+**Translation:** For that man who is engaged in AthmA only, who is satisfied by AthmA only, who stays [focussed] on AthmA only having attained contentment, there is no karma (actions) to be performed.
+</details>

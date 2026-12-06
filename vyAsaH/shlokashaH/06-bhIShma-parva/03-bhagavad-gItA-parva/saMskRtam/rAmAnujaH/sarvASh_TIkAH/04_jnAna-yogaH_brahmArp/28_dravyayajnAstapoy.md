@@ -181,3 +181,14 @@ Saṁśita-vratāḥ=dṛidha—saṅkalpāḥ=those of fixed resolve or firm de
 
 “Some other Yogi-s, who have self-control and a firm resolve, do practice renouncing the material objects (all objects for a luxurious living are renounced and only such objects needed for a bare minimum living are retained), or Yogic practices (like bathing in sacred rivers and visiting holy places) or the Yoga itself. Some others offer as sacrifice their self-study of Scriptures and knowledge of the Soul and the Super-Soul.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhravya yagyAs thapO yagyA yOga yagyAs thathAparE \|  
+> svAdhyAya gyAna yagyAS cha yathaya: samSithavrathA: \|\| 4.28
+
+
+**Word-by-word meanings:** yathaya: – those yathis (ones who put effort); samSithavrathA: – and with firm will; aparE – some karma yOgis; dhravya yagyA: – engage in the sacrifice of charity with wealth acquired by righteous means; (aparE) thapO yagyA: – Some others engage in the sacrifice of austerity; thathA (aparE) yOga yagyA: – Some others engage in the sacrifice of pilgrimage to holy lands, rivers etc; (aparE) svAdhyAya gyAna yagyA: – Some others engage in the sacrifice of studying vEdham and few others in the sacrifice of studying the meanings of vEdham.
+
+**Translation:** Some karma yOgis who are yathis (ones who put effort) with firm will engage in the sacrifice of charity with wealth acquired by righteous means; some others engage in the sacrifice of austerity; few others engage in the sacrifice of pilgrimage to holy lands, rivers etc; few others engage in the sacrifice of studying vEdham and few others in the sacrifice of studying the meanings of vEdham.
+</details>

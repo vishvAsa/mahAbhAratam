@@ -180,3 +180,13 @@ Sloka
 
 (Kali-Yuga, Dhwaapara-Yuga, Thretha-Yuga and Sathya-Yuga are the four Yugas that constitute a set of four-Yugas, known as One Maha-Yuga. Sathya-Yuga is also known as KRutha-Yuga. The Duration of the four Yugaas, in terms of human years is: Kali-Yuga 432,000 years, Dhwapara-Yuga 864,000 years, Thretha-Yuga 1,296,000 years and Sathya-Yuga is 1,728,000 years. So one Maha-Yuga (the sum of these four Yugas) is 4,320,000 years. One Thousand such Maha-Yugas, which is 4,320,000,000 years is the day-time of Brahma and equally good 4,320,000,000 years is the night time of Brahma. One day of Brahma is 8,640,000,000 or 8.64 Billion years. One year of Brahma will be 360 such days, equal to 3,110.4 Billion Years. Each Brahma will live for 100 such years, i.e., 311,040 Billion Years or 311.04 Trillion human Years on the planet Earth).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sahasra yugaparyantham ahar yadh brahmaNO vidhu: \|  
+> rAthrim yugasahasrAnthAm thE’horAthravidhO janA: \|\| 8.17
+
+**Word-by-word meanings:** ahO rAthra vidha: janA: – those wise persons who know the nights and days (of humans upto brahmA); thE – they; brahmaNa: aha: – brahmA’s day; sahasrayuga paryantham vidhu: – know as completing with thousand 4-yuga cycles; rAthrim – (brahmA’s) night; yuga sahasrAnthAm (vidhu:) – completing at the end of the time taken for thousand 4-yuga cycles.
+
+**Translation:** Those wise persons who know the nights and days (of humans upto brahmA) know brahmA’s day as completing with thousand 4-yuga cycles; they also know (brahmA’s) night as completing at the end of the time taken for thousand 4-yuga cycles.
+</details>

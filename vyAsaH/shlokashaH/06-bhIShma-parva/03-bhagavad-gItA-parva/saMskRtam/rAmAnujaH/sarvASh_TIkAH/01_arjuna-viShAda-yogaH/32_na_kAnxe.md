@@ -17,3 +17,14 @@ Kṛishṇa!footnote{The 58th and 554th name of God. Its etymology is 'Kṛishir
 
 (Govindha is one who resides in everyone’s mind – so Bhagavaan Sri-Krishna knows Arjuna’s thoughts and what is going on in his mind).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na kAnkshE vijayam krishNa na cha rAjyam sukhAni cha \|  
+> kim nO rAjyEna gOvindha kim bhOgair jIvithEna vA \|\| 1.32
+
+**Word-by-word meanings:** krishNa – Oh krishNa! vijayam na kAnkshE – I don’t desire victory; rAjyam – kingdom; sukhAni cha – and pleasures; na kAnkshE – not desiring; gOvindha – Oh gOvindha! na: – for us; rAjyEna kim – what use is this kingdom? bhOgai: – pleasures (such as garlands, jewels etc); jIvithEna vA – our own life; kim – what use?.
+
+
+**Translation:** Oh krishNa (one who gives pleasure to earth)! I don’t desire victory; nor I desire kingdom and pleasures. Oh gOvindha (one who gives pleasures to cows, one gives pleasure to senses)! what is the use of this kingdom, the pleasures and our own life for us?
+</details>

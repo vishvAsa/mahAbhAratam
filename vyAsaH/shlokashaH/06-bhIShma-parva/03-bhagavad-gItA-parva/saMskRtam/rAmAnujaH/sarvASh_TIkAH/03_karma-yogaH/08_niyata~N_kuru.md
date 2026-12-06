@@ -497,3 +497,14 @@ But if it be argued that work, such as the acquiring of money etc., involves the
 
 (Even though a person is competent to practice Jnaana-Yoga, Karma-Yoga is still Superior to Jnaana-Yoga. Knowledge of this Soul is also there in the Karma-Yoga and so Yoga - meaning Karma-Yoga, is Superior to Jnaana-Yoga. While practicing Karma-Yoga, some very helpful statements are found in Chandhogya-Upanishat - 7-26-2 that: when the food we eat is pure, the Saththva – Mind becomes pure and when the mind is pure, the meditation becomes steady: “…. आहार-शुद्धौ सत्त्व-शुद्धौ ध्रुवा स्मृतिः । स्मृति-लम्भे सर्व-ग्रन्थीनां विप्रमोक्षस् तस्मै मृदित-कषायाय तमसस् पारं दर्शयति भगवान् …”).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> niyatham kuru karma thvam karma jyAyO hyakarmaNa: \|  
+> SarIra yAthrApi cha thE na prasidhyEdh akarmaNa: \|\| 3.8
+
+**Word-by-word meanings:** niyatham – That which has become a habit since time eternal; karma – karma yOga; thvam – you; kuru – perform; hi – because; karma – karma yOga; jyAya: – superior; akarmaNa: – not performing any action; thE – for you (who is gyAna nishtan); SarIra yAthrA api – even sustaining/conducting the body (which is required for gyAna nishtA); na prasidhyEth – will not be possible.
+
+
+**Translation:** You perform karma yOga which has become a habit since time eternal because karma yOga is superior to gyAna nishtA (gyAna yOga); when not performing any action even sustaining/conducting the body (which is required for gyAna nishtA) will not be possible for you (who is [aspiring to be] gyAna nishtan).
+</details>

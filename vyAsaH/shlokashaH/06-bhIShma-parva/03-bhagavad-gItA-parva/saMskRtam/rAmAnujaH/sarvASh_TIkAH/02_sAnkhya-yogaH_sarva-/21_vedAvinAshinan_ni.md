@@ -103,3 +103,13 @@ Admitting that what happens to the eternal ātmās is but disjunction from bodie
 
 “O PaarTha! (PruTha’s son Arjuna) The wise person (can discriminate between the body and the Soul) knows that the Self as indestructible, never born, unchanging and eternal. How can anyone be the one to kill any Self and which Self is being killed ??
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vEdhAvinASinam nithyam ya Enam ajam avyayam \|  
+> katham sa purusha: pArtha kam ghAthayathi hanthi kam \|\| 2.21
+
+**Word-by-word meanings:** pArtha – Oh arjuna! ya: purusha: – that man; Enam – this AthmA (Soul); avinASinam – indestructible; ajam – unborn; avyayam – without any defects; nithyam – eternal; vEdha – knows; sa: purusha: – that man; kam – an AthmA; katham – how; hanthi – will kill? kam – an AthmA; katham – how; gAthayathi – (through others) will cause to be killed
+
+**Translation:** Oh arjuna! knowing this AthmA to be eternal due to that AthmA being indestructible, unborn and without any defects, how will a man kill or cause that AthmA to be killed?
+</details>

@@ -106,3 +106,13 @@ The same is made (further) clearer.
 
 “Certainly, there is no pure entity equal to this Jnaana in this world (Knowledge of the Soul and the Supreme-Soul is pure like Fire). That person who becomes perfect in this Karma-Yoga, will automatically acquire this Jnaana, from within, in due course of time.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na hi gyAnEna sadhruSam pavithram iha vidhyathE \|  
+> thath svayam yOgasamsidhdha: kAlEnAthmani vindhathi \|\| 4.38
+
+**Word-by-word meanings:** iha – in this world; gyAnEna; sadhruSam – matching knowledge about self; pavithram – purifying na vidhyathE – (any other option) not present. thath – such knowledge; svayam – himself; yOga samsidhdha: – one who has acquired perfection in (previously mentioned) karma yOga; kAlEna – over time; Athmani – in self; vindhathi – attains/realizes
+
+**Translation:** In this world, there is nothing purifying as knowledge about self. One who has acquired such knowledge of perfection in (previously mentioned) karma yOga, realises the self over time.
+</details>

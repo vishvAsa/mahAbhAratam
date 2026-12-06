@@ -229,3 +229,14 @@ Hence it holds, that in the Saṃsāra[^gov_5_16_4] (conditioned) state, intelli
 
 (our Knowledge is in a contracted state (Jnaana-samkocha) when the Soul is bound to a body in this Samsaara, due to the past Karma-s. The same Knowledge is in an expanded state when Moksha – Liberation is attained. In Liberated state, the Soul has two forms of Knowledge – Dharmi-Jnaana, which is Self-awareness, and Dharma-Bhuutha-Jnaana, which is the awareness of all objects other than itself. It is Dharma-Bhuutha-Jnaana that is contracted by ignorance in a bound state and the same Dharma-Bhuutha Jnaana, in a completely expanded state after Liberation in Sri-VaikunTam – Parama-Padham).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gyAnEna thu thadhagyAnam yEshAm nASitham Athmana: \|  
+> thEshAm Adhithyavath gyAnam prakASayathi thath param \|\| 5.16
+
+**Word-by-word meanings:** yEshAm – those jIvAthmAs; Athmana gyAnEna thu – with knowledge about self; thath agyAnam – that karma (virtues/vices); nASitham – destroyed; thEshAm – for those; param thath gyAnam – that supreme knowledge about self; Adhithyavath – like sun; prakASayathi – illuminates (all)
+
+
+**Translation:** For those jIvAthmAs whose karmas (virtues/vices) are destroyed by knowledge about self, that supreme knowledge about self illuminates (all) like the sun.
+</details>

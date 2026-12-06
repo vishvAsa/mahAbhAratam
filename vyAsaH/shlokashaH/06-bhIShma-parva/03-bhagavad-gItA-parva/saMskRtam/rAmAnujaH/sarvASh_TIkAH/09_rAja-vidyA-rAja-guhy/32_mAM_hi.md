@@ -100,3 +100,17 @@ One who has the knowledge of the Real is called a Man even though such a person 
 
 “O PaarTha! (Arjuna, PruTha’s son) By taking refuge in Me (by surrendering to Me with the due process of SaraNaagathi, through an Aachaarya who follows verbatim the SaraNaaagathi path), all persons born in any kind of family because of their sinful acts, or women, or people indulged in business and / or agriculture, and people engaged in labour or artisans working for some wages, will certainly attain the Supreme State of Liberation from the repeated and never ending cycles of Births-&-Deaths.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mAm hi pArtha vyapASrithya yE’pi syu: pApayOnaya: \|  
+> sthriyO vaiSyAs thathA SUdhrAs thE’pi yAnthi parAm gathim \|\| 9.32
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! sthriya: – women; vaiSyA – vaiSyas (merchant class); thathA SUdhrA: – SUdhras (labour class) too; pApayOnaya yE api syu: – those who have acquired inferior births; thE api – they too; mAm – me; vyapASrithya – attain through perfect surrender; parAm gathim – supreme goal; yAnthi hi – they reach too.
+
+**Translation:** Oh son of kunthI! Those women, vaiSyas, SUdhras who have acquired inferior births too attain me through perfect surrender and they reach the supreme goal too.
+
+**Additional Notes:**
+
+- Here the reason for women, vaiSyas and Sudhras being highlighted as inferior births is due to their lack of right to engage in karma, gyAna and bhakthi yOgam. As a matter of fact, all births in samsAra (material realm) are bound by temporary and sorrowful nature as highlighted in the next SlOkam. bhagavAn explains here and will emphasise further in the end that SaraNAgathi (surrender) is the apt means for everyone.
+</details>

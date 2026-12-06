@@ -43,3 +43,14 @@ Peace=The serenity of bliss accruing from ātma-enjoyment; when a person so char
 
 “Renouncing ego (mistaking the body as the Self), power, pride (arrogance due to Millions of puurva-janma-vaasana-s), desires, anger and all possessions (that cause that arrogance), getting rid of the feeling of I and Mine, always in a tranquil state (meditating on Bhagavaan Sri-Krishna), a person becomes worthy of experiencing the Supreme Lord Sriman-Narayana (will attain Sri-VaikunTam immediately after death).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ahankAram balam dharpam kAmam krOdham parigraham \|  
+> vimuchya nirmama: SAnthO brahmabhUyAya kalpathE \|\| 18.53
+
+
+**Word-by-word meanings:** ahankAram – considering dhEham (body) to be AthmA (self); balam – the strength of the impressions which nurture such ahankAram (resulting in); dharpam – pride; kAmam – greed; krOdham – anger; parigraham – relatives; vimuchya – giving up; nirmama: – without possessiveness on anything which is not owned by him; SAntha: – only considering self-realisation as enjoyable (one who practices dhyAna yOga); brahma bhUyAya kalpathE – truly be self-realised.
+
+**Translation:** … giving up the consideration of dhEham (body) to be AthmA (self) and the strength of the impressions which nurture such ahankAram, (and the resulting) pride, greed. anger and relatives, without possessiveness on anything which is not owned by him, only considering self-realisation as enjoyable, one who practices dhyAna yOga will truly be self-realised.
+</details>

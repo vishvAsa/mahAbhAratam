@@ -150,3 +150,13 @@ The chief of the obstacles which hampers the understanding, is (now) mentioned :
 
 (Senses should be brought under control at the very beginning, before we practice the Karma-Yoga. Like the uncontrolled horses taking the Chariot in all directions in an aimless way, uncontrolled Senses will make the Soul a victim of millions of illusions).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thasmAth thvam indhriyANyAdhau niyamya bharatharishabha \|  
+> pApmAnam prajahi hyEnam gyAna vigyAna nASanam \|\| 3.41
+
+**Word-by-word meanings:** hE bharatha rishabha – Oh leader of bharatha clan! thasmAth – as previously said, since gyAna yOga is difficult to perform; thvam – you (who naturally engages in activities of senses due to being bound in the material realm); Adhau – while beginning to practice the means for liberation; indhriyANi – senses; niyamya – engaging them (in karma yOga); gyAna vigyAna nASanam – that which will destroy the knowledge about the true nature and the qualities of AthmA; Enam – in the form of lust; pApmAnam – enemy; prajahi – destroy it.
+
+**Translation:** Oh leader of bharatha clan! As previously said, since gyAna yOga is difficult to perform, you destroy the enemy in the form of lust which will destroy the knowledge about the true nature and the qualities of AthmA, by engaging the senses in karma yOga, while beginning to practice the means for liberation.
+</details>

@@ -197,3 +197,12 @@ In this sense of the communal relation of terms substantive and adjective referr
 
 (The thread holding all the gems together, may be invisible most often and may be seen sometimes. But, if the thread is not holding all the gems together, they will be scattered in all directions and the beauty and shape as a chain of gems is no longer there. PrakRuthi is Achethana - Aparaa, and the Souls are Chethanaa – Paraa and the Supreme Lord Sri-Krishna is Para-tharam – IiSwara. Lord Sriman-Narayana is Superior to every one in many ways – 1) that He is the CAUSE of both Nithya-Vibhuuthi – Sri-VaikunTam and Liilaa-Vibhuuthi – these material Universes. 2) He is the Master (Seshi) of all. 3) He is the possessor of all the six GuNaas – Jnaana, Bala, AiSwarya, Viirya, Sakthi and Theja, in an unlimited, infinite degree. SRuthi-s declare the same – like Subaala-Upanishat Text 7 that He is the Supreme Lord Sriman-Narayana, the Inner-Self of all beings, the Supreme Lord in Param-Dhaama – and also BruhadhaaraNyaka-Upanishat texts 3-7-3 and 3-7-22 as “He whose body is the Earth …“ and “He whose Body is the Self.“ “स एष सर्व-भूतान्तरात्मापहत-पाप्मा दिव्यो देव एको नारायणः ॥7॥“ “…… यस्य पृथिवी शरीरं यः पृथिवीम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य्-अमृतः ॥3-7-3॥“ “……… यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य्-अमृतः ॥3-7-22॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mayi sarvam idham prOtham sUthrE maNigaNA iva \|\| 7.7
+
+**Word-by-word meanings:** idham sarvam – all these entities; sUthrE – on a string; maNigaNA: iva – gemstones strung; mayi prOtham – strung on me.
+
+**Translation:** All these entities are strung on me like gemstones strung on a string.
+</details>

@@ -187,3 +187,14 @@ Bhagavaan Sri-Krishna said: “Only that Karma-Yogi is a true Samnyaasi and a Yo
 
 (Samnyaasi is one who is well-established in Jnaana-Yoga, and Yogi is one who is a true practioner of Karma-Yoga. Karma-Yoga encompasses both Jnaana and Karma. So a Karma-Yogi can be both Jnaana and Karma-Yogi. Bhagavath Raamaanuja-Aachaarya describes a Jnaani as “na chodhitha yajnaadhi karmasu apravRuththa:, kevala jnaana nishTa:“ – renouncing the vedhic rites and confining only to Jnaana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> anASritha: karmapalam kAryam karma karOthi ya: \|  
+> sa sanyAsI cha yOgI cha na niragnir na chAkriya: \|\| 6.1
+
+**Word-by-word meanings:** karma palam – the result of karma (actions) such as svarga (heaven) etc; anASritha: – being not holding on to; kAryam (ithi) karma ya: karOthi – one who performs karma yOga exclusively with the intention of performing that practice [without any expectation]; sa: sanyAsI cha – he remains a gyAna yOga nishta (practitioner); (sa:) yOgi cha – he also remains a karma yOga nishta (practitioner); (sa:) na niragni: – neither he is aloof from karmas (actions) such as yagya etc which invoke fire; (sa:) na cha akriya: – nor he is exclusive gyAna nishta (one who is focussed on pursuit of knowledge exclusively without adequate actions).
+
+**Translation:** One who performs karma yOga exclusively with the intention of performing that practice, not holding on to the result of karma (actions) such as svarga (heaven) etc, remains a gyAna yOga nishta (practitioner); he also remains a karma yOga nishta (practitioner); neither is he aloof from karmas (actions) such as yagya etc which invoke fire nor is he exclusive gyAna nishta (one who is focussed on pursuit of knowledge exclusively without adequate actions).
+</details>

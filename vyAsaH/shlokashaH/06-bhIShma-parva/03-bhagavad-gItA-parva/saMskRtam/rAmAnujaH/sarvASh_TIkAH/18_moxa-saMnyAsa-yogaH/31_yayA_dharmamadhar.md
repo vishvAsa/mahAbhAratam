@@ -46,3 +46,13 @@ That is Rājasa-Reason, which rightly discerns not between the two kinds of Dhar
 
 “O PaarTha! (PRuTha’s son - Arjuna) That intellect is Raajasik in nature, which gives a misconstrued knowledge (contrary to truth) of right as wrong (Dharma as aDharma), and also what should be done as should not be done (kaaryam as akaaryam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yayA dharmam adharmam cha kAryam chAkAryam Eva cha \|  
+> ayathAvath prajAnAthi budhdhi: sA pArtha rAjasI \|\| 18.31
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! yayA – with the knowledge; dharmam adharmam cha – dharma (righteous act) and adharmam (unrighteous act); kAryam akAryam Eva cha – and do’s and don’ts; ayathAvath prajAnAthi – one conceives erroneously; sA budhdhi: – that knowledge; rAjasI – is caused by rajO guNam
+
+**Translation:** Oh pArtha! The knowledge with which one conceives erroneously dharma (righteous act) and adharmam (unrighteous act), and do’s and don’ts, such knowledge is caused by rajO guNam.
+</details>

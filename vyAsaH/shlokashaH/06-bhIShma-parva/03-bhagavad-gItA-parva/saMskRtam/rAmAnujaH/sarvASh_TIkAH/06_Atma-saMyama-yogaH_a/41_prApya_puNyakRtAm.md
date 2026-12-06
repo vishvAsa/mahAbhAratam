@@ -112,3 +112,13 @@ To be thus born in favorable environments, is also due to the efficacy of the Yo
 
 (The impediments for attaining perfection in Yoga are the other desires for enjoyment and sense-gratification. Such Yogi-s will enjoy all those unfulfilled desires for enjoyment in the other worlds like Swarga-loka etc.., for a long time, until all those desires for enjoyment are over. Then they will take birth in the family of pure and / or very prosperous devotees, who are qualified and fit to practice Yoga, in a better way).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> prApya puNyakruthAm lOkAn ushithvA SASvathI: samA: \|  
+> SuchInAm SrImathAm gEhE yOgabhrashtO’bhijAyathE \|\| 6.41
+
+**Word-by-word meanings:** yOgabhrashta: – one who slipped/faltered after commencing the yOga practice (by the greatness of such yOga); puNyakruthAm lOkAn prApya: – attains the abode which is reached by very virtuous persons; SASvathI: samA – for a long time (until he is fully satisfied in enjoying the pleasures there); ushithvA – living there; SuchInAm – being pure; SrImathAm – where those who have auspicious qualities live; mahathi gEhE – exalted homes (families); jAyathE – is born
+
+**Translation:** One who slipped/faltered after commencing the yOga practice, by the greatness of such yOga, attains the abode which is reached by very virtuous persons, lives there for a long time (until he is fully satisfied in enjoying the pleasures there) and is subsequently born in exalted homes where those who are pure and who have auspicious qualities live.
+</details>

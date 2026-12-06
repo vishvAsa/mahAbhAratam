@@ -175,3 +175,13 @@ Having now stated that to all in common, the attainment of their particular wish
 
 (All devotees should go about doing their ordained duties - Nithya and Naimiththika karma-s, appropriate to their VarNa-AaSrama Dharma-s, with their mind and intellect offered to Bhagavaan Sri-Krishna and thinking of Him in sarva-kaala-sarva-avasTha-s, all the time, under all circumstances, and as long as we live. And all such devotees will certainly reach Sri-VaikunTam, the Supreme abode of Bhagavaan Sri-Krishna (the Supreme Lord Sriman-Narayana), if we are fortunate to think of Sri-Hari in our last moments – just before death – just before the Soul leaves the body).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thasmAth sarvEshu kAlEshu mAm anusmara yudhya cha \|  
+> mayyarpitha manObudhdhir mAm EvaishyasyasamSaya: \|\| 8.7
+
+**Word-by-word meanings:** thasmAth – thus; sarvEshu kAlEshu – at all times (until death); mAm anusmara – think about me only; yudhya cha – engage in the battle as well; mayyarpitha manO budhdhi: – (in this manner) with mind and intellect focussed on me; mAm Eva Eshyasi – you will attain me (as you desired); asamSaya: – there is no doubt in this.
+
+**Translation:** Thus, you shall think about me only, at all times (until death); engage in the battle as well; (in this manner) with mind and intellect focussed on me, you will attain me (as you desired); there is no doubt in this.
+</details>

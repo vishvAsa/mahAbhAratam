@@ -282,3 +282,14 @@ To those who claim Me as their Saviour (or Protector), all the several stages of
 
 “One has to get out of the delusion of all perverted notions (identifying the Self with the body and Who that Supreme-Lord – Bhagavaan is, who can grant Salvation to all the imprisoned-Souls), win over the evil of all attachments (to sense-objects), be ever devoted to the Self (established in the knowledge of the Self and the Super-Self – Bhagavaan Sri-Krishna), turn away from all desires (which are prohibited by the Scriptures and which lead to further bondage) and get liberated from the dualities like pleasure-pain etc.., Only that person who is completely undeluded, will attain that imperishable state (attain the Supreme Self, Bhagavaan Sri-Krishna in Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nirmAna mOhA jitha sanga dhOshA adhyAthma nithyA vinivruththa kAmA: \|  
+> dhvandhvair vimukthA: sukha dhu:kha samgyair gachchanthyamUdA: padham avyayam thath \|\| 15.5
+
+
+**Word-by-word meanings:** (In this manner, surrendering unto me) nirmAna mOhA: – being relieved from the confusion of dhEhAthmAbhimAnam (considering body as self); jitha sanga dhOshA: – having overcome the attachment towards worldly objects which are with the three qualities; adhyAthma nithyA: – being focussed on AthmagyAnam (knowledge about self) always; vinivruththa kAmA: – being relieved from desire towards everything else [other than spiritual matters]; sukha dhu:kha samgyai: dhvandhvai: – from the pair of joy and sorrow; vimukthA: – being relieved; amUdA: – being relieved from all misunderstandings (on dhEham and AthmA); avyayam – the state of knowledge where there is no gradation (superior, inferior); thath padham – the state of truly realised self; gachchanthi – attains
+
+**Translation:** (In this manner, surrendering unto me) One attains the state of truly realised self where there is no gradation (superior, inferior) of knowledge by being relieved from the confusion of dhEhAthmAbhimAnam (considering body as the self), having overcome the attachment towards worldly objects which are with the three qualities, being focussed on AthmagyAnam (knowledge about self) always, being relieved from desire towards everything else [other than spiritual matters], being relieved from the pair of joy and sorrow and being relieved from all misunderstandings (on dhEham and AthmA).
+</details>

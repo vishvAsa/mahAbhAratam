@@ -159,3 +159,13 @@ Thus ends the Fifth Chapter named Samnyaasa-Yoga, in the Upanishath - Bhagavad-G
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bhOkthAram yagya thapasAm sarvalOka mahESvaram \|  
+> suhrudham sarvabhUthAnAm gyAthvA mAm SAnthim ruchchathi \|\| 5.29
+
+**Word-by-word meanings:** yagya thapasAm bhOkthAram – one who accepts yagya (sacrifices) and thapas (penances); sarva lOka mahESvaram – being the great lord of all worlds; sarva bhUthAnAm suhrudham – being the friend of all creatures; mAm – me; gyAthvA – knowing; SAnthim ruchchathi – attains peace.
+
+**Translation:** Knowing me as the one who accepts yagya (sacrifices) and thapas (penances), as the great lord of all worlds, as the friend of all creatures, one [such karma yOgi] attains peace.
+</details>

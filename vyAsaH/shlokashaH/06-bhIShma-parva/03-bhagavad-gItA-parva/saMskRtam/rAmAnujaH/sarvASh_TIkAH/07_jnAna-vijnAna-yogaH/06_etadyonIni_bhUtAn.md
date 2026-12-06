@@ -191,3 +191,19 @@ I, Paramapurusha,[^gov_7_6_2] am the womb again, (the causa causorum), of this c
 
 “असद् वा इदम् अग्र आसीद् अजातम् अभूतम् अप्रतिष्ठितम् अशब्दम् अस्पर्शम् अरूपम् अरसम् अगन्धम् अव्ययं महान्तं बृहन्तम् अजम् आत्मानं मत्वा धीरो न शोचति ॥“)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> EthadhyOnIni bhUthAni sarvANIthyupadhAraya \|  
+> aham kruthsnasya jagatha: prabhava: praLayasthathA \|\| 7.6
+
+**Word-by-word meanings:** EthadhyOnIni – having this collection of chEthana (sentient entities) and achEthana (insentient entities) as the cause; sarvANi bhUthAni – all entities (from brahmA to a blade of grass); ithi – as mine; upadhAraya – know; thathA – This being the case; aham – I; kruthsnasya jagatha: – for all these worlds; prabhava: – place of origin [during creation] praLaya: – resting place during deluge (and the lord for all)
+
+**Translation:** Know that all entities (from brahmA to a blade of grass) having this collection of chEthana (sentient entities) and achEthana (insentient entities) as the cause, as mine. This being the case, I am the place of origin [during creation], the resting place during deluge (and the lord for all).
+
+> maththa: paratharam nAnyath kinchidhasthi dhananjaya \| 7.6
+
+**Word-by-word meanings:** dhananjaya – Oh arjuna! maththa: – than me; anyath kinchith api – anything which is different; paratharam nAsthi – nothing higher exists.
+
+**Translation:** Oh arjuna! Nothing higher than me exists.
+</details>

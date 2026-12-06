@@ -103,3 +103,13 @@ After thus imparting (to Arjuna) a knowledge of the real nature of ātmā, Śri 
 
 leads to untold misery in life-after-life. When Karma-phalam is renounced, the Soul gets liberated from bondage. “same-kRuthvaa” may also mean that all nithya-naimiththika karma-s - obligatory as-well-as occasional duties are to be done with a firm and open mind, that everything we do as a SESHA – an eternal-servant, is a kaimkaryam to that SESHI - the Supreme Lord Sriman-Narayana, the Lord of Sri-Maha-Lakshmi, Sri-VaikunTa-NaaTha, Sriya:-Pathi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sukha dhu:khE samE kruthvA lAbhAlAbhau jayAjayau \|  
+> thathO yudhdhAya yujyasva naivam pApam avApsyasi \|\| 2.38
+
+**Word-by-word meanings:** sukha dhu:kE – joy and grief; samE – equal; kruthvA – think; lAbhAlAbhau – gain and loss of desired aspects (which are the cause of joy and grief); jayAjayau – victory and defeat (that are the cause of gain and loss); (samau kruthvA – considering them equal); thatha: – subsequently; yudhdhAya – to fight; yujyasva – engage; Evam – if you fight like this; pApam – samsAram (material realm) which is filled with sorrows; na avApsyasi – you will not attain
+
+**Translation:** Consider joy and grief to be equal, gain and loss of desired aspects (which are the cause of joy and grief) and victory and defeat (that are the cause of gain and loss) to be equal; Subsequently, if you engage in the battle (with this thinking), you will not attain samsAram (material realm) which is filled with sorrows.
+</details>

@@ -176,3 +176,14 @@ By taking Me, the Lord of all, as but resembling any ordinary mortal, whatever m
 
 (Ignorant people are unable to understand the difference between bound-Souls taking birth, to go through their individual Karma-Phalam and the Divine Incarnations of the Supreme Lord Sriman-Narayana, through His own Free-Will. The Supreme Lord Sriman-Narayana will decide when, where and how He will Incarnate and who will be His parents, friends and what Divine Sportive activities - Liila-s He wants to exhibit during all those Billions of Incarnations. He decides who are the SaaDhu-s to be protected, who are the Evil-doers to be wiped out and how to establish Dharma on firm footing in all Yuga-s and at all times - past, present and future).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mOghASA mOghakarmANO mOghagyAnA vichEthasa: \|  
+> rAkshasIm AsurIm chaiva prakruthim mOhinIm SrithA: \|\| 9.12
+
+**Word-by-word meanings:** mOhinIm – which hide (my glories); AsurIm rAkshasIm prakruthim – evil and demoniac nature; SrithA – having attained; mOghASA – having useless desires; mOgha karmANa: – having useless deeds; mOgha gyAnA – having useless (contradictory) knowledge; vichEthasa cha Eva (bhavanthi) – become ignorant (lacking in true knowledge).
+
+
+**Translation:** Having attained evil and demoniac nature which hide (my glories), having useless desires, deeds and knowledge, they become ignorant (lacking in true knowledge).
+</details>

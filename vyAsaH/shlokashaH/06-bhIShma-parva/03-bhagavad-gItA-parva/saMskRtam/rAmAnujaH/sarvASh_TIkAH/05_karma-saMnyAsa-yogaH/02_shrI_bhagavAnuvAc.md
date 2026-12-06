@@ -84,3 +84,14 @@ If it be asked how this is, it is said:—
 
 Bhagavaan Sri-Krishna said: “Both Yoga-s - renunciation of all actions (Jnaana-Yoga) and also the performance of all actions (Karma-Yoga), will lead a person to the highest state of Excellence. But, of these two Yoga-s mentioned above, Karma-Yoga is certainly better than the renunciation of all actions (Jnaana-Yoga).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> sanyAsa: karmayOgaS cha ni:SrEyasakarAvubhau \|  
+> thayOs thu karmasanyAsAth karmayOgO viSishyathE \|\| 5.2
+
+**Word-by-word meanings:** sanyAsa: – gyAna yOga; karma yOga: cha – and karma yOga; ubhau – both; ni:SrEyasakarau – will independently bestow the best result of self realisation. (Still) thayO: – among those two; karma sanyAsAth – more than gyAna yOga; karma yOga: thu – karma yOga only; viSishyathE – (due to certain reasons) has great importance.
+
+**Translation:** Both gyAna yOga and karma yOga will independently bestow the best result of self realisation. Still, among those two more than gyAna yOga (due to certain reasons) karma yOga only has great importance.
+</details>

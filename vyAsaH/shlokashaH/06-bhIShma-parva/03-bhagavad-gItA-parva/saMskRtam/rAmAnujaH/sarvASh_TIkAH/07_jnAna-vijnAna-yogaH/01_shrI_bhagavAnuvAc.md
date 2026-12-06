@@ -170,3 +170,14 @@ Bhagavaan Sri-Krishna said: “O PaarTha! (PRuTha’s son, Arjuna) Focus your mi
 
 (Kunthi’s original name is PRuTha and PRuTha’s son is ParTha, Arjuna. Without knowing the Supreme Lord Sri-Krishna, everyone, be that a god or a human, is just restless, as it happened in the case of Brahma, Sankara and Indhra etc.., gods. With pure and overwhelming love for the Supreme Lord Sri-Krishna, a tranquil state comes naturally to all of us and all the Souls can rest on Him, peacefully. That is why all our puurva-Aachaarya-s told us to do saraNaagathi at the Lotus Feet of the Supreme Lord Sri-Krishna, who alone can help us all, without any consideration as to – our family of birth, man or a woman or our past sins / mistakes committed).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> mayyAsakthamanA: pArtha yOgam yunjan madhASraya: \|  
+> asamSayam samagram mAm yathA gyAsyasi thach chruNu \|\| 7.1
+
+**Word-by-word meanings:** SrI bhagavAn spoke, pArtha – Oh son of kunthI! mayi – in me; AsakthamanA: – having a very attached mind; madhASraya: – relying on me; yOgam yunjan – you who begin the bhakthi yOga; mAm – me (who is the target of that yOga); asamSayam – without doubt; samagram – fully; yathA gyAsyaSi – know through which knowledge; thath – that knowledge; SruNu – listen carefully.
+
+**Translation:** Oh son of kunthI! You who begin the bhakthi yOga having a very attached mind in me and relying on me, carefully listen to me about that knowledge through which you can fully know about me (who is the target of that yOga).
+</details>

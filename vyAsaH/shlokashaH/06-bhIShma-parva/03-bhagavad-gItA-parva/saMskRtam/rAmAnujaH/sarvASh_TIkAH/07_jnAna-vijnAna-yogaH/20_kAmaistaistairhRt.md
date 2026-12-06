@@ -169,3 +169,14 @@ All worldly people indeed are impelled by their material inclinations. They are 
 
 (All the 330 Million gods in our Vedhic discipline like Indhra, VaruNa, Brahma etc.., are not equal to and are totally different from the Aadhi-Purusha, Lord Sriman-Narayana and His Incarnations like Sri Varaaha, Sri Lakshmi-Nrusimha, Sri Vaamana, Sri Rama, Sri Krishna, Sri Srinivasa, Sri Haya-Griiva etc.., as given in Bhagavad-Gita 11-43).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kAmais thais thair hruthagyAna: prapadhyanthE’nya-dhEvathA: \|  
+> tham tham niyamam AsthAya prakruthyA niyathA: svayA \|\| 7.20
+
+**Word-by-word meanings:** (Many crores of people in this world) svayA prakruthyA – their time-immemorial inclinations; niyathA: – being together always; thai: thai: – those (inclinations); kAmai: – worldly objects (which are of the three types of qualities –sathva, rajas, thamas); hrutha gyAnA: – with stolen knowledge (about me)(to acquire those objects); anya dhEvathA: – dhEvathAs other than me; tham tham niyamam AsthAya – through the processes which bring pleasure to those dhEvathAs; prapadhyanthE – surrender unto them and worship them
+
+
+**Translation:** (Many crores of people in this world) Due to being together always with their time-immemorial inclinations towards worldly objects (which are of the three types of qualities – sathva, rajas, thamas), with stolen knowledge (about me) [i.e. without knowledge about me] surrender unto the dhEvathAs other than me and worship them through the processes which bring pleasure to those dhEvathAs to acquire those objects.
+</details>

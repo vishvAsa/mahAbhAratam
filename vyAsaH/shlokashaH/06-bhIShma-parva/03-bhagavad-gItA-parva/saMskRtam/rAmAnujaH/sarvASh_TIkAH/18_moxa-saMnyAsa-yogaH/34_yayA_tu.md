@@ -129,3 +129,13 @@ So, that Purpose or Will is called Rājasa, which maintains or sustains the ener
 
 “O Arjuna! That persisting perseverance (DhRuthi, firmness) is Raajasik in nature, which is after the fruits of all actions and longs for the results with excessive attachment and holds firm to Dharma, ArTha and Kaama only (to the first three PurushaarTha-s - right conduct, wealth and desires, but not for Liberation - Salvation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yayA thu dharma kAmArthAn dhruthyA dhArayathE’rjuna \|  
+> prasangEna palAkAnkshI dhruthi: sA pArtha rAjasI \|\| 18.34
+
+**Word-by-word meanings:** pArtha arjuna – Oh arjuna, son of kunthI! palAkAnkshI – one who desires for results (other than mOksham); prasangEna – with great attachment; dharma kAma arthAn – acts which are means for the three purushArthams viz dharma, artha and kAma; yayA thu dhruthyA – with that dhruthi (steadiness); dhArayathE – sustains; sA dhruthi: – that steadiness; rAjasi – is caused by rajO guNam.
+
+**Translation:** Oh arjuna, son of kunthI! That dhruthi (steadiness) with which one who desires for results (other than mOksham) with great attachment, sustains the acts which are means for the three purushArthams viz dharma, artha and kAma, is caused by rajO guNam.
+</details>

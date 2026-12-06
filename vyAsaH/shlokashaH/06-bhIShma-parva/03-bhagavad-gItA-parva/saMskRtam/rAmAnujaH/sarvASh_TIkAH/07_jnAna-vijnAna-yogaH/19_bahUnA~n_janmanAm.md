@@ -311,3 +311,13 @@ That such a jñānī is most rare is further dwelt on:—
 
 (Miiraabai, Prahlaadha, Sudhaama also known as Kuchela, etc.., are a few among such Mahaathma-s with correct Jnaana and with firm faith - “..Vaasudheva sarvam ithi ...“ and they totally surrendered to Bhagavaan Sri-Krishna as their ONLY Supreme Lord and attained Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bahUnAm janmanAm anthE gyAnavAn mAm prapadhyathE \|  
+> vAsudhEva: sarvam ithi sa mahAthmA sudhurlabha: \|\| 7.19
+
+**Word-by-word meanings:** bahUnAm janmanAm anthE – after many virtuous births; gyAnavAn – a gyAni whose knowledge is matured; vAsudhEva: sarvam ithi – thinking “vAsudhEva is my parama prApyam (ultimate goal), prApaka (means), dhAraka (who sustains me), pOshaka (who nourishes me), bhOgya (who gives pleasure to me) and so on”; mAm prapadhyathE – surrenders unto me; sa: – He; mahAthmA – is large hearted; sudhurlabha: – difficult to attain for me (in this world).
+
+**Translation:** After many virtuous births, a gyAni whose knowledge is matured thinking “vAsudhEva is my parama prApyam (ultimate goal), prApaka (means), dhAraka (who sustains me), pOshaka (who nourishes me), bhOgya (who gives pleasure to me) and so on” surrenders unto me. He is large hearted and is difficult to attain for me (in this world).
+</details>

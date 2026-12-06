@@ -82,3 +82,13 @@ Similarly, if one departs when under the influence of Tamas, he comes to be born
 
 (Those beings who lack intelligence are the thiryak-s – animals whose vertebral column is horizontal, like dogs, pigs, snakes, birds etc…, and sThaavara-s who can not move – like plants, trees etc.., . Taking birth as animals and trees, one is not capable of realizing any of the four PurushaarThaas – Dharma, ArTha, Kaama and Moksha. To a very great extent, it is the food that we eat, which produces the Saathvik, Raajasik and Thaamasik GuNa-s. Rajo-GuNa motivates a person to do desire-motivated works, including enjoying in Heavens and Thamo-Guna will send the Souls to births in animal and plant species, as Bhagavaan Sri-Krishna said).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rajasi praLayam gathvA karmasangishu jAyathE \|  
+> thathA praleenas thamasi mUdayOnishu jAyathe \|\| 14.15
+
+**Word-by-word meanings:** rajasi (pravrudhdhE) – when rajO guNam is on the rise; praLayam gathvA – if the AthmA sheds its body; karma sangishu – in the clan of those who work to attain worldly benefits; jAyathE – is born; thathA – similarly; thamasi (pravrudhdhE) – when thamO guNam is on the rise; praleena: – one who dies; mUda yOnishu – in ignorant species (such as animals, plants); jAyathE – is born;
+
+**Translation:** If the AthmA sheds its body when rajO guNam is on the rise, it is born in the clan of those who work to attain worldly benefits; if one dies when thamO guNam is on the rise, he is born in ignorant species (such as animals, plants).
+</details>

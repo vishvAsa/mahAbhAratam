@@ -15,3 +15,13 @@ Keṣava!footnote{The 23rd and 654th name of God. The etymology is given thus in
 
 “O KeSava! (one who killed the demon KeSi and also one who Himself is all the three of the Trinity – ka: - Brahma, a: - Vishnu and iisa - Sankara) I see a lot of inauspicious and very bad omens, and I am unable to see any kind of gain / benefit / auspiciousness, by killing our own people in this war.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nimiththAni cha paSyAmi viparIthAni kESava \|  
+> na cha SrEyOnupaSyAmi hathvA svajanamAhavE \|\| 1.31
+
+**Word-by-word meanings:** kESava – Oh kESava! viparIthAni nimiththAni cha – inauspicious omens which indicate evil occurrences; paSyAmi – I am seeing; AhavE – in the battle; svajanam – my own people; hathvA – killing; SrEya: – benefit; na cha anupaSyAmi – not seeing.
+
+**Translation:** Oh kESava (kESava means one who has beautiful locks, one who killed kESi demon, one who removes sufferings, one who is the creator of brahmA and rudhra)! I am seeing inauspicious omens which lead to evil occurrences; I am not seeing any benefit in killing my own people in the battle.
+</details>

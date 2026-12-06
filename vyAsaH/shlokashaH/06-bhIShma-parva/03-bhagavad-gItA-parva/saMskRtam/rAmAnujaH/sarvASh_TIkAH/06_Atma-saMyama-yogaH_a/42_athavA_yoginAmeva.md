@@ -97,3 +97,13 @@ If he had diverged from Yoga almost at the stage of fruition, he is (now) born i
 
 “Or, the devotee who drifted away from Yoga (who has fallen from Yoga at a very very advanced stage), will be born in a family of very wise Yogi-s, who are highly knowledgeable and capable of teaching Yoga to others. But such a birth, in that kind of a family of wise Yogi-s is very difficult to get (one-in-a-Million will get that kind of birth).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> athavA yOginAmEva kulE mahathi [bhavathi] dhImathAm \|  
+> Ethadhdhi dhurlabhatharam lOkE janma yadhIdhruSam \|\| 6.42
+
+**Word-by-word meanings:** athavA – Alternatively (If he slipped, after becoming well advanced in the yOga practice); dhImathAm – very wise; yOginAm Eva – in the yOgis’; mahathi kulE – great families; (abhijAyathE – takes birth); IdhruSam yath janma Ethath – these two types of births (explained in previous SlOkam and this SlOkam); lOkE – in this world; dhurlabha tharam hi – aren’t they difficult to attain [for people]?
+
+**Translation:** Alternatively, (If he slipped, after becoming well advanced in the yOga practice), he takes birth in the great families of very wise yOgis. Aren’t these two types of births difficult to attain [for people] in this world?
+</details>

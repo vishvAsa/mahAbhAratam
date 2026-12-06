@@ -106,3 +106,14 @@ That the mature state of meditation is of four kinds, is now described (verses 2
 
 “A Yogi will be freed from all sins by total devotion to the Yoga of the Super-Self and will enjoy everlasting and supreme bliss without any difficulty, having experienced Bhagavaan Sri-Krishna (Para-Brahma - the Supreme Lord Sriman-Narayana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yunjan Evam sadhAthmAnam yOgI vigathakalmasha: \|  
+> sukhEna brahmasamsparSam athyantham sukham aSnuthE \|\| 6.28
+
+**Word-by-word meanings:** Evam – as previously mentioned; AthmAnam yunjan – being engaged in AthmA; vigatha kalmasha: – (as a result of that) having relieved from all sins; yOgI – one who is a practitioner of Athma sAkshAthkAram (self-realisation); brahma samsparSam – self-enjoyment in the form of; athyantham sukham – infinite bliss; sukhEna – easily; sadhA – always; aSnuthE – attains.
+
+
+**Translation:** Thus, one who is a practitioner of Athma sAkshAthkAram (self-realisation) as previously mentioned, who is engaged in AthmA and is relieved from all sins, always easily attains self-enjoyment in the form of infinite bliss.
+</details>

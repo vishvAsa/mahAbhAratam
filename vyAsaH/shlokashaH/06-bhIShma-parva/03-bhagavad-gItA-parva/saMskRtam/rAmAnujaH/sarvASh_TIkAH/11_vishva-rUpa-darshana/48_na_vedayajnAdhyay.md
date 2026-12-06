@@ -110,3 +110,13 @@ By means of Vedas, Yajñas etc., I am not to be seen in this kind of Form, — w
 
 (the following are the different religious practices, given in the Scriptures for God-Realization - study the Vedha-s, do Vedhic-Sacrifices (Yajna-s), recite the Scriptures, give to charity - dhaanam, rituals sanctioned by Scriptures, strict austerities. But none of them could get this kind of Bhagavat-Saakshaathkaaram as Arjuna had as this ViSva-Ruupa-dharSanam on the battle-front at Kurukshethra, just before the war).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na vEdhayagyAdhyayanair na dhAnair na cha kriyAbhir na thapObhir ugrai: \|  
+> EvamrUpa: Sakya aham nrulOkE drashtum thvadhanyEna kurupravIra \|\| 11.48
+
+**Word-by-word meanings:** kuru pravIra – Oh great warrior of kuru clan! Evam rUpa: aham – I who am having this form; nrulOkE – in this world; thvath anyEna – other than you (who are devoted to me); vEdha yagya adhyayanai: – (without devotion) by just reciting vEdham, hearing vEdham, performing yagya or by learning vEdham; dhrashtum na Sakya: – cannot be seen; dhAnai: cha dhrashtum na Sakya – Cannot be seen by engaging in charities too; kriyAbhi: cha dharshtum na Sakya: – Cannot be seen by engaging in fire rituals too; ugrai: thapObhi: cha dhrashtum na Sakya: – Cannot be seen by engaging in fierce penances too.
+
+**Translation:** Oh great warrior of kuru clan! I who am having this form, cannot be seen by anyone other than you (who are devoted to me) in this world, (without devotion) by just reciting vEdham, hearing vEdham, performing yagya or by learning vEdham. I cannot be seen by engaging in charities or in fire rituals or in fierce penances too.
+</details>

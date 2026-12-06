@@ -282,3 +282,13 @@ How will this attachment for Guṇa-full pleasures, persisting for a long time p
 
 (The strong axe of detachment is really the renunciation of all enjoyments propelled by the three GuNa-s. Detachment can only happen when ignorance is driven out. The ignorance or lack of Knowledge is due to the fact that almost all human beings misidentify the perishable body as the immutable Self. Once the real Knowledge is obtained that the eternal Self is NOT the ephemeral body, then the bodily pleasures propelled by the three GuNa-s can be renounced and detachment will cut off the Samsaara-VRuksham, that originated right from the four-faced Brahma, the Creator).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aSvaththam Enam suvirUda mUlam asanga SasthrENa dhrudEna chithvA \| 15.3  
+> thatha: padham thath parimArgithavyam yasmin gathA na nivarthanthi bhUya: \|\| 15.3
+
+**Word-by-word meanings:** Enam – previously explained; suvirUdamUlam – having deeply fixed root; aSvaththam – the tree (i.e. samsAram); dhrudEna – firm (due to having good knowledge); asanga SasthrENa – weapon of detachment (in worldly pleasures made of the three qualities); chithvA – cleaving; thatha: – due to that detachment; yasmin gathA bhUya: na nivarthanthi thath padham – the goal of not having to return to this samsAram; parimArgithavyam – should seek.
+
+**Translation:** Cleaving the previously explained tree with deeply fixed root, with the firm weapon (due to having good knowledge) of detachment (in worldly pleasures made of the three qualities), one should seek the goal of not having to return to this samsAram.
+</details>

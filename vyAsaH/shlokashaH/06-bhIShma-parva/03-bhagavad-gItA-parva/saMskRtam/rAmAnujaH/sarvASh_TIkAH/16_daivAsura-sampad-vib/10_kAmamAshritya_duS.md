@@ -128,3 +128,14 @@ Aṣuchi-vratāḥ = Doing impure acts with a vow, such as acts prohibited by �
 
 “These demoniac people only turn to insatiable desires, and being deluded, will acquire resources through unjustified means, and follow some rituals not prescribed in scriptures. They indulge in all such practices that reveal their pretentions – complete hypocrisy, pride and arrogance.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kAmam ASrithya dhushpUram dhambhamAnamadhAnvithA: \|  
+> mOhAdh gruhIthvAsadhgrAhAn pravarthanthE’SuchivrathA: \|\| 16.10
+
+**Word-by-word meanings:** (The demoniac people) dhushpUram – unappeasable; kAmam – desires; ASrithya – holding on to (to fulfil them); mOhAth – due to ignorance; asadhgrAhAn – wealth earned through unlawful means; gruhIthvA – holding on to; aSuchi vrathA: – with penances which are not sanctioned in SAsthram; dhambhamAna madhAnvithA: – with hypocrisy, pride and passion; pravarthanthE – are acting.
+
+
+**Translation:** Holding on to unappeasable desires, due to ignorance, holding on to wealth earned through unlawful means, with penances which are not sanctioned in SAsthram, they are acting with hypocrisy, pride and passion.
+</details>

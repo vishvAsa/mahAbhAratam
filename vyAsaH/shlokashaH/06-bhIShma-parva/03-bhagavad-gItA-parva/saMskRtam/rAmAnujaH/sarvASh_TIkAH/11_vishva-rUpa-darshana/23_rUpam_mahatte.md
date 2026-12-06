@@ -63,3 +63,13 @@ In the previous sloka the fact of being wonderstruck was told. Now the aspect of
 
 “O mighty-armed Supreme Lord Sri-Krishna! Looking at Your Magnificent form, with so many mouths, eyes, arms, thighs and feet, with so many stomachs and with so many terrible fangs like teeth, all the worlds are trembling and so am I.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rUpam mahath thE bahuvakthranEthram mahAbAhO bahubAhUrupAdham \|  
+> bahUdharam bahudhamshtrAkarALam dhrushtvA lokA: pravyathithAs thathAham \|\| 11.23
+
+**Word-by-word meanings:** mahA bAhO – Oh mighty armed! bahu vakthra nEthram – having many mouths and eyes; bahu bAhUrUpAdham – having many arms, thighs and feet; bahu udharam – having many stomachs; bahu dhamshtrAkarALam – frightening due to having many teeth; mahath – huge; thE rUpam – your form; dhrushtvA – on seeing; lOkA – the residents of this world; pravyathithA – have become fearful; thathA aham – I too have become fearful.
+
+**Translation:** Oh mighty armed! The residents of this world and I have become fearful seeing your huge form which is frightening due to having many mouths and eyes, many arms, thighs and feet, many stomachs and teeth.
+</details>

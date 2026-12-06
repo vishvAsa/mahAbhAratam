@@ -61,3 +61,13 @@ These and such like mental dispositions are the causes, prompting creatures to e
 
 (Nonviolence is not causing any pain to all other beings, and this is the greatest Dharma we all can follow – Ahimsaa paramo Dharma: is the Scriptural guideline for us. Paapaaya para piidanam – is another Scriptural guideline for us – causing any kind of pain to all other beings is Sin. All our accumulated Sins, from time immemorial, over the past Millions of births, are forcing us to take birth-after-birth, sometimes as animals and trees. So let us all practice Non-Violence. But, when we do SaraNaagathi, the Supreme Lord Sri-Krishna promised us that He will wipe out all our sins and that is how we will avoid any more re-births and we all can attain Salvation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ahimsA samathA thushtis thapO dhAnam yaSO’yaSa: \|  
+> bhavanthi bhAvA bhUthAnAm maththa Eva pruthagvidhA: \|\| 10.5
+
+**Word-by-word meanings:** ahimsA – not being the cause for others’ sorrow; samathA – with balanced mind (in the matters of income/expenses with regard to self and others); thushti – being joyful (on seeing any AthmA); thapa – restraining from material enjoyment, engaging in austerities (which are mentioned in SAsthram); dhAnam – giving one’s own enjoyable belongings to others; yaSa – being famous for having good qualities; ayaSa – being famous for having faults; bhUthAnAm pruthagvidhA bhAvA – all states of mind of all creatures; maththa: Evabhavanthi – are occurring due to my sankalpa (will).
+
+**Translation:** … not being the cause for others’ sorrow, with balanced mind (in the matters of income/expenses with regards to self and others), being joyful (on seeing any AthmA), restraining from material enjoyment, engaging in austerities (which are mentioned in SAsthram), giving one’s own enjoyable belongings to others, being famous for having good qualities, being famous for having faults – all these states of mind of all creatures are occurring due to my sankalpa (will).
+</details>

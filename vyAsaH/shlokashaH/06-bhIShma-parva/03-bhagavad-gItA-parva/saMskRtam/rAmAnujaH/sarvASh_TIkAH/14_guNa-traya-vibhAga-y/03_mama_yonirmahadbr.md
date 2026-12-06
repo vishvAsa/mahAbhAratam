@@ -240,3 +240,13 @@ That this evolute-product or the manifested condition of this union, has been pr
 
 (As mentioned earlier in Bhagavad-Gita 7-4, the Supreme Lord Sriman-Narayana’s PrakRuthi is eightfold in nature, comprising of the pancha-Bhuuthas - Earth, Water, Fire, Air, Ether and Manas, BuDhdhi and Ahankaara. PrakRuthi, which is Non-Sentient - Achethana, undergoes Changes like Mahath, Ahankaara etc…, That is why the Word Brahman here in this verse is taken as PrakRuthi. This PrakRuthi is spread everywhere below the river VIRAJAA, which is the demarcation between Nithya-Vibhuuthi, also known as Sri-VaikunTam and Liilaa-Vibhuuthi – the material worlds, consisting of many Brahmaanda-s, and includes our Brahmaanda with the 14 worlds. Mundaka-Upanishat 1-1-9 states that, from Bhagavaan Sri-Krishna, all these universes with names and forms are produced – “यः सर्वज्ञः सर्व-विद् यस्य ज्ञान-मयं तपः । तस्माद् एतद् ब्रह्म नाम रूपम् अन्नं च जायते ॥“ – And into that non-Sentient PrakRuthi, the Sentient Soul is placed as the germ-seed, by Bhagavaan Sri-Krishna. Also in Bhagavad-Gita 7-5, it is said that there is Higher PrakRuthi, with all the Sentient – Chethana-s – Souls, that is higher than the Lower-PrakRuthi of Non-Sentient – Achethana matter).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mama yOnir mahadhbrahma thasmin garbham dhadhAmyaham \|  
+> sambhava: sarva bhUthAnAm thathO bhavathi bhAratha \|\| 14.3
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha clan! yOni: – being the origin (for the whole world); mama – my; mahath – great; brahma yath – mUla prakruthi (primordial matter) which is called as brahma; thasmin – in that; garbham – pregnancy (in the form of a collection of all chEthanas); dhadhAmi – I sow; thatha: – by joining these two (matter and souls); sarva bhUthAnAm – all creatures (starting from brahmA down to grass); sambhava: – birth; bhavathi – occur.
+
+**Translation:** Oh descendant of bharatha clan! I sow the pregnancy (in the form of a collection of all chEthanas) in the great mUla prakruthi (primordial matter) which is called as brahma, and is the origin (for the whole world); by joining these two (matter and souls), the birth of all creatures (starting from brahmA down to grass) occur.
+</details>

@@ -59,3 +59,14 @@ Without expecting any benefits, the daana which is given in the right place at t
 
 (King Sibi gave his flesh to save a dove & some donate blood to save a life)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhAthavyam ithi yadh dhAnam dhIyathE’nupakAriNE \|  
+> dhESE kAlE cha pAthrE cha thadhdhAnam sAthvikam smrutham \|\| 17.20
+
+
+**Word-by-word meanings:** anupakAriNE – for the one who should not be expected to return the favour; dhAthavyam ithi – giving only for the purpose of doing so; dhESE – at the apt place; kAlE cha – at an auspicious time; pAthrE cha – to an apt recipient; yath dhAnam dhIyathE – the charity which is performed; thath dhAnam – that charity; sAthvikam smrutham – is said to be sAthvikam (in the mode of goodness).
+
+**Translation:** The charity which is performed at the apt place, at an auspicious time, to an apt recipient who should not be expected to return the favour and is performed only for the purpose of doing so, is said to be sAthvikam (in the mode of goodness).
+</details>

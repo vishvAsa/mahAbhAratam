@@ -89,3 +89,14 @@ DhRutharaashtra said: “O Sanjaya ! My sons (one hundred of them, headed by Dhu
 
 (Sanjaya, the son of GavalgaNa, is the Minister and Personal-Advisor and also the Chariot-Driver for DhRutharaashtra. And DhRutharaashtra’s wishful thinking and high expectations are that his unholy - aDhaarmic sons to win the war at the Holy Land - Dharma-Kshethra called Kurukshethra, and that too with Dharma personified as Bhagavaan Sri-Krishna being the Chariot-driver for Arjuna on the Paandava-s side).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhritharAshtra uvAcha  
+> dharmakshEthrE kurukshEthrE samavEthA yuyuthsuva: \|  
+> mAmakA: pANdavASchaiva kimakurvatha sanjaya \|\| 1.1
+
+**Word-by-word meanings:** sanjaya – Oh sanjaya! dharmakshEthrE kurukshEthrE – in the righteous land of; kurukshEthra; yuyuthsava – having the desire to fight; samavEthA – assembled as a group; mAmakA: – my sons; pANdavA: cha Eva – and the sons of pANdu; kim akurvatha – what did they do? dhritharAshtra: uvAcha – thus said dhritharAshtra.
+
+**Translation:** dhritharAshtra said – Oh sanjaya! Having assembled in the righteous land of kurukshEthra with the desire to fight, what did my sons and pANdu’s sons do?
+</details>

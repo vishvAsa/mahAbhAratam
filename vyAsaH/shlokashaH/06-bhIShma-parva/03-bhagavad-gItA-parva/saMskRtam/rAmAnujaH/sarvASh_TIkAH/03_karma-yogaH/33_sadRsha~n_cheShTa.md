@@ -204,3 +204,20 @@ How one (slavishly) follows (material) nature is now explained:—
 
 (ViSvaamithra’s falling for Menaka and King Parikshit’s placing a dead snake on Samiika Maharshi are due to Vaasana-s over-riding their Jnaana. Scriptures impose some restrictions for our upliftment, and sometimes, even the wise people will not follow the scriptures, due to some strong puurva-janma-Vaasana-s. The impulsive actions of Sage ViSvaamithra and King Parikshith are examples of such impulsive actions, with no regard to scriptural sanctions and the strict ethical code of conduct).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sadhruSam chEshtathE svasyA: prakruthEr gyAnavAnapi \|  
+> prakruthim yAnthi bhUthAni nigraha: kim karishyathi \|\| 3.33
+
+**Word-by-word meanings:** gyAnavAn api – even one who is having knowledge (on truth which is acquired from SAsthram); svasyA: prakruthE: sadhruSam – matching his eternal attachment towards worldly pleasures; chEshtathE – engaged (in worldly matters); (This is because) bhUthAni – chEthanas (souls) who are together with achEthana (material bodies); prakruthim – only eternal taste; yAnthi – follow. (thAni – those) nigraha: – injunctions of SAsthram; kim karishyathi – what can it do?
+
+
+**Translation:** Even one who is having knowledge (on truth which is acquired from SAsthram) is engaged (in worldly matters) matching his eternal attachment towards worldly pleasures. This is because chEthanas (souls) who are together with achEthana (material bodies) will only follow eternal taste [towards such matters]. What can the injunctions of SAsthram do to those [souls]?
+
+> indhriyasyEndhriyasyArthE rAgadhvEshau vyavasthithau 3.33
+
+**Word-by-word meanings:** indhriyasya – gyAna indhriyams (organs of knowledge- sensory organs which gather knowledge such as ears); indhriyasya – karma indhriyams (organs of action – sensory organs which are engaged in action such as mouth); arthE – in objects of such organs such as Sabdham (sound) etc and speech etc; rAgadhvEshau – kAma (lust) and krOdha (anger); vyavasthithau – are firmly and unavoidably situated.
+
+**Translation:** kAma (lust) and krOdha (anger) are firmly and unavoidably situated in objects of organs of knowledge and organs of action.
+</details>

@@ -85,3 +85,14 @@ Arjuna said: “Out of a great compassion for me (Arjuna), You (Bhagavaan Sri-Kr
 
 (by teaching Arjuna, there is nothing as a gain for Bhagavaan Sri-Krishna, as He is known as avaaptha-samastha-kaama or pari-puurna-kaama, One who has All desires completely fulfilled. The root cause of our suffering in this Samsaara is only because of our delusion of misidentifying the perishable paancha-bhauthika body as the Sentient, eternal Soul).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> madhanugrahAya paramam guhyam adhyAthma samjitham \|  
+> yath thvayOktham vachas thEna mOhO’yam vigathO mama \|\| 11.1
+
+**Word-by-word meanings:** arjuna uvAcha – arjuna said; madhanugrahAya – mercifully towards me; paramam guhyam – very secretive; adhyAthma samjitham vacha: – the instructions (in the first six chapters) which described everything about AthmA; yath thvayA uktham – whatever told by you; thEna – by those words; mama ayam mOha – my confusion relating to this AthmA related matters; vigatha: – has been completely eliminated.
+
+**Translation:** arjuna said “With whatever instructions have been mercifully given by you (in the first six chapters) which described everything about AthmA which are very secretive, my confusion relating to this AthmA related matters has been completely eliminated by those words.
+</details>

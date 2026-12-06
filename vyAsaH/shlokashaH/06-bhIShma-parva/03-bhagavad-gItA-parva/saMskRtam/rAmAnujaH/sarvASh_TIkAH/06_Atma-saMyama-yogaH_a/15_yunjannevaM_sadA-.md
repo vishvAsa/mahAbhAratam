@@ -133,3 +133,13 @@ Thus, after declaring how one who would commence meditation (yoga) should fix th
 
 “A Yogi should always purify the mind with strict control over the senses and should be focused only on Bhagavaan Sri-Krishna. Such Yogi attains that peaceful state, which is the zenith of all tranquility, which always abides in Bhagavaan Sri-Krishna.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yunjan Evam sadhAthmAnam yOgI niyathamAnasa: \|  
+> SAnthim nirvANaparamAm mathsamsthAm adhigachchathi \|\| 6.15
+
+**Word-by-word meanings:** yOgI – yOga practitioner; Evam – in this manner; AthmAnam – mind; sadhA – always; yunjan – focussing (on me); niyathamAnasa: – (as a result) having disciplined mind; math samsthAm – being in me; nirvANa paramAm – the ultimate state of being freed from material body; SAnthim – peace; adhigachchathi – attains
+
+**Translation:** Thus, the yOga practitioner, in this manner, focussing the mind always (on me) and (as a result) having a disciplined mind, attains the peace of ultimate state of being freed from material body and being in me.
+</details>

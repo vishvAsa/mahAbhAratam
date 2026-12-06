@@ -70,3 +70,14 @@ Arjuna said: “O Supreme Lord Sri-Krishna! I could see all the gods and all the
 
 (There are 330 Million gods and goddesses and among them 33 gods are very famous – the 12 Aadhithya-s, 11 Rudhra-s, 8 Vasu-s and 2 ASwin-s. The Four-Faced Brahma, who is created by Lord Sriman-Narayana, is the Creator of all the other beings, and he is the husband of Saraswathi. Sankara in Brahma means that Sankara who is abiding by the directions of Brahma, who created him from the centre of his eye-brows, after creating the 4 Kumaara-s. The Divine snakes are Vaasuki, Thakshaka etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> paSyAmi dhEvAms thava dhEva dhEhE sarvAms thathA bhUtha viSEshasanghAn \|  
+> brahmANam ISam kamalAsanastham rushImS cha sarvAn uragAmS cha dhivyAn \|\| 11.15
+
+**Word-by-word meanings:** arjuna uvAcha – arjuna spoke; dhEva – Oh lord! thava dhEhE – in your form; sarvAn dhEvAn paSyAmi – I am seeing all dhEvas; thathA – similarly; (sarvAn) bhUtha viSEsha sangAn (paSyAmi) – I am seeing the collections of all creatures (thathA – similarly); brahmANam – brahma; kamalAsanastham ISam – Siva (rudhra) who is obedient towards brahmA who is seated in a lotus flower; sarvAn rushIn cha – all sages; dhIpthAn (dhivyAn) – radiant; uragAn cha – serpents; paSyAmi – seeing.
+
+**Translation:** arjuna said – Oh lord! I am seeing all dhEvas in your form; similarly I am seeing the collections of all creatures; I am seeing brahmA, Siva (rudhra) who is obedient towards brahmA who is seated in a lotus flower, all sages, and radiant serpents.
+</details>

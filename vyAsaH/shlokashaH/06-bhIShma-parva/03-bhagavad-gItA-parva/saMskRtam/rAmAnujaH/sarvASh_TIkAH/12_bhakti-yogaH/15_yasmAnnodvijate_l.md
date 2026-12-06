@@ -121,3 +121,13 @@ That person, who by his actions, does not become the cause of fear or trouble to
 
 (Miiraa-Bai said Krishna-arpaNam and drank the poison – such is her faith)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yasmAn nOdhvijathE lOkO lOkAn nOdhvijathE cha ya: \|  
+> harshAmarsha bhayOdhvEgair mukthOya: sa cha mE priya: \|\| 12.15
+
+**Word-by-word meanings:** yasmAth – For that karma yOga nishta (practitioner of karma yOga); lOka: – this world; na udhvijathE – not trembling out of fear; ya: – he; lOkAth – towards this world; na udhvijathE – does not fear; ya: – he; harshAmarsha bhaya udhvEgai: muktha: – one who is free from joy, sorrow, fear and dread; sa: cha – he too; mE – for me; priya – dear.
+
+**Translation:** That karma yOganishta (practitioner of karma yOga) who is not feared by this world and who does not tremble in fear towards this world, he who is free from joy, sorrow, fear and dread is also dear to me.
+</details>

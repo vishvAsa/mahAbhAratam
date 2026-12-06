@@ -214,3 +214,14 @@ One's own Dharma is, as pointed out already, the sum of acts constituting My wor
 
 (While practicing Karma-Yoga, it is alright even if we were to die before attaining complete success in Karma-Yoga, because we will be in a better position to achieve success in Karma-Yoga in the next birth. Such practice of Karma-Yoga in our present birth, to attain success later in the future births, is clearly confirmed in B.G. 6 -41 & 42).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrEyAn svadharmO viguNa: paradharmAth svanushtithAth \|  
+> svadharmE nidhanam SrEya: paradharmO bhayAvaha: \|\| 3.35
+
+**Word-by-word meanings:** svadharma: – (for the person who is together with matter/body) karma yOga which is the natural means; viguNa: (api) – even when practiced with defects; svanushtithAth – practiced in a faultless manner; paradharmAth – gyAna yOga which is applicable for others (due to not having been used to it); SrEyAn – is best; svadharmE (varthamAnasya) – practicing karma yOga which is one’s own means; nidhanam – dying (without achieving the results within the same life time); SrEya: – is best; paradharma: (thu) – But gyAna yOga which is applicable for others; bhayAvaha: – instills fear (since it can be destroyed by practicing it incorrectly).
+
+
+**Translation:** (For the person who is together with matter/body) karma yOga which is the natural means even when practiced with defects is better than gyAna yOga which is practiced in a faultless manner and is applicable for others (due to not having been used to it). It is best to die (even without achieving the results within the same life time) while practicing karma yOga which is one’s own means, but gyAna yOga which is applicable for others instills fear (since it can be destroyed by practicing it incorrectly).
+</details>

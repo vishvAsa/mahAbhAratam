@@ -214,3 +214,14 @@ Arjuna said: “O Janaardhana! (Krishna, who removes the misery of rebirth), You
 
 (The terrible act of war is called ghore, as engaging in this war is completely opposite to the teachings of Jnaana-Yoga. Arjuna felt that it is very contradictory on the part of Bhagavaan Sri-Krishna to preach the greatness of Jnaana-Yoga and instruct Arjuna, an aspirant of that Jnaana-Yoga to indulge in this Karma in the form of this terrible war).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> jyAyasI chEth karmaNas thE mathA budhdhir janArdhana \|  
+> thath kim karmaNi ghOrE mAm niyojayasi kESava \|\| 3.1
+
+**Word-by-word meanings:** janArdhana – Oh janArdhana! kESava – Oh kESava! budhdhi: – being situated in knowledge; jyAyasI – as best; thE – for you; mathA chEth – if it is strong opinion; thath – in that case; ghOrE – cruel; karmaNi – activities such as battle etc; kim – why; mAm – me; niyOjasi – engaging.
+
+**Translation:** Oh janArdhana! Oh kESava! If it is your strong opinion that being situated in knowledge is best in comparison to the cruel activities such as battle etc, why are you engaging me in such battle?
+</details>

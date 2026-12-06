@@ -17,3 +17,14 @@ Duryodhana and others, these sons of Dhṛitarāshtra,—Bhīshma and Droṇa, a
 
 “All these great warriors (Bhiishma, DhroNa, KarNa, DhuryoDhana, DhuSsaasana, Sakuni, etc.., and many other warriors on our side also, are rushing to enter Your most frightening mouths with terrible curved fangs. Some of them are seen with their heads crushed to powder, being caught in-between Your teeth.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vakthrANi thE thvaramANA viSanthi dhamshtrA karALAni bhayAnakAni \|  
+> kEchidhvilagnA dhaSanAntharEshu sandhruSyanthE chUrNithair uththamAngai: \|\| 11.27
+
+
+**Word-by-word meanings:** dhamshtrAkarAlAni – having curved teeth; bhayAnakAni – very terrifying; thE vakthrANi – in your mouths; thvaramANA Eva viSanthi – entering in (towards their destruction); kEchith – some of them; chUrNithai: uththamAngai: – with their heads severed; dhaSanAntharEshu vilagnA – hanging in the gaps between the teeth; sandhruSyanthE – are seen
+
+**Translation:** [all those (explained in previous SlOkam)] are entering in your mouths which are terrifying due to having curved teeth. Some of them are seen to be hanging in the gaps between the teeth with their heads severed.
+</details>

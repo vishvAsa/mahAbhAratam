@@ -276,3 +276,14 @@ As Karma-yoga has been declared to be easy of performance, and fructifying soon,
 
 (A Yogi does all the actions prescribed in the Vedhic Scriptures, as part of Karma-Yoga, only to please the Supreme Lord Sriman-Narayana. And these actions are done, with strict sense-control and without any attachment to the Karma-Phalam. That Yogi finds his Soul is very similar to all other Souls, be they in the bodies of gods, humans, animals or trees - the 4 ways a Soul will get a body to go through the Karma-Phalam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yOgayukthO viSudhdhAthmA vijithAthmA jithEndriya: \|  
+> sarvabhUthAthma bhUthAthmA kurvannapi na lipyathE \|\| 5.7
+
+
+**Word-by-word meanings:** yOga yuktha: – being a practitioner of karma yOga; viSudhdhAthmA – (as a result of that) having a pure heart; vijithAthmA – (as a result of that) having a controlled mind; jithEndhriya: – (as a result of that) having control over all senses; sarva bhUthAthma bhUthAthmA – being the AthmA who looks at all AthmAs (of celestial beings, human beings etc) as his own; kurvan api – while performing all activities; na lipyathE – is not bound by bewilderment such as confusing the body to be self etc.
+
+**Translation:** One who is a practitioner of karma yOga, who is (as a result of that) having a pure heart, who is (as a result of that) having a controlled mind, who is (as a result of that) having control over all senses, who looks at all AthmAs (of celestial beings, human beings etc) as his own, while performing all activities, is not bound by bewilderment such as confusing the body to be self etc.
+</details>

@@ -43,3 +43,13 @@ Inasmuch as this wondrous and sanctifying Dialogue between Keśava and Arjuna wa
 
 “O King DhRutharaashtra! I (Sanjaya) am remembering this wonderful and auspicious (sacred) dialogue between Bhagavaan Sri-Krishna (KeSava – the Lord of Brahma and Sankara) and Arjuna, again and again, and I (Sanjaya) am rejoicing again and again.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rAjan samsmruthya samsmruthya samvAdham imam adhbhutham \|  
+> kESavArjunayO: puNyam hrushyAmi cha muhurmuhu: \|\| 18.76
+
+**Word-by-word meanings:** rAjan – Oh king dhritharAshtra! kESavArjunayO: – between kESava and arjuna; imam puNyam adhbhutham samvAdham – this pure, amazing conversation; samsruthya samsruthya – thinking about it everytime; muhu: muhu: – again and again; hrushyAmi cha – I become greatly blissful.
+
+**Translation:** Oh king dhritharAshtra! Everytime I think about this pure, amazing conversation between kESava and arjuna, I become greatly blissful again and again.
+</details>

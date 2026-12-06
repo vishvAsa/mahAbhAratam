@@ -95,3 +95,13 @@ In My One Form, find the Ādityas, twelve; the Vasus, eight; the Rudras, eleven;
 
 (Many forms of the Supreme Lord Sri-Krishna, were not only seen before, by anyone, but also not even heard of before, even by the gods, and all those forms can be so marvelous, beyond human imagination, in multi-hued and multi-formed, can now be seen in the Divine-Body of the Supreme Lord Sri-Krishna, by Arjuna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> paSyAdhithyAn vasUn rudhrAn aSvinau maruthas thathA \|  
+> bahUnyadhrushtApUrvANi paSyAScharyANi bhAratha \|\| 11.6
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha clan! AdhithyAn – (12) Adhithyas (sons of adhithi); vasUn – (8) vasus; rudhrAn – (11) rudhras; aSvinau – (2) aSvini dhEvathAs; thathA marutha: – (49) maruthas; paSya – behold (them in my singular form); bahUni – the variety of entities (which are seen); adhrushta pUrvANi – never seen before (by any one anywhere); AScharyANi – amazing [view]; paSya – behold.
+
+**Translation:** Oh descendant of bharatha clan! Behold the (12) Adhithyas (sons of adhithi), (8) vasus, (11) rudhras, (2) aSvini dhEvathAs and (49) maruthas; behold the variety of entities (in my singular form) which have never been seen before (by any one anywhere); behold the amazing [view].
+</details>

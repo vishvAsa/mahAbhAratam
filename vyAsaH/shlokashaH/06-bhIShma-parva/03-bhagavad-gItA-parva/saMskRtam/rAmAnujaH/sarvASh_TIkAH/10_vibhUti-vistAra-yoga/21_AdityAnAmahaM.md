@@ -217,3 +217,14 @@ In all the following verses, the word “Aham - I” refers to Bhagavaan Sri-Kri
 
 (Aadhithya-s are Adhithi’s Children through the Prajaapathi Sage KaSyapa. The 12 Aadhithya-s are: Dhaatha, Mithra, Aaryamaa, Indhra, VaruNa, AmSa, Bhaga, Vivasvaan, Puusha, Savitha, Thavshta and VishNu. Some other PuraaNa-s have some variations in these 12 names. Maruth-s got the name from DON’T CRY – maa-rudh – Indhra was afraid that this child of Dhithi will kill him if born. He shouted at them not to cry, as he cut that unborn fetus of Dhithi in her womb, into 49 pieces – hence Maruth-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> AdhithyAnAm aham vishNur jyOthishAm ravir amSumAn \|  
+> marIchir maruthAm asmi nakshhathrANAm aham SaSI \|\| 10.21
+
+**Word-by-word meanings:** AdhithyAnam – among the 12 Adhithyas (sons of adhithi); vishNu – (the best) one who is named vishNu; aham – I am; jyOthishAm – among the luminous objects; amSumAn ravi: – sun which has rays; (aham – I am); maruthAm – among the maruthas (winds); marIchi: – marIchi (which is the best one); asmi – (I) have become; nakshathrANAm – among the stars; SaSI – moon; aham – I am.
+
+
+**Translation:** Among the 12 Adhithyas (sons of adhithi), I am (the best) one who is named vishNu; among the luminous objects I am the sun which has rays; among the maruthas (winds), I am marIchi (which is the best one); among the stars, I am the moon.
+</details>

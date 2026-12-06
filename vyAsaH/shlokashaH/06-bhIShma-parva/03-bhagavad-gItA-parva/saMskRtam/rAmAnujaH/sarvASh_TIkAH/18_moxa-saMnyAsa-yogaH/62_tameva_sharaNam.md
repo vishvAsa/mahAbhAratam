@@ -158,3 +158,13 @@ Seek Him as Refuge = Follow Him or His directions in every way; i. e., carry out
 
 (May we all be fortunate to totally surrender to that Para-Vaasudheva – Bhagavaan Sri-Krishna – Sriman-Narayana and attain that Sri-VaikunTam, which is glorified in many Vedhic texts from SRuthi-s, SmRuthi-s and Upanishath-s: KaTa-Upanishat in 1-3-9: “विज्ञान-सारथिर् यस् तु मनः-प्रग्रहवान् नरः । सो ऽध्वनः पारम् आप्नोति तद् विष्णोः परमं पदम् ॥” and Chandhogya Upanishat in 3-13-7 – “अथ यद् अतः परो दिवो ज्योतिर् दीप्यते विश्वतः पृष्ठेषु सर्वतः पृष्ठेष्व् अनुत्तमेषूत्तमेषु लोकेष्व् इदं वाव तद् यद् इदम् अस्मिन्न् अन्तः पुरुषे ज्योतिः ॥”. And Mahaa-NaaraayaNa-Upanishat in 8-14: “परेण नाकं निहितं गुहायां बिभ्राजते यद् यतयो विशन्ति ॥”, and Yajurveda-Samhitha in 31-16 - “ते ह॒ नाकं॑ महि॒मानः॑ सचन्ते । यत्र॒ पूर्वे॑ सा॒ध्यास् सन्ति॑ दे॒वाः ॥”).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> tham Eva SaraNam gachcha sarva bhAvEna bhAratha \|  
+> thath prasAdhAth parAm SAnthim sthAnam prApsyasi SASvatham \|\| 18.62
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha clan! tham Eva – supreme lord (me); sarva bhAvEna – in all manner; SaraNam gachcha – follow; thath prasAdhAth – by his mercy; parAm SAnthim – freedom from all bondage; SASvatham sthAnam cha – paramapadham which is the eternal abode of liberation; prApsyasi – will attain.
+
+**Translation:** Oh descendant of bharatha clan! Follow the supreme lord (me) in all manner; by his mercy, you will attain freedom from all bondage and paramapadham which is the eternal abode of liberation.
+</details>

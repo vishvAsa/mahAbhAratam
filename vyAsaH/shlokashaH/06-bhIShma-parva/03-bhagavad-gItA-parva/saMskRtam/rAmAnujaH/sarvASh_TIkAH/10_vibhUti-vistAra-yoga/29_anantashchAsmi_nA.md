@@ -72,3 +72,13 @@ Nāgas = Serpents or many-headed snakes. Yādāmsi = inhabitants of water; of th
 
 (Anantha - the Thousand-headed Aadhi-Sesha, one of the ever-liberated-Souls – Nithya-Suuri, Divine Couch of Lord Sriman-Narayana, who incarnated as LakshmaNa in Threthaa-Yuga, Bala-Raama in Dhwaapara-Yuga and as Aachaarya Bhagavath Sri Raamaanuja in Kali-Yuga. Yama - the god of death, the dhik-paalaka, in-charge of Southern direction, son of Sun-god and Usha and the Brother-in-law of Bhagavaan Sri-Krishna, because Lord Sri-Krishna married his sister Yamuna, also known as the sacred River Yamuna / KaaLindhi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ananthaS chAsmi nAgAnAm varuNO yAdhasAm aham \|  
+> pithruNAm aryamA chAsmi yama: samyamathAm aham \|\| 10.29
+
+**Word-by-word meanings:** nAgAnAm – among many-headed snakes; anantha cha asmi – I am anantha (AdhiSEshan); yAdhasAm – among aquatic residents; varuNa aham – I am varuNa; pithruNAm – among pithrus (ancestors); aryamA cha asmi – I am aryamA; samyamathAm – among the judges; yama aham – I am yama (deity of righteousness).
+
+**Translation:** I am anantha (AdhiSEshan) among many-headed snakes; I am varuNa among aquatic residents; I am aryamA among pithrus (ancestors); I am yama (deity of righteousness) among the judges.
+</details>

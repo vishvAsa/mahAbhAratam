@@ -191,3 +191,13 @@ That by the fiat of Bhagavān's (God's) unaided will alone, that all things live
 
 (The most powerful Air moves around everywhere in Ether – Aakaasa, without any support. Both Air, Ether and all Pancha-Bhuuthas, are subservient to Bhagavaan Sri-Krishna, for their very existence. The SRuthi-s declare so, in BRuhadhaaraNyaka-Upanishath 3-8-9 that the Sun and the Moon are staying apart by Order of the Supreme Lord, Akshara. Likewise in Thaiththiriiya-Upanishat 2-8-1, says that “Only out of fear of the Supreme Lord Sriman-Narayana, the Wind blows, the Sun rises, Agni, Indhra and Yama do their duty…. “एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठत ..“ & “भीषा ऽस्माद् वातः पवते । भीषोदेति सूर्यः । भीषा ऽस्माद् अग्निश् चेन्द्रश् च । मृत्युर् धावति पञ्चम इति ।“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathAkASasthithO nithyam vAyu: sarvathragO mahAn \|  
+> thathA sarvANi bhUthAni mathsthAnIthyupadhAraya \|\| 9.6
+
+**Word-by-word meanings:** sarvathraga: – pervading everywhere; mahAn – being mighty; nithya AkASasthitha: – always; suspended in ether (which does not support anything); vAyu: – air; yathA – having me alone as the resting place and the controller; thathA – in the same manner; sarvANi bhUthAni – all entities; mathsthAni ithi – have me as the resting place and the controller; upadhAraya – Know.
+
+**Translation:** Know that like the mighty air which is pervading everywhere and is always suspended in ether (which does not support anything) and is having me alone as the resting place and the controller, in the same manner, all entities have me as the resting place and the controller.
+</details>

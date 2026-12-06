@@ -133,3 +133,13 @@ The wise see that all ātmas (in whatever bodies they may chance to dwell) are e
 
 (The learned sages are those who know the real nature of the Supreme-Self, Bhagavaan Sri-Krishna. Based on the Karma-Phalam that the Soul has to go through, it will be associated with a body of a particular being and that body can be that of a god, or a human, or an animal or a plant / tree. The Soul is of the same nature in any body, and that nature of the Self is pure Knowledge - Jnaana. The differences in the bodies occupied by that Self, is due to PrakRuthi and again in the Liberated state also – after attaining Salvation, all Souls are the same in Sri-VaikunTam, as Muktha-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vidhyA vinaya sampannE brAhmaNE gavi hasthini \|  
+> Suni chaiva SvapAkE cha paNdithA: samadharSina: \|\| 5.18
+
+**Word-by-word meanings:** paNdithA: – the wise; vidhyA vinaya sampannE (brAhmaNE) – in a brAhmaNa who has knowledge and humility; brAhmaNE – in a brAhmaNA (who lacks them) gavi – in a cow (which is physically small); hasthini – in an elephant (which is physically huge); Suni – in a dog (which is killed and eaten); SvapAkE cha Eva – in a chaNdALa (one who kills and eats such dogs); sama dharSina: – (as the AthmAs in them are in the same form) see them equally.
+
+**Translation:** The wise see equally the AthmAs which are of the same form/nature in a brAhmaNa who has knowledge and humility and in a brAhmaNA (who lacks them), in a cow (which is physically small) and in an elephant (which is physically huge), in a dog (which is killed and eaten) and in a chaNdALa (who kills and eats such dogs).
+</details>

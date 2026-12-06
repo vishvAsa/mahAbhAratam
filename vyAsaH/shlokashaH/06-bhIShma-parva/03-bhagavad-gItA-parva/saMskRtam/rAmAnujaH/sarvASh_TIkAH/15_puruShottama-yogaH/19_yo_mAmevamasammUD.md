@@ -168,3 +168,14 @@ By knowing Me as such (viz: Purushottama), he may assure himself of My love (for
 
 (To realise that the Supreme Person is Bhagavaan Sri-Krishna, is the highest learning. He is the Supreme Purusha compared to the perishable or imperishable Purusha-s, Kshara and Akshara - the body and the Soul. He is Supreme compared to the BaDhdha-s, Muktha-s and Nithya-s – Bound-Souls, Liberated-Souls and Eternally-Liberated-Souls. The Worship of the Supreme Purusha Sriman-Narayana is the highest form of worship –“ aaraaDhanaam cha sarveshaam Vishno:-aaraDhanam param “).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yO mAm Evam asammUdO jAnAthi purushOththamam \|  
+> sa sarvavidh bhajathi mAm sarva bhAvEna bhAratha \|\| 15.19
+
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha clan! ya: – one; Evam – in this manner; purushOththamam – as the one who is greater than bound souls and liberated souls for many reasons; mAm – me; asammUda: – without any confusion; jAnAthi – knows; sa: sarvavith – he knows all the paths to reach me; mAm – me; sarva bhAvEna bhajathi – he remains the one who has served in all paths of devotion etc.
+
+**Translation:** Oh descendant of bharatha clan! One who knows me without any confusion in this manner as the one who is greater than bound souls and liberated souls for many reasons, knows all the paths to reach me. He remains the one who has served me in all paths of devotion etc.
+</details>

@@ -329,3 +329,13 @@ Where there is in his heart much love for Me, much love on My part there is for 
 
 (SwethaaSwathaara-Upanishat says in 3-8 - वेदाहम् एतं पुरुषं महान्तम् आदित्य-वर्णं तमसः परस्तात् । तम् एव विदित्वाति-मृत्युम् एति नान्यः पन्था विद्यते ऽयनाय ॥ This is a unique Promise given by Bhagavaan Sri-Krishna, in the name of Truth – Sathyam, that we will attain Him with Meditation - Dhyaana, Worship – Upaasana also called AaraaDhana, with absolute faith in our Supreme Lord Sriman-Narayana, with Mahaa-ViSvaasam and supremely abundant love. Similar statements are also there in Bhagavad-Gita 7-17: “… तेषां ज्ञानी नित्य-युक्त - एक-भक्तिर् विशिष्यते । प्रियो हि ज्ञानिनो ऽत्यर्थम् अहं स च मम प्रियः ॥ …).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> manmanA bhava madhbhakthO madhyAji mAm namaskuru \|  
+> mAm Evaishyasi sathyam thE prathijAnE priyO’si mE \|\| 18.65
+
+**Word-by-word meanings:** manmanA bhava – have your heart focussed on me constantly; madhbhaktha: bhava – (moreover) have deep love for me; madhyAjI bhava – (moreover) become my worshipper; mAm – me; namaskuru – offer obeisances (with all your three faculties viz mind, speech and body); mAm Evaishyasi – (by being like this) you will certainly reach me; sathyam thE prathijAnE – I promise that this is the truth; (because)mE priya: asi – you are dear to me.
+
+**Translation:** Have your heart focussed on me constantly; (moreover) have deep love for me; (that too) become my worshipper; (moreover) become my worshipper; offer obeisances to me (with all your three faculties viz mind, speech and body); (by being like this) you will certainly reach me; I promise that this is the truth; (because) you are dear to me.
+</details>

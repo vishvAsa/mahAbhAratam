@@ -88,3 +88,14 @@ Of waters (or water-collections) I am the Ocean.
 
 “O PaarTha! (Arjuna, PruTha’s son) Among all the family Priests (purohitha-s), I am BRuhaspathi (the Chief preceptor of all the gods). Among all the commanders of Army (Generals, in the Samsaara, functioning according to the laws of Karma-Phalam), I am Skandha (also known as Subra:maNya, Muruga, Shanmukha) and of reservoirs of water, I am the Ocean.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> purodhasAm cha mukhyam mAm vidhdhi pArtha bruhaspathim \|  
+> senAnInAm aham skandha: sarasAm asmi sAgara: \|\| 10.24
+
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! purOdhasAm – among the purOhithas (priests); mukhyam – most important; bruhaspathim cha – the bruhaspathi [indhra’s chief priest]; mAm vidhdhi – know me; sEnAnInAm – among the army-commanders; skandha: – (the best) skandha (subrahmaNya); aham – I am; sarasAm – among the ponds (water reservoirs); sAgara: – (the best) ocean; aham asmi – I am
+
+**Translation:** Oh pArtha! Know me as the most important bruhaspathi [indhra’s chief priest] among the purOhithas (priests); I am (the best) skandha (subrahmaNya) among army-commanders; I am (the best) ocean among the ponds (water reservoirs).
+</details>

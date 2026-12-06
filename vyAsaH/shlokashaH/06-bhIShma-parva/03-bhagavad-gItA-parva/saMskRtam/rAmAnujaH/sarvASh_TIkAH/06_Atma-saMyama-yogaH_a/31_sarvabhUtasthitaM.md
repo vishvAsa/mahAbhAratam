@@ -173,3 +173,14 @@ The still further advanced stage of meditation is now stated:—
 
 (A true Yogi is always immersed in realizing the Supreme Lord Sriman-Narayana, in himself and in all beings – be it a learned scholar, a cow, an elephant, or a dog or a dog-eater, as the Super-Soul within the Soul. A Yogi is not concerned about the body, but only the Soul in all bodies, which is an eternal servant of Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarvabhUthasthitham yO mAm bhajathyEkathvam Asthitha: \|  
+> sarvathA varthamAnO’pi sa yogI mayi varthathE \|\| 6.31
+
+**Word-by-word meanings:** sarva bhUtha sthitham mAm – Me who is present in all AthmAs (seeing the equality in the state of previously explained yOga); Ekathvam Asthitha: – observing the equality (of not having contraction of knowledge); ya: – whosoever; bhajathi – sees me; sa: yOgI – that yOgi; sarvathA varthamAna: api – in whatever state (even after completing the yOga practice); mayi varthathE – dwells in me (my equality with all AthmAs).
+
+
+**Translation:** Whosoever sees me who is present in all AthmAs and observes the equality (of not having contraction of knowledge) between all the AthmAs and me, that yOgi dwells in me in whatever state he is in.
+</details>

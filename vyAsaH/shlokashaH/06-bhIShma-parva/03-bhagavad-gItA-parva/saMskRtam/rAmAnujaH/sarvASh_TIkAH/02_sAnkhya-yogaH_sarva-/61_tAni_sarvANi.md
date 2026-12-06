@@ -160,3 +160,13 @@ But with his mind not entered into Me, whoso attempts to win the senses over, by
 
 (Thaththva-thraya deals with Chith, Achith and iiswara. iiswara is the Lord of both Chethana-s and Achethana PrakRuthi. Both Chethana-s and Achethana are eternally subservient – Sesha, to the iiswara, the Seshi – the Master. After liberation, the Chethana-s are called Muktha-s, and are still subservient to the Supreme Lord – Sriman-Narayana, iiswara, in Sri-VaikunTam also. After Liberation, all Muktha-s are similar to the Nithya-s, who are the eternally liberated Souls – Anatha, Garuda, Vishvaksena etc..,, who never took birth to go through Karma-phalam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thAni sarvANi samyamya yuktha AsItha mathpara: \|  
+> vaSE hi yasyEndhriyANi thasya pragyA prathishtithA \|\| 2.61
+
+**Word-by-word meanings:** thAni sarvANi – all those senses (which are difficult to overcome due to being attached to worldly pleasures); samyamya – pulling back from worldly pleasures; mathpara: – engage in me; yuktha: – being self satisfied; AsItha – let him live; yasya – for the one; indhriyANi – senses including mind; vaSE – in control (by my grace); thasya pragyA prathishtithA hi – isn’t his knowledge firm?
+
+**Translation:** Let him live pulling back all those senses (which are difficult to overcome due to being attached to worldly pleasures) from worldly pleasures and engaging in me, being self satisfied; for the one who has his senses including mind in control (by my grace), isn’t his knowledge firm?
+</details>

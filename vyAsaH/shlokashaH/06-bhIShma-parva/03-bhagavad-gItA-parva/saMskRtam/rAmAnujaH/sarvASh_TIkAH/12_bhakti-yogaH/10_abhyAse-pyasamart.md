@@ -128,3 +128,14 @@ Perform these acts in ardent affection. So performing, for My sake, thou shalt (
 
 (Service to Bhagavaan Sri-Krishna includes such activities like constructing His Temples, laying out flower and Thulasi gardens for Him, lighting lamps in His Temples, sweeping the Temple floors and decorating the Temple premises, Chanting His names, doing pradhakshina-s around His Shrines, Prostrating in front of His Temples, so that the dust from the feet of great Bhaagavatha-s and devotees of the Lord will stick to our head and thereby we will get rid of our karma-banDhana-s, etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> abhyAsE’pya samarthO’si math karma paramO bhava \|  
+> madhartham api karmANi kurvan sidhdhim avApsyasi \|\| 12.10
+
+
+**Word-by-word meanings:** abhyAsE api asamartha: asi – if you lack the ability to train your mind in me; math karma parama: bhava – engage with great devotion in my deeds; madhartham karmANi kurvan api – by engaging in my deeds in this manner; sidhdhim avApsyasi – you will reach me (soon through abhyAsa yOga (constant practice) by developing firm attachment in your heart towards me).
+
+**Translation:** If you lack the ability to train your mind in me, engage with great devotion in my deeds; by engaging in my deeds in this manner you will reach me (soon through abhyAsayOga (constant practice) by developing firm attachment in your heart towards me).
+</details>

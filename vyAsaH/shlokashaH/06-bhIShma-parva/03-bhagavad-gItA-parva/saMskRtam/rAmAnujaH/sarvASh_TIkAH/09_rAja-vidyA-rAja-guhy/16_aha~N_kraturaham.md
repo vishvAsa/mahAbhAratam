@@ -159,3 +159,13 @@ Sloka
 
 “I (Bhagavaan Sri-Krishna) am the Krathu (vedic rituals like Jyothishtoma, Aapthoryaama, etc..,), the 5 great Yajna-s - Sacrifices (pancha-mahaa-Yajna-s - Dheva, Rishi, Pithru, Bhuutha & Brahma Yajna-s), the offering to the Pithru-s, the herbs that are offered, the Manthra-s that are chanted, the ghee that is offered in Yajna, the sacred Fire into which all offerings are made and the oblation (the act of offering oblations / aahuthi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aham krathur aham yagya: svadhAham aham aushadham \|  
+> manthrO’ham aham evAjyam aham agnir aham hutham \|\| 9.16
+
+**Word-by-word meanings:** aham – I am; krathu – the yAgam (sacrifice such as jyOthistOmam etc); aham yagya – I am the pancha mahA yagyams (the five great sacrifices); aham svadhA – I am the svadhA (which gives strength to pithrus (ancestors)); aham aushadham – I am the havis (offering given in sacrifices); aham manthra – I am the manthra; aham Eva Ajyam – I am the offerings such as ghee etc; aham agni – I am the fire (such as AhavanIyam); aham hutham – I am the hOmam (the fire rituals in the sacrifice)
+
+**Translation:** I am the yAgam (sacrifice such as jyOthistOmam etc); I am the pancha mahA yagyams (the five great sacrifices); I am the svadhA (which gives strength to pithrus (ancestors)); I am the havis (offering given in sacrifices); I am the manthra; I am the offerings such as ghee etc; I am the fire (such as AhavanIyam); I am the hOmam (the fire rituals in the sacrifice).
+</details>

@@ -76,3 +76,14 @@ Bhagavaan Sri-Krishna said: “O mighty-armed Arjuna! Undoubtedly, it is very di
 
 (Constant reflection on the greatness and uniqueness of the Self and the Supreme-Self - Bhagavaan Sri-Krishna, will help to restrain the mind. To gain control over the mind, a Yogi has to contemplate on the auspicious attributes of the Self - Eternality, Aloofness from karma, Self-Luminosity, Bliss, Purity etc…, and also focus on the KalyaaNa-GuNa-s of the Supreme Lord Sri-Krishna – Jnaana, Bala, AiSvarya, Viirya, Sakthi, Theja, Sausiilya, Vaatsalya, Maardhava, Aarjava, Sauhaardha, Saamya, KaaruNya, MaaDhurya, Gaambhiirya, Audhaarya, Chaathurya, SThairya, Dhairya, Saurya, Paraakrama, Sathya-kaama, Sathya-Samkalpa, etc.., and then only controlling the mind is possible for a Yogi, after constant practice over a long period - abhyaasa)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> asamSayam mahAbAhO manO dhurnigraham chalam \|  
+> abhyAsEna thu kaunthEya vairAgyENa cha gruhyathE \|\| 6.35
+
+**Word-by-word meanings:** mahAbAhO – Oh mighty armed! kaunthEya – Oh son of kunthI! chalam mana – wavering mind; dhurnigraham – is difficult to control; asamSayam – there is no doubt; thu – still; abhyAsEna – by practicing (in AthmaguNams – focussing on AthmA); vairAgyENa – developing aversion (in worldly matters by showing their defects); gruhyathE – is controlled (to some extent).
+
+**Translation:** krishNa responds: Oh mighty armed! Oh son of kunthI! There is no doubt that it is difficult to control a wavering mind; still, by practicing (in AthmaguNams – focussing on AthmA) and developing aversion (in worldly matters by showing their defects), it is controlled (to some extent).
+</details>

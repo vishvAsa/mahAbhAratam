@@ -108,3 +108,14 @@ Whatever image prominently floats in one's thought at the hour of death, and he 
 
 (Those thoughts that we all constantly brood on, will create an indelible impression in our minds and those thoughts only will come to our mind at our last minute and we get that kind of body only in the next birth. Best example is King Bharatha, also known as jada-Bharatha, renounced everything and was spending his time in meditation in a forest. But, he became a deer in the next birth, as he was thinking of a deer in his last moments - Srimath-Bhagavatham 5th Canto – 8th Chapter. So, in the next life, we will become what we think of in our last moments in this life).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yam yam vA’pi smaran bhAvam thyajathyanthE kaLEbaram \|  
+> tham tham Evaithi kaunthEya sadhA thadhbhAvabhAvitha: \|\| 8.6
+
+**Word-by-word meanings:** kaunthEya – Oh arjuna! anthE – in the last moments; yam yam vApi bhAvam smaran kaLEbaram thyajathi – leaves the body, meditating upon whichever state; tham tham Eva Ethi – he attains that state (Because); sadhA thadhbhAvabhAvitha: – Did he not always focus on that?
+
+
+**Translation:** Oh arjuna! When one leaves the body, meditating upon whichever state in the last moments, he attains that state; (because) did he not always focus on that?
+</details>

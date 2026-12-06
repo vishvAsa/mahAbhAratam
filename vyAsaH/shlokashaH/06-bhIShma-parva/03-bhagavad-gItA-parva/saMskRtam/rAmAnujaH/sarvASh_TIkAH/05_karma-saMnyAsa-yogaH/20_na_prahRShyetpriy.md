@@ -157,3 +157,13 @@ The tenor of the verse is this:— From instruction received from truth-seers (i
 
 (Both pleasant and unpleasant events are temporary happenings in Nature, and they are due to the accumulated Karma-Phalam over the past Millions of lives in the past Trillions of years. When a higher state of enjoying the Brahman, the Supreme Lord Sriman-Narayana is attained, a learned person is not perturbed by the pleasant and / or unpleasant events that happen in Samsaara from time to time, as routine occurances).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na prahrushyEth priyam prApya nOdhvijEth prApya chApriyam \|  
+> sthirabudhdhir asammUdO brahmavith brahmaNi sthitha: \|\| 5.20
+
+**Word-by-word meanings:** sthira budhdhi: – focussed on the eternal AthmA; asammUda: – not deluded thinking the temporary body as AthmA; brahmavith – (through instructions from preceptors) knowing about the pure AthmA which is known as brahmam; brahmaNi sthitha: – fully focussed on such brahmam; priyam prApya – while attaining his dear (materialistic) objects; na prahrushyEth – does not rejoice; apriyam prApya cha – while attaining his unfavourable (materialistic) objects; na udhvijEth – does not fear.
+
+**Translation:** The one who is focussed on the eternal AthmA, who is not deluded thinking the temporary body as AthmA, (through instructions from preceptors) knowing about the pure AthmA which is known as brahmam will be fully focussed on such brahmam. Such person does not rejoice while attaining his dear (materialistic) objects and does not fear while attaining his unfavourable (materialistic) objects.
+</details>

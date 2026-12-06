@@ -164,3 +164,13 @@ The purport throughout, thus,—from:—'I am ātma, Guḍākeṣa! enthroned in
 
 (Bhagavaan Sri-Krishna, as the Super-Self – Antharyaami, is in all moving beings like gods - Sura, humans - Nara and animals - Thiryak and also in the non-moving beings like the plants and trees – SThaavara. A Soul accepts the body of a Sura, Nara, Thiryak or SThaavara, depending on the Karma-Phalam it has to go through with that body).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yachchApi sarvabhUthAnAm bIjam thadhaham arjuna \|  
+> na thadhasti vinA yath syAn mayA bhUtham charAcharam \|\| 10.39
+
+**Word-by-word meanings:** arjuna – Oh arjuna! sarvabhUthAnAm – in all things; yath bIjam – whatever that remains the upAdhAna kAraNam (material cause) [like the seed for a plant]; thath api cha aham – that is myself; charAcharam bhUtham – in all movable and immovable objects; mayA vinA – separated from me (who is the antharyAmi); yath syAth – if we try to locate an object like that; thath na asthi – there is no such object.
+
+**Translation:** Oh arjuna! In all things, whatever that remains the upAdhAna kAraNam (material cause) [like the seed for a plant], that is myself; if we try to locate an object which is separated from me (who is the antharyAmi) in all movable and immovable objects, there is no such object.
+</details>

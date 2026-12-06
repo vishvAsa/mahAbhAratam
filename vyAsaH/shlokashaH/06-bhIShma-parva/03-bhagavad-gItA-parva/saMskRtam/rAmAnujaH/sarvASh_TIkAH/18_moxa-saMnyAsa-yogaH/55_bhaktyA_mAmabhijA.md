@@ -127,3 +127,14 @@ Tataḥ='By it' means here thereby (not there)=by Bhakti, this constituting veri
 
 (Only such devotees who really know the Supreme Lord Sriman-Narayana, will attain Sri-VaikunTam, to enjoy Brahma-anubhavam with Bhagavaan, in any bhaava the devotee chooses – Vaatsalya, Sakhya, Dhaasya, MaaDhurya Bhaava-s. Reference to this are in Bhagavad-Gita itself, in 4-9: “जन्म कर्म च मे दिव्यम् एवं यो वेत्ति तत्त्वतः । त्यक्त्वा देहं पुनर्-जन्म - नैति माम् एति सो ऽर्जुन ॥”. 11-54 says: “भक्त्या त्व् अनन्यया शक्य – अहम् एवं-विधो ऽर्जुन ।”. Here, Svabhaava of the Lord refers to the Svaruupa-Niruupaka-Dharma-s - Sathyathvam, Jnaanathvam, Ananthathvam, Aanandhathvam, Amalathvam and ….,. Once the nature of Bhagvaan Sri-Krishna is established with the above qualities, then His other qualities refer to the Niruupitha-Svaruupa-ViSeshaNa-s - Jnaana, Bala, AiSvarya, Viirya, Sakthi, Theja and on and on …, . Para-Bhakthi is the direct means to attain Bhagvaan Sri-Krishna and Para-Jnaanam and Parama-Bhakthi are different stages of that Para-Bhakthi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bhakthyA mAm abhijAnAthi yAvAn yaS chAsmi thathvatha: \|  
+> thathO mAm thathvathO gyAthvA viSathE thadhanantharam \|\| 18.55
+
+**Word-by-word meanings:** ya: – me who is of such nature and attitude; yAvAn cha asmi – me who is of such qualities and wealth; mAm – such me; bhakthyA – through (previously explained) parabhakthi; thathvatha: – truly; abhijAnAthi – knows; mAm – me; thathvatha: gyAthvA – knowing truly; thadhanantharam – subsequently; thatha: – through that paramabhakthi; mAm – me; viSathE – attains me fully.
+
+
+**Translation:** He who truly knows through (previously explained) parabhakthi me, who is of such nature and attitude, such qualities and wealth, knowing me truly through that paramabhakthi, subsequently attains me fully.
+</details>

@@ -83,3 +83,14 @@ Whatsoever thing—how so ever minute the mobile or immobile is seen springing u
 
 (the Body and the Soul coming together means - the two – Kshethra and Kshethrajna are coming together as a compound of the two and never as separate entities. There is Soul in all non-moving objects like trees and plants also. The Soul is forced to accept a body proportionate to the Karma-Phalam it has to go through, as sura – gods, nara – humans, thiryak – animals, birds and snakes - whose vertebral column is horizontal, and sThaavara – non-moving beings - trees and plants. But the Souls in plants and trees are in a compacted stage with respect to their Jnaana. How the Soul accepts its next body as a god, human, animal or a plant or tree, based on their PuNya and Paapa Karma-s, is explained systematically in the BRuhadhaaraNyaka-Upanishat 4-4-5: “ … साधु-कारी साधुर् भवति, पाप-कारी पापो भवति, पुण्यः पुण्येन कर्मणा भवति पापः पापेन ।…).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yAvath sanjAyathE kinchith sathvam sthAvarajangamam \|  
+> kshEthraksheEragyasamyOgAth thadhvidhdhi bharatharshabha \|\| 13.26
+
+**Word-by-word meanings:** bharatha rshabha – Oh head of bharatha clan! kinchith sthAvara jangamam – as an immovable entity (such as plant) or a movable entity (such as an animal); yAvath sathvam sanjAyathE – how many ever entities are born; thath – for all such entities; kshEthra kshEthragya samyOgAth – (created) due to the combination of the two principes namely kshEthra (body) and kshEthragya (soul); vidhdhi – know.
+
+
+**Translation:** Oh head of bharatha clan! Know that how many ever entities are born as an immovable entity or a movable entity, all such entities are (created) due to the combination of the two principles namely kshEthra (body) and kshEthragya (soul).
+</details>

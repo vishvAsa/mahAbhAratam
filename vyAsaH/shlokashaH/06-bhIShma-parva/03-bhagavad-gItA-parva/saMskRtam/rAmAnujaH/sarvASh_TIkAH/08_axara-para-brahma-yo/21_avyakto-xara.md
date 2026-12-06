@@ -167,3 +167,13 @@ It is next shown that the goal of the jñāni (or God-seeker) is the most superb
 
 (Lord Sriman-Narayana is the controller of both the Non-Sentient PrakRuthi and also the Sentient – Chethana – Souls. When the Soul attains Sri-VaikunTam, it is called Muktha, liberated from all karma-banDhanas. The essential nature of a Muktha is Unlimited Jnaana, which is like the Supreme Light, as compared to the limited and shrunk knowledge – jnaana-samkocha of the bound-Soul, baDhdha-Jiiva in PrakRuthi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> avyakthO’kshara ithyukthas thamAhu: paramAm gathim \|  
+> yam prApya na nivarthanthE thadhdhAma paramam mama \|\| 8.21
+
+**Word-by-word meanings:** avyaktha: akshara: ithyuktha – [that mukthAthmA (liberated soul) is] known as “avyaktha”, “akshara”; tham – he; paramAm gathim – ultimate goal; Ahu: – kaivalyArthis (those who seek self-enjoyment)) say; yam – that state of liberation; prApya – after attaining; na nivarthanthE – where there is no return [to re-birth]; thath – that liberated state; mama paramam dhAma – my superior abode
+
+**Translation:** [That mukthAthmA (liberated soul) is] known as “avykatha”, “akshara”. He [his state] is said as the ultimate goal (by kaivalyArthis (those who seek self-enjoyment)). That liberated state is my superior abode after attaining which there is no return [to re-birth].
+</details>

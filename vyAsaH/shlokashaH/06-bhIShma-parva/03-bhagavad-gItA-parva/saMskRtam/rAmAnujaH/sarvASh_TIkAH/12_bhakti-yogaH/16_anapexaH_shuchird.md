@@ -205,3 +205,13 @@ Who gives up every other undertaking than that demanded by Śāstra; such a Bhak
 
 (Pure means, pure in thought, speech and all bodily actions – Thri-KaraNa-SuDhdhi. Nourishing the body should ONLY be with Prasaadham - sanctified food offered to the Supreme Lord Sriman-Narayana and His Incarnations. That Prasadham should be prepared in a pure condition, by pure devotees who surrendered to Bhagavaan Sri-Krishna, and only with such permitted materials that are given in the Scriptures, that are not jaathi-dhushta-s and with no guNa-dhosha-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anapEksha: Suchir dhaksha udhAsInO gathavyatha: \|  
+> sarvArambha parithyAgI yO madhbhaktha: sa mE priya: \|\| 12.16
+
+**Word-by-word meanings:** anapEksha: – not desiring anything other than AthmA; Suchi: – having AhAraSudhdhi (purity in food consumption); dhaksha: – being an expert (in performing the activities ordained in SAsthram); udhAsIna: – being indifferent (towards other matters); gathavyatha: – not being affected by sorrow (which arise out of engaging in activities ordained in SAsthram); sarvArambha parithyAgI – does not begin engaging in activities (which are not ordained in SAsthram); ya: – that; karma yOga nishta (practitioner of karma yOga); math bhaktha: – who is affectionate towards me; sa: – he; mE priya: – is dear to me
+
+**Translation:** That karma yOga nishta (practitioner of karma yOga) who is not desiring for anything other than AthmA, having AhAra Sudhdhi (purity in food consumption), an expert (in performing the activities ordained in SAsthram), indifferent (towards other matters), not being affected by sorrow (which arise out of engaging in activities ordained in SAsthram) the one who does not begin engaging in activities (which are not ordained in SAsthram) and is affectionate towards me, is dear to me.
+</details>

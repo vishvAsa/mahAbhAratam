@@ -78,3 +78,13 @@ For these reasons, Karma Yoga is better as a means for the vision of the Atman.
 
 (A Self-Realized person will soon move on to God-Realization, as Chandhogya-Upanishat 8-7-1 that “That Supreme Lord, who is the Self, who has NO evil at all, whose will is always True,.. “य आत्मापहत-पाप्मा विजरो विमृत्युर् विशोको विजिघत्सो ऽपिपासः सत्य-कामः सत्य-सङ्कल्पः सो ऽन्वेष्टव्यः स विजिज्ञासितव्यः स सर्वाꣳश् च लोकान् आप्नोति सर्वाꣳश् च कामान् यस् तम् आत्मानम् अनुविद्य विजानातीति ह प्रजापतिर् उवाच ॥)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> naiva thasya kruthEnArthO nAkruthEnEha kaSchana \|  
+> na chAsya sarva bhUthEshu kaSchidhartha vyapASraya: \|\| 3.18
+
+**Word-by-word meanings:** iha – In this stage of being realized of AthmA; thasya – for him; kruthEna – for the karmas which were performed; artha: na – there is no result; akruthEna – for the karmas which were not performed; kaSchana (anartha:) – not affected by ill-effects; asya – for him; sarva bhUthEshu – in all objects (which are transformation of prakruthi (material nature)); arthavyapASraya: – to depend on; kaSchith – anything; na cha (asthi) – not there.
+
+**Translation:** For him who is in this stage of being realized of AthmA, neither there is result for the karmas which were performed [by him] nor he is affected by ill-effects for the karmas which were not performed [by him]. There is nothing for him in all objects (which are transformation of prakruthi (material nature)) to depend on.
+</details>

@@ -147,3 +147,14 @@ Whereas, hitherto, thou wert held in high esteem as a hero and fit opponent by s
 
 (If you do not fight now, it is not just the ordinary people who will talk bad about you, but all the Mahaa-Rathi-s will consider you, as a very very insignificant person, not worthy of any respect, honour or adoration, since you could not give a fight).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bhayAdh raNAdh uparatham mamsyanthE thvAm mahArathA: \|  
+> yEshAm cha thvam bahumathO bhUthvA yAsyasi lAghavam \|\| 2.35
+
+**Word-by-word meanings:** mahArathA: – valiant enemies; thvAm – you; bhayAth – due to fear; raNAth uparatham – ran away from the battle field; mamsyanthE- will think; yEshAm – for those great warriors; thvam – you; bahumatha: bhUthvA – being respectable; (thEshAm – for them); lAghavam yAsyasi – will be seen as worthless by them
+
+
+**Translation:** The valiant enemies will think that you ran away from the battle field due to fear; you were respected by those great warriors before, but now you will be seen as worthless by them.
+</details>

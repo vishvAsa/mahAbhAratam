@@ -139,3 +139,13 @@ Jñāna-chakshushaḥ = The wisdom-eyed: are those who are enlightened as to how
 
 (The deluded are those who are under the misconception that the body is the Self. The wise are those who are endowed with the Eye-of-Knowledge, who can differentiate between the body and the Soul and the Supreme Lord Sriman-Narayana. The Supreme Lord – Bhagavaan Sri-Krishna is within every Soul, as Antharyaami, in every being – be they a god, or a human or an animal or a tree - pipiilika-aadhi-Brahma-paryantham – from an insignificant worm, all the way upto the Creator – the four-faced Brahma, as given in Bhagavad-Gita 18-61).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> uthkrAmantham sthitham vApi bhunjAnam vA guNAnvitham \|  
+> vimUdA nAnupaSyanthi paSyanthi gyAnachakshusha: \|\| 15.10
+
+**Word-by-word meanings:** guNAnvitham – (as explained previously) being together with the body which is filled with three qualities; uthkrAmantham – leaving one body; sthitham vA’pi – (or) being seated in another body; bhunjAnam vA – (or) the AthmA who is enjoying matters related to the three qualities; vimUdA: – those who are bewildered (that the body and the soul are same); na anupaSyanthi – do not see (the AthmA who is different from the body); gyAna chakshu: – those who have the eyes of wisdom (which identify the AthmA as being different from the body); paSyanthi – see the distinction (in all the aforementioned states, that the AthmA is different from the body).
+
+**Translation:** Those who are bewildered (that the body and the soul are same), do not see (the AthmA who is different from the body) while the AthmA is a) being together with the body which is filled with three qualities, b) leaving one body, c) being seated in another body, d) is enjoying matters related to the three qualities; those who have the eyes of wisdom (which identify the AthmA as being different from the body) see the distinction (in all the aforementioned states, that the AthmA is different from the body).
+</details>

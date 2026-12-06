@@ -87,3 +87,13 @@ The sense organs and mind which are inert have so much power that they can drag 
 
 (our own mind, that is not attached to the sense-objects, is our best friend and the same mind craving for sense-gratification is our worst enemy. Attachments bind the Soul to the body, and leads to transmigration - repeated and endless cycles of Births-&-Deaths. Samsaara is like an Ocean and the individual Self is sure to sink in that Ocean, if the mind is addicted to sense-gratification through attachment to sense-objects. Our own mind will be our Best Friend and Our own mind can be our Worst Enemy. The 5 senses - Skin, Eyes, Ears, Tongue and the Nose are the 5 unreined horses that ruin us by forcing us to have sense-gratification. The Mind has the reins that can control the senses and our Intelligence can guide the mind in the right direction, if we want to make progress in spiritual life, leading to Salvation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> udhdharEth AthmanAthmAnam nAthmAnam avasAdhayEth \|  
+> Athmaiva hyAthmano bandhur Athmaiva ripur Athmana: \|\| 6.5
+
+**Word-by-word meanings:** AthmanA – with the mind (which is detached from worldly pleasures); AthmAnam – oneself; udhdharEtha – elevate; [AthmanA – mind with attachments to worldly pleasures]; AthmAnam – oneself; na avasAdhayEth – cannot push oneself down; AthmA Eva – mind (which is detached from worldly pleasures) only; Athmana: – for oneself; bandhu: – relative/friend; AthmA Eva – mind (which is attached to worldly pleasures) only; Athmana: – oneself; ripu – enemy.
+
+**Translation:** Let one elevate oneself with the mind (which is detached from worldly pleasures); let one not push oneself down with the mind which is attached to worldly pleasures; mind alone is one’s relative/friend (when detached from worldly pleasures) and enemy (when attached to worldly pleasures) as well.
+</details>

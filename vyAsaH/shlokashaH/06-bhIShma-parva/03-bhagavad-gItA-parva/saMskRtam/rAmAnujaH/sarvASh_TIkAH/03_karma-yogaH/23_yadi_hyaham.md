@@ -189,3 +189,13 @@ And in place of winning the self, they would go to Naraka because of their failu
 
 (If Bhagavaan Sri-Krishna did not follow Karma-Yoga, then all the human beings will not practice proper Karma-Yoga and will only give an excuse that Vaasudheva – Vasudheva’ son Sri-Krishna, did not follow the Karma-Yoga, so why should we? That is why, everyday Bhagavaan Sri-Krishna did all the Nithya, Naimiththika Karma-s, as ordained by the Vedha-s, including SanDhya-Vandhanam and Bhagavath-aaraaDhana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhi hyaham na varthEyam jAthu karmaNyathandhritha: \|  
+> mama varthmAnuvarthanthE manushyA: pArtha sarvaSa: \|\| 3.23
+
+**Word-by-word meanings:** pArtha – Oh arjuna! aham hi – I, sarvESvara; karmaNi – in the karma (pertaining to the family I am born in); jAthu – ever; athandhritha: – without laziness; yadhi na varthEyam – if I am not firmly situated; manushyA: – common men; sarvaSa: – in all manner; mama vartham – my ways; anuvarthanthE – will follow
+
+**Translation:** Oh arjuna! If I, sarvESvara, am not firmly situated in the karma (actions pertaining to the family I am born in) and not ever engaged in them without laziness, common men will follow my ways in all manner.
+</details>

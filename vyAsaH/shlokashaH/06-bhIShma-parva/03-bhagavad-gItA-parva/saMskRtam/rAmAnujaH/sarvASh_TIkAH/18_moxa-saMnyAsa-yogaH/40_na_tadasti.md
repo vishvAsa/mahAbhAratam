@@ -87,3 +87,13 @@ Thus, Tyāga—Renunciation—referred to in the Śruti: 'By Tyāga they obtain 
 
 “There is absolutely no living entity, either on earth or among the gods in heaven (right from the Creator – the four-faced-Brahma to a small blade of grass), that is liberated (free) from these 3 GuNa-s – Saththva, Rajas and Thamas, that are born of PrakRuthi. (Only by Phala-Thyaagam, Mamatha-Thyaagam and KarthRuthva-Thyaagam - renouncing the results of all actions, possessiveness of doing all the actions and also by relinquishing the Agency, we can attain Liberation from the repeated cycles of Births-&-Deaths. This is the meaning of Thyaaga as mentioned in Maha-NaaraayaNa-Upanishath – 8-14:“न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वम् आनशुः ।
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na thadhasthi pruthivyAm vA dhivi dhEvEshu vA puna: \|  
+> sathvam prakruthijair muktham yadhEbhi: syAth thribhir guNai: \|\| 18.40
+
+**Word-by-word meanings:** pruthivyAm vA – among humans in this earth; dhivi dhEvEshu vA puna: – among celestials in the heaven; Ebhi: thribhi: prakruthijai: guNai: muktham – freed from these three qualities which are materialistic; yath sathvam syAth – any creature; thath na asthi – such creature is not present.
+
+**Translation:** Among humans on this earth and celestial in the heaven, there exists no such creature which is freed from these three qualities which are materialistic.
+</details>

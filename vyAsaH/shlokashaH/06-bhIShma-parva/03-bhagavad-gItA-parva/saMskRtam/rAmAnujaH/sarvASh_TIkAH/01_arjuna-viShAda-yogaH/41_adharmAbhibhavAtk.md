@@ -20,3 +20,14 @@ When unrighteousness holds sway, Kṛishṇa!footnote{See note 2, p-18.} the fam
 
 “O Krishna! (VaarshNeya born in the VRushNi-VamSa) With lawlessness prevailing, women in the family may become degraded, and with women becoming degraded, inter-mixing of classes will happen (VarNa-aaSrama Dharma may be wiped out, resulting in unwanted progeny).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> adharmAbhibhavAth krishNa pradhushyanthi kulasthriya: \|  
+> sthrIshu dhushtAsu vArshNEya jAyathEvarNasankara: \|\| 1.41
+
+**Word-by-word meanings:** vArshNEya krishNa! – Oh krishNa who is born in vrshNi clan! adharmAbhibhavAth – as unrighteousness covers (the clan); kulasthriya: – family-women; pradhushyanthi – become spoiled; sthrIshu dhushtAsu (sathIshu) – when the family-women become corrupt; varNa sankara: – intermingling of varNas; jAyathE – occurs.
+
+
+**Translation:** Oh krishNa who is born in vrshNi clan! As unrighteousness covers (the clan) family-women become spoiled. When the family-women become corrupt, intermingling of varNas occurs.
+</details>

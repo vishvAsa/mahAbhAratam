@@ -83,3 +83,13 @@ The superiority, above all others, of that yogī, who has chosen the Highest of 
 
 “Because the Yogi is striving sincerely to attain perfection, he / she will be purged of all sins, and will become a perfect Yogi after going through many births and will reach the Supreme state (will attain Salvation – Sri-VaikunTa-praapthi, with no more rebirths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> prayathnAdhyathamAnasthu yOgI samSudhdha kilbisha: \|  
+> anEka janma samsidhdhas thathO yAthi parAm gathim \|\| 6.45
+
+**Word-by-word meanings:** thatha: – Thus; samSudhdha kilbisha: – being free from sins; anEka janma samsidhdha: – being qualified to complete the yOga nicely, by the virtues from many previous births; prayathnAth – by great efforts (in controlling the senses etc); yathanAna: thu – one who works (on yOga practice); yOgI – practitioner of yOga (even having slipped in previous birth); parAm gathim yAthi – (in a subsequent birth) attains the great destination (of self-realisation).
+
+**Translation:** Thus, being free from sins, being qualified to complete the yOga nicely, by the virtues from many previous births, the yOga practitioner who works by putting great efforts, (even having slipped in previous birth, in a subsequent birth) attains the great destination (of self-realisation).
+</details>

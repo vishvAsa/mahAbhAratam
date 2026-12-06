@@ -100,3 +100,13 @@ The bounds or bonds are those of hopes, by which they are fettered. They are who
 
 (we suffer in hell for the sins we commit - Kumbhii-paaka-narakam etc..,)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ASApASa Sathair badhdhA: kAma krOdha parAyaNA: \|  
+> Ihanthe kAma bhogArtham anyAyEnArtha sanjayAn \|\| 16.12
+
+**Word-by-word meanings:** (The demoniac people) ASA pASa Sathai: badhdhA: – being bound by hundreds of ropes known as desires; kAma krOdha parAyaNA: – being well engaged in lust and anger; kAma bhOgArtham – to gratify their lust; anyAyEna – through wrong means; artha sanjayAn – collection of wealth; IhanthE – yearn for.
+
+**Translation:** Being bound by hundreds of ropes known as desires and being well engaged in lust and anger, the demoniac people yearn for collection of wealth through wrong means, to gratify their lust.
+</details>

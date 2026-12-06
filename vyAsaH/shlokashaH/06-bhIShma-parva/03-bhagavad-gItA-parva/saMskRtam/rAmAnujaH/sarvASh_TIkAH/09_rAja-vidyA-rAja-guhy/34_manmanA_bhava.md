@@ -495,3 +495,13 @@ Thus ends the Ninth Chapter named Raaja-vidhya Raaja-guhya Yoga, in the Upanisha
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> manmanA bhava madhbhaktha: madhyAjI mAm namaskuru \|  
+> mAm Evaishyasi yukthvaivam AthmAnam mathparAyaNa: \|\| 9.34
+
+**Word-by-word meanings:** manmanA bhava – have your mind fixed on me continuously; madhbhaktha bhava – (that too) have great love towards me; madhyAjI bhava – (that too) worship me; mAm – me; namaskuru – bow unto; math parAyaNa – have me as your ultimate resting place; Evam – in this manner; AthmAnam yukthvA – by training the mind/heart; mAm Eva Eshyasi – you will certainly attain me.
+
+**Translation:** Have your mind fixed on me. (that too) Have great love towards me. (that too) Worship me. Bow unto me. Have me as your ultimate resting place. By training the mind/heart in this manner, you will certainly attain me.
+</details>

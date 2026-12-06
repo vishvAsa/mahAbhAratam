@@ -142,3 +142,34 @@ How (Author and yet No-author)? It is explained:—
 
 (All Souls, beginning with the four-faced creator Brahma, to a small blade of grass, are classified as belonging to these four divisions based on their GuNa-s – Saththva, Rajas and Thamo GuNa-s. All the Universes are in-fact created, maintained and annihilated by the Supreme Lord Sriman-Narayana, who is Avyaya – the only imperishable Lord).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> chAthurvarNyam mayA srushtam guNakarmavibhAgaSa: \|  
+> thasya karthAram api mAm vidhdhyakarthAram avyayam \|\| 4.13
+
+**Word-by-word meanings:** chAthur varNyam – all worlds which are presided by the four varNas (classes namely brAhmaNa, kshathriya, vaiSya and SUdhra); mayA – by me who is the sarvESvara; guNa karma vibhAgaSa: – based on theclassification on guNa (qualities) such as sathva, rajas and thamas and, based on the classification of karma (activities) such as Sama (control of mind) and dhama (control of senses); srushtam – created; thasya – for this amazing creation etc; karthAram api – though I am the creator; akarthAram – not being the creator for the variegated nature of creation (highs and lows) etc(due to that); avyayam – to be faultless; mAm – me; vidhdhi – know
+
+**Translation:** All worlds which are presided by the four varNas were created by me who is the sarvESvara, based on the classification of guNa (qualities) such as sathva, rajas and thamas and based on the classification of karma (activities) such as Sama (control of mind) and dhama (control of senses). Though I am the creator for this amazing creation etc., know me as not the creator for variegated nature (highs and lows) of creation etc and due to that, to be faultless.
+
+**Additional notes:**
+
+A few points to add clarity:
+
+- The context of this SlOka is not to explain the varNa division but is to establish that bhagavAn is unaffected by the variegated creation.
+- Also, bhagavAn is explaining that the varNas are created based on guNa (qualities) and karma (activities). He is not saying that one can change their varNa based on their guNa and karma. As one takes birth in a family belonging to a particular varNa based on their previous karma [and not based on random choice], one needs to pursue the varNa of the family he was born in and execute the actions as per his varNa. This is explained clearly in gIthA itself from 1.39 to 1.44 and in 18.45 and 18.46 too.
+- As the varNa is specific to body only and not for the soul, our preceptors never attempted to change varNa. Instead they developed real devotion towards bhagavAn and focussed on eternal service to him.
+
+> na mAm karmANi limpanthi na mE karmapalE spruhA \| 4.13
+
+**Word-by-word meanings:** karmANi – activities such as creation etc; mAm – me (who is sarvESvara); na limpanthi – do not bind; mE – for me (who is avAptha samastha kAma (free of any unfulfilled desire)); karma palE – the fruits of the activities such as creation etc; na spruhA – no desire;
+
+**Translation:** Activities such as creation etc do not bind me (who is sarvESvara). There is no desire in me for the fruits of the activities such as creation etc;
+
+**Additional notes:**
+
+- brahma sUthram 2.1.24 “vaishamya nairgruNyE na sApEkshathvAth” – bhagavAn cannot be said to have favouritism and cruelty due to being engaged in creation since he provides bodies to AthmAs based on their own karma. As creation is variegated in nature, there will be different types of entities (celestial beings, humans, animals, plants, rich, poor, healthy, unhealthy and so on). jIvAthmA attains a body solely based on its own previous karma and bhagavAn cannot be blamed for jIvAthmA’s sufferings. This is what is explained by krishNa here in saying that the creation etc does not bind him.
+- As bhagavAn is said to be avAptha samastha kAma (one who has no unfulfilled desires), he does not desire specifically for any result as well. The actions performed by jIvAthmA will have consequences for its own self and bhagavAn will be unaffected by the same.
+
+So, the activities such as creation etc in the material realm, are performed by bhagavAn as leelA (sport/pastime). The leelA itself is the goal, and there is no separate goal/benefit which is derived from the leelA by bhagavAn.
+</details>

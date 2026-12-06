@@ -503,3 +503,13 @@ Thus ends the Sixth Chapter, named Aathma-Samyama (Dhyaana) Yoga, in the Upanish
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yOginAmapi sarvEshAm madhgathEnAntharAthmanA \|  
+> SradhdhAvAn bhajathE yO mAm sa mE yukthathamO matha: \|\| 6.47
+
+**Word-by-word meanings:** yOginAm – greater than the previously mentioned yOgis; api sarvEshAm – and all others such as thapasvis (those who are engaged in penance); madhgathEna antharAthmanA – with heart engaged in me; SradhdhAvAn – having desire (to reach me); ya: mAm bhajathE – one who meditates upon me; sa: – he; yukthathama: – greatest; mE matha: – considered by me
+
+**Translation:** One who has his heart engaged in me, has the desire to reach me and meditates upon me is considered as the greatest by me as he is greater than the previously mentioned yOgis and all others such as thapasvis (those who are engaged in penance).
+</details>

@@ -79,3 +79,14 @@ Pāṇḍava = Arjuna, saw all this with the Divine Eye vouchsafed to him by the
 
 (The Whole Universe with all the multitude of divisions, consists of the Achethana PrakRuthi – the Material Nature, and all the Chethanas - all the individual Souls comprising the 330 Millions of gods headed by Brahma, Rudhra, Indhra etc.., and all the Billions of human beings and all the Trillions of animals including all reptiles and all birds and all the Gillions of plants and trees, within all the 14 worlds in this Brahmaanda – Bhuu-Loka, Bhuvar-Loka, Suvar-Loka, Mahar-Loka, Thapo-Loka, Jana-Loka, and Brahma-Loka as the UurDhva-Lokas and Athala, Vithala, Suthala, Thalaathala, Rasaathala, Mahaathala and PaathaaLa-Lokas as the ADho-Loka-s, and many such Millions of Brahmaanda-s, and much more. That is the Visva-Ruupam of the Supreme Lord Sriman-Narayana, who incarnated as Bhagavaan Sri-Krishna in Dhvaapara-Yuga, about 5000 years ago).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thathraikastham jagath kruthsnam pravibhaktham anEkadhA \|  
+> apaSyadh dhEvadhEvasya SarIrE pANdavas thadhA \|\| 11.13
+
+**Word-by-word meanings:** thathra dhEva dhEvasya SarIrE – In the divine form of such lord of lords; anEkadhA pravibhaktham – divided out in many ways; kruthsnam jagath – all the worlds; Ekastham – in a single spot; pANdava – arjuna; thadhA – then; apaSyath – saw.
+
+
+**Translation:** Then arjuna saw in a single spot of the divine form of such lord of lords, all the worlds are divided out in many ways.
+</details>

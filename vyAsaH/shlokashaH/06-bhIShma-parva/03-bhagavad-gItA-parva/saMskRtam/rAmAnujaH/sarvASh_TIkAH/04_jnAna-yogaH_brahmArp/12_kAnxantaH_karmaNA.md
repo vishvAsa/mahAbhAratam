@@ -206,3 +206,14 @@ He is rare, who dreading saṁsāra[^gov_4_12_2] in his heart, aspires for moksh
 
 most often, people do not do exclusive worship of Bhagavaan Sri-Krishna, abandoning all attachment to Karma-Phalam. That is why almost all the people are caught in this vicious cycle of repeated Births-&-Deaths and fail to attain Salvation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kAnkshantha: karmaNAm sidhdhim yajantha iha dhEvathA: \|  
+> kshipram hi mAnushE lOkE sidhdhir bhavathi karmajA \|\| 4.12
+
+**Word-by-word meanings:** iha – (All) in this world; karmaNAm – for karmas (actions): sidhdhim – result; kAnkshantha: – being desirous; dhEvathA: – dhEvathAs (celestial beings) starting with indhra et al; yajanthE – worship (through their karmas). (There are not many who worship me without desire for mundane results.); hi – this is because; mAnushE lOkE – in this mortal realm (filled with humans); karmajA – caused by karma; sidhdhi: – results (such as children, cows, food etc); kshipram – quickly; bhavathi – attained.
+
+
+**Translation:** As results caused by karma are attained in this mortal realm quickly, all the people in this world being desirous for the results of their karma worship dhEvathAs (celestial beings) starting with indhra et al through their karma. There are not many who worship me without desire for mundane results.
+</details>

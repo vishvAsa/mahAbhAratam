@@ -80,3 +80,17 @@ As happening without effort, and as when it happens,[^gov_2_32_1] constituting t
 
 “O PaarTha! (PruTha’s son, Arjuna) A Kshathriya should feel happy if a war like this presents on its own accord, as this kind of a justifiable war opens the doors to heaven (viira-swargam, for all those who die in a scripturally justified battle).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhruchchayA chOpapannam svargadhvAram apAvrutham \|  
+> sukhina: kshathriyA: pArtha labhanthE yudhdham IdhruSam \|\| 2.32
+
+**Word-by-word meanings:** hE pArtha – Oh son of prthA (kunthI)! yadhruchchayA – incidental; upapannam – come about; apAvrutham svarga dhvAram – being the means for liberation after having the hurdles removed; IdhruSam yudhdham – such battle; sukhina: kshathriyA: – fortunate kings; labhanthE – attain
+
+**Translation:** Oh son of prthA (kunthI)! When incidental battles come about, such battles will lead fortunate kings towards attaining the means for liberation after having the hurdles removed.
+
+**Additional Notes:**
+
+Here liberation does not mean immediate mOksham. But it is explained as a right step in the direction of the ultimate realisation of one’s true nature as all righteous activities are explained to be pleasing to vishNu and guides the individual towards such liberation.
+</details>

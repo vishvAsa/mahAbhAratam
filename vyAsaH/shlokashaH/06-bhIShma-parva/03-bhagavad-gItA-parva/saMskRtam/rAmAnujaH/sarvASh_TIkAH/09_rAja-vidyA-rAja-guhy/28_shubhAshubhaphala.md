@@ -117,3 +117,14 @@ Listen now as to My paramount nature, transcending all that is worldly:—
 
 “One has to equip the mind with a strict practice of the Yoga of renunciation. Then, one can become free from the bondage of Karma (puNya-karma-s and paapa-karma-s), which manifests as auspicious and inauspicious results. Liberated from the bondage of Karma, one will be able to reach Me (Bhagavaan Sri-Krishna in Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SubhASubhapalair Evam mOkshyasE karmabandhanai: \|  
+> sanyAsayOgayukthAthmA vimukthO mAm upaishyasi \|\| 9.28
+
+**Word-by-word meanings:** Evam – In this manner; sanyAsa yOga yukthAthmA – by engaging in karma with a heart that is having sanyAsa yOga (of dedicating all actions unto me as explained previously); Subha aSubha palai: – which give good and bad results; karma bandhanai – (endless) bondage of puNya and pApa karma; mOkshyasE – be freed; vimuktha – after being freed; mAm upaishyasi – you will reach me.
+
+
+**Translation:** In this manner, by engaging in karma with a heart that is having sanyAsa yOga (of dedicating all actions unto me as explained previously), you will be freed from (endless) bondage of puNya and pApa karma which give good and bad results; after being freed [from them], you will reach me.
+</details>

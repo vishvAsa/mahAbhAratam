@@ -150,3 +150,14 @@ A man of this description striving for ātmā-knowledge, surely misses his mark 
 
 (Minds are more attached to the Sense-Objects due to Vaasana-s from the past Millions of births and people are not focused on the Soul or on Bhagavaan Sri-Krishna. Most people are struggling hard to become perfect in Jnaana-Yoga and as such they are becoming pretenders or hypocrites, who cannot practice what they preach. Some Mahaathma-s become Aachaarya-s, because they practice what they preach to others).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> karmEndhriyANi samyamya ya AsthE manasA smaran \|  
+> indhriyArthAn vimUdAthmA mithyAchAra: sa uchyathE \|\| 3.6
+
+
+**Word-by-word meanings:** ya: – one who is focussed on gyAna; karmEndhriyANi – sense organs such as mouth, speech, hands, feet etc; samyamya – controlling them well (so that they are not engaged in sensual pleasures); vimUdAthmA – but having the heart/mind which lacks knowledge about self; manasA – in (that) mind; indhriyArthAn – sensual pleasures which are the food for sense organs; smaran AsthE – thinking about them; sa: – he; mithyAchAra: – having defective discipline; uchyathE – said to be.
+
+**Translation:** One who is focussed on gyAna [yOga], controlling his sense organs such as mouth, speech, hands, feet etc well (so that they are not engaged in sensual pleasures), but having the heart/mind which lacks knowledge about self and thinking about sensual pleasures which are the food for sense organs in his mind, is said to be having defective discipline.
+</details>

@@ -84,3 +84,13 @@ And activity arises from 'Brahman', the body born of Prakrti.
 
 (Manu Dharma-Saasthra declares in 6-76 that: the aahuthi-s we offer in Agni will reach the Sun-god and the rains are coming from Sun-god. Therefore, we should all do our Nithya and Naimiththika Karma-s, by practicing the Karma-Yoga meticulously).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> annAdh bhavanthi bhUthAni parjanyAdh annasambhava: \|  
+> yagyAdh bhavathi parjanyO yagya: karmasamudbhava: \|\| 3.14
+
+**Word-by-word meanings:** annAdh – from food; bhUthAni – all beings such as dhEva (celestial), manushya (humans) et al; bhavanthi – created; parjanyAth – from rain; anna sambhava: (bhavathi) – creation of food occurs; yagyAth – from sacrifice; parjanya – rain; bhavathi – occurs; yagya: – sacrifice; karmasamudhbhava: (bhavathi) – is born from karma (righteous actions).
+
+**Translation:** All beings such as dhEva (celestial), manushya (humans) et al are created from food; creation of food occurs from rain; rain occurs as a result of sacrifices; sacrifice is born from karma (righteous actions).
+</details>

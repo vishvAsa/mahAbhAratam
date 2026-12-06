@@ -141,3 +141,13 @@ O Incomparable Glory! Of all this world of moving and stable things, Thou art Fa
 
 (You alone are Your Equal and No One Else can ever be Your Equal, based on the Sruthi vaakya-s – “ekohavai NaaraayaNa aasiith, na Brahma na iiSaana: ….” .The three worlds referred to, are known as Kruthakam – created, the Bhuu-Loka, Bhuvar-Loka and Suvar-Loka also called Swarga-Loka. They will get destroyed at the end of the day of Brahma - the 12 hours of the day-time of Brahma, equal to 4,320,000,000 years on Earth and these three worlds are created again – Kruthakam - created, at the beginning of the next day of Brahma - after another 12 hours of night time of Brahma, equal to our 4,320,000,000 years on Earth. Whereas, the other three worlds, known as Akruthakam – not-created - the Jana-Loka, the Thapo-Loka, and the Sathya-Loka (Brahma-Loka) do NOT get destroyed, akruthakam - not-created, at the daily Pralayam (at the end of the daytime) of Brahma, and the inhabitants of these three Lokaas continue to be as before. The Mahar-Loka, called Kruthaka-Akruthakam, situated in between these two sets of worlds, also continues to exist during the daily-Pralaya at the end of the day of Brahma, BUT there will be no occupants during that time of Daily PralaYa. They will move upwards, to the next Loka-s during that daily PraLayam of four-faced Brahma).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> pithA’si lOkasya charAcharasya thvam asya pUjyaS cha gurur garIyAn \|  
+> na thvathsamO’sthyabhyadhika: kuthO’nyO lokathrayE’pyaprathimaprabhAva \|\| 11.43
+
+**Word-by-word meanings:** aprathima prabhAva – Oh one with incomparable greatness! thvam – you; asya charAcharasya lOkasya – for this world which has movable and immovable entities; pithA asi – are the father (thus) (asya – for this world); pUjya: cha – you are venerable; garIyAn guru: cha – you are the revered teacher (who is more revered than one’s father); lOkathrayE api – in the three worlds; thvath sama: anya: na asthi – there is none equal to you (in your qualities such as mercy etc); abhyadhika: kutha: – how can there be a person who is greater than you?
+
+**Translation:** Oh one with incomparable greatness! You are the father for this world which has movable and immovable entities; (thus) you are venerable and you are the revered teacher (who is more revered than one’s father); there is none equal to you (in your qualities such as mercy etc) in the three worlds; how can there be a person who is greater than you?
+</details>

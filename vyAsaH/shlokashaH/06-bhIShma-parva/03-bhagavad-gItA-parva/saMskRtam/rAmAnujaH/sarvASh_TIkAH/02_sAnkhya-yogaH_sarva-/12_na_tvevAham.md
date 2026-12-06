@@ -1010,3 +1010,20 @@ Enough then with all such exploded sophistic controversies![^gov_2_12_24]. (This
 
 (In this verse, the words I, You and They are used to differentiate between the different Souls. But, we all existed in the past and we all will continue to exist in the future also, but, may not be in the Same body as before or as present. Vedhic Texts from the SwethaaSwathaara-Upanishat 6-13 and also the Kata-Upanishat 2-2-13 also say that the Supreme Lord Sriman-Narayana fulfils the desires of all, as the eternal among the eternals and as the sentient among the countless sentients. “नित्यो नित्यानां चेतनश् चेतनानाम् एको बहूनां यो विदधाति कामान् । तत्-कारणं साङ्ख्य-योगाधिगम्यं ज्ञात्वा देवं मुच्यते सर्व-पाशैः ॥6-13॥“ & “नित्यो ऽनित्यानां चेतनश् चेतनानाम् एको बहूनां यो विदधाति कामान् । तम् आत्म-स्थं ये ऽनुपश्यन्ति धीरास् तेषां शान्तिः शाश्वती नेतरेषाम् ॥2-2-13॥“. Also, None other than Bhagavaan Sri-Krishna can be the ONE that knows the past, present and future, as said in the Mundaka-Upanishat 1-1-9: “यः सर्व-ज्ञः सर्व-विद् यस्य ज्ञान-मयं तपः । तस्माद् एतद् ब्रह्म नाम-रूपम् अन्नं च जायते ॥1-1-9॥“. Also, Bhagavaan Sri-Krishna alone has all the Knowledge, Strength etc.., as the Swethaaswathaara Upanishat 6-8 says: “न तस्य कार्यं करणं च विद्यते न तत्-समश् चाभ्यधिकश् च दृश्यते । परास्य शक्तिर् विविधैव श्रूयते स्वाभाविकी ज्ञान-बल-क्रिया च ॥6-8॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na thvEvAham jAthu nAsam na thvam nEmE janAdhipA: \|  
+> na chaiva na bhavishyAma: sarvE vayam atha: param \|\| 2.12
+
+**Word-by-word meanings:** aham – me (who is sarvESvara – the lord of all); jAthu – (in the past) always; na Asam (ithi) na – never that, did not exist; thvam – you too (who are jIvAthmA – the soul, sentient being); (jAthu nAsI: ithi) na – (in the past, that you did not exist) is not true; imE janAdhipA: – these kings (who are jIvAthmAs – souls, sentient beings); (jAthu nAsan ithi) na – (in the past, that they did not exist) is not true; sarvE vayam – all of us (me, you and these kings); atha: param – in the future; na bhavishyAma: cha Eva (ithi) na – will not exist is also not true.
+
+**Translation:** Never was there a time in the past, when I (who am sarvESvara – the lord of all), you (who are jIvAthmA – the soul, sentient being) and these kings (who are jIvAthmAs – souls, sentient beings) did not exist. Nor will there be a time in the future when all of us (me, you and these kings) will not exist.
+
+**Additional notes:**
+
+bhagavAn establishes a couple of important points here.
+
+- He establishes the individual identity of each soul and that the souls are infinite in number. Their eternal nature is also proved at the same time. He also establishes that he is different from all other souls.
+- It is established that even in liberated state, the individuality of the soul is retained. Certain misconceptions such as “sAyujya mukthi meaning merging into brahmam” are thwarted here. sAyujya means the coming together of bhagavAn, the lord and jIvAthmA, the servitor and their eternal togetherness where the jIvAthmA gets to serve bhagavAn forever.
+</details>

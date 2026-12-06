@@ -130,3 +130,13 @@ An-anyāḥ = Who have excluded themselves from all other desires, or whose Cent
 
 (A devotee with unalloyed Pathivratha-Bhakthi towards Bhagavaan Sri-Krishna is sure to attain Salvation at the end of this life itself. In a spiritual sense, Yoga is granting those devotees Salvation - the Lord gives them Himself, and Kshema is to make sure that they will Never return to the world of mortals, to go through all the miseries of the life on Earth and they are never separated from Him. In a material sense, Yoga is providing such devotees all the physical prosperity like houses, wealth etc.., and Kshema is to protect their houses, wealth etc.., This verse is known as the crest-jewel of the entire Bhagavad-Gita, the most precious central-Piece of Bhagavad-Gita, which talks about “Ananya-Bhakthi, leading to SaraNagathi, that guarantees Salvation to one and all, at the end of this life, irrespective of our family-of-birth, gender and past sins).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ananyAS chinthayanthO mAm ye janA: paryupAsathE \|  
+> thEshAm nithyAbhiyukthAnAm yOgakshEmam vahAmyaham \|\| 9.22
+
+**Word-by-word meanings:** ananyA: – without any other goal (than thinking about me); mAm chinthayantha: – thinking about me; yE janA – those great souls; (mAm) paryupAsathE – fully worshipping me (with my auspicious qualities and wealth); nithyAbhiyukthAnAm thEshAm – for those persons who desire to be with me always; aham – I; yOga kshEmam – yOga (to reach me) and kshEma (to not having to return to samsAram); vahAmi – bestow.
+
+**Translation:** To those great souls who are thinking about me without any other goal and fully worshipping me (with my auspicious qualities and wealth), and who desire to be with me always, I bestow yOga (to reach me) and kshEma (to not having to return to samsAram).
+</details>

@@ -84,3 +84,14 @@ What, when enjoying objects by means of the senses, seems as nectar, but which i
 
 (forbidden pleasures enjoyed here ends up in horrible sufferings in Hell)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vishayEndhriya samyOgAdh yath thadhagrE’mruthOpamam \|  
+> pariNAmE visham iva thath sukham rAjasam smrutham \|\| 18.38
+
+
+**Word-by-word meanings:** vishayEndhriya samyOgAth – Due to senses coming into contact with objects (like food, beverages etc); agrE – in the beginning stages (of enjoyment); yath thath amruthOpamam – that happiness which feels like nectar; pariNAmE – in the end (when the result of such enjoyment arrives); visham iva – that which gives poison like sorrow; thath sukham – that happiness; rAjasam smrutham – is said to be caused by rajO guNam.
+
+**Translation:** The happiness which feels like nectar in the beginning stages (of enjoyment) due to senses coming into contact with objects (like food, beverages etc) and which gives poison like sorrow in the end (when the result of such enjoyment arrives), is said to be caused by rajO guNam.
+</details>

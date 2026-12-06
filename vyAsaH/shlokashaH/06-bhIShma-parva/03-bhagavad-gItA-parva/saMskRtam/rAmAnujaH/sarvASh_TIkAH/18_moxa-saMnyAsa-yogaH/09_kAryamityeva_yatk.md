@@ -133,3 +133,13 @@ That Satvam is originative of correct knowledge of things was already stated in 
 
 (Only from Saththva-GuNa, knowledge is obtained, as given in Bhagavad-Gita 14-17. For attaining Salvation, we all have to do all three thyaaga-s - KarthRuthva-thyaaga, Mamathaa-thyaaga and Phala-thyaaga – sense of agency that I am the doer, attachment to that Karma itself and renouncing all the results from doing that Karma).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kAryam ithyEva yath karma niyatham kriyathE’rjuna \|  
+> sangam thyakthvA palam chaiva sa thyAga: sAthvikO matha: \|\| 18.9
+
+**Word-by-word meanings:** arjuna – Oh arjuna! niyatham karma – nithya (daily), naimiththika (occasional) karmas; sangam palam chaiva thyakthvA – giving up the attachment of thinking “this is my karma” and the result of the karma; kAryam ithi Eva – thinking that performing the karma itself is the purpose; yath kriyathE – if performed; sa thyAga: – such thyAgam (renunciation); sAthvika: matha: – is said to be caused by sathva guNam (quality of goodness).
+
+**Translation:** Oh arjuna! If nithya (daily), naimiththika (occasional) karmas are performed thinking that performing the karma itself is the purpose, giving up the attachment of thinking “this is my karma” and the result of the karma, such thyAgam (renunciation) is said to be caused by sathva guNam (quality of goodness).
+</details>

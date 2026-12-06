@@ -97,3 +97,14 @@ Whithersoever the mind, by nature fickle, and refusing to stay in ātma, wanders
 
 (Why talk about ordinary humans, when Mahaathma-s like the great Sages Saubhari, ViSvaamithra etc.., had to go through the ordeals of the wavering mind, wandering away from spiritual advancement and the senses getting involved with sense-objects).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathO yathO niSchalathi manaS chanchalam asthiram \|  
+> thathas thathO niyamyaithadhAthmanyEva vaSam nayEth \|\| 6.26
+
+
+**Word-by-word meanings:** chanchalam – being naturally fickle; asthiram – not firmly engaging in (matters related to AthmA); mana: – mind; yatha: yatha: – due to attachment in those aspects (worldly desires); niScharathi – seeking about; thatha: thatha: – from those aspects; Ethath niyamya – turning away with genuine efforts; Athmani Eva – in AthmA only; vaSam nayEth – should captivate (by the constant meditation of “This AthmA is more joyful than everything else”)
+
+**Translation:** Being naturally fickle, not firmly engaging in (matters related to AthmA), mind is seeking about those aspects (worldly desires) due to attachment in them; one should captivate such mind in AthmA only (by the constant meditation of “This AthmA is more joyful than everything else”), turning it away from those aspects.
+</details>

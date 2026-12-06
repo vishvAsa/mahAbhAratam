@@ -160,3 +160,14 @@ Sañjaya said:—
 
 (Bhagavaan Sri-Krishna declared that all these great warriors – Bhiishma, DhroNa, KarNa, JayadhraTha - husband of Dhu:ssala - sister of DhuryoDhana, are all guilty by joining the unrighteous side of DhuryoDhana and in slaying them, there is NO sin attached at all that Arjuna will accrue. On the other hand, Arjuna will get all the sin if these sinners are not killed, because they were all silent during Dhraupadhi’s disrobing and nobody came forward to help her, even though they are all capable of helping her).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhrONam cha bhIshmam cha jayadhratham ca karNam tathAnyAn api yOdhavIrAn \|  
+> mayA hathAms thvam jahi mA vyathishtA yudhyasva jEthAsi raNE sapathnAn \|\| 11.34
+
+
+**Word-by-word meanings:** dhrONam cha – dhrONa; bhIshmam cha – and bhIshma; jayadhratham cha – and jayadhratha; karNam (cha) – and karNa; thathA – similarly; anyAn yOdhamukhyAn api – other warrior leaders; mayA – by me; hathAn – all of those who are (already) determined to be killed; thvam – you; jahi – kill; mA vyathishtA – don’t grieve (out of misplaced compassion and love thinking “How can I kill them?”); yudhyasva – fight (without any doubt); raNE – in the battle field; sapathnAn – enemies; jEthAsi – be victorious.
+
+**Translation:** You shall kill all of dhrONa, bhIshma, jayadhratha, karNa and other similar warrior leaders who are (already) determined to be killed by me; don’t grieve (out of misplaced compassion and love thinking “How can I kill them?”); fight (without any doubt) in the battlefield and be victorious over your enemies.
+</details>

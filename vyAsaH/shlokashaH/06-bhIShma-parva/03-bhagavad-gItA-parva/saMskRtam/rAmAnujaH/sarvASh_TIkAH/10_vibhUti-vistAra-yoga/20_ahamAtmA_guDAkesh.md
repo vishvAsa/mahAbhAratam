@@ -312,3 +312,13 @@ Thus having shown how the Lord abides in all His manifested beings as their Soul
 
 (Bhagavaan Sri-Krishna says that He is seated in the hearts of everyone in Bhagavad-Gita – B.G. 15-15 and repeats the same in B.G. 18-61 that He is dwelling in the hearts of everyone. BRuhadhaaraNyaka-Upanishat 3-7-15 describes very clearly that – the Supreme Lord Sriman-Narayana dwells in all beings, all beings do not know Him, whose Divine Body all Beings are, who controls all beings from within, is that immortal Self – “यः सर्वेषु भूतेषु तिष्ठन् सर्वेभ्यो भूतेभ्यो ऽन्तरो यꣳ सर्वाणि भूतानि न विदुर् यस्य सर्वाणि भूतानि शरीरं यः सर्वाणि भूतान्य् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य्-अमृत इत्य् अधिभूतम् अथाध्यात्मम् ॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aham AthmA gudAkESa sarvabhUthASayasthitha: \|  
+> aham AdhiS cha madhyam cha bhUthAnAm antha Eva cha \|\| 10.20
+
+**Word-by-word meanings:** gudAkESa – Oh arjuna who has won over sleep! aham – I am; sarvabhUthASayasthitha: – residing in the hearts of all creatures; AthmA – antharyAmi; aham – I am; bhUthAnAm – for all creatures; Adhi: cha – the cause for creation which happens first; madhyam cha – the cause for sustenance which happens in the middle; antha Eva cha – the cause for annihilation which happens in the end.
+
+**Translation:** Oh arjuna who has won over sleep! I am residing as antharyAmi in the hearts of all creatures. For all creatures, I am the cause for creation which happens first, the cause for sustenance which happens in the middle and the cause for annihilation which happens in the end.
+</details>

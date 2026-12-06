@@ -106,3 +106,13 @@ To supplicating Arjuna, who was so desirous, and whose voice was convulsive with
 
 (Arjuna is very humble in asking Bhagavaan Sri-Krishna to show him His Cosmic form, if the Lord thinks that he is qualified to see such Cosmic form. Also Arjuna’s material eyes can only see the praakRutha-forms but not the Divine form of Bhagavaan Sri-Krishna, that is beyond PrakRuthi. His Cosmic form is SuDhdha-Saththva in nature).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> manyasE yadhi tachchakyam mayA drashtum ithi prabhO \|  
+> yogESvara thathO mE thvam dharSayAthmAnam avyayam \|\| 11.4
+
+**Word-by-word meanings:** yOgESvara – Oh one with auspicious qualities! prabhO – Oh sarvESvara! (Lord of all); thath – your form; mayA – by me; dhrashtum Sakyam ithi – can be seen; yadhi manyasE – if you think; thath – due to that reason only; thvam – you; AthmAnam – your form; mE – for me; avyayam dharSaya – show in full.
+
+**Translation:** Oh one with auspicious qualities! Oh sarvESvara! If you think that your form can be seen by me, due to that reason only, please show me your form in full.
+</details>

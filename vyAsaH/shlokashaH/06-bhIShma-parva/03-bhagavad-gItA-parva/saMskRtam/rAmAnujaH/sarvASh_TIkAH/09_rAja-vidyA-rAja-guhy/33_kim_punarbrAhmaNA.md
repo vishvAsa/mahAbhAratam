@@ -99,3 +99,13 @@ The nature of bhakti (God-love) is thus described:—
 
 “How much more then, the people born with great meritorious deeds, devotees, and those engaged in priestly duties (without expecting any monetary benefits - the great Periyaazhwaar, ThondarippodiAzhwaar etc…,) and the Royal-sages (Janaka), who are pure and who are completely surrendered to Me (following the strict Bhaagavatha Dharma-s) will get. Even though they are in this transient (very temporary, not really eternal) world filled with unhappiness, they all will surrender to Me (realizing the Vedhic Truth that, I – Bhagavaan Sri-Krishna, is their ONLY Savior).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kim punar brAhmaNA: puNyA bhakthA rAjarshayas thathA \|  
+> anithyam asukham lOkam imam prApya bhajasva mAm \|\| 9.33
+
+**Word-by-word meanings:** puNyA: – taken such births due to previous puNyas (virtuous deeds); brAhmaNA: – brAhmaNas (the priestly class); rAjarshaya thathA – rAjarishis (kingly sages); bhakthA: – if they engage in devotion towards me (that they will attain liberation); kim puna: – is it necessary to explain? (Hence) anithyam – temporary; asukham – filled with sorrow; imam lOkam – this world; prApya – due to being present in; mAm bhajasva – engage in devotion towards me
+
+**Translation:** Is it necessary to explain that those brAhmaNas (the priestly class) and rAjarshis (kingly sages) who have taken such births due to previous puNyas (virtuous deeds) will attain liberation if they engage in devotion towards me? Hence due to being present in this world which is temporary and filled with sorrow, engage in devotion towards me.
+</details>

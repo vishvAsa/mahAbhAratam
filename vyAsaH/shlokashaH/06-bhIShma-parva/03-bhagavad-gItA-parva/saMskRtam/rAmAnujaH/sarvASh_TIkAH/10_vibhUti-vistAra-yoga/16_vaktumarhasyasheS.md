@@ -116,3 +116,13 @@ Whatever glories (or wondrous works) there be, that are peculiar, to Thyself, Th
 
 (Bhagavaan Sri-Krishna alone can reveal all His manifestations, as He alone knows them all, and no one else knows them, be it any of the other gods like Brahma, Rudhra, Indhra etc…, as they are all created by Him, and one who is created cannot know everything about the Creator. Also because, He is the Creator, Sustainer and Destroyer of all the Universes, He alone knows all His manifestations, among the gods, humans, animals, and trees, as can be seen in this present Chapter-10 – Vibhuuthi-Yoga).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vakthum arhasyaSEshENa dhivyA hyAthmavibhUthaya: \|  
+> yAbhir vibhUthibhir lOkAn imAms thvam vyApya thishtasi \|\| 10.16
+
+**Word-by-word meanings:** yAbhi: vibhUthi: – with those glories; imAn lOkAn – these worlds; thvam – you; vyApya thishtasi – shining by pervading; dhivyA: AthmavibhUthaya (yA) – those amazing glories which are unique to you (thA – those); aSEshENa vakthum arhasi hi – you have to reveal without missing any of them.
+
+**Translation:** You alone have to reveal those amazing glories which are unique to you without missing any of them, the glories with which you are shining by pervading all these worlds.
+</details>

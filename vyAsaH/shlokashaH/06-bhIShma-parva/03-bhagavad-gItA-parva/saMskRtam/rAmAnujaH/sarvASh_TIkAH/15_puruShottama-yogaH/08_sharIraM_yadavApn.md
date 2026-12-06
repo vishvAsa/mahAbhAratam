@@ -69,3 +69,13 @@ What these senses are, is explaind :—
 
 (At the time of death, the gross body – sThuula-Sariira, falls down dead and is either buried or cremated. The instant death happens, the Subtle body – Suukshma-Sariira, made up of the 11 senses – 5 Jnaana-Indhriyas – Skin, Eyes, Ears, Tongue and Nose; and 5 Karma-Indhriyas – Mouth, Hands, Legs, Excretory and Genitals; and the Mind - along with the Soul will leave this sThuula-Sariira and goes to hell to experience all the punishments with the help of a newly acquired body - Yaathanaa-Sariira - a body fit to experience all the punishments. The Subtle body along with the Soul will also go to Heaven to experience all the pleasures with the help of another newly acquired body - Bhoga-Sariira - a body fit to enjoy all the Heavenly pleasures. Thereafter, the Subtle-body along with the Soul accepts another new gross-body – sThuula-Sariira, that is appropriate to go through the accumulated Sanchitha-Karma-phalam. For that fortunate Soul that is destined to attain Salvation, both sThuula-Sariira and suukshma-Sariira - gross-body and subtle-body, fall down here itself in Prakruthi. The Soul alone will go beyond PrakRuthi and gets a DIVINE body after taking a holy bath in the river Virajaa, and enters Sri-VaikunTam, to enjoy the eternal Bliss – Brahma-anubhavam, by doing Eternal service to our Divine-Parents – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana. All Liberated Souls - Muktha-s who reached Sri-VaikunTam will never return to this material world that is temporary and full of misery).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SarIram yadhavApnOthi yach chApyuthkrAmathISvara: \|  
+> gruhIthvaithAni samyAthi vAyur gandhAn ivASayAth \|\| 15.8
+
+**Word-by-word meanings:** ISvara: – bound soul who controls his senses; yath SarIram avApnOthi – (after shedding the previous body) the body which he attains (for that body); yachcha api uthkrAmathi – from the body which he leaves (from that body); vAyu: – wind; ASayAth – (from) objects (such as fragrant flower etc); gandhAn – fragrant pollens; iva – as (they carry); EthAni – these senses; gruhIthvA – carrying them (from the body which is being given up); samyAthi – reaching (the new body).
+
+**Translation:** The bound soul who controls his senses, reaches the new body after shedding the previous body, carrying these senses from the previous body into the new body, just as wind carries fragrant pollens from objects (such as fragrant flower etc).
+</details>

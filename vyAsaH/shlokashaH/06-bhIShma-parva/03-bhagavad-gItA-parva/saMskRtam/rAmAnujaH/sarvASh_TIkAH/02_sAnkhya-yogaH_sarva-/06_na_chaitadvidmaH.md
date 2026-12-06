@@ -39,3 +39,13 @@ reality principle as opposed to pleasure principle. Like shruti ‘यद्भ�
 
 “I (Arjuna) do not know which is better – our killing them or their killing us. If we kill the sons of DhRutharaashtra (and all the 11 AkshauhiNi-s of this Kaurava army), we may not feel like living after that. But these Kaurava-s are now before us, ready to fight in this battle and wipe us out.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na chaithadhvidhma: katharan nO garIya: yadhvA jayEma yadhivA nO jayEyu: \|  
+> yAnEva hathvA na jijIvishAma: thEvasthithA: pramukhE dhArtharAshtrA: \|\| 2.6
+
+**Word-by-word meanings:** yadhvA jayEma – whether we will win (over them); yadhivA na: jayEyu: – or (they) will win over us; katharath na: garIya: – (among these two) which is better; na vidhma: – we do not know; (vayam – us); yAn hathvA – by killing whom; na jijIvishAma: – not desiring to live; thE dhArtharAshtrA: Eva – those dhuryOdhana et al; pramukhE – in front of us; avasthithA: – standing (to fight)
+
+**Translation:** We do not know whether we will win over them or they will win over us and we do not know which among the two is better as well. Those dhuryOdhana et al whom we do not desire to kill and live (after that victory) are standing in front of us to fight (with us).
+</details>

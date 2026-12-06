@@ -160,3 +160,13 @@ Despite such a man doing work, he shall, though he pursue not a (pure) jñāna-c
 
 (Nithya and Naimiththika Karma-s – mandatory and occasional duties, like thri-kaala-SanDhyaa-Vandhanam, PithRu-tharpaNam on Amaavaasya, SankramaNa days, etc.., must be done by all people, even after doing SaraNaagathi. Such Karma-s must be performed, as it is the law – Bhagavaan Sri-Krishna’s Aajna, laid down by Himself, in the Vedhic Scriptures. Bhagavaan Sri-Krishna did all the Nithya-Karma-s, even though He is not obligated to do anything and is not expecting any Karma-Phalam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhruchchA lAbha santhushtO dhvandhvAthIthO vimathsara: \|  
+> sama: sidhdhAvasidhdhau cha kruthvApi na nibadhyathE \|\| 4.22
+
+**Word-by-word meanings:** yadhruchchA lAbha santhushta: – being satisfied with whatever comes his way (to sustain his body); dhvanthvAthItha: – tolerating the pairs (of joy-sorrow, heat-cold etc); vimathsara: – being free from envy (towards others); sidhdhau – in success (such as victory in battle); asidhdhau – and in failures (in them); sama: – being equanimous; kruthvA api – engaging in karma (actions, even with gyAna yOga); na nibadhyathE – will not be bound (in this bondage of samsAram).
+
+**Translation:** If one is being satisfied with whatever comes his way (to sustain his body), tolerating the pairs (of joy-sorrow, heat-cold etc), being free from envy (towards others), being equanimous in success and failures, though engaged in karma (actions, even with gyAna yOga), such person will not be bound (in this bondage of samsAram).
+</details>

@@ -36,3 +36,14 @@ Sanjaya said: “O DhRutharaashtra! Thus requested by Arjuna (GudaakeSa – who 
 धृतराष्ट्रं प्रति तु **"भवत्-पुत्राणाम्"** (पृ. 40 रा.भा.) इति पूर्वोक्तवत् **"भवदीयान् विलोक्य"** (पृ. 46 रा.भा.) इति वक्ष्यमाणवच् चात्रापि भवदीय-निर्देशोपपत्तेः।  
 **"किम् अकुर्वत"** [1।1] इति गूढाभिसन्धेः पृच्छतो धृतराष्ट्रस्य गूढाभिसन्धिः सञ्जयो धार्तराष्ट्र-हृदय-विदारणादिकम् एवम् अकथयत्।
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sanjaya uvAcha  
+> EvamukthO hrishikESO gudAkESEna bhAratha \|  
+> sEnayOr ubhayOr madhyE sthApayithvA rathOththam \|\| 1.24
+
+**Word-by-word meanings:** sanjaya uvAcha – sanjaya said; bhAratha – Oh dhritharAshtra who is born in the bharatha clan! hrishikESa – krishNa who is the controller of senses; gudAkESEna – arjuna who has won over sleep; Evam – in this manner; uktha: – spoke; ubhayO: sEnayO: madhyE – in-between the line-ups of both armies; rathOththamam – the best chariot (of arjuna); sthApayithvA – positioned it.
+
+**Translation:** sanjaya said to dhritharAshtra – Oh dhritharAshtra who is born in the bharatha clan! krishNa (controller of senses) spoke the following to arjuna (who has won over sleep) and positioned the best chariot (of arjuna) in-between the line-ups of both armies.
+</details>

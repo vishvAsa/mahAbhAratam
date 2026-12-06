@@ -80,3 +80,14 @@ What is it, (Kṛishṇa!) that impels a person—dragged as it were by force, i
 
 Arjuna asked: “O Vaarshneya! (Vrushni Vamsa born, Bhagavaan Sri-Krishna) Why do some people commit sins (while practicing Jnaana-Yoga), as though they are forced to commit such sins? Why are they forced to experience the sense-objects, even against their own will of not to engage in such forbidden sense-gratification?”
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> atha kEna prayukthO’yam pApam charathi pUrusha: \|  
+> anichchannapi vArshNEya balAdh iva niyOjitha: \|\| 3.36
+
+**Word-by-word meanings:** vArshNEya – Oh krishNa, descendant of vrshNi clan! ayam – this person who is trying to practice gyAna; yOga anichchan api – not interested in enjoying worldly pleasures kEna prayuktha: – instigated by what reason; balAth niyOjitha: iva – as if he was forced into against his will; pApam – the sin of engaging in worldly pleasures; charathi – doing it?
+
+**Translation:** arjuna asked: Oh krishNa, descendant of vrshNi clan! Instigated by what reason, this person who is trying to practice gyAna yOga, who is not interested in enjoying worldly pleasures, is doing the sin of engaging in worldly pleasures as if he was forced into against his will?
+</details>

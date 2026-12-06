@@ -52,3 +52,14 @@ Know that Yajña to be of the Rajas-character, which is done for the sake of fru
 
 (some examples of Raajasik prayers are: if I pass my examination, I will donate money to a particular Temple; If I get that particular high-paying-job, I will fast on all Saturdays for one Year; If I get a job and can also go abroad, I will offer my hair at a particular Temple or I will go round and round a particular Temple 108 times, etc.., ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> abhisandhAya thu palam dhambhArtham api chaiva yath \|  
+> ijyathE bharatha SrEshta tham yagyam vidhdhi rAjasam \|\| 17.12
+
+**Word-by-word meanings:** bharatha SrEshta – Oh best among the descendants of bharatha! palam abhisandhAya thu – with the desire for material benefits; dhambhArtham api cha Eva – only for show; ya: ijyathE – the yagya which is performed; tham yagyam – that yagya; rAjasam vidhdhi – know it as rAjasa yagya (sacrifice in the mode of passion).
+
+
+**Translation:** Oh best among the descendants of bharatha! The yagya which is performed with the desire for material benefits and only for show, know that as rAjasa yagya (sacrifice in the mode of passion).
+</details>

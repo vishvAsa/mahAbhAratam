@@ -98,3 +98,13 @@ The royal folk, Thou catchest in Thy burning mouths, and in Thy rage, violent, l
 
 (All the evil kings - DhuryoDhana, DhuSsaasana, Sakuni, KarNa, JayaDhraTha etc.., are embracing their own death. All their sins committed in the past made Bhagavaan Sri-Krishna angry like a blazing fire, ready to wipe out all the 18 AkshauhiNi-s of the Army, along with all the commanders on both sides, in this War-for-Justice at Kurukshethra).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> lElihyasE grasamAna: samanthAllOkAn samagrAn vadhanair jvaladhbhi: \|  
+> thejObhir ApUrya jagath samagram bhAsas thavOgrA: prathapanthi vishNO \|\| 11.30
+
+**Word-by-word meanings:** vishNO – Oh vishNu! samagrAn lOkAn – all of these warriors; jvaladhbhi vadhanai – fiery mouths; grasamAna: – consuming; samanthAth lElihyasE – licking all around many times; thava – your; ugrA bhAsa – fierce rays; thEjObhi: – (with their) radiance; samagram jagath – all the worlds; Apurya – filled; prathapanthi – burn.
+
+**Translation:** Oh vishNu! You are consuming all these warriors with your fiery mouths and licking them all around many times; the radiance of your fierce rays fill all the world and burn.
+</details>

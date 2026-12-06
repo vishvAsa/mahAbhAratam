@@ -116,3 +116,14 @@ and where, perceiving through Yoga 'the self (Atman)' by 'the mind (Atman)' one 
 
 “With strict practice of Yoga, the mind should be under complete control (from wandering onto the sense-objects) and should be at rest, for a Yogi. A Yogi will see the Self by the mind, and such a Yogi is completely satisfied by realizing (understanding the Kalyaana-GuNa-s of) the Super-Self, Bhagavaan Sri-Krishna.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathrOparamathE chiththam nirudhdham yOgasEvayA \|  
+> yathra chaivAthmanAthmAnam paSyan Athmani thushyathi \|\| 6.20
+
+**Word-by-word meanings:** yOga sEvayA – due to practice in yOga (vision of self); nirudhdham – restrained (from going to external aspects); chiththam – heart; yathra – in the yOga (of vision of self) uparamathE – very immersed; yathra cha – in the state of yOga; AthmanA – by the heart; AthmAnam paSyan – having the vision of self; Athmani Eva: – in the self only; thushyathi – one who is joyful.
+
+
+**Translation:** Due to practice in yOga, with the restrained heart which is immersed in the yOga, in that state of yOga where he is seeing the self by his heart, one who is joyful in the self only….
+</details>

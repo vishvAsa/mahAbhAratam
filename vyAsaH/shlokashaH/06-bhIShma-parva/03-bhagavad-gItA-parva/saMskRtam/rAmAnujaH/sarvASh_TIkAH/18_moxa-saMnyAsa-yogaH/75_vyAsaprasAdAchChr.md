@@ -70,3 +70,13 @@ What He (Kṛishṇa) in person did discourse, I directly heard (by means of the
 
 “By the grace of Maharshi Vedha-Vyaasa, I (Sanjaya) directly heard this supremely mysterious Yoga, personally delivered by Bhagavaan Sri-Krishna Himself, the Supreme Lord of all Yoga (Bhagavaan Sri-Krishna is ShaadguNya-pari-puurna - Master of Jnaana, Bala, AiSwarya, Viirya, Sakthi, Theja – Knowledge, Strength, Sovereignty, Valour, Power, Splendour).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vyAsa prasAdhAth SruthavAn Ethadhguhyam aham param \|  
+> yOgam yOgESvarAth krishNAth sAkshAth kathayathas svayam \|\| 18.75
+
+**Word-by-word meanings:** vyAsa prasAdhAth – by the grace of vyAsa(acquiring divine eyes and ears); Ethath – this; param – ultimate; guhyam yOgam – this secret of yOga; svayam kathayatha: yOgESvarAth krishNa: – from krishNa who has auspicious qualities and who directly spoke; aham – I; sAkshAth SruthavAn – directly heard.
+
+**Translation:** By the grace of vyAsa, (acquiring divine eyes and ears) I directly heard this ultimate secret of yOga from krishNa who has auspicious qualities and who directly spoke.
+</details>

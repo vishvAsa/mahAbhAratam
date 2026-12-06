@@ -75,3 +75,14 @@ When jñāna (understanding) or intelligence is seen to shine through all the ch
 
 (In this context, Srimath-Bhagavatham Canto-9, Chapter 6 states that: A great Sage, Saubhari, had taken many forms, with many bodies, all at the Same Time. All those different bodies, can still be functioning independently, with any one of the Three GuNa-s overpowering the other two GuNa-s in all those individual bodies).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarvadhvArEshu dhEhE’smin prakASa upajAyathE \|  
+> gyAnam yadhA thadhA vidhyAdh vivrudhdham sathvam ithyutha \|\| 14.11
+
+**Word-by-word meanings:** asmin dhEhE – in this (material) body; sarva dhvArEshu – all the gates, i.e. the sense organs such as eye etc., through which knowledge is transmitted; prakASE gyAnam – knowledge which helps reveal the true nature of things; yadhA upajAyathE – when occurs; thadhA – at that time; sathvam vivrudhdham ithi – sathvam rises above (rajas and thamas); vidhyAth utha – (jIvAthmA) shall know.
+
+
+**Translation:** In this (material) body, when knowledge which helps reveal the true nature of things in the gates, i.e. the sense organs such as eye etc., through which knowledge is transmitted, occurs, (jIvAthmA) shall know that sathvam rises above (rajas and thamas) at that time.
+</details>

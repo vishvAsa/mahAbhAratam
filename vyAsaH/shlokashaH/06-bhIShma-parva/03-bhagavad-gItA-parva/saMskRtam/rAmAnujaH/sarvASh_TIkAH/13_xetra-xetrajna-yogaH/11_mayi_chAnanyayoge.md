@@ -71,3 +71,13 @@ Selecting places free from people, for habitation; and avoiding the company of m
 
 (Avyabhichaara Bhakthi is the most important quality of a true Jnaani. This kind of Avyabhichaara-bhakthi is all loving, unalloyed and exclusive devotion, Only towards the Parama-Purusha, the Supreme Lord Sriman-Narayana and His Incarnations like Lakshmi-Narasimha, Sri-Raama, Sri-Krishna, etc.., and His Parivaaram like Garuda, Hanumaan etc..,. Avyabhichaara-bhakthi means that which is not contaminated with devotion to any and all other 330 Million gods and goddesses of our Vedhic religion. Pathivrathaa-Bhakthi, with no anya-dhevathaa-samparkam, is a pre-requisite and a must to do SaraNaagathi and to attain Salvation, as instructed by all our great Puurva-Aachaarya-s Sri Yaamunaachaarya, Sri-Raamaanuja, Sri Vedhaantha-DheSika, etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mayi chAnanya yOgEna bhakthir avyabhichAriNI \|  
+> viviktha dhESa sEvithvam arathir jana samsadhi \|\| 13.10
+
+**Word-by-word meanings:** mayi – in me, who is sarvESvara; ananya yOgEna – due to not engaging with any one else; avyabhichAriNI – very firm state; bhakthi: cha – devotion; viviktha dhESa sEvithvam – living in seclusion; jana samsadhi arathi: – not liking to be in a crowd;
+
+**Translation:** … having very firm state of devotion towards me who is sarvESvara due to not engaging with anyone else, living in seclusion, not liking to be in a crowd …
+</details>

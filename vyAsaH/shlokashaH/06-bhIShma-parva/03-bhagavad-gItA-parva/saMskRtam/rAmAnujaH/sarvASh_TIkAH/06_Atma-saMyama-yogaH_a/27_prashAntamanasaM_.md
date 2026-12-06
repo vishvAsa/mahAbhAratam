@@ -163,3 +163,13 @@ Hi, translated as 'verily,' is an indeclinable particle, giving a reason; meanin
 
 “Supreme bliss comes by itself to that Yogi whose mind is always in a state of tranquility. Such Yogi, free from any and all sins (evil), the Rajo-GuNa (mode of passion) having been destroyed, will realize the Supreme-Self (will not be deluded by thinking that the body is the Self and knows that the Self is eternally subservient to the Supreme Lord Sriman-Narayana and real bliss is only on reaching Parama-Padham).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> praSAnthamanasam hyEnam yOginam sukham uththamam \|  
+> upaithi SAntharajasam brahmabhUtham akalmasham \|\| 6.27
+
+**Word-by-word meanings:** praSAntha manasam – having mind fixed (in AthmA, as said in previous SlOkam); akalmasham – (as a result of that) being free from sins; SAntha rajasam – (as a result of that) being relieved of rajO guNam (passion); brahma bhUtham – (as a result of that) being positioned in the true nature of the self; yOginam – one who is engaged in Athma yOgam (yOga of self-enjoyment); Enam – such person; uththamam sukham – the greatest bliss of self-enjoyment; upaithi hi – reaches him.
+
+**Translation:** The greatest bliss of self-enjoyment reaches one who is having a fixed mind on the self, who is free from sins, who is relieved of rajO guNam (passion), who is positioned in the true nature of the self and who is engaged in Athma yOgam (yOga of self-enjoyment).
+</details>

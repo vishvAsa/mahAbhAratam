@@ -119,3 +119,13 @@ Others, the Maharshi-groups and the Siddha-clans,—those who have realized high
 
 “Certainly, all the hosts of gods that are devoted and brave, are entering into You. Some other hosts of gods (who are scared of You) are glorifying You with folded hands (with Anjali-mudhra), chanting “Hail the Supreme Lord“. The great Sages and the SiDhdha-s (the perfected beings like Kapila etc.., ) are singing Your glory with selected hymns of endless praise.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> amI hi thvAm surasanghA viSanthi kEchidh bhIthA: prAnjalayO gruNanthi \|  
+> svasthIthyukthvA maharshi sidhdhasanghA: sthuvanthi thvAm sthuthibhi: pushkalAbhi: \|\| 11.21
+
+**Word-by-word meanings:** amI sura sanghA: – these groups of dhEvathAs; thvA viSanthi hi – when they approach you; kEchith – some of them; bhIthA: – being fearful (on seeing your very fiercely radiant form); prAnjalaya: – standing with joined palms; gruNanthi – praising you (according to their abilities); maharshi sidhdha sanghA: – other groups of great sages; svasthi ithi ukthvA – saying “let there be auspiciousness”; thvAm – you; pushkalAbhi sthuthibhi: – lavish praises (matching your greatness); sthuvanthi – praising.
+
+**Translation:** When these groups of dhEvathAs approach you, some of them being fearful (on seeing your very fiercely radiant form), are standing with joined palms and praising you (according to their abilities); other groups of great sages are saying “let there be auspiciousness” and are praising you lavishly(matching your greatness).
+</details>

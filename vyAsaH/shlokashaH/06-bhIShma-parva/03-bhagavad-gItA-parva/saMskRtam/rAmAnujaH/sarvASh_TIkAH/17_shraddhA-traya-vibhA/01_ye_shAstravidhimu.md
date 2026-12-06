@@ -129,3 +129,14 @@ What is that (spiritual) status (nishṭhā) which consists in one renouncing Ś
 
 Arjuna asked: “O Krishna! What is the status (position / classification / nishTaa) of those, who leave aside (disregard) the Scriptural injunctions and yet do worship (perform many yajna-s etc…,) endowed with a lot of Faith (SraDhdhaa)? Does it come under the category of Saththvik or Rajasik or Thaamasik mode?”
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> yE SAsthravidhim uthsrujya yajanthE SradhdhayAnvithA: \|  
+> thEshAm nishtA thu kA krishNa sathvam AhO rajas thama: \|\| 17.1
+
+**Word-by-word meanings:** arjuna uvAcha – arjuna spoke; krishNa – Oh krishNa! yE – those; SAsthra vidhim uthsrujya – even after disregarding the rules of SAsthram; SradhdhayA anvithA: – with faith; yajanthE – performing yagya; thEshAm thu – their; nishtA – state; kA – in which? sathvam – is it in sathva guNam (goodness)? AhO raja: – or is it in rajO guNam (passion)? (AhO) thama: – or is it in thamO guNam (ignorance)?
+
+**Translation:** Oh krishNa! In which state are those who are performing yagya with faith even after disregarding the rules of SAsthram? Is it in sathva guNam (goodness), rajO guNam (passion) or in thamO guNam (ignorance)?
+</details>

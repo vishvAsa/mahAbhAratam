@@ -77,3 +77,14 @@ Satvam is chief in creating a rest for blessedness; Rajas is chief for impelling
 
 (All these three GuNa-s, Saththva, Rajas and Thamas are qualities evolving from PrakRuthi, and co-exist in the body and bind the embodied Soul. That is why the devotees seeking Salvation are advised to transcend all the three GuNa-s and be situated firmly in SuDhdha-Sathva GuNa to be eligible for Brahma-anubhavam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sathvam sukhE sanjayathi raja: karmaNi bhAratha \|  
+> gyAnam Avruthya thu thama: pramAdhE sanjayathyutha \|\| 14.9
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha! sathvam – the quality of sathva (goodness); sukhE sanjayathi – mainly creates attachment in joyfulness; raja: – the quality of rajas (passion); karmaNi (sanjayathi) – mainly creates attachment to actions; thama: thu – and the quality of thamas (ignorance); gyAnam Avruthya – hiding the knowledge which makes one understand things as they are; pramAdhE sanjayathi utha – mainly creates attachment in forbidden activities through carelessness (by causing contrary knowledge).
+
+
+**Translation:** Oh descendant of bharatha! The quality of sathva (goodness) mainly creates attachment to joyfulness; the quality of rajas (passion) mainly creates attachment to actions; and the quality of thamas (ignorance), hiding the knowledge which makes one understand things as they are, mainly creates attachment in forbidden activities through carelessness (by causing contrary knowledge).
+</details>

@@ -198,3 +198,13 @@ In the order stated, one class is more sinful than the other.
 
 (Those who indulge in evil actions are four types: those who are foolish with misconceived knowledge; those who are the lowest among the human beings who know the Supremacy of Lord Sri-Krishna but cannot surrender to Him; those who lack Jnaana and are overpowered by Maayaa resorting to deceitful reasonings; and those with raakshasa-pravRuththi that leads them to hate Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na mAm dhushkruthinO mUdA: prapadhyanthE narAdhamA: \|  
+> mAyayApahruthagyAnA: Asuram bhAvam ASrithA: \|\| 7.15
+
+**Word-by-word meanings:** mUdA: – fools; narAdhamA: – lowest among men; mAyayA apahrutha gyAnA: – those with knowledge which has been destroyed by mAyA (illogical reasoning etc); Asuram bhAvam ASrithA: – those with demoniacal nature; dhushkruthina: (chathurvidhA:) – four types of sinners (who are greater than the previous sinners in the order of their mentioning); mAm – me; na prapadhyanthE – do not surrender.
+
+**Translation:** Fools, lowest among men, those with knowledge which has been destroyed by mAyA (illogical reasoning etc) and those with demoniacal nature are the four types of sinners (who are greater than the previous sinners in the order of their mentioning) who do not surrender unto me.
+</details>

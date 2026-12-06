@@ -104,3 +104,14 @@ Arjuna said: “O MaDhu-suudhana! (Lord Sri-Krishna, who killed the demon Madhu)
 
 (Nobody is practicing that equality in the day-to-day life in any world. Arjuna is unable to see it anywhere in this world or all the worlds, in the case of almost all the people).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> yO’yam yOgas thvayA prOktha: sAmyEna madhusUdhana \|  
+> EthasyAham na paSyAmi chancalathvAth sthithim sthirAm \|\| 6.33
+
+**Word-by-word meanings:** madhusUdhana – Oh krishNa who killed the demon madhu! ya: ayam sAmyEna yOga: – This yOga which is vision of equality in all; thvayA – by you; prOktha: – instructed; Ethasya sthirAm sthithim – this yOga remaining steadfast; chanchalathvAth – due to wavering mind; na paSyAmi – I am not seeing.
+
+**Translation:** Oh krishNa who killed the demon madhu! I am not seeing this yOga which is vision of equality in all and which is instructed by you, remaining steadfast due to [my] wavering mind.
+</details>

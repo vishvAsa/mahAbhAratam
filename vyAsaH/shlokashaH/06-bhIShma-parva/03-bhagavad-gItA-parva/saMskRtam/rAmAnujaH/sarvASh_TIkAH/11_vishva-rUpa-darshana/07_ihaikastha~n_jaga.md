@@ -74,3 +74,13 @@ And whatever else that Thou shalt desire to see, thou mayst find it all to so li
 
 (Bhagavaan Sri-Krishna is telling Arjuna that he can see whatever he desires to see, including his dilemma, whether Paandava-s can win this Kurukshethra war or not, whether great heroes like Bhiishma, DhroNa, KarNa etc…, can be wiped out in this war or not, who all will die and who all will survive this unprecedented war, what happens after the war, what will be the fate of DhuryoDhana and his 99 brothers, and many more that are never before seen or heard, in Viraat-ruupa of Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ihaikastham jagath kruthsnam paSyAdhya sacharAcharam \|  
+> mama dhEhE gudAkESa yachchAnyadh dhrashtum ichchasi \|\| 11.7
+
+**Word-by-word meanings:** gudAkESa – Oh conqueror of sleep! iha mama dhEhE – in this my form here; Ekastham – in one part; sa charAcharam kruthsnam jagath – all movable and immovable entities of the material realm; adhya paSya – behold; yath cha anyath dhrashtum ichchasi – whichever else you may like to see (that too); mama dhEhE Ekastham paSya – you can see in one part of my body.
+
+**Translation:** Oh conqueror of sleep! Behold in one part of my form here, all movable and immovable entities of the material realm! You can see in one part of my body whichever else you may like to see.
+</details>

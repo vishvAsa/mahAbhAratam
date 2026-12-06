@@ -362,3 +362,14 @@ The 32 Brahma-Vidhya-s of Bhakthi-Yoga from the Upanishath-s:
 
 32: ISaavaasya-Vidhya: The Supreme Lord Sriman-Narayana as explained in IiSaavaasya-Upanishat - 1: ॐ ईशा वास्यम् इदꣳ सर्वं यत् किञ्च जगत्यां जगत् । तेन त्यक्तेन भुञ्जीथा मा गृधः कस्य स्विद् धनम् ॥)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrEyO hi gyAnam abhyAsAjgyAnAdh dhyAnam viSishyathE \|  
+> dhyAnAth karma pala thyAgasthyAgAch chAnthir anantharam \|\| 12.12
+
+**Word-by-word meanings:** abhyAsAth – better than devotion towards bhagavAn (without true love); gyAnam – the knowledge which facilitates direct vision (which is the means for such devotional practice); SrEya: hi – isn’t it better? gyAnAth – better than the (incomplete) self-realisation; dhyAnam – meditation upon the self (which is means for self-realisation); viSishyathE (hi) – isn’t it better? dhyAnAth – better than (incomplete) meditation; karma palathyAga: – karma (activities) performed giving up the fruit (which is the means for such meditation) (viSishyathE (hi) – isn’t it better?); thyAgAth – from engaging in karma yOga giving up the fruits; anantharam – subsequently; SAnthi: – peace of mind (occurs).
+
+
+**Translation:** Better than devotion towards bhagavAn (without true love) is the knowledge which facilitates direct vision (which is the means for such devotional practice); better than the (incomplete) self-realisation is the meditation upon the self (which is means for self-realisation); better than the (incomplete) meditation is the karma (activities) performed giving up the fruit (which is the means for such meditation); engaging in karma yOga giving up the fruit leads to peace of mind.
+</details>

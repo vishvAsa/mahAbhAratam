@@ -92,3 +92,13 @@ In the course of this dialogue, Arjuna, with the object of accurately knowing th
 
 (Bhagavaan Sri-Krishna’s teaching to Sun God, Suurya teaching to his son, etc.., is a great mystery and no one can teach the mystery of Karma-Yoga from the Upanishath-s, except Bhagavaan Sri-Krishna. He did not create this Bhagavad-Gita just now, to encourage Arjuna to fight, but it is the same old Philosophy that Bhagavaan Sri-Krishna taught Billions of years back to Sun-god etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sa EvAyam mayA thE’dhya yOga: prOktha: purAthana: \|  
+> bhakthO’si mE sakhA chEthi rahasyam hyEthadhuththamam \|\| 4.3
+
+**Word-by-word meanings:** purAthana: – ancient; sa: Eva ayam; yOga: – this karma yOga (which was preserved through this succession of teachers); mE – for me; bhaktha: – devotee; sakhA – friend; asi – being; ithi – due to; thE – for you (who is a prapanna (surrendered person)); adhya – today; mayA – by me; prOktha: – taught in detail; Ethath – this; uththamam rahasyam; hi – confidential knowledge related to vEdhAntha, which is the best.
+
+**Translation:** Due to your being my devotee and friend, this ancient karma yOga which is the best and confidential knowledge related to vEdhAntha, was taught to you in detail by me today.
+</details>

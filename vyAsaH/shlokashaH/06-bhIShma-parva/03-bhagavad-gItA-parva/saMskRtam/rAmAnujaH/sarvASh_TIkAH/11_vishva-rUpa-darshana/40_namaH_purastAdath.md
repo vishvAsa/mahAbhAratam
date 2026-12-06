@@ -141,3 +141,20 @@ O Infinite Energy! Thy valour is beyond measure. As Soul (or Spirit), Thou dost 
 
 (as the very name suggests, NaaraayaNa means that Supreme Purusha, for whom the Sentient and Non-sentient beings – Chith and Achith, constitute His Divine Body – Sariira. That Sriman-NaaraayaNa is Sri-Krishna Himself).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> namO namas thE’sthu sahasrakruthva: punaS cha bhUyO’pi namO namas thE \|\| 11.39  
+> nama: purasthadhatha prushtathas thE namO’sthu thE sarvatha Eva sarva \| 11.40
+
+
+**Word-by-word meanings:** sarva! – Oh one who is everything! thE – to you; sahasra kruthva – thousands of times; namO nama: asthu – let my obeisances belong; thE – for you; punaS cha – again; bhUya api: – and again; namO nama: (asthu) – let my obeisances belong; thE purasthAth – in front of you; nama: (asthu) – let my obeisances belong; atha: prushtAth – behind you; nama: (asthu) – let my obeisances belong; sarvatha: Eva – in all sides at all times; nama: (asthu) – let my obeisances belong.
+
+**Translation:** Oh one who is everything! Let my obeisances belong to you thousands of times; let my obeisances belong to you again and again. Let my obeisances belong to you in front of you, behind you and in all sides at all times.
+
+> anantha vIryAmithavikramas thvam sarvam samApnOshi thathO’si sarva: \|\| 11.40
+
+**Word-by-word meanings:** anantha vIrya – Oh one who is having infinite energy! amitha vikrama: thvam – you who are having immeasurable prowess; sarvam – all entities other than yourself; samApnOshi – pervaded (as antharAthmA); thatha: – hence; sarva: asi – you are called by the names of all those entities.
+
+**Translation:** Oh one who is having infinite energy! You who are having immeasurable prowess, have pervaded all entities other than yourself (as antharAthmA); hence you are called by the names of all those entities.
+</details>

@@ -136,3 +136,13 @@ Thus ends the Third Chapter named Karma-Yoga, in the Upanishath named Bhagavad-G
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Evam budhdhE: param budhdhvA samsthabhyAthmAnam AthmanA \|  
+> jahi Sathrum mahAbhAhO kAmarUpam dhurAsadham \|\| 3.43
+
+**Word-by-word meanings:** mahAbhAhO – Oh mighty armed! Evam – in this manner; budhdhE: param – lust which is more powerful than firm conviction (in blocking knowledge about self); budhdhvA – knowing; AthmAnam – mind; AthmanA – through firm knowledge; samsthabhya – ordering it (to engage in karma yOga); dhurAsadham – invincible; kAma rUpam Sathrum – enemy named lust; jahi – destroy it.
+
+**Translation:** Oh mighty armed! In this manner knowing about the lust which is more powerful than firm conviction (in blocking knowledge about self), ordering your mind through firm knowledge, destroy the invincible enemy named lust.
+</details>

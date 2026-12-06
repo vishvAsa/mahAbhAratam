@@ -164,3 +164,13 @@ Smilingly means, (that Kṛishṇa discoursed on these most abstruse subjects of
 
 (Bhagavaan Sri-Krishna is mocking at the pitiable condition of Arjuna, with so many titles as Bhibhatsu, Paramthapa etc.., whose mind is agitated due to misplaced compassion to the undeserving Kaurava-s and deluded with what is wrong as right and vice-versa and hence this Bhagavad-Gita).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> tham uvAcha hrishIkeSa: prahasanniva bhAratha \|  
+> sEnayOrubhayOr madhyE sIthamAnamidham vacha: \|\| 2.10
+
+**Word-by-word meanings:** bhAratha – Oh dhritharAshtra who is a descendant in bharatha clan! hrishIkESa: – krishNa; prahasan iva – with a smile; ubhayO: sEnayO: madhyE – in between the two armies; vishIdhantham – grieving; tham – towards arjuna; idham vacha: – these words; uvAcha – spoke
+
+**Translation:** Oh dhritharAshtra who is descendant in bharatha clan! Towards the grieving arjuna who is standing in between the two armies, krishNa with a smile, spoke these words.
+</details>

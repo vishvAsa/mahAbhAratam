@@ -82,3 +82,14 @@ My beloved, because thou becomest delighted at hearing My greatness. To thee the
 
 Bhagavaan Sri-Krishna said: “O Mahaa-baahu! (mighty-armed Arjuna) Listen to My great (ultimate and Supreme) advice (words). I am telling you desiring your welfare and you will be delighted to hear my elaborate, great and auspicious qualities.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> bhUya Eva mahAbAhO SruNu mE paramam vacha: \|  
+> yath thE’ham prIyamANAya vakshyAmi hithakAmyayA \|\| 10.1
+
+**Word-by-word meanings:** mahAbAhO – Oh mighty armed! prIyamANAya thE – you who are joyful (on hearing my glories); hitha kAmyayA – for your well-being (of acquiring and nurturing devotion towards me); bhUya – again; yath paramam vacha Eva – this sublime lecture (elaborating my glories) only; aham vakshyAmi – I am speaking; (thath) mE (paramam vacha) – (that sublime lecture of mine); SruNu – listen (carefully)
+
+**Translation:** SrI bhagavAn continued speaking – Oh mighty armed! For your well-being (of acquiring and nurturing devotion towards me), I am again speaking to you who are joyful (on hearing my glories) this sublime lecture (elaborating my glories) only. Listen (carefully to that sublime lecture of mine).
+</details>

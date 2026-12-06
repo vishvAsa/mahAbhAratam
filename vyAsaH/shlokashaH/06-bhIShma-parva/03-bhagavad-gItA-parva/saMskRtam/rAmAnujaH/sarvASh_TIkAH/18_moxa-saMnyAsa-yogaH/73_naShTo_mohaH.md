@@ -167,3 +167,14 @@ Hence I am freed from doubts, and I am relieved from all the grief that perverte
 
 Arjuna Said: “O Achyutha! (Bhagavaan Sri-Krishna, who never lets down His surrendered devotees) My delusion is completely destroyed (wiped out) and I gained wisdom (smRuthi, Knowledge regarding Thaththva, Hitha and PurushaarTha), by Your grace. I am very firm (in my resolve) and free from all doubts and will do (discharge my Kshathriya-Dharma, along with saathvika-thyaagam) as You instructed me to do”.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> nashtO mOha: smruthirlabdhA thvath prasAdhAn mayAchyutha \|  
+> sthithO’smi gathasandhEha: karishyE vachanam thava \|\| 18.73
+
+**Word-by-word meanings:** arjuna uvAcha – arjuna says; achyutha – Oh achyutha! thvath prasAdhAth – by your grace; mOha: – (my) contradictory knowledge; nashta: – is destroyed; smruthi: – true knowledge; mayA – by me; labdhA – acquired; gatha sandhEha: – being freed from doubts; sthitha: asmi – standing firm, with realisation of truth; thava vachanam – according to your instructions (to fight the battle); karishyE – will act.
+
+**Translation:** Oh achyutha! By your grace (my) contradictory knowledge is destroyed; true knowledge is acquired by me; being freed from doubts, I am standing firm, with realisation of truth; I will act according to your instructions (to fight the battle).
+</details>

@@ -111,3 +111,13 @@ What has so far,—commencing from: 'As for that of yoga, hear it' etc. (Bh. Gī
 
 “When a person’s intellect surpasses the entangling delusion (of misidentifying the body as the Soul), that person realizes the disgust in what we will hear and what we heard already (That person will certainly renounce all attachments to this material world, based on the utter disgust for all material possessions). Such a person will regret the delay in not knowing the truth so far (for not practicing Karma-Yoga earlier).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhA thE mOhakalilam budhdhir vyathitharishyathi \|  
+> thadhA ganthAsi nirvEdham SrOthavyasya Sruthasya cha \|\| 2.52
+
+**Word-by-word meanings:** yadhA – when; thE budhdhi: – your intelligence; mOha kalilam – bewilderment in the form of viparItha gyAnam (errors); vyathirishyathi – crosses over; thadhA – at that time; Sruthasya – towards those results etc which were explained (to be given up); SrOthavyasya cha – that which is going to be explained further; nirvEdham ganthAsi – you will be disgusted yourself
+
+**Translation:** When your intelligence crosses over bewilderment in the form of viparItha gyAnam (errors), at that time, you will be disgusted yourself towards those results etc which were explained (to be given up) and that which is going to be explained further.
+</details>

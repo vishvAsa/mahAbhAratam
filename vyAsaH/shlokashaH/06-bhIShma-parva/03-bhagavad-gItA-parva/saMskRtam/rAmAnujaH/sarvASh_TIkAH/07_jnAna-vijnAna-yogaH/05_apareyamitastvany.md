@@ -97,3 +97,13 @@ By this higher Nature, all this inert or non-intelligent Nature,—the Universe,
 
 (As mentioned earlier, PrakRuthi is the Upaadhaana-Kaarana – the material cause of this universe and consists of: Pancha-Bhuuthas (5 gross elements) – Earth, water, Fire, Air and Ether; and Pancha-Thanmaathras (5 subtle elements) – smell, taste, sight, touch and sound; and Manas (mind), and 5 Karma-Indhriyas – mouth, hands, feet, excretory and genitals, and 5 Jnaana-Indhriyas – nose, tongue, eyes, ears and skin, and BuDhdhi (the Principle Mahath) and Ahankaara (evolute of Mahath, not I and MY).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aparEyam ithas thvanyAm prakruthim vidhdhi mE parAm \|  
+> jIvabhUthAm mahAbAhO yayEdham dhAryathE jagath \|\| 7.5
+
+**Word-by-word meanings:** mahAbAhO – Oh mighty armed! iyam – this material nature which is insentient; aparA – is inferior; itha: – than this; anyAm thu – different; jIvabhUthAm – called as jIva (sentient entity); parAm – superior to the previously mentioned material nature; prakruthim – [spiritual] matter; mE vidhdhi – know as mine; yayA – by which jIva; idham jagath – this universe; dhAryathE – is sustained.
+
+**Translation:** Oh mighty armed! This insentient material nature is inferior; know that the [spiritual] matter called as jIva (sentient entity) which is different from and superior to the material nature, is mine; it is by this jIva [i.e. collection of jIvAthmAs] that this universe is sustained.
+</details>

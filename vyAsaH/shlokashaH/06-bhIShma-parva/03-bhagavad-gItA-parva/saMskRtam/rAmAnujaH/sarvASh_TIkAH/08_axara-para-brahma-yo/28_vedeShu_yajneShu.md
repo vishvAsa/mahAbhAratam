@@ -143,3 +143,13 @@ Thus ends, the Eighth Chapter named Akshara-Brahma Yoga, in the Upanishath Bhaga
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vEdhEshu yagyEshu thapassu chaiva dhAnEshu yath puNyapalam pradhishtam \|  
+> athyEthi thath sarvam idham vidhithvA yOgI param sthAnam upaithi chAdhyam \|\| 8.28
+
+**Word-by-word meanings:** vEdhEshu – to recite vEdhas; yagyEshu – yagyas (sacrifices); thapassu cha – and different types of thapas (austerities); dhAnE cha Eva – and to engage in charity; yath puNya palam – the results of that puNya (virtuous deed); pradhishtam – explained (in SAsthram); thath sarvam – all those; idham – the glories of mine, the paramapurusha (supreme lord), which are explained in these two chapters (7th and 8th); vidhithvA – knowing, and by that knowledge; athyEthi – transcends (the results of all such puNya); yOgI – one who practices bhakthi yOgam (becoming a gyAni); Adhyam – ancient, beginning-less; paramam – supreme; sthAnam – SrIvaikuNta lOka (the divine abode of SrIman nArAyaNa); upaithi – attains
+
+**Translation:** Whatever results of that puNya (virtuous deed) explained in SAsthram for reciting vEdhas, engaging in yagyas, different types of thapas and charities, one who practices bhakthi yOgam (becoming a gyAni) knows the glories of mine, the paramapurusha (supreme lord), which are explained in these two chapters (7th and 8th), and by that knowledge transcends all those results and attains the ancient, beginning-less supreme SrIvaikuNta lOka (the divine abode of SrIman nArAyaNa).
+</details>

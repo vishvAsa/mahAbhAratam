@@ -114,3 +114,13 @@ Practice or effort is that of constant loving remembrance of Me. By this means, 
 
 ” O Dhananjaya! (Arjuna, who conquered all the wealth) If you cannot focus your mind firmly on Me in deep meditation, then try to reach Me by the practice of repetitive chanting (chanting My Holy Names and activities, with immense love, constantly thinking of all My KalyaaNa-GuNa-s – KaaruNya, Vaatsalya, SauSiilya, Sauhaardha, Saulabhya, MaaDhurya, Gaambhiirya, Audhaarya, Jnaana, Bala, AiSvarya, Viirya, Sakthi, etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> atha chiththam samAdhAthum naSaknOshi mayi sthiram \|  
+> abhyAsa yOgEna thathO mAm ichchApthum dhananjaya \|\| 12.9
+
+**Word-by-word meanings:** dhananjaya – Oh arjuna! mayi – in me; athasthiram chiththam samAdhAthum naSaknOshi – if unable to place your mind firmly; thatha: – due to that reason; abhyAsa yOgEna – by training your thoughts (in me who is having auspicious qualities) with great devotion (the heart/mind will become fixed in me); mAm Apthum ichcha – you will desire to attain me.
+
+**Translation:** Oh arjuna! If you are unable to place your mind firmly, due to that reason, by training your thoughts (in me who is having auspicious qualities) with great devotion (the heart/mind will become fixed in me), you will desire to attain me.
+</details>

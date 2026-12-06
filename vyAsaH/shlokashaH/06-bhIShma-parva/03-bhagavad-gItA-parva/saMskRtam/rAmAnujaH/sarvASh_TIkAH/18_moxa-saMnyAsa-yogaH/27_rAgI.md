@@ -144,3 +144,13 @@ And a slave to joy and grief, consequent on success or failure attending any wor
 
 “That Karthaa (the agent doing the action, doer) is considered Raajasik (in the mode of passion), who is very passionate (aspiring for name and fame), who craves for the fruits of all his actions, very greedy, will hurt others (cruel with regards to all work-ethics) and impure (in thought, speech and actions) and who is prone to celebrate a little success (pleasure) and gets depressed in failure (pain).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rAgI karma pala prEpsur lubdhO himsAthmakO’Suchi: \|  
+> harsha SOkAnvitha: karthA rAjasa: parikIrthitha: \|\| 18.27
+
+**Word-by-word meanings:** rAgI – being desirous of fame; karma pala prEpsu: – being desirous of the results of the karma; lubdha: – being a miser (to spend the money required to perform the karma); himsAthmaka: – harming others to perform his karma; aSuchi : – being impure (lacking the purity which is required to perform the karma); harsha SOkAnvitha: – being the one who becomes joyous and sorrowful (due to the victory or defeat respectively in war etc); karthA – the performer of the karma; rAjasa: pari kIrthitha: – is said to be a rAjasa karthA.
+
+**Translation:** The performer of the karma who is desirous of fame, desirous of the results of the karma, a miser (to spend the money required to perform the karma), harms others to perform his karma, is impure (lacking the purity which is required to perform the karma) and who becomes joyous and sorrowful (due to the victory or defeat respectively in war etc), is said to be a rAjasa karthA.
+</details>

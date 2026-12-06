@@ -213,3 +213,13 @@ This is explained:—
 
 (in this context, the teachings of KaTa-Upanishat 1-2-24 are very very pertinent – anyone who is not free from bad conduct, who is not in tranquility, who is not composed, who is not of a peaceful mind, can not reach the Supreme Lord Sriman-Narayana, with any amount of knowledge “.. नाविरतो दुश्चरितान् नाशान्तो नासमाहितः । नाशान्त-मानसो वा ऽपि प्रज्ञानेनैनम् आप्नुयात् ॥“)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na dhvEshtyakuSalam karma kuSalE nAnushajjathE \|  
+> thyAgI sathva samAvishtO mEdhAvI chinna samSaya: \|\| 18.10
+
+**Word-by-word meanings:** sathva samAvishta: – Being in sathva guNam as mentioned previously; mEdhAvI – (because of that) having true knowledge about the truths; chinna samSaya: – (because of that) being free from all doubts; thyAgI – the one who is not attached to the result, doership of karmas; akuSalam karma – pApa karma (sinful deed), which gives unfavourable result and is thus undesirable; na dhvEshti – does not hate it; kuSalE (karmaNi) – puNya karma (pious deed), which gives favourable results and is thus desirable; na anushajjathE – does not desire for it
+
+**Translation:** The one who is not attached to the result, doership of karmas, being in sathva guNam as mentioned previously, (because of that) having true knowledge about the truths, (because of that) being free from all doubts, neither hates pApa karma (sinful deed), which gives unfavourable result and is thus undesirable nor desires puNya karma (pious deed), which gives favourable results and is thus desirable.
+</details>

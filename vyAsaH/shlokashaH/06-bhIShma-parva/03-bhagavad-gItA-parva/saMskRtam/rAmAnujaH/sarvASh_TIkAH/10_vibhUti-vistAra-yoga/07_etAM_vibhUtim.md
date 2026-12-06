@@ -125,3 +125,13 @@ The development of Bhakti resulting as the fruition of vibhūti-knowledge, is sh
 
 “That devotee who knows this truth of My Divine Lordship (Srushti, SThithi and Laya – Creation, Sustenance and Dissolution, are all under Bhagavaan Sri-Krishna’s control) and the splendor of all My (Bhagavaan Sri-Krishna’s) attributes (KalyaaNa-GuNa-s), becomes united with the unshakable Bhakthi-Yoga. Of this, let there be NO doubt.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> EthAm vibhUthim yOgam cha mama yO vEththi thathvatha: \|  
+> sO’vika(mpE)mpyEna yOgEna yujyathE nAthra samSaya: \|\| 10.7
+
+**Word-by-word meanings:** EthAm vibhUthim mama – this wealth of mine (i.e. having everything under my control); mamayOgam; cha – the greatness of me who is together with auspicious qualities and being the opposite of inauspicious qualities; ya: – whosoever; thathvatha vEththi – knows truly; sa – he; avikampEna yOgEna – with steady bhakthi yOga; yujyathE – gets to be together; athra – in this matter; na samSaya – there is no doubt.
+
+**Translation:** Whosoever knows truly this wealth of mine and the greatness of me who is together with auspicious qualities and being the opposite of inauspicious qualities, he gets to be together with steady bhakthi yOga. There is no doubt in this matter.
+</details>

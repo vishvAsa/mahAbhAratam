@@ -192,3 +192,13 @@ The thoughtfulness or reflection here meant is upāsana or religious meditation,
 
 “These three acts as enjoined in the Vedha-s - Sacrifices (Yajna-s), giving for Charity (dhaanam) and Austerities (thapasya) should never be abandoned, but should be performed. Because, Yajna, dhaana and thapasya are the means of purification for the learned people (who engage in meditation – Upaasana of Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yagya dhAna thapa: karma na thyAjyam kAryam Eva thath \|  
+> yagyO dhAnam thapaS chaiva pAvanAni manIshiNAm \|\| 18.5
+
+**Word-by-word meanings:** yagya dhAna thapa: karma – vaidhika karmas such as yagya (sacrifice), dhAnam (charity), thapas (penance); na thyAjyam – cannot be given up (by mumukshus (liberation seekers)); thath – those karmas; kAryam Eva – are to be performed (till the end); (because) yagya dhAnam thapa: cha – these karmas such as yagya (sacrifice), dhAnam (charity), thapas (penance); manIshiNAm – for those upAsakas (practitioners) who desire liberation; pAvanAni Eva – are purifying acts (which remove the long-standing hurdles which stop the upAsana from completing).
+
+**Translation:** vaidhika karmas such as yagya (sacrifice), dhAnam (charity), thapas (penance) cannot be given up (by mumukshus (liberation seekers)); they are to be performed (till the end); (because) they are purifying acts (which remove the long-standing hurdles which stop the upAsana from completing) for those upAsakas (practitioners) who desire for liberation.
+</details>

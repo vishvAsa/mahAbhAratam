@@ -148,3 +148,13 @@ Centred in every heart=Present or seated in the hearts of all creatures, man etc
 
 (even though the Sun, a lamp or a diamond are all luminous objects, it is the effulgence of the Supreme-Self that illuminates them all in the form of Knowledge. And it is only Knowledge that illuminates all objects. The Self is of the form of Knowledge, which means that the Self is SELF-ILLUMINATED or Svayam-PrakaaSa. The Self will manifest in its form as: having independent existence, with Knowledge is called DHARMI-JNAANA. The Self reveals the external world in its attributive Knowledge – DHARMA-BHUTHA-JNAANA. It is the Self that enables us to realise that the Self is Eternal - Nithya, it is atomic – aNu, it is subservient – Sesha to Bhagavaan Sri-Krishna, who is Vibhu - Seshi - Master of all Souls and PrakRuthi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> jyOthishAm api thath jyOthisthamasa: param uchyathE \|  
+> gyAnam gyEyam gyAnagamyam hrudhi sarvasya vishtitham \|\| 13.17
+
+**Word-by-word meanings:** thath – that AthmA; jyOthishAm api – for luminous objects (like lamp, sun); jyOthi: – being the light (to identify them); thamasa: – primordial matter; param – different from; uchyathE – is said to be; gyAnam gyEyam – is known to be an embodiment of knowledge; gyAna gamyam – is attained through knowledge (as explained in previous SlOkams starting with amAnithvam …); sarvasya – in all creatures such as humans; hrudhi – in the heart; vishtitham – resides.
+
+**Translation:** That AthmA is the light for identifying luminous objects (like lamp, sun); it is said to be different from the primordial matter; it is known to be an embodiment of knowledge; it is attained through knowledge (as explained in previous SlOkams starting with amAnithvam …); it resides in the heart of all creatures such as humans.
+</details>

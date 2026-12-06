@@ -150,3 +150,14 @@ This is explained in the following verse:—
 
 (Arjuna, you could accept a child becoming a youth, middle-aged man becoming an old man, but why then, you cannot accept the Soul leaving a body and accepting another body. Death is only for the body and not for the Soul. It is the beginningless Karma that forces the Soul to accept an appropriate body to go through the Karma-Phalam. Based on that Karma-Phalam, the Soul acquires a new body, which can be that of a god, a human, an animal or a plant. This process of transmigration from one-body-to-another continues, until the Soul is fortunate to attain Salvation and reach the lotus Feet of Bhagavaan Sri-Krishna in Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhEhinO‘smin yathA dhEhE kaumAram yauvanam jarA \|  
+> thathA dhEhAnthara prApthir dhIras tathra na muhyathi \|\| 2.13
+
+**Word-by-word meanings:** asmin dhEhE – (that which resides) in this body; dhEhina: – for the AthmA (soul); kaumAram – childhood; yauvanam – youth; jarA – old-age; yathA (bhavanthi) – like how it is occurring; thathA – in the same manner; dhEhAnthara prApthi: – (once this body is given up) begetting another body will also occur; dhIra: – one who is wise; thathra – this transmigration of soul; na muhyathi – does not get bewildered
+
+
+**Translation:** Just like how the AthmA (soul) (that which resides) in this body goes through childhood, youth and old-age, in the same manner, the soul will beget another body (once this body is given up). The one who is wise does not get bewildered in this transmigration of soul.
+</details>

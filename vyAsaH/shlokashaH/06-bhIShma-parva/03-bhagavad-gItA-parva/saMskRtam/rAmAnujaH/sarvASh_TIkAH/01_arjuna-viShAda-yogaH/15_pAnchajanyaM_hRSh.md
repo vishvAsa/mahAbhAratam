@@ -30,3 +30,14 @@ Hṛishīkeṣafootnote{The 47th name of Vishṇu, lit. the “Ruler of the sens
 
 Bhagavaan Sri-Krishna (HRushiikeSa, the inner controller of all senses) blew His Sankha (Conch-shell) - Paanchajanya (made from the bones of a raakshasa, Panchajana who was killed by Bhagavaan Sri-Krishna), and Arjuna blew his Sankha – Dheva-dhaththa, and Bhiima of terrible deeds, blew his Sankha - Paundram.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> pAnchajanyam hrushikESO dhEvadhaththam dhananjaya: \|  
+> pauNdram dhadhmau mahASankham bhImakarmA vrukOdhara: \|\| 1.15
+
+**Word-by-word meanings:** hrushikESa: – krishNa, the controller of senses; pAnchajanyam mahASankam – the great conch named pAnchajanyam; dhadhmau – blew; dhananjaya: – arjuna (the conqueror of wealth); dhEvadhaththam – blew the great conch named dhEvadhaththam; bhImakarmA – one who performs terrifying acts; vrukOdhara: – bhImasEna; pauNdram – blew the great conch named pauNdram.
+
+
+**Translation:** hrushikESa (krishNa, the controller of senses) blew the great conch named pAnchajanyam. dhananjaya (arjuna, the conqueror of wealth) blew the great conch named dhEvadhaththam. bhImasEna who performs terrifying acts blew the great conch named pauNdram.
+</details>

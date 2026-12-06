@@ -157,3 +157,13 @@ Thus I alone exist while all of them are only My modes.
 
 “O Kauntheya ! (Arjuna) I am (Bhagavaan Sri-Krishna), the taste in the waters (special quality of water), the light in the Sun and Moon, the most sacred syllable OM (PraNava) - the essence of all Vedha-s, the sound in the sky (thunder) and the manliness in men.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rasO’ham apsu kaunthEya prabhA’smi SaSisUryayO: \|  
+> praNava: sarvavEdhEshu Sabdha: khE paurusham nrushu \|\| 7.8
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! aham – I; apsu – in water; rasa: (asmi) – am the good taste; SaSisUryayO: – of moon and sun; prabhA asmi – I am the lustre; sarva vEdhEshu – in all of vEdhams; praNava: (asmi) – I am the OmkAra; khE – in ether; Sabdha: (asmi) – I am the quality of sound; nrushu – in men; paurusham (asmi) – I am the masculinity.
+
+**Translation:** Oh son of kunthI! I am the good taste in water. I am the lustre of moon and sun. I am the OmkAra in all of vEdhams. I am the quality of sound in ether. I am the masculinity in men.
+</details>

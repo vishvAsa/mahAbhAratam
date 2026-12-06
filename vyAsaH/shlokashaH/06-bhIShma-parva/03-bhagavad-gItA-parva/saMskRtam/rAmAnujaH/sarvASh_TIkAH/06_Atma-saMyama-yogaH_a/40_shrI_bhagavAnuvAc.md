@@ -113,3 +113,14 @@ Bhagavan Sri-Krishna said: “O PaarTha (Arjuna, PruTha’s son)! Anyone who str
 
 (The attainment of undesirable results – like - Prathyavaaya, is not applicable for those who practiced Yoga, even if they were not successful in attaining the Parama-Padham - Liberation at the end of this life. The practitioners of Karma-Yoga will never come to a disastrous end, either in this world or in the other worlds, but will get a better birth).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> pArtha naivEha nAmuthra vinASas thasya vidhyathE \|  
+> na hi kalyANakruth kaSchidhdhurgathim thAtha gachchathi \|\| 6.40
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! thasya – for the one who started performing yOga, but slipped subsequently; iha – in the worldly pleasures; amuthra – in the enjoyment of liberation; vinASa: – destruction (i.e. not attaining what he desired, attaining what is not desired); naiva vidhyathE – do not occur; thAtha – dear! kalyANakruth kaSchith – one who is engaged in self realisation; dhurgathim – undesirable state; na hi gachchathi – will not attain (it is obvious)
+
+**Translation:** Oh son of kunthI! For the one who started performing yOga, but slipped subsequently, destruction (i.e. not attaining what he desired, attaining what is not desired) in the worldly pleasures and the enjoyment of liberation do not occur; dear! it is obvious that, one who is engaged in self realisation will not attain the undesirable state.
+</details>

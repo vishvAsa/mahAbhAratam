@@ -115,3 +115,21 @@ Further reasons for just admiration etc., (are now given):—
 
 Arjuna said: “O HRushiikeSa! (the Lord who controls all the senses of all the people, Sri-Krishna) It is but appropriate that Your glorification should delight this whole world and fill all the worlds with love for You. The Raakshasa-s are running away with fear, in all directions and all the hosts of SiDhdha-s (Kapila etc.., ) are bowing down to You.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> sthAnE hrushIkESa thava prakIrthyA jagath prahrushyathyanurajyathE cha \|  
+> rakshAmsi bhIthAni dhiSO dhravanthi sarvE namasyanthi cha sidhdhasanghA: \|\| 11.36
+
+**Word-by-word meanings:** hrushIkESa! – Oh the controller of senses! thava prakIrthyA – seeing your glory; jagath – all the residents of this universe such as dhEvas (celestial beings), gandharva (celestial beings) (who are here to see you); prahrushyathi – are very joyful; anurajyathE cha – revel in that; rakshAmsi – demoniac; bhIthAni – being fearful; dhiSa: dhravanthi – fleeing in all directions; sarvE sidhdha sanghA – the groups of sidhdhas (mystics); namasyanthi cha – saluting you; sthAnE – (all of these) are very fitting [to your glory].
+
+
+**Translation:** Oh the controller of senses! Seeing your glory, all the residents of this universe such as dhEvas (celestial beings), gandharva (celestial beings) (who are here to see you) are very joyful; and they revel in that; the demoniac, being fearful, are fleeing in all directions; the groups of sidhdhas (mystics) are saluting you; (all of these) are very fitting [to your glory].
+
+> kasmAchcha thE na namEran mahAthman garIyasE brahmaNO’pyAdhikarthrE \| 11.36
+
+**Word-by-word meanings:** mahAthman – Oh great lord! garIyasE – being big; brahmaNa: api AdhikarthrE – being the cause even to brahmA in all manners; thE – to you; kasmAth cha na; namEran – how could they not bow?
+
+**Translation:** Oh great lord! How could they not bow to you who are big and the cause even to brahmA in all manners?
+</details>

@@ -481,3 +481,13 @@ The engagers in fruit-breeding rites (i. e., hungering for fruits thereof) are n
 
 (Doing the Nithya and Naimiththika karma-s, obligatory duties that are ordained and the occasional karma-s, are to be done without any expectations of Karma-Phalam, with a firm mind-set that the performance of these karma-s is a means to attain Liberation. But, the desire motivated yajna-s like – Agneya, DharSa-puurNamaasa, PuthreshTi, etc.., expecting heaven, wealth, children etc…, will only lead to repeated rebirths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vyavasAyAthmikA budhdhir EkEha kuru nandhana \|  
+> bahu SAkhA hi ananthAS cha budhdhayO’vyavasAyinAm \|\| 2.41
+
+**Word-by-word meanings:** kuru nandhana – Oh arjuna (scion of kuru dynasty)! iha – in this context of karma yOga; vyavasAythmikA – with firm faith in the true nature of self; budhdhi: – intelligence; EkA – single minded (since its singly focussed on; mOksham (liberation)); avyavasAyinAm – those who don’t have firm faith in the true nature of self; budhdhaya: – intelligence (that is focussed on worldly fruit-bearing actions); ananthA: – are countless (since the results are countless too); bahu SAkhA: – have multiple subdivisions
+
+**Translation:** Oh arjuna (scion of kuru dynasty)! For those who have firm faith in the true nature of self, their intelligence is single minded (since its singly focussed on mOksham (liberation)); for those who don’t have firm faith in the true nature of self, their intelligence (that is focussed on worldly fruit-bearing actions) is countless and have multiple subdivisions.
+</details>

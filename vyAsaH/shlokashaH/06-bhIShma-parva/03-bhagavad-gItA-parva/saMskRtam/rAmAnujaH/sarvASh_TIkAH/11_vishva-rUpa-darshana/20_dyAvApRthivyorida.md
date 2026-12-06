@@ -185,3 +185,14 @@ Hence it is stated:—
 
 “O Mahaathma! (One with an unfathomable mind, with no limits), You alone have pervaded the entire space between the Heavens (upper worlds) and the Earth (the lower worlds), and in all directions. Looking at Your marvelous and terrible (most fearful) form, all the three worlds (the upper, middle and lower worlds – Swarga, Marthya and PaathaaLa Loka-s) are exceedingly overwhelmed with fear.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhyAvA pruthivyOr idham antharam hi vyAptham thvayaikEna dhiSaS cha sarvA: \|  
+> dhrushtvAdbhutham rUpam ugram thavEdham lOkathrayam pravyathitham mahAthman \|\| 11.20
+
+**Word-by-word meanings:** dhyAvApruthivyO: idham antharam – the space between the higher worlds and lower worlds; sarvA dhiSaS cha – all directions; thvayA EkEna – by you only; vyAptham hi – haven’t been pervaded? mahAthman – Oh one with unlimited will! thava – your; idham ugram adhbhutham rUpam dhrushtvA – seeing this amazingly fierce divine form; lOka thrayam – three types of people [the favourable ones, unfavourable ones and the unconcerned ones]; pravyathitham – have become fearful.
+
+
+**Translation:** Haven’t the space between the higher worlds and lower worlds, and all directions been pervaded by you only? Oh one with unlimited will! Seeing this amazingly fierce divine form of yours, the three types of people [the favourable ones, unfavourable ones and the unconcerned ones] of this world, have become fearful.
+</details>

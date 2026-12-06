@@ -107,3 +107,13 @@ O Parameṣvara![^gov_11_3_1] Thou didst describe Thyself as thus, and as such. 
 
 (ParameSvara also means that there is none to rule over Him and that He commands everyone else in all the Universes - like Brahma, Rudhra, Indhra etc.., - all the dhevi-dhevathas. AiSwaram ruupam is very unique to the Supreme Lord, as a Creator, Protector, Supporter, the Supreme Master and Destroyer of all the 14 worlds in this Brahmaanda and all other Brahmaanda-s and all the beings in all these Brahmaanda-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Evam EthadhyathAththa thvam AthmAnam paramESvara \|  
+> drashtum ichchAmi thE rUpam aiSvaram purushOththama \|\| 11.3
+
+**Word-by-word meanings:** paramESvara – Oh sarvESvara! (Lord of all); purushOththama – Oh purushOththama! (greatest among all); yathA thvam AthmAnam Aththa – The way you explained about yourself; Evam Ethath – as it is (understood by me); aiSvaram – having glories such as being the controller of all; thE rUpam – your form; dhrashtum ichchAmi (aham) – I desire to see.
+
+**Translation:** Oh sarvESvara! Oh purushOththama! The way you explained about yourself is understood by me as it is. I desire to see your form which is having glories such as being the controller of all.
+</details>

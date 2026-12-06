@@ -27,3 +27,13 @@ Thus, in every way, diverting or abstracting the group of senses from their corr
 
 (Desires can be of different types. Some desires can be due to the senses coming in contact with the sense-objects, like desiring warmth when exposed to cold weather, desiring pleasure when in pain, craving for some varieties of food due to earlier eating habits, etc…,. Some other desires can be sprouting in the mind, like attachment to sons, spouse, house, wealth, fame etc..,. A spiritual person will renounce all such desires, which are not conducive for spiritual advancement. Even the thought of enjoying such pleasures and associated sense-gratification is not helpful for spiritual advancement for a Yogi, well-settled in the realization of Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Sanai: SanairuparamEdh budhyA dhruthigruhIthayA \|  
+> Athmasamstham mana: kruthvA na kinchidhapi chinthayEth \|\| 6.25
+
+**Word-by-word meanings:** Sanai: Sanai: – gradually; dhruthi gruhIthayA – steadied by firmness; budhyA – by the intellect; uparamEth – will withdraw (from all matters other than AthmA); Athma samstham – being fixated on AthmA; mana: – mind; kruthvA – arranged; kinchith api – any matter other than AthmA; nachinthayEth – shall not think about.
+
+**Translation:** … gradually steadied by firmness, [such person] will withdraw (from all matters other than AthmA) using the intellect; having his mind fixated on AthmA, he shall not think about any matter other than AthmA.
+</details>

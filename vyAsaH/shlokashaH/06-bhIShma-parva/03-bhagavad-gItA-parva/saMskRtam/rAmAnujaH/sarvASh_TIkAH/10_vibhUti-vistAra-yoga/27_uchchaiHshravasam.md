@@ -55,3 +55,13 @@ title = "27 उच्चैःश्रवसमश्वानां"
 
 (Sri-Krishna’s amSa-s: Flying-Horse, 4-tusked white-elephant & the King)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> uchchaiSSravasam aSvAnAm vidhdhi mAm amruthOdbhavam \|  
+> airAvatham gajEndhrANAm narANAm cha narAdhipam \|\| 10.27
+
+**Word-by-word meanings:** aSvAnAm – among horses; amruthOdhbhavam – born from the nectar which came out of the milky ocean; uchchaiSSravasam – the horse named uchchaiSSravas; mAm vidhdhi – know me; gajEndhrANAm – among the best elephants; airAvatham – (know me as) airAvatham; narANAm cha – among men; narAdhipam – (know me as the) king.
+
+**Translation:** Among horses, know me as the horse named uchchaiSSravas which was born from the nectar which came out of the milky ocean. Among the best elephants, (know me as) airAvatham and among men, (know me as the) king.
+</details>

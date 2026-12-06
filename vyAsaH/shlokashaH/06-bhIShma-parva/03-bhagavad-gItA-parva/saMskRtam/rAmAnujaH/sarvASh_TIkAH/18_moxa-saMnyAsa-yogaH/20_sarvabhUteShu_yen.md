@@ -136,3 +136,13 @@ That particular Knowledge alone can be called Saaththvic, which makes a person s
 
 (Even though the Soul is residing in a perishable body made up of the 5 Elements, It is never born, always imperishable and is not different based on the 4 VarNa-AaSrama-s, or with different physical features - tall, short, fat, lean, fair, dark etc…, or the four forms of created beings - gods, humans, animals/reptiles/birds and plants/trees) .
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarva bhUthEshu yEnaikam bhAvam avyayam IkshathE \|  
+> avibhaktham vibhakthEshu thath gyAnam vidhdhi sAthvikam \|\| 18.20
+
+**Word-by-word meanings:** yEna – That gyAnam (knowledge); vibhakthEshu – many different types of qualities; sarva bhUthEshu – in all creatures (having classifications such as brAhmaNa, kshathriya etc, who are engaged in karma); avibhaktham – not being different (in qualities such as colour, form etc); avyayam – unchanging; Ekam bhAvam – AthmA, which is in a singular state (not being different based on the species etc); IkshathE – is seen; thath gyAnam – that knowledge; sAthvikam vidhdhi – know as “sAthvika gyAnam”.
+
+**Translation:** Know as “sAthvika gyAnam”, that gyAnam (knowledge), by which one sees the AthmA, which is not being different (in qualities such as colour, form etc), unchanging and is in a singular state (not being different based on the species etc), and which is in all creatures (having classifications such as brAhmaNa, kshathriya etc, who are engaged in karma).
+</details>

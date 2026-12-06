@@ -164,3 +164,13 @@ Mutually exchanging services thus, you shall reap the highest good, moksha.[^gov
 
 (We can fulfill all our material desires here, and also attain Salvation, as the enjoyer of all sacrifices is Bhagavaan Sri-Krishna. We should know from learned Aachaarya-s, how to perform the mandatory Pancha-Yajna-s - Brahma-Yajna, Dheva-Yajna, PithRu-Yajna, Bhuutha-Yajna and Manushya-Yajna and do them meticulously, everyday).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhEvAn bhAvayathAnEna thE dhEvA bhAvayanthu va: \|  
+> parasparam bhAvayantha: SrEya: param avApsyatha \|\| 3.11
+
+**Word-by-word meanings:** anEna – by this yagya; dhEvAn – these dhEvathAs (who have me as their antharyAmi (in-dwelling super soul)); bhAvayatha – worship; thE dhEvA: – such dhEvathAs (who are worshipped in this manner); va: – you; bhAvayanthu – let them nourish (by providing food, water etc); parasparam – each other; bhAvayantha: – being helpful in this manner; param SrEya: – great benefit of liberation; avApsyatha – will attain.
+
+**Translation:** “[Oh residents of this world! ] By this yagya, [you] worship these dhEvathAs (who have me as their antharyAmi (in-dwelling super soul)); let them nourish (by providing food, water etc) you [in return]; By being helpful in this manner to each other, [you] will attain the great benefit of liberation”.
+</details>

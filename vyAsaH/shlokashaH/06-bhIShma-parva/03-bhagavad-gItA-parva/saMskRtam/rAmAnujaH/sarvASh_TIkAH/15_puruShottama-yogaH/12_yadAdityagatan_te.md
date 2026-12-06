@@ -120,3 +120,13 @@ All the lights that are of the Sun etc., which illumine the worlds, is Mine i. e
 
 (The power of Sun, Moon, Agni etc.., is bestowed on them by Bhagavaan Sri-Krishna, as all those gods worshipped the Supreme Lord Sriman-Narayana and got the power as a boon by doing Thapasya, like all other gods who are endowed with some power).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhAdhithyagatham thEjO jagadh bhAsayathE’khilam \|  
+> yach chandramasi yach chAgnau thath thEjO vidhdhi mAmakam \|\| 15.12
+
+**Word-by-word meanings:** Adhithya gatham – present in the sun; yath thEja: – that radiance; akhilam jagath – all the worlds; bhAsayathE – illuminates; chandhramasi yath – the radiance of the moon (which illuminates the worlds); yath cha agnau – the radiance of the fire (which illuminates the worlds); thath thEja: – that radiance; mAmakam – as mine; vidhdhi – know.
+
+**Translation:** Know as mine, that radiance present in the sun which illuminates all the worlds, that radiance of the moon (which illuminates the worlds) and that radiance of the fire (which illuminates the worlds).
+</details>

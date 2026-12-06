@@ -160,3 +160,13 @@ Savya-sāchin^1=ambidextrous, from the root shach=to unite, meaning he who is ab
 
 “Therefore, O Savyasaachi! (Arjuna, who can shoot the arrows with both hands with equal dexterity) Get up and receive all the glory. Win over your enemies and enjoy this most prosperous kingdom. All these warriors are already killed by Me. You just be a mere instrument (and take all the credit by physically killing all these warriors, who are already killed by Me, just by My mere looking at all of them).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thasmAth thvam uththishta yaSO labhasva jithvA SathrUn bhunkshva rAjyam samrudhdham \|  
+> mayaivaithE nihathA: pUrvam Eva nimiththa mAthram bhava savyasAchin \|\| 11.33
+
+**Word-by-word meanings:** thasmAth – due to the aforementioned reason; thvam – you; uththishta – arise (to fight); Sathrun jithvA yaSa: labhasva – acquire fame by defeating the enemies; samrudhdham rAjyam bhunkshva – enjoy the rich kingdom; mayA Eva EthE pUrvam Eva nihathA: – these people (who have carried out unjust activities) have been already willed by me to be killed; savyasAchin – Oh arjuna who can shoot arrows even with your left hand! nimiththa mAthram bhava – you just be an instrument (like an arrow) in my hands
+
+**Translation:** Due to the aforementioned reason, arise (to fight), acquire fame by defeating the enemies and enjoy the rich kingdom; Oh arjuna who can shoot arrows even with your left hand! These people have been already willed by me to be killed; you just be an instrument (like an arrow) in my hands.
+</details>

@@ -173,3 +173,13 @@ The benefit from abandonment, or the acquisition of wisdom (—which he supposes
 
 “That person who abandons (relinquishes) the obligatory duties – Nithya and Naimiththika Karmas, as painful due to bodily strain (physical exertion and hardship), is doing a Raajasik abandonment and such people will never gain the fruits of any such relinquishment (cannot attain purity of mind as fruits of such renunciation and will certainly miss Sri-VaikunTa-Praapthi and end up being caught again in the most vicious and endless cycle of Births-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhu:kham ithyEva yath karma kAya klESa bhayAth thyajEth \|  
+> sa kruthvA rAjasam thyAgam naiva thyAga palam labhEth \|\| 18.8
+
+**Word-by-word meanings:** kAya klESa bhayAth – fearing the trouble caused for the body; dhu:kham ithi Eva – due to being sorrowful; karma – karmas such as nithya karma (daily rituals), naimiththika karma (periodical rituals) etc; yath thyajEth – if abandoned; sa: – he; rAjasam thyAgam kruthvA – due to abandoning by the influence of rajO guNam (passion); thyAga palam – knowledge which is the result of sAthvika thyAgam (renunciation of an act out of sathva guNam); na Eva labhEth – will never attain.
+
+**Translation:** If one abandons karmas such as nithya karma (daily rituals), naimiththika karma (periodical rituals) etc, fearing the trouble caused for the body and due to [those karmas] being sorrowful, due to abandoning by the influence of rajO guNam (passion), he will never attain the knowledge which is the result of sAthvika thyAgam (renunciation of an act out of sathva guNam).
+</details>

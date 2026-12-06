@@ -281,3 +281,13 @@ Now the remaining part of the Lecture is devoted to show that there is no return
 
 (Such Yogis are unable to live even for a second without thinking of Bhagavaan Sri-Krishna and such devotees are sure to reach Him only. They will always recollect Him each and every second of their lives – sathatham. They feel miserable if they forget Him even for a second, as their whole lives are moulded around Bhagavaan Sri Krishna and He Himself will grant them that mental disposition, as given in the SRuthi - Mundaka-Upanishat 3-2-3: यम् एवैष वृणुते तेन लभ्यस् तस्यैष आत्मा विवृणुते तनूं स्वाम् ॥)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ananyachEthA: sathatham yo mAm smarathi nithyaSa: \|  
+> thasyAham sulabha: pArtha nithyayukthasya yOgina: \|\| 8.14
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! nithyaSa: – from the time the upAsanam (worship) starts; sathatham – at all times; ananya chEthA: – without having his heart focussed on anything else; mAm – me; ya: smarathi – one who thinks about me (as pleasing); nithya yukthasya thasya yOgina: – for such upAsaka (devotee) who desires to be together (with me) always; aham – I am; sulabha: – easily attainable.
+
+**Translation:** Oh son of kunthI! One who thinks about me (as pleasing) from the time the upAsanam (worship) starts, at all times, I am easily attainable for such upAsaka (devotee) who desires to be together (with me) always.
+</details>

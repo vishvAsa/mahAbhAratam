@@ -166,3 +166,13 @@ Thus ends the Sixteenth Chapter named dhaiva-asura sampath-vibhaaga Yoga, in the
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thasmAch chAsthram pramANam thE kAryAkArya vyavasthithau \|  
+> gyAthvA SAsthra vidhAnOktham karma karthum ihArhasi \|\| 16.24
+
+**Word-by-word meanings:** thasmAth – Thus; thE – for you; kArya akArya vyavasthithau – to determine what is to be pursued and what is to be discarded; SAsthram – vEdham is the only; pramANam – authority (due to its being the cause for wisdom); (Thus) SAsthra vidhAnOktham – the principle (of supreme lord) which is explained in SAsthram and the means to attain him; gyAthvA – knowing truly; iha – here, in this karma bhUmi; karma – ordained activities (and the wisdom); karthum arhasi – you are qualified to pursue.
+
+**Translation:** Thus, vEdham is the only authority (due to its being the cause for wisdom) for you to determine what is to be pursued and what is to be discarded. Thus, knowing truly the principle (of supreme lord) which is explained in SAsthram and the means to attain him, you are qualified to pursue the ordained activities (and the wisdom) here, in this karma bhUmi [ordained place for carrying out one’s deeds].
+</details>

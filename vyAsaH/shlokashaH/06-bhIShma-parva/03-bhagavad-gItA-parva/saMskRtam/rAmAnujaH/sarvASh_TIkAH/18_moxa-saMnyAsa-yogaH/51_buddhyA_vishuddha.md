@@ -225,3 +225,13 @@ One who has become like this and performs the Yoga of meditation becomes worthy 
 
 “With a pure and clear understanding, controlling the mind with firmness, abandoning sound and other sense-objects and eliminating both love and hatred (a person will be worthy of experiencing Bhagavaan Sri-Krishna / the Supreme Lord Sriman-Narayana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> budhyA viSudhdhayA yukthO dhruthyAthmAnam niyamya cha \|  
+> SabdhAdhIn vishayAms thyakthvA rAgadhvEshau vyudhasya cha \|\| 18.51
+
+**Word-by-word meanings:** budhyA viSudhdhayA yuktha: – being with true knowledge about AthmA; dhruthyA – with the (previously explained) sAthvika dhruthi; AthmAnam – heart; niyamya cha – withdrawing it from worldly matters; SabdhAdhIn vishayAn – senses such as Sabdha (sound), sparSa (touch), rUpa (form), rasa (taste), gandha (smell); thyakthvA – giving up; rAgadhvEshau – likes and dislikes; vyuthyasya cha – giving up.
+
+**Translation:** Being with true knowledge about AthmA and with the previously explained sAthvika dhruthi (steadiness), withdrawing the heart from worldly matters, giving up senses such as Sabdha (sound), sparSa (touch), rUpa (form), rasa (taste), gandha (smell) and giving up likes and dislikes.
+</details>

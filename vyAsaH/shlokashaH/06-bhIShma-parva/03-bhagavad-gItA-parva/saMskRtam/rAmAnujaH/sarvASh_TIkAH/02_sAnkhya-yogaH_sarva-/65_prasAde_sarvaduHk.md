@@ -84,3 +84,13 @@ Hence, when the mind is blessedly pure, all sorrows are certainly at an end.
 
 “Having obtained that serenity (an unperturbed state of the mind), with the mercy of Bhagavaan Sri-Krishna, all miseries of the material world (AaDhyaathmika, AaDhi-bhauthika and AaDhi-dhaivika) will disappear. In such a serene state, one’s intelligence will be firmly established (to serve the Dhivya-Dampathi-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> prasAdhE sarvadhu:khAnAm hAnir asyopajAyathE \|  
+> prasanna chEthasO hyASu budhdhi: paryavathishtathE \|\| 2.65
+
+**Word-by-word meanings:** asya – for such man; prasAdhE (sathi) – after acquiring clarity of mind; sarvadhu:khAnAm hAni: – destruction of all sorrows; upajAyathE – occurs; prasanna chEthasa: – for the one with clarity of mind; ASu – soon; budhdhi: – intelligence; paryavathishtathE hi – does it not become established firmly?
+
+**Translation:** For such man (explained previously), after acquiring clarity of mind, all sorrows get destroyed; for such person who has clarity of mind, doesn’t intelligence become established firmly soon?
+</details>

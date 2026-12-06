@@ -126,3 +126,13 @@ holding the mind in check; and fixing his thoughts on Me - he should sit in Yoga
 
 “Yoga should be practiced keeping the body (trunk), head and the neck in an upright position and be firm (not leaning on any support) and motionless. While Yoga is practiced, mind (and senses) should be under control and the eyes should be focused on the tip of the nose and should not be looking in any other direction or anything else.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> samam kAyaSirOgrIvam dhArayan achalam sthira: \|  
+> samprEkshya nAsikAgram svam dhiSaS chAnavalOkayan \|\| 6.13
+
+**Word-by-word meanings:** kAya SirO grIvam samam – keeping the body, head and neck straight; achalam – unmoving; sthiram – firm; dhArayan – holding; dhiSa:cha anavalOkayan – without looking around in any direction; svam nAsikAgram samprEkshya – focussing on the tip of one’s own nose.
+
+**Translation:** Keeping the body, head and neck straight, holding the posture firm and unmoving, without looking around in any direction, focussing on the tip of one’s own nose [continued in next SlOkam]…
+</details>

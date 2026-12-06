@@ -208,3 +208,13 @@ At sight of Thy most Miraculous and Awful Apparition, all my limbs quiver and al
 
 (Mahaa-NaaraayaNa-Upanishat 1-2 glorifies that Supreme Heaven as Parama-Vyoma that never disappears – “…. तदक्षरे परमे व्योमन्“. Likewise, SvethaaSvathaara-Upanishat 3-8 says that the Supreme Lord Sriman-Narayana is of the Colour of Sun and is beyond darkness, “वेदाहम् एतं पुरुषं महान्तम् आदित्य-वर्णं तमसः परस्तात्“. That Supreme Lord Sriman-NarayaNa, who is Imperishable (Akshara / Avyaya ) is glorified in the Rig-Veda Samhitha as the Dweller beyond Rajas, the Lord of the Supreme Heavens etc.., ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nabhasspruSam dhIptham anEkavarNam vyAththAnanam dhIptha viSAla nEthram \|  
+> dhrushtvA hi thvA pravyathithAntharAthmA dhruthim na vindhAmi Samam cha vishNO \|\| 11.24
+
+**Word-by-word meanings:** vishNO – Oh vishNu! nabhasspruSam – standing tall, in contact with paramapadham (spiritual realm); dhIptham – shining; anEka varNam – having many colours; vyAththAnanam – having wide open mouth dhIptha vishAla nEthram – having wide and shining eyes; thvA – you; dhrushtvA – seeing; pravyathithAntharAthmA – I who am frightened; dhruthim – sustaining the body; Samam cha – the control of mind, senses etc; na vindhAmi hi – have not achieved, isn’t it?
+
+**Translation:** Oh vishNu! Having seen your form which is standing tall, in contact with paramapadham (spiritual realm), which is shining, which is having many colours, wide open mouth and wide and shining eyes, isn’t it true that I, who am frightened, have not achieved sustenance of body, control of mind, senses etc?
+</details>

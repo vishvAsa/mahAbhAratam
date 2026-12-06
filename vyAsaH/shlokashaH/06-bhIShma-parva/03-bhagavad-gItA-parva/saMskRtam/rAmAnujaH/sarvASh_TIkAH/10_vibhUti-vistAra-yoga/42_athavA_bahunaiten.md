@@ -157,3 +157,14 @@ Thus ends the Tenth Chapter named Vibhuuthi Yoga, in the Upanishath Bhagavath-Gi
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> atha vA bahunaithEna kim gyAnEna thavArjuna \|  
+> vishtabhyAham idham kruthsnam EkAmSEna sthithO jagath \|\| 10.42
+
+**Word-by-word meanings:** arjuna – Oh arjuna! athavA – but; bahUnA EthEna gyAnEna – of this knowledge which is explained in many different ways; thava kim – what is the use for you? aham – I; idham kruthsnam jagath – all this world; EkAmSEna – with a fraction of (my ability); vishtabhya sthitha – sustaining.
+
+
+**Translation:** Oh arjuna! But what is the use of this knowledge which is explained in many different ways, for you? I am sustaining all this world with a fraction of my ability.
+</details>

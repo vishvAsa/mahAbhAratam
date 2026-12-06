@@ -172,3 +172,13 @@ Amongst innumerable beings, rarely is there one whose sins have become expunged 
 
 “Someone looks upon this Soul as a wonder (as if never seen before), another speaks of this Soul as amazing and another hears about this Soul as strange. Even after hearing about this Soul, no one really knows or understands this Soul (not even the great sages who talk so much about the Soul, which is not complex, but complex because of Karma-Phalam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> AScharyavath paSyathi kaSchidhEnam AScharyavadh vadhathi thathaiva chAnya: \|  
+> AScharyavach chainam anya: SruNOthi SruthvApi Enam vEdha na chaiva kaSchith \|\| 2.29
+
+**Word-by-word meanings:** Ascharyavath – being amazing; Enam – this AthmA; kaSchith Eva – one (among crores of persons); paSyathi – see; thathA – in the same manner; Ascharyavath (Enam) – being amazing (such AthmA); anya: (Eva) – another one (among crores of persons); vadhathi – speaks; Ascharyavath Enam – being amazing (such AthmA); anya: (Eva) – yet another one (among crores of persons); SruNOthi – listens; SruthvA api – even after listening; kaSchith Eva cha – even one; Enam – this AthmA; na vEdha: – does not understand
+
+**Translation:** One (among crores of persons) sees this AthmA as amazing; another one (among crores of persons) speaks about this AthmA in amazement; yet another one (among crores of persons) listens about this AthmA in amazement; but even after listening, not even one person understands this AthmA [truly].
+</details>

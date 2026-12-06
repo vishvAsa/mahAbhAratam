@@ -117,3 +117,13 @@ The three tamas-doors = doors of darkness, viz: lust, wrath and greed, which beg
 
 (One-in-a-Thousand will think of attaining Salvation and one-in-a-Thousand who are thinking of Salvation, will actually attain Sri-VaikunTam. So, only one-in-a-Million will attain Salvation and serve the Supreme Lord Sriman-Narayana by attaining Sri-VaikunTam, after many many births either by practicing Pure Bhakthi-Yoga or at the end of this life itself by adopting SaraNaagathi as administered by an Aachaarya. The choice is ours – whether we want to be one-in-a-Million OR one-among-the-Million).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Ethair vimuktha: kaunthEya thamOdhvArais thribhir nara: \|  
+> AcharathyAthmana: SrEyas thathO yAthi parAm gathim \|\| 16.22
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! thamO dhvArai: – the cause of darkness (i.e. misunderstanding about me); Ethai: thribhi: – from these three – kAma (lust), krOdha (anger) and lObha (greed); vimuktha: nara: – one who is freed; Athmana: SrEya: Acharathi – works for his well-being (to be favourable towards me having acquired true knowledge about me); thatha: – then; parAm gathim – the greatest goal of me (the supreme lord); yAthi – attains.
+
+**Translation:** Oh son of kunthI! One who is freed from these three – kAma (lust), krOdha (anger) and lObha (greed) which are the causes of darkness (i.e. misunderstanding about me), works for his well-being (to be favourable towards me having acquired true knowledge about me); subsequently, he attains the greatest goal of me (the supreme lord).
+</details>

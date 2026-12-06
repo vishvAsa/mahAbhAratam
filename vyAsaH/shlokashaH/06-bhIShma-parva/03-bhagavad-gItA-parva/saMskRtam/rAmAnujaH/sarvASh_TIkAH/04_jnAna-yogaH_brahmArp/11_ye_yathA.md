@@ -251,3 +251,13 @@ Bringing now to a close, the digressive topic (of Avatāras), the subject of kar
 
 (Many Pure Devotees experienced Bhagavaan Sri-Krishna, in this material world itself, with their own eyes and with their own senses. YaSodha and Nandha enjoyed Bhagavaan Sri-Krishna’s pastimes as a Child; Sudhaama had the fortune of being a good Friend of Bhagavaan Sri-Krishna; the most fortunate Gopika-s had the unique Bhaagyam of having Bhagavaan Sri-Krishna as their very life itself; RukmiNi, Sathyabhaama, Jaambavathi, KaaLindhi, Mithravindha, Naagnajithi, Bhadhra and LakshaNa became the Divine-Spouses of Bhagavaan Sri-Krishna; and Vidhura had Lord Sri-Krishna as his Master – his very Supreme Lord. The list is endless, Dhevaki, Vasudheva, UDhdhava and many many more. Some of those devotees in Vaatsalya-bhaava (YaSodha, Nandh etc..,), some in Sakhya-bhaava (Sudhaama, Arjuna etc..,), some in MaaDhurya-bhaava (Gopika-s) and some in Dhaasya-bhaava (Vidura etc..,). Bhagavaan Sri-Krishna reciprocated with all of them in the same bhaava, as they approached Him with whatever bhaava they had, due to their Puurva-Janma-SukRutham).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yE yathA mAm prapadhyanthE thAms thathaiva bhajAmyaham \|  
+> mama varthmAnuvarthanthE manushyA: pArtha sarvaSa: \|\| 4.11
+
+**Word-by-word meanings:** yE – those; mAm – me; yathA – in whichever way they desire; prapadhyanthE – surrender unto me; thathA Eva – (making me available) in that same way they desired; aham – I; thAn – them; bhajAmi – reach them; pArtha – Oh son of pruthA (kunthI)! manushyA: – All the people; mama varthma – my qualities; sarvaSa: – in all ways (which they desire); anuvarthanthE – lives by enjoying
+
+**Translation:** I reach those who surrender unto me, In whichever way they desire me, in the same way that they desired (making me available). Oh son of pruthA (kunthI)! All the people live by enjoying my qualities in all ways.
+</details>

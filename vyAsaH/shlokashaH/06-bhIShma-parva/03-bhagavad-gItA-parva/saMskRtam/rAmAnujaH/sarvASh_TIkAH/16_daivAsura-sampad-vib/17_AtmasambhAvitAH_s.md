@@ -184,3 +184,13 @@ Name-Sacrifices = Sacrifices (yajña) performed for the mere sake of acquiring a
 
 (the demoniac people either glorify themselves or pay their henchmen to glorify them. Wealth is usually accompanied by arrogance even for normal people and why to speak of the demoniac people. The so-called religious rites they perform are only for getting some name and fame and these demoniac people will not hesitate to perform a few scripturally forbidden acts. Our Scriptures say that we all have to suffer in Hell, as punishment for some of our sinful actions, and will also have to go through rebirths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Athma sambhAvithA: sthabdhA dhanamAna madhAnvithA: \|  
+> yajanthE nAmayagyais thE dhambhEnAvidhipUrvakam \|\| 16.17
+
+**Word-by-word meanings:** Athma sambAvithA: – praising oneself; sthabdhA: – (due to such self adulation) being puffed up; dhanamAna madhAnvithA: – having pride which arises due to wealth, knowledge, family heritage; thE – those demoniac people; nAma yagyai: – sacrifices which are aimed at name and fame; avidhi pUrvakam – against the rules of SAsthram; dhambhEna – to propagate their own fame indicating “I have done this great yagya”; yajanthE – perform yagya.
+
+**Translation:** Praising oneself, (due to such self adulation) being puffed up, having pride which arises due to wealth, knowledge, family heritage, those demoniac people perform yagya (sacrifices) which are aimed at name and fame, and which are against the rules of SAsthram, to propagate their own fame indicating “I have done this great yagya”.
+</details>

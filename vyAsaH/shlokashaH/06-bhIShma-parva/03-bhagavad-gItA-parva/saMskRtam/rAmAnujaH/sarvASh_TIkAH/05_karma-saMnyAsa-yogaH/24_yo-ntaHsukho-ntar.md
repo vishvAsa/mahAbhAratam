@@ -139,3 +139,13 @@ Antas-sukhaḥ is he who feels the desire for the happy ātma-experiece, after a
 
 (Thaiththiriiya-Upanishat 3-6 says that Bhagavaan is Bliss: “.. आनन्दो ब्रह्मेति व्यजानात् । आनन्दाद् ध्य् एव खल्व् इमानि भूतानि जायन्ते । आनन्देन जातानि जीवन्ति । आनन्दं प्रयन्त्य् अभिसंविशन्तीति ।)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yO’ntha:sukhO’ntharArAmas thathAntharjyOthir Eva ya: \|  
+> sa yOgI brahmanirvANam brahmabhUthO’dhigachchathi \|\| 5.24
+
+**Word-by-word meanings:** ya: – That person; anthassukha: (Eva) – having self-enjoyment as the only joy; (ya:) antharArAma: (Eva) – (that person) who only has that as the abode of enjoyment; thathA – similarly; ya: – that person; antharjyOthi Eva – having that as the tool for enjoyment; brahma bhUtha: – having attained the purest state of AthmA; sa: yOgI – that karma yOgi; brahma nirvANAm – the bliss of self-enjoyment; adhigachchathi – attains.
+
+**Translation:** That karma yOgi who is having self-enjoyment as the only joy, who is having that is the abode of enjoyment and similarly has that as the tool for enjoyment, having attained the purest state of AthmA, attains the bliss of self-enjoyment.
+</details>

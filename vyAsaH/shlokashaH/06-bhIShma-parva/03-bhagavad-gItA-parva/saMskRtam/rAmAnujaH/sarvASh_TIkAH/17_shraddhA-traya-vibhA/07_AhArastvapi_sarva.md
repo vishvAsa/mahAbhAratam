@@ -139,3 +139,14 @@ Hear how food, Sacrifices, Austerities and Charities all vary as the qualities v
 
 (These food items include the four types mentioned in Bhagavad-Gita 15-14 as those that are Chewed, Sucked, Licked and Drunk. Chandhogya-Upanishat-6-5-4 talks about the food we eat - that the mind is influenced by the food we eat:“ अन्न-मयꣳ हि सोम्य मनः आपो-मयः प्राणस् तेजो-मयी वाग् इति भूय एव मा भगवान् विज्ञापयत्व् इति तथा सोम्येति होवाच ॥ “ and also that only when the food we eat is pure, a person becomes pure in mind, as given in Chandhogya-Upanishat-7-26-2 as:“…… आहार-शुद्धौ सत्त्व-शुद्धौ ध्रुवा स्मृतिः ….” ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> AhAras thvapi sarvasya thrividhO bhavathi priya: \|  
+> yagyas thapas thathA dhAnam thEshAm bhEdham imam SruNu \|\| 17.7
+
+
+**Word-by-word meanings:** sarvasya – for all living entities; Ahara: api – food too; thrividha: thu – based on the three categories (sathva, rajas and thamas); priya: bhavathi – is dear; thathA – so are; yagya: – sacrifices (are also of three categories); thapa: – penances (are also of three categories); dhAnam – charities (are also of three categories); thEshAm – food, sacrifices, penances and charities, their; imam bhEdham – the variances (based on sathva etc qualities); SruNu – listen (from me).
+
+**Translation:** For all living beings, food too is dear based on the three categories (sathva, rajas and thamas); so are sacrifices, penances and charities; listen (from me) the variances (based on sathva etc qualities) in food, sacrifices, penances and charities.
+</details>
